@@ -83,12 +83,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
@@ -103,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -133,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -167,7 +163,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Administration territoriale Programme n° 108 13 -->
 
 ## PROGRAMME 108
 
@@ -187,7 +182,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration territoriale Programme n° 108 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -212,7 +206,6 @@ Le programme administration territoriale, dont le secrétaire général du minis
 - réduire les coûts d’affranchissement et de téléphonie. Les objectifs retenus tendent majoritairement à répondre aux attentes des partenaires, usagers et citoyens. Tout d’abord, en matière de sécurité, si l’action concerne tant la sécurité intérieure que la sécurité civile, c’est ce dernier domaine qui a été retenu, en raison des enjeux qu’il comporte pour la protection de nos concitoyens. Que ce soit pour la mise à jour des plans de prévention des risques ou pour le suivi des établissements recevant du public, la préfecture tient un rôle de pivot de l’action de l’Etat. Les prescriptions de mise aux normes doivent être intégrées par les opérateurs, les maîtres d‘ouvrage, les collectivités territoriales, ce qui relève d’un travail combinant tout à la fois conviction, pédagogie, contrôle et sanction. A cet égard, le respect d’une obligation réglementaire constitue un objectif de performance dès lors que les résultats observés s’inscrivent, de manière souvent progressive, dans le cadre normatif fixé par la loi. En ce qui concerne ensuite la délivrance de titres réglementaires, l’objectif renvoie non seulement à la mission fondamentale des préfectures visant à garantir l’identité des personnes physiques mais également à la qualité du service rendu aux usagers. Cette question de la qualité de l’accueil du public est une préoccupation essentielle des préfets. Chaque année, les préfectures et sous-préfectures accueillent plus de 20 millions de personnes. La démarche qualité existe depuis plusieurs années dans les préfectures et des chartes d’accueil ont été mises en place dans 80% d’entre elles. Ces initiatives ont en quelque sorte préfiguré le déploiement de la charte Marianne à compter du 1er janvier 2005. L’objectif est de poursuivre cet effort de mobilisation des préfectures. Avec la publication au Journal Officiel du référentiel Qualipref le 19 février 2006, une nouvelle étape a été franchie. Vingt sites se sont d’ores et déjà engagés dans la démarche de certification Qualipref. Quant aux collectivités territoriales, l’action recouvre les missions des préfectures en matière de contrôle de légalité et de contrôle budgétaire. L’accent a non seulement été mis sur le contrôle des actes et sa modernisation mais aussi sur la fonction de conseil aux collectivités. Depuis la publication de la circulaire du ministre d’Etat, ministre de l’intérieur et de l’aménagement du territoire du 17/01/2006, les préfets sont tenus de définir au plan local une stratégie de contrôle et donc de recentrer les services sur les actes prioritaires. Par ailleurs, le déploiement de l’application ACTES de dématérialisation de la transmission des actes des collectivités territoriales devrait supprimer les tâches les plus répétitives des préfectures. Ainsi, les préfectures pourront exercer non seulement un rôle de contrôleur a posteriori, mais également celui de conseil a priori auprès des élus locaux. S’agissant de l’action interministérielle, les préfectures ont en charge sa coordination. Avec les dispositions du décret du 29/04/2004 relatif aux pouvoirs des préfets, cette mission essentielle fait désormais l’objet d’une formalisation réglementaire à travers les PASER et PASED (plans d’action stratégiques de l’Etat dans les régions et départements). Il apparaît donc essentiel de trouver un indicateur non seulement pertinent, opérationnel mais aussi représentatif de l’action interministérielle et susceptible d’emporter l’adhésion des autres ministères. Le ministère de l’intérieur s’y emploie activement, sachant toutefois qu’une difficulté demeure. En effet, l’atteinte d’un objectif interministériel ne dépend pas uniquement des moyens alloués au programme administration territoriale. Enfin, deux objectifs d’amélioration de la gestion ont été retenus : l’un sur le niveau de déconcentration du ministère de l’intérieur dans sa gestion des préfectures et l’autre sur deux coûts de fonctionnement significatifs (les dépenses d’affranchissement et de téléphonie) choisis dans la mesure où ils traduisent plus particulièrement la capacité de l’administration à moderniser ses procédures ( télétransmission des circulaires, dématérialisation du recueil des actes administratifs, recours à la téléphonie sur Internet), à rationaliser son organisation (mutualisation des standards) et à optimiser ses politiques d’achat. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 108 Administration territoriale 15 -->
 
 ## OBJECTIF 1 : Améliorer la prévention dans le domaine de la sécurité civile
 
@@ -241,7 +234,6 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 - INDICATEUR 6.1 : Evolution des coûts d’affranchissement par habitant - INDICATEUR 6.2 : Coût de téléphonie par agent
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Administration territoriale Programme n° 108 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -274,7 +266,6 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 108 Administration territoriale 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -305,7 +296,6 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration territoriale Programme n° 108 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -328,7 +318,6 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 108 Administration territoriale 19 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -358,7 +347,6 @@ Action n°04 (24,07%)
 Action n°05 (13,01%)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale Programme n° 108 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -385,7 +373,6 @@ ACTION n° 04 : Pilotage territorial des politiques gouvernementales
 ACTION n° 05 : Soutien et animation du réseau des préfectures
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 108 Administration territoriale 21 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -426,7 +413,6 @@ Les fonctions relevant de la garantie apportée à l’identité des personnes p
 - les droits de conduire : l’activité relative aux droits de conduire comprend, en amont de la délivrance du permis de conduire les opérations d’inscription des candidats et de répartition des places aux examens. En aval, elle recouvre la délivrance du titre puis la gestion des droits tout au long de la vie du conducteur : décisions de suspension de permis, procédure de retrait des points, commissions médicales. ACTION n° 03 Contrôle de légalité et conseil aux collectivités territoriales
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale Programme n° 108 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 10,8 %
 
@@ -459,7 +445,6 @@ Le pilotage territorial des politiques gouvernementales recouvre à la fois une 
 - la responsabilité d’actions de mutualisation interservices, notamment au profit des services déconcentrés de « petite taille » et principalement pour les fonctions support (gestion des ressources humaines, parc automobile, formation et recrutement,…) ou les fonctions techniques transversales (pôles juridiques, communication,…). Cette mission d’animation et de pilotage des politiques interministérielles peut être assurée, auprès du préfet de région, par le secrétariat général pour les affaires régionales et, auprès du préfet de département, par la direction en charge des actions interministérielles, un chargé de mission rattaché directement au préfet ou au secrétaire général ou parfois en partie par le service des moyens et de la logistique.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 108 Administration territoriale 23 -->
 
 ## ACTION n° 05 Soutien et animation du réseau des préfectures
 
@@ -488,7 +473,6 @@ Cette action recouvre désormais deux objets.
 - standard.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale Programme n° 108 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -511,7 +495,6 @@ Le développement de la prévention des risques en matière de sécurité civile
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 108 Administration territoriale 25 -->
 
 Précisions méthodologiques : Sources des données : Préfectures / SDAT. Mode de calcul : sont comptabilisés au numérateur les PPRN approuvés et au dénominateur les PPRN prescrits ou approuvés. Cet indicateur est renseigné annuellement. Cet indicateur mesure la capacité du préfet à faire approuver les PPRN qui ont été prescrits.
 
@@ -539,7 +522,6 @@ Précisions méthodologiques : Sources des données : Préfectures / SDAT. Cet i
 - les exercices de sécurité civile réalisés depuis trois ans pour les PPI comportant une ou des installations SEVESO seuil haut ou un ou des stockages souterrains de gaz naturel, d’hydrocarbures liquides, liquéfiés ou gazeux ou des produits chimiques à destination industrielle visés à l’article 3-1 du code minier, - les exercices de sécurité civile réalisés depuis cinq ans pour les autres PPI. Sont comptabilisées au dénominateur toutes les PPI. Cet indicateur est renseigné annuellement. * Les chiffres communiqués ne prennent pas en compte Paris car la mission de sécurité civile relève dans ce département de la compétence du préfet de police. Or, les crédits de la préfecture de police ne sont pas dans le périmètre du programme Administration territoriale. Toutefois, afin de disposer à un moment donné de chiffres nationaux, le nécessaire sera fait pour que les résultats de la capitale soient affichés en 2008 dans le rapport annuel de performances du programme Administration territoriale.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale Programme n° 108 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n°2 : Améliorer les conditions de délivrance de titres fiables (du point de vue du citoyen et de l’usager)
 
@@ -581,7 +563,6 @@ Précisions méthodologiques : Sources des données : DLPAJ Cet indicateur mesur
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 108 Administration territoriale 27 -->
 
 Précisions méthodologiques : Sources des données : Préfectures / SDAT. Cet indicateur permet de mesurer l’efficacité des services et la qualité du service rendu à l’usager. Seront comptabilisées au numérateur les préfectures qui ont respecté les objectifs fixés pour le délai de délivrance des cartes grises au guichet et au dénominateur le nombre total de préfectures de la strate. Les objectifs de délai de délivrance des cartes grises au guichet fixés aux préfectures sont de : 15 mn pour la strate 1 ; 25 mn pour les strates 2 et 3 ; 45 mn pour la strate 4. Ces sous-indicateurs sont renseignés annuellement. La mise en place du nouveau système d’immatriculation des véhicules en 2008 entraînera une réduction des déplacements des usagers en préfecture et facilitera ainsi le respect par les services des objectifs fixés en matière de délais d’attente. * Les chiffres communiqués ne prennent pas en compte Paris car la mission de délivrance des titres relève dans ce département de la compétence du préfet de police. Or, les crédits de la préfecture de police ne sont pas dans le périmètre du programme Administration territoriale. Toutefois, afin de disposer à un moment donné de chiffres nationaux, le nécessaire sera fait pour que les résultats de la capitale soient affichés dans le rapport annuel de performances du programme Administration territoriale.
 
@@ -600,7 +581,6 @@ En vertu de l’article 72 de la Constitution, « le représentant de l’Etat, 
 - le taux de contrôle des actes prioritaires reçus par la préfecture, qui permet de mesurer la capacité du préfet à assumer sa mission de contrôle en fonction d’une stratégie qu’il aura préalablement arrêtée. En effet, par circulaire du 17 janvier 2006, le ministre d’Etat, ministre de l’intérieur et de l’aménagement du territoire a demandé aux préfets de se doter d’une véritable stratégie locale de contrôle leur permettant de mieux affirmer l’autorité de l’Etat face à ses interlocuteurs. Cette stratégie prend la forme d’un programme annuel de contrôle établissant des critères de priorité et déterminant les catégories d’actes les plus sensibles faisant l’objet d’un contrôle approfondi. Les actes pris en compte sont les actes de commande publique, les actes de la fonction publique territoriale, les actes d’urbanisme et les décisions de police. Si la valeur-cible est à terme de 100%, des valeurs intermédiaires ont été définies.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale Programme n° 108 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 - le taux d’actes retirés ou réformés après une intervention de la préfecture.
 
@@ -641,7 +621,6 @@ Précisions méthodologiques Source de données : Préfectures / SDAT Mode de ca
 Précisions méthodologiques Source de données : Préfectures / SDAT
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 108 Administration territoriale 29 -->
 
 Mode de calcul : sont comptabilisés au numérateur les actes budgétaires réformés après une quelconque intervention de la préfecture (sous forme de consultations téléphoniques, messages électroniques ou lettres d’observations ayant ou non valeur de recours gracieux) et au dénominateur tous les actes budgétaires et comptes administratifs non-conformes au regard des dispositions du CGCT (art. L1612-1 à L1612-20) ainsi que ceux non-conformes au regard du contrôle de légalité. Cet indicateur permet de mesurer l’efficacité des services préfectoraux en charge du contrôle budgétaire pour obtenir la régularisation par la collectivité ou l’établissement public d’un acte non-conforme avant toute saisine de la chambre régionale des comptes ou du tribunal administratif (phase pré-contentieuse). OBJECTIF n° 4 : Moderniser le contrôle de légalité (du point de vue du citoyen)
 
@@ -658,7 +637,6 @@ La modernisation du contrôle de légalité revêt un enjeu fort. Elle se concr�
 Précisions méthodologiques : Cet indicateur mesure la part des actes des collectivités territoriales reçus par les préfectures et sous-préfectures télétransmis via l’application ACTES. Cette application sera déployée progressivement sur l’ensemble du territoire. C’est pourquoi, pour éclairer les données renseignées dans cet indicateur, sera communiqué en commentaires le nombre de collectivités raccordées à l’application.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale Programme n° 108 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n°5 : Optimiser l’efficience de la fonction animation (du point de vue du contribuable)
 
@@ -697,12 +675,10 @@ Précisions méthodologiques : Sources des données : Préfectures / SDAT. Cet i
 Précisions méthodologiques
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 108 Administration territoriale 31 -->
 
 Source de données : Préfectures / SDAT Le résultat national est une moyenne des ratios des départements (coût du téléphone / nombre d’agents). La valeur-cible affichée en 2007 correspond à une réduction de 10% du ratio par rapport à sa valeur 2004.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -743,7 +719,6 @@ Source de données : Préfectures / SDAT Le résultat national est une moyenne d
 Le programme « Administration territoriale » comprend 30 228 ETPT, dont 560 hauts fonctionnaires, 24 464 personnels administratifs et 5 204 personnels techniques. La répartition des personnels administratifs et techniques entre les catégories A, B et C et les agents non titulaires (« divers ») est la suivante au 30 juin 2006 :
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 33 -->
 
 Personnels administratifs Personnels techniques
 
@@ -864,7 +839,6 @@ Prévisions des départs à la retraite (y compris CFA)  des personnels des pré
 Après un pic en 2003 lié à la mise en œuvre de la réforme des retraites, le nombre de départs annuels pour 2004 est redescendu au niveau des années 2001 et 2002. Depuis, on constate une nette tendance à la hausse qui devrait se confirmer dans les prochaines années, pour atteindre une augmentation de près de 70% du nombre de départs d’ici à 2010. Ce phénomène s’accentuera pour des raisons démographiques à compter de 2010. Indépendamment des 32 transferts d’emplois au bénéfice d’autres programmes à compter du 1er janvier 2007, dont 15 vers le programme 112 « Aménagement du territoire » s’agissant d’agents assurant des missions de développement économique pour le compte de la délégation interministérielle à l’aménagement et à la compétitivité des territoires et 17 au bénéfice du programme 122 « Concours spécifiques et administration », dans le cadre du rattachement sur ce programme du pôle interrégional d’appui au contrôle de légalité (PIACL) de Lyon, 1 445 sorties sont prévues en 2007 qui se décomposent de la manière suivante :
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - 1 100 départs pour les personnels administratifs dont 400 sont motivés par des mutations entre programmes, 400 par des départs à la retraite, des congés de fin d’activité ou des cessations progressives d’activité, 250 par des détachements et 50 par des démissions, décès et radiations ;
 
@@ -887,7 +861,6 @@ Le GVT positif est estimé à 1,29 %, ce qui représente une progression de la m
 Le PLF 2007 a été construit avec l’hypothèse d’une valeur du point de la fonction publique de 53,9795 au 1er janvier 2007 puis de 54,2494 € au 1er février 2007. La valeur moyenne du point en 2007 est ainsi en progression de 0,71 % par rapport à la moyenne annuelle de la valeur du point 2006. En outre, il est prévu l’attribution uniforme d’un point au 1er novembre 2006. L’incidence de ces évolutions est chiffrée, hors CAS pensions, à 7,70 M€ sur 2007. L’impact de la hausse de cotisation employeur au Fonds national d’aide au logement (soit un taux de 0,3%) se monte à 1,44 M€. Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 316,47 M€, exclusivement au titre des fonctionnaires civils (taux 51,05% dont 0,31% pour les allocations temporaires d’invalidité).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 35 -->
 
 ## PRINCIPALES MESURES CATÉGORIELLES
 
@@ -947,7 +920,6 @@ La ventilation par action des ETPT inscrits au programme « Administration terri
 - Standard.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Enfin, l'action n°5, relative au soutien et à l'animation du réseau, ne concerne que les personnels affectés à la sous-direction de l'administration territoriale en charge de l'animation du réseau des préfectures au regard de la performance et de l'exécution budgétaire.
 
@@ -986,7 +958,6 @@ Le calendrier prévisionnel de réalisation est le suivant :
 - 1er semestre 2008 : déploiement du nouveau système à l’ensemble du territoire.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 37 -->
 
 ## Le passeport électronique (20,53 M€ en AE et 13,13 M€ en CP)
 
@@ -1006,7 +977,6 @@ Pour des raisons de souplesse de fonctionnement, il a été décidé de confier 
 Le projet de protection de l’identité concerne les futures générations de passeports biométriques et de cartes nationales d’identité électroniques que la France délivrera à compter du 28 juin 2009, date d’entrée en vigueur de la deuxième phase du règlement européen du 13 décembre 2004. Il vise à établir une procédure de délivrance commune aux passeports et à la CNI, à doter cette dernière des mêmes caractéristiques biométriques que le passeport (document de voyage) et à offrir un outil d’identification et de signature électronique. L’obligation de délivrer les futurs passeports biométriques et cartes nationales d’identité électroniques au plus tard en juin 2009 suppose la validation en 2006 du montage juridique et financier du projet et la conduite d’un certain nombre d’études. L’une des hypothèses envisagées étant la conclusion d’un partenariat public-privé (solution retenue par le CIACT en octobre 2005), une évaluation préalable est lancée ; elle devrait s’achever fin 2006. Par ailleurs, dès que le projet de loi aura été validé, la CNIL pourra en être saisie ainsi que le Conseil d’Etat. Pour répondre aux exigences du calendrier, l’année 2007 devrait voir le recours à une assistance au pilotage et, si l’option retenue à ce jour de recourir à un partenariat public privé (PPP) est confirmée par l’évaluation préalable, le lancement des appels d’offres correspondants.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Le coût 2007 est estimé à 2,5 M€ en AE et 1 M€ en CP. Ces crédits, ouverts sur l’action 2 du programme « Administration territoriale », couvrent une partie du marché d’assistance au pilotage dont la durée prévue est de 4 ans.
 
@@ -1039,12 +1009,10 @@ Le programme « Administration territoriale » regroupe les dépenses de fonctio
 Au PLF 2007, une évolution significative de la répartition des crédits hors titre 2 est à noter entre les actions de politique (actions 1 à 4) et l’action 5. L’augmentation sensible du poids de l’action 5 s'explique par la modification de son objet, traduite par son changement de libellé. De « Animation du réseau des préfectures » au PLF 2006, elle devient « Soutien et animation du réseau des préfectures » au PLF 2007. Ainsi, outre l'animation et le pilotage des préfectures assurée par la sous-direction de l'administration territoriale, l’action 5 a désormais vocation à constituer l'action de soutien du programme, sur laquelle sont imputées les dépenses indivises engagées par les préfectures.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 39 -->
 
 Cette évolution a été décidée à des fins de simplification de la gestion courante, l’éclatement au fil de l’eau des commandes et des factures de dépenses indivises étant un travail considérable, fastidieux et sans grande valeur ajoutée pour l’analyse finale du coût complet des politiques menées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1082,7 +1050,6 @@ Les crédits de fonctionnement de l'action n°1, qui atteignent 8,36 M€ en aut
 Les dépenses d'investissement de l'action n°1, qui s'élèvent à 0,35 M€ en autorisations d'engagement et 0,30 M€ en crédits de paiement, concernent exclusivement les dépenses informatiques liées aux opérations d'équipement radioélectrique des salles opérationnelles des préfectures.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 41 -->
 
 <!-- tableau id=p041-t151 pages=41 -->
 - **Titre** : ACTION n° 02 : Garantie de l’identité et de la nationalité, délivrance de titres
@@ -1122,7 +1089,6 @@ Les crédits de fonctionnement courant de l’action 2 relative à la garantie d
 - 69 848 passeports d'urgence délivrés, au coût unitaire de 4,61 €, soit une dépense de 322 000 €. La diminution sensible, par rapport à 2006, des crédits relatifs aux passeports est liée au choix d’une production centralisée du passeport électronique assurée par l'Imprimerie Nationale. Cette dépense est désormais exécutée à l’échelon central. Seule la production des passeports d’urgence reste à la charge des préfectures.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Enfin, il convient d’ajouter à ces dépenses celles relatives à la production du recueil des actes administratifs (47 574 €), aux autres publications administratives hors CERFA (953 618 €), aux autres imprimés (875 046 €) et aux dépenses d’acheminement sécurisé (1 095 875 €). Au total, l’activité de délivrance des titres représente, pour les préfectures, une dépense de 10 054 508 €.
 
@@ -1159,7 +1125,6 @@ L’action 2 porte les crédits d’investissement des grands projets transversa
 L’action n°3 « Contrôle de légalité et conseil aux collectivités territoriales » retrace les activités de contrôle et de conseil exercées par les préfectures et les sous-préfectures. La ventilation opérée à partir de l’outil ANAPREF conduit à rattacher 4 037 ETPT à cette action, dont 75 ETPT de hauts fonctionnaires (corps préfectoral), 3 264 ETPT de personnels administratifs et 698 ETPT de personnels techniques.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 43 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1195,7 +1160,6 @@ L’action n°4 « Pilotage territorial des politiques gouvernementales » conce
 Les crédits de fonctionnement de l’action 4, soit 19,74 M€ d’autorisations d’engagement et 17,45 M€ de crédits de paiement, se répartissent principalement entre le fonctionnement courant et les dépenses d’exploitation et de maintenance immobilière. L’action 4 recouvre aussi les crédits informatiques liés aux applications nationales servant au pilotage des préfectures et aux systèmes d’information territoriaux (SIT), qui sont des extranets destinés à faciliter le travail entre les préfectures et les autres services de l’Etat (0,33 M€)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 La baisse des crédits par rapport au projet annuel de performance pour 2006 (142,04 M€ en autorisations d'engagement et 109,89 M€ en crédits de paiement) tient à la modification de l'objet de l'action 5, expliquée dans la partie relative aux coûts transversaux. ACTION n° 05 : Soutien et animation du réseau des préfectures
 
@@ -1231,7 +1195,6 @@ Les crédits de fonctionnement de l’action 5 relative au soutien et à l’ani
 - les dépenses indivises engagées par les préfectures en matière de fonctionnement courant, d'exploitation et de maintenance immobilière à hauteur de 160,98 M€ en AE et 141,92 M€ en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 45 -->
 
 ## DÉPENSES D’INFORMATIQUE
 
@@ -1282,7 +1245,6 @@ La décomposition qui précède indique la catégorisation d’opérations nouve
 Sur le titre 5, aucune dépense relevant du domaine informatique n’est prévue au PLF 2007 : d’une part, les crédits inscrits au PLF 2006 pour l’équipement des salles opérationnelles des préfectures (0,2 M€ en AE et CP) ont été transférés sur l’action 1 « Coordination de la sécurité des personnes et des biens » ; d’autre part, le logiciel de gestion de crise SYNERGI ayant été lancé en 2006, les crédits inscrits au PLF 2007 concernent désormais la maintenance de l’application (dépenses de fonctionnement).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p046-t185 pages=46 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -1293,7 +1255,6 @@ Sur le titre 5, aucune dépense relevant du domaine informatique n’est prévue
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 108 Administration territoriale 47 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1356,7 +1317,6 @@ L’INTÉRIEUR
 L’INTÉRIEUR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale Programme n° 108 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p048-t147 pages=48 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1401,12 +1361,10 @@ Les crédits de l’action « Soutien et animation du réseau des préfectures �
 Le ministère de l’intérieur et de l’aménagement du territoire est doté d’un programme de soutien, intitulé « Conduite et pilotage des politiques de l’intérieur » (CPPI). Ce programme regroupe les fonctions transversales de soutien, c’est-à-dire celles exercées au bénéfice d’au moins deux programmes.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 108 Administration territoriale 49 -->
 
 Le programme « Administration territoriale » bénéficie de deux reversements spécifiques relatifs aux systèmes d’information et aux dépenses de contentieux.  Il reçoit, en plus, sa part des autres crédits du programme CPPI reversés au prorata de ses effectifs. Pour mémoire, le programme « Administration territoriale » exerce des fonctions de soutien à l’égard d’autres programmes qui ne donnent pas lieu à déversement compte tenu des montants en jeu (gestion des comités départementaux d’action sociale, réalisation des mandatements par les bureaux des finances de l’Etat…) Reversements de l’action de soutien du programme « Police nationale » A la marge, l’action « Commandement, ressources humaines et logistique » du programme « Police nationale » exerce des fonctions de soutien pour l’ensemble du ministère, en matière d’action sociale. Le programme « Administration territoriale » en bénéficie pour la part qui lui revient, déterminée au prorata des ETPT du programme.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2007 Vie politique, cultuelle et associative Programme n° 232 51 -->
 
 ## PROGRAMME 232
 
@@ -1426,7 +1384,6 @@ Le programme « Administration territoriale » bénéficie de deux reversements 
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Vie politique, cultuelle et associative Programme n° 232 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1459,7 +1416,6 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 - INDICATEUR 4.1 : Taux de demandes traitées en moins de six mois
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 232 Vie politique, cultuelle et associative 53 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -1492,7 +1448,6 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Vie politique, cultuelle et associative Programme n° 232 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1523,7 +1478,6 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 232 Vie politique, cultuelle et associative 55 -->
 
 <!-- tableau id=p055-t237 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1545,7 +1499,6 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1575,7 +1528,6 @@ Action n°04 (10,22%)
 Action n°05 (0,48%)
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 232 Vie politique, cultuelle et associative 57 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1606,7 +1558,6 @@ ACTION n° 04 : Cultes
 ACTION n° 05 : Vie associative et soutien
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -1631,7 +1582,6 @@ L’organisation des élections associe un grand nombre d’acteurs, sous l’au
 - des frais de fonctionnement des commissions électorales, - la conception, la mise en place et la maintenance du système de centralisation de l’ensemble des résultats lors des soirées électorales.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 232 Vie politique, cultuelle et associative 59 -->
 
 ## ACTION n° 03 Commission nationale des comptes de campagne et des financements politiques
 
@@ -1660,7 +1610,6 @@ Il s’agit des activités des services centraux du ministère de l’intérieur
 Il s’agit de l’ensemble des moyens mobilisés pour la réalisation du programme.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1695,7 +1644,6 @@ Pour chaque élection politique, l’Etat prend en charge les frais relatifs à 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 232 Vie politique, cultuelle et associative 61 -->
 
 Précisions méthodologiques : Dès lors qu’un type d’élection n’est pas prévu pour 2007, il n’y a pas de prévision pour cet indicateur. Toutefois, si un scrutin inopiné devait intervenir, la valeur-cible correspondante serait affichée dans le rapport annuel de performance. Aucune cible n’est indiquée dans la mesure où l’indicateur peut varier fortement en fonction du nombre de candidats. Sources des données : ministère de l’intérieur et de l’aménagement du territoire (secrétariat général - direction de la modernisation et de l’action territoriale - sous-direction des affaires politiques et de la vie associative - bureau des élections et des études politiques). Commentaire : le coût moyen de l’élection par électeur inscrit doit se comparer pour un même type d’élection. Ainsi, le coût moyen de l’élection cantonale de 2004 par électeur est à comparer avec celui de l’élection de 2001, soit 2,94 € / électeur inscrit. Précautions d’interprétation : Lors d’un changement de mode de scrutin, le nombre de candidats ou le nombre de listes peuvent provoquer une augmentation ou une diminution mécanique du coût. Chaque scrutin doit donc faire l’objet d’une analyse complète des facteurs de coûts internes et externes aux services. OBJECTIF n° 3 :  Réduire les délais de publication après analyse des éléments d’information sur le respect des obligations légales faites, en matière comptable, aux partis et groupements politiques (du point de vue de l’usager)
 
@@ -1712,7 +1660,6 @@ En 2006, les comptes de l’exercice 2004 déposés au 30 juin 2005 ont été tr
 Précisions méthodologiques : Le délai est mesuré en prenant en compte la transmission officielle des documents à publier (et non le bon à tirer définitif). A noter que l’objectif de 7 mois correspond à la transmission à la Direction des Journaux Officiels avant fin janvier 2007 des comptes des partis politiques de l’exercice 2005 reçus au 30 juin 2006. Source des données : Commission nationale des comptes de campagne et des financements politiques.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n° 4 : Réduire les délais d’instruction des demandes de reconnaissance d’utilité publique des associations et fondations (du point de vue de l’usager)
 
@@ -1729,7 +1676,6 @@ La reconnaissance d’utilité publique est accordée, par décret en Conseil d�
 Précisions méthodologiques : Source des données : ministère de l’intérieur et de l’aménagement du territoire (secrétariat général - direction de la modernisation et de l’action territoriale - sous-direction des affaires politiques et de la vie associative - bureau des groupements et associations).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 63 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1768,7 +1714,6 @@ Précisions méthodologiques : Source des données : ministère de l’intérieu
 Remarque méthodologique : la ventilation des crédits par catégorie d’emploi, telle que figurant au tableau ci-dessus, exclut les indemnités versées à l’occasion des élections politiques (45 440 000€). Les effets de structure (pyramides des âges en administration centrale, hypothèses de sorties et d’entrées, etc.) et les éléments transversaux de la politique de ressources humaines du ministère (réformes statutaires concernant les personnels d’administration centrale, enveloppes catégorielles et indemnitaires globales obtenues) sont décrits dans le programme « Conduite et pilotage des politiques de l’intérieur ». Le programme comprend 1 485 ETPT, au coût moyen indiciaire et indemnitaire hors charges sociales de 24 005€.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Près de 95% des effectifs du programme, soit 1 409 ETPT, sont des ministres du culte exerçant dans les départements d’Alsace et de Moselle. Cette catégorie d’emplois très spécifique est concentrée uniquement sur le programme « Vie politique, cultuelle et associative ».
 
@@ -1791,7 +1736,6 @@ L’évolution de carrière des ministres du culte en Alsace et Moselle est spé
 Le PLF 2007 a été construit avec l’hypothèse d’une valeur du point de la fonction publique de 53,9795 au 1er janvier 2007 puis de 54,2494 € au 1er février 2007. La valeur moyenne du point en 2007 est ainsi en progression de 0,71 % par rapport à la moyenne annuelle de la valeur du point 2006. En outre, il est prévu l’attribution uniforme d’un point au 1er novembre 2006. L’incidence de ces évolutions est chiffrée, hors CAS pensions, à 381 000 € sur 2007. Par ailleurs, l’impact de la hausse de cotisation employeur au fonds national d’aide au logement (soit un taux de 0,3%) se monte à 72 000 €. Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 2 099 000 € pour les hauts fonctionnaires et les personnels administratifs et techniques. Le taux appliqué est le taux de contribution des fonctionnaires civils, soit 51,05% dont 0,31% pour les allocations temporaires d’invalidité. Les pensions des ministres du culte sont traitées dans un dispositif spécifique, auquel le MIAT contribue à hauteur de 13 700 000 €.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 65 -->
 
 ## PRINCIPALES MESURES CATÉGORIELLES
 
@@ -1819,7 +1763,6 @@ Une enveloppe globale de 52 600 € est prévue pour le programme au titre des m
 Les prestations sociales (congés de fin d’activité, congés longue durée, accidents du travail, accidents de service, indemnités chômage, remboursement domicile-travail, capital-décès, ...), et allocations diverses (subvention individuelle aux séjours d’enfants, allocations aux parents d’enfants handicapés, secours, …) s’élèvent, pour le programme, à 753 000 €. Leur versement s’inscrit dans le cadre de la réglementation interministérielle en vigueur et de la politique d’action sociale portée par la direction des ressources humaines et la direction de l’administration de la police nationale du ministère de l’intérieur et de l’aménagement du territoire.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1849,7 +1792,6 @@ Le montant global des crédits inscrits en loi de finances au titre de l'aide pu
 - Les règles de répartition La répartition de cette première fraction de l'aide publique entre les partis bénéficiaires s'effectue proportionnellement au nombre des suffrages obtenus au premier tour des élections législatives de référence par les candidats s’y rattachant. L’Assemblée nationale ayant été renouvelée en juin 2002, la répartition de la première fraction est actuellement déterminée par les candidatures enregistrées lors de ce scrutin. Par ailleurs, la loi n° 2000-493 du 6 juin 2000, tendant à favoriser l'égal accès des femmes et des hommes aux mandats électoraux et aux fonctions électives, limite le montant de l’aide publique attribuée aux formations politiques méconnaissant l’obligation de parité des candidatures (art. 9-1 de la loi du 11 mars 1988). Lorsque, pour un parti, l’écart entre le nombre de candidats de chaque sexe dépasse 2% du nombre total de ces candidats, le montant de la première fraction qui lui est attribué est diminué d’un pourcentage égal à la moitié de cet écart. Cette diminution n’est pas applicable aux partis ou groupements politiques ayant présenté des candidats exclusivement outre-mer, lorsque l’écart entre le nombre de candidats de chaque sexe qui s’y sont rattachés n’est pas supérieur à un. A l’issue du scrutin 2002, 62 partis remplissent les conditions de versement de la première fraction de l’aide publique, dont 31 de métropole et 31 outre-mer. L’Union pour un Mouvement populaire, arrivée en tête lors des élections législatives des 9 et 16 juin 2002, perçoit à ce titre le montant le plus important, qui est, pour 2006 de 9.784.618,62€. Elle est suivie par l’Association Parti socialiste, PRG et apparentés, qui a perçu pour 2006 9.055.378,13€. Le montant le plus faible, 1,63 €, est perçu par le parti « Metz pour tous », qui a présenté un candidat outre-mer qui n’a recueilli qu’une seule voix. La seconde fraction de l’aide publique - Les règles d’éligibilité La seconde fraction est réservée aux partis et groupements politiques bénéficiaires de la première fraction.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 67 -->
 
 - Les règles de répartition Le montant de cette seconde fraction est réparti chaque année entre les partis bénéficiaires proportionnellement au nombre de députés et de sénateurs qui ont déclaré au bureau de leur assemblée, au cours du mois de novembre de l’année précédente, y être inscrits ou s'y rattacher. Pour 2006, le montant le plus élevé au titre de la seconde fraction est attribué à l’Union pour un Mouvement populaire (22 389 079,63€), à laquelle se sont rattachés 353 députés et 153 sénateurs. Le montant le plus faible revient aux six partis auxquels ne se rattachent qu’un seul parlementaire : il est de 44.247,19 €.
 
@@ -1869,7 +1811,6 @@ Le montant inscrit en loi de finances au titre de l’aide publique de l’Etat 
 Cette action ne compte pas d’effectifs, la masse salariale du programme, hors commission nationale des comptes de campagne et des financements politiques et hors cultes étant regroupée sur l’action 5 « Vie associative et soutien ». 45 440 000€ sont néanmoins inscrits sur le titre 2 dans cette action. Il s’agit du montant prévisionnel des indemnités versées dans le cadre de la préparation et du déroulement des opérations électorales.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p068-t152 pages=68 -->
 - **Titre** : La somme de 45 440 000 € se décompose comme suit entre les différents types de scrutins de l’année 2007 : Répartition des crédits Titre 2 (en M€)
@@ -1906,7 +1847,6 @@ Les dépenses de fonctionnement concernent les élections présidentielle et lé
 - une hausse potentielle des dépenses postales liée, outre l’impact du nombre de candidats, à l’ouverture à la concurrence précitée, en vigueur depuis le 1er janvier 2006. Une partie des engagements juridiques, pour un montant de 56 M€, sera constatée au-delà de 2007, notamment les remboursements forfaitaires des candidats aux législatives, du fait des délais impartis à la Commission nationale des comptes de campagne et des financements politiques pour se prononcer sur les comptes de campagne des candidats (6 mois pour les scrutins non contestés).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 69 -->
 
 <!-- tableau id=p069-t139 pages=69 -->
 - **Titre** : Les autorisations d’engagement sont réparties comme suit entre les différents types de scrutins :
@@ -1955,7 +1895,6 @@ Aucune dépense d’investissement n’est prévue pour l’année 2007.
 24 450 000 € d’AE et de CP sont prévus en titre 6 et seront consacrés à des transferts aux communes et établissements de coopération intercommunale. 12 000 000 € d’AE et de CP seront transférés aux communes pour l’organisation des élections présidentielles, pour la tenue des bureaux de vote. Il s’agit des frais d’assemblée électorale. Le même montant est prévu pour les frais d’assemblée électorale des élections législatives. 200 000 € sont également  programmés à ce titre pour les élections partielles. Enfin, 250 000 € sont inscrits au titre des dépenses communes (machines à voter, vote électronique)
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p070-t151 pages=70 -->
 - **Titre** : ACTION n° 03 : Commission nationale des comptes de campagne et des financements politiques
@@ -1994,7 +1933,6 @@ ETPT pour un coût unitaire par agent de 2 742,65 € - charges liées aux élec
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 71 -->
 
 ## VENTILATION DES EFFECTIFS
 
@@ -2044,7 +1982,6 @@ Les crédits d’investissement immobilier de l’action cultes s’élèvent à
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## VENTILATION DES EFFECTIFS
 
@@ -2067,7 +2004,6 @@ Les crédits de titre 3 de l’action 5 « vie associative et soutien » (0,4 M�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 232 Vie politique, cultuelle et associative 73 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2126,7 +2062,6 @@ L’INTÉRIEUR
 L’INTÉRIEUR
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p074-t171 pages=74 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2167,7 +2102,6 @@ Seuls les crédits inscrits sur l’action « Vie associative et soutien » repr
 Le ministère de l’intérieur et de l’aménagement du territoire est doté d’un programme de soutien, intitulé « Conduite et pilotage des politiques de l’intérieur » (CPPI).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 232 Vie politique, cultuelle et associative 75 -->
 
 Ce programme regroupe les fonctions de soutien transversales, c’est-à-dire exercées au bénéfice d’au moins deux programmes. Le programme « Vie politique, cultuelle et associative » ne bénéficie d’aucun reversement spécifique. Il reçoit en revanche sa part des crédits du programme CPPI reversés au prorata des ETPT de chaque programme, à l’exception des effectifs des cultes.
 
@@ -2176,7 +2110,6 @@ Ce programme regroupe les fonctions de soutien transversales, c’est-à-dire ex
 A la marge, l’action « Commandement, ressources humaines et logistique » du programme « Police nationale » exerce des fonctions de soutien pour l’ensemble du ministère, en matière d’action sociale. Le programme « Vie politique, cultuelle et associative » en bénéficie pour la part qui lui revient, déterminée au prorata des ETPT du programme.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques de l’intérieur Programme n° 216 77 -->
 
 ## PROGRAMME 216
 
@@ -2197,7 +2130,6 @@ A la marge, l’action « Commandement, ressources humaines et logistique » du 
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conduite et pilotage des politiques de l’intérieur Programme n° 216 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2226,7 +2158,6 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 - INDICATEUR 2.1 : Respect des échéances de livraison des études et des applications - INDICATEUR 2.2 : Nombre d’heures d’indisponibilité
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 79 -->
 
 ## OBJECTIF 3 : Améliorer l’adaptation des processus d’affectation aux besoins des autorités d’emploi en recherchant la meilleure adéquation profil/poste
 
@@ -2241,7 +2172,6 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 - INDICATEUR 5.1 : Taux de règlement amiable
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conduite et pilotage des politiques de l’intérieur Programme n° 216 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -2278,7 +2208,6 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques de l’intérieur CRÉDITS DU PROGRAMME Programme n° 216 81 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2313,7 +2242,6 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conduite et pilotage des politiques de l’intérieur Programme n° 216 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p082-t237 pages=82 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2339,7 +2267,6 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 216 Conduite et pilotage des politiques de l’intérieur 83 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2375,7 +2302,6 @@ Action n°06 (15,93%)
 Action n°07 (3,29%)
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conduite et pilotage des politiques de l’intérieur Programme n° 216 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2396,7 +2322,6 @@ ACTION n° 06 : Conseil juridique et traitement du contentieux
 ACTION n° 07 : Libertés publiques
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 216 Conduite et pilotage des politiques de l’intérieur 85 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -2421,7 +2346,6 @@ L’action 4 « Fonction soutien de gestion des ressources humaines » concerne 
 gestion administrative et statutaire des personnels ; développement de la gestion prévisionnelle des effectifs, des emplois et des compétences (GPEEC) ; élaboration et suivi des réformes statutaires (fusion des corps, plan de requalification des personnels) ; coordination des ressources humaines pour le compte des responsables de programme (hors police nationale). La direction des ressources humaines assure le suivi des plafonds d’emplois et de la masse salariale ; elle procède en liaison avec la direction de l’évaluation de la performance, et des affaires financières et immobilières, au calcul de la budgétisation des dépenses de personnel.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Conduite et pilotage des politiques de l’intérieur Programme n° 216 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 05 Affaires financières et immobilières
 
@@ -2454,7 +2378,6 @@ L’action 7 « Libertés publiques » concerne l’activité d’élaboration d
 - la sous-direction de la circulation et de la sécurité routières.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 87 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2479,7 +2402,6 @@ Au sein du ministère de l’intérieur et de l’aménagement du territoire (MI
 Cet indicateur porte sur le respect des engagements pris quant aux principales échéances du cycle de développement des applications pour lesquelles la DSIC est maître d’œuvre (en excluant les versions uniquement correctives et petites maintenances évolutives). Le taux de respect des échéances de l’année est le nombre d’échéances livrées dans l’année et respectées à 10% près par rapport à la planification initiale, rapporté au nombre total d’échéances livrées dans l’année. Une échéance est considérée comme planifiée lorsqu’un accord est intervenu et a été formalisé via un contrat d’affaire entre la direction « cliente » et la DSIC.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 L’indicateur constate le respect des dates prévues pour la phase de lancement (jalon J1, délivrant au « client » les éléments de programmation fiables), la mise en exploitation de la phase pilote du projet (jalon J3) et la fin du projet (jalon J5 : fin du déploiement et généralisation à l’ensemble des utilisateurs). Ces deux dernières échéances sont indiquées dans le plan projet qui formalise le contrat passé entre la direction « cliente » et la DSIC. La livraison du plan projet en réponse au cahier des charges de la direction métier correspond au jalon 1 (J1) du projet. L’indicateur se calcule en rapportant le nombre de jalons (J1, J3, J5) respectés dans l’année à 10% près au nombre de jalons (J1, J3, J5) livrés dans l’année.
 
@@ -2511,7 +2433,6 @@ Précisions méthodologiques : Numérateur : nombre d’échéances livrées dan
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 89 -->
 
 ## OBJECTIF n°3 : Améliorer l’adaptation des processus d’affectation aux besoins des autorités d’emploi en recherchant la meilleure adéquation profil/poste (du point de vue de l’usager et du contribuable)
 
@@ -2544,7 +2465,6 @@ Précisions méthodologiques : Numérateur : nombre d’agents formés pour une 
 Précisions méthodologiques Source de données : DRH Mode de calcul : Numérateur : nombre d’autorités d’emploi dont la demande en personnel (exprimée par le solde des entrées / sorties) a été satisfaite Dénominateur : nombre total d’autorités d’emploi.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n°4 : Améliorer la gestion immobilière du ministère (du point de vue de l’usager et du contribuable)
 
@@ -2583,7 +2503,6 @@ Précisions méthodologiques : L’indicateur rapporte le nombre de livraisons e
 Ces chiffres tiennent compte d’un phasage des opérations pour les préfectures de Lille et d’Avignon dans lesquelles les études ont été intégralement réalisées en première phase.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 91 -->
 
 Précisions méthodologiques : Pour l’immobilier de la police nationale, les chiffres intégrés dans le PAP 2006 étaient fondés sur les mises en chantier (AE mises en place). Il est apparu plus pertinent pour juger des résultats d’une année de se fonder sur le coût réel des opérations livrées dans l’année (constructions neuves ou extensions). Partant de la valeur 2004, la prévision 2005 a été calculée avec une augmentation de l’indice du coût de la construction de 4%. Le résultat définitif tient compte de l’augmentation réelle de l’indice du coût de la construction (+5,6%) et de surcoûts exceptionnels sur quelques opérations (cantonnement CRS de Furiani par exemple). Pour l’administration territoriale, l’écart entre la prévision et la réalisation 2005 est essentiellement dû au fait que la livraison d’une opération (Dunkerque) prévue initialement pour 2005 a été reportée en 2006 alors que le coût de construction au m2 de cette opération faisait baisser le ratio moyen de l’immobilier de l’administration territoriale. Sources des données : sous-direction des affaires immobilières (DEPAFI). OBJECTIF n° 5 :  Améliorer la défense juridique de l’Etat (du point de vue de l’usager)
 
@@ -2600,7 +2519,6 @@ L’évolution du mode de traitement des dossiers en matière contentieuse ou pr
 Précisions méthodologiques : Cet indicateur mesure la part des règlements amiables intervenus en nombre de dossiers sur l’année rapporté au nombre de dossiers traités. En 2005, les dossiers traités de manière amiable ont représenté quelque 82,55% des crédits dépensés au titre des refus de concours de la force publique. Il faut souligner que cette ligne a été marquée par le changement de nature des crédits qui, d’évaluatifs, sont devenus limitatifs avec l’entrée en vigueur de la LOLF le 1er janvier 2006. Les préfectures ont donc été invitées, compte tenu des moyens alloués, à ne prendre en compte au titre des transactions amiables, que les dossiers dans lesquels le principe de la responsabilité de l’Etat ne fait aucun doute. En outre, il importe que les transactions aboutissent à réduire sensiblement le montant des sommes résultant de la mise en cause de la responsabilité de l’Etat. Sources des données : DLPAJ, préfectures et SGAP
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2647,7 +2565,6 @@ Précisions méthodologiques : Cet indicateur mesure la part des règlements ami
 Le programme comprend 3 400 ETPT après transfert, répartis en sept catégories d’emplois. Les personnels administratifs (hors hauts fonctionnaires) représentent 46,5 % des effectifs. La deuxième catégorie en nombre est celle des personnels techniques (36,1 %). Son poids est en baisse de 3,4 points en raison principalement du transfert vers le programme « Administration territoriale » des réseaux sociaux du ministère (-178 ETPT techniques). Par convention, le programme « Conduite et pilotage des politiques de l’intérieur » regroupe l’ensemble des hauts fonctionnaires du ministère, à l’exception des membres du corps préfectoral en poste territorial et des hauts fonctionnaires actifs de la police. Remarque méthodologique : les données générales qui suivent portent sur l’ensemble des personnels administratifs et techniques de l’administration centrale du ministère, hors statuts police. Le programme « Conduite et pilotage des politiques de l’intérieur » regroupe environ les trois cinquièmes de ces effectifs. Effets de structure communs aux corps administratifs et techniques hors police de l’administration centrale La ventilation des personnels administratifs et techniques par catégorie statutaire est la suivante pour l’ensemble de l’administration centrale :
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 93 -->
 
 <!-- tableau id=p093-t284 pages=93 -->
 |  | Personnels administratifs | Personnels techniques |
@@ -2706,7 +2623,6 @@ Femme Homme Effets de structure propres au programme « Conduite et pilotage des
 Femme Homme
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## HYPOTHÈSES DE SORTIES
 
@@ -2764,7 +2680,6 @@ Indépendamment des 195 transferts d’emplois au bénéfice d’autres programm
 369 entrées sont prévues en 2007 qui se décomposent de la manière suivante : 190 personnels administratifs, 70 personnels techniques, 106 hauts fonctionnaires et 3 personnels actifs de la police et ouvriers d’Etat. Par ailleurs, 1 ETPT (haut-fonctionnaire de l’INSEE) est  transféré en provenance du programme 220 « Statistiques et études économiques ». Hors transferts d’emplois, le solde des entrées et sorties toutes catégories confondues aboutit à la suppression nette de 44 ETPT, dont 33 au titre de l’effort de productivité de l’administration centrale et 11 au titre de la poursuite de la réforme interministérielle des mises à disposition d’organismes tiers.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 95 -->
 
 ## AUTRES EFFETS DE STRUCTURE
 
@@ -2791,7 +2706,6 @@ L’enveloppe catégorielle prévue sur le programme vise, notamment, à finance
 Le plan pluriannuel de gestion prévisionnelle des ressources humaines, qui s’applique à l’ensemble des personnels administratifs du ministère, ainsi qu’à l’ensemble des personnels techniques gérés par la direction des ressources humaines, prestataire pour le compte de tous les responsables de programme, est présenté dans le projet annuel de performances du programme « Conduite et pilotage de l’intérieur » en raison de son caractère transversal et du rattachement à ce programme de la direction des ressources humaines, qui a conçu le plan et qui en pilote la mise en œuvre. La volonté du ministère de l’intérieur et de l’aménagement du territoire de moderniser sa gestion, de simplifier ses procédures et de contribuer activement à la réforme de l’État, s’est concrétisée par un protocole d’accord pluriannuel (2006-2010) signé le 4 juillet 2006 par le ministre d’Etat et quatre organisations syndicales (interco-CFDT, FSAMIAT-UNSA, syndicat CGT des personnels des SIC du MIAT, syndicat FO des personnels des SIC du MIAT). Ce protocole prévoit notamment les différentes mesures qui seront mises en œuvre durant une période de cinq ans au bénéfice des personnels administratifs, techniques et des systèmes d’information et de communication du ministère de l’intérieur. Le plan pluriannuel de GPRH se décline en trois parties :
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## 1) Un plan de requalification des personnels
 
@@ -2816,7 +2730,6 @@ Une enveloppe globale de 3,270 M€ est prévue pour le programme au titre des m
 - les réformes statutaires décidées par l’accord du 25 janvier 2006 sur l’amélioration des carrières dans la fonction publique à hauteur de 0,164 M€.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 97 -->
 
 <!-- tableau id=p097-t137 pages=97 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -2848,7 +2761,6 @@ Le programme « Conduite et pilotage des politiques de l’intérieur » est dot
 Le projet immobilier majeur de l’administration centrale lancé en 2006, à savoir le regroupement à Levallois-Perret, sur un site unique, de l’ensemble des services concourant à l’activité de renseignement de la police nationale, se poursuit en 2007. Il prend la forme d’une location avec option d’achat (LOA), avec un loyer annuel sur 20 ans de 15,6 M€. Dans le cadre du PLF 2006, un montant de 162,760 M€ a été ouvert en autorisations d’engagement, complétés par 10 M€ supplémentaires en autorisations d’engagement et en crédits de paiement pour permettre la location simple du site durant le montage du dossier. La LOA a été conclue durant l’été 2006. Au PLF 2007, sont inscrits les crédits destinés à couvrir l’annuité de la LOA (remboursement du capital et frais financiers), pour 14,53 M€ en AE et 15,60 M€ en CP, ainsi que les dépenses d’exploitation maintenance du bâtiment, soit 1 M€.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2898,7 +2810,6 @@ L’action « Etat-major » est dotée de 8 346 446 € d’AE et CP en crédits
 - le fonctionnement des secrétariats généraux du comité interministériel de contrôle de l’immigration et du comité interministériel de prévention de la délinquance, qui constituent des dépenses supplémentaires par rapport à la construction du projet annuel de performances 2006.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 99 -->
 
 Le premier bloc de dépenses est très variable suivant le nombre et les attributions des membres du gouvernement rattachés au ministère de l’intérieur. Le deuxième est, en revanche, stable à environ 2 M€. Le troisième traduit la dynamique de la politique de communication du ministère. A eux trois, ces blocs de dépenses rendent compte de l’utilisation de l’essentiel des crédits de fonctionnement imputés sur l’action 1 « Etat-major ».
 
@@ -2937,7 +2848,6 @@ Les crédits de fonctionnement de l’action 2 « Expertise, audit, prévision, 
 - d’une part, des dépenses relatives aux déplacements (transport, hébergement, indemnités journalières) ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - d’autre part, des dépenses de fonctionnement hors déplacements : documentation, communication, travaux d’impression, informatique, affranchissement, téléphone, mobilier, fournitures de bureau et autres matériels et prestations. Entre 40 et 50% des crédits alloués aux deux organismes sont ainsi consacrés aux dépenses liées aux déplacements. Le solde constitue leur budget de fonctionnement courant, pour un coût moyen par agent de l’ordre de 1 300 €. La subvention versée à l’INHES se monte à 5 616 950 €, soit une hausse de 266 000 € par rapport à 2006. Sur cette augmentation, 250 000 € sont des moyens nouveaux destinés au renforcement des activités de l’observatoire national de la délinquance. Les 16 000 € restants sont une mesure d’ordre liée au changement de taux de CAS pensions applicable aux opérateurs de l’Etat (passage de 33% à 39,5%). Enfin, concernant les crédits d’études, la dotation 2007 reste stable par rapport à 2006, à 855 140 € en AE et en CP.
 
@@ -2971,7 +2881,6 @@ L’action 3 « Système d’information et de communication » regroupe l’ens
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 101 -->
 
 ## DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -3004,7 +2913,6 @@ Outre la part de maintenance (11 M€), 21 M€ sont prévus pour l’acquisitio
 Outre le coût prévisible des procédures de marché et des indemnités contractuelles (3 M€ en AE = CP), ce poste regroupe différents projets de développement  et d’évolution d’applications, dont le nouveau système d’information  de ressources humaines (1 M€ en AE et 1,6 M€ en CP) et le fichier relatif à la gestion du patrimoine immobilier (1,3 M€ en AE=CP). Les autres dépenses (1,4 M€ en AE et 1,8 M€ en CP) concernent des adaptations logicielles limitées (fichiers des retraites, du suivi des formations, de l’enregistrement personnalisé du temps de travail) et des outils destinés à optimiser le contrôle de gestion.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p102-t141 pages=102 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3056,7 +2964,6 @@ Les crédits de titre 3 de l’action 4 « Fonction soutien de gestion des resso
 - les dépenses relatives aux politiques sociales dont la sous-direction de l’action sociale de la direction des ressources humaines a la responsabilité (28,21 M€ en AE et 26,21 M€ en CP), c’est-à-dire les offres de services collectifs (restauration, loisirs) et l’animation des réseaux du service social, de la médecine de prévention et des inspecteurs d’hygiène et de sécurité.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 103 -->
 
 L’action est également dotée de 1,29 M€ en AE et en CP pour le fonctionnement courant de la direction des ressources humaines et de la sous-direction du corps préfectoral et des administrateurs civils de la direction de la modernisation et de l’action territoriale, ainsi que du service des rapatriés, positionné par convention sur cette action. Le complément est destiné au financement des frais de changement de résidence et de congés bonifiés (0,67 M€). Dépenses de formation (6,71 M€ en AE et 5,17 M€ en CP)
 
@@ -3096,7 +3003,6 @@ La politique de formation (hors police) s’oriente en 2007 selon deux axes :
 En matière de politique médicale, l’objectif de 2007 sera de 54 000 visites, soit +8% par rapport à 2006 (50 000 visites).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Par ailleurs, il est prévu la poursuite du programme pluriannuel de mise à niveau des parcs automobile et informatique du réseau des assistants sociaux et du réseau des inspecteurs d’hygiène et de sécurité. Dans le domaine de la restauration collective, l’objectif 2007 est, pour les restaurants inter-administratifs, de s’appuyer sur l’expérimentation conduite dans la région Centre, de mise en œuvre d’une plate-forme régionale et de l’étendre à l’ensemble du territoire. La rubrique loisirs comprend les dépenses suivantes : subventions aux organismes gestionnaires, subventions de fonctionnement des colonies de vacances, subventions d’installation, d’aménagement, d’équipement et d’entretien des centres de vacances, budgets déconcentrés d’initiative locale. En 2007, la mise aux normes des équipements dans les centres de vacances des partenaires sera poursuivie. Enfin, l’écart de 2 M€ entre les autorisations d’engagement et les crédits de paiement s’explique par l’arrivée à échéance de la convention triennale avec l’hôpital des gardiens de la paix. Le renouvellement de cette convention nécessite sa couverture pluriannuelle.
 
@@ -3121,7 +3027,6 @@ Les crédits d’investissement de l’action 4 s’établissent pour 2007 à 1 
 500 000 € en AE et CP sont consacrés aux aides au programme immobilier des partenaires sociaux.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 105 -->
 
 <!-- tableau id=p105-t151 pages=105 -->
 - **Titre** : ACTION n° 05 : Affaires financières et immobilières
@@ -3167,7 +3072,6 @@ L’action 5 « Affaires financières et immobilières » est dotée de 64,79 M�
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## DÉPENSES D’IMMOBILIER
 
@@ -3217,7 +3121,6 @@ Beauvau (0.4M€), des travaux de rénovation engagés depuis 2 ans (0.45M€). 
 La dotation de l’action 6 est principalement relative aux dépenses liées aux contentieux relevant directement de la compétence du ministre de l'intérieur, que celles-ci soient issues d’un règlement amiable ou d’une condamnation par une juridiction. Les dépenses interviennent à la suite de l'engagement d'une responsabilité de l’Etat, soit pour faute, soit sans faute pour rupture d’égalité devant les charges publiques en cas de préjudice anormal et spécial. Le financement correspondant ne relève de l’action 6 que si le dommage entre dans le champ des compétences du ministère.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 107 -->
 
 Les principaux postes de dépenses sont :
 
@@ -3266,7 +3169,6 @@ Obligation légale et statutaire, la protection des fonctionnaires se concentre 
 - Paiement des condamnations civiles mises indûment à la charge de l’agent dans le cadre d’une procédure pénale, lorsque la victime des faits de service reprochés au fonctionnaire a omis d’appeler en garantie l’Etat (Agent judiciaire du Trésor), comme civilement responsable. Le montant inscrit au PLF 2007 est de 7,2 M€ en AE et en CP. Dans un souci d’économie, la négociation, la standardisation et le conventionnement des honoraires sont recherchés. Par ailleurs, un suivi régulier des consommations est opéré.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p108-t151 pages=108 -->
 - **Titre** : ACTION n° 07 : Libertés publiques
@@ -3306,7 +3208,6 @@ Sont intégrés dans cette action les agents de la direction des libertés publi
 Le budget prévisionnel 2006 avait prévu une forte montée en puissance des immatriculations de cyclomoteurs (+68%) en raison notamment de l'évolution concernant les cyclomoteurs d'occasion et  du nombre croissant des rééditions de titres. En fait , la reprise du stock de cyclomoteurs d’occasion n’a démarré qu’au dernier trimestre 2006, en raison d’un retard dans la mise en place des téléprocédures. L’augmentation de l’activité du service s’effectuera donc en 2007, justifiant la reconduction de la dotation de 2006, soit 0,46 M€ en AE et CP, sur la même base prévisionnelle de 335 760 titres . Enfin, les crédits de fonctionnement courant de la direction des libertés publiques et des affaires juridiques sont pratiquement reconduits, à hauteur de 415 233 €. Concernant le fonctionnement du fichier national du permis de conduire (FNPC), la création d’un compte d’affectation spéciale alimenté par le produit des infractions constatées par les radars automatiques en 2006 permet de financer le coût de fonctionnement du service à hauteur de 9 M€. Ce dispositif, reconduit en 2007, est complété par 15 M€ de crédits d’investissement destinés à la refonte du système national du permis de conduire.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 109 -->
 
 <!-- tableau id=p109-t147 pages=109 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -3317,7 +3218,6 @@ Le budget prévisionnel 2006 avait prévu une forte montée en puissance des imm
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -3333,7 +3233,6 @@ Le budget prévisionnel 2006 avait prévu une forte montée en puissance des imm
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques de l’intérieur OPÉRATEURS Programme n° 216 111 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3383,7 +3282,6 @@ Missions : Créé par le décret n° 2004-750 du 27 juillet 2004, l’institut n
 Le montant de la subvention inscrite au PLF 2006 était de 5 350 951 € , dont 187 300 € étaient consacrés à des charges nouvelles confiées à l’observatoire national de la délinquance. Pour 2007, le montant de la subvention se monte à 5 616 950 € dont 250 000 € sont destinés à financer la montée en charge des activités nouvelles de l’observatoire national de la délinquance, notamment l’enquête de victimation qu’il poursuit avec l’INSEE et l’impression de publications spécifiques et 16 000 € à compenser l’augmentation du taux de CAS pensions applicable aux opérateurs de l’Etat.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OPÉRATEURS PLF 2007 -->
 
 ## 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
@@ -3417,7 +3315,6 @@ Les indications sont issues du budget primitif pour 2006 de l’établissement a
 Au titre du PLF 2006, 15 ETPT et la masse salariale correspondante ont été transférés de l’Etat à l’établissement. Au titre du PLF 2007, la montée en puissance des travaux de l’OND nécessite la présence d’un deuxième statisticien de l’INSEE et d’un cartographe pour la publication des statistiques mensuelles de la délinquance.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 113 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3538,7 +3435,6 @@ COORDINATION DES MOYENS DE SECOURS
 COORDINATION DES MOYENS DE SECOURS
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p114-t147 pages=114 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3577,7 +3473,6 @@ COORDINATION DES MOYENS DE SECOURS
 Hormis les crédits des fonctions d’état-major qui, conformément aux recommandations du comité interministériel d’audit des programmes, ne sont pas ventilés, les autres actions du programme se déversent intégralement dans les autres programmes de politique du ministère, à savoir : « Administration territoriale » (n° 108) ; « Concours spécifiques et administration » (n° 122) « Coordination des moyens de secours » (n° 128) ; « Intervention des services opérationnels (n° 161) ; « Police nationale » (n° 176) ; « Vie politique, cultuelle et associative » (n° 232). Les programmes « Concours financiers aux communes et aux groupements de communes », « Concours financiers aux départements », « Concours financiers aux régions » de la mission « Relations avec les collectivités territoriales » ont vocation à rester centrés sur leurs fonctions de répartition des concours aux collectivités. Ces opérations ne mobilisant qu’un nombre très faible d’agents,  dans un souci de simplification et de fiabilisation de l’exercice, tous les déversements à partir de CPPI ont été concentrés sur le seul programme « Concours spécifiques et administration ».
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 115 -->
 
 Ce programme porte, en effet, l’ensemble des effectifs et des moyens de fonctionnement et d’investissement de la direction générale des collectivités locales, responsable des quatre programmes qui composent la mission. Le programme « Aménagement du territoire » n’était jusqu’alors concerné que par un déversement lié aux dépenses d’état-major. Ces dépenses ne faisant plus l’objet de ventilation, le programme « Aménagement du territoire » ne reçoit plus en 2007 de déversement en provenance de CPPI. Enfin, pour mémoire, le programme «Interventions territoriales de l’Etat », confié en gestion au secrétaire général du MIAT (direction de la modernisation et de l’action territoriale) n’est pas non plus affecté par les reversements opérés à partir des programmes du ministère.
 
@@ -3586,6 +3481,5 @@ Ce programme porte, en effet, l’ensemble des effectifs et des moyens de foncti
 Chaque fois que cela a été possible, les clés de répartition ont été affinées et fiabilisées. La plupart des crédits du programme, qu’il s’agisse de crédits de titre 2 ou d’autres titres, ont, cependant, été ventilés au prorata des effectifs (ETPT) des actions de politique des différents programmes concernés. Action « Etat-major » Comme il a été déjà indiqué, l’action « état-major » ne fait plus l’objet de ventilation. Elle reçoit, cependant, sa part d’action  sociale au prorata de ses effectifs en provenance de la police nationale et de l’action « Fonction soutien de gestion des ressources humaines » du programme CPPI. Action « Expertise, audit, prévision, études » L’action « Expertise, audit, prévision, études », a fait l’objet de la même mesure de simplification que celle concernant l’état-major à l’exception de la subvention à l’INHES - Institut national des hautes études de sécurité - (5 616 950 €). Cet établissement public exerce en effet ses missions au bénéfice des seuls programmes « Police nationale », « Intervention des services opérationnels » et « Coordination des moyens de secours ». La clef retenue (85%, 5%, 10%) vise à traduire la part respective de ces trois programmes dans l’activité de l’établissement. Action « Système d’information et de communication » (SIC) Afin de simplifier et de fiabiliser les clés de répartition tout en limitant un recours systématique à la clé par ETPT, l’imputation directe de dépenses « système d’information et de communication (SIC) » a été réalisée en fonction du montant des crédits  SIC inscrits dans chaque programme. Les programmes « Police nationale », « Administration territoriale » et « Coordination des moyens de secours » sont, en effet, dotés de crédits SIC qui peuvent servir de base à la répartition des crédits de l’action « Système d’information et de communication », principalement représentatifs, des dépenses de personnel, des frais de fonctionnement courant informatique et de développements de petites applications. La police nationale représente 79,5% des déversements opérés, l’administration territoriale 20% et la sécurité civile 0,5%. Le montant des déversements éventuels vers les autres programmes n’atteint pas un niveau suffisant pour être considéré comme significatif. Action « Fonction soutien de gestion des ressources humaines » Les prestations couvertes par l’action « Fonction soutien de gestion des ressources humaines »  s’étendant à des périmètres différents le recours à plusieurs clés de répartition est nécessaire. En matière de gestion de ressources humaines, l’action porte les crédits de titre 2 et hors titre 2 nécessaires à l’activité de la direction des ressources humaines et de la sous-direction du corps préfectoral et des administrateurs civils de la direction de la modernisation et de l’action territoriale. Ces crédits sont ventilés au prorata des effectifs (ETPT) gérés par ces deux entités dans chacune des actions de politique. Dans le domaine de la formation, la clef retenue est la même, compte tenu du périmètre de compétence de la sous-direction du recrutement et de la formation de la direction des ressources humaines. En ce qui concerne l’action sociale, la clef de ventilation est différente.  Les compétences dans ce domaine sont, en effet, partagées par politiques sociales entre les sous-directions de l’action sociale du secrétariat général et de la direction générale de la police nationale. La première, rattachée au programme CPPI, est compétente notamment en matière de loisirs et de restauration collective.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLF 2007 -->
 
 Les dépenses afférentes sont donc réparties proportionnellement à l’ensemble des effectifs (ETPT) des actions de politique. Action « Affaires financières et immobilières » 16,6 M€ relatifs à la création du pôle de renseignement sont directement rattachables à l’action « Ordre public et protection de la souveraineté » du programme « Police nationale ».  Ils font à ce titre l’objet d’une imputation directe sur ce programme. Le reste des crédits de l’action est ventilé en fonction des effectifs (ETPT) des actions de politique. La clé ETPT reste, aujourd’hui, encore beaucoup plus fiable qu’une référence aux surfaces occupées. Action « Conseil juridique et traitement du contentieux » Pour la répartition des crédits de l’action  « Conseil juridique et traitement du contentieux », une distinction a été opérée entre les crédits de contentieux et les crédits destinés à la protection des fonctionnaires. Les clés présidant aux ventilations ont été affinées en prenant en compte les données enregistrées sur le début de gestion 2006. Les premiers ont été ventilés à 85% sur l’action « Coordination de la sécurité des personnes et des biens » du programme «Administration territoriale», ce qui rend compte du poids, notamment, des indemnisations pour refus de concours de la force publique, et 15% sur les actions du programme « Police nationale ». S’agissant des dépenses liées à la protection des fonctionnaires, 92% sont imputés sur les actions du programme « Police nationale », avec une ventilation au prorata de ses effectifs (ETPT) et 8% vers le programme « Administration territoriale » au prorata des effectifs (ETPT) des actions de politique. Action « Libertés publiques » Enfin, pour les crédits de l’action  « Libertés publiques », la clef retenue est celle des effectifs (ETPT) de chaque action de politique.

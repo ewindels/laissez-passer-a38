@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # PROJET DE LOI DE FINANCES POUR 2009
 
@@ -91,7 +90,6 @@ Version du 06/10/2008 à 18:54:26
 # Les innovations du PLF 2009
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2009 Les innovations du PLF 2009 Voies et Moyens I 5 -->
 
 Le document Voies et Moyens tome I présente deux innovations majeures dans le cadre du présent PLF : la mise en place d’une nouvelle nomenclature des recettes et la présentation d’un document rénové, afin d’accroître la lisibilité et la quantité des informations disponibles.
 
@@ -124,7 +122,6 @@ Par ailleurs, cette année, le fascicule Voies et Moyens tome I présente des in
 -Un effort de pédagogie a été entrepris dans la présentation des recettes non fiscales afin d’expliquer précisément le contenu de chacune des lignes, et ce d’autant plus que la nomenclature des recettes non fiscales a été profondément remaniée.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Les innovations du PLF 2009 Voies et Moyens I PLF 2009 -->
 
 -Les taxes affectées font à présent l’objet d’une présentation plus claire, comportant à la fois des tableaux de synthèse et des classifications par sous-secteurs.
 
@@ -141,7 +138,6 @@ Par ailleurs, cette année, le fascicule Voies et Moyens tome I présente des in
 # Évaluation des recettes du budget général
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 MÉTHODE GÉNÉRALE D'ÉVALUATION DES RECETTES Voies et Moyens I Évaluation des recettes du budget général 9 -->
 
 ### MÉTHODE GÉNÉRALE D'ÉVALUATION DES RECETTES
 
@@ -181,7 +177,6 @@ L’évolution prévisionnelle des recettes 2009 par rapport aux estimations ré
 Il s’agit d’une estimation de l’évolution liée à la dynamique naturelle de l’assiette de l’impôt, c’est-à-dire sa progression “ économique ”. Dans le cas des recettes dont l’assiette est fortement corrélée à l’activité économique, cette évolution tient principalement aux hypothèses macroéconomiques associées à la loi de finances. Pour les autres recettes, en particulier les recettes non fiscales, l’évolution est fonction soit d’hypothèses spécifiques, soit de conventions entre l’État et les organismes dont il assure la tutelle.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Évaluation des recettes du budget général Voies et Moyens I MÉTHODE GÉNÉRALE D'ÉVALUATION DES RECETTES PLF 2009 -->
 
 ##### MESURES ANTÉRIEURES AU PRÉSENT PLF
 
@@ -238,7 +233,6 @@ Ces montants comprennent essentiellement :
 -l’achèvement de la décentralisation de l’Afpa (-40 millions €) ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 MÉTHODE GÉNÉRALE D'ÉVALUATION DES RECETTES Voies et Moyens I Évaluation des recettes du budget général 11 -->
 
 -la remise à niveau des transferts pour les bourses aux étudiants suivant des formations relatives aux métiers sanitaires et sociaux (-25 millions €) ;
 
@@ -275,7 +269,6 @@ Les mesures de périmètre impactent les recettes fiscales nettes à hauteur de 
 Les changements de périmètre affectant les recettes non fiscales sont limités en 2008 à un montant total de 119 millions €. Ceux-ci correspondent à la reprise de dette de l’Erap (+ 90 millions € sur les dividendes), à divers ajustements techniques sur les loyers budgétaires (- 22 millions €), à la budgétisation des CETE (+ 47 millions €) et des astreintes logements NAS (+ 4 millions €).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Évaluation des recettes du budget général Voies et Moyens I TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT PLF 2009 -->
 
 ### TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
@@ -319,7 +312,6 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2009 TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT Voies et Moyens I Évaluation des recettes du budget général 13 -->
 
 <!-- tableau id=p013-t125 pages=13 -->
 - **Unité** : (En milliers d’euros)
@@ -332,7 +324,6 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Évaluation des recettes du budget général Voies et Moyens I TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES DU PRÉSENT PLF PLF 2009 -->
 
 ### TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES DU PRÉSENT PLF
 
@@ -360,7 +351,6 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 ##### Prélèvements sur les recettes de l'État
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL Voies et Moyens I Évaluation des recettes du budget général 15 -->
 
 ### ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
@@ -405,7 +395,6 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 # Recettes fiscales
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 IMPÔT SUR LE REVENU Voies et Moyens I Recettes fiscales 17 -->
 
 ### IMPÔT SUR LE REVENU
 
@@ -451,7 +440,6 @@ Recouvrement des rôles Le calcul des recouvrements pour 2009 tient compte :
 - sur l’ensemble des rôles émis et majorables en 2009 au titre des revenus de 2008, 2007 et antérieurs
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recettes fiscales Voies et Moyens I IMPÔT SUR LE REVENU PLF 2009 -->
 
 (94,6 %) ;
 
@@ -513,10 +501,8 @@ L’évaluation pour 2009 des recettes nettes d’IR comprend notamment l’impa
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 IMPÔT SUR LE REVENU Voies et Moyens I Recettes fiscales 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recettes fiscales Voies et Moyens I IMPÔT SUR LE REVENU PLF 2009 -->
 
 <!-- tableau id=p020-t115 pages=20 -->
 | € à 25 000 € par an pour les impositions de l’année 2008. Les plus-values de cession de valeurs mobilières et droits sociaux ne sont imposables que si le montant annuel des cessions excède ce seuil.Modification du 1 du I de l’article 150-0 A du CGI (article 75) |  |
@@ -545,7 +531,6 @@ L’évaluation pour 2009 des recettes nettes d’IR comprend notamment l’impa
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 IMPÔT SUR LE REVENU Voies et Moyens I Recettes fiscales 21 -->
 
 <!-- tableau id=p021-t115 pages=21-22 -->
 |  | report des déficits antérieurs de plus de 5 ans à l’exercice en cours. Exonération en matière d’impôt sur le revenu pour le bénéficiaire (article 10-I-1°-d) |  |
@@ -608,10 +593,8 @@ L’évaluation pour 2009 des recettes nettes d’IR comprend notamment l’impa
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recettes fiscales Voies et Moyens I IMPÔT SUR LE REVENU PLF 2009 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 IMPÔT SUR LE REVENU Voies et Moyens I Recettes fiscales 23 -->
 
 Mesures du DDOEF de 1996
 
@@ -620,7 +603,6 @@ Mesures du DDOEF de 1996
 -8 000
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES PLF 2009 -->
 
 ### AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES
 
@@ -667,7 +649,6 @@ Les autres impôts d’État sont révisés à la hausse pour 2008 dans le prés
 En 2009, il est fait l’hypothèse d’une baisse des recouvrements d’impôts sur les sociétés sur avis de mise en recouvrement  (-11,6 %) davantage en ligne avec les recouvrements habituellement observés (les niveaux atteints en 2008 étant exceptionnellement élevés).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES Voies et Moyens I Recettes fiscales 25 -->
 
 <!-- tableau id=p025-t140 pages=25 -->
 |  | En milliers d'euros |
@@ -676,7 +657,6 @@ En 2009, il est fait l’hypothèse d’une baisse des recouvrements d’impôts
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recettes fiscales Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2009 -->
 
 ### IMPÔT SUR LES SOCIÉTÉS
 
@@ -700,7 +680,6 @@ er de la loi de finances rectificative pour 2005 et l’article 2 de la loi de f
 - la liquidation de l’impôt 2008, qui s’effectue après déduction des acomptes versés en 2008 imputables sur l’impôt dû au titre de l’exercice 2008. L’impôt dû est calculé au taux d’imposition de 33,33 % après prise en compte des autres éléments de liquidation. Cette liquidation de l’impôt dû au titre de l’année 2008 est opérée le 15 avril 2009 (pour les sociétés clôturant leur exercice au 31 décembre),
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens I Recettes fiscales 27 -->
 
 - Quatre acomptes correspondant globalement à 33,33 % du bénéfice déclaré au titre de l’exercice 2008 (le premier acompte – exigible le 20 février et majorable le 15 mars - est cependant calculé sur la base du bénéfice réalisé en 2007). Par ailleurs, les entreprises, dont le chiffre d’affaires est supérieur à 500 millions d’euros, devront en outre calculer leur dernier acompte, conformément aux dispositions de l’article 2 de la loi de finances rectificative pour 2006, en fonction du résultat estimé de l’exercice en cours (2009).
 
@@ -735,7 +714,6 @@ L’évaluation pour 2008 intégrait l’impact sur l’IS net des mesures fisca
 - L’augmentation de l’acompte prévu par l’article 1 de la LFR 2005 pour +0,6 Md€ (LFR 2006) ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recettes fiscales Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2009 -->
 
 - L’instauration d’une taxe exceptionnelle sur les sommes inscrites au compte de réserve spéciale des entreprises au taux de 2,5% pour -0,7 Md€ (LFR 2004) ;
 
@@ -839,10 +817,8 @@ En intégrant la contribution sur les revenus locatifs versée par les société
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2009 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens I Recettes fiscales 31 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recettes fiscales Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2009 -->
 
 Mesures de la loi de finances pour 2000
 
@@ -873,7 +849,6 @@ La contribution sociale sur les bénéfices des sociétés fait l’objet de deu
 Au total, la CSB est à présent intégralement affectée à d’autres entités que l’Etat.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2009 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Voies et Moyens I Recettes fiscales 33 -->
 
 ### AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
@@ -914,7 +889,6 @@ Au total, la CSB est à présent intégralement affectée à d’autres entités
 tax"). Possibilité d’opter pour le versement libératoire de l’impôt sur le revenu assis sur le chiffre d’affaire ou les recettes de leur activité professionnelle, à condition que : le chiffre d’affaires ou de recettes annuels hors taxes soit inférieur ou égal aux seuils dse régimes micro BIC ou micro BNC; le montant du RFR de l’avant-dernière annéesoit inférieur ou égal, pour une part de quotient familial, à la limite supérieure de la troisième tranche du barème de l’impôt sur le revenu de l’année précédant celle au titre de laquelle l’option est exercée, cette limite étant majorée respectivement de 50 % ou 25 % par demi-part ou quart de part supplémentaire; l’usager ait opté pour le prélèvement social au titre des mêmes revenus.La disposition s’applique à compter du 1er janvier 2009-Création de l’article 151-0 du CGI (article 1, II)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2009 -->
 
 ### Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes (ligne 1402)
 
@@ -951,7 +925,6 @@ La loi de finances initiale pour 2008 estimait le montant de l’impôt sur la f
 Dans le cadre du présent PLF, l’estimation pour 2008 est revue légèrement à la hausse  (+35 M€), au vu des résultats des recouvrements, quasiment achevés à ce jour de l’exercice.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2009 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Voies et Moyens I Recettes fiscales 35 -->
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2009
 
@@ -1004,7 +977,6 @@ Pour 2009, la recette prévue s’élève à 0,62 Md€, en hausse (+2,5%) par r
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recettes fiscales Voies et Moyens I TAXE INTÉRIEURE SUR LES PRODUITS PÉTROLIERS PLF 2009 -->
 
 ### TAXE INTÉRIEURE SUR LES PRODUITS PÉTROLIERS
 
@@ -1040,7 +1012,6 @@ Hors changement de périmètre (transfert complémentaire de recettes aux régio
 Le produit de la TIPP (hors transfert de recettes) se décomposerait de la façon suivante :
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2009 TAXE INTÉRIEURE SUR LES PRODUITS PÉTROLIERS Voies et Moyens I Recettes fiscales 37 -->
 
 <!-- tableau id=p037-t113 pages=37 -->
 | PRODUITS | CONSOMMATION En Millions d'HL | QUOTITES Taux (en euros) | PRODUITS En M€ |
@@ -1078,7 +1049,6 @@ Le produit de la TIPP (hors transfert de recettes) se décomposerait de la faço
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recettes fiscales Voies et Moyens I TAXE SUR LA VALEUR AJOUTÉE PLF 2009 -->
 
 ### TAXE SUR LA VALEUR AJOUTÉE
 
@@ -1108,7 +1078,6 @@ A noter que, depuis 2006, la TVA brute collectée sur le tabac et les produits p
 La loi de finances initiale pour 2008 estimait la progression économique de la TVA nette à + 4,6 % en se fondant sur une augmentation en valeur de la consommation des ménages de + 4,3 % pour 2008.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2009 TAXE SUR LA VALEUR AJOUTÉE Voies et Moyens I Recettes fiscales 39 -->
 
 Le transfert, aux organismes de sécurité sociale, de la TVA brute  collectée par les producteurs de boissons alcoolisées (pour financer les exonérations de cotisations sociales sur les heures supplémentaires et complémentaires prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat) s’est élevé à 2,1 Md€. L’impact sur la TVA nette des mesures votées en 2008 ou antérieurement s’élève à – 0,22 Md€
 
@@ -1157,7 +1126,6 @@ Mesures de la loi portant engagement national pour le logement
 -10 000
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2009 -->
 
 ### ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
@@ -1203,7 +1171,6 @@ Mesures de la loi portant engagement national pour le logement
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2009 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 41 -->
 
 <!-- tableau id=p041-t310 pages=41 -->
 - **Titre** : Mutations à titre onéreux de fonds de commerce (ligne 1702)
@@ -1231,7 +1198,6 @@ La loi de finances initiale pour 2008 a estimé le montant des droits sur les do
 Le montant révisé pour 2008 dans le présent PLF est de 0,8 Md€ soit +0,1 Md€  de plus-value par rapport à la LFI. Cette révision à la hausse tient compte de l’exécution 2007 qui a été en plus-value de 157 M€ par rapport à l’estimation de 2007 qui a servi de base à la loi de finances initiale. Cet effet base explique la révision faite pour 2008 déduction faite d’une moins-value -44 M€ constatée dans les encaissements depuis le début de l’année. Le coût de la loi TEPA sur 2008 n’a quant à lui pas été modifié.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2009 -->
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2009
 
@@ -1277,7 +1243,6 @@ L’estimation proposée pour 2009 est stable par rapport au révisé 2008 à 6,
 En 2007, la part des recettes de la taxe revenant au budget général de l’Etat s’est élevée à 3,5 Md€ en baisse de -0,8 Md€ (-18,6%) compte tenu du transfert de 0,98 Md€ aux départements. A périmètre constant, les recettes ont progressé de 3,9 %
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2009 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 43 -->
 
 ##### LA RÉVISION DE LA LOI DE FINANCES INITIALE POUR 2008
 
@@ -1338,7 +1303,6 @@ Le montant révisé pour 2008 dans le présent PLF est de 2,8 Md€ et est donc 
 - Exonération de TGAP pour les installations classées d’élimination de déchets tels que les bioréacteurs, -50 000
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2009 -->
 
 <!-- tableau id=p044-t115 pages=44 -->
 |  | lorsqu’elles maîtrisent et valorisent la totalité de leur production de biogaz. Création du 1 quater du II de l’article 266 sexies du code des douanes. (article 40) |  |
@@ -1392,7 +1356,6 @@ Toujours à périmètre constant, l’évaluation proposée dans la loi de finan
 Le montant révisé pour 2008 dans le présent PLF s’élève à 1,77 Md€, soit -1,3% (-23 M€) par rapport à la LFI. Ce résultat en baisse s’explique principalement par l’interdiction de fumer dans les lieux publics.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2009 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 45 -->
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2009
 
@@ -1439,7 +1402,6 @@ L’évaluation proposée dans la loi de finances initiale pour 2008 était de 0
 Le montant révisé pour 2008 dans le présent PLF s’élève à 0,72 Md€, soit une augmentation de 1,5% (+11 M€) par rapport à la LFI compte tenu du niveau de l’activité depuis le début de l’année.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2009 -->
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2009
 
@@ -1458,7 +1420,6 @@ Pour 2009, il est fait l’hypothèse d’une croissance modérée de l’ordre 
 # Remboursements et dégrèvements
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2009 RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS Voies et Moyens I Remboursements et dégrèvements 49 -->
 
 ### RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
@@ -1514,10 +1475,8 @@ Pour 2009, il est fait l’hypothèse d’une croissance modérée de l’ordre 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements Voies et Moyens I RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS PLF 2009 -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2009 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Voies et Moyens I Remboursements et dégrèvements 51 -->
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT
 
@@ -1554,7 +1513,6 @@ Les remboursements et dégrèvements autres que ceux concernant l’IS et la TVA
 En tendanciel, la loi de finances initiale pour 2008 supposait une augmentation de l’ensemble des remboursements et dégrèvements d’impôts d’État (y compris ceux concernant l’impôt sur les sociétés et la TVA) de + 2,4 %. Hors mesures nouvelles, les remboursements et dégrèvements sont restés stables (+0,5%), ceux-ci passant de 65,6 Md€ (révisé 2007) à 67,2 Md€ dans la loi de finances pour 2008. Ce sont donc les mesures nouvelles qui expliquent la hausse des remboursements et dégrèvements d’impôt d’Etat en LFI 2008. Les principales mesures nouvelles avaient été estimées de la façon suivante : le bouclier fiscal à 50% (+0,6 Md€), la revalorisation de la prime pour l’emploi (0,2 Md€) et le crédit d’impôt en faveur des intérêts d’emprunt (+0,14 Md€). A ces mesures nouvelles de la loi de finances, s’ajoutaient l’effet des mesures anciennes déjà votées : le crédit d’impôt développement durable (+0,1 Md€) et le renforcement du crédit d’impôt recherche (+0,15 Md€).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2009 -->
 
 Le montant révisé pour 2008 dans le cadre du présent PLF revoit l’évaluation à la hausse de 6,9 Md€ : le montant total de remboursements et dégrèvements d’impôts d’État est évalué à 74,1 Md€ dont 12,6 Md€ de restitutions d’IS (en augmentation de 2,7 Md€ par rapport à la LFI pour 2008 du fait d’importantes restitutions constatées en gestion), et 46,4 Md€ de remboursements de crédits de TVA (en augmentation de 2 Md€ par rapport à la LFI du fait de l’impact négatif en matière de comptabilité budgétaire d’un afflux massif de demandes de remboursements de crédits de TVA depuis le début de l’’année).
 
@@ -1601,7 +1559,6 @@ Au total, les remboursements et dégrèvements d’impôts d’État prévus pou
 - Modification du crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de 126 000
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2009 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Voies et Moyens I Remboursements et dégrèvements 53 -->
 
 <!-- tableau id=p053-t115 pages=53 -->
 | l’acquisition ou de la construction de l’habitation principale créé par la loi dite TEPA. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Partie restituée. Modification de l’article 200 quaterdecies du CGI. (article 13-I) |  |
@@ -1628,7 +1585,6 @@ Au total, les remboursements et dégrèvements d’impôts d’État prévus pou
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2009 -->
 
 ### Impôt sur les sociétés
 
@@ -1666,7 +1622,6 @@ Pour 2009, il est fait l’hypothèse que le niveau des restitutions diminue. Ce
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2009 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Voies et Moyens I Remboursements et dégrèvements 55 -->
 
 ### Autres produits directs, indirects et divers
 
@@ -1695,7 +1650,6 @@ Pour 2009, il est fait l’hypothèse que le niveau des restitutions diminue. Ce
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX PLF 2009 -->
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX
 
@@ -1728,7 +1682,6 @@ Le montant révisé pour 2008 dans le cadre de ce présent PLF revoit l’évalu
 L’évaluation pour 2009 est de 17,2 Md€, en progression de + 1 Md€ par rapport au révisé 2008, soit une hausse de + 6 % imputable en majeure partie à la progression des remboursements et dégrèvements de taxe professionnelle.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2009 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX Voies et Moyens I Remboursements et dégrèvements 57 -->
 
 ### Taxe professionnelle
 
@@ -1750,7 +1703,6 @@ L’évaluation pour 2009 est de 17,2 Md€, en progression de + 1 Md€ par rap
 # Recettes non fiscales
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2009 Recettes non fiscales Voies et Moyens I 59 -->
 
 <!-- tableau id=p059-t186 pages=59 -->
 - **Titre** : TABLEAU RÉCAPITULATIF
@@ -1790,7 +1742,6 @@ Le montant des amendes, sanctions, pénalités et frais de poursuites connaît g
 Les recettes diverses connaissent au total un recul de 0,8 Md€, notamment en raison de la baisse du reversement Coface (-1 Md€) qui n’est que partiellement compensée par une révision à la hausse de la ligne recettes accidentelles, cette dernière prenant en compte le décalage en 2009 d’une opération de refinancement de prêt à un État étranger, ainsi qu’une autre opération relative à un prêt à un État tiers.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Recettes non fiscales Voies et Moyens I PLF 2009 -->
 
 En revanche, les produits issus du domaine de l’État, les produits tirés de la vente de biens et services, ainsi que les recettes issues des remboursements et intérêts des prêts, avances et autres immobilisations financières présentent des progressions traduisant le dynamisme spontané de ces recettes.
 
@@ -1823,7 +1774,6 @@ Les produits du domaine connaissent une légère hausse (23 M€) avec une prév
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF2009 DIVIDENDES ET RECETTES ASSIMILÉES Voies et Moyens I Recettes non fiscales 61 -->
 
 ### DIVIDENDES ET RECETTES ASSIMILÉES
 
@@ -1864,7 +1814,6 @@ Contribution représentative de l’impôt sur les sociétés (CRIS):
 L’article 41 de la loi de finances pour 1990 a introduit un article L. 518-16 dans le CMF (code monétaire et financier) fixant la contribution annuelle de la CDC au budget de l’État (hors fonds d’épargne, dont le résultat annuel est intégralement prélevé): «La Caisse des dépôts et consignations verse chaque année à l’État, sur le résultat net de son activité pour compte propre après paiement d’une contribution représentative de l’impôt sur les sociétés, une fraction de ce résultat net, déterminée après avis de la Commission de surveillance de l’établissement saisie par le directeur général, dans le cadre des lois et règlements fixant le statut de l’établissement».
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Recettes non fiscales Voies et Moyens I DIVIDENDES ET RECETTES ASSIMILÉES PLF 2009 -->
 
 La contribution représentative de l’impôt sur les sociétés (CRIS) existe depuis 1961 et trouve dans cet article un fondement juridique. Cette contribution est déterminée selon les règles d’assiette et de taux applicables en matière d’impôt sur les sociétés.
 
@@ -1907,7 +1856,6 @@ L’État prend par ailleurs à sa charge une dette obligataire, au passif d’E
 Le mécanisme global de cette dissolution d’Erap conduit à une recette de 90 M€ (228 – 138 = 90) à comptabiliser au titre de la ligne 2116.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF2009 DIVIDENDES ET RECETTES ASSIMILÉES Voies et Moyens I Recettes non fiscales 63 -->
 
 <!-- tableau id=p063-t158 pages=63 -->
 - **Titre** : Le montant de 90 M€ est traité en mesure de périmètre d’après la nouvelle charte de budgétisation compte tenu de la dissolution de la structure concernée.
@@ -1928,7 +1876,6 @@ La création de cette ligne permettra à l’avenir d’isoler toutes les recett
 Aucun produit n’est attendu sur cette ligne en 2008 ni en 2009.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L’ÉTAT PLF 2009 -->
 
 ### PRODUITS DU DOMAINE DE L’ÉTAT
 
@@ -1969,7 +1916,6 @@ Cette nouvelle ligne correspond essentiellement à l’ancienne ligne 2207.
 Cette ligne intègre des recettes issues notamment des produits des locations et affectations provisoires de bien meubles, des produits des ventes de meubles (objets mobiliers de l’État, épaves, biens vacants), des produits des affectations définitives d’immeubles, legs et donations. Elle intègre également les produits des biens dévolus à l’État suite à confiscation, ainsi que les sommes et valeurs attribuées à l’État, ou encore les redevances sur concessions de logements dont l’État est propriétaire ou locataire. Elle intègre enfin, les produits des extractions de matériaux sur le domaine public maritime ou non maritime et en mer territoriale.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF2009 PRODUITS DU DOMAINE DE L’ÉTAT Voies et Moyens I Recettes non fiscales 65 -->
 
 Les recettes sont revues à la baisse pour 2008 et stables pour 2009, en cohérence avec les chiffres de l’exécution observés sur le début de l’année.
 
@@ -2008,7 +1954,6 @@ L’essentiel des recettes inscrites sur cette ligne correspond aux redevances p
 Du fait des dispositions du décret n° 2007-1531 du 24 octobre 2007 instituant une redevance destinée à couvrir les coûts exposés par l'État pour la gestion de fréquences radioélectriques, du décret n° 2007-1532 du 24 octobre 2007 relatif aux redevances d'utilisation des fréquences radioélectriques dues par les titulaires d'autorisations d'utilisation de fréquences délivrées par l'Autorité de régulation des communications électroniques et des postes, complétées par l’arrêté du 24 octobre 2007 portant application du décret n° 2007-1532 du 24 octobre 2007 relatif aux redevances d'utilisation des fréquences radioélectriques dues par les titulaires d'autorisations d'utilisation de fréquences délivrées par l'Autorité de régulation des communications électroniques et des postes, le dispositif antérieurement en vigueur et qui s’appuyait sur le décret du 3 février 1993 a été revu.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L’ÉTAT PLF 2009 -->
 
 Les nouveaux modes de détermination des redevances d’utilisation et de gestion des fréquences radioélectriques qui en découlent, conduisent à réviser les évaluations de recettes comme suit.
 
@@ -2051,7 +1996,6 @@ Les évaluations révisées pour 2008 tiennent compte à la fois du programme de
 Les prévisions retenues pour 2009 (soit 60 M€) sont directement assises sur les prévisions du programme de cession.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF2009 PRODUITS DU DOMAINE DE L’ÉTAT Voies et Moyens I Recettes non fiscales 67 -->
 
 <!-- tableau id=p067-t145 pages=67 -->
 |  | En milliers d'euros |
@@ -2084,7 +2028,6 @@ Cette ligne correspond à une fraction des anciennes lignes 2207 et 2299.
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Recettes non fiscales Voies et Moyens I PRODUITS DE LA VENTE DE BIENS ET SERVICES PLF 2009 -->
 
 ### PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
@@ -2116,7 +2059,6 @@ Pour 2008, l’évaluation est revue en légère baisse par rapport à la LFI (-
 Effet de l'évolution spontanée -46 000
 
 <!-- p. 69 -->
-<!-- entete-page: PLF2009 PRODUITS DE LA VENTE DE BIENS ET SERVICES Voies et Moyens I Recettes non fiscales 69 -->
 
 ### Frais d’assiette et de recouvrement des impôts sur rôle établis au profit des collectivités territoriales (ligne 2302)
 
@@ -2161,7 +2103,6 @@ En 2008, la prévision intègre notamment les conséquences d’une probable mod
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Recettes non fiscales Voies et Moyens I PRODUITS DE LA VENTE DE BIENS ET SERVICES PLF 2009 -->
 
 ### Produits de la vente de divers biens (ligne 2305)
 
@@ -2199,7 +2140,6 @@ Cette ligne correspond principalement à l’ancienne ligne 2330 « Recettes div
 Dans le cadre des mesures d'allègement du coût du dédouanement, il a été décidé, en 2004, la suppression par étapes de la redevance dite du «1 pour 1 000», les perceptions disparaissant totalement au 1er juillet 2007. Eu égard à la suppression de cette redevance et au niveau faible des autres recettes enregistrées sur cette ligne durant le premier semestre 2008, il convient de revoir à la baisse la prévision de recettes pour 2008 et de la considérer comme stable pour 2009.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF2009 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Voies et Moyens I Recettes non fiscales 71 -->
 
 ### REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
@@ -2236,7 +2176,6 @@ Prenant en compte ce report issu de 2008, la prévision pour 2009 est révisée 
 Au total, la prévision pour 2009 s’établit à 699 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2009 -->
 
 <!-- tableau id=p072-t119 pages=72 -->
 |  | En milliers d'euros |
@@ -2277,7 +2216,6 @@ Les avances remboursables permettent la prise en charge par l'État d'une partie
 La prévision pour 2008 s’élève à 191 M€, en baisse par rapport à la LFI. Pour 2009 la prévision s’établit toutefois en hausse par rapport à 2008, à 199 M€.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF2009 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Voies et Moyens I Recettes non fiscales 73 -->
 
 <!-- tableau id=p073-t119 pages=73 -->
 |  | En milliers d'euros |
@@ -2304,7 +2242,6 @@ Cette nouvelle ligne regroupe diverses recettes auparavant inscrites aux lignes 
 Au vu de l’exécution 2007 et des résultats des premiers mois de 2008, la prévision pour 2008 est revue à la hausse à 23 M€ et est maintenue à ce niveau pour 2009.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Recettes non fiscales Voies et Moyens I AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES PLF 2009 -->
 
 ### AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
@@ -2344,7 +2281,6 @@ La prévision totale sur la ligne 2401 s’élève donc à 700 M€.
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF2009 AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES Voies et Moyens I Recettes non fiscales 75 -->
 
 ### Recouvrements poursuivis à l’initiative de l’agence judiciaire du Trésor (ligne 2504)
 
@@ -2391,7 +2327,6 @@ La refonte de la nomenclature mise en place à compter de 2009 regroupera désor
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Recettes non fiscales Voies et Moyens I DIVERS PLF 2009 -->
 
 ### DIVERS
 
@@ -2427,7 +2362,6 @@ La refonte de la nomenclature mise en place à compter de 2009 regroupera désor
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF2009 DIVERS Voies et Moyens I Recettes non fiscales 77 -->
 
 ### Reversements de Natixis (ligne 2601)
 
@@ -2470,7 +2404,6 @@ L’État prélève l’ensemble du résultat, après abondement des fonds de r�
 Cette ligne correspond à l’ancienne ligne 2337. Cette ligne intègre les redevances versées par les entreprises dont les emprunts bénéficient de la garantie de l’État. Au vu de l’exécution 2007, la prévision pour 2008 reste maintenue à 13 M€, montant prévu en LFI. La prévision pour 2009 reconduit un montant identique de 13 M€.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Recettes non fiscales Voies et Moyens I DIVERS PLF 2009 -->
 
 ### Produits des chancelleries diplomatiques et consulaires (ligne 2611)
 
@@ -2519,7 +2452,6 @@ La montée en puissance du dispositif de retenue à la source prévu dans le cad
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF2009 DIVERS Voies et Moyens I Recettes non fiscales 79 -->
 
 ### Reversements de fonds sur les dépenses des ministères ne donnant pas lieu à rétablissement de crédits (ligne 2623)
 
@@ -2574,7 +2506,6 @@ Elle intègre des éléments de recettes issus des lignes 2129, 2403, 2504, 2899
 Cette ligne « autres produits divers » intègre des éléments de recettes provenant des anciennes lignes 2506, 2702, 2799, 2809, 2899. Elle assure aussi notamment le regroupement des lignes 2805 et 2899, pour tout ce qui était intitulé « recettes diverses ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Recettes non fiscales Voies et Moyens I DIVERS PLF 2009 -->
 
 Elle intègre enfin l’ancienne ligne 2817 « Recettes en atténuation de trésorerie du Fonds de stabilisation des changes ».
 
@@ -2597,7 +2528,6 @@ Pour 2009, la recette est évaluée en hausse légère à 200 M€.
 # Prélèvements sur les recettes de l'État
 
 <!-- p. 83 -->
-<!-- entete-page: PLF2009 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 83 -->
 
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
@@ -2627,7 +2557,6 @@ Pour 2009, la recette est évaluée en hausse légère à 200 M€.
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2009 -->
 
 ### Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement (ligne 3101)
 
@@ -2662,7 +2591,6 @@ Les estimations de recettes pour 2009 comprennent d’une part une estimation de
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF2009 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 85 -->
 
 ### Prélèvement sur les recettes de l’État au titre de la dotation spéciale pour le logement des instituteurs (ligne 3103)
 
@@ -2698,7 +2626,6 @@ La part principale de la DCTP est inscrite à hauteur de 543,268 millions € en
 En 2009, le montant de cette dotation fait l’objet, de même que d’autres dotations de compensation d’exonération de fiscalité locale, d’un ajustement. Cet ajustement est déterminé par le fait que l’ensemble des concours financiers de l’État en faveur des collectivités territoriales hors crédits budgétaires (hormis les crédits inscrits sur la mission « relation avec les collectivités territoriales »), hors remboursements et dégrèvements d’impôts locaux et hors fiscalité transférée de l’État aux collectivités territoriales ne doit pas progresser plus vite que la norme de dépense que s’est fixée l’État pour ses propres dépenses.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2009 -->
 
 <!-- tableau id=p086-t153 pages=86 -->
 |  |  | En milliers d'euros |
@@ -2737,7 +2664,6 @@ Les dotations concernées par cette modalité spécifique d’évolution sont, p
 - abattement de 30% sur les bases des logements faisant l’objet d’une convention globale de patrimoine passée entre l’État et les organismes d’HLM ;
 
 <!-- p. 87 -->
-<!-- entete-page: PLF2009 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 87 -->
 
 - exonérations des logements pris à bail dans les conditions des articles L. 251-1 à L. 252-4 du code de la construction et de l’habitat ;
 
@@ -2789,7 +2715,6 @@ La loi du 27 décembre 1994 portant statut fiscal de la Corse a institué un pr�
 Le montant de ce prélèvement est évalué à 43,697 millions € en PLF 2009.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2009 -->
 
 <!-- tableau id=p088-t127 pages=88 -->
 |  | En milliers d'euros |
@@ -2828,7 +2753,6 @@ Le montant de la DDEC s’élève à 328,666 millions €, soit le montant ouver
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF2009 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 89 -->
 
 ### Dotation régionale d’équipement scolaire (ligne 3113)
 
@@ -2860,7 +2784,6 @@ Cette dotation fait de même l’objet en 2009, comme la DCTP, d’un ajustement
 1 Hors crédits budgétaires (hormis les crédits inscrits sur la mission « relation avec les collectivités territoriales »), hors remboursements et dégrèvements d’impôts locaux et hors fiscalité transférée de l’État aux collectivités territoriales
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2009 -->
 
 <!-- tableau id=p090-t115 pages=90 -->
 |  |  | En milliers d'euros |
@@ -2892,7 +2815,6 @@ Toutefois, certains sinistres, bien qu’importants pour les collectivités terr
 Ce fonds est doté de 20 millions d’euros par an, prélevés sur la dotation de compensation de la taxe professionnelle (hors RCE). Ce montant, dont l’évolution est habituellement indexée sur celle de la dotation globale de fonctionnement, est reconduit, à titre exceptionnel en 2009, à son niveau de 2008.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF2009 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COMMUNAUTÉS EUROPÉENNES Voies et Moyens I Prélèvements sur les recettes de l'État 91 -->
 
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COMMUNAUTÉS EUROPÉENNES
 
@@ -2933,7 +2855,6 @@ Pour 2008, la prévision d’exécution s’établit à ce stade de l’année �
 Le prélèvement sur recettes au profit de l’Union européenne est évalué à 18,9 milliards d’euros en 2009. Cette estimation repose en ce qui concerne les dépenses comme les recettes sur les données issues de l’avant-projet de budget présenté par la Commission le 6 mai 2008. Un report de solde excédentaire de l’exercice 2008 de 4,3 milliards d’euros est par ailleurs anticipé. Ce report de solde inclut à la fois une anticipation d’annulation de crédits en fin d’exercice qui sera traduite sous forme d’un moindre appel de fonds des Etats membres en janvier 2009 et une prévision du report de solde excédentaire de l’exercice 2009 qui donnera lieu, comme chaque année, à un budget rectificatif en 2009 venant diminuer le besoin de financement de l’UE et par conséquent l’appel de fonds au titre du RNB 2009 de la France.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COMMUNAUTÉS EUROPÉENNES PLF 2009 -->
 
 <!-- tableau id=p092-t215 pages=92 -->
 - **Titre** : Ventilation du prélèvement pour 2009
@@ -2970,7 +2891,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 # Fonds de concours
 
 <!-- p. 95 -->
-<!-- entete-page: PLF2009 FONDS DE CONCOURS ET RECETTES ASSIMILÉES Voies et Moyens I Fonds de concours 95 -->
 
 ### FONDS DE CONCOURS ET RECETTES ASSIMILÉES
 
@@ -3109,7 +3029,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Fonds de concours Voies et Moyens I FONDS DE CONCOURS ET RECETTES ASSIMILÉES PLF 2009 -->
 
 <!-- p. 100 -->
 
@@ -3118,7 +3037,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 # Produit des impôts affectés à des personnes morales autres que l’État
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2009 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 101 -->
 
 L’article 51-1° de la loi organique relative aux lois de finances du 1er août 2001 impose de faire figurer en annexe au projet de loi de finances de l’année la liste et l’évaluation par bénéficiaire ou catégorie de bénéficiaires des impositions de toute nature affectées à des personnes morales autres que l’État.
 
@@ -3163,7 +3081,6 @@ Les symboles ou abréviations suivants signifient :
 -PLF : projet de loi de finances.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2009 -->
 
 ##### TABLEAU RÉCAPITULATIF
 
@@ -3213,7 +3130,6 @@ Ainsi, les impositions de toute nature affectées aux collectivités territorial
 Le classement retenu pouvant ainsi varier selon le champ d’application de l’imposition ou encore les organismes bénéficiaires des taxes, une analyse des récapitulations présentées dans le tableau devra donc tenir compte de cette convention d’organisation.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2009 Produit des impôts affectés à des personnes morales autres que l’État SECTEUR SOCIAL Voies et Moyens I 103 -->
 
 ### SECTEUR SOCIAL
 
@@ -3274,10 +3190,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2009 Produit des impôts affectés à des personnes morales autres que l’État SECTEUR SOCIAL Voies et Moyens I 107 -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I EMPLOI ET FORMATION PROFESSIONNELLE PLF 2009 -->
 
 ### EMPLOI ET FORMATION PROFESSIONNELLE
 
@@ -3308,10 +3222,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2009 Produit des impôts affectés à des personnes morales autres que l’État EMPLOI ET FORMATION PROFESSIONNELLE Voies et Moyens I 109 -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I ORGANISMES CONSULAIRES PLF 2009 -->
 
 ### ORGANISMES CONSULAIRES
 
@@ -3328,7 +3240,6 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2009 SECTEUR DE L’ÉQUIPEMENT, DU LOGEMENT, DES TRANSPORTS ET DE L’URBANISME Voies et Moyens I Produit des impôts affectés à des personnes morales autres que l’État 111 -->
 
 ### SECTEUR DE L’ÉQUIPEMENT, DU LOGEMENT, DES TRANSPORTS ET DE L’URBANISME
 
@@ -3370,10 +3281,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I SECTEUR DE L’ÉQUIPEMENT, DU LOGEMENT, DES TRANSPORTS ET DE L’URBANISME PLF 2009 -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2009 Produit des impôts affectés à des personnes morales autres que l’État SECTEUR AGRICOLE Voies et Moyens I 115 -->
 
 ### SECTEUR AGRICOLE
 
@@ -3399,10 +3308,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I SECTEUR AGRICOLE PLF 2009 -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2009 SECTEUR DE L’INDUSTRIE, DE LA RECHERCHE, DU COMMERCE ET DE L’ARTISANAT Voies et Moyens I Produit des impôts affectés à des personnes morales autres que l’État 117 -->
 
 ### SECTEUR DE L’INDUSTRIE, DE LA RECHERCHE, DU COMMERCE ET DE L’ARTISANAT
 
@@ -3432,10 +3339,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I SECTEUR DE L’INDUSTRIE, DE LA RECHERCHE, DU COMMERCE ET DE L’ARTISANAT PLF 2009 -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2009 Produit des impôts affectés à des personnes morales autres que l’État COLLECTIVITÉS TERRITORIALES Voies et Moyens I 119 -->
 
 ### COLLECTIVITÉS TERRITORIALES
 
@@ -3505,10 +3410,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I COLLECTIVITÉS TERRITORIALES PLF 2009 -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2009 Produit des impôts affectés à des personnes morales autres que l’État SECTEUR CULTUREL Voies et Moyens I 125 -->
 
 ### SECTEUR CULTUREL
 
@@ -3532,10 +3435,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I SECTEUR CULTUREL PLF 2009 -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2009 Produit des impôts affectés à des personnes morales autres que l’État ENVIRONNEMENT Voies et Moyens I 127 -->
 
 ### ENVIRONNEMENT
 
@@ -3562,10 +3463,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I ENVIRONNEMENT PLF 2009 -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2009 Produit des impôts affectés à des personnes morales autres que l’État DIVERS Voies et Moyens I 129 -->
 
 ### DIVERS
 
@@ -3605,7 +3504,6 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2009 Produit des impôts affectés à des personnes morales autres que l’État DIVERS Voies et Moyens I 131 -->
 
 <!-- p. 132 -->
 
@@ -3614,7 +3512,6 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 # Mesures fiscales adoptées depuis le dépôt du précédent PLF
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2009 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I 133 -->
 
 Conformément à l’article 10 de la loi de règlement pour 2007, sont présentées dans le présent fascicule les dispositions relatives aux règles concernant l’assiette, le taux et les modalités de recouvrement des impositions de toute nature, adoptées depuis le dépôt du projet de loi de finances de l’année précédente.
 
@@ -3723,10 +3620,8 @@ Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I PLF 2009 -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2009 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I 139 -->
 
 <!-- tableau id=p139-t113 pages=139 -->
 |  | Mesure › Mesure de la loi de finances rectificatives pour 2007 | 2008 | 2009 | 2010 | 2011 |
@@ -3748,7 +3643,6 @@ Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I PLF 2009 -->
 
 <!-- tableau id=p140-t113 pages=140-142 -->
 | Mesure | 2008 | 2009 | 2010 | 2011 |
@@ -3760,7 +3654,6 @@ Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I PLF 2009 -->
 
 <!-- p. 144 -->
 
@@ -3769,7 +3662,6 @@ Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son
 # Les résultats du contrôle fiscal
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2009 Les résultats du contrôle fiscal Voies et Moyens I 145 -->
 
 L'article 66 de la loi de finances pour 1976 prévoit que les résultats du contrôle fiscal seront publiés en annexe du fascicule des voies et moyens.
 
@@ -3786,7 +3678,6 @@ Comme les années précédentes, le bilan de l'action menée par les services en
 - des procédures d’opposition à fonction.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
 
 ### RÉSULTATS DES OPÉRATIONS DE CONTRÔLE
 
@@ -3856,7 +3747,6 @@ Il est précisé que :
 (1) Les chiffres indiqués sont nets des réductions de déficits pour l'impôt sur les sociétés et l'impôt sur le revenu. (2) A compter de 2005, la comptabilisation s’effectue en nombre de dossiers et non plus en termes d’articles. (3) Contrôle sur pièces de TVA immobilière et prélèvement sur les profits immobiliers, et plus-values immobilières à compter de 2005. (4) Y compris la relance des défaillants à compter de 2005
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2009 Les résultats du contrôle fiscal Voies et Moyens I 147 -->
 
 L’ex direction générale des impôts, dans son contrat de performance pour la période 2006-2008, a réaffirmé, dans le prolongement des précédents contrats, sa volonté d’améliorer le civisme fiscal.
 
@@ -3897,7 +3787,6 @@ Plus du tiers des rappels effectués provient de la vérification de grandes ent
 La part des directions nationales - qui contrôlent les grandes entreprises et les contribuables disposant de revenus et/ou d’un patrimoine importants - et des DIRCOFI - qui contrôlent les entreprises de taille intermédiaire - est prépondérante dans les résultats. Ainsi, en 2007, ces directions réalisaient 35 % des opérations de contrôle, pour près de 74 % des droits nets rappelés.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
 
 <!-- tableau id=p148-t151 pages=148 -->
 - **Titre** : Le tableau suivant présente la répartition des rappels d’impôts de 2007  en fonction de l’importance du rappel et de la direction de contrôle (montants en milliers d’euros) :
@@ -3951,7 +3840,6 @@ En outre, s’agissant des délais d’intervention sur place, la part des contr
 Enfin, conformément aux engagements de la “ Charte du contribuable ”, l’administration mesure depuis 2005 la perception des contrôles fiscaux auprès d’un panel de contribuables vérifiés. Les conclusions de la troisième enquête menée en 2007 confirment les bons résultats des deux précédents sondage. Ainsi le dialogue est estimé satisfaisant ou très satisfaisant à tous les stades du contrôle par une très grande  majorité : 91 % des entreprises sont satisfaites des explications données en début de contrôle, 85 % de l'information donnée en cours de contrôle et près de 80 % des explications données sur les rappels envisagés. 86 % estiment qu’elles ont pu exposer leur point de vue et 83% qu’elles ont fait l’objet d’une écoute attentive. Pour 88 % des entreprises, le contrôle se déroule dans un climat serein et 87% dans un délai raisonnable. Enfin, plus des deux tiers des entreprises disent mieux connaître leurs obligations fiscales après le contrôle. La satisfaction exprimée massivement par les contribuables témoigne de la qualité des travaux réalisés par l’ensemble des acteurs du contrôle fiscal.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2009 Les résultats du contrôle fiscal Voies et Moyens I 149 -->
 
 L’amélioration de la relation administration-contribuable s’inscrit dans une démarche de qualité. La charte du contribuable mise à jour régulièrement régit ces relations autour des principes de simplicité, de respect et d’équité. Elle synthétise les obligations de l’administration et les devoirs des usagers. C’est dans cet esprit d’amélioration de la qualité de service que l’administration fiscal a engagé en 2007 une expérimentation de la certification des brigades de contrôle fiscal.
 
@@ -3984,7 +3872,6 @@ En matière d’activité de contrôle sur l'impôt sur les sociétés, la hauss
 Toutefois l’évolution positive des droits rappelés observée pour les inspections et pôles de contrôle et d’expertise en matière de procédure contradictoire traduit une montée en puissance de ces structures confirmant une professionnalisation accrue du contrôle sur pièces.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
 
 Le contrôle de la TVA connaît une forte augmentation en nombre de rectifications accompagnée d'une hausse des droits rappelés (+ 74 %), mais qui doit être relativisée car elle est due à une forte activité de la DGE. Les droits ainsi mis en recouvrement par la DGE représentent presque 2/3 des droits réalisés par toutes les structures en procédure de rectifications. Les droits issus des procédures de taxations d’office sont en légère hausse (+ 5,5 %).
 
@@ -4034,7 +3921,6 @@ Le contrôle fiscal externe est organisé depuis 2000 par inter régions, dans l
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2009 Les résultats du contrôle fiscal Voies et Moyens I 151 -->
 
 <!-- tableau id=p151-t122 pages=151 -->
 - **Titre** : (Nombres en unités et montants en millions d'euros)
@@ -4098,7 +3984,6 @@ Le contrôle fiscal externe est organisé depuis 2000 par inter régions, dans l
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
 
 ### RECOUVREMENT DES IMPOSITIONS DE CONTRÔLE FISCAL SUR PLACE
 
@@ -4144,7 +4029,6 @@ DGI : TVA et autres impôts (droits d’enregistrement, …) 2. IMPÔTS DIRECTS 
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2009 Les résultats du contrôle fiscal Voies et Moyens I 153 -->
 
 ##### Taux de recouvrement constatés au 31 décembre 2007 sur les années 2003 à 2005.
 
@@ -4199,7 +4083,6 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 - pour l'impôt sur les sociétés environ 17 % des cotes, en montant, restent à recouvrer ce qui représente un peu plus de 9 % du nombre des émissions.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
 
 ##### LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES 2006 ET 2007.
 
@@ -4237,7 +4120,6 @@ Le taux net des suspensions légales de poursuite, apprécié au 31/12/N+1, a gl
 La proportion du montant des suspensions légales de poursuites représente 26,3 % des prises en charge globales, soit 28,1 % des émissions d’impôt sur le revenu et 7,9 % des émissions d'autres impôts d'Etat.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2009 Les résultats du contrôle fiscal Voies et Moyens I 155 -->
 
 <!-- tableau id=p155-t161 pages=155 -->
 - **Titre** : ♦ Les émissions de 2007. Situation au 31/12/07 Total
@@ -4271,7 +4153,6 @@ Les taux de recouvrement ont augmenté pour l’impôt sur le revenu : + 2,77 po
 Les taux de recouvrement ont diminué pour les autres impôts d’Etat : - 2,10 points pour le taux brut, - 1,56 points pour le taux net des suspensions légales de poursuites et - 3,16 points pour le taux de recouvrement effectif.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
 
 #### ANNEXE I
 
@@ -4309,7 +4190,6 @@ Taux bruts de recouvrement obtenus sur les émissions de contrôle fiscal :
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2009 Les résultats du contrôle fiscal Voies et Moyens I 157 -->
 
 #### ANNEXE II
 
@@ -4339,7 +4219,6 @@ Proportion en nombre des impositions entièrement soldées (en % des articles é
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
 
 ##### 3. IMPÔTS DONT LE RECOUVREMENT EST ASSURÉ PAR L’EX DIRECTION GÉNÉRALE DES IMPÔTS
 
@@ -4379,7 +4258,6 @@ Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en c
 A la fin 2007, les sommes prises en charge au cours de cette même année sont recouvrées à hauteur de 44,5 %.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2009 Les résultats du contrôle fiscal Voies et Moyens I 159 -->
 
 ### POURSUITES PÉNALES POUR FRAUDE FISCALE
 
@@ -4424,7 +4302,6 @@ Ainsi, la Commission des infractions fiscales a autorisé le dépôt de 972 plai
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
 
 ##### 2. DÉCISIONS DE JUSTICE RENDUES DEPUIS 2000
 
@@ -4448,7 +4325,6 @@ Ainsi, la Commission des infractions fiscales a autorisé le dépôt de 972 plai
 (1)  Peines complémentaires, rendues par application de l'article 1750 du code général des impôts.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2009 Les résultats du contrôle fiscal Voies et Moyens I 161 -->
 
 ### PLAINTES POUR ESCROQUERIE FISCALE
 
@@ -4494,7 +4370,6 @@ Ainsi, la Commission des infractions fiscales a autorisé le dépôt de 972 plai
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
 
 ### PROCÉDURES D’OPPOSITION À FONCTION (1).
 

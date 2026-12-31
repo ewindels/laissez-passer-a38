@@ -91,7 +91,6 @@ Le budget 2013 a été bâti sur une stabilisation des dépenses d’aide médic
 [^1]: 1 La mission Santé étant dépourvue de titre 2, ce plafond d'emplois ne concerne que ses opérateurs.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SANTE 5 -->
 
 La difficulté à apprécier l’impact sur le flux des demandeurs des réformes intervenues depuis 2011, des prévisions trop imprudentes quant à l’évolution du nombre de bénéficiaires et un report de deux mois de facturation de séjours hospitaliers de 2012 sur 2013 ont imposé une ouverture de crédits supplémentaires à hauteur de 156 M€ en LFR 2013. Ceux-ci ont toutefois été insuffisants pour faire face à l’augmentation de 23 % des dépenses d’AME, de sorte que la dette cumulée de l’Etat à l’égard de la CNAMTS est passée de 38,7 M€ fin 2012 à 51,7 M€ en décembre 2013. Ni la LFR 2013, ni la LFI 2014 n’ont cependant prévu de financement pour couvrir cette dette, en méconnaissance du principe de sincérité budgétaire. Une telle irrégularité pourrait entacher la programmation de la LFI 2014 qui n’a procédé qu’à une augmentation limitée des crédits d’AME (604,9 M€), compromettant ainsi de nouveau la soutenabilité du programme 183.
 
@@ -106,7 +105,6 @@ Bien que leur montant soit près de deux fois plus important (2 440 M€) que ce
 [^2]: 2 A l’exception de celles de l’Agence de la biomédecine (ABM) et dans une moindre mesure du Centre national de gestion (CNG).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### 5 - Des objectifs et des indicateurs pour partie vieillissants
 
@@ -123,7 +121,6 @@ S’agissant de la performance, la gestion 2013 s’est conclue par une absence 
 Si, en 2012, les dépenses des deux programmes de la mission ont été inférieures, à périmètre constant, aux plafonds prévus par le triennal 2011-2013, cet exercice ne doit sa soutenabilité qu’à un report de 32,6 M€ de dépenses d’AME sur 2013. Sous l’effet de ce report et de la hausse plus générale de ces dépenses, le programme 183 s’est soldé en 2013 par un dépassement de 26,5 % de l’enveloppe de crédits initiale, soit une augmentation de 7,2 % des crédits de la mission, et par une aggravation de la dette de l’Etat vis-à-vis de la CNAMTS, ce qui interroge sur la soutenabilité de l’exercice 2014.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SANTE 7 -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -156,7 +153,6 @@ Les crédits retracés par ces programmes ne sont toutefois pas représentatifs 
 L’autre principale caractéristique de la mission Santé réside dans le fait qu’elle ne comporte que des crédits relevant des titres 3 (dépenses de fonctionnement et de subvention pour charges de service public) et 6 (dépenses d’intervention), à l’exclusion des titres 5 (dépenses d’investissement) et 2 : les crédits de rémunération des personnels concourant aux actions de la mission figurent en effet dans le programme 3 Le programme 204 regroupe deux budgets opérationnels de programme (BOP) : le BOP DGS (qui recouvre les actions 12 à 18) et le BOP DGOS (qui comporte l’action 19), l’action 11 (pilotage de la politique de santé publique) étant commune aux deux BOP. 4 Le programme 183 est décliné en trois BOP : accès à la protection maladie complémentaire (action 1), aide médicale d’Etat (action 2) et fonds d’indemnisation des victimes de l’amiante (action 3).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SANTE 9 -->
 
 124 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative de la mission Solidarité, insertion et égalité des chances.
 
@@ -173,7 +169,6 @@ L’enveloppe de crédits initiale a été principalement modifiée par la loi d
 Hormis la LFR, peu de mouvements de crédit ont affecté la mission au cours de l’année 2013. Les crédits ouverts sur le programme 204 ont été complétés par un arrêté de reports de crédits du 28 mars 2013 (15 000 € en AE pour prendre en charge une réserve parlementaire non utilisée en 2012 et 2 629 389 € en CP afin de financer des opérations engagées en 2012 mais dont la liquidation n’a pu intervenir qu’en 2013). Les virements et les transferts de crédits ont porté sur des montants limités (moins de 200 000 euros au total).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t270 pages=10 -->
 - **Titre** : Tableau n° 2 : Programmation et exécution comparée 2012-2013
@@ -199,7 +194,6 @@ Alors qu’en 2012 les crédits disponibles des deux programmes ont connu une di
 La construction du budget 2013 de la mission Santé a été réalisée dans le cadre de l’instruction du Premier ministre en date du 11 mai 2010 sur le budget pluriannuel 2011-2013 et de la loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017, votée concomitamment à la LFI 2013, qui a remplacé la loi n° 2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011 à 2014.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SANTE 11 -->
 
 Les divers ajustements issus des travaux parlementaires ont conduit à une diminution en AE = CP de 973 800 €5 qui a porté uniquement sur le programme 204.
 
@@ -212,7 +206,6 @@ La recentralisation de certaines compétences sanitaires (vaccinations, dépista
 [^5]: 5 Le programme 204 a fait l’objet d’une majoration de crédits non reconductibles de 1,28 M€ correspondant à des réserves parlementaires et d’une minoration de 2,26 M€ portant sur les politiques de santé publique mises en œuvre en administration centrale (-986 107 euros), les projets régionaux de santé (-950 000 euros) et la modernisation de l'offre de soins (-323 893 euros). 6 Le programme 171 « Offre de soins et qualité du système de soins » a été intégré dans le programme 204 pour réunir les dépenses d’intervention destinées aux ARS. 7 L’Agence française de sécurité sanitaire des produits de santé (AFSSAPS), qui a été remplacée par l’ANSM, était essentiellement financée par des taxes affectées acquittées par les laboratoires pharmaceutiques. Afin de supprimer tout lien avec l’industrie pharmaceutique et ainsi éviter des conflits d’intérêt, ces taxes sont désormais perçues par l’Etat qui accorde à l’agence une subvention. 8 Programme 123 Conditions de vie Outre-mer.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### 2 - Les hypothèses de budgétisation
 
@@ -241,7 +234,6 @@ Seuls les crédits consacrés aux actions 11 (pilotage de la politique de santé
 [^9]: 9 La différence avec le montant de 1,22 Md€ inscrit dans la loi de programmation de 2010 résulte des modifications de périmètre intervenues en 2012 (134,9 M€ et 13,5 M€ liés à la budgétisation de l’ANSM et du CPP/CeNGEPS et 2,1 M€ liée à la recentralisation sanitaire).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SANTE 13 -->
 
 Dans son avis du 21 mars 2013 relatif au programme 204, le CBCM a identifié deux risques d'insoutenabilité liés, d'une part, à "une sous-programmation des frais de justice"10 (10,9 M€ budgétés par rapport à une estimation de 25,85 M€11), et d'autre part, à une insuffisance des crédits ouverts relatifs à la formation médicale initiale.
 
@@ -254,7 +246,6 @@ Il résulte de la justification au premier euro du PAP que le budget 2013 a ét�
 [^10]: 10 Contentieux traités par l’Office national d’indemnisation des accidents médicaux (accidents vaccinaux postérieurs à 2007 et Benfluorex), par la DGS (accidents vaccinaux antérieurs à 2007, contentieux indemnitaire en matière d’insalubrité) et par la DGOS (essentiellement liés à des officines de pharmacie). 11 Ce montant correspond au montant total des contentieux recensés, dont le taux de réalisation ne peut être prévu a priori. 12 Principalement une dotation de la branche AT-MP et subsidiairement des reprises sur provisions et des recettes du contentieux subrogatoire.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Si le CBCM a accordé son visa sur les documents de répartition initiale des crédits en décembre 2013, il a émis, le 28 février 2013, un avis favorable avec réserves sur le BOP AME du programme 183. En effet, malgré une réévaluation des économies attendues de la réforme de la tarification (-29 M€), un besoin de financement de 28,6 M€ a été identifié en raison d’un report de charges de 2012 alors évalué à 35,4 M€ (dont 6,2 M€ au titre de 2011). Le CBCM appelait également à un affinement des hypothèses d’évolution des dépenses en cours de gestion, les évaluations réalisées en janvier 2013 des dépenses d’AME (574,5 M€ en moyenne) signalant déjà un besoin de financement net sur l’exercice.
 
@@ -265,7 +256,6 @@ Comme en 2011 et à la différence de 2012, les deux programmes de la mission on
 [^13]: 13 Adoptée en LFR pour 2011 et entrée en vigueur au 1er janvier 2012, cette réforme procède au rapprochement de la facturation des prestations hospitalières bénéficiant aux titulaires de l’AME, qui était fondée sur une facturation en fonction du prix de journée propre à chaque hôpital, avec celle retenue pour les assurés sociaux de droit commun (fondée à 80 % sur la tarification à l’activité et à 20 % sur la base du tarif journalier de prestation). 14 L’AME recouvre trois dispositifs : l’AME de droit commun qui assure la couverture des soins des personnes étrangères en situation irrégulière résidant en France depuis plus de trois mois de façon ininterrompue et remplissant des conditions de ressources identiques à celles fixées pour l’attribution de la CMU-C, les soins urgents pour les personnes non éligibles à l’AME et les autres dispositifs (AME humanitaire accordée au cas par cas, les hospitalisations de patients évacués par l’hôpital de Mayotte vers des établissements de santé d’outre-mer ou de métropole).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SANTE 15 -->
 
 #### 1 - Le programme 183
 
@@ -290,7 +280,6 @@ Conformément à la circulaire DF-1BE-12-3207 du 29 novembre 2012, le taux de mi
 [^15]: 15 A l’exception de l’enveloppe de 40 M€ destinée à l’AME « soins urgents », dans la mesure où la convention avec la CNAMTS prévoit le versement des crédits votés en LFI. 16 La dotation de l’Etat au FIVA et au fonds CMU-C étant nulle depuis respectivement 2013 et 2009. 17 En prenant en compte la facturation sur douze mois en 2013 et l’augmentation des dépenses sur ce champ. En 2013, l’ATIH n’a pas actualisé les tarifs journaliers de prestation et n’a pu réaliser la comparaison par rapport à l’ancienne tarification.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t197 pages=16 -->
 - **Titre** : Tableau n° 5 : Evolution des dépenses d’AME 2011-2013
@@ -321,7 +310,6 @@ Plusieurs facteurs ont joué. Le PLF 2013 a été élaboré à partir des mêmes
 [^18]: 18 Les données d’exécution transmises par la CNAMTS au 31 août 2012 faisaient ainsi apparaître une baisse des dépenses de 13 % par rapport à 2011. Il est envisagé de modifier l'arrêté du 6 mai 2008 fixant les données comptables et statistiques communiquées par la CNAMTS sur l'AME afin de réduire les délais de remontée des informations et ainsi d'améliorer les prévisions.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SANTE 17 -->
 
 Outre des redéploiements internes au sein de l’action21, la LFR 2013 a rendu disponibles les crédits mis en réserve du programme 183 auxquels se sont ajoutés ceux du programme 204 (65 M€). Le principe d’auto-assurance au sein de la mission étant néanmoins insuffisant pour faire face à la hausse des dépenses d’AME, la LFR 2013 a dû transférer des crédits en provenance d’autres missions à hauteur de 91 M€. Au final, le programme 183 a été abondé de 156 M€ supplémentaires, portant ainsi les crédits de l’action de 588 M€ à 744 M€, soit une augmentation de 26,5 % du programme et de 7,2 % de la mission Santé. Ce financement complémentaire n’a toutefois pas permis de couvrir l’intégralité des dépenses d’AME de droit commun qui se sont établies à 715 M€ au 31 décembre 2013. 13 M€ se sont donc ajoutés à la dette cumulée de l’Etat vis-à-vis de la CNAMTS de 38,7 M€ pour la porter à 51,7 M€ fin 2013.
 
@@ -330,7 +318,6 @@ En plus de cette dette non réglée par l’Etat, la CNAMTS assume un reste à c
 [^19]: 19 La LFI pour 2011 a subordonné l’octroi de l’AME à une condition de stabilité de résidence et au paiement d’un droit annuel forfaitaire de 30 euros conditionnant le bénéfice de l’AME pour les majeurs. Elle a en outre prévu une délégation aux CPAM pour récupérer les indus, la restriction de la définition des ayants droit par l’exclusion des ascendants et des collatéraux, la restriction du champ de la prise en charge des actes et produits et une procédure d’agrément pour les soins hospitaliers coûteux programmés. 20 Avant 2012, la liquidation s’opérait un mois après la transmission de la facture. 21 3,2 M€ sur les 5 M€ budgétés au titre des autres dispositifs d’AME ont été redéployés au profit de l’AME de droit de commun, ces dépenses, bien qu’en progression, ayant été moins élevées que prévu. 22 En application de l’article L. 254-1 du code de l’action sociale et des familles.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t197 pages=18 -->
 - **Titre** : Tableau n° 6 :  Evolution des dépenses et des bénéficiaires d’AME
@@ -374,7 +361,6 @@ En plus de cette dette non réglée par l’Etat, la CNAMTS assume un reste à c
 La réserve de précaution initiale (34,8 M€ en AE et en CP) a été calculée par application du taux de 6 % ou du taux réduit de 0,5 % pour les dépenses de personnel des opérateurs23 et appliquée uniformément à toutes les unités budgétaires à l'exception des réserves parlementaires. La 23 Même si elle n’est pas encore considérée comme un opérateur, l'Agence de Wallis-et-Futuna s'est vue appliquée les taux prévus pour les opérateurs.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SANTE 19 -->
 
 régulation budgétaire a été renforcée par un surgel de 29 M€ en février 2013, ciblé sur certains opérateurs24 à hauteur de 26 M€ (en fonction du niveau de leur fonds de roulement et des projets en cours), les projets régionaux de santé (2 M€) et les politiques de santé mises en œuvre en administration centrale (1 M€).
 
@@ -395,7 +381,6 @@ Au final, les crédits disponibles du programme sont inférieurs de 9 % aux cré
 [^24]: 24 Agence de la biomédecine, Agence nationale de sécurité du médicament, Etablissement de préparation et de réponse aux urgences sanitaires, Institut national de prévention et d’éducation pour la santé, Centre national de gestion, Agence technique de l’information sur l’hospitalisation, Haute Autorité de santé et Agence de Wallis-et-Futuna. 25 Pour corriger des erreurs d’imputation de réserves parlementaires.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### 3 - Qualité et sincérité de la programmation et de la gestion
 
@@ -423,7 +408,6 @@ Au-delà des difficultés de l’exercice prévisionnel du fait des réformes su
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SANTE 21 -->
 
 Les moyens de la mission Santé relèvent quasi-exclusivement du titre 6 (dépenses d’intervention)26 et, au sein du titre 3, des subventions pour charges de service public, les dépenses de personnel étant supportées par le programme 12427.
 
@@ -445,7 +429,6 @@ Seul le programme 204 comporte des dépenses de fonctionnement de la catégorie 
 [^26]: 26 En LFI, l’intégralité des dépenses du programme 183 et plus de la moitié de celles du programme 204 correspondent à des transferts destinés pour l’essentiel, respectivement, à des ménages et à des collectivités, telles que des fonds, associations ou établissements publics. 27 Selon les schémas de déversement analytique du PAP 2013, le programme 124 contribue à hauteur de 187,4 M€ à la mission santé. Ces montants ont toutefois été revus à la baisse dans le PAP 2014 à la suite d’enquêtes d’activité réalisées en administration centrale et en services déconcentrées. Cette contribution est estimée à 70,1 M€ en 2013. 28 Ils représentent 43,8 % du total, le reste résultant d'achats de produits pharmaceutiques (12,9 %), de dépenses de communication (12,4 %) et de dépenses d'enquête ou d'étude (16 %).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### A - Des dépenses d’intervention très contrastées
 
@@ -470,7 +453,6 @@ Les dépenses d’intervention se répartissent en fonction de leur degré de ri
 [^29]: 29 A l'exception de l'AME humanitaire.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SANTE 23 -->
 
 #### 2 - Des dépenses d’intervention en baisse, à l’exception de l’AME et de la formation médicale initiale
 
@@ -501,7 +483,6 @@ Les principaux dispositifs d’intervention de la mission ont évolué de façon
 [^30]: 30 Ces dépenses correspondent aux indemnisations des victimes d’accidents vaccinaux intervenus après 2007 (3,015M€) et au fonctionnement du collège d’experts placé auprès de l’ONIAM dans le cadre de la procédure d’indemnisation des victimes du Benfluorex (1,685M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t209 pages=24 -->
 - **Titre** : Tableau n° 12 :  Evolution des dépenses d'intervention à périmètre courant
@@ -528,7 +509,6 @@ Seules les dotations de l’Agence de la biomédecine (ABM), de l'Institut natio
 Sur la période 2011-2013, les SCSP ont été marquées par le transfert au titre 6 des crédits versés aux ARS et la création de l'ANSM en 2012. A périmètre courant, la diminution des crédits porte sur 92 M€ (-23 %). Toutefois elle est près de 2,5 fois moins importante à périmètre constant (après exclusion des crédits ARS et inclusion de l'ANSM), puisqu'elle s'élève à 39,3 M€, soit une baisse de -9,5 %. 31 Seul le montant de la subvention versé à l’ANSES sera donc mentionné.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SANTE 25 -->
 
 #### 2 - Des réductions de crédits financées par une augmentation des taxes affectées et une ponction sur les fonds de roulement des opérateurs
 
@@ -543,7 +523,6 @@ Le fonds CMU-C perçoit la taxe de solidarité additionnelle aux cotisations d'a
 [^32]: 32 En 2011, l’INPES avait encaissé 5,7 M€. 33 Article L. 2133-1 du code de la santé publique. 34 La LFSS pour 2013 a notamment revalorisé de 30 euros le forfait de 370 euros versé par bénéficiaire aux organismes de base.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 b) Des dépenses de fonctionnement inégalement maîtrisées, financées
 
@@ -576,7 +555,6 @@ A la suite de la lettre de cadrage du Premier ministre en date du 28 juin 2012 i
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SANTE 27 -->
 
 Toutes les agences participent à cet effort, à l’exception de l’Agence technique de l’information sur l’hospitalisation (ATIH) en raison du développement de ses activités sur le secteur médico-social et de l’EHESP qui compense la diminution des emplois sous plafond par une hausse des emplois hors plafond. En 2013, l'ANSM a cependant intégré 10 ETP hors plafond dans ses effectifs sous plafond et a bénéficié de l’allocation temporaire de 13 ETP supplémentaires.
 
@@ -591,7 +569,6 @@ La réduction du financement budgétaire des opérateurs ne s’est donc pas tra
 Source : Cour des comptes à partie des données du ministère des affaires sociales et de la santé
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Afin de renforcer la maîtrise des dépenses de fonctionnement des opérateurs qui ont désormais tous signé (à l’exception de l’ANSM et du Fonds CMUC36) un premier contrat d’objectif et de performance avec l’Etat, la DGS a proposé diverses mesures d’économie dans le cadre de la négociation du budget triennal 2015-2017, notamment la mutualisation des fonctions supports des opérateurs, la rationalisation du secteur de la téléphonie en santé et la suppression des missions redondantes et jugées non pertinentes.
 
@@ -604,7 +581,6 @@ La différence entre les prévisions figurant dans le PLF 2013 et celles du PLF 
 [^36]: 36 Leurs COP sont en cours en préparation. 37 D’un montant de 2,1 Mds€ en 2010 (ce qui la plaçait au 8ème rang des dépenses fiscales les plus coûteuses), l’exonération de la taxe spéciale sur les conventions d’assurance en faveur des contrats responsables et solidaires (n° 560104) a été transformée en taxation à taux réduit par la LFI pour 2011 et affectée à la CADES. Ayant perdu son caractère budgétaire, cette nouvelle niche sociale n’est donc plus rattachée à la mission. 38 La dépense fiscale n° 300112 (exonération d’impôt sur les sociétés des organismes d’assurance sur les résultats portant sur la gestion des contrats d’assurance maladie relatifs à des opérations individuelles et collectives à adhésion obligatoire), jamais entrée en vigueur, a été supprimée par la LFR pour 2011 à la suite de sa qualification d’aide d’Etat par la Commission européenne. La dépense fiscale n° 560103 retrace diverses exonérations à la taxe spéciale sur les conventions d’assurance. La LFI pour 2010 ayant affecté le produit de cette taxe aux départements, elle n'est plus considérée comme une dépense fiscale de l’Etat. 39 Malgré l'augmentation du t aux réduit de 5,5 % en 2011 à 7 % en 2012 et 2013.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SANTE 29 -->
 
 Parmi les cinq dépenses fiscales qui représentent 98,8 % du total40, si les deux principales (qui correspondent à 92 % du total) ont déjà été évaluées positivement, trois ont été jugées fiscalement inefficaces41 ou n’ont pas encore fait l’objet d’évaluation42. Parmi les sept dépenses fiscales qui présentent un coût inférieur à 10 M€ ou qui ne sont pas chiffrables, quatre ont été considérées comme fiscalement efficaces (avec un score compris entre 1 à 3) ; trois n’ont pu être évaluées.
 
@@ -621,7 +597,6 @@ L’article 18 de la loi de programmation des finances publiques pour 2012-2017,
 Source : Cour des comptes
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SANTE 31 -->
 
 ## III - Régularité, performance, soutenabilité budgétaires
 
@@ -640,7 +615,6 @@ Comme les deux années précédentes, les objectifs sont stabilisés à un par a
 Près de dix ans après l'adoption de la loi du 9 août 2004 relative à la politique de santé publique, les objectifs du programme 204 apparaissent désormais disparates et d'importance inégale. Il en va ainsi, par exemple, de l'objectif de développer les bonnes pratiques alimentaires et la pratique d'une activité physique et de l'objectif d'accès à la greffe, qui constituent davantage des déclinaisons de l'objectif d'amélioration de l'état de santé de la population et de réduction des inégalités territoriales et sociales de santé.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 A la suite de la suppression en 2012 de l’indicateur sur la prévalence du tabagisme quotidien des jeunes que la Cour avait pourtant recommandé de rétablir, les indicateurs représentatifs de la mission Santé ne sont plus qu’au nombre de trois. Si ces indicateurs de résultat (qui portent sur les séropositivités diagnostiquées au stade « sida », la participation au dépistage organisé du cancer du sein et la consommation annuelle d’alcool par habitant) permettent de rendre compte de la pertinence des mesures prises pour lutter contre ces pathologies, ils ne donnent toutefois qu’une vision très partielle des axes stratégiques de la mission. Les crédits qui y sont consacrés en 2013 ne s'élèvent en effet qu'à 75 M€43, soit moins de 5,5 % des crédits de la mission Santé.
 
@@ -653,7 +627,6 @@ L'articulation entre les indicateurs du PAP et ceux des programmes de qualité e
 [^43]: 43 En CP : 7,44 M€ au titre de la lutte contre le VIH et les IST ; 11,8 M€ au titre de la lutte contre les pratiques addictives et 55,78 M€ pour la lutte contre le cancer. 44 Par exemple, le taux de reconnaissance des campagnes de l'INPES sur la nutrition, le pourcentage des plans nationaux ayant fait l'objet d'une révision sur une période de trois ans, l'écart entre la prévision et la réalisation de l'évolution des dépenses d'assurance maladie liées à l'activité des établissements de santé pour l'ATIH.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SANTE 33 -->
 
 ##### Tableau n° 16 : Articulation des indicateurs du PAP
 
@@ -668,7 +641,6 @@ Outre les réflexions engagées dans le cadre de la renégociation des CPOM 2015
 [^45]: 45 Qui compte trois objectifs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### 2 - Analyse des résultats
 
@@ -683,7 +655,6 @@ L’indicateur sur le délai moyen d’attribution de l’AME a été divisé en
 [^46]: 46 Dans le PLF 2012, la proportion de découverte de séropositivité diagnostiquée à un stage SIDA devait être inférieure ou égale à 9 % en 2013. Dans le PLF 2013, la cible 2015 est désormais inférieure ou égale à 12 %. La prévision actualisée 2013 est de 12,5 %. De même, le taux de participation au dépistage du cancer du sein devait être supérieur ou égal à 65 % en 2013, la cible a été ramenée à 55 % pour 2015. La prévision actualisée est de 53 %. La cible du PLF 2012 pour la consommation annuelle d'alcool par habitant était de 11,7 litre en 2013. Elle ne s'élève plus qu'à 11,25 en 2015. La prévision actualisée est de 11,5 l en 2013.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SANTE 35 -->
 
 L'évolution de ces indicateurs de résultat, renseignés grâce à un reporting organisé par la CNAMTS, dépend des actions mises en œuvre dans le cadre du programme 183. Une valeur cible ambitieuse n'a toutefois été fixée que pour l'un deux47, le PAP 2013 se bornant à indiquer que le délai moyen d'instruction des dossiers doit être orienté à la baisse48. Il n'est en revanche pas encore possible de mesurer l'évolution des deux autres sous-indicateurs mis en place par le PAP 201349.
 
@@ -698,7 +669,6 @@ Le ministère indique également qu'aucune conséquence budgétaire n'a été ti
 [^47]: 47 Le pourcentage des dossiers de demande d'AME présentant des ressources nulles faisant l'objet d'un contrôle approfondi des moyens d'existence devra être de 100 % en 2015. 48 Il s’est avéré que les CPAM ont interprété de façon divergente le délai d’instruction d’une demande, de sorte que les délais de 29 et 31 jours constatés en 2011 et 2012 ne sont pas forcément exacts. 49 Aucune donnée sur le délai moyen de délivrance de l'attestation n'était encore disponible pour 2013 et aucune prévision n’a pu être réalisée pour 2014. La prévision et la cible pour le pourcentage des dossiers contrôlés par entretien et ayant conduit à un refus du droit à l'AME ne peuvent être fixés, l'impact des contrôles sur les sorties de droit ne pouvant être estimé a priori.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### C - La soutenabilité budgétaire
 
@@ -711,7 +681,6 @@ Conformément au cadrage de la LPFP, la LFI pour 2014 a stabilisé les crédits 
 Bien que les dépenses liées à l’accès à la protection maladie complémentaire soient désormais débudgétisées et que la subvention d’équilibre versée par l’Etat ait disparu, une attention particulière devra être portée à la soutenabilité de celles-ci pour les organismes de sécurité sociale, compte tenu de l’accroissement sensible de ses charges, sous l’effet combiné de la crise économique, de la meilleure information et de la revalorisation de l’ACS.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SANTE 37 -->
 
 ## IV - Les recommandations de la Cour
 
@@ -732,7 +701,6 @@ MISSION SANTE
 39
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ### B - Récapitulatif des recommandations formulées au titre de la gestion 2013
 
@@ -751,7 +719,6 @@ Recommandation 3 : Examiner, en application de l’article 18 de la LPFP de 2012
 Recommandation 4 : Accentuer l'effort de maîtrise des dépenses de fonctionnement courant et de personnel des opérateurs.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SANTE 41 -->
 
 ANNEXES
 
@@ -760,7 +727,6 @@ ANNEXES
 Source : Cour des comptes à partir des données du ministère des affaires sociales et de la santé
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### Tableau n° 18 : Dépenses de personnel et de fonctionnement courant des opérateurs de la mission santé
 

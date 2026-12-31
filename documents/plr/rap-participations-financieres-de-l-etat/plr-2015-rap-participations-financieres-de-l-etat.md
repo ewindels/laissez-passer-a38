@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l'État
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLR 2015 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -115,7 +112,6 @@ Les opérations retracées sur le compte sont de deux types : 1. L’investissem
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -135,7 +131,6 @@ Le Commissaire aux participations de l’État, directeur général du service �
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2015 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -164,7 +159,6 @@ Ces cessions s’inscrivent dans le cadre d’une politique de gestion active de
 -du versement du solde de la trésorerie de l’EPFR suite à sa dissolution (107,73 M€) ; - du remboursement des OCEANE Air France KLM souscrites en 2009 (103,44 M€) ; - de deux réductions de capital : GIAT Industries (61 M€) et SOFRESA (0,21 M€) ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 11 -->
 
 -de deux cessions intervenues pour des montants plus limités à hauteur de 26,56 M€ et 20,27 M€ et correspondant respectivement à une offre réservée aux salariés (ORS) d’ENGIE, conformément aux dispositions de l’article 11 de la loi n° 86-912 du 6 août 1986 relative aux modalités de privatisation et faisant suite à la cession de 75 millions de titres par l’État en juin 2014 et à la cession des titres ADIT à Holding SP détenue à 71 % par Bpifrance et 29 % par l’État ; - des retours sur investissement au profit de l’État émanant de fonds de capital-risque (15,06 M€) ; - du remboursement de l’avance actionnaire accordée début 2015 à la Société Immobilière de Guyane (SIGUY), par l’intermédiaire de l’Agence française de Développement (8,5 M€).
 
@@ -199,7 +193,6 @@ En revanche, le remboursement de la quatrième tranche de l’avance actionnaire
 Les remboursements de créances liées aux autres investissements de l’État de nature patrimoniale s’élèvent à 118,5 M€ et correspondent aux opérations suivantes : - remboursement des obligations à option de conversion et/ou d’échange en actions nouvelles ou existantes ("Océane") émises en 2009 par Air France-KLM pour un montant de 103,44 M€ (non prévu lors de l’élaboration du PLF 2015) ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2015 -->
 
 -les retours sur investissement pour l’État de plusieurs fonds de capital-risque dont le Fonds public pour le capital-risque 2000 (FPCR 2000), le Fonds de fonds technologique 3 (FFT3), le Fonds public pour le capital-risque (FPCR), le Fonds de co-investissement pour les jeunes entreprises (FCJE) et le Fonds national d’amorçage (FNA). Le montant total encaissé est de 15,06 M€ contre 20 M€ prévu en LFI. Le montant inscrit en LFI était purement indicatif dans la mesure où les recettes dépendent des décisions prises par les gestionnaires des fonds en fonction des opportunités de réalisation de cessions de participations.
 
@@ -214,7 +207,6 @@ Deux versements du budget général ont été effectués pour un montant de 804,
 Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 2015.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS Participations financières de l'État Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -238,7 +230,6 @@ Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 20
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -268,7 +259,6 @@ Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 20
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l'État
 
@@ -286,7 +276,6 @@ Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 20
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l'État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -313,7 +302,6 @@ Dans ce contexte, la finalité du programme est de contribuer à la meilleure va
 S'agissant du bilan des cessions et investissements, l’APE a réalisé en 2015 pour 2,3 milliards d'euros de cessions, qui ont essentiellement concerné Safran, Engie et l'aéroport de Toulouse-Blagnac, et investi pour plus de 1,2 milliard d'euros, principalement dans des titres Renault et Air France-KLM.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 Opérations en capital intéressant les participations financières de l'État RAPPORT ANNUEL DE PERFORMANCES Programme n° 731 17 -->
 
 Outre ces objectifs, l’APE veille à la généralisation des bonnes pratiques en matière de gouvernance d’entreprise et assure un suivi renforcé des résultats et des perspectives des entreprises, de leur stratégie, et notamment de leurs opérations de croissance externe sous des aspects économiques, industriels et sociaux.
 
@@ -336,7 +324,6 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 ### INDICATEUR 2.2 Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -389,7 +376,6 @@ Explication sur la construction de l’indicateur : Le Total Shareholder Return 
 TSR = (P1 – P0 + D1 + C1) / P0 P1  et P0 étant la valeur du portefeuille en début et fin de période (ajusté par la variation du nombre d’actions en circulation), D 1 les dividendes reçus au cours de la période, et C1 le produit des cessions nettes des sommes éventuellement réinvesties.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 19 -->
 
 Source des données : seul le portefeuille coté, soit 13 participations sur un total de 77, est pris en compte pour le calcul du TSR, cours de bourse, données budgétaires pour les dividendes perçus.
 
@@ -435,7 +421,6 @@ Commentaires techniques
 Explications sur la construction de l’indicateur : cet indicateur reflète les conditions d’exécution des opérations ainsi que leur caractère opportun. Il est fixé en valeur et en pourcentage en rapportant les produits de cessions effectifs à ceux qui résulteraient si les opérations avaient été effectuées au cours moyen constaté sur les 6 mois précédents et les 6 mois suivants.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Pour 2013, il s’agit de deux cessions de titres Safran (mars et novembre), de deux cessions de titres EADS en avril 2013 dont une dans le cadre du rachat de ses titres par la société, et d’une cession de titres ADP. Pour 2014 il s’agit de deux cessions, l'une effectuée par l'Etat en direct et concernant les titres GDF Suez ; la seconde a été effectuée par SOGEPA et concernait les titres Airbus (ex EADS). Pour 2015, il s'agit de la cession de titres Safran et ENGIE (ex GDF Suez).
 
@@ -480,7 +465,6 @@ La cession de titres Safran de mars a été réalisée dans des conditions de ma
 Les titres ENGIE ont été cédés sur le marché dans des conditions qui ont permis à l’ État de dégager des recettes de cession aux conditions du marché et sans décote, sous la contrainte de prix minimum de vente fixé par la CPT.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -529,7 +513,6 @@ Les titres ENGIE ont été cédés sur le marché dans des conditions qui ont pe
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -572,7 +555,6 @@ Les titres ENGIE ont été cédés sur le marché dans des conditions qui ont pe
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -593,7 +575,6 @@ Les titres ENGIE ont été cédés sur le marché dans des conditions qui ont pe
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -622,7 +603,6 @@ Les titres ENGIE ont été cédés sur le marché dans des conditions qui ont pe
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -660,7 +640,6 @@ Les titres ENGIE ont été cédés sur le marché dans des conditions qui ont pe
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p026-t161 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -695,7 +674,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -747,7 +725,6 @@ D’autre part, suite à la création du Fonds Accélération Biotech Santé, 10
 Le programme 731 est mobilisé pour contribuer au renforcement des fonds propres de l’Agence française de développement (AFD), rendu nécessaire par l’entrée en vigueur des règles de « Bâle III » transcrites en droit de l’Union européenne par la directive CRD4 et le règlement CRR du 26 juin 2013. Conformément au courrier du 28 mars 2014 adressé à l’AFD par le ministre de l’économie et des finances, l’État a commencé à souscrire à un montant total de 840 M€ de titres de fonds propres additionnels de catégorie 1 (« Additional Tier1 ») à émettre en 3 tranches annuelles entre 2015 et 2017. Les titres prennent la forme d’obligations perpétuelles rémunérées au taux de la ressource à condition spéciale du compte de concours financiers « Prêts aux États étrangers ». En 2015, le montant de l’émission s’est élevé à 280 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - Augmentation de capital du Laboratoire français du Fractionnement et de Biotechnologies (LFB)
 
@@ -788,7 +765,6 @@ Pour atteindre l’objectif fixé par le Président de la République de constru
 L’État a souscrit pour un montant de 4,14 M€ à l’augmentation de capital de Holding SP, détenue à 71 % par Bpifrance et à 29 % par l’État. Cette augmentation de capital a permis à Holding SP de financer l’acquisition des 34 % du capital détenus par l’État dans l’ADIT, leader français de l’intelligence économique. La cession par l’État, via Holding SP, de 24 % du capital de l’ADIT à Bpifrance est cohérente avec sa mission de financement de la croissance des PME. La présence de Bpifrance au capital de l’ADIT permet par ailleurs à l’ADIT de bénéficier de son réseau et de son expertise pour son développement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 <!-- tableau id=p029-t162 pages=29 -->
 - **Titre** : ACTION N° 03 Achats ou souscriptions de titres, parts ou droits de société
@@ -823,7 +799,6 @@ Différents achats de parts ont eu lieu au cours de l’année 2015.
 - Divers achats de titres L’État s’est porté acquéreur d’une action Alstom pour 29,34 € et d’une action GEAST pour 1€ (co-entreprise entre General Electrics et Alstom regroupant les anciennes activités vapeur-nucléaire d’Alstom).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p030-t162 pages=30 -->
 - **Titre** : ACTION N° 04 Autres investissements financiers de nature patrimoniale
@@ -868,7 +843,6 @@ En 2015, 3,5 M€ ont été versés au profit du Fonds de fonds technologiques 3
 Les dépenses effectuées en 2015 ont concerné l’ensemble des frais liés aux opérations Renault, Safran, Air France-KLM, ENGIE et Aéroport de Toulouse-Blagnac (commissions, taxe sur les transactions financières, etc.), ainsi que la couverture par des options de vente et d’achat à prix fixe souscrites pour les opérations Renault.
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l'État et d'établissements publics de l'État
 
@@ -886,7 +860,6 @@ Les dépenses effectuées en 2015 ont concerné l’ensemble des frais liés aux
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -907,7 +880,6 @@ Les cessions et emplois ont dégagé en 2015 un solde qui a permis à la fois d�
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 Désendettement de l'État et d'établissements publics de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -953,7 +925,6 @@ En 2014, le montant du produit des cessions d’actifs affecté au désendetteme
 Concernant l’indicateur 1.2, la part affectée au désendettement (800 M€) rapportée aux réinvestissements réalisées en 2015 (soit 1,8 milliard d’euros principalement consacrés à l’achat de titres Renault et Air France-KLM ainsi qu’à l’augmentation de capital de l’AFD) est plus faible qu’initialement envisagée, compte tenu des conditions de marché qui ont limité le volume des cessions permettant de financer le désendettement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -988,7 +959,6 @@ Concernant l’indicateur 1.2, la part affectée au désendettement (800 M€) r
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 35 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1015,7 +985,6 @@ Concernant l’indicateur 1.2, la part affectée au désendettement (800 M€) r
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1034,7 +1003,6 @@ Concernant l’indicateur 1.2, la part affectée au désendettement (800 M€) r
 (*) y.c. FDC et ADP
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1055,7 +1023,6 @@ Concernant l’indicateur 1.2, la part affectée au désendettement (800 M€) r
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1086,7 +1053,6 @@ Concernant l’indicateur 1.2, la part affectée au désendettement (800 M€) r
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 39 -->
 
 <!-- tableau id=p039-t161 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1121,7 +1087,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -111,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Engagements financiers de l'État
 
@@ -126,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements financiers de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -160,7 +157,6 @@ Par ailleurs, deux programmes de la mission ne sont pas dotés de crédits pour 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Engagements financiers de l'État Mission 9 -->
 
 ### OBJECTIF MEB.2 (P145.1) : Favoriser l’investissement dans le logement en préservant l'équilibre financier du fonds d'épargne
 
@@ -182,7 +178,6 @@ Par ailleurs, deux programmes de la mission ne sont pas dotés de crédits pour 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -214,7 +209,6 @@ Par ailleurs, deux programmes de la mission ne sont pas dotés de crédits pour 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Engagements financiers de l'État Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -246,7 +240,6 @@ Par ailleurs, deux programmes de la mission ne sont pas dotés de crédits pour 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements financiers de l'État Mission ANALYSE DES COÛTS PLF 2018 -->
 
 ## ANALYSE DES COÛTS
 
@@ -267,7 +260,6 @@ Ces 4,9 M€ de déversements sont constitués :
 - à 29 % (1,4 M€) de crédits en provenance du programme de soutien 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 ANALYSE DES COÛTS Engagements financiers de l'État Mission 13 -->
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
@@ -319,7 +311,6 @@ Ces 4,9 M€ de déversements sont constitués :
 La mission « Engagements financiers de l’État » étant uniquement bénéficiaire de déversements, et non contributrice, les modalités de déversement en provenance des programmes 305 et 218 sont détaillées dans leurs missions respectives (missions « Économie » et « Gestion des finances publiques et des ressources humaines »).
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 117 -->
 
 # Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 
@@ -337,7 +328,6 @@ La mission « Engagements financiers de l’État » étant uniquement bénéfic
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -356,7 +346,6 @@ Le responsable du programme est la directrice générale du Trésor, présidente
 La Banque de France participe à la mise en œuvre du programme en tant que teneur du compte unique du Trésor ainsi qu’en tant que prestataire de services spécifiques, notamment dans le cadre des adjudications de titres d’État. La Caisse de la dette publique (CDP), établissement public administratif créé par l’article 32 de la loi de finances rectificative pour 1986, modifié par l’article 125 de la loi de finances pour 2003, est susceptible d’intervenir sur le marché secondaire pour en assurer la liquidité et pour amortir des titres de dette publique, concourant à la qualité de la signature de l’État.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) PROJET ANNUEL DE PERFORMANCES Programme n° 117 17 -->
 
 Les dépenses de fonctionnement de l’AFT ne sont pas retranscrites dans ce programme. Conformément à l’article 22 de la LOLF, précisé par l’article 113 de la loi de finances rectificative pour 2004, seuls les honoraires et commissions réglés lors de l’émission des titres, les frais de promotion des titres d’État et les frais de tenue de comptes de règlement et de livraison sont rattachés aux opérations budgétaires relatives à la dette et à la trésorerie de l’État. Les autres opérations de gestion courante sont rattachées, quant à elles, au programme « Stratégie économique et fiscale » de la mission « Économie » et aux programmes « Conduite et pilotage des politiques économique et financière » et « Entretien des bâtiments de l’État » de la mission « Gestion des finances publiques et des ressources humaines ».
 
@@ -385,7 +374,6 @@ Les dépenses de fonctionnement de l’AFT ne sont pas retranscrites dans ce pro
 ### INDICATEUR 4.2 Incidents d’exécution des opérations de dette et de trésorerie
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -439,7 +427,6 @@ Précisions méthodologiques
 Cet indicateur est construit à partir des données de chaque adjudication. Le taux de couverture moyen est égal à la moyenne pour chaque adjudication du rapport entre volume demandé et volume servi pondérée par le volume servi. Le pourcentage de 256 réalisé en 2016 pour les BTF signifie qu’au cours de l’année 2016 la demande lors de chaque adjudication de BTF a été en moyenne 2,56 fois supérieure au volume de BTF émis. Source des données : Agence France Trésor
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 19 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -474,7 +461,6 @@ Source des données : Agence France Trésor
 L’objectif de solde en fin de journée est fixé d’après l’encours rémunéré par la Banque de France au taux EONIA (Euro OverNight Index Average). Cet encours est actuellement d’environ 590 M€. Au-delà de cet encours, les montants déposés ne sont pas rémunérés ou coûtent le taux de facilité de dépôt de la BCE si celui-ci est négatif. En conséquence, l’objectif poursuivi par l’AFT est d’atteindre une cible de solde comprise entre 580 et 600 M€ en fin de journée. En effet, lorsque les placements de l’AFT sont réalisés à des taux supérieurs à 0 (ou supérieurs au taux de la facilité de dépôt de la BCE si celui-ci est négatif), viser ce solde permet de minimiser le coût de la trésorerie de l’État et donc de répondre à l’intérêt du contribuable. Si la rémunération proposée sur le marché est meilleure que l’EONIA, l’AFT peut réduire son encours à la Banque de France jusqu’à 70 M€. Ce montant correspond à une encaisse minimale de sécurité. La cible de solde est alors de 70 à 80 M€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Alors que la performance s’était stabilisée à haut niveau en 2011, 2013 et 2014 (90 %), la faiblesse des rémunérations proposées sur le marché ont réduit les opportunités de placement par l’AFT des excédents de trésorerie. En conséquence, le faible nombre de jours où une cible peut être définie tend à rendre non significative la mesure de l’indicateur. Dans ce contexte, l’objectif de 85 % retenu l’an dernier pour 2017 est reconduit sans changement.
 
@@ -507,7 +493,6 @@ Afin de conduire sa mission de gestion de la trésorerie de l’État, l’AFT r
 Historiquement, la qualité des annonces faites à l’AFT a bénéficié (i) de la mise en place du système d’annonces au Trésor (SAT) en 1999, qui a permis de réduire fortement l’encaisse de fin de journée sur le compte unique à la Banque de France et de mettre en œuvre une véritable gestion active de la trésorerie de l’État ; (ii) de l’ajout en 2011 à l’application de tenue du compte à la Banque de France d’un module dit de « supervalidation », qui assure que les virements supérieurs à un million d’euros qui n’ont pas été annoncés la veille ne peuvent être exécutés sans l’approbation de l’AFT. La qualité des annonces est mesurée en rapportant, pour les collectivités locales et les établissements publics et pour les seules opérations supérieures à un million d’euros, le volume des annonces de la veille au volume des opérations effectivement passées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 21 -->
 
 ### INDICATEUR 3.1 Taux d’annonce des correspondants du Trésor
 
@@ -551,7 +536,6 @@ Le contrôle des risques est un élément essentiel de sécurisation des opérat
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -608,7 +592,6 @@ Source des données : Agence France Trésor
 Les prévisions et cible pour cet indicateur sont fixées conventionnellement à 0, quand bien même la probabilité d’obtenir un tel résultat est faible. Par ailleurs, dans de nombreux cas, les incidents sont le fait d’organismes ou de prestataires externes (Banque de France, Euroclear France ou contreparties des opérations de trésorerie, par exemple). Dans ces cas l’AFT n’a pas de prise directe sur leur survenue.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -635,7 +618,6 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -660,7 +642,6 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 25 -->
 
 <!-- tableau id=p025-t237 pages=25 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -674,7 +655,6 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -711,7 +691,6 @@ Pour 2017. Le besoin de financement s’établit à 191,7 Md€, contre 185,4 Md
 Pour 2018. Le besoin de financement est principalement constitué d’un déficit à financer de 82,9 Md€ et d’amortissements de titres à moyen/long terme qui devraient atteindre 120,1 Md€ (119,4 Md€ hors supplément d’indexation, versé aux détenteurs de l’OAT€i qui sera remboursé en 2018). Ce besoin sera essentiellement couvert par un volume d’émissions de dette à moyen/long terme de 195,0 Md€.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 27 -->
 
 <!-- tableau id=p027-t114 pages=27 -->
 | montants en milliards d’euros | Exécution 2015 | Exécution 2016 | 2017 LFI | 2017 révisé | 2018 PLF |
@@ -749,7 +728,6 @@ source : Banque centrale européenne
 source : Bloomberg
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Scénario de taux à moyen et long terme. Lors de l’adjudication du 7 septembre, le taux à l’émission de l’OAT de référence à 10 ans est ressorti à 0,67 %. À cette date le taux moyen à l’émission de titres à 10 ans atteint 0,83 % pour 2017, après 0,48 % en 2016.
 
@@ -824,7 +802,6 @@ source : Banque de France ; Agence France Trésor
 Inflation. L’estimation pour 2018 de la provision pour charge d’indexation du capital des titres indexés s’appuie sur les prévisions d’inflation (prix à la consommation hors tabac) retenues pour la construction du budget 2018 (+1,0 % en moyenne annuelle pour la France et +1,2 % pour la zone euro). En pratique, du fait du mode de construction des références d’inflation utilisées pour le calcul de cette provision, la charge budgétaire prévue pour 2018 repose essentiellement sur l’évolution anticipée des prix entre mai 2017 et mai 2018, soit +1,1 % pour la France et +1,2 % pour la zone euro.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 29 -->
 
 Sur la base d’un encours de 200 Md€, indexation incluse, la variation de la charge annuelle d’indexation est actuellement de l’ordre de +/- 0,2 Md€ pour une variation de +/- 0,1 % de l’inflation.
 
@@ -837,7 +814,6 @@ source : Insee ; Agence France Trésor
 source : Eurostat ; Agence France Trésor
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -870,7 +846,6 @@ source : Eurostat ; Agence France Trésor
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -902,7 +877,6 @@ La principale technique d’émission de l’État est l’adjudication. Elle es
 Les adjudications de titres à moyen et long terme se font à des dates et horaires prédéfinis au moment de la publication du programme indicatif annuel. Les titres à taux fixe à long terme sont émis tous les premiers jeudis du mois, à l’exception des mois d’août et décembre. Les titres à moyen terme et les titres indexés sont émis tous les troisièmes jeudis du mois, à l’exception des mois d’août et décembre. Le calendrier prévoit en outre deux dates d’adjudication optionnelles, qui sont retenues ou non en fonction de la demande des investisseurs. Il s’agit des premiers jeudi d’août et de décembre. Les adjudications optionnelles peuvent porter indifféremment sur toutes les catégories de titres. Par ailleurs, l’État émet ponctuellement des titres par voie de syndication lorsqu’il s’agit de créer des nouvelles souches avec une maturité très longue.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les adjudications de titres de court terme sont organisées tous les lundis. L’État propose généralement trois titres, de maturités 3 mois, 6 mois et 12 mois. Les adjudications de court terme de la fin du mois de décembre peuvent être de montants plus faible, voire annulées, compte-tenu de la moindre liquidité sur le marché monétaire à cette période.
 
@@ -950,7 +924,6 @@ En 2018 par rapport à 2017 (révisé), la charge budgétaire de la dette diminu
 En 2018, la charge budgétaire de la dette atteindrait, sous les hypothèses de financement, de taux et d’inflation présentées précédemment, 40,2 Md€, soit 0,4 Md€ de moins que la charge enregistrée en 2016 et 0,5 Md€ de moins que la charge aujourd’hui prévue pour 2017.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 33 -->
 
 Charge budgétaire de la dette négociable évolution d’une année à l’autre et décomposition ( Md€)
 
@@ -978,7 +951,6 @@ Compte tenu des évolutions présentées précédemment dans le tableau de finan
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SIMULATION D’UN CHOC DE TAUX ET SENSIBILITÉ À L’INFLATION
 
@@ -991,7 +963,6 @@ En raison du refinancement progressif de la dette, l’impact sur le taux d’in
 (*) Charge de la dette en comptabilité maastrichtienne divisée par l’encours de la dette en début d’année.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 35 -->
 
 S’agissant de l’inflation, une variation des indices de prix à la consommation de +/-0,1 % induit une variation de la charge d’environ +/-0,2 Md€. En tenant compte d’un choc d’inflation de 0,5 % simultané au choc de taux de 1 %, l’impact total, ajoutant le surcroît de charge d’indexation au surcroît de charge d’intérêt, est présenté ci-contre.
 
@@ -1023,7 +994,6 @@ ACTION N° 03 2,3 %
 La gestion de la trésorerie a pour objectif de permettre à l’État d’honorer ses engagements financiers. Ceci consiste à s’assurer que la situation de trésorerie rende toujours possible l’exécution des dépenses qui viennent s’imputer sur son compte unique à la Banque de France. Aux termes de l’article 123 du traité sur le fonctionnement de l’Union européenne, la Banque de France a l’interdiction d’accorder des avances à l’État. En conséquence, l’AFT veille à ce que le compte unique du Trésor à la Banque de France présente chaque soir un solde créditeur, une fois exécuté l’ensemble des opérations de la journée. Dans le même temps, afin de minimiser le coût pour le contribuable, elle calibre au plus juste les émissions de dette et place les excédents ponctuels de trésorerie.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 L’État bénéficie du principe de centralisation des trésoreries publiques. En vertu de ce principe, la quasi-totalité des entités publiques françaises ont l’obligation de déposer leurs fonds au Trésor. Par conséquent, le compte unique du Trésor est affecté par l’ensemble des mouvements financiers exécutés par les comptables publics et dont le suivi comptable est assuré par la direction générale des finances publiques. Les mouvements concernent tant la vie financière de l’État que celle des correspondants du Trésor. Ces mouvements sont centralisés en temps réel par la Banque de France sur un compte unique. L’AFT est chargée de la gestion des liquidités disponibles sur le compte. Les relations entre l’État et la Banque de France, en tant que teneur de compte, sont régies par une convention de tenue de compte. Cette convention précise, en particulier, les conditions dans lesquelles l’État peut suivre en temps réel l’imputation sur son compte des opérations réalisées en recettes et en dépenses.
 
@@ -1050,7 +1020,6 @@ L’impact budgétaire de la gestion de trésorerie de l’État correspond à l
 Suite aux décisions de la Banque Centrale Européenne prises en 2014, la trésorerie laissée sur le compte du Trésor à la Banque de France est actuellement rémunérée, jusqu’à un seuil fixé par voie conventionnelle, au taux des opérations à un jour du marché interbancaire (EONIA), et au-delà du même seuil, au taux de la facilité de dépôt. Avec un taux de la facilité de dépôt à -0,40 % depuis le 16 mars 2016 et du fait de l’abondance de liquidités résultant de l’assouplissement quantitatif mené par la BCE, les taux du marché interbancaire à court terme sont en territoire négatif. En conséquence, la trésorerie disponible est actuellement rémunérée négativement. Cette charge est le miroir des recettes perçues sur les emprunts à court terme de l’État. Il est fait l’hypothèse que la situation de taux négatifs se prolongerait en 2018. Cependant, la remontée attendue des taux conduirait à une diminution de la charge nette issue des disponibilités. La charge des dépôts des correspondants (hors fonds non consommables destinés aux investissements d’avenir) se stabilise. Hors fonds non consommables des investissements d’avenir, la charge nette de la trésorerie diminuerait, de 0,3 Md€ à 0,2 Md€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 37 -->
 
 Pour 2017 les montants de dépense budgétaire seront revus lors de la loi de finances rectificative de fin de gestion. Les opérations de placements et la rémunération des correspondants génèrent une charge nette plus élevée, en conséquence du maintien des taux de court terme à un niveau plus bas qu’en hypothèses de la loi de finances initiale pour 2017.
 
@@ -1065,7 +1034,6 @@ Pour 2017 les montants de dépense budgétaire seront revus lors de la loi de fi
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 114 -->
 
 # Appels en garantie de l'État (crédits évaluatifs)
 
@@ -1083,7 +1051,6 @@ Pour 2017 les montants de dépense budgétaire seront revus lors de la loi de fi
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1106,7 +1073,6 @@ Plusieurs considérations ont guidé la définition du dispositif de performance
 - les garanties sont des instruments au service de politiques sectorielles variées qui dépendent pour la plupart d’autorités administratives différentes du responsable de ce programme. La performance d’une garantie doit donc être évaluée à la lumière de la politique sectorielle qui la sous-tend. L’objectif du responsable de programme est de définir les conditions de la garantie propres à maximiser son effet de levier tout en limitant le risque financier encouru par l’État. En effet, les garanties accordées par l’État sont des engagements hors bilan qui exposent l’État à un risque financier à un terme plus ou moins éloigné. Le niveau d’exposition de l’État doit ainsi rester cantonné dans des limites raisonnables qui dépendent de l’analyse des risques et des bénéfices propres à chaque dispositif ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 Appels en garantie de l'État (crédits évaluatifs) PROJET ANNUEL DE PERFORMANCES Programme n° 114 41 -->
 
 - par ailleurs, l’efficacité des garanties ne peut être appréciée que sur une durée limitée, dans la plupart des cas inférieure à la durée de la garantie, qui est généralement longue. Les objectifs d’efficacité socio-économique de ce programme se rapportent ainsi aux dispositifs toujours actifs et aux garanties nouvellement octroyées. Du fait des contraintes fortes qui pèsent sur le responsable de programme et de l’hétérogénéité des garanties octroyées, il ne peut ainsi être défini un indicateur synthétique de performance des garanties de l’État permettant d’apprécier à la fois l’effet de levier des garanties et le risque encouru par l’État. Les objectifs et indicateurs du programme portent donc sur l’action 4 « Développement international de l’économie française », sur laquelle la direction générale du Trésor exerce une action directe et continue. Garanties liées au développement international de l’économie française
 
@@ -1127,7 +1093,6 @@ L’une des garanties majeures en termes d’exécution gérée sur le programme
 - les éco-prêts à taux zéro (éco-PTZ) institués par l’article 99 de la loi n° 2008-1425 de finances pour 2009, ayant vocation à financer des travaux d’amélioration de la performance énergétique globale des logements achevés avant le 1er janvier 1990 et utilisés ou destinés à être utilisés en tant que résidence principale. Cette garantie des prêts à l’accession sociale et des prêts à taux zéro, prévue à l’article L. 312-1 du Code de la construction et de l’habitation, est gérée par la Société de Gestion des Financements et de la Garantie de l’Accession Sociale à la propriété (SGFGAS) pour le compte de l’État.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 <!-- tableau id=p042-t164 pages=42 -->
 - **Titre** : A mi-juin 2017, la répartition par catégorie des prêts versés qui ont bénéficié depuis l’origine du fonds de garantie de l’accession sociale est la suivante :
@@ -1164,7 +1129,6 @@ Eurostat a décidé en mars 2013 d’enregistrer en dépense budgétaire la reca
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 Appels en garantie de l'État (crédits évaluatifs) PROJET ANNUEL DE PERFORMANCES Programme n° 114 43 -->
 
 ### 2/ La garantie accordée en 2012 au Crédit immobilier de France
 
@@ -1185,7 +1149,6 @@ Les ministres des finances européens ont décidé, lors du Conseil ECOFIN excep
 - un dispositif inter-gouvernemental, le Fonds européen de stabilité financière (FESF, société anonyme de droit luxembourgeois), fondé par un accord-cadre signé le 7 juin 2010 par les États membres de la zone euro (modifié par un avenant à l’accord-cadre en date du 18 octobre 2011), destiné à apporter des financements aux États membres de la zone euro jusqu’à hauteur de 440 Md€. Afin d’accomplir les missions prévues par l’accord-cadre, le FESF peut émettre des emprunts bénéficiant de garanties apportées par l’ensemble des États membres de la zone euro (à l’exception du Portugal, de l’Irlande, de la Grèce et de Chypre, qui bénéficient – chacun depuis qu’il a fait l’objet d’une assistance financière européenne – d’une clause de « step-out » du mécanisme de garantie). Le ministre chargé de l’économie a été autorisé à apporter la garantie de l’État, à ce titre, par l’article 3 de la loi n° 2010-606 de finances rectificative du 7 juin 2010, qui a été amendé par l’article 8 de la loi n° 2011-1117 du 19 septembre 2011 de finances rectificative pour 2011 pour permettre à la France d’apporter sa garantie dans les conditions prévues dans l’avenant à l’accord-cadre. Cette garantie relève de l’action n° 5 « Autres garanties » du présent programme ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 - un mécanisme communautaire géré par la Commission européenne pour le compte des vingt-sept États membres, le Mécanisme européen de stabilisation financière (MESF), qui permet à l’Union européenne de lever jusqu’à 60 Md€ (garantis par le budget communautaire) pour venir en aide à un État « faisant face à des difficultés liées à des événements exceptionnels échappant à son contrôle » (article 122.2 du TFUE). En plus de sa capacité à accorder des prêts à des pays en difficulté dans le cadre d’un programme et à acheter des titres sur le marché primaire, les chefs d’État et de gouvernement de la zone euro ont également décidé, le 21 juillet 2011, lors d’un sommet exceptionnel, de donner la possibilité au FESF d’intervenir sur la base d’un programme établi à titre de précaution, de financer la recapitalisation des établissements financiers par des prêts aux gouvernements et d’intervenir sur les marchés secondaires. Le FESF est engagé dans le cadre de trois programmes d’assistance financière, pour un encours total de prêts de 174,6 Md€ au 30 juin 2017 : le programme irlandais depuis novembre 2010 (17,7 Md€), le programme portugais depuis mai 2011 (26 Md€), et le programme grec depuis mars 2012 (montant final de 130,9 Md€).
 
@@ -1200,7 +1163,6 @@ Le FESF a été créé en tant qu’institution temporaire et ne pouvait être m
 2Cet impact correspond à la quote-part de la France (22 % environ) dans l’encours des prêts déboursés par le FESF au 30 juin 2017 (174,6 Md€).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 Appels en garantie de l'État (crédits évaluatifs) PROJET ANNUEL DE PERFORMANCES Programme n° 114 45 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1225,7 +1187,6 @@ OBJECTIF 4 Répondre aux besoins des entreprises en garanties du risque exportat
 ### INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1259,7 +1220,6 @@ Source des données : Bpifrance Assurance Export.
 Depuis plusieurs années, l’objectif d’un indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit compris entre 2 et 4,5 a été retenu, tant pour le stock de garanties accordées que pour le flux de nouvelles garanties délivrées annuellement. Cet intervalle semble adapté aux caractéristiques de la procédure d’assurance-crédit publique. En effet, un indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit inférieur à 2 signifierait que l’État se substitue au marché privé pour des catégories de risques que celui-ci pourrait prendre en charge, ce qui contreviendrait au principe de subsidiarité. À l’inverse, un indice trop élevé serait le signe d’une prise de risque dont les conséquences financières pourraient être difficilement maîtrisables à moyen terme.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 47 -->
 
 Les exercices les plus récents sont caractérisés par une stabilisation de la valeur de l’indice appliqué au flux vers le haut l’intervalle cible, qui mécaniquement se répercute sur la valeur de l’indice moyen du stock (celui-ci connaissant donc une augmentation plus modérée). Cet accroissement de l’indice reste toutefois compatible avec l’objectif fixé. Du reste, elle s’explique en premier lieu par le volume important de garanties prises sur des pays de catégorie 5 ou 6 comme l’Égypte et traduit le caractère offensif des exportateurs français dans des zones émergentes, dont la catégorie OCDE est plus élevée, tendance qui a connu un regain depuis 2015. Le déclassement par l’OCDE de la notation de certains pays sur lesquels le stock de garanties publiques à l’export est élevé, comme le Brésil, a également contribué à cette tendance.
 
@@ -1288,7 +1248,6 @@ Mode de calcul : La position nette réévaluée correspond à la valeur de march
 Source des données : Bpifrance Assurance Export.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1326,7 +1285,6 @@ Les prévisions pour les premiers exercices budgétaires à la suite du transfer
 L’assurance prospection offre aux exportateurs un relais de trésorerie et une assurance contre l’échec de leurs actions de prospection à l’étranger. Le responsable de programme, par la sélection des dossiers, la définition des paramètres de garantie et la surveillance des délégations accordées au gestionnaire, s’assure que les garanties octroyées le sont dans des conditions qui permettent de maximiser l’effet de levier de la dépense et de limiter les risques de la procédure. Le premier indicateur retenu pour rendre compte de la performance de la procédure d’assurance prospection mesure « l’effet de levier » du dispositif, c’est-à-dire le montant d’exportations générées par euro d’indemnité versé dans le cadre de la procédure. Cet effet de levier est calculé en effectuant le quotient du montant des exportations générées grâce aux démarches de prospection couvertes par l’assurance prospection par les indemnités versées aux entreprises. Cet indicateur permet de mesurer l’impact de l’assurance prospection sur l’activité à l’exportation des entreprises qui en sont bénéficiaires, dans les zones au titre desquelles une couverture a été octroyée. Il prend en compte le volume d’exportations générées grâce au soutien public pendant l’intégralité de la durée de la garantie (période d’indemnisation et période d’amortissement définies dans le contrat). L’objectif de moyen terme est d’atteindre une valeur d’exportations de 20 € par euro d’indemnisation versé.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 49 -->
 
 Le second indicateur choisi est le « taux de retour en fin de période de garantie ». Il concerne les contrats pour lesquels la période de garantie s’achève au cours de l’année considérée. Cet indicateur permet de mesurer le résultat des actions de prospection conduites par les bénéficiaires au cours de la période pendant laquelle l’entreprise bénéficie des versements. Il est calculé à l’échéance de la période d’indemnisation. Cet indicateur permet d’évaluer l’efficacité de l’intervention publique sur une période plus courte que le premier indicateur. L’objectif de moyen terme est de maintenir cet indicateur aux alentours de 20 % et, si possible, d’en porter graduellement le niveau à 25 %.
 
@@ -1367,7 +1325,6 @@ Au vu de la tendance à la stabilisation du nombre de bénéficiaires et de la d
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -1407,7 +1364,6 @@ Ce double suivi (en nombre d’entreprises et en montants d’engagements) perme
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 51 -->
 
 Précisions méthodologiques
 
@@ -1422,7 +1378,6 @@ Les prévisions actualisées pour l’année 2017 traduisent, par rapport à la 
 En ce qui concerne les moins bons risques en nombre d’entreprises, les prévisions actualisées pour 2017 reprennent les prévisions formulées en PAP 2017 et sont égales aux valeurs cibles. En montant, en revanche, le calibrage prévu en PAP 2017 a dû être revu à la hausse en ce qui concerne la part de moins bons risques pour la garantie des cautions et celle des préfinancements. Cette révision tient compte des premières données disponibles qui affichent, comme l’année passée, une certaine polarisation de la situation des entreprises présentant des demandes et se matérialise par une augmentation de l’encours associé à des entreprises dont la note est inférieure ou égale à CCC. En dépit de cette évolution, les valeurs cibles ne sont pas modifiées et l’objectif est d’atteindre ces valeurs à horizon 2020. Les prévisions 2018 dont état d’une convergence progressive vers ces valeurs cibles
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1467,7 +1422,6 @@ En ce qui concerne les moins bons risques en nombre d’entreprises, les prévis
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 53 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1510,7 +1464,6 @@ En ce qui concerne les moins bons risques en nombre d’entreprises, les prévis
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p054-t237 pages=54 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1523,7 +1476,6 @@ En ce qui concerne les moins bons risques en nombre d’entreprises, les prévis
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 55 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1547,7 +1499,6 @@ En ce qui concerne les moins bons risques en nombre d’entreprises, les prévis
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1573,7 +1524,6 @@ En ce qui concerne les moins bons risques en nombre d’entreprises, les prévis
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 57 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1597,7 +1547,6 @@ Cette action retrace les dépenses liées à la mise en jeu de la garantie de l�
 - Les emprunts destinés à soutenir la filière bois suite à la tempête Klaus de janvier 2009. Désendettement des exploitants agricoles installés en Corse L’article 105 de la loi n° 2004-1485 de finances rectificative pour 2004 a accordé la garantie de l’État aux créances résiduelles de la procédure d’abandon de créances engagée par la Caisse régionale du Crédit agricole de la Corse, dans les conditions prévues dans la convention avec l’État en date du 29 janvier 2004. Cette garantie a été octroyée afin de faciliter la restructuration de la dette des agriculteurs surendettés installés en Corse. Le montant de l’encours s’élève au 31 décembre 2016 à 6,7 M€. Emprunts destinés à financer des compléments de primes à l’arrachage des vignes Conformément aux articles 120 et 121 de la loi n° 2005-1720 de finances rectificative pour 2005, la garantie de l’État a été accordée au Conseil interprofessionnel du vin de Bordeaux (CIVB) et à l’Interprofession du Beaujolais pour les emprunts destinés au financement de compléments de primes à l’arrachage des vignes. La garantie à l’Interprofession du Beaujolais n’a pas été mise en place car les viticulteurs de cette région n’ont finalement pas été intéressés par cette procédure. La garantie concernant le CIVB porte sur un total de tirages de 16,5 M€ en capital. L’encours en capital restant dû était de 9,2 M€ au 31 décembre 2015 et de 8,4 M€ au 31 décembre 2016. Emprunts destinés à soutenir la filière bois suite à la tempête Klaus L’article 20 de la loi n° 2009-431 du 20 avril 2009 de finances rectificative pour 2009 a accordé la garantie de l’État aux établissements de crédit sur les prêts qu’ils ont consentis aux opérateurs de la filière bois, destinés au financement des opérations d'achat, de mobilisation et de stockage des bois chablis issus des massifs forestiers des régions Aquitaine, Languedoc-Roussillon et Midi-Pyrénées touchés par la tempête Klaus des 24 et 25 janvier 2009. 180,7 M€ de prêts ont été garantis et accordés par les établissements de crédit, et l’encours de capital restant dû, net de la quotité garantie, était de 0,5 M€ au 31 décembre 2015 et de 0,07 M€ au 31 décembre 2016.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p058-t156 pages=58 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1642,7 +1591,6 @@ La garantie de l’État a été accordée :
 4Le même article prévoit une garantie des emprunts contractés en 2016 et 2017 par l’UESL auprès du fonds d’épargne, dans la limite d’un montant en principal de 200 M€, pour un projet d’investissement mis en œuvre par l’Association foncière logement (AFL).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 59 -->
 
 - les encours de prêts accordés à la société 2IDE qui finance des centres de formation dispensée par l’Établissement public d’insertion de la Défense (EPIDe) à destination des jeunes majeurs en difficulté, dans la limite de 540 M€ comme institué à l’article 144 de la loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006 ;
 
@@ -1698,7 +1646,6 @@ La sinistralité reste néanmoins très faible au regard de l’encours de prêt
 5Calculé comme le ratio entre la dépense budgétaire au titre de l’année n divisée par l‘encours de prêts à la fin de cette même année.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p060-t114 pages=60 -->
 | Génération | Proportion (en effectifs) | Taux de sinistralité flat (cumulé depuis l'origine) au sens des conventions (en montant) |
@@ -1730,7 +1677,6 @@ ACTION N° 03 1,3 %
 Cette action porte principalement les dispositifs de garantie suivants : Les garanties relatives aux passifs environnementaux Dans le cadre d’une garantie de passif, l’État s’est engagé, dans l’article 98 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010, sous certaines conditions, à prendre en charge dans la limite de 216 M€ une partie du coût de la dépollution des terrains des filiales de la Société nationale des poudres et explosifs (SNPE) cédées à Safran et transférées depuis juin 2016 dans la joint-venture Ariane Group (anciennement appelée Airbus Safran Launchers). Le montant des appels en garantie effectué à ce titre durant l’année 2016 s’est élevé à 1,5 M€ (contre 4,7 M€ en 2015) et devrait s’élever à 2,8 M€ environ en 2017. La garantie accordée à SNPE par l’État dans le cadre de la cession de SNPE Matériaux Énergétiques à Safran continuera à engendrer des dépenses en 2018 dont la tendance est à la décroissance.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 61 -->
 
 Garantie du financement de la LGV Sud Europe Atlantique Dans le cadre du plan de relance créé par l’article 6 de la loi n° 2009-122 du 4 février 2009 de finances rectificative pour 2009 puis modifié par l'article 101 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010, le ministre chargé de l’économie a été autorisé à octroyer, à titre onéreux, la garantie de l’État aux prêts accordés aux entreprises signataires d’un contrat de partenariat et destinés à financer des projets dont la réalisation est jugée prioritaire (dans la limite de 10 Md€ et pour les contrats déclarés éligibles au dispositif de garantie avant le 10 novembre 2010). Le seul projet pour lequel ce dispositif a été utilisé concerne la construction de la ligne à grande vitesse Sud Europe Atlantique. L’encours des prêts tirés garantis (en principal et intérêts) s’élève à 1,201 Md€ au 31 décembre 2016. Le régime de garanties à la construction navale Le régime de garanties à la construction navale permet à l’État d’octroyer sa garantie à des établissements de crédit, sociétés de financement, entreprises d'assurance et de réassurance et autres établissements garants accordant des cautionnements, garanties ou préfinancements aux entreprises du secteur de la construction navale pour la réalisation d'opérations de construction de navires civils dont le prix de vente est supérieur à 40 millions d'euros. Ce régime a été mis en place par l’article 119 de la loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005, puis modifié par l'article 101 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010, par l’article 76 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013 et par l’article 108 de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015.
 
@@ -1743,7 +1689,6 @@ Cette garantie, gérée par la Caisse française de développement industriel (C
 L’encours garanti évolue constamment en fonction des besoins des entités internes et des émissions ou remboursement de titres par la Caisse centrale du Crédit immobilier de France. Il atteignait 8,2 Md€ au 30 juin 2017 dont 0,5 Md€ de garantie interne et 7,7 Md€ de garantie externe.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p062-t156 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1783,14 +1728,12 @@ L’assurance-crédit consiste à couvrir les exportateurs, essentiellement à m
 - le risque de fabrication : l’exportateur est assuré contre le risque lié à l’interruption d’un contrat pendant la période d’exécution. En effet, pendant la fabrication, l’exportateur peut subir une perte si les travaux sont interrompus alors qu’il a engagé des dépenses. Le produit réalisé peut être inutilisable, ne plus trouver d’acheteur ou se vendre à perte. Le risque d’interruption de contrat est couvert jusqu’à la livraison ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 63 -->
 
 - le risque de crédit : la banque est assurée contre l’impossibilité ou le refus d’un acheteur étranger de remplir ses obligations. L’expression « risque de crédit » recouvre en pratique deux risques successifs : celui de non-paiement et celui de non-transfert. Pour un acheteur public, le risque de crédit se matérialise par un événement politique ou catastrophique. Dans le cas d’un acheteur privé, il faut y ajouter le risque commercial (carence du débiteur ou insolvabilité). Ce risque correspond à la part la plus importante des garanties délivrées. L’assurance-crédit concerne principalement les grands contrats de biens d’équipement dans les pays émergents, qui nécessitent un financement à moyen et long terme ou une assurance contre le risque politique (néanmoins, les difficultés économiques et financières rencontrées par certains pays européens ont créé une demande à destination de ces pays). Les engagements internationaux (notamment communautaires) de la France imposent à l’État de ne garantir que les risques non assurables par le marché, c’est-à-dire ceux qui sont les plus volatils ou les plus incertains. Les garanties pour des équipements de défense jouent un rôle important dans ce secteur, le risque d’embargo ne pouvant être assuré par le marché. Les modalités d’intervention de Bpifrance Assurance Export (précédemment de la Coface) pour le compte de l’État, ainsi que celles de tous les assureurs-crédits de l’OCDE, sont encadrées par des règles internationales établies à l’OCDE (Arrangement sur les crédits à l’exportation bénéficiant d’un soutien public), transposées en droit communautaire (règlement UE n° 1233-2011 du Parlement européen et du Conseil du 16 novembre 2011), et dont l’objectif est de garantir une concurrence saine et loyale entre les entreprises exportatrices. Des règles de développement durable et de bonne gouvernance ont également été introduites dans les procédures d'assurance-crédit publiques sur la base d’accords conclus à l’OCDE. Une évaluation de l’impact environnemental des projets est effectuée par une équipe spécialisée du gestionnaire des procédures, sur la base d’un questionnaire rempli par les entreprises. Les « principes directeurs relatifs aux entreprises multinationales » de l’OCDE sont rappelés dans les polices délivrées. En outre, des mesures spécifiques d’application de la convention OCDE sur la corruption dans les transactions commerciales internationales ont été mises en œuvre. L’exportateur doit s’engager à ce que le contrat objet de la garantie n’ait fait l’objet d’aucun acte de corruption. En cas de condamnation au titre des infractions prévues par la législation pénale, l'assuré est déchu du droit à indemnisation. Enfin, la transparence des procédures, forte demande de la société civile, a été accrue : les opérations importantes garanties font l’objet d’une publication sur le site Internet du gestionnaire ; les projets à fort impact environnemental font aussi l’objet d’une information sur le même site, et ce avant même l’octroi de garantie. La DG Trésor et le gestionnaire veillent à ce que les risques à l’exportation soient garantis dans un esprit de subsidiarité vis-à-vis du marché, à asseoir la politique d’assurance-crédit sur la base d’analyses approfondies des risques et de la solvabilité des pays et d’une approche volontariste de certains marchés. C’est l’objet de l’établissement de la « politique d’assurance-crédit », document approuvé chaque année par le ministre chargé de l’économie, sur proposition de la DG Trésor. La DG Trésor doit en outre s’assurer, en liaison avec la direction du Budget, que la procédure d’assurance-crédit dégage un solde net proche de zéro à long terme. Après une année 2015 marquée par un montant exceptionnellement élevé de promesses de garanties (21,9 Md€ en raison notamment d’importants contrats à destination de l’Égypte et du Qatar), le montant des promesses octroyées au cours de l’année 2016 s’élève à 16,7 Md€ soit une hausse de 12 % par rapport à 2014. En revanche, le nombre de garanties accordées a diminué de 11 % (151 en 2016 contre 169 en 2015). Le montant des contrats conclus bénéficiant d’une promesse de garantie baisse nettement, de 19,4 Md€ à 5,3 Md€. L’encours en assurance-crédit à fin 2016 se situe à 63,7 Md€ et est en augmentation sur les premiers mois de l’année 2017 (70,2 Md€ à fin juin 2017).
 
 Pour la première fois depuis 20 ans, la procédure d’assurance-crédit avait été déficitaire de 149 M€ en 2015. La cause de ce déficit exceptionnel résidait dans le montant particulièrement élevé des sinistres, du fait de l’indemnisation de la non-livraison à la Russie des bâtiments de projection et de commandement (BPC) de type Mistral pour un montant d’environ un milliard d’euros. La récupération associée à ce contrat en 2016 permet de compenser cet exercice déficitaire avec un exercice 2016 largement excédentaire. Ce sont finalement 2,4 Md€ de recettes non fiscales qui sont venues alimenter le budget général.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### 2. Assurance prospection
 
@@ -1801,7 +1744,6 @@ L’assurance prospection permet de couvrir les entreprises contre le risque d�
 La garantie de change assure l’exportateur contre la baisse éventuelle du cours de la devise de facturation d’un contrat dont la signature et l’entrée en vigueur sont incertaines. Souscrite obligatoirement en situation de concurrence, elle garantit à l’entreprise la valeur en euros de l’offre qu’elle remet en devises, jusqu’au paiement du contrat, si elle le remporte. La conclusion du contrat étant incertaine, ces évolutions ne pourraient normalement être couvertes que par des options, dont le prix de marché est élevé. Grâce à une mutualisation des achats d’instruments sur le marché et des risques à couvrir au moyen d’un modèle statistique de taux de conclusion de contrats observés historiquement sur l’ensemble de ses assurés, Bpifrance Assurance Export peut proposer à ses assurés une tarification leur permettant d’accéder plus facilement à ce type de couverture. La garantie ne peut pas influer sur les parités de change qui s’imposent à Bpifrance Assurance Export au moment des mises en place de couverture. Le risque budgétaire auquel est exposé l’État du fait de cette garantie est limité par le fait que celle-ci est théoriquement équilibrée dans son principe : les issues conduisant à une indemnisation des pertes de change sont, sur le long terme, aussi probables que les issues conduisant à un reversement des bénéfices ; la perception de primes adaptées doit permettre, sur des variations de long terme du cours des devises, d’obtenir un équilibre de la procédure. La mutualisation des dossiers permet également aux flux liés aux appels d’offres gagnés et perdus de s’équilibrer et au risque budgétaire d’être maîtrisé. Ces effets sont autant que possible figés dès la naissance du risque par le gestionnaire, qui opère, via la salle des marchés, un arbitrage de la garantie en combinant des outils financiers de marché comme les ventes à terme ou les options. L’analyse statistique fine du portefeuille permet la modélisation du risque porté par les garanties de façon précise, et l’adéquation des couvertures de marché aux risques portés. Il est souligné que cette activité de couverture sera effectuée par Bpifrance Assurance Export en garantie oblique. La garantie de change sur flux de factures est un nouveau produit, créé fin 2015. Elle vise à répondre aux difficultés que rencontrent les équipementiers de la filière aérospatiale pour se couvrir contre le risque de change, né du décalage entre leurs coûts en euro (en particulier la masse salariale) et leurs recettes libellées de plus en plus en dollar (les grands donneurs d’ordre répercutent sur les équipementiers une fraction de leur propre risque de change, les ventes d’aéronefs, de moteurs, de services étant généralement libellées en dollar américain). Elle offre une couverture sur une fraction du chiffre d’affaires à réaliser en dollar américain, sur des périodes de facturation de 1 à 5 ans. En 2016, 342 dossiers ont fait l’objet d’un engagement de prise en garantie au titre de la procédure de garantie de change, contre 425 dossiers l’année précédente soit une baisse de 20 %. La baisse du montant des couvertures accordées est encore plus marquée (-37 % à 844 M€). Néanmoins une certaine redynamisation de l’activité est observée depuis le début de l’année 2017 avec près de 200 prises en garantie sur les six premiers mois de l’année. La gestion à l’équilibre de la procédure est un objectif à part entière qui permet à la procédure de rester dans le cadre des règles communautaires.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 65 -->
 
 ### 4. Garantie du risque économique
 
@@ -1812,7 +1754,6 @@ Cette garantie visait, en période de forte inflation, à protéger les exportat
 Natixis assure pour le compte de l’État une dizaine de missions issues des activités de soutien et de financement des exportations françaises de l’ancien Crédit national et de l’ancienne Banque française du commerce extérieur (BFCE). Ces procédures peuvent être financées sur des ressources de l’État, sur des ressources propres de Natixis avec la garantie de l’État, ou sans mobilisation de ressources mais avec la garantie de l’État (stabilisation de taux et swaps de couverture). La procédure de soutien public au financement de crédits consentis en euros ou en devises, d’une durée supérieure ou égale à deux ans, permet aux banques qui octroient des crédits à l’exportation de proposer à un emprunteur étranger, dès le stade de l’offre du contrat commercial, un financement à un taux fixe défini par les autorités françaises selon les règles de l’Arrangement de l’OCDE sur les crédits à l’exportation, tout en bénéficiant d’une rémunération à taux variable. Pour être éligibles à la procédure, ces crédits doivent obligatoirement bénéficier d’une assurance-crédit. Natixis est mandatée par l’État pour stabiliser le taux des ressources bancaires, plus précisément pour prendre en charge (ou recevoir) le différentiel entre le taux du crédit (taux fixe) et le coût de la ressource bancaire (taux du marché monétaire à 3 mois pour les crédits en euros et à 6 mois pour les crédits en devises), majoré d'une marge définie par l’État. Au titre de cette procédure, Natixis est membre de la Commission des garanties et du crédit au commerce extérieur. En outre, dans le cadre de cette procédure qui induit un risque de taux pour l’État pendant toute la durée des crédits (l’État par l’intermédiaire de Natixis est payeur de taux variables à 3 ou 6 mois), Natixis, en concertation avec la DG Trésor, et conformément aux instructions de cette dernière peut procéder à la mise en place d’opérations de couverture de ce risque de taux par des contrats d’échange de taux variable en taux fixe (« swaps »). Le résultat net de la procédure provient donc du différentiel entre les taux variables versés par Natixis aux banques accordant des crédits export et les taux fixes rétrocédés par celles-ci, ainsi que du différentiel entre les taux fixes reçus par Natixis et ceux qu’elle verse à ses contreparties dans le cadre de ses opérations de couverture.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Après une année 2015 marquée par un niveau d’activité exceptionnel (5,28 Md€ contre 552 M€ en 2014) le flux des demandes de stabilisation s’élève à 1,51 Md€ sur l’année 2016. L’encours global des crédits stabilisés reste stable, passant de 11,3 Md€ en 2015 à 11,5 Md€ en 2016. En 2016, le résultat est bénéficiaire à 113,8 M€ contre 97,4 M€ l’année passée.
 
@@ -1839,7 +1780,6 @@ Sous-actions 1 à 4 (assurance-crédit, assurance prospection, garantie de chang
 - En premier lieu, le compte de commerce « Soutien financier au commerce extérieur », créé en LFI 2017, retrace les flux générés par ces garanties (ainsi que le dispositif de garantie à la construction navale porté par l’action 3 du présent programme). Ce compte de commerce a repris le solde de clôture du compte État à la Coface ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 67 -->
 
 - Par ailleurs, la rémunération de l’organisme gestionnaire est désormais isolée du résultat technique des procédures. N’étant plus comptabilisée dans le solde annuel des procédures, elle ne transite pas par le compte de commerce mais est réglée directement depuis le programme 134 - Développement des entreprises et du tourisme de la mission Économie. Comme le compte État à la Coface précédemment, le nouveau compte de commerce bénéficie pour les procédures d’assurance-prospection, de garantie de change, de garantie du risque économique et de garantie du risque exportateur d’abondements budgétaires depuis la présente action à hauteur du solde négatif de chaque procédure constaté l’année précédente (excluant cette fois les frais de gestion). Sous-action 5 (garantie de taux d’intérêt Natixis)
 
@@ -1872,7 +1812,6 @@ ACTION N° 05 0,5 %
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p068-t672 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1888,7 +1827,6 @@ Les crédits inscrits sur cette action se répartissent comme suit :
 1/ Appels en garantie BEI : une dotation de 0,5 M€ est prévue pour 2018 pour les appels en garantie émis par la Banque Européenne d’Investissement (BEI) au titre des conventions de Lomé et Cotonou, si un recours au budget de l’État français devait s’avérer nécessaire en 2018.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 69 -->
 
 Depuis 2000, la France a été appelée en garantie à partir du budget de l’État pour les montants suivants :
 
@@ -1907,7 +1845,6 @@ Un montant de 0,5 M€ est retenu à titre conservatoire pour 2018, en AE=CP, au
 2/ Autres appels en garantie : Aucune dotation n’a été prévue pour la prise en charge d’appels en garantie non identifiés précisément à ce stade.
 
 <!-- p. 71 -->
-<!-- entete-page: PROGRAMME 145 -->
 
 # Épargne
 
@@ -1925,7 +1862,6 @@ Un montant de 0,5 M€ est retenu à titre conservatoire pour 2018, en AE=CP, au
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Épargne Programme n° 145 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1948,7 +1884,6 @@ Enfin, à travers les dépenses fiscales qui lui sont rattachées, le programme 
 En conséquence, la stratégie du programme Épargne ne se limite pas aux dispositifs financés par les crédits budgétaires inscrits au programme mais porte plus globalement, via les nombreux dispositifs fiscaux, sur l’ensemble de la politique publique de l’épargne.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Programme n° 145 Épargne 73 -->
 
 #### Cette stratégie a pour objectifs principaux de :
 
@@ -1979,7 +1914,6 @@ Tout en poursuivant cette stratégie, le Gouvernement a décidé, à partir du 1
 ### INDICATEUR 2.1 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2023,7 +1957,6 @@ Mode de calcul : l’indicateur correspond au montant de l’avantage de taux co
 Le financement du logement social correspond à la mission prioritaire du fonds d’épargne, définie à l’article L. 221-7.III du code monétaire et financier. Pour évaluer l’efficience de ce financement, il faut prendre en compte (i) le coût de la ressource livret A et LDDS utilisée par le fonds d’épargne, (ii) l’avantage de taux consenti au secteur du logement social.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 75 -->
 
 Le coût complet de la ressource du fonds d’épargne pour l’État intègre notamment l’exonération d’impôt sur le revenu et les prélèvements sociaux du livret A et du LDDS. Les prévisions pour 2018 sont fondées sur les prévisions de marges du fonds d’épargne dans le cadre des prévisions quinquennales, et construites à partir des prévisions actualisées pour 2017 et d’une hypothèse d’évolution du PIB en valeur. Les prévisions de collecte étant en hausse, il s’ensuit une augmentation de l’exonération d’impôts sur le revenu et de prélèvements sociaux du livret A et du LDDS en 2018. Les prévisions sont néanmoins à analyser avec précaution, étant très sensibles à la prévision de taux qui est incertaine à l’horizon 2018.
 
@@ -2064,7 +1997,6 @@ Précisions méthodologiques
 Sources des données : les données sont fournies par les banques, via les statistiques semestrielles sur l'épargne-logement que celles-ci transmettent à la direction générale du Trésor.A partir du 1 er juillet 2016, les données sont transmises par la société de gestion des financements et de la garantie de l’accession sociale à la propriété (SGFGAS) et le Crédit foncier de France. Mode de calcul : le sous-indicateur est construit en rapportant le nombre de prêts épargne-logement accordés à partir d’un PEL au nombre de PEL clôturés dans l’année. Cet indicateur est calculé à partir d’un échantillon de données provenant des 8 principaux établissements de crédit qui représentent 95 % du marché.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2097,7 +2029,6 @@ Précisions méthodologiques
 Source des données : les statistiques sont issues des données et travaux de la Banque de France. L’indicateur présenté jusqu’au PAP 2015 reposait sur des données extraites du rapport annuel de la Fédération Française des Sociétés d’Assurances (FFSA), devenue depuis la fusion avec le GEMA en 2016, la Fédération Française des Assurances (FFA). Mode de calcul : l’indicateur est construit comme suit : le numérateur est le montant des placements des entreprises d’assurance au titre des contrats d’assurance-vie participant directement ou indirectement (à travers les investissements dans les OPC) au financement des sociétés non financières (actions et dettes, hors immobilier) ; le dénominateur est le total des placements des entreprises d’assurance au titre des contrats d’assurance-vie (hors éventuels placements non identifiés ; champ : Union Européenne). Note : les placements en Union Européenne recouvrent 87 % du total des placements des entreprises d’assurance au titre des contrats d’assurance-vie sur l’année 2016 (91 % au titre de l’année 2015). Par rapport aux données 2015, l’amélioration de la qualité des informations (suite à la mise en place du reporting solvabilité 2) et celle des traitements de la Banque de France ont permis une meilleure ventilation des placements, ce qui a conduit à une rupture de série à la hausse de l’indicateur entre 2015 et 2016.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 77 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2106,7 +2037,6 @@ Pour une bonne compréhension de cet indicateur, il est utile de rappeler l’é
 L’indicateur porte sur les placements des assureurs mesurés en stock et non en flux. La réforme engagée depuis l’automne 2013 vise à accroître la contribution de l’assurance vie au financement de l’économie, notamment par la diffusion d’engagements donnant lieu à la constitution d’une provision de diversification et à la création des contrats dits « vie génération » orientés vers des secteurs prioritaires de l’économie (logement, ESS, PME/ETI).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2133,7 +2063,6 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 79 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2158,7 +2087,6 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p080-t237 pages=80 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2173,7 +2101,6 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 81 -->
 
 ### DÉPENSES FISCALES6
 
@@ -2221,15 +2148,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 81 -->
 
 [^6]: 6 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p084-t466 pages=84 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2244,7 +2168,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^7]: 7 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 85 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2265,7 +2188,6 @@ Parmi les produits d’épargne, on distingue notamment : 1° Les produits d’�
 Différents dispositifs de soutien au financement du logement induisent également une dépense budgétaire pour l’État : il s’agit de reliquats des prêts spéciaux du Crédit Foncier accordés avant 1977, des prêts aidés pour l’accession à la propriété dont le contrôle induit des frais qui sont pris en charge par le programme. L’État encourage enfin les placements dans d’autres produits d’épargne, à travers les dépenses fiscales rattachées au programme « Épargne ». En particulier, le régime d’imposition des contrats d’assurance-vie est structuré pour favoriser une détention longue de l’épargne. L’épargne en assurance-vie présente l’avantage d’être liquide pour les assurés tout en se traduisant par des passifs longs pour les assureurs, ce qui leur permet de tenir un rôle d’investisseurs de long terme et de contribuer ainsi au financement des entreprises (actions, obligations et immobilier).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -2307,7 +2229,6 @@ Commentaires techniques : *Les intérêts capitalisés sur les livrets A et sur 
 Pour les sous-indicateurs 1 à 2, il s'agit des revenus déclarés (et non perçus) l’année donnée : pour 2016, il s’agit des revenus perçus en 2015 et déclarés en 2016. Le nombre de foyers ayant fait une déclaration est de 37 507 852 en 2016. Sous-indicateur 1 : il s'agit des foyers ayant déclaré les montants de cotisations versés dans l'année au titre des dispositifs PERP, PREFON, COREM et C.GOS. Ne sont pas pris en compte les rachats de cotisations.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 87 -->
 
 Sous-indicateur 2 : il s'agit des foyers ayant déclaré des revenus d'actions et de parts, c'est-à-dire principalement des revenus distribués par les sociétés assujetties à l'impôt sur les sociétés. Ces revenus peuvent être perçus directement ou par l'intermédiaire d'un OPCVM (SICAV ou FCP) ou d'une société d'investissement.
 
@@ -2340,7 +2261,6 @@ L'épargne contractuelle est constituée principalement des plans d’épargne-l
 L’encours d’assurance-vie correspond aux droits nets des ménages sur les réserves techniques d'assurances-vie et de fonds de pension dans les comptes des assureurs et des mutuelles. L’entrée en vigueur de la directive Solvabilité II au 1 er janvier 2016 a impliqué une révision du mode de calcul des provisions techniques, qui correspondent à la valeur actualisée des engagements des assureurs vis-à-vis de leurs assurés.Cette évolution méthodologique a modifié l’encours total au passif des assurances qui a ainsi été révisé à la hausse de 195 milliards d’euros. Sources des données : comptes financiers annuels de la Banque de France (base 2010)
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2375,7 +2295,6 @@ L’encours d’assurance-vie correspond aux droits nets des ménages sur les r�
 Les dépenses liées à la mise en œuvre du programme « Épargne » sont annuelles. Les crédits sont donc programmés en AE = CP.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 89 -->
 
 Les dépenses du programme 145 sont programmées de la manière suivante :
 
@@ -2384,7 +2303,6 @@ Les dépenses du programme 145 sont programmées de la manière suivante :
 - S'agissant de l'action 2, les dépenses sont effectuées en compensation exacte des frais engagés par la SGFGAS (pour la gestion et le contrôle des prêts conventionnés) et le CF (pour la bonification et la gestion de prêts à l’accession aujourd’hui en extinction). La dépense liée au paiement de bonifications sur des contingents de prêts très anciens, en extinction, est réalisée sur la base de prévisions établies de manière concertée avec le CF.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2412,7 +2330,6 @@ Par ailleurs, les dépôts d’épargne-logement constituent pour les établisse
 - une deuxième réforme est intervenue au 1 er février 2015, concernant uniquement les PEL ouverts à compter de cette date. Le taux de rémunération a été fixé à 2 % pour les plans ouverts à compter du 1er février 2015 et le taux d’intérêt des prêts PEL à 3,20 % contre 4,20 % pour les prêts PEL des plans ouverts entre août 2003 et janvier 2015.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 91 -->
 
 - enfin, le taux de rémunération des plans a été fixé à 1,50 % à compter du 1er février 2016 puis à 1 % à compter du 1er août 2016. Le taux de prêts d’épargne-logement ouverts à compter du 1 er février 2016 est de 2,70 % et de 2,20 % pour les plans ouverts à compter du 1er août 2016.
 
@@ -2437,7 +2354,6 @@ Toutefois, le PEL est désormais principalement utilisé comme produit d’épar
 - Frais de gestion de la Société de gestion des financements et de la garantie de l’accession sociale à la propriété (SGFGAS) pour son intervention dans le suivi des opérations d’épargne-logement (797 194 € en AE et CP) Depuis 2014, la SGFGAS est chargée de l’animation réglementaire, du reporting statistique et du contrôle des opérations d’épargne-logement avec une montée en puissance progressive de ces différentes fonctions. Le contrôle des opérations d’épargne-logement s’effectue en coordination entre la SGFGAS et la Direction générale des finances publiques (DGFiP) qui exerce de son côté un contrôle sur l’ensemble des produits d’épargne réglementée. En contrepartie des frais exposés pour l’exercice de sa mission relative à l’épargne-logement, la SGFGAS recevra en 2018 un montant de 797 194 € en AE et en CP. En conséquence, les frais de fonctionnement pour l’action 1 incluant les frais du Crédit Foncier et ceux de la SGFGAS sont évalués en 2018 à 1 347 213 € en AE et en CP.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### DÉPENSES D’INTERVENTION : 147 580 787 € EN AE ET CP
 
@@ -2470,7 +2386,6 @@ Les dépenses d’intervention de l’action 1 concernent le versement de la pri
 - l’évolution du taux de clôture des PEL dans leur ensemble et par génération. L’analyse comparative de l’ensemble de ces données, associée à la prise en compte des effets de la réglementation fiscale en vigueur[2], permet, dans une certaine mesure, d’extrapoler pour l’année à venir les taux de clôture de l’ensemble des générations de PEL et d’en déduire le montant de primes à payer. Néanmoins, indépendamment des facteurs conjoncturels ou économiques qui influencent les épargnants dans leur décision de clôturer ou non leur PEL, voire de souscrire ou non un prêt immobilier d’épargne-logement, la prévision de leur comportement comprend nécessairement une part d'incertitude, source d'imprécision pour la prévision de la dépense budgétaire.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 93 -->
 
 Ainsi :
 
@@ -2491,7 +2406,6 @@ Ce tableau montre l’évolution depuis 2012 des encours de PEL par grandes cat�
 Sur la base de ces éléments, un montant prévisionnel de primes liées aux plans d’épargne logement a été évalué pour 2018 à 147,1 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 #### Récapitulatif des prévisions pour 2018 de primes d’épargne-logement : 147 580 787 € en AE et en CP ;
 
@@ -2529,7 +2443,6 @@ Les prêts spéciaux du CF sont constitués de prêts des régimes antérieurs �
 Il s’agit de bonifications d’intérêts sur les prêts aidés pour l'accession à la propriété (PAP) et du financement de l’activité de contrôle des prêts conventionnés assurée par la SGFGAS.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 95 -->
 
 <!-- tableau id=p095-t156 pages=95 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2559,7 +2472,6 @@ Concernant les frais de gestion et de contrôle des prêts conventionnés par la
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PROGRAMME 168 -->
 
 # Majoration de rentes
 
@@ -2576,7 +2488,6 @@ Concernant les frais de gestion et de contrôle des prêts conventionnés par la
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Majoration de rentes Programme n° 168 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2611,7 +2522,6 @@ La démarche de performance de la direction générale du Trésor sur ce program
 - le dispositif est fermé et se borne à honorer les engagements légaux votés par le Parlement.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Majoration de rentes Programme n° 168 99 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2636,7 +2546,6 @@ La démarche de performance de la direction générale du Trésor sur ce program
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Majoration de rentes Programme n° 168 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2659,7 +2568,6 @@ La démarche de performance de la direction générale du Trésor sur ce program
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Majoration de rentes Programme n° 168 101 -->
 
 <!-- tableau id=p101-t237 pages=101 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2673,7 +2581,6 @@ La démarche de performance de la direction générale du Trésor sur ce program
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2687,7 +2594,6 @@ La démarche de performance de la direction générale du Trésor sur ce program
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Majoration de rentes Programme n° 168 103 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2746,7 +2652,6 @@ Totaux 141 800 000
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2786,7 +2691,6 @@ Dans le cadre du présent projet de loi de finances, il est proposé de supprime
 La gestion de ce dispositif repose sur les organismes débirentiers (sociétés d’assurance et mutuelles), qui versent aux crédirentiers les rentes et les majorations qui leurs sont dues. L’État rembourse, jusqu’au 1 er janvier 2018, à ces organismes la quote-part des majorations légales qui lui incombe, sur la base d’états justificatifs transmis par ces organismes.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Majoration de rentes Programme n° 168 105 -->
 
 Les crédits proposés en projet de loi de finances pour 2018 au titre de ce programme, d’un montant de 141,80 M€, correspondent au dispositif transitoire visant à éviter tout effet rétroactif de la mesure, institué dans le cadre de la suppression de la prise en charge partielle par l’État des majorations de rente versées par certains organismes débirentiers. Le montant de cette dépense s’analyse de la manière suivante :
 
@@ -2797,7 +2701,6 @@ Les crédits proposés en projet de loi de finances pour 2018 au titre de ce pro
 L’’âge moyen de la population des crédirentiers est de 79 ans.
 
 <!-- p. 107 -->
-<!-- entete-page: PROGRAMME 336 -->
 
 # Dotation en capital du Mécanisme européen de stabilité
 
@@ -2814,7 +2717,6 @@ L’’âge moyen de la population des crédirentiers est de 79 ans.
 <!-- /sommaire -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2853,7 +2755,6 @@ Les instruments d’assistance du MES disponibles sont :
 - un soutien sur le marché primaire , via des achats sur ce marché de titres émis par un État membre du MES, en vue d’optimiser le rapport coût-efficacité de l’assistance financière ;
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2018 Dotation en capital du Mécanisme européen de stabilité PROJET ANNUEL DE PERFORMANCES Programme n° 336 109 -->
 
 - un soutien sur le marché secondaire, via des achats sur ce marché de titres de dette d’un État membre du MES, sur la base d’une analyse de la BCE reconnaissant l’existence de circonstances exceptionnelles sur les marchés financiers et de risques pour la stabilité financière ;
 
@@ -2888,7 +2789,6 @@ Enfin, la dette du MES, compte tenu de son importante capitalisation, n’est pa
 Au 31 juillet 2017, le MES est engagé dans le financement de trois programmes d’assistance financière, au bénéfice de l’Espagne (programme terminé et partiellement remboursé, d’un encours de 33,7 Md€ au 31 juillet 2017), de Chypre (programme terminé et montant de 6,3 Md€ déboursé, sur une enveloppe initiale de 9 Md€) et de la Grèce (enveloppe maximale prévue pour le MES de 86 Md€, dont 39,4 Md€ déboursés entre août 2015 et juillet 2017, sur lesquels 2 Md€ ont été remboursés en février 2017, portant l’encours du programme à 37,4 Md€). L’encours de prêt total déboursé par le MES au 31 juillet 2017 est donc de 77,4 Md€.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### a) Assistance financière du MES à l’Espagne
 
@@ -2913,7 +2813,6 @@ Chypre a bénéficié, entre avril 2013 et mars 2016, d’un programme d’assis
 - Dans ce contexte, l’exécution budgétaire continue d’être bonne, en ligne avec les récentes bonnes surprises de croissance : le budget 2016 a ainsi été excédentaire (+0,4 % contre 0,0 % attendu par la Commission dans les prévisions d’hiver) et devrait le rester d’après la Commission. Concernant les NPL
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2018 Dotation en capital du Mécanisme européen de stabilité PROJET ANNUEL DE PERFORMANCES Programme n° 336 111 -->
 
 (43,8 % de l’encours de prêt fin mars 2017) et l’endettement excessif, la mission souligne des améliorations mais des niveaux qui restent élevés. La mission rappelle que des contraintes règlementaires et administratives existent encore et ralentissent le traitement des restructurations et que les nouveaux crédits doivent se maintenir mais dans un cadre de contrôle renforcé.
 
@@ -2942,7 +2841,6 @@ L’enveloppe maximale de l’assistance financière à la Grèce dans le cadre 
 - Le 20 février 2017, la Grèce a remboursé 2 Md€ au MES. Ce remboursement est une obligation contractée par la Grèce lors de la recapitalisation des banques fin 2015. Elle fait suite à la vente (prévue au plan de redressement) de plusieurs actifs de la National Bank of Greece, recapitalisée sur fonds publics.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 - Les Conseils d’administration et des gouverneurs du MES du 7 juillet 2017 ont validé la seconde revue du programme, ouvrant la voie au versement d’une nouvelle tranche d’aide de 8,5 Md€. Le premier déboursement de cette tranche a eu lieu le 10 juillet 2017 pour un montant de 7,7 Md€ (intégralement dévolus au service de la dette et à l’apurement des arriérés), portant l’encours du programme à 37,4 Md€.
 
@@ -2969,7 +2867,6 @@ Alors que le PIB s’était contracté en 2015 (-0,2 %), le PIB s’est stabilis
 [^2]: [2] Cette clé de contribution est fondée sur les contributions à la BCE, corrigée pendant 12 ans d’une compensation temporaire en faveur des pays dont le PIB par tête est inférieur à 75 % de la moyenne de l’UE (Estonie, Malte, Slovaquie, Slovénie et, depuis 2014, Lettonie, ainsi que, depuis 2015, Lituanie). Cette correction s’appliquera également pendant une durée de 12 ans à compter de la date de son adhésion à tout nouveau membre du MES répondant au même critère.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation en capital du Mécanisme européen de stabilité Programme n° 336 113 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2994,7 +2891,6 @@ Alors que le PIB s’était contracté en 2015 (-0,2 %), le PIB s’est stabilis
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3017,7 +2913,6 @@ Alors que le PIB s’était contracté en 2015 (-0,2 %), le PIB s’est stabilis
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation en capital du Mécanisme européen de stabilité Programme n° 336 115 -->
 
 <!-- tableau id=p115-t237 pages=115 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3029,7 +2924,6 @@ Alors que le PIB s’était contracté en 2015 (-0,2 %), le PIB s’est stabilis
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3043,7 +2937,6 @@ Alors que le PIB s’était contracté en 2015 (-0,2 %), le PIB s’est stabilis
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2018 Dotation en capital du Mécanisme européen de stabilité JUSTIFICATION AU PREMIER EURO Programme n° 336 117 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3132,7 +3025,6 @@ Totaux 0
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PROGRAMME 338 -->
 
 # Augmentation de capital de la Banque européenne d'investissement
 
@@ -3149,7 +3041,6 @@ Totaux 0
 <!-- /sommaire -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3158,7 +3049,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 Le programme, créé en loi de finances pour 2013 et mis en œuvre par le ministère de l’économie et des finances, participe à la politique d’investissement de l’Union européenne dans le cadre du Pacte européen pour la croissance et l’emploi adopté en Conseil européen des 28 et 29 juin 2012 en complément du Traité sur la stabilité, la coordination et la gouvernance du 2 mars 2012. Il porte sur la participation de la France à l’augmentation de capital de la Banque européenne d’investissement (BEI) décidée lors du conseil d’administration du 24 juillet 2012. Cette augmentation a porté le capital souscrit de la BEI de 232,39 Md€ à 242,39 Md€. Elle a été entièrement libérée et ne comportait pas de capital appelable. De ce fait, la part du capital versé a été portée de 5 % à 8,919 % du capital souscrit. Pour mémoire, le capital souscrit par la France à la BEI s’élève donc au total à 39,195 Md€ dont environ 3,5 Md€ de capital appelé ou libéré. Ce programme n’a pas lieu d'être doté en 2018 et figure pour mémoire, l'augmentation de capital de la BEI ayant été effectuée en 2013.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2018 Augmentation de capital de la Banque européenne d'investissement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 338 121 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3183,7 +3073,6 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3206,7 +3095,6 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2018 Augmentation de capital de la Banque européenne d'investissement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 338 123 -->
 
 <!-- tableau id=p123-t237 pages=123 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3219,7 +3107,6 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3233,7 +3120,6 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2018 Augmentation de capital de la Banque européenne d'investissement JUSTIFICATION AU PREMIER EURO Programme n° 338 125 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3292,7 +3178,6 @@ Totaux 0
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3317,7 +3202,6 @@ Totaux 0
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PROGRAMME 344 -->
 
 # Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
@@ -3335,7 +3219,6 @@ Totaux 0
 <!-- /sommaire -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3360,7 +3243,6 @@ Le fonds de soutien est doté d’un comité national d’orientation et de suiv
 Parallèlement, un service à compétence nationale dénommé « Service de pilotage du dispositif de sortie des emprunts à risque » a été créé par décret n° 2014-810 du 16 juillet 2014 et rattaché conjointement aux ministres chargés du budget, des collectivités territoriales et de l’outre-mer. Ses activités, recentrées sur l'exécution des conventions d'aides signées entre l'État et les bénéficiaires (notamment le suivi des paiements des aides jusqu'en 2028 en lien avec l'Agence de services et de paiement, la gestion des dossiers d'aide relevant du dispositif dérogatoire), sont pérennisées au sein des services de la DGFiP, qui assure,depuis l'été 2017, la continuité de la gestion du dispositif et le dialogue avec les collectivités concernées.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PROJET ANNUEL DE PERFORMANCES Programme n° 344 129 -->
 
 Ce service a pour missions :
 
@@ -3379,7 +3261,6 @@ OBJECTIF 1 Assurer un versement efficient des aides aux collectivités territori
 ### INDICATEUR 1.1 Part (en nombre) des rejets de virement
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3416,7 +3297,6 @@ La notion de rejet de virement fait référence à deux notions :
 C’est ainsi qu’en cas de rejets de virement, et donc de non-respect au final des échéances de paiement fixées dans les conventions signées entre les bénéficiaires et les représentants de l’État, chacun des acteurs, dont l’ASP, pourrait objecter une responsabilité limitée à son niveau d’intervention dans la chaîne de paiement.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 344 131 -->
 
 Cependant, l’organisation finale telle qu’actée permet d’éviter un éparpillement de cette responsabilité. En effet, parallèlement à l’envoi du fichier de virement à la direction régionale des finances publiques (DRFiP) 75, l’ASP est également chargée d’adresser elle-même à chacun des comptables publics un fichier d’annonce concernant un virement imminent sur leur compte précisant le motif, à savoir une aide au titre du fonds de soutien au profit d’un bénéficiaire précisément identifié. Le motif est essentiel pour le comptable public, car il lui permet d’imputer l’aide sur le compte du bon bénéficiaire. À défaut de motif, le comptable rejettera le virement.
 
@@ -3427,7 +3307,6 @@ Cette obligation accentue la participation de l’ASP dans l’ensemble de la ch
 Quelles que soient les prévisions concernant le nombre de virements à compter de 2018 l'objectif assigné à l'ASP est l'absence totale de rejets de virements, signe d'efficacité de la gestion du processus de mise en paiement par l'ASP.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3452,7 +3331,6 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 344 133 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3475,7 +3353,6 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p134-t237 pages=134 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3492,7 +3369,6 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 135 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3516,7 +3392,6 @@ En matière de crédits de paiement, le montant de 183 916 762 € inscrit au pr
 À ce montant de 183,92 M€ s'ajoutera la contribution annuelle de 11,5 M€ (sous forme de fonds de concours) que la Société de financement local (SFIL) et sa filiale la Caisse française de financement local (CAFFIL) d’une part, et DEXIA d’autre part, non assujetties à la taxe systémique, se sont engagées à verser chaque année au bénéfice du fonds à hauteur respectivement de 10 M€ et 1,5 M€.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3544,7 +3419,6 @@ En matière de crédits de paiement, le montant de 183 916 762 € inscrit au pr
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 137 -->
 
 ### Concernant l’estimation des restes à payer au 31 décembre 2017
 
@@ -3571,7 +3445,6 @@ Il convient cependant de noter que le besoin en crédits de paiements, tel qu'in
 Ce besoin pourrait être moindre au regard de l’estimation de l’engagement réel de l’État au titre du fonds de soutien dans la mesure où l’ensemble des conventions ont été signées avec leurs bénéficiaires pour un montant total de 2,56 Md€.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3607,7 +3480,6 @@ L’ensemble des collectivités, groupements, établissements publics locaux, se
 5) Enfin, conformément aux décisions du comité national d'orientation et de suivi (CNOS) du 10 mars 2016 et du 26 avril 2017, l'arrêté du 2 juin 2017 modifiant l'arrêté du 22 juillet 2015 précité est venu préciser les modalités de prorogation du dispositif dit dérogatoire permettant aux collectivités de bénéficier de l'aide sous la forme d'une prise en charge des intérêts dégradés au-delà du taux de l’usure.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 139 -->
 
 Ces textes, complétés par la doctrine d’emploi du fonds de soutien du 2 avril 2015 (publiée sur le site www.collectivites-locales.gouv.fr), permettent au fonds de soutien d’asseoir son intervention auprès des bénéficiaires potentiels à travers un dispositif d’aide consolidé et à même de soutenir les entités publiques locales les plus impactées par une progression importante des taux, comme cela a été le cas dès janvier 2015 suite à la décision de la Banque nationale suisse de laisser s’apprécier la devise helvétique entraînant ainsi une hausse conséquente des échéances de prêts et des indemnités de remboursement anticipé des acteurs publics locaux détenteurs de prêts indexés sur la parité EUR/CHF.
 
@@ -3628,7 +3500,6 @@ Dans la limite de 2,5 millions d’euros par an, une aide peut être accordée p
 Au-delà des crédits consacrés au versement des aides, le Service de pilotage du dispositif de sortie des emprunts à risque (SPDSER) doit pouvoir disposer, conformément aux dispositions du décret n° 2014-810 du 16 juillet 2014 l’instituant, d’une dotation annuelle pour l’accomplissement de ses missions (en dehors des dépenses de personnel et des dépenses courantes de fonctionnement), à partir des crédits effectivement disponibles au titre du programme 344. Il peut s’agir par exemple de prestations liées à des expertises externes.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p140-t156 pages=140 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

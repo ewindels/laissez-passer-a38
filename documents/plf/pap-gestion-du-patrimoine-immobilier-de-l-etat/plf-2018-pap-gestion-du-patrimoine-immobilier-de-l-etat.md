@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l'État
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLF 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -124,7 +121,6 @@ Depuis 2017, le programme n° 309 étant supprimé, le CAS « Gestion du patrimo
 Dès 2018, le CAS contribuera à la réalisation du grand plan d'investissement (GPI) à travers deux de ses priorités : accélérer la transition énergétique et construire l’État à l’âge numérique, dans son volet « investir aujourd’hui dans l’action publique pour dépenser moins demain » S'agissant de la transition écologique, des travaux lourds de rénovation et de restructuration offrent l'occasion d'améliorer l'isolation des immeubles, de retenir des équipements permettant de réduire les consommations de fluides. Par ailleurs, la remise à niveau du parc immobilier permettra in fine de réduire les moyens consacrés aux dépenses d'entretien correctifs et de pouvoir développer une politique préventive d'entretien plus économique sur la durée.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 9 -->
 
 Le périmètre des dépenses imputables sur le CAS concerne les biens immobiliers propriétés de l’État, des opérations réalisées par l’État sur des bâtiments figurant à l’actif de son bilan, dont l’État a le contrôle mais dont il n’est pas propriétaire, ainsi que des opérations réalisées par des établissements publics et opérateurs de l’État sur des immeubles propriétés de l’État. Depuis 2012, le CAS a étendu progressivement son champ d'intervention au-delà de l’immobilier de bureaux (les opérations de rénovation des casernes de la Gendarmerie nationale sont financées sur le CAS dès lors que les recettes correspondantes, liées au resserrement du maillage territorial de la Gendarmerie, sont encaissées sur ce compte spécial ; financement d’acquisitions foncières ou de structures de l’administration pénitentiaire hors prisons ou de la protection judiciaire de la jeunesse relevant du ministère de la Justice).
 
@@ -153,7 +149,6 @@ Cet indicateur, précédemment mis en œuvre pour le programme n° 723 qui porta
 Les données concernant l’évolution des surfaces de bureaux utilisées par les services de l’État sont compilées dans le cadre de la constitution du document de politique transversale (DPT) consacré à la politique immobilière de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -186,7 +181,6 @@ Dans le cadre du suivi de performance du compte d’affectation spéciale « Ges
 L'effort observé depuis plusieurs années, qui se traduit par une baisse continue du ratio, doit cependant être maintenu et approfondi. La prévision pour 2017 et la projection pour 2018 confirment la volonté de poursuivre cet objectif, en s'appuyant notamment sur les opérations structurantes : les nouveaux projets immobiliers, ainsi que les prises à bail, doivent s'inscrire systématiquement en deçà du ratio de 12 m 2. Cet objectif est particulièrement suivi dans le cadre de l'élaboration des Schémas directeurs immobiliers régionaux (SDIR), qui doit décloisonner la gestion immobilière de l’État, en vue de mutualiser l'ensemble des opportunités. De même, la déclinaison de la politique immobilière de l’État à ses opérateurs s'appuie notamment sur le suivi de ce ratio de performance immobilière.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Gestion du patrimoine immobilier de l'État Mission 11 -->
 
 La mise à jour des ratios d'occupation, la fiabilisation et l'objectif de qualité des données immobilières constituent une exigence forte à laquelle la Direction de l'immobilier de l’État s'attache en priorité avec le concours de son réseau de responsables de la politique immobilière de l’État et des services utilisateurs, dans le cadre de la mise à jour du système d’information immobilier de l’État.
 
@@ -217,7 +211,6 @@ Ce résultat confirme la tendance baissière constatée depuis 2012 (15,98 m²).
 Différents travaux concourent à l'amélioration et à la précision du ratio de performance immobilière. Dans le cadre de l'expérimentation des schémas directeurs immobiliers en région (SDIR), plusieurs leviers d'action ont été définis pour réduire les coûts d'occupation dont l'optimisation des m² (suppression des m² vides/non occupés ou des m² sous-densifiés), la gestion des emprises (regroupement géographique des implantations) et la gestion des sites (multi-occupations). La Direction de l'immobilier de l’État continue d'apporter son support aux ministères et aux opérateurs en matière de fiabilisation et de maintien en qualité des données de base de l'inventaire physique. Il convient enfin de souligner que la campagne de mise à jour des données menée dans le cadre des SDIR a permis de réduire très significativement le nombre de bâtiments ne présentant ni SUN ni nombre de postes de travail (6 101 bâtiments en 2016, 2 530 en 2017) améliorant ainsi considérablement l’assiette de données complètes.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2018 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -237,7 +230,6 @@ Différents travaux concourent à l'amélioration et à la précision du ratio d
 (+ : excédent ;   - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -250,7 +242,6 @@ Différents travaux concourent à l'amélioration et à la précision du ratio d
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -269,7 +260,6 @@ Différents travaux concourent à l'amélioration et à la précision du ratio d
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 Gestion du patrimoine immobilier de l'État RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -286,7 +276,6 @@ Différents travaux concourent à l'amélioration et à la précision du ratio d
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contribution des cessions immobilières au désendettement de l'État
 
@@ -303,7 +292,6 @@ Différents travaux concourent à l'amélioration et à la précision du ratio d
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -324,7 +312,6 @@ Aucune programmation de crédits n'est envisagée pour 2018.
 Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 Contribution des cessions immobilières au désendettement de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -349,7 +336,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -372,7 +358,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 Contribution des cessions immobilières au désendettement de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -385,7 +370,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -399,7 +383,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 Contribution des cessions immobilières au désendettement de l'État JUSTIFICATION AU PREMIER EURO Programme n° 721 23 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -437,7 +420,6 @@ Estimation des restes à payer au 31/12/2017. Le montant des engagements non cou
 Échéancier des CP à ouvrir. Il n'y a pas d’engagements non couverts par des paiements au 31/12/2017 pour les années 2018 à 2019 et au-delà de 2020. En l'absence de programmation de crédits pour 2018, il n'y a pas de CP demandés sur les années 2019 et suivantes.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Opérations immobilières et entretien des bâtiments de l'État
 
@@ -455,7 +437,6 @@ Estimation des restes à payer au 31/12/2017. Le montant des engagements non cou
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -482,7 +463,6 @@ S'agissant en particulier de l'entretien à la charge du propriétaire, la strat
 Qu'il s'agisse d'opérations structurantes ou d'entretien du propriétaire, le responsable de programme recherche une sélectivité accrue dans ses choix, notamment s'agissant des travaux lourds et de remise en état. Sur ce type de projets en particulier, en dehors des ressources qui doivent rester allouées aux opérations d'entretien préventif, une plus grande concentration des dépenses sur un nombre restreint de projets exemplaires et structurants sera recherchée à terme.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 Opérations immobilières et entretien des bâtiments de l'État PROJET ANNUEL DE PERFORMANCES Programme n° 723 27 -->
 
 Ainsi, les projets immobiliers correspondants sont examinés dans le cadre :
 
@@ -503,7 +483,6 @@ Les objectifs du programme 723 visent à rendre compte de la performance de la d
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -546,7 +525,6 @@ Il convient d’une part de noter que la conjoncture économique actuelle n’es
 D’autre part, la loi du 18 janvier 2013 sur la mobilisation du foncier public a également produit un effet de ralentissement sur les cessions publiques. Outre l'allongement des durées de cession en raison de l’instruction plus complexe des dossiers, près de 200 biens, inscrits sur les listes régionales, attendent, pour être cédés, qu’un projet soit présenté par un acheteur.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -577,7 +555,6 @@ D’autre part, la loi du 18 janvier 2013 sur la mobilisation du foncier public 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -606,7 +583,6 @@ D’autre part, la loi du 18 janvier 2013 sur la mobilisation du foncier public 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -627,7 +603,6 @@ D’autre part, la loi du 18 janvier 2013 sur la mobilisation du foncier public 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -660,7 +635,6 @@ Cette décomposition permet de suivre :
 - les travaux lourds d'entretien liées à la sécurité des biens et des personnes et des opérations de remise aux normes réalisées au regard des objectifs de performance énergétique ou des impératifs de mise en accessibilité des bâtiments publics.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 33 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -704,7 +678,6 @@ Elle est réalisée à partir de la somme :
 - de l’évaluation des restes à payer au 31/12/2017 des BOP des ex programme n° 723 et n° 724 au titre de leurs projets immobiliers (opérations structurantes et cessions). L’apurement des restes à payer pour ces dépenses est constaté en moyenne sur trois années. Les engagements sur années antérieures non couverts par des paiements au 31/12/2016 s’élèvent à 239,7 M€ pour les BOP de l’ex programme n° 723. Sur cette base et compte tenu des prévisions de consommation en AE et en CP sur l'année 2017des BOP des ex programmes n° 723 et n° 724, les restes à payer au 31/12/2017 sont estimés à 230,5 M€ ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - de l’évaluation des restes à payer au 31/12/2017 des BOP des ex programme n° 723 et n° 724 au titre de leurs dépenses d’entretien du propriétaire. L’apurement des restes à payer est constaté en moyenne sur quatre années. Les engagements sur années antérieures non couverts par des paiements au 31/12/2016 s’élèvent à 87,1 M€.Cette donnée et les prévisions de consommation en AE et en CP 2017 des BOP des ex programmes n° 723 et n° 724 permettent d’évaluer à 95 M€ les restes à payer au 31/12/2017.
 
@@ -731,7 +704,6 @@ Cette évaluation est fondée sur :
 - la prévision de consommation en 2018 de CP se rapportant à des AE nouvelles en 2018au titre de l'entretien du propriétaire (70,4 M€).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -776,7 +748,6 @@ Les dépenses inscrites en titre 7 et plus particulièrement sur la ligne « dot
 Dans ce cadre, le produit de cession des biens affectés ou mis à disposition d'établissements publics exerçant des missions d'enseignement supérieur ou de recherche contribue au financement par l'administration de tutelle de projets immobiliers situés dans le périmètre de l'opération d'intérêt national d'aménagement du plateau de Saclay.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 En 2018, l’École centrale Supélec et la « faculté » de pharmacie de l'université Paris Sud devraient quitter la commune de Chatenay-Malabry pour s'installer sur le plateau de Saclay. L’École normale supérieure de Cachan devrait également rejoindre le campus pluridisciplinaire. Le produit des cessions des biens immobiliers réalisées dans le cadre des déménagements de ces trois écoles sera reversé au ministère de l'enseignement supérieur, de la recherche et de l'innovation pour sa participation au financement des reconstructions respectives.
 
@@ -819,7 +790,6 @@ Pour l’année 2018, 4,6 % de l'enveloppe du programme n° 723 sera consacrée 
 Le taux s’élève à près de 15 % si l’on retient uniquement l’enveloppe du programme n° 723 dédiée à l'entretien lourd immobilier du propriétaire (hors action n° 11).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 37 -->
 
 <!-- tableau id=p037-t156 pages=37 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -868,7 +838,6 @@ La maintenance préventive permet de réduire la probabilité de défaillance ou
 - conditionnelle, lorsqu'elle résulte du constat de la dégradation d’un composant ou d’un équipement à l'issue d’un diagnostic et/ou d’un audit.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La maintenance corrective correspond à l’ensemble des activités réalisées après la défaillance ou la dégradation d’un bien pour lui permettre d’accomplir une fonction requise, au moins provisoirement. Elle a pour objectif la remise en état de fonctionner ou d’assurer une fonction. On distingue :
 
@@ -914,7 +883,6 @@ Les travaux lourds à la charge du propriétaire, sont scindés en deux rubrique
 - des travaux lourds de mise aux normes du bâti suite à des réglementations nouvelles, dans les domaines de l’hygiène, de la sécurité des biens et des personnes, de l’environnement, et des économies d’énergie. Les opérations relatives aux objectifs de performance énergétique et à la mise en accessibilité sont ainsi des travaux lourds (exemple : les Ad'ap - Agendas d'accessibilité programmée) ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 39 -->
 
 - des travaux de remise en état du bâti ou de ses équipements suite à une dégradation continue d’un bien, qui doivent être considérés comme de l’entretien lorsqu’ils n’apportent pas de valeur au bien en comparaison avec sa valeur initiale. À la différence de la maintenance corrective, ces travaux n’interviennent pas suite à une défaillance ou à la constatation d’un dégât mais compte tenu de la nécessité de remettre le bien à niveau, c’est-à-dire dans un état satisfaisant de fonctionnement et d’utilisation.
 

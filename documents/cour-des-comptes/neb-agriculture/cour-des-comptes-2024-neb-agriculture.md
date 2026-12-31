@@ -80,7 +80,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - II - LES OPÉRATEURS RATTACHÉS À LA MISSION — p. 57
@@ -117,7 +116,6 @@ La mission a également supporté des annulations de crédits de personnels (71 
 Enfin, des gels complémentaires sur des crédits hors dépenses de personnel en février et juillet 2024 se sont ajoutés à la mise en réserve initiale, pour la porter à 505 M€ en AE et 269 M€ en CP pour l’ensemble de la mission.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Une exécution conforme au prévisionnel pour la première fois depuis 2020 mais au prix de mouvements d’ampleur
 
@@ -162,7 +160,6 @@ Ces deux dispositifs ont pourtant été fortement sous-consommés pour financer 
 Le dispositif d’exonération « Travailleurs occasionnels – demandeurs d’emploi » (TO-DE) », était porté jusqu’en 2022 par le seul programme 149. Il permet à un employeur agricole qui souhaite embaucher un travailleur saisonnier de bénéficier de l’exonération de cotisations patronales de sécurité sociale sur les bas salaires. Depuis 2023, il est aussi porté par le programme 381, qui comprend une action unique.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Malgré des évolutions dans le projet annuel de performance, le programme 381 ne répond toujours pas à l’exigence de spécialité des crédits. La couverture du TO-DE par deux programmes a un impact direct sur le remboursement de la dette de l’État vis-à-vis de la Caisse centrale de mutualité sociale agricole (CCMSA) (120 M€), dans la mesure où celle-ci a été réalisée en majeure partie sur le programme 149, alors que la budgétisation du remboursement s’effectue désormais sur deux programmes différents.
 
@@ -213,7 +210,6 @@ La mission AAFAR relève du plafond d’emplois global du MASA, qu’elle partag
 En 2024, la mission AAFAR a bénéficié, en loi de finances initiale (LFI), de 1,3 Md€ en AE et 744 M€ en CP supplémentaires sur les programmes 149 et 206, avec la création de deux actions nouvelles pour la mise en œuvre de la « Planification écologique ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’exécution 2024 a été perturbée, comme les années précédentes, par les effets de crises économiques, climatiques et sanitaires. Elle a également été affectée en début de gestion, par des annulations de crédits (de 10,5 M€ sur le programme 206 et de 60 M€ sur le programme 215, suite au décret n°2024-124 du 21 février 2024) et des surgels en février et juillet 2024.
 
@@ -285,7 +281,6 @@ Le tableau n°2 présente l’évolution des crédits ouverts pour chaque progra
 La mise en œuvre de la « Planification écologique » sur les programmes 149 et 206 représente, à elle seule, 1,3 Md€ supplémentaires en AE et 744 M€ en CP. Les crédits destinés à l’Agence Bio au titre du fonds avenir bio (5 M€) imputés sur l’action 21 « Fonds avenir bio » et ceux de la campagne de communication (5 M€), imputés sur l’action 27 « Agence bio », relèvent aussi de la planification écologique sans être rattachés aux deux actions « planification écologique » nouvellement créées.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le programme 206 est également concerné par le déploiement de police sanitaire unique (PSU) au 1er janvier 2024 et la mise en œuvre de mandats SIEG (service d’intérêt économique général) pour confier à des laboratoires agréés des missions de service public, afin qu’ils réalisent les analyses de contrôle au titre de la sécurité sanitaire des aliments et de la surveillance officielle en santé animale et végétale. 50 M€ en AE et 25 M€ en CP ont été inscrits en LFI à au titre de ces mandats. La suppression du programme 382, créé en LFI 2023 et qui était doté de 1 M€ en AE et CP, n’a pas d’impact sur le budget de la mission. Les crédits ont été rattachés au programme 206, qui présente dans l’action n° 2 « Santé et protection des animaux », une sous-action qui vise les mêmes objectifs.
 
@@ -314,7 +309,6 @@ Comme l’année précédente, l’avis du CBCM souligne l’insuffisance de la 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Source : Cour des comptes, d’après MASA
 
@@ -335,7 +329,6 @@ Le programme 215 est doté en LFI de 702 M€ en AE et 682 M€ en CP, soit une 
 Au sein du programme, les crédits s'établissent à 110 M€ en AE et 90 M€ en CP, hors crédits de personnel (crédits HT2). Ils sont en hausse de 12 % en AE et de 7 % en CP. Cette évolution correspond à la mise en œuvre du projet informatique dénommé « sortie d’Orion », qui a été évalué à 43 M€ sur la période 2023-2027 et pour lequel 38 M€ d’AE et 10 M€ de CP ont été ouverts en 2024. Ce projet est rattaché à l’action n° 4 « moyens communs », qui intègre également la politique immobilière. Cette action poursuit sa hausse, avec 14 M€ en AE et 7 M€ en CP supplémentaires. L’action n° 3 « moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) » baisse en revanche de 7 M€ en AE et en CP.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Il est à noter que ce programme bénéfice de ressources importantes hors loi de finances grâce à des fonds de concours, reçus au titre de la réglementation en statistiques et du Réseau d’Information Comptable Agricole (RICA), ainsi que du FEADER.
 
@@ -358,7 +351,6 @@ La Cour constate à nouveau que la création du programme 381 ne répond pas aux
 [^1]: 1 Article 7 de la loi organique du 01er aout 2001 relative aux lois de finances.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 L’objectif du programme 381 est le même que l’objectif principal de l’action n° 25 du programme 149, alors même que le responsable des deux programmes signale l’absence de ligne de partage entre le programme 149 et le programme 381 dans les facturations présentées par la CCMSA et l’UNEDIC. Rien ne s’oppose à ce que les futures facturations distinguent les deux, puisque la CCMSA dispose de l’ensemble des informations pour ventiler les exonérations par organisme (CCMSA et UNEDIC) et par programme (149 et 381).
 
@@ -383,7 +375,6 @@ La hausse des crédits de titre 2 est principalement attribuable à l’action n
 L’exécution 2024 sur les 4 programmes de la mission AAFAR s’est établie au niveau historiquement élevé de 5,2 Md€ en AE et est proche de son maximum, à 4,5 Md€ en CP. Si les CP diminuent, les AE connaissent à nouveau une forte hausse (+10 %) (cf. graphiques n°3 et n°4).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Toutefois, et pour la première fois depuis 2020, les autorisations d’engagement et les crédits de paiement exécutés sont inférieurs de 3 % et de 5,5 % à la programmation initiale (contre 20,5 % en AE et CP en 2023).
 
@@ -400,7 +391,6 @@ Source : Cour des comptes
 Contrairement aux années précédentes, le MASA ne mutualise plus le calcul de la mise en réserve de précaution à l’échelle ministérielle. Jusque-là, certaines lignes étaient exonérées totalement ou partiellement par les responsables de programme. L’augmentation du quantum requis sur les crédits hors titre 2 (HT2), qui est passé de 3 % en 2019 à 5 % en 2023, rendait cette approche insoutenable. Ainsi, en 2023, le taux de mise en réserve s’élevait à 9,4 % en AE et 9,2 % en CP pour les crédits non protégés, soit un taux bien supérieur au taux interministériel.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 Chaque responsable de programme applique désormais le taux défini dans la circulaire du 21 novembre 2023 et a la responsabilité de répartir la mise en réserve au sein de son programme. Des taux ad hoc ou pondérés sont déterminés pour les lignes de crédits HT2 qui portent, pour tout ou partie, des dépenses de personnel. Par exemple, la mise en réserve pour les subventions pour charges de service public versées aux opérateurs est modulée en fonction du poids de leurs dépenses de personnel.
 
@@ -429,7 +419,6 @@ Conformément aux dispositions de la lettre plafond du 3 août 2023, 984 M€ en
 Le décret n°2024-124 du 21 février 2024 a annulé 71 M€ sur les crédits de la mission – hors CAS Pensions, soit 9,7 % de la programmation initiale des crédits de titre 2 ouverts en LFI 2024 (7,18 % hors CAS Pension). Ces annulations ont essentiellement concerné le programme 215 (60 M€, soit 13,5 % des crédits de la LFI). Elles ont affecté la gestion des crédits de titre 2 hors CAS Pensions, qui affichait dès février 2024 une impasse de 42 M€. Un nouveau document de gestion des emplois et des crédits de personnels (DPGECP) a été présenté en mars. La loi de finances de fin de gestion (LFFG) a également annulé 181 M€ en AE et 106 M€ en CP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 À l’inverse, les reports de 2023 et les transferts nets ont soutenu les différents programmes pour les dépenses hors titre 2. Les reports s’élèvent à 303 M€ en AE et à 322 M€. Les fonds de concours atteignent 49 € en AE et en CP. 58 % des reports en AE et 60 % en CP et 50 % des fonds de concours vont abonder le programme 206. 39 % des reports de CP et 83 % des transferts bénéficient au programme 149 (cf. tableau n°5).
 
@@ -446,7 +435,6 @@ Source : Cour des comptes
 Contrairement à 2023, où les sous-consommations avaient été respectivement de 40 % en AE et 15 % en CP, il n’y a quasiment pas eu de sous-consommation en 2024 (cf. tableau n°5). Rapporté aux ouvertures de crédits, le taux de consommation en AE et CP est respectivement de 95 % et de 90 %. Si l’on tient compte des rétablissements de crédits, la consommation atteint 99 % des AE et 95 % des CP disponibles.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 Cette consommation élevée et la sous-exécution constatée sur la mission et les programmes doivent cependant être relativisées.
 
@@ -477,7 +465,6 @@ En effet, comme pour les exercices précédents, la gestion a dû s’ajuster à
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### III - Une dépense qui se maintient à un niveau élevé
 
@@ -490,7 +477,6 @@ Source : Cour des compte
 Cette diminution en CP s’explique par la baisse de la consommation de CP sur le seul programme 149 (-12 %), alors que les autres programmes de la mission enregistrent tous des hausses de consommation. Les AE connaissent de même une progression significative sur l’ensemble  des programmes. (cf. graphique n° 7)
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 ###### comparaison des engagements et des crédits de paiement exécutés entre 2023 et 2024 par programme, dépenses de personnel incluses (en M€)
 
@@ -507,7 +493,6 @@ Les dépenses d’investissement (titre 5) augmentent, mais leur volume reste mo
 Seules les dépenses d’intervention (titre 6) diminuent, mais se maintiennent à un niveau élevé pour atteindre 2,95 Md€ en AE 2,3 Md€ en CP. Elles représentent environ 69 % en AE et 64 % en CP de l’ensemble des dépenses de la mission. Les évolutions constatées entre 2020 et 2024 découlent, principalement, des dispositifs mis en place pour indemniser les professionnels touchés par les différentes crises et la planification écologique (cf. graphique n°9).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### exécution des crédits de paiement (CP) par titre entre 2020 et 2024 (M€)
 
@@ -522,7 +507,6 @@ Hors SCSP, la hausse est particulièrement marquée sur le programme 206, qui es
 La hausse sur le programme 149 est plus faible (de 159 M€ en CP en 2022 à 187 M€, soit 17 %). Elle est largement imputable aux variations du montant des apurements communautaires et des frais de pré-financement des aides PAC. Les refus d’apurement se sont élevés à 88 M€ (contre 187 M€ en 2023). Majorés des frais de pré-financement (67 M€), la dépense totale s’est élevée à 156 M€. Le niveau important de ces frais est lié aux coûts de financement (qui fluctuent en fonction des taux d’intérêt : ils sont ainsi passés de 26 M€ en 2023 à 67 M€ en 2024.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 ###### évolution des crédits de paiement pour les dépenses de fonctionnement entre 2022 et 2024 et composantes de la dépense (M€)
 
@@ -537,7 +521,6 @@ Par rapport à 2023, les dépenses d’intervention (titre 6) sont en hausse de 
 Comme les années précédentes, ces dépenses sont largement liées aux dispositifs exceptionnels de crise. Pour le programme 149, les consommations au titre de l’ensemble des dispositifs exceptionnels de crises s’élèvent à 389 M€ en AE et à 199 M€ en CP. Ces montants intègrent les minorations liées aux retraits d'engagements juridiques basculés (REJB) et aux rétablissements de crédits. Pour le programme 206, l’exécution 2024 a finalement abouti à une annulation de 60 M€ en AE et 105 M€ en CP en fin de gestion, malgré les crises sanitaires et le renouvellement pour 2024-2025 de la campagne de vaccination contre l’influenza aviaire hautement pathogène (IA-HP).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### B - L’évolution de la dépense par programme, hors personnel
 
@@ -556,7 +539,6 @@ La sur-exécution découle en particulier de la sous-action 22-02, « crises éc
 En définitive, si l’on tient compte des REJB et des rétablissements de crédits, la consommation sur le programme 149 serait, comme les années précédentes, supérieure à celle prévue en LFI. La sous-exécution constatée doit donc être relativisée.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 <!-- tableau id=p029-t149 pages=29 -->
 - **Titre** : Tableau n° 6 : évolution des crédits disponibles et consommés du programme 149 en 2024, par action (en M€)
@@ -583,7 +565,6 @@ Hors titre 2, la LFI prévoyait 645 M€ en AE et 515 M€ en CP (296 M€ et 29
 En 2024, la gestion a à nouveau été soumises à des crises sanitaires, dont la poursuite de la grippe aviaire et de la campagne de vaccination. L’exécution, hors titre 2, s’établit à 714 M€ en AE et 512 M€ en CP (467 M€ et 433 M€ en 2023). La sur-exécution en AE représente 11 % de la budgétisation en LFI (+ 68 M€), alors que les AE sont finalement sous-consommés de 77 M€ (10 % des AE disponibles). Malgré une légère sous-exécution en CP (4 M€, soit 1 %), la sous-consommation s’élève à 128 M€, soit 20 % des crédits ouverts (cf. tableau n°7).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t149 pages=30 -->
 - **Titre** : Tableau n° 7 :  évolution des crédits disponibles et consommés du programme 206 en 2024, par action, hors titre 2 (en M€)
@@ -614,7 +595,6 @@ Le programme 206 a bénéficié d’importants reports de l’année 2023 (177 M
 Le programme 215 a fait l’objet d’annulations en loi de fin de gestion pour 2024. Cette annulation s’est traduite en AE, par une annulation partielle de la mise en réserve et du surgel de 4 M€. En CP, elle résulte d’une annulation totale de la mise en réserve (12 M€) et d’une annulation de crédits disponibles (9 M€).
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 Le montant d’annulation de crédits en CP (21 M€) est ainsi supérieur à la mise en réserve initiale. Ceci s’explique par le décalage important d’échéanciers pour les projets immobiliers et informatiques.
 
@@ -647,7 +627,6 @@ Le dispositif global TO-DE a été finalement été exécuté à hauteur de 598 
 L’exécution des crédits de personnels (T2) de la mission s’est finalement établie à 673 M€, hors CAS Pensions, pour un total de crédits disponibles de 677 M€. En incluant le CAS, les dépenses de personnel atteignent 896 M€, pour 900 M€ de crédits disponibles. La sous-exécution des crédits prévus en LFI (982 M€) s’élève à 9 %.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 1 - Des dépenses de personnel en hausse, essentiellement du fait du schéma d’emplois
 
@@ -679,7 +658,6 @@ Comme en 2023, le plafond d’emplois est sous-consommé (-204 ETPT contre -258 
 Sur le programme 206, la sous-consommation serait liée à des difficultés structurelles à recruter dans les abattoirs. Sur le programme 215, elle s’expliquerait par les transferts FEADER opérés en 2023 (90 ETPT), qui n’auraient pas été déduits du plafond inscrit en LFI, et des départs d’agents mis à disposition des conseils régionaux dans le cadre de la décentralisation du FEADER (33 ETPT). De plus, la crise agricole, avec les mobilisations des agriculteurs en début d’année 2024, s’est traduite par une tension dans les services des directions départementales des territoires (DDT) pour l’instruction des dossiers d’aides de la PAC. Le ministère envisageait des recrutements supplémentaires pour renforcer les équipes (239 ETP). Initialement prévus en juillet, ils ont dû être décalés au dernier quadrimestre de l’année, le ministère faisant entre temps appel à des intérimaires.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Les choix de construction du plafond d’emplois pourraient être amendés en PLF 2026 pour éviter la sous-consommation, notamment pour les 90 ETPT du programme 215 qui ont été débasés en LFI 2024.
 
@@ -694,7 +672,6 @@ Les mouvements de crédits sur les dépenses de titre 2 (T2) ont été important
 Ces mouvements ont cependant été insuffisants. Pour la pré-liquidation de la paie de décembre, le déficit sur les crédits hors CAS Pensions du programme 215 était encore estimé à - 22 M€, ce qui a nécessité des ouvertures de crédits en loi de finances de fin de gestion (18 M€) et des virements en provenance des autres programmes (4,7 M€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### 5 - Un excédent des crédits CAS Pensions à relativiser
 
@@ -719,7 +696,6 @@ Au cours des cinq dernières années le volume de reports de crédits généraux
 S’agissant du programme 215, on observe une augmentation récurrente des reports qui passent de 1,4 M€ en 2021 à 41,7 M€ en 2024. Elle résulte du retard pris sur différents projets (projet immobilier « -Alfort » avec 11 M€ affectés en 2021 ; projet immobilier « Maine » avec 22 M€ affectés en 2023 ; projet informatique « Sortie d’Orion » avec 7,6 M€ affectés en 2023 et 38 M€ en 2024).
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 Fin 2024, les reports de crédits enregistrent une hausse très importante (+ 158 % en CP) pour atteindre leur maximum historique, après une nette baisse en 2023 (cf. graphique n°10).
 
@@ -736,7 +712,6 @@ S’agissant du programme 149, l’augmentation résulte des dispositifs « Plan
 S’agissant du programme 206, l’augmentation des restes à payer est principalement liée aux dispositifs d’intervention de la planification écologique. Le MASA souligne la nécessité de disposer de suffisamment de crédits de paiement au cours des prochaines années pour pouvoir honorer les engagements juridiques du programme. De plus, la réception et la mise en œuvre tardives des outils informatiques ont provoqué d’importants retards de paiement des frais vétérinaires et de laboratoires afférents aux campagnes de vaccination et de surveillance.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### restes à payer en fin d’exercice par programme et pour la mission depuis 2020 (en M€)
 
@@ -751,7 +726,6 @@ Les dépenses cotées favorablement augmentent en part et en volume entre la LFI
 [^2]: 2 Les comparaisons entre exercices 2023 et 2024 ont été effectuées à périmètre constant. 3 La méthodologie de cotation qui avait été modifiée entre le PLF 2023 et le PLF 2024 est inchangée entre le PLF 2024 et le PLF 2025 (cf. p.31, Cour des comptes, Analyse de l’exécution budgétaire, Mission « Agriculture, alimentation, forêts et affaires rurales », avril 2024). Toutes les cotations sont ici produites en suivant la méthode de 2024.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 ###### comparaison des dépenses favorables entre LFI 2023 et LFI 2024 (en M€)
 
@@ -764,7 +738,6 @@ Les nouvelles dépenses favorables sont constituées par les actions n° 29 du p
 Alors que le PLF 2024 prévoyait 130 M€ d’augmentation de dépenses favorables à périmètre constant, la LFI 2024 réduit ce montant à 71 M€, principalement du fait de la revalorisation des dépenses fiscales entre PLF et LFI comme expliqué supra. De plus, les prévisions de dépenses favorables en PLF 2025 sont inférieures de 447 M€ à celles du PLF 2024 (cf. graphique n° 13), à cause de la réduction nette des crédits allant aux actions de planification écologique (-300 M€ pour le programme 149 et -50 M€ pour le programme 206), les crédits ayant été bloqués en début de gestion et touchés par le surgel complémentaire comme rappelé supra.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### comparaison des PLF 2023, 2024 et 2025 pour les dépenses favorables (M€)
 
@@ -775,7 +748,6 @@ Les dépenses cotées neutres continuent de représenter l’essentiel de la mis
 Les dépenses défavorables baissent en volume et en part, mais constituent toujours 1,1 Md€ et 48,2 % de la mission en LFI 2024. Les dépenses non cotées sont issues exclusivement de l’action n° 3 « moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) » du programme 215 comme en LFI 2023.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 ###### comparaison des cotations entre les budgets votés en LFI et ceux exécutés (en CP, en M€)
 
@@ -786,7 +758,6 @@ Les contributions favorables à la transition écologique s’apprécient selon 
 [^4]: 4 Définition issue du rapport sur l’impact environnemental du budget de l’État du PLF 2024 (p.13).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### évolution des dépenses de niveau 3 pour chacun des six axes du budget vert sur trois exercices glissants (en €)
 
@@ -799,7 +770,6 @@ La part des dépenses fiscales défavorables à l’environnement est quasi stab
 [^5]: 5 La loi Garot (2016) rend obligatoire les dons des supermarchés d’une superficie supérieure à 400 m2; la loi AGEC (2020) élargit ces obligations aux industries agro-alimentaires, grossistes et cantines. 6 Les dépenses fiscales de 2023 ne sont connues qu’en 2025. 7 Les tarifs réduits applicables sont définis à l’article L.312-60 du code des impositions sur les biens et services.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 ###### évolution des dépenses fiscales entre 2023 et 2024 (M€)
 
@@ -810,7 +780,6 @@ Depuis 2020, les résultats du budget vert sont présentés sur la base des dép
 Les mouvements de crédits durant l’exercice 2024 ont ainsi conduit à nouveau à une augmentation du financement des actions neutres ou défavorables, qui in fine dégradent la part verte des dépenses. Il en va ainsi pour l’action n° 22, « gestion des crises et des aléas de la production agricole » du programme 149 (+ 94 M€ et + 33 % en exécuté, comparé au PLF) et n° 2, « lutte contre les maladies animales, protection et bien-être animal » du programme 206 (+ 121 M€ et + 98 % en exécuté, comparé au PLF), classées neutres. A contrario les dépenses favorables diminuent en exécution, notamment du fait de la sous-exécution des actions de planification écologique n° 29 du programme 149 (- 255 M€ soit - 43 % entre exécuté et PLF) et n° 9 du programme 206 (- 88 M€ soit – 55 % entre exécuté et PLF). Ceci est de nature à contrevenir au principe de sincérité budgétaire.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 La comparaison entre prévisionnel et exécuté montre que la cotation en prévisionnel n’offre pas un instrument de pilotage suffisant pour le verdissement des politiques publiques. Un suivi précis et pluriannuel des dépenses neutres et défavorables reste nécessaire. Une cotation des dépenses réalisées est essentielle. Ce constat rejoint la recommandation n° 4 de la Cour dans son rapport sur la prise en compte de l’environnement dans le budget et les comptes de l’État « d’introduire dans chaque rapport annuel de performance un bilan de l’exécution des crédits budgétaires et des taxes affectées ».
 
@@ -823,7 +792,6 @@ Par conséquent, pour rendre compte avec exactitude des efforts des services de 
 [^8]: 8 Insee, L’agriculture face aux enjeux environnementaux, février 2024 : ce rapport souligne que depuis 1950, la mécanisation agricole a entraîné la suppression de 70 % des haies bocagères, affectant ainsi la biodiversité. 9 Dans le cadre de la PAC 2022-2027 ces fonds sont transférés aux conseils régionaux. 10 IGF-IGEDD, Le financement de la stratégie nationale pour la biodiversité (SNB) pour 2030, novembre 2022, Annexe II, p.7. 11 Sa recommandation n° 1 était de coter une partie des crédits budgétaires au niveau de la nomenclature par brique dès le début des réunions techniques de la phase d’élaboration budgétaire.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -854,7 +822,6 @@ Les mesures d’aides exceptionnelles sont portées en grande partie12 par la so
 [^12]: 12 Les aides de crise pour les tempêtes CIARAN et DOMINGOS ont été imputées sur l’action 27-08 pour la région Normandie pour 417 k€ (source : document n° 259 CRG2 du CBCM).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Cette sous-action a dû absorber, dans un premier temps, 148 M€ de dispositifs reportés de 2023 sur 2024 : les fonds d’urgence « Mildiou » (20 M€), « tempêtes Ciaran/Domingos » (19 M€) et « inondations Hauts-de-France » (15 M€) et d’autres dispositifs tels que les aides à l’investissement de FranceAgriMer « Ciaran/inondations » (30 M€) ou le dispositif d’arrachage sanitaire pour la viticulture en Gironde (20 M€).
 
@@ -919,7 +886,6 @@ LES POLITIQUES PUBLIQUES
 L’exercice 2024 est marqué par une programmation qui intègre, en LFI, des crédits significatifs pour la planification écologique, à hauteur de 1 031 M€ AE et 594 M€ en CP. Le suivi de l’exécution budgétaire de ces crédits a été assuré par la création dans la nomenclature budgétaire d’une « Action 29 - Planification écologique », déclinée en 11 sous-actions, comportant la majeure partie des dispositifs de la planification écologique. D’autres dépenses de transition écologiques s’y ajoutent, comme les deux lignes en faveur de l’agriculture biologique rattachées à des actions différentes (Action 21-06 - Fonds avenir bio et Action 27-04 - Agence bio, avec chacune 5 M€ en AE et CP).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Ces crédits ont été sous-exécutés de 43 % en CP (338 M€). Cela s’explique d’abord par les mesures de redressements budgétaires, avec le surgel complémentaire de juillet 2024 qui a affecté ces crédits pour 207 M€ en AE. De plus, à la demande du ministère chargé du budget, les budgets de certains opérateurs mettant en œuvre la planification écologique n’ont pas été portés à 100 % des crédits votés en LFI 2024.
 
@@ -956,7 +922,6 @@ Source : Cour des comptes, d’après MASA
 La campagne de vaccination contre l’influenza aviaire hautement pathogène (IAHP) s’est poursuivie en 2024 en deux temps touchant principalement les canards d’élevages commerciaux : d’abord la fin de la première campagne d’octobre 2023 à septembre 2024 (95 M€ en 2023), puis le début de la seconde à partir d’octobre 2024 (68 M€ en 2024) portant sur 2024-2025. Ces campagnes de vaccination préventives sont associées à une diminution de l’intensité des crises d’épizooties : 10 foyers en élevage jusqu’à septembre 2024, 17 foyers entre septembre et fin décembre 2024, contre 492 en 2022-2023 et 1 378 en 2021-2022.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### B - De nouvelles épizooties, qui ont été maîtrisées
 
@@ -997,7 +962,6 @@ L’indicateur 1.4 « récolte de bois rapportée à la production naturelle dé
 [^16]: 16 Le bilan du COP 2019-2023 de FAM suivait un indicateur sur les délais de paiement (p. 6, nouveau COP 2024-2028). Le nouveau COP 2024-28 de FAM a l’objectif d’améliorer la qualité de service que l’on retrouve aussi sur le site d’un autre opérateur : l’ASP. 17 P.10 PAP P149 PLF 2025. 18 Le numérateur et le dénominateur sont issues de données lissées sur cinq ans. 19 Observatoire des forêts françaises, La santé des forêts se dégrade.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### B - Le programme 206 change d’indicateur sur les produits phytopharmaceutiques en cours d’exercice
 
@@ -1028,7 +992,6 @@ La mise en place de la nouvelle police sanitaire unique et le transfert effectif
 [^25]: 25 La loi d’avenir pour l’agriculture, l’alimentation et la forêt (LAAAF) du 13 octobre 2014 charge le MASA de délivrer des AMM d’une durée maximale de 120 jours dans des situations d’urgence phytosanitaire. 26 Pour une comparaison de la performance financière, à partir des charges et des produits, des exploitations agricoles n’utilisant pas les produits phytopharmaceutiques par rapport à celles y ayant recours, voir la synthèse des 10 ans des fermes du réseau DEPHY. 27 Insee, Diversification des activités des exploitations agricoles, février 2024 et cet exemple des Pays de la Loire montrant la finesse des données déjà disponibles. 28 Le nombre d’exploitations ayant comme activité de diversification du revenu la vente en circuit court est suivi par l’Insee dans la revue Agreste, Transformation de l’agriculture et des consommations alimentaires (cf. p.89). 29 Taux d'inspections non conformes ayant donné lieu à une suite administrative ou pénale à 95 % pour la sécurité sanitaire des aliments, 91 % pour la protection des végétaux et 82 M pour la protection animale en 2023 pour une cible globale de 89 % en 2024 ; délai de traitement des rapports d'inspection à 19 jours pour une cible de 18 ; taux de prélèvement dont l'analyse est exploitable à 86 % pour une cible de 83 %. 30 Taux de dossiers d'AMM traités par l'ANSéS dans les délais réglementaires à 86 % en 2023 pour une cible de 93 % de 2023 à 2027 ; taux de saisines urgentes traitées dans les délais contractuels à 80 % en 2023 pour une cible à 95 % de 2024 à 2027.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### C - Un nouvel indicateur de performance du programme 381 à renforcer
 
@@ -1065,7 +1028,6 @@ Trente-quatre dépenses fiscales ayant une incidence en 202435 sont rattachées 
 [^35]: 35 Quatre dépenses fiscales ont leur incidence budgétaire qui s’est achevée avant le 1er janvier 2024 ne sont plus référencées en 2024 (source : réponse AAFAR/MASA/réponsen°4/p.22).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Une dépense fiscale favorable à l’environnement est en extinction, sa disparition ayant déjà été actée avant 2024, mais son incidence budgétaire augmente entre 2023 et 2024, passant de 85 M€ (en prévision du PLF 2023) à 175 M€ (en prévision du PLF 2025). Sept dépenses sont supérieures à 100 M€, trois inférieures à 1 M€ (contre respectivement cinq et trois en 2023). Huit dépenses fiscales constituent des crédits ou réductions d’impôt, pour un coût global de 375 M€ (contre 315 M€ en 2023)36. Onze sont des exonérations ou dégrèvements de taxe, pour 381 M€ (montant identique à 2023)37. Six dépenses fiscales ne sont pas évaluées par le MASA, le dernier réalisé connu représente 319 M€ en 2023 (contre 247 M€ réalisé en 2022 (chiffre du PLF 2024)).
 
@@ -1102,7 +1064,6 @@ En dehors des SCSP, les opérateurs comme l’Agence Bio ou ODEADOM ont bénéfi
 [^40]: 40 Chiffre de dépenses de personnel des opérateurs (T2) issu du fichier Excel de réponse MASA envoi n° 4 q° 12.4. 41 Réponse Note CBCM CRG2 p.4 : somme de 6445,2 du P215 et 5120,7 du P206 (0 du P149) en CRG2 2024 (plafond d’emplois). En LFI 2024 : somme de 6655 du P215 et 5158 du P206 (0 du P149) (plafond d’emplois). 42 Réponse note CBCM CRG2 p.5 : somme de 514,473 P215 et 377,942 P206 en CRG2 2024. En LFI 2024 : somme de 592 M€ du P215 et 390 M€ du P206 (0 du P149). 43 521 M€ en LFI 2023, soit une augmentation de 4,5 %.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### B - Des taxes affectées stables
 
@@ -1167,7 +1128,6 @@ Le poids relatif des soutiens apportés par la mission AAFAR aux budgets des dif
 [^44]: 44 Les budgets initiaux font état de 912 M€ (somme de charges de personnels prévues au budget initial 2024 rapportée dans le jaune opérateurs du PLF 2025). Nous n’avons pas la vision exécutée du CBCM.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t151 pages=60 -->
 - **Titre** : Tableau n° 13 :  budget des opérateurs en distinguant les crédits AAFAR des autres crédits et ressources (€)
@@ -1220,7 +1180,6 @@ Source : Cour des comptes, d’après MASA. Note : Les RAP sont les restes à pa
 [^45]: 45 Face à la multiplication des aléas météorologiques le dispositif d’assurance récolte ainsi que le régime des calamités agricoles ont été réformés à compter de 2023. Le régime des calamités agricoles reste en vigueur uniquement pour les pertes de fonds. Les pertes de récolte relèvent de l’assurance, complétée par une indemnité de solidarité nationale (ISN), ou seulement d’une ISN, si elles concernent des cultures non couvertes par un contrat multirisques climatiques. 46 P.10-11 du document n° 250, réponse du MASA au CBCM sur le P149 le 01/10/2024. Dans ce courrier, le MASA indique que 221,6 M€ sont prévus en CP (à la place des 275 M€ prévus en LFI). 47 Cf. document CBCM « 259_CRG3 PGM 149 ». Ce montant est de 46,01 M€ en AE. 48 Prévu aux article L. 361-4 et D. 361-43 et suivants du code rural et la pêche maritime. 49 Après un besoin estimé en octobre 2024 de 82,64 M€ en CP (réponse CBCM document n° 259.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Le solde du FNGRA continue d’augmenter depuis 2020 pour atteindre 358 M€ contre 339,1 M€ fin 2023. On note également que les 187 M€ versés par l’État fin 2024 pour couvrir les indemnisations restent inférieurs aux 435 M€ qui correspondent aux restes à payer des années antérieures et aux indemnisations pour calamités agricoles non encore réalisées pour 2024. La situation était au contraire favorable pour les restes à payer de fin de 2022 sur 2023.
 
@@ -1304,7 +1263,6 @@ Source : Cour des comptes
 ## Annexes
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : la réforme de l’assurance récolte par la création de l’indemnisation fondées sur la solidarité nationale et ses incidences sur le FNGRA
 
@@ -1343,7 +1301,6 @@ Le rapport Descrozaille estimait entre 600 et 700 M€ le budget global nécessa
 Le ministère indique que « le respect du cadrage triennal s’est traduit par la fixation d’une enveloppe d’un montant maximal, sur le budget de l’État, de 316 M€ en 2023 à 356 M€ en 2025, allouée de façon supplémentaire par rapport à 2022 au nouveau dispositif, comprenant d’une part, un doublement du plafond de la contribution additionnelle sur les conventions d'assurance affectée au FGNRA, de 60 M€ à 120 M€, dès 2023 ; et d’autre part, des crédits budgétaires, pour 255,5 M€ en 2023 et 295,5 M€ en 2025, qui seront affectés au FNGRA. Cette enveloppe de soutien étatique, s’ajoutant à l’enveloppe annuelle de crédits européens du FEADER pour l’assurance-récolte de 184,5 M€ en moyenne par an pour la programmation 2023 à 2027, permet de financer ce nouveau dispositif ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t161 pages=70 -->
 - **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
@@ -1381,7 +1338,6 @@ La réglementation classe les substances en fonction de leur toxicité pour la s
 [^51]: 51 Conférence de presse du Premier ministre sur la crise agricole, le 21 février 2024. 52 La méthodologie est détaillée sur le site du ministère de l’agriculture.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### Carte n° 1 : substances actives totales en France métropolitaine en 2022, quantité par hectare de surface agricole utile, par département
 

@@ -74,7 +74,6 @@ errata: []
 # Introduction
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### LA POURSUITE DE L’AMÉLIORATION DE LA PRÉSENTATION
 
@@ -97,7 +96,6 @@ Seules les prévisions des recettes fiscales nettes aux enjeux financiers les pl
 # Évaluation des recettes du budget général
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Prévision des recettes fiscales et non fiscales
 
@@ -139,7 +137,6 @@ Les prévisions de recettes fiscales nettes (RFN) sont fondées sur les hypothè
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 9 -->
 
 *Il s’agit de l’IPC hors tabac en moyenne annuelle. L’IPC hors tabac diffère du déflateur du PIB.
 
@@ -180,7 +177,6 @@ Les recettes fiscales nettes pour 2024 s’établiraient à 322,5 Md€, révis�
 En 2024, les recettes non fiscales s’élèveraient à 23,4 Md€, soit une plus-value de +0,7 Md€ par rapport à la prévision sous-jacente à la LFI pour 2024. Ce surplus de recettes non fiscales procède principalement de la hausse des dividendes et recettes assimilées (+1,6 Md€), partiellement compensée par la baisse des produits de la vente de biens et services (-0,9 Md€).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### PRÉVISIONS DES RECETTES DE L’ÉTAT POUR L’ANNEE 2025
 
@@ -209,7 +205,6 @@ Il s’agit des mesures législatives nouvelles figurant, sauf exception dûment
 Le projet de loi de finances pour 2025 intègre des mesures fiscales qui conduiront à augmenter le total des recettes fiscales nettes en 2025 de +14,7 Md€ hors mesures de périmètre et de transfert. Les principales mesures sont l’instauration d’une contribution exceptionnelle sur les bénéfices des grandes entreprises dont le rendement est attendu à 8,0 Md€ en 2025, la création d’une contribution différentielle applicable à certains contribuables titulaires de hauts revenus pour +2,0 Md€ et la mise en place d’une taxe sur le résultat d’exploitation des sociétés de fret maritime (+0,5 Md€). Ces mesures sont complétées par la hausse des tarifs de la taxe intérieure sur la consommation finale d’électricité (+1,6 Md€), par la suppression des taux réduits de TVA sur les abonnements à l’électricité (+0,8 Md€), ainsi par que le report de la suppression de la CVAE (+1,1 Md€).
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 11 -->
 
 Le présent PLF tient également compte de l’effet de la réforme des allègements généraux, prévue par le PLFSS pour 2025, et qui viendrait diminuer le rendement de l’IS à hauteur de -1,0 Md€. Il tient également compte des mesures prises antérieurement, notamment la fin du bouclier tarifaire sur l’électricité.
 
@@ -224,7 +219,6 @@ Le projet de loi de finances pour 2025 inclut des mesures de périmètre et de t
 # Recettes fiscales
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Impôt net sur le revenu
 
@@ -275,7 +269,6 @@ Pour les revenus soumis au prélèvement à la source, l’impôt dû en année 
 - Pour les revenus soumis à une retenue à la source, le montant de celle-ci est calculé chaque mois sur les revenus contemporains. Le taux appliqué n’est pas contemporain, il est mis à jour avec retard, en fonction du dernier avis d’imposition connu. Ainsi, de janvier à août (2/3 de l’année), le taux est calculé à partir de l’avis d’imposition N-1 au titre des revenus N-2. Il est ensuite mis à jour automatiquement en septembre avec l’avis d’imposition N au titre des revenus N-1 (1/3 de l’année).
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 15 -->
 
 - En ce qui concerne les revenus soumis aux acomptes (revenus des indépendants et revenus fonciers), le montant du prélèvement de l’impôt est déterminé sur la base des revenus de l’année N-2 de janvier à août, puis de l’année N-1 à partir du mois de septembre.
 
@@ -312,7 +305,6 @@ De ces recettes brutes sont retranchés les remboursements et dégrèvements (R&
 Les remboursements et dégrèvements d’impôt sur le revenu sont retracés dans six sous-actions du programme 200 « Remboursements et dégrèvements des impôts d’État » :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 La sous-action 200-11-05 retrace les restitutions et compensations de trop-versés d’impôt sur le revenu et de frais sur prélèvements sociaux constatés à l’émission des rôles ainsi que les impayés de prélèvement à la source sur prélèvements sociaux nets. Elle exclut les restitutions de prélèvement de solidarité.
 
@@ -343,7 +335,6 @@ La prévision des recettes de prélèvement à la source nécessite des estimati
 Aux émissions ainsi calculées s’ajoute la prévision de celles effectuées en N au titre de revenus antérieurs à N-1 (notamment liées aux conséquences du contrôle fiscal), afin d’obtenir le total des émissions effectuées sur l’exercice courant.
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 17 -->
 
 Les prévisions de recettes du prélèvement forfaitaire unique et de l’imposition des plus-values immobilières sont réalisées à partir d’hypothèses portant sur les revenus concernés (dividendes, intérêts, assurances-vie, etc.) et sur le marché immobilier.
 
@@ -384,7 +375,6 @@ Les mesures nouvelles – suppression du dispositif Pinel réintégration des am
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Autres impôts directs perçus par voie d'émission de rôles
 
@@ -403,7 +393,6 @@ La prévision de ces recettes pour 2024 s’établit à 2 848 M€, soit une hau
 La prévision s’établit à 2 899 M€ pour 2025, quasiment stable par rapport à la prévision pour 2024 (+51 M€).
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 19 -->
 
 ## Impôt net sur les sociétés
 
@@ -432,7 +421,6 @@ De manière générale, le montant des acomptes est déterminé d’après le b�
 En outre, les sociétés dont le chiffre d’affaires est supérieur à 250 M€ doivent appuyer le calcul de leur dernier acompte de l’année sur leur résultat fiscal estimé pour l’année en cours. Plus précisément, pour les sociétés dont le bénéfice tel qu’anticipé au moment du versement du 4e acompte augmente au-delà d’un certain seuil, le dernier acompte doit représenter un certain pourcentage de l’impôt total dû au titre de l’année en cours, net des trois acomptes déjà versés, sous peine de pénalités. Le surplus par rapport au 4e acompte est appelé « 5e acompte ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 <!-- tableau id=p020-t120 pages=20 -->
 | Chiffre d’affaires N-1 | Montant minimum du 5e acompte | « Croissance plancher » correspondante du bénéfice fiscal |
@@ -472,7 +460,6 @@ Au-delà de ces effets liés à la mécanique et l’impôt et au comportement d
 - Enfin, le bénéfice fiscal 2025, lui aussi projeté à partir d’indicateurs macroéconomiques, permet d’estimer les acomptes qui seront versés en 2025.
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 21 -->
 
 La prévision du bénéfice fiscal est affectée de fortes incertitudes. La cyclicité du bénéfice fiscal est très forte, celui-ci sur-réagissant souvent aux évolutions de la conjoncture. Cette incertitude influence fortement les recettes du dernier acompte, les entreprises étant elles-mêmes amenées au moment de ce versement à projeter une estimation de leur bénéfice fiscal pour l’année en cours. Dans la mesure du possible, au-delà des indicateurs macroéconomiques, les évolutions sectorielles importantes anticipables sont examinées pour appuyer la prévision de bénéfice fiscal.
 
@@ -493,7 +480,6 @@ Les recettes d’impôt sur les sociétés sont estimées à 57,7 Md€ en 2024.
 En 2025, les recettes d’impôt net sur les sociétés s’élèveraient à 56,2 Md€, soit une légère baisse -1,5 Md€ par rapport à 2024. Celle-ci s’explique par la décroissance du bénéfice fiscal 2024 (-1,9 %), qui est en partie atténuée par la création d’une taxe sur le résultat d’exploitation des sociétés de fret maritime (+0,5 Md€).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Contribution sociale sur les bénéfices des sociétés
 
@@ -510,7 +496,6 @@ La prévision pour 2024 s’établit à 1 591 M€, soit une diminution de -151 
 La prévision s’établit à 1 575 M€ en 2025, soit une baisse de -16 M€ par rapport à 2024 qui s’explique principalement par la diminution attendue du bénéfice fiscal des entreprises en 2024 (-1,9 %).
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 23 -->
 
 ## Autres impôts directs et taxes assimilées
 
@@ -553,7 +538,6 @@ Les recettes se sont élevées à 2 354 M€ en 2023, soit un niveau très proch
 La prévision s’établit à 2 548 M€ en 2024, en hausse de +109 M€ par rapport à la prévision de la LFI 2024.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2025
 
@@ -590,7 +574,6 @@ En 2024, la prévision s’établit à 756 M€, en légère baisse de -44 M€ 
 La prévision s’établit à 774 M€ pour 2025, soit un niveau très proche de la prévision révisée pour 2024.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 25 -->
 
 ### Contribution différentielle applicable à certains contribuables titulaires de très hauts revenus (ligne 1440)
 
@@ -633,7 +616,6 @@ La prévision révisée pour 2024 s’établit à 1 165 M€ pour 2024, en progr
 En 2025, la prévision s’élève à 1 214 M€, quasiment stable par rapport à la prévision révisée pour 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Taxe intérieure de consommation sur les produits énergétiques nette
 
@@ -674,7 +656,6 @@ Pour la prévision de l’année en cours, il est également tenu compte des rec
 Hormis transferts spécifiques, les montants de TICPE garantis aux régions et départements en loi de finances initiale sont calculés à partir de fractions appliquées à des consommations historiques. Les montants qui leurs sont transférés chaque mois s’appuient toutefois sur les volumes de l’année en cours. En fin de gestion, et pour certaines fractions de TICPE, certains montants transférés peuvent ainsi s’avérer inférieurs aux montants annuels garantis, les régions et départements bénéficiant alors de régularisations en fin d’année à partir de la part de TICPE revenant à l’État conformément à la garantie constitutionnelle s’attachant aux droits à compensation issus des transferts de compétences :
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 27 -->
 
 - concernant les régions (dispositif LRL), la régularisation au titre de l’année N intervient en janvier de l’année N+1 : ce transfert est comptabilisé budgétairement en N pour les régions - durant la période complémentaire - mais en N+1 pour l’État ;
 
@@ -710,7 +691,6 @@ En 2025, les recettes nettes de TICPE devraient s’établir à 16,5 Md€, soit
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Taxe sur la valeur ajoutée nette
 
@@ -749,7 +729,6 @@ Une fraction de la TVA nette budgétaire totale est transférée aux administrat
 - une part de TVA nette est transférée aux régions en remplacement de leur dotation globale de fonctionnement (depuis 2018) ;
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 29 -->
 
 - une fraction de TVA est affectée aux départements, à la Ville de Paris et aux établissements publics de coopération intercommunale (EPCI) dans le cadre de la réforme de la fiscalité locale (depuis 2021) ;
 
@@ -780,7 +759,6 @@ Ces décalages comptables proviennent du fait que les recettes de TVA perçues s
 Un écart entre comptabilité nationale et comptabilité budgétaire peut enfin apparaître lors de l’entrée en vigueur de mesures nouvelles (transferts de fraction de TVA).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### RETOUR SUR 2023
 
@@ -807,7 +785,6 @@ La prévision de TVA nette État budgétaire pour 2025 s’établit à 106,2 Md�
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 31 -->
 
 ## Enregistrement, timbre, autres contributions et taxes indirectes
 
@@ -842,7 +819,6 @@ Cette taxe est un dispositif de plafonnement des revenus des producteurs d’én
 En 2023, les recettes se sont élevées à 626 M€, soit une moins-value de -11 674 M€ qui s’explique essentiellement par la baisse des prix constatée par rapport aux hypothèses de la LFI pour 2023 et par les difficultés plus importantes que prévu du nucléaire. Cet écart important a été détaillé par le rapport de l’Inspection générale des finances sur « Les prévisions de recettes des prélèvements obligatoires » de juillet 2024, qui a été publié.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2024
 
@@ -875,7 +851,6 @@ La prévision des recettes nettes s’établit à 7 628 M€ en 2025, en progres
 Les recettes se sont élevées à 1 625 M€ en 2023, en hausse de +606 M€ par rapport à la prévision de la LFI pour 2023 (1 019 M€). Cet écart provient d’une recette exceptionnelle enregistrée au titre de la taxe incitative relative à l’utilisation de l’énergie renouvelable dans les transports (TIRUERT), les opérateurs n’ayant pas atteint les cibles d’incorporation de biocarburants fixées par la loi.
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 33 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2024
 
@@ -924,7 +899,6 @@ La prévision des produits des jeux atteindrait 5 423 M€ en 2025, en hausse de
 - Prélèvements sur le produit des jeux dans les casinos (ligne 1786) : 974 M€ en 2025, soit une hausse de +34 M€ par rapport à 2024.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 - Prélèvement sur le produit brut des paris hippiques (ligne 1787) : 402 M€ en 2025, au même niveau que celle prévue en 2024.
 
@@ -971,7 +945,6 @@ En 2025, la prévision s’établit à 4 406 M€, en hausse de +3 391 M€ par 
 # Remboursements et dégrèvements
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
@@ -1004,7 +977,6 @@ La prévision retenue dans la LFI 2024 était de 136,2 Md€. Dans le présent P
 - La révision à la hausse des prévisions de remboursements et dégrèvements portant sur l’impôt sur les sociétés (+7,1 Md€), liée à la forte dispersion des bénéfices fiscaux observée au solde 2024 ; l’impôt sur le revenu (+1,9 Md€), corollaire de la révision des recettes ; et les ANV (+1,0 Md€), notamment par report en
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 37 -->
 
 2024 d’une admission en non-valeur en attente de décision de justice et encore prévue en 2023 lors de la confection du PLF 2024.
 
@@ -1025,7 +997,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 # Recettes non fiscales
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ##### ÉVALUATION POUR 2024
 
@@ -1067,7 +1038,6 @@ Cet écart se décompose comme suit :
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 41 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2024
 
@@ -1117,7 +1087,6 @@ Cette révision s’explique par :
 - La diminution des produits de la vente de biens et services (-0,1 Md€), portée par de moindres recettes issues de la mise aux enchères des quotas carbone (-0,1 Md€) ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 - La plus-value des dividendes et recettes assimilées (+1,2 Md€), principalement du fait de la hausse des produits des participations de l’État dans des entreprises non financières (+2,1 Md€), et de l’hypothèse retenue d’absence d’excédent du fonds de réserve des retraites des agents de la Banque de France en 2024 (-0,8 Md€) ;
 
@@ -1141,7 +1110,6 @@ Cette révision s’explique par :
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 43 -->
 
 ## Dividendes et recettes assimilées
 
@@ -1166,7 +1134,6 @@ La loi de finances initiale pour 2024 prévoyait des produits à hauteur de 1 57
 En 2025, la prévision de la ligne s’établit à 1 467 M€, en lien avec l’anticipation disponible des résultats financiers des entreprises financières.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Produits des participations de l'État dans des entreprises non financières et bénéfices des établissements publics non financiers (ligne 2116)
 
@@ -1207,7 +1174,6 @@ La PLF pour 2025 prévoit un montant révisé de 858 M€, en lien avec un excé
 Le PLF pour 2025 prévoit un montant de 15 M€. Le taux de couverture des engagements de retraite des agents de la Banque de France serait inférieur ou égal à 100 %, entraînant l’absence de versement au budget général.
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 45 -->
 
 ## Produits du domaine de l'État
 
@@ -1242,7 +1208,6 @@ Après une exécution 2022 à 260 M€, la loi de finances initiale pour 2023 pr
 Finalement, l’exécution 2023 s’établit à 360 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### Prévision pour 2024
 
@@ -1281,7 +1246,6 @@ Le PLF pour 2025 prévoit un montant de 319 M€.
 Cette ligne intègre des recettes issues notamment des produits des locations et affectations provisoires de biens meubles, des produits des ventes de meubles (objets mobiliers de l’État, épaves, biens vacants), des produits des affectations définitives d’immeubles, des legs et donations sans affectation spéciale, ainsi que d’autres recettes (dont l’argent trouvé sur la voie publique). Elle intègre également les produits des biens dévolus à l’État suite à confiscation, ainsi que les sommes et valeurs attribuées à l’État ou encore les produits des extractions de matériaux sur le domaine public maritime ou non maritime et en mer territoriale.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 47 -->
 
 ### Produit de la cession d'éléments du patrimoine immobilier de l'État (ligne 2211)
 
@@ -1292,7 +1256,6 @@ Cette ligne intègre des recettes issues notamment des produits des locations et
 Cette ligne prend en compte les produits et revenus divers résultant d’opérations du domaine, les revenus du domaine militaire (public et privé) liés aux loyers et indemnités d’occupation ainsi qu’aux indemnités d’affectation provisoire. Elle peut aussi accueillir des versements de pénalités afférentes ou encore des retenues de logement effectuées sur les émoluments de fonctionnaires et officiers logés dans des immeubles appartenant à l’État ou loués par l’État.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Produits de la vente de biens et services
 
@@ -1319,7 +1282,6 @@ Le PLF pour 2025 révise cette prévision à 632 M€ afin de prendre en compte 
 Le PLF pour 2025 prévoit un montant de 667 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 49 -->
 
 ### Autres frais d'assiette et de recouvrement (ligne 2303)
 
@@ -1344,7 +1306,6 @@ Le PLF pour 2025 révise ce montant à 1 061 M€.
 La PLF pour 2025 prévoit un rendement de 1 086 M€.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Autres recettes diverses (ligne 2399)
 
@@ -1373,7 +1334,6 @@ Le PLF pour 2025 révise ce montant à 864 M€ afin de tenir compte des prix co
 La PLF pour 2025 prévoit un montant de 747 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 51 -->
 
 ### Rémunération des prestations assurées par les services du Trésor Public au titre de la collecte de l'épargne (ligne 2304)
 
@@ -1392,7 +1352,6 @@ Le niveau des recettes enregistré sur cette ligne était affecté notamment par
 Cela conduit par exemple les collectivités territoriales à un moindre recours aux services de l’État pour se faire assister dans la maîtrise d’ouvrage de leurs travaux de voirie.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Remboursements et intérêts des prêts, avances et autres immobilisations financières
 
@@ -1425,7 +1384,6 @@ La loi de finances initiale pour 2024 prévoyait un montant de 450 M€. La PLF 
 Le PLF pour 2025 prévoit un montant de 352 M€.
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 53 -->
 
 ### Intérêts des autres prêts et avances (ligne 2409)
 
@@ -1450,7 +1408,6 @@ La loi de finances initiale pour 2024 prévoyait un montant de 130 M€. Le PLF 
 Le PLF pour 2025 prévoit un rendement de 130 M€.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Autres remboursements d'avances, de prêts et d'autres créances immobilisées (ligne 2499)
 
@@ -1481,7 +1438,6 @@ Cette ligne enregistre des produits d’intérêts relatifs à des prêts partic
 Les intérêts retracés sur cette ligne sont relatifs aux produits des avances accordées, par exemple, aux budgets annexes, à des organismes notamment à caractère social ou activité assimilée, aux établissements publics nationaux ou autres organismes considérés comme des administrations publiques au sens de la comptabilité nationale.
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 55 -->
 
 A titre d’illustration ces opérations se répartissent actuellement entre les avances au BACEA (budget annexe de la mission Contrôle et exploitation aériens), à l’ASP (Agence de services et de paiement) au titre du préfinancement des aides communautaires versées aux agriculteurs et, plus ponctuellement, à divers organismes distincts de l’État et gérant des services publics.
 
@@ -1498,7 +1454,6 @@ Par leur nature et leur caractère assez imprévisibles, le montant des recettes
 Conformément aux préconisations de la Cour des comptes, cette ligne accueille notamment les reversements au budget général, opérés dans le cadre des mécanismes de rééchelonnement de dettes issues de prêts souverains pour lesquels l’État aura pu être appelé en garantie, ces créances s’analysant, selon la Cour, comme des créances subrogatives. Par suite, les éventuels intérêts moratoires courant sur le droit de créance acquis par l’État par son intervention en qualité de caution, ont également vocation à s’imputer sur cette ligne.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Amendes, sanctions, pénalités et frais de poursuites
 
@@ -1539,7 +1494,6 @@ La loi de finances initiale pour 2024 prévoyait un montant de 700 M€. Le PLF 
 Le PLF pour 2025 prévoit un rendement de 728 M€.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 57 -->
 
 ### Produits des amendes prononcées par les autres autorités administratives indépendantes (ligne 2503)
 
@@ -1568,7 +1522,6 @@ Que l’État soit en demande ou en défense, l’AJE est (sauf exceptions léga
 La ligne 2504 enregistre ainsi l’ensemble des recouvrements opérés au profit de l’État par l’AJE ou toute autorité ainsi spécialement investie, par délégation ou ponctuellement, de la qualité d’agent judiciaire du Trésor pour ester en justice au nom et pour le compte de l’État.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Produit des autres amendes et condamnations pécuniaires (ligne 2505)
 
@@ -1603,7 +1556,6 @@ Le produit de cette ligne est en baisse depuis 2013, du fait principalement de l
 Cette ligne comprend l’ensemble des paiements sur frais de justice et d’instance prononcés à l’encontre des contribuables dans le cadre de procédures administratives liées aux impôts et taxes de toute nature recouvrés par les comptables publics. Ces encaissements sont par nature très volatils.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 59 -->
 
 ### Intérêts moratoires (ligne 2512)
 
@@ -1614,7 +1566,6 @@ Cette ligne comprend l’ensemble des paiements sur les intérêts moratoires li
 Cette ligne a vocation à enregistrer l’imputation de pénalités très diverses. De façon non limitative, il pourra par exemple s’agir de pénalités pour défaut d’emploi obligatoire des travailleurs handicapés et des mutilés de guerre, de pénalités sur cautions relevant d’opérations communautaires, de diverses pénalités relatives au Domaine, de pénalités relatives au dispositif des certificats d’économie d’énergie.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Divers
 
@@ -1655,7 +1606,6 @@ La loi de finances initiale pour 2024 prévoyait un montant de 461 M€. Le PLF 
 Le PLF pour 2025 prévoit des recettes à hauteur de 698 M€ en raison d’une plus faible sinistralité de l’assurance-crédit attendue en 2024.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 61 -->
 
 ### Prélèvements sur les fonds d'épargne gérés par la Caisse des Dépôts et Consignations (ligne 2603)
 
@@ -1698,7 +1648,6 @@ La loi de finances initiale pour 2024 prévoyait un montant de 361 M€. Le PLF 
 Le PLF pour 2025 prévoit des recettes à hauteur de 288 M€
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Produits des chancelleries diplomatiques et consulaires (ligne 2611)
 
@@ -1743,7 +1692,6 @@ La loi de finances initiale pour 2024 prévoyait un montant de 7 483 M€, repri
 Le PLF pour 2025 prévoit un montant de 3 262 M€ qui correspond à la quatrième tranche de versement par la FRR au titre du cofinancement du PNRR par l’UE.
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 63 -->
 
 ### Recettes accidentelles (ligne 2697)
 
@@ -1784,7 +1732,6 @@ La loi de finances initiale pour 2024 prévoyait un montant de 74 M€. Le PLF p
 Le PLF pour 2025 prévoit une recette de 498 M€, du fait d’un prélèvement exceptionnel de 450 M€ sur le fonds de roulement du centre national du cinéma et de l’image animée (CNC).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Autres produits divers (ligne 2699)
 
@@ -1809,7 +1756,6 @@ La loi de finances initiale pour 2024 prévoyait un montant de 392 M€. Le PLF 
 Le PLF pour 2025 prévoit un montant de 464 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 65 -->
 
 ### Redevances et divers produits pour frais de contrôle et de gestion (ligne 2612)
 
@@ -1830,7 +1776,6 @@ Cette ligne intègre notamment les produits résultant de commissions interbanca
 Cette ligne est notamment alimentée par les reversements provenant des droits d’inscription pour les examens organisés par les différents ministères, les droits de diplômes, les droits de scolarité perçus dans les différentes écoles du Gouvernement. Elle enregistre également les frais d’inscription au registre du commerce s’agissant des tribunaux de grande instance (TGI) à compétence commerciale.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Recouvrement des indemnisations versées par l'État au titre des expulsions locatives (ligne 2617)
 
@@ -1853,7 +1798,6 @@ Le secteur des prestations sociales est concerné par ce mécanisme de reverseme
 Les recettes enregistrées sur cette ligne correspondent aux recouvrements spontanés, constatés au comptant par les comptables publics, sur des créances qui avaient préalablement été admises en « non-valeur ». L’admission en non-valeur est généralement motivée par une impossibilité matérielle ou juridique (par exemple, refus de relevé de forclusion sur procédure collective de liquidation judiciaire d’une entreprise redevable de droits) de procéder à une mesure de recouvrement, même forcé ; elle a pour effet direct de décharger le comptable de la mission de recouvrer la créance dont il avait la charge. L’admission en non-valeur n’emportant pas annulation de la créance, tout recouvrement ultérieur viendra s’imputer sur cette ligne de recettes non fiscales.
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 67 -->
 
 ### Reversements de fonds sur les dépenses des ministères ne donnant pas lieu à rétablissement de crédits (ligne 2623)
 
@@ -1880,7 +1824,6 @@ Les dégrèvements accordés au titre de l’article 109 de la loi de finances p
 # Prélèvements sur les recettes de l'État
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Prélèvements sur les recettes de l'État au profit des collectivités territoriales
 
@@ -1928,7 +1871,6 @@ Les dégrèvements accordés au titre de l’article 109 de la loi de finances p
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) 71 -->
 
 ### Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement (ligne 3101)
 
@@ -1951,7 +1893,6 @@ La dotation spéciale pour le logement des instituteurs est destinée à compens
 Le montant de la dotation spéciale pour le logement des instituteurs en PLF pour 2025 est évalué à 4, 3 M€, soit -0,4 M€ par rapport à la LFI pour 2024, tenant compte de la décroissance de cette dépense liée à la baisse mécanique du nombre de bénéficiaires.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Dotation de compensation des pertes de bases de la taxe professionnelle et de redevance des mines des communes et de leurs groupements (ligne 3104)
 
@@ -1972,7 +1913,6 @@ Le FCTVA a pour objet de compenser de manière forfaitaire la TVA que les béné
 La prévision 2025 du FCTVA s’établit à 6 846 M€, soit une baisse de – 258 M€ par rapport à la LFI pour 2024 (7 104 M€). Cette évolution résulte de l’application des mesures décrites supra, proposées pour associer les collectivités à l’effort de redressement des comptes public.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 73 -->
 
 ### Prélèvement sur les recettes de l'État au titre de la compensation d'exonérations relatives à la fiscalité locale (ligne 3107)
 
@@ -1999,7 +1939,6 @@ Par ailleurs, la loi n° 2002-92 du 22 janvier 2002 relative à la Corse prévoi
 Enfin, l’article 29-III de la loi du 21 décembre 2006 de finances pour 2007 a porté de 18 % à 26 % le montant de TIPP (à présent TICPE) prélevé au profit de la collectivité territoriale de Corse.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 Le montant de ce prélèvement sur recettes est estimé à 43 M€ en PLF pour 2025, soit un montant stable par rapport à la LFI pour 2024.
 
@@ -2030,7 +1969,6 @@ En matière d’investissement, le transfert de compétences des lycées est com
 Le PLF pour 2025 reconduit la dotation de l’exercice 2024 pour un montant total de 661 M€.
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 75 -->
 
 ### Dotation globale de construction et d'équipement scolaire (ligne 3118)
 
@@ -2057,7 +1995,6 @@ Il a été créé, à compter de 2011, un prélèvement sur les recettes de l’
 Au titre de 2025, les parts communale, intercommunale, régionale et départementale de la dotation de compensation de la réforme de la taxe professionnelle (DCRTP), ainsi que le Fonds départemental de péréquation de la taxe professionnelle (FDPTP), font l’objet d’une minoration à hauteur de 487 M€. Ces variables d’ajustement permettront en PLF 2025 de maîtriser les écarts constatés entre, d’une part, les crédits de la mission « Relations avec les collectivités territoriales » et les prélèvements sur les recettes de l’État au profit des collectivités territoriales tels qu’ils résultent du présent projet de loi de finances et, d’autre part, le niveau des crédits fixé pour ce même ensemble par la loi de finances pour 2024. Ce redéploiement de crédits au sein de l’enveloppe permet notamment de compenser le dynamisme des prélèvements sur les recettes de l’État et, en particulier, celui assurant la compensation d’exonérations fiscales.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 Les autres variables d’ajustement sont maintenues à leur niveau antérieur.
 
@@ -2080,7 +2017,6 @@ Il a été créé, à compter de 2011, un prélèvement sur les recettes de l’
 Au titre de 2025, les parts communale, intercommunale, régionale et départementale de la dotation de compensation de la réforme de la taxe professionnelle (DCRTP), ainsi que le Fonds départemental de péréquation de la taxe professionnelle (FDPTP), font l’objet d’une minoration à hauteur de 487 M€. Ces variables d’ajustement permettront en PLF 2025 de maîtriser les écarts constatés entre, d’une part, les crédits de la mission « Relations avec les collectivités territoriales » et les prélèvements sur les recettes de l’État au profit des collectivités territoriales tels qu’ils résultent du présent projet de loi de finances et, d’autre part, le niveau des crédits fixé pour ce même ensemble par la loi de finances pour 2024. Ce redéploiement de crédits au sein de l’enveloppe permet notamment de compenser le dynamisme des prélèvements sur les recettes de l’État et, en particulier, celui assurant la compensation d’exonérations fiscales.
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 77 -->
 
 Les autres variables d’ajustement sont maintenues à leur niveau antérieur.
 
@@ -2105,7 +2041,6 @@ Le montant prévu en PLF pour 2025 est équivalent au montant voté en LFI pour 
 Cette dotation a été créée en LFI pour 2014 afin d’assurer la stabilité des ressources du Département de Mayotte dans le cadre de la transition fiscale qui est entrée en vigueur le 1er janvier 2014.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 L’article 141 de la loi n° 2017-256 du 28 février 2017 de programmation relative à l’égalité réelle outre-mer a modifié la répartition de l’octroi de mer entre les communes mahoraises et le Département, tout en prévoyant la compensation à due concurrence de ce dernier par un abondement du prélèvement sur les recettes de l’État créé lors de la départementalisation de Mayotte.
 
@@ -2134,7 +2069,6 @@ L’article 15 de la LFI 2016, modifié par l’article 2 de la LFR 2016, a pré
 Le montant prévu en PLF pour 2025 est de 48 M€, soit un montant stable par rapport à la LFI pour 2024 et 2023.
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 79 -->
 
 ### Prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane (ligne 3136)
 
@@ -2161,7 +2095,6 @@ Cette dotation est destinée à couvrir les charges liées, pour cette collectiv
 Le PLF 2025 reconduit le montant voté en LFI 2024, soit 91 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Prélèvement sur les recettes de l'État au titre de la compensation de la réduction de 50 % des valeurs locatives de taxe foncière sur les propriétés bâties et de cotisation foncière des entreprises des locaux industriels (ligne 3145)
 
@@ -2186,7 +2119,6 @@ Sont éligibles à ce dispositif les collectivités dont l’épargne brute a en
 Ne peuvent en bénéficier que les communes et établissements publics de coopération intercommunale à fiscalité propre dont le potentiel financier par habitant est inférieur au double du potentiel financier moyen par habitant de l’ensemble des communes du même groupe démographique ainsi que les départements dont le potentiel financier par habitant est inférieur au double de celui constaté au niveau national.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 81 -->
 
 Le montant de la compensation versée aux éligibles correspond à 50 % de la différence entre :
 
@@ -2217,7 +2149,6 @@ Le montant fixé au PLF 2025 pour le PSR en faveur des communes nouvelles a ét�
 Au titre de l’année 2024, il a été institué un prélèvement sur les recettes de l’État visant à compléter le montant du fonds de sauvegarde des départements mentionné au 2° du 4 du E du V de l’article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 Le PLF 2025 met fin à ce dispositif exceptionnel.
 
@@ -2232,7 +2163,6 @@ En application de l’article 138 de la loi de finances pour 2024, il a été in
 Le montant de la dotation de compensation est reconduit par le PLF 2025 à son niveau en LFI 2024, soit 3,3 M€.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 83 -->
 
 ## Prélèvement sur les recettes de l'État au profit de l'Union européenne
 
@@ -2270,7 +2200,6 @@ Il ne s’agit à ce stade l’année que d’une prévision, le montant final d
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### ANALYSE DU PRELEVEMENT POUR 2025
 
@@ -2299,7 +2228,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 # Fonds de concours
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Fonds de concours et attributions de produits
 
@@ -2420,14 +2348,12 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) -->
 
 <!-- p. 91 -->
 
 # Produit des impôts affectés à des personnes morales autres que l’État
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Présentation
 
@@ -2466,7 +2392,6 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 Les symboles ou abréviations suivants signifient :
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 93 -->
 
 - LFI : loi de finances initiale ;
 
@@ -2505,7 +2430,6 @@ En loi de finances initiale pour 2012, le principe du plafonnement a été mis e
 À l’occasion de la loi de finances initiale pour 2013, le champ du plafonnement a été élargi à 12 nouvelles taxes affectées bénéficiant à 12 nouveaux bénéficiaires ou groupes de bénéficiaires. Cet élargissement a porté principalement sur les ressources affectées aux organismes consulaires (chambres de commerce et d’industrie, chambres de métiers et de l’artisanat, chambres d’agriculture, dont les ressources représentaient près de 84 % du montant global des nouvelles ressources plafonnées) conduisant à faire passer le périmètre des ressources plafonnées de 3,0 Md€ en 2012 à 5,1 Md€ en 2013. Une mesure complémentaire d’extension de périmètre des ressources affectées plafonnées a également été adoptée en loi du 29 décembre 2012 de finances rectificative pour 2012, portant le périmètre 2013 des ressources plafonnées à 5,2 Md€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 Dans la loi de finances initiale pour 2014, le mécanisme de plafonnement concernait 59 dispositifs pour un montant total de 5,6 Md€. Ont notamment été intégrées au champ d’application du mécanisme les ressources affectées à l’Autorité des marchés financiers (AMF) et à l’Autorité de contrôle prudentiel (ACPR). Une taxe supplémentaire, affectée à l’Agence nationale des titres sécurisés (ANTS), a été intégrée à l’occasion de la loi de finances rectificative pour 2014. Enfin quatre taxes supplémentaires, dont deux affectées à France Agrimer, une à l’Agence de services et de paiement (ASP) et une à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) ont été intégrées à l’occasion de la seconde loi de finances rectificative pour 2014.
 
@@ -2528,7 +2452,6 @@ En loi de finances initiale pour 2022, le principe du plafonnement a été éten
 En loi de finances initiale pour 2024, le principe du plafonnement n’a été étendu à aucune taxe. Toutefois, deux taxes affectées ont été créées, à savoir la taxe sur les infrastructures de transport affectée à l’Agence de financement des infrastructures de transport de France (AFITF) et la taxe sur la diffusion en ligne d’enregistrements phonographiques musicaux ou de vidéomusiques affectées au Centre national de la musique (CNM). Conformément à l’article 8 de la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027, elles ont toutes deux ont été aussitôt plafonnées, respectivement à 600 M€ et 18 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 95 -->
 
 Par ailleurs, les règles de gouvernance des finances publiques ont également évolué dans un objectif de rationalisation de la fiscalité affectée.
 
@@ -2561,7 +2484,6 @@ En outre, la loi organique n° 2021-1836 du 28 décembre 2021 relative à la mod
 - L’affectation du produit du tarif de solidarité de la taxe sur les billets d’avion (TSBA) et de la taxe sur les transactions financières (TTF) au fonds de solidarité pour le développement (FSD) est supprimée, au bénéfice d’une subvention.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 <!-- tableau id=p096-t113 pages=96 -->
 |  |  |
@@ -2617,7 +2539,6 @@ Cette évolution s’explique notamment par :
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 97 -->
 
 <!-- tableau id=p097-t413 pages=97 -->
 - **Titre** : Taxes dont le plafond diminue aux termes du PLF 2025
@@ -2642,7 +2563,6 @@ Cette évolution s’explique notamment par :
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### PRÉSENTATION DU BILAN D’EXÉCUTION 2023 DES PLAFONNEMENTS
 
@@ -2659,7 +2579,6 @@ Les principaux écrêtements constatés en 2023 concernent :
 - Le prélèvement sur les paris sportifs en ligne de la FdJ et des nouveaux opérateurs agréés affecté à l’ANS (+0,2 Md€).
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 99 -->
 
 ## Répartition par catégorie juridique du bénéficiaire
 
@@ -2704,7 +2623,6 @@ Les montants figurant dans les tableaux sont arrondis au millier d’euros le pl
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Taxes affectées plafonnées
 
@@ -2750,12 +2668,10 @@ Le tableau suivant est un extrait de la "Liste des taxes affectées" dématéria
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) 101 -->
 
 [^1]: 1 Afin d’éviter un double compte dans le calcul du reversement au budget général au titre de 2024, l’intégralité du rendement d e la taxe sur les transactions financières, affectée au FSD – suivi MEFI d’une part et au FSD – suivi MEAE d’autre part, est affichée sur la seule ligne revenant au FSD suivi MEFI.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) -->
 
 <!-- tableau id=p102-t128 pages=102-106 -->
 - **Unité** : en milliers d'euros
@@ -2842,10 +2758,8 @@ Le tableau suivant est un extrait de la "Liste des taxes affectées" dématéria
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) -->
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 107 -->
 
 ## Taxes affectées classées par bénéficiaire
 
@@ -3018,7 +2932,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) -->
 
 <!-- tableau id=p112-t640 pages=112-114 -->
 - **Titre** : Secteur social
@@ -3079,10 +2992,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) -->
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) 115 -->
 
 <!-- tableau id=p115-t128 pages=115 -->
 - **Unité** : en milliers d'euros
@@ -3118,7 +3029,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) -->
 
 <!-- tableau id=p116-t128 pages=116 -->
 - **Unité** : en milliers d'euros
@@ -3148,7 +3058,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) 117 -->
 
 <!-- tableau id=p117-t128 pages=117-119 -->
 - **Unité** : en milliers d'euros
@@ -3223,7 +3132,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) 119 -->
 
 <!-- tableau id=p119-t603 pages=119-125 -->
 - **Titre** : Autres bénéficiaires
@@ -3387,6 +3295,5 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) 125 -->
 
 [^2]: 2 Afin d’éviter un double compte dans le calcul du reversement au budget général au titre de 2024, l’intégralité du rendement d e la taxe sur les transactions financières, affectée au FSD – suivi MEFI d’une part et au FSD – suivi MEAE d’autre part, est affichée sur la seule ligne revenant au FSD suivi MEFI.

@@ -94,7 +94,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- tableau id=p004-t229 pages=4 -->
 - **Titre** : Synthèse
@@ -121,7 +120,6 @@ Les crédits de paiement ouverts en loi de finances initiale (56 149 M€) ont c
 La comparaison de l’exécution de la mission Engagements financiers de l’État à sa programmation initiale en loi de finances initiale (LFI) fait ressortir une légère surbudgétisation, notamment s’agissant du programme 145 – Épargne. La trajectoire pluriannuelle de la mission est conforme aux objectifs fixés par la loi de programmation des finances publiques pour la période 2012 - 2017.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 5 -->
 
 #### 2 - Analyse des dépenses par programme
 
@@ -140,7 +138,6 @@ En l’absence d’appels en garantie au titre de l’action n°05 autres garant
 Si le niveau des dépenses budgétaires afférentes aux garanties a été maîtrisé, les encours de ces dernières ont continué de connaître une croissance soutenue sous l’effet de nouveaux dispositifs entrés en vigueur (Crédit immobilier de France, Banque PSA Finances) mais également d’une évolution dynamique des encours des garanties précédemment octroyées (groupe Dexia, fonds européen de stabilité financière).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 c) Le programme 145 – Épargne
 
@@ -155,7 +152,6 @@ Sur l’exercice 2013, 179,2 M€ de crédits ont été dépensés au titre du p
 Les programmes Dotation en capital du MES (PGM 336) et Augmentation du capital de la BEI (PGM 338) ont financé les apports au capital d’institutions internationales que la France s’était engagée à capitaliser ou recapitaliser. Ces apports en capital s’analysant comme des prises de participation, les crédits qu’ils abritent ont transité via le compte d’affectation spéciale Participations financières de l’État (CAS PFE) avant d’être versés aux différentes institutions concernées. L’analyse de l’exécution budgétaire fait ressortir que la France s’est pleinement confortée aux exigences calendaires qui s’imposaient à elle.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 7 -->
 
 ### B - Appréciation d’ensemble
 
@@ -180,7 +176,6 @@ Par nature soumise à des aléas, la part des crédits évaluatifs de la mission
 Sous réserve qu’elle ne fasse pas l’objet de mesures de régulation budgétaire inappropriées compte tenu du caractère rigide des dépenses qu’elle finance, la part des crédits limitatifs de la mission Engagements financiers de l’État apparaît aujourd’hui soutenable.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -193,7 +188,6 @@ La Cour formule trois recommandations principales au titre de l’exercice 2013 
 -conserver le caractère créditeur du compte de l’État auprès du Crédit foncier de France en fin d’exercice.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 9 -->
 
 ## I - Introduction et présentation de la mission
 
@@ -212,7 +206,6 @@ Pour l’exercice 2013, l’État a honoré diverses catégories d’engagements
 − À l’occasion de l’adoption du Pacte européen pour la croissance et l’emploi, la France s’est engagée à soutenir la politique d’investissement de l’Union européenne via un apport au capital de la Banque européenne d’investissement (BEI) financé par le programme 338 – Augmentation de capital de la BEI. La charge de la dette ainsi que les appels en garantie de l’Etat constituent deux des trois catégories de dépenses auxquelles l’article 10 de la loi organique relative aux lois de finances (LOLF) confère un caractère évaluatif. Les programmes Epargne, Majoration de rentes, Dotation en capital du MES et Augmentation de capital de la BEI abritent, quant à eux, des crédits limitatifs.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## II - Les dépenses de l’exercice et la gestion des crédits
 
@@ -248,7 +241,6 @@ Contrairement à l’exercice 2012, les versements opérés sur le compte de l�
 [^1]: 1 Un tableau de synthèse de l’exécution de la mission est présenté en annexe n° 1.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 11 -->
 
 #### 2 - Examen de la trajectoire pluriannuelle
 
@@ -276,7 +268,6 @@ S’agissant des crédits évaluatifs abrités par le programme 117 – Charge d
 L’enveloppe des crédits limitatifs de la mission Engagements financiers de l’Etat hors abondements au compte d’affectation spéciale Participations financières de l’Etat (CAS PFE), c’est-à-dire les crédits abrités par les programmes Epargne (PGM 145) et Majoration de rentes (PGM 168), continue de voir son montant s’éroder. Elle représentait en 2013 un peu plus de la moitié de son niveau en 2008 (755 M€ contre 1500,6 M€).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### 3 - Examen de la trajectoire infra-annuelle
 
@@ -299,7 +290,6 @@ Au-delà, la trajectoire infra-annuelle de la mission Engagements financiers de 
 [^2]: 2 Cf. notamment Cour des Comptes note d’analyse de l’exécution budgétaire de la mission Engagements financiers de l’Etat, exercice 2011, mai 2012 et Cour des Comptes note d’analyse de l’exécution budgétaire de la mission Engagements financiers de l’Etat, exercice 2012, mai 2013
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 13 -->
 
 ### B - La programmation des crédits
 
@@ -326,7 +316,6 @@ Si cette surbudgétisation peut apparaître prudente s’agissant des crédits �
 [^3]: 3 Afin de conserver un périmètre d’analyse stable, les programmes Dotation en capital du MES (PGM 336), Augmentation de capital de la BEI (PGM 338) et Recapitalisation de Dexia (PGM 339) ont été écartés de l’analyse pour les exercices 2012 et 2013. Le détail des écarts à la programmation initiale est disponible en annexe 2.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 2 - Conformité à la LPFP 2012 - 2017
 
@@ -359,7 +348,6 @@ Les crédits votés en loi de finances initiale (LFI) pour 2013 s’établissaie
 [^4]: 4 Sur les cinq derniers exercices, le programme 117 – Charge de la dette et trésorerie de l’Etat portait à lui seul entre 83,3 % et 96,8 % des crédits exécutés de la mission Engagements financiers de l’Etat.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 15 -->
 
 La Cour estime que l’exécution 2013 s’écarte d’une stricte application du principe d’annualité de l’exécution budgétaire dans la mesure où une partie des autorisations d’engagements consommées en 2013 correspondait, en réalité, à une obligation juridique se rattachant à l’exécution 2012. Elle relève plus généralement, que la gestion en AE=CP des crédits du programme 145 présente un caractère trompeur dès lors que la gestion du compte de l’Etat auprès du Crédit foncier de France n’est pas clôturée à l’équilibre.
 
@@ -374,7 +362,6 @@ En conséquence, un report d’autorisations d’engagements de 9 786,5 M€ est
 Dans le prolongement des observations de la Cour sur l’exécution 2012, 9 785,2 M€ d’autorisations d’engagements ont été consommés en 2013 au titre du programme 336 – Dotation en capital du MES, traduisant dans la gestion budgétaire le fait que la France s’est engagée inconditionnellement à abonder au capital du mécanisme européen de stabilité (MES).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par ailleurs, l’analyse de l’exécution 2013 fait ressortir que les autorisations d’engagements disponibles et celles consommées présentent un différentiel de 1,28 M€. Cet écart s’explique par une très légère surbudgétisation à la création du programme des autorisations d’engagements nécessaires à la dotation en capital du mécanisme européen de stabilité (MES)5. En toute rigueur, 1,28 M€ d’autorisations d’engagements devraient donc être annulées sur le programme 336 – Dotation en capital du MES.
 
@@ -397,7 +384,6 @@ Abritant des crédits évaluatifs, les programmes Charge de la dette et trésore
 [^5]: 5 16 310 M€ d’autorisations d’engagements avaient été ouvertes quand l’acquisition de 20,3856 % du capital appelé du MES (80 Md€) ne nécessitait que 16 308,72 M€.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 17 -->
 
 MES (PGM 336) et Augmentation du capital de la BEI (PGM 338) dont l’exécution n’était pas soumise à des aléas.
 
@@ -438,7 +424,6 @@ La loi du 29 décembre 2013 de finances rectificative pour 2013 a annulé 2 082,
 Ces annulations n’ont pas eu de conséquences sur le financement des dépenses de la mission Engagements financiers de l’Etat.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ## III - Les grandes composantes de la dépense
 
@@ -455,7 +440,6 @@ En 2013, la charge de la dette de l’Etat s’est élevée à 44,886 Md€, soi
 [^6]: 6 La référence d’inflation du 25 juillet s’est établie à 0,65 % pour la France et à 1,3 % pour la zone euro contre une prévision de 1,75 %.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 19 -->
 
 <!-- tableau id=p019-t191 pages=19 -->
 - **Titre** : Aperçu général de l'exécution 2013 du programme 117 (AE=CP) en €
@@ -480,7 +464,6 @@ Le programme 114 – Appels en garantie de l’Etat retrace les dépenses budgé
 Finançant des dépenses par nature aléatoires, le programme 114 – Appels en garantie de l’Etat abrite des crédits évaluatifs, conformément aux dispositions de l’article 10 de la loi organique relative aux lois de finances (LOLF).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### Les différentes garanties octroyées par l’Etat
 
@@ -499,7 +482,6 @@ En tant qu’ordonnateur du programme 114 – Appels en garantie de l’Etat, le
 Le programme 114 – Appels en garantie de l’Etat comprend cinq actions. Quatre d’entre elles rassemblent des dispositifs de garantie sur la base de leur finalité socio-économique : agriculture et environnement (action n°01), soutien au domaine social, logement, santé (action n°02), financement des entreprises et industrie (action n°03) et développement international de l’économie française (action n°04). L’action n°05 autres garanties regroupe, quant à elle, les dispositifs qui ne relèvent d’aucune des actions précédentes. 7 Aux termes de l’article 11 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique : « les ordonnateurs constatent les droits et les obligations, (…). Ils établissent les documents nécessaires à la tenue, par les comptables publics, des comptabilités dont la charge incombe à ces derniers ». 8 Le champ couvert par les différents dispositifs mobilisant la garantie couvre notamment l’équipement, les transports, l’aménagement du territoire, le tourisme et la mer, la culture, l’agriculture et la pêche. 9 Certaines garanties ont été directement octroyées par le Parlement, d’autres sont le corollaire d’engagements internationaux pris par la France, y compris, mais non uniquement, dans le cadre de l’Union européenne.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 21 -->
 
 Entre 2009 et 2013, l’exécution du programme 114 – Appels en garantie de l’Etat s’est établie comme suit :
 
@@ -530,7 +512,6 @@ Entre 2009 et 2013, l’exécution du programme 114 – Appels en garantie de l�
 A l’instar des années 2010 et 2012 et contrairement aux années 2009 et 2011, l’année 2013 s’est caractérisée par le niveau très faible des appels en garantie intervenus au titre de l’action n°05 – autres garanties. En conséquence, l’action n°04 - développement international de l’économie française a concentré l’essentiel des dépenses de l’exercice, soit 106,8 M€ sur un total de 114,5 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 a) Action n°04 : Développement international de l’économie française
 
@@ -547,7 +528,6 @@ En première analyse, le maintien des réserves de trésorerie du compte des pro
 A noter que l’action n°04 financera, pour l’exercice 2014, un abondement sur le compte des procédures publiques de 108,9 M€ dont 105,5 M€ au titre de l’assurance-prospection, 2,5 M€ au titre de la 10 La Coface assure la gestion de cinq procédures publiques : assurance-crédit, assurance-prospection, garantie de change, garantie du risque économique et garantie du risque exportateur. Natixis est, pour sa part, chargée de la procédure de garantie du taux d’intérêt. 11 Les principaux indicateurs relatifs à l’exécution sont présentés en annexes n°3 et n°4.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 23 -->
 
 garantie de change et 0,9 M€ au titre de la garantie du risque économique.
 
@@ -570,7 +550,6 @@ La structure du TIGRE prévoit que chaque dispositif de garantie s’attache à 
 [^12]: 12 L’administration n’est pas en mesure d’indiquer si la garantie est active ou non pour 89 dispositifs sur 377.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t191 pages=24 -->
 - **Titre** : Recensement des garanties de l’Etat, par action (données provisoires)
@@ -601,7 +580,6 @@ Pour ces différents motifs, la Cour maintient sa recommandation tendant à ce q
 [^13]: 13 Par exemple au sein de la colonne « catégorie d’engagement ».
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 25 -->
 
 #### 3 - Principales évolution sur l’exercice 2013
 
@@ -626,7 +604,6 @@ Les modalités de la garantie accordée par l’Etat au Crédit immobilier de Fr
 [^14]: 14 La convention entre l’Etat et la Banque PSA Finances prévoit que ce montant est susceptible d’évoluer. 15 Ce montant a été acquitté par le Crédit immobilier de France (CIF) via la cession d’une action de préférence au bénéfice de l’Etat.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Commission européenne en date du 27 novembre 2013 dont la teneur n’a pas été rendue publique à date.
 
@@ -649,7 +626,6 @@ Sur l’exercice 2013, les principales garanties distribuées par l’Etat, hors
 [^16]: 16 L’Etat apporte sa garantie à la Caisse centrale de réassurance (CCR) au titre de ses activités de réassurance des catastrophes naturelles, des risques d’attentats et de risques exceptionnels et nucléaires. Cette garantie ne fait pas l’objet d’un chiffrage de son encours. 17 Un tableau présentant l’évolution des encours des principales garanties octroyées par l’Etat est fourni en annexe n°5.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 27 -->
 
 Selon les données provisoires disponibles auprès de la Banque de France et de la Caisse des dépôts et consignations, l’encours total des garanties de protection des épargnants devrait s’établir autour de 415,5 Md€ au 31 décembre 2013, en hausse de 5,3% sur un an, sous l’effet notamment de la collecte dynamique des livrets d’épargne réglementée (+ 22,4 Md€ sur l’exercice).
 
@@ -670,7 +646,6 @@ Par les dispositifs d’intervention qu’il finance ou par les réductions d’
 [^18]: 18 Suite à la mise en œuvre, pour la première fois lors de la clôture de l’exercice 2013, du guide de procédures pour les garanties accordées par l’Etat, l’encours de la dette garantie au bénéfice de la Société de financement de l’économie française (SFEF) comprend désormais le montant du principal, majoré des intérêts. À noter que l’encours de la dette garantie au bénéfice de la SFEF sera intégralement amorti au 22 septembre 2014. 19 À cette occasion, la Caisse centrale de réassurance (CCR) a reversé 2 963 825,11 € sur le compte de l’Etat à la Banque de France. 20 Cf. l’article 125 de la loi n°2008-1443 du 30 décembre 2008 de finances rectificative pour 2008, l’article 21 de la loi n°2009-431 du 20 avril 2009 de finances rectificatives pour 2009 et leurs décrets d’application, respectivement n° 2009-246 du 3 mars 2009 et n° 2009-527 du 12 mai 2009.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Son action vise notamment à favoriser le financement du logement (épargne logement, secteur aidé du Crédit foncier de France21), à encourager la collecte d’épargne réglementée (livret A, livret de développement durable) et à soutenir la constitution par les ménages d’une épargne de long terme, essentiellement sous forme d’assurance-vie.
 
@@ -689,7 +664,6 @@ Le programme 145 – Epargne comprend deux actions, l’une à portée général
 [^21]: 21 Le secteur aidé regroupe les PAP (prêts aidés pour la construction, l’acquisition et l’amélioration de logements en accession à la propriété), les PLA (prêts aidés pour la construction, l’acquisition et l’amélioration de logements locatifs aidés), les PSI (prêts spéciaux immédiats finançant l’accession à la propriété en métropole et dans les départements d’outre-mer), les ILM (prêts pour le financement d’immeubles à loyer moyen en métropole et dans les départements d’outre-mer) et les PCF (prêts complémentaires fonctionnaires). 22 Cf. Banque de France, Tableau de bord de l’épargne des ménages, 3ème trimestre 2013, 31 janvier 2014. 23 L’évolution des encours des principaux produits d’épargne est présentée en annexe n° 6.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 29 -->
 
 <!-- tableau id=p029-t191 pages=29 -->
 - **Titre** : Exécution du programme 145 – Epargne, par actions
@@ -717,7 +691,6 @@ L’action n°01 du programme 145 – Epargne assure par ailleurs, la compensati
 [^24]: 24 Les conditions d’éligibilité varient suivant que le plan ait été souscrit avant le 11 décembre 2002, entre le 12 décembre 2002 et le 1er mars 2011 ou après le 2 mars 2011.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Pour l’exercice 2013, les 572,79 M€ de dépenses de l’action n°01 se répartissent comme suit25 :
 
@@ -740,12 +713,10 @@ b) Action n°02 : Instruments de financement du logement
 [^25]: 25 Les principaux indicateurs relatifs à l’épargne logement sont présentés en annexe n°7. 26 Cf. loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 31 -->
 
 L’action n°02 instruments de financement du logement rassemble divers dispositifs en faveur de l’habitat d’outre-mer, de l’habitat rural ou de l’accession sociale à la propriété.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t191 pages=32 -->
 - **Titre** : Exécution de l’action n°02 du programme 145 - Epargne, par titre
@@ -769,7 +740,6 @@ La part du titre 3 dans les dépenses afférentes à l’action n°02 du program
 [^27]: 27 Les principaux indicateurs relatifs au secteur aidé sont présentés en annexe n°8. 28 Cf. notamment les instructions données par le Premier ministre visant à ce que les crédits de titre 3 voit leur montant réduit de 7 % en 2013 par rapport à la LFI 2012. 29 Sur ce point, la direction générale du Trésor fait valoir que les commissions versées au Crédit foncier de France sont régies par une convention établie en 1999. 30 Ce prélèvement opéré sur le compte spécial de bonifications (CSB) laissait 19,2 M€ de disponibilités en vue de faire face aux projections de sinistralité. Aucun prélèvement n’ayant été depuis opéré, la trésorerie nette de la gestion du secteur aidé s’est établie à 54,2 M€ au 31 décembre 2013, dont 31,1 M€ sur le fonds de garantie et 23,1 M€ sur le CSB.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 33 -->
 
 Estimant que cette décision, retenue pour des motifs de simplicité et de coût, ne permet pas d’écourter la durée de vie des dispositifs financés par l’action n°02 du programme 145 – Epargne31, la Cour renouvelle son souhait de voir des travaux préparatoires lancés en vue de mettre fin, dans les meilleurs délais, à la gestion du secteur aidé des prêts à l’habitat par le Crédit foncier de France.
 
@@ -790,7 +760,6 @@ La progression des exonérations fiscales rattachées au programme 145 – Eparg
 [^31]: 31 L’extinction du secteur aidé devrait intervenir d’ici 2024. 32 Le détail des dépenses fiscales rattachées au programme est présenté en annexe n°9.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### D - Le programme 168 – Majoration de rentes
 
@@ -809,7 +778,6 @@ Le retard constaté est imputable :
 \33. A noter que certains bénéficiaires peuvent se manifester après le décès des ayants-droits, comme par exemple les « ayants cause » susceptibles de bénéficier d’une pension de réversion. Les nouvelles entrées dans le dispositif sont toutefois résiduelles. 34 En vue de l’établissement de la comptabilité générale de l’Etat, la direction générale du Trésor établit annuellement, grâce à des données actuarielles, une simulation de la valeur actualisée des versements restants à opérer par l’Etat. A ce titre, elle estime que l’Etat se trouvait juridiquement engagé, au titre de la majoration des rentes viagères, à hauteur de 1336,7 Md€ à fin 2013(chiffre provisoire) contre 1444,8 M€ fin 2012. 35 Les principaux indicateurs relatifs aux majorations de rentes sont présentés en annexe n°10. 36 Cf. décret n° 70-104 du 30 janvier 1970 fixant les modalités d'application des majorations de rentes viagères de la caisse nationale de prévoyance, des caisses autonomes mutualistes et des compagnies d'assurances
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 35 -->
 
 - mais également à l’administration qui, à bon droit, a renforcé son niveau d’exigence en matière de justificatifs, ce qui a entraîné plusieurs aller - retour entre elle et les débirentiers.
 
@@ -832,7 +800,6 @@ Participations financières de l’Etat (CAS PFE) ;
 - puis transfert depuis le CAS PFE vers le compte détenu par le mécanisme européen de stabilité (MES) dans les livres de la banque centrale européenne (BCE). 37 Cf. la loi n° 2012-324 du 7 mars 2012 autorisant la ratification du traité instituant le mécanisme européen de stabilité ainsi que la notification en date du 2 avril 2012 de cette ratification au Conseil Européen. 38 Le capital appelé du MES ne finance pas directement les prêts aux Etats membres. Investi en titres liquides de haute qualité, il a vocation à couvrir d’éventuelles pertes, avant le cas échéant un appel au capital appelable. Chaque tranche de capital appelé, d’un montant de 16 Md€, permet de lever jusque 100 Md€ sur les marchés, compte tenu du ratio minimum de 15 % fixé entre le capital appelé de l’institution et le total de ses émissions obligataires. 39 Cette part est inscrite au hors bilan de l’Etat au titre des garanties de passif.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le versement des contributions attendues de la part de la France au capital du mécanisme européen de stabilité s’est déroulé dans le respect des contraintes calendaires s’y attachant. La troisième tranche, attendue au mois d’avril 2013, a été versée le 29 avril 2013. La quatrième tranche, attendue au mois d’octobre 2013, a été versée le 31 octobre 2013.
 
@@ -853,7 +820,6 @@ Selon la direction générale du Trésor, la Banque européenne d’investisseme
 [^40]: 40 Cette possibilité était ouverte pour les pays rencontrant des difficultés de financement.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 37 -->
 
 La dépense financée par le programme 338 – Augmentation de capital de la BEI n’appelle pas d’observations supplémentaires.
 
@@ -880,7 +846,6 @@ Pour autant, des améliorations demeurent possibles :
 A l’exception du programme 114 – Appels en garantie de l’Etat, le dispositif de suivi de la performance de la mission Engagements financiers de l’Etat apparaît globalement satisfaisant.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### 1 - Le programme 117 – Charge de la dette et trésorerie de l’Etat
 
@@ -897,7 +862,6 @@ Les indicateurs « temps » (2.1) et « allocation » (2.2) qui mesurent l’éc
 [^41]: 41 L’AFT a réalisé par ailleurs une émission par syndication au mois de mars 2013 : l’OAT 25 mai 2045 pour un montant initial de 4,5 Md€. 42 Les taux de couverture minimum ont été de 162 % pour les BTF (séance du 24 juin) et de 160 % pour les obligations de moyen et long terme (séance du 21 février).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 39 -->
 
 En l’absence de reprise du programme de swaps, l’impact des contrats d’échange de taux d’intérêt sur la durée de vie moyenne de la dette négociable décline à mesure de leur arrivée à échéance. Avec un encours notionnel réduit à 7 Md€, l’impact du programme de swaps (indicateur 3.1) n’était plus que 3 jours en fin d’année 2013. Ces opérations qui ne relèvent pas de crédits ouverts dans le programme 117, sont retracées dans la section 2 du compte de commerce 903 - Gestion de la dette et de la trésorerie de l’Etat. Elles ont généré une moindre dépense de 208,2 M€ pour le budget de l’Etat en 2013.
 
@@ -910,7 +874,6 @@ Avec la baisse des taux de court terme, les recettes de placement ont encore dim
 [^43]: 43 European Overnight Index Average. Ce taux correspond à la moyenne quotidienne pondérée des prêts au jour le jour non garantis réalisés par un échantillon de 57 établissements bancaires les plus actifs de la zone euro.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le taux d’annonces par les collectivités territoriales et leurs établissements de leurs opérations financières supérieures à 1 M€ (indicateur 6.1) s’est sensiblement amélioré en 2012 pour atteindre 98 %. Le mécanisme de « supervalidation »44 mis en place au troisième trimestre 2011, qui concourt à une gestion plus sécurisée du compte du Trésor et des placements des excédents de trésorerie, a sans doute contribué à cette amélioration dans la mesure où la possibilité d’un rejet d’une opération constitue une incitation forte au respect de l’obligation d’annonce. En 2013, 358 opérations non annoncées seulement ont été acceptées par l’AFT pour un montant cumulé de 3,6 Md€ (contre 700 opérations en 2012 pour un montant total de 6,6 Md€).
 
@@ -921,7 +884,6 @@ Le taux d’annonces par les établissements publics nationaux de leurs opérati
 [^44]: 44 Selon le niveau de trésorerie disponible sur le compte unique du Trésor, l’AFT peut refuser l’exécution d’une opération débitrice d’un montant supérieur à 1 M€ si celle-ci n’a pas été annoncée la veille entre 15 heures et 18 heures par le comptable public qui en est à l’origine. En 2013, l’AFT a validé 358 opérations
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 41 -->
 
 L’indicateur (7.1) relatif au système de contrôle mis en place par l’AFT présente des résultats en progrès. Aucune infraction au cahier de procédures n’a été constatée en 2013 (2 infractions en 2012). Par ailleurs, l’auditeur contractuel a relevé sa note relative au système de contrôle des opérations et des procédures internes. Tous les domaines du contrôle interne audités en 201345 ont ainsi obtenu la meilleure note possible. Enfin, l’indicateur (7.2) révèle une augmentation sensible du nombre d’incidents d’exécution des opérations de dette et de trésorerie (244 incidents au total en 2013 après 75 incidents en 2012). Ce résultat reflète l’automatisation des contrôles sur le dépouillement des opérations de pensions livrées46 et, dans une moindre mesure, l’augmentation du nombre de ces opérations en 2013.
 
@@ -934,7 +896,6 @@ Or, quand bien même ils avoisinent 74 Md€ et enregistrent un flux continu de 
 [^45]: 45 Il s’agit du système de contrôle des opérations et des procédures internes, de l’organisation comptable et le traitement de l’information, du système de mesure des risques et des résultats, du système de surveillance et de maîtrise des risques et du système de documentation et d’information. 46 C’est à dire l’enregistrement des titres apportés en garantie par la contrepartie. Celui-ci doit intervenir avant 12 heures pour un dénouement des opérations avant 16 heures. 47 Les indicateurs de performance relatifs au programme 114 sont présentés en annexe n°11. 48 Certaines garanties peuvent cependant faire l’objet d’un suivi budgétaire au titre d’autres programmes, comme par exemple les garanties liées à la politique du logement. D’autres sont par ailleurs intégrées aux agrégats de comptabilité nationale : le montant de la dette garantie au bénéfice du FESF est ainsi inclus à la dette brute maastrichtienne suite à la décision d’Eurostat en date du 27 janvier 2011.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Au surplus, la Cour relève que la documentation budgétaire pourrait être enrichie de plusieurs éléments significatifs en vue d’apprécier la gestion par l’Etat du stock des garanties octroyées et du flux des nouveaux engagements pris : encours des nouveaux engagements pris, évolution annuelle des encours en stock, total des encours des engagements pris dans le cadre d’accords bien définis, rappel des appels en garantie constatées lors des exercices précédents, échéance des principales garanties distribuées, rémunération globale perçue par l’Etat garant, actifs mobilisables en cas d’appel en garantie, engagements reçus, le cas échéant, de la part des bénéficiaires de la garantie de l’Etat etc.
 
@@ -949,7 +910,6 @@ Bien qu’effectivement descriptifs de l’allocation de l’épargne des ménag
 [^49]: 49 La direction générale estime ainsi qu’ « il est délicat de prévoir des indicateurs généraux dans la mesure où les appels en garantie peuvent correspondre à des évènements indépendants de la qualité de l’octroi et de la gestion des garanties ». La direction du budget fait, quant à elle, valoir que « certaines garanties relèvent d’actions multilatérales très éloignées d’une démarche de performance de l’administration et des opérateurs français ». Elle souligne en outre que la documentation budgétaire publiée peut dans certains cas entrer en conflit avec la protection de l’Etat dans des contentieux en cours, avec le secret des affaires, voire avec des intérêts diplomatiques. Elle relève que les commissions des finances des deux assemblées sont régulièrement destinatrices de rapports de suivi concernant les garanties octroyées par l’Etat et la situation financière de leurs bénéficiaires. Au surplus, elle note que les parlementaires se voient systématiquement communiquer, lors du vote de la loi de règlement, une copie de l’annexe du Compte général de l’Etat. 50 Les indicateurs de performance relatifs au programme 145 sont présentés en annexe n°12.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 43 -->
 
 Il apparaît ainsi incertain que le niveau mesuré de la part des placements des assureurs finançant des entreprises (indicateur 3.2) résulte, principalement, de l’action des pouvoirs publics, même si certaines réformes récentes (réforme de l’assurance-vie, réforme sur les fonds de prêts à l’économie) pourraient influencer l’allocation des actifs confiés aux investisseurs institutionnels.
 
@@ -970,7 +930,6 @@ Seul l’un d’entre eux, le taux de revue positive (indicateur 1.1), figure da
 L’administration n’a associé aucun indicateur de performance au suivi des programmes Majoration de rentes (PGM 168) et Augmentation de capital de la BEI (PGM 338). 51 Les indicateurs de performance relatifs au programme 336 sont présentés en annexe n°13. 52 Ceux-ci s’élèvent à 16 308,72 M€ d’apports en capital auxquels s’ajoutent 126 392,58 M€ de capital appelable s’inscrivant dans le hors bilan de l’Etat.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### C - La soutenabilité budgétaire
 
@@ -993,7 +952,6 @@ Ainsi, alors que l’encours des principaux engagements pris dans le cadre d’a
 [^53]: 53 Les recettes associées se sont toutefois significativement repliées. Cf. Cour des Comptes, Le recensement et l’évaluation des engagements hors bilan de l’Etat, communication à la commission des finances du Sénat, mai 2013.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 45 -->
 
 <!-- tableau id=p045-t215 pages=45 -->
 - **Titre** : Evolution comparée de l’encours de certaines garanties et des dépenses budgétaires du programme 114 – Appels en garantie de l’Etat
@@ -1017,7 +975,6 @@ La situation actuelle n’en appelle pas moins à la vigilance :
 - En vue de prévenir l’émergence de risques systémiques, l’Etat a, dans la période récente, augmenté le nombre et le montant des garanties qu’il octroie au secteur financier. De ce fait, son budget est plus directement exposé qu’autrefois à une déstabilisation du fonctionnement des marchés financiers ou à des difficultés de refinancement des bénéficiaires de sa garantie. Si la réalisation de ces risques ne se traduirait pas nécessairement par un appel en garantie financé par le programme 114 – Appels en garantie de l’Etat, elle serait en revanche susceptible d’appeler une subvention de recapitalisation, à l’instar de celle financée fin 2012 par le programme 339 - Recapitalisation de Dexia. Selon la direction générale du Trésor, aucun élément ne permet, à ce stade, d’estimer qu’un tel risque existe de manière tangible ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 - Les mises en place successives du fonds européen de stabilité financière (FESF) puis du mécanisme européen de stabilité (MES) ont abouti à une plus grande mutualisation des risques budgétaires entre Etats membres de la zone euro. Tout en s’assurant du soutien éventuel de ses partenaires, la France se trouve ainsi davantage exposée qu’autrefois aux difficultés budgétaires qu’ils pourraient rencontrer. La mise en jeu de la garantie de l’Etat, que ce soit au titre de la dette garantie du fonds européen de stabilité financière (FESF) ou au titre de la garantie de passif accordée au mécanisme européen de stabilité (MES), apparait toutefois improbable à brève échéance54.
 
@@ -1036,7 +993,6 @@ Le suivi des recommandations formulées par la Cour à l’occasion de ses notes
 [^54]: 54 Le mécanisme européen de stabilité (MES) ayant vu les quatre cinquièmes de son capital appelé versés par les Etats membres de la zone euro au 31 décembre 2013, sa capacité maximale d’intervention mécanisme européen s’établissait à cette date à 400 Md€, hors appel à la part appelable de son capital. Compte tenu des versements opérés au profit de l’Espagne (41,3 Md€ au 31 décembre 2013) et de Chypre (4,6 Md€ à la même date auxquels s’ajoutent 4,4 Md€ promis), sa capacité d’intervention effective avoisinait 350 Md€ à fin 2013. A noter par ailleurs que le programme d’assistance financière à l’Espagne a pris fin le 23 janvier 2014 suite aux conclusions positives de la cinquième revue.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 47 -->
 
 <!-- tableau id=p047-t203 pages=47 -->
 - **Titre** : Recommandations relative à l’exécution budgétaire de la mission Engagements financiers de l’Etat
@@ -1064,7 +1020,6 @@ Relevant leur nombre élevé ainsi que leur caractère généralement récurrent
 [^55]: 55 Dix en 2009, onze en 2010 puis encore dix en 2011 dont sept étaient des recommandations reconduites.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### 2 - Recommandations prises en compte sur l’exercice 2013
 
@@ -1083,7 +1038,6 @@ Par ailleurs, tout en prenant acte de ce que le compte de l’Etat auprès du Cr
 [^56]: 56 Cf. Cour des Comptes, Le recensement et l’évaluation des engagements hors bilan de l’Etat, communication à la commission des finances du Sénat, mai 2013 et Cour des Comptes, Certification des comptes de l’Etat, exercice 2012, mai 2013.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 49 -->
 
 ### B - Récapitulatif des recommandations formulées au titre de 2013
 
@@ -1168,7 +1122,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 51
 (*) Ouverture en loi de finances rectificative du 14 mars 2012 Source : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 53 -->
 
 ### Annexe n°3: Principaux indicateurs relatifs aux procédures publiques
 
@@ -1206,7 +1159,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 51
 (*) Le résultat technique de l’assurance-crédit comprend le déficit de la procédure de garantie des investissements Le résultat technique de chaque procédure inclut le montant de la rémunération perçu par Coface au titre de sa gestion. Source : Cour des Comptes, direction générale du Trésor
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t198 pages=54 -->
 - **Titre** : Trésorerie du compte des procédures publiques
@@ -1233,7 +1185,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 51
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 55 -->
 
 ### Annexe n°4 : Principaux indicateurs relatifs à la garantie de taux d’intérêt
 
@@ -1272,7 +1223,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 51
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t233 pages=56 -->
 - **Titre** : Annexe n°5 : Evolution des encours des principales garanties octroyées
@@ -1299,7 +1249,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 51
 (*) Chiffre provisoire (1) Estimation Cour des Comptes à partir de données Banque de France et Caisse des dépôts et consignations (2) Hors promesses. Voir annexe n°3 pour le détail des évolutions par procédure (3) Encours net. (4) Hors intérêts pour les exercices 2009 à 2012 (5) Encours brut (6) Cet agrégat comprend notamment les garanties octroyées à la Caisse régionale de crédit agricole de Corse, au Conseil interprofessionnel du vin de Bordeaux, à l’Interprofession du Beaujolais ainsi qu’aux opérateurs de la filière bois suite à la tempête Klaus. Sources : Cour des Comptes à partir de données Cour des Comptes, direction générale du Trésor, département comptable ministériel des finances (DCM Finances) et compte général de l’Etat
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 57 -->
 
 <!-- tableau id=p057-t233 pages=57 -->
 - **Titre** : Annexe n°6 : Encours des principaux produits d’épargne
@@ -1321,7 +1270,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 51
 (1) y compris provisions pour participation aux bénéfices. (*) Données au 30 novembre 2013 (**) Données au 30 juin 2013 Source : Cour des Comptes à partir de données Cour des Comptes, compte général de l’Etat et direction générale du Trésor
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t261 pages=58 -->
 - **Titre** : Annexe n°7 : Principaux indicateurs relatifs à l’épargne logement
@@ -1339,7 +1287,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 51
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 59 -->
 
 ### Annexe n°8 : Principaux indicateurs relatifs à la gestion du secteur aidé
 
@@ -1469,7 +1416,6 @@ Source : NEB 2012, RAP2010, PLF2013, PLF 2014
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t215 pages=64 -->
 - **Titre** : Annexe n°12 : Indicateurs de performance du programme 114
@@ -1499,7 +1445,6 @@ Source : NEB 2012, RAP2010, PLF2013, PLF 2014
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 65 -->
 
 <!-- tableau id=p065-t243 pages=65 -->
 - **Titre** : Annexe n°13 : Indicateurs de performance du programme 145
@@ -1519,7 +1464,6 @@ Source : NEB 2012, RAP2010, PLF2013, PLF 2014
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t243 pages=66 -->
 - **Titre** : Annexe n°14 : Indicateurs de performance du programme 336

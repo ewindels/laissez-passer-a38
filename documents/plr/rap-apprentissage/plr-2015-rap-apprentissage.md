@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -88,7 +87,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement national du développement et de la modernisation de l'apprentissage
 
@@ -97,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT NATIONAL DU DÉVELOPPEMENT ET DE LA MODERNISATION DE L'APPRENTISSAGE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement national du développement et de la modernisation de l'apprentissage Mission PRÉSENTATION DU COMPTE PLR 2015 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -126,7 +123,6 @@ La création d’une fraction régionale et l’évolution du CAS FNDMA a permis
 En 2015, la ressource régionale pour l’apprentissage, constituée d’une part de TICPE et de la fraction régionale définie à l’article L.6241-2 du code du travail s’élève à 1 639 M€.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 Financement national du développement et de la modernisation de ÉQUILIBRE DU COMPTE ET RECETTES l'apprentissage Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -160,7 +156,6 @@ L’écart entre la budgétisation et la recette effective est limité à 7,61 M
 Cet écart s’explique par une collecte de la taxe d’apprentissage plus dynamique que les prévisions en loi de finances. Seule une partie de ces recettes supplémentaires, à savoir 2,27M€, a fait l’objet d’une ouverture de crédits en cours d’exécution 2015. Les versements effectués aux Régions au titre de la part dynamique de la ressource régionale pour l’apprentissage ont ainsi été majorés à due concurrence. Ce reliquat sera versé aux conseils régionaux lors de l'exercice 2016.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement national du développement et de la modernisation de l'apprentissage Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -184,7 +179,6 @@ Cet écart s’explique par une collecte de la taxe d’apprentissage plus dynam
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 Financement national du développement et de la modernisation de RÉCAPITULATION DES CRÉDITS l'apprentissage Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -207,7 +201,6 @@ Cet écart s’explique par une collecte de la taxe d’apprentissage plus dynam
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement national du développement et de la modernisation de l'apprentissage Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -225,7 +218,6 @@ Cet écart s’explique par une collecte de la taxe d’apprentissage plus dynam
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 787 -->
 
 # Répartition régionale de la ressource consacrée au développement de l'apprentissage
 
@@ -242,7 +234,6 @@ Cet écart s’explique par une collecte de la taxe d’apprentissage plus dynam
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -297,7 +288,6 @@ Cette ressource régionale s’est élevée en 2015 à 1 639M€ dont, conformé
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 Répartition régionale de la ressource consacrée au développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 l'apprentissage 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -332,7 +322,6 @@ Cette ressource régionale s’est élevée en 2015 à 1 639M€ dont, conformé
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -363,7 +352,6 @@ Cette ressource régionale s’est élevée en 2015 à 1 639M€ dont, conformé
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 Répartition régionale de la ressource consacrée au développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 l'apprentissage 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -380,7 +368,6 @@ Cette ressource régionale s’est élevée en 2015 à 1 639M€ dont, conformé
 (*) y.c. FDC et ADP
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -411,7 +398,6 @@ Cette ressource régionale s’est élevée en 2015 à 1 639M€ dont, conformé
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 19 -->
 
 <!-- tableau id=p019-t161 pages=19 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -446,7 +432,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -507,10 +492,8 @@ En 2015,une dépense de 1 397,82 M€ en autorisations d’engagement et en cré
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 21 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 790 -->
 
 # Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage
 
@@ -528,7 +511,6 @@ En 2015,une dépense de 1 397,82 M€ en autorisations d’engagement et en cré
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -557,7 +539,6 @@ Cette part dynamique s’est élevée à 95,2M€ en 2015 soit une augmentation 
 ### INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 Correction financière des disparités régionales de taxe d'apprentissage et OBJECTIFS ET INDICATEURS DE PERFORMANCE incitations au développement de l'apprentissage Programme n° 790 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -597,7 +578,6 @@ Ces prévisions et cibles volontaristes tiennent compte de l’objectif fixé da
 Par ailleurs, l’impact des mécanismes d’incitations financières sur les entreprises de plus de 250 salariés (modification des taux de la CSA et passage du seuil de 4% à 5%) et la création d’une nouvelle aide au recrutement des apprentis à compter du 1er juillet 2014 ont d'ores et déjà eu un effet levier sur les entrées en apprentissage. En effet, sur les 8 premiers mois de la campagne 2015/2016 (juin 2015 à janvier 2016), ce sont 264 100 contrats publics et privés qui ont été enregistrés, ce qui représente une hausse de 4,5 % par rapport à la même période de 2014 (+3,3 % pour le seul privé). En se limitant au secteur public, 10 900 contrats publics ont été enregistrés, ce qui représente une hausse de 39 % par rapport à la même période de 2014.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -632,7 +612,6 @@ Par ailleurs, l’impact des mécanismes d’incitations financières sur les en
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 Correction financière des disparités régionales de taxe d'apprentissage et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES incitations au développement de l'apprentissage Programme n° 790 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -652,7 +631,6 @@ Par ailleurs, l’impact des mécanismes d’incitations financières sur les en
 (*) y.c. FDC et ADP
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -681,7 +659,6 @@ Par ailleurs, l’impact des mécanismes d’incitations financières sur les en
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -714,7 +691,6 @@ Par ailleurs, l’impact des mécanismes d’incitations financières sur les en
 Aucune évolution n’est à signaler du PLF à la LFI en 2015.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p030-t161 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -749,14 +725,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 31 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les engagements non couverts par des paiements au 31 décembre 2015 correspondent au bonus alternants versés par Pôle emploi.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -791,7 +765,6 @@ En outre, des retraits d’engagement juridiques sur conventions antérieurs ont
 Par ailleurs, les excédents de recettes enregistrées sur le CAS FNDMA ont permis de majorer les versements au titre de la part dynamique de la ressource régionale pour l’apprentissage. Celle-ci a ainsi été portée à 95,18 M€ en AE et en CP contre une budgétisation en LFI 2015 à 92,91 M€ en AE et en CP.Les versements aux conseils régionaux ont fait l’objet d’un acte de gestion unique en décembre 2015.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 33 -->
 
 La dépense exécutée en 2015 s’est élevée à 96,70 M€ en autorisations d’engagement et à 99,30 M€ en crédits de paiement.
 

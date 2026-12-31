@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 Publications officielles et information administrative TABLEAU D’ÉQUILIBRE Budget annexe 7 -->
 
 ### TABLEAU D’ÉQUILIBRE
 
@@ -137,7 +135,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Résultat d’exploitation et dotation aux amortissements
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Budget annexe RECETTES CONSTATÉES PLR 2007 -->
 
 ### RECETTES CONSTATÉES
 
@@ -193,12 +190,10 @@ Recettes de la Direction de la Documentation française : Les recettes encaissé
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 Publications officielles et information administrative RECETTES CONSTATÉES Budget annexe 9 -->
 
 Recettes de la Direction des Journaux  officiels : Les recettes encaissées pour la Direction des Journaux Officiels se sont élevées à 180 704 106 euros pour l’exercice 2007 pour une prévision initiale de 182 850 000 d’euros au PLF 2007 . Le secteur des annonces est le plus important avec 130 239 0777 euros de recettes encaissées réparties de la façon suivante : Annonces : BODACC : 71 568 957 BOAMP : 51 727 119 BALO : 6 307 339 Lois et Décrets : 348 565 Associations : 287 097 Les « autres recettes » ont connu un développement important en 2007 (33,8 M€ en réalisé 2007 contre 7,7 M€ en 2006). Ce montant représente le total des encaissements en instance d’importation définitive, des difficultés informatiques et comptables liées à la mise en place de la nouvelle application de gestion/relations clients (GRC) ayant entraîné des retards de facturation et une concentration des encaissements sur les derniers mois de l’année.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Budget annexe RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS
 
@@ -226,7 +221,6 @@ Recettes de la Direction des Journaux  officiels : Les recettes encaissées pour
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Budget annexe 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -251,7 +245,6 @@ Recettes de la Direction des Journaux  officiels : Les recettes encaissées pour
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Budget annexe RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -277,7 +270,6 @@ Recettes de la Direction des Journaux  officiels : Les recettes encaissées pour
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Budget annexe 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS CONSOMMÉS SELON LA NOMENCLATURE COMPTABLE
 
@@ -319,7 +311,6 @@ Recettes de la Direction des Journaux  officiels : Les recettes encaissées pour
 # PROGRAMME 621
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Accès au droit, publications officielles et annonces légales Programme n° 621 15 -->
 
 ### PROGRAMME 621
 
@@ -336,7 +327,6 @@ Recettes de la Direction des Journaux  officiels : Les recettes encaissées pour
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Accès au droit, publications officielles et annonces légales Programme n° 621 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -357,14 +347,12 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 - INDICATEUR 2.1 : Nombre de visiteurs uniques sur les sites divisé par le coût de gestion des sites - INDICATEUR 2.2 : Satisfaction des visiteurs des sites - INDICATEUR 2.3 : Coût de diffusion.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 Accès au droit, publications officielles et annonces légales RAPPORT ANNUEL DE PERFORMANCES Programme n° 621 17 -->
 
 ### OBJECTIF 3 : Assurer à moindre coût le soutien
 
 - INDICATEUR 3.1 : Coût global de soutien divisé par le total des dépenses - INDICATEUR 3.2 : Dépenses de personnel divisées par les dépenses totales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Accès au droit, publications officielles et annonces légales Programme n° 621 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -409,7 +397,6 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Accès au droit, publications officielles et annonces légales CRÉDITS DU PROGRAMME Programme n° 621 19 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -436,7 +423,6 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Accès au droit, publications officielles et annonces légales Programme n° 621 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -463,7 +449,6 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 Accès au droit, publications officielles et annonces légales CRÉDITS DU PROGRAMME Programme n° 621 21 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -495,7 +480,6 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès au droit, publications officielles et annonces légales Programme n° 621 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -524,7 +508,6 @@ L’année 2007 a été l’année de plusieurs défis pour la Direction des Jou
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 621 Accès au droit, publications officielles et annonces légales 23 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -548,7 +531,6 @@ Action n°02 (34,87%)
 Action n°03 (22,07%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès au droit, publications officielles et annonces légales Programme n° 621 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -559,7 +541,6 @@ La Direction des Journaux officiels (DJO), service du Premier ministre non doté
 - « édition publique et information administrative » (programme 622, dont la Direction de la Documentation Française est responsable). Organisée en deux sous-directions, la Direction des Journaux officiels comprend une dizaine de services mobilisant 560 personnes environ au 31 décembre 2007. S’y ajoutent 310 salariés-actionnaires de la SACI-JO, société anonyme de composition et d’impression liée à l’État par convention du 31/12/1945 modifiée et implantée dans les mêmes locaux que la Direction des Journaux officiels. Les Journaux officiels remplissent deux missions principales de service public : d’une part, mettre à la disposition de tous les normes juridiques françaises (lois, décrets et conventions collectives) ainsi que les débats parlementaires et les décisions du Conseil constitutionnel, et, d’autre part, publier les annonces légales ou économiques et financières. La finalité du programme est de développer des moyens pour acquérir, traiter et diffuser ces données sous forme imprimée et/ou par voie électronique, dans des conditions garantissant leur intégrité, dans les meilleurs délais et à moindre coût. En plus du Journal officiel Lois et Décrets paraissant 6 jours sur 7, y compris les jours fériés, sont ainsi notamment publiées les éditions des travaux parlementaires (débats, questions et documents), du Conseil économique et social et certains bulletins ministériels. Depuis 1993, les Journaux officiels sont également chargés de la production et de la diffusion des bases de données juridiques officielles mises en ligne sur le site Internet legifrance.gouv.fr. Elles constituent, dans le cadre du projet gouvernemental de mise à disposition du citoyen des données juridiques essentielles, la pierre angulaire du service public de l’accès gratuit au droit, disponible depuis septembre 2002. Les Journaux officiels assurent enfin la publication des annonces légales. Il s’agit des annonces de création, de modification ou de dissolution d’associations ou de fondations d’entreprises, publiées au Journal officiel Associations et Fondations d’entreprise, des avis d’appel public à la concurrence publiés au Bulletin officiel des annonces des marchés publics (BOAMP), des annonces des sociétés cotées en bourse ou faisant appel à l’épargne publique, publiées au Bulletin des annonces légales obligatoires (BALO), et des informations légales sur les entreprises, publiées au Bulletin officiel des annonces civiles et commerciales (BODACC). En regroupant ces annonces au niveau national et en les publiant sur support papier et informatique, les Journaux officiels assurent, en toute transparence, la publicité légale de ces informations nécessaires au bon fonctionnement de la vie économique et sociale. Le découpage du programme s'appuie sur les métiers exercés, en distinguant les opérations de collecte et de traitement des données (action n° 1), les opérations de diffusion (action n° 2) et les activités de soutien (action n°3). Dans l'exercice de ces trois types de métiers, la Direction des Journaux officiels s'est fixée des objectifs pluriannuels ambitieux. Entrée résolument dans la révolution du numérique, elle s'est également engagée dans une stratégie de modernisation sociale et intensifie sa démarche de collaboration avec la Direction de la Documentation Française. Service régalien par excellence, la Direction des Journaux officiels ne peut qu’être exemplaire dans son engagement au profit de la modernisation de l’Etat et de contribution à la diminution des charges publiques. Dans ce cadre général, ses spécificités (activités industrielles et commerciales, statut privé de la quasi-totalité de ses personnels…) continuent à justifier l’existence d’un budget annexe. L’élargissement du budget annexe en 2007 aux activités de la Documentation Française a renforcé les possibilités d’action commune en matière de gestion, qui ont abouti en janvier 2008 à la création d’un service comptable unique pour l’ensemble du budget annexe, et se traduiront à partir de juillet 2008 par la mise en place d’une direction commune des systèmes d’information. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 621 Accès au droit, publications officielles et annonces légales 25 -->
 
 ACTION n° 01 : Intégration et édition des données
 
@@ -568,7 +549,6 @@ ACTION n° 02 : Diffusion des données
 ACTION n° 03 : Soutien technique, administratif et commercial
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès au droit, publications officielles et annonces légales Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -599,7 +579,6 @@ Rappel des précisions méthodologiques : Sources des données : DJO. Cet indica
 Rappel des précisions méthodologiques : L'objectif est ici de publier les annonces au BOAMP (bulletin officiel des annonces de marchés publics) dans des délais les plus courts possibles. La qualité des prestations de la DJO constitue un gage de la pérennité de sa présence dans un secteur désormais largement ouvert à la concurrence. Seuls les avis d’appels publics à la concurrence (AAPC) publiés au BOAMP (environ 130.000 annonces par an) sont concernés et non les avis d’attribution du BOAMP ou les avis du BODACC (bulletin officiel des annonces civiles et commerciales) ou du BALO (bulletin des annonces légales obligatoires). Le choix a été fait de suivre le délai de publication des seules annonces (avis d’appel d’offres) du BOAMP en raison de l’importance de ces avis en termes de réactivité et d'enjeu économique (point de départ de la procédure des marchés publics). En effet, la création d’un indicateur unique fusionnant les 200.000 avis BOAMP (délai réglementaire de 11 jours, ramené à 6 jours depuis le 01/09/06), les 1.900.000 avis du BODACC (sans délai réglementaire mais avec une publication de 15 à 25 jours), les 17.000 avis du BALO (publication dans les 2,5 jours mais souvent avec des avis envoyés 10 ou 15 jours à l'avance pour une édition programmée) ou les 120.000 avis du JOAFE (délai d'un mois) n’auraient pas permis d’avoir une information significative en raison de l’amplitude et de la quasi absence d’évolution des délais des avis du BODACC. Le délai examiné est celui entre la date de dépôt de l’annonce par l’annonceur et la date de parution JO. Réalisation et commentaires 2007 : Pour faire face à l’obligation réglementaire nouvelle de publier les annonces de marchés sous 6 jours (au lieu de 11 jours jusqu’en septembre 2006), la DJO a déployé un effort important. La mise en production en septembre 2006 des nouveaux formulaires nationaux de la publication a perturbé la production et permis la parution en moins de cinq jours pour seulement 76% des annonces au titre de 2006. S’agissant de 2007, la DJO a pu aboutir au résultat de 86,6 % d’annonces parues en moins de 5 jours, dépassant de 8,6 % l’objectif réactualisé mi 2007. Forte de ce résultat positif, la DJO envisage un suivi vigilant de cet indicateur. La DJO envisage, par ailleurs, de porter la mesure de performance sur d’autres types d’annonces au PLF 2009.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Accès au droit, publications officielles et annonces légales 27 -->
 
 ### INDICATEUR 1.3 : Coût moyen de traitement de la page publiée.
 
@@ -632,7 +611,6 @@ Dénominateur  = nombre de pages publiées ( / 3 pour les formats in 8° ). Actu
 L’objectif de « recueillir, traiter et conserver à moindre coût et sans altération les données » mesure l’amélioration de performance de la DJO en phase amont de production, sous l’angle de l’efficacité (indicateur 1-2 « pourcentage d’annonces traitées en moins de cinq jours ») et de l’efficience (indicateur 1-3 « coût moyen de traitement de la page publiée »). L’indicateur 1-1 « taux moyen de saisie à la source » permet d’évaluer les progrès de la DJO quant au vecteur essentiel d’action choisi : la dématérialisation du processus d’acquisition des données. Au regard des résultats observés depuis 2005, il apparaît que le choix du « dématérialiser plus, pour produire mieux et plus vite », est efficace ; jointe aux économies d’échelle réalisées sur la diffusion (-4 M€ entre 2006 et 2007 en règlements effectués sur l’action 2 « diffusion »), il apparaît que cette orientation contribue à une stabilisation globale des dépenses de la DJO.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès au droit, publications officielles et annonces légales Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### OBJECTIF n° 2 : Diffuser les données le plus largement possible en ayant recours aux vecteurs appropriés
 
@@ -694,7 +672,6 @@ Nombre de visiteurs / euros 6,59
 . Accroissement du nombre de visiteurs de + 73 % entre 2004 et 2007. . Coût du site en baisse importante, ce site étant complètement internalisé et aucun renouvellement matériel propre au site n’étant intervenu sur 2007.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Accès au droit, publications officielles et annonces légales 29 -->
 
 Si l’évolution du ratio suivi est très satisfaisante, un chiffrage pour 2009/2011 est difficile à déterminer à ce jour, compte tenu des projets de modifications, voire de refonte totale du site.
 
@@ -741,7 +718,6 @@ Avec l’objectif 2, il s'agit de mesurer la pertinence des supports choisis au 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès au droit, publications officielles et annonces légales Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Rappel des précisions méthodologiques : Les changements du périmètre budgétaire résultant de la LOLF (amortissements non budgétaires par exemple) ainsi que des réajustements de procédures budgétaires rendraient peu pertinentes les comparaisons historiques avec les résultats antérieurs au 01/01/06 pour cet indicateur. Mode de calcul : ensemble des coûts des services transverses et des frais généraux non imputables à une des deux actions de production diffusion, rapporté au total des dépenses d’exploitation. Réalisation et commentaires 2007 : L’augmentation du coût global du soutien (+2,7M€) est due à trois causes principales : -· le paiement des indemnités pour départs dans le cadre du dispositif CAAPAT pour les salariés de la DJO (1,3M€) -· l’affectation d’une section informatique mutualisée au soutien (+600K€) -· la hausse des charges sur rémunérations des personnels des services transverses (+800K€)
 
@@ -760,7 +736,6 @@ Rappel des précisions méthodologiques : Les dépenses de personnel sont entend
 Les indicateurs présentent des réalisations proches des prévisions, bien que légèrement supérieures. Cette observation est confortée par celle de la consommation des crédits (en crédits de paiement) pour l’action 3 « soutien », passée de 30,1 M€ en 2006 à 29,4 M€ en 2007.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 31 -->
 
 <!-- tableau id=p031-t127 pages=31 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -806,7 +781,6 @@ La  consommation des crédits de titre 2 s’élève à 46,7 M€ : 35,9 M€ so
 Le versement de la cotisation (part employeur) au compte d'affectation spéciale "Pensions", concernant les fonctionnaires détachés à la Direction des Journaux officiels n'a pu intervenir avant la clôture de l'exercice, pour les montants concernant les exercices 2006 et 2007. Le règlement de cette cotisation interviendra en conséquence au premier semestre de 2008 pour le rappel 2006/2007 (430K€ environ), par versements mensuels au comptable du Trésor compétent pour les services du Premier ministre à partir de janvier 2008. Une légère augmentation du déficit de la Caisse des pensions est également notée (7,4 M€ en 2007 contre 7 M€ en 2006). DÉPENSES HORS PERSONNEL
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p032-t229 pages=32 -->
 - **Titre** : Prévision 2007 Réalisation 2007
@@ -821,7 +795,6 @@ Le versement de la cotisation (part employeur) au compte d'affectation spéciale
 L'exécution du titre 3 en 2007 par rapport à celle de 2006 a marqué une hausse de 3,5% en AE et 4,5% en CP. En AE, l'exécution a été supérieure à la prévision budgétaire, du fait de l'engagement juridique des premières annuités de marchés pluriannuels. Le recours à la fongibilité à partir d'AE non affectées du titre 5 a pu être pratiqué pour 1,9 M€. Toutefois, il n'a pas permis de couvrir la totalité des engagements et donc des  règlements fin 2007, notamment pour la SACI-JO. Les dépenses de la SACI-JO ont, en effet, été supérieures à la prévision budgétaire pour une double raison: d'une part, un rappel de taxe professionnelle de 2,4 M€ a été demandé à la SACI suite à un contrôle fiscal postérieur à l'établissement du PLF 2007; d'autre part, la mise en oeuvre du plan de départs anticipés à la retraite (RECAPS) a connu quatre mois de décalage du fait de la signature tardive des accords CAAPAT et RECAPS; le recours accru à des heures supplémentaires, dans le cadre des réorganisations a également été nécessaire. Parallèlement à l'évolution observée pour la DJO,  le déficit de la caisse des pensions pour les travailleurs de la SACI a été augmenté de 0,2 M€. Au total, les sommes réglées à la SACI ont été de 49,3 M€ contre 46,4 M€ en 2006, malgré une diminution des effectifs physiques au 31/12/2007 de – 54,5 par rapport au 31/12/2006 (383 en 2006 contre 328.5 en 2007). Il convient de noter également le recours à des formules locatives pour des matériels de la chaîne graphique (Graveuse de plaques Agfa, notamment) prévus initialement en dépenses d'investissement ; de même, certaines dépenses informatiques, dont celles concernant les droits d'utilisation de logiciels ne comportant pas transfert de propriété, ont été imputées en fonctionnement. Il a, en outre, été nécessaire de clôturer les comptes de la DJO et de la DDF au 27/12, afin de permettre la remise de service au comptable unique du budget annexe à effet du 1/1/2008. Un important montant de charges à payer (8 134 209 €) demeure fin 2007 pour toutes ces raisons, expliquant la demande maximum des reports autorisés en CP sur 2008 pour les titres 3 et 5.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 33 -->
 
 <!-- tableau id=p033-t173 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -848,7 +821,6 @@ L'exécution du titre 3 en 2007 par rapport à celle de 2006 a marqué une hauss
 Le montant élevé des engagements non couverts par des paiements s’explique principalement par un montant de charges à payer de 8,1 millions d’euros.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -885,7 +857,6 @@ Les crédits d’équipement de cette action, dont la consommation s’élève �
 Les effectifs regroupés au sein de l’action n°2 « diffusion des données » sont rattachés aux services suivants : en totalité au service Information et communication, au service maintenance et au service fabrication pour la partie concourant à la diffusion. Le personnel de la DJO détaché à la Documentation française est également pris en compte dans le calcul de l’action de diffusion.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 35 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -921,7 +892,6 @@ Les dépenses d’investissement s’établissent pour 2007 à 1,7 M€ en AE et
 # PROGRAMME 622
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 Édition publique et information administrative Programme n° 622 37 -->
 
 ### PROGRAMME 622
 
@@ -938,7 +908,6 @@ Les dépenses d’investissement s’établissent pour 2007 à 1,7 M€ en AE et
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition publique et information administrative Programme n° 622 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -957,7 +926,6 @@ En 2007 la Documentation française a poursuivi son adaptation à l’évolution
 L’année 2007 marque aussi la réussite du plan de consolidation conclu en 2003 entre le Secrétaire général du Gouvernement et le ministre du Budget. Les objectifs de progression du chiffre d’affaire ont été atteints et la Documentation française a dégagé un excédent d’exploitation chaque année depuis 2004 permettant de réduire progressivement et de limiter son endettement (avoirs des administrations et charges à payer).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 622 Édition publique et information administrative 39 -->
 
 Dans le cadre du plan de consolidation, 50 emplois ont été supprimés en 4 ans sur un effectif de 405 en 2003 (à périmètre comparable), soit une baisse de 12,3% des effectifs.
 
@@ -974,7 +942,6 @@ Le nombre des visites sur « Service-Public.fr » a dépassé 40 millions en 200
 La DDF est un éditeur public de référence dans le domaine politique, économique, social. Elle acquiert et consolide cette compétence grâce à des éditions propres, qui lui donnent la maîtrise de la chaîne éditoriale ; elle met ce savoir et cette expertise au service des acteurs publics qui veulent éditer, diffuser de manière efficace et optimale. Les ventes de publications ont à nouveau dépassé 11 millions d’euros HT en 2007. Le chiffre d’affaires des prestations d’édition et de diffusion s’est élevé à 6 millions d’euros. Dans un secteur de l’édition très concurrentiel, affecté par le développement de l’information numérique sur internet, où l’on a constaté une légère baisse du chiffre d’affaires des livres de sciences humaines, ces performances de la
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Édition publique et information administrative Programme n° 622 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ### Documentation française attestent de sa capacité d’adaptation et du maintien de son rang comme premier éditeur public (classement paru dans « Livres hebdo » d’octobre 2007). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -991,7 +958,6 @@ La DDF est un éditeur public de référence dans le domaine politique, économi
 - INDICATEUR 3.1 : Diffusion commerciale des publications éditées par la Documentation française - INDICATEUR 3.2 : Suivi du résultat annuel d’exploitation
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 Édition publique et information administrative CRÉDITS DU PROGRAMME Programme n° 622 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1033,7 +999,6 @@ La DDF est un éditeur public de référence dans le domaine politique, économi
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Édition publique et information administrative Programme n° 622 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1060,7 +1025,6 @@ La DDF est un éditeur public de référence dans le domaine politique, économi
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 Édition publique et information administrative CRÉDITS DU PROGRAMME Programme n° 622 43 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1091,7 +1055,6 @@ La DDF est un éditeur public de référence dans le domaine politique, économi
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Édition publique et information administrative Programme n° 622 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1112,7 +1075,6 @@ La DDF est un éditeur public de référence dans le domaine politique, économi
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 622 Édition publique et information administrative 45 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1136,7 +1098,6 @@ Action n°02 (21,36%)
 Action n°03 (8,72%)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Édition publique et information administrative Programme n° 622 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1149,7 +1110,6 @@ ACTION n° 02 : Renseignement administratif
 ACTION n° 03 : Soutien
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 622 Édition publique et information administrative 47 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1182,7 +1142,6 @@ Commentaires techniques : Ce coût inclut la totalité es dépenses de personnel
 L'évolution du coût - par nature très différent selon qu'il s'agit d'internet ou du téléphone - est bien maîtrisée pour le site « service-public.fr », celui du téléphone reste correct surtout si l'on sait qu'une information par ce biais est plus onéreuse parce que personnalisée et qu'elle intègre l'ensemble de la charge du dispositif de 1° niveau et de 2° niveau, "allo 3939" et les CIRA.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Édition publique et information administrative Programme n° 622 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### OBJECTIF n° 2 : Améliorer l’information administrative du public diffusée par la Documentation française et les CIRA
 
@@ -1215,7 +1174,6 @@ Commentaires techniques : Cet indicateur ne fournit actuellement qu’un premier
 L’évaluation de la satisfaction des usagers est très différente selon que l’information soit délivrée par téléphone ou par Internet. En effet, l'internaute répond aisément à ce type de questions alors que pour un appel, par principe anonyme, soit on évalue, ce qui est le cas ici, le seul fait de décrocher ce qui est partiel soit on met en place un système de rappel individuel qui soit conforme aux garanties demandées par la CNIL, ce qui est prévu mais implique des délais de mise en œuvre.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 622 Édition publique et information administrative 49 -->
 
 ### OBJECTIF n° 3 : Assurer la progression de la diffusion des publications éditées par la Documentation française
 
@@ -1246,7 +1204,6 @@ Commentaires techniques : Malgré la clôture du Compte de Commerce au 31 décem
 La DDF est éditeur pour son compte et pour tiers (éditions administratives et en tant que de besoin de toute autorité publique nationale) elle est ce faisant animée d'un double souci de commercialité (niveau des ventes) et de capacité réactive de publication; en 2007 un ralentissement du nombre d'exemplaires vendus - malgré un chiffre d'affaires global en hausse - et un plus grand nombre de nouveautés expliquent l'évolution du ratio pris pour base: ce résultat confirme la volonté de la DDF de rechercher avec les tiers une meilleure logique marchande.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p050-t127 pages=50 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -1279,7 +1236,6 @@ La consommation du plafond d’emploi en 2007 est de 382 ETPT, dont 3 A+, 104 A,
 26 mouvements d’entrées ont été constatés en 2007, dont 1 A+, 7A, 7B, 4 C et 7 contractuels. Les flux constatés ne concernent pas les contractuels occasionnels ou saisonniers recrutés sur la base de l’article 6 de la loi du 11 janvier 1984, en raison du caractère très variable de ces recrutements. La sous-consommation des crédits de titre 2 en 2007 (97,32% des crédits ouverts) s’explique en grande partie par des vacances d’emploi prolongées.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 51 -->
 
 <!-- tableau id=p051-t150 pages=51 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -1320,7 +1276,6 @@ L’incidence financière de la nouvelle structure de carrière en catégorie C 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 3,14 M€ (fonctionnaires civils). En outre, le montant de la contribution employeur au titre des allocations temporaires d’invalidité des personnels civils a été de 0,02 M€ (taux de 0,31%). En 2007, les crédits consommés au titre des prestations sociales ont représenté 0,21 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### DÉPENSES HORS PERSONNEL
 
@@ -1339,7 +1294,6 @@ L’exécution du budget 2007 de la DDF (hors dépenses de titre 2) s’élève 
 - Titre 5 (investissements) : La faible consommation du titre 5 s’explique notamment par le report d’engagement pour un montant de 775K€ en 2008 des travaux d’extension du service des expéditions dans le bâtiment Condorcet à Aubervilliers suite au caractère infructueux du premier appel d’offre. En revanche, les travaux relatifs à l’aménagement de la cantine provisoire sur le site d’Aubervilliers et à la modernisation des ascenseurs de l’immeuble situé Quai Voltaire ont été menés à bien en 2007 et ont été payés en grande partie sur l’exercice. Les consommations des crédits 2007 tiennent compte des ordres de reversement émis en 2007 afin de constater les trop versés, effectivement recouvrés ou non sur l'exercice, tant en autorisations d'engagement, qu'en crédits de paiement. De ce fait, la situation des paiements produite par le comptable assignataire du programme 622 peut être sensiblement supérieure à celle des crédits de paiement consommés inscrite au RAP, celui-ci n'ayant pas récupéré en totalité sur l'exercice le montant des ordres de reversement émis.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 53 -->
 
 <!-- tableau id=p053-t173 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1366,7 +1320,6 @@ L’exécution du budget 2007 de la DDF (hors dépenses de titre 2) s’élève 
 Les engagements sur exercices antérieurs ayant consommés des CP 2007 ont été pris sur le Budget général pour ce qui concernait la DDF et les CIRA avant la création du Budget annexe commun. Les charges à payer 2006 du Compte de commerce de la DDF, clôturé le 31décembre 2006, n’ont pas consommé de CP en 2007 sur le programme 622.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1403,7 +1356,6 @@ En 2007, les achats et les services extérieurs ont consommés 11 711 141 euros 
 Les autres charges de gestion courante sont les dépenses relatives aux droits d’auteurs et de reproduction ainsi qu’aux frais de redevances, concessions, brevets et licences. La prévision budgétaire initiale au PLF 2007 de cette charge par nature a été faite compte tenu de l’imputation budgétaire de certaines dépenses effectuées sur l’ancien Compte de commerce de la DDF, notamment pour les dépenses des administrations sur avoirs (chapitre 32 jusqu’en 2006), les redevances dues au CIGPC ainsi que les constitutions d’avoirs par ordonnances (chapitre 33 « dépenses diverses et accidentelles »).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 55 -->
 
 Les dépenses des administrations effectuées sur leurs comptes d’avoirs, dans le cadre de l’exécution du budget annexe à compter de 2007, n’entrainant pas de consommation d’AE et de CP, il en résulte un déséquilibre entre prévision initiale et exécution. Les dépenses enregistrées dans l’axe par nature « autres charges de gestion courante » sont bien imputées dans les comptes prévus à cet effet, alors que, jusqu’en 2006, ces dépenses étaient enregistrées en « services extérieurs » et « autres services extérieurs ». Ce changement de nomenclature comptable entre celle du Budget général et du Compte de commerce, et celle en vigueur au sein du budget annexe commun en 2007 a été également une source de difficultés pour la DDF afin d’élaborer des prévisions de dépenses par nature cohérentes par rapport à un périmètre budgétaire élargi.
 
@@ -1440,7 +1392,6 @@ Les dépenses d’investissement concernent en 2007 l’aménagement d’une can
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

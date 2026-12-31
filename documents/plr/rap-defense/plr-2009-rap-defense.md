@@ -153,7 +153,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -227,7 +226,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Mission Défense 7 -->
 
 ###### MISSION
 
@@ -238,7 +236,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Défense Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -277,7 +274,6 @@ En cohérence avec les orientations du Livre blanc sur la défense et la sécuri
 - le maintien du moral dans un contexte de réforme, par nature source d’incertitude. En revanche, des tensions persistent quant au niveau de maintien en condition de certains matériels. L’incidence sur les activités est maîtrisée, mais demeure source de difficultés dans la mise en œuvre des moyens et la préparation opérationnelle dont les matériels en opérations extérieures sont toutefois préservés. La satisfaction des besoins d’entretien ou de rénovation de l’infrastructure demeure peu aisée, en dépit des importants efforts financiers consentis. La mission Défense s’est par ailleurs mobilisée avec la mise en œuvre des projets d’investissement du plan de relance de l’économie, dont elle est l’un des plus importants acteurs. A ce titre, elle a engagé la quasi-totalité des autorisations d’engagement qui lui avaient été accordées (1 620 M€) et consommé la totalité des 985 M€ de CP relance en 2009. Ces ressources ont permis de financer des études amont, de l’équipement pour les forces, de l’entretien des matériels et de l’immobilier.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE Mission Défense 9 -->
 
 La mission Défense a en outre poursuivi son action de longue date en faveur de la politique d’égalité des chances. Elle a amélioré sa contribution à un fonctionnement exemplaire de l’État – notamment en matière de développement durable.
 
@@ -308,7 +304,6 @@ Les réformes franchiront une étape importante en 2011, notamment avec la mise 
 Ce sont les marges d’économies ainsi dégagées qui rendent possible le financement des équipements et de l’amélioration de la condition militaire définis dans la LPM 2009 – 2014. Prioritairement tournées vers la satisfaction des besoins d’équipement des forces et la condition du personnel, elles soulignent l’importance de l’enjeu Défense dans le contexte économique et international tendu que nous connaissons.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -350,7 +345,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Défense 11 -->
 
 <!-- tableau id=p011-t113 pages=11 -->
 | Programme / Ministre intéressé Crédits | Autorisations d’engagement Loi de règlement | Écart entre AE LR et AE RAP | Autorisations d’engagement | Crédits de paiement | ETPT (*) |
@@ -362,7 +356,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ###### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -438,10 +431,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Défense 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ###### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -519,14 +510,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Défense 15 -->
 
 <!-- p. 16 -->
 
 # PROGRAMME 144
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense Programme n° 144 17 -->
 
 ###### PROGRAMME 144
 
@@ -545,7 +534,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Environnement et prospective de la politique de défense Programme n° 144 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -576,7 +564,6 @@ La maîtrise des capacités technologiques et industrielles s’est concrétisé
 [^1]: 1 Nouvelle appellation depuis septembre 2009
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense RAPPORT ANNUEL DE PERFORMANCES Programme n° 144 19 -->
 
 Le soutien aux exportations amplifie ses résultats portés à près de 8 milliards d'euros. Ce bilan confirme la pertinence de la politique menée par le ministère à travers la direction du développement international (DI) depuis 2006. La mise en place entre la DI et la DAS d’une continuité administrative est propice à cette efficacité accrue dans le contrôle et le soutien aux exportations.
 
@@ -610,7 +597,6 @@ Cette dynamique sera poursuivie en 2010 en portant notamment l’accent sur une 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Environnement et prospective de la politique de défense Programme n° 144 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -653,7 +639,6 @@ Cette dynamique sera poursuivie en 2010 en portant notamment l’accent sur une 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense CRÉDITS DU PROGRAMME Programme n° 144 21 -->
 
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -692,7 +677,6 @@ Cette dynamique sera poursuivie en 2010 en portant notamment l’accent sur une 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Environnement et prospective de la politique de défense Programme n° 144 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ###### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -730,7 +714,6 @@ Cette dynamique sera poursuivie en 2010 en portant notamment l’accent sur une 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense CRÉDITS DU PROGRAMME Programme n° 144 23 -->
 
 <!-- tableau id=p023-t254 pages=23 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -766,7 +749,6 @@ Cette dynamique sera poursuivie en 2010 en portant notamment l’accent sur une 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Environnement et prospective de la politique de défense Programme n° 144 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ###### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -787,7 +769,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense CRÉDITS DU PROGRAMME Programme n° 144 25 -->
 
 <!-- tableau id=p025-t236 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -829,7 +810,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Environnement et prospective de la politique de défense Programme n° 144 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ###### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -880,7 +860,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense CRÉDITS DU PROGRAMME Programme n° 144 27 -->
 
 <!-- tableau id=p027-t150 pages=27 -->
 - **Titre** : ARRÊTÉ DE REPORT
@@ -932,7 +911,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Environnement et prospective de la politique de défense Programme n° 144 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -965,7 +943,6 @@ Action n°05 (1,18%)
 Action n°06 (5,11%)
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 144 Environnement et prospective de la politique de défense 29 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -1000,7 +977,6 @@ ACTION n° 05 : Soutien aux exportations
 ACTION n° 06 : Diplomatie de défense
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1033,7 +1009,6 @@ Sous-indicateur 1.1 : taux de coopération des études prospectives et stratégi
 La politique des études prospectives et stratégiques (EPS) menée par le directeur chargé des affaires stratégiques est refondue depuis 2008 tant dans son organisation que par le pilotage de son contenu et un partage amélioré des travaux au sein de la Défense. Avec la création de l’institut de recherche stratégique de l’école militaire (IRSEM) en 2009 et l’entrée en fonction récente du comité de cohérence de la recherche stratégique et de la prospective de défense (CCRP), cet effort de rationalisation des organisations et des procédures s’est concrétisé en 2009 par des résultats tangibles qui marquent une vraie prise en compte de la dimension européenne dans les travaux, études et observatoires des EPS. En 2009, ce sont ainsi 14 études ou travaux conduits qui rentrent dans le périmètre de cet indicateur, soit plus du double de l’année 2008. Cette coopération se complète, un an après la diffusion du Livre blanc sur la défense et la sécurité nationale, d’une production accrue de travaux à vocation interministérielle et internationale. Cette évolution quantitative doit désormais se concrétiser par de meilleures pratiques qualitativement destinées à rentabiliser ces travaux prospectifs et stratégiques au niveau européen. La valeur de l'indicateur taux de coopération des études opérationnelles et technico opérationnelles est en baisse par rapport à 2008, où elle s’établissait à 10,1 % en raison du nombre limité d'études ouvertes à la coopération du fait de l'importance des domaines de souveraineté nationale (près de 70 % : dissuasion, renseignement, sécurité des systèmes d'information, ...), de la part croissante prise par la rénovation à mi-vie de systèmes nationaux, qui ne peut être conduite que dans un contexte national et d'une orientation affirmée du plan annuel des EOTO en soutien direct et en phase initiale des opérations d’armement. Ces phases nécessitent pour chaque nouveau projet un cadrage des enjeux, des besoins nationaux et des stratégies d’acquisition, préalable à toute ouverture en coopération, et de ce fait mené dans un cadre strictement national. Dans le domaine des études amont, malgré un contexte économique difficile pour les principaux partenaires européens de la France, le flux de paiement annuel, qui correspond au montant des dépenses constatées, augmente de 1,2 % en euros courants. Le pourcentage de coopération de 17,2 % en écart par rapport à la prévision de 20 %, s’explique par deux raisons majeures et une mineure :
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 31 -->
 
 - la plus faible progression des montants en coopération par rapport au périmètre des études amont, en particulier avec le report de coopérations importantes (Royaume-Uni essentiellement), - l’assiette globale des paiements est plus élevée que lors de l’estimation d’origine, du fait du plan de relance et des reports de charges, - la stabilisation en euros courants des subventions versées à l’ONERA et l’Institut Saint Louis qui participent au calcul de l’indicateur. Compte tenu de ces éléments et des difficultés budgétaires en particulier en Grande-Bretagne, une révision de la cible 2011 devrait s’imposer, l’objectif plus réaliste se situant autour de 19 à 20 %. OBJECTIF n° 2 : Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DPSD)
 
@@ -1052,7 +1027,6 @@ Commentaires techniques
 Cet indicateur de performance de la chaîne "habilitations" de la DPSD est élaboré sur une période annuelle. L’indicateur, représentatif de la fonction "habilitation", agglomère des procédures d’habilitations très différentes dans leur fonction, leur volume et la charge de travail représentée (Contrôle élémentaire / Confidentiel défense / Secret défense / Très secret défense). Les niveaux d'habilitation (Contrôle élémentaire et Confidentiel défense) nécessitent un délai d'enquête d'une durée de deux mois ; ils représentent en volume la majeure partie des avis émis. Pour mesurer de manière plus précise la tendance, la DPSD a décidé, dès 2007, de tenir compte des délais réglementaires effectifs et non d'un délai unique initialement fixé en entrée LOLF à 3 mois, et qui ne correspond qu'aux niveaux d'habilitation Secret défense et Très secret défense. Le niveau d'habilitation nécessaire pour occuper chaque poste de travail est défini précisément et le renouvellement de l'habilitation du personnel est périodique en fonction du niveau d'habilitation. Les procédures d'habilitation font l'objet de dispositions réglementaires précises et contraignantes qui prennent en compte, par exemple, les directives de l'OTAN dans ce domaine.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ###### INDICATEUR 2.2 : Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
 
@@ -1071,7 +1045,6 @@ Les inspections conduites par la DPSD permettent de s'assurer que les sites sens
 La mission de contre ingérence de la DPSD s’articule principalement autour de deux actions préventives complémentaires : d’une part le maintien au meilleur niveau de la sécurité des forces au travers de l’acquisition du renseignement de sécurité et du processus d’habilitation du personnel et, d’autre part, la surveillance du patrimoine économique de défense. Les efforts de la DPSD se traduisent à travers les deux indicateurs retenus. Pour l’indicateur « taux d’avis émis dans les délais prescrits », la mise en œuvre du dispositif transitoire de modernisation des habilitations au sein du ministère de la défense, conduite par la DPSD, a débuté à l’automne 2009. Premier pas vers la dématérialisation de la procédure, ce dispositif permettra la transmission des dossiers d’habilitation par voie électronique. En 2009 comme en 2008, le maintien de l’effort de formation et de rationalisation des moyens a permis de dépasser l’objectif fixé. Le service étant en phase de réorganisation par une centralisation des habilitations, cet indicateur pourrait évoluer à la baisse en 2010, car le personnel civil notamment, très présent dans cette activité, anticipe le mouvement en se repositionnant sur d’autres postes. Le service rendu au profit des forces, malgré les efforts qui seront mis en œuvre, pourrait en souffrir en attendant d’avoir atteint un nouveau rythme de croisière. Toutefois, ces difficultés de transition devraient s’estomper dès 2011. Dans le PAP 2010, la cible 2011 a donc été raisonnablement fixée à 94 %. Pour l’indicateur « taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits », la DPSD conduit des missions d’inspection afin de s'assurer de la conformité des entreprises (notamment celles titulaires de marchés classés ou à clause de sécurité) et des points d’importance vitale aux règles de sécurité auxquelles ils sont soumis. L’indicateur vérifie le pourcentage de sites et d’entreprises inspectés au cours de l’année par rapport au programme défini. Le résultat est bien évidemment tributaire des ressources humaines dégagées pour accomplir ces missions d’inspection qui impliquent expérience, connaissance du milieu industriel et expertise technique, notamment en matière de système d’information. En 2009, l’objectif initial inscrit dans le PAP a été revu à la baisse en cours d’année du fait de certaines contraintes sur les ressources humaines du service qui ont pu être atténuées par des ajustements internes. Le taux de réalisation en fin d’année approche donc de l’objectif initial. Pour les années 2010 et 2011, les prévisions capacitaires et organisationnelles, compte tenu de la réorganisation du service consécutive à la déflation de 20% de ses effectifs sur la période couverte par la LPM permettent de viser une cible de 70 %. Enfin, cet indicateur 2.2 nécessitera d’être adapté au nouveau répertoire des points d’importance vitale en cours d’élaboration par le SGDSN. En effet, le volume des installations de la défense concernées par les inspections devrait prochainement augmenter.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 33 -->
 
 ###### OBJECTIF n° 3 : Développer les capacités scientifiques technologiques et industrielles nécessaires aux systèmes d’équipement futurs
 
@@ -1121,7 +1094,6 @@ Indicateur PLF 2009 retiré du PLF 2010. Les dossiers d'investissements étrange
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 <!-- tableau id=p034-t113 pages=34 -->
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
@@ -1153,7 +1125,6 @@ L'indicateur retrace la part des marchés contractualisés avec les PME/PMI dans
 L’objectif est partiellement atteint. L’indicateur 3.1 retenu vise à mesurer le taux de progression des technologies spécifiques nécessaires à la Défense. Cet indicateur a été mis en œuvre pour la première fois en 2009 ; il est donc dans sa phase d’initialisation. Sur les 69 jalons dont le franchissement était prévu en 2009, 52 jalons ont été franchis avec le niveau de maturation prévu ; les autres jalons ont subi un simple report sur 2010 ; ces reports ne remettent pas en cause l’acquisition des technologies correspondantes et sont principalement imputables à des incertitudes dans la prévision. L’objectif de performance de traitement des dossiers d’investissements étrangers en France, fixé à 100 % pour 2009 a quant à lui été pleinement atteint (cf. indicateur 3.2). Dans un contexte d’internationalisation des capitaux toujours en progression, ce résultat traduit une maîtrise satisfaisante de la préservation du potentiel industriel nécessaire à la réalisation des programmes d’armement. Le niveau que le ministère s’est fixé illustre clairement le caractère volontariste de sa démarche pour s’assurer de la compatibilité de toutes les opérations d’investissements étrangers avec la préservation des capacités industrielles nécessaires à la réalisation des systèmes d’armes. Un éventuel écart de performance n’induirait en effet de risque potentiel pour la capacité de la base industrielle et technologique que s’il concernait des cas de fournisseurs critiques, pour lesquels il est en effet demandé à l’investisseur de s’engager à respecter des conditions spécifiées pour le maintien des capacités industrielles et technologiques.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 35 -->
 
 L’indicateur 3.3 retenu pour les écoles de la DGA permet de mesurer leur dynamisme. Le montant annuel de publications est répertorié dans les contrats d’objectifs et de moyens 2007-2011 signés par le ministre. En ce qui concerne le coût de formation par élève, les montants ont augmenté car les subventions accordées en 2009 sont plus élevés (notamment en raison de l’augmentation des taux de pension dans les 4 écoles et d’un complément de subvention pour l’école Polytechnique lié au remboursement du personnel mis à sa disposition). Le résultat obtenu au titre de l’indicateur 3.4, inférieur à l’objectif initial, est meilleur que la prévision ajustée à mi-2009 et au résultat 2008. Bien que le plan PME soit pleinement opérationnel et comporte des mesures facilitant l’accès de ces entreprises aux marchés de défense (amélioration de l’information au travers du portail ixarm et d’ateliers de recherche et technologie dédiés aux PME afin qu’elles connaissent davantage les opportunités de marchés, nouvelles clauses contractuelles favorables, priorité donnée à des petits marchés, etc.), un certain nombre de facteurs sont difficilement quantifiables, notamment le taux de candidature des PME à des consultations et le degré de compétitivité de leurs offres. OBJECTIF n° 4 : Optimiser l’activité étatique de promotion et de contrôle de l’exportation dans le domaine de la défense
 
@@ -1186,7 +1157,6 @@ Commentaires techniques
 Cet indicateur est représentatif des améliorations apportées par la montée en puissance du système d'information interministériel SIEX. Tous les autres traitements vont être prochainement réalisés de façon dématérialisée sur le même système et ils devraient donc à terme également bénéficier de gains substantiels.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ###### ANALYSE DES RÉSULTATS
 
@@ -1203,7 +1173,6 @@ Analyse réalisation 2009 / prévision 2009 : avec un délai moyen obtenu de 20 
 Tendance 2010 et cible 2011 : l’objectif est de ramener le délai moyen de traitement des dossiers à moins de 20 jours.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 37 -->
 
 ###### OBJECTIF n° 5 : Conduire et piloter la diplomatie de défense
 
@@ -1238,7 +1207,6 @@ Les plans de coopération des AD et leurs activités essentielles sont détermin
 La rationalisation du réseau diplomatique de défense a été conduite conformément au schéma directeur pluriannuel validé par le ministre de la défense. Ce schéma optimise autour d’un attaché de défense unique les fonctions précédemment assurées par les armées et les attachés d’armement. La réalisation des activités essentielles des plans de coopération repose sur l’expression de deux volontés, celle de la France et celle du pays coopérant. Dans ce contexte, des activités peuvent être annulées, le plus souvent du fait du pays partenaire avec lequel le plan de coopération a été conclu, soit pour des motifs d’ordre budgétaire, soit à la suite d’orientations nouvelles de la coopération avec le pays partenaire. Malgré ces obstacles, l’objectif a été parfaitement atteint en 2009.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1281,7 +1249,6 @@ La rationalisation du réseau diplomatique de défense a été conduite conform�
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 39 -->
 
 <!-- tableau id=p039-t143 pages=39 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -1331,7 +1298,6 @@ La rationalisation du réseau diplomatique de défense a été conduite conform�
 Pour le personnel civil, les volumes de départs à la retraite ne correspondent pas aux notions d’ETPE ou d’ETPT mais à des départs physiques. Le solde des sorties et des entrées mentionné dans le tableau ci-dessus s’élève à - 168 ETP. Le schéma d’emploi exécuté est nul. La différence entre le solde des entrées sorties et le schéma d’emploi exécuté résulte des transferts. Les systèmes d’information des ressources humaines ne permettent actuellement pas de distinguer les mouvements entre programmes du ministère. Des travaux ont été initiés pour remédier à cet état de fait à partir de l’année 2010.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p040-t135 pages=40 -->
 - **Titre** : SCHÉMA D’EMPLOIS
@@ -1384,7 +1350,6 @@ Les écarts entre les prévisions du PAP et la réalisation du RAP s'expliquent 
 Le solde des entrées et des sorties du programme se traduit en 2009 par une diminution sensible de ses effectifs. Cette tendance est plus marquée pour les militaires que pour le personnel civil, puisque pour ce dernier, le bilan est pratiquement nul.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 41 -->
 
 Il ressort que:
 
@@ -1420,7 +1385,6 @@ Il ressort que:
 - au sein de la DGA, la mise en place des mesures de restructuration et de leur accompagnement social a provoqué un attentisme chez de nombreux agents, toutes populations confondues ; l'année 2009 reste cependant cohérente avec les deux années précédentes puisque, sur tout le périmètre de la direction, il est observé depuis 2007 un recul moyen de 9 mois de l'âge de départ à la retraite.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p042-t139 pages=42 -->
 - **Titre** : 2 – Réalisation d’entrées en 2009
@@ -1464,7 +1428,6 @@ Il ressort que:
 (2) Les coûts moyens par catégorie d’emplois sont des coûts moyens indiciaire, indemnitaire et de cotisations sociales hors compte d’affectation spéciale « Pensions » et hors prestations sociales et allocations diverses. Les coûts moyens présentés ci-dessus sont issus des données de la gestion 2009 et reflètent l’exécution de la masse salariale. Les coûts moyens civils sont inférieurs aux coûts affichés en PAP 2009 en raison du mode de construction de ces derniers, qui étaient issus de l’exécution 2007 et revalorisés de 1,6 % au titre de 2008 et 2009. Les coûts moyens du PAP intégraient également des dépenses de masse salariale non liées à l’activité (dépenses dites « hors socle », présentée en fin de JPE du titre 2).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 43 -->
 
 <!-- tableau id=p043-t139 pages=43 -->
 - **Titre** : 2– Coûts moyens annuels des entrants et des sortants 2009
@@ -1502,7 +1465,6 @@ Certains coûts entrants (sous-officiers par exemple) du programme 144 doivent �
 La répartition des emplois par service en ETPT correspond à un ratio ETP/ETPT élaboré sur la base de la répartition des emplois par service en ETP. Les périmètres d'administration centrale (définis par le décret n° 2000-1178 du 4 décembre 2000 modifié) et de l'étranger (personnel permanent à l'étranger – attachés de défense et unités pré positionnées) du ministère de la défense ne correspondent à aucun budget opérationnel de programme (BOP), ni même à une action/sous action. Dès lors, la détermination d’un plafond d’emplois autorisés (PEA) sur ces deux périmètres ne peut être qu’indicative et résulte d’un suivi manuel. Les données ventilées ci-dessus sont les effectifs présents au 31 décembre 2009 (en équivalents temps plein) obtenus des systèmes d'information des ressources humaines et de l'infocentre INDIA-ODE (civils affectés en administration centrale).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p044-t135 pages=44 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1555,7 +1517,6 @@ La répartition des emplois par service en ETPT correspond à un ratio ETP/ETPT 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 45 -->
 
 <!-- tableau id=p045-t113 pages=45 -->
 |  | Catégorie d’emploi | Coûts d’entrée (1) › Prévision | Coûts d’entrée (1) › Réalisation | Coûts de sortie (1) › Prévision | Coûts de sortie (1) › Réalisation |
@@ -1606,7 +1567,6 @@ Les hausses de la valeur du point fonction publique au 1er juillet 2009 (+0,5 %)
 Personnel civil : En 2009, la part consacrée à la requalification du personnel civil du ministère de la défense concernait des agents de la filière administrative et devait s’élever à 0,80 M€ (requalification d’adjoints administratifs en secrétaires administratifs et de secrétaires administratifs en attachés). Cependant, les commissions administratives paritaires ayant eu lieu en fin d’année, ces mesures prendront leur effet en 2010.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Personnel militaire : La rénovation de la politique des ressources humaines et la revalorisation des parcours indiciaires du personnel militaire, commencées en 2008, sont achevées pour les sous-lieutenants, les aspirants et les militaires du rang. Parallèlement, en 2009, priorité a été donnée à la revalorisation indiciaire des sergents, sergents-chefs, lieutenants et capitaines. Un dernier recensement a permis d’actualiser le coût de cette mesure. Au lieu des 65,5 M€ prévus en LFI 2009, cette mesure s'élève à 62,9 M€ pour l’année 2009 pour le ministère de la défense, dont 1,70 M€ pour le programme 144.
 
@@ -1640,7 +1600,6 @@ Le taux de la contribution employeur pour le personnel civil a été fortement r
 - 1 M€ au fonds national d’aide au logement (FNAL), - 10,21 M€ à la caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 % appliqué à la rémunération principale).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 47 -->
 
 ###### MESURES D'ACCOMPAGNEMENT SOCIAL DES RÉORGANISATIONS DU MINISTÈRE DE LA DÉFENSE (CF TABLEAU INFRA)
 
@@ -1697,7 +1656,6 @@ Pour le programme 144 « Environnement et prospective de la politique de défens
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p048-t137 pages=48 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1734,7 +1692,6 @@ Crédits transférés par la mission Relance vers le programme 144 de la mission
 Ils figuraient, avant anticipation, dans la planification 2009-2014 des études amont et visent à soutenir l'activité des entreprises (bureaux d'étude) par le biais des investissements réalisés.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 49 -->
 
 Le programme 144 a réglé 19,93 M€ au titre de l’application de la mesure d’augmentation des avances dont 13 M€ issus des crédits du Plan de relance
 
@@ -1751,7 +1708,6 @@ Le programme a engagé 250,7 M€ sur le périmètre « Hors Equipement », pour
 - baisse des dépenses de MCO "télématique, informatique, bureautique" (- 0,27 M€). Les crédits d’investissement du renseignement de sécurité de défense ont quant à eux été utilisés pour les équipements en matière d’informatique opérationnelle (1,87 M€), les matériels spécifiques et de transmissions spécialisées (1,81 M€) et l'achat de véhicules (0,37 M€) qui accompagnent la réorganisation du service. La direction du développement international (DI) de la DGA a poursuivi ses actions en France et à l’étranger pour soutenir sur le moyen et le long terme les exportations de matériels d’armement et les services associés. Ces activités se sont notamment traduites par l’augmentation des déplacements dans les pays étrangers et une participation soutenue aux salons d'armement. Par ailleurs, des économies ont pu être réalisées dans l'organisation des salons français d’armement, grâce notamment au changement de la structure du pavillon Défense, ainsi que dans les postes permanents à l’étranger (PPE), du fait du report de mutations, du non remplacement de personnels et de l'arrêt de la prise en charge de prises à bail en cours de gestion. Enfin, en matière de diplomatie de défense, les budgets alloués ont permis de couvrir l'intégralité des besoins des PPE dans 88 pays et d'assurer, à enveloppe constante, la création de deux nouvelles implantations diplomatiques à Kaboul et à Bagdad.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Dépenses relevant de l’agrégat « Équipement » :
 
@@ -1762,7 +1718,6 @@ Sur l’ensemble du programme, le niveau des engagements a été légèrement in
 - pour l’agrégat « hors Equipement », les outils de gestion des services déconcentrés (NDL) ne prévoyant pas une imputation des AE par compte PCE, seuls les CP peuvent être restitués à la catégorie et sous-catégorie de coûts. En conséquence, les colonnes relatives aux AE sont grisées dans les lignes de l’agrégat « hors Equipement » dans les tableaux de la JPE.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 51 -->
 
 ###### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1851,7 +1806,6 @@ EPD 815,00 M€
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 1 400
 
@@ -1876,7 +1830,6 @@ Paiements en M€
 PLF (a) PLR (b)
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 53 -->
 
 <!-- tableau id=p053-t184 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1918,7 +1871,6 @@ PLF (a) PLR (b)
 Le solde des engagements non couverts par des paiements au 31/12/2009 est détaillé dans l’échéancier qui précède et par action dans la partie « justification par action ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -1961,7 +1913,6 @@ Les études prospectives et stratégiques (EPS), pilotées par la délégation a
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 55 -->
 
 Le montant des dépenses exécutées en autorisations d’engagement (AE) est exprimé en engagements nets. Il intègre les retraits d’engagements effectués conjointement par la Délégation aux affaires stratégiques (DAS) et le Service parisien de soutien de l’administration centrale (SPAC) dans le cadre de l’opération d’apurement comptable des anciens marchés d’études prospectives et stratégiques (EPS). Ces retraits d’engagements, accompagnant le passage au système d’information financier CHORUS, s’élèvent à 1,81 M€. Les engagements bruts réalisés au cours de l’exercice 2009 s’élèvent à 3,8 M€. L’écart entre les engagements bruts et la ressource en AE (1 674 938 €) résulte notamment :
 
@@ -2008,7 +1959,6 @@ Dans le cadre de sa politique de soutien à la recherche stratégique, la Défen
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p056-t143 pages=56 -->
 - **Titre** : COÛTS SYNTHÉTIQUES
@@ -2048,7 +1998,6 @@ Paiements en M€
 PLF (a) PLR (b)
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 57 -->
 
 <!-- tableau id=p057-t147 pages=57 -->
 - **Titre** : ACTION n° 02 : Prospective des systèmes de forces
@@ -2101,7 +2050,6 @@ Les EOTO éclairent, dans les domaines opérationnels et techniques, les réflex
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 L’écart à la baisse sur la sous-catégorie de coûts « Entretien, maintenance, formation et prestation de service » s’explique par un recours très limité aux prestations de service de maintenance et d’entretien, la politique d’optimisation des achats et locations de matériels ayant permis d’améliorer la qualité du parc et ainsi de réduire le taux de pannes. En revanche, les dépenses liées aux frais de « Transport et de déplacement du personnel » sont supérieures aux prévisions, du fait d’une participation accrue à des réunions communautaires ou internationales, qui n’avait pu être prévue dans le PAP. 2. Autres crédits de fonctionnement
 
@@ -2136,7 +2084,6 @@ La sous-consommation est notamment due à un report de commandes, pour ce qui co
 L’exercice 2009 se caractérise par une sous-consommation en AE et une surconsommation en CP par rapport aux prévisions du PAP. Dans le premier cas, l’explication réside dans une disponibilité d’acheteurs inférieure aux besoins du début d’année, qui a entraîné un retard dans la négociation et l’élaboration de nouveaux contrats.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 59 -->
 
 Dans le second cas, l’écart s’explique par deux éléments :
 
@@ -2196,7 +2143,6 @@ Les crédits destinés à l’Agence européenne de défense (AED) correspondent
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Au titre de l'exercice 2009 Engagements 2009 PLF (a) 24,89 PLR (b) 22,91 Écart (b)-(a) -1,98
 
@@ -2259,7 +2205,6 @@ PLF (a) PLR (b)
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 61 -->
 
 ###### COÛTS SYNTHÉTIQUES
 
@@ -2309,7 +2254,6 @@ Paiements en M€
 PLF (a) PLR (b)
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION n° 31 : Renseignement extérieur
 
@@ -2367,7 +2311,6 @@ L’écart constaté résulte principalement, lors de l’élaboration du PAP :
 L’écart résulte, pour la sous-catégorie de coûts « Énergie », de la mise en service plus tardive que prévue d’équipements de calcul très consommateurs en électricité.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 63 -->
 
 L’écart constaté pour la sous-catégorie « Entretien, maintenance et travaux immobiliers » est la conséquence du basculement des dépenses de MCO du titre 5 vers le titre 3. 3. Autres crédits de fonctionnement
 
@@ -2404,7 +2347,6 @@ Les dépenses des catégories de coûts « Impôts et taxes », qui porte notamm
 La dotation de crédits consacrée aux équipements de la direction générale de la sécurité extérieure (DGSE) vise à répondre à quatre objectifs qui recouvrent le spectre des modes de recueil du renseignement : origine humaine et opérationnelle, origine électromagnétique, origine informatique et origine image. Ces crédits servent ainsi à couvrir l’acquisition de matériels opérationnels dédiés au traitement, à l’exploitation du renseignement obtenu, ainsi qu’au soutien, au support et à la logistique des opérations. Ils prennent en compte les conclusions du Livre blanc sur la défense et la sécurité nationale.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 \2. Crédits d’infrastructure
 
@@ -2460,7 +2402,6 @@ DPSD ;
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 65 -->
 
 L’écart entre prévision et consommation sur la catégorie de coûts « télématique, informatique, bureautique » s’explique par la diminution des coûts de la maintenance en condition opérationnelle, suite au renouvellement partiel du parc (impacte particulièrement la sous-catégorie de coûts « entretien, maintenance, formation et prestation de service »).
 
@@ -2493,7 +2434,6 @@ L’écart entre consommation et prévision de la sous-catégorie de coûts « �
 Sur la sous catégorie de coûts « autres dépenses de carburant », l’écart par rapport à la prévision s’explique par le montant des provisions versées par la DPSD au service des essences des armées (SEA) en 2008 (0,54 M€ versés pour une consommation réelle de 0,31 M€), qui ont réduit le montant dû par la DPSD en 2009 au SEA. En ce qui concerne la sous-catégorie de coûts « achat, location et entretien des matériels », l’écart par rapport à la prévision résulte du basculement du titre 5 vers le titre 3 du MCO des matériels.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p066-t144 pages=66 -->
 - **Titre** : 4. Crédits spécifiques
@@ -2549,7 +2489,6 @@ Le BOP DPSD avait prévu 0,026 M€ de ressources issues des fonds de concours p
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 67 -->
 
 ###### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2588,7 +2527,6 @@ En ce qui concerne les études amont (sous-actions 41, 42  et 43), la gestion 20
 - par d'autres aménagements de crédits dont le détail figure par sous-actions dans les paragraphes suivants.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 En ce qui concerne le soutien et autres études (sous-action 44) : l'exécution de la gestion 2009 s'est déroulée conformément aux contrats d'objectifs et de moyens pour les cinq opérateurs de l'Etat (ONERA et écoles de la DGA).
 
@@ -2656,7 +2594,6 @@ Après 2011 Total 140,97 1 443,41 86,29 1 381,23 -54,68 -62,18
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 69 -->
 
 1 200
 
@@ -2713,7 +2650,6 @@ Les principaux démonstrateurs lancés ou en cours de lancement concernent :
 En ce qui concerne les AE : L’engagement de 26,61 M€ correspond à des opérations identifiées dans les orientations du ministère en matière d’études amont.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les principaux engagements réalisés ont porté sur les études suivantes :
 
@@ -2758,7 +2694,6 @@ En ce qui concerne les AE : L'engagement de 97,63 M€ correspond à des opérat
 - le démonstrateur de partie haute balistique ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 71 -->
 
 - la pénétration des missiles balistiques ;
 
@@ -2821,7 +2756,6 @@ Les principaux engagements réalisés en 2009 ont porté sur les études suivant
 - armes et munitions de 40mm pour engins terrestre ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - nouvelle génération de commandes de vol électriques pour hélicoptères (PRE) ;
 
@@ -2876,7 +2810,6 @@ L’activité déployée par la Direction de la Stratégie (DS) de la DGA, à tr
 Louis et des écoles d’ingénieurs sous tutelle de la DGA.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 73 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -2925,7 +2858,6 @@ L’écart à la baisse entre prévisions de la LFI et exécution 2009 s’expli
 Les prises à bail, les loyers et charges communes d’ambassades (y compris l’énergie) supportés par les postes permanents à l’étranger ont sensiblement diminué durant la gestion 2009, en raison notamment de la réduction des effectifs.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p074-t113 pages=74 -->
 | Catégorie de Sous-catégorie de coûts coûts | AE › Prévision LFI | AE › Consommation | AE › Ecart Consommation / Prévision LFI | CP › Prévision LFI | CP › Consommation | CP › Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
@@ -2972,7 +2904,6 @@ L’essentiel de l’écart porte sur la catégorie de coûts « Frais de commun
 Ces subventions participent au financement du fonctionnement de ces organismes. En outre, les contrats d'objectifs et de moyens pluriannuels en précisent la finalité et les objectifs. Un transfert complémentaire de 0,4 M€ a été réalisé au profit de l’école Polytechnique pour permettre l’ajustement de la subvention.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 75 -->
 
 ###### DÉPENSES D’INTERVENTION
 
@@ -3011,7 +2942,6 @@ En matière d'actions collectives en région, 2009 a vu la clôture de l'action 
 La subvention «Institut Saint Louis» (ISL) répond à l’engagement de la France pour financer l’Institut avec l’Allemagne. En gestion 2009, l’exécution est conforme à la LFI. L’écart en consommation de CP est lié essentiellement à l’exécution de la convention au profit de la DAS notifiée en 2008.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p076-t147 pages=76 -->
 - **Titre** : ACTION n° 05 : Soutien aux exportations
@@ -3074,7 +3004,6 @@ En 2009, pour développer les exportations françaises d’armement, la DGA/DI a
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 77 -->
 
 L’écart constaté est le résultat :
 
@@ -3105,7 +3034,6 @@ L’écart constaté dans les est lié principalement à :
 - l’arrêt du versement de deux prises à bail en cours de gestion dans des postes permanents à l’étranger.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p078-t131 pages=78 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -3152,7 +3080,6 @@ On constate :
 Ces dépenses, par nature difficilement prévisibles, n’avaient pas fait l’objet d’une dotation dans le PAP.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 79 -->
 
 ###### COÛTS SYNTHÉTIQUES
 
@@ -3210,7 +3137,6 @@ Paiements en M€
 PLF (a) PLR (b)
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p080-t147 pages=80 -->
 - **Titre** : ACTION n° 06 : Diplomatie de défense
@@ -3259,7 +3185,6 @@ Les crédits de fonctionnement de cette action couvrent les besoins des postes p
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 81 -->
 
 - Entretien du personnel : Les dépenses de cette catégorie de coûts sont globalement conformes aux prévisions affichées dans le PAP, les écarts constatés se compensant au niveau de la sous-catégorie de coûts.
 
@@ -3296,7 +3221,6 @@ Loyers : Les sommes consacrées à cette sous-catégorie de coûts en 2009 repr�
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Carburants : Autres dépenses de carburant : L’écart correspond à une surestimation de la dépense dans le PAP, notamment explicable par la modération des cours pétroliers enregistrée durant l’année 2009.
 
@@ -3334,7 +3258,6 @@ Les dépenses d’intervention de cette action couvrent :
 - la part Défense des crédits alloués au programme « partenariat mondial du G8 » (PMG8) de lutte contre la prolifération, dont le commissariat à l’énergie atomique et aux énergies alternatives (CEA) assure la maîtrise d’ouvrage déléguée (catégorie de dépense 62).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 83 -->
 
 ###### TRANSFERT AUX ENTREPRISES (CATÉGORIE 62)
 
@@ -3371,7 +3294,6 @@ L’exercice 2009 révèle une légère sous-consommation en AE et CP dans le do
 - d’autre part, le retard pris par les autorités Djiboutiennes dans la validation de l’ajustement attendu pour solder la contribution due au titre de l’année 2008 ; cet ajustement 2008 pourrait devoir être payé en 2010, en plus de l’ajustement relatif à l’année 2009.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p084-t143 pages=84 -->
 - **Titre** : COÛTS SYNTHÉTIQUES
@@ -3442,7 +3364,6 @@ Paiements en M€
 PLF (a) PLR (b)
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 85 -->
 
 ## OPÉRATEURS
 
@@ -3495,7 +3416,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2009 -->
 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
@@ -3512,7 +3432,6 @@ L'office national d’études et de recherches aérospatiales (ONERA), en tant q
 L'écart des effectifs entre l’estimation 2009 et le budget prévisionnel correspond à des retards dans les embauches dont la réalisation devrait intervenir en 2010.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense ANALYSE DES COÛTS Programme n° 144 87 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3637,7 +3556,6 @@ MATIERE ECONOMIQUE ET INDUSTRIELLE
 MATIERE ECONOMIQUE ET INDUSTRIELLE
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Environnement et prospective de la politique de défense Programme n° 144 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p088-t184 pages=88 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3676,7 +3594,6 @@ Modalités de déversement
 Le programme "Environnement et prospective de la politique de défense" est exclusivement constitué d’actions de politique publique exercées chacune sans échanges de moyens entre elles. Il n’y a donc pas de ventilation de crédits de soutien et/ou polyvalents au sein du programme.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense ANALYSE DES COÛTS Programme n° 144 89 -->
 
 <!-- tableau id=p089-t143 pages=89 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -3710,7 +3627,6 @@ Modalités de déversement
 Le programme reçoit quatre types de contributions : 1. Les actions "Analyse stratégique" et "Diplomatie de défense" bénéficient de la mise à disposition de personnels par le programme "Soutien de la politique de défense" (132 personnels dont 122 pour l’action "Analyse stratégique" et 10 pour l’action "Diplomatie de défense"). Il s'agit des experts militaires et civils mobilisés par la Délégation aux Affaires Stratégiques (DAS) pour conduire l'"Analyse stratégique" et intervenir en "Diplomatie de défense" (concours à la prévention, à la gestion des crises et au contrôle des transferts de biens et technologies sensibles). Pour mémoire, ces personnels étaient, jusqu’en fin d’exercice 2008, mis à disposition par les programmes "Préparation et emploi des forces", "Equipement des forces" et "Soutien de la politique de défense". Ce changement de portage administratif est intervenu le 1er janvier 2009. 2 Les trois actions "Prospective des systèmes de forces", "Maîtrise des capacités technologiques et industrielles" et "Soutien aux exportations", conduites essentiellement par la DGA, bénéficient du soutien du programme "Equipement des forces" (action "Préparation et conduite des opérations d'armement" – sous action "soutien" réparti au prorata des crédits des différentes actions concernées). 3. Par delà ces deux premiers retraitements de soutien, les cinq actions évoquées, ainsi que l’action "Recherche et exploitation du renseignement intéressant la sécurité de la France", bénéficient aussi des services du programme "Soutien de la politique de défense" qui regroupe les fonctions transverses du ministère de la défense : fonctions de direction et de pilotage, de contrôle, de gestion centrale, de politique immobilière, de systèmes d'information d’administration et de gestion, d'accompagnement des politiques de ressources humaines, de promotion et valorisation du patrimoine culturel, de communication et de restructuration. Les modalités de cette contribution sont précisées dans la partie de l’analyse des coûts relative au dit programme. 4. Le programme "Environnement et prospective de la politique de défense" bénéficie également des services de programmes "hors Mission Défense": - Le programme "Action de la France en Europe et dans le monde" pour le traitement de certaines dépenses à l’étranger (concerne les actions "Recherche et exploitation du renseignement intéressant la sécurité de la France" et "Diplomatie de défense") ; - Le programme "Recherche et enseignement supérieur en matière économique et industrielle" pour le traitement des dépenses relatives aux "pôles de compétitivité" (concerne l’action "Maîtrise des capacités technologiques et industrielles"). A l’inverse, le programme "Environnement et prospective de la politique de défense" exécute des dépenses pour le compte des programmes "Coordination du travail gouvernemental" et "Police nationale" (concerne l’action "Recherche et exploitation du renseignement intéressant la sécurité de la France").
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Environnement et prospective de la politique de défense Programme n° 144 ANALYSE DES COÛTS PLR 2009 -->
 
 ###### ANALYSE DES RÉSULTATS
 
@@ -3733,7 +3649,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2009 Environnement et prospective de la politique de défense ANALYSE DES COÛTS Programme n° 144 91 -->
 
 <!-- tableau id=p091-t113 pages=91 -->
 |  |  |
@@ -3757,7 +3672,6 @@ Les déversements après ventilation externe des dépenses (167,6 M€) et ceux 
 # PROGRAMME 178
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2009 Préparation et emploi des forces Programme n° 178 93 -->
 
 ###### PROGRAMME 178
 
@@ -3776,7 +3690,6 @@ Les déversements après ventilation externe des dépenses (167,6 M€) et ceux 
 <!-- /sommaire -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3799,7 +3712,6 @@ Les grandes fonctions stratégiques ont été globalement assurées. Cependant, 
 La sanctuarisation et la progression des effectifs dédiés à cette fonction constituent l’exception à la réduction des emplois du ministère. L’effort sur les équipements est également significatif, comme le montre le lancement emblématique du satellite Hélios IIB en décembre 2009. Ce renforcement se concrétise par des résultats qui progressent malgré la multiplication et la variété des crises. Celles-ci ont nécessité cette année une réactivité et une adaptation accrues des organismes de veille stratégique concernés. Par ailleurs, le retour d’expérience a confirmé la nécessité du renforcement de la capacité militaire de planification, engagé depuis l’été 2009.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 178 Préparation et emploi des forces 95 -->
 
 ###### 13. La fonction intervention a été assumée sur tous les théâtres d’opération. Dans ses scénarios les plus contraignants, elle devra mobiliser l’ensemble des capacités militaires
 
@@ -3814,7 +3726,6 @@ Toutes les missions de protection ont été assurées, en particulier la contrib
 Le repositionnement sur l’arc stratégique Atlantique-océan Indien s’est concrétisé dès le premier semestre 2009 avec l’inauguration de notre implantation aux Emirats Arabes Unis. La rénovation des accords de défense est en cours. Le dispositif actuellement déployé en Afrique a confirmé à nouveau sa pertinence avec l’opération conduite par l’Union Européenne au Darfour, les événements du Tchad, les interventions opérationnelles ou de coopération avec la Somalie, à partir de Djibouti.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ###### 2- La préparation des forces est fragilisée, la capacité des armées à monter en puissance au niveau maximal requis par le Livre blanc s’en trouve limitée
 
@@ -3845,7 +3756,6 @@ En dépit de ce contexte difficile, la qualité du soutien et le moral se sont m
 La gestion 2009 des effectifs s’est caractérisée par une atteinte des objectifs en effectifs militaires réalisés, contrastant avec la difficulté persistante à obtenir le nombre de personnel civil nécessaire. La masse salariale hors OPEX est quasiment à l’équilibre (déficit de 0,16 % par rapport à la LFI), reposant toutefois sur la sous réalisation constatée en 2009 et portant l’écart avec le plafond d’emplois à 4295 ETPT.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 178 Préparation et emploi des forces 97 -->
 
 Un reclassement perfectible ou la réaffectation complexe du personnel des organismes restructurés, des tensions sur le recrutement et une fidélisation difficile de certains spécialistes, ainsi que le tassement des départs liés à la crise économique, constituent des points d’attention pris en compte dans le cadre de la manœuvre des ressources humaines. 42. Une disponibilité technique qui progresse légèrement mais n’atteint pas l’objectif
 
@@ -3875,7 +3785,6 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4004,10 +3913,8 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 101 -->
 
 <!-- tableau id=p101-t254 pages=101-103 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -4132,10 +4039,8 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 103 -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ###### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4259,10 +4164,8 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 107 -->
 
 <!-- tableau id=p107-t254 pages=107-109 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -4384,10 +4287,8 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 109 -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ###### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4409,7 +4310,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 111 -->
 
 <!-- tableau id=p111-t236 pages=111 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4451,7 +4351,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ###### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4501,7 +4400,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 113 -->
 
 <!-- tableau id=p113-t150 pages=113 -->
 - **Titre** : DÉCRET D’ANNULATION
@@ -4578,7 +4476,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p114-t410 pages=114 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -4597,7 +4494,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 115 -->
 
 ###### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -4630,7 +4526,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 3 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Préparation et emploi des forces Programme n° 178 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4666,7 +4561,6 @@ Action n°06 (3,11%)
 Action n°07 (0,04%)
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 178 Préparation et emploi des forces 117 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -4699,7 +4593,6 @@ Elle s'appuie sur des processus éprouvés. Le BOP soutien des forces créé le 
 - elle garantit la compatibilité entre les organisations et le processus d'exécution de la dépense.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Préparation et emploi des forces Programme n° 178 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ###### Structuration en actions
 
@@ -4720,7 +4613,6 @@ ACTION n° 06 : Surcoûts liés aux opérations extérieures
 ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 119 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4775,7 +4667,6 @@ Les indicateurs et les commentaires associés, liés à la tenue de la posture d
 La loi de programmation et les LFI, donnent des informations complémentaires détaillées sur les évolutions souhaitables de la force de dissuasion.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ###### INDICATEUR 1.3 : Taux de satisfaction de la fonction intervention permettant de faire face à une situation mettant en jeu la sécurité de la France
 
@@ -4817,7 +4708,6 @@ Cette disponibilité caractérise l’aptitude d’une force opérationnelle à 
 La poursuite de l'objectif repose sur un triptyque de fonctions stratégiques : la fonction connaissance - anticipation transverse, mais qui trouve ici sa performance maximum, la dissuasion, comme assurance ultime et enfin l'intervention des forces conventionnelles dans leur scénario le plus exigeant. La fonction dissuasion remplit pleinement ses objectifs. Pour la fonction connaissance - anticipation, le programme 178 obtient des résultats comparables à 2008, dans le contexte de la montée en puissance de cette fonction. Le bilan marque également un recentrage sur les opérations en cours. La pleine capacité à satisfaire les contrats d’intervention les plus dimensionnants n’est pas atteinte. Les principales difficultés ont concerné la marine nationale et l’armée de l’air. Elles résident en grande partie sur une disponibilité technique insuffisante des équipements. Des études conduites par l’état major des armées permettront en 2010 de compléter le diagnostic et les modalités des scénarii de montée en puissance décrits par le Livre blanc sur la défense et la sécurité nationale. Satisfaction de la fonction stratégique connaissance/anticipation Le résultat obtenu est en progrès de quatre points par rapport à 2008, malgré la multiplication et la variété des crises, qui obligent à une veille plus large et plus réactive. Il est cependant légèrement en deçà de l’objectif révisé (1 %). Il concrétise le renforcement des moyens consentis à la fonction stratégique connaissance - anticipation, conformément aux orientations du Livre blanc. En effet, cas unique dans les armées, directions et services du programme 178, les effectifs en matière de planification ont été légèrement renforcés (25 personnes). L’effort sur les équipements a également été significatif, comme le montre le lancement emblématique du satellite Hélios lIB en décembre 2009. L’amélioration de la réactivité est le fruit de l’adaptation des organismes de veille stratégique. Elle devrait encore s’accroître en 2010 avec les mesures de réorganisation qui viennent d’être prises. Renseignement d’intérêt militaire Si la qualité du renseignement se maintient à 71 %, il est noté une baisse de 4,4 % de la réactivité constatée entre 2008 et 2009. Elle s’explique principalement par :
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 121 -->
 
 - une nette augmentation des demandes avec faible préavis en appui des différentes opérations au détriment des autres demandes conformément aux orientations fixées par le chef d’état-major des armées ;
 
@@ -4834,7 +4724,6 @@ La poursuite de l'objectif repose sur un triptyque de fonctions stratégiques : 
 - la mise sur pied, dans le domaine des ressources humaines, d’une filière renseignement. Compte tenu des résultats inégaux constatés, un nouveau plan d’action sera mis en œuvre en 2010, prolongeant celui de 2009. Les efforts porteront particulièrement sur l’optimisation du fonctionnement de la DRM et la résorption du déficit en personnels dans les spécialités rares. Satisfaction de la fonction intervention permettant de faire face à une situation mettant en jeu la sécurité de la France Le contrat opérationnel d’intervention des armées le plus exigeant nécessite une phase importante de montée en puissance, fixée dans le Livre blanc à 6 mois. Les armées honorent les missions actuelles sans difficulté majeure, mais pour autant les contrats les plus exigeants peuvent ne pas être honorés à 100 % dans le délai imparti. La mise en œuvre de ce contrat nécessiterait un effort – notamment financier - supplémentaire, dans le délai de 6 mois imparti, pour remettre au niveau requis l’entraînement d’un nombre significatif d’unités de l’armée de terre et la disponibilité technique actuellement insuffisante de familles de matériels (essentiellement des aéronefs, mais aussi des équipements de la marine nationale). Par ailleurs, un certain nombre de tensions capacitaires ne pourraient être résolues dans les délais requis (notamment transport stratégique). Enfin des tensions peuvent apparaître sur certaines spécialités à haute technicité et fortement sollicitées (à titre d’exemple, les transmetteurs de l’armée de terre ou les chirurgiens du service de santé des armées). En 2009, l’armée de terre a honoré ses contrats opérationnels, en dépit de tensions persistantes sur le maintien en condition opérationnelle (MCO) et au prix de rééquilibrages permanents (politique d’emploi et de gestion des parcs, différenciation de la préparation opérationnelle, restructurations, rationalisation). Le léger déficit constaté pour le dispositif « Guépard » résulte de la projection sur de nombreux théâtres de modules spécialisés de soutien et de la mise en sommeil de la capacité lance-roquettes multiple (LRM) en attendant la mise en service opérationnel du lance-roquette unitaire (LRU). Par ailleurs, au cours des 6 mois de montée en puissance de la force opérationnelle terrestre de 30 000 hommes prévue au Livre blanc, un effort - notamment financier - important devrait être consenti pour assurer, d’une part la remise à niveau opérationnel du personnel et des équipements et d'autre part la continuité du soutien par un flux de ravitaillement suffisant pour tenir au-delà des premiers mois d'intervention. Les capacités d’intervention de la marine nationale se sont situées globalement en deçà des objectifs fixés par le contrat opérationnel. La capacité d’intervention du GAN a été contrainte par l’indisponibilité technique du porte-avions de mars à septembre 2009. Cette capacité est de nouveau effective depuis la fin de l’année 2009. Les capacités d’intervention, sous menace, du groupe d’action maritime et du groupe amphibie ont été affectées par des tensions persistantes sur la disponibilité des sous-marins nucléaires d’attaque et des frégates fortement armées. Cette disponibilité devrait s’améliorer en 2010 avec l’admission au service actif des nouvelles frégates de défense aérienne, mais elle restera contrainte pour les frégates anti sous-marines. La situation reste fragile pour les sous-marins nucléaires d’attaque.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Pour l’armée de l’air, l’aptitude à satisfaire le contrat opérationnel d’intervention le plus contraignant (opération multinationale majeure d’une durée d’un an) pour les flottes chasse et transport a progressé par rapport à 2008. Il s’est dégradé pour les flottes hélicoptères et soutien opérationnel. Des difficultés dans les domaines des ressources humaines, de la maintenance, des munitions et des équipements opérationnels majeurs constituent les raisons principales de ce résultat. Des études sont menées afin de pallier les insuffisances constatées. La problématique des équipements majeurs touche principalement la flotte de combat. Les perturbations techniques et contractuelles au niveau de l’entretien programmé des matériels maintiennent une contrainte sur la tenue des contrats, en particulier pour les flottes de transport. Ces dernières présentent toujours un déficit capacitaire au regard des besoins exprimés par les contrats de projection. Ce déficit sera atténué par les premières mesures retenues pour pallier le retard de l’A400M. Le service de santé des armées a disposé d’un nombre d’équipes chirurgicales (EC) qui a fluctué en fonction des départs des chirurgiens après leur période de lien au service. Actuellement, le nombre de chirurgiens orthopédistes est le plus dimensionnant. Le nombre d’équipes chirurgicales projetables constitue le seuil critique du contrat opérationnel. Le nombre d’équipes chirurgicales nécessaire à l’armement du socle n’est pas totalement couvert et nécessiterait un appel à la réserve opérationnelle et au service public hospitalier. La gestion prévisionnelle RH est révisée annuellement par la sous-direction ressources humaines pour atteindre la cible fixée. Sauf aléas de gestion, les sorties de formation attendues en 2011 devraient permettre d’atteindre la cible fixée en 2015. Le service des essences des armées a engagé une optimisation simultanée des moyens dédiés au soutien pétrolier tout en augmentant ses effectifs en personnel militaire afin d’honorer son contrat opérationnel. Le niveau de satisfaction s’améliorera avec l’avancée de la restructuration que le service a engagée. La direction des réseaux d’infrastructure et des systèmes d’information n’a pas rencontré de difficulté à honorer son contrat. Elle a respecté le taux de disponibilité des réseaux requis par les interventions. Elle a également conçu et mis en œuvre les architectures de raccordement demandées par le centre de planification et de conduite des opérations (CPCO). OBJECTIF n° 2 : Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre Blanc
 
@@ -4863,7 +4752,6 @@ Les cibles fixées au PAP 2010 sont à 100 % à l’horizon 2012. Les prévision
 Pour l’armée de terre, la référence des taux de disponibilité figurant dans le PAP 2009 est toujours le parc global, car la déclinaison des contrats opérationnels du Livre blanc par parc n’avait pas pu être réalisée à la date de rédaction de ce document. La référence en 2009 reste donc le parc global des matériels tactiques et des matériels aéronautiques, les chiffres entre parenthèses indiquent donc en 2009 les prévisions et réalisations sur cet ancien mode de calcul.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 123 -->
 
 Sources des données : les données proviennent de l'armée de terre, de la marine nationale et de l'armée de l'air.
 
@@ -4904,7 +4792,6 @@ Les résultats sont globalement en deçà des cibles annuelles, elles-mêmes ré
 - la mise en place progressive en 2009 de la politique d’emploi et de gestion des parcs (PEGP) de l’armée de terre qui permettra une satisfaction mieux ciblée de cette disponibilité à moyen terme ;
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 - la passation de marchés d’externalisation de la maintenance du niveau industriel, conjugués à des contrats de location ciblés sur certains parcs d’hélicoptères. Ils ont permis de soutenir les besoins opérationnels et de service public de cette composante cette année. Une diminution du nombre d’hélicoptères immobilisés dans le cycle industriel des visites préventives et des grandes visites est attendue pour 2010. La disponibilité de la flotte des avions de transport reste contrainte par la situation des C160 (flotte en fin de vie), qui ne pourra s’améliorer qu’avec l’arrivée de l’A400M ;
 
@@ -4913,7 +4800,6 @@ Les résultats sont globalement en deçà des cibles annuelles, elles-mêmes ré
 - un fort taux de maintenance dû soit à l’âge des appareils les plus anciens, soit à des chantiers de modernisation à mi-vie pour les aéronefs les plus récents, - certains stocks de rechanges insuffisants, dont la remise à niveau demeure difficile. Armée de l’air La disponibilité globale des aéronefs est de 93,4 % pour l’année 2009 ; l’objectif réaliste fixé pour cette année a été atteint. Néanmoins, ce résultat général masque des situations contrastées par type de flotte. La disponibilité de la flotte de combat prend en compte la montée en puissance du Rafale et la mise en réduction des flottes Mirage F1, Mirage 2000C et 2000B. La disponibilité de la flotte vieillissante de C160 a continué de se dégrader. Les dispositions adoptées dans le cadre des mesures consécutives au retard du programme A400M permettent seulement d’envisager une stabilisation de la situation ; dans le même temps, la disponibilité de la flotte C130 a progressé. La disponibilité de la flotte des ravitailleurs s’est améliorée en 2009, du fait d’une diminution du nombre d’appareils immobilisés en chantiers de modification. La disponibilité de la flotte hélicoptère, après avoir connu une augmentation en 2008, s’est stabilisée à un niveau encore insuffisant.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 125 -->
 
 ###### Le niveau de réalisation des activités et de l’entraînement
 
@@ -4928,7 +4814,6 @@ Les objectifs d’activité définis dans la LPM ne sont pour la plupart pas att
 - Hélicoptères : le vieillissement des flottes PUMA et la gestion difficile de la flotte Caracal (nombreuses sollicitations OPEX, formation du personnel de la marine, renfort pour la mission de « secours maritime » (SECMAR), problèmes de disponibilité technique) n’ont pas permis la réalisation des objectifs d’activité 2009.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ###### OBJECTIF n° 3 : Assurer la fonction stratégique de protection (sauvegarde)
 
@@ -4968,7 +4853,6 @@ Les armées directions et services ont atteint en grande partie l’objectif de 
 Armée de terre En 2009, en moyenne, 1 127 hommes ont été déployés chaque jour. L'armée de terre a satisfait ainsi aux objectifs fixés en matière de protection du territoire. Elle a déployé en particulier 538 militaires en moyenne dans le cadre du Plan Vigipirate. Elle a également participé de manière significative aux opérations ponctuelles (mission Héphaïstos de lutte contre les feux de forêt, opération HARPIE de lutte contre l’orpaillage clandestin en Guyane…).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 127 -->
 
 Marine nationale Le niveau de réalisation du contrat opérationnel de protection est pratiquement conforme aux objectifs. En métropole, la continuité de l’alerte « secours maritime » (SECMAR) a été assurée par des moyens de la marine complétés par la location de Dauphin sur la BAN Hyères et la mise en place d’un EC725 de l’armée de l’air sur la BAN Lanvéoc. Ces moyens compensent la disponibilité aléatoire des Super-Frelon qui seront retirés du service en 2010. Outre-mer, la tenue de l’alerte SECMAR a été contrainte par des problèmes de disponibilité technique des Falcon 200 Gardian, induits par des obsolescences. Cette situation a entraîné des ruptures d’alerte dans le Pacifique (70 heures par mois en moyenne). En outre, des moyens conséquents ont été mobilisés pour participer aux opérations de recherche de l’airbus A330 du vol Air France 447. Armée de l’air Le maintien à un haut niveau des tenues d'alerte a participé à la réalisation des missions de recherche et de sauvetage (search and rescue – SAR) et d’évacuation sanitaire (EVASAN). Les interventions SAR ont permis de sauver plus de 41 % des accidentés. Un peu moins de 31 % des missions SAR déclenchées ont été justifiées. L'émission intempestive de balises de détresse constitue le plus grand taux de fausses alertes : elle explique 57 % des opérations injustifiées. Au titre de la coordination des moyens, la participation des armées aux opérations SAR a été de 63 % en heures de vol totales effectuées, dont 40 % par l’armée de l’air. Service de santé des armées En 2010, l’effort devra être porté sur les laboratoires de sécurité biologique de niveau 3 (LSB3) ; en effet, le site de l’hôpital d’instruction des armées (HIA) Sainte-Anne n’est pas encore en mesure d’accueillir son LSB3 en raison de défauts de conception (infrastructure d’accueil) en cours de correction. Deux sites sont encore à mettre en place : HIA Percy (transfert du laboratoire P3 de l’institut de médecine tropicale du service de santé des armées) et HIA Desgenettes (transfert du laboratoire P3 du centre de recherche du service de santé des armées, courant décembre 2009). Le service des essences des armées n’a pas rencontré de difficultés particulières pour la réalisation de ce contrat opérationnel. Direction des réseaux d’infrastructure et des systèmes d’information (DIRISI) La DIRISI atteint son contrat en 2009. La conjonction de sa propre transformation avec l’accompagnement de la manœuvre des SIC pour la réforme du ministère rend délicate la gestion de ses ressources humaines. Ce facteur dimensionnera particulièrement son aptitude à satisfaire à l’avenir ses contrats opérationnels.
 
@@ -4977,7 +4861,6 @@ Marine nationale Le niveau de réalisation du contrat opérationnel de protectio
 - Niveau de réalisation des interceptions Armée de l’air : le niveau de réalisation des interceptions reste très élevé, avec un taux de réussite maintenu autour des 95 %. La diminution constante du nombre d’interceptions (baisse constatée de 27 % entre 2008 et 2009) traduit l’amélioration significative de l’identification des pistes en amont de la chaîne de sûreté aérienne et résulte également des actions de sensibilisation réalisées par l’armée de l’air directement auprès des utilisateurs civils de l’espace aérien français (compagnies aériennes, aéroclubs).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ###### OBJECTIF n° 4 : Assurer la fonction stratégique de prévention
 
@@ -5011,7 +4894,6 @@ La fonction stratégique de prévention a été pleinement assurée. Le disposit
 - Formation des forces étrangères L’objectif est pratiquement atteint. La situation politique à Madagascar a engendré un gel de la coopération qui a été compensé, dans le cadre du soutien au Somaliland dans la lutte contre la piraterie, par la formation non prévue de 500 Somaliens. Ce sont au final 5 587 militaires africains qui ont bénéficié de la compétence des formateurs français sur les 6 150 prévus initialement par les plans de coopération.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 129 -->
 
 ###### OBJECTIF n° 5 : Satisfaire aux contrats opérationnels permettant de contribuer à la lutte contre l’instabilité en prévenant et en circonscrivant les crises, en priorité en coalition internationale
 
@@ -5049,7 +4931,6 @@ La réalisation du contrat opérationnel s’entend comme l’aptitude des unit�
 En 2009, les armées ont honoré leurs contrats à forte réactivité. Quelques limitations existent et concernent pour l’essentiel l’armée de l’air et la marine nationale. Des progrès ne pourront être constatés que sur le moyen terme, grâce aux investissements prévus. Ces limitations disparaîtront avec l'admission au service actif des nouveaux équipements. L’armée de terre a simultanément les capacités de déployer en quelques jours et de soutenir une force de 10 000 hommes sur le territoire national et une force de réaction autonome de 5 000 hommes. En 2009, elle a satisfait ses objectifs en matière de lutte contre l’instabilité, déployant en moyenne 8 694 personnes en opérations extérieures. L’année 2009 a été marquée par une baisse significative des effectifs engagés : au 4e trimestre 2009, les effectifs projetés en OPEX sont stabilisés autour de 8 000 hommes contre un volume de 10 000 en janvier de la même année. De même, l’année 2009 a vu, avec la diminution du dispositif Licorne, le passage de cinq à quatre théâtres majeurs, ce qui a contribué à réduire l’empreinte logistique. Néanmoins la multiplicité des théâtres d’opération pèse sur des capacités rares telles que les moyens de commandement ou de soutien logistique. Les capacités d’intervention de la marine nationale se situent globalement en deçà des objectifs fixés par le contrat opérationnel. La capacité d’intervention du GAN a été contrainte par l’indisponibilité technique du porte-avions de mars à septembre 2009. Cette capacité est de nouveau effective depuis la fin de l’année 2009. Les capacités d’intervention sous menace du groupe d’action maritime et du groupe amphibie ont été affectées par des tensions persistantes sur la disponibilité des sous-marins nucléaires d’attaque et des frégates fortement armées. Cette disponibilité devrait s’améliorer en 2010 avec l’admission au service actif des nouvelles frégates de défense aérienne, mais elle restera contrainte pour les frégates anti sous-marines. La situation reste fragile pour les sous-marins nucléaires d’attaque.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Les contrats à forte réactivité assignés à l’armée de l’air sont assurés : posture permanente de sûreté, participation à un échelon d'urgence. Pour la flotte de transport, la couverture du besoin de projection n'est que partiellement atteinte en raison des difficultés dans le domaine du transport stratégique et tactique. Cette situation déjà connue ne devrait pas s’améliorer à court terme et perdurera jusqu’à l’admission au service actif de l’A400M. Service de santé des armées : le dispositif santé de veille opérationnelle (DSVO) est destiné à initier le soutien de cette force de 5 000 hommes (3 équipes chirurgicales). En conduite, une 4ème équipe serait projetée si le besoin était avéré. Le service des essences des armées et la direction des réseaux d’infrastructure et des systèmes d’information honorent ce contrat sans difficulté particulière. OBJECTIF n° 6 : Maîtriser le coût de la fonction RH
 
@@ -5081,7 +4962,6 @@ Source des données : les états-majors d'armée, directions et services.
 Explications sur la construction de l’indicateur : l’indicateur est le ratio de la somme des coûts de la chaîne de recrutement et des prestations versées aux recrutés sur le nombre de recrutés militaires dans l’année.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 131 -->
 
 ###### INDICATEUR 6.2 : Coût annuel de reconversion par personnel ayant bénéficié d’une aide
 
@@ -5115,7 +4995,6 @@ D’importants efforts ont été consacrés à la diminution du coût de la fonc
 - Coût annuel de recrutement Armée de terre : en 2009, le coût du recruté est en hausse légère par rapport à 2008 mais reste nettement inférieur aux prévisions (4 672 € au lieu de 5 000 €). La baisse du nombre de personnes recrutées en 2009 a atténué l’effet positif des économies réalisées dans le cadre de la réforme du ministère (diminution des effectifs dédiés au recrutement). Marine nationale : la campagne de communication a été un facteur clé de la réussite du recrutement en 2009. Avec un coût annuel de 4 741 € par personne recrutée, l’objectif est atteint en 2009. Malgré une augmentation des coûts de masse salariale de la chaîne de recrutement (due à la revalorisation des grilles indiciaires), le coût du recruté reste relativement stable. Ceci est permis grâce à un plan de recrutement satisfait dans sa quasi-totalité (97 %) et le versement d’un nombre plus faible de primes d’attractivité en 2009. Armée de l’air : la rationalisation de la chaîne recrutement par la mutualisation des centres d'information/recrutement (CIRFA) a permis une diminution de 10 % des coûts de structure. Dans le même temps, un effort notable a été porté sur la communication, afin d'endiguer les difficultés récurrentes de recrutement dans certaines spécialités à dominante scientifique. Ces dynamiques de rationalisation et de communication seront poursuivies en 2010. Le coût par recruté reste toutefois fortement soumis aux variations du nombre de recrutés qui, compte tenu des contraintes annoncées, est appelé à diminuer notablement. Service de santé des armées : le coût annuel du militaire recruté (coût de fonctionnement, primes) est supérieur au prévisionnel en raison du poids important de la prime d’attractivité versée aux infirmiers, spécialité dont il a fallu compenser les départs de manière importante.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 - Coût annuel de reconversion par personnel ayant bénéficié d’une aide Agence de reconversion de la défense : la baisse constatée (300 €) s’explique par une réduction des rémunérations et charges sociales (RCS) du personnel des chaînes de reconversion liée à un resserrement de la durée moyenne des prestations pour la formation professionnelle et à un meilleur taux de remplissage des sessions collectives. Service de santé des armées : le coût est inférieur à la prévision 2009 et supérieur à celui de l’année 2008. Cette évolution s’explique par l’effet conjugué de l’augmentation relative des bénéficiaires officiers et de la prise en compte depuis le 1er janvier 2009 de la nouvelle indemnité spéciale de préparation de la reconversion dans le calcul des dépenses de personnel des reconvertis. OBJECTIF n° 7 : Maîtriser le coût du maintien en condition opérationnelle
 
@@ -5147,12 +5026,10 @@ Le résultat est provisoire. Les résultats définitifs sont attendus pour avril
 Après une année de nette baisse, le coût du MCO est reparti fortement à la hausse (hors effet du plan de relance de l’économie). Celle-ci est imputable à un budget d’entretien programmé des matériels fortement croissant, lié à la mise en service opérationnel des équipements de nouvelle génération pris en charge par le programme 178, malgré les retraits de service, ainsi que la rationalisation des organisations, principalement dans le milieu aéronautique. Les causes sont multiples et ont déjà été portées à l’attention du Parlement (complexité et renchérissement des matériels modernes, vieillissement des parcs et obsolescence de certains composants...). Le développement des contrats pluriannuels, la politique du « juste besoin au juste moment » désormais mise en œuvre dans les armées et les réorganisations déjà engagées tentent d’inverser dès à présent cette tendance. Une meilleure anticipation des évolutions techniques et économiques, une meilleure intégration dès le stade de conception des nouveaux matériels, une analyse plus fine des coûts, sont autant de leviers en cours de développement pour maîtriser le coût de la fonction MCO.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 133 -->
 
 Il convient toutefois de noter l’effet positif du plan de relance de l’économie, à la fois pour le tissu industriel mais également pour les armées, en permettant la reconstitution partielle de stocks déficitaires. Armée de terre : l’impact des mesures de déflation liées à la réforme du ministère (- 479 postes) reste à affiner. Les dépenses de fonctionnement sont sous contrôle et en diminution constante, démontrant que l’armée de terre s’inscrit dans une démarche vertueuse. La tendance générale à l’augmentation (+ 3,8 %) découle, dans l’hypothèse actuelle, de l’augmentation de l’EPM (+ 55 M€), correspondant à la montée en puissance des parcs terrestres et aériens de dernière génération. Les effectifs rendus au titre des mesures de réforme du ministère et de rationalisation des chaînes de soutien ne compenseront que partiellement cette tendance de fond, appelée à s’accentuer. Les chiffres définitifs sont attendus courant avril 2010. Marine nationale : le coût du MCO est en augmentation d'environ 5 % entre 2008 et 2009, tant pour la partie navale qu'aérienne. Le coût des investissements du MCO naval est en hausse de 7 % par rapport à 2008 mais stable par rapport à 2007. Cette hausse s'explique, en grande partie, par le paiement d'avances contractuelles plus importantes qu’à l’accoutumée, notamment dans le domaine du MCO des SNLE. L'augmentation des investissements dans le domaine aéronautique est liée à la montée en puissance des programmes Rafale et NH90, qui va s’accentuer. Armée de l’air : le coût du MCO passe de 1 720 M€ (2008) à 1 854 M€, soit 7,8 % d’augmentation. Celle-ci est due à un accroissement conjoncturel des investissements (+ 14,7 %) incluant le plan de relance et la montée en puissance du Rafale. Cette évolution masque la diminution continue de la part des dépenses de personnel (- 6,4 % lié à la poursuite de la réduction des effectifs dans le cadre de la réforme du ministère), ainsi que des crédits consacrés au fonctionnement (- 6,7 % dus au resserrement de l’implantation des unités : fermeture d’une base aérienne, dissolution de deux escadrons de chasse, etc.).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5279,7 +5156,6 @@ Il convient toutefois de noter l’effet positif du plan de relance de l’écon
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p136-t549 pages=136 -->
 - **Titre** : (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
@@ -5301,7 +5177,6 @@ Il convient toutefois de noter l’effet positif du plan de relance de l’écon
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 137 -->
 
 <!-- tableau id=p137-t113 pages=137 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -5351,7 +5226,6 @@ Pour le personnel civil, les volumes de départs à la retraite correspondent au
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les données présentées relatives à la réalisation des effectifs sont issues de l’outil interministériel de décompte des emplois INDIA-ODE. L'écart observé entre la LFI et la réalisation s'explique pour partie par l'effet de la chute importante des effectifs en fin d'année 2008 qui a eu un effet en année pleine en 2009. Le programme 178 « Préparation et emploi des forces » rassemble 88 % des effectifs du ministère de la Défense. Il se décompose en 83 % de personnel militaire et 17 % de personnel civil. Les effectifs hors titre 2 sont affectés à la présidence de la République et au service industriel de l’aéronautique. Le schéma d’emplois 2009 (périmètre PMEA titre 2 et hors titre 2) était fixé à - 5.853 ETPT décomposés en :
 
@@ -5392,7 +5266,6 @@ La répartition présentée ci-dessus concerne l'effectif moyen réalisé 2009. 
 Les écarts entre les prévisions du PAP et la réalisation du RAP s'expliquent par les aléas de la gestion annuelle dont la prise en compte en PAP est difficile (accélération des départs par exemple) et par l’impossibilité technique de distinguer les flux intra-programmes (promotions catégorielles, mutations entre BOP…) des autres flux.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 139 -->
 
 Par exemple, un personnel militaire se reconvertissant par la voie de l’article L 4139-2 du code de la défense comme personnel civil du ministère de la défense sera décompté deux fois dans ce tableau : une première fois en sortie de militaire et une seconde fois en entrée de civil.
 
@@ -5422,7 +5295,6 @@ Par exemple, un personnel militaire se reconvertissant par la voie de l’articl
 (3) Pour le personnel militaire, il convient de comptabiliser les départs en retraite à jouissance immédiate. Pour le personnel militaire : Au regard des prévisions, les départs constatés en gestion ont été très supérieurs notamment pour les militaires du rang. La problématique de fidélisation dans les armées explique ce phénomène. Les écarts constatés sur les autres sorties s’expliquent par la prise en compte des flux intra-programmes (nombreux mouvements entre BOP du fait de la montée en puissance du BOP « Direction interarmées des réseaux d’infrastructure et des systèmes d’information de la défense »). La majorité du personnel étant recruté sur le programme 178, les flux inter-programmes sont particulièrement importants. Pour le personnel civil : Les départs en retraite sur l’année 2009 sont inférieurs aux prévisions en raison notamment de l’augmentation de l’âge de départ en retraite. En revanche pendant la même période, on constate une augmentation de la réalisation des autres départs définitifs (notamment : attribution de 400 indemnités de départ volontaire).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p140-t139 pages=140 -->
 - **Titre** : Réalisation d’entrées en 2009
@@ -5464,7 +5336,6 @@ Par exemple, un personnel militaire se reconvertissant par la voie de l’articl
 (1) Les coûts moyens par catégorie d’emplois sont des coûts moyens indiciaire, indemnitaire et de cotisations sociales hors compte d’affectation spéciale « Pensions » et hors prestations sociales et allocations diverses. Les coûts moyens présentés ci-dessus sont issus des données de la gestion 2009 et reflètent l’exécution de la masse salariale. Ils sont inférieurs aux coûts affichés en PAP 2009 en raison du mode de construction de ces derniers, qui étaient issus de l’exécution 2007 et revalorisés de 1,6 % au titre de 2008 et 2009. Les coûts moyens du PAP intégraient également des dépenses de masse salariale non liées à l’activité (dépenses dites « hors socle », présentée en fin de JPE du titre 2). 2 – Coûts moyens annuels des entrants et des sortants 2009
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 141 -->
 
 <!-- tableau id=p141-t177 pages=141 -->
 |  | Coûts entrants | Coûts entrants | Coûts entrants | Coûts sortants | Coûts sortants | Coûts sortants |
@@ -5556,10 +5427,8 @@ La répartition des emplois par service en ETPT correspond à un ratio ETP/ETPT 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 143 -->
 
 <!-- tableau id=p143-t137 pages=143 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5612,7 +5481,6 @@ La répartition des emplois par service en ETPT correspond à un ratio ETP/ETPT 
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p144-t139 pages=144 -->
 - **Titre** : MESURES GÉNÉRALES
@@ -5654,7 +5522,6 @@ Le contingent de postes en hors échelle B a été augmenté de 127 postes en 20
 La nouvelle grille indiciaire et le nouveau cadencement d'échelon des aides-soignants de la fonction publique hospitalière (FPH) doivent être transposés aux militaires infirmiers et techniciens des armées (MITHA).
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 145 -->
 
 ###### 2 - Mesures indemnitaires
 
@@ -5686,7 +5553,6 @@ Les crédits liés au versement de la cotisation employeur au Fonds spécial des
 - contribution allocation temporaire d’invalidité : 0,32 %
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Le taux de la contribution employeur pour le personnel civil a été fortement réduit pour le dernier mois de la gestion 2009 (passage à un taux de 40,14 % en décembre).
 
@@ -5709,7 +5575,6 @@ Les principaux postes de dépense sont notamment les surcoûts liés aux opérat
 Le total des crédits liés aux surcoûts des opérations extérieures est réparti entre plusieurs postes de dépenses : les surcoûts du personnel d'active (rubrique "surcoûts liés à la rémunération des personnels en OPEX"), les surcoûts du personnel de réserve (rubrique "réserve opérationnelle"), les rémunérations du personnel civil de recrutement local (rubrique "PRL en OPEX") et enfin les surcoûts liés aux missions intérieures, ces derniers étant intégrés aux dépenses de personnel en activité.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 147 -->
 
 <!-- tableau id=p147-t117 pages=147 -->
 | Catégories de dépenses | Réalisation 2009 |
@@ -5773,7 +5638,6 @@ Le total des crédits liés aux surcoûts des opérations extérieures est répa
 Les prévisions sont globalement respectées, à l’exception de la dépense de chômage qui connaît une très forte progression (+ 36% d’augmentation entre le PAP 2009 et l’exécution 2009). Il convient par ailleurs de noter que la prévision de dépense concernant les accidents de service, de travail et maladies professionnelles était comprise dans la rubrique « autres » du PAP 2009.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### PARTICIPATION À LA MISE EN ŒUVRE DU PLAN DE RELANCE DE L’ÉCONOMIE
 
@@ -5831,7 +5695,6 @@ Au terme de la gestion 2009, le programme a consommé, au titre de sa propre par
 En ce qui concerne la mesure dérogatoire autorisée au titre de l’exercice 2009 de porter à 20 % le montant des avances forfaitaires versées sur les marchés publics, le programme a obtenu une enveloppe de 110 M€ de CP. Au 31 décembre 2009, les bilans des services gestionnaires rendaient compte de la consommation de l’intégralité des 110 M€ reçus en transfert, les paiements étant employés en totalité au profit de la part dérogatoire à 20 %. Il est estimé que 19,3 % des paiements, effectués au titre des avances forfaitaires, l’ont été au profit de PME-PMI.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 149 -->
 
 ###### DÉPENSES HORS PERSONNEL
 
@@ -5865,7 +5728,6 @@ Présentation des choix de gestion et analyse générale des résultats (et éca
 - pour l’agrégat « hors Equipement », les outils de gestion des services déconcentrés (NDL) ne prévoyant pas une imputation des AE par compte PCE, seuls les CP peuvent être restitués à la catégorie et sous-catégorie de coûts. En conséquence, les colonnes relatives aux AE sont grisées dans les lignes de l’agrégat « hors Equipement » dans les tableaux de la JPE.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -5919,7 +5781,6 @@ Le projet CAPES France conduit à titre expérimental sur deux théâtres (Kosov
 Le soutien des troupes sur les théâtres continuera donc d’être assuré par l’économat des armées selon le modèle « CAPES France », qui perd son statut de projet expérimental pour devenir un mode pérenne d’externalisation. À partir de 2010, il devient donc impossible de séparer les paiements liés aux prestations du projet expérimental de ceux dus au titre de la pérennisation de ce mode d’externalisation.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 151 -->
 
 ###### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -6015,7 +5876,6 @@ BILAN FIN 2009
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 8 000
 
@@ -6075,7 +5935,6 @@ PLF (a) PLR (b)
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 153 -->
 
 <!-- tableau id=p153-t113 pages=153 -->
 | Surcoûts OPEX – OPINT total (toutes actions) | Consommation 2008 | LFI 2009 | Consommation 2009 |
@@ -6093,7 +5952,6 @@ PLF (a) PLR (b)
 (2) En prenant en compte les dépenses d’intervention et d’investissement, la consommation 2008 s’élève à 466,32 M€, celle de 2009 à 520,43 M€ et la LFI 2009 à 200 M€.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p154-t184 pages=154 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6135,7 +5993,6 @@ PLF (a) PLR (b)
 Le solde des engagements non couverts par des paiements au 31/12/2009 est détaillé dans l’échéancier qui précède et par action dans la partie « justification par action ».
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 155 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -6197,7 +6054,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2009 est détai
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### ÉCHEANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
@@ -6260,7 +6116,6 @@ Paiements en M€
 PLF (a) PLR (b)
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 157 -->
 
 ###### SOUS-ACTION n° 10 : Définition du cadre d’emploi
 
@@ -6305,7 +6160,6 @@ En complément de la loi de finances de l’année (175,76 M€), la ressource C
 - Entretien du personnel : Formation et instruction : L’écart constaté s’explique en partie par le fait que les sous-catégories de coûts « alimentation », « habillement » et « autres dépenses liées à l’entretien du personnel » ont été regroupées, dans le PAP, sur la sous-catégorie « formation et instruction » (d’où une prévision nulle sur ces lignes).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Pour le reste, l’écart s’explique par l’imputation dans la sous-catégorie de coûts « frais de communication, documentation et relations publiques » d’un volume important de dépenses prévues dans le PAP dans la sous-catégorie de coûts « formation et instruction ». Ces dépenses sont liées à d’importantes réformes entreprises au sein de la direction de l’enseignement militaire supérieur (DEMS), dont le détail est donné en infra.
 
@@ -6328,7 +6182,6 @@ Transport et déplacement du personnel : Les frais de déplacement du personnel 
 - Coûts liés aux infrastructures : FOD et énergie : Les armées poursuivent année après année leur politique de maîtrise de l’ensemble des dépenses d’énergie (dont FOD). Celle-ci a engendré des résultats supérieurs à ce qui avait été estimé dans le PAP.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 159 -->
 
 Loyers : La pleine participation de la France à la SMI de l’OTAN a eu pour conséquence une augmentation des loyers versés au titre des postes permanents à l’étranger OTAN. Ce besoin supplémentaire n’avait pas pu être été pris en compte au moment de la rédaction du PAP.
 
@@ -6364,7 +6217,6 @@ L’écart sur cette sous-catégorie de coûts s’explique :
 - par des erreurs d’imputation (à hauteur d’environ 1,25 M€).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Achat, location et entretien des matériels La réduction des moyens consacrés à ce poste au cours des gestions précédentes a eu pour conséquence un besoin accru en 2009, tant en termes de renouvellement des matériels que de contrats de maintenance. 4. Crédits spécifiques
 
@@ -6403,7 +6255,6 @@ Les dépenses exécutées (CP) sur le titre 5 de l’action 1, sous-actions 10 e
 Matériel RECAMP : Ces crédits sont destinés à la revalorisation des parcs de matériels pré-positionnés en Afrique au titre du renforcement des capacités africaines de maintien de la paix (RECAMP). Ils financent des achats de véhicules, des marchés de maintenance, de l’équipement nécessaire au soutien de l’homme (habillement, équipements divers). Les dépenses d’habillement RECAMP (y compris gilets pare-balles et modules 150) sont, dans la plupart des cas, avancées par l’action 2 « Préparation des forces terrestres », avant de faire l’objet d’un remboursement (d’un montant identique en AE et CP). La moindre consommation en 2009, d’AE et de CP est due à des retards de livraison.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 161 -->
 
 Rubriques « Autres » : Cette rubrique regroupe l’achat de :
 
@@ -6444,7 +6295,6 @@ Interventions « UE» : Ces crédits représentent la contribution de la France 
 - pour 20 M€, au paiement anticipé d’appels à contributions, au titre du BMI, à la demande de l’OTAN. Capacités « OTAN » : Ces capacités sont financées dans le cadre du « plafond OTAN d’investissement pour la sécurité » (NATO Security Investment Program, NSIP). La France, en faisant le choix d’une participation pleine et entière à la structure militaire intégrée (SMI) de l’OTAN, a renoncé au droit d’inventaire qui lui permettait de choisir les investissements auxquels elle souhaitait contribuer. Il convient de noter que cela ne s’applique pas aux paquets capacitaires déjà lancés. Le montant consacré par la France au NSIP doit donc croître, à terme. Ce changement de régime a toutefois été sans incidence sur la gestion 2009. Infrastructures OTAN : La forte sous-consommation enregistrée en 2009 est imputable au report dans le temps de la majeure partie du projet de construction du nouveau siège OTAN.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION n° 11 : Renseignement d’intérêt militaire
 
@@ -6486,7 +6336,6 @@ Télécommunications et transmissions Les dépenses sont moins élevées que pr�
 Achat et location de matériel informatique, de consommables et de fournitures générales L’écart provient essentiellement d’une erreur dans l’établissement de la dotation. En effet, 0,35 M€ a été initialement budgétisé sur la catégorie de dépense 51 (titre 5), alors que ce montant aurait dû être inscrit en titre 3, et environ
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 163 -->
 
 0,19 M€ a été budgétisé sur la sous-catégorie de coûts « télécommunication et transmission » au lieu de la sous-catégorie de coûts « Achat et location de matériel informatique, de consommables et de fournitures générales ».
 
@@ -6528,7 +6377,6 @@ Entretien, maintenance, formations et prestations de service L’écart provient
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Transport de matériel La surconsommation constatée est due aux frais occasionnés par le rapatriement des matériels du site de Mutzig fermé à l’été 2009 ainsi que par celui de nombreux matériels destinés aux sites hors métropole. Frais de communication, documentation et relations publiques Le différentiel entre consommation et programmation budgétaire correspond pour une large part à l’achat d’images commerciales par la DRM, pour un montant de 0,19 M€. Achat, location et entretien des matériels La surconsommation sur poste s’explique presque exclusivement par l’équipement en mobilier neuf d’un nouveau bâtiment de la sous-direction d’exploitation (SDE). Entretien programmé du matériel Ce poste concerne le maintien en condition opérationnelle des matériels. Prévus sur le titre 5 dans le PAP 2009, en raison des incertitudes qui existaient alors sur les normes comptables qui seraient à appliquer pour la gestion 2009, les engagements nouveaux ont finalement été imputés en titre 3. La consommation de CP a en outre été inférieure aux prévisions en raison des dates très tardives des principaux engagements. 4. Crédits spécifiques
 
@@ -6562,7 +6410,6 @@ Transport de matériel La surconsommation constatée est due aux frais occasionn
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 165 -->
 
 L’essentiel de la sous-consommation en crédits de paiement s’explique par des engagements en fin d’année en lieu et place de milieu d’année, notamment de deux importantes opérations (PRONAOS le 15 décembre pour 11,80 M€ et Evolution SI DRM pour 6,52 M€). SOUS-ACTION n° 13 : Commandement - Interarmées
 
@@ -6597,7 +6444,6 @@ En complément de la LFI (128,04 M€), la ressource (en CP) de la sous-action 1
 - un décret de transfert pour avances à 20 % : 1,5 M€. Ces mouvements portent la ressource disponible à un total de 115,76 M€. Cette ressource s’élève à 86,28 M€ pour l’agrégat « Equipement » et 29,48 M€ pour l’agrégat « hors Equipement ».
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -6624,7 +6470,6 @@ En complément de la LFI (128,04 M€), la ressource (en CP) de la sous-action 1
 Entretien du personnel : Alimentation : Il s’agit ici de dépenses de réception à caractère alimentaire effectuées par des organismes situés outre-mer, non prévues en dotation mais autorisées à titre exceptionnel en cours de gestion. Formation et instruction : Ces dépenses sont liées à des stages et formations ne portant pas sur le domaine informatique. L’écart provient d’une augmentation de l’effectif formé qui passe à 612 personnes, contre 450 prévues dans le PAP. Cette hausse est consécutive, d’une part, à l’intégration du personnel du service des systèmes d’information de la marine (SERSIM) et, d’autre part, à une meilleure prise en compte des besoins de formation du personnel. Habillement : L’intégration du personnel du SERSIM et des besoins complémentaires en équipement individuels dans le cadre de l’HSCT (hygiène, sécurité et conditions du travail), non programmés en construction budgétaire, expliquent le différentiel entre la dotation et l’exécution. Autres dépenses liées à l’entretien du personnel : Une partie des dépenses prévues sur ce poste dans le PAP, notamment celles liées aux fournitures de bureau (0,5 M€), a été comptabilisée en exécution dans d’autres sous-catégories de coûts, telles que « achat et location de matériel informatique, de consommables et de fournitures générales ». En cours de gestion, une réorientation des ressources a dû être réalisée, ce qui explique le reste de la sous-consommation.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 167 -->
 
 Télématique, informatique, bureautique : Télécommunications et transmissions (fonctionnement de la chaîne DIRISI et prestations de service au profit de tout le ministère) : La surconsommation globale sur ces deux sous-catégories de coûts est consécutive à des besoins complémentaires de prestations au profit de la marine, non prévus dans le PAP. Achat et location de matériel informatique, de consommables et de fournitures générales : Certaines de ces dépenses, telles que les fournitures et mobiliers de bureau, étaient rattachées dans le PAP à la sous-catégorie de coûts « autres dépenses liées à l’entretien du personnel ». Leur imputation, en exécution, sur le poste « achat et location de matériel informatique, de consommables et de fournitures générales » induit une surconsommation au niveau de celui-ci. En outre, les nouvelles générations de matériels informatiques nécessitent souvent des consommables plus onéreux. Entretien, maintenance, formation et prestations de service : Les prévisions de dépenses liées à l’intégration budgétaire du SERSIM n’ont pas pu être réalisées avec suffisamment d’exactitude, notamment celles concernant les formations informatiques, ce qui explique l’écart entre dotation et exécution sur ce poste. Déplacements et transports : Transport et déplacement du personnel : Les indemnités de frais de stage du personnel situé outre-mer ont été sous-évaluées. A titre d’exemple, les frais de déplacements de nombreux techniciens, liés à la montée en puissance de l’implantation militaire française aux Emirats Arabes Unis n’avaient pas été prévus dans le PAP. 2. Crédits liés à la structure
 
@@ -6643,7 +6488,6 @@ Le surplus des dépenses d’entretien, maintenance et travaux immobiliers est, 
 - Coûts liés aux infrastructures : FOD : La consommation, liée à l’intégration des unités du SERSIM, a été surévaluée. Loyers : La surconsommation sur cette sous-catégorie de coûts s’explique par une dépense supplémentaire liée à la location de nouvelles structures modulaires à usage administratif ou technique, pour l’essentiel sur le site du fort de Bicêtre. Entretien, maintenance et travaux immobiliers : Les frais de nettoyage et d’entretien des bâtiments et terrains sont supérieurs à la prévision LFI, notamment du fait de la prise en charge par la DIRISI de travaux d’entretien des infrastructures, relevant du locataire mais aussi du propriétaire.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p168-t137 pages=168 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -6671,7 +6515,6 @@ Carburants : Autres dépenses de carburant (groupes électrogènes) : Les dépen
 - Fabrication : Les marchés, pour la lutte informatique de plus de 1 M€ et les dépenses liées à la réintégration dans l’OTAN à hauteur de 2 M€, n’ont été réalisés qu’en fin d’année. Les paiements associés interviendront en 2010. Les paiements effectués en 2009 correspondent principalement à des engagements antérieurs à 2009.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 169 -->
 
 <!-- tableau id=p169-t139 pages=169 -->
 - **Titre** : 4. Crédits spécifiques
@@ -6709,7 +6552,6 @@ La DIRISI a dû faire face à des priorités de gestion pour la notification de 
 Développement : Les autorisations d’engagement (AE) étaient essentiellement destinées à financer des prestations externalisées pour permettre à la DIRISI de s’organiser afin de renforcer son rôle d’opérateur (1,8 M€ en AE). Le projet MAITRIC (AE : 7,4 M€) inclut notamment le marché APSI - gestion des interventions et de parc.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Le reliquat d’AE, compte tenu des besoins et des priorités opérationnelles de la DIRISI et des armées, a été transféré à destination de la catégorie de coûts « fabrication » afin de financer les marchés d’acquisition de matériels liés au projet INCAS. S’agissant des crédits de paiement, la majorité des marchés de développement liés à INCAS (Infrastructure Communicante Adaptative et Sécurisée pour les SI métiers), ayant été notifiée en fin d’année, la consommation des crédits de paiements n’a pu être conforme au PAP 2009. Ces paiements débuteront en 2010. Fabrication : Cette catégorie de coûts correspond aux réalisations que la DIRISI effectue au profit des armées. Les principales sont :
 
@@ -6754,7 +6596,6 @@ Cette dépense est justifiée dans la partie relative aux dépenses de fonctionn
 Cette dépense est justifiée dans la partie relative aux dépenses de fonctionnement. Il s’agit de dépenses imputées par erreur sur le titre 5 en cours de gestion.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 171 -->
 
 <!-- tableau id=p171-t173 pages=171 -->
 - **Titre** : ACTION n° 02 : Préparation des forces terrestres
@@ -6796,7 +6637,6 @@ En complément de la LFI (1 697,12 M€), la ressource (en CP) de l’action 2 a
 La ressource totale en titre 3 de l’agrégat « hors Equipement » de l’action s’élève à 647,9 M€. Compte tenu des erreurs d’imputation comptable constatées au cours de la gestion 2009, les dépenses exécutées en titre 3 sur l’action s’élèvent à 616 M€. Si la quasi-totalité des dépenses relatives au fonctionnement de l’armée de terre ont été exécutées en titre 3 à l’action 2 (616 M€), 2,8 M€ ont été imputés à l’action 6 et 0,2 M€ ont été imputés en titre 5, alors que les crédits avaient été prévus en titre 3. Le montant total des dépenses relevant du fonctionnement s’élève donc à 619 M€.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### Agrégat « Équipement » :
 
@@ -6832,7 +6672,6 @@ Les dépenses de maintien en condition opérationnelle des matériels terrestres
 Formation et instruction : L’écart constaté entre prévision et exécution est dû au fait que les indemnités liées aux frais de stage (déplacement, logement, alimentation) prévues à la sous-catégorie de coûts « formation et instruction » dans le PAP ont été rattachées en exécution à la sous-catégorie « transport et déplacement de personnel » pour un montant estimé à 10 M€. Cette dépense réimputée sur la sous-catégorie de coûts « formation et instruction », l’écart entre LFI et consommation est de - 1,9 M€.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 173 -->
 
 Habillement : L’écart constaté s’explique par une mauvaise affectation de la dotation dans le PAP, qui concernait principalement la sous-catégorie de coûts « achat, location et entretien des matériels » (attribut activité).
 
@@ -6860,7 +6699,6 @@ Transport et déplacement du personnel La baisse constatée par rapport aux pré
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p174-t139 pages=174 -->
 - **Titre** : 2. Crédits liés à la structure
@@ -6902,7 +6740,6 @@ Coûts liés aux infrastructures Globalement, la sous-consommation s’explique 
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 175 -->
 
 - Carburants : Les dépenses de carburants opérationnels ont été inférieures à la dotation en raison :
 
@@ -6919,7 +6756,6 @@ Coûts liés aux infrastructures Globalement, la sous-consommation s’explique 
 - Entretien programmé du matériel : Sur le périmètre de l’entretien programmé du matériel (EPM) terrestre, des efforts considérables ont été déployés par la direction centrale du matériel (DCMAT) pour négocier et notifier à temps le marché de maintien en condition opérationnelle (MCO) global « SSPP LECLERC ». Ce contrat est l’aboutissement de deux années de préparation et de négociation. Il permettra d’assurer le soutien répondant aux objectifs d’entraînement et à l’engagement des unités dotées du char LECLERC, dans le cadre des contrats opérationnels décrits par le Livre blanc. Le mode de contractualisation a été arrêté au cours de la gestion 2009 (contractualisation d’une tranche ferme de 4 ans). La ressource prévue lors de l’établissement du PAP 2009 reposait sur l’hypothèse d’une période de contractualisation plus courte (2 ans). Afin de notifier ce contrat, une ressource exceptionnelle est venue abonder celle initialement prévue en LFI (grâce au report de 2009 vers 2010 du marché du MCO du M88, moteur du Rafale) ce qui explique le fort décalage constaté entre la prévision de consommation des AE et sa réalisation. S’agissant de l’EPM aéroterrestre, les efforts ont porté sur le MCO du TIGRE déployé sur les théâtres d’opérations extérieurs et les hélicoptères de manœuvre. En AE, l’écart se justifie d’une part par la réallocation au profit de l’action 2 d’AE « pluriannuelles » pour contractualiser le contrat SSPP LECLERC et d’autre part par le redéploiement de ressources réalisé au sein du programme 178. En CP, l’écart entre prévision et consommation, s’explique en grande partie par les surcoûts OPEX en EPM s’élevant à 35,75 M€. La catégorie de coûts fabrication concerne les ressources destinées au suivi technique des missiles (HAWK, MISTRAL) et la réalisation de cibles aériennes tractées. Concernant le MCO MISTRAL, la notification du contrat a été menée conformément aux prévisions. S’agissant des cibles, l’effort de financement par l’armée de terre a été revu à la baisse ce qui explique l’écart en AE. De surcroît, les commandes devaient être notifiées lors du premier trimestre 2009 et donc facturées dans l’année. Dans les faits, elles ne l’ont été qu’au mois de décembre, reportant ainsi les paiements à l’exercice 2010. Dans le domaine des munitions la quasi-totalité des commandes prévues a été réalisée. Pour une partie de ses commandes (21 M€), l’armée de terre a eu recours à la NATO Maintenance and Supply Agency (NAMSA), ce qui n’était pas prévu lors de la construction budgétaire 2009. Or, pour cet organisme, le paiement a lieu simultanément à l’engagement, contrairement aux autres commandes. Ceci a donc entraîné une hausse importante du besoin de paiements au titre de l’année 2009.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p176-t169 pages=176 -->
 - **Titre** : Les dépenses OPEX imputées sur cette action se répartissent de la façon suivante :
@@ -6963,7 +6799,6 @@ Coûts liés aux infrastructures Globalement, la sous-consommation s’explique 
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 177 -->
 
 ###### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
 
@@ -7009,7 +6844,6 @@ Cette dépense est justifiée dans la partie relative aux dépenses de fonctionn
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les réalisations ont été conformes aux prévisions. La diminution du coût du contrat pour l’opération LMF (Lecture-Manipulation-Frappe : apprentissage du MORSE) explique l’écart constaté. La ressource dégagée a été employée sur d’autres opérations ne relevant pas de cette catégorie de coûts. En CP, la diminution des engagements et le paiement anticipé (en 2008) de certaines factures ont diminué le besoin de paiement.
 
@@ -7058,7 +6892,6 @@ L’écart constaté s’explique par les modalités de financement du Corps eur
 Les dépenses d’équipement dans les tableaux de coûts synthétiques et les échéanciers comprennent les crédits exécutés au titre du plan de relance de l’économie.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 179 -->
 
 ###### ECHEANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMETRE HORS T2
 
@@ -7105,7 +6938,6 @@ Paiements en M€
 PLF (a) PLR (b)
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p180-t147 pages=180 -->
 - **Titre** : ACTION n° 03 : Préparation des forces navales
@@ -7167,7 +6999,6 @@ Ressource totale en LFI et structuration par agrégats : Les ressources en créd
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 181 -->
 
 - Entretien du personnel : Alimentation des personnels militaires ayants droit : L’écart provient d’un report de charges de 2008 sur 2009 supérieur de 6 M€ à l’en-cours des factures habituellement constaté en fin de gestion. Néanmoins, les coûts d’alimentation ont pu être contenus et aucune charge n’a été repoussée sur 2010. Formation et instruction : Le surcoût constaté en gestion, résulte essentiellement de l’augmentation imprévisible du coût de formation des pilotes embarqués sur porte-avions aux Etats-Unis (+ 5 M€) et de la modification en cours de gestion de la réglementation sur le remboursement des frais de stage des personnels militaires (+ 1,5 M€). Autres dépenses liées à l’entretien du personnel : Cette sous-catégorie de coûts a fait l’objet, d’une part, d’un report de charges important sur 2009 qui a augmenté artificiellement les consommations par rapport à la dotation et d’autre part d’imputations erronées (cf. infra, sur les dépenses d’habillement). Dépenses d’habillement : Cette sous-catégorie concerne l’achat des équipements de protection individuelle. En 2009, une partie de ces dépenses a été imputée à tort sur la sous catégorie « autre dépenses liées à l’entretien du personnel »
 
@@ -7184,7 +7015,6 @@ Changement de résidence : L’augmentation du nombre de départs ouvrant droit 
 Transport et déplacement du personnel : La surconsommation tient en partie aux nouvelles règles de défraiement des stages de formation dans les armées.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p182-t131 pages=182 -->
 - **Titre** : 2. Crédits liés à la structure
@@ -7225,7 +7055,6 @@ Transport et déplacement du personnel : La surconsommation tient en partie aux 
 Carburéacteur La sous-catégorie de coût « carburéacteur » présente les dépenses de carburéacteur F-34, de carburéacteur à haut point d’éclair F-44 et des divers produits concourant à l’activité de l’aéronautique navale (huiles, graisses, ingrédients et autres …). La consommation affichée correspond à la dépense en zone budgétaire. Retraitée des atténuations de dépenses et des remboursements de la TIPP sur le compte client de la marine sur le compte de commerce du service des essences des armées (SEA), la dépense s’élève à 34,2 M€ de carburéacteur à proprement parler et 0,9 M€ de divers. Les volumes consommés s’élèvent à 70 091 m3 de carburéacteur (tous types). La prévision de 63 500 m3 affichée dans le PAP, avait été revue à 68 565 m3 dès l’entrée en gestion, prévision qui s’est avérée être très proche de la réalisation.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 183 -->
 
 L’écart entre la consommation et la dotation prévue s’explique donc par la différence entre les volumes réellement consommés et les volumes affichés dans le PAP (+ 6 500 m3). Cependant, les tarifs constatés (inférieurs aux tarifs prévisionnels) ont permis de limiter cet écart à 3,5 M€.
 
@@ -7262,7 +7091,6 @@ Commande sur le contrat interne de maintien en condition opérationnelle (MCO) g
 Réalisation de visites cellules ; Fourniture de pièces de rechange et outillages des moteurs ATAR par marché SNECMA ; MCO des radars ANEMONE par marché THALES SYSTEMES AEROPORTES ;
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### - Les Rafale :
 
@@ -7305,7 +7133,6 @@ Les frégates Jean Bart, Jean de Vienne, Surcouf, de Grasse et Guépratte ont su
 Une réallocation d’AE pluriannuelles réalisée par le responsable de programme a permis d’avancer à fin 2009 la notification du marché de MCO des frégates prévu au PAP 2010.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 185 -->
 
 ###### Composante amphibie soutien :
 
@@ -7357,7 +7184,6 @@ Le surcoût de l’EPM aéronautique inclut les dépassements de potentiel deman
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Subvention - cercles et foyers Les dépenses prévues sur cette sous-catégorie ont été réalisée sur la catégorie 32. Elle figure donc dans le tableau relatif aux subventions pour charges de service public.
 
@@ -7401,7 +7227,6 @@ La différence constatée entre la dotation et le montant des dépenses enregist
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 187 -->
 
 Les dépenses imputées en catégorie 51 sont en augmentation par rapport aux sommes inscrites en LFI. Cette différence tient principalement à la catégorie de coûts « Fabrication » sur laquelle ont été imputés les versements effectués au CEA (cf. supra). Les autres écarts sont dus à des difficultés de passation de marchés, en particulier sur les munitions. 1. Crédits liés à l'homme
 
@@ -7452,7 +7277,6 @@ BILAN FIN 2009
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 AU TITRE DE L’EXERCICE 2009
 
@@ -7516,7 +7340,6 @@ PLF (a) PLR (b)
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 189 -->
 
 En complément de la LFI (1 951,55 M€), la ressource (en crédits de paiement) de l’action 4 a été modifiée par :
 
@@ -7561,15 +7384,12 @@ En complément de la LFI (1 951,55 M€), la ressource (en crédits de paiement)
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 189 -->
 
 [^4]: 4 Ne prend pas en compte les 44,36 M€ de CP des actions 2 et 3 transférés sur l’action 4 « Préparation des forces aériennes » pour financer les paiements de certains marchés communs.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Entretien du personnel : Alimentation : La dépense liée à l’alimentation est sensiblement inférieure à la programmation, et résulte en partie d’une rationalisation de la gestion mise en œuvre en 2009 par l’armée de l’air. Ce bilan masque toutefois une imputation des coûts de transport de l’économat des armées (EDA) à hauteur de 2,5 M€ sur la sous-catégorie de coûts « transport de matériels ». Formation et instruction : Les dépenses sont supérieures aux prévisions en raison de besoins supplémentaires de formation (pour le FALCON 7X et EC725, et renforcement des formations sécurité des vols et langue anglaise aéronautique). Habillement : La réduction des effectifs et la rationalisation de la gestion ont contribué à la diminution des dépenses de ce poste. Autres dépenses liées à l’entretien du personnel : Le montant des dépenses est inférieur aux prévisions, compte tenu des efforts de rationalisation entrepris.
 
@@ -7580,7 +7400,6 @@ En complément de la LFI (1 951,55 M€), la ressource (en crédits de paiement)
 - Entretien programmé du personnel (EPP) : La répartition des ressources engagées sur cette catégorie de coûts concerne l’approvisionnement d’habillement et en équipements individuels (19 M€), en équipements de restauration (4 M€), en ameublement des bases aériennes (2 M€) et en matériels de projection (11 M€).
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 191 -->
 
 <!-- tableau id=p191-t151 pages=191 -->
 - **Titre** : 2. Crédits liés à la structure
@@ -7625,7 +7444,6 @@ FOD et Energie : L’écart par rapport à la prévision provient d’une sous-�
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Carburéacteurs et autres carburants opérationnels : Il s’agit du poste le plus important en matière de fonctionnement. L’année 2009 a été caractérisée par une stabilisation relative des cours des produits pétroliers, malgré le retour d’une tendance haussière en fin de gestion. De plus, l’activité aérienne réalisée en 2009 (220 730 heures de vol) a été inférieure aux objectifs annoncés (238 000 heures). Les ressources prévues en LFI ont donc été supérieures aux besoins (excédent de 2,6 M€ qui se décompose en un excédent de 3,7 M€ sur le carburéacteur et une insuffisance de 1,1 M€ sur les autres carburants opérationnels). Transport de matériel : L’écart résulte principalement de l’imputation de 2,5 M€ de coûts logistiques de l’EDA, initialement prévus sur la catégorie « alimentation ». Frais de communication, documentation et relations publiques : Ce poste de dépenses a dépassé la prévision initiale du fait d’un effort particulier consenti pour la communication dédiée au recrutement. Achat, entretien et location des matériels : L’écart entre la prévision et la consommation s’explique essentiellement par l’imputation de dépenses d’entretien et de maintenance programmées de manière erronée sur la catégorie « télématique, informatique et bureautique ». Le montant des marchés concernés s’élève à 6,34 M€. Agrégat « Équipement » : La ligne « Entretien programmé du matériel » (EPM) concerne principalement l’acquisition de rechanges et de prestations de MCO (aéronefs, équipements, missiles). Pour 2009, la ventilation des engagements par flotte a été : Les principales commandes passées concernent :
 
@@ -7655,7 +7473,6 @@ Carburéacteurs et autres carburants opérationnels : Il s’agit du poste le pl
 - à l’acquisition des équipements nécessaires à l’entraînement des forces (campagnes de tir au CELM) pour 3 M€. Sur ces dépenses, la part liée aux surcoûts OPEX (MCO des matériels déployés et munitions) s'élève à 20,7 M€, en AE et en CP. Explication des principaux écarts financiers : En AE, l’écart entre la consommation et la LFI s’élève à – 212,5 M€ et s’explique par le transfert d’AE pluriannuelles vers l’action 2 « Préparation des forces terrestres » pour le MCO du Leclerc et vers l’action 3 « Préparation des forces navales » pour le marché « frégates ». Ce transfert est dû au retard pris dans la négociation du marché de MCO M88 (notification reportée à mars 2010).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 193 -->
 
 En CP, l’écart entre la consommation et la LFI s’élève à 77,8 M€ et s’explique par :
 
@@ -7710,7 +7527,6 @@ Les dépenses du titre 5 ont permis de répondre à des besoins d'acquisition en
 - matériels aéronautiques d’environnement pour 7,3 M€ ;
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - acquisition de moyens liés aux systèmes d’information logistique (SIL) et systèmes d’information et de communication (SIC) pour 6,3 M€ ;
 
@@ -7747,7 +7563,6 @@ Les dépenses du titre 5 ont permis de répondre à des besoins d'acquisition en
 Les dépenses d’équipement dans les tableaux de coûts synthétiques et les échéanciers comprennent les crédits exécutés au titre du plan de relance de l’économie.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 195 -->
 
 ###### ECHEANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMETRE HORS T2
 
@@ -7802,7 +7617,6 @@ PLF (a) PLR (b)
 [^1]: 1 000
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p196-t147 pages=196 -->
 - **Titre** : ACTION n° 05 : Logistique et soutien interarmées
@@ -7854,7 +7668,6 @@ PLF (a) PLR (b)
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 197 -->
 
 ###### ECHEANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMETRE HORS T2
 
@@ -7915,7 +7728,6 @@ Paiements en M€
 PLF (a) PLR (b)
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION n° 80 : Fonction santé
 
@@ -7961,14 +7773,12 @@ En complément de la loi de finances (185,73 M€), les ressources budgétaires 
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 199 -->
 
 - Entretien du personnel : Formation et instruction : Bien que supérieur à la prévision 2009 du fait d’une politique de formation dynamique, ce poste est inférieur à la consommation 2008 (2,37 M€ en CP). Autres dépenses liées à l’entretien du personnel : L’augmentation des dépenses de soins, tant par rapport à la prévision 2009 que par rapport à 2008, est à rapprocher de l’augmentation de l’activité et des recettes, couvrant ainsi le besoin. S’agissant de la médecine de prévention, la stabilité des ressources engagées est due à un effort conséquent sur les marchés de prestation. S’agissant des soins en milieu civil, l’augmentation constatée depuis plusieurs années a cessé en 2009, grâce à une politique active de contrôle et de régulation (vers des structures militaires de soins) sans baisse de la qualité des prestations fournies - Télématique, informatique, bureautique : Télécommunications et transmissions : L’écart s’explique notamment par le report de certaines dépenses initialement programmées en 2008 sur 2009. Ainsi, le RAP 2008 avait constaté une forte sous-consommation par rapport à la prévision en PAP 2008 qu’on retrouve en 2009. Achat et location de matériel informatique, de consommables et de fournitures générales : Tout en étant inférieure à la prévision 2009, grâce à des efforts de rationalisation des achats, la dépense connaît une légère augmentation par rapport à 2008 du fait d’un renouvellement d’une fraction du parc informatique dans le cadre d’une mise à niveau permettant l’utilisation des progiciels par le SSA. Entretien, maintenance et prestations de service : L’écart sur ce poste est imputable à un accroissement des coûts de maintenance des SI métiers, dont le développement se poursuit au sein du SSA.
 
 - Déplacements et transports : Changement de résidence : La dépense correspond aux 854 mutations ouvrant droit aux frais de changements de résidence réalisées pour l’année 2009. L’écart s’explique par la concentration de la mobilité sur des personnels médicaux et paramédicaux.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p200-t139 pages=200 -->
 - **Titre** : 2. Crédits liés à la structure
@@ -8006,7 +7816,6 @@ En complément de la loi de finances (185,73 M€), les ressources budgétaires 
 - Alimentation des malades : L’écart entre prévision et consommation provient à la fois d’une diminution de la durée moyenne des séjours mais aussi de la réalisation d’économies d’échelle. Autres dépenses de carburant : Comme en 2008, un effort particulier a été fait sur les économies de carburants dans les unités.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 201 -->
 
 - Déplacements et transports : Transport de matériel : La centralisation des achats (en particulier pharmaceutiques), auparavant réalisés localement, par création de pôles répartiteurs a induit une augmentation par rapport à la prévision des dépenses de transport de ces matériels.
 
@@ -8042,7 +7851,6 @@ En complément de la loi de finances (185,73 M€), les ressources budgétaires 
 - Divers : Ce poste est composé à plus de 95 % par des charges de paiement des internes civils accueillis dans les hôpitaux d’instruction des armées. L’écart s’explique par la montée en puissance de ce dispositif, qui se traduit par l’accroissement du nombre d’internes reçus en stage au sein des hôpitaux militaires.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### DÉPENSES D’INVESTISSEMENT
 
@@ -8071,7 +7879,6 @@ Les dépenses de titre 5 portent principalement en 2009 sur l’acquisition de m
 - Coûts liés aux infrastructures Les crédits d’infrastructure proviennent exclusivement des attributions de produit et sont prioritairement destinés au cadre hospitalier. Les engagements ont été nettement plus faibles que prévus en raison de réajustements de calendrier et de la limitation aux strictes opérations de mises aux normes décidées par la direction du SSA. Cela explique également la sous-consommation des CP - Achat, location et entretien des matériels (fabrication et hors fabrication) Ces deux postes, qui font l’objet de mesures de rationalisation et d’économies, en particulier dans le domaine non opérationnel, sont restés à eux deux globalement stables par rapport à la dotation. En 2009, dans le domaine hospitalier, la priorité a été accordée au respect des normes hospitalières de santé publique. Dans le domaine du soutien sanitaire des unités, le service poursuit la réalisation d’équipements et de mise à niveau technique exigées par la bonne pratique médicale avec un objectif de rationalisation via la mise en œuvre des centres médicaux des bases de défense. La réalisation des unités médicales opérationnelles s’est poursuivie de manière satisfaisante cette année.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 203 -->
 
 <!-- tableau id=p203-t135 pages=203 -->
 - **Titre** : DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ETAT (CATÉGORIE 52)
@@ -8117,7 +7924,6 @@ Ce poste regroupe deux subventions versées par le SSA :
 - au titre de la quote-part du SSA dans le fonctionnement du GIP « cartes professionnelles santé ». L’écart est lié à une demande moins importante que prévue de contributions.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION n° 81 : Fonction pétrolière
 
@@ -8174,7 +7980,6 @@ Ces abondements portent la capacité à liquider à 45,18 M€ (17,55 M€ pour 
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 205 -->
 
 - Entretien du personnel : Alimentation des personnels militaires ayants droits : La sous-consommation provient d’un nombre de repas facturés et du coût moyen de ceux-ci inférieurs aux prévisions. Formation et instruction : Des économies ont pu être réalisées grâce à une meilleure gestion des besoins de formations, qui s’est traduite par :
 
@@ -8187,7 +7992,6 @@ Ces abondements portent la capacité à liquider à 45,18 M€ (17,55 M€ pour 
 - Déplacements et transports : Changement de résidence : En 2009, le SEA a recruté 50 militaires du rang de plus que ce qui était prévu lors de l’élaboration du PAP. Ces engagés issus des armées ont choisi de signer un nouveau contrat au SEA et ont donc eu droit à des indemnités de changement de résidence non programmées. Transport et déplacement du personnel : Cette sous-catégorie de coûts a fait l’objet d’une atténuation de dépense de 0,95 M€, ce qui porte le coût réel à 2,25 M€ au lieu des 2,1 M€ prévus (1,1 M€ de dépenses sur des crédits budgétaires et 1 M€ d’atténuation de dépenses). En 2009, le SEA a engagé ses restructurations. Les personnels mutés dans le cadre des restructurations ont droit à des indemnités de déplacement pendant leur période probatoire, ce qui génère une augmentation sensible de ce poste de dépenses. Les dépenses OPEX imputées sur cette action se répartissent de la façon suivante :
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p206-t190 pages=206 -->
 | Catégorie ou sous-catégorie de coûts | Consommation | Volume | Unité d’œuvre | Coût unitaire |
@@ -8217,7 +8021,6 @@ Ces abondements portent la capacité à liquider à 45,18 M€ (17,55 M€ pour 
 - Coûts liés aux infrastructures : FOD : En 2009, les dépenses de FOD ont été réalisées par l’union générale de l’achat public (UGAP). Cependant, les dernières commandes 2008 ont été payées sur la provision carburants du SEA ; elles sont retracées dans la sous-catégorie de coûts « autres dépenses de carburants ». Les consommations sont donc globalement conformes aux prévisions. Loyers : La société nationale immobilière (SNI) ayant apuré son retard dans la signature de ses conventions, le SEA a dû acquitter l’équivalent de deux années de loyers en 2009. Entretien, maintenance et travaux immobiliers : Cette sous-catégorie de coûts a fait l’objet d’une atténuation de dépense de 3,65 M€, ce qui porte le coût réel à 8,11 M€ au lieu des 5,97 M€ prévus (2,97 M€ de dépenses sur des crédits budgétaires et 3 M€ d’atténuation de dépenses). Les consommations sont supérieures aux prévisions car les dépenses réalisées par la Société nationale d’oléoduc interalliés dans le cadre du programme d’entretien des installations désactivées, initialement prévues en titre 5, ont été imputées en catégorie de dépense 31 (à hauteur de 1,3 M€).
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 207 -->
 
 <!-- tableau id=p207-t135 pages=207 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -8243,7 +8046,6 @@ Ces abondements portent la capacité à liquider à 45,18 M€ (17,55 M€ pour 
 - Achat, location et entretien des matériels Cette catégorie de coûts a fait l’objet d’une atténuation de dépense de 3,22 M€ ce qui porte le coût réel à 8,51 M€. Elle comptabilise, principalement, les dépenses relatives à l’entretien et à la réparation des matériels d’exploitation pétrolière et les prestations associées. Ces deux postes sont de nature à générer en cours d’année des dépenses imprévisibles liées à la remise en conformité des installations spécialisées et au renouvellement de matériels pétroliers, en particulier sur les théâtres d’opérations extérieures. La surconsommation est principalement due aux corrections d’imputation comptable effectuées lors de la notification de marchés initialement prévus en titre 5 ; on retrouve symétriquement cet écart en sous-consommation dans la catégorie 51 (cf infra).
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p208-t139 pages=208 -->
 - **Titre** : Les dépenses OPEX imputées sur cette action se répartissent de la façon suivante :
@@ -8299,7 +8101,6 @@ La gestion 2009 se caractérise par un souci constant d’adapter le contrat op�
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 209 -->
 
 La gestion 2009 se caractérise par :
 
@@ -8339,7 +8140,6 @@ La gestion 2009 se caractérise par :
 L’année 2009 a vu la création de 11 bases de défense expérimentales. Cette mesure est au cœur d’un processus de transformation majeur dont le but est d’améliorer l’efficacité de l’administration, en mutualisant les fonctions de soutien. La réorganisation générale de ces fonctions, au sein des bases de défense, se traduit par une professionnalisation accrue et par une mutualisation systématique des moyens. L’amélioration du soutien, ainsi obtenue, a vocation à profiter à tous les organismes du ministère situés dans le périmètre d’une base de défense, l’organisation du soutien étant conçue selon une logique de proximité géographique. Compte tenu du retour d’expérience positif de la première année d’activité des bases de défense, il a été décidé de poursuivre et d’approfondir la démarche de mutualisation du soutien en créant sept bases supplémentaires à compter du 1er janvier 2010. a. Evolution des besoins : En 2009, la sous-action a été dotée en LFI à hauteur de 79 M€ en AE et de 83,36 M€ en CP. Lors de l’élaboration du projet de loi de finances, seuls les postes pour lesquels l’évaluation ne posait pas de difficulté ont été dotés au moment de la construction budgétaire, les actions et sous-actions contributrices et la sous-action bénéficiaire s’étant accordées pour assurer les transferts nécessaires en gestion.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Aussi, le compte-rendu de la gestion 2009 apparaît-il comme un exercice de transition pour les bases de défense : en effet, les transferts progressifs de compétences et de ressources associées expliquent le plus souvent les écarts importants constatés entre les prévisions et la consommation. Cela sera encore probablement constaté au cours des deux gestions suivantes, puisqu’il est prévu que l’ensemble des bases de défense projetées seront créées au plus tard fin 2011. b. Evolution des effectifs : Le périmètre des effectifs n’est pas encore totalement stabilisé ; en outre, l’expérimentation conduite en 2009 a montré que des regroupements ou des extensions, qui n’avaient pas été prévus initialement, pouvaient s’avérer nécessaires pour optimiser la fonction soutien.
 
@@ -8374,7 +8174,6 @@ Aussi, le compte-rendu de la gestion 2009 apparaît-il comme un exercice de tran
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 211 -->
 
 <!-- tableau id=p211-t139 pages=211 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -8405,7 +8204,6 @@ Aussi, le compte-rendu de la gestion 2009 apparaît-il comme un exercice de tran
 Le budget mis en place en LFI au profit des 11 bases de défense expérimentales a été constitué à partir des contributions en CP de l’armée de terre (35,69 M€), de la marine (31,25 M€) et de l’armée de l’air (16,43 M€). Les transferts complémentaires validés après le début de l’expérimentation pour chaque base de défense ont permis de porter la dotation totale à 110,69 M€. Le montant global des dépenses réalisées (103,26 M€) fait apparaître un excédent de crédits qui ont été remis à disposition du responsable de programme ; cet excédent correspond aux factures non reçues ou non mandatées en fin de gestion en raison du calendrier budgétaire. Par rapport aux prévisions, les écarts en valeur observés au sein de chaque catégorie de dépenses sont difficilement exploitables dans ce contexte expérimental. En effet, la programmation a été établie avant que le périmètre définitif de chaque base de défense ne soit stabilisé (contenu exact de la nature des soutiens et liste des organismes et formations bénéficiaires). De plus, aucun historique ne pouvait servir de référence fiable en raison de la multiplicité des modes de soutien précédents des organismes concernés. Cependant, en volume et par type de crédits, les dépenses réalisées sont réparties de manière relativement proche des prévisions théoriques : en effet, si la part des crédits liés à l’homme est un peu inférieure aux modèles (14 % contre 20,7 %) celles des crédits liés à la structure et des autres crédits de fonctionnement sont sensiblement conformes (60,5 % et 24 % contre 57,3 % et 22 % estimés). Les dépenses spécifiques, initialement non programmées, constituent quant à elles 1,5 % des dépenses totales.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 L’élargissement en 2010 de l’expérimentation à 18 bases de défense sera mis à profit pour analyser avec précision la part respective des dépenses liées à l’infrastructure (énergie, fluides, entretien courant), aux matériels communs (achat, location, entretien) et aux carburants routiers qui constituent le cœur du soutien commun apporté par les bases de défense. Il convient enfin de souligner que cette expérimentation a profondément modifié les conditions d’exécution budgétaire des dépenses de soutien commun, désormais majoritairement assurées par mandatement au détriment des procédures dérogatoires. La dépense réalisée peut ainsi être ventilée avec plus de précision par catégorie et sous-catégorie de coûts que dans le cadre des dépenses massifiées précédemment largement utilisées.
 
@@ -8447,7 +8245,6 @@ Cette dépense est justifiée dans la partie relative aux dépenses de fonctionn
 Cette dépense doit être incluse dans la partie relative au titre 3. Il s’agit d’erreurs d’imputations sur le titre 5.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 213 -->
 
 ###### SOUS-ACTION n° 83 : Soutiens complémentaires
 
@@ -8492,7 +8289,6 @@ En complément de la LFI (26,73 M€), la ressource CP hors titre 2 a été abon
 - Entretien du personnel : Alimentation des personnels militaires ayants droits : La sous-consommation enregistrée est imputable à la diminution des effectifs de ce service, due à l’adoption prochaine d’un régime d’externalisation du soutien postal. Formation et instruction : La consommation négative provient de la prise en compte d’une atténuation de dépenses (bordereau d’annulation) sur ce poste.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Télématique, informatique, bureautique : Entretien, maintenance, formation et prestation de service : La poursuite des efforts en matière de rationalisation des contrats de maintenance explique une réduction des coûts par rapport aux prévisions.
 
@@ -8528,7 +8324,6 @@ En complément de la LFI (26,73 M€), la ressource CP hors titre 2 a été abon
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 215 -->
 
 - Carburants : Autres dépenses de carburant : L’écart s’explique principalement par la baisse des prix du carburant enregistrée au cours de l’année 2009.
 
@@ -8566,7 +8361,6 @@ Les dépenses exécutées sur le titre 5 de l’action 5 sous-action 83 du progr
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Fabrication (FAB) : Les crédits de cette rubrique sont destinés à l’achat de matériels des organismes interarmées, notamment :
 
@@ -8602,7 +8396,6 @@ Fabrication (FAB) : Les crédits de cette rubrique sont destinés à l’achat d
 Le surcoût des opérations extérieures s'élève à 870 M€ (tous titres), alors que la prévision établie en septembre 2009 était de 873 M€. En raison de difficultés d’imputations sur le BOP OPEX, il convient de retenir que les dépenses 2009 ont été en réalité de 350 M€ en titre 2 (et non 363 M€) et de 353 M€ en hors titre 2 (et non 351 M€). Le surcoût est supérieur de 40,20 M€ par rapport à celui constaté pour l’exercice 2008, soit une augmentation de 4,8 %. En effet, les économies permises par la réduction des effectifs sur les théâtres africains et européens (soit environ 80 M€) ont été compensées par l’opération nouvelle Atalanta (surcoût de 20 M€) et l’augmentation des surcoûts du théâtre afghan (100 M€ supplémentaires dus à des renforts en effectifs ainsi qu’à la mise en œuvre des mesures de renforcement de la protection de la force). Les données présentées n'intègrent pas les dépenses relatives à la Gendarmerie nationale, dont le financement ne relève plus de la mission « Défense » depuis le 1er janvier 2009. Les dépenses OPEX hors titre 2 s’établissent à un total de 520,43 M€, décomposées en 353,16 M€ imputés sur l’action 6 et 167,27 M€ de surcoûts « ex-post » (dont 8,75 M€ de titre 5), imputés sur les autres actions et restitués de manière analytique. La provision OPEX inscrite en LFI (200 M€ hors titre 2) a été abondée par des contributions (65,11 M€) provenant d’organisations internationales (OTAN, UE), ainsi que par des ressources ouvertes par le décret n° 2009-1368 du 9 novembre 2009, portant ouverture et annulation de crédits à titre d’avance (à hauteur de 201,3 M€ sur le hors titre 2), gagées sur des crédits du programme 146, qui ont été remboursées en fin de gestion, par la loi de finances rectificatives du 31 décembre 2009, sur des crédits externes au ministère de la défense.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 217 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -8644,7 +8437,6 @@ Cinq grandes catégories de dépenses sont identifiées :
 La moindre dépense constatée globalement par rapport à la dotation prévue dans le PAP, calculée très en amont au moment de la répartition des enveloppes budgétaires, est une conséquence directe de la réduction des effectifs sur les théâtres (Liban, République de Côte d’Ivoire, Kosovo, Bosnie), qui a réduit les dépenses liées à l’homme. Les variations par sous-catégories de coûts ne sont pas significatives, la répartition des crédits de la provision OPEX étant indicative.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p218-t139 pages=218 -->
 - **Titre** : 2. Crédits liés à la structure
@@ -8691,7 +8483,6 @@ Les dépenses de fonctionnement en OPEX ont augmenté de 40 M€ en 2009. Alors 
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 219 -->
 
 - Divers Cela recouvre, d’une part des frais et commissions liés à des mouvements de crédits bancaires, et d’autre part des frais de mise à disposition de personnel.
 
@@ -8744,7 +8535,6 @@ Nota : la consommation constatée (92,58 M€) inclut 2,57 M€ de dépenses de 
 Les surcoûts OPEX sont détaillés, par armée ou service et type de dépense, dans les tableaux suivants.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Surcoûts OPEX « EMA » : En CP
 
@@ -8804,7 +8594,6 @@ Les surcoûts OPEX sont détaillés, par armée ou service et type de dépense, 
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 221 -->
 
 - Surcoûts OPEX SSA : En CP
 
@@ -8864,7 +8653,6 @@ AU TITRE DE L’EXERCICE ANTERIEUR A 2009
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p222-t149 pages=222 -->
 - **Titre** : AU TITRE DE L’EXERCICE 2009
@@ -8926,7 +8714,6 @@ PLF (a) PLR (b)
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2009 Préparation et emploi des forces OPÉRATEURS Programme n° 178 223 -->
 
 ## OPÉRATEURS
 
@@ -8964,7 +8751,6 @@ Avertissement
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévu en LFI 2009.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Préparation et emploi des forces Programme n° 178 OPÉRATEURS PLR 2009 -->
 
 ###### EMPLOIS DES OPÉRATEURS
 
@@ -8982,7 +8768,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 178 Préparation et emploi des forces 225 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9083,7 +8868,6 @@ GENDARMERIE NATIONALE
 GENDARMERIE NATIONALE
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Préparation et emploi des forces Programme n° 178 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p226-t171 pages=226 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -9134,7 +8918,6 @@ Le programme "Préparation et emploi des forces" comprend cinq actions de politi
 - 16 % sur l’action ''Préparation des forces navales'' ;
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 178 Préparation et emploi des forces 227 -->
 
 - 16 % sur l’action ''Préparation des forces aériennes''. La sous action ''fonction pétrolière'', qui correspond au Service des essences des armées (SEA) et relève de l'EMA, est également traitée en sous action de soutien ; ses crédits sont ventilés entre les trois actions de préparation de forces et le programme "Gendarmerie nationale" au prorata de leurs volumes de produits pétroliers consommés constatés par le SEA :
 
@@ -9184,7 +8967,6 @@ Le programme "Préparation et emploi des forces" comprend cinq actions de politi
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Préparation et emploi des forces Programme n° 178 ANALYSE DES COÛTS PLR 2009 -->
 
 Modalités de déversement
 
@@ -9195,7 +8977,6 @@ Toutes les actions de politique publique bénéficient des services du programme
 Les déversements externes prévus au titre de la LFI 2009 s’élevaient à 2 006 675 949 € contre 2 594 479 567 € au titre de l'exécution. Cet écart de 587 803 618 € par rapport aux prévisions représente 29,29 %. Cet écart s'explique, notamment, par le changement des modalités de déversement de la sous action "soutien des forces par les bases de défense" qui a étendu le périmètre aux programmes "Environnement et prospective de la politique de défense" et "Liens entre la nation et son armée". Puis, par des dépenses constatées pour la sous action "soutien autres programmes" qui ont été déversées sur le programme "Environnement et prospective de la politique de défense". Ces événements n'ont pas été prévus en LFI.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 178 Préparation et emploi des forces 229 -->
 
 ###### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -9237,7 +9018,6 @@ L'écart d'environ 4,7 Mds d'euros entre les coûts complets et la dépense exé
 # PROGRAMME 212
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2009 Soutien de la politique de la défense Programme n° 212 231 -->
 
 ###### PROGRAMME 212
 
@@ -9256,7 +9036,6 @@ L'écart d'environ 4,7 Mds d'euros entre les coûts complets et la dépense exé
 <!-- /sommaire -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de la défense Programme n° 212 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -9277,7 +9056,6 @@ La rationalisation de l’administration et la mutualisation des soutiens ont é
 Sous l’autorité du SGA, la direction des ressources humaines du ministère de la défense pilote la manœuvre des ressources humaines destinée à conduire la déflation d'effectifs en optimisant l'emploi des dispositifs d'accompagnement, tout en veillant à préserver la qualité de la ressource humaine et la capacité opérationnelle des armées. Des travaux sont également engagés pour parvenir, à terme, d’une part à l’harmonisation entre armées et entre personnels civils et militaires des droits et des processus dans le domaine des ressources humaines et d’autre part, à l’instauration d’un système d’information ressources humaines ministériel unique. Le SGA prend également en compte, sous la responsabilité de la direction de la mémoire, du patrimoine et des archives (DMPA) et en lien avec le SID, les modifications profondes du parc immobilier résultant de la réforme du stationnement des forces. Il veille à l'adéquation permanente de ce parc avec les besoins du ministère en cédant les emprises devenues inutiles, en adaptant ou densifiant celles dont la destination est modifiée ou accrue, en assurant la cohérence et le suivi des questions domaniales et en pilotant la politique de logement. L’ampleur des restructurations a nécessité de mettre en place des accompagnements adaptés afin de faciliter la transition des territoires vers de nouvelles dynamiques économiques et de contribuer à la reconversion des emprises devenues inutiles aux armées. C’est la mission dévolue à la délégation aux restructurations au sein du SGA.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 212 Soutien de la politique de la défense 233 -->
 
 La fonction financière est également un axe structurant de réforme. Le déploiement du système d’information financier interministériel Chorus au 1er janvier 2010 doit permettre de répondre à moyen terme aux objectifs fixés en termes de performance budgétaire, de qualité comptable et d’efficience de l’organisation financière. L’enjeu pour le ministère est de renforcer sa capacité à instruire les choix budgétaires et financiers aux différents horizons temporels, en veillant à leur cohérence avec les choix de la programmation militaire. Le pilotage du domaine des systèmes d’information et de communication (SIC) est également renforcé sous l’autorité de la direction générale des systèmes d’information et de communication qui anime, au sein du comité exécutif des SIC, la stratégie globale de la transformation de la fonction. Le SGA contribue à cette évolution et conserve un rôle de mise en cohérence sur le périmètre des systèmes d’information d’administration et de gestion. Enfin, la mission achats, rattachée au SGA, a engagé une action ambitieuse en matière d’achats en coordination avec le nouveau « service des achats de l’Etat », afin de rechercher des économies significatives dans ce domaine, sans peser sur la qualité, la sécurité ou la continuité des approvisionnements. L’ensemble de ces évolutions a impliqué l’adoption des textes d’organisation nécessaires et un accompagnement juridique sans précédent en vue de refondre la réglementation et les procédures du soutien général dans tous les domaines où l’unicité de normes peut s’appliquer. Une commission d’harmonisation juridique a été créée à cet effet.
 
@@ -9296,7 +9074,6 @@ Dans ce contexte général de changement, les axes de progrès et de performance
 - Le musée de l’armée et le musée de la marine n’ont pas atteint leurs objectifs. La dégradation des résultats (encore provisoires) pour ces deux musées s’explique essentiellement par la baisse importante du nombre de visiteurs liée au contexte économique et aux mesures de gratuité qui viennent mécaniquement réduire le niveau des ressources propres. La politique tarifaire mise en place par les musées n’a permis que d’atténuer les mauvais résultats. Le musée de l’air et de l’espace est parvenu, quant à lui, à améliorer ses résultats grâce aux recettes générées par le salon du Bourget.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de la défense Programme n° 212 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 - Pour l’ECPAD, le résultat est en baisse importante. La variation de l’indicateur est étroitement corrélée au niveau de rémunération, en forte chute en 2009, des produits financiers de l’ECPAD. Par ailleurs, les dépenses de routage ont contribué à la détérioration de l'indicateur en raison de la hausse des frais postaux. La mesure du coût d’intervention du SID montre un résultat 2009 en nette dégradation par rapport à 2008. L’exercice budgétaire 2009 a été caractérisé par un démarrage très tardif, tant dans la mise en place des crédits que dans la validation de la programmation et par une complexité accrue liée à la réimputation sur le compte d’affectation spéciale « Gestion du patrimoine immobilier de l'Etat » d’opérations déjà engagées juridiquement. Le service a globalement réussi à mandater l’ensemble des ressources qui lui ont été déléguées sur les différents programmes. Cependant, cet indicateur, qui ne permet pas d’évaluer réellement la performance du service, est abandonné au PAP 2010. En termes de projets informatiques, les objectifs de rationalisation sont atteints pour 2009. Les actions mises en œuvre depuis 2006 pour accroître la mutualisation des systèmes d’information d'administration et de gestion portent leurs fruits. D'une façon générale, sur l'année 2009, l'effort a porté sur les projets mutualisés afin d'accompagner la réforme. La maîtrise des coûts La maîtrise des coûts est mesurée pour les opérations d’infrastructure et la conduite des projets de systèmes d’information :
 
@@ -9325,7 +9102,6 @@ Les indicateurs actuels ne permettent pas de traduire et de mesurer suffisamment
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 212 Soutien de la politique de la défense 235 -->
 
 ###### OBJECTIF 5 Accroître l’autofinancement des musées
 
@@ -9340,7 +9116,6 @@ Les indicateurs actuels ne permettent pas de traduire et de mesurer suffisamment
 ###### INDICATEUR 7.1 Recettes propres des revues de la défense et des produits de communication rapportées à leur coût de fabrication
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9399,10 +9174,8 @@ Les indicateurs actuels ne permettent pas de traduire et de mesurer suffisamment
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 237 -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p238-t254 pages=238-239 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -9457,10 +9230,8 @@ Les indicateurs actuels ne permettent pas de traduire et de mesurer suffisamment
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 239 -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ###### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9506,7 +9277,6 @@ Les indicateurs actuels ne permettent pas de traduire et de mesurer suffisamment
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 241 -->
 
 <!-- tableau id=p241-t254 pages=241 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -9550,7 +9320,6 @@ Les indicateurs actuels ne permettent pas de traduire et de mesurer suffisamment
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ###### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -9574,7 +9343,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 243 -->
 
 <!-- tableau id=p243-t236 pages=243 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9617,7 +9385,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ###### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -9665,7 +9432,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 245 -->
 
 <!-- tableau id=p245-t137 pages=245 -->
 - **Titre** : ARRÊTÉ DE REPORT
@@ -9719,7 +9485,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p246-t137 pages=246 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -9740,7 +9505,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 247 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -9782,7 +9546,6 @@ Action n°09 (1,32%)
 Action n°10 (7,57%)
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de la défense Programme n° 212 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -9793,7 +9556,6 @@ Le programme « Soutien de la politique de la défense » constitue le programme
 Le responsable du programme est le secrétaire général pour l'administration. Structuration en actions et sous-actions 1. Direction et pilotage 2. Fonction de contrôle 3. Gestion centrale - Gestion centrale - Soutien des autres programmes 4. Politique immobilière - Logement familial - Crédits d'infrastructure et service d'infrastructure de la défense 5. Systèmes d’information, d'administration et de gestion 6. Accompagnement de la politique des ressources humaines - Action sociale - Autres politiques de ressources humaines 8. Promotion et valorisation du patrimoine culturel - Action culturelle et mise en valeur du patrimoine - Gestion et communication des archives historiques de la défense 9. Communication 10. Restructurations - Accompagnement social - Mise en œuvre du nouveau plan de stationnement - Accompagnement économique
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 249 -->
 
 ###### RÉCAPITULATION DES ACTIONS
 
@@ -9816,7 +9578,6 @@ ACTION n° 09 : Communication
 ACTION n° 10 : Restructurations
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9843,7 +9604,6 @@ Objectif et indicateur non conservés au PLF 2010 Cet indicateur ne représente 
 Cet objectif s'attache à mesurer la qualité des services rendus par l'administration à travers le respect des échéances portant sur la fonction juridique. Toutefois, le ministère de la défense ne maîtrise qu’une partie du processus d’élaboration des textes. Les étapes comme les délais de validation externes lui échappent. Les contraintes de priorités du gouvernement, le calendrier du Conseil d'État et les délais pris par les autres ministères peuvent avoir pour effet de retarder considérablement les validations et arbitrages sur ces textes d'application de la loi. S'agissant du taux de réalisation et de la durée moyenne : deux lois ont fait l'objet de décrets d'application en 2009, l'une relative à la réserve militaire des gendarmes dans d'autres administrations ou organismes internationaux (loi n°2008-493 du 26 mai 2008) et, l'autre relative aux emplois réservés (loi n° 2008-492 du 26 mai 2008). Seul un décret a été publié dans les délais. Le décret d'application n° 2009-629 du 5 juin 2009 relatif aux emplois réservés et au contentieux des soins gratuits est intervenu plus de six mois après la publication de la loi n° 2008-492 du 26 mai 2008. Néanmoins, la loi avait déterminé elle-même un délai plus important pour prendre les décrets d'application (date limite de production fixée au 31 décembre 2009). Ce décret a donc été produit dans le délai légal.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 251 -->
 
 Par contre, le décret du 26 octobre 2009 relatif à la réserve militaire des gendarmes dans d'autres administrations ou organismes internationaux a été publié hors délai imparti. Le transfert au ministère de l'intérieur du pouvoir de décision pour la gestion et l'administration des réservistes de la gendarmerie s'est traduit par un allongement du délai. Pour ces deux textes, le délai moyen de publication est de 15 mois. Il est supérieur à l’objectif fixé, mais en nette amélioration par rapport à 2008. S'agissant du taux d'exécution (décrets pris/décrets à prendre) : le taux d’exécution est de 93 %, 42 décrets sur 45 ayant été publiés. Au 31 décembre 2009, seules trois lois demeurent sans décret d'application :
 
@@ -9873,7 +9633,6 @@ Explications sur la construction de l'indicateur : Le périmètre de l'indicateu
 - la période de réalisation des travaux. L'indicateur mesure la moyenne pour l'ensemble de ces opérations du rapport entre le délai initial constaté lors de la livraison de l'ouvrage et le délai qui était prévu dans l'avant projet. Pour les coûts : l'indicateur mesure la moyenne pour l'ensemble de ces opérations du rapport entre le coût final constaté lors de la livraison de l'ouvrage et le coût objectif qui était prévu au moment du lancement de l'opération. Sources des données : les données de base sont collectées par la direction centrale du service d'infrastructure de la défense (DCSID) auprès de ses organismes régionaux.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ###### INDICATEUR 2.2 : Taux de vacance des logements familiaux
 
@@ -9913,7 +9672,6 @@ Indicateur non conservé au PLF 2010 Cet indicateur mesure la part des rémunér
 Pour les taux d’évolution des opérations d’infrastructure : le résultat sur le coût des opérations est en amélioration par rapport à 2008. Cela est dû à l’effort effectué pour améliorer les estimations des projets et, également en partie, par la situation économique du marché du bâtiment et travaux publics qui a globalement vu une stabilisation, puis une diminution de l’indice des coûts de construction au cours de l’année 2009.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 253 -->
 
 L’estimation financière d’un projet d’infrastructure est effectuée lors de l’établissement de l’avant projet. Elle revêt un enjeu majeur mais elle est complexe à réaliser, compte tenu de l’absence de visibilité sur l’évolution de la situation économique et budgétaire pendant la durée du projet. La validation d’une programmation des opérations et des financements associés sur trois ans devrait permettre d’améliorer la fiabilisation des estimations. Pour les délais, si le résultat est encore au-dessus de la cible, il doit être relativisé au regard du contexte de réorganisation du ministère amenant de nombreuses évolutions dans les priorités accordées aux opérations. Par ailleurs, il convient de relever que les écarts les plus importants portent sur des opérations de montants élevés (> 5 M€). Ceci est en partie lié à la complexité des procédures techniques et administratives à mettre en place lors de la défaillance d’une entreprise. La proportion d’opérations ayant un écart inférieur à 6 mois, retard pouvant être jugé comme acceptable pour ce type d’opération, est de 65 %. Sur 93 opérations entrant dans le périmètre de l’indicateur, seules 18 accusent un retard jugé sérieux (supérieur à 12 mois). Ces deux indicateurs qui permettent d’éclairer le service sur les causes des dérives des opérations vont être complétés par la mise en place d’indicateurs internes portant sur le taux de réalisation des opérations inscrites dans le plan d’engagement et par le suivi d’opérations ayant des échéances opérationnelles. Pour le taux d’intervention : le résultat 2009 est en nette dégradation par rapport à 2008. Cependant, cet indicateur ne permet pas d’évaluer réellement la performance du service. L’exercice budgétaire 2009 a été caractérisé par un démarrage très tardif, tant dans la mise en place des crédits que dans la validation de la programmation et par une complexité accrue de la gestion liée à la réimputation sur le compte d’affectation spéciale "Gestion du patrimoine immobilier de l'Etat" d’opérations déjà engagées juridiquement. Le service a globalement réussi à mandater l’ensemble des ressources qui lui ont été déléguées sur les différents programmes mais ne maîtrise pas l’enveloppe allouée aux travaux d’infrastructures. Il ne dispose donc de leviers d’action ni sur le numérateur, ni sur le dénominateur de l’indicateur. Il est par conséquent abandonné au PAP 2010. Pour le taux de vacance des logements familiaux en métropole : en fin d'année 2009, la valeur du taux de vacance des logements domaniaux en métropole s'élève à 6,82 %, soit au même niveau qu’en 2008. Ce taux se situe en deçà de la prévision 2009 actualisée (7,5 %). Ce résultat est la conséquence de la recherche d'un équilibre entre une politique d'économie (ne pas conserver dans le parc des logements inutiles) et une politique de prévision (maintenir une offre suffisante), en fonction du calendrier de la réorganisation. Le taux de vacance est calculé sur le parc utile qui exclut les logements en travaux (1,74 %), les logements en cours de déclassement (4,25 %) - Région Nord-Est, Mourmelon, Drachenbronn - et les logements "réservés" pour faciliter la réorganisation (1,27 %) - Région Nord-Est, Bitche, Douai, notamment. OBJECTIF n° 3 : Rationaliser le développement des projets informatiques
 
@@ -9928,7 +9686,6 @@ L’estimation financière d’un projet d’infrastructure est effectuée lors 
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Commentaires techniques
 
@@ -9951,7 +9708,6 @@ Cet indicateur rend compte de la maîtrise des coûts des projets. L'OSIAG perme
 L’objectif de mutualisation des projets informatiques est atteint. Le renforcement de la rationalisation des projets informatiques se poursuit de façon très active sur l'ensemble des organismes du ministère. Les projets de SIRH ont accéléré les engagements pour préparer les travaux des bases de défense et le marché d'assistance à maîtrise d'ouvrage du projet de SIRH unique a été avancé et notifié en décembre. D'autre part, pour certains projets comme SIEX (système d'information du contrôle des exportations), les marchés notifiés comprennent une tranche ferme très importante. Il doit être noté également que certains engagements ont été avancés au mois de décembre par crainte d'une ouverture de gestion délicate en raison de l'arrivée de Chorus en janvier. L'année 2010 devrait donc être moins active. Malgré l'accélération, les engagements sur les systèmes d'information ont tous fait l'objet d'une présentation devant le GTEP (groupe de travail spécialisé dans l'examen des projets), respectant le processus de gouvernance. D'une façon générale, sur l'année 2009, l'effort a été porté sur les projets mutualisés afin d'accompagner la réforme globale du ministère ; une partie importante de ces actions n'avait pas été anticipée lors de la rédaction du PAP mi-2008. On peut remarquer que le nombre total de projets financés sur le BOP SIAG a diminué de 23 % (passant de 101 en 2008 à 78 en 2009), alors que le nombre de projets mutualisés a légèrement augmenté (29 contre 25 en 2008). Par contre, l’objectif de maîtrise des coûts n’est pas atteint. La dégradation du résultat s’explique essentiellement par le dépassement de coûts sur le projet Alliance. Sur un total de 16 projets terminés dans l'année pour un montant total de 28,42 M€, le projet Alliance, dans sa première étape, porte à lui seul un dépassement de 2,5 M€, correspondant d'une part à une commande supplémentaire vers l'industriel pour compenser la faiblesse de l'armement du centre de compétence de la DRH-MD (0,81 M€) et d'autre part au règlement du contentieux avec l'industriel suite au retard de mise en production, l'administration prenant à sa charge les surcoûts dus à ses propres retards (1,69 M€). Le projet de remplacement de la messagerie du SGA a également connu un dépassement mais qui reste dans la norme (18 k€ sur un total de 1,035 M€).
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 255 -->
 
 ###### OBJECTIF n° 4 : Assurer la mise en oeuvre de l’action sociale dans les meilleurs délais et au meilleur coût
 
@@ -9981,7 +9737,6 @@ La sous-direction de l’action sociale mobilise l’ensemble des directions, en
 - les secours aux ressortissants : délivrés en commission (en principe, les réunions ont lieu toutes les trois semaines), ils représentent la majorité des secours accordés. 72 % des 8 746 secours payés ont été délivrés en moins de 21 jours, soit + 6 points par rapport à 2008 (7 M€ y ont été consacrés) ;
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 - les secours exceptionnels : ils représentent 10 % du total des prestations délivrées, pour un montant de 0,97 M€.
 
@@ -10020,7 +9775,6 @@ La DMPA assure la synthèse des comptes de résultat de chacun des trois musées
 - pour le musée de l’air et de l’espace : 51 % en 2007 et 43 % en 2008.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 257 -->
 
 Le ratio "d'autofinancement" est calculé en rapportant l'ensemble des recettes propres (ventes de produits dérivés, recettes de la billetterie et des locations d'espaces) au coût de fonctionnement. Les pourcentages exprimés sont fortement tributaires des variations à la hausse ou à la baisse de la part des recettes mais aussi d'une progression ou non, des dépenses générées par les travaux de modernisation des espaces muséographiques et par l'organisation d'expositions temporaires. Sources des données : ordonnateur (musée national de la marine et musée de l'air et de l'espace), comptable (musée de l'armée). ANALYSE DES RÉSULTATS
 
@@ -10041,7 +9795,6 @@ Commentaires techniques
 Cet indicateur est un outil de pilotage pour améliorer la performance en matière de qualité de service. Le Service Historique de la Défense (SHD) assure la synthèse des données. Sources des données : exploitation des réponses à un questionnaire mis à la disposition des lecteurs du SHD à Vincennes, élaboré par le SHD dans l'esprit du référentiel Marianne.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ###### ANALYSE DES RÉSULTATS
 
@@ -10070,7 +9823,6 @@ Commentaires techniques
 Il s'agit de poursuivre la démarche de réduction globale des coûts de fabrication des différents vecteurs de communication (revues, produits spécifiques) et d'accroître la part des recettes publicitaires. L'indicateur présenté précise, en pourcentage, le montant des recettes par rapport au coût de fabrication des produits (subvention de fonctionnement de l'ECPAD incluse). L’ambition est au minimum de maintenir un taux de couverture de 60 %. Sources des données : DICoD et ECPAD. Pour 2009 les résultats sont encore provisoires. Ils ne deviendront définitifs qu'après validation des comptes courant mars 2010. Explications sur la construction de l’indicateur : cet indicateur est constitué à partir d'éléments chiffrés connus de la DICoD (principalement les coûts de fabrication et d'expédition des revues de la défense) et de l'ECPAD (coût de fabrication des produits réalises par l'ECPAD et recettes obtenues pour les produits ECPAD et les revues).
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 259 -->
 
 ###### ANALYSE DES RÉSULTATS
 
@@ -10087,7 +9839,6 @@ Cette variation très forte de l'indicateur rend toute son acuité aux conclusio
 Pour 2010, le niveau la trésorerie de l'ECPAD devant se stabiliser, ainsi que la faiblesse relative de sa rémunération, il n'est pas anticipé de très forte augmentation des produits financiers. Dès lors, un taux de 50 % de l'indicateur semble plus réaliste, en raison du renouvellement des marchés d'édition et de routage qui devrait permettre de contenir le prix des revues.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -10144,7 +9895,6 @@ Pour 2010, le niveau la trésorerie de l'ECPAD devant se stabiliser, ainsi que l
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 261 -->
 
 <!-- tableau id=p261-t303 pages=261 -->
 - **Titre** : (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
@@ -10175,7 +9925,6 @@ Pour 2010, le niveau la trésorerie de l'ECPAD devant se stabiliser, ainsi que l
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p262-t137 pages=262 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -10221,7 +9970,6 @@ Les données présentées relatives à la réalisation des effectifs sont issues
 -2 ETPT comme contribution à la mise en place des délégués des préfets dans les quartiers sensibles,
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 263 -->
 
 +48 ETPT au titre du transfert de la gendarmerie de la sécurité des armements nucléaires en provenance du programme 152, -1 ETPT vers l'IHEDN, +1 ETPT au titre de l'action sociale en provenance du programme 146.
 
@@ -10269,7 +10017,6 @@ Les écarts entre les prévisions du PAP et la réalisation du RAP s'expliquent 
 (1) Pour le personnel civil, les sorties définitives autres que les départs en retraites correspondent aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat, aux fins de détachement d’agents d’un autre ministère et aux départs du ministère à la suite de la réussite à un concours hors Défense. Pour le personnel militaire, les sorties définitives autres que les départs en retraite correspondent généralement aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat et aux départs intervenant en application des dispositions de l’article L4139-2 du code de la Défense. (2) Pour le personnel civil, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés et en congés de fin d’activité, ainsi que les transferts entre les programmes et les promotions inter-catégorielles. Pour le personnel militaire, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés, aux mobilités entre programmes du ministère, aux transferts entre les programmes et, surtout, à des recrutements internes, notamment d’officiers parmi les sous-officiers. (3) Pour le personnel militaire, il convient de comptabiliser les départs en retraite à jouissance immédiate. Les sorties définitives de civils sont deux fois plus importantes que celles de militaires, conformément à la prévision établie en PAP.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p264-t144 pages=264 -->
 - **Titre** : 2 – Réalisation d’entrées en 2009
@@ -10315,7 +10062,6 @@ Les écarts entre les prévisions du PAP et la réalisation du RAP s'expliquent 
 Les coûts moyens présentés ci-dessus sont issus des données de la gestion 2009 et reflètent l’exécution de la masse salariale. Ils différent des coûts affichés en PAP 2009 en raison du mode de construction de ces derniers, qui étaient issus de l’exécution 2007 et revalorisés de 1,6 % au titre de 2008 et 2009. Les coûts moyens du PAP intégraient également des dépenses de masse salariale non liées à l’activité (dépenses dites « hors socle », présentées en fin de JPE du titre 2).
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 265 -->
 
 <!-- tableau id=p265-t131 pages=265 -->
 - **Titre** : 2– Coûts moyens annuels des entrants et des sortants 2009
@@ -10376,7 +10122,6 @@ Les données ventilées ci-dessus sont les effectifs présents au 31 décembre 2
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p266-t248 pages=266 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -10431,7 +10176,6 @@ Les données ventilées ci-dessus sont les effectifs présents au 31 décembre 2
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 267 -->
 
 <!-- tableau id=p267-t162 pages=267 -->
 - **Titre** : MESURES GÉNÉRALES
@@ -10469,7 +10213,6 @@ Personnel civil : En 2009, la part consacrée à la requalification du personnel
 La revalorisation des indemnités du personnel civil du ministère de la défense représente pour l’année 2009 un effort budgétaire de près de 14,20 M€, pour une exécution de 1,96 M€ pour le programme 212. Il s’agit pour l’essentiel des mesures suivantes : rattrapage indemnitaire de la filière technique par rapport à la filière administrative pour 2,20 M€, prime de fonctions et de résultats (PFR) pour 1,07 M€, réduction de l’écart indemnitaire des services territoriaux de la défense par rapport à l’administration centrale pour 6,92 M€ et revalorisation de la masse salariale des ingénieurs et des techniciens cadres technico-commerciaux (ICT- TCT) pour 1,50 M€.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p268-t188 pages=268 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -10515,7 +10258,6 @@ Les crédits destinés au financement des mesures d'accompagnement du personnel 
 Il s’agit de dépenses qui, n’étant pas directement liées aux effectifs en activité, n’ont pas lieu d’être intégrées dans les coûts moyens. C’est ainsi le cas des rémunérations des effectifs non pris en compte dans le PEA (réservistes par exemple), d’activités annexes (indemnités de jury), de dispositions particulières (allocations « handicap », etc.).
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 269 -->
 
 Pour le programme 212 « Soutien de la politique de la défense », elles s’élèvent à 190,61 M€ pour 2009. Les cotisations et contributions sociales (catégorie 22 hors pensions) afférentes à certains de ces postes de dépenses (réserve opérationnelle et non activité) ont été estimées par ailleurs à 0,02 M€. Par ailleurs les cotisations sociales pensions au titre de l’amiante s’élèvent à 33,21 M€ (cotisations employeur FSPOEIE principalement, auxquelles viennent se rajouter des cotisations salariales prises en charge par l’employeur en application de la réglementation)
 
@@ -10581,7 +10323,6 @@ Pour le programme 212 « Soutien de la politique de la défense », elles s’é
 Les prévisions sont très inférieures à l’exécution sur deux postes de dépenses : les allocations pour perte d’emploi et les allocations de cessation anticipée d’activité amiante, ces dernières étant positionnées dans la rubrique « Autres ».
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### PARTICIPATION À LA MISE EN ŒUVRE DU PLAN DE RELANCE DE L’ÉCONOMIE
 
@@ -10625,7 +10366,6 @@ Les crédits hors avances sur marchés publics ont été transférés du program
 - Dépollution de sites à céder (7 M€ AE) et rénovations énergétiques (11 M€ AE). Les travaux de dépollution préalables ont porté sur des sites qui seront cédés rapidement (notamment aux collectivités, en vue de réaliser des logements sociaux) et dont les dossiers étaient d’ores et déjà prêts (dépollution d’emprise à Compiègne, des atolls du Pacifique, etc.). Ces chantiers de dépollution génèrent une activité directe mais permettront aussi, par les projets qu’ils libèrent, de créer des emplois après cession.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 271 -->
 
 Le plan ministériel de rénovation énergétique s’est traduit par la pose de compteurs de consommation d’électricité, de chauffage et d’eau sur les bâtiments de plus de 1 000 m² ; ces compteurs permettront de mener une véritable politique d’économie d’énergie. Par ailleurs, l’achat et la pose de ces compteurs mobilisent principalement l’activité de PME et contribue à la sauvegarde de l’emploi dans ce secteur.
 
@@ -10662,7 +10402,6 @@ Au cours de l’exécution 2009, les recettes exceptionnelles se sont révélée
 Les crédits de la nouvelle action 10 « Restructurations » ont connu une exécution contrastée. Les crédits liés à la  mise en œuvre du nouveau plan de stationnement (sous-action 02) ont connu une consommation en crédits de paiement supérieure de 377 % à la dotation de la loi de finances initiale (LFI) .Cette surconsommation s’explique par les nouvelles conditions de versement des avances sur marchés, dont le taux a été porté à 20 % du montant de l'engagement à la suite de la circulaire du Premier ministre en date du 19 décembre 2008 relative au plan de relance de l'économie. En revanche, les crédits de l'accompagnement social (sous-action 01) ont connu un taux d'exécution très faible. En effet, les opérations de restructurations n'ont effectivement débuté qu'en juillet 2009, entraînant une mise en œuvre progressive du dispositif d'accompagnement.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 En complément de la loi de finances de l'année (766,27 M€), la ressource CP hors titre 2 a été augmentée par :
 
@@ -10699,7 +10438,6 @@ Le projet est conçu pour accueillir, dès la rentrée de septembre 2012, enviro
 - un bâtiment école (surface utile : 20 370 m2), pour l’enseignement, l’administration et l’activité de recherche actuellement sur le site parisien (3 laboratoires) ;
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 273 -->
 
 - cinq bâtiments « logements pour élèves » d’une surface utile de 10 400 m2, offrant 430 logements attribués en priorité aux élèves de l’ENSTA ParisTech (dont 22 équipés pour accueillir des personnes à mobilité réduite) ;
 
@@ -10752,7 +10490,6 @@ L'évolution affectant l'estimation du coût du projet ENSTA résulte de la prov
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### AUTRES GRANDS PROJETS
 
@@ -10800,7 +10537,6 @@ Ce projet a pour objet de définir le contenu et l'organisation des modalités d
 L’acquisition des véhicules du parc des services extérieurs donne lieu à remboursement par les armées et services du ministère de la défense.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 275 -->
 
 ###### Mise en œuvre de marchés multiservices de soutien en moyens généraux et en infrastructure relatifs à deux emprises : les deux premiers contrats concernent les sites de Saint Thomas d’Aquin (Hôtel de l’artillerie) à Paris et le Fort de Vanves à Malakoff
 
@@ -10828,7 +10564,6 @@ Le montant brut payé par le programme 212 en 2009 s’est élevé à 2,13 M€ 
 Une nouvelle convention UGAP, qui court de décembre 2009 à mai 2010, a été engagée en 2009, pour un montant de 0,97 M€ ; elle n’a engendré aucune consommation de CP en 2009, et devrait intégralement être payée en 2010.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -10903,7 +10638,6 @@ BILAN FIN 2009
 Le différentiel existant entre le reste à payer fin 2008 et la somme des paiements associés correspond aux engagements qui, devenus sans objet, ont été clôturés et ne génèreront donc pas de paiements. Une partie (environ 750M€) de ce reste à payer fin 2008 a été basculée sur le compte d’affectation spéciale « Gestion du patrimoine immobilier de l'État ».
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 277 -->
 
 <!-- tableau id=p277-t131 pages=277 -->
 - **Titre** : AU TITRE DE L’EXERCICE 2009
@@ -10926,7 +10660,6 @@ Le différentiel existant entre le reste à payer fin 2008 et la somme des paiem
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p278-t184 pages=278 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -10968,7 +10701,6 @@ Le différentiel existant entre le reste à payer fin 2008 et la somme des paiem
 Le solde des engagements non couverts par des paiements au 31/12/2009 est détaillé dans l’échéancier qui précède et par action dans la partie « justification par action ». Pour le programme 212, l’échéancier qui précède prend également en compte les paiements réalisés sur le CAS « Gestion du patrimoine immobilier de l’Etat » au titre des engagements antérieurs à 2009 et basculés en 2009 depuis le programme 212.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 279 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -11011,7 +10743,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2009 est détai
 Télécommunications et transmissions : Les crédits de l’action 1 ne couvrent qu’une partie des dépenses de télécommunication des cabinets et organismes rattachés (une part de la téléphonie mobile). Le reste de ces dépenses est supporté par l'armée de terre (action 2 du programme 178). La sous-consommation s’explique notamment par le recours plus systématique au réseau de téléphonie fixe interne au ministère (réseau PNIA).
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Entretien, maintenance, formation et prestations de service : Il s’agit de prestations de service d’ordre technique effectuées au profit des cabinets et des organismes rattachés (maintenance légère de machines et achat de produits d’entretien liés à ces machines). Si la dotation de cette rubrique a été surévaluée dans le PAP 2009, la consommation reste proche de son niveau de 2008. Aussi l'enveloppe attribuée à cette catégorie de coûts sera-t-elle ajustée dans le PAP 2011. Transport et déplacement du personnel : Les principales dépenses de cette sous-catégorie concernent les déplacements à l’étranger et en outre-mer. En 2009, 1 551 missions en métropole et 1 068 missions à l’étranger ou en outre-mer ont été réalisées, soit environ une centaine de plus que ce qui avait été anticipé en construction budgétaire, ce qui explique l’écart entre la dotation et la consommation sur ce poste. 2. Crédits liés à la structure
 
@@ -11038,7 +10769,6 @@ La spécificité des organismes relevant de l'action 1 ne permet pas d'évaluer 
 Relations publiques : L’écart constaté entre la dotation initiale et la consommation effective est principalement lié à la prise en compte, sur cette ligne, de dépenses de blanchisserie consécutives à des frais de réceptions (nettoyage de linge de maison, etc.) qui, dans le PAP, avaient été inscrites au niveau de l’action 3, dans la sous-catégorie de coûts « Autres dépenses liées à l’entretien du personnel » (nettoyage des voilages, rideaux, nappes, etc.), à hauteur de 0,1 M€. Publication et impression / Documentation : Les contenus respectifs de ces deux sous-catégories de coûts étant très proches en exécution, l'ensemble des dépenses correspondantes ont été imputées sur le poste « Documentation ».
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 281 -->
 
 ###### 4. Crédits spécifiques
 
@@ -11091,7 +10821,6 @@ L’écart constaté entre la consommation et la prévision LFI correspond à de
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
 
@@ -11150,7 +10879,6 @@ BILAN FIN 2009
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 283 -->
 
 <!-- tableau id=p283-t130 pages=283 -->
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -11198,7 +10926,6 @@ L'action 2 comprend les dépenses destinées au soutien du contrôle général d
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Formation et instruction : Les formations financées par les crédits de l'action 2 concernent les contrôleurs des armées. Celles des autres personnels sont financées sur l'action 6 pour les civils et par leur armée d'appartenance pour les militaires. Cependant, pour la première fois lors de la gestion 2009, les formations des agents exerçant les fonctions d’inspecteurs du travail et d’inspecteurs des installations classées ont également été prises en charge par le CGA et imputées sur cette sous-catégorie de coûts. Transport et déplacement du personnel : En 2009, conformément aux prévisions, 960 missions ont été réalisées, dont une soixantaine en outre-mer ou à l’étranger. 2. Crédits liés à la structure
 
@@ -11227,7 +10954,6 @@ Formation et instruction : Les formations financées par les crédits de l'actio
 Relations publiques : La consommation en matière de relations publiques, inférieure à l’enveloppe prévue dans le PAP, est semblable à celle de 2008. La dotation 2009, à l’image de celle de 2008, a donc été surévaluée, ce qui sera corrigé à l’avenir. Publications et impressions / documentation : En exécution, les contenus respectifs des sous-catégories de coûts « Publications et impressions » et « Documentation » sont très proches. La prévision et la consommation correspondantes doivent donc être considérées de manière agrégée. A ce niveau, on constate une réalisation légèrement supérieure à la prévision, qui s’explique par l’acquisition de documentation de plus en plus onéreuse.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 285 -->
 
 <!-- tableau id=p285-t134 pages=285 -->
 - **Titre** : 4. Crédits spécifiques
@@ -11286,7 +11012,6 @@ BILAN FIN 2009
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p286-t116 pages=286 -->
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -11326,7 +11051,6 @@ En complément de la loi de finances de l’année (220,31 M€), la ressource C
 - des annulations : - 2,1 M€. Ces mouvements portent la ressource disponible de l’action à un total de 219,85 M€, relevant intégralement de l’agrégat « Hors équipement ». Le périmètre de soutien de l’administration centrale sur l’action 3 est plus large que celui des effectifs rémunérés sur cette action. Elle comprend en effet les crédits destinés au soutien des directions d'administration centrale du ministère, y compris le secrétariat général pour l'administration (SGA), la délégation aux affaires stratégiques (DAS), l'état-major des armées (EMA), l'état-major de l'armée de terre (EMAT), l'état-major de l'armée de l'air (EMAA), l'état-major de la marine (EMM) et la direction générale de l'armement (DGA). Par ailleurs, y sont inclus les crédits de paiement destinés au financement de la tranche annuelle des marchés d'externalisation des véhicules du ministère ainsi que l'ensemble des crédits de contentieux du ministère. Enfin, les crédits de cette action comprennent la subvention pour charges de service public à l’établissement public administratif du service hydrographique et océanographique de la marine (SHOM), instauré par décret du 11 mai 2007, dont la tutelle a été confiée au secrétaire général pour l’administration.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 287 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -11353,7 +11077,6 @@ En complément de la loi de finances de l’année (220,31 M€), la ressource C
 Autres dépenses liées à l’entretien du personnel : Cette ligne couvre notamment des remboursements effectués au profit de Pôle Emploi, en contrepartie de prestations réalisées pour l’agence de reconversion de la défense (Défense Mobilité), qui n’avaient pas été pris en compte en construction budgétaire 2009. A l’inverse, la prévision comprenait des crédits destinés à couvrir le blanchissage à l’Hôtel de Brienne (0,1 M€) qui, en exécution, ont finalement été imputés sur l’action 1. Télécommunications et transmissions : L’écart entre dotation initiale et consommation s’explique par la rationalisation des moyens de télécommunications (recours plus systématique au réseau de téléphonie fixe interne au ministère ; meilleure définition et prise en compte des besoins réels des abonnés). Achat et location de matériel informatique, de consommables et de fournitures générales : L’écart entre dotation initiale et consommation constaté au niveau de ce poste de dépenses s’explique globalement par l’imputation sur la sous-catégorie de coûts « Achat et location de matériel informatique, de consommables et de fournitures générales », de dépenses relatives à la location/maintenance de photocopieurs (environ 1,21 M€), qui étaient rattachées, dans le PAP, à la sous-catégorie de coûts « Achat, location et entretien des matériels » de l’action 3, pour 1,15 M€ environ. Transport et déplacement du personnel : En 2009, 17 576 missions ont été réalisées en métropole, et 307 à l’étranger ou outre-mer. L’écart s’explique notamment par la réalisation de missions liées aux réorganisations et restructurations concernant le ministère de la défense.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p288-t134 pages=288 -->
 - **Titre** : 2. Crédits liés à la structure
@@ -11387,7 +11110,6 @@ FOD : Il s’agit exclusivement d’achats de fuel. La prévision a été surév
 Autres dépenses de carburant : Ces dépenses sont destinées aux véhicules du centre automobile de la Défense (CAD). Elles recouvrent les remboursements, au profit du service des essences des armées (SEA), des ponctions de carburants (essences et gasoil) effectuées dans les stations du titulaire du marché en la matière. L’écart s’explique par la tendance à une baisse de la consommation de carburants, liée à la diminution de la flotte de véhicules, plus importante que ce qui avait été anticipé dans le PAP.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 289 -->
 
 Transport de matériel : Ce poste concerne les déménagements d’organismes ou de matériels spécifiques (coffres-forts) relevant de l’administration centrale. En 2009, les déménagements planifiés ont concerné notamment les déménagements de certains bureaux de Balard sur le site d’Arcueil. L’écart constaté s’explique par la réalisation de déménagements non programmés initialement. Achat, location et entretien des matériels de transport : Cette sous-catégorie de coûts concerne principalement les paiements du marché d'externalisation des véhicules légers de la gamme commerciale ainsi que des dépenses relatives à de l’entretien des véhicules de fonction. Le montant de la LFI a été diminué de 2,92 M€ en CP par rapport au montant inscrit dans le PAP 2009 à la suite d’un amendement, si bien que la dotation n’a pas suffi à couvrir l’intégralité de la dépense. Frais de communication, documentation et relations publiques : En matière de « frais de communication, documentation et relations publiques », un amendement de 0,88 M€ est venu diminuer la dotation du PAP, ce qui explique en partie la surconsommation constatée.
 
@@ -11400,7 +11122,6 @@ Transport de matériel : Ce poste concerne les déménagements d’organismes ou
 - Documentation : Cette sous-catégorie de coûts a supporté l’amendement de la LFI à hauteur de 0,2 M€. Hors amendement, l’écart entre dotation et prévision n’est plus que de 0,14 M€, et s’explique par un besoin croissant de documentation en liaison avec les réorganisations et restructurations en cours pilotées par l’administration. Achat, location et entretien des matériels : Alors que, dans le PAP, les dépenses relatives à l’acquisition de mobilier de bureau (pour 0,85 M€), à l’entretien du mobilier national (pour 0 ,3 M€), à l’outillage, aux matériels d’ateliers (pour 0,25 M€) et à divers petits équipements avaient été inscrites, dans la même sous-catégorie de coûts, en catégorie 51, elles ont été exécutées sur la catégorie 31. Ce changement d’imputation en gestion explique pour l’essentiel l’écart constaté, et compense l’absence des dépenses relatives à la location/maintenance de photocopieurs (pour 1,15 M€), initialement budgétées sur ce poste et qui ont quant à elles été exécutées sur la sous-catégorie de coûts « Achat et location de matériel informatique, de consommables et de fournitures générales ».
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p290-t186 pages=290 -->
 - **Titre** : Les dépenses de mobilier se sont élevées à environ 1,3 M€, celles de matériels d’atelier à environ 0,36 M€. 4. Crédits spécifiques
@@ -11428,7 +11149,6 @@ Etudes : Les principales études financées sur cette catégorie de coûts conce
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 291 -->
 
 Cette subvention est destinée au service hydrographique et océanographique de la marine (SHOM). Le montant versé en 2009 n’a pas été alimenté par la réserve de précaution, qui a été annulée ; en revanche, sa couverture a été partiellement assurée, pour un montant équivalent (1 M€), par une dotation complémentaire destinée à permettre au SHOM de faire face à de nouvelles charges en matière d’infrastructure (charges d'entretien du propriétaire du site de Bergot). Une mesure de transfert relative à ce besoin nouveau a été inscrite dans le PAP 2010. En outre, le PAP 2009 prévoyait, à tort, le versement de crédits relatifs à la réalisation d’études à partir de la subvention « investissement » alors que celui-ci a été réalisé à partir de la subvention « fonctionnement », d’où des écarts symétriques au niveau de ces deux lignes.
 
@@ -11456,7 +11176,6 @@ Cette subvention est destinée au service hydrographique et océanographique de 
 Achats, location et entretien des matériels : La sous-consommation sur cette sous-catégorie de coût s’explique principalement par l’exécution de dépenses en catégorie 31 alors que les crédits avaient été inscrits dans le PAP en catégorie 51. Il s’agit par exemple de dépenses relatives au mobilier. Le reste de l’écart correspond à la non réalisation d’acquisitions prévues, relatives notamment à des matériels audiovisuels ou d’impression. Déplacements et transports - Achat, location et entretien des matériels de transport (achat véhicules de fonction) : Cette sous-catégorie de coûts correspond principalement aux dépenses liées à l’acquisition de véhicules de fonction pour l’administration centrale. Concernant le parc des services extérieurs, le SPAC effectue l’avance puis se fait rembourser en gestion. Les dépenses brutes de cette sous-catégorie s’élèvent à 3,51 M€. Les différents armées et services ont effectué des remboursements à hauteur de 1,16 M€. L’écart entre la dotation initiale et la consommation s’explique par le fait que l’état-major de la marine n’a pas remboursé sa quote-part pour 2008 (0,51 M€). Déplacements et  transports – Autres : Un engagement de 0,3 M€ a été réalisé pour l’achat d’un véhicule de haute sécurité. Cependant, compte tenu de la spécificité de la commande et du délai de réalisation, le paiement ne sera effectué qu’en 2010, à la livraison du véhicule.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p292-t152 pages=292 -->
 - **Titre** : À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
@@ -11497,7 +11216,6 @@ Pour les produits de cessions de biens mobiliers, l’écart s’explique par un
 À l’action 3, les dépenses d'intervention correspondent à des crédits de subvention du fonds pour les restructurations de la Défense (FRED) relatifs à des engagements passés avant le 1er janvier 2009. L’écart entre la dotation initiale et la consommation effective s’explique par le fait que le reste à payer sur les engagements passés avant le 1er janvier 2009 est difficilement évaluable et ne peut donner lieu à une prévision de paiement annuelle exacte. En effet, ce reste à payer donne régulièrement lieu à des ajustements à la baisse du fait de retraits d’engagements réalisés par les préfectures. En outre, un certain nombre de bénéficiaires dont le dossier a été accepté ne sollicitent in fine jamais leurs subventions.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 293 -->
 
 ###### COÛTS SYNTHÉTIQUES
 
@@ -11544,7 +11262,6 @@ Pour les produits de cessions de biens mobiliers, l’écart s’explique par un
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -11584,7 +11301,6 @@ Il était prévu, lors de l'élaboration du projet de loi de finances pour 2009,
 - les opérations de la LPM programmées sur l'année 2009 ont été engagées sur le programme 212, qui a bénéficié d'un décret d'avance à hauteur de 105 M€ de crédits de paiement, tandis que le paiement des dépenses relatives aux opérations de la LPM engagées antérieurement à 2009 demeurait assuré par le CAS « Gestion du patrimoine immobilier de l’État » ;
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 295 -->
 
 - le CAS « Gestion du patrimoine immobilier de l’État » a été abondé à hauteur de 136 M€ par des crédits budgétaires. L'abondement du CAS « Gestion du patrimoine immobilier de l’État » et du programme 212 a été permis par un redéploiement de crédits depuis les programmes 146 et 178. Une soulte exceptionnelle en provenance de la SNI, à hauteur de 221 M€, a également permis de redoter le CAS « Gestion du patrimoine immobilier de l’État ».
 
@@ -11615,7 +11331,6 @@ La sous-action 41 regroupe les crédits consacrés à la politique de logement f
 Il était initialement envisagé de financer les besoins en AE et CP 2009 à partir de ressources provenant du produit de cessions immobilières rattaché au CAS « Gestion du patrimoine immobilier de l’État ». Toutefois, il a été décidé de maintenir sur le programme 212 l'ensemble des dépenses immobilières de titre 3. Ces dépenses ont donc été engagées à partir de ressources issues d'une enveloppe de 747,2 M€ d'autorisations d'engagement ouverte en LFI sur le programme 212. Les besoins en CP correspondant à ces engagements ainsi qu'aux engagements antérieurs à 2009 (charges à payer de décembre 2008 pour l'essentiel) ont été couverts par les reports de crédits de paiement des programmes 212 et 146.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -11656,7 +11371,6 @@ Outre la LFI, l’exécution du budget 2009 a été marquée par :
 - 0,03 M€ (CP) de transferts de crédits vers le titre 5 en provenance du programme 212.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 297 -->
 
 <!-- tableau id=p297-t113 pages=297 -->
 | Catégorie de coûts | Sous-catégorie de coûts | AE › Prévision LFI | AE › Consom-mation | AE › Ecart Consommation / Prévision LFI | CP › Prévision LFI | CP › Consom-mation | CP › Ecart Consommation / Prévision LFI | CP › Volume | CP › Unité d'œuvre | CP › Ratio |
@@ -11675,7 +11389,6 @@ Outre la LFI, l’exécution du budget 2009 a été marquée par :
 En matière de crédits liés à l'homme, l’écart entre la prévision LFI et la consommation a été ramené à 6 % en 2009, contre 13 % en gestion 2008. Par ailleurs, les organismes de la direction centrale du SID (DCSID) ont réalisé des économies en optimisant l’emploi de leurs moyens, notamment l'utilisation du réseau PNIA (réseau téléphonique propre au ministère de la défense), et en renégociant les contrats en cours, principalement ceux dédiés à la location et la maintenance des matériels de reprographie. Formation et instruction : Cet écart s’explique notamment par un nombre d'agents formés moins important que prévu et par l’annulation de certaines formations. Cette situation est en partie liée à la mise en oeuvre des restructurations, qui a conduit certains agents à annuler leur participation. Des délais contraints n’ont pas toujours permis de leur trouver des remplaçants. Habillement : Les dépenses relatives à l'habillement, en hausse de 30 % par rapport à 2008, sont toutefois restées en deçà des prévisions grâce à des mesures d'économies et une concentration sur les objectifs d’une priorité élevée en cours de gestion. Autres dépenses liées à l'entretien du personnel : La surconsommation sur ce poste résulte d'une augmentation des dépenses réalisées à des fins d'amélioration de l'hygiène et des conditions de travail, tel le nettoyage des vêtements de travail. Télécommunications et transmissions : La consommation sur cette sous-catégorie de coûts est inférieure de près de 40 % à la prévision. Une absence de facturation des communications téléphoniques en fin d’exercice (novembre et décembre 2009) et des erreurs dans la mise en œuvre des nouvelles procédures de remboursement entre corps ont empêché d’engager et payer sur la gestion 2009 un certain nombre de factures de téléphone, contribuant ainsi largement à cette sous consommation. Transport et déplacement du personnel : La consommation est supérieure à la LFI en raison d’un surcroît d’activité du service dont l’accompagnement des premières mesures du plan d’accompagnement des restructurations, …
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### 2. Crédits liés à la structure
 
@@ -11708,7 +11421,6 @@ La surconsommation sur la ligne « FOD » traduit essentiellement une imputation
 Il était initialement envisagé de financer l'essentiel des besoins en AE et CP 2009 sur le CAS immobilier. Seuls les loyers outre-mer et les loyers budgétaires devaient être pris en charge sur le programme 212. Il a toutefois été décidé de maintenir sur ce dernier l'ensemble des dépenses immobilières de titre 3. Ces dépenses ont donc été engagées à partir de ressources issues d'une enveloppe de 747,2 M€ d'autorisations d'engagement ouverte en LFI. Les besoins en CP correspondant à ces engagements ainsi qu'aux engagements antérieurs à 2009 (charges à payer de décembre 2008 pour l'essentiel) ont été couverts par les reports de crédits de paiements des programmes 212 et 146.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 299 -->
 
 ###### 3. Autres crédits liés à l'activité (ou de fonctionnement)
 
@@ -11749,7 +11461,6 @@ L'écart de -0,23 M€ entre dotation initiale et consommation provient essentie
 La sous-consommation concernant les dépenses d’action sociale provient de la diminution de la participation de la DRSID de Toulon aux frais de fonctionnement des crèches de Toulon. L'écart entre dotation et consommation en matière d'études s’explique par la réalisation d’une étude non prévue au moment du PAP et nécessitée par le projet de restructuration des directions régionales.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -11796,7 +11507,6 @@ En 2009, l’effort a porté sur le renouvellement de 12 véhicules de liaison e
 L'écart de consommation en AE sur le projet ENSTA par rapport à la prévision LFI résulte de la provision pour aléas, de la prise en compte de la provision pour hausses économiques et des impôts, taxes et redevances re-facturées à l'État en phase de conception et de construction des ouvrages (taxes d'urbanisme et redevance domaniale). Les « autres dépenses d’investissement » dont le financement était initialement prévu sur le CAS immobilier ont été financées en zone budgétaire.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 301 -->
 
 <!-- tableau id=p301-t151 pages=301 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
@@ -11849,7 +11559,6 @@ Sans objet 3.2 - Aspects industriels et commerciaux
 Sans objet
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### 4 - Calendrier - dates clés - échéancier commandes-livraisons
 
@@ -11915,7 +11624,6 @@ Le différentiel existant entre le reste à payer fin 2008 et la somme des paiem
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 303 -->
 
 <!-- tableau id=p303-t113 pages=303 -->
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -11952,7 +11660,6 @@ Les unités opérationnelles concernées sont le 5°RHC et le DAOS à PAU (64), 
 - commandement : bâtiment de commandement des escadrilles et PC des bataillons.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### 3 - Description technique
 
@@ -11997,7 +11704,6 @@ Les principales opérations d’infrastructure (bâtiment de maintenance et de r
 L'écart enregistré entre les prévisions de consommation et la consommation constatée concerne la construction des bâtiments dédiés aux différents types de simulateurs, dont l'engagement, prévu initialement en 2009, a été reporté en 2010 afin de permettre une réception simultanée des bâtiments et des équipements. Il était envisagé de financer le besoin exprimé en 2009 sur le CAS immobilier. Toutefois, seuls les besoins en CP correspondant à des engagements antérieurs à 2009 ont été pris en charge sur le CAS Immobilier. Des mesures en gestion 2009 ont permis la couverture des besoins liés aux engagements 2009, imputés sur une enveloppe de 747,2 M€ d'autorisations d'engagement ouverte en LFI sur le 212.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 305 -->
 
 ###### 5.2 - Utilisation des crédits (Tigre et NH 90, en M€)
 
@@ -12048,7 +11754,6 @@ Construction du nouvel hôpital d'instruction des armées, avec toutes ses servi
 Disposer à l'horizon 2011 d'un hôpital d'instruction des armées moderne, répondant aux dernières normes en matière de santé publique et de sécurité des personnes, disposant d'une capacité hôtelière et technique adaptée aux missions. Disposer d'une infrastructure adaptée à l'installation de l'école du personnel paramédical des armées et accueillir sur le site d'autres entités du SSA dont la direction régionale et une partie des activités de la maison de l'Oratoire afin de rationaliser les implantations du SSA sur Toulon. 3.2 - Aspects industriels et commerciaux
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p306-t226 pages=306 -->
 - **Titre** : Maître d’ouvrage : DCSSA - Pouvoir adjudicateur : Service d'infrastructure de la défense 4 - Calendrier - dates clés - échéancier commandes-livraisons
@@ -12090,7 +11795,6 @@ L'écart entre prévision et consommation d'AE résulte des offres favorables ob
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 307 -->
 
 <!-- tableau id=p307-t133 pages=307 -->
 - **Titre** : 5.2.2 – Au titre de l’exercice 2009
@@ -12138,7 +11842,6 @@ Les infrastructures d'accueil du VBCI doivent permettre :
 - aux écoles d'assurer la formation des utilisateurs (bâtiments d’instruction et de simulation).
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
@@ -12198,7 +11901,6 @@ Il était envisagé de financer le besoin exprimé en 2009 sur le CAS immobilier
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 309 -->
 
 <!-- tableau id=p309-t113 pages=309 -->
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -12239,7 +11941,6 @@ Avec la rénovation et le renforcement de ses aires aéronautiques, la base aér
 - Maître de l’ouvrage : EMAA - Ordonnateur secondaire : DDE IA du Loiret (devenue en 2010 DDT 45) - Pouvoir adjudicateur des marchés : DCSID - Maître d’œuvre : DDE IA du Loiret (devenue en 2010 DDT 45)
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p310-t131 pages=310 -->
 - **Titre** : 4 - Calendrier - dates clés - échéancier commandes-livraisons
@@ -12301,7 +12002,6 @@ Il était envisagé de financer le besoin exprimé en 2009 sur le CAS immobilier
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 311 -->
 
 ###### NOM DU PRG : BASSIN 10 DE L’ARSENAL DE BREST - REHABILITATION
 
@@ -12344,7 +12044,6 @@ Sans objet 3.2 - Aspects industriels et commerciaux
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### 5.2 - Utilisation des crédits (en M€)
 
@@ -12401,7 +12100,6 @@ L'opération porte principalement sur :
 Cette opération s’inscrit dans le cadre plus large du regroupement des états-majors et services sur le site de Balard et permettra, à l’horizon 2012-2013, la mise à disposition de bureaux sur le site.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 313 -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
@@ -12452,7 +12150,6 @@ Les engagements 2009 correspondent aux marchés complémentaires d'études dilig
 Environ 580 M€ ont été utilisés pour réaliser l'essentiel des engagements initialement prévus sur le CAS Immobilier. Cette consommation d'AE a été autorisée par un décret d'avance en CP à hauteur de 105 M€ permettant de couvrir les avances et les premières situations comptables.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Ainsi, en sus des programmes majeurs, le responsable du programme 212 a autorisé l'engagement des opérations prioritaires des états-majors, directions et services relevant du BOP "crédits de la politique immobilière", dont l’état d’avancement ou la nature permettait une consommation d'AE dans l’année et des paiements compatibles avec l’allocation de ressources. Ces engagements répondent aux besoins :
 
@@ -12501,7 +12198,6 @@ St Dizier, 1,5 M€ à l'accueil du SAMP-T à Luxueil ;
 - la mise aux normes incendie et installations classées pour la protection de l’environnement (ICPE), au bénéfice du service historique de la défense, des bâtiments 012 et 013 du Pavillon du harnachement sur le site du Vieux fort de Vincennes, pour un montant de 5,3 M€ ;
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 315 -->
 
 - la mise en conformité incendie du BCAAM de Pau, au profit de la direction du service national, pour un montant de 5,8 M€. 31,6 M€ ont par ailleurs, été consacrés à la dissuasion (entendue hors transfert CEA) en sus des 27,7 M€ d’AE mis en place sur le CAS, ce qui permet de maintenir le niveau des ressources destinées à la FOST au niveau des besoins programmés. DÉPENSES D’INTERVENTION
 
@@ -12534,7 +12230,6 @@ L'objectif principal de ce volet du Plan de relance de l’économie était de m
 - des opérations de réhabilitation des nécropoles nationales (3 M€ d'AE). Les opérations conduites dans le cadre du plan de relance ont été financées en 2009 par des crédits transférés depuis la mission "Plan de relance de l'économie". En regard des 220 M€ d’autorisations d’engagement ouverts au titre du plan de relance de l’économie, 3,8 M€ d’AE affectées non engagées sont reportés sur 2010.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -12579,7 +12274,6 @@ Les tranches conditionnelles ou optionnelles de certains contrats mises en suspe
 Les travaux de dépollution préalable ont porté sur des sites qui seront cédés rapidement (notamment aux collectivités, en vu de réaliser des logements sociaux) et dont les dossiers étaient d’ores et déjà prêts (dépollution d’emprise à Compiègne, des atolls du Pacifique, etc.). Ces chantiers de dépollution génèrent une activité directe mais permettront aussi, par les projets qu’ils permettent, de créer des emplois après cession. Le plan ministériel de rénovation énergétique s’est traduit par la pose de compteurs de consommation d’électricité, de chauffage et d’eau sur les bâtiments de plus de 1 000 m² ; ces compteurs permettront de mener une véritable politique d’économie d’énergie. Par ailleurs, l’achat et la pose de ces compteurs mobilisent principalement l’activité de PME et contribue à la sauvegarde de l’emploi dans ce secteur.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 317 -->
 
 - Réhabilitation des nécropoles nationales (3 M€ d'AE)
 
@@ -12634,7 +12328,6 @@ Autorisations d'engagement et crédits de paiement année 2009 (en €)
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### COÛTS SYNTHÉTIQUES
 
@@ -12691,7 +12384,6 @@ Le différentiel existant entre le reste à payer fin 2008 et la somme des paiem
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 319 -->
 
 Total Prog. 212 A 04
 
@@ -12741,7 +12433,6 @@ PLF (a) PLR (b)
 Cette action regroupe les crédits destinés à l’informatique d’administration et de gestion attribués à l’ensemble des organismes du ministère. Ces crédits sont pilotés par le secrétaire général pour l’administration (SGA) afin de renforcer le pilotage des systèmes d'information d'administration et de gestion (SIAG) du ministère. La situation actuelle fait apparaître une part encore importante de systèmes d'informations qui ont été réalisés indépendamment par chaque entité du ministère et dont la maintenance se poursuit. L'objectif est de favoriser la création de systèmes d'information communs à plusieurs entités dans chaque domaine fonctionnel (finances, ressources humaines, etc.). L'instance de pilotage du ministère est la commission des SIAG, présidée par le SGA, qui est chargée entre autres responsabilités d'approuver le schéma directeur des SIAG du ministère ainsi que tous les projets de SIAG et d'approuver l'attribution des crédits.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -12775,7 +12466,6 @@ Télécommunications et transmissions : Il était initialement prévu que les pa
 Le montant total consommé en AE est supérieur au montant LFI car des AE affectées non engagées en 2008, reportées en 2009, ont été consommées en 2009. Les crédits d'investissement de l’action 5 couvrent les besoins pour la rationalisation des systèmes d'information d'administration et de gestion (SIAG) de la Défense et permettent la réalisation de près de  100 opérations en 2009 relevant d’un des 14 domaines métiers SIAG : le domaine du pilotage de la performance, le domaine des ressources humaines, le domaine des ressources financières, le domaine des ressources immobilières, le domaine « information et communication », le domaine « santé », le domaine du soutien de l’homme, le domaine « service national », le domaine « achat public et maîtrise d’ouvrage », le domaine juridique, le domaine « archives, bibliothèques, documentation et musées », le domaine « reconnaissance et réparation », le domaine « infrastructure informatique et services applicatifs communs » (IISAC). Sur la centaine d’opérations, les 10 plus importantes opérations représentent près de 80% de l'action 5 hors plan d’équipement. En 2009, le domaine « achat public et maîtrise d’ouvrage » a toutefois été divisé en deux domaines « achat public » et « maîtrise d’ouvrage », et il est apparu nécessaire de distinguer un domaine « plan d’équipement » du domaine IISAC. Le regroupement dénommé « accompagnement  RGPP » présenté en tant que tel dans le PAP 2009,  rassemblait l’ensemble des projets permettant d’optimiser les fonctions de soutien du ministère de la défense dans le cadre de la réforme globale du ministère et est essentiellement construit à partir des projets « SIRH Défense », « SILLAGE », « GTP », « FD@LIGNE » et « COMP@S » (ex SI SIMMAD). Cette dépense, pour un suivi plus cohérent, est répartie dans le RAP, dans les différents domaines métier concernés (pour exemple : NCI dans le domaine « Ressources Humaines », GTP dans le domaine « Ressources immobilières », et distinction de COMPAS dans un domaine ad hoc). Les opérations financées sur l'action 5 en 2009 correspondent : d’une part à des projets mutualisés, soit, concernant au moins trois grands organismes subordonnés du ministre, tels que la gestion des ressources humaines (projet LOUVOIS), les systèmes d'informations budgétaires et comptables, la mise en œuvre d’outils décisionnels, la gestion des ressources immobilières (projet GTP), le traitement des archives, la gestion électronique documentaire (projet ISATIS) ou la gestion des achats (projet SILLAGE) ; d’autre part à des projets spécifiques tels que la conduite des programmes d'armement (projet SIPROG), le contrôle des exportations des matériels sensibles (projet SIEX), la gestion des activités des centres d'expertise et d'essais de la DGA, l’automatisation du passage des tests lors des journées d'appel et de préparation à la défense (projet MOPATE de la JAPD ou SAGA V3), ou le système d'information logistique de la structure intégrée de maintenance des matériels aériens de défense (SI SIMMAD ou projet dénommé « COMP@S »). En outre, l'action 5 permet l’équipement en matériels et logiciels bureautiques (Plan d’équipement : 44 % de la consommation en AE de l'action en 2009) essentiellement en 2009 des services du SGA, de la direction centrale de la direction interarmées des réseaux d’infrastructure et des systèmes d’information de la défense, des organismes interarmées, et de l’armée de terre : les serveurs, imprimantes et périphériques sont acquis via le dispositif commun des achats de matériels et logiciels, GAIA 4 (groupement des achats informatiques des armées – V4) et les postes de travail sont acquis via le nouveau dispositif commun ACEMO (accord-cadre relatif à l’acquisition centralisée d’écrans et de micro-ordinateurs).
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 321 -->
 
 ###### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
@@ -12804,7 +12494,6 @@ Le montant total consommé en AE est supérieur au montant LFI car des AE affect
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La catégorie de coûts « Pilotage de la performance » est composée de deux opérations : le projet AVA (analyse de la valeur) mis en œuvre pour faciliter l’estimation du coût des projets informatiques (outilTrue Planning) et, plus majoritairement, le projet PITAGORE (0,4 M€ en AE et 1,7 M€ en CP) ayant pour objet d'acquérir et d'intégrer les outils permettant d'élaborer le tableau de bord du ministre de la défense ainsi que celui des hautes autorités du ministère. Les paiements supérieurs à la prévision correspondent à un report de paiement de prestations relatives à PITAGORE, de l’exercice 2008 à 2009. Les crédits consommés dans les projets relatifs aux « ressources humaines (RH) » recouvrent pour l'essentiel :
 
@@ -12837,7 +12526,6 @@ RHAPSODIE (11,3 M€ réengagés) à la suite d’un changement du service gesti
 - de la notification tardive (fin 2009) du marché ministériel de gestion du NCI suite à la prolongation du marché NCI précédent géré par la DGME. Les crédits consommés dans les projets relatifs aux « ressources financières » correspondent à 0,7 M€ d'autorisations d'engagement et à 0,5 M€ de crédits de paiement, soit respectivement – 47% en AE et – 62% en CP. Les dépenses réalisées sont relatives à l’acquisition de la plate-forme d’échange sécurisée avec CHORUS (PFE Chorus : 0,55 M€) et à la maintenance des outils de gestion de comptabilité budgétaire et analytique des armées tels que SAGEF (système d’administration et de gestion des forces) pour l’armée de terre et NARCO (Nouvelle ARchitecture COmptable) pour l’armée de l’air. Une application ministérielle de gestion de comptabilité budgétaire et analytique pour les armées (CRISTAL développée à partir de l’outil NARCO) est en cours de développement. La décision de développer cette application en interne plutôt que de façon externalisée explique une dépense constatée inférieure aux prévisions. Les crédits consommés dans les projets relatifs aux « ressources immobilières » correspondent à 7,1 M€ d'autorisations d'engagement et à 4,17 M€ de crédits de paiement. Les principales réalisations concernent l’outil de suivi des investissements à réaliser en infrastructure de stationnement (projet OSIRIS), le maintien en condition opérationnelle du système de gestion et d’administration locale de l’immobilier de la Défense (GALILEE V4) et les systèmes d’information pilotés par le service d’infrastructure de la défense, dont majoritairement le système GTP (gestion technique du patrimoine). Les montants en AE et CP consommés sont supérieurs à ceux prévus suite en particulier :
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 323 -->
 
 - au règlement d’un contentieux sur le projet SAGRI 2 (système d’aide à la gestion des ressources immobilières) :
 
@@ -12846,12 +12534,10 @@ RHAPSODIE (11,3 M€ réengagés) à la suite d’un changement du service gesti
 - à la notification du marché GTP au périmètre fonctionnel plus large que prévu (suite à la création des bases de défense) : 3,3 M€. Les crédits consommés dans les projets relatifs au domaine « information et communication » correspondent à 0,17 M€ d'autorisations d'engagement et à 1,56 M€ de crédits de paiement. Ce domaine est essentiellement composé de deux projets : INDIGO, système d'information de recherche, de veille technologique et scientifique et de capitalisation, destiné à soutenir les démarches de management des connaissances et d'intelligence économique et TOTEM, outil de gestion de contenus (gestion des intranets). Les dépenses d’engagement sont moindres que prévues car l’engagement du marché INDIGO pour la période 2009 a été réalisé fin 2008. Les crédits consommés dans les projets relatifs au « soutien de l’homme » correspondent à 0,7 M€ d'autorisations d'engagement et à 0,6 M€ de crédits de paiement. Les dépenses sont relatives à des systèmes d’information de soutien divers tels que la gestion des cercles et mess pour les armées ou la gestion de l'habillement. La dépense constatée correspond essentiellement aux prestations de maintenance du système d’information « CERCLE MESS » (0,68 M€ en AE et 0,5 M€ en CP). Les crédits consommés dans les projets relatifs au secteur « service national » correspondent à 1 M€ en autorisations d’engagement et à 0,3 M€ en crédits de paiement. Ces dépenses concernent le système d’information principal du service national dénommé SAGA V3 (système d’aide à la gestion automatisée) qui gère les processus de recensement et de gestion des journées d'appel et de préparation à la défense (JAPD) avec notamment la mise en œuvre de boîtiers électroniques permettant d'automatiser les tests d'évaluation et de sélection (outil MOPATE). La sous-consommation des crédits de paiement par rapport à la prévision est due à la notification tardive (fin 2009) du marché SAGA V3. Les spécifications ont en effet évolué (exigences de sécurisation, et ajout de prestations de maintenance évolutive) et ont entraîné une publication tardive de l’appel d’offres afférent. Les crédits consommés dans le domaine « juridique » correspondent au projet GAPI (gestion automatisée des titres de propriété intellectuelle). Ce marché notifié en 2008 a généré des paiements en 2009 et un engagement nouveau lié à une prestation de formation. Les crédits consommés dans les projets relatifs à « l'achat public et la maîtrise d'ouvrage » correspondent à 9 M€ d'autorisations d'engagement et à 8,1 M€ de crédits de paiement. Comme indiqué ci-dessus, ce domaine a été scindé en deux en 2009 à la suite essentiellement de la création de la mission ministérielle achats (auprès du SGA) chargée de mettre en œuvre la réforme des achats courants et métiers au ministère (création du domaine « achat public » dont le responsable est la mission achats, la direction générale de l’armement (DGA) étant responsable du domaine « maîtrise d’ouvrage »). Le domaine « achat public » est composé du SI « place de marché » (portail achats) supportant les procédures de dématérialisation des marchés publics du ministère et du projet « IMPACT » (Instrument de la Mesure de la Performance AchaTs) notifié fin 2009 de la mission achat. Le domaine « maîtrise d’ouvrage » est composé des applications de gestion des programmes d'armement de la DGA : SIPROG, le système d’information majeur et essentiellement KIMONO (Kit de Modélisation et Nouveaux Outils), TOCATA (traitement et orchestration de la conduite des activités techniques) et ROADMAPPING (gestion des feuilles de route technologiques). Les engagements et paiements sont inférieurs par rapport à la prévision d’1,3 M€ du fait d’une réduction de la dépense SIPROG (2 M€ au lieu de 3,3 M€ prévus). Les crédits consommés dans les projets relatifs au secteur « archives, à la mémoire et à la culture » s'élèvent à 1,34 M€ en autorisations d'engagement et à 2,55 M€ en crédits de paiement.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Ce domaine métier regroupe l'ensemble des applications ayant pour objet le traitement, la dématérialisation et le classement de l'information transmise aux services du ministère sous forme manuscrite ou sur support papier, telles que le projet ministériel ISATIS concernant la gestion des bibliothèques numériques, le système CALLIOPE de gestion de  courrier de la marine ou le projet SPINOZA (gestion des connaissances) du contrôle général des armées. La sur consommation constatée en crédits est due à des paiements plus importants que prévus pour les projets ISATIS et SPINOZA (paiement de prestations en 2009 dont le paiement était envisagé en 2008). Dans le PAP 2009, les dépenses relatives au domaine métier « infrastructure informatique et services applicatifs communs » (IISAC) et au domaine métier « plan d’équipement » ont été présentées globalement dans un ensemble « plan d’équipement » pour un montant de 58,28 M€. Le domaine « plan d’équipement » correspond au renouvellement périodique du parc matériel lié à la bureautique et aux applications d’administration et de gestion (c'est-à-dire hors applications particulières opérationnelles ou scientifiques ou techniques) de l'armée de terre, du SGA, de l'EMA, du SSA, d'une partie de la marine et d'une partie de la DGA. Le renouvellement périodique des matériels des autres organismes est financé sur les programmes 144 « Environnement et prospective de la politique de défense », 146 « Équipement des forces », 167 « Liens entre la Nation et son armée » et 178 « Préparation et emploi des forces ». Les ordinateurs sont renouvelés tous les trois ans pour les ordinateurs portables, cinq ans pour les postes fixes et tous les huit ans pour les serveurs. Le domaine « IISAC » est dédié aux opérations de maintien et mise à niveau des infrastructures de communication et d'administration de systèmes et aux systèmes d'information d'intérêt commun (messagerie, travail collaboratif) dont le pilotage est assuré par la DIRISI. Les opérations principales en 2009 relevant de ce domaine correspondent à la réalisation d’un schéma directeur des fréquences du ministère, aux travaux de modernisation et d’urbanisation du système d’information de l’armée de terre (projet URBA ADT) et à la mise en œuvre du projet APSI (aide au pilotage du système d’information de la DIRISI) qui accompagne la professionnalisation des fonctions de ce domaine. Le domaine IISAC comprend également les marchés ministériels passés avec les grands éditeurs de logiciels (marché MICROSOFT d’un montant annuel de 22,5 M€ dont  15 M€ sur le BOP SIAG, marché Business Objects d’un montant annuel de 3,3 M€ ou marché MEGA d’un montant de 0,3 M€). Les crédits consommés dans les secteurs IISAC et « plan d’équipement » sont respectivement de 23,5 M€ et de 35 M€ en autorisations d’engagement et de 23,4 M€ et de 24,7 M€ en crédits de paiement. Le montant réalisé en autorisations d’engagement correspond au montant prévu. La différence de 11 M€ entre la prévision de consommation des crédits de paiement et la réalisation est due à la notification tardive du marché ACEMO (le marché ACEMO a été lancé suite à l’abandon de la notification des lots micro-ordinateurs et portables prévus dans la convention GAIA 4 et a été notifié en novembre 2009 alors que le marché GAIA 3 est devenu caduque en mars 2009)  et  du lot « serveurs » du marché GAIA 4 (notification tardive après règlement de contentieux administratif). Le domaine logistique, nouveau domaine émergeant sur l'action 5, comprend en 2009 essentiellement le système d’information de la SIMMAD, COMP@S. Les engagements et paiements de l’année correspondent aux prévisions. Le marché de réalisation de COMP@S a été notifié le 6 janvier 2009. Il comprend en outre une dépense de 1,6 M€ en AE et de 0,5 M€ en CP au profit du projet ATAMS  (Aircraft Technical and Airthworthiness Management System) de suivi technique des matériels dédiés à la maintenance des aéronefs, correspondant à la contribution de l’armée de terre à ce projet ministériel. Les crédits consommés dans les projets relatifs au « contrôle des exportations » s’élèvent à 6,2 M€ en autorisations d'engagement et à 0,9 M€ en crédits de paiement et correspondent à l’exécution du projet SIEX (système d'information du contrôle des exportations). Le projet SKX v2, dédié à la tierce maintenance applicative du système d'information interministériel et relatif à la gestion du contrôle des exportations de matériels sensibles, a été notifié le 27 février 2009.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 325 -->
 
 ###### COÛTS SYNTHÉTIQUES
 
@@ -12909,7 +12595,6 @@ Ce domaine métier regroupe l'ensemble des applications ayant pour objet le trai
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Total Prog. 212 A 05
 
@@ -12977,7 +12662,6 @@ Ces dépenses de fonctionnement recouvrent les dépenses suivantes :
 - les subventions versées à l’Institution de gestion sociale des armées (IGeSA) et aux associations ;
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 327 -->
 
 - le fonctionnement courant du réseau de l’action sociale ;
 
@@ -13010,7 +12694,6 @@ Ces dépenses de fonctionnement recouvrent les dépenses suivantes :
 Les dépenses regroupent le soutien et l’entretien courant des immeubles dont la DRH-MD est attributaire (établissements sociaux et familiaux, centres de vacances, gérés par l’IGeSA). Compte tenu des besoins constatés, notamment pour les mises aux normes de sécurité, la dotation avait été légèrement augmentée en LFI. Certains crédits rattachés en construction budgétaire à cette catégorie de coûts n’ont été disponibles qu’à partir de la levée de la réserve et n’ont donc pas pu être utilisés sur cette ligne. En effet les crédits de ce poste sont déconcentrés, et les ordonnateurs secondaires n’avaient plus, au moment de la levée de la réserve, le temps de les consommer, d’où la sous-réalisation constatée.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p328-t129 pages=328 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -13053,7 +12736,6 @@ Le poste « Prestations sociales aux ressortissants du ministère de la défense
 - Subvention IGeSA : L’écart entre la dotation initiale et la prévision est dû au versement, en fin de gestion notamment, de prestations sociales collectives ou individuelles qui ont fait l'objet d'une forte demande en 2009 de la part des ressortissants du ministère de la défense. Ces prestations s'inscrivent dans le cadre du soutien à la vie professionnelle ou à la vie personnelle et familiale.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 329 -->
 
 - Infra – Subvention IGeSA Un abondement de 0,5 M€ de l'enveloppe « Infra IGeSA » a dû être réalisé au titre des dépenses de mise aux normes et de réhabilitation de la dizaine d’établissements (hôtels clubs et centres de vacances de jeunes) que l’IGeSA possède en propre. Il s’agit de petits travaux (mises aux normes de sécurité) ne pouvant être repoussés sans risque de contraintes de fermeture ou d'accidents, s'agissant d'établissements recevant du public.
 
@@ -13108,7 +12790,6 @@ Malgré l'augmentation des coûts de l'énergie, les dépenses liées à l’inf
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Formation et instruction :
 
@@ -13137,7 +12818,6 @@ L'écart constaté (- 0,8 M€) résulte de la conjugaison de trois facteurs :
 - une dépense de 0,7 M€ correspondant aux actions de formation destinées à l'insertion des personnes handicapées.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 331 -->
 
 <!-- tableau id=p331-t150 pages=331 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -13204,7 +12884,6 @@ BILAN FIN 2009
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p332-t116 pages=332 -->
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -13266,7 +12945,6 @@ En complément de la loi de finances de l’année 2009 (27,40 M€), la ressour
 - des fonds de concours : + 0,22 M€ ;
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 333 -->
 
 - des mouvements internes au programme : + 0,83 M€ ;
 
@@ -13299,7 +12977,6 @@ Frais de communication, documentation et relations publiques :
 Les crédits de fonctionnement relevant de la catégorie 31 de cette action sont imputés en totalité sur le poste « Frais de communication, documentation et relations publiques » ; ils ont fait l’objet d’une consommation inférieure à la prévision initiale en raison notamment de la réduction du nombre d'évènements, de concerts et de projets d'éditions et de co-éditions. En outre, contrairement à ce qui était initialement prévu, le site Internet «  mémoire des hommes » n'a pas été complété de nouvelles bases en 2009. L'enveloppe dédiée, dans le PAP, aux opérations de numérisation d'archives a finalement été utilisée pour le catalogage (inventaires) d'ouvrages de bibliothèques. En revanche, la restauration d'archives a profité à des ouvrages anciens en plus grand nombre que prévu. Enfin, les acquisitions culturelles, qui concernent un nombre de pièces beaucoup plus élevé que prévu, comprennent, outre des œuvres de peintres des armées, l'acquisition d'archives publiques par la procédure de revendication, lors des ventes d'archives publiques qui sont détenues par des personnes privées alors qu'elles sont la propriété de l'État. L'écart de consommation résulte notamment de l'indemnisation que l'État verse au vendeur dans le cadre de cette procédure.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### Subventions pour charges de service public (catégorie 32)
 
@@ -13339,7 +13016,6 @@ Pour sa part, la subvention d'équipement dont a bénéficié le musée national
 Les crédits d'intervention sont consacrés aux organismes qui mènent des actions en faveur de la culture et du patrimoine militaires ou qui favorisent le lien armée-Nation. La dépense réalisée en 2009 a été supérieure à la prévision, en raison notamment du versement à l'ONAC d'une subvention de 0,96 M€ destinée à financer les opérations programmées pour la commémoration, en 2010, du 70ème anniversaire de l'appel du 18 juin 1940.
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 335 -->
 
 ###### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -13407,7 +13083,6 @@ La surconsommation sur cette sous-catégorie de coûts correspond principalement
 - à des travaux de réparation légère de rayonnages au bureau des archives des victimes des conflits contemporains à Caen (0,01 M€) ;
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - à l’acquisition, en 2008, d’un serveur destiné à la sauvegarde des journaux de marche opérationnels dont le règlement est intervenu en 2009 (0,02 M€). Transport et déplacement du personnel :
 
@@ -13441,7 +13116,6 @@ Les consommations de crédits liés à la structure sont dans l’ensemble confo
 - d’autre part, à l’impossibilité de certifier les factures du prestataire de service multi-techniques multi-services (Facility Management) du site de Châtellerault (prestations incomplètes, soit 0,06 M€ de factures reportées en 2010).
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 337 -->
 
 <!-- tableau id=p337-t129 pages=337 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -13477,7 +13151,6 @@ Par ailleurs, les crédits de la sous-catégorie de coûts « Relations publique
 De même, la sous-catégorie « Déchampignonage, dératisation, dépoussiérage d'archives » a connu une surconsommation en raison de la passation de plusieurs marchés visant à répondre à des situations critiques nécessitant une intervention urgente (présence de champignons à la suite d’une panne de ventilation, désinfection et cryolyophilisation d'archives inondées, etc.).
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Achat, location et entretien des matériels :
 
@@ -13515,7 +13188,6 @@ BILAN FIN 2009
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 339 -->
 
 PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
@@ -13579,7 +13251,6 @@ En complément de la loi de finances de l’année (29,78 M€), la ressource en
 - la participation au salon biannuel de l’aéronautique et de l’espace du Bourget et au salon de l’éducation.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -13608,7 +13279,6 @@ Les crédits liés à l’homme couvrent les besoins d’un effectif de 199 équ
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 341 -->
 
 Les crédits dédiés à la structure n’ont pas été consommés en totalité, le reliquat ayant été orienté au profit des activités relatives au cœur de métier de la DICoD, qui présentaient des besoins de financement plus importants. 3. Autres crédits de fonctionnement
 
@@ -13652,7 +13322,6 @@ Comme expliqué plus haut, la ressource disponible sur le budget de fonctionneme
 - enfin, le coût de la réalisation des études d’impact dans l’opinion publique de la campagne de communication
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 « Pour une défense d’avance » (0,1 M€), de la projection de forces en OPEX (en Afghanistan notamment) pour 0,07 M€ et des réformes de modernisation du ministère (0,02  M€) s’ajoute aux dépenses récurrentes en matière d’enquêtes d’opinion comme par exemple les baromètres internes défense, les médiascopies et les veilles internet. Afin d’assurer le financement de ces opérations exceptionnelles, tout en maintenant certains évènements traditionnels jugés prioritaires, comme la représentation du ministère de la défense au salon annuel de l’éducation, ainsi que les exercices de pression médiatique, la DICoD a annulé sa participation à la convention nationale des correspondants défense, ainsi que son soutien en matière de communication au plan égalité des chances. En outre, un certain nombre de formations aux techniques de communication externalisées ont été suspendues au 4ème trimestre 2009. Enfin, la DICoD a bénéficié de trois transferts internes au programme 212 en CP :
 
@@ -13684,7 +13353,6 @@ Au final, la subvention de fonctionnement se décline en une part dédiée à la
 La subvention d’équipement au titre de la fabrication a été limitée par une annulation de la réserve de précaution d’un montant de 0,06 M€, qui explique l’écart entre la prévision LFI et la consommation sur cette ligne. Le montant effectivement versé (soit 0,76 M€) a permis de prendre en charge une partie du plan de sauvegarde et de numérisation des archives conservées par l’ECPAD, pour 0,3 M€, de procéder au renouvellement d’équipements audiovisuels pour 0,44 M€ et d’amorcer le projet de médiathèque de la défense (projet de numérisation d’images pour une mise en ligne sur le site internet de l’ECPAD) pour 0,02 M€.
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 343 -->
 
 <!-- tableau id=p343-t154 pages=343 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -13730,7 +13398,6 @@ L’intégralité des crédits consommés a été mobilisée sur une seule opér
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p344-t131 pages=344 -->
 - **Titre** : AU TITRE DE L’EXERCICE 2009
@@ -13780,7 +13447,6 @@ L’intégralité des crédits consommés a été mobilisée sur une seule opér
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 345 -->
 
 ###### SOUS-ACTION N° 01 : ACCOMPAGNEMENT SOCIAL
 
@@ -13816,7 +13482,6 @@ Les mesures d'accompagnement social des restructurations (3,8 M€) portent sur 
 - aide à l'acquisition d'un nouveau logement : aide d'un montant maximal de 8 000 € pour compenser la différence entre la valeur de l'ancien logement vendu et le nouveau.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION N° 02 : MISE EN ŒUVRE DU NOUVEAU PLAN DE STATIONNEMENT
 
@@ -13880,7 +13545,6 @@ Nota : Compte tenu des référentiels techniques disponibles concernant la natur
 L'écart enregistré entre les besoins de CP et les paiements constatés résulte principalement des nouvelles conditions de versement des avances sur marché, dont le taux est passé en 2009 de 5 % à 20 % du montant de l'engagement et de paiements résultant de l’accélération du calendrier évoquée supra. Les ressources (36M€) proviennent du plan de relance.
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 347 -->
 
 ###### SOUS-ACTION N° 03 : ACCOMPAGNEMENT ÉCONOMIQUE
 
@@ -13928,7 +13592,6 @@ Des décalages calendaires dans les décisions d'attribution de subventions rela
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
@@ -13965,7 +13628,6 @@ Afin de préparer l’accompagnement économique des restructurations décidées
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2009 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 349 -->
 
 ## OPÉRATEURS
 
@@ -13983,7 +13645,6 @@ Afin de préparer l’accompagnement économique des restructurations décidées
 Correctifs : Sur la LFI 2009, on constate une erreur d’imputation d’amendements pour 21 612 € sur le SHOM, 4 977 € sur l’IRSN et 4 518 € sur le CEA, inscrits en catégorie 31 (fonctionnement hors opérateurs de l’État), qui auraient diminué le montant ci dessus à 92 304 098 €. Sur l’exécution 2009, des subventions aux associations de l’action 6 (action sociale), présentées en PLF 2009 pour 1 374 175 € en catégorie 31, ont été inscrites par erreur en subvention pour charges de service public pour un montant de 1 278 375 €. De même des dépenses du fonds de restructuration des établissements de défense (FRED) ont été imputées sur la catégorie 32 des opérateurs de l’État pour 1 313 587 €. Au total, le montant réellement versé aux opérateurs doit être réduit de 2 591 962 €, soit 89 940 566 €. Les subventions pour charges de service public (SCSP) contribuent au financement des charges de personnel, de fonctionnement et d’investissement des différents opérateurs : l’établissement de communication et de production audiovisuelle de la défense (ECPAD), le musée de l’air et de l’espace, le musée de l’armée, le musée national de la marine, le service hydrographique et océanographique de la marine (SHOM), le commissariat à l’énergie atomique et aux énergies alternatives (CEA) et l’institut de radioprotection et de sûreté nucléaire (IRSN). La dotation en fonds propres a permis au musée de l’armée de poursuivre le programme de rénovation ATHENA, avec la dernière tranche qui verra en 2010, entre autres, la création d’un espace d’exposition temporaire et d’un centre de documentation. Au cours de la gestion 2009, les montants mis en réserve ont été annulés par amendement parlementaire pour un montant de 1,77 M€. Cette annulation visait à impliquer les opérateurs dans la politique de réduction des coûts associée à la réforme globale du ministère. Par ailleurs, la subvention de l’ECPAD a été diminuée de 1,3 M€ pour en ajuster la part salariale aux besoins de l’établissement et la subvention du SHOM a été augmentée de 1 M€ pour contribuer au financement de l'entretien des infrastructures. La gestion des musées a été marquée, en gestion, par des transferts de crédits à hauteur de 0,88 M€ en compensation de la gratuité d’accès aux collections permanentes des ressortissants de l’Union européenne âgés de 18 à 25 ans. Le musée de l’armée et le musée national de la marine ont, en outre, reçu respectivement 0,125 M€ et 0,37 M€ pour faire face à des recrutements imprévus validés par le ministère de tutelle. Le musée de l’armée a vu sa dotation réduite de 1,4 M€ au titre du remboursement de la rémunération de personnels mis à disposition. Globalement un solde négatif de 0,29 M€ apparaît pour l'exécution 2009 des musées par rapport à la loi de finances initiale.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2009 -->
 
 ###### CONSOLIDATION DES EMPLOIS
 
@@ -14037,12 +13698,10 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2009 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 351 -->
 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (3) Selon les informations fournies dans le RAP du programme chef de file. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -14191,7 +13850,6 @@ MODERNISATION DE L’ETAT
 MODERNISATION DE L’ETAT
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 212 Soutien de la politique de la défense 353 -->
 
 <!-- tableau id=p353-t171 pages=353 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -14236,7 +13894,6 @@ Modalités de déversement
 Les déversements réalisés au sein du programme sont effectués essentiellement à partir de l’action "Système d’information, d’administration et de gestion". Les crédits sont ventilés au regard des bénéficiaires des projets de systèmes d’information d’administration et de gestion.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLR 2009 -->
 
 ###### ANALYSE DES RÉSULTATS
 
@@ -14279,7 +13936,6 @@ Modalités de déversement
 Les deux actions recouvrant des fonctions d’état-major, "Direction et pilotage" et "Fonction de contrôle", sont des actions de politique publique. La répartition de la sous action "gestion centrale", à défaut d'outil de comptabilité analytique permettant l'imputation directe des coûts de la gestion centrale sur les différents bénéficiaires du ministère répartis dans les actions des programmes, est ventilée sur la base d'une clé de répartition forfaitaire. Les crédits de cette sous action sont déversés au prorata de l'effectif total, excepté pour la subvention SHOM. Celle-ci se déverse au prorata des missions effectuées au profit des programmes "Environnement et prospective de la politique de défense" et "Préparation et emploi des forces".
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 212 Soutien de la politique de la défense 355 -->
 
 La répartition de la sous action "soutien autres programmes" s’effectue au prorata des effectifs de la délégation aux affaires stratégiques coresponsable du programme "Environnement et prospective de la politique de défense" travaillant au profit des actions "Analyse stratégique" et "Diplomatie de défense". La répartition de la sous action "logement familial" s’effectue au prorata des effectifs des actions de politique publique hors programme "Gendarmerie nationale" dont les personnels bénéficient de logements pour nécessité absolue de service. La sous action "infrastructure" comprend les crédits destinés aux investissements immobiliers de la Défense (hors opérations de la gendarmerie nationale). Cette sous action est également dotée de crédits de titre 3 HLPM qui permettent de financer l'entretien immobilier courant et de régler des charges locatives (logements pris à bail « utilité de service » et « nécessité absolue de service » en Métropole, Outre- mer et à l'étranger) La sous action "infrastructure" se répartit sur le fondement de la notion d’attributaire bénéficiaire de dépenses "immobilières". Les dépenses du BOP "service d’infrastructure de la défense" (SID) ont été agrégées à celle du BOP "crédits de la politique immobilière" (CPI) en fonction du principe suivant :
 
@@ -14310,7 +13966,6 @@ La répartition de la sous action "soutien autres programmes" s’effectue au pr
 Globalement, 95,8 % des dépenses du programme "Soutien de la politique de défense" sont déversées sur des actions de politique publique inscrites dans d’autres programmes. Par ailleurs, le programme "Soutien de la politique de défense" reçoit 18,84 M€ en provenance des programmes "Stratégie des finances publiques et modernisation de l’État" et "Entretien des bâtiments de l’État". L’écart de 70 M€ entre les exécutions 2008 et 2009 s’explique par les crédits du fonds d’adaptation industrielle, imputés en 2008 sur le programme "Soutien de la politique de défense" et non déversés.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLR 2009 -->
 
 ###### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -14349,7 +14004,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 212 Soutien de la politique de la défense 357 -->
 
 ###### ANALYSE DES COÛTS COMPLETS
 
@@ -14360,7 +14014,6 @@ Globalement, 97% des dépenses du programme "Soutien de la politique de défense
 # PROGRAMME 146
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2009 Équipement des forces Programme n° 146 359 -->
 
 ###### PROGRAMME 146
 
@@ -14378,7 +14031,6 @@ Globalement, 97% des dépenses du programme "Soutien de la politique de défense
 <!-- /sommaire -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -14403,7 +14055,6 @@ Le programme 146 « Équipement des forces » regroupe les programmes et opérat
 Les programmes intéressant la dissuasion se poursuivent en cohérence avec le calendrier visé pour la mise en service des nouveaux équipements de ses deux composantes. Pour la composante océanique, le SNLE « Le Terrible », dernier des quatre sous-marins stratégiques, a effectué sa première sortie à la mer pour essais en janvier 2009. Le missile stratégique ASMPA, doté de la tête nucléaire aéroportée, est entré dans le cycle opérationnel en milieu d’année. Le premier escadron de Mirage 2000N K3 a été livré, permettant de prononcer en octobre 2009 sa mise en service opérationnel. Enfin, les travaux de simulation des armes ont progressé avec la livraison en juin 2009 d’un démonstrateur de moyens de calcul intensif.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 146 Équipement des forces 361 -->
 
 Dans le système de forces « Commandement et maîtrise de l’information », l’année 2009 a été principalement marquée par la mise en orbite du satellite Hélios II B en décembre 2009, ainsi que par le lancement de la réalisation, en coopération avec l’Italie, du satellite de télécommunication ATHENA-FIDUS et la confirmation de la coopération avec l’Italie sur le satellite de communication SICRAL 2. Enfin, le stade de conception du programme d’observation spatiale MUSIS a été lancé.
 
@@ -14436,7 +14087,6 @@ L’année 2009 a vu le renforcement de la coopération européenne dans le doma
 Les programmes d’armement en coopération européenne ont contribué en 2009 à l’équipement des forces avec les livraisons de 5 hélicoptères Tigre (coopération avec l’Allemagne et l’Espagne), de la deuxième frégate anti-aérienne Horizon « Chevalier Paul » (coopération avec l’Italie), équipée de son système sol-air PAAMS, de 75 torpilles Mu90 (coopération avec l’Italie) ainsi que le lancement du satellite Hélios II (coopération avec l’Allemagne, la Belgique, l’Espagne, l’Italie et la Grèce).
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ###### Une dimension industrielle confortée
 
@@ -14469,7 +14119,6 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 ###### INDICATEUR 3.2 Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du programme Equipement des forces
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 363 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -14622,10 +14271,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 365 -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p366-t254 pages=366-368 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -14773,10 +14420,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 369 -->
 
 ###### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -14917,10 +14562,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 371 -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p372-t254 pages=372-374 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -15065,10 +14708,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 375 -->
 
 ###### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -15090,7 +14731,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p376-t236 pages=376 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -15130,7 +14770,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 377 -->
 
 ###### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -15175,7 +14814,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p378-t137 pages=378 -->
 - **Titre** : DÉCRET D’ANNULATION
@@ -15251,7 +14889,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 379 -->
 
 <!-- tableau id=p379-t386 pages=379 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -15270,7 +14907,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Équipement des forces Programme n° 146 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -15306,7 +14942,6 @@ Action n°11 (10,49%)
 Action n°12 (0,14%)
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 146 Équipement des forces 381 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -15339,7 +14974,6 @@ Les modalités de gestion sont contractualisées dans :
 Depuis 2008, la nomenclature du programme est structurée selon une logique de capacités en utilisant le référentiel des systèmes de forces. Cette refonte de la nomenclature met en avant le caractère interarmées des capacités à acquérir pour conduire des opérations elles-mêmes interarmées, accroît la lisibilité des documents budgétaires en regroupant sur une même sous-action les crédits des opérations d’armement mises en œuvre par plusieurs composantes (Rafale, NH 90, FSAF, etc.). Elle permet un lien direct avec le référentiel de programmation militaire et la loi de programmation militaire.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Équipement des forces Programme n° 146 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 Les cinq premières actions correspondent aux cinq systèmes de forces. Une sixième action décrit la préparation et la conduite des opérations d'armement. Une septième action permet d’isoler les parts étrangères et programmes civils. Les actions de système de forces sont décomposées en capacités maîtresses. Chaque capacité maîtresse est décrite d'une part par une ou des sous-actions dédiées à une opération d'armement, et, d'autre part par une sous-action regroupant le reste des crédits de la capacité maîtresse. Au sein du système de forces Dissuasion, une sous-action spécifique regroupe les crédits affectés à la simulation du fonctionnement des armes nucléaires. Sont décrites à la sous-action, les opérations d’armement en préparation ou en réalisation et dont le poids capacitaire, industriel et financier est significatif. Cette liste sera ajustée chaque année pour tenir compte du lancement ou de l’achèvement d’opérations d’armement répondant aux critères ci-dessus. La sixième action regroupe les activités et moyens de la DGA et des trois armées en matière de préparation et de conduite des opérations d'armement. Elle a pour finalité d’assurer la maîtrise d’ouvrage des programmes et des opérations d’armement, dans un souci de cohérence entre performances techniques, contraintes financières, respect des délais et capacités industrielles. RÉCAPITULATION DES ACTIONS
 
@@ -15358,7 +14992,6 @@ ACTION n° 11 : Préparation et conduite des opérations d’armement
 ACTION n° 12 : Parts étrangères et programmes civils
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 383 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -15399,7 +15032,6 @@ Les programmes ou opérations d’armement concernés sont :
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Commentaires techniques
 
@@ -15442,7 +15074,6 @@ Les programmes ou opérations d’armement concernés sont :
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 385 -->
 
 Commentaires techniques
 
@@ -15471,7 +15102,6 @@ Les programmes ou opérations d’armement concernés sont :
 - le Missile d'Interception de Combat et d'Autodéfense MICA, - l’opération MIDS (système multifonction de distribution de l'information) sur Mirage 2000-5, - les évolutions du Mirage 2000-D, - le système naval de surveillance des approches maritimes et des espaces sous juridiction nationale SPATIONAV, - la famille de système de défense sol-air futur (FSAF), - la rénovation à mi-vie des missiles anti-aériens très courte portée MISTRAL, - la frégate de défense aérienne HORIZON, - le Principal Anti-Air Missile System PAAMS, - le système de détection au plus tôt d'agression biologique dans l'environnement DETECBIO.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Précisions méthodologiques pour les indicateurs 1.1 à 1.5
 
@@ -15522,7 +15152,6 @@ Les objectifs ayant été fixés préalablement au vote de la LPM, les résultat
 - des évolutions conduisant à reporter certaines opérations afin de mieux satisfaire le besoin adapté au contexte d’emploi des forces.
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 387 -->
 
 ###### Indicateur 1.1 : Taux de réalisation des équipements du système de forces dissuasion
 
@@ -15537,7 +15166,6 @@ L’année 2009 a été principalement marquée par la mise en orbite du satelli
 L’année 2009 a été principalement marquée par la qualification du NH 90 (version Nato Frigate Helicopter), la commande de la rénovation des hélicoptères COUGAR, le 1er vol de l’A400 M, la réception du 1er FALCON 7X à usage gouvernemental, la livraison des PVP. Les écarts par rapport à l’objectif sur la réalisation des livraisons valorisées portent principalement sur le décalage de la livraison du 1er NH 90 (version NFH) suite à des retards industriels, le report de la livraison des 1er systèmes SPRAT en raison de difficultés industrielles et la prise en compte du calendrier d’élaboration des modalités de coopération avec l’Allemagne conduisant au décalage de la commande de l’étude de levée de risques sur l’opération DIRCM. Dans l’attente d’une stabilisation du programme A400 M, les commandes relatives au soutien initial et à la formation ont été repoussées.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 L’évolution moyenne des délais de réalisation des opérations d’armement a principalement pour origine le retard du programme A400 M et de la rénovation de l’avionique du C130. Concernant l’indice de réalisation en besoins en autres équipements participant à la cohérence opérationnelle de ce système de forces, le résultat s’explique par l’avancement fin 2008 de la commande des 22 hélicoptères NH90 (version transport tactique -TTH), celle-ci ayant été initialement programmée en 2009.
 
@@ -15556,7 +15184,6 @@ métrique jour/nuit du missile AASM. Les écarts par rapport à l’objectif por
 L’année 2009 a été principalement marquée par la livraison de la frégate HORIZON « Chevalier Paul », de 30 missiles MICA, et la 1ère commande de série des missiles MISTRAL rénovés. Les écarts par rapport à l’objectif portent principalement sur la suspension des livraisons des munitions ASTER dans l’attente des résultats d’analyses entreprises suite à des difficultés rencontrées sur des tirs de qualifications au Royaume Uni. L’évolution moyenne des délais de réalisation des opérations d’armement a principalement pour origine le décalage de livraison des systèmes de restitution de missions des M2000 D et de la 1ère capacité « MIDS » (Multifunctional Information Distribution System) du M 2000 -5. L’écart sur la réalisation des livraisons valorisées découle principalement de la suspension des livraisons de missiles ASTER et le décalage de livraison des systèmes SAMP/T. Concernant l’indice de réalisation en besoins en autres équipements participant à la cohérence opérationnelle de ce système de forces, l’équilibre a été respecté entre les engagements réalisés au profit des opérations principales et ceux au profit des autres opérations.
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 389 -->
 
 ###### OBJECTIF n° 2 : Concourir à la préservation au niveau national, et/ou européen dans le cadre d’une interdépendance librement consentie, des technologies et savoir-faire industriels garants de l’autonomie nationale
 
@@ -15606,7 +15233,6 @@ Montant cumulé des intérêts moratoires versés sur l’année considérée au
 NB : La valeur du sous-indicateur dépend du niveau de paiement autorisé.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Source des données :
 
@@ -15657,14 +15283,12 @@ Source des données :
 Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 "Equipement des forces".
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 391 -->
 
 ###### ANALYSE DES RÉSULTATS
 
 Les objectifs ayant été fixés préalablement au vote de la LPM, les résultats des indicateurs n’intègrent pas les évolutions de délais, de coût et de périmètre liées aux décisions prises dans le cadre de la LPM. C’est également le cas pour les opérations relevant du plan de relance de l’économie. L’objectif a été dépassé dans la mesure où les valeurs réalisées sont restées nettement en-dessous des plafonds fixés. Indicateur 3.1 : qualité de la dépense pour l'équipement des forces. Le montant des intérêts moratoires versés est très inférieur au plafond fixé. Ceci résulte notamment de la mise en œuvre de procédures exceptionnelles pour payer au plus vite, dès le début de la gestion 2009, le report de charges à fin 2008. Indicateur 3.2 : évolution annuelle moyenne des devis à terminaison des opérations d'armement principales du programme « Equipement des forces ». L’indicateur confirme une excellente maîtrise des devis à terminaison. La valeur particulière obtenue sur le système de force « commandement et maîtrise de l’information » résulte principalement, d’une part, de la décision de réaliser le satellite SICRAL 2 en coopération avec l’Italie et d’autre part, de la réduction du nombre de stations sol de l’opération SYRACUSE III.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -15815,12 +15439,10 @@ Les objectifs ayant été fixés préalablement au vote de la LPM, les résultat
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 395 -->
 
 <!-- tableau id=p395-t168 pages=395 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -15870,7 +15492,6 @@ Les objectifs ayant été fixés préalablement au vote de la LPM, les résultat
 Les systèmes d’information des ressources humaines ne permettent actuellement pas de distinguer les mouvements entre programmes du ministère. Des travaux ont été initiés pour remédier à cet état de fait à partir de l’année 2010. Le solde des sorties et des entrées mentionné dans le tableau ci-dessus s’élève à - 438 ETP. Le schéma d’emploi exécuté s’élève à – 605 ETP. La différence entre le solde des entrées sorties et le schéma d’emploi exécuté résulte des transferts positifs de 167 ETP.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p396-t139 pages=396 -->
 - **Titre** : Schéma d’emplois
@@ -15919,7 +15540,6 @@ Le programme 146 « Equipement des forces » rassemble 4,5 % des effectifs du mi
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 397 -->
 
 Les écarts entre les prévisions du PAP et la réalisation du RAP s'expliquent par les aléas de la gestion annuelle dont la prise en compte en PAP est difficile (accélération des départs par exemple) et par l’impossibilité technique de distinguer les flux intra-programmes des flux inter-programmes (promotions catégorielles, mutations entre BOP). 1 – Réalisation de sorties en 2009
 
@@ -15965,7 +15585,6 @@ Les écarts entre les prévisions du PAP et la réalisation du RAP s'expliquent 
 (1) Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non-rémunérés et des transferts entre les programmes.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Le volume de recrutement des officiers de l’armement, réalisé en 2009, est de 72 dont 10 au titre du recrutement interne au programme. L’évolution des catégories A provient essentiellement des concours exceptionnels d’ingénieurs d’études et de fabrications (IEF) (passage de plus d’une centaine de techniciens supérieurs d’études et de fabrications (TSEF) vers le corps des IEF).
 
@@ -16003,7 +15622,6 @@ Le volume de recrutement des officiers de l’armement, réalisé en 2009, est d
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 399 -->
 
 ###### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -16049,7 +15667,6 @@ La répartition des emplois par service en ETPT correspond à un ratio ETP/ETPT 
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p400-t222 pages=400 -->
 | Autres : détails |  |
@@ -16093,7 +15710,6 @@ La répartition des emplois par service en ETPT correspond à un ratio ETP/ETPT 
 Les hausses de la valeur du point fonction publique au 1er juillet 2009 (+0,5 %) et au 1er octobre 2009 (+0,3 %) ont représenté une dépense de 1,13 M€. L’extension en année pleine des augmentations du point fonction publique de 2008 s’est élevée à 1,06 M€. L’indemnité dite de garantie individuelle de pouvoir d’achat (GIPA), prévue par le décret n° 2009-539 du 6 juin 2009, a été versée à 31 388 agents du ministère pour un coût global de 12,72 M€ dont 0,86 M€ au programme 146.
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 401 -->
 
 <!-- tableau id=p401-t135 pages=401 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -16128,7 +15744,6 @@ Le contingent de postes en hors échelle B a été augmenté de 127 postes en 20
 La revalorisation des indemnités du personnel civil du ministère de la défense représente pour l’année 2009 un effort budgétaire de près de 14,20 M€, pour une exécution de 3,26 M€ pour le programme 146. Il s’agit pour l’essentiel  des mesures suivantes : rattrapage indemnitaire de la filière technique par rapport à la filière administrative pour 2,20 M€, prime de fonctions et de résultats (PFR) pour 1,07 M€, réduction de l’écart indemnitaire des services territoriaux de la défense par rapport à l’administration centrale pour 6,92 M€ et revalorisation de la masse salariale des ingénieurs et des techniciens cadres technico-commerciaux (ICT- TCT) pour 1,50 M€, dont 1,22 M€ pour le programme 146 où sont affectés en majorité les ICT-TCT. Certaines mesures ne sont pas entrées en vigueur en 2009 notamment la revalorisation (0,06 M€) de l’indemnité de responsabilité des contrôleurs essais-réception (CER), dont le texte a été publié par arrêté du 19 mars 2010.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p402-t137 pages=402 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -16162,7 +15777,6 @@ Le taux de la contribution employeur pour le personnel civil a été fortement r
 Afin de permettre l'adaptation du ministère de la défense aux nouvelles missions qui lui sont dévolues à la suite des orientations du Livre blanc sur la défense et la sécurité nationale, un dispositif d'accompagnement social du personnel a été mis en place pour faciliter les réorganisations programmées à compter de 2009. Ce plan d'accompagnement social des restructurations comprend des mesures d'aide à la mobilité et des mesures d'incitation au départ. Les crédits destinés au financement des mesures d'accompagnement du personnel civil sont regroupés sur le programme 212 « Soutien de la politique de la défense » au sein de la sous-action 01 de l’action 10. La consommation s'élève en 2009 à 50,18 M€ y compris le surcoût chômage de 1,05 M€. En fonction des besoins, une partie de ces crédits a été mobilisée en faveur du personnel civil du programme 146 « Equipement des forces », mais imputée budgétairement sur le programme 212. Pour le personnel militaire, la consommation des crédits destinés au financement d'un pécule modulé d'incitation à une seconde carrière professionnelle (69,43 M€ en 2009) et de l’indemnité spécifique de préparation à la reconversion (1,75 M€ en 2009) a été regroupée sur les programmes 178 « Préparation et emploi des forces » et 146 « Equipement des forces ». Les crédits positionnés sur ce dernier programme ont été consommés à hauteur de 3 M€.
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 403 -->
 
 ###### DEPENSES NON DIRECTEMENT LIEES AUX EFFECTIFS EN ACTIVITE
 
@@ -16224,7 +15838,6 @@ Il s’agit de dépenses qui, n’étant pas directement liées aux effectifs en
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les prévisions du PAP 2009 ne se sont pas avérées, particulièrement en ce qui concerne la dépense de remboursement domicile-travail ; ceci peut s’expliquer par une surestimation des effets de l’extension à la province du dispositif, limité jusqu’en 2008 à l’Ile-de-France. PARTICIPATION À LA MISE EN ŒUVRE DU PLAN DE RELANCE DE L’ÉCONOMIE
 
@@ -16248,7 +15861,6 @@ Crédits transférés par la mission Relance vers le programme 146 de la mission
 laser DAMOCLES », 20 M€ de paiements 2009) et des drones tactiques (3,4 M€ de paiements 2009). De plus, le plan de relance de l’économie a permis de lancer par anticipation des travaux de développement sur le programme satellitaire MUSIS (5 M€ de paiements 2009), et a donné les moyens de maintenir la cadence de production des avions Rafale (77,7 M€ de paiements 2009).
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 405 -->
 
 Le programme 146 « Équipement des forces » a pleinement atteint les objectifs qui lui avaient été fixés dans le cadre du plan de relance de l’économie soit un engagement de 1 096 M€, des paiements à hauteur de 755 M€ et la livraison effective de matériels. DÉPENSES HORS PERSONNEL
 
@@ -16325,7 +15937,6 @@ EQUIPEM ENT
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
@@ -16386,7 +15997,6 @@ PLR (b)
 0
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 407 -->
 
 <!-- tableau id=p407-t184 pages=407 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -16428,7 +16038,6 @@ PLR (b)
 Le solde des engagements non couverts par des paiements au 31/12/2009 est détaillé dans l’échéancier qui précède et par action dans la partie « justification par action ».
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -16471,7 +16080,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2009 est détai
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 409 -->
 
 ###### ECHEANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMETRE HORS T2
 
@@ -16532,7 +16140,6 @@ PLR (b)
 2009 2010 2011 Après 2011
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION n° 13 : Assurer la crédibilité technique de la dissuasion SNLE NG
 
@@ -16577,7 +16184,6 @@ Sous-marins à propulsion nucléaire de 138 mètres de long et 14 120 tonnes de 
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 411 -->
 
 <!-- tableau id=p411-t300 pages=411 -->
 - **Titre** : 4.2 – Echéancier commandes/livraisons
@@ -16625,7 +16231,6 @@ Engagements – paiements effectués au 31/12/2008
 Jusqu’en 2006, les AE destinées au CEA faisaient l’objet d’une procédure particulière de transferts qui n’étaient pas pris en compte dans les outils comptables (reste à payer). Les engagements 2009 au profit du CEA comprennent, d’une part, les versements en AE au CEA et, d’autre part, l’achèvement de la régularisation comptable, amorcée en
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 2007, grâce à des AE ouvertes par la LFR 2008. Cette régularisation ne génère pas de dette supplémentaire pour l’État. SOUS-ACTION n° 14 : Assurer la crédibilité technique de la dissuasion M51
 
@@ -16650,7 +16255,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Assurer le renouvellement des missiles me
 Programme M51 : ce programme correspond à la conception et à la réalisation du vecteur M51. Il ne comprend pas la réalisation des têtes nucléaires emportées par le vecteur ni les travaux d'adaptation des SNLE au missile. Le missile M51 existera en deux versions : le M51.1, mis en service en 2010, sera équipé des têtes nucléaires TN75 actuelles ; le M51.2, à partir de 2015, emportera les têtes nucléaires TNO, ainsi que de nouvelles aides à la pénétration plus performantes. La TNO remplacera à partir de 2015 la TN 75 actuelle : son concept a été validé lors des dernières campagnes d'essais et sa garantie de fonctionnement sera assurée par la simulation. Adaptation au M51 – part environnement : l’objet de cette opération est d’assurer l’adaptation au M51 des infrastructures des pyrotechnies de l’Ile Longue et de Guenvenez. Ces travaux de génie civil sont nécessaires à l’accueil et à la mise en œuvre du système d’armes M51 à l’horizon de 2010. III - DESCRIPTION TECHNIQUE 3.1 – Performances Le M51 est un missile à têtes multiples, à capacité intercontinentale. Plus grand et plus lourd que son prédécesseur le M45, il dispose d'une capacité d’emport supérieure et adaptable, donc d’une meilleure portée, et bénéficiera dans sa version 2 d'une meilleure aptitude à pénétrer les défenses adverses grâce à la furtivité des têtes et aux nouvelles aides à la pénétration associées. Son niveau de sûreté nucléaire est accru.
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 413 -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
@@ -16694,7 +16298,6 @@ Le calendrier ci-dessus corrige une erreur matérielle du PAP 2009 sur la date d
 La commande du troisième lot de missiles M51 a constitué l’engagement majeur de l’année 2009. L’écart entre les paiements prévus et réalisés est principalement dû au paiement des reports de charges constatés à fin 2008.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p414-t139 pages=414 -->
 - **Titre** : 5.2 - Utilisation des crédits (en M€)
@@ -16741,7 +16344,6 @@ Le programme « Adaptation M51 » comprend :
 - l'adaptation au M51 du centre d'entraînement des forces sous-marines.
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 415 -->
 
 III - DESCRIPTION TECHNIQUE 3.1 – Performances Les sous-marins doivent être adaptés au missile M51, vecteur d’une plus grande taille et plus lourd que le missile M45.
 
@@ -16790,7 +16392,6 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 Engagements – paiements effectués au 31/12/2008
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p416-t146 pages=416 -->
 - **Titre** : 2009 2010 2011 Ult. Total
@@ -16831,7 +16432,6 @@ Le périmètre du programme M2000N-K3 comprend :
 Le marché principal est passé en co-traitance à Dassault Aviation, MBDA-F et Thales Optronique. Dassault Aviation assure la coordination technique.
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 417 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -16877,7 +16477,6 @@ Pour le M 2000N, les principaux engagements concernent la fin du développement 
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p418-t133 pages=418 -->
 - **Titre** : 2009 2010 2011 Ult. Total
@@ -16914,7 +16513,6 @@ ASMPA : missile air-sol emportant la charge nucléaire de nouvelle génération 
 Maître d'œuvre industriel : MBDA France ; Principaux sous-traitants et coopérants : Roxel, Thales, IN SNEC, ASB, Daher Lhotellier ; La réalisation du programme permet au maître d'œuvre de pérenniser son savoir faire sur le créneau très spécifique des missiles à statoréacteur et de maintenir le noyau de compétences nécessaires au développement et au maintien en condition opérationnelle des missiles air-sol stratégiques. Charge utile TNA : CEA-DAM.
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 419 -->
 
 <!-- tableau id=p419-t165 pages=419 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -16966,7 +16564,6 @@ L’écart sur les livraisons réalisées n’a pas de conséquence opérationne
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p420-t133 pages=420 -->
 - **Titre** : 2009 2010 2011 Ult. Total
@@ -17003,7 +16600,6 @@ Les travaux sont principalement mis en œuvre par la direction des applications 
 Sans objet.
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 421 -->
 
 <!-- tableau id=p421-t185 pages=421 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
@@ -17058,7 +16654,6 @@ La sous-action finance notamment :
 - l’entretien et l’adaptation des moyens d’essai à terre de la propulsion nucléaire navale ;
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - la réalisation d'études d'adaptation opérationnelle au profit de la FOST, les opérations de modernisation du Monge, le démantèlement des SNLE type « Le Redoutable » et le démantèlement des missiles M45.
 
@@ -17087,7 +16682,6 @@ Le décalage concernant l’opération « rénovation OACI M2000N » résulte d�
 La commande du premier lot d’équipements (répondeurs IFF), qui fait partie d’un marché mutualisé entre diverses opérations d’armement, est différée à 2010 en raison d’un retard industriel de fourniture de prestations préalables.
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 423 -->
 
 <!-- tableau id=p423-t172 pages=423 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
@@ -17132,7 +16726,6 @@ Jusqu’en 2006, les AE destinées au CEA faisaient l’objet d’une procédure
 I - BESOINS OPERATIONNELS 1.1 - Nature Assurer l’entretien et le soutien des moyens des forces aériennes et navales nécessaires à la réalisation de la mission de dissuasion.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p424-t157 pages=424 -->
 - **Titre** : 1.2 – Cible
@@ -17175,7 +16768,6 @@ La sous-action finance :
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 425 -->
 
 <!-- tableau id=p425-t139 pages=425 -->
 - **Titre** : 4.2 – Echéancier commandes/livraisons
@@ -17239,7 +16831,6 @@ Engagements – paiements effectués au 31/12/2008
 Jusqu’en 2006, les AE destinées au CEA faisaient l’objet d’une procédure particulière de transferts qui n’étaient pas pris en compte dans les outils comptables (reste à payer). Les engagements 2009 au profit du CEA comprennent, d’une part, les versements en AE au CEA et, d’autre part, l’achèvement de la régularisation comptable, amorcée en
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 2007, grâce à des AE ouvertes par la LFR 2008. Cette régularisation ne génère pas de dette supplémentaire pour l’État. SOUS-ACTION n° 23 : Assurer la crédibilité technique de la posture - toutes opérations
 
@@ -17277,7 +16868,6 @@ La sous-action recouvre :
 - la réalisation d’expertise en matière de techniques ou de systèmes proliférants et participation aux travaux des organisations internationales. III - DESCRIPTION TECHNIQUE 3.1 – Performances Réseaux de transmissions nucléaires maillés et durcis aux agressions mécaniques et électromagnétiques (IEMN) comportant des réseaux de transport et des réseaux d’élongation.
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 427 -->
 
 3.2 - Aspects industriels et commerciaux - Évolutions Ramses III : le maître d'œuvre est Thales ; les coopérants sont EADS et Ineo Defense ;
 
@@ -17324,7 +16914,6 @@ S’agissant de Transoum, le jalon « commande d’un réseau en 2009 » figuran
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les principaux engagements de 2009 concernent :
 
@@ -17372,7 +16961,6 @@ Jusqu’en 2006, les AE destinées au CEA faisaient l’objet d’une procédure
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 429 -->
 
 <!-- tableau id=p429-t150 pages=429 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -17422,7 +17010,6 @@ Cet écart de 490 M€ en CP s’explique en partie par les crédits du plan de 
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p430-t132 pages=430 -->
 - **Titre** : AU TITRE DE L’EXERCICE 2009
@@ -17479,7 +17066,6 @@ PLR (b)
 I - BESOINS OPERATIONNELS 1.1 - Nature Le SCCOA est un programme incrémental destiné à doter l'armée de l'air, d'une capacité de gestion globale des systèmes d'armes à partir d'un commandement unique des opérations aériennes, fortement automatisé, rapidement renseigné et jouissant d'un niveau d'interopérabilité élevé avec les armées françaises et étrangères (cf. programme ACCS* de l'OTAN). Les systèmes développés s'appuient sur ceux déjà existants. Ils doivent également être compatibles avec les systèmes civils de la circulation aérienne. Ils accompagnent les évolutions nécessaires au resserrement du dispositif de contrôle aérien.
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 431 -->
 
 *- Air Command and Control System (système de commandement et de contrôle aérien). Depuis 2006, la conduite du programme MARTHA a été fusionnée avec celle du SCCOA. Toutefois, le suivi de MARTHA étape 1 et 2, antérieurement effectué respectivement dans les sous-actions 39 et 28, a intégré cette sous-action en 2009. 1.2 – Cible
 
@@ -17501,7 +17087,6 @@ SCCOA étape 3 : * conception du système d'ensemble et de coordination des opé
 Maîtrise d'œuvre système SCCOA 3 : groupement industriel (Thales, EADS, CS Communications…).
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Consultation internationale pour les opérations réalisées dans le cadre de l'OTAN. Consultation européenne envisagée pour la rénovation de la couverture radar en métropole. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -17544,7 +17129,6 @@ Engagements – paiements effectués au 31/12/2008
 L’écart sur le reste à payer fin 2008 résulte de moindres paiements en 2008 liés aux difficultés techniques rencontrées sur le programme, principalement sur les radars PAR NG.
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 433 -->
 
 <!-- tableau id=p433-t146 pages=433 -->
 - **Titre** : 2009 2010 2011 Ult. Total
@@ -17578,7 +17162,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Le rôle de l’OE SIC Terre est de rasse
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -17602,7 +17185,6 @@ Trois grands jalons ont été identifiés et permettent de répondre au besoin g
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 435 -->
 
 <!-- tableau id=p435-t259 pages=435 -->
 - **Titre** : 3.2 - Aspects industriels et commerciaux
@@ -17643,7 +17225,6 @@ Trois grands jalons ont été identifiés et permettent de répondre au besoin g
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p436-t139 pages=436 -->
 - **Titre** : 4.2 – Échéancier commandes-livraisons
@@ -17687,7 +17268,6 @@ Trois grands jalons ont été identifiés et permettent de répondre au besoin g
 Les principales commandes maintenues en 2009, simultanément aux travaux de réorientation, concernent les terminaux SITEL, ainsi que les kits SIR nécessaires à la réalisation des installations en cohérence avec l’avancement du programme VBCI.
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 437 -->
 
 Le fort écart sur les AE est lié à la suspension des commandes en cohérence avec la réorientation de la démarche de réalisation des SIOC de l’armée de terre. L’écart important en CP est lié à la résiliation de contrats en cours et à la suspension des commandes prévues en 2009. 5.2 - Utilisation des crédits (en M€)
 
@@ -17731,7 +17311,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Le programme SIC21 a pour objet le dével
 La cible est indiquée en nombre de sites équipés.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -17780,7 +17359,6 @@ Pour le développement du système, la maîtrise d'œuvre industrielle assurée 
 Les calendriers ci-dessus prennent en compte les évolutions de cible mentionnées supra et les résultats des travaux de programmation.
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 439 -->
 
 <!-- tableau id=p439-t173 pages=439 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
@@ -17827,7 +17405,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Approvisionner des données numériques d
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -17858,7 +17435,6 @@ La réalisation V1, aujourd’hui terminée, reposait sur des contrats avec SPOT
 Le décalage de la livraison de « Kheper » résulte de la notification tardive de la commande, mesure prise dans le cadre des travaux de programmation et d’un retard industriel.
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 441 -->
 
 <!-- tableau id=p441-t139 pages=441 -->
 - **Titre** : 4.2 – Echéancier commandes/livraisons
@@ -17904,7 +17480,6 @@ Engagements – paiements effectués au 31/12/2008
 Cf. § 5.1.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION n° 28 : Commander et conduire - Autres opérations
 
@@ -17923,7 +17498,6 @@ Sans objet II - CONTENU PHYSIQUE Les principaux programmes ou opérations d’ar
 Les industriels titulaires des contrats liés à ces opérations assurent la maîtrise d’œuvre de ces affaires. Il s’agit entre autres de Thales Communications France, EADS, Thales Raytheon Système, SAGEM et MBDA.
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 443 -->
 
 <!-- tableau id=p443-t165 pages=443 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -17967,7 +17541,6 @@ Les principales commandes passées en 2009 ont concerné la chaîne géographiqu
 -l’augmentation du périmètre de la tranche ferme de la chaîne géographique projetable ; -la commande de fonctionnalités nouvelles pour les opérations SCIPIO et SIC PSP ; -la commande de données géographiques et d’équipements de préparation de mission du programme RAFALE dans le cadre du plan relance de l’économie. L’écart en CP résulte principalement des moindres paiements sur la chaîne géographique projetable dont le contrat a été notifié en décembre et aux paiements du plan de relance de l’économie.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p444-t139 pages=444 -->
 - **Titre** : 5.2 - Utilisation des crédits (en M€)
@@ -18006,7 +17579,6 @@ Cf. § 5.1. Dans le cadre du plan de relance de l’économie, il a été réali
 I - BESOINS OPERATIONNELS 1.1 - Nature SOCRATE (système opérationnel constitué à partir des réseaux d’armées pour les télécommunications) est le réseau de télécommunication interarmées fixe à couverture nationale. Il garantit le transport des communications opérationnelles de toutes natures (données informatiques, voix, etc.) entre les sites d’armées et répond au besoin opérationnel de « noyau dur » de télécommunication, nucléaire et non nucléaire. Il raccorde les réseaux de desserte des différentes armées et s'interconnecte aux principaux systèmes de télécommunications environnants, nationaux (SYRACUSE, ARISTOTE, etc.) et alliés.
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 445 -->
 
 <!-- tableau id=p445-t145 pages=445 -->
 - **Titre** : 1.2 – Cible
@@ -18036,7 +17608,6 @@ La maîtrise d’œuvre industrielle est confiée à Thales Communications. La c
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p446-t139 pages=446 -->
 - **Titre** : 4.2 – Echéancier commandes/livraisons
@@ -18084,7 +17655,6 @@ Engagements – paiements effectués au 31/12/2008
 Cf. § 5.1.
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 447 -->
 
 ###### SOUS-ACTION n° 32 : Communiquer - SYRACUSE III
 
@@ -18120,7 +17690,6 @@ Le système SYRACUSE III est constitué :
 - de stations au sol fixes et de terminaux fixes d’infrastructure, déployables ou embarqués sur drones. Les stations livrées au titre de l’opération COMCEPT sont des terminaux fixes ou mobiles, pour utilisateur naval ou terrestre.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 III - DESCRIPTION TECHNIQUE 3.1 - Performances Système SYRACUSE III :
 
@@ -18143,7 +17712,6 @@ III - DESCRIPTION TECHNIQUE 3.1 - Performances Système SYRACUSE III :
 SYRACUSE III : Segment spatial : maîtrise d'œuvre industrielle par Thales Alenia Space France (anciennement Alcatel Espace) / sous-traitant : Thales Communications France Segment sol : maîtrise d'œuvre industrielle par Thales Communications France / Sous-traitants. Ce programme est dimensionnant pour l'industrie spatiale française et européenne (Thales Alenia Space et Eads Astrium) et pour l’industrie des télécommunications militaires (Thales Communications France). Il génère une activité vitale pour l'emploi de PME comme SODIELEC-DATENO (Dinard-35) et IN-SNEC (Bretteville l'Orgueilleuse-14) et AMP-C3C (Les Ulis-91). Les satellites Syracuse 3A et 3B permettent à la France de continuer à remplir un rôle majeur au profit de l'OTAN en tant que fournisseur de capacités de télécommunications par satellite. Dans ce cadre et pour honorer des accords bilatéraux, les programmes nationaux Syracuse II et Syracuse III ont été complétés par des coopérations avec le Royaume-Uni, la Belgique, l'Espagne et l'Allemagne (location de capacités, extension de couverture ou secours mutuel en cas d'indisponibilité d'un satellite). COMCEPT/ATHENA : Ce projet est dimensionnant pour l'industrie spatiale française et européenne quant à l’utilisation des technologies adaptées à la bande Ka militaire.
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 449 -->
 
 <!-- tableau id=p449-t165 pages=449 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier  SYRACUSE III :
@@ -18199,7 +17767,6 @@ SYRACUSE III : Segment spatial : maîtrise d'œuvre industrielle par Thales Alen
 Un retard industriel sur la production des stations « portables » a conduit à un décalage des livraisons de 2009 à 2010. Le calendrier de commande des stations sol SYRACUSE III résulte d’une anticipation de commande en 2008 et de la mise en œuvre du plan de relance de l’économie.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
@@ -18236,7 +17803,6 @@ Engagements – paiements effectués au 31/12/2008
 Cf. § 5.1. La mise en œuvre du plan de relance de l’économie a permis, en 2009, la commande de 28 stations supplémentaires pour un montant de 41 M€ d’engagement dont 3 M€ issus des crédits relance et donnant lieu à 19,3 M€ de paiement en 2009.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 451 -->
 
 ###### SOUS-ACTION n° 33 : Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR)
 
@@ -18267,7 +17833,6 @@ Le programme MELCHIOR est un programme d’armement livrant aux armées un syst�
 - l’utilisation de calculateurs supportant les logiciels de préparation des réseaux d’exploitations des radios HF, de messagerie et de gestion des médias ;
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - la constitution des stations tactiques à dos d’homme, sur véhicules des armées (de la P4 armée commando spécial au VAB PC régimentaire et caissons d’infrastructure) ;
 
@@ -18312,7 +17877,6 @@ La commande des 295 stations a été réalisée le 23/12/2009 (le cumul des stat
 L’écart en AE résulte essentiellement du décalage de la commande des stations VS2. L’écart en CP s’explique par l’hypothèse faite en LFI du recours à des ressources exceptionnelles (CAS « Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien »).
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 453 -->
 
 <!-- tableau id=p453-t165 pages=453 -->
 - **Titre** : 5.2 - Utilisation des crédits (en M€)
@@ -18355,7 +17919,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Le PR4G VS4-IP doit répondre à l'accroi
 Le programme PR4G VS4-IP est un programme d’armement livrant aux armées un système de communications tactiques complet, c'est-à-dire incluant des postes en version station véhicule et portable (émetteurs-récepteurs, combinés téléphonique, antennes et aériens, installations et claie de portage), un système de soutien et ainsi qu’un ensemble de logiciels.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 III - DESCRIPTION TECHNIQUE 3.1 – Performances Le PR4G VS4-IP propose de nouveaux services sur le PR4G et une augmentation de débit sur ces services (un multiplexage phonie-données pour permettre la simultanéité de la transmission dans ces deux modes et une interface de type IP pour préparer la numérisation de l’espace de bataille). Les performances de ce matériel sont :
 
@@ -18391,7 +17954,6 @@ III - DESCRIPTION TECHNIQUE 3.1 – Performances Le PR4G VS4-IP propose de nouve
 La commande de la dernière tranche de production a été anticipée fin 2008. Un problème qualité détecté dans la chaîne de production industrielle lors d’une phase d’acceptation d’un lot produit en septembre 2009 a conduit à décaler en 2010 une partie des livraisons prévues en 2009.
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 455 -->
 
 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
@@ -18434,7 +17996,6 @@ Cf. § 5.1. SOUS-ACTION n° 35 : Communiquer - Autres opérations
 I - BESOINS OPERATIONNELS 1.1 – Nature La sous-action « Communiquer - autres opérations » regroupe l’ensemble des opérations du domaine n’ayant pas fait l’objet d’une sous-action dédiée. L’amélioration de la capacité d’échanges opérationnels pour tous les acteurs de la Défense passe par la généralisation de la mise en réseau et l’augmentation de l’interopérabilité. Les systèmes objet de cette sous-action y contribuent. Ils concernent aussi bien les moyens de communication d’infrastructure et de théâtre, que les moyens d’élongation et de desserte. Elle traite également des produits de sécurité nécessaires à la protection des informations et des échanges. Ces programmes et opérations sont menés au profit des trois armées, ainsi que de l’état major des armées. Elle comprend également le suivi en service de moyens de communication navals et aéroportés.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p456-t152 pages=456 -->
 - **Titre** : 1.2 – Cible
@@ -18458,7 +18019,6 @@ Cette sous-action finance entre autres les opérations :
 - l’opération TEOREM vise à équiper en téléphones chiffrant les hautes autorités de l’Etat, les forces armées et différents ministères traitant des informations classifiées de défense. Le système TEOREM permettra la protection en confidentialité et en intégrité des communications phoniques jusqu’au niveau Secret Défense, - l’intranet classifié de défense (INTRACED) permettra d’offrir une capacité d’échanges et de travail en commun entre tous les sites opérationnels du ministère, en apportant un ensemble de services communs ; -l'opération TELCOMARSAT a pour but de donner à la marine des moyens de communication par satellites civils, complémentaires de ceux proposés par le système militaire SYRACUSE, pour raccorder les bâtiments à des applications opérationnelles ou générales. L’opération comprend les études d’installation, la fourniture et l’intégration des équipements nécessaires aux communications par satellites civils pour les unités (bâtiments et sites à terre) et MCO initial associé ; -le réseau ASTRIDE apporte des moyens de communications complémentaires aux unités de niveau 4 (régiments et détachements de liaison), leur permettant d'accéder aux services offerts par le réseau tactique de zone RITA2G. Ce besoin découle de l'évolution des missions des PC sur le champ de bataille induisant un besoin accru en débit et portée des systèmes de transmission. ASTRIDE contribue à la certification HRF de l'OTAN. La sous-action traite du suivi en service de systèmes en phase d’utilisation et d’autres opérations parmi lesquelles, on peut citer : SELTIC (Système d'ELaboration, de Transport et de gestion des Clés), MUSE (Messagerie Universelle sécurisée), MATILDE (Modernisation et Amélioration des Transmissions Interarmées Longue DistancE), MTBA (moyens de télécommunications des bases aériennes), RDIP (Réseaux de dessertes IP), l’opération d’ensemble liaisons de données tactiques (OE LDT) et la valorisation du réseau intégré de transmission automatique (VALO RITA). La sous-action finance également les opérations assurant la cohérence d'ensemble et l’évolution des divers systèmes et équipements électroniques mis en œuvre par la composante aérienne (études, développement, travaux série, suivi en service et soutien, acquisition de moyens de mise en œuvre). Enfin, la sous-action finance les opérations : SOCRATE NG et RDIP, qui visent au renouvellement des réseaux militaires d’infrastructure métropolitains ; CONTACT, qui apportera les moyens de radio-communications tactiques pour les forces projetées.
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 457 -->
 
 III - DESCRIPTION TECHNIQUE 3.1 – Performances RIFAN : La desserte informatique à bord des bâtiments doit permettre de véhiculer des informations de type « Confidentiel Défense », « Secret OTAN », « Diffusion restreinte » et « Public ». L’administration de la totalité du réseau et des moyens de sécurité sera possible depuis la métropole. TEOREM : Les terminaux téléphoniques TEOREM pourront être utilisés comme terminaux fixes et/ou comme téléphones mobiles. Ils offriront un haut niveau de sécurité et intégreront pour cela des algorithmes et composants cryptographiques gouvernementaux. Ces terminaux fonctionneront sur un très large spectre de réseaux d’infrastructure (réseau interministériel RIMBAUD ou réseaux militaires types SYRACUSE, MTBA, RITA, MTGT, SOCRATE). INTRACED : Le système doit pouvoir être utilisé en permanence, en temps de paix, de crise comme de guerre, sur le territoire métropolitain comme sur les théâtres d'opérations, de la veille stratégique jusqu'à la conduite des opérations. Il doit garantir un échange sécurisé de données classifiées jusqu'au niveau secret (SD, SO), par l'interconnexion des sites du ministère de la défense avec les autres ministères, les réseaux alliés, OTAN ou de coalition de niveau équivalent. TELCOMARSAT : Les stations navales doivent permettre d’établir des liaisons point à point, dédiées et permanentes, avec des débits compris entre 256 kbit/s et 5 Mbit/s. ASTRIDE : Les stations ASTRIDE offriront des services de transmission de données et de phonie. Ces stations seront conditionnées sous différentes formes en fonction des contraintes spécifiques d'emploi : véhicule blindé, shelter ou colis aérotransportable. Suivi en service des moyens de communication des aéronefs : Il permet :
 
@@ -18471,7 +18031,6 @@ III - DESCRIPTION TECHNIQUE 3.1 – Performances RIFAN : La desserte informatiqu
 La maîtrise d’oeuvre de l’opération INTRACED a été confiée à un consortium regroupant Thales et EADS. Il est envisagé de réaliser le projet RDIP au travers d’un contrat de partenariat d’État (CPE). Tous les marchés SSI ont été notifiés à la société Thales Communications. Le développement et la réalisation du système TEOREM ont été confiés au maître d’oeuvre industriel Thales Communications. Il s’appuie sur plusieurs sous-traitants (Purple Labs, Telecom Design, Flextonics). Les industriels français concernés par l’étape 1 de RIFAN sont Thales Communications, INEO DCS et DCNS. L’étape 2 de RIFAN a été attribuée à un groupement constitué d’EADS, DCNS, Rohde & Schwarz et CS. L’opération TELCOMARSAT a été confiée au groupement d’industriels ASTRIUM/DCNS. La réalisation SELTIC a été effectuée sous la maîtrise d'oeuvre industrielle conjointe des sociétés Thales Communications et SAGEM SA.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p458-t165 pages=458 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -18520,7 +18079,6 @@ La maîtrise d’oeuvre de l’opération INTRACED a été confiée à un consor
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 459 -->
 
 Les études d’installation préliminaires des stations TELCOMARSAT ont montré la nécessité de conduire des études approfondies sur la stabilité des navires. Ces études complémentaires conduisent à décaler les commandes et les livraisons de six stations. Le déroulement de l’opération INTRACED a été revu compte tenu de l’évolution des besoins.
 
@@ -18567,7 +18125,6 @@ Les principaux engagements 2009 portent sur :
 - de l’engagement d’AE de report. Il est précisé que les crédits ATHENA pour un montant de 5,3 M€ ont par erreur été positionnés dans la sous-action 35 du PAP. La consommation des engagements 2009 est positionnée dans la sous-action 32. L’écart en CP s’explique par l’hypothèse faite en LFI du recours à des ressources exceptionnelles (CAS « Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien »).
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p460-t142 pages=460 -->
 - **Titre** : 5.2 - Utilisation des crédits (en M€)
@@ -18605,7 +18162,6 @@ Le programme Hélios II comprend :
 - la réalisation de la composante sol utilisateur constituée d'un centre principal et de cellules distantes, comprenant les fonctions de programmation, de réception, de production et d'exploitation des images. III - DESCRIPTION TECHNIQUE 3.1 – Performances Capacités d'observation de jour comme de nuit, par beau temps (très haute résolution (THR) en électro-optique (EO), haute résolution (HR) en infrarouge et haute résolution stéréo (SHR))
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 461 -->
 
 Par rapport à Hélios I : diminution du délai d'acquisition et de l'âge de l'information, augmentation du nombre d'images réalisables, diminution des distances d'enchaînement entre prises de vue, qualité supérieure des images - THR et SHR ; Durée de vie du satellite : cinq ans.
 
@@ -18645,7 +18201,6 @@ Organisation industrielle satellite : Maîtrise d'ouvrage : CNES Maîtrise d'œu
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p462-t139 pages=462 -->
 - **Titre** : 5.2 - Utilisation des crédits (en M€)
@@ -18691,7 +18246,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature La sous-action « Renseigner, surveiller,
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 463 -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -18736,7 +18290,6 @@ Les principales opérations de cette sous-action sont :
 - la partie exploitation des données et le MCO ne font pas partie du programme. Toutefois le financement du soutien est bien prévu sur cette sous-action.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 SSO : Le périmètre du programme SSO comprend :
 
@@ -18783,14 +18336,12 @@ SSO et Hélios ;
 - la mise en conformité vis-à-vis des exigences OACI à venir. RECO NG : le système fonctionne de jour comme de nuit, à grande distance (distance de sécurité) et à courte distance (très basse altitude et très grande vitesse). Les recueils peuvent être transmis en temps réel ou en temps différé, ils sont déclenchés en automatique selon une mission préparée sur le SLPRM ou en opportunité. L’exploitation des images est réalisée sur des stations SAIM (système d’aide à l’interprétation multi-capteurs) modifiées pour ce besoin. La nacelle qui est intégrée aux versions air et marine du Rafale répond aux exigences de tenue aux chocs à l’appontage et au catapultage.
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 465 -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
 UAV MALE : L’organisation industrielle reste à déterminer pour l’opération UAV MALE. Pour le SIDM en cours d’utilisation, le maître d’œuvre industriel est la société EADS avec comme principal sous-traitant IAI (Israël). MUSIS : L’organisation industrielle pour les satellites optiques est : ASTRIUM France maître d’œuvre satellite et Thales Alenia Space France maître d’œuvre instrument. L’organisation industrielle globale pour les satellites radars reste à déterminer. L’organisation industrielle pour la composante sol utilisateurs impliquera un consortium d’industriels européens des six pays partenaires. Ce consortium sera défini au cours du stade de conception. CERES : L'organisation industrielle mise en place pour réaliser les études d’architecture de Ceres est basée sur un consortium français constitué d'Astrium, Thales Systèmes Aéroportés et Thales Alenia Space et est ouverte à la coopération. SSO : Le segment sol utilisateur français COSMO SkyMed est acquis via un arrangement Défense française/Défense italienne, avec l’Agence Spatiale Italienne agence contractante, et ALENIA SPAZIO maître d’œuvre industriel. Les unités d’exploitation d’images sont développées par Thales Communications SA. Le segment sol utilisateur français SAR-Lupe est acquis via un arrangement Défense française/Défense allemande, avec le BWB, agence contractante, et OHB System, maître d’œuvre industriel. Le segment sol Défense PLEIADES est acquis au travers d’une convention entre la DGA et le CNES, ce dernier assurant le rôle de Maître d’œuvre Industriel du système PLEIADES. CLOVIS : L’organisation industrielle reste à déterminer. C160 Gabriel : La rénovation du système ELINT a été confiée à Thales Systèmes Aéroportés et la rénovation avionique est réalisée par le service industriel de l’aéronautique (SIAé). SDCA : La rénovation du système de communications a été confiée à Air France Industrie. La rénovation mi-vie est réalisée par l’intermédiaire de l’armée de l’air américaine selon la procédure FMS (Foreign Military Sale). Boeing est l’architecte industriel de la rénovation à mi-vie des flottes AWACS et Air France Industries est sous traitant de Boeing pour la réalisation des chantiers d’intégration. Hawkeye : Le Hawkeye est réalisé par Northrop Grumman Corporation aux Etats-Unis. Les acquisitions sont réalisées par l’intermédiaire de la marine américaine selon la procédure FMS (Foreign Military Sale). RECO NG : Maître d'œuvre industriel : Thales ; SAFRAN sous-traitant pour la fonction de préparation de mission.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p466-t165 pages=466 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -18883,12 +18434,10 @@ Le décalage du jalon CERES résulte de la signature tardive des accords de coop
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 467 -->
 
 Le retard de la mise en service du système COSMO-SkyMed a conduit à décaler en 2010 la livraison du segment sol français (opération SSO). Le décalage de la commande des mises à niveau Hawkeye est lié à la fourniture tardive d’une offre financière consolidée.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Compte tenu du décalage de la date de qualification de la nacelle RECO NG, seules deux nacelles ont pu être livrées en 2009. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
@@ -18935,7 +18484,6 @@ ont permis de garantir la disponibilité sur les théâtres d’opérations ext�
 - MUSIS dont la commande a été anticipée grâce au plan de relance de l’économie ;
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 469 -->
 
 - SSO en raison du décalage de paiement de TVA ;
 
@@ -18985,7 +18533,6 @@ Cf. § 5.1. Dans le cadre du plan de relance de l’économie, ont été command
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p470-t150 pages=470 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -19063,7 +18610,6 @@ AU TITRE DE L’EXERCICE 2009
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 471 -->
 
 ### Total P. 146 - action 8
 
@@ -19110,7 +18656,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature L'A400M est destiné à réaliser l'aéro
 L'A400M est un avion de transport équipé de quatre turbo-propulseurs à aile haute. Il dispose d'une forte vitesse de croisière haute altitude et d'une capacité à utiliser des terrains sommaires. Il est également destiné à ravitailler en vol des avions de combat, d'autres A 400 M et des hélicoptères. . La sous-action comprend également les prestations de soutien initial de la flotte A400M, pour lesquelles une approche multinationale est recherchée ainsi que certaines prestations liées à la formation des utilisateurs, pour lesquelles une coopération est également envisagée.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 III - DESCRIPTION TECHNIQUE 3.1 – Performances Les capacités de l'A 400 M devraient lui permettre de transporter 25 tonnes sur 3700 km ou 17 tonnes sur 5550 km. Il aura une charge maximale offerte de 32 tonnes. Il pourra également transporter 116 passagers. Vitesse de croisière normale : M 0,68. Concernant le soutien, les États participant au programme se sont accordés pour demander à l’organisme conjoint de coopération en matière d’armement (OCCAr) de passer un contrat portant sur un cœur commun des activités de soutien autour de la gestion de configuration. La France prépare en outre une coopération avec le Royaume-Uni sur les autres activités du soutien (maintenance et réparations).
 
@@ -19131,7 +18676,6 @@ La réalisation du programme est confiée à EADS (société Airbus Military Soc
 Le décalage du calendrier est dû à des difficultés industrielles, l’accord obtenu stabilise un nouveau calendrier pour le programme.
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 473 -->
 
 <!-- tableau id=p473-t139 pages=473 -->
 - **Titre** : 4.2 – Echéancier commandes/livraisons
@@ -19179,7 +18723,6 @@ Engagements – paiements effectués au 31/12/2008
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION n° 43 : Projeter les forces - Autres opérations
 
@@ -19212,7 +18755,6 @@ L'opération TLRA a pour objet la mise à disposition, sous forme de location, d
 5 La cible est signalée ici pour information, les équipements étant acquis au titre du programme A400M, qui fait l’objet d’une sous-action spécifique (cf. § II).
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 475 -->
 
 - la phase 2 couvre l’acquisition de quatre Falcon 2000 dotés d’une capacité EVASAN ainsi que l’adaptation des COMGOUV de l’ A319 restant. L’opération DIRCM (contre-mesures infrarouges à effet dirigé) vise à développer un système d’autoprotection pour avions de transport adapté aux menaces modernes. Elle est divisée en deux phases :
 
@@ -19229,7 +18771,6 @@ L'opération TLRA a pour objet la mise à disposition, sous forme de location, d
 Le contrat TLRA a été notifié à la société Ingepar (Caisse d’épargne qui a cédé ses parts à Céline Aviation et Margaux Aviation) et à la compagnie aérienne TAP. Il se compose d’une tranche ferme de cinq ans et de deux tranches conditionnelles de deux ans assorties d’une option d’achat. Le contrat AUG-Falcon a été notifié le 9 juillet 2008 à la société Dassault Aviation. Il se compose d’une tranche ferme couvrant l’acquisition des deux Falcon 7X, et de deux tranches conditionnelles de deux Falcon 2000 chacune. Le contrat AUG-Long Courrier a été notifié le 18 juillet 2008 à la société Sabena Technics, le développement et la réalisation du système COMGOUV étant confié à la société Thales (co-traitant).
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Une coopération franco-allemande est envisagée pour la réalisation de la phase 1 du contrat DIRCM. Pour l’EPC, le maître d’œuvre est Airborne Systems Ltd. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -19279,7 +18820,6 @@ Les décalages de calendrier sont liés :
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 477 -->
 
 <!-- tableau id=p477-t113 pages=477 -->
 | Opérations | Années |  | Avan t 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
@@ -19349,7 +18889,6 @@ Engagements – paiements effectués au 31/12/2008
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Dans le cadre du plan de relance de l’économie, les équipements de santé du BPC n°3 ont été commandés pour un montant de 1,3 M€ (aucun paiement en 2009). SOUS-ACTION n° 46 : Assurer la mobilité - Rénovation Cougar
 
@@ -19380,7 +18919,6 @@ La rénovation des COUGAR de l’armée de terre consiste à :
 La maîtrise d’œuvre industrielle est assurée par Eurocopter.
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 479 -->
 
 <!-- tableau id=p479-t165 pages=479 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -19440,7 +18978,6 @@ L’écart en engagement en 2009 est dû à la notification fin 2008 d’une com
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION n° 47 : Assurer la mobilité - Hélicoptère NH 90
 
@@ -19466,7 +19003,6 @@ Le NH 90 est un hélicoptère bi-turbines avec un système d’armes intégré e
 Le programme est réalisé sous l’égide de l’organisation OTAN NAHEMO (NATO Helicopter Management Organization) qui comprend une agence, la NAHEMA, dans laquelle s’inscrit la maîtrise d’ouvrage nationale. La maîtrise d’œuvre est assurée par la SARL NH Industries qui regroupe les sociétés Eurocopter, Eurocopter Deutschland, Agusta/Westland et Stork/Fokker.
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 481 -->
 
 <!-- tableau id=p481-t165 pages=481 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -19520,7 +19056,6 @@ Les engagements 2009 portent sur l’acquisition du soutien. En AE, l’écart r
 Engagements – paiements effectués au 31/12/2008
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 L’écart entre les engagements prévus et réalisés en 2009 est dû à la notification dès la fin 2008 de la commande de 22 TTH, initialement prévue en 2009 au titre du PAP 2009.
 
@@ -19549,7 +19084,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature SPRAT Le Système de Pose RApide de Travu
 L’objectif est de disposer, pour l’armée de terre, d’un véhicule offrant, à un coût réduit, une protection balistique comparable à celle du VBL. Les unités bénéficiaires du PVP, équipés de VLTTP4 bâchés, doivent être équipées d’un véhicule dont le concept dépasse la simple protection modulaire rapportée. Deux versions sont développées : la version « commandement » et la version « rang ». Rénovation COUGAR GAM La sous-action comprend la rénovation de trois hélicoptères COUGAR de l’armée de l’air (GAM). Hélicoptères SECMAR La sous-action comprend l’acquisition de deux hélicoptères EC225 optimisés pour la réalisation des missions de secours maritime (SECMAR), décidée pour assurer la permanence de cette fonction à la suite du retrait des Super-Frelon. Cargos aériens légers L’acquisition de huit CN 235-300 est destinée à compenser le déficit capacitaire créé par le retard de l’A400M. Cette acquisition, en soulageant les flottes C160 et C130, doit permettre d’optimiser le plan général de transport et de conserver une capacité suffisante de maintien des compétences des équipages de transport tactiques et des troupes aéroportées.
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 483 -->
 
 <!-- tableau id=p483-t145 pages=483 -->
 - **Titre** : 1.2 – Cible
@@ -19594,7 +19128,6 @@ Le périmètre de l’opération comprend les véhicules et leur environnement l
 Le système est capable de s’intégrer dans un flot de circulation civil normal, avec une vitesse maximum de 110 km/h et une autonomie supérieure à 650 km. Ce véhicule dispose d’une protection balistique de niveau 2 et d’une arme d’autoprotection de 7,62 mm sur circulaire. Il peut transporter jusqu’à quatre passagers. Rénovation COUGAR GAM Voir performances sous-action 46.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Hélicoptères SECMAR Les hélicoptères de type EC225 assureront les missions :
 
@@ -19630,7 +19163,6 @@ L’industriel est la société Panhard General Defense issue du rachat de Panha
 Le décalage calendaire de la livraison du premier système SPRAT de série est lié à des difficultés industrielles. L’avancement de la date de livraison du dernier PVP est lié, d’une part, à l’augmentation de cadence contractualisée dans le cadre du plan de relance de l’économie et, d’autre part, à l’évolution de la cible.
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 485 -->
 
 <!-- tableau id=p485-t152 pages=485 -->
 - **Titre** : 4.2 – Echéancier commandes/livraisons
@@ -19688,7 +19220,6 @@ Les engagements 2009 recouvrent :
 - à la commande des deux hélicoptères de secours maritime en complément de la programmation initiale ;
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - à la commande de huit avions cargos aériens légers dans le cadre des mesures palliatives de l’opération A400M. L’écart en CP est lié :
 
@@ -19735,7 +19266,6 @@ Cf. 5.1. La mise en œuvre du plan de relance de l’économie a permis les comm
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 487 -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -19779,7 +19309,6 @@ Le programme se compose :
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p488-t181 pages=488 -->
 - **Titre** : Commentaires : cf § 4.2 5.2 - Utilisation des crédits (en M€)
@@ -19809,7 +19338,6 @@ I - BESOINS OPERATIONNELS – Nature Assurer les missions de ravitaillement en v
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 489 -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -19837,7 +19365,6 @@ Les travaux de rénovation avionique des ravitailleurs C-135 sont réalisés pou
 [^6]: 6 TCAS : Traffic alert and Collision Avoidance System 7 SVSR : Système Vidéo des Scènes de Ravitaillement 8 P-RNAV : Precision aRea NAVigation
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p490-t139 pages=490 -->
 - **Titre** : 4.2 – Echéancier commandes/livraisons
@@ -19884,7 +19411,6 @@ En 2009, les principaux engagements réalisés relatifs au C135 couvrent le reno
 - pour le CPE DAX, à la réalisation d’un nombre d’heures de vol inférieur à la prévision initiale.
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 491 -->
 
 <!-- tableau id=p491-t152 pages=491 -->
 - **Titre** : 5.2 - Utilisation des crédits (en M€)
@@ -19938,7 +19464,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Le bâtiment de projection et de commande
 - assurer des missions secondaires de soutien santé, de transport de fret et d’actions humanitaires.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p492-t145 pages=492 -->
 - **Titre** : 1.2 – Cible
@@ -19978,7 +19503,6 @@ La réalisation du bâtiment armé est confiée au groupement STX France Cruise 
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 493 -->
 
 <!-- tableau id=p493-t170 pages=493 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
@@ -20027,7 +19551,6 @@ Dans le cadre du plan de relance de l’économie, il a été réalisé l’acqu
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p494-t150 pages=494 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -20080,7 +19603,6 @@ Dans le cadre du plan de relance de l’économie, il a été réalisé l’acqu
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 495 -->
 
 AU TITRE DE L’EXERCICE 2009
 
@@ -20160,7 +19682,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Le missile de croisière naval (MDCN) vis
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -20204,7 +19725,6 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 Les commandes passées en 2009 portent sur la commande globale de 150 missiles, et sur la première tranche de travaux d’intégration au sous-marin Barracuda. L’écart en AE est principalement lié aux résultats de la négociation de la commande globale des munitions.
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 497 -->
 
 <!-- tableau id=p497-t139 pages=497 -->
 - **Titre** : 5.2 - Utilisation des crédits (en M€)
@@ -20247,7 +19767,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Le deuxième porte-avions aurait pour mis
 Navire de type porte aéronefs à catapultes et brins d’arrêt, tonnage approximatif de 70 000 t. III - DESCRIPTION TECHNIQUE 3.1 – Performances Capacité de mise en œuvre d'un groupe aérien de 40 aéronefs avec leurs armements, de surveillance à longue portée de l'espace aérien, d'auto-défense, de transmission de données à débit élevé. Interopérabilité avec les autres unités de la marine nationale et les forces navales étrangères. 3.2 - Aspects industriels et commerciaux
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p498-t165 pages=498 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -20307,7 +19826,6 @@ Engagements – paiements effectués au 31/12/2008
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 499 -->
 
 Les paiements prévus au-delà de 2011 correspondent au financement des catapultes, dont le contrat est suspendu, et n’interviendront qu’en cas de décision positive de réalisation du porte-avions n°2. SOUS-ACTION n° 58 : Frapper à distance - Armement air-sol modulaire (AASM)
 
@@ -20340,7 +19858,6 @@ L'AASM est modulaire. Chaque munition est composée des modules suivants :
 Maître d'œuvre industriel : SAFRAN pour le développement et la production des kits.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p500-t178 pages=500 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -20375,7 +19892,6 @@ La prise en compte, en cohérence avec le besoin opérationnel, d’une version 
 Les engagements 2009 couvrent le développement de la version laser et la commande de 680 kits (dans les versions INS/GPS et INS/GPS+LASER). L’écart sur les engagements 2009 est lié à la réduction de la quantité de kits commandés et au report des travaux de suivi en service. L’écart sur les paiements 2009 est lié au retard de livraison des kits.
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 501 -->
 
 <!-- tableau id=p501-t139 pages=501 -->
 - **Titre** : 5.2 - Utilisation des crédits (en M€)
@@ -20418,7 +19934,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature L'avion RAFALE est un appareil polyvalent
 Le périmètre du programme RAFALE comprend la fourniture de 58 avions marine et 228 avions air, avec leurs équipements de mission et leur stock de rechanges initial selon le contour défini dans le dossier de lancement de la production (DLP). Il comprend également les moyens de maintenance NTI1, NTI2, NTI3 (s'ils sont communs avec ceux du NTI1 ou du NTI2) et deux centres de simulation au standard F2. Certaines opérations ne font pas partie du périmètre du programme (par exemple : les moyens de préparation de mission, les armements de l'avion, l'industrialisation au-delà du 180ème avion). Deux avions marine et six avions air ont été retirés du périmètre du programme en 2006 suite à l’intégration de la fonction AGL (Armement Guidé Laser) et le développement et l’intégration d’équipements de nouvelle génération. La cible a été rendue conforme au périmètre du programme en 2008. La sous-action comprend également l’adaptation de l’ASMPA au RAFALE standard F3, dont la version marine opèrera à partir du porte-avions Charles De Gaulle.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Outre ce sous-ensemble du programme RAFALE, la sous-action comprend :
 
@@ -20449,7 +19964,6 @@ L'architecture industrielle du programme est confiée à Dassault Aviation. La c
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 503 -->
 
 <!-- tableau id=p503-t139 pages=503 -->
 - **Titre** : 4.2 – Echéancier commandes/livraisons
@@ -20502,7 +20016,6 @@ Les principales commandes de 2009 ont été :
 Engagements – paiements effectués au 31/12/2008
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p504-t146 pages=504 -->
 - **Titre** : 2009 2010 2011 Ult. Total
@@ -20543,7 +20056,6 @@ L’objet du programme est de :
 - réaliser 72 automoteurs neufs, - remettre à hauteur les 5 automoteurs d'avant-série (dont un des 5 automoteurs d'avant-série au titre de la tranche ferme série), - réaliser le MCO constructeur sur 5 ans à compter du 1er système livré.
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 505 -->
 
 III - DESCRIPTION TECHNIQUE 3.1 – Performances Les principales caractéristiques du système sont :
 
@@ -20598,7 +20110,6 @@ En 2009, 4 CAESAR supplémentaires ont été livrés aux forces fin décembre. V
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 En 2009, ont été engagées la revalorisation de 4 CAESAR ainsi que des hausses économiques. L’écart en AE correspond à la commande du soutien initial (3 ans) repoussée en 2010. L’écart en CP correspond au paiement des automoteurs dont la livraison a été avancée en 2009. 5.2 - Utilisation des crédits (en M€)
 
@@ -20639,7 +20150,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Fournir aux forces aériennes (armée de 
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 507 -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -20672,7 +20182,6 @@ La sous-action finance :
 SEM Std 5 : Le maître d’œuvre du contrat de développement est Dassault Aviation. En tant que co-traitants, Thalès Optronique et Thalès Communication fournissent les équipements B. En tant que sous-traitants, Thalès Avionique et 9 Organisation de l’aviation civile internationale
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Sagem fournissent les principaux équipements C. L’industrialisation est menée par le SIAé et les chantiers série de modification des avions sont assurés par le SIAé et la BAN Landivisiau. LRU : La maîtrise d’œuvre est assurée par Lockheed Martin pour les roquettes à charges explosives unitaires. La maîtrise d’œuvre de l’amélioration des lanceurs sera connue à l’issue de la procédure contractuelle en cours. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -20726,7 +20235,6 @@ En 2009, les principales commandes réalisées sont :
 - l’acquisition de 1200 fusées nouvelle génération FBM21 ;
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 509 -->
 
 - l’acquisition de 12 pods de désignation laser Damoclès MP et de munitions d’artillerie dans le cadre du plan de relance de l’économie ;
 
@@ -20769,7 +20277,6 @@ Cf. § 5.1. La mise en œuvre du plan de relance de l’économie a permis :
 I - BESOINS OPERATIONNELS 1.1 - Nature Le système combattant Fantassin à Équipements et Liaisons Intégrés (FELIN) est destiné à valoriser les capacités des combattants débarqués. Grâce à une forte modularité, il pourra s’adapter à la diversité des situations opérationnelles et prendra en compte d’une manière globale les fonctions mobilité, observation, communication, agression, protection, soutien.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Il assurera notamment une autonomie, un fonctionnement en mode dégradé, une intégration dans les systèmes d’armes ou d’information actuellement en service, une capacité d’évolution en cohérence avec les missions du combattant débarqué. 1.2 – Cible
 
@@ -20790,7 +20297,6 @@ Le programme FELIN comprend :
 La maîtrise d'œuvre est assurée par la société SAGEM DEFENSE SECURITE, à l'issue d'une mise en concurrence sous forme de marchés de définition. Le programme est mené dans un cadre national ; des versions export de tout ou partie du système peuvent intéresser divers pays à l’intérieur ou en dehors de l’OTAN. Des échanges d’information sont entretenus entre les programmes européens, en particulier au sein du groupe OTAN AC 225 Topical group 1, dont le mandat est d’assurer l’interopérabilité des systèmes combattant.
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 511 -->
 
 <!-- tableau id=p511-t165 pages=511 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -20839,7 +20345,6 @@ Les principaux engagements 2009 concernent la commande de 16 454 systèmes FELIN
 Engagements – paiements effectués au 31/12/2008
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p512-t133 pages=512 -->
 - **Titre** : 2009 2010 2011 Ult. Total
@@ -20886,7 +20391,6 @@ Véhicule blindé à huit roues motrices servi par un équipage permanent de deu
 - autonomie : 750 km.
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 513 -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
@@ -20933,7 +20437,6 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 Les principaux engagements de 2009 concernent la commande de 285 VCI et 47 VPC. L’écart en AE traduit le résultat de la négociation permis par la commande globale des véhicules, le maintien de la cadence de production rendu possible par le plan de relance de l’économie et l’évolution des engagements de provision pour hausses économiques. L’écart en CP est lié à la mise en œuvre du plan de relance de l’économie et à la livraison anticipée de neuf véhicules.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p514-t139 pages=514 -->
 - **Titre** : 5.2 - Utilisation des crédits (en M€)
@@ -20976,7 +20479,6 @@ La mise en œuvre du plan de relance de l’économie a permis de renforcer le r
 La rénovation de l'AMX 10RC a pour objectif de maintenir sa capacité opérationnelle jusqu'en 2015-2020 par une opération de fiabilisation du châssis et par l'intégration d'un système d'information terminal (SIT), tout en optimisant l'ergonomie et les capacités d'évolution de la tourelle. Le programme comprend, outre la rénovation de 256 chars, le développement et la réalisation de 278 systèmes d’information terminaux (SIT) pour l'AMX 10RC et les VB2L. III - DESCRIPTION TECHNIQUE 3.1 – Performances L’AMX 10RC rénové devra être capable d’affronter les véhicules de reconnaissance adverses, les véhicules de combat de l’infanterie, voire certains chars légers. Il devra être capable d’arrêter momentanément une unité de chars moyens afin d’être en mesure soit de se dégager, soit de forcer l’ennemi à manœuvrer.
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 515 -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
@@ -21024,7 +20526,6 @@ Les principaux engagements 2009 concernent le contrat de sécurisation et péren
 Engagements – paiements effectués au 31/12/2008
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p516-t133 pages=516 -->
 - **Titre** : 2009 2010 2011 Ult. Total
@@ -21059,7 +20560,6 @@ A court et moyen termes, il est prévu deux versions d’hélicoptères biplaces
 Programme réalisé en coopération avec l’Allemagne et à partir de 2004 avec l’Espagne (HAD) dans le cadre de l’Organisation Conjointe de Coopération en matière d’Armement (OCCAR). Maître d’œuvre industriel : Eurocopter TIGER Gmbh.
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 517 -->
 
 <!-- tableau id=p517-t165 pages=517 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -21116,7 +20616,6 @@ Engagements – paiements effectués au 31/12/2008
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION n° 69 : Opérer en milieu hostile - Future torpille lourde (FTL)
 
@@ -21153,7 +20652,6 @@ L’opération ARTEMIS comprend l’acquisition de 93 torpilles de combat, le sy
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 519 -->
 
 <!-- tableau id=p519-t139 pages=519 -->
 - **Titre** : 4.2 – Echéancier commandes/livraisons
@@ -21207,7 +20705,6 @@ Engagements – paiements effectués au 31/12/2008
 I - BESOINS OPERATIONNELS 1.1 - Nature Les torpilles MU 90 ont pour objectif d'assurer la lutte contre les sous-marins nucléaires et conventionnels les plus performants. Cette torpille est mise en œuvre à partir de frégates, des avions de patrouille maritime ATL2 et des hélicoptères Lynx et NH90.
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p520-t146 pages=520 -->
 - **Titre** : 1.2 – Cible
@@ -21244,7 +20741,6 @@ Sur les 75 torpilles attendues en 2008, les 25 dernières ont été livrées en 
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 521 -->
 
 <!-- tableau id=p521-t162 pages=521 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €) AE CP
@@ -21291,7 +20787,6 @@ Engagements – paiements effectués au 31/12/2008
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -21335,7 +20830,6 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 523 -->
 
 Les commandes 2009 ont porté sur le développement de la version pour plateforme sous-marine SM39 B2 mod2, les travaux d’intégration au sous-marin Barracuda, ainsi que la fourniture de 40 kits de transformation pour la version aéroportée AM39. L’écart en AE résulte des négociations des travaux de transformation des munitions et d’intégration sur sous-marins. L’écart en CP résulte d’une avance sur le calendrier des travaux MM40. 5.2 - Utilisation des crédits (en M€)
 
@@ -21378,7 +20872,6 @@ Engagements – paiements effectués au 31/12/2008
 Le véhicule haute mobilité (VHM) est un véhicule partiellement blindé, articulé en deux modules et monté sur chenilles souples. Il sera décliné en trois versions. Certains VHM seront équipés de dispositifs spécifiques tels que la lame de déneigement, un outil de damage ou des treuils. Le VHM est destiné à équiper un groupement tactique interarmes (GTIA).
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 III - DESCRIPTION TECHNIQUE 3.1 – Performances Le véhicule articulé, chenillé disposant d'une protection balistique, est adapté aux terrains montagneux, enneigé, par grand froid. Il est apte à conduire des opérations d'infiltration ou de débordement rapide ou à contrôler le terrain. Ce véhicule permet d’opérer dans les zones humides et de participer aux opérations de débarquement, grâce à sa capacité amphibie.
 
@@ -21428,7 +20921,6 @@ Les 53 premiers VHM ont été commandés fin 2009. L’écart en AE est lié à 
 Engagements – paiements effectués au 31/12/2008
 
 <!-- p. 525 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 525 -->
 
 <!-- tableau id=p525-t133 pages=525 -->
 - **Titre** : 2009 2010 2011 Ult. Total
@@ -21471,7 +20963,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Les Frégates multimissions (FREMM) const
 Frégate de la classe des 6 000 tonnes, devant participer au renouvellement de la composante frégates et mettant en oeuvre des capacités anti-navires (8 missiles mer-mer), des moyens d’autodéfense aussi bien anti-aérienne (16 missiles ASTER 15) que contre les sous-marins (torpilles MU90 pour la version ASM) et des capacités de frappe dans la profondeur (16 missiles de croisière navals).
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La version FREDA dispose également, en plus des capacités d’autodéfense aérienne, de capacités de défense aérienne de zone (16 missiles ASTER 30). La capacité MdCN ne sera accessible que sous réserve du financement par l’exportation d’un développement et d’une qualification ad hoc. III - DESCRIPTION TECHNIQUE 3.1 – Performances Sa vitesse maximale est de 27 noeuds environ et sa distance franchissable de 6000 nautiques à 15 noeuds. Le système de combat prend en compte le programme SIC 21 pour assurer les fonctions de commandement. Il dispose d’un système de communication complet.
 
@@ -21502,7 +20993,6 @@ Le programme est conduit au sein de l’OCCAr en coopération avec l’Italie. L
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 527 -->
 
 <!-- tableau id=p527-t174 pages=527 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €) AE CP
@@ -21549,7 +21039,6 @@ Engagements – paiements effectués au 31/12/2008
 I - BESOINS OPERATIONNELS 1.1 - Nature Sous-marin de maîtrise des espaces maritimes, seul ou en coopération. Soutien de la force océanique stratégique (FOST) ou d'une force aéronavale. Opérations de projection de forces et de frappe dans la profondeur (missile de croisière). Opérations spéciales (commandos, nageurs de combat, mines...).
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p528-t146 pages=528 -->
 - **Titre** : 1.2 – Cible
@@ -21586,7 +21075,6 @@ Six sous marins  d'attaque, équipés d'une propulsion nucléaire et capables de
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 529 -->
 
 <!-- tableau id=p529-t174 pages=529 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €) AE CP
@@ -21631,7 +21119,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature L’objectif est le maintien de la capaci
 [^4]: 4 OACI : Organisation de l’Aviation Civile Internationale
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 pour le domaine naval :
 
@@ -21681,7 +21168,6 @@ LDT5,…) et de s’adapter aux évolutions nécessaires des composants ;
 [^5]: 5 LDT : Liaisons de données tactiques
 
 <!-- p. 531 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 531 -->
 
 - Intégration d’un système d’armes amélioré (liaison de données tactiques, senseur électro-optique, télémètre laser, système d’auto-protection, etc.). Lynx : intégration de la torpille MU 90. Puma et Gazelle : Mise aux normes OACI. MMP : Missile Moyenne Portée destiné à succéder au système d’arme MILAN actuellement en service. Véhicules blindés légers (VBL) : acquisition de véhicules en différentes versions : VBL, VB2L en Poste de Commandement (PC) et Patrouille Recherche Blindée (PRB). III - DESCRIPTION TECHNIQUE 3.1 – Performances ATL 2 : Les travaux lancés ont pour objectif de maintenir les performances actuelles des avions et d’apporter les améliorations nécessaires à la mise en conformité avec les normes de l’aviation civile (OACI) et à l’intégration d’armements nouveaux (torpille MU90). L’opération de rénovation des ATL2 est découpée en 2 phases :
 
@@ -21696,7 +21182,6 @@ Outre le SIAé, les principaux industriels concernés par la rénovation des ATL
 [^10]: 10 Electronic Support Measures.
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p532-t165 pages=532 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -21738,7 +21223,6 @@ Les travaux du stade de préparation de la rénovation de l’ATL2 ont montré l
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 533 -->
 
 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
@@ -21805,7 +21289,6 @@ Engagements – paiements effectués au 31/12/2008
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La mise en œuvre du plan de relance de l’économie a permis :
 
@@ -21836,7 +21319,6 @@ Dans le cadre du plan de relance de l’économie, cette sous-action comporte l�
 Le maître d’œuvre industriel est Eurocopter.
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 535 -->
 
 <!-- tableau id=p535-t165 pages=535 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -21891,7 +21373,6 @@ Engagements – paiements effectués au 31/12/2008
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p536-t147 pages=536 -->
 - **Titre** : ACTION n° 10 : Protection et sauvegarde
@@ -21941,7 +21422,6 @@ Engagements – paiements effectués au 31/12/2008
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 537 -->
 
 <!-- tableau id=p537-t137 pages=537 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMETRE HORS T2
@@ -22004,7 +21484,6 @@ PLR (b)
 2009 2010 2011 Après 2011
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION n° 78 : Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA)
 
@@ -22038,7 +21517,6 @@ Le MICA est un missile air-air à ailes longues, d'une longueur de 3,1m, d'une m
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 539 -->
 
 <!-- tableau id=p539-t139 pages=539 -->
 - **Titre** : 4.2 – Echéancier commandes/livraisons
@@ -22086,7 +21564,6 @@ Engagements – paiements effectués au 31/12/2008
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### SOUS-ACTION n° 79 : Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens
 
@@ -22122,12 +21599,10 @@ MIDE : missile air-air d'une longueur de 3,65 m, d'une masse de 185 kg et d'un d
 [^11]: 11 Multifunctional Information Distribution System – Low Volume
 
 <!-- p. 541 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 541 -->
 
 Mirage 2000D (M2000D) : Biplace dérivé du Mirage 2000N avec une avionique et un système de contre-mesures rénovés, disposant d'une capacité de tir « en aveugle ». Les évolutions dites « Post R2 » consistent à ajouter aux capacités opérationnelles du standard R2, livré dans le cadre du programme initial Mirage 2000D, la capacité de tir du missile SCALP EG (capacité en service), la transmission de données par liaison 16, l’ouverture de 2 configurations mixtes air-sol et la phonie protégée par SATURN. L’opération Enhanced Paveway comprend l’acquisition et l’intégration au Mirage 2000D d’une capacité de tir de précision tout temps et d’opportunité. Cette modification de l’avion est complétée par la modification d’armes à guidage laser existantes dans l’armée de l’air (ajout de la fonctionnalité GPS à l’arme). Rénovation mi-vie des Mirage 2000D (RMV M2000D) : cette opération, dont les premiers travaux de définition et de levée de risques seront lancés en 2010, dotera les Mirage 2000D d’une capacité multi-rôles a minima qui leur permettra de contribuer à la tenue des contrats opérationnels liés à la Posture Permanente de Sûreté (PPS) en ajoutant à l’avion une capacité air-air. Cette contribution permettra de ne pas limiter la capacité à projeter des Rafale sur des théâtres d’opérations. Par ailleurs, l’opération prévoit de transférer au Mirage 2000D la capacité d’écoute électromagnétique (ROEM), aujourd’hui dévolue au Mirage F1 CR, par l’intégration a minima du pod ASTAC. AVSIMAR : le volet 2009 de l’opération comprend la transformation de 2 « Falcon 50 » d’occasion, actuellement exploités par l’armée de l’air au sein de l’escadron de transport, d’entraînement et de calibration (ETEC), en avions de surveillance maritime (SURMAR). Ces travaux sont réalisés au titre du plan de relance de l’économie. Bâtiments de servitude : acquisition d’embarcations de surveillance et d’intervention (EBSLP - embarcations des brigades de surveillance du littoral et des ports civils et BIR – Barge d’incendie de rade, dans le cadre de la relance, ainsi que EDO - embarcations de drome opérationnelle), renouvellement du PES - parc des embarcations de servitude existants, acquisition d’embarcations pour le déploiement des commandos de marine (ECUME) Bâtiments d’instruction : renouvellement de la drome d’instruction de l’école navale (EDI : Embarcations de drome d’instruction) pour la formation initiale et le maintien des savoir faire dans le cadre du plan de relance de l’économie. Engin de débarquement amphibie : acquisition d’engins de débarquement amphibie dans le cadre du plan de relance de l’économie. SECOIA : Conception et réalisation d’une installation permettant la destruction des munitions chimiques anciennes, dans les conditions qui sont définies dans la convention DDSC-DGA. Elaboration des dossiers réglementaires nécessaires à la demande d’autorisation d’exploiter. Acquisition des moyens de transport des munitions chimiques anciennes. Acquisition de moyens de conditionnement des munitions chimiques anciennes nécessaires à leur stockage. Aménagement et sécurisation du site. La rénovation des hélicoptères FENNEC est prise en compte dans la sous-action 75. III - DESCRIPTION TECHNIQUE 3.1 – Performances MIDE : le MIDE est conçu pour intercepter une cible de type avion de chasse moderne à une distance de plusieurs dizaines de kilomètres. Mirage 2000-5 : Masse à vide : 7,5 tonnes ; moteur SNECMA M53 P2 de 9500 daN de poussée. Configuration: 4 MICA EM + 2 MAGIC + 2 x 2000 litres + 1 x 1300 litres. Adaptation au remplaçant du MAGIC : le standard SF1-IR donne au M2000-5 une meilleure capacité d’engagement en combat par l’intégration du missile Mica IR. Configurations :  4 MICA EM + 2 MICA IR/2MICA EM+4MICA IR/6MICA IR + 2 x 2000 litres + 1 x 1300 litres.
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 M2000D : Masse à vide : 7,8 tonnes ; Moteur SNECMA M53 P2 de 9500 daN de poussée. Temps maximal de vol (avec ravitaillement en vol) : 10 heures. Capacité de tir avec une précision métrique de jour et de nuit par beau temps (laser), capacité de tir « en aveugle » et de pénétration tout temps en suivi de terrain. Les évolutions post R2 permettent au M2000D de tirer à distance de sécurité grâce au missile de croisière SCALP EG, missile à la précision métrique tout temps. Elles permettront également une plus grande interopérabilité en milieu interallié par l’intégration de la transmission de données L16 qui confèrera à l’avion la capacité à opérer en réseau centré. Les kits Enhanced-Paveway II permettent d’ajouter au mode de guidage laser un mode de guidage GPS qui confère au porteur (Mirage 2000D) des possibilités d’emploi élargies (tir tout temps de précision). Rénovation mi-vie des Mirage 2000D (RMV M2000D) : les capacités à acquérir au titre de cette opération de lui conférer une capacité multi-rôle cohérente avec les besoins en opération. AVSIMAR : La transformation des « Falcon 50 ETEC » en version SURMAR comprend l’intégration d’un radar de surveillance OCEAN MASTER, l’intégration d’un FLIR et de moyens de communication VHF marine et la rénovation avionique. Bâtiments de servitude : ECUME : embarcation pour le déploiement des forces de commandos de marine à partir des bases navales et embarcables sur les bâtiments porteurs (FLF, FS, TCD, FREMM et BPC) ; longueur 9 m, déplacement 6 t, vitesse maximale supérieure à 40 nœuds. PES : missions polyvalentes en rade portuaire (transport de personnel, de matériel, mise en œuvre plongeurs, lutte contre l’incendie, pilotine, remorquage, surveillance …) ; longueur variable de 9 à 14 m, vitesse maximale variable de 4 à 20 nœuds. Sécoia : Le site d’élimination de chargements d’objets identifiés anciens (Sécoia) assurera la destruction des munitions anciennes collectées par la direction de la sécurité civile (DSC) du ministère de l’intérieur.
 
@@ -22138,7 +21613,6 @@ MIDE : programme mené en coopération avec Allemagne, Italie, Suède, Espagne e
 [^12]: 12 Service Industriel de l’Aéronautique.
 
 <!-- p. 543 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 543 -->
 
 Bâtiments de servitude et de service public : ces moyens sont acquis après mise en compétition à l’échelle européenne. Sécoia : le maître d’œuvre industriel pour la réalisation et l’exploitation de l’usine sera choisi à l’issue de la procédure contractuelle. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -22185,7 +21659,6 @@ Concernant Sécoia, il a été décidé en novembre 2008 d’arrêter le marché
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 En 2009, les principaux engagements ont porté sur :
 
@@ -22238,7 +21711,6 @@ La mise en œuvre du plan de relance de l’économie a permis :
 - la commande de la transformation de 2 Falcon 50 ETEC en Falcon 50 SURMAR pour des montants de 18,7 M€ d’engagement et de 11,6 M€ de paiement en 2009.
 
 <!-- p. 545 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 545 -->
 
 ###### SOUS-ACTION n° 82 : Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF)
 
@@ -22265,7 +21737,6 @@ Aster 30 pour système SAMP/T : missile bi étage à vecteur terminal (commun As
 Programme en coopération franco-italienne, intégré à l'OCCAR depuis 1999, et confié au GIE Eurosam formé par Thales et MBDA (France et Italie). Financement paritaire des travaux communs (développement, industrialisation, logistique).
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p546-t165 pages=546 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -22302,7 +21773,6 @@ Les écarts résultent principalement de la suspension des livraisons des muniti
 Les engagements 2009 portent sur des hausses économiques. L’écart en AE résulte notamment d’une adaptation de la provision pour hausses économiques.
 
 <!-- p. 547 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 547 -->
 
 <!-- tableau id=p547-t139 pages=547 -->
 - **Titre** : 5.2 - Utilisation des crédits (en M€)
@@ -22349,7 +21819,6 @@ Le programme RMV Mistral comprend le développement, la production du missile r�
 La maîtrise d’œuvre industrielle est confiée à la société MBDA.
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p548-t178 pages=548 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -22404,7 +21873,6 @@ Engagements – paiements effectués au 31/12/2008
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 549 -->
 
 ###### SOUS-ACTION n° 84 : Assurer la protection des forces et des sites - Frégate anti-aérienne HORIZON
 
@@ -22435,7 +21903,6 @@ La frégate, d'un déplacement d'environ 7 000 tonnes, a un rôle principal de c
 Programme mené en coopération franco-italienne. La joint venture de tête, HORIZON SAS, comprend DCNS côté français, ainsi que FINCANTIERI et FINMECCANICA regroupés en ORIZZONTE, côté italien. La conception de la plate-forme est assurée par FINCANTIERI et DCNS. Le développement du système de combat est assuré par EUROSYSNAV (DCNS et FINMECCANICA). La production et les essais sont réalisés par DCNS à Lorient côté français, et FINCANTIERI, côté italien.
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p550-t165 pages=550 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -22492,7 +21959,6 @@ La frégate FORBIN ayant été réceptionnée fin 2008, les paiements associés 
 <!-- /tableau -->
 
 <!-- p. 551 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 551 -->
 
 Les paiements associés à la réception de la frégate Chevalier Paul sont décalés en 2010 du fait de sa réception en fin d’année (factures non émises). SOUS-ACTION n° 85 : Assurer la protection des forces et des sites - Système principal de missiles anti-aériens (PAAMS)
 
@@ -22526,7 +21992,6 @@ II - CONTENU PHYSIQUE – Munitions communes au FSAF, composées d'un missile bi
 Maîtrise d’œuvre industrielle : Europaams, société anonyme de droit français détenue par la société UKAMS (société de droit anglais détenue à 100% par Matra BAe Dynamics (MBD) UK, devenu MBDA UK) et le GIE Eurosam (GIE formé par les sociétés MBDA et Thalès, maître d’œuvre de la variante Empar du PAAMS).
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p552-t165 pages=552 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -22576,7 +22041,6 @@ En 2009 a été commandée la deuxième phase de soutien initial du système. L�
 Engagements – paiements effectués au 31/12/2008
 
 <!-- p. 553 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 553 -->
 
 <!-- tableau id=p553-t133 pages=553 -->
 - **Titre** : 2009 2010 2011 Ult. Total
@@ -22599,7 +22063,6 @@ Engagements – paiements effectués au 31/12/2008
 I - BESOINS OPERATIONNELS 1.1 - Nature Cette sous-action prend en compte notamment : Bâtiments de la flotte : mise à niveau des moyens d'autodéfense des bâtiments de surface en particulier face aux menaces asymétriques Detecbio V1 : Système de détection et d’identification, au plus tôt, d’agents biologiques dans l’environnement (terre, air, mer) permettant de sauvegarder les personnes et limiter la réduction de capacité opérationnelle lors d’une agression biologique Opérations interarmées NRBC : Permettre aux armées de s’adapter aux évolutions inhérentes aux grands thèmes de la défense NRBC au travers d’expérimentations, de développements à cycle court et de compléments d’acquisition. Ces adaptations incluent la prise en compte de menaces émergentes dans le domaine biologique ainsi que celui des risques industriels Issan : Infostructure visant à fournir au service de santé des armées la numérisation de ses processus, les moyens de circulation de l’information et de télécommunications, les équipements adaptés aux attentes des forces projetées (numérisation de la médicalisation de l'avant, centre de télémédecine, surveillance épidémiologique, téléassistance médico-chirurgicale, téléformation…). Elle vise par ailleurs à offrir le plus haut niveau de prise en charge des blessés et des patients tout en contribuant à réduire les coûts de soutien santé (limitation du nombre des évacuations sanitaires, du nombre d’envoi des médecins). Elle permettra la continuité du suivi du patient en offrant le dialogue tout au long de la chaîne santé ainsi que l’accès en direct aux données des patients pris en charge. Enfin, elle contribuera fortement à rompre l'isolement des personnels de santé en opérations extérieures SPECTRE : disposer, au niveau du chef de section, d'un système de protection des éléments terrestres (SPECTRE) en cohérence avec les traités internationaux en vigueur permettant de surveiller, contrôler, interdire des itinéraires d'accès comme des zones, en particulier en milieu urbain, face à des personnels à pied.
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p554-t145 pages=554 -->
 - **Titre** : 1.2 – Cible
@@ -22628,7 +22091,6 @@ Bâtiments de la flotte : mise à niveau des moyens d'autodéfense rapprochée d
 - disposer d’une aptitude à la décontamination.
 
 <!-- p. 555 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 555 -->
 
 Opérations interarmées NRBC : Les performances visées pour les systèmes acquis au travers de ces opérations sont adaptées à l’évolution des menaces RBC susceptibles d’être rencontrées par les armées : toxiques chimiques industriels, radiations ionisantes de bas niveau, agents pathogènes et toxines. Le périmètre exact de couverture de certains matériels, notamment de détection, est classifié. Outre les performances NRBC proprement dites sont également recherchées des performances accrues en matière de durée de vie, de tenue aux environnements, d’ergonomie et de confort, et la réduction du coût global de possession. L’interarmisation des équipements, en voie de généralisation complète, contribue de manière déterminante à cette réduction. Les essais et évaluations menés permettent de tester des solutions nouvelles et d’évaluer des technologies émergentes ayant potentiellement des répercussions sur l’équipement des forces. Il s’agit de préparer la prochaine génération d’équipements afin de faire face à un panel de risques élargi. ISSAN : Etape 1 Le système modulaire de télétransmission de données médicales de théâtre doit permettre à un personnel, médecin ou non, auprès d'un ou plusieurs blessés, de transmettre vers les structures du service de santé des armées déployées sur un théâtre considéré, les données médicales nécessaire à un diagnostic à distance. Les échanges de données médicales doivent permettre aux structures de soins considérées de préparer l'accueil du ou des blessés pris en charge. Le centre de télémédecine est un système de routage et de traçabilité des demandes d'avis médical, émise par les médecins en OPEX, vers un ou plusieurs  experts situés dans un des hôpitaux d'instruction des armées en métropole. Les demandes d'avis médical peuvent être accompagnées d'imagerie médicale (scanner, photographie…). Le centre de télémédecine trace également les réponses apportées à ces demandes. Le système de surveillance épidémiologique en temps réel permet, depuis la métropole où un applicatif spécifique est installé, de suivre d'un point de vue épidémiologique les théâtres d'opération extérieure et est en mesure de donner une alerte de cet ordre vers le commandement. SPECTRE : Le lot unitaire permet d'assurer la protection initiale d'un petit détachement du niveau de la section en assurant la surveillance, l'alerte, l'évaluation de la menace et l'avertissement.
 
@@ -22637,7 +22099,6 @@ Opérations interarmées NRBC : Les performances visées pour les systèmes acqu
 DETECBIO V1 : Les maîtres d’œuvres industriels de chacune des composantes du programme ont été choisis en 2008 (EADS pour le marché « Samoa » et le groupement NBC-Sys (filiale de Nexter) / Bertin Technologies pour le marché « Fidgi »). Le programme est structurant pour la base industrielle et technologique de défense en matière de détection biologique. Opérations interarmées NRBC : Ces opérations permettent notamment de garantir un niveau d’activités suffisant pour certaines PME/PMI stratégiques du domaine NRBC, ces entreprises étant les seules au niveau national, voire international, à détenir certaines compétences et certains savoir-faire. Certains pays européens envisagent d’acheter sur étagère des équipements de défense NRBC lorsqu’ils seront disponibles. Les éventuelles demandes seront examinées au cas par cas. ISSAN : Les maîtres d'œuvre industriels de chacun de ces systèmes seront choisis en 2010 au terme de consultations dont le début est planifié fin 2009, début 2010. Le caractère tant civil que militaire de la télésanté permet d'ores et déjà de tisser des liens avec les projets civils en la matière. Les initiatives lancées par le civil permettront d'envisager le recours à certaines technologies "sur étagère". Il reste que les spécificités du service de santé des armées et de la gestion de crise civilo-militaire permettront de donner le la à nos confrères civils. SPECTRE : Le choix de l'industriel titulaire sera déterminé à l'issue de la consultation.
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p556-t165 pages=556 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -22679,7 +22140,6 @@ DETECBIO V1 : Les maîtres d’œuvres industriels de chacune des composantes du
 <!-- /tableau -->
 
 <!-- p. 557 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 557 -->
 
 Les principaux engagements 2009 concernent :
 
@@ -22738,7 +22198,6 @@ La mise en œuvre du plan de relance de l’économie a permis la commande de 15
 <!-- /tableau -->
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p558-t150 pages=558 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -22790,7 +22249,6 @@ La mise en œuvre du plan de relance de l’économie a permis la commande de 15
 <!-- /tableau -->
 
 <!-- p. 559 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 559 -->
 
 <!-- tableau id=p559-t133 pages=559 -->
 - **Titre** : AU TITRE DE L’EXERCICE 2009
@@ -22853,7 +22311,6 @@ Cette sous-action regroupe l’ensemble des dépenses de la direction générale
 - le retard de parution des textes relatifs au plan d’accompagnement des restructurations au sein de la DGA, ce qui a décalé vers 2010 certaines mutations ;
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - l’augmentation du poste des loyers (travaux rendus nécessaires dans l’attente d’investissements immobiliers retardés). La couverture financière de cette sous-action est assurée par des ressources budgétaires à hauteur de 70 %, le complément étant assuré par des ressources provenant de la vente de prestations. Ainsi, l’écart de 55,3 M€ par rapport à la ressource budgétaire prévue dans le PAP résulte de l’utilisation effective de fonds de concours et d’attribution de produits. Par rapport à 2008, les dépenses imputées sur cette sous-action s’inscrivent globalement en retrait de 6,6 M€. Cette baisse, principalement due aux efforts de rationalisation et de réduction des effectifs, recouvre des évolutions contrastées selon les agrégats :
 
@@ -22896,7 +22353,6 @@ Les écarts par rapport aux prévisions de consommation du PAP résultent princi
 - de l’adaptation des dépenses à la réactualisation du besoin dans le domaine des outils télématiques et informatiques spécifiques aux activités de la DGA.
 
 <!-- p. 561 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 561 -->
 
 <!-- tableau id=p561-t139 pages=561 -->
 - **Titre** : 2. Crédits liés à la structure
@@ -22937,7 +22393,6 @@ Les dépenses de ce poste sont très largement couvertes par des ressources extr
 - et d’un moindre besoin dans le domaine de l’achat, de la location et de l’entretien des matériels de transports dans les centres d’essais et d’expertises.
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p562-t139 pages=562 -->
 - **Titre** : 4. Crédits spécifiques
@@ -22983,7 +22438,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature L’objectif est d’assurer la pérennit
 - les investissements pour les installations nucléaires de la DGA.
 
 <!-- p. 563 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 563 -->
 
 ###### 1.2 – Cible
 
@@ -23006,7 +22460,6 @@ Sans objet II - CONTENU PHYSIQUE - Acquisition, évolutions et mises aux normes 
 - Investissements dans le domaine naval : DCNS est le principal industriel intervenant sur ces opérations.
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier Il s’agit essentiellement d’opérations à flux.
 
@@ -23037,7 +22490,6 @@ Entretien des moyens, infrastructures et réseaux techniques : des engagements c
 Engagements – paiements effectués au 31/12/2008
 
 <!-- p. 565 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 565 -->
 
 <!-- tableau id=p565-t133 pages=565 -->
 - **Titre** : 2009 2010 2011 Ult. Total
@@ -23060,7 +22512,6 @@ Dans le cadre du plan de relance de l’économie, des opérations d’investiss
 Cette sous-action répond au besoin d’interface entre les forces opérationnelles et la conduite des programmes et opérations d’armement, ainsi qu’à l’évaluation approfondie des armements et équipements des forces terrestres. Il s’agit de contribuer à la conduite de 360 programmes ou opérations allant du plus simple au plus complexe : char Leclerc, hélicoptères, SICF (système d’information pour le commandement des forces), engins de chantier, optronique. La section technique de l’armée de terre (STAT) est déployée sur plusieurs sites du territoire national, à proximité des unités opérationnelles spécifiques. On trouve ainsi à Satory cinq groupements (armes de mêlée / facteurs humains, artillerie, mobilité / NBC, surveillance du champ de bataille et guerre électronique et systèmes de communication et d’information), tandis que Valence accueille le groupement aéromobilité et Toulouse le groupement aéroporté. Depuis le 1er janvier 2009, le groupement aéromobilité de la section technique de l’armée de terre (GAMSTAT) est rattaché à la base de défense expérimentale de Valence. La dotation correspondante n’était pas connue au moment du PAP. En cours de gestion, un transfert de crédits d’un montant de 0,69 M€ a ainsi été effectué. En cours d’année, les effectifs réalisés de la STAT ont diminué de 9,5 %, notamment ceux du GAMSTAT qui ont baissé de 20 % avec la montée en puissance de la base de défense de Valence. La STAT a conduit la quasi-totalité des évaluations et expérimentations technico-opérationnelles (EVTO-EXTO) prévues. En complément des activités principales, le soutien aux forces, en particulier au titre du soutien direct au profit des opérations extérieures, a significativement augmenté (+ 42,2 % en 2009 contre + 14,8 % en 2008). En revanche, les activités de soutien aux exportations ont diminué par rapport à 2008 (- 40%).
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -23097,7 +22548,6 @@ Les écarts par rapport aux prévisions de consommation du PAP résultent princi
 L’écart résulte du transfert opéré pour le soutien du GAMSTAT au sein de la base de défense de Valence, pour un montant de 0,15 M€.
 
 <!-- p. 567 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 567 -->
 
 <!-- tableau id=p567-t139 pages=567 -->
 - **Titre** : 3. Autres crédits liés à l'activité
@@ -23139,7 +22589,6 @@ Le centre d'expérimentations pratiques et de réception de l'aéronautique nava
 -il effectue, sur demande de la direction générale de l'armement (DGA), des essais techniques particuliers, des essais de réception et des essais officiels d'intégration de systèmes d'armes ; - il étudie et valide des améliorations de matériels en service dans l'aéronautique navale ;
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 -il assure les vols à caractère technique des aéronefs de l'aviation navale lors de leur livraison à la marine après des opérations de maintenance chez les industriels ; - il élabore et tient à jour les programmes des vols techniques, de réception et de mise au point des aéronefs de l'aviation navale ; - il peut également prêter son concours à d'autres organismes pour l'exécution d'évaluations ou d'essais spécifiques. Organisme mixte (DGA et marine), la commission permanente des programmes et des essais (CPPE) rend des avis :
 
@@ -23169,7 +22618,6 @@ L’écart par rapport à la prévision du PAP résulte des actions de maîtrise
 <!-- /tableau -->
 
 <!-- p. 569 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 569 -->
 
 <!-- tableau id=p569-t139 pages=569 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -23217,7 +22665,6 @@ Le centre d'expériences aériennes militaires (CEAM) est un organisme extérieu
 - aux rénovations du SDCA, du C-135 FR, du C-160G et du C-130.
 
 <!-- p. 570 -->
-<!-- entete-page: 570 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Il a par ailleurs achevé les expérimentations conduisant à la mise en service opérationnel :
 
@@ -23267,7 +22714,6 @@ Les écarts constatés résultent :
 - pour les « Achats, location et entretien des matériels », par la rationalisation entreprise.
 
 <!-- p. 571 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 571 -->
 
 <!-- tableau id=p571-t139 pages=571 -->
 - **Titre** : 3. Crédits spécifiques
@@ -23319,7 +22765,6 @@ Les écarts constatés résultent :
 <!-- /tableau -->
 
 <!-- p. 572 -->
-<!-- entete-page: 572 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p572-t137 pages=572 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMETRE HORS T2
@@ -23375,7 +22820,6 @@ PLR (b)
 2009 2010 2011 Après 2011
 
 <!-- p. 573 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 573 -->
 
 ###### SOUS-ACTION n° 96 : Parts étrangères
 
@@ -23417,7 +22861,6 @@ Cette sous-action regroupe principalement :
 - des opérations au profit du SGDN. Les travaux à réaliser sont : DGDDI : acquisition et maintien en condition opérationnelle d’hélicoptères, DSC : acquisition et modification d’hélicoptères, acquisition et maintien en condition opérationnelle d’un entraîneur d’hélicoptère ; achat de JVN (jumelles de vision nocturne), POM Polynésie : acquisition et maintien en condition opérationnelle de 2 hélicoptères neufs. Cette sous-action est créée de manière transitoire en l’absence d’ordonnateurs civils correspondants. De par sa nature, elle n’est pas dotée en LFI. Les crédits nécessaires sont mis en place en cours de gestion sur le programme « Equipement des forces » par transfert de crédits entre programmes LOLF. Les crédits transférés les années de gestion précédentes et non consommés sont reportés sur l’année suivante.
 
 <!-- p. 574 -->
-<!-- entete-page: 574 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p574-t139 pages=574 -->
 - **Titre** : II - ASPECTS FINANCIERS (en M€ courants)
@@ -23439,7 +22882,6 @@ Cette sous-action regroupe principalement :
 <!-- /tableau -->
 
 <!-- p. 575 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 146 Équipement des forces 575 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -23572,7 +23014,6 @@ MARITIMES
 ###### MISSION SECURITE CIVILE
 
 <!-- p. 576 -->
-<!-- entete-page: 576 Équipement des forces Programme n° 146 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p576-t184 pages=576 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -23613,7 +23054,6 @@ Modalités de déversement
 Depuis 2008, le programme "Équipement des forces" a été structuré selon une logique de capacité en utilisant le référentiel des systèmes de forces. Cette refonte de la nomenclature met en avant le caractère interarmées des capacités à acquérir pour conduire des opérations elles-mêmes interarmées. Le programme "Équipement des forces" comprend cinq actions de politique publique correspondant aux cinq systèmes de forces. Il s'agit des actions "Dissuasion", "Commandement et maîtrise de l'information", Projection – mobilité – soutien", "Engagement et combat" et "Protection et sauvegarde". Ce programme comprend également l'action "Parts étrangères et programmes civils". Cette action de politique publique regroupe principalement les contributions de pays étrangers aux opérations d'armement conduites en coopération et pour lesquelles la France est agence exécutive. L'action ''Préparation et conduite des opérations d'armement'', est quant à elle une action de soutien intra programme et inter programmes. Elle a pour finalité d’assurer la maîtrise d’ouvrage des programmes et des opérations d’armement, dans un souci de cohérence entre performances techniques, contraintes financières, respect des délais et des capacités industrielles. Chacune des six sous actions qui la composent s'analyse à cet égard comme suit :
 
 <!-- p. 577 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 146 Équipement des forces 577 -->
 
 - la sous action "soutien DGA" (soutien intra et inter programmes) recouvre l'ensemble :
 
@@ -23647,7 +23087,6 @@ L’écart à la prévision 2009, après ventilation interne, est de +1 250 M€
 <!-- /tableau -->
 
 <!-- p. 578 -->
-<!-- entete-page: 578 Équipement des forces Programme n° 146 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p578-t113 pages=578 -->
 |  |  |
@@ -23670,7 +23109,6 @@ Toutes les actions de politique publique du programme "Équipement des forces" b
 L’écart à la prévision 2009, après ventilation externe, est de + 1 221 M€ soit +9,5 % du montant du programme.
 
 <!-- p. 579 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 146 Équipement des forces 579 -->
 
 ###### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

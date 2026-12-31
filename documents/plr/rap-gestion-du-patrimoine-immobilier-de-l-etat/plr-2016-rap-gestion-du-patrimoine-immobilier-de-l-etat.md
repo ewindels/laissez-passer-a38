@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l'État
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -118,7 +115,6 @@ Le renforcement de l’autorité et de la visibilité de l’État propriétaire
 L’importance exceptionnelle du parc immobilier occupé par l’État et ses opérateurs, ainsi que sa très grande diversité, nécessitent de dépasser la logique d’opérations immobilières ponctuelles pour mettre en place une stratégie globale, raisonnée, fondée sur une bonne connaissance du parc.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 9 -->
 
 C’est à cet effet que la circulaire du Premier ministre du 16 décembre 2014 avait lancé l’expérimentation d’un outil stratégique de seconde génération, le schéma directeur immobilier en région (SDIR), dont la phase diagnostic a été généralisée par circulaire du Premier ministre du 6 juillet 2015. La principale caractéristique du SDIR est de partir d’un diagnostic qualifié du parc pour construire d’une part la stratégie patrimoniale (qui consiste à définir le parc cible de l’État par confrontation entre l’état de l’offre et l’expression des besoins des administrations), et d’autre part la stratégie pluriannuelle d’intervention sur le bâti, afin de garantir la préservation du parc, sa mise aux normes et son optimisation. La priorité donnée à l’entretien du parc dont l’État est propriétaire est ainsi affirmée. Des outils informatiques ont été développés par la DIE pour accompagner la mise en place des SDIR. Un outil de collecte des données techniques, réglementaires et d’occupation du parc (référentiel technique – RT), et un outil d’aide au diagnostic (OAD, permettant de croiser et de restituer les données) ont ainsi été déployés auprès de l’ensemble des ministères et des opérateurs pour appuyer la phase de diagnostic des SDIR. Ces outils seront enrichis pour accompagner l’élaboration de la phase stratégique des schémas stratégiques immobiliers puis leur suivi. La méthodologie de pilotage du parc et les outils déployés dans le cadre des SDIR sont également applicables aux schémas pluriannuels de stratégie immobilière (SPSI) des administrations centrales et opérateurs de l’État.
 
@@ -131,7 +127,6 @@ La modernisation du financement de la politique immobilière de l’État repose
 a) Le renforcement de l’autorité et de la visibilité de l’État propriétaire, de la mise en place d’une stratégie de pilotage du parc, et la modernisation du financement de la politique immobilière de l’État ne sauraient être pleinement efficaces, sans donner aux acteurs en charge de la mise en œuvre opérationnelle de la politique immobilière de l’État les moyens de ces ambitions renouvelées. À cet égard, la phase diagnostic du SDIR inclut un diagnostic dédié aux compétences immobilières en région afin d’identifier les moyens humains dédiés à l’immobilier en région. La Direction de l’immobilier de l’État a par ailleurs lancé un groupe de travail avec la DGAFP et le SGMAP afin de cartographier les métiers de l’immobilier et d’identifier les compétences nécessaires, mais aussi de recenser l’offre et les besoins de formation, et favoriser la mutualisation. La Direction de l’immobilier de l’État s’appuie au niveau déconcentré sur le réseau des responsables de la politique immobilière de l’État (RPIE) et les services locaux du Domaine au sein des directions régionales et départementales des finances publiques. Les équipes des responsables régionaux de la politique immobilière de l’État, qui constituent les interlocuteurs privilégiés des préfets de région en matière de stratégie immobilière, sont étoffées pour leur permettre de mieux prendre en charge leurs missions. Le renforcement de la professionnalisation de la fonction immobilière, et notamment de la qualité des évaluations et des cessions, du pilotage de la programmation, de l’analyse économique des projets ont fait l’objet d’actions spécifiques. Ainsi, en 2016, la DIE a poursuivi, avec la Direction nationale d'interventions domaniales (DNID), une démarche de sécurisation des évaluations domaniales, visant notamment à améliorer la normalisation et la justification des avis et des rapports d’évaluation et à mieux encadrer les saisines des consultants. La DIE a par ailleurs poursuivi le renforcement de son offre de documentation et de formation en matière d’évaluation domaniale. Ainsi, la formation de prise de poste des nouveaux évaluateurs a été renforcée en 2016 et l'offre de modules de perfectionnement enrichie. De même, le marché d’expertise de certains biens permet de sécuriser et de renforcer les avis domaniaux. Les évaluations réalisées dans ce cadre par les experts privés viennent en complément de celles réalisées par les évaluateurs du Domaine, mais elles n'ont en aucun cas vocation à se substituer aux travaux des services locaux du Domaine. Ce marché ne concerne que les biens de l'État. Pour ceux entrant dans le champ de compétence de la Commission pour la Transparence et la Qualité des opérations immobilières de l'État (CTQ), le principe de la double évaluation a été rendu obligatoire. Sans remettre en cause la qualité des évaluations domaniales, l'un des principaux apports de ce marché a été de renforcer les liens et les échanges entre évaluateurs privés et publics, ces échanges contribuant largement à l'objectif de professionnalisation des évaluations domaniales. Le principe d’un recours à un prestataire privé en complément des évaluations du Domaine ayant donné satisfaction, un nouveau marché a été lancé afin de renouveler les prestataires. Il est opérationnel depuis janvier 2017. L’organisation des services locaux du Domaine sera modifiée au 1er septembre 2017, en vue de favoriser l’expertise et de mieux sécuriser les procédures :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 - En matière d’évaluation domaniale, mise en place de 59 pôles d’évaluation rattachés à certaines DRDFIP et dotés d’un ressort de compétence mono ou pluri-départemental ;
 
@@ -150,7 +145,6 @@ b) S’agissant des opérateurs de l’État, la circulaire du 19 septembre 2016
 c) La meilleure connaissance, la meilleure gestion et l’optimisation du patrimoine immobilier par l’ensemble des administrations publiques se traduit notamment dans la consolidation des données présentées dans le document de politique transversale (DPT) consacré à l’immobilier de l’État annexé au projet de loi de finances de l’année. Ce DPT « immobilier » présente au Parlement une vision consolidée des coûts de l’immobilier, en fonctionnement et en investissement, sur un périmètre comprenant l’État et ses opérateurs, ainsi qu’un tableau de bord de la politique immobilière de l’État. Afin d’améliorer la connaissance de la dépense immobilière et sa répartition entre les ministères occupants et l’État propriétaire, le DPT regroupe l’ensemble des crédits immobiliers au sein de briques (unités de budgétisation primaires) dédiées. Le périmètre des briques a été défini en coordination avec la direction du budget. Pour chaque programme, sont regroupés les crédits liés aux dépenses du « propriétaire » et les crédits liés aux dépenses de « l’occupant » selon la typologie établie par nature de dépenses : acquisitions/constructions, travaux structurants, entretien lourd, qui relèvent des dépenses du propriétaire ; entretien courant, énergies et fluides, loyers budgétaires, loyers non budgétaires, prestations intellectuelles, services, autres dépenses, qui relèvent des dépenses de l’occupant. Le DPT immobilier constitue ainsi une première approche de l’évaluation des dépenses immobilières.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 11 -->
 
 d) Dans le cadre de l'expérimentation des schémas directeurs immobiliers régionaux  (SDIR), lancée par la circulaire du 16 décembre 2014, le Premier ministre avait annoncé l'expérimentation d'une comptabilité analytique bâtimentaire. L’objectif est de rapporter à la maille du bâtiment ou du site les dépenses immobilières, afin d’obtenir le coût d’un bâtiment ou site au m² et d’éclairer ainsi les décisions stratégiques immobilières. L'expérimentation en 2016 a permis, au-delà du résultat opérationnel d’évaluer les points de blocage, les solutions envisageables pour y remédier et la charge de travail nécessaire au regard des gains et bénéfices attendus. Ainsi, le périmètre fonctionnel a été limité aux bâtiments tertiaires (principalement de bureaux) occupés par les services de la Direction générale des finances publiques, ainsi que, sur certaines zones géographiques, aux bâtiments occupés par les directions départementales interministérielles. De même, l'expérimentation ne porte que sur certains supports budgétaires de la dépense immobilière (programmes n° 309 « Entretien des bâtiments de l’État », n° 333 « Moyens mutualisés des administrations déconcentrées », n° 156 « Gestion fiscale et financière de l’État et du secteur public local » et n° 723 « Contribution aux dépenses immobilières », afin de tenir compte des dépenses d’investissement). L'expérimentation est également conduite sur certaines zones géographiques : la région Pays-de-la-Loire, le département de Seine-et-Marne, la région Hauts-de-France et la région Normandie. À l'issue de cette phase d'expérimentation, un bilan détaillé sera réalisé afin de déterminer les modalités de généralisation de la comptabilité analytique bâtimentaire.
 
@@ -159,7 +153,6 @@ e) S’agissant des applications informatiques de la PIE, en complément des out
 f) La DIE participe à la politique de mobilisation du foncier public pour la construction de logements sociaux. Elle a maintenu en 2016 une implication forte pour accompagner la mise en œuvre de la loi n°2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social. Son action s’est portée à trois niveaux. La DIE a d’abord poursuivi l’exercice de pédagogie à l’égard de ses services locaux, que ce soit pour les former au dispositif prévu par les textes ou pour leur donner des instructions sur la manière de les mettre en œuvre. Des directives ont été transmises notamment sur la conduite à tenir à l’égard des biens de l’État en matière de logements cessibles, non éligibles à la décote, et sur la fiabilisation des listes régionales prévues par la loi du 18 janvier 2013. La DIE a contribué à la rédaction du bilan annuel de la mobilisation du foncier public en faveur du logement présenté par la Commission nationale de l’aménagement de l’urbanisme et du foncier (CNAUF) à la ministre chargée du logement. Enfin, le cœur de l’action de la DIE réside dans le traitement des dossiers de cessions de biens de l’État en faveur de la production de logements, pour débloquer les difficultés et conduire à des cessions dans des délais optimaux. Cette mobilisation a ainsi permis, en 2016, que 32 dossiers fassent l’objet de la signature d’un acte de vente dans lequel l’État a consenti des décotes s’échelonnant entre 12 % et 100 % de la valeur des fonciers.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -186,7 +179,6 @@ L'excédent (+76,9 M€) du solde annuel réalisé provient en premier lieu du n
 L'excédent résulte par ailleurs d'une diminution des dépenses réalisées, très nettement inférieures aux prévisions retenues dans la loi de finances, en raison de la participation du CAS à l'objectif de maîtrise des dépenses publiques, et du niveau de dépenses du ministère de la défense, nettement inférieur aux prévisions initiales.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 ÉQUILIBRE DU COMPTE ET RECETTES Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -206,7 +198,6 @@ Les montants encaissés en 2016 sur le compte d'affectation spéciale provenant 
 Près des trois quarts du montant total des encaissements concernent le ministère de la défense (34,1 %), le ministère de l'intérieur (21,3 %), les services du Premier ministre (11,3 %) et le ministère des affaires étrangères (7,4 %). Les produits de cession mutualisés pour le financement de restructurations de l’administration déconcentrée de l’État ont représenté 3,3 % du total des produits de cession encaissés.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -230,7 +221,6 @@ Près des trois quarts du montant total des encaissements concernent le ministè
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 Gestion du patrimoine immobilier de l'État RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -244,7 +234,6 @@ Près des trois quarts du montant total des encaissements concernent le ministè
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -261,7 +250,6 @@ Près des trois quarts du montant total des encaissements concernent le ministè
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contribution au désendettement de l'État
 
@@ -277,7 +265,6 @@ Près des trois quarts du montant total des encaissements concernent le ministè
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l'État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -308,7 +295,6 @@ La loi de finances pour 2017 supprime, à partir des encaissements du 4e trimest
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Contribution au désendettement de l'État Programme n° 721 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -341,7 +327,6 @@ Il convient de rappeler que le stock des biens facilement cessibles diminue au f
 Cependant l’allongement de la durée de vente ne remet pas en cause la qualité de l’action des services. Bien au contraire, les services locaux du Domaine ont œuvré au mieux pour accélérer et faire aboutir autant que possible les ventes en cours. L’efficacité de leur action se vérifie ainsi dans les cessions qualifiées de faciles, soit plus de la moitié du périmètre des cessions 2016. Pour cette catégorie de cessions, la moyenne de durée de vente s’élève à 14,9 mois.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -376,7 +361,6 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution au désendettement de l'État Programme n° 721 21 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -403,7 +387,6 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -420,7 +403,6 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 (*) y.c. FDC et ADP
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution au désendettement de l'État Programme n° 721 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -449,7 +431,6 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -480,7 +461,6 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Contribution au désendettement de l'État Programme n° 721 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -516,14 +496,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les dépenses du programme 721 s’exécutent annuellement en AE égales aux CP.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Contribution au désendettement de l'État Programme n° 721 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -553,7 +531,6 @@ La contribution au désendettement de l’État a été fixée en loi de finance
 - à la contribution forfaitaire de 100 M€ versée par le ministère des affaires étrangères et du développement international (contribution minimale de 25 M€ prévue à l'article 47 de la loi de finances pour 2006 modifiée, et contribution exceptionnelle complémentaire de 75 M€).
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Contribution aux dépenses immobilières
 
@@ -569,7 +546,6 @@ La contribution au désendettement de l’État a été fixée en loi de finance
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -602,7 +578,6 @@ Les principales opérations immobilières financées sur le programme en 2016 so
 - conformément aux orientations de la loi n° 2015-917 du 28 juillet 2015 relative à la programmation militaire pour les années 2015 à 2019 portant diverses dispositions concernant la défense et la sécurité nationale, le ministère de la défense a utilisé les recettes de cessions réalisées sur le CAS immobilier pour financer diverses catégories d’opérations relatives aux infrastructures immobilières de défense : dépenses préalables à cession, opérations diverses d'investissement et maintien en condition des bâtiments des bases de défense.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Contribution aux dépenses immobilières Programme n° 723 31 -->
 
 La part mutualisée des recettes de cessions permet de financer, outre les dépenses métiers et transversales au profit de la communauté interministérielle, des opérations présentant un caractère interministériel : projets immobiliers pilotés par les préfets de région notamment depuis 2010 dans l'accompagnement immobilier de la réforme de l'administration territoriale de l’État (RéATE), investissements dans les parties communes des cités administratives, création de maisons de l’État.
 
@@ -613,7 +588,6 @@ La part mutualisée des recettes de cessions permet de financer, outre les dépe
 ### INDICATEUR 1.1 Rendement d'occupation des surfaces : nombre de m2 de SUN par poste de travail
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -642,7 +616,6 @@ Ces résultats ne remettent pas en question la tendance de fond qui vise à atte
 Par ailleurs, il convient de compléter la lecture du résultat de cet indicateur avec le Document de politique transversale (DPT) 2016 dédié à l’immobilier de l’État, qui détaille pour chaque ministère et pour chaque opérateur les surfaces utilisées.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution aux dépenses immobilières Programme n° 723 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -677,7 +650,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -704,7 +676,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution aux dépenses immobilières Programme n° 723 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -743,7 +714,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -787,7 +757,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution aux dépenses immobilières Programme n° 723 37 -->
 
 <!-- tableau id=p037-t138 pages=37 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -798,7 +767,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -852,7 +820,6 @@ La répartition par BOP des crédits mis à disposition en 2016 ou reportés de 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Contribution aux dépenses immobilières Programme n° 723 39 -->
 
 Ainsi, les crédits consommés représentent 70 % des AE à disposition des responsables de BOP et 95 % des CP.
 
@@ -894,7 +861,6 @@ Plus des deux tiers des crédits ont concerné directement le financement des op
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p040-t161 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -930,7 +896,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Contribution aux dépenses immobilières Programme n° 723 41 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -972,7 +937,6 @@ La part des CP sur les engagements antérieurs à 2016 (R4 : 105 278 629 €) et
 Dans le cadre de la nouvelle architecture budgétaire du CAS mise en place au 1er janvier 2017, ces restes à payer concernent le programme 723 « Opérations immobilières nationales et des administrations centrales » à hauteur de 191 M€ et le nouveau programme 724 « Opérations immobilières déconcentrées » pour 48,7 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1023,7 +987,6 @@ Les dépenses d’investissement (titre 5) représentent la majorité des dépen
 Les dépenses d’intervention (titre 6) représentent 3 % des dépenses réalisées sur le programme.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Contribution aux dépenses immobilières Programme n° 723 43 -->
 
 <!-- tableau id=p043-t150 pages=43 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES

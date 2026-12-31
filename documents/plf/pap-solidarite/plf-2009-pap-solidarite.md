@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -112,7 +111,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2009 Solidarité, insertion et égalité des chances Mission 7 -->
 
 #### MISSION
 
@@ -123,7 +121,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 11
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2009 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -141,7 +138,6 @@ Récapitulation des crédits 11
 La Nation conduit une politique volontariste en faveur de la solidarité, de la cohésion sociale et de l’égalité des chances. Ses objectifs consistent à prévenir les situations de vulnérabilité, ainsi qu’à y remédier en soutenant par des prestations en espèces ou en nature les personnes en situation de précarité financière ou en situation de handicap. Son principe central est la garantie d’un égal accès aux droits pour tous, en accompagnant les personnes les plus fragiles vers l’autonomie, en particulier celle permise par l’emploi. L’importance de l’effort que le gouvernement entend y consacrer est illustrée de manière particulièrement emblématique dans le domaine du handicap. Lors de la première conférence nationale du handicap tenue le 12 juin 2008, le Président de la République a ainsi annoncé un effort sans précédent en faveur des ressources des personnes handicapées avec une augmentation de 25% de l’allocation aux adultes handicapés (AAH) sous la législature ainsi que d’importantes mesures pour faciliter l’accès à l’emploi des personnes en situation de handicap, à chaque fois qu’il est possible. Ces décisions se traduisent budgétairement dans la présente mission par une augmentation de près de 650 M€ sur les trois années de programmation pluriannuelle des crédits d’AAH (action 3) du programme handicap et dépendance de la direction générale de l’action sociale (DGAS). A côté des crédits consacrés aux prestations monétaires, ceux destinés au financement des structures d’accueil vont également enregistrer une progression significative. M. Xavier Bertrand ministre du travail et Mme Valérie Létard, secrétaire d’État à la solidarité pilotent en ce sens un plan nouveau et ambitieux de création de places en établissements et services pour enfants et adultes en situation de handicap. Fin 2007, notre pays disposait de près de 171 000 places installées, auxquelles il faut ajouter environ 113 000 places en établissements et services d’aide par le travail (ESAT). Au surplus, M. Xavier Bertrand et Mme Nadine Morano, secrétaire d’État à la famille, coordonnent un ensemble de mesures de soutien aux parents pour l’éducation de leurs enfants ainsi que des mesures visant à favoriser l’adoption dans de bonnes conditions d’enfants qui ont besoin d’une famille (action 1 du programme « actions en faveur des familles vulnérables » de la DGAS). Dans un autre domaine, la loi de finances pour 2009 coïncide avec l’entrée en vigueur de la loi du 5 mars 2007 relative à la réforme de la protection des majeurs. Cette réforme de grande ampleur, la première en la matière depuis 1968, évolue vers une meilleure qualité de vie des 600 000 majeurs protégés, dans un contexte où le nombre des personnes susceptibles de bénéficier d’une mesure de protection s’accroît fortement avec l’allongement de la durée de la vie et l’augmentation des cas de maladie d’Alzheimer (action 3 du programme « actions en faveur des familles vulnérables » de la DGAS). Enfin, la lutte contre la pauvreté, y compris la pauvreté au travail, et l’accès à l’emploi de ceux qui en sont éloignés seront considérablement renforcés avec la mise en œuvre à partir du 1er juin 2009 de la loi généralisant le revenu de solidarité active et réformant les politiques d’insertion, portée par M. Martin Hirsch, haut commissaire aux solidarités actives.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Solidarité, insertion et égalité des chances 9 -->
 
 #### PRÉSENTATION DE L’ÉVOLUTION PLURIANNUELLE DES CRÉDITS POUR 2009-2011
 
@@ -181,7 +177,6 @@ Les crédits de la mission progressent ainsi en CP de 6,2 % en 2008 et de 4,9 % 
 Le revenu de solidarité active (RSA) permet une réforme d’ampleur des deux principaux minima sociaux pour les adultes d’âge actif que sont le RMI et l’API, désormais fusionnés au sein d’une prestation nouvelle qui rénove les modalités d’intervention en matière de politiques sociales en mettant l’accès à l’emploi et aux ressources qu’il procure au cœur des stratégies de lutte contre la pauvreté. Cette réforme est aussi l’occasion de redéployer vers le Fonds national des solidarités active (FNSA) notamment les crédits actuellement dédiés au financement, par l’Etat, de la Prime de retour à l’emploi (PRE- Programme 102 : 170 M€ en année pleine). Cette réforme a été précédée d’un très vaste processus de concertation, initié dès l’origine du dispositif en 2005 au sein d’une commission associant l’ensemble des parties prenantes de la réforme - élus, partenaires sociaux, associations …- et poursuivi à l’occasion de la consultation publique, au printemps 2008, autour d’un « livre vert » de la réforme puis en conférence de concertation conduite au mois de juillet dernier. Cette réforme s’appuie sur les premiers enseignements de l’expérimentation du revenu de solidarité active lancée depuis le mois de juin 2007, déployée dans 34 départements et qui fait l’objet d’une évaluation rigoureuse par un comité ménageant une large place à des scientifiques indépendants. Elle s’inscrit également dans la perspective d’un engagement de résultat qui trouve, pour la première fois, une traduction législative : celui de la réduction d’un tiers de la pauvreté en cinq ans. Le projet de loi adopté par le Gouvernement le 3 septembre 2008 s’inscrit résolument dans cette logique de lutte contre la pauvreté axée sur le soutien au travail. L’insertion sociale et professionnelle est reconnue, aux côtés de la lutte contre les exclusions, comme un impératif national. La dotation de l’Etat au Fonds national de solidarité active, institué à l’occasion de la généralisation du RSA figure, au sein de la mission « solidarité, insertion et égalité des chances » sur le programme 304 créé pour l’expérimentation du RSA et dont l’intitulé est désormais modifié de la façon suivante : « lutte contre la pauvreté, revenu de solidarité active et expérimentations sociales ». Il est placé sous l’autorité du Premier ministre M. François Fillon et du haut commissaire, et son responsable est le directeur général de l’action sociale. La dotation de l’État au Fonds national des solidarités actives verra son montant évoluer sur la période 2009 – 2001 à mesure de la montée en  charge du RSA. Ainsi, la dotation de l’État sera d’un montant de 555,4 M€ pour 2009, correspondant  à la généralisation de cette nouvelle prestation sociale, à compter du 1er juin 2009. Pour 2010 et 2011, la dotation de l’État sera respectivement de 1 240,5 M€ et 1 699,1 M€. Par ailleurs, pour répondre quantitativement et qualitativement aux besoins d’accompagnement et services spécialisés des enfants et adultes les plus lourdement handicapés, et notamment à la présence d’environ 5000 jeunes de plus de 20 ans maintenus en établissements pour enfants faute de places en établissements pour adultes, ainsi qu’à l’allongement important de la durée de vie des personnes handicapées, il a été décidé d’engager en cinq ans la création de 50 000 places dont l’ouverture au public sera garantie à horizon de sept ans. Seront en particulier créées 4 200 places en établissements et services d’aide par le travail pour les personnes handicapées dans les trois prochaines années (action n° 2 du programme « handicap et dépendance »). Parallèlement à la revalorisation de 25 % prévue sur la législation, l’AAH fera l’objet d’un ensemble de réformes, qui s’inscrivent dans le pacte national pour l’emploi des personnes handicapées et sont destinés à favoriser le retour à l’emploi de ces dernières. L’ensemble de ces réformes de grande ampleur sont menées par l’État, mais aussi par les organismes de sécurité sociale, par les collectivités territoriales dont le rôle est essentiel, ainsi que par les associations, particulièrement actives dans ce secteur. Dans le cadre de ces objectifs stratégiques, la mission « Solidarité, insertion et égalité des chances » concentre des crédits en faveur :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité, insertion et égalité des chances Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2009 -->
 
 - des personnes handicapées ;
 
@@ -190,7 +185,6 @@ Le revenu de solidarité active (RSA) permet une réforme d’ampleur des deux p
 - de l’accès à l’emploi des personnes les plus démunies. Cette mission porte enfin la politique d’égalité entre les hommes et les femmes. Enfin la période 2009-2011 verra se mettre en place une évolution des administrations chargées de la cohésion sociale (programme « conduite et soutien des politiques sanitaires et sociales » sous l’autorité de M. Bertrand, ministre du travail) : constitution d’une direction générale de la cohésion sociale autour de la direction générale de l’action sociale, création de directions régionales de la jeunesse, des sports et de la cohésion sociale, création de directions départementales de la population et de la cohésion sociale ou de direction départementale de la cohésion sociale lorsque les caractéristiques des départements le justifient. Il est attendu de ce regroupement de différents services déconcentrés et leur constitution en pôles de pilotage et d’ingénierie sociale déléguant les activités de gestion qui demeurent à l’État vers les autres collectivités une amélioration du pilotage des politiques de cohésion sociale dans le cadre d’une diminution des effectifs égale au non remplacement d’un fonctionnaire sur deux partant à la retraite.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 RÉCAPITULATION DES CRÉDITS Mission Solidarité, insertion et égalité des chances 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -223,7 +217,6 @@ Avertissement
 La principale mesure de périmètre constatée entre 2009 et 2011 sur la mission "solidarité, insertion et égalité des chances" concerne l'extension en année pleine du revenu de solidarité active dès 2010, s'agissant du programme 304, et de la réforme concomitante conduisant à la suppression progressive de l'API à partir de 2010, s'agissant du programme 106. Le RMI et l’API constitueront le « socle » du RSA dont le financement et le suivi de leurs bénéficiaires incomberont aux départements. A l’instar du RMI, l’extension de compétence pour l’API, résultant de la généralisation du RSA donnera lieu à une compensation, par l’État, de cette charge nouvelle, à compter du 1er juillet 2009. Cette compensation prendra la forme d’une affectation, aux départements, d’une fraction du produit de la Taxe intérieure sur les produits pétroliers (TIPP). Le montant de cette compensation sera fixé à 322 M€ pour 2009, 644 M€ pour 2010 et 688 M€. Dans le même temps, des économies sur la prime pour l’emploi (PPE), liées principalement à l’imputation du RSA sur la PPE dégagent une capacité de financement de 400 M€, 700 M€ et 1.100 M€ respectivement sur 2009, 2010 et 2011. Des transferts budgétaires relatifs à la prime de retour à l’emploi (programme 102) et à des aides connexes en matière de logement (programme 109) complètent ce financement du RSA et l’impact sur le périmètre de la mission « Solidarité, insertion et égalité des chances ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité, insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 <!-- tableau id=p012-t140 pages=12 -->
 - **Titre** : L’ensemble de ces éléments se résume de la sorte :
@@ -239,7 +232,6 @@ La principale mesure de périmètre constatée entre 2009 et 2011 sur la mission
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2009 RÉCAPITULATION DES CRÉDITS Mission Solidarité, insertion et égalité des chances 13 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -277,10 +269,8 @@ La principale mesure de périmètre constatée entre 2009 et 2011 sur la mission
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité, insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 RÉCAPITULATION DES CRÉDITS Mission Solidarité, insertion et égalité des chances 15 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -321,7 +311,6 @@ La principale mesure de périmètre constatée entre 2009 et 2011 sur la mission
 # PROGRAMME 304
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 17 -->
 
 #### PROGRAMME 304
 
@@ -341,7 +330,6 @@ La principale mesure de périmètre constatée entre 2009 et 2011 sur la mission
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -356,7 +344,6 @@ La principale mesure de périmètre constatée entre 2009 et 2011 sur la mission
 -la poursuite jusqu’au mois de mai 2009 des expérimentations du revenu de Solidarité active, qui constitue le socle de la réforme des minima sociaux, puis l’entrée en vigueur de cette réforme, au plan national, à compter du 1er juin 2009 sur le fondement de la « loi généralisant le revenu de solidarité active et réformant les politiques d’insertion » - la poursuite d’une méthode nouvelle d’expérimentations sociales concrétisée par un appel à projet dont les financements commencés en 2008 se poursuivront en 2009 pour initier des réformes en ce domaine d’intervention complexe en intégrant, dès la conception des projets, les conditions de leur évaluation rigoureuse et de leur généralisation potentielle ; - la poursuite de la mise en œuvre des orientations de la feuille de route issue du « Grenelle de l’Insertion », qui s’est déroulé de novembre 2007 à mai 2008.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales PROJET ANNUEL DE PERFORMANCES Programme n° 304 19 -->
 
 <!-- tableau id=p019-t150 pages=19 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -376,7 +363,6 @@ La principale mesure de périmètre constatée entre 2009 et 2011 sur la mission
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -405,7 +391,6 @@ La principale mesure de périmètre constatée entre 2009 et 2011 sur la mission
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 304 21 -->
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -430,7 +415,6 @@ La principale mesure de périmètre constatée entre 2009 et 2011 sur la mission
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -447,7 +431,6 @@ La principale mesure de périmètre constatée entre 2009 et 2011 sur la mission
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 304 23 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -471,7 +454,6 @@ Action n°02 (1,72%)
 Action n°03 (95,35%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -482,7 +464,6 @@ Le programme regroupe les actions et crédits nécessaires à la mise en œuvre 
 Le pilotage du programme est confié au directeur général de l’action sociale (DGAS), en lien avec le délégué interministériel à l’innovation, à l’expérimentation sociale et à l’économie sociale (DIIESES) pour les actions n° 1 et 2.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 304 25 -->
 
 #### Modalités de gestion du programme
 
@@ -495,7 +476,6 @@ ACTION n° 02 : Autres expériences en matière sociale et d’économie sociale
 ACTION n° 03 : Généralisation du revenu de Solidarité active
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -508,7 +488,6 @@ L’objectif de réduire la pauvreté en France d’au moins un tiers en cinq an
 -supprimer les effets de seuil qui font que, dans le système actuel, le retour au travail des allocataires de minima peut ne pas se traduire par une augmentation de leurs ressources ; - améliorer la situation des travailleurs pauvres pour leur permettre d’accroître leurs revenus par un mécanisme qui ne pèse pas sur les coûts du travail ; - simplifier les dispositifs complexes, éclatés, régis par des règles peu lisibles, afin de rendre les prestations plus prévisibles. Cette réforme est conduite en associant expérimentation et évaluation. Conformément aux dispositions de la loi en faveur du travail, de l’emploi et du pouvoir d’achat, amplifiant le dispositif créé par l’article 142 de la loi de finances pour 2007, le RSA est ainsi « testé » à partir d’un programme expérimental soutenu financièrement par l’État dans trente quatre départements volontaires, au bénéfice des allocataires du revenu minimum d’insertion et de l’allocation parent isolé, soit près de 15.000 personnes fin juin 2008. L’objectif de l’expérimentation est de permettre d’ajuster les conditions de faisabilité technique et administrative du dispositif. Elle doit aussi permettre d’apprécier l’impact d’une mesure d’incitation financière sur le taux de retour à l’emploi des bénéficiaires, selon une méthode comparative de la situation des allocataires de minima en territoires expérimentaux avec celle des territoires témoins les plus ressemblants. Ces travaux ont nourri la préparation de la « loi généralisant le revenu de solidarité active et réformant les politiques d’insertion ». Un comité d’évaluation présidé par François Bourguignon, et associant à dix personnalités désignées en raison de leur compétence en matière d’évaluation des politiques publiques (économistes, sociologues) et des dispositifs de lutte contre la pauvreté (responsable associatif, usager), des représentants des départements, de l’État, de la caisse nationale des allocations familiales et de la caisse centrale de la mutualité sociale agricole, est chargé d’animer une démarche d’évaluation continue, dans le but d’observer la spécificité des expérimentations locales et de disposer d’outils de mesure communs à toutes les expérimentations pour pouvoir les comparer. Ses travaux permettent notamment de renseigner les indicateurs associés au programme 304, dont ils garantiront de la sorte le caractère scientifique. Le comité d’évaluation est l’auteur d’un rapport intermédiaire d’évaluation des expérimentations remis au parlement en même temps que le projet de loi généralisant le RSA. Il liste les enseignements qu’il est possible de tirer des données disponibles à cette date pour mesurer l’atteinte des deux principaux objectifs attendus (lutter contre la pauvreté et améliorer l’insertion professionnelle) et apprécier l’éventuelle apparition d’effets pervers. Le comité est associé par ailleurs à l’évaluation des expérimentations locales d’un contrat unique d’insertion, initiées sous l’empire des dispositions de l’article 142 de la loi de finances pour 2007 et confortées par les dispositions de la loi en faveur du travail, de l’emploi et du pouvoir d’achat. Si ces expérimentations ne mobilisent pas de crédits spécifiques du programme 304, elles bénéficieront de l’appui méthodologique du comité. La gestion de cette action est confiée au délégué interministériel à l’expérimentation sociale et à l’économie sociale (DIIESES).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 304 27 -->
 
 #### ACTION n° 02 Autres expériences en matière sociale et d’économie sociale
 
@@ -521,7 +500,6 @@ Cette action doit permettre de mettre en œuvre d’autres programmes expérimen
 Le gouvernement a souhaité que le RSA soit généralisé au 1er juin 2009, les premiers versements intervenant au début du mois suivant. Par rapport aux expérimentations qui comportaient des variations sur le barème de la prestation, le RSA généralisé est construit avec un barème unique à 38 % : les personnes qui sont en emploi ou qui reprennent une activité pourront conserver 62 % du revenu minimum garanti par l’allocation. Afin de maximiser l’incitation financière à la reprise d’activité, les revenus professionnels ne seront pas pris en compte pendant les trois premiers mois de la reprise. Le revenu garanti par le RSA est d’autant plus élevé que la famille est nombreuse. On applique au revenu garanti pour une personne seule des coefficients, qui visent à tenir compte de l’impact de la taille de la famille sur ses coûts. En contrepartie, le montant de RSA versé prend en compte l’ensemble des revenus de la famille : prestations familiales, pensions alimentaires, revenus du patrimoine) qu’il complète de façon à atteindre un niveau donné de revenu garanti. Seules les aides au logement et certaines prestations ponctuelles (comme l’allocation de rentrée scolaire) ou à objet spécialisé (allocation pour enfant handicapé) sont exclues de son calcul. La loi « portant généralisation du revenu de Solidarité active et réformant les politiques d’insertion » conduit également à une simplification importante des nombreux droits aujourd’hui attachés au statut de bénéficiaire du RMI. Ces droits qui sont perdus en cas de reprise d’emploi, contribuent au phénomène de trappe qui enferme dans la pauvreté. C’est le cas notamment de la couverture maladie universelle, des aides au logement ou encore des exonérations de taxe d’habitation. Pour l’attribution de ces droits, des critères de ressources sont substitués au critère de statut et le passage vers l’emploi ne s’accompagnera plus d’une perte brutale des droits mais d’une réduction progressive. Sans remettre en cause les systèmes existants, dès lors que le RSA sera exclu des ressources prises en compte pour l’appréciation de ces droits spécifiques (Couverture maladie universelle, aide au logement), la réforme améliorera leur articulation avec les revenus de solidarité dans des conditions qui ont suscité le plus large accord lors de la conférence de concertation. Enfin, le RSA généralisé inclut un dispositif d’aides ponctuelles personnalisées visant à lever les obstacles à la reprise d’emploi en contribuant à la prise en charge d’une partie des coûts qui lui sont associés : mobilité, garde d’enfant, équipements, etc. Ces aides seront attribuées selon des modalités adaptées aux réalités locales. Elles feront l’objet d’une évaluation par l’État qui en assure le financement. Le tableau ci-dessous synthétise les paramètres du RSA tel qu’il sera généralisé :
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 <!-- tableau id=p028-t263 pages=28 -->
 | Barème du RSA | abattement de 38% des revenus d’activités › En proportion par rapport au SMIC | Personne seule sans enfant | Couple avec deux enfants |
@@ -536,7 +514,6 @@ Le gouvernement a souhaité que le RSA soit généralisé au 1er juin 2009, les 
 Le financement du RSA « socle » (équivalent d’un revenu minimum servi en l’absence de tout revenu d’activité) est décentralisé et relève de la compétence des départements, comme cela était déjà le cas pour le RMI. Une recette fiscale complémentaire est affectée aux conseils généraux en compensation de l’extension de leur compétence aux anciens bénéficiaires de l’API dont le financement était précédemment assuré par l’État. Le financement du « RSA chapeau » (complétant les revenus du travail) est à la charge du FNSA, fonds dont la gestion est confiée à la caisse des dépôts et consignations. En recettes, le FNSA est affectataire d’une contribution sociale dédiée ainsi que des crédits budgétaires en provenance du programme n° 304, regroupés au sein de cette action 3. En dépenses, il prend en charge la différence entre le total des sommes versées par les organismes gestionnaires de la prestation (CAF, centre de la MSA) et la somme des contributions des départements. La gestion de cette action est confiée à la direction générale de l’action sociale (DGAS). Compte tenu de la date d’entrée en vigueur de la généralisation du RSA (1er juin 2009), le choix a été fait pour le projet de loi de finances pour 2009 de conserver les objectifs et indicateurs liés à l’expérimentation. Un volet « performance » spécifique au RSA généralisé sera proposé dès 2010.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 304 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -558,7 +535,6 @@ Choix de l’objectif : La proposition centrale du rapport 2005 de bâtir une no
 Précision méthodologique : Différentiel entre le taux de retour à l’emploi des allocataires (mesuré par le rapport entre le nombre d’allocataires du RMI ou de l’API reprenant un emploi et le nombre d’allocataires du RMI ou de l’API sans emploi le mois précédent) dans le territoire expérimental, et le taux d’e retour à l’emploi en zone témoin S’agissant d’un dispositif expérimental, il n’est pas possible de prévoir a priori le niveau de l’indicateur. Il est souhaité que le résultat de l’indicateur soit significativement positif. Le taux de 2008 est obtenu à partir de la moyenne du taux de retour à l’emploi sur les quatre premiers mois d’expérimentation 08
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 #### INDICATEUR 1.2 : Différentiel entre la part des emplois à temps plein dans ceux exercés ou repris par les allocataires de minima en territoire expérimental et la part des emplois à temps plein des allocataires hors territoire expérimental
 
@@ -589,7 +565,6 @@ Choix de l’objectif : Le rapport de la commission « famille, vulnérabilité,
 Précision méthodologique : Différentiel entre le taux de sortie (du dispositif RMI ou API suivant le sous-indicateur) mesuré par le nombre de bénéficiaires du RSA radiés par rapport au nombre total d’allocataires (du RMI ou de l’API) au début de l’expérimentation, par rapport au taux de sortie du dispositif en zone témoin.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 304 31 -->
 
 #### OBJECTIF n° 3 : Favoriser l’insertion professionnelle des bénéficiaires de contrats aidés au moyen du contrat unique d’insertion
 
@@ -610,7 +585,6 @@ Précision méthodologique : Différentiel entre le taux de pérennisation des C
 Choix de l’objectif : Conformément aux objectifs qui lui ont été assignées à sa création, tels qu’annoncés en Conseil national de lutte contre l’exclusion du 16 septembre 2005 et rappelés par le décret du 13 février 2006, la DIIESES a notamment pour mission de rassembler les pratiques les plus innovantes et efficaces en faveur de la cohésion sociale et de préciser les conditions de leur application. Elle est chargée notamment à cette fin de la gestion des crédits du fonds d’innovation et d’expérimentation sociale, qui fournit un instrument puissant d’appui aux actions innovantes. En écho à la résolution 13 du rapport 2005 de la Commission « famille, vulnérabilité, pauvreté » en faveur de l’innovation et l’expérimentation, les crédits du Fonds doivent être mobilisés pour permettre la mise en œuvre concrète d’innovations et d’expérimentations sociales, seules à même, à partir d’une petite échelle, de renouveler profondément les modes d’intervention dans des domaines aussi complexes que ceux des politiques sociales. La promotion de l’expérimentation sociale comme outil de préfiguration des politiques publiques est un objectif de nature à satisfaire tant le citoyen que le contribuable, en permettant le développement de nouvelles formes d’intervention à moindre coût, soumises à un impératif d’efficacité évalué avant toute généralisation. Choix de l’indicateur n°4.1: L’indicateur vise à mesurer le nombre d’expérimentations qui font l’objet d’une évaluation externe. A l’instar des expérimentations du revenu de solidarité active et des contrats aidés, les projets soutenus par le
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 FIES doivent faire l’objet d’une évaluation rigoureuse de l’atteinte, ou non, des objectifs qu’ils s’assignent. L’indicateur traduit la volonté du Haut-Commissaire de promouvoir l’évaluation scientifique des projets, en sorte de garantir l‘indépendance de la démarche, de permettre le développement de nouvelles pratiques de recherche et surtout d’assurer le gouvernement de l’efficience des actions expérimentées dans l’optique de leur généralisation. Choix de l’indicateur n°4.2 : L’indicateur doit permettre de mesurer les progrès de la gestion des projets par la DIIESES (capacité de sélection de projets prêts à démarrer et de suivi de leur bon avancement), trois ans après sa création.
 
@@ -639,7 +613,6 @@ Rapport entre le nombre de projets faisant l’objet d’une évaluation positiv
 Indicateur calculé à partir des échéanciers figurant dans les conventions d’attributions de subventions.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -661,7 +634,6 @@ Indicateur calculé à partir des échéanciers figurant dans les conventions d�
 Les dépenses de personnel figurent dans le programme « Conduite et soutien des politiques sanitaires et sociales ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p034-t126 pages=34 -->
 | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS |  |  |  |  |  |
@@ -687,7 +659,6 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 35 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -715,7 +686,6 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 Les dépenses de fonctionnement correspondent au financement de plusieurs enquêtes en vue notamment de poursuivre les actions d’évaluation scientifique des expérimentations autorisées dans le cadre de la loi dite « TEPA » en faveur du RSA et du CUI. Il est ainsi prévu : 1) la poursuite de l’enquête quantitative, initiée en 2008 et réalisée en plusieurs vagues. Elle est pilotée par le comité d’évaluation afin de collecter auprès d’un échantillon d’allocataires participant à l’expérimentation et d’un échantillon d’allocataires situés en zone témoin, l’ensemble des données relatives à leur situation personnelle et professionnelle, complémentaires de celles disponibles auprès des organismes de gestion, et destinées à mieux connaître les parcours professionnels et la nature des emplois occupés par les bénéficiaires du RSA (0,7 M€ en AE=CP). 2) la poursuite d’enquêtes qualitatives auprès des bénéficiaires du RSA, des acteurs impliqués dans la gestion du dispositif et des employeurs afin de comprendre les conditions de mise en œuvre et de faciliter la généralisation (0,4 M€ en AE=CP). 3) la poursuite d’enquêtes qualitatives sur l’expérimentation des contrats uniques d’insertion, auprès des bénéficiaires de ces contrats, des acteurs impliqués dans la gestion du dispositif et des employeurs afin d’évaluer l’apport de ces nouveaux contrats (0,7 M€ en AE=CP) 4) le lancement d’enquêtes qualitatives et quantitatives sur le RSA non limitées aux territoires d’expérimentions en vue de préparer la généralisation (0,7 M€ en AE=CP). Deux cibles sont ici visées : le grand public et les personnes concernées par le RSA. A raison de deux enquêtes qualitatives par groupe (grand public et public concerné par le RSA), et de 0,1 M€ en enquête, le besoin est estimé à 0,2 M€. Les enquêtes quantitatives sont de type téléphoniques barométriques (interrogation mensuelle). La dotation nécessaire est de 0,5 M€ à raison de deux enquêtes à 0,25 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p036-t154 pages=36 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -733,7 +703,6 @@ Les crédits de l’action 1 doivent permettre la poursuite de la prise en charg
 Le coût annuel de la mesure RSA a été calibré en sorte de permettre, conformément à l’engagement gouvernemental, la prise en charge par l’Etat de la moitié du surcoût de l’expérimentation à la charge des départements, tant s’agissant du service de la nouvelle prestation, que des charges d’animation du dispositif, pour lesquelles près de 2 M€ avaient été réservés. S’agissant de l’allocation expérimentale, son surcoût moyen par rapport au régime de droit commun avait été estimé à 1 600 € par bénéficiaire, sur la base du coût de l’allocation à verser à un échantillon représentatif de 100 bénéficiaires du RSA titulaires du RMI, calculée sur la base du barème du RSA « de référence », servi aux bénéficiaires de l’API (« barème » à 0,30%) puis ajusté aux projections du nombre de bénéficiaires dans l’ensemble des territoires expérimentaux. En pratique, les 34 départements expérimentateurs ont largement fait usage de la liberté offerte par le cadre expérimental pour faire varier les conditions d’expérimentation. Les barèmes expérimentaux ont pu ainsi s’écarter de celui retenu pour l’expérimentation API, ainsi que des conditions d’éligibilité définies, s’agissant de l’API, par le décret n°2007-14323 du 5 octobre 2007. Le surcoût de la prestation expérimentale a pu s’en trouver diminué, dès lors que le barème était moins avantageux, ou que le nombre de bénéficiaires potentiels était diminué en restreignant l’accès à l’expérimentation aux seuls allocataires du RMI en reprise d’emploi ou encore à ceux augmentant leur quotité de travail, dans des conditions éventuellement complétées de conditions de durée ou de nature de contrat de travail. Au-delà de ces facteurs minorants, les délais nécessaires aux départements pour déposer leur dossier de candidature puis adopter les règlements départementaux support de la prestation expérimentale selon les modalités précisées par les dispositions de la loi TEPA ont pu retarder jusqu’au mois d’avril 08 l’entrée en vigueur des expérimentations locales – même si la très grande majorité des départements ont démarré entre janvier et mars -, conduisant à un ajustement de la dotation Etat au prorata temporis de la durée d’expérimentation 2008. La prise en compte de l’ensemble de ces données explique que le total de la dépense Etat « RSA-RMI » devrait s’ajuster à environ 13 M€ au titre de l’année 2008. Sur la base des conventions en cours conclues avec les 34 départements expérimentateurs, le montant nécessaire pour la poursuite des expérimentations jusqu’au 1er juin 2009 est estimé à 9 M€ (en AE=CP), dont 8 M€ au titre du surcoût de l’allocation et 1 M€ au titre de l’appui à l’animation et au pilotage des expérimentations. De plus, la mise en œuvre de la clause de faveur prévue par la loi généralisant le RSA devrait nécessiter la mobilisation de 1,8 M€ (AE = CP) Ce montant correspond à la prise en charge à compter de la généralisation, du différentiel entre le montant moyen du RSA servi au barème de 0,30 – le plus usité par les départements – et celui de 0,38, retenu dans le cadre de la généralisation, au nombre prévisionnel de bénéficiaires du RSA à la date de la généralisation. Le montant demandé pour 2009 s’établit donc à 10,8 M€ en AE = CP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 37 -->
 
 #### Expérimentation du RSA - API : 3,8 M€ en AE=CP
 
@@ -759,7 +728,6 @@ La budgétisation de l’allocation expérimentale a été effectuée en évalua
 Les crédits de fonctionnement s’élèvent à 300 000 € (en AE = CP). Ils intègrent : Une dotation de 0,27M€ en AE=CP destinée à couvrir les frais de déplacement, d’animation et de communication des 26 correspondants régionaux de la DIIESES, désignés par les préfets de région et établis auprès des Secrétariats Généraux pour les Affaires Régionales (SGAR) en application du décret du 13 février 2006 aux fins d’animer et de coordonner le développement territorial de l’économie sociale. La dotation moyenne par région est de l’ordre de 10 000 €. Une dotation de 0,03M€ en AE=CP destinée à couvrir les frais de secrétariat du Conseil supérieur de l’économie sociale, et de ses groupes de travail qu’assure la DIIESES.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p038-t150 pages=38 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -801,7 +769,6 @@ Depuis la LFI 2006, le fond d’innovation et d’expérimentation sociale accom
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 39 -->
 
 Subvention au Fonds national des Solidarités actives (FNSA) pour 555,4 M€ en AE=CP. Le « Fond national des Solidarités actives » (FNSA), dont la gestion est confiée à la caisse des dépôts et consignations, a pour mission de financer la différence entre les dépenses de RSA servies par les organismes en charge de la prestation et la somme des contributions des départements. Ce schéma est conforme à la spécialisation des financements de cette prestation, qui distingue un RSA « chapeau », qui complète les revenus d’activité de ses bénéficiaires, et un RSA « socle » (équivalent d’un revenu minimum servi en l’absence de tout revenu d’activité), dont le financement est maintenu à la charge des départements à l’instar du RMI. Cette répartition des compétences et des financements correspond au schéma proposé par la mission de l’inspection générale des finances diligentée par le gouvernement en la matière. Il est le plus respectueux des compétences respectives de l’Etat  et des conseils généraux, confortés dans leur mission en matière de politiques d’insertion. A cet égard, l’extension de leur compétence aux anciens publics bénéficiaires de l’API est intégralement compensée dans des conditions précisées par la loi, conformément aux principes constitutionnels. Les crédits de l’action 3 du programme 304 sont destinés à compléter les recettes du FNSA tirées de la contribution additionnelle aux prélèvements sociaux sur les revenus du patrimoine (instituée en application de l’article L. 262-23-III nouveau du code de l’action sociale et des familles) pour en garantir l’équilibre avec les dépenses, conformément à ce même article et permettre sa neutralité pour la trésorerie des organismes de la branche famille (CNAF et CCMSA). La dotation budgétaire du programme 304 est fixée à 555,4 M€ (en AE=CP) en 2009 (voir ci-dessous). En régime de croisière, un surcoût brut de 3,3 Md€ et de 1,5 Md€ net des redéploiements permis par la réforme. En 2009, les dépenses du FNSA correspondent au coût brut du RSA « chapeau » évalué à 1,45 Md€, soit la moitié du de son coût en année pleine, sur la base des travaux de préfiguration menés en 2008 avec le concours de l’ensemble des administrations de l’Etat concernées et de la Caisse nationale d’allocations familiales. En régime de croisière, ce coût brut s’établit à 3,3 Md€. Il est constitué à titre principal par le surcoût de la nouvelle allocation, auquel s’ajoutent divers postes (frais de gestion du dispositif par la branche famille, aide ponctuelle complémentaire puis coût de l’extension aux départements d’Outre Mer). Coût brut et net du RSA « chapeau » en régime de croisière
 
@@ -827,7 +794,6 @@ Le coût net correspond en pratique au supplément de pouvoir d’achat servi au
 Le « RSA chapeau » a vocation à être servi à 2 millions de ménages, selon les données ci-dessous, issues des travaux de la direction générale du trésor et de la politique économique (DGTPE), synthétisent les principaux éléments d’information sur les bénéficiaires de la réforme, la répartition des montants servis et l’impact immédiat sur la taux de pauvreté.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p040-t140 pages=40 -->
 - **Titre** : Nombre de bénéficiaires et de gagnants
@@ -885,7 +851,6 @@ Le « RSA chapeau » a vocation à être servi à 2 millions de ménages, selon 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 41 -->
 
 #### La recette nouvelle dédiée au RSA : 1,5 Md€
 
@@ -917,7 +882,6 @@ La dotation 2009 permet au FNSA de constituer une provision destinée à support
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 ANALYSE DES COÛTS PLF 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -978,7 +942,6 @@ Généralisation du revenu de solidarité active
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2009 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales ANALYSE DES COÛTS Programme n° 304 43 -->
 
 #### OBSERVATIONS
 
@@ -999,7 +962,6 @@ Le présent programme reçoit 0,16 % des crédits du programme 124 « Conduite e
 # PROGRAMME 106
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2009 Actions en faveur des familles vulnérables Programme n° 106 45 -->
 
 #### PROGRAMME 106
 
@@ -1020,7 +982,6 @@ Le présent programme reçoit 0,16 % des crédits du programme 124 « Conduite e
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Actions en faveur des familles vulnérables Programme n° 106 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1045,7 +1006,6 @@ Stratégie de choix des objectifs En dehors de la garantie de ressources aux fam
 - le Conseil national d’accès aux origines personnelles (CNAOP).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 106 Actions en faveur des familles vulnérables 47 -->
 
 <!-- tableau id=p047-t176 pages=47 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -1068,7 +1028,6 @@ Stratégie de choix des objectifs En dehors de la garantie de ressources aux fam
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1097,7 +1056,6 @@ Stratégie de choix des objectifs En dehors de la garantie de ressources aux fam
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 49 -->
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1124,7 +1082,6 @@ Stratégie de choix des objectifs En dehors de la garantie de ressources aux fam
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p050-t237 pages=50 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1141,7 +1098,6 @@ Stratégie de choix des objectifs En dehors de la garantie de ressources aux fam
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 51 -->
 
 #### DÉPENSES FISCALES1
 
@@ -1211,15 +1167,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 51 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p052-t497 pages=52-53 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
@@ -1259,15 +1212,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 53 -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 53 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES À FORTS ENJEUX
 
@@ -1278,7 +1228,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 L’attribution de cette demi-part supplémentaire3 a été instituée après la Deuxième guerre mondiale en faveur des personnes seules ayant élevé un ou plusieurs enfants, alors même que ces enfants sont adultes et ne sont plus à charge, pour tenir compte de la situation alors difficile des personnes âgées restées seules. Elle a connu plusieurs évolutions : La loi de finance pour 1982 a institué un plafonnement à caractère général à compter de l’imposition des revenus de 1981. Ces dispositions limitaient le montant de la réduction d’impôt qui résultait de l’application du quotient familial pour chacune des demi-parts additionnelles qui s’ajoutait à une part pour les personnes célibataires, veuves ou divorcées, et à deux parts pour les contribuables mariés. Le dispositif de plafonnement a fait l’objet de nombreuses modifications successives, sans que la demi-part accordée aux contribuables seuls ayant élevé des enfants ne soit distinguée des autres. La loi de finances pour 1998 a instauré un plafonnement spécifique à cette demi-part à compter du 27ème anniversaire du dernier enfant des contribuables. En effet, il était apparu qu’au regard des principes qui régissent le quotient 3 110102 « prévue aux a, b et e du I de l’article 195 du CGI ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 familial, dont l’objet est de proportionner l’impôt au nombre de personnes qui vivent du revenu du foyer, cette demi-part supplémentaire constituait une réelle dérogation qui n’était plus réellement justifiée puisqu’elle ne correspondait à aucune charge effective, ni charge de famille, ni charge liée à l’invalidité. Or, cette demi-part est pérenne tant que le contribuable vit seul ; de surcroît l’avantage qu’elle procure se cumule avec le bénéfice de la déduction des pensions alimentaires du revenu imposable. Le plafonnement avait été fixé en fonction du montant moyen des pensions de retraites versées, de sorte à ne pas pénaliser les contribuables disposant des revenus les plus faibles.  Il avait été toutefois relevé par les parlementaires et fixé à 6100 frs (soit 929,94€) pour les revenus de 1997.  Le plafonnement était indexé sur l’évolution de la limite supérieure de la première tranche du barème de l’impôt sur le revenu.
 
@@ -1293,7 +1242,6 @@ La loi de finances pour 2004 a modifié les conditions d’attribution de la maj
 -2 227 euros (majorés de 630 € lorsque ce plafond est atteint) lorsque la demi part est accordée à une personne seule dont le ou les enfants mineurs sont imposés distinctement, ou dont le ou les enfants sont décédés ou sont âgés de moins de vingt-cinq ans ; - 855 euros à compter de l’année d’imposition qui suit celle du vingt-cinquième anniversaire du plus jeune des enfants ou à compter de l’année au cours de laquelle l’enfant dernier né aurait eu vingt-cinq ans lorsque cet enfant est décédé. Le montant de cette dépense fiscale est en progression : 1560 M€ en 2006, 1500 M€ en 2007, 1600 M€ en 2008 et 1700 M€ en 2009. En 2007, elle a bénéficié à 4 350 000 ménages.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 106 Actions en faveur des familles vulnérables 55 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1317,7 +1265,6 @@ Action n°02 (71,80%)
 Action n°03 (26,35%)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1348,7 +1295,6 @@ Le champ de la politique familiale et de la protection de l’enfance est à la 
 - au titre de l’action 2, de la réglementation de l’allocation de parent isolé ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 106 Actions en faveur des familles vulnérables 57 -->
 
 - au titre de l’action 3, du cadre juridique de la protection de l’enfance réformé par la loi n°2007-293 du 5 mars 2007 relative à la protection de l’enfance et, en lien avec le ministère de la justice, de celui de la protection juridique des majeurs (volets social et financier) qui a été réformé par la loi n°2007-308 du 5 mars 2007. En dehors du système du quotient familial, la politique fiscale intéressant les familles porte principalement sur la garde d’enfants (crédit d’impôt pour frais de garde ; réduction d’impôt pour emplois familiaux ; crédit d’impôt famille pour les entreprises).
 
@@ -1369,7 +1315,6 @@ ACTION n° 02 : Soutien en faveur des familles monoparentales
 ACTION n° 03 : Protection des enfants et des familles
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -1390,7 +1335,6 @@ La finalité de l’action est d’aider les parents à élever leurs enfants po
 - face aux difficultés des enfants dans leurs apprentissages scolaires, lorsque les parents ne peuvent eux-mêmes les aider, des associations, financées par l’État (sur crédits déconcentrés), les CAF et l’Agence nationale pour la cohésion sociale et l’égalité des chances (ACSE) proposent des actions d’accompagnement à la scolarité.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 106 Actions en faveur des familles vulnérables 59 -->
 
 La loi du 4 juillet 2001 relative à l’IVG et à la contraception a rendu obligatoire une information et une éducation à la sexualité à l’école, à laquelle peuvent contribuer les établissements d’information, de conseil conjugal et familial (article L.312-16 du code de l’éducation). Un diplôme d’État de médiateur familial, qui est obligatoire pour l’exercice de la profession, a été institué par le décret du 2 décembre 2003. ACTION n° 02 Soutien en faveur des familles monoparentales
 
@@ -1403,7 +1347,6 @@ Le soutien aux familles monoparentales s’exerce au travers de l’allocation d
 - soit aux parents séparés, veufs ou divorcés depuis moins d’un an et élevant seuls un ou plusieurs enfants, quel que soit l’âge de ces derniers (API courte versée pour une durée d’un an). L’année 2009 est une année de transition puisque l’API sera supprimée en cours d’année en tant que prestation distincte et intégrée dans le RSA (cf. projet de loi généralisant le revenu de solidarité active et réformant les politiques d’insertion). Toutes les personnes qui ont aujourd’hui droit à l’API auront droit à un RSA majoré, pour tenir compte de leur situation familiale particulière et de façon à leur garantir un niveau de revenu équivalent au niveau actuel. La création du RSA n’entraînera donc aucun perdant parmi les personnes qui bénéficient aujourd’hui de l’API. Le RSA continuera à remplir le rôle de lutte contre la pauvreté et de protection de l’enfance que joue aujourd’hui l’API. Mais il intègrera un objectif beaucoup plus affirmé de retour durable à l’emploi, seul à même de garantir durablement la sécurité financière du parent et de son enfant. L’API a été créée en 1976 afin d’améliorer les conditions de vie des mères isolées modestes et de leur garantir un minimum de moyens financiers pour l’éducation des enfants, dans un contexte de progression du chômage. Il s’agit donc d’apporter une aide financière temporaire aux parents qui disposent de faibles revenus et assument sans conjoint la charge d’au moins un enfant. L’API est attribuée sous condition de ressources par les caisses d’allocations familiales et les caisses de la mutualité sociale agricole. C’est une allocation différentielle dont le montant est égal à la différence entre le montant garanti, qui varie selon le nombre d’enfants à charge, et la moyenne des ressources de l’allocataire perçues au cours des trois mois précédents. Au 1er janvier 2008, le montant de l’allocation pour une personne seule avec un enfant était de 755€ par mois. L’API concerne pour l’essentiel des femmes, jeunes (un peu plus d’un tiers a moins de 25 ans) ayant le plus souvent un seul enfant de moins de trois ans à charge (70 % des bénéficiaires). Au 31 décembre 2007, on comptait 218.500 allocataires (tous régimes, France entière), contre 217.452 allocataires en 2006, soit une progression de + 0,5 %. Afin d’inciter les allocataires à reprendre une activité, le dispositif d’intéressement valant pour le RMI a été ouvert à l’API en 1998 puis étendu en 2001, permettant ainsi aux allocataires de cumuler leur allocation avec des revenus d’activité en totalité (sur deux trimestres) ou en partie (abattement de 50 % sur la moyenne mensuelle des revenus d’activité pour les trois trimestres suivants). En outre, la loi n° 2006-339 du 23 mars 2006 pour le retour à l’emploi et sur les droits et devoirs des bénéficiaires de minima sociaux a mis en place un nouveau mécanisme d’intéressement, plus lisible et plus incitatif, pour les bénéficiaires de l’API, mais également du RMI et de l’ASS, lorsque l’activité exercée excède 78 heures par mois. Durant les trois premiers mois de reprise d’activité les bénéficiaires de l’API pourront désormais cumuler intégralement leur allocation et leur salaire et bénéficier durant les neuf mois suivants d’une prime mensuelle forfaitaire de 225 €. En 2005, la loi de programmation pour la cohésion sociale leur a ouvert le bénéfice des contrats d’avenir et contrats d’insertion-revenu minimum (CI-RMA). L’instauration d’une prime de retour à l’emploi de 1 000 € par la loi du 23 mars 2006 en faveur des bénéficiaires de minima sociaux devrait permettre aux allocataires de l’API de faire face à certains frais liés à la reprise d’activité (transport, habillement, garde d’enfant…). De même, la mise en place d’un dispositif facilitant l'accès aux crèches des enfants des bénéficiaires de minima sociaux devrait lever les obstacles pratiques liés à la reprise d’activité des bénéficiaires de l’API ayant à leur charge un enfant de moins de trois ans. ACTION n° 03 Protection des enfants et des familles
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 26,4 %
 
@@ -1412,7 +1355,6 @@ La protection des enfants et des familles concerne :
 - les pupilles de l’État, qui sont sous la responsabilité de l’État parce qu’ils ont perdu tout lien avec leur famille, - les enfants et les adultes en risque de délaissement, de maltraitance, que ce soit dans leur milieu familial ou leurs différents milieux de vie, et notamment en établissement social, - les adultes qui, du fait de la perte d’une partie de leurs facultés, ont besoin d’un accompagnement social ou d’une protection juridique. L’intervention du ministère chargé de la famille dans le domaine de l’adoption vise prioritairement à trouver une famille aux pupilles de l’État et à garantir que les adoptions, notamment celles d’enfants à l’étranger (qui constituent la majorité des adoptions en France), soient faites dans l’intérêt des enfants, des familles adoptantes et de leurs relations, accompagnées par des organismes habilités à cet effet et non pas effectuées dans le cadre de démarches individuelles. L’État cofinance avec les départements des organisations régionales de concertation sur l’adoption (ORCA), services spécialisés interdépartementaux pour la préparation d’adoption d’enfants grands ou handicapés. Il finance en outre des actions de formations des bénévoles des organismes autorisés pour l’adoption (OAA) et des lieux d’accueil et de prévention expérimentaux pour les familles adoptives. Le développement des démarches d’adoption accompagnées s’appuie notamment sur l’agence française de l’adoption (AFA), créée par la loi n° 2005-744 du 4 juillet 2005. L’AFA constituée sous forme de GIP associant plus particulièrement l’État et les départements, a, outre un rôle d’information et de conseil, une mission d’intermédiaire pour l’adoption des mineurs étrangers de 15 ans. Elle reprend les missions de gestion de la mission de l’adoption internationale, qu’elle exerce aux côtés des organismes autorisés pour l’adoption. L’agence, qui devrait comprendre à terme un peu plus d’une trentaine d’agents hors correspondants locaux recrutés dans les pays étrangers, est opérationnelle depuis le printemps 2006. Outre les pays parties à la convention de La Haye du 29 mai 1993 pour lesquels elle est habilitée par la loi à intervenir comme intermédiaire, elle devrait intervenir également à moyen terme dans les principaux autres pays d’origine des enfants (Russie, Haïti). En ce qui concerne l’accès aux origines personnelles, le Conseil national pour l’accès aux origines personnelles (CNAOP) a été créé par la loi du 22 janvier 2002. Placé auprès du ministre chargé de la famille, cet organisme reçoit et traite les demandes d’accès aux origines des pupilles de l’État et des personnes adoptées qui ne pouvaient jusqu’à présent accéder à l’identité de leurs parents de naissance du fait du secret demandé par ceux-ci. L’intervention d’un organisme public dans ce domaine vise à permettre à ces personnes d’accéder à leurs origines, à l’identité de leurs parents de naissance, si ceux-ci acceptent de lever le secret. Le CNAOP recherche les parents de naissance dans le respect de leur vie privée afin de recueillir, si possible, leur consentement à la levée du secret. La protection de l’enfance relève de la responsabilité partagée des départements et de la justice. Un de ses axes majeurs est la prévention et la lutte contre la maltraitance des enfants largement renforcées par la loi n°2007-293 du 5 mars 2007, dont les dispositions principales visent à améliorer la prévention, le signalement de situations à risques et la prise en charge des enfants concernés. Le Service national d’accueil téléphonique pour l’enfance en danger (SNATED), créé par la loi du 10 juillet 1989, est chargé de recevoir les appels d’enfants victimes de mauvais traitements ou susceptibles de l’être et de toute personne confrontée à des situations de danger, et de transmettre des informations les concernant aux départements. L’Observatoire national de l’enfance en danger (ONED), créé par la loi du 2 janvier 2004, est quant à lui chargé de trois missions : le recueil et l’analyse des données d’origines diverses concernant l’enfance en danger, une connaissance approfondie et une analyse des phénomènes de maltraitance pour orienter l’action, la promotion des expériences pertinentes. La prévention et la lutte contre toutes les formes de maltraitance et de délaissement des enfants et des adultes vulnérables, pour leur assurer une protection adaptée à leurs besoins et promouvoir leurs droits, passe par le développement de la prévention et le repérage des risques de maltraitance (contrôle d’au moins 4.000 structures dans le cadre du programme d’inspections 2007/2011) et la systématisation des inspections suite à des plaintes de maltraitance. Les DDASS et les DRASS sont chargées du contrôle des structures, en relation avec les départements. Le dispositif de protection juridique des majeurs vise à garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins :
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 106 Actions en faveur des familles vulnérables 61 -->
 
 - en donnant sa pleine effectivité au principe de nécessité, s’agissant de mesures privatives de liberté (mise en œuvre des dispositions et actions en amont et en aval du dispositif judiciaire) ;
 
@@ -1429,7 +1371,6 @@ Sont partenaires le ministère de la justice sur l’ensemble de l’action, le 
 Le dispositif de l’aide sociale à l’enfance est défini par des lois et décrets qui portent sur l’autorisation et le fonctionnement des établissements et services, les prestations d’aide sociale à l’enfance, les droits des familles, la lutte contre la maltraitance, le statut des assistants maternels et des assistants familiaux  (réformé par la loi n° 2005-706 du 27 juin 2005, complétée par plusieurs décrets : n° 2005-1772 du 30 décembre 2005 relatif à la formation des assistants familiaux et instituant le diplôme d’État d’assistant familial ; n°2006-1153 du 14 septembre 2006 ; n° 2006-627 du 29 mai 2006 relatif aux dispositions du code du travail applicables aux assistants maternels et aux assistants familiaux), l’adoption (réformée par la loi n° 2005-744 du 4 juillet 2005) et l’accès aux origines. Ces textes relèvent principalement du code de l’action sociale et des familles.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1452,7 +1393,6 @@ Précisions méthodologiques : Les actions concernées participent du soutien à
 L’année 2009 étant une année de transition, avec la mise en place du RSA à compter du 1er juin 2009, les objectifs actuels en rapport avec l’API ont été maintenus et seront renseignés pour le premier semestre. Des objectifs nouveaux pour le RSA généralisé seront proposés dans le projet de loi de finances pour 2010, au sein du programme 304. L’allocation de parent isolé constitue un minimum social spécifique destiné à garantir aux familles monoparentales ne disposant pas de ressources suffisantes un minimum de ressources pendant une période limitée. Cet objectif revêt une double dimension. Sur le plan financier, il s’agit, pendant une durée limitée, d’améliorer les conditions de vie des personnes et de réduire ainsi les situations de pauvreté par l’octroi de moyens financiers. L’objectif correspond également aux engagements pris par la France sur le plan européen, dès lors que l’un des indicateurs communs dans le domaine de l’inclusion sociale adoptés lors du sommet de Laeken de 2001 vise à réduire le taux de pauvreté. Sur le plan social, cet objectif vise également à inciter ces allocataires à reprendre une activité professionnelle : c’est l’objet du dispositif d’intéressement mis en place. Afin de mesurer l’atteinte de cet objectif, ont été retenus deux indicateurs répondant aux deux dimensions précédemment évoquées. Un premier indicateur ciblé sur le retour à l’emploi des allocataires vise à apprécier la proportion des allocataires de l’API qui cumulent cette prestation avec un revenu d’activité. Un second indicateur vise à mesurer l’efficacité de l’API comme instrument de sortie de la pauvreté dans la durée.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 106 Actions en faveur des familles vulnérables 63 -->
 
 #### INDICATEUR 2.1 : Pourcentage des allocataires de l’Allocation Parent Isolé (API) qui disposent d’une aide au retour à l’emploi (intéressement, contrats aidés)
 
@@ -1481,7 +1421,6 @@ Précisions méthodologiques : L’indicateur vise à apprécier la proportion d
 Précisions méthodologiques : L’indicateur doit être scindé en deux sous-indicateurs (un pour l’API longue et un pour l’API courte) pour permettre son interprétation. En effet, la part des allocataires de l’API (longue + courte) basculant vers un minimum social dépend des parts respectives d’API longue et d’API courte. Scinder l’indicateur permet d’éliminer ces effets de structure. S’agissant de données de stocks, il peut néanmoins subsister des effets de structure pour l’API longue, en fonction de la part des allocataires en 1ère, 2ème ou 3ème année d’API. Sous-indicateur 1 (API longue) : Il s'agit de suivre une cohorte de bénéficiaires de l'API longue présents dans l'échantillon ENIAMS (voire ci-après) au 31 décembre d'une année n, et de mesurer la proportion de ceux qui, un an plus tard, ont retrouvé le chemin de l'autonomie (par l'activité et/ou par la remise en couple). L’indicateur circonscrit le suivi des bénéficiaires à leur sortie des minima sociaux (appréciée un an après leur présence à l’API), qui indique a contrario les allocataires qui n’ont pas trouvé le chemin de l’autonomie, que ce soit par la fin de l’isolement ou par la reprise d’activité. Une augmentation de l’indicateur témoigne d’une amélioration de la situation. Sous-indicateur 2 (API courte) : De la même façon, il s'agit de suivre une cohorte de bénéficiaires de l'API courte présents dans l'échantillon ENIAMS (voire ci-après) au 31 décembre d'une année n, et de mesurer la proportion de ceux qui, un an plus tard, ont retrouvé le chemin de l'autonomie (par l'activité et/ou par la remise en couple)
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Une augmentation de la valeur de ces deux sous-indicateurs témoigne d’une amélioration de la situation.  Cette amélioration peut s’expliquer par un effet accru des politiques d’activation ou par une amélioration de la conjoncture économique. La sortie des minima sociaux peut également s’expliquer par une augmentation des remises en couple des allocataires. En 2011, l’API aura été fusionnée dans le cadre du revenu de solidarité active (RSA), ce qui explique qu’aucune valeur cible 2011 n’a été fixée. Sources des données :  Echantillon national inter-régimes des allocataires de minima sociaux (ENIAMS) de la DREES OBJECTIF n° 3 : Permettre dans de bonnes conditions l’adoption d’enfants qui ont besoin d’une famille
 
@@ -1504,7 +1443,6 @@ L’objectif vise à développer la prévention et le repérage des risques auxq
 - Concernant le secteur de l’enfance : L’objectif vise d’une part, à mieux connaître les phénomènes d’enfance en danger, grâce à la mise en place, avec les départements, d’un observatoire et d’autre part, à aider les enfants en danger à trouver de l’aide et à conseiller et orienter les professionnels et toute personne confrontée à des situations de maltraitance, afin d’assurer une meilleure prise en charge des enfants victimes.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 106 Actions en faveur des familles vulnérables 65 -->
 
 - Concernant le secteur des adultes vulnérables : Cet objectif vise à développer l’action des services déconcentrés en matière de surveillance des établissements sociaux et médico-sociaux et de protection des personnes qui y sont accueillies. Il s’agit de vérifier que les conditions et les modalités d’accueil et de prise en charge respectent la santé, la sécurité, l’intégrité, le bien-être physique et moral et la dignité des personnes accueillies dans les établissements, de repérer les risques de violence et/ou de maltraitance afin de soutenir, développer et capitaliser les bonnes pratiques, formuler toute proposition pour améliorer la qualité de l’accueil et des prises en charge et de sanctionner les insuffisances et les abus. Dans une telle optique, les indicateurs portent non seulement sur la réactivité des services et notamment le pourcentage d’établissements contrôlés dans les deux mois suivant un signalement de maltraitance mais aussi sur le ciblage des contrôles et notamment les inspections ayant donné lieu à injonction. La construction de l’indicateur de ciblage des contrôles et la collecte des données relatives aux injonctions sont reportées dans l’attente du déploiement de l’application informatique prévue à cet effet fin 2007 (données 2008 disponibles en 2009).
 
@@ -1521,7 +1459,6 @@ L’objectif vise à développer la prévention et le repérage des risques auxq
 Précisions méthodologiques : L’indicateur vise à mesurer en niveau et en qualité la réponse aux appels téléphoniques transmis par le SNATED aux Conseils généraux et ayant donné lieu à une décision de protection de l’enfance. A cet égard il vise à apprécier la qualité de l'écoute téléphonique sachant qu'un écoutant du pré accueil reçoit, en moyenne, quatre vingt-dix appels par heure et doit distinguer les appels qui nécessitent une évaluation par les travailleurs sociaux et éventuellement une mesure de protection de l'enfance distinguant les appels qui doivent donner lieu à une suite auprès du Conseil général de ceux qui relèvent de la simple information ou qui sont parasites ( injures, plaisanteries). Après réception d'un Compte Rendu d'Appel Téléphonique (CRAT), les conseils généraux doivent accuser réception et indiquer les mesures administratives et judiciaires mises en œuvre avant réception du CRAT et après sa réception. On peut donc ainsi mesurer la qualité de l'accueil téléphonique et sa pertinence dans le dispositif de protection de l'enfance. Il est à noter que la loi du 5 mars 2007 réformant la protection de l'enfance a en effet renforcé le rôle du président du conseil général qui est chargé du recueil, du traitement et de l'évaluation des informations préoccupantes relatives aux mineurs en danger ou qui risquent de l'être. Une telle responsabilité lui confère un rôle pivot dans l'organisation et l'animation de la cellule départementale créée par la loi. A ce titre, il se doit de créer une cellule départementale. La généralisation vraisemblable des plateformes téléphoniques départementales devraient contribuer à minorer, à terme, l'intérêt d'un dispositif national. L'évolution de l'indicateur devrait permettre d'examiner l'opportunité de maintenir, à long terme ce dispositif. Plan de documentation et d’amélioration de l’indicateur : Le pourcentage est calculé au 31/12 de l’année de référence. Les cibles ont été déterminées à partir de données partielles et sont susceptibles d'être révisées en fonction des résultats 2008. Source des données : DGAS, GIPED.   Enquête annuelle sur échantillon représentatif. Le pourcentage est calculé au 31 décembre de l’année de référence.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 #### INDICATEUR 4.2 : Pourcentage des établissements faisant l’objet d’un contrôle dans les deux mois suivant un signalement de maltraitance
 
@@ -1552,7 +1489,6 @@ Cet objectif vise, d’une part, à freiner la progression des mesures de protec
 Précisions méthodologiques :
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 106 Actions en faveur des familles vulnérables 67 -->
 
 La sortie des mesures de protection juridique doit être facilitée par les dispositions prévues par la loi du 5 mars 2007, notamment, par l’obligation de réviser régulièrement les mesures : tous les 2 ans pour les tutelles aux prestations sociales « adulte » (TPSA) / mesures d’accompagnement judiciaire (MAJ) qui s’y substitueront, tous les 5 ans pour les tutelles et curatelles). La mise œuvre par les départements (en aval du dispositif judiciaire) de mesures d’accompagnement social personnalisé (MASP) doit également participer de cette évolution des sorties . Les indicateurs mentionnés porteront à partir de 2009 sur l’ensemble des mesures de protection juridique. Dans l’attente de la mise en œuvre de la loi du 5 mars 2007 réformant le dispositif, ne seront disponibles que les seules données relatives aux mesures de tutelle et curatelle d’État (TE/CE). Cette tendance devrait se poursuivre jusqu’à la mise en œuvre de la loi au 1er janvier 2009. La valeur cible 2009 portera sur l’ensemble des mesures (et pas seulement sur les tutelles et curatelles d’État) avec la mise en œuvre de la réforme. Source des données : informations collectées par les DDASS auprès des mandataires judiciaires à la protection des majeurs : services et personnes physiques. Avec la réforme, un système d’information doit être créé en lien avec le ministère de la justice pour avoir des données concernant l’ensemble des mesures de protection bénéficiant d’un financement public. Explications sur la construction des sous-indicateurs : ils sont annuels et sont à renseigner à partir des données relatives au nombre prévisionnel de sorties et d’entrées du dispositif de protection judiciaire en N et des personnes sous mesure de protection au 1er janvier de N. Mode de calcul : Premier indicateur : (Nombre de sorties en cumul annuel en N-1 /nombre de mesures au 01 /01/ N-1) X 100 Deuxième indicateur : (Nombre de sorties en N-1 en cumul annuel / nombre de mesures nouvelles au 31/12/N-1) X100 Troisième indicateur : (Nombre de sorties en N-1 en cumul annuel /flux de mesures en N-1 (entrées +sorties)) X 100
 
@@ -1571,7 +1507,6 @@ Précisions méthodologiques :
 Moyenne nationale majorée de 20 % relative au ratio moyens alloués (financement alloué pour les tutelles et curatelles d’Etat et pour les tutelles aux prestations sociales adultes) / nombre de points (lourdeur de la prise en charge des mesures). Calcul : Détermination du ratio pour chaque service tutélaire : moyens alloués / nombre de points Détermination du nombre de services tutélaires pour lesquels la valeur du ratio moyens alloués / nombre de points est supérieur à la moyenne nationale majorée de 20 %. Calcul du ratio : Nombre de services tutélaires pour lesquels le ratio considéré est supérieur de 20 % à la moyenne nationale / total de services tutélaires. Source des données : Informations collectées par les DDASS auprès des organismes tutélaires. Les données disponibles concernent en 2008 uniquement les 43 départements qui expérimentent un nouveau mode de financement sous forme de dotation globale. (données nationales disponibles à partir de 2010 – chiffres exhaustifs 2009) Les éléments disponibles actuellement ne permettent pas d’apprécier si la moyenne et les + 20 % sont pertinents. Indicateur renseigné uniquement par les départements expérimentaux au 1er semestre N+1 (prévisionnel) et N+2 (définitif).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1593,7 +1528,6 @@ Moyenne nationale majorée de 20 % relative au ratio moyens alloués (financemen
 Les dépenses de personnel figurent dans le programme « Conduite et soutien des politiques sanitaires et sociales ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 69 -->
 
 <!-- tableau id=p069-t173 pages=69 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1616,7 +1550,6 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1642,7 +1575,6 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 Cette action recouvre le financement d’une part de subventions aux associations intervenant au niveau national en faveur de la famille et de l’enfance (12,9%), d’autre part des actions menées au niveau local par les services déconcentrés (87,1%). Les crédits nationaux sont destinés aux subventions aux associations intervenant dans le domaine couvert par l’action. 55 % d’entre eux sont mobilisés au bénéfice des fédérations nationales intervenant en matière de conseil conjugal et familial et de médiation familiale. Les autres crédits nationaux se répartissent entre les actions en faveur de la petite enfance et les actions en faveur de la jeunesse.  Ces crédits sont majoritairement octroyés dans le cadre de 12 conventions pluriannuelles d’objectifs (CPO) signées avec ces associations. Les crédits déconcentrés sont constitués à hauteur de 80 % des dispositifs relatifs à la médiation familiale, au conseil conjugal et au soutien à la parentalité, qui englobent les « Point Info Famille» et les Réseaux d’Écoute, d’Appui et d’Accompagnement des Parents (REAAP). Ces crédits connaissent une baisse de 29 % par rapport à 2008, dans le cadre d’un meilleur ciblage des projets financés. Toutefois les crédits destinés au financement des services de médiation familiale (213 services financés au  31 décembre 2006 pour un nombre de postes en équivalent temps plein s’élevant à 128, qui permettent l’exécution de décisions judiciaires, sont maintenus à hauteur de 2,4 M€.  Ils constituent la contribution des DDASS au financement multi-partenarial prévu par le protocole d’accord, signé en 2006 pour une durée de 3 ans, entre la CNAF, la MSA, le ministère chargé de la famille et le ministère de la justice, visant à développer la médiation familiale. De même, les crédits fléchés sur les maisons des adolescents, qui constituent désormais l’un des volets du plan santé jeunes, sont maintenus à hauteur de 2 M€. En 2008 suite à une sélection sur appel à projets, 19 projets de maisons des adolescents réunissant les dispositifs sanitaires, sociaux, éducatifs et juridiques dont les jeunes peuvent avoir besoin pour faire face aux difficultés qu’ils rencontrent, vont pouvoir recevoir une aide au démarrage pour un montant total de 2 M€.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 71 -->
 
 <!-- tableau id=p071-t117 pages=71 -->
 | Dispositifs d’intervention AE = CP | Montant (en millions d’euros) |
@@ -1679,7 +1611,6 @@ Cette action recouvre le financement d’une part de subventions aux association
 Les crédits inscrits dans le programme 106 tiennent compte de la généralisation du revenu de solidarité active à compter du 1er juin 2009, qui s’accompagne de la suppression de l’API et des dispositifs d’intéressement afférents. Il n’y aura donc plus lieu de maintenir, à partir de cette date, les crédits correspondant au programme 106, même si une partie des montants de l’action 2 devra être maintenue sur le second semestre 2009 pour tenir compte des mesures transitoires inscrites dans le projet de loi. A partir de l’entrée en vigueur du dispositif, la part du financement du RSA correspondant à ce qui était consacré à l’API sera répartie selon les modalités suivantes : le montant correspondant à l’API hors intéressement (ou « RSA socle»), versé aux bénéficiaires sans activité et dans les trois mois de leur reprise (« cumul intégral ») sera transféré aux conseils généraux et compensé par l’Etat selon les règles constitutionnelles applicables à l’extension d’une compétence ; le complément de revenu permanent qui sera versé aux personnes en activité (ou « RSA chapeau »), modulé en fonction de leurs revenus et de la composition familiale et qui se substituera à l’intéressement aujourd’hui  temporaire, sera, quant à lui, financé par le Fonds national des Solidarités actives, affectataire d’une contribution additionnelle sur les revenus du capital ainsi que d’une dotation inscrite sur le programme 304. Au total, les crédits inscrits en 2009 au titre de l’API sont donc calculés en tenant compte des éléments suivants : * Maintien de 520,3 M€ pour procéder au versement de l’API aux allocataires au premier semestre 2009, selon les éléments de justification détaillés ci-après ; * Complément de 81,2 M€ pour couvrir les dispositions transitoires prévues par la loi généralisant le RSA, au second semestre, c'est-à-dire :
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - le maintien en vigueur de la législation API dans les DOM jusqu’aux mesures d’adaptation nécessaires, et au plus tard au 18ème mois suivant la publication de la loi généralisant le RSA. Les crédits nécessaires au service de l’allocation à ce titre au second semestre 2009 sont estimés à 55,5 M€.
 
@@ -1708,7 +1639,6 @@ La revalorisation du montant de l’allocation, qui intervient chaque année au 
 Afin de contenir la progression de la dépense et de contribuer à la stabilité globale de la dépense de l’Etat, le budget 2009 intègre plusieurs mesures consistant à mieux encadrer l’attribution et la gestion de l’API. Tout en maintenant le niveau de protection garanti aux allocataires, ces mesures permettront de mieux prendre en compte l’ensemble des ressources dont ils bénéficient par ailleurs et de mieux appliquer la réglementation. Les économies liées à ces mesures s’imputent sur la dépense tendancielle. Deux dispositions figurent dans le présent projet de loi de finances (alignement du barème de récupération des indus sur celui du RMI) et alignement de l’ouverture des droits à l’API et à l’ASF. Les autres mesures relèvent du pouvoir réglementaire ou de l’action de contrôle des organismes payeurs (CAF et MSA).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 73 -->
 
 ##### a) L’alignement du barème de récupération des indus sur celui du RMI
 
@@ -1731,7 +1661,6 @@ La branche famille de la Sécurité sociale renforce depuis plusieurs années sa
 Une amélioration significative a été observée depuis 2 ans. Cependant, le taux d’activité des allocataires demeure insuffisant et des marges de progression importantes existent, compte tenu de la faiblesse du dispositif d’accompagnement social et professionnel aujourd’hui. L’objectif est donc de poursuivre l’amélioration, en visant 3700 retours à l’emploi supplémentaires en 2009. Ce résultat devrait être atteint grâce au développement de l’accompagnement par les CAF et les conseils généraux, notamment dans le cadre de l’expérimentation du RSA. Sa réalisation repose aussi sur le maintien du nombre actuel de contrats aidés en faveur de ce public prioritaire. L’ensemble de ces mesures devrait conduire à une économie de 63,6 M€ en année pleine. Avec la mise en œuvre de la réforme du RSA, la dépense API pour 2009 s’élève à 601,5 M€ (cf. point I).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p074-t151 pages=74 -->
 - **Titre** : ACTION n° 03 : Protection des enfants et des familles
@@ -1766,7 +1695,6 @@ Il est prévu le versement d’une charge de service public au GIPED, groupement
 Les dépenses d’intervention recouvrent principalement, pour 214,2 millions d’euros, le financement des mesures de tutelle et curatelle d’État. Les crédits inscrits en titre VI permettent également de verser une subvention à l’Agence française pour l’adoption (AFA), créée en 2005 sous forme de GIP associant l’État, les départements et des personnes morales de droit privé. Le versement prévu à cet organisme pour 2009 s’élève à 3,8 M€. Le GIP utilise ses ressources de la manière suivante : dépenses de personnel à hauteur de 63%, dépenses de fonctionnement pour 36% et dépenses d’investissement pour 1%. Une enveloppe de 500.000 € est programmée pour mener : - les actions de lutte contre la maltraitance correspondant aux subventions aux associations œuvrant dans ce secteur ; - les actions relatives à l’adoption, notamment celles cofinançant avec les départements les organisations régionales de concertation sur l’adoption (ORCA), services spécialisés interdépartementaux pour la préparation d’adoption d’enfants grands ou handicapés. La loi du 5 mars 2007 portant réforme de la protection juridique des majeurs entre en vigueur au 1er janvier 2009. La notion de tutelle et curatelle d'État disparaît et les règles de répartition du financement public sont profondément modifiées. Ainsi, l'État devra financer à partir de 2009 les mesures (tutelle, curatelle, sauvegarde de justice, mesure d'accompagnement judiciaire) des personnes qui ne perçoivent pas de prestation sociale et les mesures de tutelle, curatelle et sauvegarde des personnes percevant une prestation sociale seront à la charge du département (RMI-APA-PCH). Le champ des mesures financées par l'Etat est donc significativement réduit. Le nombre total de mesures au 31/12/2008 est estimé à 465.875. Avec la mise en œuvre de la réforme, ce chiffre passe au 31/12/2009 à 475.517 soit une progression de 2,1% au lieu de 497.991 (6,9%) à dispositif constant. A dispositif constant, l'État aurait financé en moyenne 258.731 mesures en 2009 pour un coût évalué respectivement à 269,7 M€. A dispositif réformé, l'État financera en moyenne, en 2009, 187.394 mesures pour un coût évalué pour cet exercice (dispositif social départemental compris (différence entre le coût du dispositif social et les économies réalisées sur le dispositif judiciaire) à 214,2 M€. Ce ralentissement de la progression des mesures est lié à différents facteurs :
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 75 -->
 
 - obligation d'une révision périodique des mesures ;
 
@@ -1777,7 +1705,6 @@ Les dépenses d’intervention recouvrent principalement, pour 214,2 millions d�
 - élargissement aux proches de la liste des personnes qui peuvent exercer une mesure de protection juridique.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Actions en faveur des familles vulnérables Programme n° 106 OPÉRATEURS PLF 2009 -->
 
 ## OPÉRATEURS
 
@@ -1805,7 +1732,6 @@ Ces crédits correspondent d’une part à la subvention versée à hauteur de 2
 - une mission d’intermédiaire pour l’adoption de mineurs étrangers de 15 ans. Dans le cadre de ses missions, elle a pour objectif de sécuriser les procédures d’adoption et l’accompagnement des futurs adoptants dans l’intérêt des enfants à adopter.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2009 Actions en faveur des familles vulnérables OPÉRATEURS Programme n° 106 77 -->
 
 #### CONSOLIDATION DES EMPLOIS
 
@@ -1843,7 +1769,6 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois (ETP) sous plafond d'emplois des opérateurs. (2) Emplois rémunérés par les opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. (4) Emplois (ETP) hors plafond d'emplois des opérateurs.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Actions en faveur des familles vulnérables Programme n° 106 ANALYSE DES COÛTS PLF 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1897,7 +1822,6 @@ Protection des enfants et des familles
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2009 Actions en faveur des familles vulnérables ANALYSE DES COÛTS Programme n° 106 79 -->
 
 #### OBSERVATIONS
 
@@ -1918,7 +1842,6 @@ Le présent programme reçoit 2,88 % des crédits du programme 124 « Conduite e
 # PROGRAMME 157
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2009 Handicap et dépendance Programme n° 157 81 -->
 
 #### PROGRAMME 157
 
@@ -1939,7 +1862,6 @@ Le présent programme reçoit 2,88 % des crédits du programme 124 « Conduite e
 <!-- /sommaire -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1952,7 +1874,6 @@ Le présent programme reçoit 2,88 % des crédits du programme 124 « Conduite e
 L’objectif global du programme « Handicap et dépendance », piloté par la direction générale de l’action sociale, est de permettre aux personnes handicapées et aux personnes âgées d’exercer un choix de vie en leur facilitant l’accès au droit commun et en leur offrant des dispositifs adaptés à leurs besoins évalués de façon individualisée. Il répond aux principes affirmés par la loi “ pour l’égalité des droits et des chances, pour la participation et pour la citoyenneté des personnes handicapées ” du 11 février 2005. Ce programme traduit aussi la volonté du Gouvernement de conduire une réforme de solidarité pour les personnes dépendantes. Le principe d’accessibilité généralisée pour tous les domaines de la vie sociale (éducation, emploi, cadre bâti, transports…), quel que soit le handicap, se traduit en particulier par la prise en compte dans ce programme des dépenses liées à l’enseignement des élèves des instituts nationaux pour jeunes déficients sensoriels, par le financement des mécanismes d’incitation à l’emploi pour les bénéficiaires de l’allocation aux adultes handicapés (AAH), par la poursuite des créations de places de travail protégé, par le financement des aides aux postes des établissements et services d’aide par le travail et par le soutien apporté à ce secteur pour mettre en œuvre les nouveaux droits des travailleurs de ces  établissements et services. Lors de la conférence nationale du handicap du 10 juin 2008, la Président de la République a annoncé une revalorisation sur 5 ans de 25% du montant de l’AAH et la mise en œuvre d’objectifs d’accès à l’emploi des personnes handicapées qui sont pris en compte dans le budget 2009. Le soutien apporté par l’État, notamment à travers ce programme, à la création et au fonctionnement des maisons départementales des personnes handicapées marque son implication dans un dispositif partenarial d’information, d’accueil et d’orientation privilégiant, comme l’a voulu le législateur, les réponses de proximité et garantissant la participation des personnes handicapées et de leurs familles aux prises de décision les concernant. En effet, la logique d’intégration personnalisée impose d’organiser, au plus près de l’environnement de vie de la personne, un dispositif institutionnel susceptible d’apporter une réponse d’ensemble aux différents besoins exprimés dans son projet de vie. D’une façon générale, la politique du handicap et de la dépendance repose sur des principes de solidarité de tous en direction des personnes fragilisées par leur handicap ou leur grand âge. Elle est conduite grâce à de nombreux acteurs, au plan interministériel, de nombreux organismes sociaux, des collectivités territoriales et des acteurs associatifs dont le rôle est particulièrement important dans ce domaine. Les établissements et services qui accueillent des personnes âgées et des personnes handicapées sont financées sur les crédits de l’Objectif national de dépenses d’assurance maladie (ONDAM) abondés par la Caisse nationale de solidarité pour l’autonomie (CNSA) qui, dans le cadre de ses missions et des objectifs assignés par la convention d’objectifs et de gestion conclue avec l’État, permet de rassembler les moyens mobilisables pour prendre en charge la dépendance, veiller à l’égalité de traitement sur le territoire, et développer la prévention et l’anticipation du risque dépendance. Les dépenses publiques en ces domaines sont donc principalement retracées par la loi de financement de la sécurité sociale. Les « dépenses fiscales » supportées par l’État sont toutefois très élevées, comme l’illustre le recensement effectué. Les collectivités territoriales sont également mobilisées pour répondre aux besoins de ces populations. Cette offre de services doit tenir compte de la variété des besoins de ces personnes dont l’âge, le degré de handicap ou de dépendance, la nature des restrictions à la vie sociale, sont disparates. C’est pourquoi la palette de réponses doit être diversifiée pour être adaptée au plus proche des besoins en renforçant les solidarités locales.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 157 Handicap et dépendance 83 -->
 
 <!-- tableau id=p083-t150 pages=83 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -1973,7 +1894,6 @@ L’objectif global du programme « Handicap et dépendance », piloté par la d
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2008,7 +1928,6 @@ L’objectif global du programme « Handicap et dépendance », piloté par la d
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 157 Handicap et dépendance 85 -->
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2041,7 +1960,6 @@ L’objectif global du programme « Handicap et dépendance », piloté par la d
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p086-t237 pages=86 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2062,7 +1980,6 @@ L’objectif global du programme « Handicap et dépendance », piloté par la d
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 157 Handicap et dépendance 87 -->
 
 #### DÉPENSES FISCALES4
 
@@ -2148,20 +2065,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 157 Handicap et dépendance 87 -->
 
 [^4]: 4 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 [^5]: 5 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 157 Handicap et dépendance 89 -->
 
 <!-- tableau id=p089-t137 pages=89 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (4)
@@ -2243,10 +2156,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 157 Handicap et dépendance 91 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2279,7 +2190,6 @@ Action n°05 (0,02%)
 Action n°06 (0,07%)
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Handicap et dépendance Programme n° 157 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2306,7 +2216,6 @@ ACTION n° 05 : Personnes âgées
 ACTION n° 06 : Pilotage du programme
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 157 Handicap et dépendance 93 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -2325,7 +2234,6 @@ L’approche individualisée du handicap exige, dans le processus d’évaluatio
 La loi, avec la mise en place de la maison départementale pour les personnes handicapées, offre les conditions institutionnelles d’un meilleur suivi des décisions. Il incombe à cette nouvelle instance de veiller à l’accompagnement des personnes dans leurs démarches pour renforcer l’effectivité des décisions susceptibles d’être prises à leur égard. Au titre des pistes d’amélioration de la gestion des différents dispositifs, la modernisation de systèmes informatisés performants et compatibles avec les systèmes des partenaires et intervenants extérieurs, constitue un levier de premier plan. Elle doit nécessairement être mise en œuvre et appliquée de façon identique dans l’ensemble des départements.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Handicap et dépendance Programme n° 157 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 #### ACTION n° 02 Incitation à l’activité professionnelle
 
@@ -2354,7 +2262,6 @@ Les mesures de droit commun mises en œuvre par le service public pour l’emplo
 Le nombre de places offertes dans le milieu protégé – établissements et services d’aide par le travail (ESAT), entreprises adaptées - a fortement augmenté au cours de ces dernières années. Si, pour certains travailleurs handicapés, ces structures constituent l’étape optimale en matière d’activité professionnelle, d’autres travailleurs handicapés peuvent utiliser ces structures comme un point de passage dans un parcours d’insertion. La loi pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, en transformant les ateliers protégés en entreprises adaptées a insisté sur l’ouverture vers le milieu ordinaire. Elle a également rappelé le caractère d’établissement social et médico-social des établissements et services d’aide par le travail (ESAT), a modifié le financement de ces structures par la généralisation de l’aide au poste et favorisé une progressivité dans la rémunération du travailleur handicapé. En outre, la reconnaissance et l’affirmation de droits accrus aux travailleurs des ESAT, la diversification des modalités d’intervention des ESAT ainsi que les nouveaux dispositifs permettant aux travailleurs des ESAT d’aller vers le milieu d’emploi ordinaire, soit dans le cadre d’une prestation de services, soit dans le cadre d’une mise à disposition tout en conservant un lien avec l’ESAT d’origine avec un droit de retour en cas d’insuccès, créent les conditions pour faire du travail protégé une composante du parcours d’insertion des personnes handicapées.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 157 Handicap et dépendance 95 -->
 
 La poursuite d’un programme de créations de places d’ESAT doit par ailleurs permettre cet accueil diversifié des travailleurs handicapés. ACTION n° 03 Ressources d’existence
 
@@ -2371,7 +2278,6 @@ L’allocation aux adultes handicapés est un minimum social spécifique attribu
 L’allocation supplémentaire du fonds spécial d’invalidité vise à compléter les ressources des bénéficiaires d’une pension d’invalidité d’un régime de sécurité sociale de telle sorte que le montant cumulé de la pension d’invalidité, des ressources personnelles du demandeur et de l’allocation supplémentaire soit égal à un montant fixé, au premier janvier 2008, à 648,43 € par mois pour une personne seule et  à 1 135,78 € par mois pour un couple marié. Aux termes de l’article L. 821-1 du code de la sécurité sociale, le droit à l’AAH est subsidiaire de tout avantage de vieillesse ou d’invalidité ou de rente d’accident du travail. Cela implique que les personnes handicapées doivent avant d’obtenir l’AAH, faire valoir prioritairement leurs droits aux avantages invalidité auxquels elles peuvent prétendre, qu’il s’agisse d’avantages contributifs telles les pensions d’invalidité, ou non contributifs telle l’allocation supplémentaire du fonds spécial d’invalidité servie en complément d’une pension d’invalidité. Toutefois, lorsque le montant des avantages ainsi servis est inférieur au montant de l’AAH à taux plein (soit 648,43 € par mois au 1er janvier 2008), un différentiel d’AAH peut être attribué à la personne, sous certaines conditions tenant à la base de ressources et au plafond. ACTION n° 04 Compensation des conséquences du handicap
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Handicap et dépendance Programme n° 157 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 0,2 %
 
@@ -2386,7 +2292,6 @@ Permettre aux personnes âgées de faire le choix du mode de vie qui leur convie
 Les actions de prévention doivent permettre aux personnes âgées d’avancer en âge tout en conservant la plus grande liberté de choix possible quant à leur mode de vie, ce qui nécessite de promouvoir l’adaptation de l’habitat et son accessibilité afin de permettre la poursuite de la vie à domicile.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 157 Handicap et dépendance 97 -->
 
 Cette promotion des évolutions du cadre de vie doit permettre d’effectuer les travaux nécessaires à l’adaptation du logement aux conséquences du vieillissement et de la perte d’autonomie par le biais de mesures d’incitation fiscales. Le développement de la coordination gérontologique et des Centres locaux d’information et de coordination (CLIC) participent aussi à l’amélioration des conditions de vie des personnes âgées au même titre que les mesures en direction des aidants familiaux, la politique de prévention de la maltraitance ainsi que le développement du programme bien vieillir. Enfin, l’impulsion d’une politique de qualification et de professionnalisation des intervenants professionnels par la promotion de la validation des acquis de l’expérience, la valorisation des études promotionnelles et l’utilisation des fonds de la CNSA prévus à cet effet doit également contribuer à améliorer les conditions de vie des personnes âgées.
 
@@ -2417,7 +2322,6 @@ Il convient de :
 - rechercher les conditions optimales d’équilibre financier, - mettre en place et faire vivre la convention d’objectifs et de gestion entre l’État et la CNSA.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Handicap et dépendance Programme n° 157 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 #### Assurer un pilotage prévisionnel
 
@@ -2438,7 +2342,6 @@ Il convient de mettre en place un pilotage prévisionnel qui permette une meille
 L’État est garant des nouveaux droits des personnes et de la cohésion sociale. Il doit favoriser la connaissance des situations sociales et des réponses apportées aux citoyens, que les politiques publiques soient mises en œuvre directement par ses services, par des collectivités territoriales ou par d’autres acteurs publics ou privés. Il est nécessaire de remédier à une certaine inégalité dans l’offre en établissements et services sur le territoire. Une régulation des réponses et des équipements doit être effectuée, notamment par une appréciation fine des besoins et une démarche prospective reposant en particulier sur une planification temporelle et spatiale. Cette planification tiendra compte des taux d’équipement dans les départements, des listes et délais d’attente d’accueil en établissement, de la démographie des populations concernées et la prise en compte de types de handicaps spécifiques. Une planification permettant de corriger les écarts constatés est indispensable pour garantir l’équilibre des territoires.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 157 Handicap et dépendance 99 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2460,7 +2363,6 @@ Les maisons départementales des personnes handicapées ont désormais en charge
 Précisions méthodologiques : Il s’agit de déterminer le délai moyen de prise de décision, respectivement pour les dossiers « enfants » et les dossiers « adultes ». Données de calcul : Somme des délais de décisions / Nombre de décisions prises. Remarque sur les sources de données: Le délai prévu par la Loi est de 4 mois. La remontée d’information est effectuée soit au moyen d’enquêtes auprès des MDPH ou au moyen des systèmes d’information MDPH prévus à l’articles L 247-2 du code de l'action sociale et des familles dès leur mise en service. L’objectif est double : continuer de réduire le délai de traitement des dossiers « enfants » et d’améliorer sensiblement celui des dossiers « adultes » qui se situe au niveau du délai réglementaire de 4 mois.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 #### INDICATEUR 1.2 : Délai moyen de réalisation des mesures décidées par la commission des droits et de l’autonomie
 
@@ -2492,7 +2394,6 @@ L’intégration professionnelle des personnes handicapées est un élément fon
 - la contribution du travail protégé à l’intégration professionnelle de droit commun. La réforme de la rémunération des travailleurs handicapés vers une aide au poste qui assure une progressivité en fonction de la productivité crée une incitation individuelle. La mobilisation des structures de travail protégé pour favoriser les sorties vers le milieu ordinaire doit également participer à cet effort. Il convient d’assurer un système incitatif et simplifié de rémunération des travailleurs handicapés et d’ouvrir la possibilité d’une souplesse d’insertion.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 157 Handicap et dépendance 101 -->
 
 - la contribution du service public pour l’emploi par le développement des actions d’insertion au profit des travailleurs handicapés. Cette contribution peut être appréciée par le nombre relatif de travailleurs handicapés dans les mesures et dispositifs de la politique de l’emploi et de la formation professionnelle (CIE, CES, CEC, SIFE, SAE).
 
@@ -2526,7 +2427,6 @@ Précisions méthodologiques Cet indicateur doit permettre de mesurer la part de
 Commentaire technique : L’indicateur utilisé en 2008 était statique et ne permettait de mesurer finement l’insertion des travailleurs handicapés selon la proportion de sorties des ESAT vers les entreprises adaptées ou le milieu ordinaire. Il a été modifié au profit de deux indicateurs distinct dont le premier vise à mesurer la part des conventions de mise à disposition par rapport à l’ensemble des travailleurs handicapées et le second la part des travailleurs handicapés par rapport aux entrées de travailleurs en ESAT. Précisions méthodologiques : Ces indicateurs doivent permettre de mesurer la part des travailleurs handicapés des ESAT mis à disposition dans le milieu ordinaire ou les entreprises adaptées, sur la base d’une convention de soutien en application du dispositif mis en place par la loi du 11 février 2005. Mode calcul : Nombre de convention de mise à disposition /Nombre de travailleurs handicapés. Nombre de travailleurs handicapés d’ESAT mis à disposition ou sortis vers le milieu ordinaire /Nombre de travailleurs handicapés entrés dans l’année en ESAT. Source des données : statistiques/ enquêtes DGAS.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 #### OBJECTIF n° 3 : Accompagner le retour vers l’emploi pour développer la part du revenu du travail dans les ressources des allocataires de l’allocation adultes handicapés (AAH)
 
@@ -2559,12 +2459,10 @@ Les leviers utilisés pour améliorer le taux des appels traités (c’est-à-di
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 157 Handicap et dépendance 103 -->
 
 Précisions méthodologiques : L'installation d'un dispositif d'écoute maltraitance comprenant d'une part l'AFBAH qui anime le nouveau numéro national 3977 et, d'autre part ALMA qui anime le réseau d'antennes départementales vient d'être installé le 5 février 2008 et élargi aux adultes handicapés. Par ailleurs la plage horaire est passée de 9h à 17h à 9h à 19h. L'AFBAH devenue compétente sur l'ensemble du territoire national avec une augmentation très sensible de son volume d'activité : 13 appels/jour pour AFBAH francilienne en 2007, 111/ jour pour AFBAH numéro national suite à un sondage réalisé en février. Dès lors, les valeurs figurant dans le PAP 2008 et notamment celle de l’année cible (85) doivent être revues à la baisse. Ces différents facteurs, appréciation exacte de la volumétrie et taille critique activités/écoutants, compliquent aujourd'hui la définition d'une prévision, qui doit dès lors s'analyser avec prudence. Source : Système d’information du dispositif national d’écoute à partir de 2009 (jusqu’en 2008, données Ile-de-France de l’AFBAH). Le réseau des antennes ALMA (« Allô maltraitance personnes âgées ») n’étant pas actuellement en mesure de donner ce type d’information et dans l’attente de la généralisation du dispositif national (mise en place d’un véritable numéro national et d’un système d’information), l’indicateur est renseigné par les données recueillies auprès de la plate-forme d’Ile-de-France (association AFBAH). Transmission à la DGAS par le dispositif national d’écoute des données « complètes » à partir de 2009.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2589,7 +2487,6 @@ Précisions méthodologiques : L'installation d'un dispositif d'écoute maltrait
 Les dépenses de personnel figurent dans le programme « Conduite et soutien des politiques sanitaires et sociales ».
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 105 -->
 
 <!-- tableau id=p105-t173 pages=105 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2612,7 +2509,6 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2645,7 +2541,6 @@ Les crédits proposés au titre de l’action 1 concernent des participations de
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 107 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2678,7 +2573,6 @@ Cette action recouvre les crédits d’intervention répartis entre le financeme
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Enfin, la dotation 2009 intègre des mesures de meilleure gestion de l’ordre de 10,3 M€ qui résultent :
 
@@ -2689,7 +2583,6 @@ Enfin, la dotation 2009 intègre des mesures de meilleure gestion de l’ordre d
 - le financement de 1 400 places nouvelles en 2009 (ouvertes à partir du mois de novembre). De nouveaux modes de contractualisation entre l’État et les ESAT doivent permettre de mieux ajuster la part consacrée par les ESAT à la rémunération garantie de leurs travailleurs handicapés et par voie de conséquence l’effort budgétaire de l’État dans ce domaine. La circulaire du 1er août 2008 de la DGAS insiste fortement sur les conventions qui doivent être passées en matière de rémunération et de formation entre les DDASS et les organismes gestionnaires des ESAT. Il convient pour l’ensemble des parties à la négociation de rechercher un équilibre entre des choix économiques et budgétaires de nature à permettre à la population cible des ESAT, à savoir des personnes handicapées ayant une faible capacité de travail, de continuer à travailler dans de telles structures. ACTION n° 03 : Ressources d’existence
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 109 -->
 
 <!-- tableau id=p109-t202 pages=109 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -2719,7 +2612,6 @@ Les crédits des dépenses d’intervention au titre de l’action n°3 se répa
 - égal ou supérieur à 80 % (article L821-1 du Code de la Sécurité Sociale-CSS) - ou compris entre 50 % et 80 % (article L821-2 du CSS). Dans ce dernier cas, le droit à l'AAH ne sera ouvert que si l'intéressé connaît une restriction substantielle et durable pour l’accès à l’emploi compte tenu du handicap. Elle peut être assortie de deux types de compléments, le complément de ressources (article L. 821-1-1 CSS) ou la majoration pour la vie autonome (article L. 821-1-2 CSS), ouverts aux bénéficiaires de l’AAH au titre de l’article L. 821-1 CSS ou depuis le 1er janvier 2007 aux bénéficiaires de l’allocation supplémentaire d’invalidité (article 132 de la loi n°2006-1666 du 21 décembre 2006 de finances pour 2007). Le droit à l'AAH est accordé par les commissions des droits et de l’autonomie des personnes handicapées siégeant au sein des maisons départementales des personnes handicapées. L'allocation est ensuite versée par la caisse d'allocations familiales ou de mutualité sociale agricole dans la mesure où les conditions administratives (âge, ressources…) sont remplies. Le budget de l’AAH pour 2009 met en œuvre les engagements pris par le Président de la République lors de la conférence nationale du handicap du 10 juin 2008. Ainsi, pour la période 2009-2012, l’AAH devrait être revalorisée à raison de deux pallier chaque année de 2,2%, pour atteindre le montant de 776,60 euros en 2012. Ces deux revalorisations annuelles auront lieu en avril et en septembre de chaque année. Au terme de ce plan de revalorisation, le montant de l’AAH aura été augmenté de 25 % sur cinq ans. En outre, le budget de l’AAH s’appuie sur des objectifs ambitieux d’accès à l’emploi des allocataires, grâce à la mise en place d’un pacte national pour l’emploi des personnes handicapées et une réforme des conditions d’attribution de l’AAH. La prévision de dépenses pour 2009 s’élève à 5 811,2 M€. Elle repose sur une évolution du nombre de bénéficiaires et du montant de l’AAH qui devraient porter l’enveloppe « spontanée » à 5 888,6 M€, puis sur l’impact d’actions de meilleure gestion grâce au pacte national pour l’emploi et aux aménagements de l’AAH d’un montant de 77,4 M€.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### L’évolution du nombre de bénéficiaires
 
@@ -2746,7 +2638,6 @@ Les objectifs d’accès à l’emploi des allocataires de l’AAH s’appuient 
 - après ces 6 mois, abattement de 80 % sur les revenus d’activité inférieurs à 0,4 fois le montant du SMIC et de 40 % sur les revenus supérieurs à 0,4 SMIC.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 111 -->
 
 - L’évaluation systématique de l’employabilité et la mise en place d’un accompagnement personnalisé vers l’emploi Aujourd’hui, l’examen des demandes d’AAH ne s’accompagne pas systématiquement d’un examen de la qualité de travailleur handicapé, ce qui ne permet pas d’assortir, chaque fois que possible, l’attribution de l’AAH d’une orientation vers un accompagnement professionnel. Or un grand nombre d’allocataires sont en capacité de travailler. L’examen des demandes d’AAH sera donc désormais systématiquement couplé avec un examen de la qualité de travailleur handicapé. En outre, lorsque l’allocataire aura été reconnu capable de travailler, il lui sera proposé, après un bilan professionnel, un contrat d’insertion et d’accompagnement vers l’emploi, coordonné par un référent unique issu des Cap Emploi ou du service public de l’emploi. Ce contrat pourra prévoir des actions de formation, la mobilisation d’aides à l’insertion (aménagement spécifique du véhicule, formation à l’autonomie dans les déplacements...), des actions d’accompagnement vers l’emploi ou encore des stages. Plus globalement, le Président de la République a annoncé, lors de la Conférence nationale du handicap que les deux régimes d’AAH seraient réformés, afin de fonder leur distinction non plus sur un taux d’incapacité permanente mais sur la capacité ou non de la personne handicapée à exercer une activité professionnelle. A cet effet, un outil global pour évaluer la capacité de travail des demandeurs d’AAH sera défini pour 2009 en même temps que sera harmonisé l’utilisation du guide-barème actuellement utilisé, avant qu’il ne fasse l’objet d’une révision. Une réflexion sur la réforme des compléments de l’AAH sera engagée dans le même temps afin que ceux-ci viennent compléter en priorité les revenus des personnes qui sont dans l’incapacité complète de travailler.
 
@@ -2762,7 +2653,6 @@ Les objectifs d’accès à l’emploi des allocataires de l’AAH s’appuient 
 Le Fonds Spécial Invalidité (FSI) finance l’allocation supplémentaire d’invalidité (ASI). Il s’agit d’une prestation différentielle non contributive servie, en complément d’un avantage d’assurance invalidité ou d’assurance vieillesse, aux personnes atteintes d’une invalidité générale réduisant leur capacité de travail d’au moins deux tiers. Elle vise à compléter les ressources des bénéficiaires d’une pension d’invalidité d’un régime de sécurité sociale de telle sorte que le montant cumulé de la pension d’invalidité, des ressources personnelles du demandeur et de l’allocation supplémentaire soit égal à un montant annuel fixé au 1er janvier 2008 à 7 719,52 € pour un célibataire et 13 521,27 € pour un couple. 6 Source : CNAF - CCMSA
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 L’évaluation de la dotation proposée en projet de loi de finances repose sur les déterminants de dépenses retenus par une mission menée conjointement en août 2003 par l’Inspection Générale des Affaires Sociales et par l’Inspection Générale des Finances. Il s’agit de faire évoluer la dernière dépense connue en fonction des revalorisations de l’allocation ainsi que de l’évolution du nombre de bénéficiaires, qui en 2008 était de l’ordre de 105 000. Pour 2009, la dotation au titre du FSI s’élève à 318 M€. ACTION n° 04 : Compensation des conséquences du handicap
 
@@ -2796,7 +2686,6 @@ La subvention aux instituts nationaux pour enfants et adolescents déficients se
 Les services d’auxiliaires de vie ont vocation à participer au maintien à domicile des personnes handicapées, en leur permettant de bénéficier d'une aide humaine pour les actes essentiels de la vie. Sur la base d'une circulaire du 21 juin 1981, il était alloué un forfait par poste d'auxiliaire de vie à hauteur de 9 650€. Les crédits affectés en 2009 doivent permettre, sans compromettre le maintien à domicile des personnes lourdement handicapées mais dans la perspective de mettre progressivement fin aux subventions apportées directement aux services d'auxiliaire de vie compte tenu de la mise en place de solutions relais de prise en charge ou de la solvabilisation des intéressés, d'assurer une continuité de la prise en charge à domicile des personnes handicapées. En effet, la mise en œuvre de la prestation de compensation, notamment pour les personnes ayant de gros besoins d’aides humaines, permet de réduire le montant des subventions nécessaires.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 113 -->
 
 <!-- tableau id=p113-t151 pages=113 -->
 - **Titre** : ACTION n° 05 : Personnes âgées
@@ -2826,7 +2715,6 @@ Les dépenses d’intervention de l’action 5 ont trait au versement de subvent
 - de subventionner les associations têtes de réseau à hauteur de 0,460 M€ - de subventionner le siège du Réseau ALMA à hauteur de 0,380 M€, - de subventionner l’AFBAH à hauteur de 0,430 M€, - de financer 84 centres d’écoute téléphonique personnes âgées et 70 centres d’écoute téléphonique personnes handicapées à hauteur de 0,730 M€.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p114-t151 pages=114 -->
 - **Titre** : ACTION n° 06 : Pilotage du programme
@@ -2866,7 +2754,6 @@ Cette action couvre 3 types de financements :
 - les financements alloués aux Centres Régionaux d’aide à l’Enfance et à l’Adolescence Inadaptée (CREAI) d’un montant de 2 M€ et aux Centres d’Information pour la Surdité (CIS) pour un montant de 0,5 M€. Les CREAI ont été créés en 1964 par arrêté ministériel. Au nombre de 20, ces structures sont reconnues dans leur rôle régional d'observation sociale, d'évaluation et d'étude car ils possèdent une technicité (méthodologie d'enquête) et une bonne connaissance du secteur social et médico-social. Les CREAI sont sollicités fréquemment par l'ensemble des acteurs (services de l'État, associations et institutions). Les Centres d’Information sur la Surdité ont une vocation générale d’information sur les problèmes liés à la surdité et constituent un appui aux usagers comme aux services. Une évolution de l’organisation actuelle de ces 13 structures pourra être mise en œuvre.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Handicap et dépendance Programme n° 157 OPÉRATEURS PLF 2009 -->
 
 ## OPÉRATEURS
 
@@ -2901,7 +2788,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2009 OPÉRATEURS Programme n° 157 Handicap et dépendance 117 -->
 
 #### EMPLOIS DES OPÉRATEURS
 
@@ -2923,7 +2809,6 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois (ETP) sous plafond d'emplois des opérateurs. (2) Emplois rémunérés par les opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. (4) Emplois (ETP) hors plafond d'emplois des opérateurs.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Handicap et dépendance Programme n° 157 ANALYSE DES COÛTS PLF 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2992,7 +2877,6 @@ Pilotage du programme
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 157 Handicap et dépendance 119 -->
 
 <!-- tableau id=p119-t126 pages=119 -->
 |  |  |
@@ -3040,7 +2924,6 @@ Entre la LFI 2008 et le PLF 2009, le montant du programme après ventilation pro
 # PROGRAMME 137
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2009 Égalité entre les hommes et les femmes Programme n° 137 121 -->
 
 #### PROGRAMME 137
 
@@ -3060,7 +2943,6 @@ Entre la LFI 2008 et le PLF 2009, le montant du programme après ventilation pro
 <!-- /sommaire -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Égalité entre les hommes et les femmes Programme n° 137 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3079,7 +2961,6 @@ La politique du Gouvernement en faveur de l’égalité entre les hommes et les 
 - l’accès des femmes aux responsabilités dans la vie politique, économique et associative, - l’égalité professionnelle, - l’égalité en droit et en dignité, - l’articulation des temps de vie. En matière d’égalité professionnelle, la priorité du service porte sur l’orientation des jeunes filles vers les filières scientifiques et techniques, sur l’égalité professionnelle et salariale conformément aux orientations de la conférence nationale sur l’égalité salariale du 27 novembre 2007 présidée par le Ministre du travail, des relations sociales, de la famille et de la solidarité et sur la création et la reprise d’entreprises par les femmes. Ces actions, auxquelles il convient d’ajouter la lutte contres les discriminations, s’inscrivent pour l’essentiel dans la continuité du travail engagé en 2008. L’égalité en droit et en dignité porte prioritairement sur l’information des femmes sur leurs droits et sur la mise en œuvre du second plan interministériel de lutte contre les violences faites aux femmes (2008-2010) présenté le 21 novembre 2007 par la Secrétaire d’Etat chargée de la solidarité L’articulation des temps de vie traite en priorité l’articulation vie professionnelle, vie familiale en lien avec les orientations de la conférence nationale sur l’égalité salariale. Les actions relatives à la conciliation avec la vie personnelle s’efforcent de renforcer la participation des femmes à la vie sociale, favorisant ainsi leur accès aux responsabilités dans ces domaines.. Le service intervient également sur la thématique « femmes et pauvreté » qui constitue une priorité européenne qui devrait faire l’objet, par la Commission Européenne, d’une recommandation sur l’inclusion active couvrant les questions d’un revenu minimum d’insertion, les liens avec le marché du travail et d’un meilleur accès à des services de qualité, cette recommandation visant notamment la réduction du risque de pauvreté des femmes, notamment des plus âgées. Cette action recouvre le champ de l’égalité professionnelle et salariale et celui de l’accès aux droits et à la dignité. Les crédits d’intervention étant principalement concentrés sur l’égalité professionnelle et l’égalité en droit et en dignité, les deux objectifs et les cinq indicateurs du programme 137 portent sur ces deux axes majeurs et permettront de mesurer l’impact des actions menées tant du point de vue des citoyens, des contribuables que des usagers. Le programme 137 intègre d’autre part les crédits permettant le fonctionnement du réseau déconcentré et la rémunération de l’ensemble des collaborateurs du service, répartis entre une administration centrale restreinte et un réseau déconcentré implanté sur tout le territoire y compris dans les territoires d’Outre Mer, qui concourent au quotidien à la mise en œuvre de la politique de l’égalité entre les hommes et les femmes. Politique dont les enjeux sont essentiels à la fois en termes d’acquis démocratique, de cohésion sociale et de performance économique si l’on veut approfondir ce modèle de société qui donne toute leur place aux femmes dans le monde du travail et leur permettra de contribuer à relever les défis démographiques de demain. Dans le cadre de la révision générale des politiques publiques (RGPP), la mutualisation prévue des moyens du SDFE consacrés aux fonctions « support » avec ceux de la future direction générale de la cohésion sociale au niveau national, le rattachement des délégations régionales des droits des femmes et de l’égalité (DRDFE) aux SGAR au niveau régional, et l'intégration des chargés de missions départementaux aux directions départementales de la population ou de la cohésion sociale au niveau départemental, nécessiteront l'adaptation de l'organisation et du fonctionnement pour renforcer l'efficience du service. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 137 Égalité entre les hommes et les femmes 123 -->
 
 <!-- tableau id=p123-t645 pages=123 -->
 |  |  |
@@ -3091,7 +2972,6 @@ La politique du Gouvernement en faveur de l’égalité entre les hommes et les 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Égalité entre les hommes et les femmes Programme n° 137 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 OBJECTIF 2 Améliorer la qualité de service des permanences téléphoniques nationales d’aide aux personnes victimes de violence et l’efficience des Centres d’information sur les droits des femmes et des familles (CIDFF)
 
@@ -3100,7 +2980,6 @@ OBJECTIF 2 Améliorer la qualité de service des permanences téléphoniques nat
 #### INDICATEUR 2.2 Pourcentage de centres dont le coût par personne accueillie est supérieur de 60% au coût moyen des centres
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 137 Égalité entre les hommes et les femmes 125 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3133,7 +3012,6 @@ OBJECTIF 2 Améliorer la qualité de service des permanences téléphoniques nat
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Égalité entre les hommes et les femmes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3164,7 +3042,6 @@ OBJECTIF 2 Améliorer la qualité de service des permanences téléphoniques nat
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 137 Égalité entre les hommes et les femmes 127 -->
 
 <!-- tableau id=p127-t237 pages=127 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3185,7 +3062,6 @@ OBJECTIF 2 Améliorer la qualité de service des permanences téléphoniques nat
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Égalité entre les hommes et les femmes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 #### DÉPENSES FISCALES7
 
@@ -3224,7 +3100,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 137 Égalité entre les hommes et les femmes 129 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3254,7 +3129,6 @@ Action n°04 (0,57%)
 Action n°05 (42,63%)
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Égalité entre les hommes et les femmes Programme n° 137 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3277,7 +3151,6 @@ Le programme s’inscrit dans la stratégie de l’Union européenne en matière
 Le Service des droits des femmes et de l’égalité (SDFE) est amené à participer aux travaux législatifs et réglementaires qui intéressent particulièrement les femmes tels que le travail à temps partiel, les congés liés à la parentalité, les violences conjugales. Le SDFE a piloté un travail de transposition de 5 directives européennes relatives à l’égalité de traitement qui a abouti à l’adoption de la loi du 27 mai 2008 portant diverses dispositions d’adaptation au droit communautaire dans le domaine de la lutte contre les discriminations. Cette loi comporte des dispositions transversales applicables à l’ensemble des personnes du secteur public et privé qui prohibent les discriminations sexistes en matière d’emploi et de biens et services, ainsi que d’autres types de discriminations. Le SDFE a conduit avec la Direction générale du travail (DGT) les travaux de réforme réglementaire conduisant à modifier l’outil de diagnostic des inégalités entre les femmes et les hommes dans l’entreprise, qu’est le rapport de situation comparée. Ces travaux ont associé étroitement le monde de l’entreprise et les partenaires sociaux.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 137 Égalité entre les hommes et les femmes 131 -->
 
 Le Service conduira également avec la DGT, le projet de loi mettant en place une sanction financière à l’encontre des entreprises n’ayant pas adopté de plan de résorption des écarts de rémunération entre les femmes et les hommes.
 
@@ -3300,7 +3173,6 @@ ACTION n° 04 : Articulation des temps de vie
 ACTION n° 05 : Soutien du programme égalité entre les hommes et les femmes
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Égalité entre les hommes et les femmes Programme n° 137 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -3341,7 +3213,6 @@ Les interventions et les activités prévues dans cette action consistent à pro
 Le recueil de données statistiques s’effectue avec le concours de l’Institut national de la statistique et des études économiques (INSEE). Les interventions financées sont assurées par les associations et organismes compétents pour le public concerné. La plupart des départements ministériels sont partenaires de cette action par leurs engagements dans la Charte de l’égalité entre les femmes et les hommes. L’action du ministère du travail, des relations sociales, de la famille et de la solidarité est conduite avec le concours de l’Observatoire de la parité entre les femmes et les hommes. ACTION n° 02 Égalité professionnelle
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 137 Égalité entre les hommes et les femmes 133 -->
 
 18,9 %
 
@@ -3382,7 +3253,6 @@ Les interventions et les activités du SDFE dans cette action, consistent à fin
 - l’insertion sociale et professionnelle des femmes éloignées de l’emploi y compris des femmes immigrées et issues de l'immigration;
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Égalité entre les hommes et les femmes Programme n° 137 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 - l'accompagnement des femmes qui souhaitent créer ou reprendre une entreprise ;
 
@@ -3401,7 +3271,6 @@ Les interventions financées sont essentiellement assurées par les associations
 En un siècle, le droit français a progressivement reconnu aux femmes la pleine capacité civile et juridique. Toutefois, l’accès des femmes aux droits ainsi que le respect de leur dignité et de leur intégrité physique et psychique ne sont pas effectifs pour toutes. A cet égard, les droits personnels des femmes immigrées et issues de l’immigration sont en particulier bafoués par deux pratiques coutumières qui persistent : les mutilations sexuelles et les mariages forcés. De la même manière, comment tolérer que 10% des femmes soient victimes de violences au sein de leur couple et qu’une femme meure tous les trois jours sous les coups de son conjoint ? Les engagements pris au niveau international et européen constituent un appui important pour la conduite de cette action. La convention pour l’élimination de toutes les formes de discrimination à l’égard des femmes, dite CEDAW, adoptée par l’Assemblée générale des Nations Unies en décembre 1979 et ratifiée par la France en 1984, conduit notre pays à rendre régulièrement compte des mesures qu’il a adoptées pour l’application de cette convention.  Ainsi, la France a présenté au comité d’experts chargé de suivre la mise en œuvre de la CEDAW son 6ème rapport d’application de la convention. La délégation interministérielle était conduite par la ministre des droits des femmes. Le comité a salué les efforts de notre pays pour aller au-delà de l’égalité des droits et parvenir à une égalité de fait entre les femmes et les hommes dans tous les domaines. Il a notamment encouragé la France à intensifier la lutte contre les violences faites aux femmes, à poursuivre les actions en gagés pour parvenir à une réelle égalité professionnelle et à garantir aux femmes de l’immigration le plein accès à tous leurs droits et une pleine intégration dans la société. En 1995, la quatrième conférence mondiale sur les femmes, à Pékin, a réaffirmé le caractère sexiste des violences exercées à l’encontre des femmes et la nécessité pour les gouvernements de prendre des mesures concertées pour les prévenir et les éliminer. Au plan européen, les politiques volontaristes de l’Union européenne, du Conseil de l’Europe et de l’Organisation pour la sécurité et la coopération en Europe (OSCE) contribuent au renforcement du partenariat entre les pays dans la lutte contre les violences, à la mise au point d’indicateurs pour mieux cerner le phénomène et à l’organisation de campagnes communes de sensibilisation. Au niveau national, le plan d’action global triennal 2005-2007 intitulé « 10 mesures pour l’autonomie des femmes » avait révélé l’importance et l’étendue des mesures à prendre pour éradiquer les violences faites aux femmes. La plupart des mesures prévues par ce plan ont été mises en œuvre et ont été renforcées par des actions complémentaires.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 137 Égalité entre les hommes et les femmes 135 -->
 
 Une impulsion nouvelle est aujourd’hui donnée par le lancement, le 21 novembre 2007, d’un deuxième plan global (2008-2010) de lutte contre les violences faites aux femmes. Ce plan conforte les mesures mises en œuvre et les complète en lançant de nouvelles actions en direction de l’entourage des victimes. Il ne s’agit pas simplement de prendre en compte ce phénomène inacceptable mais de mieux le prévenir. Cette action interministérielle s’inscrit notamment dans la politique de prévention de la délinquance et, à ce titre, mobilise différents crédits (dont ceux du fonds interministériel de prévention de la délinquance).
 
@@ -3432,7 +3301,6 @@ Les interventions financées sont essentiellement assurées par les associations
 Le modèle du couple bi-actif représente aujourd’hui le modèle dominant des ménages avec enfants. La France demeure un modèle de société où l’augmentation de la part des femmes dans la population active n’a pas eu d’impact négatif sur l’indice de fécondité. Ce taux qui était de 1,90 en 2004 a progressé et atteint actuellement deux enfants par femme soit un taux très proche du seuil de renouvellement des générations (2,1). Ce chiffre place désormais la France au premier rang des taux de fécondité en Europe. L’articulation des temps de vie repose sur la construction de nouveaux équilibres prenant en compte l’importance de la place des femmes dans la vie économique, mais aussi l’organisation des temps collectifs et individuels à l’échelle de l’entreprise, du territoire et de la cité, notamment au regard des activités de travail, d’éducation et de consommation. La construction d’une politique d’articulation des temps privés et professionnels accessible à la fois aux hommes et aux femmes répond à un objectif de parité et de cohésion sociale. Les actions à mener impliquent la mobilisation de trois acteurs principaux pour guider l’action : l’État, les collectivités locales et les entreprises, en lien avec les initiatives européennes sur l’évolution démographique et les priorités en matière de politiques de conciliation définies dans la feuille de route de la Commission 2006-2010. Les moyens pratiques de favoriser l’articulation des temps sociaux doivent être développés notamment en direction des entreprises et des territoires.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Égalité entre les hommes et les femmes Programme n° 137 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 La question des modes d’accueil est particulièrement sensible face à la diversité croissante des modes de vie et des conditions de travail. Malgré la palette des prestations et les services mis en place en matière d’accueil des enfants, des besoins restent non couverts notamment pour les parents qui travaillent en horaires décalés, irréguliers, difficilement prévisibles à l’avance. Ces besoins sont accentués par le développement des familles en situation de monoparentalité et/ ou de précarité. La mise en place de modes de garde innovants répondant aux besoins des parents travaillant sur des horaires décalés a révélé l’étendue des besoins pour les enfants de 0 à 12 ans et la nécessité de penser la garde des fratries en décloisonnant la question des âges.
 
@@ -3469,7 +3337,6 @@ Le programme “ égalité entre les hommes et les femmes ” est mis en œuvre 
 [^9]: 9 Chèque emploi service universel.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 137 Égalité entre les hommes et les femmes 137 -->
 
 Ces dépenses de personnel et de fonctionnement sont liées à la mise en œuvre des politiques relatives aux droits des femmes et de l'égalité et à la réalisation des quatre premières actions et se traduisent notamment par :
 
@@ -3490,7 +3357,6 @@ Ces dépenses de personnel et de fonctionnement sont liées à la mise en œuvre
 - la coordination d’études, d’actions d’information et de communication avec les organismes compétents.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Égalité entre les hommes et les femmes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3517,7 +3383,6 @@ La mixité au sein des filières de formation initiale scientifique et technique
 Précisions méthodologiques :
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 137 Égalité entre les hommes et les femmes 139 -->
 
 - Source des données : Ministère du travail, des relations sociales, de la famille et de la solidarité / service des droits des femmes et de l’égalité et ministère de l’éducation / Direction de l’évaluation, de la prospective et de la performance.
 
@@ -3553,7 +3418,6 @@ Précisions méthodologiques : L’indicateur 1.3 va évoluer dès 2010. Un grou
 L’objectif contribue à la politique transversale relative à l’inclusion sociale. Le ministère chargé de la parité a engagé récemment un grand nombre de mesures visant à lutter contre tout type de violences faites aux femmes. La ministre a, en particulier, présenté en novembre 2007 un second plan global de lutte contre les violences faites aux femmes pour la période 2008-20010. Ce plan comporte 35 mesures autour de 12 objectifs pour l’autonomie des femmes afin d’améliorer la prévention et l'accompagnement des femmes victimes de violences, notamment, par le développement de partenariats et le renforcement des réseaux d’information, d’accueil et d’accompagnement des femmes victimes de violences. Afin de mieux informer et orienter les femmes, le ministère subventionne, par conventions triennales, deux permanences téléphoniques nationales : le Collectif féministe contre le viol (CFCV) et la Fédération nationale solidarité femmes (FNSF). Il s’agit, dans le cadre d'engagements contractuels à définir avec les associations gestionnaires de ces centres, d’améliorer les taux de réponses qu’elles apportent aux appels téléphoniques. Les femmes, et notamment celles qui sont en situation de vulnérabilité, comme les femmes seules en charge d’enfants ou les femmes issues de l’immigration, ne sont pas toujours informées de leurs droits. Le réseau des Centres d’information sur les droits des femmes et des familles (CIDFF), a pour mission, avec le Centre national d’information des droits des femmes et des familles (CNIDFF), d’apporter les informations juridiques nécessaires au public féminin. Il bénéficie, à cet effet, de l’aide financière du ministère chargé de la parité. Les fonds versés par le ministère sont ciblés  principalement sur la mission d’information et d’accès aux droits du public. Un contrat d’objectif pluriannuel lie le CNIDFF au ministère chargé de la parité. Les CIDFF sont des associations relevant de la loi de 1901. Leur mission s’inscrit dans un cadre réglementaire précis et une démarche contractuelle affirmée. Les CIDFF doivent, d’une part, adhérer à la charte du réseau national des centres d’information sur les droits des femmes, votée par le conseil d’administration du CNIDFF le 18 février 1997, qui fixe les principes déontologiques ainsi que les principes de fonctionnement de ce réseau. Ils doivent, d’autre part, être habilités par un Conseil national d’agrément (CNA) et s’engager à respecter les conditions requises pour l’habilitation. Les CIDFF mettent gratuitement à la disposition du public féminin des informations d’ordre juridique, professionnel, économique, social et familial. Ces dernières sont dispensées avec le souci d’accompagner les démarches individuelles des femmes pour répondre au mieux à leurs besoins. Cette préoccupation conduit à adapter les entretiens qui peuvent relever d’un simple entretien informatif ou d’un suivi individuel ou collectif sur une période de temps plus longue, dans le cadre d’un accueil personnalisé. L’offre de services du CIDFF peut conduire à une orientation du public vers les partenaires locaux spécialisés. L’objectif est de réduire, à qualité de service égale, l’écart de coût par personne accueillie entre les différents centres d’information.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Égalité entre les hommes et les femmes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 #### INDICATEUR 2.1 : Taux de réponse des permanences téléphoniques nationales
 
@@ -3583,7 +3447,6 @@ Précisions méthodologiques :
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 137 Égalité entre les hommes et les femmes 141 -->
 
 Précisions méthodologiques :
 
@@ -3592,7 +3455,6 @@ Précisions méthodologiques :
 - Cet indicateur sera revu à l’occasion de la signature de la convention pluriannuelle d’objectifs et de moyens qui sera signé en 2008 entre l’Etat et le centre national d’information des droits des femmes et des familles (CNIDFF). Le groupe de travail spécifique composé de représentants du CNIDFF, tête de réseau des centres d’informations des droits des femmes et des familles (CIDFF), et du SDFE a permis de définir les données qui seront recueillies à partir des annexes financières des CIDFF. Ce groupe de travail poursuit ses travaux pour contrôler la validité des informations recueillies et proposer un indicateur plus adapté pour 2009. Les données concernant l’année 2007 pour le calcul de cet indicateur n’étaient pas disponibles à la date d’élaboration du RAP pour des raisons réglementaires. En effet, les comptes d’exploitation généraux et les bilans financiers des CIDFF, établis par les experts comptables et certifiés par les commissaires aux comptes, sont définitivement adoptés par les assemblées générales qui se tiennent au plus tard au mois de juin. Le calcul de l’indicateur porte sur des données intermédiaires calculées exclusivement à partir des éléments 2007 disponibles. Cette donnée est à relativiser car elle n’est pas construite sur le même nombre de CIDFF. En effet, il est passé de 105 à 103 depuis les deux fusions en 2006.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3640,7 +3502,6 @@ Le plafond d’emplois du programme « égalité entre les hommes et les femmes 
 - 31 ETPT dans la catégorie C : agents et adjoints administratifs, agents contractuels occasionnels, soit 16% des effectifs (âge moyen : 47,43 ans).
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les hommes et les femmes 143 -->
 
 #### HYPOTHESES DE SORTIES
 
@@ -3681,7 +3542,6 @@ Le GVT positif (ou effet de carrière) est estimé à 1,28 % en 2009, ce qui rep
 L'effectif du service des droits des femmes et de l'égalité conduit à la polyvalence entre toutes les actions du présent programme. Ainsi, l'ensemble des ETPT est inscrit sur l'action 5 "soutien du programme égalité entre les hommes et les femmes". Cependant, une étude réalisée au cours du premier semestre 2006 a permis d'avoir une approche quantifiée de la répartition des activités des agents du SDFE. On peut aujourd'hui estimer que pour l'année 2009, 80% des ETPT, soit 157 ETPT, peuvent faire l'objet d'une répartition par destination alors que 39 ETPT correspondent à des agents dont les activités sont de réelles activités de soutien (gestion budgétaire et comptable, gestion des ressources humaines, animation du réseau déconcentré et secrétariat des délégations régionales) ou des activités à caractère transversal. Ce déversement est présenté dans la partie "analyse des coûts" (infra).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### ÉLÉMENTS SALARIAUX
 
@@ -3714,7 +3574,6 @@ Le montant de la cotisation employeur au Fonds national d’aide au logement (FN
 Les prestations sociales obligatoires représentent une dépense de 70 200 €. Elles concernent les accidents de service, accidents du travail et maladies professionnelles pour un montant de 1 200€ et des allocations pour perte d'emploi pour un montant de 69 000 €. L'action sociale interministérielle et ministérielle (aide aux familles, logement, restauration, autres prestations) représente une dépense de 20 000 €. Il s'agit notamment de la prise en charge de prestations interministérielles à réglementation commune soumises à des taux réévalués annuellement  par le ministère de la fonction publique : prestation de séjour d'enfants (colonies de vacances, séjours linguistiques ….),  allocation aux parents d’enfants handicapés de moins de 20 ans.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les hommes et les femmes 145 -->
 
 <!-- tableau id=p145-t173 pages=145 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3737,7 +3596,6 @@ Les prestations sociales obligatoires représentent une dépense de 70 200 €. 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3780,7 +3638,6 @@ Dans le cadre de cette action, les crédits d’intervention sont consacrés au 
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les hommes et les femmes 147 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3820,7 +3677,6 @@ La prévision de crédits pour 2009 est de 3,81 M€ en AE = CP. Les transferts 
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p148-t151 pages=148 -->
 - **Titre** : ACTION n° 03 : Égalité en droit et en dignité
@@ -3846,7 +3702,6 @@ La prévision de crédits pour 2009 est de 10,56 M€ en AE = CP. L’égalité 
 -la principale est la Fédération nationale solidarité femmes (FNSF), chargée de l'écoute des femmes victimes de violences et tête de réseau de la plupart des lieux d'accueil, d'écoute et d'orientation. Elle est financée à hauteur de 862 500 € dont 202 500 € pour la gestion du numéro téléphonique unique "violences conjugales info" 3919 mis en place en mars 2007. Il est prévu que cette association s’installe fin 2008 dans des nouveaux locaux afin de permettre le renforcement de l'équipe d'écoutants, condition essentielle à l'amélioration du taux de réponse aux appels des victimes. - le Collectif féministe contre le viol pour 300 000 €, le groupe femmes pour l'abolition des mutilations sexuelles (GAMS) pour 40 000 € ainsi que l’association européenne contre les violences faites aux femmes au travail (AVFT) pour 242 000 €. - le Mouvement français pour le planning familial (MFPF) qui a notamment pour mission l’information des femmes sur les moyens de contraception et de contrôle des naissances, accompagne également dans leurs démarches des femmes victimes de violences. La convention prévoit une subvention annuelle de 213 000 €. Au niveau local, les actions sont conduites par les 114 CIDFF dont certains sont également installés dans les quartiers prioritaires. Y sont, le cas échéant, associés des bureaux juridiques internationaux. Ces actions seront renforcées dans certains centres, en vue de mieux répondre aux besoins exprimés par les femmes, lesquelles ont été plus de 421 898 en 2006 à avoir été reçues dans les CIDFF. Pour cela, il est nécessaire de pouvoir y consacrer une dotation de 4 203 646 €. En 2009, les financements concernent également 180 lieux d’accueil, d’écoute et d’orientation des femmes victimes de violences. Au regard de la priorité donnée par le gouvernement à la lutte contre les violences, il est nécessaire de leur consacrer 1 392 000 € afin de leur permettre d’accueillir un plus grand nombre de femmes victimes sur l’ensemble du territoire en renforçant la qualité du service, le montant moyen par structure est de 7 733 €. Aux niveaux national et local, 390 autres associations délivrent une information en matière de contraception, luttent contre les mariages forcés, l'esclavage moderne, les mutilations sexuelles et développent des actions en direction des hommes auteurs de violence, sont soutenues à hauteur de 2 170 990 €. Le montant moyen de 5 566  € recouvre des montants et objets très différents, arrêtés en fonction de la nature et du périmètre des actions d'une part, de la nature et du périmètre des subventions d'autre part. Des cofinancements sont systématiquement recherchés et le montant d'une subvention ne reflète ainsi pas nécessairement l'ampleur de l'action, pour laquelle un effet levier sera parfois suffisant. A contrario, l'aide de l'État sera essentielle et majoritaire.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les hommes et les femmes 149 -->
 
 <!-- tableau id=p149-t249 pages=149 -->
 | Bénéficiaire | Nombre de bénéficiaires | € par bénéficiaire | Montant AE = CP en M€ |
@@ -3885,7 +3740,6 @@ La prévision de crédits pour 2009 est de 10,56 M€ en AE = CP. L’égalité 
 La prévision de crédits pour 2009 est de 0,16 M€ en AE = CP. Les crédits de cette action sont consacrés à des actions de sensibilisation et de formation tant des élus locaux que des responsables d'entreprises à la problématique de la conciliation vie professionnelle, vie familiale. Ils  financent également des projets innovants de garde des jeunes enfants ainsi que des actions qui visent à renforcer la pratique sportive des femmes à travers des actions de communication valorisant les performances des femmes dans le sport et le soutien à des initiatives locales d'adaptation de l'offre sportive aux femmes. Une cinquantaine d’associations sont soutenues au coût moyen de 3 362 €.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p150-t151 pages=150 -->
 - **Titre** : ACTION n° 05 : Soutien du programme égalité entre les hommes et les femmes
@@ -3909,7 +3763,6 @@ La prévision de crédits pour 2009 est de 0,16 M€ en AE = CP. Les crédits de
 Dans le réseau déconcentré, outre les 148 agents rémunérés sur le programme, 41 sont mis à disposition et 4 sont collaborateurs extérieurs. Pour ces 193 agents, le budget de fonctionnement attribué s’élève à 1 018 048 €. Ce réseau déconcentré comprend 104 implantations (dont 71 dans des préfectures, parfois à titre gratuit mais de plus en plus souvent avec une participation aux frais induits). 264 800 € correspondent à la prise en charge des loyers lorsqu’ils sont facturés par les bailleurs privés ou les préfectures (10 régions concernées) et du loyer budgétaire de la délégation régionale d'Ile de France. Ces crédits de fonctionnement couvrent également les frais de déplacement, l'achat et l'entretien de matériel bureautique et les dépenses de télécommunication, ainsi que les autres dépenses de fonctionnement. La dépense totale de 1 018 048 € représente un coût moyen de 5 276 € par agent. Enfin, il est à noter, en terme de structure par rapport à 2008, un transfert en base d’un montant de 6.552 € effectué au titre de l’entretien du patrimoine immobilier de l’Etat à destination du programme 309 dédié à ce financement.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2009 Égalité entre les hommes et les femmes ANALYSE DES COÛTS Programme n° 137 151 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3972,7 +3825,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 ENTRETIEN DES BATIMENTS DE L’ETAT
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Égalité entre les hommes et les femmes Programme n° 137 ANALYSE DES COÛTS PLF 2009 -->
 
 <!-- tableau id=p152-t171 pages=152 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -4012,7 +3864,6 @@ Le programme « Égalité entre les hommes et  les femmes » est mis en œuvre a
 Les crédits du programme « Égalité entre les hommes et les femmes » après ventilation des crédits du programme « Conduite et soutien des politiques sanitaires et sociales » augmentent de 7,33 %.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2009 Égalité entre les hommes et les femmes ANALYSE DES COÛTS Programme n° 137 153 -->
 
 #### Éléments de comparaison LFI 2008 – PLF 2009
 
@@ -4023,7 +3874,6 @@ Le présent programme reçoit 0,22 % des crédits du programme 124 « Conduite e
 # PROGRAMME 124
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 155 -->
 
 #### PROGRAMME 124
 
@@ -4043,7 +3893,6 @@ Le présent programme reçoit 0,22 % des crédits du programme 124 « Conduite e
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4060,7 +3909,6 @@ La stratégie du programme s’exprime de façon distincte selon ses deux pôles
 -une bonne analyse et prévision des enjeux de ces politiques permettant notamment une délibération efficace des réformes avec toutes les parties prenantes ; - une bonne définition des stratégies et des politiques ; la mise en œuvre de la LOLF en ce qu’elle impose de déterminer des objectifs de résultats chiffrés, référés aux usagers, citoyens et contribuables et financés sincèrement politique par politique est, en ce sens, un facteur clé de l’amélioration des stratégies ; - une bonne répartition interne des crédits ; - la définition de règles de qualité, c’est-à-dire strictement nécessaires, claires, sûres et facilement applicables ; - une bonne communication sur ces politiques et ces règles ; - la détermination d’un système d’acteurs efficace entre un État stratège et des opérateurs faisant l’objet d’un pilotage stratégique concernant la pertinence de leurs produits, la qualité de leurs services, la productivité de leur appareil interne; - une négociation européenne et internationale efficace ; - une application rigoureuse des politiques sur le terrain ; - un contrôle de gestion concernant les coûts, les activités et les résultats ; - un contrôle des acteurs qui mettent en œuvre ces politiques au niveau local et au niveau central ; - un suivi et une évaluation de ces politiques. Ce sont naturellement l’ensemble des services de l’administration sanitaire et sociale et l’ensemble des politiques publiques qui sont intégrés dans cette stratégie, les objectifs et indicateurs du présent programme concernant plus précisément les services d’état-major transversaux. 2. Le soutien des politiques s’insère lui aussi dans un environnement exigeant marqué par : - une forte attente des services chargés de la conception et de la gestion des politiques sur les ressources nécessaires à leur action ; - un processus de production des ressources publiques enserré dans deux corpus interministériels complexes : celui de la fonction publique et celui de la dépense publique.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales PROJET ANNUEL DE PERFORMANCES Programme n° 124 157 -->
 
 L’amélioration du soutien des politiques sanitaires et sociales est en conséquence ordonnée autour de deux objectifs indissociables de progression de la qualité du service rendu et de productivité des services internes s’agissant de la production et de la bonne répartition des principales ressources attendues des responsables de programme : ressources humaines, système d’information, ressources immobilières, ressources de fonctionnement courant, ressources documentaires, ressources d’expertise juridique. Cette amélioration prend depuis 2007 une ampleur nouvelle avec la révision générale des politiques publiques décidée par le Gouvernement. Elle passe par une réinterrogation systématique sur les missions et les organisations qui pour l’administration sanitaire et sociale prendra la forme d’une réingénierie totale fondée sur 2 éléments :
 
@@ -4089,7 +3937,6 @@ L’amélioration du soutien des politiques sanitaires et sociales est en consé
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4119,7 +3966,6 @@ L’amélioration du soutien des politiques sanitaires et sociales est en consé
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 159 -->
 
 <!-- tableau id=p159-t254 pages=159 -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -4145,7 +3991,6 @@ L’amélioration du soutien des politiques sanitaires et sociales est en consé
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -4173,7 +4018,6 @@ L’amélioration du soutien des politiques sanitaires et sociales est en consé
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 161 -->
 
 <!-- tableau id=p161-t254 pages=161 -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -4199,7 +4043,6 @@ L’amélioration du soutien des politiques sanitaires et sociales est en consé
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p162-t237 pages=162 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4222,7 +4065,6 @@ L’amélioration du soutien des politiques sanitaires et sociales est en consé
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 163 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -4255,7 +4097,6 @@ Action n°05 (3,73%)
 Action n°06 (35,30%)
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -4276,7 +4117,6 @@ Le programme enregistre :
 -le transfert vers le programme 209 « Solidarité à l’égard des pays en développement » du portage du GIP ESTHER, le programme 124 continuant toutefois à co-subventionner ce groupement ; - la LFI 2008 du programme 124 (action 6) a été retraitée du transfert de l'EHESP vers la mission « Santé » (programme 204), soit un impact pour 2008 de - 11 M€.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 165 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -4293,7 +4133,6 @@ ACTION n° 05 : Pilotage de la sécurité sociale
 ACTION n° 06 : Soutien de l’administration sanitaire et sociale
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -4324,7 +4163,6 @@ Cette action regroupe les dépenses de production de statistiques, études et re
 L’introduction au présent programme a expliqué les raisons de l’inscription des dépenses de personnel relatives à la conception et à la gestion des programmes de la mission « Solidarité, insertion et égalité des chances» dans le présent programme et non sur chaque programme de politique publique. Par exception à la règle précédemment posée, le programme “Égalité entre les hommes et les femmes” comprend directement les dépenses des services centraux et déconcentrés des droits des femmes, qui sont distincts des services des DRASS et des DDASS et sont dédiés à cette seule fonction, hors polyvalence. Enfin font l’objet d’une sous-action les dépenses de personnel du programme « Prévention de l’exclusion et insertion des plus vulnérables » de la mission « Ville et logement », du défenseur des enfants et les dépenses de personnel des agents des services déconcentrés dont les fonctions relèvent de la mission « Immigration, asile et intégration ».
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 167 -->
 
 #### ACTION n° 04 Gestion des politiques sanitaires
 
@@ -4347,7 +4185,6 @@ Cette action regroupe :
 - l’ensemble des dépenses de fonctionnement des services centraux et déconcentrés (systèmes d’information, ressources immobilières, ressources de fonctionnement courant, ressources documentaires, ressources d’expertise juridique). Les responsables de cette action sont les services support de l’administration centrale (direction de l’administration générale, du personnel et du budget - DAGPB) et des services déconcentrés. La direction « soutien » de l’administration centrale s’attache à une forte déconcentration des dépenses de personnel et des dépenses de fonctionnement vers les directions d’administration centrale et vers les directions des services déconcentrés (ces dernières étant titulaires d’un budget opérationnel de programme). L’action regroupe aussi les dépenses des secrétariats des tribunaux des affaires de sécurité sociale et des tribunaux du contentieux de l’invalidité ainsi que les dépenses de transferts associés au financement du GIP "Institut des Données de Santé" et du GIP "Santé, Protection Sociale Internationale".
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4370,7 +4207,6 @@ Précisions méthodologiques : Les personnels ayant vocation à travailler dans 
 L’indicateur retenu pour mesurer la progression vers l’objectif est l’indice d’impact des grandes campagnes nationales. Les principales actions permettant de réaliser cet objectif renvoient à une bonne définition du cahier des charges des campagnes nationales, à une bonne sélection et à un bon pilotage des agences retenues, à l’amélioration des plans médias (période de diffusion, installation des messages dans le temps pour favoriser la réceptivité et la mémorisation du grand public), aux bilans d’étape et aux évaluations pour réajuster, si nécessaire, les dispositifs de campagne.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 169 -->
 
 #### INDICATEUR 2.1 : Impact des campagnes nationales
 
@@ -4406,7 +4242,6 @@ Précisions méthodologiques Le calcul est fait par le SGAE et est donc comparab
 - Directive A échue en février de l’année n-1, transposée en février de l’année n : 12 - Directive B échue en juin de l’année n, transposée en décembre de l’année n : 6 - Directive C échue en juin de l’année n-2, toujours pas transposée en décembre de l’année n : 31 - Directive D transposée l’année n avec 2 mois d’avance, pas de “ bonus ” : 0 - Directive E échue l’année n-3 et transposée en n-1 : non prise en compte (comptabilisée sur l’indicateur de l’année n-1) Total du retard des 4 directives (ABCD)= 49 Toutes les directives échues en l’année n (décembre inclus) ou les années précédentes et non encore transposées sont prises en compte. Exemple: 15 directives échues pour un total de 350 mois. Calcul de l’indice : (49+350)/(4+15)= 21 mois La valeur exacte de l’indicateur pour une année donnée est établie en tout début de l’année suivante.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 #### INDICATEUR 3.2 : Délai moyen d’application des lois et ordonnances
 
@@ -4439,7 +4274,6 @@ Précisions méthodologiques : Une liste d’opérations est établie sur laquel
 - DREES.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 171 -->
 
 #### OBJECTIF n° 5 : Améliorer le pilotage de la sécurité sociale pour assurer la couverture la plus efficace des risques sociaux dans le cadre d’un équilibre financier durable
 
@@ -4472,7 +4306,6 @@ L’environnement de la fonction de pilotage de la sécurité sociale est marqu�
 - suivre par des indicateurs d’activité et de résultats précis, contrôler et évaluer la mise en œuvre des politiques de sécurité sociale décidées, dans le cadre d’un pilotage stratégique des opérateurs formalisés par des conventions d’objectifs et de gestion. Ces objectifs d’amélioration du pilotage varient selon les branches considérées, avec une forte attention sur l’assurance maladie et l'assurance vieillesse, fortement déficitaires. L’essentiel des indicateurs de résultats de cette action de pilotage renvoie aux politiques de sécurité sociale financées par la loi de financement de la sécurité sociale, réformée en 2005 pour intégrer la démarche de performance. Ces politiques sont mises en œuvre dans le cadre des conventions pluriannuelles d’objectifs et de gestion (COG) entre l’État et les organismes nationaux de sécurité sociale qui entrent en 2009 et 2010 dans leur quatrième génération pour le régime général et sont généralisées à l’ensemble des autres régimes. Deux indicateurs ont été choisis pour mesurer la performance des services chargés du pilotage de la sécurité sociale relatifs respectivement au pilotage des objectifs de gestion des organismes de sécurité sociale et à la mise en démarche de performance des politiques de sécurité sociale. Indicateur n° 1 : Performance du pilotage des objectifs de gestion du régime général de sécurité sociale fixés dans les conventions d’objectifs et de gestion
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Les conventions d’objectifs et de gestion (COG) déterminent le cadre des relations entre l’État et les caisses nationales des quatre branches de la sécurité sociale. Ces conventions pluriannuelles comportent une déclinaison d’objectifs en matière de qualité du service public, de productivité et de maîtrise du risque géré. Ces objectifs fixés pour chaque année de la convention sont assortis d’indicateurs qui font l’objet de mesures régulières et d’évaluation au cours et en fin de convention. L’indicateur retenu est un indicateur synthétique donnant la performance globale toutes caisses et tous types d’indicateurs confondus sur la base d’une sélection de 4 objectifs principaux pour 4 COG (CNAMTS – CNAVTS – CNAF – ACOSS) : deux indicateurs au titre de la qualité du service public, un au titre de la productivité et un au titre de la maîtrise des risques . L’objectif de l’indicateur synthétique est fixé à 10/10, soit la réalisation complète par chacune des branches de sécurité sociale des 4 objectifs COG sélectionnés. Sur la durée, la stabilité du score ne signifie pas une stabilité des performances mais une progression de la performance des caisses telle que prévue par les COG. L’indicateur permet de mesurer la performance du pilotage du processus par la direction de la sécurité sociale et les DRASS qui doivent veiller à un taux de réalisation globale très élevé. Leurs principaux leviers d’action sont les suivants : suivi périodique, annuel ou infra annuel des indicateurs prévus dans les conventions, évaluation des résultats attendus en fin de convention (par les DRASS et par l’IGAS) ainsi que les évaluations thématiques sur une branche ou de façon transversale. Indicateur n° 2 : Proportion des indicateurs des programmes de qualité et d’efficience auxquels une trajectoire d’évolution a été assignée
 
@@ -4501,7 +4334,6 @@ Précisions méthodologiques : L’indicateur est calculé à partir d’un scor
 Précisions méthodologiques : Source des données : DSS. Dans le PLFSS pour 2007, le projet d’annexe « programme de qualité et d’efficience » comportait une liste des indicateurs pour l’ensemble du champ devant être couvert : maladie, accidents du travail – maladies professionnelles, retraites, famille, financement, invalidité et dispositifs gérés par la CNSA. Seul ce dernier programme ne comportait pas d’indicateur renseigné, les autres l’étant à des degrés divers. Il était prévu une montée en charge du nombre d’indicateurs renseignés de telle sorte que les indicateurs des programmes de qualité et d’efficience puissent effectivement porter sur 100% des branches dès le PLFSS pour 2008, conformément à l’obligation découlant de la loi organique. Toutefois, compte tenu des délais incompressibles d’adaptation des systèmes d’information, l’ensemble des indicateurs de chaque programme ne pourra être renseigné que sur la durée.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 173 -->
 
 #### OBJECTIF n° 6 : Mettre à la disposition des services les bonnes compétences, au bon moment, au bon endroit pour assurer la mise en oeuvre des politiques sanitaires et sociales
 
@@ -4528,7 +4360,6 @@ un contexte de réforme de l’administration sanitaire et sociale qui peut prov
 L’objectif global de l’administration sanitaire et sociale est la maîtrise en valeur de ses dépenses de fonctionnement. Ces dépenses se subdivisent dans les faits en trois : les dépenses de loyers qui, compte tenu de l’état du marché immobilier, sont en hausse ; les charges d’exploitation et d’entretien-maintenance qui doivent être stabilisées dans un contexte de forte augmentation des dépenses d’énergie; les dépenses de fonctionnement courant qu’il s’agit de diminuer en valeur pour tenir l’équation globale. Ce sont ces deux dernières catégories de dépense que les indicateurs d’efficience suivants mesurent.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Pour ce qui est des dépenses de fonctionnement courant, les principaux leviers d’action sont :
 
@@ -4559,7 +4390,6 @@ Précisions méthodologiques : Les dépenses de fonctionnement concernent les fr
 Précisions méthodologiques : Les coûts d’exploitation concernent les dépenses exposées pour l’usage de l’immeuble : fluides, gardiennage, nettoyage, charges locatives et impôts. Les coûts d’entretien – maintenance sont les dépenses exposées pour maintenir les immeubles et locaux dans un état garantissant le bon fonctionnement dans des conditions de sécurité et de confort satisfaisantes. Elles concernent les interventions régulières qu’elles soient préventives ou correctives et les dépenses de conduite des installations. Elles n’intègrent pas les dépenses lourdes de remise à niveau d’un immeuble obsolète qui constituent des dépenses d’immobilisation. Les surfaces prises en compte sont les surfaces utiles brutes, conformément aux règles fixées dans le cadre de l’élaboration des schémas pluriannuels de stratégie immobilière. L’indicateur est issu du système d’information ACCORD et des tableaux de bord internes. L’année de référence pour l’analyse de l’évolution des coûts d’exploitation et d’entretien –maintenance au m² est 2006, première année d’exécution budgétaire selon les dispositions de la loi organique du 1er août 2001.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 175 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4587,7 +4417,6 @@ Précisions méthodologiques : Les coûts d’exploitation concernent les dépen
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p176-t143 pages=176 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -4636,7 +4465,6 @@ Le plafond d’emploi du programme “ Conduite et soutien des politiques sanita
 - un transfert de 1 ETPT provenant du ministère chargé du travail pour la prise en charge de la gestion complète des effectifs du corps des attachés de ce ministère par l’administration sanitaire et sociale ;
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 177 -->
 
 - un transfert de 2 ETPT provenant du ministère de l’Éducation nationale pour permettre le détachement de 2 agents auprès de la Défenseure des enfants. Les 14 064 ETPT du programme se répartissent par catégorie ainsi : 278 agents de catégorie A fonctionnels (cadres dirigeants), 1 318 agents de catégorie A techniques (médecins et pharmaciens inspecteurs de la santé publique, ingénieurs du génie sanitaire, conseillers techniques de service social), 3 149 agents de catégorie A administratifs (administrateurs civils, attachés d’administration centrale, inspecteurs de l’action sanitaire et sociale), 4 053 agents de catégorie B, 5 266 agents de catégorie C. Les âges moyens en 2008 (pour les agents titulaires et contractuels permanents présents au 1/1/2008) sont de : 53 ans pour les emplois fonctionnels, 49 ans pour la catégorie A technique, 46 ans pour la catégorie A administrative, 48,8 ans pour la catégorie B et 48,8 ans pour la catégorie C. Le montant des crédits répartis par catégorie d’emplois (590,96 M€) correspond au total du titre 2 hors CAS pensions, hors prestations sociales et hors dépenses hors plafond. Coût moyen indiciaire et indemnitaire y compris charges sociales (hors CAS pensions et ATI) d’un agent :
 
@@ -4657,7 +4485,6 @@ Les flux d’entrées et de sorties liés aux transferts et changements de péri
 Pour la catégorie A fonctionnel, 42 départs sont prévus, au titre des fins de fonctions, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire chargé hors CAS pensions des sortants est de 92.373 €. 431 départs sont prévus pour la catégorie A administratif, dont : 88 au titre des départs à la retraite, 176 au titre des autres départs définitifs (dont fins de contrats) et 167 au titre des détachements, disponibilités, congés parentaux. Les départs sont prévus à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire chargé hors CAS pensions des sortants est de 55 922 €. 108 départs sont prévus pour la catégorie A technique, dont : 27 au titre des départs à la retraite, 9 au titre des autres départs définitifs (dont fins de contrats) et 72 au titre des détachements, disponibilités, congés parentaux. Les départs sont prévus à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire chargé hors CAS pensions des sortants est de 65 361€. 296 départs sont prévus pour la catégorie B, dont 113 au titre des départs à la retraite, 39 au titre des autres départs définitifs (dont fins de contrats) et 144 au titre des détachements, disponibilités, congés parentaux… Les départs sont prévus à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire chargé hors CAS pensions des sortants est de 35 353 €. 305 départs sont prévus pour la catégorie C, dont 130 au titre des départs à la retraite, 14 au titre des autres départs définitifs (dont fins de contrats) et 161 au titre des détachements, disponibilités, congés parentaux… Les départs sont prévus à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire chargé hors CAS pensions des sortants est de 29 233 €. HYPOTHESES D’ENTREES 38 entrées sont prévues pour la catégorie A fonctionnel à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire chargé hors CAS pensions des entrants est de 87 096 €.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 348 entrées sont prévues pour la catégorie A administratif, dont 251 recrutements externes par concours et prises en charge (détachement et contrat) et 97 entrées par réintégration. Les entrées sont prévues à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire chargé hors CAS pensions des entrants est de 53 921 €. 86 entrées sont prévues pour la catégorie A technique, dont 34 recrutements externes par concours et prises en charge (détachement et contrat) et 52 entrées par réintégration. Les entrées sont prévues à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire chargé hors CAS pensions des entrants est de 65 349 €. 252 entrées sont prévues pour la catégorie B, dont 178 recrutements externes par concours et prises en charge (détachement et contrat) et 74 entrées par réintégration. Les entrées sont prévues à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire chargé hors CAS pensions des entrants est de 36 736 €. 279 entrées sont prévues pour la catégorie C, dont 183 recrutements externes par concours et prises en charge (détachement et contrat) et 96 entrées par réintégration. Les entrées sont prévues à la date moyenne du 1er septembre. Le coût moyen indiciaire et indemnitaire chargé hors CAS pensions des entrants est de 29 257 €. Depuis quelques années, la comparaison entre le coût des agents entrants et le coût des agents sortants montre que l’écart entre les deux données est faible. Le très faible nombre de places aux concours, le souhait d’accroître les compétences dans une administration de pilotage et non de production, une attitude positive de l’administration sanitaire et sociale face aux redéploiements nécessaires entre différents institutions et opérateurs publics conduisent en effet à privilégier les recrutements par détachement d’autres administrations et de France Télécom. Les entrées selon ce mode de recrutement se font à un âge plus avancé et à un coût supérieur par rapport aux âges et coûts moyens des recrutements par concours.
 
@@ -4681,7 +4508,6 @@ Le solde des entrées et des sorties de 2009 est de –179 ETP correspondant au 
 Le GVT positif (ou effet de carrière) est estimé à 1,6% en 2009 (pour une moyenne de 2% dans la fonction publique), ce qui représente une progression de la masse salariale de 6,95 M€ (pour la masse salariale chargée hors CAS pensions du programme). Le GVT solde devrait générer un coût de 6,45 M€ (hors CAS pensions) après prise en compte de l’effet des entrées et des sorties à effectif constant. L’effet de noria est réduit du fait de la faiblesse du différentiel observé entre les âges et les coûts des entrants et ceux des sortants, tel que précédemment expliqué.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 179 -->
 
 <!-- tableau id=p179-t188 pages=179 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -4724,7 +4550,6 @@ Le tableau répartit l’ensemble du personnel de l’administration sanitaire e
 L'effectif géré comprend: -l'effectif du plafond d'emplois intégralement géré de 13 813, -l'effectif du plafond correspondant aux mises à disposition sortantes (1 666). Il s'agit d'agents mis à disposition d’autres administrations ou d’opérateurs qui contribuent aux missions du secteur santé-solidarité. Les informations produites reposent sur les conventions interministérielles fixées. L'effectif géré pris en compte au dénominateur des ratios est l'effectif compris dans le plafond des emplois. Ce périmètre entraînant une réduction significative du nombre d'agents effectivement gérés (compte tenu de l'importance des effectifs gérés pour d'autres administrations – Travail, Immigration - ou d'autres organismes - soit
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 7 867), un coefficient a été appliqué (comme le prévoient les instructions interministérielles) à l'ensemble de l'effectif gérant pour évaluer la part de cet effectif qui concerne la seule gestion des agents du plafond. Cette évaluation a été faite pour chacune des fonctions RH du tableau. Toutes fonctions RH confondues, l'effectif gérant les agents pris en compte dans le plafond d’emploi est de 537 et représente 78%  de la totalité de l'effectif gérant (687 gérant les agents hors plafonds et sous plafond). L'effectif gérant est exprimé en ETPT et l'effectif géré en unités physiques. La gestion administrative comprend également les activités liées à la paye et au traitement des pensions. Cet indicateur ainsi que les effectifs gérants ou gérés, sont donnés à structure constante. Les modifications de périmètre et la restructuration prévue de l’administration sanitaire et sociale n'ont pas encore été prises en compte.
 
@@ -4759,7 +4584,6 @@ Le montant de la cotisation employeur à la Caisse nationale des allocations fam
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 181 -->
 
 ##### LES PRESTATIONS SOCIALES ET ALLOCATIONS DIVERSES PRISES EN CHARGE PAR L’ETAT SONT LES SUIVANTES
 
@@ -4780,7 +4604,6 @@ L’ensemble des crédits relevant des dépenses d’action sociale sont répart
 - Au-delà de ces crédits, d’autres dépenses d’action sociale figurent sur le titre 3 du programme 124 pour un montant en 2009 de 7,42 M€ en AE = CP. Ces crédits financent la médecine de prévention obligatoire ; la restauration (en 2007 ce poste a représenté près de 43 % des dépenses d’action sociale soit 3,25 M€ comprenant le versement de la subvention réglementaire de repas et la subvention de fonctionnement des restaurants) ; l’aide à la famille en faveur des enfants, incluant les dépenses de fonctionnement des crèches et l’organisation des arbres de Noël… L’administration apporte également un soutien aux associations locales de personnels (plus d’une centaine dans toute la France) qui proposent des activités culturelles, sportives et de loisirs aux agents adhérents. La politique de recrutement et d’insertion des travailleurs handicapés engagée depuis plusieurs années et qui permet à l’administration de dépasser le taux réglementaire de 6% sera maintenue.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Un nouveau plan pluriannuel sera réalisé en 2009 qui reposera sur le maintien de la politique de recrutement,  le financement d’actions d’accompagnement, la mise en place d’actions de formation spécifiques et le lancement d’actions de communication et de sensibilisation. 2009 verra également la mise en place du nouveau dispositif de financement de la protection complémentaire des agents. Le volume de crédits d’action sociale consacrés par l’administration sanitaire et sociale sur les titres 2 et 3 représente un montant de 638 € par agent, soit 1% de la masse salariale.
 
@@ -4803,7 +4626,6 @@ Même s’ils ne concernent pas le titre 2 mais le titre 3, deux éléments impo
 - un montant de 1,76 M€ recouvre les actions d’initiative nationale mises en œuvre principalement par les services déconcentrés, et sont inscrits à ce titre dans les BOP régionaux ; 0,30 M€ au titre de la formation des informaticiens.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 183 -->
 
 #### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -4819,7 +4641,6 @@ L’administration sanitaire et sociale poursuit sur la durée (1998 – 2012) l
 Ces dépenses sont dorénavant financées sur le Compte d’affectation spéciale (CAS) « Gestion du patrimoine immobilier de l’État », suite à la vente de l’immeuble d’Astorg à Paris, intervenue en décembre 2006, pour un montant de 101,2 M€.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -4835,7 +4656,6 @@ Ces dépenses sont dorénavant financées sur le Compte d’affectation spécial
 Les contrats de projets Etat régions de ce programme concernent l’observation sociale locale en région Provence Alpes Côte d’Azur : voir le commentaire sous l’action 2, dépenses d’intervention.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 185 -->
 
 <!-- tableau id=p185-t173 pages=185 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4858,12 +4678,10 @@ Les contrats de projets Etat régions de ce programme concernent l’observation
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 L’on constate à travers ces chiffres que les grandes masses des dépenses revêtent un caractère annuel (masse salariale et fonctionnement courant), les opérations pluriannuelles correspondant aux engagements non couverts concernant principalement les baux.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 187 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4921,7 +4739,6 @@ Les principaux postes de dépenses, dont le détail est donné ci-dessous, conce
 Par rapport à 2008, un transfert de crédits au profit du service d’information du Gouvernement d’un montant de 1,24 M€ a été pris en compte dans la budgétisation.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Ces crédits se répartissent comme suit :
 
@@ -4944,7 +4761,6 @@ Ces crédits correspondent à 4,8 M€ et se décomposent ainsi :
 - Campagnes institutionnelles : 2,5 M€ Le déterminant de la dépense relative aux campagnes est le media utilisé et le nombre de campagnes d’envergure souhaité par le gouvernement. Les précédentes années ont montré que la moyenne du nombre de campagnes se situe autour de deux campagnes majeures par an. Le niveau de la dépense budgétaire est de l’ordre de 2 500 000 €.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 189 -->
 
 #### Actions multimédia (sites internet et intranet)
 
@@ -4970,7 +4786,6 @@ Ce montant de 8,55 M€ de crédits de coopération internationale se répartit 
 - les dépenses de fonctionnement des conseillers aux affaires sociales (CAS) auprès des ambassades de France à l’étranger sont évaluées pour 2009 à 0,652 M€ (0,725 M€ ont été budgétés en 2008 en raison du renforcement des moyens pour la présidence française de l’Union Européenne) ; ce montant intègre un coût unitaire moyen par conseiller social et une enveloppe liée aux déplacements. b) Une subvention pour charges de service public sera versée au Groupement d'intérêt public dénommé "Ensemble pour une solidarité thérapeutique hospitalière en réseau" (GIP ESTHER), outil essentiel de la contribution de la France au renforcement des capacités locales en matière de lutte contre le VIH/SIDA et ses co-infections dans certains pays en voie de développement. Cette subvention s’élève pour l’année 2009 à 4 M€ en AE = CP. Cette subvention est donc en légère augmentation par rapport à celle prévue en 2008 (3,75 M€). Le programme 209 « Solidarité à l’égard des pays en développement » du ministère des affaires étrangères et européennes, vers lequel est transféré l’opérateur en 2009, contribuera également à hauteur de 4 M€. Le mandat du GIP est de développer des actions dans tout pays ayant besoin de renforcer sa stratégie de lutte contre la pandémie du sida avec une priorité donnée aux pays à indice de développement humain faible ou moyen. Le GIP favorise et coordonne la mise en œuvre et le suivi de l’intervention d’établissements hospitaliers français auprès d’établissements de santé de dix-sept pays partenaires. Le GIP favorise également le soutien des ONG des pays partenaires afin d’assurer une prise en charge globale des patients vivant avec le VIH/SIDA. Le GIP a étendu à la fois son champ d’intervention géographique et son champ d’activité entre 2004 et 2008. Par ailleurs 0,675 M€ de prévision de rattachement de fonds de concours sont inscrits sur cette action au titre de la participation communautaire au financement de manifestations organisées dans le cadre de la présidence française de l’Union européenne.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p190-t339 pages=190 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5002,7 +4817,6 @@ Les crédits d’intervention couvrent les financements de coopération pour un 
 Les crédits autres que de personnel demandés pour 2009 sont de 13,59 M€ en AE et en CP, dont 5,33 M€ de CP au titre des AE engagées antérieurement à 2009. Ces crédits se répartissent en 11,61 M€ de dépenses de fonctionnement et 1,98 M€ de dépenses d’intervention.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 191 -->
 
 <!-- tableau id=p191-t113 pages=191 -->
 | Poste de dépense | Sous thème | AE en M€ | CP en M€ |
@@ -5041,7 +4855,6 @@ Parallèlement à ces thématiques qui seront largement développées, les besoi
 - La réforme de l'assurance maladie avec notamment les résultats de l’enquête sur l'activité des spécialistes libéraux et les trajectoires de leurs patients ainsi qu’un ensemble d'analyses sur la consommation de médicaments, notamment en réaction à d’éventuelles modifications tarifaires.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - La santé publique avec notamment deux opérations : une enquête sur la satisfaction des femmes à l’égard de leur parcours de soins et de l’accès à l’IVG qui contribuera à l’évaluation de la loi du 4 juillet 2001, et des décrets du 3 mai 2002 et du 1er juillet 2004. Une réédition de l’enquête sur les conditions de vie des personnes atteintes d’une maladie chronique (cancer) contribuera à l’évaluation du plan cancer.
 
@@ -5060,7 +4873,6 @@ La prévision d’un budget pour recourir à l’expertise est un élément nouv
 La principale évolution devant intervenir en 2009 tient au transfert d’une partie des données actuellement gérées par l’application ADELI dans le RPPS (partie des données concernant les professions de santé « à ordre »). La maintenance de l’application ADELI doit toutefois être poursuivie tant que l’intégralité des professions ne sera pas hébergée dans le RPPS. Des crédits sont par ailleurs maintenus pour permettre l’exploitation statistique de la  nouvelle base RPPS. Le développement des opérations informatiques statistiques comprend en outre l’utilisation renforcée des technologies Web pour la production et la restitution d’informations dans le cadre de la décentralisation (mise en ligne systématique d’un minimum d’informations pour chaque enquête avec automatisation du processus de diffusion via des pages statiques puis via des pages dynamiques) ainsi que la mise à disposition d’outils de lancement, de gestion et de suivi des enquêtes.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 193 -->
 
 Les besoins de crédits pour l’informatique sont évalués à 1,62 M€ en AE et 1,66 M€ en CP.
 
@@ -5092,7 +4904,6 @@ De façon transversale, la DREES souhaite engager une réflexion sur les outils 
 Ces dépenses sont justifiées au niveau du programme. Le Défenseur des enfants bénéficiera de 2 emplois supplémentaires liés à des transferts entrants des programmes 140 « Enseignement scolaire public du premier degré » et 214 « Soutien de la politique de l’éducation nationale », présentés par ailleurs (ces deux emplois régularisent des mises à disposition). Entre 2008 et 2009, les crédits de titre 2 évoluent ainsi de 1.766.545 € à 1.861.655 € pour un nombre d’ETPT qui passe de 19 à 21. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p194-t222 pages=194 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -5127,7 +4938,6 @@ Ces dépenses de personnel sont justifiées au niveau du programme. Il est prév
 Les dépenses de personnel de cette action sont justifiées au niveau du programme.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 195 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5173,7 +4983,6 @@ Les crédits informatiques demandés s’élèvent à 25,53 M€ en AE comme en 
 - les loyers réels s’élèvent à un montant de 45,52 M€ en AE et 24,55 M€ en CP en administration centrale, et à 27,2 M€ en AE = CP en services déconcentrés. En administration centrale, la distinction AE/CP tient compte du renouvellement d’une partie des baux des locaux sis dans le quartier Montparnasse pour la période 2009/2012. La progression en CP (+ 3,5 %) reflète celle du marché immobilier. Pour les services déconcentrés, le montant de 27,2 M€ correspond à la reconduction des crédits 2008.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - les loyers domaniaux s’élèvent à un montant de 23,16 M€ en AE = CP
 
@@ -5218,7 +5027,6 @@ La baisse des dépenses d’exploitation et d’entretien de l’administration 
 La prévision de crédits pour 2009 est de 61,12 M€ en AE et 61,45 M€ en CP. Les crédits demandés couvrent l’ensemble des dépenses de fonctionnement courant des services centraux et déconcentrés hors dépenses immobilières.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 197 -->
 
 <!-- tableau id=p197-t113 pages=197 -->
 | Dépenses de fonctionnement courant (en M€) | AE | CP |
@@ -5258,7 +5066,6 @@ Ce patrimoine représente 0,4 % du patrimoine immobilier de l’État (supérieu
 - la mise à disposition par les départements (30 % pour les services déconcentrés) ;
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - l’insertion dans des cités administratives (7 % pour les services déconcentrés).
 
@@ -5287,7 +5094,6 @@ Les crédits demandés pour 2009 sont de 8,84 M€ en AE = CP. Les dépenses d�
 -accompagner la croissance accélérée de l’emploi dans les secteurs des services à la personne et la professionnalisation de leurs métiers, en particulier dans l’aide à domicile et les établissements sanitaires, sociaux et médico-sociaux ; - participer à la qualification du public en insertion, contribuant ainsi à la politique d’égalité des chances. La gestion de la VAE des diplômes sanitaires et sociaux est largement externalisée auprès du CNASEA pour la période 2006/2011. Un service plus spécialisé de cet opérateur a été constitué au 1er octobre 2006. La subvention prévue en 2009 – 8,84 M€ - finance l’organisation du dispositif qui doit permettre la gestion de  60.000 candidatures d’ici 2011.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales ANALYSE DES COÛTS Programme n° 124 199 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5486,7 +5292,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 ENTRETIEN DES BATIMENTS DE L’ETAT
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 ANALYSE DES COÛTS PLF 2009 -->
 
 <!-- tableau id=p200-t171 pages=200 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -5529,7 +5334,6 @@ Le programme « Conduite et soutien des politiques sanitaires et sociales » est
 - deux programmes de la mission « Immigration, asile et intégration » - un programme de la mission « Travail et emploi » - le programme « Lutte contre la pauvreté » rattaché au premier ministre pour lesquels cet appui donne lieu à déversements en analyse des coûts.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2009 Conduite et soutien des politiques sanitaires et sociales ANALYSE DES COÛTS Programme n° 124 201 -->
 
 #### MODALITÉS DE VENTILATION DES DÉPENSES DU PROGRAMME
 
@@ -5544,7 +5348,6 @@ L’effectif des services déconcentrés représente plus de 80% de l’effectif
 Globalement, 90% des crédits du programme 124 « Conduite et soutien des politiques sanitaires et sociales » sont déversés sur des actions de politique publique inscrites sur d’autres programmes.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 ANALYSE DES COÛTS PLF 2009 -->
 
 <!-- tableau id=p202-t143 pages=202 -->
 - **Titre** : De par les déversements du programme 124, les 8 autres programmes de notre périmètre ministériel augmentent de :

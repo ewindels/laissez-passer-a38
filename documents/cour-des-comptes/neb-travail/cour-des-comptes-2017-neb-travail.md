@@ -30,7 +30,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Travail et emploi
 
@@ -45,7 +44,6 @@ errata: []
 ###### 4,8 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 23
 
@@ -60,7 +58,6 @@ errata: []
 * Opérateurs dont le plafond d’emploi est rattaché à la mission : Pôle emploi, Fonds de solidarité, EPIDE, Centre Inffo, INTEFP, ANACT.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 5 -->
 
 ## Synthèse
 
@@ -79,7 +76,6 @@ Les restes à payer sur la mission Travail et emploi sont en progression de + 4,
 S’y ajoute notamment l’impact du plan « 500 000 formations », avec un différentiel entre les AE engagées et les CP consommés qui s’établit fin 2017 à 402 M€. Les restes à payer effectifs pourraient s’établir entre 380 M€ et 400 M€ en 2018 compte-tenu principalement de la sous-réalisation des objectifs conventionnés avec les conseils régionaux.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Comme en 2016, la seule imposition ou taxe affectée à un opérateur de la mission est la contribution exceptionnelle de solidarité (CES), qui bénéficie au Fonds de solidarité à hauteur de 1 472 M€. Ce montant est toutefois en augmentation significative par rapport à l’exercice précédent (+ 23 %) compte tenu notamment de la suppression du Fonds national des solidarités actives (FNSA), jusqu’ici affectataire de 15,2 % du produit de la CES.
 
@@ -104,7 +100,6 @@ Le rattachement de ces dispositifs à la mission Travail et emploi est justifié
 Par ailleurs, la gestion 2017 conduit la Cour à réitérer ses observations quant aux risques que la situation financière de l’Agence
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 7 -->
 
 <!-- tableau id=p007-t145 pages=7 -->
 |  |
@@ -134,7 +129,6 @@ Cette recommandation est cours de mise œuvre. Toutefois, aucun progrès signifi
 \5. Inscrire dès la LFI, sur le seul programme 124, l’ensemble des crédits de fonctionnement et de personnel du SGMAS et des directions d’administration centrale qui lui sont rattachées et, à terme, envisager la fusion des programmes 124 et 155.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Cette recommandation a été partiellement mise en œuvre.
 
@@ -159,7 +153,6 @@ La Cour formule, à titre provisoire, les recommandations suivantes au titre de 
 [^1]: 1 Recommandation formulée à propos des contrats aidés dans le cadre du rapport annuel 2018 de la Cour des comptes.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 9 -->
 
 \5. Évaluer l’efficacité des dépenses fiscales en faveur des services à la personne (recommandation reformulée, DLF, direction du budget et responsables de programme).
 
@@ -168,7 +161,6 @@ La Cour formule, à titre provisoire, les recommandations suivantes au titre de 
 \7. Revoir la maquette de performance du programme 103 afin que l’ensemble des indicateurs puissent être renseignés au moins sur la base d’estimations provisoires (recommandation nouvelle, DGEFP).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -191,7 +183,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 83 4.2 Les recommandations formulées au titre de la gestion 2017 84
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 11 -->
 
 ## Introduction
 
@@ -214,14 +205,12 @@ La déléguée générale à l’emploi et à la formation professionnelle (DGEF
 - Le programme 111 « Amélioration de la qualité de l’emploi et des relations de travail » (41 M€ en AE et 79 M€ en CP) vise à améliorer les conditions d’emploi et de travail, à travers plusieurs champs : la santé et la prévention des risques professionnels, la qualité et l’effectivité du droit (contrôles de l’inspection du travail, notamment), ainsi que le dialogue social et la démocratie sociale. Sept dépenses fiscales sont rattachées à ce programme pour un coût estimé à 1 587 M€ en 2017, au titre notamment du taux réduit de taxe sur la valeur ajoutée (TVA) dont bénéficie le secteur de la restauration collective. Le responsable du programme 111 est le directeur général du travail (DGT).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - Le programme 155 « Conception, gestion et évaluation des politiques publiques de l’emploi et du travail » (723 M€ en AE et 734 M€ en CP) est le programme-support de la mission. La responsable de programme est la directrice des finances, des achats et des services (DFAS) au sein du secrétariat général des ministères chargés des affaires sociales (SGMAS).
 
 Les crédits d’intervention représentent 85 % des dépenses totales exécutées sur la mission en 2017.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 13 -->
 
 # 1 LA MAÎTRISE DES DÉPENSES
 
@@ -246,7 +235,6 @@ En sens inverse, notamment :
 - à la suite de la suppression du Fonds national des solidarités actives (FNSA), le coût des dispositifs qu’il finançait est réintégré en base au programme 304 « Inclusion sociale et protection des personnes » (mission Solidarité, insertion et égalité des chances) pour un montant de 205 M€, tandis que la fraction de contribution exceptionnelle de solidarité (CES) qui lui était affectée revient au Fonds de solidarité, permettant une baisse de la subvention d’équilibre versée par l’État à partir du programme 102 ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t194 pages=14 -->
 - **Titre** : Tableau n° 1 :  La programmation initiale (en M€)
@@ -296,7 +284,6 @@ En sens inverse, notamment :
 - le Centre d’études de l’emploi (CEE) est intégré au Conservatoire national des arts et métiers (CNAM) (programme 155 : - 3,8 M€).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 15 -->
 
 ###### 1.1.1.2 L’évolution tendancielle de la dépense
 
@@ -327,7 +314,6 @@ S’y ajoutent - 103 M€ sur le programme 102, dont :
 Enfin, sur le programme 111, l’évolution tendancielle estimée à - 13 M€ traduit principalement la fin du cycle de mesure de l’audience syndicale et patronale.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 1.1.1.3 Les mesures nouvelles et les économies
 
@@ -358,7 +344,6 @@ Sur le programme 102, les mesures nouvelles s’établissent à 204 M€, dont :
 - 6,9 M€ au titre de l’extension de capacité de l’Établissement pour l’insertion dans l’emploi (EPIDE).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 17 -->
 
 ###### Graphique n° 1 : De la LFI pour 2016 à la LFI pour 2017 (CP en M€)
 
@@ -375,7 +360,6 @@ En revanche, contrairement aux préconisations de la Cour, le volet « allocatio
 Le même constat s’applique au PACEA (23 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### 1.2 La gestion des crédits
 
@@ -411,7 +395,6 @@ Les crédits ouverts sur la mission s’établissent au total à 15 994 M€ en 
 Les montants finalement exécutés s’établissent à 15 628 M€ en AE et 15 580 M€ en CP, soit 98 % des crédits ouverts.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 19 -->
 
 ##### 1.2.1 Les mouvements techniques de crédits
 
@@ -436,7 +419,6 @@ Sur le programme 155, il convient de distinguer :
 Sur le programme 102, les reports entrants s’établissent à 4,0 M€ en AE et 6,8 M€ en CP – soit la totalité des CP disponibles en fin de gestion 2016. Ils sont issus principalement des sous-consommations observées sur plusieurs dispositifs gérés par les DIRECCTE. Devenus sans objet, ces crédits ont en réalité été reportés pour compenser partiellement la non-budgétisation en LFI du coût du report du différé d’indemnisation compensé par l’État auprès du régime d’assurance chômage des intermittents du spectacle (23 M€ en AE/CP).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 1.2.1.2 Les fonds de concours et attributions de produits
 
@@ -453,7 +435,6 @@ En revanche, le fonds de concours de 350 M€ inscrit en LFI au titre de la part
 Sur le programme 155, les montants rattachés correspondent principalement à des crédits issus du FSE au titre de l’assistance technique. Ils avaient été partiellement anticipés au moment de la LFI.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 21 -->
 
 S’agissant des attributions de produits, leur montant s’établit à 0,61 M€ et correspond principalement au programme 103. La diminution du montant des attributions de produits sur le programme 155 par rapport à 2016 s’explique par la mutualisation des moyens des DIRECCTE sur la mission Direction de l’action du Gouvernement. En effet, les attributions de produits étaient principalement issues à la vente de leurs véhicules.
 
@@ -470,7 +451,6 @@ S’y ajoutent :
 - un transfert de 0,26 M€ en AE et en CP du programme 155 vers le programme 129 « Coordination du travail gouvernemental » de la mission Direction de l’action du Gouvernement au titre du plan de mobilisation contre la haine et les discriminations envers les personnes LGBT, annoncé par le président de la République en juin 2016.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### 1.2.2 Les outils d’auto-assurance
 
@@ -489,7 +469,6 @@ Les autres surgels intervenus sur la mission correspondent principalement, en CP
 Au total, en CP, un peu moins de 16 % de la réserve de précaution a pu être annulé (soit 223 M€). Près de 74 % des crédits ont été dégelés – étant précisé que le taux de consommation des CP disponibles s’établit à près de 99 % en moyenne sur la mission. En fin de gestion, la réserve s’établit à 47 M€ en AE et 154 M€ en CP, soit :
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 23 -->
 
 - 40 M€ conservés en AE et en CP sur le programme 103 pour faire face à un éventuel besoin de trésorerie de l’AFPA en fin d’année – et qui n’ont pas été dégelés malgré le versement de 33 M€ à cet opérateur, compte tenu des marges de redéploiement disponibles par ailleurs ;
 
@@ -506,7 +485,6 @@ Source : Cour des comptes, d’après les réponses au questionnaire adressé à
 Il a été procédé à un virement de 2,5 M€ entre le programme 102 et le programme 155 pour financer plusieurs opérations portant sur les systèmes d’information des missions locales (mise en œuvre du PACEA), de l’alternance (nouvelle aide financière en faveur des jeunes apprentis), et de la formation professionnelle (refonte).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 1.2.3 Les décrets d’avance, les annulations et le schéma de fin de gestion
 
@@ -529,7 +507,6 @@ Ces marges de manœuvre ont permis de financer en gestion, outre une partie des 
 - des dépenses nouvelles au titre des missions locales (8,5 M€).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 25 -->
 
 ###### 1.2.3.2 Sur le programme 103
 
@@ -560,7 +537,6 @@ En parallèle, des économies de constatation notamment au titre de la compensat
 Les programmes 111 et 155 ont contribué au financement des décrets d’avance de juillet et de novembre à hauteur respectivement de
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 1,0 M€ en AE et en CP, d’une part, et de 14 M€ en AE et 15 M€ en CP, d’autre part.
 
@@ -583,7 +559,6 @@ Les dépenses supplémentaires sont principalement imputables aux contrats aidé
 S’agissant du coût des nouveaux contrats conclus en 2017, l’ampleur des dépassements (35 % environ des surcoûts constatés en exécution) est limitée par la décision prise à l’été 2017 de diminuer fortement le volume des prescriptions au second semestre. Ainsi, environ 290 000 nouveaux contrats aidés ou renouvellements ont été signés au total en 2017, contre 280 000 prévus en LFI – et alors même que les deux tiers de cette enveloppe physique avaient été consommés dès la fin du mois de juin. Dès lors, le surcoût est essentiellement dû au rythme des prescriptions, puisque les deux tiers des nouveaux contrats ou renouvellements ont pris effet dès le premier semestre, contre une hypothèse à 50 % en LFI. S’y ajoutent des écarts quant aux caractéristiques des contrats. En particulier, la part des contrats aidés du secteur marchand – dont le coût unitaire pour l’État est de 40 à 45 % moindre que dans le secteur non marchand – s’est établie à 10 %, contre 16 % prévus en LFI (hors emplois d’avenir). De même, le taux de prise en charge par l’État pour les CUI-CAE s’est établi à 72 % du SMIC, contre 68 % prévus en LFI.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 27 -->
 
 S’y ajoute l’impact de diverses sous-budgétisations :
 
@@ -602,7 +577,6 @@ En sens inverse, des économies sont constatées à hauteur de :
 [^2]: 2 Dans le cadre des débats parlementaires, le Gouvernement s’est engagé à financer 5 000 aides au poste supplémentaires, sans toutefois que cette décision ne donne lieu à un amendement au projet de loi de finances (PLF) pour 2017 en cours d’examen.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - - 127 M€ en AE et - 68 M€ en CP au titre de la garantie jeunes, et principalement de son volet « accompagnement » (- 120 M€ en AE et - 61 M€ en CP), compte tenu d’un nombre d’entrées dans le dispositif plus faible que prévu ;
 
@@ -635,7 +609,6 @@ de cotisations sociales applicables aux contrats en alternance, − + 12 M€ en
 cotisations patronales au bénéficie des particuliers employeurs,
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 29 -->
 
 − + 5,7 M€ en AE et en CP au titre de la compensation des exonérations
 
@@ -670,7 +643,6 @@ La consommation de crédits sur le programme 111 s’établit à 44 M€ en AE e
 [^3]: 3 Y compris les dépenses au titre de la prime à l’embauche d’un premier salarié en TPE, mesure ensuite fondue dans le dispositif plus large de prime à l’embauche en TPE-PME.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - d’une part, des dépenses non prévues en LFI à hauteur de 7,2 M€ en AE et 10 M€ en CP, soit
 
@@ -697,7 +669,6 @@ L’écart de - 29 M€ en AE et - 37 M€ en CP par rapport à la LFI correspon
 Le graphique ci-après résume les facteurs explicatifs de l’exécution budgétaire en 2017 pour la mission Travail et emploi.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 31 -->
 
 ###### Graphique n° 3 : Facteurs explicatifs de l’exécution (CP en M€)
 
@@ -714,7 +685,6 @@ La forte progression des volumes de CP (+ 2 554 M€ soit + 20 %) traduit princi
 - D’une part, la prime à l’embauche en TPE-PME s’est traduite en 2016 par des engagements à hauteur de 3 006 M€ en AE, et des paiements à hauteur de 540 M€ en CP. En 2017, la dépense s’établit à 2 089 M€ en AE et 1 581 M€ en CP. Ce dispositif concerne les embauches réalisées jusqu’au 30 juin 2017, et l’aide est versée trimestriellement, à terme échu, pendant deux ans, avec un délai de six mois pour demander chaque versement. Dès lors, les restes à payer devraient s’échelonner jusqu’à fin 2019.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - D’autre part, le plan « 500 000 formations » s’est traduit en 2016 par des engagements à hauteur de 987 M€ en AE et 399 M€ en CP. En 2017 et compte tenu de la prolongation du plan, la dépense s’établit à 505 M€ en AE et 690 M€ en CP. Toutefois, compte tenu de la sous-exécution du plan par les régions, le montant des restes à payer sur 2018 devrait s’établir entre 380 et 400 M€.
 
@@ -729,7 +699,6 @@ Compte tenu principalement de l’impact du plan d’urgence pour l’emploi, la
 On notera toutefois que l’impact de la suppression du FNSA, s’il a bien été pris en compte au titre des mesures de périmètre retracées en LFI pour la mission Solidarité, insertion et égalité des chances (+ 205 M€), ne l’a pas été pour la mission Travail et emploi (- 205 M€), ce qui constitue un contournement de la norme de dépense. En effet, la réaffectation de la totalité de la CES au Fonds de solidarité permet de baisser d’autant la subvention d’équilibre versée par l’État à partir du programme 102.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 33 -->
 
 <!-- tableau id=p033-t206 pages=33 -->
 - **Titre** : Tableau n° 3 : Écart entre l’exécution 2017 et la norme de dépense issue de la LPFP pour 2014 à 2019
@@ -755,7 +724,6 @@ Comme en 2016, la seule imposition ou taxe affectée à un opérateur de la miss
 Par ailleurs, 23 dépenses fiscales sont rattachées à la mission, pour un coût estimé à 7 086 M€ en 2017 (soit + 46 M€ par rapport à 2016). 56 % des dépenses fiscales et 77 % de leur coût sont portés par le programme 103. Le périmètre du programme 102 a été modifié à la suite de la disparition de la prime pour l’emploi (37 M€ en 2016).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### 1.4 La soutenabilité budgétaire
 
@@ -786,7 +754,6 @@ Le montant des charges à payer à fin 2017 est en augmentation par rapport à f
 [^4]: 4 Arrêtés n°1 et n°2 du 2 mars 2018 et arrêté du 29 mars 2018.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 35 -->
 
 ##### 1.4.2 La soutenabilité à moyen terme
 
@@ -817,7 +784,6 @@ l’Éducation nationale au titre de l’année scolaire 2017-2018 (volume estim
 - 48 M€ sur le programme 103, sans précision sur leur objet ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 - 6,7 M€ sur le programme 155, dont 3,6 M€ au titre de fond de concours et 1,4 M€ au titre d’AE affectées mais non engagées (tranches fonctionnelles sur des opérations informatiques).
 
@@ -832,7 +798,6 @@ Sont toutefois confirmés :
 - d’autre part, le risque lié à la situation financière de l’AFPA, transformée en établissement public industriel et commercial (EPIC) depuis le 1er janvier 2017 par l’ordonnance n°2016-1519 du 10 novembre 2016, et bénéficiant de la garantie financière implicite de l’État comme tout établissement public. Or, faute d’un modèle économique viable, l’AFPA a d’ores et déjà fait l’objet de deux versements exceptionnels (50 M€ en 2016 et 33 M€ en 2017) pour combler un déficit structurel de trésorerie. Après une année de transition et d’installation des nouvelles instances de gouvernance en 2017, une vigilance particulière devra donc être portée à la négociation et la signature du contrat d’objectifs et de performance (COP) – annoncée pour avril 2018.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 37 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DÉPENSE
 
@@ -869,7 +834,6 @@ En exécution, ces objectifs ont été atteints et même dépassés, compte tenu
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La LFI pour 2017 prévoyait une diminution du plafond d’emplois de 178 ETPT par rapport à la LFI pour 2016. Cet objectif impliquait :
 
@@ -904,7 +868,6 @@ et soutien des politiques sanitaires, du sport, de la jeunesse et de la vie asso
 compensation aux régions des compétences qui leur ont été transférées par la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale (- 43 ETP),
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 39 -->
 
 − et de 0,59 M€ au titre du transfert aux régions du dispositif NACRE
 
@@ -935,7 +898,6 @@ La programmation initiale des plafonds d’emplois étant construite de LFI à L
 Les crédits de titre 2 exécutés en 2017 sur la mission Travail et emploi s’élèvent à 619 M€, en baisse de - 0,1 % par rapport à 2016 et de - 1,6 % par rapport à la LFI.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Hors rebasages et GVT, le schéma d’emploi a permis des économies de 8,7 M€ (contre 6,5 M€ prévus en LFI) (hors contribution au CAS Pensions). S’y ajoutent des mesures nouvelles à hauteur de 9,8 M€ :
 
@@ -964,7 +926,6 @@ Les dépenses de fonctionnement (titre 3) s’établissent en 2017 à 1 711 M€
 [^5]: 5 Le montant prévu en LFI 2017 au titre du GVT positif incluait par ailleurs 1,1 M€ au titre de l’évolution des indemnités de fonctions, de sujétions et d’expertise (IFSE).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 41 -->
 
 <!-- tableau id=p041-t194 pages=41 -->
 - **Titre** : Tableau n° 5 : Dépenses de fonctionnement (titre 3)
@@ -1000,7 +961,6 @@ Les montants transférés à ce titre depuis le programme 155 s’établissent e
 Les dépenses de fonctionnement exécutées sur le programme 155 se sont élevées en 2017 à 48 M€ en AE et 51 M€ en CP. Hors dépenses liées à l’assistance technique dans le cadre du FSE (financées par voie de fonds de concours), elles s’établissent à 41 M€ en AE et 43 M€ en CP. La très forte baisse par rapport à 2016 (- 46 % en AE et - 34 % en CP) correspond principalement à une modification de périmètre de LFI à LFI, les moyens des DIRECCTE étant désormais mutualisés sur le programme 333 « Moyens mutualisés des administrations déconcentrées » de la mission Direction de l’action du Gouvernement.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Au sein de cet ensemble, les dépenses afférentes à la gestion des ressources humaines s’établissent à 14 M€ en AE et en CP, dont 5,9 M€ en AE et 5,7 M€ en CP au titre d’agents mis à disposition, ainsi que 3,1 M€ en AE et en CP au titre de la restauration. Les dépenses de fonctionnement courant des services s’élèvent à 3,9 M€ en AE et 3,8 M€ en CP, dont 1,9 M€ au titre de divers contentieux.
 
@@ -1019,7 +979,6 @@ La baisse significative par rapport à 2016 (- 76 % en AE et - 24 % en CP) tradu
 Les dépenses de fonctionnement exécutées en 2017 sur le programme 103 s’élèvent à 3,7 M€ en AE et 9,0 M€ en CP, en baisse respectivement de 33 % et de 2,5 % par rapport à 2016.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 43 -->
 
 La LFI pour 2017 prévoyait 8,0 M€ en AE et en CP au titre de la mise en place de deux systèmes d’information : l’un consacré au compte personnel de formation (CPF), créé par la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale ; l’autre au compte personnel d’activité (CPA), créé par la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels.
 
@@ -1036,7 +995,6 @@ En parallèle, les crédits de fonctionnement du programme 103 doivent notamment
 Les dépenses de fonctionnement sur le programme 102 s’établissent en 2017 à 3,7 M€ en AE et 3,4 M€ en CP. Elles recouvrent principalement les frais de gestion versés aux opérateurs et sont traitées, à ce titre, dans les paragraphes consacrés aux dépenses d’intervention et aux opérateurs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### 2.3 Les dépenses d’intervention
 
@@ -1055,7 +1013,6 @@ Les dépenses discrétionnaires s’établissent quant à elles à 5 529 M€, e
 [^6]: 6 Sauf dispositifs gérés par l’ASP, car les frais de gestion sont mutualisés sur le programme 102 et non ventilés dispositif par dispositif.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 45 -->
 
 <!-- tableau id=p045-t194 pages=45 -->
 - **Titre** : Tableau n° 6 : Principaux dispositifs d’intervention (coûts complets)
@@ -1109,7 +1066,6 @@ Les dépenses discrétionnaires s’établissent quant à elles à 5 529 M€, e
 Les dépenses d’intervention (titre 6) sur le programme 102 s’élèvent en 2017 à 5 820 M€ en AE et 6 067 M€ en CP. Les développements ci-dessous détaillent les principaux dispositifs concernés, en « coûts complets ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### 2.3.1.1 Les contrats aidés
 
@@ -1130,7 +1086,6 @@ Or, la circulaire du 18 janvier 2017 portant programmation des contrats aidés p
 Indépendamment des questions de fond que soulèvent la priorité donnée à certains employeurs et la décision de concentrer les efforts sur le seul secteur non-marchand – soulignées par la Cour notamment dans le cadre de son rapport public annuel 2018 –, cette réorientation a effectivement permis de limiter le dépassement de l’enveloppe physico-financière prévue en LFI. Ainsi, environ 105 000 nouveaux contrats aidés ou renouvellements ont été conclus au second semestre 2017, contre plus de 185 000 au premier semestre. Au total, en volumes physiques, le dépassement de l’enveloppe prévue en LFI devrait être inférieur à 5 %.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 47 -->
 
 Ces modalités de pilotage n’ont toutefois pas suffi à garantir le respect des paramètres financiers prévus en LFI. En particulier, et bien qu’elles aient été encadrées pour la première fois par la circulaire du 18 janvier 2017, les marges de manœuvre dont disposent les préfets de région pour fixer les taux de prise en charge par l’État continuent de se traduire par des écarts significatifs entre les hypothèses retenues dans le cadre de la budgétisation initiale et l’exécution réelle : 1,6 point dans le secteur marchand, 4,3 points dans le secteur non marchand, 6,6 points pour les emplois d’avenir.
 
@@ -1149,7 +1104,6 @@ L’écart de 31 M€ par rapport à la LFI sur ces différentes lignes traduit 
 - La R2F est un dispositif créé en 2011 pour permettre aux demandeurs d’emploi en fin de droits de continuer à percevoir une rémunération jusqu’à la fin de la formation dans laquelle ils sont engagés. Prescrite par Pôle emploi, la formation doit être qualifiante et permettre d’accéder à un métier dit « en tension » (liste arrêtée par les préfets). Le montant de l’allocation est équivalent au dernier montant journalier perçu au titre de l’allocation de retour à l’emploi (ARE), dans la limite de 652,02 € par mois. Le dispositif est cofinancé par l’État et les partenaires sociaux (FPSPP).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 À la suite notamment d’un rapport de l’inspection générale des affaires sociales (IGAS), des travaux ont été engagés en 2016 pour faire évoluer le périmètre et le financement de la R2F. En 2017, ils se sont traduits principalement par une révision des listes préfectorales, laquelle devrait se poursuivre en 2018. À ce stade, l’impact budgétaire de ces travaux demeure cependant limité (autour de 1 M€ d’économies nettes en 2017). En parallèle, la dépense découlant pour l’État du dispositif tel qu’il existe actuellement n’a pas été inscrite en LFI pour 2016, et elle a été prévue pour la moitié seulement de son coût en LFI pour 2017. En exécution, elle s’est établie respectivement à 85 M€ et 88 M€.
 
@@ -1172,7 +1126,6 @@ d’insertion (EI), entreprises de travail temporaire d’insertion (ETTI) et as
 (ateliers et chantiers d’insertion (ACI)) (622 M€  pour 30 400 ETP) ;
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 49 -->
 
 - d’autre part, la compensation des exonérations de charges sociales (183 M€) dont bénéficient
 
@@ -1191,7 +1144,6 @@ Cette surconsommation s’explique notamment par :
 - l’évolution des modalités de versement des aides aux postes aux structures d’insertion par l’activité économique. En effet, désormais, celles-ci ne sont plus payées par l’ASP à terme échu, mais en début de mois, avec une régularisation trimestrielle. Ainsi, en 2017, les structures d’insertion par l’activité économique ont perçu 13 mois d’aides au poste.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Du point de vue de l’État, l’impact de cette transition aurait dû être supporté en décembre 2016, puisque les appels de fonds de l’ASP reposent sur une facturation par avance. Toutefois, la facture correspondante (113 M€) a été acquittée début 2017 seulement ;
 
@@ -1202,7 +1154,6 @@ Enfin, les AI et les ACI bénéficient d’exonérations de charges sociales sp�
 Or, la mission menée conjointement par l’inspection générale des affaires sociales (IGAS) et l’inspection générale des finances (IGF) de revue des exonérations et exemptions sociales spécifiques a conclu en juin 2015 à l’inefficience du dispositif en faveur des ACI. Plus largement, ainsi que l’a relevé le rapport IGAS / IGF de 2013 sur le financement de l’insertion par l’activité économique, la multiplicité et la complexité des régimes applicables à ce secteur pèse sur la pertinence des dispositifs. La question d’une remise à plat se pose d’autant plus que le renforcement des allègements généraux de charges sociales sur les bas salaires à compter de 2019 pourrait rendre le régime de droit commun plus attractif que les exonérations spécifiques dont bénéficient actuellement le secteur. Une réflexion à ce sujet est en cours (travaux menés par la direction de la sécurité sociale et la DGEFP).
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 51 -->
 
 <!-- tableau id=p051-t193 pages=51 -->
 - **Titre** : Tableau n° 7 : Insertion par l’activité économique
@@ -1246,7 +1197,6 @@ Or, la mission menée conjointement par l’inspection générale des affaires s
 Les résultats obtenus en termes d’insertion dans l’emploi à la sortie des structures d’insertion par l’activité économique sont très variables selon le type de structure. Ils ressortent globalement en progression, mais demeurent inférieurs aux objectifs fixés dans le cadre des projets annuels de performance. En tout état de cause, ces indicateurs donnent une indication quant à la situation des personnes à court terme uniquement, et ils varient selon la conjoncture. De plus, ils ne permettent pas d’apprécier les effets du profil des personnes concernées et de leur éloignement relatif à l’emploi. Sans comparaison avec des individus témoins, ils constituent donc une mesure très imparfaite de l’efficacité des dispositifs.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### 2.3.1.4 Les dépenses en faveur de l’emploi des travailleurs handicapés
 
@@ -1289,7 +1239,6 @@ Les missions locales ont pour objet de favoriser l’insertion sociale et profes
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 53 -->
 
 Les crédits alloués à leur fonctionnement sur la mission Travail et emploi ont progressé d’un tiers depuis 2014, pour atteindre 323 M€ en 2017. Cette évolution traduit principalement l’impact du déploiement des emplois d’avenir, puis de la garantie jeunes. Toutefois, hors crédits dédiés à l’accompagnement de ces dispositifs (110 M€ en 2017), la subvention de fonctionnement versée dans le cadre des conventions pluriannuelles d’objectifs (CPO) des missions locales s’est établie à 208 M€ en 2017, auxquels s’ajoutent 5,0 M€ au titre de l’animation du réseau par les associations régionales des missions locales (ARML), soit une hausse de 8,8 % en trois ans.
 
@@ -1304,7 +1253,6 @@ En 2017, un peu plus de 272 000 jeunes sont entrés en PACEA, dont 30 % en garan
 Sur les près de 180 000 jeunes entrés en garantie jeunes depuis le début de l’expérimentation, 77 % avaient un niveau de qualification inférieur au baccalauréat. 30 % des sortants sont en emploi, 8,6 % sont en formation et 4,0 % sont en contrat d’alternance.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Sur la base des conclusions du rapport intermédiaire d’évaluation de la garantie jeunes, plusieurs mesures de simplification ont été mises en œuvre, dont l’impact sur le ciblage et l’intensité du dispositif devra faire l’objet d’une vigilance particulière :
 
@@ -1329,7 +1277,6 @@ Par ailleurs, le programme 102 est le principal financeur :
 - des Écoles de la 2e chance (20 M€ de CP versés en 2017) ;
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 55 -->
 
 - des maisons de l’emploi (19 M€).
 
@@ -1356,7 +1303,6 @@ Bilan provisoire du plan « 500 000 formations »
 D’un point quantitatif, les régions ont sous-exécuté leurs engagements au titre du plan 2016 : elles ont financé un peu plus de 184 000 actions de formation supplémentaires en 2016, pour 205 775 conventionnées, soit un taux de transformation de 90 %. En sens inverse, Pôle emploi est allé au-delà des volumes prévus, en réalisant 183 600 actions de formation supplémentaires, contre 124 602 conventionnées avec l’État. S’agissant de la prolongation du plan sur 2017, 179 896 actions de formations supplémentaires ont été conventionnées, dont 86 233 avec les régions et 93 663 avec Pôle emploi. Le volume des formations supplémentaires effectivement réalisées n’est pas encore connu.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Un comité technique, piloté par la DARES et composé d’universitaires et de techniciens, a remis en décembre 2017 un premier rapport d’évaluation sur le plan « 500 000 formations ». Il en ressort que cette mesure a effectivement eu pour effet d’augmenter le taux d’accès à la formation des personnes en recherche d’emploi, qui est passé de 10 % à 15 % entre 2015 et 2016. Le taux d’accès des personnes en recherche d’emploi peu qualifiées a augmenté dans les mêmes proportions (de 12 % à 17 %). En revanche :
 
@@ -1379,7 +1325,6 @@ de 651 M€ avait initialement été engagé mais, compte tenu de la sous-exécu
 des engagements initiaux s’établissait à 340 M€. La décision prise a posteriori de prendre en charge, sur le budget de l’État, une part de la sur-exécution du plan imputable à Pôle emploi a entraîné 112 M€ d’engagements supplémentaires (par redéploiement d’AE non consommées par les régions).
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 57 -->
 
 - 508 M€ au titre de 2017, dont 493 M€ engagés en 2017 et 15 M€ restant à engager.
 
@@ -1418,7 +1363,6 @@ Le montant des restes à payer en 2018 devrait s’établir entre 380 M€ et 40
 - Le montant des restes à payer au titre de 2016 est estimé à 67 M€ (sur un maximum engagé de 85 M€). Ce montant tient compte de la réalisation effective des engagements conventionnés avec les conseils régionaux et Pôle emploi, en termes physiques (effort supplémentaire par rapport à 2015) mais aussi, théoriquement, en termes financiers. En effet, la participation de l’État est plafonnée à 3 000 € par formation, dans la limite de l’effort financier supplémentaire effectivement réalisé par les régions.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La vérification de ces conditions n’est toutefois pas sans poser de difficultés s’agissant des engagements des conseils régionaux. En effet,
 
@@ -1435,7 +1379,6 @@ Par ailleurs, le fonds de concours de 350 M€ prévu en LFI 2017, deux fois et 
 S’agissant de la prime à l’embauche en TPE-PME, il s’agit d’une aide financière de 4 000 € maximum, attribuée aux entreprises ou associations de moins de 250 salariés qui embauchent un salarié en CDI ou en CDD de six mois et plus pour un salaire allant jusqu’à 1,3 fois le SMIC.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 59 -->
 
 L’aide est versée à trimestre échu, sur présentation d’une attestation de présence en fin de trimestre.
 
@@ -1456,7 +1399,6 @@ En 2017, les financements versés à l’AFPA se sont élevés à 148 M€ en CP
 [^7]: 7 Y compris les dépenses au titre de la prime à l’embauche d’un premier salarié en TPE, ensuite fondu dans le dispositif plus large de prime à l’embauche en TPE-PME.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 - un reste à payer de 4,5 M€ au titre du programme « Déclic pour l’action » en 2016 ;
 
@@ -1488,7 +1430,6 @@ L’administration n’a pas communiqué à la Cour la décision d’arbitrage i
 La signature du COP annoncée pour le printemps 2018 doit être l’occasion de définir un modèle économique pérenne et d’arbitrer les conditions d’une restructuration en profondeur, nonobstant les effets conjoncturels favorables que pourrait laisser espérer le plan d’investissement compétences (PIC). L’exemple du plan « 500 000 formations » a en effet montré qu’un surplus d’activité de ce type ne garantissait pas une hausse de l’excédent brut d’exploitation (EBE), ni l’amélioration de la santé financière de l’opérateur.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 61 -->
 
 Dans l’attente, la Cour réitère ses observations quant aux risques que la situation financière de l’AFPA, désormais opérateur de l’État, fait courir au budget de ce dernier.
 
@@ -1505,7 +1446,6 @@ La dépense totale de l’État au titre de l’activité partielle s’établit
 Le recours à l’activité partielle poursuit en 2017 sa baisse amorcée en 2016. 140 052 salariés ont été placés en activité partielle (- 28 % par apport à 2016), pour 80 149 888 heures de travail. L’activité partielle a été mobilisée notamment pour faire face à des crises de diverses natures (grève générale en Guyane, épizootie de grippe aviaire dans le Sud-Ouest, ouragan Irma à Saint-Martin et Saint-Barthélémy).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### 2.3.2.5 Les autres dispositifs de soutien à l’emploi8
 
@@ -1526,7 +1466,6 @@ Les dépenses d’intervention (titre 6) sur le programme 111 s’établissent e
 [^8]: 8 Compensation budgétaire des dispositifs d’exonérations de cotisations sociales (TEPA, ACCRE, aides à domicile, services à la personne, exonérations territoriales), contrat de génération, contrat de sécurisation professionnelle, actions en faveur du reclassement des salariés, aides en faveur des seniors et dispositifs d’appui aux mutations économiques.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 63 -->
 
 - la formation des conseillers prud’homaux (6,1 M€ en AE et 5,5 M€ en CP ; stable par rapport à 2016) ;
 
@@ -1560,7 +1499,6 @@ Les dépenses d’investissement et les opérations financières sont retracées
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ##### 2.4.1 Les dépenses d’investissement
 
@@ -1581,7 +1519,6 @@ Ces dépenses sont analysées plus spécifiquement dans la partie consacrée aux
 Les concours de la mission aux opérateurs, principalement constitués de dépenses de transferts, s’établissent à 11 048 M€ en 2017 hors AFPA (voir ci-dessus). Ce montant concerne essentiellement Pôle emploi, le Fonds de solidarité et l’ASP – qui représentent 99 % du total. Il est en hausse de 8,3 % par rapport à 2016 compte tenu principalement des dispositifs nouveaux financés sur le programme 103 (voir ci-dessus) et dont la mise en œuvre est confiée à l’ASP ainsi qu’à Pôle emploi. Les SCSP versées aux opérateurs s’inscrivent quant à elles en hausse de 1,0 % par rapport à 2016 pour atteindre 1 650 M€ en 2017.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 65 -->
 
 <!-- tableau id=p065-t194 pages=65 -->
 - **Titre** : Tableau n° 12 : Concours aux opérateurs* de l’État
@@ -1601,7 +1538,6 @@ Les concours de la mission aux opérateurs, principalement constitués de dépen
 Les effectifs sous plafond des opérateurs rattachés à titre principal à la mission s’établissent à 48 161 ETP en LFI 2017, en très légère hausse par rapport à 2016, compte tenu de l’augmentation de capacité de l’EPIDE (+ 78 ETP), partiellement compensée par la disparition du CEE en tant qu’opérateur autonome (- 65 ETP).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t194 pages=66 -->
 - **Titre** : Tableau n° 13 : Emplois des opérateurs
@@ -1655,7 +1591,6 @@ Les concours à Pôle emploi s’établissent en 2017 à 2 206 M€, en hausse d
 La SCSP s’établit à 1 508 M€, soit le montant prévu en LFI majoré de 0,53 M€ au titre du financement de l’apprentissage. L’augmentation de 30 M€ par rapport au montant exécuté en 2016 s’explique par la non- reconduction d’une économie ponctuelle qui avait été justifiée formellement par le report de diverses mesures salariales.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 67 -->
 
 Les transferts continuent d’augmenter fortement : + 55 % par rapport à la LFI et + 34 % par rapport à 2016. Cette évolution correspond essentiellement à l’impact du plan « 500 000 formations » et de sa prolongation en 2017 (voir ci-dessus). Il est à noter qu’elle ressort imparfaitement de la présentation des opérateurs incluse dans le rapport annuel de performance 2016 et les projets annuels de performance 2017 et 2018 de la mission9.
 
@@ -1686,7 +1621,6 @@ Les concours au Fonds de solidarité s’établissent en 2017 à 2 609 M€, don
 [^9]: 9 Documents qui, par ailleurs, reprennent les chiffres des PLF successifs, et non ceux des LFI votées. 10 Remplacée à cette date par l’allocation pour les demandeurs d’asile (ADA) et désormais versée par l’OFII. 11 Conformément à la LFI pour 2017, qui prévoit la réorientation des bénéficiaires vers des dispositifs de droit commun (RSA, notamment).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Cette dernière est en baisse de 15 % par rapport à la LFI et de 23 % par rapport à 2016 compte tenu :
 
@@ -1719,7 +1653,6 @@ La LFI pour 2018 prévoit par ailleurs la suppression de la CES à compter du 1e
 [^12]: 12 Rapport public annuel 2016.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 69 -->
 
 ##### 2.5.3 L’Agence de services et de paiement (ASP)
 
@@ -1754,7 +1687,6 @@ Les concours de la mission Travail et emploi s’élèvent en 2017 à 6 140 M€
 L’EPIDE est un établissement public à caractère administratif placé sous la tutelle des ministres du travail et de la cohésion des territoires. Il assume une mission d’accompagnement à l’insertion sociale et professionnelle des jeunes en difficulté, dans le cadre de contrats de volontariat pour l’insertion d’une durée de six mois renouvelables trois fois. Les programmes – en internat uniquement – incluent une formation civique et comportementale, une remise à niveau sur les fondamentaux scolaires, une orientation débouchant sur un projet professionnel, et une pré-insertion en lien avec les entreprises partenaires du dispositif. En 2017, il existait 19 centres pour une capacité d’accueil de 2 715 places.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 La SCSP versée en 2017 au titre du programme 102 s’élève à 51 M€, auxquels s’ajoute une subvention d’investissement (dotation en fonds propres) de 2,9 M€. L’EPIDE est par ailleurs cofinancé par le programme 147 « Politique de la ville » (mission Politique des territoires) à hauteur de 25 M€ en 2017.
 
@@ -1785,7 +1717,6 @@ L’extension de capacité de l’EPIDE entre 2015 et 2016 s’étant traduite d
 La SCSP versée à Centre Inffo – opérateur de l’État chargé de l’information et de la documentation dans le domaine de la formation professionnelle – s’est établie en 2017 à 4,6 M€, en diminution de 7,9 % par rapport à 2016. La SCSP versée en 2016 comprenait deux majorations exceptionnelles, l’une au titre d’un projet de coopération bilatérale avec le Maroc, l’autre au titre de l’apurement d’une dette de l’État relative au financement du portail « Orientation Formation ».
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 71 -->
 
 Le plafond d’emplois de cet opérateur est de 82 ETPT.
 
@@ -1812,7 +1743,6 @@ L’ANSèS est rattachée à titre principal au programme 206 « Sécurité et q
 Le CEREQ est rattaché à titre principal au programme 214 « Soutien de la politique de l’Éducation nationale » sur la mission Éducation nationale. Il bénéficie au titre du programme 155 d’une SCSP à hauteur de 0,99 M€ en 2017, en baisse de 2,8 % par rapport à 2016.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ### 2.6 Les programmes d’investissement d’avenir (PIA)
 
@@ -1839,7 +1769,6 @@ Le programme a été dimensionné pour soutenir une vingtaine de projets sélect
 La mise en œuvre du programme a fait l’objet d’une convention de partenariat signée entre l’État et la CDC le 29 octobre 2016. L’enveloppe de crédits a été ajustée à 126 M€. Un appel à projets a été ouvert le 1er décembre 2014 et devait initialement se clôturer au 18 juillet 2017. La date de clôture a finalement été avancée au 28 février 2017. 33 projets ont été sélectionnés, pour un montant total d’engagement de 107 M€. Au 30 juin 2017, les décaissements s’élevaient à 9,3 M€ (dernières données disponibles).
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 73 -->
 
 ### 2.7 Les dépenses fiscales
 
@@ -1866,7 +1795,6 @@ Jusqu’en 201713, l’objectif indiqué pour ces différents dispositifs était
 [^13]: 13 La mention des objectifs poursuivis par chaque dépense fiscale ne figure plus dans le projet de loi de finances pour 2018.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 S’y ajoutent notamment plusieurs dispositifs en faveur du développement de l’alternance et de la formation professionnelle :
 
@@ -1893,14 +1821,12 @@ En amont de la nécessaire évaluation des dépenses fiscales, telle que recomma
 Une critique similaire peut être formulée s’agissant de l’exonération partielle d’IR dont fait l’objet la prise en charge par l’employeur des frais de transport entre le domicile du salarié et son lieu de travail (135 M€). En effet, l’objectif affiché (« Inciter les salariés à utiliser les transports en commun ») n’est cohérent ni avec le périmètre du programme 111, ni avec la définition du dispositif (qui concerne non seulement les titres de transports en commun, mais également les frais de carburant).
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 75 -->
 
 ##### 2.7.3 Sur le programme 102
 
 Quatre dépenses fiscales sont rattachées au programme 102, pour un coût total estimé à 86 M€ en 2017.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 # 3 LA QUALITÉ DE LA GESTION
 
@@ -1929,7 +1855,6 @@ En 2017, une subvention exceptionnelle de 33 M€ a été versée à partir du p
 Contrairement à 2016, la mise en paiement de la subvention n’a pas donné lieu à réquisition du comptable public par la ministre chargée du travail. Le CBCM a en effet estimé que « la transformation de l’AFPA en établissement public début 2017 et l’inscription en loi de finances initiale
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 77 -->
 
 2017 d’une subvention de compensation de charges de service public à cet établissement ont rendu réguliers et conformes au principe de spécialité budgétaire le versement de crédits budgétaires à l’AFPA ».
 
@@ -1948,7 +1873,6 @@ Cette pratique constitue une entorse aux principes d’annualité et de spécial
 L’article 3 de la loi du 29 février d'expérimentation territoriale visant à résorber le chômage de longue durée prévoit qu’« il est institué un fonds […] chargé de financer une fraction du montant de la rémunération » des chômeurs embauchés dans le cadre de l’expérimentation. Ce fonds est chargé de proposer le cahier des charges de l’expérimentation ainsi que la liste des dix territoires concernés, qui seront arrêtés par le ministre chargé de l’emploi. « La gestion de ce fonds est confiée à une association relevant de la loi du 1er juillet 1901 relative au contrat d’association » et dont la composition du conseil d’administration est définie par la loi. La DGEFP dispose d’un siège au sein du conseil d’administration et du bureau ; elle assure par ailleurs les fonctions de commissaire du Gouvernement et indique assurer un suivi resserré de son fonctionnement.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Le montage ainsi retenu n’est pas sans risques au regard de la jurisprudence relative aux associations transparentes. En effet, le Conseil d’État considère que « lorsqu’une personne privée est créée à l’initiative d’une personne publique qui en contrôle l’organisation et le fonctionnement et qui lui procure l’essentiel de ses ressources, cette personne privée doit être regardée comme ‘transparente’14 ».
 
@@ -1965,7 +1889,6 @@ Les objectifs attachés au dispositif de performance de la mission Travail et Em
 [^14]: 14 CE, Commune de Boulogne-Billancourt, 21 mars 2007. 15 Compte-rendu de gestion de mai 2017 – Programme 111. 16 L’objectif n°1 « Accroître la qualité du pilotage des DIRECCTE » attaché au programme 155 a été supprimé en 2014, car la mesure de la satisfaction n’était pas représentative d’un point de vue statistique. L’objectif n°5 du programme 103 « Promouvoir par l’accompagnement la création et la reprise des TPE » a été supprimé en 2017 en raison du transfert du dispositif NACRE aux régions. La stabilité du nombre d’objectifs n’est par ailleurs pas exclusive d’une reformulation de quatre d’entre eux sur la période, principalement pour assurer une meilleure articulation avec les indicateurs associés.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 79 -->
 
 ###### Tableau n° 18 : Évolution du nombre d’objectifs et d’indicateurs
 
@@ -2001,7 +1924,6 @@ Ainsi, par exemple :
 Les cibles des indicateurs sont stables sur la durée du budget triennal 2015-2017. Les rares évolutions constatées ont consisté à relever la valeur de la cible.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ##### 3.2.2 Qualité et pertinence des objectifs et des indicateurs
 
@@ -2022,7 +1944,6 @@ Par ailleurs, l’analyse des indicateurs par programme met en évidence leur h�
 [^17]: 17 L’action 3 « Dialogue social et démocratie sociale » du programme 111 porte la participation de l’État au financement des organisation syndicales et patronales (34 M€ au titre principalement de leur participation à divers organismes paritaires, de leur apport à la conception des politiques publiques relevant de l’État, et de la formation de leurs membres), la mesure de la représentativité syndicale (11 M€), ainsi que diverses subventions en soutien au dialogue social dans les TPE-PME (1,9 M€).
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 81 -->
 
 - En terme de pertinence : si l’indicateur 2.1 « Taux d’accès à l’emploi durable six mois après la fin d’une formation prescrite par Pôle emploi » du programme 103, par exemple, relève bien d’une logique d’évaluation de l’impact de l’action publique, l’indicateur 2.3 « Temps consacré au suivi et à l’accompagnement personnalisé des demandeurs d’emploi » du programme 102 est en revanche un indicateur d’activité de l’opérateur, tandis que l’indicateur 1.2 « Taux de retour à l’emploi de tous les publics » est un indicateur de conjoncture économique.
 
@@ -2044,7 +1965,6 @@ Le taux de renseignement des indicateurs de la mission s’est amélioré, passa
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ##### 3.2.3 Analyse des résultats
 
@@ -2061,7 +1981,6 @@ Il n’existe pas de lien direct entre la budgétisation et les résultats mesur
 La DGEFP estime en outre que les indicateurs de performance référencés dans les documents budgétaires ont davantage vocation à être utilisés dans l’analyse et l’évaluation des dispositifs, que pour le suivi quotidien. Elle dispose en effet de tableaux de bord actualisés selon une périodicité infra-annuelle (suivis hebdomadaires, mensuels et trimestriels) permettant de suivre la mise en œuvre des dispositifs.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 83 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -2088,7 +2007,6 @@ Cette recommandation n’a pas été mise en œuvre.
 Dans sa réponse, la DGEFP indique envisager une modification des modalités de gestion du volet « allocation » de la garantie jeunes, ce qui ne répond pas à la préoccupation de la Cour. L’enjeu est de garantir le respect, en engagement et en paiement, des enveloppes financières prévues pour chacun des dispositifs financés par l’État. À ce titre, dans le cadre de son rapport public annuel, la Cour a notamment recommandé de mettre en place un blocage empêchant la signature de nouveaux contrats aidés dès que la limite de cette enveloppe est atteinte.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Cette recommandation est reformulée.
 
@@ -2117,7 +2035,6 @@ La Cour formule les recommandations suivantes au titre de la gestion 2017 :
 \1. Prendre en compte pour le vote de la loi de finances initiale les prévisions les plus récentes de dépenses en matière d’allocations et de contrats aidés, ainsi que le financement des mesures nouvelles significatives décidées après l’élaboration du projet de loi de finances (recommandation maintenue, direction du budget et responsables de programme).
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 85 -->
 
 \2. Prendre en compte dans le cadre de la future renégociation de la convention tripartite liant Pôle emploi, l’État et l’UNEDIC, la possibilité d’appliquer à la subvention pour charges de service public versée à Pôle emploi des mesures de régulation budgétaire comme pour tout autre opérateur (recommandation maintenue, direction du budget et DGEFP).
 

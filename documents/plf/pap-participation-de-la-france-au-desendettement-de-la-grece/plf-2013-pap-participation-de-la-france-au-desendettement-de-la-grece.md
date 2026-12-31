@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -79,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participation de la France au désendettement de la Grèce
 
@@ -106,7 +104,6 @@ a) le versement de la France à la Grèce au titre de la restitution à cet Éta
 b) des rétrocessions de trop-perçu à la Banque de France.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2013 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -126,7 +123,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Participation de la France au désendettement de la Grèce 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -142,7 +138,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 La Banque de France s’est engagée, dans une convention signée le 3 mai 2012 avec le ministre de l’économie et des finances, à verser à l’État la somme de 754,3 M€ pour la période 2012-2020, dont 198,7 M€ en 2012 et un montant complémentaire de 555,6 M€ au plus tard le 30 mai 2013, versements retracés dans le présent compte d’affectation spéciale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -158,7 +153,6 @@ La Banque de France s’est engagée, dans une convention signée le 3 mai 2012 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -172,7 +166,6 @@ La Banque de France s’est engagée, dans une convention signée le 3 mai 2012 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre
 
@@ -189,7 +182,6 @@ La Banque de France s’est engagée, dans une convention signée le 3 mai 2012 
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre Programme n° 795 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -212,7 +204,6 @@ Ce programme porte la mise en œuvre de ce dernier point : les États membres de
 Si le financement de la mesure est à la charge des banques centrales nationales, sa mise en œuvre est de la responsabilité de chacun des États membres.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES titres grecs détenus en compte propre Programme n° 795 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -237,7 +228,6 @@ Si le financement de la mesure est à la charge des banques centrales nationales
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -259,7 +249,6 @@ Numéro et intitulé de l’action / sous-action Prévisions FDC et ADP
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES titres grecs détenus en compte propre Programme n° 795 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -272,7 +261,6 @@ Numéro et intitulé de l’action / sous-action Prévisions FDC et ADP
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre Programme n° 795 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -286,7 +274,6 @@ Numéro et intitulé de l’action / sous-action Prévisions FDC et ADP
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les JUSTIFICATION AU PREMIER EURO titres grecs détenus en compte propre Programme n° 795 19 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -361,7 +348,6 @@ Totaux 149 000 000 0 0 0
 L’ouverture de crédits au titre de 2012 (198,7 M€ en AE et CP) est intervenue dans le cadre de la loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre Programme n° 795 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -399,7 +385,6 @@ L’impact du compte sur le déficit budgétaire annuel de l’État sera donc n
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 796 -->
 
 # Rétrocessions de trop-perçus à la Banque de France
 
@@ -416,7 +401,6 @@ L’impact du compte sur le déficit budgétaire annuel de l’État sera donc n
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -433,7 +417,6 @@ Dans le cas où les conditions d’exécution du plan de désendettement ne sera
 Ce programme vise, le cas échéant, à permettre le reversement à la Banque de France de tout ou partie des sommes versées au compte d’affectation spéciale par la Banque dans l’hypothèse d’une remise en cause du plan de désendettement de la Grèce.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 796 Rétrocessions de trop-perçus à la Banque de France 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -460,7 +443,6 @@ Ce programme vise, le cas échéant, à permettre le reversement à la Banque de
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -483,7 +465,6 @@ Ce programme vise, le cas échéant, à permettre le reversement à la Banque de
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 796 Rétrocessions de trop-perçus à la Banque de France 25 -->
 
 <!-- tableau id=p025-t237 pages=25 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -495,7 +476,6 @@ Ce programme vise, le cas échéant, à permettre le reversement à la Banque de
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -509,7 +489,6 @@ Ce programme vise, le cas échéant, à permettre le reversement à la Banque de
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2013 Rétrocessions de trop-perçus à la Banque de France JUSTIFICATION AU PREMIER EURO Programme n° 796 27 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -582,7 +561,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 

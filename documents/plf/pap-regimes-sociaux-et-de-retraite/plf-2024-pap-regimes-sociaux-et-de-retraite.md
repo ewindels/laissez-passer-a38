@@ -135,7 +135,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Régimes sociaux et de retraite
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -162,7 +161,6 @@ nouveaux embauchés au cadre permanent de la RATP à partir du 1er septembre 202
 réformes précédentes, soit à partir du 1er janvier 2025.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Régimes sociaux et de retraite Mission 9 -->
 
 Ces régimes de retraite ne sont pas gérés directement par l’État mais par des organismes de sécurité sociale ou, s’agissant du régime des marins, par un établissement public, l’Établissement National des Invalides de la Marine (ENIM).
 
@@ -195,7 +193,6 @@ Précisions méthodologiques
 Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation de pensions de retraite pour les régimes subventionnés par la mission Régimes sociaux et de retraite(régimes des mines, des marins, des agents de la SNCF et de la RATP - voir le détail dans les programmes concernés). Cet indicateur permet de suivre l’amélioration de la performance des régimes à travers l’évolution des coûts de gestion administrative des caisses relativement au nombre de primo-liquidations effectuées dans l’année.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -233,7 +230,6 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Régimes sociaux et de retraite Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -276,7 +272,6 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Régimes sociaux et de retraite Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -317,7 +312,6 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -346,7 +340,6 @@ Responsable du programme n° 198 : Régimes sociaux et de retraite des transpor
 ##### INDICATEUR 2.3 : Taux de récupération des "indus"
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 15 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -367,7 +360,6 @@ Grâce à cette mobilisation collective, la CPRP SNCF a maintenu sa qualité de 
 Ces derniers sont prolongés dans la COG 2022 – 2026 qui a été signée en juin 2023. Cette nouvelle COG intègre progressivement des gains de productivité sur ses activités dans la période de la COG grâce, notamment, aux gains attendus à la suite de l’instauration d’un nouveau système d’information des métiers « retraite » (à la suite de celui rénové pour les métiers « prévoyance »). Elle intègre également le principe de création d’une caisse d’assurance maladie spécifique à la branche ferroviaire. Selon le schéma arbitré, il est ainsi prévu de confier à la CPRP SNCF la gestion du champ prévoyance (maladie, maternité, invalidité, décès, accidents du travail, maladies professionnelles et action sociale) pour tous les salariés de la branche au moment de l’ouverture à la concurrence, prévue pour la fin d’année 2024.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -418,7 +410,6 @@ Mode de calcul : Cet indicateur rapporte les seuls frais de personnels (coûts 
 Les cibles sont définies sur la base de la COG de la caisse.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 17 -->
 
 #### INDICATEUR
 
@@ -464,7 +455,6 @@ La CRP-RATP a pour ambition, avec cette nouvelle COG, de prendre en compte les c
 - Accompagner les mutations de l’entreprise auprès des collaborateurs.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -521,7 +511,6 @@ Depuis 2019, la CRPRATP a fait évoluer sa comptabilité analytique et a commenc
 Les cibles sont définies sur la base de la COG de la caisse.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 19 -->
 
 #### INDICATEUR
 
@@ -547,7 +536,6 @@ Mode de calcul : Il s’agit du pourcentage du montant des indus constatés et 
 Les cibles sont définies sur la base de la COG de la caisse.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -584,7 +572,6 @@ Les cibles sont définies sur la base de la COG de la caisse.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Régimes sociaux et de retraite des transports terrestres Programme n° 198 21 -->
 
 <!-- tableau id=p021-t227 pages=21 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -617,7 +604,6 @@ Les cibles sont définies sur la base de la COG de la caisse.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -647,7 +633,6 @@ Les cibles sont définies sur la base de la COG de la caisse.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 23 -->
 
 ### Dépenses pluriannuelles
 
@@ -683,7 +668,6 @@ Totaux 4 365 695 818 0 0 0
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -723,7 +707,6 @@ Enfin, la LFRSS pour 2023, publiée le 14 avril 2023, prévoit notamment un déc
 La SNCF comptait environ 400 000 agents pour 316 000 pensionnés en 1947 alors que la CPRPSNCF ne compte plus que 114 937 cotisants pour 234 900 pensionnés en 2022, année pour laquelle le ratio démographique cotisant/retraité s’établissait à environ 0,57 (pondéré des pensions de réversion).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 25 -->
 
 ##### Financement de la CPRPSNCF
 
@@ -797,7 +780,6 @@ En millions d’euros.
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLF 2024 -->
 
 #### ACTION (20,3 %)
 
@@ -854,7 +836,6 @@ Enfin, la LFRSS pour 2023, publiée le 14 avril 2023, prévoit notamment la ferm
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 27 -->
 
 <!-- tableau id=p027-t230 pages=27 -->
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
@@ -912,7 +893,6 @@ L’État subventionne, par ailleurs, d’autres dispositifs de retraite spécif
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -943,7 +923,6 @@ L’Énim est doté d’un budget d’environ 1,6 milliard d’euros, dont près
 ##### Dans le cadre de traitements de masse et de coûts obligatoires, l’optimisation reste le principal objectif vis-à-vis des bénéficiaires et cotisants, tout en garantissant la sécurité comptable des opérations et un raccourcissement
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Régimes de retraite et de sécurité sociale des marins Présentation stratégique Programme n° 197 31 -->
 
 des délais de paiement et de remboursement. L’adaptation des outils et des procédures suivies, ainsi que la sensibilisation et la qualification des personnels, sont les principaux leviers qu’il est possible d’actionner pour atteindre ces objectifs.
 
@@ -960,7 +939,6 @@ Depuis 2012, l’Énim s’est engagé dans la maîtrise de la qualité des pres
 ##### INDICATEUR 1.3 : Taux de recouvrement « global »
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -997,7 +975,6 @@ Précisions méthodologiques
 Source des données : ENIM
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Régimes de retraite et de sécurité sociale des marins Programme n° 197 33 -->
 
 Mode de calcul :
 
@@ -1044,7 +1021,6 @@ La clé de répartition entre les branches vieillesse et maladie étant quasimen
 Le montant annuel total constaté est issu des données comptables.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1094,7 +1070,6 @@ Eu égard au volume modeste des cotisations COM (entre 5 et 6M € par an), une
 [^72]: 72 % 76 % 91 % 90 % 92 % 84 %
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Régimes de retraite et de sécurité sociale des marins Programme n° 197 35 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1123,7 +1098,6 @@ Eu égard au volume modeste des cotisations COM (entre 5 et 6M € par an), une
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p036-t227 pages=36 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1164,7 +1138,6 @@ Eu égard au volume modeste des cotisations COM (entre 5 et 6M € par an), une
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 37 -->
 
 ## Justification au premier euro
 
@@ -1180,7 +1153,6 @@ Eu égard au volume modeste des cotisations COM (entre 5 et 6M € par an), une
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1214,7 +1186,6 @@ Eu égard au volume modeste des cotisations COM (entre 5 et 6M € par an), une
 L’ensemble des crédits du P197 en AE et en CP sont transférés en gestion à l’opérateur ENIM, unique opérateur du programme. Ce schéma de consommation des crédits du programme ne permet pas de créer au 31/12/N de restes-à-payer sur les exercices suivants.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 39 -->
 
 ### Justification par action
 
@@ -1249,7 +1220,6 @@ En projection, l’ENIM devrait verser en 2023, 103 577 pensions de retraite po
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1288,7 +1258,6 @@ Concernant les nouvelles pensions de droit direct sur la période 2024-2027, la 
 Pour les pensions spéciales, après les effets de la réforme des retraites via un report de l’âge de départ à partir de 2011, la tendance est une décroissance d’ici 2023. Comme mentionné supra, ces tendances pourraient être remises en cause par l’impact de la réforme des retraites.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 41 -->
 
 <!-- tableau id=p041-t128 pages=41 -->
 - **Titre** : Projection des effectifs des concessions de pension (ayant un paiement mensuel dans l’année)
@@ -1341,7 +1310,6 @@ L’action sanitaire et sociale se traduit par des aides individuelles et des ai
 - Vers les personnes âgées (part majoritaire des aides versées) par le biais de l’aide au maintien à domicile (aides ménagères, aide à l’amélioration de l’habitat, lutte contre la précarité énergétique). Une part prépondérante de ces aides est consacrée aux aides ménagères.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLF 2024 -->
 
 - Des aides financières individuelles aux marins et à leurs familles du fait des spécificités des métiers de la mer et particulièrement ceux de la pêche, marqués par une fréquence relativement élevée des accidents du travail. L’Énim sert à leur famille des secours ordinaires ou d’urgence, des secours pour frais d’obsèques ou des aides pour fourniture d’appareillage ou assistance ménagère, entre autres.
 
@@ -1350,7 +1318,6 @@ L’action sanitaire et sociale se traduit par des aides individuelles et des ai
 Le budget de l’action sanitaire et sociale de l’Énim a fait l’objet d’une attention particulière dans le cadre de la définition de la COG 2022-2026. Le budget de l’action sanitaire et sociale de l’Énim s’élèvera à 5,1 M€ en 2024.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 43 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1385,7 +1352,6 @@ Le montant de la SCSP augmente par rapport à 2023. Par contre les transferts en
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p044-t140 pages=44 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1405,7 +1371,6 @@ Le montant de la SCSP augmente par rapport à 2023. Par contre les transferts en
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Régimes de retraite et de sécurité sociale des marins Opérateurs Programme n° 197 45 -->
 
 ## Opérateurs
 
@@ -1432,7 +1397,6 @@ En dépenses, la branche « vieillesse » représente environ 2/3 du total des
 Il convient d’insister sur le rôle de plus en plus important d’information et de conseil vis-à-vis des affiliés, part non négligeable de l’activité au département des politiques sociales maritimes de retraite.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Opérateurs PLF 2024 -->
 
 La maîtrise des dépenses de gestion est un objectif prioritaire pour l’ENIM, dont les dépenses de fonctionnement sont encadrées par une Convention d’Objectifs et de Gestion. La COG 2022-2026 a été signée le 8 février 2022.
 
@@ -1483,7 +1447,6 @@ L’ÉNIM étant un régime déséquilibré démographiquement, le régime de re
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1514,7 +1477,6 @@ A partir du 1er janvier 2024, le programme 195 financera également les régime
 ##### INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Régimes de retraite des mines, de la SEITA et divers Programme n° 195 49 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1564,7 +1526,6 @@ Pour la CANSSM, les cibles sont définies sur la base de la COG de la caisse.
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -1611,7 +1572,6 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 - à long terme, elles peuvent faire l’objet de remises gracieuses ou d’admissions en non-valeur, inscrites comme charges au budget du régime, ce qui, mécaniquement, accroît également le besoin de subvention.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Régimes de retraite des mines, de la SEITA et divers Programme n° 195 51 -->
 
 Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés ou ne disposant que de très peu de cotisants actifs, l’optimisation du taux de recouvrement des cotisations ne constitue pas un enjeu aussi fort que pour d’autres régimes. En revanche, dès lors que ces régimes ont pour activité principale de verser des prestations et que cette activité est potentiellement génératrice d’indus et de trop versés aux assurés, il importe de mesurer l’efficience du régime dans la récupération des sommes qui auraient pu, pour diverses raisons, être liquidées et versées à tort.
 
@@ -1643,7 +1603,6 @@ Pour la SEITA, la provision est constitué selon la méthode suivante : créanc
 Les cibles sont définies sur la base de la COG de la caisse.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1692,7 +1651,6 @@ Les cibles sont définies sur la base de la COG de la caisse.
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Régimes de retraite des mines, de la SEITA et divers Programme n° 195 53 -->
 
 <!-- tableau id=p053-t227 pages=53 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1728,7 +1686,6 @@ Les cibles sont définies sur la base de la COG de la caisse.
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1765,7 +1722,6 @@ A partir du 1er janvier 2024, le programme 195 intégrera deux nouveaux régime
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 55 -->
 
 ### Dépenses pluriannuelles
 
@@ -1801,7 +1757,6 @@ Totaux 1 075 655 467 0 0 0
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1837,7 +1792,6 @@ Avec les hypothèses arrêtées au 31 décembre 2021 et toutes choses égales pa
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 57 -->
 
 #### ACTION (12,0 %)
 
@@ -1880,7 +1834,6 @@ La valeur du « besoin de financement cumulé et actualisé » à l’horizon 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLF 2024 -->
 
 La gestion de la CRRFOM (Caisse des retraites des régies ferroviaires d’outre-mer) a été confiée à la Caisse des dépôts et consignations par convention signée le 29 septembre 1993 entre d’une part, l’État, représenté par le ministre du budget et, d’autre part, la Caisse des dépôts et consignations. Une nouvelle convention renégociée a été signée le 31 juillet 2006. Elle a pour objet de définir les conditions dans lesquelles la Caisse des dépôts accepte de procéder, au nom de l’État, à la gestion du régime des retraites de la CRRFOM. Cette convention est reconduite au 1er janvier de chaque année par tacite reconduction, sauf dénonciation ou demande de modification par l’une des deux parties.
 
@@ -1920,7 +1873,6 @@ En 2022, la CRPCF comptait 439 pensionnés pour 347 cotisants (contre 450 et 34
 Le régime est financé par trois types de recettes : 1) Les cotisations salariales et patronales, calculées sur le salaire brut mensuel soumis à cotisations, des salariés en contrat à durée indéterminée au sein de la CF. Le reversement de ces cotisations est fait mensuellement par la Comédie française en faveur de la CRCF ; 2) La subvention de fonctionnement notifiée jusqu’à présent par le Ministère de la Culture. Pour l’année 2022, le montant inscrit s’élevait à hauteur de 3 659 303 €. Cette prévision a été augmentée d’1 M€ pour donner suite au versement complémentaire notifié par les tutelles en fin d’année. Ce versement exceptionnel a permis de présenter une gestion excédentaire. La subvention représente 67 % des produits de l’année, là où initialement elle était évaluée à 62 % ; 3) Un droit spécial provenant du « droit sur places vendues »   versé par la CF en faveur de la CRPCF. Celui-ci correspond à une part de 0.2 % du tarif d’une place au tarif orchestre multiplié par le nombre total de places vendues durant la saison précédente. En 2022, 46 858 € ont été recouvrés à ce titre contre 14 698 € en 2021. Ce montant est en hausse mais ne retrouve pas son niveau d’avant la crise sanitaire.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 59 -->
 
 <!-- tableau id=p059-t263 pages=59 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1960,7 +1912,6 @@ Le régime est financé par trois types de recettes :
 2) La subvention de fonctionnement, instituée par l’article 5 de la loi du 14 janvier 1939, et variant selon les besoins du régime et l’état de sa trésorerie afin de garantir le maintien de son équilibre financier. En 2022, le montant de la subvention de l’État au régime s’élevait à 13,83 M€. Les versements complémentaires ont porté à 19,6 M€ la subvention de fonctionnement en 2022 (soit une progression de 30 % par rapport à 2021) ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLF 2024 -->
 
 3) Un droit spécial provenant du « droit sur places vendues »   correspondant à la perception d’un droit sur les places occupées à l’Opéra national de Paris. Son montant est égal à 1,271 % des produits de billetterie, ce qui représente, en 2022, un montant de 836 755 € soit une augmentation de 104 % par rapport à 2021. Cette évolution s’explique par la réouverture des théâtres et par le succès de l’offre artistique de l’Opéra national de Paris. Ce chiffre inclut les rachats de cotisations.
 
@@ -1998,7 +1949,6 @@ A ce titre, un certain nombre d’avantages de pension est toujours versé à d�
 1er janvier 1976. Ce même arrêté a prévu que ces prestations seraient liquidées et payées par l’association pour la prévoyance collective (APC). Une convention établie entre l’État et l’APC a fixé les tâches confiées à l’APC pour le compte de l’État, ainsi que les conditions financières de la gestion. Au cours du 1er trimestre 2022, 34 allocataires bénéficiaient de ce dispositif. La prévision de dépenses pour 2023 est estimée à 60 000 €.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 61 -->
 
 <!-- tableau id=p061-t175 pages=61 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -87,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Relations avec les collectivités territoriales
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -110,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 L’État poursuit, à travers son effort financier en faveur des collectivités territoriales, trois objectifs principaux : 1 – attribuer des ressources aux collectivités territoriales au moyen de critères objectifs et rationnels, tout en renforçant la péréquation, en œuvrant pour une intercommunalité plus intégrée et des dotations de péréquation plus efficaces. Le renforcement de la péréquation est réalisé par l’augmentation des dotations créées à cet effet au sein de la DGF (+228 M€ en 2015) et par la montée en puissance des dispositifs de péréquation des ressources fiscales spécifiques à chaque catégorie de collectivités. Les moyens consacrés sont retracés dans l’annexe « Objectifs et indicateurs de résultats des prélèvements sur recettes » au présent projet annuel de performances. 2 - accompagner l’investissement local, notamment en milieu rural, dans une logique de projet et d’effet de levier : les indicateurs retenus mesurent la capacité de l’État à soutenir durablement les projets des collectivités territoriales, en évitant le saupoudrage. 3 - compenser les charges qui leur sont transférées dans le cadre de la décentralisation ou les pertes de produit fiscal induites par des réformes des impôts locaux. Pour les dotations de compensation des compétences transférées, l’État ne peut avoir d’autre objectif que le respect des engagements imposés par les textes constitutionnel et législatifs. Les deux programmes de la mission « Relations avec les collectivités territoriales » représentent 2,73 milliards d’euros d’autorisations d’engagement dans le projet de loi de finances pour 2015, soit environ 3 % des transferts financiers de l’État aux collectivités territoriales (101,2 Md€ en 2014). En 2015, dans un contexte de diminution de 3,67 Md€ des concours financiers de l’État aux collectivités territoriales, le Gouvernement a fait le choix de stabiliser les crédits de la mission « Relations avec les collectivités territoriales » par rapport à 2014. En effet, ces crédits sont tout particulièrement fléchés vers le soutien à l’investissement public local et la compensation des transferts de compétences aux collectivités territoriales. Des mesures de simplification sont par ailleurs introduites en 2015 dans l’architecture de la mission « Relations avec les collectivités territoriales ». Le programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements », issu de la fusion des anciens programme 119 « Concours financiers aux communes et groupements de communes », 120 « Concours financiers aux départements » et 121 « Concours financiers aux régions », est en effet désormais le programme unique regroupant, à l’échelle de la mission « Relations avec les collectivités territoriales », l’ensemble des subventions d’investissement de l’État aux collectivités territoriales, ainsi que les compensations de transferts de compétence versées par l’État aux collectivités territoriales et à leurs groupements. Le programme 122 « Concours spécifiques et administration » regroupe des subventions spécifiques de l’État aux collectivités territoriales (subventions exceptionnelles, dotations destinées aux collectivités d’outre-mer).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Relations avec les collectivités territoriales 9 -->
 
 <!-- tableau id=p009-t153 pages=9 -->
 - **Titre** : ÉVOLUTION DES CRÉDITS POUR 2015-2017
@@ -155,7 +151,6 @@ L’objectif de péréquation des ressources financières des collectivités loc
 - Les volumes financiers relatifs consacrés à la péréquation verticale : il se décline en trois sous-indicateurs, chacun affecté à un niveau de collectivités (communes et EPCI, départements, régions) ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 - Les volumes financiers relatifs consacrés à la péréquation horizontale : cet indicateur se compose également de trois sous-indicateurs, chacun d’entre eux correspondant à un niveau de collectivités.
 
@@ -196,7 +191,6 @@ Précisions méthodologiques
 Source des données : cet indicateur est renseigné annuellement par la DGCL. Mode de calcul : le sous-indicateur relatif à la péréquation horizontale communale correspond au rapport entre la somme des montants versés au titre du FSRIF et du FPIC et la somme des potentiels financiers agrégés de l’ensemble des communes et établissements publics de coopération intercommunale. La progression de cet indicateur s’explique par la montée en puissance du FPIC (150 M€ en 2012, 360 M€ en 2013, 570 M€ en 2014, 780 M€ prévus en 2015) et dans une moindre mesure du FSRIF (210 M€ en 2012, 230 M€ en 2013, 250 M€ en 2014, 270 M€ prévus en 2015), dans un contexte de diminution de la DGF à partir de 2014.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Relations avec les collectivités territoriales 11 -->
 
 Le sous-indicateur relatif à la péréquation horizontale départementale correspond au rapport entre le montant versé au titre de Fonds de péréquation des droits de mutation à titre onéreux (DMTO) et, du fonds de péréquation de la cotisation de la valeur ajoutée (CVAE) perçue par les départements depuis 2013 et du fonds de solidarité des départements de la région d’Ile-de-France (FSDRIF) à compter de 2014 et la somme des potentiels financiers des départements. La détérioration de l’indicateur entre 2012 et 2014 est liée à la baisse des DMTO perçus par les départements en 2012, qui est consécutive au ralentissement du marché immobilier. Ce sous-indicateur indicateur prend en compte les reversements au titre de ces deux fonds, et non les prélèvements. L’introduction d’un sous-indicateur relatif à la péréquation horizontale régionale s’explique par la création en LFI 2013 d’un fonds national de péréquation des ressources des régions et de la collectivité territoriale de Corse. Dans la mesure où il n’est pas calculé de potentiel financier pour les régions, ce sous-indicateur est calculé par rapport aux ressources post taxe professionnelle des régions (CVAE, IFER, FNGIR), qui constituent l’assiette du fonds.
 
@@ -205,7 +199,6 @@ Le sous-indicateur relatif à la péréquation horizontale départementale corre
 La trajectoire 2015-2017 de cet indicateur traduit les objectifs de montée en puissance des volumes financiers consacrés à la péréquation horizontale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -230,7 +223,6 @@ La trajectoire 2015-2017 de cet indicateur traduit les objectifs de montée en p
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2015 RÉCAPITULATION DES CRÉDITS Mission Relations avec les collectivités territoriales 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -253,7 +245,6 @@ La trajectoire 2015-2017 de cet indicateur traduit les objectifs de montée en p
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 119 -->
 
 # Concours financiers aux collectivités territoriales et à leurs groupements
 
@@ -271,7 +262,6 @@ La trajectoire 2015-2017 de cet indicateur traduit les objectifs de montée en p
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -290,7 +280,6 @@ A compter de 2015, le programme 119 « Concours financiers aux collectivités te
 ### INDICATEUR 1.2 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -332,7 +321,6 @@ La prévision actualisée de l'indicateur 1.1 table sur une amélioration de l'i
 Précisions méthodologiques Sources des données : préfectures.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Explications sur la construction de l’indicateur : l’indicateur représente le délai moyen écoulé entre l’année d’attribution de la subvention et l’année de clôture correspondant au versement du solde du paiement. Les articles R.2334-28 et R.2334-29 du code général des collectivités territoriales prévoient que le bénéficiaire d’une subvention dispose d’un délai de deux ans pour commencer l’opération à compter de la notification de la subvention pour des opérations pouvant être réalisées à brève échéance (le préfet peut cependant fixer un délai inférieur) et d’un délai de quatre ans à compter de la déclaration de commencement des travaux pour réaliser l’opération. L’objectif de limiter la durée des opérations à 24 mois nécessite un effort important des services préfectoraux pour contenir la réalisation des opérations dans ce délai.
 
@@ -341,7 +329,6 @@ Explications sur la construction de l’indicateur : l’indicateur représente 
 Les prévisions 2014 et 2015 et la cible 2017 de l'indicateur 1.2 sont stables par rapport aux années précédentes.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -376,7 +363,6 @@ Les prévisions 2014 et 2015 et la cible 2017 de l'indicateur 1.2 sont stables p
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -409,7 +395,6 @@ Les prévisions 2014 et 2015 et la cible 2017 de l'indicateur 1.2 sont stables p
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -422,7 +407,6 @@ Les prévisions 2014 et 2015 et la cible 2017 de l'indicateur 1.2 sont stables p
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### DÉPENSES FISCALES1
 
@@ -447,7 +431,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -482,7 +465,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 A compter de 2015, le programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements » regroupe les anciens programmes 119 « Concours financiers aux communes et groupements de communes », 120 « Concours financiers aux départements », 121 « Concours financiers aux régions », ainsi que l’ancienne action 3 « Dotation générale de décentralisation » du programme 122 « Concours spécifiques et administration ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p024-t170 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -517,7 +499,6 @@ A compter de 2015, le programme 119 « Concours financiers aux collectivités te
 La majeure partie des crédits du programme 119 se compose de crédits faisant l’objet d’une exécution équivalente en autorisations d’engagement (AE) et en crédits de paiement (CP) sur l’exercice : différents concours de la DGD, DGE des départements, dotation Régisseurs de police municipale, dotation Titres sécurisés. Deux dotations du programme 119, la DETR et la DPV (dotation politique de la ville qui se substitue en 2015 à la dotation de développement urbain), font l’objet d’une consommation différenciée en AE et en CP : les AE sont notifiées lors de l’octroi de la subvention, tandis que les crédits de paiement ne sont mandatés que lorsque les travaux ont été achevés.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -549,7 +530,6 @@ L'action n°01 « Soutien aux projets des communes et groupements de communes »
 L’article 179 de la loi de finances initiale (LFI) pour 2011 a organisé la fusion de la DGE des communes et de la DDR en une dotation unique, intitulée dotation d’équipement des territoires ruraux (DETR). La DETR vise à subventionner les dépenses d’équipement des communes et groupements de communes situés essentiellement en milieu rural. Les critères retenus sont fondés sur la population et la richesse fiscale des communes et EPCI, déjà en vigueur dans l’un ou l’autre des deux dispositifs fusionnés. La première année de mise en œuvre de la DETR en 2011 ayant posé certaines difficultés du fait d’une soudaine perte d’éligibilité de communes et d’EPCI consécutive à la modification des critères, une modification a minima, pour une période transitoire, du régime initial d’éligibilité était devenue souhaitable. L’article 32 de la loi de finances rectificative pour 2011 a ainsi élargi, pour la fin de l’année 2011 et pour l’année 2012, l’éligibilité à la DETR des communes et EPCI éligibles en 2010 à la DGE des communes ou à la DDR et perdant cette éligibilité en 2011 au titre de la DETR. Il a également introduit une modification pérenne des règles d’éligibilité des EPCI à la dotation, en prévoyant que tous les EPCI peuvent présenter des projets au titre de la DETR, à l’exception des plus grands d’entre eux, dont le caractère rural n’est pas avéré. L’article 141 de la loi de finances initiale pour 2012 a pérennisé, au-delà de 2012, l’éligibilité des EPCI éligibles en 2010 à la DGE des communes ou à la DDR, ainsi que celle des syndicats mixtes créés en application de l’article L.5711-1 (syndicats composés uniquement de communes et d’EPCI) et des syndicats de communes créés en application de l’article L.5212-1 du CGCT dont la population n’excède pas 60 000 habitants. L’instauration d’une dotation unique, sur le modèle de la commission d’élus de la DGE des communes, a eu comme conséquence d’en faciliter la gestion administrative et budgétaire. La gestion des deux dotations faisait intervenir deux commissions d’élus distinctes dont les compétences et le calendrier de réunion différaient, ce qui pouvait ralentir le processus d’attribution des subventions. Elle continue de garantir, par ailleurs, une bonne adaptation des attributions aux besoins exprimés localement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### Dotation “ régisseurs de police municipale” (0,5 M€ en AE=CP)
 
@@ -564,7 +544,6 @@ La dotation forfaitaire relative à la délivrance des titres sécurisés a pour
 Le projet de loi de finances pour 2015 crée une dotation politique de la ville (DPV) en substitution de la dotation de développement urbain (DDU). La DDU avait été créée par l’article 172 de la loi de finances pour 2009 et constituée de crédits faisant l’objet d’une contractualisation entre les communes éligibles ou l’EPCI à fiscalité propre dont elles sont membres (s’il est doté de la compétence politique de la ville) et le représentant de l’État dans le département. La nouvelle DPV comprend deux enveloppes telles que précisées infra. La première enveloppe, d’un montant de 75 M€, est répartie entre les 120 premières communes de métropole classées en fonction d’un indice synthétique de ressources et de charges prenant en compte le potentiel financier par habitant (pour 45 %), la proportion d’allocataires des APL dans la commune (pour 45 %), ainsi que le revenu par habitant (pour 10 %). Ces communes doivent en outre compter plus de 20 % de leur population en zone urbaine sensible (ZUS) ou en zone franche urbaine (ZFU), et faire l’objet, au 1er janvier de l’année de la répartition, d’au moins une convention pluriannuelle avec l’Agence nationale pour la rénovation urbaine (ANRU). L’attribution au titre de cette première enveloppe est plafonnée à 5 M€ par commune. La seconde enveloppe, d’un montant de 25 M€, est répartie entre les soixante premières communes classées selon le même indice synthétique que celui qui est utilisé pour la répartition de la première enveloppe, afin d’assurer un soutien renforcé aux communes connaissant les difficultés les plus importantes. L’attribution au titre de cette seconde enveloppe est plafonnée à 1 M€ par commune. Enfin, conformément à l’article 75 de la loi de programmation pour le développement économique de l’outre-mer, les communes des quatre départements d’outre-mer de plus de 5 000 habitants, faisant l’objet d’au moins une convention pluriannuelle avec l’ANRU au 1er janvier de l’année de la répartition, sont elles aussi éligibles à cette dotation. La quote-part dont elles bénéficient, est calculée sur la base d’un ratio de population majoré de 33 %.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 ### ACTION n° 02 Dotation générale de décentralisation des communes
 
@@ -590,7 +569,6 @@ Le projet de loi de finances pour 2015 crée une dotation politique de la ville 
 L’action n°02 « Dotation générale de décentralisation des communes » du programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements » regroupe l’allocation de dotation générale de décentralisation (DGD) attribuée aux communes et à leurs groupements afin d’assurer la compensation financière des charges qui leur sont transférées. Il convient de rappeler que cinq cas distincts ouvrent droit à une compensation financière : - les transferts de compétences : la ressource est équivalente aux dépenses consacrées, à la date du transfert, par l’État, au titre des compétences transférées (le montant de la compensation définitive est fixé par arrêté conjoint du ministre chargé de l’intérieur et du ministre en charge du budget, après avis de la commission consultative sur l’évaluation des charges) ; - les créations de compétences au sens de l’article 72-2 de la Constitution (la nature et le montant de la ressource nécessaire sont déterminés par la loi) ; - les extensions de compétences au sens de l’article 72-2 de la Constitution (la nature et le montant de la ressource nécessaire sont également déterminés par la loi) ; - la modification, par voie réglementaire, des règles relatives à l’exercice des compétences transférées, entraînant une charge nouvelle incombant aux collectivités territoriales, en application de l’article L. 1614-2 du CGCT ; - les pertes de produit fiscal résultant, le cas échéant, de la modification, postérieurement à la date de transfert des impôts aux collectivités territoriales concernées et du fait de l’État, de l’assiette ou des taux de ces impôts. Ainsi, pour les communes, les transferts de compétences ont été compensés dans les domaines suivants : - au titre de l’élaboration des documents d’urbanisme (23,3 M€) : les crédits du concours particulier sont répartis entre les communes et les groupements de communes qui réalisent des documents d’urbanisme (schémas de cohérence territoriale et schémas de secteurs ; plans locaux d’urbanisme ; cartes communales). La compensation financière de l’État vise à couvrir les dépenses nouvelles entraînées par les études et par l’établissement des documents d’urbanisme. L'article 111 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 a fusionné les deux concours particuliers au sein de la DGD versée aux communes et à leurs groupements au titre de leur compétence en matière d’urbanisme (DGD relative à l’élaboration et à la mise en œuvre des documents d’urbanisme, dite DGD « Doc Urba », et DGD pour la compensation des charges résultant des contrats d’assurance contre les risques contentieux liés à la délivrance des autorisations d’utilisation du sol, dite DGD « ASPC ») afin d’en simplifier les modalités de répartition et d’optimiser l’utilisation de ces crédits pour soutenir les collectivités dans la rénovation et la modernisation de leurs documents d’urbanisme. Le concours DGD ASPC a donc disparu en tant que tel depuis le 1er janvier 2013 ; - au titre du financement des services communaux d’hygiène et de santé (90,6 M€) : les communes qui assurent cette compétence reçoivent une compensation financière ; - au titre de l’entretien de la voirie nationale de la ville de Paris (15,4 M€) ; - au titre des transferts des monuments historiques (0,6 M€) ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 -au titre du transfert de compétence prévu à l’article L.631-7-1 du CCH (0,5 M€). La DGD est stabilisée en valeur depuis 2009 (article 30 de la LFI 2012). ACTION n° 03 Soutien aux projets des départements
 
@@ -625,7 +603,6 @@ L'action 03 « Soutien aux projets des départements » est issue de l’intégr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 <!-- tableau id=p029-t149 pages=29 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -661,7 +638,6 @@ L’action n°04 « Dotation générale de décentralisation des départements �
 L’action n°05 « Dotation générale de décentralisation des régions » est issue du transfert de l’action 02 « Dotation générale de décentralisation » du programme 121  « Concours financiers aux régions »  vers le programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements ». Elle regroupe l’allocation de dotation générale de décentralisation (DGD) attribuée aux régions, visant à assurer la compensation financière des charges qui leur sont transférées.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Dans le cadre de la réforme des concours financiers initiée en 2004, la DGD des régions a fait l’objet d’un transfert financier conséquent vers la DGF : 95 % des crédits de la DGD 2003 ont été intégrés dans la DGF 2004 (la DGF des régions étant créée à cette occasion), les 5 % restant permettent, d’une part, de compenser de nouveaux transferts (lycées à sections binationales ou internationales, les monuments historiques, etc.) et, d’autre part, de procéder à des ajustements, notamment pour les services régionaux de voyageurs (SRV). Elle comprend notamment : - la DGD Corse qui correspond à une partie de la compensation des charges résultant des transferts de compétences inscrits dans la loi n° 2002-92 du 22 janvier 2002 relative à la Corse (276,903 M€ en 2015) ; - la DGD versée au STIF en compensation du transfert des charges exposées au titre des transports scolaires en Île-de-France, par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales (126,592 M€ en 2015) et des transferts des services participant à l’exercice des compétences transférées au STIF par la loi du 13 août 2004 précitée, dont le montant définitif s’élève à 1,51 M€ en 2015 ; - la prise en compte, pour les seules régions d’Outre-mer, de la compensation des transferts de compétences aux régions prévues par la loi précitée du 13 août 2004 et la loi n° 2009-1291 du 26 octobre 2009 relative au transfert des parcs de l’équipement. En effet, la régionalisation en 2006 de l’assiette de TICPE, préalable à la modulation de cette taxe par les régions en 2007, ne permet plus d’attribuer une part de TICPE aux régions d’Outre-mer puisque celles-ci ne reçoivent pas de TICPE sur leur territoire (soit 194,571 M€ en 2015). Au PLF 2015, le montant est diminué à hauteur de 9 578 € afin d’ajuster la compensation des charges nouvelles résultant d’une réforme règlementaire affectant les formations sanitaires (infirmier anesthésiste). La DGD est stabilisée en valeur depuis 2009 (article 30 de la LFI 2012). Au PLF 2015, au-delà des mouvements spécifiques aux régions d’outre-mer précités, la DGD de droit commun des régions est majorée de 62,64 M€ au titre de la compensation aux régions des charges résultant du décret n° 2012-70 du 20 janvier 2012 relatif aux gares de voyageurs et autres infrastructures de services du réseau ferroviaire. ACTION n° 06 Dotation générale de décentralisation concours particuliers
 
@@ -687,7 +663,6 @@ Dans le cadre de la réforme des concours financiers initiée en 2004, la DGD de
 L’action n°06 « Dotation générale de décentralisation concours particuliers » est issue du transfert de l’action 03 « Dotation générale de décentralisation » du programme 122  « Aides exceptionnelles aux collectivités territoriales » vers le programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements ». Cette action regroupe les crédits de la dotation générale de décentralisation (DGD) attribués, dans le cadre de concours particuliers, indistinctement aux communes, départements, régions ou groupements de collectivités territoriales.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 ### DGD - Le concours particulier en faveur des autorités compétentes pour l’organisation des transports urbains (87,9 M€ en AE = CP)
 
@@ -710,12 +685,10 @@ Depuis 2008, ce concours est doté de 80,42 M€ en raison de l’absence d’in
 Ce concours a été créé en 2012 afin de compenser le transfert des voies d’eau (en vertu de l’article 32 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales et des articles L.3113-1 à L.3113-4 du code général de la propriété des personnes publiques) et des services ou parties de services en charge des portions du domaine public fluvial transférées aux communes et à leurs groupements, qui ne peuvent se voir compenser ces charges sous forme de fractions de fiscalité (TICPE) à l’instar des régions ou des départements. La création de ce concours a été rendue possible par l’article 81 de la loi de finances rectificative pour 2011.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 En PLF 2015, ce concours est abondé de 758 132 € au titre du transfert du domaine public du fleuve du port de Saint-Laurent-du-Maroni à la communauté de communes de l’Ouest guyanais et de la Sèvre niortaise à l’Institut interdépartemental du bassin de la Sèvre niortaise.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 122 -->
 
 # Concours spécifiques et administration
 
@@ -734,7 +707,6 @@ En PLF 2015, ce concours est abondé de 758 132 € au titre du transfert du dom
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours spécifiques et administration Programme n° 122 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -747,7 +719,6 @@ En PLF 2015, ce concours est abondé de 758 132 € au titre du transfert du dom
 Le programme 122 « Concours spécifiques et administration » regroupe l’ensemble des concours financiers spécifiques gérés par le ministère de l’intérieur et attribués aux collectivités territoriales, ainsi que les moyens attribués à la direction générale des collectivités territoriales pour la mise en œuvre des deux programmes de la mission (élaboration et suivi du cadre normatif des collectivités territoriales). L’action « Aides exceptionnelles aux collectivités territoriales » comprend notamment les subventions destinées à soutenir les collectivités en difficultés financières graves à la suite de circonstances anormales. L’action « Administration des relations avec les collectivités territoriales » retrace les coûts de fonctionnement courant, d’informatique et d’immobilier de la direction générale des collectivités locales. L’action « Dotations Outre-mer » reprend les dotations initialement inscrites sur le programme 123 « Conditions de vie Outre-mer » et transférées, depuis le 1er janvier 2009, sur le programme 122 « Concours spécifiques et administration ». A compter de 2015, cette action comprend deux nouvelles sous-actions, la dotation globale de compensation (DGC) de Saint-Martin et la DGC de Saint-Barthélemy, qui faisaient, jusqu’en 2014, partie du programme 120 « Concours financiers aux départements ». Dans un souci de cohérence, l’action n° 3 « Dotation générale de décentralisation » présente jusqu’en 2014 sur le programme 122 est transférée, à compter de 2015, sur le programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements », qui héberge déjà les autres concours de la DGD de la mission « Relations avec les collectivités territoriales ». Au-delà des dotations versées de manière récurrente, l’État assume une mission d’aide aux collectivités confrontées à des circonstances exceptionnelles à l’instar des catastrophes naturelles. Ces aides, liées le plus souvent à la mise en œuvre de la solidarité nationale, sont susceptibles de bénéficier à tous les niveaux de collectivités ; elles sont donc rattachées à un programme transversal. Par ailleurs, le ministère de l’intérieur tend à améliorer sa réactivité et sa transparence dans ses relations avec les collectivités territoriales. Dans cette perspective, ce programme doit permettre de mesurer la capacité de la direction générale des collectivités locales (DGCL) à satisfaire les attentes des collectivités territoriales, notamment au regard de sa mission d’élaboration de la norme, de sa responsabilité en tant que gestionnaire de dotations ou plus généralement de diffusion de l’information. Cela se traduit par un investissement important depuis plusieurs années dans le système d’information et les applications métiers. Enfin, l’évaluation de la répartition des dotations, qui constitue l’une des missions fondamentales de la DGCL, est abordée dans l’annexe « Objectifs et indicateurs de résultat des prélèvements sur recettes » au présent projet annuel de performances. En effet, s’agissant exclusivement de la répartition des crédits des dotations constituées de prélèvements sur recettes, elle trouve naturellement sa place dans cette partie du projet annuel de performances qui est consacrée à l’analyse de l’effort de l’État en faveur des collectivités territoriales par le biais de ce vecteur financier.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 122 Concours spécifiques et administration 35 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -756,7 +727,6 @@ Le programme 122 « Concours spécifiques et administration » regroupe l’ense
 ### INDICATEUR 1.1 Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours spécifiques et administration Programme n° 122 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -787,7 +757,6 @@ Il est à noter que la définition de l’indicateur a été affinée à partir 
 L'objectif de six mois, qui a été fixé par le secrétariat général du Gouvernement, est calculé depuis 2012 à partir des délais de parution des seuls décrets d'application des lois. Cet indicateur a connu une forte amélioration entre 2012 (13,95 mois) et 2013 (8,5 mois). L'objectif de six mois devrait être atteint à compter de 2014.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 122 Concours spécifiques et administration 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -816,7 +785,6 @@ L'objectif de six mois, qui a été fixé par le secrétariat général du Gouve
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -843,7 +811,6 @@ L'objectif de six mois, qui a été fixé par le secrétariat général du Gouve
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 122 Concours spécifiques et administration 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -863,7 +830,6 @@ L'objectif de six mois, qui a été fixé par le secrétariat général du Gouve
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -893,7 +859,6 @@ L'objectif de six mois, qui a été fixé par le secrétariat général du Gouve
 A compter de 2015, l’action n° 3 « Dotation générale de décentralisation », présente jusqu’en 2014 sur le programme 122, est transférée sur le programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements », qui héberge déjà les autres concours de la DGD de la mission. Par ailleurs, deux nouvelles sous-actions, la dotation globale de compensation (DGC) de Saint-Martin et la DGC de Saint-Barthélemy, qui faisaient, jusqu’en 2014, partie du programme 120 « Concours financiers aux départements » rejoignent le programme 122, et notamment l’action n° 4 « Dotations Outre-mer ».
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 41 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -960,7 +925,6 @@ Les crédits du programme se composent :
 - de subventions exceptionnelles et de crédits d’investissement de la direction générale des collectivités locales (DGCL), qui appellent fonctionnellement une couverture pluriannuelle des engagements en CP. Cette couverture pluriannuelle porte, pour une part significative, sur les subventions pour travaux divers d’intérêt local et les indemnisations des dégâts causés par les calamités publiques. Les CP ouverts au titre d’une année sont déterminés par un échéancier pluriannuel en fonction des besoins estimés, mais ces besoins sont susceptibles d’évoluer en fonction de l’avancée des projets conduits par les collectivités territoriales ou des indemnisations consécutives à un évènement naturel exceptionnel. L’estimation des restes à payer au 31/12/2014 comprend les crédits ouverts au cours des années antérieures non couverts par des paiements.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Les résultats du présent échéancier sont ainsi structurellement modifiés a posteriori du PLF, en fonction :
 
@@ -969,7 +933,6 @@ Les résultats du présent échéancier sont ainsi structurellement modifiés a 
 - des crédits ouverts en gestion pour les indemnisations des dégâts causés par des calamités publiques. L’échéancier des CP à couvrir porte, pour les CP demandés sur les AE antérieures à 2015, des montants de crédits relatifs à la procédure de solidarité nationale.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1012,7 +975,6 @@ L’action 01 du programme “ Concours spécifiques et administration ” porte
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p044-t149 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1041,7 +1003,6 @@ Les crédits de titre 3 de l’action “ Administration des relations avec les 
 La DGCL dispose de plusieurs outils informatiques structurants destinés à l’amélioration et la simplification des relations avec les collectivités locales, notamment le programme ACTES (réglementaire et budgétaire), COLBERT, ASPIC/BANATIC, E-CCEN, ORIP2. Le budget prévisionnel reflète la montée en gamme de l’application ACTES-BUDGETAIRES-ODM qui se trouve inscrite dans la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles promulguée le 29 janvier
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 45 -->
 
 2014, et permet ainsi de faire face à deux échéances majeures : la dématérialisation obligatoire des budgets pour les métropoles dans un délai de 3 ans, soit à l’horizon 2017, et la dématérialisation obligatoire des budgets pour les collectivités de plus de 50 000 habitants dans un délai de 5 ans, c’est-à-dire pour 2019. ACTION n° 04 Dotations Outre-Mer
 
@@ -1075,14 +1036,12 @@ L’article 180 de la loi organique n° 99-209 du 19 mars 1999 prévoit que l’
 L’article 181-IV de la loi organique n° 99-209 du 19 mars 1999 prévoit que l’État verse annuellement aux provinces, hors contrat de développement, une dotation globale de construction et d’équipement des collèges (DGCEC). Elle évolue en fonction de la population scolarisée dans les collèges d’enseignement public (taux retenu pour 2015 : +0,1 %). 4) Dotation globale de compensation versée à la Polynésie française au titre des services et établissements publics transférés (1 002 451 € en AE = CP) Conformément à l’article 59 de la loi organique n° 2004-192 du 27 février 2004, la dotation est calculée pour chaque service transféré, après avis de la commission consultative d’évaluation des charges, sur la base des dépenses effectuées par l’État au cours du dernier exercice précédant le transfert de compétence. Cette dotation progresse suivant le taux d’évolution de la DGF. En l’absence d’évolution positive de la DGF entre 2014 et 2015, une évolution nulle a été appliquée et le montant inscrit en 2014 a été reconduit en 2015. Cette DGC, inscrite sur le programme 122, a été dotée au 1er janvier 2010 à hauteur de 325 319 € correspondant à la compensation du transfert des agents non titulaires, des frais de fonctionnement des services de l’inspection du travail et des personnels ayant quitté les services transférés à l’expiration de leur séjour. En 2012, le montant des crédits a été abondé de 507 118 € au titre du transfert des services de l’inspection du travail et des affaires maritimes. En 2013, la dotation a été majorée, à hauteur de 43 012 €, au titre de la poursuite du transfert du service des affaires maritimes.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### 5) Dotation globale de compensation versée à Saint-Martin (4 433 738 € en AE = CP)
 
 Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Martin visent à compenser, d’une part, des transferts de charges opérés par la loi organique n° 2007-223 du 21 février 2007 non couverts par des transferts d’impôts et, d’autre part, les charges résultant de la généralisation à compter du 1er janvier 2011 du revenu de solidarité active (RSA) prévue par l’ordonnance n° 2010-686 du 24 juin 2010. La DGC s’élève en 2015 à 4,4 M€. Elle ne supporte aucune majoration au PLF 2015. Pour Saint-Barthélemy, les transferts d’impôts étant supérieurs de 5 773 499 € au montant dû au titre des transferts de charges en vertu de la loi organique n° 2007-223 du 21 février 2007 et de la loi n° 2007-1824 du 25 décembre 2007 de finances rectificative pour 2007 modifiée par l’article 6 de la loi n° 2008-1443 de finances rectificative pour 2008, le montant de la DGC doit être négatif et donne lieu à un titre de perception du même montant, ainsi que l’a confirmé le Conseil constitutionnel dans sa décision n° 2014-386 QPC du 28 mars 2014 (collectivité de Saint-Barthélemy).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2015 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 47 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1113,7 +1072,6 @@ P216 Conduite et pilotage des politiques de l’intérieur
 Le schéma ci-dessus présente les déversements du programme 122 « Concours spécifique et administration ». Les déversements externes (impliquant deux programmes différents au sein du ministère de l’intérieur) et les déversements extérieurs (impliquant d’autres ministères) sont matérialisés par un trait épais. La flèche rouge épaisse « entrante » formalise ici le déversement dont bénéficie le programme 122. En effet, l’activité du programmes 216 « Conduite et pilotage des politiques de l’intérieur » de la mission AGTE contribue à l’action du programme 122.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours spécifiques et administration Programme n° 122 ANALYSE DES COÛTS PLF 2015 -->
 
 <!-- tableau id=p048-t157 pages=48 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1170,7 +1128,6 @@ L’action 3 « Dotation générale de décentralisation » présente au program
 Le programme 122 « Concours spécifiques et administration » bénéficie d’un déversement en provenance de l’action 1 « État-major et services centraux » du programme 216 « Conduite et pilotage des politiques de l’intérieur » relevant de la mission « Administration générale et territoriale de l’État ». Il s’agit des crédits de titre 2 consacrés aux  personnels de la direction générale des collectivités locales. Programme de politique publique, le programme 122 n’est à l’origine d’aucun déversement de crédits. Ainsi, le montant total des crédits du programme « Concours spécifiques et administration », après déversement, s’établit à 205,2 M€ en coût complet, contre un coût direct de 194,4 M€, soit un écart de 5,6% au PLF 2015, en hausse par rapport à celui du PLF 2014 (2,9%). Ceci s’explique par la sortie de l’action n° 3 du programme 122 « Dotation générale de décentralisation » de la comptabilité d’analyse des coûts.
 
 <!-- p. 51 -->
-<!-- entete-page: ANNEXE 1 -->
 
 # Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -1179,7 +1136,6 @@ Le programme 122 « Concours spécifiques et administration » bénéficie d’u
 ### OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE
 
@@ -1190,7 +1146,6 @@ Ainsi que le décrit le Programme de stabilité approuvé par le Parlement le 29
 Dans le même temps, afin d’atténuer les conséquences de cette diminution des dotations pour les collectivités territoriales les plus pauvres, le PLF 2015 prévoit la poursuite du développement des dotations de péréquation (péréquation verticale), avec une progression de 228 M€ en 2015, soit près de deux fois plus qu’en 2014 (+119 M€). Au sein de la dotation globale de fonctionnement (DGF), il est prévu que la dotation de solidarité urbaine et de cohésion sociale (DSU) progresse d’au moins 120 M€ et la dotation de solidarité rurale (DSR) d’au moins 78 M€, soit une progression de 7,7 % dans les deux cas. En outre, la dotation nationale de péréquation et les dotations de péréquation au sein de la DGF des départements augmentent dans le PLF 2015 respectivement de 10 et 20 M€ par rapport aux montants répartis en 2014. Par ailleurs, la péréquation assise sur les ressources des collectivités territoriales (péréquation horizontale) connaît un essor important. Ainsi, après la création du Fonds de péréquation des droits de mutation à titre onéreux (DMTO) des départements et du Fonds de péréquation des ressources intercommunales et communales (FPIC, 570 M€ répartis en 2014), qui sont venus s’ajouter au Fonds de solidarité des communes de la région d’Ile-de-France (FSRIF, 250 M€ répartis en 2014), deux autres fonds de péréquation, l’un portant sur la CVAE perçue par les départements (56 M€ répartis en 2014), et l’autre portant sur les ressources post taxe professionnelle des régions (93 M€ répartis en 2014), ont été créés par la loi de finances pour 2013. La loi de finances pour 2014 a poursuivi ce processus en mettant en place un Fonds de solidarité en faveur des départements, alimenté par un prélèvement correspondant à 0,35 % des bases des DMTO perçus en 2013, pour un montant de 559 M€, ainsi qu’un Fonds de compensation péréquée d’un montant de 841 M€, alimenté par le transfert aux départements des frais d’assiette et de recouvrement de diverses impositions locales jusqu’alors perçus par l’État. Elle a par ailleurs créé un Fonds de solidarité des départements d’Ile-de-France, pour un montant de 60 M€. En 2015, cette dynamique de développement de la péréquation assise sur les ressources des collectivités locales va se poursuivre, avec l’augmentation des ressources du FPIC de 570 M€ à 780 M€, ainsi que le passage des ressources du FSRIF de 250 M€ à 270 M€.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2015 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 53 -->
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
@@ -1242,7 +1197,6 @@ Les dates indiquées correspondent à la date de mise en ligne du montant des do
 Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2015 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1279,7 +1233,6 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 - pour le sous-indicateur relatif à la péréquation verticale régionale, sont comptabilisés au numérateur le montant des dotations de péréquation et au dénominateur le montant total de la DGF notifiée aux régions. Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2015 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 55 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1314,7 +1267,6 @@ Pour illustrer l’objectif visant à l’achèvement de la couverture du territ
 Parallèlement à ce premier objectif, il s’agit également de veiller à ce que les groupements à fiscalité propre soient effectivement des acteurs centraux du développement local.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2015 -->
 
 Pour illustrer cet objectif, deux indicateurs ont été retenus :
 
@@ -1358,7 +1310,6 @@ Précisions méthodologiques Le coefficient d’intégration fiscale (CIF) perme
 La progression de cet indicateur indique la montée en puissance de l’intégration des EPCI et tient compte des niveaux de réalisation 2012 et 2013.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2015 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 57 -->
 
 ### INDICATEUR 3.3 : Rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI
 
@@ -1377,7 +1328,6 @@ Précisions méthodologiques Sont comptabilisées au numérateur la population t
 Les prévisions tiennent compte des niveaux de réalisation 2012 et 2013.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2015 -->
 
 ## CONCOURS SPÉCIFIQUES : LE FONDS DE SOLIDARITÉ EN FAVEUR DES COLLECTIVITÉS TERRITORIALES TOUCHÉES PAR DES CATASTROPHES NATURELLES
 
@@ -1406,7 +1356,6 @@ Sources des données : cet indicateur est renseigné annuellement par la DGCL. E
 La fixation des prévisions et de la cible tient compte des réalisations 2012 et 2013.
 
 <!-- p. 59 -->
-<!-- entete-page: ANNEXE 2 -->
 
 # Concours financiers de l’État aux collectivités territoriales
 
@@ -1415,7 +1364,6 @@ La fixation des prévisions et de la cible tient compte des réalisations 2012 e
 ### CONCOURS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Concours financiers de l’État aux collectivités territoriales Annexe 2 PLF 2015 -->
 
 ### CONCOURS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 

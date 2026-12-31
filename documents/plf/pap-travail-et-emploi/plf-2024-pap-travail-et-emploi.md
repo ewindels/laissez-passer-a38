@@ -188,7 +188,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Travail et emploi
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -219,7 +218,6 @@ Le programme 103 vise prioritairement à accompagner les actifs et les entrepris
 Le programme 111 a pour objectif l’amélioration des conditions d’emploi et de travail des salariés du secteur concurrentiel (16 millions de personnes), au moyen de plusieurs leviers : la qualité du droit, sa diffusion et le contrôle de sa mise en œuvre, le conseil et l’appui au dialogue social.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Travail et emploi Mission 11 -->
 
 Dans une logique d’amélioration de la qualité de l’emploi et de sécurisation des parcours professionnels, l’enjeu est de garantir aux salariés des conditions de rémunération et de travail conformes aux normes collectives, notamment en facilitant le dialogue social et en dynamisant les négociations salariales au sein des branches et des entreprises.
 
@@ -252,7 +250,6 @@ Enfin, 3,4 M€ de moyens supplémentaires sont inscrits en PLF 2024 afin de fi
 Au deuxième trimestre 2023, le taux de chômage était à un de ses plus bas niveaux depuis 40 ans (7,2 %). Le taux d’emploi atteint 68,6 % des 15-64 ans. Il est le plus élevé jamais enregistré (depuis 1975). Pour autant, de nombreuses personnes restent durablement éloignées du marché du travail, y compris parmi les jeunes, et l’accès au marché du travail reste plus difficile pour les personnes en situation de handicap, malgré une forte diminution du taux de chômage de ce public : le taux de chômage des personnes en situation de handicap atteint ainsi son plus bas niveau depuis 8 ans avec 12 % en 2022 (-3 points en un an). Pour répondre à l’ambition d’une société du plein emploi, et dans le contexte de la mise en place de France Travail, le Gouvernement maintiendra en 2024 ses efforts en faveur du retour à l’activité des personnes les plus fragilisées sur le marché du travail ainsi qu’en direction des territoires les plus en difficulté.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission Présentation stratégique de la mission PLF 2024 -->
 
 L’exercice 2024 sera ainsi marqué par la poursuite des efforts de remobilisation et d’accompagnement des publics les plus éloignés du marché du travail, par le biais notamment du contrat d’engagement jeune (CEJ) et de l’insertion par l’activité économique (IAE), ainsi que par la poursuite de la politique volontariste engagée ces dernières années pour l’emploi des personnes en situation de handicap, et ce en lien avec les mesures emploi de la Conférence Nationale du Handicap du 26 avril 2023.
 
@@ -275,7 +272,6 @@ Cette année encore les crédits du programme 111 financent la mise en œuvre de
 Le cadre de la prévention en santé au travail est désormais renouvelé avec l’application de la loi du 2 août 2021 pour renforcer la prévention en santé au travail. En 2024, le fonctionnement des services de prévention et de santé au travail interentreprises (SPST) sera modernisé avec la mise en œuvre de la procédure de certification, en complément de leur agrément, et la conclusion de nouveaux contrats pluriannuels d’objectifs et de moyens (CPOM).
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Travail et emploi Mission 13 -->
 
 Les crédits permettront en particulier le déploiement du 4e plan santé au travail et du plan de prévention des accidents du travail graves et mortels (PATGM), priorité du ministère. Certains chantiers phares à l’image de la formation des jeunes travailleurs en matière de santé et sécurité au travail ou de la lutte contre les risques prioritaires, tels que le risque routier, seront approfondis.
 
@@ -296,7 +292,6 @@ Par ailleurs, le dialogue social sectoriel entre représentants des travailleurs
 Enfin, afin de garantir les droits fondamentaux des travailleurs, le système d’inspection du travail, dans le cadre du plan national d’action pluriannuel 2023-2025, se mobilisera sur la prévention des risques d’accidents du travail et de maladies professionnelles, la lutte contre les fraudes, la réduction des inégalités femmes-hommes et la protection des travailleurs les plus vulnérables.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -338,7 +333,6 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Travail et emploi Mission 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -447,10 +441,8 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Travail et emploi Mission 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Travail et emploi Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -524,10 +516,8 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Travail et emploi Mission 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Travail et emploi Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -575,7 +565,6 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 ##### MINISTRE CONCERNÉ : OLIVIER DUSSOPT, MINISTRE DU TRAVAIL, DU PLEIN EMPLOI ET DE L'INSERTION
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès et retour à l'emploi Programme n° 102 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -602,7 +591,6 @@ En 2024, la mise en place opérationnelle de France Travail conduira à une tran
 Le budget 2024 devra permettre d’initier le déploiement de la réforme France Travail sur différents aspects : déploiement de nouveaux SI au profit des acteurs du SPE, renforcement de l’accompagnement des demandeurs d’emploi qui en ont le plus besoin, approfondissement de l’offre de services à destination des entreprises. Outre ces premières étapes de mise en œuvre de France Travail, l’année 2024 verra également la poursuite des expérimentations sur les territoires pilotes France Travail, qui permettront de tirer les 1ers enseignements de ces nouvelles modalités d’accompagnement.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Accès et retour à l'emploi Programme n° 102 23 -->
 
 Le programme 102 continuera également à porter les allocations de solidarité versées par Pôle emploi et financées par l’État. La principale allocation de solidarité est l’allocation de solidarité spécifique, versée aux allocataires de l’allocation d’aide au retour à l’emploi arrivés en fin de droits, sous réserve du respect de certaines conditions (durée d’activité salariée, ressources, etc.).
 
@@ -631,7 +619,6 @@ Le Plan d’investissement dans les compétences a constitué, avec un budget d�
 La Conférence Nationale du Handicap (CNH) du 26 avril 2023 a donné le cap pour les 4 prochaines années. Les 17 nouvelles mesures annoncées sur le champ de l’emploi sont issues d’une très large concertation, et s’inscrivent dans la mise en œuvre de France Travail. Les propositions en matière d’évolution de l’orientation professionnelle des personnes handicapées sans emploi, leur accès à la formation de droit commun quel que soit leur handicap ou une meilleure mise en relation des demandeurs d’emploi avec les employeurs engagés seront intégrées, avec l’objectif de rendre l’environnement professionnel de droit commun accessible.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 Présentation stratégique PLF 2024 -->
 
 La CNH fait évoluer les relations entre les MDPH et France Travail et sera mise en œuvre progressivement courant 2024 sur des premiers territoires pilotes. Dans la continuité du rapprochement de Pôle Emploi et de Cap Emploi, il s’agit de garantir à toute personne à la recherche d’un emploi un accompagnement, sous la responsabilité des professionnels du SPE, pour déterminer quel environnement est le mieux adapté aux besoins de la personne : ESAT, entreprise adaptée (EA), milieu ordinaire avec un accompagnement « emploi accompagné », milieu ordinaire classique.
 
@@ -654,7 +641,6 @@ L’augmentation du taux d’emploi des jeunes, priorité claire de ce quinquenn
 - les missions locales poursuivront la mise en œuvre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie, au titre duquel une allocation ponctuelle peut être attribuée.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Accès et retour à l'emploi Programme n° 102 25 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -685,7 +671,6 @@ L’augmentation du taux d’emploi des jeunes, priorité claire de ce quinquenn
 ##### INDICATEUR 3.5 : Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -751,7 +736,6 @@ Précisions méthodologiques sur le modèle économétrique (données estimées)
 La performance de Pôle emploi au regard de cet indicateur est appréciée « à conjoncture et structure de la DEFM constantes » à partir de l’écart entre le niveau observé de l’indicateur et son niveau simulé selon un modèle économétrique. L’appréciation de l’évolution de la performance s’appuie sur un modèle estimé sur le passé permettant de prédire le niveau des retours à l’emploi qui aurait été atteint sous les seuls effets de la conjoncture et de la structure de la DEFM. Les variables prises en compte dans la modélisation retenue reposent sur la saisonnalité, le niveau de chômage observé au sens du BIT, le taux d’évolution de l’emploi et la part des plus de 50 ans parmi les demandeurs d’emploi en catégories A ou B. L’écart entre l’évolution observée de la reprise d’emploi et cette évolution projetée donne alors une estimation de l’évolution de la performance réelle de Pôle emploi.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 27 -->
 
 Sous-indicateur nombre de retours à l’emploi durable
 
@@ -788,7 +772,6 @@ S’agissant du sous-indicateur nombre de retour à l’emploi durable, égaleme
 Concernant les indicateurs de nombre de retour à l’emploi et à l’emploi durable de demandeurs d’emploi, leur évolution doit être mise en relation avec celle du nombre de demandeurs d’emploi. Entre 2021 et 2022, le nombre moyen de demandeurs d’emploi a diminué de 6,4 %(pour les catégories ABCDE) ; pour les DEFM en catégories A et B, la baisse est de 10,1 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -839,7 +822,6 @@ Source des données : Pôle emploi - Enquête Panel entrants
 Champ : France entière
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 29 -->
 
 Mode de calcul : le taux de personnes accédant à l’emploi durable est calculé en faisant le ratio du nombre de personnes inscrites en mois M, sans avoir été présentes sur les listes de Pôle emploi le mois qui précède, qui accèdent à un emploi de type CDI ou CDD d’une durée de 6 mois ou plus dans les 6 mois qui suivent l’inscription, sur le nombre de personnes inscrites sur ces critères le mois M.
 
@@ -878,7 +860,6 @@ L’objectif visé par ces indicateurs est de renforcer la personnalisation des 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -929,7 +910,6 @@ Dans le cadre du pilotage et de la gouvernance de Pôle emploi, le COSUI est l�
 La fixation des cibles pour l’année 2024 et suivantes, seront déterminées à la suite des négociations et la signature de la prochaine convention tripartite dans les prochains mois
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 31 -->
 
 #### INDICATEUR
 
@@ -995,7 +975,6 @@ Numérateur  : nombre de répondants se déclarant « très satisfaits » et
 Dénominateur : nombre de répondants à la question posée au cours de l’enquête du trimestre T.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2024 -->
 
 Champ du 2e sous-indicateur « entreprises » :
 
@@ -1056,7 +1035,6 @@ Dénominateur  : nombre total d’offres déposées sur le site de Pôle emplo
 Le numérateur est défini par le nombre d’offres d’emploi pour lesquelles le recruteur a trouvé le candidat. On parle d’offres pourvues. Le dénominateur comporte l’ensemble des offres enregistrées par Pôle emploi (hors offres des partenaires) et clôturées au cours de la période.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 33 -->
 
 Limites et biais connus :
 
@@ -1097,7 +1075,6 @@ Dans le but d’améliorer l’accès et le retour à l’emploi durable, une di
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -1126,7 +1103,6 @@ Les cibles de 2024 à 2026 sont réajustées en cohérence avec les résultats o
 Les nouvelles cibles sont donc construites sur la base du résultat de 2022 et d’une ambition de progression des indicateurs de sortie en emploi et en emploi durable. Le maintien des exigences relatives au socle qualitatif des PEC - systématisation de l’entretien tripartite d’entrée, livret dématérialisé, entretien de sortie pour éviter toute sortie sans solution, mobilisation systématique de l’offre de service de Pôle emploi pour les sortants de PEC en fonction de leurs besoins - a vocation à faire progresser le taux d’insertion professionnelle des sortants de PEC. L’effort de prescription pour les publics les plus éloignés du marché du travail sera poursuivi, ainsi qu’une plus grande sélectivité des employeurs par les prescripteurs – ces deux effets étant susceptibles d’avoir des effets inverses sur les taux d’insertion dans l’emploi observés. La circulaire de 2024 relative au fonds d’inclusion dans l’emploi pourra porter ces orientations.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 35 -->
 
 #### INDICATEUR
 
@@ -1166,7 +1142,6 @@ Les taux de sortie en emploi sont plus élevés dans les entreprises de travail 
 Au regard des taux de retour à l’emploi dans les différents types de structures entre 2018 et 2021, les cibles de 2023 sont réajustées en 2024, 2025 et 2026 pour redéfinir des cibles correspondant à une ambition d’amélioration de la qualité des parcours et d’accroissement de l’efficacité de l’accompagnement, tout en veillant au ciblage des publics les plus éloignés du marché du travail. La circulaire de 2024 relative au fond d’inclusion dans l’emploi pourra traduire ces orientations.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1209,7 +1184,6 @@ Cet indicateur a le même périmètre que celui des indicateurs inscrits dans la
 La fixation des cibles pour l’année 2024 et suivantes, seront déterminées à la suite des négociations et la signature de la prochaine convention tripartite dans les prochains mois.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 37 -->
 
 #### INDICATEUR
 
@@ -1252,7 +1226,6 @@ Dénominateur : nombre de jeunes sortis de PACEA sur une période donnée.
 S’agissant du contrat d’engagement jeune, aucune cible n’a été définie. Le principe du contrat d’engagement jeune réside dans l’accompagnement de jeunes très éloignés de l’emploi en vue de favoriser leur insertion. La fixation de cibles n’est pas souhaitable, car elle pourrait engendrer un biais de sélection des bénéficiaires du dispositif à l’entrée par les opérateurs. S’agissant de la définition des prévisions et de cibles, dans un contexte de diminution de la demande d’emploi, les cibles prévisionnelles de sorties vers l’emploi et l’alternance des jeunes ayant bénéficié du PACEA sont stables en 2024 à hauteur de 45 % puis en progression à 46 % pour 2025 et 2026.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1285,7 +1258,6 @@ En 2024, la poursuite de l’engagement des entreprises dans leur mobilisation d
 En 2023, le nombre de sorties en « emploi durable » devrait rester stable par rapport à 2022.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Accès et retour à l'emploi Programme n° 102 39 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1333,7 +1305,6 @@ En 2023, le nombre de sorties en « emploi durable » devrait rester stable pa
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l'emploi Programme n° 102 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p040-t194 pages=40 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -1377,7 +1348,6 @@ En 2023, le nombre de sorties en « emploi durable » devrait rester stable pa
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Accès et retour à l'emploi Programme n° 102 41 -->
 
 <!-- tableau id=p041-t227 pages=41 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1430,7 +1400,6 @@ En 2023, le nombre de sorties en « emploi durable » devrait rester stable pa
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l'emploi Programme n° 102 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1457,7 +1426,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 43 -->
 
 ## Justification au premier euro
 
@@ -1492,7 +1460,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 La nomenclature en actions / sous-actions du programme 102 a évolué dans le PLF 2024 par rapport à celle retenue en LFI 2023, afin de tenir compte des changements intervenus sur la politique publique de la mission ces dernières années.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1550,7 +1517,6 @@ Le nouveau SI Emploi intègrera dès sa conception les principes suivants, non p
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 45 -->
 
 <!-- tableau id=p045-t130 pages=45 -->
 - **Titre** : Évolution du coût et de la durée
@@ -1588,7 +1554,6 @@ Le nouveau SI Emploi intègrera dès sa conception les principes suivants, non p
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1655,7 +1620,6 @@ Les allocations dites de solidarité sont versées aux demandeurs d’emploi qui
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 47 -->
 
 - Le taux journalier moyen (2) est fourni par Pôle emploi.
 
@@ -1684,7 +1648,6 @@ L’Allocation de solidarité spécifique-formation (ASS-F) est versée :
 Il est prévu un montant de dépenses pour 2024 de 27,03 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 ###### (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
@@ -1720,7 +1683,6 @@ Il est prévu un montant de dépenses pour 2024 de près d’1,0 M€ en autori
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 49 -->
 
 <!-- tableau id=p049-t174 pages=49 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1766,7 +1728,6 @@ Pôle emploi est chargé des principales missions suivantes (art. L. 5312-1 du 
 Les recettes de Pôle emploi sont constituées d’une subvention pour charges de service public de l’État votée en loi de finances et d’une contribution de l’Unédic au titre des contributions des employeurs et des salariés à l’assurance chômage (article L. 5422-24 du Code du travail), ainsi que, le cas échéant, des subventions d’autres collectivités et organismes publics.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 L’année 2024 sera marquée par le déploiement de France travail, avec notamment :
 
@@ -1801,7 +1762,6 @@ Leur objectif est de tester de manière opérationnelle et sur un bassin d’emp
 Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 51 -->
 
 ##### Service public de l’insertion et de l’emploi
 
@@ -1836,7 +1796,6 @@ Le PNAD prévoyait la création de facilitateurs et/ou de coordinateurs régiona
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 ##### Missions locales et structuration du réseau des missions locales
 
@@ -1871,7 +1830,6 @@ Cette dépense constitue un transfert aux autres collectivités.
 La subvention pour charges de service public (SCSP) versée à l’agence de services et de paiement (ASP) vise à couvrir le coût d’exercice des missions de gestion des dispositifs de la politique de l’emploi et de la formation professionnelle qui lui sont confiées, en dépenses de personnel et de fonctionnement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 53 -->
 
 Les crédits prévus en 2024 en vue de couvrir les frais de gestion des dispositifs s’établissent à 57,66 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -1914,7 +1872,6 @@ En PLF 2024, un montant de 5,05 M€ est prévu en autorisations d’engagemen
 Des éléments complémentaires figurent dans la partie « opérateurs » du projet annuel de performances du programme 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire et de la forêt » de la mission « agriculture, alimentation, forêt et affaires rurales », ainsi que dans la partie « opérateurs » du présent programme.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 #### ACTION (33,2 %)
 
@@ -1941,7 +1898,6 @@ Des éléments complémentaires figurent dans la partie « opérateurs » du p
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 55 -->
 
 #### SOUS-ACTION
 
@@ -1978,7 +1934,6 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 Les crédits de paiement inscrits au PLF 2024 permettent de couvrir le coût des contrats conclus antérieurement au 1er janvier 2024, et toujours en cours sur l’exercice.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 ###### Les PEC Parcours emploi compétences (PEC)
 
@@ -2013,7 +1968,6 @@ La subvention de l’État permet, d’une part, de pallier la moindre productiv
 Le financement des six catégories de structures d’insertion par l’activité économique (SIAE), que sont les ateliers et chantiers d’insertion (ACI), les associations intermédiaires (AI), les entreprises d’insertion (EI), les entreprises d’insertion par le travail indépendant (EITI) et les entreprises de travail temporaire d’insertion (ETTI) repose sur une aide au poste, indexée sur l’évolution du SMIC dont une part est modulée en fonction des résultats de la structure.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 57 -->
 
 Le financement par l’État du secteur de l’insertion par l’activité économique s’élève à 1 500,6 M€ en autorisations d’engagement et en crédits de paiement, répartis en prévision entre les différentes structures de l’IAE de la façon suivante :
 
@@ -2060,7 +2014,6 @@ Le montant moyen des aides au poste ci-dessous tient compte de la revalorisation
 Les ACI sont des dispositifs sans personnalité morale créés et portés par une structure porteuse (employeurs listés à l’article R. 5132-27 du Code du travail). Ils produisent des biens et services et embauchent les publics les plus éloignés de l’emploi. Les salariés en insertion sont mis en situation de travail sur des actions collectives qui participent essentiellement au développement d’activités d’utilité sociale, répondant à des besoins collectifs non satisfaits.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p058-t128 pages=58 -->
 - **Titre** : ACI
@@ -2111,7 +2064,6 @@ En nomenclature, cette dépense constitue un transfert aux entreprises et autres
 La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a donné à l’État à titre expérimental la capacité de conclure des conventions avec une nouvelle structure de l’insertion par l’activité économique : l’entreprise d’insertion par le travail indépendant (EITI).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 59 -->
 
 <!-- tableau id=p059-t128 pages=59 -->
 - **Titre** : EITI
@@ -2160,7 +2112,6 @@ Ce dispositif permet à une personne en insertion d’intégrer une entreprise (
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p060-t142 pages=60 -->
 - **Titre** : Le contrat passerelle en EI
@@ -2199,7 +2150,6 @@ En 2024, 18,8 M€ en autorisations d’engagement et en crédits de paiement s
 Depuis 2019, trois dispositifs expérimentaux, retenus dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté (2019-2022), bénéficient d’un appui financier spécifique du Ministère du travail, visant à soutenir leur essaimage au niveau national. Cet appui est renforcé dans le cadre du Pacte des solidarités présenté par la Première Ministre le 18 septembre 2023 et qui prend la suite de la stratégie nationale de prévention et de lutte contre la pauvreté.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 61 -->
 
 ###### SEVE Emploi
 
@@ -2240,7 +2190,6 @@ Le Travail alternatif payé à la journée (TAPAJ) est un programme d’insertio
 Les porteurs du projet (CAARUD en grande majorité et CSAPA ou autres associations) repèrent les jeunes en errance et nouent une convention avec une association intermédiaire (AI) qui sera employeur de ces jeunes. L’AI met alors à disposition les jeunes auprès de commanditaires (collectivités territoriales, entreprises etc.) fournissent un chantier. Un suivi médico-psycho-social est mis en place afin de permettre la levée des freins périphériques à l’insertion sociale et professionnelle des jeunes et une reprise d’activité.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 Ce programme bénéficiera d’une dotation de 2,3 M€ en autorisations d’engagement et crédits de paiement en 2024.
 
@@ -2269,7 +2218,6 @@ Une dotation de 17,33 M€ est prévue dans le PLF 2024 en autorisations d’en
 Cette dépense constitue en nomenclature un transfert aux autres collectivités.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 63 -->
 
 #### SOUS-ACTION
 
@@ -2310,7 +2258,6 @@ La trajectoire budgétaire permet de financer des aides au poste pour un objecti
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 Le coût total des aides au poste finançant l’embauche en CDI des salariés dans les entreprises adaptées est estimé à 480,7 M€ en autorisations d’engagement et crédits de paiement en 2024 (montant inscrit en PLF 2024) après prise en compte des modalités de facturation à terme échu de l’ASP pour la période du 1er décembre 2023 au 30 novembre 2024. Le montant unitaire moyen est atteint en intégrant la ressource estimée de 3,5 M€ issue des mécanismes de régulation (2 M€ au titre de l’écrêtement dit « plafond » et 1,5 M€ au titre de l’écrêtement dit « Europe »).
 
@@ -2351,7 +2298,6 @@ Le coût total des aides au poste finançant l’embauche en CDI des salariés d
 1,54 M€ en autorisations d’engagement et crédits de paiement sont prévus pour financer les ETP dans les entreprises adaptées pénitentiaires en 2024 après prise en compte des modalités de facturation à terme échu de l’ASP pour la période du 1er décembre 2023 au 30 novembre 2024 (montant inscrit en PLF 2024).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 65 -->
 
 5/ L’aide finançant l’accompagnement réalisé par les entreprises adaptées de travail temporaire (EATT) dans le cadre de placements de travailleurs handicapés en intérim. Le montant moyen de cette aide à l’accompagnement s’élève à 5 249 € en 2024
 
@@ -2390,7 +2336,6 @@ Un montant de 4 M€ en autorisations d’engagement et en crédits de paiement
 En nomenclature, cette dépense constitue un transfert aux entreprises et un transfert aux autres collectivités.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -2419,7 +2364,6 @@ La participation de l’État pour 2024 s’établit au total à 68,63 M€ en 
 La contribution au développement de l’emploi (CDE) est la contribution financière de la collectivité (État, collectivités territoriales, organismes publics de collecte des cotisations…) à la production d’emplois supplémentaires par les entreprises à but d’emploi (EBE).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 67 -->
 
 Le PLF 2024 retient une CDE État à hauteur de 95 % du SMIC brut, appliquée à chaque équivalent temps plein (ETP) dans les EBE de l’expérimentation pour un coût de 58,84 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2454,7 +2398,6 @@ Les structures agréées au titre de l’aide sociale, également dénommées st
 Les cotisations de sécurité sociale salariales et patronales (à l’exception des cotisations AT-MP) s’appliquent sur une assiette forfaitaire égale à 0,4 Smic mensuel si la rétribution ou la rémunération versée est inférieure ou égale à ce seuil. Si la rémunération excède ce seuil, les cotisations sont appliquées sur l’assiette réelle.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 9,25 M€ en autorisations d’engagement et en crédits de paiement sont prévus en PLF 2024 pour financer ce dispositif d’exonération.
 
@@ -2499,7 +2442,6 @@ Cette dépense constitue en nomenclature un transfert aux autres collectivités.
 Le Contrat d’engagement jeune (CEJ) a été créé par la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022. Il remplace la Garantie jeunes, mais constitue une modalité distincte du PACEA, avec lequel il coexiste.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 69 -->
 
 Le CEJ s’adresse aux jeunes de 16 à 25 ans révolus (ou 29 ans révolus lorsqu’ils disposent d’une reconnaissance de la qualité de travailleur handicapé), qui ne sont pas étudiants, ne suivent pas une formation et présentent des difficultés d’accès à l’emploi durable. En vigueur depuis le 1er mars 2022, le CEJ propose à ces jeunes un accompagnement individuel et intensif s’inscrivant dans un cadre exigeant, avec un objectif d’entrée rapide et durable dans l’emploi.
 
@@ -2536,7 +2478,6 @@ Un montant de 787,38 M€ en autorisations d’engagement et en crédits de pai
 Ces dépenses constituent un transfert aux ménages.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 ###### Déploiement d’outils spécifiques pour les jeunes en CEJ
 
@@ -2565,7 +2506,6 @@ Les crédits prévus en PLF 2024 au titre de cette allocation sont de 101 M€ 
 Cette dépense constitue un transfert aux ménages.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 71 -->
 
 #### SOUS-ACTION
 
@@ -2602,7 +2542,6 @@ Enfin, l’État verse sur le programme 102 une contribution au titre des dépen
 En nomenclature cette dépense constitue un transfert indirect.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 ##### Actions de parrainage
 
@@ -2635,7 +2574,6 @@ Afin de soutenir l’insertion sociale professionnelle des jeunes sortis sans di
 L’État participe au financement des E2C à hauteur d’un tiers maximum de leur coût de fonctionnement (hors rémunération des stagiaires de la formation professionnelle et investissement). En 2022, la part de l’État (ANCT, Ministère du Travail, PIC, ministère de l’Éducation nationale) représente 30 % du total des produits du Réseau E2C France. Cette participation a vocation à soutenir le développement des actions nationales des E2C.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 73 -->
 
 Les E2C ont accueilli 15 001 stagiaires en 2022 (stock initial de 4 457 au 1er janvier 2022 + 10 544 entrées au cours de l’année 2022), soit une baisse de 1,8 % par rapport à 2021, un niveau semblable à celui avant la crise sanitaire (15 631 volontaires accueillis en 2019). L’objectif pour 2024 est d’accueillir 16 573 stagiaires.
 
@@ -2664,7 +2602,6 @@ Afin de poursuivre les actions, 2,95 M€ en crédits de paiement sont prévus 
 Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2709,7 +2646,6 @@ Cette dépense constitue un transfert aux autres collectivités.
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 75 -->
 
 <!-- tableau id=p075-t140 pages=75 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2729,7 +2665,6 @@ Cette dépense constitue un transfert aux autres collectivités.
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l'emploi Programme n° 102 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -2754,7 +2689,6 @@ L’organisation et le fonctionnement de l’EPIDE sont régis par le code de la
 Le conseil d’administration de l’EPIDE est composé de quinze membres, dont le président, nommé par décret du Président de la République sur proposition des administrations de tutelle. Y sont notamment représentées les trois ministères de tutelle de l’établissement précités et le ministère chargé des comptes publics. Lors du premier trimestre 2022, un nouveau contrat d’objectifs et de performance (COP) a été signé. Celui-ci a vocation à lier l’établissement à ses ministères de tutelle pour la période 2022-2025. Il répond à la priorité donnée à l’EPIDE qui est d’optimiser le taux d’occupation de l’établissement.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Opérateurs Accès et retour à l'emploi Programme n° 102 77 -->
 
 ##### Perspectives 2024
 
@@ -2794,7 +2728,6 @@ Enfin, le conseil scientifique de l’EPIDE, composé d’institutions reconnues
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accès et retour à l'emploi Programme n° 102 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2840,7 +2773,6 @@ Chaque membre du Groupement contribue sous la forme de :
 - locaux ou d’équipements.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Opérateurs Accès et retour à l'emploi Programme n° 102 79 -->
 
 ##### Perspectives 2024
 
@@ -2879,7 +2811,6 @@ Enfin, sur le volet des « Expériences professionnelles », plusieurs objecti
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accès et retour à l'emploi Programme n° 102 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2925,7 +2856,6 @@ Conformément à l’article L. 5312-7 du code du travail, l’activité de Pôl
 - la section 3, « intervention », regroupe les dépenses d’intervention concourant au placement, à l’orientation, à l’insertion professionnelle, à la formation et à l’accompagnement des demandeurs d’emploi ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Opérateurs Accès et retour à l'emploi Programme n° 102 81 -->
 
 - la section 4, « fonctionnement et investissement », comporte les charges de personnel et de fonctionnement, les charges financières, les charges exceptionnelles et les dépenses d’investissement.
 
@@ -2964,7 +2894,6 @@ Au-delà de sa participation à l’ensemble de ces orientations, Pôle emploi a
 Dans le contexte de la réforme France Travail et de la négociation sur l’assurance-chômage, l’État, l’Unédic et Pôle emploi sont convenus par avenant de prolonger d’un an, soit jusqu’au 31 décembre 2023, la durée de la convention tripartite actuelle dont le terme était initialement fixé au 31 décembre 2022. La signature d’une nouvelle convention tripartite devrait en principe intervenir dans les mois à venir afin de définir des orientations stratégiques de l’opérateur en cohérence avec les dispositions de la loi pour le Plein Emploi.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accès et retour à l'emploi Programme n° 102 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p082-t179 pages=82 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3013,7 +2942,6 @@ Dans le cadre du déploiement de France Travail, le plafond d’emplois de l’�
 ##### MINISTRE CONCERNÉ : OLIVIER DUSSOPT, MINISTRE DU TRAVAIL, DU PLEIN EMPLOI ET DE L'INSERTION
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3048,7 +2976,6 @@ L’année 2024 sera marquée par le transfert à l’Afpa, en 2023 et 2024, de
 Enfin, les travaux visant à finaliser le contrat d’objectifs et de performance (COP) 2024-2027 se poursuivront. Ils prendront notamment en compte la création de France Travail et le lancement d’une nouvelle génération du plan d’investissement dans les compétences (PIC).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Présentation stratégique Programme n° 103 85 -->
 
 ##### Édifier une société de compétences pour viser le plein emploi
 
@@ -3087,7 +3014,6 @@ Attaché au salarié, le compte personnel de formation (CPF) est un dispositif q
 ##### Par ailleurs, le « CPF de transition professionnelle » constitue un outil clé pour favoriser les reconversions professionnelles et l’accompagnement au développement économique des territoires. Il permet aux salariés de
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation stratégique PLF 2024 -->
 
 mobiliser leur compte personnel de formation pour financer une formation certifiante visant un métier pour lequel des perspectives crédibles d’emploi sont identifiées par les associations Transitions Pro.
 
@@ -3120,7 +3046,6 @@ Les exonérations de cotisations sociales visent à réduire le niveau des prél
 Les dispositifs d’exonération ont été fortement mobilisés portant la dépense à 5,34 milliards estimés en 2023, reflet du maintien du dynamisme en matière d’entrées en apprentissage ou de recours aux services d’aide à domicile exercés par des personnes employées par une association ou une entreprise auprès d’un particulier « fragile ».
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Présentation stratégique Programme n° 103 87 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3159,7 +3084,6 @@ Les dispositifs d’exonération ont été fortement mobilisés portant la dépe
 ##### INDICATEUR 5.1 : Nombre d'emplois francs signés au 31 décembre de l'année considérée
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3190,7 +3114,6 @@ Source des données : SI « Mes démarches emploi et formation professionnell
 Les éléments constitutifs de cet indicateur sont saisis par les services régionaux de contrôle des DREETS et par l’administration centrale dans l’application « Mon suivi du contrôle » du portail de services « Mes démarches emploi et formation professionnelle » mis en place fin 2016 par la DGEFP. Les données concernent la France entière et la période de référence est l’année civile.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Objectifs et indicateurs de performance Programme n° 103 89 -->
 
 Mode de calcul :
 
@@ -3225,7 +3148,6 @@ Un travail conjoint d’identification des dysfonctionnements et des fraudes a �
 En parallèle, des contrôles thématiques ont été menés sur l’apprentissage et sur les actions cofinancées par le fonds national pour l’emploi. Ces contrôles centrés sur le respect par les CFA des quatorze missions mentionnées à l’article L.6231-2 du code du travail d’une part et ceux centrés sur l’exécution des actions du FNE d’autre part, ont permis d’atteindre les objectifs. Ces actions sont reconduites en 2023.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 2 – Sécuriser l'emploi par l'anticipation des mutations économiques
 
@@ -3246,7 +3168,6 @@ Depuis le printemps 2020, le FNE-Formation a fait l’objet d’un renforcement 
 En 2023, les besoins de formation ne s’inscrivent plus dans une situation d’urgence et de perturbations économiques mais dans une politique de croissance durable. Ce contexte nouveau a appelé une transformation du FNE-Formation pour appréhender les mutations du marché du travail.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Objectifs et indicateurs de performance Programme n° 103 91 -->
 
 Au regard de cette évolution de la situation économique, des besoins des entreprises, en particulier des TPE et PME, et de la fin de la mobilisation massive de l’activité partielle, le FNE-Formation est désormais orienté, comme le précise l’Instruction du 21 avril 2023, vers le financement de formations permettant d’accompagner plusieurs priorités :
 
@@ -3291,7 +3212,6 @@ Sources des données : système d’information décisionnel de la DGEFP et dia
 Mode de calcul : Le nombre d’EDEC en cours correspond au nombre d’EDEC mis en œuvre pendant l’année n (y compris ceux ayant débuté ou été clôturés courant l’année n) au niveau national et territorial. Il comprend les EDEC développés sur les crédits spécifiques de la ligne 103 ainsi que les EDEC développés sur le programme du PIC
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2024 -->
 
 Les données 2021 correspondaient aux seuls EDEC nationaux avec une relève au 31 décembre de l’année n. En 2022, on compte 40 EDEC en cours au niveau national et 114 au niveau déconcentré.
 
@@ -3339,7 +3259,6 @@ Les entreprises de moins de 50 salariés étant les plus nombreuses sur le terri
 S’agissant de l’activité partielle de droit commun, ces entreprises représentaient 94 % et 86 % des entreprises ayant déposé au moins une demande d’indemnisation en 2021 et 2022. La persistance de difficultés conjoncturelles, notamment liées aux épizooties et à des événements climatiques, dans certains secteurs d’activité justifie une reconduction de la cible en 2024
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Objectifs et indicateurs de performance Programme n° 103 93 -->
 
 S’agissant de l’APLD, les entreprises de moins de 50 salariés représentent 69 % et 71 % des entreprises ayant déposé une demande d’indemnisation au titre des heures chômées en application de ce dispositif respectivement en 2021 et 2022. Ce chiffre s’explique par le fait que l’APLD, mobilisable par la voie de la négociation collective, est plus facilement accessible pour les grandes entreprises. Toutefois, le travail de communication effectué par les services de l’État et les branches professionnelles auprès des TPE/PME ainsi que le maintien de taux de prise en charge plus avantageux qu’en activité partielle de droit commun ont conduit à une plus forte mobilisation du dispositif par les PME en 2022. La loi ayant fixé au 31 décembre 2022 la date butoir d’entrée dans le dispositif, le volume d’entreprises, et notamment de TPE/PME, pouvant bénéficier de l’APLD devrait rester stable en 2023, justifiant la reconduction d’une cible à 72 % en 2024.
 
@@ -3376,7 +3295,6 @@ Le réalisé en 2021 diminue de 378 237 dans le dernier PAP à 324 436 dans le
 La formation professionnelle en alternance facilite l’insertion dans l’emploi des jeunes, mais aussi des demandeurs d’emploi éloignés du marché du travail. L’alternance génère un double effet de proximité : entre l’alternant et l’entreprise et entre la spécialité de formation et le métier. C’est la raison pour laquelle son développement est au cœur des priorités gouvernementales. La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a concrétisé cet engagement en renforçant l’attractivité de l’apprentissage et en simplifiant les démarches administratives associées tant pour l’ouverture d’un centre de formation, que pour la création d’une nouvelle certification ou pour la conclusion d’un contrat d’apprentissage.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2024 -->
 
 Par ailleurs, le Gouvernement a renouvelé son engagement envers ce dispositif par la prolongation en 2024 d’une aide financière au recrutement d’un alternant.
 
@@ -3418,7 +3336,6 @@ Afin de favoriser le développement de l’apprentissage dans l’objectif d’a
 Si l’apprentissage s’est fortement développé dans l’enseignement supérieur (63 % des apprentis préparent un diplôme ou un titre de niveau 5 ou supérieur en 2022 contre 39 % en 2018), les premiers niveaux de formation ont également profité de cette augmentation, bien que dans une moindre mesure (le nombre de contrats d’apprentissage conclus pour préparer un diplôme ou titre de niveaux 3 et 4 ayant progressé de 61 % entre 2018 et 2022 passant de 189 734 à 305 516). Les études montrent que pour les niveaux bac et infra bac, la plus-value de l’apprentissage reste la plus forte en termes d’insertion professionnelle. Ainsi, la cible à 2025 propose une augmentation de la part d’apprentis sur ces niveaux grâce à une politique volontariste de ciblage des premiers niveaux de qualification.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Objectifs et indicateurs de performance Programme n° 103 95 -->
 
 #### INDICATEUR
 
@@ -3465,7 +3382,6 @@ L’implication des centres de formation d’apprentis (CFA) en capacité de se 
 Les taux d’insertion dans l’emploi des apprentis des niveaux CAP à BTS sont mesurés par le dispositif InserJeunes six mois, un an, un an et demi, deux ans suivant la fin des études. Ils attestent de la réelle plus-value représentée par un parcours en apprentissage pour l’entrée sur le marché du travail de manière durable. Les cibles différenciées par sexe témoignent des efforts déjà menés et qui devront être renforcés à l’horizon 2025 afin de résorber les inégalités de genre notamment en matière de choix d’orientation afin de garantir un égal accès aux formations permettant une insertion facilitée et pérenne dans l’emploi.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2024 -->
 
 Des travaux sont également en cours pour élargir ces indicateurs à l’enseignement supérieur (niveau 5 à 7).
 
@@ -3504,7 +3420,6 @@ En ce qui concerne le contrat de professionnalisation, il est davantage utilisé
 Les contrats de professionnalisation sont par ailleurs de plus en plus utilisés pour former à un certificat de qualification professionnelle (CQP) et les qualifications reconnues dans une convention collective nationale restent bien représentées démontrant l’intérêt de ce type de contrat pour l’acquisition de compétences centrées sur les besoins à court terme des entreprises. La hausse du nombre de contrats de professionnalisation expérimentaux s’inscrit également dans cette dynamique, favorisant l’élaboration de parcours sur mesure, ils préparent notamment à des blocs de compétences (partie de certification inscrite au RNCP).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Objectifs et indicateurs de performance Programme n° 103 97 -->
 
 #### OBJECTIF 4 – Édifier une société de compétences : contribution du Programme d'investissements dans les compétences (PIC)
 
@@ -3545,7 +3460,6 @@ Chiffres clés au 31 décembre 2022 :
 L’effet levier du Plan est indéniable : il a en effet activement contribué à l’augmentation de l’effort de formation en direction des plus éloignés de l’emploi et notamment les jeunes. Il a également permis d’amorcer la transformation du marché de la formation professionnelle et a été particulièrement moteur en matière d’expérimentations grâce aux multiples appels à projets. En effet, cette approche par « le faire » a ouvert l’opportunité à des associations, collectivités, établissements publics de tester des nouvelles modalités d’accompagnement sur des aspects aujourd’hui peu ou insuffisamment pris en compte et de pouvoir faire évoluer les projets pour qu’ils correspondent au mieux à la réalité vécue par les usagers. A ce titre, cette démarche concourt à la modernisation de l’État qui, par ce biais, se dote des moyens nécessaires pour nourrir la réflexion en matière de construction de politiques publiques.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2024 -->
 
 Les dynamiques amorcées ont été néanmoins perturbées par la crise sanitaire et sont encore loin d’être abouties et plusieurs enjeux de fond se dégagent pour l’avenir, notamment :
 
@@ -3591,7 +3505,6 @@ Dénominateur  : Nombre de formations au bénéfice des personnes en recherche
 [^2]: 2 e sous indicateur :
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Objectifs et indicateurs de performance Programme n° 103 99 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3649,7 +3562,6 @@ Points de vigilance : Ce n’est pas le nombre de personnes qui est pris en com
 Les cibles pour 2024 et 2025 ne sont pas indiquées en raison d’un manque de visibilité à ce stade sur les perspectives ultérieures à 2023.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -3715,7 +3627,6 @@ Les cibles pour 2024 et 2025 ne sont pas indiquées en raison d’un manque de v
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Objectifs et indicateurs de performance Programme n° 103 101 -->
 
 Précisions méthodologiques
 
@@ -3753,7 +3664,6 @@ Note : Le décret du 26 décembre 2019 portant généralisation des emplois fra
 Source des données : Base mensuelle Pôle Emploi - retraitement DGEFP
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2024 -->
 
 Mode de calcul : Nombre d’emplois franc signés au 31 décembre de l’année considérée et nombre d’emplois francs signés pour un CDI.
 
@@ -3768,7 +3678,6 @@ En 2021, la dynamique d’entrées en emplois francs a été marquée au 1er se
 Au 30 juillet 2023, un peu moins de 110 000 « Emplois francs » ont été signés depuis le lancement du dispositif, dont 13 608 en 2023. La part de CDI constatés depuis le démarrage se stabilise autour de 80 % des demandes acceptées.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Présentation des crédits et des dépenses fiscales Programme n° 103 103 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3834,7 +3743,6 @@ Au 30 juillet 2023, un peu moins de 110 000 « Emplois francs » ont été si
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p104-t271 pages=104-105 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -3896,7 +3804,6 @@ Au 30 juillet 2023, un peu moins de 110 000 « Emplois francs » ont été si
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Présentation des crédits et des dépenses fiscales Programme n° 103 105 -->
 
 <!-- tableau id=p105-t345 pages=105 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3918,7 +3825,6 @@ Au 30 juillet 2023, un peu moins de 110 000 « Emplois francs » ont été si
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p106-t225 pages=106 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -3941,7 +3847,6 @@ Au 30 juillet 2023, un peu moins de 110 000 « Emplois francs » ont été si
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Présentation des crédits et des dépenses fiscales Programme n° 103 107 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3979,10 +3884,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 109 -->
 
 ## Justification au premier euro
 
@@ -4021,7 +3924,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -4030,7 +3932,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 La nomenclature en actions / sous-actions du programme 103 a évolué dans le PLF 2024 par rapport à celle retenue en LFI 2023, afin de tenir compte des changements intervenus sur la politique publique de la mission ces dernières années.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 111 -->
 
 ### Dépenses pluriannuelles
 
@@ -4066,7 +3967,6 @@ La nomenclature en actions / sous-actions du programme 103 a évolué dans le PL
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -4093,7 +3993,6 @@ La nomenclature en actions / sous-actions du programme 103 a évolué dans le PL
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 113 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4128,7 +4027,6 @@ La nomenclature en actions / sous-actions du programme 103 a évolué dans le PL
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -4174,7 +4072,6 @@ L’appel à projets vise également à prévenir les ruptures de contrats en ag
 À juin 2023, plus de 70 000 bénéficiaires ont bénéficié d’un parcours d’accompagnement prépa-apprentissage depuis le début du dispositif.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 115 -->
 
 ##### Le PLF 2024 propose l’ouverture de 68 M€ d’autorisations d’engagement et de 70,22 M€ de crédits de paiement en faveur de la « Prépa Apprentissage ».
 
@@ -4209,7 +4106,6 @@ Le programme est financé à parité par les deux Gouvernements :
 - en France, par le ministère chargé de l’Europe et des affaires étrangères, le ministère chargé de l’éducation nationale (échanges organisés pour des élèves sous statut scolaire) et par le ministère chargé de l’emploi (échanges organisés pour des apprentis).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 Objectifs des échanges
 
@@ -4248,7 +4144,6 @@ Le groupement a pour objet :
 Le GIP Erasmus sera financé à hauteur de 0,37 M€ en autorisations d’engagement et en crédits de paiement dans le cadre du PLF 2024.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 117 -->
 
 #### SOUS-ACTION
 
@@ -4281,7 +4176,6 @@ Cette exonération a pour objectif de favoriser le développement de la formatio
 A la suite du renforcement des allègements généraux de cotisations sociales, les exonérations spécifiques de cotisations sociales patronales dont bénéficiaient les contrats de professionnalisation ainsi que les employeurs privés d’apprentis ont été supprimées au 1er janvier 2019, au profit des allégements généraux devenus globalement plus avantageux. Ces allègements généraux sont compensés à la Sécurité sociale par voie fiscale.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 Les employeurs publics d’apprentis n’étant pas éligibles au droit commun des allègements généraux, leur exonération spécifique a quant à elle été maintenue et continue de faire l’objet d’une compensation à la Sécurité sociale par des crédits du budget de l’emploi. Ainsi, l’embauche d’un apprenti par des collectivités territoriales ou d’autres personnes morales de droit public donne lieu à l’exonération de l’ensemble des cotisations et contributions patronales de sécurité sociale, à l’exception de la cotisation du au titre des accidents du travail et des maladies professionnelles (AT-MP). Cette exonération s’applique à l’ensemble de la rémunération de l’apprenti et jusqu’au terme du contrat.
 
@@ -4312,7 +4206,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 Depuis le 1er janvier 2023, une aide financière de 6 000 € maximum au titre de la première année du contrat de professionnalisation est versée aux employeurs d’alternants de moins de 30 ans, préparant un diplôme ou un titre à finalité professionnelle jusqu’au niveau 7 du cadre national des certifications professionnelles, c’est-à-dire jusqu’au niveau master. Comme pour l’aide exceptionnelle mise en place dans le cadre du plan « 1 jeune, 1 solution » du plan de Relance, les entreprises éligibles sont celles de moins de 250 salariés, ou comptant plus de 250 salariés mais respectant un taux minimal de contrats favorisant l’insertion.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 119 -->
 
 ##### Le PLF 2024 intègre sur le programme 103, 299,03 M€ en autorisations d’engagements et 269,13 M€ en crédits de paiement au titre de ce dispositif.
 
@@ -4355,7 +4248,6 @@ L’ordonnance n° 2016-1519 du 10 novembre 2016 prise en application de l’ar
 La création de cet établissement public, placé sous la tutelle conjointe des ministres chargés de l’emploi, de la formation professionnelle et du budget, tient à la nécessité pour l’État de pouvoir mieux appuyer ses politiques en faveur de l’emploi grâce à une meilleure coordination entre les acteurs du service public de l’emploi, et doit également permettre d’engager la structure dans un redressement financier durable sur les bases d’un modèle économique pérenne.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 Conformément à l’article L. 5315-1 du code du travail, l’Agence nationale pour la formation professionnelle des adultes (AFPA) contribue à :
 
@@ -4396,7 +4288,6 @@ Les publics cibles visés sont élargis et permettront aux régions de tenir com
 Deux types de formation sont éligibles au financement additionnel de l’État. D’une part les formations préalables (compétences socles, illettrisme, illectronisme, français langues étrangères) et d’autre part les formations liées à des métiers qui recrutent ou en tension, à définir dans une liste spécifique à chaque contractualisation. Les montants alloués à ces deux types de formation sont définis dans chaque contractualisation.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 121 -->
 
 Une partie du financement sera allouée à des actions d’amélioration des catalogues et de l’accès aux formations. Chaque Président de Conseil Régional définira ce budget forfaitaire dans la limite de 4 % maximum du budget PRIC total au niveau régional.
 
@@ -4429,7 +4320,6 @@ La contribution de l’État proposée en PLF au titre du dispositif FOAD en 202
 Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 ##### Formations bénéficiant aux salariés des Entreprises Adaptées (PIC EA)
 
@@ -4466,7 +4356,6 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 Le contrat à impact est un partenariat entre le public et le privé destiné à favoriser l’émergence de projets sociaux et environnementaux innovants. Ces contrats permettent le changement d’échelle de solutions identifiées sur le terrain et efficaces. L’investisseur privé et/ou public préfinance le projet et prend le risque de l’échec en échange d’une rémunération prévue d’avance en cas de succès. L’État ne rembourse qu’en fonction des résultats effectivement obtenus et constatés objectivement par un évaluateur indépendant.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 123 -->
 
 En 2024 sont prévus des restes à payer à hauteur de 8,71 M€ en crédits de paiements sur les Contrats à Impact Social financés par le Ministère du Travail, du Plein Emploi et de l’Insertion et engagés en 2022.
 
@@ -4511,7 +4400,6 @@ Pour répondre à ces deux enjeux, trois axes structurent ses missions :
 - La GEN regroupe les données d’acteurs clés afin de mettre en avant l’offre de formations disponible en France sur un seul site internet. Son moteur de recherche « GEN Scan » permet à l’utilisateur d’accéder à un catalogue de plus de 16 000 formations numériques pour trouver le parcours le plus adapté à ses besoins, selon ses critères (type de métier, niveau d’étude actuel ou visé, lieu de la formation…) ;
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 - Cet outil permet d’obtenir différentes représentations graphiques et géographiques des besoins en compétences par catégories de métiers et de l’offre de formation disponible. L’écart entre l’offre de formation et le besoin en compétences permet de générer un indice de tension.
 
@@ -4548,7 +4436,6 @@ A cette fin, l’ANLCI a pour missions :
 - de fédérer les acteurs et d’optimiser les moyens affectés par l’État, les collectivités territoriales, les entreprises, les centres de ressources illettrisme, et la société civile à la lutte contre l’illettrisme et à l’accès aux compétences de base ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 125 -->
 
 - d’accompagner et de professionnaliser les acteurs qui réalisent des actions de lutte contre l’illettrisme et favorisent l’accès aux compétences de base.
 
@@ -4585,7 +4472,6 @@ La dotation PIC intégrée au PLF 2024 au titre du dispositif Prépa Compétence
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 ##### Promo 16-18
 
@@ -4624,7 +4510,6 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 127 -->
 
 #### SOUS-ACTION
 
@@ -4661,7 +4546,6 @@ Depuis le 1er janvier 2023 il n’est plus possible pour une entreprise de mettr
 Le montant inscrit en PLF 2024 au titre de l’activité partielle de longue durée s’élève à 158,12 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 Le montant inscrit au PLF 2024 pour le financement de l’activité partielle et de l’activité partielle de longue durée s’élève à 225,88 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -4698,7 +4582,6 @@ Cette dépense constitue un transfert aux ménages, aux entreprises et aux autre
 Les engagements de développement de l’emploi et des compétences (EDEC), conclus entre l’État et les branches professionnelles permettent d’apporter un appui technique et financier aux branches et organisations professionnelles, en lien avec leurs opérateurs de compétence, pour réaliser des travaux de prospective, d’ingénierie de formation et de certification, accompagner les TPE PME dans leur stratégie RH et développer des plans d’action opérationnels pour améliorer l’attractivité des métiers, répondre aux tensions de recrutement.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 129 -->
 
 Les EDEC sont également conduits par les services du ministère en charge du travail en région et viennent soutenir les projets des organisations professionnelles dans les territoires.
 
@@ -4731,7 +4614,6 @@ Les crédits inscrits au PLF 2024 pour le financement des marchés d’appui aux
 Aux côtés de l’enseignement scolaire et de la formation continue, la validation des acquis de l’expérience professionnelle (VAE) constitue une voie d’accès à la certification. Toute personne engagée dans la vie active peut demander la validation des acquis de son expérience. Toutes les certifications inscrites au répertoire national des certifications professionnelles (RNCP) peuvent être obtenues par la voie de la VAE, dès lors que le certificateur l’autorise.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 Au niveau économique, la VAE contribue à résoudre les tensions de recrutement. Elle revêt également une dimension sociale majeure, en permettant la valorisation des compétences acquises tout au long de la vie, l’accès et la montée en qualification et la promotion de parcours professionnels divers.
 
@@ -4778,7 +4660,6 @@ L’accès à la certification peut nécessiter plusieurs étapes : l’évalua
 Après avoir poursuivi son engagement en 2023, l’État ne financera plus directement ce dispositif en 2024.Celui-ci sera en effet pris en charge par les Régions.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 131 -->
 
 En 2024, l’État intervient donc sur le financement reste à payer à hauteur de 5,44 M€ en crédits de paiement uniquement.
 
@@ -4813,7 +4694,6 @@ A l’expérimentation REVA succède le déploiement de la réforme de la VAE et
 Afin de répondre en urgence à la crise sanitaire, le FNE-Formation a été adapté en 2020, 2021 et 2022 afin de renforcer massivement les compétences des salariés placés en activité partielle et d’accompagner les parcours de formation structurés pour les salariés placés en activité partielle ou les salariés des entreprises en difficultés ou en mutation et/ou en reprise d’activité. En 2023, le FNE-Formation a été recentré sur les actions de transitions écologiques, alimentaire et numérique. En 2024, le FNE-Formation doit permettre de poursuivre ces efforts sur les transitions.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 L’enveloppe allouée en 2024 à ce dispositif s’établit à 273,42 M€ en AE et 245 M€ en CP.
 
@@ -4857,7 +4737,6 @@ L’opérateur France compétences, intervenant dans le champ de la formation pr
 - financer les opérateurs du conseil en évolution professionnelle (CEP) pour les actifs occupés hors agents publics ;
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 133 -->
 
 - établir et actualiser le répertoire national des certifications professionnelles (RNCP) et le répertoire spécifique, dans le cadre de l’obligation de certification des organismes de formation souhaitant bénéficier de fonds publics depuis le 1er janvier 2021 ;
 
@@ -4888,7 +4767,6 @@ Le Centre pour le développement de l’information sur la formation permanente 
 Il a pour mission d’élaborer, de capitaliser et de diffuser l’information et la documentation d’intérêt national à destination des pouvoirs publics, des partenaires sociaux et des professionnels de l’orientation et de la formation. Il est également chargé de développer et de diffuser des supports d’information, de formation et de documentation à destination du grand public via des portails Internet.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 La subvention pour charges de service public de l’État à Centre INFFO s’élève pour 2024 à 3,83 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -4923,7 +4801,6 @@ Les Groupements d’employeurs pour l’insertion et la qualification (GEIQ) fon
 Les GEIQ qui organisent, dans le cadre du contrat de professionnalisation ou du contrat d’apprentissage, des parcours d’insertion et de qualification peuvent bénéficier d’une aide de l’État lorsque ces parcours d’accompagnement sont réalisés au profit de personnes rencontrant des difficultés d’insertion particulières répondant à un cahier des charges établi par la fédération française des GEIQ et approuvé par le ministre chargé de l’emploi.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 135 -->
 
 Les crédits inscrits en PLF 2024 s’élèvent à 13,5 M€ en autorisations d’engagement et en crédits de paiements afin de financer 10 000 aides à l’accompagnement. D’autres ressources publiques (notamment issues du Fonds social européen ou des conseils régionaux) ou privées peuvent cofinancer les projets.
 
@@ -4966,7 +4843,6 @@ La contribution de l’État aux Carif-Oref et au Réseau des Carif-Oref s’él
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 ##### Les subventions aux organismes territoriaux dans le cadre des CPER
 
@@ -5007,7 +4883,6 @@ Le groupement a pour objet d’appuyer l’émergence, le développement et la p
 Le mouvement des tiers-lieux est composé d’acteurs qui apportent des réponses de proximité aux enjeux de notre société : acteurs de la transition écologique, du réemploi, des circuits-courts, de la relocalisation de la production, de la transition numérique, de l’accès à une alimentation locale, durable ou encore de la démocratisation des pratiques culturelles…
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 137 -->
 
 Les cinq missions clés du GIP sont :
 
@@ -5048,7 +4923,6 @@ En PLF pour 2024, les crédits inscrits au titre du financement de la nouvelle s
 Cette dépense constitue en nomenclature un transfert aux autres collectivités.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 ##### Offre insertion
 
@@ -5083,7 +4957,6 @@ En 2022, plus de 8 000 demandeurs d’emploi et 1 500 entreprises ont particip
 Impulsé en 2019, le programme s’amplifie avec le soutien du Ministère du Travail, du Plein Emploi et de l’Insertion et du Ministère des Sports et des Jeux Olympiques et Paralympiques : après 100 opérations financées nationalement en 2022 et 200 en 2023, ce sont 300 opérations qui seront financées en 2024 auxquelles s’ajouteront 200 opérations financées par des acteurs territoriaux (conseils régionaux, services déconcentrés, etc) pour atteindre 500 opérations organisées sur l’ensemble du territoire.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 139 -->
 
 En 2024, l’organisation par la France des jeux olympiques et paralympiques devrait entraîner la création de 160 000 emplois dans des secteurs tels que la sécurité privée ou la restauration qui sont sujets à de vives tensions de recrutement. Des opérations seront donc spécifiquement dédiées aux « métiers des JOP Paris 2024 », avec la participation des entreprises attributaires des marchés du comité d’organisation des jeux.
 
@@ -5124,7 +4997,6 @@ Le montant des crédits dédiés en PLF 2024 aux « clubs sportifs engagés »
 Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 ##### GIP Diag’oriente
 
@@ -5165,7 +5037,6 @@ Cette dépense constitue un transfert aux autres collectivités.
 Cette dépense constitue une subvention pour charges de service public.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 141 -->
 
 #### ACTION (28,8 %)
 
@@ -5203,7 +5074,6 @@ Le montant de la rémunération des stagiaires de la formation professionnelle (
 Les personnes bénéficiaires d’un dispositif de type appel à projets du Plan d’Investissement dans les compétences sont ainsi éligibles au versement d’une rémunération de stagiaire de la formation professionnelle, si par ailleurs elles ne perçoivent pas de rémunération. Cela concerne les dispositifs Prépa compétences, Insertion Professionnelle pour les Réfugiés, 100 % inclusion, Maraudes Numériques, et plus largement ceux de l’Offre Inclusion ainsi que Promo 16-18 (sur le seul volet de la protection sociale). Par ailleurs, les travaux de préfiguration de France travail ont permis de mettre en évidence la nécessité de pérenniser une offre d’accompagnement spécifique pour ces publics. Une « offre inclusion » doit ainsi permettre de répondre et prolonger les enjeux posés dans ces AAP sur le repérage, la remobilisation et l’accompagnement global en lien avec l’offre de France travail et dans une logique de complémentarité. Le bénéfice de cette offre ouvrira droit à rémunération.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 Le coût estimé de ce droit à rémunération pour l’État s’élève en PLF 2024 à 34 M€ en autorisations d’engagement et 13,6 M€ en crédits de paiement.
 
@@ -5250,7 +5120,6 @@ La contribution de l’État proposée pour ce dispositif en PLF 2024 s’élèv
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 143 -->
 
 ##### AGIR
 
@@ -5283,7 +5152,6 @@ Une dotation de 970,09 M€ en autorisations d’engagement et en crédits de p
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -5316,7 +5184,6 @@ L’avantage consiste en une exonération de cotisations patronales d’assuranc
 L’exonération est accordée pendant cinq ans à partir de la date d’implantation ou de création de l’entreprise dans la ZRD. Son montant fait l’objet d’une réduction d’un tiers la quatrième année et de deux tiers la cinquième année de son bénéfice.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 145 -->
 
 Depuis le 1er janvier 2022 il a été mis fin à la compensation par crédits budgétaires de la baisse de 6 points des cotisations employeurs au titre de la maladie pour les rémunérations inférieures à 2,5 SMIC introduite au 1er janvier 2019 dans le cadre de la transformation du CICE, le « bandeau maladie », et la prise en charge par une fraction de TVA affectée aux caisses de sécurité sociale pour solde de tout compte s’y est substituée.
 
@@ -5347,7 +5214,6 @@ Une dotation de 56,15 M€ en autorisations d’engagement et en crédits de pa
 Cette dépense constitue en nomenclature un transfert aux entreprises.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -5378,7 +5244,6 @@ Le volet crédit professionnel solidaire du FCS facilite l’accès au prêt des
 Le FCS intervient, soit en dotant des fonds de garantie existants, soit par engagement de signature sur des portefeuilles de prêts, par un apport en garantie allant jusqu’à 50 % des encours de crédit professionnel et de micro-crédit social.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 147 -->
 
 Les crédits prévus en PLF 2024 s’élèvent sur le programme 103 à 21 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -5411,7 +5276,6 @@ En 2024, les crédits État dédiés à ce dispositif s’élèvent à 3 M€ e
 Cette dépense constitue un transfert aux entreprises.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -5448,7 +5312,6 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 La déduction forfaitaire de cotisations sociales applicable aux particuliers employeurs vise à diminuer le coût du travail pour développer l’emploi dans le secteur des services à la personne et lutter contre l’emploi dissimulé. La réduction s’impute sur les cotisations patronales d’assurance maladie, famille, vieillesse et AT-MP. Elle n’est cumulable avec aucune autre exonération de cotisations sociales, ni avec l’application d’un taux ou d’assiettes spécifiques ou de montants forfaitaires de cotisations.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 149 -->
 
 L’article 99 de la loi n° 2015-1786 de finances rectificatives du 29 décembre 2015 a fixé la réduction de droit commun à 2 € par heure de travail effectuée (contre 0,75 € auparavant), à compter de décembre 2015.
 
@@ -5489,7 +5352,6 @@ Ce dispositif vise à favoriser le maintien à leur domicile des personnes fragi
 Les employeurs doivent être des personnes morales de droit public ou de droit privé déclarées en application de l’article L. 7232-1-1 du code du travail pour l’exercice d’une activité mentionnée à l’article D. 7231-1 du même code (associations, entreprises, centres communaux et intercommunaux d’action sociale, organismes habilités au titre de l’aide sociale ou conventionnés avec un organisme de sécurité sociale...).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 Les salariés concernés sont ceux d’une structure déclarée assurant une activité d’aide à domicile ou de services à la personne auprès d’une personne remplissant les conditions d’âge ou de dépendance fixées au I ou III de l’article L. 241-10 du code de la sécurité sociale, ainsi que :
 
@@ -5510,7 +5372,6 @@ Une dotation de 973,81 M€ en autorisations d’engagement et en crédits de p
 Cette dépense constitue en nomenclature un transfert aux entreprises.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Justification au premier euro Programme n° 103 151 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5556,7 +5417,6 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p152-t168 pages=152 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5575,7 +5435,6 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Opérateurs Programme n° 103 153 -->
 
 ## Opérateurs
 
@@ -5616,7 +5475,6 @@ Conformément à l’article L. 5315-2 du code du travail, dans le respect des c
 - de contribuer au développement des actions de formation en matière de développement durable et de transition énergétique.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLF 2024 -->
 
 ##### Perspective 2024
 
@@ -5660,7 +5518,6 @@ La subvention pour charges de service public de l’État à l’AFPA s’élèv
 (1) LFI et LFR le cas échéant
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Opérateurs Programme n° 103 155 -->
 
 #### OPÉRATEUR Centre info - Centre pour le développement de l'information sur la formation permanente
 
@@ -5689,7 +5546,6 @@ Enfin, Centre INFFO a vocation à conforter son rôle d’acteur central de la p
 La subvention pour charges de service public de l’État à Centre INFFO s’élève pour 2024 à 3,83 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p156-t151 pages=156 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5735,7 +5591,6 @@ France compétences, institution nationale publique créée le 1er janvier 2019 
 Née de la volonté de simplifier et de renforcer la gouvernance nationale par la création d’une institution nationale de référence, France compétences résulte de la fusion du Conseil national de l’emploi, de la formation et de l’orientation professionnelles (CNEFOP), du Fonds Paritaire de Sécurisation des Parcours Professionnels (FPSPP) et de la Commission nationale de la certification professionnelle (CNCP).
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Opérateurs Programme n° 103 157 -->
 
 A ce titre, l’opérateur est en charge de :
 
@@ -5768,7 +5623,6 @@ Néanmoins, la situation financière de l’établissement demeure déséquilibr
 ##### Le PLF 2024 prévoit une subvention à l’opérateur de 2 500 M€ en autorisations d’engagement et en crédits de paiement afin de soutenir la trésorerie de l’opérateur.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p158-t151 pages=158 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5812,7 +5666,6 @@ Pour ce faire, il fédère et anime un réseau de 70 000 entreprises (à septem
 Le groupement développe, sur la base de ces engagements volontaires portés par les entreprises, des partenariats entre l’État et les entreprises pour favoriser l’emploi de tous publics, et ce sur l’ensemble du territoire par l’intermédiaire de 101 clubs départementaux co-pilotés par l’État et les entreprises, notamment dans le cadre d’actions de communication.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Accompagnement des mutations économiques et développement de l'emploi Opérateurs Programme n° 103 159 -->
 
 Les membres du GIP sont l’État, représenté par le ministre chargé de l’emploi, Pôle emploi et l’association des entreprises mécènes de la communauté « Les entreprises s’engagent ».
 
@@ -5851,7 +5704,6 @@ En PLF 2024, la subvention de l’État au GIP « Les entreprises s’engagent�
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5879,7 +5731,6 @@ En PLF 2024, la subvention de l’État au GIP « Les entreprises s’engagent�
 ##### MINISTRE CONCERNÉ : OLIVIER DUSSOPT, MINISTRE DU TRAVAIL, DU PLEIN EMPLOI ET DE L'INSERTION
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5914,7 +5765,6 @@ Au fur et à mesure des évolutions du droit et des conventions collectives, le 
 ##### Le renouvellement général des conseillers prud’hommes a conduit à la nomination de 12960 conseillers prud’hommes par l’arrêté du 2 décembre 2022 pour la mandature 2023-2025.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Présentation stratégique Programme n° 111 163 -->
 
 Dans le prolongement de ce renouvellement général, et après la mise en place en 2023 du nouveau cycle conventionnel de formation continue des conseillers prud’hommes, l’année 2024 sera consacrée au suivi qualitatif renforcé de ces nouvelles conventions et au développement d’actions d’animation de réseaux avec les organismes de formation.
 
@@ -5947,7 +5797,6 @@ L’année 2024 verra la poursuite de la diffusion des dispositifs de partage de
 ##### L’année 2024 sera également dédiée à la poursuite de la mise en œuvre de l’index de l’égalité professionnelle : l’ensemble des textes pris prévoit l’obligation de résultat en matière d’égalité salariale, et visent plus de 35 000
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation stratégique PLF 2024 -->
 
 entreprises en France, et engagent également les services de l’État dans un ensemble d’actions combinant sensibilisation, outillage, accompagnement et contrôle.
 
@@ -5970,7 +5819,6 @@ Des campagnes locales seront également mises en œuvre dans les départements e
 Les services de l’inspection du travail seront également fortement mobilisés sur les jeux olympiques et paralympiques qui nécessiteront une présence forte tant sur les phases préparatoires que sur la durée des évènements, sur les problématiques de protection de la santé et de la sécurité des travailleurs, de travail illégal et de fraudes mais également de conditions de travail ou encore d’emploi précaire ou de durée du travail.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Présentation stratégique Programme n° 111 165 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -5997,7 +5845,6 @@ INDICATEUR 2.2 : Part des interventions des services de l'inspection du travail 
 ##### INDICATEUR 4.1 : Part des entreprises qui déclarent l'index égalité femmes-hommes
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6040,7 +5887,6 @@ Le numérateur :  Nombre d’interventions réalisées « sur site » (hors DG
 Le dénominateur :  Nombre total d’interventions x 100
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 167 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -6069,7 +5915,6 @@ Par ailleurs, l’objectif de l’action du SIT, outre la sanction des comportem
 Le contrôle des lieux présentant les risques les plus importants est prioritaire. Cette priorité est justifiée par le nombre important d’accidents du travail et de maladies professionnelles qui trouvent leur origine dans les métiers du BTP.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -6118,7 +5963,6 @@ Les champs couverts par le PST4 ne représentent qu’une partie de l’activit�
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 169 -->
 
 Précisions méthodologiques
 
@@ -6153,7 +5997,6 @@ L’ordonnance n° 2017-1386 du 22 septembre 2017 relative à la nouvelle organ
 Les ordonnances réaffirment également le rôle de régulation de la branche dans la construction de l’ordre social en prévoyant sa primauté dans treize domaines notamment dans les domaines présentant des enjeux de régulation de la concurrence, tout en veillant à la prise en compte des spécificités et des besoins des petites entreprises. La procédure d’extension connaît deux évolutions majeures introduites par les ordonnances n° 2018-1385 et 2018-1388 du 22 septembre 2017 relatives au renforcement de la négociation collective : la ministre ne peut étendre que les accords qui contiennent des clauses relatives aux TPE et un groupe d’experts est instauré, chargé d’apprécier les impacts socio-économiques de l’extension des accords.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLF 2024 -->
 
 Par ailleurs, l’article 8 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat a fixé une durée maximale de deux mois pour la procédure d’extension des accords de branche concernant exclusivement les salaires lorsque le salaire minimum interprofessionnel de croissance a augmenté au moins deux fois en application des articles L. 3231-5, L. 3231-6 à L. 3231-9 ou L. 3231-10 au cours des douze mois précédant leur conclusion, afin de permettre une entrée en vigueur rapide des accords relatifs aux salaires dans l’ensemble des branches professionnelles.
 
@@ -6189,7 +6032,6 @@ Mode de calcul : L’indicateur mesure l’importance prise par la négociation
 L’ordonnance du 22 septembre 2017 relative au renforcement de la négociation collective a approfondi le mouvement initié depuis 2015, consistant à donner davantage de marge de manœuvre aux partenaires sociaux dans la définition de leur agenda social. Ils peuvent désormais choisir les thèmes de négociation et les périodicités dans les limites fixées par l’ordre public. Par ailleurs, l’ordonnance précitée avait pour objectif principal de favoriser la négociation collective en entreprise, notamment au sein des plus petites d’entre elles.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 171 -->
 
 En 2023, les acteurs de la négociation collective, tant au niveau de la branche que de l’entreprise, continueront de s’approprier progressivement les outils à leur disposition pour renforcer le dialogue social. Si l’évolution du nombre d’accords conclus a marqué le pas en 2021, comme il l’avait fait en 2020, avec une baisse de la majorité des indicateurs par rapport à 2019 liée au contexte sanitaire qui a entravé les négociations de branche et d’entreprise, la négociation en entreprise connaît un rebond important en 2022, avec des chiffres records à tous les niveaux, qui devraient se maintenir en 2023 puis en 2024. Alors qu’un nombre toujours plus important de politiques publiques s’appuient, pour leur mise en œuvre, sur le levier de l’accord d’entreprise, leur nombre devrait continuer à croître progressivement dans les années qui viennent, au fur et à mesure d’une diffusion de la culture du dialogue social dans les entreprises, notamment les plus petites d’entre elles.
 
@@ -6218,7 +6060,6 @@ Cet indicateur est calculé sur la période comprise entre la demande d’extens
 Depuis plusieurs années, la DGT a mis en œuvre un plan d’action visant à limiter le stock des accords en cours d’extension et par là même à réduire le délai d’extension des accords. Les actions menées en coordination avec l’ensemble des bureaux instructeurs des directions du ministère du travail et, plus largement, des services des ministères sociaux, qui contribuent à la procédure d’extension permettent d’atteindre les objectifs fixés s’agissant de la part des accords de branche étendus en moins de six mois. Les effets positifs de ces mesures se confirment également sur le délai moyen d’extension des accords qui est passé de 123 jours en 2021 à 101 jours en 2022 (67 jours pour les accords salaires soumis à la procédure accélérée et 135 jours pour les autres textes soumis à la procédure normale). Ces chiffres sont d’autant plus à saluer qu’ils s’inscrivent dans un contexte marqué par une forte augmentation du nombre d’accords de branche conclus et faisant l’objet d’une demande d’extension. En 2022, 1 271 demandes d’extension ont été ainsi enregistrées. On en comptabilisait 922 en 2021. Afin de confirmer ces très bonnes performances, la cible de l’indicateur est réévaluée à 85 % pour les années 2024 et 2025.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 4 – Agir pour la réduction des inégalités professionnelles entre les femmes et les hommes
 
@@ -6262,7 +6103,6 @@ Dénominateur :  Nombre total d’entreprises et d’UES ayant un index calculab
 [^2]: 2 e sous indicateur
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 173 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -6281,7 +6121,6 @@ Le second sous indicateur mesure la qualité du résultat global des entreprises
 Compte tenu du niveau déjà atteint (91 % des entreprises qui répondent atteignent le niveau de 75 points en 2023), là aussi, une progression modérée est attendue sur la durée : 92 % en 2024, puis une progression annuelle de 1 % sur la période.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6322,7 +6161,6 @@ Compte tenu du niveau déjà atteint (91 % des entreprises qui répondent attei
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Présentation des crédits et des dépenses fiscales Programme n° 111 175 -->
 
 <!-- tableau id=p175-t227 pages=175 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -6367,7 +6205,6 @@ Compte tenu du niveau déjà atteint (91 % des entreprises qui répondent attei
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6399,10 +6236,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Présentation des crédits et des dépenses fiscales Programme n° 111 177 -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -6422,7 +6257,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 179 -->
 
 ### Dépenses pluriannuelles
 
@@ -6475,7 +6309,6 @@ Après leur mise en place en 2017, le renouvellement des membres des commissions
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2024 -->
 
 Dans leurs différents cycles, les projets de mesure de la représentativité mobilisent la maîtrise d’œuvre et l’assistance à maîtrise d’ouvrage nécessaires aux développements et aux refontes de systèmes d’informations dédiés afin de permettre les adaptations nécessaires à leurs évolutions.
 
@@ -6502,7 +6335,6 @@ Le montant total des projets relatifs aux SI représentativité s’élève à 4
 Ces projets génèrent des gains métiers importants. Ils permettent d’optimiser la connaissance de la représentativité des OS et des OP dans les entreprises, ainsi que la qualité des données et leur collecte, en garantissant la fiabilité des résultats des différentes représentativités. En revanche, ils ne génèrent pas de gains quantitatifs (en crédits ou ETPT) pour le ministère.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 181 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6548,7 +6380,6 @@ Au 31 décembre 2023, les engagements non couverts par des paiements, à hauteur
 -0,8 M€ au titre d’actions engagées dans le cadre de l’accompagnement du PST4 et des PRST.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -6591,7 +6422,6 @@ L’Anses pilote notamment le Programme national de recherche en Environnement-S
 - L’Agence nationale pour l’amélioration des conditions de travail (ANACT), à hauteur de 11,29 M€ en AE et CP. La mission principale de l’établissement est de concevoir, promouvoir et transférer, auprès des acteurs de l’entreprise, et notamment des PME et TPE, des outils et des méthodes permettant l’amélioration des conditions de travail. Les priorités et les objectifs actuels sont définis dans le cadre du contrat d’objectifs et de performance (COP) 2021-2025, établi en lien avec les priorités gouvernementales et après concertation des partenaires sociaux. Du fait de sa mission, et sur toute sa durée, l’ANACT est un acteur principal de la mise en œuvre du plan santé au travail 4 (PST 4).
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 183 -->
 
 - Dans le cadre de la mise en œuvre des dispositions de la loi du 2 août 2021 pour le renforcement de la santé au travail, l’agence a été réorganisée, avec notamment l’intégration de son réseau territorial à l’opérateur. Le montant de la SCSP est redimensionné pour garantir la soutenabilité budgétaire de l’établissement.
 
@@ -6631,7 +6461,6 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 Le droit du travail doit répondre à une double exigence : assurer le respect des droits fondamentaux des salariés et contribuer à la performance des entreprises, source de croissance et d’emploi.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2024 -->
 
 C’est pourquoi il importe de définir des règles équilibrées conciliant efficacité économique et progrès social, de les rendre accessibles aux usagers et de veiller à leur pleine application, en prévenant et corrigeant les situations illégales.
 
@@ -6678,7 +6507,6 @@ La formation des conseillers prud’hommes est assurée par des établissements 
 - 0,732 M€ en AE et en CP sont destinés aux services déconcentrés pour la prise en charge des dépenses liées aux fonctions exercées par les conseillers du salarié telles que prévues par les articles L. 1232-10, L.1232-11, D.1232-7, D.1232-8, D.1232-8 et D.1232-11 du code du travail (remboursements aux employeurs des salaires maintenus pendant les absences du conseiller du salarié pour l’exercice de sa mission ainsi que des avantages et des charges sociales correspondants, remboursement des frais de déplacement supportés par les conseillers du salarié pour l’accomplissement de leur mission, versement de l’indemnité forfaitaire annuelle au conseiller du salarié ayant au moins réalisé quatre interventions dans l’année). Cette dépense constitue à la fois un transfert aux ménages (0,40 M€), via les remboursements des frais de déplacement et le versement de l’indemnité forfaitaire annuelle aux conseillers ayant exercé au moins quatre interventions dans l’année, et un transfert aux entreprises (0,36 M€), via le remboursement aux employeurs des salaires maintenus pendant les absences des conseillers des salariés pour l’exercice de leur mission, ainsi que des avantages et charges sociales correspondants ;
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 185 -->
 
 - 0,08 M€ en AE et en CP serviront à payer les cotisations pour la couverture du risque « accident du travail » des conseillers du salarié pendant l’exercice de leur mission. Dans la nomenclature, cette dépense constitue un transfert aux autres collectivités ;
 
@@ -6712,7 +6540,6 @@ La politique du travail ne peut se construire et s’appliquer sans la participa
 La place croissante accordée à la négociation collective dans l’élaboration de la norme sociale conduit à renforcer la légitimité des acteurs et des accords collectifs. La loi du 28 août 2008 portant rénovation de la démocratie sociale s’inscrit dans cette dynamique (sur le nouveau cadre de la représentativité syndicale) laquelle est renforcée par la loi du 05 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale (sur la réforme de la représentativité patronale ou sur le financement des organisations professionnelles).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p186-t215 pages=186 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6763,7 +6590,6 @@ Son périmètre d’intervention est le suivant :
 - Financement de la formation économique, sociale, environnementale et syndicale des salariés appelés à exercer des responsabilités syndicales.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 187 -->
 
 L’année 2024 verra le renouvellement de la convention triennale de financement du fonds paritaire et des conventions triennales conclues avec les douze organismes agréés par le ministère du travail pour assurer la formation économique, sociale, environnementale et syndicale des salariés appelés à exercer des responsabilités syndicales.
 
@@ -6789,7 +6615,6 @@ L’action 04 « Lutte contre le travail illégal » ne porte pas de crédit. 
 L’action 04 « Lutte contre le travail illégal » ne porte pas de crédit. Elle sous-tend l’action de l’inspection du travail, dont les crédits de rémunération sont portés par le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » de la mission « travail et emploi » et les moyens de fonctionnement par le programme 354 « Administration territoriale de l’État » de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p188-t161 pages=188 -->
 - **Titre** : ACTION 06 – Renforcement de la prévention en santé au travail
@@ -6803,7 +6628,6 @@ L’action 04 « Lutte contre le travail illégal » ne porte pas de crédit. 
 Le PLF pour 2022 a créé l’action n° 6 « Renforcement de la sécurité santé au travail », pour porter les crédits permettant de financer les actions initiées dans le cadre de la loi n° 2021-1018 du 02 août 2021 pour renforcer la prévention en santé au travail. Les dispositifs financés en 2022 et 2023 n’ayant pas vocation à être pérennes, ils ne bénéficient pas de financement en 2024.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 189 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6836,7 +6660,6 @@ Le PLF pour 2022 a créé l’action n° 6 « Renforcement de la sécurité sa
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p190-t140 pages=190 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -6855,7 +6678,6 @@ Le PLF pour 2022 a créé l’action n° 6 « Renforcement de la sécurité sa
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Opérateurs Programme n° 111 191 -->
 
 ## Opérateurs
 
@@ -6894,7 +6716,6 @@ Ainsi, l’agence a pour missions principales de :
 - piloter le fonds pour l’amélioration des conditions de travail (Fact).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Opérateurs PLF 2024 -->
 
 ##### Pilotage et gouvernance stratégique
 
@@ -6933,7 +6754,6 @@ L’axe consacré au pilotage du COP développe les priorités et objectifs util
 - à consolider sa politique de partenariats afin de maintenir et diversifier les financements du réseau aux différents niveaux territoriaux et au-delà à conforter la soutenabilité de son modèle économique et financier ;
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2024 Amélioration de la qualité de l'emploi et des relations du travail Opérateurs Programme n° 111 193 -->
 
 - à préserver dans sa gouvernance la place des parties prenantes locales, en particulier les partenaires sociaux au niveau régional et les conseils régionaux;
 
@@ -6979,7 +6799,6 @@ Les crédits alloués à l’ANACT se répartissent en :
 - 11,29 M€ au titre de la subvention pour charge de service public de l’opérateur qui, après une augmentation temporaire durant l’année 2023 pour accompagner la fusion de l’Anact avec les Aract, retrouve son niveau d’origine majoré de 1,52 M€ pour prendre en compte l’évolution du périmètre de l’opérateur ;
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Opérateurs PLF 2024 -->
 
 - 3,4 M€ au titre des transferts : 3,2 M€ au titre de la subvention annuelle au Fonds d’amélioration des conditions de travail (FACT), en augmentation de 1,2 M€ pour permettre la poursuite de la diversification des appels à projet, et 0,2 M€ pour le financement du réseau ARESO.
 
@@ -7009,7 +6828,6 @@ Les crédits alloués à l’ANACT se répartissent en :
 ##### MINISTRE CONCERNÉ : OLIVIER DUSSOPT, MINISTRE DU TRAVAIL, DU PLEIN EMPLOI ET DE L'INSERTION
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7038,7 +6856,6 @@ Par ailleurs, l’année 2024 voit la pérennisation des emplois temporaires ins
 Ainsi, deux ans après la mise en œuvre de la réforme de l’organisation territoriale de l’État qui a profondément touché les ministères sociaux et particulièrement les services déconcentrés du ministère du travail, du plein emploi et de l’insertion, les emplois accordés au titre des sureffectifs supportés par le ministère sont maintenus (120 ETPT). Cette décision vient mettre un terme aux ajustements des plafonds réalisés depuis deux ans afin d’accompagner la résorption des agents restant en surnombre après la réforme OTE.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation stratégique Programme n° 155 197 -->
 
 En outre, les renforts initialement dédiés à l’accompagnement des restructurations économiques et du plan de relance dans les services déconcentrés sont maintenus à hauteur de 105 ETPT. Les missions des délégués à l’accompagnement des reconversions professionnelles s’orienteront désormais vers les politiques de ré industrialisation des territoires, de mutations économiques et d’industrie verte, dans le contexte de France 2030.
 
@@ -7067,7 +6884,6 @@ Enfin, hors dépenses de personnel, 3,4 M€ de moyens supplémentaires sont in
 ##### INDICATEUR 3.1 : Notoriété des travaux d'études, statistiques, recherche et évaluation
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7107,7 +6923,6 @@ Il est piloté par la Direction des ressources humaines du Secrétariat généra
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Objectifs et indicateurs de performance Programme n° 155 199 -->
 
 Précisions méthodologiques
 
@@ -7158,7 +6973,6 @@ Les bénéficiaires de l’obligation d’emploi définie aux articles L5212-2 e
 Jusqu’en 2020, ce taux pouvait intégrer des dépenses dites « déductibles » : dépenses liées au handicap donnant lieu à des unités déductibles de l’ensemble de l’effectif.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Objectifs et indicateurs de performance PLF 2024 -->
 
 Depuis 2017, les données sont issues du logiciel de gestion des personnels, RenoiRH, renseigné par chaque gestionnaire, régional ou central. La DRH réalise une requête permettant de connaître le taux, dans le calendrier imparti par le Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP). Les données présentées en RAP sont provisoires, et font l’objet d’une consolidation au 30 juin de l’année N+1.
 
@@ -7187,7 +7001,6 @@ Il permet la déclinaison ministérielle de l’indicateur « gains relatifs au
 L’indicateur est en cours de redéfinition dans le contexte du nouveau Plan des achats de l’État (PAE).
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Objectifs et indicateurs de performance Programme n° 155 201 -->
 
 ##### 2.2 : Respect des coûts et délais des grands projets
 
@@ -7232,7 +7045,6 @@ La comptabilisation des gains et pertes achat est renseigné dans l’applicatio
 Lors du comité interministériel des achats de juillet dernier la DAE a annoncé la production d’une nouvelle fiche méthodologique sur les indicateurs de performance des achats publics (accès aux PME, innovation, dispositions sociales et environnementales, et performance économique).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7255,7 +7067,6 @@ De plus, pour optimiser la performance économique des achats, une démarche de 
 Enfin, jusqu’à présent, la collecte des gains achats faisait l’objet d’une campagne annuelle en fin d’exercice. Le changement de méthode de saisie au fil de l’eau des gains achat dans l’application des achats de l’État (APPACH) réalisé en 2022, est toujours en cours d’appropriation par les acteurs ministériels. A noter que ce SI est en cours de stabilisation. L’interface PLACE CHORUS, particulièrement attendue par les services, reste par ailleurs à consolider.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Objectifs et indicateurs de performance Programme n° 155 203 -->
 
 #### INDICATEUR
 
@@ -7303,7 +7114,6 @@ L’objectif de cet indicateur est de mesurer l’amélioration de la qualité d
 Le choix de cet objectif s’explique par la nécessité de développer une politique de mise à disposition d’informations statistiques et d’études afin de répondre à une demande croissante de connaissances et d’évaluations de la part des décideurs publics et acteurs du monde économique et social. Cette demande est portée par les évolutions du cadre législatif et réglementaire, par les mutations du marché du travail et par l’attention permanente portée à l’efficacité de la dépense publique. Plus largement, une telle politique de mise à disposition de données statistiques et d’études vise aussi à éclairer le débat public sur les questions du travail, de l’emploi et de la formation professionnelle.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Objectifs et indicateurs de performance PLF 2024 -->
 
 La maquette de performance de cet objectif a évolué en 2021, afin de mieux mesurer la notoriété et la visibilité des travaux de la Dares. L’indicateur « Notoriété des travaux d’études, statistiques, recherche et évaluation » est enrichi et se décline désormais en 3 sous indicateurs :
 
@@ -7352,7 +7162,6 @@ La Dares prévoit un nombre de citations dans la presse légèrement plus élev�
 Concernant les audiences du site internet de la Dares, les cibles 2024, 2025 et 2026 correspondent à une stabilisation des audiences à un niveau de visites beaucoup plus élevé que celui de l’ancien site mais inférieur au niveau exceptionnel atteint grâce aux publications Covid-19 en 2022. Cet objectif devrait être rempli par la mise en ligne de davantage de data visualisations, la mise en place d’échanges de visibilité avec d’autres acteurs du secteur travail-emploi (Pôle emploi par exemple) et par la multiplication des contenus satellites des publications.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation des crédits et des dépenses fiscales Programme n° 155 205 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7425,7 +7234,6 @@ Concernant les audiences du site internet de la Dares, les cibles 2024, 2025 et 
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p206-t498 pages=206 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -7455,7 +7263,6 @@ Concernant les audiences du site internet de la Dares, les cibles 2024, 2025 et 
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation des crédits et des dépenses fiscales Programme n° 155 207 -->
 
 <!-- tableau id=p207-t225 pages=207 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -7489,7 +7296,6 @@ Concernant les audiences du site internet de la Dares, les cibles 2024, 2025 et 
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -7529,7 +7335,6 @@ Concernant les audiences du site internet de la Dares, les cibles 2024, 2025 et 
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 209 -->
 
 Aucun transfert de titre 2 n’est prévu en PLF 2024.
 
@@ -7571,7 +7376,6 @@ Par ailleurs, les 105 emplois autorisés en 2023 pour le recrutement de délég
 Aucune mesure de périmètre, ni mesure de transfert n’est prévue.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p210-t178 pages=210 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -7623,7 +7427,6 @@ Les entrées prévues en 2023 (hors promotions vers la catégorie d’emplois su
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 211 -->
 
 <!-- tableau id=p211-t128 pages=211 -->
 - **Unité** : (en ETP)
@@ -7669,7 +7472,6 @@ La catégorie « Autres » correspond aux élèves inspecteurs du travail, ain
 La répartition du plafond d’emplois est indicative.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 Elle est établie, avant schéma d’emploi, sur la base du poids des effectifs affectés à la mise en œuvre de chaque politique publique et aux fonctions de soutien, tel qu’observé, pour les services territoriaux, dans l’enquête activité réalisée au 31 décembre 2022 et, pour l’administration centrale, de la situation des effectifs au 31 décembre 2022.
 
@@ -7742,7 +7544,6 @@ Cette répartition ne vaut pas autorisation de recrutements ; elle ne préjuge 
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 213 -->
 
 ##### Socle Exécution 2023 retraitée
 
@@ -7771,7 +7572,6 @@ La ligne « autres » des dépenses au profil atypique correspond à la masse 
 La ligne « prestations sociales » correspond à l’augmentation de la prise en charge des frais de transports (0,5 M€), pour un coût total en année pleine de 0,8 M€.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p214-t136 pages=214 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -7823,7 +7623,6 @@ Les mesures catégorielles prévues en 2024 s’élèvent à 7,3 M€. Elles co
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 215 -->
 
 Les crédits d’action sociale -hors titre 2- se répartissent sur cinq postes :
 
@@ -7838,7 +7637,6 @@ Les crédits d’action sociale -hors titre 2- se répartissent sur cinq postes�
 - Le poste Autres correspond majoritairement aux prestations d’action sociale destinées à l’insertion professionnelle des agents en situation de handicap.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -7870,7 +7668,6 @@ Les crédits d’action sociale -hors titre 2- se répartissent sur cinq postes�
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 217 -->
 
 ### Justification par action
 
@@ -7910,7 +7707,6 @@ Le programme 155 accompagne le déploiement du PIC.
 Dans le cadre de la mise en œuvre du PIC, les crédits de modernisation financent le recours à des prestataires extérieurs principalement pour des missions de conseil ou d’études. Ces ressources ont notamment été mobilisées par le passé sur des prestations d’AMO, sur le plan de digitalisation et d’hybridation des formats de formation professionnelle. Ces crédits serviront à financer de nouvelles prestations dont notamment une prestation de contrôle de service fait sur la politique de formation des salariés en IAE.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 ###### Systèmes d’information : 7,5 M€ en AE et 7,5 M€ en CP
 
@@ -7948,7 +7744,6 @@ Pour 2024, au titre de l’évaluation du PIC, la Direction de l’Animation de 
 L’action n° 07 permet d’assurer la traçabilité des crédits européens reçus au titre de l’assistance technique du Fonds social européen (FSE).
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 219 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7984,7 +7779,6 @@ Ces crédits doivent également permettre, pour 3,49 M€, en T2, de rémunére
 L’action n° 08 porte, d’une part, les crédits de fonctionnement courant du Service de l’inspection du travail et des affaires sociales (SITAS) de la collectivité de Wallis-et-Futuna et, d’autre part, les crédits destinés à couvrir les frais de justice du ministère du travail, du plein emploi et de l’insertion ainsi qu’une contribution en faveur de l’opérateur de coopération technique internationale Expertise France. Le champ de cette action se réduit à ces seules dépenses à la suite des évolutions de périmètre intervenues depuis 2017.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p220-t175 pages=220 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8026,7 +7820,6 @@ Une contribution d’un montant maximum de 193 306 € en AE et 193 280 € 
 L’action n° 09 permet de financer les dépenses liées aux systèmes d’information du ministère du travail, du plein emploi et de l’insertion sur le champ des projets applicatifs liés aux politiques publiques et à l’informatique statistique.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 221 -->
 
 <!-- tableau id=p221-t175 pages=221 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8069,7 +7862,6 @@ Ces différentes actions seront en outre parties prenantes de la feuille de rout
 Une enveloppe de 1,76 M€ en AE et en CP sur les crédits inscrits sur cette action est en outre destinée à l’informatique statistique, sous l’égide de la Dares.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 Au titre de 2024, la Dares financera le développement et déploiement du projet de création d’Environnements sécurisés de travail de la Dares et de la Drees (ESTRADD), en partenariat avec le Centre d’accès sécurisé aux données . Cette nouvelle infrastructure informatique vise à sécuriser les données des deux directions statistiques des ministères sociaux et à améliorer les conditions de travail quotidiennes des chargés d’études, s’adapter aux évolutions du cadre règlementaire et accompagner les évolutions des besoins métiers.
 
@@ -8107,7 +7899,6 @@ Les dépenses de communication peuvent être réparties en deux catégories :
 - Les dépenses transversales et d’appui à l’activité des services : elles sont récurrentes et recouvrent la production et la diffusion de documents imprimés ou en ligne (tels le bilan de la négociation collective, les dossiers de presse thématiques), la fourniture de services audiovisuels et photographiques, les abonnements à des services d’agence de presse ou de veille média, les dépenses de communication interne des ministères sociaux, la gestion des sites internet et des comptes du ministère sur les réseaux sociaux (maintenance, évolutions techniques, production de contenus), les dépenses relatives à l’organisation de colloques ou à la participation à des salons professionnels. En 2024, des dépenses nouvelles de marquage des sites internet et de mise en accessibilité des outils de communication viendront augmenter la part des dépenses transversales. Enfin, dans la continuité du chantier lancé en 2022, les sites internet des ministères sociaux feront l’objet d’une refonte motivée par des raisons techniques (accessibilité, obsolescence de l’outil de gestion de contenus) et éditoriale (optimisation du parcours utilisateur, du traitement éditorial et du référencement).
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 223 -->
 
 - Les dépenses destinées à accompagner les réformes et faire connaître les politiques publiques portées par le ministère dans les domaines du travail, de l’emploi, de l’insertion professionnelle et économique, de l’apprentissage, de la formation professionnelle, du dialogue social et de la prévention des accidents du travail et des maladies professionnelles, ainsi que de l’assurance vieillesse. Ces dépenses comprennent 2,5 M€ dédiés en particulier à la communication sur le contrat d’engagement jeune (CEJ). Cette communication accompagne le déploiement du dispositif avec pour objectif de le faire connaître aux jeunes, à leurs parents et aux entreprises et d’inciter les publics concernés à y recourir. Ces dépenses permettront notamment de mener une campagne de communication sur la prévention des accidents du travail graves et mortels. La lutte contre les accidents de travail graves et mortels est une orientation forte du quatrième Plan Santé au travail pour 2021-2025 (PST 4). La communication visera à informer et sensibiliser l’ensemble de la population active et des employeurs à leur prévention.
 
@@ -8140,7 +7931,6 @@ Pour rappel, les crédits d’études et de statistiques destinés au PIC sont i
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 Le montant des crédits inscrits pour 2024 sur l’action n° 12 reste stable par rapport à la LFI 2023.
 
@@ -8182,7 +7972,6 @@ L’action n° 13 regroupe l’ensemble des dépenses de personnel hors masse s
 - les dépenses d’accompagnement du management et des réorganisations des services.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 225 -->
 
 Cette action porte également la subvention pour charges de service public versée à l’Institut national du travail, de l’emploi et de la formation professionnelle (INTEFP).
 
@@ -8228,7 +8017,6 @@ Cette subvention, d’un montant de 13 373 032 € en AE et CP, est versée �
 Ces crédits visent à accompagner, sur le plan des ressources humaines, les réorganisations en administration centrale et dans les services territoriaux, au travers de mesures d’accompagnements collectifs et individuels des agents, de la mise en place de bilans de compétence, de formations des agents (conseillers en évolution professionnelle, agents en transition professionnelle, etc.), du recours à des consultants et à des experts de la transformation.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 Ces crédits sont destinés notamment à l’accompagnement individuel des parcours professionnels par la formation des conseillers en évolution professionnelle, au financement de formations d’adaptation à l’emploi, aux formations managériales. Il s’agit également d’actions d’accompagnement du management et des collectifs en administration centrale, dans le cadre de réorganisations des services.
 
@@ -8271,7 +8059,6 @@ Les agents concernés contribuent aux politiques de lutte contre le chômage et
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 227 -->
 
 Les crédits de l’action 15 couvrent la rémunération d’une partie des effectifs de la délégation générale à l’emploi et à la formation professionnelles (DGEFP) et d’une partie des effectifs des services déconcentrés. Les agents concernés contribuent aux politiques visant à prévenir et à prévoir l’impact des restructurations économiques.
 
@@ -8319,7 +8106,6 @@ Leur nombre est estimé à 4 301,19 ETPT annuels, soit 55,1 % du plafond d�
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 #### ACTION (2,9 %)
 
@@ -8366,7 +8152,6 @@ Les crédits de l’action 18 couvrent la rémunération des agents des directio
 Leur nombre est estimé à 912,84 ETPT, soit 11,7 % du plafond d’emplois autorisé pour 2024.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 229 -->
 
 <!-- tableau id=p229-t174 pages=229 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8381,7 +8166,6 @@ Leur nombre est estimé à 912,84 ETPT, soit 11,7 % du plafond d’emplois aut
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8414,7 +8198,6 @@ Leur nombre est estimé à 912,84 ETPT, soit 11,7 % du plafond d’emplois aut
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 231 -->
 
 <!-- tableau id=p231-t140 pages=231 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -8433,7 +8216,6 @@ Leur nombre est estimé à 912,84 ETPT, soit 11,7 % du plafond d’emplois aut
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -8468,7 +8250,6 @@ Dans le cadre des objectifs de plein emploi définis par le Gouvernement, la for
 Le contrat d’objectifs et de performance (COP) signé le 21 décembre 2021 pour la période 2022-2024, et le projet d’établissement mettent en œuvre de profondes transformations, en particulier en matière de formation initiale et de formation continue. Ainsi, un cursus de formation initiale largement revu a été mis en œuvre pour la première fois en mars 2021. Ces évolutions s’inscrivent dans le contexte de la réforme de l’organisation territoriale de l’État (OTE) et l’existence d’un système d’inspection du travail intégré dans des directions départementales de plus en plus interministérielles. La formation continue tient dorénavant compte, quant à elle, des effets de la réforme de la haute fonction publique.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2024 Conception, gestion et évaluation des politiques de l'emploi et du travail Opérateurs Programme n° 155 233 -->
 
 ###### Le COP est structuré en trois grands axes :
 
@@ -8497,7 +8278,6 @@ Le nombre des inspecteurs du travail détachés est programmé à hauteur de 10
 Dans ce cadre et pour conduire au mieux l’ensemble de ses missions, l’opérateur a bénéficié en 2023 d’un schéma d’emplois positif (+ quatre ETPT), portant son plafond d’emplois à 91 ETPT, maintenu en 2024.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p234-t151 pages=234 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT

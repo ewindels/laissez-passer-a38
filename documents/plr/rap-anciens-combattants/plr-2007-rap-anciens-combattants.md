@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -106,7 +105,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Anciens combattants, mémoire et liens avec la nation 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -143,7 +141,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -181,7 +178,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Anciens combattants, mémoire et liens avec la nation 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -238,14 +234,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants, mémoire et liens avec la nation Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 <!-- p. 12 -->
 
 # PROGRAMME 167
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 Liens entre la nation et son armée Programme n° 167 13 -->
 
 ### PROGRAMME 167
 
@@ -264,7 +258,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Liens entre la nation et son armée Programme n° 167 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -277,7 +270,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Le programme « Liens entre la nation et son armée » comprend les politiques concourant à l'esprit de défense et à la relation entre la nation et les forces armées. Fortement orienté vers les usagers et le public, le programme couvre trois grands domaines métiers : la communication, les politiques de mémoire et culturelle ainsi que l'organisation de la journée d'appel de préparation à la défense (JAPD). Son action touche une vaste cible, à la fois des spécialistes (chercheurs en histoire, en sciences humaines…), des jeunes (exemple des JAPD) et potentiellement toute la population (musées, actions de communication…). Dans ce contexte, l'ambition du programme est de promouvoir l'esprit de défense et de renforcer le lien entre la nation et les forces armées, en prenant notamment appui sur une offre de prestations et de produits de qualité, dans une logique de maîtrise des coûts. Deux types d'objectifs ont été fixés, en cohérence avec cette ambition. Ils portent sur la qualité du service offert aux usagers et sur l'efficience de l'activité. Pour ce qui est de la qualité de service, les objectifs du programme ont été atteints. Le taux de satisfaction de l'usager de la JAPD, qui permet de mesurer le niveau de prestation de la direction du service national (DSN), reste à un niveau très élevé, grâce notamment au renforcement de la formation des intervenants et à l'amélioration de l'accueil et des visites. La satisfaction des usagers des bibliothèques et des fonds d’archives de la défense s'est améliorée et se situe également à un bon niveau, récompensant les efforts accomplis par le service historique de la Défense (SHD) en ce qui concerne l'accueil et l'harmonisation des horaires d'ouverture. Dans le domaine de l'efficience, les actions ont été poursuivies afin d'optimiser les coûts des prestations offertes, à qualité constante. C'est le cas pour le coût de la JAPD, qui a sensiblement diminué à la suite de mesures de rationalisation des coûts de fonctionnement et d'adaptation des effectifs à l'activité. S'agissant de la délégation à l’information et à la communication de défense (DICoD) et de l'établissement de communication et de production audiovisuelle de la défense (ECPAD), concernant l'optimisation de la vente des différents vecteurs et produits de communication, les efforts accomplis ont été masqués par un repli général du marché publicitaire. Enfin, les trois musées ont continué leurs efforts afin d'accroître leur attractivité. Les résultats sont contrastés en fonction des spécificités de chacun, mais les taux d'autofinancement atteints demeurent très honorables par rapport au secteur. Cette année, le musée de l'air et de l'espace a pu bénéficier de l'organisation du salon du Bourget, alors que le musée de l'armée a souffert des travaux de modernisation du projet ATHENA et du report de l'ouverture de l'historial en 2008. Pour le musée de la marine l'accroissement des recettes de billetterie n'a pas été suffisant pour compenser l'augmentation des frais de fonctionnement liée à l'organisation d'expositions temporaires et itinérantes.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 167 Liens entre la nation et son armée 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -298,7 +290,6 @@ Le programme « Liens entre la nation et son armée » comprend les politiques c
 - INDICATEUR 4.1 : Recettes propres des revues de la défense et des produits de communication rapportées à leur coût de fabrication
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Liens entre la nation et son armée Programme n° 167 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -345,7 +336,6 @@ Le programme « Liens entre la nation et son armée » comprend les politiques c
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 167 Liens entre la nation et son armée 17 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -384,7 +374,6 @@ Le programme « Liens entre la nation et son armée » comprend les politiques c
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Liens entre la nation et son armée Programme n° 167 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -403,7 +392,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 167 Liens entre la nation et son armée 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -444,7 +432,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Liens entre la nation et son armée Programme n° 167 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -507,7 +494,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 167 Liens entre la nation et son armée 21 -->
 
 <!-- tableau id=p021-t338 pages=21 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -518,7 +504,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Liens entre la nation et son armée Programme n° 167 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -545,7 +530,6 @@ Action n°03 (22,87%)
 Action n°04 (16,08%)
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 167 Liens entre la nation et son armée 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -560,7 +544,6 @@ ACTION n° 03 : Promotion et valorisation du patrimoine culturel
 ACTION n° 04 : Communication
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Liens entre la nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -593,7 +576,6 @@ Commentaires techniques : Il s’agit du coût JAPD (coût DSN hors coût recens
 La JAPD constitue la mission principale de la DSN. L'objectif consistant à sensibiliser chaque classe d'âge par une JAPD de qualité et pour un coût maîtrisé est mesuré au moyen de deux indicateurs : le taux de satisfaction de l'usager de la JAPD, qui permet d'apprécier le niveau de la prestation fournie par la DSN et par les armées et le coût moyen par participant qui a pour but de mesurer l'efficience de l'activité JAPD. Depuis début 2007, le module consacré à la défense a été élargi à l’Europe et à la défense européenne. Un indicateur permettant de mesurer l'impact de la JAPD sur l’image de la défense est à l'étude. Plusieurs leviers d’actions permettant d’agir directement ou indirectement sur les indicateurs liés à l’objectif ont été identifiés. Ainsi, le taux de satisfaction de l’usager a pu demeurer à un haut niveau (90,7%) en raison, notamment, des efforts entrepris pour améliorer l’approche pédagogique des intervenants. Une attention particulière a également été portée aux conditions d’accueil des jeunes, par l’établissement d’une charte de qualité des sites JAPD. En ce sens, les actions menées par les armées et la gendarmerie méritent d’être soulignées : par une politique dynamique et volontariste, le nombre et la qualité des visites de sites militaires ont pu progresser et contribuent grandement à la réussite de la JAPD qui, à défaut, aurait un aspect trop didactique. Les prévisions 2007 et 2008 étaient volontairement inférieures aux résultats 2005 pour tenir compte du changement de questionnaire. Toutefois, les effets induits par les actions évoquées supra ont permis de maintenir le taux de satisfaction au niveau de 2006. La cible a été fixée à 90% et l’objectif de la DSN est de maintenir ce niveau de satisfaction. Par ailleurs, les économies réalisées sur le coût moyen par participant résultent principalement des efforts entrepris sur la maîtrise des coûts de fonctionnement, d'infrastructure et sur une diminution du personnel. Par rapport à 2006, cette baisse s’explique essentiellement par :
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 167 Liens entre la nation et son armée 25 -->
 
 - la réduction des crédits du titre 2 consécutive à une diminution des effectifs de la DSN consacrés à la JAPD, (contribuant pour 39,8% à la baisse), - une politique d’économies de fonctionnement de la direction et de ses organismes déconcentrés (contribuant pour 35,5% à la baisse), - une rationalisation des matériels informatiques en titre 5 ayant engendré une diminution des commandes en 2007 (contribuant pour 25,8% à la baisse), - le report en 2008 du paiement – initialement prévu en 2007 – du marché de modernisation du passage des tests (MOPATE), qui devait affecter le coût moyen de la JAPD d’un montant de 3,60€. OBJECTIF n° 2 : Faciliter l’accès aux archives de la Défense
 
@@ -612,7 +594,6 @@ Commentaires techniques : Cet indicateur est destiné à devenir un outil de pil
 L’accès aux archives de la défense constitue un objectif majeur du service historique de la défense. Le respect de cet objectif est évalué au moyen d’un indicateur qui permet de mesurer l’évolution du degré de satisfaction des usagers des bibliothèques et des fonds d’archives de la défense à partir d’un questionnaire spécifique élaboré en application de la charte d’accueil Marianne. A sa création, le SHD ne disposait pas suffisamment de salles de lecture adaptées à l'accueil du public. Les facteurs contribuant à l’amélioration de la satisfaction sont liés aux conditions d'accès aux salles, notamment à l’augmentation de la capacité d'accueil des usagers. Le SHD s'emploie à améliorer la qualité de service rendu à l'usager par des réaménagements progressifs des locaux recevant le public. Cet aménagement s’est poursuivi tout au long de l’année. La deuxième phase des travaux relatifs à la mise en conformité de la nouvelle salle de lecture, située au pavillon du roi, se déroulera de février à novembre 2008. Les travaux concernant les trois autres salles de lecture s’achèveront au premier trimestre 2008. Parallèlement, l’amplitude d’ouverture des différentes salles a été normalisée au cours de l’année  2007, contribuant à améliorer la satisfaction des usagers. Toutes les salles du service situées sur le site de Vincennes ont maintenant les mêmes horaires. Pour 2007, le résultat de l’indice de satisfaction est de 86%, l'objectif est atteint. La mesure du taux de satisfaction est réalisée au moyen d’un questionnaire remis aux lecteurs. Sur l’année, 366 questionnaires ont été remplis dans 6 salles de lecture. La prévision initiale de 55% de lecteurs satisfaits tenait compte du calendrier des travaux d’aménagement et de mise aux normes pour établissements recevant du public (ERP) de la nouvelle salle de lecture. Ces travaux ayant été reportés à 2008, les conditions d’accueil du public et le rythme de consultation des archives pendant l’année écoulée n’ont pas été perturbés, contribuant à un résultat meilleur que prévu. OBJECTIF n° 3 : Accroître l’autofinancement des musées
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Liens entre la nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 3.1 : Ressources propres des 3 musées rapportées à leur coût de fonctionnement
 
@@ -631,7 +612,6 @@ Commentaires techniques : La DMPA assure la synthèse des comptes de résultats 
 La sensibilisation du public à la culture de la défense est un axe majeur du renforcement des liens entre la nation et son armée. Le musée de l'armée a, de sa propre initiative, décidé de procéder à une ouverture nocturne de 18 à 21 heures un soir par semaine, avec extension de la gratuité aux visiteurs âgés de 18 à 26 ans afin d'attirer un nouveau public. Conformément aux contrats d'objectifs et de moyens pour la période 2005 à 2008, les trois musées ont pris l'engagement de développer leur attractivité, condition nécessaire à l'augmentation des ressources propres. Cet axe stratégique est mesuré par l'indicateur "ressources propres des trois musées rapportées à leur coût de fonctionnement". Dans cette perspective, les musées axent leurs efforts sur le développement des ventes de produits dérivés, la location d'espaces et la recherche de partenariats afin d'atténuer l'impact de la gratuité sur les recettes de billetterie. En outre, chacun des trois musées s'efforce d'accroître son attractivité par un enrichissement de l'offre culturelle proposée aux visiteurs, par une accessibilité plus importante aux collections permanentes, en renouvelant la programmation des manifestations culturelles et en poursuivant l'exécution de leurs plans d'investissement, ainsi :
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 167 Liens entre la nation et son armée 27 -->
 
 - pour le musée de l'armée, ouverture au public de l'Historial accompagnée d'une communication soutenue en faveur de la politique scientifique et culturelle et mise en œuvre de la tranche IV du programme ATHENA (création d'espaces thématiques consacrés à l'histoire de l'Hôtel national des Invalides, réalisation d'un département moderne couvrant la période de Louis XIV à Napoléon) ;
 
@@ -644,7 +624,6 @@ La sensibilisation du public à la culture de la défense est un axe majeur du r
 - une limitation de l'accroissement des ressources propres due à l'indisponibilité d'accès au public des espaces touchés par les travaux de modernisation du projet ATHENA, - le report de l'ouverture de l'Historial en 2008, - la hausse du coût de fonctionnement du musée liée à l'ouverture des salles rénovées et à l'augmentation des surfaces. Pour le musée national de la marine, une augmentation du taux d'autofinancement avait été prévue en 2007 (54%) par rapport au taux réalisé en 2006 (43%). La poursuite des travaux de mise en sécurité et de clos et couvert de l'aile Passy au palais de Chaillot mais aussi des travaux de rénovation dans les musées des ports a limité l'accès aux collections. Bien que le musée se soit attaché à maintenir son attractivité pendant le déroulement des travaux, par l'organisation d'expositions temporaires et itinérantes, l'accroissement des recettes de billetterie (+40% par rapport à 2006) et les mécénats n'ont pas été suffisants pour compenser l'augmentation des frais de fonctionnement du musée (+15% par rapport à 2006) induite par l'organisation de ces expositions temporaires et itinérantes. Concernant le musée de l'air et de l'espace, le taux de ressources propres s'élève à 62%. L'année 2007, a vu l'organisation bisannuelle du salon du Bourget. Cet événement majeur, accueillant un public nombreux, n'a pas eu d'impact significatif sur les recettes de billetterie (+11% par rapport à 2006) en revanche la location d'espace, activité fortement corrélée au salon, a connu un essor considérable par rapport à 2006 (+120%). En lissant l'effet Salon sur les deux années 2006 et 2007 ont obtient un taux d'autofinancement de 55%. OBJECTIF n° 4 : Optimiser la diffusion des vecteurs de communication
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Liens entre la nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 4.1 : Recettes propres des revues de la défense et des produits de communication rapportées à leur coût de fabrication
 
@@ -661,12 +640,10 @@ Commentaires techniques : Il s'agit de poursuivre la démarche de réduction glo
 L'objectif recherché est l’optimisation de la vente des différents vecteurs et produits de communication afin d’augmenter les recettes propres. Il convient de souligner que, même si l'indicateur, à dominante économique, ne suffit pas à mesurer la performance de la fonction communication dans toutes ses dimensions, il fait clairement apparaître que la préoccupation d'efficacité économique est pleinement prise en compte et constitue un objectif permanent, à la réalisation duquel la DICoD, comme l'ensemble des acteurs de la fonction communication de la défense, veillent activement. Les recettes propres prises en compte dans l'indicateur contribuent au résultat pour environ 30%, en ce qui concerne les recettes publicitaires et les ventes de revues, à hauteur d'environ 60% pour les ventes des produits de communication ainsi que pour 10% en ce qui concerne les produits financiers. La politique de réduction des coûts s'appuie sur un marché unique d'impression des revues dont la DICoD est attributaire. Ce marché, d'un montant de 6,297M€, souscrit le 1er juillet 2007 pour une période d’un an reconductible deux fois, porte sur 11 revues. Les activités de routage de ces mêmes revues font partie d’un marché distinct. L’effort de réduction des dépenses de fabrication des revues mené depuis 2003 a été poursuivi au cours de l’année 2007. Cet effort s’est traduit par une baisse de 9% des frais postaux par rapport à 2006 et par une réduction des dépenses d'impression de 11%. Malgré cela, les résultats obtenus en 2007 sont inférieurs de 2,6% à 2006. Cet écart s’explique par une baisse globale de 5,6% des recettes des revues de la défense. Plus précisément, on constate, par rapport à 2006, une diminution des insertions publicitaires de 9%, des ventes en kiosques de 1%, du nombre d’abonnements de 1,5%, des ventes au numéro de 37% et des petites annonces à hauteur de 30%. Comme la presse magazine, les revues de la défense ont subi les conséquences du repli du marché publicitaire. Dans ce contexte, la part des recettes liées aux revues de la défense a représenté 26% du chiffre d’affaires global de l’ECPAD contre 30% en 2006.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 167 Liens entre la nation et son armée 29 -->
 
 Ce sont donc les recettes issues des autres produits de communication qui ont permis d'atteindre le résultat de global de 56,4%. L’année 2007 a, en outre, été marquée par la suspension du projet de mise en œuvre d’une régie publicitaire qui visait à accroître les recettes publicitaires car la procédure d’appel d’offres de ce marché a été déclarée infructueuse. En conséquence, la régie publicitaire pourrait continuer à être assurée par l'opérateur.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -701,7 +678,6 @@ Les amendements parlementaires ont réduit la ressource du programme (hors titre
 - dépenses d'entretien. La levée de la réserve en CP est intervenue en août. Durant la gestion 2007, les redéploiements de crédits au sein des actions du programme 167 « Liens entre la nation et son armée » ont porté sur 5,3 M€ en AE et 2,4 M€ en CP. La DSN (action 1) a été la plus sollicitée (4,2 en AE et 1,6 en CP) et la DMPA (actions 2 et 3) a été la principale bénéficiaire des redéploiements au sein du programme 167 en recevant 2,8 M€ en AE et 2,4 M€ de CP qui ont essentiellement bénéficié aux musées sous tutelle de la DMPA.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 31 -->
 
 <!-- tableau id=p031-t194 pages=31 -->
 - **Titre** : Enfin, une gestion attentive du programme 167 « Liens entre la nation et son armée » a permis de limiter au maximum le report de charges. DÉPENSES DE PERSONNEL
@@ -750,7 +726,6 @@ Les amendements parlementaires ont réduit la ressource du programme (hors titre
 (1) Effectifs SIRH (2) Effectifs moyens réalisés (hors SMA, Berkani :4 038 ETPT au niveau ministériel) issus de l’outil de décompte des emplois INDIA (3) Les crédits affichés ici comportent uniquement la part directement liée aux dépenses concernant les effectifs en activité (dépenses dites de « socle »). Les dépenses « hors socle » figurent en dernière partie de la JPE du titre 2. Le tableau ci-dessus présente la consommation en emplois du programme 167 « Lien entre la nation et son armée » pour l’année 2007. Les données présentées sont issues de l'outil interministériel de décompte des emplois India-Ode, alors que le suivi mensuel des effectifs du programme 167 « Lien entre la nation et son armée » qui est réalisé par le responsable de programme se fonde sur les données des systèmes d'information de ressources humaines (SIRH) du ministère de la défense, qui sont les seuls à permettre d'obtenir une vision prévisionnelle, indispensable au suivi de la population militaire dont les mouvements entrées/sorties sont bien plus importants que dans le reste de la fonction publique. Les dépenses constatées (164,43 M€) sont inférieures de 0,83 M€  à la LFI (165,26 M€). Compte tenu d’une annulation de crédits de 0,80 M€, les crédits sans emploi (0,75 M€) représentent 0,45 % des crédits ouverts. L’excédent des crédits votés par rapport aux dépenses, constaté sur les actions 3 « Promotion et valorisation du patrimoine culturel » (+0,3 M€) et 4 « Communication » (+1,9 M€), a permis d’absorber l’insuffisance de la dotation initiale de l’action 1 « Journée d’appel de préparation à la défense » (-1,35 M€). Les dépenses consacrées aux cotisations et contributions sociales ont excédé d’environ 4 M€ les prévisions de la LFI. A l’inverse, les rémunérations d’activité effectivement versées sont inférieures d’environ 4,5 M€ par rapport aux prévisions initiales.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Réalisation des effectifs
 
@@ -823,7 +798,6 @@ M ilita ire s C iv ils
 [^5]: 5 0 0 4 0 0 3 0 0 2 0 0 1 0 0 0 1 0 0 2 0 0 3 0 0 4 0 0 5 0 0
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 33 -->
 
 Le personnel civil du programme 167 « Liens entre la nation et son armée » représente 2,76% des effectifs civils du ministère de la défense. La moyenne d’âge du programme est de 47 ans et 2 mois contre 45 ans et 7 mois pour l’ensemble du ministère. Les deux tranches d'âge les plus importantes sont les 46-50 ans (22% des effectifs du programme) et les 51-55 ans (20,03% des effectifs du programme). Le personnel militaire est plus jeune que la population civile. Cela est notamment dû à l’importance relative de l’effectif de sous-officiers, dont la moyenne d’âge est de 39,1 ans et de militaires du rang, dont la moyenne d’âge est de 32,4 ans, employés par la direction du service national. 1 – 3 : Flux de sorties et d’entrées.
 
@@ -848,7 +822,6 @@ Le personnel civil du programme 167 « Liens entre la nation et son armée » re
 Compte tenu du niveau d'effectifs, les réalisations sont bien conformes aux prévisions. Les départs à la retraite représentent la quasi-totalité des sorties définitives. Par ailleurs, les recrutements ont été constitués presque exclusivement de reliquats de concours 2006.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p034-t139 pages=34 -->
 - **Titre** : Sorties réalisées en 2007
@@ -871,7 +844,6 @@ Compte tenu du niveau d'effectifs, les réalisations sont bien conformes aux pr�
 (1) Pour le personnel civil, les sorties définitives autres que les départs en retraites correspondent aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat, aux fins de détachement d’agents d’un autre ministère et aux départs du ministère à la suite de la réussite à un concours hors Défense. Pour le personnel militaire, les sorties définitives autres que les départs en retraite correspondent généralement aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat et aux départs intervenant en application des dispositions de l’article 62 du statut général des militaires. (2) Pour le personnel civil, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés et en congés de fin d’activité, ainsi que les transferts entre les programmes et les promotions inter-catégorielles. Pour le personnel militaire, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés, aux mobilités entre programmes du ministère, aux transferts entre les programmes et, surtout, à des recrutements internes, notamment d’officiers parmi les sous-officiers. (3) Pour le personnel militaire, il convient de comptabiliser les départs en retraite à jouissance immédiate. (4) Prévision 2007 du PAP 2008. Les sorties définitives civiles et militaires du programme 167 « Liens entre la nation et son armée » sont supérieures à celles prévues. Cependant les départs à la retraite ne concernent que 67 agents civils et 36 militaires soit 50% de la prévision totale des sorties définitives. Les autres sorties sont supérieures de 69 par rapport à la prévision, tandis que cet écart est de 56 sur les autres entrées (prévisions – réalisations), soit + 174. S'agissant du personnel civil, ce sont toutes les catégories de personnel qui sont concernées par des départs à la retraite importants (ce phénomène étant moins sensible au niveau de la catégorie A). Ceci confirme la tendance qui est constatée au niveau ministériel. S'agissant du personnel militaire, il est à noter qu'habituellement, les entrées et les sorties de personnel s'effectuent au sein du programme 178 « Préparation et emploi des forces ». De manière générale, les prévisions 2007, établies au second semestre 2006 se sont appuyées sur des projections de départs à la retraite sous-évaluées, ce qui a pour conséquence une révision importante dans des volumes d'entrées, afin d'honorer les postes, comme cela est précisé dans le tableau qui suit.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 35 -->
 
 <!-- tableau id=p035-t139 pages=35 -->
 - **Titre** : Entrées réalisées en 2007
@@ -909,7 +881,6 @@ Compte tenu du niveau d'effectifs, les réalisations sont bien conformes aux pr�
 (1) Seules les prestations familiales DOM-COM et la prise en charge trajet domicile travail sont prises en compte au titre des prestations sociales liées aux effectifs. (2) Les coûts moyens par catégorie d’emplois sont des coûts moyens indiciaire, indemnitaire et de cotisations sociales hors compte d’affectation spéciale « Pensions » et hors prestations sociales et allocations diverses. S'agissant du personnel civil, les coûts moyens sont déterminés à partir des fichiers de paye et des restitutions de l'entrepôt de données des ressources humaines (EDRH). S'agissant du personnel militaire, les coûts moyens sont déterminés à partir des fichiers de paye (mémento des coûts moyens militaires 2007 par corps et par grade).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les écarts par rapport aux prévisions des PAP 2007 et 2008 s' expliquent par :
 
@@ -951,7 +922,6 @@ L’écart entre la prévision du plafond d’emplois et la réalisation présen
 -un plafond d’emplois non entièrement financé qui, à ce titre, a fait l’objet d’un ajustement technique en LFI 2008 à hauteur de - 133 ETPT ; - une réalisation moindre que la prévision à hauteur de 32,6 ETP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 37 -->
 
 Les effectifs du programme sont répartis entre des actions recouvrant des activités bien distinctes :
 
@@ -990,7 +960,6 @@ Pour le personnel civil, les ressources allouées pour le programme 167 « Liens
 - transformation de techniciens supérieurs d'études et de fabrications en ingénieurs d'études et de fabrications et de secrétaires administratifs en attachés (soit 1,6 M€ ministériel).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p038-t143 pages=38 -->
 - **Titre** : 2.2 - Mesures indemnitaires
@@ -1030,7 +999,6 @@ Pour le programme 167 « Liens entre la nation et son armée », le montant des 
 - les allocations servies à la famille.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 39 -->
 
 ### 3 - L’action sociale (catégorie 23)
 
@@ -1079,7 +1047,6 @@ Il s’agit de dépenses, qui n’étant pas directement liées aux effectifs en
 (1) Ces montants sont issus de trois sources d’informations : INDIA-LOLF, EDRH et estimation pour les cotisations sociales et pensions associées à certaines rémunérations.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1160,7 +1127,6 @@ HLPM
 Justifications des écarts : voir commentaires à l’action ou sous-action.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 41 -->
 
 <!-- tableau id=p041-t174 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1187,7 +1153,6 @@ Justifications des écarts : voir commentaires à l’action ou sous-action.
 (1) et (7) : Le solde des engagements non couverts par des paiements au 31/12/2007 est issu de la situation comptable telle qu'elle ressort des applications informatiques au 01/01/2008. Il prend en compte les changements de périmètre intervenus en LFI 2008 et les retraits d'engagement effectués en 2007 sur années antérieures. Il résulte que le reste à payer au 31/12/2006 a été modifié en conséquence et que son montant diffère de ceux indiqués d'une part dans le projet annuel de performances de 2008 et d'autre part dans la partie "Justification des éléments de la dépense par nature" du présent rapport. (4) et (5) : La répartition entre paiements réalisés sur engagements antérieurs à 2007 et les paiements réalisés sur engagements 2007 n'est pas identifiable dans les outils informatiques. Par convention, les dépenses obligatoires de la gestion 2007 ont été considérées comme réalisées intégralement. La clé de paiement sur engagement 2007 en résultant a donc également un caractère purement conventionnel. Nota : Les AE reportées sur 2008 correspondent aux AE ouvertes sur 2007, diminuées des AE (brutes) engagées en 2007(2), auxquelles sont ajoutées les AE disponibles sur retraits d’engagements.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1218,7 +1183,6 @@ Les crédits de fonctionnement de l’action 1 couvrent, d’une part, les besoi
 Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, les dépenses exécutées sur le titre 3 de l'action 1 du programme 167 « Liens entre la nation et son armée » s'élèvent réellement à 29,402 M€. A tort, 0,057 M€ a été ventilé sur l'action 4 du programme. La réalité de la dépense de cette action est retracée dans les tableaux ci-dessous.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 43 -->
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -1255,7 +1219,6 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 - Télématique, informatique, bureautique : Globalement, les dépenses exécutées sont inférieures de 11 % aux prévisions. Cette rubrique concerne les sous-catégories de coûts suivantes :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Télécommunications et transmissions : écart constaté exécution/LFI : - 8 % La diminution est consécutive à la mise en place d'une politique de centralisation des paiements et de rationalisation des dépenses de télécommunications au sein de la chaîne DSN (diminution du nombre de téléphones portables et passation d'un contrat forfait entreprise).
 
@@ -1279,7 +1242,6 @@ Télécommunications et transmissions : écart constaté exécution/LFI : - 8 % 
 - Coûts liés aux infrastructures : Globalement, les dépenses exécutées sont inférieures de 12 % aux prévisions. Cette rubrique concerne les sous-catégories de coûts suivantes : FOD (fuel domestique) : écart constaté exécution/LFI : - 19 % Cette dépense d'énergie concerne uniquement les sites de Perpignan, Dijon, Nice. L'écart s'explique, d'une part, par une surestimation des prévisions de dépense et, d'autre part, par des conditions climatiques favorables.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 45 -->
 
 Energie : écart constaté exécution/LFI : - 23 % Ce poste regroupe les dépenses en eau, électricité, gaz, charbon et le chauffage urbain. L'écart par rapport à la construction budgétaire s'explique par la politique d'économie d'énergie mise en place par la DSN, à moduler en fonction de la hausse du coût des énergies et des conditions climatiques. Loyers : écart constaté exécution/LFI : - 53 % Cette ligne concerne les frais de location de salles pour les JAPD exceptionnelles et le coût de location des parkings qui est en diminution. Ces frais de parking concernent les sites comme Brest où les véhicules de service ne disposent pas de places de stationnement intra-muros. Entretien, maintenance et travaux immobiliers : écart constaté exécution/LFI : - 7 % Il est constaté une augmentation des coûts d'entretien des sites JAPD accentuée par une refacturation systématique des prestations par les corps supports (unités de la gendarmerie, de l'armée de terre, de l'air et de la marine) dans lesquels sont ouverts des sites JAPD. Cette augmentation a été cependant légèrement surestimée en construction budgétaire. 3. Crédits liés à l’activité
 
@@ -1323,7 +1285,6 @@ Energie : écart constaté exécution/LFI : - 23 % Ce poste regroupe les dépens
 - Activités JAPD : Globalement, les dépenses exécutées sont supérieures de 2 % aux prévisions.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Cette rubrique concerne les sous-catégories de coûts suivantes : Alimentation : écart constaté exécution/LFI : + 3 % L'atténuation de la hausse de ce poste budgétaire a pu être réalisée grâce aux négociations avec les différents prestataires et ce malgré l'augmentation du prix des denrées. Le nombre d'unité d'œuvre est constitué, d'une part, par le nombre de jeunes effectuant la JAPD et, d'autre part, par le nombre d'intervenants (à hauteur de 10 %). Formation et instruction : écart constaté exécution/LFI : + 7 % - module secourisme en métropole : écart constaté exécution/LFI : + 8 % Ce dépassement résulte, d'une part, de la sous-estimation des prévisions et, d'autre part, de l'augmentation du nombre de jeunes formés. Ces factures ont toutefois été atténuées par une optimisation du taux de remplissage des salles.
 
@@ -1336,7 +1297,6 @@ Cette rubrique concerne les sous-catégories de coûts suivantes : Alimentation 
 - Frais de communication, documentation et relations publiques : Globalement, les dépenses exécutées sont inférieures de 15 % aux prévisions grâce à la mise en place de contrats et de marchés centraux. Cette rubrique concerne les sous-catégories de coûts suivantes : Frais postaux : écart constaté exécution/LFI : - 6 % La baisse s'explique, d'une part, par la suppression d'un envoi (préavis d'appel) et, d'autre part, par la centralisation des dépenses de ce poste qui a permis de rationaliser les envois. Travaux d'impression : écart constaté exécution/LFI : - 42 % La diminution est liée à un effet d'échelle provenant de la centralisation des opérations d'impression lourde. Porte-mines JAPD : écart constaté exécution/LFI : + 88 % L'écart s'explique, d'une part, par le retard du fournisseur dans le développement et la livraison du marché MOPATE (modernisation du passage des tests de la JAPD) qui a entraîné une reconduction du marché des porte-mines et, d'autre part, par le paiement du solde de factures de 2006 sur ce marché. L'objet du marché MOPATE étant le passage des tests par voie électronique, celui-ci devrait, à terme, permettre à la DSN de ne plus fournir en crayons les participants à la JAPD.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 47 -->
 
 Documentation et abonnements : écart constaté exécution/LFI : - 51 % L'écart s'explique par la mise en pratique d'une politique d'économie, notamment la diminution du nombre d'abonnements. Cette mesure a été reconduite en 2008. Publicité et relations publiques : écart constaté exécution/LFI : - 64 % Les économies résultent de la mise en place d'enveloppes forfaitisées par type d'organisme. Toutefois, ce forfait calculé sur une annuité nominale doit intégrer des événements exceptionnels qui pourraient amener à l'augmenter (exemple en 2008 avec le 10ème anniversaire de la JAPD).
 
@@ -1357,7 +1317,6 @@ Total 115 061 83 348 63 996 - 19 352
 - Frais de contentieux et de réparation : Cette catégorie de coûts n'était pas dotée en LFI 2007. Ces crédits ont permis de régler des intérêts moratoires sur diverses factures suite à des retards de paiement.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - Impôts et taxes : Cette catégorie de coûts n'était pas dotée en LFI 2007. Les dépenses associées représentent les droits de douanes payés par les organismes d'outre-mer sur le transit de matériels (déclarés pour une valeur marchande) à partir de la métropole.
 
@@ -1407,7 +1366,6 @@ Ces dépenses relèvent de la sous-catégorie de coûts « entretien, maintenanc
 Coût déplacements et transports : Les crédits mis en place sur cette opération permettent de financer pour l’essentiel l'acquisition de véhicules pour l'outre-mer (OM), non concernée par la mise en œuvre du marché d’externalisation de l’ensemble des véhicules de la gamme commerciale du ministère de la défense en métropole. Ces crédits relèvent du périmètre financier de la LPM. L’écart entre la prévision et la consommation des crédits résulte d’une diminution du renouvellement du parc de véhicules OM (40 véhicules) qui est maintenant stabilisé. La base de renouvellement est dorénavant  fixée à deux véhicules par an pour l’ensemble des sites OM (cinq centres du service national) ce qui correspond aux données techniques définies par l’EMA pour l’OM. Par ailleurs, les crédits consommés en matériels divers ont servi au remplacement d'une machine « plieuse, inséreuse, colleuse » (machine formatant les convocations aux JAPD) pour le CSN de La Réunion. La consommation de crédits liée à l'action 1 a été imputée par erreur sur l'action 2.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 49 -->
 
 <!-- tableau id=p049-t225 pages=49 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1460,7 +1418,6 @@ Total 45 000 45 000 45 000 0
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PÉRIMÈTRE LPM HORS T2
 
@@ -1508,7 +1465,6 @@ Total 45 000 45 000 45 000 0
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 51 -->
 
 La mémoire des conflits du XXème siècle éclaire la réflexion sur les valeurs défendues par ceux qui y ont été confrontés et propres à resserrer les liens au sein de notre société. Elle permet également de mieux comprendre la politique de défense menée à l'échelon national ou européen, ainsi que le rôle des armées dans la société. La politique de mémoire du ministère de la défense, confiée au secrétaire d'Etat aux anciens combattants, et supervisée par le haut conseil de la mémoire combattante (HCMC) présidé par le Chef de l'Etat, se traduit par :
 
@@ -1558,7 +1514,6 @@ La mémoire des conflits du XXème siècle éclaire la réflexion sur les valeur
 Ces dépenses correspondent à des travaux d'entretien et de rénovation des sépultures de militaires morts en France et à l'étranger. La DMPA assure dans ce cadre les dépenses de fonctionnement courant, c'est-à-dire les travaux de peinture et de petite maçonnerie.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les dépenses ont été inférieures à la prévision initiale d'environ 27 %. Cet écart s'explique par un plan de charges des entreprises sollicitées au niveau local qui n'a pas permis la consommation intégrale des crédits programmés dans l'année. Il est à noter que 0,024 M€ de dépenses d’entretien immobilier ont été comptabilisées, par erreur, sur l’action 3. Les coûts liés aux infrastructures s’élèvent ainsi au total à 0,126 M€, soit un écart de - 0,014 M€ par rapport à la LFI (consommation inférieure de 10 % à la prévision LFI).
 
@@ -1587,7 +1542,6 @@ L'exécution des dépenses 2007 en autres crédits liés à l'activité laisse a
 - d'autre part, les cérémonies légales et l'hommage traditionnel à Jean Moulin au Panthéon le 17 juin, les cérémonies à l'étranger ainsi que diverses actions de mémoire (menées avec des partenaires étrangers, actions pédagogiques) et des actions concernant les lieux de mémoire (telle que la rénovation de l'espace d'information du mémorial de la guerre d'Indochine de Fréjus). Avec un taux de réalisation de 83 %, les dépenses en « actions de mémoire » ont été inférieures à la LFI. Certains projets initialement prévus concernant des actions d'expositions pédagogiques n'ont pu en effet voir le jour en raison d'une programmation tardive. Le volume d'unités d'œuvre s'établit donc à 428 et non à 628 comme cela avait été prévu. Revue « Les chemins de la mémoire » : Les dépenses réelles sont de 2 % supérieures à la prévision initiale. Elles ont permis d'améliorer la production et les conditions de diffusion de la revue « Les chemins de la mémoire ». La recherche d'amélioration de la qualité du papier fourni a suscité un coût supplémentaire à l'unité, celui-ci passant de 0,57 à 0,58 €. Site Internet « Mémoire des hommes » : Les dépenses réelles ne recouvrent que 39 % de la prévision initiale, car le projet de reproduction des dossiers des Morts pour la France de la guerre 1939-1945 et de leur mise en ligne n'a pu être réalisé. Il s'agissait de saisir en mode image des dossiers des Morts pour la France de la guerre 1939-1945. Il est apparu, en cours d'instruction technique du projet, que ces archives ne pouvaient pas faire l'objet d'une mise en ligne en mode image, du fait de leur fragilité ou de leur nature.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 53 -->
 
 Ce phénomène a également eu un impact sur la sous-catégorie de coûts « numérisation d’archives », la dépense réalisée correspondant à 38 % de la prévision. Ces crédits ont été redéployés en faveur du musée de l'armée afin de financer les besoins liés à la création et l'ouverture en février 2008 de l'Historial de Gaulle (périmètre financier de la LPM).
 
@@ -1628,7 +1582,6 @@ Ces dépenses en catégorie 32 font suite à des erreurs d’imputation comptabl
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
@@ -1671,7 +1624,6 @@ Total 460 046 460 046 297 470 - 162 576
 Les crédits de transferts aux collectivités territoriales permettent, d'une part, d'entretenir la mémoire collective (mise en place d'un véritable « tourisme de mémoire » (avec notamment des « chemins de mémoire » et des « sentiers de mémoire »), et d'autre part de participer à l'aménagement et la valorisation touristique des sites de mémoire, action formalisée par huit contrats de plan Etat-régions (CPER).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 55 -->
 
 Le taux de consommation en crédit d'intervention hors LPM 2007 est de 65 %, en raison des modalités de versement des contributions du ministère de la défense. En effet, celles-ci sont liées au rythme des travaux dans les régions concernées. Les retards observés dans les calendriers d'exécution 2007 ont généré une sous-consommation.
 
@@ -1715,7 +1667,6 @@ Les transferts destinés aux collectivités territoriales, soit 213.570 € en a
 - des aménagements dans le cadre du 90e anniversaire de l'armistice à Verdun à hauteur de 53 k€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### COÛTS SYNRHÉTIQUES
 
@@ -1771,7 +1722,6 @@ Les transferts destinés aux collectivités territoriales, soit 213.570 € en a
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 57 -->
 
 <!-- tableau id=p057-t147 pages=57 -->
 - **Titre** : ACTION n° 03 : Promotion et valorisation du patrimoine culturel
@@ -1805,7 +1755,6 @@ Sensibiliser le public à la culture militaire, grâce à l'important patrimoine
 Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, les dépenses exécutées sur le titre 3 de l'action 3 (DMPA) du programme 167 « Liens entre la nation et son armée » s'élèvent réellement à 17,76 M€. A tort, 0,015 M€ a été ventilé sur l'action 4 du programme. La réalité de la dépense de cette action est retracée dans les tableaux ci-dessous.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p058-t139 pages=58 -->
 - **Titre** : 1. Crédits liés à l’homme
@@ -1855,7 +1804,6 @@ Ces dépenses d’entretien immobilier ont été exécutées, par erreur, sur l�
 - Frais de communication, documentation et relations publiques : Ces dépenses font apparaître un écart négatif entre la prévision initiale et la réalisation de 43 %. Les causes relevées par sous-catégories de coûts sont les suivantes : Numérisation d'archives : Le montant nul des paiements provient d'une notification tardive du marché de numérisation d'archives en décembre 2007, sans début d'exécution cette année. Restauration d'ouvrages : La programmation initiale a été modifiée en urgence afin que les restaurations concernent d'abord 92 reliures ainsi que trois atlas Louis XIV. Après expertise des restaurateurs, il est apparu que la rénovation de ces reliures ne pouvait plus attendre compte tenu de leur très mauvais état. Le coût global s'est révélé largement inférieur aux prévisions (75 %), dans la mesure où la restauration des seules reliures est moins onéreuse que celle de l'ensemble de l'ouvrage ancien.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 59 -->
 
 Les dépenses liées à l’édition sont supérieures de 40 % à la prévision initiale, du fait de la passation de certains contrats et du paiement des acomptes correspondants à la fin de l'année 2007. Il s'agit principalement des éditions suivantes : Lieux de mémoire (Editions Autrement), Atlas militaire et stratégique (Editions Autrement), Musique militaire (Editions Somogy). Cette politique éditoriale de coédition avec le secteur privé favorise une meilleure diffusion des ouvrages soutenus et, à terme, offrira une approche plus dynamique des marges d'autofinancement. Evénements et concerts : 0,03 M€ de dépenses relevant de cette rubrique ont été exécutées en catégorie 32 (cf. partie « subventions pour charges de service public » ci-dessous). La dépense totale s’élève ainsi à 0,077 M€, soit un écart de - 0,016 M€ par rapport à la LFI. L'exécution est ainsi inférieure de 17 % aux prévisions, dans la mesure où seules 10 manifestations sur 14 prévues ont pu être organisées. Cette diminution de l'activité en 2007 est due à des difficultés conjoncturelles d'organisation (annulation des intervenants, personnel indisponible, etc.). Aide au patrimoine et musées de tradition : Le nombre d'expositions subventionnées par les services de la DMPA a été inférieur aux prévisions (trois manifestations au lieu des sept qui étaient prévues), d'où une sous-consommation de 73 % par rapport à la prévision. En revanche, cette baisse d'activité a été compensée par les musées qui ont pu en 2007 financer sur leurs budgets propres des expositions temporaires. Acquisition d'œuvres d'art : En 2007, le coût des acquisitions réalisées (des tableaux de petit format principalement) s'est révélé inférieur de 63 % aux prévisions. Les difficultés d'estimation du coût réel sont soulignées sur ce type de dépenses, dans la mesure où la plupart des acquisitions sont difficilement programmables en amont et, incidemment, qu'elles interviennent au gré des opportunités offertes en cours d'année par le marché de l'art. Site Internet « chemins de mémoire » : Cette ligne se décompose, d'une part, en une tranche fixe relative à l'entretien du site et, d'autre part, en une tranche conditionnelle consacrée à l'évolution du site. L'exécution budgétaire correspond quasiment à la prévision. Il est à noter que les dépenses relatives à la tranche conditionnelle concernent la mise en place d'un logiciel d'itinéraires routiers. Les autres frais de communication : La dotation initiale prévue de 0,31 M€ a été redéployée à hauteur de 0,3 M€ au profit du fonctionnement des trois musées (voir la partie « subventions pour charges de service public » ci-après). Le solde résiduel, de 0,01 M€, a été entièrement consommé. 4. Crédits spécifiques
 
@@ -1874,7 +1822,6 @@ Total 0 0 486 + 486
 Le service historique de la défense (SHD), créé en janvier 2005 par regroupement des services historiques des armées, a pour mission la collecte, l’étude, la conservation, la communication au public et la valorisation des archives historiques et définitives du ministère de la défense ainsi que la sauvegarde historique de la symbolique militaire.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p060-t139 pages=60 -->
 - **Titre** : 1. Crédits liés à l'homme
@@ -1906,7 +1853,6 @@ Les dépenses relevant de l’attribut « homme » sont ventilées en trois cat�
 - Télématique, bureautique, informatique : Les dépenses de fonctionnement général de cette catégorie de coûts représentent 62 % des crédits liés à l’homme en prévision contre 74 % en réalisation. L'analyse par sous-catégorie de coûts permet de distinguer : Télécommunications et transmissions : Cette sous-catégorie intègre les dépenses liées à la téléphonie et Internet, y compris les redevances téléphoniques des ports, qui sont facturées par la direction des systèmes d’information de la marine (DIRSIM). L'écart est dû notamment au règlement en 2007 de la consommation des deux annuités 2006 et 2007.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 61 -->
 
 Achat et location de matériel informatique, de consommables et de fournitures générales : Ces crédits sont destinés aux achats d’équipements informatiques dans le cadre d’un plan de renouvellement de matériels obsolètes (trois serveurs), de consommables informatiques et de fournitures pour le fonctionnement courant du service (fournitures de bureau, papeterie, location de photocopieurs). En 2007, trois marchés ont été passés (consommables informatiques, fournitures de bureau et papier) au profit du SHD et de ses antennes qui étaient auparavant soutenues par les commissariats. En outre, dans le cadre de la montée en puissance du bureau courrier, compte tenu de l'augmentation du volume de courrier (arrivée et départ) pour l'ensemble des sites, il a été procédé à l'acquisition d'un logiciel de gestion du courrier performant. En fin de gestion, des achats de matériels informatiques ont été réalisés, d'où une augmentation globale de la consommation de 18 % Entretien, maintenance, formation et prestations de service : Les postes financiers les plus lourds au titre de cette sous-catégorie sont liés à l’entretien des matériels bureautiques ainsi qu’à la maintenance des réseaux. La prévision de la LFI n’intégrait ni les crédits dédiés à l’entretien des matériels de reprographie (dépense de 0,033 M€), ni ceux destinés à la formation informatique (dépenses de 0,023 M€), rattachés à cette sous-catégorie de coûts en exécution, d’où l’écart constaté. Si l’on ne retient pas ces postes de dépense, la consommation supplémentaire n’excède que de 7 % la prévision. Elle correspond à l’achat de câble réseau Ethernet pour le système de contrôle d’entrée du Pavillon du roi (château de Vincennes).
 
@@ -1926,7 +1872,6 @@ Achat et location de matériel informatique, de consommables et de fournitures g
 Les crédits liés à la structure représentent pour le SHD le poids financier le plus élevé, puisqu’ils intègrent les dépenses incompressibles d'énergie et d’entretien locatif de l’infrastructure, en particulier pour les sites de Vincennes (75 %) et Châtellerault (25 %). En 2007, ces dépenses se sont réparties de la manière suivante : 5 % en dépenses de fioul domestique (FOD), 15 % en dépenses d’énergie et 81 % en dépenses d'entretien, de maintenance et travaux immobiliers. FOD et énergie : L'analyse est globale dans la mesure où une démarche de remplacement des chaudières de fuel en chaudières à gaz est entamée (programmation pluriannuelle). Il était difficile d'évaluer dans le PAP la consommation dans chacune de ces catégories. L'écart de consommation de 2 % est lié au non-paiement des factures d'octobre et novembre pour le gaz et l'électricité, celles-ci n'ayant pu parvenir à temps en raison de problèmes de distribution du courrier. Loyers : Ces dépenses correspondent à la location d'un stand lors du salon du livre. Entretien, maintenance et travaux immobiliers : Cette sous-catégorie de coûts comprend les dépenses incontournables liées à la sécurité (contrat de maintenance des ascenseurs, chaudières, système anti-intrusion, mise aux normes électriques, etc.), les frais d’entretien des terrains et des bâtiments (entretien du fait du locataire, contrats de maintenance des équipements techniques) et les travaux d’adaptation mineure (mise aux normes incendies, travaux extérieurs et de réfection des bureaux). 3. Autres crédits liés à l’activité
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p062-t277 pages=62 -->
 | Catégorie de Sous-catégorie de coûts coûts | PLF | Prévision LFI | Consommation | Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
@@ -1963,14 +1908,12 @@ L'attribut « crédits liés à l'activité » regroupe essentiellement des sous
 - Déplacements et transports : Les crédits exécutés dans cette catégorie n'ont pas été prévus en construction budgétaire.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 63 -->
 
 Transport de matériel : Les crédits correspondent à des déménagements de bureaux et d'archives (PC Gamelin, fort de Romainville, etc.) et sont liées à la réorganisation des archives. Achat, location et entretien des matériels de transport : Les crédits concernent l'entretien (contrat de maintenance et réparations ponctuelles) de matériels de transport.
 
 - Frais de communication, documentation et relations publiques : 82 % des crédits prévus ont été consommés. Ce taux de consommation reflète tantôt des écarts positifs, tantôt des écarts négatifs selon les sous-catégories de coûts concernées : Frais de représentation : L'écart constaté résulte du coût engendré par la promotion du service sur le site Internet du SHD. Opérations de restauration d'archives, de conversion rétrospective de fichiers et de numérisations d'archives : L’analyse de ces trois rubriques ne peut être dissociée dans la mesure où les montants facturés au titre des travaux de conversion, de numérisation et de restauration correspondent aux différentes étapes qui entrent dans le cadre d'une opération globale de restauration. La sous-consommation de 48 % s'explique en partie par la passation tardive du marché de cotation compte tenu de la difficulté d'élaborer ce type de cahier des charges. A titre d'information, ce marché de cotation consiste en la création d’une base de données de tous les dossiers individuels des résistants. Opérations de restauration d'emblèmes : L'écart est dû, d'une part, aux conditions de négociation du marché, d'autre part à sa notification en mars qui a eu pour conséquence l'absence de commandes au premier trimestre. Neuf emblèmes et une cravate ont été réalisés. A titre d'information, la cravate est la partie supérieure du tablier constituée de deux pans de tissu brodé destinés à recevoir les décorations du régiment. Elle fait partie intégrante de l’étendard ou du drapeau mais peut être restaurée séparément (marché d’emblèmes). Acquisition de documentation ou archives : La consommation est supérieure de 75 % par rapport à la prévision. Les principales causes de cet écart sont dues à des opportunités d’acquisition d’archives présentant un intérêt historique (ventes par des particuliers ou en salle des ventes) et à la prise en compte sur cette ligne des acquisitions d'ouvrages des ports qui étaient imputées auparavant sur le soutien mis en place au niveau des commissariats. Le volume d'unités d'œuvre indiqué correspond aux différents types d'acquisitions (abonnements, archives et ouvrages) sans notion de quantité. Celui-ci ne reflétant pas le volume réel de l'activité, il a été remplacé en 2008 par le nombre de pièces. Impressions (Revue historique des armées) : Avec un taux de consommation de 58 % de la prévision, l'écart constaté se justifie par une surévaluation du coût du marché, une facturation tardive du routage par La Poste et un transfert du budget des expéditions d'ouvrages vers la rubrique « frais postaux ». Impressions (publications) : Les dossiers de facturation sont arrivés tardivement et n'ont pu être tous traités en gestion (pôle graphique de Tulle), d'où une baisse de 11 %. Ceux-ci seront payés en 2008. Frais postaux : La consommation est supérieure de 66 % par rapport à la prévision. Ce phénomène s'explique par la réintégration des remboursements dus à la poste interarmées (PIA) et de frais d'expédition des ouvrages réalisés par l'établissement de diffusion d'impression et d'archives du commissariat de l'armée de terre (EDIACAT). Ces dépenses avaient été initialement prévues dans la sous-catégorie de coûts « Impressions » (Revue historique des armées). Autres frais de communication : La consommation est supérieure de 60 % par rapport à la LFI. Les postes de dépenses sont d'origines diverses : réaménagement des salles d'archives lié à la montée en puissance du service (avec notamment la passation d'un marché pour le centre d'archives de l'armement (CAA), ainsi que des opérations de nettoyage des locaux d'archives, de déchampignonnage et autres opérations ponctuelles tel que le traitement des photographies atteintes du syndrome du vinaigre...).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - Achat, location et entretien des matériels : Boîtes d’archives : Ces dépenses font apparaître une surconsommation de l'ordre de 48 %. Celle-ci est liée à l'initialisation d'opérations de tris d'archives collectées au sein du service. Une partie de ces dépenses a pu être couverte par les recettes du SHD. Autres matériels : Ces dépenses ont permis d'acquérir des matériels spécifiques, tels qu’un scanner couleur, des lecteurs reproducteurs de microfiches pour la salle de lecture de la gendarmerie, un système Keytag de contrôle et d’enregistrement des données climatiques dans les magasins d’archives, divers mobiliers pour le « cœur de métier ». Cette rubrique comprend également d’autres dépenses liées à l’achat d’outils, de fournitures et d’équipement au profit des ateliers et ne relevant pas spécifiquement du « cœur de métier ». Ces dépenses ont pu être couvertes grâce aux recettes du SHD et à un remboursement par l'état-major de l'armée de terre. 4. Crédits spécifiques
 
@@ -1999,7 +1942,6 @@ Total 0 0 104 001 + 104 001
 - Impôts et taxes : Comme cela a été indiqué précédemment, la contribution au fonds d'insertion pour les personnes handicapées (FIPH) avait été intégrée, dans le PAP 2007, au sein de la catégorie de coûts « Autres dépenses liées à l'entretien du personnel » (partie « crédits liés à l'homme ») pour un montant de 6 000 € pour un besoin réel au titre de 2007 de 6 512 €. Toutefois, pour des raisons de délais de gestion, celle-ci n'a pu être payée ; elle le sera donc en 2008. La somme de 290 € correspond à une régularisation du paiement de la contribution 2006.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 65 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
@@ -2040,7 +1982,6 @@ Les dépenses relevant du périmètre financier de la LPM concernent les subvent
 - 1,89 M€ d’autorisations d’engagement et 1,83 M€ de crédits de paiement pour des travaux d’entretien et de réaménagement de l’accueil du public à Chaillot ainsi que dans les musées portuaires.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p066-t135 pages=66 -->
 - **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
@@ -2072,7 +2013,6 @@ Les subventions pour charges de service public relevant du périmètre financier
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 67 -->
 
 ### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM) (EN CP)
 
@@ -2119,7 +2059,6 @@ Total 160 000 167 000 167 000 0
 Les crédits d'intervention correspondent aux versements effectués après étude de la demande d'organismes conduisant des actions en faveur de la culture et du patrimoine militaires. On compte notamment parmi ceux-ci les associations d'amis de la Défense, des associations culturelles de la Défense, des associations de tradition militaire et plus généralement, des associations favorisant le lien armée-nation. En 2007, l'exécution s'est révélée conforme à la prévision LFI.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p068-t149 pages=68 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -2151,7 +2090,6 @@ Les crédits d'intervention correspondent aux versements effectués après étud
 Les dotations relevant du titre 7 concernant d’importants travaux immobilisables sur les biens contrôlés par les trois musées ont été requalifiées au moment du versement en subvention pour charges de service public (catégorie 32). L'écart constaté entre la prévision et la réalisation au niveau du musée de l'armée (+ 4,2 M€) est en lien direct avec le programme ATHENA. En effet, le projet de rénovation et d'agrandissement du musée de l'armée, qui comprend en particulier la création de l'Historial dédié au général de Gaulle, a été modifié en cours d'exécution. Cet écart de financement du programme ATHENA, lié en grande partie à une implantation au sein d'un monument historique prestigieux mais fragile, a été réalisé en AE et en CP, grâce à la fongibilité des crédits du programme 167 qui a permis un redéploiement des financements et un lissage dans la durée des projets d'équipement du musée de l'air et de l'espace (titre 7) et du musée national de la marine (titre 3).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 69 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2209,7 +2147,6 @@ Il existe un écart entre la dotation LFI du titre 7 du programme 167 « Liens e
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p070-t147 pages=70 -->
 - **Titre** : ACTION n° 04 : Communication
@@ -2265,7 +2202,6 @@ Les crédits de cette action couvrent les besoins de fonctionnement et d’équi
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 71 -->
 
 Les crédits liés à l'homme couvrent les besoins d’un effectif de 210 équivalents temps plein travaillé (ETPT) pour la DICOD. Ils font apparaître une consommation inférieure de 21 % à la prévision initiale. Les dépenses observées par sous-catégorie de coûts sont les suivantes :
 
@@ -2278,7 +2214,6 @@ Les crédits liés à l'homme couvrent les besoins d’un effectif de 210 équiv
 - Télématique, bureautique, informatique : Télécommunications et transmissions : Cette sous-catégorie correspond à l’ensemble des frais de télécommunications des personnels de la DICOD : téléphonie et accès au réseau Internet. L'enveloppe de crédits initialement prévue pour cette sous-catégorie de coûts a été consommée à hauteur de 66 %, ce qui représente une économie de 16 272 €, notamment grâce à une révision des abonnements existants de téléphonie mobile. Les dépenses les plus significatives se répartissent comme suit : 4 895 € au titre de la téléphonie fixe, 13 300 € au titre de la téléphonie mobile et enfin 12 700 € pour les frais d'accès à Internet. Achat et location de matériel informatique, de consommables et de fournitures générales : Sont inclus dans cette sous-catégorie les fournitures de bureau, dont le papier et les consommables informatiques, l’achat du mobilier de bureau, la location des photocopieurs, ainsi que l’achat des logiciels et serveurs. La sous-consommation affichée résulte notamment du fait que 87 429 € d’achats de matériels informatiques et de mobilier de bureau ont été financés en titre 5 (cf. partie « dépenses d’investissement » ci-dessous). De plus, la prévision LFI de cette rubrique intégrait les crédits dédiés à l’entretien des matériels de bureau (dont matériels de reprographie), rattachés en exécution à la catégorie de coûts « télématique, bureautique, informatique » (dépense de 0,05 M€). Au global, en tenant compte de ces différents éléments, cette sous-catégorie connaît donc un léger dépassement de la prévision de 2 % du fait d'un besoin nouveau apparu en gestion (renouvellement de mobiliers de bureau vétustes).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Entretien, maintenance, formation et prestations de service : Ces dépenses avaient été sous-évaluées faute de connaissances précises des coûts. Elles se décomposent en entretien des matériels informatiques, de reprographie et de bureau ainsi qu'en maintenance des logiciels pour un montant de 80 545 € et en formations informatiques du personnel de la DICOD pour un montant de 13 200 €. Ce dernier poste correspond à une dizaine de journées de formation, notamment à l'utilisation de logiciels spécifiques relatifs à Internet.
 
@@ -2296,7 +2231,6 @@ Entretien, maintenance, formation et prestations de service : Ces dépenses avai
 - Coûts liés aux infrastructures : Entretien, la maintenance et les travaux immobiliers : Avec un taux de consommation relativement faible en exécution (35 % de la dotation prévue), il apparaît qu'en construction budgétaire, les coûts liés à l'infrastructure avaient été surévalués en raison notamment de la prise en compte d'un niveau élevé de dépenses constaté en 2006 sur des travaux de climatisation qui n'ont finalement pas été reconduits en 2007. Le principal poste de dépenses dans cette sous-catégorie de coûts est le marché de nettoyage des locaux de la DICOD pour 67 650 €. Le reste des dépenses concerne l'entretien des espaces verts (10 500 €) et du système de climatisation, ainsi que diverses petites opérations de travaux non programmables (réparation de la plomberie défectueuse des sanitaires, de l'éclairage des locaux, etc.). Loyers : Les crédits liés à cette sous-catégorie avaient été prévus en construction budgétaire dans la sous-catégorie de coûts « frais de communication – opérations de communication ». Il s'agit de la location de matériels de diffusion et de containers de stockage.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 73 -->
 
 <!-- tableau id=p073-t139 pages=73 -->
 - **Titre** : 3. Autres crédits liés à l’activité
@@ -2328,12 +2262,10 @@ Les « autres crédits liés à l’activité » regroupent l'essentiel des cré
 - Frais de communication, documentation et relations publiques : 91 % des crédits prévus dans cette catégorie ont été consommés. Activité média : Sont regroupés dans cette sous-catégorie, d'une part, l'ensemble des marchés permettant d'alimenter quotidiennement la DICOD en informations nécessaires à l'exercice de sa mission de veille médiatique et, d'autre part, les prestations indispensables au fonctionnement du site Internet du ministère de la défense. Ainsi, au titre de sa mission de veille et d'analyse médiatique, dont le but principal est d'assurer les points de presse hebdomadaires, la DICOD est abonnée à la presse nationale, régionale et étrangère, aux agences de presse nationales et étrangères telles que l'AFP et REUTERS et aux médias audio-visuels par câble ou satellite. Ces abonnements représentent un coût en 2007 de 940 000 € pour huit marchés. En outre, les deux marchés relatifs à l'hébergement et à la maintenance du site Internet de la Défense ont coûté un peu plus de 280 000 €. Dans le but d'améliorer la lisibilité des documents budgétaires, les dépenses afférentes au site Internet sont isolées à compter de l'exercice 2008 pour constituer une sous-catégorie de coûts à part entière. Au total, une sous-consommation de l'ordre de - 9 % est observée en exécution. Celle-ci résulte du report, sur l’exercice 2008, du paiement du marché « les cahiers de la compétitivité du Monde » engagé en fin de gestion 2007. Opérations de communication : Il s'agit des opérations menées afin d'assurer la présence et la participation du ministère de la défense lors d'événements d'envergure : le salon de l'aéronautique et de l'espace du Bourget organisé tous les deux ans, le salon de l'éducation (communication pour le recrutement de jeunes dans les métiers de la Défense), le salon « planète PME » et le salon des maires de France pour l'année 2007.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Par ailleurs, le ministère a apporté son concours financier, dans le cadre des activités du ministère de la défense liées à l'espace, à l'association aéronautique et astronautique de France qui a organisé la manifestation « La conquête spatiale 1957-2007-2057 » à Bordeaux. Enfin, la DICOD a assuré la présence du ministère à l'exposition itinérante en France et en Europe « Cosmomania » (à Toulouse en 2007) organisée par la Cité de l'espace pour célébrer le 50ème anniversaire de la conquête spatiale via l'achat d'espaces publicitaires et autres supports de communication destinés à valoriser le rôle de la Défense dans le domaine spatial. L'ensemble de ces actions a nécessité un volume de crédits 2,5 fois supérieur à la prévision pour les raisons suivantes : les deux dernières opérations mentionnées n'avaient pas été programmées en construction budgétaire (coût global de 160 000 €), le préfinancement par la DICOD d’une campagne de communication au profit de la DSN n’a pas été remboursée par cette dernière en 2007 (pour un coût de 47 000 €) et, pour le reste, il s'agit des contributions des armées au financement du salon de l’éducation du mois de novembre qui n’ont pas pu être versées à la DICOD en 2007 compte tenu des délais de fin de gestion (pour un coût de 83 000 €). Sondages : Cette ligne fait apparaître un taux de consommation de 118 %. En effet, six marchés de sondages ont été mis en œuvre en 2007 : trois baromètres « Les Français et la Défense », « Image des armées » et « Opinion interne défense » (210 000 €), deux médiascopies (33 000 €), une enquête téléphonique « Omnibus » (20 000 €) et une évaluation de l'impact des campagnes de communication du ministère auprès du grand public (110 000 €). Par ailleurs, un marché non prévu initialement concernant la  pression médiatique sur les cellules de communication du ministère a été activé pour deux exercices (75 000 €) comportant l'évaluation de leur réaction en situation de crise. L'objectif de cette campagne d'études est d'obtenir une photographie de l'image et du rôle des armées auprès de l'opinion publique, de sonder le « moral » des armées et d'évaluer l'impact des actions de communication externes mises en œuvre par le ministère. Enfin, un report de paiement sur l’exercice 2007 d’un montant d'environ 30 000 € concerne une évaluation de la campagne de recrutement de l’armée de terre réalisée en 2006. Impressions : Les dépenses couvertes en la matière correspondent à 89 % de la prévision en volume financier. Il s'agit essentiellement de brochures, plaquettes, dépliants et dossiers de presse destinés à communiquer sur les principales activités et l'actualité de défense d'une part, de documents de travail administratifs diffusés à l'ensemble des services du ministère (annuaire statistique de la défense, documents budgétaires, etc.) d'autre part. L’écart en termes d’unités d’œuvre est de + 33 par rapport à la prévision LFI : l’unité d’œuvre choisie (« nombre de bons de commande de documents à imprimer ») ne se révèle pas pertinente puisqu’elle ne reflète pas le nombre d’exemplaires physiques réellement imprimés. En effet, un seul et même bon de commande peut comporter de un à plusieurs milliers d’exemplaires. Par conséquent, cette unité d’œuvre a été remplacée à compter de l’exercice 2008 par le « nombre d’exemplaires imprimés ». Revues de la Défense : Les revues institutionnelles de la défense, au nombre de 11, ont été imprimées à plus de 5 950 000 exemplaires en 2007, toutes revues confondues, dans le cadre d'un marché d'impression mutualisé. Les prestations éditoriales et rédactionnelles demeurent sous la responsabilité des armées et services, dont la DICOD pour la revue « Armées d'aujourd'hui ». Le coût de l'exemplaire a été ramené à 0,36 €, ce qui explique l'écart observé par rapport à la prévision sur l'année de gestion 2007. Parallèlement, le coût global diminue régulièrement depuis 2003. Cette évolution découle d'une meilleure adéquation entre les capacités techniques offertes par les prestataires et les besoins spécifiques définis par les rédactions pour chacune des revues en termes de volumes, de poids ou de périodicité de parution. Production audiovisuelle et photographique : Cette sous-catégorie de coûts regroupe notamment l'ensemble des prestations commandées à l'ECPAD (réalisation de reportages, de DVD, de photographies, etc.) et parfois à des sociétés privées lorsqu'elles offrent des conditions plus avantageuses économiquement. Elle comprend également l'achat de droits photographiques et d'illustrations graphiques pour la revue « Armée d'aujourd'hui ». La majeure partie des dépenses exécutées dans cette sous-catégorie relève de la prestation de service. L'enveloppe initiale avait été sous-évaluée. En effet, la consommation réelle est deux fois supérieure à la prévision, en raison d'une part du coût élevé de ces prestations, et d'autre part d'une forte demande non anticipée. Les économies réalisées sur d’autres sous-catégories de coûts ont permis de faire face à la demande. Les trois opérations les plus importantes financées en 2007 sont les DVD sur le centenaire de l'hélicoptère, le DVD sur le Livre blanc de la défense, non budgété initialement, et le magazine « Journal défense ». De nombreux reportages photo et vidéo ont également été réalisés par l'ECPAD notamment sur les théâtres d'opérations extérieures.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 75 -->
 
 Presse et ouvrages : L'achat d'ouvrages spécialisés dans le domaine de la défense et de la communication ainsi que les abonnements au Journal officiel représentent un coût d'environ 18 000 €, soit une consommation de 3 % de l'enveloppe prévue. Il s’agit d’une erreur de prévision entraînée par les changements de périmètres successifs intervenus entre 2006 et 2008 concernant cette sous-catégorie de coûts. En effet, en 2006, son périmètre incluait la sous-catégorie de coûts « activité média » en plus de l’achat d’ouvrages spécialisés et des abonnements au Journal officiel. En 2007, la sous-catégorie de coûts « activité média » a été isolée avant de revenir, dans le PAP 2008, au sein du périmètre qui avait été défini initialement en 2006 sous le nouvel intitulé générique « documentation ». Affranchissement et routage : Il s’agit des frais d’envoi postaux, de routage et d’affranchissement des 10 revues de la défense telles qu’ « Armées d’aujourd’hui », « Terre info magazine », etc. Les frais d'affranchissement et de routage des revues institutionnelles de la défense sont en baisse depuis 2003, notamment grâce à une meilleure maîtrise des coûts. En effet, en 2007, la recherche du prestataire le plus offrant a permis à la DICOD de souscrire aux nouvelles offres commerciales offertes par La Poste sur les opérations mineures et de s'adresser à un prestataire privé pour le routage des gros volumes. Toutefois, l'attribution du marché de distribution ayant été réalisée au 1er juillet 2007, la DICOD n'a pu prévoir cette économie conjoncturelle en période de construction budgétaire. La sous-consommation observée est de l'ordre de 32 %.
 
@@ -2363,7 +2295,6 @@ Total 18 317 659 18 317 659 18 317 659 0
 L’établissement de communication et de production audiovisuelle de la défense (ECPAD) est un établissement public à caractère administratif depuis 2001 dont la DICOD assure la tutelle. Il réunit les moyens de production audiovisuelle et numérique de la Défense et conserve et valorise les archives audiovisuelles du ministère de la défense. A ce titre, il réalise des reportages d’actualité intéressant le ministère de la défense en vue d’une exploitation immédiate (télévision, Internet) ou de la constitution de fonds d’archives accessibles aux professionnels de l’image et au grand public et conçoit des supports audiovisuels et multimédias nécessaires à la politique de communication de la Défense (films, photographies, CDROM, DVD) et au profit d’autres organismes ou personnes privées dont l’action présente un intérêt pour la Défense. Le montant des subventions pour charges de service public destiné à l’ECPAD est établi sur la base du contrat d’objectifs et de moyens (COM) signé entre l’Etat et l’établissement pour la période 2005 à 2007.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L'exécution 2007 fait apparaître une consommation intégrale des crédits prévus, la subvention ayant été versée à l'ECPAD par le biais de ordonnancements au cours de la gestion (mars et juillet). Celle-ci a permis de couvrir les besoins de fonctionnement courant (1,6 M€) et de masse salariale correspondant à 302 ETPT (16 717 659 €).
 
@@ -2417,7 +2348,6 @@ Infrastructure :
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 77 -->
 
 ### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM) (EN CP)
 
@@ -2467,7 +2397,6 @@ AE : Les opérations engagées à partir des crédits du titre 5 sur l’exercic
 - équipement en mobilier de bureau pour 24.411 €. L’écart de -383.560 € constaté entre la consommation réelle (124.940 €) et la LFI (508.500 €) est dû au glissement du règlement financier du marché REMATIS de 2007 sur 2008 (ce marché consiste à rénover les réseaux informatiques du bâtiment abritant la DICOD sur le site de l’école militaire). En effet, bien que les travaux relatifs à ce marché se soient bien achevés fin 2007, un délai supplémentaire d’environ trois mois a été requis afin d’autoriser le pouvoir adjudicateur à procéder à la certification définitive des travaux, entraînant ipsofacto un règlement sur 2008. L’écart de +21.314 € constaté sur la ligne « FAB-DICOD équipements/SG DIRISI » correspond au paiement de l’avance forfaitaire des 5% programmé dans les dispositions financières du marché REMATIS.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2524,7 +2453,6 @@ AE : Les opérations engagées à partir des crédits du titre 5 sur l’exercic
 Les 0,40 M€ correspondent au glissement sur 2008 du règlement financier du marché REMATIS.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2007 Liens entre la nation et son armée OPÉRATEURS Programme n° 167 79 -->
 
 ## OPÉRATEURS
 
@@ -2565,7 +2493,6 @@ Les 0,40 M€ correspondent au glissement sur 2008 du règlement financier du ma
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Liens entre la nation et son armée Programme n° 167 OPÉRATEURS PLR 2007 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2578,7 +2505,6 @@ Les versements effectués aux musées sont supérieurs à la prévision. Des dot
 - le musée de la marine pour 110 586 €. Le projet de rénovation et d'agrandissement du musée de l'armée, qui comprend en particulier la création de l'Historial dédié au général de Gaulle, a été modifié en cours d'exécution conduisant également à un écart de financement du programme ATHENA, lié en grande partie à une implantation au sein d'un monument historique prestigieux mais fragile (+ 4,2 M€ en AE et en CP). L’écart observé à hauteur de 3,45 M€ en AE correspond à la nécessité de couvrir les CP inscrits en prévision LFI pour le versement de la subvention correspondante au musée de l'armée. L'écart observé à hauteur de -209 k€ en autorisations d'engagements pour le musée national de la marine a bénéficié au musée de l'armée. La subvention a été versée à l’établissement de communication et de production audiovisuelle de la défense (ECPAD) conformément à la prévision.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 167 Liens entre la nation et son armée 81 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2641,7 +2567,6 @@ Communication
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Liens entre la nation et son armée Programme n° 167 ANALYSE DES COÛTS PLR 2007 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -2683,7 +2608,6 @@ Toutes les actions de politique publique bénéficient des services du programme
 L'écart avec la prévision 2007 après ventilation externe est de - 1,3 M€, par rapport à un niveau d'exécution constaté de 287,5 millions d'euros. Cet écart, non significatif (inférieur à 1 %), est en outre presque intégralement lié à l’exécution budgétaire du programme.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 167 Liens entre la nation et son armée 83 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2717,7 +2641,6 @@ L’écart constaté entre les déversements issus de la ventilation des dépens
 # PROGRAMME 169
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 85 -->
 
 ### PROGRAMME 169
 
@@ -2736,7 +2659,6 @@ L’écart constaté entre les déversements issus de la ventilation des dépens
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2749,7 +2671,6 @@ L’écart constaté entre les déversements issus de la ventilation des dépens
 Le programme oriente son action en faveur du monde combattant. Il couvre deux grands domaines métiers : la reconnaissance et la réparation d'une part, environ 80% de l'activité ; la mémoire d'autre part, environ 20% de l'activité. Il agit au profit de trois grands types de bénéficiaires ou d'activités : les anciens combattants, considérés dans leur acception la plus large (toutes générations confondues), les titulaires d'une pension militaire d'invalidité et leurs ayant cause et enfin l'entretien des nécropoles. Les actions sont mises en œuvre aussi bien par la direction des statuts, des pensions et de la réinsertion sociale (DSPRS) que par les deux opérateurs, sous tutelle de celle-ci : l’office national des anciens combattants (ONAC) et l’institution nationale des invalides (INI). Le poids des dépenses de personnels et de fonctionnement du programme représente 3% des crédits, les 97% restants étant constitués par le versement des différentes prestations. L'ambition du programme est de garantir à ses bénéficiaires des prestations de qualité, tout en assurant aux contribuables l'efficience de l'activité. A cette fin, deux objectifs stratégiques ont été fixés, assignés à la DSPRS et ses opérateurs : le premier est un objectif d'efficience, il porte sur l'adéquation entre les dépenses de soutien et le niveau d'activité ; le second vise l'amélioration de la qualité du service. Les résultats récurrents des indicateurs d'efficience mettent en exergue la difficulté d'harmoniser la baisse de l'activité liée au recul du nombre de bénéficiaires, et celle des effectifs. En effet, le non remplacement des départs à la retraite ne suffit pas à compenser la baisse structurelle de l'activité historique. Cette problématique entre dans le champ de la révision générale des politiques publiques (RGPP). Le premier conseil de modernisation des politiques publiques, du 12 décembre 2007, a décidé la "rationalisation de l'administration au service des anciens combattants en faisant de l'ONAC un guichet unique à maillage départemental de prestation de services aux anciens combattants". Concernant la qualité du service, les efforts se sont poursuivis. Les actions recommandées et retenues, à la suite de l'audit de modernisation de 2006 sur les pensions militaires d'invalidité, ont été mises en œuvre dès septembre 2006. Elles visent notamment à réduire le délai de traitement des dossiers de pension à 380 jours par la suppression du passage par les commissariats, la revalorisation de la tarification des expertises médicales et la formation des personnels. Ces mesures, bien que ne concernant que 30% des dossiers clos en 2007, ont déjà permis de réduire les délais de traitement de quarante jours. Elles produiront pleinement leurs effets à partir de 2008. Ce programme, fortement impacté à moyen terme par les décisions prises dans le cadre des RGPP, fera l'objet d'une attention particulière afin de garantir dans le nouveau dispositif qui sera mis en place, la continuité des efforts déjà entrepris en termes d'amélioration de la qualité de service et de pilotage de l'activité.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant RAPPORT ANNUEL DE PERFORMANCES Programme n° 169 87 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2770,7 +2691,6 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux gr
 - INDICATEUR 4.1 : Coût de la journée d’un pensionnaire de l’INI
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2825,7 +2745,6 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux gr
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant CRÉDITS DU PROGRAMME Programme n° 169 89 -->
 
 <!-- tableau id=p089-t231 pages=89 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -2876,7 +2795,6 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux gr
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2926,7 +2844,6 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux gr
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant CRÉDITS DU PROGRAMME Programme n° 169 91 -->
 
 <!-- tableau id=p091-t254 pages=91 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -2974,7 +2891,6 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux gr
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2994,7 +2910,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant CRÉDITS DU PROGRAMME Programme n° 169 93 -->
 
 <!-- tableau id=p093-t237 pages=93 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3034,7 +2949,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3117,7 +3031,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant CRÉDITS DU PROGRAMME Programme n° 169 95 -->
 
 <!-- tableau id=p095-t590 pages=95 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -3128,7 +3041,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -3169,15 +3081,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant CRÉDITS DU PROGRAMME Programme n° 169 97 -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3207,7 +3116,6 @@ Action n°04 (0,31%)
 Action n°05 (1,51%)
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 99 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3238,7 +3146,6 @@ ACTION n° 04 : Entretien des lieux de mémoire
 ACTION n° 05 : Soutien
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3287,7 +3194,6 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. L'indicateu
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 101 -->
 
 Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Cet indicateur permet de mesurer le délai moyen de réponse à une demande de pension, positive ou négative. La mesure des délais est effectuée sur les seules demandes initiales des pensions d'invalidité déposées par les militaires de carrière. Ceux-ci constituent la part la plus importante des demandeurs, ce qui permet de réaliser la mesure sur un périmètre suffisamment large et homogène pour obtenir un résultat représentatif. La mesure est effectuée semestriellement et consolidée annuellement. Sources des données : DSPRS (directions interdépartementales des anciens combattants).
 
@@ -3298,7 +3204,6 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Cet indicat
 L'objectif fixé porte sur l'instruction des dossiers de pensions militaires d'invalidité et sur l'attribution de la retraite du combattant. Il consiste à améliorer la qualité du service en recherchant le meilleur coût. L'évolution à la baisse de ces activités impose un ajustement des effectifs sans dégrader la qualité de traitement des dossiers. L'atteinte de cet objectif est mesuré au moyen de trois indicateurs : deux indicateurs relatifs au nombre de dossiers traités par agent et un indicateur de délai. Les leviers d'actions mis en œuvre en 2007, en matière de pensions conjugués à la diminution des effectifs en charge de cette activité, et un accroissement du nombre de dossiers traités ont permis d'améliorer les résultats par rapport à 2006. Le nombre moyen de dossiers de pension traités par agent en 2007 est en progression, l'objectif est atteint. Cette tendance est en partie la conséquence des mesures de "décristallisation" en faveur des anciens combattants ressortissants des territoires antérieurement sous souveraineté française, qui ont permis l'ouverture de nouveaux droits (407 dossiers soit 35% de l’augmentation des dossiers par rapport à 2006). Cependant, c'est principalement l'augmentation du nombre de dossiers de militaires de carrière traités, qui a permis de dépasser les résultats 2006. Au total, on constate une hausse de 7% des dossiers traités en 2007 alors que parallèlement les effectifs (ETP) ont baissé de 4,15% par rapport à 2006. A moyen terme, les effets des mesures de décristallisation s'estomperont, l'activité "pension", en lien direct avec la déflation des effectifs des pensionnés, sera de nouveau en diminution. L'activité liée aux demandes de retraite du combattant est en constante diminution : 50 000 dossiers ont été traités en 2007 soit une baisse de 40% par rapport à 2006. Cette diminution ne s'est pas accompagnée de la baisse correspondante des effectifs assignés au traitement des dossiers. Les ETP ont diminué de 0,5% par rapport à 2006. Cette baisse tendancielle correspond à une fin d'activité vers 2010. En ce qui concerne les délais de traitement des dossiers de pension, l'objectif fixé n'est pas atteint. Les bénéfices attendus des mesures préconisées à la suite de l'audit de modernisation de 2006 ont conduit à fixer dans le PAP 2007 le délai moyen de traitement d'un dossier de pension à 380 jours. Des mesures ont été mises en place : la suppression du passage des dossiers par les commissariats des armées, la revalorisation de la tarification des expertises médicales et la formation des personnels. On constate en 2007 un délai moyen de 430 jours, soit un gain de 40 jours par rapport à l'année précédente. Au total, plus de 48% de l'ensemble des dossiers ont été traités dans les 380 jours contre moins de 40% en 2006. Ce résultat en deçà de la cible est cependant encourageant car les actions déjà mises en œuvre ne se feront sentir pleinement qu'en 2008 et 2009. En effet, sur les 3 878 dossiers clos en cours d'année 2007 seulement 30% ont bénéficié de la suppression de passage par les commissariats. En outre, la réorganisation, en cours d’année, d’un service extérieur à la DSPRS intervenant dans l’instruction des dossiers de pension des militaires de carrière a eu pour conséquence d’augmenter le délai de traitement de trente jours environ. Pour 2008, les gains escomptés avec la fin de cette situation conjoncturelle permettent de présumer un résultat conforme à la prévision.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### OBJECTIF n° 2 : Régler les prestations de soins médicaux gratuits et d’appareillage au moindre coût et avec la meilleure efficacité et la meilleure qualité possibles
 
@@ -3347,7 +3252,6 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. L'indicateu
 Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. La mesure des délais est effectuée sur la base des seuls appareillages fabriqués sur mesure (ortho prothèses, chaussures orthopédiques et prothèses oculaires). La moyenne est effectuée sur l'ensemble des directions interdépartementales. L'indicateur est calculé trimestriellement et consolidé annuellement. Sources des données : DSPRS (directions interdépartementales des anciens combattants).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 103 -->
 
 - le numérateur donne la durée totale des délais de traitement des dossiers clos dans l'année. Le délai de traitement d'un dossier est le temps écoulé entre la réception de la demande à la direction interdépartementale et la livraison de l'appareillage au demandeur (date d'expédition ou de remise à l'intéressé par la direction ou le fournisseur) ;
 
@@ -3368,7 +3272,6 @@ L’objectif porte sur le règlement des soins médicaux gratuits et les prestat
 Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Les actes de solidarité revêtent une grande diversité mais l'instruction des demandes de secours représente 90% de l'activité « solidarité » de l'ONAC. Pour garantir la fiabilité et la pertinence de l'indicateur, celui-ci porte uniquement sur l'instruction des demandes de secours. Pour 2007, le résultat intègre dans les rémunérations et charges sociales (RCS) un taux de pension de 39,5%, il sera de 50% en 2008. Sources des données : services départementaux de l'ONAC.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 - au numérateur, 90% des rémunérations et charges de fonctionnement de l'activité « solidarité » des services départementaux de l'ONAC. Les rémunérations sont celles des effectifs en équivalents temps plein présents chargés directement et indirectement de l'activité. Elles sont calculées sur la base de coûts moyens.
 
@@ -3393,7 +3296,6 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Cet indicat
 Un objectif d'efficience a été fixé à l’ONAC en ce qui concerne les activités d'actions sociales et la délivrance des dossiers de cartes et titres d'ancien combattant ou de victime de guerre. Deux indicateurs permettent de mesurer l’atteinte de l’objectif. A travers le contrat d'objectifs et de moyens, le principal levier d'actions repose sur l'adaptation des effectifs au volume d'activité. L'objectif est partiellement atteint. Le coût moyen par acte de solidarité en 2007 est en nette amélioration (-6%) par rapport à 2006. L'ONAC dépasse l'objectif fixé pour l'année 2007 qui visait à compenser l'impact de la hausse du taux des pensions civiles par des gains de productivité pour maintenir la valeur de l'indicateur à 182 euros par acte. Cela résulte de l'augmentation de 12% du nombre d'actes (43 173 en 2007 contre 38 516 en 2006) et de la maîtrise des effectifs affectés au domaine "Solidarité" (+1,7%). En ce qui concerne le nombre moyen de dossiers traités par agent : le résultat 2007 montre une décroissance de l'activité de délivrance des cartes et titres du combattant et des cartes d'invalidité (- 32% par rapport à 2006). Cependant, il convient de souligner que l'indicateur, de par sa construction, ne prend pas en compte l'augmentation des cartes et titres rejetés ou mis en instance (+26% par rapport à 2006) et la multiplication par dix du nombre de cartes de stationnement pour personnes handicapées délivrées par rapport à 2006. L'indicateur n'intègre pas non plus l'activité liée aux mesures en faveur des Harkis. En conséquence, l'évolution de cet indicateur vers un réel indicateur d'efficience sera intégrée à l'élaboration du prochain contrat d'objectif et de moyens de l'opérateur.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 105 -->
 
 ### OBJECTIF n° 4 : Fournir les prestations médicales, paramédicales et hôtelières aux pensionnaires et aux hospitalisés de l’institution nationale des invalides au meilleur rapport qualité-coût
 
@@ -3416,7 +3318,6 @@ Commentaires techniques : indicateur PLF 2007 conservé au PLF 2008. Cet indicat
 L’objectif de performance fixé à l’institution nationale des Invalides (INI) vise à maîtriser les coûts de prise en charge des pensionnaires. Il est mesuré par le coût de la journée d’un pensionnaire de l’INI. Le principal levier d’actions est l’optimisation du taux d’occupation des chambres. Mesuré par un indicateur de construction récente, le résultat 2007 (92,56%) est en baisse par rapport à 2006 (94,33%). L’objectif visé pour 2007 n’a pas été atteint : le coût moyen d’une journée d’un pensionnaire est de 9% supérieur à la prévision à 285€. Les dépenses de l’INI sont en hausse de plus 5%. La revalorisation des pensions civiles (de 33% en 2006 à 39,5% en 2007) représente environ 150k€. Elle a directement impacté les dépenses de personnel (4,3M€) qui représentent 70% du budget de l’Institution. Par ailleurs, un effort important d’amélioration de l’hôtellerie a contribué également à la détérioration du résultat (les dépenses d’entretien locatif sont passées de 35K€ en 2006 à 105K€ en 2007). L’activité, en baisse de 1,53% (458 journées en moins par rapport à 2006) a entraîné une perte de recettes d’environ 70K€. L’élément déterminant de cette baisse d’activité est la perte de capacité hôtelière liée à l’excentration d’une aile de l’institution dans laquelle ne peuvent être admis que des pensionnaires autonomes, de moins en moins nombreux. La situation conjoncturelle constatée en 2007, due principalement à la revalorisation du taux des pensions civiles et aux travaux d’entretien locatifs, se prolongera en 2008, ne permettant pas, une nouvelle fois, d’atteindre l’objectif. Cependant, les efforts concernant l’optimisation du taux sont poursuivis : la cible 2010 à 305€ reste dès lors pertinente et mobilisatrice.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3471,14 +3372,12 @@ L’objectif de performance fixé à l’institution nationale des Invalides (IN
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 107 -->
 
 ### DÉPENSES HORS PERSONNEL
 
 La DSPRS a bénéficié de deux amendements parlementaires lors de la discussion relative au projet de loi de finances 2007. Suite à l'amendement lié à la décristallisation des pensions, la DSPRS a bénéficié de crédits supplémentaires d'un montant de 94 M€ en AE/CP afin de financer la décristallisation des pensions. La sous-action 34 « Action sociale en faveur du monde combattant » a bénéficié d'un amendement parlementaire de 0,5 M€ en AE/CP qui a permis à l'ONAC de mettre en place une nouvelle prestation permettant d'assurer un revenu minimum aux veuves ressortissantes de l'office. Les crédits consacrés à cette action ont été intégralement consommés. Des crédits du programme "Mémoire, reconnaissance et réparation en faveur du monde combattant" ont été annulés en cours de gestion pour un montant de 6,36 M€ en AE et 1,3 M€ en CP. Ces annulations de crédits ont porté sur la réserve de précaution. Par ailleurs, le programme a bénéficié de rattachements de fonds de concours à hauteur de 1,6 M€ en AE (dont 0,19 M€ de report) et 2,3 M€ en CP (dont 0,9 M€ de report). Enfin, le programme n'a pas eu recours à la fongibilité asymétrique en 2007. Le niveau de la LFI 2007 a été suffisant pour faire face à l'ensemble des charges incombant au programme 169. L'exécution 2007 a fait apparaître des consommations moindres que prévues en LFI pour les soins médicaux gratuits, l'appareillage, le fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine. Ces écarts témoignent de l'accélération de la diminution du nombre des ressortissants qui peuvent prétendre à ces prestations. En revanche, les remboursements SNCF, la sécurité sociale et les rentes mutualistes ont été plus importants que prévus mais les charges ont pu être financées grâce aux excédents réalisés sur les autres postes de dépenses. S'agissant de la dette viagère, il est précisé que la dotation initiale, qui comprenait l'amendement relatif à la décristallisation des pensions d'outre-mer financé par redéploiement de crédits interministériels s'est avérée globalement suffisante. En 2007, la réserve de précaution s'élevait pour le programme 169 à 150,72 M€ en AE et 150,69 M€ en CP hors titre 2 (5% des crédits). La réserve de précaution a été levée en août 2007. La gestion 2007 n'a pas fait apparaître d'impayés significatifs. La totalité des charges dues aux organismes mutualistes a été réglée. S'agissant de la sécurité sociale, l'ensemble des dettes a été apuré par une mesure générale et le programme 169 ne laisse pas apparaître de nouveaux impayés. En effet, l'ensemble des dettes de l'Etat vis-à-vis du régime général de Sécurité sociale au 31 décembre 2006 ont été apurées à l'automne 2007, au nombre desquelles une dette de 56 M€ normalement à la charge du programme 169 (42 M€ de dette au titre des années 1991 et 1992 et 14 M€ d'impayés en gestion 2006) au titre du régime de sécurité sociale des invalides de guerre.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p108-t143 pages=108 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -3519,7 +3418,6 @@ La DSPRS a bénéficié de deux amendements parlementaires lors de la discussion
 - une annulation de crédits de 0,03 M€ pour le financement de mesures sociales, - une annulation de 3 M€ dans le cadre du décret d’avance destiné à financer les surcoûts liés aux opérations extérieures du programme 178, - une annulation de 1,1 M€ dans le cadre d’un décret de virement de fin d’année.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 109 -->
 
 Les rémunérations d’activité effectivement versées ont excédé de 1,4 M€ les crédits qu’il avait été prévu d’y consacrer. A l’inverse, les cotisations et contributions sociales ont été inférieures de 5,2 M€ à la prévision LFI.
 
@@ -3542,7 +3440,6 @@ effectifs exprimés en ETPE Le personnel civil du programme 169 « Mémoire, rec
 (1) Aucune prévision ne figurait dans le PAP 2007, les effectifs mentionnés correspondent aux prévisions de gestion mentionnées dans le PAP 2008.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 On constate une sous-réalisation des entrées en raison d'un report sur l'année 2008 de certains recrutements. De fait, les nominations de lauréats de concours ont eu lieu avant la fin d'année 2007 mais l'affectation n’a été effective qu’au début de l'année 2008. Sorties réalisées en 2007
 
@@ -3571,7 +3468,6 @@ On constate une sous-réalisation des entrées en raison d'un report sur l'anné
 (1) Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non rémunérés et des transferts entre les programmes. Le total des flux d'entrées est supérieur d’environ 10% à celui évalué dans le projet annuel de performances. En revanche, les recrutements sont inférieurs de plus de 60% à la prévision, compte tenu des décalages calendaires mentionnés précédemment dans l’organisation des recrutements.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 111 -->
 
 <!-- tableau id=p111-t154 pages=111 -->
 - **Titre** : 2 - Coûts moyens 2 – 1 : Coût moyen annuel par catégorie d’emploi per capita
@@ -3615,7 +3511,6 @@ Au niveau ministériel, le taux de Glissement, Vieillesse, Technicité (GVT) pos
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L’écart entre la prévision du plafond d’emplois et la réalisation présentées ci-dessus s’explique par différents facteurs :
 
@@ -3662,7 +3557,6 @@ Les ressources allouées pour le programme 169 « Mémoire, reconnaissance et r�
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 113 -->
 
 ### CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
@@ -3707,7 +3601,6 @@ L'action sociale du ministère, portée par le programme 212 «Soutien de la pol
 (1) Ces montants sont issus de trois sources d’informations : INDIA-LOLF, EDRH et estimation pour les cotisations sociales et pensions associées à certaines rémunérations.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -3766,7 +3659,6 @@ HLPM
 [^544]: 544 M€
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 115 -->
 
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
@@ -3809,7 +3701,6 @@ HLPM
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p116-t174 pages=116 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3836,7 +3727,6 @@ HLPM
 (1) et (7) : Le solde des engagements non couverts par des paiements au 31/12/2007 est issu de la situation comptable telle qu'elle ressort des applications informatiques au 01/01/2008. Il prend en compte les changements de périmètre intervenus en LFI 2008 et les retraits d'engagement effectués en 2007 sur années antérieures. Il résulte que le reste à payer au 31/12/2006 a été modifié en conséquence et que son montant diffère de ceux indiqués d'une part dans le projet annuel de performances de 2008, et, d'autre part, dans la partie "Justification des éléments de la dépense par nature" du présent rapport. (4) et (5) : La répartition entre paiements réalisés sur engagements antérieurs à 2007 et les paiements réalisés sur engagements 2007 n'est pas identifiable dans les outils informatiques. Par convention, les dépenses obligatoires de la gestion 2007 ont été considérées comme réalisées intégralement. La clé de paiement sur engagement 2007 en résultant a donc également un caractère purement conventionnel.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 117 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3870,7 +3760,6 @@ HLPM
 (1) majoration de la dotation par amendement gouvernemental au titre de la décristallisation des droits des pensionnés originaires des pays ou territoires ayant appartenu à l'Union française ou à la Communauté ou ayant été placés sous le protectorat ou sous la tutelle de la France. Les dépenses exécutées représentent les dotations versées au compte d'affectation spéciale (CAS) "Pensions", programme 743, sur lequel est imputé le paiement des pensions. L'écart avec le PAP 2007 est dû à l'amendement décristalllisation (+79 M€). La consommation représente le montant versé au CAS pensions, supérieur aux prévisions de la LFI. La dépense réelle effectuée par le CAS s'élève à 2 036 M€ dont environ 64 M€ au titre du surcoût pour la décristallisation. Elles sont inférieures de 14 M€ aux versements du programme 169. La différence par rapport à la dotation initiale (87 M€ dont 8 M€ sous enveloppe du programme) s'explique par la suspension ou la mise en instance de paiement de nombreux dossiers nécessitant des enquêtes de conformité qui conduiront à une régularisation de paiement en 2008. Les dépenses de PMI sont classées en totalité en transferts aux ménages. 364 163 bénéficiaires (effectif évalué par le service des pensions des finances au 14 avril 2008) sont dénombrés au 31 décembre de l'année. Le coût unitaire moyen par personne est de 5 482 €. La valeur du point PMI qui sert de base au calcul des pensions militaires d'invalidité est passée de 13,24 € au 1er janvier, à 13,35 € au 1er février et à 13,38 € au 1er juillet 2007.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p118-t134 pages=118 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de guerre
@@ -3898,7 +3787,6 @@ HLPM
 (1) majoration de la dotation par amendement gouvernemental au titre de la décristallisation des droits des retraités originaires des pays ou territoires ayant appartenu à l'Union française ou à la Communauté ou ayant été placés sous le protectorat ou sous la tutelle de la France. Les dépenses exécutées représentent les dotations versées au compte d'affectation spéciale "Pensions", programme 743, sur lequel est imputé le paiement des retraites du combattant. Les crédits de retraite du combattant ont été augmentés de 15 M€ par l'amendement décristallisation en LFI et de 8 M€ pris sous enveloppe, soit 23 M€ dédiés à la décristallisation décidée en LFI 2007. Les dépenses réalisées par le CAS en 2007 s'élèvent à 745 M€, inférieures de 16 M€ aux versements du programme 169 et inférieures aux prévisions du PLF. Cette sous-consommation résulte de la diminution de l'effectif des bénéficiaires de la retraite du combattant au 31 décembre 2007 qui amorce une décrue de 0,8%. Les sorties du dispositif restent stables mais ne sont plus compensées par les concessions de retraite qui ont chuté de moitié en raison de l'arrivée en 2007 à l'âge de 65 ans de la génération des combattants d'Afrique du Nord. Par ailleurs, l'attribution de deux points supplémentaires de retraite du combattant accordée en LFI à compter du 1er janvier 2007 a entraîné une dépense estimée à 28 M€. Pour sa part, le surcoût de dépense lié à la décristallisation s'élève à environ 23 M€. Il est conforme aux prévisions. Comme pour les PMI, des régularisations et rappels sont cependant susceptibles d'intervenir en 2008. Les dépenses de retraite du combattant sont classées en totalité en transferts aux ménages. Les effectifs au 31 décembre 2007 sont de 1 487 095 bénéficiaires. Sur cette base et en fonction des paiements effectués par le CAS, le coût unitaire moyen par bénéficiaire est de 499 € en augmentation de 12% par rapport à 2006. Cette progression traduit le fort impact des mesures de décristallisation et de revalorisation intervenues en 2007. La valeur du point PMI qui sert de base au calcul de la retraite du combattant est passée de 13,24 € au 1er janvier, à 13,35 € au 1er février et à 13,38 € au 1er juillet 2007.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 119 -->
 
 <!-- tableau id=p119-t137 pages=119 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés à la retraite du combattant
@@ -3953,7 +3841,6 @@ HLPM
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3989,7 +3876,6 @@ Les dépenses de fonctionnement exécutées en catégorie 31 "Dépenses de fonct
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 121 -->
 
 <!-- tableau id=p121-t135 pages=121 -->
 - **Titre** : Evolution des effectifs et des crédits consacrés aux soins médicaux gratuits et au suivi sanitaire des anciens militaires
@@ -4035,7 +3921,6 @@ Les dépenses de fonctionnement exécutées en catégorie 31 "Dépenses de fonct
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p122-t180 pages=122 -->
 - **Titre** : SOUS-ACTION N° 22 : REMBOURSEMENT DES RÉDUCTIONS DE TRANSPORT ACCORDÉES AUX INVALIDES TRANSFERT AUX MENAGES (catégorie 61)
@@ -4075,7 +3960,6 @@ Les dépenses de fonctionnement exécutées en catégorie 31 "Dépenses de fonct
 En 2007, il a été procédé au règlement par l'intermédiaire du budget général de l'ensemble des dettes de l'Etat dues à la sécurité sociale au 31 décembre 2006. 56 M€ ont été versés pour le programme 169 au titre du régime de sécurité sociale des invalides de guerre (42 M€ au titre des années 1991 et 1992 et 14 M€ d'impayés en gestion 2006). Par ailleurs, les charges de sécurité sociale de l'exercice incombant au programme ont été entièrement réglées. L'écart de consommation par rapport à la prévision et l'augmentation du coût unitaire qui apparaissent, témoignent d'une sous-dotation en LFI.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 123 -->
 
 <!-- tableau id=p123-t135 pages=123 -->
 - **Titre** : Evolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
@@ -4131,7 +4015,6 @@ En 2007, il a été procédé au règlement par l'intermédiaire du budget gén�
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4184,7 +4067,6 @@ L'écart constaté entre la LFI et l'exécution (-69%) découle de l'arrivée à
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 125 -->
 
 ### SOUS-ACTION N° 31: MAJORATION DES RENTES MUTUALISTES DES ANCIENS COMBATTANTS ET VICTIMES DE GUERRE
 
@@ -4229,7 +4111,6 @@ Compte tenu de leur objet, les subventions inscrites au titre de la réserve par
 - UAG - Union des Aveugles de Guerre : 30 500 € - UFAC - Union française des associations de combattants et de victimes de guerre : 20 000 € - FNGIG - Fédération Nationale des Grands Invalides de Guerre : 20 000 € - FACS - Fédération Nationale des Anciens Combattants résidant hors de France : 15 240 € - Maison des Anciens Combattants de la 2ème Division Blindée : 15 000 € - Association et entraide des veuves et orphelins de guerre : 12 000 € - CSINI - Cercle sportif de l'Institution Nationale des Invalides : 11 000 €
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - UNADIF - Union nationale des Associations de déportés : 10 000 € - FNDIR - Fédération nationale des déportés et internés de la Résistance : 10 000 € - Fédération Mondiale des Anciens Combattants : 10 000 € Deux associations ont bénéficié de subventions inscrites au titre de la réserve parlementaire : le Comité de la flamme (10 000 €) et la Fédération nationale des anciens combattants résidant hors de France (5 000 €).
 
@@ -4261,7 +4142,6 @@ La dotation est calculée de manière à prendre en charge les variations possib
 (1) majoration de la dotation de 0,5 M€ par amendement parlementaire La totalité de la subvention d'action sociale a été versée à l'ONAC. Par ailleurs, une nouvelle prestation au bénéfice des veuves de l'ONAC a été mise en place suite à un amendement parlementaire. Cette prestation permet d'assurer un revenu minimum aux veuves ressortissantes de l'ONAC. 434 161 € ont été dépensés à ce titre pour 637 bénéficiaires. Cette mesure n'a pas eu pour effet d'augmenter l'effectif des bénéficiaires de l'action sociale de l'ONAC, mais d'augmenter significativement le montant de l'aide aux plus démunies des ressortissantes.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 127 -->
 
 <!-- tableau id=p127-t144 pages=127 -->
 - **Titre** : Détail des dépenses sociales 2007 de l'ONAC
@@ -4319,7 +4199,6 @@ La dotation est calculée de manière à prendre en charge les variations possib
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### SOUS-ACTION N° 35 : OFFICE NATIONAL DES ANCIENS COMBATTANTS (ONAC) : SUBVENTIONS
 
@@ -4359,7 +4238,6 @@ La subvention pour charges de service public prévue en LFI au titre de la dotat
 La subvention d'investissement pour travaux de sécurité a été versée en totalité à l'Institution. Elle a permis de réaliser des travaux liés à la sécurité incendie : désenfumage des circulations, des escaliers et des locaux et renforcement des dispositifs d'évacuation.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 129 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -4424,7 +4302,6 @@ La subvention d'investissement pour travaux de sécurité a été versée en tot
 Les 0,70 M€ correspondent aux derniers paiements liés à des travaux de sécurité menés en 2007 et 2006 (désenfumage et renforcement des dispositifs d'évacuation).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p130-t147 pages=130 -->
 - **Titre** : ACTION n° 04 : Entretien des lieux de mémoire
@@ -4476,7 +4353,6 @@ Compte tenu des erreurs d'imputation comptable constatées au cours de la gestio
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 131 -->
 
 ### Entretien du personnel
 
@@ -4506,7 +4382,6 @@ Les dépenses exécutées sont inférieures aux prévisions, ce qui s'explique p
 Les dépenses liées à cette catégorie de coût concernent les hangars et les locaux techniques qui permettent d'entreposer les outils nécessaires à l'entretien des sépultures. Les crédits de cette sous-catégorie de coût concernent les bases techniques de Balan, Raon l'Etape, Compiègne ainsi qu'un hangar destiné à l'entreposage des matériels et matériaux nécessaires à l'entretien des nécropoles à Lille.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p132-t139 pages=132 -->
 - **Titre** : 3. Autres crédits liés à l’activité
@@ -4546,7 +4421,6 @@ Les dépenses sont supérieures aux prévisions en raison de l'apport de crédit
 Ce type de dépenses n'avait pas été prévu dans le PAP 2007.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 133 -->
 
 <!-- tableau id=p133-t154 pages=133 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4586,7 +4460,6 @@ Les achats de matériels et outillages nécessaires à l'entretien des sépultur
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p134-t113 pages=134 -->
 | CP › LPM | Prevision LFI (a) › Consommation (b) › Écart (b) – (a) | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
@@ -4627,7 +4500,6 @@ Les dépenses de l'action 5 recouvrent les frais de fonctionnement courant des s
 Compte tenu des erreurs d'imputation comptable constatées au cours de la gestion 2007, les dépenses de fonctionnement réellement exécutées sur l'action 5 du P169 s'élèvent à 4,89 M€ (y compris 73 619 € exécutés sur des comptes d'immobilisation), 80 236 € imputables à l'action 5 ayant été imputés à tort sur l'action 4 du même programme.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 135 -->
 
 <!-- tableau id=p135-t139 pages=135 -->
 - **Titre** : 1. Crédits liés à l'homme
@@ -4665,7 +4537,6 @@ Les dépenses exécutées sont supérieures aux prévisions. Cette rubrique conc
 - Changement de résidence : L'augmentation des crédits dépensés est liée aux mouvements de personnels intervenus au cours de l'exercice 2007 et plus particulièrement en Afrique du Nord du fait de la réouverture du service d'Alger, ce qui a occasionné 13 déménagements.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - Transport et déplacement de personnel : L'augmentation résulte du nombre plus important de réunions et de séminaires et de l'augmentation des prix du transport. 2. Crédits liés à la structure
 
@@ -4708,7 +4579,6 @@ Coûts liés aux infrastructures - Loyers : La diminution de la dépense de loye
 Cette rubrique concerne la sous-catégorie de coûts "achat, location et entretien des matériels de transport". Les dépenses exécutées sont supérieures à la prévision. Cette augmentation résulte, d'une part, de l'achat d'un véhicule pour le service d'Alger, et d'autre part, de travaux importants réalisés sur certains véhicules anciens.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 137 -->
 
 ### Frais de communication, documentation et relations publiques
 
@@ -4765,7 +4635,6 @@ Les crédits consommés dans cette catégorie ont permis l'achat d'un véhicule 
 Les crédits dépensés concernent pour l'essentiel des achats de mobiliers liés à une opération de désamiantage d'une direction située en cité administrative et dont le mobilier vétuste ne pouvait être conservé.  Ils recouvrent également des achats réalisés par le service d'Alger pour sa réouverture.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -4798,7 +4667,6 @@ Les crédits dépensés concernent pour l'essentiel des achats de mobiliers lié
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 139 -->
 
 ## OPÉRATEURS
 
@@ -4841,7 +4709,6 @@ Précisions méthodologiques : Comme indiqué dans le projet annuel de performan
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2007 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -4850,7 +4717,6 @@ Précisions méthodologiques : Comme indiqué dans le projet annuel de performan
 La mission première de l'ONAC est l'action sociale en faveur des anciens combattants et des bénéficiaires du code des pensions militaires d'invalidité et des victimes de guerre. Cette action sociale recouvre pour l'essentiel l'attribution de secours et de prêts individuels ainsi que la tutelle des pupilles de la Nation. De plus, des maisons de retraite et des écoles de reconversion professionnelle relèvent de l'office. L'établissement public détient également, sous l'autorité de la direction des statuts, des pensions et de la réinsertion sociale, une compétence administrative pour la délivrance de cartes et titres de combattants et victimes de guerre, et pour l'établissement des cartes d'invalidité des pensionnés anciens combattants. Depuis l'année 2000, l'ONAC a en charge le paiement des rentes viagères et des indemnités en capital dues aux orphelins dont les parents ont été victimes des persécutions antisémites en application du décret n° 2000-657 du 13 juillet 2000 et de ceux dont les parents ont été victimes d'actes de barbarie durant la seconde guerre mondiale, en application du décret n° 2004-751 du 27 juillet 2004. Enfin, l'établissement public mène, en liaison avec la direction de la mémoire, du patrimoine et des archives, des actions en faveur de la "mémoire combattante" (voyages pédagogiques, brochures, colloques, rencontres intergénérationnelles…). L'ONAC est rattaché à l'action 3 « Solidarité » du programme 169 « Mémoire, reconnaissance et réparation en faveur du monde combattant ». Cette action regroupe tous les crédits du programme qui financent les actions de solidarité en faveur du monde combattant. Nature des liens avec l’opérateur : La tutelle de l'ONAC est assurée par le ministère de la défense. Le contrat d'objectif et de moyens (COM) qui liait l'établissement public à ses autorités de tutelle pour la période 2002-2007 comportait les grandes lignes suivantes : adaptation des effectifs des services départementaux à leurs charges, rénovation des établissements conservés pour atteindre l'équilibre d'exploitation, introduction du contrôle de gestion, et repositionnement des écoles de reconversion professionnelle. Les objectifs de ce COM ont été globalement atteints dans des conditions satisfaisantes. Le conseil de modernisation des politiques publiques du 12 décembre 2007 a décidé de remanier en profondeur l'organisation administrative en charge de la conduite des politiques et des prestations au profit des anciens combattants et victimes de guerre. Les missions et attributions de la DSPRS seront reprises par d'autres structures, dont l'ONAC, auquel il est demandé de mettre en place progressivement un "guichet unique d'accueil" de niveau départemental pour servir les prestations offertes aux anciens combattants. Les années 2008 et 2009 devraient être consacrées au transfert progressif de la partie des activités de la DSPRS qui sera dévolue à l'ONAC. Au delà, un nouveau COM devra être formalisé entre l'ONAC et ses autorités de tutelle. Dans le cadre de la stratégie de performance du programme 169, l'ONAC a reçu pour objectif de fournir ses prestations au meilleur coût et avec la meilleure efficacité possible. Il est mesuré au moyen de deux indicateurs qui portent sur les activités principales de l'Office. Le premier porte sur le coût moyen par dossier de secours. Il a pour but de maintenir au niveau utile les effectifs affectés au traitement des dossiers compte tenu des variations de la charge de travail. Le second donne le nombre moyen de dossiers de cartes et titres traités par agent et permet de mesurer l'adéquation des effectifs à la charge de travail. Cet opérateur est financé par le programme 169 « Mémoire, reconnaissance et réparation en faveur du monde combattant », action 3, sous-actions 34 (transferts au titre de l’action sociale en faveur du monde combattant) et 35 (subvention pour charges de service public) : 50 M€. Il est également mentionné qu’en vertu des décrets instituant les trois dispositifs d’indemnisations retracés au sein du programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale », l’ONAC assure le paiement de ces indemnisations et bénéficie de crédits mis à disposition par l’État au titre de ressources affectées.  137 694 000 € en AE=CP ont été mis à la disposition de l’ONAC à ce titre en 2007.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 141 -->
 
 <!-- tableau id=p141-t198 pages=141 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4891,7 +4757,6 @@ Commentaires techniques :
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2007 -->
 
 Commentaires techniques :
 
@@ -4925,7 +4790,6 @@ Etablissement public à caractère administratif, l'INI s'est vu confier trois m
 - accueillir dans un centre de pensionnaires à titre permanent ou temporaire, les invalides bénéficiaires des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, - dispenser dans un centre médico-chirurgical (CMC) des soins en hospitalisation ou en consultation aux malades et blessés en vue de leur réadaptation fonctionnelle, professionnelle et sociale, - participer aux études et à la recherche de l'appareillage des handicapés. Pour exercer ses missions d'accueil des plus grands invalides de guerre et de soins sur le handicap, l'établissement perçoit une subvention de l'Etat et une participation des pensionnaires. En raison de la participation au service public hospitalier du centre médico-chirurgical, l'INI perçoit une dotation annuelle de financement (ministère de la santé) depuis juin 2001. L'INI est rattachée à l'action 3 « Solidarité » du programme 169 « Mémoire, reconnaissance et réparation en faveur du monde combattant ». Cette action regroupe tous les crédits du programme qui financent les actions de solidarité en faveur du monde combattant. La tutelle de l'INI est assurée par le ministère de la défense.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 143 -->
 
 Les grandes orientations suivantes ont été fixées : amélioration de la qualité pour les pensionnaires et les hospitalisés, développement d'une unité sensori-cognitive au sein du centre médico-chirurgical, définition claire du partage de financement entre les différents ministères (défense et santé). Dans le cadre de la stratégie de performance du programme, l'INI a  reçu pour objectif de fournir des prestations médicales, paramédicales et hôtelières aux pensionnaires et aux hospitalisés au meilleur coût. Cet objectif correspond au souci de développer l'activité tout en contrôlant les coûts et en maintenant un service de qualité. Il est mesuré au moyen d'un indicateur qui donne le coût d'une journée d'un pensionnaire de l'institution. Les prises en charge comptabilisées dans les coût de journée réalisée comprennent les soins médicaux lorsque le pensionnaire est hospitalisé sur place, les prestations paramédicales et le service hôtelier.
 
@@ -4969,7 +4833,6 @@ Commentaires techniques :
 Le montant des investissements, inférieur aux prévisions, reflète l'étalement dans le temps de la réalisation des travaux inscrits dans le projet d'établissement. Ce glissement s'accompagne des reports des charges et des crédits correspondants.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p144-t137 pages=144 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4988,7 +4851,6 @@ L'effectif prévisionnel est celui du plafond d'emploi voté par le conseil d'ad
 Le montant de la subvention pour charges de service public versée à l’INI en 2007 est conforme à la prévision.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant ANALYSE DES COÛTS Programme n° 169 145 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5055,7 +4917,6 @@ DÉFENSE
 DÉFENSE
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p146-t171 pages=146 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5092,7 +4953,6 @@ Le programme « Mémoire, reconnaissance et réparation en faveur du monde comba
 L'écart à la prévision 2007 après ventilation interne est de – 5,9 M€ pour le programme, par rapport à un niveau d'exécution de 3 418,6 M€. Les écarts par action sont davantage liés à l’exécution budgétaire qu’au déversement de l’action « Soutien ».
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant ANALYSE DES COÛTS Programme n° 169 147 -->
 
 <!-- tableau id=p147-t143 pages=147 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -5120,7 +4980,6 @@ Toutes les actions de politique publique bénéficient des services du programme
 L'écart à la prévision 2007 après ventilation externe est de – 6,915 M€, par rapport à un niveau d'exécution constaté de 3 418,6 millions d'euros. Cet écart, bien que non significatif (0,2%), s’explique par l’exécution budgétaire en elle-même.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 ANALYSE DES COÛTS PLR 2007 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5156,7 +5015,6 @@ L’écart entre les déversements issus des données de comptabilité général
 # PROGRAMME 158
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2007 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 151 -->
 
 ### PROGRAMME 158
 
@@ -5173,7 +5031,6 @@ L’écart entre les déversements issus des données de comptabilité général
 <!-- /sommaire -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5188,7 +5045,6 @@ L’écart entre les déversements issus des données de comptabilité général
 -l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites, - l’indemnisation des orphelins dont les parents ont été victimes de persécutions antisémites, - l’indemnisation des orphelins dont les parents ont été victimes d’actes de barbarie. Conformément aux dispositions réglementaires, les décisions accordant les mesures de réparation financière sont prises par le Premier ministre. Le paiement des indemnisations est assuré par l’Office national des anciens combattants et victimes de guerre (ONAC). L’objectif prioritaire pour l’année 2007 était de régler les dossiers avec un profond souci d’équité et d’apporter une réponse aux intéressés dans les délais aussi satisfaisants que possible. Ceci a permis, pour les trois dispositifs, le règlement favorable au 31 décembre 2007 de plus de 47 700 dossiers, soit 77 % des demandes. Il est estimé que la quasi-totalité des bénéficiaires potentiels des dispositifs d’indemnisation des orphelins a, fin 2007, fait valoir ses droits.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2007 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale CRÉDITS DU PROGRAMME Programme n° 158 153 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5227,7 +5083,6 @@ L’écart entre les déversements issus des données de comptabilité général
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5258,7 +5113,6 @@ L’écart entre les déversements issus des données de comptabilité général
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2007 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale CRÉDITS DU PROGRAMME Programme n° 158 155 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5275,7 +5129,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p156-t237 pages=156 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5299,7 +5152,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2007 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale CRÉDITS DU PROGRAMME Programme n° 158 157 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5320,7 +5172,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5341,7 +5192,6 @@ Action n°01 (57,48%)
 Action n°02 (42,52%)
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2007 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 158 159 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5356,7 +5206,6 @@ ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes d
 ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5408,7 +5257,6 @@ ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la secon
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2007 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 161 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -5473,7 +5321,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5515,7 +5362,6 @@ Coût moyen par catégorie d’emplois : En 2007, les coûts moyens indiciaires 
 - Catégorie A : 38 314 € - Catégorie C : 23 885 € - Contractuels : 31 063 €
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2007 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 163 -->
 
 ### Mesures générales
 
@@ -5552,7 +5398,6 @@ La consommation s’élève à 203 415 € et non à - 4 609 747 €. L’écart
 Les crédits d’intervention de l’action 01 recouvrent deux prestations : l’indemnisation des victimes de spoliations et l’indemnisation des orphelins de victimes de persécutions antisémites.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La dépense exécutée est imputable à hauteur de :
 
@@ -5580,7 +5425,6 @@ La dépense exécutée est imputable à hauteur de :
 Depuis la date de parution du décret et jusqu’au 31 décembre 2007, la direction des statuts, des pensions et de la réinsertion sociale du ministère de la Défense a enregistré 28 356 demandes et 19 966 décisions d’indemnisation ont été signées. Sur l’ensemble de ces décisions d’indemnisation, 12 073 ont demandé à recevoir l’aide financière prévue sous la forme d’un capital (60,5 %) et 7 889 sous la forme d’une rente mensuelle (39,5 %). Pour l’année 2007, 59,466 M€ ont été versés à l’ONAC pour lui permettre de régler ses engagements.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2007 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ANALYSE DES COÛTS Programme n° 158 165 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5649,7 +5493,6 @@ COORDINATION DU TRAVAIL GOUVERNEMENTAL
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 ANALYSE DES COÛTS PLR 2007 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -5688,7 +5531,6 @@ Rappel de la méthodologie adoptée : Crédits en provenance de l’action « co
 Les résultats obtenus sont en deçà des prévisions effectuées dans le PAP 2007 réactualisé (-5%). Par ailleurs, il est à souligner qu’il n’y a pas d’écart significatif entre le résultat des dépenses complètes et celui des coûts complets ; cela tient au périmètre des charges assez restreint (absence notamment de dotations aux amortissements, aux provisions et aux dépréciations pour ce programme).
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2007 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ANALYSE DES COÛTS Programme n° 158 167 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

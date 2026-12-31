@@ -79,7 +79,6 @@ E
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - A - Des divergences d’analyse persistantes sur la budgétisation du programme mais des pistes d’amélioration identifiées — p. 64
@@ -118,7 +117,6 @@ Cette hausse des crédits de la mission Cohésion des territoires ne reflète pa
 La rebudgétisation du FNAL a également contribué à l’augmentation des dépenses pour un montant de 3 Md€. En effet, désormais les cotisations employeurs relatives à l’allocation de logement sociale et une part du produit de la taxe sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux, perçue dans la région d’Île-de-France ne sont plus affectées directement au FNAL, mais au budget de l’État, en application de la loi organique sur les lois de finances (LOLF) modifiée en 2021. Le FNAL bénéficie dorénavant d’un versement unique depuis le programme 109.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Les sous-jacents de la dépense
 
@@ -193,7 +191,6 @@ La direction générale des collectivités locales (DGCL) pour :
 [^1]: 1 CBCM auprès des ministères du périmètre territoires, écologie, logement pour les programmes 109, 135 et 177, CBCM des services du Premier ministre pour le programme 162, CBCM du ministère de l’intérieur pour les programmes 112 et 147.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - le programme 147 – Politique de la ville, qui porte notamment les crédits consacrés aux contrats de ville, ainsi que la contribution financière de l’État aux actions de l’Agence nationale pour la rénovation urbaine (ANRU) ;
 
@@ -294,7 +291,6 @@ Pour le programme 112, le volume de dépenses répondant aux critères des servi
 [^2]: 2 Conformément à la circulaire ministérielle du 30 décembre 2024 relative à la gestion budgétaire de l’État et des organismes publics nationaux et opérateurs financés par l’État.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le programme 135 a été doté en services votés de 4 219,8 M€ en AE et 3 613,4 M€ en CP. Les crédits disponibles au niveau du programme (soit 25 % de la LFI 20244 en intégrant l’évolution de périmètre des dépenses relevant du programme 1745 au titre de l’ANAH) s’élevaient à 1 054,9 M€ en AE et 903,3 M€ en CP. Au plafond de ressources mis à disposition dans le cadre des services votés s’ajoutent les reports de fonds de concours à hauteur de 51,8 M€ en AE et 697,3 M€ en CP, dont 47,6 M€ en AE et 693,3 M€ en CP de fonds de concours du Fonds national des aides à la pierre (FNAP). Ces mouvements, autorisés en période de services votés, ont eu pour effet de porter le montant prévisionnel des crédits utilisables à un total de 1 106,5 M€ en AE et 1 600,6 M€ en CP. La loi spéciale et l’adoption tardive de la LFI 2025 n’ont pas eu de conséquence notable sur la réalisation des dépenses relevant du programme 135. Il n’y a eu aucun impact, à la hausse ou à la baisse, sur la dépense, et aucune économie n’a été générée pendant la période des services votés. Le niveau et le rythme de consommation sur la période janvier-février 2025 sont analogues à la consommation sur la même période en 2024. Les consommations de crédits des mois de janvier et février 2024 et 2025 sont très proches (18,3 M€ en AE et 11,6 M€ en CP en février 2025, contre 19,8 M€ en AE et 8,3 M€ en CP en février 2024). Cela s’explique par la consommation usuellement limitée des crédits budgétaires du programme 135 durant les premiers mois de gestion, et par l’existence de dépenses contraintes (contentieux de l’habitat, contentieux de l’urbanisme, démolition d’office, etc.) ou déjà engagées (restes-à-payer à honorer au titre du fonds de rénovation énergétique du parc social ou du dispositif « Territoires engagés pour le logement »). Concernant les opérateurs rattachés au programme 135, l’impact de la gestion en services votés est limité. Pour le FNAP, la majeure partie des engagements sur les aides à la pierre intervient habituellement après le premier trimestre. Le régime des services votés a conduit à un décalage sur l’engagement des
 
@@ -317,7 +313,6 @@ Conformément à l’avis rendu précité du CBCM, ce montant excluait le financ
 [^6]: 6 Décret n°2024-1253 du 30 décembre 2024 portant répartition des crédits relatifs aux services votés pour 2025. 7 La mise en place d’un nouvel outil de délégation des crédits a également alimenté ce retard (Cf. infra).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Concernant le programme 162, la mise à disposition des crédits pour la période des services votés a été réalisée le 4 février 2025 à hauteur de 10 % des crédits de la LFI 2024 en AE/CP prévues pour chacune de ses actions. Si selon le RPROG, cette délégation de crédits a permis de temporiser avant les dotations des crédits de la LFI 2025, les taux de consommation en AE ont été nuls durant la période des services votés (hormis pour l’action Sargasses8 ) du fait des restrictions sur les dépenses autorisées en application des consignes du CBCM. Un rattrapage est observé à compter des mois d’avril (20,35 M€ en CP) et de mai (27,56 M€ en AE) pour le règlement des factures qui étaient en attente fin 20249.
 
@@ -381,7 +376,6 @@ L’architecture du programme 177 est restée globalement inchangée à l’exce
 [^12]: 12 Cf. II.C.1 13 Cf. II.C.2.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Intégration et accès à la nationalité française pour le plan de traitement des foyers de travailleurs migrants, et d’un transfert sortant de 0,37 M€ à destination du programme 304 - Inclusion sociale et intégration des personnes pour le financement des fédérations locales des centres sociaux.
 
@@ -416,7 +410,6 @@ Pour le programme 177, au-delà des changements de périmètres mineurs rappelé
 [^15]: 15 Mission Écologie, développement et mobilité durables, programme 174 - Énergie, climat, après-mines.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### II - L’analyse de l’évolution de la dépense et de ses composantes
 
@@ -457,7 +450,6 @@ Les dépenses d’intervention portées par les programmes 112, 135 et 162 finan
 [^17]: 17 Le montant de 3 057 M€ correspond à la hausse des crédits budgétaires accordés à l’action 01 du programme 109 entre 2024 et 2025, mais pas nécessairement au montant exact des taxes qui auraient été affectées au FNAL si elles n’avaient pas été réaffectées au budget général. 18 En application de l’article L.345-2-2 du code de l’action sociale et des familles qui précise que « « toute personne sans abri en situation de détresse médicale, psychique ou sociale a accès, à tout moment, à un dispositif d'hébergement d'urgence ». 19 Leur exécution totale au titre de l’exercice 2025 atteint 2,8 Md€ en AE et 2,5 Md€ en CP, dont 2,4 Md€ en AE et 2,1 Md€ en CP pour les crédits budgétaires de droit commun, ainsi que 531 M€ en AE et 332 M€ en CP pour les fonds de concours du FNAP. Les dépenses de fonctionnement exécutées en 2025 sur le programme 135 sont de 256,3 M€ en AE et de 258,8 M€ en CP contre 103,9 M€ en AE et 105,7 M€ en CP en 2024. L’augmentation
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : évolution des dépenses de la mission par titre (CP, en MD€)
 
@@ -529,7 +521,6 @@ Pour le programme 135, les reports de crédits issus de fonds de concours de l�
 [^20]: 20 Arrêté du 13 mars 2025 portant report de crédits. 21 Art. 15 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances, modifiée en 2021 : « […] les crédits de paiement disponibles sur un programme à la fin de l'année peuvent être reportés sur le même programme ou, à défaut, sur un programme poursuivant les mêmes objectifs […]. A l'exception des crédits ouverts sur un programme en application du II de l'article 17, les crédits inscrits sur le titre des dépenses de personnel ne peuvent faire l'objet d'un report sur l'année suivante ; les crédits inscrits sur les autres titres du programme bénéficiant du report peuvent être majorés dans la limite globale de 3 % de l'ensemble des crédits initiaux inscrits sur les mêmes titres du programme à partir duquel les crédits sont reportés. Ce plafond peut faire l'objet d'une majoration par une disposition dûment motivée de la loi de finances. Le montant total des crédits de paiement ainsi reportés ne peut excéder 5 % des crédits ouverts par la loi de finances de l'année. Toutefois, en cas de nécessité impérieuse d'intérêt national, la loi de finances peut autoriser une dérogation à ce plafond ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 CP pour les reports de 2023 sur 2024), et reports hors FNAP, représentant 4,18 M€ en AE et 3,99 M€ en CP (contre 4,06 M€ en AE et 4,19 M€ en CP pour les reports de 2023 sur 2024).
 
@@ -580,7 +571,6 @@ Le taux de mise en réserve initiale est de 5,5 %29 pour la mission à l’excep
 23 Fonds de concours 1-2-00925 « Participation de l'Agence du service civique (ASC) au financement du dispositif d’accès au logement et à l’emploi des jeunes volontaires (ALEJ) en service civique » 24 Sur la base des CRCG 2 de la DGCL. 25 du programme 101 « Accès au droit et à la justice », pour 1 981 075 €, du programme 156 « Gestion fiscale et financière de l'État et du secteur public local » pour 5 161 221 €, du programme 354 « Administration territoriale de l'État » pour 4 995 629 €, du programme 174 « Energie, climat et après-mines », pour un montant de 3,39 M€. 26 Le programme 135 a bénéficié de deux transferts de crédits du programme 362 en juillet (39,71 M€ en CP) et en décembre 2025 (44,61 M€ en CP). Ces crédits ont été transférés intégralement sur l’action 10 du programme 135. L’exécution des crédits transférés est partielle (68,7 M€ en CP, soit 64 M€ pour la prime à l’amélioration des logements à l’usage locatif et à l’occupation sociale dite « Palulos » et 4,6 M€ pour l’appel à projets pour des solutions innovantes permettant la massification de la rénovation de logements locatifs sociaux dit « MassiRéno »). Cf. Note d’analyse de l’exécution du budget de l’État, mission Plan de relance, programme 362 - Écologie. 27 qui se déclinent comme suit : 4,5 M€ en AE et CP au titre de la recapitalisation de l’établissement public d’aménagement Paris-Saclay (EPAPS) financé par le ministère des Armées (programme 212 - Soutien de la politique de la défense) ; 50 000 € en AE et en CP provenant du programme 175 - Patrimoines pour le financement d’une étude « PUCA » (Plan Urbanisme, Construction et Architecture). 28 Le transfert sortant de 660 000 € en AE et CP vers le programme 218 - Conduite et pilotage des politiques économiques et financières de crédits budgétaires a été annulé. La campagne de communication sur les pompes à chaleur financée par l’ANAH n’a finalement pas eu lieu en raison du moratoire sur les dépenses de communication de l’État à fin 2025. 29 À l’exception des subventions pour charges de service public des opérateurs, auxquelles est appliqué un taux proratisé, représentatif de la part de charges de personnel dans leurs dépenses.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Pour le programme 109, deux surgels de crédits successifs de 100 M€ en AE et CP chacun ont été décidés fin avril et début mai 2025, ont été imputés intégralement sur le blocage de 200 M€ en AE et CP réalisé en début de gestion. Un dégel de crédits, décidé mi-mai 2025 à hauteur de 75 M€ en AE et CP, a porté le solde à 125 M€ et la réserve de précaution à 208,6 M€ en AE et CP. En dehors de 47 000 € de réserve initiale sur le volet associatif de la politique du logement (action 02), cette réserve a pesé principalement sur les crédits des APL (action 01). Un dernier dégel partiel de crédits a été décidé mi-novembre 2025 à hauteur de 151,2 M€ en AE et CP au titre de l’action 01 du programme 109 (en particulier pour les dépenses de fin de gestion du FNAL). La loi de finances de fin de gestion du 8 décembre 202530 a annulé la réserve globale restante, soit 57,4 M€ en AE et CP.
 
@@ -615,7 +605,6 @@ Deux programmes ont bénéficié d’ouvertures de crédits en LFFG : le program
 [^36]: 36 Ce point est détaillé au paragraphe 2.6 37 Décret n°2025-374 du 25 avril 2025 portant annulation de crédits. 38 Loi n°2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### 6 - Un taux d’exécution en hausse par rapport à 2024
 
@@ -665,7 +654,6 @@ En 2024, l’Agence nationale de l’habitat (ANAH) percevait des crédits budg�
 [^41]: 41 Conformément au plafond défini dans la lettre plafond du 3 août 2023 relative aux autorisations de dépenses pour 2024-2027. 42 La Cour des comptes recommande de supprimer les fonds sans personnalité juridique, qui dérogent aux principes fondamentaux d’unité et d’universalité du budget de l’État. Cour des comptes, Finances publiques : pour une réforme du cadre organique et de la gouvernance, Rapport public thématique, novembre 2020, p. 123 ; Cour des comptes, Le budget de l’État en 2018. Résultats et gestion, mai 2019, p. 157 ; Cour des comptes, Le budget de l’État en 2017. Résultats et gestion, mai 2018, p. 147. 43 Cf. Note d’analyse de l’exécution du budget de l’État, mission Écologie, développement et mobilité durables, programme 174 - Énergie, climat, après-mines. 44 Conformément au principe de spécialité budgétaire inscrit à l’article 7 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 3 - L’absence d’économie structurelle et les effets limités des revues de dépenses
 
@@ -706,7 +694,6 @@ Le montant des charges à payer progresse très fortement (+100 M€) du fait du
 [^47]: 47 ce point est détaillé en Chap. II, II, C. 48 Le plafond d’autorisation d’emplois (PAE) est arrêté depuis plusieurs années à 291 ETPT. L’exécution s’est traduite par un écart de -29 ETPT contre -17 en 2024.262 agents ETP sont prévus en transfert (plafond de 291 ETP en LFI). 49 Circulaire interministérielle N°CGET/DVCU/2017/114 du 21 avril 2017. 50 Le programme 354 – Administration territoriale de l'État est le plus abondé pour le remboursement sur Titre 2 de 80 agents ETP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Pour le programme 135, les charges à payer au 31 décembre 2025 s’élèvent à 113,9 M€ Le volume global des charges à payer est en très forte hausse par rapport à celui de l’année précédente (+797 %). La raison avancée par la DHUP, confirmée par le CBCM auprès du MTE, est d’ordre comptable et liée à la nouvelle budgétisation des crédits versés à l’ANAH. Les versements du programme 135 à l’ANAH étaient effectués en AE=CP jusqu’en 2024, mais la partie relative au dispositif « MaPrimeRénov’ » transférée du programme 174 est versée en AE#CP. (soit en 2025 un montant d’AE supérieur de 104,4 M€ à celui des CP). Le service fait ayant été certifié pour la totalité des montants engagés, ces 104,4 M€ apparaissent en charges à payer en 2026. Cette situation devrait, selon la DHUP et le CBCM MTE, se répéter sur les prochains exercices budgétaires, avec une diminution prévue fin 2027 les charges à payer passant de 104,4 M€ à 77 M€, car les AE sont, en 2026, inférieures aux CP d’environ 30 M€. Cet étalement de la charge à payer sur plusieurs années pose question au regard du principe d’annualité budgétaire car il revient à repousser d’exercice en exercice une charge financière certaine. Cette situation a vocation à être régularisée. Par ailleurs, les charges à payer hors ANAH s’élèvent à 9,5 M€ fin 2025 (dont 4,8 M€ sur les fonds de concours du FNAP), soit un montant inférieur à celui relevé au 31 décembre 2024 (12,7 M€).
 
@@ -773,7 +760,6 @@ Pour le programme 177, le montant des restes à payer baisse par rapport à 2024
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### C - Les perspectives budgétaires pour 2026
 
@@ -830,7 +816,6 @@ Sur le périmètre des dépenses de l’État, auxquelles sont ajoutées les dé
 [^56]: 56 Dont 13,06 M€ en AE et 578,83 M€ en CP pour le fonds de concours n°479 et 8,06 M€ en AE et 84,04 M€ en CP pour le fonds de concours n°480. 57 Dont 4,23 M€ en AE et 2,53 M€ en CP pour le fonds de concours n°368, pour 1,55 M€ en CP pour le fonds de concours n°635, et pour 45 000 € en AE = CP pour le fonds de concours n°914. 58 Cour des comptes, Suivi approfondi des recommandations relatives à la conception et à la mise en œuvre de la réduction de loyer de solidarité (RLS), observations définitives, avril 2025. 59 Article 58 du PLF 2026. 60 Données provisoires avant la publication du décret arrêtant le transfert des crédits au titre de cette action. 61 notamment à travers l’action des établissements publics fonciers qui interviennent dans les programmes et politiques de l’État portant des objectifs environnementaux comme « action cœur de ville » ou le réaménagement des fiches industrielles.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Dans le PLF 2025, les moyens de la mission Cohésion des territoires sont cotés favorablement62 sur le plan environnemental à hauteur de 3,59 Md€ pour les crédits budgétaires et les taxes affectées (contre 2,04 Md€ en 2024) et de 1,52 Md€  pour les dépenses fiscales (contre 1,41 Md€ en 2024).
 
@@ -891,7 +876,6 @@ En ce qui concerne le programme 109, l’indicateur présenté dans le RAP 2025 
 [^64]: 64 Ils se répartissent entre : 1,66 Md€ en CP versés à l’ANAH pour mettre en place le dispositif MaPrimeRénov de rénovation thermique des logements du parc privé, ainsi que pour financer une partie de ses autres dépenses ; 246 M€ en CP pour la politique de l’aménagement de l’État ; 34 M€ au titre de la rénovation énergétique du parc social, dont 21 M€ au titre du programme dit de l’engagement pour le renouveau du bassin minier.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’indicateur « soutenir la compétitivité et l’attractivité des territoires », précédemment rattaché au programme 112, a été remonté au niveau de la mission Cohésion des territoires, mais avec une cible et un indicateur qui restent inchangés65. Il est rappelé que depuis 2024 deux sous-indicateurs ont été introduit dans le rapport annuel de performance du programme pour mesurer l’impact du programme en matière de transition écologique, avec une cible de 15 % des dépenses favorables à l’environnement. Cette cible a été dépassée en 2025 puisque 37 % des projets d’investissement portaient sur la transition écologique.
 
@@ -922,7 +906,6 @@ Le programme 109 ne connaît pas de réforme particulière en 2025. Les réforme
 [^69]: 69 Toute personne qui remplit les conditions d’octroi de l’aide, et qui en fait la demande, en bénéficie par l’intermédiaire des organismes payeurs (Caisse nationale des allocations familiales et Caisse centrale de la mutualité sociale agricole). 70 Projet annuel de performances 2026. Annexe au projet de loi de finances pour 2026, Mission interministérielle Cohésion des territoires.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 La DHUP indique qu’elle n’est pas en capacité d’évaluer l’économie effectivement réalisée en 2025 sur le versement des prestations générée par la « contemporanéisation »71 du versement des aides personnelles au logement72.
 
@@ -959,7 +942,6 @@ La consommation des crédits du programme 109 au 31 décembre 2025 est en hausse
 [^76]: 76 Cf. Chap. III, II, B,1, tableau n° 32. 77 Pour ramener les crédits disponibles au niveau de l’exécution constatée lors de l’exercice 2023 et éviter la reconstitution d’un excédent en 2024 (excédent en 2023 de 245 M€), 356 M€ avaient été bloqués en 2024. 78 La réserve de précaution initiale de 0,5 % a été appliquée uniformément aux deux actions du programme 109. 79 Loi n°2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 (TSB) actée en LFI 2025 (environ 3 Md€)80. Sans compter la rebudgétisation des taxes affectées au FNAL, les crédits consommés du programme 109 au titre de l’exercice 2025 augmentent de +3 % par rapport à 2024. Cette augmentation est liée intégralement aux dépenses de la ligne APL.
 
@@ -1009,7 +991,6 @@ Actions du programme
 [^84]: 84 Au 1er janvier 2025 : +0,96 % pour l’abattement forfaitaire sur les ressources en locatif ordinaire et +2,47 % pour les forfaits ressources étudiants. Au 1er octobre 2025 : +1,04 % pour les paramètres de dépenses en logement (principalement le loyer et le forfait charges). 85 Loi n°2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025. 86 La DGCL affiche un niveau d’exécution différent en AE des données issues de chorus du fait de retrait technique d’autorisation d’engagements : ainsi la DGCL affiche un niveau de consommation de 339,76 M€ en AE. Les données d’exécution dans ce chapitre 2.2 sont communiquées par la DGCL. 87 Données issues de Chorus 88 La section locale porte sur le co-financement de l’État aux démarches contractuelles : contrats de plan État-régions (CPER), contrat de plans interrégionaux État-régions (CPIER) et pactes territoriaux. La section générale porte sur le co-financement des programmes nationaux animés par l’ANCT et le déploiement du programme France services. 89 La DGCL affiche un niveau d’exécution différent en AE des données issues de chorus du fait de retrait technique d’autorisation d’engagements. Les données d’exécution dans ce chapitre sont communiquées par la DGCL.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t114 pages=46 -->
 |  | 2024 | 2024 | 2024 | 2024 | 2025 | 2025 | 2025 | 2025 |
@@ -1056,7 +1037,6 @@ L’action 12 co-finance les postes de chefs de projets Petites villes de demain
 [^91]: 91 Instruction du 12 août 2025 relative aux outils de contractualisation entre l’État et les collectivités locales et précisant les conditions de mobilisation des pactes territoriaux. 92 Cf Chap. I, II, B,2. 93 Il ne s’agit pas de dépenses du titre 2 mais de subventions versées aux collectivités labellisées « Petites villes de demain ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les territoires confrontés à la fermeture d’installations militaires sont soutenus par l’action 12 au titre des contrats de redynamisation des sites de défense (CRSD). Six territoires étaient concernés par ces contrats dont le dernier (Châteaudun) a été clôturé en décembre 2024. Les crédits de paiements associés à ces contrats sont relatifs à des restes à payer : 792 840 € ont été dépensés, contre 3,6 M€ en 2024. À fin décembre 2025, le montant des restes à payer est de 1,9 M€.
 
@@ -1089,7 +1069,6 @@ Le programme 135 – Urbanisme, territoires et amélioration de l’habitat regr
 [^96]: 96 Cour des comptes, L’Agence nationale de cohésion des territoires (ANCT), un outil à consolider, communication à la commission des finances du Sénat, février 2024. 97 Il s’agit de la prime d’aménagement du territoire, des pactes État-métropoles et des contrats de ruralité (action 14 du programme).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Sans compter les actions (09 et 10) portant des crédits du Plan de relance98, le programme 135 est composé de six actions, qui portent des problématiques diverses.
 
@@ -1138,7 +1117,6 @@ Le programme 135 comporte, en LFI 2025, une dotation de 2,67 Md€ en AE et 2,51
 [^102]: 102 Cf. Note d’analyse de l’exécution du budget de l’État, mission Cohésion des territoires, programme 135. 103 Mission Écologie, développement et mobilité durables, programme 174 - Énergie, climat, après-mines. 104 Cf. Note d’analyse de l’exécution du budget de l’État, mission Cohésion des territoires, programme 135.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Outre la dotation de la LFI 2025, le programme 135 intègre dans ses ressources des reports de crédits budgétaires (200,93 M€ en AE et 90,09 M€ en CP) ainsi que des reports de fonds de concours (51,80 M€ en AE et 697,28 M€ en CP) et des ouvertures de crédits de fonds de concours et attributions de produits (505,95 M€ en AE et 304,48 M€ en CP). Le total des crédits disponibles s’établit, au stade du premier compte-rendu de gestion (juin 2025) à 3 178 M€ en AE et 3 589 M€ en CP et, au stade du second compte-rendu de gestion (septembre 2025) à 3 184 M€ en AE et 3 588 M€ en CP. Cette variation s’explique à titre principal par des transferts entrants et sortants en gestion105.
 
@@ -1167,7 +1145,6 @@ La ligne « Innovation, territorialisation et services numériques » (ISTN) rel
 [^108]: 108 Selon le RAP 2025 de la mission Cohésion des territoires : « le nombre de recours déposés auprès des commissions de médiation au titre du DALO est en hausse de 6,6 % en 2025 ». 109 Selon la DHUP, le nombre de condamnations au titre du « DALO » était de 7 338 en 2025 (contre 6 739 en 2024) et le nombre de dossiers restant à juger à fin 2025 était de 5 879 (contre 3 598 à fin 2024). En outre, en application des articles R.921-7 et R.931-8 du code de justice administrative, le Parquet général près la Cour des comptes a enregistré, entre novembre 2021 et juillet 2025, 2 448 décisions d’astreintes « DALO » par lesquelles le juge administratif a condamné l’État à verser au Fonds national d’accompagnement vers et dans le logement (FNAVDL) un montant total estimé à 24 M€. 110 Cf. Note d’analyse de l’exécution du budget de l’État, mission Cohésion des territoires, programme 135.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 L’ensemble des crédits ouverts du programme 135 est consommé de manière suffisante en 2025 (97 % en AE et 79 % en CP). Concernant les CP, les sous-consommations proviennent des fonds de concours du FNAP (taux d’exécution de 33,3 %) et, dans une moindre mesure, des crédits transférés au titre du Plan de relance (taux d’exécution de 52,3 %). S’agissant de l’exécution des fonds de concours du FNAP, les taux de consommation sont en hausse en 2025 (96 % des AE et 33 % des CP), alors que les ressources disponibles sont supérieures à celles de 2024. S’agissant des crédits relance, la baisse de l’exécution en 2025 par rapport à 2024 (75 M€ contre 110 M€) est due à la conjugaison de plusieurs facteurs (retard dans les travaux, hausse du coût des matières premières, délais administratifs, habitude de demandes d’acomptes et de soldes des bailleurs)111. Ces crédits non consommés entraîneront un montant de reports encore important sur l’exercice 2026 (68,3 M€ de 2025 à 2026 contre 58,8 M€ de 2024 à 2025).
 
@@ -1208,7 +1185,6 @@ La très forte dynamique de dépôt des dossiers MaPrimeRénov’, et le constat
 [^113]: 113 Solde des crédits ouverts et annulés. 114 Décret n°2025-956 du 8 septembre 2025 modifiant le décret n°2020-26 du 14 janvier 2020 relatif à la prime de transition énergétique. 115 Selon la DB, le stock de dossiers de l’ANAH est passé à un peu plus de 107 000. 116 Selon la DB, « les crédits budgétaires directement affectés à MaPrimeRénov’ en LFI 2026 correspondent à la brique de l’ex-174 qui s’élève à 604,6 M€ en CP et financent la rénovation par geste et la rénovation globale des ménages intermédiaires et supérieurs, en baisse par rapport au niveau de la LFI 2025 (779,9 M€ en CP). Les autres crédits versés à l’ANAH par le programme 135 financent également et en partie MaPrimeRénov’, dans des proportions toutefois non définies (il s’agit d’une subvention générale versée pour financer le reste des interventions de l’Agence, comprenant les rénovations d’ampleur bénéficiant aux ménages modestes et très modestes) ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ### IV - Le programme 147
 
@@ -1257,7 +1233,6 @@ Le taux de consommation des crédits disponibles atteint 99,6 % en AE et 99,5 % 
 [^122]: 122 En particulier Mayotte à la suite du passage du cyclone Chido et de la tempête Dikeledi. 123 L’année précédente, la même annulation de crédits de 49,1 M€ allait au-delà de la mise en réserve initiale (33,3 M€) et avait été imputée sur différents dispositifs. 124 Le tamponné de surgel n°17 du 29 avril 2025 a été appliqué à hauteur de 16,5 M€. IL a été ramené à 10 M€ par le tamponné n°20 de dégel du 16 mai 2025 à hauteur de 6,5 M€ en AE et CP. Le tamponné de surgel n°38 du 5 novembre 2025 été appliqué à hauteur de 1 000 001 € en AE et CP. 125 L’écart s’explique par des dépenses en AE dont le paiement n’a pu intervenir avant la clôture de l’exercice budgétaire en raison de traitements non aboutis des dossiers dans la chaîne de la dépense. En conséquence, le responsable de programme sollicitera le report des crédits en CP afin de couvrir ces engagements en 2026, ces dossiers étant assimilable à des dépenses obligatoires.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t136 pages=58 -->
 - **Titre** : Tableau n° 12 :  exécution du programme
@@ -1313,7 +1288,6 @@ L’exécution 2025 illustre les arbitrages demandés par la tutelle avec des di
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ### V - Le programme 162
 
@@ -1372,14 +1346,12 @@ S’agissant du plan d’investissement pour la Corse, son niveau d’exécution
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- p. 61 -->
 
 [^131]: 131 La DMATES précise toutefois que les AE non reportables, à savoir hors les tranches fonctionnelles adossées à certaines actions, ont été consommées en quasi-totalité en 2025. 132 Le CBCM précise que l’environnement local est de plus en plus vigilant face à l’ampleur de ces phénomènes (justifiant des fermetures d’écoles ou d’entreprises pour des raisons de santé publique) et la possibilité que la responsabilité de l’Etat puisse, à l’avenir, être engagée pour inaction n’est pas à exclure. 133 Contentieux Corsica Ferries et prise en charge les frais de fonctionnement du GIP pour la reconstitution des titres de propriété en Corse (GIRTEC). 134 La dotation CP initialement prévue en LFI visait à respecter le calendrier plus soutenu des décaissements conformément aux engagements de l’État alors que ceux-ci avaient été financés par des reports et des transferts de crédits du plan de relance en 2024.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 *en intégrant les le recyclage des retraits d’engagements des années antérieures Source : CBCM – Services du Premier ministre
 
@@ -1433,7 +1405,6 @@ Pour mémoire, la gestion de l’action 04 - Plans d’investissements pour la C
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### VI - Le programme 177
 
@@ -1476,7 +1447,6 @@ La revue de dépenses sur l’hébergement d’urgence identifie des pistes perm
 [^138]: 138 La DIHAL précise que « La décision de reporter les 26 M€ de crédits 2024 restés sans emploi à la suite de la réévaluation à la baisse des mesures de revalorisation salariale « Ségur pour tous » était antérieure à l’arbitrage du cabinet du Premier ministre intervenu en juillet 2025 prévoyant l’ouverture de 161 M€ ». 139 Soit un taux d’exécution des crédits ouverts de 95,1 % en AE et de 80,5 % en CP tel que le précise la DIHAL, qui souligne que les crédits ont été mis à disposition le 9 décembre 2025 pour être engagés jusqu’au 26 décembre 2025. 140 Revue de dépenses sur le budget de l’hébergement d’urgence, IGF, IGAS, IGA, mai 2025. 141 Le taux global d’occupation du parc était, à l’échelle nationale, de 93,5 % en 2023. 142 Les taux d’occupation sont définis différemment selon qu’il s’agit du parc généraliste et des places du DNA La DIHAL rapporte le volume annuel de nuitées réalisées à la capacité théorique annuelle du parc, incluant les places temporairement indisponibles. Pour le DNA, les places indisponibles sont neutralisées pour calculer le taux d’occupation des places. 143 Données transmises par la DIHAL en réponse au questionnaire de la Cour. Le taux varie de 91 % à 96 % pour les centres d’hébergement et de 92 % à 96 % pour les CHRS.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 De plus, une meilleure connaissance des publics accueillis pourrait être de nature à abaisser les tensions sur ce parc généraliste. Le statut administratif des personnes hébergées n’est renseigné que pour 52 % d’entre elles dans le système d’information des services intégré d’accueil et d’orientation (SIAO). Sur la base des informations disponibles, la DIHAL précise que 39 000 personnes en situation administrative irrégulière sont hébergées dans le parc généraliste, sans possibilité pour elles d’accéder à une solution durable de logement et de réinsertion ce qui rigidifie la mobilisation des places d’hébergement. De même, 7 500145 demandeurs d’asile sont hébergés dans le parc généraliste alors qu’ils devraient être hébergés au titre du DNA. Par ailleurs, 13 000 personnes en situation administrative précaire (carte de séjour temporaire, autorisation provisoire de séjour) sont hébergées dans le parc généraliste. L’accueil de ces publics génère des tensions pour les opérateurs, entrave le parcours d'accès à un logement pérenne dans le cadre du plan « un logement d'abord » et aboutit à des ouvertures de crédits en gestion qui pourraient être plus limitées qu'elles ne l'ont été en 2025. Une meilleure identification des publics accueillis permettrait de mieux cibler les publics éligibles à d’autres dispositifs que le parc généraliste.
 
@@ -1511,7 +1481,6 @@ La Cour relève que des pistes précises de réduction de la dépense publique, 
 [^147]: 147 Dont les coûts de masse salariale qui représentent 60 % des coûts des dispositifs d’hébergement d’urgence. 148 La DIHAL souligne néanmoins que la budgétisation à niveau du parc d’hébergement d’urgence constitue un préalable à toute mesure d’économie substantielle.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1556,7 +1525,6 @@ L’exercice de prévision dans les PLF a tendance à les sous-estimer (Cf. infr
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Parmi les 87 dépenses qui lui sont rattachées à titre principal en 2025149, certaines ont un lien contesté avec la mission. Par exemple, malgré les demandes répétées de la DGCS puis de la DIHAL, la dépense fiscale n°120203150 est maintenue au programme 177 alors que son objet est très distant avec les questions d’hébergement d’urgence.
 
@@ -1652,7 +1620,6 @@ La DLF explique les principales évolutions 2024/2025 de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 #### B - Les dispositifs fiscaux ayant fait l’objet de suppressions ou de modifications en 2025
 
@@ -1705,7 +1672,6 @@ L’autre point de fragilité porte sur l’absence de bornage dans le temps des
 [^152]: 152 La dépense n°130201 : Déduction des dépenses de réparations et d'amélioration n’est pas chiffrée en 2025 et en 2026 ; par convention, la DLF préconise de retenir le dernier chiffre connu soit 1,99 Md€ au titre 2024. 153 Passant dans la catégorie « ordre de grandeur ».99 154 La DLF a précisé dans la contradiction d’un exercice antérieur que « le chiffrage des dépenses fiscales en « ordre de grandeur » ne nuit en aucun cas à la sincérité des informations transmises sur les dépenses fiscales, le niveau d’information fourni étant le meilleur possible à partir des données disponibles ». 155 Rapport n° 2025-E-067-03 de janvier 2026 sur la « dynamique des recettes de TVA et écarts de prévision » 156 Recommandation n°5, Cour des comptes, La gestion des dépenses fiscales en faveur du logement, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, mars 2019.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t136 pages=74 -->
 - **Titre** : Tableau n° 24 :  récapitulatif des dépenses non bornées
@@ -1755,7 +1721,6 @@ D’après les comptes financiers 2024, la ressource principale des cinq princip
 [^159]: 159 Y compris celles de la Cour des comptes. 160 La tutelle de cet établissement est exercée conjointement par la Délégation générale à l'emploi et à la formation professionnelle (DGEFP) et la Direction générale des collectivités locales (DGCL) qui participent respectivement aux 2/3 et 1/3 au financement de la subvention pour charges de service public et des allocations des volontaires, soit un montant total de 39,36 M€ en AE et CP à la charge du programme 147 pour 2025. Avec pour mission d’insérer des jeunes sans solutions au sein de la société et vers l’emploi, l’analyse de l’exécution budgétaire de cet opérateur relève principalement du programme 102 -Accès et retour à l'emploi (le cofinancement du programme 102 se justifie par des objectifs d’insertion des jeunes des QPV).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- tableau id=p076-t175 pages=76 -->
 - **Titre** : Tableau n° 25 :  prévisions d’exécution financière 2025
@@ -1821,14 +1786,12 @@ Concernant les logements subventionnés par MaPrimeRenov’, les objectifs fixé
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- p. 77 -->
 
 [^162]: 162 Rapport annuel de performance, Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l’année 2025.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Source : DHUP
 
@@ -1874,7 +1837,6 @@ Les dépenses prévues par le budget rectificatif n°1 pour 2025 s’élevant à
 [^165]: 165 Conformément au décret n° 2020-26 du 14 janvier 2020 relatif à la prime de transition énergétique.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t136 pages=80 -->
 - **Titre** : Tableau n° 28 :  dépenses de l’ANAH (en M€)
@@ -1952,7 +1914,6 @@ Depuis la loi « ELAN »169, la commission de péréquation et de réorganisatio
 [^167]: 167 Loi n° 2014-366 du 24 mars 2014 pour l’accès au logement et un urbanisme rénové. 168 Loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains. 169 Loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique. 170 Loi n° 2014-366 du 24 mars 2014 pour l’accès au logement et un urbanisme rénové.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 - le financement du groupement d’intérêt public gérant le système national d’enregistrement (SNE) de la demande de logements sociaux (8 M€ en 2025) ;
 
@@ -2024,14 +1985,12 @@ Le FNAP verse des fonds de concours au budget de l’État pour financer les sub
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- p. 83 -->
 
 [^174]: 174 Article L.302-9-1 du CCH. 175 Issus de l’annulation des crédits sur fonds de concours, ouverts au titre de 2024 et non engagés, reversés au FNAP. 176 Loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains. 177 Logements sociaux financés par le prêt locatif aidé d’intégration adapté, attribués aux locataires en situation de grande précarité.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Source : Cour des comptes, d’après les données de la DHUP
 
@@ -2082,7 +2041,6 @@ Le financement du FNAP a évolué de façon très significative ces dernières a
 [^181]: 181 Décret n°2023-125 du 21 février 2023 modifiant les règles relatives au budget du Fonds national des aides à la pierre, et arrêté de gestion des ministres du logement, de l’économie et du budget du 21 février 2023, en application du décret. 182 Arrêté du 6 septembre 2024 portant modification des règles de gestion financière du FNAP.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 En 2025, les seules recettes pour le budget initial du FNAP étaient la cotisation des bailleurs sociaux perçue par la Caisse de garantie du logement social (CGLLS), versée au FNAP par la Caisse (diminuée par toutes les lois de finances votées depuis 2020 à 75 M€) et le produit des prélèvements « SRU » versés par les communes déficitaires en logements sociaux soumises à une obligation de rattrapage et de la majoration du prélèvement « SRU » (pour 69,0 M€ en 2025 contre 61,4 M€ en 2024). La trésorerie du FNAP (286 M€ en 2024) et les reports de crédits accumulés ont permis sans difficulté de couvrir les besoins pour 2025.
 
@@ -2133,7 +2091,6 @@ Ces fonds peuvent être regroupés en trois catégories :
 [^186]: 186 Le solde budgétaire 2025 ne sera connu que fin mars 2026. 187 Les crédits fléchés sur ces dispositifs comme le fonds de soutien à l’activité commerciale ou le pass numérique gonflent la trésorerie de l’agence dans l’attente de leur décaissement. 188 IGF, IGAS, IGEDD, IGA, Rationalisation des interventions des opérateurs de l’État au profit des collectivités en matière d’ingénierie territoriale, juin 2025 189 Le fonds de garantie de prêts au logement social (FGPLS) et le fonds de soutien à l’innovation de projets (FSIP) ne sont pas des fonds sans personnalité juridique, mais des lignes d’intervention du budget de la CGLLS.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 - les fonds de gestion d’actifs : le FGAS géré par la SGFGAS, qui n’est pas un établissement public ni un opérateur mais une société anonyme agissant pour le compte de l’État190 ; le FGRE191, géré aussi par la SGFGAS ;
 
@@ -2198,7 +2155,6 @@ L’État représente l’intégralité des recettes du FNAL en 2025 (contre 81,
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 À partir de 2025, le cadre des finances publiques applicable ne permet plus d’affecter des taxes au FNAL, qui n’a pas de personnalité morale, même s’il dispose d’une autonomie financière et exerce une mission de service public. Le changement du circuit de financement du FNAL, en conséquence de l’application de l’article 2 de la loi organique sur les lois de finances (LOLF)195, se traduit par une rebudgétisation des taxes affectées au FNAL (cf. Chap  I, II, C, 1). La rebudgétisation a été rendue effective à partir de l’adoption de la LFI 2025196. Malgré l’absence de LFI en début d’année 2025, la dotation budgétaire allouée au FNAL a tenu compte de la rebudgétisation. De fait, l’Agence centrale des organismes de sécurité sociale (ACOSS) et la Caisse centrale de la mutualité sociale agricole (CCMSA) ont recouvré les montants de cotisations employeurs de janvier et de février 2025, soit 505,21 M€ pour l’ACOSS et 7,68 M€ pour la CCMSA. Des modalités opérationnelles dérogatoires aux conventions relatives aux relations financières entre, d’une part, le FNAL, l’ACOSS et la Caisse nationale des allocations familiales (CNAF), et d’autre part, le FNAL et la CCMSA, ont été prévues pour l’exercice 2025. Un échéancier des versements des acomptes 2025 du FNAL aux organismes payeurs a été présenté en conseil de gestion du FNAL intégrant le remboursement des montants de cotisations employeurs de janvier et février 2025 par le FNAL, permettant ainsi la neutralité financière de l’ACOSS et de la CCMSA. À partir de 2026, l’ACOSS reversera à l’État les cotisations employeurs recouvrés chaque mois, tandis que la CCMSA versera cette recette chaque trimestre. La mise à jour des conventions financières a été finalisée197 et la convention de mandat entre le FNAL et la Caisse des dépôts et consignations reste inchangée.
 
@@ -2231,7 +2187,6 @@ Il dispose d’un peu plus de 75 M€ de ressources annuelles. Celles-ci provien
 [^200]: 200 Créé par loi n°2011-900 du 29 juillet 2011 de finances rectificative pour 2011. 201 Ce comité, présidé depuis 2021 par le DIHAL, fixe les orientations, définit les priorités et répartit les crédits du fonds. 202 DREETS/DREAL pour le niveau régional, DDETS pour le niveau départemental.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -2258,7 +2213,6 @@ C’est également le cas des opérateurs de la mission, dont les missions sont 
 L’année 2025 n'a pas été marquée par des réformes affectant la mission Cohésion des territoires. Si celle-ci ne représente que 3,97 % du budget de l’État, elle est porteuse de politiques qui ont trait au quotidien des citoyens et des territoires confrontés à des enjeux de décrochage ou d’adaptation au changement climatique.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 À ce titre, la Cour rappelle l’importance de réaliser des revues de dépenses et de mettre en œuvre les pistes permettant de réduire les dépenses publiques tout en renforçant les effets des politiques publiques.
 

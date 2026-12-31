@@ -65,7 +65,6 @@ Assemblée nationale (16ème législ.) : 1680, 1715, 1719, 1723, 1745, 1778, 178
 Sénat : 127 et 128 à 134 (2023-2024)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -88,7 +87,6 @@ Sénat : 127 et 128 à 134 (2023-2024)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - B. LA RECENTRALISATION EXPÉRIMENTALE DU RSA : UN RENVERSEMENT INHABITUEL, MAIS TEMPORAIREMENT ACCEPTÉ, DE LA DÉCENTRALISATION — p. 34
@@ -118,7 +116,6 @@ Sénat : 127 et 128 à 134 (2023-2024)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
   - LES MODIFICATIONS CONSIDÉRÉES COMME ADOPTÉES PAR L’ASSEMBLÉE NATIONALE EN APPLICATION DE L’ARTICLE 49, ALINÉA 3, DE LA CONSTITUTION — p. 59
@@ -131,7 +128,6 @@ Sénat : 127 et 128 à 134 (2023-2024)
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -160,7 +156,6 @@ l’allocation
 Source : commission des finances du Sénat, d’après les réponses de l’administration au questionnaire des rapporteurs
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Les crédits de la mission se caractérisent par une dynamique importante sur la période récente, liée à sa mobilisation face aux crises. Cette situation s’est traduite, ces dernières années, par l’augmentation pérenne de la prime d’activité décidée en réponse à l’urgence sociale exprimée par le mouvement des « gilets jaunes » (+ 4,4 milliards d’euros annuels), par le versement d’aides exceptionnelles de solidarité (AES) en 2020 dans le contexte de la crise sanitaire (1,9 milliard d’euros), et par l’indemnité inflation (3,2 milliards d’euros) et l’aide exceptionnelle de rentrée (1,2 milliard d’euros ) visant à aider les ménages modestes à faire face à la hausse des prix.
 
@@ -177,7 +172,6 @@ L’Assemblée nationale a également ouvert, dans le cadre du projet de loi de 
 Enfin, il convient de rappeler que le projet de loi de programmation des finances publiques prévoit une évolution de 5 % en euros constants pour les crédits de la mission. L’expérience des derniers exercices invite à la prudence quant au respect de cette trajectoire, au vu des nombreuses incertitudes qui entourent l’évolution de la situation économique et sociale. Un regard rétrospectif montre que l’évolution des crédits de la mission peut être très dynamique dans les périodes troublées (+ 22,3 % en euros courants entre 2019 et 2022). La réalisation de la trajectoire prévue dépendra donc largement de facteurs exogènes.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 II. TROIS POINTS DE VIGILANCE POUR 2024 : LA CONTRACTUALISATION AVEC LES COLLECTIVITÉS, L’AIDE ALIMENTAIRE ET LE LANCEMENT DE L’AIDE UNIVERSELLE D’URGENCE POUR LES VICTIMES DE VIOLENCES
 
@@ -206,7 +200,6 @@ Lors de leur rapport sur le PLF 2023, les rapporteurs spéciaux avaient proposé
 À ce titre, il est satisfaisant que l’administration ait souhaité tirer les enseignements des précédentes conventions et que la nouvelle nouvelle génération de contrats prévue, à travers les « pactes locaux des solidarités », ne prévoit aucune mesure obligatoire, les actions à déployer étant déterminées à la suite d’un diagnostic territorial pour identifier les besoins prioritaires du territoire concerné.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Il est également heureux que les pactes locaux des solidarités soient à l’avenir conclus pour une durée de 4 ans, sur la période 2024-2027, avec un engagement financier pluriannuel. Toutefois, les indicateurs paraissent toujours aussi nombreux et peu concertés, à rebours de leurs recommandations de l’année dernière.
 
@@ -237,7 +230,6 @@ Source : commission des finances du Sénat, d’après les réponses des associa
 Or, la hausse des crédits dédiés à l’aide alimentaire est insuffisante. Elle est en effet principalement due à l’augmentation de la prise en charge par l’État des refus d’apurement à FranceAgriMer et de l’accroissement des moyens du programme « Mieux manger pour tous ». Si ce programme constitue une initiative positive pour transformer structurellement et sur le long-terme l’offre d’aide alimentaire, elle est inadaptée pour répondre à l’urgence, ne serait-ce que parce que les produits locaux sont chers.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Des montants plus conséquents doivent être alloués à l’aide alimentaire afin d’aider les associations à résoudre leurs sérieuses difficultés conjoncturelles.
 
@@ -256,7 +248,6 @@ Source : commission des finances du Sénat, d’après les documents budgétaire
 L’augmentation des crédits constatée à périmètre courant sur un an est presque entièrement absorbée par la mise en œuvre d’une initiative sénatoriale de notre collègue Valérie Létard : l’aide exceptionnelle d’urgence pour les victimes de violences conjugales. Il s’agit de la création d’une aide financière rapidement versée, donnant également droit à des prestations annexes et à un accompagnement social, et dont le remboursement peut, le cas échéant, être acquitté par le conjoint violent à l’issue de la procédure judiciaire. Elle s’inspire directement d’expérimentations menée dans nos territoires, en particulier dans le département du Nord.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Si cette initiative doit être saluée, il convient de rester vigilant quant à sa mise en œuvre par le Gouvernement. Les associations de lutte contre les violences faites aux femmes ont relevé que le montant budgété – 13 millions d’euros – risquait de n’être pas suffisant pour assurer une appropriation large de cette aide par les victimes.
 
@@ -267,7 +258,6 @@ Réunie à nouveau le jeudi 23 novembre 2023, sous la présidence de M. Claude R
 Au 10 octobre 2023, date limite, en application de l’article 49 de la loi organique relative aux lois de finances, pour le retour des réponses du Gouvernement aux questionnaires budgétaires concernant le présent projet de loi de finances, 42 % des réponses portant sur la mission « Solidarité, insertion et égalité des chances » étaient parvenues aux rapporteurs spéciaux.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 # PREMIÈRE PARTIE :
 
@@ -294,7 +284,6 @@ Pour mémoire, la mission se décompose en quatre programmes :
 - le programme 157 « Handicap et dépendance » porte notamment les crédits de l’allocation aux adultes handicapés (AAH). Il assure également le financement de l’aide au poste versée aux établissements et services d’aide par le travail (ESAT) ainsi que le dispositif d’emploi accompagné. Le programme finance en outre des actions de lutte contre la maltraitance des personnes dépendantes. Les crédits demandés pour 2024 s’élèvent à 15,4 milliards d’euros en AE comme CP, soit une hausse de 9,2 % par rapport à la LFI 2023 ;
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 - le programme 137 « Égalité entre les femmes et les hommes » vise notamment à financer des actions d’accès au droit, de lutte contre les violences faites aux femmes et destinées à favoriser l’émancipation économique des femmes. Les crédits demandés pour 2024 s’élèvent à 76,0 millions d’euros en AE et en CP, soit une nette hausse de 22,3 % en AE et 16,3 % en CP à périmètre courant ;
 
@@ -316,7 +305,6 @@ Pour mémoire, la mission se décompose en quatre programmes :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 ## 1. Des évolutions de périmètre à la marge, sauf concernant l’aide d’urgence pour les victimes de violences conjugales
 
@@ -354,7 +342,6 @@ FDC et ADP : fonds de concours et attributions de produits. La différence entre
 Source : commission des finances du Sénat, d’après les documents budgétaires
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Comme le montre le tableau supra, si les crédits du programme 137 « Égalité entre les femmes et les hommes » connaitraient une hausse de 13,8 millions d’euros à périmètre courant entre 2023 et 2024, cette augmentation est entièrement absorbée par la création de la nouvelle action 26 « Aide universelle d’urgence pour les personnes victimes de violences conjugales », dotée de 13,0 millions d’euros en AE et en CP.
 
@@ -377,7 +364,6 @@ En ce qui concerne la prime d’activité, le montant ouvert en LFI 2023 s’él
 Quant à l’enveloppe allouée au financement du RSA recentralisé, elle était de 1,6 milliard d’euros dans le PLF 2023 alors que l’impact de la revalorisation des prestations intervenue au 1er avril 2023 s’élève à 39 millions d’euros. En outre, l’embellie de la situation de l’emploi dans les départements concernés est moindre qu’anticipée, portant le montant ouvert au titre du RSA recentralisé à 43 millions d’euros.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 b) Une sur-exécution de l’AAH, liée à une anticipation perfectible de sa
 
@@ -418,7 +404,6 @@ Les difficultés du Gouvernement pour prévoir avec fiabilité les dépenses de 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 B. LES CRÉDITS DÉDIÉS À LA PRIME D’ACTIVITÉ ET L’AAH, QUI
 
@@ -441,7 +426,6 @@ d’achat pour répondre à diverses urgences sociales
 La prime d’activité, créée par la loi n° 2015-994 du 17 août 2015 relative au dialogue social et à l’emploi, a remplacé au 1er janvier 2016 la part « activité » du revenu de solidarité active (RSA) ainsi que la prime pour l’emploi (PPE). Cette prime est versée aux personnes en activité professionnelle dont les ressources sont inférieures à un certain montant garanti – pour une personne célibataire sans enfant, ce montant est égal à environ 1 885 euros net par mois fin 2022. Son montant est revalorisé automatiquement au 1er avril de chaque année en application de l’article L. 161-25 du code de la sécurité sociale.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Formule de calcul de la prime d’activité
 
@@ -456,7 +440,6 @@ Les dépenses liées à la prime d’activité ont fortement augmenté à compte
 [^1]: 1 À compter rétroactivement du 1er janvier 2016.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Les revalorisations de prime d’activité décidées en 2018 et 2019
 
@@ -483,7 +466,6 @@ Effectifs des bénéficiaires de la prime d’activité depuis 2016
 Source : réponse au questionnaire budgétaire
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Il est à noter, au 1er juillet 2022, une revalorisation anticipée des prestations (dont la prime d’activité) à hauteur de 4 % dans le cadre de la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat. Le montant forfaitaire est passé de 563,68 euros à 586,23 euros. Les premiers travaux engagés entre la direction du budget et la DGCS indiquent une hausse de dépenses de prime d’activité de 190 millions d’euros en 2022 et de 660 millions d’euros en 2023 du fait des mesures de revalorisation à l’inflation.
 
@@ -504,7 +486,6 @@ Source : commission des finances du Sénat, d’après les documents budgétaire
 Plus inhabituel, la prévision pour 2024 s’inscrirait en baisse (de 200 millions d’euros, soit - 2,3 %) par rapport à l’exécution attendue en 2023. Une diminution de la prime d’activité apparaît difficilement concevable au regard de la tendance observée lors des exercices antérieurs, a fortiori dans un contexte de revalorisations régulières dues à l’inflation. Cet élément fait planer un doute sur la fiabilité de la budgétisation pour 2024 (cf supra).
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 ## 2. L’AAH, qui garantit un revenu minimum aux personnes en situation de handicap, connaît une progression soutenue du fait de sa « déconjugalisation »
 
@@ -521,7 +502,6 @@ Ces conditions sont appréciées par les commissions départementales des droits
 [^1]: 1 Ou plus de 16 ans pour un jeune qui n’est plus considéré à la charge des parents pour le bénéfice des prestations familiales. 2 Les modalités de cumul de l’allocation avec des revenus d’activité sont précisées par le décret n° 2010-1403 du 12 novembre 2010, et visent à encourager l’accès durable à l’emploi : pendant six mois au maximum à compter de la reprise d’un emploi, puis partiel sans limite dans le temps. 3 Ce plafond est multiplié par 1,81 pour un couple et majoré de 50 % par enfant à charge. 4 Elle est durable dès lors qu’elle est d’une durée prévisible d’au moins un an à partir du dépôt de la demande.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Les dépenses d’AAH sont structurellement orientées à la hausse. Depuis 2018, la dépense aurait ainsi connu une progression de 44 % pour s’établir à 12,7 milliards d’euros en 2023 selon les dernières estimations de la CNAF, avec un taux de croissance annuelle moyen de 6,3 %. Cette tendance haussière structurelle résulte principalement :
 
@@ -540,7 +520,6 @@ Source : commission des finances du Sénat, d’après les réponses au question
 S’agissant des bénéficiaires, l’effectif de bénéficiaires de l’AAH est de 1 297 455 personnes au 31 décembre 2022, (France entière, y compris Mayotte, mais hors Saint-Pierre-et-Miquelon), tous régimes confondus. Cet effectif est en hausse de 3,4 % par rapport à fin 2021. Dans le détail, fin décembre 2022, 648 770 bénéficiaires l’étaient au titre de l’AAH- 1 (soit + 1,8 % en un an) et 648 296 au titres de l’AAH- 2 (une progression de 5,0 % sur une année).
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Si l’on réalise un suivi de tendance, environ 1,32 million de personnes seraient bénéficiaires de l’AAH à fin 2023 et 1,35 million à fin 2024. Les effectifs de bénéficiaires de l’AAH dépasseraient sans doute les 1,4 million de bénéficiaires en 2027.
 
@@ -559,7 +538,6 @@ Demandée de longue date par les associations de défense des droits des personn
 [^1]: 1 La proposition de déconjugalisation de l’AAH avait fait l’objet de la première pétition à recueillir plus de 100 000 signatures sur la plateforme dédiée du Sénat en février 2021. L’atteinte de ce seuil avait ainsi entraîné l’inscription à l’ordre du jour du Sénat de la proposition de loi portant diverses mesures de justice sociale des députés Jeanine Dubié, Charles de Courson, Yannick Favennec et plusieurs de leurs collègues, adoptée par l’Assemblée nationale en première lecture. À cette occasion, le Sénat a adopté une disposition tendant à la déconjugalisation de l’AAH en première lecture le 9 mars 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 La longue marche vers la déconjugalisation de l’AAH
 
@@ -582,7 +560,6 @@ Le coût de la mesure a été évalué par la CNAF à 83,3 millions d’euros en
 [^1]: 1 MM. Arnaud Bazin et Éric Bocquet, Annexe n° 30 « Solidarité, insertion et égalité des chances » au Rapport général n° 163 (2021-2022) – 18 novembre 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 ## II. UNE MISSION TRÈS SOLLICITÉE CES DERNIÈRES ANNÉES, DONT
 
@@ -603,7 +580,6 @@ La seconde loi de finances rectificative pour 20211 a d’abord prévu une indem
 [^1]: 1 Article 13 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021. 2 Conformément à l’article 13 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 et au décret n° 2021-1623 du 11 décembre 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Durant l’année 2022, de nouveaux crédits ont été ouvert par la loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022, afin de financer une aide exceptionnelle de rentrée destinée aux ménages les plus modestes bénéficiaires des minima sociaux et de la prime d’activité, représentant un coût de 1 350 millions d’euros. Mise en œuvre par le décret n° 2022-1234 du 14 septembre 2022, bénéficiant aux allocataires des minima sociaux1, celle-ci a été fixée à 100 euros, auxquels s’ajoutent 50 euros par enfant à charge effective et permanente. Elle a concerné environ 10 millions de foyers. Pour les bénéficiaires de la seule prime d’activité, le montant de l’aide s’élève à 28 euros, majoré de 14 euros par enfant à charge.
 
@@ -618,7 +594,6 @@ Du fait de sa sollicitation en contexte inflationniste, les crédits du programm
 [^1]: 1 Bénéficiaires d'une aide personnelle au logement (APL), de l'allocation de solidarité spécifique (ASS), de la prime forfaitaire pour reprise d'activité, de l'allocation équivalent retraite (AER), du revenu de solidarité active (RSA), du revenu de solidarité (RSO), de l'allocation aux adultes handicapés (AAH), de l'allocation de solidarité aux personnes âgées (ASPA) et des anciennes allocations du minimum vieillesse, de l'aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS), de l'aide financière à l'insertion sociale et professionnelle (AFIS) et de l'allocation simple pour personnes âgées.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 La revalorisation des minima sociaux de 4 % au 1er juillet 2022, en complément de la revalorisation légale intervenue le 1er avril 2022 (+ 1,8 %), ont ainsi amené une ouverture de crédits de 387,2 millions d’euros en 2022. De même, en raison du soutien accru apporté par l’État en matière d’aide alimentaire, 95 millions d’euros ont été ouverts cette même année, notamment pour les étudiants et les Outre-mer.
 
@@ -637,7 +612,6 @@ PROGRAMMATION DES FINANCES PUBLIQUES DÉPENDRA PROBABLEMENT DE FACTEURS EXOGÈNE
 Hors contribution au CAS Pensions (104,6 millions d’euros en PLF 2024), le budget demandé pour la mission « Solidarité, insertion et égalité des chances » représente un total de 30,6 milliards d’euros, soit le montant du plafond des crédits alloués à cette mission pour 2024 par l’article 12 de la loi de programmation des finances publiques pour les années 2023-2027.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Trajectoire prévue pour la mission par la loi de programmation
 
@@ -652,12 +626,10 @@ En 2024, 2025 et 2026, les plafonds de crédits alloués à la mission « Solida
 La trajectoire retenue lors de l’examen du projet de loi de programmation des finances publiques en première lecture à l’Assemblée nationale était plus modérée. Il y était prévu, pour la mission, des dépenses établies à 30,3 milliards d’euros pour 2024 et 31,1 milliards d’euros pour 2025, soit + 2 % à euros constants. Or la nouvelle trajectoire fixe une augmentation à + 5 % en euros constants. On peut en déduire que la trajectoire prévue en première lecture visait principalement à financer l’indexation automatique à l’inflation de la prime d’activité et de l’AAH pour les années à venir, alors que celle récemment adoptée prévoit d’autres augmentations de crédits.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Enfin, l’expérience des derniers exercices invite à la prudence quant au respect de cette trajectoire, au vu des nombreuses incertitudes qui entourent l’évolution de la situation économique et sociale. Un regard rétrospectif montre que l’évolution des crédits de la mission peut être très dynamique dans les périodes troublées (+ 22,3 % en euros courants entre 2019 et 2022), ou moins soutenue (+ 4,6 % entre 2021 et 2024).
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 # DEUXIÈME PARTIE : LES PRINCIPALES OBSERVATIONS DES
 
@@ -684,7 +656,6 @@ La Stratégie nationale de prévention et de lutte contre la pauvreté engagée 
 [^1]: 1 MM. Arnaud Bazin et Éric Bocquet, Annexe n° 30 « Solidarité, insertion et égalité des chances » au Rapport général n° 115 (2022-2023) – 17 novembre 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Selon la direction générale de la cohésion sociale (DGCS), le Pacte des Solidarités « incarne une approche interministérielle de la lutte contre la pauvreté en s’inscrivant sur la durée, via l’engagement du gouvernement sur la période 2024-2027. »
 
@@ -709,7 +680,6 @@ La contractualisation avec les conseils départementaux et les métropoles bén�
 [^1]: 1 D’autres programmes concernés sont les programmes 137 et 124 sur la mission « Solidarité, insertion et égalité des chances », 102 et 103 sur la mission « Travail et emploi » et 174 et 177 sur la mission « Cohésion des territoires ».
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Les rapporteurs spéciaux relèvent que le Pacte des Solidarités ne correspond pas à la nomenclature budgétaire, ses actions étant financées sur sept programmes budgétaires différents, appartenant à trois missions différentes, en plus des crédits de la Sécurité sociale. Des actions déjà financées y sont par ailleurs reprises, dans une perspective de valorisation discutable : ainsi, le programme « Mieux manger pour tous » qui existait avant l’annonce du Pacte des Solidarités et qui s’impute sur une autre action du programme 304, est plusieurs fois mentionné au titre du « Pacte ».
 
@@ -732,7 +702,6 @@ La DGCS a également indiqué que « chaque action définie localement devra fai
 Les rapporteurs spéciaux s’interrogent sur la mise en œuvre concrète de cette mécanique contractuelle. Ils avaient en effet appelé de leurs vœux des indicateurs « rationnalisés » et faisant l’objet d’un « diagnostic partagé sur les finalités de l’action et les cibles crédibles ». Le maintien, en plus des indicateurs négociés au sein des conventions État-départements, d’indicateurs nationaux, apparaît comme en contradiction avec les objectifs recherchés.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Les rapporteurs sont en revanche satisfaits que les pactes locaux des solidarités soient à l’avenir conclus pour une durée de 4 ans, sur la période 2024-2027, avec un engagement financier pluriannuel qui rejoint leurs recommandations de l’année dernière. De même le suivi annuel de la convention et des actions sera allégé en contrepartie d’une évaluation approfondie faite à mi-parcours et pouvant donner lieu à des reprises de crédits ultérieurs.
 
@@ -751,7 +720,6 @@ Outre la problématique de l’ « effet ciseaux », les départements sont conf
 [^1]: 1 Source : Cour des comptes, Les finances publiques locales 2021, juin 2021.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Conseil constitutionnel ne l’imposant pas1. La revalorisation intervenue en 2023, qui était loin d’être la plus importante, s’est par exemple traduite par une augmentation de 43 millions d’euros du coût pour l’État du RSA recentralisé.
 
@@ -770,7 +738,6 @@ L’article 43 de la loi de finances initiale pour 2022 permet aux départements
 [^1]: 1 Conseil constitutionnel, décision n° 2011-142/145 QPC du 30 juin 2011, Département de Seine-Saint-Denis. 2 Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, article 81. 3 Loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, article 771.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Au moment de l’élaboration de la loi de finances pour 2022, seul le département de la Seine-Saint-Denis avait officiellement manifesté sa volonté de participer à cette expérimentation. Ainsi, le montant de l’enveloppe budgétaire en PLF 2022 était de 564,9 millions d’euros.
 
@@ -793,7 +760,6 @@ Si cette recentralisation a pu aider les départements bénéficiaires, notammen
 [^1]: 1 Cour des comptes, Le revenu de solidarité active, janvier 2022.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 ## II. L’AIDE ALIMENTAIRE : UNE SITUATION CRITIQUE, UN SOUTIEN
 
@@ -822,7 +788,6 @@ L’augmentation de l’insécurité alimentaire, principalement due au renchér
 [^1]: 1 Anses, Étude individuelle nationale des consommations alimentaires 3 (INCA 3), juillet 2017. 2 « Conventions entre l’État et les associations : des relations à rééquilibrer », rapport d’information fait par MM. Arnaud Bazin et Eric Bocquet, n° 757 (session 2022-2023) – 21 juin 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 ## Ce véritable nœud gordien résulte de la confluence de trois facteurs.
 
@@ -837,7 +802,6 @@ Plus inquiétant encore, alors que l’augmentation des besoins affectait aupara
 [^1]: 1 Note de conjoncture INSEE : « L’alimentation – comme l’ensemble des dépenses peu compressibles – pèse davantage dans le budget des ménages les plus modestes (18 à 19 % du budget pour les 40 % des ménages les plus modestes) que dans celui des plus aisés (14 % du budget pour les 20 % des ménages les plus aisés), et ce quelles que soient leurs autres caractéristiques sociodémographiques. »
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 B. ALORS QUE LA PROBLÉMATIQUE DE MARCHÉS INFRUCTUEUX
 
@@ -860,7 +824,6 @@ Programmation 2022-2027 du FSE + pour l’aide alimentaire
 Source : commission des finances du Sénat
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 En termes réels, la dotation annuelle diminuerait donc de 12 % à l’horizon 2027 d’après les hypothèses d’inflations figurant au rapport économique, social et financier (RESF) annexé au présent projet de loi de finances, diminuant donc d’autant les quantités de denrées pouvant être achetées.
 
@@ -879,7 +842,6 @@ En 2022, ces aléas conjoncturels ont provoqué plusieurs marchés infructueux �
 Grâce aux mesures prises par l’ensemble des parties prenantes, il est possible de constater – et c’est heureux – que le montant des lots infructueux est en nette diminution depuis la nouvelle programmation FSE +. En effet, tandis que le montant des lots infructueux et résiliés a représenté un total de 50 millions d’euros pour le marché « REACT 2020 » et le marché « FEAD-REACT 2021 », il est réduit désormais à 3,4 millions d’euros pour le marché « FSE+ 2022 ».
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Cette trajectoire semble se confirmer puisque la DGCS a indiqué aux rapporteurs spéciaux que les lots infructueux sont estimés à 2 millions d’euros au titre de la campagne 2023.
 
@@ -902,7 +864,6 @@ Source : commission des finances du Sénat, d’après FranceAgriMer
 [^1]: 1 « Aide alimentaire : un dispositif vital, un financement menacé ? Un modèle associatif fondé sur le bénévolat à préserver », rapport d’information d’Arnaud Bazin et Éric Bocquet, fait au nom de la commission des finances du Sénat octobre 2018.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 ## 2. Une hausse des crédits nationaux insuffisante au regard des besoins
 
@@ -939,7 +900,6 @@ L’augmentation des crédits est particulièrement sensible en ce qui concerne 
 En outre, les crédits dédiés au programme « Mieux manger pour tous », qui succède au Fonds pour les nouvelles solidarités alimentaires, augmentent de + 10 %. Si son exécution en 2023 a été relativement satisfaisante, il ne répond qu’imparfaitement à l’urgence de la situation.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 b) La mise en œuvre du Fonds pour les nouvelles solidarités alimentaires,
 
@@ -960,7 +920,6 @@ Comme l’avaient écrit les rapporteurs dans leur rapport sur le projet de loi 
 De même, les acteurs associatifs ont relevé l’inadéquation de ce programme avec les besoins conjoncturels très forts du secteur : de l’avis général – et aux yeux des rapporteurs spéciaux – il s’agit là d’une initiative louable et positive pour transformer structurellement et sur le long-terme l’offre d’aide alimentaire, mais inadapté pour répondre à l’urgence, ne serait-ce que parce que les produits « bio » et locaux sont chers – a fortiori en période de forte inflation.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 c) Un renforcement du soutien aux associations, qui doit être rapidement
 
@@ -983,7 +942,6 @@ Les rapporteurs spéciaux souhaitent ici évoquer, au titre des politiques port�
 [^1]: 1 Comité européen des droits sociaux, décision du 17 avril 2023, Forum européen des personnes handicapées (EDF) et Inclusion Europe contre France, réclamation n° 168/2018.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 A. L’EXIL FRANÇAIS VERS LA BELGIQUE SE POURSUIT, AGGRAVÉ PLUS
 
@@ -1004,7 +962,6 @@ Jusqu’en 2021, l’Assurance maladie et les départements prenaient en charge 
 [^1]: 1 Igas, Appui au dispositif visant à mettre un terme aux « départs forcés » de personnes handicapées vers la Belgique, décembre 2016. 2 Communiqué de presse, Moratoire des places en Belgique et accélération de la création de solutions d’accueil de proximité pour les personnes en situation de handicap en France, 21 janvier 2021.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Depuis, les nouveaux accueils en Belgique ne sont plus pris en charge par l’Assurance maladie, ce qui place les familles des personnes handicapées concernées dans une situation plus difficile encore qu’auparavant : non seulement la France ne peut les accueillir, mais encore ne prend elle plus en charge leur accueil en Belgique.
 
@@ -1027,7 +984,6 @@ L’ESAT est en effet un milieu de travail particulier et protecteur : les trava
 Depuis 2021, le Gouvernement a mis en œuvre un plan de transformation des ESAT, visant à réduire la spécificité du modèle de l’ESAT au regard du « milieu ordinaire ».
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Sur le volet des droits fondamentaux, le plan de transformation des ESAT a permis d’ouvrir aux travailleurs en ESAT des droits individuels et collectifs : l’extension du droit à congé ou encore l’élection d’un délégué des travailleurs. Ces droits, entrés en vigueur au 15 décembre 2022, sont progressivement mis en œuvre depuis début 2023.
 
@@ -1042,7 +998,6 @@ Lors de la Conférence nationale du handicap du 26 avril dernier, le Président 
 Les nouveaux droits couvrent un large champ, des droits collectifs fondamentaux (droit de grève, droit d’alerte, droit de retrait) aux droits individuels (prise en charge des frais de transport, ticket restaurants, et chèques vacances, accès à la complémentaires santé, etc.). Dans le même temps, il est prévu de permettre l’accompagnement des personnes en situation de handicap par le service public de l’emploi : ainsi, les commissions des droits et de l’autonomie des personnes handicapées (CDAPH) se prononceront en matière d’orientation vers le milieu protégé (ESAT) et vers les établissements et services de réadaptation professionnelle sur la base de propositions établies par l’opérateur France Travail et les cap emploi. Cette immixtion du service public de l’emploi dans l’orientation des
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 ## personnes handicapées paraît quelque peu baroque aux rapporteurs spéciaux, qui s’inquiètent de voir s’amenuiser le caractère protecteur de l’accompagnement en ESAT.
 
@@ -1063,7 +1018,6 @@ Dans un rapport publié en juillet 2020 et intitulé : « Le financement de la l
 [^1]: 1 Rapport d'information de MM. Arnaud Bazin et Éric Bocquet, fait au nom de la commission des finances, n° 602 (2019-2020) – 8 juillet 2020.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 A. L’AUGMENTATION DES CRÉDITS DEPUIS 2020 NE PEUT CACHER LA
 
@@ -1084,7 +1038,6 @@ Si la budgétisation pour 2024 comporte la nouvelle « aide universelle d’urge
 Au sein du programme 137, les financements spécifiquement alloués aux politiques de lutte contre les violences faites aux femmes s’élève en PLF 2024 à 38 millions d’euros en AE en CP. Les crédits auraient ainsi connu une progression de presque 180 % entre 2019 et 2024.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Évolution des crédits destinés spécifiquement à la lutte
 
@@ -1115,7 +1068,6 @@ morcellés
 Comme les rapporteurs spéciaux l’ont déjà souligné supra, l’augmentation des crédits du programme 137 qui peut être constatée à périmètre courant entre 2023 et 2024 est presque entièrement absorbée par l’aide exceptionnelle d’urgence pour les victimes de violences conjugales (voir infra).
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Entendue par les rapporteurs spéciaux, la direction générale de la cohésion sociale a indiqué « maintenir » le niveau de financement pour les autres actions du programme 137 – donc, par prétérition, ne pas augmenter ces financements – à l’exception des crédits de communication, qui connaissent même une diminution d’un peu plus de 600 000 euros.
 
@@ -1136,7 +1088,6 @@ Il en résulte une véritable « précarisation de l’action associative » : d
 [^1]: 1 « Conventions entre l’État et les associations : des relations à rééquilibrer », rapport d’information fait par MM. Arnaud Bazin et Eric Bocquet au nom de la commission des finances, n° 757 (session 2022-2023) – 21 juin 2023.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 B. L’AIDE UNIVERSELLE D’URGENCE EN FAVEUR DES VICTIMES DE
 
@@ -1163,7 +1114,6 @@ Son montant peut être modulé selon l’évaluation des besoins de la personne,
 [^1]: 1 Loi n° 2023-140 du 28 février 2023 créant une aide universelle d'urgence pour les victimes de violences conjugales.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Le versement de l’aide ou d’une partie de l’aide intervient dans un délai de trois jours ouvrés à compter de la réception de la demande. Par dérogation, ce délai peut être porté à cinq jours ouvrés si le demandeur n’est pas allocataire.
 
@@ -1182,7 +1132,6 @@ Toujours selon le rapport, l’analyse des données issues des appels au « 39.1
 Cette situation a suscité, au plus près du terrain, plusieurs initiatives locales, dans le Var ou dans le Nord, qui ont nourri le débat parlementaire. La création d’une aide financière rapidement versée, donnant également droit à des prestations annexes et à un accompagnement social, et dont le remboursement peut, le cas échéant, être acquitté par le conjoint violent à l’issue de la procédure judiciaire, s’inspire directement de ces expérimentations.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 ## 2. Une mise en œuvre qui risque de ne pas tenir toutes ses promesses
 
@@ -1209,7 +1158,6 @@ Les associations de lutte contre les violences faites aux femmes ont également 
 Dans une contribution écrite adressée aux rapporteurs spéciaux, Mme Ronai rappelle que 176 980 femmes victimes de violences conjugales ont été enregistrées par les services de police et de gendarmerie en 2021 (plaintes, signalements, constatations transmises à l’autorité judiciaire), et 3 532 femmes bénéficiaient d’une ordonnance de protection en 2021. Ce rapide calcul, qui peut souffrir de quelques approximations mais qui a le mérite de rendre tangible une réalité chiffrée, porterait le nombre des potentielles bénéficiaires de l’aide universelle d’urgence à 177 227.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 La Caisse nationale d’allocations familiales (CNAF) aurait indiqué que le montant de l’aide universelle, pour une personne sans enfant ni grossesse, pourrait, par cohérence avec le montant du RSA, être fixée à 607 euros par mois. Dans cette optique, le montant budgété pour 2024 apparaît insuffisant. Une simple division permet en effet de constater que, si le montant de 607 euros par mois devait être retenu, seules un peu plus de 21 000 femmes pourraient bénéficier de l’aide « universelle » d’urgence avec l’enveloppe prévue au PLF. Avec une hypothèse de montant à 400 euros par mois pour une personne seule, le nombre de bénéficiaires serait de 32 571.
 
@@ -1233,7 +1181,6 @@ Au vu de la faiblesse du montant budgété, il semblerait que le Gouvernement ta
 En l’absence d’entrée en vigueur de la loi, prévue pour le 28 novembre 2023, les rapporteurs spéciaux comme les associations restent dans l’attente des mesures réglementaires d’application. En particulier, la possibilité de moduler le montant de l’aide universelle d’urgence selon la situation de chaque bénéficiaire, ou encore la proportion attendue entre les dons et des prêts, pourrait expliquer la faiblesse apparente du montant budgété. Les rapporteurs espèrent que leur publication permettra d’éclairer le fonctionnement de cette aide et de dissiper les inquiétudes sur sa mise en œuvre.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 ## 3. Les initiatives parlementaires ne peuvent indéfiniement pallier l’absence de boussole stratégique du Gouvernement
 
@@ -1264,14 +1211,12 @@ Source : réponse au questionnaire budgétaire des rapporteurs spéciaux
 Les associations entendues par les rapporteurs spéciaux leut ont fait part de leur scepticisme quant à ce plan interministériel, dont l’ambition apparaît relativement faible au regard des enjeux.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 En tout état de cause, il semble nécessaire de ne pas s’arrêter à l’aide universelle d’urgence, qui devrait être intégrée à une stratégie plus globale, et notamment au « Pack nouveau départ » annoncé par le Gouvernement – dont elle demeure, en dehors d’une expérimentation récemment débutée dans le département du Val d’Oise, le premier et unique dispositif.
 
 Cette articulation au sein d’une stratégie de politique publique cohérente nécessite néanmoins, pour citer une association entendue, de « penser l’urgence dans le temps long » – ce à quoi il n’est pas sûr que Gouvernement soit prêt à s’engager.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 # LES MODIFICATIONS CONSIDÉRÉES COMME ADOPTÉES
 
@@ -1292,7 +1237,6 @@ Cette articulation au sein d’une stratégie de politique publique cohérente n
 Le Gouvernement a également retenu son propre amendement n° II- 4107, qui vise à majorer de 1,67 million d’euros les crédits du programme 124 afin de rehausser de 5 ETPT le plafond d’emplois dédié à la politique pour les droits des femmes (action 18 du programme 124), et à tirer les conséquences d’une mesure de périmètre prévoyant le retour de 7 ETPT dans le champ de la mission « Solidarité, insertion et égalité des chances » (action 20 du programme 124).
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Evolution des crédits de la mission « Solidarité, insertion et égalité des chances »
 
@@ -1315,7 +1259,6 @@ Evolution des crédits de la mission « Solidarité, insertion et égalité des 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 # EXAMEN DES ARTICLES RATTACHÉS
 
@@ -1340,7 +1283,6 @@ A. LES BÉNÉFICIAIRES DE L’AAH PERDENT EN PRINCIPE LE BÉNÉFICE DE L’ALLOC
 L’allocation aux adultes handicapés (AAH) est un minimum social, versé sous conditions de ressources, aux personnes handicapées de plus de vingt ans.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Elle est subsidiaire par rapport à d’autres prestations, comme les pensions d’invalidité, les rentes d’accident du travail ou les avantages vieillesse, c’est-à-dire qu’elle n’est plus versée si l’allocataire potentiel bénéficie d’une autre prestation d’un montant au moins égal à celui de l’AAH soit 971,37 euros (alinéa 8 de l’article L. 821-1 du code de la sécurité sociale).
 
@@ -1359,7 +1301,6 @@ Le 1° du I ouvre la possibilité, pour une personne bénéficiaire de l’AAH- 
 [^1]: 1 Amendement n° II-4760, couvert par l’amendement II-4759 du Gouvernement.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Le 2° du I ouvre la possibilité, pour une personne bénéficiaire de l’AAH- 2, de continuer à percevoir l’allocation si elle décide de poursuivre son activité professionnelle après l’âge de 62 ans et au plus tard jusqu’à l’âge de 67 ans.
 
@@ -1374,7 +1315,6 @@ Nombre de bénéficiaires de l’AAH en activité par âge ou tranche d’âge
 Source : Inspection générale des affaires sociales, Les départs en retraite au titre de l’inaptitude – octobre 2022
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Comme le rélève un rapport de l’Inspection générale des affaires sociales (Igas) remis en 20221, cette situation apparaît incohérente avec les objectifs d’inclusion professionnelle des personnes handicapées et de libre choix dans leur parcours de vie. De même, la Cour des comptes a relevé que l’entrée à la retraite des personnes handicapées vieillissantes, lorsqu’elles exerçaient auparavant une activité professionnelle, est l’occasion de trop nombreuses ruptures du parcours d’accompagnement, notamment du fait de la perte de certains droits tels que l’AAH2.
 
@@ -1383,7 +1323,6 @@ Comme le rélève un rapport de l’Inspection générale des affaires sociales 
 [^1]: 1 Inspection générale des affaires sociales, Les départs en retraite au titre de l’inaptitude – octobre 2022. 2 Cour des comptes, L’accompagnement des personnes en situation de handicap vieillissante, Rapport public thématique – septembre 2023.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 ARTICLE 65 (nouveau)
 
@@ -1404,7 +1343,6 @@ Créée par la loi n° 75-534 du 30 juin 1975 d’orientation en faveur des pers
 La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées a supprimé le complément d’AAH préexistant et créé deux compléments qui ne sont pas cumulables : la majoration pour la vie autonome (MVA) et le complément de ressources (CR).
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 A. LA MAJORATION POUR LA VIE AUTONOME VISE À FAVORISER L’ACCÈS DES BÉNÉFICIAIRES DE L’AAH À UN LOGEMENT AUTONOME
 
@@ -1433,7 +1371,6 @@ Le complément de ressources, prévu à l’article L. 821-1- 1 du code de la s�
 L’article 266 de la loi de finances initiale pour 2019 a supprimé le complément de ressources (I). Le bénéfice de ce complément a toutefois été maintenu, à titre transitoire et pendant dix ans, pour les bénéficiaires de l’AAH qui avait déjà des droits ouverts au titre du complément de ressources au 1er novembre 2019 (V).
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 C. LA RÉFORME DES RETRAITES A PRÉVU DES REVALORISATIONS DES PETITES PENSIONS, CE QUI A EU POUR EFFET DE FAIRE PERDRE À CERTAINS ALLOCATAIRES LE BÉNÉFICE DE L’AAH
 
@@ -1452,7 +1389,6 @@ Son I prévoit le maintien du versement de la majoration pour la vie autonome au
 [^1]: 1 Loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023. 2 Décret n° 2023-754 du 10 août 2023 et décret n° 2023-966 du 20 octobre 2023. 3 Amendement n° II-4373, couvert par l’amendement n° II-4105 du Gouvernement.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Son II modifie l’article 266 de la loi de finances pour 2019 précitée, qui avait supprimé le complément de ressources. Il prévoit le maintien de son versement aux bénéficiaires de l’AAH qui en ont perdu le droit du fait de la majoration prévue à l’article 18 de la LFRSS pour 2023 ou, à Mayotte, du fait de la majoration prévue à l’article 19 (alinéa 1), à condition de toujours remplir les autres critères d’éligibilité et jusqu’à l’échéance de la période de dix ans à compter du 1er décembre 2019 (alinéa 2).
 
@@ -1481,14 +1417,12 @@ Impact de la réforme des retraites sur l’éligibilité à l’AAH
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Cette situation concerne un nombre potentiellement important d’assurées : 148 875 bénéficiaires de l’AAH percevaient la MVA en 2017 (13,5 % de l’ensemble des allocataires) et 66 587 bénéficiaires de l’AAH bénéficiaient d’un complément de ressources (6 % de l’ensemble). Cette mesure, qui évite des effets de seuils iniques, apparaît donc bienvenue, et même nécessaire.
 
 ## Décision de la commission : la commission des finances propose d’adopter cet article sans modification.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -1505,7 +1439,6 @@ Je commencerai par l’aide alimentaire qui, financée à hauteur de 142 million
 Cette année, la situation des associations d’aide alimentaire est particulièrement inquiétante. En effet, plus de 200 000 nouveaux bénéficiaires ont été accueillis alors que l’inflation alimentaire continue de peser sur les capacités des associations. À titre d’exemple, le budget d’achat de denrées des Restos du Cœur a doublé depuis début 2022. Or, les moyens mis à disposition par les pouvoirs publics ne sont pas suffisants. Pour 2024, la principale augmentation des crédits d’aide alimentaire résulte d’une hausse de 10 millions d’euros des crédits du programme « Mieux manger pour tous ! ». Or, si ce programme permet de mener des actions positives en termes d’amélioration de la qualité des denrées servies, il ne constitue pas un bon instrument de soutien conjoncturel. Des moyens supplémentaires devraient être alloués aux associations.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Ce budget témoigne aussi d’un renouvellement du partenariat, dans le champ des politiques sociales, entre l’État et les collectivités, en particulier les départements. Le pacte des solidarités, qui prend le relais en 2024 de la stratégie nationale de prévention et de lutte contre la pauvreté de 2018, comporte un volet contractualisé avec les collectivités au moyen des pactes et contrats locaux des solidarités. Pour 2024, 190 millions d’euros sont budgétés à ce titre dans la mission, dont 53 % sont destinés à la contractualisation, au premier chef avec les départements. Certaines des recommandations que nous avions formulées l’an dernier sur le sujet en matière de contrôle budgétaire ont été suivies. Une place plus grande sera donc laissée aux initiatives locales et un financement pluriannuel est prévu pour améliorer la visibilité des départements.
 
@@ -1518,7 +1451,6 @@ M. Éric Bocquet, rapporteur spécial de la mission « Solidarité, insertion et
 Les crédits destinés à financer la politique d’égalité entre les femmes et les hommes augmenteront également en 2024. Cette hausse résulte principalement de la création d’une aide universelle d’urgence pour les victimes de violences conjugales, qui fait suite à une initiative sénatoriale de Valérie Létard et s’inspire d’expérimentations locales menées notamment dans le département du Nord. La création de cette aide est très positive et nous l’avions soutenue. En effet, elle permet d’apporter une réponse aux femmes qui ne peuvent quitter leur conjoint violent faute de moyens financiers suffisants.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 L’enveloppe de 13 millions d’euros prévue pour 2024 paraît faible et risque de ne pas suffire pour financer une aide de 607 euros par femme éligible. Le Gouvernement semble tabler sur un taux de non-recours important ou sur un faible montant de l’aide.
 
@@ -1539,7 +1471,6 @@ Par ailleurs, avez-vous une idée approximative du nombre d’associations d’a
 Enfin, dans les territoires, on trouve des délégués aux droits des femmes dans chaque département, des centres d’information sur les droits des femmes et des familles (CIDFF) et quelques salariés se consacrant à ce sujet. Cependant, la tâche est immense et tout le monde n’est pas informé de la présence de ces relais, qui assurent aussi un lien avec la justice, la sécurité intérieure, les travailleurs sociaux, les collectivités territoriales et les associations. Le budget du programme 137 « Égalité entre les femmes et les hommes » s’élève à 76 millions d’euros, ce qui semble peu au regard de la tâche. Par ailleurs, il faut évoquer le volet important qui concerne les violences intrafamiliales, envers les conjointes, mais aussi les enfants. Quelles mesures financières pourraient-être déployées à ce titre ?
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Mme Nathalie Goulet. – Il faut fournir un effort sur l’information relative aux diverses prestations et aides, y compris alimentaires, le taux de non-recours étant très important et préoccupant. Quelles sont vos propositions en la matière ? Comment utiliser ce budget pour améliorer l’information et réduire ce taux ?
 
@@ -1558,7 +1489,6 @@ Ensuite, la stratégie nationale comportait une carence puisqu’elle ne concern
 M. Arnaud Bazin, rapporteur spécial. – Je commencerai par les causes des difficultés rencontrées par les associations d’aide alimentaire.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 D’abord, l’inflation s’impose à tous et concerne les aliments, mais aussi l’énergie et les coûts logistiques. Ensuite, le nombre de bénéficiaires augmente fortement. Enfin, on observe une baisse des dons, puisque la loi anti-gaspillage pour une économie circulaire incite les grandes surfaces à vendre à des prix plus bas les denrées proches de leur date de péremption. Les Restos du Cœur ont médiatisé leurs demandes, mais leurs difficultés sont partagées par les autres associations œuvrant dans ce domaine. Un abondement sera probablement nécessaire et inévitable. L’Assemblée nationale a déjà voté quelques crédits supplémentaires et il n’est pas exclu que nous vous proposions un amendement avant la séance. Si l’abondement n’est pas prévu en loi de finances initiale, il adviendra en cours d’année, comme en 2023 et comme nous l’avions annoncé en 2022.
 
@@ -1571,7 +1501,6 @@ J’en viens à la question portant sur le nombre d’associations présentes su
 Enfin, je ne peux répondre à la question de savoir si l’aide alimentaire donne lieu à un taux de non-recours particulier, puisqu’il s’agit de prestations diffuses, présentes sur tout le territoire. Cependant, la distribution de l’aide s’effectuant au plus près des communes, en lien avec les centres communaux d'action sociale (CCAS), elle est plutôt bien connue de nos compatriotes. Certains, par fierté, pudeur ou dignité, se refusent à solliciter cette aide le plus longtemps possible, mais, sous la pression de la nécessité, ils sont nombreux à franchir le pas. Ainsi, nous comptons 200 000 bénéficiaires supplémentaires et en tout 7 millions de personnes sont concernées.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 M. Éric Bocquet, rapporteur spécial. – En ce qui concerne l’aide alimentaire, l’Assemblée nationale a effectivement voté un abondement de 20 millions d’euros, à l’occasion de l’examen du projet de loi de finances de fin de gestion. Cependant, je rejoins Arnaud Bazin sur l’idée qu’il nous faut soutenir ici un amendement ; cela semble indispensable.
 
@@ -1586,7 +1515,6 @@ Nous avons du mal à avancer sur le droit des femmes. On ressent dans les associ
 Enfin, en ce qui concerne le RSA, le pacte des solidarités ne saurait remplacer une compensation juste des charges transférées par l’État aux départements depuis des années. L’Assemblée des départements de France (ADF) a demandé que les revalorisations récentes du RSA soient compensées pour le département. À ce jour, elles n’ont pas été entendues. Pour le département du Nord, très sensible à cette situation, ces dépenses représentent des centaines de millions d’euros et déstabilisent les budgets.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 M. Arnaud Bazin, rapporteur spécial. – Je voudrais répondre à Didier Rambaud sur la question des Restos du Cœur : ils sont un peu plus touchés que les autres associations parce qu’ils achètent une grande partie de leurs denrées, alors que les autres se reposent davantage sur les aides européennes ou les dons. Cependant, toutes rencontrent des difficultés du même ordre.
 
@@ -1607,7 +1535,6 @@ Comme les autres minima sociaux, l’AAH est attribuée sur conditions de ressou
 En l’état du droit, le bénéfice de l’AAH est perdu au moment de l’âge d’ouverture des droits à la retraite. Si l’allocataire souhaite continuer à travailler plutôt que de liquider ses droits, il perd le bénéfice de l’AAH, même si ses revenus professionnels sont très faibles. Ainsi, la législation actuelle ne laisse pas aux personnes handicapées le même libre choix dans leur parcours de vie qu’au reste de la population.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Cette situation ne paraît pas acceptable et le présent article prévoit que le bénéfice de l’AAH puisse être maintenu pour les personnes qui continueraient à travailler. Il s’agit donc d’une mesure incontestablement positive. Toutefois, il nous paraîtrait utile de l’étudier de manière plus approfondie afin d’en améliorer la rédaction, le cas échéant. Nous proposons d’adopter cet article sans modification, sachant que nous proposerons peut-être un amendement rédactionnel.
 
@@ -1624,7 +1551,6 @@ L’état du droit est le suivant : l’AAH étant une allocation subsidiaire pe
 Dans ses articles 18 et 19, la loi de financement rectificative de la sécurité sociale pour 2023 portant réforme des retraites dispose que les petites retraites sont majorées de 1 200 euros par an, soit 100 euros par mois. Cette revalorisation a eu pour effet de majorer certaines petites pensions au-delà du montant de l’AAH, privant ainsi les personnes concernées de cette allocation, mais aussi de la MVA et du complément de ressources.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 L’objet du présent article est de permettre aux personnes handicapées retraitées ayant ainsi perdu le bénéfice de l’AAH de continuer à bénéficier de la MVA ou du complément de ressources. Il s’agit d’une mesure bienvenue, qui évite les effets de seuil pour les personnes en situation de handicap dont la pension de retraite est faible. Nous recommandons à la commission de proposer l’adoption de cet article sans modification.
 
@@ -1637,7 +1563,6 @@ La commission a décidé de proposer au Sénat d'adopter, sans modification, l'a
 Réunie à nouveau le jeudi 23 novembre 2023, sous la présidence de M. Claude Raynal, président, la commission a confirmé sa décision de proposer au Sénat d'adopter, sans modification, les crédits de la mission « Solidarité, insertion et égalité des chances », de même que d'adopter, sans modification, les articles 64 et 65.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -1684,7 +1609,6 @@ Réunie à nouveau le jeudi 23 novembre 2023, sous la présidence de M. Claude R
 - M. Yann AUGER, directeur général.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 ### Table ronde – associations de défense des droits des femmes
 
@@ -1735,7 +1659,6 @@ Réunie à nouveau le jeudi 23 novembre 2023, sous la présidence de M. Claude R
 - UNICEF.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 # LA LOI EN CONSTRUCTION
 

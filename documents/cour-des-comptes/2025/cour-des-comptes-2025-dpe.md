@@ -64,7 +64,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - II - Un contrôle de l’État limité, une surveillance exercée pour l’essentiel par des organismes de certification — p. 57
@@ -97,7 +96,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le présent rapport est issu d’une enquête conduite sur le fondement de l’article L.143 6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
 
@@ -142,7 +140,6 @@ Outre des clarifications nécessaires, voire quelques ajustements à apporter po
 [^2]: 2 Introduit en 2006 par loi n° 2004-1343 du 9 décembre 2004 de simplification du droit et l’ordonnance n° 2005-655 du 8 juin 2005 relative au logement et à la construction, traduit pour la première fois au plan réglementaire par le décret n° 2006-1147 du 14 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Des efforts de fiabilisation du diagnostic de performance
 
@@ -177,7 +174,6 @@ Au-delà de ces contrôles, la qualité de la prestation fournie par les profess
 Ce système de certification, dont la philosophie repose sur une logique d’amélioration continue et de conformité à des référentiels professionnels (notamment internationaux), ne suffit pas pour autant à maîtriser pleinement les risques constatés en termes de probité et d’impartialité.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### La nécessité de garantir l’impartialité des professionnels
 
@@ -220,7 +216,6 @@ Le DPE est au cœur de la politique de rénovation énergétique des logements i
 Le DPE a ainsi connu une massification rapide ces dernières années, passant de 120 000 diagnostics réalisés par mois en 2018 à plus de 350 000 aujourd'hui. En réponse à cette hausse des demandes, le nombre de diagnostiqueurs immobiliers certifiés pour réaliser des DPE a lui-même augmenté de 46 % entre 2019 et 2023.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Cette expansion s’inscrit dans un contexte où la capacité du DPE à prendre en compte les spécificités de certains logements (comme les petites surfaces ou les bâtis anciens) a fait l’objet de critiques, et où des interrogations ont été émises, relayées par la sphère médiatique, sur la qualité hétérogène des prestations réalisées par les professionnels. Le calendrier ambitieux de rénovation impliqué par l’interdiction de location des « passoires énergétiques » (logements classés F et G) soulève également des inquiétudes quant à ses conséquences sur le marché immobilier, alors que la rénovation énergétique des logements stagne voire recule sur la période récente.
 
@@ -255,7 +250,6 @@ Outil réglementaire à vocation uniquement informative à sa création en 2006,
 Le DPE a été renforcé en 2021, devenant pleinement opposable et adossé à une interdiction de louer (I). Pour autant, les pouvoirs publics n’ont pas suffisamment anticipé les difficultés des particuliers à s’y conformer (II), alors qu’il est désormais est un des outils importants de la rénovation énergétique des bâtiments et a des conséquences majeures sur le marché immobilier et leur situation patrimoniale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Un socle normatif en évolution constante3
 
@@ -294,7 +288,6 @@ Aujourd’hui, le DPE est un document synthétique d'information qui comprend le
 [^4]: 4 Article D. 134-4-2 du CCH.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Que signifie le classement d’un logement en G, F ou E ?
 
@@ -347,7 +340,6 @@ Enfin, sur le fondement de la notion de « logement décent » devant respecter 
 [^6]: 6 Depuis le 1er janvier 2022, les enquêteurs de la direction de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) disposent d’un pouvoir de sanction propre en cas de défaut d’information précontractuelle relative à la performance énergétique du bien.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - L’interdiction de mise en location : il ne s’agit pas d’une impossibilité administrative de louer assortie d’un mode de sanction spécifique qui entrainerait la rupture mécanique du lien juridique avec le locataire ou la nullité automatique du bail. Pour autant, si la validité du contrat de location en cours n’est pas remise en cause, sauf en cas de non-décence du logement, le bailleur s’expose non seulement, le cas échéant, à la conservation par l’organisme payeur de l’allocation de logement mais il peut aussi être contraint par le juge, sur initiative du locataire, à la réalisation des travaux de rénovation, et/ou à la réduction ou suspension du loyer et à l’indemnisation du préjudice du locataire.
 
@@ -382,7 +374,6 @@ D’un simple objet réglementaire technique à vocation informative, le DPE s�
 [^8]: 8 Le DPE « collectif » a été introduit par la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets, dite « climat et résilience ». 9 Source DHUP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ## II - Des difficultés de mise en œuvre du DPE par les particuliers insuffisamment anticipées
 
@@ -419,7 +410,6 @@ Par ailleurs, l’arrêté du 25 mars 2024 modifiant les seuils des étiquettes 
 [^11]: 11 Rapport de l’Institut d’Études Judiciaires, Logement et transition climatique. 12 La surface de référence ajoute à la surface habitable les surfaces de locaux chauffés pour l’usage principal d’occupation humaine d’une hauteur sous plafond d’au moins 1,80 mètres.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### B - Une articulation avec d’autres réglementations
 
@@ -454,7 +444,6 @@ Les travaux de rénovation énergétique consistent souvent en l’adjonction au
 Les syndics ou gestionnaires d’immeubles parisiens et lyonnais auditionnés dans le cadre du présent rapport ont à cet égard appelé l’attention sur les conséquences des règles visant à préserver les façades ayant un intérêt patrimonial ou historique, avec par exemple l’obligation de reconstituer à l’identique après les travaux de rénovation énergétique les moulures ou ornements considérés comme indissociables du caractère remarquable de la façade.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ## III - Des enjeux connexes non encore
 
@@ -487,7 +476,6 @@ Or le rythme de rénovation des logements apparaît à ce stade insuffisant au r
 [^16]: 16 Loi n° 2019-1147 du 8 novembre 2019 relative à l'énergie et au climat. 17 Bilan du dispositif « MaPrimeRénov » au 3ème trimestre 2024.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t208 pages=32 -->
 - **Titre** : Tableau n° 1 : état du niveau de performance énergétique du parc de logements en France
@@ -528,7 +516,6 @@ Pourtant, l’étiquette de performance énergétique a un impact avéré sur la
 Outre un effet sur les prix, le DPE semble se répercuter également sur l’offre de logement. Selon une étude du site SeLoger, l’attrition globale de l’offre locative observée actuellement serait plus forte pour les « passoires énergétiques » : le stock de biens à louer aurait chuté de 22 % pour les logements classés A à D entre mi-2021 et mi-2023, et de 33 % pour les logements classés F et G.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -555,7 +542,6 @@ La Cour formule les recommandations suivantes :
 Le recours à une méthode unique et standardisée au niveau national fournit un indicateur objectif, bien que perfectible, de la performance énergétique d’un bâtiment (I). La fiabilité du résultat dépend cependant des conditions dans lesquelles le diagnostic est réalisé : la prise de mesures, les estimations que le diagnostiqueur doit faire en l’absence d’informations précises fournies par le propriétaire, engendrent de l’incertitude (II). La montée en compétences des diagnostiqueurs et l’harmonisation des pratiques professionnelles devraient contribuer à améliorer la qualité des diagnostics de performance énergétique, mais des efforts complémentaires doivent être menés, notamment via la réalisation de contrôles plus systématiques de la part de l’Agence de la transition écologique (Ademe) à partir de sa collecte des DPE (III).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ## I - Une méthode de calcul standardisée
 
@@ -598,7 +584,6 @@ Cette consommation énergétique finale est ensuite convertie, d’une part en �
 [^23]: 23 La consommation d’énergie primaire inclut la transformation, le transport, la distribution et le stockage de l’énergie avant qu’elle n’arrive à ses utilisateurs finaux. 24 Les coefficients de conversion en énergie primaire font régulièrement l’objet de débats, notamment au motif qu’ils pénaliseraient les logements utilisant un mode de chauffage électrique par rapport à d’autres énergies (comme le gaz). La production d’électricité, qui a lieu majoritairement par combustion ou réaction nucléaire, offre en effet des rendements très faibles : pour produire 1 kWh d’électricité, il faut environ 3 kWh d’énergie primaire, avec 2 kWh de chaleur générés évacués directement dans la nature. De fait, à l’inverse du gaz ou du fioul, il n’est pas possible de se chauffer directement avec de l’énergie nucléaire. L’existence d’un coefficient de conversion en énergie primaire plus défavorable pour l’électricité est donc le reflet de principes thermodynamiques. Le calcul de sa valeur précise dépend du rendement des différents modes de production d’électricité et de leur part dans le mix énergétique national (centrales thermiques, nucléaires, énergies renouvelables, etc.). Il convient en outre de rappeler que le DPE intègre les émissions de CO2 à travers l’étiquette énergétique, et prend donc en compte le fait que l’électricité est une source d’énergie moins émettrice que le fioul ou le gaz.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Antérieurement, la méthode 3CL-DPE-2021 coexistait avec une autre méthode, dite « sur factures ».
 
@@ -631,7 +616,6 @@ Enfin, des propositions de remplacement de la méthode 3CL se font entendre, au 
 [^26]: 26 L’arrêté modificatif du 8 octobre 2021 a notamment mis à jour plusieurs paramètres de la méthode de calcul 3CL-DPE-2021 (isolation des murs, débit de ventilation de l’ouverture par les fenêtres, perméabilité à l’air et auxiliaires d’eau chaude sanitaire collective). 27 Les consommations d’eau chaude sanitaire sont en effet sensiblement les mêmes pour des logements de 20 ou 30 m², ce qui conduit à pénaliser davantage le logement de 20 m² lorsqu’on divise cette consommation par la surface du logement. L’arrêté du 25 mars 2024 corrige cet effet en retenant une surface de référence égale à 40 m² pour tous les logements de superficie inférieure. Une correction est également apportée pour prendre en compte la compacité plus importante des logements de moins de 15 m². 28 On peut citer la méthode « Sereine » développée par le Centre scientifique et technique du bâtiment (CSTB) et le Cerema (qui consiste à vider un logement de ses occupants, le calfeutrer, pour ensuite suivre l’évolution de sa température intérieure suivant différents scénarios de chauffe rigoureusement contrôlés) et la méthode Quick UBat (QUB), développée par la société Saint-Gobain (qui repose sur le même principe que la méthode Sereine mais peut être réalisée dans un logement occupé, avec toutefois une précision inférieure).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ## II - Des incertitudes engendrées par les conditions d’application de la méthode
 
@@ -660,7 +644,6 @@ Une description très précise du bâtiment doit en effet être réalisée afin 
 Tout d’abord, et prioritairement, le diagnostiqueur doit effectuer des relevés par mesure ou par observation directe (éventuellement avec une photographie à l’appui) : mesures des façades, des fenêtres, planchers, plafonds, identification des ponts thermiques, détermination de l’orientation des parois, observation de l’isolation des murs et des types de menuiseries, mesures de l’épaisseur des vitrages, identification des installations de chauffage, de refroidissement ou de production d’eau chaude sanitaire, etc.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 À défaut de relevé, le diagnostiqueur peut s’appuyer sur des documents justificatifs fournis par le client : factures d’anciens travaux, permis de construire, notices techniques du système de chauffage installé, etc.
 
@@ -693,7 +676,6 @@ Il convient enfin de rappeler que la réalisation d’un diagnostic correspond �
 [^33]: 33 https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/preparer_mon_dpe.pdf
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ## III - Des efforts de fiabilisation à poursuivre
 
@@ -728,7 +710,6 @@ La prise en compte par l’État du risque qu’un niveau insuffisant de formati
 [^36]: 36 Comme le veut l’usage pour les normes volontaires. À titre de comparaison, la norme NF X46-030 relative au protocole de réalisation du constat de risque d’exposition au plomb peut être achetée au prix de 260,37 € HT (le tarif peut varier en fonction du nombre d’utilisateurs de la norme et d’options éventuellement souscrites). 37 Arrêté du 20 juillet 2023 définissant les critères de certification des diagnostiqueurs intervenant dans le domaine du diagnostic de performance énergétique, de leurs organismes de formation et les exigences applicables aux organismes de certification et modifiant l'arrêté du 24 décembre 2021 définissant les critères de certification des opérateurs de diagnostic technique et des organismes de formation et d'accréditation des organismes de certification.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Comment devient-on diagnostiqueur immobilier
 
@@ -767,7 +748,6 @@ La certification est renouvelée à l’échéance du cycle dès lors que les fo
 [^38]: 38 Avoir un diplôme bac+2 dans le secteur du bâtiment, une certification professionnelle de niveau 5 minimum dans le domaine du diagnostic immobilier ou de la performance énergétique du bâtiment, ou justifier de trois ans d’expérience professionnelle en tant que technicien ou agent de maîtrise du bâtiment.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La réforme de 2023 a, en premier lieu, davantage encadré les conditions de formation. Outre le fait que le nombre de jours prévus pour la formation initiale au DPE passe de trois à huit pour la certification « sans mention », et de cinq à onze pour la certification « avec mention », la qualité de la formation est améliorée avec un temps minimum requis en présentiel et une part plus large de pratique sur le terrain en situation réelle. La professionnalisation des diagnostiqueurs est par ailleurs accentuée avec la mise en place d’un tutorat pour les primo-certifiés et le renforcement de la formation continue.
 
@@ -798,7 +778,6 @@ Au préalable, tout diagnostiqueur nouvellement certifié doit créer un compte 
 [^40]: 40 Une mission a été confiée à un expert par la ministre du logement dans le but de dresser un état des lieux des formations existantes en lien avec la performance énergétique des bâtiments et d’examiner l’opportunité de mettre en place une nouvelle formation diplômante. Cette mesure fait partie des dix actions annoncées par le gouvernement le 19 mars 2025 en vue de fiabiliser le DPE. 41 https://observatoire-dpe-audit.ademe.fr/ 42 Abrogé par l’ordonnance n° 2020-71 du 29 janvier 2020. La transmission des DPE à l’Ademe est actuellement définie à l’article L. 126-32 du CCH.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le « récapitulatif standardisé » envoyé à l’Ademe est un fichier
 
@@ -829,7 +808,6 @@ En raison du caractère probabiliste et donc non certain de ces modèles, il ne 
 [^43]: 43 Les connaissances apportées par l’application de la méthode Sereine à un panel diversifié de bâtis pourraient par exemple permettre de détecter des résultats statistiquement peu probables. Les équipes du CSTB ont déjà déployé par ailleurs des modèles de prédiction des étiquettes du DPE.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### ___________ CONCLUSION ET RECOMMANDATION __________
 
@@ -860,7 +838,6 @@ Le secteur économique du diagnostic immobilier, dont le DPE fait partie, est co
 Quelques sociétés rassemblent toutefois un certain nombre de ces TPE sous une enseigne commune, par le biais d’un contrat de franchise. L’activité de ces professionnels étant avant tout liée aux transactions immobilières, on assiste à un essor d’intermédiaires chargés de la mise en relation entre diagnostiqueurs et consommateurs, constitués à la fois de plateformes en ligne et de professionnels de l’immobilier.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Au 1er janvier 2024, selon la DHUP, la France comptait 13 475 diagnostiqueurs immobiliers pour un total de plus de 72 541 certifications, soit en moyenne cinq certifications sectorielles par professionnel. L’amiante et le DPE sont, de loin, les certifications les plus répandues.
 
@@ -899,7 +876,6 @@ Cette conduite de projet participative a en outre abouti à la réforme de 2023 
 [^47]: 47 Au 1er octobre 2024, selon une étude de la société IDEAL Conseil. 48 D’après les rapports d’activité des organismes de certification de diagnostiqueurs immobiliers. 49 Nouveau DPE : des erreurs en pagaille, 60 Millions de consommateurs, juin 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Cet accompagnement appuyé des services de l’État leur a permis de tisser des liens de travail étroits avec les parties prenantes, créant un climat de confiance propice à la co-construction de réponses.
 
@@ -934,7 +910,6 @@ L’action de la direction générale de la concurrence, de la consommation et d
 À ce titre, les services d’enquête de la DGCCRF sont habilités à contrôler le respect par les diagnostiqueurs immobiliers des obligations issues du code de la consommation, comme la bonne délivrance des informations précontractuelles, notamment dans les obligations d’affichage des mentions principales du DPE dans les annonces immobilières, et l’absence de clauses abusives dans les contrats. Cet axe de contrôle figure parmi les priorités de la direction, qui programme depuis 2021 une enquête annuelle sur les pratiques commerciales mises en œuvre par les diagnostiqueurs immobiliers. Les enquêteurs qui en sont chargés ciblent notamment leurs contrôles sur des professionnels pour lesquels des manquements avaient déjà pu être relevés par le passé, ou qui auraient fait l’objet de plaintes.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La DGCCRF veille en outre aux garanties et conditions prévues par la loi pour la bonne réalisation des diagnostics (souscription d’une assurance, détention de matériel adapté, exigences d’indépendance et d’impartialité, etc.)53.
 
@@ -969,7 +944,6 @@ L’action de contrôle de l’État se situe donc plutôt en lisière d’une o
 [^57]: 57 Professionnel dont l’époux ou lui-même était également gérant d’une agence immobilière pour laquelle des diagnostics étaient établis, partenariat rémunéré entre un diagnostiqueur et une agence immobilière. 58 Ces cas de fraude ne concernaient pas spécifiquement le DPE.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Schéma n° 3 : un schéma pyramidal d’organisation
 
@@ -1004,7 +978,6 @@ La certification est un maillon inférieur dans la chaîne d’évaluation de la
 [^60]: 60 L’accréditation est ainsi obligatoire dans un certain nombre de secteurs où l’État a délégué à des organismes privés les contrôles qui pouvaient autrefois relever de sa compétence (contrôles techniques des véhicules lourds, inspections relatives au classement des hôtels, etc.). 61 La procédure d’accréditation en elle-même répond aux normes de la série NF EN ISO/IEC 17000 et NF EN ISO 15189.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 compétences du diagnostic immobilier, etc. Autrement dit, si l’accréditation s’applique à des entités dans leur ensemble (notamment les entreprises réalisant ces prestations de certification), la certification porte sur un objet de contrôle plus restreint.
 
@@ -1039,7 +1012,6 @@ En 2023, les manquements constatés à la suite des opérations de surveillance 
 [^62]: 62 https://diagnostiqueurs.din.developpement-durable.gouv.fr/index.action. L’annuaire précise les dates de validité du certificat, ainsi que sa suspension. Les diagnostiqueurs dont la certification a été retirée n’apparaissent plus sur le site. Ils sont également tenus d’informer leur organisme de certification en cas de cessation d’activité, afin que celui-ci annule leur certificat et les retire de l’annuaire.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### Tableau n° 2 : surveillance et sanctions prononcées à l’encontre
 
@@ -1084,7 +1056,6 @@ Les OCOF valident la compétence et les moyens à disposition des organismes de 
 [^63]: 63 Plus précisément, les règles d’accréditation émanent de la norme NF EN ISO/IEC 17024 (Certification de personnes) et d’un référentiel de compétences élaboré par les services de l’État dont le ministère chargé de la construction, pris en application de l’article R. 271-1 du code de la construction et de l’habitation. Ce référentiel est l’objet de l’arrêté du 20 juillet 2023 précédemment cité.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 La recevabilité d’un organisme de formation à la certification est jugée sur une base documentaire (contenu pédagogique des programmes, supports de formation, compétences des formateurs) et sur la base d’un audit sur site, avec observation d’une session de formation en temps réel (en « fond de salle »). L’agrément est valable pour une durée de cinq ans et un seul contrôle est prévu en cours de cycle. En cas d’écarts constatés lors de ce contrôle, l’organisme est appelé à les corriger, voire à mettre en place des mesures préventives pour éviter qu’ils ne se reproduisent. Il est à noter que les OCOF ne sont pas habilités à évaluer la compétence pédagogique d’un organisme de formation au regard des résultats que les apprenants auraient obtenu aux examens de certification, puisque ces derniers relèvent d’un autre référentiel normatif contrôlé par les OCDI.
 
@@ -1123,7 +1094,6 @@ Le particulier peut également effectuer un signalement du diagnostiqueur ou d�
 S’agissant des actions contentieuses, le DPE ne peut, tel un permis de construire, être contesté devant la juridiction administrative, n’ayant ni la qualité d’une décision « administrative » ni celle d’une décision administrative « faisant grief ». Pour autant, les particuliers ont la possibilité d’engager une procédure judiciaire (après saisine du médiateur de la consommation) s’ils estiment que la responsabilité civile professionnelle du diagnostiqueur65 peut être mise en cause sur le fondement de l’article L. 271-4 du CCH. Ainsi la responsabilité délictuelle du diagnostiqueur par rapport au tiers acheteur pourra être mise en jeu, en cas de faute dans l’élaboration du DPE par rapport aux textes réglementaires et aux règles de l’art. Si un lien de causalité entre cette faute (DPE erroné) et le préjudice de l’acheteur est établi par ce dernier, il pourra obtenir sa réparation devant le juge judiciaire.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Le nombre de décisions du juge judiciaire relatives au DPE est croissant66, même si les contentieux pendants concernent surtout les DPE d’avant 2021. On constate, au travers des décisions les plus récentes, que toute la chaîne de l’immobilier peut être appelée à devoir se justifier (diagnostiqueurs, vendeurs, bailleurs, notaire, agence immobilière) et que le juge s’appuie plus fréquemment sur les conclusions d’experts judiciaires qu’il désigne pour éclairer les débats67.
 
@@ -1162,7 +1132,6 @@ De nombreux acteurs rencontrés ont reconnu qu’une certaine proximité caract�
 [^68]: 68 45 000 consultations recensées entre le 1er janvier et le 7 novembre 2024 dont 27 000 émanant de locataires.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 - le diagnostiqueur paie (ou son entreprise selon les cas) une prestation auprès d’un des organismes de formation pour sa formation initiale et continue, puis auprès d’un des organismes de certification pour obtenir sa certification et les contrôles en vue de son maintien durant le cycle de sept ans ;
 
@@ -1207,7 +1176,6 @@ Enfin, contrairement à d’autres professions règlementées, la filière des d
 [^69]: 69 L’auditeur ne peut contrôler un OC pour lequel il a réalisé des activités (point 5) il y a moins de trois ans.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 #### C - Des risques assurantiels non anticipés
 
@@ -1272,7 +1240,6 @@ et de la numérisation de l’existant
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ### Annexe n° 1 : le socle réglementaire du DPE
 
@@ -1327,7 +1294,6 @@ ANNEXES
 Cet arrêté a modifié l’arrêté du 31 mars 2021 afin d’améliorer la fiabilité des DPE, notamment pour les logements construits avant 1975 et compte tenu des erreurs constatées, la ministre avait décidé de suspendre la réalisation des DPE du 24 septembre 2021 au 8 octobre 2021 (communiqué de presse de Mme Wargon, ministre déléguée chargée du logement, en data du 24 septembre 2021).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 - Arrêté du 24 décembre 2021 définissant les critères de certification des opérateurs de diagnostic technique et des organismes de formation et d’accréditation des organismes de certification
 
@@ -1356,7 +1322,6 @@ ANNEXES
 Source : Cour des comptes d’après l’observatoire de l’Ademe Nombre mensuel de DPE réalisés pour des logements (neufs et existants).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution du nombre de DPE réalisés par an
 
@@ -1383,7 +1348,6 @@ ANNEXES
 Source : Cour des comptes, d’après l’observatoire de l’Ademe et le SDES Note : les données sur les DPE réalisés s’arrêtent au mois d’octobre pour l’année 2024. La répartition des logements par étiquette énergétique est estimée au 1er janvier 2024, pour l’ensemble du parc de logements (social et privé), en France métropolitaine.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Un essor des DPE sur l’ensemble du territoire
 
@@ -1412,7 +1376,6 @@ Pesant pour près de 90 % des logements, le parc privé en recense logiquement l
 Au total, 4,2 millions de passoires thermiques sont des résidences principales, 1,0 million des résidences secondaires et 0,6 million des logements vacants. La qualité thermique des logements occupés à titre de résidence principale apparaît plus élevée : 13,9 % des résidences principales sont classées F ou G, contre 26,6 % des résidences secondaires et 20,4 % des logements vacants.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : part de passoires énergétiques
 
@@ -1446,7 +1409,6 @@ La part de passoires thermiques dans le parc total de logements recule entre 202
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ### Annexe n° 3 : les impacts du DPE
 
@@ -1477,7 +1439,6 @@ L’attrition globale de l’offre locative observée actuellement serait plus f
 [1] Notaires de France (2023), La valeur verte des logements en 2022, Études statistiques immobilières. [2] Ministère du Logement (2021), La « valeur verte » des logements, Analyse de l’effet de l’étiquette énergétique sur les prix et les loyers. [3] SeLoger, https://www.seloger.com/data-dpe/
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ### Annexe n° 4 : analyses statistiques
 
@@ -1508,7 +1469,6 @@ Les résultats de l’étude indiquent également que la réforme visant à fiab
 [^72]: 72 CAE (2024) Les effets des réformes du diagnostic de performance énergétique sur sa fiabilité, Focus, n° 105.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ### Annexe n° 5 : description des modifications des critères de certification des diagnostiqueurs
 
@@ -1542,7 +1502,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ### Annexe n° 6 : bilan des enquêtes nationales
 
@@ -1581,7 +1540,6 @@ Source : Cour des comptes d’après DGCCRF
 La très grande majorité des anomalies constatées en 2023 par la DGCCRF relèvent de manquements au droit de la consommation (défaut d’informations précontractuelles obligatoires comme le prix, non-respect du délai légal de rétractation, présence de clauses abusives ou illicites), alors que le contact entre le consommateur et le diagnostiqueur a le plus souvent lieu par téléphone ou par courriel. La plupart des manquements étant dus à une négligence ou une méconnaissance des obligations réglementaires davantage qu’à une volonté de tromper le consommateur, les suites pédagogiques et correctives ont été privilégiées dans 88 % des cas. À cet égard, les mises en conformité des professionnels ont lieu rapidement après le passage des enquêteurs, illustrant leur bonne volonté. L’importance croissante du DPE dans le choix des consommateurs et ses conséquences, notamment patrimoniales, motivent par ailleurs un durcissement des contrôles de la DGCCRF, qui s’illustre dans la hausse des suites répressives données à des pratiques intentionnelles particulièrement dommageables pour les consommateurs.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ### Annexe n° 7 : les coûts de formation et de certification par strate de la filière en 2024
 

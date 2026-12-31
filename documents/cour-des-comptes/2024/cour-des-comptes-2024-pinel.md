@@ -56,7 +56,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - III - Le zonage, une maille trop large pour orienter efficacement la localisation des investissements — p. 61
@@ -104,7 +103,6 @@ La contradiction implique que toutes les constatations et appréciations faites 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte, que la Cour se propose de publier, aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses sont présentées en annexe du texte de la Cour.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La collégialité intervient pour conclure les principales étapes des
 
@@ -139,7 +137,6 @@ Deux panels d’experts ont été réunis : le premier avec des promoteurs et co
 [^1]: 1 Établissement public territorial qui regroupe neuf communes du Nord de Paris : Aubervilliers, Épinay-sur-Seine, L'Île-Saint-Denis, La Courneuve, Pierrefitte-sur-Seine, Saint-Denis, Saint-Ouen-sur-Seine, Stains et Villetaneuse.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Deux questionnaires en ligne, réalisés au moyen du logiciel Sphinx,
 
@@ -172,7 +169,6 @@ La présente évaluation vise à répondre à deux questions évaluatives : 1/ d
 [^2]: 2 FPI, bilan annuel 2022, Logement neuf : la demande s’effondre en 2022, 9 mars 2023.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Le dispositif Pinel ne remplit qu’imparfaitement les objectifs de construction et de rénovation de logements dans les zones tendues
 
@@ -215,7 +211,6 @@ par les ménages modestes bénéficiaires
 Principalement constitué de logements d’une surface moyenne de 57 m2 et d’une surface médiane de 53 m2, le parc de « logements Pinel » s’adresse majoritairement à des ménages composés d’une ou deux personnes, dont les revenus correspondent aux plafonds fixés. Ces derniers ne sont exigibles qu’au moment de l’entrée dans le logement. Il a été constaté qu’ils étaient de fait respectés, même si l’augmentation des ressources du foyer fiscal au cours de la période de location ne remet pas en cause la présence dans le logement de ces locataires durant la durée de leur bail.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Bien que le dispositif permette bien à des ménages plutôt modestes de se loger en zones tendues dans des logements qualitatifs, les plafonds de loyer fixés peuvent parfois correspondre au montant des loyers applicables dans le secteur privé et n’apparaissent de fait pas toujours fixés de façon pertinente.
 
@@ -258,7 +253,6 @@ Que cette solution, ou une autre, soit retenue pour maintenir une politique publ
 Ces pistes d’améliorations ne sont pas exhaustives. Elles ont vocation à poser un cadre préalable à la mise en œuvre de toute politique publique de création de logements intermédiaires.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : chiffres clés du rapport
 
@@ -275,7 +269,6 @@ Comme le soulignait la Cour dans son référé de février 20234 sur « les comp
 [^3]: 3 Ministère de la transition écologique et de la cohésion des territoires, Rapport du compte du logement 2020, septembre 2021. 4 Cour des comptes, Le recours aux comparaisons européennes en matière de logement, référé du 23 février 2023 et observations définitives du 27 avril 2023. 5 Des comparaisons européennes sont présentées en annexe n° 2.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour tenter de faire face à ces difficultés, la France s’est inscrite dans une politique d’incitation à l’investissement locatif des particuliers depuis près de 40 ans. Dès le début des années 80 (avec la loi Méhaignerie de 1984) et jusqu’en 2014, pas moins de quatorze dispositifs se sont succédé pour soutenir les ménages investissant dans l’immobilier locatif privé (cf. annexe n° 3). Deux facteurs ont contribué à pérenniser l’utilisation de cette politique : d’une part, le retrait progressif des investisseurs institutionnels de ce secteur d’investissement à partir de la décennie 90 ; d’autre part, la persistance du besoin de logements locatifs en quantité et en qualité.
 
@@ -300,7 +293,6 @@ Par la suite, trois rapports de l’inspection générale des finances et du con
 [^6]: 6 Cour des comptes, Les dépenses fiscales en faveur de l’investissement locatif des ménages, référé du 17 janvier 2018. 7 IGF-CGEDD, L’évaluation du dispositif d’aide fiscale à l’investissement locatif Pinel, novembre 2019, IGF-CGEDD, Propositions sur l’évolution du dispositif d’aide fiscale à l’investissement locatif Pinel, juillet 2020, rapport confidentiel, IGF-CGEDD, Développement de l’offre de logement locatif intermédiaire par les investisseurs institutionnels, avril 2021. 8 PrimeView, Analyse du rapport « Évaluation du dispositif d’aide fiscale à l’investissement locatif Pinel » de novembre 2019, publié par l’IGF et le CGEDD, décembre 2019.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les annonces gouvernementales de 2023 ont confirmé dans un contexte de crise majeure du secteur du logement, l’extinction de l’avantage fiscal Pinel au 31 décembre 2024, sans pour autant lui substituer un nouveau dispositif incitatif à l’investissement locatif.
 
@@ -335,7 +327,6 @@ Ces évolutions sont le résultat d'une combinaison de facteurs politiques, éco
 Par ailleurs, la multiplicité des déclarations fiscales à réaliser, le manque de fiabilité des données qui en résultent et l’absence de contrôle spécifique associé au dispositif engendrent un risque accru de non-conformité fiscale et rendent le dispositif difficilement évaluable.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ## I - Des critères d’éligibilité au dispositif Pinel qui ont régulièrement évolué depuis 2014
 
@@ -391,7 +382,6 @@ L'ÉVOLUTION CONSTANTE DU DISPOSITIF PINEL ET LE MANQUE DE ROBUSTESSE DES DONNÉ
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### B - Des modalités d’acquisition qui ont été progressivement ajustées
 
@@ -444,7 +434,6 @@ Conformément au décret n° 2022-384 du 17 mars 2022, le logement doit atteindr
 [^10]: 10 Les logements dont le permis de construire a été déposé avant le 1er janvier 2013 doivent avoir obtenu un label « BBC 2005 ». 11 Entrée en vigueur le 1er janvier 2022, la norme RE2020 est venue remplacer la norme RT2012. 12 Article 168 de la loi de finances pour 2021.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Le logement doit également présenter un niveau de qualité d'usage et
 
@@ -479,7 +468,6 @@ Les communes de la zone C n’ouvrent, par principe, pas droit à l’avantage f
 [^13]: 13 Cette disposition concerne les investissements réalisés à compter du 1er janvier 2017 (art. 68 de la loi de finance pour 2018), et à compter du 1er janvier 2018 pour les investissements réalisés dans un délai de huit ans, après que les communes ont été couvertes par un CRDS (art. 11 de la loi de finance pour 2019). La période d’éligibilité s’apprécie de date à date à compter de la signature du CRDS, et jusqu’à l’expiration d’un délai de huit ans suivant le terme du contrat. 14 Décret n° 2013-517 du 19 juin 2013 relatif à la réduction des plafonds de loyer et à l'agrément prévus respectivement au second alinéa du III et au deuxième alinéa du IV de l'article 199 novovicies du CGI. 15 Loi n° 2017-1837 du 30 décembre 2017 (art. 68).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 2 - Une révision sporadique des communes situées dans chacune des zones
 
@@ -521,7 +509,6 @@ Tout d’abord, le formulaire 2044-EB (engagement de location) est spécifique a
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le formulaire 2044-EB renseigne en outre la localisation détaillée du bien, le type de bien, la valeur d’acquisition, la surface, le loyer applicable, l’identité et les ressources du locataire. Ces éléments étant déclaratifs, ils sont de facto susceptibles d’erreurs de saisie. Par ailleurs, le propriétaire bailleur dispose d’un délai de 12 mois après la date d’achèvement des travaux ou après la date d’acquisition du logement, pour trouver un premier locataire. Par conséquent, au moment de sa déclaration initiale, il n’est pas toujours en mesure de préciser certaines informations. Celle-ci doivent être transmises ultérieurement à l’administration fiscale pour continuer à bénéficier de l’avantage fiscal.
 
@@ -566,7 +553,6 @@ Les rapports et travaux réalisés sur le dispositif Pinel par les différentes 
 [^18]: 18 Le formulaire 2042 RICI a été mis en place par l’administration fiscale à compter de 2021. 19 Ce formulaire est spécifique aux biens loués sous un dispositif permettant un gain d’impôt (Scellier, Pinel, Duflot, etc.).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Tout d’abord, il est important de rappeler que les travaux de la Cour se sont exclusivement fondés sur les déclarations fiscales dématérialisées, excluant ainsi les « déclarations papier ». Or, en 2014, la déclaration fiscale par voie dématérialisée n’était pas encore totale. Par conséquent, des logements n’ont pu être pris en compte dans les analyses de la Cour.
 
@@ -607,7 +593,6 @@ Ces différents constats mettent en exergue la difficulté à mesurer la perform
 [^22]: 22 Cour des comptes, La détection de la fraude fiscale des particuliers, rapport d’initiative citoyenne, novembre 2023. 23 Ce coût ne tient évidemment pas compte des ressources fiscales de l’activité générée par cette activité compte tenu du principe de non affectation des recettes aux dépenses dans le cadre du budget général.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : évolution de la dépense fiscale Pinel depuis 2014 (en M€)
 
@@ -650,7 +635,6 @@ Par ailleurs, si les investisseurs bénéficiant de l’avantage fiscal ont prin
 En dépit de ces défis, le dispositif Pinel a permis la mise sur le marché de logements répondant à une demande de logements de qualité.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ## I - La mobilisation de l’épargne des particuliers vers le secteur du logement intermédiaire
 
@@ -663,7 +647,6 @@ Les investisseurs Pinel constituent une population déjà observée dans divers 
 24 PrimeView, Étude d’évaluation de l’efficacité passée, actuelle et future des dispositifs fiscaux incitatifs soutenant l’investissement immobilier neuf locatif en France, septembre 2019. L’enquête réalisée en 2019 par le cabinet PrimeView auprès de 1 440 particuliers investisseurs a permis de définir un profil-type des investisseurs ayant choisi l’immobilier locatif neuf couplé à un dispositif d’incitation fiscale au cours des 20 dernières années. Au moment de l’investissement, ces investisseurs déclarent avoir à 92 % un statut de salarié contre 8 % un statut libéral, étaient âgés de 47 ans en moyenne. Ce résultat est proche des données publiées par le Crédit Foncier en septembre 2018 (Quelles sont les motivations des Français qui ont fait le choix de l’investissement locatif en 2018), qui évalue l’âge de l’investisseur à 45 ans au moment de l’acquisition, sur la période allant de l’année de 2010 à 2018. IGF/CGEDD, Évaluation du dispositif d’aide fiscale à l’investissement locatif Pinel, novembre 2019. Antoine Levy, Housing Policy with Home-Biased Landlords: Evidence from French Rental Markets, 12 novembre 2021. D’après les résultats de l’étude de M. Antoine Levy, les propriétaires investisseurs disposent d’une richesse brute plus élevée que le reste de la population, perçoivent un revenu disponible plus importantet sont plus âgés. 25 Sur 19 354 propriétaires interrogés, la Cour a obtenu 1 807 réponses, soit près de 10 %.
 
 <!-- p. 37 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -682,7 +665,6 @@ Source : Cour des comptes d’après les déclarations d’impôt sur le revenu 
 [^26]: 26 Insee, France, portail social, Insee Références, édition 2021. 27 Les revenus de la population française sont découpés en tranches égales de 10 % appelées « déciles ». C'est la valeur du niveau de salaire qui sépare chaque tranche de 10 % en 10 %.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### 2 - Des propriétaires qui investissent majoritairement dans leur région de résidence
 
@@ -701,7 +683,6 @@ Source : Cour des comptes d’après les données DGFiP
 Les franciliens, s’ils investissent dans les départements d’Île-de-France, ciblent surtout la Gironde, la Haute-Garonne, le Rhône, la Loire-Atlantique et la côte méditerranéenne. La répartition des investissements des non-franciliens est plus homogène sur le territoire national.
 
 <!-- p. 39 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -714,7 +695,6 @@ Source : Cour des comptes d’après les données DGFiP
 Les propriétaires ultramarins investissent, quant à eux, aussi bien dans l’hexagone (49 %) qu’en outre-mer (51 %). Lorsqu’ils investissent outre-mer, ils réalisent majoritairement leur investissement dans le territoire où ils ont leur résidence principale. A contrario, seuls 0,58 % des propriétaires habitant l’hexagone investissent outre-mer, compte tenu des difficultés de gestion des biens liées à l’éloignement, mais aussi en partie faute d’une information suffisante sur les avantages octroyés par ce type d’investissement (notamment en termes de taux de défiscalisation).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### B - Les motivations, avant tout financières, de l’investissement Pinel
 
@@ -733,7 +713,6 @@ Cet effet de levier peut être avantageux pour les investisseurs, car il leur pe
 Cependant, l'effet de levier comporte également des risques. D’une part, plus les taux d’intérêt sont élevés, mois l’effet levier est performant. D’autre part, l’évolution du prix de l’immobilier a un impact sur la rentabilité du bien, impact négatif si le marché immobilier perd de la valeur. L’investisseur doit en outre s'assurer que le bien immobilier est loué de manière continue pour générer des revenus locatifs et maintenir la viabilité financière de son investissement.
 
 <!-- p. 41 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -750,7 +729,6 @@ L’enquête réalisée par la Cour auprès des investisseurs Pinel montre que 7
 Si l’avantage fiscal apparait comme le principal élément déclencheur de l’investissement, il n’a toutefois pas été suffisant (ou exclusif) pour inciter des résidents hexagonaux à investir outre-mer, alors même que le taux de réduction d’impôt y est nettement plus élevé (32 % sur 12 ans outre-mer contre
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 21 % sur 12 ans dans l’Hexagone). Cette situation s’explique principalement par le manque d’information des investisseurs sur les taux applicables, sur la structure du marché immobilier local mais aussi par les difficultés inhérentes aux territoires ultramarins (difficultés de gestion du bien liées à l’éloignement, délais de construction allongés et risques de dégradation plus rapide du bien en raison des conditions climatiques).
 
@@ -765,7 +743,6 @@ Cette estimation apparait toutefois quelque peu optimiste. En effet, le cabinet 
 [^28]: 28 CPO, Les prélèvements obligatoires sur le capital des ménages, rapport particulier n° 4, 25 janvier 2018. 29 PrimeView, État des lieux du secteur des logements intermédiaires en France et étude comparative des dispositifs fiscaux incitatifs soutenant l’investissement immobilier neuf intermédiaire locatif en France : évaluation de l’attractivité relative du Pinel vs. LLI, septembre 2022.
 
 <!-- p. 43 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -784,7 +761,6 @@ Si l’un des objectifs du dispositif Pinel est bien de proposer des logements d
 [^30]: 30 IGF-CGEDD, Développement de l’offre de logement locatif intermédiaire par les investisseurs institutionnels, avril 2021.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : stratégie des investisseurs après la première période d’engagement
 
@@ -797,7 +773,6 @@ La direction de l’habitat, de l’urbanisme et des paysages (DHUP), partageant
 [^31]: 31 Décret du 15 novembre 2023, chargeant une députée d’une mission temporaire.
 
 <!-- p. 45 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -818,7 +793,6 @@ En 2014, dans un contexte de crise du logement, le Gouvernement avait souhaité 
 [^32]: 32 La très nette diminution des ventes immobilières en 2008 s’explique très largement par la crise des subprimes. Au-delà des effets conjoncturels, ces fluctuations trouvent en partie une explication dans les différents dispositifs d’aide à l’investissement locatif dans le neuf. Ainsi, à titre d’exemple, la diminution significative de la production entre 2011 et 2012 peut s’expliquer par le resserrement du dispositif Scellier dont le taux de réduction d’impôt est passé de 22 % à 13 % pour les logements dits « bâtiment basse consommation » (BBC).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : évolution des ventes brutes33 en investissement locatif aidé dans le neuf entre 2003 et 2014
 
@@ -831,7 +805,6 @@ Le Gouvernement estimait que le nouveau dispositif devrait conduire à la produc
 [^33]: 33 Ventes brutes : réservations à la vente avec dépôt d’arrhes. À la différence des ventes nettes, elles ne tiennent pas compte des désistements.
 
 <!-- p. 47 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -850,7 +823,6 @@ Sur la période 2014-2020, 243 931 déclarations fiscales dématérialisées ont
 Pour tenter de corriger ce biais, la Cour a dans un premier temps isolé les déclarations mentionnant spécifiquement les logements dont les propriétaires se sont identifiés en tant que société civile immobilière (SCI), c’est-à-dire les propriétaires ne disposant que d’une part d’un logement. Cette analyse a permis de déterminer qu’environ 10 000 déclarations correspondent à des SCI, soit près de 4 % des déclarations identifiées. Ce chiffre doit cependant être considéré comme un minorant, tous les associés de SCI ne s’étant pas nécessairement identifiés ainsi dans le formulaire 2044 EB.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Afin d’affiner ses estimations, elle s’est, dans un deuxième temps, intéressée à l’adresse du bien déclarée par les propriétaires. En supposant que chaque adresse ne comporte qu’un seul logement, elle obtient un nombre de 42 522 logements bénéficiant du dispositif Pinel sur la période. Toutefois, l’hypothèse d’un unique bien à une même adresse ne peut être retenue, certains immeubles d’habitations collectives ayant par exemple été, au début du dispositif, intégralement composés de logements bénéficiant de l’avantage fiscal Pinel. Ainsi, les 42 522 adresses déclarées constituent un minorant du nombre effectif de logements dits Pinel.
 
@@ -859,7 +831,6 @@ Dans un troisième temps, elle a procédé à une comparaison de ces résultats 
 Enfin, la Cour a procédé à l’exploitation des données des déclarations d’impôt sur le revenu des foyers fiscaux (formulaire 2042), comprenant une rubrique relative à l’investissement locatif Pinel. En comparant ces données aux données issues des engagements de location (formulaire 2044-EB), un écart est de nouveau observé (cf. graphique ci-dessous), traduisant le manque de cohérence des bases de données fiscales.
 
 <!-- p. 49 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -874,7 +845,6 @@ Compte tenu des données à sa disposition et des limites évoquées ci-dessus, 
 Par ailleurs, les dépenses fiscales devant régulièrement donner lieu à des évaluations de leur efficacité, la Cour considère à nouveau qu’il est regrettable que celles-ci ne puissent se faire que sur la base de données incomplètes et non fiables. Alors que l’un des objectifs assignés au dispositif Pinel est de soutenir la construction et la rénovation de l’habitat locatif, il aurait été nécessaire que la DHUP et la DGFiP se donnent les moyens d’évaluer la performance du dispositif. La bonne connaissance des logements bénéficiant de l’aide fiscale et surtout la fiabilité et la complétude des données fiscales auraient dû être des préalables indispensables compte tenu de l’impact du coût de ce dispositif sur les dépenses publiques.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 À l’avenir, il convient pour le Gouvernement, outre d’assortir les politiques publiques d’objectifs mesurables, de se doter des outils nécessaires pour évaluer la performance des dispositifs fiscaux qui y contribuent.
 
@@ -887,7 +857,6 @@ Les professionnels de gestion en patrimoine rencontrés par la Cour estiment que
 [^34]: 34 Sous réserve du correct remplissage de la déclaration fiscale par le propriétaire déclarant fiscal. 35 Aide fiscale accordée dans le cadre d'un investissement locatif, destinée à encourager la rénovation de logements anciens.
 
 <!-- p. 51 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -919,7 +888,6 @@ SOIENT PRÉCISÉMENT MESURABLES
 Alors que la mise en œuvre du dispositif Duflot a coïncidé avec une chute des réservations de biens immobiliers en 2013, année au titre de laquelle la part de l’investissement locatif dans les ventes de logements neufs a atteint son niveau le plus bas, la mise en place du dispositif Pinel a, à l’inverse, correspondu à une reprise des réservations de logements par des particuliers investisseurs (53 000 en 2015). Il n’est cependant pas possible d’en déduire un effet direct du dispositif sur le volume des réservations, qui peut avoir augmenté en raison de ses conditions plus souples aussi bien qu’en raison de la forte chute des taux d’intérêt observée entre 2014 et 2021. Pourtant, un large consensus existe en faveur d’un effet positif non mesuré du dispositif Pinel sur la construction neuve.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Indicateurs de mesure des effets à court terme de l’aide fiscale à l’investissement locatif Pinel
 
@@ -940,7 +908,6 @@ Pour fonder ses résultats, la Cour s’est appuyée sur les bases de données s
 - les données fiscales 2044-EB.
 
 <!-- p. 53 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -970,7 +937,6 @@ Rapportée au nombre total de réservations de logements neufs (particuliers et 
 [^36]: 36 Les données du SDES sur la commercialisation des logements neufs n’ont pris en compte les réservations de logements neufs par les institutionnels qu’à compter de 2018.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Ce constat, opéré à l’échelle nationale, se vérifie également au niveau local, où, parmi un échantillon de communes observées par la Cour, le taux de logements bénéficiant de l’aide fiscale Pinel parmi les logements commencés varie entre 7 % et 40 % (Toulouse étant la commune française dans laquelle il y a eu, au cours de la période, le plus grand nombre de logements déclarés Pinel).
 
@@ -999,7 +965,6 @@ Rapporté au total des ventes aux particuliers de logements neufs ou réhabilit�
 [^37]: 37 Nombre de logements mis en chantier qui permet d'approcher la dynamique de la construction neuve sur un territoire. Les constructions considérées ici ne prennent pas en compte les locaux non résidentiels mais uniquement les logements : logement individuel pur, logement individuel groupé, logement collectif, logement en résidence. Une construction est considérée comme commencée et enregistrée comme telle dans Sit@del (système d’informations recensant les données statistiques concernant les constructions) qu’après réception de la déclaration d’ouverture de chantier (DOC) envoyée par le pétitionnaire. 38 33 % si l’on exclut l’année 2014, peu représentative.
 
 <!-- p. 55 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1016,7 +981,6 @@ Le dispositif fiscal Pinel a fortement été mobilisé par les particuliers, au 
 Pour autant, la comparaison entre les communes situées en zone B2 (exclues du dispositif Pinel à compter du 1er janvier 2018) et en zone B1 (encore éligibles au dispositif Pinel) montre qu’au cours de la période 2014-2020, le marché de la construction a réagi de manière sensiblement identique sur ces différents territoires. La fin d’éligibilité en 2018 au dispositif Pinel de communes situées en zone B2 n’a pas conduit à une évolution plus défavorable du nombre de logements commencés dans ces collectivités. L’analyse quantitative réalisée montre l’absence d’impact spécifique sur la construction dans l’échantillon de communes testées. L’évolution du nombre de logements commencés dans ces territoires n’est pas statistiquement différente de celle des territoires restés éligibles au dispositif, traduisant l’effet relatif de celui-ci dans les zones les moins tendues.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : évolution du nombre de logements commencés dans un échantillon de communes de la zone B1 et de la zone B2, entre 2014 et 2020
 
@@ -1029,7 +993,6 @@ Malgré cette absence d’impact dans les communes ci-dessus, les collectivités
 Certaines des collectivités rencontrées par la Cour ont précisé que le dispositif Pinel avait constitué pour elles une opportunité, en contribuant au renouvellement urbain ou à la réhabilitation de friches. En effet, en orientant l’épargne des particuliers vers le secteur du logement et en permettant la pré-commercialisation d’un certain nombre d’entre eux, le dispositif Pinel a accéléré la revitalisation de quartiers jusqu’alors peu attractifs.
 
 <!-- p. 57 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1060,7 +1023,6 @@ Elle précise que pour financer une opération en vente en état futur d’achè
 [^39]: 39 L’exploitation des données fiscales montre que 20 à 40 % des ventes de logements neufs précommercialisés ont mobilisé le dispositif Pinel au cours de la période, sous réserve d’exclure l’année 2014 de cette analyse, le dispositif Pinel n’étant entré en vigueur qu'au 1er septembre de cette année.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La Cour rejoint en ce sens le constat fait par l’IGF et le CGEDD40 selon lequel « le dispositif « Pinel » emporte un effet d’allocation de l’épargne des particuliers vers le secteur du logement, puisque la réduction d’impôt incite les particuliers à orienter leur épargne sur une durée longue de 6, 9 ou 12 ans vers le financement de la construction de logement locatif neuf. Le dispositif garantit donc l’existence d’une source de financement pour le secteur du logement locatif neuf ».
 
@@ -1073,7 +1035,6 @@ Dans un rapport paru en juillet 2023, l’Agence nationale de contrôle du logem
 [^40]: 40 IGF-CGEDD, Propositions sur l’évolution du dispositif d’aide fiscale à l’investissement locatif Pinel, juillet 2020. 41 Ancols, Étude relative aux coûts de production des logements sociaux, juillet 2023.
 
 <!-- p. 59 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1104,7 +1065,6 @@ Principalement acquis en ventes en l’état futur d’achèvement, les logement
 [^42]: 42 Soit une décote de 17 % par rapport au prix qu’aurait dû payer le bailleur social sans péréquation. 43 Mixité sociale imposée par l’article 55 de la loi SRU. 44 Sauf pour deux d’entre elles (à Brest et Rennes), les opérations présentées dans le tableau n° 8 concernent des promoteurs immobiliers différents.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t196 pages=60 -->
 - **Titre** : Tableau n° 8 : péréquation dans la construction d’opérations mixtes
@@ -1137,7 +1097,6 @@ Principalement acquis en ventes en l’état futur d’achèvement, les logement
 𝑠𝑢𝑟𝑓𝑎𝑐𝑒 𝑒𝑛 𝑚2 𝑑𝑒𝑠 𝑙𝑜𝑔𝑒𝑚𝑒𝑛𝑡𝑠 𝑙𝑖𝑏𝑟𝑒𝑠
 
 <!-- p. 61 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1162,7 +1121,6 @@ Aux termes de l’article 17 de la loi n°89-462 du 6 juillet 1989, notamment ap
 [^46]: 46 Article 18-0 bis C du code général des impôts. 47 Loi n° 86-1290 du 23 décembre 1986 tendant à favoriser l'investissement locatif, l'accession à la propriété de logements sociaux et le développement de l'offre foncière. 48 Article 232 du code général des impôts.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Le dispositif Pinel s’appuie, quant à lui, sur l’article D.304-1 du code
 
@@ -1175,7 +1133,6 @@ Le dispositif Pinel concerne également les opérations réalisées dans les com
 49 Taux de croissance de la population entre les recensements 1999 et 2010, taux de croissance du nombre d’emplois entre les recensements 1999 et 2010, taux de vacance supérieure à un an des logements du parc privé construits après 1989, niveau des prix de vente moyens au m² des appartements sur 2008 et 2010, niveau des prix de vente médians des maisons sur 2008 et 2010, niveau des « loyers de stock » en 2011 chez les allocataires des aides au logement. 50 Part des ménages locataires du parc privé et allocataires des aides au logement dont le taux d’effort est supérieur à 39 %, écart de loyer moyen entre le parc social et le parc privé chez les allocataires des aides au logement, part de ménages avec personnes rattachées de 18 à 30 ans. 51 Les indicateurs relatifs aux niveaux des loyers et des prix ont été agrégés à l’échelle des unités urbaines. En effet, les niveaux de prix de vente et de loyers s’avèrent pouvoir être très disparates au sein d’un même bassin de vie. Échelle géographique plus fine que le bassin de vie, l’unité urbaine est définie par l’Insee comme le territoire d’une ou de plusieurs communes dont plus de la moitié de la population réside dans une zone d’au moins 2 000 habitants dans laquelle aucune habitation n’est séparée de la plus proche de plus de 200 mètres. 52 Audrey Adje, Christophe Mvondo Mezang, Fatoumata Dansokho, effectué pour le ministère du logement – DHUP, Propositions méthodologiques pour la révision du zonage A/B/C des politiques du logement, Projet de statistique appliquée, mai 2017.
 
 <!-- p. 63 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1200,7 +1157,6 @@ Le tableau ci-dessous met en évidence la priorité donnée aux zones tendues po
 [^53]: 53 Les communes de la communauté urbaine d’Arras étaient, jusqu’en 2023, toutes situées en zones B2 ou C, donc éligibles au dispositif Pinel que sous réserve de dérogations. Depuis l’arrêté du 2 octobre 2023 modifiant l'arrêté du 1er août 2014 pris en application de l'article D. 304-1 du CCH, la commune d’Arras est passée en zone B1. 54 La répartition des communes par zone prend en compte les 209 reclassements effectués en octobre 2023.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Les logements sont principalement situés, en volume, en zone B1, avec une part (55,6 %) supérieure à ce que représente cette zone en termes de parc locatif privé en France (28 %). La zone Abis est peu sollicitée pour des raisons de disponibilité et de coût du foncier. Avec 16,3 % des « logements Pinel », la région Île-de-France ne vient qu’au deuxième rang derrière l’Occitanie (17,5 %). Au total, plus de 83 % des logements construits ou rénovés grâce au dispositif Pinel se situent dans les zones tendues A et B1.
 
@@ -1209,7 +1165,6 @@ Les logements sont principalement situés, en volume, en zone B1, avec une part 
 Source : Cour des comptes d’après les données de la DGFiP
 
 <!-- p. 65 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1224,7 +1179,6 @@ Pour les propriétaires investisseurs, le choix du logement dit Pinel tient prin
 Source : Cour des comptes, enquête auprès de propriétaires de logements bénéficiant de la défiscalisation Pinel, janvier 2023
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 #### B - Un dispositif qui ne constitue pas un outil de politique locale du logement
 
@@ -1239,7 +1193,6 @@ Alors que les communes sont supposées intervenir au vu d’un « déséquilibre
 [^55]: 55 À l’exception des communes les plus importantes (Paris, Lyon, Marseille). 56 Dix-neuf pour le zonage TLV dont la taxe annuelle sur les logements vacants (code général des impôts, articles 232 et 1407), taxe d’habitation sur les résidences secondaires (code général des impôts, articles 1407, 1408, 1409 et suivants) et huit pour le zonage ABC (Pinel, Denormandie, Loc’Avantages, modulation des seuils en matière de logement social (PLS), accès au prêt social location-accession, prêt à taux zéro, TVA réduite en zone Anru et bail réel solidaire). 57 Cour des comptes, La production et l’utilisation des données utiles à la politique du logement, référé du 18 juillet 2022.
 
 <!-- p. 67 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1258,7 +1211,6 @@ Pourtant, la réduction des plafonds de loyer du dispositif d’aide à l’inve
 [^58]: 58 Assemblée Nationale, Moyens de faire baisser les prix du logement en zones tendues hors Île-de-France, 12 avril 2023. 59 Pour 2018, 16,96 €/m2 de loyer mensuel en A bis ; 12,59 €/m² en A ; 10,15 €/m² en B1 ; 8,82 €/m² en B2 et C. Pour tenir compte de la surface habitable, un coefficient multiplicateur permet de majorer le loyer des petites surfaces et de minorer celui des grandes surfaces. Le point d’équilibre (coefficient égal à 1) correspond à un logement de 63 m².
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Cette possibilité a été très peu utilisée, à l’exception des régions Île-de-France et Auvergne-Rhône-Alpes. La modulation des plafonds de loyers présente l’inconvénient de nuire à la visibilité des investisseurs et des promoteurs, car ils sont soumis à la parution d’arrêtés préfectoraux. Un autre frein est le manque de données robustes et suffisamment localisées sur les loyers pour établir, en toute sécurité juridique, ces loyers plafonds réduits. Or, une modulation des plafonds de loyer pourrait considérablement améliorer l’efficience du dispositif en permettant de mieux calibrer les plafonds « Pinel » en fonction des loyers de marché.
 
@@ -1267,7 +1219,6 @@ Cette possibilité a été très peu utilisée, à l’exception des régions Î
 Une expérimentation en région Bretagne, prévue à l’article 164 de la loi de finances pour 2020, vise à réserver la réduction d'impôt Pinel aux logements situés dans des communes, ou quartiers, qui se caractérisent par une tension élevée du marché locatif et des besoins en logements intermédiaires importants, déterminées par arrêté du préfet de la région Bretagne. Le préfet fixe par ailleurs, pour chaque commune ou partie de commune éligible et par type de logement, les plafonds de loyer et de ressources du locataire. L’expérimentation s’applique aux acquisitions de logements et, s’agissant des logements que le contribuable fait construire, aux dépôts de demande de permis de construire réalisées à compter du 1er avril 2020. Lorsqu’une commune n’est éligible que pour une partie de son territoire, deux approches sont distinguées, à savoir à la maille de l’iris (îlots regroupés pour l’information statistique définis par l’Insee et correspondant peu ou prou à un quartier d’une commune) ou à la maille du carreau de 200 mètres sur 200 mètres. L’expérimentation s’applique dans 58 communes bretonnes.
 
 <!-- p. 69 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1284,7 +1235,6 @@ Un rapport d’étape remis au Parlement en mars 2022 met en évidence une hauss
 La DGFiP conteste un certain nombre de conclusions de ce rapport d’étape et soulignent l’incapacité du dispositif à viser les zones les plus denses. Les communes qui auraient vu leur éligibilité limitée à une partie de leur territoire, à savoir Rennes, Dinard et Saint-Malo, auraient exclu les zones les plus tendues et paradoxalement conservé les zones moins tendues.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Alors que les loyers y diminuent corrélativement avec l’éloignement de la commune de Rennes, les 25 communes constituant la métropole de Rennes ont obtenu un maintien de l’entière éligibilité de leur territoire, pendant que certaines zones de la commune de Rennes elle-même, plus en tension (mais constituées de zones non constructibles ou commerciales ou de parties historiques de la ville où le Pinel ne pouvait se développer) ont été exclues. 14 communes parmi ces 25 éligibles au dispositif « Pinel » disposent d’un plafond de loyer social supérieur au loyer de marché, ce qui n’a pas eu pour effet d’exclure ces territoires périphériques de l’expérimentation (exemple de Vézin-le-Coquet). Si elle juge le dispositif globalement cohérent avec les objectifs nationaux, la DHUP reconnait que certains classements posent question, notamment lorsque l’écart entre loyers de marché et plafonds de loyer du parc social est faible.
 
@@ -1297,7 +1247,6 @@ L’idée que le maillage infra-communal ait pu constituer un moyen de lutter co
 [^60]: 60 Un second rapport d’évaluation, prévu par l’article 164 de la loi de finances pour 2020, modifié par l’article 92 de la loi de finances pour 2022, doit être remis au Parlement le 30 septembre 2024. 61 Antoine Levy, Housing Policy with Home-Biased Landlords: Evidence from French Rental Markets, 12 novembre 2021.
 
 <!-- p. 71 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1318,7 +1267,6 @@ Selon l’Insee, en près de 50 ans, la taille des ménages français62 est pass
 [^62]: 62 Nombre moyen d’occupants par résidence principale. 63 Données annuelles de 1968 à 2020.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Le cabinet PrimeView observe, en lien avec le plafond de défiscalisation, « une légère baisse de la surface habitable des biens acquis entre les dispositifs Besson, Robien et Robien recentré (fourchette comprise entre 50 m² et 70 m² pour un T2 à T3) par rapport aux dispositifs suivants (Scellier, Duflot et Pinel). Aujourd’hui, les investisseurs privilégient l’acquisition de logements dont la surface est comprise entre 40 m² et 60 m², toujours pour des T2 et T3 »65.
 
@@ -1331,7 +1279,6 @@ Source : Cour des comptes d’après les données 2044-EB
 [^64]: 64 Comme précisé dans le chapitre I, les articles R. 111-1 à R. 113-24 du CCH listent les critères de qualité du logement (notamment le respect des normes de construction BBC 2005, RT 2012 et aujourd’hui RE 2020). 65 PrimeView, Étude d’évaluation des dispositifs fiscaux incitatifs soutenant l’investissement dans l’immobilier locatif neuf, septembre 2019. 66 Hors logements acquis via des SCI identifiés par la Cour, pour lesquels la surface du logement est parfois déclarée de manière globale (comprenant donc l’ensemble du bien acquis), parfois au tantième.
 
 <!-- p. 73 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1350,12 +1297,10 @@ Le centre d'études et d'expertise sur les risques, la mobilité et l'aménageme
 [^67]: 67 Selon le cabinet PrimeView. 68 Cerema, Étude exploratoire : les logements produits grâce à l’investissement locatif aidé des ménages. Phase 6 : rapprochement des études sur l’investissement locatif et sur les copropriétés, octobre 2014.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Pinel. S’agissant principalement de logements neufs, les logements dits Pinel observés par la Cour, pas plus que les résidences dans lesquels ils se situent, ne présentent de fragilités ou de dégradations imputables aux caractères locatif et intermédiaire de certains logements. De plus, peu de résidences comportant des « logements Pinel » sont intégralement ou très largement destinées à l’investissement locatif. Nombre d’entre elles font l’objet d’une mixité de l’habitat souvent imposée dans les documents d’urbanisme des collectivités locales.
 
 <!-- p. 75 -->
-<!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1388,7 +1333,6 @@ Loin de constituer des logements par défaut dans l’attente d’accéder au se
 L’investisseur dispose d’un délai d’un an, à compter de l’achèvement ou de l’acquisition du logement, pour procéder à sa mise en location.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 #### A - Une durée de location relativement souple
 
@@ -1434,7 +1378,6 @@ Les loyers moyens dans le marché locatif privé (hors charges) sont alors souve
 - le calibrage des plafonds de loyers Pinel n’a pas été correctement pensé, puisqu’ils ont vocation à être proposés en dessous des prix du marché locatif privé.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Pour autant, ces charges locatives ne prennent pas en compte les charges privatives en énergie. Or, d’après le SDES71, dans l’ensemble du parc locatif privé au 1er janvier 2023, près des trois-quarts (73 %) des logements sont classés D à G, alors que les « logements Pinel » sont classés A ou B (diagnostic de performance énergétique - DPE - neuf). Cela implique que pour les locataires, les charges en matière d’énergie du parc locatif privé sont majoritairement plus élevées que dans un « logement Pinel ». Cet élément des charges privatives n’est pas pris en compte dans la comparaison ce qui nuit à la pertinence de l’exercice.
 
@@ -1497,7 +1440,6 @@ Les limites précédemment indiquées dans l’exploitation des données issues 
 [^72]: 72 Cf. cahier méthodologique.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 En raison de l’évolution de la composition du ménage et des besoins afférents en termes de surface, la durée d’occupation d’un logement augmente assez logiquement avec le nombre de pièces qu’il comporte. Le « logement Pinel » est donc un logement temporaire, plus des deux tiers des locataires l’occupant entre une et deux années seulement. Ce constat n’est pas fondamentalement différent de ce qui est observé dans le parc locatif privé à tailles équivalentes. À titre d’exemple, dans la métropole parisienne, la durée médiane d’occupation des logements de superficie similaire se situe entre 2,5 et 3 ans.
 
@@ -1530,7 +1472,6 @@ Comme rappelé précédemment, la vérification de leur éligibilité au logemen
 Les limites tant méthodologiques que techniques de l’exploitation des données n’ont pas permis à l’enquête de s’assurer avec exhaustivité du taux de respect par les locataires des critères d’attribution rappelés supra. Les comparaisons effectuées par la Cour via les déclarations fiscales des propriétaires montrent toutefois que les barèmes de revenus sont respectés par 97 % des locataires.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ## III - Une gestion locative des logements Pinel principalement externalisée
 
@@ -1563,7 +1504,6 @@ Le second facteur, comme dans la plupart des copropriétés, a trait à l’impl
 Cet exemple est révélateur d’une situation confirmée par les diverses visites de copropriétés effectuées, qui tend à se reproduire dans les résidences constituées de mixité d’habitat.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ## IV - L’influence du dispositif Pinel dans le secteur du logement
 
@@ -1608,7 +1548,6 @@ Bien que le Prêt locatif social (PLS) ne soit pas strictement classé parmi les
 [^77]: 77 Ils bénéficient en outre d'une TVA à taux réduit (10 %) et d'une exonération de la taxe foncière. Les catégories d'investisseurs éligibles sont les organismes HLM, les sociétés d’économie mixte, les associations, les collectivités locales et les promoteurs privés (SCI, personnes physiques, etc.).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 <!-- tableau id=p088-t210 pages=88 -->
 - **Titre** : Tableau n° 13 : comparaison des plafonds de loyers en € au m2 (en 2024)
@@ -1653,7 +1592,6 @@ Ce constat permet d’avancer que les volumes de « logements Pinel » n’ont p
 Source : Cour des comptes d’après les données de l’Insee et de la DGFiP
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ##### 3 - À l’échelle du quartier, un dispositif qui peut avoir une double influence sur les prix du marché
 
@@ -1702,7 +1640,6 @@ Il est en effet nécessaire d’assortir tout dispositif d’objectifs évaluabl
 Dans le contexte actuel de crise du secteur immobilier, le besoin annuel de nouveaux logements est estimé par la direction de l’habitat, de l’urbanisme et des paysages et le centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema), à près de 370 000, quand la Fédération des promoteurs immobiliers considère de son côté qu’il serait plutôt de l’ordre de 450 000 nouveaux logements.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 La signature, le 20 mars 2024, du Pacte pour le logement intermédiaire entre le Gouvernement et les acteurs du secteur (opérateurs du logement intermédiaire, investisseurs et intermédiaires financiers), vise à financer sur trois ans la construction de 75 000 logements intermédiaires, soit 25 000 par an correspondant à un peu moins de 7 % du besoin annuel estimé par les services de l’État.
 
@@ -1753,7 +1690,6 @@ Cependant, selon l’Association française de l’immobilier locatif et les con
 de la situation personnelle et dans les vérifications de comptabilité
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 CGEDD ........ Conseil Général de l’Environnement et du Développement Durable puis l’Inspection générale de l’environnement et du développement durable (IGEDD) depuis le 1er septembre 2022 CGI ............... Code général des impôts CGP .............. Conseiller en gestion du patrimoine CPO .............. Conseil des prélèvements obligatoires CRHH .......... Comité régional de l’habitat et de l’hébergement Crous ............ Centre régional des œuvres universitaires et scolaires CRSD ........... Contrat de redynamisation de site de défense CSL .............. Compte satellite de la comptabilité nationale dédié spécifiquement au logement CSP .............. Contrôle fiscal sur pièces des particuliers effectué par la DGFIP en matière d’impôt sur le revenu, d’impôt sur la fortune immobilière et de fiscalité immobilière DGFIP .......... Direction générale des finances publiques DHUP ........... Direction de l’habitat, de l’urbanisme et des paysages DMTO .......... Droits de mutation à titre onéreux DOC ............. Déclaration d’ouverture de chantier DPE .............. Diagnostic de performance énergétique Ensae ............ École nationale de la statistique et de l'administration économique EPCI ............. Établissement public de coopération intercommunale FNAIM ......... Fédération nationale de l’immobilier FPI ................ Fédération des promoteurs immobiliers GOU ............. Grandes opérations d’urbanisme HC ................ Hors charges locatives HCC ............. Haut conseil pour le climat HPE .............. Haute performance énergétique Idheal ............ Institut des Hautes Études pour l’Action dans le Logement IGF ............... Inspection Générale des Finances Insee ............. Institut national de la statistique et des études économiques Iris ................ Ilots Regroupés pour l’Information Statistique définis par l’INSEE IRL ............... Indice de référence des loyers IS .................. Impôt sur les sociétés LFI................ Loi de finances initiale LFR .............. Loi de finances rectificative Liepp ............ Laboratoire interdisciplinaire d'évaluation des politiques publiques est une plateforme de recherche de Sciences Po LLS .............. Logement locatif social LMNP .......... Loueur meublé non professionnel
 
@@ -1770,7 +1706,6 @@ Loi 3DS.......... Loi relative à la différenciation, la décentralisation, la 
 Grenelle 1 et 2, ayant pour objectif de limiter la consommation d'énergie primaire des bâtiments neufs à un maximum de 50 kWh/m²/an en moyenne
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 SCPI ............. Société civile de placement immobilier SDES ............ Service des données et études statistiques Sit@del ......... Système d’informations recensant les données statistiques concernant les constructions SLS ............... Supplément de loyer de solidarité appelé « surloyer » peut être réclamé au locataire lorsque ses revenus dépassent d'au moins 20 % les revenus maximums à respecter pour l'attribution d'un logement social SRU .............. Loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbain TFPB ............ Taxe foncière sur les propriétés bâties TLV .............. Taxe annuelle sur les logements vacants TRI ............... Taux de rendement interne TVA ............. Taxe sur la valeur ajoutée UBS .............. Banque suisse UE ................ Union européenne UNPI ............ Union Nationale de la Propriété Immobilière USH .............. Union sociale pour l’habitat VEFA ........... Vente en état futur d’achèvement VIR ............... Contrat de vente d’immeubles à rénover Visale ........... Caution accordée par Action Logement au locataire ZAN ............. Zéro artificialisation nette Zonage A/B/C ........... Classement des communes du territoire national en zones
 
@@ -1790,7 +1725,6 @@ géographiques en fonction du déséquilibre entre l'offre et de la demande de l
 <!-- /sommaire -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ### Annexe n° 1 : composition du comité d’accompagnement
 
@@ -1856,7 +1790,6 @@ Les propriétaires bailleurs ne se répartissent pas de la même façon. Ainsi, 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Dans des pays à tradition de propriétaires comme l’Irlande ou l’Espagne, les crises économiques depuis 2008 ont incité les ménages à se tourner vers la location, sans que l’un ou l’autre pays ne dispose d’une offre suffisante, ce qui crée des tensions dans les grandes villes et une forte augmentation des prix.
 
@@ -1901,7 +1834,6 @@ Le marché locatif privé ne fait pas l’objet d’une attention particulière 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ### Annexe n° 3 : comparaisons des différents dispositifs d’incitation fiscale
 
@@ -1942,7 +1874,6 @@ Il s’agit d’une activité d’intermédiation entre un vendeur et un acheteu
 Il s’agit de l’ensemble des opérations qui encadrent l’administration d’un bien immobilier en location (avant la location, pendant et en sortie de location). Elle se cantonne, pour les logements collectifs, à la gestion de lots de copropriétés. Les agences de gestion locatives perçoivent une rémunération à chaque étape :
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 - recettes régulières (frais d’agence) constituées par un prélèvement proportionnel au loyer perçu du locataire ;
 
@@ -1987,7 +1918,6 @@ La rémunération, calculée sur la base des travaux réalisés, s'applique éga
 Aussi, dans le cas des immeubles neufs, il est fréquent que le syndic provisoire rémunère le promoteur, qui lui a confié la mission d’administrer le bien, à hauteur d’une année d'honoraires. Le syndic, désireux d'augmenter son portefeuille de copropriétés, travaille donc sans rémunération la première année.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ### Annexe n° 5 : le cas particulier des résidences thématiques
 
@@ -2045,7 +1975,6 @@ Le zonage du PLUI a permis d’apporter une offre de logements à caractère soc
 [^82]: 82 Cette résidence n’est pas la même que celle qui est évoquée dans le tableau n°7.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 Ce programme a été exclusivement vendu à des investisseurs particuliers, dont 64 ont mobilisé le dispositif Pinel. D’autres investisseurs se sont, quant à eux, orientés vers un régime de LMNP sans récupération de TVA. Une très grande majorité était des primo investisseurs recherchant un investissement sûr et défiscalisant. Le prix d’appel était de 84 000 € TTC (septembre 2015).
 
@@ -2083,7 +2012,6 @@ Bouygues Bretagne signale qu’il a monté d’autres opérations du même type 
 [^84]: 84 Environ 2 €/m²/mois incluant le chauffage.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ### Annexe n° 6 : récapitulatif des avantages et des inconvénients du dispositif Pinel
 
@@ -2118,7 +2046,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 <!-- p. 115 -->
 
@@ -2127,6 +2054,5 @@ ANNEXES
 [^86]: 86 Les conseillers en gestion de patrimoine, comme les promoteurs, précisent que la rémunération des intermédiaires est de l’ordre de 6 à 7 % du montant de la transaction, ils indiquent que cette formule évite des frais de commercialisation, la moyenne de pouvant être de 12 000 € pour un investissement de 200 à 300 000 €.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 [^87]: 87 Dreal Bretagne, Rapport au Parlement, Expérimentation en région Bretagne de déconcentration de l’éligibilité au dispositif « Pinel », mars 2022.

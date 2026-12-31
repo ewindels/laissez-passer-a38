@@ -186,7 +186,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Justice
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -215,7 +214,6 @@ La masse salariale du ministère, hors CAS pensions, atteindra 5 516,1 M€ en 2
 Hors masse salariale (HT2), les crédits de paiement (CP) s’inscrivent à 5 448,1 M€, en hausse de 270,7 M€ (+5,2 %) par rapport à la LFI 2026, à la faveur, notamment, d’une expansion des projets numériques et des investissements immobiliers. Ces moyens budgétaires permettent notamment de financer la généralisation des caméras piétons, l’impact en besoin de fonctionnement des établissements pénitentiaires ou encore la prise en compte des projets immobiliers concernant le tribunal judiciaire de Bobigny et celui de Meaux.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### PRINCIPALES RÉFORMES
 
@@ -232,7 +230,6 @@ Trois priorités structurent l’action de l’administration pénitentiaire pou
 Lancé les 9 et 10 septembre 2026 auprès des juridictions, le choc numérique, porté par le programme 310, doit améliorer le fonctionnement de la justice, les conditions de travail des magistrats et greffiers et le service aux justiciables. Il bénéficie de 40 M€ en 2027, après la mobilisation en gestion 2026 de 20 M€, pour réduire le recours à l’externalisation, moderniser les outils autour des projets suivants : Le plan « zéro papier » vise le traitement numérique de toute la chaîne pénale (90 % des procédures sont déjà initiées sous forme numérique) et la numérisation du reliquat papier, avec plus de 2 000 mois de vacations. Le moteur de recherche multi-sources (RMS) permettra d’interroger plusieurs applications pénales en une requête ; au civil, le minutier sera généralisé à compter du 1er novembre 2026, la signature électronique encouragée, et le logiciel Portalis couvrira toutes les juridictions fin 2028. Un recours à l’IA est assuré par un agent souverain et sécurisé, Mon Assistant Pénal/Civil, ouvert à 200 utilisateurs, dont le nombre doublera d’ici la fin de l’année, de même que la retranscription d’entretiens et l’analyse multilingue des écoutes. Les procédures restent dans le périmètre sécurisé du ministère, et la décision demeure entre les mains du magistrat. « Mon espace Justice » ouvrira le 9 décembre 2026 avec l’objectif de dépôt en ligne de 95 % des requêtes civiles sans avocat obligatoire, et notification en ligne de 1,6 million de décisions civiles par an, ainsi que du classement sans suite d’une affaire pénale. Des actions à effet rapide, notamment sur la couverture Wi-Fi, les équipements des salles d’audience et les applications métiers, contribueront dès le début de 2027 à améliorer les conditions de travail des agents et la qualité du service rendu aux justiciables.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIFS ET INDICATEURS DE LA MISSION
 
@@ -271,7 +268,6 @@ Sous-indicateur 5 : La mesure du troisième indicateur de contexte (pourcentage 
 Sous-indicateur 6 : La mesure du quatrième indicateur de contexte (pourcentage de SL sous écrou dans le nombre total de personnes écrouées bénéficiant d’une DDSE, d’un PE ou d’une SL) comprend au numérateur la moyenne des 12 relevés mensuels du nombre de personnes sous SL en aménagement de peine et au dénominateur la moyenne des 12 relevés du nombre de personnes condamnées sous écrou bénéficiant d’un aménagement de peine.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 Sous-indicateur 7 : La mesure de l’indicateur concernant le pourcentage de personnes bénéficiant d’une sortie encadrée comprend au numérateur le cumul du nombre de personnes bénéficiant d’une sortie encadrée sur l’année N-1. Le dénominateur comprend le cumul du nombre de personnes libérées sur l’année N-1.
 
@@ -290,7 +286,6 @@ En 2027, sont poursuivis :
 - S’agissant de la semi-liberté (SL), un répertoire national a été élaboré à destination des services pénitentiaires et judiciaires afin de favoriser une vision nationale du fonctionnement de ces structures (quartiers SL/ centre de SL). Compte tenu de la croissance de la population carcérale et de l’augmentation corrélée du nombre de prononcés de peines d’emprisonnement, il convient de conserver des taux cibles identiques à l’année 2025 pour les années 2026/2028.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 2 : Améliorer les conditions de détention des personnes sous main de justice ainsi que les conditions de travail des personnels pénitentiaires (P107)
 
@@ -320,12 +315,10 @@ Source des données : agrégation de données mensuelles du bureau de l’immobi
 L’augmentation des effectifs en maison d’arrêt (MA) / quartier maison d’arrêt (QMA) se poursuit. Les évolutions sont contrastées territorialement, malgré l’ouverture d’établissements et de structures d’accompagnement vers la sortie (SAS), ainsi que l’optimisation de l’utilisation de dispositifs disponibles (DDSE, PE, CSL/QSL). Entre 2026 et 2028, la mise en service des nouveaux centres pénitentiaires (CP) d’Entraigues Comtat Venaissin et de l’établissement expérimental INSERRE d’Arras permettront de disposer de nouveaux établissements pour peine sur les DISP de Lille et de Marseille, offrant des perspectives d’orientation et de prise en charge renforcées des personnes détenues condamnées. La mise en œuvre du plan d’urgence immobilier avec le lancement des quartiers modulaires de semi-liberté et de projets pilotes de quartiers modulaires de courtes peines permettra de stabiliser la hausse des effectifs sur l’ensemble des établissements. Cela offrira également des structures permettant de différencier les régimes de détention en fonction du profil des personnes détenues. Surtout, les mises en services des CP Seine St Denis et du CP Crisenoy sur la DISP de Paris, du CP Vannes sur la DISP de Rennes, et des CP Rivesaltes et Nîmes Sud sur la DISP de Toulouse permettront d’infléchir la hausse des effectifs incarcérés. L’optimisation de la gestion des places disponibles en établissements de type centre de détention (CD) / quartier centre de détention (QCD) a permis de poursuivre une évolution à la hausse des taux d’occupation des places en établissement pour peine. Ce travail prend en compte la situation des écrous frictionnels, qui concernent les personnes détenues affectées en centre de détention, mais hébergées provisoirement sur des secteurs spécifiques (unités hospitalières, hospitalisation sur demande d’un représentant de l’État, affectation au sein des centres nationaux d’évaluations, des quartiers de prise en charge de la radicalisation.). Ces personnes détenues, bien qu’occupant une place au sein des établissements pour peine, ne sont pas comptabilisées dans les effectifs présents pour la durée de leurs prises en charge. La direction générale de l’administration pénitentiaire (DGAP) mène une politique de saturation des places au sein de ce type d’établissement, qui a vocation à se poursuivre et ne pourra pas être développée, au regard du principe de numerus clausus appliquées légalement au sein des centres de détention et quartier de détention.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -403,10 +396,8 @@ L’augmentation des effectifs en maison d’arrêt (MA) / quartier maison d’a
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -524,15 +515,12 @@ L’augmentation des effectifs en maison d’arrêt (MA) / quartier maison d’a
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONTRIBUTION AU FINANCEMENT DES PENSIONS DE RETRAITE DES FONCTIONNAIRES DE L’ÉTAT
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -576,7 +564,6 @@ L’augmentation des effectifs en maison d’arrêt (MA) / quartier maison d’a
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -593,7 +580,6 @@ L’augmentation des effectifs en maison d’arrêt (MA) / quartier maison d’a
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ## Budget européen
 
@@ -617,7 +603,6 @@ Le ministère participe donc pleinement à l’effort de mobilisation français 
 # PROGRAMME 166 : Justice judiciaire
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -638,7 +623,6 @@ Afin de rendre une justice de meilleure qualité et répondre au mieux aux atten
 La poursuite de ce plan en 2027 est ainsi déterminante pour atteindre les objectifs de performance fixés par la LOPJ 2023-2027, garantir une meilleure soutenabilité de l’activité et renforcer la capacité des juridictions à répondre aux attentes des justiciables. Fin 2025, des objectifs ont été fixés pour chaque cour d’appel à l’issue des dialogues de gestion. Leur suivi annuel permettra de rendre compte, pour chaque juridiction, des résultats obtenus et des efforts attendus au regard des moyens alloués, un premier bilan de ces objectifs sera réalisé lors des dialogues de gestion de l’automne 2026.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 Le suivi de l’audiencement criminel, priorité du garde des Sceaux en 2026, fait également l’objet d’un pilotage resserré par la DSJ. Ainsi, pour l’année 2026, 933 arrêts criminels supplémentaires devraient être rendus par rapport à l’année précédente, grâce aux moyens budgétaires supplémentaires permettant la mobilisation renforcée des magistrats et la sécurisation de salles d’audience. La loi sur la justice criminelle et le respect des victimes du 23 juillet 2026 permet la création de nouvelles cours criminelles départementales, contribuant à renforcer la capacité de jugement des dites cours. Les dialogues de gestion 2026 s’appuieront, entre autres, sur cette évolution législative pour fixer les objectifs 2027 au sein de chaque ressort des cours d’appel.
 
@@ -665,7 +649,6 @@ La réorganisation de la maîtrise d’ouvrage de l’applicatif Cassiopée, eng
 ##### MAÎTRISER LE COÛT DES FRAIS D’ENQUÊTE JUDICIAIRE GRÂCE À LA MOBILISATION DE TOUS LES ACTEURS ET UNE COOPÉRATION INTERMINISTÉRIELLE RENFORCÉE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 Dans le cadre des efforts réalisés sur le programme 166, la DSJ poursuit son plan de maîtrise des frais d’enquête judiciaire, lequel demeure un enjeu stratégique et collectif.
 
@@ -720,7 +703,6 @@ Dans le prolongement des actions engagées depuis 2023, notamment la mise en pla
 ##### INDICATEUR 5.4 : Satisfaction sur la qualité de l'accueil dans les tribunaux
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -763,7 +745,6 @@ Les délais moyens de traitement demeurent globalement maîtrisés. En 2025, une
 Le renforcement des effectifs de magistrats et de greffiers, engagé dans le cadre du plan de créations de postes 2023-2027, continuera de produire ses effets dans les prochaines années, notamment en matière d’augmentation du volume annuel d’affaires traitées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 Dans ce cadre, les cibles 2027 et pour les années suivantes demeurent volontaires.
 
@@ -810,7 +791,6 @@ Pour les juges et tribunaux pour enfants, le taux d’affaires traitées en moin
 L’activité en assistance éducative continue de progresser, mobilisant fortement les juges des enfants. Ainsi, fin 2025, 309 000 mineurs étaient suivis, soit +4,5% par rapport à 2024, +10,5% par rapport à 2023 et +20% par rapport à 2018.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Malgré cette augmentation, le taux d’affaires pénales traitées en moins de douze mois demeure élevé, alors qu’il n’était que de 38% sous le régime de l’ordonnance de 1945.
 
@@ -871,7 +851,6 @@ Tribunaux judiciaires civils : La valeur du RAP 2025 a été actualisée à part
 La hausse du délai théorique d’écoulement du stock (DTES) en 2025 est due à une nouvelle hausse des affaires nouvelles (+2 %) non compensée par une hausse équivalente des affaires traitées (seulement +0,7 %).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 Le stock continue d’augmenter car depuis trois années le niveau des affaires terminées se situent en-deçà de celui des affaires nouvelles qui ont fortement augmenté.
 
@@ -894,7 +873,6 @@ En cinq années, le stock des CCD atteint près de 2 900 affaires, soit un niv
 Face à ce constat, un plan d’action en matière d’audiencement criminel a été engagé à la demande du garde des Sceaux ayant pour objectif d’accroître le nombre d’arrêts rendus par les assises et les cours criminelles départementales (CCD). La cible 2028 est maintenue et reportée sur 2029.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 #### INDICATEUR
 
@@ -949,7 +927,6 @@ Ratios des magistrats du siège pénal : Le ratio enregistre une baisse de –3,
 La filière criminelle constitue également un facteur structurant : les stocks ont plus que doublé depuis 2018 et la montée en charge des cours criminelles départementales mobilise des moyens significatifs, dans un contexte de flux en hausse continue.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 Compte tenu de ces éléments la trajectoire de la cible est réévaluée.
 
@@ -993,7 +970,6 @@ Pour les cours d’appel et les tribunaux judiciaire, il s’agit du nombre tota
 Pour les tribunaux judiciaires : le ratio affiché est une agrégation des données des anciens tribunaux de grande instance et des tribunaux d’instance. Sont exclues certaines activités qui ne sont pas actuellement disponibles (tutelles majeurs) ou qui demanderaient une pondération non encore décidée (injonctions de payer). En conséquence le périmètre d’activité est centré sur le traitement des affaires de contentieux général (incluant les affaires qui seront, à compter de 2020, traitées par les juges du contentieux de la protection). Les ETPT pris en compte au dénominateur sont ceux des fonctionnaires des tribunaux de grande instance et ceux des tribunaux d’instance, déduction faite de ceux affectés au traitement des activités exclues à ce jour du calcul.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1044,7 +1020,6 @@ C’est le seul indicateur qui permette d’évaluer si le volume du stock const
 Il peut être sujet à d’importantes fluctuations si l’une des deux données, voire les deux, varient fortement. Dans ce cas il s’agit également d’un indicateur d’alerte sur une difficulté particulière rencontrée par les juridictions. Cependant au niveau national de tels effets sont lissés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 Disponibilité :
 
@@ -1089,7 +1064,6 @@ Pour l’activité pénale, l’activité des chambres est transmise dans le cad
 Pour le dénominateur : les ETPT de magistrats proviennent des déclaratifs demandés aux juridictions du programme dans le cadre des dialogues de gestion annuels. Les ETPT pour l’année N sont disponibles au mois de juin de l’année N+1. Dès lors, la valeur des sous-indicateurs n’est disponible que pour le PAP N+1.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1125,7 +1099,6 @@ Précisions méthodologiques
 Source des données :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 Pour le numérateur, les données d’activité civiles sont issues de l’applicatif métier WINCI-CA, l’extraction mensuelle étant réalisée par le biais d’un outil appelé RGC pour Répertoire générale civile.
 
@@ -1177,7 +1150,6 @@ Pour le dénominateur :
 - les ETPT proviennent des déclaratifs demandés aux juridictions du programme dans le cadre des dialogues de gestion annuels. Les ETPT pour l’année N sont disponibles au mois de juin de l’année N+1. Dès lors, la valeur des sous-indicateurs n’est disponible que pour le PAP N+1.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 Mode de calcul :
 
@@ -1225,7 +1197,6 @@ Pour le numérateur, les données d’activité sont issues :
 - du répertoire général civil et du SID (système d’information décisionnel) développé par la sous-direction de la statistique et des études, Minos pour les affaires pénales contraventionnelles.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 Pour l’ensemble des juridictions hors Cour de cassation, le dénominateur est constitué des ETPT traitant les activités affichées au numérateur. Les ETPT proviennent des déclaratifs demandés aux juridictions du programme dans le cadre des dialogues de gestion annuels. Les ETPT pour l’année N sont disponibles au mois de juin de l’année N+1. Dès lors, la valeur des sous-indicateurs n’est disponible que pour le PAP N+1.
 
@@ -1267,7 +1238,6 @@ Source des données :
 Ministère de la justice/SG/SEM/SDSE/Fichier statistique Cassiopée
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 Mode de calcul :
 
@@ -1306,7 +1276,6 @@ D’autre part, il y a une grande stabilité dans le nombre des alternatives qua
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -1356,7 +1325,6 @@ Dénominateur à 1 an année N : Nombre de peines devenues exécutoires en N-1.
 Concernant les peines fermes ou partiellement fermes prononcées par jugement contradictoire : Le résultat 2025 est stable et la cible 2026 reste proche, avec 88 % des peines mises à exécution dans les 12 mois suivant leur caractère exécutoire.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 Environ 68 % des peines exécutoires sont mises à exécution immédiatement (-0,3 point). Le taux atteint 70 % dans le premier mois, 74,5 % à 3 mois et 80 % à 6 mois. Ces niveaux restent nettement supérieurs à ceux observés avant 2019 (43,5 %, 47,5 %, 54 % et 64,5 %).
 
@@ -1388,7 +1356,6 @@ Cette dégradation doit toutefois être mise en regard de la diminution du volum
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -1427,7 +1394,6 @@ Dès lors, il est difficile d’envisager une évolution positive à court terme
 La cible 2028 est donc reconduite en 2029.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 #### OBJECTIF 5 – Adapter et moderniser la justice
 
@@ -1476,7 +1442,6 @@ Les augmentations et variations résultent de différents facteurs : Les politiq
 - L’intensification de la lutte anti-terroriste.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Les revalorisations des tarifs avec en particulier la revalorisation de la lettre-clé :
 
@@ -1526,7 +1491,6 @@ II Modes de calcul : Comptage via un outil de suivi statistique.
 Le nombre de consentements correspond aux justiciables ayant accepté de suivre leur dossier en ligne, entraînant la dématérialisation de l’envoi des avis, convocations et récépissés. Ce consentement peut être donné à l’audience, lors du dépôt d’une requête numérique, ou par dépôt d’un formulaire CERFA au greffe. Les cibles 2027 et années suivantes sont stabilisées. Un travail est en cours au sein du ministère pour lever les freins déjà identifiés, qui limitent l’accès à la dématérialisation pour certaines catégories de justiciables.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 #### INDICATEUR
 
@@ -1575,7 +1539,6 @@ Face à la baisse du taux, et sans vison claire sur son caractère conjoncturell
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -1612,7 +1575,6 @@ Pour l’année 2025, l’enquête s’est déroulée du 22 septembre au 14 nove
 Le premier indicateur relatif à la qualité de l’accueil mesure le degré de satisfaction de l’usager par rapport au service qui l’a accueilli (notamment la courtoisie, la bienveillance de l’agent). Le deuxième indicateur mesure le taux de satisfaction quant à l’accessibilité de la juridiction (horaires d’ouverture, accessibilité téléphonique et électronique), permettant ainsi de tenir compte de la pluralité des modalités d’accueil offertes en juridiction. Enfin, le dernier indicateur a trait au degré de satisfaction quant à la qualité des renseignements délivrés.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1665,7 +1627,6 @@ Le premier indicateur relatif à la qualité de l’accueil mesure le degré de 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p052-t236 pages=52 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1695,7 +1656,6 @@ Le premier indicateur relatif à la qualité de l’accueil mesure le degré de 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t152 pages=53 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -1729,7 +1689,6 @@ Le premier indicateur relatif à la qualité de l’accueil mesure le degré de 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1781,7 +1740,6 @@ Les crédits de rémunération s’élèvent à 3 311,16 M€ en autorisations d
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 Les crédits hors masse salariale s’élèveront quant à eux à 1502,25 M€ en CP. La dotation du programme 166 tient compte de l’augmentation des crédits pour les frais de justice (+27,3 M€) ainsi qu’une légère hausse sur les dépenses d’intervention (+1 M€), des baisses sur le fonctionnement courant (-16,1 M€), l’immobilier occupant (-2,4 M€) et l’immobilier propriétaire (-10,1 M€).
 
@@ -1819,7 +1777,6 @@ Les crédits relatifs à la subvention versée à l’École nationale de la mag
 Plusieurs transferts issus du programme 166 visent à accompagner la réorganisation de la filière numérique auprès du Secrétariat général, en particulier pour l’assistance à la maîtrise d’ouvrage des projets numériques (T2/HT2). Par ailleurs, des transferts d’emplois permettront d’accompagner la création de la Direction des victimes et des usagers, ainsi que de renforcer les effectifs de magistrats au sein de la DACS et de la DACG. Enfin, un transfert de 10 M€ en AE et de 1 M€ en CP au profit du programme des Interventions territoriales de l’État (programme 162) permettra la refondation de la cité judiciaire de Mayotte.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 Les transferts sortants, à destination du programme 310, Conduite et pilotage de la politique de la Justice, sont répartis comme suit :
 
@@ -1864,7 +1821,6 @@ Les corrections techniques appliquées à hauteur de -40 ETPT, neutres au niveau
 En 2027, le programme poursuit ses objectifs définis dans la loi n° 2023-1059 d’orientation et de programmation pour le ministère de la Justice (LOPJ), qui prévoit le recrutement de 1 500 magistrats et 1 800 greffiers à fin 2027. Ainsi, les services judiciaires bénéficient de 621 créations d’emplois en 2027, dont :
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 - 287 magistrats ;
 
@@ -1915,7 +1871,6 @@ La ligne « Opérateurs » regroupe les auditeurs de justice en scolarité à l�
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t136 pages=58 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -1960,7 +1915,6 @@ Sont comptabilisés l’ensemble des agents des services contribuant à des miss
 Concernant la formation, il s’agit des responsables de la gestion de la formation ainsi que de leurs adjoints et des personnels du secrétariat. De même, les gestionnaires ministériels et les magistrats délégués à la formation ont été comptabilisés.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 ##### Effectifs gérés
 
@@ -2024,7 +1978,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 Le montant des débasages comprend :
 
@@ -2073,7 +2026,6 @@ Les rebasages de dépenses atypiques – hors GIPA, représentent 9,33 M€ :
 - La prévision de dépenses au titre de l’indemnisation des jours de CET s’établie à +14,27 M€ ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 - La ligne « Autres » de la rubrique « rebasage de dépenses au profil atypique – hors GIPA » s’élève in fine à -4,94 M€, se décomposant notamment comme suit :
 
@@ -2124,7 +2076,6 @@ Le coût moyen chargé hCAS d’un assistant spécialisé s’établit à 65 508
 Le coût moyen chargé hCAS d’un attaché de justice s’établit à 38 015 € pour un entrant et 37 554 € pour un sortant. Ces données sont issues du RAP 2025 et seront actualisées dans le cadre du RAP 2026.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t151 pages=62 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2158,7 +2109,6 @@ Les mesures catégorielles prévues en PLF 2027 sont les suivantes :
 L’action sociale de la mission « Justice » est entièrement financée par le programme 310 « Conduite et pilotage de la politique de la justice ».
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -2202,14 +2152,12 @@ La SUN n’est plus une surface de référence. Elle n’est donc pas restituée
 Les prévisions de dépenses relatives à l’entretien lourd traduisent l’effort réalisé afin d’assurer la pérennité du patrimoine. Ces dépenses intègrent, outre le gros entretien renouvellement des bâtiments, des opérations de mise en sécurité et de mise aux normes réglementaires y compris celles liées à la transition énergétique et à la mise en accessibilité auxquelles est soumis le patrimoine judiciaire. Elles s’établissent à 56,1 M€ en AE et 53,7 M€ en CP, en augmentation par rapport à la LFI 2026 (54,5 M€ en AE et 49,2 M€ en CP).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ENTRETIEN COURANT
 
 Le périmètre de l’entretien courant regroupe les dépenses de maintenance immobilière, les travaux d’entretien ou de réaménagement, les travaux de mise aux normes ainsi que les opérations liées la sûreté des bâtiments. Les dépenses propres à l’entretien courant prennent en compte l’exécution 2025 ainsi que les perspectives 2026-2027 pour atteindre une programmation de 59,8 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 ### Dépenses pluriannuelles
 
@@ -2249,7 +2197,6 @@ Totaux 1 504 705 161 265 839 810 239 151 082 1 705 604 000
 Le montant des restes à payer 2026 est estimé à 2 060,3 M€ sur la brique immobilier propriétaire (contre 2 137,1 M€ en 2025). Pour information, le reste des CAP est porté par les autres briques budgétaires, en particulier l’immobilier occupant et les frais de justice. Ce montant intègre des prévisions d’engagement, pour l’exercice 2026, de 154 M€, ainsi qu’une consommation de CP de 230,8 M€. Le niveau élevé des engagements non couverts par des CP s’explique principalement par les engagements effectués dans le cadre des contrats de partenariat du tribunal de Paris et du palais de justice de Caen, signés et engagés en 2012, et des opérations menées par l’APIJ, pour lesquelles l’intégralité des AE est engagée en début d’opération après validation de son passage en phase opérationnelle.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 Hors opérations relevant de contrats de partenariat, le montant prévisionnel des restes à payer 2026 s’élève à 1 297,8 M€. L’échéancier de paiement présente le rythme prévisionnel d’apurement suivant :
 
@@ -2276,7 +2223,6 @@ Le palais de justice de Caen a été livré le 16 juillet 2015. Le montant des r
 La livraison du tribunal de Paris initialement prévue le 30 juin 2017, est effective depuis le 11 août 2017. La mise en service est intervenue le 16 avril 2018. Le montant des restes à payer au 31 décembre 2026 sur le contrat de Paris est de 733 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 Marchés de partenariat
 
@@ -2318,7 +2264,6 @@ Au total, le loyer du contrat de partenariat du palais de justice de Caen s’é
 La construction du tribunal de Paris, dans le cadre d’un contrat de partenariat signé le 15 février 2012, a permis de répondre, d’une part, à l’éclatement antérieur des services du tribunal judiciaire de Paris, dispersés sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le tribunal de Paris accueille le tribunal judiciaire, le service du procureur financier à compétence nationale, le parquet national anti-terroriste et le tribunal de police. La prise de possession est effective depuis le 11 août 2017 et la mise en service depuis le 9 avril 2018.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 En 2019, le partenaire a proposé à la personne publique de procéder au refinancement du contrat de partenariat, au regard de conditions de marché favorables. Ce refinancement, effectif depuis le 17 décembre 2019, génère une baisse de loyer à hauteur de 3,37 M€ par an à compter de l’année 2020 sur la durée résiduelle du contrat, soit un montant total d’économies de loyer de 83,3 M€ jusqu’en 2044.
 
@@ -2329,7 +2274,6 @@ Les paiements relatifs à la part investissement sont intervenus, avec les premi
 S’agissant des coûts de fonctionnement et de financement, les sommes correspondantes sont engagées annuellement. Sur la base de l’échéancier prévisionnel du contrat actualisé en 2020 après refinancement, les loyers se répartissent (en AE=CP) à hauteur, en 2026, de 29,7 M€ au titre de la part fonctionnement et 25,3 M€ au titre de la part financement et, en 2027, de 30,6 M€ au titre de la part fonctionnement et 25,3 M€ au titre de la part financement. Au total, le loyer du contrat de partenariat du tribunal de Paris s’élèvera en 2027 à 77,9 M€ en CP contre 77,1 M€ en 2026.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 ### Justification par action
 
@@ -2358,7 +2302,6 @@ Les moyens prévus sur le Hors-titre 2 s’élèvent à 64 M€. En matière de 
 S’agissant du fonctionnement courant, la prévision (2,2 M€) en hausse de 19 % par rapport à la LFI 2026 (1,85 M€) comprend notamment les dépenses allouées aux conciliateurs de justice.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (35,9 %)
 
@@ -2397,7 +2340,6 @@ Outre le rythme soutenu de la dépense induit d’année en année par l’accro
 - Le renforcement du maillage territorial des structures de médecine légale ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 - Les examens médicaux de garde en vue en lien avec l’évolution moyenne des comparutions immédiates ;
 
@@ -2435,7 +2377,6 @@ L’action couvre :
 - Les moyens de fonctionnement de la cour de cassation sont inscrits sur l’action support du programme (action n° 6).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,3 %)
 
@@ -2481,7 +2422,6 @@ Rattaché à la direction des affaires criminelles et des grâces, ce service pr
 L’action couvre l’ensemble des moyens humains et budgétaires permettant à la direction des services judiciaires de mettre en œuvre ses objectifs stratégiques. Sont imputés à ce titre les moyens qui ne se rattachent directement à aucune des actions 1, 2, 3 et 5, c’est à dire :
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 - Les crédits de fonctionnement courant des BOP, des cours d’appel, de la cour de cassation, du casier judiciaire national, de l’École nationale des greffes (hors formation) et du BOP central des services judiciaires ;
 
@@ -2512,7 +2452,6 @@ La dotation prévue en 2027 au titre des dépenses d’investissement immobilier
 Elle finance la poursuite de la programmation déconcentrée de gros entretien renouvellement du patrimoine existant et des opérations importantes confiées à l’Agence publique pour l’immobilier de la justice (APIJ) dont les travaux sont déjà lancés ou qui ont été priorisées.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Autorisations d’engagement :
 
@@ -2543,7 +2482,6 @@ S’agissant des contrats de partenariat public-privé (52,92 M€) :
 - 3 M€ sont également prévus en vue du financement des travaux modificatifs dans le cadre du contrat de partenariat du tribunal de Paris, notamment l’installation du parquet national anti criminalité organisée.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 #### ACTION (4,5 %)
 
@@ -2573,7 +2511,6 @@ La formation initiale est dispensée au sein de deux écoles :
 - L’École nationale des greffes (ENG), située à Dijon, est un service à compétence nationale qui assure la formation initiale des directeurs des services de greffe, des greffiers et des fonctionnaires des greffes. Ses moyens sont constitués des crédits de rémunération des magistrats, fonctionnaires et autres personnels qui y sont affectés et des crédits de fonctionnement correspondant aux dépenses liées à la mise en œuvre des formations (notamment frais de déplacement et locations de locaux). La formation continue des agents est partagée entre la formation dispensée au sein des écoles pour accompagner de nouveaux dispositifs législatifs ou réglementaires et la formation dispensée dans le ressort de chaque cour d’appel.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,3 %)
 
@@ -2595,7 +2532,6 @@ L’action porte sur la mise en œuvre de la politique de l’accès au droit et
 Depuis 2007, les personnels du service de l’accès au droit et à la justice (SADJAV) ainsi que ceux qui, dans les juridictions, se consacrent à cet objectif, étaient rattachés au programme 166 « Justice judiciaire ». Toutefois, depuis 2021, par souci de cohérence avec la gestion des moyens dédiés à l’aide juridictionnelle, les personnels du SADJAV ont été transférés sur le programme 310 de la mission.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2640,7 +2576,6 @@ Depuis 2007, les personnels du service de l’accès au droit et à la justice (
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ## Opérateurs
 
@@ -2669,7 +2604,6 @@ La politique en faveur de la diversité et de l’égalité des chances est nota
 La recherche est un autre axe fort pour l’École. Un département de la recherche a ainsi été créé et doté d’un budget propre, pour déployer toutes les potentialités des travaux de recherche de l’ENM, et confirmer le rôle très spécifique qu’elle a à jouer dans ce domaine. Il s’agit de construire des ponts entre l’activité de recherche et les besoins concrets des formateurs, notamment les équipes pédagogiques de la formation initiale.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 L’ENM continue de piloter ses ressources financières et humaines dans le souci constant de la rationalisation de ses coûts de fonctionnement.
 
@@ -2686,7 +2620,6 @@ En 2027, la mise en œuvre du contrat d’objectifs et de performances 2025-2027
 L’entretien patrimonial, la modernisation numérique, l’intégration de l’intelligence artificielle, l’ouverture continue de l’ENM sur la cité et le monde, le renforcement de l’approche par compétences, le développement de la formation continue, sont autant de défis qui se poursuivront. Par ailleurs, la mission de préfiguration confiée par le garde des Sceaux, ministre de la justice, à un conseiller d’État et à l’Inspection générale de la Justice (IGJ), devrait rendre ses propositions au second semestre 2026, visant à « moderniser le recrutement, le fonctionnement, les cursus et les débouchés de l’École, ainsi que l’activité de la formation continue ». Les impacts sur l’organisation et la répartition des moyens de l’École devront alors rapidement être mesurés, à l’appui notamment de la conduite d’une revue des effectifs.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t151 pages=81 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2735,7 +2668,6 @@ Les autres financements de l’État estimés pour 2027, d’un montant de 1,2 M
 # PROGRAMME 107 : Administration pénitentiaire
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2760,7 +2692,6 @@ Une enveloppe de 76,4 M€ financera la sécurité des personnels et des établi
 Grâce à de récentes évolutions du cadre législatif et réglementaire, l’équipement des agents pénitentiaires doit également être renforcé, par la dotation des personnels en caméras individuelles et en pistolets à impulsion électrique, et par le déploiement des aérosols incapacitants de petite capacité. Enfin, l’amélioration et la mise à jour des systèmes de sûreté informatique améliorera la sécurité des établissements.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 ##### II. Favoriser la réinsertion des personnes placées sous main de justice
 
@@ -2783,7 +2714,6 @@ Pour accélérer le processus de création de places de prison, le ministère de
 L’enveloppe d’investissement servira également à financer la réhabilitation des établissements particulièrement vétustes, et les opérations conduites par les services déconcentrés pour le maintien en conditions opérationnelles des sites ou leur mise aux normes réglementaires. Par ailleurs, l’ouverture des nouvelles structures donnera lieu à des coûts de fonctionnement supplémentaires nécessitant la passation d’avenants pour sept ans en gestion déléguée.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 Afin de renforcer la prise en charge des questions sanitaires, et notamment des troubles psychiques et de l’addiction, surreprésentés parmi les personnes détenues, la coopération entre les acteurs sanitaires et pénitentiaires constitue un axe prioritaire. Le projet des « hôpitaux-prisons » est à l’étude, afin de consolider l’offre pénitentiaire en matière de prise en charge adaptée des personnes détenues. Des formations spécifiques à destination du personnel pénitentiaire seraient également mises en place afin d’accompagner les personnes détenues atteintes de troubles pathologiques. Les modalités juridiques du projet seront à l’étude en 2027. Enfin, le recrutement de 580 ETP est prévu en 2027 au sein de l’administration pénitentiaire, toutes catégories d’agents confondues.
 
@@ -2822,7 +2752,6 @@ Afin de renforcer la prise en charge des questions sanitaires, et notamment des 
 ##### INDICATEUR 3.3 : Taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2860,7 +2789,6 @@ Fréquence : annuelle
 Après une baisse globale du nombre de mesures de travaux d’intérêt général (TIG) prononcées entre 2015 et 2022, s’expliquant par des facteurs à la fois externes (Covid-19) et structurels (concurrence d’autres sanctions pénales, méconnaissance du contenu de la mesure par les praticiens), l’action de l’ATIGIP, tant en matière de communication et de formation des acteurs juridictionnels, que d’amélioration de la connaissance de l’offre de TIG et de développement d’outils facilitateurs, a permis d’observer à partir de 2023 une nette reprise des prononcés de mesures de TIG (+4 %), progression accentuée en 2024 et 2025 (+6 %) sur le plan sentenciel, conséquence logique de ces actions, ayant permis de crédibiliser la mesure de TIG auprès des formations de jugement et d’encourager son prononcé, avec le concours du réseau des référents territoriaux du TIG (RT-TIG -77 agents). Sur le nombre de places de TIG actives, les cibles fixées en 2025 et 2026 ayant largement été dépassées grâce à l’action des RT-TIG, il conviendra désormais de ramener les prochaines cibles à des seuils plus raisonnables (maintien du stock). En effet, l’objectif initial de développement quantitatif des places de TIG, fixé à la création de l’ATIGIP en 2018, est aujourd’hui largement accompli (de 18 000 places en 2018 à 46 000 places aujourd’hui), grâce à la souplesse du format « Agence », qui a permis de répondre rapidement à la volonté gouvernementale de développer le TIG.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 Le développement quantitatif des postes de TIG devra désormais être examiné de manière locale et ciblée, en fonction des besoins spécifiques des territoires (notamment renforcement du maillage territorial dans les zones rurales pour prendre en compte les problématiques de mobilité). L’action se concentrera par ailleurs sur les contenus des mesures (développement qualitatif).
 
@@ -2896,7 +2824,6 @@ Fréquence : annuelle
 Le pourcentage de PPSMJ ayant bénéficié d’une prise en charge collective, est en forte hausse depuis 2023 avec une augmentation de 31,5 %, pour un total de 26 793 bénéficiaires. La DGAP expérimente, pour augmenter l’offre de prises en charge collectives ainsi que son efficience, un « Label Qualité » applicable aux stages du code de procédure pénale ainsi qu’à un certain nombre de programmes d’insertion mis en œuvre par le secteur associatif. Cette expérimentation renforce le contrôle et l’évaluation des interventions menées, pour l’administration pénitentiaire, par le secteur associatif ainsi que le recentrage du SPIP sur les programmes et prises en charge collectives portant plus directement sur les facteurs internes de récidive et nécessitant, à ce titre, un traitement éducatif renforcé. Expérimenté depuis 2023 et généralisé à partir de 2026 (pour une intégration de tous les services en 2028), le Label Qualité contribue à l’augmentation significative du nombre de stages comme peines principales, alternatives, ou obligations particulières d’une mesure judiciaire, tout en assurant une harmonisation de la qualité de ces prises en charge. Depuis 2023, des dotations spécifiques déconcentrées (600 000 € en 2026) financent des actions de préparation à la phase de sortie de la détention.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 Cette dynamique de la prise en charge du Label Qualité s’accompagne du développement de programmes locaux (RESPIRE, programme de prévention et lutte contre les violences) ou nationaux (programmes de prévention de la récidive, PARCOURS, PAV).
 
@@ -2936,7 +2863,6 @@ Fréquence : annuelle
 La politique volontariste des unités pédagogiques régionales (UPR) en lien avec la DGAP développe des réponses à l’augmentation constante de la population carcérale. La mise en œuvre des différentes modalités de mixité (hommes/femmes et majeurs/mineurs au sein des temps d’enseignement) permet de maintenir un taux ambitieux de scolarisation, voire de soutenir une augmentation. En se concentrant sur les publics cibles, la mission enseignement permet aussi de répondre à l’augmentation de la population carcérale. Enfin le développement progressif de l’utilisation de l’enseignement à distance développe l’offre de formation ainsi que ses modalités de mise en œuvre. La baisse du sous-indicateur 2 en exécution 2025 illustre les difficultés rencontrées face à la croissance de la population carcérale. Cependant, l’engagement du ministère de l’Éducation nationale, de l’enseignement supérieur et de la recherche à soutenir la réponse aux besoins des personnes détenues, à travers le maintien des moyens alloués permet de répondre au mieux, dans un cadre contraint, aux missions. De plus, la diversification des parcours et des partenariats soutien le développement l’offre d’enseignement. En outre, cet éventail de parcours de formation renforce élaboration de réponses aux besoins spécifiques des publics accompagnés.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 Pour le sous-indicateur 1, l’augmentation, à 33,5 %, traduit la dynamique portée par la DGAP, en lien avec les UPR afin de stabiliser les temps d’enseignement.
 
@@ -2975,7 +2901,6 @@ Fréquence : annuelle
 Le développement de l’insertion professionnelle des PPSMJ contribue à la prévention de la récidive et figure à ce titre parmi les chantiers prioritaires de l’administration pénitentiaire. L’objectif d’un taux de 50 % de personnes détenues bénéficiant d’une activité professionnelle rémunérée (travail et formation professionnelle rémunérée) a été fixé pour 2027.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 Le nombre de personnes détenues en situation de travail est en croissance au cours des dernières années, en dépit de la hausse constante du nombre de personnes incarcérées. De nombreuses actions renforcent la visibilité du travail pénitentiaire auprès des entreprises, en vue de leur implantation en détention :
 
@@ -3017,7 +2942,6 @@ Précisions méthodologiques
 Mode de calcul :
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 Sous-indicateur 1 : le calcul de l’indicateur de la part de prévenus en attente de jugement hors comparutions immédiates et appel sur l’ensemble de la population pénale prend en compte, au numérateur, le nombre total de personnes détenues prévenues (à l’exclusion des comparutions immédiate
 
@@ -3060,7 +2984,6 @@ NB : Le bureau de la donnée de la DGAP (SDEX-EX3) a modifié le dénominateur, 
 Source des données : les données sont extraites de l’infocentre pénitentiaire.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 Fréquence : annuelle
 
@@ -3095,7 +3018,6 @@ Sources de données : tableau de bord immobilier - TDBI (Agence pour l’immobil
 Fréquence : annuelle
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3134,7 +3056,6 @@ Depuis 2008, la DGAP s’est engagée dans une démarche de labellisation des pr
 Les deux marchés précédents ont permis d’élargir le périmètre de labellisation au-delà du processus d’accueil. D’une part, a eu lieu, en 2015, une première extension à la prise en charge des personnes détenues en quartier disciplinaire, en quartier d’isolement, et des personnes détenues sortantes qu’elles soient libérées ou transférées a été intégrée. D’autre part en 2022, une deuxième extension à la prise en charge en module de respect et aux principes du surveillant pénitentiaire, acteur incontournable d’une détention sécurisée, a suivi.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 Au 1er janvier 2025, 146 établissements ont eu au moins 3 processus labellisés, dont 80 établissements avec au moins 4 processus labellisés, et 22 établissements avec au moins 5 processus labellisés.
 
@@ -3176,7 +3097,6 @@ L’année 2025 est marquée par une baisse des taux d’occupation des unités 
 Les taux d’accessibilité (ouverture des UVF et PF pour les personnes détenues : absence de travaux, ressources RH nécessaires, etc.) des équipements pour l’année 2025 sont en légère augmentation (89,5 % de taux d’accessibilité pour les UVF contre 82 % en 2024, et 66,2 % de taux d’accessibilité pour les PF contre 63 % en 2024). Le premier trimestre 2026 révèle une baisse du taux d’accessibilité des UVF (88,5 %), contrairement à celui des PF, qui augmente (68,6 %).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 La DGAP poursuit dès lors sa mobilisation, afin d’accompagner les services déconcentrés et les établissements vers une amélioration des taux d’occupation de ces dispositifs de rencontre, essentiels au maintien des liens familiaux comme à la réinsertion. Des réunions dédiées à ce sujet entre la DGAP et les services déconcentrés (par exemple : les regroupements avec les référents UVF/PF), et la sensibilisation des personnels pénitentiaires à l’existence de ces dispositifs et aux règles relatives à leur utilisation y contribuent.
 
@@ -3219,7 +3139,6 @@ Cette tendance haussière se poursuit en 2025, pour atteindre 34 %, soit 6 point
 Compte tenu de la croissance ininterrompue de la population pénale, la cible a vocation à poursuivre sa progression, mais à la marge, dans les années à venir, à 35 % en 2027, puis 36 % à compter de 2028.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 #### OBJECTIF 3 – Renforcer la sécurité des établissements pénitentiaires
 
@@ -3258,7 +3177,6 @@ Sources de données : agrégation de données mensuelles de la sous-direction de
 Fréquence : annuelle
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3304,7 +3222,6 @@ Sources de données : Statistiques de la sous-direction de la sécurité pénite
 Fréquence : Annuelle.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3343,7 +3260,6 @@ Fréquence : Annuelle
 Le plan national de prévention de la radicalisation (PNPR) du 23 février 2018 a conduit à la généralisation des programmes de prévention de la radicalisation violente (PPRV) au sein des établissements accueillant des détenus poursuivis pour des faits de terrorisme. Ce dispositif s’est accompagné de la création de quartiers de prise en charge des personnes radicalisées (QPR), espaces dédiés où sont prioritairement déployés des programmes de désengagement de l’idéologie radicale selon des modalités renforcées, notamment par le regroupement de dix à vingt détenus dans des secteurs étanches de la détention ordinaire.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 Dans le prolongement de cette stratégie, l’administration pénitentiaire a mis en place, au cours des années 2023 et 2024, un nouveau format de programme de prévention, déployé prioritairement dans les établissements pour peines. Animées par des universitaires spécialistes des sciences humaines et des faits religieux, ces sessions s’appuient sur une approche pluridisciplinaire visant à déconstruire le dogmatisme et à proposer un discours alternatif à l’idéologie radicale violente, afin de stimuler l’ouverture d’esprit et le sens critique des participants. Ce dispositif se structure autour de cycles de dix séances, réparties sur une période de trois à cinq mois, pour des groupes restreints d’environ dix détenus.
 
@@ -3354,7 +3270,6 @@ Enfin, pour la période 2026-2027, un projet conjoint avec l’École des hautes
 Concernant les cibles, celles-ci sont ajustées, pour la période 2027-2029, au regard des résultats 2023-2025. La cible 2026 n’étant pas modifiable, celle-ci reste donc supérieure aux résultats attendus.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3391,7 +3306,6 @@ Concernant les cibles, celles-ci sont ajustées, pour la période 2027-2029, au 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p102-t236 pages=102 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -3421,7 +3335,6 @@ Concernant les cibles, celles-ci sont ajustées, pour la période 2027-2029, au 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 <!-- tableau id=p103-t152 pages=103 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -3457,7 +3370,6 @@ Concernant les cibles, celles-ci sont ajustées, pour la période 2027-2029, au 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3483,7 +3395,6 @@ En 2027, les crédits du hors titre 2 s’élèvent à 1 376,9 M€ en autorisat
 En 2027, les crédits de titre 2 s’élèvent à 3 653,9 M€ (y compris CAS pensions) en autorisations d’engagement (AE) et crédits de paiement (CP). Hors CAS pensions et hors mesures de transfert, les crédits de titre 2 du programme 107 s’élèvent à 2 390,01 M€. Cette hausse est liée notamment à la création de 580 emplois supplémentaires au profit du programme ainsi qu’à la poursuite de la mise en œuvre de la réforme de la filière de surveillance.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -3523,7 +3434,6 @@ Les transferts suivants sont inscrits au projet de loi de finances pour 2027 :
 -0,09 M€ en AE et en CP du HT2 du programme 107 vers le programme 310 dans le cadre du transfert de la gestion (formation et organisation des concours) des personnels techniques au secrétariat général du ministère de la Justice.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3566,7 +3476,6 @@ L’administration pénitentiaire bénéficie de 580 créations d’emplois au t
 -63 emplois liés à la mise en œuvre du protocole Incarville ; -35 emplois liés à la mise en œuvre d’un nouveau quartier de lutte contre la criminalité et le renforcement des greffes pénitentiaires ;
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 -20 emplois liés au comblement des postes vacants de surveillants ;
 
@@ -3610,7 +3519,6 @@ Toutes catégories confondues, 3 749 entrées sont prévues, dont 1 849 au titre
 Les services régionaux, qui regroupent les sièges des directions interrégionales (DISP), les établissements pénitentiaires et les services pénitentiaires d’insertion et de probation (SPIP), concentrent 574 des 580 ETP alloués pour 2027.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p108-t151 pages=108 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -3655,7 +3563,6 @@ Le nombre prévisionnel d’apprentis est fixé à 222 pour l’année scolaire 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t151 pages=109 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3714,7 +3621,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 (en millions d'euros)
 
@@ -3787,7 +3693,6 @@ La ligne « Autres variations des dépenses de personnel » s’élève à 16,27
 - d’une variation à la hausse des dépenses liées au versement transport employeur (+0,41 M€) ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 - de la hausse des dépenses liées aux astreintes (+0,30 M€) ;
 
@@ -3841,7 +3746,6 @@ Les mesures catégorielles budgétées pour 2027 intègrent :
 - la mise en œuvre de la réforme de la filière technique ministérielle, initiée en 2026, évaluée à +0,02 M€ ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 - l’extension en année pleine de la prime allouée aux agents affectés et intervenant dans un quartier de lutte contre la criminalité organisée (QLCO) élargie à 3 nouveaux sites (Réau, Aix-Luynes et Valence), évaluée à +0,82 M€.
 
@@ -3881,7 +3785,6 @@ L’administration pénitentiaire dispose toutefois de la surface utile brute (S
 7) Intègre une prévision de dépenses de travaux d’entretien lourd des services déconcentrés sur la brique immobilier propriétaire.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3923,7 +3826,6 @@ Le montant prévisionnel des AE qui restent à couvrir par des CP au 31 décembr
 - Les loyers du titre 5 dus au titre des contrats de partenariat (lot 1 à 3, lots A et B du NPI et la maison d’arrêt de Paris-La Santé) pour 563,4 M€ ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 - Les loyers du titre 3 dus au titre de l’engagement pluriannuel des baux pour les services pénitentiaires d’insertion et de probation et les directions interrégionales pour 60 M€ ainsi que les dépenses dévolues aux coûts de fonctionnement et de financement pour les établissements de partenariat public privé pour 80,3 M€ ;
 
@@ -3938,7 +3840,6 @@ Le montant prévisionnel des AE qui restent à couvrir par des CP au 31 décembr
 - Le solde de 2,2 M€ concerne des restes à payer sur des dépenses d’intervention portant essentiellement sur le financement des actions de réinsertion organisées avec les partenaires de l’administration pénitentiaire.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3981,7 +3882,6 @@ L’action 1 comprend donc les crédits nécessaires :
 - À la sécurisation des établissements pénitentiaires.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 Afin d’assurer sa mission, l’administration pénitentiaire dispose d’un parc immobilier dont le niveau de sécurité varie. Certains établissements présentent un degré de sécurité périmétrique allégé (les centres de semi-liberté, les structures d’accompagnement vers la sortie), d’autres bénéficient à l’inverse d’un niveau de sécurité périmétrique plus élevé, ou renforcé avec miradors et filins anti hélicoptère. En fonction de l’évaluation de la dangerosité des personnes détenues et de leur profil, l’administration pénitentiaire oriente les PPSMJ vers un établissement présentant une sécurité périmétrique et une prise en charge adaptée. Le garde des Sceaux, ministre de la Justice, a en outre annoncé en janvier 2025 un plan d’urgence immobilier reposant, entre autres, sur la construction de places supplémentaires de semi-liberté (QSL) et de quartiers courtes peines (QCP) afin de répondre rapidement aux enjeux de la densité carcérale avec des structures modulaires pouvant accueillir des détenus de bas de spectre.
 
@@ -4014,7 +3914,6 @@ La décision d’aménagement de peine relève quant à elle de l’autorité ju
 Le nombre total de personnes écrouées en aménagement de peine (semi-liberté, placement extérieur, placement sous surveillance électronique) a progressé de plus de 50 % en dix ans. Il s’élève à 20 304 au 1er juillet 2026. Le développement des aménagements de peine et des mesures alternatives à l’incarcération est une priorité de l’administration pénitentiaire, dans l’esprit des orientations définies par la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 La loi de programmation 2018-2022 et de réforme pour la justice du 23 mars 2019 a installé un véritable parcours de peine comportant systématiquement une fin de peine exécutée en dehors d’un établissement pénitentiaire par le biais d’un aménagement ou d’une libération sous contrainte.
 
@@ -4037,7 +3936,6 @@ Au 1er juillet 2026, 1 136 personnes bénéficient de cette mesure, en hausse de
 Le mode de rémunération des structures d’accueil repose majoritairement sur un prix de journée par personne placée. La rémunération versée par l’administration pénitentiaire à ses partenaires associatifs dépend de la nature de la prestation (notamment selon que le bénéficiaire soit hébergé ou non par l’association). Ce prix de journée, établi en 2007 et non réévalué depuis, a été revalorisé en 2023 de 10 € pour permettre aux partenaires associatifs la couverture des charges de leurs structures d’hébergement.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 Autre mesure phare de la lutte contre les violences intrafamiliales, le dispositif de contrôle judiciaire sous placement probatoire (CJPP) sera financé à hauteur de 4,6 M€ avec pour objectif d’apporter une réponse effective à l’éviction du conjoint violent dans le cadre d’un contrôle judiciaire ou d’une peine (sous la forme d’un placement à l’extérieur et, depuis 2025, d’un sursis probatoire). Ce dispositif a également vocation à monter progressivement en charge.
 
@@ -4070,7 +3968,6 @@ Les dépenses de sécurisation passive permettent de maintenir les établissemen
 Ces financements dédiés à la sécurisation des établissements pénitentiaires s’élèvent à 56 M€ en AE et 54 M€ en CP et concernent principalement :
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 - La poursuite du déploiement de dispositifs de détection et de neutralisation des communications illicites (DNCI) ainsi que la mise à jour des dispositifs déjà déployés pour brouiller la 5G par le prestataire ;
 
@@ -4115,7 +4012,6 @@ Les loyers imputés sur le titre 3 couvrent l’entretien et la maintenance, la 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 De plus, une provision pour demandes de travaux modificatifs (DTM) de 0,5 M€ est constituée, non imputée sur un PPP en particulier, ainsi qu’une provision pour le renouvellement du bail de l’immeuble « Fourier » occupé par le SPIP 75.
 
@@ -4142,7 +4038,6 @@ Le programme immobilier de construction de places (AE : 93 M€ et CP : 478,7 M�
 Il comporte diverses catégories d’établissements, dont un établissement orienté autour du travail et de la formation professionnelle (InSERRE Arras) et des structures d’accompagnement vers la sortie (SAS). Ces dernières, rattachées à des établissements existants, permettent l’exécution de courtes peines, traditionnellement effectuées en maison d’arrêt, au sein d’un environnement plus favorable à la préparation de la réinsertion. Les établissements sont implantés dans les territoires qui connaissent les taux de surpopulation les plus importants, à savoir principalement dans les grandes agglomérations.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 À date, 26 établissements du plan 15 000 ont été livrés (soit 7 684 places brutes créées et 5 711 places nettes une fois prises en compte des fermetures d’établissements). En 2025, le dispositif d’accroissement capacitaire (DAC) de Nîmes et le nouveau centre pénitentiaire (CP) de Baumettes 3 ont été livrés. Ils comptent respectivement 150 et 740 places.
 
@@ -4186,7 +4081,6 @@ Les crédits de paiement correspondant à la part des loyers relative aux coûts
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 #### ACTION (19,7 %)
 
@@ -4218,7 +4112,6 @@ Ces crédits permettent d’assurer l’hébergement et la restauration des pers
 Depuis 2023, ces dispositifs ont été renforcés par de nouveaux moyens alloués à l’amélioration des conditions de détention et de travail des détenus. Accompagnement des PPSMJ : Réinsertion professionnelle, accompagnement social, préparation à la sortie, prévention de la récidive
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 En collaboration avec des partenaires publics ou associatifs, l’administration pénitentiaire met en place des dispositifs d’insertion et d’accompagnement social à destination des PPSMJ en milieu fermé et en milieu ouvert. Il peut s’agir d’activités en matière de formation professionnelle, d’enseignement, d’éducation à la santé, de travail, d’accès à la culture ou au sport, d’accès aux droits et au logement ou encore d’élaboration de projets individuels.
 
@@ -4245,7 +4138,6 @@ Près de 20 000 personnes détenues travaillent chaque mois, selon deux modalit�
 - Le travail pour le compte d’un donneur d’ordre extérieur ayant implanté une activité en détention (30 % des personnes détenues qui travaillent) ou de l’ATIGIP, au sein d’un des 54 ateliers gérés en régie publique (7 % des personnes détenues qui travaillent). Les dépenses de rémunération sont assumées par les donneurs d’ordre et ne sont pas imputées sur le programme 107, à l’exception de certaines cotisations sociales prises en charge par l’État. En revanche, sont imputées sur le programme 107 les dépenses liées à des travaux immobiliers de remise aux normes des ateliers de travail (toiture, mises aux normes, etc.). Plus spécifiquement, les ateliers développés en régie par l’ATIGIP concourent à l’objectif d’accroître le volume du travail rémunéré au sein des établissements pénitentiaires et d’en améliorer la qualité. Grâce au service de l’emploi pénitentiaire (SEP), l’ATIGIP développe une activité industrielle s’inscrivant dans le cadre du compte de commerce 909. De 43 ateliers début 2019, le SEP est passé à 54 en septembre 2026. Au-delà du renforcement des domaines de compétence traditionnels du SEP (confection, métallerie, menuiserie, etc.), le développement est axé vers des métiers en tension, favorisant l’insertion professionnelle des personnes détenues après leur libération et correspondant aux appétences d’un public majoritairement jeune : le numérique, le service aux entreprises et le développement durable (économie circulaire, mobilité durable, etc.).
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 Depuis le 1er janvier 2015, la formation professionnelle des personnes détenues est financée et mise en œuvre par les régions.
 
@@ -4291,7 +4183,6 @@ Les dépenses de fonctionnement concernent principalement le milieu fermé, qui 
 ##### ÉTABLISSEMENTS EN GESTION DÉLÉGUÉE (144,6 M€ en AE et 601,7 M€ en CP)
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 Crédits de marchés : (118,6 M€ en AE et 575,7 M€ en CP) Les fonctions déléguées, dans le cadre de marchés publics « multi-techniques et multi-services », sont les fonctions d’intendance et de logistique telles que la restauration, l’hôtellerie, la cantine (possibilité offerte aux personnes détenues d’acheter des denrées, objets ou prestations de service sur la part disponible de leur compte nominatif), le transport (mise en place, entretien et renouvellement d’un parc de véhicules afin d’assurer des liaisons administratives et le transport des personnes détenues, hors extractions judiciaires), la maintenance, le nettoyage, l’accueil des familles ainsi que le travail en détention. En revanche, les missions de formation professionnelle, transférées pour partie aux régions, ont été exclues des marchés renouvelés depuis 2015. Plusieurs générations de contrats se sont succédées depuis 1989. Les marchés publics multi-services se sont progressivement développés depuis 2001.
 
@@ -4342,7 +4233,6 @@ Le marché B est un marché multi-services qui concerne 19 établissements en m�
 - Lot 4 : DISP de Lyon.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 Le marché C est un marché multi-services et multi-techniques qui concerne, pour ses lots 1 et 2, le CP de Saint-Denis et la restauration du CD du Port (La Réunion).
 
@@ -4387,7 +4277,6 @@ Le marché B est un marché multi-services qui concerne 13 établissements en m�
 Les marchés MGD-24A et MGD-24B ont démarré le 1er avril 2025.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 Le périmètre des prestations comporte, pour les titulaires des MGD-24, des engagements de réduction des consommations d’énergie et des obligations de renforcement de la sécurité des systèmes de sûreté.
 
@@ -4414,7 +4303,6 @@ Crédits hors marchés : 24 M€ en AE et CP Des crédits sont délégués annue
 Crédits d’ouvertures et d’accompagnement : 2 M€ en AE et en CP
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 Ils correspondent aux crédits nécessaires à la mise en service des futurs établissements et permettent d’acheter tous les primo-équipements non prévus au marché de construction. Pour l’année 2027, cela concerne en particulier les nouveaux QSL.
 
@@ -4445,7 +4333,6 @@ Elle finance également les dépenses dédiées aux personnels (uniformes, frais
 Les dépenses de santé concernant les personnes détenues en Nouvelle-Calédonie, en Polynésie Française et à Mayotte demeurent à la charge de l’administration pénitentiaire contrairement au traitement de ces dépenses en métropole reprises par la Sécurité sociale depuis 2018.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 ##### PRÉVENTION DE LA RÉCIDIVE ET RÉINSERTION DES PERSONNES PLACÉES SOUS MAIN DE JUSTICE (106,8 M€ en AE et en CP)
 
@@ -4464,7 +4351,6 @@ Dans ce cadre normatif renouvelé, la promotion du travail pénitentiaire et la 
 Insertion professionnelle des personnes détenues : 20,5 M€ en AE et en CP Depuis la décentralisation de la formation professionnelle, cette compétence a été reprise par les régions (loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale). La construction et la mise au norme des plateaux techniques de formation en détention demeurent à la charge du programme 107. Une convention nationale, signée entre le ministère de la Justice et Régions de France le 25 mars 2022, fixe un cadre opérationnel pour l’élaboration et la mise en œuvre de cette politique publique, afin de proposer des formations adaptées aux publics pénitentiaires. Cette convention est en cours de renouvellement, et devrait être signée par les différentes parties prenantes avant la fin de l’année 2026.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 La convention fixe notamment les orientations suivantes :
 
@@ -4495,7 +4381,6 @@ Enfin, un ensemble de chantiers, sur le champ de l’insertion professionnelle s
 Enseignement : 1,4 M€ en AE et en CP
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 La rémunération des enseignants relève du ministère de l’Éducation nationale. Les dépenses assurées par l’administration pénitentiaire recouvrent essentiellement l’achat de matériels pédagogiques pour les établissements en gestion déléguée et en gestion publique.
 
@@ -4522,7 +4407,6 @@ Le taux de PSRS a augmenté au cours de la dernière décennie, passant de 10 % 
 Subventions aux associations – Politiques d’insertion en faveur des personnes placées sous main de justice : 6 M€ en AE et en CP
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 Ce poste de dépenses finance les activités culturelles et sportives des personnes détenues dans les établissements en gestion publique et en gestion déléguée organisées avec les partenaires associatifs. Ces subventions permettent de nouer des partenariats avec de nombreuses associations, favorisant par exemple le maintien des liens familiaux, le développement des activités sportives et les actions à but culturel.
 
@@ -4566,7 +4450,6 @@ Les crédits retracés au sein de l’action 4 permettent de financer deux types
 Les dépenses de l’administration centrale : 42,5 M€ en AE et en CP
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits dévolus à l’administration centrale permettent de financer, outre son fonctionnement courant, le transfèrement des personnes détenues à l’étranger, le paiement des frais de contentieux de l’administration pénitentiaire ainsi que le développement du SNRP.
 
@@ -4619,14 +4502,12 @@ Les crédits alloués aux 103 SPIP sont dévolus aux dépenses d’entretien des
 ##### ECOLE NATIONALE D’ADMINISTRATION PÉNITENTIAIRE (ENAP) : 34,5 M€ en AE et en CP
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 L’ENAP assure la formation initiale de l’ensemble des personnels pénitentiaires et organise des actions de formation continue à leur profit.
 
 L’établissement, opérateur de l’État, reçoit une subvention pour charges de service public (SCSP) afin de couvrir ses dépenses de fonctionnement et de personnel. Cette dernière tient compte du plan de charge de l’École programmé en 2027 et de la situation de trésorerie de l’École.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4671,7 +4552,6 @@ L’établissement, opérateur de l’État, reçoit une subvention pour charges
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -4708,7 +4588,6 @@ Par ailleurs, les travaux de réalisation de la phase 3 du projet d’extension 
 - Le plateau technique permettant la formation aux pratiques opérationnelles. La durée des travaux est de deux ans avec une livraison prévue fin 2027 / début 2028.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t151 pages=139 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4750,7 +4629,6 @@ Par ailleurs, les travaux de réalisation de la phase 3 du projet d’extension 
 # PROGRAMME 182 : Protection judiciaire de la jeunesse
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4777,7 +4655,6 @@ Le développement de l’emprise de la criminalité organisée sur la jeunesse l
 La montée de la radicalisation des mineurs, dont la part dans les mises en examen pour association de malfaiteurs terroristes (AMT) est passée de 1 % en 2022 à 21 % en 2024 (tendance confirmée en 2025) implique de mieux repérer les mineurs radicalisés, et structurer les parcours de prise en charge. La création d’une unité d’appui mobile et de soutien à compétence nationale dans le cadre du Plan d’action contre le terrorisme 2026 répond à la nécessité d’améliorer l’évaluation des situations de radicalisation violente des mineurs déférés devant le Parquet national antiterroriste - juge d’instruction antiterroriste (PNAT - IAT).
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 ##### 3. Affirmer la place de la PJJ dans la coordination de la justice des mineurs et notamment en protection de l’enfance
 
@@ -4802,7 +4679,6 @@ La transformation, au 1er septembre 2026, des centres éducatifs fermés (CEF) d
 L’enjeu principal pour 2027 est d’achever la transformation des CEF du SAH en UJPE, ces structures disposant d’un délai fixé au 31 décembre 2027 pour finaliser leur évolution. Afin de soutenir cette transition, la DPJJ a instauré un dialogue régulier, structuré et exigeant avec les acteurs du SAH.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 - Garantir l’insertion scolaire et professionnelles des jeunes suivis La réinsertion des mineurs suivis est une mission prioritaire et un des leviers essentiels de sortie de la délinquance. Un plan d’action national dédié à l’insertion a été formalisé en 2022 pour renforcer les dispositifs existants. Une réactualisation de ce plan vise à consolider cette dynamique et à adapter les orientations aux besoins émergents des publics accompagnés, dans un contexte marqué par le déploiement des UJPE et par la transformation managériale au sein de l’institution.
 
@@ -4825,7 +4701,6 @@ La DPJJ s’appuie sur des dispositifs d’insertion propres et sur des partenar
 ##### INDICATEUR 2.1 : Taux d'occupation et de prescription des établissements
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4846,7 +4721,6 @@ S’agissant de l’insertion scolaire et professionnelle des jeunes confiés, l
 Enfin, l’allongement des durées de placement (indicateur 1.3) est significatif d’une prise en charge plus qualitative, participant à la consolidation du projet éducatif et du parcours du jeune. Elle permet le développement de la relation éducative, la construction de son projet d’insertion, et la préparation de sa sortie, en lien avec son milieu familial et l’ensemble des acteurs. Ainsi, en termes pratique, une hausse de la part des placements terminés de 3 mois et plus est souhaitée.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4888,7 +4762,6 @@ S’agissant du sous-indicateur 2, le délai moyen de prise en charge des invest
 L’allongement du délai constaté en 2025 n’est pas reproduit sur le premier semestre 2026 pour les MJIE (21,2 jours).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 #### INDICATEUR
 
@@ -4938,7 +4811,6 @@ La cible 2027 est fixée à 78 %, compte tenu du report de la mise en service co
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -4983,7 +4855,6 @@ Mode de calcul : ratio entre le nombre moyen de mineurs en détention provisoire
 Source des données : statistique des établissements des personnes écrouées en France. GENESIS / Traitement : DAP-SDSE.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5023,7 +4894,6 @@ Précisions méthodologiques
 Précisions méthodologiques
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul : croisement des journées de présence et d’absence avec les journées permises par les capacités opérationnelles des établissements (les fugues de 14 jours et moins, les absences de 7 jours et moins pour hospitalisation, interruption, permission, droit de visite et d’hébergement et les absences de 5 jours et moins pour garde à vue ou incarcération sont prises en compte).
 
@@ -5038,7 +4908,6 @@ Au premier trimestre 2026, le taux d’occupation affiche une hausse de 3 points
 Le périmètre de calcul de cet indicateur est également amené à évoluer avec la transformation des CEF et des UEHC en UJPE au 1er septembre 2026 : les taux en UEHC et en CEF public deviendront des taux en UJPE et les taux de placement en CEF ne concerneront que les établissements du SAH.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -5075,7 +4944,6 @@ Le périmètre de calcul de cet indicateur est également amené à évoluer ave
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p152-t236 pages=152 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -5105,7 +4973,6 @@ Le périmètre de calcul de cet indicateur est également amené à évoluer ave
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 <!-- tableau id=p153-t152 pages=153 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -5141,7 +5008,6 @@ Le périmètre de calcul de cet indicateur est également amené à évoluer ave
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -5178,7 +5044,6 @@ Le coût des structures de placement présenté ici n’intègre pas les dépens
 Pour 2027, les CER et les unités judiciaires à priorité éducative (UJPE) comptent 89 structures au sein du secteur public. La répartition par nature de dépenses du HT2 peut varier d’une année à l’autre en fonction de dépenses ponctuelles comme l’achat de véhicules, de matériels informatiques ou des travaux d’entretien courant dont les montants sont par nature irréguliers voire imprévisibles (dégradations conjoncturelles).
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 ##### Unités Judiciaires à Priorité Éducative (UJPE)
 
@@ -5193,7 +5058,6 @@ Les données présentées ci-après sont en M€.
 Un centre éducatif renforcé type est composé de 11 ETP, dont 1 RUE, 1 SA et 9 éducateurs, affectés à chacun des 3 CER. Pour 2027, les dépenses du titre 2 des CER sont estimées à 2,9 M€, soit 88 % du coût budgétaire total, correspondant à 44 ETPT. » Les dépenses hors titre 2 s’élèvent à 0,4 M€, dont 0,1 M€ au titre des dépenses éducatives. Un CER coûte donc en moyenne annuelle 0,7 M€ en T2 et 0,1 M€ en HT2, soit 1 M€. Les données présentées ci-après sont en M€.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 ##### PRIX D’UNE PLACE PAR JOUR ET PAR TYPE DE STRUCTURE DU SECTEUR PUBLIC
 
@@ -5209,7 +5073,6 @@ Le coût prévisionnel pour 2027 d’une place par jour et par type de structure
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5252,7 +5115,6 @@ HYPOTHÈSE DE SORTIES : Toutes catégories confondues, 1 743 sorties sont prévu
 HYPOTHÈSE D’ENTRÉES : Toutes catégories confondues, 1 793 entrées sont prévues. Parmi celles-ci, on compte 467 primo recrutements, dont 190 arrivées en 2027 issues de concours réalisés dès 2026 et 277 arrivées en 2027 issues de concours réalisés en 2027.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5305,7 +5167,6 @@ Les effectifs régionaux recouvrent les effectifs des sièges des neuf direction
 Le nombre d’apprentis est fixé à 110 pour l’année scolaire 2026-2027, les dépenses prévisionnelles T2 et HT2 sont maintenues aux niveaux de 2026.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 159 -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -5363,7 +5224,6 @@ Méthode de calcul du ratio : Les ETP dédiés à la gestion des ressources huma
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de 7,10 M€ au titre du versement de l’allocation de retour à l’emploi (ARE) pour 580 bénéficiaires.
 
@@ -5417,7 +5277,6 @@ La ligne « Autres » de la rubrique « Rebasage des dépenses au profil atypiqu
 - la rémunération des apprentis (+1,96 M€) ;
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 - la prévision des rappels d’acomptes de 2026 payés en 2027 (+0,34 M€) ;
 
@@ -5472,7 +5331,6 @@ Les coûts moyens sont issus des restitutions de l’infocentre INDIA-Rému de 2
 Dans le cadre de la mise en place de la filière technique du ministère de la justice, pilotée par le secrétariat général et initiée en 2026, des revalorisations indemnitaires et indiciaires sont prévues à ce titre.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
@@ -5504,7 +5362,6 @@ L’action sociale de la mission « Justice » est entièrement financée par le
 Le parc immobilier de la DPJJ est un outil essentiel pour la mise en œuvre des actions éducatives auprès des mineurs pris en charge. Il constitue le cadre de vie quotidien d’une partie d’entre eux et revêt un caractère structurant. Son état général a un impact significatif sur la qualité de l’action éducative et sur les conditions de travail des agents.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
 Compte tenu du public accueilli, du caractère contraignant des séjours et d’une faible appropriation des lieux, ce parc immobilier est exposé à de nombreuses dégradations, qui imposent d’importantes et fréquentes dépenses d’entretien.
 
@@ -5523,7 +5380,6 @@ La DPJJ veille à ce que les objectifs de transition écologique soient pleineme
 Enfin, les conditions de santé et de sécurité au travail restent une préoccupation majeure. Les directions interrégionales assurent une surveillance constante de l’état bâtimentaire de leurs locaux, notamment des ERP, veillent à la mise à jour des contrôles obligatoires (amiante, radon, qualité de l’air) et à effectuer les travaux qui s’imposent.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -5567,7 +5423,6 @@ L’évaluation des engagements non couverts par des paiements au 31 décembre 2
 - 7,8 M€ par des CP 2028 ;
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 - 5,2 M€ par des CP 2029 ;
 
@@ -5622,7 +5477,6 @@ Au-delà de 2029, il restera 27,5 M€ de restes à payer répartis comme suit :
 - 12,2 M€ pour couvrir les engagements pluriannuels liés aux baux (dépenses de l’occupant).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5672,7 +5526,6 @@ Il s’agit de dépenses de fonctionnement (titre 3), estimées à 31,4 M€ en 
 - Les frais de déplacements et de véhicules, représentent 4,7 M€ en AE et 5,1 M€ en CP. Ils recouvrent l’ensemble des frais liés aux déplacements des éducateurs et des jeunes, à l’exclusion des frais liés à la formation des agents et des frais d’achat de véhicules (hébergement, restauration, carburants, contrôle technique, péages et assurance) ;
 
 <!-- p. 167 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 167 -->
 
 - Les dépenses informatiques représentent 1 M€ en AE et 2,2 M€ en CP, et couvrent uniquement les frais liés aux abonnements téléphonie et internet des structures éducatives ;
 
@@ -5709,7 +5562,6 @@ Les dépenses rattachées à l’exercice sont présentées ci-après selon deux
 - Par jeune pour les services d’investigation.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLF – PAP – Budget général / Budget annexe -->
 
 Le volume programmé correspond au financement des établissements et services suivants en 2027 :
 
@@ -5748,7 +5600,6 @@ En fonction des types de prise en charge et de la nature des établissements, la
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 169 -->
 
 ##### CRÉDITS IMMOBILIERS - DÉPENSES DE L’OCCUPANT : 38,7 M€ EN AE ET 35,9 M€ EN CP
 
@@ -5773,7 +5624,6 @@ Ces crédits financent les opérations immobilières des bâtiments éducatifs, 
 Les opérations de la DPJJ concernent ainsi, en majorité, des travaux de maintenance lourde et de restructuration, visant à la mise à niveau du patrimoine, y compris au regard des objectifs de transition énergétique. Concernant les réhabilitations de bâtiments existants les plus importantes, on peut mentionner les opérations des UJPE de Châtillon-sur-Seine, de Nîmes, de Nogent-sur-Marne et de Rennes, ainsi que des sites de la Fontaine-au-Roi à Paris et des Chutes-Lavie à Marseille. Par ailleurs, la mise à niveau du patrimoine et l’adaptation aux évolutions des normes éducatives se traduit également par des constructions neuves, parmi lesquelles les constructions des UJPE de Liancourt et de Lure.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (13,8 %)
 
@@ -5820,7 +5670,6 @@ Les dépenses d’intervention imputées sur cette brique concernent essentielle
 Ces crédits de titre 3 financent les dépenses liées aux locaux des directions interrégionales et des directions territoriales, hors investissement (titre 5).
 
 <!-- p. 171 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 171 -->
 
 Il s’agit majoritairement des dépenses de nettoyage et le gardiennage évaluées à 5,7 M€ en AE et 2,1 M€ en CP. Les autorisations d’engagement prennent en compte le renouvellement de marchés pour 3 ans.
 
@@ -5865,7 +5714,6 @@ Ces crédits de titre 5 financent les opérations immobilières portant sur les 
 Ces crédits concernent le financement des dépenses relatives à la formation initiale et continue. Il s’agit quasi exclusivement de dépenses de titre 3, à hauteur de 10,8 M€ en AE et 10,5 M€ en CP. Cela recouvre :
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLF – PAP – Budget général / Budget annexe -->
 
 - Les frais de fonctionnement de l’ENPJJ et des pôles territoriaux de formation (PTF) : 1,3 M€ en AE et 1,7 M€ en CP ;
 
@@ -5898,7 +5746,6 @@ Ces crédits de titre 5 permettent de financer des travaux concernant le bâtime
 # PROGRAMME 101 : Accès au droit et à la justice
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5921,7 +5768,6 @@ La hausse tendancielle des prises en charges au titre de l’aide juridictionnel
 La politique publique de l’accès au droit repose sur le principe de la coopération entre les partenaires locaux, à travers les 101 conseils départementaux de l’accès au droit (CDAD) et les 4 conseils de l’accès au droit (CAD). En tant que groupements d’intérêt public (GIP), les CDAD et CAD ont pour mission de piloter l’accès au droit au niveau local. À ce titre, ils financent et organisent des permanences gratuites d’accès au droit qui sont assurées par le personnel permanent du CDAD/CAD, les professionnels du droit, les agents des collectivités territoriales ou encore des associations.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 175 -->
 
 Le budget de l’accès au droit s’élève en 2027 à 14 M€, dont un montant prévisionnel de 2,2 M€ pour la part contributive du ministère de la justice au fonds national France services.
 
@@ -5940,7 +5786,6 @@ La politique de soutien à la parentalité, menée conjointement par le ministè
 La mise en œuvre de cette politique repose sur un réseau d’environ 310 associations et services offrant des prestations en matière de médiation familiale ou gérant un espace de rencontre. L’objectif de ce réseau est, s’agissant de la médiation familiale, de favoriser un règlement apaisé des conflits familiaux et, s’agissant des espaces de rencontre, la préservation des liens entre un enfant et son ou ses parent(s) dans des situations où ces derniers ne peuvent l’accueillir à leur domicile.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Enfin, une subvention de 36,4 M€ est budgétée pour assurer l’équilibre financier du fonds de financement des dossiers impécunieux (FFDI).
 
@@ -5965,7 +5810,6 @@ La mise en œuvre de cette politique repose sur un réseau d’environ 310 assoc
 ##### INDICATEUR 3.1 : Taux de prise en charge des victimes d'infractions pénales
 
 <!-- p. 177 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 177 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5999,7 +5843,6 @@ Ministère de la Justice, secrétariat général, service de la statistique, des
 Mode de calcul :
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLF – PAP – Budget général / Budget annexe -->
 
 Sous-indicateur 1.1.1 : moyenne des délais de traitement constatés sur l’ensemble des demandes d’aide juridictionnelle.
 
@@ -6042,7 +5885,6 @@ Rapport du nombre de demandes dématérialisées rapporté au nombre total de de
 Les actions menées par l’administration centrale et par les juridictions en termes de communication (affiches, tutoriel vidéo, informations au SAUJ, etc.), en termes d’accompagnement des justiciables (permanences numériques, écrivains publics, etc.) et en termes de conduite du changement auprès des avocats (communication, formation, développement d’un accès au SIAJ) permettent d’avoir une croissance progressive de la part des demandes dématérialisées.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 179 -->
 
 #### INDICATEUR
 
@@ -6082,7 +5924,6 @@ La couverture territoriale assurée par le réseau des point justice a atteint, 
 L’objectif est une augmentation annuelle progressive de cette part, parallèlement à la réduction des importantes disparités territoriales (notamment en zone rurale). À cette fin, les cours d’appel, en lien avec les caisses d’allocations familiales (principales financeuses des espaces de rencontre avec le ministère de la Justice), sont incitées, après une identification des besoins conduite avec les magistrats prescripteurs, à favoriser la création de nouvelles structures, prioritairement dans les territoires les moins pourvus en espaces de rencontre.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Garantir l'efficience du dispositif d'aide juridictionnelle
 
@@ -6137,7 +5978,6 @@ Précisions méthodologiques
 Source des données :
 
 <!-- p. 181 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 181 -->
 
 - Pour le montant des sommes mises en recouvrement l’année n : restitution INF-RNF-11 de l’application Chorus (montant des factures et annulations prises en charge TTC).
 
@@ -6174,7 +6014,6 @@ Pour mettre en œuvre la politique publique d’aide aux victimes, le ministère
 Ainsi, l’indicateur 3.1 mesure le rapport entre les victimes d’infractions pénales reçues par les associations d’aide aux victimes et le nombre total des victimes concernées par les affaires pour lesquelles une décision a été rendue dans une affaire pénale.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -6207,7 +6046,6 @@ Rapport du nombre de victimes reçues par les associations d’aide aux victimes
 Après observation d’une tendance haussière de long terme, la trajectoire de cibles prévoit une stabilisation à un taux de prise en charge 75 % en 2027, puis en 2028 et 2029. En effet, l’aide aux victimes est proposée aux personnes qui peuvent décider d’en bénéficier ou non, tandis que toutes les infractions ne nécessitent pas un accompagnement spécifique.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 183 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -6256,7 +6094,6 @@ Après observation d’une tendance haussière de long terme, la trajectoire de 
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p184-t236 pages=184 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -6301,7 +6138,6 @@ Après observation d’une tendance haussière de long terme, la trajectoire de 
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 185 -->
 
 <!-- tableau id=p185-t236 pages=185 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -6330,14 +6166,12 @@ Dans le cadre du projet de loi de finances 2027, deux leviers fiscaux supplémen
 ##### En premier lieu, le Gouvernement propose de pérenniser le droit de timbre en appel prévu à l’article 1635 bis P du code général des impôts, sous l’appellation de « contribution pour l’aide juridique en appel », d’un montant de
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLF – PAP – Budget général / Budget annexe -->
 
 225 €, en affectant son produit à l’UNCA au profit de l’aide juridictionnelle. Le rendement de cette taxe en 2027 est évalué à 17,2 M€ (22,9 M€ en année pleine), avec un plafond fixé au même niveau.
 
 En second lieu, le Gouvernement propose de généraliser et de simplifier l’expérimentation sur la contribution pour la justice économique (CJE) sous la forme d’un droit de timbre fiscal dématérialisé, forfaitaire et immédiat, étendu à l’ensemble des tribunaux de commerce et tribunaux des affaires économiques. Son montant est fixé à 100 euros pour les requêtes présidentielles et procédures simplifiées (telles que les injonctions de payer) et à 200 euros pour les assignations au fond et oppositions à ordonnances d’injonction de payer. Cette simplification sécurise immédiatement la recevabilité de la demande, et permet de dégager un rendement estimé à 25,9 M€ en 2027 (62,25 M€ en année pleine), avec un plafond fixé au même niveau. Ce produit sera intégralement affecté à l’UNCA au profit de l’aide juridictionnelle.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 187 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6368,7 +6202,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -6406,7 +6239,6 @@ Après l’introduction en loi de finances initiale pour 2026 d’une contributi
 Les ressources supplémentaires sont estimées à 43,1 M€ en 2027 (17,2 M€ pour la contribution en appel et 25,9 M€ pour la contribution pour la justice économique).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -6444,7 +6276,6 @@ Totaux 832 870 501 1 620 209 0 0
 Les CP 2027 sur engagements antérieurs à 2027 et les CP 2028 sur engagements nouveaux 2027 concernent essentiellement le dispositif de téléassistance grave danger (TGD) et, dans une moindre mesure, les dépenses de conduite du changement dans le domaine de l’aide juridictionnelle et le numéro d’appel téléphonique « 116 006 » ouvert aux victimes.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 191 -->
 
 ### Justification par action
 
@@ -6471,7 +6302,6 @@ Sauf exception prévue par la loi (par exemple les contentieux portés devant la
 Les admissions à l’aide juridictionnelle sont instruites par les bureaux d’aide juridictionnelle (BAJ) présents dans les tribunaux judiciaires (TJ), à la Cour de cassation, au Conseil d’État et à la CNDA. Les demandeurs de l’aide déposent leur dossier, au format papier ou par voie dématérialisée via le système d’information de l’aide juridictionnelle (SIAJ), au BAJ ou au service d’accueil unique du justiciable (SAUJ). Les BAJ examinent ces dossiers, notifient les décisions rendues et effectuent toutes les diligences nécessaires en cas de retrait de l’aide juridictionnelle (bénéficiaire revenu à meilleure fortune, aide accordée à la suite de déclarations inexactes ou au vu de pièces erronées). Dans le cadre du dispositif dit de l’aide juridictionnelle garantie, il n’y a pas de demande préalable et le contrôle de l’éligibilité s’effectue a posteriori lorsque l’avocat est désigné ou commis d’office par le bâtonnier ou par le président de juridiction et qu’il intervient dans une des matières énumérées à l’article 19-1 de la loi sur l’aide juridique. Les sommes revenant aux auxiliaires de justice sont réglées sur production d’une attestation de mission délivrée par le greffe, au moment où le juge rend sa décision. Le greffe s’assure par ailleurs de la bonne application des barèmes prévus par les textes et de l’achèvement de la mission. L’avocat du bénéficiaire de l’aide peut renoncer à sa rétribution et recouvrer contre la partie tenue aux dépens et non bénéficiaire de l’aide juridictionnelle l’indemnité que lui a allouée la juridiction, ou encore être rémunéré par le bénéficiaire de l’aide lorsque la décision de justice rendue à son profit lui a procuré des ressources telles que, si elles avaient existé au moment de la demande d’aide, cette aide n’aurait pas été accordée.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLF – PAP – Budget général / Budget annexe -->
 
 Le montant de la contribution de l’État à la rétribution des auxiliaires de justice est fixé par le décret n° 2020-1717 du 28 décembre 2020. Pour les avocats des justiciables, la contribution de l’État résulte du produit d’une unité de valeur par un coefficient (nombre d’unités de valeur) qui diffère selon la nature de la procédure. En cas d’aide partielle, la rétribution de l’avocat versée par l’État décroît avec les ressources du bénéficiaire de l’aide ; elle est complétée par des honoraires librement négociés entre l’avocat et le bénéficiaire de l’aide partielle. Pour les aides à l’intervention de l’avocat dans les autres cas prévus par la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique, la rétribution est fixée forfaitairement par le décret précité. Les sommes revenant aux experts et aux médiateurs sont fixées par ordonnance du magistrat taxateur (sous réserve d’un plafond dans le cas des médiateurs) au vu de la justification de l’exécution de leur mission. Les autres auxiliaires sont rétribués au forfait. L’article 19-1 de la loi n° 91-647 du 10 juillet 1991 permet de rétribuer les avocats intervenant au titre de l’aide juridictionnelle dans certaines procédures sans examen préalable des conditions d’éligibilité de leur client (mécanisme dit de l’AJ garantie). Un examen a posteriori permet de recouvrer auprès des bénéficiaires non éligibles les sommes versées à leur avocat. Cette procédure, mise en œuvre par le décret n° 2024-193 du 6 mars 2024, est entrée en vigueur le 1er janvier 2026, via un traitement de données automatisé et sécurisé par le système d’information de l’aide juridictionnelle (SIAJ). Un important travail de formation et d’accompagnement des agents est mené depuis 2026 afin d’assurer l’opérationnalité du recouvrement. La loi du 10 juillet 1991 a dévolu aux barreaux la gestion des fonds versés par l’État pour rétribuer les avocats. L’État attribue à chaque barreau une dotation annuelle correspondant à la participation de ses membres. Cette dotation est versée à la caisse des règlements pécuniaires des avocats (CARPA) qui est placée auprès du barreau et qui règle les rétributions dues aux avocats prêtant leur concours aux bénéficiaires de l’aide juridictionnelle. Ce versement est effectué via l’union nationale des CARPA (UNCA).
 
@@ -6500,7 +6330,6 @@ Les dépenses d’intervention portent sur : 1 – Les rétributions des avocats
 Total du nombre de personnes admises au bénéfice de l’aide juridictionnelle (y compris par la CNDA) et du nombre de mises en œuvre du dispositif d’aide juridictionnelle garantie :
 
 <!-- p. 193 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 193 -->
 
 La prévision de dépense sous-jacente à la budgétisation du PLF 2027 prend en compte :
 
@@ -6541,7 +6370,6 @@ La dépense prévisionnelle pour 2027 tient compte de la progression du nombre d
 Par ailleurs, au 1er janvier 2027 entreront en vigueur les dispositions incluses dans l’article 1er de la loi sur la justice criminelle et le respect des victimes, avec des effets progressifs sur les dépenses d’aide juridictionnelle. Celles-ci prévoient l’assistance d’un avocat lors du dépôt de plainte pour les victimes de violences intrafamiliales pris en charge au titre des autres interventions de l’avocat.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLF – PAP – Budget général / Budget annexe -->
 
 1.2.2 – Aides à l’intervention de l’avocat lors de procédures en présence du procureur de la République (5,2 M€) L’aide juridictionnelle prend en charge l’intervention de l’avocat auprès :
 
@@ -6570,7 +6398,6 @@ En vertu de l’article 67-2 de la loi n° 91-647 sur l’aide juridique, l’Un
 Les dépenses de fonctionnement concernent les prestations effectuées par l’Agence nationale des titres sécurisés (ANTS), ainsi que le financement de développements informatiques (2 M€) pour :
 
 <!-- p. 195 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 195 -->
 
 - Le système d’information de l’aide juridictionnelle (SIAJ), qui a été déployé à partir de septembre 2026 dans les juridictions administratives, lui permettant de couvrir la quasi-totalité du traitement des demandes d’AJ ;
 
@@ -6603,7 +6430,6 @@ Dans un contexte où les besoins en matière d’accès au droit se développent
 - Un numéro unique de l’accès au droit (NUAD -3039). Ce numéro, créé en 2021 par le ministère de la justice, facilite la mise en relation entre un usager et un point-justice situé à proximité de son domicile. Le nombre d’appels reçus par ce numéro a augmenté de 16 % (environ 381 000 appels du 1er janvier au 31 décembre 2025 contre 328 000 du 1er janvier au 31 décembre 2024).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 1. Le financement des conseils départementaux de l’accès au droit (11,2 M€)
 
@@ -6622,7 +6448,6 @@ Les MJD assurent une présence judiciaire de proximité et concourent à la pré
 Enfin, il est prévu de soutenir des associations spécialisées réalisant des actions d’envergure nationale qui excédent le champ de compétence local des CDAD/CAD, notamment en faveur des publics vulnérables ou fragilisés (jeunes, personnes incarcérées, personnes en situation de handicap, gens du voyage, étrangers, personnes en situation de précarité, etc.).
 
 <!-- p. 197 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 197 -->
 
 #### ACTION (7,0 %)
 
@@ -6653,7 +6478,6 @@ La prise en charge des victimes les plus vulnérables, comme les victimes mineur
 Les engagements du référentiel relatif à l’accueil et l’accompagnement des victimes en juridiction, publié en avril 2022, continueront ainsi d’être mis en place en lien étroit avec les bureaux d’aide aux victimes (BAV) présents dans chaque tribunal judiciaire. Un parcours spécifique a vocation à être systématiquement proposé aux victimes mineures afin de favoriser leur compréhension du processus judiciaire et leur prise en charge sur le plan psychologique. Le ministère de la Justice continue à cet égard de financer l’équipement des salles d’audition des unités d’accueil pédiatrique enfants en danger (UAPED), qui sont des unités d’accueil pluridisciplinaire dans les hôpitaux.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLF – PAP – Budget général / Budget annexe -->
 
 Par ailleurs, le suivi spécifique des victimes d’actes de terrorisme, survenus en France ou à l’étranger, se poursuivra. Enfin, le budget de l’action 03 continue de soutenir la mise en œuvre, au bénéfice des victimes d’infractions pénales, de la justice restaurative, qui consiste à leur offrir un espace de dialogue sécurisé et confidentiel avec les auteurs d’infractions pour résoudre leurs difficultés, en complément de la procédure judiciaire.
 
@@ -6688,7 +6512,6 @@ Au 1er janvier 2026, ce réseau était composé de 299 associations locales et 1
 ##### 1. La médiation familiale (6 M€)
 
 <!-- p. 199 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 199 -->
 
 Les articles 255 et 373-2-10 du code civil fondent l’intervention du juge en matière de médiation familiale. La convention d’objectifs et de gestion liant l’État et la Caisse nationale des allocations familiales (CNAF) pour la période 2013/2018 avait relevé le prix plafond d’un emploi de médiateur et la prestation de service de la CNAF qui finance 75 % du coût du médiateur. Ces financements reconduits pour la période 2018-2022, ont été également maintenus par la convention d’objectifs et de gestion signée le 10 juillet 2023 pour la période 2023-2027. Le nombre d’entretiens, séances et réunions de médiation familiale s’est élevé à environ 181 607 en 2025 et a progressé de 10 % entre 2021 et 2025.
 
@@ -6707,7 +6530,6 @@ Les crédits permettront en outre de poursuivre l’objectif de réduction des d
 En 2026, le montant du partenariat entre ces structures et le ministère de la Justice sera reconduit, afin de poursuivre des actions d’envergure nationale dans le cadre de l’animation des réseaux de praticiens et d’associations locales spécialisées dans le domaine du soutien à la parentalité.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (4,4 %)
 
@@ -6738,7 +6560,6 @@ Ainsi, depuis le 1er janvier 2025, le produit de la taxe instituée à l’artic
 # PROGRAMME 310 : Conduite et pilotage de la politique de la justice
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -6757,7 +6578,6 @@ Les crédits de fonctionnement, d’investissement et d’intervention (hors tit
 Les crédits consacrés à l’informatique ministérielle s’établissent à 312,4 M€ en AE et en CP en 2027, soit une évolution de 13,7 % en CP par rapport à la LFI 2026. Au sein de cette enveloppe, les moyens dédiés au « choc numérique » viennent accélérer la mise en œuvre des projets prioritaires, et permettre notamment le déploiement d’actions ciblées à effet rapide, en matière de couverture Wi-Fi, d’équipements des salles d’audience et d’évolution des applications métiers, afin de contribuer dès début 2027 à améliorer les conditions de travail des agents et la qualité du service rendu aux justiciables. La feuille de route opérationnelle, qui sera précisée en gestion de façon agile, intègrera les priorités du « choc numérique » et portera sur le renforcement du socle numérique et du développement applicatif. Elle visera notamment à accélérer le déploiement du « zéro papier pénal », à renforcer l’interopérabilité des applications pénales, grâce au moteur de recherche multi-sources (RMS) et à faire évoluer l’application de suivi des politiques pénales prioritaires (SISPOPP), notamment en matière de violences sexuelles et de violences faites aux mineurs. Le déploiement d’outils d’assistance au parquet, intégrant des fonctionnalités d’intelligence artificielle, contribuera à faciliter l’analyse des dossiers et la priorisation des affaires sensibles.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 203 -->
 
 L’intelligence artificielle constitue un axe majeur de cette transformation. Conformément aux orientations du rapport « L’IA au service de la justice » (2025), son déploiement sera accéléré sous le pilotage d’une direction de programme dédiée. Les développements engagés en 2026, notamment en matière de retranscription et d’analyse multilingue des écoutes téléphoniques, seront poursuivis, tandis que de nouveaux cas d’usage, tels que la recherche juridique augmentée et le traitement des contentieux de masse, seront explorés.
 
@@ -6784,7 +6604,6 @@ La politique de ressources humaines en 2027 soutient quant à elle les priorité
 ##### INDICATEUR 2.1 : Égalité professionnelle au sein du ministère de la Justice
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6819,7 +6638,6 @@ Pour l’ensemble du ministère de la Justice, l’indicateur baisse clairement,
 À plus long terme, elle sera portée par la capacité du ministère à investir dans des opérations lourdes permettant la mise aux normes thermiques des bâtiments et par une politique d’implantation visant à quitter les bâtiments énergivores et inadaptés aux usages.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 205 -->
 
 #### INDICATEUR
 
@@ -6875,7 +6693,6 @@ La justification de ces hausses apparaît multifactorielle :
 - Des évolutions programmatiques importantes de certains programmes immobiliers en cours (nouveau palais de justice de Lille) ;
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLF – PAP – Budget général / Budget annexe -->
 
 - Des aléas techniques en cours de chantier nécessitant des travaux complémentaires (île de la cité B2P1, Bayonne) ;
 
@@ -6926,7 +6743,6 @@ Source des données : Secrétariat général /service des finances, des achats e
 Les résultats enregistrés en 2025, avec 25,7 M€ de gains achats contre 11,4 M€ en 2024, traduisaient une mobilisation exceptionnelle des leviers de performance. Ce niveau, très supérieur aux tendances antérieures, résultait de facteurs conjoncturels : passation de marchés nouveaux à fort effet volume, opportunités ponctuelles de négociation et optimisation de segments à potentiel élevé mais non récurrent. Pour autant, cette performance ne constitue pas une trajectoire durable. À partir de 2026, plusieurs évolutions structurelles réduisent le potentiel de gains économiques :
 
 <!-- p. 207 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 207 -->
 
 - L’intégration obligatoire des considérations environnementales et sociales suite à la publication du schéma de promotion des achats publics socialement et écologiquement responsables (SPASER) de l’État 2025-2027, pour préparer l’entrée en vigueur en 2026 de l’article 35 de la loi « Climat et résilience » ainsi que le renforcement des exigences en matière d’achats responsables et de relations fournisseurs ;
 
@@ -6974,7 +6790,6 @@ Les valeurs 2027 ont été projetées sur la base des projets inscrits au PAP 20
 Les valeurs 2028 et 2029 ont été projetées sur la base des projets NED, PORTALIS 2 et PARCOURS et d’une sortie au PAP 2028 des projets ATIGIP360°, ASTREA, ECRIS-TCN, PPN AN, PPN OI et PPN, devant se finir en 2026-2027 dans leur périmètre actuellement suivi.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLF – PAP – Budget général / Budget annexe -->
 
 De nouvelles entrées de projets seront à prévoir pour le PAP 2028 et 2029, mais n’ont pas été prises en compte dans ces hypothèses dans l’attente de validation.
 
@@ -7000,7 +6815,6 @@ Source des données : Secrétariat général, direction du numérique (DNUM).
 En cohérence avec le panorama des grands projets informatiques de l’État (TOP50), les projets considérés dans le PAP 2027 sont : ATIGIP360, ASTREA, ECRIS-TCN, NED, PORTALIS 2, PPN « Audience numérique pénale », PPN « Ouverture interministérielle », PPN « socle », PARCOURS. Le projet PARCOURS y fait son entrée. Pour 2027, le taux d’écart budgétaire agrégé prend en compte la révision du périmètre des projets présentés dans le cadre du panorama TOP50 de la DINUM. Le projet ATIGIP360° présente toujours un écart budgétaire important entre le coût de référence et le coût actualisé, en raison des importants coûts d’assistance à maîtrise d’ouvrage qui avaient été intégrés dès 2025. Les derniers travaux de réalisation sont effectués en 2026 et seuls quelques paiements résiduels sont prévus en 2027. À l’inverse, le coût estimé du projet NED a été fortement réduit depuis la suspension du déploiement de son portail détenu en 2025. Le taux d’écart calendaire agrégé est également impacté par le retrait de deux années de maintien en condition opérationnel lors du calcul de la durée d’un projet présenté au panorama TOP50 de la DINUM. La variation du taux d’écart prend également en compte des modifications importantes de périmètre de certains projets ou des retards dans la finalisation des travaux. C’est notamment le cas pour ATIGIP360 comme précédemment indiqué. Les projets PPN AN, PPN OI et PPN « socle » connaissent également une augmentation de périmètre, notamment pour prendre en compte le déploiement auprès des cours d’appel, non prévus initialement.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 209 -->
 
 #### INDICATEUR transversal *
 
@@ -7054,7 +6868,6 @@ Source : SG/DNUM.
 La prévision 2027 est stable, du fait d’un changement du marché en charge de la maintenance en 2027, nécessitant un temps d’adaptation pour le nouveau prestataire. Les travaux de traitement de la dette technique, de mise en résilience, mais aussi la mise en place d’un processus de gestion de crises et de périodes strictes de gel des mises en production en 2026, permettront de réduire, à partir de 2029 et durablement, les durées moyennes d’indisponibilités.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLF – PAP – Budget général / Budget annexe -->
 
 ##### SATISFACTION DES UTILISATEURS SUR LEUR ENVIRONNEMENT DE TRAVAIL
 
@@ -7087,7 +6900,6 @@ Actuellement, seuls 12 sites restent à migrer sur le RIE 2. Ces sites étant pl
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 211 -->
 
 Précisions méthodologiques
 
@@ -7118,7 +6930,6 @@ Objectif : 15 points en 2027 Depuis 2023, le score concernant les écarts de pro
 ##### Sous-indicateur 5
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLF – PAP – Budget général / Budget annexe -->
 
 Objectif : 6 points en 2027
 
@@ -7131,7 +6942,6 @@ Objectif : 6 points en 2027
 Pour ce sous-indicateur, les résultats sont susceptibles de varier annuellement en raison de la taille de la cohorte. L’objectif du ministère de se rapprocher de la note maximale demeure un élément central. Cette ambition se traduit par le respect du dispositif des nominations équilibrés, qui vise à atteindre une parité sur les postes de directions. Les marges de manœuvres ministérielles dépendent cependant du vivier d’agents susceptibles d’occuper les typologies de postes retenues sur cet indicateur.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 213 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -7184,7 +6994,6 @@ Pour ce sous-indicateur, les résultats sont susceptibles de varier annuellement
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p214-t236 pages=214 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -7249,10 +7058,8 @@ Pour ce sous-indicateur, les résultats sont susceptibles de varier annuellement
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 215 -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p216-t236 pages=216 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -7268,7 +7075,6 @@ L’article 706-163 du code de procédure pénale, issu de la loi n° 2010-768 d
 Les ressources de la H2A sont composées à 99,2 % de cotisations versées par les commissaires aux comptes et les organismes tiers indépendants. Ces cotisations sont assises sur les sommes facturées aux sociétés dont ils certifient les comptes et/ou les informations en matière de durabilité et, le cas échéant, d’une cotisation supplémentaire si ces sociétés sont des entités d’intérêt public. La prévision de recettes 2027 repose sur une estimation de l’assiette des cotisations (stable par rapport à 2026).
 
 <!-- p. 217 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 217 -->
 
 ## Justification au premier euro
 
@@ -7298,7 +7104,6 @@ Hors CAS pensions, ils s’élèvent à 233,8 M€, soit une augmentation de pr�
 Les crédits de fonctionnement, d’investissement et d’intervention (crédits hors titre 2) du programme atteignent 599,87 M€ en AE et 529,08 M€ en CP.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -7356,7 +7161,6 @@ Les crédits de fonctionnement, d’investissement et d’intervention (crédits
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 219 -->
 
 LES TRANSFERTS EN TITRE 2
 
@@ -7385,7 +7189,6 @@ Le programme 310 contribue également :
 - au plan stratégique du CCED pour -0,35 M€ correspondant à -3 ETPT ;
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLF – PAP – Budget général / Budget annexe -->
 
 - à la mobilisation des fonds européens pour -0,18 M€ correspondant à -2 ETPT ;
 
@@ -7418,7 +7221,6 @@ Les transferts sortants prévus en 2026 hors titre 2 représentent 67,5 k€ en 
 - 1,7 k€ en AE et en CP à destination du programme relatif à la mise en place du centre de gestion financier (CGF) Justice Sud (Toulouse).
 
 <!-- p. 221 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 221 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -7461,7 +7263,6 @@ Le programme 310 bénéficie en 2027 de 50 créations d’emplois, afin d’inte
 Outre +51 ETP sur la catégorie 1037 des personnels d’encadrement, des mouvements marginaux se compensent sur les autres catégories au titre de la transformation des métiers et des missions, avec +5 ETP sur les magistrats et -6 ETP sur la catégorie 1041 - personnels C administratifs et techniques, concomitante aux besoins renforcés d’encadrement et d’expertise.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -7506,7 +7307,6 @@ La ligne « Opérateurs » indique le nombre d’emplois financés par le minist
 Dans le cadre de la mise en œuvre du choc numérique et de la réorganisation des fonctions numériques du ministère, un renforcement des effectifs de l’action 9 a été réalisé, par transferts depuis les autres programmes de la mission et au titre du schéma d’emplois du programme, conduisant à une hausse des effectifs de 182,5 ETPT, soit +27 %.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 223 -->
 
 <!-- tableau id=p223-t136 pages=223 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -7562,7 +7362,6 @@ La cible d’apprentis pour la rentrée 2027 a été maintenue à 111 apprentis 
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLF – PAP – Budget général / Budget annexe -->
 
 La ligne « Prestations sociales et allocations diverses » comprend notamment certaines prestations d’action sociale supportées par le programme pour l’ensemble de la mission « Justice » (allocation aux parents d’enfants handicapés – APEH – et séjours enfants), les remboursements transports, les allocations d’aide au retour à l’emploi (ARE) pour 0,5 M€, et le coût des volets « options » et prévoyance de la protection sociale complémentaire (PSC), obligatoire depuis le 1er octobre 2025.
 
@@ -7614,7 +7413,6 @@ Les montants inscrits dans la ligne « autres » de la rubrique « débasage de 
 Le glissement-vieillesse-technicité (GVT) positif, ou effet de carrière, est estimé à 1,98 %, ce qui représente une progression de la masse salariale de +1,44 M€ hCAS, soit 0,6 % de cette dernière. Le GVT négatif, ou effet de noria, est estimé à -1,37 M€, soit -0,6 % de la masse salariale hCAS pensions. Le GVT solde s’élève à +0,07 M€.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 225 -->
 
 Les montants inscrits dans la ligne « Autres » de la rubrique « rebasage de dépenses au profil atypique » portent principalement sur
 
@@ -7656,7 +7454,6 @@ Les montants inscrits dans la ligne « Autres » de la rubrique « Autres variat
 Ces données sont issues du rapport annuel de performance (RAP) 2025 et seront actualisées dans le cadre du RAP 2026.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p226-t151 pages=226 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -7691,7 +7488,6 @@ Ce nouveau périmètre intègre les dépenses relatives à la petite enfance et 
 L’action sociale à destination de l’ensemble des agents du ministère de la Justice est intégrée à l’action 10 « Politiques RH transverses ».
 
 <!-- p. 227 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 227 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -7733,7 +7529,6 @@ Une priorité est donnée au plan de sécurisation du site de Vendôme afin de m
 Enfin, les travaux de réfection complète de la toiture vont également se poursuivre sur le site Olympe de Gouge ainsi que les travaux d’étanchéité sur le site de Russy-Bémont pour protéger les archives.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 229 -->
 
 ### Dépenses pluriannuelles
 
@@ -7764,7 +7559,6 @@ Dans le PAP 2027 :
 - Débuté historiquement en 2019 avec le déploiement d’un lot 1 en 2021, le projet PARCOURS et son infocentre réintègrent le PAP 2027 à la suite du nouvel avis conforme article 3 DINUM du 29/08/2025. Ce périmètre comprend le déploiement du lot 2, l’ouverture au secteur associatif habilité (SAH), la mise en place d’interconnexions (Genesis, Cassiopée…) et court jusqu’à la finalisation de l’infocentre et du dernier produit en 2030.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLF – PAP – Budget général / Budget annexe -->
 
 Les projets ATIGIP360°, ASTREA, PPN « socle » et PPN OI sont en phase de finalisation, et n’affichent ainsi que des CP dans le PAP 2027.
 
@@ -7804,7 +7598,6 @@ Le système se compose de trois principales plateformes numériques :
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 231 -->
 
 <!-- tableau id=p231-t130 pages=231 -->
 - **Titre** : Évolution du coût et de la durée
@@ -7840,7 +7633,6 @@ Le programme ASTREA (application de stockage, de traitement et de restitution de
 Les missions d’ASTREA sont pour l’essentiel : l’enregistrement des condamnations pénales et de certaines décisions judiciaires, la gestion de ces données conformément aux règles légales, la délivrance des extraits de casier judiciaire des personnes physiques et des personnes morales et l’interconnexion avec les casiers judiciaires européens.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLF – PAP – Budget général / Budget annexe -->
 
 L’objectif est de permettre un accès centralisé et permanent (24h/24, 7j/7) aux différentes demandes d’extraits de casier judiciaire dématérialisés : les bulletins n° 1, n° 2 et n° 3. Cet objectif répond à la fois aux besoins des agents sur le terrain et des citoyens pour faciliter les échanges d’informations, limiter les ressaisies et réduire les délais de traitement.
 
@@ -7893,7 +7685,6 @@ Pour rappel, l’estimation de la répartition du coût complet du programme AST
 - Palier 3 : 33,31 millions d’euros (en cours depuis 2021).
 
 <!-- p. 233 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 233 -->
 
 En 2027, les réalisations sur ce projet porteront sur :
 
@@ -7938,7 +7729,6 @@ ECRIS (european criminal records information system) est un dispositif instauré
 Le projet ECRIS-TCN a pour bases légales le règlement UE 2019/816 du 17 avril 2019, la directive UE 2019/884 du 17 avril 2019, le règlement UE 2019/818 du 20 mai 2019, le règlement UE 2021/1151 du 07 juillet 2021 et le règlement UE 2021/1133 du 07 juillet 2021. Le projet a bénéficié de financements de la part de l’UE de 2023 à 2025 suite à l’appel à projet JCOO-2022 et JCOO-2024.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLF – PAP – Budget général / Budget annexe -->
 
 ECRIS-TCN est un dispositif complémentaire à ECRIS. Il permet d’améliorer les échanges d’information sur les ressortissants de pays tiers à l’Union européenne (third country nationals ou TCN), grâce à la création d’un index central européen et le recours à l’identification par empreintes digitales.
 
@@ -7997,7 +7787,6 @@ En 2027, les réalisations sur ce projet dépendront des priorités identifiées
 La durée a également été réajustée, le planning de mise en service d’ECRIS-TCN étant fixée par l’UE, qui a repoussé l’échéance à plusieurs reprises.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 235 -->
 
 ##### GAINS CONSTATABLES
 
@@ -8041,7 +7830,6 @@ Le déploiement du portail détenu, suspendu en mars 2025, reste en cours d’in
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLF – PAP – Budget général / Budget annexe -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -8093,7 +7881,6 @@ Les gains permis par le programme NED sont de plusieurs natures :
 - Amélioration du service rendu aux interlocuteurs du ministère de la Justice.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 237 -->
 
 ##### PARCOURS
 
@@ -8131,7 +7918,6 @@ Ce lot 2 s’adressera à plus de 2 800 personnels éducatifs supplémentaires (
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p238-t143 pages=238 -->
 - **Titre** : Évolution du coût et de la durée
@@ -8179,7 +7965,6 @@ Les gains attendus sont multiples, que ce soit en termes de temps pour les agent
 - Réduire les délais de prise en charge des jeunes par la transmission immédiate des décisions au service PJJ ;
 
 <!-- p. 239 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 239 -->
 
 - Réduire le nombre de saisies à réaliser à la création d’un suivi éducatif en détention ;
 
@@ -8219,7 +8004,6 @@ Débuté historiquement en 2014, puis rebasé en 2022 pour suivre les recommanda
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLF – PAP – Budget général / Budget annexe -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -8265,7 +8049,6 @@ Le programme Portalis va rendre possible le décommissionnement des 8 applicatif
 La réduction du nombre d’applicatifs permettra également de réduire la charge de formation des agents. Par ailleurs, dès lors que l’applicatif permettra de réaliser de manière dématérialisée tous les actes métiers nécessaires au traitement de bout en bout d’une procédure civile, un gain de temps pourra être constaté sur le traitement des dossiers (tâches de ressaisie, édition, reprographie, affranchissement, envoi, etc.), la préparation et l’envoi des statistiques, la maintenance des référentiels, l’archivage et la consommation de papier. Ce temps économisé pourra être réinvesti dans des tâches à plus forte valeur ajoutée et contribuer à la réduction des délais de Justice.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 241 -->
 
 ##### PPN AN
 
@@ -8305,7 +8088,6 @@ La maturité numérique des juridictions est reconnue et valorisée à travers l
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLF – PAP – Budget général / Budget annexe -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -8351,7 +8133,6 @@ Les offres relatives à ce projet ayant été déployées en 2025, une première
 Toutefois, on observe une rapide appropriation des outils par les agents et les partenaires, preuve de l’adéquation des outils aux besoins :
 
 <!-- p. 243 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 243 -->
 
 - Le nombre de signatures électroniques est en constante hausse. Plus de 6,2 millions de signatures électroniques ont été effectuées via le BPN, dont 71 % en 2025.
 
@@ -8389,7 +8170,6 @@ Ce projet a déjà commencé à livrer de premiers éléments concrets, notammen
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLF – PAP – Budget général / Budget annexe -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -8437,7 +8217,6 @@ Les offres relatives à ce projet ayant été majoritairement déployées en 202
 Des gains de temps dans le traitement des procédures sont déjà observés, de par l’automatisation des processus d’échanges entre les différents applicatifs de l’écosystème Justice. En limitant les ressaisies, ces automatisations génèrent des gains de temps et financiers et minimisent le risque d’erreur, notamment grâce à l’envoi de documents au format PDFA3, garants de la fiabilité des données saisies. À titre d’exemple, l’édition au format PDFA3 des demandes d’inscription au fichier des personnes recherchées a permis de diviser par trois le temps de traitement et de réduire considérablement les délais d’inscription ; l’adoption de cet outil par 100 % des juridictions témoigne de l’efficacité du nouveau dispositif. Sur le premier semestre 2026, plus de 80 % des inscriptions ont été effectuées via ce nouveau dispositif, soit 10 points de plus par rapport à 2025.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 245 -->
 
 La dématérialisation du minutier pénal a permis d’éviter des tâches chronophages aux greffes en leur évitant d’imprimer la décision, d’apposer manuscritement les mentions marginales et de photocopier pour transmission aux parties, administrations et partenaires impliqués dans l’exécution.
 
@@ -8469,7 +8248,6 @@ Au 31 juillet 2026, près de 10,3 millions de procédures numériques ont été 
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLF – PAP – Budget général / Budget annexe -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -8515,7 +8293,6 @@ Le programme a déjà pu concrétiser les gains livrés par le projet à date :
 - Arrivée de la procédure accélérée : la dématérialisation des processus permet de rendre la justice de manière plus efficace au bénéfice du justiciable (la transmission du dossier de procédure de manière immédiate et automatique à la clôture de la procédure, par les services enquêteurs, permettant à la justice d’initier la suite immédiatement, sans temps d’attente dans les armoires pour les procédures). La réception des procédures en numérique permet aux agents du greffe et les magistrats de gagner un temps considérable. À titre d’exemple, l’automatisation de la majeure partie du traitement des procédures de classement sans suites a permis un gain de plus de 4 minutes par procédure soit près de 150 000 heures en 2025 ;
 
 <!-- p. 247 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 247 -->
 
 - Accès en instantané et en simultané à la procédure : le stockage de la procédure dans une « armoire numérique » (SPS) permet un accès instantané à toutes les parties concourantes à la procédure. Les copies de procédures ne sont plus nécessaires, et les greffiers n’ont plus besoin de se déplacer pour partager la procédure en amont de l’audience et entre les phases parquet et siège notamment. L’économie en coût de papiers est estimée à 3 millions d’euros en 2025. Par ailleurs, les dossiers numériques n’étant plus archivés au format papier, l’économie en coût d’archivage pour les procédures réceptionnées en 2025 est estimée à plus de 10 millions d’euros ;
 
@@ -8538,7 +8315,6 @@ Ces différents gains sont objectivés sur la base d’une étude d’impact eff
 Le ministère de la justice a acquis, sous la forme d’un crédit-bail immobilier ayant débuté en avril 2015, un nouveau bâtiment baptisé « Olympe de Gouges » dans le pars du Millénaire (Paris 19e). Cette acquisition a permis la mise en œuvre du projet de regroupement des services centraux du ministère (secrétariat général, direction des services judiciaires, direction de l’administration pénitentiaire, direction de la protection judiciaire de la jeunesse) dans le parc du Millénaire, à partir de septembre 2015, et la relocalisation des directions normatives (direction des affaires civiles et du sceau, direction des affaires criminelles et des grâces) sur le site historique place Vendôme.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLF – PAP – Budget général / Budget annexe -->
 
 2029 et années suivante
 
@@ -8602,7 +8378,6 @@ Totaux 531 376 225 168 961 709 27 360 892 333 158 124
 Pour 2026, et au regard des prévisions d’exécution du programme, le solde des engagements non couverts par des paiements au 31 décembre 2026 est estimé à 366,4 M€ et est constitué par :
 
 <!-- p. 249 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 249 -->
 
 - les dépenses relatives à l’immobilier ministériel (46 %)
 
@@ -8615,7 +8390,6 @@ Pour 2026, et au regard des prévisions d’exécution du programme, le solde de
 - les dépenses de fonctionnement courant (2 %)
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -8654,7 +8428,6 @@ Les dépenses de fonctionnement de l’état-major regroupent les frais de repr�
 Les dépenses d’intervention correspondent aux subventions allouées par le ministre de la Justice à des associations pour des actions d’envergure nationale poursuivant un but d’intérêt général, en lien avec les politiques publiques portés par le ministère de la Justice.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 251 -->
 
 #### ACTION (4,6 %)
 
@@ -8701,7 +8474,6 @@ Les effectifs de l’action 2 représenteront, en 2027, 381,56 ETPT, tenant comp
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLF – PAP – Budget général / Budget annexe -->
 
 L’action 3 regroupe les fonctions d’inspection générale et d’évaluation, les missions transversales d’études et de statistiques, les activités européennes et internationales, ainsi que les actions menées sous l’égide et pour le compte du ministère dans le domaine de la recherche.
 
@@ -8740,7 +8512,6 @@ Ces dépenses d’intervention regroupent également :
 - La contribution du ministère au fond de soutien justice de l’Agence de référence de la coopération technique internationale française (Expertise France) ;
 
 <!-- p. 253 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 253 -->
 
 - Le reversement de fonds de concours européens reçus par le ministère de la Justice en sa qualité de coordinateur du projet intra-européen.
 
@@ -8781,7 +8552,6 @@ Les personnels rattachés à l’action 4 en 2027 représentent à 1 214,14 ETPT
 Les dépenses de fonctionnement hors immobilier regroupent principalement les frais généraux de l’administration centrale destinés au fonctionnement du personnel affecté en administration centrale et dans les directions interrégionales du secrétariat général (DIR-SG).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLF – PAP – Budget général / Budget annexe -->
 
 Ces dépenses sont également constituées des frais de déplacement et de représentation des agents de l’administration centrale et des délégations interrégionales, des moyens alloués à la documentation générale, au traitement et prévention des contentieux, à la communication et à l’organisation de grands évènements.
 
@@ -8812,7 +8582,6 @@ Enfin, la programmation prévoit la poursuite de la rénovation du patrimoine im
 Ces dépenses correspondent à l’achat de véhicules, mais également de mobilier immobilisable, dont le prix unitaire est supérieur à 10 000 €.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 255 -->
 
 ##### SUBVENTION POUR CHARGES D’INVESTISSEMENT
 
@@ -8855,7 +8624,6 @@ L’ANTENJ travaille depuis 2020 sur des actions stratégiques permettant d’at
 Les objectifs visés permettront de :
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLF – PAP – Budget général / Budget annexe -->
 
 - Faire évoluer la PNIJ afin qu’elle réponde pleinement aux besoins des magistrats et enquêteurs ;
 
@@ -8888,7 +8656,6 @@ Le programme 310 est également partie prenante sur l’action 5 dans un certain
 Dans ce cadre, il est prévu, en cours de gestion 2027, des transferts sortants qui visent à couvrir la participation du ministère à la coopération interministérielle dans le cadre du développement de certaines techniques d’enquêtes numériques.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 257 -->
 
 #### ACTION (43,5 %)
 
@@ -8921,7 +8688,6 @@ Après plusieurs semaines de préparation et de concertation avec les juridictio
 Ce « choc numérique » vise à renforcer les moyens de la Justice pour accélérer sa transformation numérique, dans le respect de la souveraineté des données. Le programme 310 « Conduite et pilotage de la politique de la justice » intègre ainsi une enveloppe de 40 millions d’euros en 2027. Ces crédits contribueront à la poursuite de la dématérialisation des procédures (zéro papier), à l’accélération du déploiement d’une l’intelligence artificielle souveraine et sécurisée et à la création de « Mon espace Justice » et au déploiement rapide de nouveaux outils numériques dans les juridictions. Ces investissements s’inscrivent dans une transformation profonde des méthodes de travail, pour saisir pleinement les opportunités offertes par l’intelligence artificielle dans les gestes métiers, et moderniser durablement l’action de la Justice. La feuille de route opérationnelle, incluant les dépenses liées au socle numérique et au développement applicatif, sera précisée en fonction des arbitrages et de la répartition des crédits alloués au « choc numérique ».
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLF – PAP – Budget général / Budget annexe -->
 
 ##### SOCLE NUMÉRIQUE
 
@@ -8956,7 +8722,6 @@ L’environnement numérique de travail évolue également, avec la mise en plac
 Le ministère prévoit de renforcer l’accès aux applications sensibles par un système de carte agent, permettant une sécurisation des accès.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 259 -->
 
 Enfin, le ministère continue ses efforts en matière de sobriété et souveraineté numérique, avec des actions de sensibilisation, la récupération du matériel non utilisé. Le recyclage du matériel fait l’objet, depuis plusieurs années, d’une attention particulière par le secrétariat général. Les « bonnes pratiques » de recyclage ou de réparation du matériel font l’objet d’un partage avec les prescripteurs locaux via l’intranet. Les mesures mises en place seront renforcées en 2027 en particulier avec une offre de PC reconditionnés.
 
@@ -8981,7 +8746,6 @@ En 2023-2026, le parc de copieurs en location a été renouvelé dans le cadre d
 La direction du numérique a intégré à son offre d’hébergement le Cloud PI, une solution cloud interministérielle portée par le ministère de l’Intérieur. Trois applications ont déjà migré vers cette infrastructure et bénéficient de ses avantages en matière de flexibilité et de résilience. En effet, le recours au cloud permet de limiter le risque de perte de données et de perte de temps pour les agents, car lorsque la reprise d’activité n’est pas assurée, elle peut s’avérer plus coûteuse et avec un impact environnemental plus important.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLF – PAP – Budget général / Budget annexe -->
 
 Afin de permettre le développement d’une solution d’IA générative pour les agents, des ressources de calcul avancées (GPU) certifiées SecNumCloud ont également été mis à disposition sur les infrastructures du ministère.
 
@@ -9024,7 +8788,6 @@ L’ensemble des travaux liés à la cybersécurité et à la protection des don
 - Sécurisation et optimisation des accès (carte agent).
 
 <!-- p. 261 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 261 -->
 
 ##### LES BRIQUES TRANSVERSES DE DÉMATÉRIALISATION
 
@@ -9049,7 +8812,6 @@ Enfin, les réflexions se poursuivent pour mutualiser les compétences (support,
 Les dépenses relatives au développement applicatif correspondent aux orientations stratégiques du plan de transformation numérique de la Justice n° 2 (2023-2027), et répondent aux objectifs fixés par le garde des Sceaux. Ces investissements, qui bénéficient d’une accélération inédite grâce aux crédits obtenus dans le cadre du « choc numérique », visent à moderniser la justice et à améliorer le service public rendu. Au-delà des premières mises en service à fort impact attendues dès le début de l’année 2027, des développements applicatifs sont prévus tout au long de l’année dans les grands domaines de la justice.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTICE CIVILE
 
@@ -9074,7 +8836,6 @@ Pour faciliter le travail des magistrats en améliorant encore l’interopérabi
 Dans le cadre du « choc numérique »; et afin de renforcer la lutte contre les violences sexuelles et les violences faites aux mineurs, l’application de suivi des politiques pénales prioritaires (SISPOPP) intègrera le suivi de la politique pénale prioritaire en matière de violences sexuelles, et une évolution visant à notifier les utilisateurs des dessaisissements de dossiers. À cela s’ajoute le déploiement d’outils d’assistance au parquet, s’appuyant sur l’IA, afin de faciliter l’analyse des dossiers et la mise en place d’une solution d’aide à la priorisation des affaires sensibles. D’autres évolutions sont prévues pour lutter contre la criminalité organisée, comme la poursuite du projet d’anonymisation des agents pénitentiaires sur les documents pénaux pour garantir la confidentialité de leurs données. Le déploiement de la procédure pénale numérique (PPN) s’accélère, avec son extension prévue dès 2027 aux volets criminel, instruction, traitement en temps réel, exécution et application des peines. L’objectif « zéro papier pénal » sera également renforcé par la numérisation massive des archives papier, grâce au recrutement de vacataires, le recours à l’IA, l’accélération du déploiement de la nouvelle solution de stockage sécurisée (SPS), la gestion simplifiée des pièces multimédias et la création d’un module « courrier Parquet ».
 
 <!-- p. 263 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 263 -->
 
 L’applicatif historique du casier judiciaire (NCVJv2) sera remplacé par ASTREA, dont les données seront fiabilisées par le recours à l’identification biométrique (AFIS). Des interfaces avec Cassiopée et GENESIS permettront d’enrichir ASTREA, avec les informations relatives aux condamnations pénales et à l’exécution des peines. Une exposition plus large des bulletins de casier judiciaire à destination d’administrations françaises et européennes (DGFiP, ANTAI, etc.) est envisagée, sous réserve des prérequis réglementaires. Le projet de mise en commun des casiers judiciaires des ressortissants européens (ECRIS-TCN) reste programmé pour 2027, sous réserve des éventuels ajustements liés au calendrier européen. Enfin, la trajectoire de modernisation de l’applicatif de gestion des dossiers pénaux des contraventions (MINOS) sera précisée dès 2027, compte tenu du plan de remédiation de son obsolescence.
 
@@ -9093,7 +8854,6 @@ Concernant l’applicatif de gestion des mineurs, PARCOURS, le déploiement du l
 Afin de répondre aux besoins concrets des utilisateurs, l’Incubateur de la Justice accompagne des intrapreneurs issus du terrain pour expérimenter et développer rapidement des services numériques à fort impact ou permet de créer directement ces services via sa Fabrique numérique interne. En 2027, trois start-ups seront pérennisées (JAFER, Mistral, seLEXpert).
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLF – PAP – Budget général / Budget annexe -->
 
 Conformément au rapport « L’IA au service de la justice » (2025) et dans le cadre du « choc numérique », l’usage de l’IA s’accélère, piloté par une direction de programme dédiée. Pour améliorer les conditions de travail des agents et de la qualité du service rendu aux usagers, dès 2027, sont prévus :
 
@@ -9114,7 +8874,6 @@ Pour relever tous ces enjeux numériques, la direction du numérique renforce se
 Cette évolution se traduira par une baisse des dépenses liées aux marchés de développement applicatif, aux prestations d’intégration et de paramétrage, aux missions d’architecture et d’urbanisation du SI, ainsi qu’aux prestations d’exploitation, de supervision et de maintien en conditions opérationnelles. Elle limitera également le recours aux prestataires en cybersécurité, aux tests et recettes externalisés, à l’accompagnement pour améliorer les interfaces utilisateur (UI) et l’expérience utilisateur (UX), et aux missions de pilotage de projets numériques. En consolidant ces expertises en interne, le ministère renforcera ses capacités d’assurer directement la conception, le pilotage, la sécurisation et la mise en œuvre des projets, ce qui générera des économies structurelles (2,5 M€ en 2027 et 7,5 M€ en 2028), tout en renforçant la maîtrise du système d’information et la continuité des services.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 265 -->
 
 #### ACTION (8,8 %)
 
@@ -9157,7 +8916,6 @@ La politique d’action sociale, définie par le ministre de la Justice sur prop
 - Le financement des œuvres sociales ministérielles historiques, piloté par la fondation d’Aguesseau (reconnue d’utilité publique par décret du 9 juin 1954) ;
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLF – PAP – Budget général / Budget annexe -->
 
 - Le logement en assurant la réservation de solutions d’hébergement dans les zones géographiques tendues ;
 
@@ -9178,7 +8936,6 @@ Les politiques transverses intègrent également des enjeux fondamentaux liés �
 L’exercice 2027 se caractérise par un maintien de l’engagement du secrétariat général aux politiques RH en sécurisant les moyens consacrés à l’action sociale et à la qualité de vie et des conditions de travail (QVCT).
 
 <!-- p. 267 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 267 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9221,7 +8978,6 @@ L’exercice 2027 se caractérise par un maintien de l’engagement du secrétar
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p268-t151 pages=268 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -9240,7 +8996,6 @@ L’exercice 2027 se caractérise par un maintien de l’engagement du secrétar
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 269 -->
 
 ## Opérateurs
 
@@ -9277,7 +9032,6 @@ L’agence contribue à améliorer la saisie, la confiscation ainsi que la gesti
 - la gestion des biens dits « mal acquis », en application du XI de l’article 2 de la loi n° 2021-1031 du 4 août 2021.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLF – PAP – Budget général / Budget annexe -->
 
 - Veiller à l’indemnisation prioritaire des parties civiles sur les biens confisqués ou non-restitués à la personne condamnée (ainsi que sur les biens dévolus à l’État en application du dernier alinéa de l’article 41-4 du CPP) : article 706-164 du CPP.
 
@@ -9310,7 +9064,6 @@ Les perspectives 2027 de l’Agence sont les suivantes :
 - augmenter les saisies et confiscations notamment par le biais de l’assistance et de la formation mises en place par l’agence ;
 
 <!-- p. 271 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 271 -->
 
 - participer activement à la baisse des frais de justice par la dynamisation des scellés en lien étroit avec les juridictions ;
 
@@ -9357,7 +9110,6 @@ Les perspectives 2027 de l’Agence sont les suivantes :
 L’AGRASC voit ponctuellement ses dotations 2027 baisser de 1,73 M€, en comparaison à la LFI 2026, afin de ramener sa trésorerie à un niveau équivalent à un mois de fonctionnement au 31 décembre 2027.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9401,7 +9153,6 @@ Depuis sa création en 2001 et à fin 2025, l’Agence a livré 107 opérations 
 - 35 opérations judiciaires.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 273 -->
 
 En 2026, l’APIJ a livré le projet InSERRE d’Arras. Sont également prévues en septembre 2026 la livraison d’Entraigues pour le programme pénitentiaire et celle de Lille pour le programme judiciaire. Ces opérations ne sont pas comptabilisées dans les 107 opérations livrées à fin 2025.
 
@@ -9436,7 +9187,6 @@ Par ailleurs, un comité d’audit a été mis en place auprès de l’Agence re
 L’année 2027 sera marquée par la poursuite de la montée en puissance des programmes immobiliers confiés à l’APIJ et par la transformation de ses modalités de production et de pilotage.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLF – PAP – Budget général / Budget annexe -->
 
 Les seules opérations livrées en 2027 seront les quartiers de semi-liberté (QSL) inscrits dans le cadre des plans d’urgence.
 
@@ -9484,7 +9234,6 @@ L’APIJ voit ses dotations 2027 augmenter de 780 k€, en comparaison à la LFI
 (1) LFI et LFR le cas échéant
 
 <!-- p. 275 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 275 -->
 
 Le plafond d’emplois de l’APIJ reste stable en PLF 2027 à hauteur de 164 ETPT sous plafond et de 5 ETPT (apprentis) hors plafond.
 
@@ -9513,7 +9262,6 @@ Cette organisation nouvelle coïncide avec le changement de directrice. Nommée 
 Le GIP veille également à couvrir l’ensemble de ses charges annuelles de fonctionnement avec un budget resserré à 87 % des projections initiales, tout en assurant le développement de nouvelles actions. Le GIP s’inscrit progressivement et durablement dans une démarche de pérennisation de ses emplois. Cette continuité témoigne de sa capacité à maintenir son action dans un contexte budgétaire contraint, tout en contribuant aux objectifs de transformation, de cohésion et de modernisation de l’action publique.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Perspectives 2027
 
@@ -9560,7 +9308,6 @@ L’IRB voit ponctuellement ses dotations 2027 baisser de 127 k€ afin de ramen
 (1) LFI et LFR le cas échéant
 
 <!-- p. 277 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 277 -->
 
 Le plafond d’emplois de l’IRB reste stable à hauteur de 5 ETPT sous plafond.
 
@@ -9569,7 +9316,6 @@ Le plafond d’emplois de l’IRB reste stable à hauteur de 5 ETPT sous plafond
 # PROGRAMME 335 : Conseil supérieur de la magistrature
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -9598,7 +9344,6 @@ L’examen des saisines révèle la mauvaise connaissance du dispositif par les 
 Le Conseil reçoit chaque année un volume très important et en hausse de correspondances écrites ou électroniques de justiciables (1624 courriers et 4182 courriels reçus en 2025, et 826 courriers et 6575 courriels reçus au 1er juillet 2026), auxquelles une réponse personnalisée est apportée (en 2025, 614 courriers du secrétariat général). Cependant, toutes ces requêtes ne donnent plus lieu à un enregistrement au titre d’une plainte au sens des dispositions organiques, faute de remplir les conditions d’application du texte (demande ne concernant pas un magistrat judiciaire, contestation d’une décision de justice sans mise en cause du comportement du magistrat, courrier confus, demande d’intervention dans une procédure, de poursuites pénales ou de dommages et intérêts, contestation de la réponse apportée par le Conseil etc.). En pratique, environ 15 % des courriers reçus donnent lieu à l’enregistrement d’une plainte et à son examen par la commission ou le seul président. Ainsi, en 2025, 254 plaintes, qui regroupent plusieurs courriers/courriels d’un même justiciable, ont été enregistrées. Ce chiffre a baissé en 2025 par rapport à 2023 et 2024, le mode de traitement des contestations de la décision de justice sans mise en cause du comportement du magistrat ayant changé. En 2025, 391 décisions ont été rendues par les commissions d’admission des requêtes ou leurs présidents. L’examen des plaintes révèle la mauvaise connaissance du dispositif par les justiciables qui est à l’origine d’un taux élevé de rejet, du fait de l’irrecevabilité manifeste (303 décisions en 2025) ou du caractère infondé (87 décisions en 2025) des requêtes adressées au Conseil. La refonte du site internet du Conseil et du CERFA de saisine en 2025 a eu pour objectif une meilleure information du public. D’autres projets sont en cours d’élaboration (module de saisine en ligne) afin de limiter les erreurs d’orientation.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 281 -->
 
 ##### La loi organique dispose que la commission d’admission des requêtes se prononce dans un délai de huit mois à compter de la réception de la plainte. Actuellement, le délai de traitement des dossiers est en moyenne de 5 mois. Les avis et la déontologie
 
@@ -9615,7 +9360,6 @@ Afin de remplir l’ensemble de ses missions, le Conseil doit disposer d’une c
 Le Conseil conduit en outre une intense activité internationale. À ce titre, de juin 2024 à juin 2026, le Conseil, via l’une de ses membres, a assuré la présidence du réseau européen des Conseils de justice, pour un mandat de deux ans et a, du 3 au 5 juin 2026, organisé et accueilli l’assemblée générale annuelle de ce réseau. Le Conseil français préside également depuis novembre 2023 le Réseau francophone des Conseils de la magistrature judiciaire et s’est rendu en octobre 2025 à Marrakech pour le colloque et l’assemblée générale.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLF – PAP – Budget général / Budget annexe -->
 
 Il reçoit régulièrement de hautes autorités judiciaires étrangères et mandate des délégations auprès de ses homologues étrangers, dans une logique de coopération. Ces actions participent du rayonnement de l’autorité judiciaire française et procurent au Conseil de précieuses informations permettant de nourrir sa réflexion.
 
@@ -9628,7 +9372,6 @@ Le Conseil veille enfin à communiquer sur l’exercice de ses missions et donne
 ##### INDICATEUR 1.1 : Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- p. 283 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 283 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -9660,7 +9403,6 @@ Comme chaque année, l’activité du Conseil en matière de nomination reste pa
 ###### Pour la formation parquet :
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p284-t115 pages=284 -->
 |  | 2024 | 2025 | au 31/08/2026 |
@@ -9702,7 +9444,6 @@ Alors qu’ils étaient déjà très satisfaisants, les délais de traitement, i
 Le Conseil devra proposer au minimum la nomination de 2 postes de premiers présidents de cour d’appel, 6 postes de présidents de TJ avant la fin de l’année 2026, ainsi que 13 conseillers, 1 conseiller référendaire et 1 auditeur à la Cour de cassation.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 285 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -9731,7 +9472,6 @@ Le Conseil devra proposer au minimum la nomination de 2 postes de premiers prés
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p286-t236 pages=286 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -9774,7 +9514,6 @@ Le Conseil devra proposer au minimum la nomination de 2 postes de premiers prés
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -9808,7 +9547,6 @@ Le Conseil devra proposer au minimum la nomination de 2 postes de premiers prés
 Le repyramidage d’un emploi de greffier (cat B) vers la catégorie « personnel d’encadrement » est rendu nécessaire pour faire suite à la promotion, avec effet au 1er janvier 2026, d’un greffier dans le corps des cadre-greffiers. La transformation d’un poste de « C administratifs » en « personnel d’encadrement » permettra, quant à elle, de pérenniser un renfort afin de répondre aux besoins liés au projet de loi sur la justice criminelle, qui va impacter fortement l’activité, déjà soutenue, de la formation siège du CSM.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 289 -->
 
 <!-- tableau id=p289-t166 pages=289 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -9855,7 +9593,6 @@ Le repyramidage d’un emploi de greffier (cat B) vers la catégorie « personne
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p290-t151 pages=290 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -9913,7 +9650,6 @@ Le repyramidage d’un emploi de greffier (cat B) vers la catégorie « personne
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 291 -->
 
 Le montant inscrit dans la ligne « Autres » de la rubrique « Autres variations des dépenses de personnels » correspond à la prévision de dépenses de +0,04 M€ au titre de la réserve pour décharges d’activité des membres de la nouvelle mandature, laquelle prendra ses fonctions le 1er février 2027. Elle couvrira les demandes pouvant être présentées par les membres du Conseil sur le fondement de l’article 1 er du décret n° 95-735 du 10 mai 1995 relatif à la rémunération des membres du Conseil supérieur de la magistrature.
 
@@ -9934,7 +9670,6 @@ Le montant inscrit dans la ligne « Autres » de la rubrique « Autres variation
 L’action sociale de la mission « Justice » est entièrement financée par le programme 310 « Conduite et pilotage de la politique de la justice ».
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -9976,7 +9711,6 @@ Le montant des engagements juridiques en cours qui ne seront pas couverts par de
 Ces restes à payer se répartissent ainsi entre types de dépenses :
 
 <!-- p. 293 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 293 -->
 
 <!-- tableau id=p293-t127 pages=293 -->
 | Nature de dépense | En € | En % |
@@ -10010,7 +9744,6 @@ Dépenses d’activité : Le montant des restes à payer sur ces dépenses est e
 Ils correspondent aux soldes prévus sur les bons de commande suivants :
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLF – PAP – Budget général / Budget annexe -->
 
 - marché interministériel de location de machines à affranchir, mis en place pour la période 2024/2031 (209 € à répartir annuellement jusqu’à l’échéance du marché)
 
@@ -10039,7 +9772,6 @@ Les engagements nouveaux de l’année 2027, qui ne seront pas couverts par des 
 Ces restes à payer correspondent aux soldes estimés au 31 décembre 2027 sur les nouveaux engagements 2027 suivants :
 
 <!-- p. 295 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 295 -->
 
 - dépenses de structure (34 067 €) : reste à payer sur le marché de nettoyage des locaux, qui sera renouvelé en septembre 2027 pour une année ferme,
 
@@ -10050,7 +9782,6 @@ Ces restes à payer correspondent aux soldes estimés au 31 décembre 2027 sur l
 - dépenses de formation (2 300 €) : reste à payer su les engagements de formation en langue anglaise des membres pour la période septembre 2027/août 2028. Leur rythme d’apurement se présente comme suit :
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -10081,7 +9812,6 @@ Les dépenses du programme 335 sont présentées pour l’année 2027 à hauteur
 a/ Dépenses de structure (652 348 € en AE et 1 565 513 € en CP)
 
 <!-- p. 297 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 297 -->
 
 Dépenses majeures du programme, leur estimation pour l’année 2027 est globalement stable par rapport à l’estimation présentée dans le cadre de la loi de finances initiale 2026 (+3 % en AE et -0,4 % en CP).
 
@@ -10106,7 +9836,6 @@ Ont principalement été prévus le coût de renouvellement du marché de locati
 Les autres dépenses d’équipement ont été estimées à un niveau très stable par rapport à l’année 2026 (entretien des véhicules, assurance automobile…).
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLF – PAP – Budget général / Budget annexe -->
 
 d/ Dépenses informatiques (419 153 € en AE et 449 553 en CP) Ces estimations correspondent, à hauteur de 89 153 € en AE et CP, à la couverture de la reconduction annuelle du marché d’hébergement des sites et du logiciel-métiers du Conseil, de la prestation annuelle de tierce maintenance applicative, et des prévisions d’achat d’équipements (remplacement de postes de travail défectueux, remplacement de la flotte de postes de travail pour les membres de la nouvelle mandature). Le solde (330 000 € en AE et 360 400 € en CP) correspond aux besoins nécessaires à couvrir la poursuite de la refonte du logiciel-métier du Conseil. La finalisation des travaux en cours sur le module de traitement des nominations et des plaintes est prévue à hauteur de 280 000 € en AE et CP. Une mesure nouvelle, à savoir la création d’un module de dépôt des plaintes en ligne, sera par ailleurs lancée pour un montant estimé à 50 000 €.
 

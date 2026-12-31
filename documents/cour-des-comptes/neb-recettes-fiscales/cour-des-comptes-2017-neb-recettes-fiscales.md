@@ -32,7 +32,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Recettes fiscales de l’État
 
@@ -56,7 +55,6 @@ errata: []
 Source : direction du budget
 
 <!-- p. 3 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 3 -->
 
 ## Synthèse
 
@@ -77,7 +75,6 @@ Si cette recette avait été correctement enregistrée, les recettes fiscales de
 [^1]: 1 Les recettes fiscales nettes se calculent par différence entre les recettes fiscales brutes et les remboursements et dégrèvements. En 2017, le montant des recettes fiscales brutes a été de 408,2 Md€ et celui des remboursements et dégrèvements de 112,6 Md€.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 constante) qui s’est élevée à + 14,3 Md€ soit un taux de croissance de 5,0 %. Un tel taux de croissance n’avait pas été atteint depuis 2011, et auparavant, 2007 (1,9 % en 2016). L’élasticité des recettes fiscales, qui est le rapport entre leur taux de croissance et celui du PIB en valeur, s’établit, sur la base d’une hypothèse provisoire de croissance de 2,2 % du PIB en volume et de 2,8 % en valeur, à 1,8 soit un niveau élevé par rapport à sa tendance de long terme qui est d’environ 1.
 
@@ -90,7 +87,6 @@ Le rendement des recettes fiscales a été supérieur de 3,3 Md€ à la loi de 
 [^2]: 2 Réduction d’impôt de 20 % pour tous les foyers ayant un revenu fiscal de référence (RFR) inférieur à 18 500 € pour un célibataire, le plafond étant doublé pour les couples et augmenté de 3700 € par demi-part.
 
 <!-- p. 5 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 5 -->
 
 En définitive, les recettes de TVA ont été réajustées régulièrement mais sont demeurées sous-estimées de 1 Md€ en LFR de fin de gestion. S’agissant de l’IS, son rendement est supérieur de 6,6 Md€ à la prévision initiale dont 4,9 Md€ résultent des deux contributions exceptionnelles à l’IS introduites en fin d’année. La hausse des recettes d’IS hors contributions exceptionnelles n’a pas été anticipée. La LFR de fin de gestion les sous-évalue de 2,5 Md€.
 
@@ -109,7 +105,6 @@ Les prévisions de recettes fiscales sont réalisées par le ministère de l’�
 [^3]: 3 La situation et les perspectives des finances publiques, Cour des comptes, juin 2017
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’exercice 2017 illustre, au travers de l’annulation de la taxe sur les dividendes, l’impact financier important des contentieux portant sur la norme fiscale. La comptabilité budgétaire ne permet pas d’identifier clairement le coût de ces contentieux. La comptabilité générale éclaire en revanche les risques potentiels pour l’avenir.
 
@@ -130,7 +125,6 @@ L’administration a transmis à la Cour les informations demandées sous cette 
 L’administration met en avant une similitude entre les R&D locaux et les PSR et allègue la moindre lisibilité qui résulterait de leur rattachement à un programme en dépenses doté de crédits évaluatifs. L’administration souligne le caractère subi de la dépense et les règles posées par les normes de comptabilité nationale. Aucun de ces arguments n’a de réelle pertinence pour justifier le rattachement des R&D locaux aux impôts bruts d’État. La Cour estime qu’il s’agit d’une réduction artificielle du niveau de la dépense de l’État, qui est préjudiciable à la bonne maîtrise des finances publiques, et ce d’autant plus que la tendance à l’augmentation des remboursements et dégrèvement d’impôts locaux se renforcera en 2018-2020 du fait de l’exonération de taxe d’habitation pour 80 % des foyers.
 
 <!-- p. 7 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 7 -->
 
 La recommandation est reconduite.
 
@@ -151,7 +145,6 @@ La recommandation est reconduite et reformulée.
 - le montant des bases taxables, en particulier le bénéfice fiscal, les revenus catégoriels, les emplois taxables, les bases des principales taxes intérieures de consommation et des droits de mutation, en prévision et en exécution depuis 5 ans, et la décomposition de leur évolution en fonction de leur déterminants (grandeurs macroéconomiques, effets de structure, autres),
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 - la décomposition de la prévision de chaque impôt en fonction de l’évolution de la base taxable, l’impact du barème, du taux de recouvrement anticipé et des effets de comportement lorsqu’ils peuvent être identifiés,
 
@@ -162,7 +155,6 @@ La Cour rappelle une autre recommandation relative aux recettes fiscales, formul
 Modifier la présentation du tableau d’équilibre des ressources et des dépenses dans les lois de finances en déduisant des recettes fiscales brutes de l’État les seuls remboursements et dégrèvements relatifs à des impôts d’État pour la détermination des recettes fiscales nettes.
 
 <!-- p. 9 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 9 -->
 
 ## Sommaire
 
@@ -187,7 +179,6 @@ Modifier la présentation du tableau d’équilibre des ressources et des dépen
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -202,7 +193,6 @@ Le produit de certains grands impôts d’État est affecté à d’autres perso
 [^4]: 4 Cette note analyse les recettes fiscales comptabilisées en recettes du budget général de l’État. En revanche, elle n’examine pas la fraction des recettes fiscales qui est affectée à d’autres administrations publiques (sécurité sociale, collectivités locales). Les éventuelles modifications apportées à la répartition des recettes fiscales entre les administrations publiques sont mentionnées, lorsqu’elles concernent l’État, dans les mesures de transfert. Ces dernières concernent principalement la TVA et la TICPE.
 
 <!-- p. 11 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 11 -->
 
 Avec un montant de 295,6 Md€ en 2017, les recettes fiscales nettes ont augmenté de 11,5 Md€ par rapport à 2016. Cette progression provient principalement de la croissance spontanée (à législation constante) des recettes fiscales, qui s’est élevée à +14,3 Md€ (+5,0 %), les mesures ayant un impact négatif de – 2 ,7 Md€.
 
@@ -211,7 +201,6 @@ Le rendement des recettes fiscales en exécution a été supérieur de 3,3 Md€
 L’analyse par impôt détaille ces différents effets pour chacun d’eux.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # 1 Des recettes fiscales de l’État en forte hausse par rapport à 2016
 
@@ -258,7 +247,6 @@ Il s’agit d’une augmentation forte d’une année sur l’autre, les recette
 Le produit de tous les grands impôts augmente, y compris de la TICPE, même si sa part dans les recettes de l’État diminue en raison de son transfert vers le CAS Transition énergétique et l’AFITF. Les impôts qui croissent le plus sont la TVA et l’impôt sur les sociétés, dont le rendement est augmenté par les deux contributions exceptionnelles créées en fin d’année pour faire face au contentieux sur la taxe sur les dividendes. L’IR et les autres recettes fiscales sont également en légère progression. Ces dernières auraient progressé davantage en tenant compte de l’ensemble des droits de mutation encaissés au titre de 2017.
 
 <!-- p. 13 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 13 -->
 
 <!-- tableau id=p013-t293 pages=13 -->
 - **Titre** : Tableau n° 1 : Recettes fiscales nettes de l’État (Md€)
@@ -286,7 +274,6 @@ L’augmentation de 11,5 Md€ des recettes fiscales entre 2016 et 2017 résulte
 - les mesures de périmètre et de transfert ont diminué les recettes fiscales de -0,2 Md€ par rapport à 2016.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : Évolution des recettes fiscales entre 2016 et 2017
 
@@ -299,7 +286,6 @@ Source : direction du budget – Cour des comptes
 L’évolution spontanée des recettes fiscales a été nettement positive en 2017, de + 14,3 Md€ (+ 5,0 %), un tel taux de croissance n’ayant pas été atteint depuis 2011 (+5,0 %) et 2007 (+5,9 %). En 2016, il s’élevait à +1,9 %.
 
 <!-- p. 15 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 15 -->
 
 ###### Graphique n° 3 : Croissance spontanée des recettes fiscales et croissance
 
@@ -318,7 +304,6 @@ Source : Rapport économique social et financier année n+2 de 2001 à 2016 ; mi
 Selon les hypothèses de croissance provisoires, l’élasticité des recettes fiscales nettes s’élève à 1,8 en 2017 soit un niveau nettement supérieur à sa valeur de long terme proche de 1. Ce calcul repose sur une prévision de croissance du PIB en valeur de 2,8 % et en volume de 2,2 % pour l’année 2017.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Élasticité des recettes fiscales nettes (2001-2017)
 
@@ -351,7 +336,6 @@ L’exécution 2017 se caractérise par une évolution spontanée des recettes d
 Il subsiste une part inexpliquée dans l’évolution de la TVA, plus élevée en 2017 que les deux années précédentes. Elle peut résulter de changements de comportement des entreprises (propension à reporter les crédits de TVA notamment). L’exercice 2017 se caractérise en effet par des niveaux de remboursements de crédits de TVA relativement faibles.
 
 <!-- p. 17 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 17 -->
 
 <!-- tableau id=p017-t233 pages=17 -->
 - **Titre** : Tableau n° 2 : Évolution de la TVA depuis 2015
@@ -378,7 +362,6 @@ L’évolution spontanée des recettes fiscales est donc, pour la troisième ann
 Les différentes mesures ont eu en 2017 un impact négatif sur les recettes fiscales de -2,7 Md€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Cet effet se décompose en - 1,7 Md€ pour les mesures antérieures à la LFI 2017, - 0,8 Md€ pour les mesures nouvelles adoptées en LFI ou au cours de l’exercice 2017 et - 0,2 Md€ pour les mesures de périmètre et de transfert.
 
@@ -407,7 +390,6 @@ Les mesures antérieures ont un impact négatif de 0,1 Md€ sur l’IR. Cette d
 [^5]: 5 Le Service de traitement des déclarations rectificatives (STDR), attaché à la direction nationale des vérifications de situations fiscales (DNVSF), a été ouvert en 2013 et fermé à la fin de 2017, afin de traiter les dossiers des contribuables détenant des avoirs non déclarés à l'étranger et souhaitant régulariser leur situation. Les contribuables doivent s'acquitter du paiement intégral des impositions éludées et non prescrites dans les conditions de droit commun ainsi que des pénalités et amendes correspondantes. Voir la communication de la Cour sur Les régularisations d’avoirs à l’étranger gérées par le Service de traitement des déclarations rectificatives (STDR), octobre 2017.
 
 <!-- p. 19 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 19 -->
 
 ###### Tableau n° 4 : Effet des mesures antérieures et nouvelles concernant
 
@@ -439,7 +421,6 @@ La taxe sur les dividendes (contribution additionnelle à l’impôt sur les soc
 [^6]: 6 Contribution exceptionnelle sur l’impôt sur les sociétés acquittée par les sociétés réalisant un chiffre d’affaires supérieur à 1 Md€ à 15 % du montant de l’impôt sur les sociétés, déterminé avant imputation des réductions et crédits d’impôt et des créances fiscales de toute nature. Une contribution additionnelle est également due par les seules sociétés réalisant un chiffre d’affaires égal ou supérieur à 3 Md€, égale à 15 % du montant de l’impôt sur les sociétés, déterminé dans les mêmes conditions
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Par une décision du 6 octobre, le Conseil constitutionnel a jugé que cette taxe méconnaissait les principes d’égalité devant la loi et devant les charges publiques en introduisant une différence de traitement entre les sociétés ayant des filiales dans l’Union européenne et les autres. Il a considéré que l’objectif de rendement poursuivi par le législateur pour compenser le coût engendré par l’annulation de la fiscalité des OPCVM étrangers ne constituait pas, en lui-même, un motif d’intérêt général suffisant pour justifier la différence de traitement ainsi instituée. La taxe sur les dividendes distribués était ainsi contraire à la Constitution et son produit devait dès lors être restitué intégralement. Ces remboursements ne diminuent pas le produit de l’IS mais celui des autres recettes fiscales nettes auxquelles appartenait la taxe sur les dividendes.
 
@@ -460,7 +441,6 @@ Le traitement du contentieux de série a débuté en fin d’année 2017 en prio
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 21 -->
 
 <!-- tableau id=p021-t194 pages=21 -->
 - **Titre** : Tableau n° 6 : mesures antérieures et nouvelles - IS (Md€ en 2017)
@@ -503,7 +483,6 @@ Les encaissements du STDR en recettes fiscales ont diminué en 2017 de 1,0 Md€
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Comme anticipé lors de l’audit des finances publiques, les recettes tirées du STDR étaient surévaluées en LFI. Depuis sa création, il a permis d’encaisser 8,4 Md€ jusqu’à la fin de l’année 2017.
 
@@ -516,7 +495,6 @@ Une seule mesure de périmètre a un effet notable : il s’agit de la mesure de
 Les mesures de transfert ont un effet global de -0,6 Md€. Des transferts de TICPE ont lieu (-6,6 Md€) vers l’AFITF et au CAS Transition énergétique, la recette restant au budget général s’élevant à 11,1 Md€. La rebudgétisation de l’intégralité des recettes de TICGN et de TICFE augmente les recettes de l’État de 5,8 Md€. Plusieurs mesures de transferts ont lieu concernant la TVA affectée aux organismes de sécurité sociale, dont la principale est le contrecoup des exonérations de cotisations accordées aux agriculteurs en LFR pour 2016, le total des mesures conduisant à un transfert positif de 0,7 Md€ pour l’État.
 
 <!-- p. 23 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 23 -->
 
 # 2 Des recettes fiscales supérieures de 3,3 Md€ à la prévision de la LFI 2017 et de 4,3 Md€ à celle de la LFR2 2017
 
@@ -546,7 +524,6 @@ L’écart entre la prévision initiale et l’exécution provient principalemen
 En LFR1, la prévision de TVA a été relevée de 1,2 Md€. La prévision d’IS a été relevée de 4,0 Md€ en raison de la création des deux contributions exceptionnelles. La prévision d’« autres recettes fiscales » a été abaissée de 7 Md€, notamment en raison du coût du contentieux concernant la taxe sur les dividendes. Les prévisions de TICPE et d’IR ont été légèrement abaissées
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 (-1 Md€). Au total, les recettes fiscales nettes étaient abaissées de 2,7 Md€ par rapport à la LFI.
 
@@ -569,7 +546,6 @@ L’écart entre l’exécution et la prévision de LFR2 intervenue mi-novembre 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 25 -->
 
 ###### Graphique n° 5 : Décomposition de l’écart entre la prévision de
 
@@ -584,7 +560,6 @@ L’évolution favorable de la TVA nette est expliquée partiellement par la con
 Les autres impôts sont, hors effets des remboursements de taxe sur les dividendes, sous-exécutés à hauteur de 1,35 Md€. Ils auraient été correctement exécutés si la totalité des droits de mutation (DMTG) encaissés en 2017 avait été comptabilisée.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Tableau n° 10 : Prévision et exécution 2017 des autres recettes fiscales
 
@@ -614,7 +589,6 @@ En exécution, les recettes fiscales en 2016 se sont élevées à 284,1 Md€, e
 Le principal écart entre l’évaluation de LFR pour 2016 et l’exécution définitive de 2016 concerne les autres recettes fiscales nettes et l’impôt sur les sociétés.
 
 <!-- p. 27 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 27 -->
 
 ###### Tableau n° 11 : Évaluation révisée en LFR et exécution définitive pour
 
@@ -640,7 +614,6 @@ La prévision de recettes fiscales pour 2017 reposait sur une hypothèse d’év
 L’évolution spontanée est finalement de 5,0 %, représentant une hausse de 14,3 Md€ par rapport à l’exécution 2016 soit un niveau plus élevé que prévu. Compte tenu des hypothèses de croissance du PIB actuellement retenues (2,2 % en volume et 2,8 % en valeur), l’élasticité des recettes fiscales s’élèverait à 1,8. Cette évolution spontanée n’a été que partiellement constatée en LFR1 et LFR2.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Tableau n° 12 : Révisions des hypothèses de croissance du PIB et
 
@@ -682,7 +655,6 @@ Les différentes mesures intervenues en 2017 (mesures antérieures, nouvelles, d
 Cette exécution assez proche de la prévision ne doit pas masquer l’importance des mesures nouvelles, en particulier la création de deux contributions additionnelles à l’IS pour compenser les remboursements et dégrèvements de taxe sur les dividendes.
 
 <!-- p. 29 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 29 -->
 
 En plus des mesures nouvelles résultant de l’annulation de la taxe sur les dividendes, l’exécution a été sensiblement en écart à la prévision concernant les mesures suivantes :
 
@@ -703,7 +675,6 @@ L’encaissement du produit de deux contributions exceptionnelles à l’IS à h
 7Impact en IS de l’élargissement du champ de la cotisation patronale famille
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 # 3 Des progrès à réaliser en matière de transparence des prévisions, une norme fiscale à sécuriser
 
@@ -738,7 +709,6 @@ L’exécution 2017 se caractérise par une sous-estimation initiale des recette
 Source : LFI, lois de règlement, synthèse Cour des comptes
 
 <!-- p. 31 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 31 -->
 
 Ces écarts concernant les prévisions de recettes sont la conséquence d’écarts de prévision macroéconomique, en particulier de la croissance et de l’inflation. La loi organique du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques a contribué à renforcer la sincérité des prévisions macroéconomiques associées aux projets de lois financières et aux programmes de stabilité en les plaçant sous la surveillance du Haut Conseil des finances publiques. En revanche, aucun dispositif analogue ne permet actuellement de s’assurer en amont de la sincérité des prévisions de recettes de l’État.
 
@@ -751,7 +721,6 @@ La prévision des recettes fiscales n’implique ainsi pas de tiers extérieur.
 D’autres économies avancées ont en revanche adopté des processus de prévision impliquant des organismes externes. C’est le cas de l’Allemagne où les prévisions de recettes impliquent notamment l’institut statistique national et la Banque centrale et d’autres acteurs politiques et experts.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Prévisions de recettes en Allemagne
 
@@ -774,7 +743,6 @@ Source : www.bmf.de
 Au Royaume-Uni, l’Office for Budget Responsibility a été créé en 2010 pour fournir les prévisions macroéconomiques et de recettes sur lesquelles se fonde le Gouvernement pour établir le budget annuel. Il met à jour ses prévisions de recettes tous les six mois.
 
 <!-- p. 33 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 33 -->
 
 ###### L’OBR et les prévisions de recettes fiscales
 
@@ -801,7 +769,6 @@ L’OBR et le Trésor publient également le modèle de prévision macroéconomi
 Source : site de l’OBR et OECD Journal on budgeting, 2016
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 L’absence de regard extérieur au stade de l’élaboration des prévisions de recettes fiscales rend nécessaire une plus grande transparence de l’information budgétaire fournie au Parlement, afin de permettre l’auditabilité complète des prévisions retenues en loi de finances.
 
@@ -824,7 +791,6 @@ Depuis 2013, ces recommandations se sont traduites par un certain enrichissement
 Ces progrès sont toutefois insuffisants pour assurer un degré de transparence satisfaisant sur les prévisions de recettes. Le fascicule Voies et Moyens du PLF devrait en particulier indiquer la base taxable retenue en prévision, c’est-à-dire les emplois taxables pour la TVA, le bénéfice fiscal pour l’IS, les revenus catégoriels pour l’IR et de manière générale, le niveau de base taxable retenu pour les principaux impôts. L’évolution spontanée des principaux impôts pourrait, comme le fait l’OBR, être décomposée en fonction des facteurs macroéconomiques qui l’influencent.
 
 <!-- p. 35 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 35 -->
 
 L’analyse rétrospective présentée dans le Voies et moyens concernant l’année précédente devrait expliquer les écarts de manière systématique en indiquant les déterminants des écarts (grandeurs macroéconomiques, changements de comportement, etc.) et en les décomposant de manière suffisamment précise. Enfin, plus généralement, les modèles de prévision de recettes utilisés devraient être rendus publics.
 
@@ -841,7 +807,6 @@ Ce dysfonctionnement a pour conséquences, d’une part, d’introduire un écar
 [^8]: 8 L’obligation d’inscrire toutes les dépenses et recettes et de solder les comptes d’imputation provisoire dans la limite de la période complémentaire de 20 jours avait été introduite dans la LOLF pour éviter des pratiques contestables critiquées par la Cour.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### 3.4 Des recettes à sécuriser en renforçant la qualité de la norme fiscale
 
@@ -871,7 +836,6 @@ La comptabilité budgétaire n’est pas un bon vecteur pour rendre compte du co
 Le risque pesant sur l’État du fait des contentieux fiscaux de série est appréhendé dans le compte général de l’État, par la comptabilisation d’une provision pour litiges « liés à l’impôt », qui retrace l’ensemble des contentieux fiscaux (20,3 Md€), dont les contentieux fiscaux de série (10,5 Md€). Cette provision pour litiges liés à l’impôt diminue en 2017 par rapport à 2016 en particulier en raison de l’inscription en provisions pour charges des remboursements de la taxe sur les dividendes.
 
 <!-- p. 37 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 37 -->
 
 Une provision pour « autres litiges » (4,2 Md€) retrace les autres contentieux, non fiscaux, qui peuvent également être des contentieux de série.
 
@@ -902,7 +866,6 @@ Une provision pour « autres litiges » (4,2 Md€) retrace les autres contentie
 Source : DGFIP pour les données provisoires 2017, compte général de l’État pour les autres exercices
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Le contentieux concernant la CSPE – « contentieux Messer »
 
@@ -915,7 +878,6 @@ Les provisions pour litiges du compte général de l’État intègrent en 2017 
 Source : synthèse Cour des comptes
 
 <!-- p. 39 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 39 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -932,7 +894,6 @@ Elle met en avant une similitude entre les R&D locaux et les PSR. Cet argument d
 Enfin, l’administration avance que les normes comptables (SEC 2010) imposent d’imputer les R&D comme des moindres recettes et non comme des dépenses. La comptabilité nationale prévoit que « le montant des impôts (…) est diminué des remboursements d’impôts effectués par les administrations publiques dans le cadre de leur politique économique et des restitutions d’impôts en cas de perception indue ». La comptabilité nationale présente une vision consolidée des finances publiques englobant l’ensemble des administrations publiques, dont l’État et les collectivités locales. Dans un tel contexte, les remboursements d’impôts locaux s’imputent, comme les remboursements d’impôts d’État, à la somme des impôts perçus par l’État et par les collectivités locales.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La solution actuellement retenue qui consiste à diminuer les recettes fiscales perçues par l’État (TVA, IR, IS, TICPE…) des remboursements et dégrèvements d’impôts perçus au bénéfice des collectivités locales (CVAE, TH, TF…) ne peut être justifiée par la comptabilité nationale dont l’objet est précisément de consolider les différents niveaux d’administration publique alors qu’on cherche ici à les distinguer.
 
@@ -949,7 +910,6 @@ Il est exact que les documents budgétaires fournissent d’ores et déjà des i
 Cette situation laisse subsister des biais de prévision, dans un contexte où l’ensemble des pays de l’OCDE et de l’Union européenne, tentent d’améliorer la transparence de leurs comptes au moyen de tiers extérieurs, les institutions budgétaires indépendantes. Cette recommandation est reconduite et précisée. Il est recommandé à l’État, en plus des informations disponibles, de publier une information exhaustive, permettant la traçabilité des prévisions et la limitation des biais.
 
 <!-- p. 41 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 41 -->
 
 Cette recommandation avait fait l’objet d’une mention dans le référé du Premier président de la Cour des comptes du 19 juillet 2017, adressé au ministre de l’action et des comptes publics, relatif aux 50 recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances. Elle est reconduite et reformulée.
 
@@ -970,12 +930,10 @@ Cette recommandation avait fait l’objet d’une mention dans le référé du P
 La Cour rappelle une autre recommandation relative aux recettes fiscales, formulée dans l’analyse de l’exécution budgétaire de la mission Remboursements et dégrèvements :
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Modifier la présentation du tableau d’équilibre des ressources et des dépenses dans les lois de finances en déduisant des recettes fiscales brutes de l’État les seuls remboursements et dégrèvements relatifs à des impôts d’État pour la détermination des recettes fiscales nettes.
 
 <!-- p. 43 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 43 -->
 
 ## Analyse par impôt
 
@@ -1014,7 +972,6 @@ part des autres recettes fiscales
 0,0%
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : Impôt sur le revenu
 
@@ -1053,7 +1010,6 @@ L’évolution spontanée de l’impôt sur le revenu net s’établit en 2017 �
 [^9]: 9 Réduction d’impôt de 20 % pour tous les foyers ayant un revenu fiscal de référence (RFR) inférieur à 18 500 € pour un célibataire, le plafond étant doublé pour les couples et augmenté de 3700 € par demi-part. Lissage des effets de la mesure jusqu’à 20 500 € de revenu fiscal de référence
 
 <!-- p. 45 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 45 -->
 
 Cette dynamique favorable est diminuée par l’effet de mesures nouvelles, en particulier sous l’effet de la réduction d’impôt de 20 % accordée aux ménages en LFI 2017 (-1,0 Md€) et des recettes d’IR tirées du STDR initialement surestimées (-0,4 Md€).
 
@@ -1064,7 +1020,6 @@ Les recettes budgétaires d’IR ont augmenté nettement à compter de 2011 puis
 Source : documents budgétaires, synthèse Cour des comptes
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : Impôt sur les sociétés
 
@@ -1103,7 +1058,6 @@ En exécution, l’IS est supérieur de 6,6 Md€ à la prévision. L’évoluti
 Les mesures antérieures ont un effet un peu moins fort que prévu mais qui viennent néanmoins largement annuler cette évolution spontanée
 
 <!-- p. 47 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 47 -->
 
 (- 3,1 Md€). Le CICE diminue les recettes par rapport à 2016 à hauteur de 2,3 Md€ au lieu de 3,3 Md€ initialement prévus.
 
@@ -1124,7 +1078,6 @@ En 2017, à la suite de l’annulation de la contribution additionnelle à l’I
 S’agissant des modalités de versement, l’impôt est payé selon un système d’acomptes et de solde. L’impôt dû au titre de l’année n est liquidé le 15 mai de l’année n+1. Le montant des quatre acomptes est déterminé d’après le bénéfice fiscal de l’année n. En revanche, pour les grandes entreprises, le 5ème et dernier acompte de l’année doit s’appuyer sur l’estimation du bénéfice fiscal de l’année en cours (en vertu du principe d’autolimitation, cet acompte peut être modulé à la baisse si le bénéfice de l’entreprise est en diminution).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Tableau n° 18 : Imputations et restitutions de CICE et de CIR sur l’IS
 
@@ -1160,14 +1113,12 @@ Sur longue période, l’exécution budgétaire de l’IS atteste d’une part d
 [^10]: 10 Chiffrage mettant à jour celui fourni par la DGFIP dans la NEB R&D
 
 <!-- p. 49 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 49 -->
 
 ###### Graphique n° 10 : Recettes budgétaires d’IS depuis 2007 (Md€)
 
 Source : documents budgétaires, synthèse Cour des comptes
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : TICPE
 
@@ -1206,7 +1157,6 @@ Selon la LFI 2017, la TICPE (part État) devait diminuer de 5,3 Md€, sous l’
 En exécution, le rendement de la TICPE est supérieur de 0,53 Md€ s’agissant de la part État, qui est essentiellement modifiée par les mesures de périmètre. L’ajustement des recettes du CAS Transition énergétique a eu un effet favorable sur la part État de la TICPE de 0,8 Md€. Cette opération est neutre sur le solde budgétaire.
 
 <!-- p. 51 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 51 -->
 
 Le rendement total de la TICPE a augmenté de 2,0 Md€, entre 2016 et 2017, soit une hausse globale de 7,2 %, qui s’explique à hauteur de 1,9 Md€ par la hausse de la part carbone.
 
@@ -1225,7 +1175,6 @@ Les volumes totaux mis à la consommation en 2017 ont, quant à eux, augmenté d
 Source : documents budgétaires – synthèse Cour des comptes
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : TVA
 
@@ -1264,7 +1213,6 @@ En exécution, le rendement de la TVA est supérieur à la prévision initiale d
 De fait, l’évolution spontanée de la TVA est supérieure de 3,2 Md€ par rapport à la prévision initiale, en raison du contexte macro-économique marqué par une croissance du PIB plus élevée que prévu. Il subsiste cependant une part d’inexpliqué dans l’évolution spontanée des recettes de TVA observée en 2017. En particulier, la chronique de remboursements de
 
 <!-- p. 53 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 53 -->
 
 TVA a été particulièrement favorable, ce qui n’est pas à ce jour expliqué et peut résulter de changements de comportements des entreprises.
 
@@ -1287,7 +1235,6 @@ Aucune mesure de périmètre significative n’a eu lieu en 2017. Concernant les
 Source : documents budgétaires, synthèse Cour des comptes
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : Les autres recettes fiscales
 
@@ -1322,7 +1269,6 @@ Les autres recettes fiscales devaient s’élever en 2017 à 30,0 Md€ selon la
 Cette catégorie regroupe un grand nombre de prélèvements et les remboursements et dégrèvements d’impôts locaux y sont affectés comptablement, présentation conventionnelle choisie par l’administration et contestée par la Cour qui estime que les R&D d’impôts locaux ne doivent pas être imputées en moindre recettes fiscales mais en dépenses de l’État.
 
 <!-- p. 55 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 55 -->
 
 <!-- tableau id=p055-t194 pages=55 -->
 - **Titre** : Tableau n° 27 : Composition des « autres recettes fiscales »
@@ -1348,7 +1294,6 @@ L’effet des mesures nouvelles est fort, à -4,9 Md€ et traduit principalemen
 L’effet légèrement négatif des mesures antérieures (-0,3 Md€) traduit principalement la baisse des recettes du STDR par rapport à 2016.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Tableau n° 28 : Principales composantes des autres recettes fiscales
 
@@ -1380,7 +1325,6 @@ Impôt par impôt, les principaux écarts à la prévision sont les suivants :
 - les droits de mutation à titre gratuit par décès (successions) sont inférieurs de 0,9 Md€ à la prévision. La recette s’élève à 10,6 M€ en 2017, en évolution de -1 % par rapport à 2016. Cet écart s’explique par la non prise en compte des droits encaissés mais non comptabilisés.
 
 <!-- p. 57 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 57 -->
 
 - l’ISF est exécuté au-dessous de la prévision (-0,3 Md€)
 

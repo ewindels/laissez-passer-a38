@@ -64,7 +64,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - D - Des contraintes très fortes induisant une dégradation sensible des conditions de travail des personnels — p. 47
@@ -95,7 +94,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Sauf pour les rapports réalisés à la demande du Parlement ou du
 
@@ -134,7 +132,6 @@ Le Service national universel (ou SNU), qui fait suite à une annonce lors de la
 Source : Cour des comptes
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Le SNU reste à ce jour fondé sur le volontariat ; seule la deuxième phase, la mission d’intérêt général, est obligatoire pour les jeunes volontaires ayant effectué un séjour de cohésion (première phase), qui, selon l’article R. 113-1 du code du service national, « s’engagent à participer à une mission d’intérêt général » ; toutefois, aucune sanction n’est prévue en cas de non-participation à cette deuxième phase. Dans la perspective d’une généralisation, il reste difficile de savoir, parmi les différentes phases du SNU, ce qui relèvera d’une obligation et ce qui relèvera d’un engagement, volontaire, du jeune.
 
@@ -157,7 +154,6 @@ Source : Cour des comptes. En vert, les étapes concernant les pilotes politique
 La stratégie de mobilisation des acteurs locaux, parmi lesquels les collectivités territoriales et acteurs associatifs du domaine de l’éducation populaire, reste toujours à définir.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### Un pilotage budgétaire qui reste à mettre en place, un coût largement sous-estimé
 
@@ -190,7 +186,6 @@ La création de centres pérennes permettant d’accueillir tout au long de l’
 Selon le ministère de l’éducation nationale et de la jeunesse (MENJ), le chiffrage du coût du SNU dans sa configuration actuelle et généralisé à l’ensemble d’une classe d’âge (soit environ 850 000 jeunes) est de 2 milliards d’euros. Cependant, il est centré sur la phase 1 du dispositif et les seuls coûts supportés par le programme 163. Il ne correspond donc pas à une évaluation du coût global du dispositif pour les pouvoirs publics.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Malgré toutes les incertitudes liées aux estimations actuelles, du fait des modifications profondes du dispositif qui seront nécessaires pour le généraliser à l’ensemble d’une classe d’âge, tant du point de vue du pilotage administratif que de l’organisation logistique, il est davantage probable que les coûts de fonctionnement annuels du séjour de cohésion (soit la phase 1 du dispositif) se situent aux environs de 2,5 milliards d’euros, ce qui porterait le coût de fonctionnement annuel du dispositif (trois phases) à un total de 3,5 à 5 milliards d’euros, sans compter les coûts d’investissement à venir dans les centres d’hébergement, les éventuels surcoûts liés au changement d’échelle et les coûts portés par les autres financeurs publics. Le contexte de restriction budgétaire en 2024 renforce la nécessité de mettre en place un suivi budgétaire exhaustif des coûts actuels et une projection complète des coûts de l’ensemble des pouvoirs publics dans la perspective de la poursuite de la montée en charge jusqu’à la généralisation.
 
@@ -237,7 +232,6 @@ Le dispositif « Service national universel » a été lancé en 2019 et, malgr�
 Relevant dès l’origine du code du service national et destiné à succéder au service militaire, le dispositif « Service national universel » en est finalement éloigné, dans son format comme dans ses objectifs (A). Son déploiement, qui s’est fait à législation constante (B), n’a pas atteint ses objectifs quantitatifs (C).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### A - Un dispositif initialement centré sur les enjeux de défense et dont le format et l'ambition ont évolué au fil du temps
 
@@ -272,7 +266,6 @@ La croissance du nombre de jeunes volontaires participant aux séjours de cohés
 [^6]: 6 Ordonnance n° 2021-1159 du 8 septembre 2021. 7 Principalement par le décret n° 2020-922 du 29 juillet 2020. 8 Annonce du secrétaire d’État à la jeunesse en février 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t271 pages=22 -->
 - **Titre** : Tableau n° 1 : nombres de jeunes en cible, inscrits et effectifs en séjour de cohésion depuis 2019
@@ -321,7 +314,6 @@ Le SNU affiche des ambitions multiples dont la vocation échappe encore à de no
 [^9]: 9 Parmi lesquels 15 % ont demandé à faire reconnaître, en lieu et place de la MIG, un engagement antérieur. Cf. INJEP Analyses et synthèses n° 63, janvier 2023.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### A - Des perceptions et des attentes différentes selon les acteurs
 
@@ -354,7 +346,6 @@ S’agissant de la mixité sociale, les milieux d’origine des jeunes participa
 [^14]: 14 L’instruction relative à la mise en œuvre du SNU en 2023 affirmait la nécessité de porter une attention particulière aux élèves de voie professionnelle, aux jeunes issus des QPV et du monde rural, ainsi qu’aux jeunes en situation de décrochage.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Ces caractéristiques sont des constantes depuis 2019, en dépit de quelques variations, liées notamment à la date de réalisation des séjours de cohésion au cours de l’année scolaire, et d’une progression de certains paramètres entre 2021 et 2023, comme le passage de 4 à 5 % de la proportion de jeunes habitant dans un quartier prioritaire de la politique de la ville (QPV). La mise en place des séjours des « classes et lycées engagés » en 2024 vise à augmenter la proportion de jeunes issus des QPV ou de lycées agricoles accueillis en séjour de cohésion, mais jusqu’en 2023, cet objectif de mixité sociale n’a pas été atteint, ainsi que l’avait constaté le Conseil d’orientation des politiques de jeunesse en 202217.
 
@@ -382,7 +373,6 @@ S’agissant de l’incitation à l’engagement, des marges de progression rée
 [^18]: 18 Quartier prioritaire de la politique de la ville (QPV). 19 INJEP, Notes & Rapports, n° 2023/13, décembre 2023.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### C - Un fort taux de satisfaction des jeunes volontaires, malgré un décalage entre leurs attentes et la réalité des séjours
 
@@ -407,7 +397,6 @@ Le pilotage budgétaire du SNU, fondé sur des objectifs ambitieux, aboutit à u
 [^25]: 25 « En 2023, 8 % des participants au SNU déclarent que leur participation leur a été imposée, dans la très grande majorité, par leur famille (98 %). Cette proportion est relativement stable depuis 2019, et les garçons restent très largement sur-représentés parmi ces non-volontaires ». Cf. INJEP, Fiches repères, n°2023/08, 1er décembre 2023. 26 INJEP, Analyses et synthèses, n° 61, octobre 2022. 27 INJEP, Fiches repères, n° 2023/08, 1er décembre 2023. 28 « Un participant sur deux estime qu’il n’y a pas assez de sport pendant le séjour », INJEP Fiches repères n° 2023/08, 1er décembre 2023. 29 « Ainsi, moins du tiers des participants est très satisfait de l’emploi du temps et de l’organisation des journées, jugées très denses. En conséquence, de nombreux jeunes pointent le manque de temps de pause (38 %) et de temps prévu pour le sommeil (44 %). » INJEP Fiches repères n°2023/08, 1er décembre 2023. 30 INJEP, Fiches repères, n°2023/08, 1er décembre 2023. 31 En 2022, la part de « très satisfaits » est plus élevée dans les centres situés en milieu rural et dans les centres qui accueillent de petits effectifs. INJEP Analyses et synthèses n° 61, octobre 2022.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### A - Une sous-exécution systématique des crédits budgétaires inscrits en loi de finances
 
@@ -450,7 +439,6 @@ L’estimation du coût par jeune élaborée par l’administration centrale, su
 [^32]: 32 Cf. Instruction de la Première ministre du 19 septembre 2022 « Politiques prioritaires du Gouvernement ». « Généraliser le SNU » est un des 13 « chantiers » de l’axe 4 « Renforcer l’ordre républicain et encourager l’engagement » de la feuille de route gouvernementale du 26 avril 2023 (https://www.info.gouv.fr/politiques-prioritaires). 33 Cour des comptes, Analyse de l’exécution budgétaire 2022, Mission « Sports, jeunesse et vie associative », avril 2023.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les informations fournies à la Cour par le MENJ à ce stade font état d’un coût par jeune, pour les exercices 2021 et 2022, aux alentours de 2 300 €. La ventilation de ces coûts correspond en premier lieu aux dépenses d’hébergement et de restauration des séjours de cohésion ; le second poste de coût correspond à la masse salariale des encadrants. Les coûts de transport restent relativement maîtrisés dans un contexte de mobilité majoritairement infrarégionale pour les jeunes volontaires des cohortes 2021 et 2022, mais augmentent de manière importante en 2023.
 
@@ -491,7 +479,6 @@ La difficulté à estimer un coût complet met en lumière la nécessité de cr�
 [^34]: 34 La JDM remplace la journée défense et citoyenneté (JDC) pour les jeunes effectuant un séjour de cohésion (cf. article R.112-21, code du service national). La JDM est financée par le programme 167 « Lien entre la Nation et son armée », dont l’action 01 (Liens armée-jeunesse), a pour objet le financement de la journée défense et citoyenneté. 35 Constituées des sapeurs-pompiers, policiers et gendarmes. 36 Cf. National Citizen Service - GOV.UK (www.gov.uk). Le site indique que la durée de ces séjours, précédemment de deux semaines, a été réduite à cinq jours.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ____________ CONCLUSION ET RECOMMANDATION ___________
 
@@ -530,7 +517,6 @@ Confié au ministère de l’éducation nationale et de la jeunesse, le pilotage
 Le pilotage du dispositif, au niveau politique comme au niveau administratif, a connu de nombreuses évolutions (A), sans consolider son positionnement interministériel (B). Les parties prenantes sur le terrain, que ce soit les partenaires associatifs ou les collectivités territoriales, n’ont pas été suffisamment associées (C).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### A - Un pilotage administratif confié au ministère de l'éducation nationale et de la jeunesse sans être accompagné des moyens nécessaires
 
@@ -563,7 +549,6 @@ Le collège associatif du SNU, qui rassemble une quarantaine d’acteurs concern
 [^39]: 39 Cour des comptes, La formation à la citoyenneté, communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, octobre 2021. 40 Cour des comptes, L’action en faveur de la jeunesse conduite par la DJEPVA, référé, janvier 2020.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 S’agissant des collectivités territoriales, il n’existe pas de stratégie nationale pour encourager leur implication. L’initiative est laissée au niveau local, selon le contexte et la volonté des acteurs, avec des situations très variables de recours aux établissements d’enseignement pour l’organisation des séjours de cohésion suivant les régions. Or, l’implication de ces dernières, compétentes en matière d’hébergement, restauration dans les lycées mais aussi de transport, est susceptible de faciliter le déploiement du dispositif.
 
@@ -580,7 +565,6 @@ UN PILOTAGE INSTITUTIONNEL ET UNE ORGANISATION PEU SATISFAISANTS POUR UNE POLITI
 Source : Cour des comptes SG MENJ : secrétariat général du ministère de l’éducation nationale et de la jeunesse, du ministère de l'enseignement supérieur et de la recherche et du ministère des sports et des jeux olympiques et paralympiques ; DG SNU : délégation générale au SNU ; DRAJES : délégations régionales académiques à la jeunesse, à l’engagement et aux sports ; IA-DASEN : inspecteur d'académie-directeur académique des services de l'éducation nationale; SDJES : service départemental à la jeunesse, à l’engagement et aux sports ; JDM : journée défense et mémoire ; JSI : journée sécurité intérieure.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ## II - Des séjours de cohésion dont l’organisation se heurte à des limites majeures
 
@@ -615,7 +599,6 @@ Face à ces défaillances, les services déconcentrés se sont organisés pour t
 une DRAJES interrogée par la Cour fin 2023 estimait que la capacité d’inspection des SDJES a diminuée de 20 à 25 % au cours des deux dernières années. 44 En particulier s’agissant de l’employeur du chef de centre qui a pu dans certains cas être l’association prestataire, dans d’autres le rectorat.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 mobilisant en continu ses agents pour sécuriser les lignes de transports réservées par le prestataire. L’engagement des agents, au niveau central comme au niveau déconcentré, a permis de faire face à ce défi, mais l’ampleur de la désorganisation a induit des risques pour la sécurité des jeunes volontaires et des surcoûts de transport significatifs.
 
@@ -659,7 +642,6 @@ Le recrutement des encadrants qui relève de la responsabilité du chef de proje
 [^46]: 46 Dans le cas des séjours délégués, les organisateurs sont des associations, par ailleurs subventionnées par l’État et fonctionnant grâce au bénévolat.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Toutefois, ce sont les difficultés d’ordre administratif et financier qui sont les plus prégnantes. Des retards considérables dans la signature des contrats de travail et dans la mise en paiement des rémunérations ou indemnités ont fortement dégradé l’image du SNU auprès des encadrants. À cela s’ajoutent des différences de rémunération (ou d’indemnisation) à fonction égale dans les centres47, peu compréhensibles et peu incitatives pour les fonctionnaires, qui ont pu d’ailleurs se retrouver en situation de cumul d’activité.
 
@@ -686,7 +668,6 @@ La mission de préfiguration puis la sous-direction SNU comprenait 16 agents. La
 [^51]: 51 Des encadrants ont indiqué à la Cour que la proportion de jeunes victimes de violences en contexte familial ou scolaire pouvait dépasser 10 % lors des séjours de cohésion. 52 Parmi lesquels six postes mis à disposition par le ministère des armées. 53 Cour des comptes, La formation à la citoyenneté, communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, octobre 2021
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Au niveau déconcentré, les équipes des délégations régionales académiques à la jeunesse, à l'engagement et aux sports (DRAJES) et des services départementaux à la jeunesse, à l'engagement et aux sports (SDJES) n’ont que marginalement évolué avec la création de 80 postes de chefs de projets départementaux en 2022, malgré la charge de travail induite par le SNU, estimée à 157,7 ETP au 1er janvier 2023, et dans le contexte de la réforme de l’organisation territoriale de l’État, qui a pu déstabiliser les équipes. De ce fait, le temps disponible pour réaliser les autres missions de ces services a été réduit, avec des conséquences inévitables sur la qualité du service rendu et le bien-être des agents. Le manque de stabilité des équipes54 est un révélateur du coût humain de la mise en œuvre à marche forcée d’un dispositif non planifié et auquel n’ont pas été consacrés les moyens nécessaires.
 
@@ -733,7 +714,6 @@ Les prévisions du gouvernement, formalisées dans la loi de programmation des f
 [^55]: 55 Sur la base d’un coût par jeune de 2 190 € pris comme référence par le MENJ.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : trajectoire budgétaire pluriannuelle du SNU (M€)
 
@@ -764,7 +744,6 @@ Cette clarification doit intervenir rapidement, car les décisions prises pour l
 La généralisation du dispositif à l’ensemble d’une classe d’âge impose de lui donner une assise juridique afin de répondre aux enjeux soulevés (A), tout comme de planifier les moyens nécessaires en matière d’hébergement et d’encadrement (B). Le coût complet reste à établir, les estimations des ministères ne portant que sur le séjour de cohésion et sur les coûts de fonctionnement, et les moyens budgétaires à arbitrer et planifier dans un contexte budgétaire restreint (C).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### A - Une nécessaire évolution juridique
 
@@ -795,7 +774,6 @@ L’hébergement, déjà identifié en 2018 comme la difficulté « la plus impo
 [^59]: 59 Article L. 521-1 du code de l’éducation. 60 Cf. Article R. 112-21 du code du service national (« La journée défense et citoyenneté peut être accomplie, de manière continue ou fractionnée, dans le cadre du séjour de cohésion prévu à l’article R. 113-1 »). 61 Rapport relatif à la création d’un service national universel, établi par le général de division Daniel Ménaouine, rapporteur du groupe de travail SNU, avril 2018.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t210 pages=56 -->
 - **Titre** : Tableau n° 7 :  estimation du nombre de centres et d'encadrants nécessaires en cas de généralisation du SNU
@@ -840,7 +818,6 @@ Sur les sessions organisées durant le premier semestre 2023, le ministère rapp
 [^65]: 65 Ces situations ont fait l’objet de sept enquêtes administratives, quatre signalements au procureur au titre de l’article 40 du code de procédure pénale et de six mises à pied.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 S’agissant du pilotage du dispositif, les ressources limitées de l’administration centrale et des services déconcentrés devront être sensiblement rehaussées pour faire face à la charge de travail induite par une généralisation. La DG SNU estime le besoin à 763 ETP67.
 
@@ -873,7 +850,6 @@ L’analyse menée par la Cour a mis en évidence des coûts induits par le séj
 [^68]: 68 Ainsi, en ce qui concerne le service civique, les 519 M€ du programme 163 en loi de finances initiale étaient prévus pour un objectif de 150 000 volontaires. Une estimation grossière du coût du service civique pour la moitié d’une classe d’âge (425 000 jeunes) pourrait donc correspondre à 1,47 milliards d’euros, et pour l’ensemble d’une classe d’âge à 2,9 milliards d’euros.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### 2 - Des coûts supplémentaires qui restent à établir
 
@@ -912,7 +888,6 @@ La Cour formule les recommandations suivantes :
 \5. programmer et planifier l’évolution des moyens (budget de fonctionnement et d’investissement ; effectifs) de l’ensemble des financeurs publics concernés dans une trajectoire pluriannuelle cohérente avec la montée en charge des trois phases du dispositif(ministère de l’éducation nationale et de la jeunesse ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ministère des armées ; ministère de l’intérieur et des outre-mer ; ministère de la transition écologique et de la cohésion des territoire ; ministère de l’économie, des finances et de la souveraineté industrielle et numérique ; ministère délégué chargé des comptes publics) ;
 
@@ -931,7 +906,6 @@ ACM ............ Accueil collectif de mineurs ASP .............. Agence de servi
 Annexe n° 1 : recommandations précédentes de la Cour sur le SNU ............66
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ### Annexe n° 1 : recommandations précédentes de la Cour sur le SNU
 

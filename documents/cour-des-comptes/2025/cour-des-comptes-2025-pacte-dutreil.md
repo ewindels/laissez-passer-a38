@@ -66,7 +66,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE IV QUELS SONT LES EFFETS ÉCONOMIQUES DU PACTE DUTREIL ? — p. 61
@@ -117,7 +116,6 @@ L’évaluation des politiques publiques est une des missions de la Cour aux ter
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Comme pour les contrôles et les enquêtes, les évaluations peuvent être réalisées par la Cour en
 
@@ -172,7 +170,6 @@ Pour ses promoteurs, le coût fiscal de la transmission d’entreprise sans pact
 Des dispositifs en faveur de la transmission d’entreprise familiale existent dans la plupart des pays européens, avec des conditions variables d’un pays à l’autre. Dans plusieurs cas, les droits dus sont inférieurs à ce qu’ils sont en France avec le pacte Dutreil, mais avec des conditions plus resserrées d’éligibilité ou de périmètre de l’assiette exonérée. L’Allemagne, pourtant réputée attentive à son Mittelstand, c’est-à-dire son modèle de capitalisme familial, se distingue par des conditions plus restrictives qu’en France.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Le pacte Dutreil est l’un des principaux dispositifs dérogatoires au régime fiscal de droit commun des droits de mutation à titre gratuit (DMTG), avec le démembrement de propriété et l’assurance-vie2. La dépense fiscale liée au dispositif est restée estimée en projet de loi de finances à un montant supposé de 500 M€ par an de 2011 à 2024, avant d’être actualisée à 800 M€ dans le projet de loi de finances pour 2025. La présente évaluation montre que le coût du dispositif a été très supérieur à cette estimation au cours des deux dernières années.
 
@@ -215,7 +212,6 @@ La dépense fiscale a ainsi fortement augmenté entre 2020 et 2024, passant de 1
 L’essentiel de l’avantage fiscal est lié à l’exonération de 75 % sur l’actif transmis, le coût de la réduction additionnelle de 50 % pour donation en pleine propriété avant 70 ans ne représentant qu’environ 100 M€ au sein de ce montant en 2024.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Cette dépense fiscale est très concentrée : 65 % de son montant est imputable à 1 % des donataires et héritiers (soit 110 personnes en 2024). L’avantage fiscal moyen dont bénéficient ces derniers est de 30 M€, contre 500 000 € en moyenne pour l’ensemble des donataires et héritiers sous pacte Dutreil.
 
@@ -256,7 +252,6 @@ L’étude de l’IPP montre une augmentation des changements de contrôle des e
 Enfin, l’analyse des secteurs d’activité bénéficiant du pacte Dutreil montre que l’industrie, souvent citée par les promoteurs du dispositif au soutien de la souveraineté économique et de la préservation du tissu productif, ne représente qu’une part minoritaire des entreprises transmises et de la dépense fiscale : sur la période 2018-2024, les PME-ETI industrielles représentent 13 % des entreprises transmises sous pacte Dutreil et 15 % de l’avantage fiscal. Dans le cas de secteurs réglementés (pharmacies, cabinets d’experts-comptables, etc.), les objectifs de pérennité des entreprises et d’emploi dépendent bien davantage du régime règlementaire qui leur est appliqué que d’un dispositif fiscal ciblé sur la transmission familiale.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Il est par ailleurs difficile d’évaluer les effets du pacte Dutreil au regard des objectifs diffus touchant à la souveraineté économique et à la préservation du tissu productif, voire d’un « savoir-faire » national. À ce titre, un ciblage du dispositif sur l’industrie et sur certains services resterait cohérent avec ses objectifs, un tel ciblage pouvant viser par exemple les entreprises exposées à la concurrence internationale ou relevant d’enjeux de souveraineté.
 
@@ -339,7 +334,6 @@ Pour réaliser cette évaluation, elle s’est appuyée sur des données, jamais
 [^3]: 3 Cour des comptes, Les droits de succession, communication à la commission des finances de l’Assemblée nationale, juin 2024.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Après un premier chapitre consacré à la place des entreprises familiales dans l’économie française et à une présentation du pacte Dutreil (I), le présent rapport est ordonné autour de quatre questions évaluatives :
 
@@ -374,7 +368,6 @@ Les entreprises familiales, contrôlées par une ou des familles, sont très pr�
 [^5]: 5 « Overview of Family Business Relevant Issues – Research, Networks, Policy Measures and Existing Studies », groupe d’experts de la Commission européenne, 2009.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 1 - Des entreprises familiales qui représentent la moitié des PME et des ETI
 
@@ -415,7 +408,6 @@ S’agissant des entreprises cotées au CAC 40, le poids des entreprises familia
 [^12]: 12 METI, Cartographie des ETI familiales en France, juin 2021. 13 36 % avec un actionnariat familial majoritaire, 12 % avec un actionnariat familial minoritaire. 14 Sur un total de 5 400 ETI. 15 Les chiffres 2025 pourraient être différents au vu de l’évolution des cours de bourse. 16 Chaire Entreprises familiales de Dauphine, Les entreprises familiales en France : quelles empreintes macroéconomiques , novembre 2024.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### B - L’organisation de la transmission des entreprises familiales, une étape essentielle pour leur pérennité
 
@@ -458,7 +450,6 @@ Le coût fiscal de la transmission est également mentionné comme un facteur de
 [^21]: 21 BPCE l’observatoire, Cessions-transmissions d’entreprise, Conférence de l’université Paris Dauphine, mars 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Certaines transmissions s’accompagnent de l’entrée d’un investisseur minoritaire au capital, soit pour financer le coût fiscal de la transmission, soit afin d’apporter des ressources financières au dirigeant-actionnaire en vue de la retraite, soit dans l’optique de renforcer la gouvernance. Si l’entrée d’un tiers au capital peut constituer une opportunité, c’est aussi un risque puisque c’est souvent un changement profond dans des entreprises qui se sont développées avec un actionnaire familial unique.
 
@@ -499,7 +490,6 @@ Saisi de ces dispositions, le Conseil constitutionnel a rappelé dans sa décisi
 [^24]: 24 https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:31994H1069. 25 CC, 28 décembre 2018 n° 2018-777 DC.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La loi26 de finances pour 2024 a apporté de nouvelles modifications et clarifications. N’est ainsi pas éligible au pacte Dutreil une société ayant pour activité la gestion de son propre patrimoine mobilier ou immobilier (ces précisions visaient à revenir sur la jurisprudence récente de la Cour de cassation, qui avait admis l’éligibilité de certaines activités telles que la location meublée et de locaux munis du matériel nécessaire à leur exploitation27). Par ailleurs, la loi de finances a confirmé l’éligibilité des holdings animatrices de groupe28 en précisant que l’activité éligible doit constituer l’activité « principale » de la société concernée. Ces dernières dispositions visent ainsi à légaliser la solution jurisprudentielle dégagée par le Conseil d’État s’agissant des sociétés opérationnelles29 et par la Cour de cassation s’agissant des sociétés holdings animatrices de leur groupe30.
 
@@ -538,7 +528,6 @@ Le double objectif de pérennité de l’actionnariat et de la gouvernance famil
 [^32]: 32 Voir Chapitre V.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : le pacte Dutreil
 
@@ -569,7 +558,6 @@ En termes de formalisme, un certain nombre de pièces sont attendues au moment d
 [^33]: 33 Cass. Com. 24 janvier 2024 n° 22-10413 : dans le cas examiné par la Cour, le donateur avait transmis les titres de sa société, dans laquelle il continuait à exercer une fonction de direction. Postérieurement à la donation, un des donataires avait été nommé membre du directoire et directeur général de la société. Toutefois, il avait démissionné de ses fonctions 2 ans et demi après la donation. Au cas présent, une autre donataire était vice-présidente du Conseil de surveillance. Or si la présidence du Conseil de surveillance est bien une fonction de direction éligible, il n’en est rien de celle de vice-président. Il en résulte qu’aucun des donataires n’exerçait une fonction de direction au terme du délai de 3 ans suivant la donation. 34 Obligations déclaratives précisées au e de l’article 787 B. 35 L’enquête conduite par le Conseil supérieur du notariat indique que les notaires seraient favorables à la suppression de cette attestation. Son caractère obligatoire n’emporte cependant pas de conséquences décisives : la DGFiP déconseille aux services locaux de remettre en cause le dispositif Dutreil pour des motifs formels alors même que les conditions de fond du dispositif sont respectées. La DGFiP ayant été saisie, dans un cas particulier, d’une omission de production de l’attestation, elle a précisé que le dépôt tardif de cette dernière, au-delà du délai légal de trois mois, n’était pas de nature à remettre en cause le dispositif dès lors que l’ensemble des conditions de fond étaient satisfaites.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 3 - Une direction de l’entreprise qui n’est pas systématiquement exercée par un membre de la famille
 
@@ -638,7 +626,6 @@ Dans un deuxième exemple, Monsieur Y ne donne que la nue-propriété de la tota
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Pour quelques exemples de transmissions de Madame X ou de Monsieur Y à ses deux enfants, les taux effectifs d’imposition sont les suivants en fonction de la valeur de l’entreprise.
 
@@ -703,7 +690,6 @@ Indépendamment des contrôles décidés sur la base de renseignements ou en rai
 [^39]: 39 Méthode permettant d'analyser et de recouper toutes les informations dont la DGFiP dispose aux fins d’y repérer des profils de fraude.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Ainsi, entre 2013 et 2023, les services fiscaux, sur la base des articles 787B et 787C du CGI, ont réalisé 626 rappels41 pour un montant total de rehaussement de 208,3 M€ en droits. Le nombre de rehaussements varie entre 38 et 77 selon les années avec un montant moyen rappelé par dossier compris entre 159 000 € et 678 000 € selon les années42. Ces rappels sont principalement justifiés par le non-respect de la condition de durée de conservation des titres, qui concerne plus de 66 % des rappels sur la période.
 
@@ -740,7 +726,6 @@ Venant à la suite de plusieurs rapports parlementaires ou administratifs, l’I
 [^43]: 43 Ce contrôle relève dans la plupart des cas de la prescription sexennale prévue à l’article L. 186 du LPF. 44 IGF, Suivi et mesure de la performance des dépenses fiscales du programme 134, juin 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’absence d’évaluation du pacte Dutreil s’explique largement par le manque de données disponibles. C’est au vu de cette carence notable que le plus récent rapport de la Cour consacré aux droits de succession, publié en septembre 2024, comportait une recommandation selon laquelle « la réalisation, par l’administration, d’une étude statistique sur les droits de succession et de donation, comportant notamment des données exhaustives relatives à la composition des patrimoines des défunts, la répartition des assujettis aux droits de succession par tranche d’imposition et selon la relation aux défunts, et les bénéficiaires des différentes exonérations et réductions, en particulier en matière d’assurance-vie, de transmission d’actifs professionnels et de démembrement de propriété, permettrait d’anticiper avec précision les effets des réformes envisagées »45. Mais à ce jour, la DGFiP ne s’est pas dotée d’un système d’information permettant l’évaluation des DMTG et des dispositifs dérogatoires46.
 
@@ -783,7 +768,6 @@ Par ailleurs, à la demande de la Cour, le Conseil supérieur du notariat a men�
 [^47]: 47 Certaines transmissions sont saisies par les agents des services fiscaux sans le code « 787 » qui renvoie aux articles 787 B et 787 C du code général des impôts définissant le pacte Dutreil. Si l’absence de saisie des codes 787 permet un gain de temps dans les services d’enregistrement, elle n’est pas systématiquement réservée aux dossiers à faible enjeu financier puisque des transmissions Dutreil à hauteur de plusieurs dizaines de millions d’euros sont saisies sans l’article 787 chaque année.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### I - Un nombre de transmissions sous pacte Dutreil en forte hausse depuis 2017
 
@@ -824,7 +808,6 @@ Ce travail d’analyse conduit donc à revoir à la hausse les ordres de grandeu
 Une donation d’entreprise sous pacte Dutreil recouvre des réalités diverses. Celle-ci peut porter sur la totalité des parts sociales en une seule fois, ou à l’inverse ne concerner qu’une petite fraction d’entre elles. Dans les PME et ETI où le donateur appartient à la 1ère ou 2ème génération depuis la création, le nombre de donataires familiaux est réduit et le transfert des parts sociales s’accompagne plus fréquemment d’un transfert de la direction, qui peut être progressif. Sur la période 2005-2024, le nombre d’opérations de donation de parts d’une entreprise se situe le plus souvent entre un et trois49. Quand l’entreprise est plus ancienne, que les actionnaires familiaux se comptent en dizaines voire en centaines, et même si l’entreprise est couverte par un seul ou quelques pactes, chaque actionnaire peut ne posséder que quelques pourcents, voire quelques dixièmes de pourcents du capital ; plusieurs donations portant sur la même entreprise (en général une ou plusieurs holdings) peuvent alors intervenir quasiment chaque année et ne s’accompagnent pas de changements dans la direction de l’entreprise, la majorité des actionnaires familiaux ne prenant pas part aux organes de gouvernance. Ce dernier cas reste très minoritaire mais concerne de très grandes entreprises, qui organisent et formalisent alors en général la gouvernance familiale en parallèle et en cohérence avec le pacte Dutreil, notamment au sein de holdings familiales.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Entre 2021 et 2023, les donations en nue-propriété avec réserve d’usufruit (éventuellement accompagnées de donations en pleine propriété d’une autre fraction des parts de la même entreprise) représentaient environ un quart de l’ensemble des donations ; cette proportion passe à un tiers en 2024. La majorité des donations portant sur les montants d’actifs les plus élevés en 2023-2024 sont réalisées en nue-propriété. Dans certains cas, plus rares, dont la Cour a eu connaissance, l’usufruit peut être temporaire : le donateur perçoit l’usufruit pendant quelques années avant que celui-ci revienne au donataire. Ce schéma permet en général d’attendre qu’un enfant encore jeune (mineur ou jeune adulte) soit davantage « responsabilisé »50 avant de percevoir les revenus de l’usufruit, et il réduit en outre le montant d’actif taxable du fait de l’abattement lié au démembrement de propriété.
 
@@ -859,7 +842,6 @@ Enfin, si les données de la DGFiP ne permettent pas d’identifier l’origine 
 [^51]: 51 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### 3 - En majorité, des donateurs âgés de 50 à 70 ans et des donataires de 18 à 40 ans
 
@@ -906,7 +888,6 @@ Le panorama statistique des entreprises transmises en ayant recours à un pacte 
 [^52]: 52 Certains Siren figurant dans les entreprises « Dutreil » correspondent à des activités non éligibles au dispositif : ce sont pour l’essentiel des sociétés civiles immobilières (SCI) qui ont fait l’objet d’une saisie globale lors de la donation, mais qui en réalité doivent être exclues de l’analyse. En outre, comme signalé supra, des entreprises n’ayant pas fait l’objet d’un pacte Dutreil d’après les données de la DGFiP ont été réintégrées dans le champ étudié. 53 Les numéros Siren déclarés dans les actes de transmission portent sur l’entité qui fait l’objet du pacte Dutreil, mais lorsqu’il y a plusieurs entités au sein d’un groupe (holding et filiales), la DGFiP ne dispose pas de l’ensemble des Siren des filiales. Il a donc fallu reconstituer ici les groupes, en utilisant les données LIFI de l’Insee qui décrivent les détentions capitalistiques entre sociétés.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les entreprises présentes dans le panorama statistique ci-dessous sont décrites indépendamment de la quotité de parts sociales ayant fait l’objet d’une transmission. En effet, l’objectif ici n’est pas de décrire l’actif transmis (cf. supra) ni la dépense fiscale (cf. infra), qui sont directement liés à la quotité et à la valeur des titres transmis, mais bien les entreprises elles-mêmes.
 
@@ -963,7 +944,6 @@ En moyenne entre 2018 et 2024, les entreprises transmises chaque année sous pac
 [^54]: 54 Insee, « Une hausse du chiffre d’affaires de l’industrie dans un contexte d’inflation élevée », Insee Analyses n°101, décembre 2024.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t149 pages=50 -->
 - **Titre** : Tableau n° 6 : part des entreprises « Dutreil » dans le nombre d’entreprises, la valeur ajoutée et l’emploi selon leur taille sur la période 2018-2024
@@ -1004,7 +984,6 @@ QUI SONT LES BÉNÉFICIAIRES DU PACTE DUTREIL ET QUELLES SONT LES ENTREPRISES CO
 Source : Cour des comptes
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 _______________________________ CONCLUSION ______________________________
 
@@ -1035,7 +1014,6 @@ Le montant des droits dus ne peut pas être estimé de manière exhaustive à pa
 [^56]: 56 Ce retour sur investissement ne peut pas être chiffré en l’absence d’un modèle macro-économique complet, qui serait particulièrement complexe à élaborer. Dans le cadre du comité d’accompagnement de l’évaluation, l’Association française des entreprises privées (Afep) a produit une note analysant les conséquences sur l’investissement et sur l’emploi d’une hausse des dividendes versés à l’actionnaire pour rémunérer le coût de l’impôt sur les successions. La note conclut qu’une hausse des droits de mutation sur les transmissions d’entreprises se traduit par une perte de recettes pour les administrations publiques. Cette analyse théorique n’est cependant pas étayée par un bouclage macro-économique ou par un chiffrage des effets décrits.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 DGFiP a fourni à la Cour les données de Gold portant sur l’année 2023, mais il n’a pas été possible de les exploiter utilement car les PDPF relatifs aux seuls pactes Dutreil n’y sont pas identifiables. Pour ces dossiers, le montant des droits dus a été reconstitué par la Cour en consultant les actes notariés numérisés pour les dossiers à enjeu financier57.
 
@@ -1076,7 +1054,6 @@ La méthodologie détaillée est présentée en annexe n°4.
 L’estimation de la Cour sur la période 2018-2022 a été réalisée sans traitements des dossiers pour lesquels le calcul de la dépense fiscale n’est pas possible sans remonter à l’acte notarié numérisé. Sur la base des dossiers identifiables en Dutreil, la dépense fiscale est comprise entre 1,1 et 1,6 Md€, sauf pour l’année 2020 au titre de laquelle celle-ci est estimée à 1,2 Md€, dont 1,1 Md€ sur les seuls pactes Dutreil identifiés comme tels dans les données de la DGFiP, soit un ordre de grandeur supérieur au chiffrage de 800 M€ du projet de loi de finances pour 2025 établi lui aussi sur des données de 2020.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : évolution de la dépense fiscale entre 2018 et 2024, en Md€
 
@@ -1115,7 +1092,6 @@ La dépense fiscale est concentrée sur le dernier centile, qui représente 65 %
 [^60]: 60 « Repenser l’héritage », Notes du conseil d’analyse économique, n°69, décembre 2021 et « Repenser l’héritage : analyses supplémentaires », Focus n°077-2021, décembre 2021. Les données utilisées par le CAE pour son estimation étaient beaucoup moins fines que celles utilisées par la Cour, et les méthodologies diffèrent.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t149 pages=58 -->
 - **Titre** : Tableau n° 7 : concentration de la dépense fiscale par donataire en 2024
@@ -1190,7 +1166,6 @@ Un second effet espéré sur la performance est lié à la stabilité de la gouv
 [^61]: 61 Laurent Bach, Antoine Bozio, Etienne Fize, Arthur Guillouzouic, Clément Malgouyres, L’impact économique des transmissions d’entreprises réalisées avec un pacte Dutreil, IPP, juin 2025.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Pour étudier si de tels effets se manifestent dans le cas de transmissions Dutreil par comparaison avec les transmissions sans recours au dispositif, la Cour et l’IPP ont exploité les données de transmissions d’entreprises de la DGFiP sur l’ensemble de la période 2005-2024, suivant la méthodologie décrite ci-dessous.
 
@@ -1231,7 +1206,6 @@ S’agissant des successions, la comparaison des 725 entreprises Dutreil avec le
 En termes de secteur d’activité, le secteur primaire est légèrement sur-représenté parmi les entreprises Dutreil (11 % contre 7 %). Le poids de l’industrie, minoritaire, est similaire dans les deux groupes (entre 20 et 22 %).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 #### B - L’impact sur la gouvernance, le capital et la pérennité des entreprises
 
@@ -1264,7 +1238,6 @@ Lecture : l’axe des ordonnées correspond à des pourcentages, de 6 % à 12 % 
 L’évolution des dividendes pourrait donc résulter de changements dans la politique de financement interne au groupe que les entreprises rejoignent après la transmission, et non de contraintes liées au paiement des droits de mutation.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : évolution du ratio dividendes sur capitaux propres avant et après la transmission
 
@@ -1297,7 +1270,6 @@ La comparaison du taux d’investissement avant et après la transmission entre 
 [^64]: 64 Le taux de profitabilité étudié par l’IPP est le rapport entre l’excédent brut d’exploitation et l’actif tangible.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 S’agissant enfin de la profitabilité, le graphique n °6 montre une baisse dans les deux groupes d’entreprises : le ROA (return on assets) baisse de 8 points de pourcentage en neuf ans, et est ainsi divisé par deux pour le groupe Dutreil. C’est probablement l’effet d’un échantillon mécaniquement constitué d'entreprises arrivées à un stade de maturité prononcé. La baisse tendancielle est similaire dans les deux groupes, et est même un peu plus marquée dans le groupe Dutreil. On n’observe donc pas d’effet favorable de la transmission sous pacte Dutreil sur la profitabilité.
 
@@ -1330,7 +1302,6 @@ Enfin, deux dimensions complémentaires ont été intégrées à l’analyse com
 Les activités de mécénat, identifiées par le crédit d’impôt mécénat et généralement attachées au territoire d’implantation de l’entreprise, n’évoluent pas non plus de manière plus dynamique après la transmission mais sont plus importantes parmi les entreprises Dutreil.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 _______________________________ CONCLUSION ______________________________
 
@@ -1359,7 +1330,6 @@ Ce chapitre passe donc en revue le niveau de l’avantage fiscal, l’assiette d
 Le juste paramétrage de l’avantage fiscal consenti aux bénéficiaires du pacte Dutreil repose sur une question de fond : à partir de quel montant l’impôt sur la transmission fragilise l’entreprise et dépasse, de ce fait, le seul intérêt de l’actionnaire familial ? C’est une question centrale mais à laquelle il n’est pas aisé de répondre, aucune étude ne venant la documenter dans le cas français.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Plusieurs approches peuvent être présentées pour justifier l’existence d’un régime favorable, indépendamment de sa générosité par rapport au droit commun : en comparant le régime français à la fiscalité de la transmission d’entreprise en Europe, en rapprochant le montant de l’impôt dû de celui des dividendes potentiellement versés par l’entreprise pour l’acquitter, et en observant les comportements de recours aux facilités de paiement de l’impôt.
 
@@ -1398,7 +1368,6 @@ L’enquête menée auprès des notaires indique que les paiements différés et
 [^68]: 68 Soit 45 % de 150. 69 Du point de vue du donataire, payer un impôt au taux marginal maximal de 45 % sur la valeur de l’entreprise peut se comparer au rachat d’une entreprise à 45 % de sa valeur au maximum.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Selon les notaires rencontrés, le nantissement sur les titres de l’entreprise éligible au PDPF n’est pas accepté par tous les services fiscaux. Les services des DDFiP que la Cour a rencontrés ont souligné pour leur part que la mise en œuvre d’un PDPF est exigeante de par le risque de pertes pour les finances publiques et pour les comptables. Les services maintiennent ainsi une surveillance des titres tout au long de la durée du différé de paiement. Plusieurs notaires ont aussi fait valoir que le faible recours à ce mécanisme était en réalité la conséquence même du dispositif Dutreil et de son abattement avantageux, qui permet aux donateurs ou aux donataires de disposer des liquidités pour payer immédiatement les droits dus. Dans le cas contraire, les familles préfèrent souvent se tourner vers leurs banques partenaires plutôt que de solliciter un différé de paiement auprès de l’administration.
 
@@ -1443,7 +1412,6 @@ Dès lors que la société exerce à titre principal une activité éligible, el
 [^70]: 70 « Il n’est pas exigé que la société exerce à titre exclusif les activités citées au I-A-2 § 15 ; il suffit qu’elle les exerce de façon prépondérante de sorte qu'elles constituent son activité principale. » https://bofip.impots.gouv.fr/bofip/6509-PGP.html/identifiant%3DBOI-ENR-DMTG-10-20-40-10-20240530.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Cette situation est contraire aux objectifs affichés du dispositif lorsque des actifs non professionnels sont détenus pour des montants importants par une société opérationnelle (placements financiers ou immobiliers notamment), l’administration devant démontrer que ces actifs patrimoniaux sont d’une importance telle qu’ils « déqualifient » l’activité globale de la société pour contester son éligibilité à l’exonération Dutreil.
 
@@ -1503,7 +1471,6 @@ Une première réforme consisterait à limiter l’avantage fiscal aux seuls act
 [^71]: 71 Par mesure de simplification et pour éviter une évaluation particulière de chaque actif social, seuls les actifs non affectés pourraient être évalués et déduits de l’assiette exonérée en vertu du dispositif Dutreil.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Cette mesure serait en cohérence avec les dispositifs fiscaux étrangers homologues du pacte Dutreil, qui ciblent les seuls actifs professionnels (Allemagne, Belgique et Royaume-Uni).
 
@@ -1550,7 +1517,6 @@ En complément de la donation, le donateur peut également céder une partie de 
 [^74]: 74 En Allemagne, le montant de la trésorerie est ainsi plafonné beaucoup plus bas qu’en France et sont explicitement non éligibles les participations dans les sociétés de capitaux inférieures à 25 %, les objets d’art et collections, les pierres précieuses, les voitures anciennes, les yachts, les terrains et droits assimilés mis à disposition de tiers pour leur utilisation. Cf. Clément Allauzen, « Dispositif fiscal et proratisation de l’exonération, la nécessaire comparaison avec le dispositif allemand », Solution Notaire Hebdo, avril 2025. 75 Son nom est inspiré du leverage buy out (LBO), c’est-à-dire le recours à un effet de levier pour financer une reprise d’entreprise. 76 Ce cumul est autorisé par l’article 787 B – paragraphe f du code général des impôts. 77 Certaines conditions sur l’objet social, l’actif, la détention et la direction de la holding encadrent le dispositif. 78 En revanche les attributaires d’une soulte ne peuvent bénéficier du paiement différé et fractionné de l’impôt dû.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Ce dispositif qui peut s’entendre du point de vue de l’entreprise pose la question de son équité fiscale. Le bénéfice de l’exonération de 75 % pour des descendants qui quittent l’entreprise familiale, peut certes inciter les détenteurs de l’entreprise à ne pas conserver au capital des actionnaires peu motivés et peu intéressés par l’entreprise et par son développement. Néanmoins, du point de vue de l’équité fiscale, il est permis de s’interroger sur la légitimité de cet avantage fiscal par rapport au droit commun des transmissions vis-à-vis de donataires ou d’héritiers qui se désengagent de l’entreprise transmise, à rebours de la finalité du pacte Dutreil.
 
@@ -1585,7 +1551,6 @@ La mise en regard des objectifs assignés au pacte Dutreil avec les conditions d
 [^80]: 80 À titre purement illustratif du mécanisme : le taux de l’exonération partielle pourrait être de 25 % la 5ème année, de 50 % la 6ème, de 75 % à partir de la 7ème, l’avantage Dutreil étant alors définitivement et intégralement acquis.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 #### A - À l’origine, un objectif de protection et de développement des PME-ETI industrielles qui semblait prioritaire
 
@@ -1622,7 +1587,6 @@ Le ciblage des entreprises exposées à la concurrence internationale répondrai
 [^82]: 82 Voir les statistiques mensuelles de la Banque de France. Voir aussi DGE, « Comment expliquer l’augmentation des faillites d’entreprises », Théma n° 28, février 2025. 83 DGE, op. cit. : outre le levier fiscal, il existe des dispositifs de soutien pour faciliter l’accès à des liquidités pour les repreneurs, des plateformes de mise en relation entre cédants et repreneurs, des diagnostics pré-transmission pour réduire les asymétries d’information, des dispositifs d’accompagnement post-reprise. 84 À titre illustratif, une typologie des secteurs exposés et abrités identifie 6,5 millions d’emplois exposés à la concurrence internationale, dont 2,6 millions dans les industries manufacturières, 3,1 millions dans les services et 0,8 million dans l’agriculture et les industries minières. Voir Philippe Frocain et Pierre Noël Giraud, « L’évolution de l’emploi dans les secteurs exposés et abrités en France », Économie et Statistiques n°503-504, 2018.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Un tel ciblage du dispositif fiscal en faveur de la transmission d’entreprise sur celles qui sont exposées à la concurrence internationale n’existe pas ailleurs en Europe, étant rappelé que les dispositifs étrangers sont déjà plus restrictifs que le pacte Dutreil. Ce serait donc une innovation que de l’introduire en France.
 
@@ -1671,7 +1635,6 @@ Le premier axe de réforme, qui apparaît comme un socle minimal, rassemble quat
 - le taux de l’abattement pourrait être réduit en cas de revente des titres pendant une période dont la durée serait à définir, après la fin de l’engagement individuel. L’avantage fiscal consenti au moment de la transmission serait donc provisoire, comme aujourd’hui, mais le resterait pendant une période plus longue ; à défaut, la durée de l’engagement individuel de conservation pourrait être allongée.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 #### B - Deuxième axe de réforme : une réduction de la dépense fiscale au moyen d’une baisse du taux d’abattement et de mesures additionnelles visant à mieux cibler le dispositif
 
@@ -1724,7 +1687,6 @@ AFEP ............. Association française des entreprises privées BPCE ........
 <!-- /sommaire -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : composition du comité d’accompagnement et liste des personnes rencontrées
 
@@ -1779,7 +1741,6 @@ Administration allemande
 - Ministère fédéral des finances
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : évolution historique du dispositif
 
@@ -1842,7 +1803,6 @@ L’article 40 de la loi du 28 décembre 2018 de finances pour 2019 introduit pl
 - modification, afin de tenir compte des droits de vote double, des seuils minimums de détention requis pour la souscription d’un engagement collectif de conservation. Ceux-ci sont fixés respectivement à 10 % des droits financiers et 20 % des droits de vote pour les sociétés dont les titres sont admis à la négociation sur un marché réglementé ou à 17 % des droits financiers et 34 % des droits de vote pour les sociétés non cotées ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 - élargissement du champ des engagements réputés acquis à la détention indirecte d’une société et prise en compte des titres détenus par le concubin notoire ;
 
@@ -1895,7 +1855,6 @@ Un engagement individuel de conservation doit suivre l’engagement collectif lo
 Enfin, il est exigé l’exercice d’une activité au sein de la société : l’un des associés signataires de l’engagement collectif de conservation ou l’un des donataires, héritiers ou légataires doit exercer dans la société, pendant la durée de l’engagement collectif et pendant les trois années qui suivent la date de la transmission, son activité professionnelle principale s’il s’agit d’une société de personnes (visée aux articles 8 et 8 ter du CGI) ou une fonction de direction (énumérée au 1° du 1 du III de l’art 975 du CGI).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : données et méthodologie du calcul de la dépense fiscale
 
@@ -1944,7 +1903,6 @@ Schématiquement, pour chaque donataire figurant dans un dossier saisi, les rapp
 [^87]: 87 Le montant saisi par les services de la DGFIP a été redressé lorsqu’il semblait incohérent avec les autres données fiscales disponibles. Le nombre d’occurrences relevées est marginal. 88 Le montant saisi par les services de la DGFIP a été redressé lorsqu’il semblait incohérent avec les possibilités ouvertes par la réglementation. Le nombre d’occurrences relevées est marginal.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 4- application du barème des DMTG sauf lorsque l’application d’un taux unique a été identifiée (tranche de 45 %),89
 
@@ -1999,7 +1957,6 @@ Cette enquête a été diligentée par le Conseil supérieur du notariat (CSN) a
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ###### Q4 : Au cours des 5 dernières années (2020 à 2024), combien au total avez-vous reçu d’engagements collectifs de conservation (compter 1 en cas d’engagements multiples pour un même dossier, ou sur plusieurs filiales en cas de société interposée) ?
 
@@ -2086,7 +2043,6 @@ b) Au moins un des donataires était présent dans l’entreprise (salarié, man
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ###### Q8 : Lors d’une transmission d’entreprise utilisant un pacte Dutreil, la motivation qui vous est exprimée est-elle l’anticipation d’une vente ultérieure de l’entreprise ?
 
@@ -2152,7 +2108,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ###### Q12 : La volonté de conserver l’entreprise dans le cadre familial est exprimée dans :
 
@@ -2228,7 +2183,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ###### Q17 : Lorsque vous rencontrez des difficultés d’analyse de l’éligibilité à un pacte Dutreil, est-ce lié à (plusieurs réponses possibles) ?
 
@@ -2300,7 +2254,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ###### Q18 : Avez-vous constaté des contrôles administratifs du dispositif Dutreil, dans le cadre de cession de l’entreprise avant la fin de l’engagement collectif/individuel ?
 
@@ -2362,7 +2315,6 @@ Les suggestions les plus fréquemment citées sont les suivantes :
 - Une définition plus claire de la holding animatrice vs société interposée.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 - Un rescrit de conformité au formalisme et délai de réponse allégé.
 
@@ -2449,7 +2401,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ###### Q10 : Quelle est la motivation qui vous est exprimée lors de la conclusion d’un pacte Dutreil (par ordre de priorité : 1 – 2 - 3) ?
 
@@ -2530,7 +2481,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ###### Q15 : Recevez-vous des transmissions sous pacte Dutreil au profit de petits-enfants ?
 
@@ -2610,7 +2560,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ###### Q18 : Avez-vous constaté des contrôles administratifs du dispositif Dutreil, dans le cadre de cession de l’entreprise avant la fin de l’engagement collectif/individuel ?
 
@@ -2659,7 +2608,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ##### Annexe n° 6 : comparaisons internationales
 
@@ -2716,7 +2664,6 @@ De nombreuses sociétés familiales sont des fondations familiales. Dans ce cadr
 [^93]: 93 Il est prévu un abattement supplémentaire de 150 000 € sur les donations au-delà de l’abattement de droit commun pour les petites entreprises (qui diminue jusque 3 M€ d’actifs). 94 Ce report de six mois s’applique lorsque le règlement des droits entraine des « difficultés considérables ». Cette difficulté considérable est définie comme étant la situation où le donataire/héritier doit souscrire un crédit, ou céder de son patrimoine disponible, afin d’acquitter les droits.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 <!-- tableau id=p122-t286 pages=122 -->
 - **Titre** : Tableau n° 10 : exonérations des transmissions d'entreprises de plus de 26 M€ en vertu de l'examen du besoin d'exonération prévu par l’article 28a ErbStG par année d'avis d'imposition (en milliers d'€ ; sources Bundestag et Destatis)
@@ -2779,7 +2726,6 @@ Les droits de succession sont de 4 % pour les bénéficiaires en ligne directe q
 [^95]: 95 La valeur retenue en Allemagne est la valeur vénale, comme en France. L’administration fiscale allemande indique cependant une méthode afin d’obtenir une telle valeur. Il est possible de se détourner d’une telle méthode à condition de justifier que la méthode choisie est plus adaptée. Il est donc possible d’arriver à des valorisations très similaires aux valorisations françaises. En France, les méthodes énoncées par l’administration fiscale ne sont qu’indicatives. Le bénéficiaire est libre de déterminer par la méthode voulue la valorisation de la société. Peuvent par ailleurs s’appliquer des décotes justifiées, par exemple -10% pour l’illiquidité des titres.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Le bénéfice s’applique à condition que les ayants droit poursuivent l’exercice de l’activité d’entreprise ou détiennent le contrôle pendant une période d’au moins cinq ans à compter de la date de transfert.
 
@@ -2830,7 +2776,6 @@ Les donations réalisées depuis plus de 7 ans avant le décès du donateur ne s
 [^96]: 96 Business Relief for Inheritance Tax, https://www.gov.uk/business-relief-inheritance-tax.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 L'abattement peut conduire à une exonération totale de l'impôt sur les successions lorsque le taux de 100% s’applique sur la valeur des intérêts dans une entreprise et des actions d'une société non cotée, pour autant que l'entreprise ne soit pas simplement une société de portefeuille pour d'autres investissements. L'allégement couvre donc à la fois les entreprises et les sociétés de personnes où le défunt exerçait un contrôle sur l'entreprise, et les actions d'entreprises non cotées en Bourse où le défunt n'était qu'un investisseur sans lien de dépendance.
 
@@ -2871,7 +2816,6 @@ La littérature économique sur les avantages et inconvénients de la transmissi
 [^98]: 98 David Sraer et David Thesmar, “Performance and Behavior of Family firms: Evidence from the French Stock Market”, Journal of the European Economic Association, 2007. Voir aussi par exemple Andrea Bassanini, Thomas Breda, Eve Caroli et Antoine Rebérioux, “Working in family Firms: Paid less but more secure ?”, The Industrial & Labor Relations Review, 2013. 99 Landier, A., Nair, V.B. & Wulf, J. (2009). « Trade-Offs in Staying Close: Corporate Decision Making and Geographic Dispersion.”, The Review of Financial Studies, vol. 22(3) et Bassanini, A., Brunello, G. & Caroli, E. (2017). “Not in My Community: Social Pressure and the Geography of Dismissals.”, Journal of Labor Economics, vol. 35(2). 100 En Allemagne, le « Mittelstand » est une catégorie culturelle courante pour désigner des entreprises de toutes tailles, familiales et indépendantes, attachées à leur territoire. 101 John Asker, Joan Farre-Mensa and Alexander Ljungqvist, “Corporate investment and Stock Market Listing: A puzzle?”, The Review of Financial Studies, 2015.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 D’après une étude106 portant sur les successions de dirigeants d’entreprises (et non sur la détention du capital) réalisée sur le champ des entreprises de plus de 20 salariés entre 1997 et 2002, les successions familiales pourraient avoir des effets négatifs sur la rentabilité et la probabilité de faillite.
 

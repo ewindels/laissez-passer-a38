@@ -124,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Outre-mer
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -147,7 +146,6 @@ Le ministère délégué chargé des outre-mer coordonne, sous l’autorité du 
 ##### Les moyens de la mission s’élèvent à 2.904 M€ en AE et 2.658 M€ en CP, soit une hausse de 185 M€ en AE et 115 M€ en CP par rapport à 2023, traduisant l’engagement de l’État pour financer le développement des territoires d’outre-mer et les accompagner dans la concrétisation de leurs projets.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Outre-mer Mission 9 -->
 
 ##### Les principaux déterminants de cette progression sont les suivants :
 
@@ -191,7 +189,6 @@ Le ministère délégué chargé des outre-mer coordonne, sous l’autorité du 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Outre-mer Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### OBJECTIF 3 : Mieux répondre au besoin de logement social (P123)
 
@@ -207,7 +204,6 @@ Le ministère délégué chargé des outre-mer coordonne, sous l’autorité du 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Outre-mer Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -249,7 +245,6 @@ Le ministère délégué chargé des outre-mer coordonne, sous l’autorité du 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Outre-mer Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -296,7 +291,6 @@ Le ministère délégué chargé des outre-mer coordonne, sous l’autorité du 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Outre-mer Mission 13 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -334,7 +328,6 @@ Le ministère délégué chargé des outre-mer coordonne, sous l’autorité du 
 ##### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Emploi outre-mer Programme n° 138 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -361,7 +354,6 @@ Les actions menées par la direction générale des outre-mer, à travers le pro
 Le programme 138 finance également des programmes spécifiques comme « cadres d’avenir ». Visant à promouvoir la formation de cadres intermédiaires et supérieurs locaux pour soutenir le développement économique et social des territoires, le dispositif intègre en 2024 la Martinique, en complément des territoires déjà entrés dans l’expérimentation lancée en 2023.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Emploi outre-mer Programme n° 138 17 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -376,7 +368,6 @@ Le programme 138 finance également des programmes spécifiques comme « cadres
 ##### INDICATEUR 2.2 : Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Emploi outre-mer Programme n° 138 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -417,7 +408,6 @@ Période de référence : les données prises en compte pour le calcul de cet i
 Si l’indicateur est > 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est supérieur au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de métropole.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Emploi outre-mer Programme n° 138 19 -->
 
 Si l’indicateur = 0  : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est identique au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de métropole.
 
@@ -453,7 +443,6 @@ L’action du SMA se caractérise par deux démarches complémentaires concouran
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Emploi outre-mer Programme n° 138 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -498,7 +487,6 @@ Fruit de la conscription, le service militaire adapté était initialement tourn
 Le SMA s’était fixé, comme objectif a minima 30 % de jeunes femmes parmi ses volontaires. Cette cible a été atteinte en 2022. Les efforts se poursuivent pour renforcer l’attractivité auprès de ce public qui représente 50 % de la cible potentielle. D’importants écarts entre territoires témoignent d’approches différentes à l’égard de ce dispositif militaire particulier (21 % de jeunes filles à La Réunion pour 48 % en Nouvelle-Calédonie). Les maternités précoces sont également plus courantes au sein du public visé et représente un frein pour nombre de mères célibataires (Antilles). Le programme de création de crèche au sein des régiments en cours de développement devrait offrir une réponse supplémentaire et permettre à toutes celles qui le souhaitent d’intégrer le volontariat.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Emploi outre-mer Programme n° 138 21 -->
 
 #### INDICATEUR
 
@@ -546,7 +534,6 @@ Il prévoit en particulier le transfert, à compter du 1er janvier 2022, de l�
 Il est attendu de la mise en œuvre de ce partenariat renforcé avec Pôle emploi, et du futur accord cadre, un effet positif sur l’insertion professionnelle des bénéficiaires du PMFP permettant d’envisager des cibles en progression à horizon 2026.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Emploi outre-mer Programme n° 138 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -587,7 +574,6 @@ Il est attendu de la mise en œuvre de ce partenariat renforcé avec Pôle emplo
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Emploi outre-mer Programme n° 138 23 -->
 
 <!-- tableau id=p023-t227 pages=23 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -617,7 +603,6 @@ Il est attendu de la mise en œuvre de ce partenariat renforcé avec Pôle emplo
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Emploi outre-mer Programme n° 138 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p024-t225 pages=24 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -657,7 +642,6 @@ Il est attendu de la mise en œuvre de ce partenariat renforcé avec Pôle emplo
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Emploi outre-mer Programme n° 138 25 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -688,7 +672,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Emploi outre-mer Programme n° 138 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ###### Non applicabilité provisoire de la TVA en Guyane et à Mayotte (710105)
 
@@ -709,7 +692,6 @@ Dans les trois départements d’outre-mer où la TVA s’applique, un certain n
 Les produits concernés par ces exonérations sont les matériels d’équipements destinés à l’industrie hôtelière et touristique, les produits, matériaux de construction, engrais et outillage industriel et agricoles ainsi que les produits pétroliers.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Emploi outre-mer Programme n° 138 27 -->
 
 Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au développement économique de ces territoires. En effet, l’industrie touristique et hôtelière emploie 9 % des effectifs du secteur marchand domien contre 8 % en hexagone avec pour l’hôtellerie 20 % des effectifs. Le BTP pour sa part représente 65 % des entreprises artisanales et 44 % des effectifs des PME.
 
@@ -728,7 +710,6 @@ Les principales améliorations du dispositif étaient sa pérennisation, sa simp
 Le dispositif s’accompagne d’un volet en matière de fiscalité directe locale, les entreprises éligibles bénéficiant également d’abattements, d’une part sur la valeur locative imposable à la cotisation foncière des entreprises, d’autre part sur la valeur ajoutée imposable à la cotisation sur la valeur ajoutée des entreprises et de troisième part sur la valeur locative imposable à la taxe foncière sur les propriétés bâties (cf. programme 123).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -769,7 +750,6 @@ L’impact du schéma d’emplois des volontaires en 2024 (+16 ETPT) correspond
 La correction technique des volontaires (+80 ETPT) correspond à la variation du plafond d’emplois liée aux volontaires stagiaires (VS) en 2024, ces derniers ne sont plus suivis en schéma d’emplois depuis 2023.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 29 -->
 
 <!-- tableau id=p029-t178 pages=29 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -814,7 +794,6 @@ Les primo-recrutements sont constitués de l’ensemble des volontaires technici
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p030-t142 pages=30 -->
 - **Unité** : (en ETP)
@@ -860,7 +839,6 @@ Le plafond d’emplois ministériel de la mission outre-mer correspond exclusive
 Un recrutement de 3 apprentis est en cours pour la scolarité 2023-2024.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 31 -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -891,7 +869,6 @@ Cet indicateur permet de singulariser la gestion et l’administration RH direct
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 La masse salariale globale du SMA évolue de 6,5 % entre 2023 et 2024. Cette évolution se retrouve dans toutes les catégories de dépenses.
 
@@ -943,7 +920,6 @@ Aucun crédit destiné à l’allocation d’aide au retour à l’emploi (ARE) 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 33 -->
 
 Les principaux facteurs d’évolution de la masse salariale en 2024 sont :
 
@@ -978,7 +954,6 @@ Ces coûts moyens ont été déterminés à partir des restitutions de solde et 
 Pour des raisons d’emplois fonctionnels, le personnel qui entre et sort des formations du SMA détient en moyenne le même niveau de grade et d’ancienneté. Les coûts moyens d’entrée et de sortie sont donc identiques.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p034-t164 pages=34 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1014,7 +989,6 @@ Les mesures catégorielles comprennent des mesures liées à la fin de la mise e
 Les mesures interministérielles de revalorisation des bas salaires et des grilles indiciaires s’élèvent à 1,5 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 35 -->
 
 Les mesures propres au ministère chargé des outre-mer sont :
 
@@ -1029,7 +1003,6 @@ Les mesures propres au ministère chargé des outre-mer sont :
 Aucun crédit destiné à l’action sociale n’est prévu sur ce programme. L’action sociale du SMA est portée par le programme 212 « Soutien de la politique de la défense » de la mission « Défense ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1057,7 +1030,6 @@ Les contrats de convergence et de transformation 2019-2023 ont été prolongés 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 37 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1095,7 +1067,6 @@ La prévision des engagements non couverts par des paiements au 31 décembre 202
 Les restes à payer attendus portent pour l’essentiel sur les opérations d’infrastructures engagées par le Service militaire adapté (SMA) et sur les subventions versées dans le cadre de l’aide au fret dont les versements interviennent pour l’essentiel la seconde année.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1133,7 +1104,6 @@ Les dispositifs d’exonération des cotisations sociales dits « LODEOM » fe
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 39 -->
 
 ##### COMPENSATION AUX ORGANISMES SOCIAUX DES EXONÉRATIONS DE COTISATIONS SOCIALES PATRONALES SPÉCIFIQUES À L’OUTRE-MER (1 539,18 M€ EN AE ET EN CP)
 
@@ -1156,7 +1126,6 @@ De ce fait, c’est un niveau de zéro cotisations sociales patronales qui est a
 - soit, sont situés en Guyane et exercent une activité principale relevant de l’un des secteurs d’activité éligibles à la réduction d’impôt prévue à l’article 199 undecies B du code général des impôts, ou correspondant à l’une des activités suivantes : comptabilité, conseil aux entreprises, ingénierie ou études techniques.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 - Régime « Innovation et croissance » : exonération totale jusqu’à 1,7 SMIC, puis maintien de l’exonération calculée pour un salaire de 1,7 SMIC jusqu’au seuil de 2,5 SMIC, seuil à partir duquel une dégressivité est appliquée avec un point de sortie fixé à 3,5 SMIC. Sont éligibles à ce régime les employeurs occupant moins de 250 salariés et ayant réalisé un chiffre d’affaires annuel inférieur à 50 M€, au titre de la rémunération des salariés concourant essentiellement à la réalisation de projets innovants dans le domaine des technologies de l’information et de la communication.
 
@@ -1173,7 +1142,6 @@ Ce dispositif vise à favoriser la régularisation du travail non déclaré en d
 Les montants alloués pour 2024 aux compensations des exonérations de charges spécifiques à l’outre-mer s’établissent à 1 539,18 M€ en AE et en CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 41 -->
 
 #### ACTION (16,8 %)
 
@@ -1213,7 +1181,6 @@ Le projet SMA 2025 poursuit ainsi quatre finalités :
 - amplifier le rôle de plate-forme locale de chaque régiment.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 Ce dispositif s’attache à garantir une employabilité durable, s’appuyant notamment sur :
 
@@ -1244,7 +1211,6 @@ Enfin, le ministère chargé des outre-mer pilote également :
 - une politique publique en faveur de l’inclusion dans l’emploi des jeunes ultramarins, par des mesures spécifiques dans les trois collectivités du Pacifique.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 43 -->
 
 <!-- tableau id=p043-t174 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1280,7 +1246,6 @@ L’année 2024 sera marquée par la poursuite du plan « SMA 2025 + » dans l
 - Améliorer l’apprentissage des compétences de base : dans le cadre du nouveau parcours de formation destiné à développer une employabilité durable, le SMA souhaite continuer à investir dans les compétences dites de bases (lire, écrire, compter), le renfort de l’accompagnement socio-éducatif (formation citoyenne, santé, prévention) et plus largement l’intégration au monde numérique. À cette fin, le SMA a donc décidé de doubler sa formation initiale à deux mois afin d’acquérir un seuil plancher de ces compétences, nécessaires pour poursuivre plus efficacement la formation professionnelle.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 - Accueil d’un public mineur de 16 à 18 ans : tout en maintenant son action au bénéfice des jeunes non-diplômés les plus éloignés de l’emploi, il s’agit d’ouvrir le dispositif SMA aux mineurs décrocheurs et aux mineurs souhaitant suivre une formation spécifique (bac pro numérique).
 
@@ -1299,7 +1264,6 @@ Ce projet permet au SMA de maintenir son haut niveau de performance et d’attra
 En cours de gestion, le BOP SMA percevra des fonds de concours et des attributions de produits. Il s’agit essentiellement de subventions issues du Fonds social européen (FSE) et de « Recovery Assistance for Cohesion and the Territories of Europe » (REACT EU FSE) ainsi que des collectivités locales. Les rattachements sont évalués à 40 M€ en AE/CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 45 -->
 
 ###### Dépenses liées à la formation professionnelle
 
@@ -1334,7 +1298,6 @@ Elles permettent de financer les prestations d’alimentation au profit des 6 1
 Pour 2024, elles représentent 14,9 M€ en AE et 14,4 M€ en CP, soit près de 35 % des dépenses de fonctionnement. C’est principalement le financement lié aux mesures mises en œuvre dans le cadre du Plan « SMA 2025 + » qui impacte ce coût.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 Elles comprennent :
 
@@ -1367,7 +1330,6 @@ Les dépenses d’infrastructures se répartissent de la façon suivante (opéra
 La nouvelle compagnie de Hao rentrera dans une phase active avec la construction de salles de cours, d’hébergement et service de restauration. Le RSMA de Polynésie française lancera également la création d’un ensemble de restauration loisirs à Tubuai. Pour le RSMA-Guyane, il s’agira de bâtir un ensemble supplémentaire de 10 logements pour les cadres célibataires. En Guadeloupe, le régiment lancera la construction d’un nouveau plateau pédagogique et il poursuivra la construction de la crèche cofinancée par la CAF et le FEADER.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 47 -->
 
 - Travaux structurants : 4,57 M€ en AE et 3,42 M€ en CP
 
@@ -1400,7 +1362,6 @@ Ces actions de formation en mobilité au profit des résidents des départements
 - l’aide à l’installation ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 - l’allocation complémentaire de mobilité (ACM) consistant en l’attribution d’une indemnité mensuelle de formation ;
 
@@ -1439,7 +1400,6 @@ L’objectif de cette mesure est de proposer une formation, une connaissance du 
 Ce dispositif spécifique, mis en place sur les mêmes principes que les CDL, favorise l’insertion des jeunes en difficulté de Nouvelle-Calédonie. L’objectif est de permettre la résorption du chômage des jeunes âgés de 18 à 26 ans. Cette mesure limite le temps de travail à 22h30 par semaine afin de permettre aux jeunes de participer à des actions de formation complémentaire. La durée du stage ne peut être inférieure à deux mois, ni excéder une année.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 49 -->
 
 L’insertion professionnelle des populations les plus démunies constitue une priorité qui se traduit dans le cadre du PLF 2024, par une stabilité de la subvention allouée à ces programmes spécifiques d’insertion professionnelle.
 
@@ -1472,7 +1432,6 @@ Cette mesure s’appuie, d’une part, sur les réalités économiques du territ
 Mis en place par les Accords de Matignon-Oudinot de 1988, puis pérennisé par l’Accord de Nouméa de 1998, ce dispositif assure la formation, notamment dans l’hexagone, de cadres, dont certains sont d’origine mélanésienne, afin de leur permettre d’intégrer, à l’issue de la formation, des postes à responsabilités en Nouvelle-Calédonie et ainsi participer activement au développement du territoire.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 Ce programme s’adresse prioritairement aux candidats ayant une expérience professionnelle de plus de deux ans, titulaires d’un baccalauréat ou d’un diplôme équivalent et souhaitant s’engager dans un parcours de formation de niveau supérieur afin d’exercer des responsabilités professionnelles plus importantes. Leur projet professionnel doit répondre aux besoins identifiés en Nouvelle-Calédonie. Dans le cadre de la sélection, l’objectif de parité entre les femmes et les hommes est mis en œuvre et la cible de 70 % de stagiaires mélanésiens est recherchée afin de favoriser un rééquilibrage entre les provinces.
 
@@ -1501,7 +1460,6 @@ LADOM reçoit du ministère des outre-mer une subvention pour charges de service
 Le plafond d’emplois de l’opérateur pour 2024 s’élève soit 127 ETPT.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 51 -->
 
 ##### Subvention à l’IFCASS (2,5 M€ en AE et en CP)
 
@@ -1522,7 +1480,6 @@ Le ministère chargé des outre-mer apporte son soutien à la Nouvelle-Calédoni
 - Appuyer la politique de certification professionnelle de la Nouvelle-Calédonie (écriture de référentiels, création d’outils d’évaluation, ingénierie des parcours de certification…).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,2 %)
 
@@ -1562,7 +1519,6 @@ L’enveloppe pour 2024 comprend le financement de l’enrichissement du site nu
 - pour le citoyen, les élus et l’ensemble des acteurs intéressés (journalistes, étudiants, universitaires), il leur permet d’accéder rapidement à des informations sur ces territoires (https ://observatoire.outre-mer.gouv.fr).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 53 -->
 
 En l’espèce, il s’agit de mettre à disposition des statistiques existantes et des indicateurs sous forme de tableaux de bord et de représentations cartographiques.
 
@@ -1603,7 +1559,6 @@ Par ailleurs, une aide au fret spécifique aux entreprises situées en Guadeloup
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 ##### SOUTIEN AUX ÉCONOMIES LOCALES - AIDE AU FRET (7,80 M€ EN AE ET 5,60 M€ EN CP)
 
@@ -1634,7 +1589,6 @@ Ainsi, aux termes de la convention relative au Fonds de subventions des Outre-Me
 - La subvention d’investissement a pour objectif de financer des investissements et des dépenses permettant à l’entreprise de mieux maîtriser ou de diminuer son impact sur l’environnement. Le montant de l’aide sera égal au montant des fonds propres et quasi-propres avec un maximum de 100 k€. Il s’agit d’un produit de cofinancement, à raison de 1 pour 1 ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 55 -->
 
 - La subvention d’innovation a pour objectif de financer les besoins des sociétés innovantes en matière d’industrialisation et de déploiement de leurs projets de recherche et développement présentant un programme de dépenses éligibles supérieur à 30 k€. Elle s’adresse aux PME de plus de 7 ans ayant bénéficié d’une aide à la recherche et développement ou du crédit impôt recherche depuis moins de 3 ans, ou étant hébergées par une structure d’accompagnement. Le montant de l’aide peut couvrir jusqu’à 100 % des dépenses éligibles prévisionnelles.
 
@@ -1653,7 +1607,6 @@ Enfin, le ministère chargé des outre-mer soutient la confédération général
 Le ministère chargé des outre-mer a impulsé une démarche de rapprochement de ces acteurs, qui s’est matérialisée par la signature, en 2021, d’une convention de partenariat entre l’Adie, France active et Initiative outre-mer visant à : garantir une promotion institutionnelle réciproque et favoriser des actions de coopérations locales et régionales ; garantir la lisibilité et la complémentarité des offres en intervenant auprès du public cible et selon les modalités prévues par chaque réseau ; et proposer une offre de financement coordonnée et complémentaire facilitant les effets levier, la création et le développement des entreprises à chaque étape de leur vie.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2024 -->
 
 ##### LE SOUTIEN À L’ÉCONOMIE SOCIALE ET SOLIDAIRE EN OUTRE-MER (0,62 M€ EN AE ET 0,62 M€ EN CP)
 
@@ -1672,7 +1625,6 @@ L’ensemble de cette enveloppe sera versé à ESS France Outre-mer, via une con
 Le reste des crédits, soit 1,59 M€ (AE=CP) permettra de financer les dépenses ponctuelles liées aux divers évènements portés par le ministère relatifs au soutien de l’économie ultramarine ainsi que le soutien à l’export.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Emploi outre-mer Programme n° 138 57 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1719,7 +1671,6 @@ Le reste des crédits, soit 1,59 M€ (AE=CP) permettra de financer les dépens
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Emploi outre-mer Programme n° 138 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -1754,7 +1705,6 @@ Afin de répondre davantage aux besoins des résidents d’outre-mer en matière
 - Création de deux nouvelles aides au bénéfice des entreprises : accompagnement de certaines formations des salariés en complémentarité avec les financements des opérateurs de compétences (OPCO), et accompagnement des entreprises innovantes pour certains déplacements liés à leur développement.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Opérateurs Emploi outre-mer Programme n° 138 59 -->
 
 L’agence s’attachera, pour développer ses actions nouvelles, à créer des synergies d’acteurs avec les territoires ultramarins pour accueillir les candidats à la mobilité, éligibles aux aides de LADOM, en étant capable de réorienter efficacement les publics non éligibles en tant que de besoin. LADOM a vocation à devenir le point focal de tous les parcours incluant une mobilité en outre-mer.
 
@@ -1792,7 +1742,6 @@ Le budget de LADOM est composé d’un financement de l’État, d’un financem
 les mesures CIOM se traduisent par un abondement supplémentaire du fonds de continuité territoriale à hauteur de 23 M€ dont près de 1,4 M€ sur le programme 138 pour les nouvelles aides aux entreprises.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Emploi outre-mer Programme n° 138 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -1825,7 +1774,6 @@ Le plafond d’emploi est respecté par l’opérateur, l’exercice de certaine
 ##### MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conditions de vie outre-mer Programme n° 123 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1864,7 +1812,6 @@ Responsable du programme n° 123 : Conditions de vie outre-mer
 ##### INDICATEUR 2.1 : Taux de réalisation des projets d'investissement du programme 123
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conditions de vie outre-mer Programme n° 123 63 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1902,7 +1849,6 @@ Explications sur la construction de l’indicateur
 Sous-indicateur 1.1.1 « Délai d’attente pour l’attribution d’un logement social » : l’indicateur est calculé pour les départements d’outre-mer (Guadeloupe, Guyane, Martinique, La Réunion), hors Mayotte pour le moment en raison de son adhésion trop récente au SNE. Il mesure la rapidité de satisfaction de la demande. Il est fondé sur la moyenne pondérée des quatre territoires entre le nombre de ménages logés et l’ancienneté de la demande.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conditions de vie outre-mer Programme n° 123 Objectifs et indicateurs de performance PLF 2024 -->
 
 Sous-indicateur 1.1.2 « Pression de la demande sur le logement social » : l’indicateur est calculé pour les départements d’outre-mer (Guadeloupe, Guyane, Martinique et La Réunion) hors Mayotte. Il mesure le ratio de satisfaction de la demande.
 
@@ -1938,7 +1884,6 @@ Cet objectif est transversal à plusieurs actions du programme, ayant pour objec
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conditions de vie outre-mer Programme n° 123 65 -->
 
 Précisions méthodologiques
 
@@ -1981,7 +1926,6 @@ Les nouvelles cibles tiennent compte des résultats de 2022, avec comme objectif
 La cible 2024 du taux d’avancement des projets financés par les contrats de convergence et de transformation (CCT) a été revue à la hausse compte tenu de l’écart entre le taux de réalisation et la cible 2023, et par l’accélération naturelle de la mise en œuvre des projets à N+4. Pour 2024, l’objectif est donc d’atteindre un taux d’avancement des projets de 67 %.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2038,7 +1982,6 @@ La cible 2024 du taux d’avancement des projets financés par les contrats de c
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 67 -->
 
 <!-- tableau id=p067-t197 pages=67 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2086,7 +2029,6 @@ La cible 2024 du taux d’avancement des projets financés par les contrats de c
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2131,7 +2073,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p070-t622 pages=70-71 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2148,7 +2089,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 71 -->
 
 <!-- tableau id=p071-t421 pages=71 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2165,7 +2105,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ###### Niveau des taux de TVA en Guadeloupe, en Martinique et à La Réunion (710103)
 
@@ -2196,7 +2135,6 @@ Les contraintes des opérateurs économiques situés dans les départements et c
 C’est dans ce cadre que le régime d’aide fiscale à l’investissement productif a été instauré. Les divers dispositifs d’aide sont destinés à attirer des capitaux en outre-mer ou à réduire le coût des investissements, dans un objectif global de développement de l’économie ultramarine.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 73 -->
 
 Après avoir créé des mécanismes d’exonération d’impôt sur les sociétés pour les entreprises établies dans les départements d’outre-mer, le législateur avait instauré un régime de déduction fiscale (codifiée en 1980 à l’article 238 bis HA du code général des impôts puis transférée sous l’article 217 undecies du CGI) permettant aux entreprises de déduire du montant de leurs bénéfices une fraction du montant des investissements effectués dans les départements d’outre-mer (cette déduction était également applicable aux investissements effectués dans les collectivités d’outre-mer et codifiée à l’article 217 duodecies du CGI).
 
@@ -2223,7 +2161,6 @@ Ce dispositif a pour objectif de compenser les différences de prix à la consom
 Le montant de la réfaction était, pour les revenus perçus jusqu’en 2018, plafonné à 5 100 € en Martinique, en Guadeloupe et à La Réunion et à 6 700 € en Guyane et à Mayotte.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 Toutefois, les plafonds ainsi mis en place n’étaient pas conformes à l’objectif poursuivi par le législateur. En effet, ces plafonds bénéficiaient essentiellement aux foyers fiscaux disposant de ressources plus importantes et qui, par définition, sont moins exposés aux différences de prix à la consommation. Ainsi, le dispositif ne contribuait pas à réduire les inégalités de revenus pouvant exister entre les foyers domiciliés en métropole et dans les départements d’outre-mer.
 
@@ -2250,7 +2187,6 @@ Par ailleurs, à l’instar du régime adopté en matière d’investissement pr
 Afin d’assurer le fléchage de l’aide fiscale vers l’opérateur de logements sociaux (office public d’habitations à loyer modéré, sociétés d’économie mixte…) sans qu’une fraction de l’aide fiscale ne soit captée par les cabinets de montage en défiscalisation, le législateur a instauré un crédit d’impôt au titre des opérations d’acquisition dans le cadre de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 bénéficiant immédiatement aux opérateurs économiques et faisant l’objet d’un remboursement si son montant excède le montant de l’impôt dû (le dispositif de défiscalisation restant applicable pour les opérations immobilières situées dans les collectivités d’outre-mer).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 75 -->
 
 Le crédit d’impôt prévu à l’article 244 quater X du CGI, instauré par la loi précédemment citée, s’applique à l’acquisition ou construction de logements sociaux neufs, ainsi qu’à la réhabilitation de logements achevés depuis plus de vingt ans, avec ou sans acquisition préalable, afin de leur permettre d’acquérir des performances techniques voisines de celles des logements neufs ou permettant leur renforcement contre le risque sismique ou cyclonique. Dans le cadre de la loi de finances pour 2024, ce crédit d’impôt, jusque-là circonscrit pour la réhabilitation aux opérations menées dans les Quartiers prioritaires de la politique de la ville (QPV), sera étendu aux opérations conduites hors de ces quartiers.
 
@@ -2275,7 +2211,6 @@ Si ce dispositif s’applique à un nombre limité d’assujettis redevables de 
 Il demeure donc un outil indispensable pour préserver le pouvoir d’achat des habitants des trois départements concernés.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ###### Foncier à Mayotte - exonération temporaire de mutations/exonération de ventes au profit de propriétaires irréguliers/exonération du droit de partage - (520108, 540102, 550105)
 
@@ -2300,7 +2235,6 @@ Cet ensemble de dispositifs a été instauré de manière temporaire, à l’ins
 L’ensemble de ces dispositions fera l’objet d’une évaluation à terme afin de mesurer leur impact sur la situation immobilière dans le département de Mayotte après quelques années.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 77 -->
 
 ###### Abattements de fiscalité directe locale dans les ZFANG (040108, 090108, 050109)
 
@@ -2311,7 +2245,6 @@ Ce régime a été pérennisé et les taux applicables à compter des imposition
 Ces divers dispositifs sont destinés à ne pas faire peser une charge trop importante sur l’outil de production ultramarin.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -2334,7 +2267,6 @@ Ces divers dispositifs sont destinés à ne pas faire peser une charge trop impo
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 79 -->
 
 ### Dépenses pluriannuelles
 
@@ -2368,7 +2300,6 @@ Les contrats de convergence et de transformation 2019-2023 ont été prolongés 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2406,7 +2337,6 @@ La prévision des engagements non couverts par des paiements au 31/12/2023 s’�
 Les travaux de finalisation concernent pour l’essentiel les opérations relevant du logement social, des contrats et du soutien aux collectivités.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 81 -->
 
 <!-- tableau id=p081-t161 pages=81 -->
 - **Titre** : Les restes à payer du programme « conditions de vie outre-mer » se répartissent comme suit :
@@ -2437,7 +2367,6 @@ Les actions du programme qui concentrent les restes à payer sont celles qui fin
 - action 9 avec les bonifications de prêts aux collectivités (avec des prêts à 25 ans ou plus).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -2471,7 +2400,6 @@ La connaissance des besoins territoriaux est essentielle pour mettre en œuvre u
 L’État a donc prévu d’augmenter les moyens en ingénierie des DEAL et DGTM notamment pour mieux accompagner les collectivités dans la connaissance de leurs besoins et dans l’utilisation des outils de planification à leur disposition.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 83 -->
 
 ##### Logement social
 
@@ -2500,7 +2428,6 @@ L’accession sociale à la propriété est une attente très forte dans les ter
 Les aides à l’amélioration de l’habitat (AAH) en outre-mer versées annuellement, concernent actuellement les propriétaires occupants très modestes pour des travaux leur permettant de retrouver un habitat salubre. Les interventions se font essentiellement en secteur diffus (hors secteurs programmés), ce qui conduit à une forme d’émiettement des subventions. Pour mieux répondre aux besoins, l’arrêté du 29 mars 2023 relatif aux aides de l’État à l’amélioration et à l’acquisition-amélioration de l’habitat à vocation sociale en Guadeloupe, en Guyane, en Martinique, à La Réunion et à Mayotte est venu abroger celui du 20 février 1996 devenu obsolète sur certains points. Le nouvel arrêté a notamment élargi la cible des ménages bénéficiaires soutenant ainsi les propriétaires modestes en outre-mer. Cette mesure contribuera à renforcer les actions d’amélioration de l’habitat privé dans les opérations d’amélioration de l’habitat (OPAH) menées dans le cadre des programmes Action cœur de ville (15 sites) et petites villes de demain (35 sites) dans les territoires ultramarins.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 ##### Accompagnement des politiques urbaines d’aménagement et de rénovation
 
@@ -2540,7 +2467,6 @@ L’État est par conséquent particulièrement engagé dans la lutte contre l�
 Cette action vise à contribuer au développement économique, social ainsi qu’à la transition écologique et énergétique des territoires ultramarins en cofinançant les projets d’investissements structurants portés par les collectivités territoriales d’outre-mer, au moyen, principalement, des contrats de convergence et de transformation (CCT).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 85 -->
 
 Cette intervention se concrétise notamment par la politique contractuelle État-collectivités qui concerne :
 
@@ -2577,7 +2503,6 @@ Pour le prochain contrat de développement 2024-2027, une démarche resserrée e
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 ##### OPÉRATIONS CONTRACTUALISÉES (175,28 M€ EN AE ET 132 M€ EN CP)
 
@@ -2610,7 +2535,6 @@ Europ’Act est le programme national d’assistance technique inter-fonds au se
 Le ministère chargé des outre-mer déploie des actions visant à une meilleure mise en œuvre des FESI dans les régions ultrapériphériques. Pour financer ces actions, le ministère chargé des outre-mer mobilise le programme Europ’Act pour bénéficier d’un cofinancement européen à hauteur de 85 %, et mobilise le programme 123 pour cofinancer les 15 % restants, appelés « contrepartie nationale ». Aussi, une enveloppe annuelle de 73 742 € permet au ministère chargé des outre-mer de financer la contrepartie nationale des projets au bénéfice de la mise en œuvre des FESI en outre-mer.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 87 -->
 
 ##### Fonds mahorais de développement économique, social et culturel (FMDESC) (1,80 M€ en AE et 1,28 M€ en CP)
 
@@ -2639,7 +2563,6 @@ Cette dynamique se poursuit dans le cadre de la convention signée le 30 mars 20
 L’effort porté en 2024 par le ministère chargé des outre-mer sera en augmentation. Il devrait s’élever à 4,15 M€ en AE et 0,4 M€ en CP.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 ##### Actions dans le domaine de l’environnement (4,24 M€ en AE et 3,42 M€ en CP)
 
@@ -2674,7 +2597,6 @@ En complément de l’action des collectivités, le ministère chargé des outre
 Pour mettre en œuvre certaines de ces actions, le ministère chargé des outre-mer et Atout France sont liés par une convention annuelle de partenariat. Cette convention vise à faire converger les démarches pour travailler en cohérence et complémentarité en faveur du tourisme dans le cadre des travaux du « pôle outre-mer » qui s’organise en deux commissions :
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 89 -->
 
 - une commission « marketing et promotion » ;
 
@@ -2705,7 +2627,6 @@ L’Agence pour le développement rural et l’aménagement foncier (ADRAF) est 
 L’ADRAF participe dans les zones rurales et suburbaines à la mise en œuvre de la politique foncière, d’aménagement et de développement rural dans chaque province de la Nouvelle-Calédonie. À cet effet, elle procède à toutes opérations d’acquisition et d’attribution en matière foncière et agricole, notamment pour répondre aux demandes exprimées au titre du lien à la terre et engage des actions d’aménagement et de développement économique. Une participation du ministère chargé des outre-mer d’un montant de 1 M€ en AE et en CP est prévue en 2024 et vise à contribuer au budget de fonctionnement de cet organisme ainsi qu’aux acquisitions de terres.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 - Observatoire des prix, des marges et des revenus (OPMR) (0,60 M€ en AE et CP)
 
@@ -2748,7 +2669,6 @@ Le ministère chargé des outre-mer a ainsi défini plusieurs axes prioritaires 
 Au sein de cette ligne budgétaire, une enveloppe spécifique de 0,40 M€ est réservée pour mener des projets inter-DROM et favoriser l’émergence de projets structurants de portée nationale. Cette enveloppe aura été utilisée en 2023 notamment pour consolider le lancement de la troisième génération du réseau d’innovation et de transfert agricole (RITA) à hauteur de 0,10 M€ et conforter la présence de l’ODEADOM au salon de l’agriculture 2024, temps fort qui permet la mise en avant au niveau international des filières agricoles ultramarines.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 91 -->
 
 ##### Convention de fonctionnement du Contrat de développement de la Nouvelle-Calédonie (12 M€ en AE et CP)
 
@@ -2780,7 +2700,6 @@ Il s’agit de favoriser le désenclavement et de contribuer, sous conditions de
 Au-delà de la politique nationale de continuité territoriale, il s’avère plus pertinent, en vue de l’insertion dans l’emploi des résidents ultramarins, de permettre la réalisation d’un stage ou d’une formation en mobilité à l’étranger, dans un territoire appartenant au bassin géographique de la collectivité de résidence habituelle du stagiaire. C’est pourquoi une politique nationale de soutien à la mobilité internationale a été définie par l’article 245 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 Le dispositif d’aide a évolué à plusieurs reprises ces dernières années :
 
@@ -2812,7 +2731,6 @@ Le fonds de continuité territoriale finance, sous conditions de ressources et e
 Sur les mesures funéraires, le fonds de continuité territoriale finance aussi sous conditions les aides de continuité territoriale de l’État des personnes ayant leur résidence habituelle dans l’hexagone.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 93 -->
 
 Les crédits en faveur de la politique de continuité territoriale se traduisent par le versement aux résidents des outre-mer des aides ci-dessous :
 
@@ -2845,7 +2763,6 @@ Cette aide aux transports, permet également aux résidents ultramarins de se pr
 Le passeport pour la mobilité en stage professionnel (PMSP) est destiné aux élèves et étudiants inscrits en terminale professionnelle, en institut universitaire de technologie, en licence professionnelle ou en master qui, dans le cadre de leurs études, doivent effectuer un stage pour lequel le référentiel de formation impose une mobilité hors du territoire de la collectivité où l’intéressé réside ou lorsque le tissu économique local n’offre pas le stage recherché dans le champ d’activité et le niveau de responsabilité correspondant à la formation. Elle n’est pas cumulable avec le PME ni avec le PMFP.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p094-t154 pages=94-95 -->
 - **Titre** : Le tableau ci-dessous recense les différents critères d’éligibilité actuels du fonds de continuité territoriale (selon les dispositions législatives et réglementaires actuellement en vigueur) :
@@ -2870,7 +2787,6 @@ Le passeport pour la mobilité en stage professionnel (PMSP) est destiné aux é
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 95 -->
 
 ###### Évolutions prévues par le Comité interministériel des outre-mer du 18 juillet 2023
 
@@ -2905,7 +2821,6 @@ Le montant total de ces nouvelles mesures financées sur le programme 123 s’�
 Sur ces 62,5 M€ d’autorisations d’engagements allouées au fonds de continuité territoriale, 57,2 M€ seront gérées par LADOM.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 L’aide à la continuité territoriale en faveur des collectivités du Pacifique représente 5,3 M€ en AE et 4,9 M€ en CP.
 
@@ -2938,7 +2853,6 @@ Les services déconcentrés de l’État sont chargés de la mise en œuvre du F
 Il est prévu pour le PLF 2024, de maintenir les moyens alloués à hauteur de 2,04 M€ en AE=CP.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 97 -->
 
 #### ACTION (1,2 %)
 
@@ -2986,7 +2900,6 @@ Dans ces domaines, cette action recouvre principalement :
 - l’organisation de manifestations nationales, locales ou des événements internationaux.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p098-t175 pages=98 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3026,7 +2939,6 @@ Le ministère chargé des outre-mer participe, dans un cadre interministériel, 
 Le ministère chargé des outre-mer finance également le versement d’une aide au logement étudiant en Polynésie française (0,50 M€ en AE et en CP).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 99 -->
 
 ##### SUBVENTIONS DANS LE DOMAINE DE LA CULTURE, DE LA JEUNESSE ET DES SPORTS (2,00 M€ EN AE ET EN CP)
 
@@ -3078,7 +2990,6 @@ L’action recouvre donc trois types de crédits concernant :
 - les actions de défense et de sécurité civile.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p100-t157 pages=100 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3117,7 +3028,6 @@ Pour 2024, cette dotation s’établit à 49,47 M€ en AE et 42,2 € en CP.
 L’évolution démographique atypique de Mayotte - caractérisée par un taux d’accroissement naturel élevé et la présence de nombreux clandestins, dont les enfants constitueraient 20 % des élèves scolarisés, auxquels s’ajoute un effort important de scolarisation engagé par les pouvoirs publics - rendent les besoins actuels en matière de scolarisation particulièrement élevés. Les communes de Mayotte connaissent ainsi des besoins importants en matière de constructions scolaires du 1er degré, notamment du fait d’une démographie particulièrement dynamique et de la nécessité de mettre un terme à la double vacation des classes.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 101 -->
 
 Pour accompagner les besoins de construction des infrastructures scolaires, l’État a mis en place une dotation spéciale de construction et d’équipement des établissements scolaires (DSCEES) en 2003. Cette dotation allouée aux communes mahoraises a vocation à compenser les charges d’entretien et de construction des écoles.
 
@@ -3144,7 +3054,6 @@ Dans le cadre de la loi de finances pour 2023, une enveloppe exceptionnelle de 3
 Cette nouvelle enveloppe est destinée en 2024 à accompagner les efforts du SMGEAG. L’aide porte prioritairement sur l’exploitation, les investissements et l’assistance technique, et sera versée sous réserve du respect des engagements de performance contractualisés.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 ##### AIDE À LA RECONVERSION DE L’ÉCONOMIE POLYNÉSIENNE (60,37 M€ EN AE ET 54,23 M€ EN CP)
 
@@ -3179,7 +3088,6 @@ Une dotation est versée en section de fonctionnement des budgets des îles Wall
 - mettre en œuvre la réforme statutaire de la fonction publique territoriale votée en 2022 par l’assemblée territoriale.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 103 -->
 
 ##### Terres australes et antarctiques françaises (TAAF) (4,50 M€ en AE et CP)
 
@@ -3206,7 +3114,6 @@ Dans le cadre du PLF 2024, 40 M€ en AE sont prévus afin de poursuivre le dis
 Les collectivités d’outre-mer régies par l’article 74 de la Constitution ne disposent pas de service d’incendie et de secours unifié à l’échelle des territoires. Des crédits sont donc destinés à favoriser la structuration d’un dispositif de sécurité civile adapté aux enjeux de chaque territoire, par l’intermédiaire des préfectures et hauts-commissariats.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 Cette dotation est destinée à renforcer les moyens de fonctionnement et d’équipement de sécurité civile dans les collectivités d’outre-mer. Il s’agit principalement de soutenir les projets d’investissement relatifs à l’amélioration de la prévision des risques majeurs (mise en place et maintien en conditions opérationnelles de marégraphes, de dispositifs d’alerte des populations, etc.) et des capacités opérationnelles des services participants aux missions de sécurité civile dans ces territoires (outils de gestion de crise, équipements des services locaux d’incendie et de secours, etc.). Le ministère chargé des outre-mer participe également dans ce cadre aux coûts d’utilisation et de maintenance de deux hélicoptères Dauphin de la Marine nationale, stationnés en Polynésie française.
 
@@ -3237,7 +3144,6 @@ L’objet du fonds de secours est double :
 - Pendant une catastrophe (volet « intervention »). Mobilisables dans des délais brefs, les crédits permettent notamment de financer l’acquisition de matériels destinés à protéger les bâtiments endommagés (bâches, étais, etc.), de traiter les conséquences immédiates et urgentes de la catastrophes (achat de tronçonneuses, d’outillages divers, etc.), d’accueillir en urgence et de manière temporaire les personnes sans logement (tentes, etc.) et de subvenir aux besoins de première nécessité des sinistrés eux-mêmes (alimentation, couvertures, etc.) ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 105 -->
 
 - Après la catastrophe (volet « indemnisation ») : le fonds de secours fournit une aide directe aux particuliers et aux entreprises à caractère artisanal ou familial, en situation économique difficile dont les biens non assurés ont subi d’importants dommages en raison d’une catastrophe naturelle survenue dans une collectivité ultramarine. Les exploitants agricoles ultramarins peuvent également bénéficier du fonds de secours pour l’indemnisation des pertes de récolte subies par leur exploitation, ainsi que les collectivités territoriales pour les dégâts causés à leurs équipements publics non-assurables (ponts, routes, réseaux d’adduction d’eau potable, réseaux d’assainissement…).
 
@@ -3271,7 +3177,6 @@ Cette coopération constitue non seulement un vecteur de développement économi
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 Pour l’année 2024, au-delà des secteurs traditionnels d’intervention (culture, éducation, sport), les domaines thématiques structurants sont notamment la santé, l’environnement et le développement durable, la mobilité et les connexions ainsi que les échanges économiques en valorisant les savoir-faire et l’innovation, avec une enveloppe de 0,97 M€ en AE =CP.
 
@@ -3303,7 +3208,6 @@ La plateforme SUBVENTIA développée conjointement par la direction générale d
 La dématérialisation vise à faciliter l’accès pour tous à l’ensemble des informations concernant les projets financés par le FEI, notamment les documents relatifs aux porteurs de projets, les projets à financer, l’instruction, la décision d’attribution, ainsi que les justificatifs attestant de l’avancement physique, du degré d’avancement financier de l’opération et de sa réalisation. La base de données ainsi constituée est accessible tant par les porteurs, les préfectures et hauts-commissariats que par l’administration centrale.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 107 -->
 
 <!-- tableau id=p107-t157 pages=107 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3341,7 +3245,6 @@ Cet appui se traduit par une bonification d’intérêt aux prêts accordés par
 Enfin, les crédits issus du programme 123 alloués à l’AFD permettront de soutenir ses actions en faveur du secteur privé, via le soutien à la société de gestion des fonds de garantie d’outre-mer (SOGEFOM) à partir de 2023, dont l’objectif est d’apporter une garantie partielle à des opérations de financement engagées par les établissements de crédit en faveur des TPE et PME intervenant dans les collectivités d’outre-mer du Pacifique.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p108-t157 pages=108 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3383,7 +3286,6 @@ La contribution du ministère chargé des outre-mer à la SOGEFOM est maintenue.
 Le coût total de ces actions s’élève à 14 M€ en AE et 7 M€ en CP, avec notamment : le FOM (10 M€ en AE et 2 M€ en CP), l’initiative Kiwa (2,76 M€ de CP) et SOGEFOM (1 M€ en CP).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 109 -->
 
 ##### FONDS OUTRE-MER (FOM)
 
@@ -3420,7 +3322,6 @@ L’initiative Kiwa, dotée de près de 41 M€, a été lancée par l’AFD en
 L’initiative couvre 18 États et territoires insulaires du Pacifique sud qui figurent parmi les plus vulnérables aux impacts du changement climatique, dont les trois collectivités ultramarines du Pacifique.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2024 -->
 
 Ce dispositif rassemble des contributions de partenaires internationaux (Union européenne (UE), Nouvelle-Zélande, Australie, Canada), ainsi que des ressources déléguées par le ministère de l’Europe et des Affaires étrangères (MEAE) (programme 209) et par le ministère chargé des outre-mer, (programme 123).
 
@@ -3435,7 +3336,6 @@ Grâce à la contribution du programme 123, l’initiative Kiwa est le seul disp
 Il s’agit de l’unique instrument de garantie du crédit aux TPE/PME en Polynésie française et constitue un acteur important pour cette activité en Nouvelle-Calédonie, apportant un soutien essentiel au financement des TPE dans ces géographies. Depuis 2004, la SOGEFOM a apporté une garantie à 6 343 dossiers (chiffres à fin 2020). Son champ d’intervention couvre l’ensemble des secteurs économiques, dont les principaux sont le commerce/services (38 % de l’encours global s’élevant à 105 M€ à fin décembre 2021), l’hôtellerie (15 %) et l’artisanat/PMI (11 %). De plus, 90 % des crédits accompagnés sont en faveur des TPE.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conditions de vie outre-mer Programme n° 123 111 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

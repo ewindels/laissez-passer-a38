@@ -70,7 +70,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - ANNEXE N° 2. SUIVI DES RECOMMANDATIONS FORMULÉES AU TITRE DE L’EXÉCUTION BUDGÉTAIRE 2020 — p. 67
@@ -106,7 +105,6 @@ Pour 2023, le MEAE a procédé à l’émission d’OAT dès le mois de mai 2022
 [^1]: 1 Les variations sur les montants sont calculées à partir des données en euros. 2 Signée le 5 juillet 2006 et renouvelée le 12 avril 2018
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Une exécution marquée par le début de la guerre en Ukraine, et l’évolution du
 
@@ -172,7 +170,6 @@ La masse salariale de la mission3 représente 1 022,88 M€ d’AE et CP en exé
 [^3]: 3 Une partie de la masse salariale du MEAE est gérée sur le programme 209 « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Le total des ressources extrabudgétaires (fonds de concours et attributions de produits – FDC et ADP) s’est élevé à 25,85 M€ en AE et 26,94 M€ en CP, reports de crédits de 2021 inclus. La mission a bénéficié de reports de crédits de 2021 d’un montant total de 94,24 M€ en AE et de 61,12 M€ en CP (dont 5,22 M€ en AE et 6,31 M€ en CP de reports de fonds de concours et attribution de produits).
 
@@ -263,7 +260,6 @@ LFI (AE) Exécution (AE)
 Source : données MEAE et LFEXE, présentation Cour des comptes
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : crédits CP en LFI et exécutés sur 2018-2022
 
@@ -321,7 +317,6 @@ Sur le programme 105 :
 - 10 M€ en AE et 5 M€ en CP au bénéfice de la Direction du numérique, afin de poursuivre la stratégie pluriannuelle sur les équipements informatiques, le renforcement de la sécurité et la modernisation des réseaux, et le développement des applications du ministère ;
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 - 1,6 M€ AE=CP afin de renforcer les moyens de la maintenance des équipements de sécurité des emprises diplomatiques ;
 
@@ -354,7 +349,6 @@ o une augmentation de 6 M€ sur les bourses pour relancer l’attractivité ét
 2022 : le soutien au programme de la Villa Albertine (Résidences d’artistes sur l’ensemble du territoire américain – 1 M€) ; le soutien accru aux ICC (1,6 M€) ; les campus franco-x dans la zone indopacifique (1 M€) ; la formation d’enseignants en arabe (0,5 M€) ; o une nouvelle contribution à l’ALIPH (Alliance internationale pour la protection du patrimoine dans les zones de conflit) pour laquelle 5 M€ avaient été obtenus en LFI 2022, dans le cadre de la conférence de reconstitution de fonds à Paris en janvier 2022 ; o le soutien budgétaire au programme « défenseurs de la liberté », visant à accueillir en France des personnalités défendant les droits de l’Homme et menacées dans leur pays (0,7 M€ obtenus en LFI 2022) ; o la subvention de la part française au fonds citoyen franco-allemand, programmée jusqu’à présent sur le programme 209 (0,3 M€) ; o plusieurs économies de constatation d’un montant global de 4 M€ réalisées, via la
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 réduction de l’enveloppe allouée au réseau culturel et de coopération pour sa transformation numérique (de 3 M€ à 1 M€, soit -2 M€) et la fin de certaines contributions, notamment celles concernant le Paris Food Forum (-1 M€) et l’Exposition universelle de Dubaï (-1 M€).
 
@@ -375,7 +369,6 @@ Ainsi, sur le programme 105, hors dépenses de personnel, 63% des crédits LFI s
 Sur le programme 151, 67 % des crédits LFI hors dépenses de personnel sont consacrés à l’aide à la scolarité (bourses scolaires et aides à la scolarisation des élèves en situation de handicap) versée à l’AEFE. Le programme 151 se compose de plusieurs lignes pour lesquelles les marges de manœuvres sont très contraintes (affaires sociales, élections, dépenses liées aux services publics consulaires), et dispose donc de capacités de redéploiements structurellement limitées.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 Sur le programme 185, 69 % des crédits LFI hors dépenses de personnel sont des subventions aux opérateurs (Agence pour l’enseignement français à l’étranger, Institut français, Atout France, Campus France) et Alliances françaises. Près de 10% des crédits LFI sont consacrés aux Bourses de mobilité pour les étudiants étrangers en France et 6% pour les dotations des établissements à autonomie financière (EAF) qui permettent le fonctionnement du réseau culturel à l’étranger. Quelques marges de manœuvre ont toutefois pu être dégagées grâce à la sous-consommation partielle des crédits dédiés aux échanges d’expertise et échanges scientifiques, dans le contexte contraignant de la crise sanitaire. Ces sous-consommations ont, en 2020 et 2021, permis de réutiliser une partie de ces crédits non consommés pour répondre à des impasses budgétaires apparues en cours d’année.
 
@@ -404,7 +397,6 @@ Le risque de change concernant la masse salariale est circonscrit par une provis
 [^4]: 4 Mission conjointe des Nations Unies et de l’Union africaine au Darfour 5 Risque classé 11 sur 14 6 Opérations de maintien de la paix
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Lettre-plafond du 26 juillet 2019
 
@@ -437,7 +429,6 @@ Au titre des exercices change-prix appliqués aux indemnités de résidence à l
 [^7]: 7 Comme indiqué lors de l’entretien du 7 décembre 2022 avec la sous-directrice, chargée de la 7ème sous-direction de la direction du budget
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Pour les contributions internationales et opérations de maintien de la paix, dont 80 % des dépenses ont été réalisées en 2022 en devises, le dispositif de couverture de l’effet de change est constitué par des achats à terme de devises dont les conditions sont définies dans une convention signée entre le ministère de l’Europe et des affaires étrangères et l’Agence France Trésor en 2006, renouvelée le 12 avril 2018 et prévoyant que les ordres d’achat à terme doivent couvrir des dépenses aux échéances identifiées, ne pouvant dépasser le 31 décembre de l’année n+1. Les devises ainsi acquises ne peuvent être reportées sur l’année suivante en cas de retard dans les appels à contribution de l’ONU.
 
@@ -454,7 +445,6 @@ Sur les autres crédits HT2, sur le programme 105, une mesure de compensation du
 En exécution, les effets de la dépréciation de l’euro par rapport au dollar, sensibles au deuxième semestre 2022, et l’inflation, ont conduit à des ajustements et des arbitrages, pour contenir les dépenses, avec des délégations de crédits complémentaires lorsque c’était nécessaire. Pour les crédits de fonctionnement courant, les dépenses se sont élevées à 102,7 M€ en 2022, contre 95,4 M€ en 2021, soit une hausse de 7,1%.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le risque de change et de prix n’a pas été couvert en 2022 pour les dépenses suivantes :
 
@@ -483,7 +473,6 @@ Sur le programme 151,
 - le Service France Consulaire dont le budget répond à un élargissement progressif à de nouveaux pays, - le vote par internet dont les travaux de conception et de développement se sont échelonnés depuis l’automne 2020. Les derniers engagements correspondant au marché du vote par internet devraient être soldés en 2023.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -504,7 +493,6 @@ Contrairement aux dispositions de la circulaire DB-I BE-21-4008 du 26/11/2021, l
 [^8]: 8 Par note du 20 décembre 2021.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le CBCM a relevé cependant que certains postes de dépense paraissaient recéler des marges de manœuvre, voire des économies de constatation, comme :
 
@@ -525,7 +513,6 @@ Plusieurs ministères utilisent d’ailleurs cette méthode depuis 2019, et le M
 D’autre part, il semble particulièrement pertinent aujourd’hui de tirer les enseignements des crises récentes (crise Covid, guerre en Ukraine), qui ont montré que des aléas importants pouvaient survenir en gestion. Programmer une provision pour les exercices à venir pour aléas paraît nécessaire.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 #### B - Une exécution dont les nombreux mouvements budgétaires sont liés à un contexte international incertain
 
@@ -576,7 +563,6 @@ M€ en 2022, dont 29,1 M€ transférés au MINARM.
 L’agression russe en Ukraine a aussi entraîné la réaffectation d’une partie des contributions volontaires du programme 105 au profit de la Cour pénale internationale et de l’OSCE notamment. Le rapatriement de ressortissants français en Ukraine a également engendré des dépenses supplémentaires pour le Centre de crise et de soutien.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La Direction du numérique poursuit sa stratégie pluriannuelle entamée en 2020 sur l’équipement informatique et le renforcement de la sécurité des réseaux. Depuis octobre 2022, les agents sont dotés d’une nouvelle génération de PC portables. En outre, de nouveaux équipements de chiffrement ont été acquis, afin de faire face à l’augmentation des flux (dématérialisation des procédures) et aux cyberattaques.
 
@@ -597,7 +583,6 @@ Un autre surcoût est relatif aux frais de santé des Français du Vanuatu vers 
 Les bourses scolaires de l’AEFE ont connu une surconsommation, en raison d’une situation économique dégradée et d’un contexte inflationniste généralisé (hausse des frais de scolarité, des bourses parascolaires, perte au change notamment), la consommation de l’AEFE au titre de l’aide à la scolarité a atteint 114,2 M€ en 2022 (contre 102,6 M€ en 2021). Le montant versé par le programme 151 (83,8 M€) à l’AEFE a été ajusté afin de répondre à ces besoins tout en amoindrissant le surplus de trésorerie (soulte) de l’opérateur commencé en 2021. 35,5 M€ (dont 7,5 M€ supplémentaires arbitrés en fin de gestion) ont été sollicités en gestion 2022 sur la soulte.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 La modernisation de l’administration consulaire s’est poursuivie, avec notamment le déploiement du Service France Consulaire et la mise en œuvre du vote par internet dans le cadre des élections législatives 2022. Le projet du registre de l’état civil électronique a nécessité des moyens supplémentaires (+ 1,1 M€ en AE) afin de garantir son déploiement dans les délais impartis.
 
@@ -614,7 +599,6 @@ En complément des crédits votés en LFI, la mission a bénéficié de reports 
 Les ressources extrabudgétaires (dix-neuf fonds de concours et onze attributions de produits) représentent un montant total de 21,04 M€ hors reports entrants et 26,26 M€ reports entrants compris en AE et 27,35 M€ en CP contre 20,49 M€ en AE et CP en 2021. Le programme 105 en est le principal bénéficiaire (14,51 M€ hors reports entrants) avec le programme 185 (6,08 M€ hors reports entrants).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 3 - Plusieurs mouvements budgétaires, dont certains induits par la dépréciation de l’euro, l’inflation et la crise en Ukraine, ont modifié les équilibres de la LFI
 
@@ -645,7 +629,6 @@ Des crédits ont été ouverts en LFR1 (Loi n° 2022-1157 du 16 août 2022 de fi
 Ces mouvements ont permis de couvrir des dépenses non budgétées.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 b) …liés à des aléas identifiés mais difficiles à évaluer
 
@@ -676,7 +659,6 @@ La programmation des dépenses sur le programme 185 nécessitait un dégel parti
 [^9]: 9 Comme relevé par le CBCM dans ses avis des 23 et 24 mars 2022 sur les programmes de la mission AEE.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 L’ensemble des dépenses de la mission a fait l’objet d’une évaluation plus précise lors d’un point intermédiaire de dialogue de gestion, en juin et septembre 2022.
 
@@ -695,7 +677,6 @@ Sur le programme 151, la prévision du MEAE affichait une légère sous-consomma
 [^10]: 10 Cf note du CBCM à la DB en date du 22 juin 2022, sur le compte-rendu de gestion n°1 du MEAE. 11 Cf note du CBCM à la DB en date du 26 septembre 2022, sur le compte-rendu de gestion n°2 du MEAE.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Le CBCM a émis un avis favorable sur le schéma d’exécution du programme 185 proposé par le MEAE, d'une part, un dégel de 7,7 MC, soit la levée de la réserve de précaution, pour majorer la SCSP à l'AEFE (420,3 MG au lieu de 412,5 MC) en raison des dépenses imprévues, notamment l'incidence de la hausse du point Fonction publique au 1 er juillet (2,7 M€) ou le soutien au système scolaire libanais, et l'attrition du fonds de roulement de l'Agence. D'autre part, une sous-exécution de 1,4 M€ en AE/CP qui correspond à l'enveloppe dégagée par redéploiement pour financer le projet Marque France porté par le ministère délégué au commerce extérieur. Le report de ce crédit, que la DGM espère pouvoir porter jusqu’à 2,2 M€, doit être assuré en 2023.
 
@@ -716,7 +697,6 @@ Un renforcement des crédits alloués pour l’organisation de ces scrutins, don
 [^12]: 12 Par le décret n°2022-52 du 7 avril 2022. 13 Loi de finances rectificative n°2022-1157 du 16 août 2022.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le budget du registre de l’état civil électronique a dû être renforcé (+ 1,1 M€ en AE) en raison d’un ralentissement du calendrier de déploiement. Suite à l’obtention d’un cofinancement du FITN, une partie du budget initialement prévu pour le centre de contact « Service France Consulaire » a pu être redéployé au bénéfice du projet RECE. Des crédits non consommés au sein de la brique « modernisation de l’administration consulaire » ont aussi pu être mobilisés.
 
@@ -743,7 +723,6 @@ En loi de finances rectificative 2022-1157 du 16 août 2022, les crédits, annul
 Sur les crédits T2, la prévision d’exécution en CRG2 indiquait une maîtrise de la dépense salariale, sous réserve de la prise en compte en LFR de 50 emplois conformément aux termes de la lettre plafond pour 2022. Elle faisait cependant apparaître une sous-consommation de
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 3 M€ surtout localisée sur le CAS Pensions. Elle identifiait également un risque de 3,5 M€ pour l’éventuelle mise à pied des personnels de droit local en poste en Russie.
 
@@ -774,7 +753,6 @@ CAS Pensions à destination du programme 105 en provenance du programme 212 « S
 [^14]: 14 Sur le CRG2
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - arrêté du 6 décembre 2022 portant répartition de 9,2 M€ de crédits de titre 2 dont 719 000€ de crédits CAS Pensions en provenance du programme 551 à destination des programmes 151 et 185.
 
@@ -803,7 +781,6 @@ Les sous-consommations se sont traduites par des reports de charges sur l’exer
 Compte tenu de la persistance de la crise sanitaire et de ses conséquences sur la situation financière d’un grand nombre de Français de l’étranger, l’aide exceptionnelle du secours occasionnel de solidarité (SOS) a été maintenue jusqu’à l’été 2022. Des campagnes de vaccination pour les agents de l’Etat et la communauté française à l’étranger ainsi que les opérations de conversion en passe sanitaire se sont par ailleurs poursuivies. Le report du solde des crédits ouverts en LFR3 de 2020 et reportés en 2021, qui n’avaient pas été consommés (8,5 M€), a été demandé afin de financer ces dispositifs (6 M€ pour le SOS et 2,5 M€ pour la vaccination et les passes sanitaires).
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 Au total, en prenant en compte les reports généraux, 8,5 M€ en AE et 10,78 € en CP ont été reportés hors FDC (arrêté du 16 mars 2022).
 
@@ -832,7 +809,6 @@ rattachement au sein du programme 185 des frais de missions et de réceptions de
 - en provenance du P185, à destination d’autres programmes (transferts sortants) :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 o 100 000€, transférés au P363, au titre des crédits pour la mise en place d’un tableau de bord du tourisme durable, non utilisés par le MEAE suite au transfert de la compétence Tourisme au MEFSIN. o 347 200 € au P105 au titre de crédits reçus par erreur sur des fonds de concours
 
@@ -861,7 +837,6 @@ Les crédits de rémunération non consommés de la mission résultent du surcal
 Une partie importante des crédits non-consommés, sur le périmètre ministériel, (12 M€), correspond au montant des deux arrêtés de répartition, le premier couvrant un surcoût qui était absorbé par le sur-calibrage initial de la LFI tandis que le second n’avait pas pour vocation de couvrir une impasse sur le périmètre ministériel mais sur le seul programme 151. En effet, l’absence, au profit de ce dernier, de virement en provenance des programmes excédentaires (105 et 209), rendant nécessaire cette répartition, n’a pas permis la réduction à due concurrence du reliquat sur les programmes 105 et 209. Le déficit à couvrir du programme 151 résultait de l’effet combiné d’un débasage trop important de son tendanciel en PLF et de surcoûts liés à la reprise d’activité dans le secteur consulaire, dans le contexte de la reprise post-covid.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 c) Solde des crédits non consommés HT2 et T2
 
@@ -894,7 +869,6 @@ Sur le programme 185 les crédits non consommés HT2 s’élèvent à 1,11 M€ 
 Sur ces crédits non consommés, 0,54 M€ en AE=CP seront reportés en 2023 au titre du fonds de concours, 0,60 M€ en AE et CP pour les attributions de produits et 0,74 M€ en CP pour les charges et restes à payer.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### C - Des opérations de fin de gestion dans un contexte toujours incertain
 
@@ -923,7 +897,6 @@ Dans une logique de bonne gestion, un paiement d’avance (en 2022), à partir d
 [^15]: 15 Décret n°2022-52 du 7 avril 2022. 16 LFRI : Loi n°2022-1157 du 16 août 2022 de finances rectificative pour 2022. 17 LFRII : Loi n°2022-1499 du 1er décembre 2022 de finances rectificative pour 2022. 19 Créée en janvier 2018, la Compagnie française des expositions prépare, organise et met en œuvre la participation de la France aux expositions universelles et internationales.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 ### III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -946,7 +919,6 @@ Les investissements sont en hausse de 25,8% en AE et de 3,7% en CP. Cette hausse
 Les dépenses d’intervention sont en hausse de 4,3% en AE et de 4,2% en CP. Elles se sont établies à 806,3 M€ de CP en 2022, dont 775,3 M€ (soit 96%) concernent les dépenses relatives aux CIOMP. Ces dernières ont augmenté de 6% entre 2020 et 2022. L’augmentation de ces dépenses résulte d’une part du paiement intégral de la contribution française au titre de la Facilité européenne de paix (FEP), d’un montant de 82,8 M€, et d’autre part, du versement de l’ensemble des contributions dues en 2022, grâce au dégel partiel de la réserve de précaution en fin d’année et de redéploiements de crédits. Les dépenses d’intervention relatives à la coopération de sécurité et de défense ont, quant à elles, connu une nouvelle hausse en 2022 (+4,8% en CP) en raison de la reprise post-COVID.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les dépenses d’opérations financières sont en baisse de 62,7 % par rapport à 2021. Il s’agit exclusivement de dépenses pour le versement de cautions lors de prises à bail, dont le nombre varie en fonction des années.
 
@@ -971,7 +943,6 @@ La brique « affaires sociales » affiche pour sa part une consommation en baiss
 Enfin, les dépenses de la brique « modernisation de l’administration consulaire » sont en diminution en AE (3,15 M€) mais en hausse en CP (3,9 M€). La majeure partie des AE nécessaires au développement de la solution de vote par internet en vue des élections législatives de 2022 avait été engagée les années précédentes. La hausse de la consommation en CP est principalement liée au développement du projet du registre de l’état civil électronique.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 ###### 4 - Programme 185
 
@@ -1027,7 +998,6 @@ Dépenses d'intervention (T6)
 Source : données MEAE et AEBE, présentation Cour des comptes
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### 1 - Les emplois et les dépenses de personnel
 
@@ -1078,7 +1048,6 @@ Par rapport au socle de la masse salariale 2020 de 829,21 M€, 0,08 M€ de cr�
 La ligne « Rebasage de dépenses au profil atypique – hors GIPA » correspond notamment au rebasage de 1,4 M€ au titre du compte épargne-temps.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 Le GVT positif (ou effet de carrière) de la mission est évalué à 6,1 M€ compte tenu de l'évolution indiciaire des agents et des mesures de fidélisation pour les agents de droit local. L'impact du GVT négatif (ou effet de noria) est valorisé à hauteur de -3,2 M€, soit un solde de 2,9 M€.
 
@@ -1114,7 +1083,6 @@ Compte tenu de la date de parution au Journal officiel de la décision du 29 dé
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : plafond d’emplois et exécution (en EPTP pour la mission)
 
@@ -1165,7 +1133,6 @@ En ce qui concerne l’exécution du schéma d’emploi, l’arrêt du plan « A
 En gestion 2022, toutes catégories d’emploi confondues, la mise en œuvre du schéma d’emplois à 0 a été respectée.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 <!-- tableau id=p041-t137 pages=41 -->
 - **Titre** : Tableau n° 5 : exécution du schéma d’emploi
@@ -1198,7 +1165,6 @@ Conformément à la lettre plafond, le MEAE avait procédé en gestion aux recru
 Les crédits inscrits en LFI 2022 au titre des dépenses de fonctionnement (927,6 M€) sont en hausse de 9,1 % par rapport à ceux figurant en LFI 2021 (850,1 M€). En exécution, les dépenses sont en hausse de 12,6 M€, après une baisse de 104,1 M€ (-11%) l’an dernier.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t138 pages=42 -->
 - **Titre** : Tableau n° 6 : crédits du titre 3
@@ -1239,7 +1205,6 @@ En 2022, les dépenses des postes ont cependant été soumises à de fortes cont
 Pour les dépenses effectuées par l’administration centrale, les services prescripteurs s’efforcent de recourir à des marchés interministériels, notamment en ce qui concerne les dépenses de numérique, d’immobilier et de sécurité.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 b) Programme 151
 
@@ -1266,7 +1231,6 @@ Par ailleurs, conformément à la lettre plafond du Premier ministre du 31 juill
 Des économies structurelles sont recherchées mais se heurtent à diverses contraintes, notamment aux effets de l’inflation mondiale. La poursuite de la rationalisation des dépenses dans le cadre de la réforme des réseaux de l’État à l’étranger (RREE) se heurte par ailleurs aux spécificités locales constatées dans certains postes (situation de monopole, notamment pour les réseaux téléphone et internet). Les économies d’échelle sont limitées en raison de l’éclatement de la dépense entre les postes.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### 3 - Les dépenses d’intervention
 
@@ -1299,7 +1263,6 @@ En ce qui concerne les CIOMP, l’exécution finale s’établit à 775,3 M€ e
 - la mise en place de la Facilité Européenne pour la Paix en 2021, pour laquelle le MEAE contribue aux mesures d’assistance à caractère non létal. En incluant le transfert réalisé cette année au bénéfice du ministère des Armées pour rembourser une partie de leur contribution à ce dispositif, la contribution 2022 est de 83,3 M€, (zéro en 2020 et 37,2 M€ en 2021).
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
 S’agissant des opérations de maintien de la paix dont les montants étaient évalués à la baisse en raison de l’anticipation d’une baisse de la quote-part française au 1er janvier 2022, leur montant a finalement été relativement stable par rapport à 2021, en raison de la dégradation du taux de change de l’euro face au dollar. A noter, une hausse de 4,34 M€ des contributions volontaires de la France pour le renforcement des outils de maintien de la paix, de prévention et de médiation des conflits. L’effort s’est porté en particulier sur le Fonds de consolidation de la paix, outil permettant d’apporter une réponse rapide et flexible pour prévenir les conflits et d’accompagner une transition politique, notamment après la signature d’un accord de paix. Cet effort a permis d’intégrer le groupe des 12 plus grands contributeurs au Fonds et ainsi obtenir une voix délibérative pour fixer ses orientations annuelles.
 
@@ -1316,7 +1279,6 @@ En 2022, les crédits alloués à la campagne STAFE (mécanisme de soutien au ti
 La consommation relative aux rapatriements sanitaires et aux hospitalisations sur place est en hausse (près d’1,6 M€ contre 850 000€ en 2021 et 535 000€ en 2020). Cette augmentation conséquente est liée au transfert de compétences relatif aux rapatriements sanitaires vers la Nouvelle-Calédonie des Français résidant au Vanuatu (convention tripartite de 1982), compétence dévolue jusqu’en 2021 au Ministère de la Santé. Ce seul poste de dépenses s’élève à 900 000€. Il a été partiellement financé par un transfert en base, puis un transfert complémentaire en gestion, d’un montant total de 657 000€ du MSP. Le nombre total de rapatriements effectués est en légère hausse (192 au 08/12/2022 contre 184 au 31/12/2021).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Enfin, les crédits d’intervention de la mission pour l’adoption internationale sont repartis à la hausse, après une baisse de 8 % en 2021. La consommation des crédits d’intervention s’est portée à 450 000€ en CP (contre 360 000€ en 2021 et 393 000€ en 2020). Ils ont permis le versement de subventions aux opérateurs de l’adoption internationale et la mise en place de projets œuvrant dans le domaine de la protection de l’enfance à l’étranger.
 
@@ -1352,7 +1314,6 @@ Les crédits d’investissement inscrits en LFI 2022 augmentent de 3,7 % en AE e
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 47 -->
 
 Sur le P105, les crédits accordés pour l’entretien lourd à l’étranger en LFI s’élevaient à 41,7 M € en 2022. En administration centrale, les dépenses d’entretien lourd ont concerné plusieurs opérations d’envergure, notamment la rénovation du château de la Celle-Saint-Cloud, diverses opérations de modernisation et de réhabilitation sur les sites de Nantes et Paris, et le lancement d’études pour l’extension du site Casternau à Nantes. Le projet d’extension et de rénovation de l’Aile des archives à Nantes est financé sur le CAS 723. La consommation s’élève à 2,5 M€ en AE et 1,27 M€ en CP. La consommation demeure basse en raison d’un changement de portage du marché d’entretien et maintenance, relevant d’activités de fonctionnement. Des redéploiements de crédits ont donc été opérés au profit de ces activités.
 
@@ -1371,7 +1332,6 @@ La problématique immobilière a conduit la Cour à formuler la recommandation s
 Cette recommandation fait l’objet d’un début de mise en œuvre sur le plan technique, avec le déploiement d’un outil de gestion physico-financière intégrant progressivement l’ensemble des opérations budgétaires. En outre, le logiciel de gestion technique du patrimoine, Antilope, doit être déployé en 2023. Il permettra de rassembler dans une base unique les données dont dispose le MEAE sur ses bâtiments, permettant ainsi d’avoir une vision d’ensemble de l’état technique et réglementaire du parc immobilier, mais également de mieux anticiper les besoins d’entretien lourd et de fiabiliser les prévisions budgétaires pluriannuelles.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le MEAE a, par ailleurs, relancé en 2021 la campagne d’établissement des schémas directeurs immobiliers à l’étranger (SDIE, anciennement SPSI pays), essentiels à l’élaboration des stratégies domaniales et d’intervention sur le parc immobilier. Une commission de coordination de la politique immobilière (CCPI), présidée par la Secrétaire générale ou le Directeur général de l’administration et de la modernisation a été constituée, elle réunit l’ensemble des acteurs concernés par les projets immobiliers du ministère et a notamment pour objectif d’examiner les SDIE.
 
@@ -1396,7 +1356,6 @@ La consommation pour les investissements de sécurité dans les postes s’élè
 L’avance consentie en 2019-2020 au titre du plan de sécurisation depuis le CAS 723 a permis de financer près d’une cinquantaine d’opérations. En 2022, les dépenses effectuées au titre de ces opérations n’ont concerné que des décaissements de CP, qui se poursuivront en 2023.
 
 <!-- p. 49 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 49 -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -1425,7 +1384,6 @@ DSD, les postes à l’étranger ont été affectés par la dégradation de l’
 Des sous-consommations se sont traduites par des reports de charges sur l’exercice 2023 ou des économies de constatation qui ont permis de prendre en charge des dépenses non budgétées comme les effets induits par la perte au change sur les CIOMP, qui ont représenté un surcoût d’environ 34,3 M€.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 b) Programme 151
 
@@ -1450,7 +1408,6 @@ M€, dans le cadre de la mise en place du PRTT ;
 L’aléa principal en gestion sur le programme 185 en 2022 a été constitué par l’impact de la revalorisation du point d’indice de la fonction publique (à compter du 1er juillet 2022) sur la masse salariale de l’opérateur AEFE en 2022 à hauteur de 7,7 M€. Cette somme ne pouvait pas être absorbée par l’opérateur, car ce dernier avait déjà procédé – en cours d’année - à des opérations d’optimisation de sa trésorerie (hors aides à la scolarité), ce qui lui avait permis de financer les coûts engendrés, sur l’exercice 2022, par les conséquences de la réforme du statut des enseignants détachés (réforme Cantoni).
 
 <!-- p. 51 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 51 -->
 
 Ces 7,7 M€ ont donc dû être financés par la tutelle (MEAE/P185) par un dégel d’une partie de la réserve de précaution en fin de gestion (6,6 M€) ainsi que des reliquats de crédits et des redéploiements de fin d’année (1,1 M€).
 
@@ -1485,7 +1442,6 @@ Les principales dépenses de la mission ont un caractère relativement rigide en
 Le volume d’engagements qui donnera lieu à des décaissements futurs est d’environ 125 M€, correspondant aux restes à payer constatés au 31 décembre 2022. Par ailleurs, des opérations d’investissement nouvelles ou en cours ayant trait à l’immobilier en France et à l’étranger ainsi que les opérations de sécurisation des sites donneront lieu à des engagements et des décaissements en 2023. Ainsi, sur les 35,2 M€ d’AENE (autorisations d’engagement affectées non engagées) une partie sera engagée et payée en 2023.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Ce tendanciel reste compatible avec les politiques portées par la mission à moyen terme et soutenable au regard du budget de la mission en 2023.
 
@@ -1525,7 +1481,6 @@ Pour le programme 105, les restes à payer concernent :
 Le montant total des restes à payer s’élève à 2 M€ et correspond en grande partie à des dépenses liées à des projets informatiques pour la modernisation de l’administration consulaire.
 
 <!-- p. 53 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 53 -->
 
 S’agissant du programme 185, les restes à payer s’élèvent à 268 000€ et concernent des actions de communication, d’événementiels, de formation et d’appui logistique aux projets de coopération.
 
@@ -1544,7 +1499,6 @@ Parmi les contributions environnementales versées sur le programme 105 par la F
 Cette classification ne relève aucun impact négatif sur l’environnement de l’activité d’une mission qui en a nécessairement, du fait notamment des nombreux déplacements que l’action à l’étranger induit. Une analyse plus fine de l’incidence de la mission sur l’environnement pourrait être conduite.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### _______________________ RECOMMANDATION UNIQUE _______________________
 
@@ -1577,7 +1531,6 @@ La méthodologie de calcul de l’indicateur 2.2 « Dossiers préparés dans le 
 Par ailleurs, un nouveau sous-indicateur vient enrichir cet indicateur, le 2.2.3 « Dossiers préparés dans le cadre des échanges transfrontaliers ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Enfin, les indicateurs de l’objectif 3 demeurent inchangés.
 
@@ -1644,7 +1597,6 @@ Source : données Chorus, présentation Cour des comptes
 [^20]: 20 À l’occasion de l’analyse de l’exécution de l’exercice 2016, la direction du budget a néanmoins indiqué que l’indemnité de résidence à l’étranger (IRE) devrait toutefois être mise en regard de la dépense fiscale n° 120124 « exonération totale ou partielle des sommes versées aux salariés détachés à l’étranger ». La question de l’inscription de la dépense IRE sur cette ligne spécifique était en instance et le montant de l’exonération fiscale au titre de l’IRE n’était pas connu. La situation n’a pas évolué à ce jour.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : dépenses budgétaires et fiscales par programme – Mission AEE 2022
 
@@ -1722,7 +1674,6 @@ En LFI 2022, le montant de la SCSP de l’AEFE était de 416,9 M€ (avant mise 
 De ce fait, post budget rectificatif n°2 2022, la SCSP s’élève à 420,27 M€ après déduction de la réserve de précaution.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Les dépenses de personnel de l’AEFE sont en augmentation en 2022.
 
@@ -1773,7 +1724,6 @@ Il n’existe pas de fonds sans personnalité juridique dans le périmètre de l
 [^21]: 21 Un certain nombre de « fonds » existent toutefois, mais qui correspondent en réalité à des dispositifs budgétaires, au sens où ils correspondent bien à des crédits des programmes concernés, mais leur gestion financière est déléguée à un opérateur qui isole ces opérations dans ses propres comptes. Les problématiques sont alors liées au suivi de la consommation des crédits par les opérateurs, qui n’est pas retracée précisément dans le budget de la mission (consommation intégrale au moment de la délégation des crédits).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### IV - Les plans d’action du Gouvernement (plan de relance, plan de résilience, PIA, France 2030)
 
@@ -1790,7 +1740,6 @@ ANNEXES
 ## ANNEXES
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications et rapports récents de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1811,7 +1760,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 se nomme Antilope. Il permettra de rassembler dans une base unique les données dont dispose le MEAE sur ses bâtiments, permettant ainsi d’avoir une vision d’ensemble de l’état technique et réglementaire du parc immobilier, mais également de mieux anticiper les besoins d’entretien lourd et de fiabiliser les prévisions budgét, aires pluriannuelles. Cet outil permet également d’assigner par exemple à chaque composant bâtimentaire une durée de vie théorique et un coût de remplacement, ainsi que d’établir en fonction de ces paramètres des programmations théoriques. Le déploiement de cet outil est prévu en 2023. Le MEAE s’adjoindra les services d’un prestataire technique pour paramétrer l’outil en fonction des spécificités du parc immobilier à l’étranger, accompagner la première campagne d’intégration des données, apporter un avis technique sur les cas réglementaires spécifiques à l’étranger. La durée de montée en charge de cet outil est estimée à une année.
 
@@ -1857,7 +1805,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Annexe n° 4. exécution de la mission
 
@@ -1957,10 +1904,8 @@ Source : données MEAE, AEBE au 08-02-2023, présentation Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: ANNEXES 73 -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t126 pages=74 -->
 - **Titre** : 4- Taux d’exécution des crédits disponibles
@@ -2026,7 +1971,6 @@ M€) ;
 - la participation de la Commission européenne aux dépenses du centre de crise et de soutien sur le P105 (0,21 M€) ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 - le produit provenant de la rémunération des prestations de l'École pratique des métiers de la diplomatie, EDI, (0,17 M€) ;
 
@@ -2091,7 +2035,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t114 pages=78 -->
 | Programme | N° | Libellé FDC › Produit des recettes perçues au titre de | Titre | Taux de restitution |
@@ -2176,7 +2119,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- p. 81 -->
 
@@ -2225,7 +2167,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 LFR I :  LOI n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 (NOR : ECOX2218099L) ; LFR II : LOI n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 (NOR : ECOX2228098L).
 
@@ -2240,7 +2181,6 @@ ANNEXES
 Source : MEAE
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t141 pages=84 -->
 - **Titre** : Annexe n° 7. contribution NUOI environnement 2020 – 2022

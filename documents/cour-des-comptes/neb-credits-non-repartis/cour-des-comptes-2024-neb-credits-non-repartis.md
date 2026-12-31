@@ -80,7 +80,6 @@ Aucun des sous-jacents de la programmation n’a conduit à des répartitions de
 [^1]: 1 Par décret pour les crédits de la dotation pour dépenses accidentelles ou imprévisibles, par arrêté du ministre chargé des finances pour la dotation pour mesures générales en matière de rémunérations.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Sur le programme 552, une dotation sans précédent en LFI, finalement peu utilisée
 
@@ -121,7 +120,6 @@ La mission Crédits non répartis constitue ainsi une réserve transversale, uti
 [^2]: 2 Article 7 I. - 2° de la LOLF: (…) une dotation pour mesures générales en matière de rémunérations dont la répartition par programme ne peut être déterminée avec précision au moment du vote des crédits. 3 Article 7 I 1° : (…) une dotation pour dépenses accidentelles, destinée à faire face à des calamités, et pour dépenses imprévisibles. 4 Article 11 : En tant que de besoin, les crédits ouverts sur la dotation pour dépenses accidentelles et imprévisibles sont répartis par programme, par décret pris sur le rapport du ministre chargé des finances. Lorsque ce décret occasionne une répartition de crédits excédant 100 millions d'euros, le ministre chargé des finances informe, trois jours au moins avant sa publication, les présidents et rapporteurs généraux des commissions de l'Assemblée nationale et du Sénat chargées des finances du montant et du motif de cette répartition ainsi que des programmes concernés. Les crédits ouverts sur la dotation pour mesures générales en matière de rémunérations sont, par arrêté du ministre chargé des finances, répartis par programme. Cet arrêté ne peut majorer que des crédits ouverts sur le titre des dépenses de personnel.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Mission Crédits non répartis
 
@@ -163,7 +161,6 @@ Avec 810,5 M€ en AE et 510,5 M€ en CP en LFI, le montant des crédits est en
 Le montant global des crédits ouverts en LFI pour 2024 est revenu à un niveau comparable, en AE et CP, à celui de 2022, après la hausse inédite de 2023, comme le montre le graphique ci-après.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : mission Crédits non répartis – crédits votés en LFI 2010 - 2024 (AE et CP en M€)
 
@@ -252,7 +249,6 @@ Selon le projet annuel de performance annexé au PLF 2024, la dotation du progra
 [^5]: 5 Mesures annoncées lors de la conférence salariale : - la revalorisation du point d’indice effectivement intervenu le 1er juillet 2023 (+1,5 %) ; - l’attribution de 5 points d’indice à tous les agents publics à compter du 1er janvier 2024 ; - la mesure dite « bas de grille » pour rétablir une certaine progressivité des rémunérations post relèvement de l’IMT, pour les C et les B des 3 versants ; - la prime pouvoir d’achat dégressive de 800 € brut à 300 € avec le principe d’un versement avant la fin 2023 ; - la reconduction de la garantie individuelle de pouvoir d’achat (GIPA) ; - mais également diverses mesures : la revalorisation des frais de mission, l’amélioration de la prise en charge employeur des abonnements aux transports collectifs, et la revalorisation de la monétisation des jours de CET . 6 Les plateformes régionales d’appui interministériel à la gestion des ressources humaines (PFRH) sont placées au sein des secrétariats généraux pour les affaires régionales (SGAR), sous l’autorité des préfets de région.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Aucune des dépenses anticipées n’a donné lieu à un arrêté de répartition au cours de l’année 2024 , ce qui peut s’expliquer en partie, il est vrai, par des aléas liés à la vacance gouvernementale en milieu d’année.
 
@@ -341,7 +337,6 @@ Source : Cour des comptes
 Sur un total de 285,5 M€ votés en LFI en AE et CP, seuls 76 M€ ont été répartis en deux fois, pour des dépenses non prévues dans la programmation initiale. Contrairement à l’année précédente, aucune ouverture n’a été réalisée en cours d’année mais le montant réparti est comparable à celui de l’année 2023 (77,3 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : évolution des crédits du programme 551 pour l’année 2024 (AE= CP, M€)
 
@@ -380,7 +375,6 @@ Les crédits de paiement ont été répartis par 5 décrets au cours de l’ann�
 [^11]: 11 La LFFG annulé un total de 113 M€ AE et CP sur le T2 du programme 141. Ce montant inclut des annulations de crédits et l’ouverture de 59 M€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : évolution des crédits du programme 552 pour l’année 2024 (CP, M€)
 
@@ -427,7 +421,6 @@ La Cour avait déjà relevé, à l’occasion de l’exécution 2023, qu’il es
 [^13]: 13 Ce programme 145 - Épargne retrace essentiellement les dépenses d’intervention que sont le versement des primes de l’État auxquelles ont droit, dans certaines conditions, les titulaires de plans d’épargne logement (PEL) ou de comptes d’épargne logement (CEL) ouverts avant le 1er janvier 2018. Pour les CEL, cette prime, octroyée si le prêt accessible avec le CEL est utilisé, correspond à 50 % des intérêts acquis, dans la limite de 1 144 €. Pour les PEL le montant et les conditions d’octroi de la prime varient selon la date d’ouverture du PEL. Elle est toutefois plafonnée à 1 525 €. . 14 Voir Analyse de l’exécution budgétaire 2023 de la mission « Engagements financiers de l’État » par la Cour des comptes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### B - Une gestion des AE qui ne correspond pas précisément aux conditions d’utilisation de la DDAI
 
@@ -486,7 +479,6 @@ En conclusion, l’utilisation de la DDAI a pour partie respecté les conditions
 [^16]: 16 décret n° 2024-1208 du 25 décembre 2024
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t069 pages=24 -->
 |  |
@@ -524,7 +516,6 @@ Le montant prévu au titre du programme 552 n’est expliqué que par les « al�
 [^17]: 17 PAP 2025, programme 552 : « (…) constitution d’une provision spécifique en AE destinée à faire face à des besoins d’engagements imprévisibles non encore connus et donc non intégrés aux demandes de crédits des programmes du budget général. Cette provision peut, par exemple, être mobilisée lors d’éventuelles prises à bail des administrations centrales et déconcentrées. De telles situations, non prévisibles dès lors qu’elles peuvent résulter de décisions urgentes de relocalisation de certaines administrations, à l’initiative des bailleurs ou de l’administration, lorsqu’une opportunité plus efficiente de localisation se présente, ont été constatées à plusieurs reprises sur le passé. La signature d’un bail privé nécessite, dans ce cas, de disposer rapidement d’AE couvrant la totalité de la durée de ce bail, soit généralement six ou neuf ans, et dans certains cas dix, voire vingt-cinq ans ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### II - Les perspectives triennales : une volonté de normalisation du niveau des crédits
 
@@ -551,7 +542,6 @@ La trajectoire de la programmation triennale traduit la volonté de revenir à u
 ## Annexes
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t133 pages=28 -->
 - **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2021

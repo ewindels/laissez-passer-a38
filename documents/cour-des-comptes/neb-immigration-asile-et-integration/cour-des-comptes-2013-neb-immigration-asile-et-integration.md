@@ -93,7 +93,6 @@ Au total, la mission retrace les actions menées par la direction générale des
 La DGEF se définit principalement comme une « administration d'état-major » dont la mission est de concevoir et de piloter des politiques publiques, qui ont pour caractéritiques d’être en grande partie assurées par d’autres services du ministère de l’intérieur (police nationale, gendarmerie nationale, préfectures) et d’autres ministères (notamment les ambassades et postes consulaires, les directions régionales de la jeunesse, des sports et de la cohésion sociale - DRJSCS). Trois opérateurs sont par ailleurs rattachés à la mission Immigration, asile et intégration : l’Office français de protection des réfugiés et apatrides (OFPRA) rattaché au programme 303, l’Office français de l’immigration et de l’intégration (OFII) et la Cité nationale de l’histoire de l’immigration (CNHI) rattachés au programme 104. Rappelons que l’OFII dispose, pour son financement, d’une subvention de charges de service public et surtout, de taxes affectées (pour un montant de 144,47 M€ en 2013).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 5 -->
 
 D’un point de vue budgétaire, le principal enjeu de la mission est le calibrage des montants nécessaires au paiement de l’allocation temporaire d’attente (ATA). Cette allocation, créée par la loi de finances initiale pour 20061, est versée aux demandeurs d’asile pendant toute la durée d’instruction de leur demande par l’OFPRA, puis éventuellement en cas de recours de la décision de l’OFPRA devant la Cour nationale du droit d’asile (CNDA). Cette prestation est servie aux demandeurs d’asile ne pouvant être hébergés en centres d’accueil pour demandeurs d’asile (CADA). Deux cas de figure doivent donc être distingués : soit le demandeur d’asile a obtenu une place en CADA et il ne reçoit pas l’ATA ; soit il n’a pas obtenu de place en CADA, il est donc pris en charge dans les dispositifs dits d’hébergement d’urgence (HU) et reçoit l’ATA.
 
@@ -104,7 +103,6 @@ La prévision des crédits nécessaires pour l’ATA et la gestion de cette allo
 Les difficultés relevées pour l’exercice 2012 ont eu tendance à s’agraver lors de l’exercice 2013. Le CBCM a d’ailleurs émis le 4 mars 2013 un avis défavorable à la programmation proposée dans le DPG par la DGEF pour le programme 303 car les montants indiqués s’avéraient supérieurs aux crédits disponibles à cette date et partaient notamment de l’hypothèse d’un dégel intégral de la réserve. Le CBCM a, à juste titre considéré, que la DGEF devait « désigner les dépenses initialement prévues qui feront l’objet d’un retrait de programmation », ce à quoi le 1 Dispositions codifiées aux articles L. 5424-8 et L. 5423-9 du code du travail.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 DGEF a, dans un courrier daté du 18 avril 2013, répondu que « le programme 303 est principalement composé de dépenses à caractère obligatoire ou inéluctable (…) qui n’offrent pas, ou très peu, de marges de manœuvre. »
 
@@ -123,7 +121,6 @@ Le présent document est destiné à recevoir les remarques des
 personnes destinataires. Il est provisoire et confidentiel.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 7 -->
 
 Loin de s’améliorer, le financement de l’ATA et de l’HU semble de plus en plus s’éloigner de conditions budgétaires satisfaisantes.
 
@@ -146,7 +143,6 @@ préalable et de gestion du versement de ces prestations ;
 délais de traitement des dossiers à l’OFPRA et à la CNDA afin de maîtriser les dépenses d’intervention.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### Introduction et présentation de la mission
 
@@ -165,7 +161,6 @@ Au-delà des taux d’exécution des crédits ouverts, taux qui sont remarquable
 C’est l’action n° 02 du programme 303 sur le financement de la demande d’asile, qui concentre, cette année encore, l’écart le plus important 2 La DAAEN est, avec la direction de l’immigration et le service de l’asile, l’une des trois directions/services métiers de la DGEF.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 9 -->
 
 entre crédits consommés et crédits initialement ouverts. En 2012, la sous-évaluation, dans la loi de finances initiales, notamment de l’ATA, avait nécessité une ouverture complémentaire de crédits par la loi de finances rectificatives, dont le montant s’était avéré insuffisant pour couvrir l’ensemble des dépenses correspondantes de cet exercice.
 
@@ -180,7 +175,6 @@ L’hypothèse principale sur laquelle était bâti le budget correspondait à u
 Les tableaux qui suivent retracent en exécution les différents mouvements de crédits au cours de l’exercice 2013 en AE et en CP.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t202 pages=10 -->
 - **Titre** : Tableau de synthèse de l’exécution en autorisations d’engagements
@@ -227,7 +221,6 @@ Les tableaux qui suivent retracent en exécution les différents mouvements de c
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 11 -->
 
 Au total, les AE consommées ont été de 79,47 M€ pour le programme 104 et de 635,79 pour le programme 303 et les CP ont été consommés à hauteur de 75,09 M€ pour le programme 104 et de 629,89 M€ pour le programme 303.
 
@@ -254,7 +247,6 @@ En 2013, la demande d’asile a augmenté de 7,8 % par rapport à 2012 alors que
 L’élaboration du budget 2013 a fait l’objet de quatre conférences tenues avec la direction du budget :
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### Conférence technique du 9 mars 2012 :
 
@@ -283,7 +275,6 @@ La conférence de budgétisation, qui a précédé l’arbitrage du Premier mini
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 13 -->
 
 #### 2 - Les AE et CP prévus dans la LFI
 
@@ -319,7 +310,6 @@ La conférence de budgétisation, qui a précédé l’arbitrage du Premier mini
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 3 - Les écarts entre la LFI pour 2013 et la prévision triennale correspondante
 
@@ -354,7 +344,6 @@ La conférence de budgétisation, qui a précédé l’arbitrage du Premier mini
 La loi de finances initiale pour 2013 a doté le programme 303 d’un montant de 596,67 M€ en AE et 604,47 M€ en CP.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 15 -->
 
 Ces crédits ont été concernés en cours de gestion par plusieurs mouvements, notamment :
 
@@ -379,7 +368,6 @@ La totalité de la réserve a fait l’objet d’un dégel en fin de gestion3 ta
 [^3]: 3 Le taux de mise en réserve appliqué au programme 303 était de 6 %. Le montant de la réserve initiale s’élève à 34 381 383 € en AE et 34 849 383 € en CP. Le tamponné n°3 du 20 février 2013 applique un surgel de 21 000 000 €. Les tamponné n°4 et 5 du 02 avril 2013 complètent ce surgel d’un montant de 870 000 € au titre du Fonds Etat Exemplaire et Fonds pour l’insertion des Personnes handicapées (au titre du reports de crédits 2012 sur 2013). Le tamponné n°44 du 18 novembre 2013 a autorisé le dégel de l’intégralité de la réserve du programme 303, soit 56 251 383 € en AE et 56 719 383 € en CP, au titre du financement des dispositifs de prise en charge des demandeurs d’asile (centres d’accueil pour demandeurs d’asile, hébergement d’urgence et allocation temporaire d’attente).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 2 - Les éléments importants de la gestion des crédits pour le programme 104
 
@@ -402,7 +390,6 @@ Les annulations opérées sur le programme 104 se sont établies à 5 528 158 �
 [^4]: 4 Le taux de mise en réserve appliqué au programme 104 était de 6 %. Le montant de la réserve initiale s’est élevé à 3 696 025 € en AE et 3 729 835 € en CP. Le tamponné n°3 du 20 février 2013 a appliqué un surgel de 3 000 000 €. Les tamponné n°4 et 5 du 02 avril 2013 ont complété ce surgel d’un montant de 10 000 € au titre du Fonds Etat Exemplaire et Fonds pour l’insertion des Personnes handicapées (au titre du report de crédits 2012 sur 2013). Le tamponné n°44 du 18 novembre 2013 a autorisé le dégel de 1 000 000 € au titre du financement du dispositif provisoire d’hébergement des réfugiés statutaires. Le solde de la réserve du programme 104, soit 5 528 158 € en AE et 5 739 835 € en CP, a été annulé par la loi de finances rectificative du 29 décembre 2013.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 17 -->
 
 #### II - Les grandes composantes de la dépense
 
@@ -419,7 +406,6 @@ Au-delà du transfert de l’exécution de la dépense assurée précédemment p
 Ainsi, les fonctions de pilotage stratégique (exemples : contrôle interne comptable, gestion sous CHORUS, etc.) sont désormais assurées par la DEPAFI, ce qui a conduit la DGEF, déchargée de ce niveau d’intervention, à resserrer son dispositif interne, essentiellement en fusionnant les deux bureaux qui se partageaient antérieurement la charge de la fonction financière et comptable.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### B - Les autres dépenses de fonctionnement
 
@@ -443,7 +429,6 @@ En outre, les dépenses de fonctionnement réalisées en centres de rétention a
 Le programme 104 présente la même stabilité à l’exception de l’exécution des AE en 2013, marqué par le renouvellement pour neuf ans du bail des locaux occupés par la sous-direction de l’accès à la nationalité française (SDANF), pour un montant de 6,2 M€ en AE. Il n’y a pas d’engagement à ce titre en 2013, mais une écriture de régularisation technique.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 19 -->
 
 #### 2 - Le financement des opérateurs
 
@@ -475,7 +460,6 @@ Le montant de la subvention pour charges de service public versée à l’OFII p
 Le troisième opérateur, de moindre importance opérationnelle pour la mission, est la Cité nationale de l’histoire de l’immigration (CNHI). Cet établissement est placé sous la tutelle des ministères chargés de la culture, de l'intégration, de l'éducation nationale et de la recherche. Le ministère de la culture est chef de file. En 2013, le programme 104 Intégration et accès à la nationalité française a versé à la CNHI une subvention pour charges de service public de 2,60 M€ en LFI 2013, en baisse par rapport à la LFI 2012 (2,78 M€). La diminution de cette subvention vise notamment à prendre en compte l'augmentation attendue des recettes propres de la CNHI (droits d'entrée, mécénat, locations d'espace, coproductions). La CNHI a disposé d’un plafond de 78 ETP en LFI 2013 (contre 69 ETP en exécuté 2012).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### 3 - Les taxes affectées
 
@@ -528,7 +512,6 @@ MISSION IMMIGRATION, ASILE ET INTEGRATION 21
 Sur l’ATA, rappelons que les crédits ouverts (même après LFR ou décret d’avance) se sont avérés insuffisants pour couvrir les besoins de financement en 2012 et 2013. Source : DEPAFI, février 2014.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les bénéficiaires de dépenses d’intervention sont principalement des associations, établissements publics, collectivités locales et particuliers. Le nombre de bénéficiaires, hors particuliers, est assez stable depuis 2011 (entre 1 000 et  1 300 pour le  programme 104, entre 250 et 300 pour le programme 303).
 
@@ -541,7 +524,6 @@ Des efforts ont déjà été entrepris pour tenter de résorber ces délais. Afi
 La Cour sera attentive aux résultats obtenus en matière de durée d’instruction et de volume de traitement des dossiers, sachant que seule la diminution du stock de dossiers pourra permettre d’améliorer durablement la situation.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 23 -->
 
 #### D - Les dépenses d’investissement
 
@@ -568,7 +550,6 @@ Ces crédits sont rattachés par voie de fonds de concours au programme 303. Ils
 Ni les missions de l’OFII et de l’OFPRA et ni leur périmètre d’action respectif n’ont pas été modifiés en 2013.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les versements réalisés au profit des opérateurs relevant de la tutelle de la DGEF ne comportent aucune dotation d’intervention. S’agissant donc de subventions pour charges de service public, leur suivi s’appréhende globalement avec le budget des établissements et s’opère donc dans le cadre de la tutelle exercée par la DGEF et la DEPAFI.
 
@@ -593,7 +574,6 @@ Compte tenu de la baisse de ses effectifs depuis 2012 et de l’évolution proch
 En ce qui concerne leurs dépenses de personnel, les deux opérateurs n’ont pas été soumis aux mêmes contraintes en 2013 : à l'OFII, le schéma d’emplois était prévu en baisse de 15 ETP dans la LFI ; à l’OFPRA, le contexte évolutif de la demande d’asile et l’objectif fixé par le Président de la République de réduction des délais d’instruction ont conduit à relever le plafond d’emplois à 465 ETP (+10 ETP).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 25 -->
 
 Les modalités de suivi des crédits de masse salariale inclus dans les subventions pour charges de service public sont fixées par la circulaire DF-2MPAP-13-3104 du 5 août 2013 relative au cadre budgétaire et comptable des opérateurs de l’Etat et des établissements publics nationaux. Par ailleurs, le document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP) constitue un outil de pilotage des moyens des deux opérateurs.
 
@@ -612,7 +592,6 @@ Conformément à l’annexe 4 de la circulaire du Premier ministre relative au p
 1) Les objectifs du projet annuel de performances (PAP) : le délai de traitement d’un dossier de demande d’asile par l’OFPRA, le nombre de décisions rendues dans l’année par ETP d’agent instructeur ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 2) Les objectifs complémentaires, notamment le délai de traitement des premières demandes en procédure normale, le délai de traitement des demandes de réexamen, l’âge du stock ;
 
@@ -635,7 +614,6 @@ Un projet de COP a été présenté lors du conseil d’administration de décem
 Il n’existe aucune dépense fiscale liée à la mission.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 27 -->
 
 #### III - Régularité, performance, soutenabilité budgétaires
 
@@ -660,7 +638,6 @@ Cette somme ajoutée au montant des crédits ayant fait l’objet d’une levée
 Or ces deux subventions, qui ont eu pour but de financer des dispositifs d’hébergement d’urgence des réfugiés pris en charge par le programme 104, revêtaient le caractère de dépenses inéluctables puisqu’elles résultaient d’un engagement de l’Etat. A ce titre, elles auraient dû figurer en programmation initiale et être couvertes par les crédits ouverts en loi de finances. Dans son courrier, le CBCM invitait la DGEF à respecter ces principes pour l’exercice 2014.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### b) Une incapacité à prévoir le montant nécessaire au remboursement à Pôle emploi des prestations ATA
 
@@ -671,7 +648,6 @@ En 2013, Pôle emploi aura versé 177,46 M€ aux bénéficiaires de l’ATA. La
 Ainsi ces 41,66 M€ sont venus s’imputer sur l’exercice 2014. Un phénomène « boule de neige » est susceptible de se déclencher : chaque année des montants de plus en plus importants ne peuvent être pris en compte par les crédits disponibles y compris après abondements prévus en LFR ou en décret d’avance, ce qui empêche les gestionnaires d’honorer des factures de plus en plus lourdes à Pôle emploi. Ces montants d’impayés se reportent sur l’année suivante, alourdissant d’autant le montant des sommes dues à l’opérateur.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 29 -->
 
 RECAPITULATIF SUR LES CHIFFRES SUR L’ATA :
 
@@ -710,7 +686,6 @@ Les indicateurs inscrits aux PAP et RAP des deux programmes ont donc été arrê
 La maquette « objectifs/indicateurs » de la mission a connu peu de modifications entre 2012 et 2013. En ce qui concerne les méthodes de calcul, aucun changement n'est intervenu en 2013.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les mêmes remarques que dans la NAEB de l’année passée peuvent par conséquent être formulées : les indicateurs mesurent l’activité des services de façon purement quantitative plus que l’efficacité des politiques publiques mises en œuvre.
 
@@ -731,7 +706,6 @@ La LFI 2013 constituait la première année du triennal 2013-2015 et la soutenab
 A l’instar des années précédentes, l’exécution 2012 fut  marquée par une insuffisance des lignes budgétaires correspondant au financement de l’hébergement d’urgence des demandeurs d’asile (+44,1 M€ par rapport à la LFI) et de l’allocation temporaire d’attente (+60,2 M€ par rapport à la LFI), versée aux demandeurs d’asile par Pôle Emploi.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 31 -->
 
 Le « rebasage » consenti en 2012 (+ 86,5 M€ en AE/CP) s’était révélé insuffisant pour absorber l’explosion des dépenses d’ATA et d’HU liées à la hausse de la demande d’asile, en dépit des emplois supplémentaires accordés à l’OFPRA (+ 45 ETP en 2011 et 2012) et à la CNDA (+ 15 ETP en 2012) pour réduire les délais de traitement des dossiers de demandes d’asile.
 
@@ -768,7 +742,6 @@ Depuis 2008, la France enregistre une augmentation constante de la demande d'asi
 Des besoins complémentaires importants sont donc identifiés sur ces deux postes de dépense depuis 2008. Ces besoins ont été couverts chaque année grâce à une levée de la mise en réserve de la totalité des crédits gelés au programme et par l'ouverture de crédits complémentaires dans le cadre d'un décret d'avance ou d'une loi de finances rectificative (2010, 2011, 2012 et 2013).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t221 pages=32 -->
 - **Titre** : Le tableau ci-après retrace les dépenses constatées en exécution, pour l'HU et l'ATA depuis 2008 (en M€) :
@@ -809,7 +782,6 @@ La budgétisation des dépenses d’intervention est fondée sur l’analyse du 
 Des travaux d’analyse de la composition des coûts concernant la prise en charge des demandeurs d’asile (centres d'accueil pour demandeurs d'asile – CADA -, hébergement d’urgence et allocation temporaire d’attente) ont été engagés. Une enquête est diligentée annuellement et trimestriellement depuis fin 2008 auprès des services déconcentrés, portant sur les capacités, les modalités et les coûts des dispositifs d’hébergement d’urgence destinés aux demandeurs d’asile. Ces enquêtes, associées  à  un renforcement du pilotage de ce dispositif, permettent de mieux connaître les déterminants de la dépense. De nouveaux outils de pilotage régionaux ont également été mis en place depuis 2011.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 33 -->
 
 Le système d’information portant sur le contrôle de gestion des CADA, nommé SICC, opérationnel depuis le 10 décembre 2010 et à disposition du ministère de l’intérieur mais aussi des services déconcentrés en charge du suivi de la gestion des centres, est un outil informatisé de remontées d’informations alimenté directement par les gestionnaires associatifs. Il permet de disposer de tableaux de bord d’indicateurs et d’analyses, et ainsi d’évaluer la performance globale des établissements.
 
@@ -820,7 +792,6 @@ De surcroît, le niveau de la dépense peut être aussi affecté, outre l’évo
 [^5]: 5 Le règlement européen dit Dublin II, adopté en 2003, vise à déterminer rapidement l'État membre responsable pour une demande d'asile et prévoit le transfert du demandeur cet État. Habituellement, l'État membre responsable sera celui par lequel le demandeur d'asile a premièrement fait son entrée dans l'Union. Après trois ans de procédure, le Conseil d'État dans une décision Cimade et Gisti du 17 avril 2013, a annulé la disposition de la circulaire du 3 novembre 2009 qui excluait les demandeurs d’asile de la procédure dite « Dublin » du bénéfice de l'allocation temporaire d'attente. 6 L'admission en France d'un étranger qui demande à bénéficier de l'asile peut être refusée, entre autres, si cet étranger a la nationalité d'un pays considéré comme un « pays d'origine sûr », c'est-à-dire d'un pays qui veille au respect des principes de la liberté, de la démocratie et de l’Etat de droit ainsi que des droits de l’homme et des libertés fondamentales. Le code de l’entrée et du séjour des étrangers et du droit d’asile (CESEDA) donne au conseil d'administration de l'OFPRA la compétence de fixer la liste des pays considérés au niveau national comme des « pays d'origine sûrs ». La décision de ce conseil d’administration de retirer le cas échéant un pays de cette liste entraîne mécaniquement des conséquences en termes d’acceptation des demandes concernées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### 4 - Les prévisions permettant d’évaluer les crédits finançant les dépenses de l’asile
 
@@ -847,7 +818,6 @@ Les principales recommandations de la Cour portaient sur :
 -le renforcement  des moyens de l’OFPRA et de la CNDA pour améliorer les délais de traitement  des dossiers de demande d’asile ;
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 35 -->
 
 -la poursuite et à la consolidation du processus de contractualisation avec les opérateurs ;
 
@@ -866,7 +836,6 @@ S’agissant du pilotage de la DGEF, les responsables des programmes 303 et 104 
 Les relations avec les services déconcentrés sont structurées par des dialogues de gestion et des procédures spécifiques : concernant la politique de l’asile, on peut citer les réunions bilatérales régulières conduites depuis 2011 par la chef de service ou son adjointe, ainsi que leurs collaborateurs, avec chacune des régions métropolitaines. Ces réunions associent également les services déconcentrés départementaux.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Au-delà des questions budgétaires, la situation de la demande d’asile locale est abordée, ainsi que, plus généralement, l’ensemble des problématiques liées à l’asile dans la région : modalités d’occupation des CADA, problématique de la sortie des centres et de l’articulation avec les dispositifs de droit commun.
 
@@ -885,7 +854,6 @@ Dans la mesure où le nombre de dossiers traités par agent de l’OFPRA a augme
 Les procédures actuelles de suivi et de contrôle du versement des prestations ATA relèvent de Pôle Emploi. La convention du 15 septembre 2009 relative à la gestion de l’ATA lie la DGEF (ex-ministère de l’immigration) avec Pôle Emploi.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 37 -->
 
 L’article 7 de cette convention stipule qu’ « en cas de constatation de sommes indûment versées, Pôle Emploi procède à leur recouvrement amiable en adressant une lettre au débiteur. Au terme d’un délai maximum de 12 mois suivant la constatation de l’indu et à défaut de recouvrement, Pôle Emploi transmet un état des sommes non recouvrées à la Direccte. Celle-ci émet sans délai le titre de perception à l’encontre du débiteur. Le titre transmis au Trésorier payeur général est recouvré selon les modalités applicables aux créances de l’Etat étrangères à l’impôt et au domaine. »
 
@@ -904,7 +872,6 @@ A l’issue cette mission, Pôle Emploi a entrepris un renforcement de son suivi
 Enfin, dans le cadre de la réforme de l’asile, la gestion de l’ATA devrait être transférée à l’OFII à compter du 1er janvier 2015. L’OFII serait l’opérateur et déléguerait à l’agence de services et de paiements (ASP) le volet paiement. Ce nouveau mode de gestion devrait permettre d’assurer une plus grande proximité avec la population bénéficiaire et de contribuer à intégrer davantage les systèmes d’information relatifs à l’asile. Par conséquent, le contrôle de la gestion de l’ATA devrait s’en trouver amélioré.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### B - Récapitulatif des recommandations formulées au titre de la gestion 2013
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -87,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Santé
 
@@ -102,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -131,7 +128,6 @@ Parmi ces opérateurs, l’Institut national du cancer (INCa) et l’Institut na
 L’année 2015 a été marquée par la réorganisation des agences sanitaires pour gagner en efficacité. Ainsi, l’INPES avec deux autres opérateurs (EPRUS et INVS) vont se regrouper pour créer une Agence nationale de santé publique. La création de la future agence nationale de santé publique permettra d’améliorer l’efficacité de la réponse aux risques sanitaires, de créer une agence disposant d’une approche intégrée de la santé publique, mais aussi de réaliser des mutualisations en gestion, permises par la fusion des trois opérateurs. Ce regroupement verra le jour au deuxième trimestre 2016.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 9 -->
 
 Le pilotage global des dépenses de santé et médico-sociales est assuré à l’échelon régional par les agences régionales de santé (ARS). Il leur revient d’assurer l’équilibre entre les objectifs nationaux et les spécificités régionales en matière de santé publique, de veille et sécurité sanitaire, de prévention, de promotion et d’éducation à la santé. À cette fin, elles reçoivent des crédits d’intervention du programme 204 via le Fonds d’intervention régional (FIR). Les missions des ARS sont formalisées dans deux cadres de références que sont le contrat pluriannuel d’objectifs et de moyens (CPOM) et le projet régional de santé (PRS).
 
@@ -152,7 +148,6 @@ Dans le cadre de ses missions, le programme 204 a connu une évolution de périm
 Concernant le programme 183, le nouveau mode de facturation des séjours hospitaliers des bénéficiaires de l’aide médicale de l’État en médecine chirurgie et obstétrique a été généralisé en 2013. En 2014 et 2015, les coefficients de majoration des tarifs liés à l’activité ont été progressivement diminués pour être supprimés au 1 er janvier 2015. D’autres mesures à fort impact ont été prises en 2015, comme la fin de la prise en charge des médicaments à 15 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -187,7 +182,6 @@ Concernant le programme 183, le nouveau mode de facturation des séjours hospita
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS Mission Santé 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -211,7 +205,6 @@ Concernant le programme 183, le nouveau mode de facturation des séjours hospita
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -247,7 +240,6 @@ Concernant le programme 183, le nouveau mode de facturation des séjours hospita
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS Mission Santé 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -276,7 +268,6 @@ Concernant le programme 183, le nouveau mode de facturation des séjours hospita
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ## ANALYSE DES COÛTS
 
@@ -297,7 +288,6 @@ La dépense complète de la mission « Santé » s’élève à 1 333,3 M€. 42
 Les programmes 204 « Prévention, sécurité sanitaire et offre de soins » et 183 « Protection maladie » ont bénéficié, en premier lieu, des dépenses de soutien du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » (mission « Solidarité, insertion et égalité des chances »). Le programme
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Mission Santé 15 -->
 
 204 a reçu 10,3 % des dépenses déversées par le programme 124 (80,2 M€), soit une proportion relativement stable par rapport à la LFI (10,8 %) et le programme 183 a reçu 0,2 % des dépenses déversées par le programme 124 (1,4 M€), soit une proportion identique à la LFI (0,2 %).
 
@@ -310,7 +300,6 @@ Le programme 183 , piloté par la direction de la sécurité sociale, a bénéfi
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Santé Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ### ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 
@@ -343,7 +332,6 @@ On notera que la méthode de calcul des dépenses de personnels, présentées da
 Enfin, comme pour la CAC du PLF 2015 et de la LFI 2015, il convient de rappeler que seule la moitié des dépenses du programme 124 a été déversée sur des programmes du budget de l’État. En effet, l’autre moitié n’a été déversée sur aucun programme du budget général de l’État dans la mesure où ces dépenses ont été consacrées aux politiques de sécurité sociale ainsi qu’aux agences régionales de santé. Il s’agit des dépenses de personnels et de fonctionnement d’une partie des agents des ministères sociaux (de la direction de la sécurité sociale, principalement) qui sont rémunérés par le programme 124, mais qui travaillent à des missions dont le financement relève du projet de loi de financement de la sécurité sociale. Le suivi de la sécurité sociale ne relevant pas du champ de l’État dans le domaine budgétaire, ces dépenses n’ont donc pas pu être déversées sur un programme du budget de l’État. Il en va de même des agents rémunérés par les agences régionales de santé qui concourent au déploiement des politiques d’offre de soins et de suivi de l’ONDAM. Les dépenses de financement des agences régionales de santé n’ont donc pas été déversées (action 17 du programme 124).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Mission Santé 17 -->
 
 <!-- tableau id=p017-t211 pages=17 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -380,7 +368,6 @@ Enfin, comme pour la CAC du PLF 2015 et de la LFI 2015, il convient de rappeler 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Santé Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -420,7 +407,6 @@ Le programme 204 comprend 478 M€ de dépenses directes et 489 M€ de coûts d
 - les préjudices nés de l’usage du Médiator®, au motif de la carence de l’autorité de pharmacovigilance à retirer l’autorisation de mise sur le marché (2 M€).
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 204 -->
 
 # Prévention, sécurité sanitaire et offre de soins
 
@@ -439,7 +425,6 @@ Le programme 204 comprend 478 M€ de dépenses directes et 489 M€ de coûts d
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -470,7 +455,6 @@ Les orientations stratégiques en santé publique assignées par l’État à ch
 Le pilotage par objectifs permettra une plus grande appropriation du CPOM par les équipes de l’ARS, en facilitant le lien avec les documents stratégiques propres à chaque ARS (projets régionaux de santé, feuilles de route, objectifs annuels, tableaux de bord…) et en permettant à chaque ARS de mettre en valeur ses spécificités et ses projets significatifs ou innovants. Le CPOM est ainsi tant un outil de pilotage de la relation entre le comité national de pilotage des ARS (CNP), auquel participe le directeur général de la santé et les ARS, qu’un outil de management interne des ARS. La politique de la direction générale de la santé (DGS) est intégrée dans des objectifs transversaux ce qui permet au CNP d’avoir une vision transversale de l’action des ARS et, notamment, de préfigurer la politique de parcours définie dans la stratégie nationale de santé.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Prévention, sécurité sanitaire et offre de soins Programme n° 204 21 -->
 
 Par ailleurs, la planification régionale de la politique de santé est assurée par le déploiement des projets régionaux de santé (PRS) qui comprend notamment le schéma régional de prévention (SRP). Ce dernier repose sur un diagnostic de l’état de santé en région après concertation de l’ensemble des acteurs locaux concernés. Il cherche à améliorer la qualité et l’efficience des actions de prévention et une meilleure articulation avec les autres plans et politiques portés par l’État, l’assurance maladie ou les collectivités. En 2015, les ARS ont donc décliné les priorités, programmes et actions des PRS et des SRP au niveau territorial le plus approprié, en veillant à la prise en compte des priorités nationales et des objectifs de leur CPOM.
 
@@ -495,7 +479,6 @@ En matière de vaccination, une évaluation médico-économique d’un parcours 
 Dans le cadre de la lutte contre les maladies transmises par des vecteurs, et au vu des phases épidémiques outre-mer et de la colonisation de la métropole par le moustique aedes albopictus, les mesures de surveillance épidémiologique et entomologique ont été adaptées, dans un contexte de réflexion sur un nouveau plan national de lutte contre les arboviroses.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 Dans le cadre de la lutte contre le VIH des IST les actions du plan 2010-2014 ont été déployées par les ARS. Suite à la saisine de la DGS, le Haut Conseil de la santé publique (HCSP) entame ses travaux en vue de l’évaluation finale de ce plan. Il se fondera sur ces bilans et évaluations et le dernier état des données épidémiologiques et expertises. Il est à noter que la réévaluation de la stratégie de dépistage du VIH (et notamment la place des autotests) fait l’objet actuellement d’un travail d’expertise de la Haute autorité de santé (HAS). De plus, la DGS a saisi le HCSP sur des recommandations portant sur les périmètres et les stratégies à mettre en place dans le cadre d’une politique de santé sexuelle et reproductive.
 
@@ -510,7 +493,6 @@ De même, afin de garantir un accès harmonisé sur tout le territoire et la pri
 La poursuite du Plan cancer 3 2014-2019 permet la mobilisation de l’ensemble des moyens disponibles, tant sur le plan de la recherche et de l’innovation que des soins. Ainsi en 2015, 90 nouvelles places d’appartements de coordination thérapeutique (ACT) ont été accordées en réponse aux besoins identifiés par les ARS, les fédérations et à l'évaluation réalisée par la DGS. De même, cette mobilisation se traduit par la poursuite et le développement par l’ANRS des travaux de recherche sur les hépatites virales chroniques, dont le suivi de la cohorte HEPATHER et le projet HBV Cure ou par l’inscription au programme de travail de l’Institut national de veille sanitaire (InVS) de la réalisation d’études de faisabilité pour l’évaluation de la prévalence des hépatites B et C en France et dans les DOM.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Prévention, sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 ### RÉDUIRE AU MINIMUM LA VULNÉRABILITÉ DE LA POPULATION FACE À DES ÉVÉNEMENTS SANITAIRES GRAVES MENAÇANT LA COLLECTIVITÉ
 
@@ -541,7 +523,6 @@ Les actions non achevées ou pérennisées dans le cadre d’un nouveau plan chl
 Le financement des actions « santé » du plan national d’adaptation au changement climatique (PNACC) lancé en 2011 pour cinq ans a été poursuivi et valorisé dans le cadre notamment de la COP 21.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 Par ailleurs, les crédits prévus pour les actions liées au développement de normes et de référentiels techniques, au soutien des politiques européennes et internationales, à l’information du public et à la communication dans les domaines des risques liés à l’amiante, de la qualité des eaux, à l’habitat et au bruit, ont été totalement consommés.
 
@@ -562,7 +543,6 @@ L’année 2015 a été consacrée à l’accompagnement de la première étape 
 Les travaux relatifs aux conventions passées entre les ARS et les établissements accueillant les Comités de Protection des Personnes (comités d’éthique de la recherche clinique) et à leur mise en conformité avec les règles de la comptabilité publique ont été poursuivis.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Prévention, sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 ### LE DÉPLOIEMENT DES POLITIQUES DE SÉCURITÉ SANITAIRE
 
@@ -591,7 +571,6 @@ Dans le cadre de l’action 19 « Modernisation de l’offre de soins », le pro
 Par ailleurs, la prise en charge des prestations administratives et logistiques liées au processus de certification des diplômes pour le champ sanitaire, à l’issue de la formation initiale ou d’un parcours de VAE, et le paiement des membres de jurys de VAE et de certification initiale ont été assurés via l’Agence de Service et de Paiement (ASP).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 <!-- tableau id=p026-t156 pages=26 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -612,7 +591,6 @@ Par ailleurs, la prise en charge des prestations administratives et logistiques 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -657,7 +635,6 @@ Il est souhaitable que le taux de participation national augmente et que l’éc
 Il convient de noter les limites de ces indicateurs qui n’incluent pas, par définition, les femmes dépistées en dehors du programme organisé (dépistage individuel). Le « taux de participation » est donc différent du « taux de couverture » qui additionne le taux de participation au programme national et la participation des femmes au dépistage individuel mais pour lequel il n’existe que des estimations de l’ordre de 10 à 15 % de la population cible des femmes de 50 à 74 ans.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 1.3 mission Consommation annuelle d’alcool par habitant de plus de 15 ans
 
@@ -708,7 +685,6 @@ Commentaires techniques
 Source(s) de données : Agence de la biomédecine (ABM). Mode de calcul : l’indicateur correspond au ratio du nombre annuel de donneurs d’organes décédés en état de mort encéphalique et prélevés sur le nombre annuel de donneurs d’organes décédés en état de mort encéphalique à l’hôpital et recensés dans CRISTAL.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
 Commentaire technique : les données relatives au recensement des donneurs potentiels et à l’activité de prélèvement des donneurs décédés sont enregistrées dans la base de données nationale CRISTAL, gérée par l’Agence de la biomédecine. Cette base de données fait l’objet d’un suivi et d’un contrôle de qualité réguliers et permet de disposer d’une vision nationale en temps réel.
 
@@ -737,7 +713,6 @@ L’activité de dépistage du VIH en laboratoires a modérément augmenté en 2
 On note depuis 2008 une stagnation du taux de participation au dépistage du cancer du sein qui se confirme en 2015. Les évolutions prévues par le Plan cancer 2014-2019 devraient permettre une amélioration de cet indicateur. En effet, une réorganisation des structures de gestion des dépistages de cancers va intervenir avec notamment leur meilleure intégration dans l’ensemble des dispositifs de prévention et de soin au niveau régional (actions 16.4 et 16.5). Par ailleurs, l’intensification des actions ciblées en direction des personnes les plus éloignées du dépistage au niveau local (action 1.7) est prévue. Enfin, en cohérence avec l’action 1.9, une concertation citoyenne dont les conclusions seront remises à la ministre de la santé en juin 2016, devrait permettre aux femmes et aux professionnels, par une information éclairée, de mieux s’approprier ce dépistage. Ces actions citées ci-dessus n’étant pas encore terminées, le taux de participation enregistré pour l’année 2015 est en baisse par rapport à 2014. Les disparités des taux de participation entre régions résultent de différences à la fois dans les pratiques médicales et dans les choix des femmes de pratiquer ou non le dépistage, dans le programme ou en dehors, ainsi que des efforts de mise en œuvre du programme sur le terrain, notamment de la part des structures de gestion des dépistages. L’augmentation de l’écart-type à la moyenne du taux de participation des régions en 2015 par rapport à 2014 est un résultat décevant qui va dans le sens d’une moindre homogénéité de participation au programme. L’évolution est cependant de faible ampleur et sera à conforter dans l’avenir. La prévision n’est pas atteinte et la réalisation 2015 est moins bonne que la réalisation 2014.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 #### Indicateur 1.3 « Consommation annuelle d’alcool par habitant de plus de 15 ans »
 
@@ -756,7 +731,6 @@ La pénurie de greffons reste un enjeu majeur de santé, un des objectifs de l�
 La poursuite du développement des stages financés depuis 2015 sur des crédits d’assurance maladie (dotation relative aux missions d’enseignement, de recherche, de référence et d’innovation MERRI) pour favoriser la spécialité médecine générale de premier recours va dans le sens de l’adaptation de la formation des étudiants en médecine en fonction des besoins de santé. En 2015, les stages qui ont été organisés en direction de ces étudiants avaient pour but de promouvoir la médecine générale de premier recours et de valoriser le parcours de formation des internes de médecine générale. Au titre de l’année 2015, 45,7 % des étudiants en médecine s’orientent vers la médecine générale à l’issue des ECN (tableau indicateur 9.1), contre 46,4 % en 2014. Néanmoins cette baisse doit être relativisée. En effet, à l’issue des ECN 2015, sur les 8 477 internes affectés, 3 876 ont choisi la médecine générale de premier recours contre 3 645 en 2014, soit une augmentation de 6 % d’internes affectés en médecine générale. L’écart entre la prévision et la réalisation est due au volume total de postes offerts en 2015. En effet, dès 2013, plusieurs ARS avaient alerté la DGOS sur leurs difficultés à proposer des stages aux internes de médecine générale à hauteur du nombre de postes ouverts, compte tenu de leurs capacités effectives de formation. En 2015, au regard de l’augmentation forte de nombre de postes à ouvrir à l’issue des ECN (8 783 vs 8 190 en 2014), il a été convenu de faire porter l’effort de manière raisonnable sur la médecine générale. Ainsi, 593 postes supplémentaires ont été ouverts à l’issue des ECN 2015, dont 152 en médecine générale (26 % des postes supplémentaires ouverts en médecine générale). En 2015, sur l’ensemble des postes ouverts en médecine générale (4 012), 3 876 ont été pourvus, représentant un taux de couverture de 97 %. Ce chiffre est en augmentation par rapport à celui des dernières années (94 % en 2014, 84 % en 2011). Il s’agit d’une amélioration, car par rapport au numerus clausus, il y a plus d’étudiants en médecine qui s’orientent vers la médecine générale.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 204 31 -->
 
 ### OBJECTIF N° 2
 
@@ -799,7 +773,6 @@ L’indicateur porte sur le délai de traitement des signalements, avec une cibl
 Source(s) de données : il s’agit de l’ensemble des signalements transmis par les ARS par le Système d’Information Sanitaire des Alertes et des Crises (SISAC). Mode de calcul :Le calcul de cet indicateur est basé sur le rapport du nombre de signalements traités par le CORRUSS dans le délai considéré sur le nombre total de signalements réceptionnés mensuellement au CORRUSS. Le calcul est mensuel.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 2.3 Délai de traitement des autorisations de mise sur le marché (AMM)
 
@@ -847,7 +820,6 @@ L’ANSM réaffirme son rôle de garant de la sécurité sanitaire des produits 
 Dans un objectif de sécurité sanitaire renforcé, le conseil d’administration de l’Agence a par ailleurs approuvé un plan d’actions intégrant un programme de réévaluation du rapport bénéfice/risque des médicaments ainsi qu’un plan d’actions sur 4 classes de dispositifs médicaux à risque, qui constituent une priorité stratégique pour l’Agence.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 204 33 -->
 
 AMM nationales/ Procédures en reconnaissance mutuelle et décentralisées
 
@@ -856,7 +828,6 @@ Les cibles initialement fixées étaient ambitieuses mais s’appuyaient sur un 
 Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvelle organisation. À cet égard l'ANSM a constitué en 2015 un portefeuille de projets prioritaires dont un projet portant sur l’optimisation du processus de modifications d'AMM. Ce projet vise à la réduction des délais de délivrance ainsi qu’au traitement des dossiers en stock. En 2016, l'ANSM débutera un projet sur les nouvelles demandes d'AMM avec l’objectif de réduire les délais d’instruction.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -893,7 +864,6 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 35 -->
 
 <!-- tableau id=p035-t256 pages=35 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -926,7 +896,6 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -958,7 +927,6 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 37 -->
 
 <!-- tableau id=p037-t256 pages=37 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -988,7 +956,6 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1022,7 +989,6 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 39 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1063,7 +1029,6 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p040-t138 pages=40 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -1091,7 +1056,6 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 41 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1116,20 +1080,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 41 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1182,7 +1142,6 @@ Les crédits inscrits en PLF ont été impactés à la baisse à hauteur d’1,9
 - en dernière lecture à l’Assemblée nationale, l’amendement gouvernemental n°269 a majoré les crédits du programme 204 à hauteur de 1 478 240 € au titre de la réserve parlementaire en AE et en CP. Pour garantir le respect de la norme de dépense en valeur de l’État, cet amendement a également procédé à une minoration des crédits du programme à hauteur de 387 554 € en AE et en CP.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p044-t188 pages=44 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1234,10 +1193,8 @@ La réserve de précaution a fait l’objet d’un surgel à hauteur de 750 K€
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 45 -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1273,7 +1230,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1288,7 +1244,6 @@ Les engagements non couverts par des paiements au 31/12/15 s’élèvent, après
 - et les autres restes à payer (hors charges à payer automatiques) pour 4,46 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1329,7 +1284,6 @@ L’année 2015 a été primordiale pour le développement et la création du no
 Ces crédits ont également pour vocation de couvrir la maintenance des systèmes d’information et d'assurer la maîtrise d’ouvrage. En effet, le développement de la politique de sécurité informatique a été poursuivi en 2015, tandis que les spécifications d’un outil de dématérialisation de gestion des recours des agents de la fonction publique auprès du comité médical supérieur étaient finalisées en lien étroit avec les services de la direction des ressources humaines sur la base d’une instruction de gestion commune.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 49 -->
 
 Dans le cadre des actions menées par l’UO Saint-Pierre et Miquelon, des crédits d’un montant d’un peu plus de 6 000€  ont été alloués en AE pour des actions relevant de la promotion de la santé et des études de recherche. Un montant de 8 271 a également été payé dans ce cadre.
 
@@ -1366,7 +1320,6 @@ Ces crédits correspondent :
 Ces dotations sont destinées à couvrir les charges de service public de ces opérateurs pour la mise en œuvre d’actions précises et correspondent aux crédits disponibles alloués après déduction de la réserve de précaution. Les présentations détaillées de l’InVS et de l’EHESP figurent dans la partie « Opérateurs » du présent rapport annuel de performance.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p050-t138 pages=50 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1410,7 +1363,6 @@ En 2015, ces crédits ont permis de financer :
 - le soutien aux sociétés savantes (60 000 € en AE et en CP), à des manifestations scientifiques et à l’organisation de débats sociétaux sur les enjeux de la recherche pour la santé : l’association des épidémiologistes de langue française (ADELF), l’association pour le développement de l’épidémiologie de terrain (EPITER) et l’association épidémiologie et santé publique en ligne (ESPEL) afin de continuer à soutenir le développement de l’expertise épidémiologique nécessaire à l’élaboration et à la mise en œuvre des politiques de santé ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 51 -->
 
 - le soutien à l’Université d’été francophone en santé publique organisée par l’Université de Franche-Comté (15 000 € en AE et en CP), au colloque « Santé et Société » organisé par l’Université de Toulouse (5 000 € en AE et en CP), et au Collège des internes de santé publique (5 000 € en AE et en CP).
 
@@ -1454,7 +1406,6 @@ Le montant indiqué en exécution est la subvention nette versée à l’INPES p
 Après retraitement de la consommation suite à la prise en compte des retraits d’autorisation d’engagement sur des engagements juridiques antérieurs dans le calcul du montant des AE, les dépenses d’intervention de l’action n°12 s’élèvent à 995 639 € en AE et en CP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Santé des populations en difficulté : 0,53 M€ en AE et en CP
 
@@ -1483,7 +1434,6 @@ Le PAP 2015 prévoyait des crédits à hauteur de 0,14 M€ en AE et en CP. La p
 Dans le cadre des actions menées par l’UO Saint-Pierre et Miquelon, des crédits d’un montant de 6 351 € ont été alloués en AE et en CP pour des actions relevant de la lutte contre les violences faites aux femmes.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 53 -->
 
 <!-- tableau id=p053-t162 pages=53 -->
 - **Titre** : ACTION N° 13 Prévention des risques infectieux et des risques liés aux soins
@@ -1523,7 +1473,6 @@ La faiblesse de la réalisation est liée à la requalification des dépenses pr
 Les crédits dédiés à cette action concernent le fonctionnement du Comité national de suivi du plan national de lutte contre le VIH et les IST VIH 2010-2014 (bien que ce plan soit terminé, les actions dans ce domaine continuent d’être subventionnées en attendant l’élaboration et la mise en place d’une nouvelle stratégie), du Comité de suivi pour la mise en œuvre des recommandations du rapport sur la prise en charge des personnes infectées par les virus des hépatites B et C, et au fonctionnement du Conseil national du sida et des hépatites virales chroniques (CNSHVC). Ils permettent l’organisation par le ministère chargé de la santé d’une journée nationale relative aux hépatites virales B et C, et d’une journée nationale IST, VIH, contraception, CeGIDD, et le soutien à différentes études, évaluations et recherches dans le domaine du VIH/IST et des hépatites virales B et C. Les derniers versements du lot 1 du marché AERAS, qui ont donné lieu à des engagements en 2015, seront effectués en 2016 (48 K€).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p054-t150 pages=54 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1558,7 +1507,6 @@ Ces crédits ont également permis de promouvoir la recherche en santé publique
 Il est important de signaler les liens étroits qu’il peut y avoir entre certaines actions du plan national VIH/IST 2010-2014 et du plan national de lutte contre les hépatites B et C et amenant à une mutualisation des financements, car les opérateurs associatifs sont parfois les mêmes et les actions dirigées vers des publics similaires.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 55 -->
 
 <!-- tableau id=p055-t162 pages=55 -->
 - **Titre** : ACTION N° 14 Prévention des maladies chroniques et qualité de vie des malades
@@ -1605,7 +1553,6 @@ Le PAP 2015 prévoyait des crédits à hauteur de 0,3 M€ en AE et en CP. Sur c
 - le décalage entre la consommation des crédits de paiement issus de marchés et l’engagement de ces marchés : c’est le cas d’une étude sur les modèles de prédiction des risques de mortalité chez les personnes atteintes de maladies chroniques, réalisée dans le cadre de la convention AERAS, lancée en 2015 et qui s’achèvera en 2016 ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - une diminution des besoins pour le marché conclu pour l’évolution de l’espace internet consacré aux maladies chroniques, du fait de la création du site rénové d’information du ministère chargé de la santé. Pour ce marché à bons de commande, seul le plancher minimum vis-à-vis du prestataire a été honoré.
 
@@ -1644,7 +1591,6 @@ Ces crédits sont destinés à soutenir les acteurs associatifs qui mènent des 
 - le soutien des associations nationales intervenant auprès des publics souffrant de troubles psychiques et de leur entourage, et auprès des professionnels. Les actions menées visent le soutien et l’accompagnement des patients et/ou des familles, par la mise à disposition de services d’accueil téléphonique, avec une perspective de professionnalisation des écoutants, de groupes de paroles, d’information la plus large possible sur la maladie mentale aux fins de déstigmatisation pour un montant affecté de 0,8 M€ en AE et en CP ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 57 -->
 
 - la poursuite des actions de prévention du suicide initiées avec le programme national 2011-2014 d’action contre le suicide pour un montant affecté de 0,49 M€ en AE et en CP.
 
@@ -1689,7 +1635,6 @@ Après retraitement de la consommation suite à la prise en compte des retraits 
 - 14 201 499 € en AE et en CP au titre des subventions pour charge de service public.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### DEPENSES DE FONCTIONNEMENT COURANT : 0,363 M€ en AE et 0,546 M€ en CP
 
@@ -1727,7 +1672,6 @@ Après retraitement de la consommation suite à la prise en compte des retraits 
 - 2 933 060 € en AE et 3 694 310 en CP au titre des transferts aux autres collectivités.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 59 -->
 
 Les dépenses d’intervention, telles qu’elles apparaissent dans la programmation, doivent être ajustées en exécution au regard des précisions mentionnées au chapitre précédent. Ainsi, les crédits de subventionnement de projets spécifiques mentionnés plus haut, dont la mise en œuvre est confié à l’Anses, doivent être soustraits des dépenses d’intervention du fait qu’ils ont été transférés en subvention pour charges de service public (-1,03 M€). A l’inverse, il convient de rappeler le transfert évoqué supra des crédits de fonctionnement vers les crédits d’intervention (+0,648 M€). Ainsi, les crédits d’intervention, tels qu’ils résultent de ces ajustements, ont été dans leur totalité consommés en autorisation d’engagement.
 
@@ -1764,7 +1708,6 @@ L’écart entre les crédits prévus en LFI et les crédits consommés s’expl
 - l’annulation de certains marchés, notamment ceux relatifs au projet SISAC (133 312 €), à la plate-forme d'information sur les alertes sanitaire d'ampleur nationale (83 377 €), à l’appui méthodologique à la certification qualité des procédures du CORRUSS (21 050 €), aux études pour l’élaboration d’une méthode de planification de gestion de crise pour les agences régionales de santé (ARS) (50 000 €, ce projet de marché sera repris ou abandonné en fonction des résultats de l’enquête menée sur les systèmes existants dans les ARS), à l’envoi aux établissements de santé de messages urgents (MARS) (45 000€), et à l’élaboration d’un DVD permettant d’aider les ARS dans l’organisation d’exercices de gestion de crises (10 000€). Les deux derniers projets ont été abandonnés considérant la mobilisation de la DGS dans le dispositif de renforcement des systèmes de santé des pays d’Afrique de l’Ouest confrontés à la maladie à virus Ebola ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - l’activation sur décision ministérielle moins fréquente que prévu de numéros verts gérés par la plate-forme d’information du grand public sur les alertes sanitaires d’ampleur nationale (197 000 € dépensés au lieu des 360 000 € prévus).
 
@@ -1799,7 +1742,6 @@ L’écart sur la subvention pour charges de service public à l’EPRUS s’exp
 Pour 2015, deux subventions de chacune 100 000 € ont été versées à l’OMS dans le cadre de la mise en œuvre du Règlement Sanitaire International (RSI). Initialement prévu sur deux exercices (2014 et 2015), le versement de la subvention à l’OMS a été intégralement réalisé en 2015.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 61 -->
 
 <!-- tableau id=p061-t162 pages=61 -->
 - **Titre** : ACTION N° 17 Qualité, sécurité et gestion des produits de santé et du corps humain
@@ -1846,7 +1788,6 @@ Ces montants tiennent compte, d’une part, de la réserve de précaution initia
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITES : 4 M€ en AE et 3,76 M€ en CP
 
@@ -1896,7 +1837,6 @@ L’action 17 a essentiellement mis en œuvre les subventions suivantes :
 Le Fonds d’intervention régional (FIR), prévu à l’article L. 1435-8 du code de la santé publique (CSP), regroupe au sein d’une même enveloppe globale des crédits destinés au financement d’objectifs complémentaires de politique de santé comme la permanence des soins, l’amélioration de la coordination des soins et des prises en charge ou les actions de santé publique. Ce fonds permet aux agences régionales de santé (ARS) d’optimiser leurs dépenses, l’objectif étant de passer d’une logique de moyens sur des lignes fléchées à une logique d’objectifs et de résultats vérifiés dans le cadre d’un reporting organisé. Ainsi, conformément aux dispositions réglementaires relatives au FIR, chaque année, le bilan national du FIR est adressé au Parlement avant le 15 octobre suivant la clôture de l’exercice.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 63 -->
 
 En 2015, dans le cadre des transactions en cours de négociation entre les établissements de santé et les établissements bancaires, les dépenses d’intervention de l’action 18 intègrent les crédits issus du fonds de concours de sécurisation des emprunts structurés pour un montant de 9 M€ concentrés sur deux régions (Île-de-France et PACA). En ne prenant pas en compte cette dotation, l’exécution du FIR est de 114,30 M€ en 2015.
 
@@ -1943,7 +1883,6 @@ Ainsi, après retraitement des dépenses suivies dans le système d’informatio
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### DEPENSES DE FONCTIONNEMENT COURANT : 0,58 M€ en AE et 1,3 M€ en CP
 
@@ -1980,7 +1919,6 @@ La dotation versée en 2015 a permis d’assurer l’essentiel du fonctionnement
 Ainsi, dans la mesure où les crédits ouverts en LFI pour le fonctionnement courant de l’agence de santé (27,36 M€ hors réserve de précaution) se sont avérés insuffisants pour couvrir l’ensemble de ses dépenses engagées au titre de l’exercice 2015, un effort supplémentaire de 2,79 M€ a été consenti par fongibilité interne au programme afin de limiter le plus possible le déficit de l’agence de santé en 2015. Par ailleurs, les comptes de cette agence enregistrent depuis plusieurs années de fortes dépenses pour les hospitalisations extérieures et les évacuations sanitaires principalement vers le centre hospitalier territorial (CHT) de Nouméa, en raison des insuffisances de son plateau technique. Cette situation a conduit à une dette qui était estimée fin 2014 à 21,57 M€ à l’égard principalement du CHT de Nouméa et de la CAFAT (Caisse de sécurité sociale pour la Nouvelle-Calédonie). Afin d’apurer cette dette, il a été fait appel à un prêt auprès de l’Agence Française de Développement (AFD).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 65 -->
 
 Ainsi, deux conventions visant à mettre en place un prêt sur 20 ans à taux bonifié au profit de l’agence de santé de Wallis et Futuna ont été signées (une entre l’AFD et l’État et une entre l’AFD et l’agence de santé). Les fonds ont ensuite été versés à l’Agence de santé par l’AFD fin novembre 2015 afin qu’elle puisse honorer ses créances. Pour permettre la couverture de ce prêt, des autorisations d’engagement pour un montant de 26,7 M€ ont été consommées en 2015 sur le programme 204. Début 2016, la dette de 21,57 M€ a ainsi pu être totalement remboursée par l’agence de santé de Wallis et Futuna.
 
@@ -1997,7 +1935,6 @@ Il s’agit de crédits d’intervention destinés à la prise en charge des fra
 Au titre de la réserve parlementaire, les engagements s’élèvent à 209 000 €. 184 000 € en CP ont été versés à vingt structures (hôpitaux, établissements médicaux et associations). Par ailleurs, d’autres subventions ont été allouées à diverses structures pour un montant de 0,381 M€ dont principalement la fédération des spécialités médicales (FSM) et le collège de médecine générale (CMG) pour accompagner la politique conduite dans le champ de la formation des professionnels de santé au titre du développement professionnel continu (DPC). Enfin, dans le cadre d’un fonds de concours adossé au programme 204, un paiement de 653 500 € en AE et CP est intervenu au profit du Centre Hospitalier de Lamballe (Côtes d’Armor) suite à un legs universel fait par un particulier.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 ## OPÉRATEURS
 
@@ -2055,7 +1992,6 @@ Au titre de la réserve parlementaire, les engagements s’élèvent à 209 000 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 67 -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
@@ -2088,7 +2024,6 @@ Au titre de la réserve parlementaire, les engagements s’élèvent à 209 000 
 Rappel du schéma d’emplois 2015 en ETP -51
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2131,7 +2066,6 @@ D’autres chantiers sont venus s’ajouter tels que :
 - la mise en place des nouvelles dispositions prévues par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, avec une bascule dans le nouveau dispositif dès janvier 2016.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 69 -->
 
 ### Optimisation de la dépense
 
@@ -2188,7 +2122,6 @@ Dans son avis du 30 mai 2011, France Domaine avait fixé un objectif de plafond 
 L’actuel propriétaire de l’immeuble a sollicité, le 16 mars 2015, l’agence pour que la clause, qui permet de mettre fin au bail de manière anticipée au 31 décembre 2018, soit abandonnée et que l’Agence de la biomédecine s’engage de manière ferme jusqu’au 31 décembre 2021. En contrepartie de cet engagement, celui-ci a proposé une réduction complémentaire du montant du loyer annuel de l’ordre de 900 K€ représentant une franchise de trois mois de loyer applicable en totalité sur 2016. En accord avec les tutelles et selon une délégation accordée par le conseil d’administration du 30 juin 2015, un avenant a été signé le 31 juillet 2015 entérinant cette économie complémentaire.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 ### Rationalisation des coûts
 
@@ -2238,7 +2171,6 @@ La différence entre la réalisation et le LFI, soit 2 163 K€ s’explique de 
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 71 -->
 
 <!-- tableau id=p071-t130 pages=71 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2301,7 +2233,6 @@ Cette diminution du résultat de 1,3 M€ s’explique à la fois par une variat
 - 4,6 M€ sur l’activité du registre France greffe de moelle.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 - Diminution des dépenses : 5 M€
 
@@ -2354,7 +2285,6 @@ Avertissement
 Écart de consommation entre le réalisé 2015 et le prévu 2015 représente – 10,5 M€ (se référer au commentaire des dépenses du compte de résultat).
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 73 -->
 
 <!-- tableau id=p073-t138 pages=73 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2400,7 +2330,6 @@ Les emplois hors plafond ont représenté, au 31 décembre, 12 ETPT en moyenne a
 - un retard dans un processus de recrutement en raison de l’attente d’une pièce justificative d’une expérience à l’étranger du candidat retenu.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 ### ADALIS - Addictions Drogues Alcool Info Service
 
@@ -2453,7 +2382,6 @@ Le BI 2015 avait été voté en déficit de 116 K€ avec un prélèvement sur l
 Le compte financier 2015 fait apparaître un excédent de 109 K€ mais également 95,6 K€ de reprise sur provisions et des dépenses d’investissement réduites à 3 K€, portant l’apport au fonds de roulement à 29 K€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 75 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2497,7 +2425,6 @@ Ainsi, quatre orientations stratégiques ont été fixées : 1 – garantir un h
 Pour l’ensemble de ces axes stratégiques, 12 objectifs à atteindre sont précisés, 22 actions et 28 indicateurs permettront de piloter sa mise en œuvre.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 ### Politique immobilière
 
@@ -2536,7 +2463,6 @@ La SCSP, versée par l’État, représente 91 % des recettes de fonctionnement 
 Au cours de l’exercice, elle a fait l’objet d’un ajustement portant ainsi sa réalisation à 113,16 M€, soit une diminution de 5 % par rapport à la LFI 2015.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 77 -->
 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
@@ -2595,7 +2521,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p078-t150 pages=78 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2631,7 +2556,6 @@ L’ANSèS est dotée d’un contrat d’objectifs et de performance signé par 
 Le budget 2015 était caractérisé par un changement de périmètre de compétences important (transfert des autorisations de mise sur le marché des produits phytopharmaceutiques, matières fertilisantes et supports de culture (MFSC), installation d’un réseau de phytopharmacovigilance) et par la première année de fonctionnement en année pleine du nouveau bâtiment Copernic regroupant les équipes de Maisons-Alfort. Il s’agissait également de la dernière année avant la bascule en GBCP induisant ainsi des anticipations comptables et budgétaires qui se sont traduites dans les équilibres financiers.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 79 -->
 
 ### Analyse des résultats
 
@@ -2659,7 +2583,6 @@ L’exécution 2015 se caractérise par un résultat de fonctionnement positif d
 La saturation des 1281 ETPT sous plafond en 2015, a permis d’ajuster les effectifs aux besoins de l’agence pour faire face aux principaux enjeux de 2015. Les effectifs supplémentaires résultent à la fois de l’effet année pleine de la relance des projets effectués en 2014, du renforcement important des effectifs recrutés pour réduire le stock de dossiers phytosanitaires et des recrutements effectués dans le cadre des nouvelles missions confiées à l’agence sur la gestion des autorisations de mise sur le marché des produits phytosanitaires et au suivi post AMM (qui a conduit à la création d’une nouvelle direction au sein de l’agence composée d’une quarantaine d’agents). Par ailleurs, à partir de 2015, en accord avec les ministères et le contrôle financier, et par dérogation, une partie des personnels recrutés en renfort pour traiter les dossiers d’autorisation de produits phytopharmaceutiques dans le cadre des activités financées par le revenu des taxes et redevances est comptabilisée hors plafond d’emploi. L’effet volume sur les effectifs de l’agence reste néanmoins modéré (environ 9 ETPT en 2015) puisque la contrainte de la masse salariale reste un facteur limitant.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 ### ATIH - Agence technique de l'information et de l'hospitalisation
 
@@ -2713,7 +2636,6 @@ La loi de finances pour 2015 a transféré intégralement le financement de l’
 (1)
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 81 -->
 
 <!-- tableau id=p081-t138 pages=81 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2769,7 +2691,6 @@ La loi de finances pour 2015 a transféré intégralement le financement de l’
 (1)
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p082-t144 pages=82 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2817,7 +2738,6 @@ En application de l’article L. 756-2 du code de l’éducation, les missions d
 L’EHESP a une vocation nationale. L’école est membre de la « Communauté d’Universités et d’Établissements » Sorbonne Paris Cité et de la nouvelle « Communauté d’Universités et d’Établissements » Université Bretagne Loire créée par décret du 6 janvier 2016. Elle est également membre fondateur du Réseau des Écoles de Service Public (RESP).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 83 -->
 
 ### GOUVERNANCE ET PILOTAGE STRATÉGIQUE
 
@@ -2846,7 +2766,6 @@ En 2014, l’EHESP a versé 3,55 M€ de son concours financier à l’opératio
 Un schéma directeur immobilier pluriannuel 2015 – 2019 a été élaboré en 2015. Il prend en compte les évolutions patri-moniales et notamment le devenir des bâtiments LERES et Max Weber après livraison de l’IRSET et de la MSHB. Ce schéma a été présenté au Conseil d’administration de décembre 2015, celui-ci a autorisé l’école à poursuivre les études programmatiques.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p084-t157 pages=84 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2897,7 +2816,6 @@ Concernant les SCSP, les données en LFI sont les données brutes et non les SCS
 (1) voté
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 85 -->
 
 <!-- tableau id=p085-t130 pages=85 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2950,7 +2868,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p086-t138 pages=86 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2982,7 +2899,6 @@ Réceptionnée fin 2014, la nouvelle plateforme nationale des stocks stratégiqu
 Par ailleurs, l’établissement s’est particulièrement investi dans la réingénierie de la mobilisation des réservistes sanitaires et de leur formation. Un guide du réserviste sanitaire a été mis en place, destiné à accompagner le réserviste tout au long de son parcours, de la candidature à l’intégration à la mobilisation en intervention.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 87 -->
 
 <!-- tableau id=p087-t144 pages=87 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3036,7 +2952,6 @@ L’évolution constatée entre la loi de finances initiale de 2015 et la réali
 Les écarts constatés entre le budget initial et le compte financier sont liés principalement à une sous-exécution budgétaire notamment sur le poste « acquisition de produits de santé ».
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3088,7 +3003,6 @@ Un contrat d’objectifs et de performance (COP) a également été signé en se
 Conformément à la politique immobilière de l’État et au schéma pluriannuel de stratégie immobilière (SPSI) de l’INCa approuvé en 2011 par ses ministères de tutelle et par France Domaine, l’Institut a poursuivi sur 2015 la mise en œuvre de son engagement à optimiser sa performance immobilière et à se mettre en conformité avec les normes établies pour les opérateurs de l’État, ceci dans une optique globale de rationalisation des coûts et de maîtrise des dépenses. l'INCa est ainsi allé au terme du programme d’économies.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 89 -->
 
 Concernant les SI, l’outil GIPSI a été mis en production en 2015 sur la partie gestion des DPI. Par ailleurs, l'INCa avec quatre autres opérateurs (ANSM, EPRUS, INPES et INVS) a développé pour le pilotage de la DGS, un système d’information commun (SIFAS) permettant la mise en conformité des présentations comptables et budgétaires avec le décret dit GBCP.
 
@@ -3131,7 +3045,6 @@ Cette diminution de la SCSP est le principal écart à la prévision. Par ailleu
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p090-t130 pages=90 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3190,7 +3103,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 91 -->
 
 <!-- tableau id=p091-t164 pages=91 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3228,7 +3140,6 @@ Concernant les effectifs, le plafond d’emplois de l’Institut fixé par la lo
 Selon la LFI 2015, la subvention pour charge de service public était égale à 24 000 K€. Après application de la réserve de précaution, la subvention État versée à l’établissement est égale à 22 313 K€ en 2015.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
@@ -3285,7 +3196,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 93 -->
 
 <!-- tableau id=p093-t138 pages=93 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3319,7 +3229,6 @@ Le fait marquant de l’année 2015 a été la préfiguration de la création de
 Elle a été très impactée par les travaux liés à la préfiguration de la nouvelle agence. De nombreux groupes de travail réunissant les personnels des trois établissements se sont réunis dès la fin 2014 pour déterminer les orientations des nouvelles fonctions et organisations. Le travail et les propositions de ces groupes ont permis d’élaborer le rapport de préfiguration remis le 2 juin 2015 par le directeur général de l’InVS à la Ministre des affaires Sociales, de la Santé et des droits des femmes.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 La nouvelle agence constituera un centre de référence et d’excellence, en lien avec la recherche, visant à mieux connaître, expliquer, préserver, protéger et promouvoir l’état de santé des populations, avec une présence dans les territoires de métropole et d’outre-mer.
 
@@ -3352,7 +3261,6 @@ S’agissant de l’activité des fonctions support en 2015, les faits marquants
 - le projet immobilier lié à la création de la nouvelle agence avec le regroupement de l’ensemble des personnels sur le site de Saint-Maurice : études sur les solutions provisoires, qui ont abouti à opter pour une solution modulaire, lancement du concours d’architecte et études préalables (contrôle technique, coordination SPS), passage devant le conseil des investissements de l’État (CIE) et rencontres avec France domaine, la DFAS et la DGS.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 95 -->
 
 <!-- tableau id=p095-t157 pages=95 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3404,7 +3312,6 @@ La réalisation 2015 relative à la SCSP est inférieure de 2 183 K€ aux créd
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p096-t130 pages=96 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3451,7 +3358,6 @@ L’exécution 2015 s’avère inférieure de 122 K€ à la prévision au BI, u
 L’exécution est supérieure de 1 181 K€ à la prévision au BI, soit +679 K€ au titre des produits de gestion courante (+62 K€) et des produits exceptionnels (+617 K€) provenant majoritairement de régularisations de charges à payer, et +502 K€ au titre des reprises sur provisions.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 97 -->
 
 ### Dépenses
 
@@ -3486,7 +3392,6 @@ L’augmentation de la capacité d’autofinancement par rapport à la prévisio
 L’exercice enregistre un faible apport (92 K€) au fonds de roulement. Le fonds de roulement brut à la clôture 2015 s’élève à 15 447 K€ (hors impact des provisions).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3524,7 +3429,6 @@ Avertissement
 Le plafond d’autorisations d’emplois votés en LFI 2015 était de 392 ETPT. Il a été ramené à 387 ETPT suite à la décision du Directeur général de la santé intervenue le 20 juillet 2015 pour faire face à une situation d’urgence nécessitant un renfort à l’Agence de biomédecine. Le plafond des ETPT 2015 est respecté et la saturation s’établit ainsi à 99,7 %.
 
 <!-- p. 99 -->
-<!-- entete-page: PROGRAMME 183 -->
 
 # Protection maladie
 
@@ -3542,7 +3446,6 @@ Le plafond d’autorisations d’emplois votés en LFI 2015 était de 392 ETPT. 
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Protection maladie Programme n° 183 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3551,7 +3454,6 @@ Thomas FATOME Directeur de la sécurité sociale Responsable du programme n° 18
 Les deux actions qui composent le programme « Protection maladie » visent à assurer, en complément des politiques de sécurité sociale, un effort de la solidarité nationale en faveur de l’accès aux soins et de l’indemnisation des publics les plus défavorisés. Qu’il s’agisse de garantir l’accès aux soins des étrangers en situation irrégulière ou de procéder à la juste indemnisation des victimes de l’amiante, les dispositifs existants jouent un rôle central dans la santé des personnes les plus fragiles. L’aide médicale de l’État (AME) de droit commun contribue à l’accès aux soins, au profit des personnes résidant en France depuis plus de trois mois qui ne remplissent pas ou plus les conditions de séjour ni d’affiliation à la sécurité sociale. Le plafond de ressources pris en compte pour bénéficier de ce dispositif de prise en charge des dépenses de santé sans avance de frais est identique à celui de la couverture maladie universelle complémentaire (CMUc). Le dispositif d’indemnisation des victimes de l’amiante garantit l’équité de traitement entre les victimes des conséquences de l’exposition à ce matériau. Elles peuvent ainsi obtenir réparation de leurs préjudices dans un délai rapide et selon une procédure simplifiée. Cette politique est menée en étroite collaboration avec les différents partenaires en charge des deux dispositifs rattachés au programme « Protection maladie ». La gestion de l’AME est déléguée à la Caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS). L’indemnisation des victimes de l’amiante est assurée par le Fonds d’indemnisation des victimes de l’amiante (FIVA). Pour mesurer les efforts accomplis, les objectifs et indicateurs de performance sont axés sur l’amélioration des délais d’instruction permettant d’accéder aux droits, ainsi que sur les efforts de contrôle menés par les organismes gestionnaires, notamment pour la vérification des ressources déclarées. Ce choix s’explique par la volonté d’une part, de garantir l’accès aux droits et aux soins dans les meilleurs délais et, d’autre part, de mettre en œuvre une gestion rigoureuse des politiques engagées, grâce à une politique active de contrôle et de lutte contre la fraude. En ce qui concerne l’AME, les délais moyens d’attribution ont été significativement réduits en 2015, illustrant les efforts d’adaptation des organismes à la gestion de flux en hausse sur l’année. Par ailleurs, les caisses primaires d’assurance maladie et caisses générales de sécurité sociale poursuivent leurs efforts dans le cadre de la lutte contre la fraude, assurant un contrôle systématique des dossiers indiquant une absence de ressources. En ce qui concerne le FIVA, l’année 2015 a été marquée par un niveau d’activité soutenu du service indemnisation. En effet, le FIVA a proposé, en 2015, 20 674 offres d’indemnisation au total, contre 20 170 en 2014. La réduction du nombre de dossiers demeurant en attente d’une offre, quant à elle, s’est poursuivie : 2 239 à fin 2015 contre 3 597 dossiers au 31 décembre 2014, alors même que le nombre total des demandes reçues par le fonds a continué d’augmenter. En complément de cette action positive de réduction des stocks, le délai moyen de présentation des offres s’est amélioré pour toutes les victimes et en particulier pour les victimes de pathologies graves (en moyenne inférieur au délai légal de six mois).
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Protection maladie Programme n° 183 101 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3568,7 +3470,6 @@ Les deux actions qui composent le programme « Protection maladie » visent à a
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3604,7 +3505,6 @@ Commentaires techniques
 Source des données : CNAMTS (suivi trimestriel effectué par les 106 CPAM et CGSS). Mode de calcul : Pourcentage des dossiers présentant des ressources nulles contrôlés par entretien : il mesure le nombre de dossiers dont les ressources sont déclarées à zéro et faisant l’objet d’un contrôle approfondi des moyens d’existence, avec convocation du demandeur au guichet de la CPAM ou de la CGSS, rapporté au nombre total de dossiers présentant des ressources nulles. Pourcentage des dossiers contrôlés par entretien et ayant conduit à un refus de droits à l’AME : Ce sous-indicateur mesure le taux de dossiers des demandes d’AME dont les ressources déclarées préalablement à zéro ont fait l’objet d’un refus de droit suite aux modifications de déclaration apportées après les entretiens individuels. En complément de ces indicateurs et afin d’optimiser le suivi des contrôles effectués, la CNAMTS communiquera annuellement (hors indicateurs programme 183), le pourcentage de dossiers présentant des ressources déclarées nulles.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 103 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3643,7 +3543,6 @@ Commentaires techniques
 Source des données : Fonds d’indemnisation des victimes de l’amiante (FIVA). Mode de calcul : suivi mensuel de l’évolution des délais moyens des offres d’indemnisation en mois. Les offres « présentées » correspondent aux demandes transmises au FIVA, traitées par le juriste responsable du dossier, validées en pré-visa par l’agence comptable et envoyées à la victime.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
@@ -3683,7 +3582,6 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 [^2]: [2] victimes de pathologies graves : 1 mois et 2 semaines ; victimes de pathologies bénignes : 1 mois
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 105 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3722,7 +3620,6 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3751,7 +3648,6 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 107 -->
 
 <!-- tableau id=p107-t237 pages=107 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3774,7 +3670,6 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 (*) y.c. FDC et ADP
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3795,7 +3690,6 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 109 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3821,7 +3715,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3860,7 +3753,6 @@ La diminution des crédits votés en LFI a eu pour effet de diminuer le financem
 Dans le cadre de la loi n°2015-1786 du 29 décembre 2015 de finances rectificative pour 2015, 87,58 M€ ont été ouverts sur le programme 183 en AE et en CP au titre de l’AME de droit commun.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 111 -->
 
 <!-- tableau id=p111-t150 pages=111 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -3877,7 +3769,6 @@ Dans le cadre de la loi n°2015-1786 du 29 décembre 2015 de finances rectificat
 Le montant des crédits mis en réserve en début d’exercice à hauteur de 54,9 M€ correspond, en application des taux fixés dans l’exposé des motifs du PLF 2015 pour les crédits d’intervention, à 8 % des crédits ouverts en LFI. Le taux de mise en réserve de 8 % a été appliqué sur les deux actions du programme. Cette réserve a été totalement levée dans le cadre de la fin de gestion 2015.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p112-t161 pages=112 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3913,7 +3804,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 113 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3952,7 +3842,6 @@ Les crédits de l’action « Aide médicale de l’État » (AME) recouvrent ex
 Après correction des erreurs d’imputation sur les dépenses de fonctionnement de l’action n°02, le montant des dépenses d’intervention de l’action n°02 s’élève à 764 709 427 € en AE et en CP. À noter que ces dépenses correspondent en totalité à des transferts aux ménages : l’enregistrement dans d’autres catégories est une erreur d’imputation. L’écart entre le montant des crédits consommés et celui de la LFI s’explique par l’ouverture de crédits supplémentaires en loi de finances rectificative pour 2015 à hauteur de 87 577 505 € au titre du financement de l’AME de droit commun. Il convient, en outre, de noter une « sous consommation » à hauteur de 93 308 € des crédits délégués aux services déconcentrés de l’État pour le financement des « autres dispositifs AME ».
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p114-t140 pages=114 -->
 - **Titre** : Au total les crédits consommés sur l’action AME se répartissent par dispositif de la façon suivante :
@@ -3988,7 +3877,6 @@ Cette évolution correspond à :
 Un redéploiement de 0,9 M€ en provenance des « autres dispositifs AME » (cf. le point 3 infra) et de 0,8 M€ en provenance de l’action n°03 « FIVA » correspondant à la réserve de précaution relative à cette action, ainsi qu’une ouverture de 87,6 M€ opérée en loi de finances rectificative pour 2015 (LFR) ont permis d’abonder la dotation initiale de 633 M€. Au final, compte tenu du montant des dépenses enregistrées par la CNAMTS et du montant des crédits consommés, la dette de l’État au titre de 2015 s’élève à 12,5 M€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 115 -->
 
 ### NB : Dans le cadre global des relations financières entre l’État et la sécurité sociale, un apurement des dettes de l’État à fin 2014 a été opéré en LFR 2015 par affectation de produits de TVA. Ainsi la dette de l’État au titre de l’AME à fin 2014 de 57,3 M€ a été totalement résorbée.
 
@@ -4028,7 +3916,6 @@ La sous-consommation des crédits de ce poste a permis de redéployer 0,9 M€ a
 La dotation de l’État au FIVA s’élevait à 10 M€ en LFI. La réserve de précaution de 0,8 M€ a été redéployée vers l’action n°02 « Aide médicale de l’État ». L’ensemble des crédits restant a été consommé à hauteur de 9,2 M€.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p116-t152 pages=116 -->
 - **Titre** : Comptes du fonds
@@ -4066,7 +3953,6 @@ En outre le montant des autres produits s’élève à 116 M€, soit 34 M€ de
 Le résultat au titre de l’exercice 2015 s’élève ainsi à –16 M€ et le prélèvement sur fonds de roulement à 24 M€. Le fonds de roulement, qui s’élevait à 108,8 M€ fin 2014, s’élève à 84,8 M€ fin 2015.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 117 -->
 
 ### ÉVOLUTION DES DEMANDES D’INDEMNISATION
 

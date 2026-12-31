@@ -70,7 +70,6 @@ errata: []
 # Introduction
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### LA POURSUITE DE L’AMÉLIORATION DE LA PRÉSENTATION
 
@@ -93,7 +92,6 @@ Seules les prévisions des recettes fiscales nettes aux enjeux financiers les pl
 # Évaluation des recettes du budget général
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Prévision des recettes fiscales et non fiscales
 
@@ -135,7 +133,6 @@ Les prévisions de recettes fiscales nettes (RFN) sont fondées sur les hypothè
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 7 -->
 
 L’élasticité des recettes fiscales de l’État, qui correspond à leur évolution à législation constante rapportée à la croissance nominale du PIB, serait de 1,2 pour 2025 et de 0,5 en 2026.
 
@@ -178,7 +175,6 @@ En 2025, les recettes non fiscales s’élèveraient à 23,2 Md€, soit une hau
 Les recettes fiscales nettes pour 2026 s’établiraient à 372,9 Md€, en hausse de +19,1 Md€ par rapport à la prévision révisée pour 2025 :
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 - La prévision d’impôt net sur le revenu serait en hausse de +9,1 Md€ par rapport à la prévision révisée 2025 et atteindrait 104,0 Md€, compte tenu en particulier de la hausse des revenus réels en 2024 et 2025 ;
 
@@ -205,7 +201,6 @@ Le projet de loi de finances pour 2026 intègre des mesures fiscales qui conduir
 Enfin, la prévision intègre également la prorogation d’une surtaxe moitié moindre sur l’impôt sur les sociétés pour les grandes entreprises (+4,0 Md€), tandis que la contribution différentielle sur les hauts revenus (CDHR) serait pro-longée d’une année supplémentaire (+1,5 Md€).
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 9 -->
 
 #### MESURES DE PERIMETRE ET TRANSFERTS EN RECETTES DU PLF POUR 2026
 
@@ -218,7 +213,6 @@ Le projet de loi de finances pour 2026 inclut des mesures de périmètre et tran
 # Recettes fiscales
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Impôt net sur le revenu
 
@@ -269,7 +263,6 @@ Pour les revenus soumis au prélèvement à la source, l’impôt dû en année 
 - Pour les revenus soumis à une retenue à la source, le montant de celle-ci est calculé chaque mois sur les revenus contemporains. Le taux appliqué n’est pas contemporain, il est mis à jour avec retard, en fonction du dernier avis d’imposition connu. Ainsi, de janvier à août (2/3 de l’année), le taux est calculé à partir de l’avis d’imposition N-1 au titre des revenus N-2. Il est ensuite mis à jour automatiquement en septembre avec l’avis d’imposition N au titre des revenus N-1 (1/3 de l’année).
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 13 -->
 
 - En ce qui concerne les revenus soumis aux acomptes (revenus des indépendants et revenus fonciers), le montant du prélèvement de l’impôt est déterminé sur la base des revenus de l’année N-2 de janvier à août, puis de l’année N-1 à partir du mois de septembre.
 
@@ -306,7 +299,6 @@ De ces recettes brutes sont retranchés les remboursements et dégrèvements (R&
 Les remboursements et dégrèvements d’impôt sur le revenu sont retracés dans six sous-actions du programme 200 « Remboursements et dégrèvements des impôts d’État » :
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 La sous-action 200-11-05 retrace les restitutions et compensations de trop-versés d’impôt sur le re-venu et de frais sur prélèvements sociaux constatés à l’émission des rôles ainsi que les impayés de prélèvement à la source sur prélèvements sociaux nets. Elle exclut les restitutions de prélèvement de solidarité.
 
@@ -337,7 +329,6 @@ La prévision de l’impôt dû en année N au titre des revenus N-1 nécessite 
 Aux émissions ainsi calculées s’ajoute la prévision de celles effectuées en N au titre de revenus an-térieurs à N-1 (notamment liées aux conséquences du contrôle fiscal), afin d’obtenir le total des émissions effectuées sur l’exercice courant.
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 15 -->
 
 Les prévisions de recettes du prélèvement forfaitaire unique et de l’imposition des plus-values im-mobilières sont réalisées à partir d’hypothèses portant sur les revenus concernés (dividendes, inté-rêts, assurances-vie, etc.) et sur le marché immobilier.
 
@@ -372,7 +363,6 @@ Les recettes d’impôt sur le revenu pour 2026 seraient en hausse de +9,1 Md€
 Les mesures nouvelles joueraient pour 5,4 Md€, principalement portées par les mesures du PLF 2026 qui compren-nent le maintien du barème de l’IR, la forfaitisation de l’abattement de 10 % sur les pensions de retraite, et plusieurs mesures de suppressions de niches fiscales. La prévision comporte le relèvement du plafond de la niche « Coluche » de 1000 € à 2000 € pour un coût de 0,1 Md€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 <!-- tableau id=p016-t113 pages=16 -->
 | En Md€ | Exécution 2024 | Prévision 2025 | Prévision 2026 |
@@ -393,7 +383,6 @@ Les mesures nouvelles joueraient pour 5,4 Md€, principalement portées par les
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 17 -->
 
 ## Autres impôts directs perçus par voie d'émission de rôles
 
@@ -412,7 +401,6 @@ La prévision de ces recettes pour 2025 s’établit à 2 389 M€, soit une hau
 La prévision s’établit à 2 414 M€ pour 2026, quasiment stable par rapport à la prévision pour 2025 (+26 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Impôt net sur les sociétés
 
@@ -441,7 +429,6 @@ De manière générale, le montant des acomptes est déterminé d’après le b�
 En outre, les sociétés dont le chiffre d’affaires est supérieur à 250 M€ doivent appuyer le calcul de leur dernier acompte de l’année sur leur résultat fiscal estimé pour l’année en cours. Plus précisé-ment, pour les sociétés dont le bénéfice anticipé au moment du versement du 4e acompte aug-mente au-delà d’un certain seuil, le dernier acompte doit représenter un certain pourcentage de l’impôt total dû au titre de l’année en cours, net des trois acomptes déjà versés. Le surplus par rap-port au 4e acompte est appelé « 5e acompte ».
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 19 -->
 
 <!-- tableau id=p019-t120 pages=19 -->
 | Chiffre d’affaires N-1 | Montant minimum du 5ème acompte |
@@ -481,7 +468,6 @@ Au-delà de ces effets liés à la mécanique de l’impôt et au comportement d
 - Enfin, le bénéfice fiscal 2026, lui aussi projeté à partir d’indicateurs macroéconomiques, permet d’estimer les acomptes qui seront versés en 2026.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 La prévision du bénéfice fiscal est affectée de fortes incertitudes. La cyclicité du bénéfice fiscal est très forte, celui-ci sur-réagissant souvent aux évolutions de la conjoncture. Cette incertitude in-fluence fortement les recettes du dernier acompte, les entreprises étant elles-mêmes amenées au moment de ce versement à projeter une estimation de leur bénéfice fiscal pour l’année en cours. Dans la mesure du possible, au-delà des indicateurs macroéconomiques, les évolutions sectorielles importantes anticipables sont examinées pour appuyer la prévision économique de bénéfice fiscal.
 
@@ -502,7 +488,6 @@ Les recettes d’impôt sur les sociétés sont estimées à 58,2 Md€ en 2025.
 En 2026, les recettes d’impôt net sur les sociétés s’élèveraient à 59,0 Md€, soit une légère hausse de 0,8 Md€ par rapport à 2025. Celle-ci s’explique notamment par la faible progression du bénéfice fiscal entre 2024 et 2025 (+1 %), se traduisant par des acomptes en légère hausse. Le dynamisme du bénéfice fiscal 2026 (+2,5 %) vient renforcer cette croissance par le biais du 5e acompte.
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 21 -->
 
 ## Contribution sociale sur les bénéfices des sociétés
 
@@ -525,7 +510,6 @@ La prévision s’établit à 1 411 M€ en 2026, soit une hausse de +12 M€ pa
 Les dernières précisions concernant les règles de définition de l’assiette de l’impôt conduisent à une prévision de recettes de l’impôt minimum mondial à 15 % s’établissant à 0,5 Md€ pour 2026.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Autres impôts directs et taxes assimilées
 
@@ -558,7 +542,6 @@ La prévision révisée est portée à 5 000 M€ en 2025, en hausse de +100 M�
 En 2026, la prévision s’établit à 4 800 M€, en baisse de 200 M€ par rapport à la prévision pour 2025.
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 23 -->
 
 ### Impôt sur la fortune immobilière (ligne 1406)
 
@@ -597,7 +580,6 @@ La prévision s’établirait à 15 635 M€ en 2026, soit une baisse de -45 M�
 Les recettes se sont élevées à 785 M€ en 2024, en moins-value de -15 M€ par rapport à la prévision de la loi de finances initiale pour 2024.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2025
 
@@ -634,7 +616,6 @@ La LFI pour 2025 a instauré la mise en œuvre d’une contribution exceptionnel
 Le PLF pour 2026 prévoit la prorogation partielle et pour un an de la surtaxe exceptionnelle sur les bénéfices des entreprises dont le chiffre d’affaires est supérieur à 1 Md€, pour un montant de moitié inférieur à celui de 2025, soit 4 Md€.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 25 -->
 
 ### Taxe sur les petits colis (ligne 1442)
 
@@ -671,7 +652,6 @@ La prévision révisée pour 2025 s’établit à 1 633 M€ pour 2025, en progr
 En 2026, la prévision s’élève à 1 868 M€, en hausse de +235 M€ par rapport à la prévision pour 2025, notamment en raison d’une baisse de plafond sur les taxes affectées aux chambres de commerce et industrie prévue dans le PLF 2026.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Accises sur les énergies
 
@@ -710,7 +690,6 @@ C’est sur les accises sur les énergies totales (avant transferts) que s’eff
 - des hypothèses sont faites quant aux effets de structure qui conduisent à déformer la répartition des consommations entre les divers produits, taxés à des taux différents.
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 27 -->
 
 Pour la prévision de l’année en cours, il est également tenu compte des recouvrements cons-tatés à la date la plus récente.
 
@@ -739,7 +718,6 @@ En 2025, les recettes nettes de l’ex-TICPE atteindraient 16,5 Md€, soit une 
 En 2026, les recettes nettes de TICPE devraient s’établir à 15,3 Md€, soit une baisse de -1,2 Md€ par rapport à la prévision révisée pour 2025. La croissance des recettes brutes toutes APU (+0,1 Md€), issue d’une prévision de baisse tendancielle des consommations, compensée notamment par les mesures du PLF 2026 de diminution de niche fis-cale sur les biocarburants, génèrerait des recettes nettes toutes APU en progrès de +0,2 Md€. En revanche, de nou-veaux transferts au profit d’affectataires (ZNI en année complète, CSPE suite à la réforme prévue par le présent PLF) diminueraient la part de l’État pour -1,4 Md€ par rapport à la prévision 2025. Enfin, des transferts plus importants au profit de l’AFITF (+0,4 Md€) seraient compensés par de moindres affectations aux APUL (-0,4 Md€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 <!-- tableau id=p028-t129 pages=28 -->
 | En Md€ | Exécution 2024 | Prévision 2025 | Prévision 2026 |
@@ -784,7 +762,6 @@ La prévision débute par une prévision des consommations finales de gaz nature
 Depuis août 2025, une partie des recettes de l’accise soutient la péréquation au profit des Zones Non-Interconnectées (ZNI).
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 29 -->
 
 #### RETOUR SUR 2024
 
@@ -835,7 +812,6 @@ La prévision débute par une prévision des consommations finales d’électric
 Depuis août 2025, une partie des recettes de l’accise soutient la péréquation au profit des Zones Non-Interconnectées (ZNI).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### RETOUR SUR 2024
 
@@ -858,7 +834,6 @@ La prévision des recettes nettes s’établit à 5 346 M€ pour 2026, en dimin
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 31 -->
 
 ## Taxe sur la valeur ajoutée nette
 
@@ -897,7 +872,6 @@ Une fraction de la TVA nette budgétaire totale est transférée aux administrat
 - une part de TVA nette est transférée aux régions en remplacement de leur dotation globale de fonctionnement (depuis 2018) même si celle-ci est supprimée et remplacée par un pré-lèvement sur recettes dans le cadre du PLF pour 2026 ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 - une fraction de TVA est affectée aux départements, à la Ville de Paris et aux établissements publics de coopération intercommunale (EPCI) dans le cadre de la réforme de la fiscalité locale (depuis 2021) ;
 
@@ -928,7 +902,6 @@ Ces décalages comptables proviennent du fait que les recettes de TVA perçues s
 Un écart entre comptabilité nationale et comptabilité budgétaire peut enfin apparaître lors de l’en-trée en vigueur de mesures nouvelles (transferts de fraction de TVA).
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 33 -->
 
 #### RETOUR SUR 2024
 
@@ -955,7 +928,6 @@ La prévision de TVA nette État budgétaire pour 2026 s’établirait à 109,1 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Enregistrement, timbre, autres contributions et taxes indirectes
 
@@ -994,7 +966,6 @@ En 2024, les recettes se sont élevées à 1 130 M€, stable par rapport à la 
 La prévision s’établirait à 677 M€ en 2025, en hausse de +553 M€ par rapport à la prévision initiale (124 M€).
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 35 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2026
 
@@ -1039,7 +1010,6 @@ La prévision des produits des jeux s’établirait à 5 846 M€ en 2025, soit 
 - Prélèvements sur le produit des jeux dans les casinos (ligne 1786) : 968 M€ en 2025, soit une légère moins-value de -5 M€ par rapport à la prévision en loi de finances initiale pour 2025 ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 - Prélèvement sur le produit brut des paris hippiques (ligne 1787) : 425 M€ en 2025, en légère plus-value par rapport à la loi de finances initiale pour 2025 (402 M€) ;
 
@@ -1082,7 +1052,6 @@ Les recettes se sont élevées à 1 332 M€ en 2024, soit une plus-value de +13
 La prévision s’établit à 2 386 M€ en 2025, stable par rapport à la prévision de la LFI pour 2025.
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 37 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2026
 
@@ -1107,7 +1076,6 @@ En 2026, la prévision s’établit à 5 024 M€, prévision stable (+61 M€) 
 # Remboursements et dégrèvements
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
@@ -1142,7 +1110,6 @@ La prévision retenue dans la LFI 2025 était de 143,6 Md€. Dans le présent P
 - La révision à la hausse des R&D relatifs à l’impôt sur les sociétés (+1,4 Md€), en raison une nouvelle fois d’une forte dispersion des bénéfices fiscaux sur le solde, observée en 2025.
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 41 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2026
 
@@ -1159,7 +1126,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 # Recettes non fiscales
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### RETOUR SUR L’EXÉCUTION 2024
 
@@ -1200,7 +1166,6 @@ En 2024, les recettes non fiscales se sont élevées à 23,2 Md€, soit un nive
 [^2]: 2 Les activités de stabilisation de taux au profit des entreprises françaises exportatrices ont été transférées de Natixis à Bpifrance Assurance Export en 2023. Natixis continue de gérer au nom de l’État les revenus des swaps de macrocouvertures octroyés avant 2023. Un avenant signé en 2024 entre l’État et Natixis prévoit le versement à l’État de l’intégralité du compte en 2024 et de la totalité des revenus au compte de commerce « Soutien financier au commerce extérieur » à partir de 2025
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 45 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2025
 
@@ -1236,7 +1201,6 @@ En LFI pour 2025, une prévision de 21 Md€ avait été établie. L’exécutio
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2026
 
@@ -1275,7 +1239,6 @@ En 2026, par rapport à la prévision d’exécution pour 2025, les recettes non
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 47 -->
 
 Afin d’améliorer la clarté et la lisibilité des informations budgétaires présentées au Parlement, seules les prévisions des recettes non fiscales aux enjeux financiers les plus importants font l’objet de commentaires littéraires. Pour chacune des recettes sont détaillés trois éléments : le retour sur l’exécution 2024, la révision de l’évaluation pour l’année 2025 et les prévisions associées au projet de loi de finances pour 2026.
 
@@ -1302,7 +1265,6 @@ La loi de finances initiale pour 2025 prévoyait des produits à hauteur de 1 46
 En 2026, la prévision de la ligne s’établit à 1 257 M€ en raison des anticipations disponibles des résultats financiers des entreprises financières.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Produits des participations de l'État dans des entreprises non financières et bénéfices des établissements publics non financiers (ligne 2116)
 
@@ -1335,7 +1297,6 @@ Après une exécution 2023 à 15 M€, la loi de finances initiale pour 2024 pr�
 Finalement, l’exécution 2024 s’établit à 851 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 49 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2025
 
@@ -1346,7 +1307,6 @@ La loi de finances initiale pour 2025 prévoyait un montant de 15 M€. Le PLF p
 Le PLF pour 2026 prévoit 6 M€ de dividendes et produits constatés dans le cadre du programme d’investissement d’avenir. Aucun excédent du fonds de réserve des retraites des agents de la Banque de France n’est prévu à ce jour.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Produits du domaine de l'État
 
@@ -1383,7 +1343,6 @@ Après une exécution 2023 à 360 M€, la loi de finances initiale pour 2024 pr
 Finalement, l’exécution 2024 s’établit à 314 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 51 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2025
 
@@ -1420,7 +1379,6 @@ Le PLF pour 2026 prévoit un montant de 435 M€, comme le prévoit l’échéan
 Cette ligne comptabilise les produits de la cession de biens appartenant à l’État réalisée dans le cadre des opérations de délocalisation, les ventes d’actifs non immobilisés dans le cadre de procé-dures dérogatoires ainsi que le versement soulte de la Française des jeux.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### RETOUR SUR L’EXÉCUTION 2024
 
@@ -1435,7 +1393,6 @@ La loi de finances initiale pour 2025 prévoyait un rendement nul, le PLF pour 2
 Le PLF pour 2026 prévoit un rendement nul sur cette ligne.
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 53 -->
 
 ### Autres revenus du domaine public (ligne 2202)
 
@@ -1454,7 +1411,6 @@ Cette ligne comprend les produits de la cession du patrimoine immobilier de l’
 Cette ligne prend en compte les produits et revenus divers résultant d’opérations du domaine, les revenus du domaine militaire (public et privé) liés aux loyers et indemnités d’occupation ainsi qu’aux indemnités d’affectation provisoire. Elle peut aussi accueillir des versements de pénalités afférentes ou encore des retenues de logement effectuées sur les émoluments de fonctionnaires et officiers logés dans des immeubles appartenant à l’État ou loués par l’État.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Produits de la vente de biens et services
 
@@ -1487,7 +1443,6 @@ Cette ligne retrace l’ensemble des frais d’assiette et de recouvrement perç
 La ligne 2303 comprend ainsi les prélèvements pour frais d’assiette et de recouvrement relatifs à des impositions de toutes natures affectées à des personnes morales autres que l’État (pour celles dont le recouvrement est confié à la direction générale des finances publiques) et de divers pro-duits.
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 55 -->
 
 #### RETOUR SUR L’EXÉCUTION 2024
 
@@ -1528,7 +1483,6 @@ Le PLF pour 2026 révise ce montant à 790 M€ afin de tenir compte des prix co
 Le PLF pour 2026 prévoit un montant de 765 M€ afin de tenir compte des prévisions de prix des quotas carbone.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Rémunération des prestations assurées par les services du Trésor Public au titre de la collecte de l'épargne (ligne 2304)
 
@@ -1543,7 +1497,6 @@ Cette ligne retrace les recettes des établissements pénitentiaires, les produi
 Cette ligne recueille notamment le produit des recettes des transports aériens par moyens militaires et celui des rémunérations des prestations rendues par divers services ministériels : recettes résul-tant de prestations d’ingénierie, comme par exemple celles assurées par les laboratoires régionaux des Ponts et chaussées (LRPC) ou des centres d’études techniques de l’Équipement (CETE), des ser-vices rendus par le ministère de l’agriculture lors de la délivrance de certificats capacitaires relatifs au dressage des chiens au mordant et à l’exercice d’activités liées aux animaux d’espèces domes-tiques. La redevance pour service rendu relative aux coûts de traitement d’une demande d’autori-sation d’exploitation de fréquence à des systèmes satellitaire s’impute également sur la ligne, ainsi que le produit des recettes perçues en cas de concours à un huissier de la police nationale et le produit des vacations prévues en cas d’intervention de la police nationale.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 57 -->
 
 ## Remboursements et intérêts des prêts, avances et autres immobilisations financières
 
@@ -1580,7 +1533,6 @@ Cette ligne enregistre des produits d’intérêts relatifs à des prêts partic
 Après une exécution 2023 à 15 M€, la loi de finances initiale pour 2024 prévoyait un montant de 18 M€. Le montant a été révisé à 16 M€ en loi de finances de fin de gestion pour 2024. Finalement, l’exécution 2024 s’établit à 12 M€.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2025
 
@@ -1623,7 +1575,6 @@ Après une exécution 2023 à 76 M€, la loi de finances initiale pour 2024 pr�
 Finalement, l’exécution 2024 s’établit à 328 M€ en raison d’encaissements anticipés.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 59 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2025
 
@@ -1656,7 +1607,6 @@ Cette ligne enregistre les remboursements en capital relatifs à une très grand
 Cette ligne enregistre également le remboursement des avances remboursables et du capital des prêts consentis dans le cadre des programmes d’investissements d’avenir (PIA).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### RETOUR SUR L’EXÉCUTION 2024
 
@@ -1673,7 +1623,6 @@ La loi de finances initiale pour 2025 prévoyait un montant de 567 M€. Le PLF 
 Le PLF pour 2026 prévoit un montant de 7 306 M€ en raison, principalement, de la restitution par l’Agence nationale de la recherche des dotations non consommables (DNC) non dévolues.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 61 -->
 
 ### Autres avances remboursables sous conditions (ligne 2412)
 
@@ -1708,7 +1657,6 @@ Le PLF pour 2026 prévoit un rendement de 796 M€ afin de tenir compte de la dy
 Les recettes enregistrées sur cette ligne sont constituées par les diverses sanctions prononcées, dans le domaine de la concurrence, par des autorités nationales ou communautaires.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### RETOUR SUR L’EXÉCUTION 2024
 
@@ -1745,7 +1693,6 @@ Le PLF pour 2026 prévoit un rendement de 114 M€ en se fondant sur l’histori
 Cette ligne comprend notamment le produit des « jours-amende », le produit des amendes pronon-cées par les ministres, les sanctions administratives prononcées par les ordonnateurs secondaires, le produit des astreintes prononcées par les juridictions, le produit de certaines transactions et le produit des autres amendes et condamnations pécuniaires.
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 63 -->
 
 #### RETOUR SUR L’EXÉCUTION 2024
 
@@ -1776,7 +1723,6 @@ La loi de finances initiale pour 2025 prévoyait un montant de 3 M€. Le PLF po
 Le PLF pour 2026 prévoit un rendement de 4 M€ en se fondant sur l’historique des rendements.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Recouvrements poursuivis à l'initiative de l'agence judiciaire de l'Etat (ligne 2504)
 
@@ -1799,7 +1745,6 @@ Cette ligne comprend l’ensemble des paiements sur frais de justice et d’inst
 Cette ligne retrace les intérêts moratoires des amendes recouvrées en application de la loi du 1 juin 2003, des autres amendes et condamnations pécuniaires et autres créances diverses ainsi que des recettes d’ingénierie publique.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 65 -->
 
 ## Recettes diverses
 
@@ -1832,7 +1777,6 @@ Après une exécution 2023 à 533 M€, la loi de finances initiale pour 2024 pr
 La loi de finances initiale pour 2025 prévoyait un montant de 698 M€. Le PLF pour 2026 revoit cette prévision à 848 M€ suite à l’actualisation des soldes excédentaires 2024.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2026
 
@@ -1865,7 +1809,6 @@ Cette ligne intègre le produit des rémunérations versées par les entités b�
 Après une exécution 2023 à 475 M€, la loi de finances initiale pour 2024 prévoyait un montant de 361 M€. Ce mon-tant a été révisé à 290 M€ en loi de finances de fin de gestion pour 2024 afin de prendre en compte la diminution des versements de primes des prêts garantis par l’État. Finalement, l’exécution 2024 s’établit à 309 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 67 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2025
 
@@ -1892,7 +1835,6 @@ La loi de finances initiale pour 2025 prévoyait un montant de 289 M€. Le PLF 
 Le PLF pour 2026 prévoit un montant de 289 M€ en fonction des premières prévisions pour l’encaissement des produits des chancelleries diplomatiques et consulaires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Récupération d'indus (ligne 2620)
 
@@ -1923,7 +1865,6 @@ Les recettes enregistrées sur cette ligne correspondent aux recouvrements spont
 Après une exécution 2023 à 112 M€, la loi de finances initiale pour 2024 prévoyait un montant de 114 M€. Le montant a été révisé à 115 M€ en loi de finances de fin de gestion pour 2024. Finalement, l’exécution 2024 s’établit à 119 M€.
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 69 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2025
 
@@ -1958,7 +1899,6 @@ Les reversements de fonds sont affectés à des dépenses au profit d’un ordon
 Après une exécution 2023 à 50 M€, la loi de finances initiale pour 2024 prévoyait un montant de 33 M€. Le montant a été révisé à 68 M€ en loi de finances de fin de gestion pour 2024. Finalement, l’exécution 2024 s’établit à 96 M€.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2025
 
@@ -1995,7 +1935,6 @@ La ligne enregistre aussi la contribution forfaitaire représentative des frais 
 Après une exécution 2023 à 389 M€, la loi de finances initiale pour 2024 prévoyait un montant de 348 M€. Le mon-tant a été révisé à 401 M€ par la loi de finances de fin de gestion, afin de tenir compte des encaissements perçus au cours de l’année. Finalement, l’exécution 2024 s’établit à 361 M€.
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 71 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2025
 
@@ -2032,7 +1971,6 @@ Les « restes à recouvrer » concernant des recettes diverses des Haras nationa
 Elle accueille enfin le produit résultant des reversements d’aides d’État considérées comme indues par les institutions communautaires de l’Union européenne.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### RETOUR SUR L’EXÉCUTION 2024
 
@@ -2061,7 +1999,6 @@ Cette ligne retrace les prélèvements effectués sur les salaires des anciens c
 Cette ligne retrace les prélèvements effectués dans le cadre de la directive dite « Epargne », n°2003/48/CE.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 73 -->
 
 ### Commissions et frais de trésorerie perçus par l'État dans le cadre de son activité régalienne (ligne 2615)
 
@@ -2090,7 +2027,6 @@ Les opérations enregistrées sur cette ligne correspondent à des recettes en p
 Cette ligne retrace les remboursements résultant des dégrèvements accordés au titre de l’article 109 de la loi de finances pour 1992 (« dégrèvements aux jeunes agriculteurs »). Ces dégrèvements de la taxe foncière sur les propriétés non bâties afférente aux parcelles exploitées sont accordés sous certaines conditions prévues par la loi et sur délibération prise, chacun pour ce qui le concerne, par les collectivités territoriales et leurs groupements dotés d’une fiscalité propre, à des jeunes agricul-teurs installés à compter de certaines dates et satisfaisant les conditions requises.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 Les dégrèvements accordés au titre de l’article 109 de la loi de finances pour 1992 (« dégrèvements aux jeunes agriculteurs ») sont retracés au sein du programme 201 « Remboursements et dégrève-ments d’impôts locaux (crédits évaluatifs) ».
 
@@ -2103,7 +2039,6 @@ Les opérations enregistrées sur cette ligne correspondent à des soultes sur r
 # Prélèvements sur les recettes de l'État
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Prélèvements sur les recettes de l'État au profit des collectivités territo-riales
 
@@ -2151,7 +2086,6 @@ Les opérations enregistrées sur cette ligne correspondent à des soultes sur r
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 77 -->
 
 ### Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement (ligne 3101)
 
@@ -2174,7 +2108,6 @@ Le montant de la dotation spéciale pour le logement des instituteurs en PLF pou
 L’article 53 de la loi de finances pour 2004 (n° 2003-1311 du 30 décembre 2003) institue un prélève-ment sur les recettes de l’État permettant de verser une compensation dégressive aux communes et groupements enregistrant, d’une année sur l’autre, une perte importante de bases d’imposition à la taxe professionnelle ou de ressources de redevances des mines.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 La suppression de la taxe professionnelle en 2010 a entraîné l’abrogation du dispositif de compen-sation de pertes de bases TP et la disparition progressive des dotations versées pour les dernières pertes constatées en 2009 – sur trois années majoritairement.
 
@@ -2195,7 +2128,6 @@ La prévision 2026 du FCTVA s’établit à 7 867 M€, soit une hausse conten
 Ce prélèvement agrège l’ensemble des compensations d’exonérations de fiscalité locale (taxes d’ha-bitation et taxes foncières, cotisation foncière des entreprises, cotisation sur la valeur ajoutée des entreprises, etc). Il a pour but de compenser aux collectivités territoriales leurs pertes de recettes issues de la mise en œuvre d’exonérations au profit des contribuables locaux.
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 79 -->
 
 Compte tenu des réformes fiscales entreprises en matière de taxe d’habitation sur les résidences principales et de cotisation sur la valeur ajoutée des entreprises, ce prélèvement sur recettes a connu une double évolution : d’une part, il s’est réduit en volume eu égard à l’extinction des méca-nismes de plafonnement assurant la progressivité, sur conditions de ressources notamment, de la fiscalité locative ; d’autre part, il s’est uniformisé en raison de la nature désormais strictement fon-cière des allocations compensatrices (CFE, TFPB, TFPNB) faisant l’objet de crédits évaluatifs en lois de finances.
 
@@ -2220,7 +2152,6 @@ Enfin, l’article 29-III de la loi du 21 décembre 2006 de finances pour 2007 a
 Le montant de ce prélèvement sur recettes est estimé à 42,9 M€ en PLF pour 2026, soit un montant stable par rapport à la LFI pour 2025.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ### Fonds de mobilisation départementale pour l'insertion (ligne 3111)
 
@@ -2249,7 +2180,6 @@ En matière d’investissement, le transfert de compétences des lycées est com
 Le PLF pour 2026 reconduit la dotation de l’exercice 2025 pour un montant total de 661,2 M€.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 81 -->
 
 ### Dotation globale de construction et d'équipement scolaire (ligne 3118)
 
@@ -2274,7 +2204,6 @@ Dans le cadre de la réforme de la fiscalité directe locale, l’article 78 de 
 Il a été créé, à compter de 2011, un prélèvement sur les recettes de l’État permettant de compen-ser aux collectivités territoriales les effets de la réforme de la taxe professionnelle. Ce PSR corres-pond à l’addition des trois montants de dotations déterminés pour chaque niveau de collectivités territoriales : les communes et leurs groupements dotés d’une fiscalité propre, les départements et les régions.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 Au titre de 2026, les parts communale, intercommunale, régionale et départementale de la dotation de compensa-tion de la réforme de la taxe professionnelle (DCRTP), ainsi que le Fonds départemental de péréquation de la taxe professionnelle (FDPTP) et la part régionale de la dotation pour transfert des compensations d’exonérations de fiscalité directe locale (DTCE-FDL dite « dot2 » ²), font l’objet d’une minoration à hauteur de 527 M€. Ces variables d’ajustement participent en PLF 2026 à la maîtrise du dynamisme des crédits de la mission « Relations avec les col-lectivités territoriales » et des prélèvements sur les recettes de l’État au profit des collectivités territoriales par rap-port à la loi de finances pour 2025. Les autres variables d’ajustement sont maintenues à leur niveau antérieur.
 
@@ -2299,7 +2228,6 @@ Il a été créé, à compter de 2011, un prélèvement sur les recettes de l’
 Au titre de 2026, les parts communale, intercommunale, régionale et départementale de la dotation de compensa-tion de la réforme de la taxe professionnelle (DCRTP), ainsi que le Fonds départemental de péréquation de la taxe professionnelle (FDPTP) et la part régionale de la dotation pour transfert des compensations d’exonérations de fiscalité directe locale (DTCE-FDL dite « dot2 » ²), font l’objet d’une minoration à hauteur de 527 M€. Ces variables d’ajustement participent en PLF 2026 à la maîtrise du dynamisme des crédits de la mission « Relations avec les col-lectivités territoriales » et des prélèvements sur les recettes de l’État au profit des collectivités territoriales par rap-port à la loi de finances pour 2025. Les autres variables d’ajustement sont maintenues à leur niveau antérieur.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 83 -->
 
 En 2026, la DCRTP des communes fait l’objet d’une minoration en PLF de -128,4 M€ par rapport à la LFI pour 2025 et s’établit ainsi à 59,5 M€.
 
@@ -2318,7 +2246,6 @@ En 2026, la DTCE des régions fait l’objet d’une minoration de -7,9 M€ par
 La dotation de compensation de la réforme de la taxe sur les logements vacants pour les communes et les établissements publics de coopération intercommunale percevant la taxe d’habitation sur les logements vacants a été créée par l’article 16 de la loi de finances pour 2013 modifié par l’article 22 de la loi de programmation des finances publiques pour les années 2012 à 2017 (Loi n° 2012-1558 du 31 décembre 2012).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 Sont éligibles à cette dotation les communes et les EPCI à fiscalité propre qui percevaient la taxe d’habitation sur les logements vacants en 2012 et qui sont compris dans le champ d’application de la Taxe Logements Vacants à compter du 1er janvier 2013.
 
@@ -2347,7 +2274,6 @@ L’article 125 de la loi de finances pour 2011 a également prévu le maintien,
 Au titre de 2026, les parts communale, intercommunale, régionale et départementale de la dotation de compensa-tion de la réforme de la taxe professionnelle (DCRTP), ainsi que le Fonds départemental de péréquation de la taxe professionnelle (FDPTP) et la part régionale de la dotation pour transfert des compensations d’exonérations de fiscalité directe locale (DTCE-FDL dite « dot2 » ²), font l’objet d’une minoration à hauteur de 527 M€. Ces variables d’ajustement participent en PLF 2026 à la maîtrise du dynamisme des crédits de la mission « Relations avec les col-lectivités territoriales » et des prélèvements sur les recettes de l’État au profit des collectivités territoriales par rap-port à la loi de finances pour 2025. Les autres variables d’ajustement sont maintenues à leur niveau antérieur.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 85 -->
 
 En 2026, le FDPTP fait l’objet d’une minoration en PLF de -50 M€ par rapport à la LFI pour 2025 et s’établit ainsi à 164,3 M€.
 
@@ -2372,7 +2298,6 @@ Le PLF 2020 a institué un prélèvement sur recettes au profit des régions afi
 En effet, la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel transforme le modèle de financement de l’apprentissage en confiant à titre principal aux branches professionnelles la responsabilité du financement des contrats d’apprentissage, via les opérateurs de compétences, à compter du 1er janvier 2020. A cette date, les opérateurs de compétences pren-dront donc financièrement en charge les contrats d’apprentissage selon un niveau fixé par les branches professionnelles et un principe de financement à l’activité. En conséquence, les régions ne seront plus bénéficiaires des ressources associées à cette compétence.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 Ce dispositif vise à assurer la neutralité budgétaire de la réforme de l’apprentissage pour les ré-gions.
 
@@ -2403,7 +2328,6 @@ Le PLF pour 2026, qui prévoit la réduction de 25 % de la compensation afféren
 L’article 79 de la loi de finances pour 2021 a institué un prélèvement sur les recettes de l’État pérenne, visant à prendre en charge un tiers du fonds national de garantie individuelle des ressources (FNGIR)
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 87 -->
 
 acquitté par les communes et les établissements publics de coopération intercommunale (EPCI) à fis-calité propre contributeurs au FNGIR et qui ont, d’une part, constaté une perte de bases de cotisation foncière des entreprises sur leur territoire de plus de 70 % depuis 2012 et, d’autre part, pour lesquels leur prélèvement au titre du FNGIR représente plus de 2 % de leurs recettes réelles de fonctionnement.
 
@@ -2436,7 +2360,6 @@ Le PLF pour 2026 reconduit le montant voté en LFI 2025, soit 33,4 M€.
 À compter du 1er janvier 2024 il a été institué, par prélèvement sur les recettes de l’État, une dotation en faveur des communes nouvelles regroupant, l’année suivant leur création, une population inférieure ou égale à 150 000 habi-tants. Cette dotation est répartie dans les conditions prévues à l’article L. 2113-22-1 du code général des collectivités territoriales. Elle se compose de deux parts : 1° Une part d’amorçage destinée à accompagner la création de com-munes nouvelles ; 2° Une part de garantie destinée à compenser, pour les communes nouvelles bénéficiaires de la dotation, une éventuelle baisse des attributions perçues au titre de la dotation globale de fonctionnement men-tionnée au premier alinéa de l’article L. 2334-1 du même code.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 Le montant fixé au PLF 2026 pour le PSR en faveur des communes nouvelles a été réévalué à 33,2 M€, soit +9 M€ par rapport à l’évaluation pour 2025.
 
@@ -2457,7 +2380,6 @@ En application de l’article 110 de la loi de finances pour 2025, il a été in
 Établi à 85 M€ en LFI 2025, ce PSR voit son montant révisé en PLF pour 2026 pour atteindre 95 M€.
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 89 -->
 
 ## Prélèvement sur les recettes de l'État au profit de l'Union européenne
 
@@ -2493,7 +2415,6 @@ Il ne s’agit à ce stade de l’année que d’une prévision, le montant fina
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 #### ANALYSE DU PRELEVEMENT POUR 2026
 
@@ -2520,7 +2441,6 @@ Sur ces bases, le prélèvement sur recettes au profit de l’Union européenne 
 # Fonds de concours
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Fonds de concours et attributions de produits
 
@@ -2648,14 +2568,12 @@ Sur ces bases, le prélèvement sur recettes au profit de l’Union européenne 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 <!-- p. 97 -->
 
 # Produit des impôts affectés à des personnes morales autres que l’État
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 ## Présentation
 
@@ -2690,7 +2608,6 @@ Les symboles ou abréviations suivants signifient :
 - LOLF : loi organique relative aux lois de finances ;
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 99 -->
 
 - LFSS : loi de financement de la sécurité sociale ;
 
@@ -2721,7 +2638,6 @@ Dans le prolongement des orientations de la loi de programmation des finances pu
 [^4]: 4 Dès lors que l’objectif poursuivi n’est pas la hausse des ressources de l’État, les recettes perçues par l’État du fait des écrêtements qu’il opère ne constituent pas un indicateur significatif de l’impact du dispositif. En effet, dans certains cas, la baisse des plafonds est accompagnée d’une baisse du produit des taxes concernées : le contribuable bénéficie alors directement d’une mesure prise pour maîtriser la dépense publique.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 Le même article indique qu’à compter du 1er janvier 2018 le niveau de plafond de taxes affectées résultant de la loi de finances initiale de l’année ne peut excéder de plus de 5 % le rendement de l’imposition prévue dans l’annexe relative aux évaluations des voies et moyens du projet de loi de finances de l’année. Cette disposition est reprise par l’article 8 de la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027.
 
@@ -2786,10 +2702,8 @@ Cette évolution s’explique notamment par :
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 101 -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 <!-- tableau id=p102-t130 pages=102 -->
 - **Titre** : Taxes dont le plafond diminue en PLF 2026

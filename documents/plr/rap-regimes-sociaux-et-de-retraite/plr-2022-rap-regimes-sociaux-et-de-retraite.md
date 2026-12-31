@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -134,7 +133,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Régimes sociaux et de retraite
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -169,7 +167,6 @@ Enfin, les résultats des indicateurs de performance de la mission sont globalem
 Dans la mesure où la mission regroupent principalement des régimes « fermés » ou des régimes « ouverts » en déclin démographique, les réformes passées récentes sont susceptibles d’avoir un impact plus limité les concernant que pour d’autres régimes plus dynamiques démographiquement. De fait, seuls les régimes avec des nouveaux retraités sont concernés par des réformes impliquant des évolutions des paramètres déterminant les pensions.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Régimes sociaux et de retraite Mission 9 -->
 
 En 2022, les régimes de la SNCF et de la RATP appliquent, avec un décalage (qui prendra fin au 1 er janvier 2024), l’augmentation progressive de l’âge d’ouverture des droits à retraite liée à la réforme de 2011. Elle a pour principale conséquence de réduire le nombre des nouveaux retraités dans ces régimes, en conduisant les assurés à décaler leur âge de liquidation, et à freiner la dynamique d’évolution de leurs dépenses. L’Énim n’était pas concerné par cette réforme.
 
@@ -196,7 +193,6 @@ Le coût unitaire moyen d’une primo-liquidation s’établit à 413 € en 20
 S’agissant d’un indicateur rapportant les moyens consacrés au processus de primo-liquidation, au nombre de ces dernières, il est directement corrélé au nombre de départs annuels et à l’ajustement des moyens afférents, par nature relativement incompressibles (a fortiori dans des régimes de cette taille). Compte tenu de la démographie des régimes (nombre de primo-liquidations en baisse), et toutes choses égales par ailleurs en matière de comportement de départ, une tendance légèrement haussière de cet indicateur est attendue à l’avenir.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -235,7 +231,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Régimes sociaux et de retraite Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -267,7 +262,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Régimes sociaux et de retraite Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -303,7 +297,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 198 : Régimes sociaux et de retraite des transports terrestres
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -340,7 +333,6 @@ Le présent rapport annuel de performance - miroir du projet annuel de performan
 L’obligation susmentionnée s’illustre également par la réforme de 2008 de plusieurs régimes spéciaux de retraite, dont ceux du personnel du cadre permanent de la RATP et du personnel du cadre permanent de la SNCF, destinée à rapprocher progressivement ces régimes spéciaux de celui de la fonction publique. Ainsi, plusieurs décrets de 2008 ont appliqué à ces régimes les mesures de la réforme des retraites de 2003 qui concernaient la fonction publique (augmentation de la durée d’assurance pour le taux plein, décote et surcote, etc.).
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Régimes sociaux et de retraite des transports terrestres Bilan stratégique Programme n° 198 15 -->
 
 ##### De même, la loi n° 2010-1330 du 9 novembre 2010 a été appliquée, par des décrets spécifiques, à ces mêmes régimes. La mesure d’augmentation de l’âge de départ prévue par cette réforme prend à ce titre effet à partir du 1 er
 
@@ -377,7 +369,6 @@ A partir du PLF 2023, la responsabilité du programme 198 est transférée à la
 ##### INDICATEUR 3.3 : Taux de récupération des "indus"
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -418,7 +409,6 @@ Pour rappel, les accords relatifs au dispositif CFA prévoient des embauches de 
 Les entreprises disposent d’un intervalle de 6 mois (3 mois avant l’entrée du conducteur en CFA et jusqu’à 3 mois après) pour effectuer les contreparties d’embauche.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 17 -->
 
 Ce délai postérieur de trois mois à l’entrée du conducteur en CFA implique que le nombre de contreparties pour l’année 2022 sera revu à la hausse d’ici la fin du premier semestre 2023 (en incluant le temps de traitement des dossiers et de remontée d’information de la part du gestionnaire). L’année calendaire ne permet donc pas de rendre compte précisément du nombre de contreparties réalisées par les entreprises sur l’exercice.
 
@@ -459,7 +449,6 @@ Mode de calcul : rapport (exprimé en % et non pas en € comme indiqué en c
 A la suite de travaux d’homogénéisation menés en 2021 et 2022 concernant différents indicateurs de la mission RSR, le ratio de cet indicateur n’est plus exprimé en centimes d’euro pour 1 € de prestation servie, mais en euro pour 100 € de prestations servies.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -513,7 +502,6 @@ La baisse du ratio entre 2021 et 2022 est également liée à la croissance dyna
 Le ratio 2022 (réalisé provisoire) s’établit à 0,47 %, soit une baisse de -5,8 % par rapport à la prévision déterminée au mois de juin 2022. Cet écart est principalement lié à la baisse des coûts de gestion affectés au régime de retraite sur la période. En effet, la caisse a constaté une diminution de sa masse salariale et de ses autres charges de fonctionnement dans le réalisé provisoire 2022. Ces diminutions sont à rapprocher du contexte particulier de l’année 2022 durant laquelle la caisse a négocié sa nouvelle COG 2022-2026. Cette situation l’a conduit à la prudence en gelant certains de ses recrutements et en reportant certaines de ses dépenses.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 19 -->
 
 La baisse du ratio entre la prévision et le réalisé provisoire est également liée à la hausse du volume des prestations servies (voir supra).
 
@@ -558,7 +546,6 @@ Mode de calcul : rapport entre les frais de personnel, d’exploitation, d’inf
 A la suite de travaux d’homogénéisation menés en 2021 et 2022 concernant différents indicateurs de la mission RSR, le ratio de cet indicateur n’est plus exprimé en centimes d’euro pour 1 € de prestation servie, mais en euro pour 100 € de prestations servies.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -616,7 +603,6 @@ La caisse a ainsi exclu des modalités de calcul ce qui ne relève pas d’une p
 En conséquence, la réalisation 2020 à hauteur de 59 €, est portée à 70,3 € en cible 2022 en intégrant les charges de personnel du service de contrôle.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 21 -->
 
 En 2022, l’ensemble des frais de personnel liés à la liquidation a été chiffré à 0,18  M€ (pour 0,2 M€ en 2021) et le nombre de dossiers traités (liquidés dans l’année) s’est élevé à 2 230 (pour 2 138 en 2021).
 
@@ -633,7 +619,6 @@ En 2021, la forte baisse de ce taux tenait à une majoration des indus de près 
 Cet indicateur reste impacté en 2022 par de faibles montants récupérés notamment sur ces deux dossiers importants. La caisse prévoit une amélioration de cet indicateur en 2023 avec un retour progressif au niveau d’avant 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -676,7 +661,6 @@ Cet indicateur reste impacté en 2022 par de faibles montants récupérés notam
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Régimes sociaux et de retraite des transports terrestres Programme n° 198 23 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -726,7 +710,6 @@ Cet indicateur reste impacté en 2022 par de faibles montants récupérés notam
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -767,7 +750,6 @@ Cet indicateur reste impacté en 2022 par de faibles montants récupérés notam
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 25 -->
 
 ## Justification au premier euro
 
@@ -810,7 +792,6 @@ Ces mouvements ont abouti à une exécution finale de 4 181 884 885 €.
 Il faut préciser que, post levée de réserve, la CPRP SNCF a appelé un montant de subvention plus important que celui qu’elle avait évalué en fin de gestion. De ce fait, l’exécution 2022 laisse un reste à la charge de l’État de l’ordre de 5,3 M€ envers la CPRP SNCF (laissant une dette de l’État de 3,8 M€ envers le régime spécial de la SNCF) et de 61 915,81 € envers Klésia au titre des CFA.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p026-t164 pages=26 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -847,7 +828,6 @@ Comme vu ci-dessus, le décret n° 2022-512 du 7 avril 2022 portant ouverture e
 Ce décret ayant annulé 98 946 945 € de la réserve du programme 198, ce montant a été réouvert en LFR (1).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 27 -->
 
 <!-- tableau id=p027-t164 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -879,7 +859,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 [^4]: 4 181 884 885 =
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -923,7 +902,6 @@ Le montant de la subvention d’équilibre inscrit en LFI au titre du régime sp
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 29 -->
 
 ##### Justification des écarts
 
@@ -968,7 +946,6 @@ Enfin, l’écart existant entre la prévision 2021 (à partir de laquelle la pr
 L’écart résiduel résulte notamment du différentiel d’évolution du GVT entre la prévision et la réalisation.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLR 2022 -->
 
 Les produits financiers, divers et reprises de provisions sont en diminution de 1,5 M€ entre la prévision initiale 2022 et le résultat provisoire 2022.
 
@@ -1011,7 +988,6 @@ Les crédits inscrits sur cette action financent la dotation d’équilibre vers
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 31 -->
 
 ##### Justification des écarts
 
@@ -1057,7 +1033,6 @@ L’État subventionne, par ailleurs, deux dispositifs d’aide au départ à la
 - Les pensions de certains anciens agents des chemins de fer secondaires au travers de l’ancienne Caisse autonome mutuelle de retraite (CAMR).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p032-t152 pages=32 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1101,7 +1076,6 @@ La revalorisation du point Agirc-Arrco : le montant de l’indemnité du CFA es
 # PROGRAMME 197 : Régimes de retraite et de sécurité sociale des marins
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1122,7 +1096,6 @@ Si la liquidation et le recouvrement des cotisations des marins et armateurs ont
 L’Énim a disposé en 2022, en tant qu’établissement public, d’une subvention de l’État versée via le programme 197 de 803 270 910 € en AE et en CP. Les dépenses de l’établissement sont constituées à 98 % de dépenses de prestations obligatoires (pensions, remboursements maladie). La nature même de ces dépenses et leur caractère obligatoire ne permettent d’en contrôler directement ou indirectement l’évolution, celle-ci dépendant des tendances et de l’évolution de la population des actifs et des ayants droits, ainsi que de facteurs extérieurs tel que le taux de revalorisation des pensions.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Régimes de retraite et de sécurité sociale des marins Bilan stratégique Programme n° 197 35 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1135,7 +1108,6 @@ L’Énim a disposé en 2022, en tant qu’établissement public, d’une subven
 ##### INDICATEUR 1.3 : Taux de recouvrement « global »
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1182,7 +1154,6 @@ Mode de calcul :  cet indicateur représente la totalité des coûts de soutien 
 A la suite de travaux d’homogénéisation menés en 2021 et 2022 concernant différents indicateurs de la mission RSR, le ratio de cet indicateur n’est plus exprimé en centimes d’euro pour 1 € de prestation servie, mais en euro pour 100 € de prestations servies.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Régimes de retraite et de sécurité sociale des marins Objectifs et indicateurs de performance Programme n° 197 37 -->
 
 #### INDICATEUR
 
@@ -1226,7 +1197,6 @@ Les deux premiers indicateurs de cet objectif sont donc déclinés autour de la 
 - Les données « cible et réalisation » n’ont pas été communiquées par l’opérateur, mais devraient être communiquées ultérieurement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -1261,7 +1231,6 @@ Les deux premiers indicateurs de cet objectif sont donc déclinés autour de la 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Régimes de retraite et de sécurité sociale des marins Programme n° 197 39 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1305,7 +1274,6 @@ Les deux premiers indicateurs de cet objectif sont donc déclinés autour de la 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1336,7 +1304,6 @@ Les deux premiers indicateurs de cet objectif sont donc déclinés autour de la 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 41 -->
 
 ## Justification au premier euro
 
@@ -1379,7 +1346,6 @@ A cet effet, la dotation du programme 197 de la mission « Régimes sociaux et 
 Une ouverture de crédits d’un montant de 19 991 601 € en AE et CP est intervenue dans le cadre de la loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 afin de financer la revalorisation anticipée des pensions de retraite et d’invalidité.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p042-t161 pages=42 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1404,7 +1370,6 @@ Au cours de la gestion, les mouvements sur la réserve de précaution ont été 
 - dégel intégral de la réserve dans le cadre du schéma de fin de gestion.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 43 -->
 
 <!-- tableau id=p043-t164 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1436,7 +1401,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 [^803]: 803 270 910 =
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1460,7 +1424,6 @@ Au regard de cet enjeu, l’action 01 du programme 197 a apporté 793,1 M€ en
 Les comptes de résultat ne seront connus qu’après la clôture des comptes, soit courant avril 2023. En conséquence, les données figurant sur les tableaux ci-dessous sont provisoires.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 45 -->
 
 <!-- tableau id=p045-t152 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1498,7 +1461,6 @@ Les prévisions du régime des marins sont basées sur l’analyse statistique d
 Le régime social des marins est en déséquilibre structurel avec 25 838 actifs cotisants (25 838 en 2021), et 104 210 pensions versées (106 327 en 2021). Le nombre global des pensions diminue de manière continue (-7,7 %) sur la période 2017-2022.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLR 2022 -->
 
 Face à la crise économique liée à la guerre en Ukraine, la loi n° 2022-1158 du 16 août 2022 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat a mis en place une revalorisation anticipée des pensions de 4 %. Cette revalorisation a été appliquée à partir du paiement des pensions de septembre de manière rétroactive à partir du 1er juillet 2022. Ainsi, les dépenses de pension retraite se sont élevées à 1 001,6 M€ contre 999,6 M€ inscrit au budget initial, soit une augmentation de 2 M€.
 
@@ -1513,7 +1475,6 @@ En regard, le résultat de la branche a été excédentaire de 15,3 M€ en 202
 (2) - Au prorata des dépenses totales selon le poids des personnels sur l’effectif total dès lors qu’il n’est pas possible de rattacher une dépense à l’activité.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 47 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1563,7 +1524,6 @@ En regard, le résultat de la branche a été excédentaire de 15,3 M€ en 202
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLR 2022 -->
 
 Le schéma d’emplois de l’Énim, prévu à 0 en LFI 2023 a fait l’objet d’une autorisation de dépassement de +13  ETP dans le cadre de la finalisation de la COG 2022-2026 de l’établissement. Ce schéma d’emplois a été réalisé à hauteur de +19 ETP compte-tenu d’une part plus importante que prévu des CDD de très courte durée dans les recrutements, ne générant au demeurant qu’une consommation très limitée d’ ETPT sous plafond.
 
@@ -1579,7 +1539,6 @@ C’est en partie ce qui explique la très faible augmentation des effectifs sou
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Régimes de retraite et de sécurité sociale des marins Opérateurs Programme n° 197 49 -->
 
 ## Opérateurs
 
@@ -1610,7 +1569,6 @@ La maîtrise des dépenses de gestion est un objectif prioritaire pour l’Énim
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -1667,7 +1625,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 Le tableau ci-dessus retrace l’évolution de la trésorerie de l’Énim qui s’élève à 136,9 M€ au 31 décembre 2022.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Régimes de retraite et de sécurité sociale des marins Opérateurs Programme n° 197 51 -->
 
 <!-- tableau id=p051-t164 pages=51 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -1732,7 +1689,6 @@ Le tableau ci-dessus retrace l’évolution de la trésorerie de l’Énim qui s
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p052-t162 pages=52 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -1797,7 +1753,6 @@ Au 31 décembre 2022, les effectifs de l’Énim s’élèvent à 281 ETPT sous
 # PROGRAMME 195 : Régimes de retraite des mines, de la SEITA et divers
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1828,7 +1783,6 @@ En contrepartie du financement par la solidarité nationale, l’État demande a
 ##### INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Régimes de retraite des mines, de la SEITA et divers Objectifs et indicateurs de performance Programme n° 195 55 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1882,7 +1836,6 @@ Ce ratio ne prend pas en compte les prestations légales versées par la Caisse 
 A la suite de travaux d’homogénéisation menés en 2021 et 2022 concernant différents indicateurs de la mission RSR, le ratio de cet indicateur n’est plus exprimé en centimes d’euro pour 1 € de prestation servie, mais en euro pour 100 € de prestations servies.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -1930,7 +1883,6 @@ S’agissant des frais de gestion, la part qu’ils représentent par rapport à
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Régimes de retraite des mines, de la SEITA et divers Objectifs et indicateurs de performance Programme n° 195 57 -->
 
 Commentaires techniques
 
@@ -1955,7 +1907,6 @@ La mise en place de la Mutualisation des Contrôles d’Existence (MCE) en novem
 Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2021 s’élève à 163  610 € provisionnés à hauteur de 85 231 € (la méthodologie adoptée par l’APC conduit à ne pas provisionner les créances de l’année). La provision est constituée selon la méthode suivante : créances N provisionnées à 0 %, créances N-1 provisionnées à 50 %, créances N-X et antérieures provisionnées à 100 %. Le recouvrement des indus s’effectue généralement de manière échelonnée par prélèvement sur les échéances de la pension de réversion. Les indus constatés en fin d’année N dégradent mécaniquement le taux de recouvrement de l’exercice N.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -2006,7 +1957,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2021 s�
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Régimes de retraite des mines, de la SEITA et divers Programme n° 195 59 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2041,7 +1991,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2021 s�
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p060-t152 pages=60 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2088,7 +2037,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2021 s�
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 61 -->
 
 ## Justification au premier euro
 
@@ -2133,7 +2081,6 @@ En octobre 2021, le Premier ministre a annoncé le versement exceptionnel d’un
 A cet effet, la dotation de la mission « Régimes sociaux et de retraite » est rehaussée à hauteur de 17,4 M€ pour assurer les versements aux bénéficiaires des régimes, subventionnés par l’État, des mines et de la SEITA.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p062-t136 pages=62 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2148,7 +2095,6 @@ A cet effet, la dotation de la mission « Régimes sociaux et de retraite » e
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 63 -->
 
 <!-- tableau id=p063-t164 pages=63 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2180,12 +2126,10 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 [^1]: 1 092 248 373 =
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLR 2022 -->
 
 Les crédits du programme 195, de même que ceux de l’ensemble de la mission «  Régimes sociaux et de retraite », sont budgétisés et consommés en AE=CP. Il s’agit en effet de subventions annuelles à des régimes présentant un besoin de financement, faisant l’objet d’engagements et de paiements la même année.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 65 -->
 
 ### Justification par action
 
@@ -2211,7 +2155,6 @@ Avec les hypothèses arrêtées au 31 décembre 2022 et toutes choses égales pa
 Les comptes de résultat ne seront connus qu’après la clôture des comptes, soit courant avril 2023. En conséquence, les données figurant sur les tableaux ci-dessous sont provisoires.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p066-t172 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2253,7 +2196,6 @@ Les détails sont présentés dans le compte général de l’État annexé au p
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 67 -->
 
 <!-- tableau id=p067-t180 pages=67 -->
 - **Titre** : ACTION 04 – Caisse des retraites des régies ferroviaires d'outre-mer
@@ -2292,7 +2234,6 @@ Les bénéficiaires sont les agents permanents ayant appartenu au statut du pers
 A l’issue de la dissolution de l’ORTF (Office de radiodiffusion télévision française), le 1 er janvier 1975, la gestion des opérations de liquidation de l’office a été confiée, en 1976, au ministère de l’économie et des finances.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLR 2022 -->
 
 A ce titre, un certain nombre d’avantages de pension est toujours versé à d’anciens agents de l’office, notamment :
 

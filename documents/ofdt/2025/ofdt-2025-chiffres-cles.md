@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Observatoire français 2025 Tendances Hors-série international -->
 
 ###### des drogues et des tendances addictives
 
@@ -89,7 +88,8 @@ Source : Estimations de l’OFDT qui se fondent sur les données les plus récen
 NB : La population française âgée de 11-75 ans est d’environ 52,1 millions (Insee [1]). Les chiffres sont des ordres de grandeur et doivent être lus comme des données de cadrage. Par exemple, le chiffre de 21 millions d’expérimentateurs de cannabis signifie que le nombre d’expérimentateurs se situe vraisemblablement entre 20 et 22 millions.
 
 <!-- p. 2 -->
-<!-- entete-page: 2025 Drogues et addictions, chiffres clés Infographies générales 2 -->
+
+## Infographies générales
 
 ### Évolution des niveaux d'usage pour les produits les plus consommés, parmi les adultes (en %)
 
@@ -258,7 +258,6 @@ n Expérimentation : au moins un usage au cours de la vie. n Usage dans l'année
 n Usage régulier : au moins 10 usages au cours des 30 derniers jours. n Usage quotidien : au moins un usage par jour au cours des 30 derniers jours.
 
 <!-- p. 3 -->
-<!-- entete-page: 3 2025 Drogues et addictions, chiffres clés Infographies générales -->
 
 ### Rang de la France dans l'UE-27 (+ Turquie et Norvège) pour les 5 produits les plus consommés
 
@@ -325,7 +324,8 @@ Autres 8 % Autres illicites
 Sources : RECAP et rapports d'activité des CSAPA et des CAARUD (OFDT)
 
 <!-- p. 4 -->
-<!-- entete-page: 2 0 2 5 Drogues et addictions, c hiffr e s cl é s Al c o ol et J A H 4 -->
+
+## Alcool et JAH
 
 ### Usages et conséquences socio-sanitaires
 
@@ -512,7 +512,8 @@ P M U
 [^2]: 2 3 5 hi p p o dr o m es
 
 <!-- p. 5 -->
-<!-- entete-page: 5 2025 Drogues et addictions, chiffres clés Tabac et cannabis -->
+
+## Tabac et cannabis
 
 ### Usages et conséquences socio-sanitaires
 
@@ -675,7 +676,8 @@ Prix au gramme
 [^5]: 5 e
 
 <!-- p. 6 -->
-<!-- entete-page: 2025 Drogues et addictions, chiffres clés Toutes substances confondues et héroïne-opioïdes 6 -->
+
+## Toutes substances confondues et héroïne-opioïdes
 
 ### Usages et conséquences socio-sanitaires
 
@@ -788,7 +790,8 @@ Union européenne
 [^35]: 35 e 28 e
 
 <!-- p. 7 -->
-<!-- entete-page: 7 2025 Drogues et addictions, chiffres clés Cocaïne, ecstasy/MDMA, NPS et autres produits -->
+
+## Cocaïne, ecstasy/MDMA, NPS et autres produits
 
 ### Usages et conséquences socio-sanitaires
 
@@ -941,7 +944,6 @@ Opioïdes de synthèse
 Phénéthylamines
 
 <!-- p. 8 -->
-<!-- entete-page: 2025 Drogues et addictions, chiffres clés -->
 
 Depuis 30 ans, l’Observatoire français des drogues et des tendances addictives (OFDT), organisme public indépendant, éclaire les pouvoirs publics, les professionnels du champ et le grand public sur le phénomène des drogues, des tendances addictives, ainsi que sur les jeux d’argent et de hasard. Point focal de l'Agence de l'Union européenne sur les drogues (EUDA), l'OFDT mène régulièrement des enquêtes auprès de la population française qui visent à quantifier et à analyser les comportements d’usage de substances psychoactives.
 
@@ -966,7 +968,6 @@ ISSN 2827-0924 / ISSN en ligne : 2827-5071 / Dépôt légal à parution  / Impri
 [^69]: 69 rue de Varenne - 75007 Paris Tél. : 01 41 62 77 16 e-mail : ofdt@ofdt.fr
 
 <!-- p. 9 -->
-<!-- entete-page: OFDT Drogues et addictions, chiffres clés (2025) Biblographie -->
 
 ### Références bibliographiques
 
@@ -987,7 +988,6 @@ Observatoire français des drogues et des tendances addictives
 [^69]: 69 rue de Varenne - 75007 Paris Tél. : 01 41 62 77 16 e-mail : ofdt@ofdt.fr
 
 <!-- p. 10 -->
-<!-- entete-page: OFDT Drogues et addictions, chiffres clés (2025) Liste des sigles -->
 
 ### Liste des sigles
 

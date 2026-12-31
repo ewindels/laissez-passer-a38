@@ -32,7 +32,6 @@ errata: []
 ## 2014
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Egalité des territoires, logement et ville
 
@@ -61,7 +60,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 3 -->
 
 ## Synthèse
 
@@ -78,7 +76,6 @@ Ces dépassements sont le reflet d’une tension récurrente sur les programmes 
 Toutefois, les crédits ouverts s’avèrent inférieurs aux besoins nécessaires pour couvrir certains versements, ce qui devrait occasionner des reports de charges d’au moins 212 M€ sur l’exercice 2015.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- tableau id=p004-t145 pages=4 -->
 |  |
@@ -98,7 +95,6 @@ En matière de performance, on observe depuis plusieurs années un effort d’ac
 Aucune amélioration n’est à relever en matière de soutenabilité. La gestion 2014 révèle une nouvelle fois une budgétisation insuffisante des programmes 109 et 177, et des ouvertures tardives en gestion. Par ailleurs, l’absence de rebasage des dérapages constatés en 2014 sur le programme 177, et la création d’une dette importante sur le programme 109 font craindre de nouvelles insuffisances en gestion 2015.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 5 -->
 
 <!-- tableau id=p005-t145 pages=5 -->
 |  |
@@ -128,7 +124,6 @@ Si un travail d’évaluation est engagé depuis 2013, il devrait être largemen
 -Mettre fin au fonds de concours issu du fonds de péréquation de la CGLLS dans ses modalités actuelles, afin de se conformer aux principes du droit budgétaire ;
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Cette recommandation n’a pas été suivie et les nouvelles ressources affectées au fonds de péréquation sont de nature à accroître les difficultés soulevées par ce dispositif.
 
@@ -145,7 +140,6 @@ Recommandation n°3 : Mettre fin à l’irrégularité du fonds de concours issu
 Recommandation n°4 : Accélérer le processus de conventionnement avec les opérateurs du programme 177 en exploitant l’analyse des coûts pratiqués par ces derniers et mettre en œuvre la politique de convergence tarifaire des structures d’hébergement.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 7 -->
 
 ## Sommaire
 
@@ -171,7 +165,6 @@ Recommandation n°4 : Accélérer le processus de conventionnement avec les opé
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -194,7 +187,6 @@ Outre les crédits budgétaires ouverts en LFI (8,3 Md€ en AE et 8,1 Md€ en 
 La politique en matière de logement et de renouvellement urbain est également soutenue par des ressources non budgétaires, en particulier issues de la participation des employeurs à l’effort de construction (PEEC). Il est donc important de souligner que les crédits budgétaires ne représentent qu’une partie des moyens engagés dans le cadre de la politique du logement et de l’égalité des territoires.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 9 -->
 
 ### I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -211,7 +203,6 @@ Les dépassements constatés restent inférieurs à ceux observés sur l’exerc
 Il convient néanmoins de souligner que cette exécution masque un report de charges important sur 2015. En effet, l’ouverture de crédits réalisée sur le programme 109 en LFR s’avère très inférieure aux besoins et génère une dette qui devra être couverte en 2015.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t173 pages=10 -->
 | Autorisations d'engagements (en M€) | P 177 | P 109 | P 135 | P 147 | P 337 | Mission | Mission hors 337 |
@@ -242,7 +233,6 @@ Il convient néanmoins de souligner que cette exécution masque un report de cha
 [^1]: 1 Ces montants intègrent, pour le programme 135, l’ensemble des crédits de fonds de concours, y compris ceux ayant fait l’objet d’un blocage en AE (144,6 M€) ou d’un rattachement en fin d’année (190 M€). 2 Le montant d’AE du programme 135 tient compte d’un retraitement de près de 21 M€ par rapport aux données brutes de Chorus. Ce retraitement a été réalisé par la DHUP afin de tenir compte des retraits d’engagements et des recyclages autorisés.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 11 -->
 
 #### B - La programmation des crédits
 
@@ -257,7 +247,6 @@ Le calibrage des dotations pour le programme 135 doit être analysé en distingu
 [^3]: 3 Cette mesure n’ayant pas été adoptée par le Parlement, les économies attendues ont été compensées par une ouverture de crédits par voie d’amendement.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Enfin, la dotation prévue pour le programme 147 est stable en AE (505,5 M€ en AE) et en léger recul en CP (496,2 M€ contre 503,7 M€ en LFI 2013). Elle reflète la volonté de maintenir à l’identique les crédits de l’ACSé, dans l’attente de la création en 2014 du Commissariat général à l’égalité des territoires (CGET) et de la réforme de la politique de la ville prévue dans le cadre de loi de programmation pour la ville et la cohésion urbaine, votée le 21 février 2014.
 
@@ -270,7 +259,6 @@ Sur le programme 177, les tensions sur l’hébergement d’urgence ont été pe
 [^4]: 4 Issu du fonds de péréquation adossé à la CGLLS mentionné à l’article L. 452-1-1 du code de la construction et l’habitation.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 13 -->
 
 Si ces ouvertures en gestion sont récurrentes depuis plusieurs années (125 M€ en 2010, 75 M€ en 2011, 57 M€ en 2012 et 69,7 M€ en 20135), les montants ouverts en 2014 sont particulièrement élevés. Ils peuvent être attribués à la fois à la budgétisation insuffisante en LFI et à un dérapage des dépenses particulièrement marqué en 2014.
 
@@ -285,7 +273,6 @@ Parallèlement, le programme 135 a été impacté par des annulations importante
 [^5]: 5 Hors crédits du plan pluriannuel de lutte contre la pauvreté 6 L’exécution atteint 489,7 M€ et est donc inférieure de 382 M€ aux crédits théoriquement disponibles. Toutefois, il convient de tenir compte du blocage ou du rattachement très tardif de crédits de fonds de concours (blocage en AE à hauteur de 144,6 M€ et rattachement de 190 M€ au 31/12/2014). Les crédits réellement disponibles à la consommation s’élevaient donc à 536,8 M€ soit un différentiel de 47 M€ avec les crédits exécutés.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Enfin, l’exécution du programme 147 se situe également en-deçà des crédits budgétés (434,8 M€ en AE et 439 M€ en CP). Cette exécution tient au transfert de 16,5 M€ de crédits vers un autre programme, et à des annulations importantes, qui ont porté sur la réserve de précaution ainsi que sur les crédits prévus pour abonder le dispositif des emplois francs.
 
@@ -298,7 +285,6 @@ Au plan de l’exécution, les dépenses du programme 109 ont dépassé de 249 M
 Concernant le programme 135, les dotations en LFI 2014 étaient en baisse par rapport au triennal (-97,2 M€) dans un souci de contribuer à l’effort de redressement des finances publiques. A cette diminution des crédits de paiement sont venus s’ajouter 87,96 M€ d’annulations de CP en cours de gestion. Cette importante baisse des crédits dédiés au développement et à l’amélioration du parc locatif social a été compensée par le rattachement, par voie de fonds de concours, d’une partie du fonds de péréquation géré par la CGLLS. Au final, le programme 135 se solde par une exécution 2014 (514 M€) dépassant de 16 M€ la prévision du triennal.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 15 -->
 
 Le PLF 2014 prévoyait pour le programme 147 des crédits en AE supérieurs de 6,9 M€ au triennal (+1,4%). Le ministère de la ville souhaitait en effet renforcer le financement des emplois francs et des adultes relais : Les autorisations d’engagements associées aux emplois francs ont été augmentées de 14 millions d’euros (25,5 M€ contre 11,5M€ prévus initialement), dont 10 venant en diminution des allègements de charges sociales en ZFU/ZRU. La ligne adultes relais a quant à elle été rehaussée de 8M€ par rapport au triennal, afin de financer la création de 500 postes supplémentaires orientés vers la médiation sociale et le développement de la participation des habitants. Au final, si l’écart de la LFI par rapport au triennal était de 19,6 M€ en AE et de 8,48 M€ en CP, l’exécution du programme 147 se situe 48,64 M€ en deçà de l’annuité 2014 du triennal. Cet écart s’explique essentiellement par l’annulation de la totalité de la réserve de précaution à l’occasion des deux LFR de 2014.
 
@@ -313,7 +299,6 @@ En 2014, les crédits du programme 337 ont subi une baisse de 4,5%, passant de 8
 Comme l’an dernier, l’ensemble des moyens du programme a été transféré sur le programme 217, support de la gestion du personnel des deux ministères. Ce rattachement a toutefois été tardif et opéré par le décret n° 2014-752 du 1er juillet 2014. Il n’aurait toutefois pas soulevé de difficultés particulières, ces personnels ayant été rémunérés, jusqu’au rattachement, sur les crédits du programme 217.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Cette gestion commune soulève toutefois un certain nombre de questions dans la mesure où les crédits du programme 337 ne sont pas suivis en cours d’exercice7. En conséquence, seule l’étude de l’exécution 2014 du programme 217, qui relève de la mission EDMD, a pu être effectuée. Comme l’avait indiqué la Cour dans son analyse de l’exécution budgétaire 2013, ceci tend donc à priver le programme 337 de toute finalité. L’analyse des implications de cette situation figure au sein de la note relative à la mission EDMD.
 
@@ -332,7 +317,6 @@ Les dépenses d’intervention constituent l’essentiel des crédits de la miss
 [^7]: 7 Il est à relever qu’aucune donnée d’exécution relative à l’exercice 2013 n’apparait dans le rapport annuel de performance 2013. En revanche, le RAP 2014 propose une reconstitution de l’exécution du programme 337, sur la base des travaux de comptabilité analytique des coûts du programme 217.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 17 -->
 
 <!-- tableau id=p017-t173 pages=17 -->
 | En M€ | En M€ › Dépenses de guichet | Montant 2014 |
@@ -366,7 +350,6 @@ L’ensemble des dépenses relatives à l’hébergement d’urgence, à la veil
 Dans leur globalité, les dépenses d’intervention de la mission demeurent stables en 2014 du fait de la compensation de la hausse des dépenses des programmes 109 et 177 par la baisse des aides à la pierre. Cette apparente stabilité masque également les reports de charges sur 2015, notamment au titre de la subvention d’équilibre au FNAL.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t215 pages=18 -->
 | En M€ | 2012 | 2013 | 2014 |
@@ -401,7 +384,6 @@ Malgré une hausse des crédits d’hébergement d’urgence de 46,9 M€ en LFI
 [^8]: 8 Les dépenses de guichet de la mission en 2012 et 2013 ont été retraitées, de manière à tenir compte de la nouvelle classification des dépenses de CHRS adoptée en 2014. 9 Ce qui soulève la question de la porosité croissante entre les programmes 303 et 177.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 19 -->
 
 Avec un total de 5192,61 M€, l’exécution du programme 109 a dépassé de 87,83 M€ les crédits inscrits en LFI 2014. Cette évolution est due à une baisse des ressources du FNAL occasionnée par la dégradation de la situation socio-économique des ménages10, la diminution des cotisations employeurs par rapport aux prévisions du triennal 2013-2015 (-15 M€ à 2742M€) et la diminution de la contribution exceptionnelle de la participation des employeurs à l’effort de construction (PEEC) fixée en 2014 à 300 M€ contre 400 M€ en 2013.
 
@@ -414,7 +396,6 @@ Comme en 2013, le CBCM relève une surconsommation d’AE au mois de décembre s
 [^10]: 10 Les prévisions de dépenses du FNAL ont été établies sur l’estimation par l’UNEDIC du nombre de demandeurs d’emplois supplémentaires (catégorie A) attendus en 2014 (+148000). Or, au 31/12/14, leur nombre avait progressé de 189000. 11 Chiffres CBCM (suivi de la consommation mensuelle d’AE retraitée, hors REJB)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Concernant la consommation du programme en CP, la question des versements des aides à la pierre aux délégataires de compétence apparaît à nouveau comme un sujet de préoccupation pour le CBCM et de possibles divergences avec la DHUP, après la réduction des marges de trésorerie des délégataires qui avait été menée en 2012. Le ministère a en outre finalisé une étude sur les clés de paiement des aides à la pierre qui révèle effectivement la nécessité de veiller au versement des crédits en fonction de l’avancement réel des opérations et de rendre obligatoire la saisie dans l’infocentre Sisal, des données relatives au versement des aides à la pierre. Dans l’attente de la refonte des modèles de convention de délégation de compétence, des consignes ont déjà été transmises aux services déconcentrés de ne pas verser de crédits aux délégataires qui ne saisiraient pas leurs données dans cet outil permettant un suivi automatique des versements de crédits. Parallèlement, la DHUP a mené une enquête auprès des services déconcentrés qui révèle une diminution importante des stocks de crédits de paiement chez les délégataires en fin d’année (8,1 M€ au 31/12/14 contre 19,6 en 2013, 49 M€ en 2012 et 195 M€ fin 2011). Dans ce contexte, une importante évaluation des circuits et procédures budgétaires (ECP) sera menée en 2015 à l’initiative du CBCM, de manière à clarifier les modalités de versements annuels de CP aux délégataires et à définir une procédure homogène de remontée des informations sur la trésorerie de ces derniers. Cette étude devrait permettre aux différentes parties concernées de disposer de données communes et de mettre en place un dispositif assurant de gérer au mieux les versements des crédits aux délégataires.
 
@@ -423,7 +404,6 @@ La baisse des dépenses d’intervention du programme 147, déjà observée en 2
 [^12]: 12 En revanche, 100% des crédits ouverts sont dépensés ce qui représente des taux d’exécution de plus de 90% par rapport aux crédits inscrits en LFI. 13 La date limite d’implantation en zone franche urbaine permettant d’ouvrir droit à l’exonération n’a pas été prorogée. Elle reste limitée au 31 décembre 2014.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 21 -->
 
 #### D - Les opérateurs
 
@@ -438,7 +418,6 @@ Les principales dépenses d’intervention des opérateurs du programme sont por
 Le contrat d’objectif et de performance (COP) entre l’Etat et l’ANRU, défini en application des directives concernant la gouvernance des opérateurs de l'État, est arrivé à échéance le 31 décembre 2012. Dans l’attente du dimensionnement du nouveau programme national de renouvellement urbain (NPNRU) et des nouvelles missions confiées à l’ANRU, il avait été décidé de surseoir à l’élaboration d’un nouveau COP. Les nouvelles missions de l'ANRU ont été définies par la loi du 21 février 2014. Le décret n° 2004-123 du 9 février 2004 est en cours de 14 Le reste a été annulé.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 modification pour les prendre en compte. Dès que le nouveau cadre juridique de l'ANRU sera adopté, la préparation d'un nouveau contrat d'objectifs et de performance devra être lancée en 2015, sur la base des nouvelles missions confiées à l'ANRU. Ce contrat permettra également d'adapter la gouvernance, l'organisation interne et le fonctionnement de l'ANRU pour la période 2015-2017. Par ailleurs, trois programmes de la seconde vague du PIA 2, relevant des programmes 408, 411 et 41415, ont été confiés à l’ANRU.
 
@@ -453,7 +432,6 @@ En 2013, la Cour avait été amenée à s’interroger sur les modalités de fin
 [^15]: 15 Il s’agit des programmes « Internats de la réussite » (P408), « Projets innovants en faveur de la jeunesse » (P411) et « Ville et territoires durables’ (P414). 16 Montant fixé par l’avenant n°2 du 13 janvier 2015 à la convention du 14 juillet 2010 entre l'Etat et l’ANAH, relative au programme d'investissements d'avenir. 17 Cf. référé n°67858. 18 Compte-tenu d’un prix moyen de la tonne de carbone de 5,91€, alors qu’il aurait fallu qu’il soit de 6,04€ pour atteindre le niveau de recette prévisionnel. 19 Dans le budget initial 2015 établi en décembre 2014, l’agence a retenu une hypothèse du cours de la tonne de carbone à 6,66€. A la reprise des échanges en 2015, il était à 6,70€.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 23 -->
 
 Au regard de la volatilité de ces ressources, l’agence a connu en 2014 une tension particulière sur ses capacités d’engagements financiers, occasionnée par la montée en puissance de son programme de rénovation « Habiter mieux ». Parallèlement, au 30 juin, 69% de la dotation du FART avait déjà été consommée20. Cette situation a contraint l’agence au deuxième semestre, à prioriser ses aides au profit des seuls propriétaires occupants très modestes, à accroître ses capacités d’engagement de 502 à 543 M€ (dont 537,4 M€ consommés), à porter son enveloppe d’intervention à 453,3 M€ en CP (320,4 M€ en 2013) et à obtenir de l’Etat une augmentation de la capacité d’engagement du FART. Les aides de ce dernier auront ainsi atteint un total de 179,4 M€ en 201421 dont 169 M€ de primes. Le niveau de fonds de roulement dont disposait l’ANAH lui a néanmoins permis de faire face à ses missions en 2014, par le biais d’un prélèvement de 176,2 M€.
 
@@ -466,7 +444,6 @@ Après avoir connu une hausse significative en 2013 (11,5 M€ contre 10,6 dans 
 [^20]: 20 Circulaire n°C 2014-02 du 9 juillet 2014 du MEDDE. 21 Dans le cadre du programme « Habiter mieux » 2222 Le produit de la taxe sur les logements vacants a quant à lui été porté de 21 à 55,5 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 3 - La CGLLS
 
@@ -485,7 +462,6 @@ La suppression de l’ACSé avait été prévue au 31 décembre 2014, mais a fin
 [^23]: 23 En particulier, l’État a notamment prélevé les fonds de roulement excédentaires du centre national du cinéma (CNC) et des agences de l'eau (0,3 Md€ au total) en 2014 et sur le CNC (0,15 Md€) en 2013 (ligne 2698 Produits divers).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 25 -->
 
 ##### 5 - La SGP
 
@@ -500,7 +476,6 @@ En 2014, le plafond d’emplois de la SGP a été relevé de +24 ETP afin d’ac
 A compter de janvier 2015, la SGP ne sera plus rattachée au programme 135 mais au programme 203.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### E - Les dépenses fiscales
 
@@ -531,7 +506,6 @@ La mission est caractérisée par le poids important de ses dépenses fiscales :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 27 -->
 
 ##### 2- Les réformes intervenues en 2014
 
@@ -552,7 +526,6 @@ Après la stabilisation du coût des dépenses fiscales rattachées à la missio
 [^24]: 24 Dépense fiscale n°420106 relative à l’exonération de l’imposition forfaitaire annuelle des sociétés exonérées d’IS en ZFU. 25 Dépense fiscale n°730223 relative aux travaux réalisés dans des locaux à usage d'habitation achevés depuis plus de deux ans, créée par l'article 9 de la loi de finances pour 2014. 26 Dépense fiscale n°110261.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Cette évolution est notamment liée aux modifications législatives ayant porté sur les taux de TVA : au 1er janvier 2014, création d’un taux intermédiaire à 10% et abaissement du taux réduit de 7% à 5,5%.
 
@@ -567,7 +540,6 @@ La principale baisse sur l’année 2014 concerne le crédit d’impôt sur le r
 [^27]: 27 Dépense fiscale n°730210. 28 Dépenses fiscales n°110251 et 110252. 29 Dépense fiscale n°110247.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 29 -->
 
 Concernant la principale dépense fiscale de la mission, la dépense n°730213 relative au taux intermédiaire de TVA appliqué aux travaux d’amélioration dans les logements de plus de deux ans, la baisse de 1810 M€ anticipée entre 2013 (5050 M€) et 2014 (3240 M€) du coût de cette dépense résulte de deux facteurs :
 
@@ -592,7 +564,6 @@ En 2014, sept dépenses fiscales ont fait l'objet d'une évaluation par le minis
 [^30]: 30 Ce dispositif s’est éteint pour les nouvelles opérations, dans le cadre de la réforme des aides à l’accession à la propriété opérée en LFI 2011, au profit du PTZ+.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - le dispositif Borloo ancien ;
 
@@ -609,7 +580,6 @@ Dans cette perspective, elle recommande d’engager un travail d’évaluation a
 Dans sa réponse, la Direction du Budget indique partager l’analyse de la Cour « quant à l’opportunité de réinterroger la pertinence des dépenses fiscales de la mission en fonction des évaluations qui en sont faites ». Elle précise que les conférences organisées dans le cadre de la préparation du projet de loi de finances pour 2016 seront l’occasion de réexaminer ces dispositifs.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 31 -->
 
 ### III - Appréciation d’ensemble : régularité, performance et soutenabilité budgétaire
 
@@ -630,7 +600,6 @@ En premier lieu, les ressources de ce fonds de péréquation sont issues de pré
 [^31]: 31 Il peut également contribuer au financement de l’ANRU, comme cela a été le cas en 2013.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les modifications survenues en 2014 ne sont pas de nature à lever ces difficultés. En effet, si le prélèvement sur le potentiel financier des bailleurs sociaux a été supprimé en 2013, il a été remplacé par une nouvelle ressource issue du produit de la taxe sur les plus-values relatives aux cessions immobilières (article 1609 nonies G du code général des impôts). Cette taxe a rapporté en 2014 environ 40 M€, qui ont été versés au fonds, puis rattachés au programme 135 en cours d’exercice. Ce prélèvement, de nature purement fiscale, pèse sur des acteurs privés et apparaît de surcroît sans lien avec le logement social. Parallèlement, le fonds a également été alimenté par un prélèvement de 78 M€ sur la trésorerie de la CGLLS, effectué en application de l’article 80 de la LFR du 29 décembre 2013. Le fonds de péréquation demeure donc alimenté par des prélèvements qui revêtent un caractère obligatoire.
 
@@ -639,7 +608,6 @@ Face aux observations de la Cour relatives aux ressources de ce fonds, la direct
 [^32]: 32 Le prélèvement sur le potentiel financer des bailleurs sociaux a été instauré par la loi MOLLE, mais la loi de finances pour 2011 en a réformé les modalités. 33 Commentaire de la décision dans les Cahiers du Conseil constitutionnel
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 33 -->
 
 Dans sa réponse au titre de l’exercice 2014, la direction du budget ajoute que « le caractère fiscal des ressources de la partie versante n’a aucune incidence sur sa capacité à abonder un fonds de concours ; la CGLLS, gestionnaire du fonds, bénéficie bien de la personnalité morale ; et l’emploi des fonds est bien conforme à l’intention de la partie versante ».Cependant, la Cour considère que la composition de la commission gérant le fonds de péréquation ne permet pas d’assurer le respect des critères d’intentionnalité et d’externalité à l’Etat prévus par le droit budgétaire. Cette commission est en effet composée de six membres, qui sont exclusivement des représentants de l’Etat, nommés par arrêté34. En outre, les conditions de fonctionnement de cette commission n’ont pas été respectées en 2014 dans la mesure où celle-ci ne s’est pas réunie physiquement au cours de l’exercice 2014, alors que l’article R. 452-29 du CCH dispose que : «La commission ne délibère valablement que si la moitié des membres sont présents ou représentés. (Elle) se réunit au moins une fois par an ».
 
@@ -652,7 +620,6 @@ Tout d’abord, ce fonds de concours fait l’objet d’un blocage systématique
 [^34]: 34 « La commission qui arrête les emplois du fonds comprend six membres, dont deux représentants du ministre chargé du logement, un représentant du ministre chargé de l'économie, un représentant du ministre chargé du budget, un représentant du ministre chargé de la ville, et le directeur général de l’ANRU. (…) (Elle) est présidée par un représentant du ministre chargé du logement » (article R. 452-29 du code de la construction et de l’habitation).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 En outre, les crédits issus de ce fonds ne font l’objet d’aucun suivi spécifique, ni dans Chorus, ni dans le cadre d’un système d’information spécifique. L’administration ne produit pas à la partie versante de compte rendu d'exécution du fonds de concours, pourtant prévu par le décret d’application de l’article 17 de la LOLF35.
 
@@ -665,7 +632,6 @@ Dans sa réponse, la Direction du budget indique qu’elle « ne rejoint pas l�
 [^35]: 35 Décret n° 2007-44 du 11 janvier 2007 pris pour l'application du II de l'article 17 de la loi organique du 1er août 2001 relative aux lois de finances. Il précise que ce compte-rendu doit en principe être « établi annuellement et adressé au disposant par le ministre intéressé ».
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 35 -->
 
 #### B - La démarche de performance
 
@@ -678,7 +644,6 @@ De la même manière, les indicateurs utilisés au sein du programme 147 semblen
 Même s’ils traitent de problématiques sociales connexes, les quatre programmes de la mission ont des enjeux, des contraintes et des moyens diversifiés. Pourtant, l’ensemble de leurs acteurs s’accordent sur le fait que les indicateurs qui caractérisent leurs programmes sont, quelle que soit leur pertinence, souvent difficiles à renseigner, faute de données suffisamment précises ou fiables, dans un secteur social caractérisé par le nombre et l’hétérogénéité des opérateurs locaux.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Dans les faits, ces indicateurs sont appréhendés davantage comme des révélateurs de la mise en œuvre d’une action et du suivi a posteriori de l’efficacité de celle-ci, que comme des outils effectifs de pilotage budgétaire, en amont de la dépense, ou comme de véritables indicateurs de performance au sens de la LOLF.
 
@@ -695,7 +660,6 @@ Le second changement concerne la subvention d’équilibre au FNAL, dont le mont
 Sur le programme 109, l’évolution du financement du FNAL est de nature à favoriser un meilleur pilotage par l’Etat à compter de 2015. Elle rend toutefois plus difficile les comparaisons des dotations entre les deux exercices. Le calibrage de la dotation 2015 est fondé sur une hausse des dépenses du FNAL à hauteur de 273 M€ par rapport à l’exécution 2014. Cette hausse paraît cohérente avec la dynamique de ces dépenses sur les dernières années, mais il convient de tenir compte de la dette du FNAL, estimée à 171 M€, qui devra être couverte en 2015. Dans ces conditions, il est donc probable que cette enveloppe budgétaire ne soit pas suffisante.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 37 -->
 
 Dans ce contexte, le gouvernement a proposé deux mesures d’économie pour 2015 : le recentrage des APL « accession », et la révision des paramètres d’indexation de l’abattement forfaitaire pratiqué sur les revenus (forfait R0), qui pourrait permettre une économie de 68 M€ en 2015. Néanmoins, le recentrage des APL « accession » n’ayant pas été adopté par le Parlement, il est à craindre que cette seule mesure d’économie ne soit pas suffisante pour infléchir significativement le tendanciel, et assurer la soutenabilité du programme en 2015.
 
@@ -710,7 +674,6 @@ Dans ce contexte et s’il ne permettra pas nécessairement de réaliser des éc
 [^36]: 36 Outre les CRG des mois d’avril, août et d’automne, la DGCS a conduit en juin et en décembre, deux enquêtes sur la structuration du parc d’accueil. 37 Accueil Hébergement Insertion
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Enfin, s’agissant du programme 147, le règlement de la dette de l’Etat vis-à-vis des organismes de sécurité sociale (ACOSS) relative aux ZFU est source d’importants aléas de gestion pour le CGET. En effet, le manque de fiabilité récurrent des prévisions de l’ACOSS génère des dettes importantes que doit assumer le programme 147, au détriment de ses projets en matière de politique de la ville. Ainsi, en 2014, 79,56 M€ avaient été prévus pour régler le montant estimé par l’ACOSS, des exonérations de charges sociales de ZFU. En fin d’année, l’ACOSS a finalement réévalué son besoin de financement à 98,01 M€, générant de facto pour le CGET, une dette supplémentaire de 18,45 M€, reportée sur 2015. Celle-ci venant s’ajouter à un nouveau dépassement potentiel de 12 M€ des sommes dues à l’ACOSS en 201539, les crédits du programme 147 s’en trouveront diminués d’autant.
 
@@ -727,7 +690,6 @@ Au titre de l’exercice 2013, la Cour avait formulé cinq principales recommand
 Si un travail d’évaluation a effectivement été mené au cours de l’année 2014, il n’a pas débouché sur une réduction du nombre de dépenses fiscales, qui est resté le même, ni sur une réduction de leur coût. Celui-ci a au contraire progressé de 200 M€ par rapport à 2013. 38 Réorientation des crédits destinés à financer de nouvelles nuitées hôtelières vers la création de 13000 places en dispositifs alternatifs sur trois ans. 39 Le décompte définitif ne sera connu qu’au printemps 2016.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION EGALITE DES TERRITOIRES, LOGEMENT ET VILLE 39 -->
 
 - Veiller à une budgétisation plus sincère du programme 109, en ajustant les crédits lors du vote de la LFI sur la base des prévisions des dépenses et recettes du FNAL et en améliorant la connaissance des déterminants de la dépense.
 
@@ -754,7 +716,6 @@ Les constats effectués par la Cour en 2014 sont dans l’ensemble, proches de c
 - Veiller à une budgétisation plus fiable du programme 109, en ajustant les crédits lors du vote de la LFI sur la base des prévisions des dépenses et recettes du FNAL et en améliorant la connaissance des déterminants de la dépense ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 - Mettre fin à l’irrégularité du fonds de concours issu du fonds de péréquation de la Caisse de garantie du logement locatif social (CGLLS), soit par la suppression de ce fonds de concours, soit par sa mise en conformité avec les principes du droit budgétaire.
 

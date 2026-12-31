@@ -72,12 +72,10 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Crédits non répartis
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 ## Récapitulation des crédits
 
@@ -126,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -148,7 +145,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # PROGRAMME 551 : Provision relative aux rémunérations publiques
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -177,7 +173,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 <!-- tableau id=p013-t236 pages=13 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -208,7 +203,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -226,7 +220,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 La « dotation pour mesures générales en matière de rémunération » assure le financement de mesures « dont la répartition par programme ne peut être déterminée avec précision au moment du vote des crédits » (2° du I de l’article 7 de la loi organique relative aux lois de finances). Cette provision est répartie en cours de gestion dans la limite des crédits ouverts, par arrêté du ministre chargé des finances (article 11 de la loi organique relative aux lois de finances). La dotation du programme 551 « Provision relative aux rémunérations publiques » s’élève à 60 M€ pour 2027.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ### Justification par action
 
@@ -249,7 +242,6 @@ Total 60 000 000 60 000 000 0 0
 # PROGRAMME 552 : Dépenses accidentelles et imprévisibles
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -278,7 +270,6 @@ Total 60 000 000 60 000 000 0 0
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 <!-- tableau id=p019-t236 pages=19 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -309,7 +300,6 @@ Total 60 000 000 60 000 000 0 0
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -333,7 +323,6 @@ Conformément à l’article 11 de la LOLF, les crédits inscrits sur la dotatio
 La différence de 300 M€ entre AE et CP est liée à la constitution d’une provision spécifique en AE destinée à faire face à des besoins d’engagements imprévisibles non encore connus et donc non intégrés aux demandes de crédits des programmes du budget général. Cette provision peut, par exemple, être mobilisée lors d’éventuelles prises à bail des administrations centrales et déconcentrées. De telles situations, non prévisibles dès lors qu’elles peuvent résulter de décisions urgentes de relocalisation de certaines administrations, à l’initiative des bailleurs ou de l’administration, lorsqu’une opportunité plus efficiente de localisation se présente, ont été constatées à plusieurs reprises par le passé. La signature d’un bail privé nécessite, dans ce cas, de disposer rapidement d’AE couvrant la totalité de la durée de ce bail, soit généralement six ou neuf ans, et dans certains cas dix, voire vingt-cinq ans.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ### Justification par action
 

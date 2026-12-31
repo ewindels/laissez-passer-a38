@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -70,7 +69,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Crédits non répartis
 
@@ -81,7 +79,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Crédits non répartis Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -97,7 +94,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Crédits non répartis Mission 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -114,7 +110,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PROGRAMME 551 -->
 
 # Provision relative aux rémunérations publiques
 
@@ -132,7 +127,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -157,7 +151,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Provision relative aux rémunérations publiques Programme n° 551 13 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -180,7 +173,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p014-t237 pages=14 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -193,7 +185,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 Provision relative aux rémunérations publiques JUSTIFICATION AU PREMIER EURO Programme n° 551 15 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -215,7 +206,6 @@ En PLF pour 2018, le montant de la dotation est fixé à 290,5 M€ en autorisat
 Le projet de loi de finances pour 2018 prévoit, néanmoins, une première étape de compensation, via la suppression de la contribution exceptionnelle de solidarité (CES). Cette contribution, au taux de 1 %, est prélevée sur les rémunérations des agents publics et des salariés des employeurs du secteur public et parapublic, dès lors que leur employeur ne relève pas du régime d’assurance chômage. Elle constitue la contribution à l’effort collectif de solidarité à l’égard des chômeurs pour ces agents et salariés qui ne sont pas assujettis aux cotisations salariales d’assurance chômage. Par parallélisme avec la suppression des cotisations d’assurance chômage et afin de compenser la hausse de la CSG, la contribution exceptionnelle de solidarité n’a plus lieu d’être maintenue. Toutefois, elle ne compense que partiellement les agents publics de la hausse de la CSG, dont la neutralisation nécessite des mesures additionnelles sous forme de hausses des rémunérations versées, selon des modalités qui seront discutées lors du rendez-vous salarial.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p016-t138 pages=16 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -238,7 +228,6 @@ Le projet de loi de finances pour 2018 prévoit, néanmoins, une première étap
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 552 -->
 
 # Dépenses accidentelles et imprévisibles
 
@@ -256,7 +245,6 @@ Le projet de loi de finances pour 2018 prévoit, néanmoins, une première étap
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -281,7 +269,6 @@ Le projet de loi de finances pour 2018 prévoit, néanmoins, une première étap
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dépenses accidentelles et imprévisibles Programme n° 552 19 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -304,7 +291,6 @@ Le projet de loi de finances pour 2018 prévoit, néanmoins, une première étap
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -317,7 +303,6 @@ Le projet de loi de finances pour 2018 prévoit, néanmoins, une première étap
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 

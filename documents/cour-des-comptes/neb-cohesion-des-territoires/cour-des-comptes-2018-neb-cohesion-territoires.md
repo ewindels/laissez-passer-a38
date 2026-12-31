@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 3 -->
 
 # Mission Cohésion des territoires
 
@@ -60,14 +58,12 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 Sources : Cour des comptes à partir des données CHORUS
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 #### Graphique n° 2 : Mission Cohésion des territoires - exécution 2018 (CP, en M€)
 
 Sources : Cour des comptes à partir des données CHORUS et PAP
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 5 -->
 
 # Synthèse
 
@@ -82,7 +78,6 @@ Les dépenses de la mission correspondent quasi exclusivement à des dépenses d
 [^1]: 1 Programmes 109 « aide à l’accès au logement », 135 « urbanisme, territoires et amélioration de l’habitat » et 177 « hébergement, parcours vers le logement et insertion des personnes vulnérables » ; le programme 337 « conduite et pilotage des politiques de logement et de l’habitat durable qui portait les dépenses de personnel du ministère chargé du logement ayant fait l’objet d’un transfert au programme 217 « conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » en 2018. 2 Programmes 112 « impulsion et coordination des politiques d’aménagement du territoire », 147 « politique de la ville », 162 « interventions territoriales de l’État ». 3 Déduction faite des montants en AE et CP du programme 337 (titre 2/dépenses de personnel) de 780,74 M€ transférés en 2018 au programme 217. 4 Montant quasi équivalent aux montants des programme 135 et 147 pour 2018.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La caractéristique principale de cette mission et son caractère atypique résident également dans le poids prépondérant des ressources et des dépenses « extrabudgétaires ». En effet, outre les crédits budgétaires ouverts en LFI rappelés supra, de nombreuses dépenses fiscales aux titres principal et subsidiaire (près d’une centaine) sont rattachées à la mission pour un coût estimé de 18,04Md€ dont 14,51 Md€ à titre principal. Enfin la mission bénéficie par les programmes 135 et 162 de montants de fonds de concours et d’attribution de produits non négligeables pour 482 M€ en AE dont 462 M€ au titre du p.135 et 20 M€ pour le p.162, et 565,5 M€ en CP dont 548,5 M€ au titre du p.135 et 17 M€ pour le p.162.
 
@@ -91,7 +86,6 @@ L’exécution 2018 pose à nouveau des questions de régularité budgétaire. A
 L’exécution 2018 s’illustre par la réalisation conforme à la trajectoire pluriannuelle et aux objectifs annuels fixés d’économies d’ampleur portées par le programme 109 « aides à l’accès au logement ». La diminution de la dotation initiale de ce programme de 1,2 Md€ entre 2017 et 2018 et en exécution de 1,16 Md€ (CP) met en lumière la correcte prévision du tendanciel des recettes et des dépenses, le paramétrage réaliste des mesures d’économie et l’effectivité des rendements d’économie attendus. L’ouverture en loi de finances rectificative pour 2018 de 90 M€ de crédits frais nécessaires afin d’équilibrer la dotation budgétaire de l’État au FNAL représente 0,6 % de la dotation initiale du programme. L’augmentation possible, sous réserve de confirmation des chiffrages au premier semestre 2019, de la dette du FNAL vis-à-vis des régimes sociaux (304 M€ en 2018, 254 M€ en 2017, 258 M€ en 2016) appelle cependant à la vigilance s’agissant de la trajectoire d’équilibre et d’économies que doit réaliser ce programme jusqu’en 2020 notamment.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 7 -->
 
 Le programme 135 se caractérise par la diminution importante de la dotation budgétaire initiale (-80,2 M€ en AE et -45,7 M€ en CP par rapport à la LFI 2017) et par une délégation de crédits extrabudgétaires largement majoritaires et en hausse (fonds de concours) mais au calendrier très tardif de rattachement. Cela  ne participe pas d’une fluidité de gestion5 et d’une régularité6 de l’exécution budgétaire du programme 135 pourtant souhaitée depuis la création du FNAP en 2016. La consommation 2018 des crédits du programme 135 laisse apparaitre la franche substitution, dans le cadre des « aides à la pierre », des crédits budgétaires par les financements en provenance des bailleurs sociaux et une réorientation marquée vers les projets de rénovation thermique des logements privés.
 
@@ -108,12 +102,10 @@ Les cinq opérateurs de la mission ont été pour leur part en 2018 au cœur des
 [^5]: 5 Report des AE et CP des fonds de concours. 6 Restes à payer et charges à payer. 7 Zones franches urbaines.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Enfin, parmi les fonds sans personnalité juridique relevant du champ de la mission, la gestion par la CGLLS du fonds national d’accompagnement vers et dans le logement s’avère complexe et injustifiée. Quant au fonds d’urgence en faveur du logement, il se caractérise par sa lourdeur de gestion.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 9 -->
 
 # Recommandations
 
@@ -126,7 +118,6 @@ La Cour avait formulé cinq recommandations au titre de l’exécution budgétai
 ### Recommandation n° 3 (DGCS, DGEF, DB) : Mesurer les effets de reports financiers croisés des programmes 104, 177 et 303 (places et montants) et prévoir par une estimation et une budgétisation sincères, le nombre de places en structures adéquates et les montants afférents.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### Recommandation n° 4 (DGCS) : Mettre fin au phénomène de non engagement « au fil de l’eau » de la dépense du programme 177 par une délégation plus précoce des crédits, notamment aux BOP régionaux.
 
@@ -139,7 +130,6 @@ La Cour avait formulé cinq recommandations au titre de l’exécution budgétai
 ### Recommandation n° 8 (DHUP, DB, DGCS) : Réintégrer au budget de l’État le fonds national d’accompagnement vers et dans le logement.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 11 -->
 
 # Sommaire
 
@@ -158,7 +148,6 @@ Introduction ...................................................................
 3.1 Les dépenses fiscales ............................................................ 99 3.2 Les opérateurs et les taxes affectées ................................... 109 3.3 Les fonds sans personnalité juridique ................................ 119 3.4 Les programmes d’investissement d’avenir ....................... 124 3.5 L’évolution de la dépense totale (budgétaire, fiscale, extrabudgétaire) sur moyenne période ............................... 125 3.6 L’analyse de la performance .............................................. 127
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # Introduction
 
@@ -183,7 +172,6 @@ Cinquième mission en termes de crédits de paiement au projet de loi de finance
 [^8]: 8 À l’exception du programme 337.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 13 -->
 
 La création de cette mission participe de la stabilisation d’un périmètre qui a pu varier par le passé. À titre d’illustration, le rattachement du programme 147 Politique de la ville a oscillé entre les deux précédentes missions.
 
@@ -194,7 +182,6 @@ S’agissant des catégories de dépenses, le programme 109, qui représente 83 
 Enfin, les dépenses de la mission ont un calendrier de mise en œuvre qui diffère sensiblement selon les programmes :  pluri annualité pour les programmes 135, 112 et 162 et dépenses annualisées pour le programme 109 et dans une moindre mesure pour le programme 177. La dimension pluriannuelle justifie d’ailleurs un point de vigilance s’agissant du niveau des reports, restes et charges à payer, avec une attention également sur les calendriers de rattachement des fonds de concours.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -234,7 +221,6 @@ Enfin, les dépenses de la mission ont un calendrier de mise en œuvre qui diff�
 [^9]: 9 Ce montant ne tient pas compte des AE qui ont été bloquées en gestion (382,8 M€) et qui seront annulées en loi de règlement 2018. 10 Les données CHORUS indiquent un niveau de consommation d’AE de 694,01 M€. Il s’agit d’un montant de consommation brute qui ne tient pas compte des retraits d’engagement effectués en 2018 (228,7 M€) dont 177,5 M€ ont été recyclés puisqu’intervenant sur un exercice non-antérieur (soit + 51,1 M€).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 15 -->
 
 <!-- tableau id=p015-t224 pages=15 -->
 - **Titre** : Tableau n° 2 : Exécution 2018 en CP sur la mission Cohésion des territoires
@@ -267,7 +253,6 @@ Enfin, les dépenses de la mission ont un calendrier de mise en œuvre qui diff�
 [^11]: 11 Le montant des crédits consommés du P135 contient de facto un « double compte », puisqu’il comptabilise deux fois la participation de l’État au financement des aides à la pierre (38,8 M€), une fois au titre du versement de la participation de l’État au budget du FNAP, et une fois au titre du montant de fond de concours versé par le FNAP au programme 135 pour exécution.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Il est à noter que la mission Cohésion des territoires a fait l’objet, lors de la discussion parlementaire du PLF pour 2018, d’une majoration de 240 000 € en AE/CP de crédits de personnel au titre du coût prévisionnel de compensation de la hausse de la contribution sociale généralisée (CSG)12, ainsi que d’une minoration de 7,24 M€ en AE/CP afin de gager par des économies complémentaires l’ensemble des nouvelles dépenses budgétaires13. Les programmes 109 et 177 de la mission n’ont pas été concernés par ces deux mouvements.
 
@@ -278,7 +263,6 @@ La détermination de la programmation en 2018 du programme 109 a été dépendan
 [^12]: 12 Soit +192 000 € sur le programme 112 et +48 000 € sur le programme 147. 13 Soit -3,48 M€ sur le programme 135 ; -1,84 M€ sur le programme 112 ; -91 535 € sur le programme 162 ; -1,83 M€ sur le programme 147. 14 Dispositif fermé de compensations financières à Action logement.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 17 -->
 
 Par le biais de l’action 1, le programme 109 comprend depuis le 1er janvier 2016, l’intégralité du financement des aides personnelles au logement (APL15, ALF16 et ALS17). L’action 1 du programme se compose de la dotation budgétaire d’équilibre versée par l’État au FNAL18, lequel rembourse aux organismes de sécurité sociale le montant des allocations logement toujours versées par les CAF19 et les MSA mais désormais « rebudgétisées ». Cette dotation budgétaire équilibre le FNAL également alimenté par les cotisations des employeurs et des taxes affectées.
 
@@ -291,7 +275,6 @@ La budgétisation initiale du programme 109 est calibrée de façon à permettre
 [^15]: 15 Aides personnelles au logement. 16 Allocation de logement à caractère familial. 17 Allocation de logement à caractère social. 18 La dotation du FNAL est conformément à l’article L.351-7 du code de la construction et de l’habitat alimentée par le produit de la cotisation des employeurs prévue à l’article L.834-1 du code de la sécurité sociale, le produit sur la surtaxe des plus-values immobilières mentionnées à l’article 1609 nonies G du code général des impôts dans la limite d’un plafond de 45M€ inscrit en Loi de finances, une fraction de la taxe sur les locaux à usage de bureaux, les locaux commerciaux, les surfaces annexées à ces catégories de locaux (limitée à 116M€). 19 Conventions de 2016 en FNAL, ACOSS et CNAF d’une part et entre FNAL et CCMSA d’autre part, modifiées en 2018 et fixant les dates et le nombre des acomptes versés du FNAL aux caisses de février à novembre. L’avenant de 2018 aux conventions de 2016 indique que la dette éventuelle n’est pas apurée par les crédits ouverts en LFI et que seuls les crédits excédant les dépenses de l’année peuvent l’apurer.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 FNAL vis-à-vis de l’ACOSS, font l’objet d’une demande d’ouverture de crédit en LFR et sont arbitrés dans le cadre de la réflexion globale sur la dette État/Sécurité Sociale.
 
@@ -324,7 +307,6 @@ Plusieurs économies d’ampleur ont en effet été prises en compte pour l’é
 [^20]: 20 Note n°2017-134 DSPA transmise à la DHUP en octobre 2017.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 19 -->
 
 -l’extension en année pleine de la mesure de réduction de 5€ appliquées aux aides personnelles au logement, pour un rendement budgétaire prévisionnel de 392 M€ ;
 
@@ -347,7 +329,6 @@ Par ailleurs, la budgétisation initiale du programme a tenu compte de plusieurs
 [^21]: 21 Indice de référence des loyers. 22 Indice des prix à la consommation. 23 Une dérogation reporte cette extinction au 1er janvier 2020 pour les ménages qui accéderaient dans l’ancien en zone III à l’aide d’un prêt conventionné à l’APL.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 2017 et 2018 de 148 M€, inférieur au différentiel entre 2016 et 2017 qui s’établissait à 210 M€.
 
@@ -368,7 +349,6 @@ Concernant le programme 177, la dotation initiale en loi de Finances est de 1,95
 24Concernant la diminution du nombre de chômeurs, l’ensemble des données nécessaires à cette appréciation ne sont pas disponibles à ce jour. Néanmoins les données provisoires de l’INSEE24 au troisième trimestre 2018 ne font pas état d’une diminution du nombre de chômeurs.  Ainsi, au 3ème trimestre 2018, la France comptait 5 649 600 chômeurs contre 5 616 500 au troisième trimestre 2017.24Concernant le nombre de bénéficiaires des aides personnelles au logement, les données de la CNAF et de la CCMSA ne sont pas disponibles à ce jour. 25 En application de l’article 36 de la loi n°2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 21 -->
 
 1 867 M€. La demande portée par le responsable de programme lors de la conférence de budgétisation s’élevait à 2 013,3 M€ en AE et 2 036,3 M€ en CP (tendanciel hors mesures nouvelles et d’économies).
 
@@ -383,7 +363,6 @@ La programmation 2018 s’est orientée ainsi sur :
 L’effort de calibrage se traduit par une augmentation des crédits accordés à ce programme entre les LFI 2017 et 2018 de 212 M€ en AE=CP soit +12,2 %. L’avis du CBCM du 8 février 2018 établit à 1895,08 Md€ le montant de la programmation 2018, ce qui correspond au montant de la LFI 2018 auquel est soustrait la mise en réserve de crédits à hauteur de 3 % 26 En vertu des articles L. 345-2-2 et L. 345-2-3 du code de l’action sociale et des familles.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 en 2018 contre 8 % en 2017 soit 58,61 M€27. Par ailleurs, les reports28 hors fonds de concours de 64,63 M€ en AE et 96,22 M€ en CP portent les crédits disponibles du programme à 2,078 Md€ en AE et 2,10 Md€ en CP. L’ouverture en loi de finances rectificative pour 2018 de 60,23 M€ en AE=CP témoigne de l’effort qu’il reste encore à réaliser.
 
@@ -398,7 +377,6 @@ L’effort de rebasage du programme s’est accompagné en 2018 d’une nouvelle
 [^27]: 27 Mise en réserve répartie de la manière suivante : action 11 : 1,5 M€ ; action 12 : 56,8 M€ et action 14 : 0, 27 M€. Cf. infra. 28 Arrêté du 26 mars 2018 portant report de crédits essentiellement issus de la LFR 2017 et qui ont fait l’objet d’un surgel. 29Accueil, hébergement, insertion. 30 Revenu de solidarité active. 31 Droit au logement opposable.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 23 -->
 
 ### 1.1.3 Un programme 135 marqué par une baisse de la contribution de l’État aux aides à la pierre et une nouvelle contribution à la rénovation thermique des logements privés
 
@@ -411,7 +389,6 @@ Cette diminution globale masque des disparités par action. Les actions qui enre
 [^32]: 32 Développement et amélioration du parc locatif social, accueil des gens du voyage, soutien à l’accession sociale à la propriété, lutte contre l’habitat indigne (entre autre diagnostics et contrôles après travaux, travaux d’office et hébergement ou relogement des occupants en cas de défaillance des propriétaires), contentieux de l’habitat et de l’urbanisme, qualité de la construction, rénovation thermique des logements privés, financement des observatoires des loyers, des commissions de médiation DALO, du développement d’applications informatiques nationales, actions d’urbanisme et d’aménagement avec notamment le plan ville durable, … 33 En 2017, sur une contribution de l’État fixée en programmation initiale à 180,2 M€, la contribution effective s’est finalement élevée à 84 M€ (-96 M€), annulation décidée en cours d’année 2017 pour cause de mesures d’économies. Cette tendance à la baisse se confirme en 2019, la LFI pour 2019 n’ayant prévu aucun versement de crédits budgétaires au FNAP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 L’action 7 voit, pour sa part, ses crédits baisser sous l’effet de la disparition du dispositif d’aide aux communes participant à l’effort de construction de logement (appelée aide aux « maires bâtisseurs ») 37. Il est à noter que malgré cette baisse globale de l’action 7, celle-ci a malgré tout bénéficié de crédits supplémentaires en 2018 provenant d’une part de la création d’une nouvelle mesure au titre de l’urbanisme opérationnel à hauteur de 14,9 M€38 visant à accompagner la mise en œuvre de la loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l'aménagement et du numérique (ELAN), et d’autre part d’un accompagnement renforcé du plan ville durable à hauteur d’environ 1 M€.
 
@@ -420,7 +397,6 @@ S’agissant des augmentations de crédits ouverts sur le programme 135, elles o
 [^34]: 34 Les quatre fonds de concours sont les restes à payer (opérations lancées avant 2016, date de création du FNAP) ; les opérations nouvelles ; les actions d’accompagnement ; les logements très sociaux dits PLAI adaptés et les intermédiations locatives. 35 Les DREAL sont les RBOP délégués du programme 135. Elles répartissent les crédits d’aides à la pierre entre les territoires de gestion, qu’il s’agisse des DDT(M) ou des EPCI et départements ayant opté pour la délégation des aides à la pierre. 36 Correspondant au budget initial 2018 voté par le FNAP le 15 décembre 2017. 37 En 2017, la LFI prévoyait 70 M€ en AE et 24,4 M€ en CP au titre de cette aide. Suite aux annulations de crédits et dès lors à la suspension de ce dispositif en 2017, la consommation ne s’est finalement établie qu’à 0,83 M€ en AE et 17,46 M€ en CP. En 2018, seuls 66 792 € en AE=CP, ont été consommés afin d’effectuer le versement de cette aide suite à des contentieux. 38 Financement de grandes opérations d'urbanisme (GOU) et de projets partenariaux d'aménagement (PPA). 39 Le programme Habiter mieux de l’Agence nationale de l’habitat (ANAH), Cour des comptes, Communication à la commission des finances du Sénat, Février 2018.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 25 -->
 
 Enfin, les crédits ouverts en LFI 2018 diffèrent en AE/CP d’un montant de 10 M€. Cet écart de budgétisation significatif s’explique par l’ouverture d’une enveloppe de 10 M€ affectés par amendement parlementaire en AE sur l’action 1 au titre de la rénovation des habitations de l’ancien bassin minier du Nord et du Pas-de-Calais. Cette ouverture d’AE n’a pas été accompagnée d’une ouverture de CP correspondants, le besoin en CP n’ayant pas été identifié au stade du vote de la LFI 2018.
 
@@ -431,7 +407,6 @@ Les crédits ouverts en LFI en 2018 sont de 428,6 M€ en AE/CP, dont 20 M€ en
 Les importantes annulations de crédits suite au décret d’avance susmentionné (130 M€ en AE et 46,51 M€ en CP), n’ont donc pas eu d’impact significatif au niveau global sur la programmation 2018 même si des ajustements ont eu lieu par catégories d’actions.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t207 pages=26 -->
 - **Titre** : Tableau n° 4 : Programmation initiale des crédits 2018 des principaux dispositifs du programme 147
@@ -457,7 +432,6 @@ La seconde réserve du CBCM porte sur le dispositif adulte-relais40. Le contrat 
 [^40]: 40 Le contrat adultes-relais permet à des personnes résidant dans des quartiers prioritaires et éloignées de l'emploi d'assurer des missions de médiation sociale et culturelle de proximité, dans le cadre d'un contrat d'insertion.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 27 -->
 
 La dernière réserve tient à la difficulté d’évaluer le degré de contraintes lié à la mise en œuvre du NPNRU. Il est vrai qu’il y a eu pendant quelques temps une forme d’incertitude quant au niveau d’engagement financier de l’État sur ce projet, que les annulations de crédits de 2017 n’ont fait que renforcer.  L’engagement financier de l’État dans le cadre du nouveau projet de rénovation urbaine sur la période 2018-2022 a depuis été clarifié 41.15 M€ en AE/CP ont ainsi été inscrits en LFI 2018. Pour autant, la question de la visibilité sur le calendrier de réalisation du projet demeure. Fin 2018, la signature des protocoles de préfiguration n’était pas encore terminée42.
 
@@ -472,7 +446,6 @@ Le volume de CP ouverts au titre de l’exercice s’établit quant à lui à 25
 [^41]: 41 Une convention quinquennale entre l’État et Action logement a été signée en janvier 2018. Elle fixe les engagements respectifs sur la période 2018-2022. 42 Six protocoles sur des quartiers d’intérêt national et quatre sur les quartiers d’intérêt régional n’étaient pas encore signés. 43 Programme 119 : concours financiers aux collectivités locales.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Dans une logique de financement pluriannuelle, les CP ouverts en 2018 au titre des contrats de ruralité et des pactes État-métropoles poursuivent ainsi leur augmentation, de manière à ce que les paiements viennent couvrir les engagements souscrits en 2017. Les CP du dispositif de contrat de ruralité passent ainsi de 25,5 M€ à 43,6 M€ en CP et ceux des pactes État-métropoles de 4,2 M€ à 15 M€.
 
@@ -497,7 +470,6 @@ Sources CGET
 [^44]: 44 En 2017 moins de 30 % des CP ouverts au titre des contrats de ruralité avaient été consommés. 45 Ce montant s’entend hors financements du fonds de concours dont bénéficie les maisons de service public.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 29 -->
 
 La programmation 2018 a fait l’objet de mesures de transfert. Les deux principales étaient destinées au programme 129 « Coordination du travail gouvernemental »46 :
 
@@ -516,7 +488,6 @@ Mis en place pour répondre à des situations exceptionnelles, le programme d’
 [^46]: 46 Les autres mesures de périmètre portent sur 78 533 € en AE et CP au titre de la Délégation à la langue française pour la cohésion sociale à destination du programme 129 « Coordination du travail gouvernemental », - 399 839 € en AE et CP au titre de la mutualisation des fonctions support dans le cadre du projet Ségur Fontenoy à destination du programme 129 « Coordination du travail gouvernemental » ; + 215 850 € en AE et CP. Ces crédits correspondent à la création d'une Délégation interministérielle au développement de l’axe portuaire et logistique Méditerranée-Rhône-Saône en provenance du programme 217 « conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » ; + 154 806 € en AE et CP au titre de la création d'une Délégation interministérielle au renouveau du bassin minier du Nord et du Pas de Calais en provenance du programme 307 « administration territoriale ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 L’exercice 2018 est ainsi l’occasion d’une nouvelle modification de son champ avec l’introduction d’une nouvelle action relative au « Plan littoral 21 »47. Elle s’ajoute aux quatre actions précédemment intégrées dans le PITE que sont : l’amélioration de la qualité de l’eau en Bretagne, la mise en œuvre du « programme exceptionnel d’investissements en faveur de la Corse » (PEI Corse), la préservation du Marais poitevin et la réduction de l’exposition des populations de Martinique et de Guadeloupe à un pesticide, le chlordécone.
 
@@ -529,7 +500,6 @@ Or, les AE du programme continuent d’augmenter alors même qu’à compter de 
 [^47]: 47 Le PITE contribue au financement d’un projet de développement du territoire littoral de l’Occitanie visant notamment à développer une activité touristique inscrite dans une logique de développement durable.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 31 -->
 
 <!-- tableau id=p031-t258 pages=31 -->
 - **Titre** : Tableau n° 6 : Programmation initiale des crédits 2018 des actions du programme 162
@@ -556,7 +526,6 @@ Le CBCM souligne ainsi dans son avis sur la programmation des crédits 2018, com
 [^48]: 48 Hors fonds de concours. 49 Dont 35,5 M€ se rapportent au fonds de concours. 50 Cf. point 1.2.6.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ## 1.2 La gestion des crédits et sa régularité
 
@@ -569,7 +538,6 @@ Sources : Cour des comptes à partir des données CHORUS
 La dotation initiale du programme 109 atteint 14,256 Md€ en LFI 2018 pour une consommation finale qui s’établit à 14,346 Md€, soit un atterrissage budgétaire en décalage de 90 M€ correspondant à l’abondement par la loi de finances rectificative. Le montant de la réserve initiale (3 % appliqués à la programmation hors dépenses de personnel) a été fixé à 427,69 M€ en AE et CP pour le programme. À noter que pour ce programme, essentiellement composé de dépenses obligatoires, il a été indiqué en début de gestion qu’il pourrait faire l’objet d’une décision de libération de la mise en réserve. La mise en réserve du programme 109 a été appliquée à l’ensemble des actions du programme, au prorata de leur dotation budgétaire. La totalité de la réserve actualisée a été dégelée par tamponné n°14 du 12 novembre 2018. Aucun rétablissement de crédits n’est intervenu sur ce programme.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 33 -->
 
 La loi de finances rectificative (LFR) du 10 décembre 2018 a conduit à l’ouverture de 90 M€ en AE et CP pour contribuer à assurer l’équilibre du Fonds National d’Aide au logement (FNAL) en raison d’une dynamique de ces aides légèrement plus élevée que celle prévue en LFI. Elle représente 0,63 % des crédits ouverts en LFI (14,26 Md€) et 0,62 % des crédits consommés fin décembre 2018 (14,35 Md€) compte tenu des prévisions de recettes 2018 du FNAL51 et de ses prévisions de dépenses52.
 
@@ -580,7 +548,6 @@ Cette faible demande d’ouverture en LFR s’explique par le fait que, dans l�
 [^51]: 51 Constituées des cotisations employeurs, de l’attribution de la taxe sur les locaux de bureau, de la taxe sur les plus-values immobilières et de la subvention d’équilibre versée par l’État au FNAL à partir du programme 109. 52 Remboursement à l’ACOSS par le FNAL des dépenses d’aide au logement distribuées en cours de gestion par les CAF. 53 Plusieurs hypothèses peuvent contribuer à expliquer ce moindre rendement : - la loi d’écoulement des prêts pris en compte dans la mesure d’économie a pu surévaluer le nombre de prêts arrivant à échéance en 2018, - l’annonce de la mesure a pu générer un effet d’« appel d’air » fin 2017, qui aurait augmenté le nombre de demandes concernant les prêts concernés par des aides à l’accession en comparaison aux années antérieures. - la situation économique ne s’étant pas améliorée, il est également possible qu’un nombre plus important de ménages accédants ayant contracté un prêt à l’accession sur les années antérieures aient pu demander une APL accession.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 S’agissant des recettes, l’évolution des cotisations employeurs s’est révélée légèrement plus favorable que les montants prévus en loi de finances. Les prévisions d’encaissement fournies par l’ACOSS et les estimations effectuées sur le champ de la CCMSA sont de 2,76 Md€.
 
@@ -593,7 +560,6 @@ Ce dérapage de 50 M€ que semblerait connaitre la dette du FNAL vis-à-vis de 
 Il convient également de noter que le programme 109 a bénéficié de l’arrêté de report du 26 mars 2018 pour un montant de 10 000 € en AE et 16 500 € en CP au titre des crédits non consommés sur le BOP « ANIL, ADIL et autres » ce qui explique le léger écart du programme en montants d’AE/CP.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 35 -->
 
 <!-- tableau id=p035-t210 pages=35 -->
 - **Titre** : Tableau n° 7 : Le financement des aides personnelles au logement 2017, 2018 et prévisions pour 2019
@@ -629,7 +595,6 @@ Il convient également de noter que le programme 109 a bénéficié de l’arrê
 [^55]: 55 Le B du III de l’article 126 de la loi n° 2017-1837 de finances pour 2018 prévoit le gel de la revalorisation du barème prévue le 1er octobre 2018, qui aurait été de 1,05 %. 56 L’article 210 de la loi n° 2018-1317 de finances pour 2019 prévoit le gel de la revalorisation du barème prévue le 1er octobre 2019, qui aurait été de 1 %. 57 En 2017, le FNAL a versé au FNPF la régularisation définitive au titre de sa contribution au financement de l’APL des exercices antérieurs à 2015, dite AL virtuelle. 58 Sous réserve de la levée de la réserve.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### 1.2.2 Un programme 177 mieux maitrisé mais encore soumis à forte tension budgétaire
 
@@ -648,7 +613,6 @@ Un dégel des crédits mis en réserve (96,9 M€) a été réalisé le 10 septe
 [^59]: 59 Article L345-2-2 du code de l’action sociale et des familles : « Toute personne sans abri en situation de détresse médicale, psychique et sociale, a accès à tout moment à un dispositif d’hébergement d’urgence ». 60 Projet de loi de finances initiales. 61 Hébergement d’urgence avec accompagnement social.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 37 -->
 
 Le dégel intégral des crédits encore mis en réserve (58,1 M€ en CP) a été réalisé le 12 novembre 2018 par tamponné n°14. Le dégel complet de ces crédits a permis la couverture des besoins de mise à l’abri pour la région Ile-de-France. Il n’y a donc eu aucune annulation des crédits mis en réserve sur le programme 177 en 2018 mais une gestion par fléchage des crédits et l’organisation d’une tension sur le programme.
 
@@ -670,7 +634,6 @@ Le programme 177 qui se compose essentiellement de crédits de titre 6 dit d’i
 [^62]: 62 Le BOP de la DRIHL représente 44,5% des crédits initiaux (831,5M€) et des crédits disponibles (847M€) du montant des BOP régionaux : 1 878 805 656€ en crédits initiaux, et 1 906 067 117€ en crédits disponibles et mouvements certains. Le montant en AP=CP consommé au 31 décembre 2 018 est de 947,9M€. 63 Le besoin a finalement été identifié à 58,6M€. 64 Budget base zéro. 65 Dépenses relevant de l’AHI (hébergement d’urgence) au motif de l’inconditionnalité de l’accueil et de la prise en charge des personnes sans abri et dépenses de l’action 11 et notamment l’ALT2. Les seules dépenses « réglementées » du programme 177 sont celles relatives aux CHRS.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Compte tenu de contraintes techniques, les crédits obtenus en LFR du 28 décembre 2017 pour couvrir les insuffisances en hébergement d’urgence pour les budgets opérationnels de programme en région n’ont pu être consommés en 2017 mais seulement début 2018.
 
@@ -687,7 +650,6 @@ S’agissant de l’ALT2, l’engagement juridique a été établi le 11 décemb
 [^66]: 66 Ligne qui permet de financer par subventionnement les CHRS. 67 Discours du 11 septembre 2017 à Toulouse du Président de la République. 68Allocation versée aux organismes logeant à titre temporaire des personnes défavorisées, financée jusqu’en 2016 conjointement par l’État et la branche Famille de la Sécurité sociale. 69 Caisse nationale des allocations familiales.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 39 -->
 
 Enfin, pour couvrir la réserve de précaution sur les CHRS, un mouvement de 14,8 M€ a été effectué depuis la ligne « ALT2 » afin de respecter les contraintes prévues par le code de l’action sociale et des familles prévoyant le paiement de la dotation  globale de financement par 1/12ème70 aux CHRS et une délégation intégrale des crédits de la ligne.
 
@@ -700,7 +662,6 @@ Contrairement à l’exercice 2017, la gestion annuelle du programme 135 n’a p
 [^70]: 70 Article R.314-106 et suivants du Code de l’action sociale et des familles. 71 En 2017, le décret n°2017-1182 du 20 juillet 2017 a annulé 184,9 M€ en AE et 130,5 M€ en CP, soit près de 37% des crédits ouverts en LFI 2017. 72 La réserve a été appliquée de manière proportionnelle sur toutes les actions, à l’exception du versement de 110 M€ à l’ANAH au titre du Grand plan d’investissement, exempté de la base taxable et donc réalisé en totalité.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 S’agissant des mouvements de crédits budgétaires, le programme 135 a vu rétablir, en cours d’exécution 2018, 7 M€ de crédits provenant de deux fonds, l’un de 4 M€ relatif à une prime exceptionnelle à la rénovation thermique des logements abritée par l’agence des services de paiement, l’autre de 3 M€ relatif au fonds Ville de demain du programme des investissements d’avenir (PIA) géré par la CDC73. Les 7 M€ ont ensuite été annulés par la loi de finances rectificatives du 10 décembre 2018.
 
@@ -713,7 +674,6 @@ Les crédits budgétaires étant minoritaires dans le programme 135 (40 % des AE
 [^73]: 73 Caisse des dépôts et consignations. 74 Les crédits issus des fonds d’aménagement urbain (6,6 M€) n’ont pas été perçu en 2018 ; les recettes liées au prélèvement SRU ont été moindres que ce qu’envisageait le budget initial 2018 du FNAP (0,39 M€ perçus au lieu des 4,3 M€ prévus au budget initial). 75 Cette baisse s’explique par un nombre de logements locatifs sociaux financés (116 172), qui est inférieur de 20 % par rapport à la programmation initiale. Il est à noter que la programmation 2018 était particulièrement ambitieuse, avec des montants moyens de subvention calibrés sur l’objectif de 40 000 PLAI fixé dans le plan Logement d’abord. Or le nombre de PLAI financés en 2018 est inférieur de 15 % par rapport à cette cible, même si, avec 34 930 PLAI financés, le résultat est proche de l’année record de 2016 (34 351).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 41 -->
 
 La principale difficulté rencontrée dans la gestion 2018 des crédits du programme 135 réside dans le rattachement tardif des crédits du FNAP. Les premières délégations de crédits vers les services déconcentrés (autre que celles liées aux reports de 2017) ont été réalisées à compter du mois de juillet.
 
@@ -728,7 +688,6 @@ Au-delà de l’encaissement tardif des recettes, l’examen de la date des arr�
 [^76]: 76 La CGLLS contribue au FNAP à hauteur de 375 M€, représentant plus de 80 % du budget du FNAP en 2018. 77 Contribution qui s’élève à 50 M€ en 2018.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### 1.2.4 Le programme 147 : une gestion des crédits moins heurtée dans un cadre organisationnel renouvelé
 
@@ -745,7 +704,6 @@ Les principaux redéploiements de crédits au sein du programme visaient à couv
 Les mouvements de crédits intervenus par voie législative ou règlementaire ont porté pour l’essentiel sur deux dépenses traditionnelles du programme. Il s’agit en premier lieu d’un transfert de crédits de 15,6  M€ (en AE et CP) correspondant à 269 ETPT annuel pour le remboursement des agents mis à disposition  par d’autres ministères.78 Le second mouvement concerne la contribution de 350 000 € de l’Agence Nationale des Chèques Vacances (ANCV)79 dans le cadre du fonds de concours prévu à cet effet.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 43 -->
 
 En tenant compte de l’ensemble des mouvements en cours d’année le montant des crédits disponibles du programme étaient de 401 M€ en AE et de 401,3 M€ en CP.
 
@@ -762,7 +720,6 @@ L’année 2018 a également été celle de la préparation du déploiement d’
 78Décret n° 2018-981 du 12 novembre 2018 portant transfert de crédits. 79 Dans le cadre de l’opération Ville-Vie-Vacances, le CGET et l’Agence nationale pour les chèques-vacances (ANCV) s’associent depuis 2010 pour lancer un appel à projet visant à favoriser le départ en vacances des jeunes de 16-25 ans résidant dans les quartiers prioritaires de la politique de la ville. 80 Ces dispositions sont également valables pour le programme 112.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### 1.2.5 Le programme 112 : une gestion des crédits peu affectée par les mouvements règlementaires en cours d’exécution
 
@@ -781,7 +738,6 @@ Selon la clé de répartition des financements des maisons de services publics, 
 [^81]: 81 La réserve initiale de 2017 était de 34 M€ en AE et 18 M€. 82 Les autres rattachements portent sur la cession de biens mobiliers : 28 800 € et Autres attributions de produits : 1 790 €. 83 Au sein de ces opérateurs, la poste joue un rôle particulier car elle héberge les MSAP.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 45 -->
 
 Par arrêté du 27 février 2018, le fonds de concours a également bénéficié d’un report de crédits de 1 M€ d’AE et 1,3 M€ de CP84.
 
@@ -800,7 +756,6 @@ Le rattachement des crédits AFITF intervient après validation de la convention
 [^84]: 84 Le montant retracé couvre également les fonds de concours européens (assistance technique et programme européens) et le programme d’investissement d’avenir. 85 L’intégralité des crédits mis en réserve ainsi qu’une partie du surgel appliqué aux reports de crédits (0,60 M€ en CP). 86 L’intégralité du surgel appliqué aux reports de crédits. 87 Il s’agit pour l’essentiel du report des paiements de la convention littoral (115 200 €) et d’un projet sur la modélisation des algues vertes (162 391 €).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Lors du précédent exercice, le versement du fonds de concours était intervenu en toute fin d’année (les 20 et 28 décembre 2017) et avait entrainé des reports d’un montant conséquent (20 M€ de CP de 1,3 M€ d’AE) dont a bénéficié le programme en 2018. Le PITE compte également deux autres reports, dont le montant est cependant marginal88.
 
@@ -813,14 +768,12 @@ Comme précédemment évoqué, le programme a également bénéficié d’un tra
 [^88]: 88 0,039 M€ en AE pour l’action 04 « programme exceptionnel d’investissement en faveur de la Corse » et de 0,065 M€ en CP pour l’action 08 « plan chlordécone ». 89 Auxquels s’ajoutent 0,2 M€ destinés à l’accompagnement et la reconversion des pêcheurs dans le cadre de l’action 08 « plan chlordécone ».
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 47 -->
 
 #### Graphique n° 2 : LFI et exécution 2018 (en M€)
 
 #### Graphique n° 3 : Les dépenses de la mission par titre (% des CP)
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### Graphique n° 4 : Plafond d’emplois et exécution (en ETPT pour l’État et ses opérateurs)
 
@@ -833,7 +786,6 @@ Cette économie est le fruit des diverses mesures portant notamment sur les APL.
 La forte baisse du montant des APL par rapport aux ALS et ALF et liée à la mise en œuvre de la Réduction de Loyer de Solidarité. Cependant, les données fines montrent une dynamique à la hausse particulière à cette prestation (une fois l’effet de la RLS déduite). En effet très dépendant du niveau de revenu des ménages et du taux de chômage, les prestations d’aides au logement ont connu en 2018 un environnement favorable puis plus dégradé en fin d’année par la hausse du nombre de nouveaux allocataires (+54 0000 allocataires à l’aide personnalisée fin 2018) et une augmentation du montant moyen d’APL versé (253,6 € en décembre 2018 – une fois déduit l’effet RLS - contre 244,9 € en 2017.  Outre le moindre rendement de certaines mesures d’économie, cette hausse du tendanciel des APL explique le besoin d’abondement en LFR et la hausse de la dette du FNAL.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 49 -->
 
 ### 1.3.2 Le programme 177 encore marquée par l’augmentation des dépenses d’hébergement d’urgence
 
@@ -844,7 +796,6 @@ La dépense du programme 177 est axée pour l’année 2018 sur :
 La hausse une nouvelle fois marquée en 2018 comme en 2017 des dotations initiales (+12,17 % en 2018) permet cette année de rattraper la progression encore importante mais mieux contenue des crédits consommés par rapport à la dotation initiale 2018 (+7,46 % en 2018).  Le taux de dépassement de l’exécution annuelle en CP par rapport à la LFI continue sa moindre croissance et s’accompagne désormais de la moindre croissance du taux de progression de la consommation de CP annuelle (+6,95 %).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### Graphique n° 5 : Un programme budgétaire encore soumis à vicissitude
 
@@ -909,7 +860,6 @@ Ces crédits comprennent :
 -les allocations et prestations d’aide sociale relevant du champ résiduel de compétence de l’État qui sont versées aux personnes âgées et handicapées. En 2018 les crédits destinés à cette dépense sont budgétés à hauteur de 32,9 M€ soit une baisse par rapport à 2017 ; - les actions de prévention et d’accès aux droits qui financent le dispositif ALT2 et les actions sociales destinées aux gens du voyage. L’ALT2, budgétée à hauteur de 15,3 M€, permet de financer 46,91 % des dépenses à la charge de l’État, 53,09 % étant financées par la branche Famille de la Sécurité sociale, soit une baisse par rapport à 2017.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 51 -->
 
 Les actions en faveur des gens du voyage sont constituées de subventions à destination d’associations œuvrant dans le secteur social de proximité et bénéficient en 2018 d’une enveloppe inférieure à celle de 2017, soit 2,2 M€ (- 0,5 M€).
 
@@ -924,7 +874,6 @@ Le financement des CHRS est assuré par une dotation globale de fonctionnement90
 [^90]: 90 Arrêté ministériel du 30 mai 2018 fixant le montant de la dotation régionale limitative (DRL) relative aux frais de fonctionnement des centres d’hébergement et de réinsertion sociale pour 638,03M€. Notification de montants intervenus le 24 avril 2018 aux BOP régionaux hormis la DRIHL qui a reçu 80% des montants. 91 Contrat pluriannuels d’objectifs et de moyens (CPOM).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’exécution de cette unité budgétaire est la suivante :
 
@@ -939,7 +888,6 @@ Les structures de CHRS proposent près de 44 627 places93 au 30 juin 2018 soit u
 [^92]: 92 Dépenses d’accompagnement, d’hébergement d’urgence d’hébergement classique, de stabilisation et de réinsertion. 93 Coût moyen d’une place en CHRS en 2017 (enquête ENC-AHI 2017) : 13 421 €. En 2016 : 15 573 €. Les tarifs applicables en 2018 ont été fixés conformément à l’arrêté du 2 mai 2018 fixant les tarifs plafonds prévus au deuxième alinéa de l’article L.314-4 du code de l’action sociale et des familles.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 53 -->
 
 #### Tableau n° 9 : Évolution de la capacité d’hébergement en CHRS entre 2013 et 2018
 
@@ -950,7 +898,6 @@ Les dépenses de veille sociale94 en 2018 s’élèvent à 126,47 M€, soit une
 [^94]: 94 La veille sociale permet d’établir le contact et de proposer un premier accueil aux personnes sans abri, en mettant à disposition des aides matérielles et en procédant au recueil de leur besoin d’hébergement et à une proposition d’orientation vers des structures d’hébergement. 95 Service intégré d’accueil et d’orientation. 96 Depuis le 3 avril 2017, le volet « 115 » de l’application SI SIAO permet aux écoutant du 115, c’est-à-dire le service d’accueil téléphonique, d’orienter rapidement les personnes vers les structures les plus adaptées.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les crédits programmés en LFI pour les dépenses de veille sociale ont fait l’objet de dotations complémentaires en cours de gestion dans le cadre de reploiements internes des BOP régionaux. L’exécution à hauteur de 146,3 M€ marque surtout une forte consommation sur la ligne des SIAO (+7,5 M€ par rapport à 2017) compte tenu du renfort déployé sur les SIAO au titre des « écoutants du 115 » et de l’évaluation sociale réalisée dans le cadre du plan de réduction des nuitées hôtelières.
 
@@ -967,7 +914,6 @@ L’intermédiation locative (93,5 M€, soit 17 M€ de plus qu’en 2017), est
 [^97]: 97 Intégration prévue le 1er janvier 2019.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 55 -->
 
 <!-- tableau id=p055-t210 pages=55 -->
 - **Titre** : Tableau n° 10 : Évolution des pensions de famille/maisons-relais et de l’intermédiation locative
@@ -999,7 +945,6 @@ La ligne « autres actions » (14,3 M€, en hausse par rapport à 2017) permet 
 Les crédits pour l’hébergement d’urgence financent le fonctionnement du parc d’hébergement pour les personnes sans domicile, dans le respect des principes d’inconditionnalité de l’accueil et de continuité de la prise en charge (article L. 345-2-2 du code de l’action sociale et des familles98).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 La consommation des crédits liés à « l’hébergement d’urgence » s’établit à 826,6 M€ en AE=CP programmés en 2018, soit une hausse de 37,8 % par rapport à la LFI 2017 (+ 208,7 M€) complétée en gestion par des mouvements de crédits. Les niveaux d’exécution de 912,4 M€ en AE et 937,7 M€ en CP présentent des écarts de 16 M€ en AE et de 117,5 M€ en CP par rapport à l’exécution 2017. Cet écart se justifie par le financement des ouvertures supplémentaires de places pour la mise à l’abri des personnes vulnérables du fait d’une campagne hivernale 2017-2018 importante et du maintien de leur prise en charge sur des places non pérennisées, au-delà du 31 mars 2018, afin d’éviter les « remises à la rue » à la sortie d’un hiver rigoureux. Il convient de noter que l’écart positif constaté est de 54,8 M€ en AE et de 60,8 M€ en CP par rapport aux crédits ouverts en 2018. Il se justifie tout d’abord par l’imputation sur cette ligne de 77 % des crédits complémentaires ouverts en LFR et de la totalité des crédits au titre des reports généraux de 2017 en 2018. Il s’explique également par des redéploiements internes réalisés par les BOP régionaux notamment vers la veille sociale et les actions de prévention.
 
@@ -1010,7 +955,6 @@ Deux dispositifs représentent respectivement 45,8 % et 38,8 % des dépenses d�
 La croissance de dépenses d’hébergement d’urgence hors CHRS et des nuitées hôtelières est particulièrement marquée sur les lignes budgétaires consacrées à la gestion des situations exceptionnelles (38,2 M€ en CP exécutés en 2017 et 65 M€ en CP exécutés en 2018 pour l’hébergement d’urgence et 4,5 M€ en exécuté 2017 et 13,5 M€ en exécuté 2018 pour les nuitées hôtelières). Cette croissance de dépenses d’hébergement d’urgence et des nuitées hôtelières est encore pour partie la résultante de l’augmentation du flux de migrants accueillis dans les structures mais également de la lutte contre le sans-abrisme. S’agissant du 98 Tous les publics sans condition autre que le fait d’être dans une situation de détresse médicale, psychologique ou sociale (publics en situation de rupture récente, grands exclus, travailleurs pauvres, etc.) peuvent y être accueillis.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 57 -->
 
 plan national de réduction des nuitées hôtelières qui s’inscrit dans le cadre du plan quinquennal pour le Logement d’abord et la lutte contre le sans-abrisme, si les données quantitatives de limitation du nombre de nuitées99 sont relevées, la progression encore forte notamment dans des départements auparavant non concernés par cet hébergement appelle au maintien de la vigilance du responsable de programme.
 
@@ -1021,7 +965,6 @@ Ces dépenses sont par nature peu maitrisables et peu anticipables ce qui expliq
 [^99]: 99 Selon un bilan de la DIHAL (délégation interministérielle à l’hébergement et à l’accès au logement) tiré après trois années de mise en œuvre : 9 061 nuitées hôtelières ont été évitées. Des alternatives l’hôtel ont limité leur recours : 2 771 places spécifiques pour les ménages sortant d’hôtel en Ile-de-France, 12 610 places en intermédiation locative (dispositif Solibail) et 2 440 en pensions de famille, recours à la RHVS dans le cadre du marché HUAS et 13 070 places pérennisés depuis 2015 dans le cadre des renforts hivernaux. 100 Pour 34,5M€ en AE=CP. 101 RHVS.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Les efforts réels de maitrise déployés par le responsable de programme en lien avec la direction du budget sur le « socle »  de dépenses pérennes liées à l’hébergement généraliste dans le cadre de la démarche BBZ102, mériteraient désormais de peser sur la prévision des dépenses liées aux renforts hivernaux dont on note la progression importante et la prolongation dans le temps.
 
@@ -1054,7 +997,6 @@ Recommandation n ° 1 (DGCS, DB) :Tirer parti des méthodes employées pour la p
 [^102]: 102 Méthode de rebasage qui permet d’identifier à partir du parc d’hébergement existant au 31 décembre les dépenses relevant d’un socle reconductible et celles relevant d’un facteur exceptionnel sous pression de la demande et en situation d’urgence.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 59 -->
 
 ### 1.3.3 Le programme 135 : un montant de crédits consommés en hausse par rapport à 2017
 
@@ -1067,7 +1009,6 @@ Les crédits d’aide à la pierre consommés en 2018 en CP s’élèvent, quant
 [^103]: 103 Alors que les fonds de concours permettent un report des AE et des CP sans limitation, une règle propre au FNAP rigidifie l’utilisation d’AE non utilisées d’un exercice à l’autre. En effet, l’article R. 435-3 du code de la construction prévoit que « le conseil d’administration du FNAP programme annuellement la répartition territoriale du montant des nouvelles opérations et actions à engager par l'État, et les objectifs associés, selon une nomenclature qu'il aura fixée par délibération. Le montant annuel de ces nouvelles opérations et actions ne peut être supérieur au montant total des versements effectués par le Fonds national des aides à la pierre au profit de l'État au cours de l'exercice. » Il en résulte que les AE reportées pour les nouvelles opérations ne peuvent être programmées, car elles conduiraient à un engagement supérieur au versement effectué par le FNAP au profit de l’État au cours de l’exercice. 104 Les crédits disponibles en 2017 s’élevaient à 489,8 M€ (366,1 M€ de crédits « frais » et 123,7 M€ de reports de crédits) contre 546,5 M€ en 2018 (440,2 M€ de crédits « frais » et 106,3 M€ de reports de crédits). 105 Fonds de concours « restes à payer » et fonds de concours « opérations nouvelles ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 S’agissant des autres actions du programme 135, l’action 04 « réglementation, politique technique et qualité de la construction », compte désormais pour plus de 20 % des crédits consommés (contre 7 % en 2017). La hausse de l’exécution correspond à la consommation de l’ensemble des crédits du nouveau financement de 110 M€ au titre de la rénovation thermique des logements privés dans le cadre du Grand plan d’investissement. Il est à noter s’agissant de l’action 04, la maitrise des coûts du contentieux DALO et du contentieux de l’urbanisme (36,2 M€ de consommés pour 44,3 M€ de crédits ouverts). Enfin, l’action 07 « urbanisme et aménagement » représente 6,7 % des AE et 8,7 % des CP consommés du programme. Cette action porte l’économie structurelle issue de la suppression du dispositif d’aide aux maires bâtisseurs.
 
@@ -1076,7 +1017,6 @@ Environ 90 % des dépenses du programme 135 relèvent de dépenses d’intervent
 [^106]: 106 En 2017, les crédits consommés en CP étaient de l’ordre de 0,8 M€. 107 Renforcement du financement de ce produit, ouverture du financement aux petites résidences sociales, déconcentration des procédures de sélection. 108 Simplification et clarification du cahier des charges, rapidité et fluidité des circuits d’instruction et de sélection des projets, déplafonnement des montants des subventions allouées. 109 Les dépenses de fonctionnement de 2017 s’élevaient à 66,28 M€ en AE et 66,02 M€ en CP.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 61 -->
 
 Parmi les dépenses d’intervention, plus de 81 % relèvent de dépenses discrétionnaires et 19 % de dépenses réglementées (essentiellement les 110 M€ de nouveaux crédits relatifs à la rénovation thermique des logements privés versés à l’ANAH).
 
@@ -1104,7 +1044,6 @@ S’agissant des dépenses d’intervention, qui sont de loin les plus important
 La consommation se rapportant au principal dispositif contractuel que sont les contrats de ville est passée de 181,1 M€ à 197,5 M€. Les crédits consacrés au programme de réussite éducative (62,2 M€), autre pivot de la politique de la ville, sont en revanche très inférieurs à l’inscription en LFI (68,2 M€). La sous exécution s’expliquerait principalement par un examen plus précis des actions susceptibles de bénéficier des aides prévues dans ce cadre et se traduit par un report des crédits vers des autres actions du contrat de ville.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Le dispositif adulte-relais110 fait de nouveau l’objet d’une sous exécution près de 4,7 M€. Cette sous-consommation met en lumière la complexité des modalités de mise en œuvre de ce dispositif d’insertion dans l’emploi, dont les aides sont pour l’essentiel versées à des acteurs du secteur associatif (77 %) et le paiement assuré mensuellement par l’ASP.
 
@@ -1119,7 +1058,6 @@ Le schéma d’emploi 2018 assigné au programme de – 9 ETP annuels112 est plu
 [^110]: 110 L’État accorde une aide forfaitaire annuelle dont le montant, par poste de travail à temps plein, est fixé à 19 112 €, montant revalorisé chaque année au 1er juillet, proportionnellement à l’évolution du SMIC. Le paiement de l’aide est assuré par l’ASP. 111 L’EPIDe a pour mission d’assurer l’insertion sociale et professionnelle de jeunes (18-25 ans) en difficulté sociale, sans qualification ni emploi sur la base du volontariat. Le contrat d’objectifs et de performance 2013-2015, fixe la part de public originaire de QPV qui accèdent à l’établissement à 50 %. Il est placé sous la triple tutelle du ministère du travail, de l'emploi, de la formation professionnelle et du dialogue social et des ministères de la Défense et de la Ville. Son financement est assuré conjointement par le programme 147, pour un peu plus d’un tiers, et le programme 102 de la mission Travail emploi pour le reste. 112 -8 ETP en lettre plafond pour 2018 + un transfert d’1 ETP pour la Délégation pour la Langue française lors du PLF pour 2018. 113 Le cadrage est de 291 en 2020, 284 en 2021 et 277 en 2022.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 63 -->
 
 <!-- tableau id=p063-t226 pages=63 -->
 - **Titre** : Tableau n° 12 : Cadrage des dépenses de personnel du programme 147
@@ -1140,7 +1078,6 @@ Fin 2017, le taux d’exécution des crédits atteignait 99,7 %114 en AE et 97 %
 [^114]: 114 Pourcentage calculé par le responsable de programme sur la base du retraitement des chiffres de CHORUS après retrait d’engagements budgétaires des années précédentes afin d’obtenir la consommation de la seule année 2017.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t211 pages=64 -->
 - **Titre** : Tableau n° 13 : Exécution des crédits 2018 des principaux dispositifs du programme 112
@@ -1166,7 +1103,6 @@ Les redéploiements en cours de gestion ont principalement bénéficié aux fina
 [^115]: 115 Les chiffres d’exécution reprennent les crédits se rapportant aux fonds de concours, ce qui n’est pas le cas de l’inscription en LFI.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 65 -->
 
 20,6 M€. Aux sous-exécutions massives du pacte État-métropoles et des contrats de ruralité (de 14,8 M€) s’ajoute le remboursement d’un trop perçu de 5,1 M€ en AE/CP de l’ASP au titre des pôle d’excellence rurale116. Le remboursement a eu lieu le 28 décembre 2018 et n’a pu être consommé sur l’exercice.
 
@@ -1181,7 +1117,6 @@ S’agissant des MSAP, les 7,3 M€ en AE/CP de fonds de concours versés par le
 [^116]: 116 Ce dispositif n’est plus financé par le programme 112 depuis 2018. 117 Il est à noter un écart entre ce chiffre et le montant d’AE consommés en fin d’exercice repris dans CHORUS qui est de 132 M€ et celui calculé par le responsable de programme. Celui-ci précise que sur ces 132 M€, CHORUS intègre 71,1 M€ de retraits effectués sur engagements antérieurs. Ce montant recouvre les retraits effectivement nécessaires du fait d’un solde à moindre coût de l’opération subventionnée pour 39,6 M€. Les retraits nécessaires du fait de la régionalisation des plateformes CHORUS (qui nécessite de procédure à des récritures de l’ensemble des engagements). Il s’agit d’une procédure de recyclage de crédits pour 31,5 M€. 118 « Les crédits inscrits sur les autres titres du programme bénéficiant du report peuvent être majorés dans la limite globale de 3 % de l'ensemble des crédits initiaux inscrits sur les mêmes titres du programme à partir duquel les crédits sont reportés. Ce plafond peut être majoré par une disposition de loi de finances ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 La clé de répartition des financements des maisons de services publics n’est donc pas respectée puisque les crédits pris en charge par le FNADT sont bien supérieurs à ceux du fonds inter-opérateurs et s’établissent à 9,4 M€.
 
@@ -1208,7 +1143,6 @@ Le taux d’exécution des crédits reste très contrasté en fonction des actio
 [^119]: 119 Décret n° 2018-992 du 13 novembre 2018 de transfert de crédits. 120 L’exécution intègre les crédits issus du transfert de gestion du programme 149 à hauteur de 5 M€. 121 L’exécution des crédits relatifs à l’action intègre les crédits de fonds de concours dont bénéficie le PEI Corse.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 67 -->
 
 La principale difficulté en matière d’exécution des crédits, programmés dans l’année, tient, comme les années précédentes, au volume important de crédits reportés dans le cadre du fonds de concours versé au PEI Corse.
 
@@ -1227,7 +1161,6 @@ En 2019, les crédits votés en LFI tiennent compte de l’application en année
 [^122]: 122 Le recyclage des AE issus des exercices antérieurs (REJB) sont de droit pour les fonds de concours. 123 Amendement AN n°1362 (2ème lecture).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 -à la réintroduction partielle de l’AL accession en outre-mer, pour les dossiers ayant obtenu un financement de l’État avant le 31/12/2018 (2,5 M€)124.
 
@@ -1248,7 +1181,6 @@ Le DRICE initial 2018 visé fin décembre 2017 intègre le mouvement constitué 
 [^124]: 124 Amendement AN n°II-1911 (1ère lecture)
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 69 -->
 
 -63 265 688 € en AE et 70 234 000 € en CP afin de couvrir les insuffisances résiduelles de fin de gestion 2017 en matière d’hébergement d’urgence, notamment liées à la prise en charge des migrants évacués de campements illicites en Ile-de-France ; - 10 600 000 € en CP afin de couvrir les paiements des deux derniers trimestres de la première tranche du marché public d’hébergement d’urgence avec accompagnement social (HUAS). - 11 128 000 € en CP afin de couvrir une partie des AE libérés de CP compte tenu de la budgétisation 2018 en AE=CP de la 2ème tranche du marché public HUAS.
 
@@ -1263,7 +1195,6 @@ Le reliquat de crédits s’élève à 3,14 M€ en AE et à 10,47 M€ en CP. L
 La LFR a été exécutée le 11 décembre 2018 concernant l’ALT2 (8,01 M€) et a été mise à disposition des UO déconcentrés pour garantir les dépenses d’hébergement d’urgence relevant de l’action 12 (46,74 M€) et d’action sociale relevant de l’action 11 (5,48 M€). L’action 12 du programme a bénéficié d’une dérogation aux dates limite de fin de gestion permettant aux services de mettre en paiement la dépense jusqu’au 26 décembre 2018.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Les demandes de report de crédits autres que fonds de concours sont établies pour 2019 à 3,06 M€ en AE et 10,47 M€ en CP. Elles portent principalement sur le report au titre du marché HUAS pour 5,26 M€ en CP (seconde tranche du marché/quatrième trimestre de l’exercice 2018) et pour 1,175 M€ en CP pour les marchés SI-ENC/AHI, SI-SIAO entre autres. Cette demande de reports couvre également les besoins des BOP régionaux pour 3,045 M€ en AE et 4,03 M€ en CP au titre des restes et charges à payer pour 27 483 € en AE et 1,2 M€ en CP. L’ensemble des demandes de reports régionaux est lié à la réception tardive de factures. La demande de reports couvre également les reports du solde de crédits 2018 reportables sur 2019 pour 3,02 M€ en AE et 2,77 M€ en CP correspondant au report des crédits ouverts en LFR pour 2018 qui permettrait de limiter l’ouverture de crédits s’agissant des dépenses obligatoires en matière d’aide sociale.  Il a pour vocation à être alloué au BOP régional de la DRJSCS d’Ile de France liée à une sous budgétisation chronique de sa ligne.
 
@@ -1274,7 +1205,6 @@ Dans ce contexte de tension budgétaire observée sur une année pourtant largem
 Le programme 135 ne présente pas d’enjeu de soutenabilité de la dépense étant concerné par des annulations de crédits et non par des ouvertures en cours de gestion, et étant composé à plus de 81 % par des dépenses discrétionnaires. De plus, ce programme est constitué dans une très large mesure de crédits d’aides à la pierre qui sont majoritairement portés par les bailleurs sociaux, l’État ne représentant plus que 8 % des ressources du FNAP en 2018 (contre 23 % en 2017 et 50 % en 2016) et plus aucune en 2019 selon la LFI pour 2019.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 71 -->
 
 La caractéristique du programme est d’être marquée par d’importants niveaux de reports de fonds de concours en AE et CP, en augmentation, ainsi que par des niveaux de restes et de charges à payer élevés.
 
@@ -1287,7 +1217,6 @@ S’agissant des AE, la sous-consommation qui s’explique principalement par ce
 [^125]: 125 Les fonds de concours sont reportables d’une année sur l’autre.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t211 pages=72 -->
 - **Titre** : Tableau n° 15 : Évolution de la consommation des AE sur les fonds de concours des aides à la pierre en M€
@@ -1307,7 +1236,6 @@ En CP, chaque année, plus de 100 à 150 M€ sont reportés d’une année sur 
 Néanmoins, l’exercice de programmation des crédits d’aide à la pierre reste soumis à la règle de l’annualité budgétaire. Les moyens qui peuvent être consacrés aux nouvelles opérations (ouverture d’AE préalables sur le programme 135) sont dépendants du niveau des paiements prévisionnels sur des opérations déjà engagées et calibrant le niveau des ressources du FNAP. L’article R. 435-3 du CCH prévoit en effet que le montant annuel des nouvelles opérations et actions programmées en 126 Le paiement des opérations de PLAI adaptés ne se faisant qu'à la clôture comptable de l'opération, il est mécanique que le montant des CP soit faible à l’identique de celui des AE.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 73 -->
 
 régions par le FNAP ne peut être supérieur au montant total des versements effectués par le fonds au profit de l’État au cours de l’exercice. En application de cette règle de bonne gestion visant à stabiliser le montant des restes à payer du programme 135, toute diminution des versements en matière de crédits de paiement se traduit par une diminution équivalente du montant des nouvelles opérations qui peuvent être engagées sur le programme 135 pour l’année considérée.
 
@@ -1328,7 +1256,6 @@ régions par le FNAP ne peut être supérieur au montant total des versements ef
 Le montant de CP reportés doit être analysé au regard du montant des créances non honorées de l’État estimé à 142,6 M€ selon une enquête de la DHUP. Ce montant se décompose en 77,3 M€ dus aux délégataires et 65,3 M€ dus aux bailleurs sociaux pour les territoires hors délégation de compétence. Ces données doivent être prises avec précaution car déclaratives mais elles révèlent néanmoins l’existence de délais de paiement des créances envers les bailleurs sociaux. Ces délais peuvent s’expliquer en partie par un stock de créances constituées avant la création du FNAP, du fait du manque de CP pour les aides à la pierre. Ils sont également engendrés par un manque de disponibilité des services instructeurs pour clôturer les opérations, notamment en fin de gestion où la priorité est donnée à l’instruction des nouvelles opérations.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ##### 1.4.3.2 Des restes et charges à payer à fiabiliser
 
@@ -1341,7 +1268,6 @@ Concernant les 11,2 M€ de charges à payer en 2018, elles sont en baisse de pl
 [^127]: 127 Les restes à payer correspondent aux autorisations d’engagement consommées et non soldées par un paiement. 128 Les charges à payer correspondent à des dettes certaines inscrites au passif du bilan. Il s’agit des charges qui correspondent à des prestations effectuées en matière d’aides à la pierre (par exemple, réalisation de la tranche de travaux annuelles qui devrait donner lieu à versement de l’acompte prévu en CP, mais pour laquelle la facture n’a pas été encore enregistrée par le service prescripteur, l’attestation de service fait n’a pas encore été réalisée, la facture n’est pas encore parvenue, etc.). 129 Audit Partenarial portant sur le processus ordonnateur et comptable des subventions « aides à la pierre » du programme 135, action 1, hors délégation de compétences, CGEDD, décembre 2017. 130 Les charges à payer étaient estimées à 30,1 M€ à fin 2017 et 55,27 M€ à fin 2016.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 75 -->
 
 Concernant les 1,85 Md€ de restes à payer au 31 décembre 2018131 des crédits d’aides à la pierre, leur montant significatif a une cause structurelle. Il s’explique par l’échéancier de paiement en huit ans des opérations de constructions de logement locatif social. Ce montant reste toutefois sujet à caution. Il ne correspond pas exactement aux restes-à-payer qui devraient être dus en appliquant les clefs de paiements de la DHUP (le montant théorique serait alors de 1,71 Md€ à comparer au 1,85 Md€ de restes à payer CHORUS). Deux explications sont avancées, dont l’influence respective est difficile à déterminer :
 
@@ -1354,7 +1280,6 @@ De manière parallèle, la DHUP a conduit en 2017 une enquête visant à évalue
 [^131]: 131 Dont plus d’1 Md€ relève du BOP 135 porté la direction régionale et interdépartementale de l’hébergement et du logement (DRIHL) d’Ile-de-France. 132 Écart entre les restes-à-payer constatés et les restes-à-payer théoriques.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 La fiabilisation de la programmation pluriannuelle du FNAP et de l’échéancier pluriannuel de CP nécessaires dépend donc, pour partie, de la clarification des inscriptions budgétaires inscrites dans CHORUS, tant au titre des restes à payer que des charges à payer. Le ministère a initié ce chantier de fiabilisation des restes à payer, conduisant à réduire de 51,1 M€ le montant des engagements juridiques non mouvementés depuis plus de quatre ans au 31 décembre 2018. Il souligne par ailleurs que des consignes sur la clôture de ces engagements ainsi que sur l’enregistrement des charges à payer ont été intégrées au référentiel de contrôle interne comptable ministériel (RICM) en matière d’aides à la pierre. La Cour des comptes avait recommandé dans sa note d’analyse de l’exécution budgétaire 2017 qu’il soit procédé à l’annulation des autorisations d’engagement pour lesquelles l’absence ou la faiblesse des mouvements n’était pas justifiée. Elle recommande à la DHUP dans la présente note de poursuivre, en partenariat avec le CBCM et les CBR, l’établissement d’un diagnostic clair, partagé et national de l’état des lieux en matière de charges à payer et de restes à payer.
 
@@ -1367,7 +1292,6 @@ Au regard du poids que représente la DRIHL dans le montant des restes et charge
 Le pilotage plus maîtrisé de la gestion 2018 se traduit par des niveaux de report et des restes à payer relativement bas. Les reports de 2018 sur 2019 portent sur 1,7 M€ en CP et seulement 507 € en AE. Le montant des restes à payer au 31 décembre 2018 s’établit quant à lui à
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 77 -->
 
 5,5 M€ (4,36 M€ en 2017)133, dont 3,5 M€ sur des engagements de l’année et 2 M€ sur des engagements antérieurs.
 
@@ -1394,7 +1318,6 @@ Le point d’attention majeur du programme porte sur la dette accumulée dans le
 [^133]: 133 6,19 M€ en 2016 et 5,81 M€ en 2015.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Au regard de la nature des dépenses du programme, sa trajectoire budgétaire sera largement tributaire de l’évolution des priorités gouvernementales. Le programme a été revalorisé de près de 80 M€ en 2019 suite aux engagements présidentiels pris en faveur des quartiers prioritaires, dont 51 M€ supplémentaires pour les contrats de ville.
 
@@ -1409,7 +1332,6 @@ Le programme 112 étant, comme le programme 147, composé essentiellement de dé
 [^134]: 134 61,5 M€ versés en 2017 et 62,3 M€ en 2018.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 79 -->
 
 La nature des dépenses du programme, constituées pour une large part de projets contenant un décalage entre les engagements et les paiements, conduit mécaniquement à la constitution de restes à payer.
 
@@ -1430,7 +1352,6 @@ Or, sur la période considérée, le nombre de MSAP labellisées a dépassé l�
 [^135]: 135 La poste a de ce point de vue un statut particulier car elle héberge les MSAP dans ses locaux.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t211 pages=80 -->
 - **Titre** : Tableau n° 18 : Répartition des financements des MSAP entre l’État et le fonds inter-opérateur
@@ -1457,7 +1378,6 @@ L’élargissement du périmètre du PITE devrait se poursuivre avec la créatio
 [^136]: 136 L’année 2016 est celle de la création du FIO. Le financement du fonds n’est pas en année pleine. 137 2018 était la dernière année d’émission d’AE sur cette action. Les CP s’étaleront, quant à eux, jusqu’en 2020, date définitive de fin l’action au titre du PITE.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 81 -->
 
 La question du périmètre est d’autant plus sensible que les critères qui justifient l’intégration d’un projet dans le PITE ou son financement sur des programmes de droit commun manquent de clarté. Rien n’indique à ce stade qu’en raison de circonstances particulières d’autres actions ne soient pas amenées à intégrer le PITE au cours des prochains exercices.
 
@@ -1474,7 +1394,6 @@ Au vu de ces différents éléments, l’existence même du PITE pose question.
 138
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1489,7 +1408,6 @@ Le programme 109 ne souffre pour 2018 d’aucune prévision défaillante et les 
 Les dépenses de l’action 1 du programme 109 « aides personnelles » qui relèvent de dépenses de guichet, donc obligatoirement acquittées au profit des allocataires éligibles, représentent 99,87 % du programme. À ce titre, elles sont difficilement maitrisables en cours de gestion sauf à modifier les critères d’éligibilité ou à en modifier les paramètres de calcul.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 83 -->
 
 ## 2.2 Le programme 177 : la question de la spécialité budgétaire des programmes 177, 303139 et 104140 toujours d’actualité ainsi que celle de la régularité budgétaire
 
@@ -1504,7 +1422,6 @@ Les places de CAO ont été financées sur le programme 177 jusqu’au 1er janvi
 [^139]: 139 Immigration et asile. 140 Intégration et accès à la nationalité française. 141 Le dispositif d’hébergement généraliste peut être amené à prendre en charge des personnes issues de la demande d’asile aux trois étapes de la procédure: - à l’arrivée sur le territoire et dans l’attente de la prise en charge au titre du dispositif dédié, le délai d’accès au dispositif spécialisé pouvant être plus ou moins long selon les territoires ; - pendant l’instruction du dossier du fait des capacités insuffisantes de l’accueil spécialisé ; - à la sortie du dispositif, notamment en cas de rejet de la demande d’asile par l’OFPRA lorsque les personnes sont en situation de détresse au sens de l’article L. 345-2-2 du CASF.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Il n’y a pas eu de création de CAO en Ile-de-France mais le financement d’environ 10 000 places en CHUM et à l’hôtel sur le programme 177 afin de mettre à l’abri les migrants issus des campements illicites parisiens depuis 2015.
 
@@ -1521,7 +1438,6 @@ Dans ce contexte, en 2018, la ligne relative à l’accueil et l’hébergement 
 À cette ligne, il convient d’ajouter 4,6 M€ « hors base » pour les différentes opérations de mise à l’abri qui ont engendré la mobilisation de places d’hébergement temporaire (type gymnases) en mai, juin et août 2018.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 85 -->
 
 Le basculement sur les programmes 303 et 104 du financement des CHUM Île-de-France a été acté dans le cadre du PLF 2019 et le transfert de gestion prend effet au 1er janvier.
 
@@ -1538,7 +1454,6 @@ La Cour constate également qu’aucun document budgétaire transversal compte t
 [^142]: 142 Note du 22 mai 2018 DB/DGCS pilotage des BOP régionaux sur l’exercice 2018.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Aussi sans vouloir entériner une situation de transferts financiers croisées entre les programmes 177, 303 et 104 qui serait au fond contraire aux principes de spécialité budgétaire, la Cour réitère, en la reformulant, la recommandation de prendre toutes les mesures nécessaires pour allouer correctement les ressources à l’accueil et à l’hébergement des personnes en situation de vulnérabilité, dans le respect concomitant des principes de spécialité budgétaire et d’inconditionnalité de l’accueil. La Cour relève que les efforts entrepris en 2018 par les services ont permis de satisfaire à la recommandation émise en 2017 de mesurer l’effet report du programme 303 vers le programme 177.
 
@@ -1547,7 +1462,6 @@ Recommandation n° 3 (DGCS, DGEF, DB) : Mesurer les effets de reports financiers
 Le programme 177 connait également des enjeux de régularité avec un respect variable de l’article 8 de la LOLF qui met en place des « autorisations d’engagement » et des « crédits de paiement ». Selon les informations du CBCM, le programme 177 se caractérise encore par une absence d’engagement juridique en amont et « au fil de l’eau » de la dépense. Compte tenu des aléas de gestion et de la délégation tardive des crédits aux BOP régionaux, les DDCS(PP) feraient intervenir les opérateurs avant même d’engager juridiquement la dépense et de l’inscrire dans CHORUS. Des charges à payer « informelles » car non engagées et non certifiées seraient ainsi constituées dans les premiers mois de l’année, non comptabilisées dans CHORUS et justifieraient les besoins de crédits complémentaires apparaissant en cours de gestion. Dans sa note du compte-rendu de gestion du 31 août 2018, le CBCM du ministère des solidarités et de la santé note un fléchissement des engagements liés à l’hébergement d’urgence (62 % d’engagement contre 69,3 % en 2017 à date) mais également sur les CHRS lié à la mise à disposition tardive de la DRL (84 % d’engagement contre 87,3 % à date, inférieur de 20,6 M€). Plus globalement, le CBCM ne relève pas d’amélioration de la consommation des AE par les BOP régionaux malgré les demandes répétées de ses services, de la direction du budget de la Cour des comptes. Enfin la Cour relève des écarts importants entre les données des services et celles figurant dans CHORUS notamment sur la ligne « hébergement d’urgence et nuitées hôtelières ». Cette situation s’explique par les erreurs d’imputation de dépenses dans CHORUS non corrigées par les BOPR en fin de gestion malgré les relances des services centraux.  Il s’agit principalement de la DRIHL (2,8 M€ de dépenses sur le référentiel 017701011106 au lieu du
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 87 -->
 
 017701031206) dont la demande de réimputation a été présentée tardivement pour être prise en compte avant la clôture 2018.
 
@@ -1564,7 +1478,6 @@ S’agissant des dépenses fiscales (développées dans le 3.1. Les dépenses fi
 Les dépenses budgétaires, quant à elles, évoluent distinctement en fonction des dispositifs et des exercices selon l’évolution des priorités. Ainsi, l’aide aux maires bâtisseurs est un dispositif qui aura eu une existence courte, créé en 2015 et disparu en 2017, sans évaluation portée sur son efficience. Une mesure nouvelle a été créée en 2018 avec le versement de 110 M€ à l’ANAH au titre de la rénovation thermique des logements privés dans le cadre du Grand plan d’investissement, en vue de remplacer le fonds national d’aide à la rénovation thermique qui avait été créé, quant à lui, par la loi de finances rectificative pour 2010 dans le cadre du PIA et qui est en extinction. Enfin, il est à noter la création d’une nouvelle dépense au titre de la rénovation du bassin minier du Nord et du Pas de Calais apparue en cours de discussion parlementaire sur le PLF 2018.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 En complément de ces dépenses fiscales et budgétaires, quatre opérateurs sont rattachés au programme 135143 et plusieurs fonds sans personnalité juridique144. Il en résulte un enjeu fort de pilotage, dans un cadre de mise en œuvre de l’action publique par ailleurs fortement déconcentrée.
 
@@ -1575,7 +1488,6 @@ En second lieu, l’amélioration de la fluidité passe par l’existence de pro
 [^143]: 143 ANCOLS, CGLLS, ANAH, FNAP. 144 Tels que le FNAVDL, le FART ou encore le fonds d’urgence du logement (FUL). 145 Les crédits disponibles en 2018 représentent 462,1 M€ en AE de fonds de concours pour 306,8 M€ en AE de crédits État (« frais » et reportés) et 548,5 M€ en CP de fonds de concours pour 300 M€ de crédits État (« frais » et reportés). 146 En application de l’article 17 de la loi organique relative aux lois de finances du 1er août 2001, « l’emploi des fonds doit être conforme à l’intention de la partie versante. » Il en résulte en principe une absence de fongibilité entre les fonds de concours pour respecter le vote du conseil d’administration du FNAP, qui devrait être garantie par une délégation d’AE et de CP typés par fonds de concours dans CHORUS.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 #### Schéma n° 2 : Le financement des aides à la pierre
 
@@ -1588,7 +1500,6 @@ Le point de vigilance majeur du programme 147 demeure la prévision non maîtris
 La transformation du dispositif en ZFU-TE (territoires entrepreneurs) aurait dû conduire à une extinction progressive du stock d’entreprises présentes dans l’ancien dispositif, celles-ci ayant intérêt à basculer dans le droit commun porté par le CICE. Cette évolution devait permettre une réduction progressive du coût du remboursement à l’ACOSS de ces exonérations147. La décrue annoncée est beaucoup plus lente que prévue, alors que les perturbations liées aux écarts significatifs entre prévisions et exécution persistent, ainsi qu’en atteste l’exercice 2018.
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 91 -->
 
 Dans le cadre de la construction du budget 2018, le CGET a retenu comme hypothèse les estimations réalisées par l’ACOSS disponibles en juin 2017. Elles évaluaient à 21,5 M€ les crédits nécessaires pour l’exercice. Un montant équivalent à cette estimation a été inscrit en LFI, soit une augmentation de 1,9 M€ par rapport à la précédente programmation.
 
@@ -1613,7 +1524,6 @@ L’important décalage entre prévisions et exécution constitue non seulement 
 [^147]: 147 Ce dispositif, supprimé par la LFR 2014, continue de s’appliquer pour les entreprises qui en bénéficiaient au 31 décembre 2014. 148 Dont 2,2 M€ pris sur les crédits des dispositifs spécifiques de la politique de la ville et 2,5 M€ sur la ligne Stratégie-évaluation. 149 Données du 29 janvier 2019, compte tenu des revalorisations trimestrielles des montants à compenser.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Si l’augmentation de la dette se limite à 1 M€ en 2018 grâce aux redéploiements réalisés, l’analyse des quatre dernières années met en lumière une forte dynamique de progression. La dette se rapportant aux exonérations de cotisations sociales en ZFU a augmenté de près de 700 % en quatre exercices.
 
@@ -1634,7 +1544,6 @@ Aussi, en l’absence d’évolution positive sur ce point, il est proposé de m
 Enfin, la perspective de création de l’Agence nationale de cohésion des territoires (ANCT) occasionnera une évolution d’ampleur dans la programmation et la gestion des crédits des programmes 147 et 112, portés par le CGET. Les compétences du CGET auraient en effet vocation à être intégrées au sein de ce nouvel établissement public. Se posera notamment la question des modalités de financement de l’ANRU, autre opérateur de l’État.
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 93 -->
 
 Le nécessaire changement d’outil comptable sera également un point sensible. Les établissements publics n’étant pas repris dans CHORUS, il sera nécessaire de construire un outil métier ad hoc. Il convient à cet égard de rappeler que la reprise dans CHORUS des données comptables de l’ACSé, suite à la dissolution de l’agence et la reprise de ses missions par le CGET, avait été un chantier complexe à mener.
 
@@ -1657,7 +1566,6 @@ Après l’année 2017 où les RAP avaient connu une forte augmentation, l’ann
 Deux dispositifs représentent à eux seuls 65 % des RAP. Il s’agit en premier lieu des CPER qui à eux seuls recouvrent 185 M€ de RAP en 2018 et sont en outre en progression de près de 20 M€ depuis 2017. Les contrats de ruralité arrivent en second avec un poids qui reste significatif en 2018 (95 M€ de RAP) mais en baisse non négligeable par rapport à 2017 (- 42 M€).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 #### Tableau n° 21 : Évolution des restes à payer du programme 112
 
@@ -1672,7 +1580,6 @@ Le sujet nécessite d’autant plus de vigilance que le constat était le même 
 [^150]: 150 Dont 1 073 360 € en AE et 1 316 793 € en CP avait été reportés au titre des fonds de concours assistance technique et du fonds inter-opérateur pour les MSAP.
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 95 -->
 
 Même si le programme n’engage plus de nouveaux AE sur ce dispositif, le niveau des engagements opérés en 2017 (145 M€ pour les contrats de ruralité et 19 M€ pour les pactes État métropole) nécessite un suivi particulier.
 
@@ -1704,7 +1611,6 @@ Le volume important des restes à payer s’explique en grande partie par la nat
 Depuis 2017 plusieurs mesures ont été lancées dans la gestion du programme afin de diminuer les RAP. Des revues de projet ont été mises en place s’agissant en particulier du PEI Corse. Dans son avis sur la programmation initiale du PITE 2017 le CBCM, avait en effet appelé à une évaluation détaillée des RAP pluriannuels, en particulier sur les axes « eau potable » et « enseignement secondaire » du PEI Corse. Dans son avis sur la programmation 2018, le CBCM confirme la vigilance qu’il convient de maintenir sur cette question.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Les revues de projet spécifiques mises en place sur le PEI Corse ont permis de réduire les restes à payer en fin d’exercice. Le montant des RAP se rapportant à l’exercice 2018 imputables sur 2019 (31,63 M€151) est en baisse par rapport au précédent exercice (50,72 M€ en 2017).
 
@@ -1721,7 +1627,6 @@ Le retard de rattachement du fonds de concours en 2017 était lié au renouvelle
 [^151]: 151 Fonds de concours et financement du plan de lutte contre la prolifération des algues inclus.
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 97 -->
 
 Interrogé sur la mise en œuvre de la recommandation, le responsable de programme indique, qu’en dehors du contexte propre de 2017, il demeure compliqué d’avancer beaucoup plus tôt dans l’année le rattachement du fonds de concours. Il précise à cet égard que « Le rattachement des crédits AFITF intervient après validation de la convention annuelle par le conseil d’administration de l’AFITF. Les CP sont appelés en fonction de l’état d’avancement des travaux engagés et, selon les disponibilités de l’AFITF, généralement au cours du 2ème semestre de l’année ».
 
@@ -1734,7 +1639,6 @@ Toutefois, au regard de l’amélioration du calendrier de rattachement du fonds
 [^152]: 152 « Travailler avec l’ATFIF à un rattachement plus précoce dans l’année des crédits du fonds de concours venant financer l’action 04 du programme. »
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 # 3 AUTRES ELEMENTS EN VUE DE L’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -1743,7 +1647,6 @@ Toutefois, au regard de l’amélioration du calendrier de rattachement du fonds
 #### Graphique n° 8 : Dépenses budgétaires et fiscales par programme (en M €)
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 99 -->
 
 ## 3.1 Les dépenses fiscales
 
@@ -1756,7 +1659,6 @@ Le coût des 52 dépenses fiscales155 à titre principal relevant anciennement d
 [^153]: 153 Trois dépenses fiscales ont été supprimées du champ de la amission en 2018 : la dépense fiscale en°120203 relative à l’exonération des allocations, indemnités et prestations d’assistance et d’assurance pour être rattaché à la mission Solidarité, insertion et égalité des chances » ; la dépense fiscale n°°110243 relative à la réduction d’impôt sur le revenu au titre des investissements dans les résidences hôtelières à vocation social ; la dépense fiscale n°520124 relative à l’exonération temporaire de droits de mutation à titre gratuit, sous conditions. 154 Renvoi au renvoi de bas de page 155 qui formule une précision méthodologique importante sur les comparaisons annuelles de montants globaux de dépenses fiscales. 155 Programmes 109, 135 et 177.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Un réajustement à la hausse des dépenses fiscales pour 2018 a été opéré. Alors que le PAP 2018 estimait le coût des 52 dépenses fiscales à titre principal à 13,29 Md€, cette estimation a été portée à 13,587 Md€ au PAP 2019 soit une augmentation de 297 M€ correspondant à une évolution de 2,2 % des dépenses fiscales liées aux programmes 109, 135 et 177.
 
@@ -1769,7 +1671,6 @@ Les dépenses fiscales liées à la politique de la ville sont évaluées à 454
 [^156]: 156 Exonération plafonnée à 50 000 € du bénéfice réalisé par les entreprises qui exercent une activité dans une zone franche urbaine de troisième génération ou qui créent une activité dans une zone franche urbaine-territoire entrepreneur entre le 1er janvier 2006 et le 31 décembre 2020. 157 Taux de 5,5 % pour certaines opérations relatives à l’accession sociale à la propriété à usage de résidence principale : livraisons de logements dans le cadre de la location-accession, livraisons d’immeubles et travaux réalisés en application d’un contrat unique de construction de logement dans certains quartiers ciblés par la politique de la ville ou à leur proximité, certaines opérations destinées à la conclusion d’un bail réel solidaire et apports aux sociétés civiles immobilières d’accession progressive à la propriété.
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 101 -->
 
 Les dépenses fiscales liées à l’aménagement du territoire représentent 471 M€ en 2018 contre 464 M€ en 2017 et 478 M€ en 2019 soit une progression annuelle très stable de 1,5 % Les dépenses fiscales du programme sont portées par cinq dépenses dont le montant total représente 94 % de l’ensemble.
 
@@ -1792,7 +1693,6 @@ Les dépenses fiscales en faveur de la Corse (mesures n°730306, 210305 et 52011
 [^158]: 158 Abattement en faveur des immeubles en ZUS (jusqu'en 2015) puis situés dans les quartiers prioritaires de la ville (à compter de 2016).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ### 3.1.2 La dynamique des dépenses fiscales
 
@@ -1803,7 +1703,6 @@ Les dépenses à titre principal liées au programme 135 sont en augmentation co
 [^159]: 159 Fin du fait générateur en 2021 suite à prolongation de quatre ans en 2017 au titre de la LFI 2018 et fin d’incidence budgétaire en 2033. 160 D’après la direction de la législation fiscale, le coût de la prolongation de ce dispositif pour les années 2018 à 2021 est estimé à 59 M€, à 159 M€ en 2020, à 360 M€ en 2021 et à 566 M€ en 2022.Par ailleurs le coût du montant transitoire du dispositif aux zones B2 et C est évalué à 2 M€ en 2019, 4M€ en 2020, 7M€ en 2021 et 7 M€ en 2022. Le coût brut de la prorogation de quatre ans du dispositif est estimé à 7,4 Md€ entre 2019 et 2035 ramené à un coût final de 6,9 Md€. 161 Fin du fait générateur en 2021 et fin d’incidence budgétaire en 2026. 162 Article 39 au PLF 2 018 sur la prorogation et le recentrage de la réduction d’impôt sur le revenu en faveur de l’investissement locatif intermédiaire.
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 103 -->
 
 À noter également que près de 8 dépenses fiscales sur 48 font l’objet d’un montant non communiqué alors même qu’elles étaient estimées en 2017163. Cela concerne plus particulièrement les déductions des dépenses de réparation et d’amélioration164 déclarées à 1,845 Md€ en 2017 et non communiquées en 2018, le dispositif Besson dans l’ancien165 déclaré à 48 M€ en 2017 et non communiqué en 2018 et le taux de TVA de 5,5 % applicables aux terrains à bâtir achetés par des organismes HLM166déclaré à 150 M€ et non communiqué en 2018.
 
@@ -1816,7 +1715,6 @@ S’agissant enfin des rapports qui devaient être remis à titre évaluatif, le
 [^163]: 163 Précision méthodologique figurant dans le Tome II Voies et moyens […] « Le coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme. »[…]. 164 Dépense fiscale n°130201. 165 Dépense fiscale n°130203. 166 Dépense fiscale n°730204. 167 CITE.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 La dynamique des dépenses fiscales liées à la politique de la ville se traduit particulièrement entre 2018 et 2019 avec une augmentation du montant de dépenses évaluées de l’ordre de 6,2 %. Cela fait suite à la création de quatre nouveaux dispositifs168 dont les effets budgétaires s’initient en  2019.
 
@@ -1831,7 +1729,6 @@ Ainsi, cinq dépenses fiscales ont été créées dans le cadre de la loi de fin
 168Mesure n°230608 : Exonération d'impôt sur les bénéfices dans les bassins urbains à dynamiser pour les entreprises créées entre le 1er janvier 2018 et le 31 décembre 2020. Mesure n° 90111 : Exonération en faveur des établissements créés entre le 1er janvier 2018 et le 31 décembre 2020 dans un bassin urbain à dynamiser (BUD) ; Mesure n° 50111 : Exonération des immeubles situés dans un bassin urbain à dynamiser (BUD) et rattachés à un établissement implanté dans un BUD pouvant bénéficier de l'exonération de cotisation foncière des entreprises. Mesure n° 40111 : Exonération en faveur des établissements créés entre le 1er janvier 2018 et le 31 décembre 2020 dans un bassin urbain à dynamiser pouvant bénéficier de l'exonération de CFE foncière des entreprises (CFE). Son montant est non chiffrable en 2019 ; - la dépense fiscale n° 050111 rattachée au programme 147 relative à l’exonération des immeubles situés dans un bassin urbain à dynamiser (BUD) et rattachés à un établissement implanté dans un BUD pouvant bénéficier de l’exonération de cotisation foncière des entreprises (CFE). Son montant est non chiffrable en 2019 ; - la dépense fiscale n° 090111rattachée au programme 147 relative à l’exonération de cotisation foncière des entreprises (CFE) en faveur des établissements créés entre le 1er janvier 2018 et le 31 décembre 2020 dans un bassin urbain à dynamiser (BUD). Son montant est estimé à 2 M€ en 2019 ; - la dépense fiscale n° 230608 rattachée au programme 147 relative à l’exonération d’impôt sur les bénéfices dans les bassins urbains à dynamiser pour les entreprises créées entre le 1er janvier 2018 et le 31 décembre 2020. Son montant est estimé à 7 M€ en 2019.
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 105 -->
 
 L’article 12 de la LFI pour 2018 porte le taux de TVA applicable au logement social et aux logements-foyers (sauf ceux accueillant des personnes âgées ou handicapées) à 10 % à compter du 1er janvier 2018, ce qui entraîne une diminution de la mesure n° 730210. Le gain lié à cette mesure a été évalué à 870 M€ en 2018, 1,05Md€en 2019 et 690 M€ à compter de 2020.
 
@@ -1840,7 +1737,6 @@ L’article 12 de la LFI pour 2018 porte le taux de TVA applicable au logement s
 L’éco-prêt à taux zéro, codifié à l’article 244 quater U du code général des impôts, est institué au profit des établissements de crédit et des sociétés de financement qui sont autorisés, par convention, à distribuer des avances remboursables sans intérêt pour financer les travaux d’amélioration de la performance énergétique globale de logements utilisés ou destinés à être utilisés comme résidence principale. Ce prêt est plafonné à 30 000 € maximum par logement. Le dispositif s’applique aux avances remboursables pour lesquelles une offre de prêt est émise par l’établissement de crédit ou la société de financement à compter du 1er avril 2009 et jusqu’au 31 décembre 2021. Ainsi, l’éco-PTZ s’adresse à tout propriétaire d’un logement achevé avant le 1er janvier 1990, occupant ou bailleur, sans condition de ressources, effectuant des travaux d’amélioration de la performance énergétique des logements anciens occupés au titre de l’habitat principal.  La mesure pour 2019 vise à proroger le dispositif en le simplifiant pour  permettre le financement d’une action en supprimant la condition de « bouquet » (article 244 quater U du CGI), ce qui, d’une part, facilite le financement du reste à charge, en particulier des ménages modestes et très modestes qui n’ont pas la possibilité d’engager plusieurs travaux en même temps, et d’autre part, favorise l’installation d’équipements avec énergie renouvelable qui sont plus coûteux que les équipements utilisant de l’énergie fossile. Elle vise également à aligner la condition d’ancienneté des logements de l’éco-PTZ (achevés avant 1990) sur celle du CITE169 (logements achevés depuis plus de 2 ans).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Le montant de la dépense générationnelle est de 60 M€ de 2019 à 2023.
 
@@ -1859,7 +1755,6 @@ L’annexe au PLF 2019 « Rapport évaluant l’efficacité des dépenses fiscal
 [^169]: 169 Crédit d’impôt pour la transition énergétique. 170 Loi n°2018-1021 dite « évolution du logement et aménagement numérique » du 23 novembre 2018.
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 107 -->
 
 S’agissant des dépenses liées à l’amélioration de l’habitat, elles sont portées par les mesures suivantes au premier rang desquelles la mesure n°730 213 relative au taux de TVA à 1 0% pour les travaux d’amélioration, de transformation, d’aménagement, d’entretien. La hausse entre 2017 et 2019 (3 000 M€, 3 090 M€ et 3 200 M€) et la progression de la dépense fiscale sont expliquées par la direction de la législation fiscale et les services par la hausse du montant des travaux.
 
@@ -1872,7 +1767,6 @@ S’agissant des dépenses liées au développement de l’offre de logements, l
 Cette mesure dont les coûts sont en forte croissance entre 2017 et 2019 période de montée en charge de ces dispositifs (351 M€, 554 M€ et 767 M€) doit faire l’objet d’un rapport d’évaluation avant le 1er septembre 2019. Un rapport d’information sur l’application des mesures fiscales et notamment du dispositif Pinel a été déposé à l’Assemblée nationale le 18 juillet 2018. Ce dernier conclut à un étonnement des parlementaires sur l’absence d’évaluation d’un tel dispositif avant toute proposition de modification.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 La mesure n°210 313 relative au crédit d’impôt au titre d’une avance remboursable ne portant pas intérêt (prêt à taux 0 %) et prêt à taux zéro + voit ses coûts croitre entre 2017 et 2019 (746 M€, 899 M€ et 1 096 M€). La loi de finances pour 2018171 a prorogé le dispositif pour quatre années soit jusqu’au 31 décembre 2021.Le coût annuel croissant en 2018 et 2019 s’explique par l’élargissement du PTZ et par les coûts générationnels.
 
@@ -1889,7 +1783,6 @@ Deux dépenses fiscales devaient faire l’objet en 2018 d’une évaluation pr�
 [^171]: 171 Article 83. 172 La location meublée relève de la catégorie des bénéfices industriels et commerciaux à l’impôt sur le revenu .Pour les bailleurs, il est donc possible soit d’amortir le bien en régime réel soit de bénéficier d’un taux d’abattement de 50% dans le cadre du régime micro-BIC. 173 Conduite dans le cadre de la revue des dépenses « aides à la rénovation énergétique ».
 
 <!-- p. 109 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 109 -->
 
 #### renforcé » PTZ+ en évaluation préalable de l’article sur la prorogation pour trois ans et sur les ajustements du crédit d’impôt « éco-prêt à taux zéro » (éco-PTZ).
 
@@ -1908,7 +1801,6 @@ Quatre des cinq opérateurs de la mission Cohésion des territoires sont rattach
 En 2018, les cinq opérateurs de la mission ont été au cœur des priorités gouvernementales, concernés soit par la réforme du logement locatif social (ANCOLS, CGLLS), soit par la fixation d’objectifs ambitieux (FNAP, ANRU, ANAH), sans pour autant avoir défini de contrat d’objectifs et de performance avec leurs tutelles (à l’exception de l’ANCOLS).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ### 3.2.1 L’Agence nationale de contrôle du logement social (ANCOLS) : un nouveau contrat d’objectifs et de performance en 2018
 
@@ -1917,7 +1809,6 @@ En 2018, les cinq opérateurs de la mission ont été au cœur des priorités go
 Le contrat d’objectifs et de performance (COP) 2017-2020 de l’ANCOLS, signé le 6 août 2018, fixe des objectifs pour l’amélioration des actions menées, vers la mise en place d’outils de contrôle, d’évaluation et d’étude plus adaptés à l’évolution du secteur du logement social.
 
 <!-- p. 111 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 111 -->
 
 ### 3.2.2 La Caisse de garantie du logement locatif social (CGLLS) : une forte hausse des dépenses, des recettes assises sur des cotisations aux bases taxables qui se contractent
 
@@ -1930,7 +1821,6 @@ Parallèlement à cette évolution, la CGLLS s’est vu confier un rôle d’acc
 [^174]: 174 Rapport de la Cour des comptes à la Commission des finances du Sénat, La Caisse de garantie du logement locatif social (exercices 2012-2017), mars 2019. 175 En 2017, le total des produits s’élevait à 421,5 M€, les recettes étant composées à 86,3 % des cotisations versées par les bailleurs sociaux (363,8 M€). 176 Article R.452-25 du CCH. 177 Le financement des actions relatives à la politique du logement représente ainsi 321,5 M€ en 2017. 178 Article 224 de la loi de finances pour 2019.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 En second lieu, la CGLLS a mis en place une modulation du taux de sa cotisation principale destinée à lisser l’impact de la réduction du loyer de solidarité. Les bailleurs sociaux se sont ainsi vus appliquer une majoration ou une réduction de leur taux de cotisation en fonction de leur exposition à la RLS.
 
@@ -1943,7 +1833,6 @@ Afin de faire face à ses missions et au regard de la taille modeste des effecti
 [^179]: 179 Le budget initial 2019 de la CGLLS a finalement inscrit 50 M€ de fonds de péréquation. 180 Le budget initial 2018 prévoyait un produit des deux cotisations de l’ordre de 476 M€, auquel avaient été ajoutés, au moment du budget rectificatif n°1, 100 M€, représentant une hausse non négligeable de plus de 20 %. 181 La RLS entraine une diminution des loyers perçus par les bailleurs et de leur autofinancement net, assiettes des cotisations de la CGLLS. 182 Avec la contraction des assiettes des cotisations principale et additionnelle, la CGLLS va désormais uniquement pouvoir jouer sur l’effet taux pour faire face à son important niveau de dépenses. 183 Les estimations faites à ce jour, selon la CGLLS, sont comprises entre 10 et 40 M€ de produit pour 2018. Il est à noter que l’article 26 de la loi de finances pour 2019 a reporté au 1er janvier 2020, l’entrée en vigueur de cette taxe.
 
 <!-- p. 113 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 113 -->
 
 ### 3.2.3 Le Fonds national des aides à la pierre (FNAP) : un établissement public récent s’orientant vers une gestion apaisée, mais complexe
 
@@ -1954,7 +1843,6 @@ Si l’État reste présent dans la gouvernance du FNAP, notamment au sein de so
 [^184]: 184 Fonds National de développement de l’Offre de Logements Locatifs Très Sociaux. 185 Mise à disposition en application de l’article R. 435-8 du CCH. 186 Le décret n° 2016-901 du 1er juillet 2016 dispose que le conseil d’administration comprend : cinq représentants de l’État, cinq représentants d’organismes intervenant dans le domaine du logement social, cinq représentants du Parlement, des collectivités territoriales et de leurs groupements.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 #### Tableau n° 24 : Le financement des aides à la pierre de 2016 à 2019
 
@@ -1983,7 +1871,6 @@ L’ANRU est un établissement public industriel et commercial placé sous la tu
 -le programme national de rénovation urbaine (PNRU) prévu par la loi du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine ; - le nouveau programme national de renouvellement urbain (NPNRU) issu de la loi du 21 février 2014 de programmation pour la ville et la cohésion urbaine et dont la réalisation se poursuit jusqu’en 2032 ;
 
 <!-- p. 115 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 115 -->
 
 -le programme national de requalification des quartiers anciens dégradés (PNRQAD) ; - la gestion financière du programme européen URBACT13 transféré suite à la dissolution de l’ACSé ; - le programme de rénovation des collèges dégradés ; - des PIA (cf. point 3.4 Les programmes d’investissement d’avenir).
 
@@ -1998,7 +1885,6 @@ Les travaux préparatoires du comité de suivi financier, et notamment ceux du 3
 [^187]: 187 Les dotations aux provisions correspondant au différentiel entre AE et CP de l’année.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 S’agissant des effectifs de l’établissement pour 2018, le budget initial prévoyait un schéma d’emploi de 113,82 ETPT dont 94 sous plafond et 19,82 hors plafond. Un budget rectificatif du 28 mars 2018 a été voté pour permettre à l’ANRU de disposer sur la rénovation urbaine de six mis à disposition (MAD) et d’externalisation supplémentaire pour gérer concomitamment le NPNRU et le PNRU, et pour mieux piloter les programmes. Ce budget a également permis de valider 2 ETPT hors plafond supplémentaires pour 2018 placés sur le PIA.
 
@@ -2011,7 +1897,6 @@ S’agissant du pilotage de l’opérateur, aucun contrat d’objectif et de per
 [^188]: 188 L'article 90 de la loi ELAN a modifié le cadre de gestion de l'ANRU en prévoyant la suppression du plafond d'emploi législatif, du contrôle budgétaire qui est remplacé par un contrôle économique et financier, de la comptabilité publique qui est remplacée par les règles applicables aux entreprises industrielles et commerciales en matière de gestion financière et comptable. 189 L'article 89 de la loi ELAN a modifié la composition du conseil d'administration de l'ANRU en prévoyant une nouvelle répartition des voix au sein de trois collèges. Il prévoit également la désignation d'un commissaire du gouvernement. La mise en œuvre de cette mesure nécessite une modification du décret statutaire de l'ANRU afin de préciser la nouvelle composition du conseil d'administration ainsi que les missions du commissaire du gouvernement.
 
 <!-- p. 117 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 117 -->
 
 S’agissant des projets, le PNRU190 disposait d’un budget en CP de 500 M€ au mois d’octobre 2018. 259 M€ des CP ont été exécutés, soit 52 % des paiements et des demandes de paiement étaient en cours pour 201 M€. Le conseil d’administration de l’ANRU demeurait vigilant sur le taux d’exécution en CP du PNRU et l’estimait à 450 M€ en fin d’année 2018, soit 90 % du budget initial.
 
@@ -2026,7 +1911,6 @@ Le plafond d’emplois de l’ANAH selon la loi de finances initiale pour 2018 �
 [^190]: 190 399 projets qui se rapportent à 593 zones urbaines sensibles (ZUS) ou zones assimilées pour un montant d’investissement de 45Md€ et un montant de subventions de 12 Md€. 191 216 quartiers d’intérêt national (QIN) et environ 264 quartiers d’intérêt général (QIR). Le NPNRU est financé pour 10Md€ par 6,6 Md€ par équivalent-subvention par Action logement (convention avec l’État et l’UESL du 18 janvier 2018 et convention d’application État-Action logement et ANRU du 11 juillet 2018), 2,4 Md€ par la CGLLS et 1 Md par l’État (LFI pour 2018).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Concernant ses recettes présentées dans le tableau ci-dessous, l’ANAH ne dispose que d’une seule taxe affectée, en l’espèce une fraction sur la taxe sur les logements vacants.
 
@@ -2054,7 +1938,6 @@ Plusieurs ressources de l’ANAH ont évolué en 2018 :
 [^192]: 192 L’article 83 de la loi de finances pour 2019 a modifié l'article 46 de la loi de finances pour 2012 qui fixait le plafond à 550 M€ pour le fixer, à compter de 2019, à 420 M€.
 
 <!-- p. 119 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 119 -->
 
 -une contribution de l’État de 110 M€ via le Grand Plan d’Investissement : l’État s’est engagé à verser 110 M€/an entre 2018 et 2022 ; - le reversement de subventions et divers : habituellement estimées à 3,75 M€, les recettes liées à cette ligne sont estimées à 33,75 M€ en raison de la mobilisation par l’ANAH du reliquat des crédits non engagés au 31 décembre 2017 par le FART, à hauteur de 30 M€, afin de financer la continuité du programme « Habiter Mieux ». Le versement n’a pas été effectué à ce jour.
 
@@ -2073,7 +1956,6 @@ L’article L. 351-6 du code de la construction et de l’habitation prévoit qu
 [^193]: 193 Le niveau de trésorerie de l’ANAH au 31 décembre 2017 était de 320M€. Le niveau de trésorerie prévu dans le budget rectificatif n°1 au titre de l’année 2018 voté au conseil d’administration du 28 novembre 2018 est de 462 M€. Le niveau de trésorerie au 31 décembre 2017 était de 320M€.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Il est précisé que conformément à l’article L. 351-7 du CCH, les recettes du FNAL seront constituées en 2018 (comptes encore non disponibles) notamment par :
 
@@ -2092,7 +1974,6 @@ Le produit des cotisations employeurs n’est pas plafonné, le FNAL pouvant êt
 Dans le cadre du Programme d’investissements d’avenir (PIA), le Gouvernement avait décidé de réserver des crédits au Fonds d’aide à la rénovation thermique des logements privés (FART) et signé une convention avec l’ANAH le 14 juillet 2010 pour lui confier la gestion de ce fonds. Le FART était uniquement alimenté par des crédits issus du PIA. La période d’investissement du FART, adossé aux crédits du PIA, est 194 Comme le prévoit expressément le deuxième alinéa de l’article L. 834-1 du code de la sécurité sociale.
 
 <!-- p. 121 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 121 -->
 
 arrivée à échéance le 31 décembre 2017. Par conséquent, aucun nouvel engagement n’a été effectué en 2018. Entre 2010 et le 31 décembre 2017, le FART a engagé 629,7 M€195. Au 31 décembre 2017, les restes à payer s’élevaient à 158,6 M€ et une trésorerie disponible de 215,8 M€.
 
@@ -2111,7 +1992,6 @@ Le FNAVDL est un fonds sans personnalité morale géré par la CGLLS pour le com
 [^195]: 195 Des dégagements ont été effectués en 2018 sur les dossiers FART à hauteur de 11 M€, qui ont ramené le total des engagements du FART à 618,7 M€.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 L’ordonnateur principal des dépenses est le ministre chargé du logement. Le comité de gestion arrête chaque année le montant des dépenses autorisées à l’engagement, limitées à la trésorerie non gagée pour prévenir le risque de rupture des paiements, et décline ces autorisations au niveau régional, charge aux services régionaux de l’État d’en assurer la répartition au niveau départemental. Les préfets de département, en tant qu’ordonnateurs secondaires, signent les conventions avec les opérateurs et certifient le service fait.
 
@@ -2168,7 +2048,6 @@ CGLLS assure le secrétariat.
 Sources : Cour des comptes
 
 <!-- p. 123 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 123 -->
 
 La déconnection de la gestion financière et de la gestion opérationnelle de la dépense ne permet pas une gestion optimale du fonds196. Par ailleurs, malgré la création du FNAVDL en 2011, le programme 177 a conservé une ligne budgétaire 0177-12-16 intitulée « Accompagnement vers et dans le logement » toujours dotée en 2018 et exécutée au 31 décembre 2018 à hauteur de 2,71 M€ d’AE et 2,76 M€ de CP. Il conviendrait de regrouper les financements sous le pilotage du responsable de ce programme197, et de confier à la chaîne territoriale de l’État, l’exécution de ces dépenses. La Cour recommande donc de réintégrer au budget de l’État le fonds d’accompagnement vers et dans le logement.
 
@@ -2183,7 +2062,6 @@ La Société de gestion des financements et de la garantie à l’accession soci
 [^196]: 196 Cette déconnexion impose en effet à la CGLLS des échanges fréquents avec les associations et directions départementales de la cohésion sociale (DDCS) qui ne font pas partie des interlocuteurs connus et habituels de la CGLLS. Par ailleurs, la procédure de gestion du fonds peut être source d’erreur et ne permet pas d’assurer un suivi totalement fiable des AE et des CP. Les DDCS envoient en effet par courriel les conventions et informations afférentes sur une boîte générique dédiée de la CGLLS. Le suivi des conventions s’effectue à l’aide d’un tableau Excel, suivi complexifié par le doublement en quatre ans du nombre de conventions, qui est passé de 423 en 2014 à 917 en 2017. 197 À savoir la direction générale de la cohésion sociale, comme le recommande le rapport de la Cour des comptes à la Commission des finances du Sénat, La Caisse de garantie du logement locatif social (2012-2017), mars 2019. 198 Référé du Premier Président de la Cour des comptes au Premier ministre, en date du 31 octobre 2018.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ### 3.3.6 Le Fonds d’urgence en faveur du logement (FUL) : une lourdeur de gestion
 
@@ -2196,7 +2074,6 @@ Ce fonds se caractérise par une lourdeur de gestion. Tout mouvement de crédits
 Un programme d’investissement d’avenir est rattaché à la mission Cohésion des territoires, le programme « Habiter mieux » porté par l’ANAH. Ce programme mis en place dans le cadre de l’action Rénovation thermique des logements, doté au titre du PIA de 687 M€ de subventions, vise les propriétaires occupants modestes et très modestes en situation de forte précarité énergétique notamment en milieu rural. Il s'agit de leur permettre, grâce à la prime ASE (aide à la solidarité écologique) versée par le FART, d'engager des travaux d'économie d'énergie permettant un gain énergétique d'au moins 25 %. La prime ASE qui était jusqu'au 31 décembre 2017 une prime d'État financée par le PIA via le FART est devenue une prime de l'ANAH intégrée dans son régime d'aides. La fin des crédits alloués au FART a été compensée par la contribution du Grand Plan d’Investissement (GPI) versée par l’État à hauteur de 110 M€/an entre 2018 et 2022. La contribution du GPI à l’ANAH est effectuée au titre de son initiative n°1 du 1er axe « Accélérer la transition écologique – Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social ».
 
 <!-- p. 125 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 125 -->
 
 ## 3.5 L’évolution de la dépense totale (budgétaire, fiscale, extrabudgétaire) sur moyenne période
 
@@ -2211,7 +2088,6 @@ Le programme 337 fait l’objet d’un transfert définitif et d’une intégrat
 [^199]: 199 Programme 109 : 10,9 Md€ en AE en 2015 ; 15,438 Md€ en AE en 2016. 200 Programme 177 : 1,385 Md€ en AE en 2015, 1,5 Md€ en AE en 2016. 201 Programme 147 : 450 M€ en CP en 2015 ; les programmes 112 et 162 étaient respectivement dotés de 263 M€ et 33 M€ en CP.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 #### Graphique n° 9 : Dépense budgétaire, extrabudgétaire et fiscale 2013-2019 (Md €) pour la mission « Egalite des territoires, ville et logement » puis « Égalité des territoires et logement » (2013-2017), pour la mission « Politique des territoires » et pour la mission « Cohésion des territoires » (2018-2019)
 
@@ -2255,7 +2131,6 @@ dépenses budgétaires dépenses fiscales
 Sources : Cour des comptes. La mission « Politique des territoires » hors politique de la ville comprend les programmes 112 et 162. La mission « Politique des territoires » comprend les programmes 112, 147 et 162.
 
 <!-- p. 127 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 127 -->
 
 <!-- tableau id=p127-t175 pages=127 -->
 |  |  |
@@ -2276,7 +2151,6 @@ Le volet performance du programme 109 s’est recentré ces dernières années s
 Cet indicateur unique et nouvellement complété en 2018 de la déclinaison par la composition familiale est le même que celui retenu dans le programme de qualité et d’efficience (PQE) du PLFSS y compris toute les compositions familiales puisque désormais le programme 109 finance au travers du FNAL la totalité des situations familiales notamment à travers 202Sont exclus du champ du calcul : les étudiants percevant une prestation de logement, les allocataires ou conjoints âgés de plus de 65 ans, les bénéficiaires d’AAH en maison d’accueil spécialisée, les allocataires hospitalisé ou incarcérés, les foyers-logement, CROUS, maison de retraite et centres de long séjour qui présentent des caractéristiques particulières.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 les ALF. Le barème des aides au logement contient de nombreux paramètres qui dépendent de la composition familiale ; il est donc d’autant plus pertinent de suivre cet indicateur à travers ce prisme afin de disposer d’un éclairage affiné pour le pilotage du programme 109.
 
@@ -2287,7 +2161,6 @@ Il convient de noter que cet indicateur sera modifié en 2019 puis 2020 pour pre
 Comme relevé dans la NEB pour l’année 2017, l’indicateur ne permet pas de mettre en regard le taux d’effort consenti par les ménages locataires ou accédants avant versement des aides personnelles et après, ce qui aurait pour effet de mesurer l’effet solvabilisateur de ces aides, leur efficacité et leur efficience. Pour évaluer au mieux l’efficacité de ces aides, il serait sûrement utile que le taux d’effort médian constaté pour les différents types d’allocataires puisse être rapporté au taux d’effort médian constaté par les non-allocataires.
 
 <!-- p. 129 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 129 -->
 
 <!-- tableau id=p129-t205 pages=129 -->
 - **Titre** : Tableau n°27 : Indicateur pour 2018 du programme 109 par composition familiale
@@ -2318,7 +2191,6 @@ De plus, depuis 2012, l’ANIL a en charge l’évaluation de la performance de 
 [^203]: 203 Cette donnée a été ajoutée dans le PAP 2019.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Les crédits de l’action 03 contribuent au financement de la garantie des risques locatifs (GRL) pour les contrats encore en cours. Le dispositif est en extinction, les dépenses associées décroissent fortement jusqu’en 2020. Il n’apparaît donc pas nécessaire d’avoir un indicateur de performance sur cette action.
 
@@ -2335,7 +2207,6 @@ L’enquête nationale des coûts du secteur accueil, hébergement insertion) di
 [^204]: 204 Article 128 de la loi de finances du 30 décembre 2017 pour 2018 posant le principe de l’obligation pour les établissements autorisés et déclarés de renseigner l’enquête ENA-AHI, le non-respect de cette obligation emportant des conséquences financières pour les opérateurs traduite dans l’article L.3322-8- du code de l’action sociale et des familles. Le non-respect de cette obligation peut entrainer en fonction des situations, le non versement de la subvention pour les établissements déclarés et la tarification de l’offre pour les établissements autorisés. 205 GHAM.
 
 <!-- p. 131 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 131 -->
 
 La recomposition de l’offre par appel à projets a été appuyée par la généralisation progressive des contrats pluriannuels d’objectifs et de moyens (CPOM) visant à harmoniser les conditions d’accueil, à garantir les financements et à s’assurer de l’adaptation des réponses aux besoins des territoires. Dans cette perspective, les réflexions sur un statut unifié et des missions des centres d’hébergement et de réinsertion sociale se poursuivront.
 
@@ -2350,7 +2221,6 @@ L’indicateur modifié en 2017 vise à évaluer la montée en charge de la cont
 Néanmoins les résultats de cet indicateur soulignent à la fois la difficulté de montée en charge mais également une dynamique enclenchée pour instaurer de tels CPOM. Sur l’ensemble des opérateurs du secteur AHI gestionnaires d’au moins un CHRS, seuls 18 % sont signataires d’un CPOM mais ces contrats couvrent 40 % des crédits consacrés à ces structures. Par la généralisation du régime d’autorisation et de tarification et le développement des CPOM à 100 % des établissements, 100 % des crédits qui leur sont attribués doivent être couverts d’ici au 1er janvier 2023.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ##### 3.6.2.3 Des indicateurs de performance qui témoignent peu de l’augmentation de la pression sur les services
 
@@ -2363,7 +2233,6 @@ L’indicateur 1.2 « taux de réponse positive du SIAO aux demandes d’héberg
 [^206]: 206 Sous-indicateur 1.1.1 « part des personnes sortant de CHRS qui accèdent à un logement adapté » ; sous-indicateur 1.1.2 « part des personnes sortant de CHRS qui accèdent à un logement autonome ». 207 Cet indicateur repose sur l’enquête AHI qui collecte auprès des services déconcentrés les demandes d’hébergement reçues par le SIAO et le nombre de réponses qui ont effectivement conduit à un hébergement à la suite d’une demande. 208 Le SI-SIAO n’est pas déployé en 2018 par le Samu social de Paris, le département de l’Ariège et celui du Gers.
 
 <!-- p. 133 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 133 -->
 
 L’indicateur 1.3 « proposition de places en logement accompagné par rapport au nombre de places d’hébergement » souffre de sa construction-même qui place en numérateur le nombre de places en logement accompagné qui progresse fortement sur la période mais dont le dénominateur est constitué de places en hébergement d’urgence qui ne cessent de croitre pour faire face aux demandes de mise à l’abri. Ce ratio peut intrinsèquement masquer la progression du numérateur et ne pas traduire l’effort consenti sur la politique de logement accompagné.
 
@@ -2376,7 +2245,6 @@ Les différents indicateurs de performance du programme 135 ont été reconduits
 209OPAH-RU : opération programmée d’amélioration de l’habitat – rénovation urbaine ; OPAH-CD : opération programmée d’amélioration de l’habitat – copropriétés dégradées ; PDS : plan de sauvegarde ; PIG LHI : programme d’intérêt général de Lutte contre l’Habitat Indigne ; ORCOD-IN : opération de requalification des copropriétés dégradées d’intérêt national.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 opérations générant un gain énergétique très élevé (supérieur à 40 %) ; la proportion d’aides accordées aux copropriétés. Ces trois sous-indicateurs permettent ainsi de suivre les axes prioritaires d’intervention de l’Agence (rénovation thermique, lutte contre l’habitat indigne dans le cadre d’opérations groupées et aide aux copropriétés), dans le cadre notamment du nouveau financement de 110 M€ du programme 135 versée à l’ANAH au titre de la rénovation thermique des logements dans le cadre du Grand plan d’investissement.
 
@@ -2387,7 +2255,6 @@ La Cour maintient donc la suggestion formulée lors des notes d’exécution bud
 [^210]: 210 Qui correspond au nombre d’emménagements dans les logements locatifs proposés à la location en service depuis au moins un an rapporté au nombre de logements locatifs loués ou proposés à la location depuis au moins un an.
 
 <!-- p. 135 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 135 -->
 
 Enfin, il est à noter un nouvel indicateur 1.4 au PLF 2019 « Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d’une opération de renouvellement urbain », mis en place afin de suivre l’obligation introduite par la loi Égalité et citoyenneté du 27 janvier 2017, que 25 % minimum de relogements hors QPV bénéficient à des ménages du premier quartile ou relogés dans le cadre d’une opération ANRU.
 
@@ -2404,7 +2271,6 @@ La démarche de performance du programme 147 est construite autour de quatre obj
 [^211]: 211 Sources PAP 2019.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 \2017. L’exercice 2018 innove de ce point en vue en intégrant un sous-indicateur qui évalue l’écart entre le taux de chômage des QPV et celui de leurs agglomérations. Sur cette question importante, les résultats ont peu évolué ces dernières années. L’écart entre le taux de chômage des QPV et celui de leurs agglomérations était de 15,4 en 2016 et resterait inchangé en 2018.
 
@@ -2425,7 +2291,6 @@ Ces évolutions sont de nature à mieux évaluer les effets de cette politique p
 La démarche de performance est complétée par des indicateurs de gestion interne permettant notamment de suivre le niveau de consommation des subventions qui concernent plus de la moitié des CP du programme. L’objectif 2018 de taux de consommation était de 50% à fin juin et de 80% à fin septembre. Ce dernier objectif a été dépassé dès la fin du mois d’août 2018, où plus de 80.6% des crédits étaient engagés.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 ### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -2456,7 +2321,6 @@ https://www.ccomptes.fr/sites/default/files/2018-04/20180404-rapport-programme-h
 Référé du 16 avril 2018 du Premier président relatif aux dépenses fiscales en faveur de l’investissement locatif des ménages (Réf. S2017-4080) ;
 
 <!-- p. 139 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 139 -->
 
 https://www.ccomptes.fr/sites/default/files/2018-03/20180329-refere-S2017-4080-depenses-fiscales-investissement-locatif-menages.pdf
 
@@ -2538,7 +2402,6 @@ https://www.ccomptes.fr/system/files/2019-03/20190306-caisse-garantie-logement-l
 * Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 <!-- tableau id=p146-t233 pages=146 -->
 - **Titre** : Annexe n° 3 :  Évolution des coûts moyens des capacités d’hébergement d’urgence entre 2017 et 2018 en €
@@ -2569,7 +2432,6 @@ https://www.ccomptes.fr/system/files/2019-03/20190306-caisse-garantie-logement-l
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: MISSION COHÉSION DES TERRITOIRES 147 -->
 
 <!-- tableau id=p147-t223 pages=147 -->
 - **Titre** : Annexe n° 4 :  Liste des dépenses fiscales majeures rattachées à la mission Cohésion des territoires en 2018 (coût supérieur à 100M€)

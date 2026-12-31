@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -65,7 +64,6 @@ Sauf indication contraire, les montants de crédits figurant dans les tableaux d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Mission Pouvoirs publics 7 -->
 
 ### MISSION
 
@@ -74,7 +72,6 @@ Sauf indication contraire, les montants de crédits figurant dans les tableaux d
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -105,7 +102,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 RÉCAPITULATION DES CRÉDITS Mission Pouvoirs publics 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -134,14 +130,12 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 11 -->
 
 ### ÉLÉMENTS RELATIFS AUX DOTATIONS ACCORDÉES À LA
 
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
 Les dispositions de l'article 115 de la loi de finances pour 2002 prévoient que la Présidence de la République produit un document budgétaire destiné à l'information du Parlement. LA PRÉSENTATION BUDGÉTAIRE
 
@@ -162,7 +156,6 @@ La dotation nécessaire au fonctionnement de la Présidence est retracée dans l
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 ### CHARGES
 
@@ -191,7 +184,6 @@ Cette ligne de dépense, en progression continue jusqu’en 2010, a été rédui
 Elle représente 17,8 % du total des dépenses dans le budget 2012, contre 18,3 % dans celui de 2011.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
 La réduction des dépenses à ce titre en 2011 est en partie liée à l’impact de la présidence française des G8 et G20, financée sur un autre budget. Cependant dès 2010, une diminution de frais de voyages était constatée. Là encore, elle traduit la forte volonté d’économies exprimée par le Président de la République dans ce domaine. Des mesures d’encadrement ont été décidées en 2010, visant à réduire le nombre de participants globalement, à accroitre les négociations des tarifs des hébergements et des locations de voitures, à abaisser le niveau des services à bord des avions militaires utilisés pour les déplacements présidentiels, à demander aux chefs d’entreprises et aux journalistes invités le remboursement des frais exposés, etc… Leur effet a en partie joué en 2010 et pleinement en 2011.
 
@@ -214,7 +206,6 @@ Les charges de personnel constituent 60 % du total des dépenses. Elles progress
 - 1 million d’euros pour le paiement éventuel d’allocations de retour à l’emploi, à la fin du mandat.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 ### IMPÔTS ET TAXES
 
@@ -245,14 +236,12 @@ Les produits autres que la dotation votée par le Parlement sont estimés à 1,1
 Présidence : Coordonnateur National du Renseignement, Union pour la Méditerranée et Conseil Culturel pour la Méditerranée. L’ensemble de ces ressources vient en déduction des charges de l’exercice (112 850 000 €) pour déterminer le montant des crédits nécessaires au fonctionnement de la Présidence de la République, soit une dotation de 111 737 000 € pour 2012.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 17 -->
 
 ### ÉLÉMENTS RELATIFS AUX DOTATIONS ACCORDÉES AUX
 
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
 Les Questeurs de l'Assemblée nationale et du Sénat, réunis le 5 juillet 2011 en commission commune, sous la présidence de M. Alain Pichon, président de chambre à la Cour des comptes, ont arrêté les crédits nécessaires au fonctionnement des assemblées parlementaires et des chaînes parlementaires à inscrire dans le projet de loi de finances pour 2012, respectivement à :
 
@@ -269,7 +258,6 @@ En application de l’article 7 de la loi organique du 1er août 2001 relative a
 - dotation « La Chaîne Parlementaire », comportant elle-même deux actions (LCP-AN et Public Sénat). La commission a disposé des comptes des deux assemblées parlementaires portant sur l’exercice 2010 qui font état des dépenses réalisées et permettent d’éclairer utilement l’examen de leur projet de budget. La régularité des écritures comptables est attestée par une entité agissant de manière indépendante. Les deux assemblées ont reconduit pour l’exercice 2010, le Conseil supérieur de l’Ordre des experts comptables, assisté de deux cabinets privés. L’opinion exprimée sur la régularité, la sincérité et l’image fidèle des comptes des deux assemblées est reprise par la Cour des comptes dans le cadre de sa mission de certification des comptes et des états financiers de l’État. Les dépenses de rémunération ont été calculées, d’un commun accord entre les Questeurs des deux Assemblées, sur la base d’une valeur du point de la fonction publique de 55,5635 €, le gouvernement ayant annoncé le 19 avril 2011 que la valeur du point ne serait pas augmentée en 2012 pour la deuxième année consécutive. Contrairement aux exercices précédents pour lesquels les deux Assemblées avaient procédé à un gel en euros courants de la dotation qu’elles demandent à l’Etat, elles ont retenu des positions légèrement différentes. L’Assemblée nationale, en dépit de la modification des circonscriptions et de la contrainte résultant du renouvellement lié aux élections législatives de 2012 qui engendre des charges spécifiques, a fait le choix de reconduire sa demande de dotation au même montant, en euros courants, que les quatre années précédentes, à raison de 533 910 000 €. Le Sénat présente une demande de dotation stabilisée en euros constants, s’élevant à 333 596 200 €, soit une augmentation de 1,8 % égale à celle de l’inflation. Le Sénat justifie cette hausse par les conséquences du renouvellement sénatorial (plus cinq sénateurs). Les deux Assemblées, par leurs demandes contenues, contribuent donc à l’effort de maîtrise de la dépense publique qui s’impose à l’ensemble des institutions de la République. Afin de couvrir les dépenses supplémentaires, notamment les crédits d’investissements, les deux assemblées effectuent des prélèvements sur leurs ressources propres : 26 237 595 € pour l’Assemblée nationale et 18 484 000 € pour le Sénat. Le budget de chacune des assemblées ne comprend pas, en ressources, les prévisions de produits financiers résultant du placement de la trésorerie et des disponibilités qu’ils contribuent à abonder. Les dotations destinées aux deux chaînes télévisuelles continuent de connaître quant à elles une très sensible augmentation avec des hausses de 7,44 % pour La chaîne parlementaire – Assemblée nationale et de 10,67 % pour Public Sénat. Il est rappelé qu’en application de l’article 2 de la loi du 30 décembre 1999 portant création de la chaîne parlementaire, « chaque société de programme conclut annuellement avec l’assemblée dont elle relève une convention précisant les modalités d’exécution de sa mission, ainsi que le montant de la participation financière dont elle est dotée par cette assemblée ». Il s’agit donc d’une dotation –et non d’une subvention- attribuée, non pas directement par l’Etat, mais par chaque assemblée, transitant par ses comptes. Telle n’est pas toutefois la pratique budgétaire jusqu’à présent puisque les crédits attribués aux chaînes parlementaires continuent d’être présentés de façon distincte, dans une dotation spécifique intitulée « La Chaîne Parlementaire ».
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -311,7 +299,6 @@ Le projet de budget de l’Assemblée nationale tient compte de la contrainte de
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
 ### CHARGES
 
@@ -328,7 +315,6 @@ Les charges parlementaires et les charges de personnel représentent 90,47 % du 
 Les charges parlementaires s’élèvent à 323 598 800 € en augmentation de 10,89 % par rapport à 2011 en raison des dépenses liées au renouvellement. Elles représentent 59,67 % des crédits totaux de fonctionnement. Les indemnités parlementaires et les prestations familiales s’élèvent à 49 555 205 € (- 1,57 %). Elles tiennent compte de la non revalorisation du point d’indice de la fonction publique et de l’anticipation d’un certain nombre de vacances de siège à la suite des élections sénatoriales de septembre 2011. Les charges sociales, qui correspondent à la couverture sociale et aux pensions versées aux anciens députés, augmentent (+ 7,33 %) et s’élèvent à 66 694 835 €. Les crédits correspondant aux frais de secrétariat parlementaire sont de 187 039 560 € (+ 17,26 %). Les frais de secrétariat des députés, y compris le crédit supplémentaire de fin de mandat, sont évalués à 132 774 650 € et progressent de 26,84 %. La hausse s’explique notamment par  le coût des primes d’ancienneté attribuées aux collaborateurs parlementaires. Les crédits pour frais de voyages et déplacements portés au budget pour 7 402 000 € diminuent faiblement (- 1,60 %) ; ils tiennent compte de la prise en charge des frais de déplacement des onze députés des Français de l’étranger et de la baisse prévisible de l’activité parlementaire en 2012. Les charges sur « ressources affectées » qui financent l’Office parlementaire d’évaluation des choix scientifiques et technologiques sont stables à 610 000 €. Les charges de représentation de l’Assemblée nationale sont évaluées à 5 324 200 €. Elles diminuent (- 12,29 %) en raison des effets du renouvellement sur les activités des commissions. Elles correspondent principalement au coût des activités internationales des organes de l’Assemblée (2 903 000 € soit - 14,06 %) et aux frais de missions et réceptions des commissions (1 066 200 € soit - 17,16 %).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 21 -->
 
 Les autres charges parlementaires de 6 973 000 € (+ 23,79 %) comprennent pour l’essentiel les frais de communications téléphoniques des députés dont le montant est ramené à 3 200 000 € (- 5,88 %) et les dépenses d’équipement informatique des députés en circonscription pour 3 200 000 € (+ 100 %) qui sont traditionnellement élevées en début de législature.
 
@@ -341,7 +327,6 @@ Les crédits demandés à ce titre sont de 166 998 800 € ; ils représentent 3
 Dans les autres charges de fonctionnement, on constate une diminution des crédits d’achats de biens et fournitures (-2,69 %) par rapport au budget 2011 ; une diminution des crédits au titre des services extérieurs évalués à 25 307 996 € (- 9,92 %) qui correspond notamment à une réduction des crédits de location (- 4,31 %) et des travaux et entretien courants (- 11,87 %) ainsi qu’à une très forte diminution des primes d’assurances (- 26,92 %). On constate aussi une baisse des dépenses de personnel extérieur à l’Assemblée (- 24,86 %), une très forte réduction des dépenses d’impressions (- 33,61 %) et des dépenses de transport (- 10,88 %). Le budget prévoit par ailleurs une diminution sensible des crédits d’études et documentation (- 8,46 %). Les impôts, taxes et versements assimilés, évalués à 3 671 000 €, sont stables (+ 0,39 %). Le versement au syndicat des transports parisiens évalué à 2 900 000 € diminue (- 4,28 %). Les crédits au titre des impôts locaux évalués à 650 000 € sont en forte augmentation (+ 44,44 %). La dotation pour dépenses imprévues est évaluée à 549 000 € en forte augmentation (+ 37,25 %), en raison des aléas liés au renouvellement.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
 ### SECTION D’INVESTISSEMENT
 
@@ -352,14 +337,12 @@ Les crédits d’investissement pour 2012 diminuent (- 13,19 %) par rapport à c
 Les ressources propres de l’Assemblée nationale sont évaluées à 4 694 300 €. Elles diminuent de 1,74 % par rapport aux prévisions de 2011. La différence prévisionnelle correspond à une progression de 1,33 % des autres produits de gestion courante évalués à 3 192 300 €. Les ressources correspondent au produit des redevances de gestion mises à la charge des deux fonds de sécurité sociale pour 1 862 000 € (- 0,69 %). Les autres principaux produits correspondent aux remboursements des organismes de sécurité sociale pour les indemnités journalières des collaborateurs des députés pour 625 000 € (+ 32,98 %) et au reversement attendu du Sénat pour sa quote-part dans les frais de fonctionnement de l’Office parlementaire d’évaluation des choix scientifiques et technologiques pour 305 000 €. Par ailleurs les ventes de marchandises sont évaluées à 302 000 € (+ 9,03 %) alors que les ventes de documents et publications sont ramenées à 190 000 € (- 44,12 %). Les locations de salles de réunion sont évaluées à un montant stable de 200 000 € (- 33,33 %). Les produits exceptionnels sont stables et évalués à 1 010 000 €.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 23 -->
 
 ### PRÉLÈVEMENT SUR LES DISPONIBILITÉS
 
 Le prélèvement sur les disponibilités financières de l’Assemblée nationale est chiffré à hauteur de 26 237 595 €, en forte augmentation par rapport à 2011 (+ 197,75 %). En conclusion la dotation demandée à l’Etat pour 2012 est stable pour la cinquième année consécutive à 533 910 000 € et ce malgré les dépenses spécifiques liées au renouvellement de l’Assemblée en 2012. Elle ne couvre pas la totalité des dépenses de fonctionnement qui s’élèvent à 542 271 296 € dont l’excédent est pris en charge par les ressources propres et les disponibilités de l’Assemblée. Les dépenses d’investissement sont prises en charge en totalité par les disponibilités.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
 ## SÉNAT
 
@@ -368,7 +351,6 @@ Après quatre ans de stabilité en euros courants, le projet de budget du Sénat
 La dotation de l’Etat qui est versée au Sénat au titre de sa mission institutionnelle est arrêtée en 2012 à 321 585 800 €, soit une progression de 1,85 %. Avec un prélèvement sur les disponibilités de 18 541 000 €, contre 18 484 000 € en 2011, les ressources dont disposera le Sénat s’élèveront en 2012 à 340 126 800 €, soit une progression de 1,76 % par rapport à 2011. Ce montant correspond au total des charges nettes de fonctionnement et des dépenses d’investissement prévisionnelles qui s’élèvent à 340 126 800 €, en progression de 1,76 % par rapport à 2011 (334 232 000 €). Ces chiffres sont à rapprocher des dépenses constatées en 2010 qui s’élevaient à 324 154 267 €. Les charges nettes de la section de fonctionnement ressortent, en 2012, à 320 563 800 € pour une prévision de 315 730 700 € en 2011 (+ 1,53 %) et des dépenses effectives de 309 455 016 € en 2010. Les recettes d’exploitation estimées à 4 811 600 € contre 4 539 700 € en 2011 (4 740 955 € réalisées en 2010), apparaissent en hausse de 5,99 % par rapport à l’année précédente. La section d’investissement totalise quant à elle 19 563 000 € contre 18 501 300 € en 2011, soit une hausse de 5,74 % (14 699 251 € effectivement dépensés en 2010). Ce montant est à rapprocher du prélèvement sur les disponibilités, dont il est voisin.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 <!-- tableau id=p025-t139 pages=25 -->
 - **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
@@ -406,7 +388,6 @@ La dotation de l’Etat qui est versée au Sénat au titre de sa mission institu
 Avec 325 375 400 € contre 320 270 400 € en 2011, les charges brutes augmentent de 1,59 %. Pour mémoire, les dépenses constatées au terme de l’exercice 2010 s’élevaient à 314 195 971 €. Les crédits relatifs aux indemnités, traitements, salaires et charges sociales tant des sénateurs et de leurs collaborateurs que des personnels pèsent, toutes catégories confondues (comptes 64 et 65), pour 86,6 % du total des charges de fonctionnement, soit 281 749 100 € contre 275 626 500 € en 2010, en hausse de 2,22 %. Les indemnités des sénateurs progressent de 0,7 % pour s’établir à 30 995 900 €. Cette hausse s’explique principalement par l’effet en année pleine de la création de cinq sièges de sénateur supplémentaires à partir d’octobre 2011. Les rémunérations du personnel titulaire et stagiaire (102 753 500 €) sont en progression par rapport au budget 2011 mais sont quasiment stables par rapport aux dépenses effectives de 2010. La masse indiciaire progresse de 0,88 % malgré une baisse des effectifs de 1,67 %. Les crédits prévus pour le personnel contractuel et temporaire (5 849 500 €) augmentent de 6,06 % sous l’effet des cinq recrutements intervenus depuis 2010.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
 Ces évolutions, auxquelles s’ajoute l’augmentation du nombre de pensionnés lié au renouvellement sénatorial de 2011 ou du nombre attendu de départs en retraite, se traduisent également dans les charges de sécurité sociale, de prévoyance et de pension qui progressent de 5,24 % (15 433 100 €) pour les sénateurs et de 2,27 % (18 886 800 €) pour les personnels. Les dépenses qui concourent à l’exercice du mandat parlementaire sont traditionnellement inscrites dans un compte distinct du budget du Sénat (c/ 658). Ce compte regroupe pour l’essentiel les moyens mis à la disposition des sénateurs pour recruter des assistants et se doter de moyens matériels divers, notamment bureautiques, ainsi que l’indemnité représentative pour frais de mandat. Après une forte progression en valeur en 2011, ce poste diminue de 1,87 % en 2012 pour s’établir à 103 521 500 € (contre 105 489 100 € en 2011 et une dépense réelle de 100 966 930 € en 2010). Cette évolution est essentiellement le fait d’une baisse de 3,77 % de la dotation à l’association de gestion des assistants de sénateurs (AGAS) qui s’élève à 61 775 000 € compte tenu de la non prise en compte d’indemnités de fin de contrat et de licenciement en 2012 budgétés en 2011 du fait du renouvellement sénatorial. La dotation aux dépenses de fonctionnement des groupes politiques diminue également de 1,46 % (10 438 800 €). Les indemnités d’hébergement progressent de 29,41 % à 1 100 000 €. Elles sont destinées au remboursement des frais d’hôtel, à Paris, engagés au titre du mandat parlementaire. Les autres charges de fonctionnement représentent, hors impôts et charges exceptionnelles, 40 767 100 €, soit une baisse de 5,7 %. Les achats représentent 6 695 400 €, soit une baisse de 7,88 % qui a essentiellement deux origines : d’une part, une activité parlementaire moins dense en 2012 du fait des élections présidentielles et législatives, d’autre part, une baisse des crédits de la direction de la bibliothèque et des archives due à une meilleure maîtrise des coûts d’acquisition et tenant compte des dépenses exécutées en 2010. Les dotations des comptes 61 et 62 relatifs aux services extérieurs diminuent de 5,26 % pour s’établir à 34 071 700 €. Cette évolution est permise par des baisses de crédits touchant aux travaux d’entretien et d’aménagement (- 7,75 %), aux rémunérations d’intermédiaires et honoraires (- 12,23 %), à la communication évènementielle (- 17,59 %) et aux frais de télécommunications et d’abonnement (- 10,58 %).
 
@@ -419,7 +400,6 @@ Les cessions de produits, marchandises et prestations de service s’élèvent �
 Les dépenses d’investissement prévues pour 2012 s’élèvent au total à 19 563 000 € contre 18 501 300 € en 2011 (14 699 251 € réalisés en 2010), soit une hausse de 5,74 %. Ces crédits, en partie estimatifs, correspondent notamment aux différents chantiers déjà engagés ou envisagés en 2012, pour l’essentiel l’opération pluriannuelle de création de bureaux et de locaux pour Public Sénat au 64 boulevard Saint-Michel (2 500 000 €), mais aussi la transformation en bureaux des appartements du 77 de la rue Bonaparte pour une annuité de 9 275 000 € et la création d’un garage (annuité de 1 110 000 €). Ils ont également trait aux installations techniques telles que la création ou l’aménagement d’ascenseurs et de sanitaires pour handicapés, le précâblage et les opérations de sécurisation des ouvertures (780 000 €).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 ### ACTION n° 02 : Jardin du Luxembourg
 
@@ -443,7 +423,6 @@ Les crédits prévus en 2012 pour le Jardin du Luxembourg, qui fait partie du do
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
 ### ACTION n° 03 : Musée du Luxembourg
 
@@ -465,7 +444,6 @@ Aucune dépense n’est prévue pour l’année 2012. En fonctionnement, les cr�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 29 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -474,7 +452,6 @@ En application de l’article 2 de la loi n° 99-1174 du 30 décembre 1999 porta
 Le projet de budget pour 2012 de la société de programme « La chaîne parlementaire Assemblée nationale » (LCP-AN) prévoit une dotation de 17,18 millions d’euros, y compris la taxe sur les services de télévision, en augmentation de 7,44 % par rapport à 2011. Les dépenses à financer seraient selon les informations communiquées par « La chaîne parlementaire Assemblée nationale » de 16 823 257 € (+ 3,8 %). Elles se répartissent en 16 259 257 € de charges d’exploitation (+ 3,5 %) et 564 000 € de dépenses d’investissements (+ 13,1 %), correspondant à des investissements de production (364 000 €), à des investissements courants (120 000 €) et à la mise en œuvre de la stratégie « média global » (80 000 €). La dotation de l’Etat couvrirait 98,36 % du budget, le solde étant principalement financé par les reversements de la société de programme Public Sénat (200 000 €) et plus marginalement par la vente de produits financiers. Les charges d’exploitation regroupent les dépenses de programme pour 9 379 030 € qui en représentent 55,7 % et augmentent de 4,1 % : les coûts liés à la TNT sont en augmentation (+ 6,7 %) et évalués à 4 485 000 € ; les coûts de l’administration et des services généraux évalués à 1 834 395 € sont en très faible hausse (+ 1,3 %) ; les crédits pour la communication et internet retenus pour 560 832 € marquent une augmentation (+ 14,04 %). ACTION n° 02 : Public Sénat Pour 2012, la dotation annuelle de la société a été arrêtée à la somme de 17 857 000 € contre 16 135 000 € en 2011, soit une hausse de 10,67 % (1 722 000 €). Cette augmentation est destinée au financement de la grille des programmes pour prendre en compte, d’une part, une hausse des frais de diffusion de 700 000 €, d’autre part, une reconstitution de la subvention d’investissement de 800 000 € qui concerne principalement le préfinancement des dépenses d’aménagement et d’équipement du nouveau site de la chaîne situé au 64 boulevard Saint-Michel (405 000 €), le renouvellement du matériel de la chaîne (295 000 €) et des projets de développement numérique (100 000 €).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
@@ -494,14 +471,12 @@ Le projet de budget pour 2012 de la société de programme « La chaîne parleme
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 33 -->
 
 ### ÉLÉMENTS RELATIFS AUX DOTATIONS ACCORDÉES AU
 
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
 La dotation budgétaire à prévoir dans le projet de loi de finances initiale pour 2012 s’élève à 10,998 M€, en diminution de 0,65 % par rapport au budget de 2011 (11,070 M€). Elle comprend trois parties :
 
@@ -535,14 +510,12 @@ Les crédits exceptionnels portent sur :
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 37 -->
 
 ### ÉLÉMENTS RELATIFS AUX DOTATIONS ACCORDÉES À LA
 
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
 <!-- tableau id=p038-t150 pages=38 -->
 - **Titre** : Prévisions budgétaires pour l’année 2012 : frais de fonctionnement et frais de justice
@@ -587,7 +560,6 @@ L’ensemble des postes est identique aux sommes allouées pour l’exercice 201
 Une somme de 70 000 euros est demandée.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 39 -->
 
 ### INDEMNITÉS DES MAGISTRATS ET COTISATIONS
 

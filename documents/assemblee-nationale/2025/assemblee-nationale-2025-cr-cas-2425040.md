@@ -40,7 +40,6 @@ SESSION ORDINAIRE DE 2024-2025
 # Présidence de M. Frédéric Valletoux, président
 
 <!-- p. 2 -->
-<!-- entete-page: — 2 — -->
 
 La réunion commence à quinze heures.
 
@@ -73,7 +72,6 @@ En conséquence, l’article 9 ter A est supprimé et les amendements AS476 de M
 Article 9 ter B (nouveau) : Renforcement de la fiscalité sur les jeux d’argent et de hasard
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 Amendement de suppression AS537 de M. Thomas Ménagé
 
@@ -108,7 +106,6 @@ M. le président Frédéric Valletoux. Il s’agit d’exclure du champ de cet a
 M. le rapporteur général. Je partage totalement l’objectif, mais votre amendement AS609 fonctionnera beaucoup mieux. Je vous propose de retirer celui-ci afin de mieux préserver associations et fédérations sportives. Les différents amendements montrent l’attachement de la commission au soutien au sport, juste après les jeux Olympiques.
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 L’amendement est retiré.
 
@@ -149,7 +146,6 @@ Mme Sandrine Runel (SOC). L’amendement AS11 est défendu.
 M. Michel Lauzzana (EPR). Ne nous méprenons pas pour autant : nous voulons absolument interdire ces sachets de nicotine.
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 M. le président Frédéric Valletoux. Nous le souhaitons tous, effectivement, mais nous avons eu l’assurance du Gouvernement que ce serait fait par la voie réglementaire. Afin de mieux interdire les sachets de nicotine, ne créons pas un régime spécifique et ne reconnaissons pas leur existence dans un PLFSS. Nous veillerons ensuite à ce que le Gouvernement aille au bout de la démarche annoncée.
 
@@ -186,7 +182,6 @@ Puis elle adopte l’article 9 ter modifié.
 Article 9 quater : Taxe sur les publicités relatives aux prothèses auditives
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 Amendement AS12 de M. Jérôme Guedj
 
@@ -215,7 +210,6 @@ Lorsque l’Urssaf envoie un avertissement ou une mise en demeure à un employeu
 M. le rapporteur général. Je me réjouis que nous nous retrouvions sur ce point : les procédures de recouvrement doivent être fiables et sécurisées. Le maintien de cet article pourrait frapper de caducité des procédures en cours jusqu’à ce que l’Urssaf ait eu le temps de mettre à jour les formulaires.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 Mme Joëlle Mélin (RN). L’Urssaf, créée avant-guerre pour assurer le recouvrement des cotisations, dispose de privilèges plus importants que ceux des services fiscaux. L’Urssaf est le premier pourvoyeur de faillites dès lors que des acteurs se trouvent dans l’impossibilité de remettre leur situation au carré, mais il est bien normal de lui donner la possibilité d’agir contre la fraude, même si certains ne l’acceptent pas. Il est tout aussi normal de pouvoir se faire accompagner par un conseil. Cela ne fragilise rien : c’est ce que prévoit notre droit et certains cas sont quand même un peu litigieux.
 
@@ -252,7 +246,6 @@ Article 10 bis (nouveau) : Fixation en loi de financement de la sécurité socia
 Amendement AS569 de M. Thibault Bazin
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 M. le rapporteur général. Je vous propose d’enlever toute référence aux lois de financement de la sécurité sociale. Seule une loi organique peut en modifier le contenu et le champ.
 
@@ -281,7 +274,6 @@ Amendements AS489 de Mme Élise Leboucher et AS483 de M. Damien Maudet (discussi
 Mme Élise Leboucher (LFI-NFP). Rétablissons un peu la vérité au sujet de la dette sociale. Le tableau que nous avons sous les yeux laisse penser que la sécurité sociale serait déficitaire de 15 milliards d’euros, mais l’article 12 fait état d’un objectif d’amortissement de la dette sociale de 16,28 milliards en 2025. Elle a été artificiellement gonflée en 2020 quand l’État a transféré 136 milliards de dette à la Cades, en grande partie à la suite des mesures de soutien à l’activité économique lors de la pandémie, alors qu’il aurait pu prendre en charge les déficits, comme l’ont fait la plupart de nos voisins européens. Faire porter cette dette par la sécurité sociale est injuste, car cela revient à maintenir la contribution pour le remboursement de la dette sociale, qui fait peser le même taux d’imposition sur tous les revenus. On prive ainsi notre système de protection et de solidarité sociale de milliards d’euros, on nourrit le discours sur un trou de la sécurité sociale que l’État a lui-même créé et on justifie des budgets toujours plus austéritaires.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 M. le rapporteur général. Oui, il existe une dette covid, mais vous n’allez tout de même pas en parler pendant dix ans et toute la dette de la Cades n’est pas liée à cela. La dette au titre de la caisse nationale des Urssaf s’élève à 37 milliards d’euros pour 2023 et 2024, alors que les dépenses exceptionnelles liées à la covid étaient alors d’à peine 1 milliard.
 
@@ -300,7 +292,6 @@ D’où vient cette dette ? Non pas d’une explosion des dépenses – nous arr
 Mme Stéphanie Rist (EPR). Vous avancez toujours les mêmes explications mais vous ne pouvez pas nier que le vieillissement de la population accroît les besoins – donc les dépenses – sans contribuer aux recettes. Cela pose une question de société : comment financer le dispositif dans un contexte de transition démographique ? Les actifs ne sont pas assez nombreux pour supporter à eux seuls le financement. Tout ne peut pas reposer sur le travail, quelles que soient nos positions à ce sujet – réduire les exonérations pour les uns, le coût du travail pour les autres.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 M. le rapporteur général. Nous débattrons évidemment de la dette, qui ne s’éteindra pas demain. Nous pouvons regretter que le relatif retour à l’équilibre de 2019 ait été mis à mal par des éléments conjoncturels et structurels.
 
@@ -329,7 +320,6 @@ Avis défavorable.
 M. Hadrien Clouet (LFI-NFP). Au-delà du fait que le cantonnement de la dette est hautement critiquable, vous soulevez un débat crucial : comment trancher entre le rythme de remboursement de la dette et les besoins sociaux ? De mon point de vue, le curseur penche bien trop vers le remboursement rapide des créanciers, au détriment des moyens dont la sécurité sociale a besoin.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 La commission rejette l’amendement.
 
@@ -362,7 +352,6 @@ M. le rapporteur général. Rien n’empêche l’Acoss de faire appel à la Cai
 Je partage votre préoccupation, madame Mélin. Cette explosion tient à l’absence de reprise de dette. La loi spéciale que nous avons adoptée à l’unanimité ne prévoit pas de plafond d’emprunt. Il est proposé d’en fixer un pour éviter les dérives ; c’est aussi le rôle de contrôle du Parlement.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 M. Michel Lauzzana (EPR). Certains dénoncent une financiarisation, mais heureusement que nous pouvons emprunter sur les marchés pour faire fonctionner le pays ! Nous ne pourrions pas, sinon, payer les fonctionnaires et tout ce qui doit l’être. Le Trésor négocie très bien. Mieux vaudrait évidemment éviter les déficits, mais pour cela, il faudrait arrêter de proposer sans cesse des dépenses !
 
@@ -393,7 +382,6 @@ Amendement AS504 de Mme Élise Leboucher
 M. Hadrien Clouet (LFI-NFP). Nous souhaitons inscrire des hypothèses plus sérieuses de croissance et de progression de la masse salariale, en phase avec le retournement de cycle et le recul de l’activité économique qui sont à l’œuvre. L’objectif est de donner un fondement plus solide aux prévisions de recettes et de dépenses, loin du village Potemkine de la Macronie. Les chiffres sont maquillés – ou enjolivés, si vous préférez – et surestiment les recettes. Vous prendrez ce prétexte pour repousser les amendements qui visent à couvrir les besoins de la sécurité sociale et à maintenir le niveau d’indemnisation de nos concitoyens.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 M. le rapporteur général. Je ne cherche pas à maquiller quoi que ce soit mais à sincériser le PLFSS ; or les dernières prévisions tablent sur une croissance de 0,9 %. Si le budget est à nouveau censuré et que nous n’avons pas de PLFSS, les conséquences socio-économiques pourraient être dramatiques pour le pays, avec des destructions d’emplois, et votre prévision de 0,3 % pourrait devenir réalité. Cela nous ferait encourir une récession, ce que je ne souhaite pas.
 
@@ -416,7 +404,6 @@ Demande de retrait ; à défaut, avis défavorable.
 M. Michel Lauzzana (EPR). Saluons déjà l’effort qui a été fait. L’Ondam hospitalier, en particulier, a été nettement revalorisé. Ce n’est jamais assez pour certains, qui demandent toujours plus d’argent ; mais à force d’en mettre toujours plus, l’ensemble risque de s’effondrer comme un trou noir. Un rapport de l’Organisation de coopération et de développement économiques (OCDE) montre que le système de santé pourrait réaliser 20 % à
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 25 % d’économies grâce à des réformes de structure. Il ne suffit pas d’accorder des moyens, il faut s’assurer qu’ils sont bien utilisés.
 
@@ -441,7 +428,6 @@ Le projet de loi relatif à l’accompagnement des malades et de la fin de vie e
 M. le rapporteur général. Votre amendement me plaît sur le fond. J’entends l’appel que vous lancez – j’ai d’ailleurs déposé en 2023 une proposition de loi de programmation pour le développement des soins palliatifs. Nous sommes nombreux à partager votre préoccupation.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 Le déploiement des soins palliatifs est engagé, mais certains territoires restent dépourvus. Il faut que les moyens suivent – les moyens financiers, certes, mais aussi les moyens humains, les compétences et la formation. À mon grand regret, aucun article du PLFSS ne fait référence à ces sujets.
 
@@ -464,7 +450,6 @@ M. le rapporteur général. Ces amendements et les suivants portent sur des suje
 Demande de retrait.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 M. Gaëtan Dussausaye (RN). Ces excellents amendements s’inspirent d’une proposition de loi que nous avions inscrite à l’ordre du jour de notre niche parlementaire, le 31 octobre dernier. La majorité de l’Assemblée nationale ne réclame pas une concertation susceptible de conduire à l’abrogation de la réforme des retraites, mais l’abrogation pure et simple de cette dernière. D’ailleurs, 55 % des députés siégeant dans notre hémicycle ont été élus sur cette promesse.
 
@@ -487,7 +472,6 @@ Amendements AS28, AS30 et AS29 de Mme Océane Godard (discussion commune)
 M. Joël Aviragnet (SOC). Dans sa lettre du 16 janvier 2025 adressée aux présidents Boris Vallaud et Patrick Kanner, le Premier ministre a promis d’organiser une conférence sociale sur la réforme des retraites. Il a précisé devant l’Assemblée nationale : « Cette conférence sociale permettra, nous le croyons, de déboucher sur un accord. Nous le croyons parce que nous croyons, tout comme vous, j’imagine, à la capacité des partenaires sociaux à progresser. La démocratie sociale est un des piliers de la démocratie française [...]. » Vous conviendrez, monsieur le rapporteur général, qu’un tel engagement mérite de figurer dans le texte législatif lui-même. Aussi notre amendement AS28 vise-t-il à inscrire noir sur blanc, dans l’annexe du PLFSS, le principe d’une conférence sociale sur la réforme des retraites, en précisant ses modalités et la suite concrète qui sera donnée à ses conclusions. Nous renforcerons ainsi la démocratie sociale, comme le souhaite le Premier ministre, et nous respecterons les engagements pris devant les Français.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 Je retire nos deux autres amendements, AS30 et AS29.
 
@@ -506,7 +490,6 @@ Amendement AS524 de Mme Zahia Hamdane
 Mme Karen Erodi (LFI-NFP). « Enfin vivre ! » Tel était le slogan de la gauche qui, en 1981, rendait justice aux travailleurs en instaurant la retraite à 60 ans. Voilà un principe que nous, Insoumises et Insoumis, continuons de faire nôtre : travailler moins, travailler mieux, pour travailler toutes et tous. La retraite n’est pas l’antichambre de la mort, mais une nouvelle étape de la vie, et souvent de la vie associative, citoyenne et politique.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 L’abandon de la retraite à 60 ans est une folie. De fait, l’espérance de vie en bonne santé est en moyenne de 63 ans, la trajectoire des dépenses de l’assurance vieillesse est maîtrisée, selon le Conseil d’orientation des retraites, et le report de l’âge légal de départ aggrave le chômage des seniors.
 
@@ -531,7 +514,6 @@ M. Jérôme Guedj (SOC). Nous soutenons évidemment cet amendement.
 Nous avions fait voter en première lecture de nombreux amendements à l’annexe, que nous n’avons toutefois pas redéposés en nouvelle lecture. Je pense notamment à un amendement réitérant notre demande d’une loi de programmation pluriannuelle pour le grand âge. Pourrions-nous nous concerter, avant l’expiration du délai de dépôt des amendements en séance publique, demain à seize heures, afin de déposer un amendement commun qui nous permettrait de rappeler aux ministres concernés, dans l’hémicycle, que les parlementaires ont voté à l’unanimité, dans le cadre de la loi « bien-vieillir », le principe d’une loi de programmation qui aurait dû être promulguée avant le 31 décembre 2024 ? Nous réitérons notre demande d’une telle loi, adossée à la tenue d’une conférence de financement. En effet, le problème du financement du grand âge ne doit pas être abordé par le petit bout de la lorgnette, comme on le fait en proposant d’instaurer sept heures de travail non rémunérées, mais en passant en revue toutes les ressources susceptibles d’être mobilisées.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Nous voterons contre la deuxième partie du PLFSS. Amputée de ses articles 6 et 7, elle ne permet de dégager aucune recette nouvelle, alors que nous en avons grand besoin pour financer toutes les dépenses que nous jugeons nécessaires.
 
@@ -558,7 +540,6 @@ M. le rapporteur général. Comme un certain nombre de nos collègues, je suis l
 Même les entreprises concernées admettent que des économies peuvent être réalisées dans le secteur des transports sanitaires. La dépense totale a atteint 6,3 milliards d’euros en 2023, soit une hausse de 9 % par rapport à 2022. Il ne s’agit cependant pas de faire des économies en donnant aveuglément des coups de rabot ; au contraire, il faut étudier les choses de manière assez fine. Depuis mon élection comme rapporteur général, il y a une semaine, j’ai tenu à rencontrer le directeur général de la Caisse nationale de l’assurance maladie (Cnam), à qui j’ai demandé de veiller à ne pas pénaliser les transports sanitaires si essentiels à nos territoires ruraux.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Je suis défavorable à votre amendement, mais j’appelle au report de la date butoir fixée pour la conclusion d’un accord avec les représentants du secteur, afin de donner du temps à la négociation, qui n’a d’ailleurs pas encore commencé. Le directeur général de la Cnam lui-même m’a indiqué qu’il avait besoin de ce temps.
 
@@ -577,7 +558,6 @@ M. Hadrien Clouet (LFI-NFP). Merci, monsieur le rapporteur général, d’avoir 
 Le Gouvernement demande la réalisation de 300 millions d’euros d’économies. Or les transporteurs sont confrontés, d’une part, à une inflation qui explose et fait grimper les coûts de carburant et d’entretien des véhicules, et d’autre part, à l’allongement des distances du fait de la désertification médicale. Cet effet de ciseaux vient sabrer les comptes des artisans taxis. L’un des moyens de faire des économies est de généraliser les transports partagés, mais ces derniers posent problème, tant en matière de secret médical – votre voisin n’a pas à savoir quelle est votre pathologie – que pour la protection de la santé des patients immunodéprimés. On observe donc une forme d’ubérisation du transport sanitaire : le temps de travail s’allonge, avec des semaines de 60 heures étalées sur six jours, et le travail de nuit devient récurrent. Les chauffeurs vont craquer ; or les grands groupes de transport sanitaire, qui veulent leur part du gâteau, se trouvent en embuscade.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Je crains donc que cette mesure budgétaire soit la première étape d’un changement de système plus général, où l’artisan taxi perdra l’accès aux prestations remboursées par l’assurance maladie au profit de grands groupes qui salarieront leurs chauffeurs et les paieront au Smic.
 
@@ -600,7 +580,6 @@ Article 15 bis A (nouveau) : Définition par les conventions professionnelles d�
 Amendement AS620 de M. Thibault Bazin
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 M. le rapporteur général. L’amendement vise à retenir la rédaction de l’article 15 bis A adoptée par la CMP à la fin de l’année dernière. L’article prévoit que les conventions professionnelles comporteront désormais des objectifs de répartition territoriale de l’offre de soins et de protection de l’indépendance des professionnels. La CMP en a étendu l’application aux conventions avec les pharmaciens d’officine, lesquels sont également concernées par ces enjeux : cet élargissement du champ de l’article me semble important.
 
@@ -637,7 +616,6 @@ M. Damien Maudet (LFI-NFP). L’amendement vise à intégrer au cahier des charg
 M. le rapporteur général. Il s’agit d’un sujet complexe. La Cnam négocie avec les centres qui font bien leur travail pour que ceux-ci bénéficient à nouveau des majorations. La suppression un peu brutale de ces dernières pose problème à de nombreux centres, dont nous avons besoin dans nos territoires, surtout pour assurer des soins non programmés. Certains centres vertueux souffrent de faiblesses que votre amendement ne réduit pas. Je suis donc défavorable à son adoption.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 La commission rejette l’amendement.
 
@@ -664,7 +642,6 @@ Amendement AS438 de Mme Karen Erodi
 Mme Karen Erodi (LFI-NFP). L’amendement vise à ce que les professionnels de santé libéraux participent activement aux permanences de soins, comme en dispose un article de la proposition de loi transpartisane contre les déserts médicaux. Depuis que l’obligation de permanence des soins a été supprimée, le volontariat se révèle insuffisant. En 2019, seuls 38 % des médecins y ont participé et ce taux ne cesse de diminuer. Dans certains départements, la situation est catastrophique : à Paris, il ne dépasse pas 8 %. La disparité territoriale ne cesse de s’accroître, au détriment des personnes vivant dans des déserts médicaux, où l’absence d’hôpitaux comptant un service d’urgences rend la situation encore plus dramatique.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 L’objectif de l’amendement est de garantir une couverture médicale équitable dans l’ensemble du territoire national, en faisant participer tous les personnels de santé à la permanence des soins.
 
@@ -697,7 +674,6 @@ Mme Karen Erodi (LFI-NFP). La profession des infirmières est en crise et 54 % d
 L’article 15 quinquies a pour objet de demander au Gouvernement de remettre au Parlement un rapport sur la rémunération des infirmières. L’amendement vise à étendre le champ de cette étude en y intégrant l’examen de la revalorisation de l’indemnité kilométrique. De fait, les infirmières libérales parcourent des dizaines de kilomètres chaque jour : le remboursement de ces trajets est insuffisant et inégal selon les territoires, notamment en montagne.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 Nous souhaitons également que le rapport traite de la formation des infirmières. Avec ma collègue Sandrine Runel, nous travaillons à la rédaction d’une proposition de loi visant à allonger leurs études à quatre ans, comme le demandent les syndicats et l’exige une directive européenne.
 
@@ -724,7 +700,6 @@ M. Hadrien Clouet (LFI-NFP). Je défends l’amendement AS522.
 La loi de financement de la sécurité sociale (LFSS) pour 2024 a créé un mécanisme d’accompagnement de la pertinence des prescriptions. Il ne concerne actuellement que les dispositifs médicaux, les médicaments et différentes prestations qui peuvent lui être associées. Dans ce système, une prescription qui ne correspond pas au référentiel n’est pas prise en charge par l’assurance maladie obligatoire.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 L’article 16 souhaite approfondir ce mécanisme de pertinence des prescriptions à la biologie médicale et aux transports sanitaires, afin d’économiser respectivement 66 millions et 20 millions d’euros : comme toujours, vous ne cherchez pas à répondre aux besoins de santé, vous ne pensez qu’à dégager des économies. Tout cela correspond à un politique simple, celle de faire peser le soupçon sur les patients et les professionnels : une telle approche est moralement et éthiquement condamnable, d’autant qu’il est inefficace d’intervenir dans la nature des prescriptions.
 
@@ -741,7 +716,6 @@ M. Hadrien Clouet (LFI-NFP). Le dispositif n’entrera pas en vigueur avant fév
 Le patient transmet un formulaire rempli par un prescripteur : tant que nous ignorons le nombre d’heures en équivalents temps plein que ce processus immobilisera, nous ne pouvons pas soutenir son déploiement. Si vous avez les moyens de nous rassurer d’ici à la séance publique, nous vous écouterons bien entendu, mais il n’est sans doute pas évident de récolter l’ensemble des informations d’ici à la semaine prochaine.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 Mme Stéphanie Rist (EPR). Nous avions auditionné la Cnam à l’occasion de l’examen du PLFSS 2024. Le dispositif n’est pas encore appliqué et je vous rejoins sur la nécessité de l’évaluer une fois déployé.
 
@@ -764,7 +738,6 @@ Amendement de suppression AS328 de M. Hadrien Clouet
 M. Hadrien Clouet (LFI-NFP). L’article 16 bis A prévoit un système de transferts d’informations qui nous semble pâtir de plusieurs faiblesses. Tout d’abord, ils ne sont pas forcément utiles, car ils existent déjà dans des cadres sécurisés. En outre, l’assurance maladie dispose d’outils plus efficaces pour contrôler les prix que les transferts d’informations. Ainsi, tout professionnel convaincu de fraude est déconventionné : un tel dispositif présente une utilité supérieure à celle de l’article.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 Nous sommes assez sceptiques sur l’opportunité d’intégrer des intermédiaires indépendants dans les circuits de transmissions d’informations à caractère privé.
 
@@ -789,7 +762,6 @@ La commission rejette l’amendement.
 Amendement AS547 de M. Michel Lauzzana et sous-amendement AS633 de M. Thibault Bazin
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 M. le rapporteur général. Je suis favorable à cet amendement sous réserve de l’adoption de mon sous-amendement, qui le sécurise sur le plan juridique, afin de préserver les garanties sur le recueil et l’usage des données.
 
@@ -812,7 +784,6 @@ Cette carte a aussi fait objet d’une discussion avec le directeur général de
 En octobre 2022, l’Inspection générale des finances et l’Igas ont été chargées d’expertiser le projet de carte Vitale biométrique proposé par la droite et ont conclu qu’il n’était pas indiqué car la fraude à l’identité ne constituait qu’une très faible part des fraudes impliquant une carte Vitale. Le coût de la carte biométrique, estimé à 1 milliard d’euros, pouvait paraître disproportionné au regard du risque de fuite de données. Dès lors, il a semblé plus pertinent de miser sur le déploiement de la carte Vitale électronique, par le biais de France Identité. Nous avançons donc, même si c’est trop lentement aux yeux des membres de la Droite Républicaine.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 Quant à vous, vous voulez supprimer totalement la généralisation de la carte Vitale sécurisée et l’incitation financière accordée aux professionnels de santé qui l’acceptent. Vous faites une erreur, d’autant que certains assurés et professionnels de santé y voient plus de simplicité et un allégement des tâches administratives.
 
@@ -843,7 +814,6 @@ M. Hendrik Davi (EcoS). Cet article très problématique vise à rattacher le se
 Le médecin-conseil de la sécurité sociale, qui joue aussi un rôle de prévention, doit donc être indépendant. Un président de Cpam nous a d’ailleurs envoyé un courrier très explicite contre la réforme envisagée. Selon lui, seule l’indépendance des praticiens-conseils et du service du contrôle médical vis-à-vis des organismes payeurs permet d’exercer leur mission dans le respect du secret médical et de l’indépendance juridique. Il se dit très préoccupé par les atteintes potentielles à la déontologie et au secret médical. Les médecins concernés ont d’ailleurs fait grève pour dénoncer ce projet.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 En fait, l’objectif à peine voilé du Gouvernement est de contraindre les médecins à limiter les arrêts de travail et aussi, comme dans la police et à Pôle emploi, à faire du chiffre.
 
@@ -858,7 +828,6 @@ M. Hadrien Clouet (LFI-NFP). Votre citation traite d’indépendance technique, 
 Mme Joëlle Mélin (RN). Nous ne sommes pas du tout rassurés par vos propos, monsieur le rapporteur général ; aussi, irai-je dans le sens des collègues qui viennent de s’exprimer. Les nombreux témoignages dont nous avons tous été saisis font craindre une perte d’indépendance des médecins-conseils. Tel que pratiqué, le contrôle est l’un des seuls moyens de détecter la fraude des usagers. Pour avoir été longtemps chargée par des médecins de Cpam d’effectuer des contrôles externes d’arrêts de travail et autres, je peux vous assurer que certaines prescriptions d’arrêt méritent d’être revues, même quand on les regarde avec la meilleure bienveillance du monde. C’est pourquoi nous soutenons ces amendements de suppression.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 La commission adopte les amendements.
 
@@ -877,7 +846,6 @@ M. Damien Maudet (LFI-NFP). Même Gabriel Attal admettait le faible nombre de re
 M. le rapporteur général. Je suis d’accord avec vous : le dispositif proposé par le Sénat, d’une complexité sans nom, ne tient pas la route et il ne verra sans doute pas le jour. Il faut néanmoins réfléchir à la manière de responsabiliser les assurés car le problème est réel, comme en témoignent les professionnels de santé qui fréquentent ma permanence. Cas de figure fréquent : la personne qui prend plusieurs rendez-vous en ligne pour un même praticien et oublie d’annuler ceux qu’elle n’a finalement pas retenus. En tant que rapporteur général, j’ai essayé d’améliorer le dispositif du Sénat dans un amendement AS625 à venir, où je propose de ne pas sanctionner un patient qui avait de bonnes raisons de ne pas être présent à son rendez-vous. Ne perdons pas de vue que la prise de rendez-vous en ligne favorise un phénomène qui finit par nuire à tout le monde.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 M. Nicolas Turquois (Dem). Il faut aborder ce phénomène de manière pragmatique. Ma propre dentiste, qui exerce dans un territoire très tendu, me dit qu’elle peut se faire engueuler parce qu’elle n’arrive pas à proposer un rendez-vous à une personne souffrant d’une rage de dents très douloureuse, et, le même jour, constater que trois rendez-vous ne sont pas honorés. Certaines personnes qui n’annulent pas leur rendez-vous, de manière récurrente, privent d’autres patients de créneaux utiles. La solution proposée n’est peut-être pas la bonne, mais il faut en trouver une.
 
@@ -892,7 +860,6 @@ M. Christophe Bentz (RN). Nous sommes assez mesurés et, pour tout dire, assez s
 La commission rejette les amendements.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Amendement AS625 de M. Thibault Bazin et sous-amendement AS636 de M. Jérôme Guedj
 
@@ -919,7 +886,6 @@ La commission rejette le sous-amendement.
 Puis elle adopte l’amendement et l’article 16 bis D est ainsi rédigé.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 En conséquence, les amendements AS32 de M. Jérôme Guedj et AS338 de M. Cyrille Isaac-Sibille tombent.
 
@@ -948,7 +914,6 @@ La commission rejette l’amendement.
 Amendement AS390 de M. Cyrille Isaac-Sibille
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 M. Cyrille Isaac-Sibille (Dem). Je suis très favorable à cet article et il faut bien évidemment renseigner le DMP, mais il ne me semble pas nécessaire de contraindre les médecins à le faire systématiquement : tout n’a pas vocation à y figurer. J’entends cependant les arguments qui ont été développés et je retire mon amendement.
 
@@ -979,7 +944,6 @@ Article 16 bis G (nouveau) : Remise d’un rapport sur la réforme du financemen
 Amendement AS525 de M. Hadrien Clouet
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 M. Hadrien Clouet (LFI-NFP). Je souhaite m’assurer que le rapport aborde bien la question des territoires ultramarins, qui doivent faire l’objet d’une attention particulière.
 
@@ -1018,7 +982,6 @@ Article 17 : Établir un cadre conventionnel destiné à réguler les dépenses 
 Amendement AS626 de M. Thibault Bazin
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 M. le rapporteur général. Je propose de retenir la rédaction de la commission mixte paritaire, afin d’éviter les ruptures de droit liées à un défaut de coordination juridique au niveau réglementaire.
 
@@ -1045,7 +1008,6 @@ Amendement AS349 de Mme Karine Lebon
 M. Yannick Monnet (GDR). Nous souhaitons nous assurer que les critères retenus pour établir la convention entre l’assurance maladie et les taxis seront « adaptés au niveau local notamment selon la démographie médicale ». Il importe en effet de prendre en considération les spécificités des zones rurales, généralement moins bien desservies que les zones urbaines, ainsi que la démographie médicale. Dans les territoires sous-dotés en soignants, les patients doivent parfois parcourir de longues distances pour bénéficier de soins. Ce phénomène est accentué dans les territoires ruraux, où les personnes âgées sont plus nombreuses et plus isolées.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Ces spécificités nourrissent des disparités dans l’accès aux soins. Il importe de trouver un équilibre entre les besoins des patients et la viabilité économique des chauffeurs de taxi, sans accentuer les différences territoriales d’accès aux soins.
 
@@ -1076,7 +1038,6 @@ Amendement AS302 de M. René Lioret
 M. René Lioret (RN). Cet amendement propose d’obliger les entreprises de taxi à utiliser un système électronique de facturation et de géolocalisation certifié par l’assurance maladie. Il s’inscrit dans une démarche globale de renforcement de la transparence, de lutte contre la fraude et de contrôle des dépenses de transport sanitaire, lesquelles atteignent tout de même 6 milliards d’euros. La certification de l’outil garantira son adéquation aux spécificités du secteur et à la réalité du terrain. Les responsables syndicaux que notre groupe a rencontrés récemment ne sont pas opposés à cette mesure et y sont même, pour certains, favorables.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 M. le rapporteur général. La nécessité de développer ces outils a été abordée en première lecture et fait, je crois, consensus. Je suis donc favorable à cette obligation sur le fond. Il me semblerait préférable, en revanche, de l’insérer après le quatorzième alinéa : je vous invite à retirer votre amendement pour le modifier en ce sens, en vue de l’examen du texte en séance.
 
@@ -1105,7 +1066,6 @@ M. le rapporteur général. La convention-cadre abordera bien des sujets qui ne 
 M. Yannick Monnet (GDR). Je ne comprends pas pourquoi nous nous priverions de cet avis, qui permettrait d’éclairer les décisions sans obliger à rien. Si l’avis des usagers était pris en compte, peut-être nos services seraient-ils plus adaptés.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 M. Sébastien Peytavie (EcoS). Je soutiens cet amendement : il est essentiel que nous fassions évoluer notre rapport aux citoyens, en l’occurrence aux usagers, pour établir un lien direct avec eux.
 
@@ -1128,7 +1088,6 @@ Article 17 bis A (nouveau) : Obligation pour les entreprises de transport sanita
 Amendement AS627 de M. Thibault Bazin
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 M. le rapporteur général. Il est d’usage de ne pas inscrire de dates dans le code de la sécurité sociale : je vous propose donc de retenir la rédaction adoptée en commission mixte paritaire.
 
@@ -1159,7 +1118,6 @@ Cet amendement entre dans un niveau de détail inhabituel pour un texte de loi. 
 La commission rejette l’amendement.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 Puis elle adopte l’article 17 bis A modifié.
 
@@ -1194,7 +1152,6 @@ Amendement de suppression AS608 de M. Thibault Bazin
 M. le rapporteur général. Je me suis là encore efforcé, dans un souci de consensus, de revenir à la décision de la CMP de supprimer cet article déclaratoire et peu opérant. Un décret n’est pas nécessaire pour remédier à un problème relevant de la gestion administrative des caisses.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 La commission adopte l’amendement.
 
@@ -1229,7 +1186,6 @@ M. Sébastien Peytavie (EcoS). Je maintiens cet amendement de Marie-Charlotte Ga
 La commission rejette l’amendement.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 Puis elle adopte l’article 17 quater non modifié.
 
@@ -1254,7 +1210,6 @@ Ce dispositif ne peut être la seule réponse à la crise du secteur. Il est boy
 M. le président Frédéric Valletoux. Nous avions eu un long débat à ce sujet en première lecture. Nous connaissons les limites de ce dispositif, auquel nous avons apporté des modifications concernant notamment les conditions d’adressage, le nombre de séances et la rémunération des professionnels. Sans en attendre de miracle, reconnaissons qu’il permet d’apporter un suivi psychologique à un plus grand nombre de personnes.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 La commission adopte l’article 17 sexies non modifié.
 
@@ -1287,7 +1242,6 @@ Amendement AS551 de Mme Anaïs Belouassa-Cherifi.
 Mme Anaïs Belouassa-Cherifi (LFI-NFP). La soumission chimique, cette pratique ignoble utilisée pour commettre des violences sexistes et sexuelles, est une réalité insupportable. Le procès du mari et des agresseurs de Gisèle Pelicot, dont nous saluons l’immense courage, a révélé l’ampleur du phénomène et l’urgence d’agir. Tout le monde peut être concerné. Le groupe La France insoumise salue l’expérimentation prévue dans cet article, mais considère qu’il faut aller plus loin et plus vite.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 Cet amendement vise à s’assurer de la réalisation de cette expérimentation dans six régions plutôt que trois. Nous devons lutter efficacement contre ces pratiques abjectes, sans limiter nos ambitions : c’est une question de justice et dignité.
 
@@ -1322,7 +1276,6 @@ Amendement AS21 de M. Jérôme Guedj
 M. Jérôme Guedj (SOC). Étant favorables au plafonnement des rémunérations, nous proposons d’instituer une part maximale de contrats intérimaires dans les établissements hospitaliers, qui serait adaptée en fonction de leurs besoins spécifiques.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 Cette proposition reprend une recommandation de la Cour des comptes visant à confier aux ARS, pour chaque groupement hospitalier de territoire, le soin d’élaborer un contingent de contrats de recrutement temporaire de médecins en fonction de la conjoncture.
 
@@ -1351,7 +1304,6 @@ Amendement AS147 de Mme Marie-Charlotte Garin
 M. Sébastien Peytavie (EcoS). Cet amendement de Mme Garin vise à mentionner explicitement les métiers liés à la santé des femmes – notamment les sages-femmes et les conseillères en santé sexuelle – comme faisant partie des spécificités territoriales. Ces professions jouent un rôle essentiel pour répondre aux besoins des patientes, notamment en matière de suivi de grossesse, d’accès à la contraception et de dépistage des pathologies gynécologiques. Elles sont cependant souvent en forte tension, particulièrement dans les zones sous-dotées.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 M. le rapporteur général. Je comprends bien votre intention, mais votre rédaction est peu claire : vous semblez vouloir que les professions liées à la santé des femmes soient reconnues comme des spécificités territoriales. Je vous invite à la réécrire d’ici à la séance publique.
 
@@ -1388,7 +1340,6 @@ Article 18 bis (nouveau) : Ajustements à la réforme du financement des établi
 La commission adopte l’article 18 bis non modifié.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 Article 18 ter (nouveau) : Prise en compte de l’impact de la concurrence transfrontalière dans le calcul du coefficient géographique
 
@@ -1423,7 +1374,6 @@ M. le rapporteur général. Je comprends, mais l’amendement me semble satisfai
 La commission adopte l’amendement.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 Amendement AS334 de M. Cyrille Isaac-Sibille
 
@@ -1454,7 +1404,6 @@ Mme Joëlle Mélin (RN). Il est précisé dans les exposés sommaires que le dir
 M. Nicolas Turquois (Dem). Je comprends bien qu’un manque de produits de santé peut être très préjudiciable pour nos concitoyens et pour les pharmaciens, mais constituer des stocks pouvant aller jusqu’à six mois, hors risques graves, implique de mobiliser beaucoup d’argent. Cette stratégie amènera certaines entreprises, devant fournir beaucoup de stocks qui ne seront pas forcément consommés, à arrêter des productions. Je trouve que ce serait aller trop loin dans la logique de prévention.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Mme Stéphanie Rist (EPR). L’alinéa 6 ne concerne que certains médicaments d’intérêt majeur pour lesquels on ne pourra aller au-delà de six mois, ce qui me paraît assez raisonnable. Il n’est pas question que ce soit pour tous les médicaments, mais pour certaines pathologies. Nous donnerons ainsi à l’ANSM un levier qu’elle a réclamé lors des auditions.
 
@@ -1487,7 +1436,6 @@ L’amendement est retiré.
 Amendements identiques AS354 de M. Yannick Monnet et AS511 de Mme Nathalie Colin-Oesterlé
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 M. Yannick Monnet (GDR). En cas de pénurie, le ministre ne doit pas avoir la faculté, mais l’obligation d’établir une stratégie. Il est impératif qu’il assume ses responsabilités.
 
@@ -1522,7 +1470,6 @@ La commission rejette successivement les amendements.
 Amendements AS428 de M. Yannick Monnet et AS546 Mme Zahia Hamdane (discussion commune)
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 Mme Zahia Hamdane (LFI-NFP). Il s’agit de garantir l’approvisionnement en médicaments en renforçant les sanctions à l’encontre des entreprises pharmaceutiques.
 
@@ -1553,7 +1500,6 @@ M. Sébastien Peytavie (EcoS). Nous ne pouvons tolérer que l’accès de la pop
 Nous proposons donc d’instaurer des pénalités réellement dissuasives – sanctions financières ou name and shame sans limite de temps sur le site de l’ANSM – afin que la santé de la population ne soit pas sacrifiée sur l’autel du profit.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 M. Philippe Vigier (Dem). Disons, pour être rapide, que mon amendement est identique.
 
@@ -1582,7 +1528,6 @@ Cette procédure ne pourra empêcher ni la pénurie de matières premières, ni 
 M. le rapporteur général. Je comprends votre raisonnement, et je me suis moi-même interrogé sur les risques en cas de tarif européen plus élevé que la demande formulée par le laboratoire dans la procédure de droit commun. Mais si le Comité économique des produits de santé (Ceps) a la possibilité de tenir compte des tarifs fixés dans le cadre d’un achat conjoint européen lorsqu’il négocie le prix d’un médicament, il n’en a nullement l’obligation. Si un achat à l’échelle européenne, avec de plus gros volumes, permet d’obtenir de meilleurs prix, pourquoi s’en priver ?
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 Le code de la sécurité sociale énumère les critères dont le Ceps « tient compte » dans la fixation du prix : la mention du prix européen n’en fera pas une valeur à laquelle il faudrait se conformer.
 
@@ -1613,7 +1558,6 @@ La commission adopte les amendements.
 Amendement AS361 de M. Yannick Monnet
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 M. Yannick Monnet (GDR). En fait, nous demandons de la transparence aux entreprises pharmaceutiques, dans un souci de bonne gestion des deniers publics.
 
@@ -1642,7 +1586,6 @@ L’amendement AS514 étant retiré, la commission adopte les amendements AS612 
 Amendement AS131 de M. Sébastien Peytavie
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 M. Sébastien Peytavie (EcoS). Il s’agit de limiter les risques d’explosion des prix des médicaments en cas de suspension temporaire des procédures d’inscription et de tarification. En cas d’augmentation injustifiée des prix au-delà de ce plafond, le Ceps pourra décider de rétablir les procédures inscrites dans la loi.
 
@@ -1657,7 +1600,6 @@ Puis elle adopte l’article 19 modifié.
 La réunion s’achève à vingt heures dix.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 # Présences en réunion
 

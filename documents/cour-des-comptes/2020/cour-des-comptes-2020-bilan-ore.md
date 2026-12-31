@@ -71,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE IV L’AMÉLIORATION DES CAPACITÉS D’ACCUEIL ET DE LA RÉUSSITE DES ÉTUDIANTS : UN PREMIER BILAN MITIGÉ — p. 89
@@ -116,7 +115,6 @@ Le lancement des travaux de la Cour a été notifié aux administrations et orga
 Les rapporteurs ont conduit une soixantaine d’entretiens avec les représentants des principales administrations et organismes publics concernés, ainsi qu’avec ceux des conférences (CPU, CGE, CDEFI).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Afin de compléter leurs appréciations sur l’orientation et l’accès à l’enseignement supérieur,
 
@@ -165,7 +163,6 @@ Cette première transformation accomplie, il restait à réussir son intégratio
 Cependant, le processus de maturation n’est pas achevé. L’administration en convient, comme en témoignent les mesures nouvelle prises encore récemment. Les ministères de l’éducation nationale et de la jeunesse et de l’enseignement supérieur doivent dépasser le constat des premiers succès enregistrés. Il s’agit moins de trouver une solution à d’inévitables difficultés ponctuelles que d’interroger la concordance des dispositifs mis en place avec l’esprit de la loi ORE et les attentes des jeunes générations.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Quatre constats s’imposent. La fonction d’orientation dans l’enseignement secondaire, en dépit de progrès notables, est la grande oubliée de cette réforme. La plateforme Parcoursup fonctionne de manière satisfaisante, mais s’expose à des risques qui doivent être impérativement réduits. La procédure d’affectation souffre encore d’un défaut de transparence, seule garante de l’équité. La réussite étudiante, quant à elle, largement financée, fait l’objet d’un manque de suivi qui compromet, in fine, la mesure de son éventuel succès.
 
@@ -202,7 +199,6 @@ Contrairement aux quotas géographiques, les dispositifs visant à introduire da
 Les 867 M€ de dépenses prévus jusqu’en 2022 pour le plan étudiant et la loi ORE ont quasi intégralement bénéficié aux universités. Ils financent les dispositifs de remédiation ouverts aux étudiants n’ayant pas tous les prérequis pour réussir leurs examens (dispositif « oui  si »).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Ces dispositifs semblent a priori efficaces dans certaines formations, bien que les premiers résultats soient très hétérogènes et peu exploitables. Le nombre d’élèves qui en bénéficient est très faible. Les financements n’ont pas été concentrés sur les établissements qui présentaient les plus faibles taux de réussite et des effets d’aubaine ont été constatés. Des marges de progrès importantes existent.
 
@@ -245,7 +241,6 @@ Le délai de mise en œuvre des recommandations suivantes est fixé à la rentr�
 \11. Rendre publics les « algorithmes locaux » utilisés par les commissions d’examen des vœux pour l’ensemble des formations proposées (MENJ et MESRI).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 \12. Proposer un outil d’aide à l’orientation permettant d’analyser les classements, afin de permettre aux candidats d’accroître leur chance d’accéder à la formation de leur choix et lutter contre l’autocensure (MESRI).
 
@@ -270,7 +265,6 @@ Le présent rapport, commandé par le Comité d’évaluation et de contrôle de
 [^1]: 1 Ministère de l’enseignement supérieur, de la recherche et de l’innovation, note flash du SIES n° 18, Parcours et réussite en licence et en PACES : les résultats de la session 2016, novembre 2017. 2 Cf. Annexe n° 2. 3 Cf. Cour des comptes, Rapport public annuel 2012, La Réussite en licence : le plan du ministère et l’action des universités, La Documentation française, février 2012, rapport public thématique, Gérer les enseignants autrement, La Documentation française, octobre 2017, rapport public thématique, Admission post-bac et accès à l’enseignement supérieur, La Documentation française, octobre 2017, disponibles sur www.ccomptes.fr.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le premier enjeu du présent rapport concerne le renforcement de l’accompagnement des élèves dans leur choix d’orientation, condition sine qua non de leur réussite future dans le supérieur. L’article D. 331-23 du code de l’éducation définit l’orientation comme « le résultat du processus continu d’élaboration et de réalisation du projet personnel de formation et d’insertion sociale et professionnelle que l’élève de collège, puis de lycée, mène en fonction de ses aspirations et de ses capacités ». La Cour estime que les intentions portées par la réforme sont imparfaitement traduites dans la réalité (chapitre 1).
 
@@ -295,7 +289,6 @@ L’amélioration de l’accompagnement à l’orientation des lycéens est pré
 [^4]: 4 Crédoc, Aider les jeunes à mieux identifier leurs goûts et motivations personnelles : Un levier pour améliorer l’orientation, Cnesco, 2018. 5 Décret n° 2018-614 du 16 juillet 2018 modifiant les dispositions du code de l'éducation relatives aux enseignements conduisant au baccalauréat général et aux formations technologiques conduisant au baccalauréat technologique et arrêtés du 16 juillet 2018 relatif à l'organisation et aux volumes horaires des classes de seconde, première et terminale des lycées d'enseignement général et technologique et des lycées d'enseignement général et technologique agricole.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### I - Une amélioration centrée sur l’année de terminale
 
@@ -340,7 +333,6 @@ Au total, si le doublement des professeurs principaux a indéniablement permis u
 [^8]: 8 Cour des comptes, sondage professeurs principaux : 83 % des professeurs principaux de terminale déclaraient être en binôme durant l’année 2018-2019. 9 CNESCO, décembre 2018 : l’accompagnement de l’orientation dans les établissements : 70 % des proviseurs qui n’ont pas mis en place cette mesure l’expliquent par cette difficulté à trouver des volontaires. 10 Cour des comptes, sondage professeurs principaux. 11 Sondage CSA pour la Cour des comptes, septembre 2019. 12 Sondage CSA pour la Cour des comptes, septembre 2019. 13 Cour des comptes, sondage professeurs principaux. 14 Sondage CSA pour la Cour des comptes, septembre 2019.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### B - Une mise en place des semaines de l’orientation très inégale
 
@@ -371,7 +363,6 @@ Un autre apport recherché par la création de la plateforme Parcoursup est le r
 [^24]: 24 Cour des comptes, professeurs principaux et sondage CSA pour la Cour des comptes, septembre 2019. 25 Sondage CSA pour la Cour des comptes, septembre 2019. 26 Article D. 331-64-1 du code de l’éducation modifié par le décret du 21 février 2018.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### D - La mise en place incertaine d’un créneau consacré à l’orientation
 
@@ -400,7 +391,6 @@ De nombreuses familles, notamment dans les milieux les moins favorisés, se repo
 [^29]: 29 Référé publié en mars 2020. 30 Sondage CSA pour la Cour des comptes, septembre 2019. 31 Arrêté du 21 novembre 2018. 32 Voir Annexe n° 3. 33 Sondage CSA pour la Cour des comptes, septembre 2019. Terminologie de l’institut de sondage CSA. 34 IGEN, Analyse de l'orientation et des poursuites d'études des lycéens à partir de la procédure Admission post-bac, octobre 2012.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Or, bien qu’elle soit l’affaire de toute la communauté éducative selon les textes, la qualité de l’accompagnement à l’orientation varie fortement selon les établissements et même selon les classes au sein d’un même lycée. L’orientation peut être un sujet dont l’équipe éducative s’est pleinement emparée ou qu’elle a au contraire moins approfondi.
 
@@ -435,7 +425,6 @@ Une seconde option, complémentaire et plus opérationnelle, pourrait consister 
 [^38]: 38 Voir Annexe n° 3 ainsi que la circulaire relative aux missions du professeur principal du 11 octobre 2018. 39 Sondage CSA pour la Cour des comptes, septembre 2019. 40 CHARVET, Pascal, LUGNIER, Michel, LACROIX, Didier, Refonder l’orientation, un enjeu État-régions ; juillet 2019. 41 C’est-à-dire modifier le décret du 14 août 2014, qui liste les heures d’enseignement par catégorie d’enseignant. 42 La Cour, dans son rapport public thématique, Gérer les enseignants autrement, La Documentation française, octobre 2017, disponible sur www.ccomptes.fr, relevait ainsi que tout travail de l’enseignant autre que celui de faire cours n’est pas identifié dans son temps de service, ce qui est doublement dommageable, pour l’enseignant qui ne peut pas voir son implication pleinement reconnue, et pour le chef d’établissement qui est tributaire de la bonne volonté des enseignants.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Par ailleurs, les inspections doivent prendre part à la valorisation de cette mission en lui attribuant une place essentielle dans l’évaluation de l’ensemble des professeurs, avec une attention particulière pour celle des professeurs principaux43.
 
@@ -472,7 +461,6 @@ Il est impératif de développer la formation initiale et continue des professeu
 [^45]: 45 CNESCO, décembre 2018, l’accompagnement de l’orientation dans les établissements. 46 Cour des comptes, sondage professeurs principaux. 47 Cour des comptes, sondage professeurs principaux : seule la moitié des professeurs principaux de terminale s’estiment, par ailleurs, satisfaits de la formation reçue. 48 Par exemple, le rapport Renforcer l'orientation active - Pour une transition réussie du lycée vers l'enseignement supérieur, Délégation interministérielle à l’orientation, Juillet 2009. 49 Mis en place par le décret n° 2019-935 du 6 septembre 2019 portant création d'une allocation de formation aux personnels enseignants relevant de l'éducation nationale dans le cadre de formations suivies pendant les périodes de vacances des classes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### 4 - Une responsabilité des différents acteurs de l’orientation à clarifier
 
@@ -509,7 +497,6 @@ La loi ORE et le plan étudiant ont pour champ d’application le continuum « -
 [^54]: 54 En vertu de la loi du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale. 55 Par la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Une plus grande information des collégiens sur les différentes formations et métiers auxquels les voies générales, technologiques et professionnelles donnent respectivement accès permettrait d’éclairer davantage les différentes possibilités d’orientation et de diminuer le poids des représentations en mettant en avant les mérites respectifs de chaque voie56. Il apparaît à ce titre nécessaire de poursuivre les efforts de revalorisation de la voie professionnelle pour mieux la présenter auprès des collégiens comme une filière de réussite. L’image de cette voie est en effet encore affectée par une offre de formation inadaptée, caractérisée notamment par un émiettement des spécialités et des formations aux débouchés faibles mais aux capacités élevées qui accueillent des élèves qui ne les ont pas demandées57. La réforme du lycée professionnel mise en place à partir de 2019, qui réorganise la seconde professionnelle autour de familles de métier, devrait à cet égard diminuer les affectations par défaut et éviter une spécialisation trop précoce. La Cour, dans son référé de 2020 sur le lycée professionnel58, propose d’approfondir ce mouvement en rationnalisant l’offre de formation. Elle recommande à ce titre de réduire le nombre de diplômes et de spécialités professionnelles pour accroitre la lisibilité des choix d’orientation à la fin de la troisième, de créer des places dans les filières pourvoyeuses d’emplois, de revoir la carte des lycées et de développer les passerelles et les liens entre les voies professionnelle, générale et technologique.
 
@@ -534,7 +521,6 @@ Des initiatives existent mais elles sont éparses. Certaines universités et for
 [^60]: 60 Selon le dernier test PISA réalisé par l’OCDE (2019), la France est, l’un des pays où le lien entre catégorie sociale et niveau scolaire est le plus élevé, les élèves issus des milieux les plus défavorisés ayant des résultats nettement inférieurs à la moyenne. 61 GUYON, Nina, HUILLERY, Elise, Choix d’orientation et origine sociale : mesurer et comprendre l’autocensure scolaire, LIEPP Report, décembre 2014. 62 Sondage CSA pour la Cour des comptes, septembre 2019. 63 Ministère de l’éducation nationale, Filles et garçons sur le chemin de l’égalité de l’école à l’enseignement supérieur, 2019. 64 Source : Ministère de l’éducation nationale, Direction de l’évaluation, de la prospective et de la performance.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La structuration d’une fonction commune de l’orientation aux ministères de l’éducation nationale et de l’enseignement supérieur et dotée d’un budget pérenne (cf. chapitres 2 et 4) favoriserait une plus grande coordination des différents acteurs et dispositifs, un suivi plus précis des différents publics et une plus grande valorisation des données contenues dans la plateforme Parcoursup. Elle permettrait aussi de davantage différencier les moyens de la politique d’orientation en faveur des territoires et des publics les plus fragiles, en s’inspirant par exemple du programme Aimhigher britannique (cf. Annexe n°17). Elle favoriserait un continuum de la politique d’orientation dans la sphère éducative65.
 
@@ -581,7 +567,6 @@ En 1992, quatre instituts nationaux polytechniques (INP) créent une plateforme 
 Face à la contestation croissante du dispositif APB durant l’été 2017 (voir Annexe n° 2), le MESRI décide de transformer APB en Parcoursup, marque qu’il dépose dès 2018. Invoquant la continuité du service, le ministère a décidé de lancer le dispositif dès octobre 2017, soit un semestre avant la promulgation de la loi ORE, qui en est la traduction juridique. Les critiques émises par la Cour en 2017 à l’issue de son contrôle de l’association pour la promotion des concours communs polytechniques (APCCP), association loi 1901 responsable de la maîtrise d’œuvre de la plateforme APB67, ont conduit le MESRI68, dans le cadre de la loi ORE, à remplacer l’association par un service à compétence nationale (SNC) « Parcoursup », rattaché à la direction générale de l’enseignement supérieur et de l’insertion professionnelle  (DGESIP).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le système d’information (SI) qui forme l’ossature de Parcoursup est en fait l’héritier direct de celui de la plateforme Admission post-bac (APB). En effet, bien que présenté comme un nouveau dispositif d’affectation, le cœur du SI n’a été que peu modifié entre APB et Parcoursup. L’infrastructure informationnelle demeure identique à plus de 72 %69 et les points d’articulation entre les tables et variables clés ont été peu modifiés70. Dans l’économie générale d’un SI, une telle proportion est considérable. Le MESRI a confirmé ce pourcentage en indiquant que « près de 30 % du code de la plateforme anciennement APB a été réécrit ».
 
@@ -618,7 +603,6 @@ Au-delà de l’audit automatisé du code source, les investigations « manuelle
 [^72]: 72 Cf. la section de l’Annexe n° 7 relative à l’audit du code de Parcoursup. 73 Parcoursup a été reconnu opérateur de service essentiel et a donc fait l’objet d’un audit de sécurité. 74 Il s’agit ici de la documentation dans le code source lui-même destinée aux développeurs informatiques.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Le code de Parcoursup présente un niveau de complexité anormalement élevé. Les composantes complexes76 représentent 27 % du volume de code, ce qui est bien plus élevé que le plafond de 5 à 7 % recommandé par les standards des professionnels du secteur. Avec un tel niveau de complexité, la mise en œuvre d’évolutions fonctionnelles risquent d’introduire des erreurs. Le ministère ne partage pas cet avis et invoque la complexité du système d’enseignement français et la variété des parcours proposés. Pour la Cour, le code source devrait être restructuré afin de réduire le nombre de ses composantes complexes77.
 
@@ -655,7 +639,6 @@ En raison de la sensibilité des données personnelles collectées, la sécurit�
 [^79]: 79 Par exemple, tables en « a » pour les admissions, en « b » pour la base centrale des nomenclatures de l’éducation nationale, en « c » pour le classement des candidats, en « d » pour l’aide à la décision, etc. Se reporter à l’archive électronique ouverte de la Cour pour les détails concernant la nomenclature des catégories de tables. 80 Voir Annexe n° 6. 81 Un audit complet de la sécurité du SI est proposé en Annexe n° 7.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les équipes de Parcoursup disposent d’un responsable de la sécurité de systèmes d’information (RSSI) rattaché au pôle informatique. Au vu de la taille de l’équipe, ce choix est en conformité avec les usages du secteur. Cependant, il serait de bonne pratique de rattacher le RSSI directement à la directrice du SCN, afin de garantir son indépendance vis-à-vis du directeur technique.
 
@@ -686,7 +669,6 @@ Le MESRI devrait s’assurer sans tarder de la mise en conformité de Parcoursup
 [^83]: 83 « Les données à caractère personnel doivent être: […] c) adéquates, pertinentes et limitées à ce qui est nécessaire au regard des finalités pour lesquelles elles sont traitées (minimisation des données) » (http://www.privacy-regulation.eu/fr/5.htm). 84 Dans l’optique de déterminer si ces redoublants ont été discriminés de manière négative par certaines formations (cf. Chapitre III ), la Cour a procédé à l’analyse des scolarités des néo-bacheliers au titre de Parcoursup 2019. Il apparaît que 56 437 candidats triés ont redoublé leur classe de première et/ou de terminale, et que 594 915 n’ont pas redoublé (cf. tableau des variables associées aux candidats de l’Annexe n° 8 :). 85 Après examen de la fonction du SCN, les principales hypothèses de calcul au titre de l’année 2019 ne reflètent pas avec exactitude les critères du CROUS (voir : https://www.aide-sociale.fr/simulation-montant-bourse-crous/) : le calcul des points à charge ne prend pas en compte le critère d’éloignement du domicile vis-à-vis d’une formation donnée et se révèle donc inexact. Par contraste, le simulateur du CROUS prend bien en compte ce critère de distance (voir : https://simulateur.lescrous.fr/). 86 Une refonte complète du code de Parcoursup pourrait constituer un facteur de sécurité supplémentaire pour s’assurer, par construction, du respect des réglementions relative à la protection des données (voir supra).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### D - Un outil à inscrire dans une véritable gouvernance d’ensemble
 
@@ -717,7 +699,6 @@ Comme indiqué dans le schéma n° 1 ci-après, les acteurs de Parcoursup se ré
 [^88]: 88 C’est ainsi que le projet se définit lui-même dans la note « Gouvernance Parcoursup » communiquée par le MESRI. 89 La note « Gouvernance Parcoursup » précise que ces méthodes « se veulent plus pragmatiques que les méthodes traditionnelles, impliquent un maximum le demandeur et permettent une grande réactivité à ses demandes. Elles reposent sur un cycle de développement itératif, incrémental et adaptatif ». 90 Le lancement du dispositif date d’octobre 2017 alors même que la loi ORE, qui en est la traduction juridique, n’est promulguée que le 18 mars 2018.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : gouvernance Parcoursup
 
@@ -746,7 +727,6 @@ Conscient de l’enjeu que représente l’orientation, le MESRI a tenté d’ap
 [^91]: 91 Le ministère chargé de l’éducation nationale a indiqué que trois bureaux, la mission « prévention des discriminations et égalité fille garçon » et la chargée de projet « bac 2021 » ont été associés à la mise en place de la réforme.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Cette nouvelle prise en compte de l’orientation témoigne d’une volonté manifeste de l’appréhender différemment, et de l’ouvrir sur l’ensemble de la période post-bac. Il est vrai que Parcoursup n’épuise pas la question, qui continue après la licence, en particulier en master, et le ministère gère également le portail « trouvermonmaster.gouv.fr » au fonctionnement un peu analogue. Outre le fait qu’elle nécessitera forcément des moyens humains supplémentaires, il faut toutefois voir deux limites dans la démarche initiée.
 
@@ -785,7 +765,6 @@ Ce travail de qualification réciproque est nécessaire au fonctionnement de l�
 [^93]: 93 Voir A. CASILLI, Antonio, En attendant les robots. Enquête sur le travail du clic, Éditions du Seuil, 2019. 94 Par exemple, les informations sur les formations sont présentées de façon uniforme sur la plateforme, ce qui facilite la prise de décision des élèves. 95 Le « dossier » de candidature Parcoursup suit toujours le même format et ses principaux éléments ne sont renseignés qu’une seule fois pour toutes les formations présentes sur la plateforme. Une exception à cette règle est le projet de formation motivé qui doit cibler chaque formation choisie. Toutefois, cet élément du dossier, en raison de sa complexité, est rarement utilisé par les formations pour classer les candidatures (cf. chapitre 3). 96 À titre d’illustration, l’outil d’aide à la décision proposé par le MESRI permet aux commissions d’examen des vœux de procéder à un tri des candidatures dans le cadre d’un processus normé et automatisé (cf. chapitre 3). 97 Toutefois le risque de captation indirect ne peut être écarté, car des acteurs privés sont susceptibles de détourner une partie des données collectées dans le cadre de la plateforme à des fins mercantiles. La collecte de frais de dossier est un exemple de captation indirecte (voir chapitre 3). Le ministère indique que seulement 3 % des formations sont concernées par les frais de dossier. Selon le MESRI, la transparence sur ces frais et les règles fixées par la charte de la procédure Parcoursup tendent à cet égard à assainir les comportements plutôt qu’à permettre des « détournements ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 À court terme, un renforcement de l’efficacité du dispositif devrait être observé suite à l’obligation imposée à l’ensemble des formations de l’enseignement supérieur reconnues par l’État de rejoindre la plateforme au plus tard en 2020.
 
@@ -828,7 +807,6 @@ La notion de réussite est complexe et fait notamment écho aux différents stad
 [^99]: 99 Source : conférence de rentrée 2019-2020 du MESRI. 100 Cf. Annexe n° 8. Pour les candidats en reprises d’études en 2019, plus de la moitié de ces candidats ont moins de 21 ans et plus des trois-quarts d’entre eux ont moins de 23 ans. Ce constat n’a pas varié de façon importante entre 2017 et 2019. Il y a eu une modeste augmentation des âges de ces candidats en 2019 mais elle concerne moins de 25 % d’entre eux et l’âge du candidat le moins âgé parmi les 10 % des candidats les plus âgés passe de 23 à 28 ans. 101 Sur l’ensemble de ce développement, cf. Annexe n° 8. 102 Pour mémoire, les trois principales actions sont : le renforcement des moyens dévolus à l’orientation dans les lycées, la transformation d’APB en Parcoursup et le mise en œuvre du dispositif « oui si ». 103 Les données relatives aux débouchés professionnels ne sont pas à ce jour intégrés à Parcoursup. 104 En retenant l’hypothèse que les candidats qui ont obtenu un vœu qui recueillait leur préférence ont plus de chance d’être présents à la rentrée que ceux qui obtiennent un vœu « de sécurité ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 - P3 : le taux de réussite parmi les inscrits à la rentrée, estimé à partir des premiers éléments transmis par les universités et les étudiants eux-mêmes105 ;
 
@@ -875,7 +853,6 @@ PARCOURSUP : UNE TRANSITION ASSURÉE, UN SYSTÈME PERFECTIBLE 51
 [^109]: 109 Voir le chapitre 4 présentant la consultation des universités (84 % de réponses complètes au 04/09/2019). La performance est ici calculée en rapportant les étudiants ayant validé leur premier semestre au nombre total d'inscrits pour les années 2017 et 2018.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Il faut donc s’attendre à une augmentation de cette performance sur le long terme puisque la plateforme a vocation à intégrer un nombre croissant de formations. Cet effet n’est pas observé pour l’instant. Par ailleurs, à une échelle d’analyse plus fine, cette mesure de performance peut être influencée par les candidatures multiples au sein de la plateforme. Par exemple, pour les universités, ce taux n’est que de 50 % car nombre de candidats ne confirment pas leur choix si leurs candidatures sont également acceptées par des formations sélectives.
 
@@ -927,7 +904,6 @@ Pour le MESRI, il n’est pas possible, en l’état, de publier davantage le co
 [^113]: 113 Cf. Cour des comptes, rapport public thématique, Admission post-bac et accès à l’enseignement supérieur, un dispositif contesté à réformer, La Documentation française, octobre 2017, disponible sur www.ccomptes.fr. 114 Cf. discours du Président de la République à l'occasion de la conférence #Aiforhumanity du 29 mars 2018 (remise du rapport Villani) : « (…) l’État, pour ce qui le concerne, rendra donc par défaut public le code de tous les algorithmes qu’il serait amené à utiliser au premier rang desquels, Madame la Ministre, celui de Parcoursup, parce que je pense que c’est une pratique démocratique ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les fichiers et lignes de code en SQL ont bien moins été rendus publics que ceux écrits en Java. Or, le langage SQL permet de structurer et d’analyser des données quand le langage Java permet de développer des applications et de mettre en œuvre des calculs algorithmiques en lien avec le SQL. Ainsi, la publication d’éléments codés essentiellement en Java pourrait faire croire que Parcoursup est essentiellement algorithmique, alors que le système est principalement tourné vers les données.
 
@@ -960,7 +936,6 @@ Ainsi, alors même que ces données rendent compte des préférences réciproque
 [^118]: 118 Les agents du SIES se partagent quatre postes avec une mémoire vive moyenne inférieure à 8 Go et moins de 4 cœurs de calcul par poste. À titre de comparaison, un ordinateur bureautique comportant 16 Go de mémoire vive, un disque dur d’1 To de stockage SSD et 8 cœurs de calculs ne coûte que 1 500 euros environ au prix public. 119 Au total, 17 porteurs de projets, dont 14 acteurs académiques (4 à l’étranger), deux services de l’État (le CGET et la DARESE) et une association (Fratelli LAB), ont pu accéder à des données.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Le ministère indique que l’accès des chercheurs aux données nominatives est prévu à « moyen terme », une fois que l’analyse d'impact relative à la protection des données (AIPD) (cf. supra) du traitement Parcoursup sera réalisée. En revanche, en invoquant l’article 28 du RGPD relatif à la sous-traitance, le ministère juge qu’il ne peut traiter les données relatives à l’aide à la décision, aux pré-classements et aux classements des candidats par les formations que sur instruction des responsables de traitement – c’est-à-dire les établissements d’enseignement supérieur – et ne peut donc pas les communiquer aux chercheurs120. La Cour ne partage pas cette interprétation. Premièrement, la position du MESRI n’est pas conforme sur le plan juridique à l’arrêté « ORISUP » : deux des trois données concernées sont explicitement citées dans l’arrêté121 et devraient donc être mises à disposition des chercheurs. Deuxièmement, les classements (définitifs) des candidats sont opérés par le MESRI au travers d’un algorithme national et de quotas sociaux et géographiques dont il a l’entière responsabilité. À tout le moins, les données de classements pour l’ensemble des commissions d’examen des vœux (CEV) devraient donc être rendues accessibles à la communauté scientifique.
 
@@ -989,7 +964,6 @@ Le choix du modèle de plateforme biface pour affecter les candidats est pertine
 En dépit des actions de mise en transparence du ministère, le code de Parcoursup reste à 99 % fermé. La partie publiée demeure d’un intérêt limité pour améliorer la performance du dispositif. Alors qu’elles contiennent des informations précieuses sur ses usagers, les données contenues dans Parcoursup ne font pas l’objet d’une valorisation à la hauteur des enjeux car les moyens sont très insuffisants et l’ouverture aux données trop étroite. Les acteurs de la recherche et de l’innovation, pourtant nombreux dans ce secteur, ne peuvent donc pas apporter de nouvelles connaissances et services dans l’optique de renforcer un accès de qualité au supérieur. De nombreux progrès peuvent être obtenus rapidement en mobilisant les données de façon stratégique.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La Cour formule les recommandations suivantes :
 
@@ -1020,7 +994,6 @@ L’institution des commissions d’examen des vœux (CEV) au sein de l’ensemb
 [^123]: 123 Au titre de l’article L. 612-3 du code de l’éducation, les formations dites sélectives, c’est-à-dire qui peuvent refuser un candidat, sont les CPGE, les STS, les DUT et les autres formations relevant des écoles post bac.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 #### A - Des commissions chargées d’appliquer les « attendus »
 
@@ -1047,7 +1020,6 @@ Le dispositif suppose en dernier lieu que les élèves puissent s’autoévaluer
 [^131]: 131 La licence AES de l’université de Clermont-Ferrand indique par exemple, dans son cadrage spécifique, que le candidat « doit avoir de l’intérêt pour la démarche disciplinaire, et pour la pluridisciplinarité » ; la liste STAPS de l’université d’Aix-Marseille insiste sur la « nécessité de disposer d’un bon sens de l’initiative et faire preuve de créativité ». 132 En particulier pour les attendus précisant la nécessité d’avoir fait des séjours à l’étranger, d’avoir été inscrit dans une classe européenne, ou spécifiant le choix d’options très spécifiques pour le baccalauréat. 133 Comme le souligne le sociologue de l’éducation Paul Lehner, « comme avec APB, des stratégies se développent pour l’orientation sur Parcoursup et cela sert en premier lieu les élèves ayant les capacités de comprendre les attendus des formations du supérieur ». On risque donc de voir se construire « des effets de reproduction sociale ». AEF, dépêche n° 608216. 134 Sondage Cour des comptes, juillet 2019 : 39,9 % des professeurs principaux trouvent les attendus imprécis. 135 Le questionnaire Sciences a donné lieu à 206 831 attestations en 2019, et le questionnaire Droit à 136 984 attestations (contre 118 838 en 2018). Source : MESRI.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Source d’information ayant vocation à être exhaustive, les attendus font question sur leur capacité à constituer, comme annoncé dans la Charte, une « clé de lecture des caractéristiques de chaque formation du supérieur »137, et sur les moyens dont disposent les établissements à mesurer que chaque candidat les respecte réellement138. Cela permet sans doute de mieux comprendre pourquoi les commissions d’examen des vœux, lorsqu’elles paramètrent leur outil d’aide à la décision, pondèrent souvent des critères qui ne sont pas directement énoncés dans les attendus, telle par exemple la moyenne en mathématiques, que l’on retrouve de manière quasi systématique, même pour la formation qui n’y faisait pas allusion dans ses attendus (voir infra). La publication désormais obligatoire, depuis le décret du 26 mars 2019, des « critères généraux » encadrant l’examen des candidatures sera peut-être le moyen d’améliorer la bonne communication entre les attendus et les CEV. Il sera toutefois nécessaire de vérifier le niveau de précisions que les établissements donneront à l’expression de « critères généraux »139.
 
@@ -1072,7 +1044,6 @@ La proposition de loi le 11 juillet 2018, puis celle annoncée le 17 juillet 201
 [^142]: 142 C’est lors de la discussion sur cette loi que le Sénat a adopté, en première lecture, un amendement supprimant la disposition de la loi ORE permettant aux établissements de protéger le secret des délibérations des équipes pédagogiques, et de limiter aux seuls candidats qui le demandent l’accès aux critères, modalités d’examen et motifs pédagogiques qui justifient leur admission ou leur refus d’admission via Parcoursup. Statuant en lecture définitive le 14 mai 2018, l’Assemblée nationale a finalement réintroduit cette disposition. 143 Proposition de loi visant à assurer l’équité dans les critères de sélection et la transparence dans les outils utilisés dans le cadre de Parcoursup, http://www.assemblee-nationale.fr/15/propositions/pion1158.asp suivie de https://education.newstank.fr/fr/article/view/152907/Parcoursup-senateur-prepare-proposition-loi-plus-transparence-algorithmes.html 144 Selon la jurisprudence administrative, le secret des délibérations d’un jury de concours ne se limite pas aux seules appréciations portées par ce dernier sur les mérites de chacune des candidatures. Le Conseil d’État a ainsi jugé qu’en prévoyant par la loi n° 78-753 du 17 juillet 1978 la communication des documents administratifs, le législateur n’avait pas entendu porter atteinte au principe du secret des délibérations et, par suite, permettre la communication tant des documents des délibérations elles-mêmes que de ceux élaborés préalablement par les jurys en vue de leurs délibérés (CE, 17 février 2016, n° 371453).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t116 pages=64 -->
 - **Titre** : Tableau n° 3 : comparaison entre CEV et jurys
@@ -1110,7 +1081,6 @@ Sur la base d’un ensemble d’indicateurs, la Cour a pu mettre en évidence un
 [^153]: 153 Décision n° 2019-021. 154 L’écart moyen est ici mesuré par la formule {écart moyen = ([moyenne des élèves du lycée au bac] – [moyenne des élèves du lycée au contrôle continu]). 155 En 2019, l’OAD du MESRI est utilisé par 33 % des formations, et couvre 66 % des candidats (Annexe n° 11). 156 Le calendrier applicable à la procédure Parcoursup prévoit des réunions appelées à se dérouler durant le mois d’avril, lui-même occupé par les vacances de Pâques. Le temps restant est donc très limité et les CEV ne peuvent déroger aux contraintes calendaires imposées par l’ensemble de la procédure.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Le recours accru à l’automatisation fait question, d’abord sur le plan juridique, au regard de la bonne application de l’article 22 du RGPD157, et parce que, comme le rappelle le comité éthique et scientifique dans son rapport de janvier 2020, «  pour les commissions de Parcoursup, la loi oblige à l’examen individuel des dossiers de candidats, autrement dit elle interdit l’automaticité »158 . De plus, il limite considérablement le rôle des CEV, et le temps, pourtant rémunéré (voir infra chapitre 4), qu’elles passeront sur chaque dossier. Finalement, leur travail s’apparente plus à celui d’une commission administrative chargée de trier, de classer et le cas échéant de compléter des dossiers, afin d’établir des listes provisoires. Il y a certes délibération des membres de la commission lors de la prise en main de l’outil, au moment de la fixation des éléments de pondération, mais toute forme de discussion peut ensuite disparaître, ou n’intervenir que de manière anecdotique pour le réexamen de quelques dossiers spécifiques (notes manquantes ou dossier incomplet, par exemple). Dans ce contexte, dans la perspective d’une plus grande transparence, rien ne devrait s’opposer à ce que tous les éléments de paramétrages de l’outil que les CEV utilisent soient rendus publics.
 
@@ -1139,7 +1109,6 @@ En dernier lieu, la CNIL, interrogée sur le dispositif mis en place par la loi 
 [^162]: 162 Cf. Annexe n° 1. 163 « Union nationale des étudiants de France – UNEF », req. n° 1801094. 164 CE, 12 juin 2019, « Université des Antilles », req. n° 427916 et 427919. 165 Propos tenus par Paul Hebert, directeur adjoint à la direction conformité de la CNIL, commission du Sénat du 3 mars 2019. 166 Audition de Mme Marie-Laure Denis, présidente de la Commission nationale de l'informatique et des libertés (CNIL) le 17 juillet 2019.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### 2 - Une publication qui permettrait de gagner en transparence et dont le mode opératoire ne présenterait pas de difficultés particulières
 
@@ -1168,7 +1137,6 @@ L’adhésion de la communauté universitaire autour de cette démarche particul
 Pour être parfaitement complètes, les formations pourraient également préciser si le projet de formation motivé est pris en compte et le nombre de points auquel il peut donner droit, afin d’informer les candidats sur la prise en compte réelle ou non de leur motivation. La publication prévue, à compter de 2020, pour chaque formation, des taux indicatifs de quotas géographiques et boursiers de l’année précédente, qui jusqu’à présent n’étaient pas publiés par les rectorats, et qui modifient parfois substantiellement les classements (voir infra), constituera un autre élément informatif important.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Il faut enfin préciser que, si une évolution en matière de transparence est nécessaire, elle doit concerner l’ensemble des opérateurs intervenant dans le domaine de l’enseignement supérieur, y compris les lycées accueillant des formations post-bac et utilisant un OAD, et pas uniquement les formations universitaires à caractère non sélectif.
 
@@ -1217,7 +1185,6 @@ Six types de critères potentiels de classement, ont été examinés par la Cour
 [^174]: 174 Cf. Annexe n° 6 pour une liste complète.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Note sur la méthode
 
@@ -1267,7 +1234,6 @@ Une donnée d’une autre nature concerne, par ailleurs, la manière dont les CE
 Plus généralement, pour les quatre formations analysées, la logique des pré-classements a essentiellement porté sur les résultats scolaires et le dossier des élèves (poids agrégé des critères de résultats supérieurs à 60 %).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Une analyse plus fine permet de décomposer les catégories de critères pour ceux qui ont été prépondérants pour classer les candidats (cf. graphiques en Annexe n° 6). Dans les deux licences, les principaux critères permettant de pré-classer les candidats sont : la moyenne au baccalauréat, qui va jouer pour les candidats en réorientation ou en reprise d’études, la moyenne aux épreuves anticipées de français du bac, qui va jouer pour l’ensemble des candidats, ainsi que la moyenne au contrôle continu en première et en terminale. De manière plus précise, les matières importantes pour expliquer le pré-classement sont par ordre décroissant : l’histoire-géographie, la LV1, l’économie-droit, le français et la philosophie, ainsi que les mathématiques.
 
@@ -1304,7 +1270,6 @@ Le tableau permet également de distinguer les classements opérés manuellement
 Enfin, le tableau 6 permet de visualiser les différences entre pré-classements, qui reflètent le travail des CEV, et les classements (après application des quotas), c’est-à-dire de mesurer l’effet des quotas sur les pré-classements. À titre d’illustration, pour les licences non-sélectives en tension, l’application des quotas fait augmenter le poids majoritaire des critères sociaux et géographiques de 1 et 16 points respectivement.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- tableau id=p076-t130 pages=76 -->
 - **Titre** : Tableau n° 5 : la logique des pré-classements dans les formations sous tension ayant pour vocation l’accueil des bacheliers généraux (Parcoursup 2019).
@@ -1362,7 +1327,6 @@ Si ce choix résulte de la volonté d’améliorer la réussite universitaire et
 Afin de limiter ces deux phénomènes, le législateur a introduit des quotas chargés de garantir l’accès des boursiers et des candidats de l’académie aux formations en tension. Ainsi, après avoir été pré-classées par les commissions d’examen des vœux, les candidatures déposées sur Parcoursup font l’objet d’un filtrage minutieux de la part des rectorats. Ces derniers ont pour mission d’appliquer ces quotas aux listes communiquées par les chefs d’établissement et de modifier ainsi l’ordre d’appel, avant publication sur la plateforme nationale. À ce stade, les candidats disposent alors d’un délai pour choisir, parmi les propositions faites initialement et au fur et à mesure, celle qui se rapproche le plus de leurs attentes.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Cette décision achève normalement la phase principale de la procédure, sauf pour les candidats qui, pour différentes raisons179, n’ont pas reçu de propositions, et qui sont susceptibles de se trouver sans affectation. Ces derniers peuvent alors bénéficier de la phase complémentaire, ou se retourner devant la commission académique d’accès à l’enseignement supérieur (CAAES), instance nouvelle créée par la loi ORE et placée sous l’autorité du recteur.
 
@@ -1401,7 +1365,6 @@ L’introduction d’un classement sur la base des résultats scolaires détermi
 [^182]: 182 Les quotas en faveur des bacheliers professionnels en STS et des bacheliers technologiques en IUT, qui reposent sur un mécanisme différent de celui des quotas de boursiers et de non-résidents, feront l’objet d’une analyse détaillée dans le chapitre 4 (II, C).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Les études statistiques menées par la Cour montrent que ces quotas de boursiers, qui ont été davantage respectés en 2019 en comparaison de 2018183, ont eu un impact faible sur l’accès aux filières en tension, qu’elles soient sélectives ou non184. Ils n’ont en effet modifié que de façon modeste la part des boursiers admis dans ces formations par rapport à la situation qui aurait prévalu en l’absence de quotas (voir graphique et démonstration en Annexe n° 12).
 
@@ -1452,7 +1415,6 @@ En somme, l’introduction de quotas, si elle a le mérite d’accorder une atte
 [^185]: 185 Cour des comptes, sondages élèves.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ###### 2 - Des quotas géographiques aux effets plus évidents
 
@@ -1505,7 +1467,6 @@ la Cour observe que si les quotas géographiques ont un effet majeur pour les cl
 Au total, les quotas géographiques ont globalement produit leurs effets en garantissant l’accès des candidats résidents aux formations non sélectives de leur académie. En revanche, les quotas boursiers ne sont pas suffisants pour garantir l’accès des boursiers aux formations en tension. Il convient donc de développer d’autres instruments en faveur des candidats à l’origine sociale défavorisée.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 #### B - Le cas des étudiants non retenus en phase principale de Parcoursup
 
@@ -1540,7 +1501,6 @@ Création de la loi ORE (sur le fondement des VIII et IX de l’article L. 612-3
 À l’instar de la procédure applicable en matière d’affectation en première année de master, le recteur peut inscrire dans certaines formations du premier cycle les candidats ayant saisi la commission à bon escient. Cette procédure permet de garantir, en toutes circonstances, l’accès à une formation d’enseignement supérieur, quand bien même celle-ci n’aurait pas été demandée, voire envisagée par le candidat, et dès lors que celui-ci a formellement saisi la commission, ce qu’il n’est pas obligé de faire. Apparaissant plus comme une alternative, son existence permet également aux pouvoirs publics de rassurer les familles et de réaffirmer qu’en toutes circonstances, l’accès à l’enseignement supérieur est un droit, et que chaque candidat doit trouver une place quelque part à l’issue du processus d’affectation.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 L’exercice de cette nouvelle compétence ne confie pas réellement au recteur de pouvoir unilatéral de décision, car la proposition d’inscription dans une formation est très encadrée (voir Annexe n° 13) et doit faire l’objet d’un dialogue préalable avec le candidat qui peut ou non accepter la proposition, et le chef d’établissement concerné, au cours duquel ce dernier peut proposer une inscription dans une autre formation qu’il abrite187.
 
@@ -1569,7 +1529,6 @@ La loi ORE modifie les critères d’accès à l’enseignement supérieur, en p
 [^192]: 192 https://etudiant.lefigaro.fr/article/Parcoursup-dans-les-coulisses-d-une-commission-d-acces-a-l-enseignement-superieur_30f02676-a7c3-11e9-b137-d4bc4765ee6b/ 193 Voir Annexe n°8. 194 Assemblée nationale, rapport du 18 juillet 2019 de M. S. Jumel. 195 Il est rappelé que depuis 2019, une nouvelle fiche de liaison est insérée pour les candidats en situation de handicap et le candidat peut ainsi, s’il le souhaite, faire part de l’état de son handicap, et préciser les accompagnements dont il a bénéficié durant son parcours. Cette fiche est exclusivement transmise à la CAAES.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Au bout des deux années de pratique, des dysfonctionnements apparaissent dans le dispositif. Les classements effectués par les formations n’obéissent pas encore à une méthode rigoureuse. Rédigés dans l’urgence et sans véritable recul, les attendus publiés pour chaque formation peinent encore aujourd’hui à livrer des informations réellement exploitables, en particulier par les professeurs principaux de terminale. Ces attendus ne correspondent pas toujours aux paramétrages réalisés ensuite par les commissions d’examen des vœux qui fonctionnent de manière hétérogène, et, en particulier pour les filières non-sélectives, de plus en plus comme des commissions administratives, chargées d’opérer un pré-classement, en s’appuyant sur un outil informatique. Le critère du lycée d’origine est parfois utilisé par les formations, selon des procédés manquant d’objectivité et d’équité. Le refus répété de rendre publics les paramètres automatiques utilisés par les CEV a engendré de nombreux débats, et crée un déficit d’informations préjudiciable à tous les candidats utilisant la plateforme Parcoursup. Rien ne semble devoir s’opposer à ce que ces paramètres soient rendus publics, dès lors que le législateur accepterait de corriger les termes excessivement protecteurs de la loi ORE, à fin d’une plus grande transparence.
 
@@ -1598,7 +1557,6 @@ L’État a prévu de dépenser 867,8 M€ entre 2018 et 2022 en crédits budgé
 [^196]: 196 Le financement de la mise en œuvre de la loi ORE s’est déroulé en deux actes principaux : une première enveloppe de 488 M€ a été annoncée dès la présentation du plan étudiants fin 2017, puis une enveloppe supplémentaire de 369 M€ a été décidée courant 2018. Enfin, en plus de 10 M€ accordés dès 2018, une enveloppe de 37 M€ a été demandée à compter de 2020 par le MESRI afin de financer les augmentations de capacités d’accueil dans les IUT d’Île-de-France. 197 L’objectif d’augmentation des capacités dans les filières en tension est implicite dans la loi ORE. En parallèle des augmentations de capacités du MESRI, le MENJ a créé en 2018 3 700 places en STS représentant une dépense de 5,6 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ### I - Des moyens mal suivis et engageant les finances publiques à long terme
 
@@ -1645,7 +1603,6 @@ Ainsi, courant 2018, le MESRI a augmenté de 48 % les crédits accordés pour la
 [^198]: 198 Même si l’université considère qu’apporter du « beau » à cet espace montre la considération de l’université pour ces étudiants en difficulté. 199 Lettre de notification de crédits supplémentaires de la ministre chargée de l’enseignement supérieur aux universités en juillet 2018. 200 Dont 1 451 places pour les « sur-inscrits » des universités franciliennes. 201 Dont 795 places IUT et 9 678 places en L2, le nombre restant étant des places créées en L1.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 #### B - Des recrutements de personnel sans suivi du ministère
 
@@ -1682,7 +1639,6 @@ Si on prend l’exemple de sept universités qui étaient en déficit en 2017206
 [^206]: 206 Hors université de Lille 1 qui a fusionné avec les universités de Lille 2 et Lille 3 en 2018. 207 Cf. Annexe n° 14 pour l’ensemble des universités.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 <!-- tableau id=p094-t205 pages=94 -->
 - **Titre** : Tableau n° 10 : évolution du résultat agrégé des universités en déficit en 2017
@@ -1733,7 +1689,6 @@ Pour financer la création de places nouvelles, le MESRI a opté en 2018 pour un
 [^208]: 208 Déclaration du 3 juillet 2018 : https://www.aefinfo.fr/depeche/588648.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Au plan national, les écarts de financement sont allés de 604 € par place supplémentaire pour l’université d’Avignon à 5 333 € pour l’université des Antilles. Au sein de l’académie de Toulouse, l’écart a été le plus important avec 657 € pour chacune des 61 places créées à l’INU Champollion, financées sans création de poste209, et jusqu’à 3 169 € pour chacune des 60 places créées à Toulouse 1 avec le recrutement potentiel de deux professeurs.
 
@@ -1783,7 +1738,6 @@ En second lieu, le ministère ne dispose pas de toutes les informations nécessa
 [^210]: 210 C’est le cas par exemple des DUT génie biologique option diététique des universités de Lille et de Clermont-Ferrand. 211 Cf. Annexe n° 14 pour le détail par université.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Le MESRI n’est pas en mesure de s’assurer que les nouvelles places financées accueillent ou non des étudiants en raison des divers canaux d’inscription et de l’absence de système d’information permettant de suivre de manière fine les inscriptions. Face à ces difficultés, et pour l’année 2019-2020, le MESRI a tenu compte du taux de remplissage des formations dans Parcoursup pour financer de nouvelles places en L1 et en L2. Même si le ministère déclare avoir prévu de déployer des procédures permettant d’allouer de manière plus fine les moyens accordés au regard des besoins réels, la Cour observe que les universités devraient en tout état de cause être dotées de systèmes d’information et de procédures plus efficaces. Le recteur dispose seul d’une vision globale des capacités d’accueil tant dans les universités que dans les lycées. Il doit jouer un rôle déterminant sur la fixation des capacités et la cartographie des formations dans son académie. La mise en place du dialogue de gestion État-université est une opportunité qui doit être saisie pour développer un système d’information permettant d’assurer une véritable régulation des moyens accordés aux universités.
 
@@ -1818,7 +1772,6 @@ La mise en place d’une doctrine cohérente de fixation des capacités d’accu
 2°) Le taux de pression sur une formation ne doit pas être l'unique critère pour déterminer sa capacité d’accueil. Il convient d’adapter plus finement l’offre proposée à l’échelle régionale et nationale, en prenant en compte les débouchés offerts et les perspectives réelles d’emplois.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 3°) La structuration du dialogue entre les recteurs et les établissements mériterait d’être harmonisée et, dans la mesure du possible, organisée autour d’un calendrier commun, qui permettrait à l’ensemble des protagonistes concernés, qu’ils soient en lycée ou à l’université, de travailler de concert, et de réfléchir ensemble à l’offre de formation académique, et au besoin de créer de nouvelles places, en respectant réellement les critères précis fixés par le code de l’éducation. À ce titre, la Cour a relevé des bonnes pratiques qui mériteraient d’être diffusées (voir encadré ci-après).
 
@@ -1865,7 +1818,6 @@ Le nombre de bacheliers professionnels a très fortement crû ces dernières ann
 [^215]: 215 Note d’information du SIES, 19 juillet 2019, Le devenir des bacheliers professionnels qui poursuivent des études. Seule la moitié des 14 000 bacheliers professionnels inscrits en première année de licence avaient choisi cette formation comme premier vœu.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Le manque de place pour les bacheliers professionnels en STS pose plusieurs problèmes. En premier lieu, leur taux de réussite en licence est extrêmement faible (3,4 % en 3 ans216) comparé à celui relativement élevé au BTS (la moitié des bacheliers professionnels orientés en STS obtiennent leur BTS en 2 ou 3 ans). En deuxième lieu, les bacheliers professionnels qui renoncent à l’enseignement supérieur faute de proposition en STS ont une probabilité d’emploi moins élevée. Celle-ci est effet de 54 %217 contre 64 % lorsque ces bacheliers sont diplômés d’un BTS218. En dernier lieu, cette orientation contrainte vers l’échec en licence constitue une perte sèche non négligeable pour les finances publiques. Ainsi, pour l’année 2016, le coût net de l’orientation subie en licence des 7 000 bacheliers professionnels qui avaient demandé un STS s’élève à environ 35 M€219, sans compter les coûts difficilement mesurables engendrés par une réorientation220 et un retard d’entrée sur le marché du travail.
 
@@ -1898,7 +1850,6 @@ Contrairement aux quotas de bacheliers professionnels en STS, les quotas ont eu 
 [^223]: 223 67 % des bacheliers professionnels qui ne sont pas reçus en STS n’avaient pas émis d’autres vœux dans l’enseignement supérieur et s’orientent donc sur le marché du travail, où leur taux d’emploi est beaucoup plus faible qu’avec un BTS. 224 28 % en 2008. 225 Le décret du 17 mars 2008 entérine l’admission de droit en IUT pour les élèves ayant obtenu une mention « très bien » ou « bien » au bac technologique et dont le champ professionnel est en cohérence avec le département d’IUT demandé. L'article 33 de la loi du 22 juillet 2013 relative à l'enseignement supérieur et à la recherche prévoit la fixation par les recteurs d'un pourcentage minimal de bacheliers technologiques et professionnels respectivement dans les IUT et les STS. 226 DUTERCQ, Yves, MICHAUT, Christophe, TROGER, Vincent, Politiques et dispositifs d’orientation : un bilan international, Cnesco, 2018 : En 2011, parmi les nouveaux inscrits de licence, 51 % des bacheliers technologiques avaient postulé dans une autre formation mais n’ont pas été retenus.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Au final, l’accueil des bacheliers technologiques et professionnels dans l’enseignement supérieur est en voie d’amélioration grâce à une gestion des capacités d’accueil des différentes filières qui prend davantage en compte leurs spécificités. Ces efforts doivent être accentués compte tenu du nombre de bacheliers professionnels qui se trouvent encore orientés par défaut en licence et de la faible part de bacheliers technologiques en IUT.
 
@@ -1949,7 +1900,6 @@ Le contraste de situation entre des universités désireuses de poursuivre et am
 [^228]: 228 Cf. Annexe n° 16 pour la totalité du classement. 229 Ce chiffre montre que la qualité des étudiants qu’elle accueille devrait lui permettre d’obtenir de meilleurs résultats, même si Paris 2 déclare obtenir un taux de réussite plus important qu’attendu en droit et en économie pour des étudiants identifiés comme fragiles et bénéficiant de dispositifs d’aide à la réussite spécifiques.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ###### 2 - L’absence de dispositifs « oui si » dans certaines universités
 
@@ -1986,7 +1936,6 @@ Dans l’esprit de la loi ORE, les étudiants « oui si » doivent avoir été i
 [^235]: 235 Les universités de Polynésie française et de Nouvelle-Calédonie ainsi que le CUFR de Mayotte ont rendu compte de l’emploi de leurs crédits « oui si » à la Cour. 236 Taux de réussite calculé selon la méthode 3 du MESRI, c’est-à-dire qu’elle intègre uniquement les néo- bacheliers qui, s’étant inscrits en L1 dans l’établissement, se sont réinscrits dans l’établissement les deux années suivantes ou bien qui sont sortis du système universitaire en troisième année. 237 Le taux simulé est calculé par le MESRI/SIES pour chaque établissement. Il correspondant à la réussite qu’on pourrait observer pour l’université si la réussite des différentes catégories d’étudiants était identique à la réussite nationale pour ces mêmes catégories, définies par les critères suivants : sexe, âge du baccalauréat, ancienneté d’obtention du baccalauréat, série du baccalauréat, mention obtenue, catégorie socioprofessionnelle des parents, discipline d’inscription en L1. 238 L’université de Franche-Comté est nommée université de Besançon dans les tableaux de restitutions financières. 239 Alors que le rectorat a précisé au ministère qu’il « n'a que très peu de visibilité sur ce qui a effectivement été fait en 2018-2019 ». 240 Par exemple, une formation de l’université d’Aix-Marseille a appliqué un bonus de 1 à 3 pour les bacheliers généraux, de 0,5 à 1 pour les bacheliers technologiques et de 0,25 à 0,5 pour les bacheliers professionnels.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 La première année de mise en place de Parcoursup, plusieurs formations ont décidé de ne pas tenir de CEV pour protester contre un système jugé sélectif. Elles n’ont donc pas identifié d’étudiants « oui si ». Ce fut le cas à l’université Rennes 1, avec un déploiement dans trois composantes sur neuf, et à l’université d’Avignon dans deux licences sur 18 seulement. L’université de Lorraine, quant à elle, a indiqué n’avoir déployé aucun parcours « oui si » « principalement du fait des mouvements étudiants qui ont affecté le fonctionnement de l’établissement en 2018 au cours du processus d’adoption de la loi ». Au total, cette année-là, 16 134 étudiants identifiés « oui si », soit 5,3 % des étudiants admis en L1, ont accepté la formation souhaitée à condition de suivre des enseignements complémentaires sans incidence sur la durée d’études (« oui si » de catégorie 1) ou avec augmentation de la durée d’études (« oui si » de catégorie 2).
 
@@ -2019,7 +1968,6 @@ Concernant le processus de sélection, il semble inadapté dans le cadre d’une
 [^246]: 246 Sur 40 universités annonçant un total de 45 460 étudiants inscrits en parcours de remédiation, 22 proposent une licence de droit avec dispositif de remédiation. Or, seules 15 de ces 22 facultés ont pu transmettre le nombre d’étudiants inscrits en parcours de remédiation. Ces données apparaissent donc incohérentes et sont difficilement exploitables. 247 Enquête de la Cour des comptes auprès des universités. 248 Les lauréats du NCU ont obtenu en moyenne 90 527 € par an et par lauréat, montant inférieur aux 330 128 € annuels obtenus en moyenne par chaque université en crédits budgétaires « oui si ».
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 #### B - Une amélioration de la réussite pour l’instant difficile à mesurer
 
@@ -2052,7 +2000,6 @@ Cette mesure globale de la réussite ne rend toutefois pas compte de l’efficac
 [^252]: 252 Enquête de la Cour des comptes auprès des universités. 253 L’IGAENR a travaillé sur le taux de réussite au premier semestre car le taux de réussite en licence 2018-2019 n’était pas disponible à la date de rédaction de son rapport. 254 84 % de réponses complètes à l’enquête. 255 Ces taux ont été calculés hors parcours aménagé quel que soit le type de « oui si » déployé, que la durée de la licence ait été allongée ou non, et que l’étudiant ait choisi uniquement des renforcements disciplinaires, ou bien qu’il ait ajouté des modules personnels, tels que des séances de sophrologie, de prise de parole ou de prise en charge de la dyslexie.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 <!-- tableau id=p112-t130 pages=112 -->
 - **Titre** : Tableau n° 14 : taux de réussite des présents à l’examen du premier semestre de L1 en 2019 dans trois filières
@@ -2096,7 +2043,6 @@ Si l’objectif de ce dispositif est louable, il apparaît néanmoins que le pos
 [^257]: 257 Plan étudiants. 258 France Stratégie, La transition lycée-enseignement supérieur, janvier 2017 : http://francestrategie1727.fr/actions/la-transition-lycee-enseignement-superieur
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -2135,7 +2081,6 @@ D’autres évaluations seront nécessaires dans quelques années pour mesurer s
 Le premier enjeu concerne le maintien de l’actuelle distinction entre filières sélectives et filières non sélectives. Selon l’article L. 612-3 du code de l’éducation, les formations dites sélectives, c’est-à-dire qui peuvent refuser un candidat, se limitent au champ des CPGE, STS, IUT et aux autres formations relevant des écoles post bac. Les formations non sélectives sont principalement les licences universitaires. Cette définition purement organique atteint toutefois ses limites car, en réalité, une formation devient sélective lorsque la demande des candidats est plus forte que la capacité d’accueil de la filière concernée. Cela a été le cas en 2019, pour près de 20 % des formations non sélectives en tension, représentant près de 30 % des candidats admis. À l’inverse, une proportion significative des formations sélectives a admis tous les candidats. Une formation de droit parisienne réputée est aujourd’hui largement plus sélective que bien des classes préparatoires. Le critère de la fixation de la capacité d’accueil apparaît comme le vrai facteur déterminant pour établir le caractère sélectif ou non d’une formation.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 Ce décalage entre la définition théorique et la définition réelle de la formation sélective, outre qu’il cristallise de manière peu pertinente le débat public autour de la notion de sélection, entraîne, par ailleurs, des différences de traitement peu justifiées. Ainsi, les quotas géographiques ne s’appliquent pas aux formations sélectives, sans qu’aucune raison puisse justifier que la mobilité géographique soit freinée pour accéder à une licence d’informatique mais soit encouragée pour une CPGE scientifique. Les formations sélectives peuvent quant à elles refuser des candidats, alors que les formations non sélectives sont obligées de les classer, de manière parfois purement formelle, voire inutile lorsque plusieurs centaines de places séparent le dernier admis du dernier inscrit en liste d’attente, le privant de tout espoir d’intégrer la formation. La différence de traitement actuelle entre un IUT peu attractif et la filière STAPS d’un grand pôle régional nécessite une réflexion.
 
@@ -2152,7 +2097,6 @@ Le dernier enjeu concerne la mesure de la réussite étudiante. Les futures éva
 AIE ................ Aide exceptionnelle à l’investissement AIPD………..Analyse d’impact sur la protection des données AJPP .............. Allocation journalière de présence parentale ALSH ............ Accueil de loisirs sans hébergement AM ................ Assistant maternel agréé ANPE ............ Association nationale pour l’emploi ANSSI ........... Agence nationale de la sécurité des systèmes d’information AP .................. Aide personnalisée APAIPPE....... Plan d’aide à l’accompagnement et à l’investissement petite enfance APB ............... Admission post-bac APCCP .......... Association pour la promotion des concours communs polytechniques ASSEDIC ...... Association pour l’emploi dans l’industrie et le commerce BTS ............... Brevet de technicien supérieur CAAES .......... Commission académique d’accès à l’enseignement supérieur CADA ........... Commission d’accès aux documents administratifs CAES ............ Commission académique d’accès à l’enseignement supérieur CAF ............... Caisse d’allocations familiales CAP PE ......... Certificat d’aptitude professionnelle « Petite Enfance » CAS ............... Centre d’analyses stratégiques CASF ............. Code de l’action sociale et des familles CCAS ............ Centre communal d’action sociale CCMSA ......... Caisse centrale de la mutualité sociale agricole CCP ............... Concours commun polytechniques CDAJE .......... Commission départementale de l’accueil des jeunes enfants CEJ ................ Contrat Enfance et Jeunesse CEV ............... Commission d’examen des vœux CGCT ............ Code général des collectivités territoriales CIO ................ Centre d’information et d’orientation CLCA ............ Complément de libre choix d’activité CNAF ............ Caisse nationale des allocations familiales CNIL ............. Commission nationale informatique et libertés COG .............. Convention d’objectifs et de gestion COLCA ......... Complément optionnel de libre choix d’activité CPGE ............ Classe préparatoire aux grandes écoles CPOG ............ Contrat pluriannuel d’objectif et de gestion CREDOC....... Centre de recherche pour l’étude et l’observation des conditions de vie CSP ................ Code de la santé publique DAIPE ........... Dispositif d’aide à l’investissement petite enfance DGCS ............ Direction générale de la cohésion sociale
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 DGESCO ....... Direction générale de l’enseignement scolaire DGESIP ......... Direction générale de l’enseignement supérieur et de l’insertion professionnelle DIPE .............. Dispositif d’investissement petite enfance ESPE ............. École Supérieure du professorat et de l’enseignement INSPE ............ Institut national supérieur du professorat IUT …………Institut universitaire de technologie GVT .............. Glissement vieillesse technicité IEP ................. Institut d’études politiques IGAENR ........ Inspection générale de l’éducation nationale et de la recherche IUT / DUT ..... Institut universitaire de technologie délivre des diplômes universitaires de technologie INP ................ Instituts nationaux polytechniques MENJ ............ Ministère de l’éducation nationale et de la jeunesse MESRI........... Ministère de l’enseignement supérieur de la recherche et de l’innovation OAD .............. Outil d’aide à la décision OCDE ............ Organisation de coopération et de développement économiques ONISEP ......... Office national d'information sur les enseignements et les professions ORISUP......... Système d'information sur l'orientation dans le supérieur PACES .......... Première année commune aux études de santé PIA ................ Programme d’investissement d’avenir PLP ................ Professeur des lycées professionnels PRL ............... Plan réussite en licence PSYEN  ......... Psychologue de l’Éducation Nationale RGPD ............ Règlement général sur la protection des données SCN ............... Service à compétence national SI ................... Systèmes d’information SIES .............. Systèmes d'information et des études statistiques du ministère de l’enseignement supérieur SQL ............... Structured Query Language, en français langage informatique de requête structurée STAPS ........... Sciences et techniques des activités physiques et sportive STS ................ Section de technicien supérieur
 
@@ -2181,12 +2125,10 @@ DGESCO ....... Direction générale de l’enseignement scolaire DGESIP ........
 <!-- /sommaire -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : échange de courriers entre le Président de l’Assemblée nationale et le Premier président
 
 <!-- p. 123 -->
-<!-- entete-page: ANNEXES 123 -->
 
 ##### Annexe n° 2 : éléments relatifs à l’introduction
 
@@ -2205,7 +2147,6 @@ C’est par une circulaire du 24 avril 2017, prise par le directeur général de
 Ce texte, qui se reconnaît lui-même comme n’ayant pas de valeur réglementaire, reprend, en les formalisant davantage, des dispositions régulièrement rappelées dans le « guide admission post-bac » publié annuellement par le ministère chargé de l’enseignement supérieur depuis la mise en place du dispositif APB par l’arrêté du 8 avril 2011. En particulier, il n’apporte aucune réponse au questionnement posé par le tribunal administratif de Bordeaux qui, dans un jugement du 16 juin 2016, avait constaté l’absence de fondement juridique autorisant le recours au tirage au sort, et rappelé le principe selon lequel, pour les candidatures excédant les capacités d’accueil, les inscriptions ne pouvaient être prononcées « qu’en vertu d’une réglementation établie par le ministre chargé de l’enseignement supérieur, en fonction du domicile, de la situation de famille du candidat et des préférences exprimées par celui-ci » .
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Contestée en référé, la demande de suspension de la circulaire du 24 avril 2017 est rejetée dans un premier temps par le Conseil d’État pour défaut d’urgence, avant, finalement, que ce dernier l’annule au fond dans sa décision du 22 décembre 2017. N’interdisant pas, par principe, le tirage au sort, « aucun texte ni aucun principe » ne faisant obstacle à ce qu’on l’utilise, le Conseil relève cependant que l’utilisation de celui-ci « n’a vocation à intervenir qu’à titre exceptionnel, pour départager un nombre limité de candidats, ce qui n’était pas le cas en l’espèce, le départage par tirage au sort ayant concerné plusieurs centaines de candidats ».
 
@@ -2218,7 +2159,6 @@ Le ministère chargé de l’enseignement supérieur annonce finalement, dès la
 Le texte législatif principal, qui a permis la mise en place du dispositif Parcoursup, est la loi n°2018-166 relative à l’orientation et la réussite des étudiants (ORE).
 
 <!-- p. 125 -->
-<!-- entete-page: ANNEXES 125 -->
 
 ###### Les textes réglementaires détaillant la mise en œuvre de la loi ORE
 
@@ -2247,12 +2187,10 @@ Le texte législatif principal, qui a permis la mise en place du dispositif Parc
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 Source: Cour des comptes d’après le JO et le BOEN
 
 <!-- p. 127 -->
-<!-- entete-page: ANNEXES 127 -->
 
 ###### Les phases essentielles de mise en application de la plateforme Parcoursup durant l’année 2018
 
@@ -2274,12 +2212,10 @@ La mise en place de Parcoursup s’est échelonnée tout au long de l’année 2
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Source: Cour des comptes d’après le JO et le BOEN
 
 <!-- p. 129 -->
-<!-- entete-page: ANNEXES 129 -->
 
 ###### Les évolutions apportées à Parcoursup en 2019
 
@@ -2303,7 +2239,6 @@ Plusieurs ajustements, généralement traduits de manière réglementaire, ont e
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : l’évolution de la politique d’orientation en France
 
@@ -2322,7 +2257,6 @@ La loi du 8 juillet 2013 de refondation de l’école de la République propose 
 [^259]: 259 DUTERCQ, Yves, MICHAUT, Christophe., TROGER, Vincent, Politiques et dispositifs d’orientation : un bilan international, CNESCO, 2018
 
 <!-- p. 131 -->
-<!-- entete-page: ANNEXES 131 -->
 
 ###### Une mission d’orientation progressivement confiée à l’ensemble de l’équipe éducative, avec un rôle croissant accordé au professeur principal
 
@@ -2349,7 +2283,6 @@ La volonté de confier la mission d’orientation à une pluralité d’acteurs 
 [^260]: 260 Décret n° 76-1303 du 28 décembre 1976 relatif à l'organisation de la formation et de l'orientation dans les collèges.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Le rôle des professeurs est particulièrement mis en avant : « au cours de ses années de collège, chaque élève fait l'objet d'une observation continue qui permet de mieux adapter l'enseignement à ses besoins et l'aide à préparer son orientation. Cette observation incombe aux professeurs. Les conseillers d'orientation et les conseillers d'éducation y apportent leur concours »261.
 
@@ -2362,7 +2295,6 @@ Toutefois, le décret ne précise aucune obligation horaire hebdomadaire ou annu
 [^261]: 261 Idem. 262 Cour des comptes, rapport public thématique, Le suivi individualisé des élèves, une ambition à concilier avec l’organisation du système éducatif, La Documentation française, février 2015, disponible sur www.ccomptes.fr.
 
 <!-- p. 133 -->
-<!-- entete-page: ANNEXES 133 -->
 
 Au sein de la communauté éducative, une place centrale accordée
 
@@ -2383,7 +2315,6 @@ Prenant la place de l’aide individualisée et des modules instaurées par l’
 Dans les lycées généraux et technologiques, l'horaire prévu est pour chaque élève de 72 heures par année (soit deux heures par semaine sur 36 semaines), avec une inscription dans l’emploi du temps des élèves. La circulaire prévoit cependant des modalités d’utilisation très souples afin de préserver l’autonomie des établissements et donc l’adaptation aux spécificités de leur public d’élèves
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Dans les lycées professionnels, l’accompagnement personnalisé bénéficie de 210 heures sur les trois ans que dure la nouvelle scolarité dans la voie professionnelle, soit environ 2,5 heures hebdomadaires
 
@@ -2414,7 +2345,6 @@ mai 2010.
 [^263]: 263 IGEN, Observations sur les établissements et la vie scolaire en 2011-2012 : Synthèse nationale des rapports de spécialité des inspecteurs d’académie-inspecteurs pédagogiques régionaux ‘’Établissements et vie scolaire, novembre 2012. 264 Cour des comptes, rapport public thématique, Le suivi individualisé des élèves, une ambition à concilier avec l’organisation du système éducatif, La Documentation française, février 2015, disponible sur www.ccomptes.fr. 265 Arrêtés du 16 juillet 2018 relatif à l’organisation et aux volumes horaires de la classe de seconde des lycées d’enseignement général et technologique et des lycées d’enseignement général et technologique agricole, de la classe de première générale et technologique et de la classe de terminale générale et technologique. 266 Soit une enveloppe horaire de 12 heures par semaine et par division en seconde, et 8 h en première et terminale dans la voie générale.
 
 <!-- p. 135 -->
-<!-- entete-page: ANNEXES 135 -->
 
 - IGEN, Analyse de l'orientation et des poursuites d'études des lycéens à partir de la procédure admission post bac, octobre 2012.
 
@@ -2439,7 +2369,6 @@ des étudiants, octobre 2017.
 région, juin 2019.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : sondages d’opinion mis en miroir : analyse croisée des réponses de 3 000 professeurs principaux en terminale et de 3 000 élèves passés par APB et Parcoursup
 
@@ -2468,7 +2397,6 @@ Pour évaluer avec justesse les dispositifs d’affectation APB et Parcoursup et
 [^267]: 267 Pour les étudiants qui n’échouent pas en L1 ou ne se réorientent pas.
 
 <!-- p. 137 -->
-<!-- entete-page: ANNEXES 137 -->
 
 <!-- tableau id=p137-t137 pages=137 -->
 - **Titre** : Tableau n° 15 : critères retenus par la Cour pour constituer l’assiette de référence de l’enquête eu égard aux données relatives aux candidats.
@@ -2499,7 +2427,6 @@ Objectifs du sondage
 Sonder les professeurs principaux est apparu comme un enjeu essentiel car le législateur a souhaité les positionner, notamment à travers la loi ORE, comme les premiers acteurs de l’orientation des élèves.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 La finalité de ce sondage, opéré directement par le Cour, est double :
 
@@ -2528,7 +2455,6 @@ Pour ce seul échantillon, d’autres variables ont également transmises à la 
 [^268]: 268 Part modulable de l’indemnité de suivi et d'orientation des élèves (ISOE). Voir le décret n°93-55 du 15 janvier 1993 instituant une indemnité de suivi et d'orientation des élèves en faveur des personnels enseignants du second degré. Les montants alloués varient suivant la filière et les divisions d’exercice. 269 Voir l’ouvrage de référence : FLEISS, J. L., LEVIN, B. and PAIK, M. C, Statistical Methods for Rates and Proportions, Third Edition, John Wiley & Sons, New York, 2003. 270 Variable « Académie » de la DEPP, structurée en 31 niveaux, soit l’ensemble des académies de France, y compris les académies d’Outre-Mer. 271 Variable « mef7 » de la DEPP, structurée en 12 niveaux. Ces niveaux correspondent aux 3 filières générales, aux filières de la voie technologique regroupées en 7 modalités, ainsi que les filières professionnelles regroupées en deux catégories : les filières de services et les filières de production.
 
 <!-- p. 139 -->
-<!-- entete-page: ANNEXES 139 -->
 
 Le sondage a été réalisé par la Cour sur une période allant du 17 mai au 24 juillet 2019. Le logiciel Sphinx iQ a été utilisé pour procéder à l’administration du questionnaire par email auprès des 10 000 PPT échantillonnés.
 
@@ -2541,7 +2467,6 @@ Les 2 958 observations retenues ont été redressées par la cour avec le logici
 Les réponses ont exclusivement été utilisées de façon anonyme à des fins statistiques, et dans le seul cadre de la présente enquête consacrée à un premier bilan de la loi ORE et réalisée à la demande de l’Assemblée nationale. Les réponses sont disponibles sur l’archive en ligne sous deux formats : une synthèse transversale des principaux résultats mobilisés dans le rapport, ainsi que l’ensemble des résultats bruts anonymes correspondant à l’assiette retenue pour permettre au citoyen intéressé de réaliser ses propres analyses.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : des réorientations toujours plus nombreuses
 
@@ -2564,7 +2489,6 @@ La trajectoire de réorientation la plus fréquente correspond à des réorienta
 L’ensemble des hypothèses et tableaux intermédiaires permettant de reproduire les résultats présentés dans le tableau de synthèse ci-dessous sont proposés sur l’archive en ligne.
 
 <!-- p. 141 -->
-<!-- entete-page: ANNEXES 141 -->
 
 <!-- tableau id=p141-t137 pages=141 -->
 - **Titre** : Tableau n° 16 : évolution du nombre d’étudiants réorientés et des charges financières associées (en €, hormis la dernière colonne en M€) selon la formation initiale
@@ -2590,7 +2514,6 @@ L’ensemble des hypothèses et tableaux intermédiaires permettant de reproduir
 [^272]: 272 Ce poste de coût est supposé stable de 2016 à 2019.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 ##### Annexe n° 6 : la valorisation des données issues d’APB 2017 à Parcoursup 2019 pour répondre aux enjeux de l’enquête
 
@@ -2617,7 +2540,6 @@ Sur un plan mathématique, le modèle appelé régresseur de la forme [y = F(x1,
 Ce modèle (F), peut être obtenu par un algorithme d’apprentissage supervisé à partir des étiquettes (y) et des prédicteurs (x).
 
 <!-- p. 143 -->
-<!-- entete-page: ANNEXES 143 -->
 
 En raison de sa relative facilité d’utilisation273, de son fonctionnement intuitif qui rappelle les arbres de décision humains (voir schéma ci-dessous), de sa bonne performance pour des problèmes de complexité intermédiaire274 et de sa robustesse275, la Cour a fait le choix de recourir à l’algorithme d’apprentissage appelé « forêt d’arbres décisionnels »276. En pratique, le dispositif « ranger » a été employé277.
 
@@ -2634,14 +2556,12 @@ La forêt aléatoire constitue un modèle non-paramétrique adapté à l’infé
 [^273]: 273 La manière dont la forêt est construite n’est pas impactée par les transformations qui conservent l’ordre des variables. 274 Au sens du nombre de prédicteurs employés. 275 Le risque de sur-apprentissage est limité avec cette méthode. 276 Cf. BREIMAN, Léo, Machine Learning, 2001, article cité plus 49 000 fois en octobre 2019 (source : Google Scholar). 277 Proposé sur le langage libre R, « ranger » constitue une implémentation en C++ de l’algorithme originel de Breiman, ce qui conduit à des gains de performance importants. 278 Voir le document http://blog.educpros.fr/didier-delignieres/files/2018/05/Grille-attendus-C3D-V5.pdf pour l’année 2018 et le document http://blog.educpros.fr/didier-delignieres/files/2019/05/Grille-attendus-C3D-2019.pdf pour l’année 2019. Didier Delignières est le président de la Conférence des directeurs d’UFR STAPS. 279 LASSO est l’acronyme de « Least Absolute Shrinkage and Selection Operator ». 280 Les techniques de bootstrap sont des méthodes basées sur une réplication des données obtenue par rééchantillonnage à partir du jeu de données étudié.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : principe de fonctionnement d’un arbre de décision
 
 Source : Cour des comptes.
 
 <!-- p. 145 -->
-<!-- entete-page: ANNEXES 145 -->
 
 Sur un plan plus formel, est entraîné, pour une formation donnée proposée sur la plateforme, un modèle de classement des candidats « y = F(x) », par le biais d’une forêt d’arbres décisionnels de régression [F = { f1, …, fn}] où les étiquettes de supervision (= « y ») correspondent aux pré-classements ou aux classements des élèves et où les prédicteurs (= « x ») sont les variables décrivant les dossiers des élèves ainsi que les variables résultant de l’interaction entre les élèves et la formation (sectorisation géographique et projets de formation motivés par exemple).
 
@@ -2662,7 +2582,6 @@ Une fois la forêt entraînée, les modalités de classement sont obtenues en me
 [^281]: 281 100 arbres par forêt et un nombre de variables testées à chaque division fixée au nombre de prédicteurs divisé par trois et arrondi par le bas. Une optimisation de ces deux hyper-paramètres principaux (ainsi que d’autres secondaires) a été testée pour quelques formations avec le package « tuneRanger » [Probst et al. (2019) Hyperparameters and Tuning Strategies for Random Forest, ArXiv]. Mener une telle optimisation par minimisation de l’erreur quadratique sur les observations out-of-bag (OOB) de F ne conduit pas à des augmentations de performances majeures. Cette méthode n’a donc pas été employée pour gagner en vitesse de calcul. Les OOB constituent les « reliquats bootstrap », soit environ 1/3 des observations non-utilisées pour construire chaque arbre de F. 282 L’indice de Gini n’est pas utilisé car cette mesure est biaisée. 283 Une permutation correspond ici à un changement au hasard de l'ordre de succession des valeurs du critère sous revue.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Pour apporter un niveau de preuve plus élevé sur l’emploi de certains prédicteurs par les CEV, il est possible de calculer une p-valeur284 pour chaque variable suivant la méthode de Altmann285, qui repose sur des permutations des étiquettes associées à un grand nombre de réentrainements du modèle. Le recours à un test de permutation permet de s’assurer que le poids estimé pour un critère ne peut s’expliquer par le hasard.  Cette méthode, très couteuse en calculs, n’a pas été employée pour l’ensemble des formations. Toutefois la Cour y a eu recours ponctuellement pour confirmer l’emploi du critère « lycée d’origine » par certaines CEV.
 
@@ -2681,7 +2600,6 @@ Un candidat (décrit par la variable « g_cn_cod ») candidate à une formation 
 [^284]: 284 En statistique, désigne la probabilité que l’effet observé soit imputable au hasard. 285 Cf. ALTMANN et al, Permutation importance: a corrected feature importance measure. Bioinformatics, 2010. La méthode d’Altmann est implémentée dans le package « ranger ». 286 Chaque importance de variable a été passée à la valeur absolue et divisée par la somme des valeurs absolus des importances calculées pour l’ensemble des variables. La somme des importances normalisées par cette méthode fait donc 100 %. 287 Pour une filière, le signe de la médiane du coefficient de corrélation de rang entre le critère et le (pré-)classement a été utilisé pour représenter le sens majoritaire de l’effet du critère sur le (pré-)classement. Pour une formation, le signe est directement utilisé (prendre la médiane n’est pas nécessaire). 288 Toutefois, dans le cas d’un concours codifié par un « g_ti_cod » donné, plusieurs formations d’affectation sont possibles ; par exemple plusieurs écoles post-bac. La table « a_rec » permet de relier les « g_ti_cod » aux « g_ta_cod ».
 
 <!-- p. 147 -->
-<!-- entete-page: ANNEXES 147 -->
 
 Les étiquettes utilisées (« y »)
 
@@ -2706,7 +2624,6 @@ Ces classements globaux vont refléter les préférences des formations quant au
 [^289]: 289 Lorsque la variable « i_ip_cod » de la table « c_can_grp » est à valeur dans {4 ; 5}. 290 Lorsque le code « i_ip_cod » prend la valeur « 5 ». 291 Lorsque le code « i_ip_cod » prend la valeur « 4 ». 292 Formule employée : [1 – (rang d’ensemble) / (nombre total de candidats)], ce qui revient à mesurer un taux d’accès.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Les variables relatives aux candidats (« x »)
 
@@ -2731,7 +2648,6 @@ Un corpus de mots-clés a ensuite été constitué : celui-ci consiste en 26 lis
 Dans une deuxième approche, chaque filière a été caractérisée à l’aide de son intitulé et des descriptions renseignées par les responsables des établissements proposant ce cursus. Ces caractéristiques ont été transformées en variables numériques, puis utilisées pour réaliser un arbre de classification. Une table qui recense l’ensemble des distances inter-formations a été tirée de ces opérations. Un croisement entre le tri thématique des formations, obtenu à l’étape précédente, et ces distances, a finalement permis d’obtenir une mesure de la distance entre les classes de la classification UNESCO.
 
 <!-- p. 149 -->
-<!-- entete-page: ANNEXES 149 -->
 
 Les outils construits à l’issue de ces deux étapes préliminaires ont finalement été utilisés pour
 
@@ -2760,7 +2676,6 @@ Lecture : de 0 si les formations sont totalement différentes, à 2 si les forma
 [^293]: 293 Lecture : 1 si la classe prédite est identique à la classe de la formation de candidature, 0 sinon. 294 Formule explicite pour l’indice continu :
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : relation entre les taux de mentions « très bien » et les écarts de notation entre les lycées d’origine des candidats
 
@@ -2771,21 +2686,18 @@ Source : Cour des comptes à partir des données APB 2017
 L’analyse des classements à l’échelle des formations parmi les plus attractives
 
 <!-- p. 151 -->
-<!-- entete-page: ANNEXES 151 -->
 
 ###### Graphique n° 3 : critères de pré-classements employés par les deux licences en droit les plus attractives en 2019
 
 Source : Cour des comptes à partir des données Parcoursup 2019
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : critères de pré-classements employés par les deux prépa MPSI les plus attractives en 2019
 
 Source : Cour des comptes à partir des données Parcoursup 2019
 
 <!-- p. 153 -->
-<!-- entete-page: ANNEXES 153 -->
 
 L’analyse des classements à l’échelle des filières les plus emblématiques
 
@@ -2811,7 +2723,6 @@ L’analyse des classements à l’échelle des filières les plus emblématique
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 ##### Annexe n° 7 : l’audit du système d’information (Cour, notamment en lien avec des sociétés spécialisées pour l’audit de l’application Parcoursup)
 
@@ -2840,7 +2751,6 @@ Les résultats montrent que Parcoursup présente un indice de qualité totale de
 [^295]: 295 Fausse erreur identifiée lors de l’analyse qui va donc diminuer les notes artificiellement. 296 Vraie erreur qui n’est pas identifiée par l’analyse et qui va donc augmenter les notes artificiellement. 297 Parcoursup a été reconnu opérateur de service essentiel et a donc fait l’objet d’un audit de sécurité.
 
 <!-- p. 155 -->
-<!-- entete-page: ANNEXES 155 -->
 
 Parcoursup est composé d’un code source public et d’un code source fermé. Malgré sa petite taille, le code source qui a été rendu public et qui est récent présente un niveau de risque comparable au code non public (indice de qualité totale de 2,57 contre 2,42 respectivement). À titre de comparaison, pour les applications de moins de deux ans, le score moyen observé est supérieur à 3,40. Par ailleurs, le code ouvert présente une densité de violations critiques bien plus importante que le code fermé (36,6 violations par millier de lignes de codes contre 3,3 pour le code fermé).
 
@@ -2872,7 +2782,6 @@ De manière générale, toute organisation se doit de définir des moyens de sé
 Les serveurs de Parcoursup sont hébergés sur deux sites physiques.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 Concernant l’accès au site de stockage numéro 1, les mesures de sécurité physiques permettant d’avoir accès aux serveurs sont suffisantes. En effet, ce site de stockage répond à l’ensemble des exigences des professionnels du secteur (badges nominatifs, habilitations différenciées, salles spécifiques). Néanmoins, les serveurs hébergeant les données de Parcoursup ne sont pas physiquement séparés des autres serveurs. En effet, toute personne ayant accès à la salle serveur pourrait avoir accès aux serveurs Parcoursup. Il convient d’installer une grille de protection avec serrure afin de séparer physiquement les équipements.
 
@@ -2889,7 +2798,6 @@ La cartographie réseau est une brique essentielle de la supervision des systèm
 La figure suivante présente la cartographie réseau du système d’information Parcoursup réalisée par la MESRI.
 
 <!-- p. 157 -->
-<!-- entete-page: ANNEXES 157 -->
 
 ###### Schéma n° 3 : cartographie réseau de Parcoursup
 
@@ -2900,7 +2808,6 @@ Les composants de Parcoursup sont systématiquement dédoublés sur deux sites p
 Les informations contenues dans cette cartographie sont exhaustives et permettent d’avoir une vue globale du système d’information.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 Des fragilités en terme de sécurité à renforcer d’urgence
 
@@ -2925,7 +2832,6 @@ La Cour recommande de mettre en place une matrice de séparation des tâches pou
 [^298]: 298 Une élévation des privilèges est un mécanisme permettant à un utilisateur d'obtenir des privilèges supérieurs à ceux qu'il a normalement. 299 Une injection de code est un type d'exploitation d'une faille de sécurité d'une application, non prévue par le système et pouvant compromettre sa sécurité, en modifiant son exécution. Certaines injections de code ont pour but d'obtenir une élévation des privilèges, ou d'installer un logiciel malveillant. 300 En clair : données sensibles non chiffrées. 301 Un mécanisme cryptographique obsolète est un chiffrement dont les limites techniques ont été exploitées. Il peut notamment s’agir de chiffrements réversibles.
 
 <!-- p. 159 -->
-<!-- entete-page: ANNEXES 159 -->
 
 Les équipes techniques se partagent des habilitations à trop haut privilèges
 
@@ -2954,7 +2860,6 @@ Cette politique de sauvegarde est en adéquation avec les différents référent
 [^302]: 302 Un mécanisme pseudo synchrone recopie les données de manière quasi-instantanée.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 ##### Annexe n° 8 : une mesure globale de la qualité de l’accès à l’enseignement supérieur (Cour)
 
@@ -2985,7 +2890,6 @@ Cette annexe présente les comptages détaillés nécessaires au calcul de la pe
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: ANNEXES 161 -->
 
 D’APB à Parcoursup : une surestimation des taux d’affectation
 
@@ -3002,7 +2906,6 @@ En regroupant l’ensemble des procédures d’admission d’APB 2017 sur les m�
 [^303]: 303 Ce commentaire est inséré directement dans le code source et n’est pas disponible dans la base de données.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 <!-- tableau id=p162-t137 pages=162 -->
 - **Titre** : Tableau n° 20 : évolution du ratio du nombre d’inscrits à la rentrée académique sur le nombre d’affectés de 2017 à 2019.
@@ -3023,7 +2926,6 @@ En regroupant l’ensemble des procédures d’admission d’APB 2017 sur les m�
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: ANNEXES 163 -->
 
 ###### La réussite n’implique pas nécessairement une bonne orientation
 
@@ -3044,7 +2946,6 @@ En regroupant l’ensemble des procédures d’admission d’APB 2017 sur les m�
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ###### L’évolution de la performance d’affectation suivant les profils des candidats
 
@@ -3109,20 +3010,16 @@ La performance P1, qui mesure le taux d’affectation, est ici calculée de faç
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: ANNEXES 165 -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 [^304]: 304 Cf. notamment la table des profils « g_pro » croisée avec la table des candidats « g_can », ainsi que la table des scolarités « i_can_sco » croisée avec les tables « g_can » et « i_niv_etd », la table des niveaux d’études.
 
 <!-- p. 165 -->
-<!-- entete-page: ANNEXES 165 -->
 
 Source : Cour des comptes à partir d’APB et Parcoursup pour le calcul des affectés et des candidats (voir premier tableau de cette annexe pour les modalités de calcul). Certains profils rapportés dans cette table ne s’excluent pas mutuellement. À titre d’exemple, un candidat de l’Outre-Mer peut être bachelier scientifique, en reprise d’études, et habiter en zone rurale. Par ailleurs, pour certains candidats, des données sont parfois inconnues comme le code INSEE, ici utilisé pour reconstruire la catégorie d’agglomération. Le total des habitants en zones urbaines et rurales est donc légèrement inférieur au nombre total de candidats.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 ###### L’analyse du profil des candidats réorientés et en reprise d’études
 
@@ -3161,7 +3058,6 @@ Source : Cour des comptes à partir d’APB et Parcoursup pour le calcul des aff
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: ANNEXES 167 -->
 
 ##### Annexe n° 9 : le critère du lycée d’origine
 
@@ -3182,14 +3078,12 @@ Recourir au critère du lycée d’origine pour redresser les notes du contrôle
 [^305]: 305 Cf. Annexe n° 8. 306 Cf. Annexe n° 6. 307 Cf. Annexe n° 6. La corrélation de rang de Spearman entre le taux de mentions « très bien » et les écarts de notation est de +0,37, avec une p-valeur inférieure à 2,2 *10-16. 308 Cf. https://www.education.gouv.fr/cid3014/les-indicateurs-de-resultats-des-lycees.html
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 La Cour propose donc, à court terme, de rendre anonyme le lycée d’origine dans Parcoursup, en remplaçant cette variable par une autre variable plus neutre et objective : l’écart de notation entre la moyenne des élèves au contrôle continu et leurs résultats au baccalauréat. À plus long terme, les tendances ici caractérisées soulève la question de la réforme du baccalauréat. Une partie des épreuves du nouveau baccalauréat prendra la forme de contrôle continu, ce qui pourrait éventuellement favoriser une harmonisation plus grande des notes des élèves entre lycées si des procédures adéquates sont mises en œuvre. Toutefois, le contrôle continu « classique » (c’est-à-dire les évaluations hors baccalauréat) perdurera et sera reporté dans le bulletin scolaire, élément constitutif du dossier de candidature des élèves sur Parcoursup. En conséquence, le critère du lycée d’origine pourra encore être utilisé par les CEV pour départager les candidats.
 
 La variable proposée par la Cour pourra s’adapter à cette situation car il subsistera des épreuves terminales du baccalauréat (cf. Annexe n° 11 tableau n° 30).
 
 <!-- p. 169 -->
-<!-- entete-page: ANNEXES 169 -->
 
 ##### Annexe n° 10 : comparaison des recours contentieux entre Parcoursup et APB
 
@@ -3217,7 +3111,6 @@ La variable proposée par la Cour pourra s’adapter à cette situation car il s
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 ##### Annexe n° 11 : analyse de l’outil d’aide à la décision (OAD) du MESRI :
 
@@ -3246,7 +3139,6 @@ Les formations ont favorisé les critères de classement facilement automatisabl
 [^309]: 309 Enquêtes de terrain, analyse des tables relatives à l’OAD ainsi qu’à ses traces d’utilisation (chaque utilisation de l’OAD par les CEV laisse des traces informatiques dans une table spécifique), estimation de l’importance relative des critères de classement facilement automatisable par rapport aux critères « manuels » au travers la mise en œuvre d’une méthode d’apprentissage statistique. 310 Réponse du SCN au questionnaire de la Cour.
 
 <!-- p. 171 -->
-<!-- entete-page: ANNEXES 171 -->
 
 ###### Tableau n° 27 : évolution des usages de l’outil d’aide à la décision (OAD)
 
@@ -3271,7 +3163,6 @@ Les formations ont favorisé les critères de classement facilement automatisabl
 [^311]: 311 Au sens du nombre de codes de formations d’inscriptions (« g_ti_cod ») disposant d’un code moyenne « d_my_cod » dans la table « d_moy_cdt ».
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 <!-- tableau id=p172-t124 pages=172 -->
 - **Titre** : Tableau n° 28 : Parcoursup, un système toujours plus automatisé
@@ -3293,7 +3184,6 @@ Les formations ont favorisé les critères de classement facilement automatisabl
 [^312]: 312 Il s’agit de la terminologie employée dans le SI lui-même. 313 Verbatim du commentaire de la variable « g_tg_flg_mod » tiré de la base de données 2019 : « Les assignations des candidats à ce groupe sont-elles modifiables par les utilisateurs (assignation manuelle) ? ». On en déduit que lorsque la variable prend la valeur zéro les assignations des candidats au groupe concerné sont automatiques.
 
 <!-- p. 173 -->
-<!-- entete-page: ANNEXES 173 -->
 
 <!-- tableau id=p173-t137 pages=173 -->
 - **Titre** : Tableau n° 29 : évolution entre 2017 et 2019 des paramétrages des matières par les commissions d’examen des vœux (CEV) dans le cadre de l’OAD du MESRI
@@ -3322,7 +3212,6 @@ Les formations ont favorisé les critères de classement facilement automatisabl
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 <!-- tableau id=p174-t137 pages=174 -->
 - **Titre** : Tableau n° 30 : paramétrages des matières opérés par les CEV dans le cadre de l’OAD du MESRI et autres caractéristiques de ces matières influençant les classements
@@ -3353,7 +3242,6 @@ Les formations ont favorisé les critères de classement facilement automatisabl
 [^314]: 314 La p-valeur associée est inférieure à 2,2 * 10-16 pour l’ensemble des 15 corrélations de rang, ce qui indique des corrélations hautement significatives.
 
 <!-- p. 175 -->
-<!-- entete-page: ANNEXES 175 -->
 
 ##### Annexe n° 12 : des quotas aux effets disparates (Cour)
 
@@ -3368,7 +3256,6 @@ Les éléments présentés ci-dessous viennent en appui du chapitre 3 concernant
 Source : Cour des comptes à partir des données Parcoursup 2019. Chaque point du graphique représente une formation d’affectation avec un taux d’accès inférieur ou égal à 99 %. La densité colorimétrique des points est proportionnelle aux nombre de formations concernées. L’axe vertical mesure l’efficacité d’un quota à travers l’écart observé entre le taux de boursier admis effectif et le taux de boursiers candidats. Si les quotas ont un effet, on s’attend à ce que les écarts observés augmentent quand l’intensité des quotas s’accroît. C’est bien le cas mais de façon très modeste (voir graphique et tableau infra pour une preuve détaillée).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 <!-- tableau id=p176-t123 pages=176 -->
 - **Titre** : Tableau n° 31 : analyse détaillée de l’impact des quotas sociaux en 2019
@@ -3390,7 +3277,6 @@ Les bousiers ont bien reçu davantage de propositions en 2019 en comparaison de 
 [^315]: 315 Une corrélation de rang permet de mesurer le degré d’association entre deux variables et cela, sans faire aucune hypothèse sur la relation qui relie ces deux variables. Cette corrélation s’échelonne de façon continue entre -1 et +1. La valeur de +1 signifie que la corrélation est « parfaite » (stricte) et positive, la valeur de 0 quand cette corrélation est nulle, et la valeur de -1 quand la corrélation est « parfaite » et négative.
 
 <!-- p. 177 -->
-<!-- entete-page: ANNEXES 177 -->
 
 <!-- tableau id=p177-t137 pages=177 -->
 - **Titre** : Tableau n° 32 : analyse de l’évolution des propositions faites aux boursiers d’APB 2017 à Parcoursup 2019
@@ -3409,7 +3295,6 @@ Les bousiers ont bien reçu davantage de propositions en 2019 en comparaison de 
 Les quotas n’ont pas joué un rôle direct important sur les boursiers. Toutefois, en comparaison d’APB 2017, Parcoursup 2019 pourrait avoir entraîné un effet « psychologique » positif sur l’acceptation des candidatures des boursiers au sein des formations les plus attractives (voir les deux tableaux infra). Il est donc possible que la réforme ORE ait joué un rôle positif sur les boursiers en réduisant l’autocensure parmi les boursiers les plus méritants sur le plan scolaire.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 <!-- tableau id=p178-t137 pages=178 -->
 - **Titre** : Tableau n° 33 : analyse de l’admission des boursiers en fonction de l’attractivité des formations en 2019.
@@ -3427,7 +3312,6 @@ Les quotas n’ont pas joué un rôle direct important sur les boursiers. Toutef
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: ANNEXES 179 -->
 
 <!-- tableau id=p179-t137 pages=179 -->
 - **Titre** : Tableau n° 34 : analyse de l’admission des boursiers en fonction de l’attractivité des formations en 2017.
@@ -3451,14 +3335,12 @@ Les quotas géographiques, qui fixent des limites maximales pour les non-réside
 [^316]: 316 La corrélation de rang entre les écarts entre proportion de résidents admis et proportion de résidents candidats d’une part, et les quotas géographiques d’autre part, est de -0.54, ce qui est une valeur très élevée. La p-valeur associée est inférieure à 2,2×10-16, ce qui signe un effet hautement significatif.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 ###### Schéma n° 5 : impact des quotas géographiques en 2019 dans les formations en tension
 
 Source : Cour des comptes à partir des données Parcoursup 2019. Chaque point du graphique représente une formation d’affectation avec un taux d’accès inférieur ou égal à 99 %. La densité colorimétrique des points est proportionnelle aux nombre de formations concernées. L’axe vertical mesure l’efficacité d’un quota à travers l’écart observé entre la part des résidents admis et la part des résidents candidats. Si les quotas ont un effet, on s’attend à ce que les écarts observés augmentent quand l’intensité des quotas croît, ce qui correspond ici au cas où le taux maximal de non-résidents est faible. Cet effet est bien observé sur un plan graphique (voir cette figure) et statistique (voir note de bas de page supra). Les quotas géographiques ont dont eu un effet significatif.
 
 <!-- p. 181 -->
-<!-- entete-page: ANNEXES 181 -->
 
 ##### Annexe n° 13 : la commission d’accès à l’enseignement supérieur (CAAES)
 
@@ -3476,12 +3358,10 @@ Source : Cour des comptes à partir des données Parcoursup 2019. Chaque point d
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: ANNEXES 183 -->
 
 Source : Cour des comptes
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 ##### Annexe n° 14 : tableaux relatifs au chapitre 4
 
@@ -3557,10 +3437,8 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: ANNEXES 185 -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 <!-- tableau id=p186-t100 pages=186 -->
 | Intitulé de l'université | Résultat 2016 | Résultat 2017 | Résultat 2018 | Évolution 2017 - 2018 | Dotation globale ORE 2018 | Contribution ORE au redressement (2)/(1) |
@@ -3584,7 +3462,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: ANNEXES 187 -->
 
 <!-- tableau id=p187-t123 pages=187-188 -->
 - **Titre** : Tableau n° 37 : projets de l’action « nouveaux cursus à l’université »
@@ -3637,12 +3514,10 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après les données de l’agence nationale pour la recherche *porteur de projet également porteur d’un projet Idex ou Isite
 
 <!-- p. 189 -->
-<!-- entete-page: ANNEXES 189 -->
 
 <!-- tableau id=p189-t137 pages=189-190 -->
 - **Titre** : Tableau n° 38 : taux d’inscription hors Parcoursup en première année de licence dans les universités
@@ -3722,12 +3597,10 @@ Source : Cour des comptes d’après les données de l’agence nationale pour l
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après les données SISE (inscrits hors CPGE) et Parcoursup
 
 <!-- p. 191 -->
-<!-- entete-page: ANNEXES 191 -->
 
 ##### Annexe n° 15 : un dispositif en tension croissante face à des candidats plus nombreux et une baisse du nombre de places (Cour)
 
@@ -3752,7 +3625,6 @@ Corrélativement, la faible performance absolue d’APB et Parcoursup pourrait �
 [^317]: 317 Cette nomenclature a été ajoutée en 2019 dans le SI Parcoursup. 318 Voir par exemple cet extrait du communiqué de la ministre en charge de l’enseignement supérieur daté du 18 avril 2019 : « Parcoursup propose désormais 14 500 formations contre 13 000, auparavant […]. D'ici 2020, l'ensemble des formations reconnues par l'État rejoindront Parcoursup. Cet élargissement de l'offre de formation combiné aux nouvelles possibilités de vœux multiples a conduit les candidats à formuler 6,9 millions de vœux. » 319 En effet, d’après un communiqué de presse officiel du MESRI daté du 18 mai 2018 et consacré à Parcoursup, « L'année dernière [en 2017-2018], après la rentrée étudiante, 130 000 places sont restées vacantes dans l'enseignement supérieur en France » (source : site web du MESRI).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 <!-- tableau id=p192-t137 pages=192 -->
 - **Titre** : Tableau n° 39 : évolution du nombre de formation, des capacités d’accueil et du nombre de candidats de 2017 à 2019
@@ -3780,7 +3652,6 @@ Le MESRI a reconnu ne pas avoir pris en compte le nombre de places disponibles s
 Un grand nombre de formations affichaient en outre sur APB des capacités d’accueil peu fiables. En effet, jusqu’en 2017, les formations n’intégraient pas systématiquement sur la plateforme le nombre de capacités d’accueil (nombre de places effectivement disponibles) et certaines d’entre elles mélangeaient la notion de capacités d’accueil, de données d’appel (nombre de candidats acceptés ou placés sur liste d'attente) et le nombre de candidatures reçues l’année précédente, lorsqu’elles remplissaient la valeur de référence « places disponibles ». Certaines formations ont d’ailleurs pu indiquer des nombres de places non objectivées (de 3 000 à 7 000 places pour certaines formations PACES, par exemple).
 
 <!-- p. 193 -->
-<!-- entete-page: ANNEXES 193 -->
 
 ###### Taux de pression
 
@@ -3793,7 +3664,6 @@ Source : Cour des comptes à partir des données de Parcoursup 2018 et Parcoursu
 [^320]: 320 On passe ainsi de 1,18 candidats triés uniques par place effective en 2018 à 1,25 en 2019. 321 Concernant les seules universités publiques proposant des licences non sélectives en 2018 et en 2019 (1 684 formations d’affectations communes aux deux sessions de Parcoursup), des places effectives ont été créées dans 276 formations, 1 146 n’ont pas vu leur paramètre modifié et 262 ont réduit leurs capacités d’accueil. Or, à l’échelle de l’ensemble des formations concernées, le solde de places proposées entre les deux années ne s’explique qu’imparfaitement par la mesure de pression employée par la MESRI et n’est pas corrélée de façon significative aux tensions réelles.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 ##### Annexe n° 16 : les moyens « oui si » et la réussite
 
@@ -3876,12 +3746,10 @@ Le dispositif « oui si » visant à aider à la réussite les étudiants en éc
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après les données MESRI/SIES (méthode 3)
 
 <!-- p. 197 -->
-<!-- entete-page: ANNEXES 197 -->
 
 ##### Annexe n° 17 : comparaisons internationales
 
@@ -3904,7 +3772,6 @@ Créé en 2004, le programme Aimhigher vise à augmenter l’accès à l’ensei
 [^322]: 322 DUTERCQ, Yves, MICHAUT, Christophe., TROGER, Vincent, Politiques et dispositifs d’orientation : un bilan international, Cnesco, 2018. 323 Idem.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 Les actions visent à élever les aspirations des jeunes ciblés à travers un ensemble d’instruments et de méthode pour lutter contre l’autocensure. Ceux-ci sont mis en œuvre de façon progressive tout au long du parcours de l’élève (rencontres en maison de quartier, mentorat, summer school, stages, journées d’immersion, accompagnement académique spécifique.).
 
@@ -3925,7 +3792,6 @@ L’existence et le degré de sélection pour accéder à une formation universi
 [^324]: 324 Trends in young participation in higher education , HEFCE 2013.
 
 <!-- p. 199 -->
-<!-- entete-page: ANNEXES 199 -->
 
 La sélection à l’entrée de l’enseignement supérieur, lorsqu’elle est pratiquée, se fonde la plupart du temps sur un examen national ou régional de fin du secondaire, mais aussi un contrôle continu, le profil et la motivation du candidat ou une combinaison de ces différents critères :
 
@@ -3952,7 +3818,6 @@ Certains pays utilisent une plateforme centralisée pour les vœux des lycéens,
 - En Allemagne, une plateforme centralisée, la HochschulSTART, centralise l’admission dans les licences soumises à numerus clausus (médecine, pharmacie, vétérinaire, etc.) pour toutes les universités allemandes. La transparence de la plateforme est garantie par la publication des notes nécessaires (Abitur, notes de lycée) pour être admis dans la formation désirée.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 ###### Les critères utilisés par d’autres pays pour compléter celui du mérite scolaire dans l’accès à l’enseignement supérieur
 

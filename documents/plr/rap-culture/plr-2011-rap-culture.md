@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -89,7 +88,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Mission Culture 7 -->
 
 ### MISSION
 
@@ -100,7 +98,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 13
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -125,7 +122,6 @@ Le ministère de la culture et de la communication a pour mission, depuis sa cr�
 Le programme « Patrimoines » finance les politiques publiques destinées à constituer, préserver, enrichir et mettre en valeur le patrimoine, matériel et immatériel, muséal, monumental, archéologique comme archivistique ainsi que l'architecture, et à assurer une diffusion de ces patrimoines auprès du public le plus large. Le programme a ainsi poursuivi en 2011 ses actions pour améliorer la connaissance et la conservation du patrimoine sous toutes ses formes, accroître son accès au public le plus large tout en mobilisant de nouvelles sources de financement. Les différents objectifs dans ces domaines, tant en matière de connaissance et de conservation des patrimoines, que de diffusion et de transmission des œuvres patrimoniales, ou de mobilisation des partenaires publics ou privés et de développement des ressources propres des opérateurs, sont atteints. Le programme a tout particulièrement concentré son action sur le développement de l’offre patrimoniale sur l’ensemble du territoire, le soutien à l'accroissement de la richesse patrimoniale de la France, l'étude et la conservation du patrimoine comme source de mémoire collective, et la préparation de certaines réformes d'importance. Ainsi, le programme « Patrimoines » a soutenu des projets permettant d'irriguer l'ensemble du territoire et de favoriser l'accès de chacun à la culture : l'entretien et la restauration des monuments historiques, notamment ceux qui n'appartiennent pas à l'État, dans la France entière ; l'accompagnement des collectivités dans leurs projets emblématiques ; la réalisation du plan Musées ; l'enrichissement de l'offre patrimoniales en région avec, par exemple, l'avancée du chantier du Musée des civilisations de l'Europe et de la Méditerranée (MuCEM), à Marseille ; dans le domaine linguistique, les États généraux du multilinguisme dans les outre-mer.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Culture 9 -->
 
 Le programme a également œuvré à l'accroissement de la richesse patrimoniale de la France, en maintenant la politique d'acquisitions des musées de France, en poursuivant son engagement auprès de l'Atelier international du Grand Paris (AIGP), en assurant la promotion d'une architecture de qualité par ses actions de soutien des jeunes architectes et paysagistes, ou en permettant le développement des nouvelles aires de mise en valeur de l'architecture et du patrimoine (AVAP). Dans le but de favoriser l'étude et la conservation du patrimoine comme sources de mémoire collective, le travail de la direction générale des patrimoines et le programme « Patrimoines » ont permis la publication de la partie réglementaire du code du patrimoine, la poursuite des actions de protection du patrimoine, et l'organisation de nombreuses manifestations à destination du grand public (Journées européennes du patrimoine, Nuit européenne des musées, Portes du temps, etc.).
 
@@ -134,7 +130,6 @@ Le programme a également œuvré à l'accroissement de la richesse patrimoniale
 Les objectifs du programme « Création » sont le soutien de la diversité et du renouvellement de l’offre culturelle, à toutes les étapes de la vie d’une œuvre : commande, création, production et diffusion. Dans ce cadre, deux axes stratégiques ont été privilégiés : encourager la création et favoriser la diffusion, dans les domaines du spectacle vivant et des arts plastiques. Les objectifs de performance fixés au programme ont été globalement atteints, ainsi qu'en témoignent les indicateurs de performance. L'année 2011 a été marquée par l'annonce, en juillet, du plan pour le spectacle vivant, qui a défini dix mesures prioritaires, avec notamment la création d’un fonds de soutien à l’émergence et à l’innovation, ainsi que la constitution de pôles européens de production et de diffusion. En outre, dans le prolongement des Entretiens pour les arts plastiques qui se sont tenus au deuxième trimestre de 2011, le plan pour les arts plastiques a arrêté quinze mesures pour la professionnalisation du secteur, la dynamisation du marché de l’art contemporain et le renforcement des réseaux sur l’ensemble du territoire. L'État a poursuivi le processus de clarification de ses modes d’intervention, qui s'appuie sur la refonte des textes encadrant les dispositifs de financement et de pilotage des réseaux de l’ensemble de la création artistique. La réflexion a également porté sur les aides accordées par le ministère aux festivals, notamment sur les modalités et les critères de recevabilité des aides de l’État. En outre, la poursuite en 2011 des conférences pour le spectacle vivant en région, associant l'État, les collectivités territoriales et les professionnels, doit permettre de parvenir à une meilleure répartition des responsabilités entre collectivités publiques dans le financement du secteur de la création. Enfin, les DRAC ont reçu en 2011 un mandat de révision des critères d’intervention de l’État dans le domaine de la création sur la période 2011-2013, afin de réaliser des redéploiements et des mutualisations destinés à préserver les marges artistiques, soutenir l’émergence artistique, renforcer l’accès à la culture pour chacun, et rééquilibrer les inégalités territoriales entre les régions. Le programme a également pu soutenir la création de nouveaux équipements et mettre en œuvre différentes actions au service de la création et de la diffusion. L'amélioration des conditions de production et de diffusion des spectacles est ainsi un objectif fondamental, qui s'appuie sur la constitution de réseaux pérennes, fondés sur de nouveaux liens unissant secteur public et secteur privé, et sur des structures internationales et notamment européennes. Par ailleurs, les chantiers de construction de la Philharmonie de Paris et de rénovation des espaces inférieurs du Palais de Tokyo ont été lancés en 2011, tandis qu'était confirmé le mouvement de développement des FRAC. Enfin, le programme a poursuivi sa politique de structuration des professions et des activités des intermédiaires de l’art contemporain, avec la mise en place d’un dispositif de formation professionnelle, la sécurisation des relations contractuelles entre artistes et structures de production et d'exposition, la meilleure prise en compte des revenus accessoires dans l'accès à l'affiliation au régime de protection sociale des artistes-auteurs, ou l'accès à la garantie d'emprunt pour les galeries.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ### DÉVELOPPER LES PRATIQUES ET LES ENSEIGNEMENTS ARTISTIQUES, ET CONTRIBUER AU DÉVELOPPEMENT DE L'ÉDUCATION ARTISTIQUE DES ENFANTS ET JEUNES ADULTES
 
@@ -145,7 +140,6 @@ Le programme « Transmission des savoirs et démocratisation de la culture » s'
 Le budget de la mission Culture s'élevait à 2 717,4 M€ en autorisations d'engagement (AE) et 2 682,1 M€ en crédits de paiement (CP) en loi de finances initiale pour 2011, dont 2 083,2 M€ en AE et 2 047,9 M€ en CP hors dépenses de personnel et 634,2 M€ en titre 2. La consommation s'est élevée à 2 949,3 M€ en AE et 2 754,2 M€ en CP, dont 2 320,9 M€ en AE et 2 125,8 M€ en CP hors dépenses de personnel, et 628,4 M€ en AE=CP en titre 2.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Culture 11 -->
 
 L'exécution du programme Patrimoines s'est élevée à 949,2 M€ en AE et 902,2 M€ en CP, soit un taux de consommation des crédits ouverts sur le programme de 85,7 % en AE et 96,9 % en CP. Le reliquat de crédits correspond, en AE, aux autorisations d'engagement affectées non engagées, tandis que les crédits de paiement non consommés correspondent pour l'essentiel aux fonds de concours qui n'ont pu être entièrement exécutés et qui sont reportés sur 2012. Le programme Création a consommé 877,1 M€ en AE et 776,7 M€ en CP, soit 97,5 % en AE et 100 % en CP des crédits ouverts sur le programme. Pour le programme Transmission des savoirs et démocratisation de la culture, la consommation s'élève à 1 122,9 M€ en AE et 1 075,3 M€ en CP, dont 494,5 M€ en AE et 446,9 M€ en CP hors dépenses de personnel, soit 94,4 % en AE et 97,3 % en CP des crédits ouverts sur le programme. Le reliquat de crédits non consommés correspond pour l'essentiel aux crédits destinés à la rénovation du palais des festivals de Cannes, à la préparation du rattachement à l'Office national de paie et à des charges à payer ; ces crédits sont reportés sur 2012.
 
@@ -188,7 +182,6 @@ L'exécution du programme Patrimoines s'est élevée à 949,2 M€ en AE et 902,
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ### OBJECTIF : Favoriser un accès équitable à la culture notamment grâce au développement de l’éducation artistique et culturelle
 
@@ -207,7 +200,6 @@ L’indicateur permettant d’illustrer l’action du ministère en matière de 
 - la « part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle » dont le niveau en augmentation en 2011 à nouveau souligne le dynamisme des actions locales.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Culture 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -247,7 +239,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -299,7 +290,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Culture 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -359,14 +349,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 <!-- p. 18 -->
 
 # PROGRAMME 175
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 Programme n° 175 Patrimoines 19 -->
 
 ### PROGRAMME 175
 
@@ -385,7 +373,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -420,7 +407,6 @@ Conformément à la volonté affichée dans la présentation stratégique du PLF
 Dans le secteur des monuments historiques, les projets amorcés en 2009 dans le cadre du plan de relance de l'économie ont été achevés. Les nouveaux projets lancés en 2011 sont marqués par la poursuite de l'effort des services en faveur de l'entretien des monuments, plus significatif que les années précédentes, tant sur les monuments qui appartiennent à l’État que sur ceux qui ne lui appartiennent pas, et par le lancement d'opérations d'envergure telles que la deuxième phase du schéma directeur de Versailles ou les études relatives à la rénovation du Panthéon. En région, des travaux sur les cathédrales ont pu être poursuivis : la restauration des clochetons de la cathédrale de Rouen, les intérieurs de la cathédrale de Rennes, le chœur de la cathédrale de Chartres, les travaux de Notre-Dame de Paris pour accueillir son jubilé en 2013 et l'ouverture au public du trésor de la cathédrale du Puy-en-Velay intégrant la collection Fruman en sont quelques exemples. L’État continue à s'engager avec ses partenaires pour la restauration du patrimoine. Il accompagne dans la durée les collectivités dans des projets ambitieux comme Marseille-Provence 2013 capitale européenne de la culture, ou Rennes au couvent des Jacobins, ou encore le département du Bas-Rhin au château du Haut-Koenigsbourg.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 21 -->
 
 Dans le domaine des musées, la politique territoriale du ministère s'est particulièrement traduite, en 2011, par la première année de mise en œuvre du plan Musées dont le bilan, réalisé en février 2012, est très favorable. Dix-huit mois après son lancement, huit des soixante-dix-neuf musées du Plan musées sont inaugurés ou en passe de l'être à la fin 2012, seize autres sont en phase de travaux ou en cours de consultation des entreprises et trente-et-une opérations sont en phase d'études projet. D'autres projets emblématiques du programme vont encore enrichir cette offre patrimoniale en région. C'est le cas du chantier du Musée des civilisations de l'Europe et de la Méditerranée (MuCEM), musée national implanté à Marseille, qui progresse et dont les délais sont respectés pour une ouverture au public au printemps 2013, mais aussi du futur Centre des archives nationales situé à Pierrefitte-sur-Seine ainsi que du Louvre-Lens, qui a tenu son premier conseil d'administration le 11 février 2011 et dont l'ouverture au public est prévue en décembre 2012. En matière de patrimoine linguistique, une attention particulière a été portée à la situation de l'outre-mer : des États généraux du multilinguisme dans les outre-mer ont été organisés du 14 au 18 décembre 2011, à Cayenne, dont les propositions dans de nombreux domaines (enseignement, expressions culturelles...) orienteront l'action publique dès 2012. Enfin, le nouveau label “ Maisons des Illustres ”, lancé avec succès le 13 septembre 2011, a été délivré en 2011 à cent onze maisons réparties sur l'ensemble du territoire national. L'attribution du label permet de reconnaître un programme culturel de qualité (authenticité et originalité du contenu muséographique, organisation régulière de manifestations culturelles) et distingue des formes d'accompagnement à la visite adaptées à tous, notamment au public scolaire. Le soutien à l'accroissement de la richesse patrimoniale de la France
 
@@ -431,7 +417,6 @@ Dans le domaine architectural, le ministère a poursuivi en 2011 son engagement 
 Le ministère a par ailleurs publié en 2011 une liste de cent huit ensembles urbains de logements collectifs construits entre 1940 et 1980, représentatifs de l'une des composantes essentielles de la création architecturale du XXe siècle. C'est à ce titre que leur identification et la mise en œuvre d'une conservation adaptée à leur réalité dans le cadre des opérations de rénovation urbaine font partie des investissements culturels essentiels pour la ville de demain.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 En ce qui concerne les espaces protégés, la loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l'environnement (dite “ Grenelle 2 ”) a créé les aires de mise en valeur de l'architecture et du patrimoine (AVAP) qui succèdent aux zones de protection du patrimoine architectural, urbain et paysager (ZPPAUP) en intégrant encore davantage les préoccupations relatives au développement durable. Le décret d'application de cette loi a été publié à la fin de l'année 2011 (décret 2011-1903 du 19 décembre 2011) et une dotation spécifique de crédits d'études a été attribuée aux DRAC pour leur permettre d'accompagner les collectivités territoriales dans la réalisation des études nécessaires.
 
@@ -454,7 +439,6 @@ Plusieurs réformes ont été poursuivies en 2011:
 2011 d'un contrat de performance : le Centre des monuments nationaux (CMN), le musée du Louvre, le musée et domaine national de Versailles, l'établissement public du musée d'Orsay et du musée de l'Orangerie, le musée du Quai Branly, le musée Rodin, l'Institut national de recherches archéologiques préventives (INRAP), l'Institut national d'histoire de l'art (INHA), la Cité de l'architecture et du patrimoine, et le musée des Arts décoratifs) ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 23 -->
 
 - rapprochement de la Cité nationale de l'histoire de l'immigration (CNHI) et de l'Aquarium au sein de l'établissement public du Palais de la porte Dorée par le décret n° 2011-2008 du 28 décembre 2011 ;
 
@@ -497,7 +481,6 @@ Les orientations stratégiques pour l'année 2012 s'inscrivent dans la continuit
 ### INDICATEUR 3.2 Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -530,7 +513,6 @@ Les orientations stratégiques pour l'année 2012 s'inscrivent dans la continuit
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 25 -->
 
 <!-- tableau id=p025-t254 pages=25 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -559,7 +541,6 @@ Les orientations stratégiques pour l'année 2012 s'inscrivent dans la continuit
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -589,7 +570,6 @@ Les orientations stratégiques pour l'année 2012 s'inscrivent dans la continuit
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 27 -->
 
 <!-- tableau id=p027-t254 pages=27 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -617,7 +597,6 @@ Les orientations stratégiques pour l'année 2012 s'inscrivent dans la continuit
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -639,7 +618,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 29 -->
 
 <!-- tableau id=p029-t236 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -681,7 +659,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -724,7 +701,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 31 -->
 
 <!-- tableau id=p031-t137 pages=31 -->
 - **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -788,7 +764,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p032-t242 pages=32 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -809,7 +784,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 33 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -896,20 +870,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 35 -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 33 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 35 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Patrimoines Programme n° 175 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -945,7 +915,6 @@ Action n°08 (1,79 %)
 Action n°09 (10,58 %)
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 175 Patrimoines 37 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -972,7 +941,6 @@ La mise en œuvre de cette politique s’appuie sur :
 - un réseau d'opérateurs sous tutelle : les Arts décoratifs, le Centre des monuments nationaux (CMN), la Cité de l’architecture et du patrimoine (CAPA), le CNAC Georges Pompidou, le Domaine national de Chambord, l'établissement public du château de Fontainebleau, l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), l’établissement public du musée et du domaine national de Versailles (EPV), l'Institut national d'histoire de l'art (INHA), l’Institut national de recherches archéologiques préventives (INRAP), le musée Guimet, le musée Gustave Moreau, le musée Jean-Jacques Henner, le musée du Louvre, le musée du Quai Branly, le musée Rodin, le musée Picasso, l’établissement public du musée d'Orsay et du musée de l’Orangerie et la Réunion des musées nationaux – Grand Palais (RMN-GP) ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Patrimoines Programme n° 175 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 - un réseau de services à compétence nationale sous contrôle du ministère : les musées nationaux – Grand
 
@@ -997,7 +965,6 @@ ACTION n° 08 : Acquisition et enrichissement des collections publiques
 ACTION n° 09 : Patrimoine archéologique
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1054,7 +1021,6 @@ N1 = Somme des crédits de paiements (CP) exécutés en DRAC sur les titres 3 et
 N2 = Somme des CP exécutés sur les titres 5 et 6 (investissement) pour la restauration des monuments historiques classés ou inscrits + montant des CP exécutés par le CMN pour les travaux de restauration des bâtiments (classés ou inscrits) au cours de l'année civile considérée (crédits d'investissement uniquement) (en euros).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 1.3 : Qualité de la maîtrise d’ouvrage Etat
 
@@ -1109,7 +1075,6 @@ N2 = Nombre total de dossiers programmés en CAR (commission administrative rég
 Le ministère s’est engagé à améliorer la connaissance et la conservation des patrimoines et suit pour cela des indicateurs relatifs aux procédures de signalement, de protection et de conservation, au développement des programmes de travaux d’entretien dans les monuments historiques et à la qualité de la maîtrise d’ouvrage. Les résultats 2011 sont globalement satisfaisants ; un seul indicateur n'atteint pas la valeur prévisionnelle attendue et affiche néanmoins une amélioration significative. Concernant les procédures de signalement, de protection et de conservation, l'indicateur relatif à l'avancement du récolement décennal des musées nationaux (vérification de l’existence et de la localisation de tous les biens inscrits sur leurs inventaires) relevant du programme Patrimoines connaît une évolution positive entre 2010 et 2011 (+9 points) et s'approche ainsi de la prévision actualisée à 45 % fixée pour 2011 dans le PAP 2012. Il faut cependant noter les difficultés que rencontrent les musées à répondre à cette obligation légale dans les délais souhaités.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 41 -->
 
 Concernant le développement des programmes de travaux d’entretien dans les monuments historiques, axe majeur de la politique patrimoniale du ministère, l'indicateur relatif à la part des crédits d'entretien par rapport aux crédits de restauration consacrés aux monuments historiques poursuit son évolution favorable en 2011. Il dépasse le niveau préconisé par l'audit de modernisation d'avril 2006 sur “ la modernisation et la rationalisation de la maîtrise d'ouvrage et de la maîtrise d'œuvre sur les monuments historiques ” (15 %) et témoigne du fort engagement des DRAC à porter au niveau local la politique volontariste du ministère en la matière, telle que développée dans la directive nationale d'orientation. Concernant la qualité de la maîtrise d’ouvrage, le ministère a poursuivi ses efforts pour s'assurer du respect des coûts (et des délais) des grandes opérations (opérations dont le montant est supérieur à 500 K€) réalisées par l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC) ainsi que du respect de la programmation des projets d’envergure conduits par l’OPPIC et des projets de restauration des monuments historiques réalisés par les DRAC. Le sous-indicateur de suivi du respect du coût des grandes opérations de maîtrise d’ouvrage État reste stable par rapport à 2010 et se situe en dessous du seuil des 100 %. L'OPPIC constate en effet depuis la fin 2010 des réponses pouvant être inférieures aux coûts prévisionnels, avant ou après négociation, sur les opérations de la convention annuelle de programmation en maîtrise d'ouvrage directe. Le sous-indicateur de suivi de la programmation des projets d’envergure conduits sous convention de mandat par l’OPPIC sur les trois dernières années augmente mais reste en 2011 bien en deçà du seuil de tolérance des 15 %. Enfin, le sous-indicateur de suivi du respect de la programmation des travaux de restauration sur les monuments historiques faite en DRAC connaît également une progression favorable entre 2010 et 2011 et dépasse la cible des 90 %. OBJECTIF n° 2 : Accroître l’accès du public au patrimoine national
 
@@ -1148,7 +1113,6 @@ N1 = nombre total de m² de présentation des collections permanentes réellemen
 N2 = nombre réel d'heures d'ouverture au public ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 N3 = nombre total de m² de présentation des collections permanentes totaux en état d'être ouverts au public ;
 
@@ -1217,7 +1181,6 @@ I1 = somme des 18-25 ans résidant dans l'Union européenne ayant visité les co
 I2 = somme des visites dans l’année des collections permanentes des musées nationaux, des monuments nationaux et des collections permanentes de la CAPA.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 43 -->
 
 ### INDICATEUR 2.3 : Taux de satisfaction du public des institutions et des sites patrimoniaux
 
@@ -1250,7 +1213,6 @@ A partir de 2012, les trois sous-indicateurs sont remplacés par deux nouveaux s
 La diffusion et la transmission des œuvres patrimoniales constituent un axe fondamental des politiques conduites par le ministère. C’est pourquoi les indicateurs retenus mesurent l’accessibilité physique des collections au public, le niveau et la diversification de la fréquentation physique, ainsi que la satisfaction du public accueilli. D’une manière générale, les résultats 2011 en matière de diffusion sont globalement satisfaisants, même si deux sous-indicateurs restent en deçà des valeurs prévisionnelles attendues. Les résultats 2011 des indicateurs qui mesurent l’accessibilité physique des collections sont globalement conformes aux attentes ou s'en approchent progressivement. Pour les musées nationaux dépendant du programme Patrimoines, le taux d’ouverture des salles des collections permanentes connaît une évolution favorable et avoisine la valeur cible des 95 %. Ce bon résultat, s'explique pour partie par l'absence d'événements sociaux majeurs. La réduction des effectifs de surveillance entraîne par ailleurs une légère amélioration mécanique de l’indicateur relatif au coût de la surveillance de jour entre 2010 et 2011. L’atteinte de la valeur prévisionnelle actualisée dans le PLF 2012 est en effet principalement due à la baisse de la masse salariale, les vacations servies ne compensant pas la baisse des agents de surveillance. Les résultats sont hétérogènes d’un musée à l’autre, en raison des fermetures pour travaux de certains espaces muséographiques, mais surtout de la disparité des équipements et de la configuration des locaux. Pour les archives nationales, la part des fonds accessibles classés par rapport aux fonds conservés est en légère augmentation et s'approche de la cible des 85 % fixée dans le PLF 2012. À noter que le nombre de mètres linéaires de fonds conservés et accessibles sur le site de Fontainebleau, qui représente plus de la moitié des fonds, a été modifié en raison notamment d'éliminations programmées et réglementaires ainsi que de transferts pour retour définitif dans les services producteurs (cas de l'AFSSAPS par exemple). Le résultat de l'indicateur n'en a pour autant pas été affecté. Concernant la fréquentation physique des institutions patrimoniales et architecturales, les résultats 2011 enregistrent une hausse globale de +6,9 % par rapport à 2010 avec près de 38,5 millions de visites.  Comme les années précédentes, on constate une très forte concentration de la fréquentation sur un nombre restreint d'établissements : 15 % des musées (soit 5 musées) réalisent près de 85 % de la fréquentation totale des musées nationaux relevant du programme Patrimoines et 20 % d'entre eux (soit 7 musées) en réalisent plus de 90 % ; 11 monuments nationaux réalisent 75 % de la fréquentation totale des monuments nationaux. En 2011, la fréquentation des musées nationaux enregistre une hausse de +7,5 % (+1,9 million) avec plus de 28 millions de visites. Cette très bonne performance s'explique majoritairement par la forte attractivité des offres culturelles (expositions temporaires, manifestations, spectacles et activités culturelles) des grands établissements d’Île-de-France : +14,5 % pour le Centre Pompidou, notamment grâce aux taux de visites remarquables des expositions consacrées à “ Munch ” et “ Kusama ”, +12 % à Versailles avec le succès des expositions temporaires “ Sciences et Curiosités à la Cour de Versailles ”, “ Trônes en Majesté ” et “ Le XVIIe au goût du jour ”, qui a fait redécouvrir le Grand Trianon aux visiteurs, ainsi que le festival “ Versailles, Venise, Vivaldi ” et les Grandes Eaux, +10 % au musée du Quai Branly avec “ Mayas ”, “ Maori ”, “ Samouraï ” et la biennale Photoquai, +6 % pour le musée du Louvre qui enregistre une fréquentation record de 8,88 millions de visites et démontre ainsi un réel dynamisme à la fois des collections permanentes (+5 %) et des expositions temporaires (+22 %) (grâce notamment à l'exposition “ Au royaume d'Alexandre ”), +5,3 % pour le musée d'Orsay avec l'attrait de la réouverture des espaces rénovés (le “ Nouvel Orsay ”) notamment sur le public français et au succès de l'exposition “ Manet, inventeur du monde moderne ”, +4,3 % au musée Guimet principalement en raison d'une hausse de la fréquentation des activités culturelles proposées. Enfin, d'autres expositions temporaires ont également attiré un grand public dans des institutions de plus petite taille : “ l'Épée ” au Musée du Moyen Age de Cluny (+5,6 %) ou encore l'exposition en trois volets “ l'Art contemporain sur la côte d'Azur ” sur les différents sites des musées des Alpes maritimes (+2,2 % pour le musée Chagall de Nice et +15,4 % le musée Picasso à Vallauris). On relèvera également la très importante progression du château de Fontainebleau (+14,9 %) due tout à la fois à un programme d'exposition, de nouvelles offres culturelles et la tenue du 1er Festival de l'Histoire de l'art. La fréquentation des monuments nationaux enregistre elle aussi une forte hausse : +6,5 % en 2011 avec plus de 9,9 millions de visites. Les monuments nationaux les plus visités restent ceux présents sur les grands sites touristiques. En effet, 80 % des visiteurs des monuments nationaux sont des touristes, la part des visiteurs étrangers augmentant en fonction de la notoriété du monument. Ces derniers enregistrent de fortes hausses du fait notamment des meilleures conditions climatiques et d'accessibilité : +19,3 % pour les tours de Notre-Dame de Paris, +16,7 % pour la Sainte-Chapelle, +7 % pour le domaine national de Chambord et +4,8 % l'Arc de Triomphe. A noter également, le succès de l'opération nationale consacrée aux animaux à travers une série d'expositions réseau intitulée “ Monuments et animaux ” dans 36 prestigieux monuments. D'une manière générale, on observe une hausse de fréquentation sur près de 70 % des monuments nationaux. Enfin, la fréquentation des Archives nationales progresse par rapport à 2010 (+2,2 %). La politique du ministère en faveur du jeune public s’est poursuivie en 2011, même si l’indicateur mesurant la part des moins de 18 ans accueillis par les musées nationaux et les monuments nationaux, ainsi que les scolaires accueillis par les services d’Archives nationales, connaît un léger tassement avec 16,18% (soit -0,35 points par rapport à 2010) et se situe ainsi sous la valeur de la prévision du PAP (> 17 %). Ce résultat s'explique essentiellement par l'effet mécanique de calcul de l'indicateur : le nombre des moins de 18 ans augmente de +5 % (soit près de 278 000 jeunes supplémentaires) mais dans une moindre proportion que l'augmentation de la fréquentation totale (+7 %). Cette constante augmentation des moins de 18 ans est le fruit des politiques des publics menées par les établissements et les services du ministère à destination du public scolaire et des familles. Concernant les mesures de gratuité en faveur des 18-25 ans résidant dans l'Union européenne, ce sont près de 7,6 millions de 18-25 ans qui en ont bénéficié dans les établissements relevant du programme Patrimoines depuis l'entrée en vigueur de la mesure en avril 2009. La part des 18-25 ans dans la fréquentation des monuments nationaux et des collections permanentes des musées nationaux s'établit à 9,21 % en 2011 et s'approche de la valeur prévisionnelle attendue du PAP 2011 (> 9,5 %). De fait, la cible est dépassée s'agissant les musées (9,7 %). La fréquentation des 18-25 ans connaît en effet une progression régulière en volume : + 246 270 jeunes par rapport à 2010 (soit +8,8 % en global) avec une progression plus marquée des monuments (+19 %) que des musées (+5,8 %), qui avaient, pour leur part, beaucoup progressé entre 2009 et 2010.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 45 -->
 
 Enfin, le suivi de la satisfaction des visiteurs des institutions emblématiques sélectionnées dans le périmètre de l'indicateur n’est disponible que pour le musée du Louvre, l’enquête annuelle menée par le Centre des monuments nationaux étant encore en cours d'exploitation. Les taux de satisfaction (visiteurs très satisfaits uniquement) issus des enquêtes du Baromètre des Publics du musée du Louvre connaissent  une diminution par rapport à 2010 (sauf celui spécifique portant sur le confort de la visite), mais restent à des niveaux très satisfaisants et dépassent même les valeurs prévisionnelles fixées par le PAP 2011. Il est également important de noter que l'on observe un transfert des “ très satisfaits ” vers les “ satisfaits ”, le cumul des deux populations étant sensiblement identique en 2010 et 2011. La dégradation du taux de satisfaction globale des “ très satisfaits ” entre 2010 et 2011 (-5,8 points) s'explique en partie par la l’augmentation de la fréquentation observée en 2011 et les nombreux travaux. À partir du PLF 2012, ces trois indicateurs sont remplacés par deux nouveaux sous-indicateurs issus de l'enquête “ À l’écoute des visiteurs ” réalisée par le département de la politique des publics de la direction générale des patrimoines auprès d’un panel représentatif d’institutions patrimoniales et architecturales relevant du programme Patrimoines. Ces derniers permettront d'analyser l’expérience de visite par rapport aux attentes des visiteurs (indicateurs de satisfaction) et aux suites données à la visite, notamment les recommandations à l’entourage (indicateurs de prescription). OBJECTIF n° 3 : Elargir les sources d’enrichissement des patrimoines publics
 
@@ -1291,7 +1253,6 @@ N2 = montant total des participations financières apportées par le ministère 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -1336,7 +1297,6 @@ Le ministère de la culture et de la communication a poursuivi en 2011 ses effor
 Le taux provisoire de ressources propres des opérateurs musées nationaux provenant des activités connaît une progression significative par rapport à 2011 et dépasse la valeur prévisionnelle fixée dans le PLF 2012 de 35 %. Cette bonne performance recouvre cependant des situations différentes d’un établissement à l’autre. Globalement, le résultat 2011 s'explique par les très bons résultats de fréquentation : les recettes de billetterie, qui représentent près de 60 % des ressources propres du périmètre des établissements considérés, ont augmenté de 15 % entre 2010 et 2011. On peut également noter le dynamisme de certains établissements dans l'optimisation de leurs recettes domaniales (Louvre, Versailles, Orsay-Orangerie notamment) ainsi que les bons résultats des ventes de bronzes originaux du musée Rodin.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 47 -->
 
 Le taux de ressources propres des opérateurs musées nationaux provenant du mécénat augmente légèrement entre 2010 et 2011 et atteint la prévision actualisée faite pour 2011 dans le PAP 2012. L'évolution de ce poste reste cependant hétérogène d'un établissement à l'autre et d'une année à l'autre : seuls quatre établissements parviennent à l'augmenter (Louvre, Centre national d'art et de culture Georges Pompidou, Versailles et Arts décoratifs), grâce notamment aux mécénats obtenus pour les expositions temporaires.
 
@@ -1345,7 +1305,6 @@ Le taux de ressources propres des opérateurs monuments nationaux et de la Cité
 Enfin, il faut noter qu'aux résultats des indicateurs étudiés s'ajoute l'ensemble des mécénats inscrits en investissement, en particulier pour acquisitions et travaux.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1395,7 +1354,6 @@ L’ouverture de 848,33 M€ en AE et 868,27 M€ en CP a été demandée dans l
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 49 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -1434,7 +1392,6 @@ Les écarts entre la LFI 2011 (848,93 M€ en AE et 868,79 M€ en CP) et les cr
 1848 du 9 décembre 2011) ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - -1,92 M€ en AE=CP vers le programme 123 « Conditions de vie outre-mer » (décret de transfert n° 2011-1580)
 
@@ -1451,7 +1408,6 @@ correspondant à la contribution du ministère de la culture à l'hommage nation
 6,6 M€ en AE et 24,5 M€ de CP de fonds de concours et d’attribution de produits ont été perçus par le programme « Patrimoines » au cours de l’année 2011. L’essentiel a été rattaché à l’action 01 « Patrimoine monumental » et à l’action 03 « Patrimoine des musées de France », dont notamment 11,21 M€ en CP au titre du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM). 5,2 M€ en AE et 10,3 M€ en CP concernent les services déconcentrés, 1,2 M€ en AE et 14,2 M€ en CP l’administration centrale. La prévision de fonds de concours s’élevait en 2011 à 7,65 M€ en AE et 33,96 M€ en CP. Cette différence s’explique notamment, d’une part, par l’annulation du fonds de concours d’un montant de 5,5 M€ en AE et en CP, prévu sur l'action 03 du programme et versé au titre de la participation aux dépenses d'équipement et d'études relatives à la conservation et à l'inventaire des richesses patrimoniales de la France. Ces crédits devaient être versés par le musée Picasso dans la mesure où le ministère de la culture et de la communication assurait la maîtrise d'ouvrage des travaux. L'établissement assurant désormais la maîtrise d'ouvrage directe, il n'a plus lieu d'être perçu. En outre, le fonds de concours APENET d’un montant de 0,13 M€ en AE=CP a été transféré vers le programme 224, « Transmission des savoirs et démocratisation de la culture ». A l'inverse, le montant des fonds de concours et attributions de produits perçus en services déconcentrés au titre des travaux d’entretien ou de restauration des monuments historiques s'est avéré plus important que prévu. Le montant des crédits disponibles en fin de gestion 2011 au titre des fonds de concours et attributions de produits est reporté, soit 0,98 M€ en AE et 20,67 M€ en CP (hors plafond de 3 %). 0,18 M€ en AE=CP seront reportés de manière croisée vers le programme 131 au titre de la perception indue sur le programme 175 d’attributions de produits correspondant aux activités du SCN Mobilier national.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 51 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -1487,7 +1443,6 @@ La réserve de précaution impacte tous les crédits du programme « Patrimoines
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1516,7 +1471,6 @@ La réserve de précaution impacte tous les crédits du programme « Patrimoines
 La consommation des CPER 2007/2013 s’élève à 39,81 M€ en AE et 23,52 M€ en CP. Sur l’action 01 « Patrimoine monumental », les crédits consommés ont notamment permis la poursuite du programme de restauration de la Citadelle de Besançon et de l'ensemble fortifié de Belfort par Vauban (0,70 M€ en AE et 0,58 M€ en CP) et de valorisation de l’intérieur de la cathédrale de Chartres (0,15 M€ en AE et 1,92 M€ en CP) ainsi que l’engagement de nouvelles opérations telles que la réalisation d’équipements culturels au Domaine de Chaumont-sur-Loire (2,07 M€ en AE) dans le cadre du contrat de projet interrégional « Loire » et du Centre régional de conservation préventive du patrimoine mobilier insulaire au sein des forts Charlet et Maillebois à Calvi en Corse (3,2 M€ en AE). Les crédits exécutés sur l’action 03 « Patrimoine des Musées de France » ont financé, par exemple, le projet Utopia au Familistère de Guise en Picardie (2,52 M€ en AE et 0,72 M€ en CP), la rénovation du Musée lorrain de Nancy (2,55 M€ en AE et 0,33 M€ en CP), la restructuration du Musée des Beaux-Arts de Dijon en Bourgogne (3,60 M€ en AE et 2,22 M€ en CP) et le projet du Musée Soulages à Rodez en Midi-Pyrénées (1,54 M€ en CAE et 0,62 M€ en CP). La prévision 2011 s’élevait à 51,10 M€ en AE et 37,00 M€ en CP. L’écart entre la prévision et la consommation s’explique principalement par des glissements du calendrier de mise en œuvre de certaines opérations, par définition partenariales, combinés à une exécution constatée hors prévision ou une exécution supérieure à la prévision. On notera par ailleurs que des redéploiements entre actions ont eu lieu entre la prévision et l’exécution. D’une part entre l’action 01 « Patrimoine monumental » et l’action 03 « Patrimoine des musées de France » (3,2 M€ en AE et 1,1 M€ en CP) et d’autre part entre l’action 01 “ Patrimoine monumental ” et l’action 09 “ Patrimoine archéologique ” (5,5 M€ en AE et 3,6 M€ en CP), action nouvelle en 2011 qui résulte de la fusion d'une partie de l'action 01 « Recherche en faveur des patrimoines » du programme 186 « Recherche culturelle et culture scientifique » et des crédits du patrimoine archéologique anciennement sur l'action 01 « Patrimoine monumental ».
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 53 -->
 
 <!-- tableau id=p053-t170 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1552,7 +1506,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1583,7 +1536,6 @@ Champs (1,4 M€),  le musée national du Moyen-âge de Cluny (0,25 M€), le Mu
 - l’atteinte d'un seuil plancher du niveau d'activité en 2010 qui a entraîné la nécessité d’une relance par les DRAC de l'activité économique du secteur et donc l’engagement d’AE sur l’action 01 « Patrimoine monumental » au titre des Monuments historiques. À ce phénomène vient s’ajouter la priorité donnée à l’action en faveur des musées sur l'action 03 « Patrimoines des musées de France » correspondant lancement du Plan musées en 2011.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1614,7 +1566,6 @@ L’action 01 Patrimoine monumental est présentée en 2011 sous deux rubriques 
 - autres crédits du patrimoine monumental, qui détaillent essentiellement les moyens de fonctionnement accordés aux dispositifs et aux institutions œuvrant dans le domaine du patrimoine.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### I. CREDITS CONSACRÉS AUX MONUMENTS HISTORIQUES
 
@@ -1659,7 +1610,6 @@ Quatre faits majeurs ont marqué l’exécution 2011 des crédits dédiés aux m
 par l'OPPIC, créé en juillet 2010.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 57 -->
 
 ### CREDITS MONUMENTS HISTORIQUES HORS « GRANDS PROJETS » DEPENSES DE FONCTIONNEMENT
 
@@ -1696,7 +1646,6 @@ Les dépenses d'investissement consacrées à la restauration des monuments hist
 Les crédits centraux ont été exécutés à hauteur de 66,25 M€ en AE et 28,92 M€ en CP, contre 42,82 M€ en AE et 48,21 M€ en CP en LFI. Ces crédits ont été versés à l'OPPIC pour les travaux de restauration des monuments historiques. En AE, tous les crédits destinés à reprendre le passif du service national des travaux, fusionné avec l'EMOC au sein de l'OPPIC en 2010, ont été engagés (30,8 M€) sur crédits affectés en 2010, suite à l'abondement du budget du programme par voie de loi de finances rectificatives en fin d'année 2010 (LFR n° 2010-1658 du 29 décembre 2010). Les opérations telles que la restauration de l'orangerie du domaine national de Meudon, la restauration des toitures du musée de Compiègne, la restauration des façades de l'hôtel de Chimay à l'école nationale supérieure des Beaux-arts ont été poursuivies en 2011 (AE nouvelles versées : 34,1 M€). En CP, les crédits ont permis le financement de la recapitalisation de l'INRAP par un redéploiement vers l'action 09 « Patrimoine archéologique » (cf. supra). Des travaux de mise en sécurité à l'hôtel de Nevers (Paris) ont également été financés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### Crédits déconcentrés
 
@@ -1722,7 +1671,6 @@ L'exécution en CP, inférieure à la LFI, s’explique par un redéploiement de
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 59 -->
 
 - Château et domaine de Versailles, schéma directeur 20,15 M€ en AE et 19,15 M€ en CP ont été versés à l’établissement public du Château et domaine de Versailles au titre du financement de la phase 1 du schéma directeur. Par rapport à la LFI, une dotation supplémentaire de 1,2 M€ en AE et de 3 M€ en CP a été versée à l'établissement, dont 1,85 M€ en CP imputés à tort en dépenses d'intervention (titre 6).
 
@@ -1753,7 +1701,6 @@ L'exécution en CP, inférieure à la LFI, s’explique par un redéploiement de
 - Maison de l’Histoire de France 0,36 M€ en AE=CP ont été consommés au titre des études préalables sur le site du Quadrilatère Rohan-Soubise. DEPENSES D’INTERVENTION 4,14 M€ en AE et 1,85 M€ en CP ont été consommés au titre du schéma directeur du Château et domaine de Versailles. En AE, il s’agit d’une régularisation de l'imputation d'un engagement réalisé sur année antérieure et en CP de l’imputation en dépenses d'intervention d’une partie de la subvention pour charges de service public.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### II. AUTRES CREDITS DU PATRIMOINE MONUMENTAL
 
@@ -1796,7 +1743,6 @@ LFI, au titre des opérations de restauration pour un montant de 1,2 M€ et la 
 - Château de Versailles : des compléments de subventions versés au titre de la compensation de la gratuité de l’accès aux collections permanentes pour les 18-25 ans (5,2 M€) et du Pass Educ pour les enseignants (1,0 M€).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 61 -->
 
 DÉPENSES D’INVESTISSEMENT - Crédits centraux 0,18 M€ en AE et 0,20 M€ en CP ont permis de financer les travaux d’investissement au service à compétence nationale de la médiathèque de l’architecture et du patrimoine. Ces dépenses d'investissement ont été effectuées par mouvement de fongibilité à partir des crédits inscrits en fonctionnement pour ce service.
 
@@ -1826,7 +1772,6 @@ DÉPENSES D’INVESTISSEMENT - Crédits centraux 0,18 M€ en AE et 0,20 M€ en
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p062-t147 pages=62 -->
 - **Titre** : ACTION n° 02 : Architecture
@@ -1859,7 +1804,6 @@ Les dépenses de fonctionnement s’élèvent à 21,25 M€ en AE et 18,66 M€ 
 La subvention de la Cité de l’architecture et du patrimoine (CAPA) a été exécutée à hauteur de 16,5 M€ en AE=CP, dont 16,0 M€ en fonctionnement et 0,5 M€ en investissement, contre 15,8 M€ prévus en LFI. L’écart avec la LFI s’explique par la diminution de la subvention en raison de la réserve de précaution, compensée à hauteur de 0,5 M€ en AE=CP, et par une subvention complémentaire destinée à financer, d'une part, le remboursement de la mise à disposition de personnels à hauteur de 0,9 M€ en AE=CP et, d’autre part, la compensation de la gratuité de l’accès aux collections permanentes pour les 18-25 ans et pour les enseignants du Pass Educ, pour 0,2 M€ en AE=CP. Le détail des dépenses exécutés par la CAPA est exposé dans la partie « Opérateurs » ci-dessous.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 63 -->
 
 <!-- tableau id=p063-t150 pages=63 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1902,7 +1846,6 @@ Ces crédits, déconcentrés, ont été consommés pour soutenir des travaux eng
 Ces crédits, déconcentrés, ont été consacrés à aider les collectivités territoriales à financer les dispositifs liés aux Villes et Pays d'art et d'histoire (2,3 M€ en AE=CP), ainsi qu'à la mise en œuvre des centres d'interprétation de l'architecture et du patrimoine (CIAP), à hauteur de 0,7 M€ en AE et 0,3 M€ en CP. Les études de nouvelles aires de mise en valeur de l'architecture et du patrimoine (AVAP), la transformation des zones de protection du patrimoine architectural, urbain et paysager (ZPPAUP) en AVAP ainsi que les travaux engagés par les propriétaires publics aux abords de monuments historiques (en secteurs sauvegardés, ZPPAUP ou AVAP) ont été financés à hauteur de 1,3 M€ en AE=CP. Transferts aux autres collectivités : 4,77 M€ en AE et 4,75 M€ en CP - Crédits centraux : 2,12 M€ en AE=CP À hauteur de 0,6 M€, ces crédits ont permis le soutien de l'État au réseau des maisons de l'architecture et au réseau des conseils d’architecture, d’urbanisme et de l’environnement (CAUE), ainsi qu'à des structures représentatives au niveau national des principales professions concernées. 1,5 M€ en AE=CP ont participé au financement de l'Atelier international du grand Paris (AIGP).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - Crédits déconcentrés : 2,65 M€ en AE et 2,63 M€ en CP Ces crédits ont été destinés à renforcer les réseaux régionaux de promotion de l'architecture, au travers notamment des CAUE à hauteur de 2,2 M€ en AE=CP ainsi que des travaux en abords à hauteur de 0,4 M€ en AE=CP. ACTION n° 03 : Patrimoine des musées de France
 
@@ -1937,7 +1880,6 @@ Ces crédits, déconcentrés, ont été consacrés à aider les collectivités t
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 65 -->
 
 <!-- tableau id=p065-t139 pages=65 -->
 - **Titre** : Dépenses de fonctionnement des services à compétence nationale « musées » : 13,85 M€ en AE et 14,06 M€ en CP
@@ -1978,7 +1920,6 @@ L'écart entre les prévisions de dépenses inscrites en LFI et l’exécution s
 SUBVENTION POUR CHARGES DE SERVICE PUBLIC : 285,35 M€ EN AE et 286,98 M€ EN CP Les opérateurs strictement “ musées ” : Louvre, Branly, Orsay, Guimet, Fontainebleau, Picasso, Moreau, Rodin, Henner Les crédits de fonctionnement pour charges de service public des opérateurs ayant une activité muséale s’élèvent à 166,83 M€ en AE et 163,91 M€ en CP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p066-t114 pages=66 -->
 | Opérateur | LFI › Total › AE | LFI › Total › CP | LFI › Fonct. › AE=CP | LFI › Invest. › AE | LFI › Invest. › CP | Exécution › Total › AE | Exécution › Total › CP | Exécution › Fonct. › AE | Exécution › Invest. › AE | Exécution › Invest. › CP |
@@ -2022,7 +1963,6 @@ Les variations constatées entre la LFI et l’exécution (-0,69 M€) correspon
 Les crédits de fonctionnement pour charges de service public des opérateurs ayant une activité non exclusivement muséale s’élèvent à 26,14 M€ en AE et 30,69 M€ en CP.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 67 -->
 
 <!-- tableau id=p067-t114 pages=67 -->
 | Opérateur | LFI › Total › AE | LFI › Total › CP | LFI › Fonct. › AE=CP | LFI › Invest. › AE | LFI › Invest. › CP | Exécution › Total › AE | Exécution › Total › CP | Exécution › Fonct. › AE=CP | Exécution › Invest. › AE | Exécution › Invest. › CP |
@@ -2048,7 +1988,6 @@ Les versements à l'INHA sont conformes à la prévision, mise en réserve dédu
 Les dépenses d’investissement s’élèvent à 42,93 M€ en AE et 50,98 M€, contre 65 M€ en AE et 44,5 M€ en LFI prévus en LFI en CP et se décomposent ainsi : Crédits centraux : 38,41 M€ en AE et 44,0 M€ en CP - Les investissements des SCN : 3,98 M€ en AE et 2,13 M€ en CP Parmi les opérations financées, on peut notamment citer la poursuite des travaux du centre de ressources et de la porterie du musée de Port-Royal des Champs, assurés dans le cadre du Plan musées (1 M€ en AE) ou la remise en état des installations électriques du musée national de Compiègne (Picardie). L’écart à la LFI s’explique par la déconcentration des dépenses liées aux projets de rénovation du musée Adrien Dubouché et du musée franco-américain de Blérancourt (cf. infra), dont une partie a été affectée et non engagée en 2011, la fongibilité vers les subventions pour charges de service public (travaux du musée d'Ennery sous maîtrise d'ouvrage du musée Guimet), et la compensation d'une partie de la mise en réserve appliquée au grand projet MuCEM. Par ailleurs, près de 2 M€ en AE=CP ont été fongibilisés vers les dépenses de fonctionnement au titre de la restauration des collections des musées nationaux (cf. supra).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - Le musée des civilisations de l’Europe et de la Méditerranée (MuCEM) : 34,43 en AE et 41,87 M€ en CP, dont 23,82 M€ de crédits État et 18,1 M€ provenant de fonds de concours.
 
@@ -2093,7 +2032,6 @@ Les dépenses d’intervention s’élèvent à 51,01 M€ en AE et 30,32 M€ e
 - 0,015 M€ en AE=CP ont participé au financement de la manifestation Voyages à Nantes.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 69 -->
 
 - Crédits déconcentrés : 0,05 M€ en AE=CP Transfert aux collectivités territoriales : 40,18 M€ en AE et 18,87 M€ en CP - Crédits centraux : 2,32 M€ en AE et 2,41 M€ en CP Ces crédits ont permis de contribuer au financement des expositions d’intérêt national à hauteur de 0,6 M€ en AE et 0,7 M€ en CP. Le Centre national du costume de scène de Moulins (établissement public de coopération culturelle) a, par ailleurs, bénéficié d’une subvention de fonctionnement pour un montant de 1,7 M€ en AE=CP.
 
@@ -2121,7 +2059,6 @@ Concernant l’association de préfiguration du MuCEM, 0,5 M€ en AE=CP ont fai
 - Crédits déconcentrés : 2,07 M€ en AE et 2,69 M€ en CP, contre 7,6 M€ en AE=CP en PLF Ces crédits ont permis le financement à hauteur de 1,7 M€ en AE=CP d'actions de promotion, diffusion, récolement, conservation préventive et restauration dans les musées de France, en complément des dépenses réalisées sur la catégorie “ transferts aux collectivités territoriales ”, qui ont donc bénéficié d'une fongibilité à partir de la catégorie “ transferts aux autres collectivités ”. 0,4 M€ en AE et 1,0 M€ en CP ont permis le financement d'opérations d'investissement dans le cadre du plan musées, complétant les dépenses réalisées en transferts aux collectivités territoriales.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p070-t147 pages=70 -->
 - **Titre** : ACTION n° 04 : Patrimoine archivistique et célébrations nationales
@@ -2175,7 +2112,6 @@ L’écart entre la prévision et la consommation concernant le SCN des archives
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 71 -->
 
 - Système d’information archivistique et la préparation des fonds au déménagement dans le cadre du projet de centre de conservation des archives nationale à Pierrefitte-sur-Seine : Programmées en dépenses d’investissement (titre 5) en LFI, ces dépenses ont été exécutées en dépenses de fonctionnement courant (titre 3) à hauteur de 4,8 M€ en AE et 4,3 M€ en CP, ce qui explique l’écart à la LFI. Subventions pour charges de service public : 0,16 M€ en AE=CP
 
@@ -2222,7 +2158,6 @@ L'écart avec la LFI s'explique par l'avancée rapide des travaux sur le site de
 - Travaux liés aux conventions de mandat passées avec l’OPPIC à hauteur de 1,26 M€ en AE et 0,22 M€ en CP, qui concernent notamment la modernisation du système de sécurité incendie du centre des archives contemporaines de Fontainebleau (0,9 M€ en AE et 0,2 M€ en CP) ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - Investissement des SCN musées au titre de la restauration d’œuvres, à hauteur de 0,07 M€ en AE et 0,32 M€ en CP.
 
@@ -2271,7 +2206,6 @@ Ces crédits ont principalement permis d’aider les associations agissant en fa
 Les dépenses de fonctionnement s’élèvent à 0,61 M€ en AE et 0,63 M€ en CP.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 73 -->
 
 Dépenses de fonctionnement courant : 0,60 M€ en AE et 0,63 M€ en CP - Crédits centraux : 0,59 M€ en AE=CP 0,55 M€ en AE=CP ont été consacrés aux états généraux de l’Outre-mer (EGOM). Des états généraux du multilinguisme dans les outre-mer ont été organisés du 14 au 18 décembre 2011, à Cayenne. Les propositions qui en seront issues dans de nombreux domaines (enseignement, expressions culturelles...), orienteront l'action publique dès 2012. L’écart avec la LFI s’explique par un mouvement de fongibilité depuis le reste du programme pour l’organisation de ces états généraux.
 
@@ -2314,7 +2248,6 @@ L’exécution 2011 des crédits centraux s’élève à 1,40 M€ en AE et 1,42
 La politique en faveur du français et de la diversité linguistique s'est déployée autour d'un certain nombre de priorités qui ont orienté l'emploi des crédits en 2011.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Un accent particulier a été porté sur des projets valorisant le rôle des technologies numériques pour la promotion de la langue française et de la diversité linguistique, à travers par exemple le projet DBpédia francophone, qui vise à extraire des données de Wikipédia pour en proposer une version web sémantique structurée, ou encore la possibilité bientôt offerte d'utiliser tous les caractères de la langue française dans les noms de domaine sur Internet.
 
@@ -2346,7 +2279,6 @@ L’exécution 2011 des crédits déconcentrés s’élève à 1,06 M€ en AE=C
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 75 -->
 
 <!-- tableau id=p075-t152 pages=75 -->
 - **Titre** : Les dépenses de fonctionnement s’élèvent à 7,25 M€ en AE=CP et comprennent des subventions pour charges de service public (crédits centraux) qui se répartissent de la façon suivante :
@@ -2397,7 +2329,6 @@ L'écart entre la prévision en LFI et l’exécution s'explique par la fongibil
 La politique d'investissement en matière d'acquisition est fortement sujette à l'offre du marché. À ce titre, le ministère a notamment procédé à l'acquisition des archives de Robespierre en 2011, pour un montant de 1 M€ en AE=CP. Les crédits versés à la RMN-GP sont destinés à l'enrichissement des collections des services à compétence nationale.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2441,7 +2372,6 @@ Une partie de ces crédits a fait l'objet d'un mouvement de fongibilité en cour
 Les dépenses de fonctionnement s’élèvent à 66,67 M€ en AE et 66,41 M€ en CP.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 77 -->
 
 Dépenses de fonctionnement courant : 2,58 M€ en AE et 2,32 M€ en CP - Crédits centraux : 0,1 M€ en AE=CP 0,1 M€ en AE=CP ont été nécessaires au fonctionnement du centre national de la préhistoire (CNP) à Périgueux et du centre national d'archéologie urbaine (CNAU) à Tours.
 
@@ -2468,7 +2398,6 @@ Les dépenses d’investissement s’élèvent à 0,30 M€ en AE et 6,29 M€ e
 Ces crédits ont permis de poursuivre les études et travaux en faveur des centres de conservation et d'études (CCE), pour les projets sous maîtrise d'ouvrage des DRAC tels que le CCE des Martres-de-Veyre à Clermont-Ferrand ou la remise à niveau de l'ancien dépôt de Poitiers.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p078-t150 pages=78 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2504,7 +2433,6 @@ L'espace de restitution de la grotte Chauvet, inscrit au titre du contrat de pro
 - Crédits déconcentrés : 6,52 M€ en AE et 6,10 M€ en CP Le ministère a poursuivi la politique de création des CCE, ainsi que les fouilles programmées. Le fonctionnement de l'établissement public de coopération culturelle de Bibracte (Bourgogne) a également pu être financé conformément à la prévision de la LFI. Au global, les DRAC ont exercé une fongibilité évaluée à 6,8 M€ en AE et 6,4 M€ en CP en faveur des dépenses dans le secteur de l'archéologie depuis les autres actions du programme, principalement à partir de l'action 01 “ Patrimoine monumental ”.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 79 -->
 
 <!-- tableau id=p079-t149 pages=79 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -2517,7 +2445,6 @@ L'espace de restitution de la grotte Chauvet, inscrit au titre du contrat de pro
 La dotation en fonds propres attribuées à l’Institut de recherches archéologiques préventive (INRAP) a été exécutée à hauteur 21 M€ en AE=CP (cf. supra, subvention pour charges de service public).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 ## OPÉRATEURS
 
@@ -2565,7 +2492,6 @@ Les crédits versés en transferts sont destinés aux opérateurs suivants : CMN
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 81 -->
 
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2011 fait référence aux plafonds votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificative 2011.
 
@@ -2596,7 +2522,6 @@ Outre les emplois rémunérés par les opérateurs, des emplois sont directement
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2627,7 +2552,6 @@ Concernant la stratégie immobilière de l'établissement, le projet de schéma 
 Concernant les fonctions « support », la Cité de l’architecture et du patrimoine, bénéficiant de la mise en place de marchés « communs » avec les services du ministère de la culture (fournitures courantes et téléphonie mobile) et de la remise en concurrence de marchés arrivés à leur terme (fourniture d’accès Internet par exemple), a pu réaliser des économies sensibles dans le domaine des fournitures et dans celui des frais postaux et de télécommunication. Des économies sur les frais de voyagiste sont attendues dès 2012 à la suite de la mise en place du marché subséquent à celui du ministère de la culture et de la communication.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 83 -->
 
 ### Analyse des écarts prévision / exécution
 
@@ -2685,7 +2609,6 @@ Le rapprochement entre les crédits votés en LFI 2011 et l'exécution fait appa
 (1) voté
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p084-t131 pages=84 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2729,7 +2652,6 @@ Le rapprochement entre les crédits votés en LFI 2011 et l'exécution fait appa
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 85 -->
 
 ### CMN - CENTRE DES MONUMENTS NATIONAUX
 
@@ -2762,7 +2684,6 @@ Concernant le budget de l'opérateur, l'évolution positive des recettes entre l
 Concernant les emplois, le plafond notifié par le MCC pour les effectifs rémunérés par l'opérateur s’établissait à 946 ETP. La réalisation 2011 est de 937,6 ETPT, plusieurs postes permanents étant restés vacants au cours de l'année.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p086-t159 pages=86 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2810,7 +2731,6 @@ Au cours de l'année 2011, le CMN a par ailleurs perçu un montant de 10,2 M€ 
 (1) voté
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 87 -->
 
 <!-- tableau id=p087-t131 pages=87 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2863,7 +2783,6 @@ Au cours de l'année 2011, le CMN a par ailleurs perçu un montant de 10,2 M€ 
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 ### CNAC-GP - CENTRE NATIONAL D’ART ET DE CULTURE - GEORGES POMPIDOU
 
@@ -2902,7 +2821,6 @@ André Masson (Gradiva) ;
 - hausse des charges liées au bâtiment et à la sécurité (1 M€), qui recouvrent pour l’essentiel des dépenses non pérennes, comme la location de groupes électrogènes de secours du fait d’un sinistre. La consommation du plafond d'emplois au titre de l’exercice 2011 (1 040 ETPT) est inférieure à l'autorisation dont bénéficie le Centre (1073 ETPT).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 89 -->
 
 <!-- tableau id=p089-t159 pages=89 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2961,7 +2879,6 @@ Les écarts entre le tableau du financement de l'État et le compte financier de
 (1) voté
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 Les ressources propres de fonctionnement sont principalement issues de la billetterie du Centre (11 M€), des locations commerciales et mécénats (6 M€), des concessions (3,5 M€), des itinérances (3,4 M€),  et des ventes éditoriales (2,2 M€). Par ailleurs, il convient de noter les recettes issues du Centre Pompidou mobile (200 k€). Les ressources d'investissement correspondent notamment à des mécénats d'acquisitions.
 
@@ -3000,7 +2917,6 @@ Les ressources propres de fonctionnement sont principalement issues de la billet
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois situés hors plafond correspond principalement à des personnes rémunérées à l'acte (8 ETPT) et des intermittents (4 ETPT). Tous les emplois sont indiqués en ETPT.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 91 -->
 
 ### EPGPCE - ETABLISSEMENT PUBLIC DU GRAND PALAIS DES CHAMPS ELYSÉES
 
@@ -3036,7 +2952,6 @@ En tant que centre de recherche et d’enseignement, le musée a accueilli une q
 Le contrat de performance 2011-2013 a été approuvé par le conseil d'administration le 27 octobre 2011. Ses axes sont les suivants : assurer pour chaque activité du musée une fréquentation de haut niveau, confirmer le niveau d'excellence en matière de conservation et de connaissance des collections, mener une politique d'étude des collections, de recherche scientifique et d'enseignement de haut niveau et accroître la diffusion du savoir, développer la coopération régionale et internationale, maintenir une gestion vertueuse et développer le pilotage de la performance.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 Le schéma pluriannuel de stratégie immobilière du musée du Quai Branly a été approuvé par le conseil d’administration du 28 octobre 2010. Les grands axes en sont les suivants : un enjeu fort lié au renouvellement du bâtiment, financé par prélèvement sur fonds de roulement constitué à cet effet ; une recherche d’optimisation économique du bâtiment, par une maîtrise des coûts de l’énergie et par le développement des locations d’espace. Un bilan de ce schéma a été présenté au conseil d’administration du 29 mars 2012 mettant en exergue la stabilité du parc immobilier et le respect du ratio de 12m² par agent pour les espaces administratifs.
 
@@ -3069,7 +2984,6 @@ Par ailleurs une subvention complémentaire de 261 K€ liée à la compensation
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 93 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -3129,7 +3043,6 @@ Par ailleurs une subvention complémentaire de 261 K€ liée à la compensation
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 ### EPV - ETABLISSEMENT PUBLIC DU MUSÉE ET DU DOMAINE NATIONAL DE VERSAILLES
 
@@ -3156,7 +3069,6 @@ Concernant les emplois, l'établissement a consommé l'intégralité des plafond
 Sur le budget de l'opérateur, le montant des investissements est supérieur à la prévision initiale en raison des reports d'opérations entre 2010 et 2011.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 95 -->
 
 <!-- tableau id=p095-t159 pages=95 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3218,7 +3130,6 @@ Tableau de financement :
 - autres ressources : mécénat (14,5 M€).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3261,7 +3172,6 @@ L’établissement public du château de Fontainebleau ne dispose pas encore de 
 Par ailleurs, après l'élaboration en 2010 d'un premier schéma pluriannuel de travaux sur le château par l'architecte en chef des monuments historiques territorialement compétent, une convention a été passée en 2011 avec l'Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC) pour mener les études préalables à un schéma directeur pluriannuel de rénovation élargi à la totalité du domaine (château et dépendances, jardins et ouvrages hydrauliques) sous tous ses aspects : patrimoniaux, techniques et fonctionnels. Les nombreuses études nécessaires, réparties sur plusieurs phases, vont durer jusqu'à 2013.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 97 -->
 
 La réorganisation en cours des services administratifs de l'établissement, grâce à divers recrutements qui doivent intervenir en 2012, devrait entraîner une amélioration du fonctionnement, notamment dans les procédures administratives et budgétaires. Analyse des écarts prévision / exécution (emploi et financement de l’État)
 
@@ -3302,7 +3212,6 @@ L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 ### ETABLISSEMENT PUBLIC DU DOMAINE DE CHAMBORD
 
@@ -3329,7 +3238,6 @@ Concernant les effectifs, le plafond d’emplois voté en loi de finances 2011 �
 Par ailleurs, l’augmentation du plafond des emplois directement rémunérés par l'établissement (104,75 au lieu de 93) s’explique, d’une part, par le changement de statut en 2011 de 9 ouvriers forestiers mis à disposition par l’ONF et, d’autre part, par le remplacement en cours de gestion de deux agents mis à disposition par le ministère de la culture par des contrats d'établissement.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 99 -->
 
 <!-- tableau id=p099-t159 pages=99 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3369,7 +3277,6 @@ Par ailleurs, l’augmentation du plafond des emplois directement rémunérés p
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 ### INHA - INSTITUT NATIONAL D’HISTOIRE DE L’ART
 
@@ -3412,7 +3319,6 @@ L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 101 -->
 
 ### INRAP - INSTITUT NATIONAL DE RECHERCHES ARCHÉOLOGIQUES PRÉVENTIVES
 
@@ -3453,7 +3359,6 @@ Le schéma pluriannuel de stratégie immobilière a fait l’objet de demandes c
 L’institut poursuit avec détermination la mise en œuvre de sa politique d’achats : l’année 2011 a ainsi été marquée par l’initialisation d’appels d’offres en groupement avec le ministère de la Culture et de la communication et ses principaux établissements publics. Ce rapprochement a permis de disposer d’un marché de prestations de voyages dont les coûts ont pu bénéficier de l’effet de masse de l’accord-cadre passé en groupement et par le renouvellement du marché de location des véhicules en mettant en œuvre des dispositions permettant de réaliser des économies (location sur une durée allant jusqu’à 60 mois, optimisation et réduction du parc en application des préconisations du service des achats de l’État). Il a par ailleurs signé une convention de groupement avec le ministère de la Défense pour la fourniture du carburant. Analyse des écarts prévision / exécution
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 175 « Patrimoines » s'explique à la fois par :
 
@@ -3486,7 +3391,6 @@ Le plafond d’emplois des agents permanents (CDI) est quasiment saturé, avec 1
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 103 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -3547,7 +3451,6 @@ Le plafond d’emplois des agents permanents (CDI) est quasiment saturé, avec 1
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 ### MUSÉE DES ARTS DÉCORATIFS
 
@@ -3580,7 +3483,6 @@ L'augmentation des charges de personnel par rapport aux prévisions 2011 est due
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 105 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -3629,7 +3531,6 @@ L'augmentation des charges de personnel par rapport aux prévisions 2011 est due
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p106-t137 pages=106 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3666,7 +3567,6 @@ Enfin, en matière de politique d’achats, l’établissement a poursuivi en 20
 L’année 2011 s’achève sur un résultat nettement excédentaire (7,4 M€), supérieur à celui qui était attendu au budget primitif (4,4 M€). Cette situation résulte d’abord d’un dépassement des objectifs de fréquentation et de recettes propres (+1,2 M€) et d'une augmentation des subventions de l'État (+0,8 M€). Elle est aussi liée à un niveau de dépense inférieur de 1,0 M€ à celui qui était attendu. Enfin, le parachèvement des chantiers muséographiques, comme la réalisation d’une acquisition exceptionnelle pour les collections du musée d’Orsay (Le Cercle de la rue Royale de James Tissot), ont mobilisé des crédits d’investissement à un niveau jamais atteint (plus de 16 M€).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 107 -->
 
 Le plafond des emplois rémunérés par l’établissement a été totalement saturé en 2011 (188 ETPT) et celui des emplois rémunérés par l’État consommé à 97 % (438 ETPT pour 451 ETPT ouverts), certains recrutements n'ayant pu être finalisés.
 
@@ -3712,7 +3612,6 @@ Enfin, une subvention de 26 k€ a été versée depuis le programme 186 « Rech
 (1) voté
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p108-t131 pages=108 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3751,7 +3650,6 @@ Enfin, une subvention de 26 k€ a été versée depuis le programme 186 « Rech
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 109 -->
 
 ### MUSÉE DU LOUVRE
 
@@ -3782,7 +3680,6 @@ Le résultat bénéficiaire du budget de fonctionnement est donc en augmentation
 L'augmentation des dépenses de fonctionnement entre le budget primitif et le compte financier s'explique principalement par l'augmentation des dotations aux amortissements et provisions (+4 M€).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p110-t159 pages=110 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3839,7 +3736,6 @@ L'augmentation des dépenses de fonctionnement entre le budget primitif et le co
 (1) voté
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 111 -->
 
 Principaux produits et ressources, autres que la subvention du ministère et dotations aux amortissements et provisions : 51,9 M€ relatifs aux droits d'entrée, 7,9 M€ relatifs aux dons et legs, 2,6 M€ relatifs aux locations d'espaces, 3,1 M€ relatifs aux redevances et concessions et 3,1 M€ relatifs à la participation à l'Agence France Muséums.
 
@@ -3879,7 +3775,6 @@ Principaux produits et ressources, autres que la subvention du ministère et dot
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. L'écart entre la prévision et la réalisation des emplois sous plafond s'explique par le gel par le musée du Louvre de 20 ETPT en vue de l'ouverture des salles du département des Arts de l'Islam. Remarque : les emplois sont indiqués en ETPT.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 ### MUSÉE GUIMET
 
@@ -3918,7 +3813,6 @@ L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 113 -->
 
 <!-- tableau id=p113-t137 pages=113 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3959,7 +3853,6 @@ L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -3985,7 +3878,6 @@ L'établissement ne dispose pas de contrat de performance ; son élaboration est
 L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 175 « Patrimoines » s'explique à la fois par la réserve de précaution appliquée à l'opérateur (25 K€), la compensation de la gratuité des collections permanentes pour les 18-25 ans (19 K€) , ainsi que par un complément versé pour la masse salariale (11 K€). En investissement, le montant des autorisations d'engagement a été abondé de 51 K€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 115 -->
 
 <!-- tableau id=p115-t159 pages=115 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4024,7 +3916,6 @@ Le musée, fermé, ne dispose pas de contrat de performance. Le projet scientifi
 Le plafond des emplois rémunérés par l'opérateur initialement fixé à 1 ETP pour l'année 2011 a été augmenté de 4 ETP en cours de gestion afin de permettre à l'établissement public de constituer l'équipe de maîtrise d'ouvrage (3 ETP) et de disposer d'un poste supplémentaire de vacation.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 175 « Patrimoines » s'explique essentiellement par le versement d'une subvention complémentaire destinée à financer les travaux d'extension du musée (9,7 M€ en  AE et 4,1 M€ en CP). Ces crédits, prévus en LFI 2011, étaient initialement destinés à l'Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC).
 
@@ -4070,7 +3961,6 @@ L'avancement du récolement décennal en 2011 a porté sur 5 142 items pour un o
 La phase préparatoire des travaux de rénovation de l’hôtel Biron a été menée à bien en 2011.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 117 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -4103,7 +3993,6 @@ Une subvention de 200 K€ a également été versée depuis l'action 8 pour l'a
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p118-t137 pages=118 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4154,7 +4043,6 @@ Du point de vue du pilotage stratégique, l’année 2011 a été marquée par l
 - le schéma directeur d’ensemble de l'aménagement du Grand Palais approuvé par le conseil d’administration du mois de décembre 2011 ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 119 -->
 
 - le schéma pluriannuel de stratégie immobilière consolidé à la suite du regroupement, qui a été transmis à France
 
@@ -4195,7 +4083,6 @@ Par ailleurs, une subvention a été versée par le programme 131 « Création �
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Patrimoines Programme n° 175 OPÉRATEURS PLR 2011 -->
 
 En cours d'exercice, une subvention d'état de 2 010 K€ a été versée sur le titre 5 à l'établissement pour les acquisitions et l'enrichissement des collections publiques des musées nationaux.
 
@@ -4234,7 +4121,6 @@ En cours d'exercice, une subvention d'état de 2 010 K€ a été versée sur le
 (1) voté Le budget de l'opérateur correspond au budget consolidé des deux anciens établissements: RMN et EPGPCE
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 175 Patrimoines 121 -->
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4264,7 +4150,6 @@ En cours d'exercice, une subvention d'état de 2 010 K€ a été versée sur le
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT. La réalisation 2010 et la prévision 2011 concernent uniquement la Rmn. L'exécution 2011 correspond à l'exécution des deux anciens établissements : EPGPCE et Rmn (prévision 2011 consolidée : 1 026 ETPT). La réalisation des emplois est en-deçà des prévisions malgré le développement du réseau commercial (+10 ETP), le recrutement de conférenciers (+6 ETP) et la mise en place du portail photographique (+4 ETP). Cette sous-consommation du plafond d'emplois s'explique pour l'essentiel par la non concrétisation du développement du réseau commercial et des activités de visites-conférences en début d'année 2011. Des recrutements pour la direction de la maîtrise d'ouvrage et l'agence photographique ont par ailleurs été reportés sur 2012.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Patrimoines Programme n° 175 ANALYSE DES COÛTS PLR 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4321,7 +4206,6 @@ OUTRE-MER
 CONDITIONS DE VIE OUTRE-MER
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 175 Patrimoines 123 -->
 
 <!-- tableau id=p123-t147 pages=123 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -4366,7 +4250,6 @@ Justification des déversements
 La totalité des crédits contenus dans l’action 08 est utilisée par les actions du programme 175 afin de contribuer aux politiques sectorielles dans ce domaine. Ainsi, l’action « Acquisitions et enrichissement des collections publiques », regroupe les crédits d’acquisitions dans le domaine des musées, de l’architecture et du patrimoine et des archives. Ces crédits permettent à l’État dans les différents domaines concernés de poursuivre un programme d’acquisition des trésors nationaux et des oeuvres d’intérêt national. Le montant affecté à cette action recouvre les crédits d’acquisition de biens culturels gérés par les services patrimoniaux du ministère de la culture et de la communication. Afin de mieux apprécier le poids réel des actions et des politiques du programme 175, il convient donc de re-ventiler ces crédits.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Patrimoines Programme n° 175 ANALYSE DES COÛTS PLR 2011 -->
 
 Nature des crédits déversés
 
@@ -4418,7 +4301,6 @@ Cette ventilation s'effectue en deux temps :
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 175 Patrimoines 125 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4459,7 +4341,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 # PROGRAMME 131
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2011 Programme n° 131 Création 127 -->
 
 ### PROGRAMME 131
 
@@ -4478,7 +4359,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /sommaire -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4497,7 +4377,6 @@ Le programme Création soutient la diversité et le renouvellement de l’offre 
 - développement de dispositifs en faveur de la structuration des professions. Le plan pour le spectacle vivant, issu des Entretiens de Valois et annoncé en juillet 2011, a permis d’affirmer la poursuite et l’approfondissement de ces orientations prioritaires par la définition de dix mesures à mettre en œuvre à l’horizon 2013, avec notamment la création d’un fonds de soutien à l’émergence et à l’innovation, ainsi que la constitution de pôles européens de production et de diffusion. De même, à la suite des Entretiens pour les arts plastiques qui se sont tenus au deuxième trimestre de 2011, le plan pour les arts plastiques a validé la poursuite des actions entreprises tout en engageant quinze mesures pour la professionnalisation du secteur, la dynamisation du marché de l’art contemporain et le renforcement des réseaux sur l’ensemble du territoire. La clarification des modes d’intervention de l’État et la modernisation des outils d’observation de sa politique Depuis les Entretiens de Valois, l’État s’est engagé dans un processus de clarification de ses modes d’intervention à partir de la refonte des textes encadrant les dispositifs de financement et de pilotage des réseaux de l’ensemble de la création artistique. A la suite de la circulaire sur les labels et réseaux nationaux du spectacle vivant du 31 août 2010, une circulaire relative au conventionnement avec les centres d’art a été signée le 9 mars 2011. Elle permet de mieux identifier et structurer le réseau des centres d’art en clarifiant les critères d’attribution des financements publics. Plusieurs autres textes sont en cours d’élaboration : le décret sur les aides individuelles à la création pour les artistes du secteur des arts plastiques, la circulaire relative à la commande publique, celle portant sur le programme des scènes conventionnées et autres lieux, enfin, la circulaire sur les principes d’intervention de l’État dans le domaine des investissements de la création artistique. Concernant la révision du dispositif d’aides de l’État aux équipes et ensembles artistiques dans les disciplines du spectacle vivant, et des “ commissions consultatives ” qui expertisent ces aides, un décret et un arrêté ont été formalisés et font actuellement l’objet d’un examen auprès des autres ministères concernés. La circulaire était, quant à elle, en phase de finalisation à fin 2011. En outre, le ministère a animé pendant toute l’année 2011 un groupe de travail associant les directions régionales des affaires culturelles (DRAC) pour faire le bilan des aides apportées par le ministère aux festivals dans le champ de la création artistique au cours des dix dernières années, et repenser les modalités et les critères de recevabilité des aides de l’État dans ce domaine. Les travaux se poursuivent en 2012. Par ailleurs, s’est poursuivie en 2011 la tenue des conférences pour le spectacle vivant en région, associant État, collectivités territoriales et professionnels. L’objectif de cette démarche, lancée dans le cadre des Entretiens de Valois et qui concerne aujourd’hui vingt régions, est d’aboutir à des diagnostics partagés, appuyés le plus souvent sur un dispositif d’études accompagné financièrement par l’État en 2010 et 2011. Il s’agit ainsi, à partir des constats partagés entre le ministère et les collectivités, de parvenir à une meilleure répartition des responsabilités entre collectivités publiques dans le financement du secteur de la création. Parallèlement, le ministre a adressé en 2011 à chaque DRAC un mandat de révision des critères d’intervention de l’État dans le domaine de la création sur la période 2011-2013. L’objectif est de réaliser des redéploiements et des mises en commun de moyens permettant de préserver les marges artistiques des institutions existantes, de soutenir l’émergence artistique et de renforcer l’accès à la culture pour chacun, ainsi que de rééquilibrer les inégalités territoriales entre les régions. De plus, la démarche de contractualisation avec les opérateurs du programme a été poursuivie en 2011. Parmi les quinze opérateurs concernés par la signature d’un contrat de performance sur le programme, 60 % des établissements ont un contrat de performance valide ou prolongé (six établissements) ou l’auront validé en conseil d’administration dès le premier semestre 2012 (trois établissements). Deux contrats sont en cours de rédaction et quatre derniers sont à renouveler ou lancer. L’année 2011 fut également consacrée à la poursuite de la modernisation des outils d’observation de la politique de l’État en faveur de la création artistique. Ainsi, la Plateforme Observation, instance nationale de concertation sur l’observation du spectacle vivant installée à la suite des Entretiens de Valois, a poursuivi ses travaux autour d’un tableau de bord de dix indicateurs synthétiques sur le spectacle vivant en France, d’un outil d’amélioration de la connaissance de la fréquentation à travers les bordereaux de recettes, du projet d’une centrale de bilans, et de la réalisation de cinq enquêtes fines sur le financement de la culture par les collectivités publiques en région. Enfin, deux enquêtes annuelles dématérialisées ont été lancées par le ministère afin de mesurer l’amplitude et la diversité de l’activité des scènes nationales et des orchestres. Pour le secteur des arts plastiques, il a également été élaboré un outil dématérialisé de collecte d’informations sur l’activité des Fonds régionaux d’art contemporain (FRAC) et centres d’art. Au-delà de la fiabilisation des informations quantitatives sur la fréquentation de ces différentes structures, l’objectif est de fournir une base d’analyse qualitative pour une meilleure connaissance de l’impact de leurs actions de diffusion. La réalisation de nouveaux équipements et le pilotage d’actions au service de la création et de la diffusion Tout d’abord, plusieurs actions ont été lancées dans la perspective d’améliorer les conditions de production et de diffusion des spectacles. A l’issue des Entretiens de Valois, deux groupes de travail ont été pérennisés : un premier groupe de travail s’est constitué sur la question de la construction de réseaux de production et de diffusion pérennes, tandis qu’un second groupe de travail se consacre aux développements internationaux du spectacle vivant (circulation des œuvres et des artistes, impact de la réglementation et des programmes européens, création de pôles européens). Ces travaux répondent au souhait de créer des passerelles entre le secteur public et le secteur privé, et de développer des réseaux européens de production et de diffusion du spectacle vivant. Cet axe de la politique s’illustre également, pour le secteur du spectacle vivant, par la création de la Philharmonie de Paris. Ce projet s’inscrit dans une double perspective : développer une programmation destinée à de nouveaux publics et transmettre le patrimoine musical par l’éducation artistique. Située au sein du Parc de la Villette, la Philharmonie de Paris comprendra une salle de concert de plus de 2 000 places, un pôle éducatif et des espaces d’expositions. Dans le secteur des arts plastiques, la phase de développement d’équipements plus adaptés pour les FRAC s’est poursuivie. L’enjeu est de doter les FRAC d’équipements plus performants leur permettant d’optimiser la mise en œuvre de leurs missions et d’acquérir une visibilité accrue. Ainsi, les travaux du nouveau bâtiment du FRAC de la région Bretagne sont en cours de finalisation en vue d’une ouverture en 2012. Cinq autres chantiers se poursuivent en régions Centre, Franche-Comté, Provence-Alpes-Côte-d’Azur, Nord-Pas-de-Calais et Aquitaine. L’année 2011 fut aussi marquée par le soixantième anniversaire du “ 1% artistique ”, qui a été l’occasion de mettre en lumière cette procédure de soutien à la création, ainsi que les plus remarquables réalisations qui ont vu le jour grâce à elle. Un colloque s’est tenu à Rennes les 9 et 11 novembre 2011, et un livre intitulé “ Cent 1% ” est paru début 2012 aux Editions du patrimoine.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 Par ailleurs, conformément  au programme défini, les travaux des nouveaux espaces du Palais de Tokyo ont débuté au printemps 2011, pour s’achever en avril 2012. Enfin, le ministère développe depuis 2006 une politique de grands rendez-vous afin de promouvoir la scène artistique internationale : 277 687 visiteurs se sont rendus au Grand Palais, dans le cadre des cycles annuels de monographies “ Monumenta ”, pour voir l’œuvre d’Anish Kapoor.
 
@@ -4512,7 +4391,6 @@ Les perspectives stratégiques du programme Création s’inscrivent dans la con
 - une meilleure qualification des modes d’intervention de l’État dans le champ de la création et la modernisation des outils d’observation de sa politique : le ministère poursuivra les travaux en cours sur les textes régissant certains dispositifs d’intervention (scènes conventionnées et autres lieux, commande publique, politique d’investissement, etc.) ainsi que la mise en œuvre des plans pour le spectacle vivant et pour les arts plastiques. Sur le même modèle que les conférences du spectacle vivant en région, l’année 2012 verra les Entretiens pour les arts plastiques se décliner dans chaque région afin notamment de renforcer les coopérations entre les acteurs, privés et publics, sur les politiques en faveur de la création contemporaine. Enfin, une enquête annuelle dématérialisée sur l’activité des centres dramatiques nationaux (CDN) sera mise en place ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 131 Création 131 -->
 
 - la réalisation de nouveaux équipements au service de la création et de la diffusion : peuvent être évoqués, à ce titre, la construction de la Philharmonie de Paris, l’opération de restructuration du Palais de Tokyo (inauguration en avril 2012), la continuation du programme des FRAC de deuxième génération par l’ouverture de six nouveaux équipements d’ici à 2015, les projets d’investissements réalisés dans la perspective de l’opération Marseille 2013, ainsi que la rénovation de bâtiments abritant des labels et réseaux dont l’architecture vieillissante n’était plus adaptée aux normes contemporaines des arts de la scène ou de la mise en exposition (ex : CDN de Saint-Étienne, CDN de Dijon, scène nationale de Bourges, scène nationale Le Volcan au Havre, Consortium à Dijon…), ou dédiés à de nouveaux labels inscrits dans des territoires en requalification (ex : scène nationale en préfiguration de Perpignan, centre de développement chorégraphique d’Uzès, centre international du graphisme de Chaumont…) ;
 
@@ -4547,7 +4425,6 @@ Les perspectives stratégiques du programme Création s’inscrivent dans la con
 ### INDICATEUR 4.2 Intensité de diffusion des productions
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Création Programme n° 131 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4586,7 +4463,6 @@ Les perspectives stratégiques du programme Création s’inscrivent dans la con
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 131 Création 133 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4625,7 +4501,6 @@ Les perspectives stratégiques du programme Création s’inscrivent dans la con
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Création Programme n° 131 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4642,7 +4517,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 131 Création 135 -->
 
 <!-- tableau id=p135-t236 pages=135 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4681,7 +4555,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Création Programme n° 131 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4724,7 +4597,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 131 Création 137 -->
 
 <!-- tableau id=p137-t137 pages=137 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4735,7 +4607,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Création Programme n° 131 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -4793,15 +4664,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 131 Création 139 -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Création Programme n° 131 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 131 Création 139 -->
 
 <!-- tableau id=p139-t435 pages=139-140 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
@@ -4835,15 +4703,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Création Programme n° 131 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 131 Création 139 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 131 Création 141 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4864,7 +4729,6 @@ Action n°01 (91,23 %)
 Action n°02 (8,77 %)
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Création Programme n° 131 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4891,7 +4755,6 @@ ACTION n° 01 : Soutien à la création, à la production et à la diffusion du 
 ACTION n° 02 : Soutien à la création, à la production et à la diffusion des arts plastiques
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 143 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4927,7 +4790,6 @@ Pour le premier sous-indicateur, compte tenu de la date de finalisation des rapp
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -4948,7 +4810,6 @@ Le soutien à la création passe par l’aide directe aux créateurs et par l’
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 145 -->
 
 Commentaires techniques
 
@@ -4980,7 +4841,6 @@ Compte tenu de la date d’approbation des comptes financiers des structures (de
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -4989,7 +4849,6 @@ En raison d’un travail de fiabilisation du périmètre du réseau des scènes 
 La garantie par l’État des conditions économiques de la production se traduit essentiellement par son soutien financier. Cette intervention demeure nécessaire pour préserver l’équilibre économique des structures, maintenir et développer la qualité de l’environnement de travail des artistes exposés à une précarité inhérente aux spécificités de ces métiers. Les indicateurs retenus dans ce cadre portent sur l’équilibre financier des opérateurs, la garantie de l’emploi artistique et l’effort de conventionnement avec les institutions. Les premiers résultats disponibles pour l’exercice 2011 attestent d’une stabilisation, voire d’une amélioration par rapport à l’exercice précédent. Les prévisions sont majoritairement atteintes. La recette moyenne par place offerte augmente significativement entre 2010 et 2011, pour s’établir à 58 € (+13 % par rapport à l’exercice précédent). Cette valeur se situe au-delà de la prévision 2011 (47 €). La situation est différente selon les établissements : la recette moyenne par place offerte s’échelonne entre 11 € au Théâtre national de la Colline et 94 € à l’Opéra Comique. Pour deux tiers des établissements, l’évolution du montant de la recette moyenne se situe entre 2 % et 54 % par rapport à l’exercice précédent. L’Opéra Comique connaît la plus forte progression de ses ressources artistiques, qui s’expliquent essentiellement par des apports en coproduction importants sur la reprise du spectacle Atys et par un accroissement remarquable des recettes de tournées. Tous établissements confondus, les recettes enregistrées au siège sont composées en grande partie par les recettes de billetterie (67 %). Dans plusieurs établissements, les recettes issues des locations d’espaces (Opéra national de Paris, Comédie française et Théâtre national de Chaillot) ou du mécénat et des co-productions (Opéra Comique et Salle Pleyel) sont en nette augmentation. La part des charges fixes se maintient à 68% des budgets. Pour l’exercice 2011, les données provisoirement fournies font apparaître une augmentation supérieure des charges totales (+3 %) par rapport aux charges fixes (+2 %), tendance toutefois différenciée selon les établissements. Il convient également de noter que l’évolution des charges fixe n’excède pas 3 %. Le montant des recettes propres des établissements entraîne une augmentation d’un point du taux de couverture des charges (41% des charges totales hors investissement) par rapport à l’exercice 2010. Ce taux se situe au-delà de la prévision. Les opérateurs sont, en effet, encouragés à développer la part de l’autofinancement au sein de leurs ressources et poursuivent leur mobilisation pour développer et diversifier leurs recettes propres. Cependant, la marge de progression des recettes propres reste fortement déterminée par le contexte économique peu favorable, par une évolution de la tarification qui ne peut être exponentielle, ainsi que par un mécénat moins développé dans le secteur de la création. En outre, il est important de souligner que le montant total des subventions publiques baisse d’un point par rapport à l’exercice de l’année 2010. En termes de soutien à l’emploi artistique dans le secteur du spectacle vivant, la part de la masse salariale artistique dans la masse salariale totale des établissements publics de spectacle augmente par rapport à la période précédente (+1 point). Cette évolution correspond à une augmentation globale de 4 % de la masse salariale artistique entre les deux périodes, tandis que la masse salariale totale n’augmente que de 2 %. La situation est différente selon les établissements, les résultats de cet indicateur étant tributaires des choix de programmation artistique. Ainsi, l’augmentation notable de la masse salariale artistique pour l’Opéra Comique s’explique par la programmation de plusieurs spectacles impliquant une distribution nombreuse comme dans Atys et Les Brigands. Dans le secteur des arts plastiques, l’État a la maîtrise des acquisitions du Fonds national d’art contemporain (FNAC) et de la commande publique nationale au travers des objectifs qu'il fixe chaque année au Centre national des arts plastiques (CNAP). Les acquisitions des FRAC sont co-financées par l’État et les régions sur proposition des comités techniques d'achat indépendants. La part de la rémunération des artistes dans les dépenses des FRAC et du CNAP (dont les résultats seront stabilisés dans le PAP annexé au PLF 2013 car les résultats des derniers comités techniques d'achat ne sont pas consolidés à la date de rédaction du document) marque une baisse par rapport aux résultats 2010 pour s'établir à 9 %, soit trois points de moins. Le développement des FRAC de seconde génération entraîne une hausse des charges de fonctionnement et les budgets d’acquisition, quant à eux, n’ont pas progressé depuis plusieurs années alors que, dans le même temps, les prix des œuvres sur le marché de l’art connaissent des hausses importantes, ce qui a pour effet mécanique de réduire la part relative de la rémunération des artistes dans le budget des structures. Pour le CNAP, le transfert des crédits d'investissement vers les crédits de fonctionnement, qui a eu lieu en 2010, a été renouvelé en 2011 afin de financer la location d'espaces, ce qui explique la baisse temporaire des acquisitions. Les conventions d’objectifs avec les structures et leur évaluation constituent un levier d’action fondamental pour le ministère dans la mise en œuvre des objectifs du programme. Le renouvellement de ces conventions est l’occasion d’introduire de manière systématique, en accord avec les collectivités partenaires, les objectifs et les indicateurs du programme pertinents pour la structure concernée. Le troisième indicateur retenu mesure l’effort de conventionnement avec les structures subventionnées. L'action volontariste des services du ministère sur cette question permet de poursuivre la progression des résultats de cet indicateur (+3 points par rapport à 2010), pour atteindre la prévision 2011. Les résultats sont en nette augmentation pour les structures appartenant aux réseaux concernés par la circulaire sur les labels et réseaux nationaux du spectacle vivant entrée en vigueur le 31 août 2010. Dans le secteur des arts plastiques, une légère baisse du taux de conventionnement est à prévoir pour les FRAC dans la mesure où l’élaboration de certaines conventions est déterminée par la mise en fonctionnement effective des nouveaux équipements. Cette baisse temporaire sera corrigée sous trois ans. Pour les centres d’art, le taux est en augmentation, la circulaire relative au conventionnement avec des centres d’art contemporain, entrée en vigueur le 9 mars 2011, ayant d’ores et déjà favorisé le développement du conventionnement de ces structures. OBJECTIF n° 3 : Augmenter la fréquentation du public dans les lieux culturels sur l’ensemble du territoire
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 147 -->
 
 ### INDICATEUR 3.1 : Fréquentation des lieux subventionnés
 
@@ -5010,14 +4869,12 @@ Commentaires techniques
 Compte tenu de la date de finalisation des rapports d’activité des structures, les données présentées sont provisoires et seront actualisées dans le PAP annexé au PLF 2013.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Pour le spectacle vivant, le périmètre des deux premiers sous-indicateurs a été élargi aux théâtres lyriques nationaux en région. Les résultats 2009 et 2010 ont été retraités selon le nouveau périmètre. En outre, le nombre de CDN étant passé de 39 à 38 depuis le 1er janvier 2011, les données des saisons précédentes ont été retraitées afin d’obtenir un périmètre identique de comparaison. Les résultats 2010 ont également été actualisés avec les données mises à jour des scènes nationales. Enfin, les données (ex. 2009) correspondent à la saison (ex. 2008/2009). En ce qui concerne les arts plastiques, le périmètre a été élargi à l’établissement public Sèvres-Cité de la céramique. Les valeurs réalisées 2009 et 2010 ont été retraitées selon le nouveau périmètre. Sources des données : pour le spectacle vivant, enquêtes auprès des centres dramatiques, des scènes nationales et des théâtres lyriques nationaux en région, tableaux de bord de l’Opéra national de Paris, des théâtres nationaux, de l’Établissement public du parc et de la grande halle de la Villette, de la Cité de la musique, de la salle Pleyel et du Centre national de la danse. Pour les arts plastiques, rapports d’activités des fonds régionaux d’art contemporain (FRAC), des centres d’art, du Palais de Tokyo, du Jeu de Paume, et de Sèvres-Cité de la céramique. 1ère ligne : N1 = Nombre de places vendues au siège pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées. 2ème ligne : N1/N2 en % où : N1 = Nombre de places vendues au siège pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées ; N2 = Nombre de places mises à la vente au siège pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées. 3ème ligne : N1/N2 en % où : N1 = Nombre de places vendues au siège dans le cadre de sorties scolaires (classes accompagnées) pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées (hors CND et théâtres lyriques nationaux en région) ; N2 = Nombre de places vendues au siège pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées (hors CND et théâtres lyriques nationaux en région). 4ème ligne : N1 = N1 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts plastiques subventionnés de l’année civile n. Les chiffres de fréquentation des structures subventionnées en région sont le fruit d’estimations. 5ème ligne : N1/N2 en % où : N1 = Nombre cumulé de visiteurs en sortie scolaire (classes accompagnées) dans les murs et hors les murs. N2 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts plastiques subventionnés de l’année civile n. ANALYSE DES RÉSULTATS
 
 Le ministère de la culture et de la communication encourage le développement de la fréquentation des lieux culturels subventionnés, notamment par le public jeune. Les indicateurs retenus mesurent, d’une part, le niveau de fréquentation des institutions dans le domaine du spectacle vivant et des arts plastiques et, d’autre part, la proportion du public scolaire dans cette fréquentation. Les résultats obtenus au titre de l’année 2011 attestent d’une augmentation globale de la fréquentation, avec le maintien, voire la progression, de la part relative des scolaires accueillis au sein des structures. Tout d’abord, il apparaît que la fréquentation payante au siège des institutions de spectacle vivant augmente par rapport à 2010 et se situe au-delà de la prévision. Le niveau du taux de places vendues connaît, quant à lui, une stabilisation à 76 %. La fréquentation payante au siège des établissements publics de spectacle vivant est en légère hausse par rapport à la saison précédente (+1 point). Le taux de places vendues par rapport à la jauge offerte augmente également sensiblement. La fréquentation de plus de la moitié des établissements se maintient ou est en progression entre 4 % et 23 %. L’Opéra Comique et le Théâtre national de Chaillot connaissent une saison exceptionnelle avec une augmentation de plus de 20 % de la fréquentation payante. En revanche, une baisse est à relever pour cinq établissements. Pour les réseaux déconcentrés, le niveau de la fréquentation payante reste stable avec une augmentation pour les scènes nationales (+3 %), un maintien pour les théâtres lyriques et une baisse pour les centres dramatiques (-3 %). La situation des scènes nationales est très hétérogène au regard de leur taille, de leur rayonnement et de leur actualité. L’augmentation de leur fréquentation, qui résulte notamment d’un accroissement significatif du nombre de propositions pour certaines d’entre elles (Le Quartz à Brest, le Carré Saint-Vincent à Orléans) est ainsi pondérée par l’obligation, pour d’autres scènes, actuellement en travaux, de programmer hors les murs, et de diminuer le nombre de rendez-vous, souvent dans des jauges réduites. C’est notamment le cas des scènes nationales de Dunkerque, d’Évreux et du Havre. Pour les centres dramatiques, la tendance à la baisse s’explique par une baisse d'activité s’agissant du nombre de représentations, dans un contexte où les marges financières des centres dramatiques se réduisent. En revanche, la progression depuis plusieurs saisons du taux de remplissage de la jauge au siège met en valeur la vitalité de ce réseau qui parvient à réaliser ce résultat positif sans renoncer à sa mission première de création.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 149 -->
 
 La proportion de scolaires dans la fréquentation payante se maintient par rapport à la saison précédente mais reste inférieure à la prévision (-1 point). Cependant, le nombre d'élèves accueillis augmente significativement  (+ 5 %) et représente en valeur plus de 858 000 scolaires. Il s’agit pour plus de 84 % d’entre eux du public scolaire des centres dramatiques et des scènes nationales. Certains établissements publics ont développé une programmation plus orientée vers le jeune public et ont ainsi doublé le nombre de scolaires accueillis (Opéra Comique et Salle Pleyel). Dans le secteur des arts plastiques, les premiers résultats présentés en termes de fréquentation indiquent une légère baisse par rapport à 2010, mais sont toutefois supérieurs à la prévision 2011. Plusieurs éléments doivent être pris en considération pour l’analyse de ces chiffres. En effet, pour les FRAC, l’année 2010 fut marquée par la hausse significative de visiteurs en raison de l’organisation par le FRAC Languedoc-Roussillon d’un événement de grande ampleur (350 000 visiteurs) non reconduit en 2011. Aussi les résultats de l’année 2011 s’inscrivent-ils dans les mêmes ordres de grandeur, sans pour autant s’appuyer sur un événement exceptionnel. Pour les centres d’art en région, les données restent encore à fiabiliser mais la tendance semble être stable. En région parisienne, le Jeu de Paume maintient le niveau de sa fréquentation alors que le Palais de Tokyo, en travaux en 2011, n’a pu accueillir son niveau de public habituel. Sèvres-Cité de la céramique voit sa fréquentation progresser de 9 points. En outre, à périmètre constant, la part du public scolaire du secteur des arts plastiques enregistre une augmentation (+2 points) entre 2010 et 2011 et représente en valeur plus de 354 000 scolaires. Ainsi, le nombre de scolaires accueillis est plus important dans les FRAC par rapport à l’année dernière (+3 points). Dans les centres d’art, la proportion des scolaires reste stable à 17 %. OBJECTIF n° 4 : Diffuser davantage les oeuvres et les productions culturelles en France et à l’étranger
 
@@ -5037,7 +4894,6 @@ Commentaires techniques
 Compte tenu de la date de finalisation des rapports d’activité des structures, les données ne sont pas complètes. La valeur réalisée de cet indicateur est donc provisoire et sera actualisée dans le PAP annexé au PLF 2013. Pour la ligne spectacle vivant, les données (ex. 2009) correspondent au cumul des trois saisons antérieures (ex. 2008/2009, 2009/2010 et 2010/2011). Le nombre de CDN étant passé de 39 à 38 depuis le 1er janvier 2011, les données des saisons précédentes ont été retraitées afin d’obtenir un périmètre identique de comparaison. Pour le secteur des arts plastiques, les valeurs réalisées 2010 ont été actualisées depuis la publication du RAP 2010, à la suite de la finalisation des rapports d’activité des FRAC. Sources des données : pour le spectacle vivant, enquêtes auprès des centres dramatiques, des centres chorégraphiques nationaux et des théâtres lyriques nationaux en région ; tableaux de bord des théâtres nationaux et de l’Opéra national de Paris. Pour les arts plastiques, bilan d’activité des FRAC. 1ère ligne : N1/N2 en % où : N1 = Nombre de représentations des spectacles hors ville siège (dans ou en dehors de la région d’origine en France et à l’étranger) au cours des saisons n-3/n-2, n-2/n-1 et n-1/n par les structures labellisées ; N2 = Nombre total de représentations des spectacles offertes par les mêmes structures au cours des saisons n-3/n-2, n-2/n-1 et n-1/n 2ème ligne : N1/N2 en % où : N1 = Nombre d’expositions réalisées par les FRAC hors les murs en France et à l’étranger ; N2 = Nombre total d’expositions réalisées par les FRAC (dans et hors les murs) en France et à l’étranger.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 4.2 : Intensité de diffusion des productions
 
@@ -5056,7 +4912,6 @@ ND : Non disponible Les données 2009 correspondent aux résultats des spectacle
 L’objectif consiste à améliorer la diffusion et la circulation des œuvres et des productions culturelles auprès du public, en France et à l’étranger. Le premier indicateur évalue l’effort de rayonnement territorial des structures subventionnées afin de donner l’occasion à d’autres publics de découvrir ces œuvres. Le second indicateur mesure le nombre moyen de représentations par production, afin de veiller à la diffusion des spectacles des réseaux de production. Pour le spectacle vivant, d’après les premiers résultats disponibles, la proportion de représentations en tournées en fin de période est stable. Les résultats sont conformes à la prévision 2011. En ce qui concerne les arts plastiques, la proportion de manifestations hors les murs organisées par les FRAC durant l'année 2011 est en augmentation, selon les premiers résultats disponibles. Il convient également de préciser que le nombre total de manifestations est en augmentation par rapport à l'année 2010. La politique de diffusion des FRAC s’appuie sur les deux spécificités que sont la mobilité des collections et la prépondérance des actions hors les murs. A moyen terme, le nombre de manifestations hors les murs devrait progressivement baisser en raison de l’équilibre que devront trouver les FRAC, dits “ de seconde génération ” (six nouveaux équipements d'ici à 2015), entre la programmation de leurs nouvelles galeries d’expositions dans leurs murs et la diffusion territoriale. Dans le secteur du théâtre, l’indicateur sur l’intensité de diffusion des productions, introduit dans le PAP annexé au PLF 2010, permet de mesurer la diffusion des spectacles produits par les théâtres nationaux et les centres dramatiques sur le territoire. Il s’agit en effet de soutenir la diffusion sur l’ensemble du territoire conformément aux conclusions des Entretiens de Valois. Ainsi les contrats de performance des établissements publics comportent désormais un volet consacré au développement territorial, tandis que le cahier des missions et des charges des centres dramatiques nationaux précise les obligations des structures en termes de diffusion des œuvres produites. L’objectif est donc d’améliorer le ratio considéré. Les résultats des périodes 2008/2009, 2009/2010 et 2010/2011 sont stables par rapport à la dernière période analysée (2006/2007, 2007/2008, 2008/2009) avec en moyenne vingt-quatre représentations par spectacle produit. Les données relatives à la diffusion des productions de la période intermédiaire (trois saisons entre 2007 et 2010) seront présentées dans le PAP annexé au PLF 2013. Il convient ici de noter que le Centre national du théâtre (CNT) va lancer en 2012 une étude qui permettra de mesurer de manière exhaustive le niveau de diffusion de ces mêmes spectacles, en se focalisant sur la diffusion dans les lieux au-delà des cinq réseaux suivis annuellement par le CNT. Cela permettra de mieux évaluer l’amplitude complète des diffusions de ces spectacles et de fournir un indice de confiance du résultat dégagé par cet indicateur dans son périmètre actuel.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 151 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5091,7 +4946,6 @@ Entre 2010 et 2011, deux actions du programme Création ont été transférées 
 - l’essentiel de l’action 04 consacrée au livre, au cinéma, à la HADOPI et au soutien à l’industrie du disque, transféré vers l’action 02 « Industries culturelles » du programme 334. Par ailleurs, les crédits de soutien à l’économie du spectacle vivant, initialement inscrits sur l’action 04 du programme Création, y compris une partie des crédits de soutien à l’industrie du disque, ainsi que la subvention au Centre national des variétés, de la chanson et du jazz (CNV), ont été transférés vers l’action 01 du programme « Création ».
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Le montant de l’exécution 2010 hors crédits de titre 2 du programme « Création » correspondait à l’ancienne maquette budgétaire et intégrait donc les crédits transférés en 2011 sur le nouveau programme 334 « Livre et industries culturelles ». Une fois retraitée en maquette 2011, l’exécution 2010 des crédits hors titre 2 du programme « Création » s’élève à 715,91 M€ en AE et 721,10 M€ en CP Enfin, les crédits de titre 2 inscrits sur chacune des actions du programme « Création » ont été transférés sur le programme 224 « Transmission des savoirs et démocratisation de la culture », qui regroupe désormais la totalité des crédits de personnel du ministère de la culture et de la communication.
 
@@ -5114,7 +4968,6 @@ Les écarts entre la LFI 2011 (753,12 M€ en AE et 736,81 M€ en CP) et les cr
 En début de gestion 2011, la réserve de précaution appliquée au programme Création s’élevait à 26,56 M€ en AE et 25,76 M€ en CP, auxquels s’ajoutaient 0,06 M€ en AE=CP de fonds État exemplaire. Le programme a été exempté de réserve de précaution à hauteur de 25,72 M€ en AE et 24,92 M€ en CP, de même pour la quasi-intégralité du fonds État exemplaire. 0,84 M€ en AE=CP ont été annulés en loi de finances rectificative au titre de la taxation « emploi » et prélevés directement sur le reliquat de réserve de précaution restant sur le programme. A l’issue de l’année 2011, il subsistait un reliquat de réserve au titre du fonds État exemplaire, pour un montant de 1 032 € en AE=CP.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 153 -->
 
 Les crédits libérés par l’exemption de la réserve de précaution ont été intégralement consommés.
 
@@ -5160,7 +5013,6 @@ Des mesures de fongibilité ont été effectuées vers les dépenses de fonction
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 En 2011, la consommation des crédits dans le cadre de la génération 2007-2013 des contrats de projets État-région est légèrement supérieure à la prévision en AE (6,74 M€ d’AE engagés contre 6,07 M€ en LFI), et inférieure à celle-ci en CP (13,27 M€ exécutés contre 15,66 M€ en LFI). En AE, les engagements en faveur des opérations en région se sont poursuivis, maintenant le niveau d’exécution des crédits :
 
@@ -5173,7 +5025,6 @@ En 2011, la consommation des crédits dans le cadre de la génération 2007-2013
 - sur l’action 02, la sur-exécution des crédits de paiements (+1,61 M€ par rapport à la prévision) s’explique par les besoins générés par la poursuite des dernières opérations des FRAC de seconde génération, dont certaines arrivent bientôt à leur terme. La finalisation prochaine de ces opérations engendre ainsi un niveau de consommation soutenu des crédits de paiement.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 155 -->
 
 <!-- tableau id=p155-t170 pages=155 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5209,7 +5060,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5224,7 +5074,6 @@ Le montant des engagements sur années antérieures non couverts par des paiemen
 - Sur crédits déconcentrés, 2,82 M€ de CP ont couvert des engagements de l’État sur diverses opérations, dont les plus significatives portent sur les opérations d’investissement dédiées aux FRAC de 2ème génération : 1,06 M€ de CP pour la poursuite de l’opération du FRAC PACA à Marseille (CPER), 0,83 M€ de CP pour le FRAC de Franche-Comté (CPER), 0,31 M€ de CP pour le FRAC Limousin, ou encore 0,22 M€ de CP pour le FRAC de Dunkerque (CPER). Enfin, 0,14 M€ de CP ont été versés pour la création de vitraux à la cathédrale d’Amiens par l’artiste Imi Knoebel. Le solde des engagements non soldés au 31 décembre 2011 pour le programme Création est de 194,71 M€ (R6). Cette augmentation significative du montant des restes à payer constatés à la fin 2011 (+ 100,41 M€), par rapport à l’année précédente, s’explique notamment par le volume important de restes à payer généré par le chantier de la Philharmonie de Paris. En effet, en 2011, 145,22 M€ ont été engagés, et 39,36 M€ de CP payés : le reste à payer engendré par cette seule opération s’élève ainsi à 105,86 M€ (145,22 M€ - 39,36 M€). Les restes à payer au 31 décembre 2011 se répartissent entre 137,21 M€ sur les crédits centraux (soit 70,5 %) et 57,50 M€ sur les crédits déconcentrés (soit 29,5 %). Le montant minimum de CP 2012 nécessaires à la couverture des engagements non couverts au 31 décembre 2011 s’élève à 82,36 M€ (P5). Ce volume de CP permettra d’honorer en priorité les échéances de paiement de l’État sur les différentes opérations immobilières dans lesquelles il est engagé, au premier rang desquelles la Philharmonie de Paris.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 157 -->
 
 Diminués des charges à payer, les engagements non soldés du programme s’élèvent à 192,36 M€ à fin 2011 (194,71 M€ - 2,35 M€), soit près de 98,06 M€ de plus qu’à fin 2010. Hors AE de la Philharmonie de Paris, le montant des restes à payer du programme Création à la fin 2011 s’élève donc à 88,85 M€, soit un volume inférieur à celui constaté à la fin de la gestion 2010 (94,30 M€). Comme en 2010, les engagements non soldés à l’issue de la gestion 2011 représentent environ 12 % des AE engagées en 2011 – hors AE engagées pour la Philharmonie de Paris – ce qui démontre la stabilité de la structure de dépense du programme, en dehors de cette opération exceptionnelle. Les restes à payer de l’administration centrale s’élèvent à 31,35 M€, soit 35 % de ce montant ; les autres 65 % correspondant aux restes à payer des services déconcentrés. Les parts relatives des restes à payer entre crédits centraux et crédits déconcentrés demeurent stables par rapport aux années précédentes. Sur les 137,21 M€ de restes à payer recensés au total sur les crédits de l’administration centrale, la plupart portent sur des opérations d’investissement dont les plus significatives sont les suivantes :
 
@@ -5245,7 +5094,6 @@ Diminués des charges à payer, les engagements non soldés du programme s’él
 - quatorze DRAC ont des restes à payer inférieurs à 2 M€ (Basse-Normandie, Bourgogne, Bretagne, Pays de la Loire, Midi-Pyrénées, Aquitaine, Lorraine, Limousin, Picardie, Alsace, Auvergne, Guadeloupe, Martinique et La Réunion), pour un total s’élevant à 9,62 M€, soit 17 % des restes à payer déconcentrés. Ces 57,50 M€ engagés et non encore réglés correspondent à la politique d’investissement du programme en faveur des équipements culturels du spectacle vivant et des arts plastiques. Une partie de ces crédits, 33,2 M€ de CP, s’inscrivent dans le cadre de contrats de projets État-région dédiés à la rénovation ou la construction d’équipements de spectacle vivant et au programme des FRAC de 2ème génération (PACA, Nord-Pas-de-Calais, Franche-Comté, Centre, Bretagne, Auvergne, Aquitaine, Pays de la Loire, Haute-Normandie, Poitou-Charentes et Limousin).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5282,7 +5130,6 @@ Diminués des charges à payer, les engagements non soldés du programme s’él
 Les dépenses de fonctionnement de l’action 01 au titre de l’année 2011 s’élèvent à 302,59 M€ en AE et 301,04 M€ en CP.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 159 -->
 
 Dépenses de fonctionnement autres que celles de personnel 0,45 M€ en AE=CP correspondent à des dépenses du Mobilier national imputées de manière erronée sur l’action 01. Les autres dépenses, soit 0,09 M€ en AE et 0,01 M€ en CP, correspondent à des crédits engagés et versés pour la réalisation d’études relatives au domaine de la création artistique (pratiques musicales, objectifs des politiques publiques, études préalables pour le Théâtre national de Strasbourg). Subventions pour charges de service public
 
@@ -5293,7 +5140,6 @@ Dépenses de fonctionnement autres que celles de personnel 0,45 M€ en AE=CP co
 - des mesures de fongibilité, réalisées à la fin de l’année 2011, en faveur de certains opérateurs, à hauteur de 4,16 M€ en AE=CP. Ces mesures ont permis soit d’abonder leur dotation d’équipement courant, soit de résoudre des difficultés de gestion de trésorerie. Hors dépenses indûment imputées en catégorie 32 par les services déconcentrés, les subventions pour charges de service public représentent 46 % des crédits de l’action 01 en AE et 45 % en CP, hors Philharmonie de Paris. Des détails complémentaires sur les opérateurs sont fournis dans la partie « Opérateurs ».
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p160-t150 pages=160 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5328,7 +5174,6 @@ La consommation s’élève à 19,52 M€ en AE et 7,42 M€ en CP. Elle s’av�
 Le projet de rénovation d’ensemble du théâtre national de l’Opéra Comique, classé monument historique depuis 1977, s’élève à 15 M€. Il prévoit le regroupement des locaux du personnel et l’optimisation de la fonctionnalité du bâtiment, des travaux d'accessibilité pour le public et les personnels, ainsi que des travaux de sécurité (désenfumage). 6,5 M€ d’AE ont été engagés et 1 M€ de CP exécutés à la toute fin de l’année 2011, afin d’amorcer les consultations des entreprises devant intervenir pour la première campagne de travaux de l’été 2012, lors de l’intersaison. À ce titre, il n’a pas été nécessaire d’engager l’intégralité des AE prévues initialement en LFI 2011. Cette opération est conduite sous convention de mandat avec l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC). Théâtre national de Chaillot 10 M€ d’AE – tels qu’inscrits en LFI 2011 – et 0,75 M€ de CP ont été exécutés afin de lancer les études détaillées pour une première partie des travaux, portant principalement sur la rénovation de la salle Gémier et la mise aux normes d’accessibilité et de sécurité de l’établissement. Cette opération fait l’objet d’une convention de mandat avec l’OPPIC. Centre national de la danse 1,7 M€ d’AE ont été nécessaires pour compléter les engagements pris antérieurement (un engagement inférieur à la prévision en 2010 explique qu’il ait été nécessaire d’exécuter plus d’AE que prévu en 2011) ; l’exécution des 4 M€ de CP étant quant à elle conforme à la prévision de la LFI 2011. Les travaux portent sur des aménagements réalisés aux 3ème et 4ème étages du Centre national de la danse, et sont conduits sous convention de mandat avec l’OPPIC.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 161 -->
 
 Théâtre national de la Colline 0,7 M€ de CP ont permis, comme prévu, de solder l’engagement de 2,34 M€ réalisé en 2009 pour le financement des nouveaux locaux de la rue Malte Brun, à Paris, dans le XXème arrondissement.
 
@@ -5352,7 +5197,6 @@ Les dépenses d’intervention ont pour objectif de soutenir les structures de c
 L’écart entre la prévision budgétaire initiale et l’exécution s’explique essentiellement par l’opération de construction de la Philharmonie de Paris ainsi que l’écart entre AE et CP consommés (cf. infra).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La consommation des crédits d’intervention répartie entre crédits centraux et déconcentrés s’établit comme suit :
 
@@ -5387,7 +5231,6 @@ Les écarts entre la prévision et l’exécution sont négligeables en ce qui c
 théâtre (3,49 M€). On peut citer par exemple le Centre international de recherche, de création et d’animation (CIRCA) de la Chartreuse de Villeneuve-lès-Avignon (1,75 M€), la Maison Antoine Vitez (0,28 M€), les associations Aneth ou Musiques nouvelles en liberté (0,32 M€) ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 163 -->
 
 - la politique de commande musicale du ministère à hauteur de 0,58 M€ en AE et 0,70 M€ en CP, conformément à la prévision ;
 
@@ -5426,7 +5269,6 @@ musical, on citera le Fonds de création lyrique et l’association Acanthes (0,
 structures concernées et de développer des projets transversaux, tel que l’indexation des archives des CCN avant leur soutien au titre du plan national de numérisation.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### Recherche, ressource et valorisation du patrimoine du spectacle vivant : 8,94 M€ consommés en AE=CP contre 9,07 M€ en AE=CP prévus en LFI
 
@@ -5455,7 +5297,6 @@ Ces crédits regroupent les crédits relatifs au fonds de professionnalisation e
 Les dépenses d’intervention – investissement sur crédits centraux s’élèvent à 146,43 M€ en AE et 40,76 M€ en CP, au-delà de la prévision budgétaire initiale de 2,98 M€ en AE et 1,98 M€ en CP.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 165 -->
 
 <!-- tableau id=p165-t113 pages=165 -->
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
@@ -5496,7 +5337,6 @@ Les dépenses antérieures à 2011 (13,04 M€ en AE=CP) ont permis de financer 
 AE et 0,86 M€ en CP, ont notamment permis la réalisation de travaux de sécurité au théâtre du Rond-Point, des paiements d’engagements antérieurs à la Cartoucherie de Vincennes (théâtres du Soleil, de la Tempête) et des opérations en faveur de l’IRMA, centre d’information et de ressources pour les musiques actuelles.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### B/ Les dépenses d’intervention gérées en administration déconcentrée Les dépenses d’intervention - fonctionnement déléguées par l’administration déconcentrée
 
@@ -5515,7 +5355,6 @@ Les variations les plus significatives entre prévision budgétaire initiale et 
 - les crédits relatifs aux scènes de musiques actuelles (SMAC), qui augmentent de 1,03 M€ en AE=CP. Deux facteurs expliquent principalement cette évolution : la qualification en SMAC de certains autres lieux de musiques actuelles (0,54 M€) et la mise en œuvre du plan SMAC (0,45 M€), annoncé par le ministre lors du festival de Bourges en juin 2011 ;
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 167 -->
 
 - les subventions des centres nationaux des arts de la rue (CNAR) et des pôles nationaux des arts du cirque (PNAC)
 
@@ -5562,7 +5401,6 @@ Cet écart se justifie notamment par le décalage du soutien de l’État à cer
 En outre, l’État n’exerçant pas la maîtrise d’ouvrage de ces opérations réalisées en partenariat avec les collectivités locales, les prévisions d’exécution budgétaire sont revues en cours d’exercice afin de tenir compte des délais d’élaboration des dossiers de financement. Les contraintes des collectivités ont eu pour effet d’allonger ces délais et, in fine, de décaler les opérations initialement programmées, voire de les reporter d’une année sur l’autre. Ce glissement des délais de réalisation des opérations se traduit ainsi, en fin de gestion, par des ajustements de la programmation par rapport à la prévision budgétaire initiale. Crédits consommés dans le cadre des contrats de projets État-Région - CPER : 4,18 M€ en AE et 7,7 M€ en CP, contre une prévision budgétaire initiale de 4,19 M€ en AE et 11,68 M€ en CP en LFI.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 En AE, la consommation est conforme aux prévisions. En 2011, les engagements au titre des CPER ont notamment bénéficié aux opérations du théâtre Molière à Sète (Languedoc-Roussillon) et de la scène nationale du Bateau feu à Dunkerque (Nord-Pas-de-Calais).
 
@@ -5596,7 +5434,6 @@ En CP, ils auront permis de solder pour partie, ou totalement, les opérations s
 AE=CP par rapport à la prévision de la LFI.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 169 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5638,7 +5475,6 @@ La majorité des dépenses de fonctionnement autres que celles de personnel corr
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Outre les 0,16 M€ consommés en AE=CP dans les services déconcentrés, cette exécution supérieure à la prévision s’explique par des mesures de fongibilité en faveur de certains opérateurs, à hauteur de 2,65 M€ en AE=CP. Ces mesures ont permis d’abonder la dotation d’équipement courant de l’établissement de Sèvres-Cité de la Céramique à hauteur de 0,35 M€ en AE=CP, et la subvention du Centre national des arts plastiques pour 2,30 M€, dont 0,29 M€ en investissement pour son équipement. L’abondement de la subvention de fonctionnement du Centre national des arts plastiques visait notamment à permettre :
 
@@ -5689,7 +5525,6 @@ Les dépenses d’investissement s’établissent en 2011 à 19,48 M€ en AE, a
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 171 -->
 
 La sur-exécution en AE s’explique par la nécessité, au cours de l’année 2011, d’engager l’intégralité des AE prévues par la convention de mandat (1,6 M€ avaient été engagés et payés en 2010 pour les études préalables) sur la base d’un projet amendé et complété prévoyant, outre l’aménagement des espaces vacants du Palais de Tokyo, la rénovation des verrières de son troisième niveau et la fourniture et le montage de cimaises d’exposition. En CP, l’écart constaté s’explique par le décalage entre la prévision budgétaire initiale et les besoins réels correspondant au rythme d’avancement du chantier. Mobilier national 0,65 M€ en AE et 1,33 M€ de CP ont été versés pour la poursuite des travaux de mise aux normes électriques et de sécurité incendie du bâtiment Perret et pour l’aménagement de l’accueil des visiteurs sur le site des Gobelins. Ceux-ci sont réalisés dans le cadre de la convention-cadre passée entre le ministère de la culture et de la communication et l’OPPIC.
 
@@ -5713,7 +5548,6 @@ Les dépenses d’intervention ont été exécutées en 2011, à hauteur des cr�
 NB : les montants de la colonne « LFI » correspondent à la répartition prévue au PLF, avant amendements de majoration de crédits adoptés à titre non reconductible par les assemblées.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### A/ Les dépenses d’intervention gérées en administration centrale
 
@@ -5746,7 +5580,6 @@ Les dépenses d’intervention déconcentrées s’élèvent à 23,63 M€ en AE
 L’exécution, d’un montant de 19,17 M€ en AE=CP, est proche des prévisions (19 M€ en AE=CP). Ce dépassement a été financé principalement par le reliquat de crédits sur l’enveloppe de la commande publique.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 173 -->
 
 La consommation des FRAC est globalement conforme aux prévisions, que ce soit sur les crédits de fonctionnement ou sur ceux dédiés aux acquisitions. Lors de l’élaboration du PAP 2011, le périmètre de chaque dispositif n’était pas encore totalement stabilisé et a pu évoluer au cours de l’année 2011. Certains écarts s’expliquent donc par l’évolution du périmètre considéré entre le PAP 2011 et le RAP 2011 :
 
@@ -5759,7 +5592,6 @@ L’écart s’explique par l’intégration des Rencontres Internationales de l
 Les dépenses d’investissement déconcentrées ont été exécutées à hauteur de 4,46 M€ en AE et 8,30 M€ en CP avant annulation d’AE technique contre une prévision en LFI de 4,5 M€ en AE et 5,25 M€ en CP. Conforme en AE, la consommation dépasse la prévision en CP de presque 3 M€. Ces crédits ont été employés aux opérations de travaux soutenues par l’État en région, et à la commande publique. Les opérations de travaux (CPER et hors CPER) ont été exécutées à hauteur de 2,76 M€ en AE et 6,60 M€ en CP, soit une consommation inférieure à la prévision budgétaire initiale de 1,74 M€ en AE et supérieure de 1,35 M€ en CP. La sous-consommation en AE s’explique notamment par le décalage de l’opération de construction du FRAC de deuxième génération d’Aquitaine (1,2 M€ en AE). La surconsommation en CP (2 M€) a été financée par la fongibilité de crédits d’intervention dédiés aux opérations d’investissement sur crédits déconcentrés, initialement prévus sur l’action 01 du programme Création. Les dépenses d’investissement effectuées dans le cadre des contrats de projets État-région (2,56 M€ en AE et 5,59 M€ en CP) ont permis de financer les investissements en faveur de la création et de la diffusion en matière d’arts plastiques, notamment d’engager l’opération du Centre international du graphisme de Chaumont (Champagne-Ardenne) et de soutenir la rénovation du Centre international du graphisme d’Echirolles (Rhône-Alpes). En CP, l’État aura soldé, au moins partiellement, les paiements des opérations des FRAC de Bretagne, du Centre et de Franche-Comté. Les dépenses exécutées hors CPER s’élèvent quant à elles à 0,26 M€ en AE et 1,01 M€ en CP. La commande publique déconcentrée, initialement budgétée en dépenses d’investissement sur crédits centraux à hauteur de 2 M€ en AE=CP, a représenté 1,70 M€ en AE=CP. Ces crédits ont permis de financer des opérations telles que les vitraux de la cathédrale Saint-Cyr et Sainte-Juliette de Nevers en Bourgogne, « X,Y,Z / 3 lignes sur plan » dans le parc naturel régional de Lorraine ou encore la « Triangulaire de Cransac – Musée de la mémoire Propriété universelle ® » en région Midi-Pyrénées.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 ## OPÉRATEURS
 
@@ -5807,7 +5639,6 @@ Les dépenses de transfert comprennent, outre les dépenses à destination des o
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 175 -->
 
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2011 fait référence aux plafonds votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificative 2011.
 
@@ -5827,7 +5658,6 @@ Outre les emplois rémunérés par les opérateurs, des emplois sont directement
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5868,7 +5698,6 @@ A la suite du renouvellement de son mandat, la directrice générale du CND a re
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 177 -->
 
 L'écart entre l'exécution 2011 et la LFI (+344 K€) s'explique principalement  par les différents mouvements suivants :
 
@@ -5904,7 +5733,6 @@ L'année 2011 a permis à la Cité de la musique de connaître un excellent nive
 Le contrat de performance de la Cité de la musique 2009-2011 a été parfaitement rempli par l’établissement pour son premier triennal, l'établissement atteignant toutes les cibles fixées, ce qui témoigne du développement très satisfaisant du projet de la Cité. Le schéma pluriannuel de stratégie immobilière a été adopté lors du premier conseil d'administration de l’année 2012. Par ailleurs, la Cité de la musique a poursuivi la mise en œuvre de son plan d'action de la politique d'achats (2011-2013) voté le 30 novembre 2010. Cet effort de maîtrise des charges fixes lui a permis de réduire à nouveau le taux de dépenses fixes par rapport aux dépenses totales (18,26% en 2010 et 17,69% en 2011).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p178-t172 pages=178 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5956,7 +5784,6 @@ L'écart entre la LFI et les crédits versés s'explique principalement par :
 (1) voté
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 179 -->
 
 <!-- tableau id=p179-t131 pages=179 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -6008,7 +5835,6 @@ Les ressources propres et autres au compte de résultat sont notamment composée
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p180-t137 pages=180 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6040,7 +5866,6 @@ Le contrat de performance du CNAP, signé pour la période 2009-2011, a été pr
 Depuis 2009, la fonction achats a été regroupée au secrétariat général qui a établi un tableau de suivi de l’ensemble des marchés du CNAP. Un vademecum a été rédigé à l’intention de tous les services et un plan de formation a été mis en œuvre en 2010. Le CNAP s’est également associé à l’accord-cadre du ministère de la culture et du ministère de la défense pour la téléphonie mobile et a participé au groupe de travail pour l’élaboration du marché « agence de voyages ».
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 181 -->
 
 <!-- tableau id=p181-t159 pages=181 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -6091,7 +5916,6 @@ Les ETPT hors plafond correspondent aux médiateurs embauchés pour les grandes 
 La sous-consommation du plafond d’emplois (2 ETPT) s’explique par la vacance de postes que le CNAP n’est pas encore parvenu à pourvoir.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 ### CNV - CENTRE NATIONAL DE LA CHANSON, DES VARIÉTÉS ET DU JAZZ
 
@@ -6130,7 +5954,6 @@ Une lettre de mission a été adressée au directeur de l'établissement, Jacque
 En  2011, l'Ensemble intercontemporain a réalisé de nombreuses tournées et séries de concerts avec un seul programme. Il s'agit là de l’un de ses principaux objectifs qui est d’encourager la reprise de programmes musicaux. Les principales tournées et séries de concerts ont été les suivantes :
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 183 -->
 
 - une tournée de quatre concerts avec le même programme, dont trois représentations ont eu lieu en France (Bourges,
 
@@ -6177,7 +6000,6 @@ Le montant des crédits versés est inférieur à la LFI en raison de la réserv
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 ### EPPGHV - ETABLISSEMENT PUBLIC DU PARC ET DE LA GRANDE HALLE DE LA VILLETTE
 
@@ -6214,7 +6036,6 @@ Concernant la politique achat de l'établissement, les principaux marchés sont 
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 185 -->
 
 L’écart entre la LFI et les subventions effectivement versées en 2011 provient du maintient d'une part de la réserve de précaution sur l’investissement, à hauteur de 170 K€.
 
@@ -6257,7 +6078,6 @@ Les ressources propres et autres au compte de résultat comprennent notamment le
 En investissement, la différence significative entre la prévision et la réalisation provient d’un changement entériné par le conseil d’administration en cours d’année dans le pilotage et la budgétisation des investissements, afin de permettre à l’établissement d’engager davantage de travaux face à un retard accumulé en 2010.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -6299,7 +6119,6 @@ L’année 2011 a vu la consolidation de la dynamique positive entreprise par l�
 Le contrat de performance est en cours d’élaboration depuis la fin 2011, et devrait être approuvé courant 2012, en correspondance avec le début du second mandat du directeur de l’établissement Jérôme Deschamps qui devrait être renommé à la tête de l’Opéra Comique jusqu’en 2015.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 187 -->
 
 Le SPSI a été validé par France Domaine et le Ministère de la culture et de la communication et doit être approuvé en Conseil d'administration au cours de l'année 2012. L'Opéra Comique porte une attention particulière à la rationalisation de ses achats, et a notamment adhéré en 2011 aux conventions de partenariat avec l'UGAP (consommables informatiques, papier éco-responsable) et au groupement de commandes sur les prestations de téléphonie mobile avec Orange.
 
@@ -6344,7 +6163,6 @@ L'écart entre les crédits inscrits en LFI 2011 et ceux qui ont été effective
 (1) voté
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p188-t131 pages=188 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -6399,7 +6217,6 @@ Outre l’augmentation des recettes, les dépenses ont connu une évolution cont
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 189 -->
 
 Les emplois rémunérés par l'opérateur sont exprimés en ETPT. OPÉRA NATIONAL DE PARIS
 
@@ -6430,7 +6247,6 @@ Différents projets ont été menés en 2011 dans le cadre des orientations fix�
 Les subventions prévues pour l’Opéra national de Paris ont été exécutées en conformité avec les prévisions. 13 K€ supplémentaires ont été versés en faveur de l’Opéra dans le cadre des crédits de transferts (soutien à la création artistique).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -6479,7 +6295,6 @@ Les subventions prévues pour l’Opéra national de Paris ont été exécutées
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 191 -->
 
 <!-- tableau id=p191-t163 pages=191 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6518,7 +6333,6 @@ La clôture des comptes de la saison 2010/2011 fait apparaître un résultat pos
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p192-t137 pages=192 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6567,7 +6381,6 @@ Le contrat de performance 2011-2013 a été adopté le 16 juin 2011. Les cibles 
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 193 -->
 
 L'écart entre les crédits prévus en LFI 2011 et l'exécution réelle s'explique par le versement de la compensation de gratuité des collections permanentes pour les 18-25 ans (2 K€) et par une avance faite sur la subvention d'investissement de 2012 (354 K€) compte tenu des besoins de l'établissement.
 
@@ -6609,7 +6422,6 @@ Muriel Mayette a été renouvelée dans ses fonctions d’administrateur génér
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 La subvention de l’État prévue en LFI 2011 a été abondée de 40 K€ pour la réalisation d’une étude pour un éventuel relogement du site « studio théâtre ». Par ailleurs, une subvention exceptionnelle de 2 610 K€ a été versée depuis le programme 175 « Patrimoines » en investissement pour les travaux de rénovation. L'établissement a également bénéficié d'une subvention de 21 K€ pour l'acquisition d'un tableau de E. Geffroy.
 
@@ -6658,7 +6470,6 @@ Le budget primitif de la Comédie n'intégrait pas, conformément aux dispositio
 Les ressources propres et autres au compte de résultat comprennent notamment la billetterie de la salle Richelieu (6,871 M€), les opérations menées avec les entreprises (1,536 M€), le produit des tournées (1,29 M€), les recettes audiovisuelles (0,925 M€) et les produits financiers (0,184 M€).
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 195 -->
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -6695,7 +6506,6 @@ A la suite de sa nomination au 1er juillet 2011, le nouveau directeur du Théât
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 L’écart entre l’exécution et la LFI s’explique principalement par le versement anticipé d'une partie de la dotation d’investissement 2012 (686 K€). Des subventions spécifiques ont également été versées en fonctionnement, notamment 15 K€ pour la Fête de la danse.
 
@@ -6746,7 +6556,6 @@ L’écart entre l’exécution et la LFI s’explique principalement par le ver
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 197 -->
 
 <!-- tableau id=p197-t163 pages=197 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6785,7 +6594,6 @@ L'écart entre les crédits ouverts en loi de finances et la réalisation 2011 s
 Un mouvement similaire (112 K€) avait été réalisé en 2010 et avait donné lieu à une régularisation sur la subvention versée en 2011. Cette subvention est cependant  bien rattachée à l'exercice 2011 dans le compte financier de l'établissement. En dehors de ce mouvement, l'écart entre le montant des subventions inscrit dans le tableau de financement et celui qui apparaît dans les comptes simplifiés de l'établissement s'explique par la TVA acquittée sur la subvention de fonctionnement.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -6822,7 +6630,6 @@ Un mouvement similaire (112 K€) avait été réalisé en 2010 et avait donné 
 (1) voté Le compte financier 2011 présente un résultat excédentaire de 123 K€. Entre l’état prévisionnel des recettes et dépenses et le compte financier, des ajustements ont dû être opérés tout au long de l’année 2011, afin de compenser un niveau de recettes de billetterie inférieur à ce qui avait été prévu initialement et limiter le déséquilibre budgétaire qui aurait pu en découler. Ces efforts ont consisté principalement à réduire les dépenses artistiques, notamment au moment de la finalisation de la programmation de l’automne 2011. La baisse des recettes de billetterie a pu également être en partie compensée par la hausse importante des recettes de mécénat liée à la mise en place sur une période de trois ans (2011-2013) du projet « Transmission des savoirs » soutenu par la Fondation Total. Les ressources propres et autres au compte de résultat comprennent la billetterie des spectacles (1,3 M€), les mécénats (0,2 M€), les concessions/locations/publications (0,02 M€) et les produits exceptionnels (0,6 M€). Le montant inscrit au compte financier dans le tableau de financement de l'opérateur en « autres subventions et dotations » s'explique par l'inscription en clôture dans les comptes de l'établissement de biens immobiliers remis en dotation (6,5 M€ expliquant également l'écart entre la prévision et l'exécution des dépenses d'investissement).
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 199 -->
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -6859,7 +6666,6 @@ Le nouveau directeur, Luc Bondy, a été nommé en mars 2011 et sa lettre de mis
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 La subvention de l’État est augmentée de 1 250 K€ du fait d’une subvention exceptionnelle de 750 K€ en fonctionnement et d’une subvention exceptionnelle en investissement de 500 K€ pour changement des gradateurs.
 
@@ -6910,7 +6716,6 @@ La subvention de l’État est augmentée de 1 250 K€ du fait d’une subventi
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 201 -->
 
 <!-- tableau id=p201-t150 pages=201 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6947,7 +6752,6 @@ La lettre de mission de la directrice Julie Brochen a été signée le 20 janvie
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Création Programme n° 131 OPÉRATEURS PLR 2011 -->
 
 L'écart entre l'exécution 2011 et la LFI s'explique notamment par l’attribution d’une subvention de 85 K€ pour activités complémentaires au théâtre. Par ailleurs, une avance sur la subvention d’investissement 2012 de 376 K€ a été faite en fin d’année 2011 pour les besoins urgents de l’établissement. Celle-ci sera rattachée aux comptes 2012 de l’établissement. Un mécanisme similaire a été effectué en fin d’année 2010 pour 150 K€. Ces mouvements expliquent les écarts entre la LFI et les crédits versés, mais également une partie de l’écart entre le tableau de financement de l’État et le budget de l’opérateur. Le reste de l'écart est lié à la TVA acquittée sur la subvention de fonctionnement.
 
@@ -6998,7 +6802,6 @@ L'écart entre l'exécution 2011 et la LFI s'explique notamment par l’attribut
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 131 Création 203 -->
 
 <!-- tableau id=p203-t137 pages=203 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7012,7 +6815,6 @@ L'écart entre l'exécution 2011 et la LFI s'explique notamment par l’attribut
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Création Programme n° 131 ANALYSE DES COÛTS PLR 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7065,7 +6867,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 131 Création 205 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -7107,7 +6908,6 @@ Modalités de déversement
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Création Programme n° 131 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p206-t113 pages=206 -->
 |  |  |
@@ -7150,7 +6950,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 # PROGRAMME 224
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture Programme n° 224 209 -->
 
 ### PROGRAMME 224
 
@@ -7169,7 +6968,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /sommaire -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7182,7 +6980,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 Le programme 224 assure le pilotage des politiques culturelles en matière de transmission des savoirs et de démocratisation de la culture. Ce programme s'articule autour de trois priorités : améliorer l’attractivité de l’enseignement supérieur et assurer l’insertion professionnelle des diplômés ; favoriser l’accès de chacun à la culture notamment grâce au développement de l’éducation artistique ; favoriser le développement des politiques culturelles transversales sur l’ensemble du territoire et à l’international. Ce programme mutualise également les fonctions de soutien (logistique, systèmes d’informations, ressources humaines etc.) de l’ensemble du ministère. En 2011, l'enseignement supérieur Culture (ESC), qui rassemblait encore en 2010 près de cent vingt-cinq établissements, a connu une transformation significative. Trente-trois établissements publics de coopération culturelle (EPCC) ont été constitués fin 2010, dont certains par regroupement : vingt-neuf EPCC en arts plastiques, deux EPCC dans le domaine du spectacle vivant et deux  EPCC pluri-disciplinaires (spectacle vivant et arts plastiques), à Strasbourg et à Toulouse. La carte des établissements du réseau culture comptait cent-un établissements au 1er janvier 2011. D'autres regroupements sont prévus. Outre la mise en œuvre de la mesure RGPP appelant à la rationalisation du réseau des écoles, leur transformation en EPCC a donné aux établissements concernés l'autonomie juridique et scientifique leur permettant de conférer le grade de master aux titulaires des diplômes à bac + 5 qu’ils délivrent. Le Diplôme national supérieur d’expression plastique (DNSEP), diplôme de sortie des écoles d'art, a ainsi été reconnu au grade de master par le Conseil national de l’enseignement supérieur et de la recherche en 2011. Les diplômes de musicien et de danse des deux conservatoires nationaux supérieurs de musique et de danse de Paris et de Lyon ont également été reconnus à ce niveau. Ces diplômes rejoignent ainsi ceux du patrimoine (Institut national du patrimoine et École du Louvre, reconnus respectivement depuis 2005 et 2006) et les diplômes d’architecture déjà intégrés aux trois niveaux du LMD depuis 2005. En 2011, les établissements publics nationaux comme les EPCC ont connu une autre évolution essentielle : leur entrée dans les Pôles de recherche et d'enseignement supérieur (PRES), et leur participation aux programmes d’investissements d'avenir. Au 31 décembre 2011, trente-cinq établissements avaient ainsi adhéré à un PRES (cinq signatures supplémentaires prévues pour début 2012) tandis que plusieurs d'entre eux participaient aux projets lauréats des appels à projets LABEX et IDEX (Laboratoires d’excellence et Initiatives d’excellence). Ces évolutions positives et les efforts du ministère en matière d’enseignement supérieur traduisent l’importance accordée à la pratique et à la préparation de l’exercice d’une profession, ce que confirme l'enquête annuelle d'insertion professionnelle des diplômés (cf. volet performances) qui met en évidence un taux d'insertion moyen supérieur à 80 %. En matière de vie étudiante, le ministère a mis en place, à la rentrée 2010-2011, au-delà des dix mois de bourses sur critères sociaux désormais octroyés, l'aide au mérite pour les bacheliers détenteurs d’une mention très bien. Le programme d'aides d'urgence du Fonds national d’aides d’urgence annuelle culture (FNAUAC) attribuées aux étudiants non éligibles aux bourses sur critères sociaux a également été poursuivi et a permis d’aider environ cent-soixante étudiants. Enfin, les actions favorisant la diversité sont activement soutenues : accès aux écoles pour les étudiants issus de quartiers défavorisés, application de la loi de 2005 relative à l'accès aux établissements et aux études des étudiants en situation de handicap, etc. La politique du ministère en faveur de l'éducation artistique et culturelle s’inscrit dans le cadre du plan gouvernemental lancé en 2008. Elle s'exerce dans le cadre d'un partenariat rénové avec les collectivités territoriales. A ce titre, et en lien avec le Conseil des collectivités territoriales pour le développement culturel (CCTDC), le ministère a mis en place un groupe de réflexion sur le développement de la politique d'éducation artistique et culturelle. En s'appuyant sur une étude du ministère « Action des collectivités territoriales dans l'éducation artistique et culturelle », il a été décidé d'approfondir la notion de parcours. Le parcours s'inscrit dans une politique éducative et culturelle globale et partagée. Il doit se concevoir comme une construction d’apprentissages sur un territoire, à destination des jeunes, dans et hors temps scolaire. Le parcours doit ainsi favoriser la concertation entre les différents opérateurs d'un territoire, afin de construire une offre éducative et culturelle cohérente qui aille au-delà de la simple juxtaposition d'actions. Les conclusions du groupe de travail seront suivies d'une expérimentation autour de cette notion en 2012. La politique d’éducation artistique et culturelle se traduit également par le renforcement des services éducatifs et par un soutien accru aux projets de résidences d'artistes en lien avec le milieu scolaire (cf. charte nationale de la dimension éducative et pédagogique des résidences d'artistes de février 2010 signée par le ministère de la culture et de la communication et le ministère de l’éducation nationale). Ainsi, le programme « Écritures de lumière » promeut des résidences d’artistes photographes qui travaillent en lien avec les établissements scolaires. En 2011, soixante résidences ont ainsi été soutenues en région. Depuis 2008, année de son lancement, ce sont plus de deux cent cinquante résidences qui ont vu le jour. L'enseignement de l'histoire des arts, obligatoire de l'école primaire au lycée depuis 2011, est venu confirmer le cadre nouveau du partenariat entre établissements scolaires et structures culturelles. L'enseignement de l'histoire des arts et la politique d'éducation artistique et culturelle ont fait l'objet en 2011 de sessions de formations organisées par le ministère et les structures culturelles pour les inspecteurs de l'éducation nationale, les inspecteurs pédagogiques régionaux et les personnels de direction en formation à l’École supérieure de l'éducation nationale (ESEN). Ces formations ont été conçues dans le cadre de la convention liant le ministère et l'ESEN. A la suite de la réforme des lycées, la formation des nouveaux référents Culture dans les lycées a fait l'objet d'une collaboration entre les rectorats et les DRAC. Le taux de nomination de ces référents s'élève à 89 % en 2011-2012 soient 2743 référents. Le volet culturel de cette réforme a été approfondi lors de la réunion du 29 novembre 2011 entre les délégués académiques à l'action culturelle des rectorats (DAAC) et les conseillers pour l'éducation artistique et culturelle des DRAC. L’un des principaux thèmes traités portait sur la territorialisation de la politique d’éducation artistique et culturelle. Afin de diversifier les ressources offertes aux enseignants et aux élèves, le ministère de l'éducation nationale et le ministère de la culture et de la communication ont sollicité France Télévisions pour créer la plate-forme numérique Ciné-lycées. Elle propose un catalogue de films du patrimoine cinématographique à destination des lycéens pour un usage collectif au sein de l'établissement scolaire, mais en dehors des heures de cours. Cette offre s'enrichit peu à peu de captations de spectacle vivant, de documentaires d'art, etc. Cette proposition vient ainsi compléter les dispositifs existants : lycéens et apprentis au cinéma, enseignements obligatoires, etc. Le site-annuaire histoiredesarts.culture.fr, en accès libre, compte désormais près de cinq mille articles. Il permet ainsi une sensibilisation à grande échelle par la mise en valeur au niveau national non seulement des ressources culturelles des établissements publics nationaux mais aussi de celles émanant des collectivités locales et de leurs établissements. Le soutien à la numérisation du patrimoine et de la création est aussi une priorité pour le ministère. Il vise à augmenter significativement l'offre de ressources culturelles numériques et à favoriser une consultation libre et ouverte pour tous les internautes. L'appel à projets de numérisation réalisé en 2011 a permis de soutenir cent cinquante projets d’une grande diversité et répartis sur l'ensemble du territoire. Ces projets s’inscrivent dans les six programmes de la stratégie nationale : les territoires, les personnes, le français et les langues de France, l'art et l'archéologie, l'architecture, la création contemporaine. Avec la participation à la construction d'Europeana, point d'accès multilingue à tous les contenus culturels du patrimoine et de la création contemporaine (archives, bibliothèques, musées, services patrimoniaux, audiovisuel, etc.) répartis en Europe, la numérisation s'inscrit dans les objectifs soutenus par la Commission européenne. En 2011, le ministère a marqué son engagement dans cette action en accompagnant les établissements publics dans la stratégie de numérisation et de valorisation de leurs fonds. Cette action s’inscrit dans le cadre du volet de numérisation des contenus culturels, éducatifs et scientifiques du programme « développement de l'économie numérique » des Investissements d'avenir. Le dynamisme de l'action publique sur le terrain du numérique et le développement des mouvements Open Data et eGovernment ont conforté le ministère dans sa contribution au plan France Numérique 2012, ainsi qu’aux travaux des instances interministérielles et européennes (Agence du patrimoine immatériel de l’État (APIE), Conseil d'orientation pour l'édition publique et l'information administrative, mission Etalab – data.gouv.fr). Cette contribution avait notamment pour but de défendre le traitement d’un régime juridique et économique particulier pour les ressources essentielles à l’économie des institutions culturelles. A cet effet, un guide de la réutilisation des informations publiques culturelles mis à disposition de l'ensemble de ses opérateurs a permis d'encourager et d'encadrer la diffusion et la valorisation des contenus publics et patrimoniaux tout en créant les conditions maîtrisées de leur réutilisation. En outre, le développement du numérique a un impact important sur la production, la conservation et la diffusion des œuvres, produits et services culturels, sur les pratiques du public, et sur les modèles juridiques. Ces mutations font sentir leurs effets, au premier chef, sur l’économie de la culture et de la communication. Dans cette perspective, le
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 Groupement d’intérêt scientifique "Culture-Médias&Numérique" vise à constituer une plate-forme partagée de programmes de recherche en sciences humaines et sociales. Par ailleurs, le ministère s'est fortement impliqué dans l’animation, la coordination et les propositions définies par l’ESSnet-culture, réseau européen de statistiques culturelles sous l’égide d’Eurostat, l’office européen de statistiques qui a relancé, à l’été 2008, les groupes de travail. Le cadre de référence ainsi proposé permet à chaque État membre de produire un socle comparable de données, tout en favorisant des analyses plus détaillées et stratégiques en fonction des contextes nationaux. Le repositionnement stratégique du site www.culture.fr a également été engagé afin d’en faire non seulement une plate-forme unique de référencement et de valorisation de la culture sur Internet mais aussi le socle d’un service public numérique de référence. Dans ce projet, la problématique centrale de rationalisation des sites internet de l’État a été constamment prise en compte. Les nombreux chantiers engagés sur ce terrain permettent désormais au ministère de créer un contexte favorable au développement d'un “ écosystème numérique ” intelligent pour le secteur culturel. L'année 2011 a été placée sous le signe de la culture partagée. L'année s’est ainsi ouverte avec le Forum Culture 2011 organisé le 4 février à la Grande Halle de la Villette, à la suite des forums régionaux organisés par les DRAC au second semestre 2010 et début 2011. Ce forum national a notamment permis de mettre la démocratisation culturelle au cœur des débats et a porté sur les axes prioritaires de cette politique : l’éducation artistique et culturelle, la prise en compte des jeunes, l'irrigation culturelle de tous les territoires, en particulier dans les espaces urbains sensibles, les espaces ruraux et péri-urbains, la diversité culturelle, les enjeux du numérique ou encore une approche rénovée des publics dans un souci de cohésion sociale. Lors des forums régionaux et des tables rondes qui se sont tenues lors du forum national, le ministre a pu dialoguer avec les acteurs, entendre leurs inquiétudes, mesurer la richesse du vivier de projets et la force d'innovation qu'ils représentent. En réponse aux interrogations soulevées lors de ces débats et dans un objectif de valorisation de cette innovation et de cet engagement, le ministère a mis en place une série d'actions dont l’impact a été largement renforcé par la décision du Président de la République d’accorder au ministère de la culture et de la communication la levée de la réserve de précaution (dégel). Ainsi, plusieurs dispositifs ont été élaborés :
 
@@ -7197,7 +6994,6 @@ Groupement d’intérêt scientifique "Culture-Médias&Numérique" vise à const
 - Un dispositif expérimental sur le thème des médias de quartiers a été confié à cinq DRAC : Alsace, Île-de-France, Nord-Pas-de-Calais, Provence-Alpes-côte-d’Azur, et Rhône-Alpes. Cette expérimentation a permis d'apporter un soutien à des initiatives visant à encourager l'exercice d'une pratique amateur culturelle et/ou citoyenne, à favoriser la diffusion d'informations locales, voire micro-locales et à aider, le cas échéant, à professionnaliser une démarche amateur. Les projets retenus, d’une grande diversité, répondent cependant à des préoccupations communes telles que favoriser l'expression citoyenne et changer l'image des territoires concernés à travers une information sur la vie locale, mettre en œuvre des actions à destination des jeunes depuis l'éducation aux médias jusqu'à la pré-professionnalisation, qualifier les productions en nouant des partenariats avec des médias locaux (de la presse quotidienne régionale et locale, notamment) jouer un rôle ressources de valorisation des productions jusqu'à devenir des agences de presse pour les médias traditionnels. Suite au bilan positif de l'année 2011, cette expérimentation sera étendue en 2012 à six nouvelles régions. Trois orientations principales ont été retenues pour la seconde année d’exercice de ce nouveau fonds de soutien : rendre visibles les initiatives médiatiques issues des quartiers ; faciliter la professionnalisation journalistique des habitants, des acteurs, et/ou la structuration des médias issus de ceux-ci ; faciliter les passerelles entre médias professionnels et amateurs. Au-delà de ce plan d'action spécifique, le ministère poursuit son engagement sur des actions interministérielles en faveur de l’accès à la culture des personnes éloignées de l’offre culturelle. En 2011, l’appel national à projets “ Pour une dynamique culturelle dans les quartiers ”, qui implique l'ensemble des DRAC, a été renouvelé. Il a permis de soutenir trois cent dix-sept projets, dans tous les champs artistiques et culturels. Au terme de trois ans d'existence, huit cent quatre projets ont été soutenus sur près de 95% des quartiers prioritaires relevant de la politique de la ville. Plusieurs dispositifs instaurés par le ministère de la culture et de la communication et inscrits dans le cadre de la politique de la ville ont également été poursuivis en 2011 :
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 213 -->
 
 - la “ Mission Vivre ensemble ” qui mobilise les institutions culturelles afin de lutter contre les discriminations dans le domaine de la culture, de promouvoir la tolérance, de toucher de nouveaux publics et de faire preuve d’exemplarité ;
 
@@ -7208,12 +7004,10 @@ Groupement d’intérêt scientifique "Culture-Médias&Numérique" vise à const
 - les “ Cordées de la réussite ” qui ont pour objectif d'intensifier les liens entre l'enseignement scolaire, l'enseignement supérieur et le monde professionnel et de permettre aux jeunes qui ne disposent pas d'un environnement favorable à l'expression de leur potentiel, de s'engager dans un parcours d'excellence vers l'enseignement supérieur. La mise en réseau d'établissements a pour but de mieux diffuser l'information sur les filières de l'enseignement supérieur et leurs débouchés professionnels. Elle permet aussi d'accompagner ces jeunes tout au long de leurs parcours. La campagne 2011 a abouti à la labellisation de soixante-deux nouvelles “ cordées de la réussite ”, soit un total de trois cent douze cordées sur l’ensemble du territoire, avec six écoles d'enseignement supérieur Culture têtes de cordées. L'attention que le ministère porte aux territoires s'est également traduite par la signature d'une nouvelle convention, le 23 septembre 2011, avec le ministère de l’agriculture, de l’alimentation, de la pêche, de la ruralité et de l’aménagement du territoire. Elle intègre le dispositif “ plan rural ”, imaginé pour promouvoir et valoriser l'art et la culture dans les territoires ruraux. Après une première étape articulée autour de l’objectif de démocratisation et des politiques sectorielles de proximité, porté par la convention signée la première convention signée entre les ministères chargés de la culture et de l'agriculture le 17 juillet 1990, l'ambition de ce nouveau texte est d'inscrire cette politique interministérielle dans un projet de développement culturel territorial prenant appui sur une connaissance approfondie du "paysage culturel" et un dialogue renforcé entre les acteurs. Le ministère étend son action dans le domaine des politiques interministérielles et partenariales telles que le handicap, la santé et la justice. En 2011, la politique Culture et Handicap s'est notamment traduite par l'organisation d'un colloque à Versailles sur l'accessibilité au cadre bâti ancien protégé. Dans le cadre de l’observatoire interministériel de l’accessibilité, le ministère de la culture et de la communication assure les fonctions de rapporteur du groupe dédié aux problématiques d’accès aux équipements et activités culturelles, sportives, touristiques et de loisirs. Le ministère accompagne également la mise en conformité des établissements d'enseignement supérieur dont il a la tutelle. En 2011, sur les trente-sept établissements publics d’enseignement supérieur, trois écoles sont désormais accessibles : les écoles nationales d’architecture de Nantes, de Normandie et de Paris Belleville. Des travaux sont en cours dans sept établissements et une vingtaine a lancé des études sur ce thème. Dans le prolongement de celle de 1999, la convention “ Culture et Santé ” signée le 6 mai 2010 prévoit l'élargissement de cette politique au secteur médico-social. L'année 2011 a donc été consacrée à une expérimentation dans cinq régions pilotes afin de mener une réflexion sur sa généralisation. Le ministère de la culture et de la communication et le ministère de la justice ont engagé un partenariat “ Culture / Justice ” depuis maintenant plus de vingt ans, réaffirmé par la signature d'un nouveau protocole le 30 mars 2009. Celui-ci prend en considération de manière plus significative les jeunes suivis par la protection judiciaire de la jeunesse (PJJ) en milieu ouvert et les familles des personnes placées sous main de justice. Les manifestations organisées par le ministère (fête de la musique, printemps des poètes, semaine de la langue française, nuit des musées, etc…) sont déclinées et relayées en direction de ces publics. Plusieurs dispositifs permettent de sensibiliser le secteur de la PJJ à la nécessité de développer des actions en collaboration avec les professionnels de la culture, telles que l’opération “ Des cinés, la vie ! ” autour du cinéma ou les rencontres“ Scènes Jeunesse ” en Languedoc-Roussillon. Un séminaire destiné au public de la PJJ et consacré au volet patrimonial de cette politique interministérielle a eu lieu en octobre 2011. En 2011, un exercice de prospection inédit dans le champ culturel a été conduit par les services du ministère. Il a donné lieu, au printemps 2011, à la publication de Culture & Médias 2030. Pour lui donner suite, une mission, lancée en mai 2011, a poursuivi l’objectif d’élaborer de façon collective une stratégie ministérielle d’action à l’horizon 2020. A cet effet, elle a réuni près de deux cents agents du ministère (services centraux, DRAC, établissements publics) ou d’autres institutions publiques (ministère des affaires étrangères, Institut Français, DATAR…), au sein de groupes de travail thématiques (patrimoine, création, médias et industries culturelles, cinéma, langue française) et transversaux (international, propriétés intellectuelles, enseignement supérieur et recherche, publics, numérique). Parallèlement, des présentations et des débats ont été organisés avec les milieux professionnels et les acteurs culturels : Conseil supérieur de la propriété littéraire et artistique (CSPLA), Conseil des collectivités territoriales pour le développement de la culture (CCTDC), commission emploi du Conseil national des professions du spectacle (CNPS), Séminaire de la Fédération nationale des collectivités territoriales pour la culture (FNCC), Forum d’Avignon, conseil d’analyse stratégique, Institut français, Rencontres de Dijon de la société civile des auteurs, réalisateurs et producteurs de cinéma (ARP), Conseil des présidents d’universités, etc. Cette réflexion collective qui s'est achevée à la fin du mois de novembre, prendra, début 2012, la forme d'un rapport proposant des stratégies à dix ans pour les différents champs des politiques culturelles, suivi d’un exercice de valorisation interne et externe. La démarche a également a été accompagnée par la mise en place d'un bulletin bimensuel de veille stratégique concernant les facteurs essentiels influençant les politiques culturelles (géopolitique, emploi, technologies de l’information et de la communication, territoires, diversité notamment), diffusé au sein de l’ensemble du ministère. Tout en poursuivant son action en faveur de la diversité culturelle, le ministère a développé en 2011, les axes prioritaires de son action européenne et internationale. L’accueil des cultures étrangères en France s’est traduit par l’organisation de Saisons culturelles étrangères en partenariat avec l’Institut français : en 2011, c’est l’année Liszt qui a été célébrée ainsi que le festival de l’Estonie à Paris et en région parisienne (automne 2011), suivis par le tandem Paris-Buenos Aires. A la suite du “ printemps arabe ”, la France a décidé de rendre hommage aux artistes tunisiens : plusieurs manifestations artistiques ont ainsi été organisées au second semestre 2011 dans divers lieux sur l’ensemble du territoire. Les préparatifs du festival croate en France (prévu en 2012) se sont également déroulés tout au long de l’année 2011. La formation des professionnels étrangers de la culture grâce aux programmes “ Courants du monde ” et “ Profession Culture ” ainsi que l’octroi de “ Bourses patrimoines ” ont permis l’accueil en France de plus de cent cinquante professionnels francophones. L’accueil en résidence d’artistes étrangers a été poursuivi notamment dans les centres culturels de rencontres ou à la Cité internationale des arts, qui ont en particulier reçu des artistes haïtiens. En 2011, plusieurs “ séminaires Malraux ” ont été organisés par le ministère : au Venezuela sur le thème du cinéma, à Taïwan sur la diplomatie culturelle, à Séville sur la création numérique. Des professionnels serbes ont fait un voyage d’étude en France sur le thème de la marionnette, des professionnels kirghizes ont été accueillis par plusieurs institutions françaises du spectacle vivant. Un séminaire européen des conservateurs de musées a été consacré en décembre 2011 au patrimoine religieux dans les musées tandis qu’en novembre 2011, des conservateurs de musées russes étaient accueillis en France.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 215 -->
 
 Le deuxième forum franco-coréen s’est déroulé à Paris au mois de mai et a porté sur les contenus culturels, la création culturelle numérisée et la déconcentration des politiques culturelles. Un cycle d’échanges de trois ans a été initié avec la French American foundation autour du thème de la ville durable. Un groupe d’experts français s’est rendu aux Etats-Unis et plusieurs professionnels américains ont eu l’occasion de passer une semaine en France pour des échanges avec des institutions parisiennes, lilloises et lensoises. Enfin, le dialogue resserré avec l’Allemagne autour des questions européennes mais également des questions de coopération culturelle s’est intensifié ; il repose sur des rencontres bilatérales régulières. Sur le plan de l’action européenne, le ministère a renforcé ses efforts pour porter au niveau européen les enjeux liés à la numérisation des contenus culturels (en particulier Europeana), à la régulation du prix du livre numérique et à la TVA à taux réduit sur les services culturels numériques. Le ministre a proposé à ses homologues de l’Union européenne un “ décalogue pour l’Europe de la culture ” qui énonce les principes de développement de la création culturelle dans un cadre européen propice. Enfin, l’année 2011 a été celle de l’adoption du label du patrimoine européen. Ce projet lancé en 2008 lors de la présidence française de l’Union européenne propose de labelliser des sites témoignant de l’histoire et de l’identité culturelle européenne. Cette proposition de décision a été adoptée en mai 2011 par le conseil des ministres des vingt-sept États membres. L’amélioration de l’efficience des fonctions de soutien et le développement d’une culture de prestation de service interne restent des préoccupations constantes du ministère. La réorganisation de l’administration centrale mise en place en 2010 a permis de rationaliser l’occupation des espaces immobiliers de l’administration centrale et d’accueillir les cent dix agents de l’ex-direction du développement des médias (DDM), sans surface supplémentaire. Le chantier continue actuellement avec le réaménagement du hall de l’immeuble dit “ des Bons-Enfants ” qui permettra, à la fin de l’été 2012, l'installation de l'association du personnel du ministère et la création de plusieurs nouvelles salles de réunion pouvant être ouvertes pour des expositions ou des animations. En matière de systèmes d’information, la rationalisation se poursuit avec l’établissement d’un schéma directeur 2012-2015. Dans le cadre de l'action menée pour réduire les impacts du fonctionnement de l'administration sur l’environnement, un projet de réduction du nombre de machines d'impression et de photocopies et d’amélioration des fonctionnalités d'impression a été lancé. Il se traduira par une diminution de près de 40% du nombre de matériels installés en administration centrale soit, à terme, une économie de 25% du coût complet de possession de ces matériels. S'agissant des ressources humaines, le ministère a lancé en 2011 les évolutions techniques et organisationnelles nécessaires au raccordement prochain du ministère à l'Opérateur national de paye (ONP) : préfiguration d'un centre de service RH regroupant les activités de carrière et de paye en gestion intégrée, création d’un point d'entrée unique (Contact RH) pour toute demande relative aux ressources humaines, et centralisation complète de la gestion de la paye engagée en 2009, désormais assurée en administration centrale pour tous les agents payés sur le budget du ministère. Au-delà de ces transformations organisationnelles, l'évolution attendue avec l'ONP pousse le ministère à mener une étude sur ses modes de fonctionnement en matière de gestion des ressources humaines. Ce travail, débuté en 2010, a abouti début 2011 à un nouveau mode de gouvernance : le comité ministériel RH, réunissant mensuellement les autorités d'emploi du ministère et le service des ressources humaines afin d’optimiser les recrutements externes. Par ailleurs, le ministère s'est investi dans la Campagne itinérante de formation et d'information sur le handicap (CIFIH) en partenariat avec les ministères de la défense, de la justice et les services du Premier ministre. La politique menée par le ministère en matière de recrutement de personnes handicapées illustre ainsi l'importance particulière que revêt ce sujet pour le ministère et pour la fonction publique. La fin de l'année 2011 a aussi été marquée par la déclinaison au sein du ministère de la rénovation du dialogue social, avec les élections des représentants du personnel aux vingt-deux Commissions administratives paritaires (CAP) et la transformation des instances représentatives (Comités techniques paritaires (CTP) devenus Comités techniques / Comités hygiène et sécurité (CHS) devenus Comités hygiène, sécurité et conditions de travail (CHSCT)) . La modernisation et la professionnalisation de la gestion comptable se sont poursuivies en 2011 avec le déploiement réussi du progiciel Chorus dans l’ensemble du ministère. En termes de gestion budgétaire, le ministère a conforté les avancées réalisées en matière de réforme du contrôle budgétaire. Le comité financier ministériel, présidé par le secrétaire général du ministère et le chef du service du contrôle budgétaire et comptable ministériel, s’est ainsi réuni trimestriellement en 2011 pour examiner la programmation des crédits, l’exécution et la soutenabilité du budget. La réorganisation de la tutelle des opérateurs du ministère a été mise en œuvre. Le développement des outils de pilotage stratégique (contrats de performance, lettres de mission, lettres d’objectifs, etc.) s’est poursuivi.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 Enfin, la réorganisation territoriale de l’État, effective depuis 2010, s’est traduite pour le ministère par l’intégration des Services départementaux de l’architecture et du patrimoine (SDAP) au sein des DRAC. Coordonnée par le Secrétariat général, cette nouvelle organisation a été menée sous forme de projets de service. L’inscription du ministère dans une démarche d’amélioration continue de son organisation lui permet d’aller au-delà des réformes pilotées au niveau interministériel. Le ministère a ainsi souhaité élargir le pilotage de la modernisation à des mesures autres que celles définies dans le cadre de la RGPP. Ainsi, dans la prolongation de la réorganisation de 2010, l’élaboration de projets de services de la majorité des entités du ministère, doit permettre de consolider son action autour de projets communs, réalistes, dans le respect des moyens alloués. Enfin, la méthodologie retenue pour la mise en place d’un projet de rénovation du traitement des subventions, centrée sur la qualité du service rendu et sur l’amélioration des conditions de travail des agents, a permis de faire adhérer de façon progressive les parties prenantes à cette initiative. En 2011, le niveau d’exécution des crédits est élevé, atteignant, en CP, plus de 97% des crédits ouverts. Les crédits reportés concernent des opérations pluriannuelles identifiées. L’examen de la consommation par action permet de constater la priorité donnée à l’enseignement supérieur Culture ainsi qu’aux actions en faveur de l’accès à la culture. L’effort mené en matière d’optimisation des fonctions de soutien se poursuit mais les marges de manœuvre se réduisent au regard d’un périmètre de missions toujours aussi étendu.
 
@@ -7226,12 +7020,10 @@ Il s’agira de confirmer, dans les prochains exercices, la pertinence et l'effi
 - poursuivre l’harmonisation du service public d'enseignement supérieur Culture au bénéfice des étudiants. Il s’agira d’offrir aux étudiants les mêmes prestations et selon les mêmes critères que celles offertes aux étudiants relevant d'autres ministères. L’harmonisation a d’ores et déjà été réalisée en termes de bourses sur critères sociaux et d’aides au mérite, elle doit se poursuivre en particulier avec les aides à la mobilité et les contrats doctoraux, dont les premiers sont mis en place dans les écoles nationales supérieures d’architecture. La numérisation du patrimoine et de la création, en cohérence avec les priorités de l’agenda européen 2020, s'articulera au programme d'investissements d’avenir. Afin d'augmenter significativement l’offre de ressources culturelles numérisées et de mettre en place de nouvelles collaborations transversales (archives, bibliothèques, musées, services patrimoniaux, structures de création), une attention particulière sera portée, dans le cadre de l'appel à projets national 2012, au développement de réseaux d'opérateurs autour de contenus thématiques ou régionaux, à l'utilisation de technologies ouvertes et de protocoles standards favorisant l'interopérabilité et à la mise en place de portails d'accès comme www.culture.fr mettant en valeur les données numérisées. De nouveaux axes thématiques, articulés avec les priorités culturelles du ministère, ont été définis : les mémoires de l'outre-mer ; les collections emblématiques de l’histoire de France ; les collections relatives à la première guerre mondiale dans la perspective de la commémoration, en 2014, de la première guerre mondiale ; les collections sur les métiers d'art ; le patrimoine maritime et fluvial (en liaison avec le musée de la Marine) ; les collections de mode et de textile ; le patrimoine immatériel, en particulier le patrimoine équestre ; la création contemporaine (réseau des opéras, du jazz et des musiques actuelles, de la danse contemporaine) ; la mémoire théâtrale (institutions et compagnies).
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 217 -->
 
 Au titre de l’éducation artistique et culturelle, le groupe de travail lancé en 2010 sur le parcours d'éducation artistique et culturelle, en lien notamment avec les collectivités territoriales, aboutira en 2012 à la mise en place d'une expérimentation. En collaboration étroite avec les DRAC, six à huit territoires seront choisis pour traduire ce projet en actions. Une évaluation, concomitante à cette expérimentation, permettra de déterminer les critères de généralisation à d'autres territoires. Dans le cadre du partenariat entre les DRAC et les rectorats, la formation des référents culture nouvellement nommés dans les lycées doit encore faire l'objet, en 2012, d'une collaboration accrue. La question de la généralisation de ces fonctions dans les autres niveaux scolaires se pose dans les années à venir. Les DRAC veilleront aussi, au cours des prochains exercices, à établir un bilan de la mise en place des enseignements d'exploration et de leur coexistence avec les enseignements artistiques. Après une session de formations à Poitiers, en mai 2011, le partenariat entre l'ESEN et le ministère de la culture et de la communication se développera essentiellement sur l'espace de formation en ligne de l'ESEN via la constitution d'un dossier de sensibilisation “ éducation artistique et culturelle et histoire des arts ” et d'un parcours d'auto-formation. Le développement de l’annuaire des ressources pour l’enseignement de l’histoire des arts – www.histoiredesarts.culture.fr, à disposition des enseignants, des élèves et de leurs familles, sera poursuivi avec pour objectif de mettre à disposition six mille articles et références. Par ailleurs, le ministère maintiendra sa participation, à l'échelle européenne, via le réseau ACEnet, à plusieurs réseaux d'analyse comparée et d'échanges de bonnes pratiques en matière d'éducation artistique et culturelle et concernant les thématiques suivantes : “ synergies entre les arts et l'éducation ” et “ culture et cohésion sociale ”. Au titre des politiques interministérielles, les dispositifs ont vocation à évoluer dans leurs modalités et une attention particulière sera portée à la déclinaison territoriale des protocoles nationaux. Dans le domaine de la politique de la ville et afin de faire perdurer la dynamique lancée dans les régions, l’appel à projets national  “Pour une dynamique culturelle dans les quartiers” poursuivra les mêmes objectifs mais sera piloté directement par les DRAC. Le comité de suivi national, associant le ministère en charge de la politique de la ville, sera le garant de la mise en œuvre de ce dispositif. Le protocole  “Culture/Justice” de 2009 se concrétisera en région par la signature de conventions tripartites (DRAC, direction interrégionale des services pénitentiaires, direction interrégionale de la protection judiciaire de la jeunesse – PJJ). La signature d'une convention avec l'École de PJJ à l'instar de celle signée avec l'École nationale de l'administration pénitentiaire est en projet. Un séminaire Culture/Justice sur les thèmes de la création (spectacle vivant et arts plastiques) sera organisé en 2012. L’un des enjeux importants dans les années à venir réside dans la mise en place de formations croisées entre intervenants culturels et éducateurs spécialisés. Les 24 et 25 mai 2012, se déroulera, au conservatoire régional de Caen, un séminaire sur la problématique du handicap et de l’enseignement dans les domaines de la création artistique afin de confronter les expériences et les bonnes pratiques liées notamment aux nouveaux outils numériques. Trois guides thématiques paraîtront en 2012 : “ Accessibilité des expositions ”, “ Bibliothèques et accessibilité ”, “ Accessibilité du cinéma et de l'audiovisuel ”. L’année 2012 s'est ouverte par une réunion intermédiaire de la commission nationale culture et handicap autour de l'accessibilité du cinéma et de l'audiovisuel. A travers ces outils et dispositifs, il s'agit d'aboutir à une application effective de la loi de 2005 pour les établissements recevant du public (ERP) à l'échéance de 2015. Pour la première fois, le dispositif de la convention “Culture et Santé” s’étendra, à titre expérimental, aux établissements médico-sociaux, suite à l’expérimentation menée dans cinq régions en 2011. Un rapport sera rendu en 2012 afin de définir des préconisations pour la généralisation de cette expérimentation sur les années à venir. Concernant l’action en faveur des territoires ruraux, la nouvelle convention avec le ministère chargé de l’agriculture, qui s’est vu attribuer des compétences d’aménagement territorial, devra prendre corps dans les régions. Les régions volontaires feront ainsi l'objet d'une expérimentation afin de définir le mode de fonctionnement partenarial le plus adéquat entre les DRAC et les Directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF). Cette expérimentation donnera lieu à des développements dans chaque région à partir de 2013. Au vu des relations fructueuses établies en 2010 avec la Direction générale de la cohésion sociale (DGCS), un protocole d'accord entre le ministère de la culture et de la communication et le ministère des solidarités et de la cohésion sociale est en cours de rédaction et devrait être signé en 2012. L'expérimentation 2011 consacrée aux pratiques amateurs sera renouvelée en 2012 et élargie à l'ensemble des champs disciplinaires avec une attention particulière portée aux pratiques numériques créatives. La mise en place d'un fonds d'aide aux pratiques amateurs se développera ensuite, en particulier au niveau déconcentré.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 La démarche engagée pour l'élaboration d'une stratégie ministérielle de politiques culturelles à l’horizon 2020 sera poursuivie. Le rapport qui en est issu pourra servir, dans les années à venir, d'outil de réflexion, d’arbitrage, de pilotage et de support dans le cadre de chantiers partagés avec les collectivités territoriales comme avec l’ensemble des autres partenaires et acteurs des politiques culturelles. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7260,7 +7052,6 @@ La démarche engagée pour l'élaboration d'une stratégie ministérielle de pol
 ### INDICATEUR 3.5 Part des bénéficiaires de l’obligation d’emploi de personnes handicapées (loi N° 87-517 du 10 juillet 1987)
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 219 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7315,7 +7106,6 @@ La démarche engagée pour l'élaboration d'une stratégie ministérielle de pol
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Transmission des savoirs et démocratisation de la culture Programme n° 224 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7362,7 +7152,6 @@ La démarche engagée pour l'élaboration d'une stratégie ministérielle de pol
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 221 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -7383,7 +7172,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Transmission des savoirs et démocratisation de la culture Programme n° 224 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p222-t236 pages=222 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7425,7 +7213,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 223 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7471,7 +7258,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Transmission des savoirs et démocratisation de la culture Programme n° 224 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p224-t137 pages=224 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -7521,7 +7307,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 225 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -7563,7 +7348,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Transmission des savoirs et démocratisation de la culture Programme n° 224 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p226-t124 pages=226 -->
 - **Unité** : (En millions d’euros)
@@ -7576,7 +7360,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 224 Transmission des savoirs et démocratisation de la culture 227 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -7609,7 +7392,6 @@ Action n°06 (0,87 %)
 Action n°07 (65,09 %)
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -7628,7 +7410,6 @@ ACTION n° 06 : Action culturelle internationale
 ACTION n° 07 : Fonctions de soutien du ministère
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 Transmission des savoirs et démocratisation de la culture 229 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7662,7 +7443,6 @@ Sources des données : enquête ESC menée par le ministère en décembre 2011- 
 L’objectif porte sur l’amélioration de l’adéquation entre formation et emploi afin de favoriser l’insertion professionnelle des diplômés. Il s’agit de mettre en œuvre, à tous les niveaux, les dispositifs de mesure de l'insertion et de suivi des étudiants et diplômés. L’action menée pour l’insertion professionnelle des diplômés s’est appuyée sur les efforts en faveur de l’intégration dans le schéma LMD, de l’attractivité et de la qualité des établissements d’enseignement supérieur relevant du ministère. L'intégration dans le LMD a connu une évolution significative ces deux dernières années : tous les diplômes à bac + 5 sont dorénavant reconnus au grade de master (hormis les diplômes de la Fémis et de l'Ina SUP qui le seront au cours de l'année 2012). L'entrée des établissements du réseau Culture dans les pôles de recherche et d'enseignement supérieur (PRES) et leur participation aux programmes d'investissements d'avenir (LABEX, IDEX) ont par ailleurs permis de consolider les partenariats scientifiques et pédagogiques entre les établissements concernés. L'insertion professionnelle, déjà satisfaisante en raison de la forte dimension professionnelle des enseignements et du large spectre des disciplines proposées, ne peut que s'en trouver consolidée à l'avenir. Si la relation entre formation et emploi est toujours au cœur de la politique du ministère en matière d’enseignement supérieur, il encourage également le développement de la recherche dans l'ensemble des secteurs. L’enquête sur l’insertion des diplômés 2008 montre que celle-ci est supérieure au niveau des prévisions faites, secteur par secteur, et comparable aux résultats 2010. On atteint en effet un niveau de 82,3 % d’insertion dans un emploi en rapport avec la formation reçue et de 87,1 % pour le taux d'activité professionnelle (dans le champ et hors du champ du diplôme). Pour cent diplômés (hors poursuite d'une formation), la situation se répartit comme suit : après trois ans, quatre-vingt-deux sont insérés dans un emploi en rapport avec la formation reçue, cinq occupent un emploi sans rapport avec la formation reçue, onze sont en recherche d’emploi et deux dans une autre situation (retraite, congé maternité, voyages, formation, etc.). Par rapport à la première enquête, on constate par ailleurs une tendance à la diminution de la part d’insérés hors champ : 5 % aujourd’hui contre 13 % environ en 2008 (diplômés 2005). Pour cette quatrième édition de l'enquête sur les diplômés de l'enseignement supérieur culture (DESC), le taux de réponse est en progression et atteint 60 %. Les réponses concernent donc un panel représentatif selon les critères INSEE. Le niveau d’insertion des diplômés dans la vie professionnelle ne dépend pas uniquement de l’adéquation entre les certifications, les activités et les métiers, mais également du contexte économique et du marché de l’emploi. De ce point de vue, les résultats de l’enquête DESC 4 témoignent de la solidité du lien entre formation et emploi dans l'enseignement supérieur Culture, le taux restant pratiquement aussi élevé que les années précédentes malgré le début de la crise économique et financière en 2008. Le ministère reste très attentif au devenir des diplômés et encourage par conséquent les établissements à mettre en place des dispositifs de suivi et d'accompagnement de leur insertion. OBJECTIF n° 2 : Favoriser un accès équitable à la culture notamment grâce au développement de l’éducation artistique et culturelle
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
@@ -7681,7 +7461,6 @@ Commentaires techniques
 NB : il s’agit d’actions d’éducation artistique et culturelle menées par ou avec des structures subventionnées par le ministère. Le périmètre des actions d’éducation artistique et culturelle (EAC) comprend : les classes à PAC (projet artistique et culturel), ateliers, classes à options et classes culturelles, les actions inscrites dans les conventions avec les collectivités territoriales ou les opérations “ Collèges et lycéens au cinéma ” “ Adopter un jardin ” ou “ Architecture au collège ” mais également tous les projets fédérateurs menés dans le cadre du plan de relance de l’EAC (résidences d’artistes, jumelages, etc.). NB : il est à noter que l’augmentation d’1/2 point du résultat de l’indicateur revient à faire bénéficier d’actions d’éducation artistique et culturelle à près de 60 000 enfants supplémentaires. Mode de calcul : Le ratio affiché prend en compte au numérateur le nombre de bénéficiaires de ces dispositifs. Le dénominateur décompte le nombre d'enfants et de jeunes scolarisés, dans le primaire et le secondaire, dans les établissements scolaires publics et privés en France.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 Transmission des savoirs et démocratisation de la culture 231 -->
 
 Sources des données : l’outil de collecte et d’analyse OPUS permet de remonter les informations des DRAC. A ce jour, seules trois DRAC n’ont pas été en mesure de renseigner les indicateurs relatifs à l’éducation artistique et culturelle (Provence-Alpes-Côte d’Azur, Bourgogne, Limousin). Les données relatives au nombre d’enfants scolarisés dans les différentes régions sont issues des informations fournies aux DRAC par le ministère de l’éducation nationale.
 
@@ -7747,7 +7526,6 @@ L’indicateur consiste en un ratio R = Q1/Q2.
 . N4 = Nombre total d'enfants scolarisés jusqu'en fin de deuxième cycle du secondaire.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Mode de calcul :
 
@@ -7772,7 +7550,6 @@ Si le nombre de bénéficiaires des actions d’EAC a significativement augment�
 Par ailleurs, la nouvelle définition du zonage, qui s’est achevée en 2011, s’est traduite par une augmentation significative des zones prioritaires. Ainsi, la part des zones prioritaires sur le territoire global a cru plus vite que l’augmentation des crédits d’EAC. De ce fait, pour maintenir le résultat de l’indicateur à 2, il aurait fallu procéder à l’assèchement quasiment total des opérations menées sur le reste du territoire afin de les rediriger entièrement vers les zones prioritaires. Au-delà du déséquilibre qu’aurait pu entraîner une telle évolution, sa mise en œuvre même se heurte au délai qui aurait été nécessaire pour mettre un terme aux opérations en cours et trouver de nouvelles opérations de qualité à soutenir dans les territoires concernés.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 Transmission des savoirs et démocratisation de la culture 233 -->
 
 Enfin, il est à noter qu’un travail collégial est en cours au sein du ministère pour réviser les deux indicateurs relatifs à l’EAC afin de remettre à jour les périmètres des dispositifs suivis et de proposer une évaluation de l’effet levier des crédits culture sur les crédits des collectivités territoriales. En termes d’accessibilité, le ministère poursuit ses efforts et les oriente, plus spécialement sur le programme 224, vers les établissements publics d’enseignement supérieur non concernés, par définition, par le label “ Tourisme & handicap ”. L’indicateur a donc été modifié au PLF 2012, intégrant désormais des données sur le niveau de mise en accessibilité des écoles sous tutelle culture. L'accessibilité fait partie des tous premiers objectifs du ministère. A ce titre, les diagnostics réalisés en 2009-2010 ont abouti en 2011 à la production d'études de maîtrise d’œuvre. Des travaux sont prévus en 2012-2013 dans plusieurs écoles : l'ENSBA, le CNSAD, l'ENSA Dijon et l'ENSA Limoges.
 
@@ -7797,7 +7574,6 @@ Concernant les monuments nationaux, cinq nouveaux monuments relevant du Centre d
 Enfin l'opération “ monuments pour tous ” organisée tous les deux ans est l'occasion d'organiser pendant toute une semaine des visites adaptées pour les publics en situation de handicap (auditif, visuel, moteur et mental).
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### OBJECTIF n° 3 : Optimiser l’utilisation des crédits dédiés aux fonctions soutien
 
@@ -7858,7 +7634,6 @@ Commentaires techniques
 Le mode de calcul correspond à la définition de la direction du budget et intègre les dépenses de masse salariale afférentes.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 Transmission des savoirs et démocratisation de la culture 235 -->
 
 Dans la somme des coûts bureautiques sont comptabilisés :
 
@@ -7908,19 +7683,16 @@ Commentaires techniques
 NB : indicateur introduit au volet performances à l'occasion du PLF 2011 Périmètre : Bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987 par rapport aux effectifs sous plafond d'emplois du ministère. Mode de calcul : Le taux d'emploi correspond au calcul suivant : (Bénéficiaires de l'obligation d'emploi au 1er janvier de l’année écoulée + nombre d'unités déductibles) / effectif total X 100 Sources des données : Service des ressources humaines.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Coût des fonctions de soutien par équivalent temps plein (ETP). Un important travail de fiabilisation de l’historique des données a été réalisé et a permis de remettre en cohérence le périmètre des ETP qui constitue le dénominateur de cet indicateur. Les résultats ont donc été corrigés depuis 2009 et permettent de constater, en cohérence avec les efforts faits en matière d’optimisation des fonctions de soutien, une baisse du coût de ces fonctions par ETP et ce, malgré la diminution du nombre d’ETP. Ce montant passe donc de 10,9 K€ à 9,6 K€ environ. Les fonctions de soutien ainsi calculées hors charges immobilières représentent moins de 2,5% du budget global du ministère. Un certain nombre d’éléments sont à prendre en compte dans l’évolution à venir des fonctions de soutien : concernant les charges immobilières, l’estimation par France Domaine des loyers budgétaires reste une source d’incertitude, les montants initialement programmés en PLF s’avérant souvent insuffisants au regard de la LFI et devant donc être ré-abondés sous plafond. De même, l’évolution des loyers privés à la hausse entraîne une contrainte supplémentaire sur les autres postes de dépenses des fonctions de soutien. Le fonctionnement des services déconcentrés est également très contraint, notamment du fait du transfert en 2010 des dépenses dites de l’occupant sur le programme interministériel 333 “Moyens mutualisés des administrations déconcentrées ”. Ce transfert a nécessité et demande encore de nombreux ajustements. Enfin, la gestion des programmes 309 “ Entretien des bâtiments de l'État ” et 723 “ Contribution aux dépenses immobilières ” (avec notamment la difficulté pour le ministère à bénéficier, pour des opérations de rénovations ou des déménagements, des produits de cession de ses propres bâtiments), représente un risque budgétaire important. Les efforts faits en matière de fonctions de soutien seront donc poursuivis mais il apparaît aujourd’hui, qu’au regard des missions qui sont celles du ministère, les marges de manœuvres potentielles atteignent leur limite. Efficience de la fonction ressources humaines. Les valeurs prévisionnelles et les cibles avaient été revues au PLF 2011 en fonction de l’évolution prévue du plafond d’emploi. Le résultat de 2011 est conforme à la prévision et montre que la cible 2013, fixée à 2,5%, prend bien en compte l’évolution à la baisse du nombre de personnels gérés. On note que le nombre de gérants est également en diminution (311 en 2011 contre 329 en 2010). L’amélioration de l’efficience de la fonction ressources humaines s’explique en particulier par la réorganisation de l’administration centrale du ministère. Celle-ci s’est traduite par une plus grande mutualisation des fonctions de soutien au sein du secrétariat général. Par ailleurs, le déploiement interministériel du Système d’information des ressources humaines (SIRH) à partir de 2013 et le raccordement à l’Opérateur national de paye (ONP) à partir de 2014 devraient permettre à terme des mutualisations supplémentaires. La tendance sera donc poursuivie au cours des exercices suivants, les cibles restant valables. L’indicateur relatif à l’efficience bureautique prend en compte la masse salariale (depuis le PLF 2011) en accord avec les conclusions du groupe de travail interministériel sur la fiabilisation des indicateurs. Les coûts moyens du ministère restent inférieurs aux niveaux interministériels et l’on note que les résultats atteints sont stables et inférieurs aux prévisions. La part des dépenses hors titre 2 est en légère baisse en raison du report à 2012 du remplacement des ordinateurs portables. La part des dépenses en titre 2 est, quant à elle, en légère hausse, en raison de l'utilisation pour les personnels contractuels d'un coût moyen unique, transmis par le service des ressources humaines, au lieu du coût moyen pour chaque catégorie, ce qui alourdit ce poste. Concernant l'efficience immobilière, la Surface utile nette (SUN) par personne physique, dans les bâtiments affectés à l’usage de l’administration centrale, a été modifiée par l’intégration en 2010 des cent dix agents de l’actuelle Direction des médias et des industries culturelles (DGMIC ex-direction des développements des médias) au sein de l’immeuble des Bons-Enfants. Cette intégration a permis non seulement, de densifier l’occupation de l'immeuble des Bons-Enfants mais aussi celle des immeubles de Pyramides et de Valois. Cela s'est traduit par une économie de frais immobiliers de 1,4 M€ d’après les calculs des services du Premier ministre (amélioration du ratio à 13,4 m², en 2010). En 2011, le ratio moyen en SUN/poste de travail n'a pas changé pour 43 548 m² de surface utile brute (SUB). L’abandon en 2011 de la rue Montpensier (272 m² SUB) et ceux prévus en 2012 du 19, rue du Renard (436 m² SUB) et des locaux du 12, rue de Louvois (1130 m² SUB) permettront de réduire, en 2013, le ratio d'occupation à 13,2 m² par poste de travail. Ces libérations d’espace ont demandé l'utilisation provisoire d'un immeuble domanial partiellement libéré par la BnF (61, rue de Richelieu) ainsi que des travaux de réinstallation appropriés pour les services occupant des surfaces légales et sociales (syndicats, associations du personnel, etc.) et pour les services généraux (imprimeries, courrier, etc.).
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 Transmission des savoirs et démocratisation de la culture 237 -->
 
 Les travaux structurants correspondant à l'optimisation du hall de l’immeuble des Bons-Enfants et à l’intégration de l’Association d'action sociale (AAS) du personnel du ministère de la culture et de la communication (2 M€ fin 2010 et 0,45 M€ en 2011) se termineront durant l'été 2012. Des travaux non structurants d'aménagement intérieur et d'entretien seront réalisés en 2012 pour Richelieu. L'optimisation de l'immeuble Pyramides nécessitera, quant à lui, des travaux structurants plus importants que prévus. Ils seront réalisés après une étude capacitaire et de faisabilité technique et économique, prévue en 2012. Les travaux structurants prévus à hauteur de 1 M€ à fin 2010 et qui seront réalisés courant 2012, ne portent que sur les réseaux de ventilation qui seront maintenus dans le cadre de l'opération de densification à venir. Le ministère s'est engagé à produire pour la fin de l'année 2012 un nouveau schéma pluriannuel de stratégie immobilière (SPSI) pour l'administration centrale, visant à réduire le nombre de sites à trois principaux. Part des bénéficiaires de l’obligation d’emploi de personnes handicapées (loi n° 87-517 du 10 juillet 1987). Les objectifs du ministère concernant le plan pluriannuel de recrutement de personnes en situation de handicap ont été atteints en 2011. En effet, 26 recrutements ont été effectués pour un engagement du ministère à hauteur de 25. Le taux d’emploi direct devrait donc être meilleur que prévu, et s’élèverait à 4,09 % au lieu des 4,07 % initialement prévus. Le chiffre définitif sera connu fin mai 2012 pour la transmission au Fonds pour l'insertion des personnes handicapées dans la fonction publique (FIPHFP) et intégré au prochain PAP. La part des bénéficiaires de l’obligation d’emploi de personnes handicapées devrait cependant être inférieure à la prévision du fait de moindres achats auprès des entreprises adaptées en raison non seulement de la diminution des frais de fonctionnement du ministère, mais aussi du manque d’adaptation de nombre de ces structures aux procédures de marchés publics et ce, principalement en raison de leur petite taille et de leurs faibles effectifs.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7961,7 +7733,6 @@ Pour les crédits de titre 2, les amendements parlementaires ont conduit à une 
 communes d’Escolives-Sainte-Camille (site archéologique) et de Châlons-en-Champagne (cloître de Notre-Dame-en-Vaux). Il s’agit plus précisément de la compensation de deux postes de gardien constatés vacants ; -42 830 euros en AE=CP : compensation de la prise en charge des services de l’inventaire général du patrimoine culturel transférés aux régions en 2007. Il s’agit plus précisément de l’ajustement de la compensation de la prise en charge des agents ayant opté au titre de la 2ème campagne de droit d’option.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 239 -->
 
 Pour les crédits hors titre 2, 471,98M€ en AE et 433,11 M€ en CP ont été demandés au Parlement dans le PLF 2011. Les amendements parlementaires ont conduit, d’une part, à une minoration de crédits de 0,381 M€ en AE et 0,382 M€ en CP et, d’autre part, à l’ouverture de 9,525 M€ en AE=CP, portant la dotation du programme à 481,12 M€ en AE et 442,25 M€ en CP en LFI 2011.
 
@@ -7988,7 +7759,6 @@ Les amendements sont détaillés ci-dessous : Amendements votés par l'Assemblé
 Les crédits de titre 2 du ministère de la culture et de la communication, jusqu’alors répartis sur trois programmes de la mission Culture (Patrimoines, Création  et Transmission des savoirs et démocratisation de la culture) et le programme Recherche culturelle et culture scientifique ont été regroupés sur le seul programme 224 en loi de finances initiale pour 2011. Ce programme regroupe ainsi l’ensemble des emplois et des crédits de titre 2 gérés par le ministère concourant à la mise en œuvre des différentes actions des programmes de la mission Culture et de la mission Médias, livre et industries culturelles, ainsi que du programme 186, Recherche culturelle et culture scientifique de la mission Recherche et enseignement supérieur. Ce regroupement est conforme au mode de gestion centralisé adopté par le ministère en matière d’emplois et de crédits de personnel. Il permet un pilotage plus fin de la masse salariale en supprimant la constitution de réserves de précaution intermédiaires au niveau de chaque programme ; il permet en outre une gestion plus fluide en supprimant le risque d’avoir à recourir à un décret de virement en fin de gestion. Concernant les crédits HT2, Il n’y a pas eu de modification de maquette.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -8003,7 +7773,6 @@ Pour les crédits de titre 2, l'écart de -4,54M€ en AE=CP entre la LFI (634,2
 - décret n° 2011-1897 du 19 décembre 2011 portant transfert de crédits vers la mission des régimes sociaux et de retraite (-573 000 € en AE=CP) ; Loi de finances rectificative n° 2011-1978 du 28 décembre 2011 (-274 144 € en AE=CP) : ajustement des crédits transférés en LFI au titre de la décentralisation des services en charge de l'inventaire général du patrimoine culturel. En ce qui concerne les crédits hors titre 2, l'écart de +43,03 M€ en AE et +17,07 M€ en CP entre la LFI (481,12 M€ en AE et 442,25 M€ en CP) et les crédits disponibles (524,15 M€ en AE et 459,32 M€ en CP) découle des mouvements réglementaires suivants en gestion: Arrêtés de reports : +37,63 M€ en AE et +13,97 M€ en CP provenant des reports intervenus le 30 mars 2011, dont 0,71 M€ de fonds de concours en AE=CP. Ouvertures de fonds de concours et attributions de produits : +14,84 M€ en AE et de +3,50 M€ CP provenant d’ouvertures de fonds de concours et attributions de produits. Décrets de transferts : -0,02 M€ en AE=CP à destination du programme 148 (décret n° 2011-1342 du 24 octobre 2011) relatif à la participation aux frais de formation dans les IRA ; +0,067 M€ en AE=CP en provenance du programme 333 (décret n° 2011-1435 du 3 novembre 2011) relatif au remboursement d’un trop perçu sur les charges dites de l’occupant des DRAC ; -8,96 M€ en AE à destination du programme 333 (décret n° 2011-1434 du 3 novembre 2011) relatifs à l’engagement du loyer privé pour les locaux de la DRAC Île-de-France ; -0,1 M€ en AE=CP à destination du programme 129 (décret n° 2011-1581 du 17 novembre 2011) relatif à la création de la Direction interministérielle des systèmes d’information et de communication (DISIC). Décrets de virements : +1, 24 M€ en provenance du programme 334 (décret n° 2011-1527 du 14 novembre 2011) pour la carte musique (0,84 M€), le projet médias de quartiers (0,2 M€), l’aide au photojournalisme (0,08 M€), le forum d’Avignon (0,1 M€) ;
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 241 -->
 
 +0,60 M€ en AE=CP en provenance du programme 175 (décret n° 2011-1582 du 17 novembre 2011) relatifs aux systèmes d’informations du site des archives de Pierrefitte. Décrets pris en application des lois de finances rectificatives pour 2011 : -2,51 M€ en AE=CP (décret n° 2011-908 du 29 juillet 2011) relatifs à la taxation “ emploi ” ; +0,24 M€ en AE=CP (décret n° 2011-2004 du 28 décembre 2011).
 
@@ -8028,7 +7797,6 @@ Pour les crédits ouverts en titre 2, le ministère a bénéficié du report de 
 La réserve de précaution de 0,5% des crédits de titre 2 a été maintenue pour un montant de 500 000 € après un dégel partiel. Pour les crédits hors titre 2, en début de gestion 2011, la réserve de précaution appliquée au programme s’élevait à 19,42 M€ en AE et 17,48 M€ en CP, auxquels s’ajoutaient 0,05 M€ en AE=CP de réserve supplémentaire  au titre du fonds État exemplaire. Le programme a été exempté de réserve de précaution à hauteur de 16,66 M€ en AE et 14,71 M€ en CP ; de même, la quasi-intégralité de la réserve au titre du fonds État exemplaire a été levée. 2,51 M€ en AE=CP ont été annulés en loi de finances rectificative au titre de la taxation “ emploi ”, prélevés sur la réserve de précaution restant sur le programme.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 A l’issue de l’année 2011, il subsistait un reliquat de réserve résiduel de 9 418 € en AE=CP.
 
@@ -8041,7 +7809,6 @@ Fongibilité Pour les crédits de titre 2, un mouvement de fongibilité a été 
 - Titre 6 La consommation des crédits disponibles est globalement conforme à la prévision, l’écart en CP venant essentiellement d’opérations reportées sur 2012 telles que la rénovation du palais des festivals de Cannes.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 243 -->
 
 <!-- tableau id=p243-t143 pages=243 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -8089,7 +7856,6 @@ La réalisation 2010 ne tient pas compte du changement de maquette intervenu en 
 En 2011, les sorties réalisées sur le programme « Transmission des savoirs et démocratisation de la culture » ont représenté 698 ETP, dont 343 départs en retraite, pour un solde entrées-sorties de -93 ETP conforme à l'objectif initial. Ce solde équivaut à -112 ETPT, chiffre supérieur à celui prévisionnel de -84 ETPT.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### Sorties réalisées en 2011 :
 
@@ -8132,7 +7898,6 @@ Concernant les écarts entre prévision et exécution 2011 par filières, ils so
 La filière scientifique a participé de manière importante à l'effort de suppressions d'emplois en 2011 (-23). L'explication se trouve principalement dans les effets conjugués d'un nombre moins important d'entrées par concours, dû notamment au report en 2012 des concours de chargés d'études et secrétaires de documentation (19 postes) et d'un nombre d'entrées hors concours inférieur aux prévisions (117 au lieu de 143). Il est à noter, en effet, que les entrées dans cette filière très spécialisée se font essentiellement par concours (conservateurs, ingénieurs,...) ou sur diplôme (architectes), ce qui explique une moins grande réactivité possible dans la procédure de recrutement. A l’inverse, les postes à pourvoir dans la filière administrative le sont plus rapidement du fait d'un plus grand nombre de candidats répondant aux critères de qualification et de disponibilité et du fait du mode de recrutement, par voie d'accueil en détachement ou sur contrat (243 entrées réalisées pour 204 prévues), plus souple. Ceci associé à un nombre de sorties inférieur aux prévisions (260 au lieu de 271) contribue à expliquer la moindre participation de la filière administrative au schéma d'emplois (-17 et non -67).
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 245 -->
 
 D'autre part, malgré le fait que la filière technique et enseignement soit en partie « sanctuarisée » (remplacement intégral des départs en retraite des enseignants dans les écoles d'enseignement supérieur), le solde du schéma d'emplois est négatif pour cette filière (-37), alors que les prévisions tablaient sur un solde positif (+4). Ce solde négatif est dû à un nombre de sorties nettement supérieur aux prévisions (195 au lieu de 143). Cet accroissement des sorties est lié à la fois aux départs en retraite supérieurs aux prévisions (104 au lieu de 82), mais aussi à une augmentation importante des situations interruptives et des autres départs définitifs. Cette filière est la seule à enregistrer un nombre de sorties supérieur aux prévisions (195 au lieu de 143, soit un delta de +55).
 
@@ -8165,7 +7930,6 @@ Les effectifs répartis dans le tableau ci-dessus n'incluent pas les emplois tra
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p246-t150 pages=246 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -8214,7 +7978,6 @@ Partant d’une exécution 2010 hors CAS Pensions d’un montant de 449,38 M€,
 - la réintégration dans le socle des dépenses du montant 2010 hors CAS Pensions du transfert pérenne réalisé en gestion vers le ministère de l’écologie, du développement durable, des transports et du logement en remboursement des rémunérations des agents mis à disposition du ministère de la culture et de la communication dans les services territoriaux de l’architecture et du patrimoine et les écoles nationales supérieures d’architecture (7,29 M€) ;
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 247 -->
 
 - la diminution du socle des dépenses du montant des crédits transférés en LFI 2011 au profit des collectivités territoriales au titre de la décentralisation des monuments historiques (-0,29 M€) ;
 
@@ -8248,7 +8011,6 @@ Partant d’une exécution 2010 hors CAS Pensions d’un montant de 449,38 M€,
 (1) y compris charges sociales hors CAS Pensions. Le tableau ci-dessus fait apparaître le coût moyen 2011 des entrées et des sorties pour chacune des catégories d’emplois, en prévision et en exécution. Les coûts moyens réalisés de l’année 2009 ont été repris comme coûts moyens prévisionnels de l’année 2011 au stade de l’élaboration de la loi de finances initiale pour 2011. A posteriori, le bilan d'exécution de l’année 2010 a montré que les coûts moyens des entrants de l'année avaient été beaucoup plus élevés que les coûts moyens constatés en 2009 sur deux catégories d'emplois, « administrative » et « scientifique ». Parallèlement, les coûts moyens des sortants étaient aussi beaucoup plus faibles sur les catégories d'emplois « scientifique », « accueil, surveillance et magasinage » et, dans une moindre mesure, « technique et enseignement ». Les coûts élevés à l’entrée dans la filière administrative s'expliquaient principalement par deux faits majeurs de l'année 2010 ayant eu un fort impact budgétaire : la mise en place d'un nouveau cadre de gestion pour les agents non titulaires et la réforme de l'administration centrale qui a généré de nombreux mouvements de personnels entraînant la revalorisation de leur rémunération. S'agissant de la filière scientifique, l'explication tenait au niveau de rémunération des entrées dont le ministère a moins la maîtrise : il s'agit notamment des retours après situation interruptive d'agents de cette filière (conservateurs du patrimoine et de bibliothèque) en fonction dans les établissements publics sous tutelle (Bibliothèque nationale de France, Bibliothèque publique d’information) ou dans les collectivités territoriales (archives départementales, bibliothèques municipales classées).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Tirant les conséquences de ce constat, le ministère, accompagné par la direction du budget et le contrôle budgétaire et comptable ministériel, s'est fixé en gestion 2011 des coûts d'entrée-cibles pour l'année 2011. Ces cibles, qui ont été reprises pour l’élaboration de la loi de finances initiale pour 2012, sont les suivantes :
 
@@ -8291,7 +8053,6 @@ L’extension en année pleine de l’augmentation de la valeur du point fonctio
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 249 -->
 
 Les mesures catégorielles ont représenté un montant total de 1 528 798 euros, hors « prime Ministre ». La prime dite « prime Ministre », d’un montant total de 592 928 euros, a été versée début 2011 à l’ensemble des agents des catégories B et C du ministère et explique le dépassement de l’enveloppe catégorielle votée en LFI 2011.
 
@@ -8344,7 +8105,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les montants de crédits de titre 3 indiqués ci-dessus sont des crédits de paiement et concernent les dépenses relatives à l’ensemble du personnel du ministère. Restauration collective Le renouvellement du marché de restauration collective qui concerne la majorité des agents d’administration centrale a intégré une progression du pourcentage de produits issus de l’agriculture biologique. Le montant consommé sur l’année pour ce marché est de 0,39 M€ auquel il convient d’ajouter les montants versés pour les agents des autres services (autres implantations d’Île-de-France et services déconcentrés). Logement social La priorité du ministère est maintenue sur l’action à mener en faveur du logement social. En 2011, le ministère s’engage à poursuivre le développement du parc ministériel (1,92 M€). Réforme de la protection sociale Conformément au décret n° 2007-1373 du 19 septembre 2007, la réforme de la protection sociale complémentaire a abouti au référencement d’un organisme de protection sociale complémentaire en 2009. La contribution ministérielle d’un montant de 0,28 M€ a couvert tous les agents du ministère. La rubrique « prévention » intègre les montants engagés aussi bien pour garantir la médecine de prévention des agents que les honoraires médicaux. GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -8372,7 +8132,6 @@ Les montants de crédits de titre 3 indiqués ci-dessus sont des crédits de pai
 La consommation des CPER 2007/2013 s’est élevée à 7,12 M€ en AE et 3,75M€ en CP contre 7,67M€ en AE et 4,05 M€ en CP prévus en LFI. Les glissements de calendrier de mise en œuvre de certaines opérations, par définition partenariales sont à l’origine de ces écarts.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 251 -->
 
 Sur l’action 1 Soutien des établissements d’enseignement supérieur et insertion professionnelle, la consommation des crédits se décompose de la manière suivante :
 
@@ -8407,7 +8166,6 @@ Poitiers-Angoulême. L’opération devrait s’achever en 2012. Sur l’action 
 - 0,03 M€ en AE=CP en Lorraine pour le programme régional de numérisation des fonds écrits et documentaires.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -8526,7 +8284,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^81]: 81 429 823
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 253 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8553,7 +8310,6 @@ Soutien aux établissements d’enseignements supérieur et insertion profession
 9,9 M€ pour l’école d’art de Nancy (ARTEM).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8605,7 +8361,6 @@ L’ensemble des subventions versées aux établissements d’enseignement supé
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 255 -->
 
 Les établissements d’enseignement supérieur Culture ont bénéficié de la levée intégrale de la réserve de précaution portant sur leur subvention de fonctionnement et d’investissement à hauteur de 3,72 M€ en AE=CP, leur permettant notamment de poursuivre le processus d’intégration dans le système licence–master–doctorat (LMD) mais également la réalisation des diagnostics et les travaux de mise en accessibilité des bâtiments. Les écoles d’architecture ont bénéficié également de crédits complémentaires à hauteur de 2,7 M€ en AE et 1,9 M€ en CP qui se décomposent ainsi :
 
@@ -8647,7 +8402,6 @@ Les dépenses d’investissement destinées aux écoles nationales supérieures 
 Les crédits exécutés ont essentiellement servi à lancer les travaux de réhabilitation de l’ancien Hôpital Sabourin en vue du relogement de l’école d’architecture de Clermont-Ferrand qui aura alors 6 000 m² de surface utile nette (25,3 M€ en AE et 0,66 M€ en CP). Il est à noter que le désengagement partiel d’une collectivité territoriale a conduit le ministère à reprendre à sa charge 0,5 M€ supplémentaires sur ce projet. Le coût total pour l’État s’élève donc désormais à 26,5 M€.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les travaux de rénovation et de restructuration de l’école d’architecture de Strasbourg se sont poursuivis en 2011. Les versements prévus en LFI avaient été anticipés en fin de gestion 2010 compte tenu du rythme d’avancement du chantier.
 
@@ -8677,7 +8431,6 @@ Ces crédits sont destinés aux travaux de mise en accessibilité des établisse
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 257 -->
 
 ### Transfert aux ménages (catégorie 61)
 
@@ -8711,7 +8464,6 @@ Le ministère accorde par ailleurs des aides à la mobilité, notamment dans les
 Dans le cadre de dispositifs d’insertion professionnelle et de formation continue, il a été versé 0,53 M€ en AE=CP, essentiellement à des structures de formation continue et d’insertion professionnelle. Ces subventions ponctuelles ont été accordées pour des stages d'interprétation destinés aux comédiens professionnels, des formations à la réalisation documentaire, de la formation continue dans le domaine de la danse, etc.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### Transferts aux collectivités territoriales (catégorie 63) et aux autres collectivités (catégorie 64)
 
@@ -8751,7 +8503,6 @@ Les crédits d’intervention en fonctionnement se sont élevés en 2011 à 40,0
 Les principaux établissements financés par ces crédits sont les suivants : l’Institut international de la marionnette (IIM) de Charleville–Mézières (1 M€), l’École nationale des arts du cirque de Rosny (ENACR) pour 0,83 M€, et le Jeune théâtre national (JTN) pour 0,97 M€ qui accompagne l’insertion professionnelle des diplômés du Conservatoire national supérieur d’art dramatique de Paris et de l’école du Théâtre national de Strasbourg. Le ministère a également soutenu la Formation avancée et itinérante des arts de la rue (0,35 M€), le Studio des variétés (0,3 M€), le Fonds d'action et d'initiative rock (0,3 M€), le Réseau Printemps (0,3 M€), l’Association de recherche des traditions de l'acteur (0,1 M€), et pour environ 0,3M€ des institutions telles que la Fédération française des écoles de cirque (FFEC) ou la Fédération nationale des écoles d'influence jazz et des musiques actuelles (FNEIJMA). La différence avec la LFI s'explique par le fait que les 0,63 M€ prévus pour l’Orchestre français des jeunes (OFJ – DEMOS) (année 2010-2011) ont été financés sur l’action 4, son action relevant d’une action de démocratisation culturelle.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 259 -->
 
 Pour les crédits déconcentrés, 19,20 M€ ont été consommés en AE=CP.
 
@@ -8776,7 +8527,6 @@ Les crédits centraux, exécutés à hauteur de 0,07 M€ en AE=CP (catégorie 6
 En crédits déconcentrés, ce sont 15,27 M€ en AE=CP qui ont été exécutés, soit légèrement moins que la prévision de la LFI (-1,23 M€). Cela s’explique à la fois par une levée seulement partielle de la réserve de précaution sur ces crédits et par un transfert d’environ 0,86 M€ au profit des pôles d’enseignement supérieur du spectacle vivant. On notera aussi une consommation moins élevée que prévue de la catégorie 63 au profit de la catégorie 64 (respectivement 8,96 M€ et 6,32 M€ en AE=CP). En effet, une partie des crédits initialement prévus en catégorie 63 ont été exécutés en catégorie 64 du fait de la création d’un nombre important d’établissements publics de coopération culturelle (EPCC) courant 2011. Ce nouveau statut des établissements entraîne un changement de nature de la dépense. En catégorie 64, le Fresnoy, Studio national des arts contemporains au statut associatif, et l'école européenne supérieure de l’image de Poitiers-Angoulême, qui a un statut de GIP, ont reçu chacun une dotation de 2 M€ en AE=CP. 1 M€ a été consacré à des crédits de recherche dans le cadre de la poursuite de la transformation du réseau des écoles d’art en EPCC. 1,32 M€ a été exécuté dans le cadre de la constitution des vingt-neuf EPCC d’arts plastiques, 8,96 M€ restant imputés en catégorie 63 pour les subventions des écoles territoriales d’art. Le ministère contribue à hauteur de 10 % en moyenne au fonctionnement de ces quelque quarante-huit écoles territoriales qui forment des créateurs, designers et artistes plasticiens dans le cadre de cursus sanctionnés par des diplômes nationaux. Crédits destinés à l’insertion et à la formation continue : 1,06 M€ en AE=CP
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 En crédits centraux, 0,28 M€ en AE=CP qui ont été exécutés (catégorie 63) au profit de la formation continue des architectes (soit une exécution conforme à la LFI, 0,21 M€). Ces crédits financent des opérations de formation continue pour les architectes, menées par divers organismes (écoles d’architecture, ordre des architectes, conseils d’architecture, d’urbanisme et de l’environnement (CAUE), etc.). En revanche, les crédits transversaux, prévus à hauteur de 0,21 M€ en LFI ont été exécutés sur l’action 4, accès à la culture, du fait de la nature des opérations menées : actions de formation de demandeurs d’emplois ou de jeunes sortant du dispositif d’emploi jeune ainsi qu’à des créations d’emplois de formateurs. Ce soutien passe par des moyens apportés à des structures comme le Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP), le Centre national pour l’aménagement des structures des exploitations agricoles (CNASEA) et l’association Organisation pour les projets alternatifs des entreprises (OPALE).
 
@@ -8791,7 +8541,6 @@ En catégorie 63, 4,16 M€ en AE et 0,38 M€ en CP, ont été dédiés à plus
 En catégorie 64, 5,2 M€ en AE et 0,46 M€ en CP ont été consommés. Comme prévu, 0,46 M€ ont été répartis à hauteur de 0,28 M€ pour le Fresnoy, Studio national des arts contemporains, en Nord-Pas-de-Calais, pour la poursuite du renouvellement de ses équipements et matériels, et de 0,18 M€ pour l’École européenne supérieure de l’image (EESI) de Poitiers-Angoulême, également pour de l’achat de matériel. Par ailleurs, en partenariat avec les collectivités territoriales, le projet de rénovation du Centre de formation professionnelle des techniques du spectacle (CFPTS) de Bagnolet, prévu depuis plusieurs années, a pu être lancé. Il n’avait pu être prévu en PLF. Le ministère s’est acquitté de la part État à hauteur de 4,74 M€ d’AE par redéploiement des crédits du programme. Les travaux seront lancés à partir de 2012-2013.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 261 -->
 
 <!-- tableau id=p261-t147 pages=261 -->
 - **Titre** : ACTION n° 02 : Soutien à l’éducation artistique et culturelle
@@ -8831,7 +8580,6 @@ Comme prévu au PLF 2011, le Centre national du cinéma et de l’image animée 
 Les dépenses imputées sur crédits d’intervention pour l’éducation artistique et culturelle se sont élevées en 2011 à 30,31 M€ en AE et à 29,84 M€ en CP. À ces crédits doivent être ajoutés les crédits constatés en titre 3 à hauteur de 0,52 M€ en AE et de 0,5 M€ en CP, soit une consommation totale de 30,83 M€ en AE et 30,33 M€ en CP, qui correspondent à la totalité de l’action 2. Il est à noter que cette action a bénéficié d’une levée intégrale de la réserve de précaution. La légère sous-consommation constatée en CP correspond à l’étalement des dernières opérations d’investissement inscrites sur cette action, comme le Centre de formation des musiciens intervenants (CFMI) de Sélestat en Alsace, le conservatoire à rayonnement régional d’Aubervilliers et la Maison des enfants d’Izieu en Rhône-Alpes, opérations détaillées ci-dessous en crédits déconcentrés.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p262-t126 pages=262 -->
 - **Titre** : Les crédits d’éducation artistique et culturelle (EAC) se répartissent entre les dispositifs suivants :
@@ -8872,7 +8620,6 @@ Ces crédits concernent essentiellement le versement de subventions à des assoc
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 263 -->
 
 La ventilation des crédits de fonctionnement déconcentrés telle que votée en LFI 2011 a fait l’objet, en gestion, de redéploiements entre dispositifs afin de tenir compte, d’une part, de l’évolution du référentiel de programmation à l’activité (RPA) et, d’autre part, de la réalisation des projets sur le terrain, dont la programmation est par nature soumise aux aléas partenariaux.
 
@@ -8891,7 +8638,6 @@ Ces crédits se repartissent entre les dispositifs partenariaux, les actions de 
 - Les projets fédérateurs ont été soutenus à hauteur de 11,53 M€ en AE et 11,03 M€ en CP et ont permis aux DRAC de financer des actions à destination du jeune public sur ou hors le temps scolaire, menées par des structures culturelles. Ces projets, dont l’exécution est en cohérence avec la reprogrammation issue de la LFI, représentent une part importante de l’action 2 et sont largement encouragés par le ministère en particulier dans leur aspect partenarial avec les collectivités. Les principaux dispositifs couverts par ces projets consistent en des résidences d’artistes, des jumelages entre des structures culturelles et des établissements scolaires, des contrats ou des plans locaux d’éducation artistique (CLEA et PLEA), des contrats éducatifs locaux (CEL) ou des conventions avec les collectivités territoriales. Le plan de relance pour l’éducation artistique et culturelle, signé en 2008 entre le ministère de la culture et de la communication et le ministère de l'éducation nationale, prévoit que chaque structure culturelle subventionnée par le ministère de la culture et de la communication mette en place une convention avec au moins un établissement scolaire. Les opérations menées sont revues annuellement et soutenues ponctuellement en fonction de la qualité des projets présentés. Les résidences, en développement important, recouvrent tous les champs d’action du ministère : résidences d’auteurs, d’artistes plasticiens, de musiciens, etc. Un dispositif spécifique est également poursuivi depuis maintenant trois ans dans ce cadre. Il s’agit de l’opération Écritures de lumière qui, grâce à un renouvellement annuel des aides, a permis de soutenir plusieurs dizaines de résidences photographiques en partenariat avec des établissements scolaires.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Dans le même esprit, des jumelages sont organisés entre des établissements scolaires et des scènes nationales, des théâtres, des centres culturels, etc. Les CLEA et les PLEA concernent quant à aux essentiellement le domaine du spectacle vivant : musique, danse, théâtre, cirque. La priorité donnée à la Culture partagée et au développement du partenariat avec les collectivités place les projets fédérateurs au cœur de l’action d’éducation artistique et culturelle menée par le ministère. Crédits d’investissement déconcentrés : 0,46 M€ en CP
 
@@ -8929,7 +8675,6 @@ En investissement, 0,64 M€ de CP étaient prévus en LFI sur plusieurs opérat
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 265 -->
 
 La totalité des crédits de l’action (26,45 M€ en AE et 28,46 M€ en CP) a été affectée aux cent un conservatoires à rayonnement départemental (CRD) et aux trente-six conservatoires à rayonnement régional (CRR), certains conservatoires ayant fusionné au cours de l’année 2011. La subvention moyenne en fonctionnement de l’État aux CRR et aux CRD représente aujourd'hui 6,4 % du budget global moyen de ces établissements. La consommation sur la catégorie 61 correspond aux bourses accordées aux élèves des CRR et CRD selon les mêmes critères que les bourses sur critères sociaux. Ces aides étaient, en LFI, globalisées avec les subventions aux CRR et CRD. Ces subventions peuvent être versées soit directement aux structures (catégorie 64), soit aux collectivités tutelles (catégorie 63). On note une exécution plus importante en CP qu’en AE. Cela s’explique par le fait que, l’année scolaire étant décalée par rapport à l’année calendaire, le versement effectif des subventions en CP peut être fait sur deux exercices budgétaires. ACTION n° 04 : Actions en faveur de l’accès à la culture
 
@@ -8958,7 +8703,6 @@ La totalité des crédits de l’action (26,45 M€ en AE et 28,46 M€ en CP) a
 Les dépenses de fonctionnement de la Cité nationale de l’histoire de l’immigration (CNHI) se sont élevées à 1,83 M€ en AE=CP. L’écart avec la LFI s’explique par une subvention versée en avance du fait de l’intégration du SCN de l’aquarium tropical du palais de la porte dorée à l’établissement public de la CNHI. Le reste de l’écart avec la LFI s’explique, dans le cadre de la politique en faveur de l’accès à la culture, par le versement, d’une part de 0,5 M€ pour l’opération du musée Pompidou mobile en complément des crédits de l’ex-conseil de la création artistique (CCA) et, d’autre part de 0,8 M€ au titre de la participation à la compensation de la gratuité des enseignants dans les musées. Enfin, 0,64 M€ en AE et 0,51 M€ en CP s’expliquent par une erreur d’imputation de plusieurs opérations de DRAC qui auraient dû être imputées en titre 6.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p266-t150 pages=266 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -9000,7 +8744,6 @@ Les crédits d’intervention sont répartis entre les dispositifs suivants : Ac
 Ce montant englobe notamment les crédits destinés aux projets retenus par le Conseil de la création artistique (CCA), à hauteur de 5,3 M€. Parmi les principaux projets, on peut citer : l’Orchestre français des jeunes (OFJ-DEMOS) soutenu à hauteur de 3,9 M€, le projet de coopération franco-algérienne pour le développement de la danse et des échanges artistiques Pont Culturel Méditerranéen du chorégraphe Abou Lagraa, comportant un programme de formation et de création (0,4 M€), ou encore la réalisation du site Spectacles vivants en ligne de l’Institut national de l’audiovisuel (0,3 M€). Une partie des opérations du CCA a été exécutée sur l’action 6 internationale, notamment l’opération Walls and Bridges, qui a permis de soutenir les assises franco-américaines en sciences humaines et sociales à New York. Ces assises intitulées “ Le monde mode d’emploi ” ont eu lieu fin 2011 et se prolongeront en mars 2012 (0,2 M€). Les crédits restants ont servi à finaliser des opérations lancées en 2010 telles que la participation du CCA au centre Pompidou mobile (0,5 M€).
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 267 -->
 
 Hors CCA, la consommation s’établit à 12,71 M€ en AE=CP. L’écart avec la LFI s’explique par le redéploiement de crédits centraux en faveur des services déconcentrés. En effet, le ministre a lancé fin 2010 une réflexion d’envergure sur le thème de la Culture partagée. Cette réflexion s’est traduite par l’attribution aux DRAC de crédits supplémentaires, notamment sous forme d’appels à projets et de signatures de conventions de développement culturel. Ces opérations sont détaillées ci-dessous, dans les crédits déconcentrés. Les dépenses effectuées en centrale regroupent également les opérations menées dans le cadre des crédits obtenus par amendements parlementaires (Sénat et Assemblée nationale), à hauteur de 8,7 M€. Par ailleurs, en appui aux crédits déconcentrés, les crédits centraux servent à abonder les associations nationales rayonnant au niveau local et à animer le réseau des structures afin d’impulser des politiques nouvelles sur le territoire. L’administration centrale a ainsi financé le Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) qui soutient l’emploi associatif dans une démarche de service public à hauteur de 0,4 M€.
 
@@ -9011,7 +8754,6 @@ Un appel à projets Culture et monde du travail, conçu en administration centra
 - Dans les services déconcentrés, 10,30 M€ en AE=CP ont été consommés, soit environ 2,3 M€ de plus que prévu en LFI. Ils ont permis de soutenir localement des dispositifs interministériels tels que ceux de Culture-santé (1,49 M€), Culture-handicap (0,72 M€), Culture-justice (1,27 M€) ou des projets spécifiques comme Passeurs d’images (0,89 M€). S’agissant du dispositif Culture-santé, 1,49 M€ en AE=CP a été utilisé dans le cadre de conventions entre les DRAC et les agences régionales de la santé (ARS). Des programmes tels que Culture à l'hôpital ont ainsi pu être financés. A titre d'exemple, sur la seule région Rhône-Alpes, ce programme représente plus de 0,1 M€. Concernant le dispositif Culture-handicap, 0,72 M€ en AE=CP ont été consommés par les services déconcentrés qui financent des projets dans l'ensemble des domaines d'action du ministère : danse, musique, cirque, théâtre, notamment.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 1,27 M€ en AE=CP a été exécuté dans les services déconcentrés en faveur du dispositif Culture-justice. Il s'agit tant de subventions à des ateliers (musique, théâtre ou cinéma) en milieu pénitentiaire, que de subventions à des associations telles que la ligue de l'enseignement pour leurs actions dans les prisons, en particulier en faveur des jeunes sous main de justice. Le travail des DRAC dans ce domaine s'étend de plus en plus à la Protection judiciaire de la jeunesse (PJJ), orientation qui sera poursuivie au cours des prochains exercices. Le ministère s’investit également dans la politique de lutte contre l'exclusion : 1,86 M€ en AE=CP a été consommé pour des actions tant en milieu rural que dans le cadre de la politique de la ville, c'est-à-dire essentiellement en milieu péri-urbain. Les actions menées bénéficient pour une large part au jeune public et sont menées dans tous les secteurs du ministère.
 
@@ -9028,7 +8770,6 @@ Dans les services centraux, les dépenses dédiées aux actions territoriales se
 Les services déconcentrés ont exécuté 17,37 M€ en AE=CP en faveur du rééquilibrage de l’action du ministère vers des territoires socialement et géographiquement éloignés de la culture. Ces actions prennent le plus souvent la forme de partenariats avec les villes, les communautés de communes, les conseils généraux et régionaux. Ces actions partenariales représentent annuellement entre 5,5 et 6 M€ (5,8 M€ en 2011) et ont pour but d’améliorer le maillage culturel du territoire. Par ailleurs, le ministère a poursuivi son action en faveur du soutien aux Agences régionales et départementales de danse et de musique (ADDM / ARDM) à hauteur d’environ 4 M€. Dans le cadre de la réflexion menée par le ministère sur la notion de Culture partagée, les services ont souligné l’importance d’un travail renouvelé et renforcé avec les collectivités territoriales. Le ministère a ainsi dégagé, sur les crédits d’action territoriale, 3,3 M€ répartis dès le début de la gestion entre les DRAC, afin de mener des opérations innovantes et expérimentales. Ce travail a permis, lors de l’obtention de la levée de la réserve de précaution en cours d’exercice, de lancer un appel à projets déconcentrés doté de 1,6 M€ entièrement destiné à la signature de conventions de développement culturel. Soixante conventions ont ainsi été signées en 2011 entre le ministère et les collectivités (dont quarante en milieu rural, pour environ 1 M€). Ces conventions triennales avec avenant annuel s’inscrivent pleinement dans le cadre de l’aménagement culturel du territoire, en particulier dans les territoires les plus fragiles (zones rurales ou péri-urbaines).
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 269 -->
 
 Dans le cadre de Marseille-Provence 2013 - Capitale européenne de la culture, 1,37 M€ a été alloué par la DRAC Provence-Alpes-Côte-d’Azur (PACA) à l’association en charge du projet. Tout au long de l’année 2013, des centaines de manifestations culturelles et artistiques, impliquant tous les modes d’expression artistique (danse, musique, arts plastiques, théâtres, expositions, arts de la rue, littérature, arts numériques, cuisines, cinémas, etc.), animeront ainsi tout le territoire provençal. Dans le cadre de la prolongation du plan de relance de l’économie de 2009, la DRAC PACA a également pu verser, conformément aux capacités d’investissement de la collectivité, 0,80 M€ en CP pour la suite de la rénovation du théâtre d’Antibes et du palais des festivals de Cannes, opération qui se poursuivra encore en 2012.
 
@@ -9047,7 +8788,6 @@ des projets avec l’Établissement public de la grande halle de la Villette (EP
 - un appel à projets lancé ponctuellement en 2011 à hauteur de 0,2 M€ sur le thème “ Jeunesse et numérique ” qui a permis, en lien avec les actions menées dans le cadre de l’éducation artistique et culturelle, de produire des ressources d’accompagnement dans la valorisation et la diffusion des pratiques culturelles et artistiques numériques.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 En services déconcentrés, hors appel à projets numériques, 1,54 M€ en AE et 1,38 M€ en CP ont permis d'aider le fonctionnement des friches ou des espaces privilégiant les pratiques de création et de diffusion innovantes, tels que les Espaces culture multimédias (ECM) pour 0,13 M€ en AE=CP. Ces lieux développent des projets sociaux et artistiques avec les nouvelles technologies de l’information et de l’Internet. Ainsi, 0,04 M€ ont été consacrés par la DRAC Pays-de-la-Loire à la numérisation d’une partie du fonds (1978-2011) dédié à la danse contemporaine du Centre national de danse contemporaine d’Angers, 0,03 M€ ont été versés par la DRAC Bourgogne pour la numérisation des archives photographiques de la fondation Gilles Caron et 0,03 M€ ont été versés par la DRAC Midi-Pyrénées pour la numérisation des archives départementales des Hautes-Pyrénées. Les DRAC travaillent donc notamment avec les communes pour la mise en place d’opérations de numérisation et le lancement d’initiatives innovantes dans le domaine du multimédia. Pratiques amateurs : 6,60 M€ en AE=CP
 
@@ -9060,7 +8800,6 @@ Dans les services déconcentrés, les crédits relatifs aux pratiques amateurs, 
 L’agence nationale de promotion des cultures de l'outre-mer, basée à Paris, a été créée début 2012. Elle mettra en valeur les œuvres artistiques ultramarines dans tous les domaines et renforcera leur bonne représentation dans les productions culturelles françaises. Les crédits prévus en 2011 pour son fonctionnement seront donc exécutés en 2012. En 2011, pour l'année des outre-mer français, le ministère a contribué à hauteur de 1,06 M€ à cette manifestation.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 271 -->
 
 <!-- tableau id=p271-t147 pages=271 -->
 - **Titre** : ACTION n° 06 : Action culturelle internationale
@@ -9097,7 +8836,6 @@ Les dépenses de fonctionnement se sont élevées à 1,07 M€ en AE et 0,9 M€
 Les dépenses d’investissement ont fait l’objet d’une imputation erronée. Il s’agit de dépenses d’intervention qui seront justifiées ci-dessous.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p272-t150 pages=272 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -9138,7 +8876,6 @@ Les crédits centraux ont permis de financer les subventions destinées à :
 Festival d'automne à Paris soutenu à hauteur de 0,14 M€, la Cité internationale des arts pour 0,14 M€, l’association Étonnants voyageurs à Saint-Malo soutenue à hauteur de 0,03 M€ et l’association des centres culturels de rencontre (ACCR) avec le programme Odyssée pour 0,12 M€, qui propose l’accueil des professionnels et des artistes étrangers dans des résidences ou dans les institutions d’art contemporain. 0,05 M€ ont été versés au festival international des nouvelles dramaturgies (FIND) organisé à la Schaubühne de Berlin, qui soutient la présence d’artistes français invités et la présentation d’œuvres françaises, à travers de nombreuses manifestations. Ce festival a organisé, en 2011, pour la première fois les rencontres FIND plus, qui ont permis à des étudiants en théâtre allemands, français et russes de participer à des masterclasses et des rencontres avec les professionnels. Au-delà de ces exemples, le ministère finance un ensemble de projets renouvelés chaque année dans tous ses domaines d’action : danse (fondation Carolyn Carlson par exemple), théâtre (Union des théâtres de l’Europe), BD (Cartooning for peace), etc. (0,63 M€ en AE et 0,66 M€ en CP). Par ailleurs, le ministère de la culture et de la communication finance à hauteur de 0,2 M€ le programme de bourses de mobilité proposé par EGIDE, opérateur gérant les projets de mobilité pour l’État, les gouvernements étrangers et les collectivités territoriales afin de favoriser l’accueil et la formation d’étudiants et de professionnels de la culture étrangers en France. Enfin, en 2011, dans le cadre des opérations initiées par le CCA, le ministère a versé 1,1 M€ à la Villa Gillet pour le projet Walls and Bridges organisé à New York. Ce projet de diffusion de la pensée française à l’étranger s’est concentré en 2011 sur l’organisation de rencontres et de débats entre professionnels de la culture français et américains. Les directions des affaires culturelles d’outre-mer ont poursuivi leurs efforts d’intégration régionale. 0,15 M€ ont été investis en faveur de la diffusion des œuvres et de la mobilité des artistes ainsi que du financement d’échanges et de manifestations internationales (festivals, rencontres culturelles, colloques, etc.). Promotion de la création et des industries culturelles françaises à l'étranger : 0,97 M€ en AE=CP
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 273 -->
 
 Les crédits consacrés à la promotion de la création et des industries culturelles sont principalement utilisés pour soutenir des structures et des institutions, têtes de réseaux dans ce secteur. Ainsi, le ministère finance l’Organisation internationale de la francophonie (OIF) à hauteur de 0,55 M€, le Bureau export de la filière musicale française (0,14 M€), l’European music office (0,15 M€), l’Association française des architectes à l'export (AFEX) (0,07 M€); qui promeut la maîtrise d’œuvre architecturale et urbaine française dans le monde; ou l’association Diversités (0,06 M€) qui développe des échanges d’artistes avec les pays émergents en encourageant la promotion des cultures locales et les échanges artistiques avec les autres cultures. Coopération technique culturelle, communautaire et multilatérale : 2,51 M€ en AE=CP
 
@@ -9147,7 +8884,6 @@ Le ministère apporte son soutien à des réseaux européens et à des projets c
 Au-delà des aides accordées à ces structures emblématiques, le ministère de la culture soutient, sur crédits centraux, de nombreuses initiatives dans tous ses domaines d’intervention et ce, à hauteur de 1,1 M€ environ : dans le domaine de la musique (European union youth Orchestra), de la lutte contre l’exclusion (Banlieues d’Europe), du patrimoine (Association des biens français du patrimoine mondial, Patrimoine sans frontière), du cirque (Clown sans frontière), etc. Les DRAC participent également au financement d’opérations de coopération à hauteur de 0,3 M€ environ : festivals de musiques internationaux, financement d’opérations en lien avec le ministère chargé du tourisme, travail avec les Alliances françaises, etc.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p274-t147 pages=274 -->
 - **Titre** : ACTION n° 07 : Fonctions de soutien du ministère
@@ -9195,7 +8931,6 @@ Les dépenses de fonctionnement se sont élevées en 2011 à 96,34 M€ en AE et
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 275 -->
 
 ### Dépenses de fonctionnement en administration centrale : 66,52 M€ en AE et 61,14 M€
 
@@ -9223,7 +8958,6 @@ Les dépenses immobilières se sont élevées à 13,39 M€ en AE et 7,25 M€ e
 - Formation : 3,75 M€ en AE=CP Les dépenses de formation regroupent les concours et examens (0,8 M€), les formations générales (2 M€), les formations aux métiers de la création artistique, du patrimoine et du livre (0,95 M€). La consommation légèrement supérieure de ces crédits par rapport à la LFI (+0,57 M€) s’explique essentiellement par le nombre important de formations au logiciel comptable Chorus que le ministère a dû mettre en place tant en administration centrale qu’en services déconcentrés.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - Communication : 4,88 M€ en AE et 4,59 M€ en CP Ces crédits ont permis, conformément à la prévision, de financer à hauteur de 3,16 M€ en AE=CP, les grandes opérations récurrentes menées par le ministère, les dépenses de fonctionnement courant et les dépenses relatives à la participation du ministère à différents salons. Les grandes opérations du ministère représentent environ 2,30 M€. Elles concernent principalement : la Fête de la musique (0,65 M€) ; le Grand prix de l'architecture 0,048 M€) ; les Journées européennes du patrimoine (0,7 M€) ; les Portes du temps (0,02 M€) ; la Nuit européenne des musées (0,4 M€) ; les Rendez-vous aux jardins (0,29 M€), la semaine de la langue française (0,1 M€) et des opérations de moindre importance budgétaire: Biennale d’art contemporain et d’architecture de Venise, vœux du ministre, opérations de valorisation de la langue française (10 mois - 10 mots), célébrations nationales, Maison des illustres, Mission métiers d’art, la communication autour du Festival de l’histoire de l’art au château de Fontainebleau et autour d’expositions d’art contemporain ou dans les musées nationaux, expositions temporaires dans les locaux du ministère, etc. Les crédits de fonctionnement courant, à hauteur de 0,62 M€, recouvrent des dépenses de graphisme, de photographie, de vidéo, d’abonnements. Ils permettent également de financer la revue de presse électronique du ministère ou la revue Culture et communication. La participation à des salons s’est élevée à environ 0,24 M€ pour des événements tels que le salon de l'étudiant, le salon des formations artistiques, le salon du Livre, le salon international de l’industrie musicale (Midem), le salon international du patrimoine culturel, etc.
 
@@ -9240,7 +8974,6 @@ Ces dépenses concernent principalement les frais d’honoraires et les consulta
 L’année 2011 a vu la finalisation et la publication de plusieurs études lancées au cours des exercices antérieurs, ce qui explique la différence entre les AE et les CP. La plupart des études étant pluriannuelles, le ministère a choisi de réduire le nombre d’études nouvelles lancées en 2011 afin de lisser la dépense. Ces deux facteurs expliquent l’écart constaté avec la LFI (-0,22 M€ en AE et +1,09 M€ en CP). A titre d’exemples, parmi les études publiées en 2011, on peut citer : Culture & Médias 2030 - Prospective de politiques culturelles, Pratiques culturelles 1973-2008 - dynamiques générationnelles et pesanteurs sociales, L’Enfance des loisirs, Politiques d’éducation artistique et culturelle : rôle et action des collectivités locales, Dépenses culture-médias des ménages en France au milieu des années 2000 : une transformation structurelle, ou encore La diversité culturelle dans l’industrie du livre en France. Les crédits exécutés ont également permis de financer la mission d'analyse et de valorisation des terrains et bâtiments du site occupé par le ministère et ses opérateurs sur le site du parc de la Villette, dans le XIXème arrondissement de Paris. Le ministère a également financé des études relatives aux projets de services élaborés en administration centrale et en services déconcentrés. Dans le cadre du programme ministériel des études, actualisé chaque année lors du Conseil ministériel des études, plusieurs études relatives aux problématiques de l’emploi, du travail de l’économie de la culture et de la communication ont également été lancées et seront menées au cours des prochains exercices. Subventions pour charges de service public : 10,04 M€ en AE=CP
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 277 -->
 
 La totalité de la subvention inscrite en catégorie 32, soit 10,04 M€ en AE=CP, est destinée au fonctionnement de l'opérateur du patrimoine et des projets immobiliers de la culture (OPPIC). Dépenses de fonctionnement dans les services déconcentrés
 
@@ -9272,7 +9005,6 @@ Les principaux postes de dépense concernent les fonctions immobilières et les 
 - les crédits de fonctionnement courant, pour environ 3,3 M€, qui recouvrent essentiellement les dépenses de documentation, de reprographie, d’affranchissement, les frais liés à l'entretien du mobilier, les fournitures et consommables, la location éventuelle de salles, les frais de représentation, les frais d'honoraires et le règlement de litiges éventuels ;
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - les dépenses liées au travail des DRAC et de leurs conseillers sur le terrain : frais de déplacements pour environ 3,25 M€ et dépenses d’achat ou de leasing de véhicules pour environ 1,1 M€ ;
 
@@ -9316,7 +9048,6 @@ Les dépenses d’investissement se sont élevées à 6,29 M€ en AE et 6,57 M�
 Les dépenses informatiques ont été majoritairement exécutées en titre 3 (comme indiqué plus haut), expliquant la faible consommation par rapport à la prévision de la LFI. Le ministère s’est concentré sur la suite de l’opération de rénovation du site du Palais Royal, menée sous maîtrise d’ouvrage OPPIC, à hauteur de 3,5 M€ en AE=CP. Ces travaux concernent notamment la mise en conformité des installations électriques et de chauffage de la rue de Valois et se poursuivront en 2012. Par ailleurs, les travaux sur la toiture de l’immeuble des Gobelins ont été poursuivis à hauteur de 0,2 M€ en AE=CP et 0,1 M€ ont été alloués, dans le cadre du 1% artistique, à la commande publique réalisée par l’artiste italien Felice Varini, “ Le carré aux 16 disques ”, réalisation picturale anamorphique in situ qui orne désormais l’un des couloirs de l’immeuble de la rue de Valois.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 279 -->
 
 ### Crédits déconcentrés : 1,98 M€ en AE et 2,26 M€ en CP
 
@@ -9346,7 +9077,6 @@ Ces dépenses ci-dessus ont fait l’objet d’une imputation erronée sur le ti
 Ces dépenses ont fait l’objet d’une imputation erronée sur le titre 7. Il s’agit de dépenses de fonctionnement autres que de personnels.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 ## OPÉRATEURS
 
@@ -9391,12 +9121,10 @@ SCSP : 902 k€ en AE=CP imputés à tort en 32 (crédits déconcentrés d’int
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 281 -->
 
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2011 fait référence aux plafonds votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificative 2011. Les effectifs figurant dans le tableau ci-dessus ne comprennent pas les emplois mis à disposition par le ministère de l'écologie, du développement durable, des transports et du logement dans les écoles nationales supérieures d'architecture (soit 34 ETPT rétrotransférés en gestion par le ministère de la culture et de la communication). Ces emplois sont toutefois retracés dans la fiche opérateur dédiée aux écoles nationales supérieures d’architecture.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -9431,7 +9159,6 @@ L'écart entre les crédits ouverts en LFI et les crédits versés s'explique pa
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 283 -->
 
 <!-- tableau id=p283-t137 pages=283 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9469,7 +9196,6 @@ Le schéma pluriannuel de stratégie immobilière a été élaboré. Il est en c
 L’écart entre l’exécution et la LFI s’explique par une augmentation de la dotation de fonctionnement de 144 k€ au titre des besoins en gestion.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p284-t159 pages=284 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -9516,7 +9242,6 @@ Centre (personnel, investissements, fonctionnement courant) ne représentant que
 - une grande partie de ces aides (les soutiens dits « automatiques ») ont une nature « obligatoire » en générant des droits financiers mobilisables par les bénéficiaires ;
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 285 -->
 
 - il a été décidé de consacrer les plus-values enregistrées en 2009 et 2010 grâce à la progression du produit des taxes au financement d’une grande partie du plan numérique qui sera mis en œuvre sur plusieurs années. Les principaux écarts en 2011 entre les prévisions du budget primitif et l’exécution au compte financier concernent :
 
@@ -9542,7 +9267,6 @@ En dépenses, la plupart des crédits d’intervention non mandatés corresponde
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -9598,7 +9322,6 @@ En dépenses, la plupart des crédits d’intervention non mandatés corresponde
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 287 -->
 
 <!-- tableau id=p287-t137 pages=287 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9638,7 +9361,6 @@ L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 
 Un versement complémentaire a par ailleurs été réalisé pour les acquisitions via le Fond du patrimoine sur le programme 175 « Patrimoines » (284 k€).
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 Au niveau budgétaire, l’écart entre la prévision et l’exécution des crédits d’investissement s’explique par une reprogrammation  des dépenses effectuée en cours de gestion.
 
@@ -9684,7 +9406,6 @@ Au niveau budgétaire, l’écart entre la prévision et l’exécution des cré
 (1) voté
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 289 -->
 
 <!-- tableau id=p289-t131 pages=289 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -9722,7 +9443,6 @@ Au niveau budgétaire, l’écart entre la prévision et l’exécution des cré
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT. Concernant le plafond d’emplois, le nombre d’ETPT constaté au titre de l’exercice 2011 (72) est inférieur au plafond d’emplois (80).
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 ### CNSAD - CONSERVATOIRE NATIONAL SUPÉRIEUR D’ART DRAMATIQUE
 
@@ -9766,7 +9486,6 @@ La réserve de précaution pesant sur la subvention pour charge de service publi
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 291 -->
 
 ### CNSM LYON - CONSERVATOIRE NATIONAL SUPÉRIEUR DE MUSIQUE DE LYON
 
@@ -9789,7 +9508,6 @@ Concernant le budget de l'opérateur, l'écart sur les charges de personnel s'ex
 L'écart sur les investissements provient des reports d'opérations entre 2010 et 2011.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p292-t159 pages=292 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -9840,7 +9558,6 @@ L'écart sur les investissements provient des reports d'opérations entre 2010 e
 (1) voté Le montant des ressources propres inscrites au compte de résultat comprend principalement les recettes tirées des frais de scolarité (315 k€), les recettes de l’internat (168 k€), les subventions autres que celles de l’État (131 k€), la taxe d’apprentissage (45 k€), les recettes issues des locations de salle (35 k€), les recettes de billetterie (33 k€) et les produits financiers (25 k€).
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 293 -->
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -9876,7 +9593,6 @@ En matière de communication, des chantiers importants ont été réalisés ou e
 Le schéma pluriannuel de stratégie immobilière a été élaboré pour la période 2011-2016 : il est actuellement soumis à l'avis de France Domaine avant d'être présenté au conseil d'administration. La rédaction du contrat de performance 2012-2014 est en cours et devrait être achevée à la mi-2012. Concernant le parc automobile, le Conservatoire dispose de deux véhicules qui ont été achetés en 2001. Afin de respecter les directives relatives au développement durable, le Conservatoire a prévu leur remplacement sur le budget d'investissement 2012.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 ### Analyse des écarts prévision / exécution
 
@@ -9933,7 +9649,6 @@ Concernant le budget de l'établissement, l'écart constaté sur les crédits de
 (1) voté
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 295 -->
 
 Les ressources propres de l’établissement (hors produits financiers) s’élèvent à 1 803 comprenant les droits de scolarité (167 k€) et droits d’inscription (155 k€), les produits du restaurant (261 k€), produits résidence pour mineurs (215 k€), subventions autres collectivités (37 k€), dons et legs (240 k€), taxe d’apprentissage (88 k€), autres produits d’activités annexes (298 k€).
 
@@ -9971,7 +9686,6 @@ Les ressources propres de l’établissement (hors produits financiers) s’él�
 La structure des effectifs reste marquée par une très forte majorité d'emplois d'enseignants (80%) par rapport aux emplois administratifs et techniques (20%), et par une très forte proportion d'emplois permanents (92%). La consommation en ETPT s'établit à 98% du plafond d'effectif, soit 347 ETPT pour un plafond fixé à 356 ETPT au budget primitif 2011. Cet écart s'explique principalement par le fait que les commissions de recrutement de professeurs n'ont pu reprendre leur activité qu'au second semestre 2011, après deux ans d'absence de recrutement lié au contexte général de l'établissement.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 ### ECOLE DU LOUVRE
 
@@ -9998,7 +9712,6 @@ L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 297 -->
 
 <!-- tableau id=p297-t137 pages=297 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10025,7 +9738,6 @@ L'année 2011 a été marquée, pour l'enseignement de l'architecture, par deux 
 Le passage au LMD (licence, master, doctorat), entamé depuis 2005, a réellement eu un impact financier et organisationnel en 2011, avec la montée en charge de la HMONP (Habilitation à la maîtrise d'œuvre en son nom propre), la concrétisation de partenariats avec les universités, les écoles d'ingénieurs, les écoles doctorales locales.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -10059,7 +9771,6 @@ L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 299 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -10123,7 +9834,6 @@ L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 Les emplois rémunérés par l'opérateur sont exprimés en ETPT. Les ETPT figurant dans le tableau ci-dessus sur la ligne « emplois rémunérés par l’État par d’autres programmes » correspondent aux emplois mis à disposition par le ministère de l'écologie, du développement durable, des transports et du logement dans les écoles nationales supérieures d'architecture (soit 34 ETPT rétrotransférés en gestion par le ministère de la culture et de la communication). Le plafond des emplois rémunérés par les opérateurs n'a pas été atteint du fait du report de mise en œuvre des contrats doctoraux. Le léger dépassement du plafond des emplois rémunérés par l’État est dû à des ajustements ponctuels qui devraient être compensés en 2012. ECOLES D’ART EN RÉGION
 
@@ -10136,7 +9846,6 @@ Les lettres de mission de quatre directeurs (Arles, Cergy, Nancy, Dijon) ont ét
 L’écart entre le montant LFI et la réalisation 2011 est dû à la récupération d’avances 2010 en investissement (214 k€). Par ailleurs, les crédits de recherche culturelle et scientifique (programme 186) ont été intégralement mis en réserve en 2011.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 301 -->
 
 <!-- tableau id=p301-t159 pages=301 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -10189,7 +9898,6 @@ L’écart entre le montant LFI et la réalisation 2011 est dû à la récupéra
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10226,7 +9934,6 @@ L’année 2011 a permis à l’École nationale supérieure des arts Décoratif
 Deux documents de référence ont été élaborés cette année : le contrat de performance 2011-2013 fixant les orientations et les objectifs stratégiques de l'établissement, et le projet d'établissement permettant de définir les objectifs opérationnels et les moyens fonctionnels au service des orientations définies avec le ministère de la culture et de la communication. Le schéma pluriannuel de stratégie immobilière a été approuvé, après accord de France Domaine, au conseil d'administration du 24 novembre 2011.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 303 -->
 
 Le service financier a été restructuré en Service du budget, des affaires financières et de la mission achat, afin de poursuivre au mieux la rationalisation en matière d'achats. Analyse des écarts prévision / exécution (emploi et financement de l'État)
 
@@ -10278,7 +9985,6 @@ L’écart entre l’exécution et la LFI s’explique par le versement des bour
 (1) voté
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10318,7 +10024,6 @@ En 2011, l’établissement a poursuivi son intégration au sein de la Fondation
 Le contrat de performance, qui couvrira les années 2012 à 2014, est en cours de validation. La lettre de mission du directeur, nommé en décembre 2011, est en cours de signature. L’élaboration du schéma directeur des travaux (confiée à l'OPPIC) a démarré en 2011. Les travaux en vue de rendre les bâtiments accessibles pour les personnes handicapées, seront lancés en 2012. Le SPSI a été approuvé par France Domaine le 27 janvier 2012.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 305 -->
 
 ### Analyse des écarts prévision / exécution (emploi et financement de l'État)
 
@@ -10371,7 +10076,6 @@ L'écart entre les crédits ouverts en LFI 2011 et les crédits versés s'expliq
 (1) voté Les ressources propres sont composées notamment de 1,4 M€ de prestations de services (dont les locations d'espaces et cours pour adultes), 0,35 M€ de mécénat, 0,2 M€ de produits financiers et 0,3 M€ de locations de biens immobiliers légués.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10411,7 +10115,6 @@ En 2011, l’ENSCI a mis l’accent sur le développement et la structuration de
 Le projet de décret modifiant le décret fondateur de 1984 devrait être publié et un nouveau contrat de performance finalisé en 2012. Le schéma pluriannuel de stratégie immobilière a été validé par France Domaine et sera approuvé par le conseil d'administration en 2012.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 307 -->
 
 ### Analyse des écarts prévision / exécution (emploi et financement de l'État)
 
@@ -10458,7 +10161,6 @@ L'écart entre les crédits ouverts en LFI et les crédits versés s'explique un
 (1) voté
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p308-t131 pages=308 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -10508,7 +10210,6 @@ Le taux d'insertion professionnelle des diplômés de la Fémis reste supérieur
 Au plan international, l'année 2011 a été celle de la conclusion d'un nouvel accord d'échange pour les étudiants du département scripte avec l'INSAS de Bruxelles, ainsi que de la mise en œuvre d'un accord avec la Californian Institute of the
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 309 -->
 
 Arts de Los Angeles pour les étudiants réalisateurs. Gouvernance et pilotage stratégique
 
@@ -10550,7 +10251,6 @@ Sur l'action 6 « Action culturelle internationale », un versement de 30 k€ a
 Les concours ont permis de recruter, pour les restaurateurs, 18 lauréats au titre de la 1ère année et 3 lauréats au titre de l’admission directe en 2e, 3e ou 4e année ; pour les conservateurs : 45 lauréats, dont deux issus de la classe préparatoire intégrée (CPI). L'établissement a mis en place, pour les restaurateurs, une procédure nouvelle (validation d’études supérieures) d’admission directe en 2e, 3e et 4e année. Le concours des conservateurs a été réformé et des centres ont été créés pour les épreuves écrites en outre-mer. La classe préparatoire intégrée (CPI) a préparé 11 élèves dans sa promotion 2010-2011, 11 élèves et 3 redoublants, dans sa promotion 2011-2012.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 En formation initiale, 89 élèves restaurateurs ont été formés en 2010-2011, 91 en 2011-2012 ; 52 élèves conservateurs ont été formés en 2010-2011 et 54 en 2011-2012. En matière de recherche et diffusion scientifique, l’INP, membre du PRES Hesam, a participé en 2011 à l’appel du laboratoire d'excellence « Création, arts et patrimoines » et de l'initiative d’excellence « Paris Novi Mundi Université » (PMNU). Des partenariats scientifiques ont été noués avec des universités, avec l’INRAP, et le Centre de recherche du château de Versailles. Le cycle de conférences et colloques s’est poursuivi : « Trésors du patrimoine écrit » et « Rencontres européennes du patrimoine ». Le numéro 7 de la revue « Patrimoines » est paru. Concernant les coopérations internationales, l'INP a continué sa politique d'accueil des stagiaires étrangers (17 dans les deux départements), en mettant la priorité sur les pays du pourtour méditerranéen.
 
@@ -10582,7 +10282,6 @@ L'écart entre les crédits votés en LFI 2011 et l'exécution s'explique essent
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 311 -->
 
 <!-- tableau id=p311-t137 pages=311 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10619,7 +10318,6 @@ Une subvention complémentaire de 100 k€ a été versée en gestion au titre d
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p312-t137 pages=312 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10634,7 +10332,6 @@ Une subvention complémentaire de 100 k€ a été versée en gestion au titre d
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT. Concernant les emplois, des recrutements ont été effectués tout au long de l’année et l’OPPIC a désormais quasiment atteint son plafond d’emploi (108,96 ETPT soit 112,1 ETP au 31 décembre 2011).
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture ANALYSE DES COÛTS Programme n° 224 313 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -10717,7 +10414,6 @@ DECONCENTREE S
 1
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p314-t147 pages=314 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -10760,7 +10456,6 @@ travaux et les investissements informatiques (sécurité, anti-virus, etc.).
 [^1]: 1 - Masse salariale (Titre 2) : Il s’agit de l’ensemble des crédits de rémunération des agents du ministère de la culture et de la communication. 2 - Fonctionnement (Titre 3) : les crédits de fonctionnement prennent en compte la subvention de fonctionnement de l’OPPIC ; les crédits de fonctionnement déconcentrés ; les crédits de fonctionnement centraux (tels que : fonctions informatiques, formation, communication, action sociale, affaires juridiques, fonctions immobilières, fonctions logistiques etc.). 3 - Investissement (Titre 5) : il s’agit des crédits d’investissement déconcentrés et centraux, essentiellement les travaux et provisions relatives à ces
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture ANALYSE DES COÛTS Programme n° 224 315 -->
 
 4- Les fonds de concours : Il s’agit majoritairement de participations de tiers aux opérations de communication engagées par le ministère de la culture et de la communication dans le cadre de la nuit des musées, des journées du Patrimoine, des rendez-vous aux jardins ou de la mission mécénat, ainsi que de recettes provenant de la rémunération des services rendus au titre de diverses prestations fournies par les directions générales et le secrétariat général du ministère. Modalités de déversement NB : les modalités de déversement choisies ne diffèrent pas d’un programme à l’autre. Ces modalités seront donc décrites à partir des clés de répartition déterminées. Le ministère de la culture et de la communication a déterminé 3 clés de répartition principales (affinées selon les besoins et les crédits à ventiler) :
 
@@ -10796,7 +10491,6 @@ Crédits répartis directement, soit entièrement, soit partiellement
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p316-t143 pages=316 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -10827,7 +10521,6 @@ Crédits répartis directement, soit entièrement, soit partiellement
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2011 Transmission des savoirs et démocratisation de la culture ANALYSE DES COÛTS Programme n° 224 317 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

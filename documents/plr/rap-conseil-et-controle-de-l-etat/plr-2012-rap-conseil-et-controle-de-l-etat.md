@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -98,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Conseil et contrôle de l’État
 
@@ -112,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -137,7 +134,6 @@ Le Conseil économique, social et environnemental est la troisième assemblée c
 - contribuer à l’information des citoyens. La mandature ayant démarré fin 2010 doit contribuer à développer les missions consultatives de l’assemblée et le dialogue avec les citoyens en prenant pleinement en compte la révision constitutionnelle intervenue en 2008. Cette ambition suppose d’investir le champ environnemental, de conserver des relations étroites avec le Gouvernement, tout en développant des liens renforcés avec le Sénat et l’Assemblée nationale ; le CESE s’attache à promouvoir les auditions parlementaires et à faire « vivre » les avis votés en plénière grâce à ces auditions mais aussi aux autres interventions assurées par les rapporteurs. Le CESE s’efforce également de promouvoir la coopération avec les CESER dans le respect de leur autonomie, avec le CES européen et avec l’Union des Conseils économiques et sociaux et institutions similaires francophones. Par ailleurs, soucieux de relever le défi de la modernisation de l’action publique, le CESE maîtrise ses dépenses de fonctionnement tout en donnant la priorité à sa fonction consultative et aux actions de communication correspondantes. En outre , le CESE s’efforce de développer des actions de valorisation du Palais d’Iéna, ce qui permet à la fois de contribuer au financement d’un régime de retraites des conseillers profondément réformé et de mettre en œuvre un plan pluriannuel d’investissement pour la conservation du bâtiment Perret, la modernisation des installations et l’amélioration des conditions de travail au sein du Palais.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Conseil et contrôle de l’État 9 -->
 
 ### PROGRAMME 164 « COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES »
 
@@ -152,7 +148,6 @@ Les moyens alloués en 2012, dans le cadre de la programmation triennale 2011-20
 La mise en œuvre d’un plan d’action au bénéfice de la Cour nationale du droit d’asile (CNDA), associé à une modernisation des méthodes de travail et à une nouvelle organisation plus rationnelle, ont permis d’accroître considérablement la capacité de jugement de cette juridiction. Ainsi elle a pu juger, en 2012, 37 350 affaires, soit plus de 56 % de plus qu’en 2010 et réduire de manière très significative ses délais de jugement, qui ont été ramenés à 8 mois et 7 jours en 2012 alors qu’ils avoisinaient 15 mois en 2010. L’objectif de 6 mois de délai de jugement fixé à cette juridiction pour 2015 demeure très ambitieux, dans la mesure où la concentration des dossiers dans un nombre réduit de cabinets d’avocats crée un goulet d’étranglement qui limite la capacité de jugement de la Cour. La revalorisation prévue de l’aide juridictionnelle au profit des avocats de la CNDA, portée par le programme 101 « Accès au droit et à la justice » de la mission « Justice », devrait néanmoins permettre de desserrer cette contrainte. Par ailleurs, afin de poursuivre et renforcer la réduction des délais de jugement des tribunaux administratifs et des cours administratives d’appel, les efforts engagés ont été maintenus afin de moderniser la gestion des ressources humaines et pour améliorer l’efficacité des procédures. Elles ont également poursuivi l’adaptation de leurs procédures, permettant ainsi d’adapter le mode de traitement des affaires à leur complexité réelle.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -194,7 +189,6 @@ La mise en œuvre d’un plan d’action au bénéfice de la Cour nationale du d
 Dans le cadre de la mission Conseil et contrôle de l'État, l’indicateur de performance intitulé « 1-1 Délai prévisible moyen de jugement des affaires en stock », du programme 165 a été choisi comme étant l’un des plus représentatifs de la mission. En effet, l’objectif de réduction des délais de jugement demeure le défi majeur auquel est confronté le programme « Conseil d’État et autres juridictions administratives ». La mesure de cet objectif est obtenue à l’aide de quatre sous-indicateurs (un par degré de juridiction) calculant le délai prévisible moyen de jugement sur la base des affaires et dossiers en stock en fin d’année et de la capacité annuelle de jugement. L’évolution de cet indicateur reflète particulièrement l’amélioration de la performance de la juridiction administrative.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Conseil et contrôle de l’État 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -234,7 +228,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -277,7 +270,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Conseil et contrôle de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -330,7 +322,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 165 -->
 
 # Conseil d’État et autres juridictions administratives
 
@@ -349,7 +340,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil d’État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -362,12 +352,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 Le programme, dont le responsable est le vice-président du Conseil d’État, ne comprend qu’un budget opérationnel de programme (BOP), subdivisé en unités opérationnelles, à raison d’une unité opérationnelle (UO) par juridiction (tribunal administratif, cour administrative d’appel ou Cour nationale du droit d’asile), par service gestionnaire du Conseil d’État et par préfet responsable de la paye des agents de greffe. Le budget opérationnel de programme de la justice administrative est administré par le secrétaire général du Conseil d’État, qui délègue à chaque président de juridiction, ordonnateur secondaire, un budget de fonctionnement, accompagné de moyens en personnels, informatique et immobilier, en contrepartie d’objectifs à atteindre qui sont préalablement définis lors d’un dialogue de gestion. Le secrétaire général dispose dans cette tâche de l’ensemble des services de gestion du Conseil d’État. En 2012, le programme comprend 51 juridictions non spécialisées : le Conseil d’État, 8 cours administratives d’appel et 42 tribunaux administratifs, dont 31 sont situés en métropole et 11 tribunaux administratifs situés Outre-mer. Ces juridictions ont été saisies (en données brutes) de 220 251 affaires en 2012 (9 450 pour le Conseil d’État, 28 557 pour les cours administratives d’appel et 182 244 pour les tribunaux administratifs) et elles ont rendu 236 315 décisions (9 835 pour le Conseil d’État, 29 545 pour les cours administratives d’appel et 196 935 pour les tribunaux administratifs). En outre, la Cour nationale du droit d’asile, rattachée pour sa gestion au secrétariat général du Conseil d’État depuis le 1er janvier 2009, a été saisie de 36 362 recours et a rendu 37 350 décisions. Devant le Conseil d’État, le délai prévisible moyen de jugement des affaires en stock a été stabilisé à un niveau très satisfaisant (8 mois 26 jours) et le délai moyen de l’instance pour les affaires ordinaires (hors ordonnances et contentieux dont le jugement est enserré dans des délais particuliers) a été réduit de manière significative. Il passe de 1 an 5 mois et 15 jours à 1 an 4 mois et 5 jours. En 2012, 45 % des dossiers jugés avaient moins d’un an et 38 % entre 1 et 2 ans. Devant les cours administratives d'appel et les tribunaux administratifs, le délai prévisible moyen, passé en dessous de la barre d’un an dans les deux niveaux de juridiction depuis l’an dernier, a encore été réduit. Il s’établit désormais à 9 mois et 28 jours (l’objectif du PAP était de 10 mois), en diminution de 29 jours, en première instance, et à 11 mois et 11 jours (l’objectif du PAP était 10 mois et 15 jours), en baisse d’une semaine en appel. Le délai moyen constaté pour les affaires ordinaires (hors ordonnances et contentieux dont le jugement est enserré dans des délais particuliers), diminue quant à lui de manière très significative de 2 mois et 12 jours en première instance et de 12 jours en appel. Ce délai est, pour la première fois, inférieur à 2 ans dans les deux niveaux de juridictions. Il s’établit à 1 an, 10 mois et 6 jours dans les tribunaux administratifs et à 1 an 2 mois et 1 jour dans les cours administratives d’appel. L’amélioration des délais se répercute sur le nombre d’affaires en instance qui n’a jamais été aussi bas depuis 10 ans et sur l’ancienneté des affaires. Le nombre total d’affaires en instance diminue de près de 7 % dans les tribunaux et de près de 2 % dans les cours. Les dossiers en instance depuis plus de 2 ans ne représentent plus que 13 % du total dans les TA et restent sous la barre des 5 % dans les cours.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 165 Conseil d’État et autres juridictions administratives 17 -->
 
 Mais, en dépit de ces bons résultats, la situation des tribunaux administratifs et des cours administratives d’appel demeure fragile, en raison notamment de l’augmentation probable du contentieux des étrangers et des contentieux sociaux, ainsi que du transfert à la justice administrative du contentieux des plans de sauvegarde de l'emploi (PSE). Il est par ailleurs envisagé de rattacher également à la juridiction administrative le contentieux traité par les commissions départementales (CDAS) et centrale d'aide sociale. Enfin, pour la Cour nationale du droit d’asile, en dépit d’une nouvelle progression importante des entrées, qui s’est élevée à +13.7 % en 2012, le délai prévisible moyen de jugement a diminué de près d’un mois en un an, pour s’établir à 8 mois et 7 jours. Ce nouveau gain d’un mois par rapport à l’année précédente a été obtenu malgré une grève de l’assistance des requérants par les avocats aux audiences de la Cour, en mai 2012, qui a fortement perturbé le fonctionnement de la juridiction. Le dispositif de question prioritaire de constitutionnalité (QPC), entré en vigueur le 1er mars 2010, a été activement mis en œuvre par la juridiction administrative. Depuis le 1er mars 2010, les tribunaux administratifs et les cours administratives d’appel ont été saisis, respectivement, de 1 323 et 481 QPC. Au 31 décembre 2012, compte tenu du délai qui leur est imparti, les tribunaux administratifs avaient examiné 1 125 QPC. Les cours administratives d’appel en avaient examiné 412. Depuis le 1er mars 2010, les tribunaux administratifs et les cours administratives d’appel avaient transmis 207 QPC au Conseil d’État, soit un taux global de transmission de près de 14 %. Outre ces 207 transmissions des tribunaux administratifs et cours administratives d’appel, le Conseil d’État a été saisi directement de 463 QPC et de 20 QPC par d’autres juridictions. Il en avait examiné 646 au 31 décembre 2012, et transmis 149 au Conseil constitutionnel, soit un taux de transmission de 23 %. Au titre de la prévention du contentieux, le Conseil d’État poursuit son action de sensibilisation, dans la continuité de ses recommandations visant à développer, à réformer, ou à introduire, lorsque cela s’avère pertinent, des procédures de règlement alternatif des litiges (par exemple grâce aux « recours administratifs préalables obligatoires »et au développement de la médiation). Par ailleurs, la généralisation à la totalité des juridictions d’une démarche de gestion par objectifs, sur une période pluriannuelle, expérimentée avec succès dans le cadre de conférences de gestion annuelles et de projets de juridiction définis sur trois ans, concourt à une meilleure utilisation des moyens alloués. Enfin, le Conseil d’État veille au maintien de la qualité de son activité consultative. Face à un volume de normes qui a doublé en 15 ans, alors que le nombre de membres du Conseil d’État est demeuré inchangé, le Conseil d’État a su réformer ses procédures et ses méthodes de travail. Ces mesures ont permis aux sections administratives de dépasser dès 2012 les objectifs cible pour 2015, alors même que la complexité et le volume des textes soumis à l’examen du Conseil d’État s’est accrue.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil d’État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 <!-- tableau id=p018-t151 pages=18 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -389,7 +377,6 @@ Mais, en dépit de ces bons résultats, la situation des tribunaux administratif
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -438,7 +425,6 @@ Sources des données :
 Pour le Conseil d’État, les cours administratives d’appel et les tribunaux administratifs, les données sont issues de l’infocentre des juridictions administratives. Pour la Cour nationale du droit d’asile, les données statistiques sont établies par le secrétariat Général de la Cour nationale du droit d’asile, avec l’assistance des services du secrétariat général du Conseil d’État.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Mode de calcul :
 
@@ -480,7 +466,6 @@ Les données sont issues de l’infocentre des juridictions administratives. Mod
 Temps moyen écoulé, pour les dossiers de cassation (hors pourvois contre des décisions rendues en matière de référé) réglés au cours de l’année, entre l’enregistrement de la requête et la notification du jugement.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 21 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -511,7 +496,6 @@ Le délai moyen constaté s’améliore également de près d’un mois par rapp
 La politique de réduction du stock ancien engagée depuis 2009 par la Cour porte également ses fruits. La proportion d’affaires en instance dont l’ancienneté est supérieure à 1 an ne représente plus que 11,2 % du stock total, alors que l’objectif était de 16 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 2 : Maintenir la qualité des décisions juridictionnelles
 
@@ -547,7 +531,6 @@ Les taux d’annulation par le Conseil d’État des décisions des cours admini
 Le taux d’annulation par le Conseil d’État des décisions de la CNDA, proche de 6 %, peut être regardé comme satisfaisant. Cependant, il s’agit d’un ordre de grandeur qui doit être interprété avec précaution, compte tenu du faible nombre de décisions rendues dans ce domaine.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 23 -->
 
 ### OBJECTIF n° 3 : Améliorer l’efficience des juridictions
 
@@ -598,7 +581,6 @@ Mode de calcul :
 Nombre d’affaires réglées par le Conseil d’État au cours de l’année (en données brutes, hors requêtes d’appel relatives aux arrêtés de reconduite à la frontière), divisé par l’ETPT annuel d’agents de greffe consommé à la section du contentieux du Conseil d’État. Nombre d’affaires réglées par les cours administratives d’appel au cours de l’année (en données brutes), divisé par l’ETPT annuel d’agents de greffe consommé dans les cours administratives d’appel. Nombre d’affaires réglées par les tribunaux administratifs au cours de l’année (en données brutes), divisé par l’ETPT annuel d’agents de greffe consommé dans les tribunaux administratifs. Nombre d’affaires réglées par la Cour nationale du droit d’asile au cours de l’année (en données brutes), divisé par l’ETPT annuel d’agents de greffe consommé à la Cour nationale du droit d’asile. Pour ce qui concerne les agents de greffe, l’utilisation de données brutes dans le mode de calcul est plus pertinente que l’utilisation des données nettes, dans la mesure où le temps passé sur une affaire est le même (en terme d’enregistrement, de suivi et de notification), qu’il s’agisse d’une affaire de série ou d’une affaire normale. Il paraît donc plus significatif de mesurer leur productivité à partir des données brutes.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -622,14 +604,12 @@ Source de données : Les données sont issues de l’application informatique IS
 Mode de calcul : Nombre de textes examinés par les sections administratives du Conseil d’État en moins de 2 mois divisé par le nombre total de textes examinés durant l’année. Seuls les textes les plus importants sont examinés par l’Assemblée générale du Conseil d’État (art. R 123-20 du Code de justice administrative).Le premier sous-indicateur retrace le délai de traitement des lois, ordonnances et lois de pays. Le second concerne les décrets exclusivement réglementaires.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La maîtrise des délais d’examen des textes soumis aux sections administratives constitue une préoccupation constante du Conseil d’État et du Gouvernement. Le Conseil d’État doit bénéficier d’un délai suffisant pour apporter une réelle expertise juridique sur les textes qui lui sont soumis. Dans le même temps, l’intervention du Conseil d’État ne doit pas ralentir de manière excessive le processus d’élaboration des textes législatifs et réglementaires. Il apparaît ainsi nécessaire que l’examen des textes par le Conseil d’État intervienne dans un délai maximal de deux mois. La réalisation de cet objectif est dépendante du nombre de textes soumis au Conseil d’État, qui connaît une augmentation importante d’ordonnances et de décrets depuis plusieurs années. En 2012, ce délai de deux mois a été respecté pour 97 % des projets de lois et d’ordonnances, et pour 90 % des décrets réglementaires soumis au Conseil d'État. Il n’a été que très rarement dépassé pour les textes d’une complexité particulière, comme par exemple certains codes ou certains projets de loi soulevant des difficultés juridiques importantes. Les objectifs fixés ont ainsi été dépassés, tant pour ce qui concerne les lois et ordonnances que pour les décrets, et cela alors même que la complexité des textes soumis aux sections administratives s’est accrue. Toutefois, ces résultats largement supérieurs aux objectifs, qui résultent en partie d’une diminution du nombre de textes (-17 % pour les décrets réglementaires et -12 % pour les lois et ordonnances) soumis au Conseil d’État en 2012, année électorale, ne doivent pas être regardés comme un nouvel objectif pour les années à venir.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -662,7 +642,6 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 165 Conseil d’État et autres juridictions administratives 27 -->
 
 <!-- tableau id=p027-t254 pages=27 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -691,7 +670,6 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -742,7 +720,6 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 165 Conseil d’État et autres juridictions administratives 29 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -764,7 +741,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p030-t236 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -801,7 +777,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 165 Conseil d’État et autres juridictions administratives 31 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -850,7 +825,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p032-t230 pages=32 -->
 - **Titre** : OUVERTURE PAR VOIE DE FONDS DE CONCOURS
@@ -894,7 +868,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -941,7 +914,6 @@ En LFI 2012, le budget du programme 165 « Conseil d’État et autres juridicti
 Aucune modification de maquette budgétaire n’a été opérée en 2012.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -977,7 +949,6 @@ Le programme « Conseil d’État et autres juridictions administratives »a bé
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
 Précisions méthodologiques
 
@@ -1034,7 +1005,6 @@ En exécution 2012, le schéma d’emploi s’est établi à +42 ETP, pour une p
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les tribunaux administratifs, les cours administratives d’appel et la Cour nationale du droit d’asile n’ayant pas de ressort départemental ou régional, leurs effectifs ont été inscrits dans la rubrique « Autres ». Les emplois répartis en « Administration centrale » correspondent aux membres et agents du Conseil d’État inscrits dans les actions 1, 4, 5 et 6. Le reste des ETPT consommés est inscrit dans la rubrique « Autres ».
 
@@ -1080,7 +1050,6 @@ Un transfert de 5 ETPT en provenance du ministère des affaires sociales et de l
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA) Les agents de greffe (hors assistants de justice) sont gérés conjointement par le Conseil d’Etat et le ministère de l’intérieur, et figurent à ce titre dans la colonne des effectifs partiellement gérés. Ainsi, une part importante des activités de gestion des ressources humaines est réalisée pour le compte du ministère de l’intérieur.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 <!-- tableau id=p037-t137 pages=37 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1128,7 +1097,6 @@ La rubrique « Autres » correspond à diverses dépenses, dont 0,3 M€ pour la
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008, a été versée à 241 agents du programme pour un coût de 0,1 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p038-t135 pages=38 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -1170,7 +1138,6 @@ Le « glissement vieillesse technicité » solde s’est établi en 2012 à 1,4 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 74,97 M€ dont 74,43 M€ au titre des pensions civiles, 0,37 M€ au titre des allocations temporaires d’invalidité et 0,17 M€ au titre des pensions militaires. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du programme (taux de 5,40 %) a été de 6,32 M€. Le montant de la cotisation employeur au Fonds national d'aide au logement a été de 0,6 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1205,7 +1172,6 @@ Les congés longue durée, initialement budgétés sur la catégorie 23 « Prest
 Les crédits de l’action sociale en faveur des membres et agents du Conseil d’Etat, des agents de la Cour nationale du droit d’asile et des membres du corps des tribunaux administratifs et des cours administratives d’appels se sont élevés, pour 2012, à un total de 1 143 509 € en hors titre 2, soit 0,52 M€ consommés au niveau central et 0,62 M€ au niveau local. Concernant les dépenses du niveau central, à la différence du PAP, les dépenses réalisées au titre de la participation à la Fondation d’Aguesseau qui finance certaines dépenses d’action sociale, ont été imputées sur la ligne « Mutuelles, Associations ». Cette restitution exhaustive des consommations Chorus explique que la présentation des crédits inscrite en PAP, qui ne retrace que les dépenses réalisées au niveau central, ne correspond que partiellement à l’exécution détaillée en RAP. En revanche, le programme « Conseil d’Etat et autres juridictions administratives » ne comprend pas les crédits de l’action sociale en faveur des agents de greffe des tribunaux administratifs et des cours administratives d’appel, qui relèvent statutairement du ministère de l’intérieur. Les dotations relatives à cette action sont, pour le moment encore, inscrites au budget du ministère de l’intérieur.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1246,7 +1212,6 @@ La base de données patrimoniale, initialement prévue en 2012, sera déployée 
 Le nombre de poste fonctionnels correspond à l’effectif de la juridiction administrative, des postes physiques étant par ailleurs à la disposition des différents publics dans les salles de travail, dans les salles de formation ou en libre-service. Le déploiement programmé pour 2013 de l’application Télérecours se traduit en 2012 par l’adaptation du poste de travail en juridiction et dans la section du contentieux du Conseil d’Etat. Le système du double-écran, déjà testé dans le cadre du travail juridictionnel collaboratif doit être généralisé dans cette perspective, de même que l’attribution d’ordinateurs portables aux magistrats administratifs. La baisse du prix des moniteurs a permis néanmoins une réalisation moins coûteuse que prévu.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 <!-- tableau id=p041-t170 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1282,7 +1247,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1295,7 +1259,6 @@ Le montant des engagements non soldés au 31/12/2012 s’élève à 93,2 M€. I
 Royal et aux bâtiments occupés par les tribunaux administratifs et au projet informatique ARAMIS de refonte des applications du contentieux administratif de l’ensemble des juridictions administratives, soit 20,2 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1311,7 +1274,6 @@ Royal et aux bâtiments occupés par les tribunaux administratifs et au projet i
 Sur cette action, il n’est programmé en LFI que des ETPT et des crédits de titre 2. Tous les crédits de fonctionnement ou d’investissement étant imputés sur l’action 6 « Soutien ». Cette action recouvre l’ensemble de l’activité contentieuse du Conseil d’État, qui est l’échelon suprême de la juridiction administrative, chargée de juger les litiges entre les particuliers et l’administration. Le Conseil d’État est le juge de cassation des arrêts des cours administratives d’appel, des jugements des tribunaux administratifs insusceptibles d’appel et des décisions des juridictions administratives spécialisées. Il peut aussi être juge en premier et dernier ressort des affaires dont la nature ou l’importance justifie qu’il soit dérogé à la compétence naturelle du juge de première instance et au principe de double juridiction. Ces compétences en premier et dernier ressort ont été recentrées par le décret du 22 février 2010. Le Conseil d’État est notamment compétent en premier et dernier ressort pour connaître des recours dirigés contre certains actes tels que les ordonnances du Président de la République et les décrets, contre les actes réglementaires des ministres et des autres autorités à compétence nationale, contre les circulaires et instructions de portée générale des mêmes autorités. Il est également compétent en premier et dernier ressort pour les litiges relatifs au recrutement, à la discipline et à la fin de fonctions des agents publics nommés par décret du Président de la République ainsi que pour le contentieux des élections européennes et régionales. Par ailleurs, il est compétent en appel pour connaître du contentieux des élections municipales et cantonales et des questions préjudicielles, notamment sur l’appréciation de la légalité d’actes administratifs, posées par les juridictions judiciaires. Depuis l’entrée en vigueur le 1er janvier 2001 de la loi n° 2000-597 du 30 juin 2000 relative aux référés devant les juridictions administratives, le président de la section du contentieux et les conseillers d’État qu’il désigne à cet effet sont juges des référés. La section du contentieux du Conseil d’État est chargée de mettre en œuvre l’action juridictionnelle du Conseil d’État. Elle comprend : dix sous-sections, un département du greffe et de la coordination des services administratifs, un bureau d’aide à la décision, un bureau d’aide juridictionnelle, un bureau de suivi de l’activité contentieuse et un bureau des référés et des compétences des présidents. Elle dispose par ailleurs, pour l’aider dans sa tâche, d’un centre de recherches et de diffusion juridiques. Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### EFFECTIFS
 
@@ -1337,7 +1299,6 @@ Alors qu’aucun crédit hors titre 2 n’était programmé sur l’action 1, il
 Cette action recouvre l’ensemble de l’activité contentieuse des cours administratives d’appel. Les cours administratives d’appel ont été créées par la loi du 31 décembre 1987 portant réforme du contentieux administratif. Elles sont devenues les juges d’appel de droit commun des tribunaux administratifs, à l’exception, notamment, du contentieux des élections municipales et cantonales et des questions préjudicielles des juridictions judiciaires, qui relèvent du Conseil d’État en appel. Il existe actuellement huit cours administratives d’appel (Bordeaux, Douai, Lyon, Marseille, Nancy, Nantes, Paris et Versailles). Les cours administratives d’appel sont organisées et se prononcent conformément aux dispositions du code de justice administrative. Elles sont présidées par un conseiller d’État et sont composées de présidents de chambre, d’assesseurs, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 ### EFFECTIFS
 
@@ -1365,7 +1326,6 @@ En cours de gestion, des erreurs d’imputations sont venues parasiter la consom
 Cette action recouvre l’ensemble de l’activité contentieuse des tribunaux administratifs. Les tribunaux administratifs ont été créés en 1953. Ils sont depuis cette date les juges administratifs de droit commun en premier ressort des litiges administratifs. Il existe 42 tribunaux, dont 31 en France métropolitaine (Amiens, Bastia, Besançon, Bordeaux, Caen, Cergy-Pontoise, Châlons-en-Champagne, Clermont-Ferrand, Dijon, Grenoble, Lille, Limoges, Lyon, Marseille, Melun, Montpellier, Montreuil, Nancy, Nantes, Nice, Nîmes, Orléans, Paris, Pau, Poitiers, Rennes, Rouen, Strasbourg, Toulon, Toulouse, Versailles), auxquels s’ajoutent 11 tribunaux administratifs d’outre-mer (Cayenne, Fort-de-France, Saint-Denis de la Réunion, Nouvelle-Calédonie, Basse-Terre, Saint-Pierre-et-Miquelon, Polynésie française, Mamoudzou, Wallis et Futuna, Saint-Barthélemy et Saint-Martin). Ils ont succédé, avec de profonds changements, aux conseils de préfecture qui avaient été créés dans chaque département par la loi du 28 pluviôse an VIII.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les tribunaux administratifs sont organisés et se prononcent conformément aux dispositions du code de justice administrative. Ils sont composés d’un président, de présidents de chambre, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues. EFFECTIFS
 
@@ -1382,7 +1342,6 @@ En 2012 1749 ETPT ont été affectés à cette action, soit 811 magistrats admin
 En LFI ont été programmés sur cette action les ETPT et les crédits de titre 2, ainsi que les crédits hors titre 2 dédiés aux cours administratives d’appel. Dès le début de gestion, la mise en place d’un nouveau référentiel de programmation compatible avec CHORUS a contraint de modifier les imputations initiales. Il a ainsi été décidé qu’aucun crédit hors titre 2 ne serait imputé sur l’action 2 au bénéfice exclusif de l’action 6 « Soutien ». En cours de gestion, des erreurs d’imputations sont venues parasiter la consommation hors titre 2 de cette action, qui aurait du être nulle. Ainsi 0,54 M€ ont été imputés à tort en titre 3 et 25 210€ en titre 5. Les 0,54 M€ correspondent pour 0,47 M€ à la consommation de juridictions ultramarines (TA de Fort-de-France, TA de Nouméa et TA de Polynésie Française), et pour 73 K€ à des erreurs d’imputation de TA de métropole.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 47 -->
 
 <!-- tableau id=p047-t150 pages=47 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1420,7 +1379,6 @@ Les cours administratives d’appel et les tribunaux administratifs sont égalem
 En 2012, 85 ETPT ont été affectés à cette action, soit 29 agents et 54 membres du Conseil d’Etat, ainsi que 1 magistrat administratif et 1 agent de greffe.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p048-t159 pages=48 -->
 - **Titre** : ACTION n° 05 : Fonction études, expertise et services rendus aux administrations de l’État et des collectivités
@@ -1463,7 +1421,6 @@ En 2012, 141 ETPT ont été affectés à cette action, soit 25 agents et 25 memb
 Cette action comprend les dépenses de personnel non affectées directement à une autre action, ainsi que l’ensemble des dépenses hors titre 2 exposées pour le programme au titre des fonctions support (fonctionnement courant, immobilier, informatique, formation, etc.). Elle comprend les 2 sous-actions suivantes : 06-01 « frais de justice » et 06-02 « soutien (hors frais de justice) ». Hors titre 2, la prévision supérieure à la prévision est justifiée par les modifications déjà rappelées, conduisant à imputer l’intégralité des crédits, hors dépenses de personnel, sur l’action 6.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 49 -->
 
 ### EFFECTIFS
 
@@ -1483,7 +1440,6 @@ En 2012, 578 ETPT ont été affectés à l’action soutien, soit 12 membres du 
 L’écart d’exécution sur cette action s’explique principalement par la modification des règles d’imputation, rappelées ci-dessus, et par un volume important de crédits 2011 (13,3 M€ en CP) reportés sur l’exercice 2012. Une partie de cette surconsommation s’explique également par une répartition entre les dépenses de fonctionnement et d’investissement différente de celle inscrite en prévision.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### FRAIS DE JUSTICE ADMINISTRATIVE
 
@@ -1529,7 +1485,6 @@ Les dépenses de titre 3 imputées sur la sous-action 06-02 se répartissent com
 Au sein de chaque niveau de juridiction, les dépenses de titre 3 sont ventilées par activité.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 51 -->
 
 Pour les services du secrétariat général du Conseil d’État, les dépenses imputées sur l’action soutien servent à assurer les différentes missions du programmes, tant par le Conseil d’État que pour les juridictions dont certaines de leurs dépenses de fonctionnement, sont directement prises en charge par les services du secrétariat général du Conseil d’État. Ces dépenses se répartissent comme suit :
 
@@ -1577,7 +1532,6 @@ La dépense négative relative aux coûts d’occupation résulte de l’imputat
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p052-t155 pages=52 -->
 - **Titre** : Les dépenses réalisées par les cours administratives d’appel et imputées sur la sous-action 06-02 sont réparties par activité comme suit :
@@ -1631,7 +1585,6 @@ Les dépenses d’investissement affectées à la sous-action 06-02 regroupent l
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 53 -->
 
 <!-- tableau id=p053-t164 pages=53 -->
 - **Titre** : Par niveau de juridiction, la répartition des travaux conduits par direction des affaires immobilières du Conseil d’Etat s’établit ainsi :
@@ -1678,7 +1631,6 @@ Ces crédits correspondent à l’enveloppe accordée au titre de la « réserve
 Cette action retrace l’activité de la Cour nationale du droit d’asile. Elle regroupe l’ensemble des crédits de rémunération des personnels affectés à la Cour, les crédits hors dépenses de personnel étant désormais imputés sur l’action 6.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 La CNDA est une juridiction administrative unique, à caractère national, qui juge en premier et dernier ressort les décisions d’une seule autorité administrative : l’Office français de protection des réfugiés et apatrides (OFPRA). La CNDA a compétence exclusive – c’est aussi son activité exclusive - pour juger les actes de cette administration, sous le contrôle de cassation du Conseil d’État. La CNDA concentre la totalité du contentieux provoqué par les décisions de refus opposées par l’OFPRA aux demandeurs d’asile. Le taux de refus (de l’ordre de 90 %), ainsi que le taux très élevé de recours contre ces décisions de refus (plus de 80 %) placent la juridiction directement dans le sillage des fluctuations d’activité de l’OFPRA et, d’une façon plus générale, du nombre d’étrangers demandeurs d’asile. La CNDA ne dispose donc d’aucun pouvoir d’autorégulation de son activité juridictionnelle, celle-ci étant la conséquence presque mécanique d’une part du nombre de demandeurs d’asile qui se présentent en France (ce nombre est fluctuant, puisqu’il est fonction des évènements géopolitiques qui se produisent dans le monde), d’autre part du rythme de l’activité de l’OFPRA. La Cour a rejoint au 1er janvier 2009 l’espace commun au Conseil d’État, aux cours administratives d’appel et aux tribunaux administratifs, sa gestion étant reprise par le secrétariat général du Conseil d’État. Des changements organisationnels forts ont accompagné cette modification institutionnelle. Les enjeux actuels de la Cour sont doubles :
 
@@ -1701,7 +1653,6 @@ En 2012, 323 ETPT ont été affectés à cette action, dont 1 membre du Conseil 
 Les dépenses de fonctionnement sont désormais intégralement imputées sur l’action 6, ce qui explique la consommation quasi nulle en exécution.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 55 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1814,7 +1765,6 @@ P195 Régime de retraite des mines,
 de la SEITA et divers
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil d’État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p056-t157 pages=56 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1858,7 +1808,6 @@ Modalités de déversement
 A compter du 1er janvier 2012, l’apparition de la notion de « référentiel d’activités » et sa correspondance obligatoire avec une action unique ont conduit à regrouper au sein de l’action 6 la totalité de la consommation HT2 du programme. L’action 06-01 contient exclusivement les dépenses de frais de justice ; l’action 06-02 regroupe le reste des dépenses hors titre 2. Afin de respecter au mieux la logique qui était celle du PAP et à laquelle est comparée la CAC du RAP, il n’a pas été tenu compte des imputations directes sur les actions différentes de l’action 6 et qui constituent des erreurs d’imputation en gestion, dès lors que l’ensemble des dépenses a désormais vocation à être imputé sur l’action 6. Toutes les dépenses de frais de justice ont fait l’objet d’une ré-imputation directe par action selon la consommation du centre de coût (Conseil d’Etat, CAA, TA respectivement sur les actions 1, 2, 3 et 7). De même, la totalité des consommations du centre de coût CNDA ont été fait l’objet d’une ré-imputation directe sur l’action 7.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2012 Conseil d’État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 57 -->
 
 Par ailleurs, les dépenses propres aux centres de coûts des CAA et TA (hors FJ) ont été réparties respectivement entre les actions 2, 3, 4 et 5 en proportion des ETPT affectés sur ces actions. Enfin, le reste des dépenses non affectées, qui correspondent aux dépenses ayant pour centre de coûts des services centraux du secrétariat général du Conseil d’Etat, a été ventilé entre toutes les actions à proportion de la répartition des ETPT de chaque action avant reventilation de l’action 6, soit :
 
@@ -1905,7 +1854,6 @@ Modalités de déversement
 La ventilation externe (crédits du P309) est réalisée entre les actions 1, 2, 3 et 7 à proportion des travaux réellement réalisés dans chaque niveau de juridiction au titre du P309. En l’espèce en 2012, 100 % des travaux ont été réalisés sur les implantations des tribunaux administratifs (action 3).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil d’État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLR 2012 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1947,7 +1895,6 @@ Les coûts directs du programme comprennent les charges de personnel et de fonct
 - les charges à rattacher à l’exercice 2012 (1,2 M€), soit un solde négatif de 0,6 M€ après déduction des charges à rattacher à l’exercice 2011. La ventilation de l’action n°06 « Soutien » a été réalisée selon les mêmes règles que celles appliquées aux dépenses.
 
 <!-- p. 59 -->
-<!-- entete-page: PROGRAMME 126 -->
 
 # Conseil économique, social et environnemental
 
@@ -1965,7 +1912,6 @@ Les coûts directs du programme comprennent les charges de personnel et de fonct
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2002,7 +1948,6 @@ L’intérêt pour le CESE s’est notamment manifesté par la visite officielle
 Parmi les travaux inscrits à son programme de travail pour 2013, on peut citer des projets d’avis relatifs à l’énergie et à la transition écologique,  au logement autonome des jeunes, à la prévention du suicide ainsi qu’à celle des risques psychosociaux, à la place des organisations non gouvernementales françaises face aux défis du développement, à la gestion de l’eau en agriculture, à la gouvernance de l’entreprise, à la réduction des inégalités territoriales, à la responsabilité sociale des entreprises, à la gestion durable des océans, aux inégalités environnementales et sociales, à l’éducation artistique tout au long de la vie.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 126 Conseil économique, social et environnemental 61 -->
 
 En outre, à la suite de la première pétition citoyenne aboutie, le CESE a décidé de se pencher sur les évolutions contemporaines de la famille et leurs conséquences en matière de politiques publiques.
 
@@ -2045,7 +1990,6 @@ Grâce à ces recettes ajoutées aux économies réalisées sur le titre 2, avec
 ### INDICATEUR 2.5 Echanges d’expériences avec les institutions étrangères
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2103,7 +2047,6 @@ Source des données : CESE
 Mode de calcul : Le premier sous-indicateur reprend le nombre d’auditions de membres du CESE en application de l’article 69 de la constitution, le nombre d’auditions d’un membre du CESE en commission et le nombre d’auditions des membres du CESE par un rapporteur de l’Assemblée Nationale ou du Sénat. Ces indicateurs sont délicats à renseigner dans la mesure où ils dépendent, pour le premier sous-indicateur du pouvoir de décision du Parlement, pour le second de la nature des travaux du CESE et pour le troisième de l’utilisation par les assemblées du droit de saisine.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 126 Conseil économique, social et environnemental 63 -->
 
 ### INDICATEUR 1.4 : Relations avec la société civile
 
@@ -2162,7 +2105,6 @@ Le développement de la valorisation des locaux et des travaux du Conseil a perm
 Enfin, la rénovation du site Internet et le développement de la valorisation du palais d’Iéna et des travaux du Conseil ont permis une très forte augmentation du nombre de visites sur le site (indicateur 1.5).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 2 : Assurer le bon fonctionnement de l’institution
 
@@ -2217,7 +2159,6 @@ Source des données : CESE
 Mode de calcul : les dépenses de fonctionnement stricto sensu correspondent aux crédits du titre 3.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 126 Conseil économique, social et environnemental 65 -->
 
 ### INDICATEUR 2.4 : Gestion environnementale de l’institution
 
@@ -2254,7 +2195,6 @@ Source des données : CESE
 S’agissant de l’assiduité aux réunions (indicateur 2.2), les conseillers ont une activité professionnelle à l’extérieur du Conseil et habitent pour 50 % hors de la région parisienne. S’agissant du fonctionnement (indicateur 2.3), de nombreux évènements organisés quotidiennement au CESE permettent de générer des financements complémentaires importants et de valoriser l’action du Conseil dans les domaines économiques, sociaux et environnementaux. S’agissant de la gestion environnementale de l’institution (indicateur 2.4), un effort particulier a été effectué sur le choix des modes de transport des conseillers.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2293,7 +2233,6 @@ S’agissant de l’assiduité aux réunions (indicateur 2.2), les conseillers o
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 126 Conseil économique, social et environnemental 67 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2326,7 +2265,6 @@ S’agissant de l’assiduité aux réunions (indicateur 2.2), les conseillers o
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p068-t236 pages=68 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2364,7 +2302,6 @@ Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ven
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 126 Conseil économique, social et environnemental 69 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2389,7 +2326,6 @@ Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ven
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2431,7 +2367,6 @@ Le CESE peut être également saisi par le Parlement de toute question à caract
 Le CESE peut être également saisi par voie de pétition citoyenne ; cette nouvelle possibilité d’expertise doit conduire l’assemblée à promouvoir le dialogue avec nos concitoyens et nécessite un effort d’information à leur endroit.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 71 -->
 
 Enfin, dans le cadre de sa fonction consultative, le CESE est désormais appelé à contribuer à l’évaluation des politiques publiques. Cette implication a justifié la création de la délégation à la prospective et à l’évaluation des politiques publiques.
 
@@ -2471,7 +2406,6 @@ Suite à des erreurs d’imputation, la consommation des crédits par catégorie
 - Rémunérations d’activité : 22 922 063 € - Cotisations et contributions sociales : 9 492 029 € - Prestations sociales et allocations diverses : 112 136 €.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p072-t137 pages=72 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -2525,7 +2459,6 @@ Suite à des erreurs d’imputation, la consommation des crédits par catégorie
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 73 -->
 
 <!-- tableau id=p073-t137 pages=73 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2574,7 +2507,6 @@ Suite à des erreurs d’imputation, la consommation des crédits par catégorie
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2691,7 +2623,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^6]: 6 462 375 6 462 375 0
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2746,7 +2677,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p076-t147 pages=76 -->
 - **Titre** : ACTION n° 03 : Communication et international
@@ -2766,7 +2696,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PROGRAMME 164 -->
 
 # Cour des comptes et autres juridictions financières
 
@@ -2785,7 +2714,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2800,7 +2728,6 @@ Le programme “Cour des comptes et autres juridictions financières” s’insc
 - améliorer la gestion publique, - affirmer l’identité professionnelle des juridictions financières et garantir la qualité de leurs travaux, - rendre l’institution plus transparente et plus compréhensible pour les contrôlés et le public, - mieux intégrer l’action européenne et internationale. A partir de l’identification de ces finalités, quatre objectifs ont été définis, assortis d’indicateurs. Les trois premiers objectifs correspondent aux principales missions de la Cour, le contrôle de la régularité et de la fiabilité des comptes publics, l’amélioration de la performance de la gestion publique, et son rôle à l’égard du Parlement, des citoyens et d’organismes internationaux. Le quatrième objectif concerne l’efficacité de sa gestion interne à travers la maîtrise des fonctions de soutien. De fait, hormis pour le dernier objectif, la définition d’indicateurs pertinents s’avère complexe. Les termes du débat sont récurrents : comment mesurer l’amélioration de la gestion publique, la qualité d’un rapport ou la part qu’ont pu prendre les travaux des juridictions financières dans cette amélioration ? Les indicateurs de délais, pertinents pour d’autres activités, ne sont pas toujours synonymes de qualité dans l’élaboration, nécessairement complexe, d’un rapport, et dépendent aussi souvent de la réponse des administrations investiguées. La réflexion sur ces sujets a conduit à des modifications progressives des outils de suivi et des indicateurs existants, puis à une refonte de ces derniers à compter de 2013, pour répondre tant à l’accroissement du champ des missions des juridictions financières, qu’à l’évolution de leur environnement et aux attentes des citoyens. Pour le PAP 2012, il a été décidé de privilégier, dans l’attente de la refonte du dispositif de performance, intervenue en cours d’année dans le cadre de la mise en œuvre de la réforme des juridictions financières, et effective dans le PAP 2013, la stabilité des objectifs et des indicateurs existants. Certaines valeurs prévisionnelles ont pu être revues en 2012 pour tenir compte des tendances observées depuis la préparation du projet annuel de performances en 2011. Il s’agit en particulier de l’indicateur 2-1 “proportion des entités contrôlées dans l’année par rapport à l’ensemble du champ de contrôle des juridictions financières” - sous indicateur chambres régionales et territoriales des comptes, de l’indicateur 2-3 “contribution des juridictions financières au débat public” et de l’indicateur 3-1 “activité consacrée aux missions de conseil et d’expertise (hors "58-2")” – sous indicateur chambres régionales et territoriales des comptes. L’année 2012 a été marquée par la mise en œuvre des nouvelles dispositions relatives à l’organisation et aux travaux des juridictions financières, issues en particulier de la loi n° 2011-1862 du 13 décembre 2011 relative à la répartition des contentieux et à l’allègement de certaines procédures juridictionnelles et du décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des chambres régionales des comptes. Dans cette période, l’accent a été porté sur la poursuite de l’exercice des missions de la Cour et des chambres régionales et territoriales des comptes, au premier rang desquelles il convient de relever la certification des comptes de l’État et du régime général de sécurité sociale 2011, ainsi que le développement des travaux d’assistance au Parlement dans le cadre des fonctions de l’évaluation des politiques publiques.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 164 Cour des comptes et autres juridictions financières 79 -->
 
 Dans ce contexte, le bilan qui ressort des données 2012 est le suivant. La certification des comptes de l’État et du régime général de sécurité sociale contribue à l’amélioration notable de la comptabilité de l’État et de celle des organismes de sécurité sociale. L’année 2012 a confirmé la montée en puissance du dispositif de contrôle qualité applicable aux travaux de certification. L’activité juridictionnelle des CRC se situe dans la fourchette des objectifs assignés et connaît une évolution importante pour la Cour des comptes.
 
@@ -2829,7 +2756,6 @@ Ces missions occupent une place importante pour l’ensemble des juridictions fi
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2865,7 +2791,6 @@ Le nombre de comptes de l’État contrôlés en 2012 a augmenté, avec 255 ordo
 La réalisation atteinte par les chambres régionales et territoriales des comptes, soit 17 %, se situe dans la fourchette fixée et est comparable au résultat constaté en 2011. Elle traduit la programmation effectuée par les juridictions financières tendant à contrôler périodiquement les grands comptes relevant de leur ressort ainsi que des organismes relevant d’un contrôle sélectif reposant notamment sur les enjeux et les risques détectés
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 81 -->
 
 ### OBJECTIF n° 2 : Contribuer à la performance de la gestion publique
 
@@ -2923,7 +2848,6 @@ Source des données : Cour des comptes
 Cour des comptes et chambres régionales des comptes : nombre de retombées et nombre de retombées presse par rapport public dans le mois suivant la publication de chaque rapport.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2944,7 +2868,6 @@ En 2012, le taux des suites constatées est de 71,1 %. Il reste du même ordre d
 Cet indicateur est en forte augmentation par rapport aux prévisions (+20 % par rapport à 2011 et +77 % par rapport aux prévisions initiales 2012), du fait de l’impact médiatique de certaines publications (notamment le rapport relatif à la filière électronucléaire), et de rapports qui n’étaient pas prévus initialement (tel que l’audit des finances publiques).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 83 -->
 
 ### OBJECTIF n° 3 : S’assurer que l’information des responsables nationaux et locaux ainsi que des citoyens sur la gestion et le fonctionnement des organismes publics est de qualité
 
@@ -2993,7 +2916,6 @@ L’indicateur mesure la proportion des travaux réalisés par la Cour à la dem
 L’indicateur est la proportion des expertises réalisées et des avis émis dans les délais.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3008,7 +2930,6 @@ Pour la Cour Le taux de 10,1 % a été, en 2012, conforme à la prévision et à
 Pour la Cour En 2012, la Cour a remis l’intégralité de ses travaux réalisés en réponse à des demandes des assemblées parlementaires dans les délais impartis. Cette progression s’explique à la fois par la grande attention portée au respect de ces délais, et par le travail conjoint, conduit avec les assemblées, afin de parvenir à un meilleur étalement, au cours de l’année, des dates de remise des rapports demandés par le Parlement. Pour les chambres régionales et territoriales Le résultat pour les chambres régionales et territoriales des comptes est de 95 %, en progression par rapport à 2011 où il atteignait 94,1 %, et conforme à l’objectif fixé.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 85 -->
 
 ### OBJECTIF n° 4 : Améliorer l’efficience des fonctions de soutien dans les juridictions financières
 
@@ -3035,7 +2956,6 @@ La valeur cible s’entend sur la base de la consommation prévisionnelle de l�
 Le poids de la masse salariale de la fonction soutien s’élève pour 2012 à 14,1 % pour une prévision de 14 %. Cette augmentation du ratio par rapport à 2011 s’explique par une légère contraction de la masse salariale dédiée aux personnels de contrôle, dans la mesure où des recrutements prévus en 2012 ont été reportés au début de l’année 2013, dans l’attente de la stabilisation du processus de réorganisation des ressorts de sept chambres régionales. Ce résultat, en ligne avec la prévision, traduit la continuité des efforts de maîtrise engagés tout en garantissant les objectifs assignés aux fonctions de soutien, à savoir garantir une sécurité juridique sur tous les actes de gestion, qu’il s’agisse de la gestion des ressources humaines ou des actes relatifs à la dépense publique. Cette maîtrise résulte d’une stratégie globale de la Cour qui s’efforce de réduire ses coûts de fonctionnement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3082,7 +3002,6 @@ Le poids de la masse salariale de la fonction soutien s’élève pour 2012 à 1
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 164 Cour des comptes et autres juridictions financières 87 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3121,7 +3040,6 @@ Le poids de la masse salariale de la fonction soutien s’élève pour 2012 à 1
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3140,7 +3058,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 164 Cour des comptes et autres juridictions financières 89 -->
 
 <!-- tableau id=p089-t236 pages=89 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3178,7 +3095,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3227,7 +3143,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 164 Cour des comptes et autres juridictions financières 91 -->
 
 <!-- tableau id=p091-t230 pages=91 -->
 - **Titre** : OUVERTURE PAR VOIE D’ATTRIBUTION DE PRODUITS
@@ -3253,7 +3168,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3297,7 +3211,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 L’évolution entre les crédits inscrits au PLF 2012 et ceux ouverts en LFI 2012 (soit -0,71 M€) s’explique par deux amendements adoptés le 15 novembre 2011 (amendement II-4) et le 13 décembre 2011 (amendement II-62) par l’Assemblée Nationale.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 93 -->
 
 Ces amendements minorent d’1 M€ les crédits de personnel au titre de la contribution du programme 164 au plan de retour à l’équilibre des finances publiques et majore de 0,29 M€ les crédits hors titre 2 dans le cadre de la réserve parlementaire. Conformément à la demande initiale de la Cour, ces crédits de la réserve ont été mobilisés pour le financement de deux opérations :
 
@@ -3337,7 +3250,6 @@ Le montant des reports de crédits résulte de l’application des articles 15-I
 La majeure partie des fonds de concours et attributions de produits relève du décret n° 2001-823 du 5 septembre 2001 relatif à la rémunération de certains services rendus par la Cour des comptes.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Ainsi, peut donner lieu à rémunération pour services rendus la fourniture par la Cour des comptes :
 
@@ -3373,7 +3285,6 @@ Ainsi, peut donner lieu à rémunération pour services rendus la fourniture par
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 95 -->
 
 <!-- tableau id=p095-t149 pages=95 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -3399,7 +3310,6 @@ Le niveau de consommation 2012 des emplois (1 783 ETPT) est inférieur de 57 ETP
 77 ETPT n’a par conséquent pas pu être atteint. Cette évolution des effectifs de rapporteurs est liée aux mouvements de cabinets ministériels en année électorale. Elle n’a été que partiellement compensée par les réintégrations de droit, plus nombreuses en 2012, de magistrats de la Cour des comptes qui étaient jusqu’à l’été en fonction hors des juridictions financières (retour des magistrats des anciens cabinets ministériels à la suite de l’alternance gouvernementale et réintégration d’autres magistrats pour être mis à disposition dans les nouveaux cabinets ministériels). Ce facteur conjoncturel contribue pour une part importante à l’élévation de la consommation des emplois de magistrats de la Cour : ces derniers pèsent en effet pour 268 ETPT en 2012 contre 259 ETPT en 2011.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 S’agissant des autres catégories de personnels, l’écart entre la prévision et la réalisation de la consommation du plafond d’emplois s’explique en grande partie par les effets de la réforme des juridictions financières : les départs consécutifs à une fin de détachement, plus nombreux que les années précédentes, reflètent le choix d’agents des CRC regroupées de quitter les juridictions financières pour intégrer d’autres administrations alors que, dans le même temps, la baisse des accueils en détachement reflète l’allongement des délais de recrutement, dû au délai d’option de mutation et de possibilité de retour explicités supra. La répartition des emplois consommés (1 783 ETPT) par catégories de personnels est la suivante :
 
@@ -3418,7 +3328,6 @@ S’agissant des autres catégories de personnels, l’écart entre la prévisio
 Au global, 214 sorties ont été enregistrées pour 152 initialement prévues. En catégorie A+, alors que 79 départs avaient été prévus (dont 19 à la retraite, 33 autres départs définitifs et 27 départs temporaires), 112 départs ont été effectivement constatés dont, pour ce qui concerne les flux les plus importants, 24 départs à la retraite, 46 fins de détachement, 22 départs en détachement et 4 fins de contrat. En catégorie A, le nombre de sorties effectivement réalisées s’élève à 36 (dont notamment 9 départs à la retraite, 22 fins de détachement et 4 fins de contrat) au regard d’une prévision de 29 (dont 10 départs à la retraite). Les sorties en catégorie B s’établissent à 36 (dont notamment 12 départs à la retraite, 17 fins de détachement et 2 fins de contrat) pour une prévision initiale nettement inférieure qui s’élève à 21 (dont 7 départs à la retraite). Enfin, la catégorie C a enregistré 31 départs (dont notamment 6 à la retraite et 20 fins de détachement). Le PAP 2012 prévoyait 23 départs dont 10 à la retraite.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 97 -->
 
 ### ENTREES REALISEES EN 2012
 
@@ -3465,7 +3374,6 @@ Le nombre total des entrées effectives se monte à 177 pour 169 initialement pr
 Les effectifs de la Cour des comptes sont positionnés sur la ligne « Administration centrale » et les effectifs des chambres régionales et territoriales des comptes (CRTC) sont positionnés sur la ligne « Services régionaux ».
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p098-t135 pages=98 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -3494,7 +3402,6 @@ Les effectifs de la Cour des comptes sont positionnés sur la ligne « Administr
 (1) Hors dépenses de la catégorie 23 et hors indemnités d’accompagnement des restructurations (2) Hors dépenses de la catégorie 23, hors indemnités d’accompagnement des restructurations et hors charges et contributions employeur
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 99 -->
 
 Hors dépenses de la catégorie 23 et hors indemnités d’accompagnement des restructurations, le coût chargé des rémunérations en 2012 est de 172,71 M€ et le coût non chargé s’élève à 114,96 M€. L’action 1 « contrôle externe et indépendant des comptes publics » représente 26,2 % des emplois et 26,6 % de la masse salariale. L’action 2 « contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique » concentre la majorité des emplois (plus de 46 %) et de la masse salariale (plus de 53 %). L'action 3 « conseil et expertise » représente 5,2 % des emplois et 6 % de la masse salariale. Enfin, l’action 4 « soutien aux activités des juridictions financières » correspond à moins de 22 % des emplois et 14 % de la masse salariale.
 
@@ -3514,7 +3421,6 @@ Hors dépenses de la catégorie 23 et hors indemnités d’accompagnement des re
 La rubrique « administrant et gérant » intègre les agents chargés de la paie et des pensions de retraite. L’indicateur ne prend pas en compte les magistrats (28% -hors plafond d’emplois) exerçant des fonctions ou en position administrative hors juridictions financières, mais qui nécessitent cependant des actes de gestion de la part de la Cour.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois intégralement
 
@@ -3577,7 +3483,6 @@ La rubrique « Autres » correspond au solde entre d’une part, le coût des me
 (*) y compris charges sociales hors CAS Pensions. Les coûts d’entrée et de sortie peuvent connaître des évolutions significatives au regard notamment du nombre d’emplois restreint du programme, du mode de recrutement (par la voie du détachement notamment) et du fait qu’environ le tiers des effectifs de magistrats de la Cour des comptes et des chambres régionales et territoriales des comptes exercent leur activité hors juridictions financières.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 101 -->
 
 ### MESURES GÉNÉRALES
 
@@ -3615,7 +3520,6 @@ Le GVT positif de l’ensemble des personnels des juridictions financières s’
 Le montant de la dépense réalisée au titre de la contribution employeur au compte d’affectation spéciale « pensions » est de 43,17 M€, dont 42,79 M€ pour les personnels civils (taux de 68,92 %) et 0,38 M€ pour les personnels militaires (taux de 121,22 %). Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) s’élève à 3,58 M€ (taux de 5,4 %). Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 0,34 M€.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p102-t150 pages=102 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -3650,7 +3554,6 @@ En 2012, les crédits consacrés aux prestations sociales et allocations diverse
 En 2012, les dépenses (0,66 M€) relatives aux prestations de restauration sont conformes à la prévision. Concernant le logement, la tarification appliquée dans le cadre de la nouvelle convention relative à l’accès au logement, conclue avec le ministère des finances, a conduit en 2012 à une augmentation de la dépense (0,05 M€) par rapport à la prévision initiale. S’agissant des dépenses relatives aux mutuelles et associations, la Cour des comptes a approfondi son partenariat avec plusieurs associations en faveur des travailleurs handicapés, notamment pour renforcer sa stratégie d’accompagnement des personnels handicapés. Par ailleurs, sont imputées sur ce poste des dépenses permettant de faciliter les transports domicile-travail de certains agents atteints d’un handicap. Les dépenses de prévention et de secours (0,03 M€) intègrent deux éléments : les aides exceptionnelles et non reconductibles en faveur d’agents en difficulté, à la demande des acteurs du dispositif d’aide et de soutien (assistants sociaux notamment) ainsi que la refacturation des prestations de médecine statutaire et de prévention, conformément à une convention conclue avec le ministère des finances. Enfin, le coût (0,02 M€) des manifestations à caractère culturel ou social est inférieur à la prévision.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 103 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -3680,7 +3583,6 @@ Sur l’occupation : Le coût de l’entretien courant (ligne 8) correspond aux 
 Sur l’entretien lourd : Le coût de l’entretien lourd (ligne 10) correspond aux consommations des AE et des CP sur le titre 5 des programmes 164 et 309 « Entretien des bâtiments de l’État ». Sur le programme 164, la consommation de la Cour des comptes résulte essentiellement de l’achèvement des paiements sur la modernisation des étages du bâtiment Saint-Honoré. S’agissant des chambres régionales et territoriales des comptes, la consommation s’est principalement concentrée autour des opérations réalisées par les chambres d’Aquitaine, Poitou-Charentes (rénovation de la toiture) et de Provence-Alpes-Côte d’Azur (remplacement des compresseurs). Enfin, sur le programme 309, les principales opérations ont porté sur la réalisation des travaux de rénovation des façades et du remplacement des pierres sur le palais Cambon ainsi que sur l’achèvement de l’opération de remplacement des menuiseries extérieures sur l’immeuble Saint-Honoré. En dernier lieu, le coût des travaux structurants (ligne 12) correspond aux consommations des AE et CP sur le titre 5 du programme 164. Ces consommations sont directement liées à l’exécution des marchés de travaux pour la restructuration du bâtiment qui accueillera la chambre territoriale de Nouvelle-Calédonie au cours du premier semestre 2013.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p104-t164 pages=104 -->
 - **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
@@ -3712,7 +3614,6 @@ Immobilier Fonctionnement courant
 Informatique et télécommunications Ressources humaines
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 105 -->
 
 <!-- tableau id=p105-t170 pages=105 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3748,14 +3649,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant total des engagements non couverts par des paiements au 31/12/2012 est estimé à 13,88 M€, dont 5,4 M€ à payer sur l’exercice 2013 (dont 1,41 M€ de charges à payer) et 8,48 M€ à payer sur les exercices postérieurs à 2013. 65 % du montant du reste à payer sur l’exercice 2013 correspondent à des prestations de nature immobilière (baux et travaux) parmi lesquelles des travaux liés à la réforme des juridictions financières (regroupement de sept CRC), le relogement de la CTC de Nouvelle-Calédonie, une partie de la prise à bail intervenue en 2012 pour les nouveaux locaux de la CRC de Guadeloupe-Guyane-Martinique ainsi qu’une prise à bail en 2011 de la CRC Auvergne, Rhône Alpes n’incluant pas de clause de résiliation unilatérale. Le reliquat recouvre diverses autres dépenses dont notamment des dépenses informatiques.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 107 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3798,7 +3697,6 @@ Les dépenses de fonctionnement exécutées sur cette action (soit 0,79 M€) co
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### EFFECTIFS
 
@@ -3851,7 +3749,6 @@ L’activité de conseil et d’expertise concerne 93 ETPT dont :
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 109 -->
 
 Sur cette action, des dépenses de fonctionnement (soit 0,5 M€) sont exécutées sur les recettes perçues au titre de fonds de concours et d’attributions de produits dans le cadre :
 
@@ -3891,7 +3788,6 @@ Le soutien aux activités des juridictions financières concerne 392 ETPT dont :
 Toutes les dépenses de fonctionnement du programme 164 sont exécutées sur cette action, à l’exception de celles liées aux marchés de certification des comptes de l’Etat et de la sécurité sociale qui sont imputées sur l’action n° 1 et celles liées aux commissariats aux comptes ainsi qu’aux conventions de jumelage avec des institutions de contrôle d’Etats étrangers qui sont imputées sur l’action n° 3. Le montant de la dépense dédiée au fonctionnement des juridictions financières s’élève à 26,79 M€. Il n’intègre pas les dépenses exécutées sur le programme 309 « Entretien des bâtiments de l’Etat » au titre de la politique globale d’entretien du parc immobilier de l’Etat.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p110-t143 pages=110 -->
 - **Titre** : La dépense se répartit comme suit (en M€) :
@@ -3929,7 +3825,6 @@ L’ensemble des dépenses d’investissement indivises de la Cour des comptes e
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 111 -->
 
 Le montant des dépenses sur le titre 5 s’élève à 1,51 M€ Il s’agit pour l’essentiel de travaux immobiliers et, dans une moindre mesure, d’équipements informatiques. Au titre des travaux immobiliers, les principaux investissements ont porté sur la poursuite et l’achèvement d’opérations débutées les années antérieures telles que la rénovation du siège de la chambre territoriale des comptes de Nouvelle-Calédonie pour un coût de 0,63 M€, ainsi que la modernisation du bâtiment de la Cour des comptes situé rue Saint-Honoré à Paris pour 0,15 M€. Par ailleurs la rénovation de la toiture du siège de la CRC d’Aquitaine a couté 0,1 M€. Dans le domaine informatique, les investissements réalisés sur l’exercice 2012 correspondent principalement à l’achat de plates-formes logicielles, dans le cadre de la modernisation des outils dématérialisés de contrôle (0,17 M€) et l’acquisition d’un système de sauvegarde pour 0,05 M€. Les investissements qui ont été rattachés en 2012 au « fonctionnement courant » sont liés pour 0,27 M€ à l’achat de rayonnages mobiles et pour 0,02 M€ à l’achat d’un véhicule.
 
@@ -3944,7 +3839,6 @@ Le montant des dépenses sur le titre 5 s’élève à 1,51 M€ Il s’agit pou
 L’unique dépense d’intervention du programme 164, d’un montant de 0,04 M€, correspond aux cotisations d’adhésion versées aux organisations internationales d’institutions supérieures de contrôle.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Cour des comptes et autres juridictions financières Programme n° 164 ANALYSE DES COÛTS PLR 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3987,7 +3881,6 @@ P309 Entretien des bâtiments de l’Etat
 04- Soutien aux activités des juridictions financières
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières ANALYSE DES COÛTS Programme n° 164 113 -->
 
 <!-- tableau id=p113-t180 pages=113 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -4033,7 +3926,6 @@ Les règles de déversement de l’action n° 4 « soutien aux activités des ju
 - Action n°4 : 392 ETPT.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Cour des comptes et autres juridictions financières Programme n° 164 ANALYSE DES COÛTS PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4074,7 +3966,6 @@ Par rapport à l’exécution 2011, la progression des dépenses exécutées en 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2012 Cour des comptes et autres juridictions financières ANALYSE DES COÛTS Programme n° 164 115 -->
 
 Modalités de déversement
 

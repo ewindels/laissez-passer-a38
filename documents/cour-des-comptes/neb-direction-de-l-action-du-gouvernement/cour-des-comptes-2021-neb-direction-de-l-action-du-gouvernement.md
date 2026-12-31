@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Direction de l’action du Gouvernement
 
@@ -43,7 +42,6 @@ errata: []
 ###### Graphique n° 1 : Mission Direction de l’action du Gouvernement - exécution 2021 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 3 -->
 
 # Synthèse
 
@@ -62,7 +60,6 @@ Enfin, le CIVEN (comité d’indemnisation des victimes des essais nucléaires) 
 L’exercice 2021 se caractérise par une sous-consommation importante des crédits, particulièrement sur les programmes 129 (écart de 102,8 M€ en AE et 107,8 M€ en CP) et 359 (87 M€ en AE et 34,6 M€ en CP).
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Sur le programme 129, cet écart s’explique principalement par des retards dans les opérations d’investissement et des sous-consommations durant l’exercice 2021, la plus importante d’entre elles étant l’absence de consommation de 56,3 M€ en AE et 74,6 M€ en CP par la MILDECA.
 
@@ -79,7 +76,6 @@ Deux opérateurs ont été supprimés en 2020 : le Centre interministériel de f
 Le dispositif de performance de la mission est bien adapté aux activités de la mission et reflètent de bons résultats.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 5 -->
 
 ## Sommaire
 
@@ -122,7 +118,6 @@ Le dispositif de performance de la mission est bien adapté aux activités de la
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB — p. 53
@@ -131,7 +126,6 @@ Le dispositif de performance de la mission est bien adapté aux activités de la
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 7 -->
 
 # Introduction
 
@@ -148,7 +142,6 @@ Ces trois programmes sont :
 La mission a connu en 2020 un recentrage de son périmètre puisque le programme 333 Moyens mutualisés des administrations déconcentrées2 1 Il s’agit du Défenseur des droits (DDD), autorité administrative dont l’indépendance est garantie par la Constitution, de la Commission nationale de l’informatique et des libertés (CNIL), du Contrôleur général des lieux de privation de liberté (CGLPL), de la Commission d’accès aux documents administratifs (CADA), de la Commission nationale de contrôle des techniques de renseignement (CNCTR), de la Commission du secret de la défense nationale (CSDN), de la Haute autorité pour la transparence de la vie publique (HATVP) et de l’Autorité de régulation de la distribution de la presse (ARDP). La loi n° 2019-1063 du 18 octobre 2019 relative à la modernisation de la distribution de la presse ayant prévu la fusion de l’ARCEP et de l’ARDP, cette dernière a vu en 2020 ses crédits intégralement transférés au programme 334 Développement des entreprises et régulations de la mission Économie. 2 Il regroupait principalement les emplois de direction des SGAR et des DDI, les crédits de fonctionnement courant des DDI et des directions régionales, ainsi que les crédits a été supprimé, les emplois et les crédits correspondants ayant été regroupés avec ceux du programme 307 Administration territoriale3, au sein du nouveau programme 354 Administration territoriale de l’État de la mission Administration générale et territoriale de l’État.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Les comparaisons de 2020 avec 2019 seront effectuées sur la base du périmètre de la mission en 2020, donc sans tenir compte du programme 333 Moyens mutualisés des administrations déconcentrées.
 
@@ -171,7 +164,6 @@ En 2021, le programme 129 Coordination du travail gouvernemental fait notamment 
 immobiliers de la majeure partie des services de l’État dans les territoires. En 2019, sa gestion était déjà déléguée au ministère de l’intérieur, qui a ainsi pu préparer le PLF 2020 sur ces nouvelles bases. 3 Crédits et emplois du réseau des préfectures et sous-préfectures. 4 L’objectif de transformation des services publics a été rajouté par rapport à la formulation de 2020. 5 Nouvelles missions et développement du réseau de délégués territoriaux du DDD, reprise par la HATVP des compétences de la commission de déontologie.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 9 -->
 
 supprimé, sont reprises par l’Office anti-stupéfiant (OFAST), qui relève du ministère de l'intérieur. L'Institut national des hautes études de la Sécurité et de la Justice (INHESJ) a été supprimé au 31 décembre 2020. L'essentiel de ses missions est repris par le nouvel Institut des hautes études du ministère de l'intérieur, créé par arrêté du 3 septembre 2020.
 
@@ -182,7 +174,6 @@ Outre les nombreux transferts de crédits intervenus6, l’année 2021 a été m
 [^6]: 6 Comme chaque année.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Chapitre I
 
@@ -203,7 +194,6 @@ En 2021, le programme 308 Protection des droits et libertés n’a pas connu de 
 - L'Institut national des hautes études de la Sécurité et de la Justice (INHESJ) a été supprimé au 31 décembre 2020 ; l'essentiel de ses missions est repris par le nouvel Institut des hautes études du ministère de l'intérieur, créé par arrêté du 3 septembre 2020.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 11 -->
 
 <!-- tableau id=p011-t186 pages=11 -->
 - **Titre** : Tableau n° 1 : De la LFI 2020 à la LFI 2021 (CP en M€)
@@ -245,7 +235,6 @@ En 2021, le programme 308 Protection des droits et libertés n’a pas connu de 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### B - Programme 129 Coordination du travail gouvernemental
 
@@ -260,7 +249,6 @@ Des mesures d’économies viennent en déduction de ces mesures nouvelles, et s
 Les besoins intervenus en cours de gestion qui ne pouvaient être prévus en programmation émanent essentiellement de la commission d’indemnisation des victimes des essais nucléaires (CIVEN), en raison de l’augmentation du nombre de reconnaissances de la qualité de victime des essais nucléaires français et des indemnisations décidées directement par les juridictions administratives. À ce titre, le CIVEN a dû recourir à une dotation complémentaire de plus de 5 M€ en AE et en CP par rapport à sa dotation LFI pendant l’exercice 2021. De même, le SGDSN a dû financer la création, non anticipée en loi de finances initiale, du service à compétence nationale VIGINUM par le décret n° 2021-922 du 13 juillet 2021 (3,7 M€ en AE et 1,33 M€ en CP).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 13 -->
 
 Afin d’assurer la soutenabilité du programme 129 jusqu’à la fin de gestion, il a été procédé au dégel partiel de la réserve de précaution en CP en fin d’exercice (3,6 M€). Il a également été fait usage de la fongibilité asymétrique (pour 3,5 M€).
 
@@ -285,7 +273,6 @@ Un amendement est venu diminuer de 634 298 € le montant initial du PLF 359.
 La LFR de juillet 2021 a annulé 737 650 euros du programme en AE = CP.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### E - Visa et avis sur la programmation
 
@@ -298,7 +285,6 @@ La CBCM estimait toutefois que « d’après les premières estimations, ces dé
 Le 25 février 2021, la CBCM a émis un avis favorable à la programmation des crédits du programme 308 Protection des droits et libertés.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 15 -->
 
 ## II - La gestion des crédits et sa régularité
 
@@ -317,7 +303,6 @@ Les crédits de titre 2 votés en loi de finances initiale 2021 s’élèvent à
 - la réserve de précaution, un gel de crédits au titre de cette réserve de 1,18 M€ dont 0,2 M€ de CAS « Pensions » et un dégel pour le même montant ;
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - les reports de fonds de concours (0,2 M€ au bénéfice du SGMER ; 1,1 M€ au bénéfice de la DINUM et 0,8 M au bénéfice du SGPI) ;
 
@@ -340,7 +325,6 @@ Les crédits hors titre 2 ouverts en LFI 2021 s’élèvent à 484,3 M€ en AE 
 - le rattachement de crédits par voie de fonds de concours, pour un montant total de 59,4 M€ en AE et CP, dont 52,7 M€, pour la MILDEC ;
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 17 -->
 
 - le rattachement de crédits par voie d’attribution de produits pour un montant total de 0,1 M€ en AE et CP ;
 
@@ -363,7 +347,6 @@ Les crédits hors titre 2 ouverts en LFI 2021 s’élèvent à 484,3 M€ en AE 
 [^10]: 10 Mise en application par le décret n° 2021-1008 du 30 juillet 2021 portant répartition des crédits ouverts et annulés par la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021. 11 Décret n° 2021-1498 du 17 novembre 2021 portant transfert de crédits. 12 Décret n° 2021-831 du 28 juin 2021 portant transfert de crédits.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - après dégel de la réserve de précaution, la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 a procédé à l’annulation de 19,9 M€ en AE et 10,2 M€ en CP ;
 
@@ -386,7 +369,6 @@ Hors titre 2, les crédits disponibles sur le programme 129 au 31 décembre 2021
 - 21,4 M€ en AE et 22,6 M€ en CP de crédits non-consommés correspondant à des décalages d’activité et des couvertures de restes à payer.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 19 -->
 
 #### C - Programme 308 Protection des droits et libertés
 
@@ -417,7 +399,6 @@ Ces crédits ont été diminués par décret du 28 juin 2021 portant transfert d
 Au 31 décembre 2021, les crédits hors titre 2 disponibles sur le programme 308 s’élevaient donc à 54,1 M€ en AE et 53,2 M€ en CP. La consommation constatée pour ces crédits s’élève à 53,8 M€ en AE et 52,6 M€ en CP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### 3 - Programme 359 Présidence française du Conseil de l’Union européenne
 
@@ -436,14 +417,12 @@ Le responsable du programme a décidé de créer une réserve pour aléas de 10%
 À propos de la gestion 2020, la CBCM observait dans son avis du 8 mars 2021 « que malgré des prévisions maximalistes en fin de gestion, notamment un besoin complémentaire exprimé en CP, les crédits disponibles 2020 étaient suffisants pour assurer le principe d’auto-assurance au niveau du programme ( …). Ce défaut de programmation est récurrent sur le programme 129, qui est en sous exécution chronique par rapport aux prévisions d’exécution. »
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 21 -->
 
 Le programme 129 fait l’objet de nombreux mouvements entrants et sortants. Parmi ces modifications, des transferts importants sortants du SGDSN au profit d’autres missions sont réalisés chaque année. Si cette procédure vise à traduire le rôle de financeur de projets liés à la sécurité de l’État joué par le SGDSN dans le cadre de sa mission de coordination de ces projets, la gestion de ces crédits échappe au RPROG du programme 129. Elle revient, comme cela avait été relevé lors de l’exercice précédent, à majorer les crédits du SGDSN. De plus, malgré le caractère « relativement constant », relevé par la direction du budget, « du montant transféré », le RPROG peut éprouver des difficultés pour les estimer en LFI et pour apprécier leur exécution en cours d’année..
 
 La direction du budget considère cependant qu’une « perte de maîtrise » de ces crédits « affaiblirait, de façon certaine, la capacité de coordination du SGDSN et, in fine, du Premier ministre ». Elle estime par ailleurs, à juste titre, que le RPROG n’a pas à connaître des projets dont le SGDN est partie prenante, qui sont financés par les transferts du SGDN vers la DGSE et la DGSI.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ## III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -458,7 +437,6 @@ Source : Cour des comptes.
 En 2021, la mission intègre le nouveau programme 359 Présidence française du Conseil de l’Union européenne pour 2022, dont les dépenses s’élèvent à 9,7 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 23 -->
 
 Si l’on neutralise les effets de périmètre dus à la suppression du programme 333, l’évolution des dépenses en AE et en CP augmente légèrement en 2020.
 
@@ -467,14 +445,12 @@ Si l’on neutralise les effets de périmètre dus à la suppression du programm
 Source : Cour des comptes
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : LFI et exécution 2017-2021 (CP, Md€)
 
 Source : Cour des comptes.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 25 -->
 
 ###### Graphique n° 6 : Dépenses 2017-2021 de la mission par titre (CP, en M€)
 
@@ -483,7 +459,6 @@ Source : Cour des comptes.
 L’augmentation des dépenses de la mission constatée en 2021 en CP trouve son origine dans celle des dépenses de fonctionnement et de personnel. L’augmentation en AE provient essentiellement de la dotation en LFI du programme 359 (+ 126 M€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### B - Emplois et dépenses de personnel
 
@@ -519,7 +494,6 @@ La diminution du plafond de 156 ETPT entre les LFI 2020 et 2021 résulte des él
 - le solde des transferts entrants et sortants : -207 ETPT ;
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 27 -->
 
 - une mesure technique de -24 ETPT prise en application de l’article 11 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 202213.
 
@@ -542,14 +516,12 @@ En gestion 2021, un transfert entrant de 2 ETPT est intervenu au bénéfice de l
 [^13]: 13 Selon cet article « à compter de l'exercice 2019, le plafond des autorisations d'emplois prévu en loi de finances initiale, spécialisé par ministère, conformément à l'article 7 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, ne peut excéder de plus de 1 % la consommation d'emplois constatée dans la dernière loi de règlement, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Par ailleurs, des recrutements supplémentaires ont été autorisés en cours d’année par la lettre plafond du 29 juillet 2021, sans modification du plafond : +15 ETP pour la création de la plate-forme anti-discrimination du Défenseur des droits et +3 ETP pour le Contrôleur général des lieux de privation de liberté, au titre de postes vacants non pourvus fin 2020.
 
 La consommation du plafond d’emplois constatée en 2021 est de 606 ETPT, pour un plafond de 623 ETPT (après transferts), soit une sous-consommation de 17 ETPT (y compris transferts).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 29 -->
 
 <!-- tableau id=p029-t186 pages=29 -->
 - **Titre** : Tableau n° 4 :  Schéma d’emplois
@@ -593,7 +565,6 @@ La consommation du plafond d’emplois constatée en 2021 est de 606 ETPT, pour 
 La consommation de crédits de titre 2 au titre du programme 129 s’élève au 31 décembre 2021 à 225,55 M€, dont 195,2 M€ hors CAS et 30,35 M€ de CAS « Pensions ». La dotation accordée en LFI 2021 au titre du programme 129 s’élevait à 236,55 M€, dont 200,68 M€ HCAS et 35,87 M€ de CAS « Pensions ». L’écart entre la prévision de la LFI 2021 et l’exécution s’élève à -11 M€ (-5,48 M€ de crédits HCAS et -5,52 M€ de crédits CAS).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Cet écart s’explique principalement par une forte sous-consommation de ses crédits par le SGDSN, du fait :
 
@@ -608,7 +579,6 @@ La consommation de crédits de titre 2 au titre du programme 308 s’élève au 
 Cet écart marque un fort taux de consommation des crédits de titre 2, qui s’explique principalement par la prise en charge sous enveloppe de la rémunération des 15 agents de la plateforme anti-discriminations du Défenseur des droits, créée en début de gestion 2021 et pour laquelle aucun crédit supplémentaire n’avait pu être prévu en LFI.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 31 -->
 
 <!-- tableau id=p031-t186 pages=31 -->
 - **Titre** : Tableau n° 6 :  Facteurs d’évolution de la masse salariale
@@ -639,7 +609,6 @@ Le titre 3 est en augmentation depuis 2019 pour l’ensemble de la mission. Il r
 [^14]: 14 En application de l’article 1-3 du décret n° 86-83 du 17 janvier 1986 relatif aux dispositions générales applicables aux agents contractuels de l'État pris pour l'application des articles 7 et 7 bis de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l'État (article 1-3) la rémunération des agents employés à durée indéterminée et des agents recrutés sur contrat à durée déterminée auprès du même employeur, fait l'objet d'une réévaluation au moins tous les trois ans, notamment au vu des résultats des entretiens professionnels.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t200 pages=32 -->
 - **Titre** : Tableau n° 7 :  Évolution des dépenses de fonctionnement de la mission
@@ -655,7 +624,6 @@ Le titre 3 est en augmentation depuis 2019 pour l’ensemble de la mission. Il r
 Mais la situation est très différente entre les programmes 129 et 308. Le titre 3 représente 49 % des AE et 55 % des CP du programme 129, mais seulement 16 % des AE et 15 % des CP du programme 308.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 33 -->
 
 <!-- tableau id=p033-t194 pages=33 -->
 - **Titre** : Tableau n° 8 :  Exécution des dépenses de fonctionnement
@@ -687,7 +655,6 @@ L’analyse des écarts entre l’exécution des crédits de titre 3 et les cré
 [^15]: 15 Dans son rapport consacré à « La préparation et la mise en œuvre du plan de relance », en application de l’article 58-2° de la loi organique du 1er août 2001 relative aux lois de finances (LOLF), la Cour a pointé le déficit de visibilité concernant le volet communication du Plan de relance.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - +12,3 M€ en AE et +12,7 M€ en CP sur l’action 15 correspondant aux fonds de concours de la MILDECA ;
 
@@ -720,7 +687,6 @@ L’analyse des écarts entre l’exécution des crédits de titre 3 et les cré
 L’augmentation des dépenses de titre 3 en 2021 par rapport à 2020 est de 2,8 M€ en AE et de 1,1 M€ en CP. Elle s’explique principalement par le déploiement par le Défenseur des droits de la plateforme « Anti-discriminations » et par le réengagement pour trois années du bail du Contrôleur général des lieux de privation de liberté.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 35 -->
 
 #### D - Dépenses d’investissement
 
@@ -743,7 +709,6 @@ Sur le programme 129, l’exécution 2021 fait apparaître un important écart �
 Par rapport à l’exécution 2020, les variations en AE et CP (+19 M€ en AE et -2,4 M€ en CP) s’expliquent essentiellement par l’engagement de l’acquisition de l’immeuble destiné à l’ANSSI, à Rennes, selon la formule de la vente en état futur d’achèvement (20,5 M€ d’AE).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### E - Les dépenses d’intervention
 
@@ -777,7 +742,6 @@ L’analyse des écarts entre l’exécution 2021 et les crédits ouverts en LFI
 - une sous-exécution de 0,3 M€ en AE sur l’action 10, qui s’explique essentiellement par le faible montant de subventions accordées par le secrétariat général de la mer en 2021 ;
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 37 -->
 
 - une augmentation des dépenses sur l’action 15 (+2,2 M€ en AE et +2,3 M€ en CP), correspondant à des ressources issues de rattachements de fonds de concours pour la MILDECA.
 
@@ -788,7 +752,6 @@ Les dépenses d’intervention représentent 37 % des dépenses du P.308 en AE e
 L’analyse des écarts entre l’exécution 2021 et les crédits ouverts en LFI fait apparaître une sous-consommation mineure, essentiellement due à la participation du CSA, au remboursement des frais de quatorzaine liés au referendum en Nouvelle-Calédonie, transférés en cours de gestion au programme 123 Conditions de vie outre-mer ainsi qu’à une variation du montant de la dotation de la CNIL à l’Association francophone des autorités de protection des données personnelles (AFAPDP).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### F - Effets de la crise sanitaire
 
@@ -821,7 +784,6 @@ Pour le programme 129, les dépenses supplémentaires s’élèvent à 50,8 M€
 [^16]: 16 La direction du budget précise que les dispositifs, bien que ne figurant pas pour certains d’entre eux dans le Plan de relance, ont été financés par le Plan de relance, via des transferts.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 39 -->
 
 Les diminutions de dépenses induites par la crise s’élèvent à 4,9 M€. Les plus importantes de ces diminutions sont dues principalement à la réduction des frais d'interprétation liée à l'organisation de réunions en visioconférence, en deçà de l'enveloppe financée par le Secrétariat général du Conseil de l'Union européenne17, pour 1,6 M€, à la diminution des frais de déplacements, pour 2,6 M€, et à la diminution des frais de réception et de colloques du SGDSN, pour 0,5 M€.
 
@@ -846,7 +808,6 @@ Sur le programme 129, le montant des charges à payer s’élève à 11,2 M€ f
 [^17]: 17 Les visioconférences ne font pas l'objet d'interprétation contrairement aux réunions tenues en présentiel.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### B - Les restes à payer
 
@@ -874,7 +835,6 @@ Sur le programme 308, le montant des restes à payer au 31 décembre 2021 est de
 [^18]: 18 Loyers versés à la SOVAFIM (cf observations définitives de la Cour des comptes concernant l’opération immobilière Ségur-Fontenoy, 15 mai 2019.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 41 -->
 
 Sur le programme 359, le montant des restes à payer au 31/12/ 2021 s’élève à 26,7 M€. Ils s’expliquent par les activités liées à la présidence, pour 8 M€, les manifestations issues de l’initiative propre de la présidence française, pour 11,2 M€, et le fonctionnement propre du SGPFUE, pour 7,6 M€.
 
@@ -902,14 +862,12 @@ En fin d’exercice 2021, sur les 5 M€ d’AENE disponibles, 4,9 M€ sont dem
 L’annexe Jaune au PLF 2022 intitulée « Rapport sur l’impact environnemental du budget de l’État » identifie au sein de budget de l’État, quinze missions qui ne font pas l’objet d’une « fiche mission » spécifique, dans la mesure où l’impact environnemental des dépenses qui y sont rattachées est totalement neutre, en application de la méthode de classification mise en œuvre. La mission DAG en fait partie.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Toutefois, la création du programme 359 Présidence du Conseil de l’Union européenne pourrait conduire à une révision. En effet, le PAP 2022 précise que sur la base d’une hypothèse de 380 réunions en France métropolitaine accueillant en moyenne 150 participants, les émissions liées au transport des participants aux manifestations de la PFUE sont estimées à 57 000 tonnes19.
 
 [^19]: 19 Selon l’hypothèse qu’un Européen émet en moyenne une tonne de GES lorsqu’il se déplace de son pays d’origine jusqu’en France.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 43 -->
 
 # Chapitre II
 
@@ -930,7 +888,6 @@ Dans le rapport annuel de performances (RAP) de 2020, les trois indicateurs les 
 Afin de permettre une meilleure lisibilité des dispositifs de performance du secrétariat général du Gouvernement et du secrétariat général des affaires européennes, un objectif commun a été créé en 2015. Il s’agit de « favoriser l’adoption, dans les meilleurs délais, des décrets d’application des lois et des mesures de transposition des directives européennes ». Cet objectif se décline en deux indicateurs relatifs, d’une part, au taux d’application des lois, et, d’autre part, au taux de déficit de transposition des directives européennes. Le premier de ces indicateurs se décline en sous-indicateurs relatifs au taux d’application des lois de plus de six mois promulguées depuis le début de la législature, ainsi qu’au délai d’application.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 L’indicateur porté par le SGDSN via l’ANSSI s’inscrit dans l’objectif global « Améliorer la sécurité et la performance des systèmes d’information de l’État », qui comporte également un indicateur relatif au niveau de maturité des systèmes d’information ministériels . Cet indicateur est renseigné par la direction interministérielle du numérique et du système d’information et de communication de l’État (DINSIC), devenue direction interministérielle du numérique (DINUM) fin 2019. Anciennement indicateur 5.2 « Niveau de maturité des systèmes d’information ministériels », il a été remplacé par un nouvel indicateur : « Taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à 4h » dans le PAP 2021.
 
@@ -945,7 +902,6 @@ Sur le programme 359, l’année 2021 a été une année de préparation. Aucun 
 ll aurait pu être envisagé de suivre un indicateur de qualité de la préparation, mais cette qualité se mesure par la qualité de l’organisation effective des événements en 2022, qui sera mesurée par des indicateurs prévus dans la maquette du PAP 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 45 -->
 
 #### B - Le taux d’application des lois
 
@@ -962,7 +918,6 @@ Les résultats en matière de transposition des directives européennes se sont 
 La transposition de 24 directives a pu être achevée en 2020. Onze d’entre elles ont été transposées avant l’échéance, soit plus de 27 % (elles étaient 43 % en 2019, 54 % en 2018, 42 % en 2017 et 20 % en 2016) et 21 l’ont été avec moins de six mois de retard (soit 51 % en 2020, 35 % en 2019, 34 % contre 39,6% en 2018, 47 % en 2016 et 89 % en 2015). Enfin, trois directives ont été transposées avec plus d’un an de retard, soit 7 %.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Plusieurs facteurs peuvent concourir aux retards de transposition constatés : les délais et dates d’achèvement des procédures législatives, qui ne permettent pas toujours l’adoption, sur leur fondement, des actes réglementaires nécessaires à l’achèvement de la transposition, les délais des consultations obligatoires et facultatives, ou encore la complexité des textes à transposer.
 
@@ -979,12 +934,10 @@ Toutefois, cette approche reste théorique car, d’une part, l’ensemble des c
 Il n’existe pas de lien immédiat entre les résultats de ces indicateurs et les décisions budgétaires, même si la direction du budget indique qu’une « articulation entre les deux est bien présente ». La dotation des trois services concernés par un indicateur de mission n’est pas directement liée à l’atteinte des objectifs, mais aux moyens nécessaires pour leur fonctionnement et l’exercice de leurs missions. Par ailleurs, si le SGG, le
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 47 -->
 
 SGAE et le SGDSN jouent un rôle d’impulsion et de coordination, leurs actions demeurent indirectes et de nombreux autres acteurs (les ministères et le Parlement, notamment) interviennent également dans le processus d’application des lois, de transposition des directives ainsi que dans la mise en œuvre de mesures de sécurité des systèmes d’information.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 # Chapitre III
 
@@ -1001,7 +954,6 @@ Source : Cour des comptes
 Le programme 359 bénéficie de dépenses fiscales au titre du mécénat, qui portent sur la fourniture de véhicules. En 2021, le montant correspondra à une réduction fiscale applicable à la période du 15 décembre 2021 – date de réception des véhicules – au 31 décembre 2021. La valeur du don avant réduction fiscale s’élève à 0,6 M€ et la réduction de l’impôt sur les sociétés associées s’élève à 0,4 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 49 -->
 
 Le programme 129 supporte également une dépense fiscale correspondant à l’exonération du traitement attaché à la Légion d’honneur et à la Médaille militaire (article 81 7° du code général des impôts). Cette dépense fiscale est d’un montant très faible, ce qui explique qu’elle ne soit pas valorisée dans les documents annexés au PLF.
 
@@ -1026,12 +978,10 @@ Tous les opérateurs de la mission DAG respectent les trois critères relatifs �
 Globalement, les dépenses de fonctionnement des opérateurs du programme 129 diminuent légèrement entre 2019 et 2021, notamment du fait du transfert des missions du CIFAD au ministère de l’intérieur et de la disparition de l’INHESJ.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le montant des subventions versées aux opérateurs du programme 129 s’élève à 35,6 M€ en 2021, contre 38,2 M€ en 2020 (en format 2021). Sur les 35,6 M€ versés en 2021, 33,5 sont des subventions pour charges de service public et 2,1 M€ des dotations en fonds propres.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 51 -->
 
 <!-- tableau id=p051-t186 pages=51 -->
 - **Titre** : Tableau n° 14 :  Plafond d’emplois des opérateurs de la mission
@@ -1071,7 +1021,6 @@ La mission comprend onze fonds de concours, tous sur le programme 129 :
 - le fonds n° 12-1-2-186 « Financement des dépenses du service d’information du Gouvernement liées à la communication relative à la transition numérique » (hors titre 2) à destination du BOP SIG, abondé de 6 M€ en 2021 ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 - le fonds n° 12-1-2-336 « Participation au projet VITAM (investissements d’avenir) » (hors titre 2) à destination du BOP DINUM ;
 
@@ -1090,7 +1039,6 @@ La mission comprend onze fonds de concours, tous sur le programme 129 :
 - le fonds n° 12-1-2-864 « Produit des cessions de biens confisqués dans le cadre de la lutte contre les produits stupéfiants » (hors titre 2) à destination du BOP MILDECA, abondé de 52,7 M€ en 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 53 -->
 
 ### Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

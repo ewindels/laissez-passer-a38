@@ -32,7 +32,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Médias, Livre et industries culturelles
 
@@ -41,7 +40,6 @@ errata: []
 ##### Programme 334 – Livre et industries culturelles
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 3 -->
 
 ## Synthèse
 
@@ -50,7 +48,6 @@ errata: []
 ###### 0,2 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Principaux opérateurs :
 
@@ -65,7 +62,6 @@ errata: []
 - Cinémathèque française
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -92,7 +88,6 @@ Recommandation n°1 : rapatrier les crédits dédiés au soutien au transport po
 Recommandation n°2 : réduire le montant des reports en organisant les réunions des commissions en tenant compte du cycle budgétaire. En cours de mise en œuvre
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 7 -->
 
 Recommandation n°3 : classer les dépenses d’intervention du programme 334 prévues par la loi comme des dépenses de guichet. Mise en œuvre
 
@@ -109,7 +104,6 @@ Recommandation n°3 : avant de conclure une nouvelle convention d’abonnement e
 Recommandation n°4 : supprimer les dépenses fiscales prévues par les articles 199 terdecies-0 C et 200 du CGI permettant une réduction d’impôt des particuliers pour souscription au capital des sociétés de presse et une réduction d’impôt des particuliers pour dons effectués en faveur des entreprises de presse (recommandation réitérée).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -132,7 +126,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 37 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 37
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 9 -->
 
 ## Introduction
 
@@ -145,7 +138,6 @@ Douze dépenses fiscales sont rattachées à cette mission, pour un montant pré
 Depuis 2016, pour la première fois depuis 2009, la mission ne comprend aucun crédit budgétaire dévolu au financement de l’audiovisuel public.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
@@ -172,7 +164,6 @@ Par l’effet des deux décrets d’avance, la mission a connu en 2017 une dimin
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 11 -->
 
 ### 1.1 La programmation des crédits initiaux
 
@@ -199,14 +190,12 @@ Recommandation n°1 : rapatrier les crédits dédiés au soutien au transport po
 En outre, dans son rapport public 2018, la Cour, dans l’insertion de suivi consacrée aux aides à la presse, a rappelé la nécessité d’une plus grande transparence des transferts financiers opérés au profit du secteur : « Alors qu’il semblerait logique que ceux-ci soient regroupés dans le programme budgétaire n° 180 « Presse et médias », certains, d’importance non négligeable, n’y figurent pas : les aides postales ont été basculées en 2014 dans le programme n° 134 « Développement des entreprises et du tourisme », tandis que les exonérations et exemptions sociales sont identifiées dans l’annexe d’évaluation des moyens du PLF pour les dépenses fiscales ou dans l’annexe V des LFSS pour les exonérations et exemptions sociales. En outre, certaines modalités du dispositif de soutien demeurent opaques, ce qui ne facilite pas l’évaluation globale de la pertinence de l’ensemble. Ainsi, certaines exonérations fiscales ne sont pas chiffrées (contribution économique territoriale des éditeurs, avantages fiscaux dont bénéficient les journalistes, alors même que les exonérations sociales correspondantes sont évaluées à l’annexe V du PLFSS). » A ce titre, la cour recommande d’inclure dans un seul et même document budgétaire une estimation des transferts réalisés au bénéfice du secteur par l’ensemble des dispositions qui constituent des aides directes ou indirectes à la presse ou au pluralisme, recommandation qu’elle réitère dans cette note d’analyse.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Recommandation n°2 : inclure dans un seul et même document budgétaire une estimation des transferts réalisés au bénéfice du secteur par l’ensemble des dispositions qui constituent des aides directes ou indirectes à la presse ou au pluralisme.
 
 En ce qui concerne les bibliothèques, la majeure partie des crédits d’intervention de l’État ne relève pas du programme 334 mais du programme 119 Concours financiers aux collectivités territoriales et à leurs groupements, rattaché à la mission Relations avec les collectivités territoriales relevant du ministère de l’intérieur. Il s’agit de la dotation particulière de la dotation générale de décentralisation pour les bibliothèques municipales et départementales de prêt (80,4 M€ en 2017), système de concours incitatif par l'attribution de subventions d'investissement aux collectivités territoriales qui ont décidé de développer et moderniser le réseau des bibliothèques de lecture. Dans le cadre budgétaire actuel, la volonté d’une plus grande ouverture des bibliothèques marquée en 2018 par une augmentation de 8 M€ de la dotation particulière n’apparaît paradoxalement pas dans le budget du ministère de la culture, même si le montant est cité dans le PAP.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 13 -->
 
 ##### 1.1.3 Modifications de périmètre
 
@@ -221,7 +210,6 @@ Le programme 334 n’a pas connu d’évolutions en 2017, à l’exception du tr
 La budgétisation d’une partie importante des dépenses de la mission Médias, livre et industries culturelles s’inscrit dans le cadre de procédures d’octrois de subventions (aides à la presse), ou se trouve préfigurée par les contrats de performance signés entre l’État et ses opérateurs, par le COM de l’AFP qui sont autant d’éléments de rigidité dans la justification des crédits au premier euro.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 S’agissant du programme 180 – Presse, la signature du contrat d’objectifs et de moyens avec l’Agence France Presse permet d’encadrer la budgétisation. Cependant, les difficultés de l’Agence ont amené l’État à augmenter la compensation des missions d’intérêt général (MIG) de 1,6 M€ en 2016. La compensation des MIG augmente à nouveau de 3,4 M€ en 2017 par rapport au montant effectivement versé en 2016 (soit +5 M€ par rapport au montant prévu en LFI 2016, et +4,6 M€ par rapport au montant prévu au COM pour 2017). En 2018, ce mouvement se poursuit. Le versement à l’AFP au titre de la compensation des MIG est porté à 113,3 M€ (+ 3,5 M€ par rapport au montant prévu dans la LFI 2017 et +7,1 M€ par rapport au montant prévu au COM pour 2018).
 
@@ -236,7 +224,6 @@ Le programme 334 – Livre et industries culturelles se caractérise lui aussi p
 Une forte proportion de l’enveloppe budgétaire du programme est mobilisée pour deux des trois opérateurs qui en dépendent budgétairement
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 15 -->
 
 (Bibliothèque nationale de France, Bibliothèque publique d’information, Centre national du livre1).
 
@@ -261,7 +248,6 @@ Cette présentation n’appelle pas de remarques particulières.
 [^1]: 1 Le CNL est financé par deux taxes affectées.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### 1.1.6 La soutenabilité de la programmation vue par le CBCM
 
@@ -280,7 +266,6 @@ Pour le programme 180, le CBCM a rendu le 29 mars 2017 un avis favorable avec r�
 Source : DGMIC
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 17 -->
 
 ### 1.2 La gestion des crédits
 
@@ -317,7 +302,6 @@ En 2017, 97,7 % des AE et 96,3 % des CP inscrits en LFI ont été consommés (93
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### 1.2.1 La mise en réserve
 
@@ -344,14 +328,12 @@ La mise en réserve initiale de la mission (34,9 M€) a été accentuée à plu
 En 2017, l’application de la réserve de précaution sur le programme 180 « Presse et médias », d’un montant initial de 23,38 M€ en AE et en CP (8 % des crédits inscrits en LFI), a limité en début d’année les montants inscrits sur le budget opérationnel du programme « Presse » à 237,60 M€ en AE et en CP (réserve de précaution de 20,79 M€) et, sur le budget opérationnel du programme « Médias », à 31,58 M€ en AE et en CP (réserve de précaution de 2,59 M€). Le gel portait pour 5,6 M€ sur les crédits destinés à la compensation de la MIG de l’AFP, pour 6 M€ sur l’aide au portage de la presse, pour 9,19 M€ sur le fonds stratégique pour le développement de la presse, pour 2,46 M€ sur le fonds de soutien à l’expression radiophonique locale et pour 0,13 M€ sur le dispositif de la compagnie internationale de radio et télévision (CIRT).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 19 -->
 
 Le montant des crédits bloqués a ensuite été successivement affecté par les mesures suivantes :
 
 -un surgel intégral des crédits reportés de 2016 sur 2017, à hauteur de 19,80 M€ en AE et 13,26 M€ en CP (tamponné DB n° 28 du 29 mars 2017) ; - un surgel sur les crédits du programme à hauteur de 3 M€ en AE=CP (tamponné DB n° 51 du 25 avril 2017), ce montant correspondant à la révision à la baisse, par l’organisme gestionnaire du dispositif (l’ACOSS), du coût prévisionnel de la mesure d’exonération de charges patronales pour les vendeurs-colporteurs et porteurs de presse, par rapport à la prévision retenue en LFI 2017 (montant ensuite annulé dans le décret d’avance n° 2017-1639) ; - une annulation sur les crédits du programme 180 à hauteur de 4 M€ en AE=CP (décret n° 2017-1182 du 20 juillet 2017 portant ouverture et annulation de crédits à titre d'avance - JO du 21 juillet 2017) ; - un dégel partiel du total des crédits bloqués à date, notamment au titre de la réserve de précaution et des crédits reportés de 2016 vers 2017, à hauteur de 27,57 M€ en AE et 19,00 M€ en CP (tamponné DB du 17 novembre 2017) dont 15,76 M€ en AE et 15,41 M€ en CP au titre de la réserve de précaution initiale (incluant le dégel intégral des crédits initialement gelés au titre de l’AFP, du portage, du FSER et de la CIRT et un dégel à hauteur de 0,35 M€ en AE de la réserve initialement constituée sur les crédits du FSDP) ; - un transfert de crédits du programme 180 à destination du programme 134 « Développement des entreprises et du tourisme » de la mission « Economie », à hauteur de 2 M€ en AE=CP, dans le cadre de la compensation destinée à La Poste au titre des tarifs postaux pour les éditeurs de presse (décret n° 2017-1624 du 28 novembre 2017 - JO du 30 novembre 2017). - une annulation des crédits restant encore gelés au programme, à hauteur de 14,62 M€ en AE et 16,64 M€ en CP (décret n° 2017-1639 du 30 novembre 2017 portant ouverture et annulation de crédits à titre d’avance - JO du 1er décembre 2017).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le dégel tardif des crédits mis en réserve ou gelés a retardé l’exécution des dépenses. Le dernier dégel est intervenu le 17 novembre 2017 pour une fin de gestion fixée le 8 décembre 2018, délai trop contraint pour garantir une certaine sérénité dans la gestion des crédits. Au total, 20,6 M€ ont été annulés sur un gel total de 39,7 M€.
 
@@ -372,7 +354,6 @@ En 2017, les reports s’élèvent à 23,4 M€ en AE et 17,8 M€ en CP (18,9 M
 Les reports ne peuvent constituer un mode habituel de gestion. Le dégel tardif des crédits (crédits dégelés le 17 novembre pour une fin de gestion le 8 décembre) et la tenue retardée des commissions du fonds stratégique pour le développement de la presse et du fonds de soutien à l’émergence et à l’innovation dans la presse ont gêné les engagements et les paiements. Un calendrier prévisionnel de ces commissions, adapté au cycle budgétaire, devrait permettre de réduire les reports au strict nécessaire et d’engager les crédits en temps voulu.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 21 -->
 
 Les reports prévisionnels de 2017 sur 2018 (9,47 M€ en AE et 8,63 M€ en CP) correspondent principalement à des crédits permettant de couvrir les engagements et les paiements du fonds stratégique pour le développement de la presse (FSDP) et du fonds de soutien à l’émergence et à l’innovation dans la presse (FSEIP), pour un montant total approximatif de 8,81 M€ en AE et 7,94 M€ en CP.
 
@@ -391,7 +372,6 @@ L’annulation de crédits sur la réserve du programme 334 est moins élevée q
 Par ailleurs, le programme 180 a fait l’objet d’une opération de fin de gestion moins usuelle que les décrets d’avance. Une convention d’avance entre l’État et l’Agence France-Presse, datée du 27 décembre 2017, a en effet permis de verser 7 M€ en AE=CP sur crédits 2017 à l’AFP au titre de la compensation de sa mission d’intérêt général (MIG) pour 2018. Il a ensuite été décidé, par courrier de la ministre au président-directeur général de l’AFP en date du 9 janvier 2018 et en accord avec la direction du budget, que 3,5 M€ de ces 7 M€ d’avance resteraient finalement acquis à l’Agence pour lui permettre de présenter un budget
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 2018 à l’équilibre, le solde ayant vocation quant à lui à être déduit de la dotation prévue en LFI 2018.
 
@@ -412,7 +392,6 @@ En comparaison de la loi de programmation des finances publiques, l’exécution
 Le programme 334, du fait de divers abondements à la BnF notamment, dépasse ce plafond mais la sous-exécution du programme 180 permet de compenser cet écart négatif, même si les crédits programmés en LFI de ce programme étaient supérieurs à la l’annualité 2017 de la loi de programmation.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 23 -->
 
 <!-- tableau id=p023-t194 pages=23 -->
 - **Titre** : Tableau n° 3 : Comparaison LPFP – exécution 2017
@@ -450,7 +429,6 @@ Le report de charge de la mission est présenté dans le tableau suivant. Il exc
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les restes à payer du programme 180 sont liés notamment au rythme de décaissement du fonds stratégique pour le développement de la presse. La Cour recommandait dans sa note d’exécution budgétaire de 2014 de veiller à ce que report de charges n’augmente pas. Alors que le montant de 2013 intégrait un « taux de chute » qui estimait la proportion d’engagements qui n’ouvriraient pas de paiements et qui occasionneraient par conséquent des retraits d’EJ, l’année 2015 a vu le début d’un « nettoyage » des engagements antérieurs à 2015, qui ont permis de revenir en 2015 à un montant de restes à payer comparable à celui de 2013. Ce travail a été poursuivi en 2016.
 
@@ -459,7 +437,6 @@ La limitation des restes à payer passe également, comme cela a été écrit au
 La soutenabilité à court et à moyen terme de la mission n’est pas en cause.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 25 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -484,7 +461,6 @@ Les dépenses d’intervention de la mission s’élèvent en 2017 à 306 M€ a
 Pour le programme 180, le total de ces dépenses d’intervention se monte à 252,9 M€ dont 102,8 M€ d’aides à la presse. En 2017, les dépenses de guichet des aides à la presse s’élèvent à un total de 90,2 M€ contre
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 88,4 M€ en 2016, soit une légère remontée due aux changements de périmètre, après une baisse de 13,5 M€ entre 2015 et 2016.
 
@@ -499,7 +475,6 @@ Pour les aides à la presse, la DGMIC constate trois dynamiques différentes :
 - une baisse relative, depuis le point haut atteint en 2009 après les États généraux de la presse écrite, pour l’aide au portage de la presse et les dispositifs de soutien à l’investissement : Fonds stratégique pour le développement de la presse (et les fonds qui l’ont précédé), aide à la modernisation des diffuseurs de presse. La revalorisation de l’aide à la modernisation des diffuseurs de presse, dans le cadre du plan de soutien aux marchands de journaux lancé en 2015, ou la création en 2016 d’un nouveau dispositif pérenne, le Fonds de soutien à l'émergence et à l'innovation dans la presse entretiennent toutefois un mouvement à la hausse.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 27 -->
 
 Pour le programme 334, les dépenses d’intervention représentent 53 M€ en 2017 contre 47,2 M€ de dépenses exécutées en 2016 qui sont désormais comptabilisées tant comme des dépenses de guichet que comme des dépenses discrétionnaires, ainsi que le recommandait la Cour l’année dernière, et non plus toutes comme des dépenses discrétionnaires.
 
@@ -514,7 +489,6 @@ Au titre du 9ème avenant de juillet 2015 à la convention passée avec l’OPPI
 S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération est le suivant :
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t194 pages=28 -->
 - **Titre** : Tableau n° 5 : Echéancier de l’opération Richelieu
@@ -556,7 +530,6 @@ La question consiste à savoir si le mandat couvre l’ensemble des dépenses pr
 S'agissant du hors mandat, des besoins ont bien été identifiés en 2017 pour un montant total de 4,8 M€ : muséographie pour 2,5 M€, sécurité des garde-corps de la salle Ovale pour 0,8 M€, restauration de la galerie Mansart pour 1,5 M€. A ce stade, à l'issue des arbitrages sur la LPFP, seules les AE ont été obtenues en LFI 2018. Les CP correspondants ont été demandés à hauteur de 3,875 M€ en 2019 et 925 k€ en 2020. Mais dans l'attente de l'obtention de ces CP, ces dépenses ne peuvent pas faire l'objet d'une inscription dans la convention de mandat, elles restent à financer.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 29 -->
 
 Restent hors de cette estimation plusieurs éléments importants, non budgétés pour le moment et estimés en 2016 aux montant suivants :
 
@@ -577,7 +550,6 @@ Les opérateurs relevant de la mission sont de deux types, ceux qui sont financ�
 L’ensemble de ces opérateurs est rattaché au programme 334.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Tableau n° 7 : Évolution des crédits budgétaires dévolus à la BNF et
 
@@ -608,7 +580,6 @@ Pour remédier aux baisses des recettes, un amendement visant à étendre la tax
 Le Centre national du cinéma et de l’image animée et la cinémathèque française sont également financés par des taxes affectées. Leur montant s’élève en 2017 à 675,7 M€, stable par rapport à 2016 mais en diminution par rapport à la prévision budgétaire évaluée à 682 M€. S’ajoutent en outre 8,9 M€ de cotisations professionnelles. Le total des ressources du CNC s’élève donc à environ 685 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 31 -->
 
 Ce montant de recettes élevé doit être mis en regard avec les 160 M€ de dépenses fiscales dévolues à la production cinématographique et audiovisuelle.
 
@@ -639,7 +610,6 @@ Sept de ces dépenses fiscales relèvent du programme 180 – Presse pour un mon
 estimé à 160 M€ en 2017 et 165 M€ au PLF 2018 pour 160 M€ en 2015. Ce dispositif, étendu aux services de presse en ligne depuis le 1er février 2014, est, en montant global, la principale aide à la presse avec le transport postal qui ne relève pas de la mission Médias. Une négociation européenne est en cours sur la question de l’extension à la presse en ligne. Par ailleurs, l’article 8-I-2 de la loi de finances pour 2018 modifie l’article 298 septies du CGI afin d’empêcher une tentative d’optimisation fiscale par des opérateurs de télécommunications à travers leurs « kiosques numériques ». Depuis le 1er mars 2018, le taux super-réduit ne peut s’appliquer qu’aux sommes payées effectivement aux médias ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 − la déduction spéciale prévue en faveur des entreprises de presse
 
@@ -662,7 +632,6 @@ Outre ces cinq dépenses fiscales, deux nouvelles sont apparues en 2015 :
 -la réduction d’impôt des particuliers pour souscription au capital des sociétés de presse (199 terdecies-0 C du CGI) a été introduite par la loi n° 2015-433 du 17 avril 2015 portant diverses dispositions tendant à la modernisation du secteur de la presse. Cette disposition est évaluée à moins de 0,5 M€ ;
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 33 -->
 
 -la réduction d’impôt des particuliers pour dons effectués en faveur des entreprises de presse (« amendement Charb », article 200 du CGI) a également été introduite par la loi du 17 avril 2015, qui vient compléter l’article 200 du code général des impôts en ouvrant le bénéfice du régime fiscal du mécénat, institué par la loi du 1er août 2003, aux associations œuvrant pour le pluralisme de la presse.
 
@@ -675,7 +644,6 @@ En outre, d’autres mécanismes d’aides indirectes complètent le dispositif 
 Cinq dépenses fiscales sont rattachées au programme 334 pour un montant de 300 M€ en 2017 contre 177 M€ en 2016. Quatre d’entre elles sont les dépenses fiscales précédemment rattachées à la mission Culture. Leur rattachement à la mission Médias était souhaitable dès lors que le CNC et les taxes affectées qu’il reçoit relevaient désormais de la mission Médias. Ce transfert ne fait pas varier l’appréciation de la Cour, exprimée jusqu’alors dans la NEB consacrée à la mission Culture. Les dépenses fiscales consacrées à l’aide à la production cinématographique ne cessent d’augmenter et leur articulation avec les taxes affectées au CNC n’est pas nette.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 -la réduction d'impôt au titre des souscriptions en numéraire, réalisées entre le 1er janvier 2006 et le 31 décembre 2017, au capital de sociétés anonymes agréées ayant pour seule activité le financement d'œuvres cinématographiques ou audiovisuelles. L’évaluation de son coût pour 2016 était de 21 M€. Pour 2017, les conditions ont été assouplies pour un coût de 7 M€, soit un total de 28 M€, mais l’estimation de l’exécution reste à 21 M€, montant reporté pour le PLF 2018. Il est peu probable que l’actualisation de l’estimation ait été réellement effectuée, sauf à constater que les nouvelles conditions n’ont eu aucune conséquence ;
 
@@ -684,7 +652,6 @@ Cinq dépenses fiscales sont rattachées au programme 334 pour un montant de 300
 -le crédit d’impôt en faveur de la production phonographique. Le dispositif a été renforcé à partir de 2014. Son coût augmente. Il était de 8,1 M€ en 2013, de 8,9 M€ en 2014, est prévu à 10 M€ pour 2017. L’intérêt des entreprises est manifeste, à mesure peut-être que se fragilise le secteur. Selon la DGMIC, l’année 2017 montre toutefois, comme en 2016, des signes de reprises, grâce au développement des revenus liés au streaming, qui confirmerait ainsi la pertinence de la dépense fiscale dans la consolidation économique du secteur. Démonstration devra être faite que ce crédit d’impôt a participé à l’évolution du secteur et non à son maintien artificiel grâce à l’évaluation lancée en 2018 par la DGMIC qui portera sur les dépenses d’investissement dans le secteur, les emplois dans les structures bénéficiaires et les retombées économiques et fiscales.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 35 -->
 
 -le crédit d'impôt pour dépenses de production d'œuvres audiovisuelles, estimé à 54 M€ en 2016 et à 126 M€ en 2017.
 
@@ -697,7 +664,6 @@ Au total, le coût de ces trois crédits d’impôt de soutien au cinéma, pass�
 En 2015, la Cour affirmait : « Cette fuite en avant - où de nouvelles bonifications sont votées sans attendre que les précédentes entrent en application - est inquiétante et la Cour, une nouvelle fois, appelle à plus de vigilance. » Cette assertion ne peut être que réitérée.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -710,7 +676,6 @@ En 2015, la Cour affirmait : « Cette fuite en avant - où de nouvelles bonifica
 Comme les années précédentes, la démarche de performance n’appelle pas de remarques particulières. Les indicateurs sont peu nombreux et rendent compte des principaux objectifs de politique publique de la mission.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 37 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -731,7 +696,6 @@ Recommandation n°1 : rapatrier les crédits dédiés au soutien au transport po
 Recommandation n°2 : inclure dans un seul et même document budgétaire une estimation des transferts réalisés au bénéfice du secteur par l’ensemble des dispositions qui constituent des aides directes ou indirectes à la presse ou au pluralisme.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Recommandation n°3 : avant de conclure une nouvelle convention d’abonnement entre l’État et l’AFP, évaluer l’utilisation par l’État de ses abonnements durant la période d’exécution de la convention en cours.
 

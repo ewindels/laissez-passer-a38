@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Infographies de la mission anciens combattants, mémoire et liens avec la nation
 
@@ -45,7 +44,6 @@ errata: []
 Source : Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 3 -->
 
 ##### Graphique n° 2 : Mission anciens combattants, mémoire et liens avec la nation - exécution 2019 (CP, en M€)
 
@@ -56,7 +54,6 @@ Source : Cour des comptes
 Source : Cour des comptes
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 5 -->
 
 # Synthèse
 
@@ -71,7 +68,6 @@ Le programme 169 « reconnaissance et réparation en faveur du monde combattant 
 [^1]: 1 Décret n°2018-1320.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La place du programme 158 au sein de la mission (104 M€) s’explique par le caractère d’indemnisation en faveur des victimes des persécutions antisémites et de la barbarie ; comme il constitue une politique très sensible, ce programme est confié au Premier ministre, ce qui en fait une mission interministérielle partagée entre ce dernier et la ministre des armées.
 
@@ -88,7 +84,6 @@ Au terme de cette instruction, la Cour formule une nouvelle recommandation. D’
 [^2]: 2 Article 15 de la loi n’2018-32 du 22 janvier 2018 pour l’année 2018.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 7 -->
 
 # Recommandations
 
@@ -101,7 +96,6 @@ Au terme de cette instruction, la Cour formule une nouvelle recommandation. D’
 \4. Actualiser le contrat d’objectifs et de performance de l’ONAC-VG. (réitérée) (SGA).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### Sommaire
 
@@ -126,7 +120,6 @@ Au terme de cette instruction, la Cour formule une nouvelle recommandation. D’
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 9 -->
 
 # Introduction
 
@@ -143,7 +136,6 @@ l’Office national des anciens combattants et des victimes de guerre (ONAC-VG),
 [^3]: 3 L’article 49 supprime la condition de nationalité de l’article L.113-6 du CPMIVG, suite à la décision n°2015-530 QPC du 23 mars 2016 et celle du Conseil d’État n°387277 du 22 juillet 2016 ; l’article 51 prévoit le transfert des contentieux des pensions militaires d’invalidité (PMI) vers les juridictions de droit commun ; le rapport annexé énonce l’importance d’affermir le lien entre la jeunesse et les armées (3.1.4.2) et précise qu’une évaluation des dispositifs du droit à reconnaissance et à réparation sera conduite (3.1.4.3) ; enfin, l’article 3 souligne que la programmation des crédits pour la mission défense n’inclut pas les crédits d’un futur service national universel (SNU).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - les crédits affectés aux dépenses de personnels ont été transférés au cours de l’exercice budgétaire 2015 au programme 212 de la mission « défense » dont le responsable de programme est le secrétaire général pour l’administration4 ; ce transfert ne vaut que pour la masse salariale des effectifs en administration centrale (DPMA5, DSNJ6) ; de manière résiduelle, la masse salariale liée à la CIVS reste financée par la mission ;
 
@@ -156,7 +148,6 @@ Enfin, il convient de signaler que, dans le contexte très particulier du printe
 [^4]: 4 Lors des comités exécutifs des 30 mai et 12 juin 2013, le ministre des armées a décidé d’une nouvelle gouvernance de la fonction « ressources humaines » ; il s’agissait de réformer l’architecture budgétaire à compter de 2015 « par un regroupement de tous les crédits de titre 2 sur le seul programme 212 ». 5 Direction des patrimoines, de la mémoire et des archives. 6 Direction du service national et de la jeunesse.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 11 -->
 
 # Chapitre I
 
@@ -175,7 +166,6 @@ Enfin, le tendanciel11 ajuste à la baisse la  programmation initiale 2019 de la
 [^7]: 7 En provenance des quatre programmes de la mission Défense. 8 En provenance du programme 175 « Patrimoines ». 9 Allocation instituée par l’article 6 de la loi n°2005-158 modifié par l’article 223 de la loi n°2018-1317. 10 Allocation instituée par l’article 133 de la loi n°2015-1785. 11 À périmètre constant, hors transfert et hors mesures nouvelles.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - sur le programme 158, l’ajustement (-2,9 M€) provenant d’une baisse anticipée du nombre de bénéficiaires plus importante que la revalorisation systématique de 2,5% de la rente viagère mensuelle pour les orphelins dont les parents ont été victimes d’actes de barbaries durant la Seconde Guerre mondiale et qui ont choisi cette modalité d’indemnisation ;
 
@@ -198,7 +188,6 @@ La mission se caractérise par des crédits essentiellement affectés à des dé
 [^12]: 12 -109 M€ par rapport à la LFI 2018 pour les pensions militaires d’invalidité, -35 M€ pour la retraite du combattant et -13 M€ pour la rente mutualiste du combattant. 13 1 M€ de crédits sur le programme 167, 3,1 M€ sur le programme 158 et 63,6 M€ sur le programme 169 avec une annulation de crédits de paiement en loi de finances rectificative, supérieure de 0,02 M€ à la mise en réserve initiale du programme provenant d’une rectification demandée par la direction du budget au ministère des armées. 14 Loi n°2019-1270 du décembre 2019 de finances rectificative pour 2019. 15 Selon la DAF du ministère des armées, ce surgel provient d’une régulation budgétaire imposée en fin de gestion par la direction du budget.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 13 -->
 
 Après à ces ajustements, les crédits disponibles sur la mission Anciens combattants pour l’année 2019 s’élèvent à 2 309 M€. Le taux de consommation (99,9%) des crédits budgétaires de la mission au titre de l’exercice 2019 est très élevé en raison de la nature même des dépenses.
 
@@ -213,7 +202,6 @@ Les crédits de paiement de la mission s’élèvent à 2,3 Md€ à la fin de l
 - l’augmentation de 9% sur le programme 158 provient essentiellement du dispositif d’indemnisation des victimes de spoliations (décret n° 99-778) pour 8 M€. Le coût de la revalorisation des dispositifs en
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 2019 est neutralisée par la tendance naturelle à la baisse du nombre de bénéficiaires ;
 
@@ -236,7 +224,6 @@ Pour mémoire, le titre 2, qui ne représente que 0,06% des crédits de la missi
 [^16]: 16 ONAC-VG, INI et OL-CNCCL.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 15 -->
 
 ## IV - Perspectives associées à la trajectoire budgétaire
 
@@ -249,7 +236,6 @@ La trajectoire des crédits de paiements (CP) de la mission est conforme à cell
 [^17]: 17 1,75 M€ en AE et 1,5 M€ en CP. 18 Article 15 de la loi n’2018-32 du 22 janvier 2018 pour l’année 2018.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -266,7 +252,6 @@ L’architecture financière du programme 158 aurait pu refléter une répartiti
 [^19]: 19 Décret n° 99-778. 20 Décret n° 2000-657. 21 Décret n° 2004-751.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 17 -->
 
 Pour autant, la ventilation des informations figurant dans les documents budgétaires permet d’identifier le coût de chaque dispositif au sein de l’action 1, sans forcément recourir à une adaptation plus détaillée de la nomenclature. En complément, comme cela a été signalé ci-dessus, l’action n°1 regroupe l’ensemble des crédits affectés aux spoliations ce qui permet d’identifier les moyens financiers mobilisés pour cet engagement historique de l’État. Ces éléments peuvent justifier le choix de maintenir en l’état la présentation du programme 158.
 
@@ -285,7 +270,6 @@ L’inversion de consommation de crédits par nature entre l’exercice 2019 et 
 [^22]: 22 Les similitudes sont les suivantes : instruction par le même opérateur (ONAC-VG), modalités d’indemnisation sous forme de rente (même revalorisation automatique annuelle) ou de capital (montant légèrement différent), nature des bénéficiaires (orphelins). Cependant, l’appréciation du délai d’instruction de quatre mois diverge. 23 Arrêté n°1 du 13 mars 2019 pour 6,65 M€. 24 37 € par dossier.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### A - La journée défense citoyenneté (JDC)
 
@@ -298,7 +282,6 @@ Source : Ministère des anciens combattants
 Le programme 167 ne couvre pas l’ensemble des coûts de la JDC car d’autres crédits budgétaires provenant de la mission défense concourent également au financement de la JDC.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 19 -->
 
 #### B - Le service militaire volontaire (SMV)
 
@@ -313,7 +296,6 @@ L’action 02 rassemble les divers dispositifs de mémoire ; trois évènements 
 [^25]: 25 L’expérimentation du service militaire volontaire (SMV) a été instituée par l’article 22 de la loi n° 2015-917 du 28 juillet 2015 actualisant la programmation militaire pour les années 2015 à 2019 et portant diverses dispositions concernant la défense. D’une durée initiale de deux ans, l’expérimentation du SMV a été prolongée jusqu’au 31 décembre 2018 par l’article 36 de la loi n° 2017-258 du 28 février 2017 relative à la sécurité publique. 26 1,14 M€ du programme 146 « équipement des forces » ; 0,92 M€ du programme 178 « préparation et emploi des forces » ; 0,28 M€ du programme « soutien de la politique de défense » et 0,16 du programme 144 « environnement et prospective de la politique de défense ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### Tableau n° 2 : évolution des crédits budgétaires consacrés aux dispositifs de la politique publique de mémoire depuis huit ans (en CP exécutés et en M€)
 
@@ -328,7 +310,6 @@ Cette année, le groupement d’intérêt public (GIP),  constitué28 en 2015 af
 [^27]: 27 Fondation de la Résistance pour 170 000 € ; Fondation Mémorial de la Shoah pour 150 000 € ; Maison Zola Musée Dreyfus de Médan pour 150 000 € ; association développement recherche archéologique de Lorraine pour 70 000 € ; Union-IHEDN pour 65 000 € et Fondation pour la mémoire de la guerre d’Algérie, des combats du Maroc et de Tunisie pour 30 000 €. 28 Convention signée entre les membres fondateurs et approuvée par les arrêtés du 23 décembre 2015.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 21 -->
 
 ## III - Le programme n°169
 
@@ -353,7 +334,6 @@ Le programme verse au compte d’affectation spéciale (CAS) Pensions30 les cré
 [^29]: 29 Arrêté du 14 octobre 2019. 30 Programme 743.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La réserve financière du CAS a ainsi été très largement utilisée permettant l’optimisation de l’ensemble des moyens financiers à la disposition du ministère pour financer ces deux dispositifs. En 2020, la programmation des crédits devra intégrer la situation du CAS, dont le solde est ainsi limité à 5,43 M€, contre 32,98 M€ fin 2018. Le ministère, en réponse à la Cour, indique d’ailleurs que, cette année, ce solde excédentaire a été « destiné à couvrir la revalorisation au titre de 2019 de la retraite du combattant qui n’a pu être versée sur l’exercice 2019 ».
 
@@ -370,7 +350,6 @@ Les crédits budgétaires au profit de la pension militaire d’invalidité sont
 [^31]: 31 206 676 bénéficiaires d’une PMI en 2018 et 196 660 bénéficiaires en 2019, selon le service des retraites de l’État (SRE) de la direction des finances publiques qui comptabilise le tableau des pensions par taux d’invalidité. 32 À la différence de la revalorisation de la retraite du combattant qui s’effectue le plus souvent l’année suivante. 33 Le second ajustement porte sur l’année 2019.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 23 -->
 
 ##### Tableau n° 4 : wséquençage de la revalorisation du point d’indice
 
@@ -389,7 +368,6 @@ Même si ces mesures constituent des ajustements d’un faible montant, l’obli
 [^34]: 34 Suite aux arrêté du 9 novembre 2018 et du 23 octobre 2019, le point PMI au cours de l’année 2017 a ainsi fait l’objet de trois réévaluations successives, pour 2 centimes entre le 1er janvier et le 30 mars, 3 centimes entre le 1er avril et le 30 septembre et enfin 1 centime entre le 1er octobre 2017 et le 31 janvier 2019. Les services en charge de cette réévaluation ont ainsi dû recommencer trois fois le décompte des 2 016 496 bénéficiaires en 2017.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Enfin, trois dispositifs d’aides aux anciens combattants viennent compléter les allocations précitées  pour un montant total de 123,5 M€ en 2019 : la prise en charge des soins médicaux37 et appareillages38 liés aux infirmités (40,7 M€), le remboursement des réductions de transport accordées aux invalides39 (1,8 M€) et le remboursement des prestations de sécurité sociale aux invalides40 (81,1 M€). Le montant cumulé est en baisse de près de 3M€ sur l’exercice 2019 par rapport à 2018, malgré une revalorisation des tarifs des expertises PMI dont le coût est estimé à 0,3 M€ sur l’année 2019.
 
@@ -400,7 +378,6 @@ Le montant des crédits budgétaires au profit de la retraite du combattant est 
 [^35]: 35 En cas d'évolution de l'indice d'ensemble des traitements bruts de la fonction publique de l'Etat mentionné à l'article L. 125-2, la valeur du point de pension est modifiée proportionnellement à l'évolution de cet indice, à la date de cette évolution. La valeur du point de pension est fixée par arrêté conjoint du ministre chargé des anciens combattants et victimes de guerre et du ministre chargé du budget. 36 Suite aux arrêté du 9 novembre 2018 et du 23 octobre 2019, le point PMI au cours de l’année 2017 a ainsi fait l’objet de trois réévaluations successive, pour 2 centimes entre le 1er janvier et le 30 mars, 3 centimes entre le 1er avril et le 30 septembre et enfin 1 centime entre le 1er octobre 2017 et le 31 janvier 2019. Les services en charge de cette réévaluation ont ainsi dû recommencer trois fois le décompte des 2016 496 bénéficiaires en 2017. 37 Article L. 212-1 CPMIVG. 38 Article L. 213-1 CPMIVG. 39 Articles L. 251-1 à L. 251-4 du CPMIVG. 40 Article L. 232-1 CPMIVG. 41 Le nombre de bénéficiaires d’une retraite du combattant n’a pas été communiqué par le ministère des armés pour 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 25 -->
 
 ##### Tableau n° 5 : revalorisation du capital annuel de la retraite du combattant par l’arrêté du 9 novembre 2018 et l’arrêté du 23 octobre 2019
 
@@ -419,7 +396,6 @@ Le système de la rente viagère au profit des anciens combattants fonctionne à
 [^42]: 42 Lettre plafond n°1090/18/SG du 26 juillet 2018 du Premier ministre à la ministre des armées. 43 Article L. 222-2 du code de la mutualité. 44 Le nombre de bénéficiaire n’a pas été communiqué par le ministère des armées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En 2019, le mécanisme a fait l’objet de deux revalorisations, dont l’une, du fait de l’augmentation du point PMI, influe sur le montant du plafond de la majoration versée par l’État. Le montant global de cette revalorisation est estimée par le ministère des armées à 0,6 M€ pour les 40 000 crédirentiers qui sont au plafond en 2018.
 
@@ -440,7 +416,6 @@ Le dispositif d’allocation de reconnaissance ouvert depuis 200545 comprend tro
 [^45]: 45 Article 6 de la loi (ordinaire) n°2005-158 du 23 février 2005 ; il a été actualisé par l’article 223 de la loi n°2018-1317 du 28 décembre 2018 de finances pour 2019. La décision n°2010-93 QPC la déclare conforme à la constitution. 46 Dont le montant minimum à compter du 1er janvier 2019 est de 4109 €, revalorisé à 4150 € à compter du 1er octobre 2019. 47 Fixé à 30 000 €.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 27 -->
 
 Un autre dispositif, exclusif du dispositif de l’allocation de reconnaissance, est l’allocation viagère54 ouverte depuis 2016. Il comprend deux volets : une allocation de reconnaissance, qui a été l’objet de deux revalorisations en 2019 : une première revalorisation  55 pour 446 €, prévue par l’article 223.III de la loi n°2018-1317 du 28 décembre 2018 de finances pour 2019, et  une seconde, à caractère indiciaire, d’un montant de 41 € par an, qui est effective au 1er octobre 201956. L’indemnisation est versée uniquement sous forme de rente et le volet fiscal n’est pas individualisable. Il est intégré dans la mesure fiscale n°120126. Il ne bénéficie pas d’exonération de charges sociales.
 
@@ -449,7 +424,6 @@ Le décret n°2018-1320 du 28 décembre 2018 met en place pour quatre ans un nou
 48 Fixé à 20 000 € à compter du 1er janvier 2019. 49 Fixé à 2 987 € par an à compter du 1er janvier 2019, revalorisé à 3 017 € par an à compter du 1er octobre 2019. 50 L’allocation de reconnaissance passe de 2 587 € au 1er octobre 2018 à 2 987 au 1er janvier 2019. 51 Arrêté du 30 décembre 2019 fixant à compter du 1er octobre 2019 les montants de l’allocation de reconnaissance définie par l’article 6 de la loi no 2005-158 du 23 février 2005 portant reconnaissance de la Nation et contribution nationale en faveur des Français rapatriés ; le montant de la rente est ainsi revalorisé à 3 017 € au 1er octobre 2019. 52 Article 81.4° b du code général des impôts ; mesure fiscale n°120126. 53 Le 11° du I de l'article L. 136-1-3 du code de la sécurité sociale. 54 Article 133 de la loi n°2015-1785 du 29 décembre 2015 de finances pour 2016. 55 Le ministère évalue à 2,1 M€ le coût de cette revalorisation cumulée pour l’allocation de reconnaissance et l’allocation viagère. 56 Arrêté du 30 décembre 2019 fixant à compter du 1er octobre 2019 les montants de l’allocation viagère définie par l’article 133 de la loi n°2015-1785 du 29 décembre 2015 de finances pour 2016.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 que cette mesure a engendré un surcoût de 2,5 M€ sur 201957 pour 466 bénéficiaires.
 
@@ -466,7 +440,6 @@ Concernant les subventions versées aux trois associations aidées par l’ONAC-
 [^57]: 57 A priori, ce dispositif n’entre pas dans le périmètre de la dépense fiscale n° 120126 et ne fait pas l’objet d’exonération de charges sociales. 58 Article 1er du décret n° 2003-167.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 29 -->
 
 # Chapitre III
 
@@ -487,7 +460,6 @@ Source : Cour des comptes
 Selon les données extraites des documents annexés aux lois de finances, les six dépenses fiscales de la mission Anciens combattants fluctuent autour de 750 M€ depuis cinq ans. Ces dépenses fiscales sont répertoriées, d’une part dans le Tome II voies et moyens annexé annuellement au projet de loi de finances initiale et d’autre, part dans le rapport annuel de performance (RAP) de la mission, annexé annuellement au projet de loi de règlement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le coût des dépenses fiscales de la mission est particulièrement concentré autour du dispositif n°110103 relatif à la demi-part supplémentaire pour les contribuables (et les veuves) de plus de 74 ans, titulaires de la carte du combattant. Il représente plus de 72% du coût total des dépenses fiscales de la mission en 2018, en l’état des informations mentionnées dans le tome II voies et moyens du PLF 2020. Avec un montant relativement stable d’environ 550 M€ depuis trois ans, cette demi-part supplémentaire bénéficie à environ 900 000 ménages en 2018.
 
@@ -498,7 +470,6 @@ La fiabilité des informations sur les six dépenses fiscales oscille entre les 
 [^59]: 59 Dépenses fiscales n°100101, n°110103, 120126 et 120143. 60 Dépense fiscale n°520108. 61 Dépense fiscale n°520302. 62 Très bonne, bonnes, ordre de grandeur et non chiffrable.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 31 -->
 
 <!-- tableau id=p031-t198 pages=31 -->
 - **Titre** : Tableau n° 6 : degré de fiabilité des dépenses fiscales de la mission anciens combattants
@@ -522,7 +493,6 @@ Aucun indicateur permettant d’apprécier l’efficience, l’impact ou encore 
 Les indemnisations provenant des trois dispositifs du programme 167 sont inclus dans le périmètre de la dépense fiscale n° 120126 d’exonération d’imposition sur le revenu. Cette exonération se fonde sur une note de la direction de la législation fiscale du 6 octobre 2006 qui considère, par une interprétation fondée sur la nature de ces dispositifs et sur le contenu d’un rapport d’information de la commission des finances du Sénat n° 653 de 2013-2014, que les sommes versées en application des décrets n° 99-778, n° 2000-657 et n° 2004-751 rentrent dans le champ d’application du paragraphe 4° de l’article 81 du CGI. Étant donné que la dépense fiscale liée aux trois mécanismes d’indemnisation du programme 158 n’est pas actuellement individualisée mais rattachée subsidiairement au programme 169, les services du Premier ministre, la direction du budget et la direction de la législation fiscale sont favorables à identifier la part de dépenses fiscales n°120126 qui se rapporte au programme 158 et à la rattacher à ce dernier.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ## II - Les opérateurs
 
@@ -539,7 +509,6 @@ Concernant le volet dépenses des opérateurs, les dépenses concernant la masse
 [^63]: 63 Établissement public national à caractère administratif créé par la loi n°99-418 du 26 mai 1999.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 33 -->
 
 ##### Tableau n° 8 : ventilation des dépenses des opérateurs dans leur budget initial 2019
 
@@ -558,7 +527,6 @@ Enfin, la tutelle sur les opérateurs comporte une dimension de pilotage straté
 [^64]: 64 Circulaire n° 5454/SG du 26 mars 2010.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ## III - Le suivi des recommandations formulées au titre de 2018
 
@@ -577,7 +545,6 @@ La Cour considère cette recommandation comme devenue sans objet.
 Réponse : « L’ONAC-VG ne dispose pas encore d’un nouveau COP. L’INI dispose toujours d’un COP pour la période 2017-2021. L’OL-CNCCL dispose d’un projet d’établissement qui – au regard de la taille de l’opérateur – équivaut à un COP et qui a été établi pour la période 2017-2022, en liaison avec le Conseil national des communes « Compagnon de la Libération » (CNCCL) et son délégué national. Ce projet est centré sur la présentation de la politique générale qui sera suivie à moyen terme par l’Ordre et sur ses orientations stratégiques principales : - Renforcer les activités de l’Ordre liées au devoir de mémoire, - Faire rayonner son musée, - Mettre en valeur et préserver son patrimoine, - Consolider les actions de secours pour les ayants droit (OL et médaille de la Résistance), - Développer des partenariats structurants avec les acteurs ayant des objectifs convergents de transmission de la mémoire combattante et de celle de la Résistance, et enfin, renforcer les liens avec la jeunesse.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 35 -->
 
 A chaque conseil d’administration, l’Ordre rend compte de sa performance auprès de son conseil d’administration. »
 
@@ -598,7 +565,6 @@ Réponses : « Les indemnités versées résultant des trois dispositifs sont ex
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 \9. Rattacher les dépenses fiscales afférentes aux exonérations des indemnités versées aux victimes des essais nucléaires français et à leurs ayants droit au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement », placée sous le contrôle du Premier ministre
 
@@ -619,7 +585,6 @@ La Cour considère cette recommandation comme un refus de mise en œuvre.
 ##### 4. Actualiser le contrat d’objectifs et de performance de l’ONAC-VG. (réitérée) (SGA).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 37 -->
 
 <!-- tableau id=p037-t166 pages=37 -->
 |  | Annexe n° 1 : liste des abréviations |

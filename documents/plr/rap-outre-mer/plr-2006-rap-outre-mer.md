@@ -96,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Outre-mer 7 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -133,7 +132,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -157,7 +155,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Outre-mer 9 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -190,7 +187,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Programme n° 138 Emploi outre-mer 11 -->
 
 ### PROGRAMME 138
 
@@ -209,7 +205,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Emploi outre-mer Programme n° 138 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -230,7 +225,6 @@ Le programme a été géré, comme prévu, au travers de deux budgets opération
 - Action 1 : abaissement du coût du travail et dialogue social a) L’abaissement du coût du travail Réalisé par une réduction structurelle du montant des cotisations de sécurité sociale en application de la loi du 21 juillet 2003 de programme pour l’outre-mer qui a complété et étendu la loi du 13 décembre 2000 d’orientation pour l’outre-mer, il a représenté, avec 829 M€, l’essentiel des dépenses du programme 138. Le remboursement des cotisations aux organismes de sécurité sociale s’est effectué sur la base des conventions conclues en début d’année avec l’ACOSS et la CCMSA. Les remboursements ont été également réalisés au profit de l’ENIM (marins) et de la caisse de prévoyance de Saint-Pierre-et-Miquelon. Le ministère de l’outre-mer a procédé à la première évaluation du dispositif, conformément à la loi du 21 juillet 2003. Outre une étude menée avec un consultant sur la perception des effets du dispositif par les entreprises et quelques autres acteurs socio-économiques, une étude a été réalisée en partenariat avec l’ACOSS. Un audit de modernisation, qui a formulé diverses propositions sur l’évolution du dispositif, est venu alimenter les travaux de la commission parlementaire d’évaluation, dont la mission a également porté sur la défiscalisation outre-mer. L’application simultanée d’autres dispositifs d’aides publiques rend difficile cet exercice d’évaluation de l’impact du régime d’exonérations particulier de l’outre-mer. Toutefois, la forte augmentation de la création d’entreprises et de la création d’emplois constatée depuis l’entrée en vigueur de la loi du 13 décembre 2000, qui a créé le dispositif en vigueur, l’écart considérable d’évolution de l’emploi entre métropole et outre-mer, dans les secteurs d’activité et les tailles d’entreprises entrant dans le champ des exonérations, la progression sensible des effectifs du secteur du transport aérien depuis que celui-ci est entré dans le champ des secteurs éligibles aux exonérations, témoignent de l’effet tout à fait positif joué par ce dispositif sur la dynamique des économies locales. Le ministère de l’outre-mer lance en 2007 une étude économétrique qui cherchera à mieux isoler l’impact des exonérations. L’ensemble de ces travaux permettra aux pouvoirs publics d’envisager les évolutions de ce dispositif.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 138 Emploi outre-mer 13 -->
 
 ### b) L’amélioration du dialogue social
 
@@ -239,7 +233,6 @@ Les collectivités d’outre-mer ont fréquemment de réelles difficultés à g�
 - Action 2 : mesures d’insertion et aides directes à l’emploi En complément au dispositif général de baisse du coût du travail, diverses mesures ciblées au bénéfice des catégories les plus éloignées de l’emploi ont été mises en œuvre. Parmi les publics prioritaires figurent les demandeurs d’emploi de longue et de très longue durée (respectivement demandeurs d’emploi depuis 12 à 36 mois, et plus de 36 mois). Ces deux catégories représentaient en effet 41,9 % de la demande d’emploi à fin décembre 2005 (contre 30,9 % en métropole). Les meilleurs résultats se situaient en Guyane et à la Réunion (34,7 % et 36,8 %) alors que les Antilles présentaient des pourcentages plus préoccupants (45,4 % en Martinique et 47,9 % en Guadeloupe). La stabilité, voire la progression en un an du nombre de chômeurs de longue durée, révèlent la difficulté à réduire ces taux. La Guadeloupe accuse une hausse de 2,4 % et la Martinique de 2,6 %. Les résultats sont plus encourageants à la Réunion, où le nombre de demandeurs de longue durée est stable, et en Guyane où il régresse de 3,1 %. Il faut toutefois souligner que l’action menée en faveur de l’emploi et de l’insertion professionnelle de ces publics s’est avérée probante puisque leur intégration dans le dispositif du contrat d’accompagnement dans l’emploi a largement dépassé les objectifs. La part des demandeurs d’emploi de longue durée sur l’ensemble des bénéficiaires a ainsi atteint 43,3 % par rapport à une prévision de 29 %. En revanche, la part des bénéficiaires du RMI est restée faible. Ces données doivent être mises en perspective par rapport à l’ensemble des politiques publiques de l’État : un nombre important de contrats d’avenir, qui visent les mêmes publics (11 379 contrats), a été conclu outre-mer, avec un financement provenant du ministère de l’emploi. Conformément aux orientations retenues, la priorité a été donnée par l’ensemble des responsables de BOP aux mesures en secteur marchand, qui ont représenté 42 % des mesures réalisées. Le contrat d’accès à l’emploi (CAE-DOM) marchand s’inscrit cependant en deçà des résultats attendus.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Emploi outre-mer Programme n° 138 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 Ces résultats témoignent d’une relative sous-consommation des mesures prévues, notamment celles du contrat d’accompagnement dans l’emploi (73,4 %) et du contrat d’insertion par l’activité (70,9 %), pour au moins trois facteurs : le faible nombre de CAE est explicable par la première année de mise en œuvre de ce dispositif outre-mer ; le recours aux CIA reste concurrencé par celui aux contrats d’avenir, financés par le ministère de l’emploi et qui s’adressent aux mêmes publics, les allocataires du RMI ; enfin, des moyens ont été redéployés en raison du surcoût, constaté en gestion, du congé solidarité. Ce surcoût a deux explications : un nombre accru de bénéficiaires du fait de la durée de prise en charge, et l’effet d’appel généré par l’extinction du dispositif au 31 décembre 2006 (un dispositif aménagé a toutefois été mis en place pour l’année 2007). Outre le congé solidarité précité, ont été mobilisés en faveur de l’entrée des jeunes sur le marché de l’emploi le dispositif FIM et celui du PIJ mobilité. A cet égard, l’analyse des chiffres relatifs à la demande d’emploi de ces catégories, qui ne révèle pas d’amélioration sur un an, doit être présentée avec prudence, ce public mouvant étant difficile à appréhender dans les statistiques ultramarines. Le programme englobe également les moyens du Service militaire adapté (SMA). Le dispositif du SMA favorise l’insertion professionnelle des jeunes ultramarins de moins de 25 ans, en situation particulièrement difficile. Implanté dans les DOM, les COM et en Nouvelle-Calédonie, le SMA alterne formation militaire et professionnelle, dans des structures militaires. Sa performance est mesurée par le taux d’insertion des volontaires en fin de contrat (la durée de ce dernier varie de 12 à 18 mois).
 
@@ -266,7 +259,6 @@ Le ministère de l’outre-mer s’est attaché dès le début de l’exercice �
 - INDICATEUR 3.1 : Pourcentage des publics prioritaires qui bénéficient, 6 mois après la sortie de la mesure, d’une solution durable au regard de l’emploi.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 138 Emploi outre-mer 15 -->
 
 - INDICATEUR 3.2 : Part des publics prioritaires demandeurs d’emploi de longue durée dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer - INDICATEUR 3.3 : Part des publics prioritaires allocataires du RMI dans les bénéficiaires des contrats aidés CES,
 
@@ -283,7 +275,6 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 - INDICATEUR 5.1 : Taux d’insertion des volontaires en fin de contrat.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Emploi outre-mer Programme n° 138 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -326,7 +317,6 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 138 Emploi outre-mer 17 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -351,7 +341,6 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Emploi outre-mer Programme n° 138 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -368,7 +357,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 138 Emploi outre-mer 19 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -385,7 +373,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Emploi outre-mer Programme n° 138 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -425,7 +412,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 138 Emploi outre-mer 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -469,7 +455,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Emploi outre-mer Programme n° 138 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -509,15 +494,12 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 138 Emploi outre-mer 23 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Emploi outre-mer Programme n° 138 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Emploi outre-mer Programme n° 138 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -538,7 +520,6 @@ Action n°01 (66,98%)
 Action n°02 (33,02%)
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 138 Emploi outre-mer 25 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -553,7 +534,6 @@ ACTION n° 01 : Abaissement du coût du travail et dialogue social
 ACTION n° 02 : Mesures d’insertion et aides directes à l’emploi
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -574,12 +554,10 @@ En premier lieu, il faut constater l’écart important existant entre les indic
 [^2]: 2 « Les dispositions des articles L.752-3-1 du code de la sécurité sociale, L.762-4 du code rural et 3 de la loi n° 2000-1207 du 13 décembre 2000 font l’objet d’une évaluation tous les trois ans, notamment pour ce qui concerne leurs effets en termes de créations d’emplois. Les conclusions de cette évaluation, transmises au Parlement, peuvent amener à revoir les niveaux d’exonération et les secteurs bénéficiaires.»
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 138 Emploi outre-mer 27 -->
 
 -une exploitation des données fournies par l’INSEE relatives à la distribution des salaires par niveau dans les entreprises bénéficiaires du dispositif. Les conclusions de ces travaux apportent une certaine lisibilité sur les effets de la politique d’exonération menée depuis 2001 notamment en matière d’emploi. En effet, l’étude des données fournies par l’ACOSS montre une création importante d’emplois entre 2001 et 2005, beaucoup plus forte qu’en métropole, particulièrement dans les secteurs exonérés et dans les petites et très petites entreprises. Elle révèle ainsi un phénomène d’accélération en 2001, année d’entrée en vigueur de la loi d’orientation pour l’outre-mer. En outre, si l’on compare l’année 2000, dernière année d’application du dispositif PERBEN, à l’année 2005, dernière année pour laquelle on dispose d’informations relatives à l’effectif moyen des entreprises, on constate une progression sensible des effectifs, supérieure à 14 %, dans l’ensemble des entreprises outre-mer. Cette progression est de 15,5 % dans les entreprises qui bénéficient des exonérations, soit 2,79 points de plus que dans les entreprises non exonérées, considérées indistinctement ; l’essentiel de cette progression a eu lieu en 2001, année où les effectifs des entreprises exonérées progressent de plus de 10 %. Durant la même période, en métropole, la progression des effectifs dans l’ensemble des entreprises est environ trois fois moins élevée (+ 5 %), quasiment nulle dans les secteurs d’activité, qui, dans les DOM, bénéficient des exonérations, et de 10 % dans les autres secteurs. Les effectifs des établissements métropolitains de moins de 11 salariés progressent de 1,5 %, entre 2000 et 2005, alors que la progression est de 22,5 % dans les DOM, dont 15,2 % en 2001. L’analyse des données par secteur d’activité révèle des situations contrastées : - L’agriculture (- 11,4 %), l’hôtellerie-restauration de tourisme (- 7 %), les transports terrestres et maritimes (- 2,7 %) voient leurs effectifs diminuer dans la période. - Tous les autres secteurs progressent, parfois de façon spectaculaire (pêche et aquaculture doublent leurs effectifs, mais à partir d’une base très réduite, les entreprises du BTP de moins de 50 salariés augmentent leurs effectifs de 33 % alors que celles de plus de 50 connaissent une grande stabilité, l’hôtellerie-restauration non classée de 26 %, les technologies de l’information et de la communication (TIC) de 25 %. Le cas particulier du transport aérien, régulier et non régulier, qui augmente ses effectifs de 43 % et 32 %, respectivement, doit être mis en relation avec l’intervention de la loi de programme pour l’outre-mer, car l’essentiel de l’accroissement est constaté en 2003 et 2004. Les industries manufacturières et extractives, gros fournisseurs d’emplois, voient leurs effectifs progresser respectivement de 8,2 % et 12,5 %. Dans les secteurs employant les plus gros contingents de salariés (entreprises de BTP employant moins de 50 salariés, industries manufacturières), l’écart entre la métropole et les DOM, en faveur de ces derniers, est sensible, à l’exception toutefois de l’hôtellerie et de la restauration classées, qui continuent à perdre du terrain outre-mer, alors que les effectifs progressent de 12 % en métropole. L’analyse des données par région donne également un éclairage intéressant : - à la Réunion, la progression de l’emploi se fait de façon à peu près homogène entre entreprises des secteurs d’activité exonérés et entreprises de moins de 11 salariés (respectivement + 21% et + 25 %), - en revanche, les résultats sont extrêmement contrastés dans les départements français d’Amérique, où la progression dans les entreprises des secteurs exonérés est faible (+ 4 % en Guadeloupe, + 3 % en Martinique, et quasiment nulle en Guyane), alors qu’elle est très forte dans les entreprises de moins de 10 salariés (Guadeloupe : + 22 %, Martinique : + 18 % et Guyane : + 19 %). Le dispositif d’exonérations de cotisations est un dispositif qui présente une certaine inertie dans l’évolution de sa mise en œuvre, qui conduit à analyser avec prudence les données d’une année prise isolément. Pour ces raisons, et parce que nous ne disposons pas encore des résultats détaillés de l’année 2006, il est difficile de tirer des conclusions plus précises à ce stade.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ### OBJECTIF n° 2 : Encourager les jeunes à la création de leur propre emploi par la création d’entreprises durables (du point de vue du citoyen)
 
@@ -606,7 +584,6 @@ Le ministère de l’outre-mer met en œuvre un dispositif spécifique d’aide 
 Commentaires techniques : Une solution durable au regard de l’emploi est un CDD supérieur à 6 mois, un CDI ou une action de formation qualifiante.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 138 Emploi outre-mer 29 -->
 
 L’indicateur est en construction et nécessite la définition d’un dispositif spécifique regroupant des éléments détenus par différents opérateurs. Un travail est en cours associant les partenaires concernés : CNASEA (Centre national pour l’aménagement des structures des exploitations agricoles), ANPE (Agence nationale pour l’emploi), DGEFP (Délégation générale à l’emploi et à la formation professionnelle du ministère de l’emploi, de la cohésion sociale et du logement) et DARES (Direction de l’animation de la recherche, des études et des statistiques du ministère de l’emploi, de la cohésion sociale et du logement). Par ailleurs, l’exploitation de différents fichiers comportant des données nominatives implique également d’obtenir l’autorisation de la CNIL.
 
@@ -639,7 +616,6 @@ Commentaires techniques : L’indicateur concerne les quatre DOM et Saint-Pierre
 - dans le secteur marchand : les CAE marchand, dispositif spécifique aux DOM et à Saint-Pierre-et-Miquelon. Or à compter du 1er janvier 2006, les CES et les CEC ont été remplacés dans les DOM et à Saint-Pierre-et-Miquelon, comme en métropole, par les CAE non marchand. En revanche, les CES et CEC sont maintenus à Mayotte. La source des données prévue par le PAP 2006 pour calculer la valeur de cet indicateur était l’extranet Syracuse, système d’information développé par le ministère de l’emploi, du travail et de la cohésion sociale. Or la suppression des CES et CEC depuis 2005 pour la métropole et de 2006 pour les DOM a conduit à la mise en place d’un nouvel extranet : Eurcinet, partagé entre l’ANPE et le CNASEA pour assurer le suivi des données relatives aux CAE et aux contrats d’avenir dans le cadre de l’enveloppe unique régionale. De ce fait, les données précédemment suivies dans l’extranet Syracuse ont été arrêtées à la date du 31 décembre 2005.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Le chiffre de la réalisation 2006 indiqué ci-dessus provient donc d’Eurcinet et ne porte que sur les mesures du CAE non marchand. En ce qui concerne les CAE en secteur marchand, un dispositif particulier destiné à reprendre leur suivi sur Syracuse est en cours de développement en concertation avec le ministère de l’emploi, du travail et de la cohésion sociale et le CNASEA. ANALYSE DES RÉSULTATS
 
@@ -660,7 +636,6 @@ Les demandeurs d’emploi de longue durée (DELD) et les allocataires du RMI fon
 Commentaires techniques : L’indicateur concerne les quatre DOM, Saint-Pierre-et-Miquelon et Mayotte. L’indicateur est calculé à partir des données des tableaux de bord relatifs au suivi du nombre des mesures renseignées par les directions du travail, de l’emploi et de la formation professionnelle (DTEFP) et par le département de l’emploi, de la formation et de l’insertion (DEFI) du ministère de l’outre-mer.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 138 Emploi outre-mer 31 -->
 
 <!-- tableau id=p031-t166 pages=31 -->
 - **Titre** : INDICATEUR 4.2 : Pourcentage d’évolution du rapport entre les crédits des mesures d’aides à l’emploi du secteur marchand et les mesures d’aides à l’emploi du secteur non marchand
@@ -679,7 +654,6 @@ Le ministère de l’outre-mer entend privilégier le recours aux mesures aidée
 - s’agissant des CIA, leur utilisation est concurrencée par celle des contrats d’avenir, que finance le ministère de l’emploi et qui concernent les mêmes publics, à savoir les allocataires du RMI. L’indicateur 4-2 illustre aussi l’effet d’une croissance de la consommation des crédits relatifs au secteur marchand, principalement expliquée par le coût du congé solidarité dont le nombre cumulé de bénéficiaires s’est accru d’année en année, du fait de la durée importante de prise en charge.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Cependant, les enseignements des deux indicateurs sont en partie altérés par le mode de financement des CAE en 2006. En plus des crédits du ministère de l’outre-mer qui ont été affectés par les gestionnaires à ce dispositif, le ministère de l’emploi a attribué aux départements d’outre-mer une dotation de 10 000 contrats, complétée en début d’année 2006, de 4 000 contrats supplémentaires au bénéfice de la Réunion. Ces moyens ont mécaniquement conduit les directions du travail, de l’emploi et de la formation professionnelle à réorienter une partie des crédits attribués par le ministère de l’outre-mer vers d’autres mesures, principalement dans le secteur marchand. OBJECTIF n° 5 : Assurer la réussite du parcours de formation socio-éducative et professionnelle des volontaires du SMA (du point de vue du citoyen)
 
@@ -696,7 +670,6 @@ Commentaires techniques : L’indicateur est renseigné à partir du tableau de 
 L'action du SMA se caractérise par l'association d'une formation à caractère éducatif et citoyen, nécessaire à l'acquisition d'un «référentiel de comportement», avec une formation professionnelle aussi concrète que possible, afin de ne pas replacer les jeunes dans un système éducatif où ils ont déjà échoué. Elle est renforcée par l'accompagnement permanent des volontaires, basé en partie sur l'internat et sur un suivi individualisé. Le SMA s’est fixé un objectif d’amélioration forte de l’indicateur du « Taux d’insertion des volontaires en fin de contrat » avec une prévision 2006 de 70 % et une cible pluriannuelle fixée en 2008 à 80 %. Les résultats constatés sont conformes à cet objectif. Le taux d’insertion des volontaires du SMA est passé de 65 % en 2004 à 71,2 % en 2005 et 76,5 % en 2006, c’est-à-dire que la réalisation 2006 est significativement supérieure à la prévision 2006 (+ 6 points) et tend d’ores et déjà à se rapprocher du niveau de la cible (80 % en 2008). Malgré des contraintes telles que la crise du chikungunya à la Réunion et à Mayotte, la bonne performance des unités du SMA est avant tout l’aboutissement d’une exploitation constante par le SMA des résultats des différents indicateurs opérationnels de pilotage. Sur un plan structurel, ceci s’est traduit par une meilleure adéquation des filières de formation aux bassins d’emploi, par le développement de nouveaux parcours d’insertion et par un recrutement plus conforme aux capacités futures d’embauche. Enfin, la normalisation de la qualité de la formation sous forme d’un certificat d’aptitude personnelle à l’insertion (CAPI) remis à chaque stagiaire a vraisemblablement augmenté la plus-value du SMA et facilité l’insertion. Cette performance relève aussi, dans une moindre mesure, d’une meilleure conjoncture comme par exemple la reprise économique dans les métiers du bâtiment et des opportunités dans de nouveaux métiers révélés, par exemple, lors de la crise du chikungunya. Dans le cas d’espèce, l’insertion des volontaires à La Réunion est passée de 73 % à 78 % et représente à elle seule 1 % de la progression de l’indicateur stratégique de performance.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 33 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -734,7 +707,6 @@ L'action du SMA se caractérise par l'association d'une formation à caractère 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p034-t143 pages=34 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -780,7 +752,6 @@ L’article 4 de l’arrêté du 30 septembre 1991 portant mission et organisati
 1464 entrées ont été réalisées en 2006, dont 1 186 volontaires, 264 fonctionnaires et contractuels militaires et 14 fonctionnaires civils de catégorie C. Le solde des entrées et sorties s’établit donc à 99 en 2006.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 35 -->
 
 <!-- tableau id=p035-t113 pages=35 -->
 |  | Sorties › Prévu | Sorties › Réalisé | Entrées › Prévu | Entrées › Réalisé |
@@ -822,7 +793,6 @@ Les principales mesures catégorielles ministérielles mises en 2006 ont été d
 - des mesures statutaires (revalorisation de la solde des volontaires et des ouvriers d’État) : 248 205 € - des mesures indemnitaires (revalorisation des indemnités pour charges militaires) : 265 181 € GLISSEMENT-VIEILLESSE-TECHNICITE En 2006, le GVT positif est estimé à 1,3%, ce qui a représenté une progression de la masse salariale de 300 827 € (hors indemnités et contributions employeur au CAS Pensions). En 2006, le GVT négatif est estimé à 5,7%, ce qui a représenté une diminution de la masse salariale de 151 871 € (hors indemnités et contributions employeur au CAS Pensions).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
@@ -841,7 +811,6 @@ Au cours de l’exercice 2006, l’engagement de la totalité des enveloppes d�
 Les dotations globales d’AE et de CP ouvertes en LFI 2006 pour assurer le financement de l’action 1 du programme 138 ont été modifiées en cours de gestion 2006, compte tenu des éléments suivants : - le transfert d’une enveloppe de 37 M€ en AE et en CP de l’action 1 vers l’action 2 de ce programme par décision du Gouvernement ; - l’inscription d’un crédit de 4 122 184 € au titre des reports de crédits de 2005, dont 3,99 M€ au titre de la compensation des exonérations de charges patronales de cotisations sociales ; - l’annulation en cours de gestion d’un crédit global de 16 M€ en AE et en CP, au niveau du programme, à hauteur de 6,85 M€ sur les crédits de cette action, dans le cadre de la préparation de la loi de finances rectificative. Comme indiqué précédemment, une partie des AE engagées en cours de gestion 2006 pour prendre en compte le caractère pluriannuel des dispositifs et assurer ainsi le financement des contrats déjà signés au cours des prochains exercices budgétaires, a fait l’objet d’une anomalie de traitement lors de l’opération de bascule intervenue dans le logiciel ACCORD-LOLF en début d’exercice 2007. La part de ces crédits qui se rapporte à l’action 1 du programme 138 s’élève à 4 225 175 €. Par ailleurs, en cours d’exercice 2006, il a été procédé à diverses modifications de la nomenclature budgétaire arrêtée dans le cadre de la LFI 2006. Une part importante des crédits ouverts au titre de l’action 1 du programme 138 a ainsi été consommée à partir de catégories différentes de celles prévues initialement. De ce fait, les résultats observés en ce qui concerne les prévisions LFI de dépenses et les consommations constatées témoignent d’un écart important avec des montants excédentaires ou déficitaires selon les mouvements opérés en cours de gestion. Enfin, un certain nombre d’erreurs de saisie effectuées par les gestionnaires locaux contribue à accentuer ces écarts.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 37 -->
 
 <!-- tableau id=p037-t174 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -868,7 +837,6 @@ Les dotations globales d’AE et de CP ouvertes en LFI 2006 pour assurer le fina
 L’exercice 2006, 1ère année d’exécution de la LOLF, a conduit à la mise en place d’enveloppes d’AE et de CP en matière de crédits d’intervention qui jusqu’alors fonctionnaient en DO (dépenses ordinaires). La prise en compte du caractère pluriannuel de la plupart des dispositifs financés sur les crédits du programme 138 a impliqué l’ouverture, en LFI 2006, d’enveloppes d’AE nettement supérieures à celles des CP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -907,7 +875,6 @@ Le montant constaté, en ce qui concerne les CP, correspond aux frais de gestion
 L’essentiel des crédits de l’action 1 du programme 138 correspond à la compensation des exonérations de cotisations patronales de sécurité sociale. L’écart constaté entre les prévisions définies en LFI 2006 et les consommations constatées en fin d’exercice résulte principalement des modifications de la nomenclature budgétaire qui ont été effectuées en cours de gestion. En effet, l’imputation des crédits destinés au financement de la compensation des exonérations de cotisations de charges patronales de sécurité sociale et prévus initialement en catégorie 64 « transferts aux autres collectivités » a été effectuée, lors de leur ordonnancement, en catégorie 62 « transferts aux entreprises ». De ce fait, les montants inscrits en LFI 2006 au titre des transferts aux entreprises et des transferts aux autres collectivités ont été complètement inversés au niveau de leur consommation.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 39 -->
 
 Selon les dispositions de l’article L131-7 du code de la sécurité sociale qui prévoient que l’État est tenu de compenser aux organismes de sécurité sociale les sommes dont ils n’ont pu être crédités du fait de la mise en œuvre d’une politique d’exonérations, une dotation de 830 M€ en AE et en CP a été prévue en gestion 2006 afin d’assurer le financement de l’ensemble des exonérations de cotisations patronales de sécurité sociale à savoir celles prévues par la loi du 21 juillet 2003 de programme pour l’outre-mer, ainsi que celles afférentes aux contrats d’accès à l’emploi (article 832-2 du code du travail) et aux contrats de retour à l’emploi. Cette dotation a permis de respecter les termes des conventions État-ACOSS et État-CCMSA qui prévoyaient le versement de 746 M€ en AE et en CP en faveur de l’ACOSS et de 36 M€ en AE et en CP au bénéfice de la CCMSA au titre de cet exercice 2006. Par ailleurs le financement de ce même type de dépenses mais dans des proportions moindres, soit auprès d’autres opérateurs à savoir l’ENIM (cf. convention État–ENIM du 27 mai 2005) et la caisse de prévoyance de Saint-Pierre-et-Miquelon (CPS), soit pour d’autres opérations comme celles des exonérations liées aux contrats d’accès à l’emploi (CAE-DOM) et aux contrats de retour à l’emploi (CRE) également versées à l’ACOSS, a également été effectué. Enfin un disponible de fin de gestion a permis le versement de 6 105 413 € à l’ACOSS au titre d’un règlement complémentaire sur l’exercice 2005. Au total, le montant global des crédits versés par l’État au titre de la compensation des exonérations de cotisations patronales de sécurité sociale pour 2006 s’est élevé à 829 409 665 € en AE et en CP, entièrement inscrits en catégorie 62 « transferts aux entreprises ».
 
@@ -933,7 +900,6 @@ Dans son volet création d'entreprise, tel qu’il résulte de l’art L.832-6 d
 Ce dispositif se décline en trois catégories distinctes : - les primes à la création d’emploi dans les départements d’outre-mer et à Saint-Pierre-et-Miquelon (art L.832-7 du code du travail) qui sont versées à l’employeur : 1 357 600 € en AE et 989 049 € en CP ont été utilisés en 2006 pour le financement de 342 primes,
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 -la prime à la création d’emploi en faveur des jeunes à Mayotte (PEJ) : mise en place par la loi du 21 juillet 2003 de programme pour l’outre-mer, ce dispositif vise à encourager la création d’emploi au bénéfice des jeunes dans le secteur marchand. L’aide versée à l’entreprise est définie sur une durée globale de trois ans, assortie d’un taux dégressif. Compte tenu d’une mise en place effective de ce dispositif en 2005, le nombre d’entreprise ayant conclu une convention reste encore modeste en 2006. 19 nouveaux jeunes ont intégré ce dispositif en 2006, portant ainsi à 39 le nombre total de bénéficiaires, pour un coût global de 22 891 € en AE et de 22 704 € en CP. - les primes à la création d’emplois aux îles Wallis et Futuna : mise en place par l’article 16 de la loi du 21 juillet 2003 de programme pour l’outre-mer, afin d’encourager la création d’emploi dans le secteur privé, cette aide s’inscrit sur une durée de trois ans avec un taux dégressif. 9 jeunes ont bénéficié de cette mesure en 2005, une vingtaine l’ont été au titre de l’exercice 2006. Ce dispositif dont la gestion est entièrement déconcentrée a utilisé une dotation budgétaire de 19 212 € en AE et en CP. Les mesures de restructurations en faveur des entreprises en difficulté
 
@@ -944,7 +910,6 @@ Ces actions menées en matière de structuration du dialogue social outre-mer vi
 Le ministère de l’outre-mer a intensifié en 2006 son action en direction de l’évaluation des politiques qu’il met en œuvre, notamment pour satisfaire pleinement aux obligations d’évaluation triennale prévues par l’article 5 de la loi du 21 juillet 2003 de programme pour l’outre-mer.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 41 -->
 
 Au cours de 2006, plusieurs actions d’évaluation des politiques d’exonérations de cotisations sociales ont été lancées. Les deux plus importantes ont été conduites avec un consultant d’une part, avec l’agence centrale des organismes de sécurité sociale (ACOSS) d’autre part.
 
@@ -991,7 +956,6 @@ Données service gestionnaire du SMA La dotation LFI 2006 pour le SMA a fait l�
 - un exercice de fongibilité vers le titre 5 du SMA pour 944 366 € en AE et CP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Une fois tenu compte de ces mouvements, l’assiette de la dépense de fonctionnement du SMA s’élève à 18 725 563 € en AE et en CP. Le taux de consommation des AE est de 99,7 % et celui des CP de 98,7 %. Les prévisions de produits de fonds de concours ont été dépassées de 16%. Toutefois, 2 271 061 € ont été rattachés tardivement et feront l’objet de reports en 2007. Hormis ces fonds tardifs, la totalité des AE et CP provenant des fonds de concours ont été consommés. Enfin, des erreurs d’imputation de dépenses d’investissement (imputées en titre 3 au lieu du titre 5) conduisent à un écart de – 94 053 € en AE et + 1 872 777 € en CP entre le montant des dépenses de fonctionnement du SMA retracé dans les tableaux du RAP et celui déterminé par le ministère.
 
@@ -1018,7 +982,6 @@ En ce qui concerne les dépenses de fonctionnement imputées en titre 3, il ne d
 - les dépenses de fonctionnement autres que celles de personnel : hors SMA, elles ne concernent au titre du programme 138 que les dépenses relatives au financement des frais de gestion versés au CNASEA chargé d’assurer la gestion de différents dispositifs en faveur de l’emploi à savoir : les contrats emploi-solidarité (CES), les contrats emploi-consolidé (CEC), les contrats d’accompagnement dans l’emploi (CAE), les contrats emploi-jeunes (CEJ), les contrats d’accès à l’emploi (CAE-DOM), les projets initiative jeune (PIJ) et enfin la formation individualisée en mobilité
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 43 -->
 
 (FIM), conformément aux dispositions de la convention ETAT-CNASEA du 6 février 2006 relative à la gestion des mesures d’aide à l’emploi et à la qualification professionnelle mises en place dans les départements et les collectivités d’outre-mer. Par ailleurs, les dépenses relatives au versement de subventions à des GIP tel celui constitué dans le cadre du programme « cadres-avenir » en Nouvelle-Calédonie (6 838 508 € en AE et 5 400 000 € en CP) ou celui relatif à l’agence nationale de lutte contre l’illettrisme (ANLCI, pour 45 000 € en AE et en CP), ont également été imputées sur du titre 3 alors que ces crédits ont été ouverts en LFI sur du titre 6.
 
@@ -1040,7 +1003,6 @@ La dotation LFI 2006 pour le SMA a fait l’objet des modifications majeures sui
 -des reports de crédits de 2005 pour 540 397 € en AE et 646 080 € en CP ; - un exercice de fongibilité des crédits vers d’autres titres et BOP pour 1 909 500 € en AE et 1 152 000 € en CP ; - un exercice de fongibilité asymétrique de 860 969 € en AE et en CP ; - un exercice de fongibilité en provenance du titre 3 du SMA pour 944 366 € en AE et CP. En conséquence, les crédits programmés d’investissement pour le SMA s’élèvent à 19 436 232 € en AE (soit + 2,3% par rapport à la LFI) et 10 199 415 € en CP (soit + 15%). Les AE non affectées sont estimées à 6 069 € et les AE affectées non engagées s’élèvent à 7 185 832 €. En définitive, la consommation d’AE s’est élevée à 12 244 331 €. Ces derniers représentent 37% des crédits réellement disponibles et concernent une très lourde opération pluriannuelle de mise aux normes antisismiques des bâtiments du SMA aux Antilles et des redéploiements de crédits consécutifs à une restructuration du SMA en Guyane. La consommation des CP s’est élevée à 8 795 725 €, les CP non-consommés étant évalués à 1 403 690 €, soit 14% environ des dotations disponibles, ce qui s’explique par des décalages dans les livraisons de matériels ou la réception de travaux. Les prévisions de produits de fonds de concours n’ont pas été réalisées : 302 724 € en AE et 576 407 € en CP, soit pour des retards de demandes de remboursement, soit en raison de l’abandon des projets visés. La participation de la région Réunion à des travaux d’amélioration de bâtiments vie des volontaires (120 000 € en AE) a été engagée mais non consommée en CP. Les autres fonds reçus (182 724 € en AE et 456 407 € en CP) n’ont pas été consommés en raison d’une mise en place tardive. Ils ont été reportés en 2007. Enfin, des erreurs d’imputation de dépenses d’investissement (imputées en titre 3 au lieu du titre 5) conduisent à un écart de + 123 739 € en AE et – 1 872 705 € en CP entre les données retracées dans les tableaux du RAP et celles constituées par le ministère. Pour les 9 formations du SMA, l’investissement en équipement porte sur 92 véhicules divers de transport et de formation professionnelle (pour une prévision initiale de 47 véhicules). Cet effort très significatif a été favorisé par les opérations de fongibilité décrites ci-dessus, permettant soit des mises aux normes (véhicules de transport), soit des renouvellements. Globalement le parc roulant (800 véhicules environ) a été renouvelé à hauteur de 11%. Dans le domaine de l’infrastructure, 59 opérations (au lieu de 38 initialement prévues) ont été engagées ou terminées en 2006 pour de la mise aux normes ou de la réfection, soit 5 à 6 opérations par formation. Deux opérations cofinancées avec le FEDER ont commencé (Guadeloupe et Réunion). Le coût des travaux oscille entre 15 000 € et 300 000 €.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p044-t362 pages=44 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1058,7 +1020,6 @@ Les dotations globales d’AE et de CP ouvertes en LFI 2006 pour assurer le fina
 -du transfert déjà indiqué dans les résultats de l’action 1 d’un crédit de 37 M€ de l’action 1 vers l’action 2 ; - de l’inscription d’un crédit de 1 M€ en faveur de la Réunion au titre de la lutte contre le chikungunya ; - de l’annulation de 16 M€ en AE et en CP sur le programme 138 dont une grande partie sur l’action 2, dans le cadre de la loi de finances rectificative ; - du redéploiement au terme d’un mouvement de fongibilité asymétrique d’un crédit de 2 739 760 € en AE et en CP du titre 2 vers le titre 6. Comme précisé précédemment, une partie des AE engagées en cours de gestion 2006 pour prendre en compte le caractère pluriannuel des dispositifs et assurer ainsi le financement des contrats déjà signés au cours des prochains exercices budgétaires, a fait l’objet d’une anomalie de traitement lors de l’opération de bascule intervenue dans le logiciel ACCORD-LOLF en début d’exercice 2007. La part de ces crédits qui se rapporte à l’action 2 du programme 138 s’élève à 120 961 156 €. Reconduits en gestion 2007 au titre des reports, ils permettront d’assurer le financement des contrats pour lesquels ils avaient été prévus, mais ils s’inscrivent en exécution 2006, dans l’écart constaté de 125 M€ entre les crédits ouverts en LFI et les consommations réalisées. Par ailleurs, en cours de gestion 2006, il a été procédé à diverses modifications de la nomenclature budgétaire arrêtée dans le cadre de la LFI 2006. Une part importante des crédits ouverts au titre de l’action 2 du programme 138 a été consommée à partir de catégories différentes de celles prévues initialement. Les écarts observés au niveau de l’utilisation par catégories, par rapport à la LFI 2006, résultent en grande partie de ces modifications, le reliquat provenant d’erreurs de saisie effectuées par les gestionnaires locaux.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 45 -->
 
 Les différentes mesures d’insertion et aides directes à l’emploi, qui visent à favoriser l’insertion professionnelle des publics les plus menacés par la précarité, comprennent des aides à l’emploi dans le secteur marchand et dans le secteur non marchand, ainsi que des aides à la qualification professionnelle et à l’adaptation à l’emploi. Les crédits mis en place au titre de cette action doivent permettre :
 
@@ -1073,7 +1034,6 @@ Principale mesure de ce secteur, ce dispositif spécifique aux départements d�
 Ce contrat a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d'activité de salariés âgés de plus de 55 ans. Des conventions-cadre conclues d'une part entre l'État, les collectivités locales et les organisations syndicales d'employeurs et de salariés représentatives dans le département, et d'autre part entre l'État et l'employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Ces conventions ont été signées en Guadeloupe, à la Martinique et à la Réunion. L’exercice 2006 étant la dernière année d’adhésion à ce dispositif dans sa forme initiale, les redéploiements opérés au cours du second semestre ont conduit à prendre en compte une demande en nette augmentation par rapport aux prévisions initiales. 1 182 nouveaux contrats ont été conclus en 2006 soit une augmentation du nombre de nouveaux bénéficiaires de plus de 93% par rapport à celui de 2005. Cette montée en charge concerne plus particulièrement la Guadeloupe (445 bénéficiaires en 2006 contre 61 en 2005) compte tenu du fait que le dispositif n’a été rendu effectif dans ce département qu’à compter de l’année 2005. Au cours de l’exercice 2006 les dotations consacrées au financement de ce dispositif dont la gestion est de compétence locale, se sont élevées à 77 795 620 € en AE et à 32 504 115 € en CP. Ces crédits qui ont été imputés en LFI 2006 en titre 6 - catégorie 64 « transferts aux autres collectivités » ont fait l’objet d’un transfert de catégorie en cours de gestion pour être dorénavant inscrits en catégorie 61 « transferts aux ménages ». Cependant, l’analyse des différentes restitutions a permis de constater des imputations erronées avec notamment une dotation de 15 657 020 € en AE et de 5 172 200 € en CP saisie en titre 3 – catégorie 32 « subvention pour charges de services publics » et de ce fait attribuée à tort à l’ANT, seul opérateur du ministère de l’outre-mer. Le soutien à l’emploi des jeunes diplômés (SEJD) – article L. 832-7-1 du code du travail
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Ce dispositif s’adresse aux entreprises de moins de 20 salariés du secteur marchand des départements d’outre-mer ou de Saint-Pierre-et-Miquelon recrutant sous contrat à durée indéterminée un jeune titulaire d’un diplôme sanctionnant au moins deux ans de formation post-secondaire ou de formation professionnelle de niveau comparable. L’aide alors versée à l’employeur s’étend sur une durée de trois ans. Ce dispositif enregistre depuis sa création un nombre modeste de bénéficiaires par rapport à celui attendu : 58 contrats ont été conclus en 2006 (49 en 2005) pour une dépense globale de 873 036 € en AE et de 211 668 € en CP. Le total des AE non-basculées sur 2007 s’élève à 723 545 €. Prévus en LFI 2006 en catégorie 64 « transferts aux autres collectivités », ces crédits ont été imputés en gestion en catégorie 62 « transferts aux entreprises ». L’allocation de retour à l’activité (ARA) – art. L. 832-9 du code du travail
 
@@ -1084,7 +1044,6 @@ Cette aide est destinée à encourager le retour à l’activité des bénéfici
 Elles concernent les contrats emploi-solidarité (CES), les contrats emploi-consolidé (CEC), les contrats d’accompagnement dans l’emploi (CAE), les contrats d’insertion par l’activité (CIA), les contrats emploi jeunes (CEJ), les chantiers de développement local (CDL) et les jeunes stagiaires du développement (SJD). Le montant total dédié aux CES, CEC et CAE s’élève à 79 476 537 € en AE et 79 404 256 € en CP. Le total des AE non-basculées sur 2007 s’élève à 54 356 875°€. Ces dépenses ont été exécutées comme prévu initialement en catégorie 64 « transferts aux autres collectivités ». Le contrat emploi-solidarité (CES) – issu de l’article L. 322-4-7 du code du travail, maintenu applicable dans les départements d’outre-mer et à Saint-Pierre-et-Miquelon par l'article 47-III de la loi de programmation de cohésion sociale du 18 janvier 2005, jusqu’au 31 décembre 2005 et de l’article L.322-1 du code du travail applicable à Mayotte. Ce contrat a été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand) sauf à Mayotte où il reste applicable.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 47 -->
 
 La dotation budgétaire utilisée pour assurer le financement des contrats CES encore en cours en 2006 et des nouveaux contrats de 2006 est de 15 493 550 € en AE et de 15 493 550 € en CP. 2 632 nouveaux contrats ont été conclus, seulement à Mayotte. Le contrat emploi-consolidé (CEC) - créé par article L. 322-4-8-1 du code du travail maintenu applicable dans les départements d’outre-mer et Saint-Pierre-et-Miquelon par l'art 47-III de la loi du 18 janvier 2005, jusqu’au 31 décembre 2005 et à Mayotte (article L.322-7 du code du travail applicable à Mayotte). Ce contrat a également été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand) sauf à Mayotte où il reste toujours applicable. La durée de ce contrat est de trois ans, aussi le montant total des crédits mis en place au cours de cet exercice 2006 pour assurer le financement des contrats déjà conclus et des nouveaux contrats s’élève à 40 187 827 € en AE et à 40 186 096 € en CP, dont 38 180 238 € au titre des contrats engagés avant le 1er janvier 2006. 296 nouveaux contrats ont été conclus. Le contrat d’accompagnement dans l’emploi (CAE) - article L.322-4-7 du code du travail
 
@@ -1095,7 +1054,6 @@ Ce contrat est réservé aux allocataires du RMI et à leurs conjoints. Il est g
 Le financement actuel du dispositif emplois jeunes comprend d’une part celui des contrats en cours et d’autre part celui mis en place par la circulaire du ministère de l’outre-mer du 9 décembre 2002 et relatif au plan spécifique à l’outre-mer de consolidation des postes d’emploi jeune dont le contrat arrive à terme. Le montant consacré aux CEJ en 2006 est de 33 719 560 € en AE et de 33 713 311 € en CP. Le total des AE non basculées sur 2007 s’élève à 25 654 652 €.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### Les chantiers de développement local (CDL), dispositif mis en place par une circulaire du ministère du travail en date du 15 juillet 1991
 
@@ -1114,7 +1072,6 @@ Dispositif spécifique mis en place pour les jeunes originaires des département
 Le premier de ces dispositifs, le programme « cadres avenir » a été mis en place lors des Accords de Matignon de 1988 puis maintenu par les accords de Nouméa de 1998. Il tend à assurer la formation en métropole de cadres d’origine mélanésienne et à leur permettre d’intégrer par la suite des postes de responsabilité en participant activement au développement de la Nouvelle-Calédonie. 78 nouveaux bénéficiaires ont intégré ce dispositif au cours de l’année universitaire 2005-2006 portant à 157 l’effectif total de cette année universitaire. Au total, 992 personnes ont intégré ce programme depuis sa création. 6 000 508 € d’AE et 5 400 000 € de CP ont été consacrés à ce dispositif en gestion 2006.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 49 -->
 
 Le second programme, les 40 cadres des îles Wallis et Futuna, a été mis en place par l’instruction n° 511 du 9 décembre 2003 du ministère de l’outre-mer. Il est également destiné à assurer la formation en métropole de cadres d’origine wallisienne ou de Futuna, en vue de leur participation au développement de leur collectivité d’origine. Les futurs cadres de Wallis et Futuna dont l’effectif global est de l’ordre d’une vingtaine d’étudiants, ont bénéficié d’une dotation de 443 217 € en AE et 328 312 € en CP. Les actions de formation professionnelle à Mayotte et aux îles Wallis et Futuna
 
@@ -1125,7 +1082,6 @@ Elles sont destinées à accompagner les mesures mises en œuvre au sein de cett
 -5 298 545 € en AE et 3 826 860 € en CP imputés sur cette ligne alors qu’ils assurent le financement des CIA ; - 443 217 € en AE et 328 312 € en CP concernant le financement des « 40 cadres » ; - 838 000 € en AE et en CP qui auraient dû être imputés sur la ligne 138-02-15 au titre de la formation professionnelle en Nouvelle-Calédonie ; - 80 000 € en AE et en CP correspondant au versement de la dotation exceptionnelle attribuée à la société Nouvelles Pêcheries de Saint-Pierre-et-Miquelon et qui auraient donc dû apparaître au niveau de l’action 1 sur la ligne 138-01-04. Les modifications apportées en cours de gestion 2006 en matière d’imputation budgétaire ont été retenues de façon définitive et reconduites dans le cadre de la LFI 2007. Tout au contraire, les erreurs d’imputation constatées ont été notifiées aux différents responsables locaux afin de veiller, en gestion 2007, à un meilleur respect des lignes budgétaires définies par actions et sous-actions et de disposer ainsi de tous les éléments relatifs à l’analyse de l’action budgétaire de l’État, telle qu’elle a été prévue avec la mise en place de la LOLF.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Emploi outre-mer Programme n° 138 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -1168,7 +1124,6 @@ Elles sont destinées à accompagner les mesures mises en œuvre au sein de cett
 Les personnels employés par l’ANT sont rémunérés par elle. Le ministère de l’outre-mer ne met pas de personnels à sa disposition.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 138 Emploi outre-mer 51 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1196,12 +1151,10 @@ L’Agence Nationale pour l’insertion et la promotion des Travailleurs d’out
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Emploi outre-mer Programme n° 138 OPÉRATEURS PLR 2006 -->
 
 Le versement d’une subvention pour charges de service public (titre 3 – catégorie 32) a été effectué en faveur de l’ANT, en 2006, pour un montant de 8 051 182 € en AE et en CP. L’ANT a également reçu des crédits nécessaires au financement du projet initiative jeune dans son volet mobilité, dispositif dont l’agence assure en partie la gestion, conformément aux dispositions de la convention du 21 juillet 2001 et de son avenant du 20 juillet 2004. La dotation budgétaire nécessaire au financement de cette opération avait été évaluée à 6 850 000 € en AE et en CP et avait été inscrite en titre 6 – catégorie 64 « transferts aux autres collectivités ». En cours de gestion 2006, l’imputation de ces crédits, qui se sont élevés à un total de 4 850 032 € en AE et en CP, a été modifiée pour être effectuée en titre 3 – catégorie 32. Toutefois, les résultats observés au titre de l’exécution 2006 sur cette ligne budgétaire font apparaître un montant total des dépenses nettement supérieur à celui attendu. L’analyse des différentes données permet d’établir que l’écart constaté entre les dotations ouvertes en LFI et celles consommées résulte de saisies erronées de la nomenclature budgétaire par les gestionnaires locaux. Il s’explique notamment par l’imputation à tort sur cette ligne d’une dépense d’un montant de 15 657 020 € en AE et de 5 172 200 € en CP qui aurait dû apparaître sur la ligne 138-02-02, au titre du financement du congé solidarité à la Martinique. Une autre dépense a également été saisie à tort sur du titre 3 ; elle concerne à hauteur de 1 902 691 € en AE, soit pratiquement la totalité des AE gérées dans le cadre d’un BOP local, et de 283 847 € en CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 138 Emploi outre-mer 53 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1240,7 +1193,6 @@ Mesures d’insertion et aides directes à l’emploi
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Emploi outre-mer Programme n° 138 ANALYSE DES COÛTS PLR 2006 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -1282,12 +1234,10 @@ Conformément aux recommandations du Comité interministériel d’audit des pro
 L’écart entre les crédits prévisionnels et les dépenses exécutées est de + 30,9 M€. L’essentiel de cette sous-consommation (29,1 M€) est à rapprocher du bilan sur les actions de politique publique du programme développé dans la partie «Justification au premier euro».
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 138 Emploi outre-mer 55 -->
 
 Toutefois, le creusement apparent de 1,8 M€ de sous-consommation, après ventilation externe, peut aussi s’expliquer par la sous-consommation constatée des crédits de soutien inscrits dans l’action « soutien et état-major » du programme « intégration et valorisation de l’outre-mer ». Cette sous-consommation se répercute de manière quasi mécanique dans le calcul des dépenses complètes du programme «emploi outre-mer». En effet, la ventilation externe vers ce programme s’élève à 3,26 M€, soit 35,8 % de moins que la prévision de 5,08 M€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Emploi outre-mer Programme n° 138 ANALYSE DES COÛTS PLR 2006 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1310,12 +1260,10 @@ Les coûts directs du programme comprennent en majeure partie des charges décai
 -les charges de personnel ont été ventilées sur chaque action, au prorata des «ETP rémunérés» consacrés à sa mise en œuvre, excepté la part calculée concernant les fonctions d’Etat-major (cabinet du ministre) ; - les charges de fonctionnement et les opérations d’ordre (dotations aux amortissements et aux provisions) ont été réparties sur chaque action, au prorata des ETP «sur site» - c’est à dire incluant les mis à disposition (MAD) - consacrés à sa mise en œuvre, excepté la part calculée concernant les fonctions d’Etat-major (cabinet du ministre).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 138 Emploi outre-mer 57 -->
 
 L’analyse des coûts a un impact marginal sur le programme «emploi outre-mer», puisque les coûts directs (1 386,7 M€) sont presque égaux aux coûts complets (1 390,1 M€). Ceci est essentiellement dû à la structure même du programme «emploi outre-mer». En effet, les charges de subventions et transferts représentent 83,9 % de l’ensemble des coûts directs du programme en 2006, les charges de personnel 5,7 % et les charges de fonctionnement 3,4 %.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 Conditions de vie outre-mer Programme n° 123 59 -->
 
 ### PROGRAMME 123
 
@@ -1334,7 +1282,6 @@ L’analyse des coûts a un impact marginal sur le programme «emploi outre-mer�
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conditions de vie outre-mer Programme n° 123 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1369,7 +1316,6 @@ L’analyse de l’exécution budgétaire témoigne du maintien, dans le respect
 L’examen détaillé des consommations identifie un solde en fin d’année de 18 266 768 € en AE et 19 857 687 € en CP, hors crédits ouverts en loi de finances rectificative, essentiellement dû au caractère tardif de la mise à disposition des crédits rattachés au titre du plan Guyane (22 M€) qui n’ont pu être utilisés qu’à hauteur de 6,2 M€ en AE et 3,3 M€ en CP, soit un taux d’exécution de 96% tant en AE qu’en CP. Toutefois, si l’on exclut les crédits non utilisés au titre du plan Guyane (18 678 724 € en CP), seuls 1 178 963 € en CP n’ont pas été consommés. Le taux d’exécution du programme s’élève donc en CP à 99,7 %.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 123 Conditions de vie outre-mer 61 -->
 
 Le ministère de l’outre-mer a poursuivi les efforts qui lui étaient assignés dans le cadre du projet annuel de performance en vue d’améliorer les conditions de vie des populations d’outre-mer : - dans le cadre de l’action « logement », le ministère a veillé à ce que les crédits ne soient pas affectés par la régulation budgétaire. Dès lors, l’effort en faveur de la construction de logements sociaux et l’amélioration du parc existant a été maintenu : 5 344 nouveaux logements et 2 789 améliorations ont été financés avec l’aide de l’État ; le ministère a aussi maintenu son effort (50 M€) en faveur de la résorption de l’habitat insalubre dans les départements d’outre-mer et à Mayotte. Enfin, les mesures décidées à l’automne 2006 pour résorber les retards de paiement des aides de l’État aux opérateurs sociaux et les travaux entrepris dans le cadre de la conférence nationale du logement organisée au début de l’année 2007 permettront de redynamiser la filière du logement social dans les départements d’outre-mer. - dans le cadre de l’action « aménagement du territoire », l’État a poursuivi son action d’accompagnement des collectivités territoriales pour la réalisation des projets structurants pour les économies des territoires : 121 M€ ont ainsi été engagés en 2006, dont 105 M€ au titre de la politique contractuelle outre-mer. L’année 2006 a aussi été la première année de mise en œuvre du plan exceptionnel en faveur de la Guyane, pour lequel 6,2 M€ ont été engagés, et des contrats de développement de Nouvelle-Calédonie, pour lesquels le programme 123 est engagé à hauteur de plus de 200 M€ sur cinq ans, et a été également l’année de préparation des contrats de projet 2007-2013 avec les régions d’outre-mer et de la nouvelle génération de contrats avec Wallis et Futuna, Saint-Pierre-et-Miquelon et Mayotte. - la politique de continuité territoriale a été amplifiée : le passeport-mobilité a ainsi permis à plus de 22 000 jeunes ressortissants d’outre-mer de se rendre en métropole dans le cadre de leur formation ou de leurs études et la dotation de continuité territoriale de l’État aux collectivités a permis d’apporter, depuis la mise en place du dispositif, une aide au billet aérien estimée à plus de 110 000 personnes résidant outre mer ; les crédits de l’action « continuité territoriale » ont été maintenus à un niveau sensiblement équivalent à celui de la loi de finances initiale. - dans le cadre de l’action « sanitaire et social », le ministère a poursuivi son action, en partenariat avec les collectivités concernées, en faveur des ménages les plus démunis, et a renforcé son intervention en faveur des services de santé dans les collectivités d’outre-mer. Un travail a été effectué sur la pertinence du niveau de dotation concernant la CMU-c et du maintien de cette dépense sur le programme 123. - enfin, dans une double optique de contribuer au développement de la culture, de l’éducation, du sport et des actions de jeunesse outre-mer, et de mieux faire connaître et valoriser la culture ultramarine au niveau national et international, plus de deux cent projets associatifs ont été subventionnés dans le cadre de l’action « culture, jeunesse et sports ». Des manifestations importantes ont aussi été financées avec le salon du livre de l’outre-mer, le Théâtre des outre-mers en Avignon, le salon du livre de Paris, la forêt des Mânes de Léa de Saint-Julien dans le jardin du Luxembourg.
 
@@ -1378,7 +1324,6 @@ Le ministère de l’outre-mer a poursuivi les efforts qui lui étaient assigné
 La mise en œuvre de la fongibilité des crédits entre les cinq actions du programme a constitué une préoccupation permanente afin de permettre d’optimiser l’utilisation des crédits disponibles du programme. Sa mise en œuvre a été un outil essentiel pour le développement des priorités stratégiques du programme 123, et plus particulièrement du logement et de l’optimisation des conditions d’exécution des politiques contractuelles de l’État et de la continuité territoriale. Ainsi, le responsable de programme a préservé les actions plus sensibles et les dépenses prioritaires dans la mise en réserve des crédits en début de gestion ; il en a été de même avec les annulations intervenues en cours d’exercice qui ont été réparties de manière non homogène entre les actions du programme. Cette situation a permis en particulier de conserver les moyens de la politique du logement. De même, en cours de gestion, le responsable de programme, avec les responsables de BOP, ont pu réaffecter les crédits alloués à une action à une autre action. C’est essentiellement à partir de l’action 4, du fait notamment d’un besoin au titre de la CMU-C inférieur à la prévision initiale, qu’ont été redéployés tant en programmation budgétaire qu’en gestion les crédits nécessaires au maintien des priorités du programme. Ainsi par exemple, ce sont un peu plus de 11 M€ qui ont été reventilés au sein du programme, notamment au profit de l’action 2 compte tenu de la charge des retards de paiement au titre des contrats, par rapport à la programmation initiale. Par ailleurs, au sein de chacune des actions, des efforts ont été réalisés pour optimiser les crédits en fonction des besoins. C’est ainsi qu’au sein de l’action 3, une partie des moyens de la dotation de continuité territoriale, non utilisés par les régions, ont été redéployés pour financer les besoins du passeport mobilité. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conditions de vie outre-mer Programme n° 123 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ### OBJECTIF 1 : Mieux répondre au besoin de logement social
 
@@ -1393,7 +1338,6 @@ La mise en œuvre de la fongibilité des crédits entre les cinq actions du prog
 - INDICATEUR 3.1 : Taux de recours à la CMU complémentaire du fait de la majoration du plafond parmi les personnes éligibles
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 123 Conditions de vie outre-mer 63 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1438,7 +1382,6 @@ La mise en œuvre de la fongibilité des crédits entre les cinq actions du prog
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conditions de vie outre-mer Programme n° 123 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1469,7 +1412,6 @@ La mise en œuvre de la fongibilité des crédits entre les cinq actions du prog
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 123 Conditions de vie outre-mer 65 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1489,7 +1431,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conditions de vie outre-mer Programme n° 123 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1509,7 +1450,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 123 Conditions de vie outre-mer 67 -->
 
 <!-- tableau id=p067-t237 pages=67 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1544,7 +1484,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conditions de vie outre-mer Programme n° 123 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1593,7 +1532,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 123 Conditions de vie outre-mer 69 -->
 
 <!-- tableau id=p069-t137 pages=69 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -1604,7 +1542,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conditions de vie outre-mer Programme n° 123 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -1647,15 +1584,12 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 123 Conditions de vie outre-mer 71 -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conditions de vie outre-mer Programme n° 123 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conditions de vie outre-mer Programme n° 123 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1685,7 +1619,6 @@ Action n°04 (15,22%)
 Action n°05 (0,82%)
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 123 Conditions de vie outre-mer 73 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1704,7 +1637,6 @@ ACTION n° 04 : Sanitaire et social
 ACTION n° 05 : Culture, jeunesse et sports
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1741,7 +1673,6 @@ Commentaires techniques : L’indicateur est calculé par les directions départ
 Cet objectif, rattaché à l’action 1 « Logement », correspond aux enjeux du retard important en matière de logement dans les départements et collectivités d’outre-mer et il traduit la priorité donnée à la couverture des besoins ainsi qu’au rattrapage des ratios métropolitains. Deux indicateurs sont associés à cet objectif. Ils visent à identifier le nombre de logements aidés financés qui ont été livrés à l’issue d’un cycle normal de production, estimé à 3 ans, ou d’un cycle normal de réhabilitation, estimé à 1 an.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 123 Conditions de vie outre-mer 75 -->
 
 Les résultats enregistrés en 2006 sont contrastés, mais il est difficile d’en tirer une conclusion, sans disposer d’une série portant sur plusieurs années. En Guadeloupe, le taux de production de logements neufs dans un délai de 3 ans (77%) est supérieur à la prévision pour l’année 2006. Le même constat s’applique concernant les réhabilitations, puisque le taux de réception des travaux dans un délai d’un an (51%), établi par les DDE, apparaît légèrement supérieur à la valeur attendue. Les taux concernant Mayotte doivent être interprétés avec beaucoup de précaution, car ils reposent, notamment en ce qui concerne la construction neuve, sur un seul produit, plus simple à bâtir que ses homologues des DOM. Toutefois, dans le PAP 2007, le ministère de l’outre-mer a choisi de définir d’autres indicateurs pour mesurer la réalisation de l’objectif « mieux répondre au besoin de logement social ». En effet, les indicateurs centrés sur les délais de livraison posent des problèmes de pertinence, car les services de l’État n’interviennent que de manière très marginale dans l’avancement des chantiers et disposent de ce fait de peu de leviers d’actions. En outre, la production de ces informations par les directions départementales de l’équipement (voir commentaires techniques ci-dessus) est difficile à mettre en œuvre et concerne de multiples acteurs, ce qui ne permet de garantir ni leur exhaustivité, ni leur fiabilité. Enfin, ces indicateurs peuvent s’avérer réducteurs, comme on le voit dans le cas de Mayotte. OBJECTIF n° 2 : Optimiser l’efficience des dispositifs favorisant la continuité territoriale (du point de vue du contribuable)
 
@@ -1758,7 +1689,6 @@ Commentaires techniques : L’indicateur est fondé sur l’observation du coût
 Cet objectif traduit la priorité, identifiée par le ministère de l’outre-mer, à contribuer au développement d’une véritable politique de continuité territoriale, par un ensemble de mesures visant à faciliter les déplacements entre les départements et collectivités d’outre-mer et la métropole. L’indicateur retenu, à savoir le « coût moyen du passeport mobilité par bénéficiaire corrigé de l’évolution du prix du pétrole », repose sur l’observation du dispositif « passeport mobilité » mis en place en 2002. Il permet de rendre compte de l’efficacité d’un volet important de la politique de continuité territoriale, associée à la couverture des besoins d’éducation et d’insertion professionnelle des publics cibles, tout en maîtrisant les coûts. Pour l’exercice 2006, le coût moyen du passeport mobilité, corrigé de l’évolution du prix du pétrole, s’établit à 988 € par bénéficiaire, soit 4,7% de plus que la prévision actualisée dans le PAP 2007 (944 €). Ce résultat correspond à une dépense totale de 22 658 602 € pour un effectif de 22 108 bénéficiaires. Cette importante hausse du coût moyen du passeport mobilité peut s’expliquer à la fois par la forte augmentation du prix moyen du baril de pétrole (65,14 $ en 2006 contre 54,41 $ en 2005) et par l’évolution de la répartition des bénéficiaires par zone, marquée par un accroissement important des déplacements entre la zone Pacifique et la métropole. Au total, les effectifs de bénéficiaires du dispositif dans l’ensemble de l’outre-mer connaissent une progression globale de 2,7% entre 2005 et 2006 alors que, sur la même période, l’augmentation de la dépense est d’environ 10,2%. Il faut noter une forte hausse du nombre de bénéficiaires dans certaines collectivités comme la Martinique (+22 %) et Mayotte (+24 %). OBJECTIF n° 3 : Offrir une couverture complémentaire maladie aux personnes disposant de faibles ressources (du point de vue du citoyen)
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p076-t319 pages=76 -->
 - **Titre** : INDICATEUR 3.1 : Taux de recours à la CMU complémentaire du fait de la majoration du plafond parmi les personnes éligibles
@@ -1777,7 +1707,6 @@ La réalisation 2006 de l’indicateur, soit un taux de couverture de 14,4%, est
 Cet indicateur a été supprimé dans le cadre du PLF 2007 puisque la gestion du dispositif particulier de la CMU-c dans les DOM est, à compter de cette date, intégrée dans le cadre de la gestion globale de la CMU par le ministère de la santé.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 77 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1821,7 +1750,6 @@ Cet indicateur a été supprimé dans le cadre du PLF 2007 puisque la gestion du
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p078-t174 pages=78 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1848,7 +1776,6 @@ Cet indicateur a été supprimé dans le cadre du PLF 2007 puisque la gestion du
 Alors que l’écart entre les autorisations d’engagement et les crédits de paiement ouverts en 2006 s’élevait à plus de 159 M€, le solde à payer sur les opérations en cours n’a progressé entre le 31 décembre 2005 et le 31 décembre 2006 que de 114 M€, ce qui témoigne de l’effort engagé par la ministère pour maîtriser l’accroissement des restes à payer lié au déficit structurel entre AE et CP : sur les 99 M€ d’AE non-engagées en fin d’exercice, seuls 79 M€ ont été reportés sur l’exercice 2007, correspondant pour l’essentiel aux AE ouvertes par la loi de finances rectificative pour la relance du logement social (60 M€) et à celles, rattachées tardivement par voie de fonds de concours, au titre du plan exceptionnel pour la Guyane. Seuls 36% des crédits de paiement consommés sur l’exercice, soit 147,2 M€, ont couvert des opérations engagées en 2006, correspondant à hauteur de 131,8 M€ aux subventions octroyées dans le cadre des actions « continuité territoriale », « sanitaire et social » et « culture, jeunesse et sports », qui s’inscrivent dans une logique annuelle. Concernant les opérations d’investissement de nature pluriannuelle, essentiellement engagées dans le cadre des actions « logement » et « aménagement du territoire », seuls 15,3 M€ ont été destinés à couvrir des opérations engagées en 2006 (soit 4% du total des AE engagées au cours de l’exercice), alors que 259 M€ ont été mobilisés au titre d’opérations ouvertes avant le 1er janvier 2006. Il convient également de noter que le montant des CP reportés en 2007 comporte un report croisé de 80 000 € provenant du programme 134 « développement des entreprises », qui explique la différence entre le montant de cette case et les CP non consommés en 2006.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 79 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1889,7 +1816,6 @@ Remarque préalable : La répartition des engagements et des mandatements réali
 La loi de finances initiale avait prévu 2100 logements en accession sociale à la propriété. 1 161 logements en accession sociale ont été financés pour un coût moyen de 30 560 €, soit un engagement de 35 480 160 €. Cet écart entre prévision et réalisation est révélateur de deux phénomènes principaux : une difficulté croissante à réaliser le montage financier multilatéral du logement évolutif social (LES), principal produit utilisé en la matière, ainsi que la transition en cours vers une politique de l’habitat plus diversifiée à Mayotte. 2 160 000 € ont par ailleurs été mobilisés au niveau de l’administration centrale pour honorer les subventions dues au titre des prêts à taux zéro délivrés dans les départements d’outre-mer avant la réforme du mode de financement de ce dispositif en février 2006.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### 2) Amélioration de l’habitat privé
 
@@ -1912,7 +1838,6 @@ Les opérations de réhabilitation du parc locatif social (SALLS) ont concerné 
 L’aide de l’État aux collectivités locales pour les opérations de résorption de l’habitat insalubre a connu une augmentation sensible dans les départements d’outre-mer et à Mayotte, permettant l’engagement de plus de 50 nouvelles opérations et de 10 études préalables.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 81 -->
 
 Mise en place par l’instruction du 19 juillet 2004 relative aux modes d’intervention de l’État dans le domaine de l’aménagement, la participation de l’État à l’aménagement des quartiers (PAQ) a notamment été utilisée en 2006 à La Réunion : 4 opérations ont concerné 635 logements dont 552 logements sociaux. L’effort de l’État à Mayotte en faveur de la réalisation de lotissements communaux destinés à accueillir du logement social peut être rattaché à cette même problématique. Au total, ce sont 62 146 250 € en AE qui auront été consacrés à l’effort global d’aménagement et de résorption de l’habitat insalubre, alors que la prévision initiale portait sur 43 800 000 €. Le solde des autorisations d’engagement consommées sur cette action (14 599 611 €) concerne le financement d’actions ne relevant pas des dispositifs d’aide décrits dans le cadre du projet annuel de performances, notamment des actions de soutien à la politique du logement de la collectivité de Saint-Pierre-et-Miquelon, des financements d’études et des subventions aux opérateurs pour acquisition anticipée de terrains. ACTION n° 02 : Aménagement  du territoire
 
@@ -1954,7 +1879,6 @@ Mise en place par l’instruction du 19 juillet 2004 relative aux modes d’inte
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Remarque préalable : La répartition des engagements et des mandatements réalisés au cours de l’année 2006 entre les différentes catégories de dépenses doit être appréhendée avec réserve : des modifications d’imputation comptable sont en effet intervenues en cours de gestion. Les développements qui suivent s’attacheront, par conséquent, à détailler essentiellement le suivi par destination des engagements effectués pour chacune des cinq actions composant le programme. Cette action recouvre essentiellement la contribution du ministère à la politique contractuelle de l’État outre-mer (contrats de plan État-Régions, contrats et conventions de développement dans les autres collectivités d’outre-mer) ainsi que des opérations non contractualisées (plan de développement durable de l’agriculture guyanaise, subventions à divers établissements publics, à des programmes de recherche, relance du tourisme, initiative IFRECOR). La participation du ministère à la politique contractuelle : Les contrats de plan 2000-2006 33,1 M€ en AE et 20,25 M€ en CP ont été consacrés à la dernière tranche annuelle des contrats de plan 2000-2006 conclus avec les régions d’outre-mer. Au terme de l’exercice, le montant total des engagements s’est ainsi élevé à 167 452 000 € sur les 208 184 000 € à la charge du ministère de l’outre-mer, soit un taux d’engagement de 80,4 %. Par rapport au montant des engagements contractuels, 79 333 000 € ont été payés, soit un taux de mandatement qui s’élève à 47,4 %. Le bilan de l’intervention pluriannuelle du ministère sur les quatre contrats, au 31 décembre 2006, s’établissait comme suit :
 
@@ -1970,12 +1894,10 @@ Remarque préalable : La répartition des engagements et des mandatements réali
 Les contrats et conventions de développement avec les collectivités d’outre-mer Saint-Pierre-et-Miquelon : En 2006, dernière année du contrat de plan de Saint-Pierre-et-Miquelon 2000-2004/2006, les engagements et paiements du ministère de l’outre-mer s’élèvent respectivement à 2 818 809 € et 2 814 165 €, soit 63°% et 62°% des crédits du ministère prévus sur la période contractuelle, dont la totalité a été déléguée (soit 4 504 868 €). Mayotte : En 2006, 8 488 580 € ont été engagés et 9 434 452 € ont été payés au titre du contrat de plan 2000-2006 conclu avec la collectivité de Mayotte. Au terme de l’exercice, dernière année du contrat, les engagements et paiements du ministère de l’outre-mer s’élèvent ainsi respectivement à 88 939 345 € et 50 236 845 €, soit respectivement 100 % et 56 % de l’engagement total du ministère sur la période contractuelle. Par ailleurs 22 191 126 € ont été engagés et 322 409 € payés au titre de la contribution du programme 123 à la tranche annuelle de la convention de développement 2003-2007 (le montant total prévu est de 104 200 000 € sur la période). Au terme de l’exercice, 56 747 290 €, soit 54 % du montant prévu, ont été engagés et 17 114 264 € ont été payés (soit 30,15 % des engagements). Nouvelle-Calédonie : L’exercice 2006 constitue la première année de la nouvelle génération de contrats de développement 2006-2010 signés en février 2006, pour lesquels une contribution du ministère de l’outre-mer est prévue à hauteur de 200 466 749°€. Par ailleurs, afin de permettre l’achèvement des précédents contrats 2001-2005, la possibilité d’engagement des opérations inscrites sur ces contrats a été prolongée jusqu’au 30 juin 2006. Au 31 décembre 2006, 11 816 736 € avaient été engagés au titre des nouveaux contrats, soit 29,5% de la tranche théorique annuelle et 5,6% du montant total de l’engagement du ministère. Aucun paiement n’a encore été effectué à ce titre. 23 517 232°€ ont par ailleurs été engagés en 2006 dans le cadre de la prolongation des contrats 2000-2006, et 28 813 720 € ont été payés sur ces opérations. La participation totale du ministère en engagement sur les contrats 2001-2005 s’élève ainsi à 260 982 599 € sur 264 348 051 € initialement programmés (soit 98,7 %), sur lesquels 176 408 273 € (67,6%) ont déjà été payés. Wallis et Futuna : En 2006, 1 960 524 € ont été payés au titre du contrat de plan 2000-2006 conclu avec Wallis et Futuna, dont la totalité des opérations des opérations avaient été engagées antérieurement au 1er janvier 2006. Au terme de l’exercice, dernière année du contrat, les engagements et paiements du ministère de l’outre-mer s’élèvent ainsi respectivement à 15 046 718 € et 11 056 416 €, soit 100 % et 73 % des montants inscrits sur la période contractuelle. Par ailleurs 5 008 000 € ont été engagés et 1 124 753 € payés au titre de la tranche annuelle de la convention de développement 2003-2007, pour laquelle le programme 123 participe à hauteur de 15 500 000 € sur la période. Au terme de l’exercice, 11 912 500 €, soit 76,8% des montants du contrat, ont été engagés et 3 341 855 € ont été payés (soit 28 % des engagements). Polynésie Française : En 2006, 1 500 000 € ont été engagés et 2 850 000 € ont été payés au titre du contrat de ville 2005-2006 conclu avec l’agglomération de Papeete. Par ailleurs, 9 182 368 € en CP ont été mobilisés pour régler les dépenses afférentes aux opérations engagées dans le cadre des contrats de développement arrivés à échéance en 2004. Les opérations non contractualisées : Le financement des plans spécifiques en faveur de la Guyane 3 395 000 € en AE et 470 000 € en CP ont été mis en place dans le cadre du programme de développement durable de l’agriculture guyanaise. Ce programme quinquennal, mis en place conjointement par l’État et la Région en décembre 2002 et dont les principaux enjeux sont l’aménagement foncier agricole et le développement des filières agricoles, a bénéficié depuis 2003 de 11,8 M€ du ministère de l’outre-mer. 22 000 000 € ont été rattachés au programme 123 en novembre 2006, par voie de fonds de concours, au titre du plan exceptionnel en faveur de la Guyane. Compte tenu de ce rattachement tardif, seuls 6 205 390 € en AE et 3 321 276 € en CP ont pu être utilisés au cours de l’exercice, pour diverses opérations d’adduction d’eau potable et d’aménagement urbain. Le solde a fait l’objet d’un report sur l’exercice 2007.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Le soutien à l’investissement des collectivités locales : Fonds intercommunal de péréquation (FIP) Équipement en Nouvelle-Calédonie, équipement des communes de Polynésie française,  contrats de village à Wallis et Futuna. 2 920 673 € en AE et 100 000 € en CP ont été mobilisés pour l’équipement des communes de Polynésie Française. En Nouvelle Calédonie, le FIP Équipement a mobilisé en 2006 1 434 375 € en AE et 1 223 342 € en CP. A Wallis et Futuna, les opérations financées dans le cadre des contrats de village ont représenté une dépense de 598 750 € en AE et 555 000 € en CP. Par ailleurs, plusieurs projets d’investissement portés par les collectivités territoriales ont été subventionnés à partir du BOP central, pour un montant global de 5 584 880 € en AE et 936 873 € en CP. Le plan de relance du tourisme outre-mer Le financement de la 3ème et dernière année du plan de relance du tourisme en faveur de l’outre-mer, dont la réalisation a été confiée au groupement d’intérêt économique Maison de la France, a permis la réalisation de campagnes d’affichage dans la presse professionnelle en Martinique et à Mayotte, ainsi que diverses actions en direction des professionnels prescripteurs de voyages en Europe (Allemagne, Belgique, Italie, Suisse). 1 100 000 € en AE et en CP ont donc été mis en place au titre de l’exercice 2006. Le Fonds mahorais de développement Créé par l’article 43 de la loi 2001-616 du 11 juillet relative à Mayotte, ce fonds est destiné à aider le développement économique des entreprises. 556 000 € ont été engagés pour le financement d’une unité de transformation de produits agroalimentaires et 344 822 € ont été payés. Les dépenses au titre du volet national d’assistance technique des DOCUP regroupent les frais liés aux missions d’expertise et d’animation du plan national de l’assistance technique à la charge du ministère de l’outre-mer. Pour 2006, 129 717 € ont été engagés et payés à ce titre, dont 99 258 € en provenance de fonds de concours européens. Le logement social en Polynésie française En Polynésie française, le logement locatif social est financé par les prêts aidés (PLA) distribués par l’Agence Française de Développement (AFD). Ces prêts sont consentis à l’Office polynésien de l’habitat (OPH) au taux fixe de 1,5 % avec le versement par l’État d’une subvention de sur-bonification, financée sur les crédits de l’action 2 du programme 123. Le montant financé en 2006 au titre de la sur-bonification PLA s’est élevé à 458 419 € en AE et en CP. Le financement de projets de recherche La commission annuelle de sélection des projets Recherche a attribué en 2006 24 subventions pour un montant total de 558 000 €, soit : 80 000 € pour la Guadeloupe, 45 000 € pour la Guyane, 115 000 € pour la Martinique, 149 000 € pour la Réunion, 14 000 € pour Mayotte, 55 000 € pour la Nouvelle-Calédonie, 50 000 € pour la Polynésie française, 20 000 € pour Wallis et Futuna, 30 000 € pour les TAAF. 50 % de cette somme, soit 279 000 €, ont été versés au titre d’acomptes. Par ailleurs, 519 300 € ont été payés au titre de subventions antérieures à 2006.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 85 -->
 
 Subventions à divers établissements publics 129 500 € ont été engagés et payés pour les offices de l’eau de Martinique (55 500 €) et de Guadeloupe (74 000 €). En Nouvelle-Calédonie, 582 750 € ont été versés à l’institut calédonien de participation (ICAP). IFRECOR (Initiative française pour les récifs coralliens) La protection des récifs coralliens, action conjointe avec le ministère de l’écologie et du développement durable, a bénéficié en 2006 de 305 500 € en AE et CP. Le ministère de l’outre-mer a passé un contrat avec la Société SPI INFRA afin de réaliser une évaluation du plan d’action phase I de l’IFRECOR (période 2000-2005). Le montant du contrat s’élève à 84 198 € et 67 359 € ont été payés en 2006 au titre des travaux déjà effectués. La réalisation d’un état de lieux sur la biodiversité des terrains du conservatoire du littoral outre-mer a par ailleurs été confiée au Conservatoire du littoral pour un montant de 24 800 € en AE et CP. ACTION n° 03 : Continuité territoriale
 
@@ -2011,7 +1933,6 @@ Subventions à divers établissements publics 129 500 € ont été engagés et 
 Remarque préalable : La répartition des engagements et des mandatements réalisés au cours de l’année 2006 entre les différentes catégories de dépenses doit être appréhendée avec réserve : des modifications d’imputation comptable sont en effet intervenues en cours de gestion. Les développements qui suivent s’attacheront, par conséquent, à détailler essentiellement le suivi par destination des engagements effectués pour chacune des cinq actions composant le programme. Bourses aux étudiants du Pacifique Les crédits correspondant à l’octroi de bourses à des étudiants du Pacifique et à la prise en charge de frais de transport aérien des étudiants du Pacifique ont été engagés et payés à hauteur de 224 688 €. Desserte maritime de Saint-Pierre-et-Miquelon 1 835 000 € ont été engagés et payés en 2006 au titre de la desserte maritime internationale, conformément aux termes de la convention de délégation de service public signée en 2005. En vue d’étudier les conditions de mise en place d’une nouvelle convention de délégation de service public, un cabinet d’experts a été missionné à la fin de l’année 2006, pour une dépense de 78 159 € en AE et 39 080 € en CP. Par ailleurs, une subvention de 153 000 € a été versée au conseil général pour le financement de la desserte maritime intérieure de Saint-Pierre-et-Miquelon. Desserte aérienne des Iles Wallis et Futuna 851 000 € ont été engagés et payés pour cette opération. Dotation de continuité territoriale Créée par l’article 60 de la loi du 21 juillet 2003 du programme pour l’outre-mer, la dotation de continuité territoriale est destinée à faciliter le déplacement des résidents des collectivités d’outre-mer entre celles-ci et la métropole, en contribuant à financer une aide au transport aérien. Un arrêté de répartition fixe annuellement le montant de cette dotation, dont le montant global est réévalué chaque année sur la base de l’évolution de la dotation globale de fonctionnement. Pour 2006, toutes les collectivités bénéficiaires ont alloué des aides dans le cadre de cette dotation, sauf la Guyane qui n’a pas délibéré sur les modalités de mise en œuvre de cette aide. Les engagements et paiements effectués à ce titre se sont élevés à 25 550 815 € pour l’ensemble des collectivités bénéficiaires. Les dotations allouées aux régions de Martinique et de la Réunion ont été respectivement diminuées de 1 444 710 € et 2 525 666 €, afin de prendre en compte le niveau réel d’utilisation des dotations versées au titre des années 2004 et 2005. Passeport mobilité 22 108 personnes ont bénéficié en 2006 de ce dispositif, destiné à favoriser la mobilité des ressortissants d’outre-mer qui poursuivent leurs études ou effectuent un stage de formation ou d’accès à l’emploi en métropole. A ce titre, le ministère de l’outre-mer a engagé 19 794 409 € et payé 19 525 433 € au cours de l’exercice, soit une augmentation de 4 524 938 € par rapport à la loi de finances initiale, qui résulte de l’augmentation du nombre de passeports délivrés et de leur coût moyen par rapport aux prévisions initiales. La répartition des bénéficiaires, selon leur collectivité d’origine et l’objet de leur mobilité, est la suivante :
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 87 -->
 
 <!-- tableau id=p087-t114 pages=87 -->
 |  | Passeport mobilité étudiants | Passeport mobilité formation |
@@ -2052,7 +1973,6 @@ Fonds d’échange éducatif, culturel et sportif des DOM, de Saint-Pierre-et-Mi
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p088-t150 pages=88 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2067,7 +1987,6 @@ Fonds d’échange éducatif, culturel et sportif des DOM, de Saint-Pierre-et-Mi
 Remarque préalable : La répartition des engagements et des mandatements réalisés au cours de l’année 2006 entre les différentes catégories de dépenses doit être appréhendée avec réserve : des modifications d’imputation comptable sont en effet intervenues en cours de gestion. Les développements qui suivent s’attacheront, par conséquent, à détailler essentiellement le suivi par destination des engagements effectués pour chacune des cinq actions composant le programme. En 2006, la participation du ministère de l’outre-mer au fonds de financement de la protection complémentaire de la couverture universelle du risque maladie, initialement fixée à 30 918 000 €, a été limitée à 22 669 801 €, au vu de la charge réelle qu’a représenté pour ce fonds la majoration applicable dans les départements d’outre-mer du plafond de ressources des bénéficiaires de la CMU-c. L’économie ainsi réalisée en gestion sur ce dispositif a permis, dans le cadre de la fongibilité au sein du programme, de privilégier d’autres actions, et d’exonérer notamment des mesures de régulation budgétaire les crédits inscrits au titre du logement. Les autres dispositifs financés dans ce programme concernent principalement les collectivités du Pacifique, Saint-Pierre-et-Miquelon et Mayotte : A Saint-Pierre-et-Miquelon, le financement de l’allocation versée aux personnes âgées a représenté un coût de 818 096 €, et a concerné 219 bénéficiaires. Un financement exceptionnel a par ailleurs été mis en place en faveur des ménages les plus démunis pour compenser la forte augmentation du coût du fuel. Cette aide, dite « aide à la cuve », a été engagée et payée à hauteur de 106 873 €, et a concerné 250 foyers. A Mayotte, 7 256 514 € ont été versés au centre hospitalier au titre de la prise en charge des patients non affiliés au régime d’assurance maladie local et 631 680 € ont été versés à la collectivité au titre de diverses prestations sociales. Par ailleurs, 26 associations ont été subventionnées pour un montant de 964 697 €, dont 643 737 € pour le secteur médico-social. Aucun crédit n’a en revanche été utilisé au titre des programmes de prévention sanitaire et, compte tenu des reliquats disponibles sur la dotation versée en 2005, aucune subvention n’a été octroyée à la caisse de sécurité sociale de Mayotte au titre du ticket-modérateur. En Nouvelle-Calédonie, 718 500 € ont été consacrés au centre de formation des infirmiers. En Polynésie française, 22 000 000 € ont été engagés au titre de la participation de l’État au financement du régime de solidarité territoriale ; 19 700 000 € ont été versés au budget de la Polynésie française au cours de l’exercice, le versement du solde devant intervenir en 2007 au vu du bilan des actions réalisées dans ce cadre. 1 000 000 € ont par ailleurs été consacrés à d’autres actions de santé et de solidarité. A Wallis et Futuna, les aides sociales financées par le ministère en faveur des personnes âgées ou handicapées et des enfants en difficulté ont concerné 3591 bénéficiaires, pour une dépense totale de 2 508 892 €. Pour tenir compte des besoins réels en matière hospitalière, la subvention à l’agence de santé, dont le montant prévisionnel était initialement fixé à 16 860 000 €, a été portée à 19 460 000 €.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 89 -->
 
 Enfin, 28 subventions ont été attribuées par le ministère au niveau central à des associations œuvrant dans le secteur sanitaire ou social, sur présentation de projets d’actions concernant l’outre-mer ou les ultramarins pour un montant de 229 305 €. ACTION n° 05 : Culture, jeunesse et sports
 
@@ -2094,7 +2013,6 @@ Enfin, 28 subventions ont été attribuées par le ministère au niveau central 
 La différence entre les dépenses figurant dans les tableaux ci-dessus et les dépenses effectives détaillées ci-après est liée à des erreurs d’imputation comptable de certaines opérations ne relevant pas de cette action. Ainsi, 3 672 059 € ont été effectivement mobilisés sur cette action, consommés comme suit : L’agence de développement de la culture kanak a été subventionnée en 2006 à hauteur de 1 570 061 € en AE et en CP. Par ailleurs, 202 associations ont bénéficié de subventions pour la réalisation de projets culturels ou socio-éducatifs et sportifs. Les crédits engagés et payés à ce titre se sont élevés à 2 101 998 €.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conditions de vie outre-mer Programme n° 123 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -2124,7 +2042,6 @@ La différence entre les dépenses figurant dans les tableaux ci-dessus et les d
 L’opérateur ANT est présenté plus en détail au sein du programme 138.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 123 Conditions de vie outre-mer 91 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2173,7 +2090,6 @@ Culture, jeunesse et sports
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conditions de vie outre-mer Programme n° 123 ANALYSE DES COÛTS PLR 2006 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -2219,14 +2135,12 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Rappel des principales règles de déversement externe Conformément aux recommandations du Comité interministériel d’audit des programmes (CIAP), les clés de déversements externes ont été simplifiées. Ainsi : - la répartition des dépenses de personnel vers les actions du programme « conditions de vie outre-mer » a été effectuée au prorata des « ETP rémunérés » (c’est-à-dire payés sur le budget du ministère) consacrés à leur mise en œuvre. - les frais de fonctionnement et d’investissement sont ventilés sur les actions du programme au prorata des « ETP décomptés sur site » (c’est-à-dire en incluant les personnels payés sur le budget du ministère et ceux mis à disposition (MAD) par les autres ministères) consacrés à leur mise en œuvre.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 123 Conditions de vie outre-mer 93 -->
 
 Les dépenses concernant les fonctions d’état-major (cabinet du ministre) sont maintenues dans l’action « soutien et état-major » du programme « intégration et valorisation de l’outre-mer ». ANALYSE DES RÉSULTATS
 
 L’écart global entre les crédits prévisionnels et les dépenses exécutées après ventilation externe est de 8,2 M€, soit une sous-consommation des crédits du programme. Pour plus de sa moitié (4,2 M€) cet écart est lié à l’exécution budgétaire. L’autre moitié (4,03 M€) peut aussi s’expliquer par la sous-consommation constatée des crédits inscrits dans l’action «soutien et état-major». Cette sous-consommation se répercute de manière quasi mécanique dans la ventilation externe vers le programme «conditions de vie outre-mer », qui s’élève à 9,19 M€, soit 30,5 % de moins par rapport à la prévision de 13,22 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conditions de vie outre-mer Programme n° 123 ANALYSE DES COÛTS PLR 2006 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2262,12 +2176,10 @@ Les coûts directs du programme comprennent en très grande part des charges dé
 - les charges de fonctionnement et les opérations d’ordres (dotations aux amortissements, aux dépréciations d’actifs, aux provisions …) ont été réparties sur chaque action, au prorata des «ETP sur site » - c’est-à-dire incluant les MAD - consacrés à sa mise en œuvre, excepté la part calculée concernant les fonctions d’Etat-major (cabinet du ministre).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 123 Conditions de vie outre-mer 95 -->
 
 L’analyse des coûts a un impact limité sur le programme «conditions de vie outre-mer», puisque les coûts directs (379 M€) constatés dans le cadre de la comptabilité générale sont très proches des coûts complets (388 M€). En effet, les charges de subventions et transferts représentent 98,6 % de l’ensemble des coûts directs du programme. La ventilation des charges de soutien représente à peine 2,3 % des coûts complets du programme. Par ailleurs, les charges n’ayant donné lieu à aucun décaissement (dotations aux provisions) sont peu importantes. Elles s’élèvent à 3,22 M€ en 2006, soit 0,8 % des coûts directs du programme. Il s’agit principalement de dotations aux provisions pour transferts aux entreprises ou aux collectivités.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 Intégration et valorisation de l’outre-mer Programme n° 160 97 -->
 
 ### PROGRAMME 160
 
@@ -2285,7 +2197,6 @@ L’analyse des coûts a un impact limité sur le programme «conditions de vie 
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Intégration et valorisation de l’outre-mer Programme n° 160 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2304,7 +2215,6 @@ Monsieur Richard SAMUEL a eu la responsabilité du programme jusqu’au 27 août
 abattu sur l’île de la Réunion en début d’année 2006, occasionnant des dégâts importants en matière agricole. Sur la base d’un rapport détaillé retraçant les conséquences de ce cyclone, le ministère a obtenu 5 131 800 € sous forme de décret pour dépenses accidentelles et imprévisibles. Cette somme a permis d’honorer les nombreuses demandes prises en compte et de faire jouer la solidarité nationale sans amputer la ligne du fonds de secours, inscrite sur le programme 160, qui n’aurait pas pu couvrir le sinistre. Par ailleurs, le dispositif expérimental COCARDE (contrat d’objectif communal d’aide à la restructuration et au développement) de soutien des communes qui connaissent des difficultés financières particulières a été poursuivi en 2006 : trois communes de Guadeloupe on signé un contrat avec l’État, s’engageant sur des objectifs de gestion et bénéficiant d’une subvention exceptionnelle d’équilibre et, si nécessaire, d’un prêt de restructuration de l’agence française de développement (AFD). Ce dispositif, mis en place en 2004, vise à accompagner le redressement financier des communes les plus en difficulté. Les outils de la LOLF ont permis au responsable de programme de conduire les politiques publiques inscrites dans son programme. L’année 2006 a permis de faire un certain nombre d’analyses qui seront prises en compte dans le PAP 2008. C’est pour cette raison que l’année 2007 sera encore vécue comme une année de transition tant en matière d’utilisation optimale de l’ensemble des outils de la LOLF que de suivi plus finement mesuré de la performance. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 160 Intégration et valorisation de l’outre-mer 99 -->
 
 ### OBJECTIF 1 : Optimiser les procédures de notification des montants des dotations aux collectivités territoriales
 
@@ -2323,7 +2233,6 @@ abattu sur l’île de la Réunion en début d’année 2006, occasionnant des d
 - INDICATEUR 4.1 : Coût moyen de fonctionnement par agent
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Intégration et valorisation de l’outre-mer Programme n° 160 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2360,7 +2269,6 @@ abattu sur l’île de la Réunion en début d’année 2006, occasionnant des d
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 160 Intégration et valorisation de l’outre-mer 101 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2387,7 +2295,6 @@ abattu sur l’île de la Réunion en début d’année 2006, occasionnant des d
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Intégration et valorisation de l’outre-mer Programme n° 160 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2405,7 +2312,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 160 Intégration et valorisation de l’outre-mer 103 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2423,7 +2329,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Intégration et valorisation de l’outre-mer Programme n° 160 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p104-t237 pages=104 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2462,7 +2367,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 160 Intégration et valorisation de l’outre-mer 105 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2509,7 +2413,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Intégration et valorisation de l’outre-mer Programme n° 160 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p106-t137 pages=106 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -2539,7 +2442,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 160 Intégration et valorisation de l’outre-mer 107 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2563,7 +2465,6 @@ Action n°02 (1,04%)
 Action n°03 (19,07%)
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Intégration et valorisation de l’outre-mer Programme n° 160 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2588,7 +2489,6 @@ ACTION n° 02 : Coopération régionale
 ACTION n° 03 : Soutien et état-major
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 160 Intégration et valorisation de l’outre-mer 109 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2619,7 +2519,6 @@ Le différentiel par rapport à la prévision résulte de plusieurs facteurs :
 Commentaires techniques : L’indicateur est le rapport entre le nombre de lois ou de décrets « autonomes », le nombre d’ordonnances prises en vertu d’une habilitation législative et le nombre de décrets d’application des lois et des ordonnances effectivement publiés dans les délais (numérateur) et le nombre de textes à prendre dans le délai considéré (dénominateur).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Intégration et valorisation de l’outre-mer Programme n° 160 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2652,14 +2551,12 @@ Cet indicateur, beaucoup trop aléatoire au regard de l’action de l’administ
 Commentaires techniques : Cet indicateur est le rapport entre le montant du titre 3 de l’action « soutien et état-major » et les ETPT réalisés du programme « Intégration et valorisation de l’outre-mer ».
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 160 Intégration et valorisation de l’outre-mer 111 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le retard pris dans la publication des textes permettant l’intégration des 158 agents de Mayotte au sein du cadre national des préfectures n’a pas permis de les inclure dans le périmètre des ETPT réalisés du ministère. En outre, ces agents ont été rémunérées par la collectivité territoriale, celle-ci se faisant rembourser par  le ministère grâce à un transfert du titre 2 vers le titre 3 d’un montant de 3 160 K€. Ainsi, le numérateur est augmenté de ces crédits tandis que le dénominateur est diminué de ces ETPT. En excluant ces deux éléments, le coût moyen s’élève à 14 374 €, légèrement en deçà de la prévision 2006 au PAP 2007. Cet indicateur sera complété en 2008 pour faire apparaître le coût moyen d’un agent en administration centrale d’une part, et dans les COM d’autre part.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Intégration et valorisation de l’outre-mer Programme n° 160 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2699,7 +2596,6 @@ Le retard pris dans la publication des textes permettant l’intégration des 15
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 160 Intégration et valorisation de l’outre-mer 113 -->
 
 <!-- tableau id=p113-t143 pages=113 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -2740,7 +2636,6 @@ En 2006, la prévision de consommation des ETPT pour le programme 160 était de 
 - 35 ETPT non-pourvus en Polynésie française, dont 8 sont la conséquence du différé dans le temps d’un concours et le reste au non-remplacement d’agents par le territoire. En 2006, 169 ETPT ont été prévus pour Mayotte. Ces ETPT devaient permettre une intégration progressive des agents en poste à la préfecture de Mayotte, actuellement sous le régime de la mise à disposition par la collectivité départementale, au sein du cadre national des préfectures. Des textes d’application de la loi de 2004 devaient permettre une première vague d’intégration au cours de cette année. Les textes sont parus en fin d’année 2006 et n’ont permis aucune intégration au titre de cet exercice. C’est pour cette raison que s’est opérée en fin d’année une fongibilité asymétrique de crédits à hauteur de 3 160 556 € du titre 2 vers le titre 3 pour rembourser la collectivité départementale de Mayotte. Cette fongibilité asymétrique directement liée au personnel de Mayotte diminuera donc en volume jusqu’à la complète intégration des personnels au sein du cadre national des préfectures. Remarque : Sur ces 169 ETPT, 11 d’entre eux ne peuvent pas bénéficier des possibilités d’intégration prévues par les textes (personnes recrutées hors délais fixés par les textes). Elles devront pour autant émarger sur la masse salariale pour que s’opère le remboursement de la collectivité départementale. Ce sont donc 158 ETPT qui sont intégrables dans le cadre national des préfectures.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Intégration et valorisation de l’outre-mer Programme n° 160 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### SORTIES REALISÉES EN 2006
 
@@ -2781,7 +2676,6 @@ Remarques : Un mouvement de fongibilité asymétrique des crédits, à hauteur d
 Les indications données dans le PAP pour 2006 étaient basées sur l’exécution au 31/12/2005. On constate par conséquent une légère évolution par rapport à l’exécution au 31/12/2006 telle qu’elle apparaît dans le tableau ci-dessus. S’agissant des rémunérations, l’écart le plus important provient du coût moyen des militaires. Il est dû à une erreur d’interprétation de certains chiffres de 2005, englobant sous la rubrique « rémunération » la solde et l’indemnité d’éloignement des personnels militaires, qui sont toutes les deux basées sur la rémunération indiciaire brute. L’écart le plus significatif concerne le coût moyen indemnitaire avec notamment la mise en place dans les services de l’État outre-mer de l’indemnité d’exercice des missions de préfecture qui a par ailleurs été étendue pour les personnels du cadre national des préfectures (Cf. détails ci-après : « Mesures catégorielles »).
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 160 Intégration et valorisation de l’outre-mer 115 -->
 
 ### MESURES GENERALES
 
@@ -2816,12 +2710,10 @@ Un écart important est constaté entre la dotation en LFI de 12,54 M€ et la c
 Prestations sociales : Les principales sont les congés de fin d’activité, les indemnités de chômage, les congés de longue durée, le capital décès et les réparations pour accidents de service, pour un coût de 1 M€. Cette surconsommation par rapport à la dotation initiale de 871 000 € provient essentiellement des prestations versées dans les COM. En effet pour les agents affectés en métropole, la majorité des prestations sociales sont dorénavant versées directement par la caisse d’allocation familiale.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Intégration et valorisation de l’outre-mer Programme n° 160 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 A ces différentes prestations doivent être rajoutées les allocations des chefferies coutumières des îles de Wallis et de Futuna ; toutefois, ces dernières ont été imputées par erreur sur la catégorie 21 « rémunérations principales » et non 23 « prestations sociales » et se sont élevées à 0,39 M€ en 2006. Action sociale interministérielle : * 3 273 € pour 19 agents bénéficiaires et 23 enfants ; * Sur le titre 2 ont également été dépensés 3 269 € pour des frais d’accidents du travail.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 160 Intégration et valorisation de l’outre-mer 117 -->
 
 <!-- tableau id=p117-t174 pages=117 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2848,7 +2740,6 @@ A ces différentes prestations doivent être rajoutées les allocations des chef
 Les crédits de paiement consommés en 2006 ont essentiellement servi à couvrir des dépenses engagées au cours de l’année 2006 (92.7%). Seuls 23.7 M€ de crédits de paiement ont été mobilisés pour couvrir des engagements antérieurs à 2006 ; ils ont permis le paiement d’opérations d’intervention et d’investissement, dont : 11 M€ pour des aides et dotations aux collectivités d’outre-mer, dont 7,2 M€ pour la dotation de rattrapage et de premier équipement des communes de Mayotte ; 6 M€ environ pour des opérations relevant du fonds de secours et de première urgence aux victimes de catastrophes naturelles ; 1 M€ au titre de subventions destinées aux fonds de coopération régionale dans les DOM et à Mayotte ; 5,4 M€ pour des opérations immobilières dans les collectivités d’outre-mer.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Intégration et valorisation de l’outre-mer Programme n° 160 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2895,7 +2786,6 @@ Ce montant correspond à la subvention d’équilibre versée par l’État au t
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 160 Intégration et valorisation de l’outre-mer 119 -->
 
 <!-- tableau id=p119-t139 pages=119 -->
 - **Titre** : 1. Fonds de secours et secours d’extrême urgence aux victimes de calamités publiques
@@ -2940,7 +2830,6 @@ Créé par le décret n° 2006-365 du 27 mars 2006, le fonds de secours exceptio
 5 700 000 € des crédits non consommés ont été reportés en 2007.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Intégration et valorisation de l’outre-mer Programme n° 160 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p120-t177 pages=120 -->
 - **Titre** : 3. Transferts aux collectivités territoriales 124 440 992 € en AE et en CP ont été consommés pour le versement de dotations aux collectivités d’outre-mer ; ils se répartissent comme suit :
@@ -2976,7 +2865,6 @@ Remarques particulières : 3) Fonds intercommunal de péréquation en Polynésie
 * Martinique : Les communes de Fort-de-France et de Schoelcher ont présenté des demandes de remboursement de 50 % des dépenses de premier numérotage qu’elles avaient engagées, soit un total de 115 589 € (respectivement 85 774 € et 29 815 €). * La Réunion : Sur le même mécanisme, les communes de Saint-Louis et Le Tampon ont présenté des demandes de remboursement d’un montant de 26 385 € (respectivement 23 686 € et 2 699 €).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 160 Intégration et valorisation de l’outre-mer 121 -->
 
 ### 4. Subventions d’équilibre
 
@@ -3019,7 +2907,6 @@ Malgré son absence du volet « Justification au premier euro » du PAP 2006, ce
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Intégration et valorisation de l’outre-mer Programme n° 160 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Leur financement a été réalisé à partir des marges de manœuvre dégagées sur l’ensemble du programme 160. * Guadeloupe : Trois subventions ont été accordées à des communes de Guadeloupe : 400 000 € pour Goyave, 680 000 € pour Le Lamentin et 400 000 € pour Petit-Bourg. * Saint-Pierre-et-Miquelon : Deux subventions ont été accordées, l’une de 170 000 € à la commune de Miquelon-Langlade, l’autre de 2 300 000 € à la collectivité territoriale de Saint-Pierre-et-Miquelon. 7. Contrat de développement des provinces de Nouvelle-Calédonie
 
@@ -3057,7 +2944,6 @@ La subvention s’est élevée à 328 162 €. En effet, 39 172 € dégagés su
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 160 Intégration et valorisation de l’outre-mer 123 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3094,7 +2980,6 @@ Le règlement financier propre au ministère de l’outre-mer dispose expressém
 Les écarts entre les crédits ouverts et ceux consommés s’élèvent à 296 971 € en AE et 214 081 € en CP. Ils s’expliquent par une majoration du montant initial, décidé par l’administration centrale en fin de gestion, de 130 000 € en AE et 147 000 € en CP d’une part, et par les erreurs d’imputation visées plus haut  (426 971 € en AE et 361 081 € en CP) d’autre part. Il est à noter qu’il n’existe pas de transfert aux entreprises en AE stricto sensu ; seuls les transferts aux chambres consulaires sont éligibles. Après corrections exposées ci-dessus, une légère surconsommation en AE est à noter (à hauteur de 199 907 € en AE) ; 62 578 € en CP restent par ailleurs disponibles, confirmant une consommation de 98,9 % des crédits de paiement ouverts. ACTION n° 03 : Soutien et état-major
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Intégration et valorisation de l’outre-mer Programme n° 160 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p124-t273 pages=124 -->
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -3129,7 +3014,6 @@ Les produits de cession de biens mobiliers n’avaient pas fait l’objet d’un
 L’enveloppe initiale (166 314 €) a été complétée par 1 055 € de reports de crédits de 2005, soit un montant total de crédits disponibles de 167 369 € en AE et en CP. La consommation des crédits à hauteur de 137 748 € en AE et en CP se répartit entre Mayotte (13 276 €), la Polynésie française (39 997 €), la Nouvelle-Calédonie (67 975 €) et Wallis et Futuna (16 500 €).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 160 Intégration et valorisation de l’outre-mer 125 -->
 
 29 394 € en AE et en CP, initialement dédiés au paiement d’opérations de sécurité civile en Nouvelle-Calédonie, ont été redéployés vers le financement du contrat de développement en Nouvelle-Calédonie. En outre, des crédits issus de la réserve gouvernementale (132 284 € en AE et en CP) ont permis de financer l’envoi d’une mission d’appui à la sécurité civile en Nouvelle-Calédonie pour la lutte contre les feux de brousse (120 814 € pour les titres de transport et 11 470 € pour l’acheminement du fret). 2. Lutte contre l’orpaillage clandestin en Guyane :
 
@@ -3152,7 +3036,6 @@ Les crédits ouverts à ce titre s’élèvent à 849 946 €, dont 300 000 € 
 Prévision LFI  : 1 805 341 € en AE et en CP ; Consommation : 649 821 € en AE et en CP.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Intégration et valorisation de l’outre-mer Programme n° 160 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 L’écart entre les crédits initiaux et les crédits consommés s’élève à 1 155 520 €, qui s’explique par les éléments suivants :
 
@@ -3191,7 +3074,6 @@ A la suite de retards de gestion, des crédits provenant de Polynésie français
 - Nouvelle-Calédonie, Polynésie française, Iles Wallis et Futuna et Mayotte : 6 261 832 €.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 160 Intégration et valorisation de l’outre-mer 127 -->
 
 La Nouvelle-Calédonie a pu clore son opération immobilière de regroupement des services en réglant les dernières factures pour 4 446 977 €, comprenant également l’achat de véhicules (102 906 €) et l’ameublement des nouveaux bâtiments  (48 269 €) ;
 
@@ -3202,7 +3084,6 @@ La Nouvelle-Calédonie a pu clore son opération immobilière de regroupement de
 - Mayotte a fait l’acquisition d’un bâtiment dans le cadre de l’extension des services de la préfecture pour 750 000 € et a consacré 550 507 € à de premiers travaux, tant sur le site de Dzaoudzi pour les services du Préfet et sa résidence, notamment la mise en sécurité des locaux, que sur le site de Mamoudzou où se situent les autres services de la préfecture, ainsi que pour l’achat de véhicules (38 045 €), pour un montant total de 1 450 507 €. La fongibilité des crédits opérée entre titres, hors titre 2, a néanmoins rendu plus difficile le suivi de la consommation des crédits. Ainsi les dépenses du titre 3 sont supérieures aux crédits indiqués en raison de l’attribution à un certain nombre d’opération du code « investissement » (en principe sur le titre 5), alors que le compte PCE utilisé basculait la dépense en titre 3.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Intégration et valorisation de l’outre-mer Programme n° 160 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3246,7 +3127,6 @@ CONDITIONS DE VIE OUTRE-MER
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2006 Intégration et valorisation de l’outre-mer ANALYSE DES COÛTS Programme n° 160 129 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -3272,7 +3152,6 @@ Rappel des principales règles de déversement interne Les crédits de soutien d
 L’écart entre crédits prévisionnels et dépenses exécutées après ventilation interne est de 44,69 M€, soit une sur-exécution de 12,3 % des crédits prévisionnels du programme. Ce résultat est à rattacher bien davantage à la conduite des actions de politique publique du programme qu’aux dépenses de soutien. Il s’agit notamment d’évènements qui, en cours de gestion, ont donné lieu à des ouvertures de crédits non prévues dans la loi de finances initiale. Ainsi, au cours de l’exercice 2006, le programme a notamment bénéficié d’ouvertures de crédits pour financer des mesures relatives à l’épidémie de Chikungunya (30 M€), pour apurer les retards de paiement de l’Etat vis-à-vis du FIP Polynésie française (19,97 M€) et pour honorer des demandes relevant du Comité du fonds de secours de l’outre-mer (6,12 M€).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Intégration et valorisation de l’outre-mer Programme n° 160 ANALYSE DES COÛTS PLR 2006 -->
 
 L’action « soutien et état major » du programme se distingue du constat global par une sous-consommation des crédits votés. Celle-ci entraîne, de façon mécanique, un écart de 3,06 M€ entre les ventilations internes sur les dépenses exécutées (9,87 M € ) et les ventilations internes établies en prévision (12, 93 M€), soit 23,7 % en deçà de la prévision. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
@@ -3293,7 +3172,6 @@ Les clés retenues pour effectuer les déversements externes sont  identiques à
 L’écart global entre les crédits prévisionnels du programme et les dépenses exécutées, après ventilation externe, est de 50,54 M€ (soit un excédent des dépenses en exécution par rapport aux prévisions). L’analyse précédemment décrite dans le cadre de l’explication des écarts, après ventilation interne, doit être appliquée pour les écarts constatés après ventilation externe. Le creusement apparent de 6 M€ de surconsommation résulte des actions de politiques de politique publique et non des dépenses de soutien. Les ventilations externes sur les dépenses de soutien exécutées en 2006 sont en effet de 12,46 M€ pour 18,31 M€ en prévision, soit 31,9 % de moins.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2006 Intégration et valorisation de l’outre-mer ANALYSE DES COÛTS Programme n° 160 131 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

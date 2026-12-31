@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -89,7 +88,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2011 Direction de l’action du Gouvernement Mission 7 -->
 
 ### MISSION
 
@@ -100,7 +98,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 13
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l’action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -119,7 +116,6 @@ La mission « Direction de l’action du Gouvernement » permet de regrouper des
 Dans le cadre de la réforme des administrations territoriales de l’État  (RéATE), lancée en 2007 au titre de la révision générale des politiques publiques (RGPP), le Gouvernement a publié en décembre 2009 un décret relatif aux directions départementales interministérielles (DDI) et à leurs missions, qui crée, par fusion des nombreux services existants, les nouvelles composantes de l’administration départementale de l’État. La nécessité d’un pilotage au niveau national a impliqué que la nomination des directeurs départementaux interministériels et de leurs adjoints relève du programme 129, programme dédié à l’action interministérielle. Le programme 308 « Protection des droits et libertés » a été créé en 2009. Il regroupe les crédits des autorités administratives indépendantes inscrits précédemment sur le programme 129, ainsi que ceux de la Commission nationale de l’informatique et des libertés (CNIL) figurant sur le programme 213 « Conduite et pilotage de la politique de la justice et organismes rattachés » de la mission « Justice ». En 2011, la Défenseure des enfants, rattachée jusqu’à présent au programme 124 « Conduite et soutien des politiques sanitaires et sociales », rejoint le programme 308. Enfin, à compter du 1er janvier 2011, le programme 333 « Moyens mutualisés des administrations déconcentrées » est créé et comprend d’une part l’ensemble des moyens de fonctionnement courant des directions départementales interministérielles et d’autre part les crédits immobiliers à la charge de l’occupant (loyers externes et budgétaires, petit entretien, fluides, etc.) pour les directions départementales interministérielles, les préfectures, SGAR et sous-préfectures, la quasi-totalité des directions régionales et leurs unités départementales et les rectorats pour la partie de leurs services installés en cité administrative.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Direction de l’action du Gouvernement 9 -->
 
 <!-- tableau id=p009-t137 pages=9 -->
 - **Titre** : ÉVOLUTION DES CRÉDITS POUR 2011-2013
@@ -157,7 +153,6 @@ Pour l’année 2011, à périmètre constant, l’évolution des emplois et des
 - à l'ajustement à la hausse, au sein du programme 308, du plafond d'emplois de la CNCDH, rattachée avant 2009 au programme 129 (2 ETPT).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l’action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 ### Hors titre 2
 
@@ -188,7 +183,6 @@ En 2011, le plafond d'emplois du programme 308 est augmenté de 24 ETP, réparti
 - 4 ETP en 2011 pour le Contrôleur général des lieux de privation de liberté, pour la création d'une équipe supplémentaire de contrôleurs, permettant d'accroître le nombre et la durée des contrôles sur place. Par ailleurs, le transfert sur le programme 308 du Défenseur des enfants, depuis le programme 124 « Conduite et pilotage des politiques sanitaires et sociales », conduit au transfert de 27 ETP et de 2,4 M€ de crédits de rémunération. Le rattachement des autorités administratives indépendantes du programme 308 au service facturier conduit au transfert vers le programme 218 de 3 ETP et 0,1 M€ de crédits de rémunération. Enfin, l'ajustement du plafond d'emplois de la CNCDH, rattachée avant 2009 au programme 129, a donné lieu au transfert de 2 ETP depuis ce programme. Hors titre 2
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Direction de l’action du Gouvernement 11 -->
 
 Sur la période 2011 à 2013, les crédits sont globalement stabilisés, à périmètre constant, à hauteur de 37,9 M€ en CP, et connaissent une diminution d'environ 0,7 M€ par rapport à la loi de finances initiale pour 2010. Il est à noter que le Médiateur de la République, le Conseil supérieur de l'audiovisuel et le Défenseur des enfants voient leurs crédits diminués en 2013 par rapport aux crédits 2011. Le seul transfert impactant les crédits hors titre 2 du programme 308 concerne le rattachement du Défenseur des enfants, pour un montant de 0,8 M€ en 2011. PROGRAMME 333
 
@@ -203,7 +197,6 @@ Les crédits 2011 sont constitués des transferts des programmes supports des mi
 Dans le cadre de la réforme des services déconcentrés de l'État, la mise en œuvre du pilotage des politiques publiques se fait à l’échelon départemental, où le Préfet disposera ainsi, selon la taille du département, de deux ou trois directions départementales interministérielles : la direction départementale des territoires, la direction départementale de la cohésion sociale et la direction départementale de la protection des populations. Cette réforme a pour objectif de simplifier les démarches des usagers en organisant les administrations de l'État autour de 3 fonctions clairement identifiées : la cohésion sociale, la protection des populations et le développement des territoires. En outre, la création du programme 333 « Moyens mutualisés des administrations déconcentrées », au 1er janvier 2011, répond à un souci de mutualisation des dépenses de fonctionnement des DDI et de simplification de  leur gestion courante. Au 1er janvier 2011 sera également mis en œuvre au sein des services du Premier ministre le nouveau système d’information budgétaire et comptable de l'État CHORUS. Un centre de services partagés (CSP) central, porté par la direction des services administratifs et financiers (DSAF), assure la mise en place des crédits et l’exécution des dépenses de tous les services composant le programme 129, du programme 112 et d’une partie des autorités administratives indépendantes du programme 308. Pour le programme 333, le CSP procédera à la mise à disposition des crédits sur les 22 budgets opérationnels de programme régionaux. La création du CSP permettra ainsi d’exécuter sur une même plate-forme des tâches jusqu’à présent réalisées par plusieurs services gestionnaires, sans entamer le pouvoir de décision des responsables de budget opérationnel.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l’action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -249,7 +242,6 @@ Répondant à l’objectif du programme 308 « Accélérer le déploiement de la
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2011 RÉCAPITULATION DES CRÉDITS Mission Direction de l’action du Gouvernement 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -283,7 +275,6 @@ Répondant à l’objectif du programme 308 « Accélérer le déploiement de la
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -318,7 +309,6 @@ Répondant à l’objectif du programme 308 « Accélérer le déploiement de la
 # PROGRAMME 129
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2011 Coordination du travail gouvernemental Programme n° 129 17 -->
 
 ### PROGRAMME 129
 
@@ -337,7 +327,6 @@ Répondant à l’objectif du programme 308 « Accélérer le déploiement de la
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -369,7 +358,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme �
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 129 Coordination du travail gouvernemental 19 -->
 
 ### OBJECTIF 4 Impulser et coordonner les actions de l’Etat en matière de lutte contre les drogues et les toxicomanies
 
@@ -388,7 +376,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme �
 ### INDICATEUR 7.1 Taux de déficit de transposition des directives européennes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -429,7 +416,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme �
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 129 Coordination du travail gouvernemental 21 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -468,7 +454,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme �
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -495,7 +480,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme �
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 129 Coordination du travail gouvernemental 23 -->
 
 ### DÉPENSES FISCALES1
 
@@ -520,7 +504,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -562,7 +545,6 @@ Action n°14 (0,19%)
 Action n°15 (4,08%)
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 25 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -587,7 +569,6 @@ BOP « soutien » regroupe les crédits de personnel, de fonctionnement et d’i
 La structuration de ce programme en neuf actions est le résultat d’une démarche visant à regrouper les acteurs autour de finalités d’intérêt général, sans porter atteinte à leur autonomie de gestion. La discontinuité de la numérotation des actions résulte des ajustements opérés sur le périmètre ministériel, depuis le début de la mise en œuvre de la loi organique relative aux lois de finances.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -610,7 +591,6 @@ ACTION n° 14 : Ordre de la Libération
 ACTION n° 15 : Mission interministérielle de lutte contre la drogue et la toxicomanie
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 27 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -659,7 +639,6 @@ Les missions du service d’information du Gouvernement sont les suivantes :
 - apporter une assistance technique aux administrations publiques et coordonner la politique de communication de celles-ci, en particulier en matière de campagnes d’information et d’études d’opinion.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### 6. Commissions rattachées aux services centraux
 
@@ -694,7 +673,6 @@ L’action du Secrétariat général de la défense et de la sécurité national
 Cette action comprend en particulier les crédits mis à disposition de l’Agence nationale de la sécurité des systèmes d’information (ANSSI), service à compétence nationale créé par décret du 7 juillet 2009 relevant du secrétaire général de la défense et de la sécurité nationale, chargée de certaines des missions susmentionnées. 2. les crédits du Groupement interministériel de contrôle (GIC), créé par le décret n° 2002-497 du 12 avril 2002, service du Premier ministre chargé des interceptions de sécurité. 3. les fonds spéciaux, qui sont consacrés au financement de diverses actions liées à la sécurité extérieure et intérieure de l’État.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 29 -->
 
 ### ACTION n° 03 Coordination de la politique européenne
 
@@ -715,7 +693,6 @@ Dans le cadre de la réforme des services déconcentrés, qui fait du niveau ré
 - des directeurs départementaux interministériels et de leurs adjoints (nouveau) ; Dans le cadre de la réforme des administrations territoriales de l'État, lancée en 2007 au titre de la révision générale des politiques publiques, a été publié le décret n° 2009-1484 du 3 décembre 2009 relatif aux directions départementales interministérielles et à leurs missions, qui crée, par fusion de nombreux services existants, les nouvelles composantes de l'administration départementale de l'État. Ces directions départementales ont en charge la mise en œuvre à l'échelon départemental des politiques publiques pilotées au niveau régional. Chaque préfet dispose dorénavant, selon la taille du département, de deux ou trois directions : la direction départementale des territoires, la direction départementale de la cohésion sociale et la direction départementale de la protection des populations. La nécessité d'un pilotage national et interministériel des politiques publiques a impliqué que la nomination et la gestion administrative des directeurs départementaux et de leurs adjoints relèvent du Premier ministre. ACTION n° 10 Soutien
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 13 %
 
@@ -738,7 +715,6 @@ La direction des services administratifs et financiers du Premier ministre assur
 Les attributions déléguées à la secrétaire d’État chargée de la prospective et du développement de l’économie numérique ont été fixées par le décret n° 2009-118 du 2 février 2009. La secrétaire d’État anime et coordonne, par délégation du Premier ministre, le travail du Gouvernement en matière de prospective et de développement de l’économie numérique. A ce titre, elle conduit des travaux de prospective permettant d'identifier et de mesurer l'impact des grandes évolutions en France et à l'étranger, notamment dans le domaine économique et social, en liaison avec les ministres intéressés. Elle identifie les bonnes pratiques mises en œuvre pour s'y préparer et favorise leur expérimentation en France. Pour le compte du Premier ministre et en liaison avec les ministres intéressés, la secrétaire d'État prépare la politique du Gouvernement pour le développement de l'économie numérique, qui comprend notamment les réseaux, les équipements, les usages et les contenus numériques. En particulier, elle propose les mesures permettant de favoriser le développement des services de l'Internet, en ce qui concerne notamment l'accès à ces services, leur usage et les contenus. Elle veille à la mise en œuvre de cette politique.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 31 -->
 
 Pour l'exercice de ses attributions en matière de prospective, la secrétaire d'État chargée de la prospective et du développement de l’économie numérique dispose des différentes instances et services compétents en matière de prospective et d'expertise placées auprès du Premier ministre, notamment le Centre d’analyse stratégique, le Conseil d’analyse économique, le Conseil d’orientation des retraites, le Conseil d’analyse de la société et le Conseil d’orientation pour l’emploi. Elle fait toutes propositions pour faciliter l’exercice de la mission confiée à ces instances et services et tirer le meilleur parti de leurs travaux. Pour l’exercice de ses attributions en matière de développement de l’économie numérique, la secrétaire d’État chargée de la prospective et du développement de l’économie numérique a autorité, conjointement avec la ministre de l’enseignement supérieur et de la recherche, sur la délégation aux usages de l’internet. Elle dispose de la direction générale de la compétitivité, de l’industrie et des services, de la direction du développement des médias et du Conseil général de l’industrie, de l’énergie et des technologies. Elle peut faire appel à la délégation interministérielle à l’aménagement du territoire et à l’attractivité régionale ainsi qu’aux directions et services d’administration centrale des différents départements ministériels compétents en matière de droit de l’internet. Elle peut, en outre, pour l’ensemble de ses attributions, faire appel en tant que de besoin aux conseils, délégations, directions et services d’administration centrale compétents en matière d’expertise, de prospective et d’économie numérique relevant des différents départements ministériels, en particulier la direction générale de la modernisation de l’État, la direction générale de l’Institut national de la statistique et des études économiques, la direction de l’animation de la recherche, des études et des statistiques, la direction de la recherche, des études, de l’évaluation et des statistiques et le Conseil consultatif de l’internet. Elle peut faire appel à l’inspection générale des finances, l’inspection générale de l’administration et l’inspection générale des affaires sociales. Par délégation du Premier ministre, elle peut présider le comité stratégique pour le numérique.
 
@@ -751,7 +727,6 @@ Institué par le décret n° 2006-260 du 6 mars 2006, le Centre d’analyse stra
 Créé par le décret n° 2000-302 du 7 avril 2000, le Conseil de l'emploi, des revenus et de la cohésion sociale est chargé de contribuer à la connaissance des revenus, des inégalités sociales et des liens entre l’emploi, les revenus et la cohésion sociale. Il lui appartient aussi de dresser un état des lieux des inégalités sociales et des mécanismes redistributifs, et d’attirer l’attention du Gouvernement ainsi que de l’opinion publique sur les évolutions souhaitables. Il établit un rapport de synthèse périodique, portant sur les évolutions dans le domaine de l’emploi, des revenus et de la cohésion sociale, et des rapports particuliers relatifs à des thèmes entrant dans son domaine de compétence. Les rapports particuliers sont réalisés à l’initiative du conseil ou à la demande du Premier ministre. Le Conseil économique, social et environnemental peut adresser des propositions d’études au Premier ministre afin que celui-ci en saisisse le Conseil de l’emploi, des revenus et de la cohésion sociale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### 4. Le Conseil d’orientation pour l’emploi
 
@@ -780,7 +755,6 @@ Les crédits inscrits au titre de cette action comprennent aussi les subventions
 -l’Institut de recherches économiques et sociales (IRES), association régie par la loi de 1901 dont la fonction est de répondre aux besoins exprimés par les organisations syndicales représentatives dans le domaine de la recherche économique et sociale ; - l’Institut français des relations internationales (IFRI), association régie par la loi de 1901, centre indépendant de recherche, d’information et de débat sur les grandes questions internationales, créé en 1979 ; - l’Institut des relations internationales et stratégiques (IRIS), association régie par la loi de 1901 ayant pour vocation de participer au débat stratégique français et de contribuer à le vivifier.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 33 -->
 
 ### ACTION n° 13 Ordre de la Légion d’honneur
 
@@ -803,7 +777,6 @@ Cette action regroupe les crédits de la mission interministérielle de lutte co
 La coordination interministérielle regroupe l’ensemble des outils communs d’information, de communication, de connaissance scientifique et de formation nécessaires à la conduite des actions des ministères. Il s’agit par exemple, à travers des formations inter-catégorielles communes aux différents acteurs de la prévention (policiers, gendarmes, personnels des établissements scolaires ou de clubs sportifs, parents), de permettre à la fois le rappel de la loi et la prise de conscience sanitaire et sociale des conduites à risques. Il s’agit aussi de s’appuyer sur un programme de recherche piloté par la MILDT, dont les priorités sont définies par un conseil scientifique et qui permet de lancer des appels d’offres auprès des établissements publics de recherche, de disposer d’expertises collectives permettant à tous les ministères d’avoir le même niveau d’information sur les effets des produits, les types de consommations, les marchés des substances illicites, les précurseurs chimiques et les déterminants socio-économiques des conduites à risques. La mise en œuvre d’une communication sur le cadre légal et réglementaire régulant la consommation de drogues illicites et d’alcool constitue également un axe fort de cette action, de même que le financement en matériel innovant de lutte contre le trafic, mutualisable à l’ensemble des ministères concernés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 Les priorités définies au niveau national sont relayées au niveau territorial par les chefs de projet chargés de la lutte contre les drogues, en préfecture de département. Nommés par les préfets parmi les sous préfets directeurs de cabinet, ceux-ci coordonnent les actions des services déconcentrés en s’appuyant sur les compétences et les ressources d’observation et de conseil méthodologique présentes sur leur territoire. Leurs actions sont formalisées dans des plans départementaux interministériels.
 
@@ -826,7 +799,6 @@ La lutte contre la drogue appelle une approche transnationale qui s’articule a
 Ce volet doit permettre d’améliorer la connaissance des routes de la drogue et d’accroître la coordination entre les ministères concernés par une mutualisation des moyens et des actions.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -856,7 +828,6 @@ Sources des données : Les données sont fournies par le secrétariat général 
 Il s’agit du pourcentage, calculé au 31 décembre de l’année N, des décrets nécessaires à l’application des lois promulguées entre le début de la 13ème législature et le 30 juin de l’année N effectivement publiés. Cet indicateur vise à mesurer le taux d’exécution des lois promulguées depuis le début de la législature, compte tenu d’un délai raisonnable de six mois entre la promulgation d’une loi et la publication des décrets d’application. Modalités de calcul : Les résultats sont obtenus à partir du quotient suivant : Numérateur : nombre de décrets d’application des lois promulguées entre le début de la 13ème législature et le 30 juin de l’année N qui sont effectivement publiés entre le début de la 13ème législature et le 31 décembre de l’année N ; Dénominateur : nombre total de décrets nécessaires à l’application des lois promulguées entre le début de la 13ème législature et le 30 juin de l’année N. Sur la base des lois de la 13ème législature publiées jusqu’au 31 décembre 2009, ce sous-indicateur fait apparaître au 30 juin 2010 un taux d’exécution de 71,09 %. Décomposition par ministère :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 <!-- tableau id=p036-t244 pages=36 -->
 |  | Réalisation 2008 | Réalisation 2009 |
@@ -886,7 +857,6 @@ Les résultats mentionnés dans la décomposition par ministère sont ceux des b
 Il s’agit du pourcentage, calculé au 31 décembre de l’année N, des décrets nécessaires à l’application des lois promulguées entre le 1er juillet de l’année N-1 et le 30 juin de l’année N effectivement publiés. Cet indicateur vise à mesurer le taux d’exécution des lois promulguées au cours de la dernière session parlementaire, compte tenu d’un délai raisonnable de six mois entre la promulgation d’une loi et la publication des décrets d’application. En 2008, ce sous-indicateur se confondait avec le précédent. Modalités de calcul : Les résultats sont obtenus à partir du quotient suivant : Numérateur : nombre de décrets d’application des lois promulguées entre le 1er juillet de l’année N-1 et le 30 juin de l’année N qui sont effectivement publiés entre le 1er juillet de l’année N-1 et le 31 décembre de l’année N ; Dénominateur : nombre de décrets nécessaires à l’application des lois promulguées entre le 1er juillet de l’année N-1 et le 30 juin de l’année N.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 37 -->
 
 <!-- tableau id=p037-t127 pages=37 -->
 - **Titre** : Décomposition par ministère :
@@ -922,7 +892,6 @@ La fonction de coordination interministérielle du SIG en matière de campagnes 
 Sans méconnaître le fait qu’une part du résultat peut être influencée par un biais lié à la sensibilité politique des personnes interrogées, l'évolution de l’indicateur servira de révélateur de la performance du SIG pour améliorer la qualité des campagnes de communication du Gouvernement qu'il met en œuvre ou auxquelles il participe. L’évolution dans le temps du score atteint par l'indicateur ainsi que sa comparaison par rapport à des standards mis en place grâce à la constitution d’une base de données des post tests, constituent des éléments objectifs pour évaluer la performance du SIG. L’indicateur de contexte - dont la mesure est suivie par le baromètre de la communication gouvernementale depuis 1995 - précise l’indicateur principal. Il permet de rapporter à l’ensemble de la population le taux de personnes exposées aux campagnes qui se déclarent satisfaites de la communication du Gouvernement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 L’indicateur de performance suivi jusqu’en 2009 par le SIG, qui rendait compte du « taux de pénétration de la toile gouvernementale », continuera d’être suivi par le SIG.
 
@@ -944,7 +913,6 @@ Sources des données : Les données sont fournies par le département Etudes et 
 L’objectif porté par la direction des services administratifs et financiers du Premier ministre (DSAF) est double. Il s’agit, d’une part, de mieux maîtriser le coût des fonctions supports et d’autre part, d’encourager le recrutement des personnes bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987. Les leviers d’actions d’efficience de gestion se déclinent selon quatre axes : l’efficience bureautique ; l’efficience immobilière ; l’efficience des ressources humaines ; le respect des coûts et délais des grands projets. Les indicateurs d’efficience de gestion sont suivis par la DSAF depuis 2006. Les indicateurs ont fait l’objet d’une révision d’assiette pour intégrer l’ensemble des éléments définis dans la circulaire n°DF-2MPAP-09-3024 du 15 mars 2010 du ministère du budget, des comptes publics, de la fonction publique et de la réforme de l’Etat.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 39 -->
 
 Concernant l’emploi des personnes handicapées, l'État s’est engagé depuis 1987 dans une politique de recrutement et d’insertion au sein de ses services afin de remplir son obligation d’emploi fixée par la loi à 6% des effectifs salariés.
 
@@ -982,7 +950,6 @@ Précisions méthodologiques
 Sources des données : Les données sont fournies par la division du patrimoine et de la logistique (DPL) de la DSAF. Origine de la mesure des surfaces : les relevés AUTOCAD des bâtiments. Modalités de calcul : Suite à la publication de la circulaire n°DF-2MPAP-09-3024 du ministère du budget, des comptes publics, de la fonction publique et de la réforme de l'État du 15 mars 2010, la DSAF a actualisé les modalités de calcul de l’indicateur d’efficience immobilière. La série historique a également été reconstituée pour les années 2008 et 2009 selon ces nouvelles modalités afin de permettre une lecture cohérente de l’indicateur.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Le périmètre retenu correspond à celui du schéma pluriannuel de stratégie immobilière (SPSI) de la DSAF. Il s’agit des bâtiments relevant de l’attribution directe de la DSAF en matière de gestion immobilière pour les programmes 129 et 309 (entretien des bâtiments de l’État). La notion "d'effectifs administratifs" a été retenue. Le type de surface ainsi que la nature des dépenses immobilières se déclinent, selon la typologie donnée par le guide méthodologique du SPSI. Une note de France Domaine du 19 février 2010 a précisé la définition des surfaces, ce qui devrait faire évoluer ces éléments pour les années suivantes (notamment pour les surfaces SHON pour lesquelles une étude va être lancée en 2010). Ratio "SUB / SHON" : Numérateur : surface utile brute (SUB) en m² Numérateur : surface hors œuvre nette (SHON) en m² Effectifs administratifs : Effectifs physiques possédant un poste de travail (bureau). Sont exclus les agents techniques de maintenance, les agents de sécurité, les agents d’entretien et de nettoyage, ainsi que le personnel de restauration. Ratio "SUN / effectifs administratifs" : Numérateur : surface utile nette (SUN) en m² Dénominateur : effectifs administratifs Ratio "entretien courant / SUB" : Numérateur : dépenses de fonctionnement liées aux contrats de maintenance, à l'entretien des espaces verts, à l’entretien courant des bâtiments Dénominateur : surface utile brute (SUB) en m² Les résultats des indicateurs immobiliers doivent être lus à la lumière des spécificités du parc immobilier géré par les services du Premier ministre. La DSAF gère en 2010 huit hôtels particuliers classés ou inscrits au titre des monuments historiques. Concernant les ratios "d’entretien courant / SUB" et "d’entretien lourd /SUB", il convient de préciser que la hausse de 2009 est liée à une accélération des travaux dans les locaux de la rue Saint Dominique afin d’accueillir dans des bâtiments domaniaux la mission interministérielle de lutte contre la drogue et la toxicomanie (MILDT) et le Comité consultatif national d’éthique pour les sciences de la vie et de santé (CCNE) hébergés jusqu’alors dans le cadre d’un bail privé plus onéreux. Le ratio "entretien courant / SUB" transmis dans le RAP 2009, affichait pour 2009 une valeur de 112,05 €/m². Les modalités de calcul de l’indicateur ont été revues afin de se conformer aux dispositions de la circulaire n°DF-2MPAP-09-3024 qui définit une assiette moins large que celle initialement choisie par la DSAF d’où la valeur actualisée de 79,51 €/m². Le ratio "entretien lourd/ SUB" transmis dans le RAP 2009 affichait pour 2009 une valeur de 51,88 €/m². Les modalités de calcul de l’indicateur ont été revues afin d’intégrer les dépenses liées au plan de relance d’où la valeur actualisée de 68,64 €/m². La baisse des effectifs administratifs entre 2009 et 2010 est liée au départ du périmètre ministériel de la DGAFP (février 2010) et de la direction des médias (DDM) (mai 2010). L’augmentation en 2011 des effectifs hébergés dans les locaux gérés par la DSAF s’explique par l’arrivée programmée du secrétariat général des affaires européennes (SGAE). En 2009, 60,45% des dépenses affichées dans le ratio "entretien lourd sur SUB" et 85,29% des dépenses affichées dans le ratio "entretien courant sur SUB" ont été exécutées au titre du programme 129, les autres dépenses l’ont été au titre du programme 309.
 
@@ -1002,7 +969,6 @@ Précisions méthodologiques
 Sources des données : Les données sont fournies par la sous-direction des ressources humaines de la DSAF (système d’information VIRTUALIA). Modalités de calcul : Les résultats sont obtenus à partir du quotient suivant : Numérateur : effectif gérant (ETPE) Dénominateur : effectif géré (ETP) Le personnel gérant occupe des fonctions d’administration, de paye, d’organisation de la formation, d’action sociale et de pilotage. Sont également comptabilisés parmi les gérants les différents échelons de gestion répartis entre la DSAF et les services de proximité des entités du programme. L’effectif gérant regroupe, jusqu’au 30 juin 2010, les agents du BOP « soutien » qui assurent une fonction de gestion des personnels pour tout ou partie de leur activité. Ils seront rejoints à cette date par les 8 agents qui géreront le BOP « administration territoriale ».
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 41 -->
 
 Les effectifs gérés recouvrent l’ensemble des contractuels, titulaires, agents de corps, détachés ou mis à disposition dans les services du Premier ministre (SPM) les agents à l'acte ou à la tâche rémunérés sur les crédits de personnels des BOP « soutien » et « administration territoriale ». Les SPM accueillent de nombreux agents provenant d’autres départements ministériels, par l’entremise d’un détachement ou d’une mise à disposition. L’indicateur prend également en compte les collaborateurs, à l’acte ou à la tâche, qui concourent à l’activité des services. Les agents gérés correspondent aux agents totalement ou partiellement gérés par la DSAF. Au deuxième semestre 2010, ils seront rejoints par les 800 agents de l’administration territoriale. Explication des prévisions : La prévision à la baisse du ratio en 2010, puis sa stabilisation pour les années ultérieures, témoignent de l’effort de rationalisation mené par la direction des ressources humaines de la DSAF.
 
@@ -1054,7 +1020,6 @@ Précisions méthodologiques
 Sources des données : Les données sont fournies par la sous-direction des ressources humaines de la DSAF. Modalités de calcul : Comptage manuel. La circulaire 5265/SG émanant du Premier ministre en date du 23 novembre 2007 prévoit qu'un plan quinquennal de recrutement de travailleurs handicapés soit établi. Afin de se donner les moyens d'atteindre cet objectif, les services du Premier ministre (SPM) ont signé fin 2009 une convention triennale avec le Fonds pour l’Insertion des Personnes Handicapées dans la Fonction Publique (FIPHFP). Cette convention permettra de lancer un programme de sensibilisation auprès de l’encadrement et des agents. La DSAF a diversifié son partenariat en se rapprochant de l’organisme « Hemploi » et bénéficie aujourd’hui d’une CV thèque dédiée aux agents « Reconnaissance Qualité Travailleur Handicapé » (RQTH). Enfin, la DGAFP a demandé une actualisation des plans sur la période 2010 à 2013. Dans ces conditions, et compte tenu du temps nécessaire à la mise en œuvre des nouveaux moyens alloués, les SPM ont décalé leur objectif de 6% à 2013. Le périmètre retenu recouvre les services et organismes sous l'autorité directe du Premier ministre (la direction des médias (DDM) est exclue de cet indicateur à compter du 1er janvier 2010). Les résultats sont obtenus par le  quotient suivant : Numérateur : personnes physiques (bénéficiaires de l’obligation d’emploi) Dénominateur : ETPT OBJECTIF n° 4 : Impulser et coordonner les actions de l’Etat en matière de lutte contre les drogues et les toxicomanies
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Les drogues restent aujourd’hui un problème majeur de société qui touche directement ou indirectement l’ensemble de la société française. En effet, aux dommages sanitaires et sociaux pour l’usager s’ajoutent les dommages pour l’entourage et la collectivité (accidents, violence, délinquance, insécurité).
 
@@ -1067,7 +1032,6 @@ L'indicateur correspond au ratio du nombre de mesures réalisées sur les 193 me
 -mettre en œuvre une prévention globale ; - conduire une action résolue pour diminuer l'offre ; - intensifier et diversifier la prise en charge ; - développer l'observation sur les modes de consommation et de trafic ; - former les acteurs de santé ; - développer la recherche sur les drogues et sur les addictions ; - veiller à une meilleure coordination et mutualisation des actions internationales ; - agir sur les routes d’acheminement de la drogue.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 43 -->
 
 ### INDICATEUR 4.1 : Mise en oeuvre des objectifs du plan gouvernemental
 
@@ -1099,7 +1063,6 @@ Le Centre d’analyse stratégique (CAS) est chargé d’une mission « d’expe
 -apprécier la diffusion de l’ensemble des travaux stratégiques et prospectifs du Centre d’analyse stratégique et des organismes qui lui sont rattachés ; - mesurer la visibilité médiatique de ces travaux ; - évaluer la satisfaction à l’égard de ces travaux. Le nouveau dispositif a le souci de couvrir l’ensemble des publications du Centre d’analyse stratégique et des organismes qui lui sont rattachés, mais aussi de mieux intégrer ces travaux dans une logique de performance.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### INDICATEUR 5.1 : Diffusion des travaux stratégiques et prospectifs
 
@@ -1134,7 +1097,6 @@ Le Secrétariat général de la défense et de la sécurité nationale (SGDSN) a
 Le secrétaire général de la défense et de la sécurité nationale a en revanche en propre, aux termes du 7° de l’article R1132-3 du code de la défense, la mission de proposer au Premier ministre et de mettre en œuvre la politique du Gouvernement en matière de sécurité des systèmes d’information. Il dispose à cette fin du service à compétence nationale « Agence nationale de la sécurité des systèmes d’information » (ANSSI), créée le 7 juillet 2009 (décret n°2009-834). La sécurité des systèmes d’information est devenue un des enjeux majeurs de la sécurité et de la défense de l’État. De plus, l’ANSSI représente une part importante de l’effectif global du SGDSN (actuellement plus de 30 % de l’effectif hors centre de transmissions gouvernemental, et en 2013, au terme de la montée en puissance de l’ANSSI, de l’ordre de 50 %) comme de ses efforts d’investissement. Ces divers facteurs expliquent l’intérêt d’un indicateur lié à la sécurité des systèmes d’information. L’indicateur sur le niveau de sécurité des systèmes d’information (SSI) de l’État recouvre deux objectifs :
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 45 -->
 
 - améliorer la maturité des différents départements ministériels en matière de SSI. Le sous-indicateur correspondant traduit l’efficacité des efforts faits par les ministères, ainsi que celle de l’assistance qui leur est apportée par l’ANSSI en la matière ;
 
@@ -1158,7 +1120,6 @@ Source des données : Les données sont fournies par l'Agence nationale de la s�
 -le taux de connexion des passerelles des organismes de l’Etat au centre gouvernemental de détection des attaques informatiques ; - le taux de déploiement des systèmes d'information sécurisés (notamment le réseau téléphonique sécurisé Rimbaud, avec son nouveau terminal TEOREM de cryptophonie de nouvelle génération, et l’intranet gouvernemental ISIS) par rapport à l'objectif cible ; - le pourcentage de satisfaction du catalogue objectif des produits de sécurité labélisés par l'ANSSI.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### OBJECTIF n° 7 : Favoriser la transposition, dans les meilleurs délais, des directives européennes en droit interne
 
@@ -1187,7 +1148,6 @@ Précisions méthodologiques
 Source des données : Les données sont fournies par le secteur juridique du SGAE qui anime le réseau des correspondants ministériels de la transposition. Il exploite la base de données « transposition des directives », actualisée à partir des résultats des réunions interministérielles trimestrielles organisées au SGAE et des réunions des groupes à haut niveau de la transposition, coprésidées chaque trimestre par le secrétaire général du Gouvernement et le secrétaire général des affaires européennes. Modalités de calcul : Les résultats sont obtenus à partir du quotient suivant : Numérateur : nombre de directives européennes applicables au marché intérieur et non complètement transposées en droit interne à l’échéance de transposition fixée à la date t (30 avril ou 31 octobre) Dénominateur : nombre de directives européennes applicables au marché intérieur et devant être complètement transposées en droit interne à l’échéance de transposition fixée à la date t (30 avril ou 31 octobre).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1231,7 +1191,6 @@ Source des données : Les données sont fournies par le secteur juridique du SGA
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p048-t147 pages=48 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1291,7 +1250,6 @@ Le GVT solde est estimé à 0,6 M€ (dont 0,8 M€ en GVT positif et -0,2 M€ 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 49 -->
 
 Pour 2011, le plafond d’emplois du programme 129 s’élève à 2 772 ETPT et résulte de transferts relatifs :
 
@@ -1331,7 +1289,6 @@ Pour 2011, le plafond d’emplois du programme 129 s’élève à 2 772 ETPT et 
 L’effectif comporte une forte majorité de titulaires (72 %). S’écarte de ce schéma l’action 11 « stratégie et prospective » (31 %) où la forte proportion de contractuels tient au fait que les organismes qui la composent doivent rechercher des compétences ciblées en rapport avec l’objet des études qui leur sont confiées. Dans les services concernés, les contractuels exercent leurs fonctions en majorité dans des métiers pour lesquels n’existent pas de filières organisées au sein de la fonction publique et notamment les métiers de la communication, de la publication et l’informatique de haut niveau. La répartition par catégorie de titulaires fait ressortir un taux de catégories A+ et A relativement élevé (29 % pour la catégorie A+ et 13 % pour la catégorie A). Ce taux était d’ores et déjà important en 2010 avec la prise en charge des emplois des SGAR et de leurs chargés de mission, ainsi que des emplois des chargés de mission « achats » des échelons régionaux du Service des achats de l’État (SAE). Cependant, la proportion de personnels de catégorie A+ a de nouveau augmenté avec la prise en charge sur l’action 05 des directeurs départementaux interministériels et de leurs adjoints (l’action 05 compte en effet 78 % de personnels A+).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Par ailleurs, il faut également remarquer qu’en raison des nombreux départs à la retraite non renouvelés, ainsi que de la modernisation de l’administration, liée notamment à la dématérialisation de nombreuses procédures, la proportion de personnels de catégorie C diminue significativement, passant de 31 % en 2010 à 22% en 2011. Cette catégorie de personnel demeure cependant la principale catégorie d’agents titulaires, en raison notamment des activités conduites par certains services du programme : ainsi, l’action 01 (29 % de personnels de catégorie C) supporte les personnel de soutien des activités des cabinets ministériels (secrétariat et intendance) ; l’action 10 (49 % de personnels de catégorie C) répond à une logique de mutualisation des services au nombre desquels figurent l’accueil, l’entretien mobilier et immobilier, la gestion et le fonctionnement du parc automobile ainsi que la gestion des ressources humaines.
 
@@ -1372,7 +1329,6 @@ Par ailleurs, il faut également remarquer qu’en raison des nombreux départs 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 51 -->
 
 <!-- tableau id=p051-t141 pages=51 -->
 - **Titre** : Ventilation des crédits par catégorie de dépenses - Plafond 2011
@@ -1426,7 +1382,6 @@ Par ailleurs, il faut également remarquer qu’en raison des nombreux départs 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p052-t135 pages=52 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1484,7 +1439,6 @@ Pour un montant global de 0,5 M€, elles comprennent en 2011:
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 53 -->
 
 CAS pensions Le montant de la contribution employeur au compte d'affectation spéciale des pensions est de 41 852 103 € au titre des personnels civils (taux de 65,72 %) et de 6 678 708 € au titre des personnels militaires (taux de 114,14 %). La ventilation de la contribution employeur au compte d’affectation spéciale des pensions au sein des actions du programme  est détaillée dans le tableau « Ventilation des crédits – Plafond 2011 ».
 
@@ -1534,7 +1488,6 @@ Pour l’année 2011, le périmètre du programme « Coordination du travail gou
 -la création en juin 2009 du Ministre de l'Espace rural et de l'Aménagement du territoire et la transformation en ministère de plein exercice du Secrétariat d'Etat chargé des relations avec le Parlement, ainsi que la création en janvier 2010 du Commissaire général à l'investissement, ont engendré, en construction budgétaire pour 2011, le rattachement au programme 129, action 10 « Soutien » des crédits destinés au fonctionnement de ces entités ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 -le Délégué interministériel à l'intelligence économique, précédemment rattaché à l'action 2 « Coordination de la sécurité et de la défense », est transféré vers le programme 218 « Conduite et pilotage des politiques économique et financière », pour un montant de 0,16 M€ en AE et en CP ;
 
@@ -1582,7 +1535,6 @@ PAP 2011  /  Programme 129 : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 55 -->
 
 PAP 2011  /  Programme 129 : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
@@ -1624,7 +1576,6 @@ PAP 2011  /  Programme 129 : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p056-t173 pages=56 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1664,7 +1615,6 @@ PAP 2011  /  Programme 129 : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 - les engagements pluriannuels autres que les baux, constitués principalement des programmes interministériels pilotés par le Secrétariat général de la défense et de la sécurité nationale, et dans une moindre mesure des opérations d'investissement destinées à l'entretien et à la restauration du patrimoine immobilier des services du Premier ministre. La prévision du solde des engagements non couverts par des CP au 31/12/2011 (case 8) correspond à un montant d’engagements, effectués en 2010 et 2011, inférieur au montant des affectations effectuées à partir des AE inscrites en LFI 2010 et demandées en PLF 2011. En effet, une partie des AE ouvertes en 2010 et 2011 sera affectée lors de ces deux exercices mais engagée les années suivantes.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1718,7 +1668,6 @@ A ce nombre d'ETPT correspond une dotation de 52 584 661 €. ÉLÉMENTS DE LA D
 Les crédits de fonctionnement (2,6 M€ en AE et CP) sont destinés à couvrir les besoins de l’Intendance du Premier ministre.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 59 -->
 
 ### - Service d’information du Gouvernement (SIG)
 
@@ -1766,7 +1715,6 @@ Le plafond d’emplois du SGDSN augmente de 18 ETPT par rapport à 2010, soit 40
 Cette augmentation comprend d’une part la création d’emplois dans le cadre de la montée en puissance de l’Agence nationale de la sécurité des systèmes d’information (ANSSI). Ces créations, après celles de 40 emplois en 2010, répondent à l’objectif fixé par le gouvernement d’atteindre un effectif de l’ANSSI de 250 agents à horizon 2012, soit une augmentation de 118 emplois par rapport aux effectifs 2009 de l’ex-DCSSI.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Elle comprend d’autre part la suppression de 5 emplois au sein du secrétariat général de la défense et de la sécurité nationale (SGDSN hors ANSSI) et le transfert de 8 emplois de l’équipe « Intelligence économique » relevant depuis la création fin 2009 du délégué interministériel à l’intelligence économique des effectifs du secrétariat général du ministère chargé de l’économie. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1794,7 +1742,6 @@ Les crédits de fonctionnement destinés aux directions et services soutenus par
 - le financement de projets en recherche et développement de systèmes et équipements dans le domaine de la prévention des risques nucléaires, radiologiques, biologiques, chimiques et explosifs (NRBC-E) pour un montant prévu de 5 M€ en AE et 4,6 M€ en CP ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 61 -->
 
 L’effort est principalement axé sur le développement de nouveaux procédés et moyens de détection des explosifs dans les infrastructures de transport collectif.
 
@@ -1811,7 +1758,6 @@ Sont inscrits à cette action du programme la subvention pour charges de service
 - l’Institut national des hautes études de la sécurité et de la justice (INHESJ) pour un montant de 9,4 M€ en AE et en CP. Cet institut, établissement public de l’État créé en 2010, se substitue et hérite des moyens de l’Institut national des hautes études de sécurité (INHES), établissement public auparavant placé sous la tutelle du ministre de l’Intérieur, et de l’Institut d’études et de recherche pour la sécurité des entreprises (IERSE), association bénéficiant d’un soutien de la part de la Gendarmerie nationale. L’évolution par rapport à 2010 de sa subvention s’inscrit dans le cadrage de l’évolution des emplois et subvention des opérateurs fixé par le Premier ministre, auquel s’ajoute un transfert de 6 emplois et crédits en provenance du ministère de la Justice destiné à prendre en compte la dimension « Justice » des missions de l’Institut, et notamment le développement de la dimension pénale des enquêtes et statistiques de l’observatoire national de la délinquance et des réponses pénales (service de l’INHESJ).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### Fonds spéciaux et Groupement interministériel de contrôle (GIC)
 
@@ -1833,7 +1779,6 @@ Les crédits d’investissement du SGDSN sont consacrés essentiellement à des 
 -la prévention des risques nucléaires, radiologiques, biologiques, chimiques et explosifs (NRBC-E) ; - le développement et l’acquisition de systèmes et réseaux de communication sensibles et sécurisés au profit du gouvernement et des services de l’État ; - le développement et l’acquisition de produits de sécurité informatique, principalement en vue de la protection des réseaux gouvernementaux, et le renforcement de la capacité de détection et de réaction contre les risques cybernétiques. 1,8 M€ en AE et 2,6 M€ en CP sont prévus au financement de l’acquisition d’équipement spécifiques dans le domaine de la prévention des risques nucléaires, radiologiques, biologiques, chimiques et explosifs (NRBC-E) et l’intervention contre ce type de menace. Ces crédits permettront notamment la poursuite du programme d’équipement spécifique destiné au détachement central interministériel d’intervention technique. 15,9 M€ en AE et 18,1 M€ en CP seront consacrés au développement et à la modernisation des systèmes et réseaux de communication gouvernementaux sécurisés, principalement avec le lancement du programme d’extension du réseau Intranet sécurisé interministériel pour la synergie gouvernementale (ISIS v2) et la poursuite du programme de modernisation des moyens des liaisons gouvernementales et voyages officiels (VOIP), du programme du système interministériel de messagerie sécurisée (SIMS) et du programme interministériel de cryptophonie de nouvelle génération (CNG). Le réseau ISIS, intranet hautement résilient initié en 2005, est destiné aux échanges d’information classifiés entre les autorités de l’État et à la gestion de crise. Le réseau opérationnel, couvrant actuellement les sites gouvernementaux parisiens, doit être étendu à l’ensemble des autorités de l’État sur le territoire national conformément au livre blanc sur la défense et la sécurité nationale. Le projet ISIS v2, visant à la conception et au déploiement de l’extension du réseau en province, requiert une refonte de l’architecture applicative et matérielle qui sera lancé en 2011. En vue de permettre l’interconnexion de l’ensemble des moyens de communication gouvernementale mis en œuvre par le Centre de transmissions gouvernemental, et notamment ceux destinés aux voyages officiels, le programme VOIP a été lancé en 2010 suite à l’installation d’équipements sous standard IP à bord du nouvel avion gouvernemental. Le CTG procédera par ailleurs à l’acquisition de nouveaux matériels permettant l’amélioration et la sécurisation de ces transmissions et réseaux.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 63 -->
 
 Le financement du projet SIMS, lancé en 2005 et correspondant au renouvellement de la passerelle de messagerie du Centre de transmissions gouvernemental, complété à partir de 2010 par un système de traitement des messages de niveau Secret défense, sera poursuivi en 2011. Le financement du programme interministériel CNG lancé en 2006, visant à remplacer les terminaux du réseau Rimbaud avec une solution de chiffrement de nouvelle génération, se poursuit également en 2011. 11,1 M€ en AE et 4,9 M€ en CP sont prévus pour le développement et l’acquisition de produits de sécurité informatique. Ce poste comprend l’acquisition de chiffreurs pour les moyens de communication gouvernementaux et la poursuite du programme interministériel de modernisation des produits de sécurité des communications électroniques. 4 M€ en AE et 4,6 M€ en CP sont prévus pour des projets liés à la sécurité des systèmes d’information, notamment le développement et l’acquisition de matériels et de logiciels spécifiques nécessaires aux missions de l’agence nationale de la sécurité des systèmes d’information (ANSSI). Dans le cadre du renforcement des activités de cette agence, un effort particulier sera notamment réalisé dans le domaine de la cyberdéfense avec en particulier le développement d’un projet lancé en 2009 de création d’une capacité de détection précoce des attaques informatiques. 4,4 M€ en AE et 3,6 M€ en CP seront consacrés aux travaux de rénovation immobilière et à l’acquisition de matériels informatiques et de télécommunications immobilisables. L’investissement immobilier prévu concerne principalement le développement de capacité d’accueil en bureaux et locaux techniques lié à la création de l’ANSSI et l’augmentation de ses effectifs et de ses activités par rapport à l’ex-DCSSI. 56,5 M€ en AE et 50,5 M€ en CP seront consacrés à la poursuite de projets interministériels confidentiels concourant à la défense et à la sécurité nationale.
 
@@ -1849,7 +1794,6 @@ Le financement du projet SIMS, lancé en 2005 et correspondant au renouvellement
 Il est prévu une dotation de 250 000 € en AE et en CP sur le budget du SGDSN cogérée par l’agence OSEO Innovation à destination des petites et moyennes entreprises du secteur de la sécurité des systèmes d’information. Cette dotation est destinée à soutenir, tant en France qu’au niveau européen, des projets d’innovation à composante technologique présentant des perspectives concrètes de commercialisation développés par des PME-PMI dans le domaine de la sécurité des systèmes d’information. Il est également prévu une subvention de 30 000 € en AE et en CP destinée au Haut comité français pour la défense civile (HCFDC), association contribuant au développement des connaissances, analyses et conseils concourant à la résilience renforcée de la nation et à la sécurité sociétale, notamment dans le cadre d’échanges entre les acteurs publics, économiques et experts, pour laquelle le SGDSN apporte son soutien.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p064-t151 pages=64 -->
 - **Titre** : ACTION n° 03 : Coordination de la politique européenne
@@ -1899,7 +1843,6 @@ Après déduction de la contribution au programme 309 « Entretien des bâtiment
 -le fonctionnement courant Les dépenses de fonctionnement courant reprennent cette année les frais de déplacements professionnels des agents du Secrétariat général des affaires européennes ainsi que certaines dépenses du SGAE supportées auparavant par le programme 218 « Conduite et pilotage des politiques économique et financière », telles que les dépenses d’affranchissement, l’achat de revues et d’ouvrages, des dépenses d’impression et de reprographie, l’achat de fournitures, des frais de représentation et de traduction.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 65 -->
 
 <!-- tableau id=p065-t177 pages=65 -->
 - **Titre** : ACTION n° 05 : Administration territoriale
@@ -1939,7 +1882,6 @@ L'action 05 Administration territoriale a été créée en 2010, et comprend en 
 Ce montant correspond aux indemnités pour frais de changement de résidence versées aux personnels relevant de l’action 05, qui satisfont aux conditions règlementaires énoncées par le décret du 28 mai 1990 modifié.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p066-t151 pages=66 -->
 - **Titre** : ACTION n° 10 : Soutien
@@ -1985,7 +1927,6 @@ Les services soutenus par la direction des services administratifs et financiers
 -les cabinets du Premier ministre et des ministres rattachés, - le cabinet du ministre de l’espace rural et de l’aménagement du territoire, - le commissaire à la diversité et à l’égalité des chances, - le commissaire général à l’investissement, - le secrétariat général du Gouvernement, - le service d’information du Gouvernement (SIG), - le comité stratégique pour le numérique (CSN), - des services administratifs : Secrétariat général de la mer, Mission interministérielle de vigilance et de lutte contre les dérives sectaires (MIVILUDES), - la mission interministérielle « Union pour la Méditerranée » (UPM),
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 67 -->
 
 -le conseil de la création artistique (CCA), - plusieurs commissions consultatives rattachées aux services centraux : commission supérieure de codification, commission des archives constitutionnelles de la Ve République, - le centre d’analyse stratégique (CAS), pour des prestations concernant les secteurs des ressources humaines, du patrimoine, de la logistique et des systèmes d’information définies dans le cadre d’une convention de gestion, - la commission nationale consultative des droits de l’homme (CNCDH) et la commission d’accès aux documents administratifs (CADA), dont les crédits sont inscrits sur le programme 308 « Protection des droits et libertés », pour l’ensemble de leurs dépenses de fonctionnement dans le cadre d’une convention de gestion, - la direction des services administratifs et financiers (DSAF). Les crédits prévus sont destinés à couvrir les dépenses suivantes :
 
@@ -2032,7 +1973,6 @@ La DSAF assure l’entretien de 14 immeubles (dont 10 domaniaux). Ces immeubles 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 - les loyers : 16 187 130 € en AE et 16 237 374 € en CP
 
@@ -2064,7 +2004,6 @@ L’hôtel Matignon, résidence du Premier ministre, ne fait pas l’objet d’u
 - les automobiles : 1 988 820 € en AE et en CP Les dépenses concernent les frais de taxis (600 000 € en AE et en CP), les marchés de location de véhicules (724 000 € en AE et en CP), les coûts d’exploitation des véhicules des services du Premier ministre (entretien, carburants, péages, vignettes) qui s’élèvent à 580 086 € en AE et en CP, ainsi que diverses autres commandes prévisionnelles, pour un montant de 84 734 €. Le budget consacré au transport automobile traduit notamment le recours accru à des prestations externalisées.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 69 -->
 
 ### - les dépenses informatiques et de télécommunications
 
@@ -2101,7 +2040,6 @@ Les projets informatiques (1 218 803 € en AE et 1 098 803 € en CP) consisten
 -les dépenses de restauration administrative (566 000 €) qui couvrent, sur plusieurs sites de restauration, la subvention réglementaire de 1,14 € par repas (en 2010) servis aux agents dont l'indice brut est inférieur ou égal à 548 (IM 465), ainsi que, pour 3 sites de restauration, le versement d’une subvention complémentaire (frais de fonctionnement) ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 -le spectacle de Noël offert à l’ensemble des enfants des agents des services du Premier ministre et leurs familles ; - le fonctionnement du service médical (achat de pharmacie et de petit matériel médical) ; - les honoraires médicaux : il s’agit de remboursements effectués au profit des médecins dans le cadre d’expertises médicales, de visites de contrôle, de visites médicales obligatoires ; - les permanences juridique ; - les subventions à l’Igesa, aux Fauvettes et à l’Epaf (conventions avec ces trois organismes) pour faire bénéficier les enfants des agents des services du Premier ministre des séjours proposés dans les conditions correspondant au quotient familial ; - les conventions de partenariat avec des associations dans le cadre du recrutement de personnels handicapées ; - les subventions à quatre associations œuvrant en matière sociale, culturelle ou sportive, ouvertes aux agents et anciens agents des services du Premier ministre (Association sportive des services du Premier ministre, Association culture et loisirs des services du Premier ministre, Association pour l'administration d'œuvres sociales d'Outre-mer, Association du parc automobile de Matignon) (65 000 €).
 
@@ -2129,7 +2067,6 @@ Celui-ci comprend l’extension d’opérations en cours :
 - la restauration du treillage du parc de l'hôtel Matignon, côté est (150 000 € en AE et en CP), en complément et à lier à l'opération déjà lancée de restauration du treillage aile ouest, comprenant une gloriette d'Achille Duchêne, élément architectural majeur. Compte tenu de la technicité de cette opération et du faible nombre d'entreprises spécialistes de restaurations de treillages historiques à valeur patrimoniale, l'association de ces deux opérations a été privilégiée car elle permettrait une approche globale et donc une réduction des coûts. Il prévoit également la fin des travaux et le paiement des opérations débutées en 2009 (1 210 892 € de CP).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 71 -->
 
 - les achats de mobilier, de matériel technique et de véhicules automobiles : 500 000 € en AE et CP se répartissant comme suit :
 
@@ -2161,7 +2098,6 @@ Le lancement des nouveaux projets représente un budget de 2 005 000 € en AE e
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### EFFECTIFS
 
@@ -2204,7 +2140,6 @@ La grande partie des locaux de l’immeuble situé au 140 rue du Chevaleret dans
 -les dépenses de fluides (200 000 €) ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 73 -->
 
 -les dépenses de gardiennage (120 000 €) ;
 
@@ -2249,7 +2184,6 @@ L’essentiel de ses ressources provient de la subvention versée par le Centre 
 - à hauteur de deux tiers, à financer les études et travaux de recherches conçus et réalisés par les organisations syndicales sous leur propre responsabilité.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### 2. IFRI
 
@@ -2298,7 +2232,6 @@ La contribution du Centre d’analyse stratégique au budget de l’IRIS prend l
 Il est prévu une subvention pour charges de service public à la Grande Chancellerie de la Légion d’Honneur d’un montant de 22 990 000 € en AE et CP. Des éléments complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 75 -->
 
 <!-- tableau id=p075-t151 pages=75 -->
 - **Titre** : ACTION n° 14 : Ordre de la Libération
@@ -2335,7 +2268,6 @@ Le plafond de l'action 15 est constitué de 22 ETPT. Il est rappelé qu'en 2010,
 - A+ : 6 - A : 6 - C : 6 - Contractuels : 4
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2375,7 +2307,6 @@ Les crédits alloués à ces deux GIP (soit 3 353 000 € pour l’OFDT et 492 0
 Ces crédits d'investissement (hors fonds de concours), à hauteur de 455 000 € en AE et CP, permettent le financement d’un certain nombre d’outils innovants utiles aux ministères dans le cadre de leurs actions de lutte contre la drogue, présentés et validés en comité permanent.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 77 -->
 
 <!-- tableau id=p077-t192 pages=77 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2402,7 +2333,6 @@ Il a été demandé aux chefs de projet, sous l’autorité des préfets, de dé
 En outre, le nouveau dispositif d’appui régional aux chefs de projets et acteurs institutionnels locaux mis en place en 2010 à partir d'un nouvel appel à projets centré sur le concept de prévention globale autour des seules fonctions « conseils méthodologiques et observation » sur l’ensemble des régions nécessite un budget de 2 200 000 € qui s'ajoute à la dotation déconcentrée.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2011 -->
 
 ## OPÉRATEURS
 
@@ -2438,7 +2368,6 @@ En outre, le nouveau dispositif d’appui régional aux chefs de projets et acte
 (1)  La réalisation 2009 reprend la présentation du RAP 2009. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2011 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 79 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2474,7 +2403,6 @@ L’imprégnation du devoir de mémoire au sein de la jeunesse constitue un poin
 Cet indicateur décompte les activités pédagogiques organisées au profit de la jeunesse, celle-ci s’entendant comme l’ensemble des groupes d’étudiants et des groupes scolaires ou parascolaires, depuis l’école primaire jusqu’au lycée, ayant pu bénéficier des services de l’Ordre de la Libération. Il est complété par un sous-indicateur précisant la part relative des dépenses engagées à ce titre par rapport au budget total de l’Ordre de la Libération. En 2012 les travaux de rénovation du Musée de l’Ordre de la Libération auront commencé, ce qui explique que le musée ne pourra recevoir de visites.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p080-t144 pages=80 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2530,7 +2458,6 @@ Cet indicateur décompte les activités pédagogiques organisées au profit de l
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2011 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 81 -->
 
 <!-- tableau id=p081-t137 pages=81 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2559,7 +2486,6 @@ Le Centre Interministériel de Formation Antidrogue (CIFAD) est un GIP crée en 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2011 -->
 
 ### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -2603,7 +2529,6 @@ Le montant des interventions apparaît dans le compte de résultat sous l'intitu
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. Ces emplois représentent les mises à disposition à titre gratuit des personnels par les ministères concernés : police, gendarmerie, Douanes, Justice. Le poste santé reste vacant depuis 2008.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2011 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 83 -->
 
 ### GRANDE CHANCELLERIE DE LA LÉGION D’HONNEUR
 
@@ -2632,7 +2557,6 @@ Les orientations posées par le Président de la République relatives aux ordre
 -l'efficience de la gestion, en optimisant la fiabilisation des fichiers : la grande chancellerie a achevé l'informatisation des fichiers des décorés ; la consultation du répertoire national d'identification des personnes physiques (RNIPP) de l'INSEE a lieu tous les ans, de sorte que les effectifs connus à la grande chancellerie sont bien les effectifs réels ; - la qualité du service, en améliorant la conservation de la présentation des collections dans le musée de la Légion d’Honneur, dont la rénovation s’est achevée en novembre 2006 ; au cours de l’année 2009, le musée a ainsi reçu 44 139 visiteurs ; - l'efficacité socio-économique, en maintenant le niveau de réussite aux examens et aux concours dont les résultats sont fondés, non pas sur la sélection des meilleures élèves, mais sur la qualité de l'éducation et de l'enseignement qui sont prodigués au sein des maisons d’éducation de la Légion d’Honneur, comme en atteste le tableau ci-dessous.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p084-t126 pages=84 -->
 | Indicateurs de résultats | Années scolaires › 2006 - 2007 | Années scolaires › 2007 - 2008 | Années scolaires › 2008 - 2009 | Années scolaires › 2009 - 2010 |
@@ -2686,7 +2610,6 @@ Les orientations posées par le Président de la République relatives aux ordre
 Les ressources 2010 d'un montant de 7 200 000 € correspondent à la subvention pour charges de service public couvrant les dépenses d’investissement allouée par le Compte d’affectation spéciale « Gestion du patrimoine immobilier de l’Etat ».
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2011 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 85 -->
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2725,7 +2648,6 @@ Dans les domaines relevant de sa mission, l’Institut peut conduire, seul ou en
 L’IHEDN a pour mission de répondre aux demandes de formation exprimées par les différents ministères. Son action de formation s’inscrit d’abord dans une ambition nationale, puis euro-atlantique et enfin internationale. L’offre de l’IHEDN doit s’appuyer sur une pédagogie rénovée adaptée à des publics différenciés.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2011 -->
 
 Objectifs nationaux
 
@@ -2774,7 +2696,6 @@ Construire des coopérations avec nos partenaires stratégiques ; Valoriser le r
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2011 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 87 -->
 
 L’évolution de la subvention pour charges de service public de l’IHEDN en 2011 applique à périmètre constant les principes fixés par la directive du Premier ministre marqués d’une part par la suppression de 2 emplois et d’autre part par une économie de 5% des dépenses de fonctionnement.
 
@@ -2829,7 +2750,6 @@ Elle se décompose, à partir de la dotation 2009 (6 504 K€), d’une économi
 - d’autres ressources propres pour un montant de 128 K€.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2011 -->
 
 Le prélèvement sur le fonds de roulement s’établit à 133 K€ en raison des investissements prévus par l’IHEDN, et en particulier de travaux de rénovation des locaux. Les dépenses 2010 comprennent :
 
@@ -2874,7 +2794,6 @@ Le prélèvement sur le fonds de roulement s’établit à 133 K€ en raison de
 - 2 chauffeurs (militaires rémunérés par le ministère de la défense).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2011 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 89 -->
 
 ### INHES-J - INSTITUT NATIONAL DES HAUTES ÉTUDES DE LA SÉCURITÉ ET DE LA JUSTICE
 
@@ -2909,7 +2828,6 @@ Dans le cadre du rapprochement des instituts œuvrant dans le domaine de la déf
 Les montants inscrits au titre de l’exercice 2009 correspondent à l’activité de l’ancien établissement public « Institut National des Hautes Etudes de Sécurité » sous tutelle du ministère de l’Intérieur qui mettait jusqu’au 31 décembre 2009 à disposition gratuite 43 agents (39 civils et 4 gendarmes), comptabilisés donc au budget dudit ministère.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2011 -->
 
 ### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -2959,7 +2877,6 @@ Les données 2010 correspondent au budget primitif de l’INHESJ adopté le 14 j
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. Pour l’année 2011, la poursuite de la montée en puissance des travaux de l’ONDRP, en vue de la mise en œuvre  des actions nouvelles  relatives aux réponses pénales, nécessite le transfert de 5 emplois en provenance du ministère de la justice (2 statisticiens, 1 auditeur de justice, 1 greffier et 1 agent de catégorie C). De ce même ministère est transféré un autre emploi permettant l’accueil du magistrat, directeur adjoint de l’Institut. De plus, l’institut supprimera un emploi par rapport au plafond 2010 conformément à la directive du Premier ministre de suppression de 1,5% des emplois de chaque opérateur.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2011 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 91 -->
 
 L’institut bénéfice également de 3 mises à disposition en provenance du ministère de l’intérieur (le directeur de l’Institut et 2 officiers supérieurs de  sapeur pompier) et à partir de 2011, de la mise à disposition d’un fonctionnaire des douanes au bénéfice de l’ONDRP en provenance du ministère du budget, des comptes publics et de la réforme de l’Etat (direction générale des douanes et des droits indirects). OFDT - OBSERVATOIRE FRANÇAIS DES DROGUES ET DES TOXICOMANIES
 
@@ -2983,7 +2900,6 @@ Opérateur de l'action 15 « mission interministérielle de lutte contre la drog
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2011 -->
 
 ### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -3045,12 +2961,10 @@ Les chiffres figurant dans le cadre de l’exécution 2009 sont ceux qui ont ét
 (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2011 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 93 -->
 
 Les deux emplois hors plafond correspondent à l'emploi de deux contractuels pour des enquêtes ponctuelles (REITOX et « jeu pathologique »). Les deux emplois « rémunérés par l'État par les autres programmes de rattachement » correspondent à ceux du Président du GIP et d'une documentaliste mise à disposition par la MILDT.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3145,7 +3059,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 ÉCONOMIQUE ET FINANCIÈRE
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2011 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 95 -->
 
 <!-- tableau id=p095-t147 pages=95 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3209,7 +3122,6 @@ L’action « Soutien » comprend les crédits :
 - d’exploitation et d’investissement nécessaires à l’entretien du parc immobilier, ainsi que les loyers du parc domanial (loyers budgétaires) et privés (pris à bail).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLF 2011 -->
 
 ### 2) fournies à d’autres programmes
 
@@ -3258,7 +3170,6 @@ Les déversements en provenance de l’action 10 « Soutien » ont respecté les
 - formation et action sociale : au prorata des ETPT.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2011 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 97 -->
 
 - Les crédits relatifs aux frais de déplacement, aux frais de représentation et aux études ont quant à eux fait l’objet d’une répartition directe dans les actions concernées. 2) Ventilation des crédits vers d’autres programmes :
 
@@ -3303,7 +3214,6 @@ Comparés aux crédits affectés en LFI 2010 (périmètre 2011), les crédits in
 # PROGRAMME 308
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2011 Protection des droits et libertés Programme n° 308 99 -->
 
 ### PROGRAMME 308
 
@@ -3321,7 +3231,6 @@ Comparés aux crédits affectés en LFI 2010 (périmètre 2011), les crédits in
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Protection des droits et libertés Programme n° 308 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3354,7 +3263,6 @@ Le programme 308 « Protection des droits et libertés » regroupe les crédits 
 ### INDICATEUR 3.1 Déploiement de la télévision numérique terrestre (TNT) sur le territoire français
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 308 Protection des droits et libertés 101 -->
 
 ### OBJECTIF 4 Eclairer le citoyen sur la défense des droits et libertés
 
@@ -3371,7 +3279,6 @@ Le programme 308 « Protection des droits et libertés » regroupe les crédits 
 ### INDICATEUR 5.4 Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3410,7 +3317,6 @@ Le programme 308 « Protection des droits et libertés » regroupe les crédits 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 308 Protection des droits et libertés 103 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -3447,7 +3353,6 @@ Le programme 308 « Protection des droits et libertés » regroupe les crédits 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p104-t237 pages=104 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3472,7 +3377,6 @@ Le programme 308 « Protection des droits et libertés » regroupe les crédits 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 308 Protection des droits et libertés 105 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3511,7 +3415,6 @@ Action n°07 (1,16%)
 Action n°08 (2,15%)
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection des droits et libertés Programme n° 308 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3562,7 +3465,6 @@ ACTION n° 07 : Sécurité et protection des libertés
 ACTION n° 08 : Défenseur des enfants
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 308 Protection des droits et libertés 107 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -3583,7 +3485,6 @@ Créé par la loi du 17 janvier 1989, le Conseil supérieur de l'audiovisuel (CS
 - gérer et attribuer les fréquences destinées à la radio et à la télévision : Il assure la planification des bandes de fréquences qui lui sont assignées et délivre des autorisations aux services de radio et de télévision ainsi qu’aux autres services de communication audiovisuelle. Il est également chargé de conduire le processus d’extinction de la diffusion analogique de la télévision d’ici à 2011 ainsi que l’extension de la couverture de la télévision numérique terrestre (TNT) et le développement de la télévision en haute définition, de la télévision mobile personnelle et de la radio numérique ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection des droits et libertés Programme n° 308 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 - réguler les services de radio, de télévision et, depuis la loi du 5 mars 2009, les services de médias audiovisuels à la demande : Il s’assure du respect des lois et de la réglementation par tous les opérateurs et peut sanctionner ceux qui se trouvent en infraction. Ainsi, il veille au respect du pluralisme des courants de pensée et d’opinion, de la dignité de la personne, à la protection du jeune public et à l’absence d’incitation à la violence et à la haine. Il favorise la représentation de la diversité de la société française dans les programmes. Il développe l’accessibilité des programmes aux personnes handicapées. Il veille également à la qualité et à la diversité des programmes, au développement de la production et de la création audiovisuelle nationale, à la défense et à l’illustration de la langue et de la culture françaises. Il organise les émissions de la campagne officielle radiotélévisée lors de différentes élections. Il doit assurer l’égalité de traitement entre les opérateurs, favoriser la libre concurrence, garantir l’indépendance et l’impartialité du secteur public de la radio et de la télévision et régler les différends relatifs à la distribution de services de radio ou de télévision ;
 
@@ -3596,7 +3497,6 @@ La haute autorité de lutte contre les discriminations et pour l’égalité (HA
 -lutter contre toutes les discriminations prohibées par la loi, fournir toute l'information nécessaire, accompagner les victimes, identifier et promouvoir les bonnes pratiques pour faire entrer dans les faits le principe d'égalité ; - promouvoir les principes résultant des directives communautaires prises en application de l'article 13 du Traité d'Amsterdam et trouver, dans notre pays, les voies et moyens de lutter efficacement contre les pratiques discriminatoires qui portent atteinte au principe d'égalité et, par là même, à la cohésion sociale. La HALDE agit en coordination étroite avec les autorités publiques, les autorités judiciaires et administratives, et notamment l’agence nationale pour la cohésion sociale et l’égalité des chances (ACSE), les commissions pour la promotion de l’égalité des chances et de la citoyenneté (COPEC) au niveau de chaque département et les préfets délégués à l’égalité des chances et le secteur privé (notamment les entreprises, les bailleurs et le secteur associatif).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 308 Protection des droits et libertés 109 -->
 
 ### ACTION n° 05 Contrôleur général des lieux de privation de liberté
 
@@ -3635,7 +3535,6 @@ La commission d’accès aux documents administratifs, créée par la loi n° 78
 - d’animer le réseau des personnes responsables de l’accès aux documents administratifs et de la réutilisation des informations publiques.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection des droits et libertés Programme n° 308 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### 2. Comité consultatif national d’éthique pour les sciences de la vie et de la santé
 
@@ -3662,7 +3561,6 @@ La commission consultative du secret de la Défense nationale, créée par la lo
 La Commission nationale de déontologie de la sécurité, créée par la loi n° 2000-494 du 6 juin 2000, modifiée par la loi n° 2003-239 du 18 mars 2003, modifiée par la loi n° 2007-297 du 5 mars 2007, est chargée de veiller au respect de la déontologie par les personnes exerçant des activités de sécurité sur le territoire de la République. La Commission reçoit les saisines transmises par le Premier ministre, les parlementaires, le Médiateur de la République, le président de la Haute autorité de lutte contre les discriminations et pour l’égalité, le Contrôleur général des lieux de privation de liberté ou la Défenseure des enfants, à la demande des particuliers.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 308 Protection des droits et libertés 111 -->
 
 ### ACTION n° 08 Défenseur des enfants
 
@@ -3673,7 +3571,6 @@ Le Défenseur des enfants est une autorité administrative indépendante institu
 -Le Défenseur des enfants est saisi de cas individuels à propos desquels les droits des enfants n’auraient pas été respectés et qui n’ont pu être résolus de manière satisfaisante et équitable par les multiples structures dont dispose la France dans ce domaine. Le Défenseur ne se substitue pas aux services spécialisés mais intervient lorsque les procédures et les recours normaux se sont avérés inopérants et que les enfants en sont victimes. Il intervient alors auprès des autorités compétentes pour faire prévaloir l’intérêt supérieur de l’enfant et procède ainsi à une médiation interinstitutionnelle. L’expérience de 10 années montre que les réclamations reçues concernent le champ de la famille ou une situation administrative contraire à l’intérêt de l’enfant et nécessitent la plupart du temps une intervention diligente auprès des personnes publiques majoritairement mises en cause (établissements scolaires ou hospitaliers, établissements spécialisés, autorités judiciaires, présidents de Conseil général, maires, ministres, préfets, etc.). - Le Défenseur des enfants identifie et met en évidence les éventuels dysfonctionnements collectifs susceptibles de se produire au détriment des enfants dont il est averti ou qu’il relève lui-même. A cette occasion, il peut faire « toutes les recommandations qui lui paraissent de nature à régler les difficultés dont il est saisi ». Il propose « toutes mesures qu’il estime de nature à régler la situation », en cas de « conditions de fonctionnement d’une personne morale de droit public ou de droit privé » qui apparaissent « porter atteinte aux droits de l’enfant ». - Le Défenseur des enfants élabore des propositions de réforme des textes de loi et de règlements ou des pratiques lorsqu’il apparaît que ceux-ci ne prennent pas suffisamment en considération les droits des enfants ou ne sont pas conformes à ces droits au regard des engagements internationaux que la France a ratifiés. - Le Défenseur des enfants assure la promotion des droits de l’enfant et organise des actions d’information sur ce thème. En pratique, outre les actions conduites par l’équipe du siège, notamment à l’occasion du 20 novembre - journée internationale des droits de l’enfant -, cette mission de promotion est confiée aux 55 correspondants territoriaux et à une équipe de 34 jeunes en service civique volontaire en partenariat avec l’Éducation Nationale et certains Conseils Généraux. Aux termes de la loi, il remet chaque 20 novembre au Président de la République et au Parlement un rapport annuel. Le Défenseur des enfants peut être saisi directement par les enfants, les membres de leur famille, leurs représentants légaux, les associations reconnues d’utilité publique, les services médicaux et sociaux et les membres du Parlement. Il peut également s’autosaisir. Les personnes incarcérées, mineures et majeures, peuvent correspondre avec le Défenseur des enfants sous pli fermé. La commission nationale de déontologie de la sécurité peut être saisie directement par le Défenseur des enfants. Ainsi, les mineurs victimes d’actes non conformes à la déontologie de la part d’agents chargés de la sécurité ou qui ont été témoins de tels actes peuvent-ils les faire connaître à la commission par l’intermédiaire du Défenseur des enfants. Pour l’application de ses missions, le Défenseur des enfants a conclu des conventions et des partenariats avec de nombreuses institutions : Chancellerie, Médiateur de la République, Ministère des Affaires Étrangères, Éducation Nationale, Contrôleur général des lieux de privation de liberté, Commission nationale de l’informatique et des libertés, « 119 enfance en danger », Conseils généraux, etc.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3702,7 +3599,6 @@ L’instruction des demandes d’avis en cas de refus de communication de docume
 Créée en 2000 et chargée de veiller au respect de la déontologie par les personnes exerçant des activités de sécurité sur le territoire de la République, la commission nationale de déontologie de la sécurité (CNDS) voit son audience s’accroître chaque année et avec elle le nombre de saisines. La CNDS n’a pu recruter un premier agent à temps plein traitant des dossiers qu’à compter de 2007. Un deuxième agent est arrivé au 1er janvier 2008 et un troisième au 1er janvier 2010. Cet indicateur, qui présentait donc peu d’intérêt auparavant, est appliqué à la CNDS pour la première année. L’objectif immédiat de la CNDS est de limiter l’augmentation de son stock de saisines, constatée chaque année depuis sa création (environ 240 saisines en cours). L’indicateur permettra de mesurer les efforts fournis par la CNDS pour réaliser cet objectif. L’ambition de la CNDS est de faire ensuite diminuer ce stock ce qui entraînera une évolution positive sur le délai moyen de traitement. La complexité des affaires qui lui sont soumises et les investigations à réaliser (demandes de transmissions de pièces, auditions, déplacements induits par l’absence de délégués en région), ne permettent pas à un agent de traiter plus d’une quarantaine de dossiers annuellement.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 113 -->
 
 ### Défenseur des enfants
 
@@ -3727,7 +3623,6 @@ Pour le Médiateur de la République, l’accès au droit, la pédagogie du droi
 Le recours devant la CADA, qui joue un rôle de filtre afin de réduire le nombre des contentieux présentés au juge administratif, représente un préalable obligatoire pour le demandeur avant qu’il puisse saisir ce dernier. Il est donc essentiel que cette formalité ne soit pas vécue par l’usager comme un facteur retardateur à obtenir satisfaction. En effet, le temps qui va s’écouler avant que celui-ci entre en possession des documents sollicités est souvent déterminant à l’effectivité et à l’efficacité de son information, et les délais fixés par la loi sont volontairement courts.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 C’est pourquoi l’indicateur s’attache à mesurer la performance de la CADA vis-à-vis de l’usager. L’article 19 du décret n°2005-1755 du 30 décembre 2005 fixe un délai de 30 jours à la Commission pour notifier son avis. Il serait donc logique de fixer la cible à 30 jours. Cependant, la CADA se heurte à des délais de traitement incompressibles, qui tiennent au délai de 10 jours laissé aux administrations pour faire valoir leurs arguments (respect du contradictoire), aux contraintes professionnelles des rapporteurs et des rapporteurs généraux qui exercent cette activité à titre secondaire (ils ne sont donc pas mobilisables en permanence), et enfin au fait que la Commission ne se réunit que tous les 15 jours, un rythme hebdomadaire n’étant pas tenable du fait du nombre de membres qui siègent et des hautes responsabilités qu’ils exercent par ailleurs. Mécaniquement, le délai moyen d’instruction ne peut pas être inférieur à 33,5 jours. L’amélioration de cet indicateur passe par la mise en place d’un intranet et la dématérialisation des transmissions, et certainement de façon marginale par le développement du réseau des personnes responsables qui veillent à ce que leur administration, lorsqu’elle est mise en cause en cas de refus, répondent rapidement à la Commission.
 
@@ -3744,7 +3639,6 @@ La commission nationale de contrôle des interceptions de sécurité (CNCIS) a p
 Enfin, pour le contrôleur général des lieux de privation de liberté, il a été choisi de rendre compte du nombre de lieux de privation de liberté visités par an et du délai moyen de réponse aux saisines. En effet, ce sont par ces deux moyens que la loi du 30 octobre 2007 a entendu confier, au contrôleur, la prévention des violations des droits fondamentaux des personnes privées de liberté. Ainsi s’agissant du nombre de lieux visités, la cible de 150 lieux a été fixée, sans historique en tenant seulement compte des effectifs accordés au contrôleur. L’approfondissement des visites, tenant au nombre croissant de personnes rencontrées, de documents consultés et au temps d’immersion dans la vie quotidienne des établissements, se traduit par un allongement du temps passé sur place. Avec l’accroissement de la notoriété de l’Autorité, les saisines sont plus importantes. Du point de vue du citoyen, l’introduction d’un nouveau sous-indicateur permet de rendre compte de cette activité. L’instruction des dossiers, de plus en plus complexes, nécessite de nombreux échanges avec les administrations ou juridictions concernées (santé, pénitentiaire, etc.) tant par courrier que sur place. Le délai repose donc, dans l’attente de la mise en place d’un logiciel de gestion de courrier, sur la première réponse apportée (hors accusé de réception).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 115 -->
 
 ### INDICATEUR 1.1 : Nombre de dossiers et de réclamations traités par an et par un ETP d’agent traitant
 
@@ -3767,7 +3661,6 @@ Aucune prévision ne figure dans la colonne « Prévision 2010 », puisque cet i
 -par la direction générale de la Haute autorité pour la HALDE ; - par la direction des affaires administratives et financières du Médiateur de la République ; - par le secrétaire général de la Commission pour la CADA ; - par le secrétaire général de la Commission pour la CNDS ; - par la direction des ressources humaines et de l’administration générale du Défenseur des enfants. Modalités de calcul : Les résultats sont obtenus à partir du quotient  suivant : Numérateur : nombre de réclamations traitées par an Dénominateur : nombre d'ETP d'agents traitants Haute autorité de lutte contre les discriminations et pour l’égalité (HALDE) S’agissant de la HALDE, le nombre de réclamations en cours de traitement peut varier d'une année à la suivante en fonction, d'une part, d'une hausse ou d'une baisse du nombre de nouvelles réclamations, et d'autre part, de la plus ou moins grande complexité des réclamations reçues (effet de report sur l'année suivante des dossiers complexes toujours en cours d'instruction). Médiateur de la République La structure des « agents traitants » est particulière chez le Médiateur de la République, puisqu’elle ne se limite pas aux ETP « budgétaires » en raison de l’existence d’un réseau de délégués territoriaux participants à l’instruction des dossiers, mais ne figurant pas dans le plafond d’emploi. Commission d’accès aux documents administratifs (CADA) Les dossiers comptabilisés comprennent les demandes d’avis sur les refus de communication ou la réutilisation et les demandes de conseil des administrations. Les agents traitants sont les rédacteurs du secrétariat général de la Commission (8 ETP sur 13 que compte la CADA). La Commission suit également le nombre de dossiers par rapporteur, mais cet indicateur est plus complexe à exposer du fait que ces derniers exercent cette activité à titre secondaire et qu’il doit être tenu compte de la difficulté d’instruction des dossiers. Commission nationale de déontologie de la sécurité (CNDS) Il convient de préciser que le nombre d’affaires traitées dans l’année peut varier en fonction du nombre de saisines enregistrées et en stock. Ainsi, le nombre annuel de saisines reçues par la Commission entre 2006 et 2008 s’est stabilisé entre 140 et 152 pour connaître une brusque augmentation de 50% en 2009 avec 228 saisines enregistrées au cours de l’année, portant le stock de dossiers à 240. Cette augmentation a des effets sur l’activité des agents qui doivent traiter simultanément un plus grand nombre de dossiers. Le nombre de dossiers traités dans l’année peut également varier en fonction de la complexité des affaires. Défenseur des enfants Le taux des effectifs occupés au traitement des réclamations est passé de 56% en 2004 à 33% en 2010. Ce résultat a été obtenu par un effort de réorganisation et d’amélioration des procédures. Un audit du service des réclamations et la création d’un pôle de défense du droit des enfants a parachevé cette rationalisation au printemps 2009. Cette réflexion a permis d’affecter de nouvelles ressources humaines à deux autres missions : la promotion des droits de l’enfant d’une part, la veille législative, les recommandations et la veille internationale d’autre part, tout en continuant d’améliorer le nombre de réclamations traitées par agent. Explication des prévisions : Médiateur de la République Compte tenu de la disparition, avant la fin de l’année 2011, du Médiateur de la République au profit du Défenseur des droits institué par la révision de la Constitution de juillet 2008, la cible de l’indicateur est fixée à l’année 2011. La valeur de cette cible, correspondant aux prévisions pour l’année 2011, doit être prise avec précaution du fait de l’incertitude quant à la date de disparition du Médiateur de la République. Commission d’accès aux documents administratifs (CADA) Le nombre de dossiers traités ne rend compte que d’une partie de l’activité des rédacteurs qui doivent assurer une mission de renseignement et de documentation. L’objectif de la CADA d’améliorer l’accès aux documents administratifs et de favoriser la réutilisation des données publiques ne peut que faire baisser le nombre de dossiers à traiter. L’indicateur est donc susceptible d’être révisé dans les années qui viennent, si la tendance se confirme (baisse du nombre de dossiers, augmentation de leur complexité et des attentes en matière de renseignement et d’expertise).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### INDICATEUR 1.2 : Délai moyen d’instruction des dossiers
 
@@ -3790,7 +3683,6 @@ Sources de données : Les données sont fournies respectivement :
 -par la direction générale de la Haute autorité pour la HALDE ; - par la direction des affaires administratives et financières du Médiateur de la République ; - par le secrétaire général de la Commission pour la CADA ; - par le secrétaire général de la Commission pour la CNDS ; - par le délégué général de la Commission pour la CNCIS. Modalités de calcul : Dans le cas général, le délai est calculé par la différence entre la date du premier acte d’instruction au fond et la date de clôture du dossier. Commission d’accès aux documents administratifs (CADA) S’agissant de la CADA, les données s’appuient sur l’utilisation d’un système automatisé de gestion et d’information TEXTO dans lequel est saisi chaque évènement de la procédure de traitement de chaque demande, dont la date d’arrivée tamponnée sur chaque demande lors de son arrivée dans le service par acheminement postal, la date du courrier électronique ou du fax (ou du jour ouvré si la date d’arrivée correspond à un jour de fin de semaine ou un jour férié), et la date de départ du service de la lettre de notification. Le délai affiché correspond à la moyenne du nombre de jours entre la date d’arrivée et la date de notification pour l’ensemble des demandes inscrites aux séances de l’année. Commission nationale de déontologie de la sécurité (CNDS) S’agissant de la CNDS, le nombre de mois est calculé par différence entre la date de réception du dossier et la date de l’adoption de l’avis en commission plénière. Commission nationale de contrôle des interceptions de sécurité (CNCIS) S’agissant de la CNCIS, le délai d’instruction des demandes d’interception court entre l’instant de la saisine de la commission pour le contrôle d’une interception de sécurité demandée selon la procédure dite d’urgence absolue, et celui de l’avis, favorable ou non, formulé par la commission. Si ce type de demande ne représente qu’une part de l’ensemble des demandes initiales d’interception (25% en 2008), il n’en constitue pas moins l’origine d’un axe clair de performance pour la commission, eu égard à la sensibilité des opérations qu’il recouvre. Un délai d’instruction inférieur à une heure pour les urgences absolues, marque la performance des services de la CNCIS parce qu’il atteste, d’une part de la réactivité de l’entité, d’autre part de la permanence du service. Explication des prévisions : Médiateur de la République Compte tenu de la disparition, avant la fin de l’année 2011, du Médiateur de la République au profit du Défenseur des droits institué par la révision de la Constitution de juillet 2008, la cible de l’indicateur est fixée à l’année 2011. La valeur de cette cible, correspondant aux prévisions pour l’année 2011, doit être prise avec précaution du fait de l’incertitude quant à la date de disparition du Médiateur de la République. Commission nationale de déontologie de la sécurité (CNDS) Depuis sa création, la Commission n’a jamais été en mesure de conclure autant d’affaires qu’elle en recevait dans la même année (elle s’en est approchée en 2008 avec 147 affaires rendues pour 152 saisines, pour s’en écarter en 2009 avec 153 affaires conclues pour 228 saisines). Son stock de saisines augmente donc depuis 10 ans, et par voie de conséquence, les saisines en cours sont de plus en plus anciennes. Les évolutions constatées de l’indicateur de performance ne traduisent que le choix de traiter des saisines plus ou moins récentes, sans tenir compte de l’âge moyen du stock des saisines en cours. Lorsque le stock des dossiers les plus anciens sera épuré et que la Commission sera en mesure de traiter autant de dossiers que de saisines reçues au cours d’une année, le délai moyen d’instruction devrait se stabiliser autour de 12 mois. Actuellement, la Commission concentre ses efforts sur la résolution des dossiers les plus anciens, ce qui explique en 2010 la prévision d’allongement du délai moyen de traitement des saisines.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 117 -->
 
 ### INDICATEUR 1.3 : Prévention des violations des droits fondamentaux des personnes privées de liberté
 
@@ -3820,7 +3712,6 @@ La Commission consultative du secret de la défense nationale (CCSDN), créée p
 La commission nationale consultative des droits de l’homme (CNCDH), créée en 1947 et refondée par la loi n° 2007-292 du 5 mars 2007 est consultée sur les projets ou propositions de loi dans les domaines des libertés, des droits de l’Homme, du droit et de l’action humanitaire. Du fait de sa composition pluraliste (organisations non gouvernementales spécialisées, syndicats, experts internationaux), elle est à même d’éclairer la décision politique sur les implications que peuvent avoir les projets ou propositions de lois sur les citoyens. Elle peut s’autosaisir des projets et propositions de lois dès lors qu’elle ne serait pas consultée. Au-delà des avis qu’elle émet sur saisine du Gouvernement ou sur autosaisine, la CNCDH exerce un travail de conseil et de contrôle sur les engagements de la France au regard des instruments internationaux auxquels elle a souscrit dans le domaine des droits de l’Homme et du Droit International Humanitaire. Ce travail s’exerce notamment sur les rapports que la France présente en vertu de ses obligations conventionnelles internationales ainsi que sur la mise en œuvre des mesures générales décidées par la Cour
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Européenne des Droits de l’Homme. Concernant ce dernier point, lorsqu’un État est condamné par la Cour européenne, la condamnation s’accompagne de mesures générales afin d’éviter de nouvelles violations. La CNCDH informe le comité des ministres du Conseil de l’Europe, au titre de la règle N°9, de la correcte exécution des arrêts et des termes des règlements amiables. Le comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE), créé par la loi n° 2004-800 du 6 août 2004, a pour mission de donner son avis sur les problèmes moraux qui sont soulevés par la recherche dans les domaines de la biologie, de la médecine et de la santé, que ces problèmes concernent l’homme, des groupes sociaux ou la société toute entière. Il estime avoir rempli sa mission dès lors que ses avis ont suscité un débat, soit au sein de la représentation nationale et des administrations concernées par son domaine de réflexion, soit dans la communauté professionnelle de la science et de la santé, soit plus largement encore dans la société civile en raison des échos que les médias leur ont donnés. Ce débat sociétal a pour fonction essentielle d’apporter un éclairage à la décision politique.
 
@@ -3860,7 +3751,6 @@ Sources de données : Les données sont fournies par le secrétariat général d
 -un avis, assorti de recommandations, rendu par la commission sur un projet de loi, sur saisine du Gouvernement ou sur autosaisine ; - l’audition par les commissions parlementaires ; - la publication d’une étude de fond assortie de recommandations sur un thème général. Modalités de calcul : Du 1er janvier au 31 décembre de l’année N, nombre d’avis et d’études rendus par la CNCDH.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 119 -->
 
 Sous-indicateur 2 : « contribution de la CNCDH sur le plan international »
 
@@ -3875,7 +3765,6 @@ Sources de données : Les données sont fournies par le secrétariat général d
 Le Conseil supérieur de l’audiovisuel (CSA) donne le rythme du déploiement de la télévision numérique terrestre (TNT) et en définit les modalités, avec un souci constant d’anticipation. Fin 2007, les cinq multiplex de la TNT couvraient déjà 85,2% de la population sur le territoire métropolitain. Fin 2008, ce taux de déploiement est passé à 87%. Lors de cette année de transition, caractérisée par une volumétrie sans précédent en termes de sites à équiper, un léger décalage par rapport aux délais initialement annoncés a conduit à réaménager la planification du déploiement. Maîtrisé par le CSA, ce nouveau calendrier a été tenu en 2009. L’activité du Conseil sur les années 2010 et 2011 est très largement centrée sur l’extinction de la diffusion analogique et sur le passage au tout numérique. Ainsi, à la fin de l’année 2010, l’extinction de la diffusion analogique et le passage au tout numérique auront été opérationnels pour les régions du Nord-Cotentin, Alsace, Basse-Normandie, Pays-de-Loire, Bretagne, Lorraine, Champagne-Ardenne, Poitou-Charentes, Centre, Franche-Comté, Bourgogne et Nord. L’année 2011 verra la poursuite de ce processus pour les régions Picardie, Haute-Normandie, Ile-de-France, Aquitaine, Limousin, Auvergne, Côte-d’Azur, Corse, Rhône, Provence, Alpes, Midi-Pyrénées et Languedoc-Roussillon. Tout est mis en œuvre pour respecter l’échéance, fixée par la loi, de fin des émissions analogiques au 30 novembre 2011. La caractérisation de la performance du CSA, à l’égard du déploiement de la TNT, avait déjà été complétée en 2010 d’un sous-indicateur précisant le nombre de sites allumés. Cette année, le dispositif de performance est de nouveau élargi. Il intègre deux nouveaux sous-indicateurs qui précisent le pourcentage de la population outre-mer ayant accès à la TNT et le nombre de sites allumés élargi à l’outre-mer. Ces précisions rendent compte des objectifs de déploiement de la TNT dans les territoires ultramarins fixés par l’ordonnance du 26 août 2009 portant extension et adaptation outre-mer des dispositions relatives à la télévision numérique terrestre.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### INDICATEUR 3.1 : Déploiement de la télévision numérique terrestre (TNT) sur le territoire français
 
@@ -3908,7 +3797,6 @@ L’exercice de la mission confiée à la CNIL passe par une meilleure connaissa
 Pour caractériser la performance de la CNIL de la manière la plus synthétique, un indicateur général est désormais retenu afin de mesurer à la fois la perception de leurs droits par les citoyens et le niveau de satisfaction des citoyens qui doivent accomplir l’obligation de déclarer un traitement automatisé de données personnelles, formalité majeure dans le dispositif législatif. Cet indicateur est libellé de la manière suivante : « Niveau d’information et de satisfaction des citoyens en matière de protection des droits « informatique et libertés ».
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 121 -->
 
 L’indicateur est décliné en deux sous-indicateurs qui correspondent aux deux volets de l’appréciation de la performance de l’institution dans l’exercice de ses missions. Le sous-indicateur 1 est libellé : « Pourcentage de citoyens qui s’estiment suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant.». Cet indicateur était déjà activé lors du précédent PAP. Concernant les prévisions d’évolution de cet indicateur, la prudence s’impose car le niveau de sensibilisation et de connaissance des citoyens peut varier fortement en fonction de facteurs exogènes (actualité politique, sociale ou économique). Toutefois, la CNIL mène une active campagne de communication en faveur de la connaissance des droits en matière de protection des données personnelles. Les actions entreprises sont les suivantes :
 
@@ -3921,7 +3809,6 @@ Pour cela, trois axes de progrès ont été identifiés :
 -faire progresser le nombre de procédures de déclaration simplifiée qui sont naturellement plébiscitées par les déclarants, car elles allègent le contenu des éléments à présenter. Ainsi, un programme de simplification annuel des normes en matière de déclaration de traitements automatisés utilisant des données personnelles sera fixé au sein de la direction des affaires juridiques de la CNIL. Le but est d'augmenter progressivement le nombre de normes simplifiées publiées par la CNIL, sans pour autant réduire le périmètre des déclarations à produire ;
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 -améliorer encore les délais de traitement par les services de la CNIL des déclarations déposées, qu’elles soient simplifiées ou normales. Pour cela, l'organisation des services au sein de la CNIL a été revue et sera encore optimisée, année après année. Le but est de favoriser le développement du "front office", chargé de recevoir les déclarations et de traiter celles qui ne posent pas de problème particulier. En revanche, les déclarations plus complexes restent de la compétence du "back office", composé majoritairement de juristes qualifiés. La procédure est donc rendue plus efficace à la fois pour les usagers et pour l'institution.
 
@@ -3951,7 +3838,6 @@ Cet objectif permet d’apprécier la performance, dans le domaine de l’effici
 Le Médiateur de la République prenant en considération la nécessité de toujours améliorer les outils de pilotage de l'institution, s’attache à mener des analyses sur les facteurs d'efficience des fonctions support, selon les spécificités de sa mission. Dans le cadre de la LOLF, il recherche l’exemplarité dans la maîtrise des moyens de fonctionnement (ratio d’efficience bureautique, de la gestion immobilière) et consacre ses moyens à l’application d’une politique des ressources humaines responsable (effort en matière de formation continue, taux d’emploi des travailleurs handicapés).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 123 -->
 
 ### Commission nationale de l’informatique et des libertés (CNIL)
 
@@ -3987,7 +3873,6 @@ La HALDE a toujours souhaité optimiser les fonctions supports au profit des mis
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Précisions méthodologiques
 
@@ -4019,7 +3904,6 @@ Sources des données : Les données sont fournies par :
 -Numérateur : dépenses de fonctionnement liées aux contrats de maintenance, à l'entretien des espaces verts, à l’entretien courant des bâtiments. - Dénominateur : surface utile brute (SUB) en m².
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 125 -->
 
 Explication des prévisions : Médiateur de la République Pour ce qui concerne le ratio d’entretien courant, la renégociation du bail en 2009 a permis d’augmenter la surface de bureau disponible induisant une diminution de 25% du ratio. Cette baisse est momentanée. Elle prendra fin dès la fin des travaux menés actuellement par le propriétaire, du fait du coût de la remise à niveau (les prestations se feront sur une plus grande surface - dans les locaux qui ne seront plus en travaux - et vont ainsi augmenter le coût du m² maintenu). S’agissant du « Ratio entretien lourd /SUB », le Médiateur n’engage pas de dépenses d’entretien lourd qui sont contractuellement à la charge du propriétaire. Commission nationale de l’informatique et des libertés (CNIL) L’augmentation de l’indicateur 2009 est essentiellement due à des travaux de climatisation et d’apport d’air. Des travaux d’aménagements des locaux permettant l’accueil de nouveaux agents ont également été menés, ce qui explique l’augmentation ponctuelle des dépenses d’entretien courant. A partir de 2010, la variation à la baisse de l’indicateur s’explique par l’augmentation de la surface utile brute (SUB) en raison de la prise à bail de locaux supplémentaires à hauteur de 400 m² à compter du 1er juin 2010, alors que les travaux d’aménagements engagés et la prise en compte des besoins supplémentaires en matière de nettoyage et de gardiennage liés à cette annexe ne font pas augmenter le numérateur. Les charges d’entretien courant sont donc maîtrisées. L’indicateur « Ratio entretien lourd /SUB » n’est pas mesuré puisque les dépenses de travaux d’aménagement et de mise aux normes des locaux, ne sont pas considérées comme relevant de l’entretien lourd (investissement titre 5), les locaux de la CNIL n’étant pas des biens domaniaux. Elles sont donc prises en compte dans le premier sous-indicateur.
 
@@ -4045,7 +3929,6 @@ Sources des données : Les données sont fournies par :
 -Numérateur : effectif gérant (ETPE). - Dénominateur : effectif géré (personnes physiques). Haute autorité de lutte contre les discriminations et pour l’égalité (HALDE) Pour la HALDE, les 2.2 ETPT gèrent un effectif de 84 agents auxquels s’ajoutent 17 agents mis à disposition et 40 stagiaires universitaires à l’année (stage de 6 mois). Explication des prévisions : Commission nationale de l’informatique et des libertés (CNIL) L’évolution de l’indicateur d’efficience de la gestion des ressources humaines fait apparaître, de 2008 à 2010, une politique volontariste de recrutement au sein du service des ressources humaines, afin de faire face à l’augmentation importante des effectifs depuis déjà plusieurs années. A partir de 2010, le ratio est orienté à la baisse puisque les effectifs du service n’augmenteront plus, alors que les effectifs gérés poursuivront leur augmentation régulière. Conseil supérieur de l’audiovisuel (CSA) Les effectifs gérants correspondent aux ETPT affectés au département des ressources humaines (soit 6 ETPT pour un plafond d’emplois de 293 ETPT en 2011), y excluant la directrice administrative et financière et son adjointe qui participent au pilotage et à la politique des compétences en matière de ressources humaines.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### INDICATEUR 5.4 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
@@ -4069,7 +3952,6 @@ Sources des données : Les données sont fournies par :
 -Numérateur : nombre d’agents handicapés recensés au cours de l’année. - Dénominateur : ETPT totaux. Haute autorité de lutte contre les discriminations et pour l’égalité (HALDE) Pour la HALDE, cela correspond au nombre d’agents ayant la reconnaissance de travailleurs handicapés divisé par le nombre d’agents. Ce taux ne tient pas compte des prestataires de services qui accompagnent quotidiennement les agents de la haute autorité. Explication des prévisions : Commission nationale de l’informatique et des libertés (CNIL) La CNIL poursuivra dans les prochaines années les efforts entrepris pour se conformer aux prescriptions de la loi de 1987. Conseil supérieur de l’audiovisuel (CSA) Au regard des obligations réglementaires, l’effectif cible pour le Conseil serait de 17 agents en situation de handicap. Le nombre d’agents en situation de handicap au Conseil s’élève en 2010 à 7,28. Toutefois, au regard de l’objectif cible fixé avec les services du Premier ministre sur la période 2008/2010, soit 11 agents, le Conseil présente un taux de réalisation de 66% de cet objectif. Le Conseil est très sensibilisé à cette problématique de recrutement de personnes en situation de handicap et met en œuvre une politique volontariste pour améliorer son taux d’emplois et remplir ses obligations d’employeur en matière de recrutement et d’accueil de travailleurs handicapés. Comme indiqué ci-dessus, le Conseil multiplie les initiatives visant à améliorer son taux d’emploi de personnes en situation de handicap (démarches actives auprès d’associations en vue du recrutement ou de l’accueil de stagiaires en situation de handicap, actions de sensibilisations internes, recours à des achats auprès d’ateliers protégés notamment). L’évolution positive de ce ratio est amenée à se poursuivre sur la période 2011 / 2013.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 127 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4112,7 +3994,6 @@ Sources des données : Les données sont fournies par :
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p128-t147 pages=128 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4165,7 +4046,6 @@ Les chiffres ci-dessous ne tiennent pas compte des recrutements de contractuels 
 - Sorties définitives (départs à la retraite, fins de contrats, etc.) : 3 - Autres départs (promotions, détachement, disponibilité, CLD, congé formation et congé parental, etc.) : 1 Total des sorties : 4
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 129 -->
 
 ### Hypothèses d’entrées
 
@@ -4217,7 +4097,6 @@ L’effectif est constitué du plafond de 720 ETPT autorisé en 2011, résultant
 - + 2 ETPT pour la CNCDH, transférés depuis le programme 129 « Coordination du travail gouvernemental », afin d’ajuster son plafond d’emplois à son besoin réel ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 - + 27 ETPT au titre du transfert du Défenseur des enfants sur le programme 308 en 2011, depuis le programme 124 « Conduite et soutien des politiques sanitaires et sociales » ;
 
@@ -4248,7 +4127,6 @@ La répartition par catégorie de titulaires fait ressortir un taux de catégori
 La forte proportion des contractuels de la CNIL, de la HALDE et du Médiateur de la République est liée aux compétences extrêmement ciblées en rapport avec l’objet des études qui leur sont confiées.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 131 -->
 
 ### Ventilation des emplois et des crédits – Plafond 2010
 
@@ -4285,7 +4163,6 @@ PROGRAMME 308
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 PROGRAMME 308
 
@@ -4341,7 +4218,6 @@ PROGRAMME 308
 Le montant des mesures générales n’apparaît pas dans le tableau ci-dessus puisqu’il reprend les dépenses au million d’euros. Cependant, les crédits prévus s’élèvent à 42 396 €.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 133 -->
 
 <!-- tableau id=p133-t162 pages=133 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4397,7 +4273,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 Le montant de la cotisation employeur au Fonds national d'aide au logement (FNAL) est de 140 796 € en 2011.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 CAS pensions Les crédits de Cas pensions en LFI 2010 ont été retraité, afin d’intégrer le Défenseur des enfants. Le montant de la contribution employeur au compte d'affectation spéciale des pensions est de 3,9 M€ au titre des personnels civils (taux de 65,39 %au titre de la pension et 0,33 % au titre de l’ATI). Il n’y a pas de contribution employeur au compte d'affectation spéciale des pensions au titre des personnels militaires pour le programme « Protection des droits et libertés ». La ventilation de la contribution employeur au compte d'affectation spéciale des pensions au sein des actions du programme est détaillée dans le tableau « Ventilation des crédits - Plafond 2011 ».
 
@@ -4433,7 +4308,6 @@ Le montant global des prestations sociales relatives au programme « Protection 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 135 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -4474,7 +4348,6 @@ PAP 2011  /  Programme 308 : PROTECTION DES DROITS ET LIBERTES
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 PAP 2011  /  Programme 308 : PROTECTION DES DROITS ET LIBERTES
 
@@ -4509,7 +4382,6 @@ PAP 2011  /  Programme 308 : PROTECTION DES DROITS ET LIBERTES
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 137 -->
 
 <!-- tableau id=p137-t173 pages=137 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4547,12 +4419,10 @@ PAP 2011  /  Programme 308 : PROTECTION DES DROITS ET LIBERTES
 La prévision du solde des engagements non couverts par des paiements au 31/12/2011 est d'un montant de 63,9 M€. Ce solde est lié à la budgétisation en 2011 des AE nécessaires à la couverture des engagements contractés par les autorités administratives indépendantes du programme 308, au titre de la durée ferme des baux les liant aux propriétaires des locaux qu'elles occupent. En effet, les règles de consommation des autorisations d'engagement imposent que la valeur d'un engagement ferme et forfaitaire de l'État, quelle que soit sa durée, soit couverte intégralement en AE. Par conséquent, le montant prévu en AE 2011 comprend les crédits nécessaires à cette couverture globale, répartie comme suit : 38,4 M€ pour les baux du CSA (cet engagement commencera à être liquidé à compter de 2012), 10,6 M€ pour les baux du Médiateur de la République (dont 2 M€ payés en 2011), 8,9 M€ pour les baux de la CNIL (dont 2,1 M€ payés en 2011), 1 M€ pour le bail du CGLPL (dont 0,25 M€ payés en 2011) et 7 M€ pour le bail actuel de la HALDE (dont 2 M€ payés en 2011) et 2 M€ supplémentaires pour la prolongation envisagée du bail de la HALDE, dans l’attente de la disponibilité de nouveaux locaux domaniaux (situés avenue de Ségur, Paris 7ème).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Les paiements effectués en 2011 par le CSA au titre de ses baux, d’un montant estimé de 5,5 M€, seront effectués sur des engagements pluriannuels antérieurs à 2011.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 139 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4590,7 +4460,6 @@ A+ : 4 A : 28 B : 7 C : 17 Contractuels : 44 A ces personnels, il convient d’a
 Les crédits de fonctionnement ouverts au Médiateur de la République s’élèvent à 14 296 007 € en AE et 5 675 000 € en CP.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Le montant des autorisations d'engagements comprend un montant de 10 621 641€ afférent à la couverture des loyers pour les années 2011 à 2015, sous réserve des engagements contractuels correspondants, et à 3 674 366 € de charges de fonctionnement dont :
 
@@ -4633,7 +4502,6 @@ La commission nationale de l’informatique et des libertés (CNIL) comprend, en
 Les effectifs de la CNIL sont majoritairement des personnels d’encadrement, de haut niveau, qui ont une expertise très pointue dans des domaines spécifiques. Dans la lignée de l’augmentation des effectifs décidée en 2010, la CNIL se voit octroyer 12 postes supplémentaires (6 ETPT) qui sont ramenés à 11 postes (soit 5 ETPT) suite au transfert d’un ETPT au sein du service facturier. Ces emplois sont destinés à accroître l’efficacité de l’institution dans l’ensemble des missions qui lui ont été imparties, en premier lieu par la loi de 1978 puis, conformément à la directive européenne 95/46, par la loi du 6 août 2004. En effet, en sus de conserver ses anciennes missions d’avis, la CNIL se voit attribuer de nouvelles compétences nombreuses et lourdes : contrôles sur place ; fonctionnement d’une formation contentieuse ; animation, développement et formation du réseau des correspondants informatiques et libertés ; missions de conseils, d’expertises, d’informations ; autorisation des fichiers les plus sensibles mis en œuvre tant par le secteur public que privé.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 141 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4662,7 +4530,6 @@ Les dépenses d’investissement ne font pas, à ce stade, l’objet d’une bud
 Les dépenses d’intervention concernent le versement annuel d’une cotisation auprès d’une association.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p142-t151 pages=142 -->
 - **Titre** : ACTION n° 03 : Conseil supérieur de l’audiovisuel
@@ -4704,7 +4571,6 @@ Les crédits de fonctionnement du Conseil supérieur de l’audiovisuel s’él�
 - 1,09 M€ en AE = CP (6,3% des crédits) au titre des autres dépenses de fonctionnements courant du Conseil (abonnements, communications, honoraires, réception, condamnations).
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 143 -->
 
 <!-- tableau id=p143-t151 pages=143 -->
 - **Titre** : ACTION n° 04 : Haute autorité de lutte contre les discriminations et pour l’égalité
@@ -4741,7 +4607,6 @@ La HALDE prévoit pour 2011 d’accélérer la mise en place de son réseau de c
 Le plafond d’emplois du contrôleur général des lieux de privation de liberté fixé à 20 emplois est utilisé de la façon suivante : 14 contrôleurs (dont le contrôleur général et son adjoint), 4 personnels administratifs et 2 chargés d’enquête. Il est augmenté de 4 postes en 2011. Ces créations vont permettre la mise en place d’une cinquième équipe de contrôleurs recrutés parmi des agents de niveau A+. Les crédits ont été augmentés à due proportion.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 La loi autorise également le contrôleur général des lieux de privation de liberté à recruter des contrôleurs à temps partiel. Ils sont 14 au 5 juillet 2010. Quelques recrutements supplémentaires devraient encore intervenir dans la limite des crédits prévus à cet effet (351 840 €). Par ailleurs, dans le projet annuel de performance 2010, la totalité des agents contractuels avait été ventilée dans les catégories d’emplois de titulaires A+, A, B et C. Pour 2011, seuls le contrôleur général et les titulaires détachés sur contrat sont répartis dans ces catégories. Les contractuels sont regroupés à la rubrique « contractuels », ce qui explique les écarts constatés. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4778,7 +4643,6 @@ Les autorisations d’engagement intègrent en 2011, le montant du bail restant 
 - Commission d’accès aux documents administratifs (CADA) Le plafond des crédits de personnel de la CADA est fixé à 858 500 €.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 145 -->
 
 Les 13 ETPT de la CADA sont répartis de la façon suivante :
 
@@ -4813,7 +4677,6 @@ Les prestations sociales ont été budgétées pour un montant total de 8 640 �
 -Les dépenses (entretien des locaux, routage, reprographie, téléphone, réunions, frais de mission, centre de documentation, réceptions) nécessaires à l'accomplissement de la mission du CCNE, à l'élaboration d'avis et de rapports, et aux réponses aux saisines sont de 120 000 € ; - Les dépenses (missions à l'étranger, sommets européens, séminaires bilatéraux avec les autres Comités nationaux d'éthique) de participation du CCNE à la réflexion bioéthique au niveau national et international sont de 240 000 € ; - Les dépenses (communication, Cahiers du CCNE, site Internet, traduction, conférence annuelle publique, conférences régionales) liées aux actions de sensibilisation de la société à l'échelon national et international sont estimées à 231 425 €.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 - Commission nationale consultative des droits de l’Homme (CNCDH) Les crédits de fonctionnement de la CNCDH s’élèvent à 294 019 €, et sont consacrés principalement aux frais de déplacement et au fonctionnement courant. ACTION n° 07 : Sécurité et protection des libertés
 
@@ -4837,7 +4700,6 @@ Le plafond d’emplois de l’action 07 « Sécurité et protection des liberté
 - Catégorie A : 1 ETPT - Catégorie C : 2 ETPT - Contractuels: 5 ETPT Les crédits du titre 2 de la CNDS couvrent les salaires des 8 ETPT prévus par le plafond d’emplois, les indemnités mensuelles des membres de la Commission ainsi que les primes octroyées par dossiers traités.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 147 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4869,7 +4731,6 @@ L’institution compte 27 emplois permanents sous plafond : 9 emplois de fonctio
 -1 emploi de catégorie A+ (conseiller d’État) au 1er janvier 2008 ; - 1 emploi de catégorie A (professeur des Écoles) du ministère de l’Éducation Nationale au 1er janvier 2009 ; - 1 emploi de catégorie C (adjoint administratif) du ministère de l’Éducation Nationale au 1er janvier 2009 ; - 1 emploi de catégorie A (attaché principal de centrale) du ministère de la Justice en janvier 2010 ; - 1 emploi de catégorie A + (magistrat 1er grade) du ministère de la Justice au 1er janvier 2010 ; - 1 emploi de catégorie A (attaché principal de centrale) du ministère de l’Intérieur au 1er janvier 2010 ; - 1 emploi de catégorie B (greffier 1er grade) du ministère de la Justice au 1er janvier 2010 ; - 1 emploi de catégorie C (adjoint administratif principal) du ministère des Finances au 1er janvier 2010, rémunéré en catégorie B depuis lors car promu secrétaire administratif fin 2009 après l’inscription en LFI 2010 ; - 1 emploi de catégorie C (adjoint administratif) du ministère de l’intérieur - Police Nationale - au 1er janvier 2010.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Les dépenses du titre 2 relevant de la masse salariale sous plafond d’emplois devraient représenter en 2011 :
 
@@ -4888,7 +4749,6 @@ Les dépenses du titre 2 relevant de la masse salariale sous plafond d’emplois
 La dotation du Défenseur des enfants est destinée à la prise en charge de nombreuses dépenses de fonctionnement courant et de dépenses liées à l’actualité des droits de l’enfant. Ainsi, les charges fixes liées aux locaux et à la maintenance des installations techniques et informatiques représentent en moyenne 442 000 €, soit plus de la moitié des crédits de titre 3. L’importance de ce poste de dépense laisse donc une marge plus contrainte pour les autres actions du Défenseur des enfants, celles-ci étant estimées à 311 680 €. Il est à noter que l’institution bénéficie d’un fonds de concours destiné à recueillir les participations de partenaires publics et privés de ses actions. La prévision de crédits perçus au titre de ce fonds de concours est néanmoins nulle pour l’année 2011. La montée en charge du nombre de correspondants territoriaux prévue pour 2011 suppose d’accompagner leur recrutement par des formations initiales et continues, ainsi que le regroupement deux fois par an en séminaire national. Les dépenses occasionnées sont estimées à 800 € par an et par correspondant, soit des dépenses estimées à 1 600 €. Parallèlement au déploiement des correspondants territoriaux en métropole, le Défenseur des enfants a pour objectif d’étendre le réseau des JADE (Jeunes Ambassadeurs de la Défenseure des Enfants). Ces JADE sont des jeunes civils en service volontaire, recrutés et rémunérés par l’association UNIS CITE, à hauteur de 450 € par mois, et sélectionnés par le Défenseur des enfants. Leur mission est, par équipe de 4, de sensibiliser les enfants et adolescents à leurs droits via un programme d’intervention dans les collèges, lycées, institutions spécialisées et tout établissement accueillant des enfants. Ainsi, 50 000 enfants et jeunes ont été sensibilisés par le programme en 3 ans dans des centaines d’établissements. En 3 ans de généralisation de l’expérience, lancée en 2007, 30 à 34 JADE sont actuellement à l’œuvre dans les 8 départements de la Région Ile de France et 3 départements : Bas-Rhin (Strasbourg), Rhône (Lyon) et Isère (Grenoble). L’objectif est de disposer d’une équipe dans chaque grande ville de France : Marseille, Toulouse, Montpellier, Bordeaux, Nantes, Rennes, Caen, Rouen, Lille/Arras, Rennes, Amiens, Reims, Nancy/Metz et Dijon.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4967,7 +4827,6 @@ Défenseur des enfants
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2011 ANALYSE DES COÛTS Programme n° 308 Protection des droits et libertés 151 -->
 
 Ventilation des crédits de pilotage, de soutien et/ou de polyvalence
 
@@ -5024,7 +4883,6 @@ Après ventilations faites en analyse des coûts, les crédits du programme 308 
 # PROGRAMME 333
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2011 Moyens mutualisés des administrations déconcentrées Programme n° 333 153 -->
 
 ### PROGRAMME 333
 
@@ -5040,7 +4898,6 @@ Après ventilations faites en analyse des coûts, les crédits du programme 308 
 <!-- /sommaire -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Moyens mutualisés des administrations déconcentrées Programme n° 333 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5071,7 +4928,6 @@ Cette nouvelle organisation a pour objectif de simplifier les démarches des usa
 ### INDICATEUR 2.1 Optimisation de l’occupation de l’immobilier de bureau
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 333 Moyens mutualisés des administrations déconcentrées 155 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5100,7 +4956,6 @@ Cette nouvelle organisation a pour objectif de simplifier les démarches des usa
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p156-t237 pages=156 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5113,7 +4968,6 @@ Cette nouvelle organisation a pour objectif de simplifier les démarches des usa
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 333 Moyens mutualisés des administrations déconcentrées 157 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -5134,7 +4988,6 @@ Action n°01 (11,02%)
 Action n°02 (88,98%)
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5151,14 +5004,12 @@ Le décret n° 2009-1484 du 3 décembre 2009 précise l’organisation et les mi
 Le fonctionnement des directions départementales interministérielles en 2010 a révélé que le nombre de programmes budgétaires distincts dont dépendent les DDI constitue une rigidité pour ces directions dont les moyens humains doivent être tournés prioritairement vers l’activité opérationnelle. La création du programme 333 « Moyens mutualisés des administrations déconcentrées » permet de procéder à la mutualisation des crédits de fonctionnement courant des directions départementales interministérielles (ce qui exclut les moyens de fonctionnement afférents à l’exercice des métiers techniques des DDI). Elle permet également de mutualiser les dépenses consacrées aux charges immobilières de l’occupant (hors outre-mer), comprenant principalement les loyers et les charges connexes. Le périmètre de ces crédits immobiliers à la charge de l’occupant englobe une grande partie des services déconcentrés de l’État (directions régionales, à l’exception de la direction régionale des finances publiques, préfectures et sous-préfectures, directions départementales interministérielles, services des rectorats implantés au sein des cités administratives). Le programme est placé sous la responsabilité du Secrétaire général du Gouvernement. Les préfets de région sont responsables des budgets opérationnels de programme (BOP), déconcentrés au niveau régional. L’exécution des crédits relève de la compétence directe des directeurs départementaux, sous l’autorité des préfets de département, s’agissant des moyens de fonctionnement courant. Les préfets de département sont responsables, dans leur département, de l’exécution des dépenses immobilières. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 333 Moyens mutualisés des administrations déconcentrées 159 -->
 
 ACTION n° 01 : Fonctionnement courant des directions départementales interministérielles
 
 ACTION n° 02 : Loyers et charges immobilières des administrations déconcentrées
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -5173,7 +5024,6 @@ En 2010, la création des directions départementales interministérielles ne s�
 Ce programme permet de mutualiser les dépenses consacrées aux charges immobilières de l’occupant (hors outre-mer), comprenant principalement les loyers et les charges connexes. Le périmètre des crédits immobiliers concernés englobe une grande partie des services déconcentrés de l’État : directions régionales (à l’exception de la direction régionale des finances publiques), préfectures et sous-préfectures, directions départementales interministérielles, rectorats implantés dans les cités administratives. Le programme 333 permettra à cet égard de mieux distinguer « l’État propriétaire », incarné par le service France Domaine, de « l’État occupant » (les administrations occupantes assurent le paiement des dépenses liées à l’occupation de locaux et versent, lorsqu’elles occupent des locaux appartenant à l’État, un loyer budgétaire représentatif du coût financier d’immobilisation du capital occupé). L’efficience de la politique immobilière de l’État repose sur la possibilité de regrouper des services afin d’optimiser les surfaces occupées et donc les coûts immobiliers. La possibilité de réaliser les mouvements de regroupement – dont la nécessité a été amplifiée par la réforme de l’administration territoriale – suppose une mutualisation effective des moyens. La création de cette action relative à l’immobilier permet ainsi de regrouper en une seule enveloppe budgétaire les dépenses de l’État occupant, sous la responsabilité des préfets. Ce regroupement de dotations budgétaires jusqu’à présent dispersées sur plusieurs programmes ministériels vise notamment à permettre une gestion plus efficiente des dépenses de l’État en matière d’occupation de locaux et de charges afférentes. La création de cette action répond également aux observations de la Cour des Comptes qui a souhaité que soient mises en place des procédures de regroupement des dotations budgétaires et, notamment, des crédits de loyers précédemment dispersés sur les programmes inscrits dans les budgets des ministères. Les crédits de cette action concernent le paiement de loyers, de charges, de fluides et de toute autre dépense liée à l’occupation d’immeubles sur le territoire national, à l’exception des dépenses de nettoyage et de gardiennage (regardées comme des dépenses de fonctionnement courant).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Moyens mutualisés des administrations déconcentrées Programme n° 333 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5205,7 +5055,6 @@ Sources des données : L’absence de données historiques n’a pas permis de r
 -Numérateur : somme des dépenses bureautiques payées dans l’année N (crédits de paiement consommés). - Dénominateur : nombre de postes de travail bureautique des DDI. Le nombre de postes de travail bureautique (PC fixes et portables) est recensé en fin d’année N. Exécution des prévisions : Le programme étant encore en construction au moment de l’établissement du projet annuel de performances et les sources d’informations étant hétérogènes, il n’a pas été possible d’établir de prévisions ni de cible pour l’indicateur.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 333 Moyens mutualisés des administrations déconcentrées 163 -->
 
 ### INDICATEUR 1.2 : Dépenses de fonctionnement par agent
 
@@ -5255,7 +5104,6 @@ Modalités de calcul : Numérateur : Surface utile nette (SUN) en m² des servic
 Exécution des prévisions : Le programme étant encore en construction au moment de l’établissement du projet annuel de performances et les sources d’informations étant hétérogènes, il n’a pas été possible d’établir de prévisions ni de cible pour l’indicateur.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5270,7 +5118,6 @@ Exécution des prévisions : Le programme étant encore en construction au momen
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2011 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 165 -->
 
 <!-- tableau id=p165-t173 pages=165 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -5298,7 +5145,6 @@ Exécution des prévisions : Le programme étant encore en construction au momen
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5326,7 +5172,6 @@ L'action « Fonctionnement courant » concourt localement à la réalisation des
 -formation continue des agents des directions départementales interministérielles, hors formations spécifiques « métiers », qui relèvent d’un financement direct par les budgets de chaque ministère ; - gardiennage ; - parc automobile ; - transport ; - informatique ; - entretien général et nettoyage ; - mobilier ; - frais postaux ; - téléphonie ; - fournitures de bureau ; - reprographie. Les principaux postes de dépenses sont constitués par les frais de déplacement liés à l’activité des services, le parc automobile, l’informatique et l’entretien général. Cette action ne comprend pas les dépenses d’action sanitaires et sociales, de formation « métiers » et les dépenses spécifiques, dites « métiers », liées directement à l’exercice des missions techniques des directions. La création tardive de ce programme ne permet pas de disposer du détail par type de dépenses. Le projet de loi de finances 2012 intégrera un détail plus précis à l'issue d'une année de gestion.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2011 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 167 -->
 
 <!-- tableau id=p167-t151 pages=167 -->
 - **Titre** : ACTION n° 02 : Loyers et charges immobilières des administrations déconcentrées
@@ -5352,7 +5197,6 @@ Les crédits de fonctionnement relatifs aux moyens immobiliers de l’État occu
 -location de bâtiments à usage administratif ou technique (loyers externes) ; - charges connexes à la location ; - petit entretien des bâtiments ; - collecte et traitement des déchets ; - loyers budgétaires pour un montant de 162 151 379 € ; - taxes sur les bureaux ; - fluides ; - toutes autres dépenses liées à l’occupation des sites. Cette action ne comprend pas les dépenses de nettoyage et de gardiennage. Le projet de loi de finances 2012 intégrera un détail plus précis à l'issue d'une année de gestion.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Moyens mutualisés des administrations déconcentrées Programme n° 333 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5443,7 +5287,6 @@ L’ALIMENTATION
 SÉCURITÉ ET AFFAIRES MARITIMES
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2011 Moyens mutualisés des administrations déconcentrées ANALYSE DES COÛTS Programme n° 333 169 -->
 
 <!-- tableau id=p169-t158 pages=169 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE

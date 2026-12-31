@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -106,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -177,7 +175,6 @@ e) les remboursements de créances résultant d’autres interventions financiè
 f) les versements du budget général.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DU COMPTE Participations financières de l'État Mission 9 -->
 
 2° en dépenses  :
 
@@ -206,7 +203,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -224,7 +220,6 @@ Le Commissaire aux participations de l’État, directeur général du service �
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DU COMPTE Participations financières de l'État Mission 11 -->
 
 <!-- tableau id=p011-t213 pages=11 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES
@@ -265,7 +260,6 @@ Cette ligne couvre divers versements du budget général envisagés, à savoir :
 a) 11 000 M€ seront versés (en tout ou partie) à partir du Programme 358 « Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire » vers le CAS « Participations financières de l’État » au titre du financement des opérations en fonds propres, quasi-fonds propres et titres de créances destinées aux entreprises stratégiques affectées par les conséquences de la crise sanitaire. Cette somme correspond au report de crédits ouverts sur le Programme 358 par la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020 et non consommés en 2020 (soit 11 000 M€ au titre des 20 000 M€ ouverts sur le Programme 358).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 b) 953 M€ seront versés du programme 365 «Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers» vers le CAS « Participations financières de l’État » à partir duquel sera financée une contribution exceptionnelle au renforcement des fonds propres de l’AFD par l’intermédiaire d’une dotation en capital.
 
@@ -290,7 +284,6 @@ Il convient de noter que les dernières prévisions pour le report de solde comp
 Les recettes du compte ne font pas l’objet d’une affectation entre les deux programmes (731 et 732) qui composent la mission.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Participations financières de l'État Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -310,7 +303,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -329,7 +321,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Participations financières de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -357,7 +348,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -394,7 +384,6 @@ En réponse à cette analyse, il a été ouvert 20 Mds€ de crédits supplémen
 A ces interventions en capital auprès des entreprises, s’ajoutera l’intervention de l’État actionnaire via le CAS PFE aux plans de soutien sectoriels tels l’aéronautique, l’automobile ou le nucléaire ainsi qu’au plan de relance de l’économie.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION STRATÉGIQUE Programme n° 731 19 -->
 
 Compte tenu du contexte de marché, de nouvelles cessions d’actifs ne sont pas à ce jour envisagées, conduisant ainsi à suspendre toute nouvelle dotation en numéraire du Fonds pour l’Innovation et l’Industrie (FII).
 
@@ -433,7 +422,6 @@ Dans le contexte actuel, et en vertu de l’article 22 de la loi n°2020-473 du 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -464,7 +452,6 @@ Trois indicateurs permettent de mesurer la performance globale des participation
 Au-delà de la création de valeur et des performances financières des entreprises, l’APE a souhaité renforcer l’engagement de l’État actionnaire en matière de responsabilité sociale et environnementale (RSE) à laquelle est également lié le succès économique et financier à long terme des entreprises. La « charte RSE » de l’APE retient comme priorité de faire de la RSE un sujet central de l’entreprise, d’engager la transition vers une économie bas carbone, de réduire les impacts de l’activité de l’entreprise sur l’environnement, d’agir en employeur responsable et de dégager un impact sociétal positif.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 21 -->
 
 Les entreprises relevant du portefeuille de l’APE sont particulièrement incitées à œuvrer en faveur d’une plus grande féminisation des conseils d’administration et de surveillance. L’évolution du taux de féminisation des administrateurs des organes de gouvernance est désormais présentée dans le projet annuel de performances à titre d’information.
 
@@ -524,7 +511,6 @@ L’augmentation des capitaux employés est due à l’augmentation de la dette 
 La prévision 2020, portant sur les comptes combinés 2020, comporte encore de nombreuses incertitudes à la date d'élaboration du PAP 2021. Il est par ailleurs difficile de fixer une cible deux années à l'avance, s'agissant d'un portefeuille très divers de sociétés soumises aux conditions économiques futures.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.2 – Suivi et maîtrise de l'endettement
 
@@ -569,7 +555,6 @@ Les évolutions des trois facteurs s’expliquent ainsi sur la période 2018-201
 La prévision 2020, portant sur les comptes combinés 2020, comporte encore de nombreuses incertitudes à la date d'élaboration du PAP 2021. Il est par ailleurs difficile de fixer une cible deux années à l'avance, s'agissant d'un portefeuille très divers de sociétés soumises aux conditions économiques futures.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 23 -->
 
 ### INDICATEUR 1.3 – Taux de rendement de l'actionnaire
 
@@ -617,7 +602,6 @@ Explications de l'évolution du TSR avec le CAC 40-GR :
 A l’occasion de la rédaction du PAP 2021, il est proposé d’ajouter le CAC 40-GR comme nouveau sous-indicateur. Le TSR CAC 40-GR représente l’évolution de la capitalisation boursière de l’ensemble des entreprises de l’indice CAC 40, plus les dividendes bruts perçus par leurs actionnaires, permettant de connaître la rentabilité à long terme des investissements dans les sociétés composant le CAC 40. Sa méthode de calcul s’approche de celle retenue pour le TSR du portefeuille de l’État et permet en ce sens de comparer plus finement la performance du portefeuille de l’État.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 <!-- tableau id=p024-t141 pages=24 -->
 - **Titre** : Dividendes perçus par l'État actionnaire (en Mds€ par exercice budgétaire) :
@@ -650,7 +634,6 @@ La recherche du meilleur coût repose sur une sélection, après une mise en con
 Le succès des opérations de cessions résulte également de l’intérêt qu’elles suscitent auprès des investisseurs et notamment chez les particuliers. Les opérations de cessions des participations de l’État constituent un vecteur très important d’animation et d’attractivité du marché d'actions ; elles sont par ailleurs susceptibles d’influencer l’orientation de l’épargne des ménages sur ce marché.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 25 -->
 
 ### INDICATEUR 2.1 – Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
@@ -714,7 +697,6 @@ A la date de rédaction du PAP 2021, aucune opération de cession de titres de s
 Concernant l’indicateur 2.1, l’écart entre les recettes de cessions et la valeur boursière moyenne sur les 6 mois de bourse précédant et suivant chaque opération ne peut être anticipée pour 2020 et les années suivantes ; la survenance de toute opération de cession quelle qu’elle soit en 2020 et à moyenne échéance étant, qui plus est, fortement impactée par le contexte sanitaire lié au Covid-19.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.2 – Taux des commissions versées par l'État à ses conseils
 
@@ -765,7 +747,6 @@ Concernant l’indicateur 2.2 et notamment de sa dépendance à la réalisation 
 Par ailleurs, aucune information sur les taux de commission ne pourrait être communiquée sans porter préjudice aux intérêts patrimoniaux de l’État.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -798,7 +779,6 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -825,7 +805,6 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 29 -->
 
 <!-- tableau id=p029-t226 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -840,7 +819,6 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -860,7 +838,6 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -896,7 +873,6 @@ Totaux 13 225 200 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -944,7 +920,6 @@ Certaines opérations retracées sur cette action pour 2021 sont d’ores et dé
 En 2015, l’État a souscrit au capital de la SLI à hauteur de 750 M€ afin de permettre la création de 13  000 logements intermédiaires d'ici 2020. Entre 2015 et mi-2020 (soit à la date d'élaboration du présent document), 19 libérations de capital sont intervenues à hauteur de 275,85 M€. Les prochains versements en 2021 seront réalisés en fonction des besoins de la SLI, évalués à la date de rédaction du PAP 2021 à 111 M€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 ### - Financement de plans de transformation dans le secteur audiovisuel public : 60,2 M€
 
@@ -989,7 +964,6 @@ La France a pris l’engagement en 2011 de contribuer aux recapitalisations de p
 En 2021, les versements qui doivent encore être effectués concernent la Banque ouest-africaine de développement (BOAD) à hauteur de 0,49 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Par ailleurs, la France a également décidé de participer :
 
@@ -1023,7 +997,6 @@ Outre ces dépenses d’ores et déjà identifiées, le solde des crédits ouver
 Les instruments qui sont ici visés sont des valeurs mobilières au sens de l’article L.  211-2, §1 du code monétaire et financier émises par des personnes morales. Entrent dans cette catégorie à titre non limitatif : les actions et parts sociales, les obligations, les bons de souscriptions, les certificats d’investissement et les titres participatifs, les valeurs donnant accès au capital ou donnant droit à l'attribution de titres de créances, ainsi que les droits détachés de l’ensemble de ces titres lorsqu’ils sont négociables ou susceptibles de l’être.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 35 -->
 
 L’État peut acquérir ces instruments dans le cadre d’une prise de participation dans une entité qui est sans impact sur le niveau de ses capitaux propres mais qui va traduire la naissance d’un lien durable, de nature patrimoniale et financière, avec cette entité.
 
@@ -1067,7 +1040,6 @@ Les dotations aux fonds publics de capital risque sont une illustration de ce ty
 Le Conseil économique État-régions du 17 juillet 2020 a en effet permis d’annoncer les premières conclusions des travaux de coordination entre l’État et les Régions dans le cadre de l’élaboration du plan de relance. Les « fonds régionaux » désignent ici des fonds souscrits par les régions, gérés dans la majorité des cas par des sociétés de gestion privées. Depuis le début des années 2010, plusieurs régions ont ainsi été à l’initiative de la création de différents fonds de capital-investissement, afin de combler des manques locaux en matière de financement des PME / ETI.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Si ces fonds peuvent être entièrement abondés par la région et financer les entreprises en co-investissement avec des acteurs privés, ils peuvent également lever des capitaux auprès de souscripteurs tiers (investisseurs institutionnels par exemple), ce qui sera précisément le cas au titre du Plan de relance.
 
@@ -1101,7 +1073,6 @@ Cette assistance, qui prend la forme de contrats de prestations de services, vis
 - l'APE doit s’acquitter également de frais directement liés aux opérations financières (versements à l’AMF dans le cadre de franchissements de seuils, etc.) ou à la protection des intérêts de l’État dans le cadre de négociations (conseils juridiques et financiers).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 37 -->
 
 Les opérations pouvant donner lieu à de tels frais ou commissions sont :
 
@@ -1141,7 +1112,6 @@ La Taxe sur les Transactions financières concernant en principe l’acquisition
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1168,7 +1138,6 @@ Ces cessions sont désormais interrompues dans un contexte économique fortement
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Désendettement de l'État et d'établissements publics de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1205,7 +1174,6 @@ Compte tenu du contexte économique impacté par la crise sanitaire liée au COV
 Au titre de 2021, le montant prévisionnel consacré au désendettement de l’État est fixé à 100 M€, sous réserve des conditions de marché dans lesquelles seraient réalisées les cessions si celles-ci devaient intervenir.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.2 – Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
@@ -1234,7 +1202,6 @@ Dans ces circonstances, la prévision 2021 garde tout son sens et affiche un rat
 La réalisation en 2021 de l'objectif de désendettement sera cependant liée aux conditions de marché.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1259,7 +1226,6 @@ La réalisation en 2021 de l'objectif de désendettement sera cependant liée au
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1282,7 +1248,6 @@ La réalisation en 2021 de l'objectif de désendettement sera cependant liée au
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 45 -->
 
 <!-- tableau id=p045-t226 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1295,7 +1260,6 @@ La réalisation en 2021 de l'objectif de désendettement sera cependant liée au
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1311,7 +1275,6 @@ La réalisation en 2021 de l'objectif de désendettement sera cependant liée au
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 47 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1347,7 +1310,6 @@ Totaux 100 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 

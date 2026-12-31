@@ -93,7 +93,6 @@ La Cour réitère ses constats sur le décalage entre les indicateurs existants 
 La Cour constate que le rétablissement de crédits au titre du remboursement par la caisse nationale de retraite des agents des collectivités territoriales (CNRACL) des avances de pensions pour 13,2 M€ depuis 2011, ne respecte pas les normes de délais en vigueur.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### 4 - La qualité de la budgétisation initiale et les marges de manœuvre budgétaires.
 
@@ -136,7 +135,6 @@ Le périmètre de la mission n’a pas connu d’évolution au cours de l’exer
 [^1]: 1 Une subvention pour charge de service public, de titre 3, est isolée au sein du programme 197 (Marins).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### 1 - Un périmètre de la mission « incomplet » du point de vue des régimes spéciaux de retraite
 
@@ -147,14 +145,12 @@ Alors que les régimes de retraite représentent la part prépondérante de la m
 [^2]: 2 Ils sont essentiellement constitués du dispositif de congé de fin d’activité des routiers (107 M€), de l’action sanitaire et sociale des marins (6,2 M€). 3 En 2012, pour la deuxième année consécutive, les crédits du programme 195 avaient été abondés, pour financer des contributions « exceptionnelles » au CAS « Pensions », par transfert en provenance de plusieurs programmes dont les actions d’origine ne correspondent pas à l’emploi de ces crédits sur le programme 195.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION RETRAITE 11 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 En revanche, si la mission rassemble la plupart des crédits accordés par l’Etat sous forme de subvention d’équilibre ou d’équilibrage4 aux régimes spéciaux, certains « points de fuite » demeurent. A titre d’exemple, au sein des différents régimes spéciaux5, la Cour note l’absence, au sein de la mission, de subventions d’équilibre versées à l’Opéra de Paris et la Comédie française (programme 131 « Création » de la mission Culture)6. Par ailleurs, en-dehors même des subventions d’équilibre, l’Etat prend en charge directement des pensions hors périmètre de l’Etat employeur qui ne sont pas non plus regroupées dans une même mission du budget général7. Sans être exhaustifs, ces exemples montrent que la mission couvre moins de 90% des subventions de l’Etat à des régimes spéciaux de retraite, et en tout état de cause, ne couvre pas l’ensemble des engagements pris par l’Etat pour équilibrer des spéciaux déficitaires hors de son périmètre d’Etat employeur.
 
 4 Dans le cadre d’une subvention d’équilibre, l’Etat couvre obligatoirement l’ensemble du besoin de financement (prestations – cotisations et ressources propres) de l’organisme ; dans le cas d’une subvention d’équilibrage, l’Etat compense une partie de ce besoin de financement, mais n’a pas d’obligation juridique d’en couvrir le montant intégral. 5 L’art. R 711-1 du code de la sécurité sociale énumère les différents régimes spéciaux : « Restent soumis à une organisation spéciale de sécurité sociale, si leurs ressortissants jouissent déjà d'un régime spécial au titre de l'une ou de plusieurs des législations de sécurité sociale : 1°) les administrations, services, offices, établissements publics de l'Etat, les établissements industriels de l'Etat et l'Imprimerie Nationale, pour les fonctionnaires, les magistrats et les ouvriers de l'Etat ; 2°) les régions, les départements et communes ; 3°) les établissements publics départementaux et communaux n'ayant pas le caractère industriel ou commercial ; 4°) les activités qui entraînent l'affiliation au régime d'assurance des marins français institué par le décret-loi du 17 juin 1938 modifié ; 5°) les entreprises minières et les entreprises assimilées, définies par le décret n° 46-2769 du 27 novembre 1946, à l'exclusion des activités se rapportant à la recherche ou à l'exploitation des hydrocarbures liquides ou gazeux ; 6°) la société nationale des chemins de fer français ; 7°) les chemins de fer d'intérêt général secondaire et d'intérêt local et les tramways ; 8°) les exploitations de production, de transport et de distribution d'énergie électrique et de gaz ; 9°) la Banque de France ; 10°) le Théâtre national de l'Opéra de Paris et la Comédie Française ». 6 Respectivement dotés de 13,4 M€ et 3,5M€ en LFI 2013 7 à titre d’exemple, l’Etat rembourse à la caisse nationale des industries électriques et gazières (CNIEG) 12,9 M€ (LFI 2013) au titre de pensions prises en charge intégralement.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### 2 - Une responsabilité éclatée engendrant une perte d’efficacité dans le pilotage budgétaire
 
@@ -177,7 +173,6 @@ Les dépenses d’intervention de la mission sont gérées par des caisses sur l
 [^8]: 8 à l’exception du P 195 comprenant les régimes « fermés » (Mines et SEITA) dont le responsable de programme est sous-directeur de la 6ème sous-direction de la direction du budget, en charge des retraites et des régimes spéciaux. 9 Caisse de prévoyance et de retraites du personnel de la SNCF 10 Direction générale des infrastructures des transports et de la mer 11 Direction du budget, Direction de la sécurité sociale 12 Caisse de retraites du personnel de la RATP 13 Direction des affaires maritimes 14 DB, DSS 15 Association pour la prévoyance collective
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION RETRAITE 13 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 #### 3 - L’absence de présentation stratégique et transversale de la dynamique des dépenses de subvention au bénéfice des régimes sociaux et de retraite
 
@@ -198,7 +193,6 @@ Les rapports annuels de performance (RAP), quant à eux, doivent faire figurer �
 [^16]: 16 L’annexe 6 au PLFSS ne traite que des mesures (modificatives) de périmètre, et détaille notamment les mesures modificatives relatives aux ITAF, mais ne permet pas d’avoir un état précis de l’évolution des différentes subventions d’équilibrage ou d’équilibre versées par l’Etat aux différents régimes de retraite. L’annexe 4 fait état des types de recettes des régimes obligatoires de base, au sein desquelles les transferts de l’Etat aux régimes spéciaux n’est pas isolée.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 2012 des écarts à la prévision par l’écart à l’inflation constatée ne constitue souvent pas une explication suffisante.
 
@@ -215,7 +209,6 @@ L’information du Parlement sur les subventions d’équilibre versées aux ré
 [^17]: 17 A cet égard, la présentation des PAP pourrait s’inspirer des tableaux comparatifs des études d’impact des projets de loi de réforme des retraites de 2010 et 2013, et des rapports du Conseil d’orientation des retraites. 18 Pour les régimes spéciaux réformés en 2008, la convergence de la durée d’assurance est atteinte en 2016 seulement, et les bornes d’âge sont relevées dans les mêmes conditions que les autres régimes à partir de 2017.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION RETRAITE 15 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -255,7 +248,6 @@ La réduction de la dépense en 2013 est essentiellement due à celle du P 195, 
 -la disparition des contributions exceptionnelles au CAS Pensions, qui avaient représenté en 2012 plus de 376 M€. - le remboursement en 2013 des avances en faveur de la Caisse nationale des retraités de Mayotte (CNRM), qui avaient représenté 14,6 M€ en 2012. - en sens inverse, la fin de produits exceptionnels réalisés en 2012 par la caisse de la SEITA à la demande de l’Etat, suite à la fin du versement d’une soulte constituée lors de la privatisation, pour un montant de 103 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 En neutralisant l’effet de ces trois phénomènes, la progression spontanée des dépenses du programme correspond en réalité à une quasi-stabilité en valeur.
 
@@ -272,7 +264,6 @@ La CPR RATP n’a pas été en mesure d’expliquer la croissance des pensions, 
 [^19]: 19 La baisse de la compensation démographique, sous l’effet du ralentissement du déséquilibre démographique de ces régimes, est également à l’origine d’un report de charges indirect, de moindre ampleur, sur le budget de l’Etat.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION RETRAITE 17 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 #### 2 - Des écarts réduits entre exécution et LFI
 
@@ -289,7 +280,6 @@ L’écart constaté sur le programme 195 s’explique largement par des facteur
 [^20]: 20 Enfin, sur l’ensemble de la période triennale 2011-2013, l’écart entre l’exécuté et les LFI représente en revanche +1,67% des crédits. 21 Cette moindre hausse des pensions s’explique largement par la revalorisation des pensions au 1er avril 2013 égale à l’inflation constatée, à 1,3%, alors que la LFI était construite sur une hypothèse de revalorisation à 1,75%. Ce montant est globalement cohérent avec une moindre revalorisation de 0,45% sur une assiette prévisionnelle de pensions de 5 358,2 M€ (PAP 2012). 22 Ce montant est cohérent avec une moindre revalorisation de -0,45% sur l’assiette de pensions estimé par le PAP 2013 à 1052,6M€. 23 En tenant compte des assiettes de pensions indiquées dans le PAP 2013 pour les deux principaux régimes (Mines : 1 691M€, SEITA : 169 M€)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 -pour le reste, de la réalisation en 2013 de produits de cession d’immeubles de la caisse autonome de la sécurité sociale dans les mines (CANSSM) initialement prévue en 2012.
 
@@ -314,7 +304,6 @@ Hors dépenses exceptionnelles et rétablissement de crédits, l’administratio
 [^24]: 24 contre 23 M€ en 2012, selon un objectif de 120 M€ sur trois ans
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION RETRAITE 19 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 -sur le poste des dépenses, les erreurs constatées sont pour moins de la moitié (40%) liées aux erreurs de prévision de l’inflation, et apparaissent davantage liées à des prévisions imprécises sur les populations de cotisations et de pensionnés.
 
@@ -327,7 +316,6 @@ Mayotte : une opération imparfaitement régularisée en 2013
 Comme en 2011 et 2012, l’Etat a continué de financer sur les crédits du programme 195, jusqu’au mois d’avril, les pensions dues aux anciens fonctionnaires de Mayotte, dans le cadre de la reprise des pensions des affiliés à la caisse de retraite des fonctionnaires de Mayotte (CRFM) par le service des retraites de l’Etat (SRE) pour les fonctionnaires de l’Etat, et la CNRACL pour les fonctionnaires territoriaux et hospitaliers, suite à la départementalisation. Ces crédits, comme la Cour l’avait déjà noté en 2011 et 2012, auraient dû, en vertu du principe de spécialité, être pris en charge dès le départ par le CAS Pensions, qui assure, depuis avril 2013, le versement de ces pensions pour les fonctionnaires de l’Etat, et par la CNRACL pour les fonctionnaires territoriaux et hospitaliers.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### Tableau n°2 : avances payées au titre des pensionnés de Mayotte (2011-2013)
 
@@ -342,7 +330,6 @@ Les conditions de budgétisation du CFA26 s’avèrent complexes, en raison de s
 [^25]: 25 En effet, en dépit d’une consommation prévisible négative sur cette action en 2013, ces crédits ne sont pas de même nature que ceux versés pour le compte de la CNRACL, et ne sont pas l’objet du remboursement opéré par cette dernière. 26 La compensation fait l’objet, depuis 1997, d’une prise en charge par l’Etat à hauteur de 80% des prestations dues au titre du congé de fin d’activité, à partir de 57 ans jusqu’à 60 ans, et des cotisations retraites afférentes. Par ailleurs, l’Etat prend également en charge sa part du surcoût lié au maintien des bénéficiaires du CFA jusqu’à l’âge du départ à taux plein à la retraite, en vertu de l’accord du 31 mai 2011.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION RETRAITE 21 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 ##### Tableau n°3 : exécution de la subvention au CFA (2011-2014)
 
@@ -359,7 +346,6 @@ Des négociations paritaires doivent être engagées au cours de l’année 2014
 [^27]: 27 La DGITM reçoit par ailleurs chaque année des estimations du groupe de protection sociale complémentaire KLESIA, qui anticipe depuis plusieurs années des dépenses plus élevées que les dépenses prévues, non-reprises par la direction du budget. 28 Suite aux accords du 28 mars 1997 et 2 avril 1998, repris dans la convention collective des transporteurs routiers, et à l’accord du 30 mai 2011 modifiant le dispositif. 29 Le document de répartition initiale des crédits et des emplois de décembre 2012, visé par le CBCM mentionnait dès décembre une prévision d’exécution supérieure de 5M€ sur le fonds CFA. L’avis du CBCM de septembre 2013 sur l’exécution du programme 198 prévoyait quant à lui une sur-exécution de 12,7 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 3 - Le besoin d’un enrichissement des volets JPE des PAP pour mieux apprécier la qualité de la budgétisation initiale
 
@@ -376,7 +362,6 @@ Au vu des reports de charge non transparents que représentent la dette constitu
 Concernant le volet JPE, il importe d’isoler plus précisément dans la description et l’analyse de la progression annuelle de la dépense la part résultant des déterminants démographiques, économiques et structurels, en précisant la part imputable à des mesures législatives, réglementaires ou à des mesures décidées par les partenaires sociaux. Il conviendrait de présenter des éléments de bilan des caisses et d’apprécier la trésorerie disponible des caisses en cours d’exercice, ainsi le montant des valeurs immobilières valorisées à l’actif des bilans des caisses.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION RETRAITE 23 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 ### C - La gestion des crédits en cours d’année
 
@@ -395,7 +380,6 @@ Le montant des crédits de LFI minorés des annulations réalisées a bien corre
 Source : direction du budget.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 2 - Des marges d’annulation non exploitées
 
@@ -414,7 +398,6 @@ Les dégels successifs de la réserve, leur répartition et l’imputation des a
 [^30]: 30 Dans les cas de la CPRP SNCF et de la CPR RATP, la réduction du besoin de financement est entièrement répercuté sur la subvention de l’Etat : l’écart à l’exécution ne présente donc pas de préjudice pour les finances du budget général.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION RETRAITE 25 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 #### 4 - Un rythme d’exécution de la dépense encore perfectible au regard du niveau d’endettement de certaines caisses
 
@@ -435,7 +418,6 @@ Si ce recours à l’endettement a tendance à décroître pour les caisses de l
 [^31]: 31 Trimestriel pour la CPRP SNCF et mensuel pour la CPR RATP 32 Il a ainsi été procédé en fractionnement en deux des paiements des pensions pour 2013 (décret n° 2012-1435 du 20 décembre 2012) et pour 2014 (décret n° 2013-1240 du 23 décembre 2013). 33 Mensuel pour les caisses du P 195, sauf la SEITA (trimestriel) 34 34,3% des crédits au premier trimestre et 57,7% au premier semestre
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### Tableau n°5 : recours à l’emprunt par la CPRP SNCF, la CPR RATP et la CANSSM (2013)
 
@@ -450,7 +432,6 @@ La gestion des crédits en cours d’exercice n’appelle pas d’observation pa
 [^35]: 35 L’encours moyen au cours de l’année représente environ 20 jours de prestations pour la CPRP SNCF, mais 43 jours pour le régime minier (pour la partie imputable à la branche vieillesse) 36 950 M€ en provenance de la caisse des dépôts et 250 M€ au titre des avances de l’ACOSS.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION RETRAITE 27 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -471,7 +452,6 @@ a) La disparition du levier des réserves
 Certaines caisses subventionnées par la mission ne possèdent pas de réserve de trésorerie, par exemple la CPRP SNCF, ou encore l’ensemble des caisses du programme 195. La CPR RATP, quant à elle, n’a pas été en mesure de communiquer à la tutelle le montant de sa trésorerie fin 201337.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 A l’issue du programme de consommation de réserves (120 M€ sur trois ans38), la mobilisation des réserves de l’ENIM devrait atteindre ses limites à partir de l’exercice 2015, ce qui donnera lieu à un ressaut de dépenses pour la subvention d’équilibre. A la fin de l’exercice 2013, le montant de la trésorerie disponible s’établissait à 116 M€, en diminution de 28,1 M€39 par rapport à 2012. Il ne resterait ainsi fin 2014 qu’un montant de trésorerie mobilisable d’environ 40 M€. Ce montant de trésorerie mobilisable est proche du montant minimal, estimé par l’ENIM et ses tutelles à 35 M€, susceptible de couvrir le risque d’un appel de charges imprévu de pensions maladie et de retraite.
 
@@ -486,7 +466,6 @@ La CPRP SNCF a communiqué l’état de son patrimoine immobilier, qui est en é
 [^37]: 37 En tout état de cause, son profil de trésorerie prévisionnel, présenté en annexe au PLFSS, n’indique pas de marge de manœuvre substantielle permettant de réduire la subvention d’équilibre. 38 Le montant de trésorerie disponible devrait finalement être diminué d’environ 23 M€ au titre de l’année 2013, en sus du montant de consommation des réserves prévu en 2014 de 51 M€. 39 Cette diminution est moindre que le montant de consommation des réserves de 47 M€ prévu dans la programmation initiale pour 2013. 40 En 2013 et 2014, l’ENIM a cédé deux biens immobiliers pour un montant de 4,6 M€, et indique pouvoir poursuivre ce type de ventes dans les mois à venir.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION RETRAITE 29 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 Enfin, le programme de cessions immobilières de la CANSSM doit prendre fin en 2014. Si la réalisation de ce programme a permis de réduire temporairement le besoin de trésorerie de la caisse des mines, les produits générés par le programme ont été quelque peu inférieurs aux produits programmés.
 
@@ -501,7 +480,6 @@ Les marges de manœuvre permettant de mobiliser la trésorerie ou le patrimoine 
 La mission ne compte qu’un seul opérateur : l’Etablissement national des invalides de la marine (ENIM), établissement public dont la tutelle directe est assurée par la direction des affaires maritimes, il fait partie des 20 plus gros opérateurs de l’Etat dont la trajectoire de dépenses doit être surveillée.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### 1 - La trajectoire de maîtrise de la dépense de l’ENIM : un enrayement sur la période 2011-2013, des incertitudes sur la période 2013-2015
 
@@ -528,7 +506,6 @@ Cette réduction des dépenses de personnel est toutefois moins que proportionne
 [^41]: 41 Cette réduction des effectifs, qui est également respectée en comptant les effectifs hors plafonds, concerne par ailleurs l’ENIM dans son ensemble et n’est pas propre aux activités d’assurance-vieillesse. 42 C’est-à-dire incluant les personnels mis à disposition
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION RETRAITE 31 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 b) La maîtrise des dépenses de fonctionnement courant
 
@@ -567,7 +544,6 @@ En 2012 la subvention pour charge de service public versée par le budget géné
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La ventilation des charges de service public par type de dépenses permet d’expliquer cette augmentation : celle-ci est largement due à l’amortissement de l’immeuble cédé place de Fontenoy, et à l’augmentation des charges logistiques liées au déménagement du siège à La Rochelle.
 
@@ -590,7 +566,6 @@ L’opération apparaît bien éligible, aux termes de l’article 17-IV de la L
 [^45]: 45 A cet égard, le chantier des clés de répartition entre l’activité « maladie » et l’activité « vieillesse » de l’établissement utilisées pour déterminer la subvention de l’Etat, fondées sur le poids des ETP dédiés dans les effectifs totaux, pourrait être revu.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION RETRAITE 33 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 Selon l’article 7 dudit arrêté, les rétablissements de crédits sont soumis à des délais différenciés selon la nature des crédits48. Pour les crédits hors dépenses de personnel49, l’émission d’un titre de perception au bénéfice d’un programme budgétaire ne peut intervenir au-delà de la clôture de l’exercice suivant celui qui a supporté la dépense50, sauf disposition expresse, condition qu’une validation par mail d’un service d’exécution budgétaire placé sous la hiérarchie du responsable de programme n’apparaît pas remplir. A ce titre, seules auraient dû faire l’objet d’un rétablissement les avances consenties en 2012 et 2013, soit 8,1 M€ au lieu de 13,2 M€. Le reliquat du remboursement opéré par la CNRACL, soit 5,0 M€, aurait dû être enregistré au budget général de l’Etat au titre des recettes non-fiscales sans contrepartie d’annulation de dépense.
 
@@ -599,7 +574,6 @@ Ce rétablissement constitue donc une dérogation irrégulière dans sa forme, q
 [^46]: 46 Le rétablissement de crédits a pour objet de reconstituer des crédits disponibles en gestion sans modifier l’autorisation budgétaire, par imputation des recettes « provenant de la restitution au Trésor de sommes payées indûment ou à titre provisoire » au programme ayant supporté la dépense initiale. 47 L’administration estime que le présent rétablissement n’est pas du ressort des nouvelles dispositions, ayant été validé par le bureau de l’exécution budgétaire le 3 juin 2013 et demandé officiellement par le sous-directeur pour le directeur du budget le 16 juillet 2013. Cependant, l’arrêté du 19 juillet 2013 ayant été publié au Journal officiel le 30 juillet 2013, cette question apparaît subsidiaire. 48 Les règles de délai présentes dans l’arrêté du 2 juin 1986 sont en effet reprises, non-modifiées, dans les instructions codificatrices du ministère du budget et dans les guides des macro-processus (dans leur version de janvier 2009) applicables en matières d’exécution de la dépense et d’exécution des recettes non-fiscales. 49 Les dépenses relatives à la prise en gestion des pensions des fonctionnaires de Mayotte relèvent, comme l’ensemble des dépenses du programme, des dépenses d’intervention (titre 6). 50 La disposition autorisant l’exécution du rétablissement l’année de constatation de la recette pour les crédits bénéficiant d’autorisations de programmes ne trouve quant à elle plus à s’appliquer sous l’empire de la loi organique du 1er août 2001.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### B - La démarche de performance
 
@@ -622,7 +596,6 @@ des résultats en demi-teinte
 Les résultats de la performance, telle qu’elle est aujourd’hui définie, sur la période triennale 2011-2013, présentés en annexe n°7, attestent les imperfections du pilotage de la performance de la mission.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION RETRAITE 35 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 D’une part, le triennal se caractérise par un sous-calibrage des objectifs de performance comme l’atteste la sur-performance sur plusieurs programmes dès 2011, que les LFI suivantes n’ont pas corrigé : ainsi, les cibles pour 2013 ont souvent repris les objectifs du triennal, en dépit de marges de progression identifiables dès le début de la période.
 
@@ -641,7 +614,6 @@ Concernant le choix des indicateurs futurs, plusieurs objectifs pourraient être
 - introduire des indicateurs relatifs à la capacité de la subvention d’équilibre à assurer l’équilibre des régimes (recommandation déjà 51 Ainsi, les organismes dont les moyens de gestion rapportés aux prestations sont significativement plus élevés que la moyenne (l’ENIM et la CANSSM), continuent de sous-performer en 2013 (respectivement 136% et 179% de la moyenne des caisses de la mission) dans la même mesure qu’en 2011 (respectivement 122% et 193%). De la même manière, l’ENIM présente un coût unitaire de primo-liquidation égal à 200% à la moyenne des caisses de la mission, comme en début de période (209%). Enfin, en dépit de l’amélioration moyenne du taux de recouvrement des indus, les organismes qui sous-performaient en début de période, se sont au mieux alignés sur la moyenne (CPR RATP), au pire ont vu leur performance se dégrader (SEITA). 52 Ainsi, le coût unitaire d’une liquidation, comme les ratios de gestion, dont l’unité d’œuvre est la liquidation, suivent « naturellement » des tendances haussières en période de baisse « démographique » des départs à la retraite, comme c’est le cas en 2013 pour les régimes de la SNCF, de la RATP, des Mines et de la SEITA.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 formulée), en assurant notamment un suivi du résultat net des organismes en fin d’exercice, de leur niveau de trésorerie et des dettes et créances de ces organismes vis-à-vis de l’Etat au titre des subventions d’équilibre ;
 
@@ -662,7 +634,6 @@ L’écart entre les crédits prévus dans le cadre initial du triennal et l’e
 [^53]: 53 L’écart de 0,6% peut être expliqué de manière prépondérante par l’écart positif des revalorisations appliquées (+5,6% sur la période contre +5,1% d’inflation cumulée prévisionnelle) par rapport aux prévisions d’inflation contenues dans la programmation pluriannuelle. Pour autant, ce facteur ne doit pas occulter les risques inhérents aux erreurs sur les mouvements démographiques et la structure des carrières des liquidants, en particulier dans les principaux régimes subventionnés, la SNCF et la RATP.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION RETRAITE 37 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 Au demeurant, en dépit d’une programmation relativement exacte, les crédits de la mission, bien qu’adossés à des dépenses obligatoires pour l’Etat, ont progressé entre 2011 et 2013 de +4.96%, pour un montant proche de 6,5 Md€. Cette progression se situe donc très largement au-dessus de la progression moyenne du budget de l’Etat et justifie d’attirer l’attention sur l’importance de l’évolution de ces dépenses au cours du triennal 2013-2015 pour la soutenabilité des finances publiques.
 
@@ -679,7 +650,6 @@ Il en ressort que, toutes choses égales par ailleurs, c’est-à-dire à enviro
 [^54]: 54 Constatant que les prévisions de besoin de financement différaient à court terme, elle a effectué un raccordement de ces projections, fondées sur les prévisions du triennal 2013-2015, avec les évolutions constatées en 2013 et les premières prévisions disponibles pour 2014. 55 Cette projection est réalisée à partir d’estimations pluriannuelles des caisses réalisées en 2013. Elles peuvent diverger sur le court terme avec les réalisations. Par ailleurs, la subvention de l’Etat à certains régimes pourrait évoluer, à la marge, différemment des besoins de financement des caisses, sous l’effet de la mobilisation de la trésorerie (ENIM jusqu’en 2015) ou du produit d’autres caisses. Cette projection ne tient en outre pas compte des possibles évolutions des transferts de compensation inter-régimes.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### Graphique n°1 : Projection des besoins de financement des principaux organismes subventionnés de la mission à horizon décennal (en M€ constants de 2013)
 
@@ -700,7 +670,6 @@ Calculs : Cour des comptes Pour les quatre principaux organismes subventionnés,
 [^56]: 56 en retenant une hypothèse d’actualisation de 0,35%, conforme à celle du compte général de l’Etat 2012.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION RETRAITE 39 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 ## IV - Les recommandations de la Cour
 
@@ -719,7 +688,6 @@ Les principales recommandations sont présentées dans la synthèse. Elles intè
 [^57]: 57 Recommandation n°5 de la NEB 2013 : « Ne plus recourir aux contributions exceptionnelles au CAS Pensions imputées sur le programme 195 dans la mesure où le principe d’équilibrage du CAS repose actuellement sur l’ajustement annuel du taux de cotisation de l’Etat employeur. » 58 Recommandation n°1 : « Généraliser à l’ensemble des programmes de la mission et à l’ensemble des régimes subventionnés, les améliorations apportées aux PAP 2012 et au RAP 2010 relatives à la présentation des mises à jour des valeurs N-1 et N-2 des paramètres des régimes, pour la compréhension des écarts entre prévisions et réalisations de l’année N. », 3 : « Introduire dans le volet performance de la mission un objectif relatif à la capacité d’assurer effectivement l’équilibre des régimes subventionnés, assorti d’indicateurs permettant de suivre l’évolution des dettes et créances des régimes envers l’Etat, ou l’évolution de leur situation nette. » et 4 : « Clarifier la situation du responsable du programme 198 Régimes sociaux et de retraite des transports terrestres. » des NEB 2012 et 2013.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Au-delà d’une possible réorganisation du périmètre de la mission autour des régimes spéciaux de retraite, la Cour souligne la nécessité d’assurer une complémentarité entre :
 
@@ -732,7 +700,6 @@ Au-delà d’une possible réorganisation du périmètre de la mission autour de
 Concernant des dispositifs spécifiques, la Cour recommande à l’Etat de renégocier les modalités de programmation de sa participation au congé de fin d’activité des transporteurs routiers à la suite des accords de 2011.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION RETRAITE 41 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 ##### Annexe n°1 : Présentations des relations financières entre l’Etat et les régimes spéciaux de retraite dans les documents budgétaires et publics
 
@@ -747,7 +714,6 @@ Concernant des dispositifs spécifiques, la Cour recommande à l’Etat de rené
 [^59]: 59 L’annexe 6 au PLFSS pour 2014 (« Évolution des périmètres d’intervention entre l’État, la Sécurité sociale et les autres collectivités publique ») ne traite que des mesures (modificatives) de périmètre. L’annexe 4 (Recettes des régimes par catégorie et par branche) fait état des types de recettes des régimes obligatoires de base. Le montant des transferts de l’Etat pour la branche vieillesse s’élève en 2013 à 7,6 Md€ (en progression de 2,3%), mais la part des régimes spéciaux n’y est pas isolée.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t228 pages=42 -->
 - **Titre** : Annexe n°2 : Tableau d’autorisation, d’ouverture, de modification et d’exécution des crédits de la mission par programme en 2013
@@ -770,7 +736,6 @@ Concernant des dispositifs spécifiques, la Cour recommande à l’Etat de rené
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION RETRAITE 43 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 <!-- tableau id=p043-t215 pages=43 -->
 - **Titre** : Annexe n°3 : Analyse des écarts (2012-2013) entre exécution et prévisions en LFI et des dépenses et recettes des principaux organismes subventionnés60 (M€)
@@ -810,7 +775,6 @@ Concernant des dispositifs spécifiques, la Cour recommande à l’Etat de rené
 [^60]: 60 Pour 2013, certaines de ces données demeurent provisoires en attendant l’arrêté des comptes. Sur certains postes, l’évolution annuelle n’est disponible que pour un déterminant, certains déterminants ont donc été obtenus par différence avec l’évolution globale de la dépense ou de la recette et n’ont qu’une valeur indicative. 61 Report de la mise en œuvre de la mensualisation
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t191 pages=44 -->
 | ENIM | ENIM › 2012 2013 | ENIM › 2012 2013 | ENIM › 2012 2013 | ENIM › 2012 2013 |
@@ -851,7 +815,6 @@ Concernant des dispositifs spécifiques, la Cour recommande à l’Etat de rené
 de la sécurité sociale, Calculs : Cour des comptes
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION RETRAITE 45 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 <!-- tableau id=p045-t222 pages=45 -->
 - **Titre** : Annexe n°4 : Gestion de la réserve de précaution par programme en 2013
@@ -891,22 +854,18 @@ de la sécurité sociale, Calculs : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ##### Annexe n°5 : Profils prévisionnels de trésorerie de la CPRP SNCF, de la CPR RATP et de la CANSSM pour 2013 et 2014
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION RETRAITE 47 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 Source : annexes au PLFSS pour 2014
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### Annexe n°6 : Arrêté du 2 juin 1986 (rétablissements de crédits)
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION RETRAITE 49 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
 <!-- tableau id=p049-t191 pages=49 -->
 - **Titre** : Annexe n°762 : Résultats de la performance de la mission (2011-2013)

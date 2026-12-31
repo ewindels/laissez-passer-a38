@@ -40,7 +40,6 @@ Sénateur
 (1) Cette commission est composée de : M. Jean-François Longeot, président ; M. Didier Mandelli, Mmes Nicole Bonnefoy, Marta de Cidrac, MM. Joël Bigot, Rémy Pointereau, Frédéric Marchand, Guillaume Chevrollier, Mme Marie-Claude Varaillas, MM. Jean-Pierre Corbisez, Pierre Médevielle, Ronan Dantec, vice-présidents ; M. Cyril Pellevat, Mme Angèle Préville, MM. Pascal Martin, Bruno Belin, secrétaires ; MM. Jean-Claude Anglars, Jean Bacci, Étienne Blanc, François Calvet, Michel Dagbert, Mme Patricia Demas, MM. Stéphane Demilly, Michel Dennemont, Gilbert-Luc Devinaz, Mme Nassimah Dindar, MM. Gilbert Favreau, Jacques Fernique, Mme Martine Filleul, MM. Fabien Genet, Hervé Gillé, Éric Gold, Daniel Gueret, Mmes Nadège Havet, Christine Herzog, MM. Jean-Michel Houllegatte, Olivier Jacquin, Gérard Lahellec, Mme Laurence Muller-Bronn, MM. Louis-Jean de Nicolaÿ, Philippe Pemezec, Mmes Évelyne Perrot, Marie-Laure Phinera-Horth, Kristina Pluchet, MM. Jean-Paul Prince, Bruno Rojouan, Mme Denise Saint-Pé, MM. Philippe Tabarot, Pierre-Jean Verzelen.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -71,7 +70,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
         - (2) Des agglomérations placées en « première ligne » qui procèdent à des choix sensiblement différents d’une ZFE-m à l’autre — p. 42
@@ -107,7 +105,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
   - B. ASSOUPLIR LE CALENDRIER DES RESTRICTIONS DE CIRCULATION — p. 96
@@ -126,7 +123,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -163,7 +159,6 @@ dioxyde d’azote  entre
 (personnes >  30 ans)
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Depuis le début des années 2000, la qualité de l’air s’est nettement améliorée en France. Néanmoins, de nombreuses agglomérations demeurent confrontées à des dépassements récurrents des seuils réglementaires de qualité de l’air, raison pour laquelle la France a été condamnée plusieurs fois par le Conseil d’État et la Cour de justice de l’Union européenne.
 
@@ -184,7 +179,6 @@ S’il est trop tôt pour dresser le bilan des ZFE-m mises en œuvre en France, 
 Héritières de dispositifs créés depuis 2010 (les ZAPA, puis les ZCR), les ZFE-m obéissent aujourd’hui à un cadre juridique complexe, principalement défini par la loi d’orientation des mobilités (LOM) de 2019, qui fait coexister des ZFE-m facultatives et des ZFE-m obligatoires, dans les zones où la qualité de l’air est dégradée.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 La loi « Climat et résilience » de 2021 a en outre ajouté deux niveaux supplémentaires à cet « empilement » de régimes en prévoyant notamment :
 
@@ -199,7 +193,6 @@ La diversité dans la mise en œuvre des ZFE-m complexifie les déplacements d�
 Source : Ministère de la transition écologique
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Afin d’anticiper le déploiement à plus grande échelle du dispositif, une mise en œuvre concertée à l’échelle régionale doit être envisagée (proposition n° 2).
 
@@ -224,7 +217,6 @@ Or, le renouvellement d’un tel volume de véhicules dans des délais aussi con
 Dans ce contexte, interdire de la circulation des plus grandes métropoles plus d’un tiers des véhicules qui les traversent quotidiennement, et qui plus est les véhicules les plus anciens, dans un délai d’un an et demi, risque inévitablement de creuser des fractures sociales et territoriales déjà importantes, comme l’ont mis en lumière les résultats de la consultation en ligne conduite par la mission d’information.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 En l’état, la mise en œuvre des ZFE-m dans des délais aussi resserrés et sans un accompagnement suffisant est de nature à faire porter la contrainte prioritairement sur les ménages les plus modestes. Par exemple, dans le 3e arrondissement de Marseille, arrondissement le plus pauvre de France, 52 % des véhicules sont classés Crit’air 5, 4 ou 3 et concernés par de futures interdictions de circulation.
 
@@ -245,7 +237,6 @@ Face au risque de creusement des fractures sociales et territoriales, la commiss
 En outre, la commission souhaite renforcer le prêt à taux zéro (PTZ) « véhicules propres légers », introduit à l’initiative du rapporteur, qui était également rapporteur de la loi « Climat et résilience » en 2021, pour en faire un dispositif pérenne touchant les ménages et entreprises établis dans ou à proximité des 43 ZFE-m imposées par la loi. En complément, et pour accompagner la transition du parc des professionnels, il serait pertinent d’instituer un PTZ pour l’acquisition de véhicules lourds propres (poids lourds dédiés au transport de marchandises et autocars), dans la lignée des propositions formulées par la commission lors de l’examen de la même loi (proposition n° 4).
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 ## Encourager la conversion du parc de véhicules existant
 
@@ -266,7 +257,6 @@ Au-delà du renouvellement du parc, les ZFE-m doivent être pensées dans le cad
 Or, le développement d’une offre de solutions alternatives à la voiture satisfaisante constitue un préalable indispensable au déploiement de ce dispositif : le rapporteur préconise donc, d’une part, de provoquer un « choc d’offre » de transports alternatifs à l’autosolisme, en portant une attention particulière aux territoires périurbains et ruraux, et, d’autre part, de soutenir la demande afin d’inciter plus amplement à des changements de comportements chez nos concitoyens (proposition n° 7).
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 - Axe n° 3 : Assouplir le calendrier de mise en œuvre des restrictions de circulation
 
@@ -281,7 +271,6 @@ Les exemples étrangers démontrent, par contraste, que la progressivité du cal
 La qualité de l’entretien peut avoir des incidences notables sur la quantité de polluants émise par un véhicule. Certains de nos voisins (Belgique et Pays-Bas, et bientôt Allemagne) ont d’ailleurs intégré un comptage des particules fines au contrôle technique des véhicules de leur parc. Le rapporteur propose de s’inspirer de ces pratiques et, afin d’accompagner les usagers qui ne pourront renouveler leur véhicule à court terme, d’accorder des dérogations d’accès aux ZFE-m aux véhicules apparaissant les moins émetteurs lors du contrôle technique (proposition n° 9).
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 Liste des propositions de la mission d’information
 
@@ -324,7 +313,6 @@ Proposition n° 9 : Individualiser le système de vignettes Crit’air en :
 - permettant à ces véhicules d’accéder aux ZFE-m de manière dérogatoire.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # RAPPORT
 
@@ -343,7 +331,6 @@ On appelle pollution de l’air un ensemble de gaz et de particules en suspensio
 [^1]: 1 Source : site internet de Santé publique France. 2 Article L. 220-2 du code de l’environnement.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Le tableau ci-après énumère les principaux polluants d’origine anthropique et leurs sources.
 
@@ -366,7 +353,6 @@ En 2016, la pollution de l’air était le deuxième facteur de risque de maladi
 [^1]: 1 Source : réponse de l’Ademe au questionnaire écrit du rapporteur.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Selon la commission d’enquête du Sénat de 2015 sur le coût économique et financier de la pollution de l’air1, la pollution atmosphérique induit, en  France, un coût sanitaire total qui s’établit entre 68 et 97 milliards d’euros.
 
@@ -385,7 +371,6 @@ Source : site internet de Santé publique France, à partir des données de l’
 [^1]: 1 Rapport n° 610 (2014-2015) de Mme Leila AÏCHI, fait au nom de la commission d’enquête sur le coût économique et financier de la pollution de l'air, 8 juillet 2015.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Bien que dépourvues de portée contraignante, ces recommandations servent de cadre de référence aux politiques publiques menées à l’échelle nationale pour améliorer la qualité de l’air.
 
@@ -412,7 +397,6 @@ Cette directive fixe des valeurs limites pour un ensemble de polluants à ne pas
 [^1]: 1 Annexe XI de la directive.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 En octobre 2022, la Commission européenne a publié une proposition de révision de la directive de 2008 sur la qualité de l’air. Ce projet prévoit d’abaisser les valeurs limites actuelles à l’horizon 2030, et notamment1 :
 
@@ -439,7 +423,6 @@ La directive 2008/50/CE sur la qualité de l’air a été transposée dans la p
 [^1]: 1 Source : réponses de la DGEC au questionnaire écrit du rapporteur. 2 Articles L. 221-1 et suivants. 3 Article R. 221-1 et suivants.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 <!-- tableau id=p020-t171 pages=20 -->
 - **Titre** : Treize polluants1 sont actuellement réglementés par des valeurs limites2. S’agissant des principaux polluants émis par le transport routier, les seuils sont les suivants :
@@ -463,7 +446,6 @@ L’État a confié la surveillance de la qualité de l’air aux associations a
 [^1]: 1 Les oxydes d’azote (dioxyde d’azote et oxyde d’azote), les particules fines (PM 10 et PM2,5), le plomb, le dioxyde de soufre, l’ozone, le monoxyde de carbone, le benzène ainsi que des métaux lourds et hydrocarbures polycycliques (arsenic, cadmium, nickel et benzo (a) pyrène). 2 Article R. 221-1 du code de l’environnement. 3 On entend par là un « niveau au-delà duquel une exposition de courte durée présente un risque pour la santé humaine de groupe particulièrement sensibles au sein de la population et qui rend nécessaires l’émission d’informations immédiates et adéquates à destination de ces groupes et des recommandations pour réduire certaines émissions ». 4 On entend par là un « niveau au-delà duquel une exposition de courte durée présente un risque pour la santé de l’ensemble de la population ou de dégradation de l’environnement, justifiant l’intervention de mesures d’urgence. » 5 Les missions de ces organes sont précisées par l’arrêté du 16 avril 2021 relatif au dispositif national de surveillance de la qualité de l’air ambiant.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 ## Évolution des émissions de polluants atmosphériques en France métropolitaine (En indice base 100 des émissions observées en 2000)
 
@@ -474,7 +456,6 @@ Entre 2000 et 2021, les émissions de PM2,5 ont ainsi été réduites de plus de
 - Néanmoins, la France demeure confrontée à des dépassements récurrents des seuils réglementaires de qualité de l’air, à court terme (épisodes de pollution notamment) et à long terme, en particulier s’agissant du dioxyde d’azote (NO2), de l’ozone (O3) et des particules fines (PM10 et, dans une moindre mesure, les PM2,5 qui font l’objet d’une attention particulière du fait de leurs effets particulièrement néfastes sur la santé). Ces dépassements s’observent principalement dans les agglomérations, bien qu’ils soient également fréquents en zone rurale s’agissant de l’ozone.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 ## Cartographie des agglomérations ayant connu en 2021 des dépassements des seuils réglementaires de pollution de l’air
 
@@ -487,7 +468,6 @@ Malgré la diminution tendancielle du nombre d’agglomérations en dépassement
 Source : MTE, Bilan de la qualité de l’air extérieur en France (2021)
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 En 2020, la France était parmi les quatre pays européens concernés par des dépassements des seuils réglementaires de qualité de l’air pour les trois polluants les plus problématiques (PM10, NO2 et O3), avec l’Espagne, la Grèce et l’Italie.
 
@@ -504,7 +484,6 @@ D’autre part, au niveau européen, la France a été condamnée deux fois par 
 [^1]: 1 Conseil d’État, 12 juillet 2017, 394 254. 2 Conseil d’État, 10 juillet 2020, 428 409. 3 Conseil d’État, 4 août 2021, 428 409. 4 Conseil d’État, 17 octobre 2022, 428 409. 5 Liste des bénéficiaires de l’astreinte : Les Amis de la terre, l’Agence de l’environnement et de la maîtrise de l’énergie (Ademe), le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema), l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (Anses), l’Institut national de l’environnement industriel et des risques (Ineris), AirParif et plusieurs associations appartement au réseau Atmo France. 6 CJUE, 28 avril 2022, n° C-286/21.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 D’autres États membres de l’Union européenne ont été condamnés par la CJUE du fait de la pollution de l’air, par exemple l’Allemagne dont la cour a estimé en 20211 qu’elle avait dépassé de manière « systématique et persistante » le seuil limite de NO2 entre 2010 et 2016 dans vingt-six villes du pays.
 
@@ -523,7 +502,6 @@ Quatre secteurs d’activité (transport, secteur résidentiel et tertiaire, agr
 [^1]: 1 CJUE, 3 juin 2021, n° C-635/18.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 ## Répartition des sources d’émission de polluants atmosphériques
 
@@ -544,7 +522,6 @@ Le système de freinage et l’abrasion des pneus sur la chaussée des véhicule
 [^1]: 1 Outre les polluants primaires, le transport routier émet des polluants secondaires (particules secondaires pour l’essentiel) qui se forment lorsque d’autres polluants interagissent dans l’atmosphère. Les principaux précurseurs impliqués dans la formation des particules secondaires sont le dioxyde de soufre, les oxydes d’azote, les composés organiques volatiles et l’ammoniac.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 L’infographie ci-après présente les différentes sources de polluants atmosphériques qu’émet un véhicule thermique.
 
@@ -561,7 +538,6 @@ transport routier en France entre 1990 et 2019
 Source : réponse de l’Ademe au questionnaire écrit du rapporteur
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 \2. Mise en œuvre des ZFE-m : des résultats encourageants, mais un outil qui ne répond que partiellement aux enjeux de qualité de l’air
 
@@ -596,7 +572,6 @@ La norme Euro impose des valeurs limites d’émissions des oxydes d’azote (NO
 [^1]: 1 Arrêté du 21 juin 2016 établissant la nomenclature des véhicules classés en fonction de leur niveau d’émission de polluants atmosphériques en application de l’article R. 318-2 du code de la route.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Tous les véhicules neufs lourds doivent désormais être conformes à la norme Euro VI, en application du règlement n° 595/2009 du Parlement européen et du Conseil du 18 juin 2009.
 
@@ -627,7 +602,6 @@ Cette proposition de la Commission européenne prévoit en outre la prise en com
 La classification Crit’air s’applique à tous les véhicules motorisés (deux roues, tricycles et quadricycles à moteur, voitures, véhicules utilitaires légers et véhicules lourds – poids lourds, autobus et autocars). Elle comprend six catégories, allant de la vignette verte ou Crit’air 0, attribuée aux véhicules électriques ou hydrogènes de toutes catégories, à la vignette Crit’air 5 attribuée aux véhicules anciens roulant au diesel (norme Euro 2 pour les voitures et véhicules utilitaires légers et Euro III pour les véhicules lourds). Les véhicules immatriculés avant le 31 décembre 1996 sont non classés. La vignette est valable pour toute la durée de vie du véhicule.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 ## Tableau récapitulatif de la classification Crit’air pour les voitures
 
@@ -638,7 +612,6 @@ Néanmoins, cet outil ne prend en compte que les émissions polluantes liées au
 Ainsi que l’ont d’ailleurs rappelé au rapporteur les représentants d’ATMO : « une part non négligeable de particules fines est issue du transport, mais une part prépondérante provient de l’abrasion, peu concernée par les ZFE-m ». Selon cet organisme, la prise en compte des PHE dans le système de vignettes nécessiterait toutefois des études supplémentaires : « une meilleure prise en compte des émissions dans l’air autres que celles issues des pots d’échappement (abrasion frein, pneus, envol poussières,…) serait un vrai plus, mais cela nécessiterait au préalable des études poussées sur l’ampleur de ces émissions en fonction des types de véhicules ».
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Le cas échéant, l’entrée en vigueur dans les prochaines années d’une norme Euro VII/7 pourrait conduire à prendre en compte les émissions de polluants hors échappement. La question se posera toutefois des modalités d’intégration de cette nouvelle norme - et, le cas échéant, des normes suivantes - à la classification Crit’air actuelle. À ce stade, plusieurs autres pays de l’Union européenne dont la France ont toutefois fait part de leur opposition à l’adoption de cette nouvelle norme Euro.
 
@@ -655,7 +628,6 @@ De manière plus résiduelle, la mise en place d’une ZFE-m peut apporter des b
 [^1]: 1 Loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 - Néanmoins, il faut souligner que les bénéfices attendus des ZFE-m sont inégaux et dépendent fortement des contextes locaux (part du transport routier dans la pollution de l’air localement observée), mais aussi du périmètre de la ZFE-m et des restrictions mises en œuvre.
 
@@ -680,7 +652,6 @@ L’étude a conduit à plusieurs enseignements. D’une part, les bénéfices p
 Selon le scénario retenu, la mise en place de la ZFE-m permettrait d’éviter entre 10 (scénario le moins restrictif) et 220 décès (scénario le plus restrictif d’interdiction des véhicules à compter des Crit’air 3) à l’échelle des communes intra-A86 (Paris et les communes du « super-périphérique parisien, comme Rueil-Malmaison, Saint-Ouen, Montreuil, Puteaux, Bourg-la-Reine, Boulogne-Billancourt, etc.).
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Le schéma ci-après présente la part des décès évitables grâce à la mise en place de la ZFE-m de Paris (chez les personnes âgées de plus de 30 ans) parmi l’ensemble des décès qui pourraient être évités grâce à un alignement des émissions de dioxyde d’azote sur les lignes directrices de l’OMS.
 
@@ -691,7 +662,6 @@ Ainsi que l’a rappelé l’Alliance des collectivités territoriales pour la q
 À titre d’illustration, à Paris, le transport routier représente 67 % des émissions de NOx et 26 % des émissions de PM2,5, soit des proportions supérieures à la moyenne nationale, ce qui s’explique en partie par l’absence de pollution industrielle.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 ## Sources d’émissions polluantes à Paris
 
@@ -708,7 +678,6 @@ Source : ATMO Sud.
 [^1]: 1 Source : ATMO Sud.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 À cet égard, l’agglomération marseillaise est un cas de figure intéressant : compte tenu de la part importante du transport maritime dans les émissions polluantes observées sur ce territoire, en particulier s’agissant des oxydes d’azote, du soufre et des particules fines (cf. supra), le grand port maritime de Marseille investit depuis plusieurs années dans le développement de systèmes de branchement électrique des navires à quai, devant concerner les ferries internationaux, la réparation navale et la croisière à horizon 2025. Ce dispositif apporte un complément essentiel à la ZFE-m mise en place sur ce territoire depuis le 1er septembre 2022.
 
@@ -719,7 +688,6 @@ Comme l’a indiqué l’Alliance des collectivités territoriales pour la quali
 Au total, le rapporteur considère que la mise en place des ZFE-m doit s’inscrire dans une politique globale d’amélioration de la qualité de l’air, ciblant les différentes sources d’émissions. Au demeurant, les ZFE-m se heurtent à de sérieuses difficultés de mise en œuvre.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 II. MISE EN ŒUVRE DES ZFE-M : DES COLLECTIVITÉS TERRITORIALES AU PIED DU MUR
 
@@ -742,7 +710,6 @@ Si l’Ademe a signé des conventions avec huit collectivités volontaires2 pour
 [^1]: 1 Article 182 de la loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l’environnement créant l’article L. 228-3 du code de l’environnement. 2 Clermont Communauté, Communauté du pays d’Aix, Communauté urbaine de Bordeaux, Grand Lyon, Grenoble-Alpes métropole, Ville de Paris, Plaine Commune et Nice Côte d’Azur. 3 Nice Côte d’Azur n’a pas mené à terme l’étude de faisabilité.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Un rapport de l’Ademe publié en 20151 a dressé un retour d’expérience de l’échec des ZAPA et d’identifier les clés de réussite pour la mise en œuvre d’une mesure de restriction de circulation. Ce rapport indique qu’il aurait été nécessaire qu’une telle mesure :
 
@@ -765,7 +732,6 @@ En définitive, quelques ZCR ont été mises en œuvre : « seules la ville de P
 [^1]: 1 Ademe, février 2015, « Zones d’actions prioritaires pour l’air (ZAPA) – Synthèse des études de faisabilité réalisées par sept collectivités françaises ». 2 Article 48 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte. 3 En application de l’article L. 222-4 du code de l’environnement, dans toutes les agglomérations de plus de 250 000 habitants, ainsi que dans les zones où les normes de qualité de l’air ne sont pas respectées ou risquent de ne pas l’être, le préfet élabore un plan de protection de l’atmosphère. 4 Rapport n° 368 (2018-2019) de M. Didier MANDELLI, fait au nom de la commission de l’aménagement du territoire et du développement durable, déposé le 6 mars 2019.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 (3) Les ZFE-m : un dispositif plus contraignant imposé à certaines agglomérations, mais dont les modalités restaient initialement entièrement à la main des collectivités
 
@@ -784,7 +750,6 @@ Aussi, et dans le contexte des procédures contentieuses visant la France au niv
 [^1]: 1 Article 86 de la loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités. 2 Étude d’impact au projet de loi d’orientation des mobilités, 22 février 2019. 3 Aux termes de l’article D. 2213-1-0-2 du code général des collectivités territoriales, sont considérées comme ne respectant pas de manière régulière les normes de qualité de l’air les zones administratives de surveillance de la qualité de l’air, définies en application de l’article R. 221-3 du code de l’environnement, dans lesquelles l’une des valeurs limites relatives au dioxyde d’azote (NO2), aux particules PM10 ou aux particules PM2,5 mentionnées à l’article R. 221-1 du code de l’environnement n’est pas respectée au moins trois années sur les cinq dernières. 4 En application de l’article R. 2213-1-0-1 du code général des collectivités territoriales, les transports terrestres sont considérés comme étant à l’origine d’une part prépondérante des dépassements de valeurs limites soit lorsque les transports terrestres sont la première source des émissions polluantes, soit lorsque les lieux concernés par le dépassement sont situés majoritairement à proximité des voies de circulation routière.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 L’article L. 2213-4-1 du code général des collectivités territoriales, dans sa rédaction issue de la LOM, prévoyait donc une coexistence de plusieurs régimes de ZFE-m, certains étant de nature obligatoire, d’autres de nature facultative. Toutefois, quel que soit le cas de figure, les modalités de mise en œuvre des ZFE-m étaient dans leur grande majorité laissées à la décision des collectivités concernées (périmètre géographique, catégories de véhicules concernées [légers et/ou lourds], modalités horaires, classes de véhicules interdites, progressivité des règles dans le temps, dérogations individuelles pouvant être accordées, durée de la ZFE-m, durée).
 
@@ -807,7 +772,6 @@ Aux termes de l’article L. 5211-9-2 du code général des collectivités terri
 Néanmoins, et dans un délai de six mois à compter de la date à laquelle les compétences ont été transférées à l’établissement ou au groupement, si au moins la moitié des maires des communes membres se sont opposés au transfert ou si les maires s’opposant à ce transfert représentent au moins la moitié de la population de l’établissement ou du groupement, il est mis fin au transfert pour l’ensemble des communes de l'établissement ou du groupement.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 - Consultation du public
 
@@ -834,7 +798,6 @@ Un projet de ZFE-m couvrant le territoire de plusieurs collectivités territoria
 La création d’une ZFE-m est accompagnée d’une campagne d’information locale, d’une durée minimale de trois mois, qui porte à la connaissance du public le périmètre contrôlé ainsi que les restrictions de circulation mises en œuvre. Elle doit également présenter les alternatives à l’usage individuel de la voiture au sein du périmètre contrôlé, notamment l’offre de transport public, dont le transport à la demande.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 - Dérogations aux restrictions de circulation Il existe trois grandes catégories de dérogations aux restrictions de circulation en ZFE-m.
 
@@ -851,7 +814,6 @@ En troisième et dernier lieu, des dérogations individuelles1 peuvent être acc
 [^1]: 1 III de l’article R. 2213-1-0-1 du code général des collectivités territoriales.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Saint-Étienne Métropole a mis en place une ZFE-m « facultative », les normes de qualité de l’air n’y étant pas dépassées.
 
@@ -876,7 +838,6 @@ Dans les ZFE-m rendues obligatoires en application de la LOM pour non-respect de
 [^1]: 1 Article 119 de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets. 2 Ces mesures de restriction de circulation ne s’appliquent toutefois pas aux véhicules dont l’autonomie équivalente en mode toute électrique en ville est supérieure à cinquante kilomètres.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Interrogée par le rapporteur sur la liste des agglomérations concernées par ce schéma de restriction de circulation, la DGEC a indiqué que :
 
@@ -893,7 +854,6 @@ En tout état de cause, et dans le respect de ces « dates butoirs » pour l’i
 Les ZFE-m sont un outil de santé publique. Or, aux termes de l’article L. 1411-1 du code de la santé publique, « la politique de santé relève de la responsabilité de l’État ». Pour autant, le déploiement des ZFE-m relève à titre principal des agglomérations. En définitive, un grand nombre de représentants des collectivités territoriales concernées ont confié au rapporteur avoir le sentiment d’être placées en première ligne dans la mise en œuvre d’un dispositif qui s’impose à elles.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Pour le rapporteur Philippe Tabarot, chargé du volet transports lors de l’examen par le Sénat du projet de loi « Climat et résilience », le constat était similaire : « L’État semble finalement se défausser sur les collectivités pour porter des changements difficilement acceptables sur le plan social, en s’abritant finalement derrière la logique de proximité et la libre administration des collectivités territoriales, ce qui ne manque pas d’ironie si l’on considère les atteintes qui ont été portées à cette libre administration locale dans de précédents textes ces dernières années... »1.
 
@@ -902,14 +862,12 @@ Dans ce contexte, et pour tenir compte des situations et enjeux propres à chacu
 [^1]: 1 Commission de l’aménagement du territoire et du développement durable, 2 juin 2021, Projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets - Examen du rapport et du texte de la commission
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 ## Calendrier prévisionnel de mise en œuvre des restrictions de circulation dans les ZFE-m en vigueur
 
 Source : DGEC
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 La lecture de ce tableau récapitulatif montre que les choix opérés par les agglomérations en matière de restrictions de circulation varient fortement d’une ZFE-m à l’autre.
 
@@ -936,7 +894,6 @@ Pour autant, l’ensemble des ZFE-m aujourd’hui déployées ont mis en œuvre 
 [^1]: 1 Néanmoins, l’Eurométropole de Strasbourg a prévu des évaluations intermédiaires de cet objectif en 2024 et 2026, qui pourraient conduire à revoir ce calendrier.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Là encore, les choix retenus en termes de calendrier de restrictions de circulation pour les véhicules lourds diffèrent sensiblement d’une ZFE-m à l’autre. À titre d’illustration, les poids lourds classés Crit’air 4 n’accèdent plus à la ZFE-m de Grenoble depuis 2020 ; à Strasbourg, c’est en 2024 que ces mêmes poids lourds seront soumis à des restrictions de circulation.
 
@@ -949,7 +906,6 @@ Si les deux à trois roues motorisés (2/3 RM) ne sont pas concernés par les re
 Cette diversité dans les calendriers de mise en œuvre des restrictions de circulation se décline d’ailleurs pour chacune des modalités de déploiement des ZFE-m, qu’il s’agisse de l’application temporelle des restrictions ou encore des dérogations choisies. Le tableau ci-après présente, à titre d’exemple et de manière très pédagogique, les modalités prévues par la Métropole du Grand Paris, d’une part, et celle du Grand Lyon, d’autre part.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 ## Modalités de mise en œuvre des ZFE-m de la Métropole du Grand Paris et de la Métropole du Grand Lyon
 
@@ -1008,7 +964,6 @@ Véhicules classés Crit’air 5 et non classés
 - Véhicules de plus de 30 ans d’âge utilisés dans le cadre d’une activité commerciale à caractère touristique
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 ## 2. Les ZFE-m génération « Climat et résilience » : anticiper le déploiement à plus grande échelle du dispositif
 
@@ -1023,7 +978,6 @@ Cette obligation d’instauration est réputée satisfaite sur le territoire de 
 [^1]: 1 Arrêté du 22 décembre 2021 établissant les listes d’agglomérations de plus de 100 000, 150 000 et 250 000 habitants conformément à l’article R. 221-2 du code de l’environnement et à l’article L. 2213-4-1 du code général des collectivités territoriales.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Néanmoins, une agglomération a indiqué au rapporteur que ce seuil n’était pas adapté aux EPCI dans lesquels la densité urbaine est faible et le nombre de communes élevé, puisque cette situation conduit de facto à inclure dans la ZFE-m des communes rurales pour lesquelles le dispositif a moins de sens et où la mise en œuvre est beaucoup plus complexe. Une autre agglomération a quant à elle souligné que l’effet pervers de cette maille de décision était susceptible de renforcer le déclassement de l’attractivité des centres villes au détriment des zones commerciales périphériques.
 
@@ -1048,7 +1002,6 @@ Le tableau ci-après résume schématiquement les différents régimes de ZFE-m 
 [^1]: 1 Prévus à l’article D. 2213-1-0-5 du code général des collectivités territoriales. 2 Le seuil fixé pour les dioxydes d’azote est de 40 μg/m3 aux termes de l’article L. 221-1 du code de l’environnement.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 <!-- tableau id=p050-t056 pages=50 -->
 |  | ZFE- m facultatives | ZFE –m obligatoires | ZFE –m obligatoires | ZFE –m obligatoires |
@@ -1060,7 +1013,6 @@ Le tableau ci-après résume schématiquement les différents régimes de ZFE-m 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 En tout état de cause, le déploiement, à plus grande échelle, des ZFE-m sur l’ensemble du territoire, avec plus d’une quarantaine d’agglomérations concernées risque, à court-terme, de poser des difficultés de lisibilité pour les usagers.
 
@@ -1073,7 +1025,6 @@ Ces difficultés vont sans aucun doute prendre de l’ampleur avec la multiplica
 Afin de permettre un déploiement concerté des ZFE-m en cours avec celles à venir, la commission propose d’anticiper le déploiement du dispositif à plus grande échelle, par l’organisation de conférences régionales visant à mieux articuler les dispositifs entre eux. À cet égard, la maille régionale semble être la plus pertinente pour effectuer ce travail de coordination, compte tenu non seulement des compétences dévolues aux régions en matière de développement économique, mais aussi en matière de mobilité. Plus ciblée qu’une règle unique qui serait définie à l’échelle nationale, ce temps de concertation permettrait en outre de tenir compte des contextes locaux et de définir des règles adaptées en fonction des caractéristiques propres à chaque territoire, dans le respect du principe de libre administration des collectivités territoriales. À titre d’exemple, elles pourraient être l’occasion, dans les régions transfrontalières, d’examiner les modalités de mise en œuvre des ZFE-m retenues dans les pays voisins.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 ## PROPOSITION 2 : Garantir un déploiement concerté des ZFE-m, par le biais de conférences régionales chargées de mieux coordonner leurs modalités de mise en œuvre.
 
@@ -1092,7 +1043,6 @@ D’une part, l’information du public a fait défaut : de nombreux acteurs reg
 Au-delà de la seule question de l’information, l’accompagnement financier de l’État dans le déploiement de la ZFE-m se révèle à ce stade largement sous-dimensionné. Une enveloppe de 150 millions d’euros, entièrement déléguée aux préfets, est prévue dans le cadre du Fonds vert lancé en janvier 2023 ; pour autant, cette aide est d’une part bien trop tardive au regard des calendriers de restriction de circulation prévus et, d’autre part, très insuffisante compte tenu des besoins.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 L’accompagnement au déploiement de ZFE-m dans le cadre du Fonds d’accélération de la transition écologique dans les territoires
 
@@ -1119,7 +1069,6 @@ Source : DGEC
 [^32]: 32 des 43 territoires éligibles, dont les 11 territoires ayant déjà instauré une ZFE-m ont déposé a minima une demande de subventions au titre du Fonds vert. Le nombre de dossiers déposés s’élève à 146 et le montant cumulé des aides s’établit à 117 millions d’euros, pour un montant total de coûts des projets de 251 millions d’euros (soit un taux de subvention moyen demandé à 47 %. Ces chiffres concernent des dossiers à ce stade majoritairement déposés ou en cours d’instruction. Les statistiques concernant les dossiers acceptés devraient être moins élevés, en raison notamment du retrait de dossiers potentiellement non éligibles ou de taux de subvention accordés inférieurs aux taux demandés.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 D’après l’Association des petites villes de France (APVF), les montants alloués dans le cadre du Fonds vert « s’avèrent faibles au regard des investissements conséquents générés ». L’APVF indique à titre d’illustration qu’ils ne sont parfois même pas suffisants pour financer les panneaux signalant l’entrée dans une ZFE-m. Au total, malgré les moyens déployés par l’État, le reste à charge supporté par les collectivités territoriales reste trop conséquent.
 
@@ -1144,7 +1093,6 @@ Les sanctions prévues en cas de non-respect des règles fixées en ZFE-m sont p
 [^1]: 1 Articles R. 318-2 et R. 411-19-1 du code de la route.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Ces sanctions sont punies des amendes prévues pour les contraventions de troisième classe (68 euros) concernant les véhicules particuliers, les véhicules utilitaire légers et les deux ou trois roues. S’agissant des poids lourds, bus et autocars, ces sanctions sont punies des amendes prévues pour les contraventions de quatrième classe (135 euros). Compte tenu des amendes encourues, et comme le relève l’APVF, une campagne de sensibilisation est d’autant plus indispensable pour prévenir les usagers des ZFE-m qu’ils s’exposent à des sanctions.
 
@@ -1161,7 +1109,6 @@ La mise en œuvre de ces dispositifs doit être autorisée par arrêté du repr�
 [^1]: 1 Article 86 de la loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 À la suite de nombreux reports, le Ministère de la transition écologique prévoit à ce jour un déploiement de cet outil d’ici le deuxième semestre 2024. Cette échéance correspond à environ quatre années de retard par rapport à l’horizon initialement prévu. Cette situation est de nature à décrédibiliser les règles prévues dans les différentes ZFE-m. D’après une agglomération ayant déjà mis en œuvre une ZFE-m, « sans dispositif de contrôle efficace, les ZFE ont toutes les chances de s’apparenter à un simulacre d’action publique ».
 
@@ -1172,7 +1119,6 @@ En définitive, seules quelques agglomérations ont indiqué opérer des contrô
 Au-delà du retard pris par l’État pour déployer le contrôle automatisé, il apparaît, en creux, que compte tenu des entrées en vigueur très rapides et rapprochées de certaines restrictions de circulation – qui sont susceptibles de restreindre l’accès d’un grand nombre de véhicules – la plupart des agglomérations ont donné consigne de ne pas procéder au contrôle manuel ni à la verbalisation en cas de non-respect des règles fixées en ZFE-m.  La Métropole Nice Côte d’Azur a ainsi fait le choix de ne pas verbaliser le non-respect des règles de la ZFE-m.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 En définitive, la mise en œuvre souvent précipitée des ZFE-m, compte tenu du calendrier très resserré fixé à l’échelle nationale, conduit à ne pas en contrôler les règles ce qui, de facto, en réduit non seulement l’efficacité, mais aussi la crédibilité.
 
@@ -1191,7 +1137,6 @@ D’ici quelques années, la proportion de véhicules dont l’accès aux ZFE-m 
 D’après les chiffres fournis par la DGEC, et en prenant en compte les restrictions actuellement en vigueur, 7 % des véhicules particuliers se trouvant à l’intérieur des unités urbaines des 11 ZFE-m en vigueur seraient concernés par ces restrictions, soit plus de 560 000 véhicules particuliers. Le tableau suivant présente la proportion des véhicules au sein de l’unité urbaine concernés par les règlementations en vigueur dans chaque agglomération.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 <!-- tableau id=p058-t099 pages=58 -->
 | Agglomération | Proportion des véhicules particuliers au sein de l’unité urbaine, pouvant être concernés par les restrictions de circulation actuellement en vigueur au sein de la ZFE | Nombres de véhicules particuliers au sein de l’unité urbaine, pouvant être concernés par les restrictions de circulation actuellement en vigueur au sein de la ZFE |
@@ -1212,7 +1157,6 @@ D’après les chiffres fournis par la DGEC, et en prenant en compte les restric
 Cela étant dit, les restrictions actuellement en vigueur ne concernent à ce stade pas les véhicules classés Crit’air 3. Or, le schéma de restriction de circulation applicable aux ZFE-m dépassant de manière régulière les normes de qualité de l’air prévoit l’interdiction des véhicules classés Crit’air 3 et plus d’ici le 1er janvier 2025, c’est-à-dire d’ici un an et demi. De plus, la plupart des 11 ZFE-m déjà en vigueur envisagent des restrictions de circulation s’appliquant aux véhicules particuliers classés Crit’air 3 à compter de 2025.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 D’après la DGEC, et toujours concernant les unités urbaines des 11 ZFE-m existantes, la composition du parc automobile est la suivante.
 
@@ -1245,7 +1189,6 @@ Au demeurant, ce ratio ne concerne que les véhicules particuliers des unités u
 La proportion des véhicules particuliers non classés (3 %), des véhicules classés Crit’air 5 (1,5 %), Crit’air 4 (7,5 %) et Crit’air 3 (22 %) dans le parc national étant plus élevée qu’en ZFE-m, il est donc à craindre que la proportion des véhicules concernés par les restrictions de circulation soit en réalité plus importante encore.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Les graphiques ci-après présentent la composition du parc existant pour les voitures particulières (38 millions), véhicules utilitaires légers (6 millions), et poids lourds (616 000)1.
 
@@ -1282,7 +1225,6 @@ Au total, 34 % du parc national de véhicules particuliers sera donc concerné p
 [^1]: 1 Source : réponse de la DGEC au questionnaire écrit du rapporteur.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Au total, 42 % du parc national de VUL est donc classé Crit’air 5 à 3 ou non classés. En y ajoutant les véhicules classés Crit’air 2 dont l’interdiction est prévue par certaines agglomérations dans les prochaines années (cf. supra), c’est 96 % du parc national de VUL qui serait concerné par des restrictions.
 
@@ -1325,7 +1267,6 @@ a) ZFE-m : un calendrier qui se heurte au rythme naturel du renouvellement des f
 Le calendrier d’entrée en vigueur des différentes étapes du schéma de restriction de la circulation prévu par la loi « Climat et résilience » apparaît difficilement réalisable au regard du stock de véhicules à renouveler : d’ici à 2025, l’interdiction des véhicules classes Crit’air 3 nécessiterait le remplacement de près de 13 millions de voitures, de 2,5 millions de véhicules utilitaires légers (VUL) et de plus de
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 230 000 poids lourds (PL) sur le parc national, au profit, en priorité, de véhicules éligibles à la vignette verte (électriques et hydrogènes) ou à la vignette Crit’air 1 (gaz, hybrides rechargeables, voitures et VUL à essence Euro 5 et 6 et PL à essence ou biodiesel Euro VI).
 
@@ -1338,7 +1279,6 @@ Ce calendrier nécessiterait une très forte accélération du rythme d’évolu
 Source : DGEC
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Source : DGEC
 
@@ -1351,7 +1291,6 @@ Selon la Plateforme automobile (PFA), le renouvellement « naturel » du parc au
 La FNTR a, pour sa part, quant à elle indiqué que, dans la mesure où le taux de renouvellement annuel du parc pour les VUL et les poids lourds est compris entre 5 % et 7 %, 15 à 20 ans seraient nécessaires pour renouveler le parc existant. La fédération précise : « Avec 100 % de véhicules neufs vendus des aujourd’hui, nous pouvons estimer que le parc existant serait propre à horizon 2040. Malheureusement, aujourd’hui, le renouvellement de ce parc se fait avec des véhicules éligibles aux vignettes Crit’air 1 ou E dans seulement 1 % des cas. La lecture de ces chiffres fait naître un constat évident : le renouvellement naturel du parc ne suffira pas à répondre dans les temps aux contraintes des ZFE-m et, surtout, aux enjeux de dépollution du parc ».
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 De nombreux acteurs entendus par le rapporteur ont fait part de leurs doutes quant à la possibilité pour les entreprises de convertir leur flotte dans des délais aussi courts.
 
@@ -1370,7 +1309,6 @@ D’une part, certains secteurs d’activité rencontrant des besoins spécifiqu
 D’autre part, le développement d’une offre de véhicules électriques française va constituer un enjeu essentiel au cours des prochaines années. Le graphique ci-dessous illustre le décalage estimé entre la demande de véhicules électriques en France et l’offre industrielle française à horizon 2025.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Source : Transport & environnement
 
@@ -1385,7 +1323,6 @@ S’agissant des motorisations électriques, la FNTR a indiqué que, si d’apr�
 S’agissant de l’offre GNV et bio GNV, la FNTR indique que si l’offre de véhicules est existante et mature, de nombreux constructeurs préfèrent orienter leur stratégie de moyen terme vers les motorisations électriques limitant ainsi la disponibilité de l’offre de véhicules au GNV et bioGNV.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 S’agissant de l’hydrogène, la FNTR estime que l’offre n’est pas disponible aujourd’hui et qu’elle restera restreinte à court terme, compte tenu des délais nécessaires à l’émergence de la filière.
 
@@ -1402,7 +1339,6 @@ La fédération professionnelle des entreprises du recyclage (Federec), dont pr�
 En outre, les délais de livraison des véhicules lourds à énergie alternative sont relativement longs, ce qui contraint également la capacité des professionnels à convertir leur parc. Selon l’Union des entreprises de transport et de logistique de France (TLF), il n’est pas rare qu’ils dépassent 15 mois pour certaines motorisations. D’après la Fédération nationale des transports de voyageurs (FNTV), les délais de livraison des véhicules se sont allongés, « encore plus fortement en cette période de pénurie de matières premières et de semi-conducteurs ».
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Certains secteurs d’activité ayant recours à des véhicules légers rencontrent également des délais de livraison particulièrement longs, faute d’une offre de véhicules propres disponible en quantités suffisantes. Par exemple, la fédération des enseignants et auto-écoles d’avenir (FENAA) fait part de difficultés rencontrées par les enseignants de la conduite pour acquérir des véhicules propres à double commande : « Si le parc est en voie de verdissement, la majorité de nos enseignants partenaires continuent d’utiliser des véhicules thermiques [...]. Face à la demande, les constructeurs automobiles rallongent leurs délais de livraisons, atteignant jusqu’à une année d’attente. L’industrie n’est pas en mesure de répondre à la demande grandissante, rendant de fait difficile la transition pour nos enseignants. »
 
@@ -1417,7 +1353,6 @@ S’il ne s’agit aucunement d’un sondage représentatif de la population fra
 [^1]: 1 Précision méthodologique : cette consultation reposait sur le volontariat.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Dans ce cadre, le coût d’acquisition des véhicules propres a été présenté comme le principal obstacle à la mise en œuvre des ZFE-m par les participants (à 77 % pour les particuliers et à 58 % pour les professionnels). Ce point semble particulièrement problématique concernant les véhicules éligibles à la vignette verte (électriques ou hydrogènes) et pour les véhicules gaz et hybrides rechargeables (Crit’air 1).
 
@@ -1436,7 +1371,6 @@ Source : PFA
 Le rapporteur n’a pas pu recueillir de données précises concernant l’écart de coût à l’acquisition entre un véhicule à deux-roues électrique et son équivalent thermique. La Fédération française des motards en colère a cependant indiqué qu’« il existe effectivement une offre mais très réduite, inadaptée à certains usages (autonomie insuffisante) et inaccessible financièrement sauf pour les modèles d’entrée de gamme, de qualité discutable. »
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 - Pour les professionnels
 
@@ -1459,7 +1393,6 @@ Pour faciliter l’acquisition de véhicules propres, les particuliers et profes
 [^1]: 1 Rapport d’information n° 604 (2020-2021) de Nicole Bonnefoy et Rémy Pointereau sur le transport de marchandises face aux impératifs environnementaux, 19 mai 2021.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 (a) Les aides à l’acquisition de véhicules propres nationales
 
@@ -1486,7 +1419,6 @@ Sont également éligibles à la prime les camionnettes peu polluantes (électri
 [^1]: 1 Articles D. 251-1 et suivants du code de l’énergie. 2 Articles D. 251-4 et suivants du code de l’énergie 3 Sont considérés comme « gros rouleurs » les personnes pour lesquelles la distance domicile-travail est supérieure à 30 kilomètres ou effectuant plus de 12 000 kilomètres par an dans le cadre de leur activité professionnelle avec un véhicule personnel.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 En outre, une majoration de 1 000 € est accordée lorsque le bénéficiaire habite ou travaille dans une commune dont une partie au moins est située dans une ZFE-m. Lorsqu’une aide similaire est attribuée par une collectivité territoriale située dans la ZFE-m, la majoration de 1 000 € versée par l’État est augmentée du même montant que l’aide de la collectivité territoriale, dans la limite de 2 000 € (mécanisme dit de « surprime ZFE-m »). Le bénéficiaire peut ainsi obtenir jusqu’à 3 000 € de surprime au total.
 
@@ -1517,7 +1449,6 @@ Il est accessible aux personnes physiques et morales domiciliées dans ou à pro
 [^1]: 1 Source : site internet du MTE.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Sont éligibles à ce prêt les voitures et camionnettes de moins de 2,6 tonnes dont les émissions de dioxyde de carbone sont inférieures ou égales à 50 gCO2/km1.
 
@@ -1544,7 +1475,6 @@ L’encadré ci-après présente les aides à l’acquisition mises en place par
 [^1]: 1 Décret n° 2022-615 du 22 avril 2022 relatif à l’expérimentation d’un prêt ne portant pas intérêt pour financer l’acquisition d’un véhicule dont les émissions de dioxyde de carbone sont inférieures ou égales à 50 grammes par kilomètre 2 Article 39 decies A du code général des impôts 3 https://www.senat.fr/amendements/commissions/2020-2021/551/Amdt_COM-83.html
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Focus sur les aides à l’acquisition de véhicules propres proposées au sein de quatre ZFE-m imposées par la LOM
 
@@ -1575,7 +1505,6 @@ Le Grand Reims a notamment mis en place une aide ciblant les particuliers domici
 Source : réponses des agglomérations concernées au questionnaire écrit du rapporteur
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Les aides mises en place par les EPCI ayant institué une ZFE-m peuvent être complétées par des aides proposées par d’autres collectivités territoriales, notamment les régions qui proposent parfois des aides à l’acquisition de véhicules propres à destination des entreprises. À titre d’illustration, la région « Grand Est »1 propose un chèque vert pouvant notamment contribuer à l’acquisition d’un véhicule propre par une entreprise, d’un montant de 50 % du coût du véhicule hors taxe, dans le respect d’un plafond de 5 000 €.
 
@@ -1598,7 +1527,6 @@ référence par part serait inférieur ou égal à 16 333 € (6e décile) pourr
 [^1]: 1 Source : site internet de la Région Grand Est.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Selon une étude du CSA réalisée pour l’Association éco-entretien sur les ZFE-m en 2022, plus d’un tiers des personnes dont le véhicule est concerné par les restrictions de circulation ne serait pas capable d’allouer un budget à l’achat d’un nouveau véhicule. Seuls 14 % des répondants pourraient allouer plus de 20 000 € à un tel achat.
 
@@ -1621,7 +1549,6 @@ Or, de nombreux acteurs entendus par le rapporteur ont souligné l’insuffisanc
 [^1]: 1 Source : site internet de l’Avere-France. 2 En 2020, Barbara Pompili, ministre de la transition écologique, et Jean-Baptiste Djebbari, ministre délégué en charge des transports, avaient annoncé un objectif de déployer 100 000 bornes de recharge sur le territoire en 2021.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 De même, la société Uber a précisé que « le déploiement de bornes de recharge est actuellement insuffisant, lorsque l’on estime qu’un chauffeur VTC doit recharger son véhicule une à deux fois par jour ».
 
@@ -1636,7 +1563,6 @@ La proposition de règlement européen sur le déploiement d’une infrastructur
 Interdire de la circulation des plus grandes métropoles près d’un tiers des véhicules qui les traversent quotidiennement, et qui plus est les véhicules les plus anciens, dans un délai d’un an et demi, risque inévitablement de creuser des fractures sociales et territoriales déjà importantes.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 À l’occasion de l’examen du projet de loi « Climat et résilience », le Sénat, à travers la voix de son rapporteur, Philippe Tabarot, s’était d’ailleurs particulièrement inquiété du caractère irréalisable du calendrier de restriction de circulation imposé aux ZFE-m, susceptible de susciter l’incompréhension, voire des crispations chez nos concitoyens.
 
@@ -1655,7 +1581,6 @@ Ensuite, le fait de disposer de solutions alternatives satisfaisantes à l’usa
 [^1]: 1 Lien vers l’Essentiel présentant les résultats de cette consultation en ligne. Ce document figure en Annexe 1 du présent rapport.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Enfin, on constate que les répondants ont exprimé des ressentis différents sur la mise en œuvre des ZFE-m selon leur catégorie socio-professionnelle. Les cadres et les étudiants se sont montrés plus favorables que la moyenne observée au dispositif que les employés, les ouvriers, les artisans et commerçants et les retraités.
 
@@ -1698,7 +1623,6 @@ consultation en ligne
 « Il y a une discrimination flagrante entre les différents citoyens. C’est une machine à exclure. Il y a ceux qui ont les moyens de suivre la technologie requise et les autres. »
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 - Question « Quelles sont vos recommandations pour améliorer l’acceptabilité sociale des ZFE-m ? »
 
@@ -1721,7 +1645,6 @@ Dans certaines zones, la part de véhicules concernés par les restrictions de c
 En outre, cette situation conduit également à faire peser la contrainte sur les ménages qui ne disposent pas d’alternative satisfaisante et qui sont de fait plus dépendants de leur véhicule. La Fédération nationale des associations d’usagers des transports (FNAUT) rappelle ainsi qu’« au cours des dernières décennies, le développement de la périurbanisation a conduit certaines populations à habiter dans les zones les moins denses des aires urbaines. De ce fait, l’accès à certains centres commerciaux ou zones d’activité, mal desservis en transport collectif, nécessite le recours à un véhicule particulier. » En définitive, d’après l’APVF : « faute d’alternatives suffisantes au tout-voiture, de nombreux habitants de territoires ruraux et périurbains se sentent ainsi “pris au piège” face au déploiement des ZFE ».
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Au total, il apparait que les ZFE-m, faute de dispositifs d’accompagnement suffisants, vont affecter en premier lieu des ménages modestes qui, pour certains, se sont installés en périphérie des métropoles en raison du prix élevé des loyers, dans des zones où les transports collectifs sont bien souvent moins développés qu’en agglomération1. De nombreux ménages pourraient en effet être exclus de l’accès aux cœurs de ville pour travailler ou pour d’autres raisons (services publics, loisirs, etc.). Or, Comme le relève l’APVF, 25 à 30 % des emplois des agglomérations sont occupés par des personnes qui n’y habitent pas. Cette situation peut s’apparenter à une « triple peine » pour une partie de la population.
 
@@ -1732,7 +1655,6 @@ D’une part, en matière de qualité de l’air, certains acteurs ont souligné
 [^1]: 1 L’accessibilité insuffisante de la métropole depuis les zones périurbaines ou rurales avoisinantes est d’ailleurs le deuxième obstacle le plus mentionné par les répondants (particuliers) à la consultation en ligne.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 D’autre part, l’entrée en vigueur de restrictions de circulation s’appliquant aux véhicules utilitaires légers ou encore aux poids lourds est susceptible créer une tension sur le prix de différents produits et services, étant entendu qu’il n’est pas toujours possible d’envisager une alternative satisfaisante au recours à de tels véhicules. Ainsi, d’après la Chambre des métiers et de l’artisanat de la région Île-de-France, l’instauration de la ZFE-m dans la Métropole du Grand Paris affectera l’activité des artisans et plus largement des TPE et des PME sur plusieurs aspects :
 
@@ -1749,7 +1671,6 @@ D’autre part, l’entrée en vigueur de restrictions de circulation s’appliq
 En l’état actuel des choses, le déploiement des ZFE-m tel, qu’il est conduit aujourd’hui, soulève un grand nombre de difficultés et devrait, si les calendriers de restrictions étaient maintenus en l’état, alimenter un creusement des fractures sociales et territoriales, comme l’avait d’ailleurs bien identifié le Sénat et la commission par la voix de son rapporteur en 2021, lors de l’examen de la loi « Climat et résilience ». Cette situation impose de prendre de toute urgence des décisions courageuses pour accompagner les changements de comportement, d’une part, et rendre les calendriers de mise en œuvre plus réalistes d’autre part.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 ## III. SORTIR DE L’IMPASSE : SYNCHRONISER L’ACCOMPAGNEMENT DES USAGERS AVEC L’ENTRÉE EN VIGUEUR DES RESTRICTIONS DE CIRCULATION
 
@@ -1778,7 +1699,6 @@ Deuxièmement, le bonus écologique ne tient pas compte du lieu de résidence de
 Or, l’étude réalisée par l’Ademe en 2020 sur plusieurs ZFE-m mises en place en Europe démontre que les aides et mesures d’accompagnement sont plus efficaces lorsqu’elles ciblent les publics auprès desquels l’acceptabilité du dispositif est la plus faible. Prenant l’exemple de la zone à trafic limitée (« Area C ») instaurée dans le centre-ville de Milan, cette étude indique que « la relation entre l’acceptabilité et la distance par rapport à l’Area C est importante, mais pas linéaire. Le maximum d’acceptabilité se situe à l’intérieur de l’Area C où les avantages sont les plus importants. À l’extérieur de cette zone, l’acceptabilité en fonction de la distance au centre est en forme de U : elle est plus faible dans les zones semi-centrales, où les problèmes de circulation se concentrent, mais la dépendance au centre reste élevée, puis cette acceptabilité augmente, montrant que les relations des citoyens avec l’hyper centre-ville deviennent plus rares et donc moins limitées par la tarification. »
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Compte tenu des enjeux d’accessibilité urbaine aigus rencontrés par les personnes vivant à distance des agglomérations, le rapporteur juge nécessaire de renforcer les aides à l’achat de véhicules propres les concernant.
 
@@ -1793,7 +1713,6 @@ C’est pourquoi le rapporteur propose de modifier le bonus écologique sur plus
 - S’agissant de la prime à la conversion, le barème actuel comporte plusieurs seuils en fonction du niveau de revenus, situés au niveau des 2e et 5e déciles. Les 9e et 10e déciles ne sont pas éligibles au dispositif. Une majoration est possible pour les personnes résidant en ZFE-m ou dont le lieu de travail y est implanté, à hauteur de 1 000 €.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 En outre, comme indiqué précédemment, les ménages se voyant attribuer une aide similaire par une collectivité territoriale située dans la ZFE-m peuvent bénéficier de la part de l’État d’une « surprime » du même montant que l’aide de la collectivité territoriale, dans la limite de 2 000 €. En pratique, ce système de « surprime » a pour effet de creuser l’écart en termes de reste à charge entre les personnes résidant dans une commune de la métropole et celles résidant à l’extérieur de celle-ci, au détriment de ces dernières qui  disposent pourtant de peu d’alternatives à la voiture.
 
@@ -1812,7 +1731,6 @@ Lors de la réunion de la commission mixte paritaire le 12 juillet 20212, la por
 [^1]: 1 Présentation de la feuille de route gouvernementale, 26 avril 2023. 2 Rapport n° 766 (2020-2021) de Mme Marta de CIDRAC, sénatrice, MM. Pascal MARTIN, sénateur, Philippe TABAROT, sénateur, Mme Sophie PRIMAS, sénateur et M. Jean-René CAZENEUVE, député, fait au nom de la commission mixte paritaire, déposé le 12 juillet 2021.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Extrait du rapport de commission mixte paritaire sur le projet de loi
 
@@ -1839,7 +1757,6 @@ D’après le ministère de la transition écologique, les projets de convention
 [^1]: 1 Décret n° 2022-615 du 22 avril 2022 relatif à l’expérimentation d’un prêt ne portant pas intérêt pour financer l’acquisition d’un véhicule dont les émissions de dioxyde de carbone sont inférieures ou égales à 50 grammes par kilomètre. 2 https://www.senat.fr/compte-rendu-commissions/20 230 508/atdd.html#toc3
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Enfin, l’absence de garantie financière de l’État sur les prêts délivrés n’est pas de nature à inciter les établissements de crédit et sociétés de financement à recourir au dispositif.
 
@@ -1856,7 +1773,6 @@ Ce prêt à taux zéro pourrait également être opportunément étendu aux auto
 [^1]: 1 Rapport d’information n° 636 (2022-2023), Bilan annuel d’application des lois au 31 mars 2023, 24 mai 2023. 2 Rapport d’information n° 604 (2020-2021) du 19 mai 2021, « Transport de marchandises : se donner les moyens d’une transition nécessaire », de Mme Nicole Bonnefoy et M. Rémy Pointereau, fait au nom de la commission de l’aménagement du territoire et du développement durable.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Les professionnels pourront en outre bénéficier du prêt à taux zéro dédié aux véhicules légers dont le présent rapport propose de renforcer la portée.
 
@@ -1881,7 +1797,6 @@ Deuxièmement, une prime à la conversion peut être utilisée pour l’acquisit
 Le coût d’acquisition élevé des véhicules propres justifie de favoriser l’émergence d’une offre d’occasion plus accessible. C’est pourquoi le rapporteur préconise de rendre tous les véhicules Crit’air 1 d’occasion éligibles au bonus écologique, à la fois pour les personnes physiques et pour les personnes morales, et de tripler le montant de l’aide en vigueur pour l’achat d’une voiture ou camionnette d’occasion, pour passer de 1 000 € à 3 000 €.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 La revalorisation du bonus écologique pour les véhicules d’occasion apparaît d’autant plus opportune que, comme le souligne Mobivia, entreprise spécialisée dans la réparation rapide, l’entretien et l’équipement automobile, plus de la moitié des automobilistes achètent leur véhicule d’occasion, et que l’offre de véhicules d’occasion éligibles à la vignette verte ou classés Crit’air 1 demeure très onéreuse et inabordable pour de nombreux ménages.
 
@@ -1898,7 +1813,6 @@ Néanmoins, la DGEC précise que, d’un point de vue financier, l’intérêt d
 En tout état de cause, cette technologie semble susciter l’intérêt de certains professionnels. Selon l’entreprise REV Mobilités, une étude réalisée par la MAPA Assurance auprès de ses sociétaires indique que près d’un artisan sur deux serait intéressé par le rétrofit, dont 22 % à court terme. En outre des avantages financiers, le rétrofit peut présenter des bénéfices environnementaux, puisqu’il permet de réemployer des véhicules encore fonctionnels plutôt que de les mettre au rebut au profit de véhicules neufs.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Afin d’encourager le recours à cette pratique, la prime au rétrofit1 électrique a été instituée au niveau national.
 
@@ -1921,7 +1835,6 @@ PROPOSITION 5 : Favoriser la conversion du parc de véhicules existant, en :
 [^3]: 3 Article 39 decies A du code général des impôts.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 c) Améliorer la lisibilité du système d’aides nationales et locales
 
@@ -1954,7 +1867,6 @@ D’après le Secours catholique, les aides ne sont pas accessibles aux plus pr�
 - L’ensemble des aides cumulées (État, territoires de ZFE-m, territoires voisins impactés, régions, etc.) doit être versée préalablement au renouvellement du véhicule, sans nécessiter une multiplicité de démarches pour les obtenir, mais avec une garantie que les aides seront utilisées pour ce renouvellement
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Les demandes concernant les dispositifs nationaux d’aide à l’achat (bonus écologique et prime à la conversion) sont centralisées sur le site internet de l’Agence de services et de paiement (ASP). La DGEC a indiqué qu’une réflexion avait été lancée pour intégrer à cette plateforme les aides des collectivités locales qui souhaiteraient s’engager dans un guichet unique. Aujourd’hui, seule la métropole du Grand Paris est incluse dans ce dispositif, mais des discussions seraient en cours avec d’autres métropoles.
 
@@ -1969,7 +1881,6 @@ La question de l’avance de l’aide1 (bonus et prime à la conversion) par le 
 [^1]: 1 En pratique, l’avance de l’aide consiste, pour le concessionnaire, à déduire le montant du bonus ou de la prime à la conversion du prix de vente du véhicule. Pour la mettre en œuvre, le concessionnaire doit être conventionné avec l’Agence de services et de paiement (ASP), qui lui remboursera ensuite l’avance.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 ## 2. Accélérer le développement du report modal et des alternatives à l’autosolisme
 
@@ -1986,7 +1897,6 @@ C’est pourquoi, en prévision de l’entrée en vigueur des futures restrictio
 [^1]: 1 Déclaration de Mme Élisabeth Borne, Première ministre, sur la remise du rapport du Conseil d’orientation des infrastructures et le plan d’avenir pour les transports et notamment le développement du transport ferroviaire avec une enveloppe de 100 milliards d’euros d’ici 2040, Paris le 24 février 2023.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 Ce renforcement des moyens consacrés aux modes collectifs et aux modes doux doit concerner aussi bien les aménagements d’infrastructures dédiées que le renouvellement des flottes.
 
@@ -2001,7 +1911,6 @@ Une telle évolution suppose en outre d’intégrer la question de l’air dans 
 En outre, la commission recommande de soutenir l’acquisition d’autobus peu polluants et de reconduire l’appel à projet « Écosystème des véhicules lourds électriques » ainsi que les appels à projets de transports collectifs en site propre (TCSP). D’après l’Union des transports publics et ferroviaires (UTP), ces derniers « ont fait leurs preuves par l’effet levier qu’ils génèrent sur l’investissement local (extension de ligne ou création de lignes nouvelles) ». En outre, de lourds investissements doivent être envisagés, à la fois pour la création de voies réservées destinées aux transports publics entre les périphéries et les ZFE-m et en faveur du déploiement de parking relais. D’après l’UTP, le retard de la France en la matière est significatif et seule la moitié, voire même le tiers des besoins seraient satisfaits. Il existerait en outre un risque de saturation de certains parkings qui ne pourront supporter le report d’un trop grand nombre d’utilisateurs à l’entrée des ZFE-m. Cette situation plaide, en lien avec la position de France urbaine, en faveur d’un déploiement de parkings relais et de pôles d’échanges multimodaux dans des zones plus éloignées.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Une attention particulière doit être accordée aux territoires péri-urbains et ruraux, dans lesquels les alternatives aux véhicules individuels sont bien souvent insuffisantes. D’après France urbaine en effet, plus de 50 % des mobilités dans une ZFE-m viennent de plus d’une demi-heure, c’est-à-dire de l’extérieur de cette zone. Or, d’après l’APVF, « ces dernières décennies, les investissements pour les services de transports collectifs se sont surtout développés dans le cœur des métropoles, au détriment des périphéries. Or, c’est bien dans les liaisons entre petites villes périphériques et grandes villes que les enjeux sont les plus importants ». Ce constat trouve également à s’appliquer concernant le vélo, comme le rappelle la Fédération française des usagers de la bicyclette (FUB) : « si des villes centres ont un climat cyclable plutôt favorable à l’usage du vélo grâce à des politiques d’apaisement de l’espace public et la construction de réseaux cyclables, le climat cyclable se dégrade rapidement dans les proches et lointaines banlieues ».
 
@@ -2012,7 +1921,6 @@ Au-delà des investissements en matière d’infrastructures et de matériels ro
 ## Le développement de l’autopartage constitue un levier intéressant pour décarboner les mobilités, en particulier pour les ménages les plus modestes.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 L’entreprise d’autopartage Getaround rappelle que, dans un contexte où plus de 75 % des trajets effectués en voiture se font avec un passager seul dans le véhicule à l’heure actuelle, l’autopartage permettait de supprimer 10 000 à 19 000 kilomètres en voiture personnelle par an. L’association des acteurs de l’autopartage (AAA) souligne en outre la complémentarité de l’autopartage de transport avec les modes propres, en indiquant que « les utilisateurs d’autopartage ont plus recours aux transports publics (+ 18 %), au vélo (+ 22 %) et à la marche (+ 38 %) ». De ce fait, l’Ademe indiquait, dans son enquête nationale sur l’autopartage en 2022, que l’autopartage est un « déclencheur de multimodalité ». Dans le même esprit, la pratique du covoiturage est à encourager pour repenser les mobilités de personnes dans le cadre de la mise en œuvre des ZFE-m. Comme l’a rappelé Ecov, opérateur de lignes de covoiturage, « cela est trivial, mais un véhicule “crit’air 3” transportant trois personnes sera moins polluant que trois véhicules “crit’air 1” transportant une personne chacun. Par ailleurs, trois personnes transportées par un véhicule réduisent l’espace occupé, la congestion, la consommation d’énergie, la pollution associée à l’usure des pneus et au freinage etc. Pour atteindre son but, la politique publique de ZFE-m devrait avoir une vision systémique de la performance écologique de la mobilité du territoire, bien au-delà de la ZFE-m. »
 
@@ -2025,7 +1933,6 @@ En France, la prime à la conversion permet uniquement de financer l’acquisiti
 [^1]: 1 De 500 à 900 euros en fonction des revenus et du statut de la personne concernée.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 D’autres dispositifs destinés à accompagner les particuliers dans la transition de leurs mobilités quotidiennes méritent d’être mis en avant, tels que le « conseil en mobilité décarbonée » mis en œuvre par l’Agence du climat de l’Eurométropole de Strasbourg, qui vise à identifier des alternatives à l’usage de la voiture individuelle pour les usagers.
 
@@ -2038,7 +1945,6 @@ B. ASSOUPLIR LE CALENDRIER DES RESTRICTIONS DE CIRCULATION
 À l’occasion de l’examen du projet de loi « Climat et résilience », le Sénat, à travers la voix de son rapporteur Philippe Tabarot, avait alerté sur le caractère irréaliste du calendrier d’entrée en vigueur des restrictions de circulation pour les ZFE-m « LOM » concernées par des dépassements des normes de qualité de l’air. Il avait ainsi adopté, sur la proposition du rapporteur, un amendement visant à reporter l’entrée en vigueur du schéma de restrictions de circulation s’y appliquant, en décalant de 2025 à 2030 la date d’interdiction des véhicules classés Crit’air 3 et en supprimant les étapes intermédiaires, afin de laisser la possibilité aux agglomérations de choisir leur calendrier pour atteindre ce pallier.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 Les inquiétudes formulées par le Sénat lors de l’examen du projet de loi « Climat et
 
@@ -2065,7 +1971,6 @@ Plusieurs agglomérations pourtant volontaristes quant au calendrier de déploie
 [^1]: 1 https://www.senat.fr/amendements/commissions/2020-2021/551/Amdt_COM-1917.html 2 https://www.senat.fr/amendements/commissions/2020-2021/551/Amdt_COM-803.html 3 En l’occurrence, l’existence d’un prêt à taux zéro garanti par l’État et la mise en place effective du contrôle sanction automatisé.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 L’échéance fixée au 1er janvier 2025 d’interdiction de circulation des véhicules classés Crit’air 3 semble à ce jour particulièrement préoccupante en ce qu’elle concerne un grand nombre de véhicules. Or cette situation consistant à définir à l’échelle nationale des échéances trop rapprochées, et à laisser des collectivités en prise avec leur mise en œuvre concrète, ce qui les conduit, faute d’accompagnement suffisant, à décaler les étapes de déploiement de la ZFE, nuit à l’efficacité de la mesure, d’une part, et à sa crédibilité, d’autre part.
 
@@ -2076,7 +1981,6 @@ Ce décalage dans le temps permettrait en outre de synchroniser l’entrée en v
 Au demeurant, cette proposition s’inscrit dans une démarche de progressivité des entrées en vigueur des restrictions de circulation, qui est l’une des clés de réussite de la mise en œuvre d’une ZFE-m, comme le montrent plusieurs exemples européens. À titre d’illustration, la Zone de basses émissions (ZBE) bruxelloises a été créé en 2018 et, pourtant, le calendrier de restriction de circulation s’étend jusqu’en 2036. La ville de Milan prévoit également de mettre en œuvre des restrictions de circulation jusqu’en 2030, comme le résume le tableau ci-après. Cette progressivité est l’un des gages d’acceptabilité d’une ZFE-m.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 Calendrier d’évolution des restrictions de circulation dans la zone B de Milan
 
@@ -2103,7 +2007,6 @@ L’assouplissement nécessaire du calendrier proposé par la commission vise à
 [^1]: 1 Véhicules acquis après le 31 décembre 2018. 2 https://www.comune.milano.it/documents/20 126/696 294/Area_B+ %281535 359 330 748 %29.p df/eda52f27-24ba-23a9-59cc-dadafb19993d ?t=1551 459 125 554
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 ZFE-m de Nice : l’outil le plus pertinent pour améliorer
 
@@ -2134,7 +2037,6 @@ En complément, la métropole privilégie le déploiement de zones de réduction
 Pour ce qui concerne les agglomérations de plus de 150 000 habitants, dont la création est rendue obligatoire au plus tard le 1er janvier 2025 par la loi « Climat et résilience », plusieurs d’entre elles ont également indiqué que cette échéance leur semblait trop proche, voire même « impossible à tenir » et qu’un décalage du calendrier serait bienvenu, quand bien même les règles encadrant ces ZFE-m sont bien moins contraignantes. Certaines agglomérations ont en effet indiqué que la mise en place de la ZFE-m en 2025 ne coïncidait pas avec des échéances suffisantes pour le déploiement des modes alternatifs au véhicule individuel. Une agglomération a indiqué que cette situation « conduira à mettre en place le “bâton” avant même d’avoir pu développer les offres de mobilité alternative. Ce décalage des échéances ne pourra qu’amplifier le rejet de l’instauration de la ZFE par la population. »
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 C’est pourquoi la commission propose également de décaler cette échéance au plus tard au 1er janvier 2030. Là encore, ce report de l’échéance laisse la possibilité aux agglomérations souhaitant mettre en place une ZFE-m avant cette date de le faire.
 
@@ -2147,7 +2049,6 @@ Sur ce dernier point, certaines agglomérations ont indiqué au rapporteur que l
 Enfin, il convient de donner une visibilité aux professionnels concernant les restrictions qui seront appliquées, en particulier aux poids lourds et aux véhicules et engins spéciaux, qui ne disposent pas toujours, à ce stade, d’alternatives peu polluantes disponibles sur le marché. Ces véhicules, et notamment ceux utilisés pour le transport routier de marchandises, sont en outre régulièrement amenés à opérer sur des trajets de longue distance entre un grand nombre de ZFE-m.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 D’ores et déjà, il convient de noter que la très grande majorité des véhicules neufs mis en circulation pour  le transport routier de marchandises pour compte d’autrui respectent d’ores et déjà les normes EURO les plus récentes (c’est-à-dire les normes EURO VI). Il convient de noter que 53 % du parc des 615 000 poids lourds que compte la France est classé Crit’air 2. Aussi, et alors que certaines agglomérations prévoient des restrictions de circulation applicables aux véhicules lourds classés Crit’air 2 dès 2028, il parait matériellement impossible, qui plus est dans les conditions actuelles, de renouveler plus de la moitié de ce parc avant 2030. C’est pourquoi la commission propose, pour les véhicules lourds (et les engins ne disposant pas d’alternative peu polluante) d’autoriser leur circulation sur l’ensemble du territoire jusqu’au 1er janvier 2030.
 
@@ -2156,7 +2057,6 @@ Ce type de mesure a également été retenu par d’autres pays européens, à l
 Source : TLF
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 ## PROPOSITION 8 : Assouplir le calendrier de restrictions de circulation s’appliquant aux ZFE-m obligatoires pour le rendre plus réaliste :
 
@@ -2177,7 +2077,6 @@ L’entretien du véhicule peut en effet avoir une incidence sur la quantité de
 [^1]: 1 Cette association rassemble des fédérations et professionnels de l’après-vente automobile autour de la mise en place d’un label « éco-entretien ».
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Le contrôle technique des véhicules est encadré au niveau européen par une directive de 20141. Conformément à l’article R. 323-1 du code de la route, il a pour objet de vérifier que le véhicule est « en bon état de marche et en état satisfaisant d’entretien ». Il doit avoir lieu quatre ans après la mise en circulation du véhicule, puis tous les deux ans.
 
@@ -2194,7 +2093,6 @@ En France, l’article 65 de la loi relative à la transition énergétique2 pr�
 [^1]: 1 Directive 2014/45/UE du Parlement européen et du Conseil du 3 avril 2014 relative au contrôle technique périodique des véhicules à moteur et de leurs remorques, et abrogeant la directive 2009/40/CE. 2 Loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 Toutefois, ce dispositif n’a jamais été mis en œuvre, faute de publication du décret d’application qui aurait dû intervenir avant le 1er janvier 2017.
 
@@ -2211,7 +2109,6 @@ Le rapporteur souligne l’avantage de ce dispositif qui permet une meilleure pr
 ## - permettant à ces véhicules d’accéder aux ZFE-m de manière dérogatoire.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 # LISTE DES PROPOSITIONS
 
@@ -2238,7 +2135,6 @@ Proposition n° 5 : Favoriser la conversion du parc de véhicules existant, en :
 Proposition n° 6 : Instituer un guichet unique pour l’obtention des aides à l’acquisition de véhicules propres au niveau de chaque région, intégrant les aides nationales et locales.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Proposition n° 7 : Créer un choc d’offre de transports alternatifs à l’autosolisme (services express régionaux métropolitains, services de car express, pôles d’échanges multimodaux, etc.) articulés autour du dispositif de ZFE-m et définir de nouveaux dispositifs incitatifs au report modal (TVA à 5,5 % sur les transports collectifs et accès à des solutions alternatives de mobilité en cas de mise au rebut d’un véhicule polluant).
 
@@ -2257,7 +2153,6 @@ Proposition n° 9 : Individualiser le système de vignettes Crit’air en :
 - permettant à ces véhicules d’accéder aux ZFE-m de manière dérogatoire.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 # TRAVAUX EN COMMISSION
 
@@ -2278,7 +2173,6 @@ En l’état actuel des choses, on ne peut que craindre que la mise en place des
 L’actualité récente nous donne quelque part raison : la métropole de Lyon a récemment annoncé un report de deux ans de l’interdiction des véhicules Crit’air 2, compte tenu de l’insuffisance des mesures destinées au développement des alternatives aux véhicules polluants. Pas plus tard que la semaine dernière, Fabien Roussel, secrétaire général du Parti communiste français, a également appelé à décaler l’entrée en vigueur des interdictions de circulation, faute d’un accompagnement social adéquat de la part de l’État.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 J’en viens donc au coeur de mon propos : il me semble essentiel que notre commission se penche à nouveau sur ce sujet des ZFE-m, par exemple sous la forme d’une mission d’information « flash », afin d’identifier rapidement des solutions à ces écueils. Je reconnais que le sujet est sensible, je pense que nous partageons globalement le diagnostic quant aux difficultés de mise en oeuvre des ZFE. Le débat qui s’est tenu en séance publique le 10 janvier dernier l’a d’ailleurs largement illustré.
 
@@ -2289,7 +2183,6 @@ M. Didier Mandelli, président. - Il est vrai que c’est un sujet - chacun le m
 La commission désigne Philippe Tabarot rapporteur de la mission d’information sur les zones à faibles émissions.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 ## Examen du rapport d’information (Mercredi 14 juin 2023)
 
@@ -2306,7 +2199,6 @@ Comme vous le savez, cette mission a été créée en mars dernier, en réponse 
 J’ai entendu 45 organisations et réalisé deux déplacements – le premier à Strasbourg, en présence de notre collègue Jacques Fernique et le second à Marseille – qui m’ont permis, au total, d’échanger avec 120 personnes concernées par cette question. J’ai également mis un point d’honneur à entendre les présidents ou vice-présidents des 11 agglomérations ayant mis en place une ZFE-m en application de la LOM, afin de recueillir leur retour d’expérience.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 En outre, et afin de recueillir le ressenti de nos concitoyens sur le déploiement des ZFE-m, j’ai pris l’initiative d’organiser une consultation en ligne sur le site du Sénat. Mise en ligne pendant à peine un mois, cette consultation a battu tous les records de participation, puisqu’elle a recueilli plus de 51  000 réponses, en très grande majorité de la part de particuliers concernés, de près ou de loin, par l’entrée en vigueur d’une ZFE-m. Si cette consultation n’a aucunement valeur de sondage, les principaux résultats m’ont permis de mieux comprendre les préoccupations de nos concitoyens et de mettre en lumière certaines corrélations intéressantes, sur lesquelles j’aurai l’occasion de revenir.
 
@@ -2323,7 +2215,6 @@ Dans ce contexte, la première recommandation de mon rapport consistera à amél
 Pour autant, on est en droit de se questionner sur la capacité des ZFE-m à répondre à ces problématiques de santé publique de manière efficace. Trois points me semblent intéressants à mettre en avant.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 Premièrement, si les ZFE-m permettent d’agir sur les émissions d’oxydes d’azote (NOx), dont le transport routier est la source principale dans notre pays (à 54 %), cet outil apparaît moins efficace pour réduire l’exposition aux particules fines, qui sont plus majoritairement générées par le secteur résidentiel, notamment le chauffage au bois, ainsi que, dans une plus faible mesure, par l’agriculture et l’industrie.
 
@@ -2338,7 +2229,6 @@ J’en viens à présent au vif du sujet : le déploiement des ZFE-m en France. 
 La loi « Climat et résilience », que nous avons adoptée il y a deux ans, et dont j’étais le rapporteur sur le volet « Se déplacer », a ajouté deux étages supplémentaires à cet « empilement » de régimes.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 D’une part, elle prévoit que dans les ZFE-m rendues obligatoires en application de la LOM et dans lesquelles des dépassements de normes de qualité de l’air sont encore enregistrés, un schéma précis de restrictions de circulation s’applique, qui consiste à interdire l’accès à ces zones aux véhicules légers suivants : les véhicules classés Crit’air 5 en 2023, les véhicules classés Crit’air 4 en 2024 et les véhicules classés Crit’air 3 en 2025. Il s’agit d’un calendrier qui me semble, dans les conditions actuelles, précipité. J’aurai l’occasion de revenir sur ce point.
 
@@ -2355,7 +2245,6 @@ Cette situation ne devrait pas s’améliorer, compte tenu de l’obligation de 
 Aussi, afin d’anticiper le déploiement à plus grande échelle du dispositif et pour permettre une mise en œuvre concertée des ZFE-m en cours avec celles à venir, je vous soumettrai une proposition de recommandation visant à organiser des conférences régionales pour permettre une meilleure articulation des dispositifs entre eux.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 Cela étant dit, les ZFE-m étant un outil de santé publique, politique qui, il faut le rappeler, relève de la responsabilité de l’État, leur déploiement par les collectivités territoriales devrait, en toute logique, pouvoir s’appuyer sur un réel accompagnement de l’État. Beaucoup d’agglomérations nous ont indiqué que cet accompagnement n’était pas au rendez-vous, ni en matière d’information, ni en termes de soutien financier, ni s’agissant du contrôle, de telle sorte que plusieurs d’entre elles ont le sentiment d’être en première ligne pour mettre en œuvre ce dispositif.
 
@@ -2372,7 +2261,6 @@ Outre la question de la disponibilité, celle du coût des véhicules est égale
 Dans ce contexte, le dispositif ZFE-m tel qu’il existe aujourd’hui présente un risque de creusement des fractures sociales et territoriales. Les craintes que nous avions formulées il y a deux ans, à l’occasion de l’examen du projet de loi « Climat et résilience » se matérialisent aujourd’hui. En l’état, la mise en œuvre des ZFE-m dans des délais aussi serrés, et sans accompagnement suffisant, est de nature à faire porter la contrainte prioritairement sur les ménages les plus modestes. Ainsi, dans le 3e arrondissement de Marseille, qui est l’arrondissement le plus pauvre de France, 52 % des véhicules sont classés Crit’air 5, 4 ou 3.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 En outre, les ZFE-m contraindront sans doute davantage la mobilité des usagers éloignés de centres-villes qui ne disposent pas d’alternative satisfaisante et qui, de fait, sont plus dépendants de leur véhicule. Alors que la hausse des prix de l’immobilier a bien souvent conduit ces ménages à résider hors des agglomérations, dans des zones où les transports collectifs sont souvent moins denses, leur interdire l’accès lorsqu’ils souhaitent s’y rendre pour travailler ou pour leurs loisirs pourrait ainsi s’apparenter à une « triple peine ».
 
@@ -2387,7 +2275,6 @@ Premièrement, renforcer les aides à l’acquisition de véhicules propres neuf
 Deuxièmement, compte tenu des capacités limitées du renouvellement du parc de véhicules existant, il me semble indispensable d’encourager le développement d’un marché de l’occasion pour les véhicules propres et le recours au rétrofit. À ce titre, je vous proposerai notamment de permettre aux particuliers et aux professionnels d’utiliser le bonus écologique pour acquérir un véhicule d’occasion classé Crit’air 1, en complément des véhicules électriques et hydrogène. Afin d’encourager le recours au rétrofit pour les véhicules lourds, pour lesquels l’offre de véhicules propres neufs est aujourd’hui très limitée, je proposerai de rendre ces véhicules éligibles à la prime au rétrofit et de permettre aux entreprises de bénéficier du suramortissement vert lorsqu’elles acquièrent un véhicule rétrofité dont le poids total autorisé en charge est supérieur à 2,6 tonnes.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 Troisièmement, nombre d’acteurs entendus critiquent la complexité et le manque de lisibilité du système d’aides à l’acquisition actuel, qui repose sur une multiplicité de dispositifs au niveau national et local. Bien souvent, cette situation alimente un phénomène de non-recours aux aides que France urbaine estime de l’ordre de 50 %. Pour y remédier, je propose d’instituer, au niveau de chaque région, un guichet unique rassemblant l’ensemble des aides proposées par l’État et les collectivités territoriales du territoire concerné.
 
@@ -2402,7 +2289,6 @@ Je me permets d’ajouter qu’en matière de transports collectifs, une attenti
 Il s’agira également de « booster » la demande, afin de rendre plus attractifs les modes les moins polluants. Cela pourrait notamment passer par la création d’une aide, qui s’inspirerait d’un dispositif mis en œuvre à Bruxelles, et qui permet, en échange de la mise au rebut d’un véhicule polluant, de bénéficier d’un budget mobilité à dépenser parmi un panier de services de mobilité : transports en commun, vélos, voitures électriques, taxis, etc.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 J’en arrive au troisième et dernier axe : assouplir le calendrier de restriction de circulation pour lequel je vous soumettrai deux mesures.
 
@@ -2419,7 +2305,6 @@ En conséquence, je vous propose de rendre le calendrier actuel plus réaliste �
 Deuxièmement, et c’est l’objet de la dernière proposition, compte tenu des contraintes qui pèsent sur le renouvellement du parc de véhicules, je vous proposerai une mesure d’accompagnement pragmatique permettant d’individualiser le système de vignettes Crit’air en fonction du degré d’entretien des véhicules.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 L’entretien peut en effet avoir une incidence non négligeable sur la quantité de polluants émis par un véhicule et sur sa performance environnementale. Certains de nos voisins, comme l’Allemagne, la Belgique et les Pays-Bas, sont d’ailleurs en train d’intégrer au contrôle technique un comptage des particules fines émises par les véhicules. La France avait adopté un dispositif similaire visant à renforcer le contrôle des émissions polluantes dans le cadre du contrôle technique dans la loi de transition énergétique en 2015, mais celui-ci est demeuré lettre morte, faute de publication du décret d’application par le Gouvernement.
 
@@ -2436,7 +2321,6 @@ La liste des recommandations s’intitule : « Sortir de l’impasse ». À mon 
 Pourquoi s’engager dans la voie des ZFE-m ? La pollution de l’air tue prématurément entre 42 000 et 97 000 personnes chaque année dans notre pays, selon les études. La France a été condamnée depuis des années pour ses mauvais résultats en la matière. Les conséquences économiques de cette pollution sont importantes : elles ont été estimées par le Sénat il y a quelques années à 98 milliards d’euros. Enfin, cette pollution touche les personnes fragiles : les jeunes enfants, les plus précaires et les plus pauvres.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Certes, il y a un vrai souci d’acceptabilité sociale des ZFE-m du fait de leur impact sur les milieux populaires. Cependant, prolonger la situation actuelle reviendrait d’une certaine façon à se résoudre à une situation sanitaire inacceptable, qui touche surtout les plus précaires.
 
@@ -2453,7 +2337,6 @@ C’est sur la question du timing que je suis en désaccord avec le rapporteur, 
 Allons-nous réellement trop vite concernant les ZFE-m ? Avant tout, il faut dire que la France est en retard ; c’est son inaction passée qui l’a faite condamner et qui contraste fortement avec d’autres pays, comme l’Italie et les Pays-Bas. Nous aurions pu avoir 20 ans pour mener cette transition. Or, nous sommes contraints aujourd’hui d’aller plus vite et cela explique pourquoi les accompagnements à déployer doivent être à la hauteur.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 Ainsi, très concrètement, la proposition n° 3 plaide pour assouplir le régime des sanctions. Or, avant de l’assouplir, il faudrait déjà le créer. La mise à disposition de radars dédiés par l’État devrait intervenir fin 2024, avec plus de quatre ans de retard, et encore, ce n’est toujours pas certain. Dans tous les cas, il faudra les déployer et s’assurer que le produit des amendes revienne aux collectivités mettant en place des ZFE-m.
 
@@ -2474,7 +2357,6 @@ J’aimerais rappeler ces 40 000 décès par an au niveau national, causés par 
 Pour ce qui est de la métropole de Lyon, le calendrier de mise en œuvre des ZFE-m était au départ très optimiste. Une partie des membres de la majorité, dont je suis, avait commencé à émettre des réserves concernant le respect d’un tel calendrier, position qui n’était pas partagée par l’ensemble des élus. Il existe en effet, au sein des communes de la métropole de Lyon, des différences de situations sociologiques entre les populations, qui expliquent les clivages entre les élus. Dans la commune de Villeurbanne par exemple, toute une partie de la population est soumise à la pollution et est également dans une situation économique ne lui permettant pas de suivre le mouvement. C’est le cas aussi notamment de la ville de Vénissieux.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 Concernant la consultation en ligne réalisée par le Sénat, qui n’est pas un sondage, si je me fonde sur mon terrain, je retrouve les arguments qui expliquent le manque d’acceptabilité des ZFE-m. Je fais référence aux difficultés financières à acquérir un nouveau véhicule, ce qui explique pourquoi certains voulaient étaler le calendrier sur la durée. Une partie de la population travaille au sein de la métropole de Lyon, mais habite en dehors de celle-ci (dans les territoires du Nouveau Rhône et du Nord-Isère par exemple). Or, tous les élus affirment qu’il n’y a pas de transports en commun pour réaliser de tels trajets. Les habitants sont donc là aussi confrontés à des difficultés pour changer de véhicule, ce qui interpelle bien évidemment sur le calendrier. Il est vrai que si nous avions déjà les moyens de faire respecter les voies dédiées au covoiturage, ce serait une avancée.
 
@@ -2487,7 +2369,6 @@ La proposition n° 1 vise à organiser des campagnes d’information nationale e
 J’ajoute également que les métropoles risquent de ne pas avancer de la même façon concernant la mise en œuvre des ZFE-m. Cela ne posera pas de difficultés qu’aux professionnels. Au sein de la métropole de Lyon, certains habitants vont travailler à Marseille. Ainsi, si les règles à Marseille sont différentes de celles qui existent à Lyon, des problèmes risquent de se poser.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Concernant la proposition n° 9 relative à la vignette « Éco-entretien », serait-il possible de préciser si elle prend en compte, en plus de la vignette Crit’air, le poids de la voiture par exemple ?
 
@@ -2510,7 +2391,6 @@ Au-delà du calendrier, je souhaiterais souligner un deuxième point, à savoir 
 Le troisième point que je souhaite évoquer est celui de l’environnement.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 Je crois que l’équilibre vers lequel tendent les propositions de Philippe Tabarot, répondent en partie aux trois aspects que je viens de souligner.
 
@@ -2525,7 +2405,6 @@ Tout d’abord, le déploiement des ZFE-m ne peut s’inscrire qu’à partir du
 Ma deuxième réflexion concerne l’interopérabilité financière et l’intermodalité du titre de transport. Nous voulons déployer des ZFE-m, sans toutefois créer les conditions pour faciliter l’interopérabilité et l’intermodalité des titres de transport, alors qu’il devrait s’agir d’une condition sine qua non. Selon moi, il faut vraiment que cette orientation et cette priorité soient clairement indiquées au sein des propositions.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Concernant maintenant les travaux de la mission d’information, je voudrais, en complément de l’intervention de Gilbert-Luc Devinaz, intervenir sur un sujet essentiel aujourd’hui : le leasing social. Il me semble que le rapporteur ne va pas assez loin sur cet aspect. Pour un coût inférieur à 100 euros, les usagers pourraient ainsi bénéficier d’un véhicule propre. Cette proposition-là n’est pas clairement évoquée dans les recommandations du rapporteur. Pourtant, c’est une orientation complémentaire qui permettrait d’embarquer d’autres collectivités dans une mutualisation des moyens au regard de ces populations en difficulté.
 
@@ -2540,7 +2419,6 @@ J’aimerais également faire une remarque sur la hiérarchie des propositions. 
 Par ailleurs, je suis aussi dubitative sur la proposition n° 8 qui préconise d’assouplir le calendrier de restrictions de circulation s’appliquant aux ZFE-m obligatoires pour le rendre plus réaliste. Je souscris à ce qui a été dit par mes collègues sur les voitures thermiques, le poids, la puissance et les vignettes Crit’air.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Enfin, je salue le fait que le rapporteur ait mentionné la problématique de la pollution liée à l’abrasion des pneus. J’avais pu travailler sur ce sujet dans le cadre de mon rapport sur la pollution plastique : un pneu perd deux kilos au cours de sa durée d’utilisation. Or, cette pollution n’est pas du tout prise en compte à ce jour.
 
@@ -2557,7 +2435,6 @@ Pour répondre également à Gilbert-Luc Devinaz, ma proposition n° 8 s’inscr
 Pour ce qui concerne la coordination, l’échelon régional m’a en effet semblé être le plus pertinent. Nous sommes tous ici des décentralisateurs, en tant qu’élus de l’assemblée des territoires, et nous souhaitons que les territoires puissent chacun s’organiser. Cependant, avec la mise en place de quarante-trois ZFE-m dans les prochaines années, il sera nécessaire de disposer d’un référentiel commun afin de garantir un minimum de cohérence. L’idée n’est pas d’enlever du pouvoir aux territoires. Ce sont bien les présidents des métropoles et non les préfets de région qui sont les mieux placés pour définir le rythme de mise en œuvre des ZFE-m.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 Pour répondre à Marta de Cidrac, je pense qu’il est capital de délivrer un message de pragmatisme et de permettre aux territoires qui souhaitent aller plus vite dans la mise en œuvre des ZFE-m de le faire. Cependant, les territoires qui se trouveront en difficulté au 1er janvier 2025 doivent, à mon sens, pouvoir disposer d’un temps supplémentaire pour organiser cette mise en œuvre.
 
@@ -2570,7 +2447,6 @@ S’agissant du point soulevé par Angèle Préville, l’information du public 
 J’aimerais ajouter que le rapport d’information que je vous présente est empreint de justice sociale. Nous proposons de recentrer les aides sur les ménages les plus modestes, pratiquement à moyens constants. Ce rapport propose aussi de renforcer la lisibilité du système d’aides à l’acquisition : 50 % des personnes qui auraient droit à une aide ne la demandent pas, tant elles sont perdues dans notre système administratif. Le prêt à taux zéro est également une mesure sociale, pour laquelle nous nous sommes battus au moment de l’examen de la loi « Climat et résilience ». Enfin, la TVA à 5,5 % et l’individualisation du système de vignettes Crit’air pour les personnes entretenant correctement leur véhicule sont aussi deux mesures qui bénéficieront directement aux ménages modestes. Les ZFE-m manquent aujourd’hui d’acceptabilité sociale, non pas parce que les usagers ne veulent pas suivre le mouvement, mais parce qu’ils ne le peuvent pas. Il faut répondre à ces difficultés.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 M. Ronan Dantec. – Nous sommes en train de rater une occasion : 2030 est une date trop lointaine pour permettre d’impulser une stratégie de changement du parc automobile. Autrement dit, nous allons conserver le modèle actuel pendant encore plusieurs années. C’est la noblesse de l’action politique que de parvenir à trouver un compromis entre des injonctions contradictoires. Mais repousser le calendrier à 2030 implique que plusieurs milliers de personnes supplémentaires mourront du fait de la pollution de l’air liée au transport routier dans les villes.
 
@@ -2585,7 +2461,6 @@ En revanche, 2030 serait un signal négatif par rapport à cet effort déployé 
 Enfin, l’État annonce des dispositifs d’aide pour les ménages les plus modestes, que l’on attend encore. Je rejoins le rapporteur : c’est sur ce point que doit porter l’effort. La difficulté des ménages les plus modestes à changer de véhicule sert de paravent à ceux qui repoussent le changement de leur véhicule, alors qu’ils en auraient les moyens. Le souci porté aux ménages modestes est d’ailleurs moins prononcé sur d’autres sujets comme le prix du stationnement en centre-ville qui aboutit à les en exclure de facto.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 M. Rémy Pointereau. – Il faut être attentif à ne pas réveiller une nouvelle crise des gilets jaunes. À la veille de l’interdiction des moteurs thermiques en 2035, alors que les exigences d’isolation des logements ont été renforcées et que nous demandons aux propriétaires de changer leurs chaudières à gaz et à fioul, de nouvelles règles pourraient empêcher certains de nos concitoyens de circuler. Cela pose un problème d’acceptabilité sociale.
 
@@ -2604,7 +2479,6 @@ Je l’affirme tant pour des raisons pratiques de concrétisation et de faisabil
 Il m’arrive souvent de dire qu’il ne faut pas confondre territoire et terrier. Le terrier c’est le repli sur soi ; le territoire c’est une approche commune. Or, nous sommes confrontés à un enjeu universel : il ne faut laisser personne sur le bord de la route, tout en tenant compte du réel et de la concrétisation du projet. De ce point de vue, les incitations sont plus efficaces que les sanctions. Je viens d’un territoire, la Bretagne, qui est une péninsule. Pour la parcourir, les routes sont la seule solution pour la desserte fine du territoire, même si l’on peut envisager quelques alternatives. Il faut tenir compte des mobilités dont ont besoin nos territoires ruraux, qui sont très complexes à mettre en œuvre. C’est par exemple le cas de la mise en œuvre des politiques de transport à la demande.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 Le rapport d’information qui vous est présenté gagnerait, sans doute, à être plus clair sur le fait que le décalage de la mise en place des ZFE-m en 2030 n’est pas un renoncement. Mais il faut que nous ayons collectivement le souci d’une chose : rendre la loi applicable.
 
@@ -2621,7 +2495,6 @@ Deuxièmement, comme cela a été abondamment rappelé, il y a des effets de bor
 Il est vrai que la date de 2030 peut être discutée. Il faudrait conditionner le report de calendrier à l’élaboration d’une stratégie, car entre 2023 et 2030, il y a les élections municipales de 2026. Je ne veux pas déresponsabiliser les équipes en place, mais celles-ci pourraient penser que l’échéance de 2030 ne les concerne plus, puisque leur mandat prendra fin en 2026. Si l’on fait une proposition de report, il faut que cela soit conditionné à un plan d’action. Sinon en 2029, on pourra solliciter un nouveau report en arguant alors qu’en 2035, la fin de la mise sur le marché de véhicules thermiques neufs résoudra les problèmes.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 En octobre 2022, une mission flash sur les mesures d’accompagnement de la création de zones à faibles émissions mobilité a été menée par deux députés, Gérard Leseul et Bruno Millienne. Une mesure m’avait semblé assez intéressante à propos des primo-accédants. Dans la continuité des débats actuels sur l’abaissement de l’âge minimal pour passer le permis de conduire à 17 ans, nous pourrions accompagner les jeunes alternants en ZRR pour qu’ils puissent avoir un permis bonifié, car ils rencontrent des freins très forts à leur mobilité.
 
@@ -2636,7 +2509,6 @@ Plus largement, pourquoi avoir fait le choix de 2030 comme date butoir pour la m
 J’espère que dans 5 ans, les ambitieux projets du Gouvernement sur les réseaux express métropolitains dans les territoires, que ce soient les cars express ou les transports en commun en site propre (TCSP), seront beaucoup plus aboutis. Je m’attends aussi, à ce que l’interopérabilité fonctionne beaucoup mieux et que l’on ait des parkings relais à l’extérieur de chaque agglomération.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 Je suis membre du conseil d’administration de l’Agence de financement des infrastructures de transport de France (AFIT France). À chaque réunion, des financements considérables sont votés sur ces projets. Il est plus cohérent d’articuler la mise en œuvre de ces restrictions avec la montée en puissance des transports en commun, dont l’offre est encore limitée aujourd’hui. Voilà les raisons du choix de 2030 comme date butoir : synchroniser le schéma de restrictions de circulation avec le temps nécessaire au développement de l’offre de transports en commun.
 
@@ -2649,7 +2521,6 @@ J’aurais aimé vous entendre à propos du cas de certaines municipalités et m
 On peut, sinon, se mentir collectivement et affirmer qu’il n’y aura plus de pollution de l’air au 1er janvier 2025 avec l’application des ZFE-m. Or, les ZFE-m sans contrôle ne peuvent pas monter en puissance. Or, ces contrôles sont difficiles à mettre en place, car dans tous les territoires, l’État et les élus s’opposent sur ce sujet et se rejettent la responsabilité. Les métropoles considèrent que l’État doit prendre en charge cet enjeu de santé publique et la lecture automatisée des plaques et l’État déclare que les métropoles ne veulent pas procéder à ces contrôles à cause des échéances électorales en 2026. Ce n’est pas notre rôle de trancher ce débat. Quoi qu’il en soit, la situation ne sera pas réglée au 1er janvier 2025. Loin d’être incantatoire, le rapport d’information que je vous soumets se veut le plus pragmatique et le plus lucide possible. Il répond aux situations que j’ai constatées.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 Enfin, s’agissant des risques contentieux auxquels s’exposeraient les élus locaux : il y a en effet des procédures contentieuses, souvent initiées par des associations de défense de l’environnement comme les Amis de la Terre. Les astreintes que l’État a dû payer ont ensuite été versées aux associations environnementales pour mener des actions de sensibilisation. Je considère que l’action politique ne peut être simplement guidée par le risque pénal, ce serait là une triste situation. Ce sujet est d’importance, il avait d’ailleurs été abordé à propos de la vaccination dans le cadre de la crise sanitaire à l’encontre du Premier ministre d’alors. Cependant, je ne peux me résoudre à ce que toute notre action politique soit dictée par la préoccupation pénale, sans quoi les magistrats pourraient prendre les décisions à la place des élus.
 
@@ -2662,7 +2533,6 @@ M. Gilbert-Luc Devinaz. – « Donner du temps au temps », c’est nécessaire,
 Par ailleurs, il m’aurait semblé plus logique de déplacer la proposition n° 8 après la proposition n° 9. Nous écouterons avec attention la réponse du ministre cet après-midi sur les enjeux sociaux, lors des questions au Gouvernement. Sur la proposition n° 8, j’aurais préféré que l’on choisisse la date de 2028 avec des dérogations possibles jusqu’en 2030. Il faut se placer entre l’idéal et le pragmatisme. Mon groupe aurait pu privilégier une abstention positive, mais je pense que l’on votera favorablement, avec regrets.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 La commission adopte le rapport d’information ainsi que ses recommandations et en autorise la publication.
 
@@ -2671,7 +2541,6 @@ M. Jean-François Longeot, président. – Sur ce sujet, nous avons à concilier
 M. Philippe Tabarot, rapporteur. – Merci, Monsieur le Président, pour votre confiance. Je tiens également à remercier Didier Mandelli, pour son soutien, ainsi que tous les commissaires.
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 # LISTE DES DÉPLACEMENTS
 
@@ -2714,7 +2583,6 @@ Fédération française du Bâtiment – Bas-Rhin ;
 Rencontre avec des représentants de l’Agence du Climat de l’Eurométropole de Strasbourg, en présence de Mmes Pia Imbs, Présidente de l’Eurométropole de Strasbourg, Danielle Dambach, vice-présidente de l’Eurométropole de Strasbourg et présidente de l’agence, et Anne-Marie Jean, vice-présidente de l’Eurométropole de Strasbourg.
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 ## Rencontre avec la préfète du Grand Est et du Bas-Rhin, Mme Josiane Chevalier.
 
@@ -2731,7 +2599,6 @@ Table ronde avec des acteurs économiques, en présence de : - Mme Amapola Ventr
 Échange avec M. Christophe Mirmand, préfet de la région Provence-Alpes-Côte d’Azur, préfet de la zone de défense et de sécurité Sud, préfet des Bouches-du-Rhône.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -2764,7 +2631,6 @@ Table ronde avec des acteurs économiques, en présence de : - Mme Amapola Ventr
 - Table ronde FNTR – TLF - OTRE : Mme Florence BERTHELOT, déléguée générale de la Fédération nationale des transports routiers (FNTR), Mme Pauline MARTIN, secrétaire générale FNTR Île-de-France, M. Olivier PONCELET, délégué général de l’Union des entreprises de transport et de logistique de France (TLF), de M. Jean-Marc RIVÉRA, secrétaire général de l’Organisation des transporteurs routiers européens (OTRE).
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 - Mobilians : Mme Dorothée DAYRAUT JULLIAN, directrice des affaires publiques et de la communication, Mme Karine BONNET, directrice générale de DEKRA, M. Jorge GONCALVES, responsable territorial de Norauto.
 
@@ -2793,7 +2659,6 @@ Table ronde avec des acteurs économiques, en présence de : - Mme Amapola Ventr
 - Fédération Française des Combustibles, Carburants & Chauffage : M. Éric LAYLY, président, M. Frédéric PLAN, délégué général, MM. Daniel MANSANTI et Cédric MANSANTI, gérants de la société EURODIS.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 ### Lundi 17 avril 2023
 
@@ -2830,7 +2695,6 @@ Table ronde avec des acteurs économiques, en présence de : - Mme Amapola Ventr
 - Métropole de Saint-Étienne : Mme Sylvie FAYOLLE, vice-présidente, chargée du développement durable et de la transition écologique et M. Pierre BRUN, chargé de mission sur la thématique qualité de l’air.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 - Toulouse Métropole : M. Jean-Luc MOUDENC, président et maire de Toulouse.
 
@@ -2865,7 +2729,6 @@ Table ronde avec des acteurs économiques, en présence de : - Mme Amapola Ventr
 - Direction du budget : M. Laurent PICHARD, sous-directeur de la 4e sous-direction - Budgets des transports, de l’écologie, du développement et de l’aménagement durables, de la transition énergétique, de l’égalité des territoires, et du logement et de la ville.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 # LISTE DES CONTRIBUTIONS ÉCRITES
 
@@ -2920,7 +2783,6 @@ o Communauté d’agglomération Béthune-Bruay o Brest Métropole o Dijon métr
 -Rétro Fleet
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 -Rev Mobilities
 
@@ -2937,7 +2799,6 @@ o Communauté d’agglomération Béthune-Bruay o Brest Métropole o Dijon métr
 -Volta Trucks
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 # TABLEAU DE MISE EN ŒUVRE ET DE SUIVI
 
@@ -3004,10 +2865,8 @@ o Communauté d’agglomération Béthune-Bruay o Brest Métropole o Dijon métr
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 # ANNEXE 1 - ESSENTIEL SUR LES RÉSULTATS DE LA CONSULTATION
 
@@ -3016,7 +2875,6 @@ USAGERS ET ACCEPTABILITÉ DES ZONES À FAIBLES ÉMISSIONS MOBILITÉ
 La commission de l’aménagement du territoire et du développement durable a organisé, du 17 avril au 14 mai 2023, une consultation en ligne afin de recueillir le témoignage de citoyens sur la mise en œuvre des zones à faibles émissions mobilité (ZFE) qui concernera une quarantaine d’agglomérations d’ici fin 2024.
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 ## I. LE DÉPLOIEMENT DES ZFE : UN RESSENTI NETTEMENT NÉGATIF EXPRIMÉ PAR LES PARTICULIERS COMME PAR LES PROFESSIONNELS
 
@@ -3027,7 +2885,6 @@ Les répondants ont exprimé un ressenti nettement négatif sur la mise en œuvr
 Pour autant, pour certains répondants, les ZFE sont un levier essentiel d’amélioration de la qualité de l’air. Les ZFE-m sont ainsi décrites comme permettant de « limiter les risques respiratoires de la pollution », et de « protéger la santé de tous, des enfants comme des grands ».
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 Enfin, certains répondants, bien que favorables au dispositif, alertent sur les difficultés de mise en œuvre constatées  comme l’insuffisance de l’offre de transports en commun, les lacunes des vignettes Crit’air ou encore le coût d’acquisition des véhicules propres (« partagé entre le désir de bien respirer en ville et l’impossibilité de pouvoir acquérir un véhicule Crit’air 1 ») et les possibles effets pervers, comme la mise au rebut de nombreux véhicules encore fonctionnels (« je ne comprends pas le principe de mettre à la casse des véhicules en état de rouler et qui passent les contrôles de pollution du contrôle technique. Les véhicules remplacés ne sont pas tous détruits et vont polluer ailleurs »).
 
@@ -3040,7 +2897,6 @@ Les résultats de la consultation en ligne ont permis d’identifier plusieurs c
 Plus un répondant réside loin du centre de l’agglomération, plus il a tendance à être défavorable à la mise en place de la ZFE (8 % des répondants résidant dans une commune rurale se sont dits favorables au dispositif, contre 23 % de ceux résidant au centre-ville de la métropole). À l’inverse, les répondants résidant au sein de la métropole semblent plus susceptibles d’y être favorables, bien qu’ils demeurent, en valeur absolue, très majoritairement opposés au dispositif.
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 ## 2) Le fait de disposer de solutions alternatives satisfaisantes à l’usage du véhicule individuel a une influence sur le ressenti du répondant à l’égard du dispositif
 
@@ -3053,14 +2909,12 @@ Lecture : 6 % des répondants ayant indiqué ne pas disposer d’alternatives à
 Les cadres et les étudiants se sont montrés plus favorables que la moyenne observée (14 %) au dispositif (respectivement, 25 %, [soit + 11 pts par rapport à la moyenne observée] et 28 % [+ 14 pts]) que les employés (11 % [- 3 pts]), les ouvriers (4 % [- 10 pts]), les artisans et commerçants (15 % [+ 1 pt]), les retraités (7 % [- 7 pts]) et les autres catégories représentées. Pour autant, l’ensemble des catégories socio-professionnelles ayant pris part à la consultation y demeurent majoritairement défavorables (86 % d’opposition).
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 ## 3. DES OBSTACLES ENCORE NOMBREUX À UN DÉPLOIEMENT APAISÉ DES ZFE
 
 La consultation a permis de mettre en lumière les principaux obstacles à l’acceptabilité des ZFE.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 Le coût trop élevé d’acquisition des véhicules propres ressort nettement comme le premier obstacle au déploiement des ZFE-m, que les répondants soient des professionnels ou des particuliers et quelle que soit leur catégorie socioprofessionnelle.
 
@@ -3075,7 +2929,6 @@ Le coût trop élevé d’acquisition des véhicules propres ressort nettement c
 41 % des répondants professionnels ont un véhicule classé Vignette Crit’air 3, 4, 5 ou non classé. 74 % des répondants professionnels sont amenés à circuler dans une métropole concernée par une ZFE plusieurs fois par semaine.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 # ANNEXE 2 - LÉGISLATION COMPARÉE
 
@@ -3102,14 +2955,12 @@ ET DES DÉLÉGATIONS
 # LC 321
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 ### AVERTISSEMENT
 
 Ce document constitue un instrument de travail élaboré à la demande des sénateurs, à partir de documents en langue originale, par la Division de la Législation comparée de la direction de l’initiative parlementaire et des délégations. Il a un caractère informatif et ne contient aucune prise de position susceptible d’engager le Sénat.
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 # LES ZONES À FAIBLES ÉMISSIONS
 
@@ -3122,7 +2973,6 @@ Parmi les pays étudiés, seule l’Allemagne dispose d’un cadre juridique rel
 Les études de cas montrent l’existence de similitudes entre les ZFE de Bruxelles et de Milan, à savoir la définition d’un calendrier de durcissement progressif des restrictions de circulation à moyen terme, le contrôle automatisé des restrictions par un système de caméras et l’introduction de dérogations pour les véhicules polluants interdits, sur une base kilométrique ou à la journée, en vue de facilité l’acceptation des mesures de restriction. À Stuttgart, des restrictions de circulation allant au-delà de la ZFE telle que définie en application de la législation fédérale ont été mises en place, avec des dérogations limitées et sans contrôle automatisé. Enfin, la ville de Milan se distingue par l’existence, outre les restrictions de circulation aux véhicules polluants, d’un péage urbain dans le centre historique.
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 ## 1. ALLEMAGNE
 
@@ -3145,7 +2995,6 @@ Source : Umweltbundesamt
 [^1]: 1 Voir la liste sur le site internet de l’agence fédérale de l’environnement : https://gis.uba.de/website/umweltzonen/index.php#uwz 2 https://www.swr.de/swraktuell/baden-wuerttemberg/umweltzonen-bw-aufgehoben-100.html
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 En plus de ZFE, plusieurs agglomérations ont mis en place des restrictions de transit pour les camions, ainsi que des restrictions de circulation des véhicules diesel (Darmstadt, Hambourg, Stuttgart et, depuis février 2023, Munich).
 
@@ -3162,7 +3011,6 @@ Le trente-cinquième décret de mise en œuvre de la loi fédérale sur le contr
 [^1]: 1 Gesetz zum Schutz vor schädlichen Umwelteinwirkungen durch Luftverunreinigungen, Geräusche, Erschütterungen und ähnliche Vorgänge (Bundes-Immissionsschutzgesetz - BImSchG). 2 Conformément à l’article 48a, paragraphe 1a BImSchG. 3 https://umwelt.hessen.de/Luft-Laerm-Licht/Luftreinhaltung/Luftreinhalteplanung 4 Fünfunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung zur Kennzeichnung der Kraftfahrzeuge mit geringem Beitrag zur Schadstoffbelastung - 35. BImSchV).
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 Selon l’article 2 et l’annexe 2 du décret précité, les véhicules à moteur sont classés, selon leurs émissions de particules fines, en quatre groupes de polluants (Schadstoffgruppe). Pour les véhicules essence, la classification repose sur la clé d’émission (Emissionsschlüssel) inscrite dans les papiers du véhicule. Pour les véhicules diesel, la classification repose sur les normes Euro :
 
@@ -3179,7 +3027,6 @@ Selon la législation fédérale, les véhicules diesel de la norme Euro 6 ne pe
 [^1]: 1 Annexe 3, 35. BImSchV. 2 https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/umweltzonen-in-deutschla nd#6-welche-kraftfahrzeuge-erhalten-welche-feinstaubplakette 3 Voir le détail de la classification par clé d’émission : https://www.tuvsud.com/de-de/-/media/de/auto-service/pdf/broschueren-und-flyer/tuev-sued-flyer-fe instaubplakette.pdf
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 APERÇU DES TYPES DE VIGNETTES ET DE LEURS EXIGENCES
 
@@ -3194,7 +3041,6 @@ Le fait de circuler dans une ZFE sans vignette de niveau approprié ou sans exem
 [^1]: 1 Voir le calendrier pour les 52 ZFE en vigueur au 1er mars 2023 : https://gis.uba.de/website/umweltzonen/index.php#uwz 2 https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/umweltzonen-in-deutschla nd#1-wie-ist-der-aktuelle-stand-der-umweltzonen
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 Le respect de la réglementation des ZFE est contrôlé par la police. La loi sur la circulation routière (Straßenverkehrsgesetz) a été modifiée en 2019 de manière à permettre le recensement automatisé des étiquettes pour la surveillance des ZFE1.
 
@@ -3215,7 +3061,6 @@ La circulation sans vignette est passible d’une amende de 80 euros.
 [^1]: 1 Articles 35 et 36 StVG. https://www.bundestag.de/resource/blob/851 600/f425e9a35138c0f0290b17a323e1a223/WD-8-056-2 1-pdf-data.pdf 2 https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/umweltzonen-in-deutschla nd#12-wie-sieht-die-zukunft-von-umweltzonen-im-verkehrsbereich-aus 3 https://www.stuttgart.de/service/statistik-und-wahlen/stuttgart-in-zahlen.php 4 https://www.stuttgart.de/vv/leistungen/umweltplakette-beantragen.php
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 ## L’interdiction de circulation des véhicules diesel Euro 4
 
@@ -3236,7 +3081,6 @@ Source : https://www.stuttgart.de/leben/mobilitaet/dieselverkehrsverbot/dieselve
 [^1]: 1 https://www.stuttgart.de/leben/mobilitaet/dieselverkehrsverbot/dieselverkehrsverbot.php 2 https://www.stuttgart.de/leben/mobilitaet/dieselverkehrsverbot/dieselverkehrsverbot.php
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 Cette mesure à caractère permanent a été introduite lors de la cinquième mise à jour du plan d’assainissement de l’air1. Elle fait suite à une décision du tribunal administratif de Stuttgart du 26 juillet 20172 exigeant la mise à jour du plan d’assainissement de l’air par les autorités régionales3 afin d’y introduire une interdiction des véhicules à moteur diesel Euro 5.
 
@@ -3249,7 +3093,6 @@ En outre, des dérogations individuelles peuvent être demandées aux autorités
 [^1]: 1 https://rp.baden-wuerttemberg.de/fileadmin/RP-Internet/Stuttgart/Abteilung_5/Referat_54.1/_Do cumentLibraries/Luftreinhalteplan/Stuttgart/541_s_stutt_LRP_5_FS_2020.pdf. 2 Verwaltungsgericht Stuttgart Urteil vom 26.7.2017, 13 K 5412/15 3 Le gouvernement du Land (dirigé par une coalition Verts/CDU) a fait plusieurs fois appel de cette décision mais ces appels ont été rejetés par la cour administrative du Land ; il a en outre été condamné au paiement d’amendes et d’astreintes faute de mise en œuvre de la décision dans les délais. 4 https://www.stuttgart.de/leben/mobilitaet/dieselverkehrsverbot/ausnahmen-von-den-diesel-verkehrs verboten.php 5 Les services de la mairie de Stuttgart ont mis en place un service spécialisé pour la gestion des interdictions de circulation : Team Diesel‐Verkehrsverbote (Amt für öffentliche Ordnung). 6 https://www.stuttgart.de/vv/leistungen/diesel-verkehrsverbote-ausnahmegenehmigungen-beantrag en.php
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 Les contrôles des interdictions de circulation des véhicules diesel sont effectués par la police, dans le cadre des contrôles habituels de la circulation. De plus, le bureau municipal des amendes contrôle systématiquement la classe d’émission des véhicules lors du traitement de toute infraction (par exemple, excès de vitesse, franchissement d’un feu rouge ou infraction au stationnement)1.
 
@@ -3266,7 +3109,6 @@ Selon les autorités municipales, « La qualité de l’air à Stuttgart s’est
 [^4]: 4 Ibid. 5 https://www.lubw.baden-wuerttemberg.de/luft/no2-gleitende-12-monats-mittelwerte 6 https://www.lubw.baden-wuerttemberg.de/documents/10 184/1450 058/Jahreswerte_2022_NO2_O 3_PM10_PM25.pdf
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 ## 2. BELGIQUE
 
@@ -3293,7 +3135,6 @@ Pour la Région de Bruxelles-Capitale, l’ordonnance du 2 mai 2013 portant code
 [^1]: 1 Low emissions zones. 2 Ordonnance du 2 mai 2013 portant le Code bruxellois de l’Air, du Climat et de la Maîtrise de l’Énergie (COBRACE).
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 - « Le Gouvernement tient également compte de critères socio-économiques et de la situation particulière des usagers, notamment des personnes résidant à l’intérieur des zones de basses émissions ».
 
@@ -3308,7 +3149,6 @@ La réglementation s’applique aux voitures, camionnettes, minibus, bus et auto
 [^1]: 1 Arrêté du Gouvernement de la Région de Bruxelles-Capitale relatif à la création d’une zone de basses émissions du 25 janvier 2018. 2 https://ibsa.brussels/chiffres/chiffres-cles-de-la-region 3 Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 25 janvier 2018, article 5, paragraphe 1. 4 Les véhicules immatriculés à l’étranger représentant une part importante du trafic, la région plaide « en faveur d’un cadre législatif européen qui permettrait aux autorités d’accéder aux informations techniques des véhicules provenant de pays tiers pour le contrôle des LEZ. Ce cadre permettrait de lever l’obligation d’enregistrement, comme c’est déjà le cas pour les véhicules provenant des Pays-Bas. La Région est impliquée dans plusieurs initiatives œuvrant en ce sens. (…) En 2021, le gouvernement a chargé Bruxelles Mobilité de mettre en place une équipe mobile chargée de contrôler les véhicules immatriculés à l’étranger qui circulent dans la LEZ. » Région de Bruxelles-Capitale, Évaluation de la zone de basses émissions, rapport 2021, p. 16.
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 CARTE DE LA ZFE DE BRUXELLES
 
@@ -3317,7 +3157,6 @@ Source :https://lez.brussels/mytax/fr/practical ?tab=ZoneLEZ
 Depuis le 1er janvier 2022, les voitures, minibus, bus et autocars et les camionnettes avec un moteur diesel de la norme Euro 0, 1, 2, 3 et 4 ou à l’essence avec la norme Euro 0 et 1 sont interdits à la circulation. Les critères seront renforcés en 2025 (interdiction des voitures à moteur essence Euro 2 et diesel Euro 5), puis progressivement jusqu’en 2036, selon le calendrier ci-dessous.
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 CALENDRIER DES RESTRICTIONS DE LA ZFE DE BRUXELLES
 
@@ -3334,7 +3173,6 @@ L’accès à la ZFE peut être autorisé, par dérogation et sur demande, aux v
 [^1]: 1 Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 25 janvier 2018, article 5, paragraphe 2.
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 - les véhicules adaptés au transport de personnes handicapées, adaptés aux fauteuils roulants ainsi que les véhicules des personnes titulaires d’une carte de stationnement pour personnes handicapées, à condition de fournir les justificatifs requis (dérogation valable cinq ans) ;
 
@@ -3357,7 +3195,6 @@ En outre, pour les véhicules non conformes, il est possible d’acheter un « P
 [^1]: 1 https://lez.brussels/mytax/fr/exemptions 2 Région de Bruxelles-Capitale, Évaluation de la zone de basses émissions, rapport 2021, p. 15 3 Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 25 janvier 2018, article 5, paragraphe 6. Initialement, la réglementation prévoyait au maximum 8 pass par an et par véhicule mais ce nombre a été revu à la hausse lors de l’introduction des nouvelles restrictions le 1er janvier 2022. 4 Région de Bruxelles-Capitale, Évaluation de la zone de basses émissions, rapport 2021, p. 15
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 Les véhicules autorisés à la circulation et immatriculés en Belgique n’ont aucune démarche à effectuer pour pouvoir circuler dans la ZFE (pas d’achat de vignette ou de sticker). En revanche, les véhicules immatriculés à l’étranger (à l’exception de ceux immatriculés aux Pays-Bas) doivent s’enregistrer en ligne sur le site internet dédié de la ZFE, préalablement à leur passage ou le lendemain1.
 
@@ -3378,7 +3215,6 @@ Les mesures d’accompagnement suivantes sont également mises en œuvre par la 
 [^3]: 3 Ibid. 4 Région de Bruxelles-Capitale, op. cit., p. 23 5 https://lez.brussels/mytax/fr/ 6 Région de Bruxelles-Capitale, op. cit., p. 24.
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 - la distribution de primes pour les particuliers et les entreprises. La prime Bruxell’Air s’adresse aux particuliers qui souhaitent adopter d’autres modes de mobilité que la voiture personnelle. Elle a été réformée en 2021 afin de simplifier ses modalités d’octroi et sa gestion. Son montant (de 200 euros à 900 euros) varie en fonction des revenus du ménage du demandeur et donne accès à des aides en faveur de plusieurs options de mobilité (budget vélo, vélos partagés, voitures partagées, taxi et transports en commun)1. Elle est conditionnée à la radiation de la plaque d’immatriculation du bénéficiaire. La prime LEZ s’adresse quant à elle aux petites et moyennes entreprises bruxelloises qui doivent remplacer leurs véhicules utilitaires légers concernés par l’interdiction de circuler dans la ZFE. Le nombre de primes distribuées et son montant maximum (15 000 euros au lieu de 3 000 euros) ont tous deux augmenté en 20222.
 
@@ -3393,7 +3229,6 @@ Le rapport 2021 d’évaluation de la zone de basses émissions relève que :
 [^1]: 1 https://environnement.brussels/citoyen/services-et-demandes/primes-et-aides-financieres/prime-bru xellair 2 https://economie-emploi.brussels/prime-lez 3 https://lez.brussels/mytax/fr/practical ?tab=Impact 4 Région de Bruxelles-Capitale, op. cit., p. 5.
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 ## 3. ITALIE
 
@@ -3418,7 +3253,6 @@ L’article 3 du code de la route3 définit une ZTL comme « une zone dans laque
 [^1]: 1 Sur un total d’environ 7 900 communes en Italie. 2 https://www.mit.gov.it/nfsmitgov/files/media/normativa/2023-01/elencovarchi_18_01_2023.pdf 3 Decreto legislativo 30 aprile 1992, n. 285, Nuovo codice della strada.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 - peuvent subordonner à péage l’entrée ou la circulation des véhicules à moteur dans une ZTL. Un arrêté du ministre des infrastructures et des transports précise les types de communes pouvant mettre en place un tel péage, les modes de collecte des paiements, les catégories de véhicules exemptés ainsi que les plafonds tarifaires, en tenant compte des émissions polluantes des véhicules et des types de permis de conduire ;
 
@@ -3437,7 +3271,6 @@ Capitale de la région de Lombardie, la ville de Milan compte 1,36 million d’h
 [^1]: 1 https://www.mit.gov.it/sites/default/files/media/notizia/2019-07/Linee_Guida_ZTL_5050_28_giug no_2019.pdf 2 La métropole de Milan, qui a succédé en 2015 à la province de Milan, compte 3,22 millions d’habitants, pour une superficie de 1 576 km2.
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 ## La ZTL de la province de Milan (dispositif régional)
 
@@ -3452,7 +3285,6 @@ Depuis septembre 2020, les voitures et les camions les plus polluants (véhicule
 [^1]: 1 https://www.regione.lombardia.it/wps/wcm/connect/b33e3947-04c6-4bae-a009-074551396bb7/elen co+comuni+Fascia+ 2.pdf ?MOD=AJPERES&CACHEID=b33e3947-04c6-4bae-a009-074551396bb 7 2 https://www.regione.lombardia.it/wps/wcm/connect/f390672e-0066-4750-a5cc-171c21b5a58c/map pa+ambito+di+applicazione.pdf ?MOD=AJPERES&CACHEID=ROOTWORKSPACE-f390672e-0 066-4750-a5cc-171c21b5a58c-oeIugn5 3 Regione Lombardia, Delibera di Giunta Regionale n. 3606 del 28 settembre 2020
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 Depuis le 1er octobre 2022, des restrictions de circulation s’appliquent également aux véhicules (voitures et camions) diesel de norme Euro 4 durant le semestre d’hiver (du 1er octobre au 31 mars), du lundi au vendredi de 7 h 30 à 19 h 30, dans les 209 communes de niveau 1 et dans les cinq communes de niveau 2 comptant plus de 30 000 habitants1 2 - en dehors de la ville de Milan qui applique ses propres restrictions.
 
@@ -3469,7 +3301,6 @@ Source : Région Lombardie3
 [^1]: 1 Varese, Lecco, Vigevano, Abbiategrasso et S. Giuliano Milanese. 2 Regione Lombardia, Delibera di Giunta Regionale n. 6545 del 20 giugno 2022 3 https://www.regione.lombardia.it/wps/wcm/connect/c00e047a-38da-458d-b687-b5cf4ccf96e6/2022_ LIMITAZIONI+PERMANENTI+_NEW.pdf ?MOD=AJPERES&CACHEID=ROOTWORKSPAC E-c00e047a-38da-458d-b687-b5cf4ccf96e6-oeIR8XN
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 Ces restrictions de circulation ne s’appliquent pas sur les axes routiers suivants : autoroutes, routes d’intérêt régional (R1), tronçons de liaison entre les voies citées précédemment, embranchements autoroutiers et parkings situés aux gares périphériques des transports en commun1.
 
@@ -3482,7 +3313,6 @@ Des dérogations sont également prévues dans les cas de figure suivants :
 [^1]: 1 Legge Regionale 11 dicembre 2006 , N. 24, Norme per la prevenzione e la riduzione delle emissioni in atmosfera a tutela della salute e dell’ambiente, article 13 2 https://www.regione.lombardia.it/wps/portal/istituzionale/HP/DettaglioRedazionale/servizi-e-infor mazioni/cittadini/Tutela-ambientale/Qualita-dell-aria/misure-di-limitazione-per-qualita-aria/misure -di-limitazione-per-qualita-aria 3 Un système efficace de dépoussiérage désigne un système capable de garantir une valeur d’émission de masse de particules égale ou inférieure à 0,0045 g/km ou égale ou inférieure à 0,01 g/kWh, dans l’attente de la réglementation des systèmes capables de réduire à la fois l’émission de poussières et l’émission d’oxydes d’azote (pertinents pour la formation de particules secondaires) et jusqu’au 31 mars 2023 pour les voitures (catégorie M1) et jusqu’au 30 septembre 2024 pour les véhicules utilitaires et bus (catégories N1, N2, N3, M2 et M3).
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 - les véhicules diesel de classe Euro 4 dont les propriétaires sont en possession d’un contrat d’achat d’un véhicule de remplacement, daté d’avant le 1er octobre 2022, jusqu’à la livraison du nouveau véhicule et au plus tard le 31 mars 2023 ;
 
@@ -3507,7 +3337,6 @@ Introduite en 2012, la ZTL de la zone B couvre toute la ville de Milan - en-deho
 [^1]: 1 Voir le barème complet : https://www.movein.regione.lombardia.it/movein/#/cms/move-in 2 https://www.movein.regione.lombardia.it/movein/#/cms/ztls/areaB 3 Legge Regionale 11 dicembre 2006 , N. 24, article 13, paragraphe 6 bis. 4 Legge Regionale 11 dicembre 2006 , N. 24, article 27, paragraphe 18 bis.
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 CARTE ET PANNEAU DES ZONES DE CIRCULATION RESTREINTE B ET C
 
@@ -3522,7 +3351,6 @@ Un certain nombre de dérogations permanentes sont prévues4. Ainsi, les restric
 [^1]: 1 https://geoportale.comune.milano.it/portal/apps/webappviewer/index.html ?id=bab7a4fea79f4e8bb0 ab01e203 168 995 2 Par rapport à 2019, les restrictions de circulation ont été étendues aux véhicules à moteur essence Euro 2 et aux véhicules à moteur diesel Euro 5. 3 https://www.comune.milano.it/aree-tematiche/mobilita/area-b 4 https://www.comune.milano.it/aree-tematiche/mobilita/area-b/area-b-domande-e-risposte 5 Les véhicules historiques ou de collections entre 20 ans et 40 ans ne bénéficient pas d’une dérogation permanente mais ont droit à un quota de 25 jours dérogatoires (en plus des 50 jours accordés jusqu’au 30 septembre 2023).
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 De plus, à l’occasion du durcissement des restrictions de circulation le 1er octobre 2022, de multiples dérogations temporaires d’un an, jusqu’au 30 septembre 2023, ont été introduites, à savoir1 :
 
@@ -3547,7 +3375,6 @@ Les personnes dont les véhicules sont soumis à restriction (véhicules à mote
 [^3]: 3 L’Indicatore della Situazione Economica Equivalente (ISEE) est un indicateur utilisé pour mesurer la situation économique des familles en Italie, notamment utilisé pour l’attribution de prestations sociales.
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 L’adhésion à MoVe In permet de circuler librement à toute heure de la journée, jusqu’à un nombre maximum de kilomètres par an, établi en fonction du type de véhicule et de sa classe environnementale (par exemple, 2 000 km par an pour un véhicule diesel Euro 5 et 1 800 km par an pour un véhicule diesel Euro 4)1.
 
@@ -3566,7 +3393,6 @@ Pour les résidents, l’aide porte sur l’achat de véhicules électriques, hy
 [^1]: 1 https://www.comune.milano.it/aree-tematiche/mobilita/area-b/movein-area-b 2 https://www.comune.milano.it/aree-tematiche/mobilita/ztl-zone-a-traffico-limitato-corsie-riservate-aree-pedonali 3 https://www.comune.milano.it/servizi/pass-per-ztl 4 https://www.comune.milano.it/aree-tematiche/mobilita/ztl-zone-a-traffico-limitato-corsie-riservate-aree-pedonali 5 Le système de télésurveillance de la ville de Milan fournit systématiquement une photo prouvant l’infraction. Voir : https://www.comune.milano.it/servizi/multe-e-sanzioni-foto-infrazioni 6 https://www.comune.milano.it/aree-tematiche/mobilita/area-b/area-b-contributi-per-la-sostituzione -dei-veicoli1
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 La municipalité de Milan a adopté un calendrier de durcissement progressif des restrictions de circulation jusqu’en 2030 (interdiction de circulation de tous les véhicules à moteurs diesel Euro 6). Pour les voitures de particuliers, la prochaine échéance est le 1er janvier 2025, avec l’extension de l’interdiction à la circulation aux voitures à moteur essence Euro 3 et à moteur diesel Euro 6 A, B et C acquis après le 31 janvier 2018.
 
@@ -3593,7 +3419,6 @@ CALENDRIER D’ÉVOLUTION DES RESTRICTIONS DE CIRCULATION
 [^1]: 1 Véhicules acquis après le 31 décembre 2018. 2 https://www.comune.milano.it/documents/20 126/696 294/Area_B+ %281535 359 330 748 %29.p df/eda52f27-24ba-23a9-59cc-dadafb19993d ?t=1551 459 125 554
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 ## La zone C (ville de Milan)
 
@@ -3618,7 +3443,6 @@ Les conducteurs de véhicules autorisés à la circulation dans la zone C doiven
 [^1]: 1 https://www.comune.milano.it/aree-tematiche/mobilita/area-c/area-c-calendario-prossimi-divieti 2 https://www.comune.milano.it/aree-tematiche/mobilita/area-c/area-c-domande-e-risposte 3 https://www.comune.milano.it/aree-tematiche/mobilita/area-c/area-c-domande-e-risposte
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 Sont exemptés de péage : les véhicules électriques1, les véhicules à deux roues autorisés à entrer dans la zone C, les véhicules des corps diplomatique et consulaire, les ambulances et les véhicules de la protection civile, de la police et des forces armées, les véhicules des personnes handicapées ainsi que, jusqu’au 30 septembre 2023, les autobus et les camionnettes hybrides.
 

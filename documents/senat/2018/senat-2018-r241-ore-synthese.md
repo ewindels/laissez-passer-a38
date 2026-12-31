@@ -20,7 +20,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 N O T E D E S Y N T H È S E
 
@@ -63,7 +62,6 @@ Au-delà des défaillances grandissantes d’un système technique, c’est bien
 Sénat – 15, rue de Vaugirard - 75291 Paris Cedex 06 - www.senat.fr
 
 <!-- p. 2 -->
-<!-- entete-page: ORIENTATION ET RÉUSSITE DES ÉTUDIANTS 2 -->
 
 # Le Plan Étudiants entre avancées et inquiétudes
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -91,7 +90,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -116,7 +114,6 @@ b) Les dépenses d'investissement et de fonctionnement liées à l'interception 
 c) Les versements au profit du budget général ou du désendettement de l'État pour un montant qui ne peut être inférieur à 15 % du produit visé au a du 1°. La contribution au désendettement de l'État ne s'applique pas au produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences libérées par le ministère de la défense jusqu'au 31 décembre 2014.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -148,7 +145,6 @@ c) Les versements au profit du budget général ou du désendettement de l'État
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -168,7 +164,6 @@ La recette prévisionnelle de 850 M€ inscrite en LFI 2011 correspondait aux pr
 L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a finalement donné lieu à l’enregistrement d’une recette globale de 936 129 513 €. Ces recettes ont été perçues en octobre 2011 et donc rattachées en intégralité à l’exercice 2011.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -189,7 +184,6 @@ L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a fina
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -204,7 +198,6 @@ L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a fina
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -222,7 +215,6 @@ L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a fina
 # PROGRAMME 761
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 Désendettement de l’État Programme n° 761 15 -->
 
 ### PROGRAMME 761
 
@@ -237,7 +229,6 @@ L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a fina
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Désendettement de l’État Programme n° 761 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -248,7 +239,6 @@ L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a fina
 ### Responsable du programme n° 761 : Désendettement de l’État
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 761 Désendettement de l’État 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -281,7 +271,6 @@ L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a fina
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Désendettement de l’État Programme n° 761 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -306,7 +295,6 @@ L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a fina
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 761 Désendettement de l’État 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -324,7 +312,6 @@ L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a fina
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Désendettement de l’État Programme n° 761 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -339,7 +326,6 @@ L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a fina
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 761 Désendettement de l’État 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -353,7 +339,6 @@ L’attribution de la bande de fréquences 2,6 GHz, le 22 septembre 2011, a fina
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Désendettement de l’État Programme n° 761 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -370,7 +355,6 @@ Le responsable du programme est le sous-directeur du Budget en charge des télé
 ACTION n° 01 : Désendettement de l’État
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 761 Désendettement de l’État 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -390,7 +374,6 @@ ACTION n° 01 : Désendettement de l’État
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Désendettement de l’État Programme n° 761 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -503,7 +486,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 0
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 761 Désendettement de l’État 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -529,7 +511,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 # PROGRAMME 762
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 Optimisation de l’usage du spectre hertzien Programme n° 762 27 -->
 
 ### PROGRAMME 762
 
@@ -545,7 +526,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Optimisation de l’usage du spectre hertzien Programme n° 762 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -562,7 +542,6 @@ En raison de l’arrivée tardive des recettes, seuls 89 M€ ont pu être conso
 Ces ressources servent à financer une partie des opérations programmées par les programmes de la mission « Défense ». Les dépenses supportées par ce programme sont, d’une part, des dépenses liées aux services de télécommunications utilisant le spectre hertzien ou visant à en améliorer l’utilisation et, d’autre part, des dépenses liées à l’interception ou au traitement des émissions électromagnétiques à des fins de surveillance ou de renseignement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 Optimisation de l’usage du spectre hertzien CRÉDITS DU PROGRAMME Programme n° 762 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -601,7 +580,6 @@ Ces ressources servent à financer une partie des opérations programmées par l
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Optimisation de l’usage du spectre hertzien Programme n° 762 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -632,7 +610,6 @@ Ces ressources servent à financer une partie des opérations programmées par l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 Optimisation de l’usage du spectre hertzien CRÉDITS DU PROGRAMME Programme n° 762 31 -->
 
 <!-- tableau id=p031-t236 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -652,7 +629,6 @@ Ces ressources servent à financer une partie des opérations programmées par l
 (*) y.c. FDC et ADP
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Optimisation de l’usage du spectre hertzien Programme n° 762 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -673,7 +649,6 @@ Ces ressources servent à financer une partie des opérations programmées par l
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 762 Optimisation de l’usage du spectre hertzien 33 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -694,7 +669,6 @@ Action n°01 (48,26 %)
 Action n°02 (51,74 %)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Optimisation de l’usage du spectre hertzien Programme n° 762 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -719,7 +693,6 @@ ACTION n° 01 : Amélioration de l’usage du spectre hertzien
 ACTION n° 02 : Interception et traitement des émissions électromagnétiques
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -742,7 +715,6 @@ ACTION n° 02 : Interception et traitement des émissions électromagnétiques
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Optimisation de l’usage du spectre hertzien Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -861,7 +833,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^89]: 89 313 690 89 313 690 0
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -909,7 +880,6 @@ L’ensemble des autorisations d’engagement et de crédits de paiement consomm
 L’opération COMCEPT (besoins COMplémentaires en Communications d’Élongation de Projection et de Théâtre), réalisée en coopération avec l’Italie, vise à compléter à moindre coût les moyens de communication par satellite militaire. Elle permettra de délester les moyens militaires (SYRACUSE) des communications hors « noyau dur ». En outre, COMCEPT permet de satisfaire l’augmentation des besoins de communication satellitaire dont la mise en œuvre de drones.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Optimisation de l’usage du spectre hertzien Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Le système COMCEPT sera constitué :
 
@@ -957,7 +927,6 @@ CONTACT fournira une famille de radios sécurisées destinées à équiper diff�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 39 -->
 
 ### COÛTS SYNTHÉTIQUES
 

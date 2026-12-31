@@ -48,7 +48,6 @@ Assemblée nationale (15ème législ.) : 1516, 1646, 1547 et T.A. 214
 Sénat : 230 et 233 (2018-2019)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -70,7 +69,6 @@ Sénat : 230 et 233 (2018-2019)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 ## LES CONCLUSIONS DE LA COMMISSION DES AFFAIRES SOCIALES
 
@@ -89,7 +87,6 @@ La commission a également tenu compte du contexte politique et social, qui néc
 Sur la base de ces éléments, elle a adopté le texte transmis par l’Assemblée nationale sans modification.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # AVANT-PROPOS
 
@@ -114,7 +111,6 @@ Afin que les engagements présidentiels puissent s’appliquer dès le début de
 Son délai d’examen est particulièrement bref puisque les députés ont adopté ce texte, avec modifications, dès le lendemain. De même, le Sénat est invité à se prononcer sur ce projet de loi ce vendredi 21 décembre, soit le surlendemain de son adoption par le conseil des ministres et le jour même de sa transmission par l’Assemblée nationale.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Votre rapporteur comprend, certes, l’urgence d’apaiser les esprits en montrant à nos concitoyens la traduction concrète de la parole politique. Néanmoins, il regrette les conditions d’examen du présent projet de loi, qui contrastent avec l’importance des sujets traités et leurs conséquences sur les finances publiques – qu’il s’agisse des comptes de l’État ou des administrations de sécurité sociale. Malgré la relative brièveté de ce texte, de telles conditions ne sont pas complètement compatibles avec l’exercice d’un travail parlementaire approfondi autant que nécessaire, en dépit de la bonne coopération du Gouvernement et de ses services.
 
@@ -123,7 +119,6 @@ Toutefois, au regard du contexte politique et social très particulier dans lequ
 Dans ces conditions, votre commission vous propose d’adopter le présent présent de loi sans modification.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 # EXPOSÉ GÉNÉRAL
 
@@ -144,7 +139,6 @@ Les premières annonces, formulées par le Premier ministre, ont concerné :
 - et le gel des tarifs réglementés de l’électricité et du gaz pendant l’hiver. D’après les informations obtenues par votre rapporteur, s’agissant du gaz, le Gouvernement a demandé à Engie de procéder, d’ici à la fin du mois de décembre 2018, à une opération de couverture portant sur les volumes de ventes aux tarifs réglementés des mois de février à juin 2019. Cette opération conduira à la suspension, pour ces cinq mois, de la formule d’évolution des tarifs réglementés actuellement utilisée. Et, s’agissant de l’électricité, la Commission de régulation de l’énergie a indiqué qu’elle transmettrait en février sa proposition d’évolution des tarifs réglementés. Le Gouvernement, qui dispose ensuite d’un délai légal de trois mois pour valider cette proposition ou s’y opposer, compte utiliser pleinement ce délai afin que les tarifs réglementés n’augmentent pas durant la période hivernale.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Le Président de la République a ensuite annoncé, dans son discours du 10 décembre :
 
@@ -167,7 +161,6 @@ Quant à l’augmentation du pouvoir d’achat des personnes rémunérées au SM
 Ces différentes mesures, qui auront un effet tangible sur le pouvoir d’achat des ménages concernés, se traduiront par un coût élevé pour les finances publiques.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Le tableau suivant récapitule l’impact financier de ces mesures.
 
@@ -195,7 +188,6 @@ De plus, selon les informations transmises à votre rapporteur, les mesures suiv
 - et des économies en gestion sur les dépenses de l’État, dont la nature précise reste à déterminer, pour un montant de 1,5 milliard d’euros.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Au total, si l’ensemble de ce programme était réalisé au niveau du rendement escompté, ces mesures de compensation rapporteraient 3,9 milliards d’euros.
 
@@ -227,7 +219,6 @@ D’un point de vue juridique, le présent projet de loi n’étant pas un PLFSS
 Néanmoins, si le Gouvernement appliquait strictement les principes qu’il a définis dans son rapport au Parlement de juillet 2018 sur la rénovation des relations financières entre l’État et la sécurité sociale, en faisant porter à la sécurité sociale la totalité de ses pertes de recettes à l’occasion de l’examen d’un prochain PLFSS, les soldes de la sécurité sociale seraient les suivants.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Tableau d’équilibre de l’ensemble des régimes obligatoires de base de la sécurité
 
@@ -267,7 +258,6 @@ En ne prenant en compte que le régime général de la sécurité sociale, c’e
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 En tout état de cause, le retour à l’équilibre des comptes de la sécurité sociale n’interviendrait donc pas en 2019.
 
@@ -280,7 +270,6 @@ Au-delà de cet aspect conjoncturel, cette évolution montre à quel point étai
 Sous le bénéfice de ces observations et des commentaires d’articles ci-après, votre commission, dans un souci de responsabilité et de mise en œuvre rapide des dispositions de ce projet de loi, qui rejoignent des préoccupations qu’elle a exprimées au cours des deux dernières sessions budgétaires, n’a pas modifié le texte adopté par l’Assemblée nationale et souhaite son adoption conforme par le Sénat.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -309,7 +298,6 @@ Le I du présent article propose que la prime exceptionnelle de pouvoir d’acha
 - les chambres de métiers, les services à caractère industriel et commercial gérés par les chambres de commerce et d’industrie territoriales, les chambres d’agriculture, ainsi que les établissements et services d’utilité agricole de ces chambres (4° du même article L. 5424-1) ;
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 - l’ancienne entreprise France Telecom, désormais dénommée Orange, notamment pour ses employés demeurés à l’ancien statut (5° du même article L. 5424-1) ;
 
@@ -348,7 +336,6 @@ S’agissant des conditions d’octroi de la prime, celle-ci doit être attribu�
 [^1]: 1 Aux termes du décret n° 2017-1719 du 20 décembre 2017, la valeur horaire du SMIC en métropole, en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon s’élève à 9,88 € brut. Cela correspond à une valeur annuelle de 17 981,60 € brut.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 S’agissant des modalités d’adoption de la prime par l’employeur, le III du présent article prévoit que son montant, l’éventuel plafond limitant le champ de ses bénéficiaires et la modulation de son niveau entre les bénéficiaires fassent l’objet d’un accord d’entreprise. Toutefois, à défaut d’un tel accord, ces modalités pourraient être arrêtées au plus tard le 31 janvier 2019 par décision unilatérale du chef d’entreprise. Dans ce cas, l’employeur devrait en informer au plus tard le 31 mars 2019 le comité social et économique, le comité d’entreprise, les délégués du personnel ou la délégation unique du personnel s’ils existent.
 
@@ -377,7 +364,6 @@ Aux termes du V du présent article, l’ensemble de ces dispositions seraient a
 Elle serait par ailleurs applicable, sans qu’il soit nécessaire de le préciser par la loi, en Guadeloupe, en Guyane, en Martinique, à La Réunion et à Saint-Martin.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 ## II - Les modifications adoptées par l’Assemblée nationale
 
@@ -402,7 +388,6 @@ De plus, il est effectivement nécessaire de préciser que la prime exceptionnel
 La commission a adopté cet article sans modification.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Article 2 (art. 81 quater et 1417 du code général des impôts et art. 7 de la loi de financement de sécurité sociale pour 2019) Anticipation de l’exonération de cotisations sociales des heures
 
@@ -429,7 +414,6 @@ La majoration salariale correspondante doit s’inscrire dans la limite :
 [^1]: 1 Rapport n° 111 (2018-2019), Tome II, commentaire de l’article 7. 2 Article L. 3121-36 du code du travail. 3 Articles L. 3123-22 et L. 3123-29 du code du travail.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Dans ces conditions, le salarié sera exonéré des cotisations d’origine légale et conventionnelle dont il est redevable au titre des heures concernées.
 
@@ -455,7 +439,6 @@ En revanche, pour les contractuels, l’exonération concernerait aussi bien les
 [^1]: 1 Soit 6,9 % dans la limite d’un plafond de la sécurité sociale + 0,3 % sans plafonnement.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Le tableau suivant rend compte de quelques situations qui pourraient se présenter.
 
@@ -491,7 +474,6 @@ Le coût total de ce dispositif s'établirait ainsi dès l'année prochaine à 1
 Par rapport à la version votée dans le cadre du PLFSS, cela représenterait, en 2019, un surcoût de 1,3 milliard d'euros.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 ## B. L’exonération d’impôt sur le revenu de ces mêmes rémunérations
 
@@ -518,7 +500,6 @@ Votre commission, favorable au principe de l'exonération des heures supplément
 Le fait de ne pas étendre l'exonération aux cotisations et contributions patronales ne fait pas de ce dispositif une incitation aux employeurs à privilégier les heures supplémentaires par rapport aux embauches, mais constitue une mesure de pouvoir d'achat à destination des salariés qui accompliraient de telles heures supplémentaires.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 D'un point de vue plus technique, l'instauration d'une limitation à l'exonération à un niveau élevé envoie un message clair qu'il ne s'agit pas de remplacer des primes de cadres supérieurs par des « heures supplémentaires » défiscalisées et désocialisées. Un tel garde-fou peut se révéler utile au regard de pratiques constatées lors de l'instauration d'un dispositif similaire sous le mandat du Président Nicolas Sarkozy. Selon l’étude d’impact annexée au projet de loi, environ 95 % des heures supplémentaires effectuées se situeront sous ce plafond.
 
@@ -543,7 +524,6 @@ Toutefois, en vertu du III du même article L. 136-8, les titulaires de pensions
 [^1]: 1 Il s’agit donc du revenu fiscal de référence. 2 En dessous de ce seuil, les pensions de retraite ou d’invalidité et les allocations de chômage ne sont soumises à aucune cotisation et contribution sociale. 3 Il s’agit des montants applicables en 2018. Ils sont revalorisés chaque année conformément à l’inflation hors tabac constatée pour l’avant-dernière année.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Le seuil est majoré à hauteur de 2 942 euros par demi-part supplémentaire, ce qui porte à 16 902 euros pour un couple l’entrée au taux de 8,3 %1. Des seuils plus élevés s’appliquent outre-mer, avec un avantage encore renforcé en Guyane.
 
@@ -572,7 +552,6 @@ L'article 11 du projet de loi de financement de la sécurité sociale a procéd�
 [^1]: 1 Ou de 6,2 % pour les allocations de chômage.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 De ce fait, dès l’année prochaine, il faudra donc disposer deux années de suite de revenus au-dessus du seuil à partir duquel s’applique le taux « normal » de 8,3 % pour les pensions (et de 6,2 % pour les allocations de chômage) afin d’avoir à acquitter effectivement la CSG à ce taux.
 
@@ -591,7 +570,6 @@ Par coordination, il est également proposé d’adapter la rédaction du III de
 Au bout du compte, et dans un souci de clarté, le tableau suivant retrace, pour les retraités dont les revenus se composeraient exclusivement de pensions, les niveaux de revenus nets correspondant à chacun des seuils de taux de CSG.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 <!-- tableau id=p026-t119 pages=26 -->
 - **Titre** : Revenus nets correspondant aux différents seuils de CSG
@@ -621,7 +599,6 @@ Le II procède à une rectification rédactionnelle de l’article L. 14-10-4 du
 Le 1° du III vise à tirer les conséquences de la création d’une tranche à 6,6 % au sein de l’article L. 131-8 du code de la sécurité sociale, pour régler la répartition du produit de la CSG à 6,6 % entre les organismes de sécurité sociale.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 ## C. L'entrée en vigueur des dispositions proposées
 
@@ -648,7 +625,6 @@ Lors de l’examen des deux derniers PLFSS, le Sénat avait souligné le caract�
 Dans cette optique, le rétablissement d’un taux de 6,6 % pour 3,8 millions de foyers, correspondant, pour une personne seule, à des revenus compris entre 1 350 et 2000 euros par mois, est un geste positif qui se rapproche de la position défendue par notre assemblée.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Bien entendu, au-delà du principe, l’exécution rapide de la mesure sera essentielle, à la fois pour préserver le pouvoir d’achat des intéressés et pour rétablir la confiance. L’initiative de l’Assemblée nationale consistant à ramener à mai 2019 (au lieu du 1er juillet) la date limite à laquelle la régularisation aura dû être effectuée est donc tout à fait opportune – et selon les propos tenus par les ministres lors de l’audition par votre commission, sera techniquement possible.
 
@@ -673,7 +649,6 @@ Elle est initialement fondée sur un revenu minimal garanti, égal à un montant
 [^1]: 1 Décret n° 2018-836 du 3 octobre 2018 portant revalorisation du montant forfaitaire de la prime d'activité et réduction de l'abattement appliqué aux revenus professionnels.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 S’y ajoute le montant de la prime d’activité individuelle. Une première bonification individuelle est définie à l’article D. 843-2 du code de la sécurité sociale. Elle est versée à partir d’un revenu professionnel égal à 0,5 salaire minimum de croissance (SMIC) net, et croît proportionnellement à ce revenu jusqu’à atteindre un plafond d’environ 70,5 euros à 0,8 SMIC net.
 
@@ -732,7 +707,6 @@ Depuis lors, à la suite du discours du Président de la République prévoyant 
 - d’autre part, de tirer les conséquences budgétaires des annonces du Président de la République, en augmentant au total de 2,7 milliards d’euros les crédits du programme 304, qui finance la prime d’activité.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Le ministre de l’action et des comptes publics a précisé que la revalorisation exceptionnelle du montant de la prime d’activité pour les travailleurs rémunérés au SMIC, dont les modalités seront ultérieurement déclinées par décret, serait de l’ordre de 70 euros, sans préciser si cette augmentation concernait le socle ou l’une ou l’autre des bonifications individuelles. Cette revalorisation exceptionnelle s’ajoutera à celle mise en œuvre par le décret du 3 octobre 2018 qui, pour les travailleurs rémunérés au SMIC, prévoyait déjà une augmentation de 20 euros du montant de la prestation.
 
@@ -751,7 +725,6 @@ Dans la version initiale de l’article, ce rapport aurait également pour objet
 La commission des affaires sociales de l’Assemblée nationale a adopté, à l’initiative de notre collègue député Boris Vallaud, un amendement de précision qui assurera que le rapport du Gouvernement propose bien des pistes de réforme pour améliorer le recours à la prestation et son impact sur le pouvoir d’achat des ménages modestes.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 ## III - La position de la commission
 
@@ -764,7 +737,6 @@ En outre, votre rapporteur approuve la modification introduite par l’Assemblé
 La commission vous demande d’adopter cet article sans modification.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -787,7 +759,6 @@ Nous attendons donc, mesdames les ministres, que vous apportiez des précisions 
 Concernant la prime d’activité, dont le paramétrage relève très largement du pouvoir règlementaire, l’Assemblée nationale a prévu 2 milliards d’euros supplémentaires dans le PLF pour 2019 en plus des 600 millions d’euros déjà adoptés par le Sénat en deuxième délibération. La prime d’activité n’est présente dans le texte que sous la forme d’un rapport au Parlement ; nous souhaiterions que vous puissiez détailler les intentions du Gouvernement sur l’impact que vous en attendez. Quels sont les objectifs que vous assignez désormais à cet outil ? Quelle articulation avec la lutte contre la pauvreté ?
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Mme Muriel Pénicaud, ministre du travail. – Mme Agnès Buzyn et moi-même tenons tout d’abord à vous remercier d’avoir organisé, dans des délais contraints par l’urgence de la situation, cette audition sur le projet de loi portant mesures d’urgence économiques et sociales. Cette audition a lieu quelques heures après l’adoption de ce texte en conseil des ministres. Les mesures qu’il contient ont été annoncées par le Président de la République le 10 décembre ; elles ont été précisées par le Premier ministre à la tribune de l’Assemblée nationale, jeudi dernier ; elles ont aussi été travaillées avec les deux chambres en amont de la discussion parlementaire que nous engageons à présent, grâce notamment à un échange constant entre les rapporteurs Olivier Véran et Jean-Marie Vanlerenberghe, que je remercie. Nous tenons à saluer cette démarche parlementaire car elle participe de notre capacité collective, au Gouvernement et au Parlement, à apporter des réponses rapides, fortes et concrètes à nos concitoyens, afin que chacun puisse vivre décemment de son travail et choisir sa vie professionnelle, dans un contexte de crise et d’urgence, mais aussi afin de concrétiser une société de l’émancipation sociale par le travail et l’éducation qui rompt avec les droits formels et le déterminisme de naissance ou géographique qui est questionné aujourd’hui. Les réformes structurelles que nous avons engagées depuis dix-huit mois vont profondément dans le sens de la transformation de notre modèle économique et social vers l’émancipation, conformément aux engagements pris par le Président de la République devant les Français : réformes du code du travail, de l’apprentissage, de la formation. Mais face à l’urgence de la situation, il faut accélérer, amplifier notre action pour que les bénéfices soient perceptibles, visibles et concrets plus rapidement pour nos concitoyens, notamment les travailleurs les plus modestes.
 
@@ -800,7 +771,6 @@ Si la situation ne date pas d’aujourd’hui, ce désespoir des vies empêchée
 Apporter des réponses rapides, c’est la condition d’un apaisement et c’est l’objet de ce projet de loi. Cet apaisement sera consolidé en régénérant notre bien commun le plus précieux, la démocratie, grâce au grand débat national qui démarre début janvier. Ce sera un deuxième temps essentiel. Mais à cette heure-ci, il s’agit d’apporter les premières réponses rapides, concrètes, visibles, à ceux qui en ont le plus besoin et ce, dès le début de l’année 2019.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Le projet de loi comporte quatre mesures. La première mesure concerne la possibilité donnée aux entreprises de verser une prime exceptionnelle allant jusqu’à 1 000 euros nets, exonérés de toute charge sociale et d’impôt sur le revenu pour les salariés rémunérés jusqu’à trois Smic bruts par mois, avant le 31 mars 2019. L’incitation est puissante puisque c’est la première fois qu’il n’y a ni charge patronale ni charge salariale ni impôt, y compris la CSG et CRDS, pour une prime exceptionnelle. En clair, si une entreprise donne une prime de 500 euros, celle-ci coûte 500 euros à l’entreprise et le salarié reçoit 500 euros nets.
 
@@ -813,7 +783,6 @@ Cette disposition bénéficiera à 3,8 millions de foyers, soit 5 millions de re
 La quatrième mesure concerne la prime d’activité. Même si le projet de loi n’en traite qu’indirectement à l’article 4 via un rapport que le Gouvernement remettra au Parlement, je souhaite vous expliquer notre choix pour que les personnes qui gagnent le Smic puissent voir leurs revenus augmenter de 100 euros.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 La prime d’activité existe depuis le 1er janvier 2016. Elle est bien connue et a fait ses preuves. Son taux de recours actuel est de 80 %, ce qui est assez remarquable pour une prestation quérable – notamment grâce au fait que 90 % des demandes se font en ligne. Beaucoup de jeunes, de femmes en situation de monoparentalité en bénéficient. Elle a fait reculer le taux de pauvreté et les trappes à inactivité. Elle est ciblée sur les foyers modestes qui gagnent entre 0,5 et 1,2 Smic.
 
@@ -830,7 +799,6 @@ La totalité de ces mesures représente, qu’il s’agisse d’allègements de 
 M. Jean-Marie Vanlerenberghe, rapporteur général. – Merci, mesdames les ministres, pour ces explications, qui répondent dans les grandes lignes à nos interrogations sur le projet de loi. Je vous poserai néanmoins plusieurs questions complémentaires, accompagnées de quelques remarques et suggestions.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 La politique étant un art d’exécution, mes questions porteront autant sur la manière d’appliquer les mesures que sur le contenu de celles-ci. En effet, il est indispensable que les Français comprennent bien ce qui est en jeu et ne se sentent pas trompés.
 
@@ -845,7 +813,6 @@ D’autre part, comment améliorer très vite le taux de recours à cette presta
 Enfin, toutes ces mesures entraîneront pour les administrations de sécurité sociale une perte de recettes d’environ 3 milliards d’euros. Pouvez-vous nous confirmer ce chiffre et nous garantir que ces pertes seront bien compensées par l’État, conformément à la loi Veil de 1994 ? J’espère que nous ne verrons pas dans le prochain projet de loi de financement de la sécurité sociale de nouvelles mesures de non-compensation, après celles figurant dans le projet de loi de financement de la sécurité sociale pour 2019…
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Mme Agnès Buzyn, ministre. – Je parlerai uniquement de la CSG et de la prime d’activité ; Muriel Pénicaud répondra sur les deux autres mesures.
 
@@ -866,7 +833,6 @@ Quant à la compensation, elle a déjà fait l’objet d’un débat lors de l�
 M. Jean-Marie Vanlerenberghe, rapporteur général. – Il me reste à poser une question sur la prime d’activité. Selon le dernier alinéa de l’article 4 du projet de loi, le rapport proposera, le cas échéant, des pistes de réforme pour améliorer le recours à la prestation. Je m’interroge sur l’expression « le cas échéant », très restrictive. Y aurait-il une raison cachée ?
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Mme Agnès Buzyn, ministre. – Cette expression ménage l’éventualité d’un versement automatique, qui nécessiterait de connaître la composition et le revenu global des familles. Nous travaillons sur un croisement des bases ressources, que la Caisse nationale des allocations familiales essaie de rendre plus contemporaines, et des bases de la DGFIP. Ces pistes sont ouvertes. Le rapport informera les parlementaires sur les moyens de faciliter le recours à la prime d’activité d’ici à 2020.
 
@@ -887,7 +853,6 @@ Mme Pascale Gruny. – Tant mieux pour ceux qui toucheront une prime, mais le ch
 Au demeurant, je me demande pourquoi elle prendra fin le 31 mars. Pourquoi ne pas laisser aux entreprises la liberté de verser une prime jusqu’à la fin de 2019 ? Compte tenu de la crise que beaucoup d’entre elles subissent depuis le 17 novembre, de nombreux salariés, notamment des entreprises commerciales, seront pénalisés. Ce n’est évidemment pas en trois mois que les pertes subies seront rattrapées.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 La défiscalisation des heures supplémentaires, nous y souscrivons d’autant plus que nous la réclamions.
 
@@ -914,7 +879,6 @@ D’autre part, pouvons-nous connaître le coût global de cette augmentation et
 Enfin, dans un contexte de croissance plus basse que prévu cette année, le Gouvernement a-t-il déjà des pistes en matière de recettes ?
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Mme Monique Lubin. – Entre les annonces du Président de la République et ce qui est finalement proposé, l’écart est considérable. Tous les salariés ont entendu le chef de l’État dire très solennellement que le Smic augmenterait – certes sans qu’il en coûte rien aux employeurs, ce qui révélait déjà la présence d’un loup… Une augmentation du Smic, c’est très différent d’une augmentation de la prime d’activité : le salaire progresse, ainsi que la protection sociale et les droits à pension !
 
@@ -933,7 +897,6 @@ Mme Agnès Buzyn, ministre. – La majoration ne concerne pas toutes les personn
 Nous avons fait le choix de cibler les familles modestes. Si nous avions retenu 100 % des personnes percevant un revenu au Smic, la base aurait été plus étroite autour de ce seuil, et nous aurions écarté par exemple les couples qui vivent avec deux Smic, soit 2 400 euros par mois, sans toucher aucune aide, alors que le couple qui touche 10 000 euros mensuels aurait perçu 100 euros de plus. Une application à la lettre de la mesure annoncée par le Président de la République ne serait pas conforme à son esprit. Nous entendons aider les personnes modestes qui ne bouclent pas leur fin de mois, celles qui sont sur les ronds-points… Grâce aux contours que nous avons retenus, nous avons pu élargir la base, toucher par exemple les familles monoparentales jusqu’à 2 000 euros par mois.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Les indépendants, les agriculteurs, les fonctionnaires sont concernés. La prime est ouverte aux étudiants salariés, stagiaires, apprentis, s’ils ont plus de 18 ans et s’ils ont perçu au moins 78 % du Smic sur chacun des trois derniers mois pris en compte pour le calcul de la prime. Nous avons fixé un seuil un peu supérieur à 0,5 Smic pour éviter de détourner les jeunes de leur formation, en ne ciblant que ceux dont le statut de travailleur l’emporte sur celui d’étudiant.
 
@@ -952,7 +915,6 @@ La prime n’est pas corrélée à la taille mais à la santé des entreprises. 
 J’ai lancé un appel pressant aux branches afin qu’elles accélèrent les discussions sur les minima conventionnels en 2019, en particuliers lorsque ceux-ci sont inférieurs au Smic - les salariés plafonnent alors au Smic même lorsqu’ils ont des classifications plus élevées que celles de premier niveau.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Le président du Medef s’est engagé auprès du Président de la République à ce que toutes les branches concernées concluent des accords en 2019 - nous serons vigilants, particulièrement dans les branches qui comptent beaucoup d’emplois peu qualifiés, souvent féminins - nous ferons ainsi d’une pierre deux coups.
 
@@ -973,7 +935,6 @@ Le déficit s’établira ainsi à 3,2 % en 2019 ; mais avec la fin du CICE, qui
 Mme Muriel Pénicaud, ministre. – Dans le cadre des « parcours professionnels, carrières et rémunérations », les partenaires sociaux ont déjà signé une revalorisation importante des rémunérations des agents publics à partir de 2019. Mais je précise que la mesure concernant les heures supplémentaires s’applique dans les trois fonctions publiques.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Mme Agnès Buzyn, ministre. – Pour les fonctionnaires de catégorie C, il y aura la PPRC en 2019, les heures supplémentaires et la prime d’activité, en fonction des revenus du foyer.
 
@@ -998,7 +959,6 @@ Je n’ai pas vu l’étude d’impact qui devrait être jointe au projet de loi
 Premièrement, pouvez-vous préciser les différents plafonds de ressources selon les structures familiales et les éléments concourant à l’établissement de ces plafonds ?
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Deuxièmement, les pensions alimentaires seront-elles prises en compte dans le revenu fiscal de référence des femmes seules ?
 
@@ -1015,7 +975,6 @@ Le terme « kafkaïen » a été utilisé hier, à plusieurs reprises, pour qual
 Mme Laurence Cohen. – Sans vouloir anticiper le débat que nous aurons en séance, je m’étonne, mesdames les ministres, de vous entendre dire que vous avez été sensibles aux revendications exprimées dans la rue. Je regrette que vous n’ayez pas entendu cette même expression dans l’hémicycle !
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Lors de l’examen du PLF et du PLFSS, le groupe CRCE a attiré votre attention, en vain, sur certains risques encourus – par exemple, en termes de fongibilité des budgets de l’État et de la sécurité sociale, madame Buzyn – et des évolutions qui n’étaient alors pas possibles le sont aujourd’hui. Il faut être plus attentives aux propos des parlementaires, ou ne pas avoir une oreille sélective, qui n’entendrait que ceux des députés de votre majorité !
 
@@ -1038,7 +997,6 @@ Mme Muriel Pénicaud, ministre. – La prime exceptionnelle ne sera soumise à a
 M. Jean-Marie Morisset. – Vous auriez pu fixer une échéance un peu plus lointaine que celle du 31 mars pour le versement de la prime exceptionnelle. Envisagez-vous d’établir un bilan de cette disposition, à l’image du rapport, prévu à l’article 4, sur la prime d’activité ?
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 La réduction de charges pour les heures supplémentaires devrait être fixée par décret. À combien s’élèvera-t-elle ?
 
@@ -1061,7 +1019,6 @@ L’étude d’impact du projet de loi est accessible, en ligne, sur le site de 
 La question du plafond de ressources pour la prime d’activité paraît simple ; elle exige pourtant que l’on y consacre un peu de temps. Ce plafond tiendra compte des salaires des deux conjoints et du nombre de personnes dans la famille. À l’heure actuelle, pour un couple sans enfant, si l’un des membres du couple est au Smic, l’autre ne doit pas toucher plus de 1 264 euros pour que la prime soit versée. Cette limite sera portée à 1 716 euros. Par ailleurs, un célibataire sans enfant touchera 90 euros jusqu’à 1 565 euros de salaire, puis la prime ira décroissant jusqu’à 1 806 euros. Pour une femme célibataire avec un enfant, le taux plein vaudra jusque 2 000 euros de salaire, avec une décroissance jusqu’à, environ, 2 250 euros. Il importe donc que les familles aient recours au simulateur.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Voici quelques cas concrets d’application de la réforme. Un célibataire sans enfant touchera la prime d’activité à taux plein, c’est-à-dire 90 euros, plus les 10 euros d’augmentation jusqu’à 1 565 euros aujourd’hui, puis cela sera décroissant jusqu’à 1 806 euros ; une femme célibataire avec un enfant touchera à taux plein 90 euros, plus les 10 euros jusqu’à 2 000 euros de salaire et ce sera décroissant jusqu’à 2 250 euros. Cela dépendra aussi, évidemment, de l’équilibre salarial entre les deux membres du couple qui vont toucher plus ou moins une partie de la prime d’activité.
 
@@ -1078,7 +1035,6 @@ M. René-Paul Savary, président. – C’est vrai, il y a une confusion.
 Mme Agnès Buzyn, ministre. – Notre mesure touche des foyers modestes ayant des difficultés à vivre de leur travail.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Monsieur Daudigny, il n’y a pas de contradiction du pouvoir exécutif. Nos mesures répondent à des besoins clairs des Français, exprimés pour certains par les sénateurs. Nous sommes allés insuffisamment vite sur la prime d’activité ; son étalement sur cinq ans était trop long, nous accélérons donc et prenons d’autres mesures, notamment sur la CSG.
 
@@ -1089,7 +1045,6 @@ Mme Laurence Cohen. – Il s’agit de solidarité, et non d’une histoire conc
 Mme Agnès Buzyn, ministre. – Madame Meunier, le salaire moyen des personnes dans le secteur des services à la personne est de 1 400 euros net par mois. Si une aide-soignante est célibataire, elle touche la prime d’activité, sinon cela dépend de sa composition familiale. En début de carrière, quand elle touche moins, elle va forcément être impactée, puisque la prime d’activité démarre à 0,5 Smic. Les femmes célibataires avec enfant touchent en plus une allocation pour soutien de famille et la partie de la prestation d’accueil du jeune enfant (PAJE) qui les concerne. Actuellement, 8 % des fonctionnaires touchent la prime d’activité, soit 400 000 personnes ; après la réforme, ce sera 12 % des fonctionnaires, soit 600 000 d’entre eux ; 15 % des indépendants, soit 300 000 personnes, touchent la prime d’activité ; ils seront 18 %, soit 400 000 personnes après la réforme. Plus de 20 000 agriculteurs supplémentaires toucheront également la prime d’activité. Il n’y aura pas de remboursement de la CSG en 2018, car le dispositif prendra du temps à être instauré : nous créons un troisième taux de 6,6 %, difficile à paramétrer. Or la CSG dépend du revenu fiscal de référence, qui sera donné par la Direction générale des finances publiques à la Caisse nationale d’assurance vieillesse (Cnav) en mars. Il est donc très difficile de mettre en œuvre cette mesure avant avril 2019. Mme Muriel Pénicaud, ministre. – Madame Fournier, les employeurs à domicile pourront verser une prime exceptionnelle, qui bénéficiera notamment à énormément de femmes qui travaillent de cette sorte. Nous souhaitions au départ un calendrier serré pour garder le caractère exceptionnel de la prime, mais les petites et moyennes entreprises nous ont demandé d’aller jusqu’au 31 mars. Nous n’avons pas ouvert davantage cette période car nous aurions risqué des répercussions sur la négociation annuelle obligatoire (NAO) des salaires et un transfert de la NAO vers la prime exceptionnelle. Cela risque également de se répercuter sur la mise en œuvre de l’intéressement. Or une prime exceptionnelle de plus d’un an ne serait plus exceptionnelle, et une partie des salaires échapperait alors à l’impôt, alors que cet effort de solidarité est nécessaire dans notre République sociale à laquelle nous croyons tous. Cette mesure de trois mois permet aux entreprises de s’organiser, mais évite les effets de bord négatifs, soit sur la hausse des salaires, soit sur l’intéressement.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Près de 58 % des personnes au Smic sont des femmes, alors qu’elles représentent 45 % des personnes qui travaillent. Elles sont moins payées à salaire égal, ont des carrières plus hachées, et sont davantage sanctionnées. Il faut s’attaquer à tous les sujets. Merci d’avoir salué nos efforts, lorsque nous avons tenu compte de l’âge, des capacités et de l’égalité de promotion. Les femmes restent souvent en bas de l’échelle.
 
@@ -1106,7 +1061,6 @@ Les personnes travaillant au Smic appartiennent pour un tiers d’entre elles à
 J’ai signé ce matin le décret d’augmentation du Smic de 1,5 %, un niveau supérieur aux années précédentes – mais également logique, en raison d’une plus forte inflation.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 En deux ans, le Smic est passé de 1 153 euros nets par mois à 1 174 euros en janvier 2018. Il était de 1 188 euros en décembre grâce à la suppression des cotisations d’assurance maladie et là, il passera à 1 204 euros net, soit 1 521 euros brut. Cette augmentation concernera 1,6 million de salariés, et aura un effet de diffusion sur 11 millions de personnes. Aller plus loin est une question de responsabilité. Nous devons en permanence lutter contre le chômage de masse et pour le pouvoir d’achat. Nous n’avons pas fait le choix des travailleurs pauvres ou des mini-jobs et avons le Smic le plus élevé d’Europe. Mais, compte tenu des dépenses contraintes, nous savons qu’il est difficile de ne vivre que du Smic si l’on n’a pas d’autres revenus. Or 95 % des entreprises sont des petites entreprises, et la moitié des salariés sont dans des PME. Si l’on augmente les salaires, votre petit commerce ou votre artisan, qui a déjà de faibles bénéfices, soit licenciera, soit augmentera ses tarifs… Il faut raisonner à la fois de façon micro et macro tant dans le secteur social qu’économique…
 
@@ -1125,7 +1079,6 @@ Trois mesures ne sont pas ponctuelles par nature : la prime d’activité, les h
 M. René-Paul Savary, président. – Certes, mais ce sera payé par la dette publique et ne correspond pas tout à fait au discours du Président de la République. Voilà le problème – mais au Sénat, nous avons l’habitude… Nous avions émis des propositions qui auraient pu éviter certains soucis et retards. Écoutez les élus locaux quand ils font remonter la pression du terrain et avertissent des difficultés : nous pouvons plus facilement trouver des solutions ensemble. Merci pour la qualité de ces échanges et ces précisions.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 ## II. EXAMEN EN COMMISSION
 
@@ -1144,7 +1097,6 @@ L’article 1er prévoit que les employeurs pourront verser, entre le 11 décemb
 L’article 2 vise, d’une part, à avancer au 1er janvier 2019 – au lieu du 1er septembre comme adopté en loi de financement pour 2019 – l’exonération de cotisations salariales sur les rémunérations liées aux heures supplémentaires, d’autre part, à exonérer d’impôt sur le revenu ces mêmes rémunérations, dans la limite de 5 000 euros nets imposables par an. M. Roger Karoutchi, auteur de ces propositions lors du débat du PLFSS, doit être satisfait. Il regrettait beaucoup de ne voir aucun de ses amendements retenus. Il faut savoir être patient !
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 M. Alain Milon, président. – Ne le provoquez pas trop ! M. Jean-Marie Vanlerenberghe, rapporteur. – En revanche, à l’inverse du régime mis en place par la loi en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA) de 2007, les cotisations patronales ne seront pas exonérées. Il n’y a donc pas d’incitation pour les employeurs à privilégier les heures supplémentaires plutôt que l’embauche de nouveaux salariés, mais simplement une mesure de pouvoir d’achat renforcé pour les salariés.
 
@@ -1157,7 +1109,6 @@ L’Assemblée nationale a adopté quelques amendements à ce texte, essentielle
 En face, à ce stade, une seule mesure a été introduite au sein du PLF 2019 : l’abandon de l’assouplissement de la « niche Copé », pour un gain de l’ordre de 200 millions d’euros. Le Gouvernement annonce, certes, diverses autres mesures, qui devraient être examinées dans le cadre du collectif budgétaire prévu pour la fin du premier trimestre. Mais, même si toutes ces mesures étaient adoptées et exécutées, il resterait un « trou » de 6,4 milliards d’euros. En conséquence, l’article liminaire du PLF 2019 a été corrigé afin de prévoir désormais un déficit public de 3,2 % du PIB en 2019, au lieu des 2,8 % initialement prévus.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Seule une loi de financement de la sécurité sociale peut diminuer les ressources de la sécurité sociale. Or le projet de loi que nous examinons n’est pas un PLFSS. Par conséquent, juridiquement, tout ce que le Parlement votera devra être compensé à la sécurité sociale – sauf à ce qu’une loi de financement future prévoie le contraire. La ministre ne nous a donné qu’une réponse évasive, M. Darmanin n’étant pas là… Nous devrons y veiller. Cela rejoint le débat plus large sur les relations entre l’État et la sécurité sociale. La loi de 1994 prévoit une compensation intégrale, même s’il peut y avoir des dérogations. Selon la Cour des comptes, l’État a compensé la sécurité sociale plus que prévu ces deux dernières années, des moindres recettes de  3 milliards d’euros sont acceptables, mais on ne peut pas sortir de ce cadre.
 
@@ -1178,7 +1129,6 @@ C’est pourquoi je préconise l’adoption, sans modification, de l’ensemble 
 M. Yves Daudigny. – Le Gouvernement, avec précipitation et beaucoup de couacs et de confusion, répond à une situation d’urgence créée par une révolte sociale, dont il n’est certes pas le seul responsable mais à laquelle il a gravement contribué depuis les élections.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Ces mesures ne sont pas des « miettes pour les poules » comme l’affirment certains, puisqu’elles engagent 10 milliards d’euros ; elles contribuent à augmenter le pouvoir d’achat de certains de nos concitoyens. Certaines mesures mériteraient un débat approfondi. La prime exceptionnelle est un fusil à un coup, et n’est pas une mesure égalitaire car elle dépend du bon vouloir des entreprises. Le débat sur les heures supplémentaires défiscalisées et désocialisées n’est pas nouveau. Il n’y aura pas d’exonération des cotisations sociales patronales, ce qui pourrait ne pas contribuer à l’amélioration de la situation sociale du chômage. Plus de 6 milliards d’euros ne seront pas financés, et risquent d’augmenter le déficit budgétaire en 2019. Parmi les dispositions importantes contre lesquelles nous nous étions élevés, la fin de l’indexation des retraites et des prestations familiales n’a pas été remise en cause.
 
@@ -1195,7 +1145,6 @@ Le Gouvernement annonce des mesures déjà prévues, c’est un peu de l’enfum
 Sur la forme, je suis extrêmement choquée que le Gouvernement, ainsi que le Président du Sénat, demandent aux parlementaires de voter le texte conforme pour qu’il soit adopté le plus vite possible. On ne ferait pas autre chose pour prouver que le Parlement ne sert à rien ou suit aveuglément l’exécutif… Nous avons travaillé pour déposer des amendements, ils seront tous retoqués. À quoi cela sert-il ? La politique d’Emmanuel Macron n’améliore pas l’image de l’Assemblée nationale ; et voilà que le Sénat se couche ! C’est très grave.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 M. Michel Amiel. – Il y a une urgence économique et une urgence sociale. Médecin, je distingue l’urgence du traitement de fond. Nous ne ferons pas l’économie d’une vraie prise en charge. C’est davantage la question d’inégalités que celle du pouvoir d’achat qui est posée - et pas seulement les salaires. Les inégalités proviennent aussi du patrimoine, de nombreuses études économiques, comme celles de Thomas Piketty, le montrent. Lors du débat entre CSG et TVA, j’étais plus favorable à la CSG et prônais un plancher à 1 500 euros ; il est ici établi à 1 200 euros. Nous voilà dans l’autoflagellation… Si nous avions pu anticiper cette vague de fond, peut-être n’aurait-elle pas été aussi brutale.
 
@@ -1214,7 +1163,6 @@ Voilà que tout le monde salue le revirement de l’exécutif et le chemin parco
 M. Martin Lévrier. – Cette crise ne date pas d’hier, comme à peu près tous les groupes l’ont reconnu ; elle est le produit des trente ou trente-cinq dernières années. Aujourd’hui, il est urgent de réagir, mais, pendant trente-cinq ans, il n’y a pas eu de réaction, en tout cas de cette ampleur !
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 En très peu de temps, des mesures ont été prises, la plupart sociales, pour aider, notamment, les classes moyennes les plus défavorisées. Elles ne répondent pas à tout, mais notre responsabilité d’élus est à présent d’essayer de progresser.
 
@@ -1239,7 +1187,6 @@ Dans les conseils départementaux, nous sommes régulièrement confrontés à la
 Mme Monique Lubin. – Monsieur Lévrier, je sais bien que c’est votre leitmotiv du moment : la situation actuelle est la conséquence des trente-cinq à quarante dernières années. Je ne supporte plus ce discours : au cours des quarante dernières années, des avancées se sont produites, du RSA à la prime d’activité, sans compter les augmentations de salaires !
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Pendant sa campagne déjà, le Président de la République a expliqué que tous les partis, tous les politiques étaient les mêmes : les élus n’ayant pas la cote, ce discours a imprégné les esprits. Aujourd’hui, prétendre que l’on paierait quarante ans d’inaction est intolérable. Ce que l’on paie, c’est dix-huit mois de mépris !
 
@@ -1264,7 +1211,6 @@ Dans un esprit de responsabilité, nous pouvons contribuer à ce que s’appliqu
 M. Alain Milon, président. – Chacun a sa part de vérité, mais je tiens à rectifier ce qui a été dit sur la position du président du Sénat.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Dans une interview, le président Larcher a annoncé que le Sénat soutiendrait les propositions du Gouvernement, à la suite de l’Assemblée nationale. Celle-ci, d’ailleurs, s’est d’une certaine façon déjugée, puisque le projet de loi est plus proche de la version du projet de loi de financement de la sécurité sociale adoptée par le Sénat que de la sienne…
 
@@ -1293,7 +1239,6 @@ S’agissant de la prime exceptionnelle, je précise que son exonération sera t
 Madame Cohen, les gilets jaunes revendiquent, en effet, plus de justice sociale, mais il est faux de dire qu’on distribuerait des cadeaux aux plus fortunés.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 ## Mme Cathy Apourceau-Poly. – Et le CICE ?
 
@@ -1328,7 +1273,6 @@ M. Martin Lévrier. – L’Assemblée nationale a adopté un amendement qui ava
 M. Jean-Marie Vanlerenberghe, rapporteur. – C’est exact, et je l’ai approuvé quand on me l’a soumis. Je dois dire que, pour une fois, un dialogue très suivi s’est établi, heure par heure, entre l’Assemblée nationale et le Sénat. Pourvu que ça dure…
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Mme Catherine Deroche. – C’est vraiment qu’il y avait panique à bord…
 
@@ -1361,7 +1305,6 @@ Mme Laurence Cohen. – Cela se discute…
 M. Alain Milon, président. – J’appliquerai quoi qu’il en soit le règlement du Sénat à la lettre.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 ## TABLEAU COMPARATIF
 
@@ -1418,7 +1361,6 @@ II. – Pour les salariés ayant perçu en 2018 une rémunération inférieure �
 1° Elle bénéficie aux salariés liés par un contrat de travail au
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Dispositions en vigueur
 
@@ -1463,7 +1405,6 @@ III. – Le montant de la prime ainsi que, le cas échéant, le plafond mentionn
 III. – Le montant de la prime ainsi que, le cas échéant, le plafond mentionné au second alinéa du I et la modulation de son niveau entre les bénéficiaires dans les conditions prévues au 2° du II font l’objet d’un
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Dispositions en vigueur
 
@@ -1496,7 +1437,6 @@ V. – Pour l’application du présent article à Mayotte et à Saint-Pierre-et
 V. – Pour l’application du présent article à Mayotte et à Saint-Pierre-et-Miquelon, les références au code de la sécurité sociale sont remplacées par les références aux dispositions applicables localement ayant le même objet.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Dispositions en vigueur
 
@@ -1539,7 +1479,6 @@ I. – Le code général des impôts est ainsi modifié :
 Art. 1417 (Article 1417 - version 44.0 (2020) - Vigueur différée) . – I. – Les dispositions des articles 1391 et 1391 B, du 3 du II et du III de l’article 1411, des 1° bis, 2° et 3° du I de l’article 1414 sont applicables aux contribuables dont le montant des revenus de l’année précédant celle au titre de laquelle l’imposition est établie n’excède pas la somme de 10 815 €, pour la première part de quotient familial, majorée de 2 888 € pour chaque demi-part supplémentaire, retenues pour le calcul de l’impôt sur le revenu afférent auxdits revenus. Pour la Martinique, la Guadeloupe et la Réunion, les montants
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Dispositions en vigueur
 
@@ -1560,7 +1499,6 @@ I bis. – Par dérogation au I du présent article, l’article 1391 et le 2° 
 II. – Les dispositions de l’article 1391 B ter (1) sont
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Dispositions en vigueur
 
@@ -1579,7 +1517,6 @@ applicables aux contribuables dont le montant des revenus de l’année précéd
 II bis. – 1. Le 2 du I de l’article 1414 C s’applique aux contribuables dont le montant des revenus de l’année précédant celle au titre de laquelle l’imposition est établie n’excède pas la somme de 27 000 € pour la première part de quotient familial,
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Dispositions en vigueur
 
@@ -1606,7 +1543,6 @@ IV. – 1° Pour l’application du présent article, le montant des revenus s�
 Ce montant est
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Dispositions en vigueur
 
@@ -1637,7 +1573,6 @@ c) du montant des revenus soumis aux prélèvements libératoires prévusau 1 du
 2° Au c du 1° du IV de l’article 1417, après la deuxième occurrence du mot : « articles », est insérée la référence : « 81 quater, ».
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 <!-- tableau id=p071-t062 pages=71 -->
 | Dispositions en vigueur | Texte du projet de loi | Texte adopté par | Texte adopté par la |
@@ -1652,7 +1587,6 @@ c) du montant des revenus soumis aux prélèvements libératoires prévusau 1 du
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Dispositions en vigueur
 
@@ -1679,7 +1613,6 @@ II.-La contribution afférente aux revenus mentionnés aux a à e et f du I et a
 La contribution est déductible, dans les conditions et pour la part définies au premier alinéa du présent II, à hauteur du rapport entre le montant du
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 <!-- tableau id=p073-t062 pages=73 -->
 | Dispositions en vigueur | Texte du projet de loi | Texte adopté par | Texte adopté par la |
@@ -1696,7 +1629,6 @@ La contribution est déductible, dans les conditions et pour la part définies a
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Dispositions en vigueur
 
@@ -1749,7 +1681,6 @@ b) Le b est complété par un alinéa ainsi rédigé :
 « 1° D’une part, dont les revenus définis au IV de l’article 1417 du code général des impôts perçus l’avant-dernière année excèdent 11 128 € pour la première part de quotient familial, majorés de 2 971 € pour chaque demi-part supplémentaire. Pour la Martinique, la Guadeloupe et La Réunion, les montants des revenus sont fixés à 13 167 € pour la première part, majorés de 3 268 € pour la première demi-part et 2 971 € pour chaque demi-part supplémentaire à compter de la deuxième. Pour la Guyane et Mayotte, ces montants sont fixés, respectivement, à 13 768 €,
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Dispositions en vigueur
 
@@ -1784,7 +1715,6 @@ première lecture
 « 1° D’une part, excèdent 14 548 € pour la première part de quotient familial, majorés de 3 884 € pour chaque demi-part supplémentaire. Pour la Martinique, la Guadeloupe et La Réunion, les montants des revenus sont fixés à 15 915 € pour la première part, majorés de 4 271 € pour la première demi-part et 3 884 € pour chaque demi-part supplémentaire à compter de la deuxième. Pour la Guyane et Mayotte, ces montants sont fixés, respectivement, à 16 672 €,
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Dispositions en vigueur
 
@@ -1831,7 +1761,6 @@ Le III bis de l’article L. 136-8 du code de la sécurité sociale, dans sa ré
 Le III bis de l’article L. 136-8 du code de la sécurité sociale, dans sa rédaction résultant de la présente loi, s’applique à compter du versement des revenus intervenant en mai 2019 et donne lieu à la même date à une régularisation pour la période courant depuis le
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 <!-- tableau id=p077-t062 pages=77 -->
 | Dispositions en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale en première lecture | Texte adopté par la commission du Sénat en première lecture |

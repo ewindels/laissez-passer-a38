@@ -45,7 +45,6 @@ Sénateur et Sénatrices
 spéciale dans les conditions prévues par le Règlement.)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # EXPOSÉ DES MOTIFS
 
@@ -60,7 +59,6 @@ De nombreuses collectivités s’en sont emparées : ce sont aujourd’hui 72 vi
 Or, la poursuite de cette mesure est menacée, parce qu’elle demeure légalement une expérimentation. Ainsi, depuis novembre 2022, aucune nouvelle collectivité ne peut en solliciter l’application. Plus préoccupant encore : en l’absence d’une intervention législative, l’encadrement des loyers cessera de s’appliquer en novembre 2026. Certaines collectivités n’auront alors eu que peu de temps pour en mesurer les effets, tandis que d’autres, comme Paris, où le dispositif a déjà fait ses preuves, se verraient privées d’un outil essentiel pour contenir la hausse des loyers. Dans les territoires d’outre-mer, où la crise du logement est gravissime, ce dispositif va enfin pouvoir être mis en place à la suite de l’adoption conforme par les deux chambres de la proposition de loi de Mme Audrey Belim, qui a été adoptée à l’unanimité par le Sénat le 5 mars dernier et par l’Assemblée nationale le 5 juin, dans le cadre de la niche parlementaire du groupe GDR.
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 Avec une telle unanimité pour ouvrir cette expérimentation aux collectivités d’outre-mer, qui en avaient été exclues du fait du calendrier de l’expérimentation, il serait aberrant que le dispositif ne soit pas sécurisé.
 
@@ -75,7 +73,6 @@ Comme on l’a montré plus haut, l’encadrement a un réel effet sur la baisse
 Par ailleurs, l’idée selon laquelle l’encadrement des loyers serait responsable d’une raréfaction de l’offre locative ne repose sur aucun fondement sérieux. Si la diminution de l’offre de logements à la location est bien réelle, elle n’est nullement propre aux territoires ayant instauré l’encadrement : elle affecte également des villes qui ne sont pas concernées par le dispositif, comme Toulouse, Nice ou Strasbourg. Ce phénomène de raréfaction s’explique donc par d’autres facteurs : la hausse des taux d’intérêt, le grippage du marché immobilier ou encore la concurrence des locations touristiques, mais aussi la multiplication des résidences secondaires et le nombre important de logements vacants, qui privent le parc locatif de biens disponibles.
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 Concernant le respect de cet encadrement, s’il est encore insuffisant, l’observatoire de l’encadrement des loyers mis en place par la Fondation pour le logement des défavorisés montre qu’au fil des années, l’encadrement est de mieux en mieux respecté. À Paris, 30 % des annonces analysées par la Fondation dépassent le loyer-plafond légal en 2024, 5 points de moins qu’en 2021. On perçoit aussi un progrès à Lyon-Villeurbanne (29 %), Lille (32 %), Bordeaux (26 %), Est-Ensemble (25 %) et Montpellier (14 %). Au total, dans l’ensemble des villes analysées, 28 % des annonces dépassent les loyers maximaux, un chiffre en baisse de 2 points par rapport à 2023 et de 4 points par rapport à 2022. Des mesures législatives peuvent néanmoins être envisagées pour mieux le faire appliquer et des démarches volontaristes, comme celle mise en place par la Ville de Paris qui communique largement, accompagne les locataires lésés et sanctionne par des amendes les propriétaires bailleurs qui contreviennent au cadre légal, doivent être encouragées.
 
@@ -86,7 +83,6 @@ Cette proposition de loi se veut un outil à disposition du gouvernement et des 
 # L’article unique de la proposition de loi prévoit ainsi de pérenniser le dispositif d’encadrement des loyers.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # Proposition de loi relative à la pérennisation du dispositif d’encadrement
 

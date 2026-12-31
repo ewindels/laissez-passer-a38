@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -154,7 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -177,7 +175,6 @@ Cette nouvelle organisation territoriale donnera son plein effet en 2022 grâce 
 En dehors du champ de la réforme de l’organisation territoriale de l'État, le réseau des agents affectés au sein des services des préfectures et des sous-préfectures sera pleinement mobilisé pour appuyer les représentants de l’État dans l’exercice de leurs missions de défense des intérêts nationaux, de protection des populations, de contrôle administratif et du respect des lois. Les services en charge de la réglementation applicable aux étrangers seront particulièrement sollicités pour la mise en œuvre des politiques du séjour et de l’asile.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Administration générale et territoriale de l'État Mission 9 -->
 
 Pour l’exercice 2022, la stratégie du programme 354 reposera sur trois priorités :
 
@@ -212,7 +209,6 @@ La stratégie pour 2022 est structurée autour de trois axes :
 - maintenir la qualité des prestations réalisées au profit des directions et services du ministère en améliorant l’efficience de la gestion des moyens dont ils disposent et la maîtrise du coût des fonctions support.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 Le programme poursuivra, en 2022, les efforts engagés par la direction des libertés publiques et des affaires juridiques (DLPAJ) en termes d’amélioration de la prévision et du pilotage des dépenses de contentieux et de protection fonctionnelle des fonctionnaires grâce au plan d’action mis en œuvre depuis plusieurs années. Elle veille à identifier le plus en amont possible les contentieux à fort enjeu financier ainsi que ceux qui ne relèvent pas des crédits du BOP contentieux, soit parce qu’ils doivent être imputés sur le programme, géré par une autre direction et qui aurait dû initialement supporter la dépense, soit parce qu’ils ne relèvent pas du ministère de l’Intérieur. La DLPAJ a mis en place un service à compétence nationale (SCN) visant à optimiser la fonction d’assureur automobile du ministère de l’Intérieur. Le SCN, mis en place en 2020, a pour objectif le traitement des dossiers d’accidents matériels et corporels de la circulation qui doit permettre, par la professionnalisation des agents affectés à cette fonction et la gestion harmonisée de cette activité sur l’ensemble du territoire, de maîtriser la dépense afférente.
 
@@ -247,7 +243,6 @@ La direction de l’évaluation, de la performance, de l’achat, des finances e
 [^2]: [2] par souci de concision, les hauts commissariats (Nouvelle-Calédonie et Polynésie française), hauts commissariats délégués et administrations supérieures (Wallis et Futuna et les terres australes et antarctiques françaises) sont inclus dans l’expression « préfectures et sous-préfectures » dans la suite du document.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Administration générale et territoriale de l'État Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -290,7 +285,6 @@ La direction de l’évaluation, de la performance, de l’achat, des finances e
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### OBJECTIF 4 : Améliorer l'efficience de l'administration territoriale de l'État (P354)
 
@@ -346,7 +340,6 @@ La direction de l’évaluation, de la performance, de l’achat, des finances e
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Administration générale et territoriale de l'État Mission 13 -->
 
 ### OBJECTIF 5 : Assurer la parité des emplois de la filière préfectorale et territoriale de l'État (P354)
 
@@ -359,7 +352,6 @@ La direction de l’évaluation, de la performance, de l’achat, des finances e
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -400,7 +392,6 @@ La direction de l’évaluation, de la performance, de l’achat, des finances e
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Administration générale et territoriale de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -433,7 +424,6 @@ La direction de l’évaluation, de la performance, de l’achat, des finances e
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p016-t168 pages=16 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -464,7 +454,6 @@ La direction de l’évaluation, de la performance, de l’achat, des finances e
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Administration générale et territoriale de l'État Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -498,7 +487,6 @@ La direction de l’évaluation, de la performance, de l’achat, des finances e
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p018-t168 pages=18 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -540,7 +528,6 @@ La direction de l’évaluation, de la performance, de l’achat, des finances e
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale de l'État Programme n° 354 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -571,7 +558,6 @@ Pour l’exercice 2022, la stratégie du programme 354 reposera sur trois priori
 - stabiliser la nouvelle organisation des services résultant de la mise en œuvre de la réforme de l’OTE et simplifier les modalités de gestion afin de recueillir les bénéfices attendus de cette réforme pour les services déconcentrés de l’État. Il s’agira de consolider ces nouvelles structures, PFMOE, SGC-D et directions départementales de l’emploi, du travail et des solidarités, dans une recherche d’efficience au service de la communauté interministérielle territoriale. L’objectif est de réaliser des gains d’efficience dans le service rendu, de favoriser les mutualisations immobilière et du parc automobile. Cet effort de mutualisation trouve son prolongement dans le projet France Services afin d’accueillir une centaine d’établissements en 2022 en réaffirmant la présence de l’État au niveau départemental et infradépartemental ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Administration territoriale de l'État Programme n° 354 21 -->
 
 - co-construire avec tous les acteurs et partenaires une vision stratégique à l’horizon 2025 de l’administration territoriale de l’État, interministérielle et partagée, ainsi que des missions prioritaires des préfectures : le contexte de la réforme de l’OTE, les évolutions réglementaires mais aussi l’impact de la crise sanitaire sur le fonctionnement des services appellent à l’élaboration d’un cadre général. Il s’agit d’affirmer l’unité d’action de l’État au service des territoires et répondre à la demande des citoyens d’une plus forte proximité du service rendu en veillant à la qualité de vie au travail des agents. Ce cadre d’action intégrera les nouveaux dispositifs mis en place (Services Publics +, France Services, feuilles de route interministérielles des préfets, nouvelles formes de contractualisation…), les nouveaux projets du réseau préfectoral et des nouveaux enjeux (télétravail, attractivité des services notamment).
 
@@ -602,14 +588,12 @@ S’agissant spécifiquement des préfectures et des sous-préfectures, la déma
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale de l'État Programme n° 354 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### OBJECTIF 5 Assurer la parité des emplois de la filière préfectorale et territoriale de l'État
 
 ### INDICATEUR 5.1 Taux de féminisation dans les primo-nominations
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -658,7 +642,6 @@ Des visites de la commission de sécurité sont périodiquement organisées dans
 À l’issue de la visite, la commission émet un avis, qui peut être favorable (mais est par ailleurs quasi systématiquement assorti de prescriptions), ou, si les conditions d’exploitation de l’établissement constituent un risque pour le public, un avis défavorable. Lorsque l’avis est défavorable, la mise en conformité de l’établissement peut être prescrite sous délais. Dans cette hypothèse, il n'est pas prononcé d’arrêté de fermeture. À l’issue des délais impartis, une nouvelle visite de la commission est organisée. Si elle constate que tous les travaux nécessaires à la mise en conformité de l’établissement ont été réalisés, l’avis défavorable est levé. Dans le cas contraire, le maire ou le préfet peut prendre un arrêté de fermeture sur le fondement de l’article R. 122-11 du code de la construction et de l’habitation.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La prévention des risques est évaluée par le suivi du « taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des ERP et des IGH ».
 
@@ -709,7 +692,6 @@ Précisions méthodologiques
 Source des données  : préfectures / SDAT
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 25 -->
 
 Mode de calcul  : cet indicateur mesure le respect de la programmation annuelle des visites périodiques pour les établissements recevant du public (ERP) et les immeubles de grande hauteur (IGH) soumis à obligation de contrôle par la commission de sécurité. Cet indicateur traduit une performance pluriannuelle portant sur plusieurs exercices cumulés (visites réalisées en année N pour des obligations nées en N et au cours des années précédentes).
 
@@ -750,7 +732,6 @@ Le déploiement du plan « préfectures nouvelle génération (PPNG)» a organi
 En matière de lutte contre la fraude, l’objectif demeure de réduire l’hétérogénéité des résultats entre préfectures et d’accentuer l’effort de détection pendant le processus d’instruction, en sécurisant les documents justificatifs fournis à l’appui des demandes de titres (preuves de domicile, actes d’état civil, statut du véhicule...) ou en prévenant la fraude à l’identité. Cette mobilisation doit permettre d’éviter la délivrance indue d’un titre d’identité ou de voyage, d’un titre de séjour, d’un permis de conduire ou d’un certificat d’immatriculation du véhicule. Le fonctionnement en CERT, avec des cellules dédiées à la lutte contre la fraude, et dans les services de préfecture chargés de la délivrance de droits ou titres, en relation étroite avec les référents fraude départementaux, permet d’améliorer les résultats de détection.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Deux indicateurs ont été retenus pour mesurer l’atteinte des objectifs :
 
@@ -795,7 +776,6 @@ En outre, le potentiel effet d’attractivité de la nouvelle CNI constitue un �
 S’agissant des permis de conduire, la prévision est actualisée à 16 jours, en hausse pour 2021. En effet, un incident informatique majeur au début du 2e trimestre conjugué à une instabilité particulière des outils informatiques de traitement depuis lors et à une contrainte sur les effectifs ont dégradé de manière significative les performances en termes de délai d’instruction de ces titres. Un retour à la normale devrait pouvoir s’opérer dans la durée, permettant le maintien à 8 jours de la prévision pour 2022.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 27 -->
 
 ### INDICATEUR 2.2 – Taux de dossiers de fraude documentaire et à l'identité détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part
 
@@ -838,7 +818,6 @@ Toutefois, les conditions particulières d’exercice des missions de délivranc
 Le sixième alinéa de l’article 72 de la Constitution dispose que « le représentant de l’État, représentant de chacun des membres du Gouvernement, a la charge des intérêts nationaux, du contrôle administratif et du respect des lois  ». Le préfet exerce un contrôle a posteriori sur les actes des collectivités territoriales et des établissements publics : il est chargé de vérifier leur régularité juridique et, le cas échéant, de les déférer devant le juge administratif ou de saisir la chambre régionale des comptes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La prévention et la réduction des illégalités entachant les actes des collectivités territoriales et des établissements publics constituent un objectif majeur.
 
@@ -890,7 +869,6 @@ Les résultats nationaux de ces deux sous-indicateurs correspondent à la moyenn
 Ces deux sous-indicateurs sont renseignés semestriellement à partir de 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 29 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -935,7 +913,6 @@ Cet indicateur est renseigné semestriellement à partir de 2020.
 La prévision pour 2021 est actualisée à la hausse à 70 % (prévision initiale de 68 %). Ce taux tient compte de l’obligation de télétransmission des actes introduite par la loi NOTRe de 2015, dont 2021 est la première année pleine d’application.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Pour les années suivantes, la mise en place d’une interface entre les applications étatiques PLAT’AU et @CTES, facilitant la télétransmission des actes d’application du droit des sols, devrait constituer un levier de progression du taux de télétransmission des actes, dans le prolongement de la dématérialisation de l’instruction des demandes, qui deviendra obligatoire à compter du 1er janvier 2022 pour l’ensemble des communes de plus de 3 500 habitants. Ainsi, pour 2022, année de transition et d’adaptation de l’organisation des communes concernées, la prévision actualisée du taux d’actes télétransmis est fixée à 71 %. Pour 2023, année d’arrivée à maturité du nouveau dispositif, la cible est établie à 73 %.
 
@@ -972,7 +949,6 @@ Cet indicateur est calculé au niveau de l’administration centrale (par la DMA
 La prolongation de la crise sanitaire a fortement impacté l’engagement du réseau préfectoral dans le déploiement du référentiel Qual-e-pref, la priorité ayant été donnée à l’adaptation des modalités d’accueil des usagers pour assurer la continuité du service, comme en 2020. En conséquence, la prévision pour 2021 est revue à la baisse à 50  % (contre 75 % prévus initialement) sur la base de la programmation des audits de labellisation fournie par les services, qui reste dépendante du contexte sanitaire. 2021 marque également l’inscription du réseau préfectoral dans la dynamique de pérennisation de la qualité de service au regard des engagements Qual-e-pref, par la réalisation d’audits de suivi pour le maintien du label 18 mois après son obtention. L’objectif reste néanmoins celui d’une labellisation de 100  % des préfectures et sous-préfectures dotées d’un CERT à l’été 2022, hors élément de contexte majeur et prolongation de la crise sanitaire.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 31 -->
 
 ### INDICATEUR mission transversal *
 
@@ -1017,7 +993,6 @@ La baisse relative en 2022 et 2023 traduit l’achèvement de ces investissement
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1072,7 +1047,6 @@ Pour 2021 et 2022, il a été retenu le nombre d’ETPT annuel prévisionnel com
 - pour les effectifs gérants (soutenus) : ETPT consommés pour 2019-2020 et ETPT prévisionnels pour 2021-2022 des fonctions support RH (gestion RH, action sociale et formation) prises en charge, à compter de 2021, par les secrétariats généraux communs départementaux au profit des préfectures, sous-préfectures et directions départementales interministérielles (ainsi que des directions régionales en Ile-de-France et Provence-Alpes-Côte d’Azur).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 33 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1132,7 +1106,6 @@ Mode de calcul :
 Sous-indicateur d'optimisation des surfaces de bureau occupées (ratio SUN/ETPT): la prévision actualisée 2021 augmente par rapport au réalisé 2020. Cette évolution est due à une minoration des effectifs (ETPT) proportionnellement plus forte que la baisse des surfaces libérées. En 2022, la mise en œuvre d'un schéma d'emplois neutre pour les effectifs préfectoraux, ainsi que les libérations de sites générés par la réforme de l'OTE, doivent favoriser une baisse du sous indicateur. Cette baisse doit s'accélérer en 2023, en lien avec le nombre de cités administratives rénovées et densifiées au titre du programme 348.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Sous-indicateur du ratio d’entretien courant par mètre carré de surface utile occupée : la prévision actualisée 2021 tient compte de la reprise progressive des opérations d'entretien nécessaires, en lien avec le déroulé de la crise sanitaire. Les actions portées par le plan de relance participent également à certains coûts d'entretien habituellement portés par le programme 354. Pour l’exercice 2022, et selon la reprise d'activité constatée, l’évolution de ce sous-indicateur est attendue à la hausse.
 
@@ -1179,7 +1152,6 @@ Après actualisation, la prévision 2021 prévoit une progression de 1 point par
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 35 -->
 
 Précisions méthodologiques
 
@@ -1234,14 +1206,12 @@ Mode de calcul  : au ministère de l’intérieur, la parité des personnes occ
 Le calcul de la parité est réalisé en tenant compte du nombre de femmes nommées pour la première fois sur un poste, relevant d’un des quatre types d’emploi de la filière préfectorale et territoriale de l’État, sur le nombre total de personnes nommées pour la première fois, depuis le début de l’année exprimé en pourcentage.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Les nominations dans l’encadrement supérieur de la filière préfectorale et territoriale de l’État sont soumises aux impératifs de nominations équilibrées, avec un objectif légal de 40 % de membres de chaque sexe pour les primo-nominations. Cet objectif a été atteint en 2019 et en 2020. Les prévisions pour l’année 2021 ainsi que les cibles pour 2022 et 2023 sont également conformes à cet objectif.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale de l'État Programme n° 354 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1276,7 +1246,6 @@ Les nominations dans l’encadrement supérieur de la filière préfectorale et 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale de l'État Programme n° 354 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1309,7 +1278,6 @@ Les nominations dans l’encadrement supérieur de la filière préfectorale et 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale de l'État Programme n° 354 39 -->
 
 <!-- tableau id=p039-t226 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1330,7 +1298,6 @@ Les nominations dans l’encadrement supérieur de la filière préfectorale et 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1365,7 +1332,6 @@ Les transferts entrants pour un total de +58 ETPT et 3,3 M€ se regroupent en 
 - les services de main d’œuvre étrangère, dont les missions sont assurées par le réseau des préfectures depuis le 1 er avril 2021, pour un complément de 20 ETPT et 1,09 M€ en provenance du programme 155 du ministère du travail, de l’emploi et de l’insertion (130 emplois transférés en 2021 pour un total de 100 ETPT et 5,3 M€) ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 41 -->
 
 - la déclinaison de la réforme de la politique de la ville en Île-de-France et dans les Hauts-de France depuis le 1 er avril 2021, pour un complément de 3 ETPT et 0,23 M€ en provenance du programme 124 du ministère des solidarités et de la santé l’insertion (13 emplois transférés en 2021 pour un total de 10 ETPT et 0,7 M€).
 
@@ -1415,7 +1381,6 @@ Les transferts sortants pour un total de - 8,3 M€, dont le transfert des cr�
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p042-t388 pages=42 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1437,7 +1402,6 @@ Les transferts sortants pour un total de - 8,3 M€, dont le transfert des cr�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 43 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1484,7 +1448,6 @@ Cette progression recouvre à la fois les effets induits du schéma d’emplois 
 Pour la deuxième année consécutive, le schéma d’emplois 2022 est neutre avec l’objectif de préserver l’échelon départemental. En parallèle, le réseau de l’administration territoriale poursuit le renforcement des services en charge des titres de séjour et de l’asile.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1542,7 +1505,6 @@ Les services régionaux représentent 4 % des effectifs du programme et regroup
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 45 -->
 
 Les emplois dédiés à la sécurité des personnes et des biens se concentrent sur l’action 1.
 
@@ -1575,7 +1537,6 @@ Ces apprentis sont présents pour 77 % sur des fonctions administratives essent
 Les indicateurs de gestion des ressources humaines sont présentées dans le volet «  Performance » du programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p046-t136 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1635,7 +1596,6 @@ La catégorie des dépenses de personnels affectées au versement des prestation
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 47 -->
 
 La prévision d'exécution de 2021 a été ajustée du montant de revalorisation de la filière ATSS dans le cadre des accords salariaux 2020 mis en œuvre en 2021 (0,06 M€).
 
@@ -1678,7 +1638,6 @@ Ceci s'explique par la grande diversité des corps grade de cette catégorie au 
 Les prévisions des coûts d'entrée et de sortie seront susceptibles d'évoluer au cours de l'exercice 2022. La population a gagné en hétérogénéité au cours de l'exercice 2021 avec la mise en place des nouveaux secrétariats généraux. Cette évolution importante du périmètre a fait évolué les coûts des catégories d'emplois, particulièrement au sein de la population des agents techniques affectés en SGC-D.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1728,7 +1687,6 @@ Les crédits d'action sociale concernent :
 Les crédits liés au financement de l'harmonisation des subventions versées au titre de la restauration collective sont transférés au programme 216.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 49 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1768,7 +1726,6 @@ La plupart des engagements non couverts au 31 janvier 2021 concernent des loyers
 Le rythme des décaissements à venir tient compte, pour les opérations immobilières, de l'état d'avancement des travaux et, pour les baux et marchés pluriannuels, de l'échelonnement des paiements prévus dans les contrats.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1818,7 +1775,6 @@ Les dépenses prévisionnelles de personnel ventilées sur l'action 01 sont dire
 Cette action rassemble 9,9 % des emplois du programme et bénéficie par ailleurs d'un renfort humain à hauteur de +52 ETPT par rapport à 2021.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 51 -->
 
 ### ACTION 23,0 %
 
@@ -1852,7 +1808,6 @@ Cette action couvre les domaines suivants :
 - le suivi des associations.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p052-t151 pages=52 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1904,7 +1859,6 @@ Par ailleurs, l’action 02 bénéficie de fonds de concours et d’attributions
 Cette action recouvre les missions des préfectures en matière de contrôle de légalité et de contrôle budgétaire, y compris le contrôle des actes d'urbanisme. La répartition des dotations de l'État réservées aux collectivités est également un pan non négligeable du champ d'activités que cette action recouvre, tout comme le conseil aux collectivités.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 53 -->
 
 Les préfectures demeurent en effet les interlocuteurs dédiés des élus et des services des collectivités territoriales dans le souci de construire une relation partenariale au service d'une action publique partagée, agile et adaptée à chaque territoire.
 
@@ -1948,7 +1902,6 @@ A cette fin, l'action 04 regroupe les emplois :
 - au niveau départemental, les agents des services des préfectures et des sous-préfectures œuvrant à la conduite de politiques publiques spécifiques nécessitant une forte coordination interministérielle : politique de la ville, rénovation urbaine, logement, lutte contre les exclusions, accompagnement et suivi des mutations économiques, développement durable, aménagement et attractivité du territoire etc.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p054-t213 pages=54 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1996,7 +1949,6 @@ Enfin, l’action 05 bénéficie de fonds de concours et d’attributions de pro
 - de la part de la recette revenant au programme 354 pour la production des titres de séjour et de voyage électroniques (2,5 M€) ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 55 -->
 
 - de la participation de l'agence nationale pour la rénovation urbaine (ANRU) et de l'agence nationale pour la cohésion sociale et l'égalité des chances (Acsé) aux frais engagés par l'État dans le concours apporté à son action (0,65 M€) ;
 
@@ -2035,7 +1987,6 @@ Cette action rassemble 25 % des emplois du programme et bénéficie par ailleur
 Le tableau ci-dessous détaille l’évolution de l’action 05 par nature de dépenses.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p056-t114 pages=56 -->
 | en M€ | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP | Variation en CP (valeur) | Variation en CP ( %) |
@@ -2095,7 +2046,6 @@ TOTAL 2 %
 Par rapport à la LFI pour 2021, les crédits demandés en 2022 au titre de l’action 05 sont en légère augmentation (2  %, soit +0,35 M€).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 57 -->
 
 Cette évolution s’explique par les transferts, plus particulièrement l’extension aux moyens de fonctionnement des directions de la mer (1,2 M€), répartis sur la plupart des postes.
 
@@ -2141,7 +2091,6 @@ Par délégation du programme 363, le programme 354 doit bénéficier en gestion
 - les dépenses immobilières de l’occupant induites par les rénovations de cités administratives (programme 348) et par les opérations financées par le plan France Relance (programme 362). Les coûts d’entretien- maintenance des services ainsi que certains travaux sont notamment concernés, pour un besoin de 7,4 M€ en AE et 2,2 M€ en CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Hors plan de relance, les dépenses immobilières de l’occupant du programme 354 sont constituées quasi-intégralement de dépenses de fonctionnement des services. En août 2021, la dotation constituée assure le financement courant d’un ensemble d’environ 3 000 sites, pour une surface brute (SUB) occupée de 2,8 millions de mètres carrés, incluant 1,6 millions de mètres carrés de surfaces de bureau utiles. Le périmètre soutenu comporte tous types de bâtiments : bureaux, résidences ou logements de fonction, locaux de stockage ou encore parkings.
 
@@ -2166,7 +2115,6 @@ Ces augmentations sont temporaires, et spécifiques à l’exercice 2022. Elles 
 S’agissant des CP , la principale augmentation en volume (0,76 M€, +0,9 %) est issue des besoins en loyers. Ils tiennent notamment compte en surcoûts de prises à bail nécessaires à certaines manœuvres immobilières issues de l’OTE. La charge de loyers 2022 tient également compte de la mise en œuvre en année pleine du projet majeur de regroupement des services de l’ATE à Besançon sur le site Viotte, pour 1,2 M€ de loyers. Les économies issues des regroupements de services menés au titre de l’OTE atténuent ces surcoûts, ainsi que l’évolution spontanée de la dépense, les loyers étant contractuellement réévalués annuellement.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 59 -->
 
 ### Les dépenses d’investissement (titre 5)
 
@@ -2193,7 +2141,6 @@ L’évolution par titre et par activité budgétaire est la suivante :
 La part des travaux courants du propriétaire dans la somme de dépenses concernée est de 28,4 %. Ces dépenses nécessaires au maintien en condition des implantations préfectorales progressent de 0,8 % en AE et en CP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Les dépenses d’investissement (titre 5)
 
@@ -2224,7 +2171,6 @@ Dans le détail, et par grande thématique d’investissement, les principales o
 - les travaux de façade de la préfecture de Grenoble (38) pour 1,1 M€ en AE et 0,8 M€ en CP ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 61 -->
 
 - la réfection des toitures de la préfecture de l’Ain (01), pour 0,6 M€ en CP ;
 
@@ -2267,7 +2213,6 @@ Hors activités du PNE, les travaux du propriétaire du réseau préfectoral de 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2300,7 +2245,6 @@ Le programme 354 ne verse pas de subventions pour charges de service public à l
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 63 -->
 
 <!-- tableau id=p063-t140 pages=63 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2323,7 +2267,6 @@ Rappel du schéma d’emplois 2022 en ETP
 Le plafond d’emplois de l’ANTS pour le PLF 2022 est maintenu à 140 ETPT. Cela est lié au besoin d’accompagnement des grands projets de l’agence (réalisation et maintenance de systèmes d’information et renforcement de l’accompagnement des usagers) : déploiement de la CNIe, réalisation et maintenance du futur système de gestion des identités numériques (SGIN), refonte du système d’immatriculation des véhicules (SIV).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -2364,7 +2307,6 @@ L’exercice de la tutelle sur l’ANTS s’exerce notamment dans le cadre :
 - le maintien à un haut niveau de qualité du service rendu aux usagers, souligné par les enquêtes de satisfaction et l’obtention pour la deuxième année consécutive du prix « Service client de l’année » dans la catégorie « services publics » ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 Administration territoriale de l'État OPÉRATEURS Programme n° 354 65 -->
 
 - le renforcement de la résilience des systèmes d’information de l’agence, notamment le système « titres électroniques sécurisés » et le système d’immatriculation des véhicules ;
 
@@ -2405,7 +2347,6 @@ Sous la maîtrise d’ouvrage de la direction du programme interministériel Fra
 - le développement en mode agile du SGIN, l’homologation et la mise en production des versions, la tierce maintenance et la maintenance de l’« Authentification en ligne certifiée sur mobile » (ALICEM) jusqu’à sa migration dans le SGIN. Ce dernier fera l’objet d’un processus de qualification validé par l’ANSSI pour l’atteinte du niveau de garantie élevé au sens du règlement eIDAS.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLF 2022 -->
 
 En 2022 sont prévus, en conformité avec la réglementation européenne :
 
@@ -2438,7 +2379,6 @@ L’intégration de l’accès à COMEDEC aux logiciels utilisés par les étude
 - DOCVERIF : ce traitement créé par arrêté du 10 août 2016 et modifié par arrêtés du 5 février 2019 et du 13 mai 2019, a pour finalité de faciliter le contrôle de la validité des titres d’identité et de voyage émis par les autorités françaises et de renforcer l’efficacité de la lutte contre la fraude documentaire et l’usurpation d’identité. S’agissant des destinataires des données, l’arrêté du 10 août 2016 prévoyait initialement un accès au traitement DOCVERIF aux seuls agents des services de la police nationale et de la gendarmerie spécialement habilités, aux agents du ministère de l’Intérieur en charge de l’application de la réglementation et aux agents de l’ANTS chargés de la mise en œuvre de ce traitement. L’arrêté du 13 mai 2019 précité a étendu l’accès aux administrations publiques, à des organismes chargés d’une mission de service public et à des établissements de crédit. D’ores et déjà, plusieurs conventions ont été établies avec le ministère de l’Intérieur et l’ANTS pour un accès à l’application DOCVERIF.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 Administration territoriale de l'État OPÉRATEURS Programme n° 354 67 -->
 
 ### Participation de l’opérateur au plan de relance
 
@@ -2477,7 +2417,6 @@ Cette subvention se répartit sur deux axes :
 Le programme 354 ne verse pas de subvention pour charges de service public à l’ANTS. Les ressources de l’agence sont exclusivement constituées de taxes affectées et de ressources propres. Pour 2021, le budget initial de l’agence prévoit une redevance à hauteur de 27 978 120 € sur la base d’une estimation de production de 10,5 millions de certificats d’immatriculation. Pour 2022, le montant de la redevance devrait retrouver un niveau comparable à ceux constatés avant la crise sanitaire. Les taxes affectées font l'objet d'un relèvement de 35 M€ en 2022 pour permettre le financement des grands projets de l’agence. Ce montant sera réparti entre les trois projets majeurs confiés à l’ANTS  : 27,27 M€ au titre de la CNIe, 0,9 M€ au titre de la refonte du SIV et 6,83 M€ au titre de l’Identité Numérique. Parmi les ressources de l’agence, les sommes perçues au titre de la redevance d’acheminement destinée à couvrir les frais d’acheminement des certificats d’immatriculation des véhicules (décret du 26 août 2008) ne sont pas versées directement. Elles transitent par une attribution de produits au programme 354 et sont reversées à l’ANTS.Le PLF prévoit ainsi un montant de transfert de 32 M€ du programme 354 vers l’ANTS. Le budget initial de l’opérateur est construit sur un montant de transfert de 27,9 M€ en raison de la crise sanitaire qui a conduit à la diminution de la demande de certificats d’immatriculation. En 2022, le montant de la redevance devrait retrouver son niveau pré-crise.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2509,7 +2448,6 @@ Le plafond d’emplois de l’ANTS est maintenu en 2022 à 140 ETPT. L'accompagn
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Vie politique Programme n° 232 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2540,7 +2478,6 @@ En 2022, le programme 232 se recentre sur le financement des élections et de la
 ### INDICATEUR 1.1 Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 232 Vie politique 71 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2581,7 +2518,6 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Vie politique Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -2614,7 +2550,6 @@ La prévision du coût par électeur s’appuie sur une budgétisation construit
 Le coût moyen prévisionnel s’établira ainsi pour l’élection présidentielle à 4,72 € par électeur inscrit (contre 4,22 € en 2017) et à 3,97 € pour les élections législatives (contre 3,52 € en 2017). En se focalisant sur les seules dépenses liées à la propagande, le coût par électeur s’établira respectivement à 2,98 € pour les élections présidentielles (2,79 € en 2017) et 2,25 € pour les législatives (2,13 € en 2017).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 232 Vie politique 73 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2643,7 +2578,6 @@ Le coût moyen prévisionnel s’établira ainsi pour l’élection présidentie
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Vie politique Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2672,7 +2606,6 @@ Le coût moyen prévisionnel s’établira ainsi pour l’élection présidentie
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 232 Vie politique 75 -->
 
 <!-- tableau id=p075-t226 pages=75 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2694,7 +2627,6 @@ Le coût moyen prévisionnel s’établira ainsi pour l’élection présidentie
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Vie politique Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2728,7 +2660,6 @@ L’évolution des crédits inscrits sur le programme 232 « Vie politique » es
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique 77 -->
 
 <!-- tableau id=p077-t136 pages=77 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -2767,7 +2698,6 @@ Les emplois rémunérés par le programme sont rattachés à l’activité de la
 La double nature de l’activité de la CNCCFP, à la fois permanente et cyclique, fonde la gestion de ses ressources humaines, constituées d’un socle d’agents permanents renforcé en période de contrôle par des recrutements temporaires. Le secrétariat général de la CNCCFP compte 45 emplois permanents, répartis entre les trois services : administration générale, contrôle et affaires juridiques, systèmes d’information et sécurité, et le pôle communication-relations externes.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Vie politique Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le nombre d’agents permanents reste constant par rapport à 2021. L’augmentation du plafond d’emplois découle ainsi de l’activité particulièrement dense de la CNCCFP en 2022, justifiant le recrutement de renforts temporaires (primo-recrutement d’agents contractuels) afin de renforcer les missions de contrôle, de logistique et d’anonymisation des données des décisions et comptes dont la communication est sollicitée.
 
@@ -2805,7 +2735,6 @@ Dans ce contexte, les effectifs pérennes de la CNCCFP restent stables en prévi
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique 79 -->
 
 <!-- tableau id=p079-t128 pages=79 -->
 - **Unité** : (en ETP)
@@ -2856,7 +2785,6 @@ L'indicateur des ressources humaines du programme 232 est porté par le programm
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Vie politique Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p080-t141 pages=80 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2904,7 +2832,6 @@ Outre le titre 2 lié au plafond d’emplois de la CNCCFP, soit 4,8 M€, ces c
 - les indemnités relatives à la mise sous pli de la propagande électorale, qui représentent 90 % du montant prévisionnel pour 2022 soit 64,5 M€. Au moment de la construction du projet de loi de finances, les préfectures n’ont pas encore fait le choix d’avoir recours à une régie (titre 2) ou à des routeurs (hors titre 2). Les crédits était ainsi traditionnellement répartis à titre conservatoire entre le titre 2 (43 %) et le hors titre 2 (57 %), avec si nécessaire un mouvement de fongibilité asymétrique technique en gestion. En réponse aux difficultés rencontrées dans la mise sous pli de la propagande électorale du double scrutin des 20 et 27 juin 2021, le ministère de l’Intérieur a décidé d’internaliser la mise sous pli de la propagande qui sera désormais réalisée soit par la préfecture en régie, soit par les communes via une convention liant la préfecture et la mairie. Dans cette perspective, la ventilation interne des crédits dédiés à cette dépense évolue au sein du programme 232 (80 % sur le titre 2 et 20 % sur le hors titre 2, ce qui se traduit par une bascule interne au programme de 26,4 M€ du hors titre 2 vers le titre 2. Cette plus grande internalisation amène par ailleurs un surcoût estimé à 5 M€ en titre 2 hors CAS.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique 81 -->
 
 Par rapport à 2021, les crédits font enfin l’objet d’un débasage de 11,32 M€ correspondant d’une part aux indemnités versées au titre des scrutins de l’année 2021 et d’autre part aux dépenses atypiques de la gestion 2021 de la CNCCFP (vacations de rapporteurs et rapporteurs généraux, indemnités de séance, etc.).
 
@@ -2925,7 +2852,6 @@ Par rapport à 2021, les crédits font enfin l’objet d’un débasage de 11,3
 Les dépenses d’action sociale comprennent la restauration, la médecine de prévention, la formation des agents et l’externalisation de la gestion des dossiers de chômage. Ces dépenses d’action sociale sont à destination des agents permanents et temporaires de la CNCCFP.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Vie politique Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2962,7 +2888,6 @@ Les restes à payer concernent essentiellement les dépenses liées à l'organis
 - 0,7 M€ au titre des campagnes audiovisuelles des élections de 2021.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique 83 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3000,7 +2925,6 @@ La répartition de cette fraction entre les partis bénéficiaires s’effectue 
 La loi du 6 juin 2000 modifiée, tendant à favoriser l’égal accès des femmes et des hommes aux mandats électoraux et aux fonctions électives, limite le montant de l’aide publique attribuée aux formations politiques méconnaissant l’objectif de parité des candidatures (art. 9-1 de la loi du 11 mars 1988 modifiée). Lorsque, pour un parti, l’écart entre le nombre de candidats de chaque sexe dépasse 2 % du nombre total de ces candidats, le montant de la première fraction qui lui est attribué est diminué d’un pourcentage égal à 150 % de cet écart, depuis l’entrée en vigueur des dispositions de la loi du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes. Cette diminution n’est pas applicable aux partis ou groupements politiques n’ayant présenté des candidats qu’en outre-mer, lorsque l’écart entre le nombre de candidats de chaque sexe n’est pas supérieur à 1.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Vie politique Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La seconde fraction de l’aide publique est réservée aux partis et groupements politiques bénéficiaires de la première fraction. Le montant de cette seconde fraction est réparti chaque année proportionnellement au nombre de députés et de sénateurs qui ont déclaré au bureau de leur assemblée, au cours du mois de novembre de l’année précédente, y être inscrits ou s’y rattacher.
 
@@ -3044,7 +2968,6 @@ Ces règlements concernent :
 - l'indemnisation des travaux supplémentaires effectués par les agents des préfectures et des services centraux ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique 85 -->
 
 - les travaux de mise sous pli des documents de propagande effectués en régie par les personnels de préfecture ;
 
@@ -3088,7 +3011,6 @@ L’action 03 « Commission nationale des comptes de campagne et des financeme
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Vie politique Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’année 2022 s’articulera autour de plusieurs projets structurants comme :
 
@@ -3119,7 +3041,6 @@ Les dépenses d’administration générale sont estimées à 0,3 M€ en AE et
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3156,7 +3077,6 @@ Afin de renforcer le niveau de connaissance et de pilotage des contentieux des s
 En termes de gestion et de prévision budgétaire, la DLPAJ assure dans le cadre des dialogues de gestion, menés avec les préfectures et les SGAMI, et via l’outil SIAJ un recensement exhaustif des contentieux et du risque financier afférent. Elle veille à identifier le plus en amont possible les contentieux à fort enjeu financier ainsi que ceux qui ne relèvent pas des crédits du programme.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur PRÉSENTATION STRATÉGIQUE Programme n° 216 89 -->
 
 L’indicateur, mis en place par la DLPAJ, tend à mieux mesurer la réussite de ce plan d’action. Il permet ainsi d’évaluer le coût des litiges portés par le ministère de l’Intérieur par grande thématique contentieuse (fonction assurantielle automobile ; protection fonctionnelle ; contentieux des étrangers ; refus de concours de la force publique). Un sous-indicateur permet de mesurer le taux de réussite de l’État devant les juridictions administratives et judiciaires (hors contentieux des étrangers et refus de concours de la force publique).
 
@@ -3197,7 +3117,6 @@ Par ailleurs, le financement d’actions de soutien aux équipements et investis
 Enfin, pour tenir compte du rattachement de la mission interministérielle de vigilance et de lutte contre les dérives sectaires (Miviludes) à l’autorité du secrétaire général du CIPDR au sein du ministère de l’Intérieur, intervenu par le décret du 15 juillet 2020, des actions de lutte contre les dérives sectaires ont été financées en 2021 et le seront en 2022.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### L’amélioration de la qualité et de l’efficience des fonctions support
 
@@ -3234,7 +3153,6 @@ Le programme intègre par ailleurs en 2022 un financement complémentaire au tit
 Enfin, la DNUM poursuivra ses actions en faveur de la mutualisation des moyens et de l’urbanisation du système d’information du ministère dans un objectif d’une meilleure maîtrise des coûts.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur PRÉSENTATION STRATÉGIQUE Programme n° 216 91 -->
 
 ### La gestion des ressources humaines
 
@@ -3273,7 +3191,6 @@ L'opération relative à la construction du site unique de la DGSI est un projet
 ### INDICATEUR 2.4 Efficience de la fonction achat
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3316,7 +3233,6 @@ Sur ces dossiers notifiés, 73,8 % sont des contentieux gagnés, 19,8 % des co
 Concernant les prévisions de ce taux de réussite, il est maintenu à 80 % pour l’année 2021, 2022 et pour la cible 2023.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 93 -->
 
 ### INDICATEUR 1.2 – Coût moyen de la fonction juridique du ministère de l'Intérieur
 
@@ -3380,7 +3296,6 @@ Ce nouveau sous-indicateur intègre également les coûts de gestion des dossier
 - Mode de calcul :(dépenses BOP 0216-CAJC action 06 relatives aux indemnisations liées aux refus de concours de la force publique + coût des agents affectés au traitement des demandes de concours de la force publique) / nombre de refus de concours de la force publique
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3407,7 +3322,6 @@ La gestion des sinistres (matériels et corporels, à l’amiable comme au conte
 Ce sous indicateur inclut l’ensemble des coûts associés à cette fonction assurantielle : coûts assumés par le programme 216 s’agissant de l’aspect indemnitaire mais aussi du coût de gestion des dossiers (masse salariale). De manière marginale désormais, il inclut également les coûts assumés par le programme 176 pour les dossiers gérés par les SGAP et SATP outre-mer.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 95 -->
 
 Cette activité génère également des recettes permettant notamment des rétablissements de crédits pour les programmes 152 et 176 dont l’indicateur tient également compte.
 
@@ -3458,7 +3372,6 @@ Mode de calcul  : somme des gestionnaires (tous statuts confondus) de chaque dir
 Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Source de données  : ministère de l'Intérieur / DRH/SDASAP
 
@@ -3497,7 +3410,6 @@ Les principaux leviers d'action que la SDRF met en œuvre pour atteindre la pré
 Les prévisions restent relativement stables avec une légère tendance à la baisse du ratio en 2022 dû à une augmentation légèrement plus rapide des effectifs gérés par rapport aux effectifs gérants.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 97 -->
 
 Cette tendance est principalement portée par la police et la gendarmerie nationales qui regroupent 79,71  % des effectifs (évolution des gérés de +0,78 % contre +0,45 % des gérants), dans une moindre mesure la DRH (+1,02 % de gérés contre +0,55 % de gérants) et la DMAT (nombre de gérant identique pour une augmentation des effectifs gérés de +0,52 %).
 
@@ -3549,7 +3461,6 @@ Mode de calcul : ratio du montant des dépenses informatiques et bureautiques (
 Depuis 2019, une diminution constante des indisponibilités a été rendue possible grâce à la mise en œuvre du Datacenter B015. Il s'agit de créer progressivement des salles de serveurs sécurisées permettant de répondre aux besoins du ministère de l’intérieur et d’offrir des capacités d’hébergement aux autres ministères. Ce projet s’inscrit dans le cadre du plan d’actions de la réalisation des centres informatiques porté par la direction interministérielle du numérique et du système d’information et de communication de l’État (DINSIC).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Ratio d’efficience bureautique
 
@@ -3616,7 +3527,6 @@ Source des données : MI / DEPAFI / SDAI.
 Mode de calcul :  ratio (en €/ m²) : somme des montants des travaux imputés sur les comptes PCE d’entretien courant immobilier, hors entretien lourd (programmes 216, 354, 176, 152, 207 et 161 / somme des SUB (mêmes programmes).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 99 -->
 
 Les surfaces dévolues aux services centraux des programmes de la direction générale des étrangers en France (programmes 104 et 303) et de la délégation à la sécurité et à la circulation routières (programme 207) sont intégrées dans les données du programme 216 à la suite de leur emménagement dans l’immeuble Garance financé par ce programme.
 
@@ -3651,7 +3561,6 @@ Concernant la prévision d’entretien lourd 2022, sa très forte augmentation f
 Les cibles 2023 sont en conséquence maintenues à leurs niveaux antérieurs.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR transversal *
 
@@ -3682,7 +3591,6 @@ La définition des objectifs pour la période 2020 à 2023 : la DAE avait fixé 
 Le Gouvernement avait fixé pour 2020 un objectif global de 400 M€ d’économies achats sur le champ interministériel et des ministères, et indiqué que la méthode pour la déclinaison de cet objectif global au niveau de chaque ministère et pour l’interministériel reprendrait le mécanisme mis en place fin 2018, en attendant le changement de méthode induit par le plan Achats à compter de 2021. S'agissant de l'année 2022, l'objectif n'est pas connu lors de la finalisation des PAP.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 101 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3723,7 +3631,6 @@ Le Gouvernement avait fixé pour 2020 un objectif global de 400 M€ d’écono
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3760,7 +3667,6 @@ Le Gouvernement avait fixé pour 2020 un objectif global de 400 M€ d’écono
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 103 -->
 
 <!-- tableau id=p103-t226 pages=103 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3784,7 +3690,6 @@ Le Gouvernement avait fixé pour 2020 un objectif global de 400 M€ d’écono
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3826,7 +3731,6 @@ Le programme 216 intègre en 2022 différentes mesures de transfert qui traduise
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 105 -->
 
 <!-- tableau id=p105-t164 pages=105-106 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -3875,7 +3779,6 @@ Le programme 216 intègre en 2022 différentes mesures de transfert qui traduise
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p106-t434 pages=106 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -3897,7 +3800,6 @@ Le programme 216 intègre en 2022 différentes mesures de transfert qui traduise
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 107 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3952,7 +3854,6 @@ Le détail des +30 ETPT transférés est par ailleurs le suivant :
 + 20 ETPT en provenance du programme 354 « Administration territoriale de l’État » au titre du transfert des effectifs du Pôle interrégional d’appui au contrôle de légalité (Lyon) ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 + 3 ETPT en provenance du programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » au titre du déploiement des contrôles sanctions automatisés dans les zones à faibles émissions ;
 
@@ -4001,7 +3902,6 @@ Les primo-recrutements comprennent les recrutements par voie de concours ainsi q
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 109 -->
 
 <!-- tableau id=p109-t141 pages=109 -->
 - **Unité** : (en ETP)
@@ -4048,7 +3948,6 @@ La ligne « Opérateurs » regroupe 15 agents portés par le programme 216 en 
 Nombre d'apprentis pour l'année scolaire 2021-2022 :  534,00
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le programme 216 porte un objectif de 534 apprentis pour l’année scolaire 2021-2022. Cette augmentation de +250 apprentis s'inscrit dans le cadre du « plan 10 000 jeunes » du ministère de l'Intérieur, destiné à renforcer le lien avec la population. Il s’agit par ce biais de faire découvrir aux jeunes les métiers de la sécurité et de la protection, ainsi que celles et ceux qui l’incarnent au quotidien. Ce plan consiste à offrir plus de 10 000 stages, contrats d'apprentissage et autres opportunités, à des collégiens de troisième, lycéens, apprentis et aux étudiants jusqu'à 26 ans (30 ans pour les personnes en situation de handicap dans le cadre des services civiques) en 2021 et 2022.
 
@@ -4116,7 +4015,6 @@ La subvention versée au titre du fonds spécial des pensions des ouvriers des �
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 111 -->
 
 La prévision d'exécution de 2021 a été ajustée du montant de revalorisation des médecins et de la filière ATSS dans le cadre des accords salariaux 2020 mis en œuvre en 2021 (0,20 M€).
 
@@ -4149,7 +4047,6 @@ Le montant prévisionnel des mesures bas salaires s’élève à 0,02 M€ au 
 Le montant prévu en 2022 au titre du versement de la garantie individuelle du pouvoir d’achat (GIPA) est de 222 960  € avec 415 bénéficiaires identifiés.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p112-t136 pages=112 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4197,7 +4094,6 @@ Pour les hauts fonctionnaires et des personnels administratifs de catégorie A, 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 113 -->
 
 Le programme 216 déploiera trois mesures catégorielles nouvelles en 2022 :
 
@@ -4234,7 +4130,6 @@ Le décompte des effectifs concernés reste peu pertinent dans la mesure où il 
 Les crédits relevant de la rubrique « Famille, vacances » reprennent les actions locales menées à l’initiative des commissions locales d’action sociale. Les effectifs indiqués correspondent au nombre de bénéficiaires, qu’il s’agisse d’agents en activité, de leurs enfants ou de retraités.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les crédits identifiés dans la rubrique « Prévention, secours » concernent les frais de fonctionnement des réseaux des professionnels de soutien y compris les coûts des conventions de médecine de prévention passées avec des centres de santé et de sécurité au travail.
 
@@ -4243,7 +4138,6 @@ La rubrique « Autres » reprend les crédits consacrés à l’insertion des pe
 Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité de l’immobilier social (centres de vacances et restaurants administratifs).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 115 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4300,7 +4194,6 @@ La modernisation du système de gestion des demandes de visas a pour objet la re
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le coût global du projet indiqué comprend les dépenses d’investissement ainsi que les dépenses de fonctionnement correspondant à deux années de maintien en condition opérationnelle (MCO), une fois le système entièrement déployé.
 
@@ -4345,7 +4238,6 @@ LOG-MI permettra ainsi de gérer la chaîne logistique globale avec efficience e
 - améliorer le service rendu aux unités de terrain.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 117 -->
 
 La chaîne de soutien sera ainsi transformée par l’instauration d’un partage intelligent de l'information entre tous ses acteurs. À terme, il sera possible de tracer et d’optimiser l’ensemble des flux, de choisir des modes d’approvisionnement adaptés, y compris externalisés et de définir des politiques d'achats performantes.
 
@@ -4399,7 +4291,6 @@ En 2021, la totalité du budget LOG-MI est portée par le plan de relance (progr
 LOG-MI concerne l’ensemble des acteurs du ministère de l’Intérieur. Le déploiement d’une chaîne de soutien globale et moderne, intégrant 100 % des références opérationnelles du ministère sur deux sites logistiques nationaux, permettra d’améliorer la disponibilité des produits aux utilisateurs (livraisons 7 fois plus rapides) et donc de gagner en productivité logistique (simplification des fonctions supports, rationalisation des transports internes, optimisation des stocks et des investissements notamment fonciers).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La méthode d’analyse de la valeur des projets numériques Mareva2 liste les impacts économiques des projets en sept catégories différentes, dont cinq sont concernés par le projet LOG-MI :
 
@@ -4438,7 +4329,6 @@ L’entrée en VSR a eu lieu au mois de mars 2021 pour le premier site pilote (C
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 119 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -4479,7 +4369,6 @@ Le déploiement de liaisons intersites par faisceaux hertziens (FH) d’une part
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -4536,7 +4425,6 @@ Il a des adhérences avec les projets suivants :
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 121 -->
 
 <!-- tableau id=p121-t130 pages=121 -->
 - **Titre** : Évolution du coût et de la durée
@@ -4579,7 +4467,6 @@ Sa mise en œuvre s’intègre dans les orientations de la démarche Action publ
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p122-t130 pages=122 -->
 - **Titre** : Évolution du coût et de la durée
@@ -4625,7 +4512,6 @@ De nouveaux systèmes ont ainsi dû être mis en place et les systèmes existant
 Le programme « administration numérique pour les étrangers en France » (ANEF) a pour objectif la dématérialisation de « bout en bout » des process métier « étranger » : asile, immigration et accès à la nationalité française.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 123 -->
 
 <!-- tableau id=p123-t156 pages=123 -->
 - **Titre** : Conduit jusqu’en 2022, le programme développe deux systèmes d'information de l'administration des étrangers en France (AEF) et l'administration de la nationalité française (ANF).
@@ -4690,7 +4576,6 @@ Les enjeux de ce programme s’inscrivent dans une logique de cohérence avec le
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le programme ANEF (SI AEF et SI ANF) permettra de réaliser, à compter de 2023, des économies de fonctionnement évaluées en moyenne à 15 M€ par an. Ces économies résulteront de la réduction des indus sur l’allocation pour demandeurs d’asile (ADA), de l’accélération du traitement des convocations par l’OFPRA, de la suppression des récépissés et titres provisoires émis au cours de la procédure de demande de titres de séjour et de la fin du recours à la gestion électronique de document privée en préfecture. Le système d’information AEF permettra également une dématérialisation des archives ainsi qu’une réduction du nombre de passages physique des usagers en préfecture ainsi qu’une forte diminution des files d’attente.
 
@@ -4730,7 +4615,6 @@ La direction générale de la sécurité intérieure est installée dans un imme
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 125 -->
 
 ### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT/CREDIT BAIL IMMOBILIER GARANCE
 
@@ -4750,7 +4634,6 @@ L’acquisition de l’immeuble « Le Garance », dans le XXe arrondissement, li
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4799,7 +4682,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2021 est
 - 4 M€ au titre des opérations de maintenance lourde de l’administration centrale et des SGAMI.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 127 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4869,7 +4751,6 @@ L’action 01 « État-major et services centraux » porte les emplois des servi
 - le greffe de la commission du contentieux du stationnement payant.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Elle porte 8 978 ETPT ainsi répartis :
 
@@ -4921,7 +4802,6 @@ S’agissant des dépenses de fonctionnement, les crédits de l’action 1 « �
 - la subvention pour charges de service public versée au Conseil national des activités privées de sécurité (CNAPS), d’un montant de 17,50 M€.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 129 -->
 
 ### ACTION 20,5 %
 
@@ -4971,7 +4851,6 @@ Les dépenses informatiques s’établissent à 314,5 M€ en AE et 291,5 M€
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 1.Infrastructures réseaux, télécoms et sécurité (64,2 M€ en AE et 62,5 M€ en CP)
 
@@ -5010,7 +4889,6 @@ Les moyens alloués à ce poste sont dédiés essentiellement aux dépenses de m
 Cette rubrique intègre les dépenses de maintien en condition opérationnelle du dispositif mis en place par la préfecture de police en matière de vidéo protection dont des loyers versés chaque année dans le cadre d’un partenariat privé-public.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 131 -->
 
 ### 9. Innovation et transformation de numérique (1,8 M€ en AE et en CP)
 
@@ -5054,7 +4932,6 @@ Enfin, ils servent également à financer les comptes personnels de formation (C
 - les dépenses relatives aux politiques sociales dont la sous-direction de l’action sociale et de l’accompagnement du personnel de la direction des ressources humaines a la responsabilité.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p132-t140 pages=132 -->
 - **Titre** : 1. Formation, concours et promotion professionnelle (6,13 M€ en AE et CP)
@@ -5111,7 +4988,6 @@ En parallèle, les formations prévues dans le cadre du PMF 2021 se poursuivront
 - aux formations certifiantes aux techniques avancées des achats publics ;
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 133 -->
 
 - aux formations management (conseiller d’administration du ministère de l’Intérieur et de l’Outre-mer, chefs de bureau d’administration centrale et de préfecture et nouveaux sous-préfets) ;
 
@@ -5159,7 +5035,6 @@ Politiques menées
 Offre de services collectifs
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p134-t114 pages=134 -->
 | Politiques menées | Inducteur de coût | Nombre (1) | Coût unitaire (2) | Montant (en CP) (3) = (1) x (2) |
@@ -5194,7 +5069,6 @@ Les crédits prévus à cet égard sont en hausse par rapport à 2021 (+ 60 %) 
 Le montant des dépenses consacrées aux opérateurs œuvrant dans le domaine de l’action sociale pour le compte du ministère augmente. Après une baisse des subventions liée à la réduction du nombre de personnels de la police nationale mis à disposition de certains d’entre eux depuis l’été 2016, le montant des subventions versées augmente
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 135 -->
 
 (+19,03 % par rapport à l’exécution 2020). Cette progression de la dépense s’explique par la diminution des mises à disposition des agents de la police nationale qui doivent être remplacés par des salariés de droit privé.
 
@@ -5248,7 +5122,6 @@ Les dépenses de fonctionnement rattachées à l'action 05 représentent 87,26 
 - 1,41 M€ en CP pour couvrir les frais financiers du crédit-bail immobilier de l’immeuble Garance ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - 0,78 M€ en AE et en CP pour couvrir les frais financiers liés au crédit-bail immobilier du pôle renseignement de Levallois ;
 
@@ -5290,7 +5163,6 @@ L’action 06 « Affaires juridiques et contentieuses » est dotée d’un budge
 L’essentiel de la dépense de l’action est réalisé par les préfectures et les SGAMI, l’administration centrale ne représentant qu’un pourcentage de 10 à 20 % du total selon les années. Ces crédits permettent de financer les frais de contentieux et la protection fonctionnelle des agents du ministère de l’Intérieur.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 137 -->
 
 <!-- tableau id=p137-t150 pages=137 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5331,7 +5203,6 @@ Le plan d’actions porte sur l’ensemble des postes de la dépense contentieus
 Les actions visant à harmoniser et rationaliser le processus d’indemnisation en la matière seront poursuivies  : octroi du concours de la force publique plus systématique, traitement à flux tendu des demandes de concours de la force publique, réduction du délai de traitement des demandes amiables d'indemnisation, mise en place auprès des bailleurs d'une procédure visant à obtenir des sursis de leur part sur les demandes de réquisition de la force publique interrompant la période d’indemnisation et traitement en priorité des dossiers à fort enjeu financier qui ont été identifiés à partir des jugements d’expulsion.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Il convient de relever le rôle très important des deux pôles d’appui juridique mis en place par la DLPAJ qui participent à la maîtrise de cette dépense et ont permis de réaliser des économies. Ils assurent des prestations pour l’ensemble des préfectures et concourent tout à la fois à aider les préfectures dans l’analyse des dossiers de concours de la force publique et à une meilleure négociation des protocoles d’accord transactionnel lorsque la responsabilité de l’État est engagée.
 
@@ -5360,7 +5231,6 @@ La maîtrise de ce poste de dépense est également une action majeure de ce pla
 Les actions entreprises visant à sécuriser les actes juridiques et à augmenter le taux de réussite des préfectures au contentieux seront poursuivies: mise en ligne d’une veille jurisprudentielle et de bibliothèques de paragraphes, formations assurées par la DLPAJ visant à renforcer l’expertise contentieuse des agents de préfecture, mise en place de pôles régionaux « Dublin » en matière de traitement des demandes d’asile.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 139 -->
 
 Par ailleurs, une réflexion est engagée sur un mode d’organisation plus efficient pour le traitement de ce contentieux privilégiant la professionnalisation des agents, la mutualisation des ressources et la diminution du recours aux avocats.
 
@@ -5405,7 +5275,6 @@ Elle ne compte aucun effectif, les emplois dans les départements du Bas-Rhin, d
 Les crédits d’intervention d’un montant de 1,2 M€ sont destinés, d’une part, au versement des subventions aux communes pour la réalisation des travaux sur les édifices cultuels (pour l’essentiel des réfections des toitures) et, d’autre part, aux cultes catholique, protestant et israélite pour leurs frais d’administration dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle uniquement.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La mise en œuvre du plan de lutte anti-terrorisme augmente les crédits d’intervention d’un montant de 0,8 M€. Cette enveloppe sera consacrée au financement de diplômes d’universités, et de recherches en islamologie et en sciences humaines et sociales sur l’islam de France.
 
@@ -5438,7 +5307,6 @@ Depuis juin 2021, le ministère de l’Intérieur assure le secrétariat du Comi
 Ce bureau reprendra les missions de l’observatoire de la laïcité (ODL) supprimé au moins de juin 2021, en animant notamment la réflexion sur la laïcité au bénéfice des administrations. En lien avec le ministère de la Transformation et de la Fonction publiques (TFP) il concevra et animera des formations afin de parvenir à l’objectif de formation de l’ensemble des agents publics au principe de laïcité, et assurera une animation interministérielle sur l’ensemble des questions en lien avec le respect de ce principe.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 141 -->
 
 Les crédits initialement attribués à l’observatoire de la laïcité ont été transférés au ministère de l’Intérieur à hauteur de 77 K€ en AE et en CP.  Ce montant sera consacré notamment à la mise en œuvre d’un prix de thèse, d’études et sondages, de communication ou encore à l’organisation d’un colloque annuel.
 
@@ -5487,7 +5355,6 @@ Les dépenses prévisionnelles de personnel ventilées sur l'action 08 sont dire
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’action 09 « Sécurité et éducation routières », qui regroupe notamment les effectifs de la délégation à la sécurité routière (DSR) compte 2 137 ETPT ainsi répartis :
 
@@ -5531,7 +5398,6 @@ L’action 10 « Fonds interministériel de prévention de la délinquance » es
 Sous le contrôle du comité interministériel de prévention de la délinquance et de la radicalisation (CIPDR) qui en fixe les orientations, et sous l’autorité du ministre de l’Intérieur, et par délégation de ce dernier, de la ministre déléguée auprès du ministre de l’Intérieur, chargée de la citoyenneté, le secrétaire général du comité coordonne l’utilisation des crédits du fonds et arrête notamment leur répartition entre les unités opérationnelles.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 143 -->
 
 <!-- tableau id=p143-t150 pages=143 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5579,7 +5445,6 @@ Les actions de sécurisation des sites sensibles au risque terroriste, essentiel
 Le financement des actions menées dans le cadre du plan national de prévention de la radicalisation du 23 février 2018, y compris de contre-discours républicain et d’actions de lutte contre les dérives sectaires, s’élève à 15,8  M€ AE et en CP.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -5612,7 +5477,6 @@ Le CNAPS est financé par une subvention pour charge de service public (SCSP) du
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 145 -->
 
 <!-- tableau id=p145-t140 pages=145 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5633,7 +5497,6 @@ Le CNAPS est financé par une subvention pour charge de service public (SCSP) du
 Le plafond d’emplois du CNAPS reste identique à celui inscrit en LFI pour 2021, soit 221 ETPT.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -5672,7 +5535,6 @@ Au titre de cette période, les objectifs de l’établissement sont notamment d
 - poursuivre et consolider ses efforts pour améliorer la performance de sa gestion dans l’ensemble de ses missions, notamment en modernisant les services à destinations des usagers ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 147 -->
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement, qui a pour objet de définir précisément la situation du patrimoine immobilier de l’opérateur et de définir sa stratégie en matière immobilière dans les prochaines années dans une logique d’accroissement de la performance immobilière, a été adopté par le collège de l’établissement le 9 juillet 2020.
 
@@ -5708,7 +5570,6 @@ Enfin, concernant le pilotage de l’établissement, un nouveau contrat d’obje
 Le CNAPS est financé par une subvention pour charges de service public (SCSP) du budget de l’État inscrite sur le programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État ». Cette subvention permet de financer l’activité de l’établissement. En 2022, le CNAPS bénéficie d’une SCSP de 17,5 M€, stable depuis 2017.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

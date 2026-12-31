@@ -21,14 +21,12 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
 # AGENCES DE L’EAU
 
 <!-- p. 3 -->
-<!-- entete-page: Agences de l'eau -->
 
 # Table des matières
 
@@ -48,7 +46,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: Agences de l'eau -->
 
 # Présentation générale
 
@@ -68,7 +65,6 @@ Le cadre communautaire fixé à la politique de l’eau par la directive cadre s
 Depuis 2009, en application de l’article L. 213-10-8 du code de l’environnement, les agences de l’eau collectent la fraction de la redevance pour pollutions diffuses pour financer les actions du volet national du plan « Ecophyto ». La loi plafonne ce reversement à 41 M€ par an. La collecte de cette redevance pour pollutions diffuses est mutualisée entre les agences (collecte par Artois-Picardie), tout comme pour les redevances pour protection du milieu aquatique (Adour-Garonne) et pour pollution d’origine non domestique liée aux activités d’élevage (Loire-Bretagne). La loi du 12 juillet 2010 portant engagement national pour l’environnement (dite « Grenelle II ») a quant à elle donné aux agences de l’eau la compétence de maître d’ouvrage pour les travaux d’aménagement d’obstacles sur les cours d’eau destinés à rétablir la continuité écologique (article L.211-7-1 du code de l’environnement). Elle a également confié aux agences de l’eau la mise en œuvre d’une politique foncière de sauvegarde des zones humides (article L.213-8-2 du code de l’environnement). Les agences de l’eau peuvent ainsi « acquérir ou faire acquérir des parcelles dans les zones humides à des fins de lutte contre l’artificialisation des sols et de valorisation, notamment agricole ». Enfin, l’article 161 de la loi précitée prévoit que : « L’agence de l’eau peut verser aux collectivités territoriales des incitations financières à la réduction des pertes en eau du réseau ».
 
 <!-- p. 6 -->
-<!-- entete-page: Agences de l'eau -->
 
 ###### Les évolutions apportées par la loi relative à la reconquête de la biodiversité, de la nature et des paysages
 
@@ -77,7 +73,6 @@ L’article 29 de la loi n°2016-1087 du 8 août 2016 pour la reconquête de la 
 - Plafonnement des recettes des agences sur l'ensemble du programme (2013-2018) à 13,8 Md€ (hors part de redevances pour pollutions diffuses reversée à l’ONEMA-AFB dans le cadre du plan Ecophyto et hors contribution au budget général de l'ONEMA-AFB), un excédent éventuel en fin de programme devant être reversé au budget de l'Etat, réparti entre les agences de l'eau proportionnellement au produit qu'elles ont tiré des redevances pour les années 2013 à 2018. Ce plafond se décline en plafonds annuels cumulés sur la durée du programme (2,3 milliards d'euros en 2013, 4,6 milliards d'euros en 2014, 6,9 milliards d'euros en 2015, 9,2 milliards d'euros en 2016, 11,5 milliards d'euros en 2017 et 13,8 milliards d'euros en 2018). Depuis 2016, un plafonnement annuel a été instauré en complément par le III bis de l’article 41 de la loi du 29 décembre 2015 de finances pour 2016. Ce plafond annuel, fixé à 2,3 milliards d’euros pour 2016 et 2017, découle du III de l’article 16 de la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019, qui prévoyait l’instauration, à compter de 2016, d’un plafonnement annuel des impositions de toutes natures affectées à certains opérateurs de l’Etat, dont font partie les agences de l’eau. Dans le cadre de la loi de finances pour 2018 ce plafond a été amené à 2,105 Mds€, exception faite de l’année 2018, où il est maintenu à titre dérogatoire à un niveau de 2,28 Mds€. Les agences de l'eau adaptent donc les taux des redevances pour l'année suivante afin de garantir le respect de ces plafonds. Ces taux sont votés par leur Conseil d’Administration après avis conforme du Comité de Bassin.
 
 <!-- p. 7 -->
-<!-- entete-page: Agences de l'eau -->
 
 - Dispositions sur les redevances : élargissement des assiettes et augmentation des taux plafonds de certaines redevances afin de mieux prendre en compte les problématiques liées aux substances toxiques et aux prélèvements d'eau des usages non domestiques.
 
@@ -98,7 +93,6 @@ Les contrats d’objectifs des agences de l’eau ont été signés du ministre 
 L’article 48 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, ainsi que l’article 32 de la loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, prévoient que les agences de l’eau contribuent à l’effort de rétablissement des comptes publics au moyen de prélèvements sur leurs ressources accumulées, sans remettre en cause les programmes de préservation et de reconquête de la biodiversité et l'objectif d'atteinte du bon état des masses d'eau qu’elles mettent en œuvre. Cette contribution prend la forme d’un prélèvement de 210 millions d’euros sur ressources accumulées de ces opérateurs, soit environ 10% de leurs recettes prévisionnelles de redevances 2014, puis d’un prélèvement annuel de 175 millions d’euros sur la période 2015-2017, soit environ 8% de leurs recettes prévisionnelles de redevances sur cette période, au profit du budget général de l’État.
 
 <!-- p. 8 -->
-<!-- entete-page: Agences de l'eau -->
 
 En 2018, un prélèvement a été maintenu d’un montant de 200 M€ en contrepartie du relèvement du plafond à 2,28 Mds€ lors du débat parlementaire (initialement fixé à 2,105 Mds€).
 
@@ -115,7 +109,6 @@ Par ailleurs, les redevances pour pollution d’origine domestique et modernisat
 Les démarches de mutualisations inter-agences Depuis leur création les agences de l’eau se sont organisées et développées sur des périmètres hydrographiques, qui font leur particularité administrative, et qui ont vocation à rester l’échelon de définition des politiques de l’eau au niveau déconcentré. L’organisation administrative par bassin, adossée à une gouvernance décentralisée par des comités de bassin, a démontré ses vertus notamment en termes de péréquation en faveur des territoires ruraux, d’adaptation des politiques d’aides aux réalités territoriales, de partenariats et de consentement à payer. Ce mode de déclinaison de la politique de l’eau, en bonne articulation avec les prérogatives régaliennes des préfets et des services déconcentrés du Ministère de la Transition écologique et solidaire, est reconnu et bénéficie d’une forte adhésion. Les six agences de l’eau ont aussi démontré au fil des ans leurs capacités à évoluer, à susciter de l’innovation, à gérer des plans de relance et à développer de nouveaux leviers d’intervention. Pour autant, les agences de l’eau doivent continuer à contribuer à la maîtrise des coûts de l’administration publique, impliquant la poursuite des réductions des effectifs et la maîtrise de leurs dépenses de fonctionnement. À la demande et avec l’appui de leur ministère de tutelle, les agences se sont lancées dans une démarche ambitieuse de mutualisations inter-agences. Un plan d’actions inter-agence a été validé à l’été 2018. Il regroupe 36 chantiers de mutualisations inter-agences réparti en 14 thématiques. Ces mutualisations ont pour objectifs de consolider les agences et leurs instances de bassin, et de leur permettre de continuer à évoluer, en dégageant les marges de manœuvre nécessaires pour être plus performantes et efficaces sur leurs nouvelles missions.
 
 <!-- p. 9 -->
-<!-- entete-page: Agences de l'eau -->
 
 # Bilan d'activité de l'année 2018
 
@@ -128,7 +121,6 @@ L’année 2018 est la sixième et dernière année d’exécution des dixièmes
 Les engagements ont atteint 2,75 Mds€ en 2018 (hors reversement Ecophyto à l’Agence française pour la biodiversité - AFB et prélèvement sur les ressources accumulées au profit du budget général de l’Etat), contre 2,83 Mds€ en 2017, 2,72 Mds€ en 2016, 2,34 Mds€ en 2015, 2,32 Mds€ en 2014 et 2,31 Mds€ en 2013. Cette progression illustre la forte dynamique de mise en œuvre des dixièmes programmes sur les trois dernières années pour compenser le ralentissement des investissements des collectivités territoriales qui avait été observé sur les trois premières années du programme. Dans le cadre de l’arrêté du 26 février 2013 encadrant le montant pluriannuel des dépenses des dixièmes programmes à hauteur de 13,3 Mds€, les agences ont engagé 12,61 Mds€, en respect du plafond, et 1,67 Mds€ destinés aux primes de performance épuratoire. La comparaison aux prévisions initiales est délicate du fait, d’une part, des révisions et-des adaptations de programme réalisées entre 2015 et 2016, suivant les agences, modifiant certaines modalités d’intervention (variations de taux, octroi d’avances ou non) et du transfert de dotations entre lignes programme permettant des ajustements adaptés aux besoins dans le respect des plafonds par domaine, et d’autre part, du report intégral des sous-consommations d’une année sur l’autre ou lissées sur les années restant à couvrir du 10e programme. Ces évolutions ont également pris en compte l’augmentation des contributions aux opérateurs et les prélèvements sur ressources accumulées. Ainsi, le taux d’exécution des 10e programmes sous plafond à fin 2018 atteint 95% pour l’ensemble des agences, Si l’on compare la réalisation des 10e programmes aux prévisions de dépenses globales révisées et ajustées pour les raisons évoquées précédemment, le taux atteint pratiquement 100%, sachant que le niveau des engagements est variable selon les domaines plafonnés concernés. Globalement les taux de réalisation des dixièmes programmes à fin 2018, par rapport aux dotations totales révisées et votées, se répartissent de la manière suivante en fonction des domaines d’intervention concernés : - 95 % en matière de « Connaissance, planification, gouvernance, fonctionnement, personnel agence », - 99 % pour les « Mesures générales de gestion de l'eau » (eau potable, assainissement), - 100 % pour les « Mesures territoriales de gestion de l'eau » (lutte contre les pollutions agricoles et industrielles, gestion quantitative, restauration des milieux aquatiques). Par bassin, le taux d’exécution « brut » des dixièmes programme (2013-2018), limité aux dépenses sous plafond, s’élève à : - 97,4 % pour l’agence de l’eau Adour-Garonne, - 99,2 % pour l’agence de l’eau Artois-Picardie, - 99,8 % pour l’agence de l’eau Loire-Bretagne, - 92 % pour l’agence de l’eau Rhin-Meuse, - 92,7 % pour l’agence de l’eau Rhône-Méditerranée Corse, - 92,2 % pour l’agence de l’eau Seine-Normandie. De manière plus précise sur l’exécution du programme : Les aides attribuées en matière d’installations de traitement des eaux usées domestiques, dont la gestion des eaux pluviales, après une tendance à la baisse en fin des 9es programmes (616,4 M€ en 2011 puis 480 M€ en 2012), auront connu des niveaux fluctuants sur les 10es programmes avec 362,5 M€ en 2013, 450,29 M€ en 2014, 410,4 M€ en 2015, 533,97 M€ en 2016, 504,7 M€ en 2017 et 440,33 M€ d’engagements en 2018 quoique globalement à la hausse entre le début et la fin des 10es programmes. Cette évolution s’explique notamment par une révision à la hausse des taux d’aides de certaines agences à mi-parcours, qui visait à regagner en incitativité vis-à-vis des maîtres d’ouvrages. Et ce, dans un contexte peu propice à l’investissement (retrait de certains cofinanceurs et réforme des compétences des collectivités dans le domaine de l’eau), mais également par des modifications à venir des conditions d’éligibilité et d’octroi des aides dans le cadre des 11es programmes. De même, jusqu’en 2017, on constate une forte hausse des engagements sur les réseaux d’assainissement, notamment pour la prise en compte du pluvial, qui diminuent en 2018 à hauteur de 428,88 M€ (contre 511,6 M€ en 2017, 441,87 M€ en 2016 et 378,46 M€ en 2015), avec des disparités suivant les bassins.
 
 <!-- p. 10 -->
-<!-- entete-page: Agences de l'eau -->
 
 La dernière année du programme a tenu compte à la fois des contraintes budgétaires et des priorités d’actions à l’échelle des 6 ans pour ajuster le niveau des interventions en matière d’assainissement domestique, notamment en faveur de l’assainissement non collectif que certaines agences ont abandonné. Dans le domaine de l’eau potable, les engagements demeurent globalement conformes aux prévisions (autour de 180 M€ annuels en moyenne) et se sont maintenus à un niveau relativement élevé sur les 6 ans. En effet, la réalisation s’élève à 183 M€ en 2018, contre 190,8 M€ en 2017, 175,8 M€ en 2016. Le taux d’exécution à l’échelle du programme est de 98,6 % à fin 2018. Dans les domaines prioritaires pour l’atteinte du bon état des eaux, l’année 2018 confirme la progression observée tout au long du programme et le maintien d’un niveau soutenu d’engagements. Les principales évolutions des résultats dans ces domaines sont les suivantes :
 
@@ -145,29 +137,24 @@ La dernière année du programme a tenu compte à la fois des contraintes budgé
 - 7,2 M€ (contre 15,5 M€ fin 2017) pour l’agence Adour-Garonne, - 6,6 M€ (contre 16,8 M€ fin 2017) pour l’agence Artois-Picardie, - 6,9 M€ (contre 12 M€ fin 2017) pour l’agence Loire-Bretagne, - 3,6 M€ (contre 8,2 M€ fin 2017) pour l’agence Rhin-Meuse, - 23,3 M€ (contre 47,3 M€ fin 2017) pour l’agence Rhône-Méditerranée-Corse, - 49,7 M€ (contre 83,3 M€ fin 2017) pour l’agence Seine-Normandie.
 
 <!-- p. 11 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les tableaux 1, 2, 3 et 4 (ci-dessous) présentent la synthèse des engagements et des paiements relatifs aux 10e programmes, ainsi que l’état des restes à décaisser sur le programme en cours et les programmes antérieurs. Attention : (1) Notons que les montants des dépenses figurant dans le tableau 7 dit « équilibre financier en droits constatés » et les montants des paiements inscrits dans le tableau 2 dit « Synthèse des paiements 2013-2018 - Réalisations 2013-2018 » peuvent faire apparaître certains écarts. En effet, du fait du changement de méthode comptable (GBCP), notamment en 2016, des « charges à payer (CAP) » doivent être rattachées à l’exercice comptable et comptabilisées dans le compte financier des établissements (Cf. charges inscrites au compte de résultat dans le tableau d’équilibre financier), mais ne figurent pas dans l’état des paiements annuels car elles ne sont pas encore payées.
 
 TABLEAU 1 – Synthèse des engagements 2013-2018 des 6 agences de l’eau au titre des 10e programmes pluriannuels d’intervention – Réalisations 2013-2018 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 13 -->
-<!-- entete-page: Agences de l'eau -->
 
 TABLEAU 2 – Synthèse des paiements 2013-2018 des 6 agences de l’eau dans le cadre des 10e programmes pluriannuels d’intervention – Réalisations 2013-2018 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 14 -->
-<!-- entete-page: Agences de l'eau -->
 
 TABLEAU 3 – Synthèse des engagements et des paiements par grand domaine d’intervention des 10e programmes d’intervention 2013-2018 au 31 décembre 2018 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 15 -->
-<!-- entete-page: Agences de l'eau -->
 
 TABLEAU 4 – Restes à décaisser des programmes antérieurs aux 10e programmes au 31 décembre 2018 (hors dépenses courantes) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 16 -->
-<!-- entete-page: Agences de l'eau -->
 
 #### Recettes des redevances
 
@@ -204,7 +191,6 @@ Les redevances « stockage en période d’étiage », « obstacles sur les cour
 1Le montant des recettes de redevances émises par l’AERMC en 2018 s’élève à 549,177 M€ + 1,430 M€ de majorations pour paiement tardif, soit un total de 550,6 M€. Toutefois, une régularisation comptable a dû être effectuée et porte ainsi le montant des redevances à 544,2 M€ dans les comptes de fin 2018.
 
 <!-- p. 17 -->
-<!-- entete-page: Agences de l'eau -->
 
 <!-- tableau id=p017-t082 pages=17 -->
 - **Titre** : TABLEAU 5 – Réalisations des émissions de recettes de redevances (en droits constatés) des six agences de l’eau entre 2010 et 2018
@@ -238,7 +224,6 @@ Les redevances « stockage en période d’étiage », « obstacles sur les cour
 Commentaires : (*) Réalisé 2018 : 2 305,051 M€ de recettes, dont 2 304,834 M€ de recettes de redevances et 5,205 M€ de majoration pour paiement tardif de redevances (AEAP : 0,824 M€, AELB : 1,254 M€, RM : 0,513 M€, SN : 2,612 M€), minoré de 4,988 M€ de régularisations comptables pour AERMC. (*) Réalisé 2017 : 2 326,429 M€ de recettes, dont 2 324,950 M€ de recettes de redevances et 2,581 M€ de majoration pour paiement tardif de redevances (AEAP : 0,121 M€, AELB : 1 M€, AERM : 0,476 M€, AESN : 0,984 M€) minoré de 1,102 M€ de produits constatés d’avances par AERMC. (*) Réalisé 2016 :2 317,512 M€ de recettes, dont 2 314,882 M€ de recettes de redevances et 2,630 M€ de majoration pour paiement tardif des redevances (AEAP : 0,117 M€, AELB : 0,9 M€, AESN : 1,657 M€
 
 <!-- p. 18 -->
-<!-- entete-page: Agences de l'eau -->
 
 ### 2. LE BILAN 2018 DES CONTRATS D’OBJECTIFS
 
@@ -255,7 +240,6 @@ Ces interventions ont contribué également à l’adaptation au changement clim
 Pour répondre aux exigences de la directive eau résiduaire urbaine (DERU) déclinées dans les SDAGE, des efforts conséquents de mise en conformité des systèmes d’assainissement urbains ont été réalisés. L’accent a ainsi été mis sur la performance épuratoire des stations d’assainissement, la qualité des réseaux et la diminution des rejets polluants en temps de pluie. Le nombre de stations restant à mettre en conformité a nettement diminué, passant de 54 fin 2013 à 1 fin 2018. L’assainissement non collectif a également été massivement soutenu en zone rurale (près de 90 000 installations réhabilitées).
 
 <!-- p. 19 -->
-<!-- entete-page: Agences de l'eau -->
 
 Pour répondre aux engagements européens de la France, les agences de l’eau ont enfin contribué au lancement de la mise en œuvre de la directive cadre stratégie pour le milieu marin (DCSMM). Elles ont participé, dans le cadre des secrétariats techniques de façades, à l'élaboration des premiers plans d'actions pour le milieu marin en assurant la cohérence et la complémentarité avec les documents de planification au titre de la DCE. Elles ont également soutenu plus de 200 contrats visant à la lutte contre les pollutions affectant les eaux côtières de transition (contrats de baie, de plage, etc.). Les agences de l’eau sont ainsi devenues des acteurs incontournables de la préservation des milieux littoraux et marins, rôle qu’elles sont amenées à poursuivre et à renforcer pour la période qui s’ouvre dans le cadre de la préparation du second cycle de la DCSMM.
 
@@ -276,12 +260,10 @@ Les agences ont participé à l’effort national de maitrise des effectifs. A m
 Les quatre orientations stratégiques des contrats d’objectifs 2013-2018 des agences de l’eau ont ainsi été pleinement mises en œuvre tout au long des six années. Le tableau ci-après présente la réalisation des objectifs contractualisés en matière de pilotage et de mise en œuvre des politiques d’intervention, pour une sélection d’indicateurs.
 
 <!-- p. 20 -->
-<!-- entete-page: Agences de l'eau -->
 
 TABLEAU 6 – Bilan des contrats d’objectifs 2018 des agences de l’eau (extraction de certains indicateurs) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 21 -->
-<!-- entete-page: Agences de l'eau -->
 
 ### 3. LA SITUATION FINANCIÈRE DES AGENCES DE L’EAU
 
@@ -294,7 +276,6 @@ Comme en 2017 le niveau global de dépenses de 2,42 Mds€, hors amortissements 
 - agence de l’eau Adour-Garonne : 56,5 M€ - agence de l’eau Artois-Picardie : 120,2 M€ - agence de l’eau Loire-Bretagne : 9,1 M€
 
 <!-- p. 22 -->
-<!-- entete-page: Agences de l'eau -->
 
 - agence de l’eau Rhin-Meuse : 10,7 M€ - agence de l’eau Rhône-Méditerranée Corse : 96,8 M€ - agence de l’eau Seine-Normandie : 74,8 M€. Pour mémoire, la trajectoire envisagée lors de la construction des 10es programmes a été quelque peu modifiée depuis le début de leur mise en œuvre. Elle s’explique notamment par des produits de redevances supérieurs aux prévisions, des engagements moindres sur la période 2013-2015, qui s’accélèrent nettement depuis 2016, un ralentissement des paiements des aides sur certains bassins, et la contribution des agences de l’eau à l’effort de rétablissement des comptes publics au moyen de prélèvements sur ressources accumulées depuis 2014 (210 M€ en 2014, puis 175 M€ de 2015 à 2017 et 200 M€ en 2018). Pour mémoire, il est réparti entre agences au prorata de leurs prévisions de produits de redevances annuel de 2014 à 2018. Rappelons que jusqu’en 2015, les restes à payer sur les engagements pluriannuels (sous forme de subventions, après application d’un taux de chute variant suivant les agences) faisaient l’objet de provisions pour charges d’interventions, inscrites au bilan pour un montant de 2 221,1 M€. Aujourd’hui, ceux-ci constituent des engagements hors bilan. Aussi, les niveaux de fonds de roulement et de trésorerie doivent être appréciés au vu de ces restes à décaisser des six agences sur les engagements relatifs aux 10es programmes d’intervention. Ils s’élèvent à fin 2018 à hauteur de 4,16 Mds (3,95 Mds€ fin 2017). Ils tiennent compte à la fois des restes à payer sur les subventions octroyées, mais également des avances restant à décaisser et du versement du solde des primes à la performance épuratoire. Notons également, comme souligné supra, que l’appréciation des restes à décaisser fin 2018 sur le 10e programme d’intervention est surévaluée du fait du mode de comptabilisation des paiements réalisés sur les opérations engagées dans le cadre de conventions de mandat (existant le plus souvent entre les agences de l’eau et l’agence de services et de paiement - ASP), qui viennent en réduction de la trésorerie des agences de l’eau lors de leurs versements d’avances aux bénéficiaires, mais ne consomment des crédits de paiement qu’au moment de la reddition des comptes nécessitant des justificatifs, tardant parfois à être transmis. Ainsi, les paiements des agences effectués avant la reddition des comptes demeurent dans les restes à décaisser sur ces engagements. Cet impact est faible ramené au total du programme mais peut être significatif sur une agence et une année donnée. Aux restes à décaisser sur les 10ᵉs programmes d’intervention, s’ajoutent ceux relatifs aux programmes antérieurs, d’un montant de 97,3 M€ à fin 2018 (183 M€ fin 2017).
 
@@ -311,7 +292,6 @@ Ainsi, en matière de lutte contre la pollution, les paiements sont en baisse de
 Par ailleurs, les versements des aides en faveur de la gestion des milieux demeurent à un niveau élevé en 2018, soit à hauteur de 564,8 M€, contre 583,5 M€ en 2017. Cette baisse incombe principalement aux aides versées pour les opérations d’eau potable en diminution de 24 M€. Les paiements relatifs aux aides octroyées en matière de restauration des milieux aquatiques et de gestion quantitative poursuivent leur progression, respectivement de 5,6 M€ et 2,2 M€. Les principaux facteurs d’évolution des dépenses d’intervention sont variables suivant les bassins concernés, en fonction notamment des modalités de versement des aides des agences et de leur niveau d’engagements dans les différents domaines depuis le début de la mise en œuvre des 10èmes programmes. Précisons simplement que les aides versées sous forme d’avances ont diminué de 81,6 M€ en 2018. Les dépenses d’investissement propres aux agences de l’eau (hors avances remboursables au titre des interventions), d’un montant de 17,7 M€ (14,9 M€ en 2017) sont en légère progression depuis 2016, bien que nettement en dessous de la prévision de 27,7 M€. L’écart à la prévision est, cette année encore lié au glissement calendaire de certaines opérations d’investissement, notamment celles relatives aux bâtiments, et également des développements ou acquisitions informatiques reportés. Le système d’information financière lié à la mise en œuvre du décret Gestion budgétaire et comptable publique bénéficie d’une assistance à maîtrise d’ouvrage inter-agences et le choix du progiciel, acté fin 2015, a fait l’objet d’une commande groupée d’achat de licences mais pour trois des six agences, les développements nécessaires dès 2016 se sont déroulés en fin d’année 2018. Enfin, les dépenses relatives au remboursement du capital (d’un montant total de 21 M€), inclues dans la masse investissement, sont proches de celles de 2017 (20,5 M€), et conformes à la prévision.
 
 <!-- p. 23 -->
-<!-- entete-page: Agences de l'eau -->
 
 ###### Recettes
 
@@ -331,7 +311,6 @@ S’agissant des effectifs, les agences de l’eau participent à l’objectif g
 (*) Depuis le PLF 2015, la fixation du plafond d’emplois des opérateurs de l’État en ETPT est rendue obligatoire (Cf. Circulaire 1BPB-14-3358 du 15 janvier 2014 relative au lancement de la procédure budgétaire 2014), l’année 2014 ayant servi de point de référence pour établir une correspondance entre les ETP et les ETPT. Pour rappel, l’unité ETPT est le produit de la mesure de la quotité de temps de travail par leur période d’activité sur l’année. Le plafond d’emploi désormais exprimé en ETPT depuis 2015 tient compte d’agents mis à disposition de l’ONEMA-AFB par les agences de l’eau. Comme précisé en complément du tableau (*), il n’y a plus de plafond d'emploi en ETP à compter de 2015. Seul un schéma d'emploi est appliqué à l'atterrissage en ETP à partir de fin 2014.
 
 <!-- p. 24 -->
-<!-- entete-page: Agences de l'eau -->
 
 **** Le tableau ci-après présente l’équilibre financier des six agences de l’eau à fin 2018, à partir de la somme des comptes financiers de 2012 à 2018 approuvés par leurs conseils d’administration, traduisant la situation patrimoniale globale des six agences de l’eau en comptabilité générale, à savoir les comptes de résultat, les tableaux de financement et les niveaux de fonds de roulement et de trésorerie.
 
@@ -340,7 +319,6 @@ TABLEAU 7 – Équilibre financier en droits constatés des 6 agences de l’eau
 NB : le plafond des redevances est considéré en comptabilité budgétaire après déduction des majorations pour paiements tardifs soit, pour 2018 : 2 264,213 M€ auxquels sont soustraits 9,84M€ de majoration soit 2 254,372M€ sous le plafond de 2 280 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: Agences de l'eau -->
 
 # Données propres à chaque agence de l’eau 1. Agence de l’eau Adour-Garonne
 
@@ -375,7 +353,6 @@ Face à l’urgence climatique, le comité de bassin a voté son plan d’adapta
 Le siège de l’Agence de l’eau Adour-Garonne est à Toulouse. L’agence compte 4 autres implantations dans le bassin : Bordeaux, Brive, Rodez et Pau. Le comité de bassin a créé 7 commissions territoriales (Adour, Charente, Côtier-littoral, Dordogne, Garonne, Lot, Tarn-Aveyron).
 
 <!-- p. 26 -->
-<!-- entete-page: Agences de l'eau -->
 
 ### MISE EN ŒUVRE ET REVISION DU 10E PROGRAMME D’INTERVENTION
 
@@ -400,7 +377,6 @@ Enfin, l’année 2018 se caractérise par un niveau jamais atteint en matière 
 En conclusion, soulignons que la dernière année du 10e programme a été marquée par une très forte dynamique de projets se traduisant par un afflux de demandes et des sollicitations de financement presque deux fois supérieures aux dotations d’engagement disponibles. Pour faire face à une partie de cette demande, une révision de programme a été votée par le comité de bassin en juillet 2018 permettant ainsi d’augmenter les dotations de 45 M€ pour engager des dossiers ultra prioritaires pour la reconquête du bon état des masses d’eau. Parallèlement à cette révision et pour définir des mesures de sélectivité et de priorisation des dossiers, l’agence a mis en place des conférences budgétaires en 2018 que le Conseil d’Administration a adoptées pour gérer au mieux la fin du 10e programme.
 
 <!-- p. 27 -->
-<!-- entete-page: Agences de l'eau -->
 
 #### Situation financière de l’agence
 
@@ -425,7 +401,6 @@ Dans le même temps, le fonds de roulement n’a pas diminué autant que la pré
 Enfin, la trésorerie diminue fortement pour atteindre 56,5 M€ fin 2018, contre 140,5 M€ fin 2017, compte tenu principalement des avances faites à l’ASP comme expliqué supra.
 
 <!-- p. 28 -->
-<!-- entete-page: Agences de l'eau -->
 
 ### RÉSULTATS ATTEINTS PAR L’AGENCE DANS SES DIFFÉRENTS DOMAINES D’INTERVENTION
 
@@ -466,7 +441,6 @@ En 2018, le comité de bassin a adopté le Plan d’adaptation au changement cli
 L’Etat, les régions Occitanie et Nouvelle-Aquitaine et le comité de bassin Adour-Garonne ont créé en octobre 2018 une « Entente pour l’eau » afin de coordonner sur le bassin Adour-Garonne la lutte contre les effets du changement climatique. Une action qui témoigne d’un engagement commun à agir concrètement face à l’urgence de la situation.
 
 <!-- p. 29 -->
-<!-- entete-page: Agences de l'eau -->
 
 Cinq priorités ont été définies :
 
@@ -503,7 +477,6 @@ En 2018, 289 ha de zones humides ont été acquis avec l’aide de l’agence. L
 S’agissant de la lutte contre les pollutions ponctuelles, en 2018, l’agence est intervenue sur de nombreux dossiers.
 
 <!-- p. 30 -->
-<!-- entete-page: Agences de l'eau -->
 
 2018 a vu l’engagement de moyens pour 68 stations d’épuration représentant 227 000 équivalent habitants. En accompagnement à la politique d’intervention, l’agence a attribué 31,7 M€ au titre de l’aide à la performance épuratoire : près de 2 140 stations sont concernées pour 11,2 millions d’équivalent-habitant (EH).
 
@@ -550,7 +523,6 @@ L’agence a poursuivi en 2018, pour la 4e année, la mise en œuvre de son cont
 L’agence poursuit également une politique d’achat basée sur la contractualisation et la mutualisation inter-agences (projet commun GBCP pour certaines agences, mutualisation de la liquidation et du recouvrement de certaines redevances, etc.).
 
 <!-- p. 31 -->
-<!-- entete-page: Agences de l'eau -->
 
 Il convient de noter à cet égard une baisse significative du poste frais de déplacement, notamment du fait de l’utilisation plus importante de la visio-conférence dont les équipements ont été complétés en 2017 et de la rationalisation des déplacements après le rapprochement au siège de l’unité territoriale Garonne-amont. Ce rapprochement a aussi permis un abaissement du poste loyer. Toutes les actions entreprises depuis plusieurs années dans l’objectif de maintenir un fonctionnement exemplaire se sont poursuivies en 2018.
 
@@ -595,32 +567,26 @@ Toutefois, il convient de souligner que les prévisions d’encaissement n’ont
 Les tableaux ci-après présentent la synthèse des engagements et des paiements relatifs au 10e programme, l’état des restes à payer sur le programme en cours et les programmes antérieurs et la situation financière à fin 2018.
 
 <!-- p. 32 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Autorisations de programme de l’agence Adour-Garonne au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 33 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Paiements de l’agence de l’eau Adour-Garonne au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 34 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Situation annuelle des engagements et des paiements du 10ème programme 2013-2018 de l’agence de l’eau Adour-Garonne au 31 décembre 2018
 
 <!-- p. 35 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### État des paiements des programmes antérieurs au 10ème programme de l’agence Adour-Garonne au 31 décembre 2018 (hors dépenses courantes)
 
 <!-- p. 36 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Équilibre financier en droits constatés de l’agence Adour-Garonne en 2018
 
 <!-- p. 37 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 2. Agence de l’eau Artois-Picardie
 
@@ -651,7 +617,6 @@ Le siège de l’agence de l’eau est à Douai. L’agence comporte deux autres
 Le 10e programme d’intervention (2013-2018) de l’agence de l’eau Artois-Picardie a été élaboré selon une montée en puissance progressive. Le montant des engagements de l’année 2018 s’élève ainsi à 228,70 M€ (contre 221,63 M€ en 2017), soit un total de 210,63 M€ (contre 205,1 M€ en 2017), hors reversement au budget général de l’État et hors part de la redevance pour pollutions diffuses destinée au plan Ecophyto. L’exercice 2018 constitue donc l’exercice le plus important du programme et confirme une progression constante depuis 2015. A deux reprises au cours du programme (en 2015 et 2018), le montant des dotations a été révisé à la hausse afin d’atteindre le plafond de dépenses des domaines encadrés, fixé par l’arrêté du 26 février 2013 à hauteur de 887 M€. Au final, ce sont près de 880 M€ d’engagements qui ont été effectués, soit une exécution de 99,2 % des dotations sous plafond.
 
 <!-- p. 38 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le niveau des engagements et leur évolution sont proches de 100 % pour l’ensemble des domaines concernés.
 
@@ -694,7 +659,6 @@ Un budget rectificatif a été réalisé au cours de l’année et a eu pour eff
 Les aides décaissées sous la forme de subventions et d’avances atteignent 116 M€ en 2018 ; bien que relativement stables de 2016 à 2018, elles sont en baisse tout au long de la deuxième moitié du programme. Cette évolution est particulièrement marquée en matière de paiements relatifs aux installations de traitement et réseaux d’assainissement des eaux usées domestiques et assimilées qui s’élèvent 49,1 M€ contre 56,8 M€ en 2017. Cette baisse est expliquée notamment par des décaissements en 2017, à hauteur de 3,64 M€, pour une intervention exceptionnelle relative à la reconstruction d’une station d’épuration, et également par le ralentissement du rythme des paiements depuis 2016 du fait d’un décalage ou d’un allongement des délais de réalisation de certaines opérations.
 
 <!-- p. 39 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les versements d’aides en matière de lutte contre la pollution des activités économiques hors agricoles s’élèvent à 9,7 M€ en 2018, contre 10,3 M€ en 2017.
 
@@ -729,7 +693,6 @@ Le Schéma directeur d’aménagement et de gestion des eaux révisé 2016-2021 
 Depuis 2015, la totalité de la surface du bassin Artois-Picardie est couverte par une démarche de SAGE. Les 15 SAGE du territoire sont soit en phase d’élaboration (6), soit en phase de mise en œuvre (9). Ce dernier résultat s’explique principalement par le contexte de la réforme des compétences des collectivités (notamment concernant la gestion de l’eau et des milieux aquatiques et la prévention des inondations - GEMAPI) et la formation des exécutifs départementaux et régionaux suite aux élections tenues en 2015.
 
 <!-- p. 40 -->
-<!-- entete-page: Agences de l'eau -->
 
 L’agence a mis en ligne sur le portail de bassin les données du programme de surveillance qu’elle produit le 4 juillet 2018 soit environ trois mois plus tôt que l’échéance prévue. De plus la totalité des demandes simples d’information concernant des données environnementales ont été traitées dans un délai d’un mois (résultat de 100 % pour une cible de 90 %).
 
@@ -762,7 +725,6 @@ Concernant la mise aux normes vis-à-vis de la directive eaux résiduelles urbai
 En matière de solidarité avec les communes rurales, 6,81 M€ d’aides (6,83 M€ en 2017) ont été engagées en faveur des communes rurales pour un objectif de 11 M€. La non-atteinte de l’objectif s’explique par les nouvelles modalités d’aides adoptées en juin 2016 concernant l’assainissement non collectif, qui ne prévoient plus de dispositions spécifiques à destination des communes rurales mais qui généralise la bonification du taux d’aide à l’ensemble des projets.
 
 <!-- p. 41 -->
-<!-- entete-page: Agences de l'eau -->
 
 Pour la troisième année consécutive, l’objectif concernant la réhabilitation d’installations d’assainissement non collectif via des aides de l’agence de l’eau dans l’année n’est pas atteint : 848 dispositifs réhabilités sur un objectif de 1 090 (soit 78 %). Toutefois, la forte dynamique de début de programme permet à ce jour à l’agence d’atteindre un taux de réalisation de 90 % en cumul pluriannuel.
 
@@ -795,7 +757,6 @@ Cette évolution résulte de la diminution des effectifs dont l’impact à la b
 Enfin, conformément aux objectifs de maîtrise des dépenses publiques, l’agence poursuit ses efforts de réduction des dépenses de fonctionnement. Le compte financier 2018 fait ainsi apparaître une baisse des dépenses de fonctionnement de 9,09 % par rapport à 2017 (2,80 M€ en 2018 contre 3,08 M€ en 2017).
 
 <!-- p. 42 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les principales variations par rapport à 2017 sont liées essentiellement à la baisse des déplacements, des consommations de fournitures, ainsi qu’à des dépenses plus faibles de formation du personnel. Cette baisse constatée des dépenses de formation trouve son origine dans l’organisation d’une part plus importante de formations collectives (en particulier liées aux préparations aux concours de titularisation) moins couteuses que les formations individuelles et non dans une réduction du nombre de formations.
 
@@ -830,32 +791,26 @@ Enfin, les majorations pour paiements tardifs des redevances ont atteint 0,06 M�
 Les tableaux ci-après présentent la synthèse des engagements et des paiements relatifs au 10e programme, l’état des restes à payer sur le programme en cours et les programmes antérieurs et la situation financière à fin 2018.
 
 <!-- p. 43 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Autorisations de programme de l’agence Artois-Picardie au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 44 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Paiements de l’agence de l’eau Artois-Picardie au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 45 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Situation annuelle des engagements et des paiements du 10e programme 2013-2018 de l’agence de l’eau Artois-Picardie au 31 décembre 2018
 
 <!-- p. 46 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### État des paiements des programmes antérieurs au 10e programme de l’agence Artois-Picardie au 31 décembre 2018 (hors dépenses courantes)
 
 <!-- p. 47 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Équilibre financier en droits constatés de l’agence Artois-Picardie en 2018
 
 <!-- p. 48 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 3. Agence de l’eau Loire-Bretagne
 
@@ -890,7 +845,6 @@ Globalement les taux de réalisation finaux du 10e programme se répartissent de
 Les aides attribuées relatives à la mise en conformité des stations d’épuration s’élèvent à 113,5 M€, contre 81,9 M€ en 2017, tandis que celles en faveur des réseaux d’assainissement des collectivités s’établissent à 75,3 M€, contre 103,4 M€ en 2017, soit au final 100 % des dotations du 10e programme révisé. Notons que ce fort dynamisme des engagements fait suite à la révision du 10e programme en matière d’assainissement domestique, en particulier sur les systèmes d’assainissement identifiés prioritaires vis-à-vis du respect des objectifs environnementaux du SDAGE, lesquels bénéficient de taux incitatifs ayant motivé les maîtres d’ouvrage à engager des actions afin d’améliorer les performances de leurs systèmes épuratoires. Cette situation a conduit à augmenter le nombre de projets accompagnés par l’agence. Les collectivités ont également poursuivi leurs efforts pour avoir une meilleure connaissance des rejets des systèmes d’assainissement grâce à l’auto-surveillance : 64 % des collectivités sont dorénavant correctement équipées sur les points de rejet des réseaux d’assainissement.
 
 <!-- p. 49 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les aides relatives à la lutte contre la pollution industrielle apparaissent en retrait en 2018, avec des engagements à hauteur de 15,4 M€, contre 27,9 M€ en 2017. La baisse du nombre de projets accompagnés en 2018 découle directement de la consommation intégrale des crédits disponibles sur les six ans du 10e programme. En effet, sur les années antérieures et malgré des demandes qui excédaient la dotation disponible, tous les projets ont pu être accompagnés, par redéploiement des sous-consommations des autres lignes du programme. Le rattrapage opéré en 2018 sur les autres lignes avec un niveau de réalisation final à 100 % n’a donc pas permis de ré-abonder la ligne programme relative à la lutte contre la pollution industrielle. L’accompagnement financier s’est donc arrêté dès lors que les dotations disponibles étaient consommées.
 
@@ -913,7 +867,6 @@ Les versements d’aides en faveur de la lutte contre les pollutions industriell
 Les aides versées au titre de la lutte contre les pollutions agricoles sont relativement stables à hauteur de 11,3 M€ en 2018 (10,7 M€ en 2017), confirmant la tendance constatée après la forte diminution observée en 2016 (8,7 M€). Cependant les montants des années 2014 (23,5 M€) et 2015 (21 M€) ne sont pas égalés. Rappelons que le niveau particulièrement faible des versements des aides agricoles provenait des difficultés rencontrées pour engager les campagnes 2015 et 2016 des MAEC et que l’intégralité des sommes versées en 2017 et 2018 n’apparaît pas en comptabilité générale. En effet, le paiement des aides SIGC (MAEC et BIO) est réalisé sous forme d’avances de trésorerie en 2018 (8,7 M€). Les avances accordées en 2017 (26,8 M€) qui devaient être comptabilisées en dépenses en 2018 n’ont pu l’être en l’absence de la production de justificatifs par l’Agence de services et de paiement (ASP). Par conséquent ces montants sont sans impact sur le fonds de roulement et ne diminuent pas le montant des restes à payer.
 
 <!-- p. 50 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les paiements relatifs aux aides attribuées en matière de gestion des milieux se contractent de 12,6 M€ majoritairement en raison d’une baisse de 10 M€ des versements concernant l’eau potable en 2018 succédant à une baisse de 20 M€ en 2017. Ce domaine d’intervention affiche sur les deux dernières années du programme des montants nettement inférieurs au montant moyen annuel de 47,5 M€.
 
@@ -948,7 +901,6 @@ Le Schéma directeur d’aménagement et de gestion des eaux révisé 2016-2021 
 Avec plus de 84 % du territoire déjà couvert par un SAGE, le bassin est parmi les plus avancés, en raison d’une politique de planification démarrée très tôt et d’un investissement particulier en ce domaine. Le bassin est couvert par 55 démarches de SAGE, 4 ayant été approuvés par arrêté préfectoral en 2018. 47 SAGE au total sont approuvés, soit légèrement au-dessous de l’objectif 2018 (51).
 
 <!-- p. 51 -->
-<!-- entete-page: Agences de l'eau -->
 
 13 contrats territoriaux ont été validés en 2018, en deçà de la cible fixée à 40. Cependant, sur la période 2013-2018, sur 240 contrats envisagés, 237 contrats ont fait l’objet d’une validation.
 
@@ -979,7 +931,6 @@ En matière de restauration de la continuité écologique, 236 ouvrages ont fait
 En 2018, ce sont 7 550 ha de zones humides qui ont bénéficié de l’engagement d’une aide de l’agence pour un objectif de 5 000 ha, dont 7 034 ha pour de l’entretien ou de la restauration (objectif de 4 500 ha), et 516 ha pour de l’acquisition (objectif de 500 ha). Les objectifs sont donc largement atteints notamment grâce à un nouvel outil mis en place (la convention de gestion durable pour les zones humides acquises avec l’aide de l’agence) mais également grâce aux modalités d’aides incitatives, à une stratégie foncière, et à une animation locale et foncière, via des partenariats avec les conservatoires d’espaces naturels et du littoral. Ainsi plus de 32 000 ha ont bénéficié d’une aide de l’agence sur la durée du 10e programme.
 
 <!-- p. 52 -->
-<!-- entete-page: Agences de l'eau -->
 
 Concernant la mise aux normes des stations d’épuration vis-à-vis de la directive ERU, les objectifs sont atteints fin 2018, car toutes les stations sont conformes.
 
@@ -1012,7 +963,6 @@ Concernant les dispositifs de contrôle interne budgétaire et comptable, le pla
 Les services de l’ordonnateur et de l’agence comptable ont conjointement procédé à l’évaluation de ce dispositif, à l’aide de l’échelle de maturité fournie sur le site de la performance publique. Sur une échelle de 1 (faible niveau de maturité) à 5 (maturité attendue atteinte), l’agence se situe globalement à 3,9.
 
 <!-- p. 53 -->
-<!-- entete-page: Agences de l'eau -->
 
 L’exécution du plafond d’emplois par l’agence permet d’atteindre un effectif de 302,0 ETPT exécuté, soit presque le montant du plafond d’emploi fixé pour l’année 2018 (303,9). Ce plafond comprend un poste à temps plein mis à disposition depuis 2014 auprès de l’ONEMA intégrée dans l’AFB en 2017.
 
@@ -1049,32 +999,26 @@ Les recettes de redevances pour les autres usages de la ressource en eau sont en
 Les tableaux ci-après présentent la synthèse des engagements et des paiements relatifs à son 10e programme, l’état des restes à payer sur le programme en cours et les programmes antérieurs et sa situation financière à fin 2018.
 
 <!-- p. 54 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Autorisations de programme de l’agence Loire-Bretagne au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 55 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Paiements de l’agence de l’eau Loire-Bretagne au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 56 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Situation annuelle des engagements et des paiements du 10e programme 2013-2018 de l’agence de l’eau Loire-Bretagne au 31 décembre 2018
 
 <!-- p. 57 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### État des paiements des programmes antérieurs au 10e programme de l’agence Loire-Bretagne au 31 décembre 2018 (hors dépenses courantes)
 
 <!-- p. 58 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Équilibre financier en droits constatés de l’agence Loire-Bretagne en 2018
 
 <!-- p. 59 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 4. Agence de l’eau Rhin-Meuse
 
@@ -1107,7 +1051,6 @@ Le siège de l’agence de l’eau Rhin Meuse est près de Metz.
 L’agence de l’eau a réalisé des engagements à hauteur de 173,97 M€ (hors reversement au budget général de l’État de 14,6 M€ et hors reversement de la part de la redevance pour pollutions diffuses à l’AFB) au cours de l’année 2018 (contre 187,38 M€ en 2017), soit un total de 1 115,95 M€ sur toute la durée du 10e programme. Le taux de réalisation s’élève ainsi à 98,3 % sur la totalité des dotations prévues sur la période 2013-2018. Le niveau d’engagement demeure soutenu, avec des variations de niveau et d’évolution suivant les domaines concernés.
 
 <!-- p. 60 -->
-<!-- entete-page: Agences de l'eau -->
 
 Ainsi, les taux d’exécution du 10e programme à fin 2018, se répartissent de la manière suivante en fonction des domaines d’intervention :
 
@@ -1138,7 +1081,6 @@ Rappelons que des plans d’actions et une nouvelle organisation ont été mis e
 Globalement, le niveau des dépenses de 2018 est inférieur à celui de 2017 (159,06 M€ en 2018 contre 168,8 M€ en 2017 hors prélèvement sur ressources accumulées). Les aides payées (dont les primes de performance épuratoire), qui constituent la majorité des dépenses, sont en diminution de près de 20 M€ en 2018, dont 5 M€ liés à la baisse des avances octroyées. Toutefois, les versements varient en fonction des domaines d’intervention concernés. Ainsi, les paiements en faveur de la lutte contre la pollution sont en baisse de 7,2 M€. Cette évolution est la traduction d’une augmentation (+ 4 M€) des versements d’aides pour l’assainissement domestique ou assimilé mais de diminutions des paiements relatifs aux autres aides, notamment – 7 M€ de celles destinées aux réseaux d’assainissement des eaux usées domestiques et assimilées (dont la gestion des eaux pluviales) et – 1,2 M€ de celles pour la lutte contre les pollutions agricoles. En effet, la baisse des versements des aides agricoles est liée aux retards pris dans le domaine agricole pour la finalisation du dispositif administratif et informatique relatif à leur paiement par l’Agence de Service et de Paiement.
 
 <!-- p. 61 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les paiements liés aux opérations de gestion des milieux, quant à eux, diminuent de 11,4 M€, du fait des aides versées en matière de restauration des milieux aquatiques (- 6,1 M€) et d’eau potable (- 3,9 M€). Cette baisse des paiements relatifs à ces opérations est conforme avec la réduction des engagements sur ces thématiques en 2018 compte tenu de la préservation des équilibres financiers.
 
@@ -1165,7 +1107,6 @@ Il est à noter que l’Agence Rhin-Meuse pilote le développement national de l
 L’objectif de 9 schémas d’aménagement et de gestion des eaux (SAGE) approuvés en 2018 n’a pas été atteint. Les SAGE Doller et Lauch ont pris du retard dans leur procédure compte tenu de la publication tardive du décret relatif aux schémas directeurs d’aménagement et de gestion des eaux et des questions soulevées au sujet de sa mise en œuvre.
 
 <!-- p. 62 -->
-<!-- entete-page: Agences de l'eau -->
 
 La compatibilité des 2 projets de SAGE avec le SDAGE a été soumise depuis pour examen au comité de bassin du 27 juin 2019. Les trois autres SAGE en cours sont Moder, Rupt de Mad Esch Trey et Grès du Trias Inférieur.
 
@@ -1196,7 +1137,6 @@ Au titre de la prévention de la dégradation de la qualité de l’eau issue de
 Concernant la solidarité urbain-rural (SUR), 18,21 M€ d’aides ont été engagées en faveur des communes rurales, au-delà de l’objectif de 15,97 M€ qui avait été assigné. Il est à noter qu’au total 51,2 M€ ont été attribués en 2018 par l’agence en matière d’assainissement et d’eau potable à des communes rurales, dans le cadre du dispositif SUR ou en dehors de ce dernier.
 
 <!-- p. 63 -->
-<!-- entete-page: Agences de l'eau -->
 
 Après un recul en 2017 du fait de la suspension momentanée du dispositif d’aide sous maitrise d’ouvrage privée pour une mise à niveau juridique des documents contractuels, l’année 2018 a été marquée par une forte reprise des interventions en matière de réhabilitation d’installations d’assainissement non collectif. 2 318 réhabilitations d’installations ont été aidées par l’agence pour un objectif de 2 000. A l’issue du 10e programme, la politique menée a permis de soutenir la réhabilitation de quelques 6 600 installations pour un montant total d’aides mobilisées de 50 M€.
 
@@ -1229,7 +1169,6 @@ Le taux de télédéclaration a encore progressé en 2018, pour atteindre 73 % (
 Les recettes émises en 2018 par l’agence de l’eau Rhin-Meuse s’élèvent à 160,64 M€ contre 157,95 M€ en 2017. 44,7 % des sommes émises proviennent de la redevance pour pollution domestique, 27,6 % de la redevance pour modernisation des réseaux de collecte domestique et 18 % des redevances de prélèvement.
 
 <!-- p. 64 -->
-<!-- entete-page: Agences de l'eau -->
 
 ###### Recettes des redevances de pollution et collecte
 
@@ -1254,27 +1193,22 @@ Les tableaux ci-après présentent la synthèse des engagements et des paiements
 ##### Autorisations de programme de l’agence Rhin-Meuse au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 66 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Paiements de l’agence de l’eau Rhin-Meuse au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 67 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Situation annuelle des engagements et des paiements du 10e programme 2013-2018 de l’agence de l’eau Rhin-Meuse au 31 décembre 2018
 
 <!-- p. 68 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### État des paiements des programmes antérieurs au 10e programme de l’agence Rhin-Meuse au 31 décembre 2018 (hors dépenses courantes)
 
 <!-- p. 69 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Équilibre financier en droits constatés de l’agence Rhin-Meuse en 2018
 
 <!-- p. 70 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 5. Agence de l’eau Rhône-Méditerranée Corse
 
@@ -1309,7 +1243,6 @@ Le siège de l’agence de l’eau est à Lyon, et l’agence dispose de délég
 Le niveau des engagements annuels de l’agence, en cette dernière année de mise en œuvre du 10e programme d’intervention, demeure satisfaisant. En progression constante depuis 2013, il a atteint un pic en 2017 à hauteur de 630,9 M€, pour amorcer une légère baisse en 2018 avec 602,3 M€ (hors reversement au budget général de l’Etat et hors part de la redevance pollutions diffuse destinée à Ecophyto).
 
 <!-- p. 71 -->
-<!-- entete-page: Agences de l'eau -->
 
 A l’issue de l’exécution du 10e programme, le taux de réalisation reste malgré tout supérieur à 95 % (hors contributions et prélèvement de l’Etat) sachant que la trajectoire du 10e programme prévoyait une croissance régulière des dotations de certains domaines durant la période 2015-2018.
 
@@ -1334,7 +1267,6 @@ En matière de lutte contre la pollution agricole, le niveau des engagements est
 Par ailleurs, le dynamisme des opérations de gestion et de restauration des milieux s’est poursuivi tout au long du 10e programme. En matière de gestion quantitative, les engagements 2018 atteignent 54 M€, plus élevés qu’en 2017, et permettent ainsi d’atteindre un taux d’exécution de près de 100 % des prévisions révisées à la hausse en 2016. En effet, les aides aux économies d’eau, principalement sur l’amélioration des rendements pour les réseaux d’AEP (opérations représentant 75 % des engagements) mais également dans le secteur agricole, ont favorisé ces résultats. La progression des aides pour la protection règlementaire des captages a occasionné une forte augmentation du niveau des engagements relatifs à la protection de la ressource à hauteur de 17,3 M€ en 2018 par rapport à 201. Enfin, le montant des engagements en faveur de la restauration et gestion des milieux aquatiques et de la biodiversité reste à un niveau important, soit à 68,9 M€ en 2018, dont 9,7 M€ d’aides en faveur des zones humides en diminution et 27,2 M€ destinés à la continuité écologique en nette augmentation. Notons enfin une consommation soutenue dans le domaine de l’alimentation en eau potable, malgré une diminution des aides attribuées de plus de 10 M€ de 2017 à 2018 (37,4 M€) en raison principalement de la réduction des enveloppes dotations disponibles et de leur utilisation en priorité pour le respect des engagements contractuels de l’agence au détriment de l’enveloppe consacrée à la solidarité urbain-rural, qui avait, les années précédentes, très largement excédé les prévisions. Les projets relevant de la solidarité urbain-rural pour l’AEP représentent 22,9 M€ d’engagements en 2018.
 
 <!-- p. 72 -->
-<!-- entete-page: Agences de l'eau -->
 
 #### Situation financière de l’agence
 
@@ -1359,7 +1291,6 @@ Ces niveaux de fonds de roulement et de trésorerie doivent s’apprécier au re
 L’augmentation des restes à décaisser s’inscrit dans la volonté d’un fort engagement d’aides sur la seconde partie du 10e programme et traduit également le décalage des consommations de crédits de paiement d’intervention. Elle a été aggravée par la prise en compte des avances sur conventions de mandat non budgétaires qui ne consomment pas de crédits de paiement alors même qu’il y a effectivement eu un décaissement (et donc un impact sur la trésorerie de l’établissement). La diminution de ces restes à décaisser est prévue dès l’année 2019, conséquence de la réduction des engagements de l’année 2018.
 
 <!-- p. 73 -->
-<!-- entete-page: Agences de l'eau -->
 
 ### RÉSULTATS ATTEINTS PAR L’AGENCE DANS SES DIFFÉRENTS DOMAINES D’INTERVENTION
 
@@ -1388,7 +1319,6 @@ Sur le rétablissement de la continuité, depuis le début du 10ème programme, 
 Sur la restauration des rivières, les résultats positifs sont à amplifier. Preuve en est, 500 km de rivières ont été restaurés depuis 2013, ce qui est quatre fois plus important que l’objectif fixé au programme. En 2018, 115 km de cours d’eau ont été aidés pour retrouver un fonctionnement naturel. Plusieurs projets de grande ampleur ont été aidés : l’abaissement du seuil n°8 du Var visant un double objectif de restauration de la continuité écologique et de retour à un style fluvial en tresses, la restauration du marais de Vaux et des cours d'eau associés, le programme global de restauration de la Lanterne incluant l'arasement d'un seuil, etc.
 
 <!-- p. 74 -->
-<!-- entete-page: Agences de l'eau -->
 
 Après l’initiative 2017, l’agence a lancé une seconde "initiative pour la biodiversité" en 2018 sous forme d'un appel à projets doté de 4 M€. Elle ciblait en priorité les projets des collectivités, associations de protection de la nature, conservatoires et gestionnaires d’espaces naturels qui agissent pour la reconquête de la biodiversité des milieux aquatiques. Les deux appels à projets (2017 et 2018) ont remporté un vif succès avec 104 projets financés.
 
@@ -1413,7 +1343,6 @@ La masse salariale s’élève à 26,01 M€ en 2018, montant en légère baisse
 Le budget de fonctionnement sous contrainte (dépenses encadrées) de l’agence a été exécuté à hauteur de 87 % (contre 85 % en 2017). Depuis plusieurs années, l’agence met en œuvre les objectifs nationaux de réduction des dépenses de fonctionnement. L’agence avait prévu en 2018 un budget en baisse de 2 % par rapport à 2017, soit 6,3 M€. Le montant consommé de 5,8 M€ est supérieur de 4 % au montant exécuté en 2017. Cette hausse intègre les 0,3 M€ de CP qui n’avaient pas pu être consommés en 2017 à la suite des décalages de réalisations : ces paiements ont été effectués en 2018. Cette hausse se justifie également par des dépenses mutualisées réalisées pour le compte d’autres agences de l’eau qui ont été plus élevées en 2018 qu’en 2017, pour atteindre le montant de 0,14 M€ en dépenses de fonctionnement.
 
 <!-- p. 75 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les dépenses énergétiques (électricité et gaz) sont supérieures de 22 K€ par rapport à 2017. Cette augmentation est liée aux conditions météorologiques et à une hausse du prix de l’énergie. Les dépenses liées au carburant sont également en hausse de 20 K€ par rapport à 2017, en raison de la hausse des prix.
 
@@ -1452,32 +1381,26 @@ Entre 2017 et 2018, le montant des recettes de la redevance pour pollutions diff
 Les tableaux ci-après présentent la synthèse des engagements et des paiements relatifs au 10e programme, l’état des restes à payer sur le programme en cours et les programmes antérieurs et la situation financière à fin 2018.
 
 <!-- p. 76 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Autorisations de programme de l’agence Rhône-Méditerranée Corse au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 77 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Paiements de l’agence de l’eau Rhône-Méditerranée Corse au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 78 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Situation annuelle des engagements et des paiements du 10e programme 2013-2018 de l’agence de l’eau Rhône-Méditerranée Corse au 31 décembre 2018
 
 <!-- p. 79 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### État des paiements des programmes antérieurs au 10e programme de l’agence Rhône-Méditerranée Corse au 31 décembre 2018 (hors dépenses courantes)
 
 <!-- p. 80 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Équilibre financier en droits constatés de l’agence Rhône-Méditerranée Corse en 2018
 
 <!-- p. 81 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 6. Agence de l’eau Seine-Normandie
 
@@ -1508,7 +1431,6 @@ La mise en œuvre de la stratégie d’adaptation au changement climatique, adop
 Le siège de l’agence de l’eau est à Nanterre, et l’agence dispose d’implantations également à Sens, Châlons-en-Champagne, Compiègne, Rouen, Hérouville-Saint-Clair (Caen). La mission littorale auparavant située à Honfleur a été transférée depuis 2017 à Hérouville-Saint-Clair.
 
 <!-- p. 82 -->
-<!-- entete-page: Agences de l'eau -->
 
 ### MISE EN ŒUVRE ET REVISION DU 10E PROGRAMME D’INTERVENTION
 
@@ -1543,7 +1465,6 @@ Il convient de noter que les engagements des lignes relatives à l’assainissem
 L’agence a adopté son budget initial 2018 à hauteur de 946 M€ en dépenses (dont 14,4 M€ de dotations aux amortissements et autres provisions). Celui-ci a fait l’objet d’un budget rectificatif en cours d’année, afin d’ajuster principalement les crédits d’intervention sous forme de primes (- 8 M€), l’enveloppe des avances versées (- 25 M€) ainsi que la contribution à l’AFB/ONCFS (- 8 M€). Les prévisions de produits de redevances ont également été augmentées de 10 M€. Ce budget a été réalisé à hauteur de 873,9 M€ (dont 3,8 M€ de dotations aux amortissements et aux provisions), soit à hauteur de 92,4 % du budget initial et 96 % du budget rectificatif.
 
 <!-- p. 83 -->
-<!-- entete-page: Agences de l'eau -->
 
 Globalement, les dépenses relatives aux interventions (dont les subventions, les avances versées et les primes pour la performance épuratoire) s’élèvent en 2018 à 694,8 M€ contre 727,1 M€ en 2017. L’agence a ainsi pu faire face à toutes les demandes de paiement d’aides de la part des maîtres d’ouvrage, dont l’instruction était terminée avant la fin d’année. Les aides versées sous forme de subventions s’élèvent à 448,8 M€ (contre 431,1 M€ en 2017 et 494,3 M€ en 2016), celles sous forme d’avances atteignent 134,4 M€ (contre 176,2 M€ en 2017 et 156,5 M€ en 2016), soit un montant d’aides (subventions et avances) en diminution depuis deux ans, conformément aux prévisions du programme. S’agissant des primes, leur instruction a été particulièrement soutenue sur la toute fin de l’exercice, permettant ainsi de des paiements engagés à hauteur de 115,3 M€ (contre 105,9 M€ en 2017). Enfin, les dépenses de soutien aux interventions et aux redevances, liées pour l’essentiel à l’acquisition et à la valorisation de données sur le milieu et à la rémunération des distributeurs d’eau, réalisées à hauteur de 76 %, demeurent stables par rapport à celles des exercices antérieurs.
 
@@ -1568,7 +1489,6 @@ En matière de planification, l’année 2018 a été marquée par l’élaborat
 En 2018, le comité de bassin Seine-Normandie a émis trois avis pour trois SAGE supplémentaires, le SAGE de l'Yères en Normandie, le SAGE du Croult Enghien Vielle-Mer en Ile-de-France et le SAGE Oise Aronde dans les Hauts-de-France (révision). Au total, le comité de bassin a rendu un avis sur 25 projets de SAGE, dépassant ainsi la cible de 24 SAGE fixée à l’échéance de 2018. On dénombre, fin 2018, 32 démarches SAGE, couvrant 39 % de la surface du bassin : 20 SAGE approuvés (c’est-à-dire ayant fait l’objet d’un arrêté préfectoral), 2 SAGE en révision, 7 SAGE en élaboration et 3 SAGE en instruction.
 
 <!-- p. 84 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les contrats globaux pluriannuels sont, quant à eux, conclus avec l’ensemble des acteurs sur un bassin versant. Les collectivités sont les partenaires principaux y compris pour porter l’animation, les suivis des travaux et de leurs impacts. Le bassin Seine-Normandie a compté jusqu’à près de 232 contrats globaux en œuvre au cours du 10e programme, mobilisant de nombreux partenaires autour des enjeux de la gestion de l’eau.
 
@@ -1597,7 +1517,6 @@ Le nombre d’ouvrages faisant obstacle à la continuité ayant fait l’objet d
 En 2018, 1 745 ha de zones humides ont bénéficié d’un financement de l’agence (entretien, restauration ou acquisition), ce qui est inférieur à l'objectif (2 300 ha) mais reste dans la marge de fluctuation inter-annuelle. En revanche, les surfaces de zones humides acquises en 2018 (158 ha) avec les aides de l’agence sont en nette diminution par rapport aux années précédentes (266 ha en 2015, 666 ha en 2016, 233 ha en 2017) et inférieures à la cible (500 ha). L’une des explications est l’absence de projet financé au cours de l’exercice 2018 au conservatoire national du littoral et des rivages lacustres, qui présente traditionnellement des dossiers d’acquisition importants. On peut noter cependant des projets impliquant des surfaces importantes dans le territoire de la Seine francilienne, en particulier 47 ha sur l’Essonne.
 
 <!-- p. 85 -->
-<!-- entete-page: Agences de l'eau -->
 
 - Prévenir la dégradation de la qualité de l’eau par les pollutions ponctuelles et réduire ces pollutions
 
@@ -1624,7 +1543,6 @@ L’indicateur de contexte relatif aux ventes de produits phytosanitaires sur le
 La lutte contre les pollutions chimiques et la réduction des apports en nutriments dans les eaux côtières s’appuient sur une politique et des actions menées à l’échelle du bassin. En complément de cette politique globale, l’agence mène des politiques plus ciblées à une échelle pertinente, notamment en matière de réduction de la pollution microbiologique du littoral et plus particulièrement au travers de la réalisation, avec les collectivités, d’études de profils de vulnérabilité. Fin 2018, 100 % de ces profils pour les baignades étaient finalisés. Pour les trois contrats littoraux actifs sur le bassin, 22,8 M€ d’aides ont été engagés en 2018, soit davantage que la cible visée (20 M€).
 
 <!-- p. 86 -->
-<!-- entete-page: Agences de l'eau -->
 
 - Promouvoir une gestion quantitative durable de la ressource en eau
 
@@ -1655,7 +1573,6 @@ L’agence a poursuivi en 2018 ses efforts d’intégration de clauses environne
 L’agence de l’eau a poursuivi sa politique de « responsabilité sociétale des entreprises », ou RSE, en adoptant en 2018 sa démarche RSE 2018-2021, qui compte 14 grands objectifs et une trentaine d’actions jugées prioritaires pour inscrire la RSE dans la stratégie de l’agence, assurer la qualité de vie au travail des agents, développer les pratiques responsables de l’agence et encourager les pratiques éco-responsables des agents.
 
 <!-- p. 87 -->
-<!-- entete-page: Agences de l'eau -->
 
 ### REDEVANCES
 
@@ -1692,26 +1609,21 @@ Cette situation résulte de la résorption, en 2018, du retard de l’instructio
 Les tableaux ci-après présentent la synthèse des engagements et des paiements relatifs au 10e programme, l’état des restes à payer sur le programme en cours et les programmes antérieurs et la situation financière à fin 2018.
 
 <!-- p. 88 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Autorisations de programme de l’agence Seine-Normandie au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 89 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Paiements de l’agence de l’eau Seine-Normandie au 31 décembre 2018 : Exécutions 2013-2018
 
 <!-- p. 90 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Situation annuelle des engagements et des paiements du 10e programme 2013-2018 de l’agence de l’eau Seine-Normandie au 31 décembre 2018
 
 <!-- p. 91 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### État des paiements des programmes antérieurs au 10e programme de l’agence Seine-Normandie au 31 décembre 2018 (hors dépenses courantes)
 
 <!-- p. 92 -->
-<!-- entete-page: Agences de l'eau -->
 
 ##### Équilibre financier en droits constatés de l’agence Seine-Normandie en 2018

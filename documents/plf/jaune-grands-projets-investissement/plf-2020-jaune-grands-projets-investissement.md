@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
@@ -65,12 +64,10 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2020 -->
 
 # INTRODUCTION GÉNÉRALE
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2020 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 5 -->
 
 La France se caractérise par un niveau élevé d’investissement public par rapport à ses principaux partenaires européens, à la fois en valeur absolue (près de 80 Md€ en 2018, montant le plus élevé dans l’Union européenne) mais aussi en part de la richesse nationale (3,4% du PIB en 2018, contre 2,9% en moyenne pour les autres États membres).
 
@@ -89,7 +86,6 @@ Cette dernière vise à donner une valeur monétaire aux principaux bénéfices 
 [^3]: 3 France Stratégie, septembre 2014, Y a-t-il un retard d’investissement en France et en Europe depuis 2007 ? Fabien Dell, Pierre Douillard, Lionel Janin et Nicolas Lorac.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2020 -->
 
 #### L’inventaire annuel des projets d’investissement de l’État constitue un nouvel outil d’information ambitieux.
 
@@ -122,7 +118,6 @@ Inventaire 2019 du SGPI
 [^4]: 4 Lancement des premières études, horizon d’approbation du projet, éléments de mise en place du financement, réalisation du projet, début des travaux et date de mise en service.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2020 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 7 -->
 
 Les secteurs et les ministères contribuant à la démarche de l’inventaire sont de plus en plus nombreux, là où le transport puis les hôpitaux faisaient auparavant figure de pionniers. Ces évolutions sont décrites dans la présentation de l’inventaire 2019 en deuxième partie de cette annexe. Néanmoins, on y voit également que l’inscription à l’inventaire n’est pas systématiquement synonyme d’évaluation socio-économique ex ante, comme le prévoient pourtant les textes applicables. C’est souvent lors des contre-expertises que les porteurs de projets prennent la mesure de l’intérêt de telles analyses.
 
@@ -133,14 +128,12 @@ La présente annexe budgétaire est publiée en application de l’article 4 du 
 -La première partie contient des éléments généraux sur les investissements réalisés par l’État et, plus largement, sur les investissements publics en France, en insistant notamment sur la comparaison avec les autres pays de l’Union européenne ; - La seconde partie rend compte de l’inventaire des projets d’investissement tel que réalisé par le SGPI ; - La troisième partie, enfin, revient sur les contre-expertises organisées par le SGPI et en présente le bilan sur les exercices 2018 et 2019.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PLF 2020 -->
 
 # PREMIÈRE PARTIE
 
 ## Les investissements financés par l’État, ses établissements publics, les établissements publics de santé et les structures de coopération sanitaire
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS 9 -->
 
 ## 1. L’investissement public en France
 
@@ -203,7 +196,6 @@ La France se caractérise par un niveau important d’investissement public : en
 0,0
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PLF 2020 -->
 
 Ce niveau d’investissement public est relativement stable. Il oscille en effet depuis les années 2000 entre 3,5 et 4,5 % du PIB, après avoir culminé pendant les Trente Glorieuses à près de 6 % (5,8 % en 1968) (figure 4). Même pendant la crise économique récente, l’investissement public s’est maintenu en France, à la différence de ce qui s’est observé dans les principaux pays européens comparables (figure 3). Ce n’est ainsi qu’en raison d’une augmentation plus marquée des autres dépenses, et en particulier des dépenses de protection sociale, que la part de l’investissement dans le total des dépenses publiques a diminué (respectivement 12 %, 8 % et 6 % en 1959, 2000 et 2018) (figure 5). La cyclicité conjoncturelle de l’investissement public local, lié au cycle électoral du bloc communal, explique des variations à la hausse ou à la baisse sans invalider cette stabilité structurelle sur longue période. L’ensemble de ces chiffres relèvent des données de la comptabilité nationale et n’incluent donc que les investissements des administrations publiques (APU) au sens strict. Les investissements des entreprises du secteur public, telles qu’EDF ne sont pas inclus.
 
@@ -232,7 +224,6 @@ Ce niveau d’investissement public est relativement stable. Il oscille en effet
 Union européenne Zone euro Allemagne France
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS 11 -->
 
 #### Figure 5 : Répartition de la dépense publique par nature (en % de la dépense publique)
 
@@ -289,7 +280,6 @@ Fonctionnement Investissement Charges d'intérêts Prestations Autres
 Fonctionnement Investissement Charges d'intérêts Prestations Autres
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PLF 2020 -->
 
 ### 1.2. Le rôle des différents acteurs de l’investissement public
 
@@ -340,7 +330,6 @@ Le plan Campus est un programme d’investissement immobilier universitaire lanc
 - 700 M€ de crédits budgétaires répartis entre onze sites, financés par le P150 du budget général de l’État.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS 13 -->
 
 Les projets peuvent être réalisés :
 
@@ -363,7 +352,6 @@ Les collectivités locales investissent essentiellement dans le domaine du BTP, 
 [^6]: 6 L’immobilier représente 50 % de l’investissement des hôpitaux et les équipements 30 %.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PLF 2020 -->
 
 #### Figure 8 : Répartition des investissements publics par fonction en 2016
 
@@ -408,7 +396,6 @@ Santé Enseignement
 Au total, le périmètre des dépenses d’investissements de l’État, de ses établissements publics, des établissements publics de santé et des structures de coopération sanitaire est difficile à cerner au travers des comptabilités nationale ou budgétaire.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS 15 -->
 
 ## 2. La gouvernance des investissements publics
 
@@ -451,7 +438,6 @@ L’exemple le plus emblématique à ce titre est celui des contrats de plan Ét
 [^7]: 7 Décret n° 2012-1246 du 7 novembre 2012
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PLF 2020 -->
 
 À cette fin, ils sont le fruit d’une négociation menée localement par les préfets de région avec les exécutifs régionaux, ainsi que d’une coordination interministérielle, pour identifier des projets à forte dimension structurante dans les territoires, propres à exercer un effet de levier pour l’investissement local. Ils peuvent, le cas échéant, être déclinés par les conseils régionaux dans le cadre de conventions associant les collectivités de rang infrarégional. Dans le cadre de la génération 2015-2020, ce sont plus de 28 Md€ qui sont ainsi mobilisés, dont 13 Md€ au titre des programmes et agences de l’État. Parallèlement, certains investissements particulièrement risqués font l’objet d’un contrôle spécifique. C’est notamment le cas des marchés de partenariat, qui se sont substitués aux partenariats public-privé. Aucun acheteur public ne peut recourir à cette forme contractuelle dérogatoire sans avoir recueilli l’avis de la mission d'appui au financement des infrastructures. Pour les ODAC et l’État, le ministre chargé des finances dispose d’un droit de regard accru, et son autorisation est nécessaire dès le lancement de la procédure de passation des contrats, puis de nouveau de façon préalable à leur signature, depuis la loi de programmation des finances publiques pour les années 2014 à 2019 8. Certains ministères ont par ailleurs développé une expertise de haut niveau en centralisant la gestion des projets, comme par exemple le ministère de la justice dont les nombreux marchés de partenariat sont suivis par l’Agence publique pour l'immobilier de la justice (APIJ).
 
@@ -468,21 +454,18 @@ Les investissements dans le domaine de la santé sont ceux qui font l’objet de
 [^11]: 11 Commissariat général à l’investissement, rapport au Premier ministre de février 2013, L’évaluation des projets d’investissements publics. Ce rapport identifie trois étapes de « go / no go » (p. 32) destinée à structurer et formaliser la décision d’investir : appréciation de la pertinence du projet à un stade préliminaire ; appréciation avancée sur la base d’études et de contre-expertises approfondies ; décision finale de lancement du projet de passation des appels d’offres etc.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS 17 -->
 
 Le COPERMO a pleinement articulé son fonctionnement avec la procédure d'évaluation des investissements publics dans le champ des établissements de santé. Ainsi, il valide l’ensemble des projets d’investissement hospitaliers d’un montant de travaux supérieur à 50 M€ hors taxes (HT) ou pour lesquels une aide nationale est demandée ; ses décisions sont éclairées par le rapport d’évaluation socio-économique du projet. Comme pour tous les projets d’investissement, cette évaluation fait l’objet d’une contre-expertise et d’un avis du SGPI à partir d’un seuil de 100 M€ HT pour le coût total du projet. En-deçà de 50 M€ HT de travaux, les projets d’investissement font l’objet d’un examen par l’agence régionale de santé (ARS). Les investissements à destination des établissements d’enseignement supérieur et de recherche font également l’objet d’une gouvernance spécifique. Le plan Campus (cf. encadré ci-dessus) prévoit ainsi la tenue de « comités inter-administratifs de suivis » (CIS) pour chacun des vingt sites concernés, réunissant les établissements concernés et les services de l’État. Dans ce cadre, chaque projet immobilier fait l’objet d’une expertise approfondie permettant de valider son objet, son coût et ses financements. L’opération Paris-Saclay fait quant-à-elle l’objet d’une gouvernance spécifique, structurée autour du « comité de pilotage interministériel Paris-Saclay » (Copil) qui instruit chaque projet et attribue les financements, en veillant à la soutenabilité financière globale de l’opération. Cette gouvernance porte tant sur le contenu des projets que sur leur mode de réalisation et l’optimisation de leur coût. Neuf projets relevant du plan Campus ou de Paris-Saclay ont par ailleurs été soumis à une contre-expertise suivie d’un avis du SGPI. Les investissements d’avenir font également l’objet d’une gouvernance particulière, destinée à mieux cibler l’investissement public. Le PIA n’est en effet pas directement versé à des bénéficiaires finaux par le Gouvernement, mais par des opérateurs spécialistes du domaine d’intervention concerné. Ces opérateurs procèdent alors par appel à projets, sur la base de conventions signées avec l’État, et les décisions sont proposées par des jurys d’experts, souvent internationaux. Il s’agit d’une professionnalisation de la décision d’investir, prise de façon pleinement indépendante sur la base d’un cahier des charges précis. La performance des décisions d’investissement du PIA est également assurée par certaines obligations de co-financements avec des partenaires privés. L’implication de ces derniers est considérée comme une garantie de pertinence des projets soutenus dès lors qu’il s’agit d’investissements en fonds propres, dans lesquels l’État agit en investisseur avisé au sens du droit européen. La Cour des comptes et le rapport Maystadt ont ainsi confirmé la pertinence de cette gouvernance particulière12. Enfin, le Grand plan d’investissement annoncé par le Gouvernement le 25 septembre 2017 mobilisera 57 Md€ sur 5 ans pour investir dans quatre priorités : accélérer la transition énergétique, édifier une société de compétences, ancrer la compétitivité sur l’innovation et construire l’État de l’âge numérique. Il intervient sur sept axes de politiques publiques : la formation et les compétences, la transition écologique et énergétique, la santé, l’agriculture, la modernisation des administrations publiques notamment grâce à la numérisation, les transports et équipements collectifs locaux, et l’enseignement supérieur, la recherche et l’innovation. Le Grand plan d’investissement monte en charge depuis le début de l’année 2018. Il bénéficie d’une gouvernance renforcée qui permet une allocation efficiente des crédits, et des éventuelles réallocations au cours du quinquennat. La description plus précise du Grand plan d’investissement fait l’objet d’une annexe au projet de loi de finances.
 
 [^12]: 12 Rapport public thématique que la Cour des comptes de décembre 2015, Le programme d’investissements d’avenir Rapport de mars 2016 du comité d'examen à mi-parcours. Programme d'investissements d'avenir présidé par Philippe Maystadt
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Évaluation des grands projets d’investissements publics INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE PLF 2020 -->
 
 # DEUXIÈME PARTIE
 
 ## Inventaire des projets d’investissements publics à l’étude
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE Évaluation des grands projets d’investissements publics 19 -->
 
 ## 1. Les principaux éléments à retirer de l’inventaire 2019
 
@@ -513,7 +496,6 @@ Le taux de renouvellement des projets est de l’ordre de 40 % entre 2018 et 201
 [^13]: 13 En incluant le NPNRU, l’inventaire 2017 comprenait 472 projets pour un coût global de 148 Md€. Ceux-ci n’ont pas été repris en 2018. En revanche, l’inventaire 2019 tient compte de leur mise à jour. 14 Ce qui est cohérent avec les normes internationales et européennes en matière de comptabilité nationale qui considèrent depuis 2014 les dépenses de recherche et développement et donc les salaires des chercheurs comme des dépenses d’investissement. 15 De même, le décret laisse quelques ambiguïtés sur le périmètre à retenir dans le calcul du financement « de l’État ». Certains organismes relevant de fait de la loi considèrent encore ne pas être tenu à produire d’évaluation socio-économique ni à se signaler à l’inventaire. D’autres établissements prétextent d’un montage financier allégeant le financement apparent du projet pour ne pas souscrire à leurs obligations.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Évaluation des grands projets d’investissements publics INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE PLF 2020 -->
 
 ## 2. La répartition des projets inventoriés entre les ministères et entre les territoires
 
@@ -554,7 +536,6 @@ Les projets d’investissements ne concernent pas tous les ministères dans les 
 Même si bien des projets peuvent concerner plusieurs territoires simultanément voire la France entière, la déclinaison des projets par région illustre l’engagement de l’État sur l’ensemble du territoire. Le tableau suivant propose une ventilation par région et par grand domaine d’investissement. On observe  que si les projets hospitaliers, les projets de transport ainsi que les volets pénitencier et numérique concernent la quasi-totalité des territoires, cela est moins vrai de certains secteurs dont les projets se concentrent plus particulièrement dans certaines régions.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE Évaluation des grands projets d’investissements publics 21 -->
 
 L’interprétation des tableaux et graphiques qui suivent doit intégrer le fait qu’il s’agit ici des seuls projets d’investissement en cours d’étude et non de l’intégralité de l’effort engagé par l’État : les projets dont les travaux ont démarré « sortent » de l’inventaire.
 
@@ -591,14 +572,12 @@ L’interprétation des tableaux et graphiques qui suivent doit intégrer le fai
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Évaluation des grands projets d’investissements publics INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE PLF 2020 -->
 
 #### Figure 10 : Répartition des projets sur le territoire par montant/PIB régional et par montant/habitant (réalisée sur la base de l’inventaire 2019 avec l’outil cartographique en ligne https://www.observatoire-des- territoires.gouv.fr)
 
 La carte de droite présente les écarts de dépenses d’investissement prévues par l’État (issues de l’inventaire) rapportées au nombre d’habitants de chacune des régions (Année 2019, INSEE) : ainsi, on observe pour l’Ile-de-France et pour la Guyane un montant d’investissement supérieur à 1 900 € par habitant. Sur la carte de gauche, le même raisonnement est conduit vis-à-vis de la contribution de la région au PIB (Année 2015, INSEE).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE Évaluation des grands projets d’investissements publics 23 -->
 
 ## 3. Les horizons très divers de mise en service de l’ensemble de ces projets
 
@@ -647,7 +626,6 @@ On peut distinguer trois situations : d’une part près d’une cinquantaine d�
 [^16]: 16 Pour construire ce graphique, les montants prévisionnels de dépenses de l’Etat et de ses établissements est réparti de façon uniforme sur le nombre d’années envisagé entre le début des travaux et la mise en service.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Évaluation des grands projets d’investissements publics INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE PLF 2020 -->
 
 ## 4. La mise en œuvre de l’obligation d’évaluation socio-économique préalable
 
@@ -686,7 +664,6 @@ En se limitant aux ministères pour lesquels les projets sont les plus nombreux,
 -S’agissant de l’enseignement supérieur comme des hôpitaux, aucune évaluation socio-économique complète n’a jamais été réalisée, mais le dossier d’évaluation socio-économique comporte des éléments plus ou moins normés depuis 2013 pour les hôpitaux et depuis 2015 pour les établissements d’enseignement supérieur dépendant du ministère du même nom. L’évaluation est de mise en ce qui concerne les aspects financiers et les coûts induits de fonctionnement ; l’évaluation environnementale n’est pas systématique. Le secteur des hôpitaux se distingue nettement du fait que les projets doivent se conformer à de très nombreux référentiels établis à l’aide de nombreux benchmarks.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE Évaluation des grands projets d’investissements publics 25 -->
 
 Au total, la diffusion de la culture de l’évaluation socio-économique préalable systématique reste encore modeste. Mais Les contacts pris avec les ministères (Culture, Justice, Enseignement supérieur, recherche et innovation notamment) ont permis d’engager des travaux en amont des contre-expertises pour enrichir les pratiques et se rapprocher des exigences imposées par la loi en matière d’évaluation socio économique ex ante des investissements publics. Ce travail en amont permet de rapprocher les attendus de l’évaluation socio économique des procédures déjà existantes comme cela a été réalisé avec le COPERMO dans le secteur de la santé par exemple.
 
@@ -695,14 +672,12 @@ L’enjeu de ce travail est d’adapter les exigences de l’évaluation aux par
 L’ambition des années qui viennent est de profiter des contre-expertises pour renforcer les ébauches d’évaluation qui existent, capitaliser les bonnes pratiques et alimenter les pratiques existantes par des approches renouvelées et renforcées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Évaluation des grands projets d’investissements publics LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES PLF 2020 -->
 
 # TROISIÈME PARTIE
 
 ## Les contre-expertises des évaluations socio-économiques des projets
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES Évaluation des grands projets d’investissements publics 27 -->
 
 ## 1. La mise en œuvre effective de la procédure de contre-expertise depuis 2013
 
@@ -731,7 +706,6 @@ Les autres secteurs contribuent moins régulièrement :
 -Aménagement : 2 projets en 2018 et 3 en 2019.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Évaluation des grands projets d’investissements publics LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES PLF 2020 -->
 
 #### Tableau 5 : Répartition par domaine des contre-expertises réalisées 2013-2019
 
@@ -773,7 +747,6 @@ Comme l’illustre le graphique suivant, la « taille » des projets (en termes 
 < 100 100 à 250 250 à 500 500 à 1 000 > 1 Md €
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES Évaluation des grands projets d’investissements publics 29 -->
 
 ### 1.2. L’élargissement des thématiques et la diffusion de la pratique de l’évaluation ex ante…
 
@@ -794,7 +767,6 @@ Ces projets se trouvent essentiellement dans le domaine du transport (40), des h
 [^17]: 17 Opération de réhabilitation des copropriétés dégradées d’intérêt national.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Évaluation des grands projets d’investissements publics LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES PLF 2020 -->
 
 #### Tableau 6 : Nombre de projets susceptibles de faire l’objet d’une contre-expertise
 
@@ -844,7 +816,6 @@ Cette progression des contre-expertises est marquée pour l’année 2019 puisqu
 Les avis rendus (60 depuis 2013), même lorsqu’ils sont favorables (26 depuis 2013), sont le plus souvent assortis de recommandations issues de la contre-expertise. Quelques avis défavorables ont été rendus (2). Lorsque le dossier d’évaluation du porteur de projet s’avère peu convaincant, le SGPI formule dans son avis des réserves (26 avis réservés depuis 2013) qui ont conduit à la reconfiguration de certains projets. Parfois, la contre-expertise menée à la demande du porteur du projet, alors qu’elle n’était pas obligatoire, n’a pas été suivie d’un avis formel du SGPI mais d’une lettre d’accompagnement. Dans d’autres cas enfin, des contre-expertises ont été suspendues (car le projet l’était) et n’ont pas encore donné lieu à un avis final.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES Évaluation des grands projets d’investissements publics 31 -->
 
 #### Figure 15 : Avis rendus sur les projets contre-expertisés depuis 2013
 
@@ -884,7 +855,6 @@ Les avis rendus (60 depuis 2013), même lorsqu’ils sont favorables (26 depuis 
 2013 2014 2015 2016 2017 2018 2019
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Évaluation des grands projets d’investissements publics LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES PLF 2020 -->
 
 ## 2. Une logique d’accompagnement
 
@@ -909,7 +879,6 @@ Le tableau ci-après caractérise les projets dont l’évaluation socio-économ
 #### s’adresser à contre-expertise@pm.gouv.fr consulter http://www.gouvernement.fr/ESE
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES Évaluation des grands projets d’investissements publics 33 -->
 
 <!-- tableau id=p033-t112 pages=33 -->
 - **Titre** : Tableau 7 : Les contre-expertises organisées par le SGPI de juillet 2018 à juillet 2019
@@ -927,7 +896,6 @@ Le tableau ci-après caractérise les projets dont l’évaluation socio-économ
 [^18]: 18 SOLIDEO : Société de Livraison des Ouvrages Olympiques 19 TISSEO : Autorité organisatrice des transports urbains de l’agglomération de Toulouse (Tisséo-Collectivité)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Évaluation des grands projets d’investissements publics ANNEXE PLF 2018 -->
 
 ## Liste des tableaux
 

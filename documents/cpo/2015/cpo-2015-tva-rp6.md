@@ -23,7 +23,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: - 1 -->
 
 ## CONSEIL DES PRELEVEMENTS OBLIGATOIRES
 
@@ -44,7 +43,6 @@ Juillet 2015 (Ce rapport a été établi sous la seule responsabilité de son au
 Il n’engage pas le Conseil des prélèvements obligatoires).
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 -->
 
 #### TABLE DES MATIERES
 
@@ -80,7 +78,6 @@ Il n’engage pas le Conseil des prélèvements obligatoires).
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 -->
 
 ### 2.4.2. Les écarts de taux de TVA entre les principaux pays européens ont eu
 
@@ -113,7 +110,6 @@ Il n’engage pas le Conseil des prélèvements obligatoires).
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 -->
 
 ### 3.2.5. L’alignement du taux moyen pondéré français sur le taux moyen
 
@@ -129,7 +125,6 @@ Il n’engage pas le Conseil des prélèvements obligatoires).
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 -->
 
 # SYNTHESE
 
@@ -146,7 +141,6 @@ Cette prévision fait appel à un modèle de simulation utilisé par la directio
 En moyenne, les écarts entre la prévision initiale de la loi de finances et la réalisation dépassent rarement les +/- 5 %. Cependant, l’analyse détaillée des écarts à la prévision montre des écarts beaucoup plus nets, jusqu’à une surestimation des recettes brutes de 10,8 % en 2008 ou de 5,5 % en 2012, qui tiennent en grande partie à l’évolution de l’activité en cours d’exercice, mais également à des sous-estimations initiales de coût des mesures nouvelles. L’évolution de la conjoncture et de l’assiette des emplois taxables ne détermine pas strictement l’évolution spontanée de la recette de TVA, puisque le coefficient d’élasticité de la recette avec ces évolutions peut s’écarter assez nettement de l’unité, voire même être négatif comme en 2012 et en 2014. Pour autant, en s’appuyant sur les conclusions de Lafféter et Pak (2015) sur longue période, l’élasticité de la recette de la TVA à son assiette d’emploi taxable apparaît unitaire en valeur, mais supérieure à 1 en cas de choc sur l’activité. La TVA apparaît donc moins sensible au cycle économique que l’impôt sur le revenu ou l’impôt sur les sociétés dont les élasticités au PIB en valeur sont respectivement de 1,65 et de 1,84.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 -->
 
 Si le taux normal apporte environ 84 % de la recette nette, le système français de TVA se caractérise par sa complexité en termes de taux, puisque 14 taux sont applicables sur le territoire national, dont quatre en métropole et dix en Corse et en Outre-mer.
 
@@ -167,7 +161,6 @@ Le potentiel de rendement de la TVA peut être déterminé à partir de plusieur
 [^1]: 1 Le taux moyen pondéré de TVA correspond au rapport entre les recettes de TVA et l’assiette effectivement assujetties à la TVA.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 -->
 
 Selon une méthode similaire, le cabinet CASE évalue, pour le compte de la Commission européenne, l’écart de TVA (VAT gap) à 14,1 Md€ en 2013. Bien qu’important, cet écart « subi » de TVA est inférieur à la moyenne européenne.
 
@@ -188,14 +181,12 @@ La suppression du taux intermédiaire et son alignement sur le taux normal ou le
 L’alignement du taux moyen pondéré de TVA en France (14,8 %) sur la moyenne européenne (17,9 %) conduirait à un rendement supplémentaire de 31 Md€ (+1,5 point de PIB) qui pourrait être atteint par la suppression du taux intermédiaire et par le relèvement du taux réduit et du taux normal.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 -->
 
 La suppression des dépenses fiscales jugées pas ou peu efficaces par le Comité d’évaluation des dépenses fiscales et des niches sociales (élargies à deux nouvelles dépenses fiscales non classées par ce rapport), permettrait de majorer le rendement de la TVA de plus de 11 Md€, soit un rendement équivalent à une hausse de 1,8 point du taux nominal normal de TVA.
 
 La remise en cause de plusieurs exonérations sectorielles pourrait également être envisagée de manière à élargir la base d’imposition de la TVA, mais n’a pas fait l’objet d’évaluation en l’absence de données suffisantes. Plus marginalement, une réduction des plafonds de franchise en base serait de nature à légèrement augmenter la recette de TVA, mais ce type de mesures pourrait présenter des effets économiques défavorables pour les microentreprises.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 -->
 
 # INTRODUCTION
 
@@ -214,7 +205,6 @@ La troisième partie s’efforce de dresser un bilan du potentiel théorique de 
 [^2]: 2 Principalement par l’utilisation de données issues de l’INSEE, d’Eurostat ou de l’OCDE.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 -->
 
 ## 1. La part de la taxe sur la valeur ajoutée dans le système français de prélèvements obligatoires est en diminution, mais sa contribution au financement de l’État progresse
 
@@ -235,7 +225,6 @@ Sur la période allant de 1969 à 2014, la TVA n’a pas contribué à la croiss
 [^3]: 3 Les différences de comptabilisation de la TVA entre la comptabilité budgétaire et la comptabilité nationale sont présentées dans l’encadré n° 2 du présent rapport.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 -->
 
 <!-- tableau id=p012-t089 pages=12 -->
 - **Titre** : Figure 2 : Décomposition du taux de prélèvements obligatoires
@@ -261,7 +250,6 @@ Source : OCDE, présentation du rapporteur.
 Le ressaut observable en 1995 et 1996, consécutif à l’augmentation de 2 points du taux normal a été suivi d’une baisse constante de la part de la TVA dans les prélèvements obligatoires.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 -->
 
 #### 1.1.3. À l’inverse, la part de la TVA dans les prélèvements obligatoires a tendance à croître au sein de l’Union européenne et de l’OCDE
 
@@ -282,7 +270,6 @@ Au sein de l’OCDE comme des États européens, la part de la TVA dans le PIB d
 [^4]: 4 Jean-Alain ANDRIVON, « La taxe sur la valeur ajoutée dans l’Union européenne », Trésor-Eco, n° 148, mai 2015.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 -->
 
 Figure 5 : Part de la TVA dans le PIB dans l’Union européenne en 2013
 
@@ -297,7 +284,6 @@ De manière assez stable depuis le début des années 2000, la TVA représente e
 La part de la TVA dans les prélèvements obligatoires est légèrement plus faible en moyenne pondérée au sein de l’Union européenne en 2012 (18,1 %), mais cette proportion devrait croître eu égard à l’augmentation moyenne des taux de TVA en Europe entre 2013 et 2015.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 -->
 
 Figure 6 : Part de la TVA dans les prélèvements obligatoires
 
@@ -312,7 +298,6 @@ Source : Eurostat (base 2010), présentation du rapporteur.
 L’analyse de la part de la TVA dans les prélèvements obligatoires de chacun des États européens établit une corrélation entre le poids de la TVA et la date de création de cet impôt dans chacun des pays, mais également avec les zones géographiques européennes, la chronologie des élargissements et l’intégration du paquet fiscal communautaire. Les États à systèmes fiscaux « anciens » semblent en effet avoir un mix fiscal plus diversifié que les pays à système fiscal « récent », en particulier les pays d’Europe centrale et orientale (PECO), ce qui contribue à expliquer partiellement le différentiel de poids de la TVA dans les prélèvements obligatoires.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 -->
 
 Figure 8 : Poids moyen de la TVA dans les PO
 
@@ -335,7 +320,6 @@ Ce constat ne signifie pas pour autant que les « anciens » pays de TVA, soit l
 [^5]: 5 Au sens des figures ci-dessus, les différents groupes sont constitués des États suivants : 1960-1969 : Danemark, France, Allemagne, Suède, Pays-Bas. 1970-1979 : Irlande, Royaume-Uni, Autriche, Luxembourg, Belgique, Italie. 1980-1989 : Portugal, Espagne, Grèce, Hongrie. 1990-1999 : Croatie, Bulgarie, Roumanie, Lituanie, Estonie, Lettonie, Chypre, Malte, Pologne, Slovénie, Slovaquie, Finlande, République tchèque. Europe occidentale : Irlande, Royaume-Uni, Autriche, Luxembourg, Pays-Bas, Belgique, Allemagne, France. Europe du Nord : Suède, Finlande, Danemark. Europe du Sud : Portugal, Espagne, Italie, Chypre, Malte, Grèce. Europe centrale et orientale : Croatie, Bulgarie, Roumanie, Lituanie, Estonie, Lettonie, Hongrie, Pologne, Slovénie, Slovaquie, République tchèque. 6 Danemark : 1967 ; France : 1968 ; Allemagne : 1968 ; Suède : 1969 ; Pays-Bas : 1969 ; Luxembourg : 1970 ; Belgique : 1971 ; Irlande : 1972 ; Royaume-Uni : 1973 ; Autriche : 1973.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 -->
 
 Figure 10 : Évolution comparée du poids de la TVA dans les prélèvements obligatoires et du taux de
 
@@ -352,7 +336,6 @@ Avec une TVA représentant 6,8 % du PIB en 2013, la France est proche de la moye
 Le poids de la TVA dans les prélèvements obligatoires des États membres de l’OCDE est variable, allant de plus de 30 % des recettes de prélèvements obligatoires pour certains États en 2013 (Chili – 40 % ; Nouvelle-Zélande – 30 %) à moins de 15 % pour d’autres (Belgique – 15 % ; France – 15 % ; Italie – 14 % ; Canada – 13 % ; Suisse – 13 % ; Australie – 12 % ; Japon – 9 %).
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 -->
 
 Figure 11 : La TVA au sein des PO des membres de l’OCDE en 2012
 
@@ -365,7 +348,6 @@ Figure 12 : Part de la TVA dans les prélèvements obligatoires dans l’OCDE (2
 Sources : OCDE, présentation du rapporteur.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 -->
 
 #### 1.1.4. La TVA est très largement une ressource fiscale de l’État
 
@@ -388,7 +370,6 @@ En comptabilité nationale, la fiscalité indirecte en France atteint 232,41 Md�
 [^7]: 7 La part de 7,9 % de TVA affectée au secteur des ASSO en France selon les données de l’OCDE (10,5 Md€ en 2012) est supérieure à la fraction de TVA transférée à la sécurité sociale au sens de la comptabilité budgétaire (9,3 Md€ en 2012). 8 Projet de loi de finances pour 2015, Jaune Bilan des relations financières entre l’État et la protection sociale. 9 Sont ici pris en compte l’ensemble des taxes sur les produits (catégorie D21 des comptes nationaux): TVA, droits d’importation au profit de l’Union européenne, taxe intérieure de consommation sur les produits énergétiques, taxes sur les tabacs, droits d’enregistrement, taxes spéciales sur les conventions d’assurances, taxes sur les boissons, taxe sur les certificats d’immatriculation des véhicules, produits de la loterie nationale et du loto, impôt sur l’énergie électrique, contribution au service public de l’électricité, taxe sur les mutuelles, taxe sur les primes d’assurance automobile, taxe sur les jeux des casinos, taxes sur les paris hippiques.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 -->
 
 TVA (144,4 Md€) représente plus de 62 %. Elle constitue naturellement le premier impôt indirect en termes de recettes.
 
@@ -405,7 +386,6 @@ Figure 15 : Part de la TVA dans la fiscalité indirecte en pourcentage du PIB (2
 Source : Eurostat (base 2010), agrégat des impôts sur les produits, calculs et présentation du rapporteur.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 -->
 
 Figure 16 : Part de la TVA dans la fiscalité indirecte en pourcentage des prélèvements obligatoires
 
@@ -422,7 +402,6 @@ La fiscalité de la consommation (225,56 Md€ en 2012) atteint 11,1 % du PIB, s
 Avec une part dans le PIB de près de 7 %, la TVA représente 63 % de la taxation de la consommation en 2012, à un niveau globalement stable sur longue période. Cette proportion diminue toutefois depuis 2008 (66 % en 2008), de manière proportionnelle à la baisse du poids de la TVA dans le PIB, mais également en raison d’une diversification de la taxation sur la consommation.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 -->
 
 Figure 17 : Répartition des taxes sur la consommation en France (2013)
 
@@ -439,7 +418,6 @@ Compte tenu de l’importance de la contribution de la TVA à la taxation de la 
 [^10]: 10 Taxation trends in the European Union 2014, Eurostat, 2015, p. 25.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 -->
 
 Cependant, la structure de la taxation de la consommation dans les pays de l’Union européenne est très homogène et élevée au regard d’autres zones géographiques, même si les pays d’Amérique latine et des Caraïbes tendent à s’en rapprocher. Au sein de l’OCDE, le niveau de taxation de la consommation en France et en Europe demeure en effet sensiblement plus élevé que dans les zones Amérique du Nord (notamment en raison du très faible niveau de taxation de la consommation aux États-Unis : 4,4 % et au Canada : 7,5 %) et Asie-Océanie (principalement en raison d’un faible taux de taxation en Australie : 7,7 %).
 
@@ -456,7 +434,6 @@ Le taux implicite de taxation de la consommation est défini comme le rapport en
 [^11]: 11 OCDE, Consumption tax trends 2014, p. 14. 12 La méthodologie est celle d’Eurostat, sur la base des données de comptabilité nationale en base 1995. Voir Taxation trends in the European Union 2014, Eurostat, 2015, p. 281. Les taxes sur la consommation ne sont cependant pas acquittées par les seuls ménages comme l’illustrent les rémanences de TVA supportées par les entreprises et les administrations publiques qui représentent 30 % du produit total de la TVA en France.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 -->
 
 En France, le taux de taxation implicite de la consommation atteint 19,8 % en 2012, soit un niveau très proche de la moyenne européenne (19,9 %) et de la zone Euro (19,3 %). Il suit la même tendance, depuis 2007, que la moyenne pondérée des États membres de l’Union européenne, avec une forte baisse entre 2008 et 2009 (effets de la chute de la consommation des ménages en période de crise, mesures de relance et déplacement de la consommation vers des produits moins taxés), suivie d’une reconstitution de ce taux à son niveau d’avant crise13. Le taux de taxation implicite de la consommation avait néanmoins baissé de 1 point entre 2000 et 2007, suivant ainsi la tendance observée de baisse du poids de la fiscalité de la consommation entre 2000 et 2009.
 
@@ -471,7 +448,6 @@ La TVA contribue environ aux deux-tiers de la taxation implicite de la consommat
 [^13]: 13 Selon l’analyse d’Eurostat dans Taxation trends in the European Union (2014), La plupart des États membres ont stabilisé ou légèrement modifié la fiscalité de la consommation, seuls quelques-uns modifiant fortement à la hausse (Croatie : + 1,3 point ; Hongrie : + 1,2 point), ou à la baisse (Slovaquie : - 1,6 point ; Pologne : - 1,5 point), les prélèvements sur la consommation.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 -->
 
 Figure 21 : Décomposition du taux de taxation implicite de la consommation en 2012
 
@@ -486,7 +462,6 @@ Source : INSEE (comptes nationaux base 2010), OCDE. Calculs et présentation du 
 La présentation sur longue période du taux implicite de TVA sur la consommation fait nettement apparaître les grandes évolutions de la structure de la TVA entre 1970 et 2014. Les années 1980 ont été marquées par une baisse de ce taux implicite, tout d’abord avec la création du taux super réduit en 1982, puis à la suite de la disparition progressive du taux majoré, jusqu’à sa suppression définitive en 1993. La hausse de 2 points du taux normal en 1995 s’est accompagnée du redressement du taux implicite de TVA sur la consommation jusqu’en 2000, où le rendement de la TVA a été affecté par la baisse d’un point du taux normal et par l’entrée en vigueur du taux réduit sur les travaux de rénovation des logements anciens.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 -->
 
 ### 1.4. La taxe sur la valeur ajoutée représente la moitié des recettes fiscales de l’État
 
@@ -507,7 +482,6 @@ Depuis 2006, la TVA est mobilisée pour assurer le financement des relations Ét
 [^14]: 14 Le BAPSA a été institué par l’article 58 de la loi du 26 décembre 1959 portant loi de finances pour 1960. Le BAPSA, jugé non conforme aux dispositions de la LOLF a été supprimé par l'article 40 de la loi n° 2003-1311de finances pour 2004 du 30 décembre 2003 et remplacé par le Fonds de financement des prestations sociales agricoles (FFIPSA).
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 -->
 
 En 2014, la fraction de TVA nette affectée à la sécurité sociale a atteint 12,69 Md€, soit 8,4 % de la recette nette totale. Le tableau ci-après présente l’évolution des transferts de recettes de TVA à la sécurité sociale.
 
@@ -544,7 +518,6 @@ Afin de compenser les exonérations de charges sur les heures supplémentaires p
 Le financement de la réforme des retraites opérée par la loi du 9 novembre 2010 a ensuite conduit au transfert vers la caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), à partir de 2011, de la TVA brute sur divers produits et services médicaux : fabricants de lunettes ; fabricants d’équipements d’irradiation médicale, d’équipements électro médicaux et électro thérapeutiques ; médecins généralistes ; établissements et services hospitaliers ; établissements et services d’hébergement médicaux pour personnes âgées ; sociétés d’ambulance (article L. 241-2 du code de la sécurité sociale).
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 -->
 
 <!-- tableau id=p028-t089 pages=28 -->
 - **Titre** : Figure 25 : Règles d’affectation de la TVA entre 2006 et 2012
@@ -564,7 +537,6 @@ Avec les transferts opérés à l’occasion de la réforme des retraites en 201
 [^15]: 15 Transfert supplémentaire de TVA à la sphère sociale, pour un montant de 1 340 M€. Une partie seulement du produits de la TVA collectée sur les secteurs de la santé a été affectée en 2011, pour couvrir le montant exact de 1340 M€. Les TVA sectorielles ont été affectées à la CNAMTS, les secteurs retenus ayant un lien direct avec l’assurance maladie. La LFSS 2011 a prévu les modalités de réaffectation entre la CNAMTS et la branche vieillesse, afin que cette dernière bénéficie in fine du surcroît de recettes fiscales. Par ailleurs, la LFSS pour 2011 (article 13) réaffecte l’ensemble de la TVA sur les tabacs et les produits pharmaceutiques à la branche maladie (CNAMTS) afin de simplifier les modalités d’affectation de la TVA (100% à la CNATMS). À noter enfin que la LFSS pour 2011 met fin à la compensation ad valorem pour les allègements généraux et affecte donc la TVA sur les tabacs et les produits pharmaceutiques « pour solde de tout compte ». Seule la compensation des exonérations de cotisations sur les heures supplémentaires reste compensée intégralement par la TVA.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 -->
 
 #### 1.4.2.2. La tentative de création d’une « TVA compétitivité » en 2012 a ouvert la voie à une simplification de la mobilisation de la TVA comme véhicule budgétaire des relations État-Sécurité sociale
 
@@ -585,7 +557,6 @@ La modification de la structure des transferts de TVA vers la sécurité sociale
 [^16]: 16 Les allègements sur les heures supplémentaires ont néanmoins été maintenus pour les entreprises de moins de 20 salariés. 17 Cour des comptes, Note d’analyse de l’exécution budgétaire du compte de concours financier Avances aux organismes de sécurité sociale en 2013, annexe au Rapport sur les résultats et la gestion budgétaire de l’État 2013 ; Note d’analyse de l’exécution budgétaire du compte de concours financier Avances aux organismes de sécurité sociale en 2014, annexe au Rapport sur les résultats et la gestion budgétaire de l’État 2014.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 -->
 
 \2015. La fraction de TVA est donc désormais directement affectée à la sécurité sociale, sans transiter par un compte de concours financier18.
 
@@ -611,7 +582,6 @@ La modification de la structure des transferts de TVA vers la sécurité sociale
 [^18]: 18 Les modalités de transfert de la TVA affectée à la sécurité sociale sont réglées par une convention entre la DGFiP et l’ACOSS et sont fondées sur un système d’avance par 12e, sur la base de deux versements par mois (80 % en début de mois ; 20 % en fin de mois). Un échéancier mensuel est défini en début d’année sur la base du profil de TVA de l’année N-2, puis revu au mois d’avril lorsqu’est connu le profil de TVA de l’année N-1. Pour les exonérations qui doivent être compensées ad valorem (compensation des exonérations sur les heures supplémentaires et exonérations pour les services à la personne), l’article 53 de la loi de finances pour 2013 a prévu que tout écart entre les recettes de TVA versées au titre de cette compensation et la perte effective de recettes résultant de cette exonération devait être résorbé dans la prochaine loi de finances. Comme l’a relevé la Cour des comptes dans ses notes d’analyse de l’exécution budgétaire du compte de concours financier Avances aux organismes de sécurité sociale pour 2013 et 2014, les régularisations ont parfois été tardives, ou reportées dans le cadre d’un traitement global des relations financières entre l’État et la sécurité sociale.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 -->
 
 <!-- tableau id=p031-t089 pages=31 -->
 - **Titre** : Figure 27 : Répartition de la TVA transférée aux organismes de sécurité sociale depuis 2006
@@ -639,7 +609,6 @@ La modification de la structure des transferts de TVA vers la sécurité sociale
 La loi de finances pour 2014 a modifié la fraction de TVA affectée, en la faisant passer de 6,35 % à 8,33 %, la part affectée à la CNAMTS (programme 837) passant de 5,88 % à 7,85 %. Cette augmentation de près de 2 points, soit 3,04 Md€, correspond pour 2 Md€ au transfert à la sécurité sociale des gains budgétaires provenant de la réforme du quotient familial (1 Md€) et de la suppression de l’exonération fiscale de la contribution des employeurs aux contrats d’assurance complémentaire santé (1 Md€). Par ailleurs, l’affectation de TVA a été augmentée de 1 Md€ pour compenser la réduction du taux des cotisations à la branche famille entrant en vigueur le 1er janvier 2014 (-0,15 point).
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 -->
 
 <!-- tableau id=p032-t089 pages=32 -->
 - **Titre** : Figure 28 : Règles d’affectation de la TVA entre 2013 et 2014
@@ -659,7 +628,6 @@ La compensation résiduelle de l’exonération des cotisations sociales sur les
 [^19]: 19 En application des mesures suivantes : - La compensation du Pacte de responsabilité : +0,02 point de TVA qui permet de compléter en 2015 les deux principales mesures de compensation des pertes de la sécurité sociale au titre du Pacte, à savoir la rebudgétisation des APL (4,75 Md€) et le versement des cotisations dues sur les indemnités versées par les caisses de congé payé (1,52 Md€) ; - L’affectation de l’ensemble du prélèvement de solidarité à la sécurité sociale (-1,65 points de TVA): jusqu’en 2015, celui-ci était affecté au FNAL, au FNSA et au fonds de solidarité ; - Le transfert à la sécurité sociale du financement des formations médicales (+0,09 points TVA) ; Le transfert à la sécurité sociale du rendement de la fiscalisation des majorations de pensions sous la forme d’une majoration de TVA (+0,78 points)
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 -->
 
 Enfin, la fraction de TVA au titre de l’exonération de cotisation forfaitaire pour les services à la personne (ex-programme 849) passe de 0,14 % à 0,19 % en raison de l’augmentation du coût de cette exonération20.
 
@@ -680,7 +648,6 @@ Encadré 1 : La reconstitution d’une série longue des recettes de TVA
 Afin de reconstituer une série longue depuis 1967, les documents législatifs (projets de lois de finances, lois de finances, lois de finances rectificatives, lois de règlement), ainsi que les rapports parlementaires ont été consultés et exploités. Ces documents présentent, en budgétisation initiale et en exécution, le montant de recette brute de TVA. Cependant, les documents antérieurs à 1991 n’identifient pas les remboursements et dégrèvements de TVA permettant de déterminer le montant 20 L’exonération passe de 0,75 à 3,7€ par heure travaillée dans les DOM, et de 0,75 à 1,5€ par heure travaillée en métropole pour les gardes d’enfant de 6 à 13 ans. 21 Le tome I de l’évaluation des voies et moyens pour 2014 le justifie ainsi : « Même si le financement de ces transferts est assuré par des mesures concernant l’impôt sur le revenu, dès lors qu’il était inenvisageable de transférer à la sécurité sociale une fraction de ces recettes fiscales exclusives de l’État, la TVA est utilisée comme le vecteur unique de transferts entre État et sécurité sociale ». 22 Les différences entre comptabilité budgétaire et comptabilité nationale en matière de TVA sont développées supra.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 -->
 
 de recettes fiscales nettes. En conséquence, il n’a pas été possible de reconstituer la série des recettes nettes de TVA antérieurement à 1991. De plus, les données brutes d’exécution de la TVA n’ont pas pu être reconstituées avant 1971.
 
@@ -701,7 +668,6 @@ Entre 1971 et 1977, la part de la TVA dans les recettes fiscales brutes a baiss�
 [^23]: 23 En application de la loi n° 66-10 du 6 janvier 1966 portant réforme des taxes sur le chiffre d’affaires.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 -->
 
 Entre 1978 et 1995, la part de la TVA dans les recettes fiscales se stabilise entre 44 et 46 %. Cette période de relative stabilité masque néanmoins des évolutions différenciées, qui peuvent, outre les effets d’assiette, en partie s’expliquer par les évolutions de taux nominaux de TVA. Le taux intermédiaire est ainsi formellement supprimé au 1er juillet 1982, tandis que le taux normal est relevé d’un point (de 17,6 % à 18,6 %) et que le taux super-réduit (à 5,5 %) est créé à cette même date.
 
@@ -720,7 +686,6 @@ De manière beaucoup plus marginale, les réformes fiscales mises en œuvre entr
 [^24]: 24 Conseil des impôts, VIe rapport au Président de la République sur la TVA, 1983. 25 La suppression du taux majoré s’est traduite par la réduction progressive du taux avant sa suppression définitive, mais également par le basculement de produits du taux majoré vers le taux normal (p. ex. l’automobile). 26 L’évolution des taux de TVA est analysée dans le détail dans la partie II du présent rapport.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 -->
 
 Figure 30 : Comparaison des principales recettes fiscales de l’État en euros constants et en part dans
 
@@ -751,7 +716,6 @@ Le produit de la TVA budgétaire en euros constants2015 et à périmètre couran
 [^27]: 27 Cf. infra. 28 L’importante différence de moins-value entre les recettes nettes et les recettes brutes tient à la modification des règles de remboursement des crédits de TVA en 2009 et sa mensualisation. 2010 enregistre le contrecoup de cette mesure avec une forte progression de la recette nette. 29 En lecture, la présentation de la recette de TVA en euros constants en valeur 2015 est présentée sous le format Md€ constants2015.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 -->
 
 Figure 31 : Recettes budgétaires réelles de la TVA en Md€ constants2015
 
@@ -770,7 +734,6 @@ Source : lois de finances initiales, lois de règlement, rapports parlementaires
 rapporteur. Données à périmètre courant.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 -->
 
 En matière de recette nette, la recette réelle de la TVA budgétaire progresse de plus de 27 Md€2015 entre 1993 et 2000 par l’effet principal de la hausse de 2 points du taux normal en 1995 et de la dynamique d’assiette. La baisse de 1 point du taux normal en 2000 ouvre une période de stabilisation de la recette réelle à environ 130 Md€ jusqu’en 2003.
 
@@ -787,7 +750,6 @@ Les augmentations de taux nominaux de TVA en 2012 (création d’un second taux 
 [^30]: 30 Parmi les principales mesures fiscales du plan de relance de l’économie :
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 -->
 
 Les mêmes constats peuvent être tirés en retraitant la série de recettes budgétaires de TVA en euros courants de l’évolution du PIB en valeur, en supposant de manière conventionnelle une élasticité unitaire de la recette de la TVA à l’évolution du PIB, de manière à ne faire apparaître que la seule composante discrétionnaire (mesures nouvelles, transferts et mesures de périmètre).
 
@@ -808,7 +770,6 @@ Cependant, malgré cette prédominance de la TVA dans le système fiscal frança
 Cette dégradation contraste avec la part de la TVA dans les recettes fiscales de l’État, qui a progressé au cours des années 2000 et dépasse désormais 50 %. Ceci résulte de trois facteurs. Tout d’abord, une réduction du périmètre des recettes fiscales de l’État consécutive à la compensation des transferts de compétence liée à l’acte II de la décentralisation et à l’augmentation des transferts de recettes au profit de la sécurité sociale. Ensuite, une légère dégradation du rendement des deux autres grands impôts d’État – l’impôt sur le revenu et l’impôt sur les sociétés – liée à des allégements ou à des raisons conjoncturelles. Enfin, un effet de bascule des prélèvements frappant le travail vers la fiscalité de la consommation inaugurée en 2006 avec le transfert d’assiettes sectorielles de TVA, puis de fractions de TVA nette, qui a atteint 11,1 Md€ en 2015.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 -->
 
 ## 2. Le rendement de la taxe sur la valeur ajoutée est fortement lié à l’évolution de l’activité, mais est affecté par une structure de taxation insuffisamment efficace
 
@@ -835,7 +796,6 @@ L’agrégat TVA en comptabilité nationale se distingue de la TVA budgétaire e
 - il neutralise les effets de décalage de perception entre la comptabilité générale de l’État et la comptabilité budgétaire des recettes de l’État pour ne retenir que la recette en droits constatés. Le décalage tient au fait que les recettes de TVA perçues sur des transactions effectuées un mois donné sont enregistrées pour ce même mois en comptabilité nationale (enregistrement en droits constatés) alors que les recettes budgétaires ne sont perçues qu’un mois plus tard. Ainsi, la TVA payée sur les transactions de décembre N est comptabilisée en N en comptabilité nationale, mais en N+1 en comptabilité budgétaire. Un écart entre comptabilité nationale et comptabilité budgétaire peut ainsi apparaître, notamment lors de l’entrée en vigueur de mesures nouvelles. Sur un exercice donné, ce décalage rend logiquement la TVA budgétaire légèrement inférieure à la TVA en comptabilité nationale. Mais à ce décalage d’un mois peuvent s’ajouter des phénomènes d’accélération ou de ralentissement des encaissements induisant un écart entre les taux de croissance des deux TVA.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 -->
 
 L’analyse de l’exécution de la TVA budgétaire au regard de l’évolution des emplois taxables doit donc faire l’objet d’une « clef de passage ».
 
@@ -856,7 +816,6 @@ Même si la dynamique de la TVA est proche de celle du PIB sur longue période36
 Le tome I de l’Évaluation des voies et moyens annexé au projet de loi de finances pour 2015 décrit ainsi les modalités d’évaluation de la TVA : « La prévision économique des recettes de taxe sur la valeur ajoutée est effectuée sur le champ de la comptabilité nationale. L’évolution spontanée retenue en prévision est celle de l’assiette macroéconomique simulée de la TVA (appelée « emplois taxables »), reconstituée à partir des prévisions de consommation hors taxe et d’investissement hors taxe, sous-jacentes au scénario macroéconomique d’ensemble. À cette croissance des emplois taxables peut également s’ajouter l’effet de la déformation de la structure de consommation des ménages entre produits taxés au taux normal et produits taxés aux taux réduits (« effets de structure »). La prévision pour l’année en cours peut également intégrer les informations tirées des recouvrements ». 33 INSEE, « L’évaluation macroéconomique de l’économie non observée. Fiche méthodologique de la base 2010 des comptes nationaux », mai 2014. 34 Charlotte GEAY, L’incidence économique de la TVA. Rapport particulier n° 3 du Conseil des prélèvements obligatoires, mai 2015. 35 INSEE, « L’évaluation macroéconomique de l’économie non observée. Fiche méthodologique de la base 2010 des comptes nationaux », mai 2014. 36 Cf. paragraphe  2.1.2 du présent rapport.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 -->
 
 Plus précisément, la DG Trésor procède à une décomposition des comptes nationaux semi-définitifs de l’année n-2, pour en extraire la base taxable comptable par secteurs, par agents et par produits, en neutralisant les opérations retracées en comptabilité nationale et qui ne font pas l’objet de transactions assujetties à la TVA37.
 
@@ -886,7 +845,6 @@ Le « modèle TVA » de la DG Trésor établit une TVA super-brute qui correspon
 [^37]: 37 Une méthode moins fine et plus empirique, consiste à évaluer la recette de TVA sur la base d’un agrégat pondéré constitué des principaux déterminants de l’évolution de la TVA sans se référer au détail de la consommation par produits en comptabilité nationale : la consommation finale hors taxe des ménages (60 %) ; les consommations intermédiaires hors taxe (20 %) ; les investissements de ménages (20 %). 38 Voir encadré n° 2 39 Cf. paragraphe 1.4 du présent rapport.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 -->
 
 Figure 35 : Décomposition comptable de la TVA théorique en 2014
 
@@ -903,7 +861,6 @@ L’effet de structure lié aux mesures nouvelles sur la consommation est réput
 [^40]: 40 Référé n° 68282 du 16 décembre 2013 sur les prévisions de recettes fiscales de l’État adressé au ministre de l’Économie et des Finances.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 -->
 
 Le postulat de l’absence d’effet de structure des mesures nouvelles, qui vise à limiter les risques de double compte de leur incidence, est néanmoins de nature à déformer la qualité de la prévision initiale, en renvoyant une partie de l’effet de la mesure nouvelle dans la base d’évaluation spontanée de la recette à législation constante.
 
@@ -928,7 +885,6 @@ Le profil de recettes de TVA brute est en effet construit à partir d’une tend
 [^41]: 41 Réponse du ministre de l’Économie et des Finances et du ministre délégué chargé du Budget au référé de la Cour des comptes du 16 décembre 2013 précité. 42 L’analyse des dépenses fiscales de TVA est réalisée infra.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 -->
 
 Le projet annuel de performance du programme 200 détaille la contribution de ces différents facteurs. Pour 2015, la DGFiP estime ainsi que la croissance des emplois taxables et la hausse attendue du rendement de la TVA, prévue à 1,4 % entre 2014 et 2015, devrait constituer le principal facteur d’augmentation des remboursements et dégrèvements, alors que le niveau des remboursements observé au 1er semestre 2014 était en faible croissance43.
 
@@ -949,7 +905,6 @@ Cependant, la direction du budget coordonne l’ensemble de la procédure de pr�
 Sur la base des propositions faites par chacune des directions, la direction du budget réalise une synthèse des prévisions de recettes et des mesures nouvelles pour le projet de loi de finances. L’indépendance de chacune de ces prévisions peut éventuellement conduire à une 43 Plus précisément, s’agissant des entreprises gérées par la Direction des grandes entreprises (DGE), soit environ 50 % des remboursements en montants, le montant cumulé des remboursements demandés a diminué de 4,0 % entre le premier semestre 2013 et le premier semestre 2014, le montant cumulé des ordonnancements des crédits de TVA ayant concomitamment évolué de -0,5 %. Pour ce qui concerne les entreprises non gérées par la DGE, le montant cumulé des remboursements demandés a augmenté de 3,4 % pendant la même période, le montant cumulé des ordonnancements des crédits de TVA ayant concomitamment évolué de +0,8 % évolution globale prévisionnelle divergeant avec les fondamentaux économiques, notamment ceux sous-jacents à l’évolution spontanée de la TVA44. L’arbitrage sur les prévisions de recettes de TVA et les mesures à retenir est réalisé par le cabinet du ministre chargé du Budget dans le cadre de la préparation des projets de lois de finances ou des projets de lois de finances rectificatives.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 -->
 
 #### 2.1.1.6. La présentation de la prévision de recettes de taxe sur la valeur ajoutée dans les documents budgétaires
 
@@ -980,7 +935,6 @@ Figure 36 : Présentation de la structure de prévision de la recette de TVA dan
 [^44]: 44 En effet, la prévision d’évolution spontanée de la TVA en N+1 se déduit souvent de la différence entre la dernière prévision de l’année N et l’évaluation de l’incidence financière des diverses mesures de l’année N+1. Cette évolution spontanée « implicite » peut être déconnectée des sous-jacents macro-économiques de l’évolution spontanée de N+1. Ceci impose donc aux directions du ministère du Budget d’ajuster les différents facteurs d’évolution de la recette totale pour s’efforcer de rétablir une cohérence entre la prévision d’évolution spontanée et la prévision de croissance des emplois taxables.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 -->
 
 <!-- tableau id=p048-t089 pages=48 -->
 - **Titre** : Figure 37 : Les prévisions de recettes de TVA d’une année dans les documents budgétaires
@@ -998,7 +952,6 @@ Depuis le projet de loi de finances pour 2009, la présentation des facteurs d�
 Les sous-jacents économiques de l’évolution de la prévision de la recette de TVA sont présentés dans le tome I du rapport économique, social et financier et, jusqu’en 2013, dans le rapport sur les prélèvements obligatoires et leur évolution, également annexés au projet de loi de finances. Cependant, l’étendue de l’information est inégale. Si le niveau prévisionnel de l’évolution des emplois taxables est généralement présenté, ainsi que le coefficient d’élasticité retenu (généralement unitaire), l’analyse de la structure et des déterminants de l’évolution de ces emplois taxables est présente de manière hétérogène d’une année sur l’autre
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 -->
 
 Le tome I de l’Évaluation des voies et moyens et le tome I du rapport économique, social et financier présentent également un bilan de l’exécution de la recette de TVA constatée en N-1, en identifiant notamment la contribution de l’évolution spontanée. Ces deux rapports peuvent également être complétés d’encadrés spécifiques portant soit sur la méthodologie d’évaluation de la recette de TVA, soit sur l’analyse détaillée de la recette une année donnée (par exemple, l’analyse des recettes de TVA en 2012 dans le RESF 2014).
 
@@ -1013,7 +966,6 @@ Les projets de lois de règlement présentent assez peu d’analyse de l’évol
 La comparaison de la prévision initiale de loi de finances avec la réalisation constatée en loi de règlement permet de déterminer la qualité brute de la prévision, avant prise en compte des facteurs d’évolution en cours d’année, principalement de nature conjoncturelle. La comparaison de la réalisation avec la dernière re-prévision de l’année (généralement dans le cadre de la loi de finances rectificative de décembre de l’année N) fait également apparaître des écarts parfois significatifs, quoique très inférieurs aux écarts avec la prévision de loi de finances.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 -->
 
 Figure 38 : Écarts de la prévision de recette brute de TVA par rapport à la réalisation constatée
 
@@ -1032,7 +984,6 @@ En 1992 et 1993, l’écart de la prévision a été particulièrement net, puis
 En 1996, la moins-value par rapport à la prévision initiale atteint 4,6 %, essentiellement en raison de la révision des hypothèses de croissance qui a conduit à minorer la recette attendue 45 La suppression du décalage d’un mois dans les remboursements de TVA récupérable a entrainé une moins-value d’environ 18 MdF.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 -->
 
 de l’extension en année pleine de la hausse de deux points du taux normal de TVA au 1er août 1995 (recette supplémentaire de 2,6 Md€1996).
 
@@ -1055,7 +1006,6 @@ Enfin, deux modifications de comportements des entreprises ont contribué à acc
 [^46]: 46 La mise en œuvre de la mensualisation du remboursement des crédits de TVA dans le cadre du plan de relance a permis aux entreprises qui ne disposaient pas d’un montant suffisant de TVA sur lequel imputer leur crédit de TVA de se le voir rembourser chaque mois, et non plus trimestriellement ou une fois par an comme c’était le cas auparavant. Ce phénomène a entraîné une moins-value de 6,5 Md€ de TVA budgétaire. De plus, face à des difficultés de trésorerie accrues, les entreprises qui, bien que créditrices vis-à-vis de l’État, ne demandaient pas de remboursements de leur crédit mais l’imputaient sur la TVA collectée en cours d’année, ont eu tendance à déposer des demandes de remboursement, afin d’optimiser leur trésorerie, ce qui a contribué à doubler le coût de de la mesure de relance par rapport à la prévision initiale.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 -->
 
 #### 2.1.2.3.2. Le « trou d’air » de 2012
 
@@ -1080,7 +1030,6 @@ L’exécution de la recette de TVA en 2012 ressort avec une élasticité de la 
 La loi de finances pour 2013 retenait un taux de croissance spontané des recettes fiscales de 2,6 %, soit une élasticité unitaire à la croissance du PIB en valeur. Cependant l’évolution spontanée ne comptait que pour à peine un tiers dans la totalité de la croissance des recettes fiscales eu égard à l’importance des mesures nouvelles. L’évolution spontanée de la recette de TVA était fondée sur une prévision de croissance des emplois taxables légèrement inférieure à celle du PIB de 2,3 % avec une élasticité unitaire.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 -->
 
 En exécution, l’évolution spontanée connaît une croissance de 1,4 Md€, en retrait de 1,7 Md€ par rapport à la prévision, qui s’explique, comme en 2012, par une progression ralentie des emplois taxables (+0,8 %) et par la contribution négative d’un effet de structure (augmentation de la consommation des emplois taxables soumis à un taux réduit). En outre, la recette nette de TVA subit le contrecoup de l’évolution spontanée négative de la TVA en 2012 avec un important écart de base. Comme en 2012, où 1Md€ de moins-value demeurait inexpliqué, 0,5 % de la croissance de la recette de TVA demeure non expliqué en 2013.
 
@@ -1101,7 +1050,6 @@ En outre, le rendement des mesures nouvelles a été mécaniquement réduit en r
 L’observation comparée des erreurs de prévision de la loi de finances initiale des recettes fiscales et de la TVA avec les erreurs de prévision de la croissance du PIB en valeur montre une corrélation nette – mais non parfaite – entre les écarts à la prévision de recettes et l’évolution de la conjoncture. Ceci s’explique aisément à la fois par la dynamique propre de fonctionnement de la TVA, qui taxe une partie substantielle des composantes du PIB, mais également par la nature macroéconomique du modèle de prévision de la TVA.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 -->
 
 Figure 39 : Comparaison des erreurs de prévision du PIB, de la recette nette de TVA et des autres
 
@@ -1172,7 +1120,6 @@ Pour autant, s’agissant de la TVA, l’évolution de la structure des emplois 
 [^47]: 47 L’élasticité négative de la TVA par rapport au PIB en 2008 s’explique à la fois par un effet prix lié au pic d’inflation constaté cette année-là, mais également par un décalage dans la diffusion des effets de la crise dans la structure économique de la TVA.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 -->
 
 En construction budgétaire, la prévision d’évolution spontanée de TVA est réputée avoir un coefficient d’élasticité unitaire à l’évolution des emplois taxables48. L’analyse des informations publiées dans les documents budgétaires montre en réalité que l’élasticité retenue est proche de l’unité sans être strictement unitaire. En 2009 et 2010, elle était respectivement de 1,8 et 1,6 pour tenir compte d’une sur-réaction des emplois taxables à la dégradation de la conjoncture, avant de revenir à l’unité en 2011, 2013 et 2014. La composante de la croissance spontanée qui s’écarte de la croissance des emplois taxables, comme en 2012, n’est pas explicitée dans les documents budgétaires. Elle peut relever soit d’un effet de structure implicite, soit résulter de l’inclusion à tort d’une partie du coût des mesures nouvelles dans l’évolution spontanée de la recette de TVA.
 
@@ -1189,7 +1136,6 @@ Source : projets de lois de finances et documents budgétaires annexés. Projets
 [^48]: 48 Cf. supra.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 -->
 
 Comme le présent rapport l’évoque supra (voir paragraphe 2.1.2.3.2), les recettes nettes de l’année 2012 constituent un « trou d’air », particulièrement visible au regard de l’évolution spontanée des recettes, qui est négative (-1,6 Md€, soit une moins-value de 5,4 Md€ par rapport à la prévision) et décorrélée de la croissance des emplois taxables (coefficient négatif d’élasticité de -0,87 en 2012). Le même constant peut être fait en 2014. La croissance des emplois taxables ne détermine pas nécessairement l’évolution spontanée de la TVA, et d’autres facteurs partiellement exogènes entrent en jeu.
 
@@ -1216,7 +1162,6 @@ En 2012 et 2013, les effets de structure, soit l’effet de déformation de la s
 Enfin, l’observation de l’évolution macroéconomique des facteurs de croissance spontanée de la TVA ne permet pas d’identifier les raisons d’une partie de l’écart avec la croissance des emplois taxables, qui représente -1,2 Md€ en 2012 et + 0,7 Md€ en 2013. Dans le Rapport sur l’évolution de l’économie nationale et sur les orientations des finances publiques, préparatoire au débat d’orientation des finances publiques de juin 2013, le gouvernement écarte les hypothèses d’explication avancées par la Cour des comptes (changements de comportement, consommation accrue sur Internet, phénomène de fraude) et estime que cet écart est dans la moyenne des écarts observés historiquement.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 -->
 
 #### 2.1.2.5. Sur longue période, l’élasticité de la recette de TVA à son assiette en valeur est unitaire
 
@@ -1233,7 +1178,6 @@ Quatre hypothèses d’assiettes imposables ont été définies par Lafféter et
 [^49]: 49 Quentin LAFFÉTER et Mathilde PAK, « Élasticités des recettes fiscales au cycle économique : étude de trois impôts sur la période 1979-2013 », INSEE, Direction des études et synthèses économique, document de travail, 2015. 50 L’évolution de l’activité est exprimée, dans l’étude, par le PIB hors impôts nets des subventions sur les produits (soit la valeur ajoutée au sens de la comptabilité nationale) de manière à éviter un calcul endogène puisque le PIB inclut la TVA. 51 En application de la loi d’Engel, la croissance économique a pu permettre aux ménages de consommer davantage, et davantage de biens supérieurs taxés au taux normal. Cette interprétation est cohérente avec l’évolution de la structure de consommation des ménages analysée par l’INSEE dans Cinquante ans de consommation en France (2009).
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 -->
 
 La première assiette prise en compte (A) est la valeur ajoutée économique, soit le PIB minoré des impôts sur les produits nets des subventions. La deuxième assiette (B) est composée de la consommation totale corrigée de la TVA. La troisième assiette (C) ajoute à la consommation totale corrigée de la TVA l’investissement public et privé hors taxe. La quatrième assiette (D) ajoute à la précédente les consommations intermédiaires avec les coefficients de pondération usuellement retenus pour estimer l’évolution spontanée de la TVA52.
 
@@ -1258,7 +1202,6 @@ Les conclusions de Lafféter et Pak identifient également un différentiel d’
 [^52]: 52 Fractions de la consommation finale des ménages, des consommations intermédiaires et de la formation brute de capital fixe.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 -->
 
 Figure 44 : Comparaison observé/simulé et erreur de prévision sur la TVA
 
@@ -1273,7 +1216,6 @@ Le développement des recettes du budget général et des dépenses fiscales ann
 [^53]: 53 Quentin LAFFÉTER et Mathilde PAK, « Élasticités des recettes fiscales au cycle économique : étude de trois impôts sur la période 1979-2013 », INSEE, Direction des études et synthèses économique, document de travail, 2015.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 -->
 
 Le modèle de la DG Trésor reconstitue en effet de manière statistique la recette théorique de TVA en fonction des produits et des agents observés dans la comptabilité nationale54. Pour 2014, cette recette nette théorique est de 163,16 Md€. Elle peut être décomposée à la fois par taux et par secteurs de la comptabilité nationale.
 
@@ -1299,7 +1241,6 @@ Le taux normal, qui représente environ 65 % de l’assiette taxable de TVA55, a
 [^54]: 54 La présentation du modèle de la DG Trésor est réalisée dans le rapport particulier n° 3 consacré à l’incidence économique de la TVA, ainsi que dans la partie 2.1.1.1 du présent rapport. 55 Jean-Alain ANDRIVON, « La taxe sur la valeur ajoutée dans l’Union européenne », Trésor-Eco, n° 148, mai 2015.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 -->
 
 Figure 46 : Décomposition de la recette budgétaire de TVA nette par taux et par secteurs de
 
@@ -1335,7 +1276,6 @@ Comme le relève le rapport particulier n° 3 relatif à L’incidence économiq
 [^56]: 56 Voir Charlotte GEAY, L’incidence économique de la TVA. Rapport particulier n° 3 du Conseil des prélèvements obligatoires, mai 2015.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 -->
 
 ### 2.3. Dix taux de TVA sont applicables en France
 
@@ -1369,7 +1309,6 @@ La mesure d’augmentation du taux normal de TVA avait pour objectif de compense
 [^57]: 57 Le 12e mois de la recette de ce taux en 2012 a été rattaché à 2013 en comptabilité budgétaire. 58 Cf. infra. 59 Le solde du financement de la mesure devait être assuré par l’augmentation de 2 points du taux de la CSG sur les revenus du patrimoine et les produits de placement, soit 2,6 Md€ affectés à la CNAF.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 -->
 
 Besson sur la TVA sociale en septembre 2012). De plus, elle conduisait à fixer le taux normal de la TVA au niveau de la moyenne européenne, dans un contexte d’augmentation assez générale de son barème dans les États européens.
 
@@ -1394,7 +1333,6 @@ La présentation de l’assiette des différents taux en vigueur est détaillée
 [^60]: 60 Transfert de recette de TVA sectorielle sur les produits pharmaceutiques, les fournisseurs de tabacs, les lunettes, les équipements médicaux, les généralistes, les hôpitaux, les EHPAD, les ambulances. Cf. supra. 61 L’amendement gouvernemental prévoyait de ramener de taux réduit de 5,5 % à 5 %. Il a été maintenu à 5,5 % de manière à réduire l’incidence budgétaire du passage à taux réduit des entrées de cinéma et des travaux de performance énergétique.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 -->
 
 #### 2.3.2. Six taux territoriaux spécifiques sont applicables en Corse et en outre-mer
 
@@ -1417,7 +1355,6 @@ Les autres produits non expressément mentionnés à l’article 297 du code gé
 [^62]: 62 Si elle en a fait planer la menace, la Commission n’a jamais intenté un recours en manquement contre la France sur cette question. Voir le rapport particulier n° 1 sur Le cadre juridique de la taxe sur la valeur ajoutée. 63 Taux normal particulier pour les communes de Jungholz et de Mittelberg en Autriche (article 104) ; taux inférieurs aux taux continentaux pour les territoires portugais des Açores et de Madère (article 105) ; décotes jusqu’à 30 % de taux pour les îles grecques Lesbos, de Chios, de Samos, du Dodécanèse, des Cyclades et dans les îles de Thassos, des Sporades du Nord, de Samothrace et de Skyros (article 120) ; dérogations de taux pour les péages sur les ponts aux alentours de Lisbonne (article 105) et pour les bouteilles de GPL à Chypre (article 104 bis). 64 L'eau et les boissons non alcooliques ; les livres y compris leur location ; les produits destinés à l'alimentation humaine à l'exception : - des produits de confiserie, - des chocolats et de tous produits composés contenant du chocolat ou du cacao (toutefois, le chocolat, le chocolat de ménage, le chocolat de ménage au lait, les fèves de cacao et le beurre de cacao sont admis au bénéfice du taux de 2,10 %) ; - des margarines et graisses végétales ; - du caviar ; etc. 65 La liste des biens livrés en Corse ou des services délivrés en Corse visés au 2° de l’article 297 du code général des impôts est développée au Bulletin officiel des finances publiques : http://bofip.impots.gouv.fr/bofip/903-PGP.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 -->
 
 Le tome II de l’Évaluation des voies et moyens annexé au projet de loi de finances pour 2015 évalue la dépense fiscale afférente aux taux particuliers en vigueur en Corse à 235 M€. Cette dépense fiscale a été jugée inefficace en 2011 par le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales présidé par Henri Guillaume66, essentiellement parce qu’elle n’est pas susceptible d’exercer des effets perceptibles sur le développement économique de la Corse, tant sur le plan des investissements que sur celui de la création d’emplois.
 
@@ -1440,7 +1377,6 @@ Le taux super réduit est fixé à 1,05 %. Il s’applique, comme le taux super 
 [^66]: 66 Rapport du Comité d’évaluation des dépenses fiscales et des niches sociales présidé par Henri Guillaume, 2011. L’évaluation des dépenses fiscales relatives à la Corse est présentée de manière synthétique dans le rapport principal et détaillée dans l’annexe J. 67 Sont également exclus de l’application de la directive TVA les territoires suivants : le Mont Athos (Grèce) ; les îles Canaries (Espagne) ; les îles Åland (Finlande) ; les îles Anglo-Normandes (Royaume-Uni). En outre, la directive TVA ne s’applique également pas à des territoires ne faisant pas partie du territoire douanier de la Communauté : l’île d'Helgoland (Allemagne) ; le territoire de Büsingen (Allemagne) ; Ceuta (Espagne) ; Melilla (Espagne) ; Livigno (Italie) ; Campione d'Italia (Italie) ; les eaux italiennes du lac de Lugano (Italie). 68 Le logement évolutif social constitue le principal outil d’aide à l’accession à la propriété dans les départements d’outre-mer, les autres dispositifs métropolitains (prêt social de location-accession, prêt à taux zéro renforcé) n’y ayant été étendus que tardivement. Le dispositif est notamment financé par l’Agence française de développement.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 -->
 
 Figure 49 : Historique de l’évolution du taux normal de TVA en Guadeloupe, Martinique
 
@@ -1490,7 +1426,6 @@ Le régime juridique de l’octroi de mer est fixé par la décision n° 940/201
 [^69]: 69 Le code général des impôts (articles 295 et s.) prévoit l’existence d’exonérations relatives à la Guyane, même si la TVA n’est pas applicable à ce département d’outre-mer (article 294 du CGI).
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 -->
 
 La base d’imposition est constituée par la valeur en douane des marchandises au lieu d’introduction, ou par le prix hors TVA et hors accises des marchandises lorsqu’il s’agit de livraison à titre onéreux par des personnes qui y exercent des activités de production.
 
@@ -1517,7 +1452,6 @@ En réalité, la suppression de l’octroi de mer et son remplacement par une ex
 La vertu protectrice de l’économie locale, qui est parfois avancée pour justifier l’existence de l’octroi de mer, demeure très discutée. En effet l’Inspection générale des finances estime que l’octroi de mer entraine une fermeture des économies locales, une faible concurrence et un effet de long terme sur les prix.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 -->
 
 Évaluation des effets économiques de l’octroi de mer
 
@@ -1532,7 +1466,6 @@ La dépense fiscale de TVA afférente à l’outre-mer paraît donc, en premièr
 [^70]: 70 La mission d’évaluation approfondie des dépenses fiscales outre-mer de l’Inspection générale des finances évaluait la dépense fiscale associée à la non-applicabilité de la TVA en Guyane entre 140 et 180 M€ en 2008.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 -->
 
 TVA outre-mer est supérieure d’au moins 200 M€ à celle présentée dans l’annexe à la loi de finances71.
 
@@ -1555,7 +1488,6 @@ Le taux normal de TVA en France se situe désormais, en 2015, en deçà de la mo
 [^71]: 71 En outre, deux assiettes de taux particulier en outre-mer ne sont pas considérées comme des dépenses fiscales dans le tome II des voies et moyens et ne sont donc pas évaluées : 1) le taux réduit dans les DOM (2,1%) sur les travaux de construction de logements évolutifs sociaux, financés dans les conditions prévues par arrêté interministériel en application des articles L. 301-1 et L. 301-2 du code de la construction et de l'habitation et facturés aux personnes physiques accédant directement à la propriété à titre de résidence principale et qui concourent à la production ou à la livraison d'immeubles au sens du I de l'article 257 du CGI ; 2) Taux réduit dans les DOM (2,1%) sur les ventes de logements évolutifs sociaux mentionnés au a du 296 ter et qui entrent dans le champ d'application du I de l'article 257, lorsque l'acquéreur bénéficie pour cette acquisition des aides de l'État dans les conditions prévues par l’arrêté.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 -->
 
 (20,8 %). Le taux médian de l’Union européenne est de 21 % en 2015. La moyenne OCDE (19,2 %) est très légèrement inférieure au taux normal français, en raison de taux de TVA très inférieurs dans les États non européens de l’OCDE.
 
@@ -1601,7 +1533,6 @@ La France a ainsi le cinquième taux nominal normal de TVA le plus faible au sei
 [^72]: 72 Jusqu’en 2015, le taux normal de TVA était fixé à 15 % au Luxembourg, soit le minimum autorisé.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 -->
 
 Alors que la France présentait historiquement un niveau élevé de taux nominaux de TVA, le différentiel de taux avec les autres pays européens s’est progressivement réduit dans les années 1990, pour rattraper le niveau français dans les années 2000. Hormis la hausse de deux points en 1995, la France a très faiblement mobilisé la TVA pour financer ses déficits publics, à l’inverse de la plupart des autres pays.
 
@@ -1626,7 +1557,6 @@ Le XIXe rapport du Conseil des impôts sur la TVA estimait en 2001 qu’une harm
 [^73]: 73 Pour des développements plus complets sur la hausse de trois points du taux normal de TVA en Allemagne en 2009, se reporter au rapport particulier n° 4 sur La TVA comme instrument de politique économique.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 -->
 
 Quatorze ans après ce rapport, il y a lieu de constater que la convergence des taux a pourtant progressé dans les faits : la dispersion des différents taux nationaux s’est globalement resserrée dans un corridor de 7 points, entre 19 et 25 %74.
 
@@ -1645,7 +1575,6 @@ Entre 2000 et jusqu’à la crise de 2008-2009, les modifications de taux normal
 74En excluant les deux extrêmes : le Luxembourg (dont le taux est faible en raison d’un fort rendement de TVA sur les consommations des non-résidents) et la Hongrie (taux de 27 %). 75 Voir également supra. 76 Voir le rapport particulier n° 1 sur Le cadre juridique de la taxe sur la valeur ajoutée : en application d’un accord politique, consacré en dernier lieu par des conclusions du Conseil Ecofin du 7 décembre 2010, valable pour la période du 1er janvier 2011 au 31 décembre 2015, les États membres se sont engagés à ne pas appliquer un taux normal supérieur de plus de dix points au taux normal minimal, soit 25%
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 -->
 
 Cependant deux exemples d’augmentations importantes des taux dans la période avant-crise peuvent être relevés. L’Allemagne a ainsi mobilisé la TVA en 2009 à des fins de consolidation budgétaire et d’allègement du coût du travail (Cf. supra). Le Portugal a procédé de même, mais en deux temps, en relevant de 4 points le taux normal entre 2002 et 2005, pour le porter à 21 %. Ces deux augmentations avaient pour but de redresser les finances publiques de ce pays alors que le Portugal était en procédure de déficit public excessif, puis de participer au financement de la sécurité sociale et des régimes de retraite77.
 
@@ -1662,7 +1591,6 @@ Cette hausse concerne moins les États d’Europe du Nord qui disposaient déjà
 [^77]: 77 Haut conseil du financement de la protection sociale, Analyse comparée des modes de financement de la protection sociale en Europe, novembre 2014.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 -->
 
 Figure 55 : Augmentation moyenne des taux nominaux normaux de TVA en Europe par zones
 
@@ -1681,7 +1609,6 @@ La mobilisation de la TVA semble, en première lecture, profondément conjonctur
 [^78]: 78 Au sens de la présente figure, les zones géographiques sont définies ainsi : Europe occidentale : Irlande, Royaume-Uni, Autriche, Luxembourg, Pays-Bas, Belgique, Allemagne, France. Europe du Nord : Suède, Finlande, Danemark. Europe du Sud : Portugal, Espagne, Italie, Chypre, Malte, Grèce. Europe centrale et orientale : Croatie, Bulgarie, Roumanie, Lituanie, Estonie, Lettonie, Hongrie, Pologne, Slovénie, Slovaquie, République tchèque.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 -->
 
 Cependant, l’Italie envisage toujours une hausse importante de 2 points en 2016 (de 22 à 24 %) et de 1 point en 2017 (de 24 à 25 %) du taux normal, ainsi que des taux réduits suivant la même proportion. De même, le relèvement de 8 % à 10 % de la TVA au Japon, initialement prévu le 1er octobre 2015, est reporté au 1er avril 2017, même si cette augmentation prévue souffre de sa faible acceptabilité politique et sociale.
 
@@ -1700,7 +1627,6 @@ La mobilisation de la TVA comme instrument de financement des politiques économ
 Le taux moyen pondéré de TVA, qui correspond au rapport entre les recettes de TVA et l’assiette effectivement assujettie à la TVA s’établit 15,4 % en 2014 selon les estimations statistiques exploitées par la DG Trésor80. Ce taux moyen pondéré est parmi les plus faibles en 79 Olivier PASSET, « Concurrence fiscale en Europe : la relance des hostilités », Xerfi synthèse n° 4, décembre 2013. 80 Jean-Alain ANDRIVON, « La taxe sur la valeur ajoutée dans l’Union européenne », Trésor-Eco, n° 148, mai 2015.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 -->
 
 Europe, la France étant suivie de l’Espagne (qui met en œuvre d’importantes dépenses fiscales sur la TVA, cf. infra), de Malte, de Chypre et du Luxembourg (qui a un taux nominal très faible et dont l’assiette bénéficie fortement des consommations des non-résidents).
 
@@ -1719,7 +1645,6 @@ La France présente également un taux réduit moyen pondéré faible (5,7 % en 
 [^81]: 81 Jean-Alain ANDRIVON, « La taxe sur la valeur ajoutée dans l’Union européenne », Trésor-Eco, n° 148, mai 2015.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 -->
 
 Figure 58 : Taux réduit moyen pondéré dans l’Union européenne en 2013
 
@@ -1740,7 +1665,6 @@ D’un point de vue historique, on observe une dégradation du taux effectif de 
 [^82]: 82 Jean-Alain ANDRIVON, « La taxe sur la valeur ajoutée dans l’Union européenne », Trésor-Eco, n° 148, mai 2015.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 -->
 
 Figure 59 : Évolution du taux effectif de TVA (analyse sur la consommation effective territoriale)
 
@@ -1757,7 +1681,6 @@ L’écart de TVA entre le taux effectif et le taux nominal normal atteint 7 poi
 À la différence de l’impôt sur le revenu ou de l’impôt sur les sociétés, les mesures annuelles relatives à la TVA sont assez peu nombreuses et ont, hormis l’incidence des mesures générales de taux, des mesures de transfert et de périmètre, une ampleur budgétaire globalement limitée au regard de la recette totale de la TVA. Depuis 2000, il existe cependant trois exceptions qui ont eu une incidence supérieure à 1 Md€ : l’application du taux réduit de TVA aux travaux de rénovation des logements anciens en 2000, l’application du taux réduit de TVA sur la restauration en 2009 et l’application du taux normal aux abonnements triple play en 2011.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 -->
 
 Figure 60 : Incidences des mesures de TVA (incidence en année pleine) par type de mesures (en
 
@@ -1792,7 +1715,6 @@ Depuis la fin des années 1990, la France a été à l’origine de deux modific
 Ces mesures, qui ont été mises en œuvre très rapidement en France, poursuivaient deux objectifs principaux de soutien de l’emploi dans les secteurs concernés et de lutte contre le travail non déclaré. Elles devaient également contribuer à une baisse des prix des services affectés par la baisse de TVA. Le rapport particulier n° 4 relatif à La TVA comme instrument de politique économique présente un bilan économique de la mise en œuvre de ces mesures en
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 -->
 
 France. Sur la période 2000-2015, ces deux mesures ont eu une incidence négative très forte sur la recette de TVA, alors que les autres mesures, à l’exception de l’application du taux normal aux abonnements triple play en 2011, ont eu une incidence modeste sur le rendement de la TVA.
 
@@ -1809,7 +1731,6 @@ L’article 5 de la loi de finances pour 2000 a en effet soumis au taux réduit 
 La loi n° 2009-888 du 22 juillet 2009 de développement et de modernisation des services touristiques a appliqué, à compter du 1er juillet 2009, le taux réduit de 5,5 % au secteur de la restauration. Le taux applicable à ce secteur a été porté à 7 % au 1er janvier 2012 et à 10 % au 1er janvier 2014. Évaluée initialement à 3 Md€ en année pleine, cette mesure a représenté une dépense fiscale de 3,3 Md€ jusqu’en 2011, son incidence sur le rendement de la TVA se réduisant en raison de l’application du taux intermédiaire à ce secteur. Elle atteint 2,46 Md€ en exécution 2014.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 -->
 
 Outre ces deux mesures qui pèsent environ 6 Md€ sur la recette de la TVA en 2015, d’autres mesures budgétairement plus modestes grèvent le rendement de la TVA. Il s’agit de mesures destinées à soutenir économiquement tel ou tel secteur par l’application du taux réduit.
 
@@ -1830,7 +1751,6 @@ La dépense fiscale de TVA rapportée à la recette nette (12,5 % en 2015) appar
 [^83]: 83 Le tome II de l’évaluation des voies et moyens ne ventile pas toutes les dépenses fiscales entre IR et IS, notamment celles relatives aux bénéfices industriels et commerciaux, aux bénéfices non commerciaux et aux bénéfices agricoles. L’évaluation du crédit d’impôt recherche et du crédit d’impôt compétitivité emploi n’est ainsi pas ventilée entre IR et IS.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 -->
 
 Figure 62 : Utilisation des dépenses fiscales par principaux impôts en 2015
 
@@ -1861,7 +1781,6 @@ Les dix premières dépenses fiscales en montant représentent 86 % de la totali
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 -->
 
 #### 2.5.3. Depuis 2001, le montant des dépenses fiscales de TVA a progressé de 4,4 % par an en moyenne
 
@@ -1896,7 +1815,6 @@ Figure 64 : Évolution du nombre et du montant des dépenses fiscales relatives 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 -->
 
 La faible progression du nombre de dépenses fiscales sur la période 2006-2015 masque en réalité une forte augmentation de leur montant, puisque leur coût moyen a plus que doublé entre 2001 (204 M€) et 2015 (435 M€), notamment en raison de la création de quelques dépenses fiscales nouvelles très importantes sur la période, dont l’application du taux réduit (puis du taux intermédiaire) sur la restauration en 2009.
 
@@ -1928,7 +1846,6 @@ Les mesures de territorialité concernent les régimes spécifiques applicables 
 [^84]: 84 La différence d’évaluation entre le tome II de l’Évaluation des voies et moyens et le CPO tient à l’application du taux normal (pour le CPO) comme norme fiscale de référence pour évaluer le coût de la dépense fiscale.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 -->
 
 Encadré 6 : L’utilisation de la TVA comme instrument de subvention à l’investissement : la TVA non
 
@@ -1953,7 +1870,6 @@ L’analyse du rattachement principal des dépenses fiscales de TVA aux missions
 La principale dépense fiscale rattachée à la mission Économie est le taux de 10 % accordé à la restauration sur place (2,49 Md€), le solde étant constitué par deux taux réduits en faveur des hôtels et des campings (0,835 Md€). La mission Santé regroupe essentiellement le taux de 2,1 % sur les médicaments remboursables pour 2,46 Md€ selon le gouvernement et 5,56 Md€ selon le rapporteur particulier du CPO.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 -->
 
 <!-- tableau id=p086-t089 pages=86 -->
 - **Titre** : Figure 66 : Rattachement des dépenses fiscales de TVA aux missions de la LFI 2015
@@ -1986,7 +1902,6 @@ Les trois missions Culture, Médias, livre et industries culturelles et Avances 
 Pour deux missions, Justice et Relations avec les collectivités territoriales, la dépense fiscale de TVA représente la totalité des dépenses fiscales rattachées à ces missions. Pour la mission Justice, il s’agit du régime de franchise de base pour les avocats et les avocats au Conseil d’État et à la Cour de cassation. Pour la mission Relations avec les collectivités territoriales, il s’agit de l’application du taux intermédiaire de 10 % aux prestations de déneigement des voiries publiques.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 -->
 
 #### 2.5.6. La liste des dépenses fiscales relatives à la TVA manque de cohérence et n’est pas exhaustive
 
@@ -2003,7 +1918,6 @@ Le critère déterminant retenu pour le classement en dépense fiscale est le ca
 À l’inverse, les mesures qui sont considérées comme de portée générale en tendant à alléger la charge fiscale ou à favoriser l’égal accès de tous aux produits taxés ne sont pas considérées comme des dépenses fiscales. Ainsi l’application d’un taux réduit sur les médicaments ou sur l’alimentation relève d’une logique générale et redistributive. En s’appuyant sur les critères définis par le XXIe rapport du Conseil des impôts sur la fiscalité dérogatoire en 2003, ne sont également pas considérées comme dépenses fiscales certaines mesures, comme celles relatives au taux réduit sur les livres ou encore les services de transport public. La logique de classement telle que présentée dans le tome II de l’Évaluation des voies et moyens peut être résumée dans le logigramme suivant.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 -->
 
 Logigramme de classement des dépenses fiscales de TVA selon les définitions de l’Évaluation
 
@@ -2022,7 +1936,6 @@ Source : Projet de loi de finances pour 2015, Évaluation des voies et moyens, t
 Or la liste des dépenses fiscales relatives à la TVA publiée dans le tome II de l’Évaluation des voies et moyens semble manquer de cohérence au regard de ces critères. En particulier, la ligne de partage entre les mesures à portée générale et les mesures sectorielles/comportementales semble particulièrement floue. Un certain nombre de mesures classées en dépenses fiscales ne paraît pas fondamentalement se distinguer de la plupart des autres qui ne sont pas classées en dépenses fiscales. Ainsi le taux réduit de 5,5 % sur les spectacles (non classé en dépenses fiscales) ne se distingue pas de l’application du taux super réduit de 2,1 % pour les 140 premières représentations de ces mêmes spectacles (classé en dépense fiscale) en termes de soutien sectoriel à la création. De même, l’application du taux réduit de 2,1 % sur le logement social en Guadeloupe, Martinique et Réunion (non classé en dépense fiscale) ne se distingue pas de l’application des taux de 5,5 % et de 10 % en métropole sur logement social (classé en dépense fiscale) en termes de soutien sectoriel au logement social, alors même que le taux réduit de 2,1 % sur le logement défiscalisé outre-mer est classé en dépense fiscale. La même contradiction peut encore être relevée pour le taux réduit sur les livres (non classé en dépense fiscale) alors que le taux super réduit sur la presse est classé en dépense fiscale, ou encore pour le taux intermédiaire sur les rémunérations de prestations versées par les collectivités territoriales aux gestionnaires de réseaux d’assainissement (non classé en dépenses fiscales), alors que le taux intermédiaire sur la rémunération par les collectivités territoriales des prestations de déneigement est classé en dépense fiscale.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 -->
 
 Figure 67 : Principales mesures de taux réduits qui ne sont pas assimilées à des dépenses fiscales et
 
@@ -2065,7 +1978,6 @@ Figure 67 : Principales mesures de taux réduits qui ne sont pas assimilées à 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 -->
 
 <!-- tableau id=p090-t242 pages=90-92 -->
 - **Titre** : Figure 68 : Principales mesures sectorielles d’exonérations de TVA non classées en dépenses fiscales
@@ -2142,7 +2054,6 @@ Figure 67 : Principales mesures de taux réduits qui ne sont pas assimilées à 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 -->
 
 La question de l’exhaustivité de la liste des dépenses fiscales se pose également pour certaines modalités de calcul de l’assiette, qu’il s’agisse des exonérations ou des franchises en base.
 
@@ -2153,7 +2064,6 @@ Les modalités de calcul de l’évaluation des dépenses fiscales liées à des
 Cette diversité des normes de référence n’est pas compréhensible et ne peut conduire qu’à minorer l’évaluation des dépenses fiscales. Le principe de la norme de référence devrait ainsi être le taux normal, le choix d’un taux réduit devrait constituer une exception motivée dans le tome II de l’Évaluation des voies et moyens. L’évaluation des dépenses fiscales au Royaume-Uni se fait ainsi sur la base d’une norme de référence unique, qui est l’application du taux normal de TVA85. Cette même référence, qui est l’application du taux normal de 21 %, est également retenue en Espagne86.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 -->
 
 Le recensement et l’évaluation des dépenses fiscales afférentes à la TVA mériteraient ainsi d’être revus. Si les mesures dérogatoires concernant l’exonération de produit ou la franchise de base d’un secteur sont aisément qualifiables de dépenses fiscales, la qualification de l’application de taux réduits est plus complexe.
 
@@ -2176,7 +2086,6 @@ Une première évaluation du coût budgétaire des mesures dérogatoires (dépen
 [^85]: 85 HM Treasury, « Estimated costs of the principal tax expenditure and structural reliefs, 2013-2014 and 2014-2015 (2015) : « All the cost estimates relating to VAT are based on the actual standard rate of VAT that applied in the relevant period ». 86 Proyecta de Presupuestos generales del estado, Memoria de beneficios fiscales para 2015.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 -->
 
 - Enfin, plusieurs autres mesures dérogatoires relatives à la TVA ne font l’objet d’aucun chiffrage, notamment la plupart des dispositifs sectoriels d’exonération. Cette absence d’évaluation constitue donc un facteur majorant de l’évaluation du coût des mesures dérogatoires relatives à la TVA.
 
@@ -2214,7 +2123,6 @@ En application de l’article 12 de la loi de programmation des finances publiqu
 [^87]: 87 La mission d’évaluation approfondie des dépenses fiscales outre-mer de l’Inspection générale des finances évaluait la dépense fiscale associée à la non-applicabilité de la TVA en Guyane entre 140 et 180 M€ en 2008.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 -->
 
 Ce rapport a passé en revue 48 dépenses fiscales relatives à la TVA représentant 13,96 Md€89. Suivant la méthodologie d’évaluation, le comité a précisément évalué 27 dépenses fiscales pour un montant de 4,27 Md€ et a considéré que 13 dépenses fiscales représentant 2,69 Md€ étaient peu ou pas efficaces (notation de 0 ou de 1), tandis que 7 représentant 1,22 Md€ étaient jugées efficaces (note de 3).
 
@@ -2241,7 +2149,6 @@ Les dépenses fiscales notées 0 (inefficaces) et 1 (peu efficaces) représenten
 [^88]: 88 La méthodologie détaillée d’évaluation est présentée en annexe II du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales. 89 Plusieurs dépenses fiscales recensées par le rapport Guillaume ont été supprimées ou ont disparu de la liste des dépenses fiscales : 700101 Régime de la suspension de la taxe pour les opérations effectuées sur le plateau continental ; 730209 Taux de 5,5 % applicable aux prestations réalisées par les avocats et les avoués dans le cadre de l’aide juridictionnelle.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 -->
 
 #### 2.5.9. La comparaison internationale des dépenses fiscales relatives à la TVA est délicate et incertaine
 
@@ -2254,7 +2161,6 @@ La seconde difficulté tient à la disponibilité des données. Hormis la recens
 [^90]: 90 Le rapport d’évaluation des dépenses fiscales et sociales spécifiques à l’outre-mer (annexe G du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales) a cependant évalué quelques mesures dérogatoires relatives à la TVA non classées comme dépenses fiscales dans le tome II de l’évaluation des voies et moyens. 91 Parmi les dépenses fiscales analysées par l’OCDE en 2010, seuls cinq pays outre la France identifient les dépenses fiscales relatives à la TVA : la Corée, l’Espagne, les Pays-Bas, l’Allemagne et le Canada. 92 Pour les pays d’Amérique latine, voir Miguel Pecho Trigueros, « Gastos tributarios en América Latina: 2008-2012 », Centro interamericano des administraciones tributarias – CIAT (2014).
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 -->
 
 <!-- tableau id=p097-t089 pages=97 -->
 - **Titre** : Figure 71 : Poids des dépenses fiscales relatives à la TVA en part de recette nette et en part de PIB
@@ -2286,7 +2192,6 @@ En Suède, les dépenses fiscales sont présentées annuellement dans un rapport
 [^93]: 93 Pour l’exercice budgétaire 2014-2015, les dépenses fiscales liées à l’application du taux réduit représentent 5,1 Md£ ; celles relatives à l’application du taux zéro atteignent 41,4 d£.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 -->
 
 En Espagne, le projet de loi de finances présente une annexe très détaillée (Memoria de beneficios fiscales) rappelant la méthodologie d’évaluation des recettes fiscales, des dépenses fiscales, et présentant par type d’outil et par destination l’évaluation des dépenses fiscales associées à chaque impôt. Cette évaluation est fondée sur la comparaison avec une norme fiscale de référence qui est l’application du taux normal de TVA. Elle ne détaille cependant pas la dépense fiscale associée à chacune des mesures dérogatoires, l’évaluation étant présentée par outils : exonérations (7,45 Md€ en 2015) ; taux réduit (7,80 Md€ en 2015) ; taux super réduit (3,13 Md€ en 2015). Ce document présente également une évaluation des dépenses fiscales par objectif de politique publique.
 
@@ -2303,7 +2208,6 @@ Selon l’évaluation du rapporteur particulier du CPO, les dépenses fiscales d
 [^94]: 94 Sweden Ministry of Finance, « Measuring and evaluating tax expenditures : the experience of Sweden », ECFIN taxation workshop (2013). 95 Miguel Pecho Trigueros, « Gastos tributarios en América Latina: 2008-2012 », Centro interamericano des administraciones tributarias – CIAT (2014). 96 Les autres dépenses fiscales correspondent à des modalités de gestion des crédits de TVA, de reports et de remboursements.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 -->
 
 Figure 72 : Les dépenses fiscales de TVA au Royaume-Uni, en Italie, en Espagne et en France au
 
@@ -2335,7 +2239,6 @@ L’article 10 de la loi organique relative aux lois de finances (LOLF) retient 
 [^97]: 97 Voir le rapport particulier n° 1 sur Le cadre juridique de la TVA. 98 Article 10 de la LOLF : « Les crédits relatifs […] aux remboursements, restitutions et dégrèvements […] ont un caractère évaluatif. Ils sont ouverts sur des programmes distincts des programmes dotés de crédits limitatifs. Les dépenses auxquelles s'appliquent les crédits évaluatifs s'imputent, si nécessaire, au-delà des crédits ouverts. Dans cette hypothèse, le ministre chargé des finances informe les commissions de l'Assemblée nationale et du Sénat chargées des finances des motifs du dépassement et des perspectives d'exécution jusqu'à la fin de l'année. Les dépassements de crédits évaluatifs font l'objet de propositions d'ouverture de crédits dans le plus prochain projet de loi de finances afférent à l'année concernée. Les crédits prévus au premier alinéa ne peuvent faire l'objet ni des annulations liées aux mouvements prévus aux articles 12 et 13 ni des mouvements de crédits prévus à l'article 15 ».
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 -->
 
 Les remboursements de crédits de TVA, qui sont exécutés sur le programme 200 – Remboursements et dégrèvements d’impôts d’État, ont atteint 49,58 Md€ en 2014, soit 26,4 % de la recette brute.
 
@@ -2371,7 +2274,6 @@ Le tableau ci-dessus fait apparaître deux années atypiques sur l’évolution 
 Le volet fiscal du plan de relance de l’économie en 2009 incluait la modification des règles de remboursement des crédits de TVA par l’administration fiscale, ceux-ci devenant mensuels au lieu d’être trimestriels ou mensuels. Cette mesure destinée à améliorer la trésorerie des entreprises a été mise en œuvre dès février 2009 pour les crédits de TVA constitués en janvier 2009. Initialement évaluée dans le projet de loi de finances pour 2009 à 3,5 Md€, elle a représenté un coût final de 6,5 Md€99, qui a nettement renforcé le poids relatif des remboursements de TVA par rapport à la recette brute et a contribué à dégrader la recette nette. La pérennisation de cette mesure a conduit à réduire le montant des remboursements de crédits de TVA en 2010.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 -->
 
 La comparaison internationale du niveau des remboursements des crédits de TVA dans le total de la TVA brute se heurte à la disponibilité des données. Cependant, pour les trois pays européens pour lesquels des données ont été recueillies auprès des attachés fiscaux, la part des remboursements des crédits de TVA est légèrement plus élevée qu’en France : elle est de 41,2 % au Royaume-Uni pour l’année fiscale 2013-2014, de 31,1 % en 2013 et 30,8 % en 2014 au Luxembourg et de 34,1 % en 2013 en Belgique.
 
@@ -2386,7 +2288,6 @@ Source : Lois de règlement. Calcul et présentation du rapporteur. La dynamique
 [^99]: 99 La Cour des comptes, dans son rapport sur La mise en œuvre du plan de relance de l’économie française de juillet 2010, estime que l’écart de coût de la mesure avec l’évaluation initiale relève de modifications de comportement non anticipée de la part des PME : « le comportement des entreprises a été différent selon leur taille. En l’espèce, les grands groupes ont toujours privilégié le remboursement du crédit de TVA plutôt que l’imputation sur échéance future, et ce afin d’optimiser leur trésorerie. La mensualisation n’a donc pas fondamentalement changé leurs habitudes, mais simplement conduit à une accélération des remboursements. En revanche les PME, qui pour leur part ne disposent généralement pas de fonctions financières développées, avaient pour habitude d’attendre que leur crédit de TVA atteigne un montant significatif pour en demander le remboursement. La crise économique et la raréfaction des lignes de crédits bancaires ont clairement changé la donne, en incitant bon nombre de PME à privilégier des demandes rapides de remboursement. La hausse des demandes en 2009 s’explique essentiellement par ce phénomène propre aux PME ».
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 -->
 
 De manière beaucoup plus structurelle, le mécanisme d’exonération de TVA pour les exportations est également de nature à générer des situations de crédits de TVA pour les entreprises exportatrices. En mettant en relation le profil de croissance des remboursements et dégrèvements et celui des exportations en valeur, on peut en effet constater une relation forte entre les deux trajectoires, avec un effet de décalage calendaire entre les exportations et les remboursements de crédits de TVA.
 
@@ -2405,7 +2306,6 @@ La prévision de la recette de TVA fait appel à un modèle de simulation utilis
 En moyenne les écarts entre la prévision initiale de la loi de finances et la réalisation dépassent rarement les +/- 5 %. Cependant, l’analyse détaillée des écarts à la prévision montre quelques écarts beaucoup plus nets qui tiennent en grande partie à l’évolution de l’activité en cours d’exercice, mais également à des sous-estimations initiales de coût des mesures nouvelles. Cependant, l’évolution de la conjoncture et de l’assiette des emplois taxables ne détermine pas strictement l’évolution spontanée de la recette de TVA, puisque le coefficient d’élasticité de la recette avec ces évolutions peut s’écarter assez nettement de l’unité, voire même être négatif comme en 2012 et en 2014. Pour autant, en s’appuyant sur les conclusions de Lafféter et Pak (2015) sur longue période, l’élasticité de la recette de la TVA à son assiette d’emploi taxable apparaît unitaire en valeur, mais supérieure en 1 en cas de choc sur l’activité.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 -->
 
 L’impôt sur le revenu et l’impôt sur les sociétés ont des coefficients d’élasticité au PIB en volume supérieurs à celui de la TVA, ce qui les rend plus sensibles à un choc d’activité que la TVA, et donc moins aisément prévisibles.
 
@@ -2422,7 +2322,6 @@ Cependant la liste et la valorisation des dépenses fiscales relatives à la TVA
 Les remboursements de crédits de TVA connaissent une dynamique d’augmentation plus forte que celle de la recette nette. Ceci peut s’expliquer par la croissance de la valeur des exportations (exonérées de TVA) plus forte que celle des emplois taxables.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 -->
 
 ## 3. Le potentiel de rendement de la taxe sur la valeur ajoutée pourrait être optimisé
 
@@ -2443,7 +2342,6 @@ Le rapport prévu par l’article 25 de la loi n° 2014-1655 du 29 décembre 201
 [^100]: 100 Rapport spécial n° 6/98 relatif au bilan du système des ressources fondées sur la TVA et le PNB. 101 Voir par exemple Michael KEEN, “The anatomy of the VAT”, IMF working paper, 2013. 102 Voir notamment en synthèse Consumption tax trends 2014, OCDE, 2014. 103 Reckon, « Study to quantify and analyse the VAT gap in the EU-25 Member States », European Commission, DG Taxation and Customs Union, 2009; CASE – CPB Netherlands, « Study to quantify and analyse the VAT Gap in the EU-27 Member states » commissionned by the European Commission (DG TAXUD), 2013
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 -->
 
 Un premier indicateur détermine l’écart entre le rendement actuel de la TVA et le rendement théorique issu du calcul théorique du rendement de la TVA à partir de la comptabilité nationale à législation constante. Il s’agit de l’écart de TVA calculé par l’INSEE. Présenté sous forme de ratio, il est qualifié de « ratio de conformité » par l’OCDE (compliance efficiency ratio). Il est également calculé par la Commission européenne sous l’intitulé de VAT gap (écart de TVA), qui est défini comme la différence entre la recette théorique découlant de l’application de la loi fiscale (VAT tax liability according to the law – VTTL) et le montant effectivement collecté104. Il s’agit d’un indicateur global sur le potentiel de rendement de la TVA, qui peut inclure aussi bien une part de non-conformité de la recette au regard de la fraude, mais également des non recouvrements liés à la disparition des entreprises assujetties.
 
@@ -2464,7 +2362,6 @@ Le troisième indicateur calculé par l’OCDE met en relation la recette actuel
 [^104]: 104 CASE – CPB Netherlands, « Study to quantify and analyse the VAT Gap in the EU-27 Member states » commissionned by the European Commission (DG TAXUD), 2013.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 -->
 
 #### 3.1.1.1. L’écart de TVA (VAT gap) est un indicateur partiel de perte de recette de TVA potentielle, limité à la perte « subie »
 
@@ -2497,7 +2394,6 @@ Le VAT gap est donc un indicateur très agrégé incluant plusieurs paramètres 
 Parmi les pertes de TVA « subies » figurent notamment la fraude. Cependant, la fraude ne résume pas l’intégralité de l’écart de TVA tel que calculé pour la Commission européenne, puisque d’autres facteurs y contribuent également : l’évasion fiscale légale (par exemple, sur les services électroniques jusqu’en 2015), les créances des entreprises en difficulté ou liquidées, les retards de paiement ainsi que des aléas statistiques, comme le relève le rapport particulier n° 5 sur La gestion de l’impôt et la fraude à la TVA.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 -->
 
 #### 3.1.1.2. Le ratio de rendement de la TVA (VRR) est un indicateur complet de perte de recette de TVA potentielle
 
@@ -2520,7 +2416,6 @@ L’écart de TVA calculé par le VRR peut ainsi résulter de plusieurs facteurs
 [^105]: 105 Fabrizio BORSELLI, Salvatore CHIRI et Ettore ROMAGNANO, « Patterns of reduced rates in the European Union », International VAT monitor, janvier-février 2012. 106 James ALM et Asmaa EL-GANAINY, “Value-added taxation and consumption”, International Tax and Public Finance, février 2013. 107 OCDE, Consumption tax trends, 2014. 108 CASE – CPB Netherlands, « Study to quantify and analyse the VAT Gap in the EU-27 Member states » commissioned by the European Commission (DG TAXUD), 2013. CASE – CPB, « Study to quantify and analyse the VAT Gap in the EU Member states » commissioned by the European Commission (DG TAXUD), 2015. 109 Michael KEEN, « The anatomy of VAT », IMF working paper, Fiscal Affairs Department, mai 2013.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 -->
 
 - La position du pays au regard des échanges internationaux, en fonction de l’application du principe de destination ou du principe d’origine, notamment pour les services transfrontaliers ;
 
@@ -2545,7 +2440,6 @@ Le même écart entre les données fines de consommation de produits issues de l
 [^110]: 110 Le cabinet CASE utilise les données agrégées de la base World Input-Output Database – WIOD 3. 111 DG Trésor, Propositions de modifications d’hypothèses de taux moyens dans le rapport du cabinet CASE sur l’écart TVA. Ces modifications sont calculées à partir du compte semi-définitif 2011 en base 2005 et à législation 2012. Elles ne sont pas directement transposables en 2014 compte tenu des rectifications opérées par la base 2010 des comptes nationaux.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 -->
 
 S’agissant des taux moyens relatifs à la consommation finale des administrations publiques, plusieurs rectifications ont été identifiées par la DG Trésor à partir de l’application des taux concernés pour chacun des produits.
 
@@ -2578,7 +2472,6 @@ La publication du rapport prévu par l’article 25 de la loi de finances rectif
 Deux principales sources d’évaluation de l’écart de TVA « subi » existent, dont les résultats ont longtemps été très différents : jusqu’en 2015, le résultat du calcul réalisé par le cabinet CASE pour la Commission européenne était très largement supérieur aux évaluations 112 INSEE, « L’évaluation macroéconomique de l’économie non observée », Fiche méthodologique de la base 2010 des comptes nationaux, 2014. 113 Équivalent britannique du Haut conseil des finances publiques.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 -->
 
 nationales, notamment celles réalisées par l’INSEE sur l’économie non-observée, mais également celles issues de la contre-expertise réalisée par la DG Trésor des données exploitées par la Commission européenne.
 
@@ -2616,7 +2509,6 @@ La différence entre les résultats de l’INSEE et ceux de CASE tiennent en par
 [^114]: 114 Voir le rapport particulier n° 5 sur La gestion de l’impôt et la fraude à la TVA, en particulier les paragraphes 291 et 314.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 -->
 
 #### 3.1.2.2. Les incertitudes sur la valeur de l’écart ne remettent pas en cause la tendance ni l’ampleur de l’écart « subi » de TVA
 
@@ -2655,7 +2547,6 @@ L’importance de l’économie souterraine (shadow economy, selon les évaluati
 [^115]: 115 Voir Friedrich SCHNEIDER, « Size and development of the shadow economy of 31 European and 5 other OECD Countries from 2003 to 2013 : a further decline », avril 2013. L’évaluation de l’auteur est fondée sur la méthode MIMIC, qui est contestée par l’OCDE (voir Gyorgy GYOMAI et Peter VAN DE VEN, « The non-observed economy in the system of national accounts », OCDE, Statistics brief, juin 2014).
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 -->
 
 Figure 81 : Écart de TVA « subi » en 2013 (en % de la recette théorique de TVA)
 
@@ -2694,7 +2585,6 @@ Selon le calcul réalisé par l’OCDE116, la France a un coefficient de VRR (0,
 [^116]: 116 OCDE, Consumption tax trends, 2014.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 -->
 
 #### 3.1.3.1. Le potentiel total de rendement de la TVA apparaît croissant sur longue période
 
@@ -2711,7 +2601,6 @@ Selon les données de l’OCDE, le Royaume-Uni a un coefficient de VRR (0,40) pl
 [^117]: 117 Le coefficient de 0,69 en 1980 calculé par l’OCDE paraît très élevé (notamment parce que le secteur public et le secteur financier demeuraient hors champ et qu’il existait déjà un taux réduit) et sans doute déformé par l’application du taux majoré de TVA : le calcul de l’OCDE n’a probablement pas neutralisé l’incidence sur la recette effective du produit du taux majoré, ce qui contribue sans doute à surévaluer le coefficient de VRR jusqu’en 1992. 118 Le Royaume-Uni dispose d’un taux moyen pondéré de TVA légèrement plus élevé (15,35 %) que celui de la France (14,77 %) en 2013.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 -->
 
 Figure 83 : Ratio de rendement de TVA (VRR) dans l’OCDE (2012)
 
@@ -2730,7 +2619,6 @@ Les coefficients de VRR publiés par l’OCDE et par CASE permettent de calculer
 Cette valorisation est complétée par celle de l’écart discrétionnaire (ou policy gap) dont le coefficient est calculé dans CASE (2014) en moyenne 2009-2012 (taux de 49 %). Cet écart discrétionnaire n’a pas été recalculé dans l’actualisation de CASE (2015). Le policy gap regroupe l’incidence sur la recette de TVA de l’ensemble des mesures législatives de taux (taux zéro, taux réduits), d’assiette (exonérations) ou de modalités de gestion (franchise en base) qui affectent le rendement de la TVA en érodant sa base. Le calcul du policy gap n’est néanmoins pas réalisé par l’OCDE.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 -->
 
 Rapporté en unité monétaire, l’écart total de TVA serait ainsi de l’ordre de 155 Md€ en 2012 selon le coefficient de VRR de l’OCDE, avec une recette potentielle totale de TVA de l’ordre de 297 Md€. La même évaluation monétaire pour le coefficient moyen calculé par le cabinet CASE pour la Commission européenne aboutit à un écart au rendement potentiel total de l’ordre de 180 Md€, soit une recette potentielle totale de TVA d’environ 310 Md€.
 
@@ -2759,7 +2647,6 @@ La composante discrétionnaire (policy gap) de l’écart total de TVA peut êtr
 [^119]: 119 Michael KEEN, « The anatomy of VAT », IMF working paper, Fiscal Affairs Department, mai 2013. Sur la base de MATHIS (2004) et BORSELLI,CHIRI et ROMAGNANO (2012), l’auteur estime que la composante taux pourrait représenter entre 26 et 30 % de l’écart discrétionnaire, et que la composante exonérations pourrait représenter entre 26 et 22 % de l’écart total.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 -->
 
 L’absence d’études nationales impose de se référer aux évaluations de l’OCDE pour l’écart de rendement potentiel total de TVA (VRR) et à celles de CASE pour la Commission européenne pour l’écart « subi » de TVA (VAT gap) et l’écart discrétionnaire de TVA (policy gap). Les précautions méthodologiques évoquées précédemment ne remettent pas en cause les tendances qui se dégagent de la décomposition de l’écart de rendement potentiel total de la TVA.
 
@@ -2796,7 +2683,6 @@ Se fondant sur deux sources120, mais selon un raisonnement fragile, Keen (2013) 
 [^120]: 120 Alexandre MATHIS, “VAT indicators”, European Commission, Directorate-General Taxation & Customs Union, Working paper n° 2 /2004. Fabrizio BORSELLI, Salvatore CHIRI et Ettore ROMAGNANO, « Patterns of reduced rates in the European Union », International VAT monitor, janvier-février 2012. 121 Michael KEEN, « The anatomy of VAT », IMF working paper, Fiscal Affairs Department, mai 2013. Sur la base des deux articles évoqués précédemment, l’auteur estime que la composante taux pourrait représenter entre 26 et 30 % de l’écart discrétionnaire, et que la composante exonérations pourrait représenter entre 26 et 22 % de l’écart total.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 -->
 
 ### 3.2. L’élargissement de l’assiette du taux normal contribuerait à augmenter le rendement de la TVA
 
@@ -2829,7 +2715,6 @@ Figure 86 : Recommandations du Conseil dans le cadre du semestre européen tenda
 [^122]: 122 Le semestre européen est un cycle de coordination des politiques économiques et budgétaires au sein de l'Union européenne mis en place en 2011 dans le cadre du renforcement du pacte de stabilité et de croissance. 123 Commission européenne, « A wind of change ? Reforms of tax systems since the launch oh Europe 2020 », Taxation papers, working paper n° 49, 2014.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 -->
 
 #### 3.2.2. La suppression de l’ensemble des taux réduits conduirait à une recette supplémentaire de 50 Md€
 
@@ -2860,7 +2745,6 @@ Figure 87 : Évaluation du rendement supplémentaire de TVA lié à une suppress
 [^124]: 124 Ambassade de France au Chili, service économique, « Le système fiscal chilien », avril 2014.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 -->
 
 D’un point de vue de bouclage macroéconomique, cette mesure s’apparenterait à une hausse de 5 points du taux moyen pondéré de TVA. Les effets de la hausse globale d’un point de PIB de TVA (soit un rendement supplémentaire de l’ordre 22 Md€ avec une hausse de 3,5 points du taux nominal normal) avaient été évalués par le modèle Mésange en 2010125. Cette évaluation des effets macroéconomiques de la TVA est cependant limitée à une hausse générale du niveau de taxation.
 
@@ -2892,7 +2776,6 @@ La convergence des taux de TVA autour d’un taux unique de 15 % aurait un impac
 [^125]: 125 Caroline KLEIN, Olivier SIMON, « Le modèle MÉSANGE réestimé en base 2000 », INSEE, Direction des études et synthèses économiques, Document de travail, 2010. 126 Institute for advanced studies / CPB Netherlands, « A study on the economic effects of the current VAT rates structure », Final report, TAXUD/2012/DU/323, 2013. Les évaluations macroéconomiques de cette étude sont réalisées à partir du modèle Worldscan. 127 Jean-Alain ANDRIVON, « La taxe sur la valeur ajoutée dans l’Union européenne », Trésor-Eco, n° 148, mai 2015.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 -->
 
 Figure 89 : Évaluation de la structure de TVA liée à la suppression de l’ensemble des taux réduits à
 
@@ -2929,7 +2812,6 @@ L’assiette des dépenses éligibles est établie au vu du compte administratif
 En 2015, le prélèvement sur les recettes de l’État du FCTVA est évalué à 5,93 Md€.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 -->
 
 Le FCTVA a fortement contribué à la dynamique de progression des transferts de l’État aux collectivités territoriales, puisqu’il a non seulement crû au rythme de l’investissement des collectivités territoriales, mais aussi du fait de nombreuses extensions de son périmètre d’éligibilité effectuées ces dernières années et des relèvements de taux de compensation.
 
@@ -2962,7 +2844,6 @@ Deux hypothèses d’augmentation du rendement de la TVA sont testées et auraie
 La suppression du taux intermédiaire et la taxation de son assiette actuelle au taux normal dégagerait une recette supplémentaire de l’ordre de 12,5 M€, soit une incidence sur le taux de prélèvements obligatoires de 0,6 point de PIB.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 -->
 
 Figure 91 : Évaluation de la structure de TVA liée à l’intégration de l’assiette du taux intermédiaire
 
@@ -3005,7 +2886,6 @@ Figure 92 : Évaluation de la structure de TVA liée au relèvement du taux norm
 L’incidence nette sur le solde des administrations publiques serait néanmoins inférieure d’environ 15 %, puisqu’une partie de la recette supplémentaire serait en réalité payée par les administrations publiques (médicaments notamment).
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 -->
 
 #### 3.2.5. L’alignement du taux moyen pondéré français sur le taux moyen pondéré européen imposerait de majorer le rendement de la TVA de 1,5 point de PIB
 
@@ -3040,7 +2920,6 @@ L’effort à accomplir sur le niveau des taux à structure de taxation constant
 Les dépenses fiscales relatives à la TVA représentent 17,8 Md€ en 2015, selon le recensement opéré dans le tome II de l’Évaluation des voies et moyens annexé au projet de loi de finances pour 2015 (voir paragraphe 2.5.1 du présent rapport).
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 -->
 
 Le rapport établi par le Comité d’évaluation des dépenses fiscales et des niches sociales de 2011 a établi un classement de l’efficacité de 27 des 41 dépenses fiscales afférentes à la TVA (voir paragraphe 2.5.8 du présent rapport). Les dépenses fiscales évaluées ont été complétées de l’évaluation de deux dépenses fiscales très coûteuses qui n’avaient pas fait l’objet d’une notation dans le rapport Guillaume. Il s’agit de l’application du taux réduit de 5,5 % sur les travaux de rénovation énergétique et de l’application du taux intermédiaire sur la restauration. En s’appuyant sur les conclusions du rapport particulier n° 4 relatif à La TVA comme instrument de politique économique et sur la méthodologie d’évaluation définie par le rapport Guillaume, ces deux dépenses fiscales sont classées dans la catégorie des dépenses fiscales peu efficaces.
 
@@ -3075,7 +2954,6 @@ La suppression des taux spécifiques applicables à la Guadeloupe, à la Martini
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 -->
 
 La remise en cause des dépenses fiscales peu ou pas efficaces concernerait pour l’essentiel la suppression de mesures de taux, celles relatives à des exonérations ne représentant que 585 M€ sur plus de 11 Md€.
 
@@ -3088,7 +2966,6 @@ Une évaluation systématique de l’ensemble des mesures fiscales dérogatoires
 Environ 74 mesures sectorielles principales d’exonérations de TVA peuvent être recensées à la lecture du code général des impôts, c’est-à-dire en excluant de l’analyse les exonérations générales tirées notamment de l’exonération des exportations ou des régimes généraux des importations intracommunautaires. Sur ces 74 mesures, seules 10 sont recensées par le tome II de l’Évaluation des voies et moyens comme des dépenses fiscales. Parmi ces 10 mesures représentant un coût évalué pour les finances publiques de 243 M€ par le Gouvernement et de 863 M€ par le rapporteur, les dépenses fiscales les plus onéreuses concernent trois mesures d’exonérations à caractère social pour 649 M€.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 -->
 
 L’évaluation exhaustive du coût des mesures d’exonérations sectorielles non classées en dépenses fiscales n’a pas pu être réalisée en raison de la complexité des données à mobiliser pour y procéder.
 
@@ -3107,7 +2984,6 @@ La suppression de ces mesures d’exonérations a été prise en compte dans l�
 Les articles 293 B et suivants du code général des impôts prévoient plusieurs régimes de franchise en base de TVA permettant d’exempter les assujettis du paiement de la TVA sous plusieurs conditions de modestie de l’activité. Ces régimes visent à alléger les charges administratives pesant sur les micro-entreprises et certaines professions libérales. Cependant, les assujettis qui bénéficient du régime de franchise en base ne peuvent bénéficier du droit à déduction sur la TVA payée sur leurs achats.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 -->
 
 <!-- tableau id=p127-t089 pages=127 -->
 - **Titre** : Figure 95 : Évaluation des dispositifs de franchise en base de TVA
@@ -3134,7 +3010,6 @@ Le niveau du plafond de la franchise en base générale en France est parmi les 
 [^128]: 128 Sur la fragilité juridique de ces plafonds, voir le rapport particulier n° 1 sur Le cadre juridique de la taxe sur la valeur ajoutée, notamment p. 42, note 152.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 -->
 
 <!-- tableau id=p128-t089 pages=128 -->
 - **Titre** : Figure 96 : Plafond de la franchise en base dans l’Union européenne en 2015
@@ -3183,7 +3058,6 @@ Sur la base de l’évaluation du coût de ces revalorisations mentionnée dans 
 La TVA garde un potentiel théorique de rendement important, même si la mobilisation de ce potentiel, notamment à travers la remise en cause de certaines assiettes de taux ou de suppression de dépenses fiscales inefficaces, doit être mise en regard du niveau particulièrement important des prélèvements obligatoires en France.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 -->
 
 Le potentiel de rendement de la TVA peut être déterminé à partir de plusieurs indicateurs calculés par l’Institut national de la statistique et des études économiques (INSEE), la Commission européenne et par l’OCDE, qui présentent néanmoins, pour ces deux dernières, des fragilités au regard des données utilisées pour les calculer. Un premier indicateur, calculé par l’INSEE, illustre l’écart de TVA entre la TVA dont est théoriquement redevable l’économie à législation constante et celle effectivement recouvrée sur l’économie. Cet écart s’élève à 12,6 Md€ en 2012 et 10,7 Md€ en 2013.
 
@@ -3206,14 +3080,12 @@ La suppression du taux intermédiaire et son alignement sur le taux normal ou le
 L’alignement du taux moyen pondéré de TVA en France (14,8 %) sur la moyenne européenne (17,9 %) conduirait à un rendement supplémentaire de 31 Md€ (+1,5 point de PIB) qui pourrait être atteint par la suppression du taux intermédiaire et par le relèvement du taux réduit et du taux normal.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 -->
 
 La suppression des dépenses fiscales jugées pas ou peu efficaces par le Comité d’évaluation des dépenses fiscales et des niches sociales (élargies à deux nouvelles dépenses fiscales non classées par ce rapport), permettrait de majorer le rendement de la TVA de plus de 11 Md€, soit un rendement équivalent à une hausse de 1,8 point du taux nominal normal de TVA.
 
 La remise en cause de plusieurs exonérations sectorielles pourrait également être envisagée de manière à élargir la base d’imposition de la TVA, mais n’a pas fait l’objet d’évaluation en l’absence de données suffisantes. Plus marginalement, une réduction des plafonds de franchise en base serait de nature à légèrement augmenter la recette de TVA, mais ce type de mesures pourrait présenter des effets économiques défavorables pour les microentreprises.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 -->
 
 # ANNEXE N° 1
 
@@ -3250,7 +3122,6 @@ La remise en cause de plusieurs exonérations sectorielles pourrait également �
 <!-- /sommaire -->
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 -->
 
 <!-- sommaire -->
 - Figure 28 : Règles d’affectation de la TVA entre 2013 et 2014 — p. 32
@@ -3284,7 +3155,6 @@ La remise en cause de plusieurs exonérations sectorielles pourrait également �
 <!-- /sommaire -->
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 -->
 
 ### Figure 56 : Variation des taux de prélèvements sur les entreprises et de la TVA entre 2006
 
@@ -3323,7 +3193,6 @@ La remise en cause de plusieurs exonérations sectorielles pourrait également �
 <!-- /sommaire -->
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 -->
 
 ### Figure 87 : Évaluation du rendement supplémentaire de TVA lié à une suppression de
 
@@ -3341,7 +3210,6 @@ La remise en cause de plusieurs exonérations sectorielles pourrait également �
 <!-- /sommaire -->
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 -->
 
 # ANNEXE N° 2 LISTE DES PERSONNES RENCONTREES OU INTERROGEES
 
@@ -3362,7 +3230,6 @@ La remise en cause de plusieurs exonérations sectorielles pourrait également �
 -Mme Corinne Prost, chef du département des études économiques - M. Quentin Lafféter, département des études économiques
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 -->
 
 # ANNEXE N° 3 BIBLIOGRAPHIE
 
@@ -3375,7 +3242,6 @@ Projets de lois de finances et leurs annexes, lois de finances initiales, lois d
 Cour des comptes, La sécurité sociale 2012, chapitre V, Le financement de la sécurité sociale par l’impôt
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 -->
 
 Cour des comptes, Note d’analyse de l’exécution budgétaire du compte de concours financier Avances aux organismes de sécurité sociale en 2013, annexe au Rapport sur les résultats et la gestion budgétaire de l’État 2013. Cour des comptes, Note d’analyse de l’exécution budgétaire du compte de concours financier Avances aux organismes de sécurité sociale en 2014, annexe au Rapport sur les résultats et la gestion budgétaire de l’État 2014. Jean-Alain ANDRIVON, « La taxe sur la valeur ajoutée dans l’Union européenne », Trésor-Eco, n° 148, mai 2015. Eric BESSON, Rapport sur la TVA sociale, Secrétariat d’état chargé de la prospective et de l’évaluation des politiques publiques, septembre 2007. ERNST & YOUNG, Indirect tax in 2015. A review of global indirect tax developments and issues, 2015.
 
@@ -3384,17 +3250,14 @@ Cour des comptes, Note d’analyse de l’exécution budgétaire du compte de co
 Conseil des impôts, La fiscalité dérogatoire : pour un réexamen des dépenses fiscales, XXIe rapport, septembre 2003. Cour des comptes, La mise en œuvre du plan de relance de l’économie française, juillet 2010. Cour des comptes, Les prélèvements fiscaux et sociaux en France et en Allemagne, 2011. Cour des comptes, « Les dépenses fiscales », insertion au Rapport public annuel 2011. Cour des comptes, Notes d’analyse de l’exécution budgétaires – Recettes fiscales de l’État. Annexes aux Rapports sur les résultats et la gestion budgétaire de l’État (exercices 2010 à 2014). Cour des comptes, « Les défiscalisations « Girardin » en faveur de l’outre-mer », Insertion au Rapport public annuel 2012. Cour des comptes, La gestion et le contrôle de la taxe sur la valeur ajoutée, février 2012. Cour des comptes, Référé n° 68282 du 16 décembre 2013 sur les prévisions de recettes fiscales de l’État adressé au ministre de l’Économie et des Finances Henri GUILLAUME (dir.), Rapport du Comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011, 126 p. + annexes, en particulier l’annexe J qui analyse les principales dépenses fiscales relatives à la TVA. Inspection générale des Finances, Mission d’évaluation approfondie des dépenses fiscales et sociales spécifiques à l’outre-mer, 2011. Inspection générale des Finances, Inspection générale de l’administration (Franck AVICE, Anne BOLLIET, Philippe CANNARD), Rapport sur la TVA non perçue récupérable, juillet 2007. Ministère de l’Intérieur, de l’Outre-mer, des Collectivités territoriales et de l’Immigration, Évaluation de l’impact de l’octroi de mer dans les DOM, mai 2012, 112 p. (rapport non public).
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 -->
 
 Didier MIGAUD, Gilles CARREZ, Jean-Pierre BRARD, Jérôme CAHUZAC, Charles de COURSON, Gaël YANNO, Rapport d’information sur les dépenses fiscales, Assemblée nationale, Commission des finances, de l’économie générale et du plan, 2008, 278 p. Rapport d’information de la délégation aux outre-mer de l’Assemblée nationale de février 2013 sur L’octroi de mer. Ministère des outre-mer, Étude d’impact du projet de loi modifiant la loi n° 2004-639 du 2 juillet 2004 relative à l’octroi de mer. INSEE, « L’évaluation macroéconomique de l’économie non observée. Fiche méthodologique de la base 2010 des comptes nationaux », mai 2014 Quentin LAFFÉTER et Mathilde PAK, « Élasticités des recettes fiscales au cycle économique : étude de trois impôts sur la période 1979-2013 », INSEE, Direction des études et synthèses économique, document de travail, 2015. OCDE, Les dépenses fiscales dans les pays de l’OCDE, OCDE, 2010, 251 p. Olivier PASSET, Concurrence fiscale en Europe : la relance des hostilités, Etudes Xerfi, décembre 2013 Miguel PECHO TRIGUEROS, « Gastos tributarios en América latina : 2008-2012 », Centro interamericano de administraciones tributarias, Dirección de Estudios e Investigaciones Tributarias, Documento de Trabajo n° 2-2014, mars 2014, 19 p. Justin TYSON, « Reforming tax expenditures in Italy : what, why, and how ? », IMF working paper, Fonds monétaire international, 2014, 15 p. Commission européenne, « A wind of change ? Reforms of tax systems since the launch oh Europe 2020 », Taxation papers, working paper n° 49, 2014. HM Treasury, « Estimated costs of the principal tax expenditure and structural reliefs, 2013-2014 and 2014-2015 (2015). Ministerio de Hacienda, Proyecta de Presupuestos generales del estado, Memoria de beneficios fiscales para 2015, 2014. Sweden Ministry of Finance, « Measuring and evaluating tax expenditures : the experience of Sweden », ECFIN taxation workshop, Brussels, 2013 Bibliographie de la 3e partie Cour des comptes européenne, Rapport spécial n° 6/98 relatif au bilan du système des ressources fondées sur la TVA et le PNB, 1998. RECKON, « Study to quantify and analyse the VAT gap in the EU-25 Member States », European Commission, DG Taxation and Customs Union, 2009. CASE – CPB Netherlands, « Study to quantify and analyse the VAT Gap in the EU-27 Member states » commissioned by the European Commission (DG TAXUD), 2013.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 -->
 
 CASE – CPB Netherlands, “2012 Update Report to the Study to quantify and analyse the VAT Gap in the EU-27 Member States”, commissioned by the European Commission (DG TAXUD), 2014. CASE – CPB Netherlands, “Study to quantify and analyse the VAT Gap in the EU Member States. 2015 report”, commissioned by the European Commission (DG TAXUD), 2015. Office for budget responsibility, Economic and fiscal outlook presented to Parliament by the Economic secretary to the Treasury, mars 2015. Fabrizio BORSELLI, Salvatore CHIRI et Ettore ROMAGNANO, « Patterns of reduced rates in the European Union », International VAT monitor, janvier-février 2012. James ALM et Asmaa EL-GANAINY, “Value-added taxation and consumption”, International Tax and Public Finance, février 2013. Gyorgy GYOMAI et Peter VAN DE VEN, « The non-observed economy in the system of national accounts », OCDE, Statistics brief, juin 2014. Michael KEEN, “The anatomy of the VAT”, IMF working paper, 2013. Caroline KLEIN, Olivier SIMON, « Le modèle MÉSANGE réestimé en base 2000 », INSEE, Direction des études et synthèses économiques, Document de travail, 2010. Alexandre MATHIS, “VAT indicators”, European Commission, Directorate-General Taxation & Customs Union, Working paper n° 2 /2004. Friedrich SCHNEIDER, « Size and development of the shadow economy of 31 European and 5 other OECD Countries from 2003 to 2013 : a further decline », avril 2013. Commission européenne, « A wind of change ? Reforms of tax systems since the launch oh Europe 2020 », Taxation papers, working paper n° 49, 2014. Ambassade de France au Chili, service économique, « Le système fiscal chilien », avril 2014. Institute for advanced studies / CPB Netherlands, « A study on the economic effects of the current VAT rates structure », Final report, TAXUD/2012/DU/323, 2013.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 -->
 
 # ANNEXE N° 4 PRINCIPALES EVOLUTIONS RECENTES EN MATIERE DE TVA DANS UNE SELECTION DE PAYS
 
@@ -3421,7 +3284,6 @@ La TVA a été instaurée en 1971 et représente 7,2 % du PIB, très légèremen
 Il existe quatre taux de TVA. Le taux normal est inchangé depuis 1996 à 21 %. Le taux réduit de 6 % s’applique au logement social, à la rénovation des logements anciens, aux nuitées d’hôtel, à la nourriture, à l’eau eux produits pharmaceutiques, aux animaux, aux évènements sportifs, à l’art, aux publications et à de nombreux services intensifs en main d’œuvre. Depuis avril 2014, ce taux réduit de 6 % s’applique également à la fourniture d’électricité.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 -->
 
 Un second taux réduit de 12 % s’applique sur un nombre limité de transactions et, depuis janvier 2010, à la restauration sur place et à emporter. Un taux zéro est appliqué aux journaux et à certains hebdomadaires.
 
@@ -3454,7 +3316,6 @@ Le taux implicite de taxation de la consommation a commencé à baisser en 2008,
 Les taux normaux et réduits de TVA ont été relevés de 1 point le 13 janvier 2014, pour atteindre respectivement 19 % et 9 %. Certains produits sont exemptés (transmission de propriété immobilière, culture, sport, banque, assurance, services médicaux et hospitaliers)
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 -->
 
 et d’autres sont soumis à un taux zéro, comme les fournitures de marchandises et des services aux navires maritimes, le transport international.
 
@@ -3487,7 +3348,6 @@ Le taux de taxation de la consommation est de 13,6 % du PIB en 2012. Le taux imp
 Le taux normal de TVA a été augmenté de 2 points en juillet 2009 pour atteindre 20 %. De même, le taux réduit est passé de 5 à 9 %, et le taux réduit pour certains produits (équipements médicaux, chauffage collectif) supprimé. Le taux réduit s’applique à une liste limitée de produits (livres, périodiques, logement et services médicaux).
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 -->
 
 ### FINLANDE
 
@@ -3514,7 +3374,6 @@ Le taux réduit de 5 % s’applique notamment aux services médicaux et au maté
 Plusieurs réformes du système de collecte de la TVA destinée à lutter contre la fraude ont été introduites en 2013.
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 -->
 
 ### IRLANDE
 
@@ -3547,7 +3406,6 @@ Le taux normal de TVA a été abaissé de 1 point au 1er juillet 2012 (pour atte
 Le taux réduit de 12 % a une assiette limitée aux produits, biens et services médicaux, aux produits pour les enfants, aux transports intérieurs, aux livres, à la presse, au chauffage résidentiel et à l’hébergement.
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 -->
 
 ### LITUANIE
 
@@ -3578,7 +3436,6 @@ Par ailleurs, le Luxembourg a décidé, à la suite de l’arrêt de la CJUE du 
 [^129]: 129 Affaire C-502/13 Commission / Luxembourg.
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 -->
 
 ### MALTE
 
@@ -3605,7 +3462,6 @@ La fiscalité de la consommation atteint 11,8 % du PIB en 2012, et le taux impli
 Depuis 2011, le taux normal de TVA s’élève à 23 % (hausse temporaire de 1 point de 2011 à 2016). Le taux réduit a également été augmenté de 1 point de 7 à 8 % en 2011 et un taux réduit de 5 % a été créé en remplacement du taux super réduit de 3% qui arrivait à expiration le 31 décembre 2010.
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 -->
 
 ### PORTUGAL
 
@@ -3638,7 +3494,6 @@ Le taux normal de TVA a été majoré de 2,5 points en 2011, passant de 17,5 % �
 Plusieurs taux réduits existent, notamment un taux de 5 % qui s’applique notamment au carburant et à l’électricité, aux installations d’économie d’énergie. Un taux zéro s’applique à la nourriture, aux livres, aux constructions à fin de résidence principale ou sociale, aux transports de voyageurs de plus de 10 personnes, à certains services sociaux et pour les vêtements et chaussures d’enfants.
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 -->
 
 ### ROUMANIE
 
@@ -3667,7 +3522,6 @@ La TVA a été introduite en Slovénie le 1er juillet 1999 en remplacement d’a
 Le taux normal de 22 % a été majoré de 2 points en 2013. Le taux réduit de 9,5 % (majoré de 1 point en 2013) s’applique aux livres, à la nourriture, à l’agriculture, à la pharmacie et à certains produits locaux. Le taux spécifique de 8 % s’applique à certains produits agricoles et forestiers. La taxe sur les transactions financières de 6,5 % s’applique aux services financiers exemptés de TVA.
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 -->
 
 ### SUEDE
 
@@ -3680,7 +3534,6 @@ Le taux normal de TVA est de 25 % et s’applique à environ 85 % de l’assiett
 Le taux réduit de 12 % s’applique à la nourriture et aux services liés au tourisme. Depuis 2012, ce taux de 12 % s’applique également à la restauration et aux services à emporter. Le taux réduit de 6 % s’applique aux journaux, au transport de personnes, aux télésièges, au cinéma, théâtre, cirque, concert. L’acquisition et la location immobilière, les soins médicaux, dentaires et services sociaux, l’éducation, les services bancaires et financiers, certaines activités culturelles et sportives sont exemptées. Les prescriptions médicales, l’or d’investissement, et certains services financiers comme l’assurance et la réassurance sont soumis à un taux zéro.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 -->
 
 # ANNEXE N° 5 PREVISION ET EXECUTION DES RECETTES BUDGETAIRES DE TVA (1967-2015)
 
@@ -3704,7 +3557,6 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 -->
 
 <!-- tableau id=p151-t118 pages=151 -->
 |  | En Md€ courants à périmètre courant | 1977 | 1978 | 1979 | 1980 | 1981 | 1982 | 1983 | 1984 | 1985 | 1986 |
@@ -3726,7 +3578,6 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 -->
 
 <!-- tableau id=p152-t135 pages=152 -->
 |  | En Md€ courants à périmètre courant | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 |
@@ -3748,7 +3599,6 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 -->
 
 <!-- tableau id=p153-t118 pages=153 -->
 |  | En Md€ courants à périmètre courant | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
@@ -3770,7 +3620,6 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 -->
 
 <!-- tableau id=p154-t118 pages=154 -->
 |  | En Md€ courants à périmètre courant | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
@@ -3792,7 +3641,6 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 -->
 
 # ANNEXE N° 6 TAUX DE TVA EN FRANCE (1968-2015)
 
@@ -3850,10 +3698,8 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 -->
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 -->
 
 # ANNEXE N° 7 Évaluation des dépenses fiscales et des mesures dérogatoires de TVA
 
@@ -3867,7 +3713,6 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 -->
 
 <!-- tableau id=p158-t085 pages=158-172 -->
 |  | N° | Description | Date de création | Date de dernière modification | Norme fiscale de référence | Évaluation Voies et Moyens › 2015 tome II › Norme fiscale de référence | Évaluation Voies et Moyens › 2015 tome II › Évaluation (en M€) | Évaluation CPO › Norme de référence | Évaluation CPO › Évaluation (en M€) |
@@ -3937,4 +3782,3 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 -->

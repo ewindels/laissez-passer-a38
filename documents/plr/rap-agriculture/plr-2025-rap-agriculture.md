@@ -170,7 +170,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Agriculture, alimentation, forêt et affaires rurales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -195,7 +194,6 @@ Dans le secteur forestier, l’action publique vise à promouvoir la gestion dur
 La politique sanitaire repose sur une approche intégrée « One Health » associant santé humaine, animale, végétale et environnementale. Elle vise à prévenir et maîtriser les risques sanitaires tout au long de la chaîne alimentaire. La montée en puissance de la police sanitaire unique contribue également à renforcer l’efficacité et la lisibilité du dispositif de contrôle. L’année 2025 a été marquée par plusieurs épizooties majeures (IAHP, DNC) ainsi que par la détection du nématode du pin sur le territoire national. Ces événements, qui auront des impacts sur les années futures ont fait l’objet d’une réaction forte de l’État et confirmé l’importance des dispositifs de surveillance, de prévention et de gestion des crises afin de renforcer notre souveraineté alimentaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 ##### Soutenir l’emploi agricole et moderniser l’action publique
 
@@ -220,7 +218,6 @@ L’indicateur « part des concours publics à l’agriculture / excédent brut 
 La production agricole en valeur repart à la hausse (+3,7 % en 2025) après deux années de baisse. Les prix de vente progressent (+1,6 %), principalement dans les filières de production animalière, alors que les produits végétaux poursuivent leur baisse.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 Les consommations intermédiaires agricoles, diminuent légèrement en valeur (-0,3 % après -4,8 %), avec des prix quasi stables (+0,5 %) et des volumes en léger recul (-0,7 %). La baisse est surtout portée par les aliments pour animaux, (premier poste de dépense -2,3 %), en raison de la forte augmentation du prix des fourrages (+16,1 %) suite à la chute des rendements. Le recul des volumes consommés n’a pas été compensé par la baisse des prix des céréales Par ailleurs les dépenses en engrais diminuent grâce à la baisse des prix, La facture énergétique se stabilise compensée par la baisse du prix du gazole.
 
@@ -251,7 +248,6 @@ Il est utilisé pour déterminer l’avancement du développement de l’agricul
 Ainsi, en 2024, l’agriculture biologique représente une surface totale de 2,71 millions d’hectares, soit 10,1 % de la surface agricole utile (SAU) et 14,9 % des exploitations françaises. La proportion d’exploitations biologique a augmenté par rapport à 2023 et le solde net entre les nouveaux entrants et les arrêts reste légèrement positif (+1 %) mais la dynamique ralentit fortement ces dernières années : La France passe de la première à la deuxième place européenne en matière de surface agricole bio derrière l’Espagne.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 En 2024 pour la deuxième année consécutive, les surfaces conduites en bio baissent en raison du déficit de conversions (C1) initiées dès 2021 et des arrêts d’activité de producteurs des grandes fermes bio dans ce même intervalle. Il a été constaté -8 % de C1 en 2021, -40 % en 2022 et -10 % en 2023. Les effets de ces fortes baisses d’entrée en C1 (essentiellement en 2022) seront ressentis, sur les surfaces bio françaises Jusqu’en 2025
 
@@ -300,7 +296,6 @@ Mode de calcul :
 - Dénominateur : poids total de la population pouvant potentiellement être traitée aux antibiotiques.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -319,7 +314,6 @@ La filière des animaux de compagnie était parvenue à réduire de près de 20 
 Pour pallier les variations annuelles, la référence est la moyenne du triennal 2020-2022 (0,643) et l’objectif devra être atteint au triennal 2026-2028 (0,546). Les cibles 2025 et 2026 ont été calculées en utilisant une régression linéaire à partir de 2023 (ALEA2022 de 0,629). L’ALEA2024 (correspondant à la réalisation de 2025) a été calculé par l’Anses sur les données de 2024. Entre 2023 et 2024, l’exposition a diminué de 12,2 % sur un an, soit 11,8 % par rapport au triennal de référence. La cible calculée pour l’année 2025 a été atteinte.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -365,7 +359,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -425,10 +418,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -492,14 +483,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 <!-- p. 19 -->
 
 # PROGRAMME 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -522,7 +511,6 @@ Le programme 149 s’articule autour des huit actions suivantes : 1 - l’adapta
 La France et l’Union européenne doivent garder une agriculture et un secteur agroalimentaire compétitifs, gages de leur indépendance stratégique. Une PAC forte est essentielle pour atteindre cet objectif. Dans le même temps, l’agriculture et la forêt sont exposées à de nombreux risques, d’autant plus qu’elles subissent de plus en plus souvent et de plus en plus durement les effets du changement climatique. La succession de nombreux événements climatiques (canicules, épisodes de gel, de grêle, de tempêtes), les nombreux feux de forêt, le nématode du pin, les épizooties (dermatose nodulaire contagieuse, influenza aviaire hautement pathogène, maladie hémorragique épizootique, fièvre catarrhale ovine…) qui s’amplifient du fait du changement climatique en sont une manifestation préoccupante. Dans ces conditions, l’agriculture doit, pour assurer sa compétitivité durablement, gagner en résilience et en autonomie. Le programme 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire et de la forêt » contribue à ces objectifs. Après une année 2024 marquée par la poursuite des crises sanitaires avec l’influenza aviaire notamment, l’année 2025 s’est avérée à nouveau exceptionnelle aux vues des nombreuses crises sanitaires, géopolitiques et climatiques aux conséquences importantes. Le programme 149 a en conséquence été sollicité pour financer des dispositifs de soutien à certaines filières notamment viticoles, les filières animales avec les dispositifs dermatose nodulaire contagieuse (DNC) et enfin des dispositifs exceptionnels de soutien à la trésorerie. L’ensemble de ces dispositifs ont été financé sous plafonds de crédits du programme 149, sans ouverture de crédits à cet effet en fin de gestion. La
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 Loi n° 2025-1163 du 8 décembre 2025 de finances de fin de gestion pour 2024 a annulé 60,6 M€ en AE et 78,5 M€ en CP.
 
@@ -559,7 +547,6 @@ Pour le secteur forêt-bois, les actions financées par le programme 149 se sont
 ##### INDICATEUR 3.1 : Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -606,7 +593,6 @@ Quelques définitions
 La valeur ajoutée brute se déduit de la production au prix de base en soustrayant les consommations intermédiaires.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 La valeur ajoutée au coût des facteurs prend en compte les impôts sur la production et subventions d’exploitation.
 
@@ -633,7 +619,6 @@ La production agricole en valeur repart à la hausse (+3,7 % en 2025) après deu
 Parallèlement, les subventions d’exploitation en France métropolitaine s’établissent autour de 8,3 milliards d’euros. Leur montant baisse de 1,8 % par rapport à 2024 (8,6) suite à la diminution globale des aides agro-environnementales. Comme l’année dernière, les aides de crises restent toutefois importantes. En 2025, la branche agricole s’est montrée résiliente dans un contexte économique géopolitique et climatique difficile ; la baisse de la part des subventions d’exploitation dans l’excédent brut d’exploitation (EBE) en forte croissance de+9 % atteste cette tendance.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR mission
 
@@ -670,7 +655,6 @@ En 2024 pour la deuxième année consécutive, les surfaces conduites en bio bai
 En l’absence de déconversions massives, comme on pouvait le craindre face à la crise inédite qui a frappé le secteur ces dernières années, on note tout de même une hausse des arrêts en 2024 (+20 % par rapport à 2023).
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 Les nouveaux producteurs engagés en bio le sont essentiellement sur des petites surfaces (0-10 ha), seule catégorie à enregistrer une hausse en 2024.
 
@@ -707,7 +691,6 @@ L’objectif principal visé par la France est qu’elle ne perde pas de parts d
 Avec les pays tiers, les exportations sont en baisse de 1,2 Md€ (passant de 34,2 à 33,1 Md€), principalement du fait des tensions géopolitiques et commerciales avec les États-Unis, de la chute de la demande asiatique en vins et spiritueux ou encore la moindre disponibilité de céréales à l’export, en grande partie exportées en 2025, du fait des mauvaises récoltes de 2024 en France.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 Avec l’Union européenne, la croissance des exportations de 2,8 Md€ sur un an (+5,8 %) concerne les produits d’épicerie, les animaux vivants et la génétique, ainsi que la viande et les produits carnés. On note un recul des exportations françaises de sucre (-0,2 Md€).
 
@@ -743,7 +726,6 @@ Source des données : IGN
 Les données de base sont collectées et traitées par l’IGN lors de l’inventaire forestier national. Les agents de l’IGN se déplacent sur l’ensemble du territoire français et collectent un grand nombre d’informations sur chacune des parcelles forestières visitées. Les données statistiques sont retraitées par les services de l’IGN. Et parmi ces données figurent notamment la production biologique de la forêt (le volume produit naturellement chaque année) et les prélèvements de bois effectués (le volume récolté par les acteurs de la filière).
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -776,7 +758,6 @@ Construction de l’indicateur : les zones défavorisées considérées correspo
 Sources des données : ASP
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -806,7 +787,6 @@ Ces 2 modifications ont entraîné une légère baisse du nombre de bénéficiai
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 Commentaires techniques
 
@@ -847,7 +827,6 @@ Sous-indicateur 2.2.2 : Les surfaces relevant des différents types de documents
 Ainsi, la surface des plans simples de gestion (PSG) obligatoires a augmenté de 26 743 ha dont 11 021 ha pour 473 nouveaux PSG d’une surface allant de 20 à 25 ha (en application de l’abaissement du seuil du PSG obligatoire de 25 à 20 ha prévu par la loi « incendie » n° 2023-580 du 10 juillet 2023), la surface des PSG volontaires a augmenté de 6 630,61 ha, la surface de codes de bonnes pratiques sylvicoles (CBPS) avec coupes et travaux a augmenté de 13 305,47 ha et celle des règlements types de gestion (RTG) est estimée stable puisque la donnée RTG 2025 n’était pas encore connue début mars 2026.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 Ainsi, l’objectif fixé de +30 000 ha supplémentaires de forêt privée placés sous DGD inscrit dans le COP du CNPF a bien été atteint, puisque ce sont près de 47 000 ha supplémentaires de forêt privée qui ont été soumis à un DGD en 2025.
 
@@ -886,7 +865,6 @@ Cet indicateur est cohérent avec le contrat État-ONF 2021-2025 signé le 22 av
 La proportion de volume de bois vendus en contrats d’approvisionnement a reculé en 2025 pour atteindre 66 ,1 % contre 68,3 % en 2024 alors même que les volumes contractualisés ont progressé de +4,3 % par rapport aux volumes contractualisés en forêts domaniales en 2024. L’ONF a porté à 3 123 748 m³ son volume vendu en contrat d’approvisionnement en 2025, soit 127 500 m³ de plus qu’en 2024, répondant ainsi à l’objectif assigné à l’établissement de sécuriser l’approvisionnement de la filière aval.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 #### OBJECTIF 3 – Renforcer la qualité du service et maîtriser les coûts de gestion des politiques publiques
 
@@ -923,14 +901,12 @@ Les résultats 2025 de l’indicateur « Taux de dossiers (1er pilier, ICHN, MAE
 La mise en œuvre de la nouvelle programmation n’a ainsi pas remis en cause le calendrier de paiement grâce à la mobilisation de tous les acteurs de la chaîne d’instruction et de paiement. En effet, cette troisième année de campagne de la programmation 2023-2027 a permis de fiabiliser les outils d’instruction et de contrôle (articulation avec le système de suivi des surfaces en temps réel par exemple).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans le cadre de ce calendrier de paiement normal, une fraction limitée des dossiers d’aides directes et d’ICHN est payée après le 1er janvier N+1 et avant le 30 juin N+1, ce qui justifie une cible inférieure à 100 %. Il s’agit des dossiers qui présentent des particularités qui nécessitent un traitement plus long. En particulier, l’instruction du caractère agriculteur actif, automatisée dans le cas général, peut prendre du temps dans certaines situations particulières nécessitant d’interroger les caisses de retraite ou la MSA. La mise en place du droit à l’erreur dont la prise en compte a pu retarder sur les précédentes campagnes le calendrier de paiement (car il peut être exercé jusqu’au 20/09 et retarde donc l’instruction) a pu être gérée au fil de l’eau en 2025 grâce à l’amélioration du système d’information et la forte mobilisation des services.
 
 Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité réglementaire afin de permettre aux services instructeurs d’améliorer encore leur efficacité dans le traitement des dossiers.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -989,7 +965,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t256 pages=34-35 lignes="Prévision LFI 2025|Consommation 2025" -->
 - **Titre** : 2025 / CREDITS DE PAIEMENT
@@ -1044,7 +1019,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1098,7 +1072,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t323 pages=36-37 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1149,7 +1122,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t364 pages=37 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1180,7 +1152,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t157 pages=38 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1222,7 +1193,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
@@ -1272,7 +1242,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t136 pages=40 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1283,7 +1252,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1344,7 +1312,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t627 pages=44-45 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1363,10 +1330,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t177 pages=46 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1384,7 +1349,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 ## Justification au premier euro
 
@@ -1445,7 +1409,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t303 pages=48 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -1476,7 +1439,6 @@ En ce qui concerne les virements et transferts en gestion : * Transfert sortant 
 * Transfert entrant du P362 afin de financer le Pacte biosécurité et bien-être animal du plan de relance : +10 M€ en CP ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 *Transfert entrant du P217 au titre du financement d’un agent pour le renfort des mesures de gestion de la pêche dans le Golde de Gascogne : +31 k€ en AE=CP ;
 
@@ -1503,7 +1465,6 @@ En ce qui concerne les annulations de crédits : L’arrêté du 25 avril 2025 p
 Le fonds de concours du P149 est destiné à financer les dépenses d’assistance technique pour la mise en œuvre du Plan stratégique national de la PAC, effectuées par la DGPE. Ces crédits permettent de financer le marché relatif aux évaluations du Plan Stratégique National, obligation européenne, qui couvre la programmation PAC 2023-2027. Ils sont exécutés dans le cadre d’un marché à bon de commande, les dépenses étant de fait échelonnées dans le temps.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t151 pages=50 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -1519,7 +1480,6 @@ Le fonds de concours du P149 est destiné à financer les dépenses d’assistan
 Par l’arrêté du 25 avril 2025 portant annulation de crédits, la mise en réserve initiale du programme a été entièrement annulée. En loi de finances de fin de gestion, sur le total des crédits surgelés mentionnés dans le tableau ci-dessus, 60 860 778 € en AE et 78 760 778 € en CP ont été annulés, le solde ayant été mis à disposition du programme.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 ### Dépenses pluriannuelle
 
@@ -1555,7 +1515,6 @@ Par l’arrêté du 25 avril 2025 portant annulation de crédits, la mise en ré
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1595,7 +1554,6 @@ Les montants programmés en LFI 2025, 250 264 254 € en AE et 250 869 648 € e
 Ce montant correspond au paiement de l’abonnement annuel au logiciel DIANE+ pour les agents de la DGPE. Il s’agit d’un outil d’aide à la décision financière reprenant les comptes sociaux et les informations générales des entreprises françaises.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 ##### Actions internationales : AE = 119 896 € CP = 3 460 511 €
 
@@ -1632,7 +1590,6 @@ Cette sous-action recouvre les différents dispositifs d’accompagnement à la 
 - 10 M€ au titre de l’aide forfaitaire d’adaptation à l’industrie sucrière ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 - 20,4 M€ au titre de l’aide au soutien logistique aux industries sucrières exportant du sucre vers les ports de l’Union européenne ;
 
@@ -1663,7 +1620,6 @@ Ces interventions, portées essentiellement par l’Office de développement de 
 - Des aides aux Pays et Territoire d’OutreMer (PTOM) pour une enveloppe de 1,45 M€ pour le soutien au développement des filières agricole et forestière. Les crédits sont mis à disposition des représentations du ministère ou de l’État dans les territoires, sauf pour Saint-Pierre-et-Miquelon dont la délégation de crédits est gérée par l’ODEADOM.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 TRANSFERT AUX COLLECTIVITÉS : AE = 3 796 761 € CP = 3 626 158 €
 
@@ -1701,7 +1657,6 @@ Ces crédits financent quatre types de mesures : promotion, stratégie d’influ
 Les montants programmés en LFI 2025, 220 769 139 € en AE et 218 914 084 € en CP, font état d’une sur-exécution de 24 616 627 € en AE et 173 155 613 € en CP pour s’établir à 245 385 766 € en AE et 392 069 6975 € en CP. Cette sur-exécution s’explique d’une part par la consommation sur des dispositifs de crises déployés en 2025 et le paiement des crises engagées en fin d’année 2024. Le FNGRA a également sur-consommé sur cette action.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 Par nature non budgétés en loi de finances initiale, les dispositifs de crises ont été financés par redéploiement de crédits au sein du programme, ainsi que par des rétablissements de crédits auprès des opérateurs. La lecture de l’exécution en AE doit être nuancée, entre autres, par des opérations de rétablissements de crédits sur la sous-action crises économiques pour un montant de 63 M€ qui ont minoré d’autant l’exécution réelle.
 
@@ -1739,7 +1694,6 @@ TRANSFERT AUX MÉNAGES : AE = 412 200 € CP = 306 000 €
 Il s’agit de crédits imputés par erreur par la Réunion. Le détail de cette sous-action figure dans la catégorie Transfert aux entreprises.
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 TRANSFERT AUX ENTREPRISES : AE = 4 333 757 € CP = 152 037 127 €
 
@@ -1772,7 +1726,6 @@ Au regard du solde du FNGRA au 31/12/2025 ce versement en décembre 2025 depuis 
 Ces crédits correspondent à la mise en place d’un fonds de garantie, « réaménagement des dettes et renforcement de la trésorerie des exploitations agricoles », porté par BpiFrance. L’objet de ce fonds est le soutien au secteur agricole confronté à des difficultés structurelles du fait d’aléas climatiques, sanitaires ou de marché d’un certain nombre de filières agricoles.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t167 pages=58 -->
 - **Titre** : ACTION 23 – Appui au renouvellement et à la modernisation des exploitations agricoles
@@ -1807,7 +1760,6 @@ DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL AE = 700 000 € CP =
 Ces crédits financent les frais de gestion du Fonds Européen d’Investissement (FEI) dans le cadre de l’Initiative Nationale pour l’Agriculture Française (INAF), développée en collaboration avec le MAASA. Ce dispositif consiste en un portefeuille de prêts garantis à destination des exploitants agricoles afin de renforcer leur compétitivité. La gestion de cette garantie est assurée par le FEI.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 ##### DÉPENSES D’INTERVENTION : AE = 111 107 421 € CP = 120 856 329 €
 
@@ -1836,7 +1788,6 @@ Cette sous-action finance une aide pour faciliter le démarrage de l’exploitat
 Cette sous-action finance le Plan de compétitivité et d’adaptation des exploitations agricoles (PCAE) visant à accompagner la modernisation, la compétitivité et l’adaptation des exploitations agricoles à travers un plan de soutien aux investissements. Ce dispositif est cofinancé par des crédits du FEADER dans le cadre de la PAC. Depuis 2023, les régions sont l’autorité de gestion du PCAE dans le cadre de la programmation 2023-2027. L’État reste l’autorité de gestion pour Mayotte et Saint-Martin.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 Le montant de CP assure le paiement des engagements antérieurs contractés lors de l’ancienne programmation PAC.
 
@@ -1870,7 +1821,6 @@ Le détail de cette sous-action figure dans la catégorie Transfert aux entrepri
 Les montants programmés en LFI 2025, 516 327 815 € en AE et 515 088 140 € en CP, font état d’une surconsommation de 7 154 969 € en AE et d’une sous-consommation de 3 347 153 € en CP, pour s’établir à 523 842 784 € en AE et 511 740 987 € en CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 <!-- tableau id=p061-t157 pages=61 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1910,7 +1860,6 @@ Ces crédits ont financé les indemnisations des personnes physiques ou morales 
 Cette dépense correspond aux aides ICHN payées aux agriculteurs. La majorité des crédits de cette sous-action relève de la catégorie « Transfert aux entreprises ».
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Pastoralisme et lutte contre la prédation : AE = 441 694 € CP = 402 929 €
 
@@ -1953,7 +1902,6 @@ Le montant en CP correspond aux paiements d’engagement antérieurs relatifs au
 Ces crédits sont délégués à l’Institut français du cheval et de l’équitation (IFCE) pour financer les aides à la filière : appui technique aux éleveurs, subventions aux associations nationales de races, concours et manifestations et, de manière générale, l’amélioration génétique des équidés.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 ##### Appui aux SAFER : AE = 652 060 € CP = 652 060 €
 
@@ -1978,7 +1926,6 @@ Ces crédits financent les mesures du plan stratégique national (PSN) de la PAC
 La majorité des crédits de cette sous-action relève de la catégorie « Transfert aux autres collectivités ». Ces crédits financent l’engagement du ministère de l’agriculture et de la souveraineté alimentaire dans le Groupement d’Intérêt Scientifique Sol pour le déploiement des systèmes d’information sur les sols en France. Une nouvelles convention cadre du GIS Sols 2025-2031 portant sur une période de 7 ans (2025-2031) a été signée fin 2024. Cette sous-action finance également des études, expertises, et outils portant sur l’agroécologie, la gestion durable des territoires ou encore la préservation de la biodiversité. Ils permettent d’appuyer les réformes réglementaires et la mise en œuvre opérationnelle des politiques portées par le ministère.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 TRANSFERT AUX COLLECTIVITÉS : AE = 4 069 003 € CP = 2 570 044 € Hydraulique agricole et ouvrages domaniaux : AE = 3 509 367 € CP = 1 652 260 €
 
@@ -2023,7 +1970,6 @@ Le détail de cette sous-action figure dans la catégorie « Transfert aux entre
 ##### Pastoralisme et lutte contre la prédation : AE = 201 927 € CP = 258 377 €
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 Le détail de cette sous-action figure dans la catégorie « Transfert aux entreprises ».
 
@@ -2049,7 +1995,6 @@ Cette action vise à soutenir les entreprises et exploitations agricoles par la 
 Les montants programmés en LFI 2025, 156 920 000 € en AE = CP, font état d’une sous-exécution de 13 314 020 € en AE et 13 294 789 € en CP, pour s’établir à 143 605 980 € en AE et 143 625 211 € en CP. Cette sous-exécution s’explique notamment par l’annulation de crédits de la mise en réserve initiale dans le cadre de la mise en œuvre du schéma de fin de gestion.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t157 pages=66 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2090,7 +2035,6 @@ Ces crédits visent à améliorer la prévention des risques professionnels des 
 Ces mesures ainsi financées entrent dans le cadre des actions programmées dans le 5e plan santé au travail (PST4 2026-2030) du Ministère du travail. La Ministre de l’agriculture, de l’agro-alimentaire et de la souveraineté alimentaire y contribue en qualité de Ministre du travail des professions agricoles, ce plan fait l’objet, par ailleurs, d’une large consultation du Conseil d’orientation sur les conditions de travail (COCT).
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 ##### Exonérations et prises en charge de cotisations sociales AE = 143 328 396 € CP = 143 328 396 €
 
@@ -2122,7 +2066,6 @@ L’exécution de ces crédits est détaillée dans la catégorie intervention �
 Par rapport aux montants programmés en LFI 2025, 287 834 890 € en AE et 290 207 395 € en CP, on constate une sous-exécution de 15 847 008 € en AE et de 13 927 445 € en CP. L’exécution s’établit donc à 271 987 882 € en AE et 276 279 950 € en CP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t211 pages=68 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2161,7 +2104,6 @@ Ces crédits sont exécutés dans leur intégralité par les services déconcent
 Ces crédits ont financé les frais occasionnés par le classement de forêts en forêts de protection (frais d’enquêtes publiques et de géomètres) et par des opérations de lutte phytosanitaire (suivi entomologique, études sur les dépérissements et des pathogènes, etc.).
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 ##### Études, recherches et Institut technologique Forêt Cellulose Bois construction Ameublement (FCBA) AE = 193 514 € CP = 229 289 €
 
@@ -2200,7 +2142,6 @@ L’écart entre l’exécution constatée et le montant LFI correspond exclusiv
 L’exécution budgétaire sur l’ensemble de cette ligne est décrite dans la catégorie « transfert aux entreprises ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INVESTISSEMENT AE = 5 652 952 € CP= 8 154 526 €
 
@@ -2233,7 +2174,6 @@ TRANSFERTS AUX MÉNAGES : AE = 0 € CP = 18 677 €
 Restauration des terrains de montagne (RTM) AE = 0 € CP = 18 677 € Il s’agit d’une erreur d’imputation. Le détail de l’exécution pour cette sous-action est décrit dans la catégorie « immobilisations corporelles de l’État ».
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 TRANSFERTS AUX ENTREPRISES : AE = 52 909 929 € CP = 49 194 746 € Mission d’intérêt général (ONF) AE = 44 709 164 € CP = 44 331 634 €
 
@@ -2268,7 +2208,6 @@ Ce dispositif a financé principalement des mesures de soutien aux acteurs de la
 - L’appui aux démarches collectives d’animation territoriale, permettant de mettre en œuvre les programmes régionaux de la forêt et du bois (PRFB), déclinant le programme national de la forêt et du bois (PNFB) ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 - L’accompagnement à la création de GIEEF (groupement d’intérêt économique et environnemental forestier) afin de faciliter le regroupement en gestion des propriétaires et l’élaboration de documents de gestion durable dans le cadre de ces regroupements en vue de dynamiser la gestion des forêts et la commercialisation des bois ;
 
@@ -2303,7 +2242,6 @@ L’exécution de ces crédits est détaillée dans la catégorie « immobilisat
 ##### Études, recherche et Institut technologique Forêt Cellulose Bois construction Ameublement (FCBA) AE = 6 570 000 € et CP = 6 825 118 €
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 Ces crédits ont permis de financer :
 
@@ -2339,7 +2277,6 @@ Le détail de cette sous-action figure dans la catégorie « Transfert aux entre
 Avec une consommation de 419 313 619 € en AE et 419 240 920 € en CP, les crédits de l’action 27 affichent une sous-exécution d’un montant de 21 031 980 € en AE et 21 104 679 € en CP par rapport aux montants des crédits LFI 2025.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t157 pages=74 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2384,7 +2321,6 @@ Institut français du cheval et de l’équitation (IFCE) : AE = 31 724 606 € 
 Cette somme correspond à la subvention pour charge de service public (SCSP) versée à l’établissement par le MAASA.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 ##### Agence Bio : AE = 2 677 011 € CP = 2 677 011 €
 
@@ -2423,7 +2359,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS AE = 12 599 993 € CP = 12 600 000 €
 Ces crédits financent la convention entre le MAASA, l’Agence de services et de paiement et l’Institut national de l’information géographique et forestière au titre de l’actualisation du registre parcellaire graphique pour la PAC.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Provision pour aléas - Apurement communautaire : AE = -7 €
 
@@ -2465,7 +2400,6 @@ Un retrait d’engagement juridique sur année antérieure a été opéré sur c
 Les montants programmés en LFI 2025, 336,1 M€ en AE et 257,1 M€ en CP en CP, font état d’une sous consommation de 251 M€ en AE et 195 M€ en CP, pour s’établir à 85 M€ en AE et 62 M€ en CP. La sous-exécution par rapport à la LFI est liée à plusieurs évènements survenus en gestion : l’application de gels et surgels sur ces crédits (47 M€ et 34 M€ en AE et en CP), le redéploiement de ces crédits vers d’autres lignes pour financer le Fonds hydraulique du Plan eau (pour lequel le choix a été fait d’imputer les dépenses sur la ligne hydraulique historique, cf. action 24) et vers les dispositifs de crises et enfin, la mise en œuvre d’arbitrage reportant certains dispositifs de renouvellement forestier (52 M€ en AE et 25 M€ en CP) pour parvenir au respect de la norme de dépense du budget de l’État en fin d’année 2025.
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t157 pages=77 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2514,7 +2448,6 @@ Les montants programmés en LFI 2025, 336,1 M€ en AE et 257,1 M€ en CP en CP
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 29.01- PLAN HAIE : AE = 6 130 427 € CP = 14 152 467 €
 
@@ -2555,7 +2488,6 @@ Ces dépenses correspondent aux paiements de projets alimentaires territoriaux (
 TRANSFERTS AUX AUTRES COLLECTIVITÉS : AE = 149 954 € CP = 332 330 € Ces dépenses correspondent à des PAT mis en œuvre dans différentes régions.
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 ##### 29-05. DECARBONATION EN AGRICULTURE : AE = 0 € CP = 350 000 €
 
@@ -2596,7 +2528,6 @@ TRANSFERTS AUX ENTREPRISES : AE = 17 757 818 € CP = 4 439 455 €
 Ces crédits ont financé l’appel à projet 2025 relatif au soutien au développement de la filière bois (aval) (Équipement productif de transformation des produits bois) porté par l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 29-08. LA DÉFENSE DE LA FORET CONTRE LES INCENDIES (DFCI) : AE = 8 154 912 € CP = 7 692 382 €
 
@@ -2639,7 +2570,6 @@ DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL : AE = 146 341 € CP
 Ces crédits financent les frais de gestion de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) pour le déploiement du dispositif « Exploitation forestière et sylviculture performantes et résilientes » dont le contenu est décrit dans la section « transferts aux entreprises ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 ##### DÉPENSES D’INTERVENTION : AE = 8 223 287 € CP = 10 445 307 €
 
@@ -2678,7 +2608,6 @@ Cette ligne finance les premiers travaux de réalisation par l’IGN, en lien av
 Cette ligne finance la reconstitution de peuplements forestiers sinistrés et l’adaptation des forêts de ces territoires au changement climatique. Une convention a été signée en septembre 2024 avec l’ONF chargé de la mise en œuvre de ces opérations dans les forêts domaniales et départementalo-domaniales.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 TRANSFERT AUX AUTRES COLLECTIVITÉS : AE = 917 800 € CP = 1 382 357 €
 
@@ -2693,7 +2622,6 @@ DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL AE = -302 773 € CP 
 Pour répondre au surcroît d’activité liée à la planification écologique, les services déconcentrés du ministère ont bénéficié d’un marché d’intérim pour l’année 2024 pour 2,6 M€ en AE. Le versement des CP a permis de solder ce marché en début 2025.
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2769,7 +2697,6 @@ Pour répondre au surcroît d’activité liée à la planification écologique,
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet. En 2025, le programme 149 a versé 475,7 M€ en AE et 475,8 M€ en CP de subventions pour charges de service public (SCSP) aux opérateurs de la mission AAFAR pour financer leur fonctionnement courant. L’écart entre les SCSP versées et l’exécution résulte principalement de la mise en réserve.
 
@@ -2784,7 +2711,6 @@ Les transferts du programme 149, d’un montant de 603,5 M€ en AE et 608,4 M�
 - les aides à la filière sucre dans les DOM ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 - les aides à l’agriculture en cofinancement du fonds européen agricole pour le développement durable FEADER (installation, modernisation, indemnisation compensatrice des handicaps naturels (ICHN), mesures agro-environnementales et climatiques (MAEC-Bio), lutte contre la prédation, réseau rural) et gérées par les DRAAF ;
 
@@ -2825,7 +2751,6 @@ Ces transferts financent :
 - l’aide aux industries sucrières dans le cadre de la fin des quotas sucriers ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 - les crédits d’orientation territorialisés pour financer la contrepartie nationale au fonds européen agricole pour le développement rural (FEADER) Mayotte (les crédits d’orientation territorialisés étant également apportés par le P123)
 
@@ -2854,7 +2779,6 @@ Les transferts depuis le programme 149 correspondent à des actions de promotion
 Les transferts depuis le programme 149 correspondent notamment à des actions d’expertise technique sur l’eau, d’actions d’appui technique dans le secteur des ressources génétiques forestières, télédétection des dépérissements et de la mortalité en forêt et de soutien au pôle RENFOR « renouvellement des peuplements forestiers » pour un montant en AE de 2 M€ et 2,2 M€ en CP.
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2911,7 +2835,6 @@ Les transferts depuis le programme 149 correspondent notamment à des actions d�
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p088-t157 pages=88 -->
 - **Titre** : FISCALITE AFFECTEE AUX OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -2930,7 +2853,6 @@ Les transferts depuis le programme 149 correspondent notamment à des actions d�
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 ## Opérateurs
 
@@ -3024,7 +2946,6 @@ Un contrat d’objectifs et de performance 2025-2028 a été conclu entre l’É
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -3051,7 +2972,6 @@ Les dépenses ASP du 174 correspondent aux dépenses d’intervention des deux d
 - « chèque énergie » (465 M€ LFI, 542,4 M€ en exécution) : La loi du 17 août 2015 relative à la transition énergétique pour la croissance verte a instauré le chèque énergie. Il s’agit d’un titre spécial de paiement permettant aux ménages dont le revenu fiscal de référence est, compte tenu de la composition du ménage, inférieur à un plafond, d’acquitter tout ou partie du montant des dépenses d’énergie relatives à leur logement. L’année 2025 marque la première année de mise en œuvre opérationnelle du dispositif ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### - « aides à l’acquisition des véhicules propres » (496 M€ LFI, 424,7 M€ en exécution). Ces dépenses regroupent :
 
@@ -3068,7 +2988,6 @@ Les dépenses ASP du 174 correspondent aux dépenses d’intervention des deux d
 - Les crédits nécessaires aux appels à projets expérimentaux relatifs aux diagnostics modulaires pour 1,8 M€. Par ailleurs, 40,8 M€ de crédits de paiements ont été versés en 2025.
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -3114,7 +3033,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t151 pages=94 -->
 - **Titre** : TRESORERIE
@@ -3168,7 +3086,6 @@ En 2025, l’ASP dégage une trésorerie hors compte de tiers de 73,12 M€, con
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t151 pages=95 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -3222,7 +3139,6 @@ En 2025, l’ASP dégage une trésorerie hors compte de tiers de 73,12 M€, con
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t141 pages=96 -->
 - **Unité** : (en milliers d'euros)
@@ -3260,7 +3176,6 @@ En 2025, l’ASP dégage une trésorerie hors compte de tiers de 73,12 M€, con
 Le schéma d’emplois était de -11 ETP pour un réalisé de +3 ETP, ce qui fait un écart de 14 ETP. La sur-exécution du SE en 2025 correspond à un rattrapage d’une forte sous-exécution consécutive des SE 2023 (prévu à 25, il s’est exécuté à 14,2 ETP) et 2024 (prévu à 25, il s’est exécuté à 3 ETP).
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 #### OPÉRATEUR CNPF - Centre national de la propriété forestière
 
@@ -3298,7 +3213,6 @@ L’établissement est par ailleurs lié par un contrat d’objectifs et de perf
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 Les crédits versés par le programme 149 en 2025 au titre de la subvention pour charges de service public s’élèvent à 16,7 M€ en AE et 16,8 M€ en CP. Ils contribuent au fonctionnement courant de l’établissement.
 
@@ -3348,7 +3262,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 Le compte de résultat du compte financier 2025 présente un résultat net déficitaire de -1,8 M€ et une capacité d’autofinancement négative de -123 k€.
 
@@ -3402,7 +3315,6 @@ Le compte de résultat du compte financier 2025 présente un résultat net défi
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t151 pages=100 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -3462,7 +3374,6 @@ Le compte de résultat du compte financier 2025 présente un résultat net défi
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 <!-- tableau id=p101-t203 pages=101 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -3488,7 +3399,6 @@ Malgré le fort impact de la période de services votés en début d’exercice 
 Enfin, FranceAgriMer a renforcé son rôle d’expertise indépendante afin de répondre aux besoins des filières de l’agriculture et de la pêche notamment par la production de données et d’informations économiques, ainsi que son implication dans la recherche de synergies entre acteurs et filières afin de développer les à l’international. Le COP 2024–2028 de FranceAgriMer sur le support à l’export et la coopération internationale montre en 2025 trois résultats principaux.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 - Sur la formation à l’export, plus de 1 675 professionnels ont été formés lors de webinaires (Journées Export Agro) et un groupe de travail a été créé pour mieux adapter les formations. Le taux de rejet des dossiers d’agrément dans Expadon2 reste autour de 17 %, avec une légère amélioration par rapport aux années précédentes.
 
@@ -3538,7 +3448,6 @@ Enfin, FranceAgriMer a renforcé son rôle d’expertise indépendante afin de r
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. En 2025, FranceAgriMer a bénéficié de 431,6 M€ de financement de l’État, dont 137,5 M€ en AE et 284,9 M€ en CP issus du Programme 149.
 
@@ -3575,7 +3484,6 @@ Sur le programme 206, FranceAgriMer a reçu un montant total de 54,3 M€ en AE 
 La sous-consommation des crédits s’explique par une reprogrammation d’une partie des crédits dédiée à la planification écologique afin de répondre aux crises sanitaires.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur le programme 205, les dépenses d’intervention ont permis de financer :
 
@@ -3600,7 +3508,6 @@ Les crédits du programme 304 financent, d’une part, la part nationale d’ach
 - Un montant de 900 k€ en AE et de 765 k€ en CP est venu compléter la dotation 2025 de FranceAgriMer au titre de l’appel à propositions pour le plan de « Lutte contre le dépérissement du vignoble » (PNDV) qui vise à lutter contre les différents facteurs qui interviennent dans le dépérissement du vignoble. Le versement du solde de la dotation 2019 pour le même plan a, enfin, été versé (52,3 k€ en CP).
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -3655,7 +3562,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 Au terme de l’exercice 2025, la trésorerie s’élève à 498,06 M€, dont 128,8 M€ au titre des opérations pour compte de tiers. 318,3 M concernent la trésorerie en compte propre et 50,9 M€ des fonds européens dont FAM est dépositaire.
 
@@ -3757,7 +3663,6 @@ Au terme de l’exercice 2025, la trésorerie s’élève à 498,06 M€, dont 1
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 <!-- tableau id=p107-t738 pages=107-108 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3779,7 +3684,6 @@ Au terme de l’exercice 2025, la trésorerie s’élève à 498,06 M€, dont 1
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p108-t279 pages=108 -->
 - **Unité** : (en milliers d'euros)
@@ -3819,7 +3723,6 @@ Les effectifs hors plafond se composent de deux catégories :
 \1. Apprentis : 15,28 ETPT consommés. L’établissement a relevé son plafond de 14 à 20 en 2025, et l’exécution dépasse d’environ 2 ETPT celle de 2024, traduisant un engagement soutenu en faveur de l’apprentissage.
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 \2. Coopération internationale (financée sur ressources externes) : 3,35 ETPT, en hausse par rapport à 2024 (2,34), principalement en raison de la mobilisation à plein temps du conseiller résident de jumelage pour le Maroc
 
@@ -3854,7 +3757,6 @@ L’Agence bio a par ailleurs poursuivi ses objectifs contenus dans son contrat 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -3886,7 +3788,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 <!-- tableau id=p111-t141 pages=111 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3933,7 +3834,6 @@ La trésorerie de l’Agence Bio passe de 28,4 M€ à 22,9 M€ entre 2024 et 2
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t130 pages=112 -->
 - **Unité** : (en milliers d'euros)
@@ -4007,7 +3907,6 @@ La trésorerie de l’Agence Bio passe de 28,4 M€ à 22,9 M€ entre 2024 et 2
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 <!-- tableau id=p113-t293 pages=113 -->
 - **Unité** : (en milliers d'euros)
@@ -4043,7 +3942,6 @@ La trésorerie de l’Agence Bio passe de 28,4 M€ à 22,9 M€ entre 2024 et 2
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. L’effectif au 31/12/2025 est de 19,88 ETPT sous-plafond et de 3 hors plafond. Le plafond d’emplois voté en loi de finances initiale s’élevait à 20 ETPT associé à un schéma d’emploi nul.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR IFCE - Institut français du cheval et de l'équitation
 
@@ -4078,7 +3976,6 @@ L’IFCE a par ailleurs, en tant qu’institut technique agricole, poursuivi ses
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Pour l’essentiel, l’État alloue à l’IFCE des moyens de fonctionnement. En 2025, les subventions pour charges de service public (SCSP) versées à l’Établissement se décomposent de la manière suivante :
 
@@ -4095,7 +3992,6 @@ Les transferts depuis le programme 149 vers l’IFCE s’élèvent à 2,6 M€ e
 - des actions d’assistance technique auprès des éleveurs à travers des projets de promotion et de transfert d’information.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -4143,7 +4039,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 La capacité d’autofinancement passe de 74,4 k€ et s’établit à 5,9 M€. Pour rappel, elle était de 5,5 M€ fin 2024.
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 <!-- tableau id=p117-t151 pages=117 -->
 - **Titre** : TRESORERIE
@@ -4199,7 +4094,6 @@ Pour information, le montant de trésorerie fléchée est de 2,1 M€.
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t151 pages=118-119 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -4252,7 +4146,6 @@ Pour information, le montant de trésorerie fléchée est de 2,1 M€.
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 <!-- tableau id=p119-t437 pages=119 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4292,7 +4185,6 @@ Pour information, le montant de trésorerie fléchée est de 2,1 M€.
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 Le solde budgétaire de l’IFCE est de -1,6 M€ en 2025, ce qui constitue une remontée progressive depuis fin 2023 où il était de -4,9 M€.
 
@@ -4324,7 +4216,6 @@ Durant cet exercice 2025, un important travail a été réalisé dans le secteur
 L’accompagnement des ODG s’est poursuivi avec l’organisation de 7 réunions régionales pour des échanges inter-ODG et la mise en place de 3 webinaires autour de la campagne de communication et l’utilisation des outils mis à disposition des ODG. Près de 200 ODG y ont participé.
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 Sur la modernisation de l’établissement, un travail a été engagé pour identifier les leviers possibles pour gagner en efficience. Cela devrait se traduire par une feuille de route en 2026 intitulé « INAO 2028 ». Des évolutions ont déjà été mises en place : priorisation des interventions en matière de protection du foncier, modification des procédures en CNAOV sur la gestion des essais sur les nouveaux cépages (VIFA) et la gestion de rendements annuels. De même, des discussions ont été engagées visant à améliorer la pérennité financière de l’établissement.
 
@@ -4352,7 +4243,6 @@ L’INAO a poursuivi l’exécution de son contrat d’objectifs et de performan
 Le montant de la subvention pour charges de service public versée par le programme 149 à l’INAO s’élève à 17,2 M€ en AE et en CP. Ce montant est cohérent avec le montant prévu en loi de finances, l’écart provenant de la mise en réserve.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -4398,7 +4288,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t151 pages=123 -->
 - **Titre** : TRESORERIE
@@ -4488,7 +4377,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p124-t516 pages=124 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4528,7 +4416,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 Les recettes de l’INAO sont principalement constituées de la subvention pour charge de service public (73,4 %) et des droits perçus sur les produits sous signe officiel de qualité et d’origine (25,4 %).
 
@@ -4556,7 +4443,6 @@ Lieu d’échanges et de réflexion sur les filières agricoles et agroalimentai
 L’année 2025 marque la deuxième année d’exécution du Contrat d’objectifs et de performance (COP) 2024-2028. Cette année encore, le paiement des aides a été la priorité, permettant un paiement dans les délais. Le taux d’exécution du FEAGA atteint ainsi 99,8 %, en amélioration par rapport à 2024. Le taux d’exécution des aides POSEI atteint 96 %.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, suite aux ouragans Chido et Garance, les dossiers de paiement, toutes mesures confondues, pour Mayotte et La Réunion ont été priorisés.
 
@@ -4585,7 +4471,6 @@ Les transferts à l’ODEADOM issus du programme 149 s’élèvent à 89,5 M€ 
 - les crédits d’orientation territorialisés pour financer la contrepartie nationale au fonds européen agricole pour le développement rural (FEADER) Mayotte (les crédits d’orientation territorialisés étant également apportés par le P123) - les crédits pour soutenir le développement agricole de Saint-Pierre-et-Miquelon.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -4631,7 +4516,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p128-t151 pages=128 -->
 - **Titre** : TRESORERIE
@@ -4707,7 +4591,6 @@ Au compte financier 2025, l’ODEADOM enregistre une trésorerie globale de 54,4
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 <!-- tableau id=p129-t363 pages=129 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4747,7 +4630,6 @@ Au compte financier 2025, l’ODEADOM enregistre une trésorerie globale de 54,4
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p130-t151 pages=130 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -4781,7 +4663,6 @@ Durant cet exercice, tout en poursuivant la mise en œuvre de leurs missions dan
 L’exercice 2025 continue d’être, à l’instar des quatre années précédentes, bénéficiaire (+5 M€) et a contribué à la poursuite du désendettement de l’Office (-9 M€), soit un reflux de moitié de la dette en cinq ans. Toutefois, le fort recul du résultat net (-25 M€ vs. 2024) traduit les fragilités intrinsèques du modèle de financement de l’établissement, qui fait face aux aléas des cours du bois.
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t165 pages=131-132 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4838,7 +4719,6 @@ L’exercice 2025 continue d’être, à l’instar des quatre années précéde
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -4861,7 +4741,6 @@ La sous-consommation s’explique par le fait que les travaux sur lesquels se fo
 Sur le programme 113, l’ONF a reçu 3,2 M€ de CP en 2025, correspondant au versement du solde de la convention MIG DOM ONF - MOM 2024, d’un montant de 641 034 € et aussi des 80 % de la convention 2025 portant sur un appui financier de 3 205 172 €, soit 2 564 138 €. La validation du rapport final à recevoir au plus tard le 30 mai 2026, permettra le paiement des 20 % en 2026 (641 034 €).
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -4935,7 +4814,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p134-t428 pages=134 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -4957,7 +4835,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 # PROGRAMME 206 : Sécurité et qualité sanitaires de l'alimentation
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4980,7 +4857,6 @@ L’année 2025 a été marquée par une forte pression sanitaire et un contexte
 En 2025, la DGAL a été confrontée à plusieurs épizooties majeures, dont la dermatose nodulaire contagieuse (DNC) en juin, l’influenza aviaire hautement pathogène (IAHP) et la tuberculose bovine. Elle a aussi fait face à la détection, en novembre dans les Landes, du nématode du pin, organisme responsable d’une maladie végétale grave affectant les conifères, premier cas identifié sur le territoire national, qui a conduit à l’activation immédiate d’un plan d’urgence.
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 Ces événements ont confirmé l’importance d’un dispositif sanitaire fondé sur l’anticipation, la surveillance et la réactivité. Parallèlement, les réformes structurantes se sont poursuivies avec le lancement des Assises du sanitaire animal et la mise en œuvre de la loi de santé animale.
 
@@ -4999,7 +4875,6 @@ D’une part, l’objectif 1 est pleinement atteint : la diminution de l’expos
 ##### L’objectif 2 présente aussi un bilan positif, avec des marges d’amélioration : si des progrès sont enregistrés en matière de suites d’inspection et de traitement, par l’ANSES, des dossiers d’autorisation de mise sur le marché dans
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 les délais réglementaires, l’absence de saisines urgentes de l’ANSES au cours de l’exercice ne permet pas d’apprécier intégralement la capacité de réaction du dispositif en situation réelle.
 
@@ -5026,7 +4901,6 @@ Enfin, l’objectif 3 est atteint, attestant d’une efficience consolidée du s
 ##### INDICATEUR 3.2 : Efficacité des services de contrôle sanitaire
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5079,7 +4953,6 @@ Mode de calcul :
 La stratégie Écophyto 2030, publiée en mai 2024, vise une réduction de 50 % de l’utilisation et des risques liés aux produits phytopharmaceutiques d’ici 2030, par rapport à la moyenne de la période 2011-2013.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 Le suivi de cet objectif repose principalement sur l’indicateur européen HRI1. En 2025 (données 2023), le HRI1 s’établit à 51,22, soit une baisse de 3,45 points par rapport à 2024 (données 2022) et de 48,78 points par rapport à la période de référence 2011-2013. Cette évolution s’explique notamment par le retrait d’approbation de certaines substances actives ainsi que par les avancées issues des plans Écophyto successifs. Si la valeur observée pour 2023 se rapproche de la cible fixée pour 2030, la poursuite des efforts demeure nécessaire. Le rapport de saisine confié à l’INRAE sur l’évolution de la méthodologie de calcul du HRI1 a été transmis aux ministères pilotes au premier trimestre 2025. Ses conclusions ont été présentées lors du comité d’orientation stratégique et de suivi Écophyto, puis un groupe de réflexion du COS s’est réuni le 20 juin 2025 et ses membres ont été invités à transmettre des contributions écrites, qui nourriront la position française sur l’évolution du HRI1 auprès de la Commission européen.
 
@@ -5120,7 +4993,6 @@ Mode de calcul de l’indicateur :
 - Dénominateur : nombre de départements.
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -5174,7 +5046,6 @@ Mode de calcul de l’indicateur :
 - Dénominateur : nombre de saisines urgentes déposées par le ministère en charge de l’agriculture traitées au cours de l’exercice.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -5217,7 +5088,6 @@ Mode de calcul de l’indicateur :
 À partir de 2024, l’indicateur intègre également les suites administratives gérées par les services départementaux pour les inspections réalisées par les délégataires dans le cadre de la police sanitaire unique.
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -5258,7 +5128,6 @@ Mode de calcul de l’indicateur :
 La politique d’exercices fait partie du dispositif d’amélioration continue et s’intègre dans la planification et la préparation des services à la gestion de crises sanitaires en santé animale. Déclinée en cycles de trois ans, elle adapte les objectifs en fonction du contexte sanitaire. Le cycle d’exercices en cours 2025-2027 a débuté au 1er janvier 2025 pour s’achever au 31 décembre 2027. L’instruction technique DGAL/MUS/2025-252 présente la politique de mises en situation (entraînement et exercice) conduite pour 2025/2027 et précise les objectifs de cette campagne.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 L’objectif du Projet Annuel de Performance vise à ce que chaque département, réalise au moins un exercice relatif à une maladie à plan d’urgence (maladies réglementées à éradication immédiate, en référence à la Loi santé Animale) dans la cadre du dispositif Orsec piloté par le ministère de l’intérieur. Cette action s’inscrit dans la planification des exercices interministériels sous l’autorité du préfet.
 
@@ -5318,7 +5187,6 @@ Mode de calcul de l’indicateur :
 En 2025, le délai moyen de traitement des rapports d’inspection s’établit à 11,7 jours, pour une cible fixée à 18 jours dans le PAP 2025. Ce résultat traduit une amélioration notable, qui doit toutefois être interprétée avec prudence. Les résultats diffèrent selon les domaines techniques d’inspection. L’indicateur est le plus favorable en sécurité sanitaire des aliments (SSA), domaine qui concentre le plus grand nombre d’inspections. Cette situation contribue à abaisser le délai agrégé et explique en partie l’écart entre les résultats par domaine et la valeur consolidée. Depuis la mise en place de la police sanitaire unique en 2023, certaines inspections sont réalisées par des délégataires. Intégrées au calcul de l’indicateur pour la première fois en 2025, elles concernent majoritairement des établissements de remise directe au consommateur et des situations plus standardisées, conduisant à des délais de production de rapports plus courts (5,3 jours en moyenne), contre 16,8 jours pour les inspections réalisées directement par les services de l’État. Dans le domaine de la santé et protection des végétaux, une amélioration est constatée depuis plusieurs années (19 jours en moyenne en 2025 contre 28 jours en 2019). Cette évolution favorable peut toutefois être influencée par une correction méthodologique intervenue en septembre 2024, avec l’intégration des inspections liées à la gestion des foyers dans le calcul de l’indicateur. En santé et protection des animaux, le délai moyen se maintient à 18 jours. La multiplication des crises sanitaires animales a fortement mobilisé les services et n’a pas permis d’améliorer les délais.
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 Pour 2026, l’objectif est de maintenir ce niveau de performance tout en préservant la qualité des rapports d’inspection. Indicateur 3.2.2_Taux de prélèvements dont l’analyse est exploitable
 
@@ -5327,7 +5195,6 @@ La cible fixée à 85 % pour 2025 n’est pas atteinte (80 %), dans un contexte 
 La délégation concerne environ 15 000 prélèvements sur les 75 000 réalisés dans le cadre du dispositif. Elle intègre des matrices nouvelles et des modalités d’acheminement spécifiques, qui ont pu entraîner certains délais et la non-analysabilité de prélèvements. Des travaux sont engagés pour sécuriser ces délais. Enfin, la mise en place fin 2025 d’une portée d’accréditation spécifique pour les délégataires devrait favoriser l’atteinte de la cible en 2026.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -5390,7 +5257,6 @@ La délégation concerne environ 15 000 prélèvements sur les 75 000 réalisés
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 147 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -5420,7 +5286,6 @@ La délégation concerne environ 15 000 prélèvements sur les 75 000 réalisés
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t136 pages=148 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -5477,7 +5342,6 @@ La délégation concerne environ 15 000 prélèvements sur les 75 000 réalisés
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
 <!-- tableau id=p149-t323 pages=149 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5512,7 +5376,6 @@ La délégation concerne environ 15 000 prélèvements sur les 75 000 réalisés
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p150-t164 pages=150 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -5556,7 +5419,6 @@ La délégation concerne environ 15 000 prélèvements sur les 75 000 réalisés
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t136 pages=151 -->
 - **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
@@ -5606,7 +5468,6 @@ La délégation concerne environ 15 000 prélèvements sur les 75 000 réalisés
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p152-t136 pages=152 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -5626,7 +5487,6 @@ La délégation concerne environ 15 000 prélèvements sur les 75 000 réalisés
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 153 -->
 
 ## Justification au premier euro
 
@@ -5675,7 +5535,6 @@ La délégation concerne environ 15 000 prélèvements sur les 75 000 réalisés
 Dans le cadre de la loi de finances pour 2025, un amendement relatif à l’accroissement du financement du régime spécial d’approvisionnement (RSA) est venu réduire les crédits du programme 206 de 5 M€ en AE et CP afin d’abonder les crédits de ce régime qui prend en charge partiellement le coût du fret pour l’alimentation animale.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, un amendement du sénat (N° II-336 rect.) est également venu réduire les crédits du programme 206 de 845 k€ en AE et CP afin de donner les moyens au Centre national de la propriété forestière (CNPF) d’assurer sa mission de dynamisation de la gestion de la forêt privée, qui représente les trois quarts de la forêt française.
 
@@ -5710,7 +5569,6 @@ Loi de fin de gestion : -29,0 M€ en AE et -4,5 M€ en CP (texte paru au JO du
 - la prise en charge de frais de système d’information supportés par le programme 215 pour 200 k€ en AE et CP - la prise en charge de dépenses liées à la Leucose bovine à La Réunion supportées par le programme 215 pour 750 k€ en AE et CP
 
 <!-- p. 155 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 155 -->
 
 -la prise en charge de frais de déplacement liés à la DNC supportés par le programme 215 pour 25 k€ en AE et CP
 
@@ -5749,7 +5607,6 @@ ACTION 6 : MISE EN ŒUVRE DE LA POLITIQUE DE SÉCURITÉ ET DE QUALITÉ SANITAIRE
 - Communication Écophyto II+ - Convention entre l’Office français de la biodiversité (OFB) et la Direction générale de l’alimentation : 0,06 M€ en AE et CP (Arrêté du 12 août 2025) ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p156-t151 pages=156 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -5796,7 +5653,6 @@ Le plafond d’emplois du programme 206 a été exécuté à hauteur de 99,7 % e
 Les corrections techniques (+63,33 ETPT) intègrent les effets liés aux dates moyennes d’entrée et de sortie, qui influent sur l’extension en année pleine des flux constatés les années antérieures. L’impact du schéma d’emplois 2025 s’établit à -77,36 ETPT. Il résulte de la combinaison de l’extension en année pleine du schéma 2024 sur 2025 (-162,08 ETPT) et de l’impact du schéma 2025 sur l’exercice (+84,72 ETPT). L’effet en ETPT tient ainsi compte non seulement du schéma d’emplois en valeur absolue, mais également du calendrier des entrées et des sorties
 
 <!-- p. 157 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 157 -->
 
 <!-- tableau id=p157-t217 pages=157 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS A PERIMETRE CONSTANT
@@ -5839,7 +5695,6 @@ En 2025, le programme 206 a réalisé un schéma d’emplois de –31,07 ETP à 
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p158-t136 pages=158 -->
 - **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -5884,7 +5739,6 @@ Les effectifs sont affectés aux services déconcentrés chargés de la mise en 
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 159 -->
 
 <!-- tableau id=p159-t165 pages=159 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -5934,7 +5788,6 @@ Les autres variations des dépenses de personnel s’établissent à +2,80 M€.
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p160-t239 pages=160 -->
 - **Titre** : MESURES CATEGORIELLES
@@ -5953,7 +5806,6 @@ En 2025, les mesures catégorielles représentent pour le programme 206 une dép
 Au titre des mesures indemnitaires, la revalorisation de l’IFSE applicable à compter du 1er janvier 2025 aux agents relevant du RIFSEEP représente un coût de 4 278 902 €, correspondant à une mesure mise en œuvre en année pleine.
 
 <!-- p. 161 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 161 -->
 
 ### Dépenses pluriannuelles
 
@@ -5996,12 +5848,10 @@ Le ministère de l’Agriculture et de la Souveraineté Alimentaire et FranceAgr
 A la suite d’une mission d’accompagnement diligentée par la DINUM entre avril et juillet 2021, la trajectoire Expadon2 a été revue. Le portail d’information et de communication (INFOCOM) a été finalisé avec la mise en place des lettres d’abonnement et la reprise du volet informatif d’Expadon. Pour l’application Certificat, tous les modèles de la filière « Lait et Produits laitiers » ont été déployés avec un usage obligatoire d’Expadon2 depuis juin 2022. Les modèles de la filière « Viandes et Produits carnés » ont été déployés progressivement et l’usage de Expadon2 a été rendu obligatoire en octobre 2024. Les modèles des autres filières encore disponibles sur Expadon sont en cours de reprise pour permettre un décommissionnement d’Expadon. Un accompagnement spécifique a été mis en place pour permettre d’assurer au mieux cette transition d’Expadon vers Expadon2, avec notamment des formations dédiées et une nouvelle équipe d’assistance utilisateur.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur les 2,9 M€ délégués en 2025, FranceAgriMer a exécuté 1,8 M€ (répartis entre la maîtrise d’œuvre, l’hébergement et la tierce recette applicative) sur la partie fonctionnement et 1,1 M€ (répartis entre les logiciels, licences et l’hébergement, l’assistance et l’assistance à maîtrise d’ouvrage) sur la partie investissement.
 
 <!-- p. 163 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 163 -->
 
 <!-- tableau id=p163-t171 pages=163 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6035,7 +5885,6 @@ Sur les 2,9 M€ délégués en 2025, FranceAgriMer a exécuté 1,8 M€ (répar
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLRG – RAP – Budget général / Budget annexe -->
 
 Les restes à payer correspondent à des autorisations d’engagement (AE) (exercice N-1 ou antérieur), non soldées par un paiement au 31/12/N-1. Cette notion englobe les dépenses obligatoires.
 
@@ -6048,7 +5897,6 @@ Hors crise nouvelle et sans nouveau dispositif comme la vaccination, le volume d
 A titre conjoncturel, le programme 206 supporte également des campagnes de vaccinations pour lutter contre les maladies (FCO, MHE) ou les prévenir (IAHP) dont l’impact sur les restes à payer est conséquent. De la même manière, le déploiement de la planification écologique via des projets de longue haleine sur un temps pluriannuel augmente les restes à payer.
 
 <!-- p. 165 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 165 -->
 
 ### Justification par action
 
@@ -6072,7 +5920,6 @@ Les dépenses de fonctionnement correspondent essentiellement à des dépenses e
 Les dépenses d’intervention sont également exécutées principalement par les services déconcentrés en région au titre de la gestion des risques pour la santé des végétaux (activité 10.01), des délégations aux organismes à vocation sanitaire (OVS) pour la surveillance des organismes nuisibles réglementés ou émergents (activité 10.02) et de la promotion de modes de production respectueux de la santé et de l’environnement (activité 15.01).En administration centrale, la consommation relève principalement de l’activité 18.01 et permet de financer les conventions de subvention en faveur d’organismes publics parmi lesquels l’Office National des Forêts (ONF) et le Centre National de la Propriété Forestière (CNPF) pour la surveillance de la santé des forêts.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p166-t170 pages=166 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -6104,7 +5951,6 @@ Par ailleurs, des dépenses de fonctionnement sont aussi nécessaires pour les i
 1 952 003 € en AE et 1 817 355 € en CP (hors minoration des REJB) Sur l’activité 10.02, les dépenses de fonctionnement correspondent essentiellement à une subvention pour charge de service public (SCSP) versée en administration centrale à l’opérateur FranceAgriMer (1,1 M€), à titre de compensation de la suppression de la taxe « bois et plants de vigne ». Au niveau régional, il est constaté une consommation de 0,8 résultant de l’engagement erroné d’une convention de délégation de mission FREDON.
 
 <!-- p. 167 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 167 -->
 
 13.01 - Contrôle des pratiques agricoles de la production des végétaux 533 354 € en AE et 492 408 € en CP (hors minoration des REJB)
 
@@ -6129,7 +5975,6 @@ Les dépenses de fonctionnement portent principalement sur les missions réalis�
 Les investissements réalisés correspondent à l’achat d’un véhicule technique par la DRAAF Occitanie dans le cadre de leurs missions de surveillance et d’inspection. Cette dépense n’avait pas été prévue en LFI.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLRG – RAP – Budget général / Budget annexe -->
 
 13.01 - Contrôle des pratiques agricoles de la production des végétaux 30 762 € en AE et en CP (hors minoration des REJB)
 
@@ -6156,7 +6001,6 @@ Les dépenses des services déconcentrés correspondent aux subventions versées
 - La recherche d’organismes génétiquement modifiés dans le cadre du plan de contrôle des semences à l’importation (90 k€ AE et 50 k€ CP).
 
 <!-- p. 169 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 169 -->
 
 15.01 - Promotion des modes de production respectueux de la santé et de l’environnement 671 622 € en AE et 980 088 € en CP (hors minoration des REJB)
 
@@ -6190,7 +6034,6 @@ Les crédits ouverts en LFI 2025, 122,9,0 M€ en AE et en CP, ont été ajusté
 et d’autre part, par des annulations à hauteur de 3,8 M€ en AE et en CP suite à la LFFG 2025.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLRG – RAP – Budget général / Budget annexe -->
 
 Les crédits disponibles in fine ont été de 180,7 M€ en AE et de 201,7 M€ en CP
 
@@ -6221,7 +6064,6 @@ Cette action a été fortement impactée par l’évolution de la situation sani
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 171 -->
 
 ##### Dépenses de fonctionnement 20.01 - Gestion des maladies animales (hors ESST)
 
@@ -6250,7 +6092,6 @@ Le stockage et l’acheminement de ces vaccins (2,7 M€ AE et 3,8 M€ CP).
 - DNC Le stockage et l’acheminement de ces vaccins (1,5 M€ en AE et CP).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 20.02 - Gestion des maladies animales, délégations aux organismes à vocation sanitaire (OVS)
 
@@ -6279,7 +6120,6 @@ Les dépenses de fonctionnement couvrent aussi la mise en œuvre de visites sani
 - Le dépeuplement des porcins en élevage (2,1 M€ en CP qui correspondent, comme pour le marché de dépeuplement des volailles, au maintien en veille des moyens du titulaire du marché) ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 173 -->
 
 Par ailleurs, la surconsommation constatée sur cette activité résulte principalement des dépenses de crises. En effet, au-delà des crises IAHP, l’exercice 2025 a été marqué par l’arrivée de la DNC conduisant le ministère à prendre des mesures. Les dépenses non prévues en LFI sont réparties comme suit :
 
@@ -6308,7 +6148,6 @@ En AE, le montant en négatif est en lien avec des écritures de réimputations 
 63 178 € en AE et CP (hors minoration des REJB)
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLRG – RAP – Budget général / Budget annexe -->
 
 Non prévues en LFI, ces dépenses concernent l’achat en région de véhicules techniques, destinés aux missions d’inspection et de contrôle.
 
@@ -6333,7 +6172,6 @@ L’exécution des dépenses est exclusivement réalisée par les services déco
 21.01 - Gestion des encéphalopathies spongiformes subaigües transmissibles (ESST) 350 € en AE et 211 € en CP (hors minoration des REJB)
 
 <!-- p. 175 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 175 -->
 
 Cette dépense effectuée en région correspond à la réalisation de tests laboratoires de dépistage des EST. S’agissant de dépenses de fonctionnement courant, il s’agit d’une erreur d’imputation.
 
@@ -6364,7 +6202,6 @@ En administration centrale, sont principalement à noter :
 Exclusivement exécutées par l’administration centrale ces dépenses sont relatives au plan Écoantibio 3 (1,85 M€ en AE, 1,3 M€ en CP) visant à réduire les risques d’antibiorésistance et à promouvoir le bon usage des antibiotiques en médecine vétérinaire.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLRG – RAP – Budget général / Budget annexe -->
 
 En région, il est constaté une exécution de 20 700 € en AE et de 22 747 € en CP correspondant à des réimputations comptables suite à des écritures correctives.
 
@@ -6402,7 +6239,6 @@ Au global en 2025, l’action 3 présente une sous-consommation de 15,3 M€ en 
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 177 -->
 
 ##### Dépenses de fonctionnement 31.01 - Inspection sanitaire dans les établissements du secteur alimentaire
 
@@ -6423,7 +6259,6 @@ Ces dépenses couvrent essentiellement des frais d’analyses officielles de dé
 14 695 659 € en AE et 11 623 148 € en CP (hors minoration des REJB) De manière générale , les dépenses de cette activité s’exécutent dans le cadre de la surveillance de la contamination des denrées et de la gestion des alertes ; elles correspondent principalement à des frais d’analyses des prélèvements réalisées dans le cadre des plans de surveillance et des plans de contrôles (PSPC) des denrées alimentaires d’origine animale. Les plans de surveillance ont pour objectif principal l’évaluation globale de l’exposition du consommateur à des risques chimiques (contaminants chimiques environnementaux, tels les dioxines, furanes, PCB - polychlorobiphényles-, éléments-traces métalliques, etc.) ou biologiques (bactéries telles que Listeria). Les plans de contrôle, quant à eux, portent sur des denrées ciblées représentant un risque accru de contamination et permettant ainsi d’évaluer l’efficacité des mesures de gestion mises en œuvre, et de protéger le consommateur. L’écart constaté par rapport à la LFI résulte d’une part de la mise en œuvre, par les services en région, de la police sanitaire unique (PSU), volet lié aux plans de surveillance et aux plans de contrôles (PSPC) ainsi qu’aux retraits rappels, dont le prévisionnel est intégré en dépenses de fonctionnement alors que certaines dépenses ont été réalisées au titre des dépenses d’intervention.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLRG – RAP – Budget général / Budget annexe -->
 
 Le financement des PSPC et des retraits rappels, d’un total 4 M€ en AE et de 3,6 M€ en CP porte sur le lancement de la campagne 2026 pour 3,9 M€ en AE et 1,1 M€ en CP, le versement liés à la poursuite de la mise en œuvre de la campagne 2025 pour 0,1 M€ en AE et de 1,9 M€ en CP et ledu solde de la campagne 2024 pour 0,6 M€. L’exécution a été réalisée à hauteur de 3,6 M€ en AE et de 3,1 M€ en CP en dépenses de fonctionnement et à hauteur de 0,4 M€ en AE et de 0,5 M€ en CP en dépenses d’intervention.
 
@@ -6448,7 +6283,6 @@ En administration centrale, les dépenses relèvent principalement d’un march�
 28 624 € en AE et en CP (hors minoration des REJB) Non prévues en LFI, les dépenses concernent l’achat en région outre-mer d’un véhicule technique destiné aux missions d’inspection et de contrôle.
 
 <!-- p. 179 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 179 -->
 
 ##### Dépenses d’intervention 31.01 - Inspection sanitaire dans les établissements du secteur alimentaire
 
@@ -6471,7 +6305,6 @@ L’écart constaté par rapport à la LFI résulte d’une part de la mise en �
 L’exécution a été réalisée à hauteur de 3,6 M€ en AE et de 3,1 M€ en CP en dépenses de fonctionnement et à hauteur de 0,4 M€ en AE et de 0,5 M€ en CP en dépenses d’intervention. L’écart avec la LFI résulte aussi de la mise en œuvre en région des mandats SIEG relatifs aux analyses et autres activités officielles confiées aux laboratoires d’analyse agréés dont le prévisionnel est intégré en dépenses de fonctionnement alors que certaines dépenses ont été réalisées au titre des dépenses d’intervention. Pour mémoire, afin sécuriser au regard du droit de la concurrence les missions confiées aux laboratoires d’analyse agréés, l’État a modifié le décret n° 2015-1902 du 30 décembre 2015 relatif aux conditions d’exécution des missions de service public dont sont chargés les laboratoires départementaux d’analyses afin de formaliser via un mandat de service d’intérêt économique général (SIEG) les missions de services public confiées aux laboratoires. Ces mandats SIEG fixent les modalités de calcul et de versement de la compensation financière allouée aux laboratoires pour les activités relevant des obligations de service public qui leur sont confiées. Le financement des mandats SIEG, d’un total de 28,8 M€ en AE et 23,4 M€, porte sur le solde des compensations de l’année 2024 pour 2,3 M€ en AE et 10,2 M€ en CP et sur les compensations de l’année 2025 pour 26,5 M€ en AE et 13,3 M€ en CP.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLRG – RAP – Budget général / Budget annexe -->
 
 L’exécution a été réalisée à hauteur de 6,5 M€ en AE et de 4,1 M€ en CP en dépenses de fonctionnement et à hauteur de 22,3 M€ en AE et de 19,3 M€ en CP en dépenses d’intervention.
 
@@ -6501,7 +6334,6 @@ Les crédits disponibles in fine ont été de 120,3 M€ en AE et de 113,2 M€ 
 Au global en 2025, l’action 4 présente une sous-consommation de 18,6 M€ en AE et de 15,6 M€ en CP par rapport aux crédits disponibles (soit respectivement 15 % et 14 % des AE et des CP disponibles).
 
 <!-- p. 181 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 181 -->
 
 <!-- tableau id=p181-t157 pages=181 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -6539,7 +6371,6 @@ Dépenses de fonctionnement courant : 9 763 711 € en AE et 7 574 953 € en CP
 Les dépenses pour le maintien opérationnel des systèmes d’informations de la DGAL ont été exécutées pour un total de 8,3 M€ en AE et 6,4 M€ en CP. La sous-consommation observée s’explique essentiellement par la difficulté de montée en compétence du prestataire du nouveau marché de maîtrise d’œuvre (MOE) du service du numérique (SNUM), qui a décalé le passage de commande dans l’année et donc les paiements sur 2026.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, 1,5 M€ en AE et 1,2 M€ en CP ont été consommés pour le développement de start up, dont certaines résultent de la réforme de la sécurité sanitaire des aliments et à la reprise d’applications anciennement pilotées par la DGCCRF : -projet SEVES : il s’agit de la reprise de l’ancienne application SORA Alertes. Cet outil permet la gestion partagée des événements sanitaires : sécurité sanitaire des aliments, santé des animaux et des végétaux. La valorisation de ces actions par l’intermédiaire de l’analyse de risque, de bilan annuel des services et d’inducteurs d’activité sera également permise par les nouveaux développements progressivement mis en œuvre ;
 
@@ -6564,7 +6395,6 @@ Dépenses de fonctionnement courant : 4 242 463 € en AE et 4 217 799 € en CP
 Par ailleurs, afin d’assurer la protection des agents de contrôles en PCF, en plus des équipements de protection individuelle respiratoire actuellement insuffisants (récents accidents d’agents à l’ouverture d’un conteneur), des crédits pour la mise en place d’un marché de mesurage des gaz critiques dans les conteneurs avaient été prévus en LFI pour 4,9 M€. La procédure de marché, à initier au niveau régional, n’a pas pu aboutir en 2025 et explique ainsi l’écart avec la LFI. La mise en œuvre de ce marché est décalée en 2026.
 
 <!-- p. 183 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 183 -->
 
 ##### Dépenses d’investissement 4301 - Autres moyens scientifiques et techniques
 
@@ -6597,7 +6427,6 @@ Le ministère de l’Agriculture et de la Souveraineté alimentaire porte la par
 0,02 M€ pour la FAO et plus précisément en lien avec la Convention internationale pour la protection des végétaux afin de participer au financement de la certification phytosanitaire électronique (e-phyto) ; Par ailleurs, des conventions de subvention ont été passées avec plusieurs organismes menant des actions transversales scientifiques et techniques dans le champ de la sécurité sanitaire de l’alimentation :
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLRG – RAP – Budget général / Budget annexe -->
 
 1,8 M€ en AE et 1,5 M€ en CP relatifs au financement des activités de laboratoire national de référence avec Oniris-Laberca et VetAgro Sup ;
 
@@ -6635,7 +6464,6 @@ Transferts : 1 605 000 € en AE et 1 178 000 € en CP (hors minoration des REJ
 Depuis la libéralisation du service public de l’équarrissage (SPE) en 2009, les filières assurent l’essentiel de la gestion et du financement de l’équarrissage. Toutefois, restent à la charge de l’État : la collecte, la manipulation, l’entreposage après collecte, le traitement ou l’élimination d’un ou plusieurs cadavres ou parties de cadavres d’animaux d’élevage de plus de 40 kilogrammes morts en exploitation agricole, outre-mer, ainsi que, en tous lieux, des catégories de cadavres d’animaux et de matières animales dont la liste est fixée par décret, pour lesquelles l’intervention de l’État est nécessaire dans l’intérêt général.
 
 <!-- p. 185 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 185 -->
 
 Trois types d’intervention sont désormais comprises dans le SPE dont le financement et la gestion ont été délégués pour partie par décret à FranceAgriMer (FAM) :
 
@@ -6659,7 +6487,6 @@ Les effectifs du programme sont regroupés dans l’action 06 « Mise en œuvre 
 Les crédits ouverts en LFI 2025, 0,9 M€ en AE et en CP, ont été d’une part, complétés en gestion par le rattachement de fonds de concours (0,06 M€ en AE et en CP) et d’autre part, minorés de 0,05 M€ en AE et en CP au titre d’annulation de crédits par la LFFG 2025. Les crédits disponibles in fine ont été de 0,9 M€ en AE et en CP. La consommation, hors minoration des retraits d’engagement sur engagement juridiques basculées d’années antérieures (REJB) est de 1,2 M€ en AE et de 1,5 M€ en CP. Les données de consommation indiquées ci-après sont présentées hors minoration des REJB. Au global en 2025, l’action 6 présente une sur consommation en AE de 0,3 M€ en AE et de 0,6 M€ en CP par rapport aux crédits disponibles.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p186-t197 pages=186 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -6696,7 +6523,6 @@ Plusieurs campagnes de communication ont ainsi été menées en 2025 et concerne
 - la lutte contre le gaspillage alimentaire (50 k€ en AE et CP) : sensibiliser les citoyens afin de partager des leviers d’action simples ;
 
 <!-- p. 187 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 187 -->
 
 -la prévention de la rage (40 k€ en AE et CP) : une campagne à l’attention des voyageurs afin de rappeler les consignes et les démarches à effectuer impérativement avant de voyager à l’étranger avec son animal de compagnie ;
 
@@ -6737,7 +6563,6 @@ Mise en œuvre de façon opérationnelle par le programme national pour l’alim
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Dépenses de fonctionnement
 
@@ -6758,7 +6583,6 @@ En services déconcentrés, les dépenses couvrent à la fois l’engagement et 
 - les « Journées internationales de l’agriculture » avec l’association Agridemain (0,04 M€ en AE et 0,02 M€ en CP).
 
 <!-- p. 189 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 189 -->
 
 <!-- tableau id=p189-t167 pages=189 -->
 - **Titre** : ACTION 09 – Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires
@@ -6788,7 +6612,6 @@ Les crédits ouverts en LFI 2025 sur l’action 9, 155,3 M€ en AE et 102,5 M�
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Dépenses de fonctionnement 020609000601 SRUPP - Accompagnement pour la mise en œuvre de projets territorialisés - Volet DRAAF
 
@@ -6815,7 +6638,6 @@ Dans cette perspective, une gouvernance de ce dispositif a été établie. Elle 
 - Une instance représentative de chacune des 8 filières du PARSADA : les huit Task forces ou groupes de travail filières présidés par la Directrice générale de l’alimentation. Cette gouvernance s’appuie sur un comité d’experts scientifiques, le Comité scientifique et technique (CST) du PARSADA, co-présidé par l’ACTA et l’INRAE. Après installation de cette organisation, les différentes phases de déploiement du PARSADA dans chacune des filières, ont été les suivantes : 1. Établir un diagnostic pour un usage menacé (avec une vision à 360°), 2. Élaborer un plan d’action, 3. Suivre la mise en œuvre du plan d’action. Il a également été demandé aux filières de production de prioriser leurs attentes, ce qui conduit à la production de plans d’action par vagues successives, validées annuellement.
 
 <!-- p. 191 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 191 -->
 
 Ces plans d’action déclinent plusieurs axes allant de la recherche au déploiement des solutions identifiées et peuvent éventuellement se déployer en inter-filières. Ils tiennent compte des spécificités des cultures ultramarines. Il est attendu des plans d’action qu’ils aient une logique d’ensemble (de la recherche au déploiement) et s’attachent notamment à :
 
@@ -6846,7 +6668,6 @@ Pour déployer le PARSADA, la DGAL a choisi de déléguer une partie des crédit
 ###### 94 000 € en AE et 28 962 € en CP
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLRG – RAP – Budget général / Budget annexe -->
 
 Cette activité a pour objectif de développer des outils pour accompagner les utilisateurs de produits phytopharmaceutiques (PPP) dans le pilotage des programmes phytopharmaceutiques qu’ils mettent en œuvre (en métropole ou dans les DROM), notamment au travers du conseil et de la mise en place d’un registre PPP dématérialisé, dans la perspective d’une utilisation compatible avec le développement durable. Il s’agit notamment de développer des guides relatifs au conseil stratégique, et deux subventions ont notamment été attribuées à cet effet en administration centrale :
 
@@ -6865,7 +6686,6 @@ Au titre du soutien de projets locaux de réduction ou d’amélioration de l’
 En 2024, cette mesure était portée par le programme 149 via le fonds de souveraineté alimentaire. Il a été décidé de la transférer sur le programme 206 qui pilote le dispositif des PAT, toujours au sein des crédits de la planification écologique. En 2025, les crédits permettent d’accompagner les PAT existants dans leur passage en phase opérationnelle, de répondre aux enjeux d’approvisionnement de la restauration collective en produits locaux, durables et de qualité, de rapprochement de l’offre de production aux consommateurs, de lutte contre la précarité alimentaire, de lutte contre le gaspillage alimentaire et plus largement, aux enjeux de résilience environnementale et économique, d’accélération des transitions alimentaire et agroécologique, et de participation à la souveraineté alimentaire de la France (ceintures maraichères, etc.). Les dépenses, exécutées au niveau régional, sont conformes à la LFI.
 
 <!-- p. 193 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 193 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6923,7 +6743,6 @@ En 2024, cette mesure était portée par le programme 149 via le fonds de souver
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet.
 
@@ -6961,7 +6780,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 195 -->
 
 <!-- tableau id=p195-t183 pages=195 -->
 - **Titre** : FISCALITE AFFECTEE AUX OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -6973,7 +6791,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -7017,7 +6834,6 @@ En 2025, l’ANSES a poursuivi ses missions d’évaluation des risques sanitair
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 197 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -7038,7 +6854,6 @@ Le montant des subventions pour charge de service public versées en 2025 s’é
 Les crédits LFI 2025 était de 8,21 M€. Après mise en réserve, ils s’établissent à 8,02 M€. La consommation 2025 s’établit également à 8,02 M€.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -7084,7 +6899,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 199 -->
 
 <!-- tableau id=p199-t151 pages=199 -->
 - **Titre** : TRESORERIE
@@ -7138,7 +6952,6 @@ La trésorerie de l’ANSéS d’un montant de 71 726 867 € au 31/12/2024, s�
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p200-t151 pages=200 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -7196,7 +7009,6 @@ La trésorerie de l’ANSéS d’un montant de 71 726 867 € au 31/12/2024, s�
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 201 -->
 
 - des mesures de réduction de la dépense mises en œuvre pour tenir compte de la baisse des recettes. Ces baisses ont été programmées dans le budget rectificatif n° 1 (BR1) adopté en avril 2025 ;
 
@@ -7228,7 +7040,6 @@ Le schéma d’emplois de l’ANSES, prévu à -20 ETP, a été exécuté à hau
 # PROGRAMME 215 : Conduite et pilotage des politiques de l'agriculture
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7253,7 +7064,6 @@ o Envers les agents titulaires : Le chantier de rénovation et de revalorisation
 Au titre de la réforme de la haute fonction publique, la transposition de la réforme de la haute fonction publique au corps des ingénieurs des ponts, des eaux et des forêts est effective, dans son volet indiciaire, depuis le 1er décembre, permettant ainsi une meilleure valorisation de leurs parcours professionnels.
 
 <!-- p. 205 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 205 -->
 
 ##### 2) Une évolution dans la gestion des projets numériques
 
@@ -7286,7 +7096,6 @@ Concernant le site de Maine, le bâtiment livré respectera la norme de surface 
 ##### Le ministère s’attache, dans le cadre de ses différents schémas pluriannuels de stratégie immobilière (SPSI), à mettre en œuvre une stratégie immobilière conforme aux objectifs de la politique de l’État et notamment au ratio cible
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLRG – RAP – Budget général / Budget annexe -->
 
 d’occupation des sols, tout en améliorant les conditions de travail de ses agents. Pour permettre d’atteindre ces objectifs, il a été décidé de mettre en place une expérimentation de flex-office, implantée sur le site principal de Varenne. Le projet doit permettre d’illustrer les possibilités qu’offre la mise en place du flex-office et constituera un appui précieux dans le processus d’accompagnement au changement pour étendre ces nouvelles pratiques à l’échelle du ministère. Par ailleurs, les SPSI proposent des pistes d’amélioration de la performance énergétique et environnementale. Ils s’inscrivent dans la suite du plan d’action ministériel en matière de sobriété énergétique. Cette transformation des locaux s’accompagne d’actions concrètes pour réduire l’empreinte écologique et énergétique du ministère, pour davantage de sobriété mais aussi de confort pour tous les agents, à travers le plan « État exemplaire » du ministère. b) Renforcer le pilotage et la mutualisation des achats en cohérence avec les objectifs d’économies assignés au ministère par la direction des achats de l’État et consolider la politique d’achats durables
 
@@ -7315,7 +7124,6 @@ Enfin le MAASA s’efforce de répondre aux objectifs fixés par le programme na
 ##### INDICATEUR 2.3 : Efficience de la fonction informatique
 
 <!-- p. 207 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 207 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7349,7 +7157,6 @@ La majorité des téléprocédures prises en compte dans le calcul de l’indica
 S’agissant de CALAMNAT, l’usage est conditionné à la survenance de phénomènes climatiques exceptionnels et la déclaration de l’état de calamité naturelle. Par ailleurs certaines calamités (inondations) ont potentiellement eu un impact sur le nombre de déclarations en ligne (perte par les agriculteurs de leurs matériels informatiques) Les dossiers sont généralement déposés en année N+1. Ainsi le chiffre de 690 accès au service pour le réalisé 2025 correspond au nombre de dossiers télédéclarés pour des calamités 2025 à la date du 10 février 2026, les télédéclarations pour les calamités agricoles ne faisant à ce stade que débuter. A noter enfin que la téléprocédure fait l’objet d’une refonte dans le cadre du programme informatique SOROR lancé par le ministère pour en améliorer sa qualité et son usage par les agriculteurs
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -7382,7 +7189,6 @@ Concernant le secteur forestier, l’enquête annuelle régulière sur les explo
 Enfin, concernant les entreprises aquacoles, l’enquête annuelle est entièrement dématérialisée, et externalisée auprès d’un prestataire externe.
 
 <!-- p. 209 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 209 -->
 
 #### OBJECTIF 2 – Mettre en oeuvre les actions ministérielles dans des conditions optimales de coût et de qualité de service
 
@@ -7425,7 +7231,6 @@ Les durées et budgets prévus initialement sont estimés par rapport à la date
 - Concernant le ratio entretien courant/SUB : L’augmentation du ratio d’entretien courant/m²SUB s’explique par la mise en œuvre de mesures correctives à la suite d’une coupure d’électricité en juillet 2025, ainsi que par le renchérissement des coûts de maintenance en lien notamment avec l’adhésion du MAASA aux marchés interministériels de maintenance.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLRG – RAP – Budget général / Budget annexe -->
 
 - Concernant le ratio entretien lourd/SUB :
 
@@ -7475,7 +7280,6 @@ Source des données : les données sont extraites du SIAE APPACH (APPlication AC
 Mode de calcul : Il met en perspective les gains « achats » au regard du périmètre de dépenses prévues pour l’ensemble des marchés ayant fait l’objet d’un calcul d’économies d’achat.
 
 <!-- p. 211 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 211 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -7517,14 +7321,12 @@ Les durées et budgets prévus initialement sont estimés par rapport à la date
 Les durées et budgets réactualisés sont estimés à partir de la date de production des documents budgétaires jusqu’à la fin du projet.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
 Le projet Expadon est sorti des grands projets de l’État au second semestre 2023. En conséquence, l’indicateur n’est pas reconduit depuis 2024.
 
 <!-- p. 213 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 213 -->
 
 ## Présentation des crédits
 
@@ -7571,7 +7373,6 @@ Le projet Expadon est sorti des grands projets de l’État au second semestre 2
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -7610,7 +7411,6 @@ Le projet Expadon est sorti des grands projets de l’État au second semestre 2
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 215 -->
 
 <!-- tableau id=p215-t152 pages=215 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -7651,7 +7451,6 @@ Le projet Expadon est sorti des grands projets de l’État au second semestre 2
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -7699,7 +7498,6 @@ Le projet Expadon est sorti des grands projets de l’État au second semestre 2
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 217 -->
 
 <!-- tableau id=p217-t136 pages=217 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -7748,7 +7546,6 @@ Le projet Expadon est sorti des grands projets de l’État au second semestre 2
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -7789,7 +7586,6 @@ Le projet Expadon est sorti des grands projets de l’État au second semestre 2
 Après les amendements parlementaires et l’examen en commission mixte paritaire, le programme 215 hors titre 2 a été doté en loi de finances initiale à hauteur de 140 M€ en autorisations d’engagement et de 75,94 M€ en crédits de paiement, soit une moindre ressource de 17 M€ en AE=CP, équivalente à -11 % en AE et de -18 % en CP, au regard du projet de loi de finances initiale avant dépôt devant les assemblées. La programmation des crédits a donc été réalisée en gestion dans un objectif de respect de la trajectoire des finances publiques. Pour ce faire, des arbitrages structurants ont être réalisés.
 
 <!-- p. 219 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 219 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -7830,7 +7626,6 @@ A ces dispositions réglementaires s’ajoutent les mouvements suivants :
 Mouvements règlementaires entrants : +1 152 428 €, se décomposant comme suit :
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLRG – RAP – Budget général / Budget annexe -->
 
 +55 000 € (dont 43 054 € de crédits hors CAS pensions), par transfert du programme 147 « Politique de la ville », destiné au financement de la masse salariale des agents mis à disposition par le MAASA pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet [Décret n° 2025-624 du 9 juillet 2025 portant transfert de crédits] ;
 
@@ -7853,7 +7648,6 @@ Mouvements règlementaires sortants : -5 236 042 €, se décomposant comme suit
 -119 924 € (dont – 79 171 € de crédits hors CAS pensions), par transfert vers le programme 156 « Gestion fiscale et financière de l’État et du secteur public local », destiné au financement du transfert d’agents dans le cadre du déploiement du centre de gestion financière de la région Normandie [Décret n° 2025-624 du 9 juillet 2025 portant transfert de crédits] ;
 
 <!-- p. 221 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 221 -->
 
 -435 275 € (dont – 290 329 € de crédits hors CAS pensions), par transfert vers le programme 156 « Gestion fiscale et financière de l’État et du secteur public local », destiné au financement du transfert d’agents dans le cadre du déploiement du centre de gestion financière de la région Nouvelle-Aquitaine [Décret n° 2025-624 du 9 juillet 2025 portant transfert de crédits] ;
 
@@ -7884,7 +7678,6 @@ Les attributions de produits rattachées en 2025 et mises à disposition pour un
 - le produit de la cession d’enquêtes, études, travaux divers et publications effectués par le service de la statistique et de la prospective : 61 724 € ;
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLRG – RAP – Budget général / Budget annexe -->
 
 - le produit des cessions de biens mobiliers : 27 046 €.
 
@@ -7922,7 +7715,6 @@ En fin d’exercice, le programme 215 a fait l’objet annulation de 60 099 837 
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 223 -->
 
 <!-- tableau id=p223-t127 pages=223 -->
 - **Unité** : (en ETPT)
@@ -7953,7 +7745,6 @@ En 2025, le programme 215 réalise un schéma d’emplois de –15,41 ETP à pé
 Les flux constatés (896,87 ETP sorties pour 881,46 ETP entrées) intègrent 213,40 ETP départs en retraite
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -8000,7 +7791,6 @@ Les flux constatés (896,87 ETP sorties pour 881,46 ETP entrées) intègrent 213
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 225 -->
 
 <!-- tableau id=p225-t151 pages=225 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -8063,7 +7853,6 @@ Les flux constatés (896,87 ETP sorties pour 881,46 ETP entrées) intègrent 213
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2025, les dépenses de personnel hors CAS pensions s’élèvent à 413,14 M€, contre un socle d’exécution 2024 retraitée de 402,33 M€, soit une progression de +2,69 %.
 
@@ -8093,7 +7882,6 @@ Les rebasages de dépenses au profil atypique (hors GIPA) s’élèvent à +1,90
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 227 -->
 
 En 2025, les mesures catégorielles représentent pour le programme 215 une dépense de 7 295 897 € (en année pleine).
 
@@ -8126,7 +7914,6 @@ Les chiffres présentés concernent les agents relevant des programmes 215, 142 
 - répondre aux situations sociales d’urgence ou les plus difficiles.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -8162,7 +7949,6 @@ Les chiffres présentés concernent les agents relevant des programmes 215, 142 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 229 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 229 -->
 
 Le montant estimé des engagements non couverts au 31 décembre 2025 est de 54,11 M€, en augmentation par rapport à 2024 où ce montant s’élevait à 35,54 M€.
 
@@ -8181,7 +7967,6 @@ Les principaux postes concernés sont :
 - les actions sanitaires et sociales tant en administration centrale qu’en services déconcentrés (0,85 M€). La variation avec l’exercice précédent s’explique principalement par la prolongation du bail de Vaugirard et les projets informatiques. Pour mémoire, le programme 215 conduit de nombreux projets pluriannuels et est donc concerné par d’importants restes à payer. Leur montant était de 37,25 M€ au 31/12/2023 et de 41,04 M€ au 31/12 2022.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -8218,7 +8003,6 @@ L’action 1 « Moyens de l’administration centrale » regroupe les postes de 
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 231 -->
 
 ACTIONS SANITAIRES ET SOCIALES
 
@@ -8253,7 +8037,6 @@ Ce poste de dépenses recouvre le paiement des dépenses inéluctables (charges,
 Les dépenses de fonctionnement s’élèvent à 16 450 918 € en AE et 7 828 648 € en CP. Elles sont supérieures aux crédits inscrits en LFI de 10 101 856 € en AE et de 477 202 € en CP.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLRG – RAP – Budget général / Budget annexe -->
 
 L’écart à la prévision de la LFI s’explique principalement par la prolongation du bail relatif au site de Vaugirard jusqu’au 30 juin 2028, dans l’attente du déménagement des services sur le site de Maine prévu au premier semestre 2028. Le financement a été partiellement couvert par le redéploiement des crédits ouverts au titre du projet Alfort II (Cf. action 4).
 
@@ -8284,7 +8067,6 @@ Les dépenses, soit 216 825 € en AE et 160 733 € en CP correspondent à l’
 Les dépenses d’intervention s’élèvent à 2 024 913 € en AE et 2 106 913 € en CP. Elles concernent pour 960 260 € les subventions aux établissements d’enseignement supérieur sous tutelle du ministère, en charge des formations des enseignants agricoles. Des subventions ont également été versées à l’Académie d’agriculture de France et à l’Académie vétérinaire de France (150 000 € en AE=CP sur la ligne « autres moyens ») et aux syndicats (273 687 € en AE=CP sur la ligne « autres moyens »). Les versements dûs aux organismes de protection sociale complémentaire référencés au titre de l’année 2025 apparaissent également dans cette section (518 000 € en AE et 600 000 € en CP sur la ligne « actions sanitaires et sociales »). En outre, 122 966 € en AE=CP ont été imputés en tant que dépenses d’intervention. Ils concernent majoritairement des transferts aux établissements au titre du FIPHFP (Fonds d’insertion pour les personnes en situation de handicap dans la fonction publique).
 
 <!-- p. 233 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 233 -->
 
 <!-- tableau id=p233-t167 pages=233 -->
 - **Titre** : ACTION 02 – Évaluation de l'impact des politiques publiques et information économique
@@ -8324,7 +8106,6 @@ Le montant indiqué en consommation ne prend pas en compte les retraits sur enga
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLRG – RAP – Budget général / Budget annexe -->
 
 STATISTIQUES ET RICA
 
@@ -8345,7 +8126,6 @@ RECENSEMENT AGRICOLE 2020
 Le recensement agricole a eu lieu en 2020, conformément au règlement européen voté par le Parlement Européen et le Conseil le 3 juillet 2018 (règlement dit Integrated Farm Survey – IFS). Cette opération statistique portant sur les données 2020 était obligatoire pour tous les États membres de l’UE. En 2025, les dépenses sont faibles (2 630 € en AE et en CP) et s’expliquent par la finalisation des toutes dernières opérations de valorisation.
 
 <!-- p. 235 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 235 -->
 
 ###### ÉTUDES
 
@@ -8381,7 +8161,6 @@ Ces dépenses concernent les subventions permettant de recueillir les données d
 L’action 3 « Moyens des directions régionales de l’alimentation, de l’agriculture et de la forêt, des directions de l’alimentation de l’agriculture et de la forêt et directions départementales des territoires (et de la mer) » regroupe les postes de dépenses relatifs aux actions sanitaires et sociales, à la formation continue pour l’ingénierie des formations métiers du ministère chargé de l’agriculture et de l’alimentation, aux loyers et charges immobilières des
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLRG – RAP – Budget général / Budget annexe -->
 
 Directions de l’Alimentation, de l’Agriculture et de la Forêt (DAAF) et aux autres moyens de fonctionnement des services déconcentrés. Ces autres moyens de fonctionnement comprennent les frais de déplacement sur convocation de l’administration centrale et les frais de changement de résidence (pour l’enseignement agricole en métropole et pour tous les agents en Outre-mer) ainsi que les dépenses spécifiques des agents inter-régionaux ou exerçant des missions centrales. Le montant indiqué en consommation ne prend pas en compte les retraits sur engagements antérieurs qui représentent 182 524 € pour l’action 3.
 
@@ -8419,7 +8198,6 @@ Les dépenses prises en charge sur l’action 3 du programme 215 concernent :
 Les dépenses sont supérieures aux crédits inscrits en LFI de 448 047 € en AE et de 400 055 € en CP. Par rapport à l’exécuté 2024, la consommation s’inscrit en hausse (+388 184 € en AE et +387 707 € en CP) du fait notamment de la mise en œuvre de la nouvelle convention de surveillance médicale conclue avec les caisses locales de la MSA.
 
 <!-- p. 237 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 237 -->
 
 FORMATION CONTINUE
 
@@ -8458,7 +8236,6 @@ Ces dépenses sont supérieures aux crédits inscrits en LFI de 2 296 564 € en
 Sur cette sous-action, 2 584 140 € en AE=CP de fonds de concours ont été perçus en 2025.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -8509,7 +8286,6 @@ Le montant indiqué en consommation ne prend pas en compte les retraits sur enga
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 239 -->
 
 AUTRES ACTIONS DE COMMUNICATION
 
@@ -8540,7 +8316,6 @@ Il est à noter que les contentieux dont les montants sont supérieurs à 250 00
 Les crédits « Réforme de l’État » alimentent le fonds de modernisation et de réforme du ministère. Ce fonds constitue un outil essentiel pour accompagner les agents et les structures dans les évolutions induites par la réforme de l’État et la modernisation de l’action publique.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2025, les dépenses de fonctionnement s’élèvent à 225 513 € en AE et 223 538 € en CP. Elles sont inférieures aux crédits inscrits en LFI de 53 878 € en AE et de 55 853 € en CP, du fait de la suspension, en 2025, de l’appel à projet du fonds de modernisation (FMR).
 
@@ -8573,7 +8348,6 @@ Site de Varenne : Au terme de la campagne de rénovation de trois bâtiments, le
 Site de Barbet de Jouy : une première tranche de travaux de remplacement des huisseries (140 unités) a été réceptionnée en juillet 2020. Un nouvel appel d’offres a été lancé en 2022 pour débuter la réalisation de la tranche suivante de travaux en 2023 (470 unités). Les travaux de la seconde phase, financés via le programme 723, ont démarré en juin 2024 et se termineront courant du 1er trimestre 2026.
 
 <!-- p. 241 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 241 -->
 
 Site de Maine : La réception des travaux de réhabilitation d’un bâtiment du site de Varenne a permis de libérer le site de Maine afin d’engager les travaux de sa restructuration. La phase de programmation a débuté en 2022, à l’issue d’une étude de faisabilité. L’enveloppe de l’opération est réactualisée à 30,5 M€ TTC. Les travaux de curage/dépollution ont été notifiés à la fin de l’année 2024 pour 900 k€ en AE et ont été réceptionnés en septembre 2025. Deux lots relatifs au clos et couvert ont été notifiés à hauteur de 2,2 M€ en décembre 2025.
 
@@ -8606,7 +8380,6 @@ Le programme 215 regroupe les dépenses permettant d’assurer le fonctionnement
 - 95 293 € en AE et en CP en intervention (transferts aux autres collectivités).
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLRG – RAP – Budget général / Budget annexe -->
 
 Elles sont supérieures aux crédits inscrits en LFI de 4 852 500 € en AE et de 1 076 688 € en CP. L’écart à la LFI s’explique notamment par :
 
@@ -8641,7 +8414,6 @@ En 2025, les principales actions ont porté sur les projets suivants :
 - Les outils d’aide au pilotage interne au service du numérique ;
 
 <!-- p. 243 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 243 -->
 
 - La mise en place d’une plateforme externalisée d’assistance pour les utilisateurs des systèmes d’information du MAASA.
 
@@ -8654,7 +8426,6 @@ Les dépenses d’investissement ont été précisées dans la ventilation des d
 Les dépenses d’intervention ont été détaillées dans la ventilation des dépenses par activités. Elles concernent principalement le Gouvernement de Polynésie pour 465 785 € en AE=CP (cf « Autres financements de personnels ») et FranceAgriMer pour 95 293 € en AE=CP (cf « Politique informatique »). Par ailleurs, 10 000 € ont été versés à des associations dans le cadre des actions de communication.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8702,7 +8473,6 @@ Les dépenses d’intervention ont été détaillées dans la ventilation des d�
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 245 -->
 
 <!-- tableau id=p245-t136 pages=245 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -8723,7 +8493,6 @@ Les dépenses d’intervention ont été détaillées dans la ventilation des d�
 Le schéma d’emplois exécuté est de 0 ETP, conformément à la prévision.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -8753,7 +8522,6 @@ L’INFOMA a connu en 2025 un surcroît d’activités avec la reprise de la for
 Les transferts en provenance du programme 148 permettent de financer la classe « Prépa Talents » qui accueille des élèves souhaitant préparer le concours de technicien supérieur du ministère de l’agriculture et de la souveraineté alimentaire.
 
 <!-- p. 247 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 247 -->
 
 Les fonds en provenance du programme 206 concernent une subvention allouée dans le cadre de l’utilisation de la plateforme GALATEE, permettant un accès direct à une réglementation mise à jour et consolidée dans les domaines d’activité de la direction générale de l’alimentation.
 
@@ -8801,7 +8569,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p248-t151 pages=248 -->
 - **Titre** : TRESORERIE
@@ -8855,7 +8622,6 @@ Le niveau final de trésorerie 2025 de l’INFOMA est arrêté à 2,11 M€, net
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 249 -->
 
 <!-- tableau id=p249-t151 pages=249 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -8917,7 +8683,6 @@ Le niveau final de trésorerie 2025 de l’INFOMA est arrêté à 2,11 M€, net
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p250-t164 pages=250 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -8937,7 +8702,6 @@ Le niveau final de trésorerie 2025 de l’INFOMA est arrêté à 2,11 M€, net
 # PROGRAMME 381 : Allègements du coût du travail en agriculture (TODE-AG)
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -8956,7 +8720,6 @@ Le dispositif d’exonération applicable pour l’emploi de travailleurs occasi
 ##### INDICATEUR 1.1 : Impact des exonérations de cotisations et contributions sociales patronales sur l’emploi de la main-d’œuvre saisonnière agricole
 
 <!-- p. 253 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 253 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8989,7 +8752,6 @@ Le contexte actuel, très incertain avec une inflation importante et un enchaîn
 La France, par la conjonction d’un haut niveau de salaire minimum et d’un haut niveau de charges patronales, se caractérise par un coût du travail en agriculture plus élevé que ses principaux concurrents. Dans ce contexte, l’allégement du coût du travail de la main d’œuvre saisonnière aide les employeurs à recruter les personnels utiles à la réalisation des travaux agricoles intensifs dans un laps de temps réduit comme la vendange ou la récolte des fruits et légumes. Cet enjeu est évalué par l’indicateur « Impact des exonérations de cotisations et contributions sociales patronales sur l’emploi de la main-d’œuvre saisonnière agricole ». A noter toutefois que l’évolution de cet indicateur ne peut être exclusivement liée au seul dispositif d’exonération de cotisations et contributions sociales, la survenue d’aléas climatiques, sanitaires ou économiques pouvant avoir des répercussions fortes sur une filière et ayant des conséquences directes sur l’emploi saisonnier.
 
 <!-- p. 255 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 255 -->
 
 ## Présentation des crédits
 
@@ -9037,7 +8799,6 @@ La France, par la conjonction d’un haut niveau de salaire minimum et d’un ha
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p256-t136 pages=256 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -9076,7 +8837,6 @@ La France, par la conjonction d’un haut niveau de salaire minimum et d’un ha
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 257 -->
 
 <!-- tableau id=p257-t136 pages=257 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -9087,7 +8847,6 @@ La France, par la conjonction d’un haut niveau de salaire minimum et d’un ha
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -9131,12 +8890,10 @@ La France, par la conjonction d’un haut niveau de salaire minimum et d’un ha
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 259 -->
 
 La mise en réserve initiale du programme 381 s’établissait 25 514 036 € en AE et 25 138 754 € en CP - soit 5,5 % en AE et en CP de la LFI 2025 pour le P381 majorée de 0,847 M€ en AE et 0,471 M€ en CP, au titre de la mutualisation de la réserve entre PGM visant à exonérer totalement le P215 de MER. Cette mise en réserve a fait l’objet d’une annulation de crédits totale dans le cadre de la mise en œuvre du schéma de fin de gestion.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -9172,7 +8929,6 @@ La mise en réserve initiale du programme 381 s’établissait 25 514 036 € en
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 261 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 261 -->
 
 ### Justification par action
 

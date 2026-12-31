@@ -760,7 +760,6 @@ Précisions méthodologiques sur l’indicateur n°10 : Trois aides, accordées 
 # PARTIE II « OBJECTIFS / RÉSULTATS »
 
 <!-- p. 44 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°1 : Contribuer à la compensation financière des charges de famille. Indicateur n°1-1 : Niveau de vie des ménages avant et après impôt sur le revenu, prestations familiales, aides au logement et minima sociaux, en fonction de la configuration familiale.
 
@@ -838,7 +837,6 @@ Finalité : Cet indicateur vise à mesurer l’impact du quotient familial, des 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 ## Objectif n°2 : Aider les familles vulnérables
 
@@ -868,7 +866,6 @@ En 2006, 17,7 % des enfants âgés de moins de 18 ans vivaient dans des familles
 Précisions méthodologiques : l’indicateur est calculé à partir des données de l’enquête Revenus fiscaux et sociaux élaborées par l’INSEE, la DGFiP, la CNAF, la CNAV et la CCMSA. Le champ retenu est celui des personnes vivant dans des ménages dont le revenu est non nul et dont la personne de référence n’est pas étudiante. Jusqu’aux revenus 2005, les données reposaient exclusivement sur la source fiscale, ce qui soulevait des difficultés quant à la précision des estimations des pensions, des revenus sociaux et des revenus du patrimoine. A titre d’exemple, les pensions étaient estimées à l’aide du poste « pensions » de la déclaration de revenus, ce qui ne permettait pas de distinguer entre pensions de droit direct ou dérivé. Les revenus sociaux non déclarables – minima sociaux, prestations familiales et de logement… - n’étaient pas disponibles, et devaient être imputés sur barème ou à l’aide’ de méthodes économétriques. Enfin, les revenus du patrimoine ne tenaient pas compte des revenus soumis à prélèvement libératoire ni les revenus financiers défiscalisés. La nouvelle série d’enquêtes réalisée à compter des revenus 2006 apporte à cet égard des améliorations sensibles, d’une part en appariant les données relatives aux pensions et aux allocations versées par la CNAF, la CNAV et la CCMSA aux données fiscales, d’autre part en proposant une estimation plus complète des revenus du patrimoine par imputation à partir des informations contenues dans l’enquête « Patrimoine » réalisée par l’INSEE en 2004. Afin de faciliter le lien entre l’ancienne et la nouvelle série d’enquêtes, une estimation pour 2005 avec les nouvelles méthodes a été réalisée.
 
 <!-- p. 52 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°2 : Aider les familles vulnérables. Indicateur n°2-3 : Impact des prestations familiales, des minima sociaux et des aides au logement sur le taux de la pauvreté monétaire des enfants, en fonction de la configuration familiale.
 
@@ -894,7 +891,6 @@ Bien que ce ne soit pas leur finalité exclusive, les prestations familiales ont
 Les aides au logement ont un impact non négligeable à la fois sur le taux et l’intensité de la pauvreté des enfants. Cet effet est également plus important pour les familles monoparentales. Construction de l’indicateur : les données présentées ci-dessus ont été estimées à l’aide du modèle de microsimulation INES, géré conjointement par la DREES et l’INSEE. Les barèmes de la législation 2007 ont été appliqués à une population représentative, à cette date, des ménages ordinaires en France métropolitaine. Le modèle INES est adossé aux enquêtes Revenus fiscaux (ERF) de l’INSEE et de la DGI qui apparient les caractéristiques socio-démographiques des ménages de l’enquête emploi aux fichiers administratifs de déclarations fiscales. Il s’agit ici de l’ERF 2005 actualisée pour l’année 2007. Les enfants à charge sont définis au sens de la CNAF : ils sont âgés de moins de 21 ans (âge limite pour le complément familial et les aides au logement) et ne doivent pas percevoir un salaire supérieur à 55 % du SMIC. Le niveau des taux de pauvreté diffère donc légèrement de celui présenté à l’indicateur n°2-2). Cependant, cet indicateur a un objet différent du précédent puisque il cherche à évaluer l’impact de chaque transfert sur le taux de pauvreté. A cet égard, le choix de la distribution des revenus de référence est relativement indifférent. Précisions méthodologiques : le seuil de pauvreté est défini à 60 % du niveau de vie médian de l’ensemble des personnes. Le niveau de vie médian est le niveau de vie après transferts qui partage la population en deux : la moitié des personnes dispose d’un niveau de vie inférieur au niveau de vie médian et l’autre moitié dispose d’un niveau de vie supérieur. L’intensité de la pauvreté se mesure comme l’écart relatif (en %) entre le seuil de pauvreté et le niveau de vie médian des personnes pauvres. Pour rendre compte de la situation initiale des ménages, avant le bénéfice éventuel des transferts monétaires liés à la politique familiale, nous retenons le revenu net des cotisations, contributions sociales (CSG et CRDS), de l’impôt sur le revenu (y compris la prime pour l’emploi) et de la taxe d’habitation. Ce revenu rapporté aux unités de consommation (UC) du ménage constitue le niveau de vie initial du ménage. Les unités de consommation (UC) sont définies selon l'échelle de l'INSEE. Le champ de la politique familiale comprend ici l’ensemble des prestations familiales, des minima sociaux et des aides au logement mais ne tient pas compte de l’impôt sur le revenu. Par définition, les prestations familiales sont destinées aux seules familles et visent à compenser en partie les charges liées à l’entretien et à l’éducation des enfants. Les prestations familiales comprennent les prestations sans condition de ressources (AF, ASF, AES, CLCA, complément de l’AFEAMA, complément de libre choix du mode de garde) et les prestations sous conditions de ressources (CF, allocation de base et prime à la naissance ou l’adoption de la PAJE, ARS, bourses de l’enseignement du second degré). Les minima sociaux (RMI, API, AAH et son complément) et les aides au logement à destination des locataires ne sont pas tous uniquement destinés aux ménages avec enfants mais comportent, dans leurs barèmes, une dimension fortement familiarisée. Il est donc utile d’étudier l’impact de ces transferts sur le niveau de vie des ménages, même si la composante liée aux seules charges de famille ne peut être isolée ici.
 
 <!-- p. 54 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°2 : Aider les familles vulnérables. Indicateur n°2-4 : Taux d’effort médian des ménages titulaires d’une allocation logement, en fonction de la configuration familiale.
 
@@ -932,7 +928,6 @@ Après perception des allocations logement, la moitié des ménages consacre plu
 - En l’absence d’information sur les charges réelles, on calcule des charges forfaitaires résultant du barème des allocations logement.
 
 <!-- p. 56 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°3 : Concilier vie familiale et vie professionnelle. Indicateur n°3-1 : Indicateur sur l’offre en modes de garde.
 
@@ -986,7 +981,6 @@ Finalité : au-delà de la capacité théorique d’accueil des jeunes enfants, 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°3 : Concilier vie familiale et vie professionnelle. Indicateur n°3-2 : Indicateur sur l’évolution de la dispersion territoriale des modes de garde.
 
@@ -1025,7 +1019,6 @@ Entre 2005 et 2006 la densité de places offertes par les EAJE a augmenté plus 
 Construction du 2ème sous-indicateur : à partir du calcul de la densité moyenne de places agréées pour 100 enfants de moins de trois ans sur l'exercice N et N-1 pour l'ensemble des départements, les 20 départements les mieux couverts et les 20 départements les moins bien couverts ont été extraits. Pour chacun de ces groupes, on calcule le taux d'évolution global constaté entre N et N-1 de manière à vérifier si la progression observée sur les 20 départements les moins bien couverts est supérieure à celle des 20 autres départements.
 
 <!-- p. 64 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°3 : Concilier vie familiale et vie professionnelle. Indicateur n°3-3 : Taux d’effort et reste à charge des familles selon le mode de garde, le revenu et la configuration familiale (cas types).
 
@@ -1089,7 +1082,6 @@ Construction de l’indicateur : les indicateurs sont calculés pour une famille
 Le reste à charge correspondant à une garde utilisée l’année N inclut par anticipation l’avantage fiscal que le ménage obtient l’année N+1. Trois niveaux de revenu des parents sont retenus (1, 3 et 6 SMIC). Le taux d’effort est défini par le rapport entre les dépenses restant à la charge des parents et leur revenu net, allocation de base de la PAJE incluse. Précisions méthodologiques : l’estimation suppose une garde d’enfant à temps plein pendant un mois, ce qui conduit à surestimer les coûts et les taux d’effort. En effet, la garde du jeune enfant est un service utilisé généralement de façon moins fréquente et moins intensive. Les indicateurs sont calculés pour un assistant maternel rémunéré au salaire moyen de 3,5 SMIC bruts journaliers. Cependant la hiérarchie des coûts dépend du niveau de salaire de l’assistant maternel qui peut varier entre 2,25 et 5 SMIC (à l’extérieur de cette fourchette, l’aide n’est plus versée). Par rapport au programme 2008, les résultats 2007 diffèrent légèrement à l’exception de la garde à domicile pour laquelle les écarts sont plus importants, du fait que la valeur du SMIC retenue pour 2007 a été actualisée avec la valeur définitive, ce qui n’avait pas été le cas l’an dernier. Pour les établissements, cette actualisation intervient au travers des prix de revient et des prix plafond que l’on fait évoluer comme le SMIC. Pour la garde à domicile partagée, une correction concernant les heures de présence responsable a été introduite : alors que pour la garde simple ces heures, durant lesquelles l’employé est présent sans pour autant effectuer une tache professionnelle particulière, sont comptées pour deux tiers, en cas de garde partagée elles comptent entièrement.
 
 <!-- p. 68 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°3 : Concilier vie familiale et vie professionnelle. Indicateur n°3-4 : Indicateur sur l'emploi des femmes.
 
@@ -1116,7 +1108,6 @@ Construction de l’indicateur : les classes d’âges visées par l’engagemen
 Précisions méthodologiques : source Eurostat. L’enquête communautaire sur les forces de travail (EFT) sur laquelle se fonde l’indicateur ne couvre pas le champ des personnes vivant dans des ménages collectifs (pensions, cités universitaires, établissements hospitaliers). Les notions de taux d’emploi obtenues grâce à l’enquête sont uniformisées au niveau européen afin de présenter des valeurs comparables d’un pays à l’autre ; elles peuvent toutefois différer des notions usuellement retenues par les instituts statistiques des Etats membres et entraîner de ce fait des écarts avec les sources nationales. La comparaison des taux d’emploi des différents pays présente par ailleurs une limite importante dans la mesure où ces taux sont construits par agrégation de valeurs sensiblement variables selon l’âge alors que les situations démographiques des pays de l’Union peuvent différer. Il est à noter qu’Eurostat révise fréquemment ses données, d’où la présence d’écarts sur les années révolues par rapport au programme 2008.
 
 <!-- p. 70 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°3 : Concilier vie familiale et vie professionnelle. Indicateur n°3-4 : Indicateur sur l'emploi des femmes.
 
@@ -1149,7 +1140,6 @@ Les taux d’emploi féminins varient fortement avec le nombre et avec l’âge 
 Construction de l’indicateur : enquêtes emploi de l’INSEE. Le champ recouvre les personnes âgées de 15 à 64 ans, personnes de référence ou conjoint. Compte tenu de la finalité de l’indicateur, à savoir l’obtention d’une ventilation des taux d'emploi des hommes et des femmes par type de famille, les enfants âgés de 15 ans et plus vivant avec leur parents sont exclus du champ même s’ils travaillent. Les taux d’emploi présentés ci-dessus sont donc supérieurs à ceux présentés au 1er sous-indicateur. Le taux d’emploi d’une classe de la population est obtenu en divisant le nombre le nombre d'individus de la classe ayant un emploi par le nombre total d'individus dans la classe. Est considérée comme enfant toute personne célibataire qui n’est pas en couple avec une personne de son ménage, ayant un parent (père ou mère) dans son ménage, et n’étant pas elle-même parent (père ou mère) d’une personne de son ménage.
 
 <!-- p. 72 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°3 : Concilier vie familiale et vie professionnelle. Indicateur n°3-4 : Indicateur sur l'emploi des femmes.
 
@@ -1197,7 +1187,6 @@ En revanche, le fait pour une mère d’être isolée aurait plutôt tendance à
 Construction de l’indicateur : ces indicateurs sont dérivés des enquêtes emploi du 1er trimestre 2003 au 4ème trimestre 2006 de l’INSEE. Le champ recouvre les personnes âgées de 15 à 64 ans, personnes de référence ou conjoint. Compte tenu de la finalité de l’indicateur, à savoir l’obtention d’une ventilation des taux d'activité des hommes et des femmes par type de famille, les enfants âgés de 15 ans et plus vivant avec leur parents sont exclus du champ même s’ils font partie des actifs. Est considérée comme enfant toute personne célibataire qui n’est pas en couple avec une personne de son ménage, ayant un parent (père ou mère) dans son ménage, et n’étant pas elle-même parent (père ou mère) d’une personne de son ménage. Le taux d’activité féminin est obtenu en divisant le nombre de femmes actives (actives occupées et chômeuses) de 15 à 64 ans par la population féminine totale de la même tranche d’âge. Le taux d’activité global s’obtient de manière similaire en considérant l’ensemble des personnes, quel que soit leur sexe. La population active occupée regroupe l’ensemble des personnes qui ont un emploi. Les personnes au chômage sont les personnes âgées de 15 à 64 ans sans travail durant la semaine de référence, disponibles pour travailler, activement à la recherche d’un emploi au cours des quatre semaines précédentes ou ayant trouvé un emploi débutant au cours des trois mois suivants. Précisions méthodologiques : source INSEE.
 
 <!-- p. 74 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°3 : Concilier vie familiale et vie professionnelle. Indicateur n°3.5 : Nombre de bénéficiaires d’aides à la conciliation de la vie familiale et de la vie professionnelle (COLCA et CLCA) et proportion de femmes parmi ces bénéficiaires.
 
@@ -1235,7 +1224,6 @@ A partir du 1er juillet 2006, les allocataires peuvent choisir entre le CLCA et 
 Précisions méthodologiques : données issues du Fichier des Prestations Légales et d’Action Sociale (FILEAS) de la CNAF. Le champ correspond au régime général. Toutefois, il a été élargi aux allocataires de La Poste le 1er juillet 2004, à ceux de la Fonction Publique et de France Télécom le 1er janvier 2005, et à ceux de l’Education nationale le 1er juillet 2006
 
 <!-- p. 76 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°3 : Concilier vie familiale et vie professionnelle. Indicateur n°3.6 : Proportion de femmes en emploi après un CLCA ou un COLCA.
 
@@ -1274,7 +1262,6 @@ Dispositifs publics mis en place à l’étranger : en raison de la recommandati
 31 mars 1992 sur la garde des enfants qui demandait aux Etats de « promouvoir et d’encourager […] une participation accrue des hommes, afin d’assurer un partage plus égal des responsabilités parentales entre les hommes et les femmes », un congé de naissance spécifique réservé aux seuls pères s’est développé en Europe. Néanmoins, les formes et les conditions d’accès dépendent du pays concerné. C’est pourquoi une comparaison internationale est difficile à réaliser. Il existe en France plusieurs congés parentaux, notamment le congé de maternité, le congé de paternité, le complément de libre choix d’activité (CLCA ou COLCA) et le congé parental d’éducation. A l’étranger, en sus du congé maternité, certains pays, notamment au Nord de l’Europe, combinent ces congés en proposant un système mixte sous le nom de congé parental qui permet aux parents de se partager un certain nombre de jours de congés rémunérés durant les premières années de l’enfant. Par ailleurs la différence majeure réside dans le niveau de l’indemnisation : les pays du nord rémunèrent davantage les parents (en rapport avec leur salaire) et l’Allemagne a également instauré (en 2007) un congé parental bien rémunéré avec une incitation à la prise d’une partie du congé par le père. A l’opposé, les pays anglo-saxons proposent des congés similaires à ceux établis en France mais les indemnisent peu (hors conventions collectives). Dans d’autres pays et en particulier au Sud de l’Europe, il n’existe pas de système équivalent. Construction de l’indicateur : l’indicateur consiste à dénombrer les bénéficiaires du congé de paternité recensés par la Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), la Caisse centrale de mutualité sociale agricole (CCMSA) et le Régime social des indépendants (RSI). Précisions méthodologiques : les données sont recueillies par la DREES auprès des trois régimes de sécurité sociale couvrant les salariés du régime général, les travailleurs agricoles et les travailleurs indépendants. Sont exclus les fonctionnaires de l’État, des collectivités territoriales et des établissements publics, ainsi que les pères relevant de régimes spéciaux (SNCF, RATP, Banque de France…). Le champ de la CNAMTS correspond au régime général hors Sections locales mutualistes (principalement des étudiants et des fonctionnaires). Les données issues des sources administratives ont été utilisées pour redresser le taux de recours au congé de paternité obtenu dans l’enquête des biais de réponses liés au mode de collecte. Un taux de recours a été calculé pour les fonctionnaires sous l’hypothèse que les taux de réponse à l’enquête selon la prise de congé de paternité sont identiques chez les non fonctionnaires et les fonctionnaires.
 
 <!-- p. 80 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°4 : Garantir la viabilité financière de la branche famille. Indicateur n°4-1 : Taux d’adéquation des dépenses avec les recettes de la CNAF.
 
@@ -1294,7 +1281,6 @@ Finalité : l’indicateur de taux d’adéquation des dépenses et des recettes
 Précisions méthodologiques : champ CNAF, milliards d’euros courants. Les charges et produits présentés ici sont cohérents avec la définition retenue pour la LFSS : il s’agit de grandeurs nettes. Ainsi, les charges nettes sont diminuées des reprises de provisions sur prestations et n’intègrent pas les dotations sur provisions et ANV sur actifs circulants (admissions en non-valeur de dettes qui n’ont plus de chances raisonnables d’être recouvrées). Les produits nets ne prennent pas en compte les reprises de provisions sur prestations et sont diminués des dotations aux provisions et ANV sur actifs circulants.
 
 <!-- p. 81 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 Objectif n°4 : Garantir la viabilité financière de la branche famille. Indicateur n°4-2 : Suivi des dépenses d’action sociale de la branche : taux de réalisation des dépenses de prestations de service par rapport aux prévisions budgétaires de la COG Etat-CNAF.
 

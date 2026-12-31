@@ -145,7 +145,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Aide publique au développement
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -170,7 +169,6 @@ La mission interministérielle « Aide publique au développement » porte envir
 En 2024, les crédits de paiement (CP) exécutés se sont élevés à 1 875,4 M€ contre 2 337,9 M€ prévus en LFI 2024 (soit une consommation de 80 % de la LFI), tandis que pour les autorisations d’engagement (hors retrait d’AE sur exercices antérieurs) l’exécution s’est élevée à 2 028,8 M€ contre 2 787,1 M€ prévus en LFI 2024, (soit une consommation de 73 % de la LFI). Cet écart s’explique principalement par les annulations de crédits en 2024 ainsi que des décalages dans le temps de projets. En effet, le programme 110 a fait l’objet d’annulations de crédits qui se sont élevées au total à 502 M€ en AE et à 407 M€ en CP, soit -18 % en AE et -17 % en CP par rapport à la LFI 2024.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 Au niveau multilatéral, l’année 2024 a été marquée par deux reconstitutions : celle des ressources du Fonds Asiatique de Développement (FAsD), pour un montant de 33,7 M€ en AE, instrument de financement d’une partie de l’aide multilatérale destinée aux pays les plus pauvres en Asie, et celle du Fonds International de développement agricole (FIDA), pour un montant de 133,8 M€ en AE, outil de financement de la lutte contre la pauvreté et la faim en milieu rural.
 
@@ -191,7 +189,6 @@ En 2024, l’exécution des crédits (HT2) s’est élevée à 2 582 M€ en AE 
 Le programme 209 a été mobilisé, dans le sens de nos intérêts diplomatiques et de nos priorités, autour de quatre dimensions : 1/ L’articulation entre les agendas de lutte contre la pauvreté et de préservation de la planète, dans la continuité du Pacte de Paris pour les peuples et la planète (4P), suivant le paradigme selon lequel ces deux axes doivent se renforcer mutuellement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 2/ La réponse humanitaire et d’urgence, grâce notamment à la bannière « Action humanitaire France », permettant à la France de rester une « puissance solidaire » et un acteur humanitaire de premier plan, dans un contexte international marqué par la multiplication et la durée des crises, par la régression du respect du droit international humanitaire et par l’insuffisance chronique des moyens. Ces financements ont été répartis entre des contributions aux agences des Nations Unies et organisations internationales (Haut-Commissariat aux Réfugiés, Programme alimentaire mondial, Organisation mondiale de la santé, UNICEF, Comité international de la Croix-Rouge) et des financements bilatéraux en particulier du Centre de crise et de soutien (CDCS) du MEAE (233 M€ en 2024), notamment vers des ONG humanitaires de terrain, qui ont fait preuve d’efficacité et de réactivité. La mobilisation d’une provision pour crise majeure a également constitué un outil de réponse rapide aux crises. Enfin, le programme 209 a permis la réalisation d’opérations bilatérales, avec des dons en nature, l’acheminement de médicaments, d’équipements médicaux, d’abris ou encore la contribution à des ponts aériens humanitaires, au Liban ou à Gaza.
 
@@ -222,7 +219,6 @@ Commentaires techniques
 Coefficient calculé sur des données comptables en cours de validation par les commissaires aux comptes.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -231,7 +227,6 @@ Le coefficient d’exploitation du Groupe passe de 62 % en 2023 à 63,4 % en 202
 Le coefficient d’exploitation moyen intégrant l’année 2024 s’établit à 59 % pour la période 2020-2024, en hausse de 1 % par rapport à la moyenne de la période 2020-2023.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -274,7 +269,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -310,7 +304,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -368,7 +361,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 110 : Aide économique et financière au développement
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -391,7 +383,6 @@ Le programme 110 « Aide économique et financière au développement », mis en
 \10. Aider nos partenaires à lutter contre les réseaux d’immigration clandestine. Depuis 2020, les crises générées par les conséquences de la pandémie de Covid-19, l’invasion de l’Ukraine, les pénuries agricoles ou encore l’inflation, ont accentué les défis auxquels sont confrontés les pays les plus vulnérables : changement climatique et détérioration de la biodiversité, accroissement des inégalités, augmentation de la pauvreté, insécurité alimentaire, développement des fragilités et des instabilités. Dans ce contexte, les orientations stratégiques précitées sont d’autant plus pertinentes.
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 Le programme 110, dont l’exécution des crédits s’élève pour 2024 à 2 028,8 M€ en AE (1 862,3 M€ en comptabilisant les retraits d’engagements juridiques pour des actions engagées antérieurement et devenues caduques) et 1 875,4 M€ en CP, traduit ces objectifs en trois actions, intégrant les spécificités économiques et financières de l’action du MEFSIN. Il intègre une part importante de contributions à des institutions multilatérales de développement (action 1 « Aide économique et financière multilatérale » pour 581 M€ en AE (507,9 M€ en comptabilisant les retraits d’engagements juridiques) et 1 275,1 M€ en CP), ainsi que le financement des annulations de dette bilatérales et multilatérales (action 3 « Traitement de la dette des pays pauvres » pour 1,45 M€ en AE et 114,9 M€ en CP). Il comprend également des crédits d’aide bilatérale (action 2 « Aide économique et financière bilatérale » pour 1 446,3 M€ (1 352,9 M€ en AE en comptabilisant les retraits d’engagements juridiques) et 503,3 M€ en CP), en particulier des crédits de bonification visant à abaisser pour les pays emprunteurs le coût des prêts de l’Agence française de développement (AFD), axe important de l’aide bilatérale française. Au niveau multilatéral, l’année 2024 a été marquée par deux reconstitutions : celle des ressources du Fonds Asiatique de Développement (FAsD) instrument de financement d’une partie de l’aide multilatérale destinée aux pays les plus pauvres en Asie (33,7 M€ en AE), et celle du Fonds International de développement agricole (FIDA) (133,8 M€ en AE), outil de financement de la lutte contre la pauvreté et la faim en milieu rural.
 
@@ -412,7 +403,6 @@ Le programme contribue également, au plan bilatéral, à financer l’activité
 ##### INDICATEUR 1.4 : Part des prêts de l'AFD qui sont affectés aux priorités thématiques du CICID
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 2 : Assurer une gestion efficace et rigoureuse des crédits octroyés à l'aide au développement
 
@@ -423,7 +413,6 @@ Le programme contribue également, au plan bilatéral, à financer l’activité
 ##### INDICATEUR 2.3 : Frais de gestion du programme 110
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -455,7 +444,6 @@ S’assurer que les crédits affectés aux fonds multilatéraux sont utilisés e
 En 2024, la part des ressources subventionnées des fonds multilatéraux consacrée à l’Afrique subsaharienne (ASS) s’élève à 67 % et celle consacrée aux pays les moins avancés (PMA) à 58 %. Pour l’Afrique subsaharienne, la cible a été atteinte. En revanche, pour les PMA, les chiffres sont inférieurs à la cible du PAP 2024 : cela s’explique notamment en raison du changement de périmètre de calcul de l’indicateur en 2020 avec l’intégration du Fonds vert pour le climat (FVC) et du Fonds pour l’environnement mondial (FEM) pour lesquels l’action est moins concentrée sur l’Afrique et les PMA. Toutefois, on peut positivement constater que pour ces deux fonds, la prise en compte des priorités françaises est croissante, en particulier avec la création du Fonds dédié au cadre mondial biodiversité au sein du FEM (cf. tableau ci-dessous). Par ailleurs, la baisse s’explique par la volatilité inhérente à l’activité des fonds multilatéraux de développement d’une année sur l’autre ; les chiffres restent néanmoins élevés et les priorités géographiques de la France continuent d’être défendues lors des négociations sur les reconstitutions (par exemple, 21e reconstitution de l’AID qui a été négociée en 2024, reconstitution du Fonds international pour le développement agricole (FIDA) en 2023, la reconstitution du Fonds vert en 2023, la 13e reconstitution du Fonds asiatique de développement en 2024, la 17e reconstitution du FAD qui s’achèvera à la fin de l’année 2025, ou encore la 9e reconstitution du FEM qui débutera en 2025).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p020-t288 pages=20 -->
 - **Titre** : Indicateur par institution
@@ -505,7 +493,6 @@ A compter de 2025, l’indicateur suivra la part du coût pour l’État des pr�
 L’AFD finance les prêts concessionnels qu’elle octroie dans les États étrangers à l’aide de deux ressources :
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 (i) la ressource de marché sous forme d’émissions obligataires ;
 
@@ -545,7 +532,6 @@ L’indicateur « Climat » est ciblé sur la priorité thématique pour laquell
 L’indicateur « Santé », créé en PLF 2021, rapporte le montant des ressources subventionnées des fonds multilatéraux affectés au secteur du santé au montant total des ressources subventionnées de ces mêmes fonds multilatéraux expertisés. Les données proviennent à la fois des tableaux budgétaires du P110 ainsi que des données du comité d’aide au développement (CAD) de l’OCDE.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -594,7 +580,6 @@ Les priorités thématiques de la France ont été largement prises en compte lo
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 * Le FEM et le FIDA ne suivent pas les activités pour la santé.
 
@@ -629,7 +614,6 @@ Le contrat d’objectifs et de moyens (COM) 2020-2022 du groupe AFD fixe une cib
 En 2024, cette cible « Part des prêts du groupe AFD ayant un co-bénéfice climat » a été atteinte et même à nouveau largement dépassée (69 % par rapport à un objectif de 50 %). Ceci s’explique par les très bons résultats du groupe AFD en matière de finance climat afin de contribuer à l’objectif présidentiel de 6 Mds d’euros de la France en faveur de la lutte contre le changement climatique et ses effets (engagements auprès de la Convention-Cadre des Nations unies sur les changements climatiques - CCNUCC). Cette ambition a ainsi été le moteur des opérations de l’AFD sur l’année 2024.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Assurer une gestion efficace et rigoureuse des crédits octroyés à l'aide au développement
 
@@ -672,7 +656,6 @@ La méthodologie de calcul de l’APD est très sensible à l’évolution des t
 L’effet de levier s’est légèrement dégradé sur 2023, en raison des taux moyens sur les profils des prêts AFD supérieurs par rapport à 2022, ce qui a diminué l’effet de levier. Inversement, la baisse des taux constatée entre 2023 et 2024 se traduit par un léger redressement de l’effet de levier, qui passe de 2,2 à 2,3.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 #### INDICATEUR
 
@@ -725,7 +708,6 @@ Depuis 2020, cet indicateur, initialement calculé sur les résultats de la Banq
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -768,7 +750,6 @@ Dans le cadre de la volonté du gouvernement de mettre en œuvre une aide toujou
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -811,7 +792,6 @@ Dans le cadre de la volonté du gouvernement de mettre en œuvre une aide toujou
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -846,7 +826,6 @@ Dans le cadre de la volonté du gouvernement de mettre en œuvre une aide toujou
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t152 pages=29 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -889,7 +868,6 @@ Dans le cadre de la volonté du gouvernement de mettre en œuvre une aide toujou
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t136 pages=30 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -919,7 +897,6 @@ Dans le cadre de la volonté du gouvernement de mettre en œuvre une aide toujou
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -946,7 +923,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -999,7 +975,6 @@ De nouvelles activités budgétaires ont été créées en gestion 2024 :
 - Instrument innovant Banque mondiale (activité 110-00-01-08-12). Une activité budgétaire (110-00-01-05-02) a fait l’objet d’une modification de son intitulé (ancien intitulé : « Fonds fiduciaires Banque mondiale », nouvel intitulé : « Fonds fiduciaires Banques multilatérales »).
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -1023,7 +998,6 @@ Le programme 110 a effectué un transfert durant la gestion 2024 :
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1059,7 +1033,6 @@ Le programme 110 a effectué un transfert durant la gestion 2024 :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 ### Justification par action
 
@@ -1097,7 +1070,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1116,7 +1088,6 @@ Nouveaux fonds fiduciaires Banques multilatérales : 20 M€ en AE et 10 M€ en
 - Alliance for green infrastructure in Africa – AGIA (10 M€ en AE et 2,5 M€ en CP) : initiative de la Banque africaine de développement (BAfD) et de l’Union Africaine qui vise à répondre au manque de projets d’infrastructures vertes suffisamment structurés pour être financés en partie par le secteur privé en Afrique. Cette initiative s’inscrit pleinement dans les principes promus par le Pacte de Paris pour les peuples et la planète, et contribuera à accélérer la transition énergétique du continent africain vers la neutralité carbone. La France a annoncé une contribution totale de 10 M€. Un montant de 10 M€ (AE) a été engagé en 2024 et s’est accompagné d’un premier versement de 2,5 M€ (CP) ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 - Africa Legal Support Facility – ALSF (5 M€ en AE et 2,5 M€ en CP) : organisation internationale créée en 2008 sous l’impulsion de la Banque africaine de développement qui a pour mandat de fournir des services de conseils juridiques aux gouvernements africains pour la négociation de transactions commerciales. La France est membre de l’ALSF depuis 2013 avec une contribution initiale de 5 M€. La France a signé un accord en juin 2024 prévoyant une nouvelle contribution de 5 M€. En 2024, un montant de 5 M€ a été engagé et a donné lieu au versement de la première tranche d’un montant de 2,5 M€ en CP. L’appui juridique et le renforcement des compétences juridiques des gouvernements africains constituent un axe d’action important pour renforcer les institutions publiques du continent, une des conditions indispensables pour un développement économique réussi.
 
@@ -1147,7 +1118,6 @@ L’Organisation pour l’Harmonisation en Afrique du Droit des Affaires (OHADA)
 La France contribue depuis 2005 à plusieurs fonds multilatéraux à l’OMC avec des engagements triennaux à hauteur d’environ 6 M€ (soit 2 M€ par an). Les enjeux de développement, considérés par la Direction générale de l’OMC comme l’un des leviers pour revitaliser l’organisation, devraient constituer un élément central des négociations de la quatorzième Conférence ministérielle de l’OMC qui se tiendra au Cameroun en mars 2026. En effet, le renforcement de l’aide au commerce pourrait faire office de contrepartie pour l’Union Européenne d’un accord global en faveur du renforcement de la transparence et de la restauration des conditions de concurrence équitable dans le domaine industriel. Pour la période 2024-2026 la France a renouvelé son soutien aux fonds OMC à hauteur de 6,2 M€, en veillant à soutenir prioritairement les PMA et en privilégiant une participation sur des fonds où la France est plus visible en tant que donateur et vers des activités en faveur du développement durable. A ce titre les contributions françaises en 2024 se sont déclinées de la manière suivante :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 - 2,7 M€ en AE pour le programme de stage des petites missions (FIMIP), et 0,9 M€ en CP ;
 
@@ -1166,7 +1136,6 @@ Dans le cadre de la présidence française du G7, une contribution de la France 
 Ce fonds de la Banque africaine de développement est opérationnel depuis juin 2019 et créé pour une durée de dix ans. Il vise des engagements à hauteur de 100 M$ en dons à des entités souveraines et non souveraines, accompagnés de 300 M$ de prêts à des emprunteurs non-souverains. L’ADFI intervient sur quatre piliers clés visant à étendre l’inclusion financière numérique innovante et une intégration accrue à travers le continent : (i) l’infrastructure, y compris le développement des systèmes de paiement et l’interopérabilité des systèmes de paiement, (ii) les produits numériques et l’innovation, (iii) la réforme et l’harmonisation des politiques ; (iv) des réglementations et le renforcement des capacités. Afin d’éviter d’accentuer les inégalités liées au genre par la diffusion du numérique, l’ADFI a fixé une cible à 60 % de projets dont l’un des objectifs principaux est de favoriser l’égalité entre femmes et hommes. En 2020, un engagement de 5 M$ a été réalisé sur le programme 110 avec un premier décaissement de 1,5 M$ en 2021. En 2022, 3,5 M$ ont été versés à ADFI (3,1 M€). Une contribution complémentaire de 2 M$ a été engagée et versée en 2023 (1,8 M€) dans le cadre du renouvellement de l’enveloppe triennale dédiée à l’inclusion financière des femmes en Afrique. Une contribution de 2 M$ (1,9 M€) en AE est prévue pour la période 2024-2025 : 1 M$ (0,95 M€) ont été versés en 2024.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 2.Alliance Better than Cash (BTCA) :
 
@@ -1189,7 +1158,6 @@ La France a annoncé en février 2018 lors du Conseil des gouverneurs sa contrib
 Contribution volontaire au CAD OCDE – TOSSD : 0 ,45 M€ en AE et en CP Le TOSSD (Total Official Support for Sustainable Development ou Soutien public total au développement durable) est un indicateur qui vise à recenser les dépenses publiques bénéficiant aux pays en développement et contribuant au développement durable. La première collecte annuelle de données a eu lieu en 2020 sur les flux 2019. Il correspond au souhait de moderniser la mesure de l’aide en prenant en compte un périmètre de ressources plus large (flux privés mobilisés, flux non concessionnels, dépenses en faveur de biens et défis publics mondiaux etc.), en permettant à tous les pays donateurs de déclarer, et en vérifiant la comptabilité des ressources de l’Agenda 2030. Les instructions ont été élaborées par un groupe de travail international.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 L’indicateur a été porté dans le cadre de la présidence française du G7 en 2019 par les pays du G7, qui en ont reconnu toute l’utilité (notamment pour l’augmentation de la transparence sur les flux bénéficiant aux pays en développement). Le secrétariat du groupe de travail actuel, de même que la collecte et la diffusion des données à compter de 2020, ont été assurés dans un premier temps par le Comité d’aide au développement (CAD) de l’OCDE.
 
@@ -1216,7 +1184,6 @@ Le groupe de travail de l’Organisation de coopération et de développement é
 La France, en partenariat avec la Colombie, le Kenya et l’Allemagne, participe à la constitution d’une revue d’experts indépendants qui examinera les liens entre la dette, le climat et la biodiversité dans les pays à faible revenu et à revenu intermédiaire. La revue fait suite à un engagement pris par le Président de la République lors du Sommet de Paris en juin 2023 et s’inscrit dans le cadre du « 4P ». La revue examine, dans les pays à faible revenu et à revenu intermédiaire, l’optimisation et la structure de la dette pour répondre aux besoins d’investissement liés au climat, la nature et la biodiversité, ainsi que les analyses de viabilité de la dette réalisées par le FMI et la Banque mondiale. La revue présentera ses conclusions en avril 2025. Le montant de 0,2 M€ (AE=CP) versé par la France au CeEntre Pour la Recherche ÉconoMique et ses APplications (CEPREMAP) soutient directement le secrétariat de la revue, qui prépare le rapport pour les experts. D’autres gouvernements et ONG ont également fourni des fonds pour financer la revue. Il s’agit d’une dépense non budgétée mais financée sur des marges existantes trouvées en gestion. 5. Groupe de travail Private Climate Finance : 50 000 € en AE et en CP
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 Le MEFSIN a souhaité soutenir le groupe de réflexion du Secrétaire général sur la mobilisation de financements du secteur privé au service du développement, du climat et de la biodiversité de l’OCDE. Le groupe de réflexion a été créé à la suite des échanges qui ont eu lieu lors du Sommet pour un nouveau pacte financier mondial (NPF), qui s’est tenu à Paris les 22 et 23 juin 2023. La mobilisation des financements du secteur privé pour le développement durable est une priorité de la politique française d’investissement solidaire et durable. La Direction générale du Trésor a versé une contribution volontaire d’un montant de 50 000,00 € pour soutenir ce groupe de réflexion et contribuer au partage d’idées novatrices, de bonnes pratiques et de solutions de pointe en faveur du développement, du climat et de la biodiversité. Le paiement dudit montant a été réalisé en un versement unique en 2024.
 
@@ -1231,7 +1198,6 @@ La part du budget général de l’OCDE allouée à la Direction de la Coopérat
 Initiatives pour l’entrepreneuriat : 0,6 M€ en AE et en CP Le lancement de l’Alliance pour l’Entrepreneuriat en Afrique a été annoncé lors du Sommet sur le financement des économies africaines du 18 mai 2021 pour soutenir le secteur privé africain, et tout particulièrement les TPME africaines, principal moteur de croissance et d’emplois du continent. Elle vise à contribuer à la mobilisation de tous les partenaires, publics et privés, prêts à appuyer le développement du secteur privé africain. Son secrétariat est assuré par la Société financière internationale (SFI), une filiale de la Banque mondiale pour le secteur privé. Après une première contribution française en 2021 à hauteur de 0,1 M€ pour couvrir les frais de lancement de l’Alliance, la France a renouvelé, via le programme 110, sa contribution en 2023 à hauteur de 0,6 M€ qui n’a finalement pu être versée qu’au premier trimestre 2024.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 3 - CONTINUUM FINANCES PUBLIQUES (228,3 M€ en AE et 200,2 M€ en CP)
 
@@ -1258,7 +1224,6 @@ La France participe depuis 2008 au financement du fonds fiduciaire Topical Trust
 Fonds de lutte contre les juridictions non coopératives : 0,7 M€ en AE et 0,75 M€ en CP 1. Le Groupe d’Action financière (GAFI) : 0,7 M€ en AE et en CP Le GAFI est une institution intergouvernementale créée en 1989 en charge de la lutte contre le blanchiment de capitaux et le financement du terrorisme (LBC-FT). Elle est notamment chargée de l’élaboration des normes et de la promotion de l’application de mesures législatives, réglementaires et opérationnelles en matière de lutte contre le blanchiment de capitaux, le financement du terrorisme et les autres menaces liées pour l’intégrité du système financier international. Ces fonds alloués permettent de contribuer, au-delà du renforcement de la position de la France dans cette enceinte, au fonctionnement des organismes régionaux rattachés ou apparentés au Groupe d’action financière (GAFI) dont les moyens sont souvent très limités malgré les enjeux, de cofinancer des actions de formation et de participer à l’organisation de séminaires ou réunions sur ces sujets.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 A la suite de la conférence internationale No Money for Terror tenue à Paris en 2018 sur la lutte contre le financement du terrorisme, la France a rehaussé sa contribution au GAFI afin de renforcer la légitimité, la visibilité et l’efficacité de cette institution à hauteur de 2 M€ au titre des années 2018 et 2019. Un nouvel engagement de 3 M€ a été réalisé en 2020 pour la période 2020 - 2022. La dernière tranche de 1 M€ de cet engagement a été versée en 2022. À la demande du GAFI, la date de fin de l’autorisation de dépenses initialement fixée au 31 décembre 2023 a été repoussée au 31 décembre 2024. Le reliquat de la précédente contribution pour la période 2020-2022 (300 000 euros) a finalement été intégralement dépensé à la fin du premier trimestre 2024. La France souhaitant maintenir le niveau de sa contribution volontaire au GAFI équivalent, il a finalement été décidé de verser une contribution non budgétée en AE de 700 k€ pour le restant de l’année 2024, en amont du réengagement triennal 2025-2027.
 
@@ -1271,7 +1236,6 @@ Une contribution de la France à l’EGPS, de 5 M€ pour la période 2020-2025,
 En réponse à l’appel du 4 juillet 2019 des ministres du G7 et du G5 Sahel chargés de la coopération et du développement économique à soutenir la mobilisation des ressources intérieures, la France a décidé de renforcer son action bilatérale (voir action 2 du programme) et multilatérale en la matière. Dans la dynamique du Sommet de juin 2023 « pour un nouveau pacte financier mondial », le Comité Interministériel pour la Coopération et le Développement (CICID) de juillet 2023 a réaffirmé que la MRIP (mobilisation des ressources intérieures publiques) était un levier indispensable du financement du développement durable. De nouvelles contributions liées à la mobilisation des ressources intérieures publiques en Afrique Subsaharienne ont été engagées à hauteur de 30 M€ en 2024 avec un décaissement de 6 M€ en CP par an. Il était initialement prévu de décaisser 10 M€ en CP en 2024. Néanmoins, compte tenu du contexte budgétaire, le montant versé en 2024 a été revu à la baisse.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2024, sur le volet multilatéral, la France a maintenu ses engagements avec les initiatives suivantes :
 
@@ -1296,7 +1260,6 @@ La DMF est un fonds fiduciaire multi-donateurs qui soutient la mise en œuvre et
 Le Fonds monétaire international (FMI) a lancé le Partenariat mondial pour les finances publiques (Global Public Finance Partnership (GPFP)) en 2024. Cette nouvelle initiative stratégique et globale de renforcement des capacités couvre tous les domaines des finances publiques dans lesquels le FMI apporte un soutien à ses pays membres. A ce titre, le GPFP ambitionne d’intégrer les opérations de renforcement des capacités budgétaires du FMI, en réunissant sous un même toit son expertise de premier plan en matière de mobilisation des revenus intérieurs publics (MRIP), de dépenses publiques, et de gestion des finances publiques. La France a décidé de verser au FMI une contribution financière de 10,5 M€ pour le dispositif Partenariat Mondial pour les Finances Publiques (GPFP). Le versement se fera en trois échéances durant la période 2024-2026. En 2024, il a donc été décidé de procéder à l’engagement de 10,5 M€ et de verser la première tranche à hauteur de 3 M€ en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 ###### FMI – Bonifications du prêt au Fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FRPC) : 0,7 M€ en AE et en CP
 
@@ -1311,7 +1274,6 @@ Alliance internationale pour la protection du patrimoine dans les zones en confl
 L’Alliance internationale pour la protection du patrimoine dans les zones en conflit (ALIPH) a été créée en mars 2017 à l’initiative de la France qui avait contribué à hauteur de 30 millions de dollars, pris en charge à 45 % pour le ministère de l’Europe et des affaires étrangères, 30 % pour le ministère de la culture, 15 % pour le ministère de l’enseignement supérieur et de la recherche, 5 % pour le ministère de l’intérieur et des outremers, et 5 % pour le ministère chargé des comptes publics. La reconduction de la contribution française à hauteur 30 M$, avec la même répartition par ministère qu’en 2017, sur trois ans, a commencé en 2022. Un transfert de crédits sortant en gestion de 0,46 M€ en AE et en CP a eu lieu en 2023 au titre de la contribution à l’Alliance internationale pour la protection du patrimoine dans les zones en conflit (ALIPH). Ce transfert a été fait au bénéfice du programme 209. Les crédits inscrits en 2024, soit 0,5 M€ en AE et en CP, correspondent à la troisième et dernière tranche attendue de la part du ministère de l’économie, des finances et de la souveraineté industrielle et numérique. A ce titre, un transfert de crédits sortant du programme 110 au bénéfice du programme 209 a eu lieu en en gestion 2024 au titre de la contribution à l’ALIPH.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### Assistance macro-financière plus (AMF+) en faveur de l’Ukraine : 97,4 M€ en AE et en CP
 
@@ -1326,7 +1288,6 @@ Le Fonds pour les pays les moins avancés (Fonds PMA ou LDC Fund en anglais) est
 L’OCDE a lancé le 31 mai 2021 le Programme d’action face au changement climatique (PIAC) dont le but est d’élaborer un ensemble d’indicateurs afin d’évaluer les politiques climatiques des États et de disposer ainsi d’un nouvel instrument de pilotage pour poursuivre les progrès vers l’objectif de transition vers des émissions nettes de gaz à effet de serre nulles et une économie plus résiliente d’ici 2050. Cette initiative est soutenue politiquement par la France depuis son origine. La France a contribué au PIAC à hauteur de 128 000 € par an en 2021 et 2022. La contribution en 2021 a été financée à partir du reliquat dont la France disposait sur son compte à l’OCDE. En 2022, trois ministères (MEAE, MTE, MEFSIN) ont participé chacun à hauteur de 42 700 €. Cet engagement a été renouvelé par lettre du 17 mai 2023 pour les années 2023 et 2024. En 2023, la part du MEFSIN s’est élevée à 85 400 € en AE et 42 700 € en CP. Le versement de la seconde tranche, d’un montant de 42 700 €, a été réalisé en 2024.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 Fonds vert pour le climat (FVC) : 168,4 M€ en CP Le Fonds vert pour le climat est le bras financier de l’Accord de Paris et le principal fonds multilatéral de lutte contre le changement climatique et ses effets dans les pays en développement. Au début de l’année 2025, le Fonds vert a approuvé 286 projets pour un montant total d’engagements de 15,88 Mds$, dont 45,38 Mds$ de cofinancements. Fin 2023, le deuxième cycle de reconstitution (2024-2027) du Fonds vert pour le climat (FVC-2) a permis de lever 13,6 Mds$ (+37 % par rapport au FVC-1), grâce aux contributions de 34 pays. Le Gouvernement français s’est engagé à participer à hauteur de 1,3 Mds$, plaçant la France à la troisième place des plus gros contributeurs, derrière l’Allemagne et le Royaume-Uni. En 2024, la France a décaissé un montant de 168,4 M€ en CP par le biais du programme 110.
 
@@ -1345,7 +1306,6 @@ Fonds dédié au cadre mondial pour la biodiversité (GBFF) (5 M€ en AE et en 
 Le Fonds multilatéral pour la mise en œuvre du Protocole de Montréal est l’outil financier qui vise à éliminer les substances qui appauvrissent la couche d’ozone. Il appuie les pays en développement dans leurs démarches de mise en conformité liées à ce protocole. Depuis l’adoption de l’Amendement de Kigali en octobre 2016 (entré en vigueur en 2019), le mandat du Protocole de Montréal a été élargi afin de prendre en compte la lutte contre l’usage des hydrofluorocarbures (HFC), fluides utilisés en remplacement des substances appauvrissant la couche d’ozone mais ayant un très fort pouvoir de réchauffement climatique.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 Le Protocole de Montréal est reconnu comme l’un des accords multilatéraux pour l’environnement les plus efficaces grâce à un calendrier de réductions fixé et des financements liés à ces réductions.
 
@@ -1360,7 +1320,6 @@ Bouclier mondial contre les risques climatiques : 5 M€ en AE et en CP Le proje
 Fast-Infra – Global Infrastructure Hub (GIH) : 1 M€ en AE et 0,1 M€ en CP Issue du One Planet Lab, FAST-Infra est une initiative de labélisation de projets d’infrastructures qui vise à augmenter la participation des investisseurs privés dans le financement des projets d’infrastructures durables et de qualité notamment dans les pays émergents et en développement. Elle pilote le label FAST Infra Sustainable Infrastructure (FISI) dont le développement a été confié, en octobre 2022, à un secrétariat associant Global Infrastructure Basel (GIB) et Bloomberg LP pour une durée de 3 ans renouvelable. Le label FISI vise à rassurer les investisseurs privés sur les qualités intrinsèques de ces projets. Il intègre notamment des critères sociaux, environnementaux et de gouvernance. Afin de favoriser l’installation du secrétariat de FAST-Infra à Paris, la France contribue à hauteur de 1 M€ sur cinq ans sous condition d’un apport équivalent en financements privés. L’association à but non lucratif de droit français FAST-Infra Group (FIG) a été créée à Paris en août 2022. Après avoir adopté ses statuts en juin 2023, elle s’est dotée d’un label développé par Global Infrastructure Basel (GIB) et d’une base de données créée par Bloomberg LP. Le label FAST Infra repose sur 14 critères de base et 4 dimensions (ESG + adaptation & résilience). Des auditeurs externes accrédités (Socotech, SGS, Bureau Veritas) vérifient la conformité d’un projet à partir des informations saisies par ses promoteurs en vue de la délivrance du label. Un premier décaissement de 110 000 EUR a été effectué en faveur de l’association au titre de 2024. Ce montant est égal aux revenus privés annuels de FIG comme le prévoit la convention de subvention signée avec la DG Trésor en septembre 2024. L’initiative FAST Infra a été présentée au WEF de Davos en 2025. En 2024, la France s’est engagée à hauteur de 1 M€ (AE) et a versé la première tranche d’un montant de 110 000 € (CP).
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 ##### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -1379,7 +1338,6 @@ Le Fonds asiatique de développement (FAsD) constitue le guichet en dons de la B
 En novembre 2023, les discussions ont débuté pour la treizième reconstitution du FAsD (FAsD 14) pour la période 2025-2028 et la reconstitution a été adoptée par l’ensemble des Gouverneurs en mai 2024 lors de l’Assemblée annuelle de la Banque asiatique de développement Cette reconstitution a permis d’atteindre un montant total de près de 5 Md$, dont 2,5 Md$ de contributions des pays donateurs (+9 % par rapport au FAsD 13) et 1,5 Md$ de transferts de revenus de la BAsD (+35 % par rapport au FAsD 13). Dans le cadre d’un contexte budgétaire contraint pour la France, la contribution française au FAsD 14 a été revue à la baisse par rapport aux crédits envisagés initialement en LF 2024 pour un montant de 35,5 M€ (contre 40,8 M€ pour le FAsD 13), entraînant la perte pour la France de son rang de 5e donateur non-régional au profit de l’Italie. En tenant compte de la couverture de change et du calendrier de paiement accéléré en quatre ans, la contribution française a été ramenée à un montant de 33,6 M€ (37,9 M$). Cependant, le FAsD 14 a tout de même permis à la France de soutenir certaines de ses priorités. Dans le cadre de ce nouveau cycle, les fenêtres thématiques incluant la lutte contre le changement climatique, les questions de genre et la coopération régionale ont été renforcées, tout comme la fenêtre dédiée aux réponses aux crises qui permettra d’allouer plus de fonds aux petits États insulaires en développement (PIED). Cette reconstitution a également été l’occasion pour le fonds d’élargir sa fenêtre dédiée au secteur privé et de créer une fenêtre en faveur de l’aide aux populations de l’Afghanistan et du Myanmar (1,1 Md$). La quatrième annuité de la contribution de la France au FAsD 13 a par ailleurs été versée en 2024 pour un montant de 10,1 M€ (CP).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2 – ENTREPRENEURIAT – CREATION DE VALEUR (AE : 133,8 M€ et CP : 28,8 M€)
 
@@ -1392,7 +1350,6 @@ Les négociations sur la reconstitution de FIDA-13, (couvrant la période 2025-2
 Les dépenses de fonctionnement comptabilisées sur l’action 1 multilatérale du programme 110 pour 0,2 M€ en CP concernent la rémunération de l’Agence française de développement (AFD) et relèvent des opérations de bonifications pour les prêts réalisés par l’Agence française de développement (AFD) au Fonds pour les technologies propres (CTF -63 k€), au Fonds international de développement agricole (FIDA -5 k€), à l’Association internationale de développement (AID -80 k€) et au Fonds vert pour le climat (26,4 k€).
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t167 pages=51 -->
 - **Titre** : ACTION 02 – Aide économique et financière bilatérale
@@ -1436,7 +1393,6 @@ Certaines actions bilatérales financées par le programme 110 sont mises en œu
 Les frais de rémunération de l’AFD visent à couvrir les coûts réels engagés par l’agence pour assurer la bonne mise en œuvre et la supervision des opérations. Les modalités de cette rémunération sont fixées par une convention-cadre conclue entre l’État et l’AFD et par des conventions spécifiques, pour les opérations suivantes :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 - les aides budgétaires globales (ABG) ;
 
@@ -1457,7 +1413,6 @@ Les crédits concernés par cette ligne financent principalement la rémunérati
 Évaluation des opérations relevant de l’aide au développement : 0,09 M€ en AE et 0,26 M€ en CP Cette dotation finance les évaluations rétrospectives des actions bilatérales et multilatérales d’aide au développement lancées par la direction générale du Trésor. Ces évaluations, soumises aux procédures d’appel d’offres, sont réalisées par des consultants externes et pilotées par l’Unité d’évaluation des activités de développement (UEAD) de la direction générale du Trésor, en concertation avec un groupe de référence destiné à guider et à orienter les travaux évaluatifs, comprenant des représentants de l’administration et des personnalités qualifiées. S’agissant du volet bilatéral, l’UEAD évalue des projets financés par les prêts du Trésor concessionnels et le Fonds d’étude et d’aide au secteur privé (FASEP), ainsi que des programmes bilatéraux (aides budgétaires globales, programme de renforcement des capacités commerciales etc.). En 2024, deux évaluations ont été finalisées : l’une concernant huit projets « FASEP » dans le secteur du traitement des déchets et l’autre portant sur le dispositif de garanties « Choose Africa Resilience ».
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 L’UEAD procède également à l’évaluation des politiques multilatérales. A titre d’exemple, en 2024 l’UEAD a piloté, sur le programme 110, les évaluations des contributions aux dispositifs d’inclusion financière des Femmes en Afrique et la contribution de la France au cycle AID-20.
 
@@ -1484,7 +1439,6 @@ Les Aides budgétaires globales (ABG) visent à apporter un soutien budgétaire 
 - et les aides budgétaires globales aux institutions régionales de développement (à l’instar des commissions de l’Union économique et monétaire ouest-africaine et de la Communauté économique et monétaire d’Afrique centrale), dont l’objectif est d’accompagner des stratégies de développement et de soutenir l’intégration régionale.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2024, il était initialement prévu de recourir aux ABG pour un montant de 120 M€ en AE et en CP, en cohérence avec l’objectif de renforcement du niveau des aides budgétaires globales décidé en Comité interministériel de la coopération internationale et du développement (CICID) de juillet 2023. Toutefois, au regard du contexte budgétaire contraint, cette ligne budgétaire a été revue fortement à la baisse pour 68 M€ in fine utilisés. Les pays ayant bénéficié d’une ABG en 2024 sont les suivants : Mozambique, Guinée Bissau, Madagascar, République démocratique du Congo, Kenya et Éthiopie.
 
@@ -1501,7 +1455,6 @@ En raison de la guerre d’agression menée par la Russie en Ukraine depuis fév
 Le Fonds d’expertise technique et d’échange d’expériences (FEXTE) a été créé en 2013 pour répondre aux demandes et besoins d’expertise française des pays en développement, et notamment des pays émergents et des pays à revenu intermédiaire à croissance rapide, tout en créant les conditions favorables aux intérêts économiques français. Il permet de financer des programmes de coopération technique, tels que de l’assistance technique résidente, de l’expertise court terme, des actions de formation, des partenariats stratégiques entre institutions publiques, etc., sur un champ sectoriel prioritaire, comme la croissance verte et solidaire ou la gouvernance économique et financière. Le FEXTE vise ainsi à établir un environnement institutionnel, normatif et technique propice au choix d’une offre française, dans des secteurs où ses avantages comparatifs sont établis. Il concourt au renforcement de la dimension d’influence économique actée par les conclusions du Comité interministériel de coopération internationale et de développement (CICID) de juillet 2023.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 Le FEXTE intervient en complémentarité du FASEP géré par la direction générale du Trésor. Tandis que le FEXTE intervient très en amont dans le cycle du projet, sur le renforcement de capacités, permettant par exemple le transfert d’expertise ou encore la conception de schémas directeurs destinés à créer un écosystème favorable à l’offre française, le FASEP finance des études de faisabilité ou démonstrateurs pour des projets d’infrastructure ou de transports directement identifiés, contribuant fortement au développement de l’emploi en France et se positionnant ainsi au plus proche de la réalisation du projet. FEXTE et FASEP contribuent ainsi à créer un continuum de soutien aux entreprises françaises dans le cycle projet. La gouvernance partagée du FEXTE entre l’AFD et la DG Trésor permet de recourir à l’outil le plus adapté en fonction des caractéristiques du projet. 25,4 M€ de nouveaux projets ont pu être engagés en 2024 (hors désengagements) sur une enveloppe de 28 M€, revue à la baisse par rapport à la LFI 2024 (30 M€) dans un contexte budgétaire contraint. En outre, une campagne de désengagements de projets antérieurs (projets interrompus ou annulés ou finalisés à moindres frais) a pu être réalisée et a permis de désengager 7,8 M€. Initiative Afrique : 0 M€ en AE et en CP
 
@@ -1514,7 +1467,6 @@ Experts techniques internationaux (ETI) : 7,56 M€ en AE (ou 7,1 M€ après d�
 La loi du 4 août 2021 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales a modifié le statut d’Expertise France en transformant l’établissement public en une société par actions simplifiée. Son capital est public et est entièrement détenu par l’Agence française de développement depuis le 1er janvier 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 Expertise France participe à des missions d’intérêt public au service de la politique extérieure, de développement, d’influence et de diplomatie économique de la France. Elle a vocation à apporter aux pays partenaires une expertise pour la mise en place de politiques publiques dans de nombreux domaines (développement durable, gouvernance économique et financière et droits humains, emploi, santé etc.). Un nouveau contrat d’objectifs et de moyens (COM) liant Expertise France à l’État sur la période 2024-2026 a été signé afin de décliner les nouvelles orientations issues du Comité interministériel de la coopération internationale et du développement (CICID) de juillet 2023. La dotation versée à Expertise France pour 2024 se décline en trois lignes :
 
@@ -1529,7 +1481,6 @@ La France s’est engagée à appuyer l’initiative fiscale d’Addis-Abeba et 
 Programme de renforcement des capacités commerciales (PRCC) : 4,5 M€ en CP La France s’est engagée à soutenir le renforcement des capacités commerciales des pays en développement, et plus particulièrement des pays les moins avancés, au travers du Programme de renforcement des capacités commerciales (PRCC). Le PRCC a été initié en 2002 entre, d’une part, la Direction générale du Trésor et la Direction générale de la mondialisation (MEAE), et d’autre part, l’AFD qui gère le dispositif pour le compte de l’État. Cet engagement a été confirmé par ceux pris par l’Union européenne en décembre 2005 à la conférence ministérielle de Hong Kong de l’Organisation mondiale du commerce (OMC) d’augmenter substantiellement l’aide au commerce des pays en développement. Ce programme a été renouvelé en 2006, 2009, 2013, 2016, 2020 puis 2023 et a soutenu sous forme de dons une centaine de projets dans plus de 30 pays. Les évaluations menées en 2009, 2016 et 2023 ont montré que le programme répond aux besoins des bénéficiaires et qu’il constitue un produit phare de l’aide au commerce française, connu des acteurs locaux et des autres bailleurs.
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 La durée de vie de ces projets s’inscrit dans une temporalité longue, cohérente avec l’objectif de renforcement des capacités des maîtrises d’ouvrage faibles, voire très faibles.
 
@@ -1548,7 +1499,6 @@ Clermont-Ferrand a acquis depuis plusieurs décennies une expertise reconnue int
 L’IDDRI est un think tank français indépendant, qui dispose du statut de fondation reconnue d’utilité publique, œuvrant à accélérer la transformation des modes de développement, au Nord comme au Sud, dans la logique de l’Agenda 2030 et de ses objectifs de développement durable. Les missions de l’IDDRI sont alignées stratégiquement avec les objectifs de la France en matière de gouvernance mondiale et de développement durable. Les travaux de l’IDDRI contribuent à renforcer l’influence française sur la scène internationale dans ses relations bilatérales ou multilatérales avec tous les acteurs concernés. La plupart des pays ayant une forte influence diplomatique à l’international s’appuient en effet sur des think tanks qui animent un dialogue parallèle au dialogue inter-étatique sur les cadres et les instruments de la coopération internationale pour le développement durable. Ces think tanks, dont l’IDDRI, constituent un vecteur important pour la réflexion et l’évolution du débat sur l’aide au développement et la coopération internationale plus généralement, notamment pour définir les modalités futures de cette coopération et leur compatibilité, ou non, avec la réalisation des objectifs de développement durable. Le projet stratégique de l’IDDRI bénéficie d’un soutien financier de l’État à hauteur de 5 M€ pour la période 2023-2027 porté conjointement par le ministère chargé de l’économie et le ministère de l’Europe et des affaires étrangères. Cela représente un coût de 0,5 M€ par an sur 5 ans sur le programme 110. En 2024, le versement de la deuxième tranche, d’un montant de 0,5 M€ en CP, a été réalisé. 4. IFC Paris Europlace 0,17 M€ en AE et 0,06 M€ en CP
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 La Société financière internationale (SFI) et Paris Europlace ont créé en 2021 un programme de formation « Marchés de capitaux » dispensé par l’Université Paris Dauphine, à destination des cadres des ministères des finances, banques centrales et autorités de marché en Afrique. L’objectif de la formation consiste à constituer une masse critique de cadres de haut niveau susceptibles d’influencer la création et la modernisation des marchés financiers et de capitaux des pays d’Afrique francophone. Compte-tenu de la cohérence de ce programme de formation à Paris avec les objectifs de renforcement des capacités en matière économique et financière en Afrique francophone, le Ministère de l’économie, des finances et de la souveraineté industrielle et du numérique a annoncé son soutien à hauteur de 165 000 €, engagés en 2024 et dont le décaissement est prévu sur 3 ans. Un premier versement d’un montant de 55 000 € en CP a été réalisé en 2024.
 
@@ -1559,7 +1509,6 @@ La dépense n’ayant pas été prévue en LFI 2024, les fonds correspondants on
 Le Fonds d’innovation pour le développement (FID), hébergé à l’AFD et présidé par Esther Duflo, a débuté son activité en 2021. Il soutient la recherche fondée sur les démarches expérimentales d’évaluation d’impact, dans une perspective de passage à l’échelle des solutions les plus innovantes (technologiques, sociales, financières, méthodologiques ou environnementales) afin de contribuer à une accélération de la mise en œuvre des objectifs de développement durable dans les pays partenaires. Le recours à la subvention est privilégié afin de permettre l’expérimentation de véritables innovations, par nature risquées, y compris pour de petits montants. La soumission de projets est ouverte à l’ensemble des acteurs de l’innovation pour le développement, tels que les organisations de la société civile, les instituts de recherche, les universités et les entreprises sociales. Le FID est chargé de la visibilité de l’action de la France en faveur de l’innovation pour le développement et de la promotion des innovations financées ; une partie de son budget annuel est dédiée à cet effet. Le FID bénéficiait depuis 2021 de crédits à hauteur de 10 M€ d’AE par an via le programme 110 et de 5 M€ par an via le programme 209. Ce budget a été réhaussé à la suite du CICID de juillet 2023 qui a mis en avant le soutien à l’innovation et souhaité une montée en puissance des activités du fonds. Le soutien du programme 110 a ainsi été porté à 20 M€ par an. Cette hausse assurera également la constitution d’une équipe qualifiée en appui au processus de sélection des expérimentations financées ainsi qu’un suivi renforcé des projets sélectionnées pour faciliter leur passage à l’échelle. Le montant de CP effectivement utilisé par le FID en 2024 s’est élevé à 19 M€.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 ##### 5 – ENVIRONNEMENT – ACTION BILATERALE (32 M€ en AE et 63,3 M€ en CP)
 
@@ -1572,7 +1521,6 @@ Le FFEM a été reconstitué en 2023 pour la période 2023 - 2026 à hauteur de 
 Initiative FARM : 32 M€ en AE et 27 M€ en CP Dans le cadre de sa mission de soutien au secteur privé dans les pays en développement, Proparco peut avoir besoin de réduire le risque porté sur son bilan pour des opérations qui ne s’inscrivent pas dans son cadre d’appétence au risque (« derisking »), tant pour prendre davantage de risques (géographies ou contreparties risquées) que pour exercer un effet de levier sur la mobilisation de financements privés. L’initiative FARM permet ainsi depuis 2023 d’améliorer l’accès aux financements des petits entrepreneurs et TPME agroalimentaires africaines, dans un contexte de forte dégradation de la sécurité alimentaire. Le « derisking » de cette initiative s’est élevé à 32 M€ d’AE en 2024 et 27 M€ de CP, conformément à la prévision en LF.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t167 pages=60 -->
 - **Titre** : ACTION 03 – Traitement de la dette des pays pauvres
@@ -1614,7 +1562,6 @@ Initiative FARM : 32 M€ en AE et 27 M€ en CP Dans le cadre de sa mission de 
 À l’occasion du sommet du G8 à Gleneagles (juillet 2005), il a été décidé d’annuler dans le cadre de l’Initiative d’annulation de la dette multilatérale (IADM) la dette envers l’Association internationale de développement (AID) des pays ayant atteint le point d’achèvement de l’initiative PPTE (pays pauvres très endettés). À l’instar de ses partenaires, la France s’est engagée à participer à la compensation auprès de l’AID du coût de cette annulation. Afin que l’AID puisse disposer d’une visibilité de sa capacité d’engagement, les bailleurs s’engagent sur une période glissante de 10 ans sur les montants correspondant à cette compensation. Lors de la vingtième reconstitution de l’AID (AID-20), les montants correspondant à la compensation d’annulation de dette ont été mis à jour, comme lors de chaque cycle de reconstitution. De plus, du fait de l’avancée de la reconstitution de l’AID-20 d’une année, le calendrier et les paiements au titre de la compensation d’annulation de dettes envers l’AID ont été revus à cette occasion et un nouvel engagement a été réalisé à hauteur de 80,78 M€ pour couvrir les deux dernières années du 20e cycle. Le montant des CP versé en 2024 s’établit à 83,13 M€. Compensation des annulations de la dette multilatérale des Pays pauvres très endettés (PPTE) envers le Fonds africain de développement : 30,41 M€ de CP
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 De même que pour l’AID, la France s’est engagée dans le cadre de l’IADM à compenser le Fonds africain de développement (FAD) du coût de l’annulation de la dette des PPTE atteignant le point d’achèvement. Afin de disposer d’une visibilité à 10 ans de sa capacité d’engagement, le FAD a lui aussi demandé à ses bailleurs de s’engager sur une période glissante sur les montants correspondant à cette compensation d’annulation de dette. Les AE déjà engagées successivement en 2006, 2011, 2012, 2014, 2017 et 2020 couvrent la période courant jusqu’en 2032. La dernière reconstitution du FAD (FAD-16), réalisée au cours de l’année 2023, a donné lieu à une actualisation du calendrier de compensation d’annulation de dettes envers le FAD pour trois années supplémentaires (2033-2035), pour 91,26 M€ d’AE. Le montant des CP versé en 2024 s’établit à 30,41 M€.
 
@@ -1629,7 +1576,6 @@ Une indemnisation de l’AFD avait été prévue initialement en 2023, pour comp
 # PROGRAMME 365 : Renforcement des fonds propres de l'Agence française de développement
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1648,7 +1594,6 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « Pa
 Les crédits du présent programme permettent d’honorer les engagements du programme 110 « Aide économique et financière au développement » et du programme 853. En conséquence, les objectifs structurants et les indicateurs de performance correspondants sont communs aux programmes 110 et 853. Ils sont donc intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ## Présentation des crédits
 
@@ -1696,7 +1641,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t164 pages=66 -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -1725,7 +1669,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 ## Justification au premier euro
 
@@ -1758,7 +1701,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1794,7 +1736,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 ### Justification par action
 
@@ -1838,7 +1779,6 @@ Les crédits ont été ouverts en loi de finances initiale pour 2024 sur le titr
 # PROGRAMME 209 : Solidarité à l'égard des pays en développement
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1877,7 +1817,6 @@ Sur le plan sectoriel, dix objectifs politiques prioritaires ont été définis 
 - Environnement et climat : la France finance plusieurs initiatives pour assurer la mise en œuvre des engagements internationaux dans les pays partenaires (pour un total de 29 M€ en 2024), dont la Coalition de la Haute Ambition pour les Peuples et la Nature (biodiversité, 400 000 €), le fonds d’amorçage pour les partenariats pour la forêt, la nature et le climat (20 M€ de 2023 à 2027), le One Forest Vision (5 M€ de 2023 à 2027), l’Initiative pour la forêt d’Afrique centrale (6 M€), le Partenariat pour les forêts du bassin du Congo (121 000 €). Pour la préservation du milieu marin, 800 000 € ont été versés au fonds mondial pour les récifs coralliens et plus de 900 000 € au Plan d’actions pour une Méditerranée exemplaire (PAmex). La France s’est également mobilisée contre la désertification (500 000 € pour l’Accélérateur de la Grande muraille verte). En matière d’énergie verte, la France a contribué à l’Alliance solaire internationale (300 000 €) et à l’Accélérateur pour la sortie du charbon (200 000 €). Dans le domaine de l’adaptation au dérèglement climatique, la France a contribué à l’initiative CREWS pour loa réduction des risques de catastrophes (8 M€) ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 - Éducation ; la France a renouvelé en 2021 son engagement au sein du Partenariat mondial pour l’éducation (PME), principal fonds multilatéral dédié au financement de l’éducation de base (333 M€ sur 2021-2025, 3e bailleur). Nos priorités sont l’égalité de genre dans et par l’éducation, et l’Afrique francophone. En 2024, les versements au PME ont représenté 30,4 M€ (FSD compris) ;
 
@@ -1910,7 +1849,6 @@ La transparence des données en matière d’APD est totale. Ainsi, les autorit�
 [^1]: [1] Inclut des versements à la Mansa et la FIDEMO.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1939,7 +1877,6 @@ La transparence des données en matière d’APD est totale. Ainsi, les autorit�
 ##### INDICATEUR 4.1 : Frais de gestion du programme 209
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1996,7 +1933,6 @@ Chaque indicateur se calcule comme suit :
 Périmètre : P209.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques propres au marqueur « genre » :
 
@@ -2019,7 +1955,6 @@ Sous-indicateur 2 : « Part des crédits bilatéraux pour le sujet climat, adapt
 La cible de 12, 8 % n’est pas atteinte en 2024. La part des crédits bilatéraux alloués à l’éducation en 2024 s’élève seulement à 9,4 %, en baisse par rapport à l’année 2023 (15,4 %). Cette diminution des crédits bilatéraux s’explique notamment par la suspension des interventions du Groupe AFD dans les pays du Sahel et l’arrivée à terme des contrats de désendettement et de développement (C2D). L’éducation demeure un des 10 objectifs de la politique française d’investissement solidaire et durable, réaffirmée en 2023 par le Conseil présidentiel de développement (CPD) et le comité interministériel de coopération internationale et développement (CICID).
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 ##### Sous-indicateur 4 : « Part des crédits bilatéraux pour l’égalité femmes/hommes (marqueur genre) »
 
@@ -2034,7 +1969,6 @@ La part des crédits bilatéraux pour la santé s’élève à 15,5 % des crédi
 La santé mondiale est ainsi un des 10 objectifs de la politique française d’investissement solidaire et durable, réaffirmée en juin-juillet 2023 par le Conseil présidentiel de développement et le comité interministériel de coopération internationale et développement. L’action de la France en la matière vise à renforcer la résilience face aux risques sanitaires, y compris les pandémies, en investissant dans les systèmes de santé primaires et en soutenant la formation des soignants dans les pays fragiles. L’action internationale de la France en matière de santé passe en majorité par des canaux multilatéraux (Fonds mondial de lutte contre le Sida, la tuberculose et le paludisme ; Gavi – Alliance du vaccin ; Unitaid notamment). Outre la lutte contre les maladies infectieuses et le soutien au renforcement de l’immunisation, il existe de nombreuses priorités bilatérales, à savoir la santé maternelle, néonatale et infantile, la lutte contre les maladies non-transmissibles, la coopération hospitalière internationale, la prise en compte des déterminants individuels, sociaux, économiques et environnementaux de la santé, la lutte contre la malnutrition ainsi que la sécurité sanitaire internationale.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2083,7 +2017,6 @@ L’engagement de la France en matière d’éducation de base a été néanmoin
 En 2024, 59, 3 % des crédits multilatéraux du P209 et du Fonds de solidarité pour le développement (FSD) gérés par le MEAE ont été consacrés à la santé. Ce sont 90 % de ces mêmes crédits alloués à la santé par le MEAE qui financent notre contribution au Fonds mondial de lutte contre le VIH/sida, le paludisme et la tuberculose (FMSTP), à GAVI et à la facilité internationale d’achat de traitements (UNITAID) – auxquels s’ajoute la contribution à l’IFFIM qui financent GAVI, et l’Alliance du Vaccin, apportée depuis l’enveloppe du P384 gérée par la DG-Trésor. Ainsi en 2024, la France a versé 426,6 M€ au FMSTP dont 393,1 M€ via le FSD et 33,5 M€ en CP via le P209. Elle a également versé via le P209 114,4 M€ en AE et
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 76 351 899 € en CP à Expertise France pour la mise en œuvre de L’Initiative. Parmi les autres contributions notables de la France en santé mondiale figure notre contribution volontaire à l’Organisation mondiale de la santé (OMS), avec un versement de 36,8 M€ sur le programme 209 en 2024.
 
@@ -2132,7 +2065,6 @@ Cet indicateur est calculé sur près de 80 % du périmètre (crédits bilatéra
 En 2023, près de 25 % des crédits du programme 209 ont été destinés aux pays anciennement prioritaires de la politique de développement française. Il convient toutefois de préciser que cette liste, qui comptait dix-neuf pays (Bénin, Burkina Faso, Burundi, Comores, Djibouti, Éthiopie, Gambie, Guinée, Libéria, Madagascar, Mali, Mauritanie, Niger, République centrafricaine, République démocratique du Congo, Sénégal, Tchad, Togo, ainsi qu’Haïti), a été supprimée par le CICID du 18 juillet 2023. Conséquemment, aucune cible n’a été fixée pour l’année 2024. Le principe d’une liste de pays prioritaires a été remplacé par un objectif de mobilisation de 50 % de l’effort financier bilatéral de l’État dès 2024 au profit du groupe des pays les moins avancés (PMA) défini selon des standards internationaux. Ce nouvel objectif est destiné à clairement signifier la volonté des autorités françaises de concentrer nos efforts sur les pays les plus pauvres, qui cumulent les défis.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Renforcer les partenariats
 
@@ -2171,7 +2103,6 @@ Cet indicateur est calculé en année N sur la base des décaissements de l’an
 Sous-indicateur 1 : « Part de l’APD bilatérale française transitant par la société civile dans l’APD bilatérale française totale » Les chiffres transmis pour 2024 sont encore prévisionnels à ce stade et basés sur différents scénarios au meilleur de la connaissance des services à la date de transmission. En 2025, l’indicateur devrait être transformé pour refléter l’évolution de l’agrégat APD-OSC par rapport à son niveau de 2017 en base 100. Ceci permettra de stabiliser la cible qui était fortement dépendante du montant de l’Aide bilatérale française.
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 #### INDICATEUR
 
@@ -2214,7 +2145,6 @@ En outre, nos prévisions d’une évolution positive de l’indice cible à 160
 En parallèle, la DCTCIV a poursuivi le suivi et la mise en paiement des cofinancements engagés au titre des appels à projets pluriannuels antérieurs, initiés entre 2019 et 2023, pour un montant total de 3,3 M€. Au total, ce sont donc 205 dossiers qui auront été traités par la DCTCIV au cours de l’année 2024 dans le cadre de ses appels à projets. Ainsi, la DCTCIV a délégué 9,6 M€ de crédits par l’intermédiaire des SGAR en 2024.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 En complément, la montée en puissance du programme « Clés en main » avec l’appui de l’opérateur France Volontaires, a donné lieu à un décaissement de 949 192 € en 2024 pour financer le programme « Territoires volontaires ».
 
@@ -2258,7 +2188,6 @@ En 2024, la cible de 400 M€ de gestion de fonds délégués par l’Union euro
 En ce qui concerne les garanties EFSD+, l’année s’est conclue par l’atterrissage des longues négociations avec la CE pour les programmes FastCities et AccelerEt de l’AFD mais aussi Impact + pour PROPARCO qui déploie en 2024 19 M€ de garanties sur ses programmes EFSD en cours. L’année 2025 devrait voir les premières garanties EFSD+ mobilisées par le Groupe (pour mémoire représentant 552 M€) déployées avec un effet de levier proche de 2 en moyenne sur le volume des prêts/equity éligibles tandis qu’en parallèle seront négociées des enveloppes complémentaires (top-up) sur les programmes déjà existants.
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 En 2024, l’AFD a engagé 325 M€ sur fonds d’autres bailleurs délégants que l’UE. Ce montant exceptionnel s’explique notamment par l’octroi de 92 M€ en faveur du méga projet Aqaba de désalinisation en Jordanie sur fonds de l’USAID, confiés à l’AFD en 2018. La situation que connait actuellement l’Agence américaine pose la question de la réelle disponibilité de ces fonds. L’AFD mobilise toujours avec succès les fonds du Partenariat mondial pour l’éducation (114 M€) et du Fonds vert climat (89 M€). A noter que l’Agence a bénéficié en 2024 de l’octroi par le Board du FVC du programme E-motion (180 M€) désormais en cours de formalisation. Ce programme est, après le TFSC (240 M€) et PEEB COOL (220 M€), le troisième programme d’envergure obtenu du FVC, mêlant délégations de prêts et de dons.
 
@@ -2269,7 +2198,6 @@ En 2024, le compteur des signatures d’Expertise France avec l’UE est de 448,
 Le volume de l’activité de l’opérateur Expertise France en gestion déléguée par l’Union Européenne est conforme aux sous-jacents de la trajectoire d’activité inscrite dans son contrat d’objectifs et de moyens 2024-2026. La trajectoire de croissance repose notamment sur une mobilisation plus importante des fonds européens, grâce aux effets leviers du fonds de soutien et du fonds de cofinancement. S’agissant de leviers d’action ou action concrète, 1/4 de ce volume repose sur la mobilisation du fonds de cofinancement mis à disposition par l’État, démontrant la pertinence du dispositif comme levier de positionnement et de négociation auprès des délégations européennes.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Faire valoir les priorités stratégiques françaises dans l'aide publique acheminée par les canaux européens
 
@@ -2309,7 +2237,6 @@ En 2024, la part des versements du FED dans les pays prioritaires de la France s
 En 2024, la part des versements du FED pour la stabilité internationale et la réponse aux fragilités s’élève à 7,41 % (chiffre provisoire), en augmentation par rapport à la cible 2024 (9,29 %). L’échéance programmée de l’instrument du FED, la superposition des versements au 11e FED et des décaissements NDICI ne devraient pas impacter le volume de l’aide publique au développement européenne affectée à la stabilité internationale et à la lutte contre les fragilités. L’instrument NDICI finance notamment un pilier thématique pour la paix, la stabilité et la prévention des conflits. De même, le pilier de réaction rapide doit permettre à l’UE d’être réactive et efficace dans la prévention des conflits et des réponses à des situations de crise ou d’instabilité sur la période 2021-2027.
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 ##### Sous-indicateur 3 : « Part des versements du FED sur l’adaptation et l’atténuation face au changement climatique (marqueurs de Rio) »
 
@@ -2336,7 +2263,6 @@ En 2024, la part des versements du FED pour la santé s’élève à 3,93 % (chi
 Nonobstant l’échéance programmée de l’instrument du FED, la superposition des versements au 11e FED et des décaissements NDICI ne devraient pas impacter le volume de l’aide publique au développement européenne pour la santé. En effet, sur l’enveloppe totale du NDICI de 79,5 Md€ sur la période 2021-2027, un objectif de dépenses de 20 % a été fixé pour accentuer les efforts dans le domaine du développement humain, soit 16 Md€, qui inclut le secteur de la santé. En 2023 (dernières données disponibles), 35,5 % des financements engagés au titre du NDICI ont ainsi contribué au développement humain.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Améliorer la redevabilité et l'efficacité de l'aide
 
@@ -2384,7 +2310,6 @@ Les données pour 2024 ne sont pas disponibles à la date de rédaction du rappo
 En 2024, la part des versements du FED pour couvrir les frais de gestion s’élève à 2,29 % (chiffre provisoire), en diminution par rapport à la cible 2024 (2,8 %). De nombreuses incertitudes pèsent sur ces données, les différents instruments européens d’aide au développement ayant été fusionnés.
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 ## Présentation des crédits
 
@@ -2431,7 +2356,6 @@ En 2024, la part des versements du FED pour couvrir les frais de gestion s’él
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2470,7 +2394,6 @@ En 2024, la part des versements du FED pour couvrir les frais de gestion s’él
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t152 pages=89 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -2509,7 +2432,6 @@ En 2024, la part des versements du FED pour couvrir les frais de gestion s’él
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -2562,7 +2484,6 @@ En 2024, la part des versements du FED pour couvrir les frais de gestion s’él
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t164 pages=91 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -2612,7 +2533,6 @@ En 2024, la part des versements du FED pour couvrir les frais de gestion s’él
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2657,7 +2577,6 @@ Aucun amendement n’est venu modifier le montant des dépenses de personnel ins
 Crédits hors titre 2 : Les crédits du programme 209 inscrits dans le projet de loi de finances (PLF) s’élevaient à 3 239 937 545 € en AE et 3 265 463 377 € en CP hors titre 2.
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 Dans le cadre du projet de loi de finances initiale (LFI), un amendement est venu minorer les crédits hors titre 2 du programme 209 en autorisations d’engagement de 60 M€. Les crédits se sont ainsi élevés à 3 179 937 545 € en AE et 3 265 463 377 € en CP. L’amendement a été imputé pour moitié sur l’aide projet et sur la provision pour crises. Il visait à financer le fonds de soutien aux infrastructures ukrainiennes.
 
@@ -2688,7 +2607,6 @@ A l’instar des autres programmes à l’échelle interministérielle, le progr
 - Un surgel de 117 M€ en AE=CP. Ce gel a été intégralement imputé sur la provision pour crises. Il a été minoré par un dégel de 50 M€ en AE=CP en fin gestion afin de répondre à la crise humanitaire du Liban. Ces crédits ont été répartis entre les trois canaux humanitaires du programme. En AE, un dégel à hauteur de 23,3 M€ d’AE est intervenu en cours de gestion à destination du don-projets AFD au titre de projets annulés au Mali en 2022, ce montant a finalement été internalisé ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Virements et transferts : 728 920 € en AE et -29 342 110 € en CP
 
@@ -2733,7 +2651,6 @@ A l’instar des autres programmes à l’échelle interministérielle, le progr
 Un transfert sortant de 30 000 000 € en CP vers le P110 au titre de la contribution du MEAE au Fonds de soutien aux infrastructures civiles ukrainiennes.
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t151 pages=95 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -2770,7 +2687,6 @@ Crédits hors titre 2 La réserve de précaution initiale hors titre 2 a été c
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t127 pages=96 -->
 - **Unité** : (en ETPT)
@@ -2818,7 +2734,6 @@ La consommation du programme 209 s’établit au total à 1 472 ETPT pour une do
 Le schéma d’emplois traduit la hausse du plafond ministériel du MEAE et s’élève à +165 ETP. Le schéma d’emplois du programme 209 s’élève à +15 ETP.
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 Un schéma d’emplois de +150 ETP tous programmes confondus permet de répondre aux priorités fixées par le Président de la République au titre de l’agenda de transformation du ministère :
 
@@ -2866,7 +2781,6 @@ Enfin, 10 ETP ont été fléchés afin de réinternaliser des fonctions numériq
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 A titre indicatif, sur le périmètre ministériel, la catégorie G3 s’élève à 1 879 ETP à l’étranger et à 923 ETP en administration centrale.
 
@@ -2915,7 +2829,6 @@ Au 31 décembre 2024, le MEAE accueillait 11 apprentis sur le programme 209 pour
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 Le montant de la contribution employeur au compte d’affectation spéciale « Pensions » a été de 14,36 M€ pour les personnels civils (calculé sur la base d’un taux de 74,6 %).
 
@@ -2965,7 +2878,6 @@ L’impact du schéma d’emplois est de +2,27 M€ dont 1,90 M€ correspondant
 Au titre de l’indemnité de garantie individuelle de pouvoir d’achat (décret n° 2008-539 du 6 juin 2008), 12 k€ ont été versés en 2024 à 22 bénéficiaires.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 Le GVT positif (ou effet de carrière) du programme 209 est évalué à 1,56 M€ (soit 1,05 % de la masse salariale HCAS), compte tenu de l’évolution indiciaire des agents. L’impact du GVT négatif (ou effet de noria) est valorisé à -1,50 M€ (1,01 % de la masse salariale HCAS), soit un solde de 0,06 M€.
 
@@ -3008,7 +2920,6 @@ Enfin, la ligne « Autres » de la rubrique « Autres variations des dépenses d
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 L’enveloppe consacrée aux mesures catégorielles sur le périmètre ministériel a été exécutée à hauteur de 11,46 M€ et a permis de financer en 2024 les principales mesures suivantes :
 
@@ -3033,7 +2944,6 @@ L’enveloppe consacrée aux mesures catégorielles sur le périmètre ministér
 Les dépenses d’action sociale HT2 du MEAE impactent le seul programme 105.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3069,7 +2979,6 @@ Les dépenses d’action sociale HT2 du MEAE impactent le seul programme 105.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 ### Justification par action
 
@@ -3112,7 +3021,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le montant négatif pour le titre 5 en autorisations d’engagement correspond à une correction à la baisse d’engagements de 2023 sur l’activité « coopération décentralisée », soit 52 561 € d’AE et 26 065 € de CP en 2023. Le montant négatif correspond à la différence du montant en AE et du montant en CP de 2023.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t167 pages=104 -->
 - **Titre** : Dépenses de fonctionnement autres que celles de personnel Appui logistique aux projets de coopération
@@ -3145,7 +3053,6 @@ Au-delà de leur capacité à rendre compte des résultats obtenus, ces évaluat
 La différence entre la consommation Chorus et la consommation retraitée s’explique majoritairement par les dépenses liées à la Maison des mondes africains (MANSa) de 5,8 M€. L’écart s’explique aussi par des erreurs d’imputation s’agissant de plusieurs dépenses, plus faibles, retraitées dans les catégories « frais de mission » pour un montant de 14 €, « autres contributions volontaires » pour un montant total de 18 970 € et « volontariat » pour le Conseil National du Développement et de la Solidarité Internationale (CNDSI) pour un montant de 596 €.
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 Cette nouvelle activité, créée en 2024, recouvre une partie des frais afférents aux futurs sommets ou manifestations qui seront financés via le programme 209 en cohérence avec nos priorités en matière d’objectifs de développement durable (ODD).
 
@@ -3187,7 +3094,6 @@ L’enveloppe des bourses relevant du programme 209 finance plusieurs programmes
 - Le programme « MOPGA » (Make our planet great again), qui finance des bourses de séjour de recherche pour jeunes chercheurs sur les enjeux climatiques et sciences de l’environnement au sens large. 30 bourses ont été financées en 2024 via un versement de 1,1 M€ effectué en 2023. Il s’agit aujourd’hui d’un programme phare du MEAE bien identifié par la communauté internationale (+68 % de candidatures en 2024) ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 - Le programme « UNIV’R » de couloirs universitaires pour étudiants réfugiés en lien avec le HCR et l’AUF (85 k€), cofinancé via des bourses de couvertures sociales (BCS) et des billets d’avion ;
 
@@ -3221,7 +3127,6 @@ Ces crédits ont financé 206 missions et 407 invitations, soit 613 bénéficiai
 - des personnalités étrangères invitées en France (personnalités de haut niveau invitées par leurs homologues français : ministres, parlementaires, hauts fonctionnaires, avocats…). En 2024, le coût moyen d’une invitation est de l’ordre de 240 € par jour pour une durée moyenne de 7 jours ;
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 - des experts français en mission à l’étranger (chargés de l’organisation de séminaires ou d’apporter leur expertise sur un secteur donné : droits de l’homme, modernisation de l’administration, entre autres). En 2024, le coût moyen d’une mission est de l’ordre de 104 € par jour pour une durée moyenne de 7 jours.
 
@@ -3249,7 +3154,6 @@ Fonds de reconstruction de l’Ukraine et la préparation de l’adhésion à l�
 Le fonds de cofinancement, institué en 2023, permet à Expertise France de se positionner sur des projets et Initiative Équipe Europe (IEE) financés par l’UE, pour lesquels la Commission exige un co-financement. En 2024, grâce à cette enveloppe globale de 7,2 M€ d’AE et 3,3 M€ de CP, l’opérateur a pu se positionner sur plusieurs projets d’envergure, notamment un projet de lutte contre la traite des êtres humains dans le Golfe de Guinée, l’IEE « Invest in Young Businesses in Africa » (IYBA), ou encore une IEE d’appui à la prévention de la violence au Salvador. L’apport en cofinancement devient ainsi un prérequis pour prendre le leadership ou pour participer au tour de table lors d’une négociation autour d’un projet européen.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### Mécanisme d’appui (ou fonds de compensation)
 
@@ -3273,7 +3177,6 @@ Mise en place à partir de 2023 et non consommée en 2024, une enveloppe de 2 M�
 S’agissant d’une nouvelle contribution, France Médias Monde ne possède pas d’activité propre sur Chorus. En conséquence, elle a été comptabilisée dans les « autres crédits d’intervention » (ACI) ce qui explique le montant de consommation nul sous l’intitulé des données Chorus. Le montant corrigé est intégré à la brique « moyens attribués aux établissements partenaires » (ex « partenariats en matière d’ODD »). Depuis 2023, le MEAE finance des projets de développement de l’offre de contenus de France Médias Monde (FMM) qui est l’instrument audiovisuel extérieur de la France. Cet appui s’inscrit dans un contexte marqué par un investissement massif de nos concurrents stratégiques dans la production de contenus en langues locales, véhiculant de fausses informations et alimentant un discours péjoratif envers la France, notamment en Afrique. Ce financement s’inscrit dans les priorités de l’Agenda de la transformation visant à renforcer nos capacités en matière de communication stratégique et à consolider nos campagnes de désinformation. Ces attentes ont notamment été rappelées lors de la conférence des ambassadeurs et ambassadrices en 2023.
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 ##### Ce dispositif est composé de quatre projets distincts, comprenant :
 
@@ -3315,7 +3218,6 @@ Parmi les priorités fixées dans la feuille de route Médias et développement 
 - l’éducation aux médias, présente dans la quasi-totalité des programmes mis en œuvre ;
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 - le soutien aux journalistes en exil, avec le lancement du projet « Voix en Exil » financé directement par le MEAE.
 
@@ -3345,7 +3247,6 @@ L’ANRS|MIE occupe un rôle central en matière de coordination de la recherche
 Elle bénéficie principalement aux opérations que conduit l’agence en Afrique et a notamment permis de financer : un programme de bourses pour des étudiants en Master, des projets de recherche collaboratifs ou encore la réponse française à la pandémie du Mpox, urgence de santé publique de portée internationale (via l’acquisition de matériel de séquençage et de détection). Compte tenu des mesures d’économie, la subvention à l’ANRS au titre de l’année 2025 n’a pu être budgétée dans le PLF. Néanmoins, celle-ci a pu être versée en fin de gestion 2024, grâce à des redéploiements.
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 Par ailleurs, le versement de cette subvention additionnelle intervient dans un contexte de résurgence, au cours du second semestre de l’année 2024, de plusieurs épidémies (Oropouche en Amérique centrale, grippe aviaire - H5N1 aux États-Unis, Marburg au Rwanda), permettant à l’ANRS de renforcer son action localement.
 
@@ -3380,7 +3281,6 @@ En 2024, cette subvention a permis de financer :
 Les crises sanitaires mettent en exergue l’importance stratégique du Réseau Pasteur international (Pasteur Network) pour l’influence française par la recherche comme pour la sécurité sanitaire des populations. La coopération entre le ministère et l’Institut Pasteur (IP) a été renforcée en 2022 au moyen d’un accord-cadre qui précise nos priorités communes ainsi que les modalités de participation et de contribution du MEAE aux orientations stratégiques et politiques du Réseau Pasteur. Sur le plan financier, l’accord-cadre dispose que l’appui du ministère s’opère principalement par deux mécanismes : la mise à disposition d’expertise technique au sein du réseau et l’octroi d’une subvention annuelle (soit 1 890 000 € net en 2024) à l’IP au profit du même réseau.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2024, la totalité de la subvention à hauteur de 1,89 M€ attribuée à l’IP a été consommée au bénéfice de la consolidation de projets et d’actions mis en œuvre, en priorité dans les pays en développement où des instituts membres du Pasteur Network sont présents. Concrètement, il s’agit de participer au financement des activités de recherche menées dans les instituts africains du Pasteur Network, ainsi qu’au renforcement des capacités de ces instituts par l’acquisition de matériels et la formations des équipes.
 
@@ -3416,7 +3316,6 @@ Au total, la rémunération versée à l’AFD s’est élevée à 77,9 M€ en 
 - 1 444 903 € au titre de la rémunération des projets pour lesquels l’AFD a consenti une avance de trésorerie au MEAE entre 2017 et 2019.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 <!-- tableau id=p113-t167 pages=113 -->
 - **Titre** : Transfert aux collectivités territoriales Coopération décentralisée – Délégation pour les collectivités territoriales et la société civile (DCTCIV – ex-DAECT)
@@ -3442,7 +3341,6 @@ Sur l’ensemble des AAP, 132 projets ont été déposés au cours de l’année
 Ces projets viennent développer et consolider les liens humains entre les territoires de la République et d’autres territoires sur tous les continents. Ils s’appuient souvent sur des français ayant des liens « dans deux espaces » pour des raisons historiques ou familiales qui jouent un rôle facilitateurs souvent avec l’appui d’associations diasporiques.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 Plus largement, les projets de coopération décentralisée des collectivités apportent une contribution significative au rayonnement et à l’influence de la France concourant à la mise en œuvre d’une « diplomatie démultipliée » au bénéfice de nos concitoyens.
 
@@ -3485,7 +3383,6 @@ En 2024, 419 988 € ont été exécutés sur la l’activité dotations pour op
 La différence entre la consommation Chorus et la consommation corrigée s’explique majoritairement par des dépenses liées aux livrables du sommet de la Francophonie, retraités dans l’activité « Francophonie ». Elle s’explique également par différentes erreurs d’imputation, dont 8 M€ d’aide budgétaire, 3 M€ de subvention à France Médias
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 Monde (FMM), 972,5 k€ de subvention à l’ANRS MIE (cf. supra), 3,5 M€ de projets FEF mal imputés et d’autres montants, plus faibles, retraités dans les catégories « frais de mission », « autres contributions volontaires » et « volontariat ».
 
@@ -3521,7 +3418,6 @@ L’activité « Frais de mission » a été créée en 2024 sur le programme 20
 Les crédits de cette activité ont notamment permis de financer une partie des frais de mission et de représentation de la direction générale, des directions centrales et des ambassadeurs thématiques (santé mondiale, environnement, climat, biodiversité) dont les missions dépendent du programme 209. La consommation de ces crédits a atteint 1,4 M€ en 2024.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p116-t140 pages=116 -->
 - **Titre** : Aide-projet (don-projet et don-ONG de l’AFD)
@@ -3568,7 +3464,6 @@ En cours de gestion, une contribution additionnelle de 1 M€ en AE=CP a été v
 Après une forte croissance en 2019, puis une diminution en 2020, la stabilisation des crédits dons-projets versés à l’AFD en 2021, 2022 et 2023 a permis de maintenir l’activité à un niveau important. Ce niveau élevé a également permis de rééquilibrer la part des dons et de l’aide bilatérale par rapport aux prêts et à l’aide multilatérale, conformément aux orientations de la loi du 4 août 2021.
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 Le CICID de 2023 a entériné la suppression de la liste des 19 pays prioritaires fixée par le CICID de 2018 et des cibles de concentration de l’aide à ces pays. Afin d’accroître progressivement l’APD française consacrée aux PMA pour la période 2024-2027, le gouvernement veille depuis 2024 à ce qu’au moins 50 % des crédits de l’APD soient destinés aux PMA.
 
@@ -3616,7 +3511,6 @@ En 2024, les octrois de dons-projets de l’AFD du programme 209 ont bénéfici�
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur le plan sectoriel, ces crédits ont permis à l’AFD d’engager de nombreux projets en cohérence avec les priorités de la politique française de développement : éducation et formation professionnelle, santé, gouvernance, agriculture et sécurité alimentaire, climat et biodiversité, traitement des crises et fragilités et égalité femmes-hommes.
 
@@ -3659,7 +3553,6 @@ En 2024 les crédits versés au titre du financement de l’initiative des organ
 En 2024, 161 projets initiés par des OSC françaises et locales ont été soutenus (contre 163 en 2023) dans des secteurs stratégiques répondant aux objectifs fixés lors du CPD et du CICID de 2023 (éducation, migrations, droits humains, genre, alimentation…) et selon la géographie prioritaire (56 % concernent des PMA). Pour mémoire, après 18 mois de mise en œuvre, tous les projets font l’objet d’audits sur leur réalisation et leur impact. À titre d’illustration, cette enveloppe a permis de soutenir les projets suivants :
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 - Convention de partenariat pluriannuel (CPP) « Programme global de renforcement de l’intervention du réseau FIDH pour démultiplier le pouvoir d’agir des défenseur.es et des organisations locales de défense des droits humains » portée par la Fédération internationale pour les droits humains (FIDH) dans 20 pays à hauteur de 4,2 M€ ;
 
@@ -3695,7 +3588,6 @@ Ces crédits, mis en œuvre par la direction de la coopération de sécurité et
 - Le conseil à la réforme, à la réorganisation et au renforcement capacitaire des organisations de protection civile, ainsi qu’au soutien aux exportations françaises (facilitation de la stabilisation post-crise ou dans les pays en situation de fragilité, et outil de gouvernance locale en Mongolie).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 En Haïti, la contribution exceptionnelle de 1 M€ financée via la provision pour crises, a permis une concentration des efforts et ressources de la DCSD sur le soutien matériel apporté à la DCPJ (Direction Centrale de la Police Judiciaire), dans le cadre d’un appui au retour à la sécurité en Haïti.
 
@@ -3723,7 +3615,6 @@ Les moyens dédiés aux FEF se sont élevés à 152 M€ en programmation 2024 a
 En 2024, les subventions au Fonds des écoles chrétiennes d’Orient (2 M€), à l’Université Rose Dieng France-Sénégal – URDFS (800 k€) et à la restauration du Mebon au Cambodge (700 k€) ne possèdent pas d’activité propre sur Chorus. S’agissant d’aide-projet sur des sujets culturels, ces dépenses se rapprochent des FEF-C, elles sont inscrites sur l’activité « Fonds Équipe France » et intégrées à la brique « Aide-projet ».
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 Ainsi, le montant de la contribution de 2024 correspondant au Fonds Équipe France classique est bien de 87,5 M€ en AE et 87,7 M€ en CP.
 
@@ -3753,7 +3644,6 @@ Le budget dédié aux FEF et FEF-R est de 87,5 M€ dont 30,1 M€ de récurrenc
 Le FEF+ a pour objectif de renforcer le continuum de solutions offert en finançant des projets jusqu’à 2 M€ sur 2 ans. Initialement réservé à l’Afrique, il a vu son éligibilité élargie en 2024. Ce type de projet vise à répondre à des besoins de nos partenaires dans des domaines où la France dispose d’un avantage compétitif reconnu, sport, agriculture, entreprenariat, innovation, formation professionnelle, scolarisation, etc. Ainsi en 2024, 9 nouveaux projets FEF+ ont été financés, notamment les projets suivants :
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 - FEF+-Ghana (1 242 500 € en 2024) : L’intelligence artificielle au service du développement durable. Ce projet est une initiative complémentaire d’autres projets menés par l’ambassade et l’AFD sur le sujet et capitalisera sur les compétences et expertises déjà acquises, afin de pousser plus loin le développement de l’intelligence artificielle au Ghana. Il permettra de positionner la France et ses entreprises sur ce secteur innovant et important pour l’Afrique.
 
@@ -3790,7 +3680,6 @@ En 2024, 31 projets (17 en 2023) pour un montant total de 21,8 M€ ont été va
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 Lancés en 2001, les contrats de désendettement et de développement (C2D) poursuivent l’engagement du G7 au sommet de Cologne (1999) d’annuler, au titre de l’aide publique au développement (APD), la totalité des dettes contractées auprès des membres du G7 par les pays pauvres très endettés (PPTE). Les C2D prennent la forme d’un refinancement en dons des dettes remboursées par le pays débiteur ; ces dons sont ensuite affectés au financement de projets et programmes de lutte contre la pauvreté, qui sont comptabilisés au titre de l’APD. Les montants et la répartition sectorielle des C2D sont définis conjointement entre la France et le pays bénéficiaire lors de phase de négociation. La dépense est obligatoire dès que le remboursement de la dette de l’État bénéficiaire est constaté. L’engagement résulte de la signature des contrats.
 
@@ -3820,7 +3709,6 @@ Le C2D constitue une innovation en matière de traitement de la dette. Le mécan
 La différence entre Chorus et l’exécution corrigée s’explique par une erreur d’imputation de la dépense versée aux territoires autonomes palestiniens (TAP), renseignée dans l’activité « autres crédits d’intervention à l’étranger ». Cette enveloppe est dotée en fonction des urgences politiques identifiées par le ministère. L’enveloppe globale avait été portée à 30 M€ en LFI 2024 afin de financer des appels à projets en cours d’année. Cependant, en raison de l’application du décret n° 2024-124 du 21 février 2024 portant annulation de crédits, elle a été revue à la baisse (-22 M€) pour ne conserver que les crédits alloués à l’Autorité palestinienne (8 M€).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 Ce montant de 8 M€ correspond en effet à la part revenant au MEAE de l’aide budgétaire de 16 M€ que la France apporte à l’Autorité palestinienne. L’autre moitié est versée sur le P110. Ces crédits sont versés annuellement aux termes d’une convention d’aide budgétaire bilatérale entre la France et l’Autorité palestinienne, la dernière ayant été signée en juin 2024.
 
@@ -3864,7 +3752,6 @@ La provision pour crises majeures, dotée de 270 M€ en 2024 (réduite à 103 M
 À cette enveloppe, il convient d’ajouter les participations financières reçues sur fonds de concours mis à disposition du CDCS, issus des reports de crédits 2023 et des abondements de 2024 pour 9 521 585 M€ en AE et 9 622 462 M€ en CP.
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 Enfin, au titre de l’exercice budgétaire 2024, les remboursements des ONG s’élevaient à 1 294 633 €. Sur ce montant, les crédits récupérables par le CDCS, qui correspondent à des sommes non consommées ou inéligibles sur des subventions versées en années N et N-1, représentaient 769 559 €. Ces crédits ont été réalloués en complément de la dotation initiale du FUHS pour financer d’autres projets.
 
@@ -3903,7 +3790,6 @@ La part du budget consacrée aux opérations d’urgence en 2024 s’élève à 
 - 10 missions d’expertises et de logistique, dont une formation en déminage subaquatique en coopération avec le Ministère de l’Intérieur (Ukraine), des opérations de soutien administratif avec la Fondation Airbus (Centrafrique/ Zimbabwe), ou encore des vols de reconnaissance en Bolivie, en coopération avec le Ministère des Armées.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 - Partenariats interministériels L’année 2024 a été marquée par une coopération interministérielle maintenue à un haut niveau, en particulier avec le Ministère de l’intérieur et des Outre-mer et le ministère des Armées.
 
@@ -3929,7 +3815,6 @@ Depuis sa création, l’URDFS a incubé 25 formations conçues en partenariat a
 - La création conjointe de diplômes entre universités sénégalaises et françaises, hébergés à l’URDFS ou dans une université sénégalaise partenaire, à l’image du Master 2 en recherche et innovation élaboré conjointement avec l’Université Sorbonne Paris nord. L’URDFS s’appuie par ailleurs sur un plan stratégique approuvé en mars 2022, aligné sur les priorités du Sénégal. En décembre 2022, un partenariat stratégique avec 32 entreprises a été signé. En 2023 et en 2022, l’URDFS a bénéficié d’une subvention annuelle de fonctionnement d’un montant de 762 k€. En 2024 le projet a bénéficié d’une subvention de 800 k€. L’État sénégalais a, quant à lui, versé une subvention d’un montant de 1,3 M€. Cette subvention était destinée à poursuivre l’accompagnement de l’URDFS dans la structuration de ses activités.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 <!-- tableau id=p127-t140 pages=127 -->
 - **Titre** : Aide alimentaire
@@ -3955,7 +3840,6 @@ Enfin, l’AAP continue de conforter notre engagement à long terme, en faveur d
 L’enveloppe dédiée à la provision pour crises majeures a été maintenue à 270 M€ en LFI 2024. Ce montant a été réduit une première fois de 30 M€ afin de financer le nouveau fonds de reconstruction des infrastructures de l’Ukraine. La provision pour crises a, par la suite, été mobilisée à deux reprises en cours d’année afin de participer aux mesures d’économie décidées par le gouvernement. 70 M€ ont été prélevés à la suite du décret n° 2024-124 du 21 février 2024, puis 117 M€ afin d’absorber le gel supplémentaire de crédits. L’enveloppe disponible a ainsi été réduite à 53 M€.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 En fin de gestion, la provision a été réabondée de 50 M€ à la suite de l’octroi d’un dégel, permettant une réponse à la crise humanitaire en cours au Liban. Au total, la provision pour crises a donc été sollicitée à hauteur de 103 M€. La consommation est ventilée dans les différents canaux sollicités et est répertoriée dans le tableau ci-après :
 
@@ -4001,7 +3885,6 @@ En fin de gestion, la provision a été réabondée de 50 M€ à la suite de l�
 La différence entre la consommation Chorus et la consommation retraitée s’explique par une erreur d’imputation concernant une dépense liée à France Volontaires de 1,4 M€ et de contributions au Conseil national du développement et de la solidarité internationale (CNDSI) d’un montant total de 1 332 € renseignés dans plusieurs autres activités. Le soutien du ministère au volontariat international d’échanges et de solidarité (VIES) est complémentaire de l’appui apporté à la société civile. Il permet aux acteurs associatifs de mobiliser des volontaires majoritairement français dans le cadre de leurs actions de développement et d’action humanitaire.
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 Les crédits déployés sont mis en œuvre par deux opérateurs selon un principe de cogestion :
 
@@ -4020,7 +3903,6 @@ Il existe trois grandes familles de volontariat :
 Le MEAE contribue également au soutien financier de l’Office franco-allemand pour la jeunesse (OFAJ) et de l’Office franco-québécois pour la jeunesse (OFQJ). Sur le programme 209, ces contributions se sont élevées en 2024 à 75 000 € pour l’OFAJ et 100 000 € pour l’OFQJ. Dans le cas de l’OFAJ, il s’agit de soutenir les échanges tri-nationaux entre jeunes Français, Allemands et des trois pays du Maghreb. L’Allemagne co-finance à part égale à la France ce dispositif (via le Auswärtiges Amt). Pour l’OFQJ, dans le cadre de l’année d’accueil pour la France du Sommet de la Francophonie, la subvention du MEAE a servi à soutenir les échanges de jeunes lauréats français, québécois et de pays tiers (Afrique francophone) sur la thématique de l’entreprenariat en français notamment. Ces échanges participent de notre politique de promotion de la francophonie.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p130-t140 pages=130 -->
 - **Titre** : Fonds Pacifique
@@ -4048,7 +3930,6 @@ Le Fonds Pacifique permet également de développer les échanges humains dans u
 [^1]: [1] Sauf mention contraire, les montants sont exprimés en autorisations d’engagement (AE).
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t167 pages=131 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Coopération multilatérale
@@ -4094,7 +3975,6 @@ Le Fonds Pacifique permet également de développer les échanges humains dans u
 Les dépenses consacrées à la Maison de la Francophonie en 2024 se sont élevées à 476 295 € en AE et 6 534 012 € en CP. Ce montant comprend le loyer (6 057 716 € en CP) ainsi que des taxes locales et assurances pour un montant de 476 295 € en AE et CP. Les crédits fléchés sur le loyer sont engagés une base décennale, ce qui explique la différence entre AE et CP.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 Traduction d’un engagement pris par la France, la mise à disposition de la « Maison de la Francophonie » a fait l’objet d’une convention entre l’Organisation internationale de la Francophonie (OIF) et l’État, signée à Québec le 18 octobre 2008 et entrée en vigueur le 1er septembre 2009, sur autorisation du Parlement (loi n° 2009-893 du 24 juillet 2009). La société de valorisation foncière et immobilière (SOVAFIM), détenue par l’État, a acquis l’immeuble auprès de l’État pour 59 M€ en septembre 2008 et le loue au MEAE, qui le met à la disposition de l’OIF. A noter que le gouvernement a décidé en 2021 de transformer la SOVAFIM, qui est devenue l’Agence de gestion de l’immobilier de l’État (AGILE).
 
@@ -4122,7 +4002,6 @@ En 2024, la contribution de la France à l’OIF comprenait une part obligatoire
 Cet engagement s’inscrit dans la stratégie internationale pour la langue française et le plurilinguisme annoncée par le président de la République en 2018. Ces contributions ont posé les bases du Sommet de Villers-Cotterêts dont la thématique « créer, innover, entreprendre en français », porte une ambition forte concernant la formation des jeunesses francophones et le développement de la Francophonie économique.
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 Avec l’appui de la France, l’OIF met en œuvre des actions sur des thématiques ou dans des espaces ou sa plus-value est reconnue et attendue, comme le climat - engagement personnel et plaidoyer prioritaire de la SG sur des événements de haut niveau -, l’égalité femme-homme et son projet-phare « la Francophonie avec Elles » - contribution française de 2,2 M€ en 2024 -, et le numérique par la défense de la « découvrabilité » des contenus francophones - contribution au Pacte numérique mondial.
 
@@ -4163,7 +4042,6 @@ Conformément i) aux priorités fixées par le président de la République, ii)
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 La consommation des CVNU a été supérieure de 23 % aux crédits présentés en LFI, compte tenu du recours à la provision pour crise, conformément aux orientations données par nos autorités politiques. La différence d’exécution entre les AE et les CP s’explique par l’engagement sur trois ans de 54 M€ pour le FNUAP, résultant d’une annonce du président de la République lors du Forum Génération Égalité en 2021. Ainsi, un montant de 18 M€ a été versé au FNUAP en 2024. Priorités humanitaires
 
@@ -4184,7 +4062,6 @@ Le maintien d’un bon niveau de contributions volontaires aux OI humanitaires a
 Autres priorités – enjeux globaux 1/ La France a poursuivi son engagement en matière de santé mondiale via l’Organisation mondiale de la Santé : l’OMS a bénéficié d’une contribution totale de 28,6 M€, dont 2 M€ visant à soutenir la mise en place de l’Académie de santé à Lyon, inaugurée par le Président de la République le 17 décembre 2024. La France a joué un rôle moteur dans la mise en place du premier cycle d’investissement et désignée « co-champion » du mécanisme qui sera mis en place en 2025. La France, ayant intégré le conseil exécutif d’ONUSIDA en 2025, finance également l’organisation à hauteur de 600 000 €. 2/ Les contributions de la France au Haut-Commissariat aux droits de l’homme (HCDH, 5 M€) sont venues en soutien à nos priorités de politique étrangère en matière de droits de l’Homme : organisation du premier Congrès mondial sur les disparitions forcées, lutte contre la peine de mort dans la perspective du 9e Congrès mondial qu’organisera la France en 2026, soutien aux travaux sur la participation des femmes aux processus de décision du Comité pour l’élimination de la discrimination à l’égard des femmes (CEDAW). Ces contributions s’ajoutent aux financements fléchés vers le travail du HCDH sur des zones géographiques prioritaires pour la France (documentations de violations des droits de l’Homme en Ukraine et en Iran, financement du bureau pays dans les territoires palestiniens, etc.).
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 Hors HCDH, les autres financements au pilier « droits de l’Homme » ont contribué à renforcer l’action de la France en matière de :
 
@@ -4236,15 +4113,12 @@ Hors HCDH, les autres financements au pilier « droits de l’Homme » ont contr
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 [^1]: [1] Fonds central d’intervention d’urgence, CERF – géré par le BCAH ; Fonds d’urgence pour les réponses aux catastrophes, DREF – géré par la FICR ; Compte de réponse immédiate, CRI – géré par le PAM Ci-dessous la liste exhaustive des contributions classées par agences :
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Jeunes Experts Associés – Fonds fiduciaires
 
@@ -4257,7 +4131,6 @@ En 2024, 10 nouveaux postes de JEA ont été financés sur le programme 209. Ils
 En 2024, 10 nouveaux postes de VNU ont été financés : 3 « Jeunes » et 7 « Spécialistes ». Ces volontaires sont répartis dans les organisations suivantes : Commission économique pour l’Afrique (CEA), OIM, PAM, Bureau du coordonnateur résident (BCR), PNUD, OMS, OIM et ONU-Habitat principalement dans les bureaux régionaux et pays de ses organisations.
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t140 pages=137 -->
 - **Titre** : Autres contributions volontaires
@@ -4315,7 +4188,6 @@ En 2024, 10 nouveaux postes de VNU ont été financés : 3 « Jeunes » et 7 « 
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t114 pages=138 -->
 | V/ Démocratie et droits humains |  |  |
@@ -4350,7 +4222,6 @@ Lancée en 2019 sous impulsion de la présidence française du G7, l’initiativ
 En 2024, les financements en soutien à cette initiative ont été répartis entre ces deux organisations de mise en œuvre. La contribution française pour la deuxième phase de l’Initiative (2024-2028) vise à maintenir le leadership de la France en faveur de l’éducation des filles et capitaliser sur les travaux de la première phase de l’initiative notamment grâce à la volonté politique croissante des pays partenaires d’investir dans l’égalité de genre dans et à travers l’éducation.
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 ##### II/ Climat et environnement
 
@@ -4379,7 +4250,6 @@ Au 31 décembre 2024, le montant total des contributions accordées à CREWS s�
 En 2024, plusieurs projets ont été approuvés par l’initiative. D’une part, plusieurs projets régionaux ont été approuvés ou étendus : i) un projet régional de 5,24 millions USD dans le Pacifique ; ii) l’extension d’un projet initialement dédié à la Papouasie-Nouvelle-Guinée à plusieurs États insulaires du Pacifique pour 5 millions USD ; iii) un projet sous régional en Asie du Sud (Maldives et Népal) pour une montant de 5,4 millions USD ; iv) la troisième phase d’un projet en Afrique de l’Ouest pour un montant de 3,5 millions USD. D’autre part, deux projets à l’échelle des pays ont également été approuvés : un projet au Bénin pour un montant de 6,6 millions USD et un projet en République Dominicaine pour un montant de 4,5 millions USD. Le nouvel outil financier de CREWS, la « Fenêtre de financement accéléré » permettant de soutenir très rapidement (moins d’un mois) et pour des montants limités (moins de 250 000 USD) des projets complémentaires aux projets CREWS existants, a permis de financer plusieurs projets. L’outil permet de financer des études et des évaluations, afin de préparer un projet d’alertes précoces ou pour faciliter le suivi après un projet de CREWS.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans le cadre de l’initiative « Alertes Précoces pour Tous » (Early Warnings for All) annoncée par le SGNU en mars 2022 (qui vise à atteindre une couverture universelle par les systèmes d’alerte précoce d’ici 2027), CREWS est identifié comme un acteur clef par l’ensemble des parties prenantes, avec une forte valeur ajoutée puisque ses projets couvrent l’ensemble de la chaîne de valeur des alertes précoces.
 
@@ -4398,7 +4268,6 @@ En 2024, la France a contribué à hauteur de 600 000 € au budget général du
 Pour le 7e cycle, à la suite de l’élection du Français Robert Vautard au poste de co-président du groupe 1, les trois ministères se sont accordés sur la poursuite de la prise en charge des coûts de fonctionnement de l’unité de soutien technique (TSU) qui seront assurés à part égale par les trois ministères pendant toute la durée du 7e cycle du GIEC.
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 Une contribution de 633 333 € a également été versée au titre de 2024 et de 2025 par le MEAE à l’Université de Paris-Saclay, qui accueille la TSU. Cette contribution fait partie des 1,9 millions € apportés par la France pour 2024 et 2025 pour la gestion financière et administrative de l’équipe de support technique du groupe de travail 1 du GIEC, en complément de sa contribution au budget général du GIEC. Cette contribution est répartie entre le MTE, le MESR et le MEAE.
 
@@ -4425,7 +4294,6 @@ Le panel de haut niveau pour une économie océanique durable dit « Panel océa
 La contribution française permet de soutenir le travail du secrétariat du Panel, en particulier dans le cadre de son engagement à augmenter le financement de l’objectif de développement durable 14 (conserver et exploiter de manière durable les océans, les mers et les ressources marines aux fins du développement durable). Le panel est également une enceinte permettant de promouvoir les priorités françaises dans le cadre de la préparation de la 3e conférence des Nations Unies sur les océans co-organisée par la France et le Costa Rica à Nice en juin 2025. Club du Sahel et de l’Afrique de l’Ouest (CSAO) -300 000 € versés en 2024
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 Le Club du Sahel et de l’Afrique de l’Ouest, hébergé à l’OCDE, a été créé initialement en 1976 sur une initiative française. Plateforme internationale indépendante de dialogue politique et d’analyses dédiée à différents enjeux régionaux en Afrique de l’Ouest, dans une dynamique de renforcement de la coopération transfrontalière, le CSAO constitue un gisement de connaissances sur la région. Les travaux produits par cette plateforme sont des documents de référence au niveau mondial, tous consultables en ligne (http ://www.oecd.org/fr/csao/), alignés sur les enjeux prioritaires de la France, sur des thématiques variées (sécurité alimentaire et nutrition, urbanisation, égalité de genre, questions sécuritaires…). En partenariat avec le Comité permanent inter-États de lutte contre la sécheresse au Sahel (CILSS), il anime le Réseau de prévention des crises alimentaires (RPCA), créé en 1984 pour analyser la situation alimentaire et nutritionnelle et améliorer le partage de l’information et l’action concertée. Ses analyses font référence pour les décideurs et les bailleurs internationaux dans la prévention et la gestion des crises alimentaires dans la région.
 
@@ -4444,7 +4312,6 @@ Notre appui financier versé en 2024 pour la période 2024-2025 permet de démon
 Soutenue par le Président de la République dans son discours pour les 60 ans de l’OCDE le 14 décembre 2020, le Programme international pour l’action climatique (PIAC/IPAC) vise à évaluer les mesures prises à l’échelle nationale et internationale pour atteindre la neutralité en gaz à effet de serre d’ici à 2050, en prodiguant des conseils sur l’action à mener et en mettant en commun les meilleures pratiques.
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 Financé à parts égales entre le ministère de la transition écologique, le MEFSIN et le MEAE, le financement de cette initiative a mobilisé 128 100 € en 2021 et en 2022. Cette contribution a été renouvelée en 2024 pour une enveloppe de 42 700 € sur le programme 209.
 
@@ -4467,7 +4334,6 @@ Le Fonds mondial pour les récifs coralliens (GFCR) a été lancé en 2020 par l
 La France a renouvelé en 2024 sa contribution au Fonds, à hauteur de 800 000 M€, portant sa contribution totale au fonds depuis sa création à 4,8 M€ (2 M€ en 2021, 1 M€ en 2022,1 M€ en 2023), contribuant à l’approbation du lancement de plusieurs nouveaux programmes. Ces projets permettront d’améliorer la gestion des réseaux d’aires marines protégées, et d’expérimenter des modèles innovants de financement pour la restauration et la conservation des récifs coralliens. Cette contribution et les succès obtenus par le Fonds pourront être valorisés à l’occasion de la 3e conférence des Nations unies pour l’océan (UNOC-3) que la France co-organise avec le Costa Rica en juin 2025 à Nice.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Alliance Solaire Internationale (ASI) -300 000 € versés en 2024
 
@@ -4490,7 +4356,6 @@ Cette initiative, portée notamment par la Banque mondiale, la FAO et le FIDA, v
 Cette initiative répond à un enjeu majeur : en effet, sans données fiables, il n’est pas possible de concevoir et mener à bien une politique publique pertinente et efficace. Or, les besoins en la matière dans le secteur agricole, en Afrique notamment, sont considérables, tout comme les niveaux d’insécurité alimentaire et de malnutrition. Cette initiative répond à un réel besoin et est alignée avec les priorités françaises en matière de sécurité alimentaire et de nutrition à l’international ainsi que de coopération en matière de renforcement statistiques. Elle peut aussi aisément s’inscrire dans un agenda politique plus global d’appui de la France et de ses partenaires européens à l’agriculture dans les pays vulnérables et notamment en Afrique Parmi nos principaux partenaires, l’Allemagne finance à ce stade à hauteur de 5 M€, l’Italie à hauteur de 2,5 M€, les États-Unis à hauteur de 10 M€ et la Commission européenne à hauteur de 4,7 M€. En 2024, la contribution s’est élevée à 500 000 €.
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 ##### One Water Summit – 206,1 k€ versés en 2024
 
@@ -4513,7 +4378,6 @@ La contribution au titre de l’année 2024 marque la fin du cycle de financemen
 La France a contribué à la création du Fonds mondial pour les survivants de violences sexuelles liées aux conflits (Global Survivors Fund – GSF) à l’occasion de la présidence française du G7 en 2019. Co-fondé par les lauréats du prix Nobel de la Paix 2018, Mme Nadia Murad et Dr Denis Mukwege, GSF intervient dans des contextes géographiques variés (Afrique, Moyen-Orient, Pacifique) pour fournir aux survivants de violences sexuelles liées aux conflits un mécanisme d’assistance et l’accès à des réparations indispensables (psychologiques, médicales, financières, juridiques, etc.).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 La France a apporté à GSF un soutien financier à hauteur de 16,2 M€ pour la totalité de la période 2019-2025 via le programme 209. La contribution française se décompose comme suit : 6,2 M€ pour le 1er cycle 2019-2022 et 6 M€ renouvelés pour le 2e cycle 2023-2025. 4 M€ ont en parallèle été engagés par le Centre de crise et de soutien du MEAE pour la mise en œuvre d’un projet en Ukraine en partenariat avec la fondation Mukwege (2 M€ de subvention initiale en novembre 2022 et 2 M€ additionnels en juillet 2024). La France se hisse ainsi au rang de premier contributeur en 2024, soit 42 % des financements totaux. A ce titre, la France siège au sein du Conseil d’administration depuis 2019, aux côtés du Japon, de la Corée du Sud, du Royaume-Uni, ainsi que des experts de la société civile et de survivants de violences sexuelles. Depuis 2022, la contribution de la France a permis la mise en œuvre de projets dans les principales zones de conflit : en Afrique subsaharienne (RDC, RCA, Guinée, Nigéria, Soudan du Sud et Tchad), en Asie Pacifique (Cambodge et Népal), en Afrique du Nord et Moyen Orient (Irak, Turquie et Yémen) et en Ukraine. Au total, GSF estime à plus de 15 500 le nombre total de survivants de violences sexuelles liées aux conflits ayant bénéficié de mesures de réparations intérimaires.
 
@@ -4532,7 +4396,6 @@ La contribution française vise à soutenir le Centre Organisation pour le Dialo
 Depuis sa création en 2016, le Fonds des Femmes pour la paix et l’aide humanitaire (Women’s Peace and Humanitarian Fund - WPHF) est le plus important fonds d’affectation spéciale des Nations Unies visant à allouer des financements d’urgence aux organisations de la société civile dirigées par des femmes et de défense des droits des femmes dans les contextes de crises afin de soutenir les réponses d’urgence et les projets des actrices locales.
 
 <!-- p. 147 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 147 -->
 
 Depuis sa création, le WPHF a mobilisé près de 175 millions de dollars cumulés au profit de 1 200 organisations de la société civile et 5 millions de bénéficiaires, dont 75 % sont des femmes et de filles. Le Fonds est actif dans les zones majeures de crises dans le monde en opérant dans plus de 34 pays, avec pour principales contributions l’Afghanistan, l’Ukraine, l’Irak, Haïti et la République Démocratique du Congo.
 
@@ -4555,7 +4418,6 @@ La mise en œuvre de ces deux volets opérationnels de l’initiative par Expert
 [^1]: [1] Côté Ministère des finances, une garantie a été octroyée en loi de finances pour 2020 dans la limite d’un plafond de 45 M€. Des fonds pour contribuer à absorber les pertes liées aux risques associés au dispositif ont en outre été octroyés à hauteur de 21,5 M€ (engagement en 2021 et
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 versement en 2021 et 2022, programme 110). Côté Ministère de l’Europe et des Affaires étrangères, l’engagement financier au fonds fiduciaire pour l’égalité de genre qui vise à fournir une assistance technique et améliorer la capacité institutionnelle de la BAD, du FAG et des institutions financières s’élève à 25 MUSD (2019-2024) (programme 209).
 
@@ -4576,7 +4438,6 @@ L’engagement pluriannuel de la France de 500 M€ à Gavi entre 2021 et 2025 e
 À la suite des annonces par la ministre de l’Europe et des Affaires étrangères en mai 2022 d’une dernière salve d’engagements de 100M € au mécanisme COVAX, incarnant le pilier vaccins d’ACT-A et géré par Gavi, en collaboration avec CEPI, l’OMS et UNICEF, l’année 2024 a vu l’exécution de 33 M€ en crédits de paiement sur le P209.
 
 <!-- p. 149 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
 ##### Fonds français Muskoka (FFM) -19,25 M€ versés en 2024
 
@@ -4605,7 +4466,6 @@ Pour L’Initiative, Expertise France s’est vue notifier en 2024 un montant d�
 - Un dépistage médical de plus de 9 177 personnes dans les régions du conflit en Ukraine et la mise sous traitement VIH/TB de 44 personnes.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 Au total, le nombre de bénéficiaires directs de services de santé et sociaux servis via les projets soutenus par L’Initiative en 2024 était de 474 958 personnes. Le nombre de personnels de structures dont les compétences ont été renforcées par les projets de L’Initiative était de 7 711 en 2024.
 
@@ -4632,7 +4492,6 @@ La subvention permettra de contribuer au résultat 1.2 du programme de travail d
 La France, à l’origine de la création d’Unitaid, a contribué à hauteur de 56 % de ses ressources depuis 2006. Notre engagement à ce partenariat hébergé à l’OMS, garant de l’accès équitable aux innovations en santé, est renouvelé pour 2023-2025 à hauteur de 255 M€, soit 85 M€/an, financé par le fonds de solidarité pour le développement. Annoncé par la France en septembre 2022, notre engagement maintenu à Unitaid est essentiel pour lui permettre de mettre en œuvre son ambitieuse stratégie pour 2023-2027, qui manque toutefois des financements nécessaires à sa bonne exécution (manques de financement estimés à 400 M de dollars sur 900 M de dollars requis pour 2023-2025). Il réaffirme la contribution unique d’Unitaid à la santé mondiale en tant qu’acteur de la recherche et développement et du façonnage de marchés au service d’un accès toujours plus important, rapide et économique des populations aux soins, démontré pendant la pandémie du Covid-19.
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 Unitaid a co-dirigé le pilier « traitements » de l’Accélérateur pour l’accès aux produits de lutte contre le Covid-19 (ACT-A) pour accélérer et coordonner la recherche-développement et le déploiement équitable de traitements pour lutter contre le Covid-19, notamment dans les pays à revenus faibles et intermédiaires, et a mis en œuvre en particulier des investissements visant à accélérer l’accès à l’oxygène médical (voir section ACT-A). A la suite de cette mobilisation.
 
@@ -4661,7 +4520,6 @@ Enfin le budget a couvert les frais de mission de l’envoyé spécial, et pour 
 Ainsi, la sous-consommation apparente des crédits, au titre du Sommet Nutriton for Growth, est liée aux frais de missions imputés sur d’autres briques budgétaires.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Accompagnement des processus électoraux par les OI – 2,37 M€ versés en 2024
 
@@ -4684,7 +4542,6 @@ Les objectifs de ce fonds sont en adéquation avec les priorités de la stratég
 International IDEA est une organisation internationale et un institut de recherche sur la démocratie et la gouvernance, qui siège à Stockholm et que nous avons rejointe en décembre 2023. Elle rassemble 35 États membres de tous les continents (dont des pays du Sud : Namibie, Cap Vert, République dominicaine, etc.), A la demande des gouvernements ou des parlements nationaux, en collaboration avec l’ONU, les agences de développement ou les organisations régionales, International IDEA offre son expertise aux acteurs impliqués dans des processus de réformes des États. A ce titre, l’organisation aide les pays à renforcer leurs capacités à développer et consolider des institutions démocratiques et à identifier et renforcer la position des acteurs démocratiques clefs.
 
 <!-- p. 153 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 153 -->
 
 Elle produit par ailleurs un rapport annuel sur l’état de la démocratie dans le monde, publication qui fait autorité au niveau international.
 
@@ -4713,7 +4570,6 @@ En 2024, 5,3 M€ ont été engagés et 1,9 M€ ont été décaissés selon la 
 - Fondation pour les études et recherches sur le développement international (FERDI) : au titre de de l’animation du volet académique de la plateforme MRI : 270 000 € en AE=CP ;
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLRG – RAP – Budget général / Budget annexe -->
 
 - FMI Global Public Finance Partnership – Initiative TADAT : 1 000 000 € en AE et 450 000 € en CP (sur ce montant en CP, 200 000 € ont été imputés sur les crédits centraux de la Direction des affaires globales – DAG - dans l’Action 2 « Coopération bilatérale » et ne peuvent faire l’objet d’une correction) ;
 
@@ -4748,7 +4604,6 @@ L’IFPIM est une nouvelle initiative pour diagnostiquer et résoudre efficaceme
 Dans le cadre de l’organisation par Sant’ Égidio de la 38e édition de la « Rencontre internationale pour la paix » qui s’est déroulée à Paris, du 22 au 24 septembre 2024, l’État français s’est engagé à financer l’événement à hauteur de 1 M€. La contribution du MEAE s’élevant, quant à elle, à 500 k€. Ce rendez-vous a permis de rassembler des représentants des principales religions, des leaders politiques et des acteurs de la société civile autour d’un objectif commun : réfléchir ensemble aux solutions sur le thème « Imaginer la paix » et aux réponses aux crises contemporaines.
 
 <!-- p. 155 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 155 -->
 
 <!-- tableau id=p155-t167 pages=155 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Coopération communautaire
@@ -4784,7 +4639,6 @@ Le Fonds européen de développement (FED), créé en 1957, était jusqu’en 20
 A la suite de l’adoption du cadre financier pluriannuel (CPF) 2021-2027, les instruments d’action extérieure de l’UE ont été restructurés et, pour la plupart, budgétisés pour davantage de cohérence, de simplicité et d’efficacité. En 2021, le Fonds européen de développement (FED) a ainsi intégré l’instrument de voisinage, de coopération au développement et de coopération internationale de l’UE (« NDICI - Europe dans le monde », « Global Europe » en anglais). Ce nouvel instrument unique est financé entièrement par le budget de l’UE (79,5 Md€ pour la période 2021-
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLRG – RAP – Budget général / Budget annexe -->
 
 2027). Son règlement est entré en vigueur le 14 juin 2021 (rétroactivement le 1er janvier 2021) et son pilier géographique est le plus important en termes de volume, l’Afrique subsaharienne étant la région la mieux dotée (au moins 29,2 Md€, soit 36,7 % de l’enveloppe géographique). Cette refonte de l’aide européenne permet également une montée en puissance des instruments financiers (mixage prêts-dons et garanties) à travers la mise en place du Fonds européen de développement durable élargi (FEDD+). Les conséquences pour le P209 sont importantes. La contribution française au NDICI passe désormais par la contribution de la France au budget général de l’Union Européenne. Les États membres continuent néanmoins de contribuer au FED jusqu’à épuisement du reste à liquider (RAL), c’est-à-dire jusqu’à la mise en œuvre complète des projets approuvés avant 2021 et programmés sur plusieurs années. Pour la France, le P209 est donc toujours mobilisé, sur des volumes qui diminueront progressivement jusqu’en 2027 (selon les dernières estimations de la Commission européenne). L’identification de reliquats (fonds non-utilisés lors de la mise en œuvre des projets), dont la procédure normale prévoit qu’ils soient déduits des contributions des États membres, a permis de réduire la contribution française au 11e FED en 2023 (10,3 M€ de reliquats identifiés sur le 9e FED restitués à la France. Il est à noter que certains reliquats ont exceptionnellement été réengagés en 2022. La décision du Conseil de l’UE du 12 juillet 2022 (2022/1223) a acté le réengagement de 600 M€ de reliquats identifiés sur les 10e et 11e FED pour soutenir les pays ACP les plus touchés par la crise alimentaire et le choc économique consécutifs à la guerre en Ukraine. Cette décision, opérationnalisée par deux mesures spéciales adoptées en comité FED le 5 septembre 2022, repose sur trois piliers : 1/ renforcement des capacités productives et de la résilience agroalimentaire (350 M€) ; 2/ assistance humanitaire (150 M€) et 3/ soutien macro-économique (100 M€). Pour la France, cela a représenté un coût budgétaire total de 135 M€, dont 112 M€ pour le 10e FED et 23 M€ pour le 11e FED (montants qui ne seront pas déduits des prochaines contributions françaises au FED).
 
@@ -4798,7 +4652,6 @@ A la suite de l’adoption du cadre financier pluriannuel (CPF) 2021-2027, les i
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 157 -->
 
 <!-- tableau id=p157-t157 pages=157 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -4823,7 +4676,6 @@ A la suite de l’adoption du cadre financier pluriannuel (CPF) 2021-2027, les i
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4905,7 +4757,6 @@ A la suite de l’adoption du cadre financier pluriannuel (CPF) 2021-2027, les i
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 159 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet.
 
@@ -4914,7 +4765,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 # PROGRAMME 370 : Restitution des « biens mal acquis »
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4939,14 +4789,12 @@ Ce programme est doté au fur et à mesure de l’encaissement du produit de la 
 ##### Les investissements solidaires et durables financés par les sommes restituées ne seront pas comptabilisés en aide publique au développement dans les déclarations effectuées par la France à l’Organisation de coopération et de
 
 <!-- p. 163 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 163 -->
 
 développement économiques (OCDE). Elle rejoint ainsi les quelques pays (États-Unis, Suisse) ayant mis en place des dispositions comparables.
 
 La cession par l’AGRASC d’une partie du patrimoine confisqué à Téodoro Nguema Obiang Mangue, vice-président de Guinée-équatoriale et fils du Président Obiang, a donné lieu à une première ouverture de crédits à hauteur de 6,1 M€ en AE=CP sur le P370 à l’occasion de la loi de finances initiale pour 2024. Toutefois, le programme a enregistré une sous-consommation intégrale de ses crédits en 2024, qui ont été reportés en totalité sur l’année 2025 par l’arrêté du 13 mars 2025 portant report de crédits.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -4983,7 +4831,6 @@ La cession par l’AGRASC d’une partie du patrimoine confisqué à Téodoro Ng
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 165 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -5027,7 +4874,6 @@ La cession par l’AGRASC d’une partie du patrimoine confisqué à Téodoro Ng
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -5062,7 +4908,6 @@ La cession par l’AGRASC d’une partie du patrimoine confisqué à Téodoro Ng
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 167 -->
 
 ### Dépenses pluriannuelles
 
@@ -5098,7 +4943,6 @@ La cession par l’AGRASC d’une partie du patrimoine confisqué à Téodoro Ng
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5130,7 +4974,6 @@ A ce titre, les crédits ouverts en 2024 en AE et en CP n’ont pas été exécu
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 169 -->
 
 <!-- tableau id=p169-t157 pages=169 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE

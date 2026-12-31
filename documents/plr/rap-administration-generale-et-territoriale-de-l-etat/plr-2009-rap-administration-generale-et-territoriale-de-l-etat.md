@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -96,7 +95,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Administration générale et territoriale de l’État Mission 7 -->
 
 ### MISSION
 
@@ -107,7 +105,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l’État Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -124,7 +121,6 @@ A travers cette mission, le ministère de l’intérieur, de l’outre-mer et de
 - enfin, le programme « Conduite et pilotage des politiques de l’intérieur », qui regroupe les moyens de l’administration centrale du ministère (hors programmes police et gendarmerie nationales), et prend en charge les attributions de pilotage, d’expertise et de soutien qui sont exercées par le secrétariat général, l’inspection générale de l’administration, la délégation générale à l’outre-mer, la direction générale des collectivités locales et la direction des libertés publiques et des affaires juridiques, ainsi que les cabinets ministériels. L’année 2009 a été marquée, pour ces quatre programmes, par des réformes en profondeur, orientées sur les objectifs de meilleur service aux usagers, de plus grande efficacité, et de maîtrise des coûts. En application de la révision générale des politiques publiques, les préfets ont piloté la mise en œuvre de la réforme de l’administration territoriale de l’État, effective au 1er janvier 2010 au niveau départemental, modernisé l’exercice du contrôle de légalité en préfecture et sous-préfecture et renforcé l’optimisation des fonctions support. Ils ont simultanément mis en œuvre deux réformes majeures en matière de délivrance des titres, en liaison étroite avec l’Agence nationale des titres sécurisés (ANTS) : le passeport biométrique et le système d’immatriculation des véhicules (SIV), renforçant les efforts pour lutter contre la fraude tout en simplifiant les procédures pour les usagers. La mobilisation de l’ensemble des agents de préfecture a permis de surmonter les difficultés initiales inhérentes à la réalisation de telles réformes. Cette mobilisation et ce souci de maîtrise de la dépense publique ont également été appliqués à l’organisation des élections. En 2009, le coût moyen de l’élection des représentations au Parlement européen par électeur a été de 2,56 €, un montant inférieur au coût de 2,98 € qui figurait dans les prévisions, et représentant, pour la seule mise sous pli, une économie de 10,5 M€ par rapport aux précédentes élections européennes de 2004. C’est dire combien les préfectures ont veillé, dans le contexte budgétaire, économique et social de 2009, à maintenir un service public de qualité et assister le préfet dans le pilotage des politiques de l’État avec efficacité et souci de bonne gestion publique. Le programme « Conduite et Pilotage des Politiques de l’Intérieur » s’est inscrit en pleine cohérence avec ces orientations stratégiques définies pour la mission « Administration générale et territoriale de l’État » au titre de ses attributions de pilotage, d’expertise et de soutien des moyens de fonctionnement de l’administration centrale du ministère.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE Mission Administration générale et territoriale de l’État 9 -->
 
 La modernisation des fonctions support s’est poursuivie en 2009 dans le domaine des achats, de l’immobilier et des systèmes d’information et de communication, notamment dans le cadre de la politique de rationalisation des coûts. Suite à l’institution du service à compétence nationale « service des achats de l’État » (SAE) par décret du 17 mars 2009, un responsable ministériel des achats (RMA) a été nommé au sein de la direction de l’évaluation de la performance, et des affaires financières et immobilières. Enfin, dans le domaine des ressources humaines, la mise en œuvre du plan pluriannuel de gestion prévisionnelle des ressources humaines a été poursuivie en 2009 par la réalisation de nombreuses fusions de corps et un plan de requalification des agents. Ainsi, la fusion des corps administratifs s’est achevée le 1er janvier 2010 par la fusion des corps administratifs de catégorie B et C de la police avec les deux corps uniques précédemment créés de secrétaires administratifs et d’adjoints administratifs d’administration centrale, de préfecture et de l’Outre-mer. Au total, depuis 2007, la réforme de fusion des corps aura permis de réduire de 16 à 3 le nombre des corps de la filière administrative du ministère. En outre, engagée dans un cadre pluriannuel jusqu’en 2011, l’action menée vise à organiser des recrutements en adéquation avec l’évolution des missions du ministère pour faire face aux changements induits par les actions de modernisation et de réforme. A cet effet, un plan de gestion prévisionnelle des ressources humaines a été élaboré pour la période 2009 - 2011.
 
@@ -141,7 +137,6 @@ Dans le cadre de la révision générale des politiques publiques, les réformes
 - réduction du coût des fonctions support et désignation du responsable ministériel des achats (RMA) - création d’une filière administrative unifiée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -186,7 +181,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Administration générale et territoriale de l’État 11 -->
 
 <!-- tableau id=p011-t113 pages=11 -->
 | Programme / Ministre intéressé Crédits | Autorisations d’engagement Loi de règlement | Écart entre AE LR et AE RAP | Autorisations d’engagement | Crédits de paiement | ETPT (*) |
@@ -198,7 +192,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -258,10 +251,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Administration générale et territoriale de l’État 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration générale et territoriale de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -330,14 +321,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Administration générale et territoriale de l’État 15 -->
 
 <!-- p. 16 -->
 
 # PROGRAMME 108
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 Administration territoriale Programme n° 108 17 -->
 
 ### PROGRAMME 108
 
@@ -358,7 +347,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration territoriale Programme n° 108 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -391,7 +379,6 @@ L’année 2009 a constitué pour le programme Administration territoriale, dont
 - réduire les coûts de fonctionnement des préfectures. Dans le contexte de réduction des moyens qui leur sont alloués, les préfectures et les sous-préfectures se sont mobilisées sur leurs missions. 2009 a vu la mise en place du passeport biométrique et du nouveau système d’immatriculation des véhicules (SIV). Si des difficultés ont été rencontrées lors de la mise en place des nouvelles procédures, les solutions correctives ont été mises en œuvre qui permettent aux services de répondre aux demandes des usagers dans les meilleures conditions grâce à la forte mobilisation des agents des préfectures. Les temps d’attente au guichet d’immatriculation des véhicules sont toutefois demeurés plus élevés qu’en 2008 mais des efforts sont faits pour réduire les délais sans pour autant dégrader les autres activités de délivrance de titres (CNI, étrangers), dont l’activité s’est accrue. La lutte contre la fraude est restée au cœur des préoccupations des préfectures. La volonté de maintenir la qualité de service à l’usager se traduit aussi par la rationalisation croissante des procédures. Le responsable de programme a poursuivi le déploiement des démarches Qualité. Une vingtaine de préfectures et sous-préfectures se sont engagées à partir de la fin 2006 dans une démarche de certification QUALIPREF. A ce jour, vingt-trois sites sont certifiés en ISO 9001 ou QUALIPREF.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 108 Administration territoriale 19 -->
 
 La modernisation du contrôle de légalité et le renforcement de l’activité de conseil constituaient également deux enjeux majeurs de l’année 2009. La finalité de la réforme vise à concentrer en préfecture les capacités d’expertise et à renforcer le contrôle de légalité sur les actes qui présentent les enjeux les plus importants (marchés publics, urbanisme et environnement notamment) au travers d’une stratégie de priorisation des actes à contrôler. Le rôle des sous-préfectures en matière de conseil aux collectivités locales et de coordination des politiques publiques dans l’arrondissement se trouve simultanément conforté. La réforme du contrôle de légalité s’est traduite par une réduction importante du nombre d’actes transmis, ainsi que des effectifs en charge du contrôle, principalement en sous-préfecture. Les préfectures ont initié ou poursuivi la centralisation des activités de contrôle en préfecture tout en développant leur activité de conseil qui répond à une demande forte des élus locaux. Le nombre d’actes reçus et, proportionnellement, d’actes contrôlés a diminué tandis que la part des actes prioritaires contrôlés est restée globalement stable sur le total des actes contrôlés (42 %). Le nombre d’actes retirés après intervention des services de préfecture en matière de contrôle de légalité ou de contrôle budgétaire dans la phase précontentieuse avoisine 87 500 (contre 130 000 en 2008) ; le taux de réforme ou de retrait s’élève à 80 % pour les actes budgétaires après intervention et à près de 56 % pour les actes réglementaires. S’est par ailleurs poursuivi le déploiement de l’application ACTES qui permet la dématérialisation de la transmission des actes des collectivités territoriales, et qui conduit à supprimer les tâches de manipulation des documents. Le nombre d’actes télétransmis continue à augmenter avec la généralisation du dispositif à toutes les préfectures et le raccordement de nouvelles collectivités territoriales. Le nombre d’actes transmis, qui avoisinait 37 000 en 2006, a dépassé le chiffre de 550 000 en 2009. Le développement de nouvelles fonctionnalités de l’application et d’une version ACTES « budgétaire » devrait conduire à une augmentation des adhésions de collectivités territoriales. Quant au pilotage territorial des politiques gouvernementales qui est une des missions essentielles des préfectures, il s’est trouvé renforcé par la révision générale des politiques publiques. Cette mesure se traduit concrètement dans la coordination des services pour la mise en œuvre des politiques publiques, depuis la mise au point de documents stratégiques tels que les PASE (plans d’action stratégiques de l’État) mais aussi dans le pilotage des procédures nécessitant l’implication de plusieurs services ou la conduite des actions de modernisation de l’État au niveau déconcentré. Le ministère de l’intérieur a retenu, depuis 2008, l’indicateur relatif au délai d’instruction des dossiers «installations classées pour la protection de l’environnement (ICPE)» et d’application de la loi sur l’eau, domaine sensible, interministériel et stratégique qui s’inscrit dans la logique du développement durable. Cet indicateur demeure relativement stable depuis son introduction dans le PAP et atteint l’objectif de réduction fixé pour 2009. La réorganisation de l’administration territoriale de l’Etat (RéATE) a été par ailleurs un des enjeux majeurs de l’année 2009 pour les préfets en termes de pilotage interministériel et a vu le renforcement du rôle des SGAR dans la mise en place et le suivi des actions de mutualisation des moyens des services déconcentrés conformément aux décisions prises dans le cadre de la révision générale des politiques publiques (RGPP). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -421,10 +408,8 @@ La modernisation du contrôle de légalité et le renforcement de l’activité 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale Programme n° 108 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 108 Administration territoriale 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -475,7 +460,6 @@ La modernisation du contrôle de légalité et le renforcement de l’activité 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale Programme n° 108 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -518,7 +502,6 @@ La modernisation du contrôle de légalité et le renforcement de l’activité 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 108 Administration territoriale 23 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -538,7 +521,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale Programme n° 108 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p024-t236 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -577,7 +559,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 108 Administration territoriale 25 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -630,7 +611,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale Programme n° 108 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p026-t150 pages=26 -->
 - **Titre** : DÉCRET D’ANNULATION
@@ -734,7 +714,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 108 Administration territoriale 27 -->
 
 <!-- tableau id=p027-t733 pages=27-28 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -747,7 +726,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale Programme n° 108 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p028-t218 pages=28 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -758,7 +736,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 108 Administration territoriale 29 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -788,7 +765,6 @@ Action n°04 (28,37%)
 Action n°05 (9,61%)
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale Programme n° 108 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -823,7 +799,6 @@ ACTION n° 04 : Pilotage territorial des politiques gouvernementales
 ACTION n° 05 : Animation du réseau, soutien au service des préfectures et gestion des Hauts-Commissariats et représentations de l’Etat à l’outre-mer
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 108 Administration territoriale 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -859,7 +834,6 @@ Commentaires techniques
 Source des données : Préfectures / SDAT. Mode de calcul : Cet indicateur mesure le respect du programme de visites périodiques établi pour l’année pour les établissements recevant du public (ERP) soumis à obligation de contrôle. Les ERP soumis à obligation de contrôle sont les ERP de 1ère, 2ème, 3ème et 4ème catégories ainsi que les locaux à sommeil de 5ème catégorie. Sont comptabilisés au numérateur les établissements recevant du public (ERP) soumis à obligation de contrôle ayant fait l’objet d’une visite périodique au cours de l’année (hors visites inopinées, d’ouverture, de réception de travaux et de visites de chantier) et au dénominateur les ERP soumis à obligation de contrôle qui auraient dû faire l’objet d’une telle visite au cours de l’année. Seules les visites périodiques de la commission de sécurité définies à l’article GE 4 de l’arrêté du 25 juin 1980 modifié relatif au règlement de sécurité contre les risques d’incendie et de panique dans les ERP sont prises en compte. Cet indicateur est renseigné annuellement. Le mode de calcul de l’indicateur national a été modifié en 2009. Jusque là, le résultat national était constitué de la moyenne des indicateurs départementaux. Depuis 2009, l’indicateur repose sur une moyenne pondérée en fonction du poids de l’activité de chaque département dans l’indicateur. Les ERP de 1ère catégorie font l’objet d’une attention particulière. * Les chiffres communiqués ne prennent pas en compte les collectivités d’outre mer intégrées au programme en 2008, ainsi que Paris car la sécurité préventive contre les risques d’incendie et de panique dans les établissements recevant du public relève dans ce département de la compétence du préfet de police. Or, les crédits de la préfecture de police ne sont pas dans le périmètre du programme Administration territoriale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale Programme n° 108 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 1.3 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
 
@@ -878,7 +852,6 @@ Source des données : Préfectures / SDAT. Mode de calcul : Le mode de calcul de
 Même si toutes les valeurs cibles n’ont pas été atteintes, le bilan des préfectures dans le domaine de la prévention des risques s’améliore. En matière de prévention des risques naturels, le taux de réalisation des plans de prévention des risques naturels (PPRN) de l’année 2009 parait régresser mais ce chiffre doit être relativisé au regard des modifications qu’a connu le mode de calcul de l’indicateur. A périmètre constant, les préfectures ont renforcé leurs efforts en matière de prévention : la valeur-cible de 71 % est atteinte par 59 départements (contre 55 en 2008), 25 autres étant entre 50 et 70%. Il convient de souligner que l’augmentation du taux de PPRN approuvés dépend tout à la fois de l’adhésion des collectivités territoriales et des crédits d’État consacrés à la réalisation des études de risques. En matière de prévention des risques et de panique dans les établissements recevant du public, le bilan est également positif même si le taux de respect du programme de visites périodiques des ERP soumis à obligation de contrôle (catégories 1 à 4 et locaux à sommeil de 5ème catégorie) est en régression. Cette baisse repose sur deux éléments : la pondération opérée en 2009 entre les résultats des départements et, d’autre part, le maintien du nombre de visites réalisées dans l’année tandis que le nombre de sites à visiter augmente. Sur les ERP de 1e catégorie, ce phénomène est encore plus marqué  tandis que le ratio régresse à 90%. Les visites réalisées sont très légèrement supérieures au volume de 2008 mais le nombre d’ERP de 1e catégorie à visiter a augmenté de 8,5 %. Au total, comme en 2008, ce sont près de 44 000 ERP dont 4 000 de 1ère catégorie qui ont été visités cette année (hors Paris et collectivités d’outre-mer). En matière de prévention des risques technologiques, l’objectif 2009 est atteint avec un nombre de PPI relativement stable. Sur les 88 préfectures ayant renseigné l’indicateur (certains départements n’ont pas de sites soumis à PPI), 41 présentent un taux égal à 100% et 23 se situent antre 70 % et 99 %. Seuls cinq départements présentent un taux inférieur à 50 %.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 108 Administration territoriale 33 -->
 
 ### OBJECTIF n° 2 : Améliorer les conditions de délivrance de titres fiables et l’efficience des services de délivrance de titres
 
@@ -912,7 +885,6 @@ Commentaires techniques
 Source des données : ANTS et Préfectures / SDAT. Mode de calcul : Cet indicateur permet de mesurer l’efficacité de l’ANTS et des services des préfectures, et la qualité du service rendu à l’usager. Ces sous-indicateurs sont renseignés annuellement. Le délai de délivrance de l’ANTS court depuis le déclenchement de la demande de production du titre à l’Imprimerie Nationale jusqu’à la première présentation de la lettre contenant le titre, remise contre signature à l’usager. La mise en place opérationnelle du nouveau système d’immatriculation des véhicules (SIV) en 2009 n’a pas permis de poursuivre telle quelle l’évaluation de l’indicateur consacré aux délais de délivrance propres aux préfectures. Le principe retenu, dans la mesure où les services n’étaient pas en mesure d’identifier en amont le type d’opération à traiter présenté par un usager, a consisté à mesurer le délai d’attente de ce dernier quelles que soient l’opération effectuée sur un véhicule (changement d’adresse, immatriculation d’un véhicule neuf ou d’occasion, …) et la procédure suivie. Ce délai d’attente moyen s’élève pour 2009 à 32 minutes (chiffre hors Paris où la mission de délivrance des titres relève de la compétence du préfet de police qui ne relève pas du programme 108 « Administration territoriale »).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale Programme n° 108 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 2.3 : Nombre de titres délivrés / ETPT
 
@@ -945,7 +917,6 @@ Source des données : Préfectures / SDAT Dès 2001, le ministère de l’intér
 Cet objectif se décline sous deux aspects : la fiabilité des titres délivrés et l’amélioration des conditions de délivrance des titres qui se traduit d’une part par le traitement optimisé des demandes de titres et d’autre part, par la qualité du service rendu à l’usager. L’évaluation de la fiabilité des titres délivrés repose sur l’indicateur « nombre de dossiers de fraude documentaire transmis à l’administration centrale sur les CNI et les passeports », renseigné par la direction des libertés publiques et des affaires juridiques (DLPAJ). Le résultat 2009 s’élève à 2142, en légère diminution par rapport à 2008. L’interprétation de cette donnée est délicate car elle ne permet pas de réaliser une analyse qualitative de l’activité des préfectures en matière d’amélioration de la fiabilisation des titres. On peut toutefois relever dans cette baisse un effet du renforcement de la lutte contre la fraude en amont et d’une meilleure sécurisation des titres depuis la mise en place du passeport biométrique. Cet indicateur a été remplacé dans le PLF 2010 par un indicateur consacré à la détection des demandes frauduleuses, avec un périmètre étendu aux permis de conduire, certificats d’immatriculation et titres de séjour notamment. L’année 2009 a, par ailleurs, connu de profondes mutations dans la délivrance de titres avec la mise en place du SIV et du passeport biométrique qui a nécessité, de la part des agents des préfectures, un investissement lourd en temps de formation et d’adaptation aux nouveaux outils, à l’origine d’une dégradation transitoire des indicateurs. Une modification de ces indicateurs de délais et d’efficience des services de délivrance de titres en préfecture a par ailleurs été effectuée pour prendre en compte les nouvelles procédures, rendant toute évaluation sur cette année de transition particulièrement aléatoire. Les effectifs ont d’ailleurs dû être renforcés pour pallier à la fois la mise en œuvre de ces procédures et la hausse de l’activité sur certains titres (CNI, permis de conduire). La mise en place du SIV s’est ainsi traduite, dans un premier temps, par un allongement des délais de traitement des demandes des usagers, avec notamment des temps d’attente au guichet plus élevés et des écarts plus ou moins importants entre préfectures. Toute opération confondue, ce délai moyen de traitement d’une demande liée à l’immatriculation d’un véhicule, quelle qu’en soit la nature, présentée au guichet, avoisine 32 minutes pour 2009. Le délai moyen global de délivrance d’un titre, de la validation de la demande à la remise à l’usager, s’élève à 9 jours pour 2009 ; 66 % des préfectures se situent dans un délai inférieur ou égal à ce délai de 9 jours et 51 % sont à moins de 7 jours. Le traitement des opérations liées au SIV, quelle que soit la nature de l’opération traitée, tend globalement à se réduire progressivement. Cette approche globale comprend l’ANTS, qui fait état pour sa part d’un délai moyen de délivrance de 6 jours, quel que soit le canal emprunté par la demande (préfecture ou professionnel habilité), résultat meilleur que la prévision initiale. Afin de donner une vision plus complète de la qualité du service rendu aux usagers, ces indicateurs sont complétés par le nombre de préfectures et sous-préfectures certifiées au titre d’une démarche Qualité. En 2009, 23 préfectures ou sous-préfectures au total sont certifiées, que ce soit dans une démarche ISO 9001 ou une démarche Qualipref. Les engagements des préfectures dans les démarches Qualité ont connu un ralentissement avec la mise en œuvre des réformes sur les titres mais également avec l’impact de la mise en œuvre des mesures RGPP et la réorganisation des services déconcentrés de l’État. L’amélioration de la qualité de service, dans le cadre de la modernisation de l’État, reste toutefois une priorité prise en considération dans le PLF 2010 comme un objectif à part entière. Le périmètre de cet indicateur sera élargi aux démarches de labellisation ayant abouti à la délivrance effective d’un label afin de mieux évaluer l’engagement global des préfectures dans la modernisation de l’État. OBJECTIF n° 3 : Réduire le nombre d’actes non conformes des collectivités territoriales et établissements publics
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 108 Administration territoriale 35 -->
 
 ### INDICATEUR 3.1 : Taux de contrôle des actes prioritaires reçus en préfecture
 
@@ -962,7 +933,6 @@ Commentaires techniques
 Source des données : Préfectures / SDAT. Mode de calcul : L’indicateur mesure le respect par les préfectures de la stratégie de priorisation du contrôle des actes réglementaires. La notion d’acte prioritaire relève de la mise en œuvre d’une nouvelle stratégie de contrôle, concrétisée par la circulaire du ministre d’État et du ministre délégué aux collectivités locales du 17 janvier 2006, s’articulant autour des priorités suivantes : l’intercommunalité, la commande publique ainsi que l’urbanisme et l’environnement. Les actes relevant de ces différents domaines entrent dans le périmètre de l’indicateur, de même que ceux relevant d’une priorité définie localement par le préfet dans le cadre de sa stratégie de contrôle. Ces actes proviennent des communes et de leurs établissements publics, des établissements publics de coopération intercommunale (EPCI), des départements et régions et de leurs établissements publics. Seuls les actes contrôlés sur le fond et sur la forme sont pris en compte. Le dénominateur prend en compte la totalité des actes prioritaires reçus. Le numérateur comptabilise la totalité des actes prioritaires contrôlés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale Programme n° 108 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Cet indicateur, renseigné annuellement jusqu’en 2006 puis trimestriellement à partir de 2007, ne concerne que le contrôle de légalité exercé par le préfet (et pas le contrôle budgétaire). Le résultat national résulte, depuis 2009, de la moyenne pondérée des résultats départementaux.
 
@@ -995,7 +965,6 @@ Commentaires techniques
 Source des données : Préfectures / SDAT Mode de calcul : sont comptabilisés au numérateur les actes budgétaires réformés après une quelconque intervention de la préfecture (sous forme de consultations téléphoniques, messages électroniques ou lettres d’observations ayant ou non valeur de recours gracieux) et au dénominateur tous les actes budgétaires et comptes administratifs non-conformes au regard des dispositions du CGCT (art. L1612-1 à L1612-20) ainsi que ceux non-conformes au regard du contrôle de légalité. Cet indicateur est renseigné trimestriellement depuis 2007, le résultat national est constitué depuis 2009 de la moyenne pondérée des résultats départementaux. Cet indicateur permet de mesurer l’efficacité des services préfectoraux en charge du contrôle budgétaire pour obtenir la régularisation par la collectivité ou l’établissement public d’un acte non-conforme avant toute saisine de la chambre régionale des comptes ou du tribunal administratif (phase précontentieuse). Cet indicateur sera fusionné avec l’indicateur précédent à partir de 2010.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 108 Administration territoriale 37 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1018,7 +987,6 @@ Source des données : Cet indicateur mesure la part des actes des collectivités
 Mode de calcul : La valeur nationale de cet indicateur correspond depuis 2009 à la moyenne pondérée des ratios des départements. L’indicateur rapporte le nombre d’actes télétransmis (au numérateur) à la somme des actes reçus au titre du contrôle de légalité (au dénominateur). Le résultat 2008 est un résultat actualisé et stabilisé.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale Programme n° 108 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1045,7 +1013,6 @@ Source des données : Préfectures / SDAT Mode de calcul : Le délai d’instruc
 Le préfet assure dans le département le pilotage et la coordination des services déconcentrés. Afin d’illustrer cette activité essentielle de mise en cohérence de l’action publique, l’indicateur relatif au « délai d’instruction des dossiers installations classées pour la protection de l’environnement (ICPE) et loi sur l’eau » a été inséré dans le PLF 2008. En effet, il s’agit de domaines sensibles, stratégiques, parce que s’inscrivant dans la logique de développement durable, et interministériels car ils impliquent de nombreux services de l’État, sous l’impulsion et la coordination du préfet. Le résultat 2009 fait mieux que l’objectif fixé avec une moyenne de 329 jours. Soixante préfectures respectent ou réalisent un meilleur résultat que l’objectif 2009 qui était de 335 jours.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 108 Administration territoriale 39 -->
 
 ### OBJECTIF n° 6 : Réduire les coûts de fonctionnement des préfectures
 
@@ -1080,7 +1047,6 @@ Source des données : Préfectures / SDAT Mode de calcul : La valeur nationale d
 L’évolution du coût de l’affranchissement par habitant a fait l’objet d’efforts de rationalisation importants qui permettent d’afficher un ratio moyen de 0,23€ par habitant. L’objectif précisé dans le PLF 2009 était de stabiliser son montant dans le maximum de préfectures et de ne pas dépasser les 0,28 € par habitant : cet objectif est atteint par 60 préfectures sur 95 observées. Le coût de la téléphonie par agent qui s’élève à 264 € en 2008 augmente numériquement mais, à périmètre constant, les sommes dépensées sur ce poste ont diminué de 2% environ par rapport à 2008. L’objectif de 300 € par agent est respecté par 64 préfectures.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1133,7 +1099,6 @@ L’évolution du coût de l’affranchissement par habitant a fait l’objet d�
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 41 -->
 
 <!-- tableau id=p041-t175 pages=41 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1185,7 +1150,6 @@ Les chiffres du tableau ci-dessus correspondent aux programmes 108 « Administra
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La ventilation par action des ETPT inscrits au programme Administration territoriale est fondée sur les données de l’outil ANAPREF de comptabilité analytique des préfectures. Celui-ci permet de ventiler les effectifs par action à partir des missions (au nombre de 8) et des fonctions logistiques (au nombre de 8) qui existent dans les préfectures. Ces missions sont les suivantes :
 
@@ -1244,7 +1208,6 @@ La ventilation par action des ETPT inscrits au programme Administration territor
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 43 -->
 
 <!-- tableau id=p043-t244 pages=43 -->
 - **Titre** : La catégorie « autres » s’explique principalement par la consommation de crédits supplémentaires au titre du plan de lutte contre la pandémie grippale (6M€).
@@ -1295,7 +1258,6 @@ Les mesures en faveur du pouvoir d’achat (rachat des jours CET, indemnité de 
 Parmi ces mesures, la GIPA a représenté une dépense de 1,09 M€ pour 4 348 bénéficiaires.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p044-t135 pages=44 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -1338,7 +1300,6 @@ En 2009, le GVT positif est estimé à 1,4 %, ce qui a représenté une progress
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 349,66 M€. Pour mémoire la prévision au PAP était de 365,37 M€. Cet écart est notamment dû au fait que le taux du CAS pensions civiles a été réduit pour le mois de décembre 2009 à 40,14 % au lieu de 60,14%. Le montant exécuté de la cotisation employeur au Fonds national d’aide au logement est de 3,06 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 45 -->
 
 <!-- tableau id=p045-t137 pages=45 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1358,7 +1319,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 En 2009, les dépenses de prestations sociales ont représenté 9,62 M€, dont près de la moitié au titre des congés longue durée (4,64 M€). Le tableau ci-dessus retrace le montant des dépenses par catégorie de prestation.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p046-t184 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1400,7 +1360,6 @@ En 2009, les dépenses de prestations sociales ont représenté 9,62 M€, dont 
 Le montant des CP consommés en 2009 est de 309,7 M€ dont 38,8 M€ de CP consommés sur des engagements antérieurs concernant des opérations d’investissement au titre du programme national d’équipement (28,5 M€) et au titre de restes à payer sur le programme national d’informatique (10,3 M€) concernant les projets informatiques tels que le SIV, les marchés d’acquisition de titres (CNI, TSE) pour le centre national de production des titres.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1439,7 +1398,6 @@ Les dépenses totales (titre 3 et titre 5) de l’action 1 s’élèvent à 27,8
 Les dépenses d’investissement de l’action 1 sont de 1,6 M€ en AE et CP pour une prévision de 0 M€ en AE et CP. Aucune dépense n’était prévue en LFI. Il s’agit d’une dépense initialement budgétée en titre 3 et exécutée en titre 5 compte-tenu des règles d’imputation comptable des dépenses (effet de seuil).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p048-t147 pages=48 -->
 - **Titre** : ACTION n° 02 : Garantie de l’identité et de la nationalité, délivrance de titres
@@ -1467,7 +1425,6 @@ L’action n°2 « Garantie de l’identité et de la nationalité, délivrance 
 Les dépenses totales (titre 3 et titre 5) de l’action 2 sont de 72,5 M€ en AE et 91,3 M€ en CP pour une prévision totale de 161,8 M€ en AE et CP. Concernant les crédits de titre 3, les dépenses sont de 69,1 M€ en AE et de 85,2 M€ en CP pour une prévision de 161,8 M€ en AE et CP. L’écart entre la prévision et l’exécution est principalement lié au fait que l’action 2, outre les dépenses relatives à l’activité « titres » des préfectures, porte la subvention de l’opérateur « Agence Nationale des titres sécurisés » (ANTS) d’un montant de 52,8 M€ qui n’a pas été exécutée. La poursuite de la production de la CNI par le Centre national de production des titres (CNPT), dont la charge incombe à la DSIC (action 5) dans l’attente de la mise en place de la CNI électronique, ainsi que le décalage du transfert de la production des cartes grises lié au report du SIV, a nécessité le redéploiement des crédits de la subvention ANTS au profit de la DSIC à hauteur de 23,8 M€ en AE et 20,3 M€ en CP. Le reste de la subvention de l’ANTS a également fait l’objet d’un gel en fin de gestion à hauteur de 25 M€ en AE et CP dont 19,9 M€ ont été annulés par la loi n°2009-1674 du 30 décembre 2009 de finances rectificative pour 2009. L’ANTS a bénéficié en gestion d’une attribution de fonds de concours au titre du SIV de 3,2 M€ en AE et CP au titre de la redevance versée pour l’envoi à domicile des certificats d’immatriculation.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1509,7 +1466,6 @@ Les crédits de fonctionnement de l’action 3 couvrent le fonctionnement couran
 Ce niveau de consommation inférieur à la prévision s’explique par une moindre dépense sur le contrôle de légalité et le développement de l’administration électronique.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p050-t150 pages=50 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1550,7 +1506,6 @@ Les dépenses de fonctionnement de l’action 4 sont de 75 M€ en AE et 73,3 M�
 L’écart entre prévision et exécution s’explique par le montant des fonds de concours FEDER à hauteur de 9,6 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 51 -->
 
 Ces fonds de concours « Participation du FEDER aux dépenses de fonctionnement d’assistance technique », concernent les dépenses de fonctionnement des départements « Europe » des préfectures de régions (SGAR) qui ont en charge la gestion des fonds structurels.
 
@@ -1594,7 +1549,6 @@ Les dépenses d’investissement de l’action 4 sont de 3,1 M€ en AE et 3,4 M
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### EFFECTIFS
 
@@ -1640,7 +1594,6 @@ Concernant la mesure d’externalisation de la fonction immobilière, les dépen
 Les dépenses de fonctionnement liées à l’activité de la sous-direction de l’administration territoriale se sont élevées à 0,3 € en AE et 0,2 € en CP pour une prévision de 0,3 M€ en AE et CP, soit une exécution quasi conforme à la prévision.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 53 -->
 
 Celles relatives au remboursement des mises à disposition des agents du CNASEA ont été de 0,2 € en AE et CP, soit une exécution également conforme à la prévision.
 
@@ -1657,7 +1610,6 @@ Celles relatives au remboursement des mises à disposition des agents du CNASEA 
 Les dépenses d’investissement sur l’action 5 sont de 53,3 M€ en AE et 48,9 M€ en CP pour une prévision de 43,1 M€ en AE et CP. Outre les dépenses informatiques de titre 5, l’essentiel des dépenses d’investissement relevant de l’action 5 concerne le domaine immobilier au titre du Programme national d’équipement (PNE) des préfectures et des collectivités d’outre-mer. L’écart en AE et CP entre prévision et consommation s’explique principalement par l’abondement du PNE en cours de gestion au titre du dégel de crédits dans le cadre du « plan de relance de l’économie » pour un montant de 2,2 M€ en AE et CP, au transfert de 2,5 M€ vers le PNE en cours de gestion et aux divers ajustements au titre du fonds interministériels pour l’accessibilité aux personnes handicapés. Le niveau de consommation supérieur à la prévision s’explique également par diverses dépenses d’investissement sur cette action par les préfectures pour un montant de 0,9 M€. La politique immobilière représente 47,3 M€ en AE et 46,8 M€ en cumulant le PNE pour 41,3 M€ en AE et 40,8 M€ en CP, les dotations des enveloppes mutualisées d’investissement régional (EMIR) pour 5,8 M€ en AE et CP et 0,2 M€ en AE et 0,2 M€ au titre du FIAH. Au titre du PNE, ce fort niveau d’investissement a permis de réaliser deux cent cinquante opérations, principalement pour assurer la pérennité du patrimoine (43 % des CP consommés). En 2009, plusieurs opérations immobilières ont été  terminées : les restructurations de la préfecture de Nancy (8 M€) et de la sous-préfecture de Montluçon (3,6 M€) ; le réaménagement de l’accueil de la préfecture de Nanterre (2,5 M€), la réhabilitation de la villa Sériot à Fort de France (2,8 M€) ainsi que la sous-préfecture de St Malo (4,1 M€). Concernant les dépenses informatiques, l’action 5 ne porte plus que les crédits d’investissement pour l’évolution des applications réglementaires non gérées par l’ANTS et le ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire. Les dépenses en 2009 se sont élevées à 0,5 en AE et 0,7 M€ pour une prévision de 0,4 M€ en AE et CP.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale Programme n° 108 OPÉRATEURS PLR 2009 -->
 
 ## OPÉRATEURS
 
@@ -1679,7 +1631,6 @@ Le montant de 3,2 M€ en AE et en CP indiqué en subvention pour charges de ser
 - Le nouveau système d’immatriculation des véhicules Il repose sur l’immatriculation à vie des véhicules, une série numérologique nationale, la centralisation de la production (à l’imprimerie nationale) et de l’acheminement des certificats d’immatriculation au domicile de l’usager et le partenariat avec les professions automobiles dont les constructeurs français et étrangers. Il vise à simplifier les démarches des usagers et des professionnels par le développement des télétransmissions et à sécuriser la production des titres sans oublier la contribution à la sécurité routière par une meilleure traçabilité des véhicules. L’ANTS est compétente pour le Système d’Immatriculation à vie des Véhicules depuis le 10 septembre 2008. Il a été mis en service le 15 avril 2009 pour les véhicules neufs et le 15 octobre 2009 pour les véhicules d’occasion. La mise en œuvre du SIV permet à tous les propriétaires de faire immatriculer leur véhicule directement chez les garagistes habilités ou bien en préfecture, alors que le système précédent ne permettait de le faire qu’en préfecture. A la fin de l’année 2009, le délai constaté de l’attribution de l’Immatriculation par le SIV (déclenchant la demande de production à l’Imprimerie Nationale) et la première présentation de la lettre remise contre signature contenant la carte grise, à son destinataire était de 3 jours pour 97% des usagers (exclusion faite des titres non remis pour absence et non retirés par le destinataire).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 108 Administration territoriale 55 -->
 
 - Autres interventions de l’agence S’agissant du Titre de Séjour Européen, l’arrêté interministériel en date du 27/07/2009 attribue à l’ANTS la confection de ce titre et une convention établie entre le ministère de l’immigration et l’ANTS précise les modalités de la collaboration technique. Le travail technique est déjà très avancé étant donné que la Commission Européenne a finalisé la normalisation technique au début de l’été 2009. En outre, en 2009, l’ANTS a été sollicitée par la Direction Générale de la Gendarmerie Nationale pour le travail technique et de normalisation en vue de la confection des cartes de service de ses personnels. L’agence a également collaboré activement avec le ministère de la justice concernant les projets de dématérialisation des actes de l’état civil des communes et la carte électronique des magistrats.
 
@@ -1708,7 +1659,6 @@ Avertissement
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévu en LFI 2009.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale Programme n° 108 OPÉRATEURS PLR 2009 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -1726,7 +1676,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 108 Administration territoriale 57 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1776,7 +1725,6 @@ Le montant de la subvention pour charges de service public pour 2008  indiqué d
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale Programme n° 108 OPÉRATEURS PLR 2009 -->
 
 Les recettes du compte financier 2009 sont arrêtées à hauteur de 184,7 millions d’euros, constitués de la manière suivante :
 
@@ -1804,7 +1752,6 @@ L’année 2009 a été marquée par l’entrée en phase opérationnelle de deu
 - Le nouveau système d’immatriculation des véhicules Il repose sur l’immatriculation à vie des véhicules, une série numérologique nationale, la centralisation de la production (à l’imprimerie nationale) et de l’acheminement des certificats d’immatriculation au domicile de l’usager et le partenariat avec les professions automobiles dont les constructeurs français et étrangers. Il vise à simplifier les démarches des usagers et des professionnels par le développement des télétransmissions et à sécuriser la production des titres sans oublier la contribution à la sécurité routière par une meilleure traçabilité des véhicules.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 108 Administration territoriale 59 -->
 
 Le Système d’Immatriculation à vie des Véhicules a été mis en service le 15 avril 2009 pour les véhicules neufs et le 15 octobre 2009 pour les véhicules d’occasion. La mise en œuvre du SIV permet à tous les propriétaires de faire immatriculer leur véhicule directement chez les garagistes habilités ou bien en préfecture, alors que le système précédent ne permettait de le faire qu’en préfecture. A la fin de l’année 2009, le délai constaté de l’attribution de l’Immatriculation par le SIV (déclenchant la demande de production à l’Imprimerie Nationale) et la première présentation de la lettre remise contre signature contenant la carte grise, à son destinataire était de 3 jours pour 97 % des usagers (exclusion faite des titres non remis pour absence et non retirés par le destinataire).
 
@@ -1819,7 +1766,6 @@ Le Système d’Immatriculation à vie des Véhicules a été mis en service le 
 - Qualité : lors du lancement des nouveaux titres en 2009, la recherche de qualité dans les process a reposé sur une connaissance statistique très précise en temps réel et sur les remontées rapides de dysfonctionnements en vue d’une amélioration continue. Le plateau technique de Charleville-Mézières, qui est à l’écoute des usagers, des partenaires professionnels de l’automobile, et des services des mairies et des préfectures, est un des éléments de ce dispositif.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale Programme n° 108 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1918,7 +1864,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 ENTRETIEN DES BATIMENTS DE L’ETAT
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 108 Administration territoriale 61 -->
 
 <!-- tableau id=p061-t171 pages=61 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1965,7 +1910,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 - des crédits gérés par la DLPAJ provenant de l’action 6 « Conseil juridique et traitement du contentieux » répartis au prorata du nombre d’ETPT par action après une première ventilation de l’enveloppe globale de crédits entre les programmes « Administration territoriale», « Police nationale », « Conditions de vie outre-mer » et « emploi outre-mer » ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Administration territoriale Programme n° 108 ANALYSE DES COÛTS PLR 2009 -->
 
 - des crédits de formation issus de l’action 04 répartis au prorata du nombre d’ETPT par action ;
 
@@ -2005,7 +1949,6 @@ Sur le total du programme, les écarts observés entre les dépenses directes ex
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 108 Administration territoriale 63 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2037,7 +1980,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Administration territoriale Programme n° 108 ANALYSE DES COÛTS PLR 2009 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -2048,7 +1990,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 # PROGRAMME 307
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus Programme n° 307 67 -->
 
 ### PROGRAMME 307
 
@@ -2065,7 +2006,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Administration territoriale : expérimentations Chorus Programme n° 307 ANALYSE DES COÛTS PLF 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2078,7 +2018,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 La candidature du ministère de l’intérieur, de l’outre-mer et des collectivités territoriales pour expérimenter CHORUS, futur outil de gestion budgétaire et comptable permettant de mettre en œuvre toutes les dispositions de la LOLF, a été retenue par le COS du 28 juin 2007. Le calendrier du projet CHORUS prévoyait une phase d’expérimentation entre juillet 2008 et décembre 2008 qui avait pour objectifs de tester d’une part les fonctions paramétrées dans cet outil, et d’autre part la qualité du dispositif prévu pour déployer l’application aussi bien en administration centrale qu’en service déconcentré. Deux régions, Haute-Normandie et Pays-de-la-Loire, participaient à cette expérimentation qui a débuté le 1er janvier 2009 à la suite d’un retard dans la livraison de l’application à expérimenter. Ce programme, dont la structure est similaire au programme 108 « Administration territoriale », n’a pas fait l’objet d’un volet performance spécifique dans la mesure où la performance des sept préfectures expérimentatrices est incluse dans le volet performance du programme 108. Compte tenu de la généralisation de Chorus à l’ensemble des préfectures du programme « Administration territoriale » au 1er janvier 2010, les programmes 307 et 108 seront fusionnés à partir de cette date dans le programme 307 « Administration territoriale ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus CRÉDITS DU PROGRAMME Programme n° 307 69 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2129,7 +2068,6 @@ La candidature du ministère de l’intérieur, de l’outre-mer et des collecti
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Administration territoriale : expérimentations Chorus Programme n° 307 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2172,7 +2110,6 @@ La candidature du ministère de l’intérieur, de l’outre-mer et des collecti
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus CRÉDITS DU PROGRAMME Programme n° 307 71 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2192,7 +2129,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Administration territoriale : expérimentations Chorus Programme n° 307 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p072-t236 pages=72 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2227,7 +2163,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus CRÉDITS DU PROGRAMME Programme n° 307 73 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2280,7 +2215,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Administration territoriale : expérimentations Chorus Programme n° 307 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p074-t162 pages=74 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -2315,7 +2249,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 307 Administration territoriale : expérimentations Chorus 75 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2345,7 +2278,6 @@ Action n°04 (30,95%)
 Action n°05 (1,56%)
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Administration territoriale : expérimentations Chorus Programme n° 307 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2362,7 +2294,6 @@ ACTION n° 04 : Pilotage territorial des politiques gouvernementales
 ACTION n° 05 : Animation du réseau, soutien au service des préfectures et gestion des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus JUSTIFICATION AU PREMIER EURO Programme n° 307 77 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2414,7 +2345,6 @@ ACTION n° 05 : Animation du réseau, soutien au service des préfectures et ges
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Administration territoriale : expérimentations Chorus Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p078-t150 pages=78 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2471,7 +2401,6 @@ La ventilation par action des ETPT inscrits au programme « Administration terri
 - Garage et parc automobile ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus JUSTIFICATION AU PREMIER EURO Programme n° 307 79 -->
 
 - Gestion administrative ;
 
@@ -2520,7 +2449,6 @@ Différents mouvements de crédits sont venus modifier la LFI 2009 qui s’élev
 Le montant des mesures bas salaires payé en 2009 s’est élevé à 0,12 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Administration territoriale : expérimentations Chorus Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### Mesures en faveur du pouvoir d’achat
 
@@ -2567,7 +2495,6 @@ En 2009, le GVT positif est estimé à 1,4 %, ce qui a représenté une progress
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 25,56 M€. Le montant exécuté de la cotisation employeur au Fonds national d’aide au logement est de 0,22 M€.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus JUSTIFICATION AU PREMIER EURO Programme n° 307 81 -->
 
 <!-- tableau id=p081-t137 pages=81 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -2587,7 +2514,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 En 2009, les dépenses de prestations sociales ont représenté 0,52 M€, dont près de la moitié au titre des congés longue durée (0,25 M€). Le tableau ci-dessus retrace le montant des dépenses par catégorie de prestation.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Administration territoriale : expérimentations Chorus Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p082-t180 pages=82 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2622,7 +2548,6 @@ En 2009, les dépenses de prestations sociales ont représenté 0,52 M€, dont 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus JUSTIFICATION AU PREMIER EURO Programme n° 307 83 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2660,7 +2585,6 @@ Les dépenses de fonctionnement sur l’action 1 sont de 2,7 M€ en AE et 2,6 M
 Les dépenses d’investissement de l’action 1 sont de 0,1 M€ en AE et 0,2 M€ en CP pour une prévision de 0 M€ en AE et CP. Aucune dépense n’était prévue en LFI. Il s’agit d’une dépense initialement budgétée en titre 3 et exécutée en titre 5 compte-tenu des règles d’imputation comptable des dépenses (effet de seuil).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Administration territoriale : expérimentations Chorus Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p084-t147 pages=84 -->
 - **Titre** : ACTION n° 02 : Garantie de l’identité et de la nationalité, délivrance de titres
@@ -2696,7 +2620,6 @@ Les dépenses de fonctionnement sur l’action 2 sont de 3,1 M€ en AE et 4,3 M
 Les dépenses d’investissement de l’action 2 sont de 0,4 M€ en AE et 0,4 M€ en CP pour une prévision de 0 M€ en AE et CP.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus JUSTIFICATION AU PREMIER EURO Programme n° 307 85 -->
 
 Aucune dépense n’était prévue en LFI. Il s’agit d’une dépense initialement budgétée en titre 3 et exécutée en titre 5 compte-tenu des règles d’imputation comptable des dépenses (effet de seuil). ACTION n° 03 : Contrôle de légalité et conseil aux collectivités territoriales
 
@@ -2732,7 +2655,6 @@ Les dépenses de fonctionnement de l’action 3 sont de 1 M€ en AE et de 0,9 M
 Les dépenses d’investissement de l’action 3 sont de 0,1 M€ en AE et 0,1 M€ en CP pour une prévision de 0 M€ en AE et CP.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Administration territoriale : expérimentations Chorus Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Aucune dépense n’était prévue en LFI. Il s’agit d’une dépense initialement budgétée en titre 3 et exécutée en titre 5 compte-tenu des règles d’imputation comptable des dépenses (effet de seuil). ACTION n° 04 : Pilotage territorial des politiques gouvernementales
 
@@ -2769,7 +2691,6 @@ Les dépenses de fonctionnement de l’action 4 sont de 4,1 M€ en AE et 3,6 M�
 Les dépenses d’investissement de l’action 4 sont de 0,3 M€ en AE et 0,3 M€ en CP pour une prévision de 0 M€ en AE et CP. Aucune dépense n’était prévue en LFI. Il s’agit d’une dépense initialement budgétée en titre 3 et exécutée en titre 5 compte-tenu des règles d’imputation comptable des dépenses (effet de seuil).
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus JUSTIFICATION AU PREMIER EURO Programme n° 307 87 -->
 
 <!-- tableau id=p087-t172 pages=87 -->
 - **Titre** : ACTION n° 05 : Animation du réseau, soutien au service des préfectures et gestion des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer
@@ -2805,7 +2726,6 @@ Les dépenses de fonctionnement sur l’action 5 sont de 1,5 M€ en AE  et de 1
 Les dépenses d’investissement sur l’action 5 sont de 0,1 M€ en AE et 0,5 M€ en CP pour une prévision de 0,5 M€ en AE et en CP. L’action 5 porte les crédits d’investissement relatifs aux enveloppes mutualisées d’investissement régional des préfectures (EMIR).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Administration territoriale : expérimentations Chorus Programme n° 307 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2895,7 +2815,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus ANALYSE DES COÛTS Programme n° 307 89 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -2943,7 +2862,6 @@ Hauts-commissariats et représentations de l’État outre-mer » du présent pr
 - un déversement « externe » de crédits du programme « Entretien des bâtiments de l’État » répartis au prorata du nombre d’ETPT par action. 2- Le programme « Administration territoriale » n’est à l’origine d’aucun déversement de crédits vers d’autres programmes relevant de la mission « Administration générale et territoriale de l’État » ou relevant d’autres missions.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Administration territoriale : expérimentations Chorus Programme n° 307 ANALYSE DES COÛTS PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2974,7 +2892,6 @@ Sur le total du programme, les écarts observés entre les dépenses directes ex
 Les résultats obtenus après déversements externes sont, pour l’ensemble du programme, conformes en proportion aux prévisions et reflètent globalement, comme indiqué dans les résultats après ventilation interne, l’évolution des ressources disponibles par rapport aux prévisions. Le montant du programme en dépenses complètes s’établit à 122 M€ au terme de l’exécution 2009.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2009 Administration territoriale : expérimentations Chorus ANALYSE DES COÛTS Programme n° 307 91 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3003,7 +2920,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Administration territoriale : expérimentations Chorus Programme n° 307 ANALYSE DES COÛTS PLR 2009 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -3014,7 +2930,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 # PROGRAMME 232
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2009 Vie politique, cultuelle et associative Programme n° 232 95 -->
 
 ### PROGRAMME 232
 
@@ -3034,7 +2949,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 <!-- /sommaire -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Vie politique, cultuelle et associative Programme n° 232 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3057,7 +2971,6 @@ Au sein de la mission « Administration Générale et Territoriale de l’Etat �
 ### INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 232 Vie politique, cultuelle et associative 97 -->
 
 ### OBJECTIF 2 Réduire les délais de publication au Journal Officiel des comptes des partis et groupements politiques
 
@@ -3068,7 +2981,6 @@ Au sein de la mission « Administration Générale et Territoriale de l’Etat �
 ### INDICATEUR 3.1 Taux de demandes traitées en moins de six mois
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Vie politique, cultuelle et associative Programme n° 232 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3119,7 +3031,6 @@ Au sein de la mission « Administration Générale et Territoriale de l’Etat �
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 232 Vie politique, cultuelle et associative 99 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3162,7 +3073,6 @@ Au sein de la mission « Administration Générale et Territoriale de l’Etat �
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Vie politique, cultuelle et associative Programme n° 232 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3182,7 +3092,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 232 Vie politique, cultuelle et associative 101 -->
 
 <!-- tableau id=p101-t236 pages=101 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3211,7 +3120,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Vie politique, cultuelle et associative Programme n° 232 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3254,7 +3162,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 232 Vie politique, cultuelle et associative 103 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3284,7 +3191,6 @@ Action n°04 (0,92%)
 Action n°05 (0,10%)
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Vie politique, cultuelle et associative Programme n° 232 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3315,7 +3221,6 @@ ACTION n° 04 : Cultes
 ACTION n° 05 : Vie associative et soutien
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 232 Vie politique, cultuelle et associative 105 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3347,7 +3252,6 @@ Source des données : Ministère de l’intérieur, de l’outre-mer et des coll
 Le coût des élections européennes de 2009 ramené au nombre d’électeurs est moins élevé que la prévision effectuée au moment de l’élaboration du projet de loi de finances pour 2009. Ce bon résultat est principalement imputable aux efforts de gestion accomplis par les préfectures à l’occasion de l’organisation de ce scrutin. En effet, le coût de la mise sous pli de la propagande électorale se révèle inférieur de 10,5 M€ à celui de 2004, et les dépenses postales ont pu être réduites de 9,8 M€ par rapport aux prévisions alors même que le nombre de listes candidates en 2009 a augmenté de 18% par rapport à 2004 (67 listes en 2009 pour 57 en 2004).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### OBJECTIF n° 2 : Réduire les délais de publication au Journal Officiel des comptes des partis et groupements politiques
 
@@ -3384,14 +3288,12 @@ Commentaires techniques
 Source des données : Ministère de l’intérieur, de l’outre-mer et des collectivités territoriales
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 232 Vie politique, cultuelle et associative 107 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La reconnaissance d’utilité publique est accordée, par décret en Conseil d’Etat, à des associations qui satisfont à des critères définis par la loi de 1901 et à la doctrine administrative s’appuyant sur les avis du Conseil d’Etat. Le régime juridique des fondations reconnues d’utilité publique est précisé par la loi du 23 juillet 1987 modifiée relative au mécénat, et aussi par la pratique administrative, qui s’inspire essentiellement des principes fixés par le Conseil d’Etat. Cette reconnaissance constitue, pour les organismes concernés, outre l’octroi d’un label, une reconnaissance de la capacité à bénéficier de libéralités et de dispositions fiscales avantageuses. Toute demande est soumise, à l’initiative du ministère de l’intérieur, à une phase d’instruction interministérielle puis à l’avis du Conseil d’Etat, avant signature du décret portant reconnaissance d’utilité publique et publication au Journal Officiel. L’importance de cet agrément et des décisions prises pour l’accorder suppose que soit maintenu un niveau élevé d’exigence en termes de qualité des organismes concernés. Cependant, la procédure ne doit pas apparaître dissuasive. C’est pourquoi il convient de l’accélérer en fixant à six mois maximum le délai d’instruction des demandes, comprenant la phase d’instruction propre au ministère de l’intérieur, la consultation interministérielle et celle du Conseil d’Etat. Ce délai est de nature à concilier l’exigence de qualité et le souci d’amélioration du service rendu par l’administration aux usagers. Le taux de demandes traitées en moins de 6 mois a légèrement baissé en 2009 (-1 point). Toutefois, le nombre de demandes de reconnaissance d'utilité publique instruites augmente (67 en 2009 contre 52 en 2008). Il est à noter par ailleurs que le bureau a une forte activité liée à l'instruction des demandes d'approbation des modifications statutaires des associations et fondations, 76 arrêtés ayant été pris sur un total de 79 demandes.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3440,7 +3342,6 @@ Les emplois et les crédits de rémunération des ministres des cultes, qui éta
 - et les crédits de personnel de la Commission nationale des comptes de campagne et des financements politiques (action 3), auxquels 41 ETPT étaient rattachés en 2009. Au 31 décembre, 37,3 ETPT ont été réalisés, représentant une dépense de 2,2 M€. En outre, 0,5 M€ ont été consommés pour payer les vacations dues aux rapporteurs et aux membres de la Commission.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 109 -->
 
 <!-- tableau id=p109-t113 pages=109 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -3497,7 +3398,6 @@ Les 37 ETPT exécutés par le programme en 2009 sont rattachés à la Commission
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p110-t113 pages=110 -->
 |  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
@@ -3542,7 +3442,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 111 -->
 
 <!-- tableau id=p111-t184 pages=111 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3592,7 +3491,6 @@ Le reliquat d’AE engagées non couvertes par des CP au 31 décembre 2009 corre
 - et pour 4,7 M€ à des reliquats d’AE qui n’ont pas été minorées en fin d’exercice. Ces AE, qui ne correspondent plus à des opérations en cours, seront minorées en 2010.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3629,7 +3527,6 @@ Cette action ne compte pas d’effectifs, la masse salariale du programme, hors 
 - pour 1,3 M€ à des indemnités pour travaux supplémentaires - pour 13,2 M€ aux indemnités versées dans le cadre de la mise sous pli de la propagande électorale des élections européennes
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 113 -->
 
 - pour 0,1 M€ à des indemnités diverses (indemnités versées aux membres des commissions de contrôle des opérations de vote, aux commissaires enquêteurs en cas de sectionnement électoral ou encore aux délégués des officiers de police judiciaire chargés du recueil des procurations à domicile, etc.) ;
 
@@ -3671,7 +3568,6 @@ Des écarts peuvent être constatés entre le montant des crédits prévus dans 
 - Dépenses diverses de fonctionnement : 0,2 M€.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 4- Autres élections = 5,4 M€ en AE et CP, dont :
 
@@ -3714,7 +3610,6 @@ L’organisation d’élections politiques implique la participation des commune
 - Elections partielles et subventions pour achat d’urnes : 0,9 M€ en CP. Par ailleurs, l’association « Civisme et démocratie » a reçu une subvention destinée au financement de campagnes pour l’incitation à l’inscription sur les listes électorales.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 115 -->
 
 <!-- tableau id=p115-t147 pages=115 -->
 - **Titre** : ACTION n° 03 : Commission nationale des comptes de campagne et des financements politiques
@@ -3747,7 +3642,6 @@ Les crédits de fonctionnement inscrits au projet de loi de finances de l’ann�
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3794,7 +3688,6 @@ Les crédits d’intervention consommés en 2009 correspondent :
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 117 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3830,7 +3723,6 @@ Les dépenses d’investissement de l’action 5 se rapportent au « Répertoire
 La dépense de 0,1 M€ réalisée en 2009 correspond aux subventions accordées par les commissions des finances de l’Assemblée Nationale et du Sénat dans le cadre des crédits de la réserve parlementaire.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3906,7 +3798,6 @@ Vie associative et soutien
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 232 Vie politique, cultuelle et associative 119 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -3946,7 +3837,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 Sur le total du programme, les écarts observés entre les dépenses directes exécutées et la prévision, et les écarts observés après ventilation interne, reflètent l’évolution des ressources budgétaires disponibles (mises en réserve effectuées, tant en titre 2 qu’en hors titre 2, mouvements de crédits ayant affecté les dotations des programmes en cours d’année). L’exécution globale du programme enregistre un écart -13,7 % en crédits par rapport à la LFI, qui s’explique par une sous consommation des crédits afférents aux élections.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p120-t143 pages=120 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -3974,7 +3864,6 @@ Sur le total du programme, les écarts observés entre les dépenses directes ex
 Les résultats obtenus après déversements externes sont, pour l’ensemble du programme, conformes en proportion aux prévisions et reflètent globalement, comme indiqué dans les résultats après ventilation interne, l’évolution des ressources disponibles par rapport aux prévisions. Il est à noter qu’en 2009, la masse salariale des ministres des cultes est rattachée au programme 216 « conduite et pilotage des politique de l’intérieur », qui procède à un déversement en comptabilité d’analyse des coûts (56 M€). Le montant du programme en dépenses complètes s’établit à 263 M€ au terme de l’exécution 2009.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 232 Vie politique, cultuelle et associative 121 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4010,7 +3899,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 # PROGRAMME 216
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’intérieur Programme n° 216 123 -->
 
 ### PROGRAMME 216
 
@@ -4031,7 +3919,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 <!-- /sommaire -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l’intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4056,7 +3943,6 @@ La rationalisation des implantations des services centraux du ministère s’est
 Ce domaine constitue un enjeu essentiel pour le ministère, tant pour ce qui concerne la continuité des liaisons gouvernementales que pour ce qui relève des grandes applications réglementaires. Les moyens nécessaires au maintien en condition opérationnelle des infrastructures réseaux et télécommunication, des plates-formes d’exploitation centralisées des applications et, d’une manière générale, des moyens concourant à la réalisation des projets communs à l’ensemble des services (système d’information des ressources humaines, raccordement à CHORUS…), permettent au ministère de répondre aux enjeux technologiques de l’administration électronique.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 125 -->
 
 ### 4. L’efficience des moyens de fonctionnement et la politique de développement durable
 
@@ -4085,7 +3971,6 @@ OBJECTIF 2 Améliorer la performance du ministère en systèmes d’information 
 ### INDICATEUR 4.3 Coût de la construction au m²
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l’intérieur Programme n° 216 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4140,7 +4025,6 @@ OBJECTIF 2 Améliorer la performance du ministère en systèmes d’information 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’intérieur CRÉDITS DU PROGRAMME Programme n° 216 127 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4187,7 +4071,6 @@ OBJECTIF 2 Améliorer la performance du ministère en systèmes d’information 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l’intérieur Programme n° 216 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4208,7 +4091,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’intérieur CRÉDITS DU PROGRAMME Programme n° 216 129 -->
 
 <!-- tableau id=p129-t236 pages=129 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4248,7 +4130,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l’intérieur Programme n° 216 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4324,7 +4205,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’intérieur CRÉDITS DU PROGRAMME Programme n° 216 131 -->
 
 <!-- tableau id=p131-t506 pages=131 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -4345,7 +4225,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l’intérieur Programme n° 216 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4378,7 +4257,6 @@ Action n°05 (15,55%)
 Action n°06 (20,15%)
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 216 Conduite et pilotage des politiques de l’intérieur 133 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4397,7 +4275,6 @@ ACTION n° 05 : Affaires financières et immobilières
 ACTION n° 06 : Conseil juridique et traitement du contentieux
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4446,7 +4323,6 @@ Le taux de respect des échéances de l’année est le nombre d’échéances l
 L’indicateur constate le respect des dates prévues pour la phase de lancement (jalon J1, délivrant au « client » les éléments de programmation fiables), la mise en exploitation de la phase pilote du projet (jalon J3) et la fin du projet (jalon J5 : fin du déploiement et généralisation à l’ensemble des utilisateurs). Ces deux dernières échéances sont indiquées dans le plan projet qui formalise le contrat passé entre la direction « cliente » et la DSIC. La livraison du plan projet en réponse au cahier des charges de la direction métier correspond au jalon 1 (J1) du projet.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 135 -->
 
 L’indicateur se calcule en rapportant le nombre de jalons (J1, J3, J5) respectés dans l’année à 10% près au nombre de jalons (J1, J3, J5) livrés dans l’année.
 
@@ -4488,7 +4364,6 @@ Source des données : DRH ANALYSE DES RÉSULTATS
 Globalement, le ratio 2009 reste équivalent au ratio 2008. L'objectif fixé à 75 % est atteint. La formation à la prise de poste reste un objectif prioritaire pour la sous-direction du recrutement et de la formation. Le bureau des formations offre au moment de la prise de poste la possibilité aux agents d'administration centrale d'acquérir les connaissances utiles leur permettant d'aborder dans les meilleures conditions leur mission. Une politique active de formation au bénéfice des hauts fonctionnaires a également permis d’améliorer ce ratio pour ce qui les concerne. OBJECTIF n° 4 : Améliorer la gestion immobilière du ministère
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 4.1 : Taux de livraisons dans les délais prévus
 
@@ -4535,7 +4410,6 @@ Commentaires techniques
 L’indicateur est fondé sur le coût réel des opérations livrées dans l’année (constructions neuves ou extensions). Source des données : DEPAFI/SDAI.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 137 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4552,7 +4426,6 @@ Cet indicateur est conforme à l’objectif fixé. La qualité de la prévision 
 Pour la police nationale, le coût de la construction au m² est de 2731 €/m² pour une prévision 2009 de 2750 €/m². Pour l’administration territoriale, il est de 4254 €/m² pour une prévision de 2750 €/m². Cet écart important tient au fait que cette valeur résulte du calcul de coût d'une seule opération (sous-préfecture de Saint-Malo). Lors des prévisions établies en 2009, le coût prévisionnel intégrait une deuxième opération, affichant un moindre coût au m² mais dont la livraison, initialement prévue en décembre 2009, sera finalement comptabilisée en 2010. Le coût plus élevé de l'opération de Saint-Malo résulte aussi de son caractère plus complexe : il s'agit d'une opération mixte associant aussi la construction d'un futur hôtel de police au sein d'une école de police existante. La réalisation de la partie sous-préfecture a précédé intégralement celle du futur hôtel de police, nécessitant ainsi l'exécution de l'intégralité des études et travaux d'aménagement globaux du site (VRD, sécurisation et poste de garde). La clef prévisionnelle de répartition des coûts entre l'hôtel de police et la sous-préfecture ne reflète pas, aujourd'hui, le coût résultant de la seule sous-préfecture. La ventilation analytique entre les deux entités ne sera connue qu'au moment de l'appel d'offres relatif aux travaux de l'hôtel de police. A titre indicatif, le ratio global de l'opération mixte (sur la base des estimations pour l'hôtel de police) ressort à 3 152 €/m², montant légèrement supérieur à la cible mais cohérent avec celle-ci.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4601,7 +4474,6 @@ Pour la police nationale, le coût de la construction au m² est de 2731 €/m²
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 139 -->
 
 Précisions méthodologiques
 
@@ -4646,7 +4518,6 @@ Précisions méthodologiques
 En 2009, le programme CPPI a enregistré 848 entrées et 903 sorties dont 128 départs à la retraite.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4694,7 +4565,6 @@ Les effectifs mentionnés dans la rubrique « Services régionaux » corresponde
 Par construction de l’outil, la ligne « Autres » comprend les dépenses concernant le compte-épargne-temps (CET), le déplafonnement des heures supplémentaires, l’évolution des dépenses de la catégorie 23 entre 2008 et 2009 et l’évolution de la grille indiciaire des personnels des cultes.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 141 -->
 
 <!-- tableau id=p141-t113 pages=141 -->
 |  | Catégorie d’emploi | Coûts d’entrée (1) › Prévision | Coûts d’entrée (1) › Réalisation | Coûts de sortie (1) › Prévision | Coûts de sortie (1) › Réalisation |
@@ -4730,7 +4600,6 @@ Les hausses de la valeur du point fonction publique au 1er juillet 2009 (+0,5%) 
 Les mesures catégorielles mises en oeuvre s’inscrivent dans le cadre de la poursuite du programme pluriannuel de modernisation de la gestion des ressources humaines entrepris depuis 2006 et des orientations indemnitaires prévues dans le contexte de rationalisation de l’emploi public et d’évolutions des missions. Les mesures statutaires se sont traduites par des requalifications intervenues au titre de la quatrième tranche du plan pluriannuel de gestion des ressources humaines et ont concerné 95 agents de la filière administrative du programme CPPI. La démarche de fusion des corps des personnels techniques de catégorie C engagée en 2008, s’est poursuivie en 2009 par des mesures d’accompagnement pour 50 agents de la filière technique. Les mesures indemnitaires ont permis de poursuivre la politique visant à augmenter l’attractivité du ministère par la revalorisation des régimes indemnitaires tout en créant les conditions d’une meilleure prise en compte de la manière de servir des agents. Les revalorisations indemnitaires réalisées en 2009 concernent l’ensemble des personnels administratifs et techniques de ce programme.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### MESURES INDIVIDUELLES
 
@@ -4775,7 +4644,6 @@ Au cours de l’année 2009, le programme « Conduite et pilotage des politiques
 - un décret de transfert, pour 0,02 M€ en AE et CP hors titre 2, au titre du remboursement par le Conseil de l’Union européenne des frais de déplacement des délégués français aux réunions du Conseil et des autres instances communautaires ;
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 143 -->
 
 - des arrêtés de rattachement de fonds de concours, pour un montant global de 3,2 M€ en AE et CP hors titre 2.
 
@@ -4786,7 +4654,6 @@ Au cours de l’année 2009, le programme « Conduite et pilotage des politiques
 - un décret du 13 juillet 2009 portant annulation de crédits (1,2 M€ en AE et en CP) dans le cadre du financement de l’achat de masques de protection contre la grippe A/H1N1, de l’indemnisation des collectivités touchées par des calamités naturelles, des mesures d’aide à l’Afghanistan et au Pakistan, de la compensation de la baisse du prix des carburants dans certains départements d’outre-mer et du financement de la Compagnie française pour l’Exposition de Shanghai 2010. Au total, les crédits ouverts en fin de gestion étaient de 366 M€ en AE et 357,4 M€ en CP sur le hors titre 2.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p144-t180 pages=144 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4823,7 +4690,6 @@ Au cours de l’année 2009, le programme « Conduite et pilotage des politiques
 Le solde des engagements non couverts par des paiements au 31 décembre 2009, tient compte de la budgétisation de l’opération immobilière du ministère consacrée au pôle renseignement de Levallois-Perret (177 M€).
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 145 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4869,7 +4735,6 @@ Pour une prévision de 355 ETPT, la réalisation de l’action 1 « Etat major �
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p146-t150 pages=146 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4905,7 +4770,6 @@ Pour une prévision de 115 ETPT, la réalisation de l’action 2 « Expertise, a
 Les moyens ouverts à l’action « Expertise, audit, prévision, études » concernent principalement la subvention versée à l’institut national des hautes études de sécurité (INHES) qui s’est élevée à 5 M€. Les dépenses de fonctionnement rattachées à cette action, 0,6 M€ en AE et 0,7 M€ en CP, ont assuré le fonctionnement courant de l’inspection générale de l’administration et de la délégation à la prospective et à la stratégie. S’agissant des dépenses d’études et de subventions, les dépenses, initialement prévues sur l’action 2, ont été imputées comptablement sur l’action 1 sous forme de dépenses d’intervention (0,5 M€).
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 147 -->
 
 <!-- tableau id=p147-t150 pages=147 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4959,7 +4823,6 @@ La répartition des dépenses est la suivante :
 - Moyens de fonctionnement des services (4 % des AE et 4 % des CP). L’année 2009 a été essentiellement marquée par la forte progression des dépenses d’exploitation des centres informatiques dont les capacités de traitement et les dispositifs de sécurisation ont été sensiblement renforcés.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p148-t172 pages=148 -->
 - **Titre** : ACTION n° 04 : Pilotage des ressources humaines
@@ -5006,7 +4869,6 @@ Les dépenses des dotations de l’action 4, stabilisées,  sont restées dans l
 - 11,8 M€ en AE/CP pour l’offre de services collectifs (9,8 M€ en AE et 9,7 M€ en CP pour la restauration collective, 2 M€ en AE et 2,1 M€ en CP pour les séjours et actions locales) ;
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 149 -->
 
 - 5,4 M€ en AE et 5,6 M€ en CP au bénéfice des réseaux de professionnels de soutien, au titre des politiques médicales (4,7 M€ en AE et 4,8 M€ en CP), sociales (0,6 M€) et d’hygiène et de sécurité (0,1 M€);
 
@@ -5036,7 +4898,6 @@ Les dépenses des dotations de l’action 4, stabilisées,  sont restées dans l
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### EFFECTIFS
 
@@ -5063,7 +4924,6 @@ L’action 5 « Affaires financières et immobilières » est composée des effe
 En fonctionnement, les crédits consacrés aux loyers en 2009, y compris les loyers budgétaires, s’élèvent à 41,2 M€ en AE/CP qui correspondent au paiement des quatre trimestres de l’année. Les dépenses afférentes aux contrats de maintenance, fluides et nettoyage des locaux de l’administration centrale se sont élevées à 10,4 M€. Les dépenses des petits travaux d'aménagement et d'entretien de titre 3 se sont élevées en 2009 à 3 M€. S’agissant des investissements, des travaux touchant à la sécurité des biens et des personnes ont été réalisés et poursuivis : mise en conformité du système de sécurité incendie du site de Beauvau (0,5 M€ en AE et CP), restructuration du réseau électrique et rénovation de la climatisation du site de Lognes (0,8 M€ de CP), et mise aux normes des ascenseurs du site Oudinot (0,8 M€ de CP). Les dépenses relatives aux travaux d’entretien et d’aménagement d’investissement se sont élevées à 1,5 M€, auxquelles il faut ajouter 0,6 M€ de travaux de création du magasin zonal pour le SZSIC de Bordeaux. Les travaux d’aménagements consécutifs à la création de la sous-direction de l’information générale de la direction centrale du renseignement intérieur et à l’intégration du commandement de la gendarmerie nationale se sont élevés à 3,5 M€ en AE et CP. La consommation des crédits consacrés au pôle renseignement (LOA et exploitation-maintenance) s’établit à 22,4 M€ en AE et 18,8 M€ en CP.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 151 -->
 
 <!-- tableau id=p151-t147 pages=151 -->
 - **Titre** : ACTION n° 06 : Conseil juridique et traitement du contentieux
@@ -5096,7 +4956,6 @@ Le montant de la dotation réservée à l’action 6 du programme 216 s’est é
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OPÉRATEURS PLR 2009 -->
 
 ## OPÉRATEURS
 
@@ -5145,7 +5004,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’intérieur OPÉRATEURS Programme n° 216 153 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5193,7 +5051,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OPÉRATEURS PLR 2009 -->
 
 <!-- tableau id=p154-t137 pages=154 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5212,12 +5069,10 @@ Avertissement
 L’Institut national des hautes études de sécurité (INHES), établissement public national à caractère administratif créé en 2004, a pour vocation de faire se rencontrer tous ceux qui œuvrent pour la sécurité et, ensemble, développer une culture commune pour mieux faire face aux menaces et aux risques. L’INHES est le seul opérateur rattaché au programme « Conduite et pilotage des politiques de l’intérieur » - action 2 « Expertise, audit, prévision, études ». L’institut s’est organisé en trois départements : Observatoire national de la délinquance – Formation, études et recherches –Gestion de crise. Le décret n°2009-1321 du 28 octobre 2009 a substitué à l’INHES, l’Institut national des hautes études de la sécurité et de la justice (INHESJ) placé sous la tutelle du Premier ministre. Au travers des quatre objectifs qui lui ont été fixés lors de sa création, l’Institut a été pleinement associé aux politiques conduites par le ministère de l’intérieur en 2009 : Objectif n°1 : Anticiper les évolutions pour éclairer la décision publique Différentes études et recherches ont été engagées à ce titre (diagnostic de sécurité du lycée Eugène Delacroix à Drancy réalisé à la demande du recteur d’académie ; audit de sécurité de quartiers sensibles à la demande de l’Union sociale pour l’habitat ; étude sur la culture illicite du cannabis réalisé pour le compte de la MILDT ; sécurité et technologies nouvelles ; sécurité et souveraineté). Objectif n°2 : Approfondir la connaissance de la réalité dans le champ de la délinquance et de la criminalité S’ajoutant aux publications annuelles, différentes études ont été entamées : les liens entre violences et alcool ; analyse des signalements d’usagers dans la main courante informatisée de Sarcelles et Saint Denis ; l’opinion des victimes face aux suites réservées à leurs plaintes ; la délinquance constatée à Roissy Charles de Gaulle ; analyse spatiale et temporelle de la délinquance enregistrée sur les territoires du Grand Paris ; les violences intrafamiliales ; violences et vols enregistrés à Marseille ; une nouvelle approche de l’élucidation : le taux attendu ; préparation de l’enquête de victimation en milieu scolaire… Objectif n°3 : Concevoir des outils pratiques d’action pour les acteurs de la sécurité L’activité de gestion de crise a été principalement tournée cette année encore sur la consolidation et l’extension des formations aux crises NRBC (nucléaire, radiologique, bactériologique, chimique) à partir du plateau technique installé dans les locaux de l’INHES. Dix sessions de formation de deux jours chacune ont ainsi eu lieu, rassemblant 140 participants du corps préfectoral, de la direction générale de la gendarmerie nationale, de la direction générale de la police nationale et de la direction de la sécurité civile. Des préparations à la gestion de crise avec mise en situation au bénéfice des élèves de l’ENA et de l’INET ont également été reconduites en raison du fort taux de satisfaction exprimé par les élèves lors des précédentes formations.  Enfin une formation en direction des chefs d’établissements scolaires et de cadres supérieurs de l’Éducation nationale a été organisée.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’intérieur OPÉRATEURS Programme n° 216 155 -->
 
 Objectif n°4 : Être un lieu de rencontres partenariales, de partage de cultures et de formation ouvert sur l’Europe et l’international A l’instar des années précédentes, des conférences, colloques, actions de sensibilisation ou de restitutions d’études ont été organisés en partenariat avec des entreprises, des administrations, des universités et instituts de recherches sur des sujets de sécurité et de prévention. A titre d’exemple, une série d’échanges a eu lieu avec des états membres de l’Union européenne concernant des programmes à monter ou des études et des évaluations à mener (collaboration avec les Pays Bas sur un programme d’action visant à réduire la délinquance et les incivilités et avec le Portugal sur une évaluation de la problématique des violences conjugales).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5350,7 +5205,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 ENTRETIEN DES BATIMENTS DE L’ETAT
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 157 -->
 
 <!-- tableau id=p157-t171 pages=157 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5401,7 +5255,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 - un déversement « externe » vers l’action 5 « Affaires financières et immobilières » de crédits inscrits au programme « Entretien des bâtiments de l’État » sans pondération.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLR 2009 -->
 
 Le programme « Conduite et pilotage des politiques de l’intérieur » est à l’origine de six déversements de crédits ventilés au prorata des ETPT par action vers plusieurs programmes :
 
@@ -5466,7 +5319,6 @@ Le programme « Conduite et pilotage des politiques de l’intérieur » est à 
 Sur le total du programme, les écarts observés entre les dépenses directes exécutées et la prévision, et les écarts observés après ventilation interne, reflètent l’évolution des ressources budgétaires disponibles (mises en réserve effectuées, tant en titre 2 qu’en hors titre 2, mouvements de crédits ayant affecté les dotations des programmes en cours d’année). L’exécution globale du programme enregistre un écart de +2 % en crédits par rapport à la LFI.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 159 -->
 
 <!-- tableau id=p159-t143 pages=159 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -5504,7 +5356,6 @@ Sur le total du programme, les écarts observés entre les dépenses directes ex
 Les résultats obtenus après déversements externes sont, pour l’ensemble du programme, conformes en proportion aux prévisions et reflètent globalement, comme indiqué dans les résultats après ventilation interne, l’évolution des ressources disponibles par rapport aux prévisions. Le montant du programme en dépenses complètes s’établit à 59 M€ au terme de l’exécution 2009.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLR 2009 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5546,6 +5397,5 @@ La construction de coûts complets assis exclusivement sur des données de compt
 La comptabilité d’analyse des coûts en charges a été réalisée à partir des données de la comptabilité générale relatives aux charges. Les montants repris correspondent aux soldes nets des comptes de classe 6 de l’exercice après prise en compte des charges calculées rattachées à l’exercice 2009 : dotations aux amortissements et aux provisions, charges à payer et les charges constatées d’avance.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 161 -->
 
 Les dotations aux provisions de l’exercice ont été prises en compte avec déduction des reprises. Les charges à payer ont été intégrées au niveau de chaque action. Les charges constatées d’avance ont été déduites puisqu’elles seront rattachées à l’exercice 2010.Les investissements comptabilisés en classe 2 ont été intégrés uniquement pour la valeur des amortissements s’y rapportant. D’un point de vue méthodologique, les ventilations internes et externes ont été opérées selon les mêmes règles que celles adoptées au niveau de la comptabilité d’analyse des coûts sur les dépenses budgétaires, ce qui conduit à un coût complet du programme de 61 M€.

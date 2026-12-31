@@ -30,7 +30,6 @@ errata: []
 # 2020
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Gestion des finances publiques et des ressources humaines
 
@@ -47,14 +46,12 @@ errata: []
 Source : Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 3 -->
 
 ###### Graphique n° 2 : les dépenses de la mission par titre – exécution 2020 (en pourcentage des CP)
 
 Source : Cour des comptes
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 5 -->
 
 ## Synthèse
 
@@ -75,7 +72,6 @@ Alors que les crédits de la mission avaient connu une baisse continue entre 201
 [^1]: 1 i.e. les personnels de la DGAFP. 2 Par la suite, toutes les données liées à la LFI pour 2020 s’entendent hors fonds de concours et attributions de produits, ces derniers étant par ailleurs marginaux.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Pour 2020, les crédits ouverts sur les dépenses de personnel (i.e. les dépenses dites du titre 2) sont en baisse de 0,5 % par rapport à 2019, soit un montant de 43,56 M€. Cette diminution des crédits du titre 2 ouverts en loi de finances est supportée par le seul programme 156 (- 78,8 M€), tandis que les programmes 218 (+ 9,9 M€), 302 (+ 25,3 M€) et 148 (+ 0,09 M€) connaissent une hausse.
 
@@ -94,7 +90,6 @@ Comme chaque année depuis 2016, l’année 2017 exceptée, le total de la dépe
 [^3]: 3 Hors réforme des loyers budgétaires intervenue en 2019 et ayant conduit à leur suppression. 4 Hors ETPT rémunérés par les opérateurs.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 7 -->
 
 Les données fournies par les services des responsables de programme de la mission montrent que la gestion de la crise sanitaire a engendré 87,6 M€ de dépenses supplémentaires, mais également 95,6 M€ de moindres dépenses.
 
@@ -113,7 +108,6 @@ En 2019, les MEF avait exprimé un refus de mettre en œuvre la recommandation n
 Afin de tenir compte de cette difficulté légitime à rendre compte au sein des PAP de l’intégralité des évolutions des schémas d’emploi dans l’année, la Cour réitère sa recommandation de 2019 tout en la reformulant comme suit : « Compléter la présentation des schémas d’emploi dans les PAP par une information sur les effets des transformations des missions en cours ».
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Recommandation n° 2 : Achever la convergence des indicateurs de fiscalité des entreprises des programmes 156 et 302 (recommandation 2018 reformulée).
 
@@ -122,7 +116,6 @@ Un travail conjoint de la DGFiP et de la DGDDI a abouti en 2019 à l’inscripti
 De son côté, la Cour estime que le calendrier du transfert du recouvrement de taxes de la DGDDI vers la DGFiP, qui s’étale sur la période 2020-2024, incite à achever la convergence des indicateurs. Tout en relevant que 2020 n’a pas été une année propice à l’avancement de la convergence, la Cour réitère sa recommandation de 2019 tout en la reformulant comme suit : « Dans la perspective du transfert à la DGFiP du recouvrement de la plupart des taxes actuellement encaissées par la DGDDI, achever la convergence des indicateurs de fiscalité des entreprises des programmes 156 et 302 ».
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 9 -->
 
 # RECOMMANDATIONS
 
@@ -131,7 +124,6 @@ De son côté, la Cour estime que le calendrier du transfert du recouvrement de 
 Recommandation n°2 (direction générale des finances publiques et direction générale des douanes et droits indirects) : Dans la perspective du transfert à la DGFiP du recouvrement de la plupart des taxes actuellement encaissées par la DGDDI, achever la convergence des indicateurs de fiscalité des entreprises des programmes 156 et 302 (recommandation reformulée).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -150,7 +142,6 @@ Introduction ...................................................................
 3.1 Les dépenses fiscales ............................................................ 48 3.2 Les opérateurs et les taxes affectées ..................................... 49 3.3 Les fonds sans personnalité juridique .................................. 51 3.4 Les programmes d’investissements d’avenir ........................ 51 3.5 L’évolution de la dépense totale sur moyenne période ........ 51 3.6 L’analyse de la performance ................................................ 52
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 11 -->
 
 ## Introduction
 
@@ -169,12 +160,10 @@ Elle se compose de quatre programmes qui peuvent être regroupés comme suit :
 [^5]: 5 i.e. les personnels de la DGAFP. 6 Hors transferts d’ETPT en gestion et mouvement d’ETPT en loi de finances rectificative. 7 Le programme 218 comprend les crédits des directions et services suivants : cabinets ministériels, secrétariat général, directions en charge de missions transversales
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 (direction du budget, direction générale de l’administration et de la fonction publique, agence pour l'informatique financière de l'État, centre interministériel de services informatiques relatifs aux ressources humaines, direction des achats de l’État), l’inspection générale des finances (IGF), la délégation interministérielle à la transformation publiques (DITP), le contrôle général économique et financier (CGEFi) et plusieurs autres directions et entités : direction des affaires juridiques (DAJ) à laquelle est désormais rattachée la mission d’appui au patrimoine immatériel de l’État (mission APIE), service commun des laboratoires (SCL), autorité nationale  des jeux (ANJ, créée le 1er janvier 2020 en remplacement de l’ARJEL), haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’État (APIE), TRACFIN, mission interministérielle de coordination anti-fraude (MICAF, qui succède à la DNLF), médiateur des ministères économiques et financiers. Sont également inscrits sur ce programme, depuis 2017, les effectifs et les crédits de l’agence française anti-corruption (AFA) créée par la loi n° 2016-1691 du 9 décembre 2016.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 13 -->
 
 <!-- tableau id=p013-t232 pages=13 -->
 - **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2020 par programme
@@ -191,7 +180,6 @@ Elle se compose de quatre programmes qui peuvent être regroupés comme suit :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -212,7 +200,6 @@ Au sein du programme 156, la baisse sensible des dépenses de personnel (- 78,8 
 À l’inverse, la stabilité des CP du programme 302 résulte de la hausse des dépenses de personnel (+ 25,3 M€) compensée pour l’essentiel par la baisse des dépenses d’intervention (- 19,6 M€) et d’investissement (- 3,6 M€). Contrairement aux exercices précédents, la hausse des dépenses de personnel de la Douane est due à une évolution tendancielle, portée par la mise en œuvre d’un protocole de revalorisation de certaines primes. Elle n’a pas pour origine celle de son schéma d’emplois, celui-ci étant prévu en baisse de 93 ETP. Cette baisse du schéma d’emploi met fin à une hausse amorcée en 2015, du fait des moyens supplémentaires accordés dans le cadre des plans de lutte contre le terrorisme (PLAT), démarrés fin 2015 (moindre suppression de 70 postes de douaniers supplémentaires en 2015 puis création de 500 sur chacun des exercices 2016 et 2017) et de la préparation de la sortie du Royaume-Uni de l’Union européenne (Brexit), qui avait contribué à une hausse du schéma d’emploi de 200 ETP en LFI pour 2018 et de 250 ETP en LFI pour 20198.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 15 -->
 
 La hausse de 34,4 M€ des CP du programme 218 résulte principalement d’une hausse des dépenses d’investissement (+ 14 M€), par nature moins pérennes que les dépenses de personnel (+ 9,9 M€) et de fonctionnement (+ 10,4 M€). La hausse des CP du programme 148 (+ 4,4 M€) est, quant à elle, presque intégralement due à une hausse des crédits de fonctionnement (+ 4,3 M€).
 
@@ -229,7 +216,6 @@ Sur ce total, les reports de crédits de l’année 201910 représentent 95,5 M�
 [^8]: 8 À cette hausse en 2019 du schéma d’emploi de 250 ETP pour faire face aux conséquences du Brexit se sont ajoutés cette même année une centaine d’ETP issus de réaffectations permises par la réorganisation territoriale et la dématérialisation des procédures. 9 Les trois premières lois de finances rectificatives pour 2020 n’ont pas modifié les crédits de la mission. 10 Article 15 de la loi organique des lois de finances du 1er août 2001. Le report de crédits ne peut majorer de plus de 3 % les crédits initiaux votés en LFI. 11 Pour 100,5 M€ d’AE.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 -29,9 M€ au profit du programme 156 correspondant plus particulièrement au financement d’opérations décalées du fait de la concertation sur le nouveau réseau de proximité12 ; - 24,3 M€ au profit du programme 218 dans le cadre de sa gestion des fonds de transformation ministérielle, de « Transition numérique » de la direction interministérielle de la transformation publique (DITP) et du fonds de concours relatif au projet d’investissement d’avenir (PIA).
 
@@ -238,7 +224,6 @@ Il est à noter que 15 M€ (en AE/CP) ont été virés du programme 156, le 17 
 [^12]: 12 Dépenses immobilières et d’aménagement, d’amélioration des conditions de vie au travail, de désamiantage, de déploiement du télétravail, de modernisation du réseau de téléphonie. 13 Ces mouvements sont permis par l’article 12 de la LOLF, qui autorise les virements modifiant la répartition de crédits entre programmes d’un même ministère, dans la limite de 2 % des crédits ouverts par la loi de finances de l'année pour chacun des programmes concernés. Le Fonds ayant été doté de 750 M€ de crédits (en AE comme en CP) par la loi n° 2020-289 du 23 mars 2020 de finances rectificative pour 2020, cette limite a été respectée.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 17 -->
 
 ###### Graphique n° 3 : de la LFI à l’exécution (CP, en M€)
 
@@ -249,7 +234,6 @@ Le taux de mise en réserve des crédits hors titre 2, appliqué à l’assiette
 [^14]: 14 Crédits du Grand Plan d’Investissement, supprimés en 2021. 15 Le taux de mise en réserve des crédits de titre 2 a été maintenu à 0,5 %. 16 Circulaire 1BE-19-3842 (NOR CPAB1933059C du 12 décembre 2019 relative au lancement de la gestion budgétaire 2020 et mise en place de la réserve de précaution). 17 Circulaire 1BE-20-3927 (NOR CCPB2030099C du 10 novembre 2020.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Tous les programmes de la mission GFPRH sont concernés par ce taux de mise en réserve de 4 %, excepté le programme 15618. Le contrat de transformation signé le 16 mars 2020 par la DGFiP lui a en effet permis d’obtenir un taux de mise en réserve des crédits « hors titre 2 » de 3 % et d’alléger le cycle de conférences budgétaires infra-annuelles. Les facilités offertes par le contrat de transformation en matière de fongibilité asymétrique ont également permis à la DGFiP de transférer 49,1 M€ de CP du titre 2 vers des dépenses hors titre 2.
 
@@ -262,7 +246,6 @@ En fin de gestion, les crédits non consommés de la mission s’élèvent à 20
 [^18]: 18 À noter que le responsable du programme 148 a choisi de compenser sur ses ressources le maintien d’un niveau de mise en réserve de 3 % pour les subventions versées à ses opérateurs, l’ENA et les IRA. 19 En hors titre 2, 15 M€ pour le programme 218 et 13,2 M€ pour la programme 302. En titre 2, 9,7 M€ sur le programme 302.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 19 -->
 
 ###### Graphique n° 4 : évolution hors coût des loyers budgétaires des crédits de la mission GFPRH entre 2016 et 2021* (CP, en M€)
 
@@ -301,7 +284,6 @@ Le financement de nombreux projets et opérations (cf. infra) ayant dû être re
 [^20]: 20 55,9 M€ pour l’année 2017, 93,4 M€ pour l’année 2018, 142,2 M€ pour l’année 2019. 21 102,2 M€ en AE et 95,3 M€ en CP de 2019 pour 2020, 62 M€ en AE et 51,8 M€ en CP de 2018 pour 2019.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### 1.3 Analyse de l’évolution de la dépense et de ses composantes
 
@@ -312,7 +294,6 @@ La dépense exécutée en 2020 (10,23 Md€) a été inférieure de 444,8 M€ �
 [^22]: 22 Les reports de CP du programme 302 sur 2021 n’ont pas été déplafonnés, dans le double objectif de mettre fin au niveau élevé de reports constaté chaque année sur ce programme et de redimensionner les crédits ouverts aux capacités constatées de consommation ces dernières années, notamment sur les moyens de surveillance et les crédits d’intervention. 23 Retraitée de la réforme des loyers budgétaires, cette baisse est de 98,6 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 21 -->
 
 La diminution du montant des dépenses exécutées caractérise la mission depuis plusieurs années, à l’exception de 2017. Compte tenu de son poids, la baisse constatée résulte, pour l’essentiel, de la capacité du programme 156 (74,1 % des CP consommés), et donc de la DGFiP, à absorber l’accroissement de la contrainte budgétaire pesant sur la mission, dans un contexte où le programme 302 (15,2 % des CP consommés), celui de la DGDDI, bénéficie d’une stabilisation de ses moyens budgétaires, après plusieurs années de consolidation, en raison de sa participation à la lutte contre la menace terroriste et à la mise en œuvre du Brexit.
 
@@ -321,7 +302,6 @@ La diminution du montant des dépenses exécutées caractérise la mission depui
 Source : Cour des comptes
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 D’une manière générale, compte tenu du poids des dépenses de personnel au sein de la mission, les écarts entre AE programmées et consommées sont généralement limités.
 
@@ -332,7 +312,6 @@ Pour autant, en 2020, les AE consommées ont été inférieures de 187,8 M€ au
 Source : Cour des comptes
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 23 -->
 
 La dépense exécutée en CP en 2020 (10,23 Md€) a été inférieure de 217,8 M€ à la prévision, soit un écart de 2,1 %. Cet écart est une constante de la mission depuis 2015, hormis 2017, mais il s’accroît significativement en 2020, comme le montre le graphique ci-après.
 
@@ -347,7 +326,6 @@ Source : Cour des comptes
 [^24]: 24 Hors prise en compte de la réforme des loyers budgétaires dont le montant exécuté s’élevait en 2019 à 346,2 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La mission est caractérisée par l’importance des dépenses de personnel qui représentent, en 2020, 82,8 % des CP consommés, proportion stable depuis plusieurs exercices. Elle est également au cœur de la transformation numérique de l’État et les dépenses informatiques, malgré leurs montants beaucoup plus modestes, répondent à des enjeux significatifs (cf. infra).
 
@@ -362,7 +340,6 @@ Pour ce qui concerne la DGDDI, la part des dépenses consacrées aux investissem
 Les budgets informatiques des programmes 218 et 148 ont une forte dimension interministérielle. Celui du programme 218 finance, entre autre, le système d’information (SI) RenoiRH utilisé par un nombre croissant d’administrations, le futur SI des achats de l’État ou encore Chorus. Celui du programme 148 finance notamment Place de l’emploi public, outil de mise en ligne de l’ensemble des offres d’emplois public et Mentor, future plateforme de formation en ligne sur le périmètre de l’État qui devrait couvrir les premiers ministères d’ici à fin 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 25 -->
 
 <!-- tableau id=p025-t156 pages=25 -->
 |  |
@@ -375,7 +352,6 @@ En 2020, l’exécution des dépenses hors titre 2 a été inférieure de 5,3 % 
 [^25]: 25 C’est notamment le cas de Mentor, très dépendant de financements du FTAP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : dépenses 2015-2020 de la mission par titre (CP en M€)
 
@@ -392,7 +368,6 @@ Les dépenses de personnel effectives, comme le montre le graphique ci-après, s
 Depuis 2015, hormis 2017 qui avait été marquée par une hausse sous l’effet de l’augmentation du point d’indice et de la mise en œuvre du protocole « parcours professionnels, carrières et rémunérations » (PPCR), les dépenses de personnel sont orientées à la baisse.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 27 -->
 
 La diminution enregistrée en 2020, supérieure à celle constatée en 2019 (- 0,8 %), reste inférieure à celles de 2015 et 2016 (- 1,4 % sur chaque exercice). Dans un contexte d’absence de mesure générale de revalorisation des traitements et de stabilité du taux de cotisation au CAS Pensions, cette baisse est presque entièrement due à la sous-exécution des dépenses du titre 2 du programme 156 (cf. infra).
 
@@ -440,7 +415,6 @@ En exécution, la baisse des dépenses de personnel de la mission par rapport à
 Sur le programme 156, les dépenses de personnel exécutées sont en baisse de 1,5 %, soit 100,1 M€, par rapport à 2019 et de 82,3 M€, soit 1,2 %, par rapport à la programmation initiale. Cette sous-exécution est principalement due à un schéma d’emploi à nouveau en baisse, dont l’exécution a été plus importante que prévue (cf. infra) et à l’accentuation d’un glissement vieillesse-technicité (GVT) solde négatif26. De plus, le financement d’évènements exceptionnels27 a été bien moindre que prévu (49,3 M€ exécutés contre 71 M€ programmés) notamment du fait de la crise sanitaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Sur le programme 302, les crédits consommés du titre 2 enregistrent une hausse de 1,4 % en 2020 (contre 1,2 % en 2019), soit 16,9 M€. Celle-ci résulte essentiellement de l’évolution tendancielle de la dépense (+ 25,3 M€ en LFI pour 2020, soit + 2 % par rapport à la LFI pour 2019), conséquence notamment de la mise en œuvre du protocole d’accord de négociation du 17 mai 201928 (15,7 M€). Elle est compensée par des recrutements plus tardifs du fait des reports de concours pour cause de crise sanitaire, ainsi que par une baisse des indemnités versées au titre des heures de nuit et jours fériés, inférieures à la prévision. Les économies liées à la baisse du schéma d’emploi plus importante que prévue (cf. infra) ont permis de financer certaines dépenses supplémentaires liées à la « prime Covid » instaurée à destination des personnels. Au final, les dépenses de personnel exécutées par le programme 302 sont inférieures à la programmation à hauteur de 1,85 % (23,5 M€).
 
@@ -449,7 +423,6 @@ Sur le programme 218, les dépenses de personnel programmées en LFI pour 2020 s
 [^26]: 26 Le glissement vieillesse technicité négatif, soit le tassement de la masse salariale due au départ d’une population au salaire plus élevé que celle qui la remplace, est supérieur au glissement vieillesse technicité positif, correspondant à l’augmentation de la rémunération individuelle de l’ensemble de la population considérée. 27 Rachat de compte épargne-temps, indemnités diverses, retenues pour grèves, contrats saisonniers etc. 28 Revalorisation de l'allocation complémentaire de fonction (branche opérations commerciales), de l'indemnité de risque (branche surveillance) ainsi qu'une augmentation de la rémunération des heures de nuit et du travail effectué les dimanches et jours fériés.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 29 -->
 
 ###### 1.3.2.2 Une diminution des ETP supérieure au schéma d’emploi programmé
 
@@ -475,7 +448,6 @@ En 2019, l’écart constaté sur le programme 156, au demeurant faible (73 ETP 
 Sur le programme 302, le dépassement de la baisse prévue par le schéma d’emploi (- 168 ETP en exécution pour - 93 ETP en programmation) est finalement conforme aux évolutions du schéma d’emploi réalisées en cours d’exécution. Lors de l’établissement du document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP) en janvier 2020, soit après le vote de la LFI pour 2020, la
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 DGDDI a obtenu que soient soustraits de son schéma d’emploi pour 2020 les 30 ETP qu’elle n’avait pas réussi à recruter en 2019, le ramenant ainsi à - 63 ETP. En mars 2020, il a été décidé de reporter le recrutement des 100 derniers ETP prévus dans le cadre du Brexit, ce dernier étant repoussé de courant 2020 au 1er janvier 2021. L’exécution est donc supérieure de 5 ETP à la cible corrigée de - 163 ETP.
 
@@ -513,7 +485,6 @@ Source : Cour des comptes
 Néanmoins, la Cour estime que les mesures prises pour assurer l’évolution à la hausse ou à la baisse des ETP ne sont pas présentées de manière satisfaisante dans les documents budgétaires accompagnant le projet de loi de finances.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 31 -->
 
 Dans la période récente, les augmentations d’ETP dont a bénéficié la Douane au titre du PLAT et du Brexit n’étaient pas suffisamment documentées. Il en est de même à la DGFiP pour les réductions d’emplois au titre de la mise en œuvre du prélèvement à la source (PAS). La préservation, par rapport au schéma d’emploi tendanciel, de 500 ETP de la DGFiP en 2017 et 2018 afin de préparer la mise en œuvre du prélèvement à la source, avait quant à elle été documentée29.
 
@@ -528,7 +499,6 @@ Dans les NEB portant sur les exercices 2015 à 2018, la Cour recommandait une mi
 [^29]: 29 Annexe n° 15a du rapport général n° 108 (2017-2018) fait au nom de la commission des finances du Sénat sur le projet de loi de finances pour 2018, déposé le 23 novembre 2017.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : plafond d’emplois et exécution (en ETPT pour la mission)
 
@@ -543,7 +513,6 @@ La Cour, qui constate les progrès du MEFR sur ce sujet, considère que ce derni
 [^30]: 30 Le taux est mesuré comme suit : le plafond des autorisations d’emplois de la loi de finances initiale est rapporté à la consommation des emplois constatée dans la loi de règlement, corrigée de l’incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 33 -->
 
 ##### 1.3.3 Les dépenses de fonctionnement
 
@@ -558,7 +527,6 @@ Sur le programme 302, les dépenses de fonctionnement s’élevaient à 171 M€
 [^31]: 31 Nouveau réseau de proximité, cible d’équipement des agents pour le télétravail etc. 32 Frais de déplacement, d’affranchissement, de formation etc. 33 2 M€ pour l’acquisition de masques au profit des unités de surveillance, 0,84 M€ de surcoût des contrats d’entretien, 1,16 M€ pour effectuer un nouveau test de la frontière douanière intelligente en prévision du Brexit, 1 M€ pour une campagne de communication sur le Brexit tournée vers les opérateurs économiques.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Sur le programme 218, les dépenses exécutées se sont élevées à 364,6 M€, en baisse de 8,5 M€ par rapport à 2019. Elles sont cependant supérieures de 3,1 % à la dotation en LFI, soit 11 M€ (contre 8,7 % soit 29,9 M€ en 2019). Les dépenses exceptionnelles liées à la crise Covid (+14,8 M€)34 étant presque intégralement compensées par les économies réalisées (14,5 M€)35, cet écart apparaît largement dû, comme relevé en 2019, à la comptabilisation en exécution de certaines dépenses informatiques, initialement programmées sur le titre 5, sur le titre 3.
 
@@ -571,7 +539,6 @@ Les dépenses d’investissement exécutées s’élèvent à 121,3 M€, soit 1
 [^34]: 34 6,2 M€ de prestations de communication, 3,5 M€ en matière d’hygiène et de sécurité, 3,4 M€ de support immobilier et logistique, 1,65 M€ d’accompagnement du changement, 0,1 M€ de dépenses d’expertise et de contrôle. 35 10,2 M€ d’action sociale (tourisme social, restauration locale, protection sociale complémentaire), 3,6 M€ de frais de déplacement, 0,7 M€ de déplacement. 36 Le programme 148 indique que la création de la nouvelle tranche et la revalorisation du barème n’ont pas porté pleinement leurs effets en 2020 en raison du contexte sanitaire. Toutefois, une dynamique positive a été constatée au dernier trimestre 2020 avec une exécution supérieure de 70 % à celle constatée au dernier trimestre 2019. 37 + 2 M€ en CP sur l’activité chèques vacances, correspondant à la mesure exceptionnelle de 100 € instaurée par la circulaire du 7 août 2020 (+ 4,9 M€) pour compenser une sous-consommation lors du 1er semestre 2020, + 2,4 M€ sur l’activité logement correspondant à la relance des réservations auprès de bailleurs sociaux en Ile-de-France, zone géographique immobilière à forte tension.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 35 -->
 
 2019, elles sont en hausse de 13,9 M€ pour les AE et de 16,4 M€ pour les CP. Cette hausse est portée par l’ensemble des programmes et en particulier le 156 (+ 7,4 M€ en CP) et le 302 (+ 5,9 M€ en CP).
 
@@ -590,7 +557,6 @@ Les crédits du titre 5 du programme 156 sont, eux aussi, en forte augmentation 
 [^38]: 38 Notamment la rénovation de l’immeuble Vincent Auriol (13 M€ en AE et 3 M€ en CP).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Pour le programme 302, les 8,1 M€ de crédits du titre 5 non utilisés (CP) seraient liés au ralentissement du cadencement de certains paiements pour les vedettes garde-côtes du fait de la crise sanitaire39, alors qu’un dégel significatif d’AE a été obtenu pour financer l’acquisition de matériels40.
 
@@ -603,7 +569,6 @@ Les dépenses d’intervention exécutées en 2020 s’élèvent à 99,2 M€, s
 [^39]: 39 Avec même un arrêt des prestations du fournisseur lors du premier confinement. 40 25 M€ d’AE ont été dégelés en fin de gestion de la réserve de crédits hors titre 2 du programme 302 pour financer l’acquisition de véhicules et d’une vedette. 41 Les services du responsable du programme 218 indiquent que c’est notamment le cas des crédits du FTM, prioritairement consacrés au financement d’investissement mais qui peuvent, comme c’est particulièrement le cas en 2020, financer des dépenses de maintenance de l’existant.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 37 -->
 
 <!-- tableau id=p037-t156 pages=37 -->
 |  |
@@ -637,7 +602,6 @@ En 2019, seuls deux tiers des crédits destinés à soutenir le réseau des déb
 [^42]: 42 Pour 2021, les crédits du programme 302 relatifs à l’action n° 8 « Soutien au réseau des débitants de tabac » ont été abaissés à 86,5 M€ en AE et CP, montant proche du niveau d’exécution pour l’année 2020.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -668,7 +632,6 @@ L’état des engagements non couverts par des paiements en fin d’exercice a a
 En 2020 comme en 2019, les nouveaux engagements de la DGFiP expliquent une grande part de la hausse des restes à payer entre 2019 et 2020. L’essentiel de cette hausse (93,5 %), soit 80,6 M€, résultent de nouveaux marchés passés sur le programme 156 pour des projets informatiques prévus par le nouveau COM ou pour des contrats liés à la gestion de la crise sanitaire. L’augmentation de plus de 8 M€ des restes à payer du programme 302 provient, d’après la DGDDI, d’engagements tardifs dont le rythme d’exécution a été affecté par la situation sanitaire.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 39 -->
 
 <!-- tableau id=p039-t244 pages=39 -->
 - **Titre** : Tableau n° 4 : restes à payer en fin d’exercice (en M€)
@@ -691,7 +654,6 @@ En 2020 comme en 2019, les nouveaux engagements de la DGFiP expliquent une grand
 [^43]: 43 86,6 M€ de dépenses supplémentaires contre 96 M€ de moindres dépenses.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME44
 
@@ -714,7 +676,6 @@ Le PAS marque la fin des tâches matérielles liées à l’encaissement et à l
 [^44]: 44 Hors aspects liés à la crise sanitaire évoqués dans la 1ère partie de la NEB. 45 Représentant un montant de l’ordre de 80 Md€.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 41 -->
 
 Par ailleurs, les travaux de gestion des contrats de mensualisation de l’IR, réalisés par les centres prélèvement services (CPS) ont diminué. Ces centres enregistrent une forte baisse de leur activité compte tenu de la suppression de la mensualisation, les échéanciers mensuels ou trimestriels avec paiement par prélèvement constituant désormais la règle et portant uniquement sur les revenus sans collecteur. Ont aussi diminué les demandes de délai de paiement et de remise gracieuse pour le solde de l’IR, compte tenu du paiement de l’impôt au moment de la perception des revenus et de la possibilité de modulation des prélèvements à la source. Ces demandes de délais de paiement au titre de l’IR étaient précédemment de l’ordre de 350 000 par an.
 
@@ -729,7 +690,6 @@ Dans le cadre de ses échanges avec la Cour, la DGFiP a indiqué que le solde ne
 [^46]: 46 Ces travaux étaient cependant d’ores et déjà très largement automatisés. 47 ACOSS : agence comptable des organismes de sécurité sociale.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### 2.1.2 L’adaptation du réseau territorial
 
@@ -769,7 +729,6 @@ Si la démarche ASR a permis de relancer une dynamique de rationalisation, elle 
 [^48]: 48 Auxquelles il faut ajouter une présence ponctuelle dans 400 lieux tiers (maisons de services au public, permanence en mairie). 49 Cour des comptes, La DGFiP dix ans après la fusion, Rapport public thématique, juin 2018.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 43 -->
 
 Le ministre de l’action et des comptes publics a lancé en juin 2019, une nouvelle démarche pluriannuelle, dénommée nouveau réseau de proximité, se substituant à la démarche ASR et dont la première vague opérationnelle de réorganisation des services doit débuter en 2021. Ce premier exercice devrait voir la fermeture de 430 postes comptables avec pour contrepartie la présence de la DGFiP dans 3 000 communes.
 
@@ -786,7 +745,6 @@ Les effectifs de la Douane ont fortement augmenté depuis 2015 (+ 5 %) sous l’
 [^50]: 50 Ainsi, en Haute-Loire, les fermetures de trésoreries envisagées pour 2017 dépendaient davantage des projections de départs en retraite et de l’influence estimée des élus locaux concernés que de facteurs objectifs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : évolution de l’exécution du plafond d’emploi du programme 302 (ETPT)
 
@@ -823,7 +781,6 @@ Les effets des PLAT 1 et 2 sur le schéma d’emploi de la Douane, une hausse de
 Par ailleurs, pour faire face aux conséquences du Brexit, la DGDDI a obtenu 700 ETP supplémentaires à compter de 2018. 250 emplois ont été effectivement pourvus la première année puis 350 en 2019 ; 250 par hausse du schéma d’emploi et 100 par réaffectation (cf. 1.1). Les 100 ETP prévus pour 2020 ont été décalés en 2021 du fait du report du Brexit au 1er janvier 2021. Ces emplois supplémentaires, comme le rappelait la note d’analyse de l’exécution budgétaire de la mission pour 2019, ne sont que partiellement pourvus par des recrutements nets. Le reliquat provient de moindres suppressions d’ETP ou de redéploiements.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 45 -->
 
 ##### 2.2.2 Un contrat de transformation pour la douane de demain
 
@@ -842,7 +799,6 @@ Au sein de ce programme, 43,6 % des crédits consommés en AE et CP, soit presqu
 [^51]: 51 Au total 11 impositions seront transférées à la DGFiP entre 2019 et 2024. Parmi celles-ci, figurent la TGAP (en 2019 et 2020), la TVA sur les produits pétroliers (en 2021), les accises sur le tabacs et alcools (en 2024) ainsi que la TICPE (en 2024). 52 Article modifié par l’article 161 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 qui a jouté la TICPE aux impôts transférés à la DGFiP. 53 Données de l’année 2019.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Le système d’information RenoiRH développé et maintenu par le CISIRH accueille un nombre croissant d’administrations, le périmètre ayant été élargi en 2020 aux personnels non enseignants du ministère de l’Éducation nationale et à ceux de la Cour des comptes. Des travaux sont en cours impliquant les service du responsable du programme 218, le CISIRH et l’ensemble de ses utilisateurs pour faire évoluer un modèle de financement reposant encore aujourd’hui uniquement sur les crédits du programme 21854. Quant à la maîtrise d’ouvrage de la montée en version du système d’information financière Chorus, la Mission 2025, qui doit définir et planifier celle-ci, a cette année encore repoussé ses conclusions. Cette absence d’orientations stratégiques reporte le remplacement de l’outil Chorus et augmente son coût de maintenance55.
 
@@ -857,14 +813,12 @@ Le programme 148 permet à la DGAFP de mettre en œuvre des politiques à forts 
 [^54]: 54 Le CISIRH représente un coût annuel d’environ 15 M€. Il bénéficie de 4 ETPT mis à disposition par le ministère de l’Éducation nationale pour suivre le déploiement du SI RenoiRH sur ce nouveau périmètre. 55 Selon les informations communiquées, la mise à jour du socle technique de Chorus coûte 5 M€ par an, un montant qui pourrait monter à 8 M€ en cas de nécessité de maintenance renforcée face à l’obsolescence de l’outil.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 47 -->
 
 Le programme 148 ne fait toutefois pas peser de risques budgétaires significatifs ou particuliers. Il ne fera plus partie de la mission Gestion des finances publiques et des ressources humaines à compter de l’exercice budgétaire 2021, à la suite du remaniement ministériel du 8 juillet 2020 créant le ministère de la transformation et de la fonction publiques 56.
 
 [^56]: 56 Il est rattaché à la mission Transformation et fonction publique.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 # 3 MOYENS CONSACRES PAR L’ETAT A LA POLITIQUE DE GESTION DES FINANCES PUBLIQUE ET DES RESSOURCES HUMAINES
 
@@ -879,7 +833,6 @@ La seconde (DF n° 730225) a été créée et rattachée au programme 302 en 201
 En conséquence, le coût global de ces dépenses fiscales a connu une augmentation significative entre 2017 et 2020, passant de 59 M€ à 176 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 49 -->
 
 <!-- tableau id=p049-t217 pages=49 -->
 - **Titre** : Tableau n° 5 : coût budgétaire des dépenses fiscales rattachées à la mission (M€)
@@ -901,7 +854,6 @@ Aucune taxe affectée n’est rattachée à la mission.
 [^57]: 57 La DF 730225 Exclusion de la TVA des marges commerciales postérieures à la fabrication ou à l'importation des tabacs manufacturés, a été renuméroté DF 710109 et renommé Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion en 2020.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Au sein de la mission, le financement des opérateurs est concentré sur le programme 148, sur lequel sont financés l’ENA et les cinq IRA au titre de la formation initiale et de la formation continue interministérielle.
 
@@ -934,7 +886,6 @@ L’année 2019 était pour le ministère de l’Intérieur la dernière année 
 [^58]: 58 Formation des élèves attachés sur douze mois mais avec placement dans leur future affectation au cours des quatre derniers mois, permettant à l’IRA de ne rémunérer leurs élèves que sur huit mois au lieu de douze.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 51 -->
 
 La DGAFP précise également que des concours directs ont été ouverts par l’Office français de protection des réfugiés et apatrides (OFPRA) à l’occasion de l’intégration du corps des officiers de protection OFPRA dans le corps interministériel à gestion ministérielle (CIGeM) des attachés d’administration de l’État, en raison des missions spécifiques dont ils sont investis. Enfin, le Conseil d’État a été autorisé à titre dérogatoire à organiser en 2020 un recrutement spécifique pour répondre aux besoins de la Cour nationale du droit d’asile (CNDA) et faire face à la crise migratoire avec une réactivité suffisante.
 
@@ -953,7 +904,6 @@ Les programmes 218 et 302 bénéficient en 2020 de financements provenant de PIA
 La dépense totale est composée à hauteur de 98,4 % de crédits budgétaires. En l’absence de taxes affectées et de fonds sans personnalité juridique, seules deux dépenses fiscales complètent les crédits budgétaires et pour un montant de 166 M€. La dépense totale représente donc 10,4 Md€ en 2020, soit un montant légèrement inférieur à celui de 2019 (10,48 Md€). À l’exception de 2017, les dépenses baissent chaque année.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : dépense budgétaire, extrabudgétaire et fiscale 2014-2020 (Md€)
 
@@ -988,14 +938,12 @@ Les travaux d’harmonisation menés ont conduit à unifier, dès le PAP 2018, l
 [^59]: 59 Coûts de collecte des recettes, l’efficacité du recouvrement fiscal et le civisme fiscal des entreprises. 60 Cour des comptes, Recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances, référé, 19 juillet 2017.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 53 -->
 
 La DGFiP et DGDDI ont travaillé ensemble sur l’indicateur mesurant le civisme fiscal des entreprises. Ce travail conjoint a abouti en 2019 à l’inscription, dans le PAP 2020 de la mission, d’un nouvel indicateur au sein du programme 302, « taux de recouvrement dans l’année des créances non contentieuses des professionnels », en remplacement de l’indicateur « indice de civisme fiscal ». Son mode de calcul a évolué pour se rapprocher de celui de l’indicateur miroir au sein du programme 156 (cf. tableau ci-dessous), « taux brut de recouvrement des impôts des professionnels (hors CF61) », remonté au niveau de la mission, sans toutefois converger totalement.
 
 [^61]: 61 CF : contrôle fiscal.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t194 pages=54 -->
 - **Titre** : Tableau n° 7 : état de l’harmonisation en matière de civisme fiscal
@@ -1013,7 +961,6 @@ La DGFiP et DGDDI ont travaillé ensemble sur l’indicateur mesurant le civisme
 Le calcul de l’indicateur de la DGDDI inclut à présent, comme pour celui de la DGFiP, les restes à recouvrer. À la différence de ce dernier, il fait cependant intervenir au dénominateur des admissions en non-valeur (restes à recouvrer admis en décharge) et au numérateur.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 55 -->
 
 Le MEFR estime que la mise en place d’un indicateur de recouvrement commun au niveau de la mission doit s'apprécier au regard du calendrier du transfert du recouvrement de taxes de la DGDDI vers la DGFiP qui s’étale sur la période 2020-2024. Pour la Cour, ce mouvement incite au contraire à achever la convergence des indicateurs.
 
@@ -1030,14 +977,12 @@ Pour le programme 156, les indicateurs et leurs résultats inspirent ou accompag
 [^62]: 62 « Taux brut de recouvrement des prélèvements sur les revenus 2019 des particuliers en mode Prélèvement À la Source », et « Taux brut de recouvrement des impôts des particuliers non prélevés à la source (hors contrôle fiscal) ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Pour le programme 302, les indicateurs figurant au sein du PAP sont alignés sur les missions stratégiques de la DGDDI :  lutte contre la fraude et protection des entreprises et des consommateurs, soutien des entreprises à l’international, collecte et contrôle en matière douanière et fiscale. Ils servent d’appui à la note de cadrage unique (NCU) annuelle, orientation stratégique pour les services douaniers et aux plans d’action annuels et pluriannuels. Leur suivi et leur analyse alimentent les dialogues de gestion. Des monographies thématiques (action économique, dédouanement, lutte contre la fraude etc.) sont établies pour chaque direction interrégionale et chaque service à compétence nationale au titre de l’évaluation de la performance. L’analyse des PAP et des RAP montre que les indicateurs s’adaptent dans leurs modalités de calcul ou leur assiette, selon l’évolution des missions et des priorités de la DGDDI. Dans le PAP 2020 l’indicateur « taux de dématérialisation du dédouanement » est remplacé par l’indicateur « taux de dématérialisation des formalités déclaratives », champ plus large en phase avec l’objectif gouvernemental de dématérialisation des formalités au sein des services publics. Les indicateurs évoluent également avec l’atteinte de leur cible ; l’indicateur « part des opérations du commerce extérieur bénéficiant de la certification douanière européenne d’opérateur économique agréé », atteignant un plafond dix ans après la création de la certification, est remplacé par l’indicateur « taux de demande de rescrits dans les délais réglementaires », application par la DGDDI des dispositions de la loi ESSOC. L’indicateur « Nombre d'organisations criminelles démantelées par la douane judiciaire » devient « Nombre d'organisations criminelles entravées par les services d’enquête douaniers » pour tenir compte de la création du service d’enquête judiciaire des finances (SEJF) et de l’impact de la Direction nationale du renseignement des enquêtes douanières.
 
 Pour le programme 218, les indicateurs sont utilisés à des fins stratégiques comme le baromètre des fonctions supports sur le temps long. À ce titre, les objectifs et indicateurs associés n’ont pas évolué depuis la LFI  2016, et rendent compte de la performance du service rendu pour les trois grands objectifs assignés à ce programme de conduite et pilotage des politiques économiques et financières : amélioration de l’information du Parlement et de la qualité des services rendus aux administrations ; amélioration des conditions d’emploi des personnels ; maîtrise du coût des fonction support. À titre d’exemple, l’indicateur 1.1 mesurant la qualité des objectifs, des indicateurs et de la justification au premier euro des programmes du budget de l’État a alimenté les réflexions conduites dans le cadre du chantier transversal Action Publique 2022 sur la gestion budgétaire et comptable. Les résultats de l’indicateur 3.5 calculant le ratio d’efficience de la gestion immobilière ont contribué à l’élaboration du schéma pluriannuel de stratégie immobilière (SPSI) 2019-2023 des bâtiments d’administration centrale de Bercy, dont l’un des axes prioritaires vise à optimiser les surfaces occupées par les services.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 57 -->
 
 Le programme 148 « Fonction publique » ne contient également, conformément à ses objectifs, que des indicateurs stratégiques représentatifs des enjeux portés par la DGAFP de simplification et de garantie de la transparence et de l’équité du cadre de gestion des agents publics. À ce titre, ces indicateurs sont relativement stables depuis le PLF 2015, la mise en œuvre de nouvelles dispositions au profit de la fonction publique modifiant les données mesurées sans en changer le fond. Ainsi le sous-indicateur « part des corps de fonctionnaires de l'État régis par des dispositions statutaires et indiciaires harmonisées »63, mis en place dans le contexte du parcours professionnels, carrières et rémunérations (PPCR) et de l’harmonisation des statuts, a été supprimé du fait de la publication au 1er janvier 2019 de la quasi-totalité des textes réglementaires portant transposition du protocole PPCR. La DGAFP en conclut que la proportion de corps relevant de dispositions statutaires et réglementaires harmonisées devrait rester sensiblement la même au cours des prochaines années.
 
@@ -1046,7 +991,6 @@ En 2020 la Cour relève à nouveau qu’au sein de l’objectif n°2, « Optimis
 [^63]: 63 Indicateur 1.2 « Nombre de corps de fonctionnaires relevant de l'État ou des établissements publics administratifs après des mesures de fusion ou de mise en extinction - ou par un alignement sur des dispositions statutaires communes » de l’objectif 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### 3.6.2.2 Utilisation opérationnelle
 
@@ -1063,7 +1007,6 @@ Pour le programme 302, les indicateurs sont suivis au travers de tableaux de bor
 Ce suivi régulier permet à la DGDDI d’assurer le pilotage de l’activité et de la performance et d’orienter l’action des services, en suivant notamment l’évolution des tendances de long terme. Ce suivi s’est révélé très utile dans le contexte de la Covid, qui a conduit à la mise en place de tableau de bord ad hoc afin d’analyser les conséquences de la crise sur les différents domaines d’activité de la DGDDI.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 59 -->
 
 ##### Annexe n° 1 : Liste des publications récentes de la Cour
 

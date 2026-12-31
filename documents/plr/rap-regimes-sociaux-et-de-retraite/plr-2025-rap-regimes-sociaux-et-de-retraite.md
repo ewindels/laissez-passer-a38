@@ -134,7 +134,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Régimes sociaux et de retraite
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -161,7 +160,6 @@ La Mission RSR compense, par crédits budgétaires, le régime général de la s
 L’État doit cependant s’assurer de la bonne gestion des différents dispositifs et régimes et veiller à ce qu’un service de qualité soit rendu à leurs bénéficiaires, au meilleur coût pour la collectivité nationale qui les finance majoritairement. Les conventions d’objectifs et des gestion (COG) contractées entre l’État et les organismes permettent notamment, via les cadrages financiers, de programmer et d’optimiser les dépenses de fonctionnement.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 À ce titre, les indicateurs de performance de la mission sont également destinés à mesurer l’efficience des organismes en charge de la gestion de ces régimes. En particulier, un indicateur de mission retrace l’évolution du coût d’une primo-liquidation dans les quatre principaux régimes de la mission (SNCF, RATP, marins et mines).
 
@@ -198,12 +196,10 @@ L’indicateur est calculé, abstraction faite du changement de calcul pour la C
 ##### Le coût unitaire moyen d’une primo-liquidation s’établit à 419 € en 2025, soit un niveau relativement stable par rapport aux données 2024 (417 €). S’agissant d’un indicateur rapportant les moyens consacrés au processus de
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 primo-liquidation, au nombre de ces dernières, il est directement corrélé au nombre de départs annuels et à l’ajustement des moyens afférents, par nature relativement incompressibles (a fortiori dans des régimes de cette taille). Compte tenu de la démographie des régimes (nombre de primo-liquidations en baisse), et du contexte inflationniste ayant conduit à des revalorisations salariales dans la sphère des OSS ainsi qu’en matière de coût des marchés, une tendance légèrement haussière de cet indicateur est attendue à l’avenir.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -242,7 +238,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -280,7 +275,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -314,7 +308,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 198 : Régimes sociaux et de retraite des transports terrestres
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -343,7 +336,6 @@ L’État doit s’assurer de l’efficacité de l’organisation de ces régime
 Compte tenu de l’entrée en vigueur des normes comptables internationales (international financial reporting standards - IFRS), il était nécessaire d’isoler les engagements de ces deux entreprises au titre des retraites de leurs agents. Ainsi la Caisse de retraite du personnel de la RATP (CRP RATP) et Caisse de Prévoyance et de Retraite du Personnel Ferroviaire (CPRPF - nouvelle dénomination de la CPRP-SNCF depuis le décret n° 2024-10 du 5 janvier 2024) ont été créées par les décrets n° 2005-1635 du 26 décembre 2005 relatif à la caisse de retraite du personnel de la Régie autonome des transports parisiens et n° 2007-730 du 7 mai 2007 relatif à la caisse de prévoyance et de retraite du personnel ferroviaire, à partir des services auparavant directement intégrés à la SNCF et à la RATP.
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 L’État contribue indirectement à l’équilibre financier de ces régimes dans des proportions importantes. Il est donc le garant de la bonne utilisation des financements publics et veille à la bonne gestion de ces régimes par les caisses de retraite et organismes concernés. Dans ce cadre, l’État conclut des conventions d’objectifs et de gestion (COG) portant sur des périodes de quatre ans avec la CRP-RATP et la CPRPF.
 
@@ -378,7 +370,6 @@ En exécution, 4 180 M€ ont été versés au régime général. L’exécution
 ##### INDICATEUR 2.3 : Taux de récupération des "indus"
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -419,7 +410,6 @@ Le ratio 2025 (réalisé provisoire) s’établit à 0,46 % soit une baisse de 1
 L’écart constaté sur le coût de gestion, de -12,7 %, est lié aux hypothèses retenues en 2023 pour la construction du coût de gestion 2025 notamment sur les amortissements qui tenaient compte de la mise en service du nouveau SI Retraite en 2024. Cet effet est accentué par la différence constatée sur le volume de prestations servies entre la cible et le réalisé 2025 (+1,2 %).
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 #### INDICATEUR
 
@@ -481,7 +471,6 @@ Le ratio 2025 est ainsi construit :
 Le niveau de l’indicateur en 2025 (95 %) est ainsi au-dessus de l’objectif de la COG (94 %) et présente une amélioration par rapport au niveau atteint en 2024.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Contribuer à l'équilibre du régime de retraite de la RATP, avec un objectif d'efficacité de gestion
 
@@ -526,7 +515,6 @@ Mode de calcul : rapport entre les frais de personnel affecté à la production 
 La réforme des retraites de 2023 comme l’ouverture à la concurrence de 2025 ont généré des modifications de comportement des assurés, dont des reports de départs. La faiblesse des effectifs concernés (moins de 10 ETP/an) et la relative modestie du nombre de pensions primo-liquidées (moins de 2 200) dans le ratio induisent une forte sensibilité à la moindre variation d’un des deux paramètres du calcul. Le nombre de dossiers traités en 2025 est de 2077 pour une prévision qui s’élevait à 2195.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 #### INDICATEUR
 
@@ -552,7 +540,6 @@ Mode de calcul : Il s’agit du pourcentage du montant des indus constatés et r
 Depuis sa dernière COG signée en 2022, la caisse est passée à un délai de recouvrement de 24 mois (contre 18 mois auparavant) afin de se conformer aux pratiques des principales autres caisse de sécurité sociale, à l’image de la Cnav. Le taux de recouvrement des indus à 24 mois a fortement progressé en 2025 pour atteindre 93.52 %, supérieur à l’objectif COG (88 %) pour cette même année. Cela est le fruit d’un plan d’actions conjoint « production / agence comptable » mis en œuvre en 2024.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -595,7 +582,6 @@ Depuis sa dernière COG signée en 2022, la caisse est passée à un délai de r
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -630,7 +616,6 @@ Depuis sa dernière COG signée en 2022, la caisse est passée à un délai de r
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p024-t152 pages=24 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -666,7 +651,6 @@ Depuis sa dernière COG signée en 2022, la caisse est passée à un délai de r
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 ## Justification au premier euro
 
@@ -709,7 +693,6 @@ L’écart entre le PLF 2025 et la LFI 2025 s’explique de deux manières :
 - d’une part, le PLF 2025 s’appuyait sur une revalorisation des pensions de 1.8 % (données au 01/07/2024) tandis que la LFI 2025 a tenu compte d’une revalorisation de 2.2 % (données au 01/012025), créant ainsi un écart de 89 753 974 €;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 - d’autre part, une reprévision budgétaire à la baisse (-138 939 703 €) a été opérée entre le PLF 2025 et la LFI 2025.
 
@@ -725,7 +708,6 @@ L’écart entre le PLF 2025 et la LFI 2025 s’explique de deux manières :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ### Dépenses pluriannuelles
 
@@ -761,7 +743,6 @@ L’écart entre le PLF 2025 et la LFI 2025 s’explique de deux manières :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -806,7 +787,6 @@ Compte tenu des montants de compensation vieillesse généralisée, de compensat
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t152 pages=29 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -854,7 +834,6 @@ L’écart constaté correspond à la différence entre la LFI et l’exécution
 En application du 3° de l’article L. 134-3 du code de la sécurité sociale, le régime général de sécurité sociale, assure depuis le 1er janvier 2025, l’équilibrage des régimes de retraite financés par le programme 198. En application du 8° de l’article L. 241-3 du même code, l’État verse une subvention au régime général au titre du financement de ces régimes. La convention tripartite entre l’État-ACOSS-CNAV ainsi que le projet annuel de performance de la mission Régime sociaux et de retraite prévoient que la subvention de l’État au régime général est calculée afin de garantir la neutralité du transfert de l’équilibrage des régimes mentionnées au 3° de l’article L. 134-3. Ainsi, le besoin de financement de ces régimes est retraité des gains de la compensation démographique et de la compensation CNAV-AGIRC-ARRCO au titre de la fermeture de ces régimes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t181 pages=30 -->
 - **Titre** : Le compte de résultat simplifié définitif du régime est ainsi établi.
@@ -902,7 +881,6 @@ Compte tenu des montants de compensation vieillesse généralisée, de compensat
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t206 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Autres régimes
@@ -940,7 +918,6 @@ En application du 3° de l’article L. 134-3 du code de la sécurité sociale, 
 # PROGRAMME 197 : Régimes de retraite et de sécurité sociale des marins
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -967,7 +944,6 @@ L’État contribue à l’équilibre financier de ce régime. L’Énim a dispo
 En contrepartie du financement, l’État demande une action efficace et une maîtrise des coûts de gestion mesurées au travers des indicateurs de performance. Avec la signature le 08 février 2022 de la 3e convention d’objectifs et de gestion (COG) conclue avec l’État pour la période 2022 – 2026, l’Énim a renouvelé son ambition de développer les dispositifs de maîtrise, tant en matière de prévention que de détection des abus, fautes et fraudes pour répondre au double enjeu de légitimité du système de protection sociale avec un paiement au juste droit et d’acceptation des cotisations, aussi bien par les employeurs que par les marins. L’année 2025 a vu des avancées concrètes de l’Énim en matière d’optimisation de la gestion (optimisation des implantations immobilières (Périgny, Lorient)
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 conformément au schéma pluriannuel de stratégie immobilière de l’établissement) mais également d’harmonisation de la méthodologie des indicateurs au sein de la mission « Régimes sociaux et de retraite ».
 
@@ -986,7 +962,6 @@ Ses perspectives sont de poursuivre l’engagement à maintenir un haut niveau d
 ##### INDICATEUR 1.3 : Taux de recouvrement « global »
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1025,7 +1000,6 @@ Commentaires : L’évolution des cibles concernant le coût unitaire de gestion
 En 2025 on dénombre 4 128 pensions concédées dans l’année.
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1081,7 +1055,6 @@ Mode de calcul  :
 1.3.A : Le taux de recouvrement des cotisations sociales des COM 15 jours après la date limite de paiement : Ce taux de recouvrement est calculé 15 jours après la date limite de paiement et ne concerne que les collectivités d’outre-mer (Nouvelle-Calédonie, Polynésie, Saint-Pierre-et-Miquelon). Il ne porte que sur les cotisations sociales.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 Des informations complémentaires relatives au recouvrement des cotisations de la France métropolitaine et des départements d’outre-mer devraient être produites à terme par l’Acoss qui en a la charge.
 
@@ -1094,7 +1067,6 @@ L’Établissement conserve cependant cette prérogative pour les COM. Sur ce p�
 Compte tenu du périmètre réduit de la définition de cet indicateur qui se limite aux COM, la défaillance d’un armateur dont le volume des cotisations dues est important peut impacter fortement le résultat. C’est le cas pour l’année 2025 où la mise en redressement judiciaire d’un armateur n’a pas permis d’atteindre la cible. En 2025 le taux de recouvrement des cotisations sociales des COM 15 jours après la date limite de paiement est de 73 % pour un objectif fixé à 86 %
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 ## Présentation des crédits
 
@@ -1142,7 +1114,6 @@ Compte tenu du périmètre réduit de la définition de cet indicateur qui se li
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t136 pages=40 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1183,7 +1154,6 @@ Compte tenu du périmètre réduit de la définition de cet indicateur qui se li
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t136 pages=41 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1194,7 +1164,6 @@ Compte tenu du périmètre réduit de la définition de cet indicateur qui se li
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1233,7 +1202,6 @@ Lors de l’examen du PLF 2025 au Parlement, deux amendements ont impacté les c
 Le programme 197 n’a pas connu de modification d’architecture budgétaire au cours de l’exercice 2025.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -1253,7 +1221,6 @@ En raison de sa trésorerie déficitaire de la branche vieillesse liée à l’�
 En complément de l’ouverture complémentaire de crédits en LFG, les besoins de l’Énim ont nécessité la levée de la réserve de précaution élevée à 3,80 M€ (hors SCSP d’un montant de 0,07 M€) en fin d’année pour sécuriser le paiement des pensions de décembre.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1289,7 +1256,6 @@ En complément de l’ouverture complémentaire de crédits en LFG, les besoins 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 ### Justification par action
 
@@ -1321,7 +1287,6 @@ Au regard de cet enjeu, l’action 01 du programme a apporté 786 M€ en recett
 Le programme 197 ne perçoit pas de crédit plan de relance.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t157 pages=46 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1358,7 +1323,6 @@ Source : Chiffres clés, traitement DAPSI, Février 2026. L’augmentation du mo
 Les dépenses de la branche vieillesse sont principalement couvertes par la subvention d’équilibre versée par le programme. La subvention en provenance du programme couvre les dépenses d’intervention vieillesse à hauteur de 799,08 M€ en 2025 (774,3 M€ en 2024).
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t140 pages=47 -->
 - **Titre** : COMPTE DE RÉSULTAT SIMPLIFIE DU REGIME DE RETRAITE
@@ -1387,7 +1351,6 @@ L’action sanitaire et sociale se traduit par des aides individuelles et des ai
 Le budget de l’action sanitaire et sociale de l’Énim a fait l’objet d’une attention particulière dans le cadre de la définition de la COG 2022-2026 (1,37 M€ ont été retirés de l’enveloppe ASS suite à la décision de financement des aides aux victimes d’une faute inexcusable de l’employeur (FIE) et du complément de ressources (ex-indemnités de nourriture) sur les crédits non limitatifs). En 2025, le budget de l’action sanitaire et sociale de l’Énim s’est élevé à 3,746 M € (2,2 M€ en ASS vieillesse et 1,546 M€ en ASS maladie/AT-MP).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1438,7 +1401,6 @@ Le budget de l’action sanitaire et sociale de l’Énim a fait l’objet d’u
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 La cible de 286 ETPT n’a pas été atteinte suite à des difficultés de recrutement et des vacances de postes liés à des mobilités et des départs qui sont intervenus en 2025 et qui n’ont pas été remplacés à la date du 31/12/2025.
 
@@ -1452,7 +1414,6 @@ La cible de 286 ETPT n’a pas été atteinte suite à des difficultés de recru
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -1485,7 +1446,6 @@ En dépenses, la branche vieillesse représente environ 2/3 du total des charges
 Le montant de l’exécution 2025 en provenance du P205 correspond au volet ultramarin des exonérations de charges vieillesse versé directement à l’Énim.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -1535,7 +1495,6 @@ Avertissement La situation du compte financier au regard de son vote n’est pas
 Il est précisé que les données fournies à date sont provisoires, les dernières écritures étant intégrées mi-mars et l’approbation du compte financier de l’établissement par le conseil d’administration étant prévue fin avril 2026.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p052-t151 pages=52 -->
 - **Titre** : TRESORERIE
@@ -1589,7 +1548,6 @@ La trésorerie provisoire à fin 2025 est de 170,33 M€ (dont 15,83 M€ de tr�
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t151 pages=53 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -1653,7 +1611,6 @@ La trésorerie provisoire à fin 2025 est de 170,33 M€ (dont 15,83 M€ de tr�
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t177 pages=54 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -1677,7 +1634,6 @@ La trésorerie provisoire à fin 2025 est de 170,33 M€ (dont 15,83 M€ de tr�
 # PROGRAMME 195 : Régimes de retraite des mines, de la SEITA, et divers
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1714,7 +1670,6 @@ En contrepartie du financement par la solidarité nationale, l’État demande a
 ##### INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1760,7 +1715,6 @@ Régime de retraite des mines : Le développement de certains outils informatiqu
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -1799,7 +1753,6 @@ A la suite de travaux d’homogénéisation menés en 2021 et 2022 concernant di
 Il n’y a désormais plus aucun cotisant actif au sein du régime. De fait, la masse des prestations servies est désormais strictement décroissante d’une année sur l’autre, ce qui génère de manière mécanique une hausse relative du ratio frais de gestion / prestations servies. S’agissant des frais de gestion, la part qu’ils représentent par rapport à la masse de prestations servies est relativement réduite pour les deux régimes.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 #### INDICATEUR
 
@@ -1854,7 +1807,6 @@ Entre 2024 et 2025, l’augmentation des charges administratives est notamment l
 Les prestations servies ont augmenté en raison d’un nombre important de nouveaux retraités. Cette tendance devrait se poursuivre au cours des trois prochaines années.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Optimiser le taux de recouvrement
 
@@ -1896,7 +1848,6 @@ Pour la SEITA, le taux de recouvrement de l’exercice 2025 se dégrade légère
 - D’un indu (jugement de 2023) sous procédure de recouvrement forcé avec huissier (recouvrement procéduré lent avec échéancier).
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 ## Présentation des crédits
 
@@ -1955,7 +1906,6 @@ Pour la SEITA, le taux de recouvrement de l’exercice 2025 se dégrade légère
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1983,7 +1933,6 @@ Pour la SEITA, le taux de recouvrement de l’exercice 2025 se dégrade légère
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 <!-- tableau id=p063-t136 pages=63 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -2024,7 +1973,6 @@ Pour la SEITA, le taux de recouvrement de l’exercice 2025 se dégrade légère
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -2046,7 +1994,6 @@ Pour la SEITA, le taux de recouvrement de l’exercice 2025 se dégrade légère
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ## Justification au premier euro
 
@@ -2085,7 +2032,6 @@ Ainsi, la direction du Budget assure désormais la responsabilité du versement 
 Ainsi, la subvention de l’État a été versée à hauteur du montant de recettes prévu, nette de ce qui avait déjà été versé par l’ACOSS. Conformément aux dispositions de la loi de finances pour 2025, la subvention à destination du RAVGDT s’élevait à 71 394 558 €. Par conséquent, un versement de 48 009 815 € a été effectué en décembre 2025 au regard de leur besoin de financement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t136 pages=66 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -2134,7 +2080,6 @@ Conformément au XXIII de l’article 125 de la loi de finances pour 2025, la Di
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 ### Dépenses pluriannuelles
 
@@ -2170,7 +2115,6 @@ Conformément au XXIII de l’article 125 de la loi de finances pour 2025, la Di
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2213,7 +2157,6 @@ L’exécution relative au régime des mines correspond à la prévision d’ex�
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t157 pages=69 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2241,7 +2184,6 @@ Le montant de la subvention d’équilibre inscrit en loi de finances initiale a
 Le régime spécial de retraite de la Seita est un régime fermé depuis le 1er juillet 1980. La gestion opérationnelle du régime de retraite de la Seita est confiée à l’agence de retraite et prévoyance (APC). En application du 3° de l’article L. 134-3 du code de la sécurité sociale, le régime général de sécurité sociale, assure depuis le 1er janvier 2025, l’équilibrage de certains régimes financés par le P195. L’État verse ainsi une subvention au régime général au titre du financement de ces régimes, dont la SEITA. La convention tripartite entre l’État-ACOSS-CNAV ainsi que le projet annuel de performance de la mission Régime sociaux et de retraite prévoient que la subvention de l’État au régime général est calculée afin de garantir la neutralité du transfert de l’équilibrage des régimes mentionnées au 3° de l’article L. 134-3. Ainsi, les besoins de financement de ces régimes est retraité des éventuels gains de la compensation démographique et de la compensation CNAV-AGIRC-ARRCO au titre de la fermeture de ces régimes.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t157 pages=70 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2275,7 +2217,6 @@ En application du 3° de l’article L. 134-3 du code de la sécurité sociale, 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 <!-- tableau id=p071-t167 pages=71 -->
 - **Titre** : ACTION 05 – Caisse de retraites du personnel de la Comédie Française
@@ -2310,7 +2251,6 @@ La Caisse de retraites du personnel de la Comédie-Française (CRPCF) est un ét
 La Caisse de retraites des personnels de l’Opéra national de Paris (CROPÉRA) est un établissement privé reconnu d’utilité publique disposant de l’autonomie juridique et financière créé par le décret n° 46-2793 du 27 novembre 1946. Il est en charge, notamment, du versement des prestations servies aux membres du personnel de l’Opéra de Paris engagés pour une durée indéterminée et aux personnels artistiques du chant, des chœurs, de la danse et de l’orchestre, y compris les chefs d’orchestre, engagés temporairement, pendant la période où ceux-ci sont à disposition du théâtre. Le versement de la subvention de l’État à la CROPÉRA est assuré sur le programme 195 depuis la loi de finances pour 2024.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t152 pages=72 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2344,7 +2284,6 @@ En application du 3° de l’article L. 134-3 du code de la sécurité sociale, 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t167 pages=73 -->
 - **Titre** : ACTION 08 – Régime d’allocations viagères des gérants de débit de tabac

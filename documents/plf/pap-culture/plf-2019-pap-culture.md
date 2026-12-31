@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -98,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Culture
 
@@ -112,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Culture Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -145,7 +142,6 @@ Le programme 224 « Transmission des savoirs et démocratisation de la culture �
 - d’améliorer l’attractivité de l’enseignement supérieur culture, son insertion dans le paysage de l’enseignement supérieur français et international, ainsi que l’insertion professionnelle des jeunes diplômés ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 9 -->
 
 - de poursuivre l’action du ministère en matière de politique culturelle internationale, pour défendre la meilleure prise en compte de la culture et des créateurs, et faire prévaloir la diversité culturelle ;
 
@@ -184,7 +180,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et d�
 * hors contribution de l’État au CAS pensions
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Culture Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -226,7 +221,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et d�
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Culture Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -256,7 +250,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et d�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Culture Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -290,7 +283,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et d�
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Culture Mission 13 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -304,7 +296,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et d�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 175 -->
 
 # Patrimoines
 
@@ -323,7 +314,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et d�
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Patrimoines Programme n° 175 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -354,7 +344,6 @@ Les orientations stratégiques pour l’année 2019 s’articulent autour des pr
 - engager la rénovation du château de Villers-Cotterêts qui a vocation à devenir un laboratoire de la francophonie à horizon 2022. S’inscrivant dans le plan d’ensemble pour la promotion de la langue française et de la francophonie présenté par le Président de la République le 20 mars 2018, le projet vise à faire de Villers-Cotterêts, propriété de l’État et classé pour l’essentiel au titre des MH, un site patrimonial attractif, rayonnant sur le territoire local, national et international, ainsi qu’un laboratoire vivant de rencontres et d’expression pour tous les francophones et non-francophones ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 17 -->
 
 - valoriser les savoir-faire patrimoniaux et architecturaux français, notamment sur le plan international en s’appuyant sur la convention signée en mai 2017 entre le ministère de la Culture et Expertise France, qui offre un nouveau cadre opérationnel à la mobilisation et à la promotion de l’expertise patrimoniale française ;
 
@@ -383,7 +372,6 @@ De nombreuses initiatives nationales soutenues par le programme 175 « Patrimoin
 Les institutions patrimoniales sont enfin particulièrement engagées pour offrir des missions aux volontaires du service civique, « citoyens de la culture », dont l’action contribue à favoriser l’accès de tous à la culture et à mettre la culture au service des valeurs républicaines.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Patrimoines Programme n° 175 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ### ASSURER LA TRANSMISSION DU PATRIMOINE AUX GÉNÉRATIONS FUTURES
 
@@ -414,7 +402,6 @@ L’ensemble de cette dépense publique vise à répondre aux prescriptions de l
 La conservation préventive dans le domaine des musées et la politique de protection et de numérisation des archives publiques participent également de ces objectifs.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 19 -->
 
 ### ŒUVRER POUR LA COHÉSION ET LE DÉVELOPPEMENT DES TERRITOIRES À TRAVERS LEUR MISE EN VALEUR PATRIMONIALE ET ARCHITECTURALE
 
@@ -439,7 +426,6 @@ En 2019, les crédits déconcentrés de l’archéologie bénéficient par aille
 L’année 2019 sera enfin marquée par le renforcement du dialogue avec les architectes des Bâtiments de France (ABF). Une circulaire ministérielle en date du 6 juin 2018, adressée à l’ensemble des préfets de région et des directeurs régionaux des affaires culturelles, précise les modalités de concertation et d’échanges. Trois axes ont été définis afin que les ABF puissent accompagner pleinement les politiques de revitalisation des cœurs de villes, de restauration des quartiers anciens et de mise en valeur des sites protégés, notamment les sites patrimoniaux remarquables et les abords de monuments historiques.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Patrimoines Programme n° 175 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ### MOYENS D'INTERVENTION
 
@@ -478,7 +464,6 @@ Outre la direction générale des patrimoines dont la mission est de concevoir, 
 ### INDICATEUR 3.2 Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -493,7 +478,6 @@ Un effort de simplification et d’amélioration de la qualité du volet perform
 Le ministère de la Culture a notamment pour mission d’assurer la protection du patrimoine et de prévenir les risques de dégradation. Pour cela, il s’engage à améliorer la connaissance et la conservation des patrimoines, en optimisant les procédures de protection, en favorisant les programmes de conservation préventive, en mettant en place une approche raisonnée pour identifier les fouilles archéologiques qu’il est nécessaire de mener d’un point de vue scientifique et en s’assurant de la qualité de la maîtrise d’ouvrage d’État (dans le cadre des projets immobiliers du ministère et de la restauration des monuments historiques). Suite logique de la protection, la conservation – qui consiste à garantir l’intégrité des bâtiments et des biens mobiliers et à diminuer les principaux risques de sinistres (incendies, inondations, hygrométrie inadaptée), notamment par une mise aux normes des bâtiments – constitue également un axe majeur de la politique menée par le ministère. L’objectif est de développer les opérations de prévention afin de diminuer, à terme, la nécessité d’interventions curatives plus coûteuses. Ainsi, le ministère accorde une attention particulière aux programmes de travaux d’entretien dans les monuments historiques. L’indicateur 1.1 « Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques » reflète la part des travaux d’entretien réalisés sur les monuments historiques par rapport aux travaux de restauration. Il intègre les efforts fournis en la matière par le Centre des monuments nationaux (CMN) pour l’ensemble des monuments dont il a la charge. En matière d’archéologie préventive, deux principes guident les activités de diagnostic et de fouille : la prévention et l’approche raisonnée. Cette dernière signifie que tout projet d’aménagement n’implique pas nécessairement une fouille. Seuls doivent être menés les diagnostics et les fouilles préventives nécessaires d’un point de vue scientifique pour préserver et améliorer la connaissance du patrimoine archéologique. Les diagnostics visent à identifier le patrimoine archéologique susceptible d’être affecté par un projet d’aménagement. Ils contribuent à préparer, le cas échéant, en fonction des impératifs de recherche et de conservation, les prescriptions de fouilles nécessaires à la sauvegarde par l’étude scientifique des sites dont la conservation physique ne peut être assurée. Certains vestiges ne sont pas de nature à produire des résultats significatifs pour la recherche et seront suffisamment documentés par le diagnostic lui-même. Enfin, pour certains sites particuliers, la mise en œuvre d’une mesure de protection forte (modification du projet, classement au titre des monuments historiques) sera mieux adaptée afin d’assurer la transmission de ce patrimoine. L’indicateur 1.2 relatif à l’archéologie préventive permet de suivre les résultats de cette politique. Enfin, le ministère s’engage à améliorer la qualité de la maîtrise d’ouvrage État en suivant le respect des coûts des opérations réalisées pour son compte par l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC). L’indicateur 1.3 mesure la qualité de la maîtrise d’ouvrage déléguée à l’OPPIC sous convention de mandat.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 1.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
@@ -529,7 +513,6 @@ Précisions méthodologiques
 Source des données : DRAC Mode de calcul : 1ʳᵉ ligne : I = N1 / N2, exprimé en %, où : N1 = nombre d’arrêtés de prescription de diagnostics pris par le préfet au cours de l’année n suite à l’instruction par les DRAC, déduction faite des actes abrogés au cours de l’année n ; N2 = nombre de dossiers d’aménagement reçus dans les DRAC pour instruction archéologique au cours de l’année n + le stock restant à instruire en fin d’année n-1 ; 2ᵉ ligne : I = N3 / N2, exprimé en %, où :
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 23 -->
 
 N3 = nombre d’arrêtés de prescription de fouilles préventives pris par le préfet au cours de l’année n suite à l’instruction par les DRAC, déduction faite des actes abrogés au cours de l’année n ; N2 = nombre de dossiers d’aménagement reçus dans les DRAC pour instruction archéologique au cours de l’année n + le stock restant à instruire en fin d’année n-1.
 
@@ -562,7 +545,6 @@ Le ministère s’engage sur le respect des coûts des opérations immobilières
 La diffusion et la transmission du savoir relatif aux œuvres patrimoniales constituent un axe fondamental de la politique patrimoniale de l’État et passent par l’accès des publics aux œuvres qui constituent notre mémoire collective. C’est pourquoi les indicateurs retenus mesurent l’accessibilité physique aux collections, le niveau et la diversification de la fréquentation physique, la satisfaction du public accueilli et l’effort de mise en ligne de nouveaux documents archivistiques.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Le ministère de la Culture s’engage à accroître l’accessibilité du patrimoine au public en portant à sa connaissance une part croissante de ses collections. Quant à l’accessibilité physique des collections, le ministère s’engage à maintenir un taux d’ouverture très élevé des salles de ses musées nationaux. Parallèlement à la fréquentation physique des sites et des collections, le ministère est particulièrement attentif au développement de l’accès du plus grand nombre au patrimoine, au travers des sites Internet et des différentes bases de données patrimoniales. Depuis 2007, les plus importantes bases sont accessibles via le portail unique « Collections » du site internet www.culture.fr. Concernant le patrimoine archivistique en particulier, le ministère entend développer la mise en ligne des documents d’archives numérisés, tant pour les services d’archives nationales que pour les services d’archives départementales (soit 104 services au total). En matière de fréquentation, le ministère vise à développer la fréquentation de ses institutions patrimoniales en recherchant la diversification de ses publics, en garantissant une place importante au jeune public et en améliorant constamment les conditions d’accueil et la qualité de la visite. Sa mesure s’effectue grâce à trois sous-indicateurs. Le premier sous-indicateur retenu mesure la fréquentation physique des institutions patrimoniales. Il convient de noter que cet indicateur est particulièrement sensible à la conjoncture nationale et internationale. Ainsi, en 2015, dans un contexte national et international marqué par des attentats terroristes, si la cible fixée par le PAP est dépassée, elle marque néanmoins un repli par rapport à 2014. Si cette baisse s’est poursuivie en 2016, les années 2017 et 2018 font figure de retour à la normale. Il convient de noter que l’essentiel de la fréquentation est concentré sur un nombre réduit d’institutions et de sites : 9 musées réalisent presque 90 % de la fréquentation totale des musées nationaux relevant du programme « Patrimoines » et 8 monuments nationaux réalisent, pour leur part, près de 70 % de la fréquentation totale des monuments nationaux. L’évolution de la fréquentation tient également, pour partie, à la programmation culturelle et au succès remporté par les expositions temporaires et les manifestations culturelles. Si ce premier sous-indicateur mesure la fréquentation en valeur absolue, il convient également de l’analyser en valeur relative grâce à deux sous-indicateurs permettant de mesurer les pratiques culturelles des jeunes générations et l’impact des politiques de diversification qui leur sont destinées : mesures de gratuité, développement d’actions éducatives adaptées, dispensées par des professionnels de la médiation, développement d’outils d’information à destination des enseignants, etc. Le deuxième sous-indicateur mesure ainsi la part des moins de 18 ans dans la fréquentation totale et le troisième la part des 18-25 ans résidents de l’Union Européenne dans celle des collections permanentes. Tout en veillant à maintenir une fréquentation élevée de ses institutions, le ministère s’engage à apporter aux visiteurs des institutions et des sites patrimoniaux une offre de qualité et cherche sans cesse à améliorer leur satisfaction. La mesure de cette dernière fait l’objet d’une enquête organisée par la direction générale des patrimoines dans les établissements sous sa tutelle, afin d’analyser l’appréciation que les visiteurs ont des apports culturels, des aides à la visite, du confort et des services proposés. Afin de présenter cette satisfaction, le ministère a retenu deux sous-indicateurs extraits de cette enquête.
 
@@ -579,7 +561,6 @@ Le ministère de la Culture s’engage à accroître l’accessibilité du patri
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 25 -->
 
 Précisions méthodologiques
 
@@ -602,7 +583,6 @@ L’objectif est d’aboutir à ce que plus de 95 % des surfaces de présentatio
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -624,7 +604,6 @@ Le ministère entend consolider le niveau de fréquentation de ses institutions 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 27 -->
 
 Précisions méthodologiques
 
@@ -641,7 +620,6 @@ Le ministère s’engage à améliorer le taux des visiteurs pour lesquels la vi
 Le ministère de la Culture réaffirme sa volonté d’élargir les sources d’enrichissement des patrimoines publics en poursuivant ses efforts, d’une part, pour mobiliser ses partenaires publics ou privés afin qu’ils participent aux opérations de travaux de restauration des monuments historiques et, d’autre part, pour accroître la part de ressources propres des établissements publics et des organismes patrimoniaux placés sous sa tutelle. S’agissant des travaux de restauration des monuments historiques, il convient de rappeler que 56 % des 44 198 immeubles protégés (classés ou inscrits) au titre des monuments historiques appartiennent à des propriétaires publics (les communes à 50 %, l’État pour 3 %) et 44 % à des propriétaires privés (données 2017). Pour l’ensemble des opérations de travaux sur les monuments historiques protégés, l’État encourage les plans de financement impliquant les propriétaires et les collectivités locales partenaires, mais aussi l’intervention de mécènes. Si l’État ne peut être le seul financeur, sa participation au financement des travaux de patrimoines tiers apparaît toutefois déterminante. L’indicateur retenu mesure ainsi l’effet de levier de la participation financière de l’État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas. L’enjeu de l’augmentation de l’effet de levier de la participation financière de l’État concerne également les 1 220 musées de France, essentiellement musées de collectivités locales. Comme en matière de monuments historiques, le ministère encourage l’inscription des projets de musées dans les politiques contractuelles locales (contrats de plan État-Région (CPER), contrats de ville, contrats d’agglomération, etc.), les axes de financement du fonds national d’aménagement et du développement du territoire (FNADT) attribué par le Comité interministériel d’aménagement et de compétitivité du territoire (CIACT), ainsi que du fonds européen de développement régional (FEDER) accordé par l’Union européenne. L’élaboration d’un projet scientifique et culturel validé conditionne en outre la mise en œuvre des partenariats. Le ministère s’engage également à encourager le développement du taux de ressources propres dans le financement de ses institutions patrimoniales et architecturales (droits d’entrée, mécénat, recettes domaniales, valorisation de la marque, etc.). Les leviers d’action pour y parvenir sont la politique tarifaire dans le respect de l’objectif essentiel de démocratisation de l’accès à la culture, une promotion active des actions culturelles entreprises, la recherche de mécénat, le développement de la fréquentation (voir ci-dessus) et des activités connexes (concessions, location d’espaces, éditions, diffusions, travail approfondi sur la protection des marques et définition d’éléments de négociation pour le droit et la tarification d’utilisation de celles-ci, etc.).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 3.1 Effet de levier de la participation financière de l'Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
@@ -676,7 +654,6 @@ Précisions méthodologiques
 Source des données : Comptes financiers des musées nationaux suivants : CNAC-GP, Louvre, Versailles, Rodin, Moreau, Orsay-Orangerie, Guimet, Quai Branly, Arts décoratifs, Château de Fontainebleau, MuCEM et musée Picasso. Comptes financiers du Centre des monuments nationaux (CMN), du Domaine national de Chambord et de la Cité de l’architecture et du patrimoine (CAPA).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 29 -->
 
 Mode de calcul : En PAP 2019 les modalités de calcul 3.2 évoluent. Le taux de ressources propres est dorénavant assis sur la comptabilité budgétaire incluant dès lors dans l'assiette de calcul les recettes d'investissement et non plus les seules ressources de fonctionnement. La prévision 2018 et les réalisations 2016 et 2017 ont été actualisées en conséquence. Le calcul retenu est le suivant : Recettes propres (globalisées + fléchées) / (total des recettes + valorisation des emplois rémunérés sur titre 2). Pour les opérateurs du panel non soumis à la comptabilité budgétaire (musée des Arts décoratifs), le calcul continue, comme précédemment, à reposer sur la comptabilité générale avec toutefois, dans un souci de parallélisme, une prise en compte des ressources d’investissement. Mise à jour de la méthodologie : Établissements soumis à la comptabilité budgétaire : (N1 + N2) / (N3 + N4) avec : N1 = montant des "Recettes propres globalisées" issu du tableau des autorisations budgétaires de l'exécution de l'année N ; N2 = montant des "Recettes propres fléchées" issu du tableau des autorisations budgétaires de l'exécution de l'année N ; N3 = Total des recettes encaissées issu du tableau des autorisations budgétaires de l’exécution de l’année N ; N4 = Valorisation des personnels de l’établissement rémunérés par l’État. Établissements non soumis à la comptabilité budgétaire (musée des Arts décoratifs) : (N1 – N2 + N3) / (N4 – N5 + N6 – N7) avec (données issues de tableaux de situation patrimoniale (compte de résultat et tableau de financement abrégé) : N1 = autres produits ; N2 = produits calculés (précisés dans l’encart CAF) ; N3 = autres ressources ; N4 = total produits ; N5 = produits calculés ; N 6 = total ressources ; N7 = CAF.
 
@@ -685,7 +662,6 @@ Mode de calcul : En PAP 2019 les modalités de calcul 3.2 évoluent. Le taux de 
 Le ministère vise à faire progresser le taux de ressources propres de ses établissements culturels : l’objectif est de développer les ressources propres pour arriver à un taux de 50% sur 2018-2020 (en suivant la nouvelle méthode de calcul) pour l’ensemble des institutions patrimoniales et architecturales. Afin d’y parvenir, et outre les ressorts traditionnels de gouvernance de ses établissements (lettre d’objectifs des dirigeants, contrat de performance des opérateurs, etc.), le ministère pourra s’appuyer sur les conclusions du rapport d’évaluation de la politique de développement des ressources propres des établissements publics culturels de l’État rendu public en juin 2015.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -720,7 +696,6 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 31 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -755,7 +730,6 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -781,7 +755,6 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 33 -->
 
 ### DÉPENSES FISCALES1
 
@@ -813,15 +786,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 33 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -866,7 +836,6 @@ Le solde de l’ensemble des transferts du programme 175 « Patrimoines » est d
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - + 10 000 € sur la SCSP du musée d’Orsay et de l’Orangerie (action 3).
 
@@ -906,7 +875,6 @@ Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 37 -->
 
 Les coûts annuels du PPP se répartissent comme suit :
 
@@ -957,7 +925,6 @@ Certaines AE n’ont pu être mobilisées à temps dans le cadre du CPER 2007-20
 En continuité avec la génération des CPER 2017-2014, l’État a réaffirmé sa volonté d’intervention en région et de partenariat avec les collectivités territoriales par la mise en place d’une nouvelle génération de CPER pour la période 2015-2020.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Cette génération de CPER s’inscrit dans une volonté de renforcer la mise en valeur des patrimoines, notamment autour des volets territoriaux, dans l’optique d’accroître l’attractivité et le développement des territoires, ainsi que dans les volets transition énergétique et écologique pour les projets intégrant une dimension de valorisation paysagère et architecturale.
 
@@ -1034,10 +1001,8 @@ Les exemples suivants peuvent être cités parmi les principales opérations qui
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1075,7 +1040,6 @@ La prévision de consommation de CP en 2019 sur AE engagées antérieurement s�
 - 15,25 M€ (7 %) sont consacrés aux schémas directeurs de Versailles (6,5 M€), du Grand-Palais (4,68 M€) et de Fontainebleau (4,05 M€).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1113,7 +1077,6 @@ Dans le cadre de la stratégie pluriannuelle en faveur du patrimoine, lancée en
 Les directions régionales des affaires culturelles (DRAC), en étroite relation avec les régions, ont identifié les projets pouvant être éligibles aux interventions du fonds. En 2018, la totalité du fonds a été déléguée aux DRAC (soit 15 M€ d’autorisations d’engagement) permettant de lancer 151 opérations dans 12 régions métropolitaines.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les grands opérateurs du ministère de la Culture (Centre des monuments nationaux, établissements publics des châteaux de Versailles, Fontainebleau et Chambord) assurent la maîtrise d’ouvrage des travaux sur les monuments qui leur sont confiés. Ils peuvent cependant déléguer cette responsabilité à l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC). Ce dernier assure la maîtrise d’ouvrage de grands travaux de restauration pour le compte du ministère de la Culture : la Bibliothèque nationale de France, le quadrilatère des Archives et les châteaux-musées (Versailles en partie, Fontainebleau, Compiègne, Saint-Germain-en-Laye, Écouen et Malmaison).
 
@@ -1152,12 +1115,10 @@ L’action « Monuments historiques et patrimoine monumental » se divise en deu
 - les autres crédits du patrimoine monumental, qui détaillent essentiellement les moyens de fonctionnement accordés aux dispositifs et aux institutions œuvrant dans le domaine du patrimoine : 14,75 M€ en AE et 14,46 M€ en CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 43 -->
 
 ### A) ENTRETIEN ET RESTAURATION DES MONUMENTS HISTORIQUES
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### 1) CRÉDITS MONUMENTS HISTORIQUES « HORS GRANDS PROJETS »
 
@@ -1194,7 +1155,6 @@ Les dépenses de clos et couvert en faveur des Pieux Établissements à Rome, so
 4,00 M€ en AE, pilotés par l’administration centrale mais destinés aux monuments en région, sont prévus pour couvrir des opérations urgentes en cas de sinistre important intervenant en cours de gestion sur les monuments appartenant à l’État.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 45 -->
 
 À ces crédits budgétaires peuvent s’ajouter les crédits d’autres ministères (Justice, Intérieur, Armées) pour la restauration des monuments historiques qui leur sont affectés.
 
@@ -1223,7 +1183,6 @@ Les dépenses d’intervention déconcentrées se décomposent de la façon suiv
 Pour les monuments historiques en main privée, les crédits d’intervention de l’État sont complétés par plusieurs dispositifs fiscaux incitatifs, notamment un régime spécifique de déduction de l’impôt sur le revenu des charges foncières et des déficits fonciers (cf. ci-avant, partie relative aux « Dépenses fiscales »).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -1254,7 +1213,6 @@ Par ailleurs, des crédits à hauteur de 55 M€ en AE et 10 M€ en CP sont ins
 - 60,0 M€ en AE et 9,0 M€ en CP pour la Réunion des musées nationaux – Grand Palais (Rmn-GP) afin de soutenir le financement du schéma directeur de rénovation et d’aménagement du Grand Palais , pour couvrir les travaux à réaliser au titre du programme 175 dans le cadre du grand projet de rénovation de cet ensemble patrimonial.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 47 -->
 
 ### B) AUTRES CRÉDITS DU PATRIMOINE MONUMENTAL (14,75 M€ en AE et 14,46 M€ en CP)
 
@@ -1281,7 +1239,6 @@ Transfert interne à la mission Culture 281 525 € en AE=CP sont transférés d
 Les dépenses d’investissement s’élèvent à 0,13 M€ en AE=CP en faveur de la Médiathèque de l’architecture et du patrimoine (MAPA) afin de contribuer au financement de ses investissements courants (conservation, restauration des collections et numérisation de documents d’archives).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -1319,7 +1276,6 @@ Le ministère de la Culture s’attache à renforcer les réseaux régionaux de 
 La mission interministérielle pour la qualité des constructions publiques (MIQCP) placée auprès du ministère de la Culture, concourt à cette politique.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 49 -->
 
 L’exercice de la tutelle de l’Ordre national des architectes appuie cette politique d’identification et de contrôle des professionnels et de valorisation de leur compétence de maîtrise d’œuvre indépendante. Le ministère de la Culture contribue également au développement des entreprises et des emplois de l’architecture dans le cadre de commande de qualité par des actions conduites en lien notamment avec le ministère de l’Économie.
 
@@ -1348,7 +1304,6 @@ L’intervention directe sur les sites protégés est complétée, d’une part,
 Une expérimentation nationale « villes patrimoniales », issue du rapport remis en 2017 par Monsieur Yves Dauge, a pour objectif de mettre en valeur les quartiers anciens pour favoriser la revitalisation des territoires, la mixité sociale et la lutte contre l’étalement urbain. Ainsi, 17 villes situées dans les trois régions Grand-Est, Centre – Val de Loire et Occitanie bénéficient d’un appui en ingénierie supplémentaire afin d’élaborer un projet de revitalisation de leur centre-ville, conçu comme l’élément central d’une démarche plus globale de renforcement de leur attractivité.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les services du ministère de la Culture sont très impliqués et travaillent en lien étroit avec les collectivités territoriales qui placent la valorisation du patrimoine au cœur de leur action. Le plan national « Action cœur de ville », lancé le 17 avril 2018, est ainsi destiné à accompagner 222 collectivités territoriales dans le cadre d’une convention sur 5 ans afin de définir leur projet de territoire et mettre en œuvre des actions. Sur ces 222 villes sélectionnées, près de 60 % sont dotées de sites patrimoniaux remarquables et près de 30 % ont leur cœur de ville situé en abords de monuments historiques (plus de 1000 monuments historiques). Ce projet doit favoriser notamment la réhabilitation et la requalification de l’habitat ancien, le renforcement du tissu commercial et économique, l'amélioration de la qualité et du cadre vie. Les services du ministère de la Culture sont des partenaires permettant la mise en œuvre de ce plan national.
 
@@ -1390,7 +1345,6 @@ Les dépenses d’intervention, prévues à hauteur de 13,82 M€ en AE=CP, se d
 Ces crédits sont destinés à hauteur de 0,70 M€ en AE=CP au soutien de l’État au réseau des Conseils d’architecture, d’urbanisme et de l’environnement (CAUE) et des maisons de l’architecture ainsi qu’à une quinzaine d’associations représentatives au niveau national des principales professions concernées. Le réseau des CAUE est par ailleurs financé par une fraction de la taxe d’aménagement perçue par les départements.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 51 -->
 
 0,20 M€ en AE=CP sont destinés à l’Atelier international du Grand Paris (AIGP). Doté d’une mission de prospective culturelle liée au territoire métropolitain, ce GIP a pour mission de favoriser débats, recherches, initiatives et propositions sur les enjeux urbains du Grand Paris.
 
@@ -1422,7 +1376,6 @@ La politique du ministère de la Culture en faveur des musées s’inscrit dans 
 En 2018, le Président de la République a souhaité engager un plan d’action dans le domaine des musées. Ce plan porte sur plusieurs axes tels que le volet muséal du Pass Culture, la question de la gratuité, le mécénat, le numérique, l’accès aux images des collections ainsi qu’un important partenariat avec le ministère de l’Éducation nationale. La définition concrète des mesures qui seront engagées en 2019 donne lieu à plusieurs groupes de travail confiés à des responsables des musées nationaux et territoriaux.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Politique en matière de gestion des collections
 
@@ -1461,7 +1414,6 @@ Parmi les mesures prises dans le prolongement de ce rapport figure la création 
 Lancée en 2018, l’opération « Culture près de chez vous » a été déclinée, dans le domaine muséal, sous la forme du « Catalogue des désirs » qui vise à favoriser la circulation d’œuvres insignes des collections des musées nationaux sur l’ensemble du territoire national, et plus particulièrement dans les zones culturellement défavorisées et dans des institutions qui, jusqu’à présent formulent peu, voire pas, de demandes auprès des musées nationaux.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 53 -->
 
 ### Politique de cohésion territoriale
 
@@ -1502,7 +1454,6 @@ DÉPENSES DE FONCTIONNEMENT
 - 2,90 M€ en CP sont par ailleurs consacrés en 2018 à la location d’espaces pour le gardiennage des biens culturels, pour assurer la reconduction du bail chenue.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p054-t114 pages=54 -->
 | Destination des crédits (SCN Musées) | AE | CP |
@@ -1555,7 +1506,6 @@ a) Les opérateurs ayant essentiellement une activité muséale : Louvre, Branly
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
 ### b) Les opérateurs ayant une activité non exclusivement muséale : Centre national d’art et de culture – Georges-Pompidou, Les Arts décoratifs et l’Établissement Public du Palais de la Porte Dorée – Cité nationale de l’histoire de l’immigration (EPPPD-CNHI).
 
@@ -1593,7 +1543,6 @@ Une description détaillée des missions et des moyens attribués par l’État 
 - 50 000 € en AE=CP de transfert sortant en crédits HT2 du programme 175 « Patrimoines » (SCSP de la RMN-GP) vers le programme 131 « Création » au titre du transfert de la masse salariale correspondant à l’agent guide conférencier précédemment affecté à la RMN-GP et aujourd’hui en poste au musée de la céramique de Limoges Cité de la céramique Sèvres-Limoges.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -1634,7 +1583,6 @@ La programmation 2019 est consacrée au financement de suites d’opérations ai
 - la rénovation du musée des Beaux-Arts à Pau en Nouvelle Aquitaine.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 57 -->
 
 ### Transferts aux autres collectivités (12,21 M€ en AE=CP) :
 
@@ -1689,7 +1637,6 @@ Par ailleurs, des subventions spécifiques sont prévues pour :
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 20,42 M€ en AE et 14,42 M€ en CP sont destinés aux opérations d’investissement des opérateurs.
 
@@ -1729,7 +1676,6 @@ Il définit, met en œuvre et coordonne la politique nationale de collecte des a
 En ce qui concerne l’archivage numérique, le programme interministériel VITAM (Valeurs Immatérielles Transmises aux Archives pour Mémoire), visant à développer une solution logicielle libre, mise à disposition de l’ensemble des acteurs publics, est en phase opérationnelle. Une première version du logiciel a été rendue disponible en mars 2018. Une deuxième version est attendue pour la fin 2018. Déclinaison du programme VITAM, le projet ministériel ADAMANT (Administration Des Archives et de leurs Métadonnées aux Archives nationales dans le Temps) donnera lieu en novembre 2018 à la mise en service de la première version de la plateforme d’archivage numérique des Archives nationales.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 59 -->
 
 Afin de favoriser le développement de l’archivage numérique dans les territoires, le ministère de la Culture accompagne les 104 services d’archives nationaux et départementaux dans leur démarche de mise en place de systèmes d’archivage électronique (SAE), à travers le projet ministériel AD-Essor. Un sixième appel à projets sera lancé auprès des collectivités territoriales et de leurs groupements en septembre 2018.
 
@@ -1772,7 +1718,6 @@ Les dépenses de fonctionnement courant (crédits centraux), prévues à hauteur
 - le Centre national du microfilm et de la numérisation (CNMN), service central délocalisé rattaché au service interministériel des archives de France.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Ces dépenses comprennent notamment les dépenses de conditionnement des archives servant à garantir la protection des documents contre les dommages causés par le temps et par les manipulations lors de la consultation.
 
@@ -1815,7 +1760,6 @@ Les crédits de subventions pour charges de service public, prévus à hauteur d
 - l’investissement courant du SCN AN (1,5 M€ en AE =CP).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 61 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -1855,7 +1799,6 @@ Pour remplir ces objectifs, l’État s’est doté d’un ensemble de moyens d�
 - d’une possibilité d’intervention dans les ventes publiques par l’exercice d’un droit de préemption ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - des moyens d’acquérir directement auprès des propriétaires, notamment par voie de dation en paiement de certains droits (tels que les droits de succession), des œuvres ayant une « haute valeur artistique ou historique » ;
 
@@ -1897,7 +1840,6 @@ Les crédits d’investissement s’élèvent à 2,55 M€ en AE=CP. Ils se comp
 - le fonds du patrimoine qui bénéficie à tous les domaines d’intervention du programme (patrimoine, architecture, musées, archives). Il est réservé aux acquisitions d’œuvres qui ont une grande importance patrimoniale, en particulier les œuvres qualifiées de trésor national et les œuvres dites d’intérêt patrimonial majeur, notamment lorsque ces dernières sont destinées à intégrer les collections des musées des collectivités territoriales.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 63 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -1918,7 +1860,6 @@ Les dotations en fonds propres des établissements publics au titre de l’enric
 Une subvention d’acquisition sera créée en 2019 pour le musée du quai Branly – Jacques Chirac à hauteur de 0,28 M€ en AE=CP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Dans les musées nationaux ayant le statut d’opérateur, d’autres sources de financement viennent compléter ces crédits : parts des recettes de droits d’entrée, mécénat, contributions des sociétés d’amis, dons et legs, etc. qui participent à la poursuite du programme d’acquisition d’œuvres pour le compte de l’État.
 
@@ -1964,7 +1905,6 @@ Réglementée et soutenue par le ministère de la Culture, la recherche en arch�
 La recherche archéologique s’inscrit dans le cadre de la programmation scientifique nationale proposée par le Conseil national de la recherche archéologique, avec quinze axes de recherches, chronologiques ou thématiques, visant à explorer de nouvelles problématiques et à renouveler les connaissances de l’histoire de l’humanité.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 65 -->
 
 Ces missions sont assurées par les services régionaux de l’archéologie (SRA), placés sous l’autorité des directeurs régionaux des affaires culturelles et des préfets de région et par le Département des Recherches Archéologiques Subaquatiques et Sous-marines (DRASSM), service à compétence nationale, en charge du patrimoine subaquatique et sous-marin français qui s’étend sur plus de 11 millions de km2.
 
@@ -2007,7 +1947,6 @@ Les crédits de l’action 09 « Patrimoine archéologique » se répartissent e
 - les autres crédits dédiés à l’archéologie et au patrimoine archéologique, pour un montant de 19,18 M€ en AE et en CP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### A) SOUTIEN AUX OPÉRATIONS D’ARCHÉOLOGIE PRÉVENTIVE :
 
@@ -2050,7 +1989,6 @@ Une dotation en fonds propres est allouée à l’INRAP pour un montant de 1,60 
 - 7,50 M€ en AE=CP sont prévus en faveur de l’INRAP en subvention pour charges de service public au titre de la compensation des charges de service public spécifiques qui lui incombent en tant qu’opérateur national d’archéologie préventive dans le champ concurrentiel, en particulier : obligation de présence sur l’ensemble du territoire ; compétence sur l’ensemble des spécialités ; traitement, exploitation et valorisation des données de fouilles.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 67 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2075,7 +2013,6 @@ Une réévaluation des crédits déconcentrés destinés à l’archéologie est
 Les crédits d’intervention centraux sont constitués de 0,60 M€ en AE=CP et sont destinés à soutenir des opérations de promotion et de diffusion du patrimoine archéologique (aides à l’édition).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p068-t127 pages=68 -->
 - **Titre** : OPÉRATEURS
@@ -2099,7 +2036,6 @@ Les crédits d’intervention centraux sont constitués de 0,60 M€ en AE=CP et
 Le montant 2019 des dotations en fonds propres des opérateurs affiche un écart de 2,6 M€ avec le montant présenté dans la partie « Justification au premier euro ». Cette différence s’explique à hauteur de 2,4 M€ par la dotation en fonds propres accordée au Domaine national de Chambord qui n’est plus opérateur de l’État à compter de 2019 et par 195 k€ de crédits « Monuments historiques » à répartir.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 69 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2151,7 +2087,6 @@ Le montant 2019 des dotations en fonds propres des opérateurs affiche un écart
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 (1)  La réalisation 2017 reprend la présentation du RAP 2017. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
@@ -2174,7 +2109,6 @@ Le montant 2019 des dotations en fonds propres des opérateurs affiche un écart
 Rappel du schéma d’emplois 2019 en ETP -39
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 71 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2207,7 +2141,6 @@ L’établissement est doté d’un projet scientifique et culturel. L’établi
 La programmation sera principalement marquée au printemps par une exposition consacrée au mobilier d’architectes de 1960 à 2020 et, à l’automne, par une saison viennoise qui verra l’itinérance exceptionnelle de deux expositions présentées en 2018 à Vienne : « Chefs d’œuvre de la collection de dessins d’architecture de l’Albertina » ainsi qu’une monographie consacrée à Otto Wagner et la Sécession. Un volet portant sur l’architecture moderne et contemporaine en Autriche viendra compléter ce panorama.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p072-t146 pages=72 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2258,7 +2191,6 @@ Conformément aux missions qui lui sont confiées, il exerce la maîtrise d’ou
 Enfin, il peut acquérir pour le compte de l'État des objets mobiliers et assure également, pour son compte propre et pour celui du ministère chargé de la Culture, l'édition de publications relatives au patrimoine.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 73 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -2291,7 +2223,6 @@ En 2018, le CMN a été désigné pour mener à bien le projet présidentiel de 
 En PLF 2019, la subvention pour charges de service public augmente de 1,86 M€. Cette variation résulte de deux mouvements : ·         la subvention pour charges de service public (SCSP) intègre à titre conservatoire une dotation de 1,94 M€ en AE=CP. Le CMN fait en effet l’objet d’un projet de réforme visant à lui transférer la gestion de personnels actuellement gérés et rémunérés par l’État. L’abondement de la SCSP vise à compenser l’assujettissement à la taxe sur les salaires au titre des agents qui seraient transférés ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 - la consolidation du transfert en rémunération des agents titularisés au titre du dispositif « Sauvadet » fin 2017 et en 2018, du programme 175 « Patrimoines » (hors T2) vers le programme 224 « Transmission des savoirs et démocratisation de la culture » (titre 2). La dotation en fonds propres est reconduite en PLF 2019 au même niveau qu’en LFI 2018.
 
@@ -2338,7 +2269,6 @@ Le Centre articule son action autour de l’enrichissement, la conservation et l
 Le MNAM est associé à la mission scientifique du « département du XXe siècle » au sens du code du patrimoine, qui inclut dans son champ de compétence des missions d'étude, de recherche et de conseil dans le domaine de l'histoire de l'art et de la conservation des œuvres.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 75 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -2379,7 +2309,6 @@ En PLF 2019, la subvention pour charges de service public est en reconduction pa
 La dotation en fonds propres augmente de 7 M€ en autorisations d’engagement (AE) compte tenu du lancement d’études bâtimentaires préalables en vue d’un schéma directeur de rénovation, et diminue de 11 M€ en crédits de paiement (CP) en raison de l’achèvement des travaux sur la « Chenille ».
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p076-t149 pages=76 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2414,7 +2343,6 @@ Le Président de l’établissement, dont le mandat arrivera à échéance en 20
 En 2019, l’établissement présentera une programmation riche et diversifiée reposant sur les expositions « Madagascar », « Océanie » et « Félix Fénéon (1861-1944) et les arts lointains » (en lien avec les musées d’Orsay et de l’Orangerie). La mezzanine Ouest, qui doit accueillir une partie de l’importante donation d’art africain et océanien de Marc Ladreit de Lacharrière, reçue par l’établissement en 2018, sera fermée de janvier à octobre 2019. « Helena Rubinstein : la collection de Madame » sera la première exposition à être présentée dans les espaces rénovés de la mezzanine Ouest.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 77 -->
 
 <!-- tableau id=p077-t172 pages=77 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2459,7 +2387,6 @@ Le plafond des emplois rémunérés par l’opérateur est fixé à 250 ETPT, en
 Les missions de l’établissement public du château, du musée et du domaine national de Versailles (EPV), régi par le décret n° 2010-1367 du 11 novembre 2010, sont les suivantes : -conserver, protéger, restaurer pour le compte de l'État et présenter au public le domaine national de Versailles et ses dépendances, les châteaux de Versailles et de Trianon et leurs collections, inscrits par l'UNESCO sur la liste du patrimoine mondial de l'humanité, ainsi que le domaine national de Marly ; -contribuer à l'enrichissement des collections nationales par l'acquisition de biens culturels pour le compte de l'État ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 -assurer, dans ces châteaux et domaines, une fréquentation optimale adaptée aux capacités des différentes zones du site et l’accueil du public le plus large, en favoriser la connaissance et mettre en œuvre des actions d’éducation et de diffusion dans le but d’un égal accès de tous à la culture ; -assurer l'étude scientifique des collections, de l'architecture et des jardins, et concourir à l'éducation, à la formation et à la recherche dans les domaines de l'histoire, de l'histoire de l'art, de la muséographie, de la musique, de la musicologie et des autres arts de la scène ; -organiser des spectacles, notamment musicaux, de théâtre ou de ballet dans les châteaux, le musée et les domaines. L'établissement est le siège du « département de Versailles et des Trianon », grand département des musées nationaux au sens de l'article R. 422-1 du code du patrimoine, qui remplit dans son champ de compétences des missions d'étude, de recherche et de conseil dans les domaines de l'histoire de l'art et de la conservation des œuvres.
 
@@ -2490,7 +2417,6 @@ L’EPV poursuivra en 2019 la réalisation des travaux de la deuxième phase du 
 En PLF 2019, le niveau de la dotation en fonds propres enregistre une diminution par rapport à 2018 au titre de la contribution de l’établissement au redressement des finances publiques.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 79 -->
 
 <!-- tableau id=p079-t149 pages=79 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2527,7 +2453,6 @@ L’établissement présente annuellement un plan d’action achats et un bilan 
 Le château de Fontainebleau maintiendra en 2019 ses efforts en matière de développement de ses ressources propres, avec une programmation culturelle exigeante (exposition « La Maison de l’Empereur dans la maison des siècles ») et le développement d’une stratégie dédiée. Il poursuivra, parallèlement, la maîtrise de ses dépenses de fonctionnement afin de développer sa capacité d’autofinancement.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p080-t159 pages=80 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2575,7 +2500,6 @@ En PLF 2019, le plafond des emplois rémunérés par l’opérateur est recondui
 L’Institut national de recherches archéologiques préventives (Inrap), établissement public administratif créé par la loi n° 2001-44 du 17 janvier 2001 relative à l’archéologie préventive, a pour mission d’exécuter sur le territoire national les opérations d’archéologie préventive prescrites par les services de l’État en charge de l’archéologie. Depuis la loi n°2003-707 du 1er août 2003 modifiant la loi du 17 janvier 2001 précitée, il partage cette mission avec les autres opérateurs agréés de l’archéologie préventive que sont les services archéologiques des collectivités territoriales (pour les diagnostics et les fouilles) et les structures de droit privé ou public (pour les fouilles uniquement). L’Inrap assure également l’exploitation scientifique de ses activités et la diffusion de leurs résultats, notamment dans le cadre de conventions de coopération conclues avec les établissements publics de recherche ou d’enseignement supérieur. Il concourt enfin à l’enseignement, à la diffusion culturelle et à la valorisation de l’archéologie.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 81 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -2613,7 +2537,6 @@ Les enjeux de l’année 2019 seront les suivants :
 En PLF 2019, les niveaux des subventions pour charges de service public et de la dotation en fonds propres sont reconduits par rapport à 2018.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p082-t149 pages=82 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2668,7 +2591,6 @@ La subvention pour charges de service public (15,17 M€) et la dotation en fond
 Le plafond des emplois rémunérés par l’opérateur (265 ETPT) enregistre une diminution de 4 ETPT par rapport à 2018 au titre de sa contribution à la maîtrise de l’emploi public.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 83 -->
 
 ### MuCEM - Musée des civilisations de l'Europe et de la Méditerranée
 
@@ -2697,7 +2619,6 @@ Le MuCEM maintiendra en 2019 ses efforts en matière de développement des resso
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 La subvention pour charges de service public (SCSP) et la dotation en fonds propres en PLF 2019 sont en reconduction par rapport à 2018, à hauteur de 18 795 k€ pour la SCSP et de 381 k€ pour la dotation en fonds propres.
 
@@ -2738,7 +2659,6 @@ Un rapport annuel de performance présentant les résultats atteints dans le cad
 Depuis 2013, un plan d'action achat est présenté chaque année au conseil d'administration de l'établissement.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 85 -->
 
 ### Perspectives 2019
 
@@ -2787,7 +2707,6 @@ En PLF 2019, la subvention pour charges de service public (SCSP) évolue en base
 Le plafond des emplois rémunérés par l’opérateur, soit 206 ETPT, est en reconduction par rapport à 2018, après prise en compte d’une correction technique (-1 ETPT) et d’une augmentation d’1 ETPT pour le Centre d’études des nabis et du symbolisme. Le plafond des emplois rémunérés par l’État (467 ETPT) reste stable par rapport à 2018.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 ### Musée du Louvre
 
@@ -2816,7 +2735,6 @@ Le musée poursuivra également la rénovation du palais sur le plan technique (
 En PLF 2019, le niveau de la subvention pour charges de service public (94,2 M€) augmente de 440 k€ au titre de la mise en œuvre du plan ministériel de rattrapage indemnitaire des agents titulaires. La subvention pour charges de service public inclut une dotation de 500 k€ au titre de l’entretien des monuments historiques. En gestion 2019, l’établissement se verra attribuer de la part du ministère de la culture une subvention nette de gel de 92,6 M€ (AE=CP) en fonctionnement et de 3,7 M€ (AE=CP) en investissement.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 87 -->
 
 <!-- tableau id=p087-t162 pages=87 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2875,7 +2793,6 @@ La subvention pour charges de service public est reconduite en PLF 2019 (3 847 k
 Les plafonds des emplois rémunérés par l’opérateur (51 ETPT) et par l’État (114 ETPT) sont reconduits en PLF 2019.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 ### Musée Henner-Moreau
 
@@ -2930,7 +2847,6 @@ Le plafond des emplois rémunérés par l’opérateur, fixé à 4 ETPT, est sta
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 89 -->
 
 En PLF 2019, la subvention pour charges de service public (3,6 M€) est reconduite par rapport à 2018, de même que la dotation en fonds propres (288 k€).
 
@@ -2981,7 +2897,6 @@ La Réunion des musées nationaux et du Grand Palais des Champs-Élysées (RMN-G
 La présidente de l’établissement, Sylvie Hubac, a quitté ses fonctions en juin 2018. Emmanuel Marcovitch, directeur général délégué, assure la présidence par intérim. L’établissement dispose d’un contrat d’objectifs et de performance couvrant la période 2017-2020, approuvé par le conseil d'administration du 29 juin 2017. L’établissement présente annuellement un plan d’action et un bilan de sa politique d’achats à son conseil d’administration.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 ### Perspectives 2019
 
@@ -3030,7 +2945,6 @@ En PLF 2019, la subvention pour charges de service public diminue de 47 k€ pou
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 91 -->
 
 Le plafond des emplois rémunérés par l’établissement enregistre une diminution de 20 ETPT dont 15 ETPT au titre de sa contribution à la maîtrise de l’emploi public et 5 ETPT au titre de transferts d’emplois.
 
@@ -3049,7 +2963,6 @@ Par décret du président de la République du 4 juin 2015, Hélène Orain a ét
 Fort de l’augmentation de sa fréquentation, l’EPPD s’attachera à poursuivre ses efforts en matière de maîtrise de ses charges et de développement de ses ressources propres. Il maintiendra une programmation d’expositions et d’évènements (« Le Grand Festival », « La Fête de l’Océan », « Welcome ! ») en lien avec les évolutions sociétales et destinés au public le plus large. Le musée national de l’histoire de l’immigration présentera une exposition centrée sur l’hospitalité et réalisée en partenariat avec le MAC VAL, musée d’art contemporain du Val-de-Marne (« Persona Grata ») ainsi que l’exposition « Paris-Londres : Music Connections (1962-1989) ». L’Aquarium tropical présentera l’exposition « L’eau d’en haut, l’eau d’en bas ». Des travaux de rénovation seront menés dans les espaces de l’Aquarium tropical afin de remplacer des bacs en état de vétusté avérée. Plus largement, un projet pluriannuel d’investissement (PPI) sera présenté, permettant de prioriser les travaux nécessaires au sein du Palais.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p092-t159 pages=92 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3098,7 +3011,6 @@ La subvention pour charges de service public (4 543 k€) et la dotation en fond
 Le plafond des emplois rémunérés par l’opérateur (72 ETPT) enregistre une diminution de 3 ETPT par rapport à 2018 au titre de sa contribution à la maîtrise de l’emploi public. Le plafond des emplois rémunérés par l’Etat est en reconduction par rapport à 2018.
 
 <!-- p. 93 -->
-<!-- entete-page: PROGRAMME 131 -->
 
 # Création
 
@@ -3117,7 +3029,6 @@ Le plafond des emplois rémunérés par l’opérateur (72 ETPT) enregistre une 
 <!-- /sommaire -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Création Programme n° 131 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3146,7 +3057,6 @@ Concernant les arts visuels, le ministère poursuivra sa politique en faveur de 
 Dans le champ des entreprises de création, le ministère de la Culture s’est engagé en 2018 dans le développement des outils d’insertion et de professionnalisation des auteurs et des créateurs dans le domaine de la mode, du design et des métiers d’art. Parallèlement au « Fonds mode », mis en place en 2018, les aides individuelles à la création (AIC) seront étendues en 2019 aux designers et maîtres d’art et des aides seront attribuées aux collaborations artisans/designers-créateurs.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Programme n° 131 Création 95 -->
 
 A la suite de l’installation de la délégation à la photographie au sein de la DGCA début 2018, la politique de soutien aux photographes sera confortée, notamment avec l’appui des différents travaux des comités du « Parlement des photographes » (photojournalisme, création, patrimoine), instance qui a vocation à fédérer les acteurs du secteur, créer un espace d’échange et de concertation et dégager des recommandations pour mieux orienter l’action publique. Dans le domaine de la photographie patrimoniale, une organisation sera mise en place pour mieux accompagner les donations faites à l’État. L’accès de tous à la culture et l’irrigation des territoires prioritaires
 
@@ -3163,7 +3073,6 @@ Enfin, le ministère continuera de soutenir les organismes professionnels et syn
 Dans le secteur des arts visuels, l’objectif de modernisation du régime de sécurité sociale des artistes auteurs sera poursuivi en 2019. La mission des organismes agréés (Association pour la gestion de la sécurité sociale des auteurs et Maison des Artistes) sera recentrée sur l’affiliation, le champ du régime et l’action sociale. La gestion du recouvrement sera confiée à compter de 2019 à une URSSAF dédiée, sous l’égide de l’ACOSS. Ce transfert de la gestion du recouvrement s’accompagne de la mise en œuvre des moyens informatiques nécessaires pour assurer un meilleur service aux usagers et une meilleure consolidation des droits sociaux au sein du régime général, notamment par le développement de la dématérialisation dans le cadre d’un guichet unique pour les déclarations et le recouvrement des cotisations.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Création Programme n° 131 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 Par ailleurs, à la suite du rapport sur la situation des arts visuels en termes d’économie et d’emploi, en application de l’article 45 de la loi LCAP, transmis au Parlement, la fin d’année 2018 sera consacrée à une concertation avec les organisations professionnelles au sujet d’une évolution du régime social et fiscal des artistes auteurs. En outre, le Conseil national des professions des arts visuels sera installé d’ici la fin de l’année 2018 : cette instance permettra un dialogue permanent avec les organisations professionnelles représentants le secteur.
 
@@ -3204,7 +3113,6 @@ La mise en œuvre de la politique en faveur de la création s’appuie sur :
 ### INDICATEUR 4.2 Intensité de représentation et de diffusion des spectacles
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 97 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3235,7 +3143,6 @@ Composante essentielle de leurs missions, l’activité de production doit cepen
 L’objectif fixé depuis plusieurs années à plus de 41 % est jugé satisfaisant et il convient désormais de stabiliser les résultats de cet indicateur afin de favoriser désormais la diffusion des œuvres.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### OBJECTIF N° 2
 
@@ -3267,7 +3174,6 @@ N1 = Montant des crédits de paiement inscrits sur les enveloppes personnel et f
 L’équilibre financier des structures repose en partie sur leur capacité à mener une gestion responsable de leur fonctionnement ainsi qu’à mobiliser des recettes propres. Le mode de calcul des sous-indicateurs a évolué afin d’adapter ces derniers aux agrégats de la liasse budgétaire en mode GBCP applicable aux opérateurs de l’État. De ce fait, l’indicateur « équilibre financier des opérateurs » a été fortement impacté, et les sous-indicateurs qui le composent ont vu leur méthode de calcul modifiée à compter de 2018. Les données de réalisation des années antérieures à 2018 n’ont pu en revanche être retraitées que pour 2017 (les données en mode GBCP n’étaient pas entièrement disponibles pour 2016). Concernant le premier sous-indicateur, le nouveau mode de calcul établit le niveau des fonctions support entre 50 et 60 % du budget des établissements. Ainsi, la prévision actualisée pour 2018, la prévision 2019 et la cible 2020 sont fixées à un niveau inférieur à 60 % pour que les établissements poursuivent leurs efforts destinés à contenir le poids des fonctions support malgré l’évolution mécanique de certaines dépenses de fonctionnement (alourdissement des charges liées aux bâtiments et aux assurances, à la sécurité, augmentation des charges de personnel).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 99 -->
 
 Par ailleurs, les structures sont encouragées à développer la part de l’autofinancement au sein de leurs recettes, notamment en recherchant de nouveaux mécènes et en veillant à élaborer une politique tarifaire adaptée, afin d’améliorer leur taux de ressources propres. Cependant, certains établissements connaissent des difficultés à mobiliser de nouvelles ressources et ce pour plusieurs raisons : la nécessité de ne pas pratiquer de trop fortes hausses de tarifs pour continuer de satisfaire aux objectifs de démocratisation culturelle, une mobilisation moins aisée du mécénat dans le secteur de la création, un plafonnement de la fréquentation et, enfin, des difficultés croissantes à obtenir des recettes de coproductions extérieures du fait de la tension des budgets artistiques des structures de production et de diffusion. Compte-tenu de ces éléments, les valeurs prévisionnelles globales sont fixées à 42% pour les années 2018, 2019 et 2020.
 
@@ -3291,7 +3197,6 @@ Sources des données : Pour le spectacle vivant : comptes financiers de l’Opé
 L’indicateur 2.2 mesure en premier lieu la part de la masse salariale des institutions consacrée aux rémunérations versées à des artistes. Dans le domaine du spectacle vivant, son niveau élevé est notamment lié à une activité soutenue de production dans les structures considérées. La contractualisation sur objectifs avec ces établissements permet d’inscrire comme prioritaire le développement de l’emploi artistique par un recours accru à des contrats de plus longue durée, par le renforcement des vérifications effectuées à l’égard d’un paiement intégral du temps de répétition des spectacles, ou encore par le développement de la présence artistique à travers des mécanismes souples et innovants, associant des institutions et des équipes indépendantes, comme l’accueil studio. Pour les opérateurs de l’État, le seuil arrêté consiste à veiller à ce que la part de la masse artistique ne descende pas en deçà de 25 % de la masse salariale totale. La prévision actualisée 2018 et les prévisions 2019 et 2020 sont donc fixées à 26 % de manière à aménager une marge de précaution. En adaptant l’indicateur à la GBCP, le périmètre a changé notamment pour l’Opéra National de Paris. Les masses artistiques de l'Opéra National de Paris qui sont affectées en théâtre en Ordre de Marche ( dit « TOM ») n'entrent plus dans le périmètre "dépenses artistiques".
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Dans le secteur des arts visuels, les acquisitions des FRAC sont cofinancées par l’État et les régions sur proposition des comités techniques d'achat indépendants. Pour ce qui concerne les acquisitions du FNAC et la commande publique nationale, l’État a la maîtrise de ces dispositifs au travers des objectifs qu’il fixe chaque année au CNAP.
 
@@ -3322,7 +3227,6 @@ Précisions méthodologiques
 Sources des données : Pour le spectacle vivant : enquêtes DGCA pour les centres dramatiques nationaux, les scènes nationales et les théâtres lyriques nationaux en région. Base OPUS pour l’Opéra national de Paris, les théâtres nationaux, l’Établissement public du parc et de la grande halle de la Villette, la Cité de la musique-  Philharmonie de Paris et le Centre national de la danse. Pour les arts visuels : rapports d’activités et enquêtes DGCA pour les fonds régionaux d’art contemporain (FRAC), les centres d’art, le Palais de Tokyo, le Jeu de Paume, la Cité de la céramique Sèvres-Limoges. Mode de calcul : 1ère ligne : N1 = Nombre de places vendues au siège pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées. 2e ligne : N1/N2 en % où : N1 = Nombre de places vendues au siège dans le cadre de sorties scolaires (classes accompagnées) pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées (hors CND et théâtres lyriques nationaux en région) ; N2 = Nombre de places vendues au siège pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées (hors CND et théâtres lyriques nationaux en région).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 101 -->
 
 3e ligne : N1/N2 en % où : N1 = Nombre de places vendues dans le cadre du tarif "public jeune" pour la saison n-1 / n. Dans ce stade de mise en place de l’indicateur, les données intégrées à ce titre ne correspondent pas à un seuil unique d’âge, les pratiques des salles dans ce domaine étant encore diversifiées (moins de 26 ans, moins de 28 ans, etc.). N2 = Nombre total de places vendues au siège des lieux de spectacles subventionnés de la saison n-1 / n. 4e ligne : N1 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts visuels subventionnés de l’année civile n. Les chiffres de fréquentation des structures subventionnées en région sont le fruit d’estimations. 5e ligne : N1/N2 en % où : N1 = Nombre cumulé de visiteurs en sortie scolaire (classes accompagnées) dans les murs et hors les murs. N2 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts visuels subventionnés de l’année civile n.
 
@@ -3331,7 +3235,6 @@ Sources des données : Pour le spectacle vivant : enquêtes DGCA pour les centre
 Dans le domaine du spectacle vivant, le niveau de fréquentation fournit un premier élément d’évaluation de l’attractivité des établissements, résultant à la fois de leur ambition artistique, de leur rayonnement local et de leur politique tarifaire. La progression de cet indicateur doit être recherchée par la mise en place de dispositifs, notamment tarifaires, visant à mieux répondre aux attentes du public, sans limiter toutefois la capacité des établissements à prendre des risques artistiques en matière de création contemporaine. Les évolutions parfois irrégulières de cet indicateur traduisent le fait que les établissements qui concourent au résultat sont tributaires, d’une saison à l’autre, de variations éventuelles dans le succès des spectacles auprès du public, et d’événements exogènes, comme la réalisation de travaux dans leurs salles de spectacles. La prévision actualisée 2018 et la prévision 2019 intègrent désormais les données de fréquentation en année pleine de l’Opéra Comique. Elles ont ainsi respectivement été fixées à 5 850 000 spectateurs et 6 000 000 à partir de 2019. Enfin, le ministère a décidé de maintenir la cible 2020 à 6 000 000 spectateurs, pour maintenir sa politique volontariste. Grâce aux très bons résultats de fréquentation des arts visuels en 2017, le ministère de la Culture souhaite, via la contractualisation prévue dans le cadre de la labellisation des FRAC et centres d'arts, maintenir une politique ambitieuse et conserver le seuil des 3 200 000 visiteurs. L’accueil du public scolaire constitue une part importante de l’effort des établissements de spectacle vivant et des arts visuels pour renouveler le public et sensibiliser les jeunes spectateurs et visiteurs. Le développement des politiques d’éducation artistique conduites en lien avec le ministère de l’Éducation nationale doit permettre d’élever progressivement le nombre de bénéficiaires. La part du public en sorties scolaires ne mesure cependant qu’une partie du travail conduit par les établissements en direction du public scolaire, qui inclut également l’accueil du jeune public hors temps scolaire et les opérations d’éducation artistique conduites en collaboration avec les établissements d’enseignement scolaire. Un sous-indicateur spectacle vivant a donc été créé : « part des jeunes dans la fréquentation totale des opérateurs ». Il regroupe les données des opérateurs, en ayant vocation à terme à être élargi aux labels. Pour les établissements du spectacle vivant, les prévisions relatives à la part du public scolaire dans la fréquentation totale est fixée à 16,5 % pour 2019, et ce malgré le contexte induit par le maintien du niveau d’alerte Vigipirate (et notamment son impact sur l’organisation de sorties scolaires). La cible 2020 s’établit à 18 %, dans la continuité des politiques mises en place en direction de ce public. Dans le secteur des arts visuels, la prévision actualisée 2018 ainsi que la prévision 2019 sont maintenues à 15 % au regard des résultats 2017. Malgré les conséquences du contexte sécuritaire sur la fréquentation, la cible à horizon 2020 est fixée à 16 %. Concernant la part des jeunes dans la fréquentation des opérateurs, s’agissant d’un nouveau sous-indicateur, les prévisions 2018 et 2019 ont été établies à respectivement 10 et 12 % en adéquation avec les résultats 2016 et 2017. Le ministère souhaite mener une politique volontariste et fixe à horizon 2020, une cible à 15 %.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### OBJECTIF N° 4
 
@@ -3359,7 +3262,6 @@ Pour la ligne spectacle vivant, les données (ex. 2017) correspondent au cumul d
 Le premier sous-indicateur vise à garantir qu’un tiers de l’activité des structures productrices (centres dramatiques et centres chorégraphiques nationaux, théâtres lyriques nationaux en région, Opéra national de Paris, théâtres nationaux et Opéra Comique) soit dédié a minima à la diffusion d’un spectacle en dehors de la ville siège afin de donner l'occasion à d'autres publics de découvrir ces œuvres. La prévision actualisée 2018 et la prévision 2019 sont supérieures à 2017 au regard des bons résultats des années précédentes. S’il convient dans un premier temps de stabiliser l’indicateur, une cible supérieure à 39 % est fixée à horizon 2020. Le second sous-indicateur mesure et évalue la capacité des FRAC à remplir deux de leurs missions principales, à savoir : donner à voir l'art contemporain et en faire la pédagogie sur l'ensemble du territoire national et à l'étranger. Cet équilibre respecte à la fois le souci de circulation des œuvres et le nécessaire maintien d’un travail local, notamment au regard des collectivités territoriales lorsqu’elles cofinancent ces établissements. Il s’agit de développer la diffusion des œuvres à l’échelle régionale.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 103 -->
 
 Conformément à leur mission de diffusion, les FRAC continuent d’investir les territoires en réalisant des manifestations hors les murs, soit 79 % pour l’année 2017. Ces bons résultats sont cependant à relativiser du fait de l’intégration de galeries d'exposition au sein même des locaux des nouveaux FRAC. Une diminution du taux d’exposition hors les murs est donc sûrement à prévoir dans les prochaines années. Les prévisions et cibles sont néanmoins actualisées : supérieures à 79 % d’expositions hors les murs demandées pour 2018 et supérieure à 80 % pour 2020.
 
@@ -3383,7 +3285,6 @@ Précisions méthodologiques
 Le sous-indicateur mesure la durée d’exploitation moyenne des spectacles sur une saison et dans un même lieu. Il traduit la politique volontariste du ministère de la Culture en matière d’allongement du nombre de représentations des spectacles sur une même saison au sein des établissements de spectacle vivant. L’augmentation du nombre de représentations a des répercussions positives sur l’emploi, l’économie du secteur ainsi que le développement et l’élargissement des publics. Cet objectif a ainsi été inscrit dans les lettres de missions des dirigeants d’établissements publics, dans les contrats de performance des opérateurs du programme 131 « Création » ainsi que dans les cahiers des missions et charges des labels. Des écarts importants étant constatés entre les différentes disciplines, le ministère a décidé de maintenir une position volontariste tout en fixant des cibles atteignables, soit 3,25 pour 2018 et 3,30 pour 2019 et 2020.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3410,7 +3311,6 @@ Le sous-indicateur mesure la durée d’exploitation moyenne des spectacles sur 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 105 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3435,7 +3335,6 @@ Le sous-indicateur mesure la durée d’exploitation moyenne des spectacles sur 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p106-t237 pages=106 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3460,7 +3359,6 @@ Le sous-indicateur mesure la durée d’exploitation moyenne des spectacles sur 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 107 -->
 
 ### DÉPENSES FISCALES3
 
@@ -3486,15 +3384,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 107 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p108-t353 pages=108 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -3512,7 +3407,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 109 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3551,7 +3445,6 @@ Le solde des transferts concernant le programme « Création » s’élève à 2
 90 000 € en AE et en CP sont transférés depuis le programme 224 « Transmission des savoirs et démocratisation de la culture » au titre de l’imputation sur ce programme, de la participation de l’État au fonctionnement de la Cité internationale de la tapisserie d’Aubusson, dans les locaux de laquelle est également présent un atelier de restauration du Mobilier National, service à compétence nationale (SCN) du programme ;
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 300 000 € en AE et en CP, sont transférés depuis le programme 224 « Transmission des savoirs et démocratisation de la Culture », au titre du soutien, depuis l’enveloppe dédiée à l’Éducation Artistique et Culturelle (EAC), au projet « Maîtrise Populaire » de l’Opéra Comique ;
 
@@ -3596,7 +3489,6 @@ La totalité des AE des contrats de projets État-Région (CPER) pour la périod
 Les crédits CPER demandés en 2019 permettront à l’État d’accompagner des projets d’investissements structurants en régions, dans le domaine du spectacle vivant avec la réhabilitation de la SMAC de Tourcoing dans les Hauts-de-France, ou encore la construction d’une salle mutualisée pour le centre chorégraphique national (CCN) et la scène nationale du Havre en Normandie. Dans le domaine des arts visuels, les crédits seront utilisés pour le lancement de la nouvelle implantation du fonds régional d’art contemporain (FRAC) de Limoges en Nouvelle-Aquitaine dans un ancien grand magasin en cœur de ville, ou encore le chantier de rénovation du centre régional de la photographie de Douchy-les-Mines dans les Hauts-de-France.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 111 -->
 
 <!-- tableau id=p111-t218 pages=111-112 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -3656,14 +3548,12 @@ Les crédits CPER demandés en 2019 permettront à l’État d’accompagner des
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La caisse nationale de retraite de l’Opéra national de Paris ainsi que la caisse nationale de retraite de la Comédie-Française sont également financées par des subventions pour charges de service public (catégorie 32), respectivement à hauteur de 14 003 382 € en AE et en CP et 3 311 774 € en AE et en CP. De même, les crédits à destination des manifestations nationale (500 000 € en AE et en CP) constituent des subventions pour charges de service public.
 
 Ces éléments expliquent l’écart constaté entre la somme des subventions pour charges de services public indiquées dans la partie « Justification au premier euro » et celle résultant des fiches opérateurs.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 113 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3703,7 +3593,6 @@ Pour ce qui concerne les crédits centraux, les CP demandés au titre d’AE d�
 En 2019, il s’agira pour partie de solder les opérations d’investissement déconcentrées encore en cours de financement, le réaménagement du site verrier de Meisanthal, l’acquisition de terrain pour le FRAC Ile-de-France, la réhabilitation de la scène nationale Le Carreau à Forbach).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3743,7 +3632,6 @@ Les aides aux organismes professionnels et syndicaux contribuent à la structura
 Enfin, le ministère intervient dans le champ du spectacle vivant par l’adaptation du cadre législatif et réglementaire national, le cas échéant en application de normes européennes ou internationales : règles de la propriété littéraire et artistique, transposition de la directive européenne sur l’harmonisation de certains aspects du droit d’auteur et des droits voisins dans la société de l’information, transposition de la directive dite « services », etc.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 115 -->
 
 Les moyens obtenus au titre de 2019 permettront de financer des actions répondant aux priorités gouvernementales en termes d’accès à la culture et d’irrigation culturelle des territoires.
 
@@ -3771,7 +3659,6 @@ Les moyens obtenus au titre de 2019 permettront de financer des actions réponda
 Les dépenses de fonctionnement s’élèvent à 274,28 M€ en AE et en CP et correspondent à l’ensemble des subventions pour charges de service public versées aux opérateurs de l’État dans le domaine du spectacle vivant (13 établissements publics nationaux et deux associations). Ces subventions représentent 39 % de l’ensemble des CP affectés à l’action 1. Elles sont destinées aux institutions suivantes :
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les dotations des opérateurs sont en stabilité par rapport à 2018.
 
@@ -3802,7 +3689,6 @@ Les crédits inscrits en PLF doivent permettre de financer la construction d’u
 13,93 M€ en AE et 8,75 M€ en CP sont prévus en 2019 pour poursuivre les travaux ne relevant pas de l’investissement courant des opérateurs, notamment le réaménagement et le traitement acoustique du hall Grüber pour le Théâtre national de Strasbourg (TNS) et la poursuite des travaux de désamiantage de l’IRCAM.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 117 -->
 
 Ces crédits couvrent également les travaux d’accessibilité aux personnes à mobilité réduite. Conformément à l’ordonnance du 26 septembre 2014 et au décret du 5 novembre 2014, les établissements du spectacle vivant ont déposé en septembre 2015 un projet définissant une programmation de travaux calée sur un calendrier et adossée à un plan de financement, les agendas d’accessibilité programmée (ADAP). Les travaux relatifs à l’accessibilité, qui ont débuté pour certains en 2016, se dérouleront sur une période de 3 à 6 ans et prévoient de mobiliser en 2019, 2,82 M€ en AE et en CP.
 
@@ -3835,7 +3721,6 @@ Relèvent, par exemple, de cette catégorie de dépenses :
 Ils sont versés aux collectivités territoriales ou à des structures exploitées en régie par les collectivités territoriales et cofinancées par l’État. Peuvent être citées en exemple de dépenses d’investissement, les scènes nationales, pour lesquelles les collectivités territoriales, propriétaires, assurent la maîtrise d’ouvrage des travaux. Quelques scènes conventionnées, opéras et orchestres en région sont également aidés en fonctionnement à ce titre, en raison de leur gestion en régie par les collectivités.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Transferts aux autres collectivités : 262,72 M€ en AE et 265,97 M€ en CP
 
@@ -3852,7 +3737,6 @@ En application des deux circulaires du Premier ministre du 24 juillet 2018 relat
 Les différents dispositifs de soutien au spectacle vivant du ministère soutenus sur crédits centraux d’intervention sont les suivants :
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 119 -->
 
 ### Aides à la création et aux nouvelles écritures (4,29 M€ en AE et en CP)
 
@@ -3883,7 +3767,6 @@ Par ailleurs, l’ONDA est soutenu à hauteur de 3,8 M€ au titre de sa mission
 Acteurs de l’économie sociale et solidaire, une attention particulière sera donnée aux lieux dits intermédiaires qui bénéficient d’une mesure nouvelle à hauteur de 0,25 M€ en AE et en CP : lieux de création et lieux de vie, souvent installés dans des friches industrielles ou agricoles, ces espaces constituent des points d’appui précieux pour retisser du lien, favoriser les solidarités et intensifier l’effort porté sur des territoires éloignés de la création et de l’offre culturelle. Leur engagement citoyen pourra être mieux accompagné avec la mise en place de conventionnements pluriannuels, plus adaptés à un ancrage territorial qui s’inscrit dans la durée.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Recherche, ressource et valorisation du patrimoine du spectacle vivant (13,79 M€ en AE et en CP)
 
@@ -3910,7 +3793,6 @@ Structuration des professions et de l’économie du secteur du spectacle vivant
 En outre, afin d’encourager le développement du secteur de l’économie sociale et solidaire dans le champ de la création artistique, des moyens nouveaux à hauteur de 0,25 M€ en AE et en CP seront dédiés aux porteurs de projets qui initient des logiques de coopérations et de mutualisations pour mieux structurer les professions artistiques (collectifs, groupements d’employeurs, dispositifs locaux d’accompagnement, etc.).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 121 -->
 
 ### 2) Crédits centraux – intervention – investissement : 3,13 M€ en AE et en CP
 
@@ -3931,7 +3813,6 @@ Les crédits déconcentrés d’intervention en fonctionnement sont consacrés a
 Les crédits d’intervention déconcentrés en fonctionnement de l’action 01 se répartissent comme suit :
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p122-t113 pages=122 -->
 | Typologie des bénéficiaires des crédits d’intervention déconcentrés | crédits PLF 2019 AE=CP | Nombre de bénéficiaires | Montant minimum attribué par bénéficiaire | Montant maximum attribué par bénéficiaire |
@@ -3983,7 +3864,6 @@ Les crédits d’intervention déconcentrés en fonctionnement de l’action 01 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 123 -->
 
 ### Les labels de création et de diffusion du spectacle vivant
 
@@ -4004,7 +3884,6 @@ Les équipes indépendantes Les aides aux équipes et ensembles artistiques dans
 Les festivals L’État apporte son soutien à des festivals structurants, de renommée nationale ou internationale, qui participent au développement des territoires en faveur des publics résidents ou touristiques. Une mission a été confiée par la ministre de la Culture en 2018 à Serge Kancel, inspecteur général des affaires culturelles, dont les conclusions, attendues pour la fin de l’année, devraient permettre l’élaboration d’une charte définissant les nouveaux critères d’intervention de l’État.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les résidences Les résidences visent à favoriser le rapprochement des artistes et des lieux, qu’ils soient labellisés ou non. Ce dispositif,  favorise les conditions d’émergence de production et d’aventures artistiques, notamment en faveur de la jeune création. Elles permettent également d’élargir l’offre artistique à des publics différents, de proximité, résidents ou touristiques, par des démarches de sensibilisation, de formation, de médiation et d’action culturelle. Le soutien de l’État aux résidences qui prend appui sur la circulaire du 8 juin 2016 relative au soutien d’artistes et d’équipes artistiques dans le cadre de résidences, pourrait connaître des évolutions d’ici la fin de l’année 2018, eu égard à la mission que le Président de la République a confié à Thierry Tuot en juin 2018, afin de réaliser un diagnostic complet des résidences d’artistes et de proposer des pistes de réforme.
 
@@ -4027,7 +3906,6 @@ Dans le cadre du CPER 2015-2020 : 10,75 M€ en AE et 13,6 M€ en CP sont prév
 Ces crédits permettront de financer des opérations ayant fait l’objet d’engagements de tous les partenaires publics. Il s’agira principalement de soutenir des opérations de réhabilitation ou des mises en sécurité telles que le CCN de Tours en région Centre val de Loire, La Maison de la danse à Lyon en Auvergne Rhône-Alpes ou le Phénix, scène nationale à Valenciennes dans les Hauts de France.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 125 -->
 
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -4053,12 +3931,10 @@ La création contemporaine dans les secteurs des arts visuels est un vecteur ess
 Aux côtés de la procédure de la « commande publique » d’œuvres d'art, la politique dite du « 1 % artistique » constitue un instrument essentiel du développement de projets artistiques dans les lieux publics. Le ministère veille ainsi au respect de l’obligation réglementaire par les maîtres d'ouvrages publics qui y sont soumis, à la promotion du dispositif, et en assure l’observation sur le plan national. Il accompagne aussi les initiatives privées qui rendent possible la présence des œuvres dans l’espace public (Nouveaux commanditaires, 1 immeuble, 1 œuvre).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Afin de favoriser la diffusion de la création sur tout le territoire, le ministère concourt avec les collectivités territoriales au développement et à la diversité des lieux de présentation, d’acquisition et de production d’œuvres plastiques contemporaines en soutenant en région 48 centres d’art contemporain, 22 FRAC, des lieux de résidences, etc. La politique de labellisation inscrite dans la loi relative à la liberté de la création, à l’architecture et au patrimoine permettra de renforcer la structuration de ces réseaux qui favorisent l’accès du plus large public aux œuvres présentant les formes actuelles des arts visuels. Au niveau central, le ministère soutient deux institutions au rayonnement national et international : le Jeu de Paume, spécialisé dans la photographie et le Palais de Tokyo qui repère et diffuse la création émergente sous toutes ses formes. Par ailleurs, afin de promouvoir la scène artistique française, le ministère accompagne des manifestations telles que la Biennale de Venise en lien avec l’Institut français, la Biennale de Lyon, mais aussi des manifestations ponctuelles, comme La Triennale de Milan en 2019 (design), Manifesta 2020 à Marseille ou Lille Capitale mondiale du Design 2020. Le soutien aux salons d'artistes, en tant qu’outils de diffusion au service de la pluralité des créations artistiques, ainsi que les aides attribuées par le CNAP en direction des galeries, des éditeurs et des producteurs audiovisuels, participent aussi à cette politique d’aide aux artistes et aux entreprises de la création et promeut la diversité du champ des arts visuels. L’action de l’Institut pour le financement du cinéma et des industries culturelles (IFCIC) contribue au développement économique de ces acteurs en facilitant pour ces entreprises l'accès au financement bancaire. Le soutien aux entreprises de la création (métiers d'art, arts appliqués, design, mode, etc.) constitue un axe fort et un atout essentiel pour l'économie de notre pays. Ces savoir-faire, favorisés par les politiques publiques de formation à la création et à la restauration et par l'environnement riche de musées et de centres d'art, participent de façon décisive à la création d'emplois et à l'exportation. Le Mobilier national et la Cité de la céramique – Sèvres et Limoges constituent des institutions de référence dans le domaine des métiers d’art de la création. Le ministère accompagne la structuration des différentes professions dans le champ des arts visuels, en soutenant les associations professionnelles. L’amélioration des conditions d’exercice des professions artistiques est une des priorités visant à permettre une plus grande sécurité des rémunérations, des conditions d’activité et des situations sociales et fiscales des professionnels du monde de l'art. Ces questions seront l’objet du Conseil national des professions des arts visuels qui sera installé à la fin de l’année 2018. L'action du ministère porte aussi sur les questions relatives aux statuts des créateurs et à la reconnaissance des professions. Le ministère favorise par ailleurs la structuration des relations entre les créateurs et leurs diffuseurs par son soutien aux organisations professionnelles dans leur travail d'information et de conseil et dans l’élaboration d’outils de professionnalisation favorisant l’instauration de relations contractuelles équilibrées. Dans le cadre du projet de loi de finances pour 2019, ces activités bénéficient de moyens nouveaux qui visent à la fois à consolider les institutions de référence (FRAC, centres d’art), mais aussi à poursuivre des actions en faveur de la mode et du design. Sont également prévus les crédits destinés à poursuivre le financement du projet de relocalisation du Centre national des arts plastiques à Pantin.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 127 -->
 
 <!-- tableau id=p127-t156 pages=127 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4093,7 +3969,6 @@ La dotation 2019 en CP est en reconduction par rapport à 2018. Le niveau d’AE
 #### Subventions pour charges de service public : 12,06 M€ en AE et en CP
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Ces subventions se répartissent entre les deux établissements publics relevant de cette action à savoir le Centre national des arts plastiques et la Cité de la céramique Sèvres-Limoges.
 
@@ -4116,7 +3991,6 @@ Centre national des arts plastiques Le CNAP est situé depuis 1988 à La Défens
 Le coût prévisionnel de cette opération est estimé à 48 M€ comprenant l’acquisition du foncier (et du bâti existant), réalisée en 2017. Les crédits inscrits en PLF 2019 doivent permettre de financer les études de maîtrise d’œuvre et la notification des marchés d'entreprises.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 129 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -4137,7 +4011,6 @@ Au-delà des seuls crédits d’intervention, des mesures fiscales viennent sout
 ### B/ Présentation par administration concernée et nature de crédit
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 En application des deux circulaires du Premier ministre du 24 juillet 2018 relatives à l’organisation territoriale des services publics et à la déconcentration et à l’organisation des administrations centrales, qui invitent à relancer le processus de déconcentration 1,68 M€ en AE et en CP sont transférés au PLF 2019 des crédits centraux aux crédits déconcentrés de l’action 02. Ces crédits qui en administration centrale finançaient des aides aux aides au projet et des structures hors labels et réseaux seront désormais répartis et programmés par les DRAC.
 
@@ -4160,7 +4033,6 @@ Ils sont également destinés aux salons et aux manifestations portés notamment
 Ces crédits permettent aussi la valorisation des actions en faveur de la présence de l’art dans l’espace public comme les journées du 1 % artistique dans les écoles et les établissements d’enseignement supérieur. Les grandes manifestations, ainsi que les actions de valorisation et de promotion de la scène française sont financées dans le cadre de cette dotation.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 131 -->
 
 #### Soutien aux lieux de création et de diffusion : 11,32 M€ en AE et en CP
 
@@ -4173,7 +4045,6 @@ Ces crédits permettent aussi la valorisation des actions en faveur de la prése
 Ces crédits comprennent la subvention d’investissement et d’équipement courant destinée au Palais de Tokyo (0,65 M€ en AE et en CP) et au Jeu de Paume (0,2 M€) Ils regroupent également des crédits finançant la commande publique d’œuvres d’art (2,8 M€ en AE et en CP). Cette procédure de commandes qui permet aux artistes de réaliser des projets novateurs conçus pour l’espace public, intervient dans l’aménagement ou la requalification d’espaces urbains ou de zones rurales. Ces crédits sont délégués en gestion en DRAC en fonction des projets retenus par la commission nationale de la commande publique. Dans les rapports annuels de performance, leur exécution est alors retracée dans la section des crédits déconcentrés. Enfin une enveloppe de 0,55 M€ en AE et en CP est destinée à financer des opérations d’investissement sur les bâtiments de la fondation nationale d’arts graphiques et plastiques (FNAGP) .
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### 3) Crédits déconcentrés – intervention – fonctionnement : 24,07 M€ en AE et en CP
 
@@ -4190,7 +4061,6 @@ En 2019, une mesure nouvelle de 0,13 M€ en AE et en CP permettra de consolider
 Les aides individuelles aux artistes (0,8 M€) Les aides individuelles à la création et les allocations d’installation d’atelier et d’acquisition de matériel permettent à des artistes de réaliser leurs projets de création ou d’aménager leur atelier. Attribuées sur proposition de commissions régionales consultatives, elles contribuent à accompagner les artistes dans le développement de leur carrière, notamment au début de leur activité et à améliorer leurs conditions d'exercice professionnelles.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 133 -->
 
 Les métiers d’art (0,55 M€) Outre les établissements et les services du ministère qui jouent dans ce domaine un rôle essentiel (Cité de la céramique de Sèvres-Limoges, Mobilier national, manufactures des Gobelins, de la Savonnerie, de Beauvais, etc.), plusieurs lieux de production, de recherche et de résidences de création sont soutenus au titre des crédits déconcentrés : c’est notamment le cas du Centre international d’art verrier à Marseille (CIRVA), du Centre des arts du feu et de la terre (CRAFT) à Limoges ou du Centre international d’art verrier à Meisenthal, et également de la Cité internationale de la tapisserie à Aubusson dont 0,09 M€ sont transférés en 2019 depuis le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
@@ -4211,7 +4081,6 @@ Dans le cadre du CPER 2007-2014 : 0,4 M€ en CP est prévu pour finaliser les o
 b) Opérations inscrites hors CPER : 3,68 M€ en AE et en CP 2,21 M€ en AE et en CP seront consacrés aux acquisitions d’œuvres par les Fonds régionaux d’art contemporain (FRAC) et aux charges des collections afférentes, qui s’inscrivent pleinement dans une logique d’investissement à travers l’enrichissement des collections. Cette politique a pour objectif que chaque région de France dispose d'une collection d'art contemporain de très haut niveau, dans une perspective de soutien aux artistes et de sensibilisation du public le plus large à la création contemporaine grâce, notamment, à une diffusion en dehors des lieux institutionnels de l’art contemporain. Près de 40 000 œuvres, produites par plus de 5 000 artistes, ont déjà été acquises avec ces crédits. 1,47 M€ en AE et en CP permettra de financer des opérations ayant fait l’objet d’engagements de tous les partenaires publics comme le FRAC Auvergne avec l’aménagement de la Halle au blé à Clermont-Ferrand et de solder des opérations déjà engagées telles que celle du FRAC de Caen en Normandie, ou de contribuer aux dépenses d’investissement de lieux comme le centre d’art contemporain le Magasin à Grenoble en Auvergne Rhône-Alpes.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -4222,7 +4091,6 @@ En reconduction par rapport à 2018, les dépenses d’opérations financières 
 Concernant le CNAP, la dotation en fonds propres correspond d’une part au budget d’acquisitions d’œuvres de l’établissement pour un montant de 2,25 M€ et d’autre part à l’enveloppe d’équipement courant pour 0,3 M€.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 135 -->
 
 <!-- tableau id=p135-t127 pages=135 -->
 - **Titre** : OPÉRATEURS
@@ -4244,7 +4112,6 @@ Concernant le CNAP, la dotation en fonds propres correspond d’une part au budg
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -4288,7 +4155,6 @@ Concernant le CNAP, la dotation en fonds propres correspond d’une part au budg
 (1)  La réalisation 2017 reprend la présentation du RAP 2017. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 137 -->
 
 <!-- tableau id=p137-t151 pages=137 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -4309,7 +4175,6 @@ Concernant le CNAP, la dotation en fonds propres correspond d’une part au budg
 Rappel du schéma d’emplois 2019 en ETP -11
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4357,7 +4222,6 @@ Le plafond des emplois rémunérés par le Centre national de la danse s’étab
 L’établissement public de la Cité de la musique – Philharmonie de Paris est un établissement public national à caractère industriel et commercial (EPIC) créé par fusion de l’association de préfiguration de la Philharmonie de Paris et de la Cité de la musique par décret du 24 septembre 2015. Placé sous la tutelle du ministère de la Culture, et dans la continuité des missions dévolues à l’établissement public de la Cité de la musique, il contribue au développement de la vie et de la pratique musicale et à la connaissance de la musique et de son patrimoine. Il œuvre, par une offre plurielle de manifestations musicales, à l’élargissement du public et à son renouvellement. Il soutient, dans leur diversité, les formations musicales qu’il accueille. Il concourt à l’information et à la formation musicale du public. Il participe aux échanges nationaux et internationaux dans le domaine de la musique.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 139 -->
 
 - Gouvernance et pilotage stratégique
 
@@ -4391,7 +4255,6 @@ Concernant l’axe patrimonial, outre les collections permanentes du Musée de l
 Le niveau de la subvention pour charges de service public est reconduit au PLF 2019. Elle s’élève à 34 075 k€, dont les subventions pour le projet Demos du programme 224 et versées en catégorie 32 La dotation en fonds propres relative aux investissements est également reconduite à hauteur de 2 150 k€.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p140-t149 pages=140 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4454,7 +4317,6 @@ Le plafonds d’emploi du Centre national des arts plastiques est reconduit en 2
 - 51 emplois rémunérés par l’État.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 141 -->
 
 ### CNV - Centre national de la chanson, des variétés et du jazz
 
@@ -4500,7 +4362,6 @@ Le plafond d’emplois du Centre national des variétés est reconduit en 2019 �
 - Missions La Comédie-Française fait partie des six théâtres nationaux (avec l’Odéon, la Colline, le TNS, Chaillot et l’Opéra-Comique). L'article 2 du décret n°95-356 du 1er avril 1995 confère à la Comédie-Française le statut d'établissement public national à caractère industriel et commercial (EPIC). Placé sous la tutelle du ministère de la Culture, l'établissement a pour mission essentielle de représenter les pièces de son répertoire et d'en assurer le rayonnement national et international. La Comédie-Française assure, sous l'autorité d'un administrateur général, la continuité d'une Troupe de comédiens qui comprend les sociétaires réunis dans la Société des Comédiens-Français et des pensionnaires. Le répertoire de la Comédie-Française est constitué des pièces françaises et étrangères, anciennes et contemporaines, qui sont reçues, étudiées et validées par un comité de lecture en vue de leur entrée au répertoire de la salle Richelieu. La Comédie-Française dispose en permanence d'une scène et d'une salle sises dans le bâtiment Richelieu, place Colette à Paris, où les spectacles sont présentés en alternance. Elle peut également exercer son activité sur d'autres scènes parisiennes appartenant à l’État, et dispose à titre permanent du Théâtre du Vieux-Colombier et du Studio-Théâtre, constitués en sociétés filiales, où peuvent se jouer des œuvres hors répertoire. La Comédie-Française doit faire rayonner les pièces de son répertoire, il lui appartient donc d'organiser des tournées en France et à l'étranger.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
 - Gouvernance et pilotage stratégique Eric Ruf a été nommé administrateur général le 4 août 2014 pour un mandat de 5 ans. Il dispose d’une lettre de mission signée par la ministre de la culture le 29 juin 2015. L’établissement dispose d’un contrat d’objectif et de performance validé par le conseil d’administration élargi. La lettre de mission de l’administrateur général a été signée par la ministre de la Culture le 29 juin 2015. Le contrat d'objectif et de performance a été validé et présenté en comité d'administration élargi, mais n'a pas été signé. Un premier schéma pluriannuel de stratégie immobilière (SPSI) a été signé le 25 mars 2014, et le second pour les années 2018-2020 a été présenté pour information lors du comité d'administration élargi le 15 mars 2018.
 
@@ -4527,7 +4388,6 @@ Concernant les perspectives budgétaires 2019, la subvention pour charges de ser
 Le niveau de la subvention pour charges de service public hors mise en réserve est reconduit au PLF 2019. Elle s’élève à 25 304 k€. La dotation en fonds propres relative aux investissements hors mise en réserve est également reconduite à hauteur de 356 k€.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 143 -->
 
 <!-- tableau id=p143-t149 pages=143 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4582,7 +4442,6 @@ Le niveau de la subvention pour charges de service public est reconduit au PLF 2
 Le plafond des emplois rémunérés par l’Ensemble intercontemporain s’établit à 47 ETPT au PLF 2019, en baisse de 2 ETPT par rapport à la LFI 2018 correspondant à la contribution de l’opérateur à la maîtrise de l’emploi public.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
 ### EPPGHV - Etablissement public du parc et de la grande halle de la Villette
 
@@ -4613,7 +4472,6 @@ Dans le cadre de son schéma de stratégie immobilière validé par le ministèr
 Hors mise en réserve, le niveau de la subvention pour charges de service public est reconduit au PLF 2019. Elle s’élève à 21 248 k€. Hors mise en réserve, la dotation en fonds propres relative aux investissements est également reconduite à hauteur de 3 300 k€.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 145 -->
 
 L’établissement a intégré au BI 2018 les montants de subvention d’investissement dont il savait qu’ils lui seraient versés en gestion au titre de travaux de modernisation acoustique du Zéinith, des Ad’ap et du bâtiment administratif.
 
@@ -4666,7 +4524,6 @@ Sèvres ;
 - la recherche d’un lieu attractif pour de nouveaux publics dans le cadre du Grand Paris.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
 Le contrat de performance pour la période 2019-2021 sera présenté au conseil d’administration de 2018, pour une mise en œuvre au 1er janvier 2019. Une fois validé par la commission scientifique des musées nationaux, puis présenté au conseil d’administration, le Projet Scientifique et Culturel, sera mis en œuvre au 1er janvier 2019.
 
@@ -4715,7 +4572,6 @@ Hors mise en réserve, le niveau de la subvention pour charges de service public
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 147 -->
 
 Le montant des emplois rémunérés par l’opérateur est relevé de 2 ETPT correspondant :
 
@@ -4752,7 +4608,6 @@ Sur le plan artistique, la saison 2019 sera composée de 3 titres phares d’un 
 La saison 2019 est construite de manière à stabiliser le modèle de l’établissement. Le nombre de productions est revu à la baisse par rapport à 2018 (7 productions contre 10 en 2018), de même que le nombre de représentations lyriques (44 en 2019 contre 54 en 2018). Les créations représentent 4 productions sur 7 (contre 9 créations pour 10 productions en 2018). La « marge artistique » prise en compte est également optimisée.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p148-t159 pages=148 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4803,7 +4658,6 @@ L’État assigne à l’Opéra national de Paris (ONP), établissement de réf�
 - assure l’excellence de la formation des danseurs du ballet par le biais de son École de danse située à Nanterre.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 149 -->
 
 - Gouvernance et pilotage stratégique
 
@@ -4838,7 +4692,6 @@ L’ensemble des projets de cette année anniversaire seront organisés avec le 
 Le niveau de la subvention pour charges de services public est reconduit au PLF 2019. Elle s’élève à 97 251 k€. La dotation en fonds propres relative aux investissements est également reconduite à hauteur de 1 500 k€.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p150-t149 pages=150 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4889,7 +4742,6 @@ Le plafond des emplois rémunérés par l’Opéra national de Paris s’établi
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 151 -->
 
 ### Théâtre national de Chaillot
 
@@ -4944,7 +4796,6 @@ Le plafond d’emplois de l’opérateur est reconduit en 2019 à hauteur de 139
 Le niveau de la subvention pour charges de service public est reconduit au PLF 2019. Elle s’élève à 9 480 k€. La dotation en fonds propres relative aux investissements est également reconduite à hauteur de 560 k€.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p152-t162 pages=152 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4999,7 +4850,6 @@ Le niveau de la subvention pour charges de service public est reconduit au PLF 2
 Le plafond d’emplois de l’opérateur est reconduit en 2018 à hauteur de 131 ETPT.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 153 -->
 
 ### TNS - Théâtre national de Strasbourg
 
@@ -5038,7 +4888,6 @@ Le niveau de la subvention pour charges de service public est reconduit au PLF 2
 Le plafond d’emplois de l’opérateur est reconduit en 2018 à hauteur de 97 ETPT.
 
 <!-- p. 155 -->
-<!-- entete-page: PROGRAMME 224 -->
 
 # Transmission des savoirs et démocratisation de la culture
 
@@ -5057,7 +4906,6 @@ Le plafond d’emplois de l’opérateur est reconduit en 2018 à hauteur de 97 
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Transmission des savoirs et démocratisation de la culture Programme n° 224 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5092,7 +4940,6 @@ En 2019 le ministère s’attachera à :
 - assurer le fonctionnement du Conseil national de l’Enseignement supérieur et de la Recherche artistiques et culturels (CNESERAC), instance consultative créée par la loi n° 2016-925 du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine, dite « loi LCAP »(décret n° 2017-778 du 4 mai 2017), qui permettra notamment de mieux faire entendre et partager les spécificités des différents secteurs de formation et de recherche du secteur culturel et d’élaborer de façon concertée, entre administration et professionnels, des orientations stratégiques communes ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture PROJET ANNUEL DE PERFORMANCES Programme n° 224 157 -->
 
 - poursuivre les actions visant à renforcer la diversité sociale et culturelle des élèves de l’ESC (mise en place de classes préparatoires intégrées) et à resserrer les liens entre création, innovation et industrie par le soutien à la jeune création et les professionnels à la fin de leur cursus à travers un accès facilité à des dispositifs tels que les ateliers de fabrication (fablab), les incubateurs, les couveuses d’entreprises, les pépinières, les espaces de co-travail (coworking) et les junior-entreprises ;
 
@@ -5119,7 +4966,6 @@ Par ailleurs, le lancement en 2018 de l’expérimentation du Pass Culture desti
 En matière numérique, le ministère de la Culture mettra en œuvre une stratégie ministérielle orientée vers la diffusion et la valorisation des contenus culturels numériques, en vue d’accroître leur accessibilité au plus grand nombre. Le ministère s’attachera à resserrer les liens entre les acteurs culturels et ceux de l’écosystème de l’innovation numérique en soutenant la structuration du tissu économique culturel. Enfin, la politique de numérisation des ressources culturelles continuera à évoluer pour articuler, d’une part, la dimension patrimoniale de la numérisation, essentielle pour conserver et rendre accessibles les informations et, d’autre part, l’approche fondée sur les usages, pour une diffusion au plus grand nombre.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Transmission des savoirs et démocratisation de la culture Programme n° 224 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ### POLITIQUE INTERNATIONALE
 
@@ -5142,7 +4988,6 @@ En 2019, le ministère maintient son action en faveur des artistes et technicien
 En 2019, le soutien du ministère se traduira également par la pérennisation du dispositif de compensation mis en œuvre en 2018 en faveur des artistes-auteurs suite aux effets de la hausse de la contribution sociale généralisée inscrite dans la loi de financement de la sécurité sociale en 2018. C’est la traduction, à travers le décret du 15 mai 2018, de l’engagement gouvernemental visant à assurer une neutralité financière de la réforme face à tout risque de perte d’achat.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture PROJET ANNUEL DE PERFORMANCES Programme n° 224 159 -->
 
 ### UNE POLITIQUE POUR LA LANGUE FRANÇAISE ET LE PLURILINGUISME
 
@@ -5175,7 +5020,6 @@ Au plan territorial, le ministère continuera d’accompagner les équipes des D
 Le ministère poursuit également son engagement dans une démarche de responsabilité sociétale, sociale et environnementale des organisations (RSO) structurée sous la forme d’une stratégie ministérielle, qui est aussi une déclinaison de la stratégie nationale de transition écologique pour le développement durable (SNTEDD) 2015-2020, et du plan « Administration exemplaire » fixé par la circulaire du Premier ministre du 16 février 2015.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Transmission des savoirs et démocratisation de la culture Programme n° 224 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 Enfin, après l’obtention en 2017 des labels « Diversité » et « Égalité » délivrés par l’Agence française de normalisation (AFNOR) certifiant qu’il travaille concrètement à garantir le respect de la diversité et de l’égalité dans ses pratiques internes et ses politiques culturelles, le ministère de la Culture poursuivra en 2019, d’une part, l’extension de la démarche de labellisation à l’ensemble de ses établissements publics et, d’autre part, la généralisation de cette action à l’ensemble des directions régionales des affaires culturelles (DRAC), des directions des affaires culturelles en outre-mer (DAC) et des services à compétence nationale (SCN) qui n’étaient pas dans le périmètre initial de labellisation. Par ailleurs, l’AFNOR procédera au premier audit de suivi intermédiaire des labels déjà accordés.
 
@@ -5206,7 +5050,6 @@ Enfin, après l’obtention en 2017 des labels « Diversité » et « Égalité 
 ### INDICATEUR 3.6 Indicateur transversal d'efficience de la fonction achats
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 161 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5242,7 +5085,6 @@ Commentaires techniques : l’enquête d’insertion a été mise en place en 20
 - au dénominateur : le nombre de diplômés (n-3) ayant un emploi en rapport ou non avec la formation reçue + le nombre de diplômés (n-3) en recherche d’emploi.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Sont donc laissés hors du dénominateur les diplômés (n-3) n’étant pas en recherche d’emploi. La 1ère ligne correspond aux résultats pour les diplômés des écoles nationales supérieures d’architecture, de l’INP et de l’école du Louvre, la 2ème ligne aux résultats des diplômés des écoles nationales supérieures d’art, la 3ème ligne à ceux des diplômés d’établissements d’ESC dans le domaine du spectacle vivant et du cinéma, et la 4ème ligne donne les résultats globaux.
 
@@ -5253,7 +5095,6 @@ Source des données : enquête ESC menée par le ministère en décembre 2016-f�
 La 10ème édition de l’enquête d’insertion des diplômés de l’enseignement supérieur Culture (DESC10), conduite 3 ans après l’obtention du diplôme, concerne les diplômés de l’année 2014, soit 6 804 diplômés recensés par les 92 établissements participant à l’enquête. Le taux de réponse s’élève à 43 %, soit un taux de réponse inférieur à ceux des années précédentes et cela malgré l’investissement de certains établissements dans les relances des non répondants ayant permis d’augmenter leur taux de réponse : l’École du Louvre a par exemple atteint un taux de 76 % et l’École nationale supérieure d’architecture et de paysage (ENSAP) de Lille un taux de 60 %. Au global, le taux d’insertion dans le champ du diplôme est en hausse passant de 80,30 % en 2016 à 82,34 % en 2017. Le taux global d’activité professionnelle (étudiants en activité à l’issue de leurs études, indifféremment dans le champ ou en dehors du champ du diplôme) progresse pour se situer à 87,66 % contre 86,80 % en 2016. Pour les diplômés (hors poursuite d’une formation ou autre situation), la situation se répartit comme suit : après 3 ans, 82,34 % occupent un emploi en rapport avec la formation reçue, 10,04 % occupent un emploi sans rapport avec la formation reçue et 7,62 % sont en recherche d’emploi. Le taux d’insertion dans le champ de l’architecture est en augmentation passant de 83,90 % en 2016 à 86,6 % en 2017. Ce taux d’insertion professionnelle demeure élevé compte tenu de la dégradation du marché de l’emploi dans le secteur de la construction constatée depuis 2011. Le secteur de la construction constitue le principal recruteur des diplômés en architecture et ces résultats confirment l’amélioration en tendance dans ce champ d’activité culturelle. Par ailleurs, le taux de recherche d’emploi continue de baisser de façon significative (5,02 % en 2017 contre 8,50 % en 2016). Ces résultats confirment l’amélioration globale amorcée dans ce champ culturel depuis 2015. Concernant les arts plastiques, le taux d’insertion des diplômés dans le secteur continue de baisser, passant de 61,81 % en 2016 à 57,62 % en 2017, à l’inverse du taux de diplômés employés hors champ, qui passe de 18,90 % en 2016 à 22,13 % en 2017. Dans le domaine du spectacle vivant, l’indicateur d’insertion professionnelle repart à la hausse, passant de 90,19 % en 2016 à 93,06 % en 2017. Le taux d’actifs en emploi en dehors du champ de la formation se stabilise à 2 %. En parallèle, le taux des diplômés placés dans une autre situation (formation, création d’entreprise, au foyer, etc.) retrouve son niveau d’avant 2016, presque nul (0,8 %). Dans le secteur du cinéma, le calcul de l’indicateur se base uniquement sur l’insertion des diplômés de l’École nationale supérieure des métiers de l’image et du son (ENSMIS) et se maintient à 69,6 %. La participation à l’enquête dans ce secteur s’est améliorée passant à 26 réponses comme en 2014. Dans le domaine du patrimoine, le niveau d’insertion repart à la hausse (65,31 %) après la chute observée en 2016 (59,9 %). Cette hausse s’accompagne d’une légère baisse du taux d’insertion hors champ qui passe de 18,80% en 2016 à 17,35 % en 2017. Ces résultats s’expliquent par le poids représenté par les élèves de l’École du Louvre dans l’enquête, école qui dispense une formation mobilisable au-delà du secteur du patrimoine. Il est à noter que la comparaison entre 2016 et 2017 doit être relativisée compte tenu du faible taux de réponse de l’enquête DESC 10, tenant compte de l’évolution dans la méthode de collecte des données. Les prochaines enquêtes DESC permettront de déterminer le caractère pérenne ou conjoncturel des tendances observées en 2017. Compte tenu de ces éléments, la prévision 2018 est actualisée à 82,50%. La prévision 2019 est fixée à 84 % et la cible 2020 actualisée au même niveau.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 163 -->
 
 ### OBJECTIF N° 2
 
@@ -5284,7 +5125,6 @@ Il s’agit des actions d’éducation artistique et culturelle menées par ou a
 Conformément au programme présidentiel, le plan de généralisation de l’EAC à l’ensemble des jeunes se poursuit en 2019. Il se traduit notamment par un renforcement de la politique interministérielle en partenariat avec le ministère de l’Éducation nationale, une mobilisation forte des structures culturelles (introduction d’un volet d’éducation artistique et culturelle dans les conventions et travail de sensibilisation des structures) et une amplification des politiques partenariales, en premier chef avec le développement des conventions avec les collectivités territoriales. L’indicateur prend en effet en compte une grande part des actions menées avec et par les établissements sous tutelle du ministère, ces actions étant en effet réalisées en partenariat avec une ou plusieurs structures culturelles, qu’il s’agisse de musées (ateliers ou visites scolaires), de théâtres, de scènes nationales, etc. A ce titre, l'enseignement de l'histoire des arts, désormais obligatoire à l'école primaire, au collège et au lycée, renforce le développement du partenariat entre établissements scolaires et structures culturelles.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Au vu des moyens consacrés à cette politique, la prévision est ainsi portée à 88 % en 2019 et la cible 2020 a été actualisée à 100 %.
 
@@ -5323,7 +5163,6 @@ Les DRAC ont travaillé localement avec les structures afin de réorienter une p
 Les crédits consacrés à l’EAC permettent d’envisager une prévision pour 2019 à 5,72 % et une cible 2020 actualisée à 6 %.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 165 -->
 
 ### OBJECTIF N° 3
 
@@ -5363,7 +5202,6 @@ Le coût moyen des fonctions de soutien par ETPT varie en fonction de l’exécu
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -5385,7 +5223,6 @@ Il convient de préciser que la carrière de l'ensemble des titulaires du minist
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 167 -->
 
 Précisions méthodologiques
 
@@ -5416,7 +5253,6 @@ Les différents ratios utilisés reprennent les définitions établies par Franc
 Le schéma pluriannuel de stratégie immobilière (SPSI) 2015-2019 pour l’administration centrale du ministère (projet CAMUS) a été finalisé fin 2015. Sa mise en œuvre opérationnelle se déroulera de 2019 à 2021. A ce stade, les ratios d'occupation sont réputés constants.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 3.5 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
@@ -5465,7 +5301,6 @@ Mode de calcul : La Direction des achats de l’État a mis en place une méthod
 La Direction des achats de l’Etat a modifié la méthode de mesure des gains début 2016, en répartissant les économies calculées pour un achat donné sur l’année en cours et l’année à venir selon la date de notification du marché. De ce fait, le nouveau chiffre de 2015 recalculé pourra être différent de celui affiché.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 169 -->
 
 Source des données : DAE et mission achats du ministère
 
@@ -5476,7 +5311,6 @@ Dans l’attente de la notification des objectifs d’économie d’achats 2019-
 A noter que pour l’exécution 2017, les données définitivement arrêtées et transmises par la DAE post échéance RAP 2017 ont été actualisées. La réalisation 2017 est donc de 4,42 M€ au lieu de 3,68 M€ comme précédemment renseigné.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5511,7 +5345,6 @@ A noter que pour l’exécution 2017, les données définitivement arrêtées et
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 171 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5542,7 +5375,6 @@ A noter que pour l’exécution 2017, les données définitivement arrêtées et
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p172-t237 pages=172 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5572,7 +5404,6 @@ A noter que pour l’exécution 2017, les données définitivement arrêtées et
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 173 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5603,7 +5434,6 @@ A noter que pour l’exécution 2017, les données définitivement arrêtées et
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 #### Transferts sortants hors Sauvadet
 
@@ -5630,7 +5460,6 @@ A noter que pour l’exécution 2017, les données définitivement arrêtées et
 - 300 000 € en AE=CP à destination du programme 131 « Création » au titre de la subvention d’équilibre de l’Opéra-Comique ;
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 175 -->
 
 - 100 000 € en AE=CP à destination du programme 186 « Recherche culturelle et culture scientifique » en raison du regroupement sur un seul programme des crédits destinés à la Culture scientifique et technologique industrielle.
 
@@ -5673,7 +5502,6 @@ En PLF 2019, le solde des transferts liés aux titularisations dans le cadre de 
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La totalité des emplois et crédits de titre 2 du ministère de la culture est regroupée sur un seul programme, le programme 224 « Transmission des savoirs et démocratisation de la culture » et une seule action, l’action 07 « Fonctions de soutien du ministère ».
 
@@ -5717,7 +5545,6 @@ Les prévisions de départs en retraite pour 2019 sont calculées en prenant en 
 Le nombre de primo-recrutements est estimé pour 2019 à 424 ETP, correspondant à 54 % du volume des entrées prévu.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 177 -->
 
 ### HYPOTHÈSES DE MOIS MOYENS
 
@@ -5775,7 +5602,6 @@ La ligne « Autres » intègre notamment :
 Le taux de cotisation employeur au titre des pensions de retraite des personnels civils est fixé pour 2019 à 74,60 %, dont 0,32 % au titre du financement des allocations temporaires d'invalidité. Le montant prévisionnel de l’allocation d’aide au retour à l’emploi (ARE) est de 1,3 M€ pour 300 bénéficiaires.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p178-t166 pages=178 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5821,7 +5647,6 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » correspond
 Pour 2019, le taux de glissement vieillesse technicité (GVT) positif est évalué à 1,14 % de la masse salariale, soit 5.799.046 euros (hors CAS Pensions). Le GVT solde s’établit à 4.214.280 euros, soit 0,31 % de la masse salariale (hors CAS Pensions), après prise en compte d’une économie de 1.584.766 euros liée au GVT négatif ou « effet de noria ». La ligne « autres » des autres variations des dépenses de personnels tient compte de la variation prévue de la fongibilité asymétrique technique (+0,25 M€) et du surcoût lié à la reprise du protocole PPCR (+0,75 M€).
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 179 -->
 
 <!-- tableau id=p179-t136 pages=179 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5872,7 +5697,6 @@ En 2019, l’enveloppe de mesures catégorielles sera mobilisée de façon à :
 La ligne « Autres » comprend notamment le soutien aux associations du personnel. Les « effectifs concernés » mentionnent le nombre de bénéficiaires éligibles.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### GRANDS PROJETS INFORMATIQUES
 
@@ -5917,7 +5741,6 @@ De nouveaux achats devraient intervenir en 2019, en complément de l’infrastru
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 181 -->
 
 ### GAINS DU PROJET
 
@@ -5977,7 +5800,6 @@ Pour 2019, plusieurs opérations au titre de la génération de contrats de plan
 La participation de l’État concernant le renouvellement des équipements et matériels du Fresnoy - Studio national des arts contemporains, en Nord-Pas-de-Calais, le financement d'Aquitaine cultures connectées (ex- bibliothèque numérique des savoirs en Aquitaine), de l'institut culturel basque ainsi que la mise en plate-forme numérique de production et de diffusion de contenus audiovisuels en Bretagne et l'acquisition d'équipements culturels numériques tout comme le soutien aux entreprises culturelles dans les domaines de la création et diffusion en Guyane se poursuivront tout au long de la génération 2015-2020.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 A partir de 2019, l'action 7 du programme 175 est transférée vers l'action 9 du programme 224. Le montant contractualisé CPER du programme 224 a été augmenté à due concurrence (1,48 M€) ainsi que le montant des crédits exécutés des années précédentes.
 
@@ -6034,7 +5856,6 @@ Enfin, Il est à noter qu'à ce stade, les montants d'AE engagées et de CP pay�
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 183 -->
 
 Les subventions pour charge de service public des opérateurs sont complétées par des crédits, budgétés en catégorie 32 "subvention pour charges de service public des opérateurs" qui recouvrent :
 
@@ -6043,7 +5864,6 @@ Les subventions pour charge de service public des opérateurs sont complétées 
 - l'enveloppe destinée à financer les frais d'adhésion des établissements de l'enseignement supérieur Culture aux communautés d'établissement ou d'université : 0,8 M€.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -6081,7 +5901,6 @@ La prévision de consommation des CP en 2019 sur AE engagées antérieurement s�
 Les CP demandés au titre d’AE d’années antérieures concernent principalement des opérations déjà lancées, dont les travaux vont soit démarrer soit se poursuivre : école d’architecture de Marseille, pour 3 M€, école d’art de Toulon Chalucet pour 1,2 M€, pôle culturel de Micheville pour 1 M€ ou encore le solde de la subvention d'investissement de l'école supérieure des beaux-arts de Nantes Métropole (ENSBANM) pour 0,8 M€.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 185 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6117,7 +5936,6 @@ Les deux premiers niveaux du schéma Licence-Master-Doctorat sont largement adop
 - contribuer à la structuration d’un champ académique autour des questions culturelles en alimentant les sciences sociales avec des projets mobilisateurs de recherche. Le ministère de la Culture, via son service d’études et de recherche (DEPS), finance et encadre directement des projets de recherche, sur lesquels il intervient comme coproducteur, assurant ainsi une actualisation des problématiques qu’il suit au sein de la communauté académique. Ces initiatives permettent de renouveler les forces disponibles du côté de la recherche et d’inciter la communauté à travailler sur les sujets qui font l’actualité du ministère.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Enfin, en ce qui concerne le statut des enseignants des écoles d’art, le ministère poursuit, en concertation avec les collectivités territoriales concernées, l'ambition d'une homogénéisation progressive des statuts et rémunérations ; 2. La consolidation de la dimension professionnelle
 
@@ -6154,7 +5972,6 @@ Plusieurs mesures sont mises en œuvre :
 - des expérimentations en faveur des publics ultra-marins (délocalisation d’épreuves de sélection, soutien à une plateforme d’appui pour les étudiants d’outre-mer arrivant en métropole).
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 187 -->
 
 <!-- tableau id=p187-t156 pages=187 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6185,7 +6002,6 @@ Les subventions versées aux établissements publics d’enseignement supérieur
 En PLF 2019, un redéploiement de crédits à hauteur de 1,2 M€ en AE et en CP est réalisé en faveur de la revalorisation de la subvention pour charges de service public de l’École nationale supérieure d’architecture (ENSA) de Paris-la-villette. Ces moyens sont destinés à faire face à la saturation de l’établissement en matière immobilière à travers la prise à bail d’espaces complémentaires de cours à compter de la rentrée 2018-2019. Ils permettront également de financer les coûts de fonctionnement supplémentaires qui seront ainsi générés.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Au-delà de cette évolution, les moyens des établissements publics, consolidés dans le cadre du PLF 2019, sont impactés par les mouvements de transfert suivants :
 
@@ -6216,7 +6032,6 @@ Les dépenses d’investissement des ENSA s’élèvent à 11,11 M€ en AE et 3
 La relocalisation de l’école d’architecture de Marseille s’inscrit dans une dynamique de coopération des forces de recherche portée par l’IMVT créé il y a une vingtaine d’années. Le nouveau bâtiment a vocation à accueillir trois entités aux missions complémentaires (l’école nationale supérieure d’architecture de Marseille (ENSA-M), l’Institut d’urbanisme et d’aménagement régional d’Aix-Marseille (IUAR) et l’École nationale supérieure de paysage (ENSP)) au sein du campus urbain de la ZAC Saint-Charles et formera un groupement interdisciplinaire permettant la fluidification des échanges, la création de nouveaux cursus ou diplômes, ou encore la diffusion de la culture architecturale.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 189 -->
 
 La maîtrise d’ouvrage du projet est assurée par le ministère de la Culture et déléguée à l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC). L’ouverture aux étudiants du nouvel équipement est prévue à la rentrée universitaire 2022. Il est prévu à ce titre 3 M€ en CP en 2019.
 
@@ -6247,7 +6062,6 @@ Les crédits prévus permettent de financer les opérations suivantes :
 Les études du schéma directeur, issu des études préalables, mettent en lumière, au-delà des opérations de stricte urgence réglementaire financées en 2018 sur la convention cadre OPPIC, un besoin de travaux urgents de mise en sécurité des personnes à hauteur de 6 M€. Les études seront conduites en 2019 et les travaux seront lancés à compter de 2020
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Réimplantation de l’école nationale supérieure d’arts de Cergy-Pontoise (ENSAPC) : 0,5 M€ en AE=CP En avril dernier, les collectivités territoriales ont témoigné leur volonté de soutenir le projet de relocalisation de l’école d’Art de Cergy. Les contributions des différents partenaires ont été évoquées ainsi que l’inscription du projet d’implantation d’un nouveau bâtiment  dans le prochain CPER. Le coût de la construction de cette nouvelle école est estimé à 25 M€ (hors foncier). Le plan de financement est à envisager avec la participation des collectivités territoriales. Le projet bénéficie d’un accord de principe de soutien de la région IDF dans le cadre du prochain CPER. Il est à noter que l’enveloppe qui était destinée à poursuivre la mise en œuvre des nouveaux agendas d’accessibilité programmée (AD’AP) n’existe plus en tant que tel. Les besoins des établissements d’enseignement supérieur du ministère de la Culture en matière de mise en accessibilité de leurs structures aux personnes en situation de handicap feront désormais l’objet d’une inscription dans leurs projets d’investissements respectifs.
 
@@ -6262,7 +6076,6 @@ Ces crédits correspondent aux bourses d’études et aides individuelles qui s�
 Ces crédits font l’objet en PLF 2019 d’une minoration à hauteur de 3 M€ tenant compte des moyens disponibles au niveau du CNOUS.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 191 -->
 
 Les bourses et aides inscrites en catégorie 61 « transferts aux ménages » correspondent à différents types d’aides :
 
@@ -6289,7 +6102,6 @@ Le réseau des écoles supérieures d’art comprend 44 établissements : 10 ét
 L’ensemble de ces établissements, hors ceux en régie pour lesquels des équivalences sont prévues, sont habilités à délivrer des diplômes nationaux.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 L’État représente environ 14 % du financement de ces écoles territoriales, hors ressources propres et autres ressources ponctuelles (appels à projets).
 
@@ -6316,7 +6128,6 @@ Dans le domaine des arts plastiques, 0,9 M€ en AE et en CP sont destinés au f
 Les crédits destinés à la formation continue des architectes (0,21 M€ en AE=CP) financent des opérations de formation continue pour les architectes dont les interventions sont reconnues d'utilité publique par la directive communautaire 2005/36/CE du Parlement européen et du Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles qui réglemente cette profession. Ces actions sont menées par divers organismes (ordre des architectes, conseils d’architecture, d’urbanisme et de l’environnement (CAUE), etc.). La priorité sera donnée aux actions mises en œuvre en partenariat avec les écoles d’architecture dont la formation continue est l'une des missions.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 193 -->
 
 Enfin, 2,8 M€ en AE et en CP sont dédiés en partie  à des actions de formation de demandeurs d’emplois ainsi qu’à des créations d’emplois de formateurs (0,2 M€). Ce soutien passe par des moyens apportés à des structures comme le fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) ou l’association organisation pour les projets alternatifs des entreprises (OPALE). Une grande partie de ces crédits (2,6 M€) sera consacrée à la pérennisation des mesures mises en place dès 2015 par le ministère de la Culture, à la suite des Assises de la jeune création, en faveur de l’ESC. Ces mesures visent à soutenir les étudiants, avant, pendant et après leur cursus et ainsi contribuer au renouvellement des formes et des professions et à l'émergence de nouveaux talents à travers une diversification sociale et culturelle de ses étudiants, un renforcement de l’intégration des écoles de l’ESC dans le paysage de l'enseignement supérieur et de la recherche et enfin un soutien à l'entrepreneuriat pour une meilleure insertion professionnelle (mise en place de monitorat et tutorat, classes préparatoires aux écoles supérieures d’art et de spectacle vivant, fab labs, incubateurs et pépinières).
 
@@ -6339,7 +6150,6 @@ A noter que ces crédits ont été renforcés à hauteur de 2,41 M€ en AE et e
 Sur le territoire, quinze établissements dans le domaine de la musique, treize établissements en danse, douze en théâtre, trois en cirque et un dans le secteur de la marionnette, sont habilités à délivrer des diplômes nationaux (certains en délivrant dans plusieurs domaines). Parmi ces écoles, on compte les conservatoires nationaux supérieurs de musique et de danse (CNSMD) de Paris et de Lyon, le conservatoire national supérieur d’art dramatique (CNSAD), l’école du Théâtre national de Strasbourg, l’école de danse de l'opéra national de Paris, l’institut international de marionnette, le Centre national des arts du cirque, etc.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Le budget apporté par le ministère de la Culture à ces structures s’élève à 12 M€ en AE et en CP destinés principalement aux formations aux métiers d’interprètes et d’enseignants dans les domaines de la musique et de la danse, du théâtre et du cirque.
 
@@ -6354,7 +6164,6 @@ Sont également soutenus à hauteur de 3 M€ en AE et en CP certains organismes
 Ces crédits sont en stricte reconduction par rapport à 2018.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 195 -->
 
 ACTION N° 02 15,3 %
 
@@ -6404,7 +6213,6 @@ La démocratisation de la culture repose aussi sur des actions en direction des 
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### DEPENSES D’INTERVENTION
 
@@ -6427,7 +6235,6 @@ La pratique artistique permet aux enfants de prendre confiance en eux, de réali
 - Effort pour le développement des pratiques dans le domaine du spectacle vivant (théâtre, musique, danse) (+ 1 M€) Le soutien aux pratiques artistiques et culturelles des enfants et des jeunes et à l’éveil artistique et culturel se caractérise par le renforcement de la présence d’artistes ou de professionnels de la culture dans des lieux d’accueil de la petite enfance, auprès des jeunes en temps scolaire (éducation nationale, enseignement agricole), extrascolaire, en temps de loisirs, ou dans des instituts médico-éducatifs, des hôpitaux, des unités de protection judiciaire de la jeunesse (PJJ), etc. Une attention particulière est portée aux jeunes des territoires prioritaires (quartiers politiques de la ville, zones rurales, territoires d’outre-mer). Les actions soutenues sont diverses : jumelages entre structures culturelles et établissement scolaire, résidences d’artistes, soutien aux initiatives des ateliers de fabrique artistique, encouragement aux pratiques amateurs, participation des jeunes aux chantiers archéologiques ou aux chantiers monuments historiques, le plan Génération Belle Saison, « La Classe, l’œuvre » qui ne concerne pas seulement les musées mais aussi les chantiers de fouille, les monuments historiques, « C’est mon Patrimoine », dispositifs d’éducation à l’image, etc.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 197 -->
 
 Ainsi, l’appel à projets « Création en cours » piloté par l’EPCC Clichy-Montfermeil consiste par exemple à accueillir chaque année plus de 100 artistes en résidence dans les écoles et collèges éloignés de l’offre culturelle (quartiers de la politique de la ville, zones rurales et périurbaines, territoires de montagne, outremer, etc.). Cette opération sera poursuivie en 2019 pour atteindre 135 résidences de jeunes artistes. 10 % du temps scolaire à l’école primaire sera consacré aux enseignements et aux pratiques artistiques qui seront enrichis au collège par des partenariats avec les artistes et les acteurs culturels des territoires. Au lycée, les élèves pourront participer à un atelier de recherche et de création (musique, danse, théâtre, etc.) en partenariat avec les réseaux culturels. Enfin, le ministère de la Culture s’associera également au Plan Mercredi porté par le ministère de l’Education nationale, afin d’accompagner les collectivités dans la mise en œuvre d’actions culturelles de qualité à destination des enfants en accueil de loisirs.
 
@@ -6446,7 +6253,6 @@ Une convention tripartite a été signée entre le ministère de la Culture, le 
 Les outils et usages numériques bouleversent le rapport à l’information, et élargissent le spectre des pratiques culturelles. Le ministère de la Culture est ainsi conduit à adapter ses politiques aux nouveaux modes d’accès à la culture.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - Soutien aux actions d’éducation aux médias et à l’information Dans le cadre de la lutte contre la manipulation de l’information, le nouveau plan d’éducation aux médias et à l’information (EMI) mis en œuvre en 2018 sera conforté en 2019. Ce plan (+3M€) vise en priorité les enfants de 11 à 13 ans. Il prend la forme d’un renforcement par le ministère de la Culture du soutien aux acteurs de l’EMI dès la rentrée scolaire 2018, tant au niveau national qu’au niveau local, dans l’objectif de toucher l’ensemble d’une classe d’âge. L’année 2019 verra également le déploiement progressif de l’EMI en bibliothèque, avec le renfort de jeunes en service civique. Il se traduira notamment par :
 
@@ -6469,7 +6275,6 @@ Le plan prévoit :
 - à moyen terme, un renforcement de la pratique chorale dans la formation initiale des professeurs et un renforcement de la formation des chefs de chœur. Ce plan est porté par de nouvelles chartes du chant choral qui seront proposées à tous les départements au cours de l’année 2018-2019. Les moyens mobilisés à l’échelon déconcentré contribuent également à la mise en œuvre de partenariats avec les Écoles supérieures du professorat pour former les futurs enseignants au projet d’EAC ainsi qu’au développement de modules de formation à destination des futurs professionnels de la culture.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 199 -->
 
 Enfin, les moyens consacrés à l’EAC en 2018 intègrent 4 M€ au titre de la compensation de la gratuité d’accès des enseignants aux établissements culturels patrimoniaux, budgétés en catégorie 32. Cette compensation vise à favoriser les visites des personnels enseignants afin de préparer les visites des classes.
 
@@ -6494,7 +6299,6 @@ Trois conventions sont expérimentées depuis la rentrée 2018 : la Condition pu
 Un label pourra être remis par les deux ministères avec le Haut Conseil de l’éducation artistique et culturelle (HCEAC) lorsque la ville sera parvenue à 100 % et se sera dotée d’une organisation permettant de le maintenir.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Le HCEAC est doté depuis la rentrée 2018 de deux collèges supplémentaires : un collège représentant de jeunes et un collège représentant de ces villes 100 % EAC.
 
@@ -6511,7 +6315,6 @@ L’année 2019 sera marquée par la montée en puissance du Pass’Culture pour
 - Un développement progressif Une enveloppe de 34 M€ est prévue en 2019, année de montée en puissance de l’expérimentation du Pass Culture démarrée en 2018 au bénéfice de 10 000 jeunes dans cinq départements. Cette dotation permettra d’étendre ultérieurement l’expérimentation , tout en développant un modèle économique fondé sur le public visé et la mobilisation de financements privés. L’élargissement du dispositif correspond aux engagements du ministère de la Culture.Il sera réalisé sur la base des premiers retours des testeurs, qui se montrent satisfaits de l’application, et de l’engouement ressenti chez les jeunes lors des évènements de terrain. L’adhésion progressive des acteurs culturels pour cette plateforme de médiation et de diversification culturelles est également indispensable et positive. Ce budget permet également d’envisager une pratique véritablement diversifiée des jeunes avec, dans un premier temps, un financement uniquement concentré sur le périmètre des offreurs physiques (cinémas, théâtres, libraires, etc.).
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 201 -->
 
 ### 2) Actions menées dans le domaine de la démocratisation culturelle, de l’irrigation culturelle du territoire et des pratiques amateurs (54,1 M€ en AE=CP)
 
@@ -6528,7 +6331,6 @@ Dans le cadre des partenariats avec les ministères chargés de la justice, de l
 Dans le domaine de la justice, sont financés, notamment, les programmes culturels des maisons d'arrêt et centres pénitentiaires : mise en place d’ateliers audiovisuels (lecture de l'image, analyse et programmation), d’ateliers d'écriture, de pratiques des arts vivants, etc. Sont aussi soutenus des projets autour du livre et de la lecture, les bibliothèques en milieu pénitentiaire étant un lieu privilégié de l’accès à la culture. En 2017 et 2018, les crédits ont permis le renforcement de la politique interministérielle Culture/Justice, se traduisant par une couverture totale des territoires en matière de conventions interministérielles régionales. Dans le domaine du handicap, les crédits déconcentrés sont versés à des associations œuvrant à l’accès à l’offre culturelle et à la pratique artistique pour les personnes en situation de handicap, qu’il soit visuel, auditif, moteur ou mental. Sont ainsi financés des outils visant à faciliter le déplacement des personnes à mobilité réduite dans les musées, des expositions accessibles au public malvoyant, l’audiodescription, ou la mise à disposition de tablettes pour les malentendants pour le spectacle vivant, des ateliers de créations et d’initiations à l’art dramatique pour un public sourd ou malentendant, etc. Des rencontres régionales à destination des professionnels mais aussi des plateformes numériques sont également soutenues. Dans le domaine de la santé, plusieurs directions régionales des affaires culturelles (DRAC) mettent en place des appels à projets conjoints avec les agences régionales de santé (ARS), afin de favoriser l’émergence et le développement de politiques culturelles au sein des établissements de santé, tant au bénéfice des usagers (patients et familles) que des personnels.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les jumelages sont encouragés entre les établissements hospitaliers et les équipements culturels (musées, centres d’art, conservatoire, bibliothèque, etc.…). Ces actions peuvent également se dérouler dans les structures relevant du domaine médico-social comme les instituts médico-éducatifs ou les établissements d’aide aux personnes âgées (EHPAD).
 
@@ -6543,7 +6345,6 @@ Le plan ministériel « Culture près de chez vous » lancé en mars 2018 et con
 - le déploiement à travers toute la France de 200 « Micro-Folies », musée numérique de proximité sur la période 2018-2019. Au titre de la politique de la ville, l’engagement du ministère de la Culture s’est concrétisé par la signature d’une convention triennale d’objectifs, le 8 février 2017, s’inscrivant dans le prolongement de la précédente (2014-2016). Elle renforce la territorialisation des politiques culturelles dans les quartiers prioritaires et réaffirme la mobilisation des structures culturelles grâce à des jumelages entre institutions culturelles et quartiers, en lien étroit avec le réseau associatif de proximité, le déploiement de 200 « Micro-folies », la priorité à la jeunesse, le soutien aux médias de proximité et l’appropriation du cadre de vie. En ce qui concerne l’aménagement culturel des territoires ruraux, le ministère de la Culture intervient dans le double objectif de favoriser l’accès aux pratiques artistiques et culturelles des habitants et de valoriser l’offre culturelle de ces territoires et des territoires voisins. Il œuvre en partenariat avec le ministère de l’Agriculture et de l’Alimentation dans le cadre de conventions régionales entre les directions régionales des affaires culturelles et les directions régionales de l’alimentation, de l’agriculture et de la forêt, centrées sur l’éducation artistique et culturelle dans les lycées agricoles ainsi qu’avec le ministère de la Cohésion des territoires en s’inscrivant dans la dynamique des contrats de ruralité mis en place depuis juin 2016, La culture est présente dans la majorité des 450 contrats de ruralité signés depuis juin 2016, en particulier dans les domaines de l’accès aux services culturels, de la valorisation du patrimoine, du tourisme culturel et de la cohésion sociale. Il est associé au Plan « Action cœur de ville » en faveur des villes moyennes qui jouent un rôle structurant de centralité pour les territoires ruraux. Le ministère accompagne le réseau des Centres culturels de Rencontre. Au niveau central, ces crédits accompagnent les fédérations et les associations nationales qui fédèrent les acteurs culturels des territoires ruraux, notamment la Fédération des parcs naturels régionaux, l’Association nationale des circuits de cinéma itinérants, l’Association nationale des Villes et Pays d’Art et d’Histoire, l’Association des centres culturels de rencontres, la Fédération des sites remarquables du goût etc. Le ministère de la Culture accompagne également les itinéraires culturels européens qui se développent sur les territoires ruraux ainsi que les fédérations d’éducation populaire qui développent leur action au plus près des populations de ces territoires, notamment,la Confédération nationale des foyers ruraux ou la Ligue de l’enseignement,. Les crédits centraux permettent enfin d’organiser conjointement des séminaires de formation en direction des enseignants de l'enseignement agricole et d'éditer chaque année un numéro spécial de la revue partagée « Champs culturels ».
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 203 -->
 
 Au niveau déconcentré, les crédits sont structurés autour de quatre axes principaux :
 
@@ -6558,7 +6359,6 @@ Au niveau déconcentré, les crédits sont structurés autour de quatre axes pri
 Soutien aux échanges et à la diffusion des cultures de l’Outre-mer Le ministère de la Culture finance (0,40 M€), à partie égale avec le ministère chargé des outre-Mer, le fonds d’aide aux échanges artistiques et culturels pour l’Outre-mer (FEAC). Ce fonds a pour objectif de favoriser la circulation des œuvres et des artistes et de développer les échanges artistiques et culturels entre l’outre-mer et la métropole, l’Europe et les pays situés dans leur environnement régional (Amérique latine, Caraïbes, Océan Indien et Pacifique sud).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - L’encadrement et développement des pratiques artistiques en amateur : 3,3 M€ En administration centrale, ces crédits sont destinés :
 
@@ -6595,7 +6395,6 @@ Dans le prolongement de la politique de numérisation des ressources culturelles
 A ce titre, Il  restera fortement engagé dans la politique gouvernementale en faveur de l’ouverture et de la réutilisation des données publiques, dans un double objectif de soutien au développement d’une économie numérique de la culture et de visibilité accrue des œuvres et des institutions culturelles sur internet.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 205 -->
 
 Enfin, le ministère de la Culture soutiendra , aux niveaux européen, national et local, le développement de contenus culturels pleinement accessibles en ligne et mieux exposés. Dans le contexte de la priorité donnée à la politique d’éducation artistique et culturelle, un effort particulier sera consacré à la production et à la mise à disposition de ressources pédagogiques culturelles numériques qui soient pertinentes et réutilisables. Accompagnement des acteurs culturels
 
@@ -6631,7 +6430,6 @@ L’action européenne et internationale du ministère de la Culture comprend qu
 - renforcer la place de la culture dans l’ensemble des politiques de l’Union européenne (UE) et notamment prêter une attention particulière à la négociation des futurs programmes de l’UE qu’ils soient dédiés spécifiquement à la culture (Europe créative 2021-2027) ou dans lesquels elle peut avoir une place (comme Horizon Europe ou des fonds structurels) et poursuivre la mise en œuvre des projets engagés tels le label européen du patrimoine ou encore Europeana, Les évolutions rendues possibles par le développement d’outils numériques sur les secteurs culturels sont également au cœur des actions de l’UE. Ainsi, le développement des contenus créatifs en ligne et de la numérisation du patrimoine culturel constituent une priorité de travail de l’UE de même que leurs conséquences en matière de droit d’auteur, concentration, rémunération, diversité culturelle, etc. Afin de permettre l'insertion des opérateurs culturels français dans la coopération culturelle européenne, le ministère de la Culture participe aux négociations européennes et soutient le Relais Culture
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Europe, point de contact français de l'Union Européenne et centre de ressources sur les politiques culturelles européennes. Il  apporte également un appui particulier à la coopération franco-allemande, moteur de la dynamique européenne ;
 
@@ -6656,7 +6454,6 @@ Europe, point de contact français de l'Union Européenne et centre de ressource
 Les crédits de l’action internationale s’élèvent à 7,39 M€ en AE=CP. Il s’agit principalement de crédits centraux d’intervention en fonctionnement (6,79 M€) . Les crédits dédiés à l’action des services déconcentrés situés en zones transfrontalières sont de nouveau revalorisés à hauteur de + 0,2 M€ en AE et en CP par rapport à la LFI 2018.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 207 -->
 
 ### Promotion de la création et des industries culturelles françaises à l'étranger : 0,72 M€ en AE=CP
 
@@ -6681,7 +6478,6 @@ Le ministère de la Culture soutient plusieurs organisations internationales act
 - Par ailleurs, les moyens des directions régionales des affaires culturelles (DRAC) situées en zones transfrontalières sont portés à 0,6 M€ (+0,2 M€ par rapport à la LFI 2018), afin de renforcer la mise en œuvre d’actions de coopération.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Diffusion des cultures étrangères en France et accueil des professionnels de la culture et des artistes étrangers en France : 4,16 M€ en AE=CP Diffusion des cultures étrangères en France (1,65 M€ en AE=CP)
 
@@ -6715,7 +6511,6 @@ Cette action s’articule autour de trois axes principaux : améliorer la qualit
 En matière immobilière, le schéma pluriannuel de stratégie immobilière (SPSI) 2015-2019 pour l’administration centrale du ministère a été finalisé fin 2015. Il s’agit d’un projet ambitieux destiné à réunir l’ensemble des services d’administration centrale dans trois bâtiments du ministère au lieu de sept actuellement, permettant ainsi de valoriser le patrimoine immobilier exceptionnel du ministère. Le financement de cette opération, estimé à 36,6 M€, sera assuré par des produits de cession et sera inscrit au compte d’affectation spéciale « Gestion du Patrimoine Immobilier de l’État ».
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 209 -->
 
 En matière de systèmes d’information, le plan de transformation numérique du ministère fixe six objectifs majeurs pour les prochaines années :
 
@@ -6750,7 +6545,6 @@ Dans le cadre interministériel animé par le ministère de la transition écolo
 En 2019, la mission des Archives du ministère de la Culture poursuit la définition et la mise en œuvre d'une politique de gestion et d’archivage des documents électroniques, en relation avec la sous-direction des systèmes d’information, le département de la stratégie et de la modernisation et l'équipe projet VITAM, afin d'améliorer la gestion de leurs documents par les services producteurs. Ainsi, un des facteurs de  réussite du programme « 100 % DEMAT » réside dans le déploiement d’une plateforme d’archivage électronique intermédiaire au ministère. Plusieurs chantiers sont en outre poursuivis : transfert et suivi du traitement des fonds historiques vers les Archives nationales, résorption de l'arriéré, sensibilisation et responsabilisation des opérateurs et de l'administration centrale par le biais de formations et d'actions d'expertise, ainsi que par la mise en place d'une politique d'archivage adaptée à chaque établissement.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Enfin, dans le cadre du projet CAMUS, la mission des Archives sera sollicitée sur de volumineux chantiers d’archivage : opérations d’archivage dans les bureaux sur le site des Bons Enfants, du service des Musées de France sur Pyramides et de la Direction générale de la création artistique actuellement sur le site de Beaubourg. La Mission est par ailleurs déjà fortement impliquée dans le chantier archives du service interministériel des Archives de France (SIAF) sur le Quadrilatère .
 
@@ -6789,7 +6583,6 @@ Dans le cadre de la nouvelle politique immobilière de l’État, le dispositif 
 Des efforts d'optimisation ont été faits sur ces postes au cours des précédents exercices et seront poursuivis en 2019. A noter qu’en PLF 2019 des crédits ont été redéployés depuis l’activité investissement en administration centrale vers les dépenses de fonctionnement qui correspondent à la nature réelle de ces crédits.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 211 -->
 
 ### Crédits centraux hors loyers budgétaires : 41,30 M€ en AE et 37,82 M€ en CP
 
@@ -6810,7 +6603,6 @@ Cette dotation permet de faire fonctionner et évoluer le système d’informati
 Ces crédits permettent la mise en place d'actions de formation continue pour l'accompagnement des personnels ainsi que l'organisation des concours et examens. Ces formations sont organisées par le département du recrutement, de la mobilité et de la formation du Secrétariat général et par les directions générales (Direction générale des patrimoines (DGP), Direction générale de la création artistique (-DGCA) et Direction générale des médias et des industries culturelles (DGMIC)).
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Ces crédits serviront également à prendre en charge la formation des apprentis dans le cadre du plan de développement de l’apprentissage dans la fonction publique de l’État (0,50 M€). Par ailleurs, conformément à la loi dite « Sauvadet », le ministère poursuivra la mise en place de formations et de concours spécifiques pour les agents non titulaires remplissant les critères fixés par la loi et désireux d’intégrer la fonction publique.
 
@@ -6831,7 +6623,6 @@ En application de la loi n° 2005-102 du 11 février 2005 et de son décret d'ap
 Ces crédits comprennent également les dépenses de restauration collective, de soutien aux associations du personnel et de médecine statutaire (consultations préalables des experts sur les situations examinées en comités médicaux et commissions de réforme ainsi que des consultations de pré embauche).
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 213 -->
 
 ### Affaires juridiques : 0,65 M€ en AE=CP
 
@@ -6854,7 +6645,6 @@ La totalité de la subvention est destinée à l'opérateur du patrimoine et des
 Ces dépenses se répartissent comme suit :
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Crédits centraux : 5,97 M€ AE=CP
 
@@ -6894,7 +6684,6 @@ L’action 8 du programme 224 bénéficiera, en 2019, de crédits à hauteur de 
 - le fonds national pour l’emploi pérenne dans le spectacle (FONPEPS) destiné aux entreprises du spectacle vivant et enregistré et aux artistes et techniciens qu’elles emploient. Ce fonds encourage la création d’emplois pérennes. Les aides, primes et subventions portées par ce fonds ont vocation à agir directement sur la création d’emplois pérennes en soutenant financièrement les entreprises et salariés dans ce processus le GIP café-culture, premier dispositif d’aide à l’emploi artistique dans les cafés, hôtels et restaurants, déployé depuis 2015 au niveau national, après une expérimentation en région Pays de la Loire. Son financement par le ministère de la Culture a été transféré en 2018 depuis le programme 131 « Création » vers le programme 224 « Transmission des savoirs et démocratisation de la culture » ;
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 215 -->
 
 - le fonds de professionnalisation et de solidarité : dispositif de soutien professionnel mis en place par l’État le 1er avril 2007 propose des solutions pérennes aux artistes et aux techniciens du spectacle en difficulté, afin qu’ils puissent poursuivre ou renouer avec une carrière professionnelle. Ce fonds est constitué :
 
@@ -6924,7 +6713,6 @@ Cette indemnité compensatrice, désormais inscrite en PLF, constitue une répon
 La gestion de ces crédits pour le compte du ministère est confiée aux deux organismes gérant le régime de sécurité sociale des artistes-auteurs, l’association pour la gestion de la sécurité sociale des auteurs (AGESSA) et la Maison des artistes (MDA).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Transferts aux autres collectivités : 25 M€ en AE et 12 M€ en CP
 
@@ -6943,7 +6731,6 @@ Le FONPEPS, mis en œuvre depuis 2017, a fait l’objet d’échanges entre les 
 En 2019, les subventions au GIP « Café-culture » et au collectif « Culture bar-bars » sont reconduites à hauteur de 0,11 M€. Elles permettront de financer l’aide à l’emploi artistique dans les cafés, bars, hôtels et restaurants.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 217 -->
 
 ACTION N° 09 0,2 %
 
@@ -6979,7 +6766,6 @@ Les actions mises en œuvre par la DGLFLF ont, d’autre part, pour objectif de 
 - observer les pratiques linguistiques :la politique linguistique doit pouvoir s’appuyer sur un ensemble d’enquêtes scientifiques destinées à mesurer la place et l’évolution des langues parlées en France. Les travaux de l’observatoire des pratiques linguistiques y contribuent, dans une perspective de diffusion et de partage du savoir dans ces domaines.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p218-t169 pages=218 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7020,7 +6806,6 @@ Par ailleurs, en matière de promotion de la langue française et du plurilingui
 - la construction d'une francophonie des savoirs, afin que le français demeure une langue majeure des sciences et des techniques.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 219 -->
 
 Pour ce faire, différentes mesures seront mises en œuvre notamment par le biais du numérique, levier indispensable pour faire vivre la langue française et la francophonie :
 
@@ -7033,7 +6818,6 @@ Pour ce faire, différentes mesures seront mises en œuvre notamment par le biai
 - le développement de la visibilité et de l'accessibilité des documents rédigés en français scientifique, technique et industriel sur internet.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p220-t127 pages=220 -->
 - **Titre** : OPÉRATEURS
@@ -7057,7 +6841,6 @@ Pour ce faire, différentes mesures seront mises en œuvre notamment par le biai
 La totalité des crédits en catégorie 32 prévus au titre de l’année 2019 sur le programme 224 n’a pas été ventilé entre les opérateurs, ce qui explique l’écart avec le montant indiqué dans la partie JPE. (157 706 k€).
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 221 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -7106,7 +6889,6 @@ La totalité des crédits en catégorie 32 prévus au titre de l’année 2019 s
 Rappel du schéma d’emplois 2019 en ETP -31
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7148,7 +6930,6 @@ En PLF 2019, la subvention pour charges de service public et la dotation en fond
 Le plafond d’emploi diminue de 1 ETPT au titre de la contribution à la maîtrise de l’emploi public.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 223 -->
 
 ### Centre national des arts du cirque
 
@@ -7202,7 +6983,6 @@ Le plafond des emplois rémunérés par l’opérateur s’élève à 37 ETPT, e
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
 En PLF 2019, la subvention pour charges de service public et la dotation en fonds propres sont en reconduction par rapport à 2018.
 
@@ -7247,7 +7027,6 @@ Un nouveau contrat d’objectifs et de performance couvrant la période 2019/202
 Une charte Égalité et diversité, rédigée en concertation avec l’ensemble des équipes, a été présentée au conseil d’administration en juillet 2018.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 225 -->
 
 ### Politique immobilière
 
@@ -7291,7 +7070,6 @@ Au PLF 2019, la subvention pour charges de service public augmente de 36 k€ po
 Le plafond d’emploi diminue de 1 ETPT au titre de la contribution à la maîtrise de l’emploi public.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
 ### CNSMD Paris - Conservatoire national supérieur de musique et de danse de Paris
 
@@ -7321,7 +7099,6 @@ Le troisième et dernier mandat de Bruno Mantovani, arrivant à échéance le 26
 En PLF 2019, la subvention pour charges de service public et la dotation en fonds propres sont en reconduction par rapport à 2018.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 227 -->
 
 <!-- tableau id=p227-t149 pages=227 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7383,7 +7160,6 @@ En PLF 2019, le niveau de la subvention pour charges de service public progresse
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
 Les plafonds des emplois rémunérés par l’établissement (+1 ETPT par rapport à 2018) et par l’État (-1 ETPT par rapport à 2018) tiennent compte du transfert d’un emploi du titre 2 vers le titre 3.
 
@@ -7408,7 +7184,6 @@ Les ENSA s’inscrivent dans le cadre des communautés d’universités et d’�
 Elles contribuent activement aux politiques de site par leur participation à des programmes innovants lancés par le ministère chargé de l’enseignement supérieur et sont inscrites dans la stratégie nationale pour l’enseignement (STRAnes) et la stratégie nationale de recherche (SNR).
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 229 -->
 
 Les écoles d’architecture sont également des acteurs scientifiques et économiques des territoires dans la mise en œuvre de la stratégie nationale pour l’architecture (SNA) et de la stratégie nationale pour le patrimoine en favorisant les rapprochements entre formation-recherche-métiers, en adaptant leur formation pour relever les défis sociétaux et en apportant leur expertise aux collectivités territoriales.
 
@@ -7435,7 +7210,6 @@ Le calendrier de réalisation de ces contrats est en cours d’harmonisation ave
 L’année 2019 sera marquée par la poursuite de la mise en œuvre de la réforme statutaire dont les nombreuses implications vont faire évoluer les établissements : l’élaboration d’une trajectoire des ressources humaines dans chaque école, la constitution concrète du corps des enseignants-chercheurs et le déploiement des nouvelles mesures de recrutement avec un concours, une qualification nationale, puis un recrutement au niveau des établissements.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
 Les écoles travailleront à améliorer leur visibilité et leur rayonnement aussi bien au niveau local qu’à l’international à travers la structuration de partenariats, le développement de leur capacité d’expertise et d’innovation afin de répondre aux défis sociétaux de l’architecture, de la ville et des territoires.
 
@@ -7493,7 +7267,6 @@ Le plafond des emplois rémunérés par les écoles enregistre une diminution de
 - 1 correction technique.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 231 -->
 
 Les emplois rémunérés par l’État enregistrent une augmentation de 29 ETPT qui s’explique de la manière suivante :
 
@@ -7545,7 +7318,6 @@ En PLF 2019, les subventions pour charges de service public et les dotations en 
 Le plafond d’emploi sur le titre 3 de l’école d’Arles augmente de 3 ETPT pour répondre aux besoins résultant de l'ouverture des nouveaux locaux.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
 ### ENSAD - Ecole nationale supérieure des arts décoratifs
 
@@ -7593,7 +7365,6 @@ Le plafond d’emploi sur le titre 3 diminue de 18 ETPT au titre d’un ajusteme
 L’École nationale supérieure des Beaux-arts (ENSBA) est un établissement public national à caractère administratif (EPA), placé sous la tutelle du ministère de la Culture. Conformément au décret n° 84-968 du 26 octobre 1984, l’école a pour double mission d’assurer, d’une part, un enseignement des arts plastiques préparant à la fois à la création artistique et aux missions pédagogiques et, d’autre part, la conservation, l’enrichissement et la valorisation de ses collections. De la tradition des académies associant enseignement et collections artistiques, elle a gardé la volonté d’inscrire la création au sein d’un patrimoine immobilier séculaire, abritant de très nombreuses œuvres d’art, et de maintenir la pratique d’une pédagogie fondée sur l’atelier. Le développement de l’école à Saint-Ouen marque la démarche volontariste de l’établissement de s’ouvrir aux enjeux sociaux et urbains contemporains.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 233 -->
 
 ### Contractualisation et orientations stratégiques
 
@@ -7643,7 +7414,6 @@ En PLF 2019, la subvention pour charges de service public et la dotation en fond
 Les plafonds des emplois rémunérés par l’opérateur (112 ETPT) et par l’État (98 ETPT) sont reconduits.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
 ### ENSCI - Ecole nationale supérieure de création industrielle
 
@@ -7686,7 +7456,6 @@ En PLF 2019, la subvention pour charges de service public et la dotation en fond
 Le plafond d’emploi augmente de 5 ETPT au titre d’un ajustement aux besoins réels de l’établissement.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 235 -->
 
 ### ENSMIS - Ecole nationale supérieure des métiers de l'image et du son
 
@@ -7741,7 +7510,6 @@ Le plafond d’emploi augmente de 1 ETPT au titre d’un ajustement aux besoins 
 En PLF 2019, la subvention pour charges de service public (6 118 k€) et la dotation en fonds propres (98 k€) sont en reconduction par rapport à 2018.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p236-t175 pages=236 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7780,7 +7548,6 @@ L’opérateur du patrimoine et des projets immobiliers de la Culture (OPPIC) es
 Le champ d’intervention de l’OPPIC a été élargi par le décret n° 2017-1168 en date du 13 juillet 2017. Il peut dorénavant intervenir à titre gratuit et à la demande du Ministre de la Culture, sur le patrimoine immobilier appartenant à l’État ou sur lequel il détient un droit réel, mis à la disposition d’autres personnes morales publiques ou poursuivant un objet culturel d’intérêt public. Il peut également exercer certaines de ses missions, à titre accessoire et gratuit et à la demande du ministère de la Culture, pour le compte de collectivités territoriales et de leurs établissements publics, ainsi que dans le cadre d’actions de coopération internationale. Il peut en outre accomplir ses missions, à titre accessoire et onéreux, pour le compte des collectivités territoriales, de leurs établissements publics ou d’autres personnes publiques, et pour celui des sociétés du secteur public de la communication audiovisuelle, ainsi qu’à l’étranger. En revanche, l’organisation logistique de la cérémonie nationale du 14 juillet est transférée au ministère des Armées conformément à la décision prise en réunion interministérielle du 6 juillet 2018.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 237 -->
 
 L’OPPIC intervient juridiquement soit en tant que maître d'ouvrage de plein exercice dans le cadre de conventions générales passées avec l’État (convention-cadre Culture et convention-cadre Culture-Défense) pour le suivi d’opérations urgentes ou ponctuelles (entretien préventif, clos et couvert…), soit en tant que maître d’ouvrage délégué dans le cadre de conventions particulières dites conventions de mandat adaptées à la conduite de projets longs et complexes.
 
@@ -7815,7 +7582,6 @@ La capacité d’autofinancement de l’établissement présente, pour la premi�
 L’OPPIC poursuit en 2019 la conduite de grandes opérations d'entretien/restauration et notamment :l’entretien des résidences présidentielles, le réaménagement du quadrilatère Richelieu de la Bnf, la restauration du pont transbordeur du Martrou à Rochefort (77), le schéma directeur du Château de Versailles, le schéma directeur du Château de Fontainebleau, le schéma directeur de restauration et d’aménagement du Grand Palais des Champs-Elysées, le schéma directeur des archives nationales (Rohan-Soubise), les études du schéma directeur du Centre National d’Art et de Culture Georges Pompidou, la rénovation des coupoles textiles et de la verrière de la Cité des Sciences du Parc de la Villette, l’aménagement du différé d’équipement du site des archives nationales de Pierrefitte-sur-Seine, la rénovation du Théâtre national de Chaillot, les travaux du bâtiment Moulin de la manufacture de Sèvres, la restauration du musée de Cluny, celle du pavillon Marsan des arts décoratifs et celle de l’Hôtel des Invalides, la rénovation du musée national de la Marine ainsi que l’aménagement des réserves de Dugny.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
 En outre, les études et le programme des travaux relatifs à l’installation de l’administration centrale du ministère de la Culture au sein du quadrilatère des Archives nationales confiées à l’OPPIC se poursuivent également.
 

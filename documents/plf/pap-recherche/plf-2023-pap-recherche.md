@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -287,7 +286,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Recherche et enseignement supérieur
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Recherche et enseignement supérieur Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -320,7 +318,6 @@ Après plus de deux années marquées par la crise sanitaire, l’année 2023 ap
 Le soutien apporté au pouvoir d’achat des agents publics à travers la revalorisation du point d’indice en juillet 2022 se traduit ainsi par une hausse des crédits de plus de 0,5 Md€ en 2023. Afin de lutter contre la précarité étudiante, le Gouvernement amplifie son soutien aux étudiants et notamment les plus modestes, par le déploiement de mesures exceptionnelles en faveur du pouvoir d’achat avec en particulier la revalorisation des bourses sur critères sociaux de +4 % à compter de la rentrée universitaire 2022-2023 et la prolongation sur l’année universitaire 2022-2023 du repas à 1 euro pour les étudiants précaires. Dans le même temps, la LPR continue sa montée en puissance avec, pour sa troisième année de mise en œuvre, une hausse majeure en crédits de 400 M€ sur la MIRES (dont +350 M€ pour le MESR) comme en emplois (+650 ETPT). Ces moyens supplémentaires sont notamment consacrés à la poursuite de la revalorisation indemnitaire annuelle à destination des personnels de recherche (+92 M€, qui s’ajoutent aux
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Recherche et enseignement supérieur Mission 11 -->
 
 ##### deux tranches équivalentes en 2021 et 2022), au financement de la recherche sur appels à projets et aux investissements pour maintenir les équipements et infrastructures de recherche au meilleur niveau international.
 
@@ -343,7 +340,6 @@ S’y ajoutent également les actions financées dans le cadre du programme d’
 Ils contribueront aussi à l’accueil de nouveaux profils d’étudiants, dans le cadre du plan Égalité des chances. La politique d’ouverture sur l’international reprendra son essor, conformément à l’orientation du Président de la République d’accroissement du nombre d’étudiants internationaux en mobilité en France. La France est aujourd’hui le sixième pays d’accueil des étudiants internationaux et le deuxième pays d’accueil non-anglophone. La stratégie « Bienvenue en France » se poursuivra avec des objectifs quantitatifs (cible de 500 000 étudiants internationaux en 2027, fixée avant la crise sanitaire) et qualitatifs (amélioration de l’accueil, label attribué aux établissements français, multiplication des formations dispensées en anglais …). Parallèlement, comme en 2022, des moyens seront mobilisés pour accompagner le déploiement hors de France des campus et formations des universités et des écoles françaises, avec une priorité affirmée sur l’Afrique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recherche et enseignement supérieur Mission Présentation stratégique de la mission PLF 2023 -->
 
 Enfin, les actions en faveur du bien-être étudiant seront approfondies. Les mesures mises en place durant la crise sanitaire pour apporter un soutien psychologique aux étudiants sont maintenues. 10 M€ supplémentaires sont destinés au développement des services de santé universitaires et à la lutte contre les violences sexistes et sexuelles.
 
@@ -372,7 +368,6 @@ La nouvelle génération de contrats de plan État-régions (CPER) mise en œuvr
 - la santé, avec la remise à niveau des locaux destinés aux formations de santé, qu’il s’agisse des formations médicales ou des paramédicales ;
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Recherche et enseignement supérieur Mission 13 -->
 
 - la transition numérique, grâce à l’adaptation des locaux aux nouvelles pratiques d’enseignement et d’apprentissage ou encore au développement des infrastructures numériques.
 
@@ -402,7 +397,6 @@ En dehors de la LPR, l’effort en faveur de la recherche se traduit également 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recherche et enseignement supérieur Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -453,7 +447,6 @@ Pour les diplômés de master, l’enquête a été réalisée à partir de déc
 Pour les titulaires du doctorat, l’enquête IPDOC est réalisée de décembre 2017 à avril 2018 auprès des 14 400 docteurs diplômés d’une école doctorale en 2014. La collecte est effectuée auprès de tous les établissements du supérieur co-accrédités pour une ou plusieurs écoles doctorales. Ils sont interrogés sur leur situation professionnelle au 1er décembre de l’année n, soit trois ans après l’obtention de leur doctorat. Le réalisé 2017 sera disponible en juin 2019.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Recherche et enseignement supérieur Mission 15 -->
 
 ##### Indicateur 1.2 : Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale (P150)
 
@@ -506,7 +499,6 @@ Une hausse de l'indicateur signifie une hausse du niveau d'études d'une génér
 La hausse de 0,9 point entre 2016 et 2017 marque la poursuite de la tendance antérieure  : depuis 2009, cet indicateur a connu une hausse de plus de 8 points, dont 3 points sont imputables au BTS, 3 points aux licences et 1 point aux diplômes paramédicaux.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recherche et enseignement supérieur Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIF 2 : Accroître la production scientifique des opérateurs de recherche et leur dynamisme autour des priorités nationales de recherche
 
@@ -548,7 +540,6 @@ Précisions méthodologiques
 Cet indicateur agrégé porte sur la production scientifique de la France entière et non sur la production des seuls opérateurs de la mission, le périmètre France étant très proche de celui de la mission (les opérateurs de recherche de la MIRES constituent en effet la quasi-totalité du périmètre France).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Recherche et enseignement supérieur Mission 17 -->
 
 Mode de calcul  : la part de publications scientifiques de la France est le ratio entre le nombre de publications originaires de France et le nombre de publications originaires de l’UE (part européenne) ou du monde (part mondiale). Ce calcul est exprimé en compte fractionnaire  : il tient compte du nombre de laboratoires signataires de chaque publication. Par exemple, une publication qui a trois adresses différentes, 2 en France et 1 en Allemagne, contribuera à la production française à hauteur de 2/3 et à la production allemande à hauteur de 1/3. L’indicateur est calculé à partir de la moyenne triennale glissante du nombre de publications scientifiques : la valeur en année n est la moyenne des nombres de publications constatés pour les années n, n-1 et n-2.
 
@@ -571,7 +562,6 @@ L’espace européen est un espace de référence pour la recherche française, 
 La loi du 24 décembre 2020, dite loi de programmation de la recherche (LPR), comporte non seulement une projection des ressources budgétaires des principaux programmes et acteurs de la recherche sur les 10 prochaines années, mais aussi une série de mesures qui vont avoir un effet positif sur la production de publications scientifiques. En particulier, l’amélioration de l’attractivité des carrières (revalorisation des salaires, création des chaires de professeur-junior…) va attirer de nouveaux talents vers les métiers de la recherche. De plus, l’amélioration des taux de réussite à l’appel à projets générique de l’ANR, combinée à l’augmentation du préciput que verse l’ANR aux établissements, dont en partie à destination spécifique des unités de recherche, va permettre aux chercheurs de passer moins de temps en recherche de financement de leurs projets pour se consacrer plus pleinement à leurs travaux scientifiques eux-mêmes et à la publication de leurs résultats, au meilleur niveau mondial. Enfin, le ministère mène depuis 2018 un travail de coordination et d’incitation des acteurs français pour favoriser leur mobilisation dans les appels à projets européens  : plan d’action national d’amélioration de la participation française aux dispositifs de financement de la recherche et de l’innovation (PAPFE). Cet effort doit ainsi permettre le renforcement du positionnement de la recherche française et l’accroissement des publications scientifiques. C’est donc notamment l’évolution de la place relative de la France par rapport à ses partenaires les plus immédiatement comparables, à savoir l’Allemagne et le Royaume-Uni, qui permet d’apprécier le réel niveau de performance des opérateurs de la mission.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recherche et enseignement supérieur Mission Présentation stratégique de la mission PLF 2023 -->
 
 La cible 2023 proposée, en décroissance légère par rapport à la réalisation 2021, prend en compte ce contexte, mais également l’impact positif attendu de la loi de programmation de la recherche et de France 2030 sur la dynamique scientifique nationale. L’objectif est donc de mettre un terme à la diminution constante de la part relative des publications françaises dans les productions scientifiques mondiales et européennes dans les trois prochaines années, ce que représentent les cibles proposées, qui restent néanmoins à ce stade extrêmement incertaines.
 
@@ -604,7 +594,6 @@ La crise sanitaire liée à la Covid-19 a impacté l’activité des systèmes d
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Recherche et enseignement supérieur Mission 19 -->
 
 <!-- tableau id=p019-t271 pages=19 -->
 | Part européenne (UE 27) | Unité | 2016 Réalisatio n | 2017 Réalisatio n | 2018 Réalisatio n | 2019 Réalisatio n | 2020 Réalisation (valeurs quasi-définitives) | 2021 Réalisatio n (valeurs estimées) | 2022 Prévision | 2023 Cible | 2024 Cible | 2025 Cible |
@@ -633,7 +622,6 @@ Cet indicateur se mesure par la part dans le décile des publications les plus c
 Afin d’identifier la production scientifique correspondant aux thématiques de société ou clusters, un corpus d’articles dans des revues à comité de lecture et actes de conférences est délimité pour chaque cluster dans la base de l’OST-HCERES, qui est une version enrichie du Web of Science. La base contient des revues scientifiques à diffusion internationale. Chaque corpus permet de caractériser la position internationale de la France sur la thématique correspondante. Il s’agit d’observer la contribution des laboratoires français aux recherches susceptibles d’irriguer en connaissances nouvelles les acteurs de chaque thématique.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recherche et enseignement supérieur Mission Présentation stratégique de la mission PLF 2023 -->
 
 Les corpus ont été délimités par modélisation thématique d’un ensemble d’articles obtenu par analyse textuelle ou par agrégation de catégories du Web of Science (pour les clusters Santé et Culture, créativité et société inclusive). De ce fait, un même article peut être sélectionné dans le corpus de plusieurs clusters. Les corpus retenus pour décrire les clusters étant partiellement recouvrants, les indicateurs ne peuvent être directement additionnés ou divisés. De plus, les biais de couverture peuvent être variables d’une discipline à l’autre. Aussi, même si les indicateurs ne peuvent être directement additionnés ou divisés. De plus, les biais de couverture peuvent être variables d’une discipline à l’autre. Aussi, même si les indicateurs sont normalisés pour la dimension disciplinaire, leur comparaison une année donnée doit être considérée avec prudence  ; c’est l’évolution temporelle des indicateurs qui constitue le signal le plus important pour apprécier l’évolution de la place de la France dans les recherches les plus visibles au niveau international.
 
@@ -668,7 +656,6 @@ Les corpus considérés correspondent aux publications sur les thèmes de 5 des 
 La cible 2023 proposée prend en compte ce contexte âprement concurrentiel. Néanmoins elle inclut également l’impact positif attendu de la loi de programmation de la recherche (LPR) sur la dynamique scientifique nationale pour l’ensemble des domaines de recherche. La loi du 24 décembre 2020 comporte non seulement une projection des ressources budgétaires des principaux programmes et acteurs de la recherche sur les 10 prochaines années, mais aussi une série de mesures qui vont avoir un effet positif sur la production de publications scientifiques. En particulier, l’amélioration de l’attractivité des carrières (revalorisation des salaires, création des chaires de professeur-junior…) va attirer de nouveaux talents vers les métiers de la recherche. De plus, l’amélioration des taux de réussite à l’appel à projets générique de l’ANR, combinée à l’augmentation du préciput que verse l’ANR aux établissements, dont en partie à destination spécifique des unités de recherche, va permettre aux chercheurs de passer moins de temps en recherche de financement de leurs projets pour se consacrer plus pleinement à leurs travaux scientifiques eux-mêmes et à la publication de leurs résultats, au meilleur niveau mondial. Enfin, le ministère mène depuis 2018 un travail de coordination et d’incitation des acteurs français pour favoriser leur mobilisation dans les appels à projets européens  : plan d’action national d’amélioration de la participation française aux dispositifs de financement de la recherche et de l’innovation (PAPFE). Cet effort doit ainsi permettre le renforcement du positionnement de la recherche française et l’accroissement des publications scientifiques.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Recherche et enseignement supérieur Mission 21 -->
 
 ##### OBJECTIF 3 : Participer activement à la construction de l'Europe de la recherche
 
@@ -701,7 +688,6 @@ Un cadre de suivi et d’évaluation pour la mise en œuvre de l’EER, est éga
 Le programme cadre de recherche et d’innovation est l’instrument financier de l’Union européenne qui complète les actions des États membres visant à la réalisation de l’EER.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recherche et enseignement supérieur Mission Présentation stratégique de la mission PLF 2023 -->
 
 L’indicateur mesure la participation aux projets sélectionnés par le programme cadre de recherche et d’innovation (PCRI), qui traduit l’existence de collaborations européennes pour la réalisation de projets de recherche de qualité et l’intérêt des équipes à candidater à ces appels d’offre. Au-delà, la coordination de ces projets sélectionnés marque une implication des équipes dans la conception et la conduite de ces projets.
 
@@ -743,7 +729,6 @@ Les cibles tiennent compte :
 Pour mémoire, la performance française dans le PCRI a fait l’objet d’un rapport détaillé d’une Mission conjointe des inspections CGE, IGAENR et IGF publié en 2016. Suite à la publication de ce rapport, un «  Plan d’action national d’amélioration de la participation française aux dispositifs européens de financement de la recherche et de l’innovation » a été déployé de 2018 à 2022 dont les effets ne pourront se mesurer que sur la participation française dans le nouveau programme Horizon Europe. Ce plan d’action nécessitait une mobilisation importante et coordonnée de l’ensemble des forces françaises à tous les niveaux pour impulser cette nouvelle dynamique en :
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Recherche et enseignement supérieur Mission 23 -->
 
 - mobilisant les acteurs de l’ESRI en particulier au travers des contrats que l’État passe avec ses opérateurs ;
 
@@ -779,7 +764,6 @@ Précisions méthodologiques
 La dépense intérieure de R&D (DIRD) correspond à la somme des moyens financiers nationaux et étrangers pour des travaux de recherche et développement expérimental (R&D) exécutés sur le territoire national (métropole et outre-mer) quelle que soit l’origine des fonds. On note DIRDE les dépenses de R&D des entreprises et DIRDA les dépenses de R&D des administrations, c’est-à-dire des secteurs de l’État, de l’enseignement supérieur et des institutions sans but lucratif. La projection de l’évolution du PIB utilisée pour les années 2022 à 2024 a été établie par la Banque de France (projections macroéconomiques pour la France effectuées dans le cadre de l’Eurosystème – juin 2022).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recherche et enseignement supérieur Mission Présentation stratégique de la mission PLF 2023 -->
 
 Mode de calcul :
 
@@ -810,7 +794,6 @@ Quant au PIB, après la hausse du taux de croissance de 6,8 % en 2021, les expe
 Les prévisions indiquées dans le tableau ci-dessus ont été établies en tenant compte de ces incertitudes mais aussi de l’objectif affiché de la LPR d’atteindre un effort de recherche de 3 % en 2030 et d’augmenter progressivement le budget de la recherche publique sur 10 ans.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Recherche et enseignement supérieur Mission 25 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -949,10 +932,8 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Recherche et enseignement supérieur Mission 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recherche et enseignement supérieur Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -1098,10 +1079,8 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche et enseignement supérieur Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Recherche et enseignement supérieur Mission 31 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -1147,7 +1126,6 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche et enseignement supérieur Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -1174,7 +1152,6 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 ##### MINISTRE CONCERNÉE : SYLVIE RETAILLEAU, MINISTRE DE L'ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Formations supérieures et recherche universitaire Programme n° 150 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1201,7 +1178,6 @@ La budgétisation pour 2023 pérennise les financements obtenus pour les créati
 S’y ajoute également les actions financées dans le cadre du programme d’investissements d’avenir (PIA) et de France 2030. Tous ces moyens permettront d’adapter progressivement l’offre de formation aux défis environnementaux et aux métiers de 2030, avec un objectif de plus grande professionnalisation des études.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Présentation stratégique Programme n° 150 35 -->
 
 Ils contribueront aussi à l’accueil de nouveaux profils d’étudiants, dans le cadre du plan Égalité des chances. La politique d’ouverture sur l’international reprendra son essor, conformément à l’orientation du Président de la République d’accroissement du nombre d’étudiants internationaux en mobilité en France. La France est aujourd’hui le sixième pays d’accueil des étudiants internationaux et le deuxième pays d’accueil non-anglophone. La stratégie « Bienvenue en France » se poursuivra avec des objectifs quantitatifs (cible de 500 000 étudiants internationaux en 2027, fixée avant la crise sanitaire) et qualitatifs (amélioration de l’accueil, label attribué aux établissements français, multiplication des formations dispensées en anglais …). Parallèlement, comme en 2022, des moyens seront mobilisés pour accompagner le déploiement hors de France des campus et formations des universités et des écoles françaises, avec une priorité affirmée sur l’Afrique.
 
@@ -1222,7 +1198,6 @@ La forme juridique des établissements continuera par ailleurs d’évoluer pour
 Les travaux engagés pour adapter les dispositions du code de l’éducation relatives à l’appréciation de la soutenabilité budgétaire des établissements devraient s’achever et leur apporter une plus grande souplesse de gestion.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Formations supérieures et recherche universitaire Programme n° 150 Présentation stratégique PLF 2023 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1275,7 +1250,6 @@ Les travaux engagés pour adapter les dispositions du code de l’éducation rel
 ##### INDICATEUR 6.4 : Efficience environnementale
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 37 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1288,7 +1262,6 @@ Les principales mesures devant contribuer à la réalisation de cet objectif s�
 L’insertion professionnelle est également au cœur des enjeux de l’enseignement supérieur. L’efficacité de notre appareil de formation supérieure doit s’apprécier de ce point de vue : certaines formations débouchent prioritairement sur l’insertion professionnelle immédiate (BTS, licences professionnelles) tandis que d’autres ouvrent à la fois à la poursuite d’études et à l’entrée sur le marché de l’emploi (BUT, licences générales, masters). La mission d’insertion professionnelle appelle le développement de l’orientation et de l’information des étudiants sur les débouchés associés à chaque formation, la participation des acteurs du monde professionnel à la conception, au fonctionnement et à l’évaluation des cursus. Elle suppose aussi le développement des temps de mises en situation professionnelle (stages, projets) grâce à l’implication des bureaux d’aide à l’insertion professionnelle (BAIP) et la constitution d’observatoires permettant de mesurer les taux d’insertion à chaque niveau et dans chaque filière. L’arrêté fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master indique l’importance d’une expérience en milieu professionnel et en particulier les stages comme modalité particulière d’acquisition de connaissances et de compétences nécessaires au sein de ces formations. La loi du 10 juillet 2014 tendant au développement, à l’encadrement des stages et à l’amélioration du statut des stagiaires précise les modalités d’intégration des périodes de formation et des stages en milieu professionnel dans un cursus pédagogique. La définition de référentiels de compétences pour chacune des mentions de licence ainsi que la rédaction de fiches RNCP enregistrées auprès de France Compétences témoignent du souci d’établir le lien entre le monde académique et le monde professionnel. D’une manière générale, la professionnalisation du premier cycle de l’enseignement supérieur est inscrite dans les priorités politiques et a donné lieu à une concertation large voulue et clôturée par la ministre chargée de l’enseignement supérieur. C’est à partir de ces travaux que l’arrêté relatif à la licence professionnelle a été revu et publié le 6 décembre 2019. Les établissements accrédités peuvent mettre en place une licence professionnelle en 180 ECTS, ouverte donc dès la première année de licence. Le DUT est transformé en licence professionnelle- bachelor universitaire de technologie, permettant ainsi une ouverture et une professionnalisation aux bacheliers attirés par la pédagogie universitaire propre aux IUT. Le nouveau cadre de la licence professionnelle a été mis en place à la rentrée 2021.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 La rapidité des évolutions scientifiques et technologiques, la fréquence des mutations professionnelles, les nécessités de l’adaptation à l’emploi et les enjeux de la promotion sociale conduisent désormais à concevoir la formation tout au long de la vie (FTLV) dans un continuum intégrant formation initiale et formation continue. La loi « liberté pour choisir son avenir professionnel » du 5 septembre 2018 a apporté à cet égard des outils importants autour de la définition d’une certification professionnelle et la définition des blocs de compétences constitutifs de toute certification. L’approche « FTLV » a renouvelé les problématiques de la formation continue.
 
@@ -1325,7 +1298,6 @@ Champ : France métropolitaine + DOM. Les diplômes retenus sont les premiers d
 L’indicateur 1.1 « Pourcentage d’une classe d’âge obtenant un diplôme de l’enseignement supérieur en formation initiale  » est un indicateur « synthétique » dont la valeur est la probabilité d’accès totale (exprimée en %) qu’aurait une personne successivement âgée de 17 à 33 ans d’accéder à un diplôme de l’enseignement supérieur. Cette probabilité totale est obtenue en sommant les 17 probabilités d’accès au diplôme à chaque âge entre 17 à 33 ans. Chaque probabilité par âge est estimée à partir des données les plus récentes disponibles en rapportant le nombre de diplômés observés à la population totale de cet âge.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 39 -->
 
 La répartition par âge des DEUST, DUT, BTS et licence, ainsi que pour des diplômés d’école d’ingénieur est connue et la tranche d’âge de 17 à 33 ans est retenue. La répartition par âge pour les autres diplômes n’est pas connue et des répartitions théoriques sont appliquées.
 
@@ -1375,7 +1347,6 @@ Source des données :
 - Source docteurs : l’enquête IPDOC 2019 du SIES/MESR interroge tous les docteurs diplômés d’une école doctorale française en 2016 (établissements d’enseignement supérieur de France métropolitaine + DOM + TOM).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 Mode de calcul :
 
@@ -1416,7 +1387,6 @@ Tous ces sous-indicateurs sont sensibles à la conjoncture économique. Les jeun
 Les prévisions sont fixées en cohérence avec l’ambition d’améliorer les résultats d’insertion professionnelle des jeunes diplômés, mais avec prudence néanmoins s’agissant d’un indicateur très sensible aux aléas de la conjoncture économique. Si la crise sanitaire liée à la Covid-19 a créé une situation d’incertitude exceptionnelle et a nourri l’anticipation d’une détérioration du marché du travail justifiant un effort sans précédent de la part du gouvernement (mesures d’urgence, puis plan de relance, d’une part, plan 1 jeune 1 solution, d’autre part), de nombreux secteurs économiques sont aujourd’hui en phase de recrutement. Cet engagement gouvernemental sans précèdent, conjugué à des situations de tensions fortes sur certains métiers, permet d’anticiper une insertion professionnelle plus forte que les années précédentes. Par ailleurs, le très fort développement de l’apprentissage dans l’enseignement supérieur contribue à l’amélioration continue de l’insertion professionnel à tous les niveaux, du BTS au master. Par ailleurs, l’indicateur d’insertion professionnelle des diplômés de BTS est affecté par le changement de la source de données (abandon des enquêtes insertion dans la vie active -IVA IPA et passage à Inserjeunes). Ce changement entraîne une rupture de la série de données et un décalage de la date d’observation. Néanmoins, la conjoncture économique très favorable sur le niveau de technicien ainsi que le fort développement de l’alternance en BTS devraient contribuer à l’amélioration de l’insertion des diplômés de BTS à 24 mois.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 41 -->
 
 Le cadre national des nomenclatures des formations donne une lisibilité renforcée aux diplômes universitaires de licence, licence professionnelle et master, et la professionnalisation des formations fait l’objet d’une attention particulière dans les textes réglementaires régissant les diplômes nationaux de licence et de licence professionnelle. Au total, l’objectif est de favoriser une meilleure adéquation entre l’offre de travail pour les jeunes diplômés de ces formations et les compétences pour lesquelles ils ont été formés.
 
@@ -1458,7 +1428,6 @@ La loi liberté pour choisir son avenir professionnel du 5 septembre 2018 favori
 L’enseignement supérieur dans son ensemble – mais notamment les universités – a une carte à jouer dans la définition des formations adaptées, la fluidité des processus administratifs, dès lors qu’il dispose d’un avantage reconnu en matière de qualité des formations, de lien à la recherche susceptible de favoriser l’innovation.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 2 – Améliorer la réussite des étudiants
 
@@ -1487,7 +1456,6 @@ Le fil conducteur de la réforme est celui de la spécialisation progressive du 
 Garantir la réussite de l’étudiant, c’est également construire le continuum bac-3/bac+3 entre le lycée et l’université. Il s’agit en premier lieu d’améliorer l’information des familles afin de faciliter l’orientation des futurs étudiants, objectif mis en œuvre par la simplification des intitulés et par la maîtrise du nombre de mentions de licence.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 43 -->
 
 L’amélioration de la réussite dans l’enseignement supérieur passe également par l’innovation pédagogique  : les pratiques liées au numérique révolutionnent l’art d’enseigner, et le CNF place cette question au centre des préoccupations des universités.
 
@@ -1538,7 +1506,6 @@ Une autre limite importante tient à la faiblesse des échantillons qui restrein
 Les dispositions prévues par la loi ORE du 8 mars 2018, puis définies réglementairement par les arrêtés du 30 juillet 2018, produisent déjà leurs effets sur les cohortes entrées dans l’enseignement supérieur en 2018 et donc diplômées à partir de 2021 pour les formations de niveau 6 (licence, etc.).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 La mise en place, à compter de la rentrée 2020 à titre expérimental, des diplômes bac+1 et notamment les formations supérieures de spécialisation (FSS), dont l’intitulé a été modifié en diplôme de spécialisation professionnelle (DSP), puis leur essaimage à compter de la rentrée 2021, doivent permettre de diplômer des jeunes qui recherchent des formations courtes, professionnalisantes, car elles s’adressent prioritairement mais non uniquement à des publics dont certains échappaient habituellement à une diplomation de l’enseignement supérieur.
 
@@ -1589,7 +1556,6 @@ Le taux de réussite en L1 rapporte le nombre de néo-bacheliers inscrits en p
 Le taux d’obtention de la licence en trois ou quatre ans rapporte le nombre d’étudiants ayant obtenu un diplôme de Licence à la session n au nombre d’étudiants inscrits pour la première fois en première année de licence à la rentrée universitaire n -4. Les étudiants ayant réussi le diplôme à la session n-1 à l’issue de la troisième année sont également inclus dans la réussite en 3 ou 4 ans.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 45 -->
 
 Le taux d’obtention du master en deux ou trois ans rapporte le nombre d’étudiants ayant obtenu un diplôme de master à la session N-1 ou à la session N au nombre d’étudiants inscrits pour la première fois en première année de master à la rentrée universitaire N-3.
 
@@ -1634,7 +1600,6 @@ L’autorité académique a donc toute latitude pour fixer des objectifs en lien
 L’indicateur « taux d’obtention du BTS en 2 ou 3 ans » concernant la mesure de la réussite en BTS a été revu pour analyser cette réussite en cohorte et s’aligner sur les autres mesures de la réussite étudiante en DUT, licence ou master. La cible 2023 à 65 % de taux d’obtention traduit la volonté d’une efficience renforcée et d’une augmentation très forte du taux de réussite des bacheliers professionnels, favorisée par les évolutions des programmes pédagogiques de ces formations à la suite de la dernière réforme du lycée et des évolutions pédagogiques au sein de ces formations permettant de mieux accompagner ces candidats.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 Sur la licence générale, les effets des mesures volontaristes prises depuis 2017 par le gouvernement en matière de réussite étudiante commencent à produire leurs effets. La part des étudiants ayant validé 60 ÉCTS en 1 ère année a ainsi augmenté de près de 10 points entre 2019 et 2020 et le taux de réussite en licence en 3 ou 4 ans  de 2 points pour les cohortes entrées en 2016, en comparaison avec celles entrées en 2015.
 
@@ -1681,7 +1646,6 @@ Limites et biais connus :
 Tout examen est susceptible d’être pris en compte, et pas seulement ceux de validation de diplôme, l’université définissant elle-même le contour des notes retenues pour renseigner cet indicateur dans la remontée SISE. Ce contour, qui peut être très large, est susceptible d’être différent selon les universités.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 47 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1734,7 +1698,6 @@ La part des néo-bacheliers qui reçoivent une proposition à la clôture de Par
 - accélération du processus d’admission en réduisant le délai de réponse du candidat à 2 jours à compter de 2022 et via la hiérarchisation des vœux en fin de phase principale ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 - mise en place d’un pilotage plus fin des données d’appel, en optimisant notamment les possibilités de surbooking, permettant ainsi d’anticiper les désistements connus sur certaines formations.
 
@@ -1763,7 +1726,6 @@ Deux indicateurs bibliométriques mesurent la part de la science française par 
 Pour le programme 150, les deux premiers sous-indicateurs mesurent la « part des publications de référence internationale produites par les opérateurs du programme » d’une part dans l’Union européenne (UE à 27 depuis le 31 janvier 2020) et d’autre part dans le monde. Le sous-indicateur portant sur la part des publications produites au sein de l’espace France-Allemagne-Royaume-Uni a été enlevé en 2021, en prévision de son remplacement par un sous-indicateur thématique portant sur la science de la durabilité, ce qui est effectif à partir de 2023.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 49 -->
 
 Dans un contexte concurrentiel à l’échelle européenne et compte tenu de la montée en puissance de nouveaux acteurs de niveau mondial tels que la Chine, l’Inde, le Brésil, la part des publications de référence internationale des opérateurs du programme connaît une érosion légère mais régulière. Pour la part des publications des opérateurs à l’échelle de l’UE, la baisse est observée depuis 2013.
 
@@ -1805,7 +1767,6 @@ Le dernier sous-indicateur portant sur la « spécialisation dans les sciences 
 Le corpus thématique de publications est construit à partir de 2 mots-clés couvrant les sciences de la durabilité  : sustainability et sustainability science. La méthode de délimitation de corpus mise en œuvre par l’OST comporte plusieurs étapes. Une première étape sélectionne les publications dans la base à l’aide de mots-clés utilisés au niveau du titre, du résumé de la publication ou parmi les mots-clés des auteurs. Une deuxième étape identifie les thèmes du corpus par l’utilisation d’un modèle probabiliste des fréquences des mots (topic model ou modèle de thèmes révélés). Ensuite les éventuels thèmes hors du domaine sont repérés et les documents centrés sur ces thèmes sont retirés de la sélection initiale.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 Limites et biais connus :
 
@@ -1836,7 +1797,6 @@ Les principaux leviers d’action mis en œuvre sont les suivants :
 \2. A l’échelle européenne, le ministère accompagne les opérateurs dans le cadre du 9 e programme-cadre pour la recherche et l’innovation, Horizon Europe (2021-2017). Avec une planification stratégique de la recherche et de l’innovation organisée en trois piliers et six clusters thématiques (pilier 2), Horizon Europe a vocation à consolider l’espace européen de la recherche qui est de très loin l’alliance internationale la plus importante de collaboration intergouvernementale pour la recherche et l’innovation. Horizon Europe prend le relais de « Horizon 2020 » (H2020), qui a été incitatif pour les opérateurs, en synergie avec le programme du Conseil européen de la recherche (CER). Pour accompagner la dynamique européenne impulsée par le programme « H2020 », le ministère s’était doté d’un agenda « France Europe 2020 », comportant une stratégie nationale de recherche articulée avec une stratégie nationale d’enseignement supérieur, ainsi que des mesures spécifiques pour favoriser le transfert et l’innovation.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 51 -->
 
 \3. Le programme MOPGA (Maker Our Planet Great Again), lancé en juin 2017, soutient les recherches relatives aux enjeux du changement climatique visibles à l’international au moyen de l’accueil de chercheurs internationaux dans des unités de recherche des opérateurs. Ce programme du PIA a également été soutenu par le MEAE, et coordonné par le MESR, avec le financement d’étudiants en master, de doctorants et de post-doctorants (le 5e AAP a permis par exemple de financer la venue de 40 post-doctorants pendant 1 ans). Un projet de PEPR dédié à la science de la durabilité, et venant compléter ceux sur l’eau et le sol, est en cours d’élaboration.
 
@@ -1865,7 +1825,6 @@ Deux indicateurs permettent de mesurer cet objectif. Le premier indicateur mesur
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -1914,7 +1873,6 @@ Les principaux leviers d’action mis en œuvre sont :
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 53 -->
 
 Précisions méthodologiques
 
@@ -1947,7 +1905,6 @@ En matière de formation supérieure, la mobilité étudiante est l’un des pri
 C’est tout particulièrement en Europe que cette internationalisation croissante des établissements français est perceptible. La mise en œuvre du processus de Bologne a considérablement renforcé les mobilités dans la période récente, avec notamment la fixation d’un objectif visant à ce qu’au moins 20  % des diplômés de l’Espace européen de l’enseignement supérieur ait suivi une période d’études ou de formation à l’étranger. Mais au-delà de l’espace européen, l’accueil des étudiants étrangers constitue une caractéristique remarquable de notre enseignement supérieur et est un atout pour le rayonnement culturel comme pour l’influence internationale de la France. L’accueil des étudiants étrangers se formant en France, et plus précisément des étudiants en mobilité selon la définition de l’UNESCO, doit être privilégié. Le Premier ministre a annoncé en novembre 2018 la stratégie d’attractivité Bienvenue en France, qui vise notamment un objectif de doublement du nombre d’étudiants en mobilité accueillis d’ici 2027, pour arriver à un total de 500 000. Dans le cadre de la négociation des contrats de site au cours de laquelle est engagée une réflexion sur la qualité des formations des établissements, est privilégié notamment le renforcement de la lisibilité et de l’attractivité internationale d’une offre de masters et de doctorats adossée aux forces scientifiques et en phase avec les partenaires économiques.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 L’accueil d’enseignants-chercheurs étrangers est à la fois une condition et un indicateur de l’excellence de nos établissements, à la croisée de leurs activités d’enseignement et de recherche. Dépassant les différentes formes d’accueil provisoire qu’il est difficile de mesurer précisément, un indicateur vise à apprécier le dynamisme des recrutements permanents et l’attractivité, à cet égard, des opérateurs du programme 150.
 
@@ -1988,7 +1945,6 @@ Source des données :
 Données administratives recueillies via le Système d’information sur le suivi de l’étudiant (SISE) – MESR – Sous-direction des systèmes d’information et des études statistiques – SD– SIES
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 55 -->
 
 Mode de calcul :
 
@@ -2031,7 +1987,6 @@ L’indicateur rapporte le nombre d’enseignants-chercheurs de nationalité ét
 Il est donc centré sur les flux de recrutement et non les stocks : il s’agit de mesurer la part d’enseignants-chercheurs de nationalité étrangère parmi les enseignants-chercheurs recrutés par concours dans l’année. Sont concernés les maîtres de conférences recrutés en application de l’article 26-1-1 du décret n° 84-431 du 6 juin 1984 et les professeurs des universités recrutés en application des articles 46-1 à 46-4 du même décret.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 Limites et biais connus :
 
@@ -2077,7 +2032,6 @@ La « part des articles co-publiés avec un pays membre de l’Union européenn
 L’indicateur est calculé à partir de la moyenne triennale glissante du nombre de publications (la valeur en année n est la moyenne des nombres de publications constatés en n, n-1 et n-2).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 57 -->
 
 Limites et biais :
 
@@ -2116,7 +2070,6 @@ Les recherches collaboratives sont favorisées par le déploiement des programme
 Le niveau d’ores et déjà élevé des co-publications européennes, les incertitudes sur la situation sanitaire à venir et l’impact du Brexit et les efforts pour diversifier les collaborations avec des acteurs hors Europe (Canada, États-Unis, Corée, Japon…) conduisent à privilégier l’hypothèse conservatrice d’une trajectoire stable à partir de 2022 pour les co-publications avec des pays membres de l’UE.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -2158,7 +2111,6 @@ Pour interpréter les résultats, il convient de souligner la spécificité fran
 La participation aux réseaux européens demandée aux opérateurs doit s’accompagner d’une volonté de leadership pour une partie significative des projets acceptés. L’exercice est exigeant et constitue un enjeu de reconquête pour les équipes françaises. En effet, la concurrence s’est accrue au cours du programme Horizon 2020 ; la forte attractivité du PCRI s’étant traduite par une baisse généralisée des taux de succès entre FP7 et Horizon 2020.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 59 -->
 
 En juillet 2016, comme suite à une étude confiée par le Premier ministre à l’Inspection générale des finances, à l’Inspection générale de l’administration de l’éducation nationale et de la recherche et au Conseil général de l’économie, de l’industrie, de l’énergie et des technologies, était publié un rapport sur la participation française au 7 e
 
@@ -2189,7 +2141,6 @@ Améliorer l’efficience des opérateurs constitue l’un des axes stratégique
 La poursuite de cet objectif passe par la conjonction de deux démarches : l’une concerne la structuration et l’amélioration de la qualité pédagogique et de l’efficience de l’offre de formation, l’autre vise l’optimisation de la gestion des établissements. En matière de financement public et particulièrement dans le contexte de l’accroissement de l’autonomie des établissements et de la globalisation de leur financement par l’État, les dynamiques à l’œuvre sur ces deux plans doivent converger.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 En matière d’offre de formation, le système français d’enseignement supérieur souffrait d’une superposition et d’un enchevêtrement de dispositifs diplômants qui le rendaient peu compréhensible en France et à l’étranger. L’instauration du dispositif LMD a contribué à clarifier la situation.
 
@@ -2225,7 +2176,6 @@ Source des données :
 Données administratives recueillies via le Système d’information sur le suivi de l’étudiant (SISE) rempli par les universités et établissements assimilés – MESR / DGESIP – DGRI / – SD – SIES.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 61 -->
 
 Mode de calcul :
 
@@ -2264,7 +2214,6 @@ Tous les établissements ayant désormais adopté la nouvelle nomenclature, la p
 Les cibles fixées pour 2023, 2024 et 2025 pourront être actualisées afin de tenir compte de l’impact sur la consommation énergétique des mesures qui résulteront des réflexions en cours destinées à renforcer la sobriété énergétique.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -2316,7 +2265,6 @@ Nous pouvons faire l’hypothèse que les habitudes de venue à la bibliothèque
 La fréquentation au dernier trimestre 2021 est ainsi restée très comparable à celle de 2020.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 63 -->
 
 Sous-indicateur 2 (usages numériques) :
 
@@ -2345,7 +2293,6 @@ Les prévisions pour 2023, 2024 et 2025 prennent en compte une fréquentation en
 Concernant le sous-indicateur relatif à la consultation des ressources numériques, l’évaluation chiffrée des usages repose principalement sur les remontées statistiques annuelles fournies par les éditeurs. À partir des données 2022, suite à l’adoption par un nombre significatif d’éditeurs d’une nouvelle norme internationale de mesure des usages numériques, l’indicateur connaît une rupture méthodologique. Si les usages croissent encore selon un calcul proche du précédent, ils baissent facialement de plus de 10 % avec la nouvelle norme, plus homogène et plus rigoureuse. Tous les éditeurs n’ayant pas encore implémenté cette norme, la stagnation apparente des usages devrait se poursuivre en 2023 et 2024.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 La cible de 2022 est revue à la baisse conformément à ce qui était anticipé des conséquences de la nouvelle norme Counter 5 et la progression des usages est revue à la baisse pour les quatre ans à venir : les usages comptabilisés devraient diminuer encore et la population des étudiants et des enseignants-chercheurs connaît une croissance revue à la hausse dans les dernières estimations, ce qui constitue un second frein à la progression de l’indicateur.
 
@@ -2395,7 +2342,6 @@ Pour le premier sous-indicateur  : les données sont déclaratives.
 Pour le deuxième sous-indicateur : certains étudiants des sites secondaires sont comptabilisés au titre d’une unité administrative d’inscription (UFR, IUT, école...) du site siège. Mais on observe que cette modalité d’inscription est réversible d’une année à l’autre, entraînant des variations par conséquent non significatives. L’indicateur est particulièrement sensible aux effets de seuil (1  000 étudiants). A partir de 2020, le calcul de l’indicateur s’appuie sur l’actualisation de la nomenclature des unités urbaines établie par l’INSEE. En 2020, de nouveaux établissements publics expérimentaux se substituent à des universités et ComUE, et intègrent pour certains des établissements-composantes et leurs implantations non prises en compte les années précédentes, expliquant la valeur de l’indicateur en hausse.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 65 -->
 
 Commentaires :
 
@@ -2436,7 +2382,6 @@ Source des données :
 MESR/ DGESIP-Service de la stratégie de la contractualisation, du financement et de l’immobilier - Département Innovations et expertises immobilières.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLF 2023 -->
 
 Mode de calcul :
 
@@ -2473,7 +2418,6 @@ Au regard des appels à projet TIGRE puis du plan de relance pour les bâtiments
 Un des axes du CPER 2021-2027 étant la réhabilitation énergétique, les travaux qui seront accomplis dans ce cadre devraient également produire des effets de nature à approcher la cible fixée à 2030 par la loi ELAN.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Formations supérieures et recherche universitaire Programme n° 150 67 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2534,7 +2478,6 @@ Un des axes du CPER 2021-2027 étant la réhabilitation énergétique, les trava
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Formations supérieures et recherche universitaire Programme n° 150 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p068-t226 pages=68 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2603,10 +2546,8 @@ Un des axes du CPER 2021-2027 étant la réhabilitation énergétique, les trava
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Formations supérieures et recherche universitaire Programme n° 150 69 -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Formations supérieures et recherche universitaire Programme n° 150 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2636,7 +2577,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 71 -->
 
 ## Justification au premier euro
 
@@ -2674,7 +2614,6 @@ Sur le titre 2, les crédits augmentent de +5,5 M€ par rapport à la LFI 2022
 - 77,7 M€ pour la poursuite des actions en faveur de la réussite étudiante correspondant à la pérennisation des crédits du plan de relance pour les créations de place ainsi qu’au financement de la démographie étudiante prévisionnelle de la rentrée 2023, de la réforme des instituts nationaux supérieurs du professorat et de l’éducation (INSPE) et l’adaptation des formations en santé ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 - 35 M€ pour la conclusion de nouveaux contrats d’objectifs, de moyens et de performance afin de renforcer l’autonomie et la responsabilisation des universités. Après la mise en place du dialogue stratégique de gestion, ils marquent une nouvelle étape de la relation contractuelle entre l’État et les universités, en resserrant les liens entre les objectifs contractuels, les moyens alloués, la stratégie et la performance des établissements, dans le cadre des orientations politiques fixées par la ministre. Ces nouveaux contrats, outils d’un pilotage renforcé du MESR sur ses établissements, seront élaborés progressivement ; ils formaliseront une vision stratégique d’ensemble et fixeront, selon une perspective pluriannuelle, les cibles attendues. Dans ce cadre contractuel consolidé, les projets présentés par les établissements, s’inscrivant dans leur stratégie à moyen terme, pourront être soutenus par le ministère, mais aussi par les moyens de France 2030, conformément aux objectifs ambitieux du plan en matière de formation, de recherche et d’innovation ;
 
@@ -2721,7 +2660,6 @@ Enfin, 4,3 M€ sont basculés sur le hors titre 2 du programme 150 en provenan
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 73 -->
 
 <!-- tableau id=p073-t392 pages=73 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -2754,7 +2692,6 @@ Le solde des transferts sur le programme 150 tous titres confondus est de+3,19 M
 - +16 M€ en AE et CP de transferts entrants sur le hors titre 2.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 ##### Le montant des transferts sortants sur le programme 150 s’élève à -13,84 M€ en AE et CP répartis comme suit :
 
@@ -2805,7 +2742,6 @@ Dans le détail, les transferts d’emplois et de crédits se décomposent ainsi
 - le transfert vers le programme 214 de 0,04 M€ en AE et CP au titre de la dissolution de la chancellerie de Toulouse au 1er janvier 2022.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 75 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -2846,7 +2782,6 @@ Hypothèses de sorties Les sorties, estimées à 394 ETP en 2023, comprennent l
 Hypothèses d’entrées Les entrées estimées à 419 ETP en 2023, correspondent principalement au remplacement des agents partant à la retraite par des personnels recrutés sur concours. S’y ajoute le recrutement de 15 personnels de recherche (enseignants-chercheurs titulaires) et 10 enseignants et assimilés au titre de la loi de programmation de la recherche est à noter.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2905,7 +2840,6 @@ La rubrique « Autres » regroupe trois structures n’ayant pas la qualité d
 La ventilation des emplois par action est purement indicative.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 77 -->
 
 <!-- tableau id=p077-t136 pages=77 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -2975,7 +2909,6 @@ On peut noter que les contributions d’équilibre au CAS Pensions sont stables 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 L’évolution principale à relever concerne l’effet de la hausse du point d’indice de la fonction publique au titre de laquelle il est ouvert 4,4 M€ HCAS en 2023 (EAP) ; un montant équivalent étant valorisé dans le socle d’exécution 2022 du fait de la mise en œuvre de la revalorisation au 1er juillet 2022.
 
@@ -3011,7 +2944,6 @@ L’impact des mesures de transfert concerne principalement les transferts d’�
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 79 -->
 
 ### Dépenses pluriannuelles
 
@@ -3048,7 +2980,6 @@ La mise à disposition des locaux a été échelonnée entre 2018 et 2019. Le ve
 En 2023, les crédits à verser par le MESR sont estimés à 1,34 M€ en CP pour la couverture des loyers d’investissement, à 0,42 M€ en AE et CP au titre du fonctionnement et à 0,86 M€ en AE et CP pour les frais financiers.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p080-t164 pages=80 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
@@ -3091,7 +3022,6 @@ En 2023, les crédits à verser par le MESR sont estimés à 1,97 M€ en CP po
 Le contrat de partenariat portant sur la rénovation du parc zoologique de Paris implanté dans le bois de Vincennes est un « PPP historique ». Il a été signé par le MNHN le 24 février 2010 avec la société CHRYSALYS SAS composée, lors de la signature du contrat, des filiales du groupe Bouygues (Bouygues Bâtiment Île de F rance, SODEARIF, Exprimm), le Fideppp, la Caisse des dépôts, Icade) pour une phase d’exploitation de 25 ans.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 81 -->
 
 La vétusté des installations du zoo, créé en 1931, a conduit à sa fermeture en 2008 et à imposer une profonde rénovation avec la constitution d’un ensemble de cinq biozones. Le contrat, d’un montant de 136  M€ HT, est principalement financé par les ressources issues de l’exploitation du parc. L’État a participé au financement de l’investissement pour un montant forfaitaire de 30 M€, soldé en 2013.
 
@@ -3134,7 +3064,6 @@ En 2023, les crédits à verser par le MESR sont estimés à 4,5 M€ en CP pou
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 Le contrat de partenariat « UFR « Mathématiques-Informatique-Mécanique MIM » fait partie de l’Opération Campus Lorrain financée sur crédits budgétaires. Il a été signé par l’université de Lorraine le 27 février 2015 avec le groupement EIFFAGE pour une durée de 27 ans et 3 mois (27 mois de travaux et 25 ans d’exploitation).
 
@@ -3171,7 +3100,6 @@ Le paiement des redevances a débuté en 2016, les locaux ayant été mis à dis
 En 2023, les crédits à verser par le MESR sont estimés à 0,42 M€ en CP pour la couverture des loyers d’investissement, à 0,29 M€ en AE et CP au titre du fonctionnement et à 0,33 M€ en AE et CP pour les frais financiers.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 83 -->
 
 <!-- tableau id=p083-t164 pages=83 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "FORMATION-INNOVATION"
@@ -3218,7 +3146,6 @@ En 2023, les crédits à verser par le MESR sont estimés à 1,44 M€ en CP po
 Le contrat de partenariat de Sorbonne université est un « PPP historique ». Il a été signé le 29 juillet 2009 avec la société SOPHI (Bouygues Bâtiment Île-de-France, Exprimm – filiales de Bouygues Construction –, le fonds SEIEF et Dexia Crédit local) pour une durée de 28 ans (dont 25 ans d’exploitation).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 Le projet de reconstruction du site Sorbonne-Clignancourt situé rue Francis de Croisset dans le 18 e arrondissement de Paris a permis de porter les conditions d’enseignement de ce site au meilleur standard de qualité. Il a consisté en la démolition des bâtiments existants et la construction en deux phases d’un nouveau bâtiment de 21 000 m² qui abrite 8 amphithéâtres (dont un de 500 places), une bibliothèque de 4 500 m², un ensemble sportif de 1 500 m², un important pôle de musicologie et une cafétéria.
 
@@ -3255,7 +3182,6 @@ L’opération a été réalisée en plusieurs phases de travaux avec des mises 
 En 2023, les crédits à verser par le MESR sont estimés à 5,7 M€ en CP pour la couverture des loyers d’investissement, à 1,12 M€ en AE et CP au titre du fonctionnement et à 5,46 M€ en AE et CP pour les frais financiers.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 85 -->
 
 <!-- tableau id=p085-t164 pages=85 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
@@ -3300,7 +3226,6 @@ Le contrat de partenariat du campus innovant porté par l’université de Bourg
 Cette opération a permis la rénovation énergétique du bâtiment Mirande, la construction de trois bâtiments  : l’institut Marey / Maison de la métallurgie, un espace multiplex destiné à la vie étudiante et une maison internationale des chercheurs-MIC qui est exploitée en résidence hôtelière.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 L’AE mise en place par l’État lors de la signature du contrat de 24 M€ correspond à la participation du MESR au coût de l’investissement (22 M€ sur un total de 24,8 M€) et au dédit (2 M€). En outre, l’université a bénéficié de crédits d’ingénierie dont 0,16 M€ au titre de l’assistance à la personne publique et de 0,4 M€ pour les frais de procédure (indemnités dues aux candidats non retenus).
 
@@ -3333,7 +3258,6 @@ La mise à disposition des locaux, intervenue en mai 2018, a impliqué le versem
 En 2023, les crédits à verser par le MESR sont estimés à 1,74 M€ en CP pour la couverture des loyers d’investissement, à 0,63 M€ en AE et CP au titre du fonctionnement et à 0,79 M€ en AE et CP pour les frais financiers.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 87 -->
 
 <!-- tableau id=p087-t164 pages=87 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / UNIVERSITÉ EUROPÉENNE DE BRETAGNE (UEB C@MPUS)
@@ -3382,7 +3306,6 @@ Les treize marchés de partenariat conclus dans le domaine de compétence du min
 - Un PPP historique en 2012 : rénovation du campus du Mirail - université Jean-Jaurès - Toulouse 2,
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 - Quatre PPP Campus en 2013 : Campus innovant de Dijon - université de Bourgogne, Campus prometteur de Clermont-Ferrand - Laboratoire Magma Volcan, campus numérique - université européenne de Bretagne et Campus Grand Lille - formation et innovation,
 
@@ -3431,7 +3354,6 @@ En 2023, la participation du ministère chargé de l’enseignement supérieur s
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 89 -->
 
 ##### Génération CPER 2015-2020
 
@@ -3464,7 +3386,6 @@ Les enveloppes régionales allouées dans le cadre des mandats de négociation d
 Une programmation anticipée de cette génération de CPER a été mise en œuvre en 2021. Elle concernait des projets pour lesquels des études avaient déjà été réalisées : du fait de poursuites d’opérations engagées dans le CPER 2015-2020 - et/ou de cofinancement pour la rénovation énergétique des bâtiments de l’État et des établissements d’enseignement supérieur et de recherche (programme 362), dans le cadre du volet du plan de relance. Elle représente un taux d’exécution en AE de 4,5 % (53,17 M€ mis en place sur les programmes 150 et 231).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 Sur le programme 150, l’enveloppe d’AE mises à disposition est de 42,7 M€ et le montant des CP consommés est de 2,8 M€ (hors fonds de concours).
 
@@ -3500,7 +3421,6 @@ En 2022, les CCT ont été étendus à la Polynésie française et à la Nouvell
 Afin d’assurer la continuité de la politique contractuelle et d’éviter une année blanche en 2023, il est envisagé un avenant de reconduction des CCT actuels pour une année. Le MESR prévoit une enveloppe de crédits pour les CCT dont le montant des AE correspond à une annuité théorique pour chacun des territoires ultramarins, soit 4,92  M€. Ces AE ainsi qu’une enveloppe de CP sont prévues pour 2023 par redéploiement de crédits inscrits initialement pour le CPER 2021-2027.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 91 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -3534,7 +3454,6 @@ La prévision de solde des engagements non couverts au 31 décembre 2022 par des
 Ce solde est évalué à 848,74 M€ au 31 décembre 2022. Il résulte du total cumulé des engagements non couverts en crédits de paiement fin 2021 (données RAP) et des engagements prévus au cours de l’année 2022 (évaluation sur programmation), diminué de la prévision de consommation de CP pour 2022 ; ce calcul tient compte des mouvements budgétaires intervenus sur les crédits ouverts au titre de la LFI 2022 (comme la mise en réserve) connus à ce jour.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 Les engagements non couverts relatifs à l’immobilier d’un montant total de 848,74 M€ concernent les dispositifs suivants :
 
@@ -3555,7 +3474,6 @@ Les engagements non couverts pour le chantier de désamiantage et de rénovation
 Le montant du besoin en CP pour couvrir les engagements relatifs à ces opérations immobilières hors CPER (hors PPP et Campus), qui résulte de l’avancement des opérations, est estimé à 10,3 M€ au 31 décembre 2022, dont 8,89 M€ pour l’opération « Campus Hospitalo-universitaire Grand Paris Nord - CHUGPN).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 93 -->
 
 ### Justification par action
 
@@ -3603,7 +3521,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Au titre de l’année universitaire 2021-2022, 1 059 800 étudiants étaient inscrits dans un cursus Licence dans les seules universités (dont 56 400 inscrits en parallèle en CPGE), dont 115 100 préparant un BUT ou un DUT (France métropolitaine + DOM).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 Les crédits prévus au titre des subventions pour charges de service public de l’action 01 s’élèvent à 3 835,2 M€ en autorisations d’engagement et en crédits de paiement dont 168 M€ de moyens nouveaux. Ils sont détaillés comme suit :
 
@@ -3645,7 +3562,6 @@ Le cursus master assure la formation des cadres supérieurs nécessaires au dév
 Qu’elles soient assurées dans les universités ou dans des écoles supérieures, les formations de niveau master se caractérisent ainsi par un adossement à la recherche, une longue période de stage et l’ouverture à l’international qui suppose la maîtrise d’au moins une langue étrangère.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 95 -->
 
 <!-- tableau id=p095-t156 pages=95 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3694,7 +3610,6 @@ Les crédits prévus au titre des subventions pour charges de service public de 
 - crédits d’accompagnement (4,5 M€) principalement destinés au financement des concours aux grandes écoles.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -3736,7 +3651,6 @@ La qualité scientifique de l’offre de formation est garantie par un processus
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 97 -->
 
 DEPENSES DE FONCTIONNEMENT
 
@@ -3778,7 +3692,6 @@ Le ministère de l’enseignement supérieur et de la recherche (MESR) soutient 
 - les associations qui assurent la formation initiale des enseignants des établissements d’enseignement scolaire privés sous contrat.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 Instaurée par la loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche, la qualification d’EESPIG distingue les établissements d’enseignement supérieur privés à but non lucratif ayant une participation active aux missions de service public de l’enseignement supérieur : associations, fondations reconnues d’utilité publique, syndicats professionnels.
 
@@ -3811,7 +3724,6 @@ Les crédits attribués à ces établissements leur permettent de mettre en œuv
 4 établissements placés sous tutelle du ministère chargé de l’Agriculture qui n’ont pas vocation à recevoir de subventions du MESR. Pour ceux sous tutelle du MESR, seuls les établissements privés bénéficiant de la qualification d’EESPIG, qui répondent ainsi aux missions de service public de l’enseignement supérieur et obéissent aux règles de non lucrativité et d’indépendance de gestion, signent un contrat avec le MESR et bénéficient des crédits inscrits dans l’action 4 du programme 150. Au cours de l’année 2022, 24 renouvellements de qualification sont inscrits dans le cadre de la vague B (2022-2027).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 99 -->
 
 ##### Les associations assurant la formation initiale des enseignants
 
@@ -3835,7 +3747,6 @@ Ces conventions ont été signées en 2014, le montant de la subvention étant f
 Les politiques documentaires font partie des stratégies de formation et de recherche des établissements et prennent place dans le processus de contractualisation. Parallèlement, le Ministère de l’enseignement supérieur et de la recherche (MESR) accompagne les actions qui visent à améliorer les conditions d’accueil des étudiants dans les bibliothèques, par exemple au travers d’horaires d’ouverture élargis. Il pilote et anime le réseau de bibliothèques de référence dans un cadre national de coordination nommé CollEx-Persée (« Collections d’excellences »), en concertation avec l’Alliance nationale des sciences humaines et sociales (Alliance Athéna), dont l’offre documentaire est destinée aux chercheurs. Il organise la formation initiale des cadres des bibliothèques à travers l’école nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), et, en lien avec cette école, les réseaux de la formation continue des professionnels des bibliothèques et de l’information scientifique et technique (CRFCB et URFIST). Il soutient le développement des services et des outils mutualisés en s’appuyant sur des opérateurs nationaux comme le Centre technique du livre de l’enseignement supérieur (CTLES) en matière de conservation, ou sur l’Agence bibliographique de l’enseignement supérieur (ABES), pour le signalement des collections et, dans le domaine des ressources électroniques, le portage des groupements de commande et la négociation des licences nationales. Le MESR continue la politique amorcée en 2012 dans le cadre de la bibliothèque scientifique numérique (BSN), en la faisant évoluer en un Comité pour la Science Ouverte, dont les missions sont de coordonner, d’impulser et d’accompagner les mutations vers et pour une Science Ouverte, sur la base d’une stratégie définie : favoriser l’Open Science (et notamment l’Open Access et l’Open Data) en liaison avec le contexte européen et international.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p100-t156 pages=100 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3876,7 +3787,6 @@ Dans le cadre du plan national de vie étudiante, le plan « bibliothèques ouv
 La politique nationale menée en faveur de la documentation et de l’information scientifique et technique repose sur une double orientation : le soutien aux politiques d’établissement et le soutien à des projets nationaux qui impliquent l’ensemble de la communauté universitaire et permettent de faire face aux mutations du domaine.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 101 -->
 
 - Dotations pour les opérations et réseaux territoriaux structurants (5 M€)
 
@@ -3909,7 +3819,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 - 0,1 M€ pour le soutien des associations professionnelles [ABF (Association des bibliothèques françaises), ADBU (Association des directeurs de bibliothèques universitaires), CFIBD (Comité français international bibliothèques et documentation - IFLA), AFNOR, Institut protestant de Théologie] et le financement des sociétés savantes.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,9 %)
 
@@ -3957,7 +3866,6 @@ Les crédits prévus au titre des subventions pour charges de service public de 
 Les moyens nouveaux de masse salariale (1,9 M€) seront consacrés au financement de la revalorisation du point d’indice (1,5 M€) et à la poursuite de la montée en puissance de la loi de programmation de la recherche (0,4  M€), qui prévoit des revalorisations indemnitaires et des dispositifs relatifs à la valorisation et au recrutement des enseignants-chercheurs.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 103 -->
 
 - crédits de fonctionnement récurrent (55,2 M€) principalement mobilisés pour le financement du fonctionnement des musées. Ils financent également le fonctionnement d’autres opérateurs comme l’école normale supérieure de Lyon, les observatoires de Paris et de la Côte d’Azur et l’institut de Physique du Globe de Paris (5,6 M€).
 
@@ -3996,7 +3904,6 @@ DOTATION EN FONDS PROPRES
 Les crédits alloués à l’établissement public du musée du quai Branly Jacques Chirac (EPMQBJC) au titre de ses acquisitions sont imputés sur le titre 7 dédié aux opérations financières et s’élèvent à 0,3 M€ (financement à parité avec le ministère de la culture).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 #### ACTION (10,1 %)
 
@@ -4034,7 +3941,6 @@ La politique immobilière du MESR vise également à renforcer l’autonomie des
 - La valorisation du patrimoine, facilitée et encouragée par les dispositions portées par la loi de finances initiale 2018 qui a assoupli le principe de spécialité, et par la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (dite loi 3DS) dans son article 19 qui donne la possibilité aux établissements de créer ou participer à des structures de droit privé avec des collectivités territoriales (sociétés universitaires locales d’investissement - SULI) avec l’objectif de gérer et valoriser le patrimoine.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 105 -->
 
 Les crédits de l’action 14 (hors titre 2 et masse salariale versée aux établissements disposant des responsabilités et compétentes élargies) sont destinés à financer des opérations immobilières au profit des établissements publics d’enseignement supérieur dont :
 
@@ -4075,7 +3981,6 @@ Les crédits de l’action « immobilier » (hors dépenses de personnel) sont
 - Sur le titre 7 - catégorie 72 : participations financières - dotations en fonds propres, correspondant au financement d’opérations immobilières dont la maîtrise d’ouvrage est confiée par l’État à un établissement ou une collectivité territoriale ainsi qu’aux subventions de 1er équipement et au financement de la part « investissement » des contrats de partenariat public-privé (PPP) signés par des opérateurs.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 La dépense globale hors titre 2 de l’action s’élève à 1 495,80 M€ en autorisations d’engagement (AE) et 1 197,79 M€ en crédits de paiement (CP) dont la ventilation par titre et par type d’opérations est présentée dans un tableau récapitulatif ci-après.
 
@@ -4119,7 +4024,6 @@ Les dépenses d’opérations financières correspondant à des dotations en fon
 En plus des crédits budgétaires, il est prévu de rattacher des crédits de fonds de concours provenant d’une part, de collectivités territoriales et d’autres organismes tels que les universités ou les centres régionaux des œuvres universitaires (CROUS) et, d’autre part, du fonds européen de développement régional (FEDER), pour un montant de 10 M€ en AE et 23,72 M€ en CP. La majorité des opérations immobilières de l’enseignement supérieur bénéficiant de fonds de concours s’inscrivent dans le cadre des contrats passés entre l’État et les régions.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 107 -->
 
 ##### OPERATIONS HORS CPER (hors marchés de partenariat et CHUSOGPN) : 46,65 M€ en AE et 45,68 M€ en CP
 
@@ -4150,7 +4054,6 @@ Le Contrat d’avenir Pays de la Loire signé entre l’État et la région Pays
 - La construction de l’institut de recherche en santé IRS 2020 sur l’ile de Nantes dans le nouveau quartier hospitalier (financement de l’État hors CPER de 7,83 M€ pour un coût total de 47 M€) ; l’opération est engagée depuis 2021 ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 - Le regroupement des activités d’enseignement supérieur et recherche situé à Saint-Nazaire, actuellement dispersées sur 3 sites, en une implantation unique, le site Heinlex (2,5 M€ financés au titre du Contrat d’avenir en complément des crédits inscrits dans le CPER 2015-2020).
 
@@ -4185,7 +4088,6 @@ L’université Paris 2 Panthéon-Assas a signé en 2021 un bail en état futur 
 Le MESR, dans le cadre de sa politique d’accompagnement des établissements franciliens, a décidé de permettre aux établissements présentant un déficit de surfaces de le résorber en privilégiant l’acquisition, plus favorable à terme. Ainsi, il a prévu d’accompagner à hauteur de 15 M€ l’université Paris 2 dont 5 M€ financés en 2022 et 10 M€ en AE et en CP à verser en 2023.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 109 -->
 
 Le financement en 2022 des opérations hors CPER s’élève au total à 46,65 M€ en AE et 45,68 M€ en CP, dont 3,70 M€ en AE et 4,90 M€ en CP pour des dépenses d’investissement et 42,95 M€ en AE et 40,78 M€ en CP pour des dépenses d’opérations financières (dotations en fonds propres).
 
@@ -4210,7 +4112,6 @@ La participation du MESR aux dépenses liées à l’exécution de ces marchés 
 Par ailleurs, suite aux conclusions fin 2012 de la mission Peylet et aux arbitrages du Premier ministre de 2013, les projets prévus dans le cadre des Campus Prometteurs de Nantes et Nice, des Campus Innovants de Cergy-Pontoise et Valenciennes et les opérations « Gestion Management » du Campus Lorrain et « CRBC » du Campus prometteur de Clermont-Ferrand ont basculé sous le régime prévu dans le code des marchés publics (loi MOP). Une enveloppe est prévue en 2023 de 3,65 M€ en CP pour poursuivre les opérations encore en cours (campus prometteur de Nice).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 A ces enveloppes, s’ajoute un montant de 2,5 M€ en AE et CP qui permet de couvrir des frais d’ingénierie que ces opérations nécessitent et d’éventuels aléas.
 
@@ -4247,7 +4148,6 @@ Ces crédits d’un montant de 19,30 M€ en AE et CP versés en subventions po
 La mise en sécurité du parc immobilier des établissements publics d’enseignement supérieur est un enjeu depuis plusieurs années pour le MESR, qui accompagne depuis plusieurs années les établissements d’enseignement supérieur dans le financement des travaux de mise en conformité réglementaire de leur parc immobilier (sécurité incendie, sanitaire…). Depuis 2019, le MESR s’est engagé dans une politique visant à améliorer la sûreté des campus universitaires et a décidé de contribuer au financement d’actions de sécurisation (pose de clôtures, mise en place de système de contrôle d’accès, vidéosurveillance, installation d’alarmes anti-intrusion …).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 111 -->
 
 En 2023, l’enveloppe de 22,6 M€ en AE et CP, versés en subvention pour charge de service public, sera répartie entre les établissements publics d’enseignement supérieur en fonction des besoins les plus prioritaires de mise en sécurité et sûreté identifiés par le MESR et de leur capacité à mobiliser des fonds propres pour financer ce type de travaux.
 
@@ -4293,7 +4193,6 @@ Cette action comprend essentiellement les moyens consacrés :
 - au développement des technologies de l’information et de la communication au service des établissements.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p112-t177 pages=112 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4337,7 +4236,6 @@ Les crédits prévus au titre des subventions pour charges de service public de 
 - la mise en socle de mesures RH intervenant en fin de gestion 2022 telles que les revalorisations indemnitaires et indiciaires de certains personnels administratifs, sociaux et de santé et l’ajustement des moyens alloués au titre de la protection sociale complémentaire dans la fonction publique (1,8 M€).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 113 -->
 
 ##### Les crédits de masse salariale comprennent trois transferts (4 M€) au titre :
 
@@ -4382,7 +4280,6 @@ Les dépenses d’intervention sur cette action s’élèvent à 45,6 M€ don
 Ces crédits sont consacrés à des actions de soutien à la mobilité et aux échanges internationaux des étudiants, des enseignants et des chercheurs, de développement des formations vers l’international et de participation de la France aux instances de recherche internationales.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 - Développer les technologies de l’information et de la communication : 6,1 M€
 
@@ -4434,7 +4331,6 @@ Les crédits destinés à la recherche universitaire sont alloués aux opérateu
 - l’alliance nationale des humanités, sciences humaines et sciences sociales (ATHENA).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 115 -->
 
 Les alliances visent à améliorer la coordination entre les acteurs d'un même champ de recherche, et à bâtir une réflexion prospective de long terme. Elles ont pour objectifs d'accroître la performance, la visibilité, le rayonnement international et de valoriser la recherche française. Pour cela, elles favorisent les partenariats de recherche et les synergies entre les acteurs publics (organismes, universités et écoles) et privés du secteur, conçoivent des programmes thématiques de recherche et développement cohérents avec la stratégie nationale de recherche, participent à la construction de l'espace européen de la recherche et à la coordination des efforts de recherche publique à l'international. Elles contribuent également à l'élaboration de la programmation de l'Agence nationale de la recherche (ANR).
 
@@ -4476,7 +4372,6 @@ Les crédits prévus au titre des subventions pour charges de service public de 
 - la mise en socle de mesures RH intervenant en fin de gestion 2022 telles que les revalorisations indemnitaires et indiciaires de certains personnels administratifs, sociaux et de santé et l’ajustement des moyens alloués au titre de la protection sociale complémentaire dans la fonction publique (5,4 M€) pour le soutien de mesures RH.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 ##### Les crédits de masse salariale comprennent deux transferts (7,9 M€) au titre :
 
@@ -4495,7 +4390,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 0,5 M€ de dépenses d’intervention sont destinés au financement de l’École supérieure de physique et de chimie industrielles de la ville de Paris (ESPCI Paris).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 117 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4560,7 +4454,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 ###### Budget 2022 des opérateurs de l’État (budget initiaux 2022)
 
@@ -4583,7 +4476,6 @@ Sur la base de l’enquête, les budgets initiaux de l’ensemble des opérateur
 Ces données sont synthétisées dans les trois graphiques ci-dessous.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 119 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4602,7 +4494,6 @@ Ces données sont synthétisées dans les trois graphiques ci-dessous.
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLF 2023 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -4652,7 +4543,6 @@ La prévision 2023 de 167 657 ETPT prend en compte les transferts décrits inf
 La prévision 2023 des ETPT hors plafond (32 856 ETPT) est en hausse (+3,4 %) par rapport à la prévision inscrite au PLF 2022 (31 764  ETPT). Cette hausse prévisionnelle se fonde notamment sur l’augmentation du nombre d’emplois contractuels. Elle s’explique également par l’augmentation du nombre de contrats aidés et d’apprentis.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 121 -->
 
 ## Opérateurs
 
@@ -4697,7 +4587,6 @@ L’Institut national supérieur de formation et de recherche pour l’éducatio
 - la Fondation nationale des sciences politiques (FNSP) assurant la gestion administrative et financière de l’IEP de Paris.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLF 2023 -->
 
 Les différents établissements regroupés au sein de cette catégorie peuvent disposer des caractéristiques suivantes :
 
@@ -4755,7 +4644,6 @@ La majorité des contrats de ces établissements s’inscrivent dans le contrat 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 123 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4788,7 +4676,6 @@ Cette coordination peut prendre différentes formes juridiques : fusions, regro
 Les COMUE ont la qualité d’opérateurs de l’État depuis le 1er janvier 2015.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLF 2023 -->
 
 Les COMUE assurent la coordination des politiques de leurs membres, en particulier leur offre de formation et leur stratégie de recherche et de transfert mais peuvent aussi exercer toute autre compétence transférée par leurs membres et inscrite dans leurs statuts.
 
@@ -4838,7 +4725,6 @@ La COMUE Université confédérale Léonard de Vinci a été dissoute le 1er ja
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 125 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4893,7 +4779,6 @@ La catégorie « Écoles et formations d’ingénieurs » regroupe les écoles
 ##### Missions
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLF 2023 -->
 
 Les principales missions dévolues aux écoles d’ingénieurs sont les suivantes :
 
@@ -4952,7 +4837,6 @@ La catégorie des Écoles d’ingénieurs et assimilés ne connait aucune modifi
 (1) LFI et LFR le cas échéant
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 127 -->
 
 Les emplois sous plafond augmentent en raison du transfert d’emplois du titre 2 du programme vers l’ISAE-ENSMA (+3 ETPT) à la suite de la dissolution de la ComUE Léonard de Vinci au 1er janvier 2022.
 
@@ -4999,7 +4883,6 @@ L’EPCJ a disparu en tant que tel mais ses missions, ses biens, ses droits et o
 (1) LFI et LFR le cas échéant
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR Opérateurs de soutien à l'enseignement supérieur et à la recherche
 
@@ -5040,7 +4923,6 @@ assurer la maîtrise d’ouvrage d’un réseau national de communications élec
 - de fournir une aide aux métiers de la collectivité des établissements d’enseignement supérieur et à leur évolution ; de partager l’information et d’initier des actions de veille et d’études prospectives sur toute question intéressant la gestion et le pilotage des établissements ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 129 -->
 
 - de servir de support aux établissements souhaitant mener, dans leur domaine de compétences, des actions communes.
 
@@ -5073,7 +4955,6 @@ L’agence de développement universitaire Drome Ardèche est soumis aux règles
 En 2022, la chancellerie des académies de Toulouse a été dissoute.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p130-t150 pages=130 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5121,7 +5002,6 @@ En 2022, la catégorie « Universités et assimilés » regroupe 70 établisse
 Les universités sont des établissements publics à caractère scientifique, culturel et professionnel (EPSCP) régis par les livres VI et VII du code de l’éducation. Ces établissements chargés du service public de l’enseignement supérieur disposent de l’autonomie pédagogique et scientifique, administrative et financière. Ils sont dotés d’organes dirigeants élus, prennent des décisions créatrices de droit engageant leur responsabilité, peuvent disposer d’un patrimoine propre, ont un budget distinct de celui de l’État, peuvent agir en justice et détiennent des prérogatives de puissance publique. Ces établissements sont soumis à la tutelle de l’État et aux règles de la comptabilité publique.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 131 -->
 
 Les principales missions des universités sont :
 
@@ -5185,7 +5065,6 @@ Ces nouveaux établissements sont, pour la plupart d’entre eux, des établisse
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5218,7 +5097,6 @@ Les emplois sous plafond augmentent en raison de l’opération relative au tran
 ##### MINISTRE CONCERNÉE : SYLVIE RETAILLEAU, MINISTRE DE L'ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Vie étudiante Programme n° 231 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5247,7 +5125,6 @@ En outre, pour favoriser l’orientation des bacheliers professionnels et techno
 Parallèlement, pour augmenter la part de bacheliers technologiques en IUT, le pilotage des taux d’accès a également été renforcé dès 2020 en cohérence avec la mise en place des BUT (Bachelor Universitaire technologique).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 231 Vie étudiante 137 -->
 
 Grâce à cette politique volontariste, pour la campagne Parcoursup 2021, près de 50 % des bacheliers technologiques ont reçu une proposition d’admission en IUT soit une augmentation de+15 % par rapport à 2020.
 
@@ -5270,7 +5147,6 @@ Par ailleurs, la loi ORE a ouvert la possibilité aux étudiants qui le souhaite
 La mise en œuvre de parcours aménagés de réussite, dispositifs dits « oui-si » a permis une individualisation des parcours afin d’améliorer leurs résultats en 1re année. En 2021 : près de 1 700 formations (contre 1100 en 2019, soit +55 %) ont proposé des dispositifs d’accompagnement via Parcoursup, 29 000 étudiants ont accepté d’en bénéficier.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Vie étudiante Programme n° 231 Présentation stratégique PLF 2023 -->
 
 ##### 2/ Lutter contre la précarité étudiante
 
@@ -5297,7 +5173,6 @@ Enfin, la garantie accordée par l’État sur les prêts étudiants, dispensant
 Afin de lutter contre la précarité menstruelle, le Président de la République a pris l’engagement en 2021 d’installer des distributeurs de protection périodiques dans les résidences universitaires des Crous et certains espaces de restauration. Ce sont ainsi 822 distributeurs qui ont d’ores et déjà été installés, et à terme 963 seront à disposition des étudiantes et régulièrement alimentés. Outre ces installations mises en place par les Crous, de nombreux établissements d’enseignement supérieur ont pu, dans le cadre de leur politique propre et grâce aux actions financées par la contribution de vie étudiante et de campus (CVEC), installer des distributeurs dans leurs propres espaces.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 231 Vie étudiante 139 -->
 
 ##### 3/ Améliorer la qualité de la vie étudiante
 
@@ -5314,7 +5189,6 @@ Enfin, l’offre de logement proposée par les Crous est complétée depuis 2020
 L’approche territorialisée de la vie étudiante renforcera la qualité de l’offre de service. Les schémas directeurs vie étudiante des établissements ainsi que les volets vie étudiante des dialogues contractuels et dialogue stratégique de gestion entre le ministère et les établissements s’imposent à cet égard comme des outils structurants et partagés que le ministère entend accompagner avec l’appui des rectorats. En complément, pour renforcer la légitimité de ces actions territoriales, il conviendra d’encourager l’engagement et la participation des étudiants en accompagnant la mise en œuvre de la circulaire du 23 mars 2022 relative à « Engagement, encouragement et soutien aux initiatives étudiantes au sein des établissements d’enseignement supérieur sous tutelle du ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation »
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Vie étudiante Programme n° 231 Présentation stratégique PLF 2023 -->
 
 Dans la même perspective, le ministère soutient les associations ou réseaux associatifs impliqués dans la vie étudiante et capable d’impulser des actions inspirantes en faveur des thématiques clefs pour la génération en étude. Les thématiques suivantes sont par exemple soutenues : culture, de développement durable, alimentation...
 
@@ -5335,7 +5209,6 @@ Acquitté par les étudiants inscrits en formation initiale (95 € en 2022-202
 Les trois premières campagnes de CVEC ont permis d’affecter aux établissements bénéficiaires des moyens nouveaux pour mener des actions concrètes répondant aux besoins locaux des étudiants et lutter contre la précarité, en association avec tous les acteurs de la vie étudiante. La CVEC fut particulièrement mobilisée pour lutter contre les effets de la crise sanitaire. Au titre de l’année 2021-2022, 150 millions d’euros ont été collectés. 127,5 millions sont affectés aux établissements d’enseignement supérieur prévus dans la loi (universités ; établissements publics d’enseignement supérieur, établissements d’enseignement supérieur privés d’intérêt général) pour qu’ils mettent en place des actions en matière de vie étudiante. Par ailleurs, 22,5 millions d’euros sont alloués au réseau des œuvres universitaires, pour qu’il finance des actions au profit des étudiants inscrits dans des établissements ne recevant pas la ressource CVEC.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 231 Vie étudiante 141 -->
 
 A titre d’illustration, les établissements affectataires de la CVEC peuvent améliorer l’accès aux soins des étudiants en assurant des offres gratuites, adaptées aux contraintes des étudiants et répondant à l’évolution de leurs besoins. Ainsi, 15 % minimum des montants perçus au titre de cette contribution sont consacrés à des actions de médecine préventive. Ils peuvent également choisir de renforcer l’accompagnement social des étudiants : 30 % minimum perçus au titre de cette contribution abondent le fonds de solidarité et de développement des initiatives étudiantes. Si pendant la crise sanitaire, la part des dépenses de solidarité a été largement majoritaire, la circulaire précitée préconise de ne pas dépasser 30 % afin de privilégier les initiatives étudiantes.
 
@@ -5354,7 +5227,6 @@ Il convient de reconnaître également d’autres étudiants à besoins particul
 Le réseau des œuvres universitaires, acteur emblématique de la vie étudiante, qui réunit le CNOUS et les vingt-six Crous, intervient tant sur le champ des aides sociales, du logement et de la restauration que de l’action culturelle et du soutien à l’engagement étudiant. Ces différents domaines d’intervention visent à favoriser l’amélioration des conditions de vie étudiante et confortent le rôle des CROUS dans la mise en œuvre des politiques de vie étudiante conduites par les établissements.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Vie étudiante Programme n° 231 Présentation stratégique PLF 2023 -->
 
 Depuis la création de la CVEC en 2018, le réseau des œuvres universitaires est fortement impliqué dans la mise en œuvre, la collecte et la répartition du produit de la contribution de la vie étudiante et de campus. Les CROUS sont rendus destinataires d’une part du produit collecté pour le financement d’actions propres à améliorer les conditions de la vie étudiante. Ils organisent notamment des actions spécifiques destinées aux étudiants inscrits dans les établissements d’enseignement supérieur qui ne sont pas bénéficiaires du produit de la CVEC.
 
@@ -5387,7 +5259,6 @@ Parallèlement, le réseau des œuvres universitaires développe ses partenariat
 ##### INDICATEUR 3.1 : Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 143 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5430,7 +5301,6 @@ Mode de calcul  : pourcentage de jeunes suivant ou ayant suivi des études sup�
 L’accès à l’enseignement supérieur reste marqué par la situation sociale des familles. Les représentations sur l’avenir professionnel des enfants, la distance avec les codes culturels qui prévalent à ce niveau d’études, les difficultés économiques rencontrées sont autant de facteurs déterminants. Malgré une réduction des inégalités, les étudiants issus des familles les plus modestes continuent à être moins représentés dans l’enseignement supérieur que les étudiants des catégories sociales les plus favorisées.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le système d’aide sociale, qui relève de la responsabilité du ministère chargé de l’enseignement supérieur, a pour objectif de donner à tous les étudiants, quelle que soit la situation économique de leur famille, les mêmes chances d’accès et de réussite dans l’enseignement supérieur.
 
@@ -5463,7 +5333,6 @@ Source des données  : sous-direction des systèmes d’information et des étu
 Mode de calcul  : Le calcul s’effectue sur la France entière, incluant les collectivités d’outre-mer. Les résultats de l’année n sont ceux de l’année universitaire dont 2 trimestres sur 3 correspondent à l’année n. Le pourcentage correspond au nombre d’étudiants dont les parents appartiennent à une CSP suivant un certain type de formation rapporté au nombre total d'étudiants suivant le même type de formation.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 145 -->
 
 L’indicateur est construit à partir de données administratives recueillies via le système d’information sur le suivi de l’étudiant (SISE). Il repose sur des informations données par les étudiants eux-mêmes. Sa limite tient donc à la fiabilité des renseignements et à leur effectivité.
 
@@ -5494,7 +5363,6 @@ Sont prioritairement concernés par le dispositif :
 La fusion de ces deux dispositifs en 2020 a permis de donner une nouvelle impulsion qui s’est accompagnée d’un renforcement du pilotage interministériel par l’ensemble des ministères intervenant dans le champ de l’enseignement supérieur.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLF 2023 -->
 
 En septembre 2020, le président de la République a fixé pour objectif d’atteindre 200 000 élèves encordés (les deux dispositifs rassemblaient au total 80 000 élèves en 2019).
 
@@ -5537,7 +5405,6 @@ a : nombre de boursiers diplômés d’une licence rapporté au nombre d’insc
 b : nombre de diplômés non boursiers d’une licence rapporté au nombre d’inscrits non boursiers en année terminale de cursus Licence (L3).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 147 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5572,7 +5439,6 @@ Le dispositif de démocratisation de l’accès à l’enseignement supérieur p
 Globalement, toutes formations confondues, on a pu calculer que pour l’année 2021, ce sont plus de 13  600 lycéens bousiers qui ont été admis dans la formation de leur choix et qui n’auraient pu y être admis sans les quotas de boursier instauré par la loi ORE.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le recrutement des grandes écoles intervenant de manière privilégiée en sortie des CPGE, le ministère de l’enseignement supérieur, de la recherche et de l’innovation s’est fixé l’objectif d’augmenter significativement le taux d’étudiants boursiers au sein de ces formations.
 
@@ -5601,7 +5467,6 @@ Que ce soit en matière de logement ou de restauration, l’accessibilité aux �
 Le développement de la vie de campus est une priorité car elle crée et renforce le lien social à l’intérieur de l’établissement, elle contribue à la réussite des étudiants et elle constitue également un facteur d’attractivité pour les établissements d’enseignement supérieur.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 149 -->
 
 La vie de campus, dans son acception large, inclut l’ensemble des services proposés aux étudiants afin d’améliorer leur accompagnement social, de leur proposer des activités culturelles et sportives, de favoriser leurs initiatives et de soutenir les projets associatifs, de mettre en place de actions de prévention et de promotion en matière de santé. Ils sont essentiels pour l’accompagnement de la démocratisation de l’enseignement supérieur, pour l’intégration dans la vie de l’établissement, pour la socialisation des étudiants et partant pour leur réussite.
 
@@ -5642,7 +5507,6 @@ Le développement d’une offre de logement social étudiant de qualité est une
 La croissance du parc Cnous demeure plus faible que prévue. En effet plusieurs phénomènes se sont combinés notamment : la crise sanitaire bien sûr, et ses décalages dans les livraisons de résidence et de conception de projets, les retards d’approvisionnement en matières premières et les augmentations des coûts de construction ou encore les nombreux décalages dans la signature des CPER (l’année 2021 ayant été une « année blanche » en termes de programmation).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -5705,7 +5569,6 @@ Les dépenses : la masse salariale des personnels affectés à l’hébergement
 L’ensemble des recettes : les ressources propres constituées par les repas étudiants, non étudiants et exceptionnels, les produits de gestion courante (75), les produits financiers (76), les produits exceptionnels (hors 777), les reprises sur provisions et amortissements (78 hors quote-part reprise au résultat des financements des actifs) et les redevances nettes de distribution automatique.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 151 -->
 
 L’ensemble des dépenses : la masse salariale des personnels administratifs et ouvriers y compris les pensions civiles, les dépenses de denrées, boissons, l’énergie, les fluides, l’entretien courant, les charges de gestion courante, les charges financières, les charges exceptionnelles, les dotations aux amortissements et les provisions sur ressources propres.
 
@@ -5736,7 +5599,6 @@ Les SUMPPS nouent des partenariats avec les différents acteurs de la santé et 
 Pour accroître l’impact des actions de prévention, responsabiliser les étudiants et leur transférer des compétences dans la gestion de leur santé, les universités développent le dispositif d’Étudiants Relais Santé (ERS). Ces étudiants sont formés et coordonnés par les SUMPPS. Il s’agit donc de faire appel aux compétences des jeunes eux-mêmes, pour informer ou aider d’autres jeunes, « leurs pairs ». 27 universités disposent d’Étudiants Relais Santé. Les programmes prioritaires de prévention et d’éducation à la santé (dans les domaines des conduites addictives, de la nutrition, de la santé sexuelle dont la contraception et de la prévention des infections sexuellement transmissibles (IST), de la santé mentale et de l’accompagnement des associations étudiantes organisatrices d’événements festifs) mis en place dans les établissements contribuent à rendre les étudiants acteurs à part entière de leur santé.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLF 2023 -->
 
 Depuis février 2019, les missions des SUMPPS ont été élargies à la prescription de moyens de contraception, de traitements de substitution nicotinique, de radiographies du thorax, le dépistage, le diagnostic et le traitement ambulatoire des infections sexuellement transmissibles ainsi que la prescription et la réalisation des vaccinations.
 
@@ -5783,7 +5645,6 @@ Dénominateur (2) : Nombre d’étudiants inscrits dans l’établissement dur
 [^42]: 42 SSU sur les 60 ont répondu à l’enquête.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 153 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5798,7 +5659,6 @@ En 2020-2021, la crise sanitaire avait conduit les universités à fermer et les
 Les SUMPPS ont donc été des acteurs majeurs de la gestion de crise sanitaire auprès des étudiants. A cette actions, se sont ajoutées les mesures d’urgence mises en place pendant la crise sanitaire  avec en particulier le dispositif santé psy étudiant qui permet de consulter un psychologue sans avance de frais (jusqu’à 8 consultations/étudiant).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Vie étudiante Programme n° 231 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5839,7 +5699,6 @@ Les SUMPPS ont donc été des acteurs majeurs de la gestion de crise sanitaire a
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 231 Vie étudiante 155 -->
 
 <!-- tableau id=p155-t226 pages=155 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -5900,10 +5759,8 @@ Les SUMPPS ont donc été des acteurs majeurs de la gestion de crise sanitaire a
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Vie étudiante Programme n° 231 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 231 Vie étudiante 157 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5932,7 +5789,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie étudiante Programme n° 231 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p158-t150 pages=158 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -5946,7 +5802,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 231 Vie étudiante 159 -->
 
 ## Justification au premier euro
 
@@ -5983,7 +5838,6 @@ Un seul transfert affecte les crédits 2023 du programme 231 : celui relatif à
 Aucune mesure de périmètre n’affecte le programme 231 en 2023.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Vie étudiante Programme n° 231 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -6026,7 +5880,6 @@ Le montant total des AE finalement mises à disposition sur le programme 231 ent
 L’enveloppe inscrite en 2023 est de 4,9 M€ en CP permettra de solder la couverture des AE mises à disposition sur le programme 231 pour cette génération de CPER.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 231 Vie étudiante 161 -->
 
 ##### Génération CPER 2021-2027
 
@@ -6057,7 +5910,6 @@ Dans le cadre des contrats de convergence et de transformation des territoires d
 Un montant de 1,43 M€ en AE et 0,46 M€ en CP a été programmé en 2022 pour le CCT de la Réunion et un montant de 0,72 M€ en CP est prévu pour 2023 par redéploiement en gestion des crédits prévus pour le CPER 2021-2027.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Vie étudiante Programme n° 231 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6091,7 +5943,6 @@ Un montant de 1,43 M€ en AE et 0,46 M€ en CP a été programmé en 2022 po
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 231 Vie étudiante 163 -->
 
 ### Justification par action
 
@@ -6129,7 +5980,6 @@ Cette aide peut être complétée :
 Par ailleurs, l’aide pour les personnes inscrites dans les formations labellisées de la Grande École du Numérique s’adresse aux apprenants de ces formations ne disposant pas par ailleurs d’aides au titre de la formation et de l’insertion professionnelle. Cette aide est attribuée selon les mêmes modalités que pour les bourses sur critères sociaux.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Vie étudiante Programme n° 231 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p164-t156 pages=164 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6179,7 +6029,6 @@ Cet effectif prévisionnel est ventilé selon la répartition constatée lors de
 - échelon 4 = 52 660 boursiers (7,2 %)
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 231 Vie étudiante 165 -->
 
 - échelon 5 = 95 236 boursiers (13,0 %)
 
@@ -6226,7 +6075,6 @@ D’un montant mensuel de 400 €, les aides à la mobilité internationale, co
 L’enveloppe des aides à la mobilité internationale est majorée de 3 M€ en projet de loi de finances 2023 par rapport à la LFI 2022 afin de poursuivre la volonté du Président de la République de voir passer la moitié d’une classe d’âge, avant ses 25 ans, au moins 6 mois dans un autre pays européen.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Vie étudiante Programme n° 231 Justification au premier euro PLF 2023 -->
 
 ##### Les aides spécifiques : 48,8 M€
 
@@ -6255,7 +6103,6 @@ Pour favoriser l’insertion des jeunes en décrochage scolaire dans une filièr
 Des aides peuvent être accordées aux apprenants de la GEN ne disposant pas par ailleurs d’aides au titre de la formation et de l’insertion professionnelles, selon les mêmes modalités d’attribution que pour les bourses sur critères sociaux.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 231 Vie étudiante 167 -->
 
 TRANSFERT AUX ENTREPRISES
 
@@ -6297,7 +6144,6 @@ Pour répondre aux difficultés pour s’alimenter renforcées par la crise sani
 Pour pallier les difficultés des étudiants impactés par la crise sanitaire, il a été décidé de maintenir la non indexation des loyers 2023 en résidences universitaires gérées par les Crous jusqu’au 1er septembre 2023. Les loyers n’ont plus été augmentés dans ces résidences depuis l’année universitaire 2018-2019.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Vie étudiante Programme n° 231 Justification au premier euro PLF 2023 -->
 
 La stratégie immobilière, mise en œuvre par le Centre national des œuvres universitaires et scolaires (Cnous) est déclinée au niveau des Crous, notamment dans leurs schémas directeurs immobiliers. Elle vise à mettre à disposition de l’ensemble de la population étudiante une offre de logement et de restauration rénovée et performante. L’action du réseau s’inscrit dans le cadre de ces plans de construction ainsi que dans la modernisation et la réhabilitation des structures de restauration et de logements via des financements divers (CPER, bailleurs sociaux, collectivités territoriales).
 
@@ -6337,7 +6183,6 @@ CONTRATS DE PLAN ÉTAT-REGIONS 2015-2020 et 2021-2027 - CCT 2019-2022
 La description détaillée des moyens destinés aux crédits contractualisés est présentée au sein des « Grands projets transversaux et crédits contractualisés » dans la partie consacrée aux éléments transversaux du programme.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 231 Vie étudiante 169 -->
 
 L’enveloppe 2023, d’un montant total de 17,70 M€ en AE et 19,48 M€ en CP correspond :
 
@@ -6381,7 +6226,6 @@ La santé des étudiants constitue une dimension importante de l’intégration 
 En outre, la Contribution de Vie Étudiante et de Campus créée par la loi « Orientation et Réussite des étudiants » permet le financement d’actions en faveur de la santé des étudiants notamment sur la prévention des addictions, l’alcoolisation massive, la santé mentale et la santé sexuelle. Ces orientations ont pour objet d’apporter des réponses aux difficultés d’adaptation, de santé et d’accès aux soins que les étudiants peuvent rencontrer au cours de leur scolarité.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Vie étudiante Programme n° 231 Justification au premier euro PLF 2023 -->
 
 À cet effet, les services universitaires ou inter-universitaires de médecine préventive et de promotion de la santé (SUMPPS), pivots de la santé étudiante prennent une part active dans la réalisation de campagnes de prévention, de sensibilisation et d’éducation sanitaire. Ils conduisent des actions visant notamment à favoriser l’adaptation des étudiants en situation de difficultés psychologiques et proposent des prestations, individuelles (consultations médico-psychologiques…) ou collectives, de prise en charge du stress, de l’anxiété et de l’isolement. Un élargissement des missions des SSU qui deviendront SSE (service de santé étudiante) est prévue pour inclure tous les étudiants d’un territoire, inscrits ou non à l’université, par convention avec l’établissement d’origine pour ces derniers. Les SSE en relation avec les acteurs de santé sur leur territoire mettront en place une offre socle définie au niveau national ainsi qu’une offre répondant aux enjeux identifiés localement.
 
@@ -6398,7 +6242,6 @@ Une période de césure au cours des formations relevant de l’enseignement sup
 Enfin, les établissements d’enseignement supérieur sont dotés de services d’activités physiques et sportives ainsi que d’associations sportives qui offrent de nombreuses activités collectives ou individuelles et encouragent les étudiants à la pratique sportive de loisir ou de compétition.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 231 Vie étudiante 171 -->
 
 <!-- tableau id=p171-t156 pages=171 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6435,7 +6278,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Les subventions pour charges de service public aux établissements d’enseignement supérieur, d’un montant total de 53,4 M€ en AE et en CP, contribuent aux dépenses relatives aux secteurs de la santé, des activités sportives, socioculturelles et assurent le financement des mesures en faveur des étudiants en situation de handicap.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Vie étudiante Programme n° 231 Justification au premier euro PLF 2023 -->
 
 Elles se décomposent de la manière suivante :
 
@@ -6466,7 +6308,6 @@ En outre, 15,5  M€ sont destinés au réseau des œuvres universitaires et co
 - la rémunération d’étudiants référents en résidence universitaire Crous afin d’assurer une relation individuelle et suivie avec les autres étudiants logés dans ces résidences, avec pour objectif de vérifier qu’ils ne rencontrent pas de difficultés et de faire le lien le cas échéant avec les services susceptibles d’apporter le soutien approprié ainsi que la distribution de protections périodiques gratuites dans les résidences universitaires des Crous et dans certains espaces de restauration (10,1 M€) ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 231 Vie étudiante 173 -->
 
 DEPENSES D’INTERVENTION
 
@@ -6508,7 +6349,6 @@ A l’avenir, l’opérateur mettra l’accent sur le partenariat avec les unive
 - de l’observatoire de la vie étudiante (OVE) : cette instance, adossée au Cnous, est chargée de fournir des données et des informations complètes et détaillées sur les conditions de vie des étudiants et sur la manière dont ils appréhendent le déroulement de leurs études, de manière à éclairer la réflexion politique et sociale et aider la prise de décisions.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Vie étudiante Programme n° 231 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p174-t156 pages=174 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6539,7 +6379,6 @@ DÉPENSES D’INVESTISSEMENT
 Cette enveloppe de 2,6 M€ est allouée au Cnous pour le financement de ses dépenses liées à l’informatique et à la sécurité des locaux.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 231 Vie étudiante 175 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6584,7 +6423,6 @@ Cette enveloppe de 2,6 M€ est allouée au Cnous pour le financement de ses d�
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie étudiante Programme n° 231 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p176-t140 pages=176 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -6604,7 +6442,6 @@ Cette enveloppe de 2,6 M€ est allouée au Cnous pour le financement de ses d�
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 231 Vie étudiante 177 -->
 
 ## Opérateurs
 
@@ -6645,7 +6482,6 @@ Depuis la mise en place de la loi organique relative aux lois de finances (LOLF)
 Le réseau des œuvres, principal opérateur du programme « Vie étudiante », concourt de façon importante à deux objectifs sur les trois du programme, à travers l’ensemble de ses missions. Ainsi la gestion des bourses et des aides contribue à « promouvoir l’égalité des chances pour l’accès aux formations de l’enseignement supérieur des différentes classes sociales ». De même, l’objectif n° 2 du programme « améliorer les conditions de vie et de travail des étudiants en optimisant les coûts » est réalisé essentiellement par le réseau à travers ses deux activités principales : l’hébergement et la restauration étudiante (depuis 2021, l’efficacité de l’action du réseau qui était évaluée par une enquête de satisfaction conduite par l’Observatoire de la vie étudiante (OVE) est présentée à partir d’une enquête conduite chaque année par le réseau).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie étudiante Programme n° 231 Opérateurs PLF 2023 -->
 
 ##### Logement et restauration
 
@@ -6678,7 +6514,6 @@ En juillet 2022, au titre de l’année universitaire 2021-2022, 150 millions d�
 L’exercice 2023 s’inscrit toujours dans le contexte très particulier induit par la crise sanitaire depuis 2020 et les importantes pertes financières qui en ont résulté au titre des deux activités marchandes que sont la restauration et l’hébergement ; même si la situation financière observée en 2022 est meilleure que celle de 2021 et surtout 2020, où le premier confinement avait conduit à l’arrêt complet de la restauration et à de nombreux départs d’étudiants des résidences encouragés notamment par l’exonération du préavis de départ annoncée en mars 2020.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 231 Vie étudiante 179 -->
 
 L’année 2022 a confirmé l’hétérogénéité des situations financières au sein du réseau, les CROUS étant très dépendants de la reprise en présentiel des enseignements universitaires mais aussi des éventuelles mesures sanitaires arrêtées au niveau local ou national. La reprise de l’activité hébergement est à souligner, avec pour certains Crous un retour au niveau de recettes constatées en 2019, dernière année de référence. La situation financière de l’activité restauration reste en revanche préoccupante, car l’exercice a aussi révélé une forte diminution des recettes générées par la restauration dite « diversifiée » (proposée en cafeteria ou dans les points de vente hors restauration assise), au-delà des effets directs induits par la mise en œuvre du repas à 1 € pour les étudiants boursiers et le non boursiers précaires, compensés par l’État.
 
@@ -6733,7 +6568,6 @@ Les travaux financés par ses crédits ont été prioritairement initiés fin 20
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Vie étudiante Programme n° 231 Opérateurs PLF 2023 -->
 
 Les mesures financées en LFI 2022 à hauteur de 13,6 M€ (référents étudiants, recrutements de 70 assistantes sociales et financement de protections périodiques) étant soclées, la progression des ressources au titre de la SCSP en 2023 s’élève à 35,6 M€. Cette augmentation correspond pour l’essentiel, soit 28,8 M€, au financement des mesures interministérielles en faveur des personnels, intervenues en 2022 et produisant des effets en 2023 :
 
@@ -6762,7 +6596,6 @@ Les transferts (69,3 M€) sont gérés en compte de tiers ce qui conduit à ce
 ##### L’application de la réserve de précaution légale de 4 % sur le financement de l’État du réseau des œuvres (SCSP) conduit, en 2022, à une inscription intiale de 385,4 M€ dans ses comptes, contre 410,3 M€ en LFI.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 231 Vie étudiante 181 -->
 
 Dans son budget initial pour 2022, le réseau des œuvres universitaires prévoyait un financement total apporté par l’État à la réalisation de ses investissements de 277 M€ (CP), contre 91,4 M€ inscrits en LFI pour 2022. L’écart (185,7 M€ en CP) procède d’une ventilation tardive des crédits prévisionnels attribués aux opérations du réseau réalisée notamment dans le cadre du plan « France-Relance » (123,5 M€).
 
@@ -6796,7 +6629,6 @@ Le schéma d’emploi du réseau des œuvres universitaires pour 2023 est fixé 
 ##### MINISTRE CONCERNÉE : SYLVIE RETAILLEAU, MINISTRE DE L'ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -6837,7 +6669,6 @@ Par ailleurs, la dépense fiscale que constitue le crédit d’impôt recherche 
 La loi de programmation de la recherche (LPR) a été promulguée le 24 décembre 2020. Cette loi est la traduction législative et budgétaire des engagements pris par le Président de la République devant la communauté scientifique, le 19 mars 2020, au cœur de la crise sanitaire. Cette loi de programmation donne de nouvelles perspectives, près de quinze ans après la dernière loi de programmation dédiée à la recherche. Son objectif est de donner à la recherche publique les leviers permettant de relever les principaux défis scientifiques des décennies à venir qu’il s’agisse, par exemple, de la transition écologique, de la santé, du numérique et du vivre-ensemble, tout en participant à la relance du pays suite aux crises sanitaire et économique de 2020.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Présentation stratégique Programme n° 172 185 -->
 
 Elle doit permettre à la France de tenir son rang parmi les grandes nations scientifiques. La programmation porte un investissement inédit de 25 Md€ sur la période 2021-2030, au service de quatre ambitions principales :
 
@@ -6880,7 +6711,6 @@ L’augmentation des crédits par rapport à la LFI pour 2022 s’explique égal
 ##### INDICATEUR 4.2 : Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6914,7 +6744,6 @@ Le dernier sous-indicateur bibliométrique est qualitatif : il exprime l’infl
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 187 -->
 
 Précisions méthodologiques
 
@@ -6951,7 +6780,6 @@ Les opérateurs de recherche financés par le programme 172 évoluent dans un es
 La loi du 24 décembre 2020, dite loi de programmation de la recherche (LPR), comporte non seulement une projection des ressources budgétaires des principaux programmes et acteurs de la recherche sur les 10 prochaines années, mais aussi une série de mesures qui vont avoir un effet positif sur la production de publications scientifiques. En particulier, l’amélioration de l’attractivité des carrières (revalorisation des salaires, création des chaires de professeur-junior…) va attirer de nouveaux talents vers les métiers de la recherche. De plus, l’amélioration des taux de réussite à l’appel à projets générique de l’ANR, combinée à l’augmentation du préciput que verse l’ANR aux établissements, dont en partie à destination spécifique des unités de recherche, va permettre aux chercheurs de passer moins de temps en recherche de financement de leurs projets pour se consacrer plus pleinement à leurs travaux scientifiques eux-mêmes et à la publication de leurs résultats, au meilleur niveau mondial. Enfin, le ministère mène depuis 2018 un travail de coordination et d’incitation des acteurs français pour favoriser leur mobilisation dans les appels à projets européens  : plan d’action national d’amélioration de la participation française aux dispositifs de financement de la recherche et de l’innovation (PAPFE). Cet effort doit ainsi permettre le renforcement du positionnement de la recherche française et l’accroissement des publications scientifiques. C’est donc notamment l’évolution de la place relative de la France par rapport à ses partenaires les plus immédiatement comparables, à savoir l’Allemagne et le Royaume-Uni, qui permet d’apprécier le réel niveau de performance des opérateurs du programme.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLF 2023 -->
 
 La tendance baissière observée depuis 2010 devrait être progressivement atténuée par l’impact de la loi de programmation de la recherche. Au niveau mondial, il est probable que la baisse de la part des publications des opérateurs du programme ne puisse pas être enrayée à l’échelle de 3 ans malgré les mesures de la LPR. À l’échelle européenne, et plus encore dans l’espace France-Allemagne-Royaume-Uni, les mesures de la LPR devraient avoir un effet plus visible, ce que représentent les cibles proposées, qui restent néanmoins à ce stade extrêmement incertaines.
 
@@ -6966,7 +6794,6 @@ La cible fixée pour 2023 est ambitieuse dans un contexte international où les 
 La crise sanitaire liée à la Covid-19 a impacté l’activité des systèmes de production de connaissance en France ainsi que dans le reste du monde. Toutefois, le niveau de cet effet sera variable selon les pays (confinement ou non, durée de celui-ci, précautions sanitaires, potentielles nouvelles vagues épidémiques, maintien de l’activité des laboratoires, efficacité des vaccins face aux différents variants, développement de nouveaux variants…), la spécialisation des pays sur certains domaines de recherche, mais aussi les organisations locales des opérateurs de recherche. Un effort dans la préparation des futures collaborations et projets a toutefois été observé. Les publications dans le domaine biologie-santé ont fortement augmenté sur la période, souvent en open-access. Cet effet positif ponctuel doit néanmoins être rééquilibré par le renforcement de la vigilance sur les modalités de publication. Des investissements ont été fléchés sur le développement de réponses à la pandémie, mais il est très difficile de prévoir l’impact quantitatif de cette crise sanitaire sur la production française dans son ensemble. Une diminution drastique mais ponctuelle peut être envisagée (estimations allant jusqu’à une diminution de près de 15 %). Il est vraisemblable que des rattrapages soient observés dans de brefs délais. Ces rattrapages seront renforcés par les plans de relance que la France a déployés, comme de nombreux pays européens et d’autres de par le monde. Il n’est pas plus aisé de prévoir l’évolution des productions des autres pays, et par conséquent les parts européennes et mondiales de la France. Il est vraisemblable que les années 2020 et 2021 soient des « points singuliers », peu interprétables dans la durée. Il peut raisonnablement être envisagé un retour à la normale des conditions sanitaires et de leurs effets sur la production de connaissances pour 2023. En outre, la loi de programmation de la recherche intervient depuis 2021 et des impacts significatifs sont attendus sur la cible 2023.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 189 -->
 
 #### OBJECTIF 2 – Promouvoir le transfert et l'innovation
 
@@ -7014,7 +6841,6 @@ L’ensemble des formes de propriété intellectuelle est ici pris en compte en 
 Les ressources des contrats prises en compte sont celles en provenance de tiers, à l’exclusion de toute subvention publique obtenue sur justification dudit contrat de recherche conclu avec l’entreprise, même si ladite subvention publique transite par le tiers industriel. Toutes les formes juridiques d’entreprises sont prises en compte, y compris les entreprises dont l’État est actionnaire majoritaire  ; les contrats passés avec des organisations fédérant des entreprises sont aussi pris en compte dès lors qu’elles agissent pour le compte de leurs mandants et que ce sont ces derniers qui sont les bénéficiaires réels des résultats de la recherche.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLF 2023 -->
 
 L’évolution de ce sous-indicateur permet ainsi de qualifier globalement l’efficacité du lien entre sphère économique et recherche publique, par la capacité de la recherche publique à mobiliser des ressources privées pour son financement.
 
@@ -7052,7 +6878,6 @@ Les cibles 2023, 2024, 2025, très légèrement en hausse, sont prudentes compte
 Depuis plusieurs années, les différents dispositifs de recherche partenariale soutenus par l’État participent à l’accroissement tendanciel des recettes industrielles des organismes de recherche : cela concerne notamment le dispositif de conventions industrielles de formation par la recherche (CIFRE), les instituts Carnot, les instituts de recherche technologique (IRT) et instituts pour la transition énergétique (ITE), le dispositif Labcom (financement des laboratoires qui construisent un partenariat pérenne avec une PME) et les politiques volontaristes des établissements mises en évidence dans les contrats d’objectifs et de performance pour renforcer le partenariat avec les entreprises. Le renforcement des collaborations entre établissements de recherche et entreprises fait d’ailleurs partie des ambitions de la LPR.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 191 -->
 
 Les prévisions pour 2022 sont revues légèrement à la baisse, prenant en compte les difficultés économiques actuelles et l’évolution positive des recettes nettes totales des opérateurs. La prévision pour 2023 est stable par rapport à 2022, prenant en compte à la fois le renforcement des incitations à la recherche partenariale et le maintien d’une situation économique difficile.
 
@@ -7100,7 +6925,6 @@ L’impact du crédit d’impôt recherche, Avis de la Commission nationale d’
 Modalités d’interprétation  : un indicateur supérieur à 0 indique que 1 € de CIR se traduit par un accroissement des dépenses de R&D : les entreprises utilisent le financement reçu pour faire des dépenses de R&D. Un indicateur égal à 1 signifie qu’1  € de CIR est complètement utilisé pour de nouvelles dépenses de R&D : il y a un effet d’addition. Un indicateur supérieur à 1 indique que les entreprises ont accru leurs dépenses de R&D au -delà du CIR perçu : il y a alors un effet multiplicateur.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLF 2023 -->
 
 Limites et biais connus : le calcul de cet indicateur nécessite une étude économétrique qui n’est pas conduite tous les ans.
 
@@ -7141,7 +6965,6 @@ L’indicateur peut être interprété comme un indicateur de la stabilité des 
 La cible est fixée à 20 % en attente de comparaisons internationales disponibles.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 193 -->
 
 #### OBJECTIF 3 – Participer activement à la construction de l'Europe de la recherche
 
@@ -7176,7 +6999,6 @@ Le programme cadre de recherche et d’innovation, dénommé Horizon Europe pour
 Les deux premiers sous-indicateurs de l’indicateur 3.1 concernent les seuls opérateurs du programme 172. Le taux de participation aux projets sélectionnés par le Programme-cadre pour la recherche et l’innovation (PCRI, anciennement PCRD) (indicateur 3.1.1) traduit l’existence de collaborations européennes pour la conception et la réalisation de projets communs de recherche et d’innovation de qualité et l’intérêt des équipes à candidater à ces appels d’offre. Au-delà, le taux de coordination de ces projets sélectionnés (indicateur 3.1.2) marque une implication des équipes dans la conception et la conduite des projets mais aussi la capacité des laboratoires à assurer le pilotage de réseaux d’envergure européenne ou même internationale. La part de candidatures françaises (3.1.3) mesure la capacité des équipes françaises à se mobiliser pour répondre aux appels à projets. Enfin, le taux de sélection des projets des équipes françaises évalue la qualité des propositions déposées par les candidats français selon les critères d’évaluation de la Commission européenne (excellence scientifique – impact – qualité et efficacité de la mise en œuvre) et leur capacité à s’intégrer dans les meilleurs consortiums européens (indicateur 3.1.4).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLF 2023 -->
 
 Ces indicateurs sont tributaires des conditions nationales dans lesquelles se déroulent les appels à propositions (entre autres : importance des budgets disponibles par rapport aux propositions éligibles, appels à projets concurrents au niveau national et régional, adéquation de la formulation de l’appel à propositions avec l’intérêt des communautés scientifiques) mais également de l’évolution du cadre de soutien public à la R&D dans les autres pays de l’Union.
 
@@ -7212,7 +7034,6 @@ Sous indicateur « Part des candidatures françaises dans l’ensemble des cand
 La part des candidatures françaises est calculée à partir du nombre de candidats français aux projets proposés par l’ensemble des laboratoires des pays européens et admis au processus de sélection des appels d’offres de la Commission européenne divisé par le nombre total de candidats. Ce dénombrement porte sur les candidatures relatives aux appels clos lors de l’année considérée.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 195 -->
 
 <!-- tableau id=p195-t124 pages=195 -->
 - **Titre** : A titre d’information, le nombre de candidatures françaises est rappelé ci-dessous :
@@ -7255,7 +7076,6 @@ Pour mémoire, la performance française dans le PCRI a fait l’objet d’un ra
 - coordonnant les efforts de la communauté française, en lien avec les ministères, pour porter les intérêts de la France dans le programme Horizon Europe.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLF 2023 -->
 
 Par ailleurs, le passage du programme Horizon 2020 à Horizon Europe entraîne de nombreux changements. L’architecture en 3 piliers est préservée, mais le programme dispose désormais d’un pilier entièrement dédié à l’innovation (englobant en particulier le conseil européen de l’innovation (EIC) et l’Institut Européen de Technologie (IET)). En outre, la ventilation interne entre les sous-programmes est significativement modifiée. Enfin, l’ouverture progressive du nouveau programme aux pays tiers (hors UE) et la politique d’association (permettant à des pays hors UE de participer) est encore en cours de négociation, ajoutant une variable inconnue supplémentaire dans la construction des cibles pour ces indicateurs (en particulier s’agissant de la participation des entités britanniques).
 
@@ -7297,7 +7117,6 @@ Source des données  : Base eCORDA des projets (Grants) et des réponses aux ap
 Observations méthodologiques : l’indicateur est calculé sur les projets retenus d’Horizon 2020 (données mises à jour en avril 2021), ainsi que pour les projets retenus en 2021 au titre d’Horizon Europe (base du printemps 2022). Pour 2021, les résultats obtenus pour les deux programmes ont été pris en compte comme s’il s’agissait du même programme.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 197 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7334,7 +7153,6 @@ Observations méthodologiques  : les collaborations scientifiques donnent gén�
 Il est demandé aux opérateurs de continuer à jouer un rôle central actif dans les réseaux scientifiques européens et de s’investir dans des recherches partenariales qui contribueront directement à préserver le rôle de l’Union européenne comme acteur majeur de la recherche dans le monde. La crise sanitaire a provoqué un léger ralentissement du rythme des copublications. Malgré un ratio de coopération avec les pays européens déjà élevé, il est envisageable de viser une croissance lente sur la période 2023-2025.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 4 – Développer le rayonnement international de la recherche française
 
@@ -7357,7 +7175,6 @@ La recherche française est une des recherches les plus internationalisées. La 
 Par ailleurs le changement climatique, les risques naturels et les pressions anthropiques affectent fortement les populations, les écosystèmes et la biodiversité, non seulement dans les zones tropicales et les pays du Sud où ils se situent en grande partie, mais également dans les pays du Nord. Ces évolutions sont directement liées aux objectifs du développement durable définis par l’ONU pour l’horizon 2030 et auxquels la France souhaite prendre toute sa part. Afin de répondre aux défis majeurs que ces changements posent en matière de développement, les opérateurs de recherche s’attachent à construire des partenariats scientifiques dans les pays du Sud. L’indicateur 4.2 met l’accent sur la volonté de construire des partenariats équilibrés et respectueux avec les pays du Sud.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 199 -->
 
 #### INDICATEUR
 
@@ -7408,7 +7225,6 @@ Ce sous-indicateur étant la résultante de l’attractivité internationale, du
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -7427,7 +7243,6 @@ La liste des pays retenus est la liste des bénéficiaires de l’aide publique 
 La politique volontariste de partenariat avec les pays du Sud se traduit par un ensemble d’actions résolues de la part de la France qui répondent aux attentes de ses partenaires du Sud en vue de générer, dans ces pays, une dynamique propre et une plus grande autonomie pour évoluer vers des « sociétés de la connaissance ». La mise en place de nouveaux programmes de mobilité de chercheurs de type Programme Hubert Curien (PHC) avec des pays du Sud, en particulier africains, l’attractivité croissante et la montée en qualité constatée de programmes existants (par exemple le PHC « Maghreb »), doivent logiquement induire une augmentation des flux de co-publications, tout comme la participation active de la France aux partenariats bi-régionaux de l’UE avec l’Union Africaine, la zone Amérique latine-Caraïbes et l’Asie (Dialogue ASEM). L’efficacité des mesures mises en place face à la crise sanitaire et la perspective du lancement d’initiatives nouvelles en Afrique et dans la zone indo-pacifique permet d’envisager une progression lente sur la période 2023-2025.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Présentation des crédits et des dépenses fiscales Programme n° 172 201 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7496,10 +7311,8 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Présentation des crédits et des dépenses fiscales Programme n° 172 203 -->
 
 <!-- tableau id=p203-t206 pages=203 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -7552,7 +7365,6 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7581,7 +7393,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 205 -->
 
 ## Justification au premier euro
 
@@ -7613,7 +7424,6 @@ Cette progression résulte principalement d’une part, de la déclinaison de la
 Ces mesures issues de la LPR, qui s’ajoutent à celles de 2022, concernent notamment la hausse des crédits d’intervention de l’ANR, l’amélioration des carrières dans la recherche (progression indemnitaire, mesures jeunes chercheurs etc.), la rémunération des doctorants, la hausse des effectifs, l’augmentation des moyens aux laboratoires, les grandes infrastructures de recherche nationales et internationales, et le dialogue contractuel avec les organismes de recherche.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -7652,7 +7462,6 @@ Concernant les emplois :
 - un emploi est transféré à partir du CEA au bénéfice de l’agence de sûreté nucléaire (ASN), en application des termes d’une convention passée entre ces deux entités.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 207 -->
 
 ### Dépenses pluriannuelles
 
@@ -7695,7 +7504,6 @@ Concernant les emplois :
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 Les enveloppes de crédits sont ouvertes en AE=CP même pour des opérations qui s’articulent essentiellement autour d’équipements scientifiques. Les AE engagées au titre d’une année sont couvertes en CP de façon « glissante », sur une ou plusieurs années. Par ailleurs, la consommation d’AE et de CP 2023 n’est encore à ce stade qu’une prévision.
 
@@ -7730,7 +7538,6 @@ La nouvelle programmation est dotée d’une enveloppe globale de 250,5 M€ (2
 La crise sanitaire et les élections régionales de juin 2021 ont retardé le processus d’adoption des CPER. En juillet 2022, sept régions ont signé leurs contrats avec l’État. La totalité des régions, 13 en métropole, auront signé leurs CPER au plus tard début 2023.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 209 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -7768,7 +7575,6 @@ Sur le programme 172 sont concernés par des restes-à-payer fin 2022 les crédi
 Les estimations des CP sur AE antérieures à 2023 et sur AE 2023 concernent pour l’essentiel des crédits à verser à l’ANR dans le cadre de ses appels à projets.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -7798,7 +7604,6 @@ Pa ailleurs, les trois transferts concernant le programme 172 relèvent tous de 
 L’écart observé entre AE et CP, s’explique principalement par la mesure LPR inscrite au titre du Programme PariSanté Campus (cf infra sous-action 1 « études »).
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 211 -->
 
 <!-- tableau id=p211-t156 pages=211 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7842,7 +7647,6 @@ Elle intègre les études liées au Programme PariSanté Campus, dont le MESR es
 Ce programme bénéfice à ce titre, en PLF 2023, d’une mesure de 16,4 M€ en AE et 4,9 M€ en CP supplémentaires, portant l’enveloppe associée à 21,8 M€ en AE et 10,8 M€ en CP.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 SOUS ACTION N° 2 – ACTION EUROPEENNE ET INTERNATIONALE : 7,56 M€
 
@@ -7881,7 +7685,6 @@ Les moyens consacrés aux actions communes d’animation permettent de financer�
 - stratégie nationale du numérique et intelligence artificielle ;
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 213 -->
 
 - d’autre part, les subventions de fonctionnement versées à diverses structures, acteurs relais de la politique de recherche du ministère comme l’Association Bernard Gregory (AFB) ou à des programmes internationaux, tels la « Technical Support Unit » (TSU) du GIEC, la Fondation française pour la recherche sur la biodiversité (FFRB) ou le Global Biodiversity Information Facility (GBIF) notamment, ou encore l’Établissement public du Palais de la Porte Dorée dont les crédits émanant du ministère chargé de l’enseignement supérieur et de la recherche sont regroupés sur programme 172. Ces crédits permettront également de financer des évènements exceptionnels tels l’exposition universelle d’Osaka.
 
@@ -7912,7 +7715,6 @@ SOUS ACTION N° 5 – ANIMATION SCIENTIFIQUE : 16,43 M€
 L’enveloppe prévue doit financer le plan national pour la science ouverte ainsi que des mesures d’accompagnement du développement de la science ouverte au niveau national, européen, international. A ce titre, le MESR a fait évoluer le dispositif de la Bibliothèque Scientifique Numérique (BSN), qui s’est transformé en Comité pour la science ouverte, et dont les missions sont de coordonner, d’impulser et d’accompagner les mutations vers et pour une science ouverte, sur la base d’une stratégie définie et de favoriser l’Open Science (et notamment l’Open Access et l’Open Data) dans les thématiques des publications, données de la recherche, formation, évaluation, modèles d’acquisitions, archivage, services et outils en appui de la recherche, en lien avec le contexte européen et international. Le Comité pour la science ouverte reste le premier cadre pour organiser la mutualisation : un cadre structuré de coopération organismes/universités et un programme d’actions concourant à la mise en place d’une politique nationale.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 De plus, l’action 1 du programme regroupe les crédits attribués auparavant aux opérateurs de recherche afin de couvrir la part mutualisée du financement de la licence nationale négociée par l’Agence bibliographique de l’enseignement supérieur (ABES) avec l’éditeur académique Élsevier. Parallèlement le programme 150, qui assure la tutelle principale de l’ABES, couvre la partie des besoins des opérateurs de ce programme.
 
@@ -7949,7 +7751,6 @@ L’intégralité de la mesure consacrée au financement d’une voie dédiée �
 Initialement dotée de 12,3 M€, elle bénéficie d’une mesure LPR de 8,3 M€. Toutefois, c’est le programme P150 qui exécute la dépense relative à l’IUF ; un transfert sortant de 4,3 M€ vers le P150 est donc inscrite au présent PLF.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 215 -->
 
 SOUS ACTION N° 7 - DISPOSITIFS D’AIDE AUX JEUNES SCIENTIFIQUES : 68,84 M€
 
@@ -7996,7 +7797,6 @@ En 2023, les crédits consacrés au dialogue entre science et société s’él�
 L’augmentation des crédits permise par le PLF 2023 permettra ainsi la mise en œuvre la feuille de route ministérielle du 30 avril 2021 et la pérennisation des actions structurantes déployées dans le cadre de cette politique publique.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 #### ACTION (15,2 %)
 
@@ -8042,7 +7842,6 @@ Les crédits programmés sur l’action 2 du programme 172 correspondent :
 Ils sont en hausse de +163,51 M€ en AE, soit +15,4 % et de +76,45 M€ en CP, soit +8,6 %. Cet accroissement comprend entre autres choses les crédits d’intervention prévus par la trajectoire LPR et à la mesure gouvernementale de revalorisation du point d’indice de la fonction publique à compter du 1er juillet 2022.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 217 -->
 
 Dans le détail, 4 M€ supplémentaires sont consacrés aux mesures d’accompagnement en emplois, investissement et fonctionnement de la montée en charge de l’action de l’agence), dont 0,7 M€ au financement de la revalorisation du point d’indice de la fonction publique, et 72,5 M€ correspondent aux mesures LPR, soit respectivement +11,7 % et +8,5 % par rapport aux crédits prévus en LFI 2022.
 
@@ -8080,7 +7879,6 @@ S’appuyant sur une expertise approfondie et renouvelée dans chaque domaine, l
 Les opérateurs du programme bénéficiaires de subventions pour charges de service public (SCSP) font l’objet d’une présentation spécifique dans le volet « opérateurs » du projet annuel de performance.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 #### ACTION (2,1 %)
 
@@ -8134,7 +7932,6 @@ En dehors des fonds alloués au FNSO, les moyens consacrés à la science ouvert
 - IFREMER : 4,56 M€
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 219 -->
 
 Les opérateurs du programme bénéficiaires de subventions pour charges de service public (SCSP) font l’objet d’une présentation spécifique dans le volet « opérateurs » du projet annuel de performance.
 
@@ -8170,7 +7967,6 @@ La DGRI coordonne et assure le suivi de la stratégie nationale dans le domaine 
 - le comité directeur des infrastructures de recherche (CDIR), présidé par la directrice générale de la recherche et de l’innovation, qui réunit le président-directeur général du CNRS, l’administrateur général du CEA, les présidents de chaque alliance thématique de recherche (ALLENVI, ALLISTENE, ANCRE, ATHENA, AVIESAN)
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 ainsi que des représentants des ministères concernés. Le CD-IR est consulté en amont de décisions structurantes dans le domaine des infrastructures de recherche ;
 
@@ -8241,7 +8037,6 @@ Bien que partie intégrante des subventions pour charges de service public des o
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 221 -->
 
 ##### Dépenses d’intervention : transferts aux autres collectivités (titre 6, catégorie 64) : 15,93 M€ en AE et en CP
 
@@ -8252,7 +8047,6 @@ Le Grand équipement national de calcul intensif est une société civile créé
 Les financements de GENCI pour l’année 2023 sont prévus à 32,5 M€. Ses ressources proviennent essentiellement du programme 172 (49 %), soit directement (contribution directe de l’État), soit indirectement, au travers des contributions versées par les opérateurs du programme. Une contribution directe de l’État est également versée au GENCI en provenance du programme 150.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 ##### Dépenses d’opérations financières (titre 7, catégorie 72) : 0 M€ en AE et 40 M€ en CP
 
@@ -8316,7 +8110,6 @@ Cette action se matérialise par des coûts indirects, a priori non imputables �
 - CIRAD : 25,89 M€
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 223 -->
 
 - IFREMER : 34,21 M€
 
@@ -8356,7 +8149,6 @@ Les opérateurs principaux de cette action sont le CNRS et l’INSERM, ainsi que
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 ##### Dépenses de fonctionnement : subventions pour charges de service public (titre 3, catégorie 32) : 1 209,90 M€
 
@@ -8393,7 +8185,6 @@ La Conférence européenne de biologie moléculaire (CEBM), organisation intergo
 - Le programme de l’EMBO de politique scientifique qui s’intéresse aux biotechnologies et à la génomique, à l’intégrité scientifique, et à la publication scientifique (science ouverte) ;
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 225 -->
 
 - L’EMBO est aussi directement engagé dans l’édition scientifique au travers d’EMBO Press qui publie 5 revues scientifiques en sciences du vivant, dont EMBO Journal, de très haute réputation internationale.
 
@@ -8426,7 +8217,6 @@ Fondation reconnue d’utilité publique en 1898, l’Institut Pasteur de Lille 
 Fondation à but non lucratif créée par Marie Curie en 1909 et reconnue d’utilité publique en 1921, l’Institut Curie a pour mission de proposer aux malades atteints de cancer des traitements innovants et de mener des recherches contre le cancer grâce aux dons et legs qu’il reçoit.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 L’institut est financé au budget initial 2022 par l’État à hauteur de de 9 M€ sur le programme 172 auquel s’ajoute 58 M€ de ressources propres issues de la générosité publique.
 
@@ -8456,7 +8246,6 @@ Cette action concourt aussi au développement des méthodes, techniques et infra
 Les principaux opérateurs de cette action sont le CEA, le CNRS et l’INRIA, particulièrement engagés dans la coordination de la recherche avec les universités et les écoles d’ingénieurs. L’Alliance pour les sciences et technologies du numérique, ALLISTENE, assure la concertation et la coordination de ces grands opérateurs, ainsi que les interactions avec les autres Alliances. Elle accompagne la création de nouvelles infrastructures de recherche pour les sciences du numérique, comme l’intelligence artificielle et le calcul intensif, l’Internet des objets et l’informatique en nuage, la robotique et la réalité augmentée, les mathématiques.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 227 -->
 
 <!-- tableau id=p227-t156 pages=227 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8506,7 +8295,6 @@ Centre de l’UNESCO, le CIMPA est une association internationale créée à Nic
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 Cette action a pour objectifs tout autant le développement des connaissances sur les lois fondamentales dans les sciences de la matière et sur les procédés, que leurs applications dans les domaines des énergies alternatives, des technologies bas carbone, de l’ingénierie des nouveaux matériaux, des systèmes et des interfaces notamment avec les biotechnologies et la chimie. Elle prépare les ruptures technologiques de demain. Elle a également pour vocation d’irriguer les autres domaines scientifiques par la création de nouveaux concepts et par la mise au point d’une instrumentation de plus en plus élaborée. Cette action comporte également le développement du calcul haute performance (calcul distribué, calcul intensif) dans le cadre des approches multi-physiques et multi-échelles nécessaires à la compréhension des systèmes énergétiques complexes. L’Alliance nationale de coordination de la recherche pour l’énergie (ANCRE) contribue à identifier les grandes questions de recherche et à renforcer les synergies entre les grands opérateurs du domaine.
 
@@ -8539,7 +8327,6 @@ Ces disciplines font largement appel aux infrastructures de recherche européenn
 - BRGM : 0,54 M€
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 229 -->
 
 - CEA : 60,68 M€
 
@@ -8572,7 +8359,6 @@ La France, en tant que pays hôte, s’est engagée à financer 20 % de la cont
 L’ILL est une société civile régie par une convention intergouvernementale entre la France, l’Allemagne et le Royaume-Uni. Onze autres États, européens pour l’essentiel, y contribuent également en tant que membres scientifiques. Ce centre de recherche international situé à Grenoble exploite un réacteur délivrant aux équipes scientifiques les faisceaux continues de neutrons les plus intenses du monde. Leader mondial des sources de neutrons, l’ILL connaît un grand rayonnement scientifique dans les sciences de la vie, de la santé, des matériaux avancés et pour l’étude de la matière.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 Le CNRS et le CEA, porteurs des parts françaises dans cette IR*, se verront verser sous forme de subvention fléchée en titre 6 d’un montant de 18,69 M€ chacun.
 
@@ -8605,7 +8391,6 @@ La contribution française est apportée par le CNRS.
 XFEL (X European X-ray free-electron laser), inauguré le 1er septembre 2017, est une nouvelle source de rayonnement X très cohérent et sous forme d’impulsions de très courte durée. Sa brillance instantanée est environ 1 milliard de fois plus élevée que celle des meilleures sources de rayonnement X basées sur synchroton. Ces flashs permettent des expériences inédites comme la visualisation directe des mouvements atomiques et les analyses temporelles, l’imagerie de particules individuelles et la détermination de la structure de macromolécules ou de la structure atomique des virus. Cette installation est complémentaire de l’ESRF et de SOLEIL.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 231 -->
 
 Depuis le démarrage, la montée en puissance est progressive avec aujourd’hui 3 faisceaux soit 7 expériences ouvertes aux utilisateurs.
 
@@ -8639,7 +8424,6 @@ Cette action soutient les différentes disciplines qui coopèrent pour comprendr
 Les recherches contribuent à approfondir les connaissances permettant d’apporter un appui aux politiques publiques et plans nationaux relatifs à la gestion des milieux et de leurs ressources, à la biodiversité, à l’adaptation au changement climatique, à la sécurité et à la santé des individus, des populations, des animaux et des végétaux. Elles s’inscrivent dans les « Objectifs mondiaux du développement durable » (ODD) et contribuent aux travaux des groupes d’experts internationaux sur le climat (GIEC) et la biodiversité (IPBES). Il s’agit de prendre en compte le changement climatique et ses effets, de comprendre l’origine des risques naturels et des phénomènes extrêmes (inondation, sécheresse, risques géologiques, etc.), d’évaluer la vulnérabilité et la résilience des écosystèmes afin de contribuer à l’élaboration des stratégies de prévention et d’atténuation et des outils de gestion de crise. L’action contribue notamment à la transition des systèmes de production vers des pratiques respectueuses de l’environnement et compatibles avec les autres usages.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 Elle vise également à comprendre et agir sur les déterminants de la qualité des aliments, de leur goût, des modes de consommation et d’assimilation et des phénomènes associés aux niveaux individuel et collectif. Les principaux opérateurs du programme sont le CNRS, à travers plusieurs de ses instituts (dont l’INSU et l’INEE), le CEA par ses recherches relatives au climat ainsi que l’INRAE, l’IFREMER, le BRGM et deux organismes dédiés à la coopération avec le Sud (CIRAD, IRD), pour leurs travaux sur les écosystèmes et la biodiversité, l’eau, le sol et le sous-sol, la production biologique et l’alimentation. La mise en œuvre opérationnelle des activités de recherche en Antarctique et Arctique est assurée par le GIP Institut polaire français Paul-Émile Victor (IPEV).
 
@@ -8680,7 +8464,6 @@ L’action s’appuie largement sur de grandes infrastructures de recherche nati
 Les opérateurs du programme bénéficiaires de subventions pour charges de service public (SCSP) font l’objet d’une présentation spécifique dans le volet « opérateurs » du projet annuel de performance.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 233 -->
 
 ##### Dépenses d’intervention (transferts, catégorie 64) :
 
@@ -8705,7 +8488,6 @@ L’opportunité pour la France de rejoindre l’organisation intergouvernementa
 Le CEPMMT (European Centre for Medium-Range Weather Forecasts, ou ECMWF) est une organisation intergouvernementale créée en 1975 et soutenue par 23 États membres européens et 12 autres États coopérants. Les principaux objectifs du CEPMMT sont le développement de méthodes numériques pour la prévision météorologique à moyen terme, l’élaboration régulière de prévisions à moyen terme sur l’Europe et la mise à disposition de ces prévisions pour les services météorologiques des États membres, la recherche scientifique et technique dans le but d’améliorer ces prévisions, la collecte et l’archivage de données météorologiques. Par ailleurs, le CEPMMT coordonne et met en œuvre les services atmosphère et changement climatique du programme Copernicus de l’Union européenne. Le budget prévisionnel du CEPMMT pour l’année 2023 devrait atteindre 107,57 M£ en dépenses, dont 58,95 M£ de dépenses nettes. La contribution de la France représentera 14,14 % des contributions des États membres en 2023.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 - IR* internationale : Institut de radioastronomie millimétrique (IRAM) : 9,05 M€
 
@@ -8743,7 +8525,6 @@ La structuration du domaine SHS est une priorité qui suppose une coordination e
 Pour accomplir leurs missions de recherche, accroître le caractère vérifiable de leurs hypothèses et augmenter leur impact économique, sociétal et culturel, les SHS doivent pouvoir s’appuyer, non seulement sur l’accès aux «  terrains » et aux bibliothèques, mais aussi sur des banques de données textuelles, iconographiques et statistiques (e.g. au travers d’enquêtes longitudinales). C’est la raison pour laquelle elles recourent, de façon croissante, à de très grandes infrastructures de recherche (Humanum, Progedo), à la fois dans le domaine des humanités à l’instar du domaine des « humanités numériques », à la croisée des SHS et de l’informatique, aujourd’hui en plein développement et dans celui des sciences sociales (infrastructures de données relatives au vieillissement, à la situation économique des citoyens et à leurs représentations idéologiques). La convergence et l’« appariement » entre ces dernières infrastructures au niveau européen (e.g. SHARE et ESS dans la feuille de route ESFRI) et les banques de données concernant l’état de santé et les contextes environnementaux ouvrent, en Europe, un terrain d’étude prometteur pour la prochaine décennie.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 235 -->
 
 <!-- tableau id=p235-t254 pages=235 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8782,7 +8563,6 @@ Centre pour la recherche économique et ses applications (CEPREMAP) : 1,22 M�
 Le CEPREMAP est une association née en 1967 de la fusion de deux centres, le CEPREL et le CERMAP pour éclairer la planification française grâce à la recherche économique. Sa mission est d’assurer une interface entre le monde académique et les administrations économiques. Il est à la fois une agence de valorisation de la recherche économique après des décideurs, et une agence de financement de projets dont les enjeux pour la décision publique sont reconnus comme prioritaires. Les programmes de recherche sont au nombre de 5 : " La politique macroéconomique en économie ouverte », " Travail et emploi »; " Économie publique et redistribution », " Marchés, firmes et politique de la concurrence », " Commerce international et développement ».
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8837,7 +8617,6 @@ Le CEPREMAP est une association née en 1967 de la fusion de deux centres, le CE
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 237 -->
 
 Le total des crédits proposés pour les opérateurs s’établit à 7 163,96 M€ en CP, en hausse de près de 371 M€. Le financement pour les EPST de la revalorisation du point d’indice et de la protection sociale complémentaire représente 129 M€. Les mesures prises application de la loi de programmation de la recherche (LPR) représentent 243 M€. Cette augmentation permettra de financer en particulier : des mesures RH (+73 M€), la montée en puissance de l’ANR (+72 M€), le soutien des budgets des organismes de recherches, des mesures en faveur des doctorants.
 
@@ -8848,14 +8627,12 @@ Comme chaque année, une partie des crédits ouverts sur les actions 1 et 14 du 
 La ventilation des subventions aux opérateurs par actions est la suivante :
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 Le tableau ci-dessous récapitule la ventilation par actions et par organismes des crédits en titre 7 (dépenses d’opérations financières) destinés aux IR* du P172 au titre de la mesure LPR Équipement dans le PLF 2023.
 
 Par ailleurs, le tableau ci-dessous récapitule la ventilation par actions des crédits en titre 6 (dépenses d’intervention) destinés aux OSI, IR* internationales et organismes assimilés aux OSI du P172 dans le PLF 2023. Il convient de noter qu’il s’agit des estimations à date, elles sont donc susceptibles d’ajustement ultérieur.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 239 -->
 
 Enfin, le tableau ci-dessous récapitule la ventilation par actions des crédits en titre 6 (dépenses d’intervention) à destination des instituts, fondations et associations financés par le P172 dans le PLF 2023 :
 
@@ -8887,7 +8664,6 @@ Enfin, le tableau ci-dessous récapitule la ventilation par actions des crédits
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p240-t178 pages=240 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -8909,7 +8685,6 @@ Enfin, le tableau ci-dessous récapitule la ventilation par actions des crédits
 Le schéma d’emplois autorisé pour 2023 est de +327 ETP : +237 en application de la LPR, en particulier pour les nouveaux contrats de doctorants et les chaires de professeur junior (CPJ), et +90 pour le CEA au titre de France 2030.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 241 -->
 
 ## Opérateurs
 
@@ -8938,7 +8713,6 @@ Les orientations stratégiques à horizon 2025 fixent fixé les objectifs suivan
 Fin 2021, l’Académie a révisé sa stratégie à dix ans afin de renforcer l’impact de ses travaux sur les politiques publiques ainsi que sa notoriété auprès du grand public ; mise en place en 2022, cette stratégie vise à faire de l’Académie des technologies un tiers de confiance reconnu, une institution de référence sur l’adoption des technologies par la société pour le progrès.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 Quatre axes d’action ont été dégagés pour soutenir cette ambition :
 
@@ -8993,7 +8767,6 @@ La plupart des études présentées qu’elles soient non finalisées ou nouvell
 - poursuivra son effort visant à améliorer l’intérêt pour les technologies et l’attractivité des métiers technologiques, en promouvant la formation et l’éducation aux technologies ;
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 243 -->
 
 - poursuivra son action de diffusion de la culture technologique auprès du public, initiative démarrée en 2022 ;
 
@@ -9044,7 +8817,6 @@ En outre, huit membres de l’Académie des technologies participent comme perso
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9083,7 +8855,6 @@ La quatrième mission de l’ANR est « de renforcer les coopérations scientif
 Enfin, la dernière mission de l’ANR est « d’analyser l’évolution de l’offre de recherche et de mesurer l’impact des financements alloués par l’agence sur la production scientifique nationale ».
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 245 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -9116,7 +8887,6 @@ Le budget d’intervention de l’ANR permettra de poursuivre les objectifs du p
 De nouveaux moyens humains seront mis à la disposition de l’ANR, permettant la mise en œuvre de ces nouveaux objectifs, ainsi que la continuation des mesures du plan de relance et du PIA 4.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 En 2023, l’ANR poursuivra ses activités dans de nouveaux locaux suite au déménagement réalisé au cours de l’année 2022.
 
@@ -9163,7 +8933,6 @@ L’ANR est en charge de deux mesures du plan de relance :
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 247 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9214,7 +8983,6 @@ Afin de remplir ses missions de service public et d’appui technique, le BRGM d
 Le BRGM mène une politique active de partenariats concrétisée par de nombreux accords signés avec des universités, des établissements publics, des collectivités territoriales, des agences d’objectif, des industriels et des États. Il est membre fondateur de l’alliance ALLENVI (Alliance pour l’environnement) et a rejoint l’Alliance nationale de coordination de la recherche pour l’énergie (ANCRE). Il participe à la dynamique des pôles de compétitivité dont AVENIA (Pau), la fédération des pôles sur l’eau FRANCE WATER TEAM (Orléans, Montpellier, Nancy).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 Le BRGM coordonne les problématiques de recherche avec les besoins exprimés en matière d’appui aux politiques publiques, d’expertise et de développement technologique pour des entreprises. Pour cela, il déploie une programmation décloisonnée et interdisciplinaire, en partenariat avec des ministères, agences, organismes de recherche académique et finalisée, et des entreprises.
 
@@ -9259,7 +9027,6 @@ A noter que l’on prévoit un développement significatif de l’activité dans
 En matière d’appui aux politiques publiques, les problèmes liés à la prise en compte de la TVA dans les conventions sont désormais résolus avec l’Ademe et l’OFB et une reprise de l’activité cofinancée par ces agences sera constatée en 2023, notamment dans les secteurs des sites et sols pollués et de la gestion des eaux souterraines.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 249 -->
 
 Le BRGM déploiera sa politique de science ouverte en 2023, avec un ensemble de démarches visant à faciliter l’ouverture des données et des résultats scientifiques acquis sur fonds publics.
 
@@ -9320,7 +9087,6 @@ Une première phase de lancement et de montée en puissance de l’OFREMI est pr
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9345,7 +9111,6 @@ Une première phase de lancement et de montée en puissance de l’OFREMI est pr
 Le plafond d’emplois prévu au PLF 2023 est en hausse au titre des recrutements prévus en application des mesures portées par la loi de programmation de la recherche ainsi qu’au titre d’une correction technique de 4,7  ETPT (reprise des agents de l’ANGDM).
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 251 -->
 
 #### OPÉRATEUR CEA - Commissariat à l'énergie atomique et aux énergies alternatives
 
@@ -9376,7 +9141,6 @@ Les activités civiles de recherche du CEA sont déclinées dans une programmati
 Le CEA a pour principal objectif de contribuer dans toute la diversité de ses activités scientifiques et techniques, à renforcer la compétitivité des entreprises, par l’innovation.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 Thématiquement, en premier lieu, il concentre ses efforts de recherche sur des composants clés de la transition énergétique.
 
@@ -9393,7 +9157,6 @@ Les activités de R&D et de transfert du CEA visent ainsi à préparer l’élec
 Le CEA s’attache, aux côtés de ses partenaires académiques, cliniques et industriels, à promouvoir les technologies pour la médecine du futur et ambitionne d’être un acteur de l’émergence de la médecine dite «  4P » (préventive, prédictive, personnalisée et participative). Il cherche à accélérer le transfert des innovations diagnostiques et thérapeutiques en milieu médical en s’appuyant sur les infrastructures nationales en biologie et santé. Il organise et promeut le développement de méthodes numériques en santé au profit des usages pour la recherche, le soin et l’innovation et il développe des dispositifs médicaux s’appuyant sur la convergence micro-nano et biotechnologies. Les efforts du CEA pour promouvoir l’innovation en milieu hospitalier devraient se concrétiser dans un nouveau bâtiment (projet PASREL) sur une parcelle adjacente au futur hôpital de Paris-Saclay.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 253 -->
 
 La recherche au CEA fournit un socle de connaissances scientifiques en sciences de la matière et sciences du vivant. Elle est conduite en collaboration avec les grands organismes (CNRS, INSERM, INRIA…) et les universités autour de projets structurants, intégrant le plus souvent une instrumentation innovante, tirant parti d’expertises scientifiques et techniques pluridisciplinaires. L’innovation issue de ces recherches nourrit des compétences transversales au service de missions principales (transitions numérique et énergétique, médecine du futur) et irrigue le tissu industriel à travers la formation et la recherche. Le CEA contribue également à concevoir et à opérer des grands instruments de recherche ouverts aux communautés académiques et industrielles. Le CEA est enfin un acteur de la stratégie nationale de recherche et des politiques de site, notamment au sein de l’Université Paris-Saclay et de l’Université Grenoble Alpes.
 
@@ -9434,7 +9197,6 @@ Parallèlement le CEA est également impliqué dans des projets financés par le
 En complément le CEA est copilote de six PEPR exploratoires pour la plupart annoncés en juillet 2022 : DIADEM, O2R, ATLASea, LUMA, NUMPEX et SPIN. La somme des budgets de l’ensemble des PEPR dont le CEA est co-pilote, est d’un milliard d’euros étalé sur six ans.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p254-t150 pages=254 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9490,7 +9252,6 @@ Le montant renseigné en « Subventions de l’État » dans le compte de rés
 (1) LFI et LFR le cas échéant
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 255 -->
 
 Le plafond d’emplois prévu au PLF 2023 est fixé à 11 910 ETPT, en hausse de 124 ETPT, au titre :
 
@@ -9521,7 +9282,6 @@ Le Cirad comprend 29 unités de recherche (des unités mixtes de recherche - UMR
 Depuis les directions régionales établies dans les pays tropicaux et méditerranéens, dans l’outre-mer français, à Montpellier et Paris, le Cirad mène des activités de coopération avec plus d’une centaine de pays. Ces activités se traduisent par plus de 800 projets annuels. Les Outre-mer français tiennent une place importante au sein du Cirad, tant par le nombre de salariés qui y sont basés (environ 350), par celui des projets qu’il y conduits, que par la couverture géographique de ses partenariats et la présence d’infrastructures innovantes.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 Le Cirad a défini sa stratégie géo-partenariale en s’appuyant sur la mise en œuvre de dispositifs de recherche et d’enseignement en Partenariats (DP).
 
@@ -9554,7 +9314,6 @@ L’établissement a mené depuis plusieurs années une stratégie proactive de 
 Dans un contexte de très forte augmentation du portefeuille de contrats, l’exercice 2023 va s’inscrire dans le prolongement des efforts initiés depuis 2015 en continuant d’outiller l’établissement en matière d’ingénierie de montage et de gestion de projets. En particulier, les efforts visant à mieux appréhender les risques liés à la gestion de contrats vont être poursuivis, en lien notamment avec les délégations juridique et achat de l’établissement.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 257 -->
 
 Une inflexion va porter sur la consolidation de la composante d’opérationnalisation des projets, pour accompagner leur mise en œuvre pluriannuelle avec la création d’une cellule d’appui mobilisant les Départements, la DIMS et la direction financière. Un accent particulier sera mis sur une sélection de projets selon quatre critères (science, partenariat, finance et faisabilité) pour tenir compte de leur ampleur, de leur complexité et en conséquence de leurs risques nécessitant la mobilisation de moyens d’appui spécifiques.
 
@@ -9584,7 +9343,6 @@ Au titre de l’appel à projets pour la rénovation énergétique des bâtiment
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9633,7 +9391,6 @@ Organisme de recherche à vocation multidisciplinaire, l’activité du CNRS rec
 Au 31 décembre 2021, le CNRS compte 11 137 chercheurs statutaires, 13 109 ingénieurs et personnels techniques et 8 708 agents non-titulaires de droit public affectés dans les laboratoires de l’une des 898 unités de recherche ou des 180 unités d’appui et de recherche. La très grande majorité de ces unités est constituée et pilotée en partenariat avec des établissements d’enseignement supérieur et de recherche ou autres organismes ou institutions nationales ou internationales de recherche.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 259 -->
 
 Par essence, le CNRS mène une politique dynamique et ambitieuse autour de l’interdisciplinarité et de la pluridisciplinarité. Cette politique est mise en œuvre au niveau des instituts mais aussi par la Mission pour les initiatives transverses et interdisciplinaires. Cette dernière met en œuvre des outils (appels d’offres, accompagnement des chercheurs, des unités, des réseaux) permettant de détecter et de soutenir des projets émergents et/ou à risques et de se positionner sur les défis sociétaux identifiés et les questions scientifiques du futur.
 
@@ -9670,7 +9427,6 @@ Par ailleurs, le CNRS mettra en place son nouveau projet de schéma pluriannuel 
 - amélioration de la performance environnementale et réduction des consommations d’énergie, en ligne avec les ambitions de la transition écologique.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 ##### Participation de l’opérateur au plan de relance
 
@@ -9703,7 +9459,6 @@ S’agissant de la mesure de préservation de l’emploi R&D du plan de relance,
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 261 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9743,7 +9498,6 @@ Ses objectifs sont multiples et visent principalement à :
 Suite à la crise sanitaire et la volonté affichée du gouvernement de relancer les filières industrielles, notamment dans le domaine de la santé et des biotechechnologies, Genopole s’inscrit pleinement dans le plan France 2030 et entend prendre toute sa part dans cette grande ambition nationale en lien avec son partenaire régional. Le Genopole participe notamment au Grand défi biomédicaments, dont l’objectif est d’améliorer le rendement et la qualité des procédés de bioproduction.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -9774,7 +9528,6 @@ Si Genopole accueille et accompagne aujourd’hui 77 entreprises, elles sont enc
 L’accélération des transferts et la valorisation économique des fruits de la recherche demeurent un objectif prioritaire. Elle doit donc s’amplifier et devenir systématique pour que le biocluster génopolitain puisse offrir des parcours complets aux entreprises de l’incubation à la phase industrielle, ce qui n’est pas encore le cas à ce jour.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 263 -->
 
 ##### Axe 4/ Un nouveau plan de développement immobilier pour Genopole 2030
 
@@ -9813,7 +9566,6 @@ Dans le domaine de la recherche, Genopole poursuivra son soutien aux équipes de
 Genopole développera également ses partenariats avec le Centre Hospitalier Sud Francilien de Corbeil-Essonnes autour de deux projets : l’appel à idées innovantes qui depuis 2018 permet à des équipes médicales de proposer des projets innovants en faveur des soins des patients ou de l’amélioration des diagnostics, et la spécialisation dans le traitement de la drépanocytose, qui a pour objectif de mettre en place un consortium local en faveur de la prise en charge des malades, pathologie très présente au sein de la population du bassin de vie. L’objectif pour 2023 est de signer un accord cadre et d’inscrire ce projet dans le nouveau plan régional de santé de l’ARS.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 En lien avec l’AFM-Téléthon et le laboratoire Généthon, le GIP a également répondu à l’Appel à Manifestation d’Intérêt sélectif Biocluster lancé par l’Agence Nationale de Recherche et donc les arbitrages seront rendus fin 2022.
 
@@ -9855,7 +9607,6 @@ Enfin, 2023 devrait également permettre la reprise des contacts pour favoriser 
 (1) LFI et LFR le cas échéant
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 265 -->
 
 #### OPÉRATEUR IFREMER - Institut français de recherche pour l'exploitation de la mer
 
@@ -9892,7 +9643,6 @@ La première ambition du plan stratégique concerne les « sciences en sociét�
 - l’appui de l’État, des collectivités territoriales et des secteurs professionnels dans la conception de politiques publiques intégrées et innovantes en transférant les résultats issus de la recherche, d’assurer une expertise intégrée en associant les parties prenantes tout en conservant son indépendance, et également de prendre en compte les questions scientifiques émergeant des travaux d’appui aux politiques publiques dans l’élaboration de sa programmation scientifique.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 - la diffusion des résultats de travaux de recherche initiés et conduits par les chercheurs vers le grand public, les écoles, les acteurs professionnels, les associations, directement ou par l’intermédiaire des médias.
 
@@ -9937,7 +9687,6 @@ Ces ambitions se déclinent dans le contrat d’objectifs et de performances qui
 - Suivi du grand plan d’investissement de l’Ifremer pour toutes ses composantes : (i) renouvellement de la flotte et des engins, avec un focus posé sur la construction d’un navire semi-hauturier et la finalisation des dossiers concernant le Pourquoi Pas ? et un navire positionné en Pacifique ; (ii) plan d’investissement immobilier, en interaction avec les régions au travers des contrats de plan État-Région ; (iii) Plan « exceptionnel » d’investissement scientifique sur la période 2021 - 2031 (correspondant à la période de la Décennie pour les sciences océaniques sous l’égide de l’UNSECO et la mise en place opérationnelle d’une deuxième puis d’une troisième chaire « bleue » ; (iv) projets associés aux succès aux appels à projets des PIA.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 267 -->
 
 - Après avoir réalisé en 2019 un état des lieux de ses activités menées dans, avec, sur et pour les Outre-mer qui représentent 97 % de la ZEE française — la 2e plus grande du monde —, l’Ifremer a finalisé en 2021 son plan d’actions Outre-mer. Ce plan vise notamment à renforcer ou participer à la création des plateformes ouvertes de recherche et d’innovation faisant une large place aux sciences et technologies marines. Une cohérence avec les projets de plates-formes de recherche qui seront sélectionnés au titre du Plan Innovation Outre-Mer de l’État sera assurée. 2023 va s’inscrire dans la continuité des actions mises en place en 2022.
 
@@ -9964,7 +9713,6 @@ o La maîtrise d’ouvrage de 2 missions inscrites dans l’axe 10 du plan d’i
 - Mission n° 1 : cartographie précise multi-paramètre des zones de contrat AIFM français : En cartographiant successivement les deux zones (dorsale médio-atlantique puis Clarion-Clipperton), cette mission permettra de remplir les engagements français auprès de l’AIFM. Elle sera l’occasion de terminer la mise au point et de démontrer les capacités d’un drone sous-marin (AUV) français à 4 000 m (dorsale) puis 6 000 m (Clarion). Cette mission a démarré en 2022 et se prolongera jusqu’en 2025.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 - Mission n° 2 : planeur sous-marin profond (3500 m) pour surveillance et étude du volcan de Mayotte : Cette mission sera dédiée à l’étude du phénomène exceptionnel que constitue le volcan sous-marin apparu au large de Mayotte. La compréhension du phénomène représente en outre un enjeu majeur pour l’évaluation des risques éventuels encourus par les populations riveraines. Cette mission nécessitera de mettre au point un planeur sous-marin capable d’atteindre la profondeur du volcan (3500 m). Cette mission devrait démarrer en 2023.
 
@@ -9993,7 +9741,6 @@ L’Ifremer avait déposé 17 dossiers dans le cadre de cet appel à projet et 1
 Un avenant à la convention Ifremer-ANR a été signé fin 2021, ajustant l’enveloppe attribuée à l’Ifremer à hauteur de 850 000 € (contre 2 010 000 € à l’origine). 11 projets sont concernés : 7 ont débutés, 2 sont en recherche de candidats et 2 sont en cours de finalisation.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 269 -->
 
 <!-- tableau id=p269-t150 pages=269 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10046,7 +9793,6 @@ Pour le P205 Affaires maritimes, pêche et aquaculture, la ventilation sera pré
 Le plafond d’emplois prévu au PLF 2023 est en hausse au titre des recrutements prévus en application des mesures portées par la loi de programmation de la recherche et au titre d’une bascule technique de 4,9  ETPT du hors plafond vers le sous plafond d’emplois sur des missions d’appui aux politiques publiques portées par le Secrétariat d’État chargé de la Mer.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR IHEST - Institut des Hautes Etudes pour la Science et la Technologie
 
@@ -10087,7 +9833,6 @@ Dans le cadre de son partenariat avec la direction de l’investissement de la B
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 271 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -10121,7 +9866,6 @@ La mission principale de l’INED est axée sur l’étude des populations. Des 
 Les activités scientifiques de l’INED s’organisent autour de dix unités thématiques de recherche, deux unités mixtes de service, trois pôles méthodologiques, quatre services d’appui à la recherche (enquêtes et sondages, méthodes statistiques, informatique et systèmes d’information, éditions) et de deux directions d’appui à la recherche et à la stratégie institutionnelle (relations internationales et partenariats, communication). Les orientations scientifiques se concrétisent par axes de recherche collectifs. Ils font l’objet d’un examen par le conseil scientifique de l’INED, et sont au nombre de trois ou quatre par unité de recherche. Ces axes bénéficient de l’essentiel des moyens humains et financiers de l’Institut et associent des chercheurs extérieurs, français ou étrangers.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 Son rôle prééminent dans les enquêtes auprès des ménages comme instrument de connaissance sociologique et démographique a conduit l’INED à se doter d’un service spécialisé, le service des enquêtes et sondages, qui pilote les opérations de collecte de données requises par les projets des chercheurs de l’INED. Ce service travaille de plus en plus en partenariat avec d’autres institutions (INSEE, INSERM, Santé publique France …) Ces activités d’enquête conduisent également à des travaux de valorisation méthodologique et scientifique.
 
@@ -10140,7 +9884,6 @@ Sur le plan national, l’INED est membre de l’alliance Sorbonne-Paris-Cité �
 Enfin, l’INED entretient des relations de recherche avec des organismes de recherche (CNARS, INSERM et IRD) et des EPSCP (Universités de Bordeaux, Strasbourg, Paris 1, Jules Verne Picardie, Nanterre, Science Po) au travers de conventions cadre bilatérales ou de son labex iPOPs.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 273 -->
 
 ##### Perspectives 2023
 
@@ -10183,7 +9926,6 @@ De plus, l’institut envisage de poursuivre son effort engagé lors du précéd
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -10222,7 +9964,6 @@ Parmi les tous premiers leaders internationaux en sciences agricoles, alimentair
 Organisées en 14 départements scientifiques et 204 unités de recherche, de service et expérimentales, les équipes de l’INRAE sont impliquées dans des projets de recherche sur des enjeux européens ou internationaux tels que la sécurité alimentaire, l’adaptation de l’agriculture aux changements climatiques, la biodiversité et la gestion adaptative des ressources dans les territoires. L’institut s’appuie sur un dispositif d’infrastructures de recherche et d’unités expérimentales unique en Europe.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 275 -->
 
 Fort de 12 000 collaborateurs, et plus d’un milliard d’euros de budget, INRAE souhaite renforcer ses engagements en s’appuyant toujours plus sur une démarche de responsabilité sociale et environnementale (RSE). INRAE a obtenu le label « HR Excellence in Research » de la Commission Européenne et a été le premier organisme de recherche à obtenir, en 2020, la double labellisation Égalité et Diversité de l’AFNOR.
 
@@ -10243,7 +9984,6 @@ Sur le plan de l’organisation interne et la gestion des fonctions support, et 
 Les ministres chargés de la recherche et de l’agriculture ont signé le 1 er mars 2022 le nouveau contrat d’objectifs de moyens et de performance (COMP) 2022-2026 de l’établissement. Ce nouveau contrat est une déclinaison concrète à 5 ans du plan stratégique INRAE 2030, et été construit collectivement. Prenant en compte les avancées de la loi de programmation de la recherche, du 4e plan d’investissements d’avenir (PIA 4) et du plan France 2030, il fixe des priorités, des objectifs et des moyens supplémentaires pour INRAE dans la période 2022-2026. Il soutient le développement des recherches, innovations et expertises dans les domaines de l’agriculture, de l’alimentation et de l’environnement et le renforcement de leur impact. L’ambition est de confirmer le statut d’excellence de la recherche française portée par INRAE au service de nos agriculteurs et du travail avec les acteurs publics et privés de la R&D.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 ##### Perspectives 2023
 
@@ -10290,7 +10030,6 @@ A ce stade, l’institut est impliqué dans le PPR « Cultiver et protéger aut
 Dans les cadre des trois stratégies d’accélération, Alimentation durable favorable à la santé, Produits biosourcées et Systèmes agricoles durables, INRAE s’impliquera aussi de manière significative pour soutenir l’innovation dans les stratégies d’accélération en proposant un programme de pré-maturation et de maturation porté par une alliance entre INRAE Transfert et 13 SATT, et le portage de trois nouveaux démonstrateurs pré-industriels dans les cadre des stratégies d’accélération et le lancement de challenges R&D start-up afin de développer la création d’entreprises dans les secteurs Agtech et Foodtech.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 277 -->
 
 - Réhabilitation et rénovation énergétique des bâtiments
 
@@ -10350,7 +10089,6 @@ L’institut a déposé 32 projets, en collaboration avec des entreprises. 19 on
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -10380,7 +10118,6 @@ Régi par le décret n° 85-831 du 2 août 1985 modifié par le décret n° 20
 L’une des grandes forces et originalité d’Inria est de reposer sur un modèle organisationnel agile, complémentaire du reste de l’enseignement supérieur et de la recherche (ESR) français : l’équipe-projet (EP). Une équipe-projet rassemble classiquement de 10 à 30 personnes autour de quelques chercheurs permanents et d’une feuille de route de recherche et d’innovation. Elle est créée pour une durée courte (quatre ans, renouvelée en moyenne une fois) et évaluée tous les quatre ans dans le cadre d’une évaluation nationale de son domaine de recherche. Ce modèle ressemble à celui de laboratoire au sens anglo-saxon du terme avec l’avantage d’être moins instable car ne reposant pas sur un seul chercheur permanent. Ce modèle, éprouvé depuis plus de 50 ans, favorise la prise de risque scientifique, notamment à travers l’interdisciplinarité et les partenariats industriels, promeut le développement de technologies qui sont souvent au cœur de l’activité scientifique, et accompagne les démarches entrepreneuriales.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 279 -->
 
 Inria peut donc être vu comme une infrastructure de recherche et d’innovation, opérant un «  portefeuille » de 200 équipes-projets (dont 80 % sont communes avec les universités et les autres organismes de recherche), elles-mêmes rattachées à l’un des neuf centres de recherche présents sur le territoire national : Paris, Saclay, Lille, Rennes, Bordeaux, Grenoble, Nancy, Sophia-Antipolis et Lyon (ce dernier centre a été créé en 2021 conformément au contrat d’objectifs et de performance d’Inria pour la période 2019-2023, plus d’une centaine de scientifiques Inria y sont déjà présents).
 
@@ -10407,7 +10144,6 @@ L’année 2023 sera une année de consolidation des résultats obtenus dans le 
 - Le renforcement du concours d’Inria au développement des grandes universités de recherche, grâce à la transformation de la quasi-totalité de ses centres en « centre Inria de l’université » ;
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 - La baisse à nouveau des délais de création d’équipes-projets, grâce à la mise en place des « centre Inria de l’université » et à la signature d’un nouvel accord-cadre avec le CNRS ;
 
@@ -10446,7 +10182,6 @@ Inria s’est par ailleurs engagé fortement dans le plan de relance immobilier 
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 281 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -10483,7 +10218,6 @@ L’INSERM est entièrement dédié à la recherche biologique, médicale et à 
 C’est dans un contexte de profondes mutations, et de crise sanitaire, qui nécessitent d’adapter l’action de l’Institut aux multiples défis de la recherche biomédicale qu’ils soient fondamentaux, conceptuels, technologiques ou cliniques, que le contrat d’objectifs, de moyens et de performance (COMP) pour 2021 - 2025 a été établi en vue de renforcer la recherche à l’INSERM, et sa mise en œuvre en synergie avec ses partenaires. Signé le 4 février 2022 en présence des deux ministres de tutelles, ce contrat ambitionne une nouvelle impulsion pour la recherche en biologie santé. Il matérialise une vision partagée de la recherche biomédicale et en particulier de la feuille de route de l’INSERM pour les années à venir ainsi que l’engagement à la rendre concrète. Il s’inscrit dans les missions de l’Institut et dans les orientations stratégiques définies par ses tutelles, notamment par la loi de programmation de la recherche et la stratégie nationale de santé ainsi que le plan France 2030. Il fait également écho à la priorité donnée à la santé publique et à la prévention et reprend les objectifs de l’axe dédié à la recherche dans la stratégie nationale de santé, que ce soit en matière de développement des connaissances, de soutien aux innovations médicales, technologiques et organisationnelles ou encore d’accélération de l’innovation numérique.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 Enfin, le contrat est le miroir opérationnel du Plan stratégique 2020-2025 de l’INSERM et décline les quatre priorités mises en œuvre sur 2021 et 2022 et qui seront poursuivies en 2023, assorties d’actions et de moyens :
 
@@ -10508,7 +10242,6 @@ A ce titre, l’INSERM, en son nom ou pour le compte d’Aviesan, participe acti
 L’INSERM est également fortement impliqué dans la structuration de la recherche française, et de sa valorisation, via les programmes d’Investissements d’avenir en participant à plus de 150 actions dont la mise en œuvre d’infrastructures nationales en biologie-santé pour lesquelles l’INSERM coordonne HIDDEN, F-CRIN et Ingestem ; d’instituts hospitalo-universitaires (IHU), de cohortes, des Instituts de Recherche Technologique (IRT), de démonstrateurs pré-industriel étroitement associés aux projets portés par les universités (Initiatives d’excellence (IDEX) et de laboratoires d’excellence (LABEX)) dans les domaines concernant l’institut. De la même manière, l’INSERM participe très activement à la mutualisation de la recherche au niveau européen au travers des projets financés par l’Europe pour lesquels on peut mettre en avant les partenariats public-privés portés par les programmes européens IMI ( Innovative Medicines Initiative) et les programmes d’excellence scientifique ERC. 2021 a vu la fin du programme cadre Horizon 2020 et le lancement des premiers appels Horizon Europe. Un bilan du 8e programme a pu être établi : ainsi, l’INSERM est impliqué dans 396 contrats H2020 dont 140 au sein du défi sociétal Santé avec 31 coordinations et présente également 82 lauréats ERC. Les premiers résultats d’Horizon Europe en 2021 sont les suivants  : 49 projets obtenus, dont 16 lauréats ERC et 12 cluster Santé (dont 2 coordinations).
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 283 -->
 
 L’INSERM développe aussi en interne des outils de politique scientifique propres, dont notamment les ART (Accélérateurs de Recherche Technologique), les PT (Programmes scientifiques Transversaux) au nombre de cinq (Vieillissement - phase 2, Microbiote - phase 2, Variabilité Génomique dans la santé et la maladie – GOLD, Atlas cellulaire du développement humain - Hudeca et Mécanismes et mécanique en systèmes multicellulaires tridimensionnels - MecaCell3D et le premier PCT (Interaging). Ces outils inscrits dans le Contrat d’objectifs, de moyens et de performance ont pour objectif de structurer des communautés scientifiques dans des domaines spécifiques et prioritaires en faisant émerger des consortia nationaux, ou internationaux (pour les PCT) interdisciplinaires qui s’appuieront sur les compétences et expertises des équipes INSERM, et ainsi faire de la recherche biomédicale française un acteur de premier plan dans ces domaines en accélérant l’acquisition des connaissances, leur transfert et leur valorisation.
 
@@ -10523,7 +10256,6 @@ Grâce au plan France Relance, l’INSERM s’est inscrit dans la trajectoire na
 Enfin, le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation a impulsé la création d’un campus de recherche et d’innovation en santé numérique sur le site du Val-de-Grâce à Paris, afin de développer les synergies déjà amorcées par des acteurs publics comme l’INSERM, qui y installera son siège, l’université PSL, l’Inria, l’Agence du numérique en santé et le Health Data Hub. Ils travailleront de concert avec des partenaires privés de la recherche, de l’innovation, du transfert, pour rendre concrète la médecine du futur. La réhabilitation du site de l’ancien hôpital d’instruction des armées du Val-de-Grâce, pour en faire un campus performant, doté de laboratoires de recherche, d’espaces d’enseignement et d’un centre de conférence s’achèvera en 2028. Un lieu préfigurateur a donné une réalité au PariSanté Campus dès 2021 avec une installation dans le bâtiment FRESK à Paris ce qui participe à son rayonnement. Le financement de ce lieu préfigurateur est assuré par une action de France Relance à hauteur de 45 M€.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p284-t150 pages=284 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10565,7 +10297,6 @@ Le plafond d’emplois prévu au PLF 2023 reste stable. En exécution, le nombre
 La hausse des emplois hors plafond traduit le dynamisme des laboratoires à obtenir des financements auprès des partenaires comme l’ANR dont les financements vont continuer à évoluer en 2023 ainsi que de l’Europe pour les recrutements des résultats issus des appels d’offres Horizon Europe.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 285 -->
 
 #### OPÉRATEUR IPEV - Institut polaire français Paul-Emile Victor
 
@@ -10588,7 +10319,6 @@ La majeure partie des activités scientifiques et technologiques soutenues par l
 Objet d’une collaboration à parité entre la France et l’Italie, la station Concordia constitue l’une des trois seules stations permanentes présentes sur le plateau continental antarctique. Son exploitation a permis le lancement de projets de recherche à fort impact sociétal, en lien en particulier avec les changements climatiques  :  reconstitution des climats du passé et du rôle joué par les gaz à effet de serre, étude de la composition chimique des basses et hautes couches de l’atmosphère, évolution du trou d’ozone au-dessus de l’Antarctique... Concordia voit également l’implémentation d’observatoires pérennes dans les domaines de l’astronomie et des sciences de la terre (sismologie, magnétisme) ainsi que l’analyse du comportement humain en milieu confiné, en collaboration principale avec l’Agence Spatiale Européenne pour la préparation des futures missions spatiales habitées.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 L’Institut polaire français entretient également des relations privilégiées avec l’Allemagne dans le cadre de la station de recherche AWIPEV gérée conjointement au Svalbard (Arctique) ainsi qu’avec l’Australie, pays avec lequel l’Institut assure des échanges de service logistique en Antarctique chaque année dans le cadre d’une convention de partenariat avec l’Australian Antarctic Division (AAD) ainsi qu’avec le gouvernement de Tasmanie.
 
@@ -10615,7 +10345,6 @@ En mars 2022, le gouvernement a officialisé une stratégie nationale polaire à
 - Être les champions de la protection de l’Antarctique : défendre le système du Traité sur l’Antarctique protéger la biodiversité, soutenir la recherche et rénover nos équipements à terre, en mer comme dans les airs :rénovation des deux stations Dumont d’Urville et Concordia), renforcement du rôle de la France dans les instances du SCAR (Scientific Committee on Antarctica research), toujours mieux connaître l’océan Austral (la France évaluera son besoin d’un navire océanographique selon les différentes options identifiées).
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 287 -->
 
 Pour accompagner l’opérateur dans ses missions, les emplois sous plafond ont été rehaussés progressivement. La loi de finances 2022 a permis une correction technique très importante, en intégrant les contractuels terrain en ETPT sous-plafond (27). Elle a permis également un relèvement de +7 ETPT : +2 ETPT dans le cadre de la LPR et +5 ETPT, suite à l’amendement II-1350 - Renforcement des moyens de l’Institut Paul-Émile Victor. L’Institut polaire français est donc passé de 17 à 51 ETPT sous-plafond en 2022. De plus, dès le BI 2022, les VSC (~50) et VI (~2) ont été sortis des décomptes d’emplois. En 2023, le plafond d’emplois de l’IPEV sera relevé de 2  ETPT supplémentaires au titre de la LPR.
 
@@ -10661,7 +10390,6 @@ Le plafond d’emplois au PLF 2023 augmente de +7 ETPT dont :
 - +2 ETPT au titre des recrutements prévus en application des mesures portées par la loi de programmation de la recherche.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR IRD - Institut de recherche pour le développement
 
@@ -10684,7 +10412,6 @@ Pour conduire son action, l’Institut est structuré en trois grands pôles : 
 En métropole, la politique de site de l’IRD se décline autour de différentes implantations géographiques organisées en quatre délégations régionales (Île-de-France, Occitanie, Sud-Est et Ouest). Au sein de chacun de ces sites, l’Institut s’est investi dans la dynamique des Programmes d’investissements d’avenir (PIA),
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2023 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 289 -->
 
 L’inscription de l’IRD dans le paysage français de la recherche passe également par les alliances nationales de recherche qui offrent à l’Institut un cadre national de proposition et d’impulsion pour définir des stratégies communes de collaboration scientifique autour de thèmes prioritaires pour les pays en PED. L’Institut est principalement investi dans trois alliances et participe à leurs instances de gouvernance : en particulier AllEnvi, alliance pour l’environnement mais aussi Aviesan, pour les sciences de la vie et de la santé et Athena, pour les sciences humaines et sociales.
 
@@ -10720,7 +10447,6 @@ Il se mobilise également sur le nouveau programme Horizon Europe et le Plan d�
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -10753,7 +10479,6 @@ Le plafond d’emplois prévu au PLF 2023 reste stable. En exécution, le nombre
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Recherche spatiale Programme n° 193 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -10780,7 +10505,6 @@ Le programme 193 couvre :
 - la contribution française à l’organisation européenne pour l’exploitation des satellites météorologiques (Eumetsat) via Météo France. Eumetsat développe et opère une flotte de satellites météorologiques européens en orbite géostationnaire (Meteosat) et en orbite polaire (Metop et EPS), les exploite et en diffuse les résultats.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Recherche spatiale Programme n° 193 293 -->
 
 Les investissements continus de la France dans sa politique spatiale en font le premier pays européen en termes d’activités et de compétences spatiales. Cela se traduit notamment dans le domaine stratégique de l’accès à l’espace par une contribution française majoritaire au programme Ariane. La stratégie spatiale française en Europe se nourrit en effet des résolutions prises au sein de l’Union européenne ou de l’ESA. Elle s’exprime entre autres à l’occasion des Conseils compétitivité en formation espace de l’UE ou des Conférences ministérielles de l’ESA. Cette dernière, qui se tiendra les 22 et 23 novembre 2022, déterminera les engagements de la France au sein de l’ESA pour les années à venir, tant pour le domaine des lanceurs que pour les activités des industriels français sur les systèmes orbitaux (sciences, exploration, télécommunications, observation de la Terre, etc.). Les moyens requis pour une souveraineté et un leadership mondial n’étant accessibles qu’à l’échelle européenne, la France soutient l’évolution du panorama de la politique spatiale européenne, incarnée par le règlement spatial de l’UE et ses programmes phares (Copernicus, Galileo, EGNOS, GovSatCom) qui ont fait l’objet d’un accord de partenariat financier tripartite entre l’UE, l’ESA et l’EUSPA (agence spatiale de l’UE) finalisé en juin 2021. La politique spatiale européenne a été une priorité au cours de la Présidence française du Conseil de l’UE au premier semestre 2022. Les accords qui ont été obtenus au Conseil renforcent la souveraineté spatiale de l’UE, notamment grâce au programme de constellation de connectivité sécurisée dont une partie du financement pourrait être proposée lors de la conférence ministérielle de l’ESA de novembre 2022 à Paris.
 
@@ -10809,7 +10533,6 @@ En outre, à travers le CNES, la France est en mesure de mener des programmes sp
 ##### INDICATEUR 3.2 : Accompagnement des start-up
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -10851,7 +10574,6 @@ La reconnaissance scientifique est exprimée par l’impact normalisé par domai
 Ce sous-indicateur est une mesure de l’impact scientifique des publications des chercheurs français impliqués dans la recherche spatiale. En effet, les citations des publications issues de ces chercheurs faites par d'autres publications sont considérées comme une indication fiable de l’impact des publications française sur les travaux des chercheurs à l’échelle internationale. Ce sous-indicateur permet de compléter la mesure de la production (cf.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 295 -->
 
 indicateur précédent) afin de ne pas induire un éventuel comportement « productiviste » de la part des chercheurs, au détriment de la qualité de leurs publications.
 
@@ -10890,7 +10612,6 @@ Le programme alimente un secteur de recherche qui, quoique concurrentiel, est un
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -10921,7 +10642,6 @@ La participation française aux équipes scientifiques des missions du programme
 La valeur de l’indicateur de « Taux de retour sur les programmes GALILEO, EGNOS, COPERNICUS et le volet spatial d’Horizon Europe » fournie pour 2020 correspond au résultat exceptionnel de 28,9 %, obtenu sur l’ensemble du Cadre financier pluriannuel de l’UE pour la période 2014-2020. La cible du COP État-CNES 2022-2025 pour les prochaines années maintient une ambition aussi forte à 28 %. La production de cet indicateur reste conditionnée à la possibilité d’obtenir les informations nécessaires, d’où une valeur encore provisoire pour 2021, faute de données concernant les contractualisations sur les programmes GALILEO et EGNOS. Les premiers résultats pour 2021 sur COPERNICUS proches de 21 % et de près de 25 % de retour français sur le premier appel Horizon Europe (à comparer aux 20,2  % obtenus sur le programme européen H2020 sur la période 2014-2020) sont déjà extrêmement satisfaisants et très encourageants pour l’atteinte de la cible à terme, sachant que sur la période passée le taux retour français avait été le meilleur dans les programmes de navigation.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 297 -->
 
 #### OBJECTIF
 
@@ -10979,7 +10699,6 @@ Comme définies au travers du COP État-CNES 2022-2025, les cibles au-delà de 2
 Depuis le rapport précédent, les estimations en termes d’écarts de coûts et de délais ont été révisées à la hausse pour 2022. Cela résulte des difficultés techniques sur des missions innovantes comme Microcarb et IASI-NG, ainsi que celles dues au prolongement de la crise sanitaire, qui a affecté de manière encore plus sensible la réalisation des projets réalisés en coopération internationale en raison du décalage temporel des pics de la crise chez nos partenaires. Ces effets sur les coûts et les délais devraient perdurer plusieurs années au vu de la durée de réalisation des projets spatiaux. La liste des projets à l’horizon 2023 et au-delà finira toutefois par évoluer et devrait permettre de refocaliser les résultats sur des aspects de management de développement projets, en rapport avec les cibles ambitieuses fixées.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR transversal *
 
@@ -11025,7 +10744,6 @@ Cet indicateur sera amené à évoluer après la transition entre Ariane 5 et Ar
 Au-delà d’Ariane 6, le futur des lanceurs européens se prépare au travers de plusieurs programmes d’innovation comme le moteur à bas coût (Prometheus) ou les démonstrateurs réutilisables (Callisto, Themis) qui permettront d’améliorer encore la compétitivité des lanceurs européens. Le CNES est également mobilisé pour soutenir de nouveaux acteurs développant des micro-mini lanceurs qui répondent à l’appel du Président de la République de disposer du premier mini-lanceur européen réutilisable à l’horizon 2026 grâce notamment au soutien de France 2030.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 299 -->
 
 La part de satellites européens lancés par les lanceurs européens des familles Ariane et Vega évolue en fonction des besoins des opérateurs et est également significative de leur attractivité vis-à-vis de la concurrence mondiale en termes de lanceurs. La cible de 50 % en moyenne à l’horizon de 2025 est le reflet d’un objectif permettant de revenir à la situation vécue en 2019 avec des familles Ariane et Vega en régime d’exploitation stabilisé. Les années de crise COVID couplées à la transition vers Ariane 6 et les nouvelles versions de Vega sont atypiques mais la montée en cadence de ces nouveaux lanceurs plus compétitifs doit permettre de remplir cet objectif.
 
@@ -11066,7 +10784,6 @@ Concernant le marché commercial, les prévisions pour 2022 tant dans le domaine
 Confirmant les excellents résultats des 2 précédentes années, ADS et TAS ont été tout aussi performants en 2021 sur le marché commercial des télécommunications en remportant plus de la moitié de l’ensemble des appels d’offres ouverts portant sur les satellites géostationnaires. Les performances proposées par les satellites à charge utile flexible développés avec le support R&D du CNES et des investissements d’avenir ont en particulier rencontré leur marché et ont permis aux maîtres d’œuvre français de s’imposer face à la concurrence. Pourtant les perspectives pour 2022 et au-delà restent incertaines car une partie du modèle économique des opérateurs de satellites de télécommunication reposait sur l’expansion des besoins de connectivité en mobilité, en particulier aéronautique et maritime, secteurs particulièrement impactés par la crise sanitaire. D’autre part, le marché spatial des télécommunications continue de se transformer : lancement de la constellation Lightspeed du canadien TELESAT, annonce de la constellation Kuiper par
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLF 2023 -->
 
 Amazon et annonce du gouvernement chinois d’un projet de constellation satellites de communications 5G en LEO de plus de 13000 satellites baptisé StarNet. L’annonce du projet européen de connectivité internet se traduit par des études de faisabilité, mais il faudra encore quelques années avant que les contrats de fabrication des capacités satellitaires soient lancés.
 
@@ -11099,7 +10816,6 @@ La mise en place de systèmes spatiaux permettant de développer des application
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 301 -->
 
 Précisions méthodologiques
 
@@ -11156,7 +10872,6 @@ Le cadre de ’Connect By CNES’, en lien avec le plan Start-Up du CNES, permet
 Le CNES peut concrètement être pilote ou acteur majeur de ces leviers d’actions, qui continuent eux-mêmes d’évoluer et d’être renforcés grâce à l’effort conjoint du CNES et de ses tutelles. C’est le cas du ’Space Ticket’ qui mobilise le fonds d’investissement ’French Tech Seed’, opéré par Bpifrance : un consortium piloté par le CNES détecte les pépites à fort potentiel et recommande une aide sous forme d’obligations convertible (à titre d’exemple, 6 dossiers SpaceTicket ont déjà été retenus en 2022 pour un total de 2,750 M€). Cosmi-Capital est un autre fonds d’investissement spécifique au spatial, dont la création a été soutenue par le CNES, et dont les premiers investissements sont effectifs en 2022.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le CNES a également motivé la mise en place de deux ’ESABIC’ en France qui ont déjà permis de soutenir l’incubation de plusieurs dizaines de start-up. Depuis plusieurs années, la détection de nouvelles idées, l’incubation des jeunes pousses, le transfert des technologies et inventions du CNES, est favorisée par l’organisation de concours et hackatons (notamment le concours international Act In Space). Plus récemment, le CNES et le DLR, l’agence spatiale allemande, ont déployé l’initiative ’Space Founders’ qui a retenu 10 start-up, dont 5 françaises, pour sa deuxième promotion en 2022.
 
@@ -11165,7 +10880,6 @@ Le plan de relance spatial a également permis un nouvel élan à ce soutien à 
 Compte-tenu de l’effort de renouvellement des différentes initiatives exposées ci-dessus, la cible 2022 peut-être réactualisée en termes de prévision à 48 start-up soutenues et la cible annuelle du COP État-CNES de 40 start-up maintenue pour les prochaines années.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Recherche spatiale Programme n° 193 303 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -11218,7 +10932,6 @@ Compte-tenu de l’effort de renouvellement des différentes initiatives exposé
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Recherche spatiale Programme n° 193 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p304-t226 pages=304 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -11257,7 +10970,6 @@ Compte-tenu de l’effort de renouvellement des différentes initiatives exposé
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Recherche spatiale Programme n° 193 305 -->
 
 ## Justification au premier euro
 
@@ -11279,7 +10991,6 @@ Compte-tenu de l’effort de renouvellement des différentes initiatives exposé
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Recherche spatiale Programme n° 193 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -11310,7 +11021,6 @@ Compte-tenu de l’effort de renouvellement des différentes initiatives exposé
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Recherche spatiale Programme n° 193 307 -->
 
 ### Justification par action
 
@@ -11344,7 +11054,6 @@ En complément, le CNES mène des programmes nationaux ou en coopération bilat�
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Recherche spatiale Programme n° 193 Justification au premier euro PLF 2023 -->
 
 #### ACTION (19,3 %)
 
@@ -11378,7 +11087,6 @@ Un des axes forts de cette thématique porte sur la compréhension et le suivi d
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Recherche spatiale Programme n° 193 309 -->
 
 #### ACTION (8,1 %)
 
@@ -11400,7 +11108,6 @@ Les activités de télécommunications peuvent être conduites sous l’égide d
 Le programme GNSS européen « GALILEO » de navigation-localisation-synchronisation, mené initialement conjointement par l’ESA et l’Union Européenne avec son agence EUSPA, marque l’implication de cette dernière dans ce domaine. Depuis 2007, le programme « GALILEO » est ainsi intégralement financé par l’Union Européenne ; des activités de R&T sont toutefois encore menées sur financement national (par le CNES ou via l’ESA) pour préparer les futures générations de satellites. La constellation « GALILEO » compte désormais 24 satellites opérationnels en orbite et ses services sont progressivement ouverts avec plus de 3 milliards de smartphones qui sont à présent compatibles avec GALILEO. Le lanceur Ariane 6 dans sa version A62 réalisera les prochains lancements à partir de 2023 pour permettre de disposer de 30 satellites opérationnels, à savoir 24 satellites nominaux et 6 satellites redondants actifs, à l’horizon 2024. Plus de deux ans après le lancement de l’appel d’offre – financé par l’Union européenne – pour le premier batch de 12 satellites de deuxième génération, l’ESA a notifié au premier semestre 2021 deux contrats à Airbus Defence & Space et Thales Alenia Space pour un total de 1,6 milliard d’euros. «  GALILEO » est complété par le programme « EGNOS » qui corrige et améliore la qualité des signaux des constellations de positionnement GNSS. EGNOS apporte une garantie d’intégrité et une précision de mesure suffisante pour autoriser l’usage de ces systèmes par l’aviation civile comme moyen exclusif. Le CNES promeut l’adoption de ces technologies par d’autres secteurs comme le ferroviaire ou les véhicules autonomes.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Recherche spatiale Programme n° 193 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p310-t177 pages=310 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11446,7 +11153,6 @@ L’ouverture du CSG, afin d’accueillir des mini et micro-lanceurs en réponse
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Recherche spatiale Programme n° 193 311 -->
 
 #### ACTION (15,2 %)
 
@@ -11488,7 +11194,6 @@ Hormis la station spatiale internationale, qui est un programme international au
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Recherche spatiale Programme n° 193 Justification au premier euro PLF 2023 -->
 
 #### ACTION (5,2 %)
 
@@ -11539,7 +11244,6 @@ Toutes deux font l’objet de développements délégués par EUMETSAT à l’ES
 Les États contribuent au prorata de leur PNB, il n’y a pas de retour géographique contrairement à l’ESA. Les industriels français sont particulièrement bien placés sur les nouvelles générations de satellites en cours de développement  : MTG et METOP-SG. Fruit d’un accord avec EUMETSAT, le CNES exerce par ailleurs la maîtrise d’ouvrage du sondeur atmosphérique IASI-NG au profit de ce dernier programme, dont une partie du développement a été financée par la programmation budgétaire propre du CNES, couverte par les actions ci-dessus.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Recherche spatiale Programme n° 193 313 -->
 
 S’ajoutent à cela quelques programmes facultatifs, tels que JASON-CS (satellite océanographique altimétrique), en coopération entre Eumetsat, ESA et l’Union européenne et qui a été lancé fin 2020.
 
@@ -11554,7 +11258,6 @@ S’ajoutent à cela quelques programmes facultatifs, tels que JASON-CS (satelli
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Recherche spatiale Programme n° 193 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -11589,7 +11292,6 @@ S’ajoutent à cela quelques programmes facultatifs, tels que JASON-CS (satelli
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Recherche spatiale Programme n° 193 315 -->
 
 <!-- tableau id=p315-t140 pages=315 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -11608,7 +11310,6 @@ S’ajoutent à cela quelques programmes facultatifs, tels que JASON-CS (satelli
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Recherche spatiale Programme n° 193 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -11643,7 +11344,6 @@ Il établit ainsi quatre priorités stratégiques au service des grands enjeux d
 - Soutenir la compétitivité de l’écosystème spatial, et plus particulièrement l’industrie nationale des satellites et du secteur applicatif. Pour cela, il est proposé de favoriser l’innovation et l’expérimentation de technologies disruptives, de faire émerger de nouveaux usages et services en développant une économie de la donnée, d’augmenter l’offre en moyens et plateformes techniques et d’accompagner la diversification des acteurs de l’écosystème.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2023 Opérateurs Recherche spatiale Programme n° 193 317 -->
 
 - S’engager pour un monde durable, avec l’ambition de mettre en œuvre la stratégie de responsabilité sociale de l’établissement, alignée sur l’agenda 2030 de l’Organisation des nations unies de réduire l’empreinte environnementale du CNES et de consolider les actions en ce sens grâce aux programmes d’observation de la Terre et au développement de l’observatoire spatial du climat.
 
@@ -11666,7 +11366,6 @@ Par ailleurs, le CNES prolongera la dynamique qu’il a enclenchée avec le « 
 En exploration et en sciences spatiales, Mars reste la nouvelle frontière même si la Lune mobilise à nouveau nombre d’agences spatiales. Le CNES continuera donc d’exploiter aux côtés de la NASA les missions, MARS 2020, MSL et INSIGHT qui ont toutes donné d’excellents résultats. INSIGHT précédemment prolongée, pourrait se terminer faute d’alimentation en énergie. Le CNES participe également au programme Exomars 2020 de l’ESA, qui sera redéfini suite au retrait de la contribution russe. Par ailleurs, la livraison de la contribution française à la mission lunaire chinoise
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Recherche spatiale Programme n° 193 Opérateurs PLF 2023 -->
 
 Chang’E6 sera effectuée et le CNES poursuivra avec le DLR le développement d’un rover pour la mission japonaise d’exploration des lunes de Mars, MMX, pour laquelle un spectromètre infra-rouge sera également fourni.
 
@@ -11687,7 +11386,6 @@ Deux conventions ont été signées entre l’État et le CNES, dans le cadre du
 - Plan de relance immobilier : convention signée fin décembre 2021 dans le cadre du programme 362 « Écologie », portant sur la réalisation de deux projets pour un budget de 9,9 M€.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2023 Opérateurs Recherche spatiale Programme n° 193 319 -->
 
 ##### Participation de l’opérateur au volet spatial du plan France 2030.
 
@@ -11743,7 +11441,6 @@ Le montant saisi sur la ligne « Subvention pour charges de service public » 
 ##### MINISTRE CONCERNÉE : AGNÈS PANNIER-RUNACHER, MINISTRE DE LA TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -11774,7 +11471,6 @@ En matière de nucléaire civil, le CEA mène des programmes de recherche et d�
 Pluridisciplinaire, l’Université Gustave Eiffel forme des étudiants dans des domaines de compétences très variés. Inscrite dans le projet scientifique de l’établissement, avec un axe fort autour des thématiques de la ville économe en ressources, la ville sûre et résiliente, la ville intelligente, l’offre de formation de l’Université Gustave Eiffel en porte l’écho, tout en maintenant son engagement dans les domaines que ses établissements investissaient déjà comme les arts, lettres, langues, sciences humaines et sociales, l’informatique, les sciences appliquées, etc. Elle comprend également l’architecture et les domaines associés. L’Université Gustave Eiffel est par ailleurs la première université française en nombre d’alternants.
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Présentation stratégique mobilité durables Programme n° 190 323 -->
 
 Le Centre scientifique et technique du bâtiment (CSTB) est un établissement public industriel et commercial qui reçoit pour mission de l’État de procéder ou faire procéder à des recherches scientifiques et techniques directement liées à la préparation ou à la mise en œuvre des politiques publiques en matière de construction et d’habitat. Les recherches prévues contribuent à la transition écologique et énergétique, à la transition numérique et à la compétitivité du secteur.
 
@@ -11805,7 +11501,6 @@ Dans le domaine de l’aéronautique civile, le programme soutient des recherche
 Pour l’exercice 2023, le programme sera mis en œuvre via le plan France 2030.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Présentation stratégique PLF 2023 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -11842,7 +11537,6 @@ Pour l’exercice 2023, le programme sera mis en œuvre via le plan France 2030.
 ##### INDICATEUR 6.3 : Montant d’autofinancement des dépenses de R&T de la filière aéronautique civile
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 325 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -11888,7 +11582,6 @@ Nombre de publications d’après l’OST – année N-2
 Le calcul est en compte de présence sur les instituts de recherche du programme pour assurer la robustesse de l'indicateur au niveau du programme (compte de présence : dès qu’un article comporte une adresse des opérateurs du P190, il compte pour une publication pour le programme).
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLF 2023 -->
 
 Sous-indicateur 1.1.2 :
 
@@ -11933,7 +11626,6 @@ L’objectif pour 2021 de 1,45 publication par chercheur prévu dans le contrat 
 Pour l’année 2022, les indicateurs (en fait qui sont des bilans 2021) font état de 401 publications (évaluation stable par rapport à 2020), laissant penser que l’effet Covid ne s’est pas reproduit en 2021. Dans le même temps, le nombre de « chercheurs » dans l’établissement est croissant, non pas en raison de recrutements, mais de la manière dont on définit les « chercheurs assimilés » dans l’établissement (personnes des corps d’ingénieurs : IPEF, ITPE, IR qui sont titulaires d’une Habilitation à Diriger des Recherches ou évalués par le CESAAR) et des résultats des incitations de l’établissement à passer une HDR et à se faire évaluer par le CESAAR. On prévoit donc une baisse mécanique à 1,39 de nombre de publications ACLI par chercheur.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 327 -->
 
 A noter que pour la seconde année consécutive, l’Université Gustave Eiffel se démarque sur 11 classements thématiques, notamment par son positionnement dans le top 100 mondial en :
 
@@ -11972,7 +11664,6 @@ Remarque : « A partir de 2023, l’Ineris à fait évoluer la manière dont i
 Pour 2021, le nombre de publications du CSTB est au-dessus de la cible. Entre 2015 et 2018 la capacité du CSTB avait été réduite à la suite d’une refonte de son modèle économique. Cette réorientation imposait aux chercheurs CSTB de valoriser davantage leurs résultats de recherche par la production d’expertises au service du secteur de la construction. Dans les premières années, cette reconversion s’est faite au détriment de la production de littérature scientifique. Un équilibre a été retrouvé avec une croissance depuis 2018 et une cible dépassée en 2021. Cette dynamique devrait être maintenue pour les années suivantes.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -12023,7 +11714,6 @@ L’année 2021 a marqué la fin du programme H2020 et l’arrivée du programme
 Pour 2022, IFPEN poursuit son engagement dans les appels à projets européens avec 13 projets déjà déposés, principalement dans la thématique « mobilité » notamment sur les électroniques de puissance, la mesure d’émission de pollution mais également l’intelligence artificielle et l’hydrogène. IFPEN a déjà reçu une réponse favorable pour 2 projets et 6 projets sont encore en cours d’évaluation. Courant septembre sont prévus les dépôts de 6 nouveaux projets en lien avec les thématiques hydrogène, sols et mobilité.
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 329 -->
 
 Conformément aux orientations fixées dans son COP 2019-23, l’IRSN poursuit et développe son implication en matière de recherche à l’échelle européenne et notamment au sein du volet Euratom associé au programme cadre pour la recherche et l’innovation « Horizon Europe » . Au-delà de l’objectif affiché visant à un maintien du niveau d’engagement, la variation d’une année sur l’autre des recettes en provenance de ces programmes cadre peut découler du rythme des appels à projets (classiquement tous les deux ans pour Euratom) et du rythme de déroulement des projets en cours. Dans le domaine de la sûreté nucléaire, les projets auxquels contribue l’IRSN répondent notamment à des problématiques liées à la poursuite d’exploitation des installations en service, au démantèlement ou bien encore à la gestion des déchets. En matière de radioprotection, ils portent, entre autres, sur le risque radon ainsi que sur les applications médicales des rayonnements ionisants.
 
@@ -12054,7 +11744,6 @@ L’unique indicateur de cet objectif mesure le niveau de prise en compte par le
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -12128,7 +11817,6 @@ Part du financement des industriels dans le domaine des nouvelles technologies d
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 331 -->
 
 <!-- tableau id=p331-t114 pages=331 -->
 |  | 2021 | 2022 | 2023 |
@@ -12168,7 +11856,6 @@ L’IRSN vise à déployer en matière de recherche, comme il s’y est engagé 
 Pour l’INERIS, Le contrat d’objectif et de performances 2021-2025 prévoit le maintien d’une part d’activité de recherche au-delà de 20 %, ce qui représente la stabilité par rapport au contrat d’objectifs et de performance précédent, et ce, dans un contexte défavorable de contraction des ressources de recherche publique, compensée jusqu’à présent par les recettes contractuelles (recherche partenariale). Malgré tout l’Ineris ambitionne un maintien de la part de la recherche pour la période 2023-2025. En 2021, la cible de l’indicateur « part de l’activité de recherche » fixée à 20 % a été atteinte (21 ,3 %) après une année 2020 très défavorable (12,98 %) notamment du fait de l’impact de la crise sanitaire sur la production, qu’il s’agisse des contrats de recherche à financement public (nationaux et européens) ou de la recherche partenariale avec des partenaires privés.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLF 2023 -->
 
 La part de l’activité de recherche sur contrats du CSTB a baissée en 2021, la valeur de l’indicateur 2.1.1 s’établit à 40,13 % contre 43,85 % en 2020. L’activité de recherche avec les partenaires économiques baisse également. Tout comme l’année 2020, l’année 2021 est marquée par une hausse globale de l’activité de recherche et expertise qui a crû de +12,4 % par rapport à 2020 avec une priorité donnée à l’expertise publique, grâce notamment au Programme pluriannuel de CEE PROFEEL et de ses quatre projets pilotés ou animés par le CSTB. A effectif constant, la contrepartie de cette belle progression globale est une baisse de la recherche privée et de la recherche collaborative publique qui régresse par rapport à 2019 et 2020. Les chercheurs mobilisés sur les gros contrats d’expertise publique n’ont pu dégager du temps pour la recherche privée. L’abortion de ce choc de demande devrait être terminé en 2022, ce qui permettra au CSTB de repartir en croissance sur l’activité de recherche sur contrats.
 
@@ -12201,7 +11888,6 @@ Concernant l’IFPEN, En budget 2022, cet indicateur est en léger repli par rap
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 333 -->
 
 Précisions méthodologiques
 
@@ -12257,7 +11943,6 @@ L’indicateur 3.1.2 consiste en un ratio entre les coûts dits de SENEX (« su
 Concernant les grands projets d’investissement relevant du programme 190, le dernier examen de l’avancement des projets réalisé au cours du premier semestre 2022 permet de confirmer une prévision actualisée pour 2022 à une valeur cible de 80 %. Pour les années suivantes il est proposé de maintenir une cible à 80 %, en cohérence avec l’analyse des projets en cours et des nouveaux projets à venir sur la période 2023-2025.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLF 2023 -->
 
 Afin de renforcer la maîtrise des coûts, délais et performance des projets, le CEA poursuit ses actions pour expertiser finement le coût à terminaison en amont du lancement des grands projets d’investissements, en particulier sur les volets risques et planning en prenant en compte le retour d’expériences des projets terminés.
 
@@ -12301,7 +11986,6 @@ Mode de calcul :
 Un nouveau contrat d’objectifs et de performances (COP) du CEA a été signé à l’été 2021 pour la période 2021-2025. À l’occasion de sa préparation, une réflexion a été conduite sur l’amélioration des indicateurs associés. Celle-ci s’est traduite dans le PAP 2022 par une évolution sensible des indicateurs et une mise en cohérence avec la trajectoire du nouveau COP.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 335 -->
 
 Sous-indicateur 4.1.1 : (Nombre de brevets CEA déposés dans l’année dans le domaine des NTE), le CEA propose de retenir la prévision actualisée pour l’année 2022 à la valeur de 200 brevets déposés et de reconduire cette prévision en 2023, 2024 et 2025. Le CEA conduit une politique volontariste de dépôt de brevets se traduisant par un nombre de brevets élevé par agent travaillant dans le domaine des NTE. Le CEA poursuivra ses efforts pour maintenir le meilleur niveau.
 
@@ -12342,7 +12026,6 @@ Chaque convention comporte des livrables. À l’occasion des réunions de comit
 Le taux exprime pour l’ensemble des clients, le part des livrables réalisés au cours de l’année qui ont permis au client d’exercer son action. Pour l’année N ce taux peut être produit à partir d’avril de l’année N+1.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -12383,7 +12066,6 @@ Mode de calcul :
 Montant annuel des soutiens octroyés à des projets de R&D ciblant prioritairement le segment des avions de transport (régionaux et commerciaux) rapporté au montant annuel total des soutiens. Au numérateur, 100 % du soutien au projet est comptabilisé dès lors que les avions de transport constituent l’application principale du projet. Dans le cas contraire, 0 % du soutien au projet est comptabilisé, y compris si les avions de transport constituent une application secondaire du projet.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 337 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -12428,7 +12110,6 @@ Le nombre de brevets déposés en 2021 a été revu à la hausse (de 81 à 104 u
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -12447,7 +12128,6 @@ L’indicateur est validé par la DGAC qui vérifie la cohérence des données c
 Après avoir chuté en 2020 (-34 %), les dépenses de R&T autofinancées par la filière ont nettement rebondi en 2021 (+67 %) sous l’effet de la montée en puissance des engagements du plan de relance aéronautique (plus de 1  Md€ en 2021 après 300 M€ en 2020), les activités de R&T soutenues étant cofinancées à hauteur de 50 % par les industriels. Le montant d’autofinancement atteint en 2021 (916 M€) correspond ainsi à un point haut historique. Ce montant devrait rester élevé en 2022, à hauteur de 850 M€ (soit au niveau d’avant-crise), avec encore une part importante de cofinancement, puis se maintenir au-delà sous l’hypothèse d’une reconstitution progressive des capacités d’autofinancement « libre » des industriels.
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 190 339 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -12497,7 +12177,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de R&T autofinancées par la
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p340-t136 pages=340 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -12543,7 +12222,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de R&T autofinancées par la
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 190 341 -->
 
 <!-- tableau id=p341-t226 pages=341 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -12590,7 +12268,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de R&T autofinancées par la
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -12634,7 +12311,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de R&T autofinancées par la
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 343 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -12661,7 +12337,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de R&T autofinancées par la
 Le changement de périmètre comprend, en crédit, la revalorisation des chercheurs de l’Université Gustave Eiffel au titre de la loi de programmation de la recherche, et en emplois, au transfert depuis l’IRSN d’un ETPT à l’Autorité de sécurité nucléaire.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -12701,7 +12376,6 @@ Les crédits de soutien à la R&D aéronautique ouverts au titre du plan de rela
 Outre les dossiers liés à la R&D aéronautique, il ne devrait rester au 31 décembre 2022 que pour 203 k€ de dossiers de recherche incitative.
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 345 -->
 
 ### Justification par action
 
@@ -12741,7 +12415,6 @@ L’Ineris est l’expert public de référence pour la maîtrise des risques te
 En 2020 l’Ineris a connu sa deuxième évaluation par un comité d’évaluation du Hcéres. Dans ses conclusions, le comité d’évaluation identifie les principaux atouts de l’Ineris : « l’aptitude à conjointement répondre aux urgences et anticiper les risques émergents, de grands équipements d’envergure internationale, l’ouverture européenne réussie, et la capacité scientifique marquée par le fort taux de succès dans les programmes nationaux et européens  ». Ces conclusions confirment l’intérêt du modèle économique « en trépied » de l’institut qui allie recherche, appui aux pouvoirs publics et expertise terrain auprès des entreprises, ainsi que d’une stratégie basée sur le développement de partenariats scientifiques solides en France et dans l’Union Européenne.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 Le contrat d’objectifs et de performance 2021-2025 de l’Ineris établit les ambitions de l’Ineris. L’institut poursuivra pendant cette période sa politique visant à maintenir une part supérieure à 20 % de son activité dédiée à une recherche qui vise l’excellence. La dotation du programme 190, affectée intégralement aux actions de recherche, est à ce titre primordiale pour maintenir les capacités de l’Ineris et lui permettre d’utiliser ces fonds comme un levier pour mobiliser des crédits de recherche complémentaires en provenance de la Commission européenne, des agences françaises ou d’acteurs industriels dans le cadre de recherches partenariales. A noter le taux de succès élevé de l’institut dans le dépôt de ses dossiers auprès de ces guichets.
 
@@ -12774,7 +12447,6 @@ La subvention de programme 190 est prévue stable pour toute la durée du plan q
 Expert public en matière de recherche et d’évaluation des risques nucléaires et radiologiques, l’Institut couvre l’ensemble des problématiques scientifiques et techniques associées à ces risques. En interaction avec les acteurs concernés, l’IRSN concourt aux politiques publiques en matière de sûreté nucléaire, de protection des personnes et de l’environnement contre les rayonnements ionisants ainsi que de protection des installations nucléaires, des matières nucléaires et de leurs transports contre les actes de malveillance.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 347 -->
 
 Le financement des activités de l’IRSN au titre de la sous action 11-02 du programme 190 couvre quatre domaines d’activités.
 
@@ -12807,7 +12479,6 @@ S’agissant des actions de développement d’outils de simulation visant à pr
 Dans le domaine des déchets radioactifs, les recherches réalisées par l’IRSN sont largement structurées autour des enjeux d’expertise relatifs au projet CIGEO, dédié au stockage géologique de déchets radioactifs de haute activité et de moyenne activité à vie longue. En 2023, un certain nombre d’activités expérimentales seront réalisées dans le laboratoire de recherche souterrain de l’IRSN situé à Tournemire (Aveyron), concernant principalement les scellements qui doivent garantir un confinement robuste vis-à-vis des éléments radioactifs contenus dans les déchets stockés, le vieillissement des matériaux métalliques et cimentaires, ainsi que la surveillance à distance des colis de déchets radioactifs. L’année 2023 devrait notamment voir le démarrage du projet PALLAS financé par le plan d’investissement France 2030 dont la première phase consistera à réaliser une extension de laboratoire de Tournemire dans le but d’installer des expérimentations pour évaluer spécifiquement une technologie de surveillance à distance des colis de déchets radioactifs.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 - Recherche dans le domaine de l’environnement et des aléas naturels
 
@@ -12842,7 +12513,6 @@ Concernant les patients bénéficiant d’actes médicaux mettant en œuvre des 
 - le démarrage du projet RADIOAIDE financé par l’ANR et qui vise à identifier des biomarqueurs d’imagerie spécifiques de la leuco-encéphalopathie radio-induite, par le développement de techniques d’analyse des IRMs cérébrales fondées sur des modèles d’intelligence artificielle ;
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 349 -->
 
 - la poursuite des travaux pour le traitement de la cystite radique, valorisant la thérapie cellulaire et l’utilisation des cellules stromales mésenchymateuses (CSM) ;
 
@@ -12871,7 +12541,6 @@ En 2023, l’IRSN poursuivra, en lien avec l’ASN et la DGT, ses missions d’a
 À la suite des développements réalisés depuis 2019 avec l’appui du Fonds de la Transformation de l’Action Publique, l’IRSN mettra en exploitation, en 2023, la nouvelle plateforme SISERI de collecte, de centralisation, de consolidation et de conservation des résultats des mesures individuelles de l’exposition des travailleurs. Ce nouvel outil codéveloppé avec la DGT, en impliquant pendant la conception l’ensemble des parties prenantes (entreprises, inspecteurs, travailleurs, autorités), améliorera la complétude et la qualité des données collectées. Elle simplifiera également l’accès des utilisateurs et les démarches administratives des entreprises dans un strict respect des règles de protection des données.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 ##### Appui à l’Autorité de sûreté nucléaire (43,67 M€)
 
@@ -12904,7 +12573,6 @@ Les missions de concours et d’appui techniques au bénéfice du HFDS du MTE co
 En 2023 l’IRSN préparera la mise en application de la nouvelle réglementation PCMNIT, dont les implications concernent tant le contrôle de la protection contre les actes de malveillance que la pratique de la comptabilité centralisée des matières nucléaires et le suivi des transports de matières nucléaires. L’Institut poursuivra notamment l’analyse des impacts de cette révision sur l’expertise des dossiers, sur ses pratiques de travail et ses outils.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 351 -->
 
 Parallèlement à ces actions, l’IRSN finalisera en 2023 la rénovation de ses réseaux informatives protégés (projet RENOV) essentiels à la réalisation de ses missions et renforcera les moyens annuels consacrés au maintien en condition opérationnelle de ces réseaux. L’IRSN poursuite également le développement du système intégré de suivi opérationnel des transports de matières nucléaires.
 
@@ -12942,7 +12610,6 @@ Cette action correspond au soutien financier de l’État aux activités de rech
 Dans leurs champs de compétences couvrant les domaines des transports, de la construction et de l’aménagement, les programmes de recherche des deux établissements mettent l’accent sur la prévention du changement climatique et l’adaptation à ses effets, sur la mise en œuvre de la transition énergétique et de la transition écologique ainsi que sur l’adaptation au vieillissement des ouvrages et des constructions.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p352-t156 pages=352 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12979,7 +12646,6 @@ La performance est pilotée par une série d’indicateurs qui couvrent les doma
 Dans le domaine de la ville de demain, l’implication de l’université a été reconnue avec la confirmation le 10 mars 2022 de la poursuite de l’I-SITE FUTURE (French University on Urban Research and Éducation), ainsi que par les mandats qui lui ont été confiés de co-piloter les deux Programmes et Équipements Prioritaires de Recherche associés aux Stratégies Nationales d’Accélération « villes durables et bâtiments innovants » et « digitalisation et décarbonation des mobilités ».
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 353 -->
 
 #### SOUS-ACTION
 
@@ -13014,7 +12680,6 @@ Les travaux du CSTB participeront donc à :
 - La définition des mesures d’adaptation aux effets du changement climatique, indispensables au maintien et à l’amélioration de la qualité de vie dans les environnements construits.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 ##### 3 – Fiabilisation de l’acte de construire – Rénovation – Innovations
 
@@ -13053,7 +12718,6 @@ L’objectif de cette thématique est de remettre en question la manière de con
 Il est prévu d’allouer au CSTB en 2023 une dotation en fonds propres d’un montant de 16,2 M€ afin de mener à bien ces actions au travers l’engagement et/ou la poursuite de projets de recherche publique.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 355 -->
 
 #### ACTION (0,1 %)
 
@@ -13091,7 +12755,6 @@ La subvention pour charges de service public de l’ANSES au titre du programme 
 Le PNR EST a pour ambition de conduire les communautés scientifiques à produire des données utiles aux différentes phases de l’analyse du risque sanitaire et, ainsi, à rapprocher recherche et expertise scientifique. Dans certains domaines, le programme vise à élargir les communautés de recherche, comme c’est le cas pour le thème radiofréquences et santé. Les principaux thèmes justifiant la mobilisation des ressources de l’agence portent sur l’évaluation et l’analyse des risques environnementaux pour la santé humaine, en population générale ou au travail, et pour les écosystèmes. Le champ des appels à projets est vaste s’étendant des risques sanitaires liés aux agents chimiques et biologiques à des questions posées par des technologies (risques liés aux nanomatériaux ou aux radiofréquences). Les projets de recherche visés permettront de documenter des questions aujourd’hui identifiées comme critiques et d’importance : les poly-expositions, la caractérisation de l’exposome et de ses effets sur la santé, les impacts liés aux changements climatiques, la biodiversité, l’évolution des méthodes d’évaluation des risques incluant l’intégration des dimensions socio-économiques et les approches systémiques. Les chercheurs sont encouragés à développer des concepts, méthodes ou outils provenant de différentes disciplines.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 Entre 2006, date de sa création, et 2021, les appels à projets de recherche lancé chaque année ont permis de financer 572 projets impliquant plus de 1500 équipes de recherche.
 
@@ -13125,7 +12788,6 @@ La construction aéronautique est un secteur à haute intensité technologique e
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 357 -->
 
 #### SOUS-ACTION
 
@@ -13150,7 +12812,6 @@ En l’absence d’ouvertures d’autorisations d’engagement sur le P190 en 20
 Le volet aéronautique de France 2030, qui s’appuie sur une vision globale des enjeux de décarbonation de l’aviation et une gouvernance interministérielle renforcée, a ainsi été conçu pour favoriser la prise de risque, maximiser les impacts et mobiliser toutes les forces vives de la filière vers l’objectif prioritaire de neutralité carbone du secteur à l’horizon 2050.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -13190,7 +12851,6 @@ L’action 15 « Charges nucléaires de long terme des installations du CEA »
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 359 -->
 
 Dans le cadre des articles L594-1 à L594-10 du code de l’environnement, les exploitants d’installations nucléaires de base doivent constituer des provisions pour les charges d’assainissement et de démantèlement de ces installations et affecter, à titre exclusif, des actifs de couverture de ces provisions. Cette activité fait l’objet d’une comptabilité séparée du reste de l’organisme.
 
@@ -13238,7 +12898,6 @@ Plus de 50 % de la subvention est destinée à financer les chantiers de déman
 Cette action a pour principal objectif de financer les activités de recherche du commissariat à l’énergie atomique et aux énergies alternatives (CEA) dans le domaine de l’énergie nucléaire.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p360-t190 pages=360 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -13265,7 +12924,6 @@ Concernant le cycle du combustible (uranium et plutonium), la R&D menée par le 
 En cohérence avec la programmation pluriannuelle de l’énergie, pour répondre à l’objectif stratégique de maintien de compétences sur les réacteurs à neutrons rapides (RNR) pour une réalisation sur le long terme, le programme actuel de quatrième génération vise à lever les verrous scientifiques identifiés, à susciter l’innovation pour améliorer les performances en termes de sûreté nucléaire, d’économie et de performances et à capitaliser les connaissances en développant les capacités de simulation numérique. Il se complète aujourd’hui par des actions autour d’autres concepts de réacteurs notamment ceux à sels fondus.
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 361 -->
 
 #### ACTION (11,2 %)
 
@@ -13311,7 +12969,6 @@ En 2023, cette subvention financera notamment les activités de R&D dans le doma
 - l’efficacité énergétique, avec l’intégration du solaire dans le bâtiment et l’optimisation globale via une approche multi-vecteurs (électricité, gaz, chaleur).
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 Le CEA mène également des recherches transversales sur les matériaux et les procédés innovants nécessaires aux besoins (en performance, en durabilité et en sécurité) des technologies développées, ainsi que sur la substitution ou le recyclage des matériaux critiques ou toxiques, dans une approche globale de cycle de vie et de préservation des ressources.
 
@@ -13342,7 +12999,6 @@ Face à l’enjeu climatique et aux impacts négatifs des activités humaines su
 - Les interactions entre climat, sols et cycle de l’eau : les objectifs seront, d’une part, d’explorer le potentiel de stockage de carbone des sols tout en préservant leurs ressources et, d’autre part, de comprendre et d’intégrer les processus géologiques affectant la subsurface et l’environnement (interactions climat – végétation – sol – hydrogéologie superficielle) afin de développer un modèle numérique d’anticipation des paysages et de la ressource en eau ;
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 363 -->
 
 - La réduction de l’empreinte environnementale des transports pour une meilleure qualité de l’air : les travaux viseront à mieux connaître et mesurer les émissions des véhicules, à assurer le monitoring des émissions des véhicules en circulation ainsi que la projection et la prédiction de l’empreinte environnementale des transports sur un territoire, à favoriser le déploiement des mobilités douces et à développer des solutions innovantes de dépollution des moteurs thermiques et de l’air ambiant dans des milieux confinés ;
 
@@ -13373,7 +13029,6 @@ IFPEN poursuivra ses travaux visant à proposer des solutions pour des transport
 IFPEN poursuivra son programme de recherche fondamentale, structuré autour de verrous scientifiques transverses qui vont de la compréhension de phénomènes physiques complexes à l’évaluation économique et environnementale de systèmes globaux. L’objectif est de produire un socle de connaissances, de méthodologies et de concepts nouveaux afin de soutenir l’innovation. IFPEN maintiendra par ailleurs son engagement dans la construction de partenariats académiques et industriels structurants sur le long terme pour ses travaux de recherche, ainsi que sa dynamique de participation à des projets collaboratifs nationaux et européens.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 ##### Formation des acteurs de la transition énergétique et écologique
 
@@ -13384,7 +13039,6 @@ Cette activité est assurée par IFP School, école d’ingénieurs partie inté
 IFPEN conduit une politique de soutien à la création ou au développement des PME et start-up par l’innovation dans les domaines de la mobilité, de l’énergie et des éco-industries. Cette action, qui vise à renforcer le transfert de technologies et de compétences vers ces entreprises, est menée dans le cadre d’accords de collaboration leur permettant de bénéficier des moyens expérimentaux d’IFPEN et de ses savoir-faire techniques et juridiques. Afin d’identifier au plus tôt de jeunes entreprises innovantes, IFPEN continuera de renforcer ses collaborations avec des structures de soutien à l’innovation aux niveaux français et européen.
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 365 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -13427,7 +13081,6 @@ IFPEN conduit une politique de soutien à la création ou au développement des 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p366-t140 pages=366 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -13447,7 +13100,6 @@ IFPEN conduit une politique de soutien à la création ou au développement des 
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 367 -->
 
 ## Opérateurs
 
@@ -13478,7 +13130,6 @@ De nombreux partenariats sont noués avec les milieux industriels et académique
 Partie intégrante d’IFPEN, IFP School, son école d’ingénieurs, forme des talents pour relever les défis techniques, économiques et environnementaux de la transition écologique. Rayonnant à l’international, IFP School propose à de jeunes diplômés des formations de niveau Master pour les métiers d’aujourd’hui et de demain dans les domaines de l’énergie, de l’automobile et de l’environnement.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p368-t150 pages=368 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13527,7 +13178,6 @@ L’IRSN est un établissement public à caractère industriel et commercial aut
 Expert public pour les risques nucléaires et radiologiques, l’IRSN contribue à la mise en œuvre des politiques publiques relatives à la sûreté et la sécurité nucléaire, à la protection des personnes et de l’environnement contre les effets des rayonnements ionisants.
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 369 -->
 
 L’institut couvre l’ensemble des problématiques scientifiques et techniques associées à ces risques, et décline ses missions sous formes d’activités de recherche, d’expertises, de surveillances radiologiques dans les domaines suivants :
 
@@ -13570,7 +13220,6 @@ L’expertise de l’IRSN est appelée, en 2023, à jouer un rôle clef dans la 
 Dans le domaine de la radioprotection, la montée des préoccupations dans le domaine « santé-environnement », la mise en œuvre de nouvelles technologies et pratiques associées à l’usage des rayonnements ionisants à des fins de diagnostic ou thérapeutique s’inscrivent comme des sujets majeurs pour l’Institut, tant sous l’angle de l’acquisition de connaissances que de l’appui aux pouvoirs publics pour la mise en œuvre des politiques publiques associées.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p370-t178 pages=370 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13602,7 +13251,6 @@ Outre les financements indiqués ci-dessus, l’IRSN bénéficie, en tant que la
 À ces financements directs de l’État, il convient d’ajouter la contribution acquittée par les exploitants d’installations nucléaires de base, instaurée par la loi de finances rectificative de 2010. Cette taxe affectée est plafonnée à 61,1  M€. Le rendement prévu en 2023 est de 60,7 M€.
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2023 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 371 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -13634,7 +13282,6 @@ Cette évolution s’inscrit dans une trajectoire pluriannuelle prévue se tradu
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -13659,7 +13306,6 @@ Au-delà du soutien à l’innovation, un second axe d’action de l’État con
 - soutiennent la création d’entreprises au sein des différentes régions dans lesquelles ils sont implantés, par l’incubation de projets et le transfert technologique. Parmi ces établissements, l’Institut Mines Télécom, EPSCP (Établissement public à caractère scientifique, culturel et professionnel) avec statut de grand établissement, se compose de 7 écoles d’ingénieurs (Télécom Paris, Télécom Sud Paris, Mines Saint-Étienne, IMT Mines Alès, IMT Mines Albi Carmaux, IMT Atlantique, IMT Nord Europe) et d’une école de management (Institut Mines Télécom Business School). L’ensemble du « groupe Mines-Télécom », qui comprend l’Institut Mines Télécom, sa filiale Eurécom et l’École nationale supérieure des mines de Paris, représente en conséquence l’un des principaux acteurs en matière de formation supérieure, recherche scientifique et technologique et soutien à l’innovation ; il se positionne sur les transitions majeures du 21 e siècle : transitions numérique, énergétique et environnementale, industrie du futur, etc…
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Présentation stratégique Programme n° 192 375 -->
 
 Cette ambition a été réaffirmée dans les orientations stratégiques et le Contrat d’objectifs et de performance (COP) 2018-2022 à travers des objectifs ambitieux de développement (augmentation du nombre d’élèves en formation, renforcement des thématiques phares de recherche, augmentation du nombre de plateformes technologiques accessibles aux entreprises…) et d’amélioration de l’efficience de l’Institut et de ses écoles. Le futur COP 2023-2027 en cours d’élaboration consolidera ces orientations
 
@@ -13676,7 +13322,6 @@ En matière d’aide aux entreprises innovantes, le soutien budgétaire de l’�
 Le CII, réservé aux PME, leur permet de bénéficier d’un crédit d’impôt de 20  % (30 % à partir du 1er janvier 2023) des dépenses nécessaires à la conception et/ou à la réalisation de prototypes ou d’installations pilotes de produits nouveaux, dans la limite d’une assiette de dépenses de 400 000 € par an et par entreprise. Elle est complémentaire aux financements par subventions, avances remboursables ou prêts notamment mis en œuvre par Bpifrance dans le cadre du plan France 2030. Les activités des entreprises concernées par le CII peuvent également être éligibles, pour ce qui concerne la partie des dépenses de personnel, aux exonérations de cotisations sociales prévues par le dispositif JEI.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Présentation stratégique PLF 2023 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -13697,7 +13342,6 @@ Le CII, réservé aux PME, leur permet de bénéficier d’un crédit d’impôt
 ##### INDICATEUR 2.2 : Nombre de brevets déposés par an par les chefs de file bénéficiaires du Plan Nano2022
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Objectifs et indicateurs de performance Programme n° 192 377 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -13730,7 +13374,6 @@ La qualité de la réponse aux besoins des entreprises peut s’évaluer par le 
 Il est souligné que la crise sanitaire et la crise économique associée ont perturbé l’ambition initiale et rendent plus incertaines les prévisions.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -13781,7 +13424,6 @@ Mode de calcul   : publications scientifiques « de rang A » annuelles (au s
 Le haut niveau de publications s’est maintenu malgré la crise sanitaire et devrait rester stable à l’avenir
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Objectifs et indicateurs de performance Programme n° 192 379 -->
 
 #### INDICATEUR
 
@@ -13836,7 +13478,6 @@ Bien que moins fortement qu’anticipé, la crise sanitaire a impacté cet indic
 L’innovation et l’intégration de nouvelles technologies dans les produits et les services délivrés par les entreprises constituent des garants de leur compétitivité dans un monde fortement concurrentiel.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le premier indicateur valorise l’impact du régime d’exonération sociale des Jeunes Entreprises Innovantes sur la dynamique d’emploi de recherche et développement (R&D) dans les jeunes pousses.
 
@@ -13891,7 +13532,6 @@ L’incertitude liée aux conséquences de la crise sanitaire et de la guerre en
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Objectifs et indicateurs de performance Programme n° 192 381 -->
 
 Précisions méthodologiques
 
@@ -13912,7 +13552,6 @@ Cet indicateur a été mis en place en PLF 2022.
 Les engagements du plan Nano 2022 devant s’achever en 2022, les derniers brevets seront déposés en 2023, ce qui explique l’absence de cible au-delà de 2023. La cible 2023 prévue en PAP 2022 (300) est ainsi revue à la baisse, s’agissant de la dernière année.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -13949,7 +13588,6 @@ Les engagements du plan Nano 2022 devant s’achever en 2022, les derniers breve
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Présentation des crédits et des dépenses fiscales Programme n° 192 383 -->
 
 <!-- tableau id=p383-t226 pages=383 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -14000,10 +13638,8 @@ Les engagements du plan Nano 2022 devant s’achever en 2022, les derniers breve
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Présentation des crédits et des dépenses fiscales Programme n° 192 385 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -14034,7 +13670,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -14073,7 +13708,6 @@ Par ailleurs, le programme 218 (« conduite et pilotage des politiques économi
 Aucun changement de périmètre du programme 192 n’est prévu en 2023.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 387 -->
 
 ### Dépenses pluriannuelles
 
@@ -14106,7 +13740,6 @@ Aucun changement de périmètre du programme 192 n’est prévu en 2023.
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -14144,7 +13777,6 @@ Les CP 2023 servent à 97,7 % à couvrir les AE nouvelles en 2023, le solde ét
 Compte tenu des mises en extinction de dispositifs du FUI et du FCE en 2019, et de l’approche de leur extinction réelle, le programme 192 tend à se rapprocher d’une situation où les AE et les CP seraient égaux.
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 389 -->
 
 ### Justification par action
 
@@ -14190,7 +13822,6 @@ Les financements des entreprises s’ajoutent à ceux apportés par l’État, a
 Les écoles participent également à l’essor des territoires en jouant un rôle particulièrement actif dans la mise en place et le développement des pôles de compétitivité. Elles soutiennent la création d’entreprises, notamment au travers de leurs « incubateurs » et « pépinières » d’entreprises en partenariat avec des collectivités locales, des universités et d’autres grandes écoles.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLF 2023 -->
 
 Enfin, les écoles sont également activement impliquées dans les regroupements des établissements d’enseignement supérieur sur les territoires où elles sont implantées, ainsi que dans les Initiatives d’excellence (IDEX), les Instituts de recherche technologique (IRT), les Instituts pour la transition énergétique (ITE), les LABoratoires d’excellence (LABEX) du programme d’investissements d’avenir. L’Institut Mines-Télécom est ainsi membre de l’Institut Polytechnique de Paris au périmètre de deux de ses écoles, Télécom Paris et Télécom SudParis (cf. ci-dessus) qui ont rejoint le campus de Saclay en octobre 2019 avec la direction générale de l’Institut et l’école nationale supérieure des mines de Paris est membre de l’université Paris Sciences et Lettres.
 
@@ -14227,7 +13858,6 @@ L’action vise à accroître les capacités d’innovation et de croissance des
 Elle repose sur la mobilisation des services de l’État (DGE, DREETS) en liaison avec les réseaux territoriaux et organismes dédiés (centres régionaux d’innovation et de transfert de technologies, centres techniques industriels, pôles de compétitivité, instituts Carnot, etc.).
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 391 -->
 
 Elle repose sur trois grandes familles de dispositifs :
 
@@ -14262,7 +13892,6 @@ Elle repose sur trois grandes familles de dispositifs :
 - une dotation de 4,9 M€ en AE et en CP versée au LNE et redistribuée au Réseau national de la métrologie française (RNMF) qu’il pilote. Elle finance la participation des laboratoires bénéficiaires de ces crédits aux projets de recherche européens, le pilotage du réseau et la mise à disposition de ces laboratoires de personnel du LNE, ainsi que les dépenses d’investissement du RNMF.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLF 2023 -->
 
 - une subvention pour charges d’investissement de 2,5 M€ en AE et en CP pour soutenir l’investissement dans les équipements de recherche et d’essais indispensables au développement de son expertise dans le domaine de la mesure.
 
@@ -14303,7 +13932,6 @@ Le soutien à la recherche se concentre sur le dépassement de véritables verro
 Cette action est mise en œuvre par la Direction générale des entreprises (DGE) dans le cadre du Fonds de compétitivité des entreprises (FCE).
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 393 -->
 
 En 2023, les crédits du FCE financeront :
 
@@ -14338,7 +13966,6 @@ Le programme 192 couvre donc, depuis 2019, uniquement les paiements des projets 
 Ces crédits de paiement seront consacrés à solder plusieurs dispositifs mis en gestion extinctive  tels que les projets des clusters du programme intergouvernemental européen Eurêka, les initiatives technologiques conjointes et la recherche et développement dite « stratégique sur le territoire » (maintien en France d’investissements technologiques ou de recherche et développement internationalement mobiles) ainsi que les actions sectorielles ciblées de soutien à la recherche et à l’innovation.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p394-t156 pages=394 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14360,7 +13987,6 @@ Les interventions du FCE étant destinées à des projets associant des partenai
 Ce taux est lié, pour le FUI, au fait que les crédits sont destinés à partir de 2023 à la seule BPI (pour ses frais de gestion).
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 395 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -14410,7 +14036,6 @@ Ce taux est lié, pour le FUI, au fait que les crédits sont destinés à partir
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLF 2023 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -14446,7 +14071,6 @@ Les emplois hors plafond sont de 1 476 ETPT, dont 1 091 ETPT pour le GMT, 47
 Ils pourraient connaître une hausse jusque 9 % par rapport au PLF 2022, principalement en lien avec les emplois hors plafond du GMT, due à la forte dynamique liée aux contrats de recherche, les écoles prévoyant une reprise de leur activité contractuelle et donc un accroissement des recrutements de CDD.
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 397 -->
 
 ## Opérateurs
 
@@ -14475,7 +14099,6 @@ L’Ensae-Ensai Formation continue forme environ 1 000 stagiaires par an. Sa mi
 [1] « massive open online course » = formation en ligne ouverte à tous
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLF 2023 -->
 
 ###### Principaux axes stratégiques de développement
 
@@ -14516,7 +14139,6 @@ Après le passage aux Responsabilités et Compétences Élargies du groupe, effe
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 399 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -14556,7 +14178,6 @@ En 2021, les écoles du groupe comptaient 114 479 élèves, dont 10 789 élèv
 Les écoles sont pionnières dans le développement de la formation d’ingénieur en alternance par la voie de l’apprentissage ou de la formation continue diplômante. Plus de 30 % des ingénieurs et managers diplômés par les écoles en sont issus. Les écoles du groupe assurent la formation initiale de deux corps de fonctionnaires : les ingénieurs du corps des mines à Mines Paris et à Télécom Paris, les ingénieurs de l’industrie et des mines à l’IMT Nord Europe. L’ouverture sociale de ces écoles est manifeste grâce à la variété des formations proposées, notamment par apprentissage, même si des progrès restent nécessaires : 34 % des étudiants sont boursiers sur critères sociaux. Les écoles proposent une offre de formation continue inter et intra entreprises diplômantes ou qualifiantes à destination des salariés d’entreprises. Elles sont très impliquées dans le développement de MOOC ( Massive Open Online Course), une cinquantaine étant diffusée par des plateformes internationales et le GIP France Université Numérique dont l’IMT est membre.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLF 2023 -->
 
 - recherche scientifique et technologique , fondamentale et appliquée, majoritairement conduite en partenariat avec des entreprises, cette activité a permis de dégager en 2021 des ressources propres à hauteur de 112 M€, et a fait l’objet de plus de 2 400 publications de rang A. Cette activité a conduit à la prise de brevets (26 en 2021) et de licences d’utilisation de logiciels, avec un retour en matière de propriété intellectuelle de 1,3 M€.
 
@@ -14579,7 +14200,6 @@ Le Groupe Mines Télécom envisage de candidater au titre de différents disposi
 Le Groupe Mines Télécom est par ailleurs fortement engagé en matière de transition écologique. De nombreux projets ont ainsi été présentés par les écoles dans le cadre du volet immobilier de l’AAP rénovation énergétique, pour améliorer les performances thermiques des bâtiments des campus.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 401 -->
 
 <!-- tableau id=p401-t150 pages=401 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14622,7 +14242,6 @@ Le Groupe Mines Télécom est par ailleurs fortement engagé en matière de tran
 Le Laboratoire national de métrologie et d’essais (LNE) est un établissement public à caractère industriel et commercial, placé sous la tutelle du ministère chargé de l’industrie qui y nomme un commissaire du gouvernement. Il est à la fois un laboratoire de référence pour la mise au point de méthodes de mesures, d’analyses et d’essais pour les autorités publiques et un prestataire de services agissant dans un cadre commercial et concurrentiel.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLF 2023 -->
 
 ##### Missions
 
@@ -14659,7 +14278,6 @@ Les autres projets dans lesquels il s’impliquera en 2023 sont les suivants :
 [^11]: 11 Ensemble d’exigences et de procédures de contrôle imposées par l’État pour garantir la fiabilité de certains instruments de mesure afin d’assurer la protection du consommateur, la loyauté des échanges et la bonne application des lois et des règlements.
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2023 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 403 -->
 
 - projet Nano-Mesure France dans le cadre du PIA (Plan d’investissements d’avenir). Ce projet, conduit en partenariat avec la région Île-de-France et des industriels, vise à disposer d’un accès unique en France, et notamment au bénéfice du tissu industriel francilien, à la production de données fiabilisées en matière de mesure, de caractérisation et d’évaluation des nanomatériaux.
 
@@ -14704,7 +14322,6 @@ La SCSP du compte de résultat est inférieure à celle figurant au BI (budget i
 Les crédits de transfert étant enregistrés en compte de tiers, ils n’apparaissent pas dans le compte de résultat.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -14736,7 +14353,6 @@ En effet, les difficultés à recruter persistent en raison des fortes tensions 
 ##### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES ARMÉES
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Recherche duale (civile et militaire) Programme n° 191 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -14767,7 +14383,6 @@ Concernant le CEA, les recherches prévues en 2023 portent sur les technologies 
 ##### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Recherche duale (civile et militaire) Programme n° 191 407 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -14810,7 +14425,6 @@ Pour les exercices 2021 et 2022, les crédits initialement prévus sur ce progra
 L’ajustement de la cible 2023 et au-delà tient compte de la valeur moyenne constatée sur les dernières années (2016-2019). Une part de la subvention versée par le P191 est consacrée au maintien de compétences du personnel du CNES. La cible de l’indicateur est fixée à un niveau correspondant au cas où l’ensemble des projets duaux du CNES soutenus par le P191 ait des retombées précisément identifiées pour la défense.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Recherche duale (civile et militaire) Programme n° 191 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -14851,7 +14465,6 @@ L’ajustement de la cible 2023 et au-delà tient compte de la valeur moyenne co
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Recherche duale (civile et militaire) Programme n° 191 409 -->
 
 <!-- tableau id=p409-t226 pages=409 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -14882,7 +14495,6 @@ L’ajustement de la cible 2023 et au-delà tient compte de la valeur moyenne co
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -14933,7 +14545,6 @@ L’ajustement de la cible 2023 et au-delà tient compte de la valeur moyenne co
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 411 -->
 
 ### Dépenses pluriannuelles
 
@@ -14969,7 +14580,6 @@ Totaux 150 019 167 0 0 0
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -15011,7 +14621,6 @@ En ce qui concerne les sciences du vivant en 2023, les efforts porteront sur deu
 - le sens olfactif où une application à la détection de polluants atmosphériques ou des gaz toxiques sera étudiée en 2023.
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 413 -->
 
 ##### II - ASPECTS FINANCIERS
 
@@ -15066,7 +14675,6 @@ Cette action recouvre des travaux réalisés par le Commissariat à l’énergie
 En ce qui concerne la cybersécurité, les actions entreprises en 2022 se poursuivront (principalement le développement de nouvelles techniques de caractérisation de la sécurité de SOC – System On Chip et le développement de technologies pour la sécurité logicielle) et de nouvelles thématiques potentielles seront explorées.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLF 2023 -->
 
 Les orientations dans le domaine des composants et technologies quantiques seront recentrées sur les domaines suivant : sources/détecteurs de photons uniques, technologies silicium pour le calcul quantique, composants pour la 6G, displays et microdisplays, puissance pour les applications énergies, stacking 3D des détecteurs, packaging.
 
@@ -15117,7 +14725,6 @@ Les orientations dans le domaine des composants et technologies quantiques seron
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 415 -->
 
 Cette action concerne les études menées par le Centre national d’études spatiales (CNES) dans le domaine spatial.
 
@@ -15153,7 +14760,6 @@ Dans le domaine de l’exploitation des données spatiales, deux programmes sont
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p416-t136 pages=416 -->
 - **Titre** : ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
@@ -15203,7 +14809,6 @@ Dans le domaine des systèmes énergétiques embarqués, les recherches sont ori
 - la synthèse de carburants durables, par des procédés de conversion thermochimique et/ou d’hydrogénation catalytique du CO2.
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 417 -->
 
 ##### II - ASPECTS FINANCIERS
 
@@ -15241,7 +14846,6 @@ Dans le domaine des systèmes énergétiques embarqués, les recherches sont ori
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -15289,7 +14893,6 @@ Dans le domaine des systèmes énergétiques embarqués, les recherches sont ori
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Enseignement supérieur et recherche agricoles Programme n° 142 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -15316,7 +14919,6 @@ Ces établissements accueillent plus de 19 000 étudiants à la rentrée univer
 La visibilité et la reconnaissance des formations et des travaux de l’enseignement supérieur agronomique, vétérinaire et de paysage sont reconnues et se traduisent notamment par leur attractivité pour les étudiants, l’excellence des taux d’insertion professionnelle et les places obtenues dans les classements thématiques internationaux.
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2023 Enseignement supérieur et recherche agricoles Présentation stratégique Programme n° 142 421 -->
 
 L’enseignement supérieur agricole est, par nature, un enseignement professionnalisant, dont l’efficacité est mesurée par l’objectif n° 1 du programme. Des parcours et des référentiels de formation adaptés aux besoins et à la diversité des étudiants (travaux pratiques, formation clinique en milieux hospitaliers vétérinaires, projets, stages en milieu professionnel, apprentissage, innovations pédagogiques, etc.) sont établis sur la base des besoins et enjeux du secteur et d’échanges réguliers avec les opérateurs socioéconomiques concernés. Il en résulte un taux net d’emploi après 12 mois dépassant 90 % pour les diplômés de l’enseignement supérieur agricole, dont plus de 70 % en contrat à durée indéterminée.
 
@@ -15335,7 +14937,6 @@ L’objectif n° 2 du programme vise à l’organisation des formations dans de
 Dans le cadre du contrat de plan État-région 2021-2027 en cours de signature, le programme 142 poursuit le financement de l’entretien, dont la mise aux normes en matière de sécurité, ainsi que le renouvellement du patrimoine immobilier et scientifique des établissements publics d’enseignement supérieur, de façon à préserver la qualité des implantations dans les régions et métropoles.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Enseignement supérieur et recherche agricoles Programme n° 142 Présentation stratégique PLF 2023 -->
 
 D’autres actions concourant à l’atteinte de cet objectif seront mises en place, afin de poursuivre la modernisation du pilotage des établissements d’enseignement supérieur, en renforçant encore le contrôle interne et la comptabilité analytique, et en généralisant la contractualisation d’objectifs et de performance, dans le cadre de la mise en œuvre du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (décret GBCP) depuis le 1er janvier 2016.
 
@@ -15356,7 +14957,6 @@ L’enseignement supérieur agricole s’insère dans les regroupements territor
 ##### INDICATEUR 3.1 : Nombre d’opérations collectives portées par INRAE mobilisant une expertise scientifique en appui aux politiques publiques par an
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Enseignement supérieur et recherche agricoles Programme n° 142 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -15400,7 +15000,6 @@ Les diplômés élèves-fonctionnaires sont exclus du calcul.
 L’impact de la crise sanitaire sur l’insertion des diplômés est moins fort que pressenti au regard des derniers résultats des enquêtes. En effet, la crise a peu impacté l’insertion professionnelle de ces jeunes diplômés qui s’insèrent dans des métiers alors restés très actifs, y compris le paysage car les entreprises ont été beaucoup sollicitées pour l’entretien et l’aménagement des parcs et jardins. Une consolidation des taux d’insertion est ainsi attendue, sous réserve d’une préservation des conditions économiques.
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement supérieur et recherche agricoles Programme n° 142 425 -->
 
 #### OBJECTIF 2 – Organiser les formations dans des conditions optimales de coût et de qualité de service
 
@@ -15445,7 +15044,6 @@ L’évolution du coût unitaire de formation par étudiant pour l’État est 
 L’objectif stratégique du programme concernant la recherche est de soutenir l’implication de la communauté de chercheurs et enseignants pour contribuer aux transitions dans les exploitations agricoles, les industries et les systèmes alimentaires, en développant des synergies entre recherche/formation/développement et innovation au sein du réseau d’établissements d’enseignement supérieur et de recherche agricoles.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Enseignement supérieur et recherche agricoles Programme n° 142 Objectifs et indicateurs de performance PLF 2023 -->
 
 Cet objectif est mesuré par l’indicateur « Nombre d’opérations collectives portées par INRAE mobilisant une expertise scientifique en appui aux politiques publiques ». Il traduit le rôle d’entraînement que doit jouer INRAE pour mobiliser la communauté scientifique, de façon structurée, sur des thèmes majeurs pour les politiques publiques et notamment celles portées par le ministère chargé de l’agriculture. Ce rôle est assumé par INRAE qui a créé une direction générale déléguée à l’expertise et à l’appui aux politiques publiques. Il est complémentaire d’une mobilisation d’INRAE pour l’innovation en partenariat avec les acteurs socio-économiques.
 
@@ -15489,14 +15087,12 @@ Trois nouvelles opérations sont en démarrage et seront mises en œuvre en 2023
 Un ensemble de 10 dispositifs pérennes en appui aux politiques publiques fait l’objet d’un suivi stratégique partagé par le ministère chargé de l’agriculture et INRAE. Un onzième dispositif pérenne sur la dérive de pulvérisation a été validé en 2022. Il s’appuie sur la convention signée en septembre 2021 avec la direction générale de l’alimentation du ministère chargé de l’agriculture (DGAL) relative à l’expertise des techniques et moyens permettant de diminuer la dérive de pulvérisation des produits phytopharmaceutiques. Les travaux se poursuivent sur d’autres missions candidates à des dispositifs pérennes comme les ressources génétiques forestières, AgroSyst (le système d’information des fermes DEPHY), la conservation des ressources génétiques végétales…
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement supérieur et recherche agricoles Programme n° 142 427 -->
 
 De tels dispositifs portés par INRAE existent également avec le ministère chargé de l’environnement : risques naturels (outils de prévision des inondations, appui méthodologique aux programmes d’actions et de prévention des inondations (PAPI), enquête permanente sur les avalanches (EPA), cartographie de la localisation des phénomènes d’avalanches (CLPA), appui technique aux services de contrôle des ouvrages hydrauliques), gestion durable des sols (avec le ministère chargé de l’agriculture), etc..
 
 Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diversité des actions d’appui aux politiques publiques conduites dans les unités de recherche d’INRAE mais seulement de celles directement coordonnées par la direction générale d’INRAE et ayant une dimension collective. Il ne rend pas compte non plus de l’appréciation des pouvoirs publics commanditaires sur l’adéquation de l’appui apporté par rapport aux besoins.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Enseignement supérieur et recherche agricoles Programme n° 142 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -15529,7 +15125,6 @@ Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diver
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Enseignement supérieur et recherche agricoles Programme n° 142 429 -->
 
 <!-- tableau id=p429-t226 pages=429 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -15592,10 +15187,8 @@ Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diver
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Enseignement supérieur et recherche agricoles Programme n° 142 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Enseignement supérieur et recherche agricoles Programme n° 142 431 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -15632,7 +15225,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -15674,7 +15266,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2023 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 433 -->
 
 Le projet de loi de finances 2023 prévoit plusieurs mesures de transfert concernant des crédits de titre 2 et des crédits hors titre 2.
 
@@ -15717,7 +15308,6 @@ Les mesures de transfert des crédits hors titre 2 concernent :
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLF 2023 -->
 
 Le projet de loi de finances pour 2023 prévoit un schéma d’emplois de +8 ETP destinés à renforcer l’encadrement pédagogique au sein des écoles nationales vétérinaires.
 
@@ -15761,7 +15351,6 @@ La catégorie « opérateurs » correspond aux établissements d’enseignemen
 La catégorie « Autres » correspond également à des personnels affectés dans les établissements d’enseignement supérieur agricole et de recherche mais qui ne sont pas imputés dans leurs dotations. Il s’agit notamment des chefs de projets et des doctorants en « formation complémentaire par la recherche » (FCPR).
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2023 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 435 -->
 
 <!-- tableau id=p435-t136 pages=435 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -15814,7 +15403,6 @@ Les effectifs du programme sont gérés par des agents rattachés au programme 2
 Il est prévu un versement d’allocations d’aide au retour à l’emploi (ARE) à hauteur de 0,5 M€ pour environ 80 bénéficiaires.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p436-t150 pages=436 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -15862,7 +15450,6 @@ Le glissement vieillesse technicité (GVT) positif est estimé à 3,90 M€ (co
 Les mesures de restructuration (1,38 M€) intègrent notamment l’impact de l’accompagnement des restructurations des établissements d’enseignement supérieur agricole, notamment AgroParisTech et l’Institut Agro.
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2023 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 437 -->
 
 <!-- tableau id=p437-t136 pages=437 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -15891,7 +15478,6 @@ Les mesures de restructuration (1,38 M€) intègrent notamment l’impact de l
 Au delà de ces mesures, la MASA mettra en œuvre, au profit des agents de son périmètre, les dispositions de la loi de programmation de la recherche (LPR). A ce titre, le nouveau régime indemnitaire des personnels enseignants et chercheurs (RIPEC) entre en vigueur en 2022 avec un transfert depuis le MESRI des crédits afférents.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -15916,7 +15502,6 @@ Au delà de ces mesures, la MASA mettra en œuvre, au profit des agents de son p
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2023 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 439 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -15954,7 +15539,6 @@ Pour le programme 142, les seuls engagements non couverts par des paiements corr
 La répartition des engagements non couverts entre ces deux ensembles dépendra du calendrier de mise en œuvre des CPER 2021/2027.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -16004,7 +15588,6 @@ Les dix établissements publics de l’enseignement supérieur agricole font l�
 En 2021-2022, les effectifs d’étudiants dans les cursus de référence des établissements publics de l’enseignement supérieur agricole étaient de 5 275 ingénieurs, 3 274 vétérinaires et 240 paysagistes (soit un total de 8 789 étudiants, alternants et élèves fonctionnaires). Les effectifs en cursus d’ingénieurs et de vétérinaires dans ces établissements ont augmenté de +16 % entre la rentrée 2015 et la rentrée 2021, les effectifs étudiants des quatre écoles nationales vétérinaires ont augmenté de plus de 35 % en dix ans.
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2023 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 441 -->
 
 Ces établissements assurent par ailleurs d’autres cursus de formation (licence pro, master, doctorat, mastère spécialisé, diplôme national d’œnologue (DNO), etc.), suivis par plus de 2 100 individus au cours de la même année scolaire.
 
@@ -16047,7 +15630,6 @@ Chaque établissement met en œuvre des actions de médecine préventive et d’
 Les crédits budgétés sont calculés sur la base d’environ 10 000 étudiants, soit 25,25 € par étudiant.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLF 2023 -->
 
 ##### TRANSFERTS AUX MÉNAGES AE : 38 065 514 € CP : 38 065 514 €
 
@@ -16084,7 +15666,6 @@ Les effectifs dans les établissements d’enseignement supérieur sous contrat 
 À compter de la rentrée 2022, le ministère a autorisé, par agrément sur la base des articles R.  813-70-2 et R. 813-70-3 du code rural et de la pêche maritime, l’école vétérinaire UniLaSalle de Rouen (école vétérinaire privée d’intérêt général) pour des promotions de 120 étudiants.
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2023 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 443 -->
 
 ##### Centre international des hautes études agronomiques méditerranéennes : AE : 2 997 662 € CP : 2 997 662 €
 
@@ -16122,7 +15703,6 @@ Dans le cadre du contrat de plan État-région 2021-2027, le programme 142 pours
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p444-t156 pages=444 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16165,7 +15745,6 @@ Il est prévu une subvention à l’Association de coordination technique agrico
 Dans le cadre de la nouvelle contractualisation entre l’État et les régions, la dotation permettra le soutien au financement d’une vingtaine de bourses de thèses.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2023 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 445 -->
 
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS AE : 4 235 523 € CP : 4 235 523 €
 
@@ -16182,7 +15761,6 @@ Ils permettent :
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance du présent programme budgétaire.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -16225,7 +15803,6 @@ Des éléments de justification complémentaires figurent dans la partie « Op�
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2023 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 447 -->
 
 <!-- tableau id=p447-t140 pages=447 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -16245,7 +15822,6 @@ Des éléments de justification complémentaires figurent dans la partie « Op�
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -16266,7 +15842,6 @@ Le ministère de l’Agriculture et de la Souveraineté alimentaire souhaite rat
 L’ACTA et l’ACTIA animent les réseaux, respectivement des instituts techniques agricole et des instituts techniques agro-industriels dans l’implémentation opérationnelle du nouveau programme de développement agricole et rural. En particulier, l’ACTA est sollicitée pour la mise en œuvre du processus de qualification des instituts techniques agricole arrivant à échéance en 2023 et l’ACTIA, par la mise en œuvre de son COP, renforce, entre autres, la pertinence et l’efficience de son réseau comme le réseau de référence en recherche technologique agro-alimentaire et réaffirme sa spécificité dans l’écosystème de l’innovation.
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2023 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 449 -->
 
 <!-- tableau id=p449-t150 pages=449 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -16313,7 +15888,6 @@ L’écart entre la subvention pour charges de service public inscrite dans le t
 (1) LFI et LFR le cas échéant
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR Ecoles d'enseignement supérieur agricole et vétérinaire
 
@@ -16356,7 +15930,6 @@ Les établissements d’enseignement supérieur agricole publics, énumérés à
 Les établissements publics d’enseignement supérieur sont principalement financés par l’action 01 « Enseignement supérieur » du programme 142. Cette action permet de soutenir leur fonctionnement ainsi que leurs investissements. Par ailleurs, les établissements bénéficient de subventions destinées à favoriser la formation des étudiants par la recherche : ces financements sont attribués à des unités de recherche, soit relevant en propre des établissements, soit associées à des organismes de recherche, formant ainsi des unités mixtes de recherche (UMR). Ces subventions sont inscrites sur l’action 2 « Développement et transfert de technologie ».
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2023 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 451 -->
 
 <!-- tableau id=p451-t178 pages=451 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -16404,7 +15977,6 @@ Les transferts comportent le fonds d’aide d’urgence et la compensation de l�
 Les crédits issus de ce programme correspondent aux actions mises en œuvre, dans le cadre du dispositif national d’appui (DNA) à l’enseignement agricole, par des établissements publics de l’enseignement supérieur agricole.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLF 2023 -->
 
 - S’agissant du programme 206 :
 

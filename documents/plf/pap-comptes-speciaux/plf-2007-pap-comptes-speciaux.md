@@ -281,7 +281,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 RECETTES ET CRÉDITS Comptes spéciaux 15 -->
 
 ## RÉCAPITULATIONS
 
@@ -314,7 +313,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Comptes spéciaux RECETTES ET CRÉDITS PLF 2007 -->
 
 ## RECETTES ET CRÉDITS DES COMPTES SPÉCIAUX POUR 2007 AYANT LEUR CONTREPARTIE AU BUDGET GÉNÉRAL
 
@@ -359,7 +357,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Recettes résultant de versements du budget général. 2 Dépenses ayant pour objet des remboursements au budget général.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 COMPTES D’AFFECTATION SPÉCIALE Comptes spéciaux 19 -->
 
 ## COMPTES D’AFFECTATION SPÉCIALE
 
@@ -387,7 +384,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 (+ : excédent ;   - : charge)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 CINÉMA, AUDIOVISUEL ET EXPRESSION RADIOPHONIQUE LOCALE Comptes spéciaux 21 -->
 
 ## CINÉMA, AUDIOVISUEL ET EXPRESSION RADIOPHONIQUE LOCALE
 
@@ -408,7 +404,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 :
 - article 50 : création du compte-mission intitulé « Cinéma, audiovisuel et expression radiophonique locale ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Comptes spéciaux CINÉMA, AUDIOVISUEL ET EXPRESSION RADIOPHONIQUE LOCALE PLF 2007 -->
 
 Objet : Ce compte d’affectation spéciale est composé de trois sections :
 
@@ -447,7 +442,6 @@ La dernière section retrace principalement :
 - en dépenses : les subventions octroyées par le Fonds de soutien à l’expression radiophonique (FSER), au titre du programme « Soutien à l’expression radiophonique locale ».
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 CINÉMA, AUDIOVISUEL ET EXPRESSION RADIOPHONIQUE LOCALE RECETTES ET CRÉDITS 23 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -470,7 +464,6 @@ La dernière section retrace principalement :
 (+ : excédent ;   - : charge)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 CINÉMA, AUDIOVISUEL ET EXPRESSION RADIOPHONIQUE LOCALE RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p024-t233 pages=24 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
@@ -515,7 +508,6 @@ Les recettes prévues pour 2007, comparées à celles de 2006, sont en progressi
 Le barème de la taxe sur la publicité radiophonique et télévisée a conduit à un montant de recettes effectives en exécution 2005 de 24,1 millions €. C’est sur cette base que le montant prévisionnel pour 2007 a été ajusté.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 CINÉMA, AUDIOVISUEL ET EXPRESSION RADIOPHONIQUE LOCALE RECETTES ET CRÉDITS 25 -->
 
 <!-- tableau id=p025-t233 pages=25 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
@@ -541,7 +533,6 @@ Le barème de la taxe sur la publicité radiophonique et télévisée a conduit 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 CINÉMA, AUDIOVISUEL ET EXPRESSION RADIOPHONIQUE LOCALE RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p026-t233 pages=26 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
@@ -563,7 +554,6 @@ Le barème de la taxe sur la publicité radiophonique et télévisée a conduit 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 Industries cinématographiques Programme n° 711 29 -->
 
 ## PROGRAMME 711 : INDUSTRIES CINÉMATOGRAPHIQUES
 
@@ -578,7 +568,6 @@ Le barème de la taxe sur la publicité radiophonique et télévisée a conduit 
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Industries cinématographiques Programme n° 711 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -613,7 +602,6 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 - continuer à défendre et à promouvoir le système français de soutien au cinéma dans les enceintes européennes et internationales, grâce, d’une part au travail de concertation avec les administrations et organismes en charge du soutien et de la promotion du cinéma dans les autres pays européens, d’autre part à la poursuite des discussions avec les services de la Commission européenne.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 711 Industries cinématographiques 31 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -638,7 +626,6 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 - INDICATEUR 5.1 : Part de marché des films français édités sur support vidéo - INDICATEUR 5.2 : Recettes générées par les films vidéo rapportées aux recettes en salle générées par les mêmes films, et comparaison avec les films américains
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Industries cinématographiques Programme n° 711 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -669,7 +656,6 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 711 Industries cinématographiques 33 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -698,7 +684,6 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Industries cinématographiques Programme n° 711 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -713,7 +698,6 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 711 Industries cinématographiques 35 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -731,7 +715,6 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 [^3]: 3 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Industries cinématographiques Programme n° 711 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -758,7 +741,6 @@ Action n°03 (35,81%)
 Action n°04 (4,80%)
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 711 Industries cinématographiques 37 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -789,7 +771,6 @@ Environnement : Le CNC intervient en coopération avec les autres bailleurs publ
 Son action s’inscrit par ailleurs dans le cadre d’une concertation très étroite avec l’ensemble des professionnels du cinéma. C’est ainsi, par exemple, que les décisions d’attribution des aides sélectives sont prises sur avis de commissions composées de représentants des secteurs concernés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Industries cinématographiques Programme n° 711 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Pilotage et acteurs : Le directeur général du CNC est le responsable du programme. Dans l’exercice de certaines des missions relevant de ce programme, le CNC s’appuie sur le réseau des conseillers cinéma et audiovisuel des DRAC (directions régionales à l’action culturelle), dont les rémunérations sont imputées sur le programme de la mission « Culture » intitulé « Transmission des savoirs et démocratisation de la culture ». Ces conseillers dans les DRAC sont les interlocuteurs privilégiés des collectivités territoriales, dont l’implication dans le champ de la production cinématographique va croissante. Les crédits du compte d’affectation spéciale ne font cependant l’objet d’aucune déconcentration.
 
@@ -804,7 +785,6 @@ ACTION n° 03 : Diffusion
 ACTION n° 04 : Fonction support
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 711 Industries cinématographiques 39 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -833,7 +813,6 @@ Mécanismes de financement privilégiés : L’Institut pour le financement du c
 Outre les interventions financières directes, le soutien à l’économie du cinéma passe également par une politique d’incitation fiscale dont les deux instruments sont les SOFICA, sociétés d’investissement qui collectent des fonds auprès des particuliers pour les investir dans la production cinématographique et audiovisuelle, et le crédit d’impôt cinéma, mécanisme d’incitation à la relocalisation en France des dépenses en faveur des sociétés de production, institué en 2004.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Industries cinématographiques Programme n° 711 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 02 Distribution et promotion
 
@@ -862,7 +841,6 @@ Parallèlement à ce soutien automatique, la politique d’aide sélective vise 
 Soutien au secteur de la vidéo : Pour la première fois depuis 1986, le secteur de l’édition vidéo enregistre une baisse de son chiffre d’affaires, qui atteint 1,9 milliard € en 2005 (-9 % par rapport à 2004). Ces résultats traduisent, pour partie, l’arrivée à maturité d’un marché qui a connu une très forte croissance depuis l’arrivée du DVD en 1997.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 711 Industries cinématographiques 41 -->
 
 Ce secteur bénéficie de mécanismes de soutien financier similaires à ceux accordés aux autres acteurs de la filière cinématographique. L’aide financière à l’édition de vidéogrammes (DVD) est attribuée aux entreprises d’édition vidéo assujetties à la taxe sur les ventes et les locations de vidéogrammes, dont l’assiette a été élargie le 1er juillet 2003. Elle est accordée sous deux formes : le soutien automatique destiné aux éditeurs qui commercialisent des films français agréés et sortis en salle depuis moins de six ans, et le soutien sélectif, accordé sur avis d’une commission, qui encourage l’édition de programmes à caractère culturel.
 
@@ -879,7 +857,6 @@ Leur taux s’est élevé à 4,6 % en 2006. En 2007, il passe à 4,8 %, afin de 
 Les frais de gestion (des deux sections confondues) représentent environ 60 % des recettes de fonctionnement du CNC.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -912,7 +889,6 @@ Précision méthodologique : part de marché en recettes. Source des données : 
 Explications : ces données portent sur les films français au sens de l’agrément du CNC. Le CNC finance à hauteur de 75 % l’association UNIFRANCE qui a pour objet la promotion des films français sur les marchés étrangers. Source des données : UNIFRANCE.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 43 -->
 
 <!-- tableau id=p043-t176 pages=43 -->
 - **Titre** : INDICATEUR 1.3 : Part des films français parmi les films montrés dans les principaux festivals internationaux
@@ -933,7 +909,6 @@ Le soutien au renouvellement de la création est un gage de qualité de la produ
 - le soutien au film de court métrage : ce genre constitue un vecteur privilégié dans toutes les démarches d’expérimentation cinématographique ; il est le support à partir duquel les auteurs peuvent essayer de nouvelles écritures et de nouvelles techniques et constitue ainsi un gage d’avenir pour le cinéma ; la vitalité du court-métrage est liée au nombre de films produits chaque année mais aussi et surtout à la diversité des œuvres créées ; il semble à cet égard nécessaire de contribuer au rééquilibrage de la part des différents genres dans la production de court métrage, au profit des œuvres ne relevant pas de la catégorie de la fiction (indicateur n° 3).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p044-t182 pages=44 -->
 - **Titre** : INDICATEUR 2.1 : Part des premiers et deuxièmes films parmi l’ensemble des films ayant fait l’objet d’un avis favorable au titre de l’avance sur recettes avant réalisation
@@ -970,7 +945,6 @@ Explications : les festivals retenus sont ceux de Cannes, Berlin, Venise, Locarn
 Explications : les aides retenues sont les suivantes : l’aide avant réalisation, en direction des auteurs ; l’aide au programme d’entreprise de production, dont l’objectif est l’accompagnement de la croissance des entreprises les plus expérimentées et les plus dynamiques du secteur ; l’aide après réalisation, dite « prix de qualité », dont l’objectif est de primer des films de qualité qui n’ont pas bénéficié des deux aides aux projets précédentes et de récompenser ainsi la prise de risque du producteur. Source des données : CNC : Direction de la création, des territoires et des publics.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 45 -->
 
 ## OBJECTIF n°3 : Contribuer à une répartition de l’offre cinématographique équilibrée sur l’ensemble du territoire (du point de vue du citoyen et du contribuable)
 
@@ -1003,7 +977,6 @@ Source des données : CNC : Direction du cinéma : Service des études, des stat
 Explication : le seuil de population retenu (30 000 habitants) correspond à l’un des seuils du dispositif d’aide sélective (qui revêt un caractère dégressif). Source des données : CNC : Direction du cinéma.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n°4 : Favoriser l’attractivité du territoire national et l’implication des collectivités territoriales (du point de vue du citoyen et du contribuable)
 
@@ -1030,7 +1003,6 @@ L’indicateur n° 2 vise à évaluer l’impact de ces mesures sur la part des 
 Explication : les données sont établies à partir des informations fournies par les producteurs lors de la demande d’agrément de production définitif (établie après réalisation). Source de données : CNC : Direction du cinéma.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 47 -->
 
 <!-- tableau id=p047-t190 pages=47 -->
 - **Titre** : INDICATEUR 4.2 : Part des dépenses effectuées en France, sur l’ensemble des dépenses réalisées, pour les oeuvres ayant bénéficié du crédit d’impôt cinéma
@@ -1059,7 +1031,6 @@ Le marché de la vidéo, après un développement rapide lié à l’explosion r
 S'agissant de la vidéo à la demande, l'incitation au développement d'une offre légale prend la forme de la régulation et de la concertation professionnelle. Depuis la signature, sous l'égide du CNC, d'un accord sur la vidéo à la demande en décembre 2005, un comité de suivi se réunit tous les trimestres au CNC afin de suivre le développement de l'offre et de sa diversité.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p048-t170 pages=48 -->
 - **Titre** : INDICATEUR 5.1 : Part de marché des films français édités sur support vidéo
@@ -1083,7 +1054,6 @@ Source des données : Observatoire vidéo GFK ; CNC : Service des études, des s
 Source des données : CNC : Service des études, des statistiques et de la prospective.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 49 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1100,7 +1070,6 @@ Source des données : CNC : Service des études, des statistiques et de la prosp
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1146,7 +1115,6 @@ Enfin, le soutien sélectif s’adresse aux industries techniques qui, par les �
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 51 -->
 
 3°/  à l’abondement de fonds dotés par les collectivités territoriales, destinés à financer la production de films de long métrage et des aides à la création ; les règles régissant ces fonds imposent un rapport minimum de 1 € de financement de l’État pour 2 € des collectivités territoriales, dans un plafond, pour la contribution de l’État, de 1 million €.
 
@@ -1198,7 +1166,6 @@ Le montant des crédits destinés à ces soutiens automatiques s’élève à 19
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLF -->
 
 3°/  aux aides sélectives aux entreprises exportatrices, destinées à soutenir l’édition de supports utiles à la prospection internationale, le sous-titrage et le doublage de films français destinés à la vente aux télévisions étrangères, ainsi que la distribution d’œuvres dans les salles de cinéma. Ces aides concernent environ 340 œuvres.
 
@@ -1244,7 +1211,6 @@ Le montant des crédits destinés à ces soutiens automatiques s’élève à 19
 Le soutien du secteur de l’exploitation et de l’édition vidéographique opéré au moyen de ces crédits intéresse :
 
 <!-- p. 53 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 53 -->
 
 1°/  les aides automatiques à l’exploitation : la dotation budgétaire s’élève à 58,1 millions €. Ce montant résulte de l’application d’un barème, qui, compte tenu du nombre de salles par établissement, fait correspondre au produit des taxes collectées le montant des aides générées. Il résulte également d’hypothèses économiques sur la fréquentation globale des films en salles et la structure du parc de salles.
 
@@ -1292,7 +1258,6 @@ Bénéficiaires : Montant global : Entreprises pour le tirage de copies et assoc
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLF -->
 
 Les crédits de fonctionnement courant du CNC couvrent les charges liées à la gestion du soutien aux industries cinématographiques et audiovisuelles, ainsi qu’à l’accomplissement par l’établissement de la mission de règlementation du secteur. Ils représentent environ 7 % de ses ressources totales.
 
@@ -1311,7 +1276,6 @@ Le futur transfert au CNC du recouvrement de la taxe sur le prix des entrées au
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 Industries audiovisuelles Programme n° 712 57 -->
 
 ## PROGRAMME 712 : INDUSTRIES AUDIOVISUELLES
 
@@ -1326,7 +1290,6 @@ Le futur transfert au CNC du recouvrement de la taxe sur le prix des entrées au
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Industries audiovisuelles Programme n° 712 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1371,7 +1334,6 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 - INDICATEUR 3.1 : Part du temps de tournage réalisé en France
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 712 Industries audiovisuelles 59 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -1402,7 +1364,6 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1431,7 +1392,6 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 712 Industries audiovisuelles 61 -->
 
 <!-- tableau id=p061-t237 pages=61 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1446,7 +1406,6 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES4
 
@@ -1472,7 +1431,6 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 [^4]: 4 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 712 Industries audiovisuelles 63 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1499,7 +1457,6 @@ Action n°03 (0,72%)
 Action n°04 (4,80%)
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Industries audiovisuelles Programme n° 712 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1538,7 +1495,6 @@ ACTION n° 03 : Soutien aux industries techniques
 ACTION n° 04 : Fonction support
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 712 Industries audiovisuelles 65 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -1567,7 +1523,6 @@ Mécanismes de financement privilégiés : Comme dans le secteur du cinéma, l�
 Outre les interventions financières directes, le soutien à l’économie de l’audiovisuel passe également par une politique d’incitation fiscale comme le soutien au cinéma. Deux instruments, les SOFICA, sociétés d’investissement qui collectent des fonds auprès des particuliers pour les investir dans la production, et le crédit d’impôt audiovisuel sont des mécanismes d’incitation à l’investissement dans la production de programmes audiovisuels en France.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Industries audiovisuelles Programme n° 712 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 02 Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers
 
@@ -1596,7 +1551,6 @@ Leur taux s’est élevé à 4,6 % en 2006. En 2007, il passe à 4,8 %, afin de 
 Les frais de gestion (des deux sections confondues) représentent environ 60 % des recettes de fonctionnement du CNC.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 712 Industries audiovisuelles 67 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1627,7 +1581,6 @@ Source des données : CNC : Direction de l’audiovisuel / Service des études, 
 Source des données : CNC : Service des études, des statistiques et de la prospective (étude CNC-TVFI).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Industries audiovisuelles Programme n° 712 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n°2 : Enrichir l’offre de programmes et soutenir l’innovation audiovisuelle (du point de vue du citoyen et du contribuable)
 
@@ -1656,7 +1609,6 @@ Source des données : CNC : Direction de l’audiovisuel / Service des études, 
 Sources des données : CNC : Direction de l’audiovisuel / Service des études, des statistiques et de la prospective. Explications : sont retenus dans le calcul de l’indicateur les genres dont le CNC souhaite voir le poids relatif augmenter dans la production aidée totale.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 712 Industries audiovisuelles 69 -->
 
 ## OBJECTIF n°3 : Favoriser l’attractivité du territoire national (du point de vue du contribuable)
 
@@ -1681,7 +1633,6 @@ L’indicateur n° 1, qui rend compte du nombre de jours de tournages réalisés
 Explication : les données sont établies à partir des informations fournies par les producteurs lors de l’« autorisation définitive », après livraison de l’œuvre. Source de données : CNC : Direction de l’audiovisuel.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1698,7 +1649,6 @@ Explication : les données sont établies à partir des informations fournies pa
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 71 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1744,7 +1694,6 @@ Enfin, des « subventions de réinvestissement complémentaire » peuvent être 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLF -->
 
 3°/  abondement de fonds dotés par les collectivités territoriales, destinés à financer la production audiovisuelle ; les règles régissant ces fonds imposent un rapport minimum de 1 € de financement de l’État pour 2 € des collectivités territoriales, dans un plafond, pour la contribution de l’État, de 1 million €.
 
@@ -1794,7 +1743,6 @@ Ces crédits sont destinés :
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 73 -->
 
 <!-- tableau id=p073-t196 pages=73 -->
 - **Titre** : ACTION n° 03 : Soutien aux industries techniques
@@ -1824,7 +1772,6 @@ La totalité des crédits concernés sont des crédits d’intervention destiné
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p074-t196 pages=74 -->
 - **Titre** : ACTION n° 04 : Fonction support
@@ -1854,7 +1801,6 @@ En 2006, la charge de gestion de l’établissement a représenté 7 % des dépe
 Le futur transfert au CNC du recouvrement de la taxe sur le prix des entrées aux séances de cinéma, auparavant assuré par la Direction générale des impôts, nécessite un relèvement exceptionnel du taux des frais de gestion prélevés sur le compte de soutien, qui passe de 4,6 % à 4,8 %, afin de financer les coûts générés par cette nouvelle mission, notamment les équipements et développements applicatifs. Les dépenses de fonctionnement courant représenteront alors 7,1 % de la totalité des dépenses de l’établissement.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 75 -->
 
 <!-- tableau id=p075-t268 pages=75 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -1865,7 +1811,6 @@ Le futur transfert au CNC du recouvrement de la taxe sur le prix des entrées au
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2007 Soutien à l’expression radiophonique locale Programme n° 713 77 -->
 
 ## PROGRAMME 713 : SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE
 
@@ -1880,7 +1825,6 @@ Le futur transfert au CNC du recouvrement de la taxe sur le prix des entrées au
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Soutien à l’expression radiophonique locale Programme n° 713 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1913,7 +1857,6 @@ Parallèlement, la mise en œuvre de télé-procédures apportera au FSER un fon
 - INDICATEUR 2.1 : Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2007 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 713 79 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -1940,7 +1883,6 @@ Parallèlement, la mise en œuvre de télé-procédures apportera au FSER un fon
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Soutien à l’expression radiophonique locale Programme n° 713 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1965,7 +1907,6 @@ Parallèlement, la mise en œuvre de télé-procédures apportera au FSER un fon
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2007 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 713 81 -->
 
 <!-- tableau id=p081-t237 pages=81 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1980,7 +1921,6 @@ Parallèlement, la mise en œuvre de télé-procédures apportera au FSER un fon
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Soutien à l’expression radiophonique locale Programme n° 713 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2001,7 +1941,6 @@ Action n°01 (99,60%)
 Action n°02 (0,40%)
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 713 Soutien à l’expression radiophonique locale 83 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2014,7 +1953,6 @@ Finalités : L’aide aux radios associatives, prévue à l’article 80 de la l
 - les subventions de fonctionnement : jusqu’en 2006, une subvention de fonctionnement était versée chaque année aux radios remplissant les critères d’éligibilité du FSER. En outre, cette subvention pouvait être majorée dans la limite de 60 % de son montant, en fonction des efforts faits par la radio en matière de formation professionnelle, d’actions éducatives et culturelles, de projet radiophonique collectif, de diversification de ses ressources, de communication sociale de proximité et d'intégration. En 2005, 567 radios ont obtenu une subvention de fonctionnement, dont 74 % ont vu leur subvention majorée. Le décret du 25 août 2006 crée deux aides ayant le caractère de subvention de fonctionnement. La subvention d’exploitation, dont l’attribution annuelle revêt un caractère automatique, est déterminée selon un barème fixé par arrêté conjoint des ministres chargés de la communication et du budget. La subvention sélective à l’action radiophonique, attribuée par le ministre chargé de la communication sur proposition d’une commission consultative, a pour objet de soutenir les services de radio qui ont réalisé des actions particulières dans un certain nombre de domaines tels que l’emploi, l’intégration, la lutte contre les discriminations, la culture et l’éducation. Le barème de cette subvention est fixé par arrêté conjoint des ministres chargés de la communication et du budget. Elle représente au plus 25 % du total des subventions de fonctionnement. Au regard des différentes subventions distribuées, l’objectif poursuivi dans le cadre du programme de soutien à l’expression radiophonique locale est de contribuer à la pérennité d’un secteur radiophonique de proximité non concurrentiel qui participe au pluralisme, à l’équilibre du paysage radiophonique français et au maintien du lien social.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Soutien à l’expression radiophonique locale Programme n° 713 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -2023,7 +1961,6 @@ ACTION n° 01 : Soutien à l’expression radiophonique locale
 ACTION n° 02 : Fonction support
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 713 Soutien à l’expression radiophonique locale 85 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -2038,7 +1975,6 @@ Cette action constitue la quasi-totalité du périmètre du programme. La prése
 Cette action correspond aux dépenses de fonctionnement du FSER, principalement les remboursements des frais de déplacement des membres de la commission consultative chargée, à l’issue de ses délibérations, de proposer au ministre chargé de la communication, l’attribution de la subvention sélective.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Soutien à l’expression radiophonique locale Programme n° 713 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2067,7 +2003,6 @@ Précisions méthodologiques : jusqu’en 2006 inclus, l’indicateur représent
 Précisions méthodologiques : jusqu’en 2006 inclus, l’indicateur est calculé en rapportant le montant total des majorations attribuées sur le montant total des subventions de fonctionnement du FSER. A partir de 2007, il est calculé en rapportant le montant total des subventions sélectives à l’action radiophonique sur le montant total des subventions de fonctionnement du FSER. Source des données : DDM, secrétariat général du FSER
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 713 Soutien à l’expression radiophonique locale 87 -->
 
 ## OBJECTIF n°2 : Diversifier les ressources des radios locales associatives (du point de vue du contribuable)
 
@@ -2084,7 +2019,6 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 Précisions méthodologiques : l’indicateur est calculé en rapportant le montant du chiffre d’affaires hors subventions du FSER sur le montant total du chiffre d’affaires. Source des données : DDM, secrétariat général du FSER
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Soutien à l’expression radiophonique locale Programme n° 713 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2099,7 +2033,6 @@ Précisions méthodologiques : l’indicateur est calculé en rapportant le mont
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 713 Soutien à l’expression radiophonique locale 89 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2137,7 +2070,6 @@ L’origine des recettes des radios est très variable :
 - Les autres ressources dont bénéficient les radios de catégorie A proviennent des aides à l’emploi versées pour le compte de l’État par le CNASEA (principal bailleur public après le FSER), du Fonds d’action et de soutien pour l’intégration et la lutte contre les discriminations (FASILD), désormais intégré dans l’Agence nationale pour la cohésion sociale et l’égalité des chances (ANCSEC), des subventions des collectivités locales, du produit de certaines activités radiophoniques ou non radiophoniques, des cotisations et des dons. La part des dons des communautés ou institutions religieuses est parfois considérable pour les radios confessionnelles.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Soutien à l’expression radiophonique locale Programme n° 713 JUSTIFICATION AU PREMIER EURO PLF -->
 
 Au titre de l’année 2005, le montant des engagements de subventions du FSER en faveur des radios locales associatives s’élève à 24,2 M€, contre 24,7 M€ en 2004 :
 
@@ -2173,7 +2105,6 @@ Les frais de déplacement des membres de la commission qui délibèrent sur les 
 Par ailleurs, les dépenses de fonctionnement peuvent couvrir des frais d’études ou de fournitures courantes.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 713 Soutien à l’expression radiophonique locale 91 -->
 
 <!-- tableau id=p091-t237 pages=91 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -2184,7 +2115,6 @@ Par ailleurs, les dépenses de fonctionnement peuvent couvrir des frais d’étu
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2007 CONTRÔLE ET SANCTION AUTOMATISÉS DES INFRACTIONS AU CODE DE LA ROUTE Comptes spéciaux 93 -->
 
 ## CONTRÔLE ET SANCTION AUTOMATISÉS DES INFRACTIONS AU CODE DE LA ROUTE
 
@@ -2197,7 +2127,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 - en dépenses : les coûts relatifs à la conception, à l’entretien, à la maintenance, à l’exploitation et au développement de systèmes automatiques de contrôle et sanction, y compris les frais d’impression, de personnalisation, de routage et d’expédition des lettres relatives à l’information des contrevenants sur les points dont ils disposent sur leur permis de conduire et des lettres relatives à la restitution de points y afférents, ainsi que les dépenses d’investissement au titre de la modernisation du fichier national du permis de conduire.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 CONTRÔLE ET SANCTION AUTOMATISÉS DES INFRACTIONS AU CODE DE LA ROUTE RECETTES ET CRÉDITS PLF 2007 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -2217,7 +2146,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 (+ : excédent ;   - : charge)
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2007 CONTRÔLE ET SANCTION AUTOMATISÉS DES INFRACTIONS AU CODE DE LA ROUTE RECETTES ET CRÉDITS 95 -->
 
 <!-- tableau id=p095-t233 pages=95 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
@@ -2234,7 +2162,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 Le produit des amendes résultant des infractions au code la route, perçu par la voie des systèmes automatisés de contrôle-sanction, est affecté, à hauteur de 60 %, dans la limite de 140 millions €, au compte « Contrôle et sanction automatisés des infractions au code la route », pour le financement des dépenses des deux programmes inscrits au compte.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 CONTRÔLE ET SANCTION AUTOMATISÉS DES INFRACTIONS AU CODE DE LA ROUTE RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p096-t233 pages=96 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -2249,7 +2176,6 @@ Le produit des amendes résultant des infractions au code la route, perçu par l
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2007 CONTRÔLE ET SANCTION AUTOMATISÉS DES INFRACTIONS AU CODE DE LA ROUTE RECETTES ET CRÉDITS 97 -->
 
 <!-- tableau id=p097-t233 pages=97 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -2266,7 +2192,6 @@ Le produit des amendes résultant des infractions au code la route, perçu par l
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2007 Programme n° 751 Radars 99 -->
 
 ## PROGRAMME 751 : RADARS
 
@@ -2281,7 +2206,6 @@ Le produit des amendes résultant des infractions au code la route, perçu par l
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2318,7 +2242,6 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 - INDICATEUR 1.1 : Évolution des vitesses moyennes - INDICATEUR 1.2 : Évolution des excès de vitesse de plus de 30 km/h et de plus le 40 km/h - INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashs des radars - INDICATEUR 1.4 : Dépense moyenne relative à la gestion d’un radar
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 751 Radars 101 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -2343,7 +2266,6 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Radars Programme n° 751 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2368,7 +2290,6 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 751 Radars 103 -->
 
 <!-- tableau id=p103-t237 pages=103 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2385,7 +2306,6 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Radars Programme n° 751 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2399,7 +2319,6 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 751 Radars 105 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2422,7 +2341,6 @@ Le CISR du 6 juillet 2006 a décidé de poursuivre le déploiement du dispositif
 ACTION n° 01 : Radars
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Radars Programme n° 751 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -2435,7 +2353,6 @@ Seule action du programme « Radars », l’action finance l’ensemble de la ch
 - le fonctionnement du dispositif correspondant à l’entretien des équipements (maintenance préventive et curative, réparations liées aux actes de vandalisme) et au fonctionnement du centre national de traitement du contrôle automatisé.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 107 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2480,7 +2397,6 @@ km / h
 A LIAISON A Dégagement RN 2x2 voies (110 km/h) RN 2 ou 3 voies (90km/h) Départementales
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p108-t175 pages=108 -->
 - **Titre** : INDICATEUR 1.2 : Évolution des excès de vitesse de plus de 30 km/h et de plus le 40 km/h
@@ -2518,7 +2434,6 @@ Dépassements > 30 km/h
 Dépassements > 40 km/h
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 109 -->
 
 <!-- tableau id=p109-t186 pages=109 -->
 - **Titre** : INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashs des radars
@@ -2541,7 +2456,6 @@ Source des données : DPICA Précisions méthodologiques : il s’agit de l’é
 Source des données : DPICA. Précisions méthodologiques :Ce calcul reflète une tendance. Les radars sont mis en service progressivement depuis novembre 2003. La base de calcul s’établit dans un rapport entre le montant des dépenses engagées et le nombre de radars installés au 30 septembre de l’année N (pour tenir compte du fait qu’il s’écoule environ 2 mois entre l’installation et la mise en production effective des dispositifs).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2555,7 +2469,6 @@ Source des données : DPICA. Précisions méthodologiques :Ce calcul reflète un
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 111 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2591,7 +2504,6 @@ Radars - 10 M€ sont prévus en AE et CP pour la maintenance préventive et cur
 - 11,2 M€ sont prévus en AE et CP pour le traitement du vandalisme Sur le parc du marché des « 100 » et « 1000 » radars, le vandalisme estimé actuellement à 25 % du parc nécessitera un budget de 8,2 M€ en AE = CP en référence à un coût constaté en 2005 de 8 M€. Sur le parc du nouveau marché des radars 2006, le vandalisme estimé à 3 M€ en AE = CP. Ces coûts sont calculés sur la base d’une estimation du nouveau marché (radars 2006) et sur une baisse du vandalisme, sachant que ces dispositifs auront par ailleurs une garantie d’un an, mais qu’un radar peut avoir besoin de plusieurs maintenances curatives par an.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF -->
 
 Centre National de Traitement (CNT) - 40,8 M€ sont prévus en AE et CP. Centre d’appel : Ce centre d’appel répond aux questions posées par les usagers portant sur les infractions du contrôle automatisé. Un marché de centre d’appel a été conclu fin 2004 avec la société EOS CONTACT CENTER et le montant des consommations fondé sur les chiffres 2005 peut être évalué à 2,8 M€ en AE = C P sur la base d’une moyenne mensuelle de 230 000 €. Affranchissement  pour un montant total de 14 M€ en AE = CP : Le coût de l'affranchissement correspond à l'envoi des avis de contravention en courrier simple, des amendes forfaitaires majorées en courrier recommandé et des lettres types faisant suite à une contestation du contrevenant. La dépense correspond à 4,5 M€ pour 6 mois période qui correspond à la fin du marché des 1000 radars ; 5,5 M€ pour le reste de l'année (un nouveau marché est en cours d'élaboration). Le coût de l’affranchissement est proportionnel au nombre de radars installés et d’avis de contravention. Le coût de l’extension du dispositif en 2007 (déploiement de 500 radars supplémentaires) est estimé à 4 M€ en AE et CP. Il prend en compte les modifications contenues dans l’avenant n° 11 du marché des 1 000 radars, qui crée une vingtaine de lignes d’affranchissement pour tenir compte des tous les tarifs postaux en vigueur dans la mesure où depuis l’origine du marché le contenu des envois qui avait été standardisé, tend à se personnaliser en fonction des demandes des usagers (photos, déclaration d’un tiers conducteur, lettres de réclamations, transmission de dossiers papier aux OMP (officier du ministère public) locaux). La création des lignes supplémentaires s’élève à 0,2 M€ et le courrier courant va évoluer proportionnellement au nombre de nouveaux radars implantés. En outre le courrier international consécutif aux accords bilatéraux avec trois pays va accroître le coût du poste affranchissement (par exemple, l’Espagne demande l’envoi de tous les courriers en lettre recommandée avec accusé de réception). Fonctionnement du CNT pour un montant total de 9 M€ en AE = CP : Le coût du CNT en 2007 sera un coût fixe dans la mesure où les évolutions nécessaires pour accueillir les 500 nouveaux radars auront été réglées en 2006. Toutefois des développements informatiques complémentaires resteront à réaliser.
 
@@ -2600,7 +2512,6 @@ Centre National de Traitement (CNT) - 40,8 M€ sont prévus en AE et CP. Centre
 - Fonctionnement du CNT pour les 6 derniers mois en 2007 : 4,5 M€ en AE et CP sur la base des chiffres du marché actuel dans le cadre du renouvellement du marché. Les coûts se décomposent en : exploitation de l’application informatique gestion sécurisée informatique gestion des interfaces avec les applications interministérielles gestion des applications liées aux étrangers (application VERA 3) Évolutions informatiques pour un montant de 8 M€ en AE = CP : Le CNT héberge une application informatique complexe correspondant à la chaîne pénale automatisée pour la vitesse. Cette chaîne informatique permet de traiter de bout en bout l'infraction selon le processus suivant : message d'infraction généré par le radar et transmis au CNT (ce fichier comprend les données d'infraction et deux photos) intégration du fichier d'infraction et traitement automatisé (reconnaissance du numéro de plaque minéralogique) identification des propriétaires de véhicules par interrogation du fichier national d'immatriculation constatation de l'infraction par des officiers de police judiciaire envoi de l'avis d'infraction au contrevenant gestion des paiements, des retraits de points et traitement des contestations et de demandes de photos. L'ensemble de ces opérations s'effectue sous forme numérique.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 113 -->
 
 Le marché concernant le Centre National de Traitement devra être renouvelé en mai 2007. Il faudra prévoir des évolutions applicatives pour accepter les nouvelles infractions (stationnement et verbalisation par assistant personnel numérique). Il sera nécessaire d’adapter également les interfaces informatiques avec la Justice (poursuites), le Trésor (paiement des amendes) et le ministère de l’intérieur (retrait de points) pour ces nouvelles infractions. Enfin seront mises à l’étude des interfaces pour la poursuite des étrangers avec mise en place d’une plate-forme « européenne » lorsque tous les pays frontaliers auront conclu des accords. En dernier lieu il y aura nécessité de mettre en œuvre la signature électronique. La dépense totale s’élève à 8 M€ en AE = C P répartie comme suit :
 
@@ -2641,7 +2552,6 @@ Le marché concernant le Centre National de Traitement devra être renouvelé en
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ## Dispositifs « vitesse »
 
@@ -2666,7 +2576,6 @@ L’installation et l’exploitation d’un centre de « Back-up » multi-infrac
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2007 Fichier national du permis de conduire Programme n° 752 117 -->
 
 ## PROGRAMME 752 : FICHIER NATIONAL DU PERMIS DE CONDUIRE
 
@@ -2681,7 +2590,6 @@ L’installation et l’exploitation d’un centre de « Back-up » multi-infrac
 <!-- /sommaire -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2702,7 +2610,6 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 - INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 119 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -2727,7 +2634,6 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2750,7 +2656,6 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 121 -->
 
 <!-- tableau id=p121-t237 pages=121 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2765,7 +2670,6 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2779,7 +2683,6 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 752 Fichier national du permis de conduire 123 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2798,7 +2701,6 @@ Pilotage et acteurs : Le responsable du programme s’appuie, pour l’exercice 
 ACTION n° 01 : Fichier national du permis de conduire
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -2841,7 +2743,6 @@ Ce projet, qui débouchera sur un nouvel outil de l’administration électroniq
 La nouvelle application doit permettre de satisfaire l’ensemble des besoins de communication, d’informations et d’échanges des différents partenaires concernés par le permis de conduire, y compris ceux exprimés par nos partenaires de l’Union européenne dans le cadre de la lutte contre la fraude aux documents et le contournement des mesures restrictives prises au niveau national concernant les infractions à la conduite.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 752 Fichier national du permis de conduire 125 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2858,7 +2759,6 @@ La nouvelle application doit permettre de satisfaire l’ensemble des besoins de
 Modalités de calcul : engagements juridiques de l’année, rapportés au coût total du projet. Source de données : ministère de l’intérieur et de l’aménagement du territoire (MIAT), juillet 2006.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2872,7 +2772,6 @@ Modalités de calcul : engagements juridiques de l’année, rapportés au coût
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 127 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2914,7 +2813,6 @@ Les crédits demandés ont pour objet le financement du projet FAETON, projet pa
 - dans les phases amont du projet, le caractère interministériel de l’application nécessite une très forte coordination des différents acteurs (ministères de l’intérieur, de la justice, de l’équipement et des transports, de l’éducation), afin de définir de façon optimisée les processus et les échanges de données nécessaires au bon fonctionnement de l’application ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF -->
 
 - la quantité de données enregistrées dans le système est très importante ; en effet, le système conserve la trace des retraits de points de telle sorte qu’ils puissent être, par exemple, rétablis au bout de 10 ans après l’infraction, ou au bout de 3 ans s’il n’y a pas eu d’infractions entre-temps ;
 
@@ -2937,7 +2835,6 @@ Aussi, il s’avère indispensable que l’administration s’adjoigne les servi
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2007 DÉVELOPPEMENT AGRICOLE ET RURAL Comptes spéciaux 129 -->
 
 ## DÉVELOPPEMENT AGRICOLE ET RURAL
 
@@ -2958,7 +2855,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 - un programme nouveau est créé, n° 776, intitulé : « Innovation et partenariat ».
 
 <!-- p. 130 -->
-<!-- entete-page: 130 DÉVELOPPEMENT AGRICOLE ET RURAL RECETTES ET CRÉDITS PLF 2007 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -2978,7 +2874,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 (+ : excédent ;   - : charge)
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2007 DÉVELOPPEMENT AGRICOLE ET RURAL RECETTES ET CRÉDITS 131 -->
 
 <!-- tableau id=p131-t233 pages=131 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
@@ -2997,7 +2892,6 @@ La taxe due par les agriculteurs au titre de l’article 302 bis MB du code gén
 Le niveau de collecte de la taxe constaté annuellement est étroitement lié à l'évolution de l'activité économique du secteur agricole. Pour 2007, il est prévu une augmentation de 2 millions €. Ce chiffre est basé sur une extrapolation de l'évolution tendancielle des recettes constatées en 2006, en prenant en compte les derniers chiffres mensuels disponibles (août 2006).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 DÉVELOPPEMENT AGRICOLE ET RURAL RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p132-t233 pages=132 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -3013,7 +2907,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2007 DÉVELOPPEMENT AGRICOLE ET RURAL RECETTES ET CRÉDITS 133 -->
 
 <!-- tableau id=p133-t233 pages=133 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -3030,7 +2923,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2007 Développement agricole et rural pluriannuel Programme n° 775 135 -->
 
 ## PROGRAMME 775 : DÉVELOPPEMENT AGRICOLE ET RURAL PLURIANNUEL
 
@@ -3045,7 +2937,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 <!-- /sommaire -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Développement agricole et rural pluriannuel Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3084,7 +2975,6 @@ Les actions des organismes visent notamment :
 - INDICATEUR 1.1 : Nombre d’exploitations engagées dans une démarche d’agriculture durable - INDICATEUR 1.2 : Nombre d’agents de développement qualifiés rapporté au nombre total d’agents de développement des chambres d’agriculture et des instituts techniques
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2007 Développement agricole et rural pluriannuel CRÉDITS DU PROGRAMME Programme n° 775 137 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -3113,7 +3003,6 @@ Les actions des organismes visent notamment :
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Développement agricole et rural pluriannuel Programme n° 775 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3142,7 +3031,6 @@ Les actions des organismes visent notamment :
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2007 Développement agricole et rural pluriannuel CRÉDITS DU PROGRAMME Programme n° 775 139 -->
 
 <!-- tableau id=p139-t237 pages=139 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3157,7 +3045,6 @@ Les actions des organismes visent notamment :
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Développement agricole et rural pluriannuel Programme n° 775 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3178,7 +3065,6 @@ Action n°01 (99,77%)
 Action n°02 (0,23%)
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 775 Développement agricole et rural pluriannuel 141 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -3209,7 +3095,6 @@ ACTION n° 01 : Développement agricole et rural pluriannuel
 ACTION n° 02 : Fonction support
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Développement agricole et rural pluriannuel Programme n° 775 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -3242,7 +3127,6 @@ D’autres organismes nationaux à vocation agricole et rurale (ONVA) sont égal
 Cette action porte les crédits de fonctionnement afférents à l’action précédente ; ils concernent notamment les frais de déplacement des experts du comité d’évaluation des projets, ainsi que le développement, prévu en 2007, d’une base de données informatiques permettant le recensement et le suivi des travaux financés.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 775 Développement agricole et rural pluriannuel 143 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3273,7 +3157,6 @@ Précision méthodologique : le nombre d’exploitations engagées dans une dém
 Observation : l’indicateur est en cours de construction ; pour cette raison, il ne peut être servi dans le cadre du présent projet de loi de finances pour 2007. Source des données : données des organismes, agrégées par la DGER.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Développement agricole et rural pluriannuel Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3291,7 +3174,6 @@ Observation : l’indicateur est en cours de construction ; pour cette raison, i
 ## COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
 <!-- p. 145 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement agricole et rural pluriannuel 145 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -3327,7 +3209,6 @@ Les crédits proposés au titre de la sous-action n° 01 : « Développement agr
 - Actions de soutien au conseil à l’installation.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Développement agricole et rural pluriannuel Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p146-t192 pages=146 -->
 - **Titre** : ACTION n° 02 : Fonction support
@@ -3361,7 +3242,6 @@ Ils doivent également permettre, en 2007, le développement d’une base de don
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2007 Innovation et partenariat Programme n° 776 149 -->
 
 ## PROGRAMME 776 : INNOVATION ET PARTENARIAT
 
@@ -3376,7 +3256,6 @@ Ils doivent également permettre, en 2007, le développement d’une base de don
 <!-- /sommaire -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Innovation et partenariat Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3409,7 +3288,6 @@ Il s’agit notamment, dans ce cadre :
 - INDICATEUR 1.1 : Financements impliquant une unité mixte technologique (UMT), rapportés aux financements du programme « Innovation et prospective » - INDICATEUR 1.2 : Financements impliquant un réseau mixte thématique (RMT), rapportés aux financements du programme « Innovation et prospective »
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 776 Innovation et partenariat 151 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -3436,7 +3314,6 @@ Il s’agit notamment, dans ce cadre :
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Innovation et partenariat Programme n° 776 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p152-t237 pages=152 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3451,7 +3328,6 @@ Il s’agit notamment, dans ce cadre :
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 776 Innovation et partenariat 153 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3472,7 +3348,6 @@ Action n°01 (97,01%)
 Action n°02 (2,99%)
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Innovation et partenariat Programme n° 776 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -3499,7 +3374,6 @@ ACTION n° 01 : Innovation et partenariat
 ACTION n° 02 : Fonction support
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 776 Innovation et partenariat 155 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -3526,7 +3400,6 @@ Cette action porte les crédits de fonctionnement afférents à l’action préc
 - des missions des experts chargés de procéder à l’évaluation et au contrôle de la mise en œuvre des projets.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Innovation et partenariat Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3541,7 +3414,6 @@ L'UMT doit permettre d’assurer les interfaces entre la recherche et le dévelo
 Inciter les acteurs du développement à mutualiser leur expertise et leurs compétences afin de répondre à des questions transversales et d'intérêt commun, partagées par des filières et des territoires, tel est l’objectif de la création des RMT. Porté par un organisme de développement (chambre d'agriculture, ICT, autre organisme national), impliquant au minimum cinq organismes et associant nécessairement des partenaires de la recherche et de la formation, le RMT a pour objet un thème transversal, dépassant les préoccupations d’une filière ou d’un territoire. D’une durée de trois à cinq ans, son programme de travail, réactualisé régulièrement, doit notamment définir les outils à élaborer par les organismes du développement et leur diffusion auprès des acteurs socio-économiques, ainsi que les modalités de construction collective de projets de recherche et développement, de programmes de formation, d'actions de communication (colloques, ouvrages, etc.) et d'outils de gestion de connaissances (bases de données, observatoires, outils d'aide à l'expertise ou à la décision, etc.).
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 776 Innovation et partenariat 157 -->
 
 <!-- tableau id=p157-t214 pages=157 -->
 - **Titre** : INDICATEUR 1.1 : Financements impliquant une unité mixte technologique (UMT), rapportés aux financements du programme « Innovation et prospective »
@@ -3564,7 +3436,6 @@ Observation : l’indicateur est en cours de construction ; pour cette raison, i
 Observation : l’indicateur est en cours de construction ; pour cette raison, il ne peut être servi dans le cadre du présent projet de loi de finances pour 2007. Précision méthodologique : le pourcentage exprimé rapporte le montant des financements de projets impliquant un RMT au montant total des financements du programme « innovation et prospective ». Sources des données : DGER.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Innovation et partenariat Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3579,7 +3450,6 @@ Observation : l’indicateur est en cours de construction ; pour cette raison, i
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 776 Innovation et partenariat 159 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -3607,7 +3477,6 @@ Les crédits demandés permettront d’engager en 2007 les conventions pour les 
 Ces appels à projets permettent de financer des programmes d’actions sélectionnées sur la base des avis d’un jury d’experts indépendants, au vu de leur caractère particulièrement innovant et partenarial.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Innovation et partenariat Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p160-t192 pages=160 -->
 - **Titre** : ACTION n° 02 : Fonction support
@@ -3639,7 +3508,6 @@ Les crédits demandés ont pour objet le financement des réunions du jury des a
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2007 GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT Comptes spéciaux 161 -->
 
 ## GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
@@ -3662,7 +3530,6 @@ Les recettes du compte correspondent aux produits des cessions de biens immobili
 Conformément aux dispositions de la LOLF (art. 21-I), le lien est donc direct entre les recettes et les dépenses du compte.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Comptes spéciaux GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT PLF 2007 -->
 
 La politique de valorisation du patrimoine immobilier de l’État se déploie selon plusieurs axes :
 
@@ -3689,7 +3556,6 @@ Le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’�
 * * *
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2007 GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT Comptes spéciaux 163 -->
 
 Conformément à la décision du Conseil constitutionnel en date du 29 décembre 2005, la mission que constitue le volet « dépenses » du présent compte d’affectation spéciale est désormais composée de deux programmes au lieu d’un seul :
 
@@ -3698,7 +3564,6 @@ Conformément à la décision du Conseil constitutionnel en date du 29 décembre
 - un programme nouveau est créé, n° 722, intitulé : « Dépenses immobilières », dont l’objet correspond à l’ancienne action n° 02 de l’ancien programme unique, soit les dépenses immobilières des administrations. Chaque ministère y dispose d’un budget opérationnel de programme.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT RECETTES ET CRÉDITS PLF 2007 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -3718,7 +3583,6 @@ Conformément à la décision du Conseil constitutionnel en date du 29 décembre
 (+ : excédent ;   - : charge)
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2007 GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT RECETTES ET CRÉDITS 165 -->
 
 <!-- tableau id=p165-t233 pages=165 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
@@ -3744,7 +3608,6 @@ Pour mémoire :
 Le montant des recettes proposé dans le projet de loi de finances pour 2006 (400 millions €) a été amendé dans le cadre du débat budgétaire au Parlement (+ 79 millions €), en raison de la volonté de la représentation nationale que certains immeubles relevant du ministère chargé de la culture soient cédés. Le Parlement a augmenté à due concurrence de ce produit exceptionnel la contribution du compte d’affectation spéciale au désendettement (de 60 M€ à 139 M€).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p166-t233 pages=166 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -3759,7 +3622,6 @@ Le montant des recettes proposé dans le projet de loi de finances pour 2006 (40
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2007 GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT RECETTES ET CRÉDITS 167 -->
 
 <!-- tableau id=p167-t233 pages=167 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -3775,7 +3637,6 @@ Le montant des recettes proposé dans le projet de loi de finances pour 2006 (40
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2007 Contribution au désendettement de l’État Programme n° 721 169 -->
 
 ## PROGRAMME 721 : CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT
 
@@ -3790,7 +3651,6 @@ Le montant des recettes proposé dans le projet de loi de finances pour 2006 (40
 <!-- /sommaire -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3815,7 +3675,6 @@ En concertation avec France Domaine, chaque ministère doit élaborer un schéma
 - INDICATEUR 1.1 : Écart moyen entre valeur vénale et prix réalisé à la vente, au titre des ventes d’un montant supérieur à 2 millions d’euros
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 171 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -3840,7 +3699,6 @@ En concertation avec France Domaine, chaque ministère doit élaborer un schéma
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3865,7 +3723,6 @@ En concertation avec France Domaine, chaque ministère doit élaborer un schéma
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 173 -->
 
 <!-- tableau id=p173-t237 pages=173 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3880,7 +3737,6 @@ En concertation avec France Domaine, chaque ministère doit élaborer un schéma
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3894,7 +3750,6 @@ En concertation avec France Domaine, chaque ministère doit élaborer un schéma
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 721 Contribution au désendettement de l’État 175 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -3919,7 +3774,6 @@ Après avoir constaté l’encaissement, en recettes du compte d’affectation s
 ACTION n° 01 : Contribution au désendettement de l’État
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -3928,7 +3782,6 @@ ACTION n° 01 : Contribution au désendettement de l’État
 La présentation du programme, à la page précédente, vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 721 Contribution au désendettement de l’État 177 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3947,7 +3800,6 @@ L’amélioration de la qualité des évaluations domaniales fait partie des obj
 Source de données : France Domaine (services locaux et services centraux) Mode de calcul : moyenne des rapports prix de vente (lorsqu’il est supérieur à 2 M€) / montant de l’évaluation correspondante
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3961,7 +3813,6 @@ Source de données : France Domaine (services locaux et services centraux) Mode 
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 179 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -4001,7 +3852,6 @@ Ce taux de participation au désendettement de l’État est une fraction interm
 - 100 % pour les ventes d’immeubles militaires du ministère de la défense, par dérogation.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p180-t236 pages=180 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -4014,7 +3864,6 @@ Ce taux de participation au désendettement de l’État est une fraction interm
 (*) Ce montant correspond à la dotation votée en LFI 2006 pour le programme n° 721 (nomenclature 2006), soit 479 millions €, auxquels s’ajoutent le montant du report, en autorisations d’engagement et en crédits de paiement, du solde du compte d’affectation spéciale immobilier créé en LFR pour 2005, soit 415 201 966 €. Au regard de la nouvelle structure du compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État » pour 2007, seuls 139 millions € sur les 479 millions € votés en LFI 2006 correspondent à l’objet du nouveau programme n° 721 « Contribution au désendettement de l’État ». Les 340 millions € restants votés en LFI 2006, ainsi que le report de 415 millions € de l’exercice 2005 sur 2006, correspondent quant à eux à l’objet du nouveau programme n° 722 « Dépenses immobilières ».
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2007 Dépenses immobilières Programme n° 722 183 -->
 
 ## PROGRAMME 722 : DÉPENSES IMMOBILIÈRES
 
@@ -4029,7 +3878,6 @@ Ce taux de participation au désendettement de l’État est une fraction interm
 <!-- /sommaire -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Dépenses immobilières Programme n° 722 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4062,7 +3910,6 @@ France Domaine - INDICATEUR 1.2 : Rapport du nombre d’immeubles vendus au nomb
 Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût immobilier par agent
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 722 Dépenses immobilières 185 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -4087,7 +3934,6 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Dépenses immobilières Programme n° 722 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p186-t237 pages=186 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4102,7 +3948,6 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 722 Dépenses immobilières 187 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -4116,7 +3961,6 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Dépenses immobilières Programme n° 722 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -4149,7 +3993,6 @@ Pour les cessions dont le produit est supérieur à 2 millions €, les crédits
 ACTION n° 01 : Dépenses immobilières
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 722 Dépenses immobilières 189 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -4158,7 +4001,6 @@ ACTION n° 01 : Dépenses immobilières
 La présentation du programme, à la page précédente, vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Dépenses immobilières Programme n° 722 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4199,7 +4041,6 @@ Source des données : France Domaine.
 Source des données : France Domaine.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 722 Dépenses immobilières 191 -->
 
 ## OBJECTIF n° 2 : S’assurer du caractère économiquement rentable des opérations de relogement de services (du point de vue du citoyen)
 
@@ -4218,7 +4059,6 @@ Les administrations sont ainsi encouragées à participer à l’objectif géné
 Source des données : France Domaine (mission Dynamisation).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -4232,7 +4072,6 @@ Source des données : France Domaine (mission Dynamisation).
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 722 Dépenses immobilières 193 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -4276,7 +4115,6 @@ Il est rappelé que, pour permettre le financement des dépenses d’investissem
 La totalité des crédits a été imputée sur le titre 5. En réalité, les dépenses intéresseront également le titre 3 (fonctionnement et subventions pour charges de service public), le titre 6 (interventions) dans une proportion qui n’est pas prévisible. Cette faculté prévue dans un projet d’article soumis au vote du Parlement a pour effet de permettre le versement de subventions à des établissements publics lorsque ceux-ci gèrent des immeubles domaniaux.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p194-t236 pages=194 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -4289,7 +4127,6 @@ La totalité des crédits a été imputée sur le titre 5. En réalité, les dé
 (*) Les crédits de la commission interministérielle de la politique immobilière (CIPI) étant rattachés jusqu’en 2006 sur le programme 129 « Coordination du travail gouvernemental » au sein de la mission « Direction de l’action du Gouvernement », les engagements antérieurs de la CIPI sont retracés dans l’échéancier du programme 129 du présent projet de loi de finances. (**) Au regard de la nouvelle structure du compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État » pour 2007, 340 millions € sur les 479 millions € votés en LFI 2006 pour le programme n° 721 (nomenclature 2006) correspondent à l’objet du nouveau programme n° 722 « Dépenses immobilières ». En outre, le montant de 415 millions € correspondant au report de l’exercice 2005 sur 2006 du solde de fin de gestion du compte d’affectation spéciale immobilier créé en LFR pour 2005, correspond également à l’objet du nouveau programme n° 722 « Dépenses immobilières ».
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2007 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT Comptes spéciaux 195 -->
 
 ## PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
@@ -4314,7 +4151,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 :
 - article 48 : création du compte-mission intitulé « Participations financières de l’État ».
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Comptes spéciaux PARTICIPATIONS FINANCIÈRES DE L’ÉTAT PLF 2007 -->
 
 Objet : Ce compte d’affectation spéciale retrace :
 
@@ -4335,7 +4171,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 - un programme nouveau est créé, n° 732, intitulé : « Désendettement de l’État ou d’établissements publics de l’État », dont l’objet correspond à l’ancienne action n° 02 de l’ancien programme unique.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2007 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT RECETTES ET CRÉDITS 197 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -4355,7 +4190,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 (+ : excédent ;   - : charge)
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p198-t233 pages=198 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
@@ -4388,7 +4222,6 @@ Il s’agit d’une estimation des reprises de dotations qui ont été consentie
 Les recettes du compte ne font pas l’objet d’une affectation ex ante entre les deux programmes (731 et 732) qui composent la mission.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2007 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT RECETTES ET CRÉDITS 199 -->
 
 <!-- tableau id=p199-t233 pages=199 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -4407,7 +4240,6 @@ Les recettes du compte ne font pas l’objet d’une affectation ex ante entre l
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p200-t233 pages=200 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -4421,7 +4253,6 @@ Les recettes du compte ne font pas l’objet d’une affectation ex ante entre l
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2007 Opérations en capital intéressant les participations financières de l’État Programme n° 731 203 -->
 
 ## PROGRAMME 731 : OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
@@ -4436,7 +4267,6 @@ Les recettes du compte ne font pas l’objet d’une affectation ex ante entre l
 <!-- /sommaire -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4467,7 +4297,6 @@ Les emplois des produits des cessions de participations financières qui sont d�
 - INDICATEUR 2.1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées - INDICATEUR 2.2 : Taux des commissions versées par l’État à ses conseils
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2007 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 205 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -4498,7 +4327,6 @@ Les emplois des produits des cessions de participations financières qui sont d�
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4529,7 +4357,6 @@ Les emplois des produits des cessions de participations financières qui sont d�
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2007 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 207 -->
 
 <!-- tableau id=p207-t237 pages=207 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4543,7 +4370,6 @@ Les emplois des produits des cessions de participations financières qui sont d�
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -4560,7 +4386,6 @@ Les emplois des produits des cessions de participations financières qui sont d�
 [^5]: 5 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2007 Opérations en capital intéressant les participations financières de l’État PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 731 209 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -4587,7 +4412,6 @@ Action n°04 (0,00%)
 Action n°05 (7,14%)
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -4614,7 +4438,6 @@ Le responsable du programme est le Directeur général de l’APE. Ce service à
 Au-delà de la définition donnée plus haut des opérations qui sont à sa charge, l’APE veille à la bonne gouvernance des entreprises, à la solidité de leur structure financière et à la maîtrise des risques pris.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2007 Opérations en capital intéressant les participations financières de l’État PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 731 211 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -4627,7 +4450,6 @@ ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -4662,7 +4484,6 @@ Il peut réaliser ce type d’opérations en tant qu’investisseur, mais, le pl
 Ce type d’intervention peut être illustré par la souscription par l’État à l’augmentation du capital d’Alstom (l’État en devenant alors actionnaire), ou encore par l’apport des titres Tessenderlo, cédés à la SNPE par le groupe EMC.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2007 Opérations en capital intéressant les participations financières de l’État PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 731 213 -->
 
 ## ACTION n° 04 Autres investissements financiers de nature patrimoniale
 
@@ -4697,7 +4518,6 @@ Les opérations pouvant donner lieu à de tels frais ou commissions sont :
 - les achats ou souscriptions de titres, de parts ou droits de sociétés.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4722,7 +4542,6 @@ Quatre indicateurs permettent de mesurer la performance globale des participatio
 - la soutenabilité de l’endettement rapporte l’EBITDA (proche de l’excédent brut d’exploitation) dégagé par ces entités à leur dette nette (passif financier courant et non courant diminué des disponibilités et valeurs mobilières de placement) ; un deuxième ratio, inverse du précédent, mesure le nombre d’années d’EBITDA qui serait nécessaire, toutes choses égales par ailleurs, pour atteindre une dette nette nulle.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2007 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 215 -->
 
 <!-- tableau id=p215-t178 pages=215 -->
 - **Titre** : INDICATEUR 1.1 : Rentabilité opérationnelle des capitaux employés
@@ -4766,7 +4585,6 @@ Explication sur la construction de l’indicateur : les charges et produits d’
 Explication sur la construction de l’indicateur : la dette nette et la trésorerie sont celles des entités contrôlées par l’État qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (47 entités en 2005, et 50 en 2006). La réalisation 2005 correspond au retraitement des comptes 2004 aux normes IFRS. Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n°2 : Assurer le succès des opérations de cessions des participations financières (du point de vue du contribuable)
 
@@ -4800,7 +4618,6 @@ Explications sur la construction de l’indicateur : Les deux premières lignes 
 - pour 2005 : l’ouverture du capital de Gaz de France (juillet), la cession secondaire de titres France Télécom (juin) et l’ouverture du capital d’EDF par augmentation de capital (donc sans recettes pour l’État) compte tenu de l’importance de cette opération (novembre).
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2007 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 217 -->
 
 Les opérations qui entrent dans la construction des six dernières lignes de valeurs sont :
 
@@ -4830,7 +4647,6 @@ Explications sur la construction de l’indicateur : les coûts incluent les ét
 - pour 2005 : la cession du solde de la participation dans la société Bull (mars), la cession secondaire de titres France Télécom (juin), l’ouverture du capital de Gaz de France (juillet) et celle d’EDF (novembre). Source des données : contrats d’études préalables aux placements et contrats de placements.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -4847,7 +4663,6 @@ Explications sur la construction de l’indicateur : les coûts incluent les ét
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 219 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -4885,7 +4700,6 @@ Ces opérations intéressent principalement les entreprises suivantes :
 - SONACOTRA : libération de la seconde tranche de l’augmentation de capital (50 millions €) qui n’aurait pas été libérée en 2006.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p220-t196 pages=220 -->
 - **Titre** : ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
@@ -4918,7 +4732,6 @@ Pour 2007, aucune opération relevant de cette action n’est envisagée en pré
 Pour 2007, aucune opération relevant de cette action n’est envisagée en prévision.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 221 -->
 
 <!-- tableau id=p221-t208 pages=221 -->
 - **Titre** : ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
@@ -4950,7 +4763,6 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2007 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 223 -->
 
 ## PROGRAMME 732 : DÉSENDETTEMENT DE L’ÉTAT ET D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT
 
@@ -4965,7 +4777,6 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 <!-- /sommaire -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4984,7 +4795,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 - INDICATEUR 1.1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État - INDICATEUR 1.2 : Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2007 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 225 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -5009,7 +4819,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p226-t237 pages=226 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5022,7 +4831,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 227 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -5036,7 +4844,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -5051,7 +4858,6 @@ Pilotage et acteurs : Le responsable du programme est le Directeur général de 
 ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 229 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -5068,7 +4874,6 @@ L’amortissement financier et, par conséquent, le désendettement des APU, peu
 L’État est également émetteur de titres de dette ; les produits de cessions de participations peuvent être affectés au désendettement de l’État, dans la perspective de la restructuration de son propre bilan, via la Caisse de la dette publique (CDP).
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5092,7 +4897,6 @@ Les deux indicateurs permettent de mesurer la contribution des dotations du prog
 Source des données : passif du bilan des entités (organismes divers d’administration centrale [ODAC]) entrant dans ce champ (EPFR, CDF, EMC et Établissement de recherche et d’activité pétrolières [ERAP]). Explications sur la construction de l’indicateur : la dette nette des établissements résulte de la déduction de la trésorerie et des valeurs mobilières de placement ; la charge d’intérêt nette est égale aux intérêts sur une année liés à la dette financière diminués des intérêts sur une année du placement de la trésorerie. Les prévisions pour les années 2006 et 2007 sont établies sur la base des informations disponibles au cours du 3e trimestre 2006. La dette et les charges d’intérêt sont établis en données nettes, afin d’éliminer l’impact du décalage entre le versement de dotation et le remboursement d’échéances et de prendre en compte les ressources propres que l’établissement (cession d’actifs) peut affecter au désendettement. Les prévisions et réalisations sont données au 31 décembre de chaque exercice. La part des recettes du programme affectée au désendettement intègre l’impact éventuel du décalage d’un an entre l’exercice de rattachement en terme budgétaire et l’exercice de rattachement comptable pour l’établissement.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2007 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 231 -->
 
 Evolution de la dette nette
 
@@ -5148,7 +4952,6 @@ Explications sur la construction de l’indicateur : l’indicateur donne l’im
 * Aucune affectation n’a été réalisée en 2003 et 2004 ; et l’indication d’une cible (valeur et horizon calendaire) dépend pour une large part des cessions qui seront réalisées au-delà de 2007. Source des données : Bloomberg, Consensus Forecast et AFT.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -5162,7 +4965,6 @@ Explications sur la construction de l’indicateur : l’indicateur donne l’im
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 233 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -5200,7 +5002,6 @@ Les versements qui sont envisagés concernent :
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2007 PENSIONS Comptes spéciaux 235 -->
 
 ## PENSIONS
 
@@ -5235,7 +5036,6 @@ La première section retrace principalement :
 - les versements réalisés par les agents au titre des validations de services, de la prise en compte des périodes d’études, et les récupérations des indus sur pensions ;
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Comptes spéciaux PENSIONS PLF 2007 -->
 
 - en dépenses :
 
@@ -5254,7 +5054,6 @@ La première section retrace principalement :
 La troisième section retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financées par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2007 RECETTES ET CRÉDITS PENSIONS 237 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -5279,7 +5078,6 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 (+ : excédent ;   - : charge)
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PENSIONS RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p238-t233 pages=238-239 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
@@ -5344,7 +5142,6 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2007 RECETTES ET CRÉDITS PENSIONS 239 -->
 
 ## Justifications des recettes affectées à la section n° 1 :
 
@@ -5355,7 +5152,6 @@ Pour le PLF 2007, les crédits de la section présentent un surcroît de 200 mil
 Ces lignes correspondent aux retenues pour pensions civiles et militaires (part agent). La prévision 2007 est évaluée à partir des résultats de l’année 2005 (4 627 millions €, en exécution) et des hypothèses concernant l’évolution de la masse salariale de la fonction publique en 2006 et 2007.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PENSIONS RECETTES ET CRÉDITS PLF 2007 -->
 
 ### Lignes n°s 15 et 39 :
 
@@ -5386,7 +5182,6 @@ Cette ligne intéresse le versement annuel de l’Établissement public de gesti
 Ces lignes correspondent aux versements du Fonds de solidarité vieillesse (FSV), créé par la loi n° 93-936 du 22 juillet 1993. Cet établissement public de l’État à caractère administratif, qui a pour mission de financer les avantages vieillesse à caractère non contributif relevant de la solidarité nationale, prend en charge les dépenses liées à diverses allocations du minimum vieillesse. C’est à ce titre qu’il verse au compte le montant des majorations liées au minimum vieillesse.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2007 RECETTES ET CRÉDITS PENSIONS 241 -->
 
 ### Lignes n°s 48 et 49 :
 
@@ -5415,7 +5210,6 @@ Cette contribution au Fonds spécial des pensions des ouvriers des établissemen
 - la contribution du ministère de la défense (122,5 millions €) : il s’agit de la contribution de ce ministère au financement des différents dispositifs de cessations anticipées d’activité, mis en place depuis 1993 dans le cadre de plans de restructurations (Giat-Industries, DCN). Ce ministère rembourse ainsi au FSPOEIE le surcoût, pour ce régime, des départs anticipés avec bonification d’annuité. Sont ainsi remboursés le montant des pensions servies aux ouvriers dans ce cadre jusqu’à ce qu’ils atteignent l’âge de soixante ans, ainsi que le montant correspondant au supplément de pension accordé aux bénéficiaires (bonification « à titre gratuit », dans la limite de quatre annuités) pour la période postérieure à leur soixantième anniversaire. Le montant attendu en 2007 est de 122,5 millions €, soit une baisse de 4,2 % par rapport à 2006, en raison du vieillissement de la population concernée ;
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PENSIONS RECETTES ET CRÉDITS PLF 2007 -->
 
 - le versement au titre des rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) (59,8 millions €) : le ministère de la défense verse les provisions nécessaires au paiement de ses allocataires, dont il assure l’ordonnancement des arrérages à payer. Ces versements permettent d’effectuer le paiement des rentes RATOCEM, ainsi que les frais de gestion administrative et financière facturés à ce fonds par la Caisse des dépôts et consignations, qui en assure la gestion ;
 
@@ -5446,7 +5240,6 @@ Ligne n° 93 : Cette recette se trouve inscrite en dépenses du programme du bud
 Ligne n° 94 : Cette recette se trouve inscrite en dépenses du programme du budget général n° 195 « Régimes de retraite des mines, de la Seita et divers » de la mission « Régimes sociaux et de retraite ».
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2007 RECETTES ET CRÉDITS PENSIONS 243 -->
 
 <!-- tableau id=p243-t233 pages=243 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
@@ -5477,7 +5270,6 @@ Ligne n° 94 : Cette recette se trouve inscrite en dépenses du programme du bud
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PENSIONS RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p244-t233 pages=244 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
@@ -5500,7 +5292,6 @@ Ligne n° 94 : Cette recette se trouve inscrite en dépenses du programme du bud
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2007 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 247 -->
 
 ## PROGRAMME 741 : PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ
 
@@ -5515,7 +5306,6 @@ Ligne n° 94 : Cette recette se trouve inscrite en dépenses du programme du bud
 <!-- /sommaire -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5550,7 +5340,6 @@ En raison des règles édictées par la loi organique relative aux lois de finan
 écart entre la prévision et l’exécution
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2007 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité CRÉDITS DU PROGRAMME Programme n° 741 249 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -5579,7 +5368,6 @@ En raison des règles édictées par la loi organique relative aux lois de finan
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5606,7 +5394,6 @@ En raison des règles édictées par la loi organique relative aux lois de finan
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2007 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité CRÉDITS DU PROGRAMME Programme n° 741 251 -->
 
 <!-- tableau id=p251-t237 pages=251 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5621,7 +5408,6 @@ En raison des règles édictées par la loi organique relative aux lois de finan
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -5645,7 +5431,6 @@ Action n°02 (20,34%)
 Action n°03 (0,33%)
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2007 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 741 253 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -5678,7 +5463,6 @@ Cette méthode permet aux gestionnaires de personnels de mieux mesurer les coût
 Le « CAS Pensions » permet d’identifier l’ensemble des flux budgétaires afférents aux engagements viagers de l’État, sans que ces engagements soient nécessairement retracés directement en tant que tels au bilan de l’État.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### 4. Développer la performance du programme.
 
@@ -5707,7 +5491,6 @@ En matière de gestion des retraites de la fonction publique d’État, intervie
 Le programme se décline en trois actions correspondant à trois types de financement bien identifiés en recettes et dépenses, et équilibrées par trois taux de contribution employeur distincts. Cette structuration du programme permet une clarification des comptes afférents à chacun de ces ensembles ainsi qu’un pilotage et une gestion des crédits conformes aux finalités assignées au programme : identification et transparence des flux budgétaires et financiers, véritable gestion en équilibre, sincérité dans la budgétisation des coûts de personnels.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2007 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 741 255 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -5718,7 +5501,6 @@ ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires d
 ACTION n° 03 : Allocations temporaires d’invalidité
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -5753,7 +5535,6 @@ Ces recettes permettent de financer :
 - les versements à la CNAV et à l’IRCANTEC, au titre des titulaires sans droit à pension.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2007 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 741 257 -->
 
 ## ACTION n° 02 Militaires relevant du code des pensions civiles et militaires de retraite
 
@@ -5798,7 +5579,6 @@ L’objectif de l’identification de ce financement au moyen d’une action sp�
 Au regard du financement de l’ATI par cette action, la recette correspondante résulte des versements en provenance des programmes du budget général qui supportent la rémunération principale des agents concernés par le dispositif d’une contribution employeur assise sur cette rémunération.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5827,7 +5607,6 @@ L’indicateur est donc ainsi établi : [Coût SP lu dans la CAC + Coût Trésor
 Précisions méthodologiques : les données relatives au nombre de liquidations portent sur les seules pensions de droit direct (admission à la retraite) et de droit dérivé (réversion, orphelins). Il n’est pas tenu compte des révisions de pensions, étant donné la variabilité des dossiers de cette nature, en termes de volume annuel et de charge de travail unitaire. Les données sont établies à coûts complets. Le coût pour le Service des Pensions inclut la nouvelle contribution employeur et le déversement proportionnel des coûts de l'administration centrale du Ministère. Les coûts des CRP sont retraités pour ne prendre en compte que les paiements relatifs au code des PCMR, par application des unités d'oeuvre des différents types de dossiers traités. Sources des données : DGCP / Service des pensions.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2007 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 259 -->
 
 ## OBJECTIF n° 2 : Maîtriser le besoin de financement du programme (du point de vue du citoyen)
 
@@ -5875,7 +5654,6 @@ Deux indicateurs sont proposés, qui doivent permettre de mesurer l’effet dire
 Précisions méthodologiques : cet indicateur est établi sur la base des seuls départs en retraite pour raison d’ancienneté. Sont donc exclus les départs pour invalidité ou les départs anticipés des parents de trois enfants. Il porte donc sur environ 80 % des départs en premiers droits. Les prévisions sont établies à l'aide d'un modèle de projection à court terme destiné à estimer l'évolution de l'âge moyen à la radiation des cadres due à l'allongement attendu de la durée de carrière. Source des données : Service des pensions.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p260-t184 pages=260 -->
 - **Titre** : INDICATEUR 2.2 : Durée moyenne de cotisation
@@ -5907,7 +5685,6 @@ L’indicateur rapporte à la dépense prévue, l’écart en valeur absolue ent
 Précisions méthodologiques : en ce qui concerne la prévision, les données du calcul portent sur les seules dépenses de pensions inscrites en LFI sur les trois actions ; en ce qui concerne la réalisation, les données portent sur les dépenses de pensions constatées par le comptable centralisateur du CAS « Pensions ». Sources des données : Direction du budget / Service des pensions / Service comptable centralisateur du « CAS Pensions ».
 
 <!-- p. 261 -->
-<!-- entete-page: PLF Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 261 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -5945,7 +5722,6 @@ Les dépenses de pensions civiles, y compris PTT, sont estimées à 29.516 milli
 Les transferts de compensation entre régimes obligatoires de base de sécurité sociale sont estimés, pour 2007, à 2 295,4 millions €.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF -->
 
 Les versements au régime général d’assurance vieillesse (CNAVTS), ainsi que les versements au régime complémentaire des agents non titulaires de l’État (IRCANTEC), au titre des fonctionnaires civils radiés des cadres avant quinze ans de services nécessitent de transférer du CAS Pensions vers les régimes d’accueil, les cotisations et contributions correspondant aux périodes concernées. La dépense relative à ces affiliations rétroactives est estimée, pour 2007, à 31 millions €.
 
@@ -5978,7 +5754,6 @@ La dépense pour 2007 est estimée à 138,4 millions €. Les déterminants de l
 - effet revalorisation : la revalorisation des ATI varie selon que le bénéficiaire est retraité ou en activité. Pour les retraités, qui représentent environ 60 % de la population, il est fait application de la revalorisation prévue à l'article L. 16 du code des pensions civiles et militaires de retraite (indexation sur l’inflation) et de la revalorisation de l'indice L. 17 (minimum garanti), dont l’effet total est estimé à + 1,27 million €. Quant aux actifs, soit 40 % des allocataires, ils bénéficient de la revalorisation du point Fonction publique, estimée à + 0,23 million €.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 263 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -6007,7 +5782,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 Les dépenses inscrites sous cette action s’imputent en totalité sur le titre 2. Leur justification est développée plus haut.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p264-t209 pages=264 -->
 - **Titre** : ACTION n° 03 : Allocations temporaires d’invalidité
@@ -6029,7 +5803,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2007 Ouvriers des établissements industriels de l’État Programme n° 742 267 -->
 
 ## PROGRAMME 742 : OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT
 
@@ -6044,7 +5817,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- /sommaire -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Ouvriers des établissements industriels de l’État Programme n° 742 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6081,7 +5853,6 @@ Les objectifs poursuivis par le programme sont identiques à ceux des autres ré
 - INDICATEUR 3.1 : Taux de récupération des indus et trop-versés
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2007 Ouvriers des établissements industriels de l’État CRÉDITS DU PROGRAMME Programme n° 742 269 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -6114,7 +5885,6 @@ Les objectifs poursuivis par le programme sont identiques à ceux des autres ré
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Ouvriers des établissements industriels de l’État Programme n° 742 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6145,7 +5915,6 @@ Les objectifs poursuivis par le programme sont identiques à ceux des autres ré
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2007 Ouvriers des établissements industriels de l’État CRÉDITS DU PROGRAMME Programme n° 742 271 -->
 
 <!-- tableau id=p271-t237 pages=271 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6163,7 +5932,6 @@ Les objectifs poursuivis par le programme sont identiques à ceux des autres ré
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Ouvriers des établissements industriels de l’État Programme n° 742 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -6193,7 +5961,6 @@ Action n°04 (0,50%)
 Action n°05 (3,50%)
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 742 Ouvriers des établissements industriels de l’État 273 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -6228,7 +5995,6 @@ ACTION n° 04 : Gestion du régime
 ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Ouvriers des établissements industriels de l’État Programme n° 742 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -6263,7 +6029,6 @@ Une contribution spécifique versée par les établissements et organismes sous 
 Cette action retrace les autres dépenses, telles celles relatives aux transferts financiers au régime général d’assurance vieillesse (CNAV) et au régime complémentaire des agents non titulaires de l’État et des collectivités publiques (IRCANTEC), au titre des titulaires qui, ne disposant pas d’une durée minimale de quinze ans de services, sont affiliés rétroactivement à ces deux régimes.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 742 Ouvriers des établissements industriels de l’État 275 -->
 
 ## ACTION n° 04 Gestion du régime
 
@@ -6282,7 +6047,6 @@ Le fonds RATOCEM assure, pour le compte du ministère de la défense, le rôle d
 Le ministère de la défense verse au fonds (section n° 2 ; ligne recettes n° 72) les provisions nécessaires au paiement des rentes, ainsi que les frais de gestion facturés au fonds.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6315,7 +6079,6 @@ Précisions méthodologiques : l’indicateur est calculé à partir des départ
 Précisions méthodologiques : les départs à la retraite pour ancienneté et par anticipation sont pris en compte. En revanche, les départs pour invalidité ne le sont pas. Il est précisé qu'il s’agit ici de la durée des services et bonifications retenus en liquidation après application éventuelle de règles d’écrêtement. Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 742 Ouvriers des établissements industriels de l’État 277 -->
 
 ## OBJECTIF n°2 : Maîtriser les coûts de la gestion administrative inclus dans la dépense totale (du point de vue du contribuable)
 
@@ -6342,7 +6105,6 @@ Précisions méthodologiques : les premières opérations de liquidation des pen
 Précisions méthodologiques : le niveau de la rémunération de la CDC évolue, dans le système en vigueur, en fonction des dépenses effectives de gestion, ce qui explique les variations. La maîtrise de cette dépense, sur la durée, est recherchée. Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n°3 : Optimiser le taux de recouvrement (du point de vue du contribuable)
 
@@ -6357,7 +6119,6 @@ Précisions méthodologiques : le niveau de la rémunération de la CDC évolue,
 Précisions méthodologiques : les applications informatiques ne permettent pas d’isoler les montants recouvrés dans l’année faisant référence à l’année en cours ainsi que les créances irrécouvrables correspondantes (un indu peut courir sur plusieurs années et peut se rattacher à une autre année que celle d’annulation). Le taux est obtenu en rapportant le montant brut des récupérations recouvrées dans l’année à la somme du montant brut des récupérations recouvrées et du montant des abandons de créances dans l’année n. Ce taux se base sur les créances non recouvrées au-delà de deux mois de réclamation. Pour 2005, la forte baisse du taux de récupération est due à une créance irrécouvrable pour cause d’éloignement géographique, représentant à elle seule 64 % du montant des abandons. Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
 <!-- p. 279 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 279 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -6387,7 +6148,6 @@ ACTION n° 03 Cette action regroupe les prestations diverses et les allocations 
 Le montant des crédits demandés au titre 2, pour 2007, est de 1,8 million €.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ACTION n° 05 Les crédits demandés au titre de cette action correspondent aux dépenses prévisionnelles des rentes accidents du travail des ouvriers civils des établissements militaires. Sur un total de 59,8 millions € de dépenses prévues pour 2007, 59,1 millions € correspondent à des versements de rentes. En 2006, le nombre total de bénéficiaires de rentes s’est élevé à 10 778.
 
@@ -6419,7 +6179,6 @@ Les comptes prévisionnels pour 2007 des deux régimes, le Fonds spécial des pe
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 281 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -6450,7 +6209,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 Les dépenses inscrites sous cette action s’imputent en totalité sur le titre 2. Leur justification est développée plus haut.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p282-t213 pages=282 -->
 - **Titre** : ACTION n° 03 : Autres dépenses spécifiques
@@ -6476,7 +6234,6 @@ Cette action regroupe les prestations diverses et les allocations supplémentair
 Le montant des crédits demandés au titre des charges financières et autres charges de fonctionnement est de 60 000 €.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 283 -->
 
 <!-- tableau id=p283-t212 pages=283 -->
 - **Titre** : ACTION n° 04 : Gestion du régime
@@ -6515,7 +6272,6 @@ Ce montant est en hausse de 2 % par rapport aux prévisions pour 2006.
 Les dépenses inscrites sous cette action s’imputent en totalité sur le titre 2. Leur justification est développée plus haut.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p284-t268 pages=284 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -6526,7 +6282,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2007 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 287 -->
 
 ## PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
@@ -6540,7 +6295,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- /sommaire -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -6577,7 +6331,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2007 Pensions militaires d’invalidité et des victimes de guerre et autres pensions CRÉDITS DU PROGRAMME Programme n° 743 289 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6612,7 +6365,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p290-t237 pages=290 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6627,7 +6379,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2007 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 743 291 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -6663,7 +6414,6 @@ Action n°06 (0,41%)
 Action n°07 (0,03%)
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -6698,7 +6448,6 @@ Objectifs et indicateurs : Ce programme, compte tenu de sa nature, ne comporte p
 Toutefois, les crédits de certaines actions dont il est composé sont en correspondance avec des crédits de divers programmes du budget général qui alimentent les recettes de la section n° 3 du compte d’affectation spéciale « Pensions » dont le présent programme constitue le « volet dépenses ». Et ces crédits-source s’inscrivent dans les objectifs et indicateurs des programmes en question. Les références au programme et à l’action sources sont signalées dans le cadre de la présentation de chacune des actions, ainsi que dans le cadre de la justification au premier euro de leurs crédits.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2007 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 743 293 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -6717,7 +6466,6 @@ ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense p
 ACTION n° 07 : Pensions de l’ORTF
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -6764,7 +6512,6 @@ Le programme « Conduite et pilotage de la justice et organismes rattachés » p
 Cette action est la plus importante du programme, en termes de montants de crédits. Elle retrace les pensions dues au titre du code des pensions militaires d’invalidité et victimes de guerre (PMIVG) et les allocations rattachées.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2007 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 743 295 -->
 
 Ces pensions sont accordées à des militaires victimes d’accidents imputables au service ou à des faits de guerre ; elles sont également accordées à des victimes civiles de faits de guerre ou d’actes de terrorisme. Sous certaines conditions, ces pensions peuvent être versées aux ayants cause : veuves, orphelins ou même ascendants.
 
@@ -6799,7 +6546,6 @@ Les pensions sont concédées par le Service des pensions (ministère des financ
 Le programme « Vie politique, cultuelle et associative » placé sous la responsabilité du ministre de l’Intérieur (au sein de la mission « Administration générale et territoriale de l’État »), prévoit les crédits nécessaires au financement de ces pensions.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 04 Allocations de reconnaissance des anciens supplétifs
 
@@ -6826,7 +6572,6 @@ La gestion de ce régime a été confiée à la Caisse des dépôts et consignat
 Au 31 décembre 2005, 41 pensions d’invalidité et de veuves, régies par la loi n° 62-873 du 31 juillet 1962 et calculées sur les bases des pensions accordées aux victimes civiles de la guerre, sont en paiement. La gestion de ces pensions a été confiée à la Caisse des dépôts et consignations.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2007 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 743 297 -->
 
 ## ACTION n° 07 Pensions de l’ORTF
 
@@ -6843,12 +6588,10 @@ A ce titre, un certain nombre d'avantages de pension, aujourd’hui gérés par 
 Le financement de ces deux catégories de pensions s’effectue à partir de crédits inscrits au budget général, au programme « Régime de retraite des mines, de la SEITA et divers » de la mission « Régimes sociaux et de retraite », à l’action « Versements liés à la liquidation de l’ORTF ».
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 299 -->
-<!-- entete-page: PLF Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 299 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -6868,7 +6611,6 @@ Le financement de ces deux catégories de pensions s’effectue à partir de cr�
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -6898,7 +6640,6 @@ En ce qui concerne les traitements de la Légion d’Honneur et de la Médaille 
 Les crédits du budget général alimentent les recettes inscrites en regard de la présente action, sous la section de compte « Pensions militaires d’invalidité et des victimes de guerre et autres pensions ». Et c’est au programme du budget général que se trouve développée la justification des crédits de la présente action.
 
 <!-- p. 301 -->
-<!-- entete-page: PLF Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 301 -->
 
 <!-- tableau id=p301-t212 pages=301 -->
 - **Titre** : ACTION n° 02 : Réparation
@@ -6939,7 +6680,6 @@ Les crédits inscrits à cette action sont retracés au programme du budget gén
 Et c’est au programme du budget général que se trouve développée la justification des crédits de la présente action.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p302-t197 pages=302 -->
 - **Titre** : ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
@@ -6965,7 +6705,6 @@ Les crédits inscrits à cette action sont retracés au programme du budget gén
 Et c’est au programme du budget général que se trouve développée la justification des crédits de la présente action.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 303 -->
 
 <!-- tableau id=p303-t192 pages=303 -->
 - **Titre** : ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
@@ -7010,7 +6749,6 @@ Les crédits inscrits à cette action sont retracés au programme du budget gén
 Les crédits inscrits à cette action sont retracés au programme du budget général n° 128, intitulé « Coordination des moyens de secours », relevant de la mission « Sécurité civile » ; les crédits du budget général alimentent les recettes inscrites en regard de la présente action, sous la section de compte « Pensions militaires d’invalidité et des victimes de guerre et autres pensions ». Et c’est au programme du budget général que se trouve développée la justification des crédits de la présente action.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p304-t193 pages=304 -->
 - **Titre** : ACTION n° 07 : Pensions de l’ORTF
@@ -7044,7 +6782,6 @@ L'estimation des dépenses pour 2007 est de 700 500 €, dont :
 - 30 000 € couvrant essentiellement les frais de gestion facturés par l’Association prévoyance collective (APC), laquelle gère le régime des allocations complémentaires pour le compte de l’État.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 305 -->
 
 <!-- tableau id=p305-t280 pages=305 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -7055,7 +6792,6 @@ L'estimation des dépenses pour 2007 est de 700 500 €, dont :
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2007 COMPTES DE CONCOURS FINANCIERS Comptes spéciaux 307 -->
 
 ## COMPTES DE CONCOURS FINANCIERS
 
@@ -7081,7 +6817,6 @@ L'estimation des dépenses pour 2007 est de 700 500 €, dont :
 (+ : excédent ;   - : charge)
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2007 ACCORDS MONÉTAIRES INTERNATIONAUX Comptes spéciaux 309 -->
 
 ## ACCORDS MONÉTAIRES INTERNATIONAUX
 
@@ -7106,7 +6841,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 - le programme n° 813, intitulé : « Relations avec l’Union des Comores ».
 
 <!-- p. 310 -->
-<!-- entete-page: 310 ACCORDS MONÉTAIRES INTERNATIONAUX RECETTES ET CRÉDITS PLF 2007 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -7128,7 +6862,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 (+ : excédent ;   - : charge)
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2007 ACCORDS MONÉTAIRES INTERNATIONAUX RECETTES ET CRÉDITS 311 -->
 
 <!-- tableau id=p311-t233 pages=311 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
@@ -7149,7 +6882,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 La nature des opérations retracées par ce compte, en recettes comme en dépenses (cf. Présentation de l’action, notamment la dernière rubrique : « Mise en œuvre au plan budgétaire »), justifie l’absence d’opération dans le cadre de la prévision budgétaire.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 ACCORDS MONÉTAIRES INTERNATIONAUX RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p312-t233 pages=312 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -7165,7 +6897,6 @@ La nature des opérations retracées par ce compte, en recettes comme en dépens
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2007 ACCORDS MONÉTAIRES INTERNATIONAUX RECETTES ET CRÉDITS 313 -->
 
 <!-- tableau id=p313-t233 pages=313 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -7182,7 +6913,6 @@ La nature des opérations retracées par ce compte, en recettes comme en dépens
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2007 Relations avec l’Union monétaire ouest-africaine Programme n° 811 315 -->
 
 ## PROGRAMME 811 : RELATIONS AVEC L’UNION MONÉTAIRE OUEST-AFRICAINE
 
@@ -7197,7 +6927,6 @@ La nature des opérations retracées par ce compte, en recettes comme en dépens
 <!-- /sommaire -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Relations avec l’Union monétaire ouest-africaine Programme n° 811 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7214,7 +6943,6 @@ Les principes et la mise en œuvre des accords de coopération monétaire étant
 Les spécificités du programme rendent impossible la définition d’objectifs et d’indicateurs de résultats qui permettraient au responsable du programme de disposer de leviers d’action, dès lors que les mécanismes de la Zone franc sont enclenchés en application des traités internationaux.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2007 Relations avec l’Union monétaire ouest-africaine CRÉDITS DU PROGRAMME Programme n° 811 317 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -7239,7 +6967,6 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Relations avec l’Union monétaire ouest-africaine Programme n° 811 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -7262,7 +6989,6 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2007 Relations avec l’Union monétaire ouest-africaine CRÉDITS DU PROGRAMME Programme n° 811 319 -->
 
 <!-- tableau id=p319-t237 pages=319 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7275,7 +7001,6 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Relations avec l’Union monétaire ouest-africaine Programme n° 811 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -7289,7 +7014,6 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 811 Relations avec l’Union monétaire ouest-africaine 321 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -7328,7 +7052,6 @@ Depuis 1994, ces unions monétaires ont été complétées par des traités inst
 Pour la partie française, la coopération monétaire avec les pays de la Zone franc est gérée par le service des affaires multilatérales et du développement (SAMD) de la Direction générale du Trésor et de la politique économique (DGTPE), en liaison notamment avec l’Agence France Trésor (AFT) et la Banque de France.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Relations avec l’Union monétaire ouest-africaine Programme n° 811 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Depuis mars 1965, une réunion des ministres des finances et des gouverneurs des banques centrales des États de la Zone franc se tient chaque semestre, quelques jours avant les assemblées annuelles et les comités de printemps du FMI et de la Banque mondiale. Ces réunions de ministres sont précédées de réunions de hauts fonctionnaires et d’experts de la Zone.
 
@@ -7341,7 +7064,6 @@ La libre convertibilité de la monnaie de la sous-zone UMOA est assurée par un 
 ACTION n° 01 : Relations avec l’Union monétaire ouest-africaine
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 811 Relations avec l’Union monétaire ouest-africaine 323 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -7366,12 +7088,10 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 - aux termes de l’article 23 de la LOLF, les crédits correspondant à la garantie de non-dépréciation des avoirs extérieurs des banques centrales de la Zone franc continueront à être inscrits, le cas échéant, au compte d’opérations monétaires « Pertes et bénéfices de change » ; les avoirs déposés sur les comptes d’opération bénéficient d’une garantie de non-dépréciation vis-à-vis du droit de tirage spécial (DTS), qui constitue l’unité de compte du Fonds monétaire international ; ce mécanisme permet aux banques centrales d’accumuler des plus-values en cas de taux de change favorable ; inversement, la garantie est mise en œuvre lorsque le cours de l’euro est inférieur à celui du DTS, comme ce fut le cas entre 1999 et 2001. Depuis 2002, plus aucun versement n'a eu lieu au titre de la garantie de non-dépréciation.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Relations avec l’Union monétaire ouest-africaine Programme n° 811 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 325 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 811 Relations avec l’Union monétaire ouest-africaine 325 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -7385,7 +7105,6 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Relations avec l’Union monétaire ouest-africaine Programme n° 811 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -7419,7 +7138,6 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2007 Relations avec l’Union monétaire d’Afrique centrale Programme n° 812 329 -->
 
 ## PROGRAMME 812 : RELATIONS AVEC L’UNION MONÉTAIRE D’AFRIQUE CENTRALE
 
@@ -7434,7 +7152,6 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 <!-- /sommaire -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Relations avec l’Union monétaire d’Afrique centrale Programme n° 812 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7451,7 +7168,6 @@ Les principes et la mise en œuvre des accords de coopération monétaire étant
 Les spécificités du programme rendent impossible la définition d’objectifs et d’indicateurs de résultats qui permettraient au responsable du programme de disposer de leviers d’action, dès lors que les mécanismes de la Zone franc sont enclenchés en application des traités internationaux.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2007 Relations avec l’Union monétaire d’Afrique centrale CRÉDITS DU PROGRAMME Programme n° 812 331 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -7476,7 +7192,6 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Relations avec l’Union monétaire d’Afrique centrale Programme n° 812 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p332-t237 pages=332 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7489,7 +7204,6 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 812 Relations avec l’Union monétaire d’Afrique centrale 333 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -7503,7 +7217,6 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Relations avec l’Union monétaire d’Afrique centrale Programme n° 812 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -7542,7 +7255,6 @@ Depuis 1994, ces unions monétaires ont été complétées par des traités inst
 Pour la partie française, la coopération monétaire avec les pays de la Zone franc est gérée par le service des affaires multilatérales et du développement (SAMD) de la Direction générale du Trésor et de la politique économique (DGTPE), en liaison notamment avec l’Agence France Trésor (AFT) et la Banque de France.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 812 Relations avec l’Union monétaire d’Afrique centrale 335 -->
 
 Depuis mars 1965, une réunion des ministres des finances et des gouverneurs des banques centrales des États de la Zone franc se tient chaque semestre, quelques jours avant les assemblées annuelles et les comités de printemps du FMI et de la Banque mondiale. Ces réunions de ministres sont précédées de réunions de hauts fonctionnaires et d’experts de la Zone.
 
@@ -7555,7 +7267,6 @@ La libre convertibilité de la monnaie de la sous-zone UMAC est assurée par un 
 ACTION n° 01 : Relations avec l’Union monétaire d’Afrique centrale
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Relations avec l’Union monétaire d’Afrique centrale Programme n° 812 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -7582,12 +7293,10 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 - aux termes de l’article 23 de la LOLF, les crédits correspondant à la garantie de non-dépréciation des avoirs extérieurs des banques centrales de la Zone franc continueront à être inscrits, le cas échéant, au compte d’opérations monétaires « Pertes et bénéfices de change » ; les avoirs déposés sur les comptes d’opération bénéficient d’une garantie de non-dépréciation vis-à-vis du droit de tirage spécial (DTS), qui constitue l’unité de compte du Fonds monétaire international ; ce mécanisme permet aux banques centrales d’accumuler des plus-values en cas de taux de change favorable ; inversement, la garantie est mise en œuvre lorsque le cours de l’euro est inférieur à celui du DTS, comme ce fut le cas entre 1999 et 2001. Depuis 2002, plus aucun versement n'a eu lieu au titre de la garantie de non-dépréciation.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 812 Relations avec l’Union monétaire d’Afrique centrale 337 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Relations avec l’Union monétaire d’Afrique centrale Programme n° 812 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -7601,7 +7310,6 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF Relations avec l’Union monétaire d’Afrique centrale JUSTIFICATION AU PREMIER EURO Programme n° 812 339 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -7635,7 +7343,6 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2007 Relations avec l’Union des Comores Programme n° 813 341 -->
 
 ## PROGRAMME 813 : RELATIONS AVEC L’UNION DES COMORES
 
@@ -7650,7 +7357,6 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 <!-- /sommaire -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Relations avec l’Union des Comores Programme n° 813 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7667,7 +7373,6 @@ Les principes et la mise en œuvre des accords de coopération monétaire étant
 Les spécificités du programme rendent impossible la définition d’objectifs et d’indicateurs de résultats qui permettraient au responsable du programme de disposer de leviers d’action, dès lors que les mécanismes de la Zone franc sont enclenchés en application des traités internationaux.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 813 Relations avec l’Union des Comores 343 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -7692,7 +7397,6 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Relations avec l’Union des Comores Programme n° 813 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p344-t237 pages=344 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7705,7 +7409,6 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 813 Relations avec l’Union des Comores 345 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -7719,7 +7422,6 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Relations avec l’Union des Comores Programme n° 813 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -7758,7 +7460,6 @@ Depuis 1994, ces unions monétaires ont été complétées par des traités inst
 Pour la partie française, la coopération monétaire avec les pays de la Zone franc est gérée par le service des affaires multilatérales et du développement (SAMD) de la Direction générale du Trésor et de la politique économique (DGTPE), en liaison notamment avec l’Agence France Trésor (AFT) et la Banque de France.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 813 Relations avec l’Union des Comores 347 -->
 
 Depuis mars 1965, une réunion des ministres des finances et des gouverneurs des banques centrales des États de la Zone franc se tient chaque semestre, quelques jours avant les assemblées annuelles et les comités de printemps du FMI et de la Banque mondiale. Ces réunions de ministres sont précédées de réunions de hauts fonctionnaires et d’experts de la Zone.
 
@@ -7771,7 +7472,6 @@ La libre convertibilité de la monnaie de la sous-zone de l’Union des Comores 
 ACTION n° 01 : Relations avec l’Union des Comores
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Relations avec l’Union des Comores Programme n° 813 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -7796,12 +7496,10 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 - aux termes de l’article 23 de la LOLF, les crédits correspondant à la garantie de non-dépréciation des avoirs extérieurs des banques centrales de la Zone franc continueront à être inscrits, le cas échéant, au compte d’opérations monétaires « Pertes et bénéfices de change » ; les avoirs déposés sur les comptes d’opération bénéficient d’une garantie de non-dépréciation vis-à-vis du droit de tirage spécial (DTS), qui constitue l’unité de compte du Fonds monétaire international ; ce mécanisme permet aux banques centrales d’accumuler des plus-values en cas de taux de change favorable ; inversement, la garantie est mise en œuvre lorsque le cours de l’euro est inférieur à celui du DTS, comme ce fut le cas entre 1999 et 2001. Depuis 2002, plus aucun versement n'a eu lieu au titre de la garantie de non-dépréciation.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 813 Relations avec l’Union des Comores 349 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Relations avec l’Union des Comores Programme n° 813 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -7815,7 +7513,6 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 813 Relations avec l’Union des Comores 351 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -7849,7 +7546,6 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2007 AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS Comptes spéciaux 353 -->
 
 ## AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
@@ -7878,7 +7574,6 @@ Il est débité du montant des avances accordées et crédité des remboursement
 * * *
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Comptes spéciaux AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS PLF 2007 -->
 
 Conformément à la décision du Conseil Constitutionnel en date du 29 décembre 2005, la mission que constitue le volet « dépenses » du présent compte d’affectation spéciale est désormais composée de trois programmes au lieu d’un seul :
 
@@ -7891,7 +7586,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 - le programme n° 824, intitulé : « Avances à des services de l’État ». Cette nouvelle présentation permet d’individualiser les trois catégories d’avances, compte tenu de leurs fortes spécificités.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2007 AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS RECETTES ET CRÉDITS 355 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -7912,7 +7606,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 (+ : excédent ;   - : charge)
 
 <!-- p. 356 -->
-<!-- entete-page: 356 AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p356-t233 pages=356 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
@@ -7941,7 +7634,6 @@ Le montant des recettes prévues pour 2007 correspond aux remboursements attendu
 Le remboursement des avances consenties en 2005 et 2006 au budget annexe « Contrôle et exploitation aériens » n’interviendra qu’après 2007.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2007 AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS RECETTES ET CRÉDITS 357 -->
 
 <!-- tableau id=p357-t233 pages=357 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -7959,7 +7651,6 @@ Le remboursement des avances consenties en 2005 et 2006 au budget annexe « Cont
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p358-t233 pages=358 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -7975,7 +7666,6 @@ Le remboursement des avances consenties en 2005 et 2006 au budget annexe « Cont
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2007 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole Programme n° 821 commune 361 -->
 
 ## PROGRAMME 821 : AVANCES À L’AGENCE UNIQUE DE PAIEMENT, AU TITRE DU PRÉFINANCEMENT DES AIDES COMMUNAUTAIRES DE LA POLITIQUE AGRICOLE COMMUNE
 
@@ -7990,7 +7680,6 @@ Le remboursement des avances consenties en 2005 et 2006 au budget annexe « Cont
 <!-- /sommaire -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8007,7 +7696,6 @@ La stratégie du programme consiste à assurer le pré-financement des aides com
 - INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2007 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole CRÉDITS DU PROGRAMME Programme n° 821 commune 363 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -8032,7 +7720,6 @@ La stratégie du programme consiste à assurer le pré-financement des aides com
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -8057,7 +7744,6 @@ La stratégie du programme consiste à assurer le pré-financement des aides com
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2007 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole CRÉDITS DU PROGRAMME Programme n° 821 commune 365 -->
 
 <!-- tableau id=p365-t237 pages=365 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -8070,7 +7756,6 @@ La stratégie du programme consiste à assurer le pré-financement des aides com
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -8084,7 +7769,6 @@ La stratégie du programme consiste à assurer le pré-financement des aides com
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2007 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 821 commune 367 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -8113,7 +7797,6 @@ Pilotage et acteurs : Les avances font l'objet de décisions du ministre chargé
 L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances décidées par le ministre. La direction générale du Trésor et de la politique économique dispose de moyens limités pour contraindre un service bénéficiaire au remboursement de l’avance. Le volet performance ne peut retracer que la conformité du processus de mise en œuvre aux règles d'emploi.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 PLF 2007 -->
 
 <!-- tableau id=p368-t053 pages=368 -->
 | Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole | Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole |
@@ -8127,7 +7810,6 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 ACTION n° 01 : Avances au titre du préfinancement des aides communautaires de la politique agricole commune
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2007 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 821 commune 369 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -8138,7 +7820,6 @@ ACTION n° 01 : Avances au titre du préfinancement des aides communautaires de 
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8167,7 +7848,6 @@ Un tel principe est conforme au bon usage des deniers publics. Il évite que les
 Les avances mises en œuvre en 2003, 2004 et 2005 se sont de fait pliées à cette règle, entrée pleinement en vigueur avec la LOLF.
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2007 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 821 commune 371 -->
 
 <!-- tableau id=p371-t182 pages=371 -->
 - **Titre** : INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
@@ -8180,7 +7860,6 @@ Les avances mises en œuvre en 2003, 2004 et 2005 se sont de fait pliées à cet
 Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation à la règle de neutralité budgétaire des avances du Trésor nécessite la prise d’un décret en Conseil d'État. L'indicateur identifie les avances opérées au moyen d’un tel décret. Comme il a déjà été indiqué dans la présentation de l’objectif, les avances octroyées en 2003, 2004 et 2005 ont, par anticipation, satisfait à la règle de neutralité budgétaire instaurée par la LOLF à compter de 2006. Source des données : DGTPE.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -8194,7 +7873,6 @@ Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLF Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole JUSTIFICATION AU PREMIER EURO Programme n° 821 commune 373 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -8220,7 +7898,6 @@ Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation
 Selon les derniers éléments disponibles, le besoin de trésorerie pour les avances de fin d'année 2006 s'élèverait à 7,0 Md€ (dont, sur le quatrième trimestre 2006, 5,67 Md€ de paiements à la surface et 0,66 Md€ de prime au maintien du troupeau de vaches allaitantes). Des lors, dans le cadre du financement actuel sous formes de deux avances successives et sur la base de remboursements communautaires, le 5 janvier 2007, de 0,7 Md€ environ, et d'un montant de dépenses sur le mois de janvier de 0,3 Md€, il est possible d'estimer le montant nécessaire au titre de l'avance de janvier 2007 à 6,6 Md€ environ. Dans l'hypothèse d'un rythme de dépenses comparable aux prévisions disponibles pour 2006, le montant de crédits nécessaire au préfinancement des aides au titre de la PAC au quatrième trimestre 2007 pourrait s'élever à 7,2 Md€. Cette estimation prend notamment en compte la montée en puissance du soutien découplé consécutive à la réforme dans le secteur du sucre. Il convient d'ajouter à ce total une marge technique pour les deux avances, de 0,2 Md€ respectivement : cette marge permet de prendre en compte les effets potentiels de dépenses de gestion des marchés fin 2007, qui serait supérieures aux chiffres 2006. Eu égard à la volatilité importante du recours à ces interventions, qui dépendent des équilibres de marché sur les marchés agricoles européens (l'épizootie de grippe aviaire impactant par exemple les interventions dans le secteur de la volaille en 2006), ou de crises sanitaires, une marge technique doit en effet être maintenue afin de parer à toute éventualité. Au total, le montant total de crédits nécessaires est évalué a 14,0 Md€.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p374-t237 pages=374 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -8231,7 +7908,6 @@ Selon les derniers éléments disponibles, le besoin de trésorerie pour les ava
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2007 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 377 -->
 
 ## PROGRAMME 823 : AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS
 
@@ -8246,7 +7922,6 @@ Selon les derniers éléments disponibles, le besoin de trésorerie pour les ava
 <!-- /sommaire -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8267,7 +7942,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 - INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État - INDICATEUR 1.2 : Respect des conditions de durée des avances du Trésor
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2007 Avances à des organismes distincts de l’État et gérant des services publics CRÉDITS DU PROGRAMME Programme n° 823 379 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -8292,7 +7966,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p380-t237 pages=380 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -8305,7 +7978,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2007 Avances à des organismes distincts de l’État et gérant des services publics PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 823 381 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -8319,7 +7991,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -8344,7 +8015,6 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 ACTION n° 01 : Avances à des organismes distincts de l’État et gérant des services publics
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2007 Avances à des organismes distincts de l’État et gérant des services publics PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 823 383 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -8353,7 +8023,6 @@ ACTION n° 01 : Avances à des organismes distincts de l’État et gérant des 
 La présentation du programme, à la page précédente, vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8386,7 +8055,6 @@ Un tel principe est conforme au bon usage des deniers publics. Il évite que les
 Il est à noter que cette règle n'existait pas avant l'entrée en vigueur de la LOLF ; pour autant, aucune avance mise en œuvre entre 2003 et 2005 n’y a dérogé. L'objectif est dès lors de maintenir ce premier indicateur à zéro, en 2007 et ultérieurement.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2007 Avances à des organismes distincts de l’État et gérant des services publics OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 823 385 -->
 
 Le second indicateur porte sur le respect des conditions de durée de l'avance. Chaque avance est prévue pour une durée déterminée, conformément aux dispositions de l'article 24 de la LOLF.
 
@@ -8426,7 +8094,6 @@ Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -8440,7 +8107,6 @@ Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLF Avances à des organismes distincts de l’État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 387 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -8472,7 +8138,6 @@ Répondant soit à des situations d'urgence -qu'il s'agisse d'assurer la continu
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2007 Avances à des services de l’État Programme n° 824 389 -->
 
 ## PROGRAMME 824 : AVANCES À DES SERVICES DE L’ÉTAT
 
@@ -8487,7 +8152,6 @@ Répondant soit à des situations d'urgence -qu'il s'agisse d'assurer la continu
 <!-- /sommaire -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Avances à des services de l’État Programme n° 824 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8508,7 +8172,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 - INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État - INDICATEUR 1.2 : Respect des conditions de durée des avances du Trésor
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 824 Avances à des services de l’État 391 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -8533,7 +8196,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Avances à des services de l’État Programme n° 824 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p392-t237 pages=392 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -8546,7 +8208,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 824 Avances à des services de l’État 393 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -8560,7 +8221,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Avances à des services de l’État Programme n° 824 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -8579,7 +8239,6 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 ACTION n° 01 : Avances au budget annexe « Contrôle et exploitation aériens »
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 824 Avances à des services de l’État 395 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -8590,7 +8249,6 @@ Les ressources du budget annexe « Contrôle et exploitation aériens » sont co
 Par décision du ministre, cette dernière ressource a été remplacée par un financement au moyen d’avances. Dans l’attente d’un retour à l’équilibre financier du budget annexe, ces avances annuelles apporteront le complément nécessaire aux ressources d’emprunt.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Avances à des services de l’État Programme n° 824 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8623,7 +8281,6 @@ Un tel principe est conforme au bon usage des deniers publics. Il évite que les
 Il est à noter que cette règle n'existait pas avant l'entrée en vigueur de la LOLF ; pour autant, aucune avance mise en œuvre entre 2003 et 2005 n’y a dérogé. Et l'objectif est de maintenir ce premier indicateur à zéro, en 2007 et ultérieurement.
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 824 Avances à des services de l’État 397 -->
 
 Le second indicateur porte sur le respect des conditions de durée de l'avance. Chaque avance est prévue pour une durée déterminée, conformément aux dispositions de l'article 24 de la LOLF.
 
@@ -8663,7 +8320,6 @@ Précision méthodologique : l'article 24 de la LOLF prévoit qu'un décret en C
 [* : L’avance accordée en 2007 permet notamment au BACEA de payer l'amortissement annuel 2007 (16 M€) des prêts consentis en 2005 et 2006 à partir du compte de concours financier] Source des données : DGTPE.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Avances à des services de l’État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -8677,7 +8333,6 @@ Précision méthodologique : l'article 24 de la LOLF prévoit qu'un décret en C
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 824 Avances à des services de l’État 399 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -8709,7 +8364,6 @@ Jusqu’à la fin de 2005, le recours à l’emprunt s’effectuait auprès d’
 En substituant ainsi à un financement bancaire à taux élevés une ressource levée au taux moyen de la dette négociable de l’État de même maturité, l’État réduit sa charge d’intérêt et limite la fragmentation de la dette publique, conformément aux recommandations faites en 2005, dans son rapport pour une gestion consolidée de la dette de l'État, par M. Paul Girod, sénateur et rapporteur spécial de la mission « Engagements financiers de l'État ».
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Avances à des services de l’État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p400-t252 pages=400 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -8720,7 +8374,6 @@ En substituant ainsi à un financement bancaire à taux élevés une ressource l
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2007 AVANCES À L’AUDIOVISUEL PUBLIC Comptes spéciaux 401 -->
 
 ## AVANCES À L’AUDIOVISUEL PUBLIC
 
@@ -8753,7 +8406,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 - le programme n° 822, anciennement unique et dénommé « Avances aux organismes de l’audiovisuel public », voit son objet réduit à la « Télévision », regroupant les dotations attribuées à France Télévisions et à ARTE France ;
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Comptes spéciaux AVANCES À L’AUDIOVISUEL PUBLIC PLF 2007 -->
 
 - deux nouveaux programmes sont créés :
 
@@ -8762,7 +8414,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 - le programme n° 826, intitulé : « Patrimoine audiovisuel », regroupant la dotation attribuée à l’Institut national de l’audiovisuel (INA).
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2007 RECETTES ET CRÉDITS AVANCES À L’AUDIOVISUEL PUBLIC 403 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -8780,7 +8431,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 (+ : excédent ;   - : charge)
 
 <!-- p. 404 -->
-<!-- entete-page: 404 AVANCES À L’AUDIOVISUEL PUBLIC RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p404-t233 pages=404 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
@@ -8812,7 +8462,6 @@ Au total, les ressources allouées par cette mission aux organismes de l’audio
 En outre, les ressources propres des organismes devraient progresser en PLF 2007 de 5,4 % par rapport à la LFI 2006, grâce à un marché publicitaire orienté à la hausse et notamment caractérisé en 2007 par son ouverture au secteur de la grande distribution sur les chaînes de télévision hertziennes.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2007 RECETTES ET CRÉDITS AVANCES À L’AUDIOVISUEL PUBLIC 405 -->
 
 Dès lors, l’ensemble des ressources du service public de l’audiovisuel pour 2007 devrait s’élever à 3 706,92 millions € HT, en progression de 3,1 % par rapport à la LFI 2006.
 
@@ -8841,7 +8490,6 @@ Ressources propres du secteur audiovisuel public (HT) 904,32
 Budget total du secteur audiovisuel public (HT) 3 706,92
 
 <!-- p. 406 -->
-<!-- entete-page: 406 AVANCES À L’AUDIOVISUEL PUBLIC RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p406-t233 pages=406 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -8862,7 +8510,6 @@ Budget total du secteur audiovisuel public (HT) 3 706,92
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2007 RECETTES ET CRÉDITS AVANCES À L’AUDIOVISUEL PUBLIC 407 -->
 
 <!-- tableau id=p407-t233 pages=407 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -8878,7 +8525,6 @@ Budget total du secteur audiovisuel public (HT) 3 706,92
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2007 Programme n° 822 Télévision 409 -->
 
 ## PROGRAMME 822 : TÉLÉVISION
 
@@ -8893,7 +8539,6 @@ Budget total du secteur audiovisuel public (HT) 3 706,92
 <!-- /sommaire -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Télévision Programme n° 822 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8932,7 +8577,6 @@ Télévisions (hors coût de diffusion) - INDICATEUR 2.2 : Part des dépenses de
 Télévisions
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 822 Télévision 411 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -8959,7 +8603,6 @@ Télévisions
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Télévision Programme n° 822 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -8990,7 +8633,6 @@ Télévisions
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 822 Télévision 413 -->
 
 <!-- tableau id=p413-t237 pages=413 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9003,7 +8645,6 @@ Télévisions
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Télévision Programme n° 822 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES6
 
@@ -9019,7 +8660,6 @@ Télévisions
 [^6]: 6 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 822 Télévision 415 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -9040,7 +8680,6 @@ Action n°01 (89,95%)
 Action n°02 (10,05%)
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Télévision Programme n° 822 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -9055,7 +8694,6 @@ ACTION n° 01 : France Télévisions
 ACTION n° 02 : Arte France
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 822 Télévision 417 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -9080,7 +8718,6 @@ Par ailleurs, France 4, détenue à 89 % par France Télévisions et à 11 % par
 - En matière d’adaptation des programmes aux personnes sourdes et malentendantes, le volume des programmes sous-titrés des chaînes du groupe France Télévisions doit atteindre 50 % fin 2006.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Télévision Programme n° 822 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 02 Arte France
 
@@ -9095,7 +8732,6 @@ ARTE France est dotée d’une structure tripolaire : un groupement européen d�
 - le renforcement des actions de communication destinées au soutien des programmes de la chaîne et au maintien de sa place dans la presse.
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 822 Télévision 419 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9125,7 +8761,6 @@ Quatre indicateurs ont été retenus:
 Précision méthodologique : taux de progression du budget d’approvisionnement en programmes de culture et de connaissance, rapporté au taux de progression du coût de grille total.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Télévision Programme n° 822 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p420-t143 pages=420 -->
 - **Titre** : INDICATEUR 1.2 : Audience cumulée hebdomadaire des chaînes de France Télévisions et d’ARTE France
@@ -9163,7 +8798,6 @@ Précision méthodologique : pour ARTE France, le calcul du pourcentage ne prend
 Précision méthodologique : ARTE France n’étant pas soumis à l’obligation de diversification des producteurs en faveur des producteurs indépendants (décret n° 2001-609 du 9 juillet 2001 pris pour l'application du 3° des articles 27 et 71 de la loi n° 86-1067 du 30 septembre 1986, relatif à la contribution des éditeurs de services de télévision diffusés en clair par voie hertzienne terrestre en mode analogique au développement de la production d'œuvres cinématographiques et audiovisuelles), l’indicateur donne le nombre total de producteurs avec lesquels ARTE France s’est engagé dans l’année. Source des données : ARTE France.
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 822 Télévision 421 -->
 
 ## OBJECTIF n°2 : Gérer efficacement les fonds publics consacrés à l’audiovisuel, en donnant la priorité aux dépenses de programmes (du point de vue du contribuable)
 
@@ -9196,7 +8830,6 @@ Précisions méthodologiques : coût de grille de programmes rapporté aux charg
 Précision méthodologique : les dépenses de programmes n’intègrent pas les coûts de diffusion. Source des données : rapports de gestion 2004 et 2005 et budget 2006 d’ARTE France.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Télévision Programme n° 822 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n°3 : Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion (du point de vue du contribuable)
 
@@ -9235,7 +8868,6 @@ Précision méthodologique : ARTE France présente un ratio  dépenses de person
 Précisions méthodologiques : l’emploi intermittent prend en compte les cachetiers ; le calcul de la donnée 2005 ne prend pas en compte France 4. Source des données : rapports de gestion 2004 et 2005 et contrat d’objectifs et de moyens de France Télévisions.
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 822 Télévision 423 -->
 
 <!-- tableau id=p423-t196 pages=423 -->
 - **Titre** : INDICATEUR 3.3 : Part des ressources propres rapportées aux ressources totales, concernant France Télévisions
@@ -9248,7 +8880,6 @@ Précisions méthodologiques : l’emploi intermittent prend en compte les cache
 Source des données : rapports de gestion 2004 et 2005 et budget 2006 de France Télévisions.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Télévision Programme n° 822 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -9263,7 +8894,6 @@ Source des données : rapports de gestion 2004 et 2005 et budget 2006 de France 
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 822 Télévision 425 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -9305,7 +8935,6 @@ La dotation publique allouée à France Télévisions s’élève en PLF 2007 à
 - la poursuite du sous-titrage des programmes pour les personnes sourdes et malentendantes, la loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées posant le principe général d’adaptation de la totalité des programmes télévisés, à l’exception des messages publicitaires, dans un délai maximum de cinq ans suivant la publication de la loi, pour toutes les chaînes dépassant un certain seuil d’audience, dont les chaînes publiques ;
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Télévision Programme n° 822 JUSTIFICATION AU PREMIER EURO PLF -->
 
 - dans une moindre mesure, le renforcement de la grille des chaînes de la TNT, France 4, France 5, et France O, dont le passage en TNT en Île-de-France, annoncé par le Président de la République est prévu pour la fin 2006. Par ailleurs, le déploiement du système de gestion financière intégrée en matière de finances et de ressources humaines, ARIANE, au sein du groupe France Télévisions permet de prévoir des effets de synergie majeurs. En effet, ce système permettra de faire à terme, malgré un surcoût en investissement et en maintenance, des économies de gestion et des gains de qualité, notamment pour la gestion budgétaire et la consolidation des comptes. La mise en place de ces systèmes permettra un meilleur suivi de la gestion et générera des économies financières.
 
@@ -9339,7 +8968,6 @@ La dotation publique allouée à ARTE France s’élève en PLF 2007 à 214,328 
 - financer la prise en charge du sous-titrage pour les sourds et malentendants des programmes apportés au GEIE.
 
 <!-- p. 427 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 822 Télévision 427 -->
 
 Les dépenses de programmes et de diffusion, qui sont estimées respectivement à 110 millions € et 21 millions €, permettront à ARTE de maintenir une grille attractive avec une durée de diffusion étendue. Les dépenses de personnels, permanents et occasionnels, sont évaluées à 16 millions €. La contribution au groupement européen d’intérêt économique (ARTE GEIE) s’élève quant à elle à 49 millions €. Elle finance une partie des coûts de diffusion, de traduction, d’achat des programmes, ainsi que des frais de structure.
 
@@ -9356,7 +8984,6 @@ Les dépenses d’ARTE France devraient se décomposer en 2007 comme suit :
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2007 Programme n° 825 Radio 429 -->
 
 ## PROGRAMME 825 : RADIO
 
@@ -9371,7 +8998,6 @@ Les dépenses d’ARTE France devraient se décomposer en 2007 comme suit :
 <!-- /sommaire -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Radio Programme n° 825 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -9410,7 +9036,6 @@ France-Le Mouv’ - INDICATEUR 1.4 : Nombre de visiteurs uniques du site Interne
 - INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation - INDICATEUR 3.2 : Part de l’emploi non permanent dans l’emploi total, concernant RFI - INDICATEUR 3.3 : Part des ressources propres dans les ressources totales, concernant Radio France
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 825 Radio 431 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -9437,7 +9062,6 @@ France-Le Mouv’ - INDICATEUR 1.4 : Nombre de visiteurs uniques du site Interne
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Radio Programme n° 825 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p432-t237 pages=432 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9450,7 +9074,6 @@ France-Le Mouv’ - INDICATEUR 1.4 : Nombre de visiteurs uniques du site Interne
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 825 Radio 433 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES7
 
@@ -9466,7 +9089,6 @@ France-Le Mouv’ - INDICATEUR 1.4 : Nombre de visiteurs uniques du site Interne
 [^7]: 7 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Radio Programme n° 825 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -9487,7 +9109,6 @@ Action n°01 (89,99%)
 Action n°02 (10,01%)
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 825 Radio 435 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -9506,7 +9127,6 @@ ACTION n° 01 : Radio France
 ACTION n° 02 : Radio France Internationale
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Radio Programme n° 825 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -9527,7 +9147,6 @@ Par ailleurs, Radio France a su poursuivre son activité et réaliser d’import
 Enfin, le conseil d’administration de Radio France a approuvé, le 12 juillet 2006, un projet de contrat d’objectifs et de moyens (COM) négocié avec l’État pour la période 2006-2009. Ce document est le fruit de plusieurs mois de négociation, qui ont été l’occasion, au cours de plusieurs réunions thématiques d’aborder dans le détail les activités de la société et de mettre à plat les grands enjeux stratégiques et les défis qu’elle se doit de relever. Il s’agit notamment, dans un contexte de concurrence accrue et d’évolution rapide du paysage médiatique, de préciser et conforter les sept chaînes et les formations musicales de Radio France dans leurs missions de service public tout en permettant à la société de réaliser de nouveaux développements tels que l’extension de la diffusion FM, le déploiement de la radio numérique ou encore le développement de chaînes thématiques dérivées et de nouveaux services.
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 825 Radio 437 -->
 
 L'État a souhaité donner à Radio France les moyens de rester le premier groupe radiophonique de France et de financer parallèlement, sans que cela n’entame les moyens consacrés à son activité, la réhabilitation de la Maison de Radio France, rendue nécessaire pour des raisons de sécurité. Cette dernière sera aussi l’occasion d’offrir à ses occupants et spectateurs le cadre et l’outil de travail d’une radio du 21ème siècle et de créer un auditorium de 1500 places pour les formations musicales de Radio France. ACTION n° 02 Radio France Internationale
 
@@ -9546,7 +9165,6 @@ Les développements actuels des activités de RFI sont les suivants :
 - le renforcement de l’information en Afrique.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Radio Programme n° 825 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9586,7 +9204,6 @@ Précisions méthodologiques : en raison des différents formats radiophoniques 
 - pour France Culture et France Musique, dont l’écoute est plus ponctuelle (en raison du format thématique), l’audience est mesurée sur une durée de trois semaines. Source des données : rapports d’activité de Radio France.
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 825 Radio 439 -->
 
 <!-- tableau id=p439-t164 pages=439 -->
 - **Titre** : INDICATEUR 1.2 : Nombre de titres musicaux différents diffusés sur les antennes de Radio France
@@ -9619,7 +9236,6 @@ Précision méthodologique : une seule radio est prise en compte : Le Mouv’ ; 
 Source des données : RFI.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Radio Programme n° 825 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n°2 : Gérer efficacement les fonds publics consacrés à l’audiovisuel, en donnant la priorité aux dépenses de programmes (du point de vue du contribuable)
 
@@ -9652,7 +9268,6 @@ Source des données : rapports d’activité et rapport de gestion 2005 de Radio
 Précisions méthodologiques : le coût de l’heure produite est calculé à partir du rapport entre les charges opérationnelles (hors coût de réhabilitation de la Maison de la radio et coûts de création de radio) et le volume total de diffusion. Source des données : rapports d’activité de Radio France.
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 825 Radio 441 -->
 
 ## OBJECTIF n°3 : Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion (du point de vue du contribuable)
 
@@ -9688,7 +9303,6 @@ Source des données : rapports d’activité 2004 et 2005 et budgets 2006.
 Précision méthodologique : rapport en termes de masse salariale. Source des données : rapports d’activité 2004 et 2005 et budget 2006.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Radio Programme n° 825 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p442-t184 pages=442 -->
 - **Titre** : INDICATEUR 3.3 : Part des ressources propres dans les ressources totales, concernant Radio France
@@ -9701,7 +9315,6 @@ Précision méthodologique : rapport en termes de masse salariale. Source des do
 Précision méthodologique : le chiffre d’affaires constitue les ressources totales. Source des données : rapports d’activité 2004 et 2005 et budget 2006.
 
 <!-- p. 443 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 825 Radio 443 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -9716,7 +9329,6 @@ Précision méthodologique : le chiffre d’affaires constitue les ressources to
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Radio Programme n° 825 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -9760,7 +9372,6 @@ Par ailleurs, Radio France entrera dans la phase active de la réhabilitation de
 - la mise en œuvre d’économies et de synergies, tirant entre autres parti des gains tirés du processus de numérisation.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 825 Radio 445 -->
 
 En 2007, les charges d’exploitation devraient se décomposer comme suit :
 
@@ -9796,7 +9407,6 @@ La dotation publique allouée à RFI au titre de la redevance en PLF 2007 s’é
 - la réorganisation du travail rendue possible par la numérisation de la production réalisée les années passées.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Radio Programme n° 825 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p446-t268 pages=446 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -9807,7 +9417,6 @@ La dotation publique allouée à RFI au titre de la redevance en PLF 2007 s’é
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2007 Patrimoine audiovisuel Programme n° 826 449 -->
 
 ## PROGRAMME 826 : PATRIMOINE AUDIOVISUEL
 
@@ -9822,7 +9431,6 @@ La dotation publique allouée à RFI au titre de la redevance en PLF 2007 s’é
 <!-- /sommaire -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Patrimoine audiovisuel Programme n° 826 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -9849,7 +9457,6 @@ L’objectif 1 vise à évaluer la performance de l’INA en matière de conserv
 - INDICATEUR 2.1 : Frais de personnels rapportés aux ressources - INDICATEUR 2.2 : Frais généraux rapportés aux charges d’exploitation - INDICATEUR 2.3 : Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 826 Patrimoine audiovisuel 451 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -9874,7 +9481,6 @@ L’objectif 1 vise à évaluer la performance de l’INA en matière de conserv
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Patrimoine audiovisuel Programme n° 826 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p452-t237 pages=452 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9887,7 +9493,6 @@ L’objectif 1 vise à évaluer la performance de l’INA en matière de conserv
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 826 Patrimoine audiovisuel 453 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES8
 
@@ -9903,7 +9508,6 @@ L’objectif 1 vise à évaluer la performance de l’INA en matière de conserv
 [^8]: 8 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Patrimoine audiovisuel Programme n° 826 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -9917,7 +9521,6 @@ L’objectif 1 vise à évaluer la performance de l’INA en matière de conserv
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 826 Patrimoine audiovisuel 455 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -9936,7 +9539,6 @@ En perpétuelle croissance, les fonds du patrimoine audiovisuel gérés par l’
 ACTION n° 01 : Institut national de l’audiovisuel
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Patrimoine audiovisuel Programme n° 826 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -9971,7 +9573,6 @@ Comme en dispose l’article 49 de la loi n° 86-1067 du 30 septembre 1986 relat
 L’année 2006 marque une nouvelle étape d’accélération dans la mise en œuvre du Plan de sauvegarde et de numérisation (PSN), conformément aux objectifs retenus par le contrat d’objectifs et de moyens 2005 – 2009. Le budget total affecté au PSN a été porté à 11,7 millions € dans le budget 2006. Au global, le volume prévisionnel d’heures traitées en 2006 augmente de 22% par rapport à 2005  (67 520 heures contre 55 435 heures), au bénéfice de l’ensemble des filières, pour une augmentation de 16% du budget. Sur le volet « Film », les transferts en télécinéma passent de 5 300 heures en 2005 à 6 370 heures en 2006 et un effort particulier porte sur les travaux préparatoires à la numérisation (vérification et remise en état mécanique des supports film). En termes budgétaires, ces travaux représentent les enveloppes les plus importantes, compte tenu de leur coût unitaire élevé de traitement. En Vidéo, le volume d’heures traitées atteint 31 250 heures en 2006, contre 28 100 heures en 2005. En Radio, une étape importante a été franchie avec la consolidation des chaînes industrielles de sauvegarde pour le traitement des bandes 6,25 mm. Le volume prévisionnel de traitement des fonds radio représente 29 900 heures fin 2006 contre 22 000 heures en 2005. Au total, fin 2006, 325 000 heures de programmes devraient être disponibles en ligne pour les professionnels, dont 275 000 heures de télévision et 50 000 heures de radio. De plus, la première phase d’une offre nouvelle à destination du grand public permet désormais la consultation sur Internet d’un fonds de 10 000 heures de télévision et de radio.
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 826 Patrimoine audiovisuel 457 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10004,7 +9605,6 @@ Le présent objectif, dont l’intitulé reprend précisément celui de la missi
 Précision méthodologique : calcul effectué sur la base de 833 200 heures. Source des données : rapport de gestion 2005 de l’INA, rapport d’exécution du contrat d’objectifs et de moyens 2000-2003 (COM 1 ; établi par un audit indépendant) et contrat d’objectifs et de moyens 2005-2009 (COM 2) de l’INA.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Patrimoine audiovisuel Programme n° 826 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p458-t196 pages=458 -->
 - **Titre** : INDICATEUR 1.2 : Part du chiffre d’affaires de l’Institut national de l’audiovisuel (INA) résultant des cessions de droits, au sein de son chiffre d’affaires total
@@ -10035,7 +9635,6 @@ La maîtrise de la gestion des organismes de l’audiovisuel public rend nécess
 - la part des ressources propres rapportées aux ressources totales : cet indicateur doit permettre de vérifier que l’intensification et la diversification des activités de l’INA s’accompagne bien d’une maîtrise de l’équilibre entre ressources propres et ressources publiques.
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 826 Patrimoine audiovisuel 459 -->
 
 <!-- tableau id=p459-t186 pages=459 -->
 - **Titre** : INDICATEUR 2.1 : Frais de personnels rapportés aux ressources
@@ -10068,7 +9667,6 @@ Source des données : rapport de gestion 2005 de l’INA, rapport d’exécution
 Source des données : rapport de gestion 2005 de l’INA, rapport d’exécution du contrat d’objectifs et de moyens 2000-2003 (COM 1 ; établi par un audit indépendant) et contrat d’objectifs et de moyens 2005-2009 (COM 2) de l’INA.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Patrimoine audiovisuel Programme n° 826 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -10082,7 +9680,6 @@ Source des données : rapport de gestion 2005 de l’INA, rapport d’exécution
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLF JUSTIFICATION AU PREMIER EURO Programme n° 826 Patrimoine audiovisuel 461 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -10114,7 +9711,6 @@ La dotation publique allouée à l’INA s’élève en PLF 2007 à 80,455 milli
 - autres (amortissements, charges financières et exceptionnelles) : 13%.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Patrimoine audiovisuel Programme n° 826 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p462-t268 pages=462 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -10125,7 +9721,6 @@ La dotation publique allouée à l’INA s’élève en PLF 2007 à 80,455 milli
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2007 AVANCES AUX COLLECTIVITÉS TERRITORIALES Comptes spéciaux 463 -->
 
 ## AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
@@ -10152,7 +9747,6 @@ Avances sur le montant des impositions revenant aux départements, communes, ét
 Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, article 46, I et II ; PROJET DE LOI DE FINANCES POUR 2007 : article portant modification de l’intitulé de la 1re section du compte et de la désignation de son ordonnateur principal.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Comptes spéciaux AVANCES AUX COLLECTIVITÉS TERRITORIALES PLF 2007 -->
 
 Objet : Ce compte de concours financiers est composé de deux sections :
 
@@ -10161,7 +9755,6 @@ Objet : Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2007 AVANCES AUX COLLECTIVITÉS TERRITORIALES RECETTES ET CRÉDITS 465 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -10185,7 +9778,6 @@ Objet : Ce compte de concours financiers est composé de deux sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 466 -->
-<!-- entete-page: 466 AVANCES AUX COLLECTIVITÉS TERRITORIALES RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p466-t233 pages=466 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
@@ -10217,7 +9809,6 @@ Depuis 2006, la section retrace également le recouvrement et le reversement de 
 La prévision 2007 intègre une progression des émissions et recouvrements d’impôts locaux de l’ordre de 4,7 %, qui résulte essentiellement du dynamisme des bases d’impositions ; s’y trouve incluse la part de la TIPP revenant aux départements (4,94 milliards €).
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2007 AVANCES AUX COLLECTIVITÉS TERRITORIALES RECETTES ET CRÉDITS 467 -->
 
 <!-- tableau id=p467-t233 pages=467 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
@@ -10238,7 +9829,6 @@ La prévision 2007 intègre une progression des émissions et recouvrements d’
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 AVANCES AUX COLLECTIVITÉS TERRITORIALES RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p468-t233 pages=468 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
@@ -10254,7 +9844,6 @@ La prévision 2007 intègre une progression des émissions et recouvrements d’
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2007 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 471 -->
 
 ## PROGRAMME 832 : AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDONIE
 
@@ -10269,7 +9858,6 @@ La prévision 2007 intègre une progression des émissions et recouvrements d’
 <!-- /sommaire -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -10284,7 +9872,6 @@ Ce programme s’inscrit dans le cadre de la politique générale d’aide aux c
 La stratégie du programme consiste à traiter les demandes dans des délais réduits, compatibles avec l’urgence du besoin des demandeurs en difficulté ou dont les besoins de trésorerie sont immédiats, tout en s’assurant du respect des modalités d’attribution de ces dispositifs et de l’optimisation de l’usage des crédits alloués.
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2007 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie CRÉDITS DU PROGRAMME Programme n° 832 473 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -10315,7 +9902,6 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -10344,7 +9930,6 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2007 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie CRÉDITS DU PROGRAMME Programme n° 832 475 -->
 
 <!-- tableau id=p475-t237 pages=475 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -10357,7 +9942,6 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -10384,7 +9968,6 @@ Action n°03 (0,00%)
 Action n°04 (0,00%)
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2007 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 832 477 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -10415,7 +9998,6 @@ ACTION n° 03 : Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 
 ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -10440,7 +10022,6 @@ Finalités : L'objet de cette action est de permettre au ministre de l'économie
 Mise en œuvre : En application de l'article 14 de la loi du 23 décembre 1946, le ministre chargé des finances est autorisé à accorder les avances susmentionnées. On observe cependant qu’aucune avance n'a été accordée à ce titre depuis plusieurs années. Ces avances, qui doivent être remboursées sur le produit de l'emprunt réalisé et portent intérêt au taux de cet emprunt, sont devenues peu attractives depuis quelques années, par suite de la baisse des taux d'intérêt du marché, auquel les collectivités locales ont largement accès.
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2007 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 832 479 -->
 
 ## ACTION n° 03 Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
 
@@ -10459,12 +10040,10 @@ Le nouveau dispositif mis en place pour dix ans a introduit un coefficient de d�
 Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 millions €.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 481 -->
-<!-- entete-page: PLF Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 481 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -10481,7 +10060,6 @@ Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 million
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -10517,7 +10095,6 @@ La durée de ces avances ne peut excéder deux ans ou, en cas de renouvellement,
 Le solde de ces crédits, qui s'élève à 1 289 295 €, est réservé à la procédure centralisée. Ce montant est nécessaire en cas d'une éventuelle demande d'utilisation de ce dispositif par une ou plusieurs collectivités. Il offre une marge de manœuvre immédiate.
 
 <!-- p. 483 -->
-<!-- entete-page: PLF Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 483 -->
 
 <!-- tableau id=p483-t204 pages=483 -->
 - **Titre** : ACTION n° 02 : Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales
@@ -10556,7 +10133,6 @@ La provision inscrite en 2006 est reconduite en 2007, afin de pouvoir donner sat
 (Aucun crédit n’est ouvert en 2007 au titre de cette action)
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p484-t196 pages=484 -->
 - **Titre** : ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
@@ -10582,7 +10158,6 @@ La provision inscrite en 2006 est reconduite en 2007, afin de pouvoir donner sat
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2007 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers Programme n° 833 organismes 487 -->
 
 ## PROGRAMME 833 : AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
 
@@ -10597,7 +10172,6 @@ La provision inscrite en 2006 est reconduite en 2007, afin de pouvoir donner sat
 <!-- /sommaire -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -10638,7 +10212,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 - INDICATEUR 4.1 : Pourcentage des trop-perçus constatés au cours de l’année n-1 et apurés au 31 décembre de l’année n
 
 <!-- p. 489 -->
-<!-- entete-page: PLF 2007 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers CRÉDITS DU PROGRAMME Programme n° 833 organismes 489 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -10665,7 +10238,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -10688,7 +10260,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2007 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers CRÉDITS DU PROGRAMME Programme n° 833 organismes 491 -->
 
 <!-- tableau id=p491-t237 pages=491 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -10701,7 +10272,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -10722,7 +10292,6 @@ Action n°01 (93,69%)
 Action n°02 (6,31%)
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2007 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 833 organismes 493 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -10737,7 +10306,6 @@ ACTION n° 01 : Avances sur le montant des impositions revenant aux régions, d�
 ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -10766,14 +10334,12 @@ L’article 59 de la loi de finances pour 2004 définit le montant du reversemen
 Cette part est obtenue, pour l’ensemble des départements, par l’application d’une fraction du tarif de la TIPP aux quantités de carburant vendues sur le territoire national.
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2007 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 833 organismes 495 -->
 
 Chaque département reçoit un pourcentage de la fraction de tarif de la taxe qui est égal au montant des dépenses exécutées par l’État en 2003, année précédent le transfert de la compétence, et des dépenses exécutées par le département en 2004 au titre du RMA, rapporté au montant total de ces dépenses dans l’ensemble des départements.
 
 Ces versements sont effectués mensuellement, par douzièmes, à raison du montant du droit à compensation du département. Si le produit affecté à chaque département en vertu du pourcentage de la fraction de tarif qui lui est attribuée par la loi de finances représente un montant supérieur au montant de son droit à compensation, la différence fait l’objet d’un versement complémentaire dès ce montant connu.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10802,7 +10368,6 @@ L’article 46 de la loi de finances pour 2006 précise que cette part est vers�
 Il convient d’observer, qu’au titre d’un mois donné, les versements d’avances sont effectués normalement en une seule fois par le comptable. Il n’est donc pas nécessaire de suivre les dates de versement par département.
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2007 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 497 -->
 
 <!-- tableau id=p497-t186 pages=497 -->
 - **Titre** : INDICATEUR 2.1 : Pourcentage des opérations de versement réalisées par le comptable à la date prévue
@@ -10837,7 +10402,6 @@ A titre indicatif, pour 2004, le rapprochement effectué a permis de procéder �
 Précision méthodologique : le rapprochement s’effectue au 31 décembre de l’année, au niveau national. Source des données : DGCP / Comptabilité générale de l’État (Infocentre comptable).
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n°4 : Réduire le délai de remboursement par les collectivités des sommes versées à tort par l’État (du point de vue du contribuable)
 
@@ -10864,7 +10428,6 @@ La régularisation du compte 463.444 est habituellement opérée par prélèveme
 Source des données : DGCP / Comptabilité générale de l’État (Infocentre comptable).
 
 <!-- p. 499 -->
-<!-- entete-page: PLF Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 499 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -10879,7 +10442,6 @@ Source des données : DGCP / Comptabilité générale de l’État (Infocentre c
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -10907,7 +10469,6 @@ Les crédits inscrits pour 2007 à cette action constituent le support budgétai
 Les éléments de prévision des émissions d’impôts directs locaux pour 2007 sont fournis dans le cadre de l’évaluation des recettes de la section de compte ; la part des crédits correspondants aux remboursements et dégrèvements se trouve justifiée au programme du budget général intitulé : « Remboursements et dégrèvements d’impôts locaux ».
 
 <!-- p. 501 -->
-<!-- entete-page: PLF Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 501 -->
 
 <!-- tableau id=p501-t224 pages=501 -->
 - **Titre** : ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
@@ -10939,7 +10500,6 @@ La compensation au profit des départements du transfert de la gestion et du pai
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLF 2007 PRÊTS À DES ÉTATS ÉTRANGERS Comptes spéciaux 503 -->
 
 ## PRÊTS À DES ÉTATS ÉTRANGERS
 
@@ -10970,7 +10530,6 @@ La première section est :
 - créditée des remboursements en capital sur les prêts ainsi consentis.
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Comptes spéciaux PRÊTS À DES ÉTATS ÉTRANGERS PLF 2007 -->
 
 La deuxième section, qui retrace l’exécution des accords conclus avec les gouvernements étrangers portant consolidation des dettes de leur pays envers la France, est :
 
@@ -10985,7 +10544,6 @@ La deuxième section, qui retrace l’exécution des accords conclus avec les go
 Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 505 -->
-<!-- entete-page: PLF 2007 RECETTES ET CRÉDITS PRÊTS À DES ÉTATS ÉTRANGERS 505 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -11010,7 +10568,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 (+ : excédent ;   - : charge)
 
 <!-- p. 506 -->
-<!-- entete-page: 506 PRÊTS À DES ÉTATS ÉTRANGERS RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p506-t233 pages=506 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
@@ -11041,7 +10598,6 @@ Est également constaté en recettes de la section le remboursement des prêts r
 Provenant uniquement de remboursements sur des prêts à taux fixe et dix ans de différé, les recettes de cette section sont déterminées sur la base des engagements effectués (environ 1,1 milliard €) sur l’ensemble des vingt années antérieures à 1998. Aussi le montant prévu pour 2007 demeure-t-il proche de celui de 2006.
 
 <!-- p. 507 -->
-<!-- entete-page: PLF 2007 RECETTES ET CRÉDITS PRÊTS À DES ÉTATS ÉTRANGERS 507 -->
 
 <!-- tableau id=p507-t233 pages=507 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
@@ -11063,7 +10619,6 @@ Provenant uniquement de remboursements sur des prêts à taux fixe et dix ans de
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: 508 PRÊTS À DES ÉTATS ÉTRANGERS RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p508-t233 pages=508 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
@@ -11082,7 +10637,6 @@ Provenant uniquement de remboursements sur des prêts à taux fixe et dix ans de
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLF 2007 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 511 -->
 
 ## PROGRAMME 851 : PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE
 
@@ -11097,7 +10651,6 @@ Provenant uniquement de remboursements sur des prêts à taux fixe et dix ans de
 <!-- /sommaire -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -11122,7 +10675,6 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 - INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation)
 
 <!-- p. 513 -->
-<!-- entete-page: PLF 2007 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure CRÉDITS DU PROGRAMME Programme n° 851 513 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -11147,7 +10699,6 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -11170,7 +10721,6 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLF 2007 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure CRÉDITS DU PROGRAMME Programme n° 851 515 -->
 
 <!-- tableau id=p515-t237 pages=515 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -11183,7 +10733,6 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -11197,7 +10746,6 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLF 2007 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 851 517 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -11212,7 +10760,6 @@ Modalités d’action : La liste des pays éligibles au programme fait l’objet
 ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -11225,7 +10772,6 @@ Ces crédits doivent respecter les règles de l’OCDE en matière de crédits d
 Les décisions de financement sont prises pour chaque projet par le ministre de l’économie, des finances et de l’industrie, sur avis d’un comité interministériel présidé par la Direction générale du Trésor et de la politique économique (DGTPE). La France signe avec les pays bénéficiaires, projet par projet, des protocoles financiers intergouvernementaux. Ces accords intergouvernementaux sont mis en œuvre par la direction des activités institutionnelles de Natexis Banques Populaires, agissant au nom et pour le compte de l’État français, dans le cadre d’une convention avec l’emprunteur.
 
 <!-- p. 519 -->
-<!-- entete-page: PLF 2007 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 851 519 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11260,7 +10806,6 @@ Nombre de protocoles de prêts pris en compte par l’indicateur :
 Source des données : Secrétariat du Comité interministériel d’examen des projets.
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -11274,7 +10819,6 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: PLF Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure JUSTIFICATION AU PREMIER EURO Programme n° 851 521 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -11306,7 +10850,6 @@ L’engagement juridique de l’État intervient lors de la signature de l’acc
 Pour 2007, 300 millions € sont prévus. Ce montant se justifie par l’importance croissante des besoins de financement de projets d’infrastructure dans un grand nombre de pays émergents, tendance que l’on a déjà pu constater à partir de 2004. De même, les accords-cadres signés au niveau ministériel en 2004, avec des pays d’Asie et du Maghreb, devraient se traduire par de nouveaux engagements sur des grands projets. Dans le cadre d’une politique de concertation accrue avec les bailleurs de fond multilatéraux, se dessinent également des perspectives de financement parallèles avec des banques multilatérales (notamment en Asie, dans les secteurs des transports, de l’énergie, de l’environnement, etc.). Enfin il faut tenir compte des engagements officiels de la France au titre de la facilité pour les opérations de reconstruction « post-tsunami » en Asie du Sud-est (enveloppe de 300 millions € de crédits très concessionnels sur trois ans, dont 100 millions € au titre de la RPE pour l’Indonésie et le Sri Lanka), ainsi que des mesures décidées fin 2005 au bénéfice du Pakistan (enveloppe de 80 millions €, dont 30 millions € au titre de la RPE, ajoutés à 1 million € de dons, dont la moitié concerne la ligne FASEP-Études).
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ## Crédits de paiement (CP) :
 
@@ -11325,7 +10868,6 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: PLF 2007 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 525 -->
 
 ## PROGRAMME 852 : PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
 
@@ -11340,7 +10882,6 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 <!-- /sommaire -->
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -11365,7 +10906,6 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 - INDICATEUR 1.1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés
 
 <!-- p. 527 -->
-<!-- entete-page: PLF 2007 Prêts à des États étrangers pour consolidation de dettes envers la France CRÉDITS DU PROGRAMME Programme n° 852 527 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -11390,7 +10930,6 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -11413,7 +10952,6 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLF 2007 Prêts à des États étrangers pour consolidation de dettes envers la France CRÉDITS DU PROGRAMME Programme n° 852 529 -->
 
 <!-- tableau id=p529-t237 pages=529 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -11426,7 +10964,6 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -11440,7 +10977,6 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLF 2007 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 852 531 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -11467,7 +11003,6 @@ S'agissant des opérations d'annulation de créances, des crédits budgétaires 
 ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -11476,7 +11011,6 @@ ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les
 La présentation du programme, à la page précédente, vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 533 -->
-<!-- entete-page: PLF 2007 Prêts à des États étrangers pour consolidation de dettes envers la France OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 852 533 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11501,7 +11035,6 @@ L’indicateur permet de mesurer la progression de la part des pays ayant franch
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -11515,7 +11048,6 @@ L’indicateur permet de mesurer la progression de la part des pays ayant franch
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLF Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 535 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -11551,7 +11083,6 @@ Les prévisions de dépenses sont établies au vu des accords susceptibles d'êt
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLF 2007 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États Programme n° 853 étrangers 537 -->
 
 ## PROGRAMME 853 : PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
 
@@ -11566,7 +11097,6 @@ Les prévisions de dépenses sont établies au vu des accords susceptibles d'êt
 <!-- /sommaire -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -11589,7 +11119,6 @@ La stratégie du programme vise à assurer une gestion optimale des crédits qu�
 Il a donc été choisi de les intégrer dans le projet annuel de performances du programme « Aide économique et financière au développement » de la mission « Aide publique au développement » (budget général), précisément dans le cadre des objectifs et indicateurs intéressant l’AFD.
 
 <!-- p. 539 -->
-<!-- entete-page: PLF 2007 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États CRÉDITS DU PROGRAMME Programme n° 853 étrangers 539 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -11614,7 +11143,6 @@ Il a donc été choisi de les intégrer dans le projet annuel de performances du
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -11637,7 +11165,6 @@ Il a donc été choisi de les intégrer dans le projet annuel de performances du
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: PLF 2007 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États CRÉDITS DU PROGRAMME Programme n° 853 étrangers 541 -->
 
 <!-- tableau id=p541-t237 pages=541 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -11650,7 +11177,6 @@ Il a donc été choisi de les intégrer dans le projet annuel de performances du
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -11664,7 +11190,6 @@ Il a donc été choisi de les intégrer dans le projet annuel de performances du
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: PLF 2007 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 853 étrangers 543 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -11699,7 +11224,6 @@ Les objectifs structurants définis dans le programme du budget général préci
 ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -11716,12 +11240,10 @@ Ces prêts du Trésor (durée : 30 ans ; différé : 10 ans ; taux d'intérêt :
 On notera que, dans le deuxième cadre d'emploi, les crédits du programme sont utilisés conjointement avec les crédits du programme du budget général intitulé « Aide économique et financière au développement », pour fournir un même prêt AFD. C'est dans ce contexte qu'il a été décidé de renseigner les indicateurs de performance dans le seul programme du budget général, qui retrace ainsi l'ensemble de l’activité de prêt de l'AFD.
 
 <!-- p. 545 -->
-<!-- entete-page: PLF 2007 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 853 étrangers 545 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLF -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -11735,7 +11257,6 @@ On notera que, dans le deuxième cadre d'emploi, les crédits du programme sont 
 <!-- /tableau -->
 
 <!-- p. 547 -->
-<!-- entete-page: PLF Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États JUSTIFICATION AU PREMIER EURO Programme n° 853 étrangers 547 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -11773,7 +11294,6 @@ Ce montant d’engagements vise :
 - à soutenir la part de l'Afrique sub-saharienne dans les engagements en prêts de l'AFD, puisque les deux modalités d'emploi de ces crédits sont orientées préférentiellement vers cette région du monde.
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ## Crédits de paiement (CP) :
 
@@ -11790,7 +11310,6 @@ La dotation demandée en CP correspond, à hauteur de 114,4 millions €, soit p
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: PLF 2007 PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS Comptes spéciaux 549 -->
 
 ## PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
@@ -11823,7 +11342,6 @@ Objet : Ce compte est composé de deux sections :
 - Section n° 2 : « Prêts pour le développement économique et social ».
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Comptes spéciaux PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS PLF 2007 -->
 
 La première section comporte quatre subdivisions qui retracent respectivement :
 
@@ -11846,7 +11364,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 - un programme nouveau est créé, n° 862, intitulé : « Prêts pour le développement économique et social », dont l’objet correspond à l’ancienne action n° 05 de l’ancien programme unique.
 
 <!-- p. 551 -->
-<!-- entete-page: PLF 2007 PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS RECETTES ET CRÉDITS 551 -->
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION ET JUSTIFICATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -11868,7 +11385,6 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 (+ : excédent ;   - : charge)
 
 <!-- p. 552 -->
-<!-- entete-page: 552 PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p552-t233 pages=552 -->
 - **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
@@ -11901,7 +11417,6 @@ Il faut ajouter à cette somme un montant estimé à 4,7 millions €, au titre 
 La baisse des recettes par rapport à 2006 est due à la diminution des encours de prêts pour le développement économique et social.
 
 <!-- p. 553 -->
-<!-- entete-page: PLF 2007 PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS RECETTES ET CRÉDITS 553 -->
 
 <!-- tableau id=p553-t233 pages=553 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
@@ -11922,7 +11437,6 @@ La baisse des recettes par rapport à 2006 est due à la diminution des encours 
 <!-- /tableau -->
 
 <!-- p. 554 -->
-<!-- entete-page: 554 PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS RECETTES ET CRÉDITS PLF 2007 -->
 
 <!-- tableau id=p554-t233 pages=554 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
@@ -11938,7 +11452,6 @@ La baisse des recettes par rapport à 2006 est due à la diminution des encours 
 <!-- /tableau -->
 
 <!-- p. 557 -->
-<!-- entete-page: PLF 2007 Prêts et avances à des particuliers ou à des associations Programme n° 861 557 -->
 
 ## PROGRAMME 861 : PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS
 
@@ -11953,7 +11466,6 @@ La baisse des recettes par rapport à 2006 est due à la diminution des encours 
 <!-- /sommaire -->
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Prêts et avances à des particuliers ou à des associations Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -11972,7 +11484,6 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 - INDICATEUR 1.1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- p. 559 -->
-<!-- entete-page: PLF 2007 Prêts et avances à des particuliers ou à des associations CRÉDITS DU PROGRAMME Programme n° 861 559 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -12003,7 +11514,6 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 <!-- /tableau -->
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Prêts et avances à des particuliers ou à des associations Programme n° 861 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -12034,7 +11544,6 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 <!-- /tableau -->
 
 <!-- p. 561 -->
-<!-- entete-page: PLF 2007 Prêts et avances à des particuliers ou à des associations CRÉDITS DU PROGRAMME Programme n° 861 561 -->
 
 <!-- tableau id=p561-t237 pages=561 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -12047,7 +11556,6 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 <!-- /tableau -->
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Prêts et avances à des particuliers ou à des associations Programme n° 861 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -12074,7 +11582,6 @@ Action n°03 (0,00%)
 Action n°04 (60,22%)
 
 <!-- p. 563 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 861 Prêts et avances à des particuliers ou à des associations 563 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -12093,7 +11600,6 @@ ACTION n° 03 : Avances aux associations participant à des tâches d’intérê
 ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Prêts et avances à des particuliers ou à des associations Programme n° 861 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -12122,7 +11628,6 @@ L'attributaire remet au préfet du département qui a accordé l'avance, dans un
 Le bénéficiaire de l'avance doit, pendant toute la durée de remboursement de l'avance, déclarer au préfet qui a accordé l'avance tout vol, destruction ou rétrocession du véhicule acquis ou loué avec option d'achat à l'aide de l'avance du Trésor.
 
 <!-- p. 565 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 861 Prêts et avances à des particuliers ou à des associations 565 -->
 
 ## ACTION n° 02 Avances aux agents de l’État pour l’amélioration de l’habitat
 
@@ -12155,7 +11660,6 @@ Le montant de l’avance est égal à un pourcentage de la somme exigée par le 
 Les dossiers sont traités par la mission économique concernée ; le comptable assignataire est la Trésorerie générale pour l’étranger.
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Prêts et avances à des particuliers ou à des associations Programme n° 861 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12185,7 +11689,6 @@ Précision méthodologique : le délai de traitement des dossiers correspond au 
 Source des données : Minéfi : DGCP.
 
 <!-- p. 567 -->
-<!-- entete-page: PLF Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 567 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -12202,7 +11705,6 @@ Source des données : Minéfi : DGCP.
 <!-- /tableau -->
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -12249,7 +11751,6 @@ Les demandes d’avances formulées par les fonctionnaires de l’État sont en 
 Les demandes d’avances formulées par les agents de l’État au titre de l’amélioration de l’habitat sont en nette diminution depuis plusieurs années ; la demande de crédits pour 2007 est en baisse de 40 000 € par rapport à 2006.
 
 <!-- p. 569 -->
-<!-- entete-page: PLF Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 569 -->
 
 <!-- tableau id=p569-t213 pages=569 -->
 - **Titre** : ACTION n° 03 : Avances aux associations participant à des tâches d’intérêt général
@@ -12290,7 +11791,6 @@ Le nombre des demandes d’avance présentées par les agents de l’État à l�
 Pour 2007, le crédit demandé est augmenté de 60 000 € par rapport à 2006.
 
 <!-- p. 570 -->
-<!-- entete-page: 570 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF -->
 
 <!-- tableau id=p570-t268 pages=570 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -12301,7 +11801,6 @@ Pour 2007, le crédit demandé est augmenté de 60 000 € par rapport à 2006.
 <!-- /tableau -->
 
 <!-- p. 573 -->
-<!-- entete-page: PLF 2007 Prêts pour le développement économique et social Programme n° 862 573 -->
 
 ## PROGRAMME 862 : PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
 
@@ -12316,7 +11815,6 @@ Pour 2007, le crédit demandé est augmenté de 60 000 € par rapport à 2006.
 <!-- /sommaire -->
 
 <!-- p. 574 -->
-<!-- entete-page: 574 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -12335,7 +11833,6 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 - INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social - INDICATEUR 1.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le biais du taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 575 -->
-<!-- entete-page: PLF 2007 Prêts pour le développement économique et social CRÉDITS DU PROGRAMME Programme n° 862 575 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -12360,7 +11857,6 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- /tableau -->
 
 <!-- p. 576 -->
-<!-- entete-page: 576 Prêts pour le développement économique et social Programme n° 862 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p576-t237 pages=576 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -12373,7 +11869,6 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- /tableau -->
 
 <!-- p. 577 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 862 Prêts pour le développement économique et social 577 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -12387,7 +11882,6 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- /tableau -->
 
 <!-- p. 578 -->
-<!-- entete-page: 578 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -12402,7 +11896,6 @@ Pilotage : Les actions de ce programme sont mises en œuvre par la Direction gé
 ACTION n° 01 : Prêts pour le développement économique et social
 
 <!-- p. 579 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 862 Prêts pour le développement économique et social 579 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -12423,7 +11916,6 @@ Le prêt peut prendre la forme d'un prêt ordinaire ou d'un prêt participatif (
 En gestion, un budget opérationnel de programme unique correspond à cette action.
 
 <!-- p. 580 -->
-<!-- entete-page: 580 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12462,7 +11954,6 @@ Mode de calcul : montant des prêts publics rapporté au montant des financement
 Précisions méthodologiques : l'indicateur est élaboré sur la base du suivi des remboursements sur trois exercices. Il s'agit d'une moyenne non pondérée. Le non-respect du calendrier initial du prêt est pris en compte comme incident de paiement. Cet indicateur n'est révélateur que d'une partie de l'activité du CIRI et des CODEFI, étant donné que la majeure partie des dossiers traités ne fait l’objet de l’octroi d’un prêt. Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
 <!-- p. 581 -->
-<!-- entete-page: PLF Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 581 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -12476,7 +11967,6 @@ Précisions méthodologiques : l'indicateur est élaboré sur la base du suivi d
 <!-- /tableau -->
 
 <!-- p. 582 -->
-<!-- entete-page: 582 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -12510,7 +12000,6 @@ L’estimation est fondée sur :
 - la relance des structures départementales (CODEFI), par la circulaire du Premier ministre en date du 25 novembre 2004, et celle du ministre de l'économie, des finances et de l'industrie, en date du 26 novembre 2004 ; afin d’assurer la réalisation des objectifs fixés par cette circulaire, il convient d’assurer aux CODEFI la disponibilité des crédits nécessaires à la sauvegarde et à la restructuration des entreprises rencontrant des difficultés financières.
 
 <!-- p. 583 -->
-<!-- entete-page: PLF Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 583 -->
 
 <!-- tableau id=p583-t268 pages=583 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -12521,7 +12010,6 @@ L’estimation est fondée sur :
 <!-- /tableau -->
 
 <!-- p. 585 -->
-<!-- entete-page: PLF 2007 COMPTES DE COMMERCE Comptes spéciaux 585 -->
 
 ## COMPTES DE COMMERCE
 
@@ -12548,7 +12036,6 @@ L’estimation est fondée sur :
 <!-- /tableau -->
 
 <!-- p. 587 -->
-<!-- entete-page: PLF 2007 COMPTES DE COMMERCE Comptes spéciaux 587 -->
 
 ## RÉCAPITULATION DES AUTORISATIONS DE RECETTES, DÉPENSES ET SOLDES
 
@@ -12577,7 +12064,6 @@ L’estimation est fondée sur :
 (+ : excédent ;   - : charge)
 
 <!-- p. 589 -->
-<!-- entete-page: PLF 2007 APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS Comptes spéciaux 589 -->
 
 ## APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS
 
@@ -12588,7 +12074,6 @@ Textes constitutifs : Loi de finances pour 1985, n° 84-1208 du 29 décembre 198
 - en dépenses, l’achat des produits pétroliers, le remboursement au budget de la défense des frais engagés pour des cessions à des gouvernements étrangers, et les charges d’exploitation de l’oléoduc Donges-Metz.
 
 <!-- p. 590 -->
-<!-- entete-page: 590 Comptes spéciaux APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS PLF 2007 -->
 
 <!-- tableau id=p590-t233 pages=590 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -12611,7 +12096,6 @@ Textes constitutifs : Loi de finances pour 1985, n° 84-1208 du 29 décembre 198
 <!-- /tableau -->
 
 <!-- p. 591 -->
-<!-- entete-page: PLF 2007 APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS Comptes spéciaux 591 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -12630,7 +12114,6 @@ En conséquence, une hausse prévisionnelle de 18 % du montant des opérations d
 La loi de finances pour 2005 (article 76) a porté le découvert autorisé à 75 millions €, afin d’ajuster, dans un contexte de hausse des cours des produits pétroliers, les capacités d'achat du compte.
 
 <!-- p. 592 -->
-<!-- entete-page: 592 Comptes spéciaux APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS PLF 2007 -->
 
 <!-- tableau id=p592-t233 pages=592 -->
 - **Titre** : RECETTES
@@ -12668,7 +12151,6 @@ Ligne 34 : ces dépenses sont, pour partie, liées au prix des produits ; la hau
 Ligne 35 : ces dépenses sont portées à 15 millions € en raison de la hausse prévisible des primes relevant de la couverture des risques.
 
 <!-- p. 593 -->
-<!-- entete-page: PLF 2007 CANTINE DES DÉTENUS ET TRAVAIL DANS LE CADRE PÉNITENTIAIRE Comptes spéciaux 593 -->
 
 ## CANTINE DES DÉTENUS ET TRAVAIL DANS LE CADRE PÉNITENTIAIRE
 
@@ -12677,7 +12159,6 @@ Ligne 35 : ces dépenses sont portées à 15 millions € en raison de la hausse
 PROJET DE LOI DE FINANCES POUR 2007 : article portant création du compte. Ministère gestionnaire : Justice Objet : Ce compte de commerce est divisé en deux sections. La première section dénommée « Cantine des détenus » retrace les opérations d’achat de biens et de services par l’administration pénitentiaire et leur revente aux détenus. Elle comporte : En recettes : les ventes de biens de cantine, les ventes de prestations de service de cantine, les recettes diverses et accidentelles et les versements du budget général. En dépenses : les achats de biens de cantine, les achats de prestations de service, les dépenses de matériel, d’entretien et de fonctionnement liées à l’activité de cantine, les dépenses diverses et accidentelles et les versements au budget général. La seconde section dénommée « Travail des détenus en milieu pénitentiaire » retrace les opérations liées au travail des détenus accompli dans les conditions fixées par le code de procédure pénale. Elle comporte : En recettes : le produit du travail des détenus, les recettes diverses et accidentelles et les versements du budget général. En dépenses : les versements aux détenus en contrepartie de leur travail, les impôts et cotisations sociales dus au titre des versements précités, les dépenses diverses et accidentelles et les versements au budget général.
 
 <!-- p. 594 -->
-<!-- entete-page: 594 Comptes spéciaux CANTINE DES DÉTENUS ET TRAVAIL DANS LE CADRE PÉNITENTIAIRE PLF 2007 -->
 
 <!-- tableau id=p594-t233 pages=594 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -12700,7 +12181,6 @@ PROJET DE LOI DE FINANCES POUR 2007 : article portant création du compte. Minis
 <!-- /tableau -->
 
 <!-- p. 595 -->
-<!-- entete-page: PLF 2007 CANTINE DES DÉTENUS ET TRAVAIL DANS LE CADRE PÉNITENTIAIRE Comptes spéciaux 595 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -12715,7 +12195,6 @@ Pour l’année 2006, une autorisation de 25 millions € est proposée. Ce mont
 - s’agissant de la main d’œuvre pénale, le décalage entre le paiement mensuel des détenus au titre du travail fourni et les versements effectués par les donneurs d’ordre.
 
 <!-- p. 596 -->
-<!-- entete-page: 596 Comptes spéciaux CANTINE DES DÉTENUS ET TRAVAIL DANS LE CADRE PÉNITENTIAIRE PLF 2007 -->
 
 <!-- tableau id=p596-t233 pages=596 -->
 - **Titre** : RECETTES
@@ -12763,7 +12242,6 @@ Ces recettes sont constituées par les avoirs des organismes sociaux (URSSAF).
 Ces versements permettent l’apurement des créances irrécouvrables auprès des concessionnaires de main d’œuvre pénale.
 
 <!-- p. 597 -->
-<!-- entete-page: PLF 2007 CANTINE DES DÉTENUS ET TRAVAIL DANS LE CADRE PÉNITENTIAIRE Comptes spéciaux 597 -->
 
 ## DÉPENSES
 
@@ -12815,14 +12293,12 @@ Les opérations liées à cette ligne correspondent aux parts ouvrière et patro
 Les opérations liées à ces deux lignes seront ajustées à l’issue de la première année de  fonctionnement du compte.
 
 <!-- p. 599 -->
-<!-- entete-page: PLF 2007 CONSTRUCTIONS NAVALES DE LA MARINE MILITAIRE Comptes spéciaux 599 -->
 
 ## CONSTRUCTIONS NAVALES DE LA MARINE MILITAIRE
 
 Textes constitutifs : Loi de finances pour 1968, article 81 ; Loi de finances pour 1979, article 62 ; Loi de finances rectificative pour 2001, n° 2001-1276 du 28 décembre 2001, article 78 ; Loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005, article 115 (aux termes de cet article modificatif, la clôture du compte a été reportée au 31 décembre 2007). Ministère gestionnaire : Défense Objet : Ce compte retrace actuellement les opérations financières et comptables relatives à sa prochaine clôture.
 
 <!-- p. 600 -->
-<!-- entete-page: 600 Comptes spéciaux CONSTRUCTIONS NAVALES DE LA MARINE MILITAIRE PLF 2007 -->
 
 <!-- tableau id=p600-t233 pages=600 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -12845,7 +12321,6 @@ Textes constitutifs : Loi de finances pour 1968, article 81 ; Loi de finances po
 <!-- /tableau -->
 
 <!-- p. 601 -->
-<!-- entete-page: PLF 2007 CONSTRUCTIONS NAVALES DE LA MARINE MILITAIRE Comptes spéciaux 601 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -12856,7 +12331,6 @@ Textes constitutifs : Loi de finances pour 1968, article 81 ; Loi de finances po
 (Sans objet)
 
 <!-- p. 602 -->
-<!-- entete-page: 602 Comptes spéciaux CONSTRUCTIONS NAVALES DE LA MARINE MILITAIRE PLF 2007 -->
 
 <!-- tableau id=p602-t233 pages=602 -->
 - **Titre** : RECETTES
@@ -12898,14 +12372,12 @@ L’essentiel des dépenses prévues pour 2007 concerne le règlement de content
 Par rapport aux recettes prévues, l’excédent de dépenses prévu pour 2007 (5 millions €) sera financé par la trésorerie du compte.
 
 <!-- p. 603 -->
-<!-- entete-page: PLF 2007 COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT Comptes spéciaux 603 -->
 
 ## COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT
 
 Textes constitutifs : Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, article 54. Ministère gestionnaire : Économie, finances et industrie Objet : Ce compte de commerce retrace les opérations de couverture des risques financiers de l’État effectuées au moyen d’instruments financiers à terme dans le cadre de l’autorisation prévue chaque année en loi de finances, à l’exception de celles liées à la gestion de la dette négociable et non négociable et de la trésorerie de l’État. Il retrace, à compter de 2006, les opérations de couverture du risque de change menées pour le compte du ministre des affaires étrangères, notamment en ce qui concerne les contributions obligatoires ou volontaires de la France aux organisations internationales, libellées en devises étrangères.
 
 <!-- p. 604 -->
-<!-- entete-page: 604 Comptes spéciaux COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT PLF 2007 -->
 
 <!-- tableau id=p604-t233 pages=604 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -12928,7 +12400,6 @@ Textes constitutifs : Loi n° 2005-1719 du 30 décembre 2005 de finances pour 20
 <!-- /tableau -->
 
 <!-- p. 605 -->
-<!-- entete-page: PLF 2007 COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT Comptes spéciaux 605 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -12957,7 +12428,6 @@ Le montant du découvert proposé pour 2007 s’élève à 910 M€, qui corresp
 - au versement des primes et au paiement des intérêts résultant de la rémunération des appels de marge liés aux opérations de couverture des achats de produits pétroliers (33 millions €).
 
 <!-- p. 606 -->
-<!-- entete-page: 606 Comptes spéciaux COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT PLF 2007 -->
 
 <!-- tableau id=p606-t233 pages=606 -->
 - **Titre** : RECETTES
@@ -12984,14 +12454,12 @@ Le montant du découvert proposé pour 2007 s’élève à 910 M€, qui corresp
 <!-- /tableau -->
 
 <!-- p. 607 -->
-<!-- entete-page: PLF 2007 EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT Comptes spéciaux 607 -->
 
 ## EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT
 
 Textes constitutifs : Loi n° 52-1402 du 30 décembre 1952, article 25 ; Loi de finances pour 1973, article 71. Ministère gestionnaire : Défense Objet : Ce compte de commerce retrace les recettes et les dépenses afférentes aux réparations, modifications, fabrications et prestations diverses effectuées sur des matériels aériens par les ateliers industriels de l’aéronautique de l’État, ainsi que le produit des aliénations et transferts d’affectation de biens immobiliers et les aliénations et cessions de biens mobiliers et stockés affectés à l’exploitation de ces ateliers.
 
 <!-- p. 608 -->
-<!-- entete-page: 608 Comptes spéciaux EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT PLF 2007 -->
 
 <!-- tableau id=p608-t233 pages=608 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13014,7 +12482,6 @@ Textes constitutifs : Loi n° 52-1402 du 30 décembre 1952, article 25 ; Loi de 
 <!-- /tableau -->
 
 <!-- p. 609 -->
-<!-- entete-page: PLF 2007 EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT Comptes spéciaux 609 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -13045,7 +12512,6 @@ Les prévisions de recettes et de dépenses pour 2007 reposent sur :
 (Sans objet)
 
 <!-- p. 610 -->
-<!-- entete-page: 610 Comptes spéciaux EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT PLF 2007 -->
 
 <!-- tableau id=p610-t233 pages=610 -->
 - **Titre** : RECETTES
@@ -13100,7 +12566,6 @@ Cette ligne correspond :
 - aux règlements prévus au titre des commandes passées par les autres clients externes au budget, dont les plus importants sont Thalès et Sagem.
 
 <!-- p. 611 -->
-<!-- entete-page: PLF 2007 EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT Comptes spéciaux 611 -->
 
 ### Autres lignes :
 
@@ -13150,7 +12615,6 @@ Ces services, évalués à 32,8 millions € (hypothèse basse), correspondent p
 - à des prestations de maintenance des systèmes d'information.
 
 <!-- p. 612 -->
-<!-- entete-page: 612 Comptes spéciaux EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT PLF 2007 -->
 
 Ligne 34 :
 
@@ -13171,7 +12635,6 @@ Ces remboursements s’établissent à 138,6 millions €, en raison :
 Les paiements prévisibles, soit au titre d'avances et acomptes, soit au titre de règlement de factures, restent stables. Ils résultent de plans d'investissement dont les priorités sont l’amélioration de l'outil industriel du service et le respect des obligations d’ordre règlementaire (environnement, HSCT).
 
 <!-- p. 613 -->
-<!-- entete-page: PLF 2007 GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT Comptes spéciaux 613 -->
 
 ## GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT
 
@@ -13188,7 +12651,6 @@ Loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004, arti
 - d’une autorisation de découvert évaluative. La seconde section retrace les opérations de gestion de la dette et de la trésorerie de l’État effectuées au moyen d’instruments financiers à terme. Elle comporte, en dépenses et en recettes, les produits et les charges des opérations d’échange de devises ou de taux d’intérêt, d’achat ou de vente d’options ou de contrats à terme sur titres d’État autorisées en loi de finances. Elle fait l’objet d’une autorisation de découvert limitative.
 
 <!-- p. 614 -->
-<!-- entete-page: 614 Comptes spéciaux GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT PLF 2007 -->
 
 <!-- tableau id=p614-t233 pages=614 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13211,7 +12673,6 @@ Loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004, arti
 <!-- /tableau -->
 
 <!-- p. 615 -->
-<!-- entete-page: PLF 2007 GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT Comptes spéciaux 615 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -13228,7 +12689,6 @@ Conformément aux dispositions de l'article 22 de la loi organique relative aux 
 Opérations retracées à la section n° 1 : La première section du compte comprend tout d'abord les charges liées à la gestion de la dette négociable de l'État. Il s'agit des intérêts réglés annuellement aux porteurs des différentes catégories de titre d'État : Bons du Trésor à taux fixe et à intérêts précomptés (BTF à échéance trois mois, six mois et un an), Bons du Trésor à Intérêts Annualisés (BTAN à échéance de 2 ans et 5 ans) et Obligations Assimilables du Trésor à taux fixes, à taux variables et indexées (OAT à échéances comprises entre 10 et 50 ans). S'y ajoute la charge d'indexation des OAT indexées sur l'inflation française et européenne, calculée chaque année en fonction de l'évolution de l'indice des prix en France et dans l'Union européenne. La charge de la dette négociable comprend en outre les frais directement liés à l'émission de la dette négociable. Cette section comprend enfin les intérêts payés au titre des dettes reprises par l’État, ainsi que les charges relatives aux opérations de couverture qui leur sont rattachées. En regard de ces charges, sont inscrites les recettes liées à l'émission de la dette négociable, c'est à dire principalement des recettes de coupons courus, versés par les acheteurs de titres d'État.
 
 <!-- p. 616 -->
-<!-- entete-page: 616 Comptes spéciaux GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT PLF 2007 -->
 
 Sont également inscrites sur la première section les charges liées à la dette non négociable qui recouvrent les intérêts réglés aux porteurs de bons du Trésor sur formule et d'autres instruments de dette non négociable. Enfin, la première section retrace les opérations de gestion de la trésorerie de l'État. Il s'agit, d'une part, des charges d'intérêts liées à la rémunération des dépôts de certains correspondants du Trésor, c'est à dire d'institutions qui sont tenus, aux termes de la réglementation ou de conventions, de déposer tout ou partie de leurs fonds auprès du Trésor. S'y ajoutent les intérêts versés par l'État au titre des opérations d'emprunts ou de mise en pension réalisées pour couvrir un besoin ponctuel de trésorerie. Les recettes tirées de la gestion de la trésorerie correspondent à la rémunération du solde du compte de l'État auprès de la Banque de France. Elles comprennent en outre les intérêts versés par les spécialistes en valeur du Trésor (SVT) et certains Trésors de la zone euro dans le cadre des opérations de placements réalisées par l'Agence France Trésor pour placer les excédents de trésorerie disponibles sur le compte du Trésor.
 
@@ -13243,7 +12703,6 @@ Pour ce qui est de la seconde section, si la politique de gestion de la durée d
 Considérant que cette section ne fait pas l'objet d'abondement en provenance du budget général, un plafond de 1,7 milliard €, identique à celui inscrit en 2006 et 2005, apparaît nécessaire.
 
 <!-- p. 617 -->
-<!-- entete-page: PLF 2007 GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT Comptes spéciaux 617 -->
 
 <!-- tableau id=p617-t233 pages=617 -->
 - **Titre** : RECETTES
@@ -13274,7 +12733,6 @@ Pour 2007, le montant de ces recettes est estimé à 2,6 milliards €, en reten
 Le compte de commerce retrace en outre les recettes issues de la gestion active de trésorerie de l'État, lesquelles proviennent d’une part du résultat des opérations de placement réalisées par l'AFT et d’autre part de la rémunération, par la Banque de France, des avoirs présents sur le compte de l'État. L'évolution de ces recettes est étroitement liée au niveau des taux d'intérêts à court terme et aux niveaux des excédents de trésorerie pouvant faire l'objet de placement. Pour 2007, compte tenu d'une prévision de taux à 3,6 %, les recettes devraient atteindre 526 millions €.
 
 <!-- p. 618 -->
-<!-- entete-page: 618 Comptes spéciaux GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT PLF 2007 -->
 
 ### Section n° 2 :
 
@@ -13312,7 +12770,6 @@ Le compte de commerce retrace enfin les recettes perçues au titre des contrats 
 Le niveau de la charge de la dette négociable est le résultat de plusieurs déterminants, certains connus dès la construction de la loi de finances, et d'autres devant faire l'objet d'hypothèses décrites ci-dessous. De façon générale, la charge de la dette négociable et non négociable correspond à des engagements de l'État pour lesquels le gestionnaire n'a pas de marge de manœuvre.
 
 <!-- p. 619 -->
-<!-- entete-page: PLF 2007 GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT Comptes spéciaux 619 -->
 
 ### Lignes n°s 51 à 54 :
 
@@ -13337,7 +12794,6 @@ Les dépenses liées à la charge de la dette non négociable dépendent de la p
 Pour ce qui est de la gestion de trésorerie de l'État, le montant des dépenses (336,6 millions €) a été évalué sur la base de l'hypothèse de taux court terme, sauf cas particulier, et sur les volumes et la durée des dépôts prévus.
 
 <!-- p. 621 -->
-<!-- entete-page: PLF 2007 LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES Comptes spéciaux 621 -->
 
 ## LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES
 
@@ -13346,7 +12802,6 @@ Textes constitutifs : Loi de finances rectificative pour 1964, n° 64-1278 du 23
 Le compte est débité du montant des avances consenties ; il est crédité des versements effectués par le budget général en couverture de ces opérations ainsi que du produit du remboursement en capital et intérêts par les entreprises bénéficiaires des avances dont il s’agit.
 
 <!-- p. 622 -->
-<!-- entete-page: 622 Comptes spéciaux LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES PLF 2007 -->
 
 <!-- tableau id=p622-t233 pages=622 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13369,7 +12824,6 @@ Le compte est débité du montant des avances consenties ; il est crédité des 
 <!-- /tableau -->
 
 <!-- p. 623 -->
-<!-- entete-page: PLF 2007 LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES Comptes spéciaux 623 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -13380,7 +12834,6 @@ Historique : A la création de la procédure, les avances « article 90 » ont s
 (Sans objet)
 
 <!-- p. 624 -->
-<!-- entete-page: 624 Comptes spéciaux LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES PLF 2007 -->
 
 <!-- tableau id=p624-t233 pages=624 -->
 - **Titre** : RECETTES
@@ -13410,7 +12863,6 @@ Les nouveaux engagements acceptés au titre de l’exercice 2005 s’élèvent �
 Une centaine d’entreprises bénéficie de la procédure, se partageant plus de deux cents dossiers. Thales Avionics détient l’encours le plus élevé, avec 17 % de l’encours global. Plus des deux tiers des avances sont utilisés par les groupes Thales, SAFRAN, EADS et GIAT.
 
 <!-- p. 625 -->
-<!-- entete-page: PLF 2007 LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES Comptes spéciaux 625 -->
 
 ## LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES
 
@@ -13421,7 +12873,6 @@ Textes constitutifs : Loi de finances pour 1965, article 65 ; Loi de finances po
 - les liquidations résultant d’activités exercées par des services de l’État.
 
 <!-- p. 626 -->
-<!-- entete-page: 626 Comptes spéciaux LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES PLF 2007 -->
 
 <!-- tableau id=p626-t233 pages=626 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13444,7 +12895,6 @@ Textes constitutifs : Loi de finances pour 1965, article 65 ; Loi de finances po
 <!-- /tableau -->
 
 <!-- p. 627 -->
-<!-- entete-page: PLF 2007 LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES Comptes spéciaux 627 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -13455,7 +12905,6 @@ Le compte ne retrace actuellement que des opérations de liquidation en phase te
 (Sans objet)
 
 <!-- p. 628 -->
-<!-- entete-page: 628 Comptes spéciaux LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES PLF 2007 -->
 
 <!-- tableau id=p628-t233 pages=628 -->
 - **Titre** : RECETTES
@@ -13499,7 +12948,6 @@ Ligne 35 :
 Les dépenses relèvent principalement des remboursements de dépôts de garantie de comptables supérieurs du Trésor dans le cadre de leur ancienne activité de collecte de l’épargne.
 
 <!-- p. 629 -->
-<!-- entete-page: PLF 2007 OPÉRATIONS COMMERCIALES DES DOMAINES Comptes spéciaux 629 -->
 
 ## OPÉRATIONS COMMERCIALES DES DOMAINES
 
@@ -13522,7 +12970,6 @@ Textes constitutifs : Loi n° 49-310 du 8 mars 1949, article 10 ; Loi n° 53-133
 Ces différentes catégories d’opérations font chacune l’objet d’une subdivision particulière du compte (ligne de recettes et ligne de dépenses ayant un intitulé identique).
 
 <!-- p. 630 -->
-<!-- entete-page: 630 Comptes spéciaux OPÉRATIONS COMMERCIALES DES DOMAINES PLF 2007 -->
 
 <!-- tableau id=p630-t233 pages=630 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13545,7 +12992,6 @@ Ces différentes catégories d’opérations font chacune l’objet d’une subd
 <!-- /tableau -->
 
 <!-- p. 631 -->
-<!-- entete-page: PLF 2007 OPÉRATIONS COMMERCIALES DES DOMAINES Comptes spéciaux 631 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -13558,7 +13004,6 @@ Ces subdivisions ont été décrites plus haut, à la rubrique « Objet ».
 (Sans objet)
 
 <!-- p. 632 -->
-<!-- entete-page: 632 Comptes spéciaux OPÉRATIONS COMMERCIALES DES DOMAINES PLF 2007 -->
 
 <!-- tableau id=p632-t233 pages=632 -->
 - **Titre** : RECETTES
@@ -13596,7 +13041,6 @@ Ligne 14 :
 Il s’agit des revenus tirés de l’occupation d’immeubles achetés avant 1993 dans le cadre d’adjudications et qui doivent être revendus le plus rapidement possible. Étant donné que ces immeubles seront vendus au cours de 2006, aucune recette n’est à prévoir au titre de 2007.
 
 <!-- p. 633 -->
-<!-- entete-page: PLF 2007 OPÉRATIONS COMMERCIALES DES DOMAINES Comptes spéciaux 633 -->
 
 Ligne 16 :
 
@@ -13623,7 +13067,6 @@ Elles ont été évaluées en fonction des prévisions de confiscations de véhi
 La forte augmentation de la recette prévue pour 2007 résulte de la régularisation attendue d’encaissements enregistrés en compte d’imputation provisoire.
 
 <!-- p. 634 -->
-<!-- entete-page: 634 Comptes spéciaux OPÉRATIONS COMMERCIALES DES DOMAINES PLF 2007 -->
 
 <!-- tableau id=p634-t227 pages=634 -->
 - **Titre** : DÉPENSES
@@ -13665,7 +13108,6 @@ Ligne 34 :
 Les derniers immeubles gérés dans le cadre de cette subdivision seront vendus en 2006 ; pour 2007, la dépense prévue consiste en un reversement au budget général, au titre de la liquidation comptable de cette subdivision.
 
 <!-- p. 635 -->
-<!-- entete-page: PLF 2007 OPÉRATIONS COMMERCIALES DES DOMAINES Comptes spéciaux 635 -->
 
 Ligne 36 :
 
@@ -13692,7 +13134,6 @@ Elles recouvrent également, le cas échéant, le versement au budget général 
 Elles sont évaluées en fonction du nombre prévisionnel de véhicules confisqués (3 000), de la fraction vouée à la destruction (10 %), et de la durée moyenne de gardiennage.
 
 <!-- p. 637 -->
-<!-- entete-page: PLF 2007 OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT Comptes spéciaux 637 -->
 
 ## OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT
 
@@ -13703,7 +13144,6 @@ Textes constitutifs : Loi de finances pour 1990, n° 89-935 du 29 décembre 1989
 - en recettes : le produit des prestations ainsi réalisées au profit de l’État, des départements, des communes et des autres personnes publiques ou privées ; les versements de l’État et des autres personnes publiques ; les recettes diverses ou accidentelles.
 
 <!-- p. 638 -->
-<!-- entete-page: 638 Comptes spéciaux OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT PLF 2007 -->
 
 <!-- tableau id=p638-t233 pages=638 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13726,7 +13166,6 @@ Textes constitutifs : Loi de finances pour 1990, n° 89-935 du 29 décembre 1989
 <!-- /tableau -->
 
 <!-- p. 639 -->
-<!-- entete-page: PLF 2007 OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT Comptes spéciaux 639 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -13743,7 +13182,6 @@ Il est proposé de reconduire en 2007 le découvert autorisé en 2006, compatibl
 La périodicité des versements vers le budget général au titre des rémunérations a été organisée en tenant compte des besoins de couverture a priori des dépenses de personnel et du montant du découvert.
 
 <!-- p. 640 -->
-<!-- entete-page: 640 Comptes spéciaux OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT PLF 2007 -->
 
 <!-- tableau id=p640-t233 pages=640 -->
 - **Titre** : RECETTES
@@ -13777,7 +13215,6 @@ L’augmentation prévue des recettes pour 2007 résulte de l’augmentation du 
 Trois postes de dépenses mobilisent plus de 95 % des dépenses prévues : achat des matières premières, remboursement des charges de personnel (ouvriers des parcs et ateliers et autres personnels) et achat de prestations de services.
 
 <!-- p. 641 -->
-<!-- entete-page: PLF 2007 OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT Comptes spéciaux 641 -->
 
 Ligne 31 :
 
@@ -13796,7 +13233,6 @@ Ce remboursement des charges de personnel fait référence à 5 907 ETPT, qui re
 - 3 184 emplois de niveau C, au coût moyen de 34 100 €. Le GVT pris en compte pour cette population est de 1,8 %.
 
 <!-- p. 643 -->
-<!-- entete-page: PLF 2007 RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES Comptes spéciaux 643 -->
 
 ## RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES
 
@@ -13807,7 +13243,6 @@ Textes constitutifs : Loi n° 50-1615 du 31 décembre 1950, article 23 ; Loi de 
 - en recettes : le produit de la vente des objets fabriqués, le montant des travaux de bâtiment, des prestations de service et des opérations de négoce visés à l’alinéa précédent.
 
 <!-- p. 644 -->
-<!-- entete-page: 644 Comptes spéciaux RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES PLF 2007 -->
 
 <!-- tableau id=p644-t233 pages=644 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13830,7 +13265,6 @@ Textes constitutifs : Loi n° 50-1615 du 31 décembre 1950, article 23 ; Loi de 
 <!-- /tableau -->
 
 <!-- p. 645 -->
-<!-- entete-page: PLF 2007 RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES Comptes spéciaux 645 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -13851,7 +13285,6 @@ L’évolution de la situation du SEP a fait l’objet d’un contrôle de la Co
 L’autorisation de découvert est fixée à 609 800 €, comme en loi de finances pour 2006. Le niveau de cette autorisation continue de permettre le bon fonctionnement du compte.
 
 <!-- p. 646 -->
-<!-- entete-page: 646 Comptes spéciaux RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES PLF 2007 -->
 
 <!-- tableau id=p646-t233 pages=646 -->
 - **Titre** : RECETTES
@@ -13888,7 +13321,6 @@ Une diminution des recettes est prévue, qui résulte notamment de la baisse des
 Les opérations liées au plan de rénovation ainsi qu’au DAC seront réalisées avec des prestataires privés, consolidant ainsi la position de la part des clients privés de la RIEP.
 
 <!-- p. 647 -->
-<!-- entete-page: PLF 2007 RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES Comptes spéciaux 647 -->
 
 <!-- tableau id=p647-t227 pages=647 -->
 - **Titre** : DÉPENSES
@@ -13930,7 +13362,6 @@ Une légère augmentation de la dépense est prévue pour 2007, compte tenu du p
 La prévision de dépense est fixée au niveau constaté en 2005.
 
 <!-- p. 649 -->
-<!-- entete-page: PLF 2007 COMPTES D’OPÉRATIONS MONÉTAIRES Comptes spéciaux 649 -->
 
 ## COMPTES D’OPÉRATIONS MONÉTAIRES
 
@@ -13946,7 +13377,6 @@ La prévision de dépense est fixée au niveau constaté en 2005.
 <!-- /tableau -->
 
 <!-- p. 650 -->
-<!-- entete-page: 650 Comptes spéciaux COMPTES D’OPÉRATIONS MONÉTAIRES PLF 2007 -->
 
 ## RÉCAPITULATION DES AUTORISATIONS DE RECETTES, DÉPENSES ET SOLDES
 
@@ -13962,7 +13392,6 @@ La prévision de dépense est fixée au niveau constaté en 2005.
 (+ : excédent ;   - : charge)
 
 <!-- p. 651 -->
-<!-- entete-page: PLF 2007 ÉMISSION DES MONNAIES MÉTALLIQUES Comptes spéciaux 651 -->
 
 ## ÉMISSION DES MONNAIES MÉTALLIQUES
 
@@ -13973,7 +13402,6 @@ Textes constitutifs : Loi de finances rectificative pour 1960, n° 60-1356 du 17
 - débité de la valeur nominale des pièces retirées de la circulation et du montant des sommes versées à l’administration des monnaies et médailles en règlement des dépenses de fabrication.
 
 <!-- p. 652 -->
-<!-- entete-page: 652 Comptes spéciaux ÉMISSION DES MONNAIES MÉTALLIQUES PLF 2007 -->
 
 <!-- tableau id=p652-t233 pages=652 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13996,7 +13424,6 @@ Textes constitutifs : Loi de finances rectificative pour 1960, n° 60-1356 du 17
 <!-- /tableau -->
 
 <!-- p. 653 -->
-<!-- entete-page: PLF 2007 ÉMISSION DES MONNAIES MÉTALLIQUES Comptes spéciaux 653 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -14009,7 +13436,6 @@ Les recettes et dépenses du compte retracent donc lesdites opérations d’émi
 (Sans objet)
 
 <!-- p. 654 -->
-<!-- entete-page: 654 Comptes spéciaux ÉMISSION DES MONNAIES MÉTALLIQUES PLF 2007 -->
 
 <!-- tableau id=p654-t233 pages=654 -->
 - **Titre** : RECETTES
@@ -14046,7 +13472,6 @@ Sur la base de la moyenne hebdomadaire des retours de pièces aux guichets de la
 Pour les DOM, les retours constatés durant les cinq premiers mois de 2006 s’élèvent à 7 millions € ; sur douze mois, un montant de 16,8 millions €  peut être retenu.
 
 <!-- p. 655 -->
-<!-- entete-page: PLF 2007 ÉMISSION DES MONNAIES MÉTALLIQUES Comptes spéciaux 655 -->
 
 ### 2° des frais de fabrication des monnaies courantes et des monnaies de collection :
 
@@ -14081,7 +13506,6 @@ Les remboursements effectués ont été de 45,7 millions € en 2002, 57 million
 5° du remboursement des pièces détériorées ou mutilées : après authentification, La Monnaie de Paris rembourse à leurs détenteurs la valeur faciale des pièces mutilées qui lui sont présentées, ce remboursement étant ensuite prise en charge par le compte d'émission des monnaies métalliques. La moyenne annuelle des remboursements, de 2002 à 2005, a été de 87 000 €. Compte tenu de l’augmentation des volumes en circulation, un montant de 100 000 € peut être retenu au titre de 2007.
 
 <!-- p. 657 -->
-<!-- entete-page: PLF 2007 OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL Comptes spéciaux 657 -->
 
 ## OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL
 
@@ -14092,7 +13516,6 @@ Textes constitutifs : Loi de finances rectificative pour 1962, n° 62-643 du 7 j
 - les mouvements de fonds avec la Banque de France, dépositaire des avoirs du FMI.
 
 <!-- p. 658 -->
-<!-- entete-page: 658 Comptes spéciaux OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL PLF 2007 -->
 
 <!-- tableau id=p658-t233 pages=658 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -14115,7 +13538,6 @@ Textes constitutifs : Loi de finances rectificative pour 1962, n° 62-643 du 7 j
 <!-- /tableau -->
 
 <!-- p. 659 -->
-<!-- entete-page: PLF 2007 OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL Comptes spéciaux 659 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -14142,7 +13564,6 @@ Le solde consolidé des deux sections du compte présente l'évolution de la cr�
 (Sans objet)
 
 <!-- p. 660 -->
-<!-- entete-page: 660 Comptes spéciaux OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL PLF 2007 -->
 
 <!-- tableau id=p660-t233 pages=660 -->
 - **Titre** : RECETTES
@@ -14163,7 +13584,6 @@ Le solde consolidé des deux sections du compte présente l'évolution de la cr�
 <!-- /tableau -->
 
 <!-- p. 661 -->
-<!-- entete-page: PLF 2007 PERTES ET BÉNÉFICES DE CHANGE Comptes spéciaux 661 -->
 
 ## PERTES ET BÉNÉFICES DE CHANGE
 
@@ -14176,7 +13596,6 @@ Textes constitutifs : Loi n° 49-310 du 8 mars 1949, article 20. Ministère gest
 - la prise en charge par le Trésor public du solde net des éventuelles opérations du Fonds de stabilisation des changes.
 
 <!-- p. 662 -->
-<!-- entete-page: 662 Comptes spéciaux PERTES ET BÉNÉFICES DE CHANGE PLF 2007 -->
 
 <!-- tableau id=p662-t233 pages=662 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -14199,7 +13618,6 @@ Textes constitutifs : Loi n° 49-310 du 8 mars 1949, article 20. Ministère gest
 <!-- /tableau -->
 
 <!-- p. 663 -->
-<!-- entete-page: PLF 2007 PERTES ET BÉNÉFICES DE CHANGE Comptes spéciaux 663 -->
 
 ## PRÉSENTATION GÉNÉRALE
 
@@ -14218,7 +13636,6 @@ Par définition, les évolutions constatées sur le marché des changes sont imp
 Par ailleurs, il est nécessaire, afin de tenir compte d’une possible dépréciation de l'euro contre DTS qui pourrait entraîner la mise en œuvre des garanties de change précitées, de disposer d'une autorisation de découvert qui assurera le respect par la France de ses engagements internationaux en la matière. Il est donc proposé de reconduire le découvert autorisé en 2006.
 
 <!-- p. 664 -->
-<!-- entete-page: 664 Comptes spéciaux PERTES ET BÉNÉFICES DE CHANGE PLF 2007 -->
 
 <!-- tableau id=p664-t233 pages=664 -->
 - **Titre** : RECETTES

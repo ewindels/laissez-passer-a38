@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021
 
@@ -70,14 +69,12 @@ Sont successivement décrits :
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Effort financier de l’État en faveur des petites et moyennes entreprises INTRODUCTION PLF 2021 -->
 
 # INTRODUCTION
 
 ## La politique économique en faveur des petites et moyennes entreprises
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises INTRODUCTION 5 -->
 
 La politique du Gouvernement en faveur des PME vise à créer les conditions propices à leur développement et donc à l’emploi. Elle est construite pour répondre aux trois orientations suivantes :
 
@@ -96,12 +93,10 @@ Les aides versées bénéficiant à l’ensemble des entreprises proviennent de 
 [^1]: 1 Leur nature et leur coût sont détaillés dans le tome II du document budgétaire « Évaluation des voies et moyens »
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 # PRÉSENTATION PAR MINISTÈRE
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 7 -->
 
 Le présent chapitre décrit, ministère par ministère, les actions menées en faveur des PME et précise le montant des crédits budgétaires consacrés à ces actions en 2019 et 2020, ainsi que les crédits prévus en 2021.
 
@@ -136,7 +131,6 @@ Les crédits explicitement et exclusivement destinés aux PME sont distingués d
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 <!-- tableau id=p008-t164 pages=8 -->
 - **Titre** : AGRICULTURE ET ALIMENTATION
@@ -170,7 +164,6 @@ L'action n° 26 du programme, « Gestion durable et développement des filières
 Les crédits destinés à l’animation des filières régionales ainsi que les crédits en faveur des investissements forestiers participent indirectement à l’économie des PME par l’incitation à la réalisation de travaux au sein des massifs forestiers afin d'assurer une meilleure exploitation des ressources forestières.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 9 -->
 
 #### ACTIONS SUR LESQUELLES LES CREDITS SONT IMPUTES
 
@@ -189,7 +182,6 @@ Une démarche proactive des équipes de Bpifrance envers les PME et ETI agroalim
 Concernant l’action n° 26, les transferts en direction des PME se font au sein de la sous action n° 149-26-12 relative au fonds stratégique de la forêt et du bois (FSFB). Cette sous action comprend le financement d’investissements forestiers et de la filière bois tournés notamment vers le développement de la desserte forestière, condition essentielle au développement de la filière. Par ailleurs, les crédits sont également destinés aux études et aux recherches visant à favoriser l’adaptation de la production forestière face aux demandes du marché. En outre, dans le cadre du volet agricole du Grand Plan d'Investissement (GPI) 2018-2022, des crédits du FSFB sont mobilisés sur deux nouvelles actions répondant aux enjeux de la filière forêt-bois, à savoir la transformation de l'amont agricole et forestier et l'amélioration de la compétitivité de l'aval agricole et forestier. L'aide à l'amont consiste en la mise en place d'une aide à l'amélioration des peuplements forestiers.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Concernant l'aval de la filière, un nouveau produit permet de compléter l'offre existante avec des prêts sans garantie avec différé d'amortissement du capital, d'un montant compris entre 300 000 € et 1 M€ sur une durée maximale de 10 ans. Des moyens ont également été mobilisés pour accompagner le Comité stratégique de filière Bois – en partenariat avec Bpifrance, France Bois Forêt et le Codifab – dans le déploiement d'un « Accélérateur PME » pour la filière forêt-bois.
 
@@ -216,7 +208,6 @@ L'action n° 26 du programme, « Gestion durable et développement des filières
 Les crédits destinés à l’animation des filières régionales ainsi que les crédits en faveur des investissements forestiers participent indirectement à l’économie des PME par l’incitation à la réalisation de travaux au sein des massifs forestiers afin d'assurer une meilleure exploitation des ressources forestières.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 11 -->
 
 #### ACTIONS SUR LESQUELLES LES CREDITS SONT IMPUTES
 
@@ -235,7 +226,6 @@ Concernant l’action n° 21, les crédits s’organisent au sein de la sous act
 - Pour répondre aux enjeux du secteur et mieux investir dans les entreprises de l’aval agricole (transformateurs, équipementiers, plateformes de distribution), trois outils sont mis en place depuis 2018 dans le cadre d’une offre globale portée par Bpifrance intégrée au sein du volet agricole du Grand plan d'investissement : une offre de prêts sans garantie, une action en fonds propres et un accélérateur PME dédié à l’aval agricole. S'agissant plus particulièrement de l'accélérateur de PME, qui fait l'objet d'un financement sur le programme 149, la première promotion a été inaugurée en avril 2019. Un second cycle de réunions de cette promotion s'est tenu en juillet. A ce stade, le niveau de satisfaction des 19 PME sélectionnées est élevé. Un appel à candidatures pour la seconde promotion sera ouvert à l'automne 2019.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Une démarche proactive des équipes de Bpifrance envers les PME et ETI agroalimentaires en région doit permettre d’accroître la mobilisation en faveur de l’offre de Bpifrance et ainsi d’accélérer le déclenchement des investissements stratégiques dans les PME et ETI du secteur agricole et agroalimentaire. L’action de Bpifrance vient utilement renforcer la dynamique d’investissement que les évolutions structurelles prévues dans le projet de loi suite aux États Généraux de l’Alimentation (relèvement du seuil de revente à perte, encadrement des promotions et évolution de la contractualisation) doivent permettre d’enclencher en redonnant des marges de manœuvre aux industries agroalimentaires pour, d’une part, investir davantage et, d’autre part, mieux rémunérer leur amont agricole.
 
@@ -254,7 +244,6 @@ Concernant la charte pour l'emploi dans la filière alimentaire, la gestion des 
 Les partenariats avec Bpifrance sont traités directement par l'échelon central (DGPE), par conventions signées entre le MAA et Bpifrance.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 13 -->
 
 <!-- tableau id=p013-t142 pages=13 -->
 - **Titre** : COHÉSION DES TERRITOIRES
@@ -291,7 +280,6 @@ Par ailleurs, le programme « Territoires d’industrie », porté par l’ANCT 
 Le programme 112 ne contribue pas spécifiquement au développement de cette action mais assure son soutien grâce à la subvention pour charge de service public attribuée à l’ANCT.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 #### Le développement de « clusters »
 
@@ -312,7 +300,6 @@ Le décret n° 2014-1056 du 16 septembre 2014 relatif à la prime d’aménageme
 En 2020, les crédits consacrés à la PAT sont en baisse et 2,9 M€ d’AE ont été attribués au programme 112 pour le déploiement de la PAT. En effet, une réflexion a été lancée quant à l’évolution de ce dispositif et à son intégration dans le programme « Territoires d’industrie » porté par l’ANCT.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 15 -->
 
 <!-- tableau id=p015-t142 pages=15 -->
 - **Titre** : TRANSITION ÉCOLOGIE ET SOLIDAIRE
@@ -343,7 +330,6 @@ Observatoires du secteur du Bâtiment et des Travaux Publics, les cellules écon
 Les CERC sont organisées en réseau afin d’assurer la comparabilité de leurs productions et analyses entre régions d’une part, entre le niveau national et régional d’autre part. Ce réseau permet les échanges d’expériences entre pairs, la mise en commun de méthodologies, la mutualisation de moyens et la valorisation des produits des CERC. Leur action est coordonnée, animée, consolidée et mise en cohérence au niveau national par un groupement d’intérêts économiques (GIE) « réseau des CERC » où siègent à parité l’État, par l’intermédiaire du Commissariat général au développement durable (CGDD), et les 4 fédérations professionnelles Fédération Française du Bâtiment (FFB), Fédération Nationale des Travaux Publics (FNTP), Confédération de l’Artisanat et des Petites Entreprises du Bâtiment (CAPEB) et Union Nationale des Industries de Carrières et Matériaux de Construction (UNICEM). Les CERC apportent sur le secteur de la construction un éclairage complémentaire aux données produites par le Ministère de la Transition Écologique ; elles contribuent en particulier à suivre dans chaque région, deux enjeux importants des politiques ministérielles : la rénovation énergétique des bâtiments et le traitement des déchets résultants de l’activité de construction. Le Ministère de la Transition écologique apporte son soutien afin de poursuivre l’effort d’harmonisation des méthodes et ce faisant, de dégager une vision cohérente du secteur de la construction dans les régions.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Les moyens mobilisés par l’État pour le GIE « réseau des CERC » (80 k€ prévus pour chaque année pleine jusqu’en 2021 selon la convention en vigueur) permettent :
 
@@ -370,7 +356,6 @@ Le total payé depuis l’origine se monte à 67,535 M€. La part non couverte 
 2) Par ailleurs, au titre de cette même action, les PME bénéficient directement de soutiens accordés par l’État, mais également des soutiens accordés aux grandes entreprises de la filière aéronautique par le biais de la sous-traitance réalisée dans le cadre des projets de recherche et développement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 17 -->
 
 ### ÉCONOMIE
 
@@ -408,7 +393,6 @@ Les crédits budgétaires consacrés au développement des PME par le ministère
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 #### 1) Programme 134 - Le soutien aux PME du secteur du commerce, de l’artisanat et des services
 
@@ -446,7 +430,6 @@ Notre-Dame de Paris impactés par l’incendie (0,35 M€), les fonds à destina
 L’Établissement public national d’aménagement et de restructuration des espaces commerciaux et artisanaux intervient au profit des centres commerciaux de proximité dégradés installés dans les quartiers prioritaires de la politique de la ville et Zones franches urbaines (ZFU), sous la forme de rénovation ou réhabilitation de ces centres,  en vue d’une rétrocession à des opérateurs privés.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 19 -->
 
 À compter de 2020, l’établissement a intégré l’agence nationale de cohésion des territoires (ANCT). La subvention pour charges de service public versée par le programme 134 jusqu’en 2019 a fait à ce titre l’objet d’un transfert en PLF 2020 vers le programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » de la mission « Cohésion des territoires » pour un montant de 5,8 M€.
 
@@ -477,7 +460,6 @@ L’essentiel des actions menées par l’INMA à l’avenir sera axé autour de
 [^2]: 2 L’article 22 de la loi du 18 juin 2014 sur l’artisanat, le commerce et les PME définit les métiers d’art. La liste des métiers d’art est fixée par l’arrêté du 24 décembre 2015. Elle regroupe 198 métiers et 83 spécialités, répartis en 16 domaines. Au niveau économique, le secteur représente prè s de 38.000 entreprises, dont plus de 99 % sont des PME. Ces entreprises emploient près de 95.000 personnes (57.000 salariés et 38. 000 non-salariés).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 - Contribuer à la visibilité et à une meilleure connaissance des métiers d’art français à l’international, sur le plan économique (internationalisation, attractivité touristique) et sur le plan culturel (en lien avec le réseau culturel extérieur de la France) ;
 
@@ -512,7 +494,6 @@ La qualité d’artisan-cuisinier est dorénavant accessible :
 Après la création de la mention « fait maison » et la rénovation du titre de maître restaurateur, la qualité d’artisan cuisinier permet donc aux professionnels de s’engager pleinement dans la promotion et la valorisation du secteur de la restauration.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 21 -->
 
 - L’application de la mention « fait maison » dans la restauration
 
@@ -541,7 +522,6 @@ Si les hôtels ont déjà pour la plupart effectué une première approche, plus
 S’il existe des initiatives visant à créer des synergies entre les acteurs numériques et innovants, aucune ne réunit véritablement des acteurs identifiés comme fiables, échangeant entre eux dans le secteur hôtellerie, restauration, traiteurs. Pourtant, l’accompagnement dans la transition numérique concentre plusieurs enjeux, comme le renforcement de leur présence numérique (site internet, e-reputation, etc.), le développement de nouveaux usages des consommateurs (réservation en ligne), la mise en valeur du professionnalisme et de la qualité des prestations réalisées, l’amélioration de leur fonctionnement interne notamment s’agissant du respect des réglementations et de la gestion sociale ou encore le déploiement d’un réseau professionnel qualifié et sensibilisé au numérique et à l’innovation.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Des actions vont se poursuivre pour accompagner les établissements du secteur de la restauration dans la mise en œuvre de solutions pratiques ou innovantes dans le cadre d’effort de transformation numérique des entreprises. Ce travail vient compléter les actions réglementaires concernant l’e-réputation et l’encadrement des « avis en ligne ».
 
@@ -568,7 +548,6 @@ Les restaurateurs pourront bénéficier d’un plan d’investissements en fonds
 Des mesures de soutien à la demande ont également été mises en place. Elles permettront de stimuler la fréquentation des restaurants, grâce notamment à la révision à la hausse du plafond journalier des tickets restaurants qui sera augmenté de 19 € à 38 €. Leur utilisation sera autorisée les week-ends et jours fériés à partir de la date de réouverture des établissements et jusqu’à la fin de l’année 2020, uniquement dans les restaurants.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 23 -->
 
 Un Prêt garanti par l’État (PGE) « saison » sera mis en place : ses conditions seront plus favorables que le PGE classique avec un plafond plus élevé (actuellement le prêt est plafonné à 25 % du chiffre d’affaire 2019, le plafond du « PGE saison » sera porté au trois meilleurs mois de l’année 2019). Ce prêt est de nature à répondre, au moins en partie, à la problématique de la régularisation à venir des charges de l'année précédente, des charges à acquitter sur l'année en cours malgré la baisse du chiffre d'affaires, grâce à l’amélioration du fonds de roulement et de la trésorerie de l’entreprise.
 
@@ -595,7 +574,6 @@ Le SCN a bénéficié de 2015 à 2020 d’une contribution annuelle de l’insti
 Le programme de travail 2020 s’inscrit dans le cadre d’un premier objectif d’ouverture de l’ensemble des services aux usagers avec la publication de 365 fiches activités et professions réglementées (directive Services et directive Qualifications professionnelles) et en répondant à des enjeux structurants d’extension des formalités mises à disposition en ligne d’une part et de déploiement auprès des autorités habilitées (40 000 contacts potentiels) d’autre part. Le déploiement se concentre notamment sur le paramétrage des différents canaux de diffusion et l’enrôlement des organismes destinataires des dossiers, ainsi que sur la mise en place d’évolutions technologiques nécessaires à l’ouverture des services (système de paiement, création en masse de formalités…).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Ces travaux s’accompagnent d’activités d’amélioration continue des sites, d’industrialisation des processus de développement informatique et de maintien en conditions opérationnelles. Ils s’inscrivent également dans l’atteinte d’un second objectif qui prévoit l’ouverture de l’ensemble des services aux agents traitant les dossiers via le site dédié www.guichet-partenaires.fr.
 
@@ -620,7 +598,6 @@ Dans ce contexte rénové, la Région devient l’interlocuteur principal du pô
 D’après l’enquête trimestrielle de la Banque de France auprès des entreprises, les très petites entreprises (TPE : 0 - 9 salariés), les petites et moyennes entreprises (PME : 10 - 249 salariés) et les entreprises de taille intermédiaire (ETI : 250 - 4 999 salariés) bénéficient de conditions d’accès au crédit bancaire satisfaisantes au vu du taux d’obtention de nouveaux crédits (en totalité ou à plus de 75 %). Les taux d’obtention de nouveaux crédits de trésorerie et d’investissement progressent depuis 2017. On notera toutefois que le crédit paraît d’autant plus facile à obtenir que la taille de l’entreprise croît :
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 25 -->
 
 <!-- tableau id=p025-t114 pages=25 -->
 - **Titre** : Obtention de nouveaux crédits en totalité ou à plus de 75 % en moyenne par an
@@ -661,7 +638,6 @@ Selon la Banque de France, au premier trimestre 2020, les demandes de crédits d
 Les taux d’accès des entreprises aux crédits de trésorerie se replient au premier trimestre 2020, passant à 67 % pour les PME et les ETI et à 56 % pour les TPE. Néanmoins, cette baisse est à interpréter avec précaution dans un contexte de très forte hausse des demandes. Par ailleurs, au moment de l’enquête de la Banque de France, une proportion significative de demandes était encore en cours d’instruction (28 % pour les PME, 13 % pour les TPE et 29 % pour les ETI). Cette proportion de crédits en attente correspond aux nombreuses demandes de PGE.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Les taux d’obtention des crédits d’investissement diminuent légèrement tout en se maintenant à un niveau élevé. En effet, au premier trimestre 2020, 92 % des PME (vs. 97 % au T4 2019), 85 % des TPE (vs. 88 % au T4 2019) et 94 % des ETI (vs. 98 % au T4 2019) obtiennent en totalité ou à plus de 75 % les financements souhaités.
 
@@ -707,7 +683,6 @@ En 2019, la SIAGI a garanti 4700 opérations (4470 en 2017) cumulant un total de
 - Professions libérales, 173 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 27 -->
 
 Le marché de l’artisanat, avec 34 % des volumes garantis demeure le premier marché garanti par la SIAGI. En 2019, les volumes de crédits garantis sur le marché des professions libérales ont fortement augmenté (+75 %).
 
@@ -738,7 +713,6 @@ Parmi ces crédits à moyen et long-terme, l’activité de financement sous for
 Par ailleurs, le déploiement du Prêt Croissance TPE se poursuit, en partenariat avec les Régions. Le Prêt Croissance TPE apporte des solutions adaptées aux TPE en recherche de financement pour leur permettre d’accélérer leur croissance. Il cible en particulier les investissements immatériels, dont le financement est plus difficile par nature. Le Prêt Croissance TPE a crû de 11 %, avec plus de 1 000 entreprises bénéficiaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Au titre de son activité de financement à court terme, Bpifrance a injecté 9,3 Md€ d’avances classiques dans la trésorerie des entreprises. Ce niveau d’activité, en hausse de 6 % par rapport à 2018, reflète la très bonne dynamique de la commande publique et privée au cours de l’année. Les avances au titre de la mobilisation du CICE poursuivent leur décrue naturelle, en lien avec l’arrêt du dispositif.
 
@@ -765,7 +739,6 @@ Enfin, Bpifrance a mis en œuvre le plan de soutien aux entreprises françaises 
 - L’accompagnement et l’information par les opérateurs de la Team France Export (Business France, les chambres de commerce et d’industrie et Bpifrance) sont renforcés, en lien avec les régions et le réseau des conseillers du commerce extérieur, en complémentarité avec les acteurs privés de l’accompagnement. Une veille spécifique sur chaque zone géographique intéressant les entreprises concernées est mise en place. Business France adapte également son offre afin de proposer des solutions face à l’impossibilité de déplacement à l’étranger.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 29 -->
 
 #### 3) La Médiation du crédit
 
@@ -796,7 +769,6 @@ La garantie de l’État couvre 90 % du PGE pour tous les professionnels et pour
 Au 10 juillet 2020, 543 172 entreprises ont obtenu des prêts garantis par l’État, pour un montant total de 110,364 Md€. Les montants moyens accordés augmentent avec la taille de l’entreprise et s’établissent à 92 k€ pour les TPE, 1 390 k€ pour les PME et 12 476 k€  pour les ETI. Le taux de refus sur les demandes éligibles est seulement de 2,7 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 #### 4) Programme 192 - Le soutien aux PME via la recherche et à l’innovation
 
@@ -823,7 +795,6 @@ Le ralentissement de l’activité durant la période de confinement, en dépit 
 L’association Jessica, qui opère l’action Cap’tronic jusqu’à son terme, s’efforce dès à présent de mobiliser des financements alternatifs, notamment régionaux, pour poursuivre une activité de prestation de conseil pour l’accompagnement à la transition numérique des produits ou processus de production des TPE et PME industrielles. Elle a en outre été retenue au titre d’un appel à projets « filières » financé par le PIA qui lui permettra de développer sa méthodologie d’intervention dans l’accompagnement des PME.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 31 -->
 
 #### Les aides à l’innovation de Bpifrance Financement
 
@@ -861,7 +832,6 @@ Plus de 2 600 entreprises ont bénéficié d’un des dispositifs d’aide à l�
 Sur l’année 2018, les subventions ont concerné, par secteur économique et en montants, les technologies de l’information et de la communication (49 %), les écotechnologies (22 %), la santé (13 %) et l’industrie (15 %). Les avances remboursables et les prêts ont bénéficié aux secteurs des technologies de l’information et de la communication (respectivement 54 % et 45 %), des écotechnologies (19 % et 27 %), de l’industrie (13 et 20 % chacun) et de la santé (14 % et 8 %).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Pour 2020, 99 M€ ont été prévus en LFI pour le soutien de l'État à Bpifrance pour l’aide à l'innovation
 
@@ -895,7 +865,6 @@ La crise sanitaire pourrait affecter le niveau des dépenses de R&D engagées pa
 * Ces données correspondent au coût du dispositif pour la Sécurité sociale (ACOSS et CCMSA) ** Prévisions ACOSS juillet 2020
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 33 -->
 
 - Le fonds de compétitivité des entreprises : un instrument de soutien aux projets de recherche industrielle.
 
@@ -920,14 +889,12 @@ Des efforts importants ont été déployés par les pôles afin de favoriser la 
 S’agissant du cofinancement de l’État, avec les Régions, des projets labellisés par les pôles, le programme 192 soutenait jusqu’en 2018 les projets collaboratifs des pôles de compétitivité à travers le FUI. Dans un objectif de simplification et de meilleure lisibilité du paysage des aides à l’innovation, l’ensemble des financements de l’État soutenant les projets collaboratifs de R&D sont, à compter de 2019, regroupés dans une enveloppe unique au sein du Programme d’investissements d’avenir (PIA), FUI étant ainsi rebaptisé PSPC Régions.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Au sein de cette enveloppe, 100 M€ sont fléchés vers les projets d’assiette inférieure à 4 M€ de dépenses, correspondant aux projets précédemment financés par le FUI. Une procédure spécifique a été mise en place pour permettre le cofinancement de ces projets par les Régions. En 2020, le PSPC Régions doit être transféré aux Régions.
 
 0,9 M€ d’AE et 64,1 M€ de CP ont été inscrits en LFI 2020 sur le programme 192 afin de prendre en charge les restes à payer du FUI et les frais de gestion dus à Bpifrance.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 35 -->
 
 ### FINANCES ET COMPTES PUBLICS
 
@@ -964,7 +931,6 @@ L’action de ces commissions a également permis de rassurer les acteurs écono
 [^3]: 3 Les commissaires au redressement productif changent de nom pour devenir les commissaires aux restructurations et à la prévent ion des difficultés des entreprises (cf. circulaire du 20 juin 2018 relative à l’évolution du dispositif d’accompagnement des entreprises en difficulté)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 #### L’aide à la création ou au développement des entreprises
 
@@ -977,7 +943,6 @@ Les services de la DGFiP ont été pleinement mobilisés en 2019 pour soutenir l
 Globalement, le délai moyen de paiement a été de 5,5 mois, avec un écart important et logique entre les SIE (4 mois) et les CCSF (14,6 mois). Au total, les remises accordées par les services de la DGFiP se sont élevées à 1 M€ (565 000 € de remises de pénalités et 443 000 € de remises de droits).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 37 -->
 
 <!-- tableau id=p037-t141 pages=37 -->
 - **Titre** : ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
@@ -1020,7 +985,6 @@ La gestion du dispositif est confiée à l’Association nationale de la recherc
 Le calcul du coût total théorique des conventions se base sur la prise en compte du poids respectif sur l’année N de chacune des campagnes de recrutements, celles des années antérieures (N-1, N-2, N-3) et celle de l'année N. Une convention CIFRE ayant une durée de 36 mois, le poids des nouvelles conventions est de 4,5 mois en moyenne sur l’année N, les recrutements effectués les années N-1 et N-2 pesant pour leur part intégralement (12 mois) sur la même année, et les recrutements effectués en N-3 pour 7,5 mois en moyenne sur l'année N.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Il convient de retrancher du coût budgétaire théorique un montant correspondant à l'attrition du volume de conventions CIFRE, correspondant à la différence entre l’engagement théorique en fin d’année et l’engagement réel en clôture d’exercice pour une année N.
 
@@ -1053,14 +1017,12 @@ En 22 éditions, le concours a rempli ses objectifs pour devenir une pièce maje
 Depuis 2014, le concours attribue également des Grands Prix dont les projets s’inscrivent dans l’un des dix grands défis sociétaux définis par l’agenda stratégique France Europe 2020 : Gestion sobre des ressources et adaptation au changement climatique ; Énergie, propre, sûre et efficace ; Stimuler le renouveau industriel ; Santé et bien-être ; Sécurité alimentaire et défi démographique ; Transports et systèmes urbains durables ; Société de l’information et de la communication ; Sociétés innovantes, intégrantes et adaptatives ; Une ambition spatiale pour l’Europe ; Liberté et sécurité de l’Europe, de ces citoyens et de ses résidents.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 39 -->
 
 Pour l’édition 2020, le jury national a souhaité décerner 10 Grands Prix et leur attribuer un parrain ou une marraine qui leur permettra de les accompagner dans leurs défis de développement à relever.
 
 L’accompagnement est un axe privilégié du MESRI, qui offre aux lauréats une journée d’ateliers, de conférences et de rencontres avec l’ensemble des acteurs de l’écosystème de l’innovation - investisseurs, « Business Angels », institutionnels, associations – afin de sensibiliser les lauréats aux problématiques de la création d’entreprises innovantes. Une formation au sein de l’E.M. Lyon et de H.E.C. est proposée à une partie d’entre eux, pour leur permettre d’acquérir des compétences en management des entreprises. Le développement de l’accompagnement des lauréats est actuellement renforcé afin de favoriser l’accès au marché et la croissance des entreprises créées. Il se traduit par exemple par des partenariats privilégiés entre le MESRI et des associations telles que « Hello Tomorrow ». Pour promouvoir les entrepreneurs à l’étranger, le MESRI a lancé en 2017 un partenariat avec le ministère de l’Europe et des affaires étrangères pour permettre aux lauréats du concours i-Lab de bénéficier d’un accès privilégié au programme Deeptech North America New Technologie Venture Accelerator (NETVA) qui propose un accompagnement personnalisé pour se familiariser avec les marchés nord-américains.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 <!-- tableau id=p040-t141 pages=40 -->
 - **Titre** : TRAVAIL
@@ -1096,7 +1058,6 @@ Face à l’ampleur de la crise sanitaire liée au COVID-19, le Gouvernement a d
 L’augmentation du taux d’allocation d’activité partielle a eu pour objectif de supprimer le reste à charge pour les entreprises (en deçà du plafond de 4,5 SMIC) et ainsi leur permettre de préserver les emplois et les compétences. Au 1er juin, afin d’accompagner la reprise et d’inciter les entreprises à reprendre leur activité, les règles de calcul de l’allocation d’activité partielle versée aux employeurs ont changé avec l’introduction d’une modulation du taux de prise en charge en fonction du secteur d’activité. Ces règles seront de nouveau modifiées à compter du 1er novembre : une baisse du taux d’allocation d’activité partielle de droit commun est prévue, tandis qu’un taux dérogatoire sera prévu pour les entreprises des secteurs les plus touchés par la crise (culture, HCR, transport aérien, sport, événementiel, etc.).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 41 -->
 
 En parallèle, du fait des conséquences durables de la crise épidémique et économique, un dispositif spécifique d’activité partielle dit « activité partielle de longue durée » (APLD) pour les employeurs confrontés à une réduction d'activité durable a été mis en place par la loi du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire.
 
@@ -1118,7 +1079,6 @@ L’offre de services regroupe ainsi différents dispositifs que les DIRECCTE mo
 Les démarches en faveur du développement des compétences et les PME étant au cœur de la relance dans l’après crise, le dispositif de FNE-Formation a été renforcé de manière temporaire afin de répondre aux besoins des entreprises en activité partielle par la prise en charge des coûts pédagogiques. Le FNE-Formation intervient désormais auprès des entreprises placées en activité partielle et celles placées en activité partielle de longue durée.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Enfin, de manière exceptionnelle, l’État peut également financer :
 
@@ -1148,7 +1108,6 @@ Les employeurs publics d’apprentis n’étant pas éligibles au droit commun d
 Enfin, l’exonération de cotisations salariales dont bénéficiaient les apprentis a été maintenue et adaptée pour la nouvelle catégorie d’apprentis rémunérés au moins au niveau du SMIC. Elle est également financée par des crédits du budget de l’emploi.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 43 -->
 
 - L’exonération relative aux zones de revitalisations rurales (ZRR/ZRR OIG)
 
@@ -1185,7 +1144,6 @@ Et à ce titre :
 - soutenir les démarches permettant de faire du travail un « facteur d’inclusion ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 - Favoriser un dialogue social de qualité en aidant les entreprises
 
@@ -1225,7 +1183,6 @@ Sur la base des priorités annuelles d’affectation du FACT décidées entre la
 Ces projets doivent mobiliser une stratégie d’actions qui s’inscrit dans le contexte spécifique d’une entreprise, d’un secteur d’activité (branches professionnelles) ou d’un territoire concerné et ceci dans une démarche participative avec les institutions représentatives du personnel ou les salariés.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 45 -->
 
 Pour information, les appels à projets lancés entre 2017 et 2019 sont les suivants :
 
@@ -1246,7 +1203,6 @@ Par ailleurs, la crise sanitaire a conduit l’ANACT à programmer un troisième
 Le fonds est doté d’une enveloppe d’environ 2,1 M € en gestion 2020 (1,8 M € de crédits votés en LFI, réserve de précaution déduite et 0,3 M € provenant du budget dédié de l’ANACT).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 <!-- tableau id=p046-t142 pages=46 -->
 - **Titre** : MINISTERE DES SOLIDARITES ET DE LA SANTE
@@ -1280,12 +1236,10 @@ Dans le cadre des plans d’actions régionaux, sont notamment mises en place de
 Au niveau national, en 2019, 196 000 € de crédits permettent de subventionner des associations qui proposent des programmes pour inciter et aider les femmes à entreprendre. A titre d’illustration, le programme « Women’Act » qui est un programme d’accompagnement national visant à promouvoir l’entrepreneuriat social chez les femmes en leur permettant de prendre confiance en leur potentiel et en les encourageant à porter plus loin leurs ambitions entrepreneuriales. L’accompagnement Women’Act est clôturé par une remise de prix, qui vise à récompenser les meilleurs projets dans différentes catégories (environnement et développement durable, numérique, handicap…). Les partenaires du programme et les sponsors de la soirée de clôture sont invités à poursuivre leur implication de manière concrète, en offrant une aide spécifique au projet de leur choix parmi les bénéficiaires de « Women’Act ». En outre, le programme « Accompagnement à la création d’activité » a pour l’objectif d’accompagner des femmes de plus de 45 ans au chômage dans leurs démarches de création d’activité. L’accompagnement est à la fois individuel et collectif.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 47 -->
 
 Au niveau local, les associations soutenues sont adhérentes de réseaux nationaux ou sont des structures régionales bien implantées sur leur territoire et viennent compléter les missions exercées par les chambres consulaires ou réseaux généralistes qui n’intègrent pas encore suffisamment la dimension égalité femmes hommes à leurs pratiques. Elles bénéficient généralement de crédits du Fonds social européen (FSE).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 <!-- tableau id=p048-t142 pages=48 -->
 - **Titre** : ARMÉES
@@ -1323,7 +1277,6 @@ Elle s’assure du bon fonctionnement des dispositifs locaux mis en place par le
 Elle dispose d’un reporting des délais de paiement, établi conjointement avec la DAF, qui permet de suivre l’évolution de ces derniers, y compris concernant les PME.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 49 -->
 
 Au niveau local, chacune des entités d’achats du ministère dispose d’un interlocuteur-entreprises, de niveau cadre, qui est à la disposition des entreprises, conformément à l’engagement de service en vertu duquel une réponse doit être apportée sous un délai de quinze jours ouvrables à toute demande d’une entreprise (engagement d’écoute). Ces interlocuteurs-entreprises ont traité environ 16 500 saisines en 2019.
 
@@ -1349,7 +1302,6 @@ En 2019, les actions en cours ont été poursuivies ou complétées, notamment a
 L’objectif de ces actions est à la fois de mener une diversification géographique en direction des régions disposant d’un réel tissu de PME innovantes de la base industrielle et technologique de défense (BITD), et également d’accroître la qualité des accompagnements des entreprises pour les régions avec lesquelles des actions étaient déjà menées.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 À compter de 2019, les crédits du programme 144 finançant les pôles de compétitivité ont été transférés au programme 134 « Développement des entreprises et régulations » de la mission « Économie » qui centralise désormais cette action.
 
@@ -1378,7 +1330,6 @@ La baisse des autorisations d’engagement pour les subventions du FRED entre 20
 En effet, sur soixante-quatre contrats, vingt-six contrats d’accompagnement de restructuration ont été soldés (dette de l’État éteinte) dont neuf sur l’exercice 2019. Sur les vingt-neuf contrats clos (dette de l’État figée mais continuant de courir), onze sont soldés à plus de 80 %, le reste étant constitué des contrats vivants (susceptibles de générer de nouveaux engagements). Le dernier contrat a été signé le 30 décembre 2019 à Châteaudun, mettant ainsi un terme à la mise en œuvre des restructurations conduites pour la période 2008-2019.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 ### CULTURE
 
@@ -1415,7 +1366,6 @@ Ce soutien prend la forme d’aides directes et indirectes prises en charge par 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 53 -->
 
 #### Programme 131 – Création
 
@@ -1448,7 +1398,6 @@ Les structures de diffusion, au premier rang desquelles les 51 centres d’art c
 [^4]: 4 ETP : équivalent temps plein
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Le ministère a en outre poursuivi la structuration de la filière de la mode par le soutien à la jeune création avec la 3e édition de l’appel à projets destiné aux jeunes créateurs de mode et le développement de leur stratégie digitale et, pour la première fois, durable. Doté de 400 000 euros en 2020, l’appel à projet a permis d’accompagner 22 jeunes marques existant depuis moins de 5 ans.
 
@@ -1477,7 +1426,6 @@ Ces crédits soutiennent l’activité de l’ensemble des entreprises intervena
 En 2018, conformément à la stratégie pluriannuelle en faveur du patrimoine, un fonds incitatif et partenarial pour les monuments historiques des collectivités à faible potentiel financier (FIP) a été mis en place afin de mieux aider, dès lors que la collectivité régionale intervient, les petites communes qui concentrent la majorité des monuments historiques tout en ayant les ressources les plus faibles. Il est de 15 M€ en AE et CP en PLF 2021.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 55 -->
 
 #### Programme 334 – Livre et industries culturelles
 
@@ -1504,7 +1452,6 @@ Les directions régionales des affaires culturelles (DRAC) et directions des aff
 Dans le secteur de l’industrie cinématographique, audiovisuelle et multimédia, les aides du Centre national du cinéma et de l’image animée (CNC) constituent une source de financement importante dans la mesure où le tissu industriel du secteur est largement constitué de PME. Ces aides empruntent plusieurs formes, à tous les stades de la chaîne de valeur des œuvres cinématographiques, audiovisuelles et multimédia :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 - Les aides à la production cinématographique contribuent largement au financement des PME avec :
 
@@ -1538,7 +1485,6 @@ s’élèvent en 2020 à 2,8 M€ et s’adressent pour une très large part à 
 - Les aides en faveur de la diffusion (aides à l’édition en vidéo physique et aide à la diffusion en vidéo à la demande) bénéficient chaque année à une centaine de sociétés, distributeurs, éditeurs vidéo ou plates-formes de vidéo à la demande. La plus grande partie des projets soutenus sont portés par des PME, pour un total de 9,6 M€ ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 57 -->
 
 - Les aides au jeu vidéo et à la création numérique, investies dans la production d’œuvres originales, représentent 9,5 M€. Le soutien au jeu indépendant, filière dynamique très majoritairement constituée de PME, occupe une place centrale ;
 
@@ -1556,7 +1502,6 @@ Pour ce qui intéresse les industries musicales, plusieurs dispositifs viennent 
 - L’Institut pour le financement du cinéma et des industries culturelles (IFCIC) accompagne le développement de toutes les PME œuvrant dans le secteur des industries culturelles et créatives relatives au champ du ministère de la Culture, par un nouveau dispositif de prêt mutualisé, mis en place en novembre 2017, le Fonds de prêts aux industries culturelles et créatives (FPICC).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
 Le crédit d’impôt en faveur de la production phonographique, entré en vigueur en août 2006 et prorogé jusqu’au 31 décembre 2022 en LFI 2019, a permis de soutenir en 2018 124 entreprises pour environ 9 M€. Une étude réalisée en 2018 par le cabinet Bearing Point sur l’impact de ce crédit d’impôt montre que, en 2016, les PME bénéficient de 87 % du montant total de cette dépense fiscale, dont 50 % pour les seules TPE (très petites entreprises).
 
@@ -1567,12 +1512,10 @@ Enfin, la structuration des industries culturelles et créatives (ICC), au trave
 Ainsi, le soutien de l’État en faveur des PME constitue une contribution majeure à la vitalité du tissu artistique et culturel national, à son attractivité et à sa compétitivité extérieure dans un contexte concurrentiel marqué par la mondialisation et la dématérialisation des supports.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2021 -->
 
 # AUTRES TYPES DE CONCOURS
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 61 -->
 
 Les réseaux des chambres de commerce et d’industrie et des chambres de métiers et de l’artisanat contribuent à la mise en œuvre de l’effort financier de l’État en faveur des PME, au travers d’actions financées par taxes affectées.
 
@@ -1601,7 +1544,6 @@ Pour assurer leurs missions de conseil et d’information, les CCI disposent de 
 Les centres de formalités des entreprises traitent chaque année plus de 900 000 formalités et démarches liées à la vie de l'entreprise. 1 million de formalités internationales sont effectuées auprès des CCI.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2021 -->
 
 Le réseau des CCI est le deuxième formateur après l'État. Les formations dispensées par les chambres concernent autant la formation initiale, du niveau CAP-BEP au niveau BAC+5 et plus, que la formation continue. Les CCI délivrent chaque année 250 titres et diplômes. Le dispositif de formation mobilise 31 000 formateurs et un budget d’1 Md€. Il permet de former chaque année 500 000 personnes, dont plus de 80 000 élèves dans 142 Centres de formation d’apprentis (CFA) et  100 000 étudiants dans 150 écoles supérieures, avec un taux moyen de placement à 6 mois de 85 %.
 
@@ -1628,7 +1570,6 @@ En application des dispositions prévues à l’article 39 de la loi n° 2012-15
 [^6]: 6 Nb : les CCI ont bénéficié de 28,5 M€ supplémentaires grâce à la suppression du prélèvement France télécom en LFI 2020.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 63 -->
 
 #### Budgets consolidés du réseau des établissements consulaires
 
@@ -1669,7 +1610,6 @@ En 2018, l’ensemble du réseau des CCI disposait d’un budget total de 2,8 Md
 Les moyens des CCI sont ventilés au sein de quatre missions, selon des clés de répartition fixées par la nomenclature analytique, dite norme 4.9.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2021 -->
 
 <!-- tableau id=p064-t114 pages=64 -->
 | Missions / année | Missions / année | Effectif en ETP | TFC affectée |  | Autres ressources publiques (taxe d'apprent.et | Chiffre d'Affaires et autres produits d’exploitation |  | Total produits |  | Dépen-dance à la TFC |  | Frais de personnel permanents, CDD et mis à disposition |  | Total charges |  |
@@ -1712,7 +1652,6 @@ Le réseau des chambres de métiers et de l’artisanat, constitué d’établis
 -CMA France, tête de réseau placée sous la tutelle directe du ministre chargé de l’artisanat, qui a pour mission la représentation du secteur auprès des pouvoirs publics, la synthèse des demandes émanant du réseau et la mise en œuvre de projets de niveau national ; - 9 chambres de métiers et de l’artisanat de région (CMAR), dont 4 CMAR métropolitaines (CMAR des Pays de la Loire, de Provence-Alpes-Côte-D’azur, des Hauts-de-France et de Bourgogne-Franche-Comté) et 5 CMAR des DOM et de Mayotte ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 65 -->
 
 -9 chambres régionales de métiers et de l’artisanat avec chambres de métiers et de l’artisanat interdépartementales (CMAI) et/ou départementales (CMAD) rattachées  (la CRMA Grand Est a comme chambres associées les chambres de métiers d’Alsace et de Moselle) ; - 2 chambres de métiers et de l’artisanat interdépartementales (CMAI) de Calvados-Orne et Dordogne-Gironde-Lot-et-Garonne ; - 64 chambres de métiers et de l’artisanat départementales (CMAD) ; - 2 chambres de métiers d’Alsace et de Moselle relevant du code professionnel local.
 
@@ -1733,7 +1672,6 @@ Les CMA organisent également des stages de formation professionnelle continue. 
 Par ailleurs, il convient de souligner la forte mobilisation du  réseau des CMA pour aider et accompagner les entreprises artisanales en difficulté lors de la crise sanitaire déclarée par la loi n° 2020-290 du 23 mars 2020 d'urgence pour faire face à l'épidémie de covid-19. Cela s’est traduit par 1,5 millions de contacts entrants et sortants sur la période, ainsi que par la prise en charge, à la demande du Ministre chargé de l’économie, de l’information de premier niveau aux entreprises, afin que les DIRECCTE ne soient chargées que des situations les plus complexes. Le réseau a été en particulier sollicité pour expliquer les mesures prises par le Gouvernement afin de limiter le risque de fermeture d’entreprises et de chômage, notamment l’ordonnance n° 2020-306 du 25 mars 2020 relative à la prorogation des délais échus pendant la période d'urgence sanitaire et à l'adaptation des procédures pendant cette même période et l’ordonnance n° 2020-346 du 27 mars 2020 portant mesures d’urgence en matière d’activité partielle.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2021 -->
 
 #### Comptes du réseau des chambres de métiers et de l’artisanat
 
@@ -1766,7 +1704,6 @@ Les charges du réseau sont essentiellement constituées de charges de personnel
 [^7]: 7 Dont les versements libératoires ouvrant droit à l’exonération de la taxe d’apprentissage.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 67 -->
 
 <!-- tableau id=p067-t138 pages=67 -->
 - **Titre** : Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2008 à 2018)
@@ -1807,7 +1744,6 @@ Pour des raisons historiques, le financement public des CTI et des CPDE est éga
 [^8]: 8 La loi consulaire n° 2010-853 du 23 juillet 2010 a créé à compter du 1er janvier 2011 les CMAR (chambres de métiers et de l’artisanat de région). Les données consolidées de la CMAR de Mayotte sont jointes sur cette ligne. 9 La loi précitée appelle CMAD (CMA départementales) les anciennes CMA, rattachées aux nouvelles chambres de niveau régional. Les données consolidées des chambres de métiers (CM) d’Alsace et de Moselle sont jointes sur cette ligne. L’article 3 de la loi n° 2016-298 du 14 mars 2016 relative aux réseaux des CCI et des CMA donne la possibilité aux CMAD de se regrouper en chambres de métiers et de l’artisanat interdépartementales (CMAI), en plus des ex-CMAR devenues CMAI rattachées à une CRMA dans les nouvelles régions, selon l’article 3 de l’ordonnance n° 2015-1540 du 26 novembre 2015 relative aux réseaux des CCI et des CMA. 10 Le décret n° 2004-1165 du 2 novembre 2004 a substitué les conseils de la formation placés auprès des chambres régionales et de la CMA de Mayotte aux fonds d’assurance formation régionaux (FAF). En 2011, le droit additionnel finançant les conseils de la formation (0,12 % du plafond annuel de la sécurité sociale par assujetti) devient une composante à part entière de la TFCM. P our comparaison, le droit finançant les FAF régionaux a été également intégré à la TFCM les années précédentes. Le droit du conseil de la formation sort du périmètre de la taxe pour frais de chambres de métiers à compter du 1 er janvier 2018 (art. 103 de la LFI 2017). Pour 2014 : montant du plafond de taxe défini à l’article 46 de la loi de finances pour 2012. Pour 2015 : montant du plafond de 244,009 M€, pour 2016 et 2017 : 243,018 M€, et pour 2018 : 203,149 M€ suite à l’exclusion du droit destiné au conseil de la formation.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2021 -->
 
 #### Les centres techniques industriels (CTI)
 
@@ -1846,7 +1782,6 @@ Les missions des CPDE ont été redéfinies par la loi n° 2004-804 du 9 août 2
 [^11]: 11 dont 2, le CERIB et le CTMNC, sont passés sous tutelle du MTES depuis le 23 juin 2009.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 69 -->
 
 Les CPDE sont au nombre de quatre :
 
@@ -1879,7 +1814,6 @@ Les organismes sous tutelle du ministre chargé de l’industrie ont bénéfici�
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2021 -->
 
 <!-- tableau id=p070-t178 pages=70 -->
 - **Titre** : Montants des taxes collectées et reversés
@@ -1918,7 +1852,6 @@ Les actions collectives, financées par les taxes fiscales affectées, menées p
 - Le développement international des entreprises des filières : c’est l’une des missions des CPDE, qui vise à mieux faire connaître l'offre française aux acheteurs étrangers et à valoriser l'image et le savoir-faire attaché aux produits fabriqués en France.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 71 -->
 
 Bien implantés sur le territoire national, auprès des secteurs industriels, les CTI/CPDE constituent des instituts français de référence dans leur domaine de R&D, y compris à l’international. L’excellence scientifique des CTI est reconnue par le Label Carnot attribué à 14 CTI. Les CTI/CPDE font ainsi partie intégrante de l’écosystème de la R&D appliquée en France : avec plus de 60 participations dans des structures d’innovation, pôles de compétitivité, IRT, Instituts Carnot ou accords-cadres conclus avec des organismes de recherche de premier plan (CNRS, CEA, ADEME, etc.). Ils orientent leurs travaux de R&D selon les besoins des industriels, les analyses prospectives des filières (CSF et fédérations professionnelles) et les sujets défensifs guidés par les évolutions de la réglementation.
 
@@ -1943,12 +1876,10 @@ Le CTP, l’ITERG et FCBA n’ont pas pu présenter leurs contrats d’objectifs
 [^12]: 12 CETIM, CETIAT, CTICM, IS, CTIF, IPC, CERIB, CTMNC, CTC, FRANCECLAT, DEFI, CODIFAB
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 # DÉPENSES FISCALES
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 73 -->
 
 L’action en faveur des PME comporte un important volet fiscal13 Ce volet fiscal prend sa source dans de nombreux textes législatifs, en particulier les dernières lois de finances. Sont reprises ici les mesures adoptées depuis le 1er janvier 2017. Il est toutefois possible de se reporter, s’agissant de textes adoptés antérieurement, à l’annexe « Effort financier de l’État en faveur des PME » jointe au projet de loi de finances pour 2018. EN MATIÈRE D’IMPÔT SUR LE REVENU (HORS REVENUS PROFESSIONNELS) Loi de finances pour 2018 (n° 2017-1837 du 30 décembre 2017) Mesures spécifiques aux PME
 
@@ -1961,7 +1892,6 @@ L’action en faveur des PME comporte un important volet fiscal13 Ce volet fisca
 [^13]: 13 Pour toute précision sur le coût des mesures en cause, il convient de se reporter en tant que de besoin aux données fig urant dans le tome II du fascicule budgétaire « Évaluation des voies et moyens ».
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 Comme l’article 74 de la loi de finances pour 2018, le présent texte prévoit que la majoration du taux de la réduction d’impôt s’appliquera aux versements effectués à compter d’une date fixée par décret qui ne pourra être postérieure de plus de deux mois (contre trois mois en 2018) à la date de réception par le Gouvernement de la réponse de validation de la mesure par la Commission européenne.
 
@@ -1991,7 +1921,6 @@ Enfin, le texte renforce les clauses « anti-abus » en prévoyant le non-cumul 
 - L’article 55 prévoit des modalités spécifiques de détermination du bénéfice imposable afin d’éviter des situations de double imposition ou de double non-imposition lorsque les exploitants agricoles et les titulaires de bénéfices non commerciaux changent de régime d’imposition. Sont ainsi précisées les modalités de détermination du résultat lorsqu’un exploitant passe d’un régime réel d’imposition des bénéfices agricoles au régime des micro-exploitations agricoles (micro-BA) et inversement.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 75 -->
 
 Sont également précisées les modalités de détermination du bénéfice non commercial en cas de passage au régime déclaratif spécial d’un contribuable soumis au régime de la déclaration contrôlée ayant opté, dans les conditions prévues à l’article 93 A du CGI, pour la détermination de son bénéfice d’après les créances acquises et les dépenses engagées, et inversement lorsqu’il sort du régime déclaratif spécial et exerce cette option. Ces modalités nouvelles de détermination des bénéfices s’appliquent à compter de l’imposition des revenus de l’année 2020.
 
@@ -2024,7 +1953,6 @@ Lorsque l'entreprise locataire est exploitée par un ascendant, un descendant ou
 - L’article 124 proroge l’application du dispositif d’abattement sur les bénéfices réalisés en zones franches d’activités dans les départements d’outre-mer prévu à l’article 44 quaterdecies du CGI aux exercices ouverts en 2018 et 2019 et prévoit le maintien, jusqu’à la fin de cette période, des taux d’abattement en vigueur en 2016. Ainsi, pour les exercices ouverts en 2018 et 2019, les taux d’abattements de droit commun et majoré sont fixés respectivement à 35 % et 60 %.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 - Par ailleurs, l’article 125 étend le champ d’application de l’abattement majoré prévu au III de l’article 44 quaterdecies du CGI au secteur des bâtiments et des travaux publics.
 
@@ -2059,7 +1987,6 @@ L’article 134 augmente le plafond des dépenses éligibles et le taux du créd
 - L’article 76 institue une obligation de télétransmission des déclarations de crédit d’impôt recherche n° 2069-A-SD.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 77 -->
 
 #### Loi de finances pour 2018 (n° 2017-1837 du 30 décembre 2017)
 
@@ -2084,7 +2011,6 @@ L’article 134 augmente le plafond des dépenses éligibles et le taux du créd
 - L’article 38 modifie le champ d’application du dispositif de limitation de la déduction des charges liées à l’acquisition de titres de participation (IX de l’article 209 du CGI) afin d’en limiter l’application aux seules participations pour lesquelles le pouvoir de décision sur les titres et le contrôle ou l’influence sur la société cible sont effectués par une société du groupe établie dans un État tiers à l’Union européenne (UE) ou à l’Espace économique européen (EEE).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 - L’article 70 proroge de trois années les exonérations fiscales applicables aux entreprises créées dans les bassins d’emploi à redynamiser (BER). Ainsi, les entreprises créées dans ces zones bénéficient d’une exonération totale d’impôt sur les bénéfices pendant 5 ans.
 
@@ -2115,7 +2041,6 @@ En outre, l’article 84 prévoit que le taux du prélèvement sur les profits i
 - L’article 27 de la loi n° 2018-771 du 5 septembre 2018 abroge le crédit impôt en faveur de l'apprentissage codifié à l'article 244 quater G du CGI pour les périodes d'imposition et exercices ouverts à compter du 1er janvier 2019. Ce crédit d’impôt bénéficiait aux entreprises, imposées d’après leur bénéfice réel ou exonérées en application de certains dispositifs, au titre de la première année du cycle de formation d’un apprenti.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 79 -->
 
 #### Loi de finances pour 2019 (n° 2018-1317 du 28 décembre 2018)
 
@@ -2142,7 +2067,6 @@ De plus, il supprime le dispositif de lutte contre la sous-capitalisation prévu
 En outre, l’article 34 abroge les dispositions du IX de l'article 209 du CGI qui limitait la déduction des charges financières liées à l’acquisition de certains titres de participation.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 - L’article 37 substitue au régime fiscal des brevets et actifs incorporels assimilés prévu au 1 de l'article 39 terdecies du code général des impôts (CGI), un nouveau régime fiscal, conforme aux recommandations du rapport final de l’Organisation de coopération et de développement économiques (OCDE) sur l’action 5 du projet « BEPS » (base erosion and profit shifting) relatif à la lutte contre les pratiques fiscales dommageables.
 
@@ -2171,7 +2095,6 @@ Le dispositif s’applique aux navires et aux bateaux de transport de marchandis
 - L’article 61 étend le champ de la réduction d’impôt prévue par l’article 238 bis du CGI aux dons et versements effectués par les entreprises au profit des organismes publics ou privés à gestion désintéressée et qui ont pour activité principale la présentation au public d’œuvres audiovisuelles. En outre, l’article 148 instaure, s’agissant des dons effectués par les entreprises dans le cadre du régime fiscal du mécénat, un plafond de versements égal à 10 000 euros alternatif à celui de
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 81 -->
 
 5 ‰ du chiffre d’affaires, lorsque ce montant est plus élevé, étant précisé que le plafond de 10 000 € ne peut être appliqué qu'aux versements effectués au cours des exercices clos à compter du 31 décembre 2019.
 
@@ -2194,7 +2117,6 @@ Le dispositif s’applique aux navires et aux bateaux de transport de marchandis
 [^14]: 14 Décret n° 2019-607 du 18 juin 2019 modifiant le décret n° 2016-1209 du 7 septembre 2016 relatif au crédit d'impôt au titre des dépenses de création, d'exploitation et de numérisation d'un spectacle vivant musical ou de variétés prévu à l'article 220 quinde cies du code général des impôts.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 - L’article 150 étend les taux majorés du crédit d’impôt pour dépenses de recherche et d’innovation, applicables dans les départements d’outre-mer, à la Corse au titre des exercices clos à compter du 31 décembre 2019 (article 244 quater B du CGI), sous réserve de la confirmation par la Commission européenne que les aménagements apportés à ce mécanisme sont conformes au droit de l'Union européenne en matière d'aides d’État.
 
@@ -2217,7 +2139,6 @@ Enfin, l’article 131 aménage les obligations déclaratives des monteurs en d�
 [^15]: 15 S’agissant des COM, l’application du dispositif s’applique au titre des exercices ouverts à compter du 1er janvier 2020 et po ur l'agrément desquels une demande est déposée à compter du 1er janvier 2019.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 83 -->
 
 - Aménagement des régimes en faveur du logement social en outre-mer :
 
@@ -2248,7 +2169,6 @@ Enfin, l’article 131 aménage les obligations déclaratives des monteurs en d�
 - l’article 130 modifie les modalités de calcul du forfait des dépenses de fonctionnement du crédit d’impôt recherche (CIR) et du crédit d’impôt innovation (CII) en abaissant le taux de prise en compte des dépenses de personnel de 50 % à 43 %. Il rétablit à 100 M€ le seuil de déclenchement de l’obligation de remplir l’état annexe à la déclaration de CIR décrivant la nature des travaux de recherche en cours et crée une obligation déclarative complémentaire portant sur la part des jeunes docteurs lorsque les dépenses sont comprises entre 10 M€ et 100 M€ ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 - l’article 132 aménage les modalités de prise en compte des opérations confiées à des organismes sous -traitants afin d’assurer que les dépenses bénéficiant de l’aide soient afférentes aux travaux réalisés par les organismes éligibles au dispositif ;
 
@@ -2277,7 +2197,6 @@ Enfin, l’article 131 aménage les obligations déclaratives des monteurs en d�
 - L’article 46 de la loi proroge de trois ans l’exonération d’impôt sur les bénéfices des jeunes entreprises innovantes (JEI) créée par la loi n° 2003-1311 du 30 décembre de finances pour 2004. Ainsi, les entreprises créées jusqu’au 31 décembre 2022 sont exonérées à 100 % d’impôt sur le revenu ou d’impôt sur les sociétés à raison des bénéfices réalisés au titre du premier exercice bénéficiaire, puis à 50 % au titre de l’exercice bénéficiaire suivant. Par ailleurs, l'obtention du statut de JEI est subordonnée à la réalisation de dépenses de recherche représentant au moins 15 % des charges fiscalement déductibles de l'entreprise au titre de l'exercice. L'article 46 assouplit ce critère en neutralisant les pertes de change et les charges nettes sur cessions de valeurs mobilières de placement qui, en raison de la volatilité de leurs cours, peuvent entraîner une augmentation mécanique du niveau des charges financières prises en compte pour le calcul de ce ratio, et sont donc susceptibles d'aboutir à la perte des exonérations fiscales.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 85 -->
 
 - L’article 60 de la loi de finances pour 2020 introduit un nouveau dispositif de « suramortissement » pour les PME de commerce de détail de GNR qui investissent dans des installations de stockage et de distribution de gazole traditionnel entre le 1er janvier 2020 et le 31 décembre 2022. Par ailleurs cet article porte à 60 % pour les PME (au lieu de 40 %) le taux des déductions créées pour inciter les entreprises qui sont les principales utilisatrices d'engins non routiers fonctionnant au GNR à acquérir des matériels utilisant des carburants alternatifs plus respectueux de l'environnement.
 
@@ -2306,7 +2225,6 @@ Ce même article modifie le régime de déductibilité des charges financières 
 - l'article 145 du CGI prévoit les modalités d'appréciation des conditions de détention des titres par une société mère dans le cadre du régime des sociétés mères et filiales lorsqu'une filiale est absorbée ou scindée sans que l'opération se traduise par un échange de titres.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 - L'article 45, I-5° de la loi opère une mise en conformité avec la directive 2016/1164 du 12 juillet 2016, dite « directive ATAD 1 », concernant les règles d'imposition en cas de transfert d'actifs vers un État de l'Union européenne (UE) ou certains États de l'Espace économique européen (EEE). Le champ d'application du régime d'étalement de l'imposition des plus-values, prévu au 2 de l'article 221 du CGI, est ainsi étendu aux transferts d’actifs isolés.
 
@@ -2331,7 +2249,6 @@ Un second dispositif est également ouvert en faveur des seules entreprises du B
 - Concernant les entreprises de production cinématographiques soumises à l’IS et pouvant bénéficier d’un crédit d’impôt pour la réalisation d’œuvres cinématographiques de longue durée agréées (article 220 sexies CGI) ou d’œuvres cinématographiques ou audiovisuelles étrangères (article 220 quater decies CGI), l’article 131 de la loi augmente le taux du crédit d’impôt cinéma international de 30 à 40 % pour les œuvres de fiction intensives en effets visuels.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 87 -->
 
 #### Deuxième loi de finances rectificative pour 2020 (n° 2020-473 du 25 avril 2020)
 
@@ -2360,7 +2277,6 @@ Pour les entreprises locataires soumises à l’impôt sur les sociétés béné
 - Enfin, l’article 5 de la loi de finances rectificative permet aux entreprises, sur demande, d’obtenir le remboursement anticipé des stocks de créances de report en arrière des déficits, nées d’une option exercée au titre d’un exercice clos au plus tard le 31 décembre 2020.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 #### Mesures spécifiques aux PME
 
@@ -2399,7 +2315,6 @@ Pour l'abattement de TFPB, le gel des taux et la prorogation de l'abattement jus
 - L’article 21 étend le périmètre géographique des BUD aux communes limitrophes d’au moins une commune classée depuis le 1er janvier 2018 en BUD et qui remplissent les critères fixés au 1° à 3° du II de l'article 44 sexdecies du CGI (cf. supra). Cette modification étend le territoire d’application des exonérations de TFPB, CFE et CVAE), respectivement prévues aux articles 1383 F, 1463 A et 1586 ter du CGI, aux entreprises qui s’y créent entre le 1er janvier 2019 et le 31 décembre 2020.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 89 -->
 
 - L’article 135 prévoit des exonérations de plein droit temporaires de TFPB (article 1383 J du CGI), de CFE (article 1463 B du CGI) et de CVAE (article 1586 ter du CGI) pour les PME créés dans une ZDP (cf. supra), entre le 1er janvier 2019 et le 31 décembre 2020, qui bénéficient de l’exonération d’impôt sur les bénéfices prévue à l’article 44 septdecies du CGI.
 
@@ -2428,7 +2343,6 @@ Les exonérations prévues par l’article 110 sont compensées par l’État au
 - L’article 127 prévoit la prorogation de six mois jusqu’au 31 décembre 2020 de la période transitoire pendant laquelle les communes sortant de la liste du classement en ZRR au 1er juillet 2017 peuvent bénéficier du classement en ZRR.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 #### Mesure non spécifique aux PME
 
@@ -2463,7 +2377,6 @@ Les exonérations prévues par l’article 110 sont compensées par l’État au
 [^16]: 16 Ces dispositions ne s’appliquent, en effet, pas aux opérations pour lesquelles l’exigibilité de la TVA intervient à compter du 1re janvier 2019 et a vant le 31 décembre 2019 lorsque, au plus tard au 31 décembre 2018 : soit, s'agissant des importations sur le territoire de la Gua deloupe, de la Martinique ou de La Réunion, la livraison à l'importateur en dehors de ce territoire est intervenue ou a fait l'objet du versement d'un acompte ; soit, s'agissant des livraisons réalisées sur le territoire de la Guadeloupe, de la Martinique ou de La Réunion, l'opération a fait l'objet du versement d'un acompte.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 91 -->
 
 #### Loi de finances pour 2020 (n° 2019-1479 du 28 décembre 2019)
 
@@ -2494,7 +2407,6 @@ Les exonérations prévues par l’article 110 sont compensées par l’État au
 [^17]: 17 Un report de six mois est proposé dans le cadre du présent projet de loi de finances.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 ### Taxe intérieure sur la consommation de gaz naturel
 
@@ -2530,7 +2442,6 @@ Par ailleurs, certaines exceptions conduisent à exclure du champ de l’IFI cer
 Sont également exclues les parts ou actions à hauteur de leur valeur représentative de biens et droits immobiliers imposables affectés à l'activité industrielle, commerciale, artisanale, agricole ou libérale de certaines autres sociétés ou organismes appartenant au même groupe.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 93 -->
 
 #### EN MATIÈRE DE TAXE SUR LES VÉHICULES
 
@@ -2575,7 +2486,6 @@ Sont également exclues les parts ou actions à hauteur de leur valeur représen
 - L’article 21 supprime la formalité obligatoire d’enregistrement de certains actes, dont certains concernent les sociétés, et notamment les PME. C’est notamment le cas de la prorogation de société ou de la dissolution de société.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2021 -->
 
 #### Troisième loi de finances rectificative pour 2020 (n° 2020-935 du 30 juillet 2020)
 
@@ -2600,14 +2510,12 @@ Ont ainsi été supprimées, avec une entrée en vigueur en 2019 ou 2020, la tax
 - Outre la suppression de la formalité obligatoire d’enregistrement de certains actes, l’article 21 de la loi de finances pour 2020 a supprimé certaines taxes et contributions à faible rendement, dont certaines concernent les entreprises, et notamment les PME. Ont ainsi été supprimées : la contribution sur la première vente en France de dispositifs médicaux et de diagnostics in vitro et la cotisation de solidarité sur les céréales.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Effort financier de l’État en faveur des petites et moyennes entreprises ANNEXE PLF 2021 -->
 
 # ANNEXE
 
 # Les PME dans l’économie nationale
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises ANNEXE 97 -->
 
 ### LES PME DANS L’ÉCONOMIE NATIONALE
 
@@ -2641,7 +2549,6 @@ En termes de valeur ajoutée, le poids des PME varie du simple au près du quadr
 [^20]: 20 Le chiffre d’affaires à l’exportation est celui déclaré dans la liasse fiscale BIC, contrairement aux données issues des Douanes ; il peut s’agir de marchandises mais aussi de prestations de services.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Effort financier de l’État en faveur des petites et moyennes entreprises ANNEXE PLF 2021 -->
 
 Les PME comptent pour 46,6 % de l’investissement dans les activités immobilières, 76,8 % dans l’hébergement et la restauration, 61,2 % dans la construction contre moins du quart dans l’industrie manufacturière (23,2 %) et 13,6 % dans les transports et entreposage.
 
@@ -2650,14 +2557,12 @@ Source : INSEE
 Source : INSEE
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises ANNEXE 99 -->
 
 Source : INSEE
 
 Source : INSEE
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Effort financier de l’État en faveur des petites et moyennes entreprises ANNEXE PLF 2021 -->
 
 Source : INSEE
 

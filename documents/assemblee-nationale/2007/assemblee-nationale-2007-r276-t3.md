@@ -52,7 +52,6 @@ Rapporteur général,
 Député.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 # SOMMAIRE
 
@@ -73,7 +72,6 @@ Député.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
 - TITRE IV DISPOSITIONS PERMANENTES I.– MESURES FISCALES ET BUDGÉTAIRES NON RATTACHÉES Avant l’article 39................................................................................................................................. — p. 28
@@ -101,7 +99,6 @@ Député.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
 - Immigration, asile et intégration Article 45 : Revalorisation de la taxe perçue au profit de l’Agence nationale de l’accueil des étrangers et des migrations (ANAEM) lors de la demande de validation de l’attestation d’accueil ........................................................................................................................................ — p. 95
@@ -125,7 +122,6 @@ Député.
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 <!-- sommaire -->
   - Article 58 : Modification du régime des exonérations en faveur des zones de revitalisation rurales (ZRR) et des zones de redynamisation urbaines (ZRU) ................................................................ — p. 118
@@ -141,7 +137,6 @@ Député.
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 <!-- tableau id=p007-t121 pages=7 -->
 - **Titre** : ORGANISATION DE L’EXAMEN, EN SÉANCE PUBLIQUE DE LA SECONDE PARTIE DU PROJET DE LOI DE FINANCES POUR 2008 (N° 189)
@@ -214,7 +209,6 @@ Député.
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 <!-- tableau id=p011-t122 pages=11 -->
 - **Titre** : LISTE DES RAPPORTS SPÉCIAUX ANNEXÉS AU RAPPORT GÉNÉRAL SUR LE PROJET DE LOI DE FINANCES POUR 2008
@@ -227,7 +221,6 @@ Député.
 (1) Les programmes figurent en italique.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 <!-- tableau id=p012-t077 pages=12 -->
 |  |  |  |  |
@@ -265,7 +258,6 @@ Député.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 # EXAMEN DES ARTICLES
 
@@ -306,7 +298,6 @@ Le présent article est un article de récapitulation, dont le vote tend à tire
 # La Commission a adopté l’article 33 sans modification.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 # Article 34
 
@@ -335,7 +326,6 @@ Le présent article est un article de récapitulation, dont le vote tend à tire
 # * * *
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 # Article 35
 
@@ -364,7 +354,6 @@ Les crédits des comptes d’affectation spéciale et des comptes de concours fi
 # * * *
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 ###### II.- AUTORISATIONS DE DÉCOUVERT
 
@@ -401,7 +390,6 @@ Pourtant, quoique les comptes de commerce et les comptes d’opérations monéta
 (1) Article 41 de l’ordonnance organique n° 59-2 du 2 janvier 1959 relative aux lois de finances. (2) Rapport général, Tome 1,  n° 276, octobre 2007, p. 133.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 ### TITRE II
 
@@ -452,7 +440,6 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-69
 # Le présent article tend à fixer les plafonds des autorisations d’emplois par ministère et par budget annexe.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 # Le Rapporteur général rappelle en effet que si les dépenses de personnel sont spécialisées par programme, les plafonds d’emplois sont spécialisés par ministère et par budget annexe.
 
@@ -467,14 +454,12 @@ Toutefois, la déconnexion entre discussion des crédits des programmes et discu
 (1) La mise en œuvre de la loi organique relative aux lois de finances, Rapport au Gouvernement, septembre 2005, p. 47. (2) Rapport général, Tome I, n° 276, octobre 2007, p. 115-121.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Le tableau figurant aux pages suivantes présente la répartition des plafonds d’emplois par mission et programme du budget général telle qu’elle résulte de la loi de finances pour 2007 et du présent projet de loi de finances. Les effectifs de la colonne « LFI 2007 » ont été retraités pour permettre la comparaison avec le projet de loi de finances pour 2008, compte tenu du nouveau découpage ministériel et des changements qu’il a entraînés : suppression et création de missions, suppression et création de programmes, modification du rattachement ministériel des programmes, etc.
 
 # Cette ventilation est à la fois indicative (les plafonds étant fixés par ministère) et prévisionnelle (chaque plafond constituant un « maximum » n’emportant aucune obligation de consommation totale).
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 <!-- tableau id=p020-t092 pages=20-21 -->
 - **Titre** : VENTILATION INDICATIVE DES PLAFONDS D’EMPLOIS PAR MISSION ET PAR PROGRAMME
@@ -585,7 +570,6 @@ Le tableau figurant aux pages suivantes présente la répartition des plafonds d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Source : Ministère de l’économie, des finances et de l’emploi.
 
@@ -594,7 +578,6 @@ Source : Ministère de l’économie, des finances et de l’emploi.
 # La Commission a adopté l’article 37 sans modification.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 ### TITRE III
 
@@ -632,7 +615,6 @@ Le montant des reports pour ces programmes est limité au montant de la dotation
 # Le présent article tend à introduire, en faveur de six programmes du budget général, des dérogations au plafond de reports de crédits de paiement prévu à l’article 15 de la LOLF.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Les reports de crédits d’un exercice sur l’autre sont un élément nécessaire à la souplesse de la gestion budgétaire. Toutefois, lorsqu’ils atteignent un montant trop important, ils nuisent à la bonne exécution de la loi de finances de l’année et contribuent à dissimuler la réalité des charges publiques. Sauf cas particulier, les reports doivent donc demeurer exceptionnels. Sous la législature précédente, le « stock » de reports, qui avait atteint 14 milliards d’euros fin 2001, a été spectaculairement réduit. Dans le respect de la norme de dépense, leur volume a été progressivement ramené à 4 milliards d’euros sur le budget général à la fin 2006, après 4,6 milliards d’euros à la fin 2005.
 
@@ -669,7 +651,6 @@ Toutefois, puisque des assouplissements sont parfois nécessaires, l’article 1
 (1) Le plafonnement des reports de crédits de paiement était applicable dès la transition 2005-2006 (article 62 de la LOLF).
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 <!-- tableau id=p024-t118 pages=24 -->
 - **Titre** : REPORTS DE 2006 VERS 2007 PAR DÉROGATION AU PLAFOND DE 3 %
@@ -699,7 +680,6 @@ montant des crédits ouverts par la LFI 2006 « majoré, s’il y a lieu, du mon
 - des investissements du ministère de la Défense. La dérogation sur le programme Équipement des forces de la mission Défense est, de loin, la plus importante en termes de volume de crédits. Ces dernières années, les crédits militaires occupent une place de plus en plus déterminante au sein du stock de reports à résorber. Si, en 2006, les reports de crédits du ministère de la Défense ont assez fortement diminué (– 473 millions d’euros, pour s’établir à 1,7 milliard d’euros), le « cœur » du stock de reports et de la mise en œuvre de la loi de programmation (LPM) 2003-2008 n’a, lui, quasiment pas été entamé : les reports de crédits de paiement sur le programme Équipement des forces n’ont diminué que de 8 millions d’euros, pour atteindre 1 296,3 millions d’euros ouverts en 2007. L’ « absorption » de ces crédits constitue l’un des enjeux des exercices 2007 et 2008. Quant à la dérogation en faveur du programme Gendarmerie nationale de la mission Sécurité, elle est justifiée par les retards pris dans l’exécution de certains programmes immobiliers et de matériel financés sur les crédits prévus par la LPM et par la loi d’orientation et de programmation pour la sécurité intérieure (LOPSI) 2002-2007 ;
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 - des investissements informatiques du ministère du Budget, des comptes publics et de la fonction publique (1). Sur le programme Gestion fiscale et financière de l’État et du secteur public local de la mission Gestion et contrôle des finances publiques, il s’agit de permettre – à nouveau – des reports en faveur du projet Copernic (2). En effet, au-delà même du volume de reports « frictionnels » habituellement constatés sur ce programme (3), la totalité des crédits consacrés au projet Copernic ne devrait pas être consommée en 2007, la Direction générale des impôts ayant été contrainte de procéder l’année dernière à une réactualisation de son calendrier d’avancement et d’ajuster les dates de livraison des applications, notamment l’application unique du recouvrement. Ce décalage se traduira par des reports de crédits importants de 2007 vers 2008, estimés à environ 100 millions d’euros. La dérogation au plafond de 3 % – plafond qui limiterait les reports à 44 millions d’euros – apparaît donc nécessaire pour ne pas compromettre la réalisation de ce programme stratégique pour le pilotage des finances publiques. Il en va de même de la dérogation demandée en faveur du programme Stratégie économique et financière et réforme de l’État de la mission Stratégie économique et pilotage des finances publiques, qui retrace notamment les crédits nécessaires au projet informatique Chorus (4), pour lequel des retards ont été constatés en fin de gestion 2006 ;
 
@@ -712,7 +692,6 @@ montant des crédits ouverts par la LFI 2006 « majoré, s’il y a lieu, du mon
 financière de l’État, Chorus est un projet destiné à intégrer l’ensemble des acteurs de la dépense, des recettes non fiscales et de la comptabilité au sein d’un applicatif informatique unique.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 crédits ouverts en loi de finances initiale : 395 millions d’euros au lieu de 116 millions d’euros en 2006 ; 370 millions d’euros au lieu de 103 millions d’euros en 2007. Il conviendrait d’ailleurs que les documents budgétaires soient plus explicites sur ces mouvements de crédits ainsi que sur leur emploi, le rapport annuel de performances (RAP) relatif à la gestion 2006 étant particulièrement pauvre à cet égard (1). À l’avenir, les reports de crédits devraient avoir vocation à diminuer, le fonds de concours de l’assurance maladie qui contribuait au financement de ce programme ayant été supprimé (2) : les nouveaux marchés sont désormais financés par un nouvel établissement public, l’Établissement de préparation et de réponse aux urgences sanitaires (EPRUS) (3), subventionné à parité par l’État et par l’assurance maladie.
 
@@ -723,7 +702,6 @@ En pratique, selon les informations recueillies par le Rapporteur général, les
 (1) En ce sens, voir également les commentaires de M. Bruno Lemaire dans son Rapport spécial relatif aux crédits de la mission Sécurité sanitaire pour 2008 (novembre 2007, n° 276, annexe n° 41). (2) Dans sa décision n° 2005-528 du 15 décembre 2005 sur la loi de financement de la sécurité sociale pour 2006, le Conseil constitutionnel a considéré que la participation de l’assurance maladie au fonds de prévention des risques sanitaires, « en raison de son caractère obligatoire, ne figure pas parmi les recettes que peuvent abonder un fonds de concours » et entre ainsi, en contradiction avec l’article 17 de la LOLF, selon lequel les versements aux fonds de concours doivent avoir un caractère volontaire. Sans censurer le dispositif, au nom de l’intérêt général de valeur constitutionnelle qui s’attache à la protection sanitaire de la population, il a invité le législateur à mettre le dispositif en conformité avec la LOLF à compter de 2007. (3) Loi n° 2007-294 du 5 mars 2007 relative à la préparation du système de santé à des menaces sanitaires de grande ampleur. (4) Le terme de « dotations » n’apparaît pas très heureux, dès lors qu’il renvoie à une notion spécifique, découlant de l’article 7 de la LOLF. (5) La rédaction initiale du projet de loi de finances pour 2007 de l’article relatif à la majoration des plafonds de reports était identique, mais elle a ensuite été modifiée en cours de discussion par un amendement gouvernemental en élargissant encore la portée (en prenant également en compte les crédits ouverts par voie réglementaire).
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 <!-- tableau id=p027-t127 pages=27 -->
 - **Titre** : PRÉVISION DE REPORTS DE 2007 VERS 2008 PAR DÉROGATION AU PLAFOND DE 3 %
@@ -752,7 +730,6 @@ Source : Ministère du Budget, des comptes publics et de la fonction publique.
 # * * *
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 # TITRE IV
 
@@ -779,7 +756,6 @@ Source : Ministère du Budget, des comptes publics et de la fonction publique.
 # * * *
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 # Article additionnel avant l’article 39
 
@@ -798,7 +774,6 @@ Si l’instauration d’un impôt minimal ou d’un plafonnement global des nich
 # Le Président Didier Migaud a estimé que le rapport demandé doit fournir des informations utiles au travail de la mission d’information créée par la Commission s’agissant de la question du plafonnement des niches, mais que la mission aura également à travailler de manière approfondie sur la possibilité de mettre en place un impôt minimal.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 # M. Charles de Courson a jugé nécessaire de disposer d’informations précises sur la situation fiscale des contribuables diminuant fortement leur impôt sur le revenu.
 
@@ -823,7 +798,6 @@ M. Jean-Pierre Balligand a estimé nécessaire de prolonger le dispositif de sou
 Le Rapporteur général s’est dit ouvert à une prolongation du dispositif mais défavorable à l’élargissement proposé de son assiette à des dépenses qui, à la différence des dépenses ouvrant droit à la réduction d’impôt en l’état actuel du droit, ne sont pas conditionnées par un engagement de conservation de la parcelle, par un engagement de gestion durable de celle-ci et par la constitution d’unités de gestion d’une taille minimale de dix hectares.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 M. Jean-Pierre Balligand a estimé que la rigueur des conditions imposées pour bénéficier du dispositif conduit de fait à le priver de portée. Il a rappelé l’extrême morcellement de la propriété forestière, en particulier dans les zones de montagne.
 
@@ -848,7 +822,6 @@ M. Michel Bouvard a jugé que les différentes conditions actuellement en vigueu
 La Commission a adopté l’amendement ainsi rectifié (amendement n° II–234).
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 # Article 39
 
@@ -889,7 +862,6 @@ V. – Les dispositions des I, II et IV s’appliquent aux crédits d’impôt c
 VI. – Les dispositions du III sont applicables aux demandes adressées à compter du 1er mars 2008.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 # Exposé des motifs du projet de loi :
 
@@ -912,7 +884,6 @@ Afin de renforcer tout en le simplifiant ce dispositif, le présent article a po
 # Par ailleurs deux aménagements visent à sécuriser le dispositif pour les entreprises en améliorant les procédures de validation préalable des projets éligibles au crédit d’impôt (rescrit et contrôle sur demande du contribuable).
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 #### I.– Une dépense fiscale dont l’accroissement est fortement justifié sur le plan économique
 
@@ -927,7 +898,6 @@ Or, il est admis que, si aucune mesure de politique économique n’était prise
 (1) Tableau de bord européen de l’innovation, octobre 2001. (2) Selon l’OCDE, la part de l’apport des marchés financiers et plus encore du capital-risque est faible dans le financement de la recherche privée. (3) Rapport du Conseil d’analyse économique, Financer la R & D, Jean-Paul Betbèze, 2005.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 Les dépenses intérieures de recherche et développement en France se sont élevées à 2,1 % du PIB en 2005, effort qui reste très en deçà de l’objectif de 3 % du PIB en 2010 et inférieur à celui d’autres pays industrialisés comme l’Allemagne, les États-unis et le Japon. Or, si la France est en tête des pays de l’OCDE pour l’effort public de recherche avec 1 % du PIB, l’économie française souffre du retard important de l’effort privé de recherche (1,1 % du PIB) par rapport à de nombreux pays. En France, la moitié de la R&D est financée par le secteur privé, contre plus de 60 % aux États-unis et en Allemagne, et plus de 70 % au Japon. L’effort des entreprises françaises stagne sur longue période, alors que dans le même temps son intensité a augmenté dans la plupart des autres pays (1). Le retard est particulièrement prononcé pour les entreprises de taille intermédiaire (entre 50 et 500 salariés) dont l’effort de R&D en pourcentage du chiffre d’affaires est moitié moindre que celui des entreprises américaines (2).
 
@@ -942,7 +912,6 @@ De nombreux pays membres de l’Union européenne disposent ainsi d’un outil f
 (1) La part de la dépense intérieure de recherche et développement financée par les entreprises en France a retrouvé en 2003 son niveau de 1995 à 1,11 %. Dans le même temps, elle est passée de 1,31 % à 1,67 % en Allemagne, de 1,95 % à 2, 35 % au Japon, de 1,51 % à 1,71 % aux États-unis, de 1,34 % à 2,44 % en Finlande et de 2,20 % à 2,59 % en Suède sur la période 1995-2003. Rapport sur la valorisation de la recherche, janvier 2007, sous la supervision d’Henri Guillaume, Inspection générale des finances. (2) Rapport du Conseil d’analyse économique, Financer la R & D, Jean-Paul Betbèze, 2005. (3) Warda J., 2006, « Tax treatment on business investments in intellectual assets : an international comparison ». Document de travail de l’OCDE, Département STI, n° 2006-4.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 <!-- tableau id=p036-t091 pages=36 -->
 - **Titre** : TAUX DES CRÉDITS D’IMPÔTS EN FAVEUR DE LA RECHERCHE DANS LES PAYS DE L’OCDE (2005, SAUF POUR LA FRANCE)
@@ -974,7 +943,6 @@ Comme l’indique le ministère délégué à l’Enseignement supérieur et à 
 (1) Rapport au Parlement sur le crédit d’impôt recherche remis en application de l’article 34 de la loi de programme n° 2006-450 pour la recherche, ministère délégué à l’Enseignement supérieur et à la Recherche, 8 décembre 2006.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 Or, ce dispositif présente plusieurs limites importantes : il ne bénéficie qu’à environ 7 000 entreprises et ne constitue qu’une aide limitée en raison notamment d’un mode de calcul complexe, essentiellement basé sur l’accroissement des dépenses de recherche et de l’existence d’un plafond. Compte tenu des enjeux de la politique d’incitation à la recherche privée, il apparaît essentiel de remédier à ces limites.
 
@@ -997,7 +965,6 @@ Les sociétés de personnes et groupements assimilés n’ayant pas opté pour l
 (1) Sont donc éligibles les entreprises imposées selon un régime réel d’imposition, normal ou simplifié, de droit ou sur option. (2) Il s’agit des sociétés de personnes (article 8 du code général des impôts), des sociétés créées de fait (article 238 bis L), des groupements d’intérêt économique (article 239 quater), des groupements d’intérêt public (article 239 quater B) et des groupements européens d’intérêt économique (article 239 quater C). (3) Instruction du 10 mars 2005 (4 A-7-05).
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Pour bénéficier du crédit d’impôt, les entreprises doivent exercer une option annuelle, à l’exception des sociétés de personnes et groupements assimilés pour lesquelles l’option est quinquennale. Des modalités spécifiques d’option sont par ailleurs prévues pour les groupes de sociétés. L’option est formalisée par le dépôt de la déclaration spéciale n° 2069 A qui doit être déposée dans les mêmes délais que la déclaration de résultat relative à l’exercice au titre duquel l’entreprise entend bénéficier du crédit d’impôt.
 
@@ -1020,7 +987,6 @@ Constituent des opérations de développement expérimental les opérations effe
 4 A-7-05 du 10 mars 2005 et 4 A-12-06 du 7 août 2006.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 - les dépenses de personnel (rémunérations et cotisations sociales obligatoires correspondantes) afférentes aux chercheurs et techniciens de recherche directement ou exclusivement affectés aux opérations de recherche, à l’exclusion du personnel de soutien (secrétariat, entretien des équipements…) (1) ;
 
@@ -1041,7 +1007,6 @@ Outre les frais de recherche précités, peuvent être pris en compte les frais 
 (1) La loi de finances pour 2006 prévoit que les dépenses de personnel liées à la première embauche de personnes titulaires d’un doctorat ou d’un diplôme équivalent sont retenues pour le double de leur montant pendant les douze premiers mois suivant leur recrutement à la double condition qu’elles soient titulaires d’un contrat de travail à durée indéterminée et que l’effectif salarié ne soit pas inférieur à celui de l’année précédente. (2) Les dépenses de fonctionnement afférentes aux jeunes docteurs sont évaluées à 200 % des dépenses de personnel. (3) L’instruction du 10 mars 2005 (4 A-7-05) a précisé que les frais doivent avoir été exposés en vue de la défense de brevets ou de certificats d’obtention végétale déposés consécutivement à la réalisation d’opérations de recherche éligibles au crédit d’impôt recherche.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 Afin de mettre le dispositif en conformité avec le droit communautaire, l’article 45 loi de finances rectificative pour 2004 a supprimé la condition de réalisation en France des dépenses de recherche éligibles au crédit d’impôt, que ces opérations soient réalisées directement par l’entreprise ou confiées à des organismes de recherche publics ou privés ou des universités (1).
 
@@ -1079,7 +1044,6 @@ Afin de mettre le dispositif en conformité avec le droit communautaire, l’art
 (1) En application de l’avant-dernier alinéa du II de l’article 244 quater B, peuvent être retenues les dépenses afférentes à des opérations de recherche localisées au sein de la Communauté européenne (CE) ou dans un autre État partie à l’accord sur l’Espace économique européen (EEE) ayant conclu avec la France une clause d’assistance administrative en vue de lutter contre la fraude ou l’évasion fiscale, dès lors qu’elles concourent à la détermination du résultat imposable en France. Cette condition de territorialité n’est pas exigée pour les frais de défense des brevets et les dépenses de veille technologique. (2) Y compris les dépenses de frais de collection exposées par les entreprises individuelles du secteur textile- habillement-cuir. Les dépenses à retenir au titre d’une année sont celles qui ont été engagées au cours de l’année civile, quelle que soit la date de la clôture de l’exercice. (3) Y compris les dépenses de frais de collection exposées par les entreprises du secteur textile-habillement- cuir.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 # « en accroissement » (dont le taux est passé de 50 à 45 %). L’article 22 de la loi de finances pour 2006 a porté le taux de la part en volume à 10 % et ramené celui de la part en accroissement à 40 %.
 
@@ -1098,7 +1062,6 @@ Par dérogation, les entreprises nouvelles(2) créées à compter du 1er janvier
 caractère nouveau de l’activité : entreprises qui ne sont pas créées dans le cadre d’une concentration, restructuration, extension d’activités préexistantes ou ne reprennent pas de telles activités. Leur capital doit en outre être détenu à 50 % au moins par des personnes physiques, de façon directe ou indirecte par l’intermédiaire d’une seule société interposée, ou bien par certaines sociétés d’investissement et du secteur du capital-risque. Voir instruction du 10 mars 2005 (4 A-7-05).
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 jugement prononçant leur mise en redressement ou liquidation judiciaire peuvent demander le remboursement anticipé du montant de leur créance non utilisée à la date du jugement, sous déduction d’un intérêt, calculé au taux de l’intérêt légal. La créance correspondant au crédit d’impôt recherche non imputé peut également être cédée à titre de garantie ou remise à l’escompte auprès d’un établissement bancaire (1).
 
@@ -1113,7 +1076,6 @@ En effet, un dispositif en accroissement favorise, pour un temps limité, les en
 situation économique d’une entreprise se dégrade, les premiers secteurs concernés par les plans d’économie sont ceux qui, comme la recherche, ont un effet immédiat sur les coûts mais n’affectent pas les recettes.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 Afin de remédier à cette situation, la loi de finances pour 2004 a introduit une part en volume qui constitue un crédit d’impôt recherche minimal dont peuvent bénéficier toutes les entreprises qui engagent des dépenses de recherche au cours d’une année, quelle que soit l’évolution de ces dépenses.
 
@@ -1136,7 +1098,6 @@ Source : Direction de la Législation fiscale
 Cependant, dans sa version actuelle, le crédit d’impôt recherche demeure principalement assis sur l’accroissement des dépenses de recherche. Comme le souligne la Cour des comptes, « un crédit d’impôt, pour l’essentiel encore calé sur l’accroissement des dépenses, ne constitue qu’une aide limitée, même dans les secteurs pour lesquels la recherche constitue une activité réelle et indispensable au développement des entreprises. » Les montants de crédit d’impôt revenant aux différents secteurs réalisant des dépenses de recherche ne sont pas proportionnels aux dépenses de recherche réalisées et ne couvrent qu’une faible part de ces dernières. Le secteur de l’électricité et de l’électronique expose 22 % des dépenses de recherche totales et bénéficie de 15,7 % du montant total du crédit d’impôt. Le secteur de l’automobile engage 17,5 % des dépenses de recherche mais reçoit seulement 1,7 % du crédit d’impôt recherche, ce qui correspond à un taux de couverture de 0,4 % de ses dépenses de recherche. Le secteur de la pharmacie représente 7,7 % des dépenses de recherche engagées en France et reçoit 3,3 % du crédit d'impôt recherche, ce qui correspond à un taux de couverture des dépenses de recherche de 1,6 %.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 <!-- tableau id=p044-t100 pages=44 -->
 - **Titre** : RÉPARTITION, PAR SECTEURS D’ACTIVITÉ DES DÉCLARANTS AU CRÉDIT D'IMPÔT RECHERCHE, DES DÉPENSES DE R&D ET DU CRÉDIT D'IMPÔT RECHERCHE
@@ -1177,7 +1138,6 @@ Source : Déclaration CIR 2004 ; traitement Direction générale de la recherche
 Le calcul de la « part en accroissement » constitue par ailleurs une source de complexité très importante, complexité qui freine indéniablement l’utilisation maximale du dispositif, notamment par les PME, les entreprises étant souvent obligées de faire appel à un conseil pour la gestion du crédit d’impôt. La gestion des parts en accroissement négatives peut dissuader de nombreuses entreprises d’entrer dans le dispositif ou les conduire à y renoncer lorsque leurs dépenses de recherche ne sont pas constantes quand bien même elles développent un effort de recherche significatif. Or, comme le souligne la Cour des comptes, « pour être pleinement efficace, un mécanisme de crédit d’impôt recherche, entendu comme moyen privilégié d’incitation à la recherche, doit reposer sur des dispositifs simples d’application et faciles de compréhension. »
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 ## C.– La limite constituée par le plafonnement du crédit d’impôt
 
@@ -1192,7 +1152,6 @@ Afin de lever toute incertitude, les entreprises ont la possibilité de sollicit
 d’impôt recherche s’établit à 34 dossiers.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 L’article 25 de la loi de finances rectificative pour 2004 (n° 2004-1485 du 30 décembre 2004) a par ailleurs institué une procédure de contrôle sur demande du contribuable codifiée à l’article L. 13 C du livre des procédures fiscales, qui permet aux entreprises petites et moyennes de s’assurer auprès de l’administration qu’elles appliquent bien les règles fiscales en demandant à cette dernière d’effectuer un contrôle sur certains points précisés dans la demande. L’administration n’est pas tenue de déférer à la demande de contrôle, mais, si elle y donne suite, elle doit informer le contribuable des résultats du contrôle, sur chacun des points visés dans la demande. Les conclusions du contrôle constituent des prises de position formelles qui engagent l’administration au sens des articles L. 80 A et L. 80 B du livre des procédures fiscales. Si l’administration conclut à une absence d’anomalie, cette position peut lui être opposée : elle ne pourra procéder à des rehaussements d’impositions antérieures, qui seraient fondés sur une appréciation différente de la situation. Elle ne peut modifier sa position que pour l’avenir, après en avoir avisé le contribuable. Si au contraire, le contrôle fait apparaître, sur les points concernés, des erreurs ou inexactitudes, omissions ou insuffisances dans les déclarations souscrites, le contribuable peut procéder à une régularisation moyennant un intérêt de retard à taux réduit de 30 % (soit 0,28 % par mois). À défaut de régularisation, une procédure de rectification est engagée dans les conditions de droit commun.
 
@@ -1205,7 +1164,6 @@ Selon les informations transmises au Rapporteur général, cette procédure qui 
 Il est proposé de supprimer la part en accroissement et le plafond de 16 millions d’euros et de relever à 30 % le taux du crédit d’impôt sur le volume des dépenses de recherche ce qui permettra de rendre le dispositif à la fois beaucoup plus avantageux, beaucoup plus simple et partant plus incitatif. À cet effet, le A du I du présent article tend à remplacer les dix premiers alinéas du I de l’article 244 quater B, qui définissent les modalités actuelles de calcul du crédit d’impôt recherche, par trois nouveaux alinéas.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 # 1.– Un crédit d’impôt assis exclusivement sur le volume des dépenses avec application d’un barème dégressif à deux tranches
 
@@ -1224,7 +1182,6 @@ L’application d’un taux réduit de 5 % au-delà de 100 millions d’euros de
 Comme il a été indiqué précédemment, le mode de calcul actuel du crédit d’impôt avantage les entreprises qui réalisent des dépenses de recherche pour la première fois. En effet, la part en accroissement calculée au titre de la première année au cours de laquelle des dépenses de recherche ont été exposées est égale à 40 % des dépenses de l’année. Le crédit d’impôt recherche, somme de la part en accroissement de la part en volume, est donc égal dans cette hypothèse à 50 % des dépenses de l’année. En revanche, lorsqu’une entreprise opte pour la première fois pour le crédit d’impôt recherche mais qu’elle exposait, au cours des deux années précédentes, des dépenses de recherche, la part en accroissement est calculée dans les conditions de droit commun (par référence à la moyenne actualisée des dépenses exposées au cours des deux années précédentes).
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 Afin d’inciter les entreprises à entrer dans le dispositif et de maintenir l’avantage en faveur des entreprises réalisant des dépenses de recherche pour la première fois, il est proposé de majorer le taux du crédit d’impôt recherche la première année pour les entreprises qui en bénéficient pour la première fois ou n’en ont pas bénéficié pendant cinq ans.
 
@@ -1253,7 +1210,6 @@ Comme il a été indiqué précédemment, un dispositif essentiellement calculé
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 La suppression du plafond vise à inciter les grandes entreprises à augmenter leurs dépenses de recherche et à localiser leurs projets et leurs laboratoires de recherche sur le territoire français. Le plafond concerne essentiellement des entreprises qui ont plusieurs sites de recherche localisés dans différents pays. Si les mêmes compétences sont disponibles dans différents pays et que l’un offre des coûts plus faibles, l’entreprise sera incitée à mettre en œuvre son projet dans le pays lui permettant d’obtenir les coûts les plus faibles. Or, les modifications proposées feront du crédit d'impôt recherche français l’un des dispositifs les plus incitatifs parmi ceux proposés par les pays de l’OCDE.
 
@@ -1298,7 +1254,6 @@ La suppression du plafond vise à inciter les grandes entreprises à augmenter l
 Comme il a été indiqué précédemment, les sociétés de personnes et groupements assimilés n’ayant pas opté pour l’impôt sur les sociétés ne peuvent bénéficier du crédit d’impôt personnellement. Tel est le cas des sociétés de personnes (dont le régime fiscal est fixé à l’article 8 du code général des impôts), des sociétés créées de fait (article 238 bis L), des groupements d’intérêt économique (article 239 quater), des groupements d’intérêt public (article 239 quater B) et des groupements européens d’intérêt économique (article 239 quater C). Toutefois, afin d’éviter toute différence de traitement par rapport aux autres formes juridiques d’exploitations industrielles ou commerciales, le crédit d’impôt dont ces sociétés ou groupements pourraient bénéficier est transféré à leurs membres au prorata de leurs droits, pour être imputé par ceux-ci sur leurs impositions personnelles.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 En application du septième alinéa de l’article 199 ter B, la fraction du crédit d’impôt correspondant aux parts des personnes physiques autres que celles mentionnées au I de l’article 151 nonies, n’est ni imputable, ni restituable. Seules les personnes physiques mentionnées au I de l’article 151 nonies, c’est-à-dire les associés qui participent directement, régulièrement et personnellement à l’exercice de l’activité professionnelle de nature industrielle, commerciale ou agricole de la sociétés, peuvent bénéficier du crédit d’impôt à hauteur de la fraction correspondant à leur participation au capital de la société. Sont donc exclues du bénéfice du crédit d’impôt les personnes physiques qui n’exercent pas leur activité professionnelle dans la société de personnes dont elles sont membres.
 
@@ -1315,7 +1270,6 @@ Afin d’éviter un double financement public d’une même dépense de recherch
 (1) Voir instruction du 8 février 2000, 4 A-1-00.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 application du III de l’article 244 quater B (1). Cette disposition ne s’applique pas aux avances remboursables qui ne sont pas des subventions publiques lorsqu’elles sont remboursées à l’organisme qui les a versées mais s’applique dès lors que ces avances ne sont plus remboursables et se transforment par conséquent en subventions publiques (notamment en cas d’échec du projet qui en a bénéficié).
 
@@ -1334,7 +1288,6 @@ Afin de renforcer la sécurité juridique du dispositif, il est proposé de rame
 versées par l’Agence nationale de valorisation de la recherche (ANVAR), l’aide à l’innovation non remboursable versée par l’Agence française pour la maîtrise de l’énergie, les subventions accordées au titre des « actions concertées », ainsi que les sommes versées au titre des « contrats de programme » financés par le fonds de la recherche et toutes les subventions versées par l’État et les collectivités publiques en vue de la recherche.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 # 2.– L’extension du champ du contrôle sur demande
 
@@ -1355,7 +1308,6 @@ Le septième alinéa est relatif au plafond et précise que ce dernier s’appli
 (1) Ces dispositions ont été explicitées par l’instruction du 10 mars 2005 (4 A-7-05). Lorsque la part en accroissement est positive, les montants de la part en accroissement et de la part en volume sont réduits au prorata de leur importance respective. Lorsque la part en accroissement est négative, la part en volume est plafonnée à 16 millions d’euros et la part en accroissement négative est réduite dans les mêmes proportions que l’a été la part en volume du fait du plafonnement.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 Les neuvième et dixième alinéas sont relatifs aux modalités d’option pour le crédit d’impôt. Le dixième alinéa prévoit que lorsque l’option, après avoir été exercée, n’est plus exercée au titre d’une ou de plusieurs années, l’entreprise qui est sortie du dispositif et souhaite le réintégrer doit recalculer ses crédits d’impôts depuis cette sortie, comme si l’option avait été renouvelée de manière continue.
 
@@ -1378,7 +1330,6 @@ Environ 7 000 entreprises bénéficient actuellement du crédit d’impôt reche
 # * * *
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 La Commission a examiné un amendement présenté par M. Hervé Mariton, tendant à ce que les dotations aux amortissements des immobilisations affectées en tout ou partie à la réalisation d’opérations de recherche scientifiques et techniques, y compris les réalisations expérimentales sur chantiers de construction destinées à valider en situation réelle les résultats d’une recherche, soient éligibles au crédit d’impôt recherche.
 
@@ -1399,7 +1350,6 @@ M. Charles de Courson a expliqué qu’actuellement, les dépenses exposées pou
 Le Rapporteur général a estimé que l’assiette du crédit d’impôt recherche, telle qu’elle est actuellement fixée, est cohérente. Le prototype de validation, qui constitue la première réalisation du produit ou du procédé avant commercialisation, correspond à la phase de conception et de production qui se distingue des opérations de recherche. Toute modification de la définition des
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 # dépenses éligibles doit être envisagée avec précaution, le présent article se traduisant déjà par un doublement de la dépense fiscale qui passera de 1,3 milliard d’euros en 2008 à 2,7 milliards d’euros en régime de croisière.
 
@@ -1424,7 +1374,6 @@ M. Olivier Dassault a souligné combien l’aménagement proposé par le présen
 Le Rapporteur général a rappelé que, lorsqu’une entreprise bénéficie pour la première fois du crédit d’impôt recherche, son taux est porté à 50 % la première année. Certes, celui-ci est ramené à 30 % les années suivantes mais, si on analyse l’impact du crédit d’impôt dans la durée, on observe que celui-ci est très favorable aux jeunes entreprises. Un écart défavorable ne peut être constaté dans certains cas rares qu’une année, voire deux. Au-delà, le nouveau dispositif sera beaucoup plus avantageux pour l’ensemble des entreprises. Le présent article apporte une simplification très importante et il serait contreproductif de le compliquer. Cependant, il s’est déclaré ouvert à un aménagement s’agissant des jeunes entreprises, en introduisant par exemple un taux de 40 % la deuxième année.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 # L’amendement a été retiré.
 
@@ -1441,7 +1390,6 @@ Les avances remboursables qui sont des subventions remboursables en cas d’éch
 Le mécanisme proposé par le présent article reprend la proposition de la Cour des comptes pour régler ce problème : les avances remboursables seront désormais, comme les subventions publiques, déduites des bases de calcul du crédit d'impôt recherche l’année de leur attribution à l’entreprise et réintégrées dans l’assiette du crédit d’impôt l’année où elles sont remboursées à l’organisme qui les a versées. Si elles ne sont pas remboursées, elles ne seront donc pas réintégrées. Ce système est à la fois plus logique et plus responsabilisant pour les entreprises.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 # La Commission a rejeté cet amendement.
 
@@ -1462,7 +1410,6 @@ M. Charles de Courson a rappelé qu’il est contraire au droit communautaire de
 # Après que le Rapporteur général eut émis un avis défavorable, cet amendement a été retiré.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 La Commission a examiné un amendement présenté par M. Jérôme Cahuzac, tendant à préciser que les avances remboursables ne viennent en déduction de l’assiette du crédit d’impôt recherche que lorsqu’elles sont définitivement acquises par l’entreprise.
 
@@ -1483,7 +1430,6 @@ La Commission a examiné deux amendement identiques présentés par M. Charles d
 M. Charles de Courson a expliqué que cet amendement, à la portée plus modeste que le précédent rejeté par la Commission, vise à contrecarrer l’interprétation très restrictive faite par l’administration fiscale de la possibilité pour les entreprises d’inclure leurs frais de défense de brevets dans l’assiette du crédit d’impôt recherche. Une instruction fiscale du 10 mars 2005, pas tout à fait respectueuse de l’intention du législateur, dispose en effet que les frais en question doivent avoir été exposés en vue de la défense de brevets « déposés consécutivement à la réalisation d’opérations de recherche éligibles au crédit d’impôt recherche ». L’adoption de cet amendement surviendrait au moment propice où les pouvoirs publics s’efforcent par ailleurs de réviser favorablement la fiscalité liée aux brevets.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 # M. Michel Bouvard a abondé dans le même sens et a estimé que, si l’État ne peut se substituer aux PME pour défendre leurs brevets, il lui incombe en revanche de leur faciliter cette tâche par la mise en place d’une fiscalité adaptée.
 
@@ -1508,7 +1454,6 @@ Suivant l’avis défavorable du Rapporteur général, la Commission a rejeté u
 # * * *
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 # Après l’article 39
 
@@ -1527,7 +1472,6 @@ Le Rapporteur général a indiqué qu’il ne peut se prononcer en faveur d’un
 # La Commission a rejeté cet amendement.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 La Commission a examiné un amendement présenté par M. Michel Bouvard visant à étendre, sous certaines conditions, aux entreprises installées dans des communes de moins de 2 500 habitants le bénéfice de la déduction fiscale pour investissement prévue pour les agriculteurs.
 
@@ -1548,7 +1492,6 @@ Le Rapporteur général s’est dit défavorable à cet amendement, en rappelant
 M. Gérard Bapt a souhaité que le Rapporteur général puisse aller jusqu’à publier les informations sur ces entreprises dans son rapport général. Il a souligné que les quelques entreprises concernées jouent un rôle économique et social fondamental, et rappelé que le régime du bénéfice mondial ou consolidé leur a parfois été octroyé en contrepartie de certains engagements dont il ne serait pas inutile de vérifier qu’ils ont été tenus.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 M. Charles de Courson a également considéré que l’existence de ce régime fiscal n’est pas contestable, contrairement à l’argument du secret fiscal qui est fréquemment opposé aux parlementaires pour ne pas transmettre des informations sur les conditions dans lesquelles il s’applique. Il a déclaré avoir lui-même été confronté par le passé à cette opacité dans le cadre des travaux de la Commission de transparence sur la fiscalité pétrolière.
 
@@ -1559,7 +1502,6 @@ M. Charles de Courson a également considéré que l’existence de ce régime f
 # * * *
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 # Article 40
 
@@ -1588,7 +1530,6 @@ Les jeunes entreprises universitaires (JEU) pourront en outre bénéficier dans 
 Ces dispositions s’appliqueraient aux exercices ouverts à compter du 1er janvier 2008.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 # Observations et décision de la Commission :
 
@@ -1611,7 +1552,6 @@ L’entreprise remplit cette condition si elle satisfait deux critères cumulati
 (1) Les cinq conditions requises pour bénéficier de la qualification de JEI doivent être appréciées pour chaque exercice au titre duquel l’entreprise souhaite être qualifiée de JEI, et bénéficier des avantages fiscaux et sociaux qui y sont attachés. Ces conditions ont été commentées et précisées par l’instruction du 21 octobre 2004, 4 A-9-04. (2) L’effectif de l’entreprise est apprécié par référence au nombre moyen de salariés employés au cours de l’exercice.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 # 2.– L’entreprise a moins de huit ans
 
@@ -1636,7 +1576,6 @@ Pour bénéficier du qualificatif de JEI au titre d’un exercice, elle doit avo
 (1) A l’exclusion des charges engagées auprès d’autres jeunes entreprises innovantes réalisant des projets de recherche et de développement afin d’éviter une double prise en compte. (2) Un lien de dépendance est réputé exister entre deux entreprises lorsque l’une détient directement ou par personne interposée la majorité du capital social de l’autre ou y exerce en fait le pouvoir de décision ou, encore, lorsqu’une tierce entreprise détient directement ou par personne interposée la majorité du capital social des deux entreprises ou y exerce en fait le pouvoir de décision.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 # Cette condition permet d’exclure les filiales de groupes.
 
@@ -1661,7 +1600,6 @@ De même, aucune condition relative au régime d’imposition des contribuables 
 En application du 4° de l’article L. 80 B du livre des procédures fiscales, une entreprise peut saisir l’administration fiscale pour obtenir confirmation qu’elle répond à la définition de JEI. La direction départementale des services fiscaux se prononce dans un délai de 4 mois sur le fait que cette entreprise constitue ou non une jeune entreprise innovante en appréciant, à la date de la demande, les critères posés par l’article 44 sexies 0 A. Le défaut de réponse dans ce délai vaut reconnaissance tacite de la qualité de jeune entreprise innovante à la date de la demande. Aucun redressement d’impositions antérieures ne pourra être effectué sur la base d’une erreur éventuelle sur la qualification de JEI.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 ## B.– Les exonérations accordées aux jeunes entreprises innovantes
 
@@ -1690,7 +1628,6 @@ L’exonération prévue à l’article 44 sexies A porte sur les bénéfices r�
 - et aux produits de créances et d’opérations financières pour le montant qui excède celui des frais financiers engagés au cours du même exercice ou de la période d’imposition. (1) Dividendes perçus de sociétés dans lesquelles la JEI détient des titres et plus-values de cession de ces titres. (2) L’exonération ne s’applique pas à la quote-part de résultat qui revient à la JEI à raison des droits sociaux qu’elle détient dans une société ou un groupement relevant du régime fiscal des sociétés de personnes. (3) Ces produits comprennent les subventions d’exploitation, d’équilibre ou d’équipement accordées par l’État, les collectivités publiques ou les tiers.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 # S’agissant d’éléments du bénéfice imposable qui ne peuvent ressortir à la réalisation de projets de recherche et développement, ces produits restent taxés dans les conditions de droit commun.
 
@@ -1713,7 +1650,6 @@ En application du 1 du I de l’article 223 nonies A, les entreprises répondant
 En application de l’article 1466 D du code général des impôts, les collectivités territoriales et les établissements publics de coopération intercommunale (EPCI) à fiscalité propre peuvent, sur délibération prise pour la part qui leur revient, exonérer de taxe professionnelle pour une durée de sept ans les établissements appartenant à des JEI : entreprises remplissant les critères relatifs à l’effectif, au montant du chiffre d’affaires ou de total de bilan, au volume des dépenses de recherche et à la composition du capital pendant la période de référence retenue pour déterminer les bases de taxe professionnelle (avant-dernière année précédant celle de l’imposition), créées avant le 31 décembre 2013 et ayant moins de sept ans au 1er janvier de l’année au titre de laquelle elles prétendent à l’exonération.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 # En application de l’article 1383 D, les collectivités territoriales et les EPCI à fiscalité propre peuvent également, sur délibération, exonérer de taxe foncière sur les propriétés bâties les immeubles appartenant à ces mêmes entreprises.
 
@@ -1734,7 +1670,6 @@ Afin de favoriser l’apport de fonds propres extérieurs, favorable à la créa
 (1) Exonération en faveur des entreprises nouvelles (article 1464 B), exonération en faveur des médecins, des auxiliaires médicaux et des vétérinaires (1464 D), exonération dans les zones éligibles à la prime d’aménagement du territoire pour les projets industriels et dans les territoires ruraux de développement prioritaire (1465), exonération dans les ZRR (1465 A), exonération des PME dans les zones éligibles à la prime d’aménagement du territoire pour les seuls projets tertiaires (1465 B), exonération dans les zones urbaines sensibles, les zones de redynamisation urbaine et les zones franches urbaines (1466 A), exonération en zone franche de Corse (1466 B), aide à l’investissement en Corse (1466 C), exonération en faveur des entreprises participant à un projet de recherche et de développement (1466 E). (2) Exonérations en faveur des entreprises nouvelles ou des immeubles implantés dans les zones franches urbaines prévues aux articles 1383 A, 1383 B, 1383 C, 1383 C bis.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 - le cédant et sa famille (1) ne doivent pas avoir détenu, directement ou indirectement, plus de 25 % des droits de vote et des droits dans les bénéfices de la JEI depuis la souscription des titres cédés.
 
@@ -1753,7 +1688,6 @@ L’exonération est applicable aux mandataires sociaux rattachés pour leur pro
 (1) Son conjoint, ses ascendants et descendants.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 L’exonération porte sur la totalité des cotisations à la charge de l’employeur au titre des assurances sociales (maladie, maternité, invalidité-décès, vieillesse), des allocations familiales et des accidents du travail et maladies professionnelles, dues au titre des rémunérations versées aux salariés relevant du régime général (ou du régime agricole) et au titre des sommes qui sont allouées aux mandataires sociaux, dans le cadre de l’exercice de leur mandat.
 
@@ -1768,7 +1702,6 @@ L’exonération de charges sociales attachée au qualificatif de JEI a fait l�
 On dénombre aujourd’hui plus de 1 600 jeunes entreprises innovantes. Le montant des cotisations sociales exonérées s’est élevé à 92 millions d’euros pour l’année 2006. Quant au coût budgétaire de l’exonération d’impôt sur les bénéfices, il est évalué à 5 millions d’euros pour 2007.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 #### II.– Le dispositif proposé
 
@@ -1785,7 +1718,6 @@ Afin de favoriser le transfert de technologies innovantes de la recherche vers l
 # Ces jeunes entreprises universitaires devront être des PME de moins de huit ans remplissant les critères permettant de bénéficier du statut de JEI rappelés aux 1, 2, 4 et 5 du A du I du présent commentaire d’article relatifs à l’effectif, au
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 montant du chiffre d’affaires ou de total de bilan, au caractère nouveau de l’activité exercée et à la composition du capital. Elles seront en revanche dispensées de l’obligation d’engager des dépenses recherche et développement représentant au moins 15 % de leurs charges totales. En effet, à la différence des « JEI réalisant des projets de recherche et développement » dont l’avenir passe par un important effort de recherche, les jeunes entreprises universitaires ont pour activité principale la valorisation commerciale de produits ou de services issus des résultats de travaux de recherche qui ont déjà été réalisés en amont.
 
@@ -1800,7 +1732,6 @@ Pourront désormais bénéficier du statut de JEI les entreprises qui, bien que 
 - l’activité principale de l’entreprise doit être la valorisation de travaux de recherche auxquels ce dirigeant ou cet associé a participé au cours de sa scolarité ou dans l’exercice de ses fonctions au sein de l’établissement d’enseignement supérieur. Selon les informations transmises au Rapporteur général, le caractère principal de l’activité de valorisation des travaux de recherche sera apprécié au cas par cas sur la base d’un faisceau de critères : affectation des moyens, notamment en personnel, pourcentage de chiffre d’affaires réalisé à partir de cette valorisation… Les conditions dans lesquelles est organisée cette valorisation devront être fixées dans une convention conclue entre l’entreprise et l’établissement d’enseignement supérieur propriétaire des résultats valorisables. Le contenu et les modalités de cette convention seront précisés par décret en Conseil d’État, qui devra notamment définir la nature des travaux de recherche qui font l’objet de la convention, les prestations dont peut bénéficier l’entreprise (mise à disposition de locaux, de matériel, de prestations de conseil) et les modalités de rémunération de l’établissement d’enseignement supérieur.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 ### Exemple 1:
 
@@ -1825,7 +1756,6 @@ Soit un jeune diplômé, docteur depuis moins de cinq ans, qui crée une entrepr
 # * * *
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 # Article additionnel après l’article 40
 
@@ -1840,7 +1770,6 @@ En contrepartie de la suppression de cet impôt, l’amendement prévoit de rele
 Le Rapporteur général a défendu l’amendement en rappelant que la suppression de l’impôt sur les opérations de bourse ne constitue pas une question nouvelle mais devient urgente compte tenu de l’entrée en vigueur de la directive « MIF ». Cette dernière comporte en effet un risque plus que probable d’accélération des délocalisations d’intermédiaires financiers. M. Yves Censi avait proposé cette suppression dès l’examen de la première partie du projet de loi de finances pour 2008. Se posait alors posé le problème du gage de la mesure, quand bien même elle devrait être autofinancée par un redressement des opérations de courtages réalisées par des intermédiaires établis en France. Dans le cadre de l’examen de l’article 6 du projet de loi de finances pour 2008, qui propose l’institution d’un prélèvement forfaitaire libératoire sur les revenus de capitaux mobiliers, la solution adoptée à l’initiative de la Commission consiste à fixer un taux de 18 % pour ce prélèvement ainsi que pour celui applicable aux produits de placements à revenu fixe qui est de 16 % à ce jour. Dès lors, il n’y a pas de raison de maintenir un taux de 16 % pour les plus-values sur valeurs mobilières et droits sociaux.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 # M. Jean-François Lamour s’est interrogé sur l’utilité d’une suppression d’imposition compensée par le relèvement d’une autre.
 
@@ -1859,7 +1788,6 @@ M. Charles de Courson a souligné que le rapatriement d’une partie seulement d
 # * * *
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 # Article additionnel après l’article 40
 
@@ -1884,7 +1812,6 @@ M. Laurent Hénart a confirmé que, dans le domaine du spectacle, les établisse
 # * * *
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 # Après l’article 40
 
@@ -1911,7 +1838,6 @@ M. Charles de Courson a rappelé que les dispositions françaises restreignant l
 # Le Rapporteur général a, au contraire, estimé souhaitable d’attendre le terme des discussions engagées par la Commission. Il a, en outre, jugé l’amendement peu opérant.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 M. Jean-François Lamour a estimé que l’amendement concerne un sujet important même s’il n’apporte pas une réponse satisfaisante dans la mesure où, en l’état du droit, seuls les opérateurs agissant dans la légalité, donc la Française des Jeux ou le PMU, seraient taxés. Le sport amateur est financé en partie par des prélèvements sur les produits des jeux et il convient de préserver cette ressource. Dès lors que l’activité d’opérateurs concurrents serait autorisée, il conviendrait de les taxer pareillement.
 
@@ -1932,7 +1858,6 @@ Puis, la Commission a examiné deux amendements identiques, présentés respecti
 # * * *
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 # Article additionnel après l’article 40
 
@@ -1959,7 +1884,6 @@ La Commission a examiné un amendement présenté par M. Jérôme Cahuzac modifi
 - un deuxième amendement du même auteur prévoyant une compensation intégrale aux collectivités de la réforme du plafonnement de la taxe professionnelle par le relèvement à due concurrence de la dotation globale de fonctionnement ;
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 - un troisième amendement du même auteur tendant à autoriser les communes, les départements et les organismes de coopération intercommunale dotés d’une fiscalité propre à augmenter librement leur taux de taxe professionnelle.
 
@@ -1982,7 +1906,6 @@ M. Charles de Courson a jugé que cet amendement d’appel n’est évidemment p
 # * * *
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 # Article additionnel après l’article 40
 
@@ -2007,7 +1930,6 @@ M. Charles de Courson a estimé que cet amendement soulève une question de fond
 Le Rapporteur général a jugé que les ajustements et corrections destinés à tenir compte de l’évolution différenciée des loyers ruraux, industriels et commerciaux et d’habitation, notamment au plan géographique, doivent être effectués au plus près du terrain par les collectivités territoriales elles-mêmes, en modulant le niveau des taux des impôts directs locaux.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 M. Charles de Courson a contesté cette analyse en rappelant qu’il existe des règles de liaison entre les taux des différents impôts directs locaux et en soulignant que la quasi-totalité des collectivités territoriales font varier ces taux de façon proportionnelle.
 
@@ -2036,7 +1958,6 @@ Suivant l’avis défavorable du Rapporteur général, la Commission a rejeté t
 # * * *
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 # Article additionnel après l’article 40
 
@@ -2055,7 +1976,6 @@ M. Michel Bouvard a estimé, au contraire, que la règle doit être fixée par l
 # * * *
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 # Article additionnel après l’article 40
 
@@ -2078,7 +1998,6 @@ M. Jérôme Cahuzac a retiré deux amendements, le premier tendant à permettre 
 M. Charles de Courson a retiré un amendement tendant à relever le seuil en deçà duquel le réclamant n’a pas à fournir de garantie propre à assurer le recouvrement de sa créance lorsqu’il demande un sursis de paiement, après que le Rapporteur général eut indiqué que cet amendement est de nature réglementaire.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 La Commission a rejeté un amendement présenté par M. Henri Emmanuelli tendant à relever le plafond des sanctions applicables en cas d’infraction aux dispositions relatives à la taxe de séjour, après que le Rapporteur général eut indiqué que l’amendement a déjà été adopté en 2006 et est devenu l’article 72 de la loi de finances pour 2007.
 
@@ -2095,7 +2014,6 @@ La Commission a rejeté un amendement présenté par M. Henri Emmanuelli tendant
 # * * *
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 ###### II.- AUTRES MESURES
 
@@ -2128,7 +2046,6 @@ Le présent article a pour objet de fixer pour 2008 le plafond annuel d’augmen
 # * * *
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 ### Développement et régulation économiques
 
@@ -2163,7 +2080,6 @@ Cet article a été rattaché aux crédits du Développement des entreprises et 
 # * *
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 # Article 43
 
@@ -2204,7 +2120,6 @@ Cet article a été rattaché aux crédits du Développement des entreprises et 
 # * *
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 La Commission a examiné un amendement présenté par M. Richard Maillé portant article additionnel. L’article 71 E-I de la loi de finances rectificative du 30 décembre 2003 a institué une taxe pour le développement de certaines industries parmi lesquelles la mécanique. Cette taxe est notamment perçue auprès des prothésistes dentaires dans la mesure où ils travaillent avec des prothèses en métal. Or, la réparation ou la confection d’implant se fait à l’unité et de moins en moins avec du métal, souvent remplacé par de la céramique ou des polymères. Cette taxe est d’autant plus mal vécue que les professionnels souffrent d’un phénomène de délocalisation et de la concurrence de marchés étrangers. Il est donc légitime d’en exclure de son champ les prothésistes dentaires.
 
@@ -2231,7 +2146,6 @@ La Commission a ensuite examiné un amendement présenté par M. Pascal Terrasse
 # * *
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 ### Écologie, aménagement et développement durables
 
@@ -2270,7 +2184,6 @@ La taxe d’aéroport a été créée pour permettre le financement des missions
 Dans un souci de clarification des financements, il est proposé de réformer la taxe d’aéroport de façon à assurer la couverture des dépenses de sécurité et de sûreté par son seul produit. Les financements complémentaires seront en conséquence supprimés.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 La taxe d’aéroport comporterait ainsi deux parts :
 
@@ -2305,7 +2218,6 @@ Cet article a été rattaché aux crédits du programme Transports aériens de l
 # M. Charles de Courson, Rapporteur spécial, a précisé que le système de reconnaissance biométrique aurait pour effet de permettre aux voyageurs qui l’accepteraient d’éviter les files d’attente dans les aéroports, donc d’augmenter la fluidité des procédures d’embarquement.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 # M. René Couanau a demandé des précisions sur d’éventuelles utilisations de la majoration de taxe, dans l’hypothèse où elle ne serait pas uniquement affectée aux contrôles biométriques de sûreté.
 
@@ -2330,7 +2242,6 @@ M. Hervé Mariton, Rapporteur spécial des crédits Transports routiers, ferrovi
 M. Michel Bouvard s’est aussi déclaré défavorable à la hausse de la taxe d’aménagement du territoire qui risquerait d’être reportée sur les usagers, alors même qu’est envisagée la création d’une euro-vignette. Il faut une réflexion globale sur le financement de l’AFITF et des infrastructures de transports en France.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 M. Philippe Vigier a noté l’insuffisance des recettes actuelles de l’AFITF. Compte tenu de la progression du chiffre d’affaires des sociétés d’autoroutes et de l’augmentation du trafic, il n’est pas certain que l’augmentation proposée soit répercutée sur les usagers. Certes le problème aurait pu être réglé de façon globale au moment de la création de l’AFITF, néanmoins, cette réflexion n’ayant alors pas été menée, il est nécessaire aujourd’hui de trouver des financements complémentaires.
 
@@ -2353,7 +2264,6 @@ M. Michel Bouvard a approuvé l’objectif poursuivi par cet amendement. Il s’
 Suivant l’avis défavorable du Rapporteur spécial, elle a ensuite rejeté trois amendements présentés par M. Pierre Morel-À-l’Huissier, M. Jérôme Cahuzac et M. Charles de Courson visant à majorer la redevance pour occupation du domaine public dont s’acquittent annuellement les sociétés d’autoroutes.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 ### Immigration, asile et intégration
 
@@ -2390,7 +2300,6 @@ Cette mesure apporte des ressources supplémentaires à l’ANAEM estimées à 3
 # * * *
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 ### Recherche et enseignement supérieur
 
@@ -2427,7 +2336,6 @@ Le coût budgétaire de cette mesure est estimé à 38 millions €.
 # * *
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 # Article 47
 
@@ -2466,7 +2374,6 @@ Le présent article vise à corriger ce problème et à permettre aux entreprise
 # * *
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 # Après l’article 47
 
@@ -2487,7 +2394,6 @@ Le présent article vise à corriger ce problème et à permettre aux entreprise
 # * * *
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 ### Relations avec les collectivités territoriales
 
@@ -2522,7 +2428,6 @@ Toutefois, certains sinistres, bien qu’importants pour les collectivités terr
 Les collectivités territoriales des départements et collectivités d’outre-mer, qui bénéficient par ailleurs d’un dispositif spécifique répondant aux particularités des événements climatiques et géologiques auxquels elles sont soumises, ne sont pas éligibles à ce nouveau dispositif. Sont également exclues les régions qui ne possèdent pas de biens non assurables concernés par le dispositif.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 # Observations et décision de la Commission :
 
@@ -2555,7 +2460,6 @@ La Commission a ensuite rejeté un amendement de M. Jérôme Cahuzac, tendant à
 # Puis la Commission a examiné un amendement de M. Michel Bouvard, tendant à instaurer une dotation spécifique au sein de la dotation de solidarité
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 rurale, destinée à compenser les charges d’entretien importantes assumées par des communes dotées de territoires à haute valeur patrimoniale et environnementale. Le Rapporteur spécial a émis avis défavorable à cet amendement, jugeant que plusieurs dispositifs existent déjà en faveur de ces communes, et notamment, au sein de la dotation globale de fonctionnement, une dotation « cœur de parc » qui s’élève à 3 millions d’euros pour les communes situées sur le territoire d’un parc naturel.
 
@@ -2574,7 +2478,6 @@ La Commission a examiné un amendement de M. Jérôme Cahuzac tendant à prendre
 # * * *
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 ### Sécurité
 
@@ -2593,7 +2496,6 @@ M. Michel Diefenbacher, Rapporteur spécial des crédits de la mission Sécurit�
 # * * *
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 ### Solidarité, insertion et égalité des chances
 
@@ -2632,7 +2534,6 @@ Cette mesure permet de réaliser une économie estimée à 14 millions €.
 # La Commission a ensuite adopté l’article 49 sans modification.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 # Article 50
 
@@ -2671,7 +2572,6 @@ Cette mesure permet de réaliser une économie estimée à 5 millions €.
 # La Commission a ensuite adopté l’article 50 ainsi modifié.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 # Article 51
 
@@ -2712,7 +2612,6 @@ II. ─ Dans l’article L. 821-1 du code de la sécurité sociale, après le de
 « - aux ascendants, descendants et conjoints des personnes mentionnées précédemment.
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 « Les ressortissants des États membres de l’Union européenne et des autres États parties à l’accord sur l’Espace économique européen venues en France pour y chercher un emploi et qui s’y maintiennent à ce titre ne peuvent bénéficier de l’allocation aux adultes handicapés. »
 
@@ -2739,7 +2638,6 @@ La Commission a adopté un amendement rédactionnel de M. Jean-Marie Binetruy, R
 # * * *
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 ### Sports, jeunesse et vie associative
 
@@ -2758,7 +2656,6 @@ M. Henri Nayrou, Rapporteur spécial, a précisé que la contribution en questio
 # M. Patrice Martin-Lalande a annoncé qu’il se prononcerait en faveur de l’adoption de l’amendement, mais qu’il aurait fallu, idéalement, disposer d’une étude d’impact.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 # M. Henri Nayrou, Rapporteur spécial, a indiqué que l’impact de la mesure proposée ne saurait être évalué avant le prochain appel d’offres.
 
@@ -2771,7 +2668,6 @@ M. Henri Nayrou, Rapporteur spécial, a précisé que la contribution en questio
 # * * *
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 ### Travail et emploi
 
@@ -2814,7 +2710,6 @@ Cet article a été rattaché aux crédits du programme Politiques du travail et
 # Suite aux échanges intervenus au cours de la discussion générale sur les crédits et suivant l’avis de M. Frédéric Lefebvre, Rapporteur spécial, la Commission a adopté l’article 52 sans modification.
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 # Article 53
 
@@ -2849,7 +2744,6 @@ Cet article a été rattaché aux crédits du programme Accompagnement des mutat
 La Commission a examiné un amendement de M. Gaëtan Gorce, Rapporteur spécial, tendant à supprimer l’article 53. Cet article remet en cause l’exonération spécifique de cotisations patronales de sécurité sociale attachée aux contrats de professionnalisation de jeunes de moins de 26 ans ou d’un demandeur d’emploi d’au moins 45 ans, pour les contrats conclus à compter du 1er janvier 2008. L’attractivité de ces contrats serait ainsi diminuée, aucune consultation des partenaires sociaux n’étant d’ailleurs intervenue au préalable.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 # M. Jean-Michel Fourgous a estimé qu’il eût été préférable que le dispositif soit maintenu, mais que les contraintes de la réduction du déficit budgétaire obligent à cette suppression.
 
@@ -2862,7 +2756,6 @@ La Commission a examiné un amendement de M. Gaëtan Gorce, Rapporteur spécial,
 # * * *
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 # Article 54
 
@@ -2897,7 +2790,6 @@ Cet article a été rattaché aux crédits du programme Accompagnement des mutat
 # * * *
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 # Article 55
 
@@ -2932,7 +2824,6 @@ Cet article a été rattaché aux crédits du programme Accompagnement des mutat
 # * * *
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 La Commission a examiné un amendement présenté par M. Laurent Hénart, proposant une nouvelle rédaction de cet article. Il s’agit de maintenir les exonérations spécifiques dont bénéficient les prestataires de services à la personne pour l’ensemble des prestataires de services agréés intervenant auprès de publics fragiles. Le développement des services à la personne a conduit à des créations d’emploi importantes, les objectifs fixés pour 2006 ayant été atteints. Une évaluation fournie au Parlement permettrait d’optimiser le dispositif et de mesurer son impact sur les finances publiques.
 
@@ -2941,7 +2832,6 @@ La Commission a examiné un amendement présenté par M. Laurent Hénart, propos
 # * * *
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 # Article 56
 
@@ -2974,7 +2864,6 @@ Cet article a été rattaché aux crédits du programme Accompagnement des mutat
 # * * *
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 La Commission a examiné un amendement présenté par M. Gaëtan Gorce, Rapporteur spécial, proposant une prolongation pour un an des aides à l’emploi dans le secteur des hôtels, cafés et restaurants dont le montant atteint 800 millions par an. S’il n’apparaît pas souhaitable de supprimer ces mesures, il n’est pas souhaitable non plus de la pérenniser, en raison de l’insuffisance de l’information sur leur efficacité qui semble, en tout état de cause, faible en terme de créations d’emploi.
 
@@ -2983,7 +2872,6 @@ La Commission a examiné un amendement présenté par M. Gaëtan Gorce, Rapporte
 # * * *
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 # Article 57
 
@@ -3014,7 +2902,6 @@ Cet article a été rattaché aux crédits du programme Politiques du travail et
 # Suite aux échanges intervenus au cours de la discussion générale sur les crédits et suivant l’avis de M. Frédéric Lefebvre, Rapporteur spécial, la Commission a adopté l’article 57 sans modification.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 # Article 58
 
@@ -3049,7 +2936,6 @@ Cet article a été rattaché aux crédits du programme Accompagnement des mutat
 # * * *
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 La Commission a examiné un amendement de M.  Gaëtan Gorce, Rapporteur spécial, tendant à la suppression de cet article qui tend à instaurer un barème dégressif plafonné pour l’exonération de cotisations sociales patronales de sécurité sociale, pour les emplois créés en zones de revitalisation rurale ou urbaine. L’enjeu de cette aide est très important pour les territoires concernés. Il est proposé une diminution de l’aide accordée sans qu’au demeurant le coût de cette dernière soit indiqué.
 
@@ -3062,7 +2948,6 @@ M. Jean-Michel Fourgous a souligné, d’une part, que c’est pour procéder à
 # * * *
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 # Article 59
 
@@ -3105,7 +2990,6 @@ La mesure proposée a pour objet :
 - d’instituer un prélèvement de 200 millions € sur le fonds mentionné à l’article L. 961-13 du code du travail, qui recueille les excédents de ressources des organismes paritaires collecteurs agréés (OPCA) et organise la péréquation des sommes dédiées à la professionnalisation et au congé individuel de formation, vers le Fonds de solidarité, en vue du paiement de cette allocation.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 # Observations et décision de la Commission :
 
@@ -3118,7 +3002,6 @@ Cet article a été rattaché aux crédits du programme Politiques du travail et
 # Suite aux échanges intervenus au cours de la discussion générale sur les crédits et suivant l’avis de M. Frédéric Lefebvre, Rapporteur spécial, la Commission a adopté l’article 59 sans modification.
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 ### Ville et logement
 
@@ -3157,7 +3040,6 @@ La contribution supplémentaire ainsi demandée permet d’accroître les ressou
 # * * *
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 # Article additionnel après l’article 60
 
@@ -3176,7 +3058,6 @@ M. René Couanau a considéré que l’attribution à l’État de la maîtrise 
 # * * *
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 ### Avances à l’audiovisuel public
 
@@ -3197,7 +3078,6 @@ La Commission a examiné un amendement de M. Patrice Martin-Lalande, Rapporteur 
 M. Patrice Martin-Lalande, Rapporteur spécial, a indiqué que le montant de la redevance audiovisuelle n’a pas été modifié depuis 2002 alors que les ressources affectées aux sociétés de l’audiovisuel public augmentent régulièrement. Ainsi, conformément aux engagements de l’État, l’augmentation annuelle moyenne de la redevance affectée à France Télévisions est de 3 % sur la période 2007–2010. Si le projet de loi de finances garantit des ressources suffisantes pour les sociétés audiovisuelles en 2008 et ne justifie donc nullement d’augmenter la redevance l’an prochain, un besoin de financement apparaît pour 2009 et les années ultérieures. Le montant de la redevance française, par ailleurs l’un des plus faibles d’Europe, pourrait ainsi être réévalué à compter de 2009, en liaison avec la réflexion en cours sur les objectifs et les moyens du service public de l’audiovisuel et les modifications des contrats d’objectifs et de moyens qu’elle pourrait induire. L’indexation sur l’inflation serait une décision raisonnable, les coûts de production et de diffusion de la télévision augmentant plus fortement que l’indice des prix à la consommation.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 # M. Jean-Marie Binetruy s’est interrogé sur la démarche du Rapporteur spécial, lequel propose à la commission des Finances de faire l’inverse de ce qu’a tout récemment décidé la commission des Affaires culturelles.
 
@@ -3216,7 +3096,6 @@ Relevant que la confusion avec les impôts locaux était tout aussi problématiq
 Répondant à une question de M. Jean-Marie Binetruy, le Président Didier Migaud a indiqué que l’amendement ne changeait rien à la situation des contribuables non imposables et simplifiait les règles d’imposition pour nos concitoyens.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 M. Patrice Martin-Lalande, Rapporteur spécial, a expliqué que l’amendement remettait en cause la réforme de la collecte, qui résultait des travaux de la mission d’évaluation et de contrôle (MEC) comme de la mise en œuvre de différents rapports. Les vertus de cette réforme sont nombreuses : économie importante sur les coûts de collecte, suppression du service de la redevance, possibilité de paiement mensualisé… Certes, des progrès peuvent être faits dans la présentation. Mais les deux avis d’imposition distinguent déjà très clairement, sur deux pages différentes, la ressource affectée aux sociétés de l’audiovisuel public de la taxe recouvrée au profit des collectivités territoriales. L’envoi de 22 millions de plis a déjà un coût, qu’il ne s’agit pas de multiplier.
 
@@ -3376,7 +3255,6 @@ Sans modification.
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 <!-- tableau id=p130-t105 pages=130 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -3398,7 +3276,6 @@ Sans modification.
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 ##### Texte en vigueur
 
@@ -3435,7 +3312,6 @@ A bis.– Dans le e bis du II, les mots : « et de certificats d’obtention vé
 ##### (Amendement n° II-235)
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 ##### Texte en vigueur
 
@@ -3458,7 +3334,6 @@ Les dispositions du présent article s'appliquent sur option annuelle de l'entre
 Lorsque l'option, après avoir été exercée, n'est plus exercée au titre d'une ou de plusieurs années, le crédit d'impôt de l'année au titre de laquelle l'option est exercée à nouveau est calculé dans les mêmes conditions que si l'option avait été renouvelée continûment.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 ##### Texte en vigueur
 
@@ -3493,7 +3368,6 @@ IV, IV bis, IV ter, V (Dispositions périmées).
 VI.– Un décret fixe les conditions d'application du présent article. Il en adapte les dispositions aux cas d'exercices de durée inégale ou ne coïncidant pas avec l'année civile.
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 ##### Texte en vigueur
 
@@ -3528,7 +3402,6 @@ Les dispositions de l'article 199 ter B s'appliquent au crédit d'impôt imputab
 ………………………………………….
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 ##### Texte en vigueur
 
@@ -3569,7 +3442,6 @@ III.– Sans modification.
 Un décret en Conseil d'État précise les conditions d'application du présent 3º .…………………………………………
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 <!-- tableau id=p136-t097 pages=136 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -3587,7 +3459,6 @@ Un décret en Conseil d'État précise les conditions d'application du présent 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 ##### Texte en vigueur
 
@@ -3624,7 +3495,6 @@ Une entreprise est qualifiée de jeune entreprise innovante réalisant des proje
 « b. ou, elle est dirigée ou détenue directement à hauteur de 25 % au moins par un étudiant, par une personne titulaire depuis moins de cinq ans d’un diplôme conférant le grade de master ou d’un doctorat, ou par une personne affectée à des activités d’enseignement et de recherche, et elle a pour activité principale la valorisation de travaux de recherche auxquels ce dirigeant ou cet associé a participé, au
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 <!-- tableau id=p138-t097 pages=138 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -3639,7 +3509,6 @@ Une entreprise est qualifiée de jeune entreprise innovante réalisant des proje
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 <!-- tableau id=p139-t097 pages=139 -->
 |  | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Propositions de la Commission |
@@ -3660,7 +3529,6 @@ Une entreprise est qualifiée de jeune entreprise innovante réalisant des proje
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 ##### Texte en vigueur
 
@@ -3699,7 +3567,6 @@ L’article 1518 bis du code général des impôts est complété par un zb. ain
 ##### (Amendement n° II-239)
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 ##### Texte en vigueur
 
@@ -3732,7 +3599,6 @@ Article 40 septies (nouveau) Le deuxième alinéa de l’article L. 2333-92 du c
 ##### (Amendement n° II-241)
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 ##### Texte en vigueur
 
@@ -3789,7 +3655,6 @@ E.– I.– Il est institué une taxe pour le développement des industries des 
 3° Décolletage ;
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 ##### Texte en vigueur
 
@@ -3824,7 +3689,6 @@ Constituent des fabricants au sens de l'alinéa précédent les entreprises qui,
 a) Soit en lui fournissant les matières premières ;
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 <!-- tableau id=p144-t097 pages=144 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi |  | Propositions de la Commission |  |
@@ -3856,7 +3720,6 @@ a) Soit en lui fournissant les matières premières ;
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 ##### Texte en vigueur
 
@@ -3885,7 +3748,6 @@ IV.– Les pertes de recettes pour les organismes de sécurité sociale sont com
 ##### (Amendement n° II-171)
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 ##### Texte en vigueur
 
@@ -3922,7 +3784,6 @@ IV.– Le tarif de la taxe par passager applicable sur chaque aérodrome est com
 Les aérodromes sont répartis en trois classes en fonction du nombre d'unités de trafic embarquées ou débarquées au cours de la dernière année civile connue sur l'aérodrome ou le système aéroportuaire dont il dépend au sens du m de l'article 2 du règlement (CEE) nº 2408/92 du Conseil, du 23 juillet 1992, concernant l'accès des transporteurs aériens communautaires aux liaisons aériennes intra-communautaires.
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 <!-- tableau id=p147-t097 pages=147 -->
 | Classe | Texte en vigueur › ___ › Nombre d’unités de trafic de l’aérodrome ou de système portuaire | Texte en vigueur › ___ › Nombre d’unités de trafic de l’aérodrome ou de système portuaire | Texte du projet de loi › ___ | Propositions de la Commission › ___ |
@@ -3953,7 +3814,6 @@ Le tarif défini pour le fret et le courrier s'applique au tonnage total déclar
 Les entreprises de transport aérien déclarent chaque mois, sur un imprimé fourni par l'administration de l’aviation civile, le nombre de passagers
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 <!-- tableau id=p148-t097 pages=148 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -3975,7 +3835,6 @@ Les entreprises de transport aérien déclarent chaque mois, sur un imprimé fou
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 ##### Texte en vigueur
 
@@ -4026,7 +3885,6 @@ Chaque demande de validation d'une attestation d'accueil donne lieu à la percep
 Dans l’article L. 211-8 du code de l’entrée et du séjour des étrangers et du droit d’asile, le montant : « 30 euros » est remplacé par le montant : « 45 euros ».
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 ##### Texte en vigueur
 
@@ -4073,7 +3931,6 @@ La désignation d'un pôle de compétitivité peut être assortie de la désigna
 Un décret en Conseil d'État fixe les modalités d'application de ces dispositions.
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 <!-- tableau id=p151-t097 pages=151 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -4094,7 +3951,6 @@ Un décret en Conseil d'État fixe les modalités d'application de ces dispositi
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 ##### Texte en vigueur
 
@@ -4137,7 +3993,6 @@ V.– L'exonération prévue au I est applicable au plus jusqu'au dernier jour d
 « V.─ L’exonération prévue au I est applicable au plus jusqu’au dernier jour de la septième année suivant celle de la création de l’entreprise. Toutefois, si au cours d’une année l’entreprise ne satisfait plus à l’une des conditions requises pour bénéficier du dispositif relatif aux jeunes entreprises innovantes réalisant des projets de recherche et de développement et fixées par l’article 44 sexies OA du code général des impôts, elle perd le bénéfice de l’exonération prévue au I pour l’année considérée et pour les années suivantes tant qu’elle ne satisfait pas à l’ensemble de ces conditions.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 <!-- tableau id=p153-t097 pages=153 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -4157,7 +4012,6 @@ V.– L'exonération prévue au I est applicable au plus jusqu'au dernier jour d
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 ##### Texte en vigueur
 
@@ -4200,7 +4054,6 @@ TITRE PREMIER
 « Un décret en Conseil d’État fixe les modalités d’application du présent article. Il précise notamment la nature des biens pris en compte, les règles relatives à la nature et au montant des dégâts éligibles aux aides du fonds et aux critères d’attribution de ces aides ainsi que les différents taux de subvention applicables. »
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 <!-- tableau id=p155-t097 pages=155 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -4221,7 +4074,6 @@ TITRE PREMIER
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 <!-- tableau id=p156-t097 pages=156 -->
 | Texte en vigueur |  |  | Texte du projet de loi | Propositions de la Commission |
@@ -4250,7 +4102,6 @@ TITRE PREMIER
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 <!-- tableau id=p157-t097 pages=157 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -4274,7 +4125,6 @@ TITRE PREMIER
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 ##### Texte en vigueur
 
@@ -4306,7 +4156,6 @@ L'allocation de parent isolé est attribuée sous réserve des traités et accor
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 <!-- tableau id=p159-t097 pages=159-160 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -4342,10 +4191,8 @@ L'allocation de parent isolé est attribuée sous réserve des traités et accor
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 ##### Texte en vigueur
 
@@ -4370,7 +4217,6 @@ Lorsqu’une personne bénéficiaire de l'allocation aux adultes handicapés fai
 Lorsque l'allocation aux adultes handicapés est versée en complément de la rémunération garantie visée à l'article L. 243-4 du code de l'action sociale et des familles, le cumul de cet avantage avec la rémunération garantie mentionnée ci-dessus est limité à des montants fixés par décret qui varient notamment selon que le bénéficiaire est marié ou vit maritalement ou est lié par un pacte civil de solidarité et a une ou plusieurs personnes à charge. Ces montants varient en fonction du salaire minimum de croissance prévu à l'article L. 141-4 du code du travail.
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 ##### Texte en vigueur
 
@@ -4407,7 +4253,6 @@ L’article 302 bis ZE du code général des impôts est ainsi modifié :
 ##### (Amendement n° II-90 rect.)
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 ##### Texte en vigueur
 
@@ -4454,7 +4299,6 @@ Toutefois, les dispositions de l’article L. 981-6 du code du travail continuen
 L'exonération applicable aux contrats et actions mentionnés au premier alinéa est applicable aux gains et rémunérations tels que définis à l'article L. 242-1 du code de la sécurité
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 ##### Texte en vigueur
 
@@ -4481,7 +4325,6 @@ Le bénéfice des présentes dispositions ne peut être cumulé avec celui d'une
 Il est subordonné au respect par l'employeur des obligations mises à sa charge par le présent chapitre. Un décret en Conseil d'État fixe les conditions dans lesquelles le bénéfice de l'exonération peut être retiré en cas de manquement à ces obligations.
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 <!-- tableau id=p165-t097 pages=165 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -4502,7 +4345,6 @@ Il est subordonné au respect par l'employeur des obligations mises à sa charge
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 ##### Texte en vigueur
 
@@ -4535,7 +4377,6 @@ Le bénéfice de ces dispositions ne peut se cumuler pour une même aide à domi
 II.– Les particuliers et personnes morales qui ont passé un contrat conforme aux articles L. 442-1 et L. 444-3 du code de l'action sociale et des familles pour l'accueil par des particuliers à leur domicile, à titre onéreux, de personnes mentionnées aux
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 ##### Texte en vigueur
 
@@ -4558,7 +4399,6 @@ Un décret détermine les modalités d'application de l'exonération prévue par
 - les informations et pièces que les associations, les centres communaux et intercommunaux d'action sociale et les organismes visés au précédent alinéa doivent produire auprès des organismes chargés du recouvrement des cotisations de sécurité sociale du régime général ;
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 ##### Texte en vigueur
 
@@ -4591,7 +4431,6 @@ II.– Le même III bis de l’article précité est abrogé à compter du 1er j
 « III ter.– Les rémunérations des salariés qui, employés par des personnes agréées dans les conditions fixées à l’article L. 129-1 du code du travail, assurent une activité mentionnée à cet article, sont exonérées
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 <!-- tableau id=p169-t097 pages=169-173 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -4656,10 +4495,8 @@ II.– Le même III bis de l’article précité est abrogé à compter du 1er j
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 <!-- p. 174 -->
-<!-- entete-page: — 174 — -->
 
 <!-- tableau id=p174-t097 pages=174 -->
 | Texte en vigueur | Texte du projet de loi |  | Propositions de la Commission |
@@ -4682,7 +4519,6 @@ II.– Le même III bis de l’article précité est abrogé à compter du 1er j
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 <!-- tableau id=p175-t097 pages=175 -->
 | Texte en vigueur |  |  | Texte du projet de loi | Propositions de la Commission |
@@ -4706,7 +4542,6 @@ II.– Le même III bis de l’article précité est abrogé à compter du 1er j
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 <!-- tableau id=p176-t097 pages=176 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la Commission |
@@ -4725,7 +4560,6 @@ II.– Le même III bis de l’article précité est abrogé à compter du 1er j
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 ##### Texte en vigueur
 
@@ -4764,7 +4598,6 @@ III. – L’article 4 est ainsi modifié :
 ##### du Gouvernement)
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 ##### Texte en vigueur
 
@@ -4789,7 +4622,6 @@ II. – La perte de recettes pour les sociétés et l’établissement public vi
 ##### (Amendement n° II-23)
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 ### ANNEXE
 
@@ -4828,7 +4660,6 @@ Le soutien de l'État n'est accordé que si les conditions suivantes sont réuni
 \3. le salarié n'a pas travaillé chez l'employeur dans les douze mois précédant cette embauche, sauf s'il était titulaire d'un contrat de travail à durée déterminée ou d'un contrat de travail temporaire.
 
 <!-- p. 180 -->
-<!-- entete-page: — 180 — -->
 
 Article L. 322-4-6-2
 
@@ -4859,7 +4690,6 @@ Le contrat jeune en entreprise donne lieu :
 \2. à l'attribution d'une aide de l'Etat dans les conditions prévues à la sous-section 3.
 
 <!-- p. 181 -->
-<!-- entete-page: — 181 — -->
 
 Article L. 5134-55
 
@@ -4892,7 +4722,6 @@ L'aide de l'État peut être cumulée avec les réductions et les allégements d
 Elle ne peut être cumulée avec une autre aide à l'emploi attribuée par l'État. Toutefois, les employeurs embauchant des jeunes en contrat de professionnalisation à durée indéterminée peuvent bénéficier de cette aide.
 
 <!-- p. 182 -->
-<!-- entete-page: — 182 — -->
 
 Article L. 5134-60
 
@@ -4925,7 +4754,6 @@ Article L. 5134-64
 Sous réserve des dispositions de l'article L. 5134-63, un décret en Conseil d'État détermine les autres conditions d'application de la présente section.
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 ### Article 53 du projet de loi :
 
@@ -4954,7 +4782,6 @@ Un décret précise les modalités de calcul de l'exonération pour les salarié
 \2. dont le contrat de travail est suspendu avec maintien de tout ou partie de la rémunération.
 
 <!-- p. 184 -->
-<!-- entete-page: — 184 — -->
 
 Article L. 6325-21
 
@@ -4983,7 +4810,6 @@ Article L. 5121-6
 Afin d'assurer le remplacement d'un ou plusieurs salariés, du conjoint collaborateur ou du conjoint associé mentionné à l'article L. 121-4 du code de commerce en formation, l'État accorde aux entreprises de moins de cinquante salariés une aide calculée sur la base du salaire minimum de croissance pour chaque personne recrutée dans ce but ou mise à leur disposition par des entreprises de travail temporaire ou des groupements d'employeurs.
 
 <!-- p. 185 -->
-<!-- entete-page: — 185 — -->
 
 ### Article 57 du projet de loi :
 
@@ -5010,7 +4836,6 @@ Les dispositions du présent article seront applicables à l'entrée en vigueur 
 Pour l'application du présent article, les organismes gestionnaires visés à l'article L. 351-21 reçoivent des organismes visés à l'article L. 262-30 du code de l'action sociale et des familles les informations nominatives nécessaires et mettent en oeuvre des traitements automatisés de ces informations, dans les conditions prévues par la loi nº 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés.
 
 <!-- p. 186 -->
-<!-- entete-page: — 186 — -->
 
 Article L. 5423-18
 
@@ -5043,7 +4868,6 @@ Article L. 5423-23
 Un décret détermine le montant de l'allocation équivalent retraite à taux plein.
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->
 
 # ÉTAT B (1)
 
@@ -5070,7 +4894,6 @@ PROPOSITIONS DE LA COMMISSION
 (1) Voir pages 131 à 135 du projet de loi.
 
 <!-- p. 188 -->
-<!-- entete-page: — 188 — -->
 
 ##### Mission Recherche et enseignement supérieur
 
@@ -5087,7 +4910,6 @@ PROPOSITIONS DE LA COMMISSION
 - Mission Ville et Logement – Logement Amendement n° II-225 (Rapport spécial de M. François Scellier, annexe n° 47)
 
 <!-- p. 189 -->
-<!-- entete-page: — 189 — -->
 
 ##### CRÉDITS DU BUDGET GÉNÉRAL ADOPTÉS PAR LA COMMISSION DES FINANCES (1)
 
@@ -5159,7 +4981,6 @@ PROPOSITIONS DE LA COMMISSION
 (1) Les modifications apparaissent sur fond grisé.
 
 <!-- p. 190 -->
-<!-- entete-page: — 190 — -->
 
 <!-- tableau id=p190-t071 pages=190-191 -->
 |  | AE Titre 2 | Total AE | CP Titre 2 | Total CP |
@@ -5287,10 +5108,8 @@ PROPOSITIONS DE LA COMMISSION
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: — 191 — -->
 
 <!-- p. 192 -->
-<!-- entete-page: — 192 — -->
 
 # ÉTAT C (1)
 
@@ -5307,7 +5126,6 @@ PROPOSITIONS DE LA COMMISSION
 (1) Voir pages 137 et 138 du projet de loi.
 
 <!-- p. 193 -->
-<!-- entete-page: — 193 — -->
 
 <!-- tableau id=p193-t103 pages=193 -->
 - **Titre** : CRÉDITS DES BUDGETS ANNEXES ADOPTÉS PAR LA COMMISSION DES FINANCES (1)
@@ -5329,7 +5147,6 @@ PROPOSITIONS DE LA COMMISSION
 (1) Les modifications apparaissent sur fond grisé.
 
 <!-- p. 194 -->
-<!-- entete-page: — 194 — -->
 
 # ÉTAT D (1)
 
@@ -5352,7 +5169,6 @@ Sans modification.
 (1) Voir pages 139 à 141 du projet de loi.
 
 <!-- p. 195 -->
-<!-- entete-page: — 195 — -->
 
 # ÉTAT E (1)
 
@@ -5375,7 +5191,6 @@ Sans modification.
 (1) Voir pages 143 et 144 du projet de loi.
 
 <!-- p. 196 -->
-<!-- entete-page: — 196 — -->
 
 ### AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION
 
@@ -5414,7 +5229,6 @@ Elle est cependant indispensable à la réalisation de l'objectif 11, visant à 
 Par ailleurs, l'effort en direction du tourisme social n'est pas économiquement vain et les transferts demandés ne sont donc pas illégitimes. Les structures du tourisme associatif représentent en effet près de 20 % du parc d’hébergement collectif touristique français, et notamment 46,5 % des villages de vacances et 55,8 % de leur capacité; ont un poids économique et social important dans leurs territoires d'implantation et répondent, en sus de leurs activités touristiques, à toutes sortes de besoins sociaux tels que la restauration scolaire, les haltes garderies, ou la fourniture de repas aux personnes âgées, maintenant ainsi l’activité de certaines zones menacées de déclin.
 
 <!-- p. 197 -->
-<!-- entete-page: — 197 — -->
 
 Elles emploient plus de 12.000 salariés permanents et environ 60.000 saisonniers et génèrent un chiffre d’affaires de 1,5 milliard d’euros. Loin d'être une charge pour la collectivité, elles sont donc génératrices de richesse. Selon le rapport spécial de 2007, elles ont en 2004 contribué pour 38,2 millions d’euros d’impôts et taxes, dont 9,4 millions d’euros de taxe professionnelle et plus de 10 millions d’euros de taxe sur les salaires et ont versé 119,4 millions d’euros de charges sociales patronales, soit au total 157,6 millions d’euros. À l’inverse, les aides publiques qu’elles ont reçues, aides à l’emploi et aides à la pierre, se sont élevées pour la même année à 23,1 millions d’euros, presque sept fois moins. Une étude, validée par ODIT-France en 2005, a mesuré l’apport des villages de vacances à l’économie locale: 15 emplois directs équivalents temps plein en moyenne par village de vacances, et des retombées économiques pour les communes d’implantation variant de 90 euros à 30 euros par vacancier et par semaine.
 
@@ -5447,7 +5261,6 @@ Le présent amendement entend attirer l’attention du Gouvernement sur la néce
 En effet, le projet annuel de performances du programme Coordination du travail Gouvernemental indique expressément que l’action 4 Coordination sectorielle comprend les crédits de personnel (titre 2) de la DGAFP, pour un montant de 9 679 000 euros. Par ailleurs l’action 10 Soutien de ce programme comprend les dépenses logistiques (fonctionnement courant, immobilier, informatique, automobiles, …) de tous les services du Premier ministre. Le programme Fonction publique, qui était jusqu’à l’an dernier rattaché à la mission Direction de l’action du Gouvernement et placé sous l’autorité du ministre de la Fonction publique, est cette année rattaché à la mission Gestion des finances publiques et des ressources humaines et placé sous l’autorité du ministre du Budget, des comptes publics et de la fonction publique. Ce dernier programme ne comprend que les crédits d’intervention mis à la disposition de la DGAFP en matière de formation et d’action sociale.
 
 <!-- p. 198 -->
-<!-- entete-page: — 198 — -->
 
 Cette situation est contraire à l’esprit et à la lettre de la LOLF, qui veut que les missions et programmes permettent de présenter les politiques publiques à coût complet. Cela a déjà été regretté dans les trois précédents rapports spéciaux présentés par M. Georges Tron, au nom de la commission des Finances (n° 2568 annexe 13 du 12 octobre 2005 et n° 1883 annexe 36 du 13 octobre 2004 et n° 3363 annexe 13 du 12 octobre 2006). La nomenclature proposée pour les services généraux du Premier ministre est encore tributaire d’une logique institutionnelle et administrative, qui ne répartit pas les moyens de personnel et de fonctionnement entre les différents programmes. Ces observations étaient reprises dans le rapport (n° 2161) de la MILOLF du 16 mars 2005, qui notait que «  le gestionnaire des crédits d’intervention ne sera donc pas concerné par la fongibilité des crédits. Cette présentation devra être revue car elle est contraire aux objectifs de la LOLF, qui consistent à suivre une politique publique à coût complet ; elle ne permet pas de disposer d’indicateurs de performance pertinents ». Ce dernier rapport rappelait que la Cour des comptes partage cette analyse.
 
@@ -5460,7 +5273,6 @@ Les services du Premier ministre pourront, dans un second temps, s’interroger 
 La gestion des ressources humaines de l’État accomplit chaque année des progrès remarquables, sous l’impulsion dynamique de la DGAFP. Le responsable du programme Fonction publique est, pour la première fois cette année, le Directeur général de l’administration et de la fonction publique. Il convient que ces progrès se traduisent aussi dans la qualité des informations budgétaires fournies au Parlement.
 
 <!-- p. 199 -->
-<!-- entete-page: — 199 — -->
 
 ### Mission Gestion des finances publiques et des ressources humaines
 
@@ -5518,7 +5330,6 @@ Le programme Gestion fiscale et financière de l’État et du secteur public lo
 Cette demande supplémentaire se porte sur l’action Soutien de ce programme et plus particulièrement sur la sous action Soutien autre que Copernic. Cette sous-action aurait en 2008 des besoins de crédits supplémentaires de plus de 175 millions d’euros en autorisations d’engagement et de 107 millions d’euros en crédits de paiement.
 
 <!-- p. 200 -->
-<!-- entete-page: — 200 — -->
 
 D’une part, l’augmentation de ces besoins n’est nullement justifiée dans le projet annuel de performance dont l’examen a été confié à votre Rapporteur spécial. Il se pourrait qu’une partie de celle-ci soit imputable aux loyers budgétaires sans que cela soit explicitement annoncé. On observera que si la totalité de cette augmentation était imputable aux loyers budgétaires, la demande supplémentaire serait identique en autorisation d’engagement comme en crédit de paiement. Par ailleurs, ce programme pourrait bénéficier d’un important et dérogatoire report de crédits de paiement qui viendront s’ajouter à cette augmentation.
 
@@ -5554,7 +5365,6 @@ Cet amendement de suppression des crédits, limité à l’augmentation constat�
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: — 201 — -->
 
 EXPOSÉ SOMMAIRE
 
@@ -5599,7 +5409,6 @@ En conséquence, pour rendre sincère le budget de la Présidence et éviter des
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: — 202 — -->
 
 EXPOSÉ SOMMAIRE
 
@@ -5622,7 +5431,6 @@ Toutefois, cette évolution juridique n’aurait pas pour effet d’accroître l
 Une économie de 10.000 euros en moyenne pourrait être réalisée par emploi, car ce dernier ne mobiliserait plus sur la subvention de l’État que 50 000 euros en moyenne par an au lieu de 60 000. C’est pourquoi il est proposé de réduire la subvention pour charges de service public au titre du programme Recherches scientifiques et technologiques pluridisciplinaires et au titre du programme Recherche dans le domaine de la gestion des milieux et des ressources.
 
 <!-- p. 203 -->
-<!-- entete-page: — 203 — -->
 
 ##### Amendement présenté par M. Michel Bouvard :
 
@@ -5660,7 +5468,6 @@ Si depuis 2003 les établissements ont investis pour remplir les objectifs fixé
 L’objet principal de l’amendement est donc d'apurer cette dette et d'éviter qu'elle ne s'accroisse, afin de permettre à ces écoles de disposer des moyens à la hauteur de leurs efforts et de l'ambition affichée par l'État.
 
 <!-- p. 204 -->
-<!-- entete-page: — 204 — -->
 
 Les économies correspondantes sont prévues sur les crédits d’intervention par transferts aux autres collectivités des actions 2 et 3 du programme 192, Recherche industrielle, dont les crédits de paiement sont passés d’une consommation de 29 millions à une demande de 89 en 2007 et 82 dans le projet de loi de finances actuel.
 
@@ -5699,7 +5506,6 @@ Avant le dernier alinéa de l’article 193 du code général des impôts sont i
 « I.– Les déductions ou réductions de l’impôt sur le revenu et du revenu imposable, autres que celle résultant du quotient familial mentionné à l’article 194 du code général des impôts, ne peuvent avoir pour effet de réduire l’impôt de plus de 80 % par rapport à son montant hors application de ces déductions ou réductions.
 
 <!-- p. 205 -->
-<!-- entete-page: — 205 — -->
 
 « II.– Les dispositions du I ne s’appliquent pas aux contribuables dont le revenu imposable n’excède pas le seuil de la deuxième tranche du barème de l’impôt sur le revenu, soit 11 198 €, figurant au 1 du I de l’article 197 du code général des impôts.
 
@@ -5730,7 +5536,6 @@ Avant le dernier alinéa de l’article 193 du code général des impôts sont i
 « II.– Ces dispositions s’appliquent aux avantage procurés par les réductions et crédits d’impôt sur le revenu au titre des dépenses payées, des investissements réalisés ou des aides accordées à compter du 1er janvier 2008. »
 
 <!-- p. 206 -->
-<!-- entete-page: — 206 — -->
 
 ##### Amendement présenté par M. Didier Migaud :
 
@@ -5779,7 +5584,6 @@ I.– Après le A du I, insérer un A bis ainsi rédigé :
 II.– Compléter cet article par un alinéa ainsi rédigé :
 
 <!-- p. 207 -->
-<!-- entete-page: — 207 — -->
 
 « VII.– Les pertes de recettes pour l’État sont compensées à due concurrence par l’institution d’une taxe additionnelle aux droits visés aux articles 575 et 575A du code général des impôts. »
 
@@ -5810,7 +5614,6 @@ I.– Après le troisième alinéa de cet article, insérer un alinéa ainsi ré
 « – et dont le capital ou les droits de vote ne sont pas détenus à hauteur de 25 % ou plus par une ou plusieurs entreprises ne répondant pas aux conditions prévues au a ou par des entreprises répondant aux conditions prévues au a mais dont le capital ou les droits de vote sont détenus à hauteur de 25 % ou plus par une ou plusieurs entreprises. Cette condition doit être remplie de manière continue au titre de cet exercice. Pour apprécier le respect de cette condition, le pourcentage de capital détenu par des sociétés de capital-risque, des fonds communs de placement à risques, des sociétés de développement régional, des sociétés financières d'innovation et des sociétés unipersonnelles d'investissement à risque dans l'entreprise n'est pas pris en compte, à la condition qu'il n'existe pas de lien de dépendance au sens des a et b du 12 de l'article 39 entre cette entreprise et ces dernières sociétés ou ces fonds. Pour les sociétés membres d'un groupe, la condition tenant à la composition du capital doit être remplie par la société mère du groupe. »
 
 <!-- p. 208 -->
-<!-- entete-page: — 208 — -->
 
 ##### Amendement présenté par M. Daniel Garrigue :
 
@@ -5851,7 +5654,6 @@ I.– Après l’alinéa 14 de cet article, insérer un IV bis ainsi rédigé :
 « e bis. Les frais de défense de brevets, marques, dessins et modèles; droits d’auteur et droits voisins. »
 
 <!-- p. 209 -->
-<!-- entete-page: — 209 — -->
 
 II.– Compléter cet article par un alinéa ainsi rédigé :
 
@@ -5896,7 +5698,6 @@ I.– Après l’article 39 octies F du code général des impôts, il est insé
 « Cette déduction doit être utilisée dans les cinq années qui suivent celle de sa réalisation pour l'acquisition et la création d'immobilisations amortissables strictement nécessaires à l'activité.
 
 <!-- p. 210 -->
-<!-- entete-page: — 210 — -->
 
 « La base d'amortissement de l'acquisition ou de la création d'immobilisations amortissables doit être réduite à due concurrence.
 
@@ -5933,7 +5734,6 @@ I.– Dans la première phrase de l’article 1679 A du code général des impô
 II.– La perte de recettes pour les organismes de sécurité sociale est compensée, à due concurrence, par la création d’une taxe additionnelle aux droits visés aux articles 575 et 575 A du code général des impôts.
 
 <!-- p. 211 -->
-<!-- entete-page: — 211 — -->
 
 Amendement présenté par MM. Jérôme Cahuzac, Dominique Baert, Jean Launay, Jean-Louis Idiart, Michel Sapin, Henri Emmanuelli, Jean-Louis Dumont, Thierry Carcenac, Alain Claeys, Alain Cacheux, Pierre Bourguignon, Gérard Bapt, Jean-Pierre Balligand, David Habib, Michel Vergnier, Pierre-Alain Muet, Henri Nayrou, Alain Rodet, Gaëtan Gorce, Mme Sylvie Andrieux, MM. Michel Pajon, Patrick Lemasle, Pascal Terrasse, Philippe Martin et les autres membres du groupe socialiste, radical, citoyen et divers gauche :
 
@@ -5972,7 +5772,6 @@ I.– L’article 1460 du code général des impôts est complété par un 9° a
 II.– La perte de recettes pour les collectivités territoriales est compensée, à due concurrence, par la majoration du prélèvement sur les recettes de l’État au titre de la compensation d’exonérations relatives à la fiscalité locale et, corrélativement pour l’État, par la création d’une taxe additionnelle aux droits visés aux articles 575 et 575 A du code général des impôts.
 
 <!-- p. 212 -->
-<!-- entete-page: — 212 — -->
 
 Amendement présenté par MM. Henri Nayrou, Jérôme Cahuzac, Jean-Louis Idiart, Michel Sapin, Henri Emmanuelli, Jean-Louis Dumont, Thierry Carcenac, Alain Claeys, Alain Cacheux, Dominique Baert, Jean Launay, Pierre Bourguignon, Gérard Bapt, Jean-Pierre Balligand, David Habib, Michel Vergnier, Pierre-Alain Muet, Alain Rodet, Gaëtan Gorce, Mme Sylvie Andrieux, MM. Michel Pajon, Patrick Lemasle, Pascal Terrasse, Philippe Martin, et les autres membres du groupe socialiste, radical, citoyen et divers gauche :
 
@@ -6007,7 +5806,6 @@ II.– Compléter cet article par un alinéa ainsi rédigé :
 « Les pertes de recettes pour l’État sont compensées, à due concurrence, par le relèvement du taux de la cotisation minimale de taxe professionnelle prévue à l’article 1647 E du code général des impôts. »
 
 <!-- p. 213 -->
-<!-- entete-page: — 213 — -->
 
 Amendement présenté par MM. Jérôme Cahuzac, Jean-Louis Idiart, Michel Sapin, Henri Emmanuelli, Jean-Louis Dumont, Thierry Carcenac, Alain Claeys, Dominique Baert, Jean Launay, Pierre Bourguignon, Gérard Bapt, Jean-Pierre Balligand, David Habib, Michel Vergnier, Pierre-Alain Muet, Henri Nayrou, Gaëtan Gorce, Mme Sylvie Andrieux, MM. Michel Pajon, Philippe Martin et les autres membres du groupe socialiste, radical, citoyen et divers gauche :
 
@@ -6042,7 +5840,6 @@ I.– À l’article 1391 du code général des impôts, il est inséré un alin
 II.– La perte de recettes pour les collectivités territoriales est compensée, à due concurrence, par la majoration du prélèvement sur les recettes de l’État au titre de la compensation d’exonérations relatives à la fiscalité locale et, corrélativement pour l’État, par la création d’une taxe additionnelle aux droits visés aux articles 575 et 575 A du code général des impôts.
 
 <!-- p. 214 -->
-<!-- entete-page: — 214 — -->
 
 ##### Amendement présenté par M. Michel Bouvard :
 
@@ -6085,7 +5882,6 @@ Après l'article 1519 A du code général des impôts, sont insérés une divisi
 « Son montant est fixé chaque année en loi de finances, après consultation du comité des finances locales mentionné à l'article 1211–1 du code général des collectivités territoriales.
 
 <!-- p. 215 -->
-<!-- entete-page: — 215 — -->
 
 « Le produit de cette redevance est affecté aux collectivités territoriales et à leurs groupements compétents en matière d'élimination des déchets. Il est réparti selon les modalités propres à la répartition de la dotation définie à l'article L. 2334–1 du code général des collectivités territoriales. »
 
@@ -6122,7 +5918,6 @@ Après l'article 1519 A du code général des impôts, sont insérés une divisi
 « Un décret en Conseil d'État détermine les modalités d'application, de calcul et de recouvrement de cette redevance.
 
 <!-- p. 216 -->
-<!-- entete-page: — 216 — -->
 
 « Son montant est fixé chaque année en loi de finances, après consultation du comité des finances locales mentionné à l'article 1211-1 du code général des collectivités territoriales.
 
@@ -6157,7 +5952,6 @@ I.– Au II de l’article 1641 du code général des impôts, les taux : « 5,4
 II.– La perte de recettes résultant de l’application de cette disposition est compensée, à due concurrence, par l’institution d’une taxe additionnelle aux droits visés aux articles 575 et 575 A du code général des impôts.
 
 <!-- p. 217 -->
-<!-- entete-page: — 217 — -->
 
 Amendement présenté par MM. Jean-Pierre Balligand, Thierry Carcenac, Henri Nayrou, Jérôme Cahuzac, Jean-Louis Idiart, Michel Sapin, Henri Emmanuelli, Jean-Louis Dumont, Alain Claeys, Alain Cacheux, Dominique Baert, Jean Launay, Pierre Bourguignon, Gérard Bapt, David Habib, Michel Vergnier, Pierre-Alain Muet, Alain Rodet, Gaëtan Gorce, Mme Sylvie Andrieux, MM. Michel Pajon, Patrick Lemasle, Pascal Terrasse, Philippe Martin et les autres membres du groupe socialiste, radical, citoyen et divers gauche :
 
@@ -6190,7 +5984,6 @@ I.– Après l'article 1650 du code général des impôts est inséré un articl
 « 2.– Les commissaires ainsi que leurs suppléants en nombre égal sont désignés selon les mêmes conditions et durées que celles prévues aux 2 et 3 de l'article 1650. La liste des représentants pouvant être désignés est arrêtée par l'organe délibérant de l'établissement public de coopération intercommunale sur proposition des communes membres de l'établissement public de coopération intercommunale.
 
 <!-- p. 218 -->
-<!-- entete-page: — 218 — -->
 
 « 3.– La commission a pour objectif d'assurer un meilleur pilotage de l'action publique fiscale sur le territoire de l'établissement public de coopération intercommunale, dans l'intérêt commun de l'État, des collectivités territoriales et de leurs groupements à fiscalité propre. À cette fin, elle et ses membres sont soumis au secret fiscal attaché aux données qu'ils ont à connaître. Elle peut être consultée par l'EPCI, ses communes membres et les services de l'État pour les sujets ayant un lien direct avec la fiscalité locale. Lors de sa création, l'organe délibérant de l'établissement public de coopération Intercommunale fixe l'étendu de sa mission en fonction des contraintes locales.
 
@@ -6219,7 +6012,6 @@ V.– À l'article 1653 du même code, après les mots : « commission communale
 VI.– À l'article 1510 du même code, après les mots : « d'accord avec la commission communale » sont insérés les mots : « selon les propositions formulées par la commission communautaire des impôts directs lorsque celle-ci a été instituée par l'organe délibérant de l'établissement public de coopération intercommunale avec la mission prévue au 4 de l'article 1650 bis ».
 
 <!-- p. 219 -->
-<!-- entete-page: — 219 — -->
 
 VI.– À l'article 1511 du même code, après les mots : « dûment autorisé par le conseil municipal, », sont insérés les mots : « le président de la commission communautaire des impôts directs, dûment autorisé par la commission, si l'organe délibérant de l'établissement public de coopération intercommunale a opté pour le 4 de l'article 1650 bis, ».
 
@@ -6256,7 +6048,6 @@ Insérer un article ainsi rédigé :
 Le Gouvernement présentera au Parlement un rapport d'ici au 30 juin 2008 visant à évaluer la pertinence en termes de faisabilité, d'impact et d'euro-compatibilité  d'une modification des conditions de déductibilité de la TVA pour les produits à forte valeur ajoutée en main d'oeuvre, provenant de pays en dehors de l'Union européenne, ayant un fort différentiel de régimes de protection sociale.
 
 <!-- p. 220 -->
-<!-- entete-page: — 220 — -->
 
 ##### Amendement présenté par MM. Jean-Pierre Brard et Jean-Claude Sandrier :
 
@@ -6299,7 +6090,6 @@ Insérer un article ainsi rédigé :
 Au deuxième alinéa de l’article 302 bis ZB du code général des impôts, les mots : « 6,86 euros » sont remplacés par les mots : « 9,20 euros ».
 
 <!-- p. 221 -->
-<!-- entete-page: — 221 — -->
 
 ##### Amendement présenté par MM. Charles de Courson, Nicolas Perruchot, Philippe Vigier et les autres membres du groupe Nouveau Centre :
 
@@ -6340,7 +6130,6 @@ Insérer un article ainsi rédigé :
 Au deuxième alinéa de l’article R. 122-27 du code de la voirie routière, le chiffre : « 0,3 » est remplacé par le chiffre : « 0,5 ».
 
 <!-- p. 222 -->
-<!-- entete-page: — 222 — -->
 
 Amendement présenté par MM. Jérôme Cahuzac, Jean-Louis Idiart, Michel Sapin, Henri Emmanuelli, Jean-Louis Dumont, Thierry Carcenac, Alain Claeys, Dominique Baert, Jean Launay, Pierre Bourguignon, Gérard Bapt, Jean-Pierre Balligand, David Habib, Michel Vergnier, Pierre-Alain Muet, Henri Nayrou, Gaëtan Gorce, Mme Sylvie Andrieux, MM. Michel Pajon, Philippe Martin et les autres membres du groupe socialiste, radical, citoyen et divers gauche :
 
@@ -6355,7 +6144,6 @@ Insérer un article ainsi rédigé :
 Le montant de la redevance domaniale est majoré de 100 millions d’euros.
 
 <!-- p. 223 -->
-<!-- entete-page: — 223 — -->
 
 ### Mission Recherche et enseignement supérieur
 
@@ -6396,7 +6184,6 @@ Insérer un article ainsi rédigé :
 La première phrase du deuxième alinéa de l’article L. 2334-2 du code général des collectivités territoriales est complétée par les mots : « et, pour les communes de moins de 10 000 habitants, d’un habitant pour dix étudiants inscrits dans un centre universitaire situé dans la commune. »
 
 <!-- p. 224 -->
-<!-- entete-page: — 224 — -->
 
 ##### Amendement présenté par M. Michel Bouvard :
 
@@ -6433,7 +6220,6 @@ Insérer un article ainsi rédigé :
 I.– Compléter le I de l'article L. 2334-7-3 du code général des collectivités territoriales par les mots : « ou comme la dotation forfaitaire de la commune si la revalorisation de cette dernière s'avère moins forte ».
 
 <!-- p. 225 -->
-<!-- entete-page: — 225 — -->
 
 II.– Compléter le II de l'article L. 2334-7-3 du code général des collectivités territoriales par les mots : « ou comme la dotation d'intercommunalité de l’EPCI si la revalorisation de cette dernière s'avère moins forte ».
 
@@ -6470,7 +6256,6 @@ Insérer un article ainsi rédigé :
 I.– Dans le deuxième alinéa du I de l'article L. 5211-30 du code général des collectivités territoriales, le millésime : « 2003 » est remplacé par le millésime : « 2008 », et les mots : « dotation forfaitaire prévue à l'article L. 2334-7 » sont remplacés par les mots : « dotation globale de fonctionnement ».
 
 <!-- p. 226 -->
-<!-- entete-page: — 226 — -->
 
 II.– La perte de recettes résultant pour l’État de l’application de cette disposition est compensée, à due concurrence, par l’institution d’une taxe additionnelle aux droits visés aux articles 575 et 575 A du code général des impôts.
 
@@ -6507,7 +6292,6 @@ Insérer un article ainsi rédigé :
 En Guadeloupe, Guyane, Martinique et à Saint-Martin, la dotation globale de fonctionnement des communes et du département est majorée pour tenir compte des conséquences de l’immigration sur les infrastructures scolaires et sanitaires.
 
 <!-- p. 227 -->
-<!-- entete-page: — 227 — -->
 
 ### Mission Solidarité, intégration et égalité des chances
 
@@ -6552,7 +6336,6 @@ L’article 10 de la loi n° 2004-804 du 9 août 2004 pour le soutien à la cons
 2° Dans les cinquième, sixième et septième alinéas du même I, les mots : « Pour la période du 1er janvier au 31 décembre 2007 » sont remplacés par les mots : « Pour la période du 1er janvier au 31 décembre 2008 » ;
 
 <!-- p. 228 -->
-<!-- entete-page: — 228 — -->
 
 3° Dans le II, les mots : « du 1er juillet 2004 au 31 décembre 2007 » sont remplacés par les mots : « du 1er juillet 2004 au 31 décembre 2008. »
 
@@ -6581,7 +6364,6 @@ Les deuxième à dernier alinéas du 5° de l’article 1605 bis du code génér
 « L’avis d’imposition de la redevance audiovisuelle est émis avec celui de l’impôt sur le revenu. »
 
 <!-- p. 229 -->
-<!-- entete-page: — 229 — -->
 
 ### SYNTHÈSE DES MODIFICATIONS DE CRÉDITS APPORTÉES PAR LA COMMISSION DES FINANCES AU PROJET DE LOI DE FINANCES POUR 2008
 
@@ -6598,7 +6380,6 @@ Les deuxième à dernier alinéas du 5° de l’article 1605 bis du code génér
 # Les modifications les plus significatives apportées aux articles rattachés sont également signalées.
 
 <!-- p. 230 -->
-<!-- entete-page: — 230 — -->
 
 <!-- tableau id=p230-t090 pages=230 -->
 - **Titre** : MODIFICATIONS DES CRÉDITS ET DES ARTICLES RATTACHÉS
@@ -6618,7 +6399,6 @@ Les deuxième à dernier alinéas du 5° de l’article 1605 bis du code génér
 (1) Le cas échéant, les programmes sont indiqués en italique.
 
 <!-- p. 231 -->
-<!-- entete-page: — 231 — -->
 
 <!-- tableau id=p231-t083 pages=231 -->
 | Date › 30 oct. | Mission › Enseignement scolaire Sport, jeunesse et vie associative Anciens combattants, mémoire et liens avec la Nation Outre-mer Remboursements et dégrèvements Sécurité sanitaire | Montant › [9,6] – [38] – – – | Motivation › Trois redéploiements au profit de l’enseignement technique agricole Art. additionnel étendant à la vidéo à la demande la contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions sportives Redéploiement au profit d’une revalorisation de la retraite du combattant |
@@ -6644,7 +6424,6 @@ Les deuxième à dernier alinéas du 5° de l’article 1605 bis du code génér
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: — 232 — -->
 
 <!-- tableau id=p232-t083 pages=232 -->
 | Date › 8 nov. | Mission › Recherche et enseignement supérieur Ville et logement | Montant › [73,4 AE 57,4 CP] [15] | - Motivation ›<br>- Redéploiement de 30 M€ de crédits du Fonds de compétitivité des entreprises au profit de la recherche dans le domaine de l’énergie<br>- Redéploiement de 5 M€ de crédits du Fonds de compétitivité des entreprises au profit des établissements privés d’enseignement supérieur<br>- Redéploiement de 5 M€ de crédits de l’École des mines au profit des Instituts universitaires de technologie<br>- Redéploiement de 2,4 M€ de crédits du programme Recherche industrielle au profit des établissements privés d’enseignement supérieur agricole<br>- Redéploiement de 11 M€ de crédits dédiés à la politique immobilière de l’enseignement supérieur au profit du logement étudiant<br>- Transfert de 20 M€ d’AE et de 4 M€ de CP de crédits dédiés au logement étudiant du programme Formations supérieures et recherche universitaire vers le programme Vie étudiante<br>- Réduction des crédits de personnel du programme Développement et amélioration de l’offre de logement et majoration des crédits alloués aux centres d’hébergement et de réinsertion sociale<br>- Art. additionnel (Gvt) prorogeant le délai de réalisation d’aires d’accueil des gens du voyage par les communes et les EPCI |

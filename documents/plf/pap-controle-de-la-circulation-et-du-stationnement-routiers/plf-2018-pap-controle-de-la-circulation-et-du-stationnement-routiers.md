@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Contrôle de la circulation et du stationnement routiers
 
@@ -102,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 #### CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLF 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -121,14 +118,12 @@ Loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, article 48.
 Créé par la loi de finances, le compte d’affectation spéciale (CAS) « Contrôle de la circulation et du stationnement routiers » est composé des dépenses contribuant aux structures et aux dispositifs de la sécurité routière, à la modernisation de ses applications, au financement de certains équipements des collectivités territoriales et au désendettement de l’État. Les recettes du compte sont le produit des amendes perçues par la voie de systèmes automatisés de contrôle-sanction, à l’exception des fractions de ce produit affectées à l’agence de financement des infrastructures de transport de France (AFITF) et du produit des amendes de police de la circulation et du stationnement routiers. En 2015, en raison de la hausse de la mortalité constatée pour la deuxième année consécutive, après plusieurs années de baisse, le Premier ministre a convoqué un comité interministériel de la sécurité routière (CISR). Lors de sa réunion du 2 octobre 2015, le CISR a décidé d’un plan d’actions ambitieux (22 mesures fortes complétées par 33 mesures complémentaires essentiellement structurelles et d’organisation) comprenant notamment une refonte de la stratégie radar, le renforcement de la lutte contre les conduites addictives et les comportements dangereux, la protection des usagers vulnérables (cyclistes, deux-roues motorisées) mais également l’adaptation des outils à disposition de la sécurité routière aux nouvelles technologies. Ces mesures sont dans leur très grande majorité mise en œuvre ou en voie de l’être. En 2016, la mortalité routière est quasiment stable puisqu’elle n’augmente que de 0,5 % par rapport à l’année 2015. L’évolution de la mortalité routière entre 2010 et 2016 est en baisse de  -12,9 %, soit 515 vies épargnées en 2016 par rapport à 2010, année de référence, pour l’objectif fixé de moins de 2 000 personnes tuées à l’horizon 2020. Afin de conforter les mesures décidées en 2015 et de donner la feuille de route en matière de sécurité routière pour les prochaines années un nouveau CISR présidé par le Premier ministre se tiendra à l’automne 2017. Au sein du compte d’affectation spéciale (CAS) « Contrôle de la circulation et du stationnement routiers », le programme 751 « Structures et dispositifs de sécurité routière » participe à la lutte contre l’insécurité routière en contribuant à réduire le nombre de personnes tuées ou blessées sur les routes. Ce programme finance notamment le système de contrôle automatisé (radars) et l’agence nationale de traitement automatisé des infractions (ANTAI). Les radars automatiques luttent contre la vitesse excessive ou inadaptée, premier vecteur de mortalité. Conformément aux orientations définies par le CISR du 2 octobre 2015, le parc de radars automatiques sera constitué de 4 700 équipements à la fin de l’année 2018. La nouvelle stratégie a pour objectif de moderniser les fonctionnalités des radars, d’augmenter le nombre de zones sécurisées par des dispositifs de contrôle automatisé, en installant notamment des radars « leurres », mais également en développant le nombre de radars autonomes déplaçables et en optimisant l’utilisation des radars embarqués dans des véhicules banalisés en confiant leur conduite à des prestataires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 Contrôle de la circulation et du stationnement routiers PRÉSENTATION DU COMPTE Mission 9 -->
 
 L’agence nationale de traitement automatisé des infractions (ANTAI) gère le traitement des avis de contraventions, en particulier du contrôle automatisé. Le nombre d’infractions, relevé par les radars automatiques, est passé de 20,3 millions en 2015 à 25,6 millions en 2016, soit une hausse de 26,5 %. Cette hausse du nombre d’infractions est liée essentiellement au déploiement des radars-fixes en double sens, aux radars autonomes, à la hausse du nombre de voitures radars et à la poursuite des partenariats avec les pays de l’Union Européenne, qui permettent la poursuite transfrontalière des conducteurs ressortissants de l’Union en infraction sur le territoire français. Le programme 751 finance également le système de gestion des points du permis de conduire (envoi de lettres de retrait et de restitution de points) et les dépenses relatives à la maintenance du fichier national du permis de conduire ainsi qu’à son évolution.
 
 Le programme 753 contribue à la modernisation de la chaîne de traitement des infractions par la généralisation du procès-verbal électronique (PVe). Cette modernisation vise à substituer le carnet de souches par des outils numériques individuels de type tablette ou ordiphone. Début 2017, la police et la gendarmerie nationales disposaient de 12 722 outils nomades de verbalisation ayant transmis au moins un message d’infraction au cours des 12 derniers mois. D’ici début 2018, ces outils seront remplacés par des équipements plus performants dans le cadre du projet de mobilité NEO (Nouvel Equipement Opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (ordiphone et tablettes), pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi applicatifs intégreront le logiciel PVe en lieu et place des outils numériques individuels. Ce nouvel équipement favorisera l’exécution du service en tout temps et en tout lieu, en offrant plus de mobilité aux agents et davantage de proximité avec les citoyens. Le déploiement du dispositif PVe s’effectue également auprès des collectivités territoriales volontaires. Un fonds d’amorçage aide financièrement les collectivités territoriales à se doter d’équipements numériques, permettant de se connecter à PVe. L’ANTAI est chargée de développer cette application, de financer l’achat du matériel ainsi que du déploiement du PVe. A partir du 1er janvier 2018, la loi de modernisation de l’action publique et d’affirmation des métropoles (MAPTAM) prévoit la décentralisation et la dépénalisation du stationnement payant. Dans le cadre de cette réforme, les collectivités pourront recourir à la prestation de l’ANTAI pour l’édition et l’envoi des avis de paiement du forfait de post stationnement. Enfin, le programme 754 contribue à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières et le programme 755 contribue au désendettement de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLF 2018 -->
 
 # AF Radars AF hors radars + AFM
 
@@ -187,7 +182,6 @@ et crédits P 753 75 M€
 ### Périmètre du CAS : 1 337,1 M€
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Contrôle de la circulation et du stationnement routiers Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -213,7 +207,6 @@ et crédits P 753 75 M€
 (+: excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2018 -->
 
 #### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -256,7 +249,6 @@ Ces recettes prévisionnelles sont stables par rapport à 2017 et s’expliquent
 - une augmentation des amendes forfaitaires majorées (+15 %), qui s’explique par la forte augmentation des avis de contraventions issues du contrôle automatisé et du procès-verbal électronique en 2017.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 Contrôle de la circulation et du stationnement routiers RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -281,7 +273,6 @@ Ces recettes prévisionnelles sont stables par rapport à 2017 et s’expliquent
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -304,7 +295,6 @@ Ces recettes prévisionnelles sont stables par rapport à 2017 et s’expliquent
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 751 -->
 
 # Structures et dispositifs de sécurité routière
 
@@ -322,7 +312,6 @@ Ces recettes prévisionnelles sont stables par rapport à 2017 et s’expliquent
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Structures et dispositifs de sécurité routière Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -351,7 +340,6 @@ La hausse de la mortalité constatée en 2014 et 2015 a conduit le Premier minis
 Dans ce cadre rénové, le parc de radars automatiques sera constitué d’environ 4 700 équipements fin 2018, conformément aux engagements pris lors du CISR.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Structures et dispositifs de sécurité routière Programme n° 751 17 -->
 
 40 itinéraires de contrôles par panneaux leurres seront réalisés fin 2017, 200 en 2018, et 300 en moyenne ensuite chaque année afin d’atteindre 1 000 itinéraires correspondant à 10 000 emplacements de contrôles. Sur ces itinéraires, les conducteurs seront dissuadés de pratiquer des vitesses supérieures à la limite autorisée par l’incertitude du positionnement du radar (radar autonome déplacé régulièrement, voiture radar dans le flux de la circulation).
 
@@ -374,7 +362,6 @@ En 2018, l'ANTAI poursuivra sa trajectoire de modernisation de son système d'in
 Le système de retrait et de reconstitution de points, indexé sur la gravité des infractions commises, permet aux conducteurs contrevenants de mesurer les conséquences de leurs comportements et des risques qu’ils prennent au volant. L’intérêt pédagogique de ce dispositif reste conditionné par la pertinence des informations effectivement délivrées aux conducteurs poursuivis. À ce titre, le code de la route (articles R 223-3 et s.) prévoit l’envoi de différents types de courriers destinés à assurer la meilleure information possible de chaque titulaire du permis de conduire quant au nombre de points affectés à son dossier.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 En 2017, une procédure en ligne, prévue par l'article 15 de la loi du 16 février 2015 relative à la modernisation et à la simplification du droit et des procédures dans les domaines de la justice et des affaires intérieures, a été développée pour permettre aux conducteurs volontaires d’obtenir, sur leur demande, communication par voie électronique de leurs soldes de points ou les courriers les informant des décisions de retrait ou d'ajout de points. Elle sera mise en service après publication de l'arrêté créant le traitement soumis préalablement à l'avis de la Commission nationale de l'informatique et des libertés (CNIL).
 
@@ -405,7 +392,6 @@ Le programme 751 se décline ainsi en quatre actions :
 #### INDICATEUR 2.1 Nombre total de lettres de restitution et de retrait de points
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Structures et dispositifs de sécurité routière Programme n° 751 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -430,7 +416,6 @@ Source des données : Observatoire national interministériel de la sécurité r
 Les prévisions et la cible tiennent compte de l’effet sur les comportements des usagers de la route du déploiement des radars mobiles de nouvelle génération. L’évolution de l’indicateur depuis 2009 est la suivante :
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 #### INDICATEUR 1.2 Taux de transformation des messages d’infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention
 
@@ -468,7 +453,6 @@ Pourcentage relatif aux immatriculations étrangères (indicateur 1.2.2) Au 31 d
 Lors du démarrage des échanges avec un nouveau pays, il est procédé à une reprise partielle des infractions, en général des 6 mois précédents. S'agissant du calcul du ratio, les messages d'infraction d’un nouveau pays entrant sont pris en compte pour l’année complète, même si les avis de contravention envoyés pour ce même pays ne concernent qu’une partie de l’année.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Structures et dispositifs de sécurité routière Programme n° 751 21 -->
 
 <!-- tableau id=p021-t114 pages=21 -->
 | Etats membres de l’Union européenne (uniquement pour le contrôle automatisé) |
@@ -529,7 +513,6 @@ En 2017, le taux de disponibilité moyen des radars est légèrement inférieur 
 Pour 2018, la cible de disponibilité des radars est fixée à 93 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 #### OBJECTIF N° 2
 
@@ -555,7 +538,6 @@ Source des données : ministère de l’intérieur – délégation à la sécur
 La politique conduite par les pouvoirs publics en matière de sécurité routière a pour objectif une amélioration du comportement des conducteurs en renforçant notamment le parc de radars. Dans ce cadre, il est prévu que le nombre de lettres (restitution et retrait de points) adressées aux contrevenants augmente.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -586,7 +568,6 @@ La politique conduite par les pouvoirs publics en matière de sécurité routiè
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 #### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -615,7 +596,6 @@ La politique conduite par les pouvoirs publics en matière de sécurité routiè
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 25 -->
 
 <!-- tableau id=p025-t237 pages=25 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -633,7 +613,6 @@ La politique conduite par les pouvoirs publics en matière de sécurité routiè
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -665,7 +644,6 @@ La politique conduite par les pouvoirs publics en matière de sécurité routiè
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 27 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -700,7 +678,6 @@ La politique conduite par les pouvoirs publics en matière de sécurité routiè
 Les restes à payer concernent principalement les dépenses de maintenance, de déploiement et de pilotage des dispositifs.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -750,7 +727,6 @@ La dotation demandée pour 2018 doit permettre de financer les dépenses liées 
 - au pilotage des dispositifs de contrôle : suivi du bon déroulement des déploiements et de la maintenance des dispositifs de contrôle.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 29 -->
 
 <!-- tableau id=p029-t156 pages=29 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -803,7 +779,6 @@ Les premières cabines leurres multifonctions qualifiées et déployées à la f
 300 itinéraires de contrôles par panneaux leurres seront déployés en 2018.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Le parc de radars autonomes sera porté à 310 équipements fin 2018.
 
@@ -850,7 +825,6 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 31 -->
 
 ACTION N° 02 26,6 %
 
@@ -894,7 +868,6 @@ La subvention pour charges de service public de 67 M€ versée à l’ANTAI en 
 La dotation en fonds propres de 15 M€ permettra à l’ANTAI d’assurer la maintenance évolutive de ses applications informatiques (cœur CNT, Minos, WinOMP, Télépaiement) afin d’y intégrer de nouvelles fonctions, d’en améliorer le fonctionnement ou de prendre en compte de nouvelles dispositions législatives ou réglementaires.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 03 5,2 %
 
@@ -938,7 +911,6 @@ Depuis la LFI 2013, le programme 751 participe aux frais de fonctionnement que s
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 33 -->
 
 ACTION N° 04 10,3 %
 
@@ -984,7 +956,6 @@ En 2018, les crédits de cette action ont pour objet de financer :
 Envoi de lettres de notification de points Le montant des dépenses destinées à l’éditique (matérielle ou numérique) et l’affranchissement des lettres de retrait et de restitution de points, est évalué à 17,5 M€ pour 2018. Les besoins pour 2018 se fondent sur la nécessité d’éditer et d’expédier par voie postale ou par voie dématérialisée, dans le cadre d’une convention pluriannuelle avec l’Imprimerie nationale, 22 millions de lettres, compte tenu des conséquences que devrait avoir l’augmentation du parc de radars sur le nombre d’infractions constatées (soit 11,25 millions de lettres de retrait de points et 10,75 millions de lettres de restitution de points). Ces prévisions intègrent la communication par voie dématérialisée des lettres à hauteur de 10%. Ces dépenses seront exécutées sur le titre 3.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Fonctionnement du bureau national des droits à conduire (ex service du Fichier national des permis de conduire) Au titre de 2018, il est prévu de consacrer 0,1 M€ en AE et CP aux dépenses de fonctionnement du bureau national des droits à conduire. Ces dépenses seront exécutées sur le titre 3.
 
@@ -1003,7 +974,6 @@ Le fonctionnement et la modernisation du SNPC nécessitent en 2018 les dépenses
 - les dépenses d’assistance à maîtrise d’ouvrage : 2 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 753 -->
 
 # Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
@@ -1022,7 +992,6 @@ Le fonctionnement et la modernisation du SNPC nécessitent en 2018 les dépenses
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1043,7 +1012,6 @@ A ce titre, l’ANTAI a signé une convention pluriannuelle de partenariat 2017-
 Le déploiement du dispositif PVe s’effectue également auprès des collectivités territoriales volontaires. Fin 2016, 3 164 communes utilisaient ainsi ce dispositif (en hausse de 22,4 %par rapport à 2015) dont la totalité des villes de plus de 100 000 habitants et 95 % des villes de 50 000 à 100 000 habitants. Parmi ces collectivités territoriales, la grande majorité ont fait le choix de mettre des terminaux de verbalisation à la disposition des agents verbalisateurs. Ainsi, 2 500 collectivités ont doté 25 000 agents de près de 14 000 PDA. Dans ce cadre, de nouveaux équipements modernes de type smartphone sont progressivement déployés et permettent, par exemple, le contrôle du paiement du stationnement par géolocalisation et la lecture automatique des immatriculations de véhicules. Ce déploiement a notamment été rendu possible par le fonds d’amorçage mis en place par l’État pour inciter les collectivités territoriales à se doter d’une solution de verbalisation électronique et permettant le remboursement des équipements de verbalisation dans la limite de 50% de leur coût et à hauteur de 500 € par équipement.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 Contrôle et modernisation de la politique de la circulation et du PROJET ANNUEL DE PERFORMANCES stationnement routiers Programme n° 753 37 -->
 
 Au global, 23,81 millions de messages d’infraction issus des PVe ont ainsi été enregistrés en 2016 (État et collectivités territoriales), en augmentation de 11,1% par rapport à l’année 2015 (21,42 millions). Suivant la même évolution, 22,21 millions d’avis de contraventions ont été envoyés, soit une augmentation de 11,2 % par rapport à l’année 2015.
 
@@ -1062,7 +1030,6 @@ Enfin, l’utilisation du PVe devrait encore pouvoir se développer au cours des
 #### INDICATEUR 1.1 Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1101,7 +1068,6 @@ La cible prévue pour 2018 est reconduite pour 2020, soit une cible égale à 96
 Une cible de 100% ne peut être poursuivie dans la mesure où le taux demeure tributaire de la saisie initiale des données effectuées lors de la verbalisation ainsi que des retours d'informations des fichiers d'immatriculation interrogés.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES stationnement routiers Programme n° 753 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1126,7 +1092,6 @@ Une cible de 100% ne peut être poursuivie dans la mesure où le taux demeure tr
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 #### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1149,7 +1114,6 @@ Une cible de 100% ne peut être poursuivie dans la mesure où le taux demeure tr
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES stationnement routiers Programme n° 753 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1164,7 +1128,6 @@ Une cible de 100% ne peut être poursuivie dans la mesure où le taux demeure tr
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1193,7 +1156,6 @@ Une cible de 100% ne peut être poursuivie dans la mesure où le taux demeure tr
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 43 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1226,7 +1188,6 @@ Une cible de 100% ne peut être poursuivie dans la mesure où le taux demeure tr
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1274,7 +1235,6 @@ La dotation en fonds propres de 1 M€ permettra de financer les évolutions log
 En 2018, l’ANTAI bénéficiera au total d’un financement de l’État de 108,2 M€, en tenant compte de la dotation versée par le programme 751 « Structures et dispositifs de sécurité routière » (82 M€) et de celle au titre du programme 753 (26,2 M€). Ces subventions seront probablement complétées par un prélèvement sur le fonds de roulement de l’Agence.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 45 -->
 
 <!-- tableau id=p045-t127 pages=45 -->
 - **Titre** : OPÉRATEURS
@@ -1317,7 +1277,6 @@ La LFI 2017 a porté le plafond d’emplois à 34 ETPT afin de renforcer la capa
 Le PLF 2018 prévoit de fixer le plafond d’emplois à 41 ETPT pour permettre à l’ANTAI d’assurer les nouvelles missions qui lui sont confiées dans le cadre de la loi de modernisation de la justice du XXI e siècle. Parmi ces 41 ETPT, 3 ont été autorisés dès la gestion 2017 et doivent donc être consolidés en PLF 2018 afin de préparer l’impact de la forfaitisation des délits sur la chaîne de traitement.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p046-t150 pages=46 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1338,7 +1297,6 @@ Le PLF 2018 prévoit de fixer le plafond d’emplois à 41 ETPT pour permettre �
 Rappel du schéma d’emplois 2018 en ETP +7
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 47 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1381,7 +1339,6 @@ L’achèvement du déploiement des outils de verbalisation électronique auprè
 - 2 562 communes de moins de 10 000 habitants.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2018 -->
 
 Pour l’année 2016, 23,81 millions de messages d’infraction issus des PVe ont été enregistrés (État et collectivités territoriales), en augmentation de 11,1% par rapport à l’année 2015 (21,42 millions). De la même façon, 22,21 millions d’avis de contraventions ont été envoyés, soit une augmentation de 11,2 % par rapport à l’année 2015.
 
@@ -1406,7 +1363,6 @@ De la même façon, l’agence poursuit un objectif de développement du contrô
 Le rapport annuel d’activité portant sur l’exercice 2016 a été adopté quant à lui par le conseil d’administration le 5 mai 2017. Il a permis de mettre en exergue les nombreux changements intervenus avec le renouvellement des principaux marchés de l’agence dans le cadre du CNT4, le développement des services en ligne et le lancement des travaux préparatoires à la mise en œuvre de la réforme du stationnement payant.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 49 -->
 
 <!-- tableau id=p049-t172 pages=49 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1447,7 +1403,6 @@ Le budget 2018 comprend une dotation en fonds propres de 1 M€ sur le P753 pour
 En 2017, les recettes se composent de la subvention pour charges de service public (SCSP) de l’État (92,2M€), de la dotation en fonds propres (16 M€) ainsi que de ressources propres (1,3 M€) en contrepartie de prestations de services pour le compte notamment de la SNCF et de la RATP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p050-t130 pages=50 -->
 - **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
@@ -1496,7 +1451,6 @@ Cette destination, qui représente 56 % des dépenses totales du budget, corresp
 Les dépenses de contrôle automatisé et de procès-verbal électronique recouvrent quatre prestations distinctes : l’éditique, l’affranchissement, le traitement du retour courrier et l’identification des plaques (uniquement pour le contrôle automatisé).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 51 -->
 
 Les autres dépenses concernent des prestations transverses (dépenses de pilotage, d’exploitation, d’évolution de l’application et d’archivage) et des dépenses de transporteur correspondant aux envois des lettres de relance pour le compte de la SNCF.
 
@@ -1551,7 +1505,6 @@ Elle reprend l’ensemble des dépenses liées aux deux bâtiments de Rennes : l
 Cette destination intègre des dépenses d’immobilier (loyers et charges, taxes, assurances et fluides), d’entretien du bâtiment (prestations de maintenance multitechnique et multiservice) et de sécurité bâtimentaire.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2018 -->
 
 #### La destination « Pilotage-support » (6,6 M€)
 
@@ -1592,7 +1545,6 @@ La LFI 2017 a porté le plafond d’emplois à 34 ETPT afin de renforcer la capa
 Le PLF 2018 prévoit de fixer le plafond d’emplois à 41 ETPT pour permettre à l’ANTAI d’assurer les nouvelles missions qui lui sont confiées dans le cadre de la loi de modernisation de la justice du XXI e siècle. Parmi ces 41 ETPT, 3 ont été autorisés dès la gestion 2017 et doivent donc être consolidés en PLF 2018 afin de préparer l’impact de la forfaitisation des délits sur la chaîne de traitement.
 
 <!-- p. 53 -->
-<!-- entete-page: PROGRAMME 754 -->
 
 # Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
@@ -1609,7 +1561,6 @@ Le PLF 2018 prévoit de fixer le plafond d’emplois à 41 ETPT pour permettre �
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1628,7 +1579,6 @@ Le comité des finances locales répartit le produit des amendes entre les colle
 La mise en place d’une politique efficiente en matière de sécurité routière est ainsi obtenue grâce aux projets innovants liés aux infrastructures routières et aux modes de transports financés par un grand nombre de collectivités territoriales. Les communes, EPCI et départements sont libres de choisir les opérations en fonction des besoins prioritaires qu’ils identifient au plan local.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 l'amélioration des transports en commun, de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 55 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1653,7 +1603,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 #### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1676,7 +1625,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 l'amélioration des transports en commun, de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 57 -->
 
 <!-- tableau id=p057-t237 pages=57 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1689,7 +1637,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1703,7 +1650,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 59 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1739,7 +1685,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 Le programme 754 fonctionne selon une logique dans laquelle les crédits de paiement (CP) sont consommés au cours du même exercice que les autorisations d’engagement (AE) auxquelles ils se rattachent.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1771,7 +1716,6 @@ En 2018, les dépenses du programme 754, d’un montant de 516,6 M€, se décom
 Le montant de ces dépenses correspond au niveau estimé des recettes encaissées au titre des amendes de la police de la circulation (hors amendes forfaitaires du contrôle automatisé). Il tient compte de la baisse estimée des recettes au titre des amendes de stationnement payant à la suite de l’entrée en vigueur à compter du 1 er janvier 2018 de la décentralisation et de la dépénalisation des amendes de stationnement prévue par l’article 63 de la loi n° 2014-58 de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM).
 
 <!-- p. 61 -->
-<!-- entete-page: PROGRAMME 755 -->
 
 # Désendettement de l'État
 
@@ -1788,7 +1732,6 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Désendettement de l'État Programme n° 755 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1801,7 +1744,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 À compter de 2018, ce versement intègre également une fraction du produit des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et de sanction qui compense la perte de recettes pour l’État à la suite de la mise en œuvre de la décentralisation du stationnement payant en application de la loi du 27 janvier 2014 de modernisation de l’action publique territoriales et d’affirmation des métropoles.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 63 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1826,7 +1768,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Désendettement de l'État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 #### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1849,7 +1790,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 65 -->
 
 <!-- tableau id=p065-t237 pages=65 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1862,7 +1802,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1876,7 +1815,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Désendettement de l'État Programme n° 755 67 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1912,7 +1850,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 Le versement des crédits au budget général est réalisé en AE=CP. Il n’y a donc aucun engagement antérieur qui n’aurait pas été couvert par des paiements.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 #### JUSTIFICATION PAR ACTION
 

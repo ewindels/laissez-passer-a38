@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Stat’ur n°66 - Septembre 2026 -->
 
 # Septembre 2026 - N°66
 
@@ -106,7 +105,6 @@ Au niveau national, l’emploi diminue éga­ lement (- 0,3 %).
 Source : Urssaf, Dares (effectifs intérimaires)
 
 <!-- p. 2 -->
-<!-- entete-page: Stat’ur n°66 - Septembre 2026 -->
 
 13  % 12  % 11  % 10  % 9  %
 
@@ -233,7 +231,6 @@ La masse salariale cumulée sur les quatre derniers trimestres hors prime de la 
 Sur un an, la croissance du Salaire moyen par tête (SMPT) est de 1,6 %, soit une augmentation légèrement inférieure à celle observée au plan national (+ 1,7 %). Le SMPT mensuel franci­ lien s’établit à 3 977 € brut.
 
 <!-- p. 3 -->
-<!-- entete-page: Stat’ur n°66 - Septembre 2026 -->
 
 <!-- tableau id=p003-t089 pages=3 -->
 - **Titre** : TABLEAU 2 : Évolution de l’emploi salarié par secteur détaillé d’activité
@@ -285,7 +282,6 @@ Sur un an, la croissance du Salaire moyen par tête (SMPT) est de 1,6 %, soit un
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- entete-page: Stat’ur n°66 - Septembre 2026 -->
 
 <!-- tableau id=p004-t072 pages=4 -->
 | 2026 T2 |  | 2026 T2 › Emploi (en milliers) | 2026 T2 › SMPT (en €uros) |

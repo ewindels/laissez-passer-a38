@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -93,7 +92,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -108,7 +106,6 @@ a) tout produit des cessions par l’État de titres, parts ou droits de sociét
 a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État ; b) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ; c) les achats et souscriptions de titres, parts ou droits de sociétés ; d) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1° (recettes) ainsi qu’aux b) et au c) du 2° (dépenses).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -140,7 +137,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -177,7 +173,6 @@ Le Directeur général de l’Agence des participations de l’État (APE) est r
 #### 6. Les versements du budget général.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### Équilibre et synthèse des opérations du compte en 2009 :
 
@@ -216,7 +211,6 @@ Dans sa note sur l’exécution du budget 2008, la Cour des Comptes souligne que
 L’écart de 9,4 M€ entre réalisation et prévision s’explique par la ré-imputation de ces intérêts sur le budget général.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 11 -->
 
 Ligne 5 :
 
@@ -227,7 +221,6 @@ Ligne 6 :
 Dans le cadre du Plan de relance de l’économie, la première loi de finances rectificative pour 2009 a prévu une ouverture crédits de 3 Md€ supplémentaires sur le CAS « Participations financières de l’État » par un versement du budget général à partir du programme 316 : « Soutien exceptionnel à l’activité économique et à l’emploi ». Ces crédits sont destinés à la souscription de l’État à l’augmentation de capital de la société anonyme Fonds stratégique d’investissement (FSI). L’assemblée générale extraordinaire du FSI de février 2009 a décidé que le plafond de l’augmentation de capital serait de 6 Md€, le versement sur le CAS PFE s’est donc élevé à 2,940 Md€ (l’État est actionnaire à 49 % et la Caisse des Dépôts et Consignations à 51 %).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -251,7 +244,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -268,7 +260,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -287,7 +278,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 731
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 Opérations en capital intéressant les participations financières de l’État Programme n° 731 17 -->
 
 ### PROGRAMME 731
 
@@ -304,7 +294,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -335,7 +324,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -382,7 +370,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -421,7 +408,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -441,7 +427,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -470,7 +455,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 Opérations en capital intéressant les participations financières de l’État RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 731 23 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -497,7 +481,6 @@ Action n°04 (0,18%)
 Action n°05 (0,00%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -520,7 +503,6 @@ ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -555,7 +537,6 @@ Commentaires techniques
 Explication sur la construction de l’indicateur : le résultat net et les capitaux propres « part du groupe » (comptes combinés) sont ceux des entités qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (47 entités en 2005, 48 en 2006, 51 en 2007 et 55 en 2008). Une attention particulière doit être portée sur le fait que le périmètre de combinaison inclut des entités atypiques (ERAP, EPFR, CDF, EMC, SFTRF, RFF) entretenant des relations financières récurrentes avec l’Etat, dont les effets sur les comptes combinés peuvent rendre difficile la lecture de ce ratio et ses évolutions. La réalisation 2009 correspond aux données issues des comptes combinés 2008 présentés dans le rapport sur l’Etat actionnaire 2009. Le calcul de ce ratio sur l’exercice 2008 tient compte du changement de méthode de combinaison de l’entité Gaz de France suite à la fusion avec Suez. Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques), aux normes IFRS.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 1.3 : Marge opérationnelle
 
@@ -602,14 +583,12 @@ Commentaires techniques
 Explication sur la construction de l’indicateur : le résultat net est celui des entités qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (47 entités en 2005, 48 en 2006, 51 en 2007 et 55 en 2008) au cours d’un exercice N ; le dividende est celui versé à l’État en N+1 au titre de cet exercice après adoption par les organes sociaux. Une attention particulière doit être portée sur le fait que le périmètre de combinaison inclut des entités atypiques (ERAP, EPFR, CDF, EMC, SFTRF, RFF) entretenant des relations financières récurrentes avec l’Etat, dont les effets sur les comptes combinés peuvent rendre difficile la lecture du taux de distribution du dividende et ses évolutions. Par ailleurs, les dividendes reçus en N correspondent aux dividendes versés à l’Etat par les entités au titre de l’exercice comptable N-1 ainsi que les éventuels acomptes sur dividendes au titre de l’exercice comptable N, ce qui peut conduire à des évolutions ponctuelles lors du changement éventuel du mode de versement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 27 -->
 
 (1) La réalisation de l’année N comprend les dividendes versés à l’Etat par les entités au titre de l’exercice comptable N-1, les acomptes sur dividendes au titre de l’exercice comptable N versés par France Télécom et GDF Suez ainsi que les dividendes en actions perçus de France Télécom, EDF, GDF SUEZ et l’ERAP (pour un montant total de 2,2 Md€ en 2009). (2) La réalisation de l’année N comprend les dividendes versés à l’Etat par les entités au titre de l’exercice comptable N-1, les acomptes sur dividendes au titre de l’exercice comptable N versés par France Télécom et GDF Suez ainsi que les dividendes en actions perçus de France Télécom, EDF, GDF SUEZ et l’ERAP  (pour un montant total de 2,2 Md€ en 2009). Source des données : le résultat net est celui des comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques) aux normes IFRS ; les dividendes sont ceux qui sont imputés sur la ligne 2116 de recettes non fiscales (hors dividendes non économiques) et n’incluent pas les éventuels dividendes des entreprises financières (notamment SPPE). ANALYSE DES RÉSULTATS
 
 Indicateur 1.1 : Le taux de réalisation 2009 de la rentabilité opérationnelle des capitaux employés est très largement supérieur à la prévision PAP 2009 du fait de la reprise de la dépréciation des actifs de l’établissement public Réseau Ferré de France (+ 9Md€) suite à une renégociation des contrats de performance avec l’Etat. Indicateur 1.2 : Le taux de rentabilité financière des capitaux propres est meilleur qu’attendu. La reprise de la dépréciation des actifs de l’établissement public Réseau Ferré de France ainsi que la reprise de la dette de Charbonnages de France ont généré un gain sur le résultat net de 2,5 Md€. Indicateur 1.3 : L’augmentation de ce ratio s’explique, d’une part, par la reprise de la dépréciation des actifs de l’établissement public Réseau Ferré de France (+ 9Md€) suite à une renégociation des contrats de performance avec l’Etat et, d’autre part, par un chiffre d’affaires global quasi stable (148,3 Md€ en 2008 contre 151,5 Md€ en 2007). Indicateur 1.4 : La soutenabilité de l’endettement s’est dégradée passant de 4,8 en 2008 à 4,1 en 2009. Cette évolution s’explique par une augmentation de la dette nette, passant de 84,1 M€ en 2007 à 100,5 Md€ en 2008, suite à l’entrée de la SPPE dans le périmètre (endettement financier de 11 Md€) et du financement des grandes opérations stratégiques d’EDF (acquisition de Constellation et de British Energy). Indicateur 1.5 : La différence entre prévision et réalisation est essentiellement due à de moindres résultats par rapport aux prévisions pour Air France, La Poste, les ports autonomes, Renault, Safran et la SNCF.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### OBJECTIF n° 2 : Assurer le succès des opérations de cessions des participations financières
 
@@ -652,7 +631,6 @@ Source des données : Avis publiés par la Commission des participations et des 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 29 -->
 
 Commentaires techniques
 
@@ -671,7 +649,6 @@ Pour les indicateurs 2.1 et 2.2, les opérations qui rentrent dans la constructi
 - pour 2009 : aucune cession de n’a été effectuée en 2009.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -697,7 +674,6 @@ Pour les indicateurs 2.1 et 2.2, les opérations qui rentrent dans la constructi
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 <!-- tableau id=p031-t184 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -739,7 +715,6 @@ Pour les indicateurs 2.1 et 2.2, les opérations qui rentrent dans la constructi
 (1) Les 971 260 € correspondent à deux opérations initiées en 2008 et qui ont été réglées pour un montant total de 929 400 €  en 2009. (2) Le montant d’AE réellement consommés en 2009 est de 1 796 885 923 €. La différence de 41 860 € correspond à un reste engagé sur une opération 2008 qui a été clôturée en 2009 et qui techniquement a minoré la consommation des AE en 2009. (4) Compte tenu du 2 ci-dessus, le total des engagements réalisés au 31/12/2009 est de 1 797 857 183 €.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -777,7 +752,6 @@ Ces opérations intéressent principalement les entreprises suivantes :
 En application de l’article 86, paragraphe III de la loi n° 2009-258 du 5 mars 2009 relative à la communication audiovisuelle et au nouveau service public de la télévision, la totalité des actions de la société RFI a été transférée du seul fait de la loi par l’État à la Société Audiovisuel Extérieur de la France.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 - les Thermes Nationaux d’Aix-les-Bains (TNAB) auxquels une avance d’actionnaire de 1 M€ a été accordée en avril 2009. Cette avance a permis à l’établissement de mettre en oeuvre un plan de restructuration, rendu nécessaire par sa situation financière, et en vue de l’ouverture de capital qui devrait suivre le changement de statut de l’établissement public en société anonyme réalisé le 1er janvier 2010.
 
@@ -813,7 +787,6 @@ Les opérations intéressent principalement les entreprises suivantes :
 - SEMMARIS : 2ème phase de rachat d’actions débuté en 2008 afin de reconstituer la minorité de blocage de la société (184 K€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p034-t178 pages=34 -->
 - **Titre** : ACTION n° 04 : Autres investissements financiers de nature patrimoniale
@@ -843,7 +816,6 @@ Les opérations réalisées ont été les suivantes :
 Ces deux fonds sont gérés par CDC Entreprises qui est une société de gestion de la Caisse des dépôts et consignations.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 35 -->
 
 <!-- tableau id=p035-t190 pages=35 -->
 - **Titre** : ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
@@ -873,7 +845,6 @@ Un retrait d’engagement suite à la clôture d'un engagement juridique antéri
 # PROGRAMME 732
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 37 -->
 
 ### PROGRAMME 732
 
@@ -890,7 +861,6 @@ Un retrait d’engagement suite à la clôture d'un engagement juridique antéri
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -913,7 +883,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 ### INDICATEUR 1.2 Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -946,7 +915,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -973,7 +941,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 41 -->
 
 <!-- tableau id=p041-t236 pages=41 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -990,7 +957,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 (*) y.c. FDC et ADP
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1019,7 +985,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 Désendettement de l’État et d’établissements publics de l’État RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 732 43 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1033,7 +998,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1044,7 +1008,6 @@ Pilotage et acteurs : Le responsable du programme est le Directeur général de 
 ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 45 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1081,7 +1044,6 @@ Commentaires techniques
 Explications sur la construction de l’indicateur : l’indicateur donne l’impact sur la charge d’intérêt de l’État de l’affectation de recettes au désendettement de l’État, calculé en moyenne annuelle sur les cinq années qui suivent cette affectation. Par hypothèse, l’affectation des recettes au désendettement se traduit par une moindre émission de dette ou par des rachats. En raison d’effets de coupons courus, l’impact budgétaire d’une moindre émission de titres d’État de moyen ou long terme est quasiment nul la première année. Les hypothèses du Consensus Forecast et la courbe des taux forward sont utilisées pour actualiser les flux futurs et pour évaluer le taux de la dette qui prévaudra dans les années à venir. Sources des données : Bloomberg, Consensus Forecast et AFT.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1101,7 +1063,6 @@ Explications sur la construction de l’indicateur : l’indicateur donne l’im
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 47 -->
 
 <!-- tableau id=p047-t184 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1136,7 +1097,6 @@ Explications sur la construction de l’indicateur : l’indicateur donne l’im
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 

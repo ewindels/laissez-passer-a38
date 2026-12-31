@@ -74,7 +74,6 @@ La contradiction implique que toutes les constatations et appréciations ressort
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les vérifications sont confiées à des équipes d’experts et de
 
@@ -105,7 +104,6 @@ Ont été entendus :
 - en sa présentation, M. Briet, président de la formation interchambres chargée des travaux sur lesquels l’acte de certification est fondé et de la préparation du projet d’acte de certification ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 - en son rapport, M. Paul, rapporteur général, rapporteur du projet devant la chambre du conseil, assisté de MM. Belluteau, conseiller maître, Vareille, conseiller référendaire et Zérah, expert, rapporteurs devant la formation interchambres chargée de le préparer, et de M. Laboureix, conseiller maître, contre-rapporteur devant cette même formation ;
 
@@ -168,7 +166,6 @@ C’est dans ce contexte que le 5o de l’article 58 de la LOLF a confié à la 
 La certification est une opinion écrite et motivée que la Cour formule sous sa propre responsabilité. Elle consiste à collecter les éléments nécessaires à l’obtention d’une assurance raisonnable sur la conformité des comptes de l’État, dans tous leurs aspects significatifs, aux règles et principes comptables qui lui sont applicables.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Pour exprimer cette opinion, la Cour se fonde sur son jugement professionnel et se conforme aux modalités de présentation généralement applicables en matière d’audit d’états financiers, qui prévoient notamment qu’une certification assortie d’une ou plusieurs réserves, voire une impossibilité ou un refus de certifier, est formulée si des difficultés significatives – désaccords avec le producteur des comptes ou limitations dans l’étendue des vérifications – sont identifiées et non résolues à l’issue de l’audit.
 
@@ -203,7 +200,6 @@ Le compte général de l’État est accompagné d’un rapport de présentation
 Ces documents sont joints, avec le présent acte de certification, au projet de loi de règlement pour l’exercice écoulé. Ils contribuent à informer l’opinion et le Parlement sur le patrimoine et la situation financière de l’État.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le bilan1 dressé par la Cour de la tenue par l’État d’une comptabilité générale, dix ans après son entrée en vigueur, permet d’en mesurer les apports, notamment dans la connaissance de sa situation patrimoniale et la modernisation de ses services, en particulier financiers. Il montre aussi que d’importants progrès ont été réalisés grâce au dialogue soutenu entre la Cour et les administrations (cf. annexe no 2), mais aussi que l’utilisation des comptes – par le Gouvernement lui-même, par le Parlement comme par les autres parties prenantes – reste limitée.
 
@@ -270,7 +266,6 @@ L’effort prioritaire doit être porté aujourd’hui sur l’amélioration des
 \10. La justification insuffisante des choix qui conduisent à exclure ou retraiter certaines données de comptabilité budgétaire pour établir le tableau des flux de trésorerie (§ 69) : la documentation relative aux modalités d’élaboration du tableau a été complétée ; par ailleurs, les encaissements et décaissements relatifs aux impôts et taxes collectés par l’État pour le compte de tiers (78,1 Md€) sont désormais présentés de manière non compensée.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### Au titre de la réserve no 2 sur les comptes de 2014 relative au contrôle interne et à l’audit interne ministériels
 
@@ -289,7 +284,6 @@ L’effort prioritaire doit être porté aujourd’hui sur l’amélioration des
 \17. La fiabilité incertaine du processus relatif aux prêts accordés par l’État à certains États étrangers (§ 138) : les vérifications réalisées en 2015 ont permis de s’assurer que les données qui se rapportent à ces prêts font l’objet de contrôles suffisants de la part tant de la direction générale du Trésor que des différents gestionnaires mandatés par elle (Natixis, Banque de France et Agence française de développement).
 
 <!-- p. 19 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 19 -->
 
 \18. La proportion anormalement élevée d’encours immobiliers civils qui présentent une forte ancienneté (§ 147) : l’administration a examiné en 2015 ces encours et a procédé, le cas échéant, aux régularisations nécessaires pour la plus grande partie d’entre eux. Ceux qui subsistent encore fin 2015 concernent des travaux antérieurs au passage de la comptabilité générale dans Chorus ou à de multiples chantiers de faible importance ; leur apurement devrait être achevé au cours du prochain exercice.
 
@@ -302,7 +296,6 @@ L’effort prioritaire doit être porté aujourd’hui sur l’amélioration des
 \21. Le défaut de recensement et d’évaluation des engagements hors bilan pris par l’État en matière fiscale, notamment dans le cadre des mesures votées en loi de finances (§ 195 à 197) : l’examen en 2015 des documents annexés au projet de loi de finances a permis de conclure que toutes les obligations de l’État envers certains redevables qui présentent des enjeux financiers significatifs sont comptabilisées en engagements hors bilan.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### Au titre de la réserve no 4 sur les comptes de 2014 relative aux actifs et passifs du ministère de la défense
 
@@ -319,7 +312,6 @@ L’effort prioritaire doit être porté aujourd’hui sur l’amélioration des
 \26. L’incertitude qui pesait sur l’application de l’instruction no 13-0004 du 31 janvier 2013 modifiant les règles d’enregistrement, dans les comptes des établissements publics, des financements accordés à ces derniers par l’État ou par d’autres tiers (§ 275) : en 2015, l’administration a été en mesure de démontrer, s’agissant des entités pour lesquelles il n’était jusqu’à présent pas possible de se prononcer, soit la correcte application de l’instruction, soit l’absence d’incidence financière significative de sa non-application.
 
 <!-- p. 21 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 21 -->
 
 \27. L’absence de comptabilisation de passifs sociaux (congés, comptes épargne-temps) dans les comptes d’un nombre significatif d’entités contrôlées par l’État (§ 279) : les vérifications réalisées sur les comptes des entités concernées montrent que les corrections appropriées ont été comptabilisées et que le risque de non-comptabilisation n’est plus significatif fin 2015.
 
@@ -358,7 +350,6 @@ au 31 décembre 2015 de 2,8 Md€.
 [^2]: 2 Les vérifications menées sur les comptes de l’exercice 2015 ont abouti à de nombreuses demandes de corrections. L’incidence globale de celles qui n’ont pas été prises en compte figure ci-dessous. D’autres demandes de modification ont, en revanche, été prises en compte (cf. § 253).
 
 <!-- p. 25 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 25 -->
 
 #### 1 - Le système d’information financière
 
@@ -379,7 +370,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \42. Si la mise en place de Chorus a permis d’automatiser une grande partie des écritures comptables, les saisies manuelles demeurent fréquentes et sont, par nature, source d’erreurs. Pour prévenir leur survenance, des contrôles automatiques doivent normalement être mis en place au sein du progiciel de manière à alerter l’utilisateur et, dans certains cas, à bloquer la saisie d’écritures erronées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 \43. Dans ces conditions, le risque d’erreurs est d’autant plus élevé que le nombre d’utilisateurs ayant accès à Chorus est important. Or, les contrôles d’habilitations réalisés par certains ministères souffrent de l’absence d’une supervision centralisée qui permettrait de s’assurer de leur efficacité.
 
@@ -394,7 +384,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \48. Ces modalités d’échange n’ont pas évolué par la suite, ce qui oblige aujourd’hui encore le producteur des comptes à administrer simultanément deux référentiels comptables – celui utilisé par les applications remettantes et celui dans Chorus – et à gérer des traitements de recodification des écritures de l’un à l’autre, d’autant plus difficiles à suivre qu’ils sont régulièrement mis à jour.
 
 <!-- p. 27 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 27 -->
 
 \49. Cette situation est rendue plus compliquée encore par le nombre de schémas comptables utilisés, près de 20 000, faisant appel à de nombreux comptes intermédiaires. L’instabilité et l’insuffisante documentation de ces schémas – qui sont antérieurs pour la plupart à la mise en place du progiciel et n’ont pas été réexaminés depuis – empêchent de s’assurer de leur cohérence et de leur bien-fondé.
 
@@ -411,7 +400,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \55. Le progiciel Chorus ne permet pas de produire, à partir des seules données de comptabilité générale qu’il porte, le tableau des flux de trésorerie intervenus au cours de l’exercice. À défaut, ce dernier est élaboré, en grande partie, en procédant au retraitement manuel de données budgétaires. Il n’est cependant possible de s’assurer ni que tous les retraitements nécessaires sont mis en œuvre ni que, pris séparément, les flux qui restent non ventilés ne sont pas significatifs.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 \56. Les flux de trésorerie ainsi reconstitués ne peuvent pas davantage faire l’objet de rapprochements de concordance avec les données de comptabilité générale ou avec les flux constatés sur les comptes d’opérations du Trésor à la Banque de France. La fiabilité des informations présentées dans le tableau des flux de trésorerie n’est, dès lors, pas garantie.
 
@@ -426,7 +414,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \60. Dans le domaine fiscal par exemple, l’application Médoc, utilisée pour le recouvrement des impôts professionnels, produit des écritures de montants très significatifs au moyen de processus à la fois insuffisamment décrits et complexes à auditer. L’application Alpage, qui enregistre le montant du redressement et des pénalités encourues à la suite d’un contrôle fiscal, n’est pas interconnectée avec l’application Médoc, dans laquelle sont ressaisies manuellement ces mêmes informations.
 
 <!-- p. 29 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 29 -->
 
 \61. En matière de trésorerie, l’application Cep, utilisée pour la tenue des comptes de dépôt des correspondants du Trésor, ne dispose pas d’un chemin de révision utilisable pour les contrôles. Par ailleurs, les ressaisies manuelles, au niveau déconcentré, des situations de trésorerie des collectivités territoriales et des établissements publics locaux issues du progiciel Hélios, font peser un risque d’erreurs important.
 
@@ -443,7 +430,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \67.  Ces améliorations ne sont cependant pas suffisantes pour permettre à la Cour d’avoir l’assurance raisonnable que, à la clôture de l’exercice 2015, la fiabilité de l’information financière relative à la solde des militaires est assurée.
 
 <!-- p. 31 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 31 -->
 
 #### 2 - Le contrôle interne et l’audit interne ministériels
 
@@ -466,7 +452,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \73. Les vérifications auxquelles la Cour a procédé en 2015 font apparaître des faiblesses significatives de contrôle interne sur plusieurs processus à enjeux, mais la dynamique amorcée dans la majorité des ministères pour étendre la démarche de maîtrise des risques au-delà du seul domaine comptable permet d’attendre des évolutions positives.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 \74. Pour qu’il soit remédié aux constats qui ont justifié la formulation d’une réserve par la Cour, constante depuis 2006, les ministères doivent en effet être en mesure de s’engager sur l’efficacité des dispositifs de maîtrise des risques relatifs aux processus de gestion à enjeux financiers significatifs. Afin qu’il soit possible d’attester de son bien-fondé, cet engagement doit reposer sur des éléments probants de documentation et d’analyse, évalués périodiquement par l’audit interne.
 
@@ -489,7 +474,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \79. Dans sept ministères sur dix (agriculture, affaires sociales, culture, environnement, économie, intérieur et justice), la description et la documentation des processus qui se rapportent à leur activité sont insuffisantes et inégales. Cela ne permet pas d’assurer une couverture efficace des risques qui peuvent avoir une incidence significative sur les comptes de l’État. À l’inverse, le ministère de l’éducation nationale se distingue par la formalisation de ses processus et l’identification des risques associés.
 
 <!-- p. 33 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 33 -->
 
 \80. Si les ministères ont tous établi leur carte des risques, celle-ci n’offre pas aux instances de gouvernance une vision exhaustive et hiérarchisée des risques susceptibles d’avoir une incidence significative sur les comptes, afin d’en déduire les actions propres à les maîtriser.
 
@@ -508,7 +492,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \87. Le plan d’action devrait se concentrer sur les risques majeurs et définir pour chacun d’eux une action, un responsable et une échéance précise. De plus, pour faciliter leur mise en œuvre et leur suivi, les actions devraient être plus opérationnelles et davantage hiérarchisées en fonction des risques et des enjeux financiers.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 \88. L’appréciation des ministères sur leur degré de maîtrise des risques n’est pas encore suffisamment confortée par les missions d’audit interne.
 
@@ -529,7 +512,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \95. Le contrôle interne des régies d’État est déficient, ce que confirment plusieurs cas avérés de fraude interne détectés au cours de l’exercice 2015. La formalisation des contrôles comptables demeure insuffisante et le suivi administratif des régies reste hétérogène au sein du réseau des comptables de l’État.
 
 <!-- p. 35 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 35 -->
 
 \96. L’efficacité du contrôle interne de certains engagements hors bilan pris par l’État est insuffisante.
 
@@ -548,7 +530,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \103. S’agissant des créances détenues par l’État sur les établissements qui agissent en tant qu’intermédiaire dans le cadre des programmes d’investissements d’avenir, l’organisation et le partage des responsabilités entre les différents intervenants chargés de leur suivi n’apparaissent pas clairement, faute d’une description formalisée.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 \104. Pour leur part, les outils actuels de gestion des prêts par les ministères économiques et financiers ne sont pas communs à l’ensemble des acteurs concernés – comptables, ordonnateurs et mandataires – et ils sont, en outre, obsolètes. Pour tous les autres prêts, il n’existe pas de suivi formalisé.
 
@@ -565,7 +546,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \109. La valeur de marché du parc immobilier de l’État situé à l’étranger est évaluée à 4,8 Md€. Les efforts de l’administration ont permis d’améliorer le dispositif d’évaluation des biens concernés, mais la part d’entre eux qui a été fiabilisée en 2015 s’élève à seulement 0,2 Md€.
 
 <!-- p. 37 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37 -->
 
 \110. Évalué selon la méthode du coût de remplacement déprécié, le parc pénitentiaire représente une valeur de 6,8 Md€ fin 2015. Les informations relatives aux montants estimés des travaux de remise en état et aux superficies des établissements n’apparaissent pas suffisamment fiables. Les données d’un nombre important d’établissements n’ont fait l’objet d’aucune actualisation depuis 2010, ce qui entraîne une incertitude sur leur évaluation dans les comptes de l’État.
 
@@ -584,7 +564,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \117. Malgré l’abandon, fin 2013, du projet de calculateur unique de la paie de l’État, la modernisation de la gestion des ressources humaines s’est poursuivie dans tous les ministères. La transformation en profondeur des organisations et des systèmes d’information perturbe la mise en œuvre du contrôle interne de la paie et rend nécessaire son adaptation continue.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 \118. Ainsi, au ministère de l’éducation nationale, les vérifications réalisées dans huit académies ont fait apparaître une mise en œuvre hétérogène du contrôle interne et confirmé la persistance des principales faiblesses déjà identifiées en 2014 : lacunes en termes de formalisation, notamment des contrôles de supervision, absence de tests d’efficacité, défaut de pilotage et de reporting.
 
@@ -603,7 +582,6 @@ au 31 décembre 2015 de 2,8 Md€.
 - s’agissant de la « dotation de compensation de la réforme de la taxe professionnelle », une dette de 3,3 Md€ aurait dû être comptabilisée fin 2015, le caractère annuel du versement et son montant étant fixés par la loi ;
 
 <!-- p. 39 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 39 -->
 
 - en matière de contrats de plan État-région, le solde des engagements hors bilan de l’État (5,7 Md€ fin 2015) est sous-évalué de 8 Md€ environ ;
 
@@ -624,12 +602,10 @@ au 31 décembre 2015 de 2,8 Md€.
 [^3]: 3 Cf. Cour des comptes, Certification des comptes du régime général de sécurité sociale – Exercice 2014. La Documentation Française, mai 2015, 159 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 \128. En 2015, l’insuffisante fiabilité des données présentes dans le système d’information et la persistance de dysfonctionnements dans les traitements informatiques empêchent d’évaluer correctement les prises en charge de mesures d’exonérations ciblées de cotisations sociales facturées à l’État par l’Agence centrale des organismes de sécurité sociale.
 
 <!-- p. 41 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 41 -->
 
 #### 3 - Les produits régaliens
 
@@ -650,7 +626,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \132. La poursuite des travaux de ces ateliers a permis d’obtenir de nouvelles avancées en 2015 : la réalité et l’exhaustivité des créances relatives à la taxe sur la valeur ajoutée (TVA) et à l’impôt sur les sociétés (IS) comptabilisées suite à un contrôle fiscal ou de celles qui font l’objet, en matière de droits d’enregistrement, d’un paiement différé ou étalé dans le temps, sont désormais justifiées ; la présentation dans les comptes de l’État des incidences de plusieurs dispositions fiscales a été corrigée, conduisant par exemple à distinguer désormais le montant brut du produit de l’impôt de solidarité sur la fortune et la part de celui-ci reversée aux redevables en application du mécanisme de plafonnement.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 \133. Les travaux engagés par ailleurs concernant la TVA devraient s’achever au cours du prochain exercice, ce qui permettrait d’examiner d’autres impôts et taxes présentant des enjeux financiers significatifs, notamment l’IS.
 
@@ -673,7 +648,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \139. Les données extraites des déclarations fiscales et, plus globalement, les informations transmises par les gestionnaires ne sont pas suffisamment contrôlées pour en valider la fiabilité et l’intégrité préalablement à leur utilisation pour déterminer les écritures à enregistrer en comptabilité. C’est notamment le cas des données relatives aux crédits d’impôt reportés ou imputés par les redevables (respectivement 31 Md€ et 33 Md€ fin 2015) au titre de la TVA et de l’IS. Il en va de même des déclarations des redevables dans le cadre du régime de consolidation du paiement de la TVA.
 
 <!-- p. 43 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43 -->
 
 \140. En bout de chaîne, les travaux de justification des comptes ne portent que sur un périmètre limité. La plupart des comptes de charges et de produits, tout comme ceux de bilan par lesquels transitent les flux relatifs à la gestion des impositions et taxes affectées, ne font ainsi l’objet d’aucune revue formalisée de la part de l’administration. Lorsque c’est effectivement le cas, cette revue n’est, le plus souvent, pas suffisante pour justifier le solde en fin d’exercice, faute de réaliser des contrôles pourtant indispensables ou d’expliquer les écarts identifiés. Ainsi, en matière de TVA ou d’IS, les montants bruts des impositions issus des déclarations ne sont pas systématiquement rapprochés de celui des produits enregistrés sur l’exercice.
 
@@ -688,7 +662,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \145. Or, cette dépréciation est déterminée sans que le millésime des créances fiscales soit suivi de manière fiable en comptabilité. Cette information est pourtant indispensable pour mesurer l’ancienneté des créances et pour évaluer de manière statistique le risque que certaines d’entre elles ne puissent finalement pas être recouvrées par l’État.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 \146. De même, l’information permettant d’identifier les créances fiscales en situation de litige n’est pas disponible en comptabilité. Cela ne permet pas de les déprécier pour tenir compte du risque qu’un contentieux en cours au moment d’arrêter les comptes de l’État connaisse une issue défavorable pour celui-ci.
 
@@ -703,7 +676,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \151. Les acomptes de TVA versés par les redevables qui bénéficient du régime simplifié d’imposition et du régime simplifié agricole sont enregistrés dans les comptes de l’État en produits régaliens alors qu’il s’agit, par définition, de dettes non financières. Celles-ci sont ainsi sous-évaluées d’environ 5 Md€ au 31 décembre 2015. De même, les acomptes perçus par l’État au titre de la contribution représentative de l’impôt sur les sociétés (CRIS), versée chaque année par la Caisse des dépôts et consignations en application du régime fiscal dont elle relève, sont enregistrés à tort en produits.
 
 <!-- p. 45 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 45 -->
 
 \152. Par ailleurs, la CRIS, qui constitue une imposition de toute nature entrant dans le champ de l’article 34 de la Constitution, est présentée dans les comptes de l’État comme un produit financier alors qu’il s’agit, en réalité, d’un produit régalien (0,5 Md€ en 2015).
 
@@ -714,7 +686,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \155. Enfin, en l’absence de procédure de recensement et d’évaluation, les engagements reçus par l’État en application de dispositions fiscales en vigueur à la clôture de l’exercice ne sont pas mentionnés en annexe de manière exhaustive. En particulier, les redevables qui contestent leur imposition et demandent un sursis de paiement doivent systématiquement garantir la créance que l’État détient sur eux pour, le cas échéant, en sécuriser le recouvrement. Alors que le solde des créances fiscales concernées s’élève fin 2015 à 6,6 Md€, l’annexe ne mentionne des engagements hors bilan reçus en regard de celles-ci qu’à hauteur de 0,8 Md€.
 
 <!-- p. 47 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 47 -->
 
 #### 4 - Les immobilisations et les stocks du ministère de la défense
 
@@ -741,7 +712,6 @@ au 31 décembre 2015 de 2,8 Md€.
 - le recensement des biens immobiliers et l’évaluation des provisions pour dépollution des emprises immobilières.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 \160. Ces travaux s’inscrivent dans une trajectoire pluriannuelle d’amélioration sur laquelle le ministère continue de progresser. Toutefois, au 31 décembre 2015, des difficultés importantes demeurent relatives aux stocks, aux matériels et aux biens immobiliers gérés par le ministère, ainsi qu’aux passifs qui s’y attachent.
 
@@ -760,7 +730,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \166. La valeur des stocks de la SIMMT fait l’objet de travaux depuis 2008. Au 31 décembre 2015, ce service est en mesure de fournir une liste des articles dont les valeurs ont été fiabilisées et, pour chacune d’elles, l’indication de la méthode utilisée. Les valeurs ainsi fiabilisées représentent, fin 2015, 3 Md€, soit plus de 58 % des stocks en valeur. Il subsiste néanmoins une incertitude sur la valeur des autres articles, soit 1,5 Md€ au total.
 
 <!-- p. 49 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 49 -->
 
 \167. Les stocks du service de soutien de la flotte (SSF) font l’objet de travaux de fiabilisation suivis et documentés ; ceux-ci ont permis de justifier, fin 2015, 83 % de la valeur des stocks gérés par le service. Une incertitude demeure toutefois sur la valeur brute des stocks du SSF qui ne sont pas fiabilisés et qui représentent 0,5 Md€.
 
@@ -779,7 +748,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \174. L’absence de système d’information logistique unique contraint la SIMMAD à maintenir un nombre important d’applications qui ne donnent pas d’assurance sur les valeurs retenues. Ces difficultés ne devraient pouvoir se résoudre qu’avec la mise en place, à une échéance encore incertaine, d’un nouveau système, dénommé COMP@S.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 \175. La politique de dépréciation des stocks n’est toujours pas mise en œuvre de manière complète et homogène.
 
@@ -798,7 +766,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \182. Le rapprochement mis en place par le ministère entre ses systèmes d’information logistique et Chorus fait apparaître de nombreux écarts, en ce qui concerne tant les flux de l’exercice que les soldes à la clôture des exercices précédents.
 
 <!-- p. 51 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 51 -->
 
 ##### Les terrains et les constructions
 
@@ -817,7 +784,6 @@ au 31 décembre 2015 de 2,8 Md€.
 \189. Or, le solde des encours s’élève à 0,8 Md€ fin 2015, dont 0,4 Md€ se rapportent à des travaux dont l’état d’achèvement n’est pas connu du comptable. Il en résulte un risque de double comptabilisation et de surévaluation des biens immobiliers concernés.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 \190. L’absence de prise en compte de certains indices de perte de valeur comptable ou de dégradation des biens immobiliers gérés par le ministère de la défense pour déterminer leur valeur vénale dans les comptes de l’État fait peser une incertitude sur celle-ci.
 
@@ -854,7 +820,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 \199. La Cour n’est cependant pas en mesure de se prononcer avec une assurance raisonnable sur l’évaluation au 31 décembre 2015 d’une part significative du patrimoine financier de l’État.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Les participations financières de l’État dans les entités qu’il contrôle
 
@@ -871,7 +836,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 \205. Pour apprécier la fiabilité des comptes des participations contrôlées par l’État, la Cour s’appuie prioritairement sur les rapports de commissaires aux comptes, lorsqu’une certification externe est prévue.
 
 <!-- p. 55 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 55 -->
 
 \206. À défaut de certification externe, la Cour exploite les rapports d’audit interne disponibles, ses propres travaux de contrôle et les réponses aux questionnaires qu’elle adresse directement à un échantillon d’entités ou qui sont, dans d’autres cas, envoyés par la DGFiP.
 
@@ -894,7 +858,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 \210. La plupart des entités examinées en 2015 ne disposaient pas d’un contrôle interne suffisamment formalisé pour permettre de se prononcer avec une assurance raisonnable sur son efficacité. Dans le cas de 328 entités évaluées à 11 Md€, les premières étapes de la démarche de maîtrise des risques, consistant à décrire les principaux processus de gestion, identifier les risques qui s’y attachent et prévoir des contrôles en réponse, n’avaient pas encore été engagées.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 \211. Fin 2015, la presque totalité des 547 entités qualifiées d’opérateur de l’État concernées par le chantier, en cours depuis 2009, de fiabilisation de leur patrimoine immobilier a déclaré avoir mené celui-ci à son terme. Pourtant, s’agissant de 81 d’entre elles, les vérifications réalisées continuent de faire apparaître des insuffisances significatives. Par ailleurs, s’agissant des 72 autres entités contrôlées par l’État, en dehors de celles dont les comptes sont soumis à la certification d’un commissaire aux comptes, aucune information n’est disponible pour apprécier le recensement et l’évaluation de leurs actifs immobiliers dans leurs comptes.
 
@@ -917,7 +880,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 - de Voies navigables de France (VNF), dont les commissaires aux comptes ne peuvent pas apprécier la correcte évaluation des immobilisations incorporelles concernées par le projet de réalisation du canal Seine Nord Europe, qui figurent à son bilan pour 0,2 Md€ ;
 
 <!-- p. 57 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 57 -->
 
 - de l’Établissement de préparation et de réponse aux urgences sanitaires (ÉPRUS), qui n’est pas en mesure, selon son commissaire aux comptes, de justifier de l’existence et de l’exhaustivité de ses stocks, en l’absence d’inventaire physique annuel de l’ensemble de ses sites de stockage.
 
@@ -936,7 +898,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 \221. Dès lors, la reprise de ces dépréciations aurait dû intervenir elle aussi par la contrepartie d’un compte de situation nette plutôt que par la comptabilisation, artificielle, d’un produit financier de 0,7 Md€ dans les comptes de l’exercice 2015. Cette situation est d’autant plus anormale que, dans le cas des prêts aux États étrangers, la dotation, par contrepartie de la situation nette, et la reprise, par le résultat, ont toutes deux eu lieu sur l’exercice 2015.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 \222. Les comptes de l’État ne donnent pas une image fidèle des droits qu’il détient au 31 décembre 2015 sur plusieurs entités.
 
@@ -969,7 +930,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 - ISA 402 « Facteurs à considérer pour l’audit d’une entité faisant appel à une société de services », en l’absence d’externalisation, auprès d’entités tierces, d’aspects significatifs de processus, d’activités ou de fonctions internes à l’État ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 - ISA 510 « Missions d’audit initiales – Soldes d’ouverture », cette norme ayant seulement concerné jusqu’à présent les vérifications spécifiques réalisées en 2006 lors du premier établissement des comptes de l’État et celles réalisées en 2012 lors du passage à Chorus ;
 
@@ -1016,7 +976,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 - les produits régaliens ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 - les engagements hors bilan.
 
@@ -1073,7 +1032,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 \246. Dans un ensemble aussi considérable et complexe que l’État, la mise en œuvre de ces vérifications a nécessité de recourir à des procédures lourdes de réception et de traitement des données comptables et de pièces justificatives produites dans l’ensemble des services de l’État. Il a également été nécessaire d’exploiter, lorsqu’ils étaient disponibles, les dossiers justificatifs établis par la DGFiP et se rapportant à certains postes des états financiers.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 \247. Ces vérifications ont été complétées par une analyse des données de comptabilité générale, conduite sur la totalité des comptes de gestion des postes comptables centralisateurs en collaboration avec le bureau « Contrôle de la qualité des comptes » de la direction générale des finances publiques. Cette analyse a consisté à identifier des écritures comptables qui présentent une nature particulière ou un montant significatif et à collecter ensuite des éléments probants permettant d’en justifier le bien-fondé.
 
@@ -1124,7 +1082,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 \254. Les anomalies détectées dans les comptes dont l’enjeu individuel ne dépassait pas 100 M€ et qui n’avaient pas d’incidence significative de manière cumulée n’ont pas fait l’objet d’observations d’audit, mais ont néanmoins été signalées à la DGFiP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 \255. Par la suite, la Cour a disposé de cinq jours francs pour examiner l’annexe des comptes de l’État de l’exercice 2015, obtenir les éléments justificatifs nécessaires et faire part, le cas échéant, de ses demandes de modification.
 
@@ -1205,7 +1162,6 @@ Annexe n° 1 : les comptes de l’exercice 2015 (hors annexe) ..................
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t194 pages=70 -->
 - **Titre** : Le compte de résultat de 2015 (en M€)
@@ -1292,7 +1248,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t194 pages=72 -->
 - **Titre** : Le tableau des flux de trésorerie de 2015 (en M€)
@@ -1371,7 +1326,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ### Annexe n° 2 : la position de la Cour sur les comptes des exercices 2006 à 2014
 

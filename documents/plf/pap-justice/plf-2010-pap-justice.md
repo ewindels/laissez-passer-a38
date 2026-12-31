@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -117,7 +116,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 Mission Justice 9 -->
 
 #### MISSION
 
@@ -130,7 +128,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Justice Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -159,7 +156,6 @@ Dans le cadre du triennal 2009-2011, le budget 2010 est adapté aux priorités d
 Le ministère de la Justice et des Libertés s’est engagé dans une politique de modernisation de son organisation et de ses méthodes de travail dans le souci d’une plus grande efficacité et d’une meilleure réponse aux attentes des justiciables.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Justice 11 -->
 
 - Les politiques judiciaires seront modernisées et verront leur efficacité accrue. La nouvelle carte judiciaire entrera dans sa phase opérationnelle : 178 tribunaux d’instance seront regroupés au 1er janvier 2010 et 23 tribunaux de grande instance seront regroupés au 1er janvier 2011. Cette réforme mobilise plus de 100 M€ en AE en 2010 : 77 M€ pour l’immobilier, 4,5 M€ au profit des personnels du ministère, 7 M€ pour accompagner les avocats et 16 M€ au titre des crédits de fonctionnement. La réforme de l’appel prévoit l’intégration des professions d’avoué et d’avocat. A cette occasion, la procédure d’appel sera dématérialisée. Outre l’indemnisation des avoués, la réforme prévoit un plan social qui suppose, notamment, le recrutement de 380 salariés d’avoués au sein des juridictions. Les juridictions seront dotées des outils les plus modernes et les plus efficaces. 71,5 M€ seront consacrés en 2010 aux investissements informatiques. Le programme Cassiopée (logiciel unique pour l’ensemble de la chaîne pénale) montera en puissance pour couvrir 175 tribunaux de grande instance, avec un achèvement prévu en 2011. La dématérialisation sera poursuivie dans les échanges avec les services de police et de gendarmerie, et naturellement avec les avocats. La visioconférence sera développée avec les juridictions. La modernisation immobilière des juridictions est confortée avec notamment des opérations nouvelles qui seront lancées pour un montant de 100 M€ en AE et en CP.
 
@@ -170,7 +166,6 @@ Le ministère de la Justice et des Libertés s’est engagé dans une politique 
 - L’accès au droit et l’aide aux victimes seront renforcés. L’efficacité de l’aide juridictionnelle sera améliorée. Sans préjuger des suites qui seront accordées aux propositions de la commission présidée par Jean-Michel Darrois, plusieurs mesures seront mises en œuvre en 2010 pour améliorer l’efficacité des efforts budgétaires consacrés à l’aide juridictionnelle : augmentation de la mise en recouvrement des avances pouvant être récupérées à l’issue des procès ; amélioration des délais d’obtention de l’aide juridictionnelle pour accompagner les justiciables les plus modestes. Les justiciables et les victimes seront mieux accompagnés. Des maisons de justice et du droit de nouvelle génération seront ouvertes. Les points de contact visio-justice et les bureaux d’aide aux victimes seront développés. Un soutien sera apporté aux espaces de médiation familiale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Justice Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 #### 2009-2011 / RAPPEL DES MONTANTS VOTÉS DANS LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
 
@@ -201,7 +196,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 (1) Ce montant correspond au plafond 2010 du budget triennal actualisé pour le PLF 2010 qui figure dans le rapport préparatoire au débat d'orientation des finances publiques. (2) Ce montant tient compte des modifications de périmètre impactant la mission : transferts de crédits entre missions du budget général et budgétisation ou débudgétisation de crédits (comme par exemple les loyers budgétaires ou la décentralisation).
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2010 INDICATEURS PRINCIPAUX DE LA MISSION Mission Justice 13 -->
 
 ## INDICATEURS PRINCIPAUX DE LA MISSION
 
@@ -253,7 +247,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Justice Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -299,10 +292,8 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 RÉCAPITULATION DES CRÉDITS Mission Justice 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Justice Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -355,14 +346,12 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 RÉCAPITULATION DES CRÉDITS Mission Justice 17 -->
 
 <!-- p. 18 -->
 
 # PROGRAMME 166
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 Programme n° 166 Justice judiciaire 19 -->
 
 #### PROGRAMME 166
 
@@ -383,7 +372,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Justice judiciaire Programme n° 166 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -396,7 +384,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 Garante des règles de vie communes au sein de la Nation, l’institution judiciaire contribue à l’unité de la France et à la pérennité de la démocratie. A ce titre, elle se doit de garantir l’État de droit, c’est-à-dire d’assurer la sécurité des rapports juridiques entre les personnes privées, l’effectivité des décisions rendues et de protéger la société et ses membres contre la délinquance. La modernisation de l’institution judiciaire initiée au cours de ces dernières années s’articulera plus particulièrement en 2010 autour des deux piliers que sont la poursuite des réformes engagées et la modernisation de la gestion des juridictions. La mise en œuvre des propositions des rapports des commissions respectivement présidées par le premier président MAGENDIE et par le recteur GUINCHARD, l’adoption de la loi pénitentiaire, la réforme de la procédure pénale tendant à une simplification des cadres procéduraux et à un renforcement du principe du contradictoire et des droits de la défense, permettront d’améliorer la lisibilité de l’organisation judiciaire, la qualité et l’efficacité de la justice et des procédures. Plus humaine, l’action de l’institution judiciaire sera plus efficace et plus protectrice pour l’ensemble des citoyens. En parallèle des nombreuses réformes initiées pour s’adapter aux évolutions de la société, il importe que les efforts entrepris pour améliorer la performance des juridictions soient poursuivis. Ainsi, les services judiciaires se sont attachés, au cours des dernières années, à mieux maîtriser les délais de traitement des affaires. Pour certaines juridictions, des résultats significatifs ont été obtenus. Ceci conduit à s’interroger sur la définition des valeurs cibles, au-delà desquelles il risquerait d’être porté atteinte aux règles régissant le débat judiciaire qui garantissent le respect du principe du contradictoire ou des droits de la défense. Pour d’autres juridictions en revanche, des marges de progrès existent qui feront l’objet d’une attention particulière. Dans le domaine pénal, les résultats encourageants obtenus sur le taux d’alternatives aux poursuites (hors mesures de rappel à la loi) conduisent à adopter des objectifs plus ambitieux en revalorisant la valeur cible pour 2011. Par ailleurs, les modalités nouvelles de mesure du taux d’exécution des décisions pénales, présentées dans le projet annuel de performances pour 2009, conduisent à mettre en évidence des performances très satisfaisantes en matière de décisions contradictoires, c'est-à-dire rendues en présence de la personne ou de son représentant. On précisera qu’en ce domaine, les services judiciaires disposent de réels moyens d’action, ce qui n’est pas nécessairement le cas pour les jugements rendus hors la présence de l'intéressé, en raison des modalités de notifications et des recherches qu’implique ce type de décisions. Par ailleurs, les démarches entreprises en vue d’améliorer notamment le taux de mise à exécution des jugements contradictoires à signifier ont vocation à être amplifiées. De manière générale, les efforts seront poursuivis dans le domaine de l’exécution des décisions pénales, dans la mesure où l’exécution des peines dans un délai raisonnable est l’une des conditions de la crédibilité et de l’efficacité de la justice. Enfin, la modernisation de la gestion des juridictions demeure une priorité. Pour cela, l’action menée par les services judiciaires sera renforcée en 2010, à travers la numérisation et la dématérialisation des procédures, le développement de la communication électronique et l’optimisation de la répartition des moyens humains et financiers alloués.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 166 Justice judiciaire 21 -->
 
 La refonte de la carte judiciaire, initiée en 2008, contribue à cette politique de modernisation. En 2010, la dernière étape de cette réforme concernera la réorganisation des tribunaux de grande instance, qui sera opérationnelle, au plus tard, au 1er janvier 2011. Sur le plan budgétaire, la maîtrise des frais de justice reste un objectif majeur pour le programme, à l’heure où la police technique et scientifique et l’expertise font preuve de progrès considérables dans l’élucidation des affaires. Les efforts de maîtrise de la dépense seront poursuivis, voire intensifiés pour conforter les résultats encourageants constatés sur certains postes et les inscrire dans la durée, compte tenu du poids des frais de justice qui représentent plus de la moitié des charges de fonctionnement du programme. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -447,7 +434,6 @@ La refonte de la carte judiciaire, initiée en 2008, contribue à cette politiqu
 #### INDICATEUR 5.1 Nombre d’utilisations de la visioconférence
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -486,7 +472,6 @@ La refonte de la carte judiciaire, initiée en 2008, contribue à cette politiqu
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 166 Justice judiciaire 23 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -523,7 +508,6 @@ La refonte de la carte judiciaire, initiée en 2008, contribue à cette politiqu
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -549,7 +533,6 @@ La refonte de la carte judiciaire, initiée en 2008, contribue à cette politiqu
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 166 Justice judiciaire 25 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -588,7 +571,6 @@ Action n°07 (2,80%)
 Action n°08 (0,94%)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Justice judiciaire Programme n° 166 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -609,7 +591,6 @@ Le programme, dont le responsable est la directrice des services judiciaires, re
 Le programme est constitué de 43 budgets opérationnels de programme (BOP). Le Premier président de la Cour de cassation, les chefs de cour, le secrétaire administratif du Conseil supérieur de la magistrature, le directeur de l’École nationale des greffes et le directeur du Casier judiciaire national sont responsables de BOP. La fonction soutien est assurée par des personnels des services judiciaires et comprend d’une part, la logistique de l’activité judiciaire proprement dite, et d’autre part, la gestion des moyens humains et matériels des services judiciaires. Concourent à l’activité judiciaire aux côtés des magistrats, les greffiers, les secrétaires administratifs (catégorie B) et les agents de catégorie C encadrés par des greffiers en chef (catégorie A). S’agissant de la gestion des moyens matériels et humains, elle est pour l’essentiel assurée de manière déconcentrée par les chefs de cour d’appel qui, depuis le 1er janvier 2006, ont conjointement la qualité d’ordonnateurs secondaires des recettes et des dépenses des juridictions. Pour assurer cette mission de gestion, les chefs de cour disposent d’un service administratif régional (SAR) composé de fonctionnaires et contractuels des services judiciaires, professionnels de la gestion, et dirigés par un directeur délégué à l’administration régionale judiciaire - magistrat ou greffier en chef - placé sous leur autorité. La gestion des personnels des bureaux d’aide juridictionnelle, des conseils départementaux de l’accès au droit, des maisons de justice et du droit ainsi que ceux du service de l’accès au droit et à la justice et de la politique de la ville (programme « Accès au droit et à la justice ») est rattachée dans un souci d’efficience et de bonne gestion au programme « Justice judiciaire ».
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 166 Justice judiciaire 27 -->
 
 #### Les opérateurs du programme
 
@@ -640,7 +621,6 @@ ACTION n° 07 : Formation
 ACTION n° 08 : Support à l’accès au droit et à la justice
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Justice judiciaire Programme n° 166 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -665,7 +645,6 @@ L’action couvre les moyens humains et budgétaires permettant au ministère de
 L’action couvre l’ensemble des moyens humains et budgétaires permettant à la Cour de cassation de remplir sa mission, de garantir la régularité des décisions judiciaires qui lui sont déférées et de veiller à l’homogénéité de l’application du droit sur l’ensemble du territoire. Ses moyens sont constitués des crédits de rémunération des magistrats, fonctionnaires et autres personnels affectés à la haute juridiction, des crédits de fonctionnement correspondant ainsi que des frais de justice engagés. Le premier président de la Cour de cassation est ordonnateur secondaire.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 166 Justice judiciaire 29 -->
 
 #### ACTION n° 04 Conseil supérieur de la magistrature
 
@@ -686,7 +665,6 @@ L’action couvre l’ensemble des moyens humains et budgétaires permettant à 
 L’action couvre l’ensemble des moyens humains et budgétaires permettant d’assurer la formation initiale et continue des magistrats et des fonctionnaires des greffes. L’École nationale des greffes, située à Dijon, est un service à compétence nationale qui assure la formation initiale des greffiers en chef, des greffiers et des fonctionnaires des greffes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Justice judiciaire Programme n° 166 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 La formation continue des agents est partagée entre la formation dispensée à l’École pour la mise en œuvre de formations accompagnant de nouveaux dispositifs législatifs ou réglementaires et la formation régionale dispensée dans le ressort de chaque cour d’appel. Ses moyens sont constitués des crédits de rémunération des magistrats, fonctionnaires et autres personnels qui y sont affectés et des crédits de fonctionnement correspondant. Le directeur de l’ENG est ordonnateur secondaire. L’École nationale de la magistrature, établissement public, est en charge de la formation initiale et continue des magistrats de l’ordre judiciaire dans ses deux établissements de Bordeaux et de Paris. A ce titre, elle assure la formation des magistrats professionnels et des magistrats non professionnels (juges de proximité, juges consulaires). ACTION n° 08 Support à l’accès au droit et à la justice
 
@@ -695,7 +673,6 @@ La formation continue des agents est partagée entre la formation dispensée à 
 Depuis 2007, les personnels du service de l’accès au droit et à la justice ainsi que ceux qui, dans les juridictions, se consacrent à cet objectif, sont rattachés au programme  166 « Justice judiciaire ». L’action porte sur la mise en œuvre de la politique de l’accès au droit et à la justice qui se traduit notamment par le fonctionnement des bureaux d’aide juridictionnelle, des maisons de justice et du droit ainsi que par la gestion et l’animation des conseils départementaux de l’accès au droit.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -737,7 +714,6 @@ Pour la Cour de cassation, il s’agit du calcul du délai moyen entre la date d
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques
 
@@ -778,7 +754,6 @@ Précisions méthodologiques
 Pour la Cour de cassation, il s’agit du nombre de jours s’écoulant entre la date de la demande de la copie et la date de délivrance de celle-ci. Pour les autres juridictions, cet indicateur mesure le délai moyen entre la date du prononcé de la décision dessaisissant la juridiction et la date de remise aux parties de la copie revêtue de la formule exécutoire (ou « grosse ») pour qu’elles puissent exécuter le jugement. La périodicité de la mesure est annuelle. Les données définitives de l’année n seront disponibles en juin n+1. L’évolution des cibles 2011 tient compte des réalisations 2008 et de l’actualisation de la prévision en 2009. Source des données : Les données sont issues du greffe de la Cour de cassation, du répertoire général civil (tribunaux d’instance et tribunaux de commerce).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 33 -->
 
 #### INDICATEUR 1.5 : Taux de cassation des affaires civiles
 
@@ -829,7 +804,6 @@ Précisions méthodologiques
 Pour la Cour de cassation, il s’agit du nombre de pourvois traités, rapporté au nombre de fonctionnaires (en ETP) affectés à la Cour. Pour les cours d’appel, le numérateur correspond au nombre total d’affaires terminées (incluant les référés). Pour le dénominateur, il s’agit d’une exploitation des données issues de l’infocentre ressources humaines du ministère de la justice (IRHIS). Ce travail permet de déterminer, en ETPT, la part des personnels affectés, par type de juridiction, aux différentes actions. S’agissant des tribunaux d’instance, il n’est pas encore possible de renseigner l’indicateur. La diversité des actes effectués par les fonctionnaires, à laquelle s’ajoute la taille parfois réduite des structures, rend très difficiles la construction d’un outil statistique et l’exploitation des données actuellement recueillies. L’application statistique des tribunaux d’instance, STATI, devrait être intégrée dans l’ensemble des juridictions fin 2009 / début 2010. IL’ évolution de la cible 2011 tient compte des réalisations 2008 et de l’actualisation de la prévision 2009. Source des données : Pour le numérateur, les données sont issues du service informatique de la Cour de cassation, du répertoire général civil pour les autres juridictions. Pour le dénominateur, les données sont issues du greffe de la Cour de cassation et de l’infocentre IRHIS pour les autres juridictions. OBJECTIF n° 2 : Rendre des décisions de qualité dans des délais raisonnables en matière pénale
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 La réalisation de cet objectif est évaluée grâce à l’évolution de l’indicateur de délai de réponse pénale. Cet indicateur permet de mesurer l’évolution de la durée moyenne des procédures pénales en mois, par type d’infractions. La qualité est appréhendée à travers l’évolution du taux de rejet par le Casier judiciaire national. En effet, les fiches adressées au Casier judiciaire, établies par le greffe des juridictions de jugement, peuvent comporter des erreurs de retranscription sur l’identité de la personne condamnée, sur la nature de l’infraction ou de la peine prononcée, rendant son inscription au Casier impossible.
 
@@ -864,7 +838,6 @@ Précisions méthodologiques
 Ce taux trimestriel est calculé par la Sous-direction de la statistique et des études (Service support et moyens du ministère) en divisant le nombre de décisions pénales rejetées par l’ensemble des décisions pénales traitées par le CJN (enregistrées + rejetées) durant la période. Le taux de rejet correspond aux décisions dont le contenu fait obstacle à leur enregistrement par le Casier judiciaire national. A ce titre, il demeure un indicateur important de la mesure de la qualité des décisions transmises par les juridictions. Depuis plusieurs années, un travail conséquent est mené afin de renforcer les procédures de traitement et de suivi des rejets, afin de permettre une amélioration de la qualité des transmissions et donc de la décision. La cible 2011 de 3% participe de cette démarche de performance. Source des données : Casier judiciaire national. Exploitation des données statistiques par la Sous-direction de la statistique et des études.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 35 -->
 
 #### INDICATEUR 2.3 : Taux de cassation des affaires pénales
 
@@ -911,7 +884,6 @@ Précisions méthodologiques
 L’activité des magistrats du parquet général de la Cour de cassation est directement liée à l’activité de la chambre à laquelle ils sont affectés. Pour la Cour de cassation, il s’agit du calcul du nombre moyen de dossiers par rapporteur (nommé dans ces dossiers), terminés dans l’année. Il faut noter que ce chiffre comprend l’ensemble des affaires terminées (ensemble des cassations et des affaires refusées telles que non admission, désistements, déchéance, …). Pour les cours d’appel, concernant le numérateur, il s’agit du nombre total des affaires terminées (arrêts et ordonnances) des chambres de l’application des peines, chambres de l’instruction, et chambres des appels correctionnels. Devant les tribunaux de grande instance, il s’agit des jugements correctionnels auxquels s’ajoutent les CRPC homologuées, les compositions pénales réussies et depuis 2007, les ordonnances pénales.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Ce nouveau mode de calcul, élargissant l’assiette de l’activité des tribunaux de grande instance aux ordonnances pénales, a été appliqué aux valeurs des années antérieures afin d’obtenir une lecture homogène de l’indicateur. Pour le dénominateur, les données sont issues de l’infocentre ressources humaines du ministère de la justice (IRHIS). Il est à noter que pour les cours d’appel, les informations ne sont disponibles qu’en juillet de l’année n+1. L’évolution de la cible 2011 tient compte de la réalisation 2008 et de l’actualisation de la prévision 2009. Source des données : Secrétariat général de la Cour de cassation, infocentre ressources humaines IRHIS. OBJECTIF n° 3 : Amplifier et diversifier la réponse pénale et améliorer l’exécution des décisions pénales
 
@@ -935,7 +907,6 @@ Précisions méthodologiques
 Le taux de réponse pénale correspond à la part des affaires faisant l’objet d’une poursuite, d’une procédure alternative réussie ou d’une composition pénale réussie sur l’ensemble des affaires poursuivables. Le corollaire du taux de réponse pénale est le « taux de classement sans suite pour inopportunité des poursuites », qui représente la part des affaires poursuivables qui n’ont pas reçu de réponse judiciaire. La mesure de l’indicateur est annuelle : une mesure évaluative est faite en janvier n + 1, une mesure provisoire en avril n + 1 et une mesure définitive en juin n + 1. L’évolution de la cible 2011 tient compte de la réalisation 2008 et de l’actualisation de la prévision 2009. Source des données : Cadres du parquet puis infocentre Cassiopée.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 37 -->
 
 #### INDICATEUR 3.2 : Taux d’alternatives aux poursuites (TGI)
 
@@ -973,7 +944,6 @@ Précisions méthodologiques
 Le taux de mise à exécution représente la part des peines prononcées présentant un événement de mise à exécution dans l’ensemble des peines prononcées. Il est calculé par type de peines et sur une cohorte de peines prononcées pendant une année donnée. L’événement de mise à exécution est l’envoi de la fiche de condamnation au Casier judiciaire national. Les jugements frappés d’appel ou d’opposition, les peines amnistiées, les peines relatives à des personnes décédées ou graciées sont exclus du calcul. La mesure s’effectue au 1er septembre de l’année n+1 : le réalisé 2006 porte uniquement sur les peines prononcées en 2005. Il en est de même pour la valeur indiquée en réalisation 2007 qui ne prend en considération que l’exécution en 2007 des peines prononcées en 2006. Pour les prévisions des années suivantes, le même principe de lecture s’applique. La différence importante de taux s’explique par le type de jugement prononcé. En septembre de N+1, les jugements contradictoires sont largement mis à exécution ; le délai d’exécution est de 6 mois en moyenne. A l’inverse, les jugements contradictoires à signifier génèrent une procédure plus complexe dans leur exécution en raison de l’absence de la personne jugée. La mesure du taux d’exécution de l’année N en septembre de N+1 ne peut donc être que très partielle, le délai d’exécution étant d’environ 14 mois. Source des données : Infocentre pénal de la nouvelle chaîne pénale (NCP) pour les 7 juridictions franciliennes et Cassiopée.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 #### INDICATEUR 3.4 : Délai moyen de mise à exécution
 
@@ -1012,7 +982,6 @@ L’indicateur ne repose pas sur une base de calcul parfaite en ce sens que cert
 La Chancellerie a réalisé un plan d’équipement des cours d’appel et des tribunaux de grande instance afin de les mettre en capacité de communiquer, par voie électronique, avec les auxiliaires de justice (avocats, avoués). A ce jour, l’ensemble des cours d’appel et des tribunaux de grande instance ont été dotés du matériel et du logiciel et ont reçu une formation leur permettant de l’utiliser. Le taux d’équipement des services judiciaires qui est ainsi de 100%, témoigne de l’effort réalisé. L’utilisation effective de ces matériels de visioconférence, également implantés dans les établissements pénitentiaires, permettra de réduire les charges de transfèrements judiciaires.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 39 -->
 
 #### INDICATEUR 5.1 : Nombre d’utilisations de la visioconférence
 
@@ -1030,7 +999,6 @@ Précisions méthodologiques
 Cet indicateur a pour seul objet de mesurer l’utilisation de ce nouveau procédé par l’ensemble des cours d’appel et des tribunaux de grande instance. Compte tenu du délai nécessaire à la mise en place de la procédure de suivi pour ce nouvel indicateur, la Direction des services judiciaires ne dispose pas d’éléments statistiques précis pour renseigner la réalisation des années 2007 et 2008. Toutefois, la mise en place, dès le mois de mai 2008, d’instruments de mesure du nombre d’utilisations de la visioconférence permet d’ores et déjà d’obtenir des données prévisionnelles 2009 suffisamment représentatives de l’activité des juridictions. Au vu des prévisions de réalisation établies pour l’année 2009, la cible 2011 du sous-indicateur « Cours d’appel », fixée lors de l’élaboration du PAP 2009, à «>800 », est ajustée au niveau prévisible de 2010. Sources des données : Secrétariat général
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1067,7 +1035,6 @@ Cet indicateur a pour seul objet de mesurer l’utilisation de ce nouveau procé
 Les dépenses relatives aux indemnités versées aux assesseurs et conseillers prud'homaux (22 M€) et aux collaborateurs occasionnels du service public (22 M€), les indemnités de jurys (0,29 M€) ainsi que les rémunérations des réservistes de la police nationale (1,15 M€) sont exclues du tableau ci-dessus car elles ne décomptent pas d’ETPT du plafond d’autorisation d'emplois. Par ailleurs, parmi les prestations sociales, seuls les remboursements forfaitaires de transports (2,7 M€) sont inclus dans ce tableau.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 41 -->
 
 <!-- tableau id=p041-t113 pages=41 -->
 | Catégorie | AE = CP |
@@ -1110,7 +1077,6 @@ Le schéma d’emploi 2010, conforme à celui de la programmation pluriannuelle,
 Le corps des secrétaires administratifs étant en cours de constitution, le programme 166 ne prévoit pas de sortie d’agents de catégorie B administratifs et techniques, ce qui explique l’absence de mois moyen de sorties associé à cette catégorie. Le plafond autorisé d’emplois 2010 (PAE), exprimé en ETPT, a été déterminé à partir du PAE inscrit en LFI 2009, ajusté au vu des extensions en année pleine 2009 sur 2010 et des transferts. Ainsi, en 2010, le PAE du programme 166 « Justice judiciaire » s’élève à 29 653 ETPT après transferts. Par ailleurs, le programme reçoit 419 ETPT, précédemment affectés au sein du plafond d’emplois alloué à l’opérateur « École nationale de la magistrature ». Ce transfert, qui permettra la prise en charge des auditeurs de justice au sein de la dotation titre 2 du programme « Justice judiciaire », a vocation à fluidifier la gestion du corps.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p042-t150 pages=42 -->
 - **Titre** : L’ensemble des transferts ayant une incidence sur le programme 166 s’établissent comme suit :
@@ -1159,7 +1125,6 @@ La répartition du PAE 2010 par catégorie d’emplois a été déterminée à p
 Par rapport à la situation de 2009, l’évolution des effectifs des services déconcentrés s’explique notamment par le recrutement d’anciens salariés des études d’avoués et celle de la catégorie « autres » par la prise en charge des auditeurs de justice et des personnels du casier judiciaire national.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 43 -->
 
 <!-- tableau id=p043-t135 pages=43 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1212,7 +1177,6 @@ Les 419 emplois d’auditeurs de justice transférés sur le programme « justic
 Les précisions suivantes doivent être apportées s’agissant du périmètre pris en considération. En ce qui concerne les effectifs gérants, doit être comptabilisé l’ensemble des agents des services contribuant à des missions de ressources humaines, y compris le responsable du service et son secrétariat. A cet égard, sont inclus les personnels consacrant la majeure partie de leur temps de travail à la gestion de personnels qu'ils n'encadrent pas directement et ceux qui sont affectés à des fonctions de support dans les services de gestion du personnel.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Il s’agit donc des gestionnaires :
 
@@ -1252,7 +1216,6 @@ Au niveau des SAR, le recensement des personnels remplissant des missions relati
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 45 -->
 
 Les dépenses exclues du socle 2009 sont les suivantes : le versement de la garantie individuelle du pouvoir d’achat (1 M€), le rachat des jours épargnés sur les comptes épargne temps (0,59 M€) ainsi que les primes de restructuration liées à la réforme de la carte judiciaire (2 M€). Le basculement de la rémunération des auditeurs de justice de l’opérateur « ENM » vers le programme 166 correspond à un changement de périmètre évalué à hauteur de 12,3 M€. Les dépenses « autres » englobent l’ajustement de la provision pour cotisations sociales des collaborateurs occasionnels du service public (- 8 M€), le financement de 190 ETPT au titre du recrutement des anciens salariés des études d’avoués (5,2 M€), le rachat des jours épargnés sur les comptes épargne temps (0,30 M€), la compensation de l’exonération des cotisations salariales liées à la loi « travail emploi et pouvoir d’achat » (0,42 M€) et les primes de restructuration au titre de l'accompagnement de la réforme de la carte judiciaire en 2010 (4,5 M€). Les crédits de titre 2 s’élèvent à 1 992 223 062 € en AE et en CP, y compris les cotisations employeurs au titre des pensions. Ce montant résulte notamment d’un solde de crédits transférés de + 16 752 900 € (déduction de 586 424 € au titre des transferts d’emplois externes et intégration de 17 339 324 € au titre des transferts internes), décomposé comme suit :
 
@@ -1277,7 +1240,6 @@ La dotation titre 2 du programme 166 inclut :
 -la masse salariale correspondant aux 419 ETPT transférés de l’opérateur « École nationale de la magistrature », soit environ 17,3 M€ CAS pensions compris ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 -la revalorisation des indemnisations des activités des conseillers prud’homaux (modification du décret du 16 juin 2008).
 
@@ -1315,7 +1277,6 @@ Le corps des secrétaires administratifs étant en cours de constitution, le pro
 Le PLF 2010 a été construit sur la base d’une valeur du point fonction publique de 55,2871 € au 1er janvier 2010. Il intègre l’impact en 2010 des hausses du point fonction publique intervenues en 2009 (+ 0,5 % le 1er juillet 2009 et + 0,3 % le 1er octobre 2009), soit 6,39 M€ au titre de l’extension en année pleine. La revalorisation prévue pour 2010 (+ 0,5 % le 1er juillet 2010) est également prise en compte, à hauteur de 3,36 M€. Le financement de la garantie individuelle du pouvoir d’achat est prévu à hauteur de 0,9 M€. Le coût des mesures « bas salaire » 2010 est évalué à 1,64 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 47 -->
 
 <!-- tableau id=p047-t135 pages=47 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1363,7 +1324,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 DÉPENSES HORS PERSONNEL
 
@@ -1401,7 +1361,6 @@ Les crédits relatifs au fonctionnement courant des services judiciaires et aux 
 -0,39 M€ en AE et en CP (Action 3 « cour de cassation ») au titre des produits perçus par la Cour de cassation, tels qu’énumérés à l’article R 131-18 du code de l’organisation judiciaire, en contrepartie de services rendus (communication de décisions judiciaires par le service de documentation et d’études de la Cour de cassation).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 49 -->
 
 #### 2. Crédits relatifs au titre 5
 
@@ -1447,7 +1406,6 @@ Le programme bénéficie également de crédits du compte d’affectation spéci
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p050-t113 pages=50 -->
 | Nature | Repère | Libellé | Unité | Services déconcentrés | Services déconcentrés |
@@ -1488,7 +1446,6 @@ La prévision 2009 a été actualisée au regard de la réalisation 2008. Compte
 En ce qui concerne le dénominateur, il est tenu compte du nombre de postes fonctionnels défini en application des règles transversales de présentation.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 51 -->
 
 <!-- tableau id=p051-t173 pages=51 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1511,7 +1468,6 @@ En ce qui concerne le dénominateur, il est tenu compte du nombre de postes fonc
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1543,7 +1499,6 @@ Services et personnels de ces services entièrement rattachés à cette action :
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 53 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1573,7 +1528,6 @@ En 2010, 54 M€ en AE et CP seront consacrés aux frais de justice de l’actio
 Sont concernées toutes les affaires à caractère pénal dont connaissent les tribunaux de police, les tribunaux correctionnels, les cours d’appel et les cours d’assises. Services et personnels de ces services entièrement rattachés à cette action : Pour les fonctionnaires : le greffe du tribunal de police, le greffe de la chambre des appels correctionnels, le greffe de la chambre de l’instruction, le greffe correctionnel, le bureau d’ordre d’audiencement, l’exécution des peines, l’instruction, le greffe du juge de l’application des peines, le greffe de la cour d’assises, la gestion des scellés et pièces à conviction, la reprographie des dossiers pénaux.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Pour les magistrats : les présidents de chambres de l’instruction, les conseillers de chambres de l’instruction, les présidents de chambre des appels correctionnels, les avocats généraux et substituts généraux, les juges et vice-présidents de l’application des peines, les juges et vice-présidents instruction, les procureurs adjoints, vice-procureurs et substituts du procureur. Services et personnels de ces services contribuant partiellement à cette action mais y étant rattachés à hauteur de leur concours en prévision et en restitution : Pour les fonctionnaires : le greffe du tribunal pour enfants, les régisseurs, les services du juge des libertés et de la détention. Pour les magistrats : les chefs de tribunal de grande instance, les juges et vice-présidents enfants, le juge des libertés et de la détention, les juges d’instance et de police, les magistrats du siège non spécialisés. Ventilation des effectifs par catégorie d’emplois : L’action « Conduite de la politique pénale et jugement des affaires pénales » bénéficie de 9 948 ETPT (3 499 ETPT magistrats et 6 449 ETPT fonctionnaires). Cet effectif se répartit comme suit :
 
@@ -1606,7 +1560,6 @@ Les dépenses de fonctionnement courant autres que celles relatives aux frais de
 Les crédits affectés à l’action « conduite de la politique pénale et jugement des affaires pénales » s’élèvent à la somme de 270 M€ en AE et en CP, soit 68 % de l’enveloppe globale des frais de justice. Ils sont de nature à financer les diverses dépenses ordonnées sur réquisitions ou ordonnances d’expertise délivrées par l’autorité judiciaire dans le cadre d’affaires pénales.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 55 -->
 
 La dotation allouée permettra, notamment, le financement :
 
@@ -1640,7 +1593,6 @@ L’action couvre l’ensemble des moyens humains et budgétaires permettant à 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1678,7 +1630,6 @@ En ce qui concerne les frais de justice, la dépense prévisionnelle 2010 est é
 L’action couvre l’ensemble des moyens humains et budgétaires permettant au Conseil supérieur de la magistrature de remplir sa mission en matière de nomination de magistrats et en matière disciplinaire. Sont concernés les nominations de magistrats du siège, les avis sur les nominations des magistrats du parquet mais également, en matière disciplinaire, les décisions prises à l’égard des magistrats du siège et les avis rendus à l’égard des magistrats du parquet. Outre ses prérogatives en matière de nomination et de discipline, le Conseil Supérieur de la Magistrature peut diligenter, en mandatant un ou plusieurs de ses membres, des missions d’information auprès de la Cour de cassation, des cours d’appel, des tribunaux et de l’École Nationale de la Magistrature.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 57 -->
 
 Les crédits de masse salariale du Conseil supérieur de la magistrature regroupent les rémunérations des personnels titulaires et détachés ainsi que les vacations des membres du Conseil. Le Conseil supérieur de la magistrature dispose de 13 ETPT (3 ETPT magistrats et 10 ETPT fonctionnaires), répartis comme suit :
 
@@ -1718,7 +1669,6 @@ Les crédits alloués au titre de cette action, d’un montant de 781 500 € en
 Cette action couvre l’ensemble des moyens humains et budgétaires permettant le fonctionnement du Casier judiciaire national (CJN), service à compétence nationale. Il est question ici, d’une part, de l’enregistrement des décisions devant être inscrites au Casier judiciaire national (majoritairement des décisions pénales ainsi que certaines décisions civiles, commerciales, administratives ou disciplinaires) et, d’autre part, de la délivrance des bulletins du Casier judiciaire national aux juridictions (n° 1), aux administrations (n° 2) et aux particuliers qui en font la demande (n° 3).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 L’enregistrement des décisions implique systématiquement l’intervention d’un opérateur tandis que les demandes de bulletin font l’objet soit d’un traitement informatique automatisé, soit d’un traitement atelier nécessitant l’intervention d’un agent. Le Casier judiciaire national dispose de 244 ETPT (3 ETPT magistrats et 241 ETPT fonctionnaires et autres personnels). Cet effectif se répartit comme suit :
 
@@ -1758,7 +1708,6 @@ Cette action regroupe uniquement des dépenses de frais de justice, évaluées p
 L’action couvre l’ensemble des moyens humains (crédits de rémunération des magistrats et des fonctionnaires qui y sont affectés) et budgétaires (crédits de fonctionnement) permettant à la Direction des services judiciaires de mettre en œuvre les politiques et de gérer les moyens. Il s’agit des personnels travaillant en administration centrale et des personnels des services judiciaires travaillant dans les services administratifs régionaux ou dans les juridictions à des tâches non juridictionnelles, le plus souvent administratives. Il est souligné que, parmi ces personnels, sont comptabilisés les chefs de cour d’appel qui, depuis le 1er janvier 2006, sont conjointement ordonnateurs secondaires des dépenses et des recettes des juridictions de leur ressort – à l’exception de certaines dépenses et des recettes d’investissement – et ont la qualité de pouvoir adjudicateur en matière de marchés publics. L’action englobe également la subvention pour charges de service public de l’opérateur « Établissement Public du Palais de Justice de Paris » (EPPJP) ainsi que des crédits d’investissement et d’intervention. L’EPPJP fait l’objet de développements supplémentaires dans la partie « Opérateurs ». L’action « soutien » couvre l’ensemble des moyens humains et budgétaires qui ne peuvent être ventilés sur les autres actions. Cette action comprend ainsi les divers personnels – magistrats et fonctionnaires – qui concourent simultanément, par leur fonction d’administration et de gestion, aux actions 01 et 02. Sont également rattachés à cette action les personnels d’administration centrale qui concourent au programme « Justice Judiciaire ». L’action « soutien » dispose ainsi de 5 384 ETPT (445 ETPT magistrats et 4 939 ETPT fonctionnaires). Cet effectif se décompose comme suit :
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 59 -->
 
 <!-- tableau id=p059-t349 pages=59 -->
 | Catégorie d’emplois | ETPT |
@@ -1794,7 +1743,6 @@ LES CREDITS DE FONCTIONNEMENT COURANT
 S’agissant du fonctionnement courant, cette action recouvre les dépenses de fonctionnement des actions n° 1 et 2 en raison de l’impossibilité pour les gestionnaires de répartir plus finement ces dépenses, qui sont le plus souvent indivises. Par ailleurs, il convient d’ajouter à cette dotation le montant prévisionnel des fonds de concours, estimé à 870 000 € en AE et en CP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p060-t143 pages=60 -->
 - **Titre** : Ces crédits sont répartis comme suit :
@@ -1831,7 +1779,6 @@ Pour 2010, les crédits affectés à ces dépenses sont de 182 250 000 € en AE
 -77 500 000 € en AE et 30 000 000 € en CP au titre des dépenses d’investissement liées à la carte judiciaire.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 61 -->
 
 AUTORISATIONS D’ENGAGEMENT
 
@@ -1859,7 +1806,6 @@ Hors carte judiciaire, le montant total des crédits de paiement s’élève à 
 Le montant des crédits relatifs aux dépenses d’intervention est de 9 932 431 € en AE et en CP, correspondant au montant de l’aide apportée aux avocats dont le barreau est supprimé dans le cadre de la réforme de la carte judiciaire (7 M€), à la participation de la Direction des services judiciaires au fonctionnement de l’Etablissement public d’exploitation du livre foncier informatisé (1 M€) et de la subvention allouée au Conseil National des Barreaux pour la formation des élèves avocats (1,93 M€).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p062-t151 pages=62 -->
 - **Titre** : ACTION n° 07 : Formation
@@ -1904,7 +1850,6 @@ Les crédits alloués à ce titre s’élèvent à 31,1 M€, soit :
 -19 M€ en AE et CP correspondant au montant de la subvention pour charges de service public accordée à l’École nationale de la magistrature.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 63 -->
 
 La diminution apparente du montant de la subvention par rapport à 2009 est liée aux modifications introduites dans la gestion budgétaire des emplois des auditeurs de justice. Jusque là gérés par l’Ecole nationale de la magistrature, les crédits y afférents sont désormais inscrits au titre 2 du programme 166, minorant à due concurrence le montant de la subvention pour charges de service public allouée à l’établissement. En ce qui concerne la formation des magistrats, il convient de se reporter aux développements particuliers relatifs à l’École nationale de la magistrature, présentés dans la partie « Opérateurs ». Les crédits relatifs au fonctionnement courant d’un montant de 12,1 M€ permettront de financer, d’une part les coûts de fonctionnement des auditeurs de justice à hauteur d’environ 3,2 M€ - il s’agit essentiellement des dépenses relatives aux indemnités de stage et aux frais de déplacement - et d’autre part, l’organisation de sessions de formation dans les cours d’appel et à l’école nationale des greffes. Sont exclues de cette dotation les dépenses de frais de déplacement occasionnées par les stages, désormais imputées sur l’action 6. En effet, depuis 2009, les dépenses relatives à la participation à des sessions de formation continue nationales sont prises en charge par les budgets opérationnels de programme des cours d’appel. Le budget dédié à la formation des personnels des services judicaires est en hausse de + 23,6 % par rapport à la dépense constatée en 2008 (7,2 M€). Cette évolution affecte l’enveloppe allouée à l’Ecole nationale des greffes (6,4 M€ prévus contre 4,8 M€ dépensés en 2008) afin de couvrir l’augmentation prévisionnelle des dépenses relatives aux indemnités de stage suite au jugement du tribunal administratif de Dijon du 7 mai 2009, ayant fait droit à la demande de stagiaires ayant introduit des recours en vue d’obtenir le versement d’indemnités de stage durant la scolarité à l’ENG. La dette est évaluée à 1,6 M€. Les crédits qui seront consacrés à la formation régionalisée sont évalués à 2,5 M€. ACTION n° 08 : Support à l’accès au droit et à la justice
 
@@ -1920,7 +1865,6 @@ La diminution apparente du montant de la subvention par rapport à 2009 est lié
 L’action « Support à l’accès au droit et à la justice » regroupe, d’une part, l’ensemble des moyens humains affectés dans les bureaux d’aide juridictionnelle, les personnels des maisons de la justice et du droit, et les personnels des conseils départementaux d’accès au droit chargés de leur gestion, de l’animation et de la conduite des programmes d’action de ces groupements d’intérêt public. D’autre part, cette action accueille également les personnels de l’administration centrale du Service de l’accès au droit, à la justice et à la politique de la ville se consacrant à l’aide juridictionnelle, au développement de l’accès au droit et du réseau judiciaire de proximité, et à l’aide aux victimes. 563 ETPT (13 ETPT magistrats et 550 ETPT fonctionnaires) sont affectés à l’action « Support à l’accès au droit et à la justice ».
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p064-t154 pages=64 -->
 - **Titre** : Cet effectif se répartit comme suit :
@@ -1937,7 +1881,6 @@ L’action « Support à l’accès au droit et à la justice » regroupe, d’u
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 166 Justice judiciaire 65 -->
 
 ## OPÉRATEURS
 
@@ -1988,7 +1931,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Justice judiciaire Programme n° 166 OPÉRATEURS PLF 2010 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2010,7 +1952,6 @@ L'École nationale de la magistrature est un établissement public administratif
 Dans le cadre projet de loi de finances de l'année 2010, une modification de périmètre, visant à fluidifier la gestion du corps des magistrats, a été introduite dans la gestion budgétaire des emplois des auditeurs de justice. Celle-ci a une incidence sur le montant de la subvention pour charges de service public allouée à l’ENM.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 166 Justice judiciaire 67 -->
 
 Les crédits destinés à la rémunération des auditeurs de justice sont désormais inscrits sur le titre 2 « dépenses de personnel » du programme 166, minorant à due concurrence le montant de la subvention pour charges de service public allouée à l’établissement. Par ailleurs, les dépenses de fonctionnement directement liées à la formation initiale des auditeurs de justice seront en 2010 prises en charge sur les crédits du titre 3 du programme 166. Il s’agit des frais de déplacement et des indemnités de stage des auditeurs de justice. Là encore, cette modification de périmètre minore à due concurrence la subvention versée à l’ENM.
 
@@ -2064,12 +2005,10 @@ Les recettes et ressources autres que celles de l’État se décomposent de la 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Justice judiciaire Programme n° 166 OPÉRATEURS PLF 2010 -->
 
 Action n°1 : Assurer le recrutement des auditeurs de justice L’action couvre l’ensemble des moyens humains et budgétaires permettant d’assurer le recrutement des auditeurs de justice, à savoir l’ensemble des personnels du service concours de l’ENM et des membres des jurys. La masse salariale comprend les salaires des personnels magistrats et non magistrats ainsi que les vacations versées aux jurys et les salaires des stagiaires en cycles préparatoires. Les dépenses de fonctionnement recouvrent les frais liés à l’organisation des trois concours d’accès à l’ENM, les cycles préparatoires (les IEJ), les dépenses liées aux visites médicales des auditeurs de justice ainsi que les frais de déplacement des personnels et jurys. Action n° 2 : Assurer la formation initiale des auditeurs de justice L’action couvre l’ensemble des moyens humains et budgétaires permettant d’assurer la formation initiale des auditeurs de justice, à savoir l’ensemble des personnels des services Études et Stages de l’ENM, des directeurs de centres de stage et des intervenants. La masse salariale comprend les salaires des personnels magistrats et non magistrats ainsi que les vacations versées aux intervenants, les indemnités des directeurs de centre de stage et des salaires et indemnités des auditeurs de justice. Les dépenses de fonctionnement recouvrent les frais liés aux périodes d’étude et de stages extérieurs des auditeurs de justice ainsi que les frais de déplacement des personnels, des auditeurs de justice et des intervenants. Action n° 3 : Assurer la formation continue des magistrats français L’action couvre l’ensemble des moyens humains et budgétaires permettant d’assurer la formation continue des magistrats, à savoir l’ensemble des personnels des services de la Formation Continue de l’ENM, des magistrats délégués à la formation et des intervenants. Les dépenses de fonctionnement par nature recouvrent les frais liés aux sessions de formation, colloques, cycles de formation et stages extérieurs de la formation continue nationale ainsi que les frais de déplacement des personnels et des intervenants. Action n° 4 : Assurer la formation des magistrats étrangers L’action couvre l’ensemble des moyens humains et budgétaires permettant d’assurer la formation des magistrats étrangers, à savoir l’ensemble des personnels du Département International de l’ENM, et des intervenants. Les dépenses de fonctionnement concernent essentiellement les frais liés aux sessions de formation du Centre Europe, les stages extérieurs, l’accueil des délégations étrangères et les charges de fonctionnement du département des langues. On trouve également les frais de déplacement des personnels, des intervenants. Action n° 5 : Assurer la formation initiale et continue des collaborateurs de justice L’action couvre l’ensemble des moyens humains et budgétaires permettant d’assurer la formation initiale et continue des collaborateurs de justice, juges de proximité, juges consulaires et délégués du procureur. Les moyens humains se composent pour partie des personnels des services Études et Stages ainsi que de ceux de la Formation Continue Nationale de l’ENM, et des intervenants. Les dépenses de fonctionnement recouvrent les frais liés aux sessions de formations et ceux relatifs aux déplacements et stages des juges de proximité. Action n° 6 : Action soutien L’action couvre l’ensemble des moyens humains et budgétaires qui ne peuvent pas être ventilés sur les autres actions. Ainsi, cette action comprend les divers personnels, magistrats et fonctionnaires qui concourent simultanément, par leur fonction d’administration et de gestion, à l’ensemble des actions.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 166 Justice judiciaire 69 -->
 
 Cette action recouvre les dépenses d’activité (fournitures, télécommunication), de structure (fluides, nettoyage, maintenance) et d’équipement des actions 1 à 5 en raison de l’impossibilité de les ventiler. Elle concerne également les dépenses d’entretien immobilier, d’agencements et installations ainsi que toutes les charges liées à l’informatique et l’acquisition de petits équipements.
 
@@ -2100,7 +2039,6 @@ L’Établissement public du Palais de Justice de Paris est un établissement pu
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Justice judiciaire Programme n° 166 OPÉRATEURS PLF 2010 -->
 
 Le montant de la subvention pour charges de service public de l’Etablissement public du palais de justice de Paris au titre de l’année 2008 a été ajusté au vu de la situation financière de l’établissement, notamment au regard du faible taux de consommation et du niveau élevé de son fonds de roulement. Dans ce contexte particulier, le responsable de programme a effectué un nouvel ajustement en 2009 portant le montant de la subvention, en loi de finances initiale, à hauteur de 680 000 € afin de mettre en cohérence les moyens alloués à l’activité prévisible de l’EPPJP. Cette décision a été motivée, en outre, par le niveau de la trésorerie de l’établissement qui, compte tenu de raisons objectives et conjoncturelles, était excessif, comme en témoignent les produits financiers en résultant. En 2010, le montant de la subvention pour charges de service public est significativement revalorisé afin d’allouer les moyens nécessaires à l’EPPJP pour l’exécution de sa mission.
 
@@ -2139,7 +2077,6 @@ Les recettes et ressources autres que celles de l’État se décomposent de la 
 -sous la rubrique « autres subventions », sont comptabilisés les crédits transférés des comptes d’investissement vers les comptes de fonctionnement ; - sous la rubrique « ressources propres et autres », sont essentiellement comptabilisés les produits des placements financiers. Le budget prévisionnel 2009 tient compte du changement d’imputation comptable des dépenses précédemment comptabilisées sur l’opération de construction, et désormais prises en charge sur les comptes de fonctionnement. Cela se traduit par un transfert de crédits en 2009 de 100 000 € figurant sous la rubrique « autres subventions » permettant le financement des dépenses relatives à la communication institutionnelle, à des études techniques et à des expertises juridiques générales.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 166 Justice judiciaire 71 -->
 
 En 2009, l’équilibre entre les recettes et les dépenses est réalisé grâce à un prélèvement sur le fonds de roulement d’un montant de 943 000 €.
 
@@ -2155,7 +2092,6 @@ En 2009, l’équilibre entre les recettes et les dépenses est réalisé grâce
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Les emplois inscrits au budget de l’établissement public sont des emplois consacrés spécifiquement à la réalisation du projet. Le niveau de consommation des emplois constaté en 2008 est en cohérence avec l’activité de l’établissement. Pour 2010, il est envisagé de procéder à de nouveaux recrutements, dans le respect du plafond des autorisations d’emploi alloué à cet opérateur, afin de faire face au surcroît d’activité généré par l’actualisation du programme de construction lié au choix du nouveau site d’implantation.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Justice judiciaire Programme n° 166 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2236,7 +2172,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 ENTRETIEN DES BATIMENTS DE L’ETAT
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 166 Justice judiciaire 73 -->
 
 <!-- tableau id=p073-t184 pages=73 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2284,7 +2219,6 @@ Ces crédits ont été répartis selon des modalités particulières.
 Les crédits de titre 2 et ceux du titre 3 relatifs au fonctionnement courant ont été ventilés sur les actions « Traitement et jugement des contentieux civils » et « Conduite de la politique pénale, orientation et jugement des affaires pénales », au prorata des crédits de titre 2 inscrits directement sur ces deux actions, soit respectivement 54,7 % et 45,3 %.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Justice judiciaire Programme n° 166 ANALYSE DES COÛTS PLF 2010 -->
 
 Par ailleurs, les crédits de titre 3, relatifs aux frais de justice sont répartis sur les actions « Traitement et jugement des contentieux civils » et « Conduite de la politique pénale, orientation et jugement des affaires pénales », au prorata des crédits de frais de justice inscrits directement sur ces deux actions, soit respectivement 16,7 % et 83,3 %.
 
@@ -2313,7 +2247,6 @@ En matière de crédits de fonctionnement courant, la somme de 1 540 216 € a �
 Le montant à déverser ainsi calculé est ensuite prélevé sur les actions « Traitement et jugement des contentieux civils », « Conduite de la politique pénale, orientation et jugement des affaires pénales », « Cassation », au prorata des crédits « autres titres » inscrits sur ces actions, soit respectivement 32,5 %, 66,3 % et 1,2%. Ce prorata tient compte de la ventilation interne préalable des crédits inscrits sur les actions « Soutien » et « Formation ».
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 166 Justice judiciaire 75 -->
 
 #### FONCTIONS DE SOUTIEN MINISTÉRIELLES ET MODALITÉS DE VENTILATION DES CRÉDITS
 
@@ -2350,7 +2283,6 @@ Ces crédits font l’objet d’une ventilation sur les actions « Traitement et
 # PROGRAMME 107
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2010 Administration pénitentiaire Programme n° 107 77 -->
 
 #### PROGRAMME 107
 
@@ -2371,7 +2303,6 @@ Ces crédits font l’objet d’une ventilation sur les actions « Traitement et
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Administration pénitentiaire Programme n° 107 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2392,12 +2323,10 @@ L’administration pénitentiaire met en œuvre l’une des fonctions régalienn
 - - améliorer la qualité de la prise en charge du condamné en milieu ouvert (objectif 6). 2 - Garantir les droits des détenus et accroître la qualité du service rendu en matière d’accueil des familles et d’accès aux soins. L’administration pénitentiaire est tenue d’offrir aux personnes détenues les conditions les plus proches d’une situation de droit commun.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 107 Administration pénitentiaire 79 -->
 
 A titre d’exemple, la formation n’est pas seulement l’une des conditions de la réinsertion des personnes écrouées ; elle est également un droit fondamental, figurant dans les textes du Conseil de l’Europe et inscrit dans le code de procédure pénale (objectif 5). De même, la loi n° 94-43 du 18 janvier 1994 relative à la santé publique et à la protection sociale vise à assurer aux personnes détenues une qualité et une continuité des soins équivalentes à celles offertes à l’ensemble de la population (objectif 4). Le maintien des liens familiaux apparaît comme une nécessité non seulement pour favoriser la réinsertion sociale des détenus (et donc la prévention de la récidive) mais également pour garantir l’exercice effectif par les détenus de leur droit au respect de la vie familiale (objectif 4). Dans le droit fil de cet objectif de garantie des droits des détenus, la révision générale des politiques publiques préconise que de nouveaux programmes immobiliers soient engagés, pour compenser la fermeture progressive des établissements les plus vétustes. Il ne s’agit donc pas tant d’accroître les capacités d’accueil en établissement que de substituer, à des établissements anciens, des établissements neufs correspondant aux standards contemporains posés par le Conseil de l’Europe. D’une manière plus générale, et selon la règle pénitentiaire européenne n°72-1, « les prisons doivent être gérées dans un cadre éthique soulignant l’obligation de traiter tous les détenus avec humanité et de respecter la dignité inhérente à tout être humain…». Les règles pénitentiaires européennes constituent depuis 2007 une charte d’action pour l’administration pénitentiaire. Outre un travail de diffusion des RPE auprès de ses personnels, l’administration pénitentiaire a engagé une réflexion pour confronter la conformité des pratiques professionnelles des personnels pénitentiaires avec les RPE, via une expérimentation, dans 28 établissements de la mise en application concrète de 8 RPE représentant un réel enjeu pour la prise en charge des personnes détenues. Ces recommandations posent des orientations précises sur la procédure d’accueil des personnes détenues entrantes, le repérage et l’orientation de la population pénale, l’élaboration d’un parcours d’exécution de peine (PEP), le traitement des requêtes des personnes détenues, le respect d’un cadre éthique pour les personnels et la nécessaire information des publics. Parallèlement à cette expérimentation, un référentiel de principes et de pratiques professionnelles a été élaboré en 2008. Décliné sous la forme d’engagements de services concrets et mesurables, ce référentiel constitue désormais la charte d’action du service public pénitentiaire d’application des RPE et doit ainsi participer à l’harmonisation actuelle et future des pratiques professionnelles. 3 - Parvenir à une meilleure efficience, c’est-à-dire optimiser l’utilisation des moyens humains et matériels dont dispose l’Administration pénitentiaire. Dans ce domaine, les efforts porteront sur l’adaptation du parc immobilier aux catégories de populations accueillies (objectif 2). Dans le prolongement de cette recherche d’une plus grande efficience, la révision générale des politiques publiques préconise, à niveau de sécurité constant, d’abaisser les coûts de construction des établissements pénitentiaires en recherchant des économies de conception, en standardisant les établissements et en optimisant leur taille (objectif 2). L‘administration pénitentiaire n’a pas retenu d’indicateur de coût dans ses objectifs de performance. En effet, le coût d’une journée de détention doit être utilisé avec précaution, car s’il permet des comparaisons dans le temps, entre différentes structures et différents modes de gestion (gestion publique et gestion déléguée), son interprétation est délicate – une baisse du coût peut signifier soit un gain de productivité, soit une baisse de la qualité – et ce ratio doit être analysé au regard du taux d’occupation des établissements. Pour autant, des données relatives au coût de la journée de détention figurent dans le projet annuel de performances mais dans sa partie « justification au premier euro ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Administration pénitentiaire Programme n° 107 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 <!-- tableau id=p080-t189 pages=80 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -2424,7 +2353,6 @@ A titre d’exemple, la formation n’est pas seulement l’une des conditions d
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 107 Administration pénitentiaire 81 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2453,7 +2381,6 @@ A titre d’exemple, la formation n’est pas seulement l’une des conditions d
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -2480,7 +2407,6 @@ A titre d’exemple, la formation n’est pas seulement l’une des conditions d
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 107 Administration pénitentiaire 83 -->
 
 <!-- tableau id=p083-t237 pages=83 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2506,7 +2432,6 @@ A titre d’exemple, la formation n’est pas seulement l’une des conditions d
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Administration pénitentiaire Programme n° 107 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2530,7 +2455,6 @@ Action n°02 (17,26%)
 Action n°04 (12,80%)
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 107 Administration pénitentiaire 85 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2551,7 +2475,6 @@ Le service public pénitentiaire participe à l’exécution des décisions et s
 - l’établissement public de santé national à Fresnes est un hôpital accueillant les détenus et sécurisé par l’administration pénitentiaire. L’administration pénitentiaire a confié à des groupements privés, au sein de 38 établissements (32 établissements pour majeurs et 6 EPM), la gestion des fonctions de restauration, cantine, hôtellerie, maintenance, transport, formation professionnelle et travail. La loi du 22 juin 1987 relative au service public pénitentiaire instaure en effet la possibilité pour l’État de confier à des groupements d’entreprises, sous forme de marchés publics multiservices, la gestion des fonctions autres que celles de direction, de tenue des greffes et de surveillance. Dans le cadre de sa mission d’insertion, l’Administration pénitentiaire a mis en place des services pénitentiaires d’insertion et de probation (SPIP) à compétence départementale qui interviennent en faveur des détenus notamment pour la préparation à la sortie et en faveur des personnes faisant l’objet d’une mesure de suivi. L’action de ces services se fait essentiellement en collaboration avec des partenaires publics ou associatifs. Pour assurer la formation initiale et les formations d’adaptation à un nouvel emploi des personnels pénitentiaires – au nombre de 32 837, dont 24 341 personnels de surveillance et 3 747 personnels d’insertion et de probation, au 1er janvier 2009 – l’Administration pénitentiaire dispose d’une école nationale de formation (transformée en établissement public depuis novembre 2000 et délocalisée à Agen, ENAP) qui accueille plus de 7 000 personnes en formation initiale ou en formation continue par an.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Administration pénitentiaire Programme n° 107 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -2562,7 +2485,6 @@ ACTION n° 02 : Accueil et accompagnement des personnes placées sous main de ju
 ACTION n° 04 : Soutien et formation
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 107 Administration pénitentiaire 87 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -2585,7 +2507,6 @@ L’action 1 est composée de fonctions relevant de la garde des personnes déte
 - la sécurité. Les crédits mobilisés pour faire face à cette action sont essentiellement des crédits de personnels et des crédits d’équipement. Il s’agit de veiller à la garde des détenus et au contrôle des personnes faisant l’objet d’une mesure de suivi judiciaire, de permettre la création et la maintenance de places adaptées et en nombre suffisant et de veiller à la sécurité, tant à l’intérieur de la détention qu’à l’extérieur. La population détenue en France correspond à un taux d’incarcération de 102,9 pour 100.000 habitants au 1er janvier 2009. Les données du Conseil de l’Europe (Statistiques pénales annuelles du Conseil de l’Europe « Space I » - enquête 2008, dernière disponible) montrent que la France avec un taux de détention de 99,9 au 1er septembre 2007 se situe en dessous de la médiane (109,5), le taux minimum étant de 38,1 en Islande (hors Liechtenstein et San Marino) et le taux maximum de 626,9 pour la Fédération de Russie. L’Allemagne connaît un taux de 94,5 l’Italie de 78,4, les Pays Bas de 113,1, l’Espagne de 150,2 et le Royaume Uni de 147,5. La garde des personnes détenues constitue une fonction importante pour les personnels pénitentiaires. 24 341 agents sont concernés. La fonction de garde est étroitement liée à la mission de réinsertion : par leur contact quotidien avec la population pénale, par leur écoute et leur vigilance, les surveillants contribuent à donner aux personnes détenues les repères et les comportements qui sont autant de conditions à leur bonne préparation à la sortie. Pour accompagner les détenus lors de l’exécution de leur peine et préparer leur sortie, les personnels d’insertion et de probation de l’administration pénitentiaire sont fortement mobilisés. C’est une fonction primordiale pour éviter la récidive. Parallèlement à la garde effectuée en établissement, l’administration pénitentiaire suit, à travers les services pénitentiaires d’insertion, les personnes faisant l’objet d’une mesure de suivi décidée par l’autorité judiciaire. Afin de favoriser la réinsertion et d’éviter les problèmes de surpopulation carcérale, l’administration développe depuis plusieurs années, de façon très dynamique, les alternatives à l’incarcération. Le placement sous bracelet électronique est une mesure sur laquelle l’administration porte tout particulièrement ses efforts. Ce dispositif est complété par le placement sous surveillance mobile (PSEM) dont l’expérimentation a commencé en 2006. Au 1er septembre 2009, le taux d’aménagement de peine s’élevait à 13,6 % des condamnés (7 065 aménagements de peine pour 52 110 condamnés), contre 10,8 % au 1er septembre 2008 (5 350 aménagements de peine pour 49 480 condamnés). Pour assurer la garde des personnes détenues, l’administration doit disposer d’un parc immobilier pénitentiaire apte à assurer la garde des personnes placées en détention, en adaptant la contrainte de sécurité au degré de dangerosité. La garde des détenus renvoie donc pour partie aux questions immobilières : il s’agit de disposer d’une capacité d’accueil suffisante et adaptée aux décisions pénales et d’assurer la garde des personnes majeures et mineures. Des moyens importants en crédits d’équipement sont gérés par l’administration pénitentiaire pour partie directement (maintenance lourde et rénovation du parc existant) et pour partie délégués à l’Agence publique pour l’immobilier de la justice (APIJ) pour la construction de nouveaux établissements. Un volet particulier des crédits d’équipement et une partie des crédits de fonctionnement sont consacrés à la sécurisation des établissements (soit 5 à 10% des crédits hors titre 2 selon les années). ACTION n° 02 Accueil et accompagnement des personnes placées sous main de justice
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Administration pénitentiaire Programme n° 107 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 17,3 %
 
@@ -2600,7 +2521,6 @@ Au-delà des prestations d’hôtellerie et de restauration, sont inclus dans ce
 La mission de réinsertion sociale confiée à l’administration pénitentiaire par la loi du 22 juin 1987 s’appuie notamment sur l’insertion professionnelle, favorisée en détention par le travail pénitentiaire, la formation générale et professionnelle, ainsi que par une préparation active à la sortie. La population détenue présente en effet des carences lourdes en socialisation, en formation initiale et en qualification professionnelle qui obèrent sa capacité à s’intégrer durablement sur le marché du travail. Ce dernier constat a également amené l’administration pénitentiaire à développer des actions de lutte contre l’illettrisme (repérage, enseignement…). Les personnes détenues connaissent ainsi un pré repérage de l’illettrisme par le personnel pénitentiaire dans les maisons d’arrêt et les quartiers maisons d’arrêt. Lorsque ce prérepérage s’avère positif, il est suivi par un repérage de l’illettrisme, effectué par des enseignants.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 107 Administration pénitentiaire 89 -->
 
 Les activités proposées dans les établissements pénitentiaires pour préparer la réinsertion des publics qui leur sont confiés sont assurées soit directement par l’institution pénitentiaire, soit avec le concours d’autres administrations ou d’associations. Ainsi, l’enseignement en milieu pénitentiaire est assuré essentiellement par des enseignants de l’Éducation Nationale organisés au sein d’une unité pédagogique implantée dans chaque région pénitentiaire sous l’autorité des recteurs. La formation professionnelle des détenus s’articule autour de trois priorités :
 
@@ -2625,7 +2545,6 @@ L’action 4 vise 3 axes prioritaires :
 - former les personnels. Cette action regroupe les personnels gestionnaires, spécialistes (techniciens, informaticiens, régisseurs) et formateurs des établissements pénitentiaires. Elle recouvre essentiellement les crédits de rémunération de ces personnels et les crédits de fonctionnement des sièges de l’administration centrale, des directions interrégionales des services pénitentiaires, des établissements, des services pénitentiaires d’insertion et de probation ainsi que les budgets de l’École nationale de l’administration pénitentiaire (ENAP) et du Service de l’emploi pénitentiaire (SEP). Les moyens d’administration générale recouvrent l’essentiel des frais de fonctionnement liés aux personnels des différentes actions et notamment toutes les dépenses indivises associées à l’occupation des locaux (fluides, loyers….) et celles liées à leurs aménagements (mobiliers, bureautique…). S’ajoutent également les dépenses de fournitures de bureau des personnels pénitentiaires. Les différents postes de dépenses informatiques sont les suivants : achats de matériel, marchés de maintenance d’applications, développements applicatifs, prestations d’assistance à la maîtrise d’ouvrage, entretien du dispositif de visioconférence, formation des personnels informatiques. Les dépenses pour le développement du parc informatique sont essentiellement liées à l’achat et au renouvellement des postes ainsi que les fournitures consommables, la maintenance de ces équipements étant prise en charge par le programme 310 « Conduite et pilotage de la politique de la justice ». Les projets applicatifs nationaux sont gérés par ce même programme comme l’ensemble des dépenses d’infrastructure.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Administration pénitentiaire Programme n° 107 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Cette action concerne également la formation initiale et continue des personnels de l’Administration pénitentiaire. Cette formation s’articule autour de deux axes :
 
@@ -2640,7 +2559,6 @@ Cette action concerne également la formation initiale et continue des personnel
 - gérer la régie industrielle des établissements pénitentiaires (RIEP). La RIEP est un compte spécial du Trésor (compte de commerce 909), créé par la loi du 31 décembre 1950.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 91 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2671,7 +2589,6 @@ Précisions méthodologiques
 Définition : Nombre d’évasions au cours de l’année considérée pour 10.000 détenus. Un accent particulier est mis sur les évasions sous garde directe, plus particulièrement des évasions depuis l’intérieur des établissements pénitentiaires. L’indicateur tend à mettre les services dans une dynamique d’efficience. L’objectif 2010 vise à réduire de 0,5 points par rapport à 2009 le taux des évasions sous garde pénitentiaire directe, et à maintenir cet objectif jusqu’en 2011 malgré la prévision de hausse de la population détenue. Le « taux d’évasions hors établissements pénitentiaires : en aménagements de peine » demeure constant pour la cible 2011 alors que les aménagements de peine passent de 14 % en 2009 à 20 % en 2011. En ce qui concerne les évasions hors établissements, les non-retours de permissions de sortie (hors escorte) ne sont pas inclus dans le nombre des évasions retenu pour le calcul du taux. En effet, seules les évasions réalisées sous garde pénitentiaire sont comptabilisées. La cible vise la stabilisation de l’indicateur malgré l’accroissement des risques liés à la mise en œuvre d’une politique volontariste de préparation à la sortie et d’aménagement des peines. Sources de données : DAP/Sous direction de l’état major de sécurité. Fréquence : annuelle.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 #### INDICATEUR 1.2 : Taux d’incidents pour 10 000 détenus
 
@@ -2709,7 +2626,6 @@ Un programme de construction d’établissements pénitentiaires est actuellemen
 - Indicateur n° 2 : Taux de places spécialisées créées depuis 2008 Les places créées concernent aussi bien la maîtrise d’œuvre DAP que celle de l’agence pour la maîtrise d’ouvrage des travaux du ministère de la justice. En raison des délais de construction des programmes immobiliers, ne sont pris en compte que les établissements ayant une date d’ouverture prévue dans le courant de l’année concernée.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 93 -->
 
 #### INDICATEUR 2.1 : Taux d’occupation (moyen annuel) des places spécialisées
 
@@ -2751,7 +2667,6 @@ Le numérateur comprend le nombre de places spécialisées créées depuis 2008,
 - pour les centres de peines aménagées : le centre de Faa’ a (32 places). Pour l’année 2010, les places créées concernent les centres de semi-liberté/ centres pour peines aménagées de Gradignan (82 places dont 29 pour peines aménagées), Avignon (51 places) et Aix (82 places dont 29 pour peines aménagées), le CSL de Caen (50 places) Pour l’année 2011, les places créées concernent les phases 1 et 2 des QCP (soit 10 sites pour un total de 900 places) + le centre de réinsertion de Poitiers (84 places réparties en 32 places de semi-liberté et 52 pour peines aménagées) Pour l’année 2012 : CSL de Nouméa (80 places) ; QCP de Fleury Mérogis (120 places) ; phase 3 des QCP (9 sites soit 810 places), QCP de Nantes (60 places) Sources de données : DAP/Sous direction de l’organisation et du fonctionnement des services déconcentrés. Fréquence : annuelle.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 #### OBJECTIF n° 3 : Développer les aménagements de peine
 
@@ -2781,7 +2696,6 @@ Précisions méthodologiques
 Le numérateur est la moyenne des 12 relevés mensuels du nombre de personnes condamnées sous écrou bénéficiant d’un aménagement de peine. Le dénominateur est la moyenne des 12 relevés mensuels de l’ensemble des personnes condamnées sous écrou. Sources de données : Sous direction des personnes placées sous main de justice - Bureau des études, de la prospective et des méthodes. Extraction GIDE Fréquence : annuelle.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 95 -->
 
 #### OBJECTIF n° 4 : Améliorer les conditions de détention
 
@@ -2795,7 +2709,6 @@ Favoriser le maintien des liens familiaux des personnes détenues fait partie de
 - Sous-indicateur n° 2 : Taux d’occupation des UHSI et UHSA L’arrêté du 24 août 2000 a prévu la création de 8 UHSI dans les centres hospitaliers universitaires de Bordeaux, Lille, Lyon, Marseille, Nancy, Rennes, Toulouse et au sein de l’Assistance Publique Hôpitaux de Paris (Pitié Salpêtrière). Ces UHSI ont vocation à rassembler la majorité des hospitalisations programmées (entre 60 et 80%), hors urgences et hospitalisation de jour qui demeurent du ressort des chambres sécurisées, au sein des hôpitaux de proximité. Au 1er janvier 2009, 6 UHSI étaient ouvertes, soit 122 lits. La loi n° 2002-1138 du 9 septembre 2002 d’orientation et de programmation pour la justice a prévu la mise en place d’unités hospitalières spécialement aménagées (UHSA) pour l’hospitalisation complète des personnes détenues atteintes de troubles mentaux. Les UHSA constitueront, à terme, une amélioration de l’offre d’accès aux soins au bénéfice de ces patients détenus. Les neuf premières unités devraient ouvrir entre 2010 et 2012. Les UHSA constitueront, à terme, une amélioration de l’offre d’accès aux soins au bénéfice des patients détenus.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 #### INDICATEUR 4.1 : Maintien des liens familiaux
 
@@ -2832,7 +2745,6 @@ La mission de réinsertion sociale confiée à l’administration pénitentiaire
 - Indicateur n°1 : Pourcentage de personnes détenues stagiaires de la formation professionnelle ou scolarisées par l’éducation nationale.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 97 -->
 
 L’avantage de cet indicateur est qu’il donne une vision globale et immédiate de l’offre de formation, mais la projection démographique est complexe car elle repose sur des données qui ne sont pas maîtrisées par l’administration pénitentiaire. Ainsi le taux peut baisser car l’effectif des personnes détenues augmente plus rapidement que celui des personnes en formation et la surpopulation des maisons d’arrêt peut générer des difficultés d’organisation de ces formations. L’évolution de ce taux est également tributaire des moyens financiers et humains alloués par les ministères partenaires : l’éducation nationale, pour le nombre d’enseignants et d’heures supplémentaires, et le ministère de l’emploi pour les crédits nationaux du Fonds Social Européen accordés dans le cadre du programme 2007-2013.
 
@@ -2860,7 +2772,6 @@ Précisions méthodologiques
 Le pourcentage de personnes détenues stagiaires de la formation professionnelle comptabilise au numérateur le nombre de détenus effectuant un stage de formation professionnelle au cours d’une semaine de référence. La consigne donnée pour le comptage des détenus en formation est de ne prendre en compte que ceux qui « sont inscrits aux cours de manière régulière ». Le dénominateur comptabilise le nombre de personnes écrouées et présentes dans l’établissement au 1er jour de la semaine de référence. Le pourcentage de personnes détenues scolarisées par l’Éducation nationale comporte au numérateur le nombre de détenus suivant un cours d’enseignement général au cours d’une semaine de référence. Les personnes comptabilisées doivent être inscrites aux cours de manière régulière. Le dénominateur comptabilise le nombre de personnes écrouées et présentes dans l’établissement au 1er jour de la semaine de référence. La prévision actualisée 2009 est diminuée respectivement de 0,7 point pour la mesure du pourcentage de personnes détenues stagiaires de la formation professionnelle et de 0,6 point pour le mesure du pourcentage de la formation professionnelle par rapport à la prévision 2009. Elle tient compte du résultat 2008 qui n’était pas connu lors de l’établissement du PAP 2009. Cette situation tient compte d’une évolution de la population carcérale plus rapide que l’évolution de la population en formation ou scolarisée et de l’allongement de la durée de formation hebdomadaire qui passe de 7 heures à 7,2 heures en enseignement et de 17,1 à 17,2 heures en formation professionnelle. Le premier indicateur de contexte mesure le nombre d’heures stagiaires de la formation professionnelle alors que le deuxième indicateur de contexte mesure le nombre d’heures professeurs de l’éducation nationale. Dans les deux cas, la réalisation 2008 a été corrigée du changement de périmètre « nombre d’heures planchers » à « doit être inscrit en cours de manière régulière ».
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 L’indicateur de contexte relatif au nombre d’heures stagiaires de la formation professionnelle varie fortement avec la baisse des crédits nationaux du fonds social Européen sur le programme 2007/2013. C’est la raison pour laquelle il n’est renseigné qu’a posteriori. Cet indicateur varie également en fonction des ouvertures de nouveaux établissements. L’indicateur du nombre d’heures professeurs de l’Éducation nationale (heures de cours collectifs) est principalement consommé par les établissements pour mineurs dont la durée moyenne de cours est de 16 à 18 heures alors qu’elle est de 7,2 pour les détenus majeurs. Sources de données : Les données sont extraites de l’applicatif ATF de GIDE déployé en octobre 2006 DAP/Sous direction des personnes placées sous main de justice - bureau du travail, de la formation et de l’emploi (bureau référent). Fréquence : annuelle.
 
@@ -2883,7 +2794,6 @@ Le numérateur comptabilise le nombre de personnes écrouées exerçant une acti
 Une décision de justice ne prend tout son sens que si elle est exécutée dans les meilleures conditions. Plus le suivi est adapté, plus l’action judiciaire est perceptible et compréhensible pour le condamné lui-même, sa famille, son entourage, la victime et l’opinion publique en général. L’objectif est ici d’appréhender l’activité du milieu ouvert et de mesurer son efficacité. Au 1er janvier 2009, on comptait environ 159 232 personnes suivies par les services pénitentiaires d’insertion et probation en milieu ouvert, et le sursis avec mise à l’épreuve (SME) représentait les 3/4 de l’ensemble des mesures. Le respect des obligations par le justiciable dans le cadre d’un SME est l’un des éléments de la bonne exécution des mesures de justice et constitue un indicateur représentatif du milieu ouvert. Par le suivi qu’il instaure auprès des personnes placées sous main de justice, le SPIP est un des acteurs majeurs de ce dispositif. Commentaires sur le choix de l’indicateur : Indicateur 1 : L’indicateur répond aux critères de représentativité (le SME est la mesure la plus représentative du milieu ouvert : environ ¾ des mesures), de performance et de précision.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 99 -->
 
 #### INDICATEUR 6.1 : Pourcentage de personnes condamnées à un sursis avec mise à l’épreuve ayant respecté l’obligation d’indemniser les victimes
 
@@ -2900,7 +2810,6 @@ Précisions méthodologiques
 Pour les années antérieures à 2008, l’obligation retenue portait sur l’obligation de soins et la durée de prise en compte pour le sursis avec mise à l’épreuve était de 36 mois. A partir de 2008, l’obligation retenue est la réparation des dommages causés par l’infraction. (Cf. CP 132-45, 5°) pour l’ensemble des sursis avec mise à l’épreuve (dont la durée ne peut être inférieure à 12 mois ni supérieure à 36 mois). L’indicateur porte sur les personnes en fin de mesure. L’évolution de la cible 2011 tient compte de la réalisation 2008 et de l’actualisation de la prévision 2009. Sources de données : Les données sont extraites de l’application informatique APPI (application des peines, probation, insertion). Fréquence : annuelle.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2950,7 +2859,6 @@ AE = CP
 [^11]: 11 400 000
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 101 -->
 
 <!-- tableau id=p101-t147 pages=101 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2995,7 +2903,6 @@ Les prévisions permettent d’estimer à 1260 le nombre de sorties nettes de pe
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### HYPOTHÈSES D’ENTRÉES
 
@@ -3051,7 +2958,6 @@ Les prévisions de recrutement par concours s’établissent à 2 123 ETP, inclu
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 103 -->
 
 <!-- tableau id=p103-t150 pages=103 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -3094,7 +3000,6 @@ Effectifs gérés au PAE 2010 (en ETP). Les précédentes années, les effectifs
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 L’exécution n-1 a fait l’objet d’un débasage de 0,3 M€ correspondant au coût de la garantie individuelle du pouvoir d’achat. Le coût de la mesure de réduction des cotisations sociales au titre des heures supplémentaires, résultant de la mise en œuvre du décret n°2007-1430 du 4 octobre 2007 portant application aux agents publics de l’article 1er de la loi n°2007-1223 du 21 août 2007 en faveur du travail de l’emploi et du pouvoir d’achat, est provisionné à hauteur de la prévision d’exécution 2009, soit 5,63 M€. Le montant de 5,88 M€ de la ligne « Autres » comprend notamment le coût de l’indemnisation des comptes épargne temps (CET) prévue par le décret n° 2002-634 du 29 avril 2002 modifié portant création du compte épargne temps dans la fonction publique de l’État et dans la magistrature, qui est estimé à 0,58 M€ hors CAS pensions. Dans cette ligne, figurent également des crédits complémentaires à hauteur de 4,5 M€ alloués au titre de l’amélioration des conditions de travail dans les établissements pénitentiaires (250 ETP).
 
@@ -3130,7 +3035,6 @@ L’exécution n-1 a fait l’objet d’un débasage de 0,3 M€ correspondant a
 Les crédits du titre 2 du programme s’élève à 1 698,53 M€ compte tenu d’un transfert de crédits de 0,30 M€ en faveur des programmes 108 « Administration territoriale » et 129 « Coordination du travail gouvernemental ». Le PLF 2010 a été construit avec une hypothèse de valeur moyenne du point fonction publique de 55,42 € intégrant une hausse de 0,73 % en masse. Il intègre l’impact en 2010 des hausses du point fonction publique intervenues en 2009 (+0,5 % le 1er juillet 2009 et + 0,3 % le 1er octobre 2009) au titre de l’extension en année pleine, soit 4,98 M€ hors
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 105 -->
 
 CAS pensions. La revalorisation prévue pour 2010 (+0,5 % le 1er juillet 2010) est également prise en compte, soit 2,62 M€ hors CAS pensions. Le montant des mesures bas salaires compte tenu notamment de la revalorisation du SMIC est estimé à 0,88 M€ hors CAS pensions. Le financement de la garantie individuelle du pouvoir d’achat est évalué à 0,30 M€ hors CAS pensions.
 
@@ -3171,7 +3075,6 @@ Le GVT positif (ou effet de carrière) est estimé à 1,17 % en 2010, ce qui rep
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 521,22 M€ au titre des personnels civils (taux de 62,14 %), de 0,10 M€ au titre des personnels militaires (taux de 108,63 %) et de 2,77 M€ au titre des allocations temporaires d’invalidité (taux 0,33 %). Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires (taux de 5,4 %) est de 33,14 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (taux 0,1 % sous plafond sécurité sociale et 0,4% sans plafond) est de 3,23 M€.
 
@@ -3212,7 +3115,6 @@ Le ministère de la Justice a contracté trois contrats de partenariat pour la c
 - En 2006, 280,2 M€ ont été affectés à l’opération du lot 1 et 140,9 M€ à l’opération du lot 2. Ces affectations ont permis l’engagement des tranches fermes du lot 1 et 2 (sites de Roanne 145,45 M€ et de Poitiers 134,46 M€) et de la première tranche conditionnelle du lot 1 (site de Lyon Corbas 120,15 M€).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 107 -->
 
 - En 2007, 233,5 M€ d’AE ont été affectés à l’opération du lot 1 autorisant l’engagement des 2 tranches conditionnelles (sites de Béziers pour 128,65 M€ et site de Nancy pour 119,45 M€). De plus, 213,17 M€ ont été affectés à l’opération du lot 2 permettant l’affermissement des tranches relatives à l’établissement du Mans (97,27 M€) et du Havre (122,54 M€). Enfin, 264,128 M€ ont été affectés à l’opération du lot 3 en décembre 2007 pour permettre un engagement en février 2008.
 
@@ -3228,7 +3130,6 @@ Le ministère de la Justice a contracté trois contrats de partenariat pour la c
 Les montants affichés sont arrondis au million d’euros. Le montant prévisionnel total des engagements ouverts au titre des PPP pénitentiaires s'élève à 4,030 milliards d'euros. Ce montant ne concerne que les contrats de partenariat signés à ce jour (lots 1, 2 et 3). Il ne prend donc pas en compte le projet de rénovation de la maison d’arrêt de Paris la Santé, ni la mise en œuvre du futur programme RGPP. Le montant des loyers est susceptible d'évoluer en fonction du taux d'occupation et de la prise en compte des indices de révision. Pour les années 2011 et postérieures, la part « Fonctionnement » des loyers contient la consommation de fluides, les dépenses d’entretien et de maintenance, ainsi que les assurances, impôts et taxes.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -3260,7 +3161,6 @@ Les montants affichés sont arrondis au million d’euros. Le montant prévision
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 109 -->
 
 <!-- tableau id=p109-t173 pages=109 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3291,7 +3191,6 @@ Les montants affichés sont arrondis au million d’euros. Le montant prévision
 - les crédits destinés aux marchés pluriannuels de fonctionnement.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3334,7 +3233,6 @@ La majorité des personnels dédiés à cette action est constituée de personne
 Le développement des aménagements de peine et alternatives à l’incarcération reste l’une des priorités de l’Administration pénitentiaire et du ministère de la justice. La circulaire relative aux aménagements de peine et alternatives à l’incarcération du Garde des Sceaux du 27 juin 2007 a donné une nouvelle impulsion à la politique d’aménagements de peine, notamment en mettant en place les conférences régionales semestrielles sur les aménagements de peine et les alternatives à l’incarcération. Ces instances ont été réglementées par le décret du 16 novembre 2007. Entre le 1er juin 2008 et le 1er juin 2009, le nombre des aménagements de peine sous écrou est ainsi passé de 5 990 à 7 193, soit une augmentation de 20 %.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 111 -->
 
 Le placement sous surveillance électronique (PSE) : Le PSE est devenu le premier aménagement de peine sous écrou sur le territoire et représente au 1er juin 2009, avec 4 500 mesures, 62 % des aménagements de peine. Le coût journalier du PSE est de 13,75 € (hors dépenses de personnel), contre 80 € pour une journée de détention. Le placement à l’extérieur : Du 1er juin 2008 et le 1er juin 2009, le nombre de personnes concernées par le placement à l’extérieur est passé de 845 à 997, soit une augmentation de 18 %. Le mode de rémunération des structures accueillant des personnes condamnées bénéficiant d’un placement à l’extérieur repose majoritairement sur un prix de journée par personne placée. Un cahier des charges pour la mise en œuvre du placement à l’extérieur, élaboré par la direction de l’Administration pénitentiaire et des représentants des associations partenaires en fin d’année 2006, vise à établir le taux des prix des journées en fonction des prestations offertes (hébergement, accompagnement social, activités professionnelles). Les prix de journée sont fixés par convention entre l’Administration pénitentiaire (DISP et SPIP) et l’association partenaire. Le coût moyen du placement à l’extérieur facturé (hors dépenses de personnel) s’établissait en 2008 à 28,22 €. La semi-liberté : Avec un effectif moyen au cours du 1er semestre 2009 s’établissant à 1 765, la tendance est à la stabilité du nombre de personnes placées en semi-liberté. Le placement sous surveillance électronique mobile (PSEM) : Le placement sous surveillance électronique mobile n’est pas un aménagement de peine et les personnes sous PSEM ne sont pas sous écrou. Expérimenté jusqu’en août 2007, le PSEM est désormais applicable sur l’ensemble du territoire. Ce dispositif vise à vérifier que les personnes concernées, qui présentent encore une dangerosité à leur sortie de détention, respectent les obligations et interdictions imposées par l’autorité judiciaire. Le suivi et la surveillance à distance s’accompagnent nécessairement d’une prise en charge socio-éducative visant à favoriser une réinsertion sociale progressive. Cette mesure peut être prononcée dans le cadre d’une libération conditionnelle, d’une surveillance judiciaire ou d’une surveillance de sûreté. La dotation consacrée aux développements des aménagements de peine et alternatives à l’incarcération (PSE / PSEM et placements à l’extérieur) s’élève en 2010 à 22 M€ (AE=CP). Cette dotation repose sur une estimation de 1 500 placements extérieurs mensuels simultanés d’une part, et une prévision d’une moyenne de 7 000 bracelets électroniques utilisés simultanément d’autre part.
 
@@ -3345,7 +3243,6 @@ La dotation relative à la sécurisation des établissements pénitentiaires s�
 - les programmes régionaux de sécurité (PRS) ; ce budget en matière d’acquisition (renouvellement de matériels existants ou nouveaux matériels) comprend notamment les équipements de sécurisation des entrées et sorties des personnes et véhicules, le brouillage des téléphones portables, l’armement (renouvellement et acquisition de nouvelles armes), les munitions, les grenades et aérosols, les équipements de protection et d’intervention, et les moyens de contrainte. Il comprend également les dépenses relatives à l’acquisition de matériels pour les équipes régionales d’intervention et de sécurité (ERIS) : armes, équipements de maintien de l’ordre, moyens de communication, grenades et munitions. Ces derniers font l’objet de marchés publics régionaux et des procédures d’accords cadres nationaux sont en préparation ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - des projets innovants en matière de sécurisation des établissements. Ces projets incluent notamment les dépenses de fonctionnement des ERIS. L’ERIS de Paris dispose d’une équipe de chiens spécialisés dans la recherche de stupéfiants, d’armes, de munitions et d’explosifs.
 
@@ -3386,7 +3283,6 @@ En 2010, les loyers des 7 établissements en service (Roanne, Lyon Corbas, Nancy
 - Le Havre : 4,12 M€.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 113 -->
 
 <!-- tableau id=p113-t154 pages=113 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3403,7 +3299,6 @@ Le budget immobilier pénitentiaire se décompose en 3 grands postes : a) la con
 Ce poste inclut l’entretien du gros œuvre bâtimentaire et les mises aux normes réglementaires du parc immobilier en service : Entretien du gros œuvre : Le coût consacré à l’entretien et à la maintenance du gros œuvre s’élève à environ 11,6 € par m² pour les sites en gestion publique. Par ailleurs, la nécessité de maintenir en conditions opérationnelles tous les établissements est indispensable, afin de lutter contre les risques d’évasion. Il est également indispensable de faire évoluer les établissements existants dans leurs modes de fonctionnement et ainsi de mettre en œuvre les améliorations sous tendues par les règles pénitentiaires européennes (RPE). Ainsi, l’investissement dans le maintien des liens familiaux, le développement du travail, l’amélioration de la prise en charge sanitaire, l’amélioration des conditions de détention nécessitent chaque année des investissements. 79,56 M€ en AE et 72,56 M€ en CP sont prévus en 2010 sur l’ensemble de ce poste. Sécurité incendie : L’arrêté du 18 juillet 2006 portant approbation des règles de sécurité contre les risques incendie et de panique dans les établissements pénitentiaires et fixant leurs modalités de contrôle a été publié au Journal officiel de la République Française le 20 août 2006. Il est entré en vigueur le 20 février 2007. Cette nouvelle réglementation prise en application de l’article R 123-17 du code de la construction et de l’habitation a pour objet de renforcer la sécurité incendie dans les établissements pénitentiaires. C’est dans ce cadre qu’il convient d’évaluer, site par site, les mesures à prendre pour satisfaire au plus près les impératifs réglementaires. Les audits ainsi réalisés doivent permettre la mise en route de schémas directeurs de sécurisation incendie au sein de chaque structure. Le montant des crédits consacrés à la réalisation de ces audits et à la mise en œuvre des mesures correctives s’élève à 5 M€ en 2010 (AE=CP). Développement de l’offre de travail pénal aux personnes placées sous main de justice : Ce développement passe notamment par une meilleure offre aux concessionnaires susceptibles de venir s’installer en établissement pénitentiaire. Un programme immobilier d’agrandissement des surfaces de stockage, d’extension des ateliers, de sécurisation des sas de livraison (améliorant la flexibilité des horaires de livraison – réception) est indispensable pour permettre une augmentation de l’offre de travail. Le financement programmé est de 1 M€ (AE=CP). Désamiantage : Les diagnostics ayant été réalisés et les premières mesures correctives mises en œuvre en 2009, il s’agit de poursuivre en 2010 les efforts entrepris. Le besoin en crédits est évalué à 1 M€ (AE=CP).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 b) Le programme de construction « 13 200 » visant à augmenter le nombre de places de détention et à fermer les établissements les plus vétustes (AE : 366.27 M€, CP : 153,5 M€) Le second volet de ce budget immobilier (hors PPP) comprend la poursuite de la réalisation des nouveaux établissements pénitentiaires inclus dans la LOPJ, ainsi que la poursuite des grandes rénovations et réhabilitations prévues par la LOPJ : l’opération de rénovation de la maison d’arrêt de Fleury Mérogis, celle du centre pénitentiaire de Marseille Les Baumettes, la réalisation de quartiers courtes peines (QCP), ainsi que l’opération d’extension du centre pénitentiaire de Ducos.
 
@@ -3440,7 +3335,6 @@ La partie du programme pénitentiaire pour majeurs à réaliser en maîtrise d�
 - maison d’arrêt de 510 places et QCP de 60 places à Nantes (site du Bel), à livrer en 2012. Ce dernier lot inclut dans le contrat de partenariat – conclu en application de l’ordonnance n° 2004-559 du 17 juin 2004 – outre l’exploitation et la maintenance immobilière des bâtiments, les services à la personne qui font actuellement l’objet des marchés de fonctionnement des établissements des programmes 13 000, 4 000 et 13 200.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 115 -->
 
 Les crédits de paiement correspondant à la part des loyers relative aux coûts d’investissement, aux intérêts intercalaires et à la part « gros entretien et renouvellement de la maintenance » s’élèvent, pour la totalité des 7 établissements pénitentiaires en service en 2010, à 26,34 M€. Par établissement, ce montant se décompose comme suit :
 
@@ -3479,7 +3373,6 @@ En gestion 2008, 464 M€ d’AE ont été affectés à l’opération de réhab
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### SUBVENTIONS D’ÉQUIPEMENT ET D’INVESTISSEMENT POUR LA SANTE (3,44 M€ EN AE=CP)
 
@@ -3514,7 +3407,6 @@ Cette action retrace l’ensemble des moyens nécessaires à l’accueil des per
 Le personnel d’insertion et de probation participe majoritairement à la réalisation de cette action (soit 35 % des personnels de catégorie BCII rattachés à cette action).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 117 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3541,7 +3433,6 @@ L’administration pénitentiaire établit chaque année un coût de journée de
 En gestion publique, le coût est calculé à partir des dépenses de fonctionnement, de santé et de personnel. En gestion déléguée, le coût est calculé à partir du coût du marché, des dépenses de santé et de personnel, et des crédits d’accompagnement. A la suite des conclusions du rapport de l’IGF relatif aux modalités de partenariat entre l’administration pénitentiaire et le secteur privé, les travaux de contrôle de gestion se poursuivent afin d’affiner les calculs de coût JDD. Gestion publique : Le montant global des crédits de paiement affectés à la gestion publique s’élève à 38,56 M€. L’entretien des détenus comprend l’alimentation, l’habillement et le couchage, les produits d’hygiène et de propreté, la blanchisserie, les produits distribués aux indigents, les transfèrements et les transports des détenus et escortes. Quant au fonctionnement des établissements, les dépenses de fluides (dont l’eau et l’énergie), matériels, achats de service et autres dépenses, télécommunications et informatique, déplacements et véhicules, sont difficilement dissociables de l’ensemble des dépenses de fonctionnement de l’administration pénitentiaire. Aussi ces crédits sont-ils affectés à l’action n° 4 “ soutien et formation ” et font l’objet d’un “ déversement ” en analyse des coûts. Gestion déléguée : Le montant global des crédits affectés à la gestion déléguée en 2010 s’élève à 29,10 M€ en AE et 269,35 M€ en CP. La gestion déléguée des établissements pénitentiaires, mise en œuvre depuis 1990, concerne aujourd’hui 41 établissements pénitentiaires : d’une part, 27 établissements pour majeurs construits dans le cadre des programmes
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 13 000 puis 4 000 ; d’autre part, 7 nouveaux établissements pour majeurs et  7 établissements pour mineurs (EPM) construits dans le cadre du programme 13 200. Les fonctions déléguées, dans le cadre de marchés publics « multiservices », sont les fonctions d’intendance et de logistique telles que la restauration (préparation et distribution des repas ; respect de la sécurité alimentaire et de l’application des normes d’hygiène, de nettoyage et de désinfection), l’hôtellerie, la cantine (possibilité offerte aux détenus d’acheter des denrées, objets ou prestations de service sur la part disponible de leur compte nominatif), le transport (mise en place, entretien et renouvellement d’un parc de véhicules afin d’assurer des liaisons administratives et le transport des détenus, hors transport judiciaire), la maintenance (entretien des biens afin d’assurer la continuité du service), le nettoyage, ainsi que le travail (un travail est proposé aux détenus qui en font la demande dans les conditions prescrites par le code de procédure pénale et par le marché) et la formation professionnelle (formation professionnelle dans le cadre d’un programme validé par le chef d’établissement). Deux générations de contrats multiservices se sont succédé :
 
@@ -3562,7 +3453,6 @@ Ces « nouveaux » marchés portent sur les établissements pénitentiaires pour
 - des crédits d’accompagnement : ils sont délégués annuellement à l’établissement dès son ouverture (au prorata temporis la 1ère année) et sont utilisés pour les dépenses courantes et autres achats de l’établissement.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 119 -->
 
 Pour l’année 2010, le montant des AE et CP consacré à ces crédits d’ouverture et d’accompagnement s’élève à 8,73 M€.
 
@@ -3589,7 +3479,6 @@ En application de l’article L.-381-30-5 du code de la sécurité sociale, la p
 Prévention de la récidive : Pour prévenir la récidive, il est nécessaire que les services pénitentiaires d’insertion et de probation (SPIP) mettent en œuvre des méthodes d’intervention harmonisées et centrées sur les personnes placées sous main de justice (PPSMJ) : rapidité des prises en charge, continuité de l’accompagnement des personnes, individualisation des suivis et élaboration de parcours d’exécution des mesures ou des peines intégrant la dimension sociale et criminologique. Au 1er janvier 2009, les 103 SPIP avaient en charge 159 932 personnes astreintes à une mesure en milieu ouvert contre 140 622 au 1er janvier 2002. L’administration pénitentiaire met en application la notion de « parcours d’exécution de peine », qui se traduit par l’élaboration de stratégies de mobilisation individualisée pour les personnes condamnées en créant un environnement propice encourageant les personnes détenues à s’engager activement dans des programmes favorisant la prévention de la récidive. En conséquence, les SPIP ont été amenés à développer 2 types de programmes :
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - des programmes d’insertion afin de répondre aux besoins recensés des personnes placées sous main de justice (programmes mis en place par les SPIP) ;
 
@@ -3600,7 +3489,6 @@ Prévention de la récidive : Pour prévenir la récidive, il est nécessaire qu
 - le service général. Le code de procédure pénale (article 717-3) institue un droit au travail et à la formation professionnelle pour la population pénale et fixe à l’administration une obligation de moyens en vue de procurer une activité professionnelle aux détenus qui en font la demande. Ces activités, outre la rémunération qu’elles procurent, contribuent à maintenir un lien entre la société civile et les détenus, et concourent à maintenir leur équilibre personnel en détention. La rémunération résorbe les situations de dépendance et d’indigence. Les activités de travail et le suivi de formations professionnelles peuvent être pris en considération par le juge de l’application des peines pour l’octroi de réductions de peine, voire d’un aménagement de peine. Une part progressive de la rémunération perçue (de 20 à 33 %) est affectée à l’indemnisation des parties civiles. 36,4 % des personnes écrouées avaient une activité rémunérée en 2008. Ce pourcentage s’établit à 36,7% pour le 1er semestre 2009. En moyenne mensuelle, au 1er semestre 2009, 6 636 détenus ont travaillé pour le service général et 9 605 détenus à des activités de production. 3 448 détenus sont des stagiaires rémunérés de la formation professionnelle. S’ajoutent à ces 19 689 personnes détenues ayant une activité rémunérée à l’intérieur de la détention, 2 550 détenus travaillant dans le cadre d’une mesure d’aménagement de peine. Si le taux d’activité rémunérée a légèrement baissé entre 2007 et 2008 (-1,8 point), du fait de l’augmentation des personnes sous écrou et d’un contexte économique général défavorable, le nombre moyen des actifs rémunérés est resté stable : 22 249 détenus en 2008, contre 22 154 en 2007. Les activités de production Il s’agit du travail en concession et du travail effectué dans le cadre du service de l’emploi pénitentiaire (SEP). Ces activités représentent environ 1,756 millions de journées travaillées, d’une durée de 5 à 6 heures, pour une rémunération brute moyenne de 20,82 euros par jour. Les rémunérations des détenus travaillant dans le cadre des activités de production sont versées à partir du compte de commerce 912 « Cantine et travail des détenus dans le cadre pénitentiaire » (cf. comptes spéciaux).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 121 -->
 
 Le service général L’administration pénitentiaire propose des travaux aux détenus dans le cadre des activités de fonctionnement de l’établissement (préparation et service des repas, entretien…). En 2008, cette activité a représenté 2,054 millions de journées travaillées. Ce chiffre s’élève à 1,020 million de journées travaillées pour le 1er semestre 2009. Le coût pour l’administration est constitué par la rémunération des détenus et le versement des cotisations sociales afférentes. Les rémunérations 2009 sont calculées sur la base d’un forfait journalier composé de trois classes : Classe 1 : 14,38 € / jour ; Classe 2 : 10,75 € / jour ; Classe 3 : 8 € / jour. Pour 2010, 19 M€ (AE=CP) sont consacrés au service général en gestion publique. Pour mémoire, 13 M€ sont prévus pour le service général en gestion déléguée (crédits inclus dans les nouveaux contrats de gestion déléguée). Dépenses pour la promotion du travail : Ces dépenses recouvrent, d’une part, des enveloppes déléguées aux budgets opérationnels de programme régionaux pour promouvoir le travail et, d’autre part, une enveloppe conservée au niveau central permettant de financer diverses actions de dimension nationale. Afin de développer le travail en prison, un plan d’actions spécifique – le programme ENTREPRENDRE – a été mis au point durant l’année 2007. Destiné aux établissements, il doit permettre d’améliorer l’ensemble des facteurs influant dans l’organisation des activités de production réalisées en prison. Il définit des axes de progrès en matière de travail en fixant des objectifs stratégiques qui devraient créer des postes de travail supplémentaires. Formation professionnelle des détenus : En 2008, près de 3,6 millions d’heures stagiaires ont été dispensées – dont 3 millions ont été rémunérées - au bénéfice de 21 972 détenus. La formation est assurée par divers organismes de formation, les groupements titulaires des marchés de prestations de gestion délégué, les GRETA et, à la marge, par des personnels de l’administration pénitentiaire. Le financement de ces actions est assuré essentiellement par la direction de l’administration pénitentiaire, le ministère chargé de l’emploi et le Fonds Social Européen. Le montant des crédits consacrés aux actions de formation professionnelle des détenus par l’administration pénitentiaire (donc hors crédits de rémunération et hors crédits DGEFP et FSE) s’élève en 2010 à environ 3,4 M€ en gestion publique. Pour mémoire, 19,35 M€ sont prévus pour la formation en gestion déléguée (crédits inclus dans les contrats de gestion déléguée). Enseignement : En 2008, 437 enseignants à temps plein et près d’un millier de vacataires ont assuré 12 972 heures de cours par semaine. 46 684 détenus ont bénéficié d’un enseignement au cours de l’année 2008. La rémunération des enseignants relève du ministère chargé de l’Éducation nationale. Lutte contre l’indigence : L’indigence est une situation, temporaire ou durable, liée à l’absence de ressources sur la part disponible du compte nominatif des personnes détenues. Cette situation est souvent présente avant l’incarcération. Elle a tendance à se renforcer pendant l’incarcération et risque de perdurer au-delà, constituant un facteur fort de récidive. On estime à 20 000 le nombre de personnes incarcérées dans cette situation. L’administration pénitentiaire a fixé 3 axes :
 
@@ -3611,7 +3499,6 @@ Le service général L’administration pénitentiaire propose des travaux aux d
 - la fixation du seuil financier de l’indigence à 45 euros par mois.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 La lutte contre l’indigence en détention repose très souvent sur les secours versés par les associations caritatives travaillant en prison.
 
@@ -3635,7 +3522,6 @@ Subventions aux associations – Politiques d’insertion en faveur des personne
 - l’accueil des enfants de moins de 18 mois hébergés auprès de leurs mères incarcérées : chaque année, une cinquantaine d’enfants sont accueillis dans les établissements pénitentiaires, nés pendant l’incarcération de leur mère ou la rejoignant alors qu’ils sont encore nourrissons ;
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 123 -->
 
 - l’accueil des familles en attente de parloir : depuis plusieurs années, l’administration pénitentiaire s’efforce d’améliorer les conditions d’attente et de visite des familles, en mettant à leur disposition un local animé par des bénévoles associatifs et prévoyants des bornes informatiques facilitant la prise de rendez-vous pour les parloirs ;
 
@@ -3650,7 +3536,6 @@ Subventions aux associations – Politiques d’insertion en faveur des personne
 - les parloirs familiaux : il s’agit de petites salles préservant la confidentialité et l’intimité (superficie de 12 à 15 m2). Ces structures équipent uniquement les maisons centrales (5 sur 8 en 2009). Développement des activités culturelles, socio-éducatives et sportives : Partenariat sportif Le partenariat sportif doit permettre de développer, tant du point de vue quantitatif que qualitatif, les activités de pratique sportive, d’animation et de formation élaborées et encadrées conjointement par des personnels des instances fédérales sportives et des services déconcentrés de l’Administration pénitentiaire. Il doit également permettre une mise en conformité des pratiques sportives et des matériels. Le partenariat associatif a été étendu à partir de décembre 2004 aux acteurs du champ sportif avec la signature de 14 conventions cadres entre les fédérations sportives et la direction de l’Administration pénitentiaire. Ce dispositif, qui concerne aujourd’hui 19 partenaires, sera amené progressivement à se pérenniser et à se développer. La convention signée avec le comité national olympique et sportif français (CNOSF) est destinée à apporter une aide aux SPIP et aux établissements pour l’élaboration de programmations sportives et le pilotage des partenaires extérieurs. Partenariat culturel Le développement culturel est l’une des composantes de la mission d’insertion confiée à l’Administration pénitentiaire. Des actions diversifiées peuvent être conduites dans tous les domaines artistiques : livre et lecture, arts plastiques, musique, théâtre et audiovisuel. Ces actions favorisent aussi un meilleur accès à l’offre culturelle : bibliothèques, programmation de spectacles et de concerts, diffusion audiovisuelle. Elles sont pilotées par les SPIP en lien avec les chefs d’établissement. Actuellement 14 chargés de mission régionaux pour le développement des actions culturelles assurent l’interface avec les directions régionales des affaires culturelles (DRAC).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p124-t241 pages=124 -->
 - **Titre** : Aides directes aux détenus : Le montant de ces aides devrait s’élever à 2 M€ en 2010 (titre de transport, ticket restaurant, achat vestimentaire…). ACTION n° 04 : Soutien et formation
@@ -3699,7 +3584,6 @@ Les dépenses imputées en titre 3 sur cette action regroupent la subvention pou
 - dépenses d’informatique : 5 M€ ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 125 -->
 
 - service de l’emploi pénitentiaire (SEP) : 0,31 M€. Le montant des autorisations d'engagement s'élève à 191,07 M€. Ce montant comprend, à hauteur d’environ 42 M€, les autorisations d'engagement nécessaires à la passation en 2010 de marchés pluriannuels passés pour le parc à gestion classique (marchés alimentaires, téléphonie, collecte de déchets, maintenance). Il comprend également, pour un montant de 6,5 M€, les AE pluriannuelles destinées au paiement des loyers relatifs aux baux à tranche ferme. En 2010, le montant des loyers budgétaires s’élève à 1 518 576 €.
 
@@ -3720,7 +3604,6 @@ La circulaire du 19 mars 2008 relative aux missions et méthodes d’interventio
 -le domaine présentenciel : enquêtes sociales rapides, mise en œuvre du stage de citoyenneté et du travail non rémunéré ; - la convocation directe au SPIP (depuis janvier 2007) ; - de nouvelles enquêtes et mesures : enquête victime, synthèse socio-éducative du condamné avant sa libération, enquête de faisabilité PSE et suivi socio-judiciaire (SSJ); - le développement des aménagements de peine et des alternatives à l’incarcération : augmentation des mesures de TIG, de PSE et de placements à l’extérieur (cf. action 1, titre III) ; - de nouvelles méthodes d’intervention des SPIP, via les programmes de prévention de la récidive (cf. action 2, titre 3).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### FORMATION CONTINUE DES PERSONNELS (HORS ENAP)
 
@@ -3739,7 +3622,6 @@ La dotation allouée au SEP pour couvrir ses frais de fonctionnement s’élève
 L’ENAP assure la formation initiale de l’ensemble des personnels pénitentiaires et organise des actions de formation continue. L’établissement, qui est un opérateur de l’État, reçoit une subvention pour charges de service public qui lui permet de couvrir ses dépenses de fonctionnement et de personnel. En 2010, la subvention est de 28,4 M€ (AE = CP). Pour mémoire, en 2008, l’ENAP a accueilli 3 517 élèves en formation initiale et 3 493 stagiaires en formation continue, soit 7 010 agents au total. En 2009, l’ENAP prévoit de former un peu plus de 8 920 agents : 4 070 en formation initiale et 4 850 en formation continue.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 127 -->
 
 <!-- tableau id=p127-t154 pages=127 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3760,7 +3642,6 @@ Les dépenses immobilisables se répartissent entre l’action 1 (« équipement
 - les biens immobilisables par nature : véhicules. Dans le cadre des dépenses effectuées sur l’action 4 « soutien et formation », il s’agira pour l’année 2010 de dépenses indivises (destination à déterminer lors de l’analyse des coûts) représentant des achats de mobiliers, de matériels de bureau et de reprographie, de matériels de télécommunication, de matériel de manutention et de divers matériels techniques ainsi que de véhicules, pour le fonctionnement des services de l’Administration pénitentiaire (siège des DISP, établissements pénitentiaires, SPIP).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -3810,7 +3691,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 107 Administration pénitentiaire 129 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3841,7 +3721,6 @@ La formation des personnels regroupe la formation initiale et les formations d�
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLF 2010 -->
 
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -3888,7 +3767,6 @@ La formation des personnels regroupe la formation initiale et les formations d�
 (1) La réalisation 2008 reprend la présentation du RAP 2008.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 107 Administration pénitentiaire 131 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3955,7 +3833,6 @@ LA POLITIQUE DE LA JUSTICE
 LA POLITIQUE DE LA JUSTICE
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Administration pénitentiaire Programme n° 107 ANALYSE DES COÛTS PLF 2010 -->
 
 <!-- tableau id=p132-t172 pages=132 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3990,7 +3867,6 @@ L’action «  soutien et formation «  vise 3 axes prioritaires :
 - le personnel œuvrant dans le domaine de l’informatique. Au titre des moyens de gestion, les principaux postes correspondent aux dépenses courantes des établissements pénitentiaires, des sièges des directions interrégionales et de l’administration centrale ( cf. supra la partie JPE). Il est à noter que les dépenses courantes (fonctionnement, frais de déplacement) de l’administration centrale sont imputées sur le programme « Conduite et pilotage de la politique de justice » Sur les crédits affectés à l’informatique sont financés les achats de matériel et d’environnement ainsi que les opérations à caractères national. Cette action concerne également la formation initiale et continue du personnel de l’administration pénitentiaire, dispensée tant par l’école nationale d’administration pénitentiaire (ENAP) que par les directions interrégionales. L’ENAP est un opérateur principal des politiques de l’État ( cf. partie opérateur).
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 107 Administration pénitentiaire 133 -->
 
 ##### MODALITES DE RAPPROCHEMENT ET DE VENTILATION DES CREDITS DE SOUTIEN ET FORMATION DANS LES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -4009,7 +3885,6 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié pour 
 # PROGRAMME 182
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2010 Protection judiciaire de la jeunesse Programme n° 182 135 -->
 
 #### PROGRAMME 182
 
@@ -4029,7 +3904,6 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié pour 
 <!-- /sommaire -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection judiciaire de la jeunesse Programme n° 182 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4042,7 +3916,6 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié pour 
 Le budget 2010 du programme 182 « Protection judiciaire de la jeunesse » est marqué par la poursuite du recentrage des moyens sur l’action 1 : « Mise en œuvre des mesures judiciaires : mineurs délinquants ». Ce recentrage des établissements et services de la direction de la protection judicaire de la jeunesse (DPJJ) sur les mineurs ayant commis des actes de délinquance, dans un contexte marqué par l’application des deux lois du 5 mars 2007 réformant la protection de l’enfance et relative à la prévention de la délinquance, s’accompagne d’une confirmation de la compétence de la DPJJ sur l’ensemble des questions intéressant la justice des mineurs. Pour autant, elle n’a pas vocation à prendre en charge la protection des jeunes majeurs, c’est pourquoi le décret du 18 février 1975 sera abrogé cette année. Garante de la concertation entre les nombreuses institutions et acteurs intervenant à ce titre, elle poursuivra en 2010 la réalisation des quatre axes de son projet stratégique national 2008-2011, seuls à même de garantir cette coordination et la qualité du parcours d’un mineur sous main de justice : 1. Garantir à l’autorité judiciaire, directement ou par le secteur associatif qu’elle habilite, une aide à la décision tant en matière civile que pénale. Le lien de la DPJJ avec son environnement importe d’autant plus à l’éclairage des juridictions que chaque territoire de la PJJ est aujourd’hui celui de politiques publiques - prévention de la délinquance, redistribution des rôles en matière de signalement et de traitement de l’enfance en danger, débat public sur les questions de sécurité. Experte sur ces questions, la DPJJ doit à la fois contribuer aux échanges avec ses partenaires et réciproquement mettre ces échanges à profit pour mieux connaître et mieux valoriser les propositions que, dans chaque cas concret, elle pourra énoncer au titre de la justice des mineurs. La DPJJ contribuera par ailleurs à l’amélioration des procédures de signalement en participant, aux côtés des parquets, aux instances créées par la loi relative à la protection de l’enfance, notamment aux protocoles concernant les cellules et observatoires départementaux. 2. Renforcer l’intervention de la DPJJ en direction des jeunes confiés au pénal en leur assurant une prise en charge de qualité sans délai. Une meilleure complémentarité avec les conseils généraux et une amélioration de la coordination des acteurs du programme (secteur public et secteur associatif) apparaissent comme les pierres angulaires de cette orientation. L’analyse fine des besoins sur un territoire doit permettre de mieux identifier les publics à prendre en charge et d’organiser institutionnellement leur prise en charge. A cet effet, la DPJJ poursuit la réorganisation de ses propres structures, afin d’améliorer leur taux d’encadrement et d’en renforcer la capacité d’insertion des mineurs pris en charge. 3. Garantir à l’autorité judiciaire, aux usagers et aux citoyens, par le contrôle, l’audit et l’évaluation, la qualité de l’aide aux décisions et celle de la prise en charge dans les services publics ou associatifs habilités par la DPJJ. Pour l’exercice de cette mission, la DPJJ constitue des équipes d’audit. Dans un intérêt commun, il est proposé aux conseils généraux que ces équipes œuvrent conjointement avec leurs services. Les premières conventions de travail conjoint ont été signées ou validées par les Conseils généraux. Elles portent sur l’audit des établissements mais également sur la formation de certains agents de ces collectivités territoriales. 4. Concevoir des normes et des cadres d’organisation de la justice des mineurs qui conjuguent la contrainte judiciaire et l’objectif d’insertion sociale. En 2010, le projet de code de justice pénale des mineurs pourrait être finalisé. En parallèle et après la mise en place des 9 directions interrégionales opérationnelles depuis le 1er janvier 2009, la réorganisation territoriale sera poursuivie afin d’adapter les directions territoriales aux besoins locaux de portage et de coordination de la justice des mineurs, de pilotage des politiques d’éducation et de prise en charge des mineurs qui commettent des actes de délinquance.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 182 Protection judiciaire de la jeunesse 137 -->
 
 La réduction progressive du financement des prises en charge au civil s’accompagne donc d’un renforcement du rôle de la PJJ dans l’élaboration et la conduite des politiques concernant la justice des mineurs et d’une amélioration de la qualité de la prise en charge des mineurs délinquants. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4066,7 +3939,6 @@ La réduction progressive du financement des prises en charge au civil s’accom
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4099,7 +3971,6 @@ La réduction progressive du financement des prises en charge au civil s’accom
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 182 Protection judiciaire de la jeunesse 139 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -4130,7 +4001,6 @@ La réduction progressive du financement des prises en charge au civil s’accom
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p140-t237 pages=140 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4152,7 +4022,6 @@ La réduction progressive du financement des prises en charge au civil s’accom
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 182 Protection judiciaire de la jeunesse 141 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -4179,7 +4048,6 @@ Action n°03 (15,03%)
 Action n°04 (4,36%)
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -4208,7 +4076,6 @@ Plusieurs textes régissent les modalités d’intervention des services éducat
 - le secteur associatif, constitué, à la même date, de 1 270 établissements et services habilités et contrôlés par le ministère de la justice gérés par plus de 500 associations.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 182 Protection judiciaire de la jeunesse 143 -->
 
 \5. Les modalités de gestion du programme. Les responsables de BOP sont d’une part les directeurs interrégionaux de la PJJ chargés de la mise en œuvre des trois premières actions, d’autre part le directeur de l’École Nationale de Protection Judiciaire de la Jeunesse pour l’action formation. 6. Structuration en actions. Le programme comporte deux actions opérationnelles (action 1 : Mise en œuvre des mesures judiciaires : mineurs délinquants / action 2 : Mise en œuvre des mesures judiciaires : mineurs en danger et jeunes majeurs) et deux actions d’appui (action 3 : Soutien / action 4 : Formation). Les actions opérationnelles correspondent aux deux grandes missions de la PJJ : la prise en charge des mineurs délinquants (mission pénale) et l’assistance éducative (mission civile). A l’exception des CER (centres éducatifs renforcés), CEF (centres éducatifs fermés) et EPM (établissements pénitentiaires pour mineurs) – structures publiques n’accueillant que des mineurs délinquants, dont les crédits relèvent intégralement de l’action 1 - les services et personnels de la PJJ ne sont pas spécialisés et réalisent indifféremment des mesures pénales et civiles. Il en va de même pour les éducateurs, psychologues et assistants de services sociaux affectés en milieu ouvert. Pour assurer un chaînage cohérent entre le projet annuel de performance et le rapport annuel de performance, l’ensemble des crédits des structures polyvalentes du secteur public – structures  exécutant des missions pénales et civiles – ont été budgétés sur l’action 1. Ainsi, dans le PAP 2010, les crédits inscrits  sur l’action 2 ne regroupent plus que les crédits relatifs aux seules mesures civiles réalisées par le secteur associatif habilité (mesures d’investigation ; protection des jeunes majeurs). Cette budgétisation des actions 1 et 2 est cohérente avec la mise en œuvre de la révision générale des politiques publiques conduisant à recentrer la PJJ sur la prise en charge de mesures pénales. Néanmoins, afin d’indiquer le plus finement possible, la répartition effective entre activités pénales et activités civiles des structures polyvalentes du secteur public, les crédits du secteur public sont ventilés, pour information, dans la JPE des actions 1 et 2 selon la nature des missions réalisées et en appliquant des clés de répartition. Ainsi les effectifs et les crédits de titre 3 indiqués dans la JPE des actions 1 et 2 ne correspondent pas à des crédits et emplois inscrits sur ces actions mais à des crédits et ETPT ventilés – ex-post – en fonction de l’activité de ces services, constatée, en 2008 et au premier semestre 2009, et estimée pour 2010. RÉCAPITULATION DES ACTIONS
 
@@ -4221,7 +4088,6 @@ ACTION n° 03 : Soutien
 ACTION n° 04 : Formation (Ecole nationale de Protection judiciaire de la jeunesse)
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -4250,7 +4116,6 @@ Cette action concerne les mesures éducatives exercées dans le cadre d’une d�
 - pour toutes les mesures concernant les jeunes majeurs dans le secteur public comme dans le secteur associatif. Les conseils généraux financent les prises en charge exécutées par les services d'aide sociale à l'enfance ou confiées au secteur associatif au bénéfice des mineurs en danger.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 182 Protection judiciaire de la jeunesse 145 -->
 
 L’ensemble des crédits relatifs aux structures polyvalentes du secteur public étant budgétés sur l’action 1, les crédits inscrits sur l’action 2 sont relatifs aux seules mesures civiles prises en charge par le secteur associatif habilité (mesures d’investigation ; protection des jeunes majeurs). ACTION n° 03 Soutien
 
@@ -4263,7 +4128,6 @@ Cette action concerne la fonction support de pilotage, de gestion, d’animation
 Cette action concerne la formation assurée par l’École nationale de protection judiciaire de la jeunesse (ENPJJ). Implantée à Roubaix, elle remplace, depuis le 1er septembre 2008, le Centre national de formation et d’études (CNFE) de Vaucresson. Les neuf pôles territoriaux de formation (PTF) dépendent de l’ENPJJ avec une vocation interrégionale.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4272,7 +4136,6 @@ Cette action concerne la formation assurée par l’École nationale de protecti
 Cet objectif répond à l’obligation qu’a la PJJ de développer et de diversifier les réponses en mutualisant tous les moyens utiles dans leur diversité et leur spécificité (secteur public, secteur associatif, dispositifs partenariaux) pour favoriser la construction de parcours adaptés et individualisés pour les mineurs délinquants, y compris pendant l’incarcération, en organisant la complémentarité et la cohérence des prestations des différents services et établissements ainsi que leur réactivité. Le respect de cette obligation impose la mise en place d’une articulation efficace entre les services afin d’assurer la cohérence des parcours tout en évitant le fractionnement des prises en charge. La complémentarité est aussi celle des compétences professionnelles (éducateurs, psychologues, professeurs techniques,…) dont doivent bénéficier les différentes mesures ou fonctions mises en œuvre par la PJJ. L’efficacité de la gestion doit également porter sur la qualité de la répartition des ressources humaines, en adéquation avec les missions confiées aux services, afin d’assurer la qualité du service rendu aux usagers comme aux citoyens. La PJJ doit s’efforcer de garantir partout les moyens nécessaires à assurer une prise en charge adaptée à chaque situation. Elle doit être présente sur l’ensemble du territoire, en lien avec les besoins locaux et les ressources de l’environnement. Dans cette optique, l’organisation et les projets des services déconcentrés doivent être régulièrement réactualisés, notamment en vue d’assurer une bonne articulation avec les services de police et de gendarmerie, les services de l’État et les collectivités locales. C’est ainsi que la PJJ participe à différents organismes locaux destinés à la prévention de la délinquance et à l’aide aux publics en difficulté (Groupe Local de Traitement de la Délinquance, Conseil local ou Intercommunal de sécurité et de prévention de la délinquance, Cellule de veille éducative, Programme de Réussite Educative, etc.) et que des protocoles et des conventions sont établis avec les partenaires dans le cadre d’une complémentarité d’objectifs, de moyens et d’actions. La réactivité des services doit garantir des délais de prise en charge courts ainsi que la capacité à se mobiliser dans un contexte d’urgence. Le critère de performance retenu pour la mesurer est celui des délais de prise en charge dès lors que le service a été saisi par un magistrat. Le choix de cet indicateur se justifie pour des raisons éducatives : il convient de réduire au maximum la durée s’écoulant entre les faits à l’origine de la mesure éducative et sa mise en exécution, faute de quoi la réponse aussi bien judiciaire qu’éducative ne sera pas nécessairement perçue comme directement liée à ces faits. Il se justifie également par la nécessité de mettre rapidement fin à un trouble à l’ordre public. La continuité dans le suivi éducatif des jeunes englobe les temps d’incarcération. C’est à cette fin que des éducateurs assurent une présence quotidienne dans les quartiers mineurs et les établissements pénitentiaires pour mineurs. Cette continuité était mesurée par le taux de couverture éducative des places en quartiers mineurs. L’indicateur ayant été atteint à 100%, il n’apparaît plus dans le PAP et est remplacé depuis 2009 par un indicateur mesurant de manière plus qualitative l’intervention éducative auprès de l’ensemble des mineurs incarcérés (EPM, QM). L’intégration sociale, par l’insertion scolaire et professionnelle des mineurs, est une des missions de la PJJ. L’action éducative, structurée par les activités de jour, se définit ainsi par la construction d’un parcours personnalisé pour chaque mineur. Elle a pour objectif le maintien ou la réinscription des mineurs sous mandat judiciaire dans les dispositifs de droit commun en matière de formation et d’insertion professionnelle. Quelle que soit la mesure judiciaire, le principe d’une activité de jour doit structurer l’ensemble des prises en charge. L’indicateur, à travers le taux d’inscription dans un dispositif, qu’il soit de droit commun (relevant de l’éducation nationale ou de la formation professionnelle) ou plus spécialisé pour les mineurs qui ne pourraient y accéder dans l’immédiat, permet de mesurer si cet objectif est atteint.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 147 -->
 
 L'efficacité finale de l'intervention éducative au pénal consiste à faire diminuer la délinquance en prévenant la réitération et la récidive. L’axe de performance retenu est la non réitération, la non récidive et l’absence de nouvelles poursuites dans un délai fixé à un an après la fin de la dernière mesure éducative. La récidive est constituée lorsqu’une personne physique, déjà condamnée définitivement pour un crime ou un délit, commet, dans un délai fixé par la loi, un crime ou un délit identique ou assimilé. La récidive des contraventions de 5ème classe est également possible lorsque le règlement ou la loi le prévoient expressément (articles 132-10 et suivants du code pénal). En revanche, la réitération s’entend d’une personne qui, alors qu’elle n’est pas condamnée définitivement pour une précédente infraction, en commet une nouvelle. Enfin, la PJJ se fixe comme objectif d’apporter une réponse au besoin de justice et de réparation envers les victimes et la société. Il s’agit, par des interventions éducatives (mesures ou sanctions), des peines ou des aménagements de peine :
 
@@ -4293,7 +4156,6 @@ Précisions méthodologiques
 Cet indicateur est inscrit pour partie dans la loi d’orientation et de programmation pour la justice de 2002 (améliorer la prise en charge en milieu ouvert) qui visait à réduire, pour fin 2007, les délais de prise en charge des mesures éducatives et des peines en secteur public à 15 jours. Il convient de souligner que ce délai optimal de quinze jours intègre le délai de notification de la décision judiciaire au service (délai entre le prononcé de la décision et sa notification au service)  qui dépend entièrement des services judiciaires. L’objectif concernant les délais strictement imputables aux services de la PJJ est de 12 jours et constitue désormais la cible 2011. Depuis 2009, cet indicateur recouvre non seulement les délais des services du secteur public mais aussi du secteur associatif. Cette extension du périmètre est rendue possible par le logiciel IMAGE. Le réalisé 2007 et 2008 sont au format de ce nouveau périmètre. Sources des données : logiciels GAME et IMAGE. Mode de calcul : nombre moyen de jours entre la date de notification de la décision au service PJJ secteur public et associatif (date d’arrivée du courrier au service) et la prise en charge effective par le service.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 #### INDICATEUR 1.2 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM)
 
@@ -4329,7 +4191,6 @@ Précisions méthodologiques
 La PJJ a pour objectif que chaque jeune qui lui est confié soit accompagné sur la voie de l'insertion sociale et professionnelle. Cet indicateur ne permet pas d’évaluer de façon qualitative les effets de l’accompagnement mis en œuvre. Une inscription dans un dispositif de formation est cependant un préalable nécessaire. Source des données : le taux indiqué en 2007 et 2008 est tiré d’une estimation faite par l’Inspection des services de la DPJJ dans un rapport d’évaluation sur les activités de jour et d’insertion de 2007. Il est avant tout indicatif. Le renseignement de cet indicateur sera rendu possible en 2010 par le déploiement prochain du nouveau logiciel GAME. En 2009, le taux sera renseigné grâce à un sondage effectué auprès des services déconcentrés. Mode de calcul : ratio entre le nombre de mineurs pris en charge par les services du secteur public de la PJJ, en MO et en hébergement, et inscrits dans un dispositif d’insertion de la PJJ ou de formation de droit commun (Éducation nationale, formation professionnelle, formations proposées par les missions locales…) et le nombre total de jeunes pris en charge par ces services et établissements.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 149 -->
 
 #### INDICATEUR 1.4 : Part des jeunes pris en charge au pénal qui n’ont ni récidivé ou réitéré, ni fait l’objet de nouvelles poursuites dans l’année qui suit la clôture de la mesure
 
@@ -4376,7 +4237,6 @@ Précisions méthodologiques
 Il convient de noter que cet indicateur est interdépendant des services judiciaires et de la PJJ. En effet, si cette dernière doit favoriser les modalités de mise en œuvre de ces différentes mesures, sanctions et peines, leur prescription dépend de l’appréciation souveraine du magistrat. Or, toutes les infractions ne peuvent faire l’objet d’une mesure de ce type. Le citoyen ne comprendrait pas qu’un crime soit sanctionné par une simple mesure de réparation pénale, voire un travail d’intérêt général. L’évolution du résultat dépend donc à la fois de la politique pénale des juridictions, notamment des parquets en matière d’alternatives aux poursuites, et de l’évolution de la nature des infractions constatées et poursuivies. Le résultat obtenu en 2008 peut être jugé satisfaisant au regard des demandes exprimées par ces mêmes juridictions, notamment en matière de réparation pénale. L’objectif de la PJJ est de maintenir ce niveau qui correspond aussi à la saturation de son dispositif. Sources des données : applications GAME et IMAGE Mode de calcul : Nombre de jeunes pris en charge (hors investigations) dans les services de la PJJ (SP et SAH) au pénal sortis pendant la période considérée qui ont fait l’objet d’une mesure de réparation, d’un TIG, d’un stage de citoyenneté ou de formation civique  / Total des jeunes pris en charge (hors investigations) dans les services de la PJJ (SP et SAH) au pénal sortis pendant la période considérée qui ont fait l’objet d’une mesure de milieu ouvert, d’activité de jour ou de placement *100
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Depuis 2007, l’indicateur est étendu au secteur associatif habilité. L’augmentation de la part des réalisations 2007 et 2008 par rapport au RAP 2008 vient de l’ajout du secteur associatif habilité au secteur public dans le mode de calcul. OBJECTIF n° 2 : Contribuer, par l’investigation, à la qualité de la décision judiciaire
 
@@ -4401,7 +4261,6 @@ Comme toute administration publique, la protection judiciaire de la jeunesse a l
 - En premier lieu, il est possible d’améliorer le taux d’occupation moyen des « équipements » éducatifs (on regroupe sous ce vocable aussi bien des moyens humains constitués sous la forme d’équipes éducatives que de structures immobilières). La sous utilisation durable d’une structure éducative peut signifier qu’elle ne correspond pas (ou plus) aux besoins locaux. Il convient alors de procéder, en lien avec les partenaires locaux, à un redéploiement vers d’autres fonctions éducatives ou vers d’autres zones géographiques.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 151 -->
 
 - Elle peut également signifier que, bien que le besoin existe, cet équipement n’est pas en mesure d’y répondre de façon adaptée et satisfaisante, ou bien encore qu’un déficit d’information ou de communication existe entre les services et les juridictions prescriptrices (il faudrait également mentionner les dysfonctionnements possibles au niveau des juridictions : taux de vacance des magistrats ou mauvaise utilisation par les magistrats prescripteurs des équipements locaux…). Elle peut aussi être le résultat de facteurs conjoncturels qu’il convient de corriger (problèmes immobiliers, difficultés de l’équipe compte tenu du comportement violent des mineurs…). En second lieu, il convient de comparer, par l’instauration de normes nationales ou par le biais de comparaisons avec des structures équivalentes, le ratio activité/moyens. C’est l’objet des indicateurs de type « taux d’activité/ETP » ou dépense complète pour chaque type de prise en charge.
 
@@ -4438,7 +4297,6 @@ Précisions méthodologiques
 Les données intègrent les effectifs titulaires, contractuels et vacataires.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Sources de données : Croisement GAME et Winpaie. Mode de calcul : Nombre de jeunes suivis en milieu ouvert et IOE (hors ES et RRSE) / Effectif en équivalent temps plein éducatif (éducateurs+CSE non fonctionnel) en milieu ouvert. Concernant le nombre de jeunes suivis par éducateur, depuis 2007, il est possible de connaître la moyenne sur l’année des jeunes pris en charge chaque fin de mois ainsi que la moyenne sur l’année des éducateurs (ETPT). Ce mode de calcul est plus en adéquation avec la mesure de la charge de travail réelle par éducateur. Nombre de  mesures d’investigation et orientation éducative (IOE) réalisées dans l’année / Effectif en ETPT de psychologues. Nombre de mesures d’enquêtes sociale (ES) réalisées dans l’année / Effectif en ETPT d’assistantes de service social.
 
@@ -4464,7 +4322,6 @@ Sources de données : logiciels GAME, COBRA, Winpaie pour le secteur public; com
 - en nombre d’actes pour les mesures d’investigation et d’orientation éducative dans le secteur associatif - en nombre de journées de prise en charge pour les mesures de milieu ouvert du secteur public et les mesures de placement pour les deux secteurs. a – secteur public Le coût complet est obtenu en divisant l’ensemble des crédits associés à chaque activité (personnel, fonctionnement, investissement) par le nombre d’unités de l’activité (journées ou actes). Les crédits associés à chaque activité intègrent des charges indirectes : le prorata des crédits de la fonction soutien relative à la gestion centralisée des personnels et des crédits de fonctionnement, ainsi que le prorata des crédits liés à la formation continue. b – secteur associatif Le financement des établissements et services du secteur associatif est établi sur la base d’un prix de journée ou d’un prix à l’acte. Les coûts complets sont des moyennes pondérées des paiements effectués dans chaque activité. c – secteurs public et associatif habilité Concernant les centres éducatifs renforcés et les centres éducatifs fermés, les coûts complets secteur public et secteur associatif habilité sont obtenus par des moyennes pondérées des résultats obtenus pour chaque secteur. Le coût prévisionnel actualisé 2009 de la mesure d'investigation et d'orientation éducative est supérieur au coût PAP, cette augmentation est due à un ajustement à la baisse de l'activité des services du secteur associatif habilité. En effet, la baisse constatée du nombre des mesures prescrites à effectif constant des structures associatives se traduit mécaniquement par une hausse du prix de l'acte. En 2009, la PJJ a entrepris une action volontariste d'ajustement des capacités des structures habilitées à la réalité de l'activité. Les effets de cette opération sur les coûts devraient être perceptibles dès 2010. Le coût prévisionnel actualisé 2009 d'une journée de placement collectif de mineurs délinquants dans le secteur public, bien qu’en diminution par rapport à l’exécuté 2008, est supérieur au coût PAP. Cette hausse dans la prévision est la conséquence du renforcement des équipes éducatives, initié dès 2009 pour certains services. En effet, dans le cadre de l'application de la mesure 283 de la RGPP, le recentrage au pénal de la PJJ s'accompagne d'une prise en charge renforcée des mineurs délinquants qui passe par la mise en œuvre d'activités de jour et d'une augmentation du taux d'encadrement dans les structures.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 153 -->
 
 La formation des personnels éducatifs des CER du secteur associatif habilité, programmée sur 2 ans, justifie l'augmentation du coût ajusté 2009, d'une journée de placement en CER. Les cibles 2011 ont été revues tenant compte de la réalisation 2008 et de la prévision actualisée 2009. OBJECTIF n° 4 : Contribuer à la protection de l’enfance en danger
 
@@ -4485,7 +4342,6 @@ Précisions méthodologiques
 Le cahier des charges de l’audit et du contrôle, qui représente un axe stratégique du Projet Stratégique National de la PJJ, prévoit un audit régulier de tous les établissements et services habilités. Tous doivent avoir fait l’objet d’un tel examen au moins une fois par période de 5 ans. L’objectif est ainsi de prévoir, chaque année, une telle procédure de vérification pour 20% de l’ensemble des structures. La PJJ se fixe comme objectif de réaliser au moins la moitié de ces audits conjointement avec les services des Conseils Généraux. La cible est donc, à terme en 2012, de 10% par an. Il s’agit d’un indicateur nouveau qui ne figurait pas dans le PAP 2009, ce qui explique l’absence de prévisions pour cette année. Source des données : enquête annuelle menée auprès des 9 Directions inter régionales chargées des contrôles et des audits des établissements et services habilités justice. Le résultat de 2008, de même que la prévision pour 2009, sont des estimations basées sur les données fournies par 4 Directions (Centre, Grand Est, Sud et Sud Est).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4525,7 +4381,6 @@ Le plafond d’emplois du programme pour 2010 est de 8 618 équivalents temps pl
 - de la suppression de 140 ETPT (cf. schéma d’emplois infra).
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 155 -->
 
 Les catégories correspondent pour la PJJ aux emplois suivants : Catégorie 2 « personnels d’encadrement » : directeurs interrégionaux, directeurs départementaux, directeurs fonctionnels, directeurs, conseillers d’administration, attachés, professeurs techniques, psychologues, conseillers techniques de service social, surveillants chef des services médicaux, chefs de service éducatifs, agents non titulaires et psychologues, médecins et psychiatres payés à l’heure ; Catégorie 3 « B métiers du greffe, de l’insertion et de l’éducatif » : éducateurs, assistants de service social, infirmiers ; Catégorie 4 « B administratifs et techniques » : secrétaires administratifs ; Catégorie 6 « C administratifs et techniques » : adjoints administratifs, adjoints techniques, agents techniques d’éducation, agents non titulaires de ménage ou de bureau payés à l’heure. L’âge moyen des agents par catégorie est le suivant :
 
@@ -4576,7 +4431,6 @@ Les catégories correspondent pour la PJJ aux emplois suivants : Catégorie 2 «
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Toutes catégories confondues sont prévues 911 entrées, dont 438 au titre des recrutements externes sur concours et 433 arrivées de contractuels. Les recrutements externes sur concours concernent principalement les éducateurs et les directeurs.
 
@@ -4633,7 +4487,6 @@ Les effectifs des services déconcentrés comprennent les effectifs des 9 direct
 Dans le PAP 2010, les crédits inscrits sur l’action 1 regroupe l’ensemble du secteur public tandis que l’action 2 intègre uniquement les crédits relatifs aux seules mesures civiles réalisées par le secteur associatif habilité (mesures d’investigation ; protection des jeunes majeurs). Ainsi, les personnels du secteur public sont intégralement affectés sur l’action 1 « mineurs délinquants » et l’action 2 n’est pas dotée de crédits de titre 2.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 157 -->
 
 A titre indicatif, le tableau suivant retraite les emplois et la masse salariale du secteur public entre les différents types de missions réalisées (missions pénales pour l’action 1, missions civiles pour l’action 2). Cette répartition indicative est effectuée sur la base de l’activité prévisionnelle pénale et civile du secteur public pour l’année 2010.
 
@@ -4689,7 +4542,6 @@ Méthode de calcul du ratio Les ETP dédiés à la gestion des ressources humain
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les dépenses débasées pour un montant de 2 M€ comprennent la prime de restructuration des services (1,6 M€), la GIPA et les rachats ARTT (0,2 M€ chacun). La rubrique « Autres » inclue les rachats ARTT (0,2 M€) et le montant de la prime de restructuration (3M€). Ce montant correspond à des reports de charge 2009 ainsi qu’à des ouvertures de droit en 2010. Le coût moyen d’un agent par catégorie d’emplois (coût chargé hors pensions civiles) s’établit comme suit :
 
@@ -4722,7 +4574,6 @@ Outre les dépenses exclues du plafond d’emplois, les crédits relatifs à la 
 Le PLF 2010 a été construit sur la base d’une valeur du point fonction publique de 55,2871 € au 1er janvier 2010. Il intègre l’impact en 2010 des hausses du point fonction publique intervenues en 2009 (+0,5% le 1er juillet 2009 et +0,3% le 1er octobre 2009), soit 1,23 M€ au titre de l’extension en année pleine. La revalorisation prévue pour 2010 (+0,5% au 1er juillet 2010) est également prise en compte à hauteur de 0,65 M€. Le financement de la garantie individuelle du pouvoir d’achat est intégré à hauteur de 0,2 M€.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 159 -->
 
 <!-- tableau id=p159-t135 pages=159 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4751,7 +4602,6 @@ Le PLF 2010 a été construit sur la base d’une valeur du point fonction publi
 Le GVT positif est estimé à 1,96%, ce qui représente une augmentation de la masse salariale de 4 M€ hors CAS pensions. La méthode de calcul a consisté à comparer, pour les agents titulaires présents aux deux dates, les indices de Juin 2009 à ceux de Juin 2008. Le pourcentage de 1,96% correspond au rapport entre l’augmentation constatée et la masse indiciaire de l’ensemble des titulaires présents à fin Juin 2008. La composante glissement-technicité, qui traduit l’avancement dans un grade ou un corps à la suite d’une promotion (« glissement ») ou d’un concours (« technicité ») est évaluée à 0,47%. La composante « vieillesse », qui traduit l’avancement automatique de l’agent sur sa grille indiciaire, est évaluée à 1,49%. Le GVT négatif est estimé à -1,02%, ce qui représente une diminution de la masse salariale de 3,14 M€ hors CAS pensions. Plus de la moitié des départs concerne des agents contractuels pour lesquels le différentiel de coût entre les sortants et les entrants n’est pas significatif. Le GVT solde représente une progression de la masse salariale de 0,87 M€ hors CAS pensions.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p160-t150 pages=160 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -4800,7 +4650,6 @@ Le montant de la contribution employeur au titre du CAS pensions (y compris ATI)
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 161 -->
 
 <!-- tableau id=p161-t113 pages=161 -->
 | Nature | Repère | Libellé | Unité | Services déconcentrés | Services déconcentrés |
@@ -4832,7 +4681,6 @@ Suite à l’intégration des dépenses de personnels, les valeurs sont supérie
 Les dépenses de fonctionnement du secteur public au sens de l’ordonnance de 1959 sont devenues, en application de la LOLF, des dépenses de fonctionnement courant (imputées sur le titre 3 y compris les indemnités versées aux familles d’accueil), des dépenses d’investissement (imputées sur le titre 5) et des dépenses pour transfert aux ménages (imputées sur le titre 6). La méthode retenue tient compte du coût global de fonctionnement ramené à la journée d’activité ce qui rend mieux compte des prestations rendues par le secteur public. Cette méthode est par ailleurs en cohérence avec le secteur associatif habilité (SAH). C’est en effet la méthode de justification de la demande budgétaire utilisée depuis de nombreuses années pour le SAH. Les parts de ces crédits de fonctionnement, justifiées globalement, inscrites en titre 5 et 6 sont conservées à la même proportion que celles prévues en 2009.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 163 -->
 
 <!-- tableau id=p163-t173 pages=163 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4861,7 +4709,6 @@ Les dépenses de fonctionnement du secteur public au sens de l’ordonnance de 1
 - 3,9 M€ pour le secteur public, estimation du fonctionnement du mois de décembre et des marchés pluriannuels ;
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 L’estimation des crédits de paiement 2012, d’un montant de 1,8M€ correspond à :
 
@@ -4870,7 +4717,6 @@ L’estimation des crédits de paiement 2012, d’un montant de 1,8M€ correspo
 - 0,8 M€ de reliquat de marchés pluriannuels du secteur public.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 165 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4914,7 +4760,6 @@ En autorisations d’engagement, ces crédits inscrits en titre 3 se décomposen
 - secteur associatif habilité : 188 525 664 €. La structuration en action 1 et 2 correspond aux deux grandes missions de la PJJ : mineurs délinquants et assistance éducative. Dans le secteur public, hormis pour certains établissements spécialisés (CER, CEF et EPM) qui n’accueillent que des mineurs délinquants, les services et établissements ne sont pas spécialisés et ont vocation à intervenir sur les deux actions. L’exercice de la JPE ne peut se faire qu’en appliquant des clefs de répartition en fonction de l’activité estimée. Compte tenu du poids respectif des actions 1 et 2 l’ensemble des crédits de ces services polyvalents du secteur public sont inscrits sur l’action 1. Ils sont ventilés ex ante dans la CAC du PAP et seront ventilés ex post dans la CAC du RAP au prorata de l’activité effectivement réalisée. Le tableau ci-dessous récapitule les crédits par action et par titre du secteur public :
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p166-t189 pages=166 -->
 - **Titre** : Crédits du secteur public 2010
@@ -4941,7 +4786,6 @@ Les tableaux qui suivent, détaillant les crédits de fonctionnement par type de
 Les crédits justifiés sous cette rubrique concernent également les dépenses immobilières et de logistique inscrites au titre 5 et les dépenses de transfert aux ménages imputées au titre 6. Les dépenses de fonctionnement courant de cette action couvrent les dépenses d’entretien des jeunes, notamment ceux placés en hébergement (alimentation, vêture, formation, loisirs, etc.), les charges locatives et d’entretien des locaux, les fournitures et matériels de bureaux, les charges de télécommunication et d’informatique, les charges de déplacement du personnel. Ils ne prennent pas en compte les charges salariales, ni les frais de gestion des directions départementales ou régionales et de l’administration centrale. Les crédits de fonctionnement correspondent au fonctionnement de services éducatifs chargés de la mise en œuvre des mesures éducatives au titre de l’ordonnance de 1945 (mesures pénales). Pour les dispositifs spécialisés sur les mineurs délinquants (centres éducatifs renforcés, centres éducatifs fermés), la totalité des moyens de fonctionnement relève de l’action n° 01. Pour les autres dispositifs, les crédits de fonctionnement sont imputés sur l’action 1 au prorata de l’activité répartie au plan national entres les mesures pénales et les mesures civiles. Les besoins en crédits sont établis en fonction de l’évolution de l’activité, dans les différents dispositifs, avec notamment un ajustement des dotations pour l’ouverture des centres éducatifs fermés.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 167 -->
 
 <!-- tableau id=p167-t138 pages=167 -->
 - **Titre** : Exécution 2008
@@ -4994,7 +4838,6 @@ L’exercice 2009 se caractérise par une très forte hausse de l’activité p�
 - 1 510 084 € sont inscrits sur le titre 6.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Le montant total des autorisations d’engagement correspondantes s’élève à 42 450 392 €. Ce montant comprend notamment les autorisations d’engagement nécessaires à la passation en 2009 de marchés pluriannuels qui regroupent en fonctionnement des marchés de location de voitures, de téléphonie et d’entretien. Ces autorisations d’engagement sont réparties comme suit :
 
@@ -5048,7 +4891,6 @@ L’exercice 2009 fait apparaître les actions et les constats suivants :
 - la mise en place des nouvelles normes pour les travailleurs sociaux et l’encadrement dans la réparation pénale.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 169 -->
 
 <!-- tableau id=p169-t125 pages=169 -->
 - **Titre** : Prévision de charges rattachées à l'exercice 2010
@@ -5107,7 +4949,6 @@ Les crédits, en AE et en CP, correspondants à la seule action 1 sont de 2 521 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les crédits, en AE et en CP, correspondants à la seule action 1 sont de 1 510 084 €. Il s’agit des gratifications allouées aux jeunes placés dans les établissements du secteur public, au titre de l’arrêté du 13 décembre 2001, ainsi que les aides ponctuelles versées directement aux jeunes pris en en charge par les établissements et services de la PJJ (argent de poche, aide et secours en milieu ouvert), qui sont justifiées dans les dépenses de fonctionnement courant. ACTION n° 02 : Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs
 
@@ -5145,7 +4986,6 @@ En autorisations d’engagement, ces crédits inscrits en titre 3 se décomposen
 - secteur associatif habilité : 73 569 809 €. La structuration en action 1 et 2 correspond aux deux grandes missions de la PJJ : mineurs délinquants et assistance éducative. Dans le secteur public, hormis pour certains établissements spécialisés (CER, CEF et EPM) qui n’accueillent que des mineurs délinquants, les services et établissements ne sont pas spécialisés et ont vocation à intervenir sur les deux actions. L’exercice de la JPE ne peut se faire qu’en appliquant des clefs de répartition en fonction de l’activité estimée. Compte tenu du poids respectif des actions 1 et 2 l’ensemble des crédits de ces services polyvalents du secteur public sont inscrits sur l’action 1. Ils sont ventilés ex ante dans la CAC du PAP et seront ventilés ex post dans la CAC du RAP au prorata de l’activité effectivement réalisée.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 171 -->
 
 Les tableaux qui suivent, détaillant les crédits de fonctionnement par type de prise en charge, correspondent à l’action 2 pour les structures polyvalentes du secteur public, évaluée à partir de projection d’activité basées sur l’année 2008 et le premier semestre 2009, mais qui figurent dans l’action 1 (Cf. supra).
 
@@ -5186,7 +5026,6 @@ Les crédits justifiés sous cette rubrique concernent également les dépenses 
 Les justifications de crédits sont établies en fonction de l’évolution de l’activité, la priorité donnée aux mesures pénales en hébergement et milieu ouvert entraine une très forte baisse de l’activité comptabilisée à l’action 2. Celle-ci se poursuivra en 2010, sur l’ensemble des prises en charge, à l’exception de l’investigation.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Pour le secteur public, le montant total des crédits de paiement est de 4 076 900 €. Ces crédits sont répartis comme suit :
 
@@ -5246,7 +5085,6 @@ Ce plan d’action se poursuit en 2009. Les prévisions d’activité pour l’e
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 173 -->
 
 La charge annuelle 2010 se caractérise par la poursuite de la baisse de l’hébergement et de l’action éducative en milieu ouvert relative aux jeunes majeurs. Pour 2010, les crédits de paiement s’élèvent ainsi à 73 569 809 € et les autorisations d’engagement à 71 668 651 €. Ils seront affectés comme suit :
 
@@ -5286,7 +5124,6 @@ Les crédits, en AE et en CP, correspondants à l’action 2 sont de 143 731 €
 Les personnels des directions départementales, des directions interrégionales et de l’administration centrale sont intégralement imputés sur l’action n°03 « soutien ». Les personnels des directions territoriales assurent des fonctions d’encadrement et de gestion pour le compte des services opérationnels du secteur public de leur ressort (actions 1 et 2). Ils interviennent également dans la mise en œuvre des politiques publiques de sécurité, de prévention et d’insertion avec les partenaires locaux, dans les fonctions de contrôle du secteur associatif habilité et d’audit des deux secteurs (création de pôles d’audit au 1er janvier 2009). L’instauration d’une carte des emplois cible pour l’administration territoriale et le regroupement des directions départementales lorsque l’activité et le territoire le justifient permettent de réaliser un effort important de réduction des effectifs sur la fonction soutien en 2010. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p174-t272 pages=174 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -5327,7 +5164,6 @@ Ces dépenses de fonctionnement courant d’un montant global de 12 867 999 € 
 Ces dépenses sont prévues à hauteur de 2 500 000 € en en autorisations d’engagement et en crédits de paiement dans cette action.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 175 -->
 
 <!-- tableau id=p175-t154 pages=175 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5375,7 +5211,6 @@ Ces crédits correspondent aux subventions aux associations qui contribuent à f
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p176-t158 pages=176 -->
 - **Titre** : EFFECTIFS
@@ -5419,7 +5254,6 @@ Ces coûts de fonctionnement représentent 8 000 000 €. Ils sont financés, en
 - 8 000 € sur le titre 5.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 177 -->
 
 <!-- tableau id=p177-t150 pages=177 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5438,7 +5272,6 @@ Les crédits d’équipement en dépenses immobilières et de logistique concern
 Le bâtiment de l’École Nationale de Protection Judiciaire de la Jeunesse a été livré au cours du 2ème trimestre 2008. Aucun crédit supplémentaire n’est prévu en 2010.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Protection judiciaire de la jeunesse Programme n° 182 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5497,7 +5330,6 @@ CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 182 Protection judiciaire de la jeunesse 179 -->
 
 <!-- tableau id=p179-t171 pages=179 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -5534,7 +5366,6 @@ Les finalités de ce programme découlent des attributions de la direction de la
 Fonction de formation et modalités de ventilation des crédits dans les autres actions. Cette action concerne la formation initiale et continue assurée par l’École Nationale de la Protection Judiciaire de la Jeunesse (ENPJJ) localisée à Roubaix depuis le 4ème trimestre 2008 dont dépendent également les pôles territoriaux de formation. La formation initiale et continue concerne le personnel qui intervient ou interviendra en service territorial (Action 3) ou en service éducatif c’est-à-dire au titre des actions de politique publique (Actions 1 et 2). Les crédits de l’action 4 « Formation » sont d’abord répartis au prorata du nombre de stagiaires soit des services éducatifs (Actions 1 et 2) soit des échelons territoriaux (action 3). Ensuite, chacun des deux montants obtenus se déverse au prorata des dépenses prévisionnelles sur les deux actions de politique publique. Fonction de soutien et modalités de ventilation des crédits dans les actions de politique publique. Cette action concerne la fonction support de pilotage, de gestion, d'animation de coordination et de contrôle de l’ensemble de la protection judiciaire de la jeunesse. Elle est mise en œuvre par l'administration centrale et les deux échelons territoriaux composés de 9 directions inter régionales et de directions départementales ou inter départementales. Les crédits de l’action 3 sont répartis au prorata des dépenses prévisionnelles des deux actions de politique publique.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Protection judiciaire de la jeunesse Programme n° 182 ANALYSE DES COÛTS PLF 2010 -->
 
 Afin de faire le départ, dans les déversements exposés ci-dessus, entre ce qui tient au retraitement des dépenses du secteur public selon la nature des missions (répartition sur les actions 1 et 2 des crédits du secteur public selon les missions - pénales et civiles - réalisées), et ce qui correspond stricto sensu à l’analyse des coûts, le tableau ci-dessous retrace les déversements des actions 3 et 4 une fois les dépenses directes du secteur public réparties, pour indication, entre l’action 1 et l’action 2.
 
@@ -5567,7 +5398,6 @@ Les missions pénales représentent 82,5% et celles concernant les mineurs en da
 En 2010, les dépenses directes du programme concernent à 66% le secteur public (dont 83% en dépenses de personnels) et 34% les prestations réalisées par le secteur associatif habilité (262 M€ dont 188 M€ sur l’action 1 ; 74 M€ sur l’action 2).
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 182 Protection judiciaire de la jeunesse 181 -->
 
 <!-- tableau id=p181-t113 pages=181 -->
 | En Millions d'Euros | Exécution 2008 | LFI 2009 | PLF 2010 | Évolution 2010 / 2009 |
@@ -5586,7 +5416,6 @@ En 2010, les volumes d'activité de l'action 1 sont programmés en augmentation 
 # PROGRAMME 101
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2010 Accès au droit et à la justice Programme n° 101 183 -->
 
 #### PROGRAMME 101
 
@@ -5606,7 +5435,6 @@ En 2010, les volumes d'activité de l'action 1 sont programmés en augmentation 
 <!-- /sommaire -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Accès au droit et à la justice Programme n° 101 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5635,7 +5463,6 @@ Politique partenariale, l’accès au droit est tourné vers l’usager dans tou
 - le développement de points d’accès au droit. En ce qui concerne l’aide aux victimes et le droit à indemnisation, les dispositifs seront encore améliorés dans le prolongement de la création du juge délégué aux victimes (JUDEVI) et de la mise en place du service d’aide au recouvrement pour les victimes d’infractions (SARVI). Ainsi pour une prise en charge des victimes d’infractions pénales encore plus efficace, il est prévu de renforcer la performance du réseau des associations locales d’aide aux victimes conventionnées et subventionnées en 2009. Près de 65 % d’entre elles devraient signer des conventions pluriannuelles d’objectifs (CPO) avec les cours d’appel d’ici 2011. Le plan de développement des permanences en vue de l’accompagnement des victimes lors des audiences correctionnelles, aux assises et au sein des bureaux de l’exécution des peines ainsi que pendant la durée de la procédure d’indemnisation au sein des bureaux des victimes sera également poursuivi. Enfin, la politique de développement de la médiation familiale et de consolidation des espaces de rencontre se fixe, pour 2010, des objectifs de soutien aux associations en charge de ces procédures.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 101 Accès au droit et à la justice 185 -->
 
 <!-- tableau id=p185-t163 pages=185 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -5655,7 +5482,6 @@ Politique partenariale, l’accès au droit est tourné vers l’usager dans tou
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5686,7 +5512,6 @@ Politique partenariale, l’accès au droit est tourné vers l’usager dans tou
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 101 Accès au droit et à la justice 187 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -5715,7 +5540,6 @@ Politique partenariale, l’accès au droit est tourné vers l’usager dans tou
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p188-t237 pages=188 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5732,7 +5556,6 @@ Politique partenariale, l’accès au droit est tourné vers l’usager dans tou
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 101 Accès au droit et à la justice 189 -->
 
 #### DÉPENSES FISCALES1
 
@@ -5760,7 +5583,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -5787,7 +5609,6 @@ Action n°03 (1,21%)
 Action n°04 (0,75%)
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 101 Accès au droit et à la justice 191 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -5802,7 +5623,6 @@ Le programme « Accès au droit et à la justice », dont le responsable devient
 - Le soutien à la médiation familiale et aux espaces de rencontre parents/enfants constitue une réponse adaptée aux conflits qui peuvent se développer dans la sphère familiale, en maintenant les liens familiaux au-delà des séparations et des divorces. La mise en œuvre de ces dispositions repose essentiellement sur le réseau des associations et services de médiation familiale ou espaces de rencontre parent(s)/enfants. Ces associations se voient confier par les juridictions ou, à titre conventionnel, par d’autres organismes ou les intéressés eux-mêmes, des missions dont la finalité est de permettre un règlement apaisé des conflits familiaux (médiation familiale) et le maintien des liens entre un enfant et ses parents dans des situations où ces derniers ne peuvent les accueillir à leur domicile (espaces de rencontre).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -5815,7 +5635,6 @@ ACTION n° 03 : Aide aux victimes
 ACTION n° 04 : Médiation familiale et espaces de rencontre
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 101 Accès au droit et à la justice 193 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -5828,7 +5647,6 @@ L’action couvre l’ensemble des moyens budgétaires permettant d’attribuer 
 Les sommes revenant aux auxiliaires de justice sont réglées sur production d’une attestation de mission délivrée, au moment où le juge rend sa décision, par le greffe qui s’assure de l’application des barèmes prévus par les textes et de l’achèvement de la mission par l’auxiliaire de justice. Cependant, les auxiliaires rémunérés selon un tarif peuvent renoncer à leur rétribution et recouvrer contre la partie condamnée aux dépens et non bénéficiaire de l’aide juridictionnelle les émoluments auxquels ils peuvent prétendre. De même, l’avocat du bénéficiaire de l’aide peut également renoncer à sa rétribution et recouvrer contre la partie tenue aux dépens et non bénéficiaire de l’aide juridictionnelle l’indemnité que lui a allouée la juridiction en application de l’article 37 de la loi n°91-647 du 10 juillet 1991. Le montant de la contribution de l’État à la rétribution des auxiliaires de justice est fixé par le décret n° 91-1266 du 19 décembre 1991. Pour les avocats désignés au titre de l’aide juridictionnelle, ce montant résulte du produit de coefficients variables selon la nature de la procédure et d’une unité de valeur dont le montant est fixé par la loi de finances. Pour les avocats intervenant au cours de la garde à vue, en matière de médiation et de composition pénales, ou pour l’assistance aux détenus au cours de procédures disciplinaires ou d’isolement, la rétribution est forfaitairement fixée par le décret précité. La loi n° 91-647 du 10 juillet 1991 a dévolu aux barreaux la gestion des fonds versés par l’État au titre de sa contribution à la rétribution des avocats effectuant des missions d’aide juridictionnelle ou au titre des aides à l’intervention de l’avocat. L’État affecte annuellement à chaque barreau une dotation représentant sa contribution aux missions d’aide juridictionnelle ou aux missions d’aide à l’intervention de l’avocat. Cette dotation est versée à la Caisse des règlements pécuniaires des avocats placée près du barreau, qui assure le règlement des rétributions dues aux avocats qui prêtent leur concours aux bénéficiaires de l’aide juridictionnelle. Les sommes revenant aux experts, enquêteurs sociaux ou médiateurs sont fixées par ordonnance du magistrat taxateur au vu de la justification de l'exécution de leur mission.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### Poids de l’action dans le programme
 
@@ -5843,7 +5661,6 @@ L’action vise à mettre en œuvre une politique d’accès au droit tournée v
 - un réseau judiciaire de proximité constitué en 2009 de 123 maisons de justice et du droit, - complété par près de 1 000 structures d’accueil et de premier niveau d’information (points d’accès au droit, consultations juridiques…). Une partie de ces structures est constituée de points d‘accès aux droits dans les quartiers et en milieux pénitentiaires. Le comité interministériel à la ville de juin 2008 s’est fixé comme objectif l’ouverture de 30 PAD supplémentaires en trois ans dans des quartiers prioritaires de la Dynamique Espoir Banlieues ainsi qu’en établissements pénitentiaires. 20 ont déjà été financés par la chancellerie et sont en cours d’ouverture en 2009 La totalité des CDAD proposent en 2009 un accès au droit généraliste assuré par les professionnels du droit (avocats, notaires, huissiers et avoués) qui développent des consultations juridiques gratuites. La plupart des CDAD visent à développer, dans une logique de proximité territoriale, l’accès à l’information juridique dans les différents lieux que connaissent les habitants (juridictions, mairies, maisons de justice et du droit, antennes de justice, points d’accès au droit), et à répondre aux besoins d’information juridique de tous les publics, notamment des personnes les plus démunies souvent confrontées à un cumul de difficultés juridiques et sociales (jeunes, personnes âgées, personnes isolées, femmes issues de l’immigration), dans différents domaines du droit. Quelles que soient les modalités d’actions qu’ils retiennent, les CDAD poursuivent l’objectif commun de compléter le maillage territorial afin d’enrichir l’offre d’accès au droit dans divers lieux de proximité pour des publics particuliers et à structurer le réseau d’accès au droit. Ils s’inscrivent dans une connaissance des publics du territoire concerné pour être adaptés aux caractéristiques sociogéographiques et économiques locales.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 101 Accès au droit et à la justice 195 -->
 
 #### Soutien des dispositifs d’accès au droit et du réseau judiciaire de proximité
 
@@ -5856,7 +5673,6 @@ Il convient de souligner que les crédits attachés à cette action (6,5 M€) c
 La politique d’aide aux victimes demeure un champ d’action prioritaire qui vise à apporter un soutien matériel et psychologique renforcé aux victimes, le plus rapidement possible après les faits, à les accompagner jusqu’au terme du parcours judiciaire en les aidant à organiser plus facilement la défense de leurs intérêts et à accomplir les démarches pour leur indemnisation. Les politiques pénales développées depuis quelques années ont renforcé les droits des victimes – du dépôt de plainte jusqu’à la fin du procès pénal – et ont visé à les faire bénéficier d’une meilleure prise en charge ainsi qu’à mettre en œuvre des nouveaux dispositifs pour permettre l’indemnisation effective de leurs préjudices. Afin de mettre en cohérence et de rendre visibles les dispositifs existants, une circulaire du 9 octobre 2007, recensant l'ensemble des mesures visant à redonner sa place à la victime dans le procès pénal et à garantir la mise en œuvre effective de ses droits, a rappelé notamment que les parquets ont le devoir de veiller à l’information des victimes, à toutes les étapes de la procédure, de saisir les associations d'aide aux victimes pour qu'elles prennent en charge les victimes et d’inciter les associations à aller au devant de celles-ci. Dans le prolongement de cette circulaire relative aux droits des victimes pendant le procès pénal, le décret du 13 novembre 2007 instituant auprès de chaque tribunal de grande instance un juge délégué aux victimes (JUDEVI) est venu garantir l’effectivité des droits des victimes dans la phase post-sentencielle en leur permettant dorénavant d’avoir un interlocuteur au sein de l’institution judiciaire au stade de l’exécution de la peine par le condamné et/ou de la réparation des dommages.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Depuis, et afin de renforcer le rôle du JUDEVI, la circulaire du 26 décembre 2008 de la Garde des Sceaux a retenu onze juridictions pour expérimenter la mise en place d’un bureau d’aide aux victimes pendant une durée de six mois ; par la suite deux autres juridictions ont également été choisies. Les premiers résultats de l’expérimentation mettent en évidence l’intérêt des bureaux d’aide aux victimes pour les justiciables qui bénéficient d’un « guiche unique » offrant des multiservices complémentaires, afin d’assurer l’information, l’orientation des victimes ou bien la coordination avec le tribunal correctionnel et le parquet de manière à échanger des informations sur la situation des victimes.
 
@@ -5865,7 +5681,6 @@ Depuis, et afin de renforcer le rôle du JUDEVI, la circulaire du 26 décembre 2
 Afin de répondre au souci d’une indemnisation plus effective, la loi du 1er juillet 2008 dont les dispositions ont été précisées dans la circulaire du 3 octobre 2008 a mis en place un service d’aide au recouvrement des dommages et intérêts pour les victimes d’infractions (SARVI) dont la gestion a été confiée au fonds de garantie des victimes des actes de terrorisme et d’autres infractions (FGTI) ; elle a également complété les dispositions concernant la CIVI en prévoyant le versement direct d’une provision amiable à la victime par le FGTI, lorsque le droit à indemnisation n’est pas contesté, et institué un régime spécifique concernant les destructions volontaires par incendie de véhicules survenues à compter du 1er octobre 2008 sur le territoire national. La politique d’aide aux victimes vise à développer l’efficacité des dispositifs permettant l’accompagnement et l’indemnisation des victimes. Elle s’appuie, en 2009, sur le réseau des 177 associations d’aide aux victimes conventionnées par les cours d’appel, qui interviennent avec l’aide du ministère de la justice, de la Délégation interministérielle à la ville et de financements locaux. Ce réseau, animé pour l’essentiel par l’Institut national d’aide aux victimes et de médiation (INAVEM), a un rôle d’impulsion, de coordination et de formation des intervenants des associations locales d’aide aux victimes et mobilise de nombreux acteurs. Il est de plus en plus présent sur le terrain pour répondre, notamment avec la mise en place du JUDEVI, à de nouvelles missions d’accueil, d’information et d’orientation des victimes, notamment au sein des bureaux d’aide aux victimes dans les tribunaux de grande instance. Les associations d’aide aux victimes ont également pour priorité d’accompagner les victimes lors des procès (tribunal correctionnel, comparution immédiate, cour d’assises), de développer des actions spécifiques en direction de victimes particulièrement fragilisées (mineurs victimes, femmes victimes de violences intra familiales…) ou bien dans des lieux déterminés (services des urgences des hôpitaux). Parallèlement, la réforme de la carte judiciaire conduit les associations à rechercher une plus grande synergie, à mutualiser leurs moyens, à mettre en œuvre de nouveaux modes d’organisation et de nouvelles méthodes d’information, pour offrir toujours plus de garanties de performance et de réactivité, et pour apporter une réponse proche, de qualité, et adaptée aux victimes. L’indice de satisfaction des victimes d’infractions sur l’aide qui leur est apportée doit permettre d’évaluer l’efficacité de ce réseau associatif et plus particulièrement son dynamisme et sa capacité à développer des actions « pro-actives » permettant une mobilisation rapide en cas d’urgence, pour aller au devant des victimes les plus en difficulté. L’objectif vise aussi des dispositifs plus ciblés de réponse en urgence tels que le numéro 08VICTIMES offrant une écoute et une orientation personnalisée,  7 jours sur 7 de 9h à 21 h, géré par l’INAVEM, et subventionné entièrement par le ministère de la Justice. Depuis 2008, la plate-forme téléphonique du 08VICTIMES héberge le numéro d’appel destiné aux victimes d’infractions, en particulier de harcèlement et d’abus sexuels, commises dans le sport. Depuis le 25 mai 2009, suite à une convention signée le 20 mai 2009 par la Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales, le Ministre du Travail, des relations sociales, de la famille, de la solidarité et de la ville, la Garde des Sceaux, Ministre de la Justice, et la Secrétaire d’État chargée de la famille avec l’INAVEM et la Fondation pour l’Enfance, l’INAVEM expérimente le dispositif «116000», numéro d’appel européen gratuit réservé au signalement de disparitions d’enfants, qui remplace le dispositif SOS Enfants Disparus. L’action « aide aux victimes » se traduit également, par le soutien sur les crédits du programme «Accès au droit et à la justice» gérés dans le cadre du BOP central, des fédérations d’associations du secteur pénal et d’aide aux victimes, avec lesquelles le ministère de la Justice a renouvelé les conventions pluriannuelles d’objectifs en 2009, des associations nationales d’aide aux victimes et de victimes, ainsi que des projets menés avec le concours du Fonds Social Européen (FSE).
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 101 Accès au droit et à la justice 197 -->
 
 Cet ensemble est complété par un dispositif particulier mis en place pour la prise en charge et le suivi des victimes d’accidents collectifs. Il s’agit de permettre une mobilisation efficace des services pour apporter des aides aux victimes d’accidents collectifs ou de catastrophes. Un fonds de réserve a été constitué afin de donner immédiatement des moyens supplémentaires à l’association d’aide aux victimes localement compétente ou de prendre en charge directement des frais exceptionnels. ACTION n° 04 Médiation familiale et espaces de rencontre
 
@@ -5882,7 +5697,6 @@ Le ministère de la justice a souhaité promouvoir ce mode de résolution amiabl
 Parallèlement, des espaces de rencontre pour le maintien des liens parent(s)/enfants, gérés par des associations, organisent, le plus souvent sur décision du juge aux affaires familiales (JAF), un droit de visite entre un enfant et l’un de ses parents lorsqu’un accompagnement particulier est requis, en raison de la virulence du conflit parental, des enjeux psychologiques en cause, ou encore des difficultés d’ordre personnel ou social des personnes concernées. La loi du 5 mars 2007 portant réforme de la protection de l’enfance permet aux JAF de recourir à un espace de rencontre. Deux décrets visant d’une part à réglementer les conditions dans lesquelles le juge peut recourir à des espaces de rencontre, et d’autre part, à prévoir la procédure d’agrément des structures exerçant cette activité ont été initiés. Le premier texte a été  rédigé par la chancellerie. Il est prêt à être soumis au Conseil d’Etat dès que le second texte aura été élaboré. Ces décrets devraient paraître en 2010.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5907,7 +5721,6 @@ Selon les données provisoires, sur les 12 mois de l’année 2008, 19% des BAJ 
 L’objectif est de mesurer le coût de traitement pour les bureaux d’aide juridictionnelle d’un dossier d’aide juridictionnelle, à compter du dépôt de la demande jusqu’à la décision, quelle que soit la nature de la décision (admission, rejet, retrait).
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 101 Accès au droit et à la justice 199 -->
 
 #### INDICATEUR 2.1 : Coût de traitement d’une décision d’aide juridictionnelle
 
@@ -5946,7 +5759,6 @@ Précisions méthodologiques
 L’adoption de cet indicateur fait suite à la production du rapport de la mission d’audit de modernisation, rendu en janvier 2007, relatif au recouvrement des frais avancés par l’État au titre de l’aide juridictionnelle. Son calcul résulte du rapprochement du montant des sommes figurant sur les états de recouvrement porté sur les bordereaux transmis aux comptables du trésor au cours de l’année n et du montant des dépenses recouvrables de l’année n-1.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 En 2008, le montant à recouvrer par les trésoreries est de 19 M€, contre 17 à 18 M€ sur la période 2002 à 2007. Sur l’exercice 2008, ce montant approche les 9% des dépenses d’aide juridictionnelle recouvrables ; de 2002 à 2007 le montant à recouvrer représentait 8% des dépenses recouvrables. La cible de 12% retenue pour 2011 équivaut à porter à 26 M€ le montant figurant sur les états de recouvrement transmis aux Trésoreries générales, sur la base de la stabilité du montant des sommes recouvrables observé en 2008. Cette augmentation de 7 M€ par rapport à 2008 des sommes à recouvrer par les trésoreries représente une croissance de 37% sur 3 ans. Le niveau de la cible pourra être revu au regard des résultats des prochains exercices. Source des données : -Ministère de la justice - Direction des services judiciaires, services d’administration régionale : tableau de suivi trimestriel du recouvrement en matière d’aide juridictionnelle (bordereaux transmis aux comptables du Trésor). -Ministère de la justice - Application INDIA LOLF : dépenses déconcentrées recouvrables. -Ministère de la justice - Service de l’accès au droit et à la justice et de l’aide aux victimes : sommes versées aux barreaux. -Union Nationale des Caisses Autonomes de règlements pécuniaires des avocats : dépenses des CARPA. OBJECTIF n° 4 : Développer une réponse de qualité aux besoins d’information juridique des citoyens dans les Maisons de Justice et du Droit
 
@@ -5968,7 +5780,6 @@ Précisions méthodologiques
 A partir de 2009, l’enquête de satisfaction est modifiée tant dans son contenu que dans son mode de collecte des informations. Celle-ci ne relèvera plus des greffiers des MJD mais sera assurée par la Sous-direction de la statistique et des études relevant du Secrétariat général. L’enquête est menée, sous la forme d’entretiens téléphoniques auprès d’un échantillon représentatif d’usagers s’étant rendus à la MJD, ayant donné leur accord. Le questionnaire utilisé pour les précédentes enquêtes est amélioré et modifié au niveau de l’ordre, du nombre de questions et des items. Source des données : Ministère de la justice, Service de l’accès au droit et à la justice et de l’aide aux victimes et Sous-direction de la statistique et des études.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 101 Accès au droit et à la justice 201 -->
 
 #### OBJECTIF n° 5 : Développer l’efficacité des dispositifs permettant l’accompagnement et l’indemnisation des victimes
 
@@ -5989,12 +5800,10 @@ Précisions méthodologiques
 Cet indicateur résulte d’une enquête nationale de suivi des victimes d’infractions pénales réalisée annuellement, qui répond à deux objectifs : vérifier l’aide apportée aux victimes par les associations d’aide aux victimes et connaître l’effectivité des décisions de justice au vu des nouveaux dispositifs mis en œuvre pour améliorer la prise en compte des droits des victimes au stade de l’exécution des peines par le condamné et pendant toute la durée de l’indemnisation. L’enquête a été menée par la SOFRES en 2006, 2007 et 2008, sous la forme d’entretiens téléphoniques auprès d’un échantillon de plus de 5 000 personnes majeures victimes d’un délit auxquelles une réponse pénale (jugement ou mesure alternative aux poursuites) a été donnée au cours du second semestre de l’année antérieure. Les modifications du champ de l’enquête et des questions en 2008 rendent impossible toute comparaison avec les résultats des précédentes enquêtes. En raison de la difficulté de comparer les résultats de l’enquête 2008 (71,9% des victimes d’infractions ayant estimé que les associations d’aide aux victimes avec lesquelles elles ont pris contact ont répondu à leur attente en général) avec ceux des enquêtes précédentes, il a paru préférable de maintenir la prévision actualisée de 55% conformément à la prévision du PAP 2009. A compter de 2010, l’enquête doit évoluer afin d’améliorer sa pertinence. Le questionnaire sera notamment revu pour tenir compte de l’impact sur l’amélioration de la qualité du service offert aux victimes d’infractions de l’institution du JUDEVI, du SARVI, de la mise en place des bureaux des victimes et d’autre part de la réorganisation des associations d’aide aux victimes. La cible pour 2011 est maintenue à 60% de victimes satisfaites en raison de la poursuite du développement des actions menées pour les victimes.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Les récentes mesures mises en œuvre pour garantir l’effectivité des droits des victimes (institution du JUDEVI, d’un service d’aide au recouvrement pour les victimes d’infractions-SARVI- pour leur indemnisation, mise en place expérimentale en 2009 auprès de treize tribunaux de grande instance de bureaux des victimes placés sous l’autorité du JUDEVI) devraient permettre de se rapprocher de la cible de 57% de victimes satisfaites en 2010. Source des données : Enquête auprès d'un échantillon de victimes d'infractions pénales et exploitation des données obtenues dans le cadre de cette enquête par la Sous-direction de la statistique et des études, service support et moyens du ministère.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 203 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6011,7 +5820,6 @@ Les récentes mesures mises en œuvre pour garantir l’effectivité des droits 
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p204-t173 pages=204 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6034,7 +5842,6 @@ Les récentes mesures mises en œuvre pour garantir l’effectivité des droits 
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 205 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -6088,7 +5895,6 @@ Conformément à la recommandation de l’audit de modernisation sur le recouvre
 Source pour les années 2002 à 2008 : Répertoire de l’aide juridictionnelle ; à partir de 2007 seules sont comptabilisées les admissions pouvant donner lieu à paiement effectif, toutefois les admissions résultant du maintien de plein droit de l’aide sont exclues du champ de cette statistique.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Après une stabilité des admissions observée en 2008, une légère augmentation a été constatée depuis le début de l’année. Celle-ci devrait en revanche être plus marquée en 2010, en raison de la récession et de la forte augmentation du chômage. Par ailleurs, la loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale ainsi que l’article 3 de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d’insertion instituent de nouveau contentieux devant les juridictions administratives concernant les personnes les plus démunies. Une hypothèse d’augmentation des admissions de 2 % pour 2009 et 3% en 2010 est retenue. L’aide juridictionnelle est accordée pour une procédure déterminée, dont la durée n’est pas connue au moment de l’admission, mais n’excède généralement pas cinq ans. Les admissions donnent lieu à une dépense lors de l’achèvement de la mission de l’avocat, de l’officier public ou ministériel ou de l’auxiliaire de justice. Compte tenu de la durée moyenne des procédures, seule une partie des admissions donne lieu à un paiement l’année même où elles sont accordées. La dotation en AE est destinée à couvrir le montant des engagements résultant de l’ensemble des admissions prononcées par les BAJ, qu’il s’agisse de la rétribution des avocats ou de celle des autres auxiliaires de justice. Toutefois toutes les admissions ne sont pas suivies du versement d’une rétribution à l’avocat ou à l’auxiliaire de justice. Dotations aux CARPA destinées à la rétribution des avocats : 261 490 000 € en AE, 208 990 000 € en CP La dotation en AE permettra de couvrir le montant des engagements résultant de 767 000 admissions prononcées par les BAJ et correspondant à la rétribution des avocats prévue par le barème de l’article 90 du décret du 19 décembre 1991 (coût moyen prévisionnel de 341 €). Dans l’hypothèse d’une constance des délais de paiement et du volant de trésorerie des CARPA, le montant des crédits alloués en CP en 2010 correspond à la rétribution de 640 000 missions pour un coût prévisionnel moyen par mission de 326 € TTC, stable par rapport à celui constaté en 2007. Les rétablissements de crédits liés aux mises en recouvrement permettront de financer des missions supplémentaires. Dotations aux BOP déconcentrés destinées à la rétribution des autres auxiliaires de justice : 38 400 000 € en AE et 36 200 000 € en CP La majorité des frais de l’instance pris en charge au titre de l’aide juridictionnelle, telle la contribution de l’État à la rétribution des autres officiers publics et ministériels, est prévue par un tarif, à l’exception des expertises. En 2010, le coût prévisionnel moyen par admission (en matière civile, administrative ou d’assistance d’une partie civile au pénal hors cour de cassation) est de 66 €. Autres dépenses : AE : 5 310 000 €, CP : 5 310 000 € : droits de plaidoirie pour les missions d’aide juridictionnelle, rétribution des avocats au Conseil d’État, frais de traduction des demandes d’aide juridictionnelle pour les litiges transfrontaliers en matière civile.
 
@@ -6097,7 +5903,6 @@ Après une stabilité des admissions observée en 2008, une légère augmentatio
 Aide à l’intervention de l’avocat au cours d’une garde à vue : Le nombre d’interventions était de près de 150 000 en 2008 concernant près de 200 000 personnes. Il devrait rester stable, à législation constante, en 2009 et 2010. Le montant de la contribution de l’État à la rétribution de l’avocat est fixé par un tarif composé d’une rétribution de base et de majorations pour intervention de nuit et pour déplacement hors des limites de la commune du siège du tribunal de grande instance. La dépense moyenne par intervention, majorations comprises, prévue en 2010 est de 102 € TTC, soit un montant similaire à celui de 2008.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 207 -->
 
 Aide à l’intervention de l’avocat en matière de médiation et de composition pénales : Le nombre de personnes pour lesquelles un avocat est intervenu au titre de cette aide en 2008 était de 3 219. Le montant de la contribution de l’État à la rétribution de l’avocat est fixé par un tarif. La dépense moyenne par personne prévue en 2009 est de 48 € TTC, soit un montant similaire à celui de 2008. Aide à l’intervention de l’avocat au cours d’une procédure disciplinaire ou d’une mesure d’isolement concernant un détenu : En 2008, 27 182 détenus ont bénéficié d’un avocat au cours d’une procédure disciplinaire ou d’une mesure d’isolement. Compte tenu de l’évolution du nombre de ces interventions au cours des années précédentes, le nombre de détenus pour lesquels un avocat interviendra au titre de ces procédures en 2010 est estimé à 30 000. Le montant de la contribution de l’État à la rétribution de l’avocat est fixé par un tarif. La dépense moyenne par intervention prévue en 2009 est de 92 € TTC, soit un montant similaire à celui de 2008.
 
@@ -6127,7 +5932,6 @@ La contribution de l’État à la rétribution de l’avocat pour certaines mis
 A ce titre, sont financées la dotation de premier équipement des maisons de la justice et du droit, le renouvellement du matériel informatique ou du mobilier de ces établissements judiciaires ainsi que la fourniture de bornes interactives, les « contacts visio justice ».
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### 1- Dotation de 1ère équipement pour la création des maisons de la justice et du droit (MJD) de «nouvelle génération» (0,057 M€)
 
@@ -6153,7 +5957,6 @@ Afin de consolider le réseau des actuelles MJD, le renouvellement de l’équip
 En 2010, ces dépenses d’un montant total de 5 483 000 € en AE et de 5 513 000 € en CP concernent : -la réalisation de travaux dans les maisons de justice et du droit de nouvelle génération (MJD NG), pour 943 000 € en AE et en CP, en partenariat avec des collectivités - les conseils départementaux d’accès au droit (CDAD) et le développement des points d’accès au droit, pour 4 390 000 € en AE et en CP - le soutien aux associations nationales d’accès au droit pour 150 000 € en AE et de 180 000 € en CP.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 209 -->
 
 #### 1 - Les MJD NG (0,943 M€)
 
@@ -6172,7 +5975,6 @@ La contribution de l'État répond à un double objectif :
 Une dotation de 150 000 € en AE et de 180 000 € en CP est prévue en 2010. Cette dotation permettra au ministère de la Justice et des Libertés de poursuivre la prise en charge du financement d’associations spécialisées réalisant des actions d’envergure nationale dans le domaine de l’accès au droit, qui excèdent le champ de compétences des 96 CDAD.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p210-t151 pages=210 -->
 - **Titre** : ACTION n° 03 : Aide aux victimes
@@ -6198,7 +6000,6 @@ L’institution auprès de chaque tribunal de grande instance par le décret du 
 - financement du réseau des associations locales d’aide aux victimes sur le territoire national : 3 680 000 € en AE et 9 030 000 € en CP, - actions nationales et associations ou fédérations intervenant au niveau national et projets d’accompagnement des personnes particulièrement fragilisées connues de la justice bénéficiant des soutiens du Fond social européen (FSE) : 370 000 € en AE et 1 870 000 € en CP, - fonds de réserve pour les accidents collectifs et les procès exceptionnels : 100 000 € en AE et CP. 1- S’agissant du financement du réseau des associations locales d’aide aux victimes, la dotation de 3 680 000 € en AE et 9 030 000 € en CP se décompose elle-même comme suit : A- 3 455 766 € en AE et 8 805 766 € en CP consacrés au soutien des activités du réseau des associations locales d’aide aux victimes, dont 2,338 M€ en AE et 7,688 M€ en CP pour le financement des conventions pluriannuelles d’objectifs (CPO), et 1,118 M€ en AE et en CP pour le réseau des associations et services d’aide aux victimes n’ayant pas signé de convention pluriannuelle d’objectifs. Suite à la relance en 2009 du développement des CPO pour deux ans, il est prévu qu’environ 80 % des cours d’appel signent des CPO avec 64% des associations locales d’aide aux victimes d’ici 2011.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 211 -->
 
 Pour 2010, la dotation de 2,338 M€ en AE couvre notamment la budgétisation des autorisations d’engagement pour les conventions pluriannuelles d’objectifs arrivant à échéance en 2009 qui seront renouvelées en 2010 pour deux ans et pour les nouvelles CPO qui seront conclues pour deux ans à partir de 2010. B- 224 234 € en AE et CP au titre d’actions nouvelles, répartis comme suit :
 
@@ -6234,7 +6035,6 @@ Pour 2010, la dotation de 2,338 M€ en AE couvre notamment la budgétisation de
 (1) Nombre d’associations subventionnées sur le programme 101, action 3 "aide aux victimes", crédits déconcentrés. Une quinzaine d’associations sont subventionnées en plus au plan national. La diminution du nombre d'association d'aide aux victimes, fait de partie de nos objectifs en termes de mutualisation des moyens. (2) Les prévisions d'évolution du nombre de victimes aidées sont réalisées par le SADJAV. (3) A partir de 2007, la diminution du nombre de victimes sur ce dernier item peut s’expliquer par l’amélioration du questionnaire statistique pour l’année 2007, qui aborde la notion de «suivi» par le nombre d’entretiens dont la victime a bénéficié. (4) L'allocation des subventions versées aux associations d’aide aux victimes varie en fonction de la taille de l’association et du besoin des populations couvertes. 2- S’agissant du financement des fédérations du secteur pénal et associations nationales et du soutien des projets d’accompagnement des personnes particulièrement fragilisées connues de la justice cofinancés par le FSE, il est prévu d’y consacrer une somme de 370 000 € en AE et de 1 870 000 € en CP.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Il s’agit notamment des fédérations et des associations nationales avec certaines desquelles le ministère de la Justice et des Libertés a renouvelé les conventions pluriannuelles d’objectifs, pour deux ans, en 2009, qui participent à des instances de concertation (ex : Conseil National de l’Aide aux Victimes) ou à des groupes de travail chargés de faire des propositions d’amélioration de la situation des victimes, et qui animent des réseaux locaux d’associations qui mettent en œuvre des missions de service public. Cette dotation se décompose comme suit :
 
@@ -6250,7 +6050,6 @@ Il s’agit notamment des fédérations et des associations nationales avec cert
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 213 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6271,7 +6070,6 @@ En 2010, le ministère de la justice et des libertés poursuit sa politique de d
 - 1,635 M€ destinés aux espaces de rencontre qui doivent faire face à une hausse constante du nombre des mesures ordonnées par les juges. S’agissant des espaces de rencontre, il est prévu d’accroître la part prise par la Justice dans leur financement qui devrait passer progressivement de 14% en 2007 à plus de 22% en 2011, et d’apporter, en 2010, un soutien supplémentaire de l’ordre de 0,18 M€ au fonctionnement de dix-huit espaces de rencontre. B- S’agissant du financement des fédérations et des associations nationales de médiation familiale et d’espaces de rencontre, une dotation de 0,085 M€ en CP est prévue en 2010. Cette dotation couvre notamment les crédits de paiement pour l’exécution en 2010 des conventions pluriannuelles d’objectifs qui ont été signées en 2009 pour deux ans avec les trois fédérations nationales de médiation familiale et d’espaces de rencontre, afin de leur permettre de soutenir le réseau associatif dans la réalisation d’un travail de qualité dans l’intérêt des familles, de faire face à une montée en charge de leur activité et à de nouvelles perspectives de développement de la médiation familiale et des espaces de rencontre. Les autorisations d’engagement pour les deux années 2009/2010 d’exécution de ces CPO ayant été financées au titre du budget 2009, aucune dotation en AE n’est prévue pour 2010.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Accès au droit et à la justice Programme n° 101 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6338,7 +6136,6 @@ Médiation familiale et espaces de rencontre
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 101 Accès au droit et à la justice 215 -->
 
 #### OBSERVATIONS
 
@@ -6355,7 +6152,6 @@ Les déversements sur le programme « accès au droit et à la justice » provie
 # PROGRAMME 310
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage de la politique de la justice Programme n° 310 217 -->
 
 #### PROGRAMME 310
 
@@ -6376,7 +6172,6 @@ Les déversements sur le programme « accès au droit et à la justice » provie
 <!-- /sommaire -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conduite et pilotage de la politique de la justice Programme n° 310 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6405,7 +6200,6 @@ Placé sous la responsabilité du secrétaire général du ministère de la just
 - les activités qui concourent de manière significative à la réalisation des actions des autres programmes du ministère de la justice et des libertés, en particulier dans les domaines des ressources humaines, des opérations immobilières et de l’équipement informatique. La poursuite de la mise en œuvre du nouveau système d’information financière de l’Etat (Chorus) rend nécessaire le maintien d’un programme 213 qui permettra la gestion des dépenses déconcentrées d’action sociale et de fonctionnement des magistrats de liaison.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 310 Conduite et pilotage de la politique de la justice 219 -->
 
 <!-- tableau id=p219-t150 pages=219 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -6426,7 +6220,6 @@ Placé sous la responsabilité du secrétaire général du ministère de la just
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6461,7 +6254,6 @@ Placé sous la responsabilité du secrétaire général du ministère de la just
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 310 Conduite et pilotage de la politique de la justice 221 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -6494,7 +6286,6 @@ Placé sous la responsabilité du secrétaire général du ministère de la just
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p222-t237 pages=222 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6518,7 +6309,6 @@ Placé sous la responsabilité du secrétaire général du ministère de la just
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 310 Conduite et pilotage de la politique de la justice 223 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -6551,7 +6341,6 @@ Action n°09 (28,04%)
 Action n°10 (9,61%)
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -6572,7 +6361,6 @@ ACTION n° 09 : Action informatique ministérielle
 ACTION n° 10 : Action sociale ministérielle
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 310 Conduite et pilotage de la politique de la justice 225 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -6607,7 +6395,6 @@ Cette action regroupe les fonctions d’inspection générale et d’évaluation
 Cette action regroupe les moyens nécessaires à l’activité du service de l’administration centrale placé sous l’autorité du secrétaire général.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Ses moyens sont constitués des crédits de personnel du secrétariat général ainsi que des crédits d’investissement et de fonctionnement nécessaires à l’activité de tous les sites d’administration centrale du ministère de la justice et des libertés. ACTION n° 09 Action informatique ministérielle
 
@@ -6620,7 +6407,6 @@ Cette action constitue le support budgétaire des crédits de la sous-direction 
 Cette action regroupe les crédits en faveur de l’action sociale ministérielle ainsi que les rémunérations des agents qui concourent à la mise en œuvre des politiques d’action sociale. Elle ne comprend pas les crédits versés par le Fonds interministériel d’insertion des personnes handicapées dans la fonction publique qui abondent le programme par voie de rattachement de fonds de concours.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 310 Conduite et pilotage de la politique de la justice 227 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6662,7 +6448,6 @@ Précisions méthodologiques
 Il s’agit du coût de la rémunération des personnels affectés au département des ressources humaines chargé de la gestion des personnels, rapporté au nombre total des agents d'administration centrale de l’ensemble de la mission Justice. Les données ne tiennent pas compte du CAS pensions, afin de faciliter les comparaisons pluriannuelles.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 La cible initialement fixée pour 2011 a été fixée pour 2012 afin de tenir compte du déploiement du nouveau système d’information de gestion des ressources humaines et des changements d’organisation des ressources humaines. Sources des données : Département des ressources humaines du service de l’administration centrale OBJECTIF n° 3 : Optimiser la gestion des projets immobiliers
 
@@ -6696,7 +6481,6 @@ Les projets recensés portent sur des opérations en MOP et en PPP, sur des cons
 Dans une optique de plus grande efficacité de la gestion des moyens des services centraux, l’optimisation des fonctions logistiques constitue un axe déterminant. L’objectif poursuivi est de favoriser les actions de modernisation et de rationalisation de la gestion. L’efficacité s’apprécie au regard d’une dépense affectée par agent.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 310 Conduite et pilotage de la politique de la justice 229 -->
 
 #### INDICATEUR 4.1 : Dépense de soutien logistique par agent d’administration centrale
 
@@ -6743,12 +6527,10 @@ Précisions méthodologiques
 Il s’agit du total de la dépense relative au RPVJ rapporté au nombre de postes de travail au 31 décembre de l’année précédente. La valeur cible tient compte d’un objectif de réduction du coût de l’ordre de 4 % par an.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Il convient de noter que progressivement le nombre de postes de travail augmente (dénominateur du ratio) consécutivement à l’équipement de certaines catégories d’agents. Cette augmentation génère automatiquement de nouveaux besoins d’accès au réseau. Le périmètre applicatif pris en compte par le RPVJ s’est sensiblement accru depuis la production de la première valorisation de l’indicateur. Le réseau permet de supporter des applications fonctionnant à base de technologie Internet et doit permettre de supporter les flux de visioconférence et de téléphonie. Sources des données : Sous-direction de l'informatique et des télécommunications
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 231 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6791,7 +6573,6 @@ Les crédits répartis par catégorie d’emplois n’incluent pas les prestatio
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p232-t147 pages=232 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -6848,7 +6629,6 @@ Le PAE tient compte des mouvements suivants :
 - 28,5 % de personnels de catégorie C administratifs et techniques (dont 5 gendarmes mis à disposition). Il convient de noter que tous les magistrats sont classés dans la catégorie "magistrats" à l'exception de ceux qui sont détachés sur des fonctions d’encadrement supérieur telles que directeur, chef de service ou sous directeur, qui sont classés en "personnels d'encadrement."
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 233 -->
 
 L’âge moyen par catégorie est le suivant :
 
@@ -6911,7 +6691,6 @@ Les 9 antennes régionales d’équipement ainsi que les 6 antennes régionales 
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### LES EFFECTIFS RÉMUNÉRÉS ET L’ACTIVITÉ DES SERVICES
 
@@ -6968,7 +6747,6 @@ Les coûts moyens annuels charges sociales comprises hors CAS pensions par caté
 - catégories C administratifs : 26.965 €.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 235 -->
 
 <!-- tableau id=p235-t113 pages=235 -->
 | Catégorie d’emploi | Coûts d’entrée (1) | Coûts de sortie (1) |
@@ -7016,7 +6794,6 @@ Le GVT positif est estimé à 2,38 %, ce qui représente une progression de la m
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions au titre des personnels civils est de 20,6 M€ (taux de 62,47% pour les personnels civils dont 0,33% pour les allocations temporaires d’invalidité) et de 0,1% au titre des personnels militaires (taux de 108,63% pour les militaires). Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires (taux de 5,4 %) est de 2,5 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 116 197 € en 2010.
 
@@ -7057,7 +6834,6 @@ L’action sociale interministérielle et l’action sociale ministérielle sont
 Les SHON des bâtiments loués ne sont pas indiquées dans les baux qui ne concernent que les surfaces locatives (= SUB) Les surfaces indiquées correspondent à celles inscrites au SPSI pour les biens des sites de l’administration centrale sur Paris et l’Ile de France dont le ministère dispose en propriété et en location. Le coût de l’entretien lourd est celui constaté en exécution budgétaire 2008.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 237 -->
 
 Les effectifs exprimés en ETPT sont ceux exerçant leur activité en administration centrale et non les effectifs stricto sensu du programme 310.
 
@@ -7073,7 +6849,6 @@ Les effectifs exprimés en ETPT sont ceux exerçant leur activité en administra
 Ce ratio d’efficience bureautique est établi au niveau du programme « Conduite et pilotage de la politique de justice ». Le ratio présenté ci-dessus donne les éléments pour l’administration centrale du ministère. Les coûts de bureautique et l’équipement des agents sont plus importants car ils regroupent des métiers s’appuyant largement sur l’outil bureautique. Le coût 2010 augmente en raison de la nécessité d’actualiser une partie du parc informatique pour permettre l’implantation de nouvelles applications et l’utilisation de la visioconférence. Le nombre de postes de travail affectés à la formation en administration centrale s’établit à 33 postes.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p238-t170 pages=238 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -7110,12 +6885,10 @@ non couverts par des paiements au 31/12/2008
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les engagements sur années antérieures non couverts par des crédits de paiement au 31 décembre 2010 concernent des projets informatiques immobilisables (135 M€), des dépenses de gros entretien immobilier (15,6 M€) ainsi que les AE correspondants aux tranches fermes de baux immobiliers (comptabilisation des AE de l'ensemble des tranches fermes pour un montant de  63,2 M€ d’AE en 2010). La prévision de consommation de CP sur les AE ouvertes avant 2010 a été établie en tenant compte de la réalisation observée en gestion 2008 et des perspectives sur les exercices 2009 et 2010. En 2008 les crédits de paiement sur engagements des années antérieures se sont établis à 65,77 M€. Pour 2009, la consommation de CP sur engagements des années antérieure devrait être supérieure. En effet, en raison d’un changement de budgétisation des crédits informatiques intervenu en LFI 2009, les AE affectées aux projets informatiques ne sont plus supérieurs aux CP. Ainsi, en gestion 2009, l’orientation a été de privilégier la couverture en
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 239 -->
 
 CP des engagements antérieurs ou des engagements de l’année, sans création de nouveaux engagements pour les années futures. En gestion 2010, la situation devrait être similaire s’agissant des projets informatiques avec une couverture progressive en CP des engagements des années antérieurs.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -7171,7 +6944,6 @@ Sur cette action n° 1, la somme de 53 832 € est destinée à la tenue d’une
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 241 -->
 
 <!-- tableau id=p241-t160 pages=241 -->
 - **Titre** : EFFECTIFS
@@ -7211,7 +6983,6 @@ Le montant des crédits inscrits à cette action correspond aux rémunérations 
 Les personnels de l’action n°03 se répartissent entre l’inspection générale des services judiciaires, la sous-direction de la statistique et des études, et le service central de lutte contre la corruption. Cette action intègre à compter de 2010, les ETPT et la masse salariale de 19 agents de l’INSEE qui relevaient précédemment du programme 213 « conduite et pilotage (hors Chorus) ».
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7249,7 +7020,6 @@ Les dépenses de fonctionnement courant, identifiées à l’action « Évaluati
 Les personnels de l’action n° 04 se répartissent entre ceux du secrétariat général du ministère de la justice (hors sous-direction de la statistique et des études, sous-direction de l’informatique et des télécommunications et bureau de l’action sociale et des conditions de travail) et ceux mis à disposition d’organismes extérieurs. Les effectifs de cette direction sont pour l’essentiel sur statut d’administration centrale comme la plupart des effectifs du programme 310. Les personnels de la sous-direction de l’immobilier exercent leur activité au sein de la sous-direction et dans les antennes régionales de l’équipement. Cette action est présentée en augmentation par rapport au PAP 2009 afin de correspondre à une situation réelle.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 243 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7289,7 +7059,6 @@ Les crédits inscrits dans cette sous-action servent à assurer l’activité de
 - les dépenses d’entretien, de maintenance et d’aménagements intérieurs des bâtiments, - les frais généraux de représentation et de réception de l’État major, des directeurs et chefs de service de l’administration centrale, - les frais de déplacement, - les dépenses dédiées à la communication du ministère interne et externe, - les rémunérations des personnels mis à disposition et la rétribution des stagiaires.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### LA POLITIQUE DE FORMATION
 
@@ -7311,7 +7080,6 @@ Il est enfin prévu une subvention pour charges de service public à l’agence 
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 245 -->
 
 <!-- tableau id=p245-t158 pages=245 -->
 - **Titre** : EFFECTIFS
@@ -7349,7 +7117,6 @@ Les dépenses de fonctionnement courant portent sur le maintien de l’existant,
 Les dépenses de maintien de l’existant ont pour objet d’assurer le maintien en condition opérationnelle des matériels et logiciels en service au sein du ministère de la justice et des libertés.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Elles se décomposent comme suit.
 
@@ -7366,7 +7133,6 @@ Le programme 310 assure la desserte Intranet de tous les services du ministère 
 Ce poste couvre les dépenses relatives aux droits d’usage et redevances des progiciels en service au sein du ministère de la justice et des libertés (Bull, Oracle, SAP, Microsoft...). Les principales dépenses de cet axe logiciel consistent à acquérir et à maintenir à niveau technique des briques logicielles permettant le fonctionnement de la plupart des applications nationales du ministère. Trois éditeurs représentent près de 70 % des dépenses sur ce poste : Oracle, Business Objects et Citrix. Les coûts relatifs à ce poste de dépense assurent au ministère la disponibilité de ces applicatifs et d’une manière plus générale la qualité de service du système d'information. Au regard de leur montant mais également des très importantes difficultés rencontrées dans la fixation des engagements de niveau de service avec la plupart des éditeurs, le ministère s'oriente depuis plusieurs années vers un recours toujours plus important à des prestations de service autour des logiciels libres, ce qui présente par ailleurs l'avantage d'accroître la part de la dépense orientée vers des sociétés de service directement intégrées au sein du tissu économique national ou européen, pour une qualité de service rendue au moins équivalente à celle obtenue par le biais des grands éditeurs.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 247 -->
 
 ##### d) les prestations de service informatique et maintenance des applications : 16,28 M€
 
@@ -7381,7 +7147,6 @@ Ces dépenses concernent à la fois la formation des informaticiens et celle des
 La répartition issue du schéma directeur actuellement en cours conduit à un financement sur le programme 310 des équipements de structure (serveurs, imprimantes départementales, équipements actifs de réseau, etc.). Cela concerne aussi les logiciels acquis en même temps que les matériels. Dans le cadre du plan de développement des nouvelles technologies dans les juridictions, une campagne d’équipement de ces dernières a été lancée. L’installation de système de visioconférence se poursuit avec notamment la poursuite de l’équipement des établissements pénitentiaires. De manière connexe, le programme standard de renouvellement concerne tous les matériels sous responsabilité de l'administration centrale et dont l'âge est – sauf exceptions – supérieur à 5 ans. Pour 2010, il est vraisemblable que les dépenses d’équipement seront relevées. L’année 2009 a en effet été marquée par une baisse sensible et exceptionnelle des dépenses sur ce segment d’activité. En outre, figurent sur ce poste l'acquisition des éléments actifs de réseau destinés à permettre l'introduction progressive de la convergence téléphonie / informatique, ainsi que l'acquisition d'imprimantes départementales partagées pour remplacer les solutions d'impression individuelles dans le but de réduire l'empreinte écologique du ministère.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### 2/ La poursuite ou la réalisation de projets (4,72 M€)
 
@@ -7402,7 +7167,6 @@ En précision préalable, les dépenses d’investissement pour immobilisations 
 Le projet Cassiopée (Chaîne applicative supportant le système d’information opérationnel pour le pénal et les enfants) a pour objet de fournir un système d’information complet aux tribunaux de grande instance non équipés de la nouvelle chaîne pénale pour leurs activités pénale et mineurs. Sa maîtrise d’ouvrage est formée principalement par la direction des services judiciaires et la direction des affaires criminelles et des grâces, et complétée par le secrétariat général pour les statistiques et la direction de la protection judiciaire de la jeunesse pour l’activité des juges pour enfants. La maîtrise d’œuvre est assurée par la sous-direction de l’informatique et des télécommunications. Il sera installé dans 175 TGI, au sein des services du parquet, de l’instruction et des juges pour enfants et du greffe correctionnel. Il sera complété par des outils de restitution (infocentre) et d’échanges automatisés avec d’autres applications (police, gendarmerie, comptabilité publique, casier judiciaire). Sur ce point, le ministère de la Justice et des Libertés est dépendant de l’évolution des applications d’autres ministères. Il est à souligner que le passage à Cassiopée reste essentiel même pour les sites concernés par une fermeture dans le cadre de la réforme de la carte judiciaire, car seul ce système, à la différence de ceux qu'il remplace, permet d'assurer le transfert des dossiers vers la juridiction de regroupement. Dans ses versions ultérieures prévues en 2011, Cassiopée permettra également de remplacer l'application NCP (« nouvelle chaîne pénale », elle aussi obsolète) utilisée par les 7 TGI de la région parisienne, ainsi que d'équiper les cours d'appel. L'installation dans les juridictions de Nouvelle Calédonie et de Polynésie Française devra faire l'objet d'études particulières, notamment en raison de l'importance des adaptations nécessaires au droit local. En termes de calendrier, Cassiopée a désormais été déployée sur 50 TGI au 14 juillet 2009, et sa généralisation devrait ensuite se poursuivre de septembre 2009 à fin 2010 pour atteindre la cible initiale des 175 TGI prévus. Le projet connaitra en 2010 des évolutions importantes, notamment le module statistique.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 249 -->
 
 #### Projet SIRH : 1,5 M€
 
@@ -7417,7 +7181,6 @@ Les interceptions judiciaires sont ordonnées par les juges d’instruction ou, 
 - 2ème étape : deux marchés (un marché d’assistance à la maîtrise d’ouvrage suivi d’un marché d’acquisition – intégration) visant à la réalisation du système d’interceptions offrant des prestations plus nombreuses et diversifiées que le STIJ. Le marché de réalisation devrait débuter en 2010. Le financement, débuté en 2006, se poursuit avec des besoins en 2010 à hauteur de 2 M€.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### Projet GENESIS : 4,0 M€
 
@@ -7456,7 +7219,6 @@ Le lancement d’un projet pour la chaîne civile, PORTALIS, a été retardé co
 Les personnels de l’action n°10 “ action sociale ministérielle ” exercent leurs fonctions au sein du bureau de l’action sociale et des conditions de travail, au sein de la délégation ministérielle aux handicapés, et au sein des antennes régionales d’action sociale. Cette action regroupe aussi les médecins de prévention et les assistants sociaux.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 251 -->
 
 Sont inscrits, à titre provisoire, sur le programme 213 “ conduite et pilotage de la politique de la justice (hors Chorus) ” des crédits d’action sociale déconcentrée et de rémunération des 4 assistants sociaux en poste en DOM-TOM pour un montant de 255.000 euros. Les crédits pour 2010 doivent permettre de recruter 7 assistants de service social supplémentaires, notamment pour faire face aux besoins des agents de l’administration pénitentiaire. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7477,7 +7239,6 @@ En 2010, l’ensemble des moyens consacrés à l’action sociale sur les deux p
 - une aide obligatoire en vertu de dispositions interministérielles de 1,11 € par repas, pour les agents dont l’indice est inférieur à 466 majoré et déjeunant dans les restaurants administratifs, inter-administratifs ou des structures privées avec lesquelles une convention a été conclue,
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - des subventions de fonctionnement aux restaurants administratifs, inter-administratifs, inter-entreprises et aux mess pénitentiaires, - le recensement par les antennes régionales d’action sociale (ARAS) des offres de restauration. Réservations de logements : 1 845 000 € seront utilisés pour réserver des logements au profit des personnels du ministère de la justice. Œuvres et organismes à caractère social : 885 000 € de subventions bénéficieront aux 35 associations régionales socioculturelles, à 218 associations locales et au Conseil national des œuvres sociales de l’administration pénitentiaire. Services médico-sociaux : 750 000 € seront consacrés au paiement des visites prévues dans le cadre de conventions passées avec des organismes de médecine du travail ainsi qu'au fonctionnement et à l’équipement des cabinets médicaux des médecins de prévention du ministère payés sur les crédits de vacation du département des ressources humaines du SDAC.
 
@@ -7486,7 +7247,6 @@ En 2010, l’ensemble des moyens consacrés à l’action sociale sur les deux p
 Les actions en faveur des personnels du ministère de la justice et des libertés se rapportent à la formation, à la communication, au recrutement d’auxiliaires de vie, de transport ou de travail, et aux aménagements de poste. Ces actions sont financées par le Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) pour un montant de 1 000 000 €.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 253 -->
 
 ## OPÉRATEURS
 
@@ -7537,7 +7297,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2010 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7564,7 +7323,6 @@ L’Agence de maîtrise d’ouvrage des travaux du ministère de la justice (AMO
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 255 -->
 
 La subvention est augmentée en 2010 afin de maintenir un niveau du fonds de roulement supérieur à 1 mois, de tenir compte de la baisse des ressources propres et de faire face aux nouveaux recrutements, déjà entamés en 2009, pour accompagner les nouveaux projets immobiliers en matière judiciaire et pénitentiaire. Les programmes 166 et 107 ont contribué ensemble à hauteur de 1,5 Millions d’€ TTC à cette réévaluation. BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR : Le budget 2009 de l’agence est constitué à plus de 65 % de dépenses de personnel et à près de 18 % de dépenses de location et de charges immobilière. Parmi les autres dépenses (17 %) les frais de déplacement représentent le poste le plus important.
 
@@ -7610,7 +7368,6 @@ La subvention est augmentée en 2010 afin de maintenir un niveau du fonds de rou
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Les emplois de l’AMOTMJ progressent de 11, pour faire face aux nouvelles opérations immobilières pénitentiaires et judiciaires, conformément à des décisions prises en 2009.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2010 -->
 
 #### MISSION DE RECHERCHE "DROIT ET JUSTICE"
 
@@ -7644,7 +7401,6 @@ Le Groupement d’intérêt public « Mission de recherche Droit et Justice », 
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 257 -->
 
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -7677,7 +7433,6 @@ Le Groupement d’intérêt public « Mission de recherche Droit et Justice », 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Emplois rémunérés par le GIP : personnes recrutées par le GIP sur la base de CDD, pour de coutes durées, afin de répondre à des besoins ponctuels du GIP en matière de recherches (rédaction de notes, recension de travaux sur un domaine précis, etc.) ou de fonctionnement (envois en nombre et autres travaux ponctuels). Les personnels permanents du GIP sont mis à la disposition par le ministère de la justice (5 agents), et par le CNRS (3 agents à temps plein, dont le directeur adjoint). Seul le directeur du GIP ne bénéficie pas d’une mise à disposition.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conduite et pilotage de la politique de la justice Programme n° 310 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7762,7 +7517,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 ENTRETIEN DES BATIMENTS DE L’ETAT
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage de la politique de la justice ANALYSE DES COÛTS Programme n° 310 259 -->
 
 <!-- tableau id=p259-t171 pages=259 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -7797,7 +7551,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 Le programme 310 « Conduite et pilotage de la politique de la justice » a une vocation transversale : il œuvre pour l’ensemble des programmes de la mission « Justice ». Seules les actions « État-major » et « Évaluation, contrôle, études et recherche » ne sont pas ventilées vers les autres programmes au moyen d’une clef unique de répartition pour l’exercice 2010, l’équivalent temps plein travaillé (ETPT), ce y compris pour le programme « Accès au droit et à la justice » dont les ETPT sont inscrits sur une action spécifique du programme « Justice judiciaire », mais pour lequel les crédits de soutien du programme « Conduite et pilotage de la politique de la justice » sont déversés directement. Deux exceptions sont à signaler : La première porte sur les crédits informatiques qui sont ventilés, selon leur destination finale réelle, sur les quatre programmes de politique publique de la mission « Justice ». La deuxième est relative aux crédits de fonctionnement courant du casier judiciaire national qui sont ventilés, selon leur destination finale réelle, sur le programme « Justice judiciaire ». LIENS AVEC LE PROGRAMME « CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE (hors Chorus) » Les crédits inscrits sur le programme 213 « Conduite et pilotage de la politique de la justice (hors Chorus) » constituent par nature des dépenses de l’administration centrale du ministère de la justice. Ce programme se déverse en totalité dans le présent programme, aucun reliquat n’y demeure. Ce déversement est direct vers les actions 2 et 4 du programme à partir des actions 2 et 4 du programme 213. Ces actions disposent des mêmes titres et des mêmes finalités dans les deux programmes.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conduite et pilotage de la politique de la justice Programme n° 310 ANALYSE DES COÛTS PLF 2010 -->
 
 Ces crédits sont par la suite déversés dans la totalité des programmes de politique publique de la mission selon les mêmes clefs de répartition.
 
@@ -7810,7 +7563,6 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié pour 
 # PROGRAMME 213
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage de la politique de la justice (hors Chorus) Programme n° 213 263 -->
 
 #### PROGRAMME 213
 
@@ -7827,7 +7579,6 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié pour 
 <!-- /sommaire -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conduite et pilotage de la politique de la justice (hors Chorus) Programme n° 213 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7840,7 +7591,6 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié pour 
 La poursuite de la mise en œuvre du nouveau système d’information financière de l’Etat (Chorus) rend nécessaire, pour des raisons techniques, le maintien d’un programme 213, qui permettra la gestion des dépenses déconcentrées d’action sociale et de fonctionnement des magistrats de liaison.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 213 Conduite et pilotage de la politique de la justice (hors Chorus) 265 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7867,7 +7617,6 @@ La poursuite de la mise en œuvre du nouveau système d’information financièr
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conduite et pilotage de la politique de la justice (hors Chorus) Programme n° 213 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -7894,7 +7643,6 @@ La poursuite de la mise en œuvre du nouveau système d’information financièr
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 213 Conduite et pilotage de la politique de la justice (hors Chorus) 267 -->
 
 <!-- tableau id=p267-t237 pages=267 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7913,7 +7661,6 @@ La poursuite de la mise en œuvre du nouveau système d’information financièr
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conduite et pilotage de la politique de la justice (hors Chorus) Programme n° 213 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -7934,7 +7681,6 @@ Action n°02 (3,54%)
 Action n°04 (96,46%)
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage de la politique de la justice (hors Chorus) JUSTIFICATION AU PREMIER EURO Programme n° 213 269 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7979,7 +7725,6 @@ Le secrétariat général a été désigné comme « direction pilote » pour la
 - 12 agents affectés au secrétariat des magistrats de liaison exerçant leurs fonctions à temps partiel, soit 6 ETPT.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conduite et pilotage de la politique de la justice (hors Chorus) Programme n° 213 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Cette répartition par catégorie s’établit ainsi :
 
@@ -8038,7 +7783,6 @@ Cette répartition par catégorie s’établit ainsi :
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage de la politique de la justice (hors Chorus) JUSTIFICATION AU PREMIER EURO Programme n° 213 271 -->
 
 <!-- tableau id=p271-t162 pages=271 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -8054,7 +7798,6 @@ Cette répartition par catégorie s’établit ainsi :
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Conduite et pilotage de la politique de la justice (hors Chorus) Programme n° 213 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p272-t173 pages=272 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -8077,7 +7820,6 @@ Cette répartition par catégorie s’établit ainsi :
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage de la politique de la justice (hors Chorus) JUSTIFICATION AU PREMIER EURO Programme n° 213 273 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -8126,12 +7868,10 @@ Ces crédits se décomposent comme suit :
 - un montant de 250 000 € dédié aux dépenses de fonctionnement des secrétariats des magistrats de liaison.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Conduite et pilotage de la politique de la justice (hors Chorus) Programme n° 213 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Une présentation complète des crédits d’action sociale inscrits sur les titres 2 et 3 des programmes 213 et 310 figure dans la partie « justification au premier euro » de l’action n° 10 « action sociale ministérielle » du programme 310 « conduite et pilotage de la politique de la justice».
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage de la politique de la justice (hors Chorus) ANALYSE DES COÛTS Programme n° 213 275 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -8190,7 +7930,6 @@ Gestion de l’administration centrale
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Conduite et pilotage de la politique de la justice (hors Chorus) Programme n° 213 ANALYSE DES COÛTS PLF 2010 -->
 
 #### OBSERVATIONS
 

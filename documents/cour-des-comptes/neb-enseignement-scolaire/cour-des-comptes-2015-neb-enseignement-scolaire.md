@@ -30,7 +30,6 @@ errata: []
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Enseignement scolaire
 
@@ -67,7 +66,6 @@ Montants en exécution hors PIA (en Md€) :
 AE CP
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 3 -->
 
 Passage de la LFI à l'exécution budgétaire (en Md€ de CP) :
 
@@ -106,7 +104,6 @@ dépenses d’investissement dépenses de fonctionnement dépenses de personnel
 92,37%
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Dépenses fiscales et budgétaires (en Md€) :
 
@@ -153,7 +150,6 @@ des opérateurs
 opérateurs exécutés
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 5 -->
 
 ### Synthèse
 
@@ -178,7 +174,6 @@ Les six programmes qui composent la mission ne sont toujours pas articulés avec
 [^1]: 1 Il s’agit des établissements scolaires relevant des ministères chargés des affaires sociales, de la justice, du ministère de la défense (six lycées militaires), du ministère de l’écologie (12 lycées maritimes) et du réseau d’enseignement français à l’étranger, composé de 494 établissements, sous tutelle du ministère des affaires étrangères.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 En outre, l’absence de chef de file et le manque de coordination dans la gestion entre les ministères chargés de l’éducation et de l’agriculture rendent largement fictif le caractère interministériel de la mission Enseignement scolaire.
 
@@ -189,7 +184,6 @@ Un grand nombre d’emplois permanents contribuant à la mission Enseignement sc
 En matière de pilotage des emplois et de la masse salariale, le MENESR met en œuvre une réorientation politique qui l’a conduit à passer d’une règle de non-remplacement d’un départ à la retraite sur deux, à un objectif de création de 55 000 postes (54 000 au MENESR et 1 000 au MAAF) sur la mandature actuelle, en sus du remplacement systématique des agents quittant le ministère. Cette inversion de logique rend le pilotage du schéma d’emplois très délicat, notamment du fait des difficultés de prévision des départs à la retraite et de la question très sensible de l’attractivité des concours de recrutement. L’exercice 2014 avait été le premier qui reflétait pleinement et exclusivement la nouvelle politique d’emplois du MENESR, le volume d’exécution du plafond d’emplois étant en hausse de 7 859 ETPT (il était encore en baisse à hauteur de -1 331 ETPT en 2013). En 2015, la hausse des emplois effectivement consommés atteint 10 153 par rapport à 2014, ce malgré la persistance d’une sous-consommation du plafond légèrement supérieure à 1 %, ce qui représente plus de 12 600 ETPT non consommés.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 7 -->
 
 Le schéma d’emplois du MENESR, qui retrace les flux des entrées et des sorties de personnels, illustre la politique de recrutement conduite par ce ministère pour atteindre l’objectif de création de 54 000 emplois supplémentaires sur la mandature. Il a atteint en 2015 son rythme de croisière : il était de 9 011 ETP en 2014 et a atteint 9 721 ETP en 2015. Entre 2012 et 2015, le ministère a ouvert 31 627 emplois supplémentaires en sus du remplacement des fonctionnaires partant (notamment à la retraite) et en a pourvu 27 668.
 
@@ -198,7 +192,6 @@ Malgré une évolution des crédits de titre 2 du MENESR hors contribution au CA
 En 2015, la consommation des crédits de titre 2 hors contribution au CAS Pensions a excédé le plafond du triennal 2015 - 2017 défini à l’article 13 de la loi de programmation du 29 décembre 2014, lequel prenait pourtant déjà acte de dépassements sur le triennal 2013 – 2015 et ajustait à la hausse le plafond de l’année 2015 de + 890 M€ (+ 1,9 %), tenant compte de la priorité politique accordé à la MIES. Le dépassement observé sur la première année du nouveau triennal est de 130 M€.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 <!-- tableau id=p008-t145 pages=8 -->
 |  |
@@ -218,7 +211,6 @@ La rationalisation de l’architecture des objectifs et d’indicateurs se pours
 Au cours des trois exercices précédents, le montant cumulé des dépassements des plafonds inscrits dans la loi de programmation des finances publiques pour les années 2013 à 2015 s’est établi à 1,7 Md€. La première année de la période 2014-2019, période couverte par la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques, est de nouveau marquée par un dépassement : bien que le plafond des crédits de titre 2 hors CAS Pensions ait été rehaussé, la consommation de crédits lui est supérieure en 2015 d’environ 130 M€. Ce constat attire une fois de plus l’attention sur le risque de soutenabilité pour les finances publiques d’une mission constituée à 93 % de crédits de personnel si la dynamique actuelle des dépenses n’est pas mieux maîtrisée.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 9 -->
 
 <!-- tableau id=p009-t145 pages=9 -->
 |  |
@@ -244,7 +236,6 @@ Recommandation n°5 – nouvelle : poursuivre l’effort de prévision budgétai
 Recommandation n°6 – reconduction : placer les personnels relevant de l’assistance éducative sous plafond d’emplois.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Recommandation n°7 – reconduction partielle : achever le processus de conclusion des contrats d’objectifs et de performance, et formaliser les conditions de leur suivi.
 
@@ -253,7 +244,6 @@ Recommandation n°8 – reconduction (MAAF) : afin d’en garantir la représent
 Recommandation n°9 – reconduction partielle : restreindre le nombre d’indicateurs des documents budgétaires aux indicateurs pertinents permettant de rendre compte de l’adéquation entre allocation des moyens et performance, afin d’assurer un pilotage stratégique effectif du service public de l’éducation.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 11 -->
 
 ### Sommaire
 
@@ -280,7 +270,6 @@ Recommandation n°9 – reconduction partielle : restreindre le nombre d’indic
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ### Introduction
 
@@ -312,7 +301,6 @@ Le tableau ci-dessous offre une vue synthétique des moyens alloués à la missi
 La MIES présente plusieurs caractéristiques majeures.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 13 -->
 
 Avec 66 403,62 M€ de crédits de paiement, la mission est le premier poste de dépenses pour l’Etat2 en LFI 2015. Elle représente 22,4 % des crédits de paiement du budget général3, soit une hausse de un point par rapport à 2012.
 
@@ -327,7 +315,6 @@ Recommandation n°1: mettre en cohérence les programmes de la mission avec les 
 [^2]: 2 Hors mission Remboursements et dégrèvements. 3 Hors mission Remboursements et dégrèvements.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ## 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -338,7 +325,6 @@ Au cours de la gestion, les mouvements ont légèrement augmenté les crédits d
 Les dépenses nettes de la mission sont très proches des montants votés en LFI (+ 70,8 M€ en AE et + 11,3 M€ en CP pour les programmes du ministère de l’éducation nationale, représentant un écart inférieur à 0,2 % ; - 20 M€ en AE et CP, soit – 1,4 % pour le MAAF). La consommation des crédits ouverts est supérieure à 99 % pour les programmes de la mission, à l’exception du programme 214 qui enregistre un taux plus faible (97 % en AE et de 97,8 % en CP).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 15 -->
 
 <!-- tableau id=p015-t199 pages=15 -->
 - **Titre** : Tableau n° 2 :  Exécution budgétaire en AE/CP
@@ -380,7 +366,6 @@ En 2015 et à périmètre constant (hors crédits du programme temporaire 408 �
 [^4]: 4 A périmètre courant, cette hausse est limitée à 1,8 % en AE et à 2,2 % en CP.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t145 pages=16 -->
 |  |
@@ -422,7 +407,6 @@ Les hypothèses structurantes retenues pour la construction du budget 2015 n’o
 [^5]: 5 Dans le cadre du premier programme d’investissement d’avenir, un programme temporaire 324 – Internats d’excellence et égalité des chances avait déjà été créé pour le seul exercice budgétaire de 2010 par la loi de finances rectificative du 9 mars 2010.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 17 -->
 
 La qualité et la sincérité de la programmation 1.2.3
 
@@ -441,7 +425,6 @@ La date limite de transmission du DPGECP était fixée au 27 février 2015. Dans
 [^6]: 6 « Pour chaque ministère, un arrêté du ministre chargé du budget pris après avis du ministre concerné définit le contenu et les délais de transmission du document de répartition initiale des crédits et des emplois, du document prévisionnel de gestion des emplois et crédits de personnels, des budgets opérationnels de programme et des comptes rendus de gestion transmis au contrôleur budgétaire, ainsi que le contenu et les modalités d'élaboration de la programmation. » 7 Les moyens non répartis, 1,5 % des crédits disponibles et 0,9 % du plafond d’emplois, permettent de tenir compte de l’évolution de certains déterminants de la masse salariale en cours d’année (rendement des concours, recrutements d’enseignants contractuels, évolution du GVT par exemple).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le 23 avril 2015, le ministère transmettait alors le DPGECP au visa du CBCM en justifiant ce retard par « des contraintes extérieures, en particulier la livraison anticipée à la direction du budget du rapport annuel de performance de la mission. »
 
@@ -458,7 +441,6 @@ Enfin, les difficultés à synthétiser la remontée d’informations sur la mas
 8 La première relative aux modalités d’attribution de l’indemnité pour mission particulière, la seconde concernant les missions et obligations réglementaires de service des enseignants des établissements publics d’enseignement du second degré. 9 « Sont soumis au visa : 1° Les notes, circulaires ou tout autre acte ou décision portant une disposition indiciaire, indemnitaire ou relative à la gestion du temps de travail, qu'elle soit générale ou catégorielle, et ayant un impact sur la masse salariale du ministère ou de ses opérateurs ; (…) ». Cet alinéa a depuis été abrogé par l’article n°10 de l’arrêté du 21 décembre 2015 modifiant divers arrêtés relatifs au cadre de la gestion budgétaire et au contrôle budgétaire pris en application de l'article 105 du décret n°2012-1246. Aux termes de l’arrêté du 21 décembre 2015, l’avis préalable du CBCM est désormais requis en cas « d’impact significatif sur la masse salariale du ministère ou de ses opérateurs ». L’appréciation du caractère « significatif » n’est pas précisée par l’arrêté et pourrait potentiellement donner lieu à des interprétations divergentes. 10 Conformément à l’article n°100 du décret n°2012-1246 : « Les autorisations et actes de recrutement ainsi que les actes de gestion des personnels peuvent être soumis au visa ou à l'avis préalable du contrôleur budgétaire (…). » dans les conditions précisées par l’article n°16 de l’arrêté du 26 décembre 2013 précité.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 19 -->
 
 scolaire et la fin de gestion, perdurent. Le MENESR mentionne néanmoins le travail en cours de fiabilisation des prévisions d’exécution, qui s’inscrit dans la démarche de contrôle interne budgétaire. En absence de résultat avéré sur la fin de gestion 2015, le constat opéré dans la NEB 2014 est à reconduire.
 
@@ -477,7 +459,6 @@ Le 10 juin 2015, le CBCM émettait de nouveau les plus grandes réserves sur la 
 [^11]: 11 Dans ses notes du 24 mars 2014, le CBCM avait émis un avis défavorable sur les documents prévisionnels de gestion des programmes 140, 141 et 230. Ces documents prévoyaient une consommation supérieure aux ressources prévisionnelles disponibles, même dans l’hypothèse d’une levée totale de la réserve de précaution. 12 Ces avis étaient motivés par l’insuffisance des crédits du titre 2 hors CAS.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Ces avis13 ont constitué de simples alertes sur la soutenabilité de la dépense. Les ajustements sont d’autant plus difficiles à opérer que les tensions, tant sur les dépenses de personnel que sur les autres dépenses, laissent peu de marges de manœuvre.
 
@@ -492,7 +473,6 @@ Ces éléments traduisent la double limite technique et politique qui affecte le
 [^13]: 13 L’article 93 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique prévoit que « Le contrôleur budgétaire et comptable ministériel rend (…) un avis sur le caractère soutenable de la programmation pour chacun des programmes. » 14 « (…) ces recrutements, qui ne sont soutenables, ni en terme de schéma d’emplois, ni en terme de crédits, ne peuvent recueillir mon visa. » 15 Source : Compte-rendu de la réunion interministérielle du 31 juillet 2015 sur les recrutements dans l’éducation nationale en 2015.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 21 -->
 
 Enfin, le CBCM a également émis un avis défavorable sur une demande de fongibilité asymétrique, motivé, comme l’année précédente, par l’insuffisance de crédits disponibles prévisionnels du titre 2 hors CAS (cf. infra).
 
@@ -515,7 +495,6 @@ Elle a été effectuée conformément à la circulaire de la direction du budget
 - la rémunération des assistants d’éducation, des auxiliaires de vie scolaire, des contrats aidés, des emplois d’avenir professeurs ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - la part des subventions pour charges de service public versées aux établissements publics nationaux consacrée à la rémunération des personnels. En conséquence, la réserve de précaution initiale ne pèse que sur 3,8 % des AE et 3,85 % des CP du hors titre 2 du ministère de l’éducation nationale.
 
@@ -553,7 +532,6 @@ La réserve initiale a été levée à hauteur de 88,5 % en AE et 85 % en CP. Pr
 [^16]: 16 Le cinquième programme, l’enseignement scolaire public du second degré, a, à l’inverse, bénéficié d’un dégel supplémentaire de 15,1 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 23 -->
 
 S’agissant des crédits du titre 2 mis en réserve en début de gestion (AE/CP), 86,4 % ont été restitués le 23 novembre 2015 :
 
@@ -576,7 +554,6 @@ S’agissant des crédits hors titre 2 mis en réserve initiale, 92,4 % des AE e
 - sur le programme 214 – Soutien de la politique de l’Education nationale, les AE ont été libérées à hauteur de 84 %, le solde (7,7 M€) étant reporté ; 50 % des CP ont été libérés, 10 % annulés par le décret d’avance du 23 octobre 2015 et le solde (40 % soit 20 M€) doit être reporté sur la gestion 2016. Au total, seuls 5 M€ d’autorisations d’engagement et 10 M€ de crédits de paiement mis en réserve ont été annulés sur les crédits hors T2.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La LOLF prévoit une mise en réserve des crédits limitatifs pour assurer « le respect du plafond global des dépenses du budget général voté par le Parlement ». La mise à disposition de cette réserve « doit être limitée à la couverture des aléas de gestion qui ne pouvaient être anticipés par le responsable de programme (…). »17 Or, la levée totale de la réserve de précaution avait été formulée dès les réunions techniques de février, l’objectif assigné par le législateur n’est donc pas respecté.
 
@@ -597,7 +574,6 @@ Les reports de crédits de 2014 sur 2015 s’élevaient à 115,9 M€ en AE et 4
 [^19]: 19 Conformément à l’article n°15-II-2° de la LOLF : « Les crédits inscrits sur les autres titres [autres que le titre 2] du programme bénéficiant du report peuvent être majorés dans la limite globale de 3 % de l'ensemble des crédits initiaux inscrits sur les mêmes titres du programme à partir duquel les crédits sont reportés. Ce plafond peut être majoré par une disposition de loi de finances. »
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 25 -->
 
 ###### 1.3.2.2 Les ouvertures et les annulations de crédits (cf. annexe n°3)
 
@@ -622,7 +598,6 @@ Sur le hors titre 2, les quatre décrets ont annulé 44 M€ en AE et 49 M€ en
 [^20]: 20 Source : projet de loi de finances rectificative pour 2015 – Exposé des motifs.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 AE/CP), 214 – Soutien de la politique de l’éducation nationale (18 M€ en AE et 23 M€ en CP) et sur le programme 143 – Enseignement technique agricole (3 M€). En fin d’exercice budgétaire, la loi de finances rectificatives a ouvert 108 M€ (AE/CP) dont 107,85 M€ sur le programme 214 au titre du financement de l’action « Innovation numérique pour l’excellence éducative » dans le cadre du programme d’investissements d’avenir (PIA). Ces crédits proviennent principalement de deux actions du PIA1 : « Internats d’excellence et égalité des chances » et « Véhicules et transports du futur » (50 M€ chacune). Ils ont été reversés à la Caisse des dépôts et consignation, opérateur chargé de mettre en œuvre cette nouvelle action décidée dans le cadre du plan numérique pour l’éducation annoncé le 7 mai 2015.
 
@@ -639,7 +614,6 @@ Le principal mouvement (2,9 M€) sert à compenser la charge budgétaire engag�
 [^21]: 21 6,8 M€ en 2014.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 27 -->
 
 Il est à noter qu’une demande de fongibilité asymétrique22 a fait l’objet d’un avis défavorable du CBCM, motivé, comme en 2014, par l’insuffisance des crédits disponibles prévisionnels sur le titre 2 hors CAS. Ce transfert a été effectué en fin d’exercice afin d’honorer l’avenant 2015 à la convention-cadre conclue avec l’Académie des sciences.
 
@@ -654,7 +628,6 @@ Pour les seuls programmes relevant du ministère de l’éducation nationale, le
 [^22]: 22 Cette demande concernait le subventionnement de la rémunération d’enseignants détachés auprès de la Fondation pour l’éducation de la science (0,06 M€ sur le programme 140 et 0,15 M€ sur le programme 141).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## 2 Les grandes composantes de la dépense
 
@@ -687,7 +660,6 @@ Tableau n° 5 : Plafonds d’emplois 2015 par programme, en
 L’inversion de la politique d’emplois ministérielle amorcée en 2012 a des effets en 2015 proches de ceux de 2014. Au total, elle aura relevé le plafond d’emplois ministériel de +2,05 % et de 19 963 ETPT en trois exercices. La consommation du plafond est néanmoins restée en retrait et n’a progressé que de 16 681 ETPT sur la même période.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 29 -->
 
 <!-- tableau id=p029-t194 pages=29 -->
 - **Titre** : Tableau n° 6 : Evolution du plafond d’emplois depuis 2012
@@ -711,7 +683,6 @@ Comme en 2014, l’exercice 2015 est marqué par une sous-réalisation du plafon
 Ce phénomène récurrent, qui s’est un peu aggravé en 2013 et 2014 avant de se stabiliser en 2015, résulterait en large part, d’après le ministère, de facteurs techniques (notamment le sur-calibrage des corrections techniques effectuées au moment du passage à Chorus pour le décompte des emplois à partir des fichiers de paye, qui ne permet pas la conversion des acomptes en ETPT), et des effets frictionnels dans la gestion des emplois liés au rythme particulier imposé par l’année scolaire (décrue des ETPT l’été liée à la diminution du volume de contractuels).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Tableau n° 7 : Consommation du plafond d’emplois 2014 et
 
@@ -739,7 +710,6 @@ Recommandation n°3 : résoudre les difficultés techniques qui affectent le dé
 L’exercice 2015 est néanmoins le deuxième consécutif caractérisé par une hausse du niveau des emplois réellement consommés (+ 10 146 ETPT après + 7 860 ETPT en 2014). Pour le MENESR, le renversement de tendance est désormais net : en 2013, plusieurs programmes connaissaient encore une baisse de la consommation de leur plafond d’emplois sous l’effet des mesures de suppression adoptées en LFI 2012 ; cet effet-report a disparu en 2014 et la nouvelle politique ministérielle d’emplois voit ses effets monter en puissance en 2015.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 31 -->
 
 Le schéma d’emplois 2.1.2
 
@@ -748,7 +718,6 @@ Le schéma d’emplois 2.1.2
 L’évolution du volume d’emplois réellement consommé décrite dans le paragraphe précédent résulte en grande partie de la politique du ministère incarnée par le pilotage du schéma d’emplois, qui vise à calibrer les flux entrant et sortant de personnels. Le ministère de l’éducation nationale a adopté un rythme de gestion calé pour l’essentiel sur l’année scolaire, les départs et les arrivées intervenant majoritairement au mois de septembre. De ce fait, l’évolution de la consommation du plafond d’emplois d’une année donnée N résulte aux deux-tiers de la réalisation du schéma d’emplois N-1 et pour le tiers restant de la réalisation du schéma d’emplois à la rentrée de septembre de l’année en cours.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Tableau n° 8 : schémas d’emplois pour la MIES, exécution 2014
 
@@ -781,7 +750,6 @@ Tableau n° 8 : schémas d’emplois pour la MIES, exécution 2014
 Le schéma d’emplois positif du ministère lui permet non seulement de remplacer l’ensemble des sorties anticipées, et notamment les départs à la retraite, mais également de créer des postes supplémentaires, conformément aux engagements pris dans le cadre de la loi d’orientation et de programmation pour la refondation de l’école de la République.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 33 -->
 
 Tableau n° 9 : Schéma d’emplois pour la MIES, prévision et
 
@@ -836,7 +804,6 @@ Sources : PAP MIES 2015, MENESR et MAAF.
 [^143]: 143 - Ens.tech.agricole 397 396 4 1
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 En 2014, la réalisation du schéma d’emplois a permis la création de 9 011 emplois. En 2015, le schéma d’emplois prévisionnel prévoyait une évolution de + 20 % par rapport au seul remplacement des départs anticipés, soit une augmentation nette de 9 561 ETP, contre 8 954 ETP23 en 2014.
 
@@ -855,7 +822,6 @@ Ce constat global masque des disparités entre les programmes :
 [^23]: 23 Le décompte en ETP prend en compte la quotité de travail mais pas la durée d’activité dans l’année. Il donne les effectifs présents à une date donnée, corrigés de la quotité de travail.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 35 -->
 
 ###### 2.1.2.2 Le bilan des créations d’emplois depuis 2012
 
@@ -884,7 +850,6 @@ Tableau n° 10 : Bilan des créations d’emplois et de la réalisation
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Il est à souligner que les informations relatives aux créations de postes, ainsi qu’à leur affectation, issues de la mise en œuvre de la loi d’orientation et de programmation pour la refondation de l’école de la République demeurent très lacunaires, et ne font notamment pas l’objet d’une présentation détaillée dans les documents budgétaires de la mission. Ce constat, déjà formulé dans la NEB 2014, doit donc être reconduit.
 
@@ -899,12 +864,10 @@ Cette remarquable proximité entre le niveau de crédits programmé en LFI et l�
 Au MAAF, l’exécution des dépenses du titre 2 n’est pas cohérente. La consommation du programme qui avait en effet en 2014 dépassé de 10 M€ les crédits prévus en LFI, absorbant le dégel intégral de la réserve de précaution, est en 2015 inférieure de 16,6 M€ à ceux de la LFI de 2015 et inférieure de 11,2 M€ aux crédits disponibles après transferts, virements et annulations. Pour expliquer cette sous-consommation des crédits de titre 2 malgré le dépassement du plafond d’emplois, le MAAF indique que d’une part certains sous-jacents de la dépense ont été surévalués (notamment par la prise en compte de la réalisation 2013, année où des efforts importants avaient été portés sur la déprécarisation)
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 37 -->
 
 et que d'autre part il y a eu une sous-consommation conjoncturelle sur certains postes de dépenses (dont les heures supplémentaires).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Tableau n° 11 :  Prévision LFI et consommation des crédits T2,
 
@@ -944,7 +907,6 @@ Tableau n° 11 :  Prévision LFI et consommation des crédits T2,
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 39 -->
 
 Entre les exercices 2014 et 2015, la masse salariale a progressé de 1,69 % soit 1 Md€. La progression a été de 1,56 % pour les crédits hors CAS Pensions, et de 1,97 % pour les crédits de CAS Pensions.
 
@@ -986,7 +948,6 @@ Tableau n° 13 : Evolution comparée des emplois et de la masse
 Entre 2012 et 1015, sur le périmètre du MENESR, le différentiel observé entre le rythme de progression de la masse salariale et celui des emplois consommés est de 100 % : la masse salariale a progressé deux fois plus vite que le nombre d’emplois, respectivement de +1,7 % et de +3,4 %. Au MAAF, la progression de la masse salariale est de 4,8 % pour une croissance de 2,6 % des ETPT.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Tableau n° 14 : Evolution comparée des emplois et de la masse
 
@@ -1031,7 +992,6 @@ Tableau n° 15 :  Les différentes composantes de l’évolution de la
 Outre l’augmentation du volume des emplois rémunérés, l’évolution de la masse salariale est également affectée par celle du glissement vieillesse technicité (GVT). Le GVT est depuis plusieurs années sous-budgétisé en loi de finances initiale. En 2014, la sous-budgétisation était très importante : l’inscription en LFI était de 51 M€ et le GVT solde finalement exécuté a été de 236 M€, soit un écart à la prévision de 185 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 41 -->
 
 En 2015, le MENESR a obtenu une inscription initiale nettement augmentée, à 171 M€, mais le niveau de consommation du GVT a atteint 290 M€. Cette sous-budgétisation avait été identifiée, cette année encore, très tôt par le ministère, qui l’avait signalée dès le début d’année. Le DPGECP indique en particulier que le coût réel du GVT serait estimé à hauteur de 259 M€, soit une impasse budgétaire de 87,4 M€ par rapport aux crédits inscrits en LFI, qui intégraient dès l’origine un abattement forfaitaire de - 68 M€ correspondant à une prévision d’économie résultant d’une éventuelle sous-réalisation du schéma d'emplois.
 
@@ -1046,7 +1006,6 @@ Pour le programme 143, le volume d’heures supplémentaires distribué a diminu
 Les crédits de catégorie 31 se sont élevés à 509,8 M€ en 2015, en deçà des crédits votés en LFI, à 572,2 M€, et en progression de 1,3 % par rapport à l’exécution 2014.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Environ trois quarts de ces dépenses sont exécutées sur le programme 214 – Soutien de la politique de l’éducation nationale (384,8 M€ sur l’exercice budgétaire 2015), qui regroupe l’essentiel des crédits relatifs à la gestion du parc immobilier, des systèmes d’information et projets informatiques, et de l’organisation des concours et examens. Ces dépenses sont en diminution de 1,0 % par rapport à 2014, résultat d’un effort de maîtrise des dépenses de fonctionnement courant du ministère, lié notamment au regroupement d’implantations administratives ou aux actions de mutualisation de la politique d’achats. L’exécution en 2015 est par ailleurs en retrait de 52,1 M€ par rapport à l’autorisation donnée en LFI, cet écart s’expliquant notamment par une annulation de crédits (5 M€), ainsi qu’une budgétisation en titre 3 de dépenses exécutées in fine sur les titres 5 et 6.
 
@@ -1055,7 +1014,6 @@ Les dépenses du programme 230 – Vie de l’élève sont en revanche en progre
 Les dépenses relevant du programme 143 – Enseignement technique agricole, qui concernent les frais d’organisation des examens, de fonctionnement de l’inspection de l’enseignement agricole et de fonctionnement de l’observatoire national de l’enseignement agricole (ONEA), sont en progression de 2,5 % par rapport à 2014.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 43 -->
 
 <!-- tableau id=p043-t194 pages=43 -->
 - **Titre** : Tableau n° 16 : Dépenses de fonctionnement de 2013 à 2015
@@ -1095,7 +1053,6 @@ Dépenses de guichet et dépenses discrétionnaires 2.3.1
 Les dépenses dites « de guichet » sont des aides et prestations versées automatiquement dès lors que les bénéficiaires répondent aux conditions d’éligibilité définies par la réglementation. Elles concernent notamment le forfait d’externat, le fonds de soutien pour le développement des activités périscolaires, les droits d’auteur et les bourses d’études. Ces dépenses ne sont pas encadrées par une norme de progression, le budget triennal 2013-2015 évoquant un seul objectif de maîtrise de ces dépenses. Pour le MENESR, elles s’élèvent à 1,95 Md€, en retrait par rapport à l’autorisation donnée en LFI, à 1,97 Md€. Par rapport à l’exécution 2014, les dépenses sont en progression de 279 M€, soit + 16,7 %. Les dépenses de guichet relevant du MAAF sont en légère diminution de 0,7 %.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La progression des dépenses de guichet résulte principalement de la forte montée en charge du fonds de soutien au développement des activités périscolaires, liée à la poursuite de la mise en œuvre de l’aménagement des rythmes éducatifs, qui s’établit à 387,1 M€ en 2015, soit une augmentation de 264,3 M€ par rapport à 2014 (+ 215,3 %). Les bourses sur critères sociaux sont également en progression de 19,2 M€ par rapport à 2014 (+ 3,2 %), ainsi que le forfait d’externat (+ 12 M€, soit + 1,9 %). Les autres dépenses de guichet, représentant des volumes budgétaires résiduels, sont en baisse par rapport à 2014.
 
@@ -1106,7 +1063,6 @@ Les dépenses d’assistance éducative s’établissent à 1,43 Md€ et progre
 Au total, et une fois neutralisé l’effet de la mise en œuvre du plan numérique pour l’éducation, les dépenses discrétionnaires du MENESR s’inscrivent en diminution de 6,0 M€ par rapport à 2014 (- 0,4 %), en deçà des objectifs fixés dans le cadrage du Premier ministre pour la construction du budget triennal 2013-2015, qui précise que chaque ministère proposera des réformes et des économies permettant de réduire globalement le montant des dépenses d’intervention « pilotables » (subventions discrétionnaires, aides ciblées…) de 7 % en 2013 par rapport à 2012, 4 % en 2014 par rapport à 2013 et 4 % en 2015 par rapport à 2014.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 45 -->
 
 Au MAAF, les dépenses d’intervention représentent 34 % des crédits de paiement du programme en 2015. Les principales correspondent aux subventions accordées aux établissements privés du « rythme approprié » puis du « temps plein ». Leur calcul est théoriquement déterminé précisément par le code rural. En fait, les nouveaux protocoles d’accord signés en 2013 et 2014 avec les fédérations nationales de l’enseignement privé, ont introduit, en dérogation au code, des montants maximum courant sur la durée des contrats (jusqu’en 2016). Les bourses et aides sur critères sociaux représentent 16 % des dépenses d’intervention et constituent la deuxième grande masse de ces dépenses. Le montant dépensé en bourses en 2015 est supérieur de 0,7 M€ à celui de 2014 mais est inférieur de 2,7 M€ à ce qui avait été inscrit au budget (diminution du nombre d'élèves bénéficiant d'une bourse dans l'enseignement secondaire).
 
@@ -1132,7 +1088,6 @@ Les dépenses d’intervention de la mission Enseignement scolaire ont progress�
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 En neutralisant le versement en 2015 de 158 M€ auprès de la Caisse des dépôts et consignations au titre du PIA, les dépenses discrétionnaires s’inscrivent en diminution de 2,8 % sur la période 2012-2015, la progression du total des dépenses d’intervention étant ramenée à 14,7 % sur la même période. Cette maîtrise des dépenses discrétionnaires ne permet toutefois pas de réaliser les objectifs fixés par le cadrage du Premier ministre pour le budget triennal 2013-2015.
 
@@ -1155,7 +1110,6 @@ Les crédits exécutés en 2015, très supérieurs aux crédits ouverts en LFI, 
 Les écarts observés entre la LFI et les montants constatés en exécution résultent principalement de la budgétisation en titre 3 (fonctionnement) et de l’exécution en titre 5 (investissement) des dépenses relatives aux infrastructures et grands projets informatiques, ainsi que des ajustements dans les calendriers opérationnels de certains projets immobiliers administratifs et de construction scolaire outre-mer.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 47 -->
 
 D’autres opérations, comme la construction du rectorat de Guadeloupe ou du rectorat de Lille/DSDEN du Nord sont portées budgétairement par le programme 723 – CAS Immobilier, et donnent lieu à une consommation de 1,4 M€ en AE (pour 3,0 M€ inscrits en LFI) et 9,0 M€ en CP (pour 9,3 M€ inscrits en LFI).
 
@@ -1187,7 +1141,6 @@ Le montant des crédits consommés en 2015 est inférieur de 0,1 M€ au montant
 En matière d’emplois, l’année 2015 a donné lieu à un transfert de 677 emplois du plafond d’emplois du CNED vers celui de l’Etat, sans incidence sur l’activité de l’opérateur. Ainsi, si la LFI présente une diminution de 905 ETPT du plafond des opérateurs par rapport à la LFI 2014, cette diminution est ramenée à 228 ETPT à périmètre constant, répartie entre :
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 - 38 ETPT résultant d’un effort de maîtrise demandé aux opérateurs, dont 10 ETPT pour le CNED, 6 ETPT pour l’ONISEP et 22 ETPT pour le réseau Canopé (ex-SCEREN), - 190 ETPT résultant d’une mesure d’abattement technique mise en œuvre au regard de la sous-exécution passée du plafond d’emploi des opérateurs dont 18 ETPT pour le CEREQ, 11 ETPT pour le CNED, 34 ETPT pour l’ONISEP et 127 ETPT pour le Réseau Canopé.
 
@@ -1216,7 +1169,6 @@ Les observations formulées dans les précédentes NEB s’agissant du pilotage 
 Seul le CEREQ est aujourd’hui lié à sa tutelle ministérielle par un contrat d’objectifs et de performance. Le contrat d’objectif et de performance du CIEP portant sur la période 2015-2017 a été présenté au conseil d’administration de l’établissement le 30 octobre 2015, et est actuellement en cours de signature. S’agissant du CNED, de l’ONISEP et du Réseau Canopé, le MENESR indique que les contrats de performance seront conclus en 2016, suite aux comités de tutelle stratégique mis en place en 2015.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 49 -->
 
 Cet approfondissement du pilotage stratégique des opérateurs apparaît d’autant plus nécessaire que ces derniers doivent répondre à d’importants enjeux d’évolution de leurs missions, notamment liés au développement d’outils et de dispositifs numériques.
 
@@ -1229,7 +1181,6 @@ Les dépenses fiscales de la mission Enseignement scolaire sont estimées par le
 Les exonérations des indemnités de stage en entreprise versées aux élèves et étudiants (programme 141 – Enseignement scolaire du second degré) et de la réduction d’impôts pour frais de scolarité dans l’enseignement secondaire (programme 230  – Vie de l’élève) constituent les deux mesures de dépenses fiscales rattachées à la mission. Elles bénéficient aux ménages. Les trois mesures de dépenses fiscales rattachées à titre subsidiaire à la MIES bénéficient d’une part aux ménages par le biais de l’exonération du salaire des apprentis et des gratifications versées aux stagiaires, et des salaires perçus par les élèves au titre d’une activité accessoire (programme 141) et, d’autre part, aux entreprises par l’application d’un taux de TVA réduit pour les fournisseurs des cantines scolaires (programme 230).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t194 pages=50 -->
 - **Titre** : Tableau n° 22 : Dépenses fiscales de 2013 à 2015
@@ -1248,7 +1199,6 @@ Les exonérations des indemnités de stage en entreprise versées aux élèves e
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 51 -->
 
 ## 3 Régularité, soutenabilité et performance budgétaires
 
@@ -1269,7 +1219,6 @@ En 2015, la consommation des crédits de titre 2 hors contribution au CAS Pensio
 [^24]: 24 Loi n°2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t194 pages=52 -->
 - **Titre** : Tableau n° 23 : LPFP et exécution des crédits pour la MIES
@@ -1302,7 +1251,6 @@ S’agissant du reliquat, représentant tout de même près de 5 Md€, (en cré
 En définitive, en dehors des leviers de gestion de la ressource humaine, le MENESR ne peut agir pour rationaliser la dépense que sur des faibles montants, de l’ordre de 0,8 Md€, dont 0,2 Md€ sont alloués aux opérateurs. Ce constat devrait inciter le ministère à identifier clairement les leviers d’action structurels qui lui permettraient de véritablement maîtriser sa dépense sur le titre 2 hors CAS Pensions et sur le hors titre 2.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 53 -->
 
 #### 3.3 La démarche de performance
 
@@ -1321,7 +1269,6 @@ Le PAP 2015 retient deux objectifs « les plus représentatifs » de la mission.
 La présentation des indicateurs poursuit l’effort initié dans le PAP 2015 de description des éléments de contexte de ces indicateurs.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t194 pages=54 -->
 - **Titre** : Tableau n° 24 : Indicateurs « représentatifs » de la mission
@@ -1344,7 +1291,6 @@ La définition d’indicateurs de mission permet une transversalité accrue dans
 [^16]: 16 objectifs sont déclinés en 2015, en diminution par rapport au PAP 2014, qui en dénombrait 19. Le PAP 2015 compte 57 indicateurs, quand le PAP 2014 en comptait 82, dont 76 à périmètre identique, le programme provisoire 408 (internats de la réussite) ayant été assorti de six indicateurs. A périmètre constant, la réduction du nombre d’indicateurs entre 2014 et 2015 est de – 25 %, conforme à l’objectif
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 55 -->
 
 fixé par le ministre délégué du budget à l’ensemble des ministres lors de la rénovation de la démarche de performance25. L’effort est variable entre les programmes : l’objectif de réduction du nombre d’indicateurs, compris entre 10 % et 50 % pour chaque programme, n’est atteint que pour quatre des six programmes. Pour les deux autres programmes, le nombre d’indicateurs augmente au contraire entre 2014 et 2015 (de + 1 pour le programme 230 – Vie de l’élève, de + 1 pour le programme 214 – Soutien de la politique de l’éducation nationale).
 
@@ -1361,7 +1307,6 @@ S’agissant du programme 143 – Enseignement technique agricole, le PAP 2015 c
 [^25]: 25 Circulaire BUDB1407075C du 1er avril 2014 relative à la préparation des volets « performance » des projets annuels de performance du PLF 2015 et élaboration des documents de politique transversale (DPT).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Tableau n° 25 : Récapitulatif du nombre d’objectifs et
 
@@ -1388,7 +1333,6 @@ Malgré cet effort de rationalisation et de réduction du nombre d’objectifs e
 S’agissant du programme 143 – Enseignement technique agricole, l’indicateur 1.2, relatif à l’insertion professionnelle, mériterait de donner lieu à une analyse de l’évolution dans le temps et du niveau de qualification, davantage qu’une comparaison à une cible.  L’intitulé de l’indicateur 2.1 a été précisé en indiquant que le coût unitaire de formation par élève est celui supporté par l’État et pour l’enseignement agricole public. Le libellé de l’indicateur 2.2 a été reformulé à l’identique de celui utilisé pour le programme 141. Le MAAF indique qu’il n'est pas en mesure dans la situation actuelle de déterminer ces indicateurs pour l'enseignement agricole privé. Il s'associe cependant à l'objectif de la Cour de disposer d'indicateurs facilitant des comparaisons entre l'enseignement agricole public et privé, ou distinguant les différentes filières de formation, mais estime qu’il s’agit d’un travail complexe.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 57 -->
 
 <!-- tableau id=p057-t207 pages=57 -->
 |  |
@@ -1398,7 +1342,6 @@ S’agissant du programme 143 – Enseignement technique agricole, l’indicateu
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ## 4 Les recommandations de la Cour
 
@@ -1419,7 +1362,6 @@ Recommandation n°4 – reconduction : présenter dans les documents budgétaire
 Recommandation n°5 – nouvelle : poursuivre l’effort de prévision budgétaire réaliste de l’effet GVT.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 59 -->
 
 Recommandation n°6 – reconduction : placer les personnels relevant de l’assistance éducative sous plafond d’emplois.
 
@@ -1430,7 +1372,6 @@ Recommandation n°8 – reconduction (MAAF) : afin d’en garantir la représent
 Recommandation n°9 – reconduction partielle : restreindre le nombre d’indicateurs des documents budgétaires aux indicateurs pertinents permettant de rendre compte de l’adéquation entre allocation des moyens et performance, afin d’assurer un pilotage stratégique effectif du service public de l’éducation.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Annexe n° 1 : Répartition par titre des crédits de paiement votés en 2015
 
@@ -1496,7 +1437,6 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t216 pages=62 -->
 - **Titre** : Annexe n° 3 :  Mouvements administratifs en gestion (en €)
@@ -1535,7 +1475,6 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 63 -->
 
 <!-- tableau id=p063-t216 pages=63-64 -->
 - **Titre** : Annexe n° 4 : Récapitulatif des objectifs stratégiques de la mission (PAP 2011 à 2016)
@@ -1551,4 +1490,3 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->

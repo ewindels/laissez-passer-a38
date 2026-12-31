@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -123,7 +122,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -174,7 +172,6 @@ Avances aux collectivités territoriales et à leurs établissements publics dé
 - Loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020, article 25.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DU COMPTE Avances aux collectivités territoriales Mission 9 -->
 
 ### OBJET
 
@@ -187,7 +184,6 @@ Ce compte de concours financiers est composé de trois sections :
 - la troisième section retrace, en dépenses et en recettes, les versements et les remboursements d’avances remboursables au titre des droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités territoriales ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -202,7 +198,6 @@ La mission "Avances aux collectivités territoriales" retrace :
 - les avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 (programme 834).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Avances aux collectivités territoriales Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -223,7 +218,6 @@ La mission "Avances aux collectivités territoriales" retrace :
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -259,7 +253,6 @@ A compter de 2021, la nomenclature des recettes du programme 833 est modifiée. 
 A compter de 2021, la ligne 05 regroupe certaines recettes telles que la TASCOM, la TICPE relative à la compensation des dépenses de RMI/RSA et les frais de gestion de la fiscalité locale.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances aux collectivités territoriales Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -285,7 +278,6 @@ A compter de 2021, la ligne 05 regroupe certaines recettes telles que la TASCOM,
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -308,7 +300,6 @@ A compter de 2021, la ligne 05 regroupe certaines recettes telles que la TASCOM,
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances aux collectivités territoriales Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -336,7 +327,6 @@ A compter de 2021, la ligne 05 regroupe certaines recettes telles que la TASCOM,
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -349,7 +339,6 @@ Responsable du programme n° 832 : Avances aux collectivités et établissement
 Ce programme permet à l'État d'aider diverses collectivités qui connaissent des difficultés momentanées de trésorerie. Le programme retrace l’ensemble des opérations entrant, sous certaines conditions, dans le cadre des avances aux collectivités territoriales et établissements publics locaux.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Avances aux collectivités et établissements publics et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -380,7 +369,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -403,7 +391,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Avances aux collectivités et établissements publics et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 21 -->
 
 <!-- tableau id=p021-t226 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -416,7 +403,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -435,7 +421,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Avances aux collectivités et établissements publics et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 23 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -471,7 +456,6 @@ Totaux 6 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -511,7 +495,6 @@ La durée de ces avances ne peut pas excéder deux ans, renouvelable une fois, s
 Le taux d'intérêt des avances est généralement le taux moyen des emprunts d’État (TME) publié par la Caisse des dépôts et consignations pour les prêts à court terme, majoré de deux points en cas de renouvellement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Avances aux collectivités et établissements publics et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 25 -->
 
 ### ACTION 0,0 %
 
@@ -550,7 +533,6 @@ L'article 34 de la loi n° 53-1336 du 31 décembre 1953 habilite le ministre cha
 Aucun crédit n’est ouvert en 2022 au titre de cette action.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 0,0 %
 
@@ -580,7 +562,6 @@ Aucun crédit n’est ouvert en 2022 au titre de cette action.
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -623,7 +604,6 @@ Ce programme, dont le directeur général des finances publiques est responsable
 ### INDICATEUR 2.1 Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Avances sur le montant des impositions revenant aux régions départements OBJECTIFS ET INDICATEURS DE PERFORMANCE communes établissements et divers organismes Programme n° 833 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -658,7 +638,6 @@ Le dernier taux observé était supérieur à 94% pour 2020, l'objectif pour 202
 Par ailleurs, dans le courant de 2022, une liaison automatique entre les applications CHORUS (Dépense de l'État) et HELIOS (Encaissement des recettes des collectivités locales) devrait permettre un encaissement direct à la bonne date, sans intervention des comptables.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -695,7 +674,6 @@ L'objectif de 100% pour cet indicateur est harmonisé sur celui des avances de f
 Par ailleurs, dans le courant de l'année 2022, une liaison automatique entre les applications CHORUS (Dépense de l’État) et HELIOS (Encaissement des recettes des collectivités locales) devrait permettre un encaissement direct à la bonne date, sans intervention des comptables.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Avances sur le montant des impositions revenant aux régions départements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES communes établissements et divers organismes Programme n° 833 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -726,7 +704,6 @@ Par ailleurs, dans le courant de l'année 2022, une liaison automatique entre le
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -755,7 +732,6 @@ Par ailleurs, dans le courant de l'année 2022, une liaison automatique entre le
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Avances sur le montant des impositions revenant aux régions départements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES communes établissements et divers organismes Programme n° 833 33 -->
 
 <!-- tableau id=p033-t226 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -768,7 +744,6 @@ Par ailleurs, dans le courant de l'année 2022, une liaison automatique entre le
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -787,7 +762,6 @@ Par ailleurs, dans le courant de l'année 2022, une liaison automatique entre le
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 35 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -823,7 +797,6 @@ Totaux 114 871 485 112 0 0 0
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -869,7 +842,6 @@ Une description des principaux prélèvements sur fiscalité est présentée au 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 37 -->
 
 L’article 16 de la LFI pour 2020 prévoit la suppression totale de la taxe d’habitation (TH) sur les résidences principales à compter de 2021.
 
@@ -913,7 +885,6 @@ Cette action finance la compensation au profit des départements du transfert de
 Le droit à compensation pérenne des départements au titre du RSA, hors le département de Mayotte, s’établit à 5,4 Md€, dont 4,5 Md€ au titre du RSA socle (ancien RMI) et 0,8 Md€ au titre du RSA socle majoré (ancien API). Ainsi, le montant total des recettes de TICPE transférées aux départements et à Saint-Pierre-et-Miquelon au titre du RSA devrait s’élever à 0,8 Md€. Le montant de recettes de TICPE au titre du RMI/RMA devrait s’élever à 4,5 Md€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Cette action finance en outre la compensation au profit du département de Mayotte des charges nouvelles résultant pour cette collectivité du processus de départementalisation la concernant (financement des formations sociales initiales, des aides aux étudiants inscrits dans ces formations, des aides aux personnes âgées et handicapées ainsi qu’à la gestion et financement du fonds de solidarité pour le logement et de la protection juridique des majeurs).
 
@@ -947,7 +918,6 @@ Alimenté chaque année par le transfert aux départements du montant correspond
 Par ailleurs, afin d’atténuer l’impact en 2022, sur ce dispositif, de la baisse de 50 % de la TFPB des établissements industriels prévue par la loi de finances pour 2021 dans le cadre de la baisse des impôts de production, le PLF pour 2022 prévoit le versement d’une dotation ponctuelle de l’État. Cette dotation de compensation, versée à partir du budget général, s’élèvera à 51,6 M€ et sera répartie entre les départements selon des modalités identiques à celle du DCP.  A compter de 2023, le DCP devrait retrouver son dynamisme naturel et un niveau au moins égal à celui de 2021, cette dotation ne sera donc pas reconduite.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 39 -->
 
 ### ACTION 0,5 %
 
@@ -995,7 +965,6 @@ Ces nouvelles ressources sont réparties entre les régions au prorata de ce que
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1024,7 +993,6 @@ Enfin, ce programme, sous la responsabilité du directeur général des finances
 ### INDICATEUR 1.2 Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 834 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1069,14 +1037,12 @@ Néanmoins, en raison de la baisse très limitée des DMTO en 2020.il s'avère q
 Par ailleurs, compte tenu des données définitives de 2020, il s'avère que la majorité des départements n'étaient pas éligibles à ce dispositif d'avances remboursables. Des "indus" sont donc constatés et devraient être remboursés d'ici fin 2021.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Un rebond des DMTO étant anticipé à compter de 2021 et des remboursements anticipés étant effectués par les départements, le taux de remboursement est estimé à 100 % dès 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES conséquences économiques de l'épidémie de covid-19 Programme n° 834 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1101,7 +1067,6 @@ Un rebond des DMTO étant anticipé à compter de 2021 et des remboursements ant
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1124,7 +1089,6 @@ Un rebond des DMTO étant anticipé à compter de 2021 et des remboursements ant
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES conséquences économiques de l'épidémie de covid-19 Programme n° 834 47 -->
 
 <!-- tableau id=p047-t226 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1137,7 +1101,6 @@ Un rebond des DMTO étant anticipé à compter de 2021 et des remboursements ant
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1153,7 +1116,6 @@ Un rebond des DMTO étant anticipé à compter de 2021 et des remboursements ant
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 834 49 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1189,7 +1151,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 

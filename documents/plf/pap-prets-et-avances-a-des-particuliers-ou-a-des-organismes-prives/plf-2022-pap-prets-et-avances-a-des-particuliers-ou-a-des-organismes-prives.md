@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -149,7 +148,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -204,7 +202,6 @@ Ce compte est composé de quatre sections :
 La première section ne comporte plus, depuis 2014, que les « avances aux agents de l'État pour l'amélioration de l'habitat » (ligne de recettes n° 02 et action n° 02 du programme n° 861) et les « avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (ligne de recettes n° 04 et action n° 04 du programme n° 861).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 9 -->
 
 La deuxième section correspond :
 
@@ -221,7 +218,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 La quatrième section comporte une unique action : « Avances remboursables et prêts bonifiés aux entreprises touchées par la crise du covid-19 » (programme n° 877) qui retrace en dépenses et en recettes les versements et les remboursements des avances remboursables et des prêts bonifiés destinés à soutenir la liquidité des petites et moyennes entreprises.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -247,7 +243,6 @@ La quatrième section comporte une unique action : « Avances remboursables et 
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -270,7 +265,6 @@ La quatrième section comporte une unique action : « Avances remboursables et 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -298,7 +292,6 @@ La quatrième section comporte une unique action : « Avances remboursables et 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -324,7 +317,6 @@ La quatrième section comporte une unique action : « Avances remboursables et 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -358,7 +350,6 @@ La quatrième section comporte une unique action : « Avances remboursables et 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -371,7 +362,6 @@ Responsable du programme n° 861 : Prêts et avances pour le logement des agent
 Afin de faciliter la prise de fonctions des agents de l’État servant à l’étranger, un dispositif d’avances a été créé par l’article 65 de la loi de finances initiale pour 1979, facilitant les démarches relatives à la location d’un logement à proximité du poste d’affectation, Le programme « Prêts et avances pour le logement des agents de l’État » porte les crédits permettant le financement de ces avances.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -396,7 +386,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -419,7 +408,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 19 -->
 
 <!-- tableau id=p019-t226 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -432,7 +420,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -448,7 +435,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 21 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -486,7 +472,6 @@ Totaux 50 000 0 0 0
 Les dépenses du programme 861 sont des avances ; elles sont effectuées en AE et CP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -530,7 +515,6 @@ Chaque avance porte intérêt au taux de 1 % et est remboursable par mensualit�
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -559,7 +543,6 @@ Le dispositif visant à soutenir les petites entreprises qui auraient des diffic
 Enfin, le programme participe également en 2021 au financement du "fonds de transition" pour les entreprises pour lequel 0,6  Md€ ont été ouverts par la LFR 1 en juillet 2021. Ce fonds a pour objectif de renforcer en 2021 le haut de bilan d’entreprises dont la solvabilité est dégradée par le concours de l’État apporté en quasi-fonds propres
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Prêts pour le développement économique et social PRÉSENTATION STRATÉGIQUE Programme n° 862 25 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -570,7 +553,6 @@ Enfin, le programme participe également en 2021 au financement du "fonds de tra
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -609,7 +591,6 @@ i. des prêts correspondant à la doctrine « classique » d’utilisation du 
 ii. des prêts correspondant à une doctrine temporaire liée à la crise covid-19, cette doctrine ne visant pas la maximisation de l’effet de levier sur les capitaux privés mais cherchant en priorité à apporter les liquidités adéquates à des entreprises coupées du marché du crédit en raison de la prudence des banques dans un contexte de crise mondiale. L'indicateur d'effet de levier s'en trouve ainsi dégradé.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 27 -->
 
 ### INDICATEUR 1.1 – Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social
 
@@ -651,7 +632,6 @@ En 2022, l’objectif fixé est le retour à une doctrine classique, compte tenu
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -688,7 +668,6 @@ Le taux de pérennité à 3 ans des entreprises aidées ne pourra être calculé
 L’objectif fixé à 80 % traduit à la fois la volonté de sélectionner des dossiers viables au moment de l’octroi des prêts, et la prise en compte des conséquences économiques de la crise covid-19 et des risques de défaillance pour une fraction des entreprises soutenues.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -715,7 +694,6 @@ L’objectif fixé à 80 % traduit à la fois la volonté de sélectionner des 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -738,7 +716,6 @@ L’objectif fixé à 80 % traduit à la fois la volonté de sélectionner des 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 31 -->
 
 <!-- tableau id=p031-t226 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -751,7 +728,6 @@ L’objectif fixé à 80 % traduit à la fois la volonté de sélectionner des 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -768,7 +744,6 @@ L’objectif fixé à 80 % traduit à la fois la volonté de sélectionner des 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 33 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -806,7 +781,6 @@ Totaux 75 000 000 0 0 0
 Les prêts du FDES sont soumis au décret n° 60-703 du 15 juillet 1960 portant organisation du compte spécial «  Prêts pour le développement économique et social ». Ils peuvent se composer de plusieurs tranches dont le paiement peut être prévu sur plusieurs années. Ce paiement peut être conditionné à la réalisation d’événements en fonction du plan de restructuration envisagé. Le versement de l’intégralité du montant peut être suspendu si l’entreprise a trouvé une solution à ses difficultés (cession d’actifs, nouveaux actionnaires…) ou si elle est entrée en procédure collective. Ainsi, certaines tranches ne sont pas encore tirées par les entreprises alors qu’elles ont été engagées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -842,7 +816,6 @@ Le prêt du FDES est rémunéré à un taux égal ou supérieur à celui du marc
 Initialement fixée à 75 M€ pour 2020, la dotation budgétaire du FDES a été portée à 1 Md€ par la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020 dans l’optique d’adapter la taille de cet outil à la situation économique inédite qui a résulté de la crise covid-19. Cette augmentation de la dotation budgétaire s’est accompagnée d’une refonte temporaire de la doctrine d’utilisation suite à l’adoption par la Commission européenne d’un Encadrement temporaire des mesures d’aide d’État visant à soutenir l’économie dans le contexte de l'épidémie de covid-19. Cet encadrement temporaire autorise les États membres, jusqu’au 31 décembre 2021, à accorder aux entreprises touchées par la crise des prêts à taux bonifiés dans la limite de 25 % de leur chiffre d’affaires 2019. Cette mesure vise à contenir le risque de credit crunch inhérent aux périodes de graves et brutales crises économiques, et permet ainsi d’offrir un accès au crédit à des entreprises structurellement viables mais rencontrant des difficultés ponctuelles de trésorerie.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 35 -->
 
 En 2021 comme en 2020, l’enveloppe du FDES a donc été utilisée pour accorder des prêts publics sur la base de ce fondement juridique et de cette doctrine d’utilisation temporaire. Le groupe verrier Arc, par exemple, a pu percevoir un prêt public de 94 M€ à des conditions financières avantageuses, visant à couvrir son besoin de liquidité né de la mise à l’arrêt de la production pendant les deux mois du confinement. Cette forme de recours au FDES a été mise en œuvre de façon subsidiaire par rapport aux dispositifs de masse introduits par le gouvernement pour répondre à la crise sanitaire : prêt garanti par l'État (PGE), activité partielle, reports de charges fiscales et sociales etc. Elle a ainsi constitué un instrument de liquidité de dernier recours, notamment pour des entreprises ayant des difficultés d’accès au PGE. A la différence des prêts FDES dans leur utilisation classique, les prêts FDES « covid-19  » ne sont pas tant un outil de restructuration financière visant à créer un effet de levier sur capitaux privés important, qu’un outil d’accès à la liquidité dans un contexte de crise brutale.
 
@@ -878,7 +851,6 @@ Ces prêts participatifs visent à améliorer la structure de bilan des bénéfi
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -891,7 +863,6 @@ Responsable du programme n° 868 : Prêts et avances pour le développement du 
 Ce programme a pour objectif de fournir les crédits nécessaires à l’amorçage d’un outil de financement souverain des échanges commerciaux avec l’Iran, alors que les canaux de paiements et les financements privés à destination de cet État sont de plus en plus incertains.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Prêts et avances pour le développement du commerce avec l'Iran PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 868 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -916,7 +887,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -937,7 +907,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Prêts et avances pour le développement du commerce avec l'Iran PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 868 41 -->
 
 <!-- tableau id=p041-t226 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -948,7 +917,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -964,7 +932,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Prêts et avances pour le développement du commerce avec l'Iran JUSTIFICATION AU PREMIER EURO Programme n° 868 43 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1000,7 +967,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1028,7 +994,6 @@ Aucun crédit n'est ouvert pour 2022 au titre de cette action.
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1041,7 +1006,6 @@ Responsable du programme n° 878 : Soutien à la filière nickel en Nouvelle Ca
 Le programme 878 contribue à soutenir les activités de la filière nickel en Nouvelle-Calédonie.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 47 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1066,7 +1030,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1089,7 +1052,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 49 -->
 
 <!-- tableau id=p049-t226 pages=49 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1102,7 +1064,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1118,7 +1079,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Soutien à la filière nickel en Nouvelle Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 878 51 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1156,7 +1116,6 @@ Totaux 220 000 000 0 0 0
 Les dépenses du programme sont en AE=CP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1196,7 +1155,6 @@ Les dépenses prévues pour 2022 sont des dépenses d’opérations financières
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1231,7 +1189,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 Un indicateur de performance relatif au plan Nano 2022 est rattaché au programme 192 (Recherche et enseignement supérieur en matière économique et industrielle).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Prêts octroyés dans le cadre des programmes des investissements d'avenir PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 876 55 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1256,7 +1213,6 @@ Un indicateur de performance relatif au plan Nano 2022 est rattaché au programm
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1279,7 +1235,6 @@ Un indicateur de performance relatif au plan Nano 2022 est rattaché au programm
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 Prêts octroyés dans le cadre des programmes des investissements d'avenir PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 876 57 -->
 
 <!-- tableau id=p057-t226 pages=57 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1292,7 +1247,6 @@ Un indicateur de performance relatif au plan Nano 2022 est rattaché au programm
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1308,7 +1262,6 @@ Un indicateur de performance relatif au plan Nano 2022 est rattaché au programm
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Prêts octroyés dans le cadre des programmes des investissements d'avenir JUSTIFICATION AU PREMIER EURO Programme n° 876 59 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1344,7 +1297,6 @@ Totaux 32 000 000 31 000 000 11 000 000 0
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1382,7 +1334,6 @@ Ce prêt d'un montant de 200 M€ ouvert en loi de finances pour 2020 a pour but
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1407,7 +1358,6 @@ Les coûts d’investissement connus et présentés dans le projet annuel de per
 Les coûts d’investissement, correspondant au coût de construction de l’infrastructure, sont de 1,7 Md€ (conditions économiques de 2014) soit 1,9 Md€ en euros courants incluant des provisions pour aléas tenant compte notamment des conditions de réalisation des travaux, auxquels s’ajoutent 0,3 Md€ de frais financiers et de gestion de la société. Une part substantielle des investissements, d’environ 530 M€, contribue directement à l’amélioration de l’infrastructure existante, notamment parcourue par le RER B, le Transilien K et les TER Paris-Laon. Le RER B verra par ailleurs sa fréquentation allégée d’une partie de sa clientèle, notamment aux heures de pointe, grâce à la création de la liaison CDG Express.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Prêts à la société concessionnaire de la liaison express entre Paris et PRÉSENTATION STRATÉGIQUE l'aéroport Paris-Charles de Gaulle Programme n° 869 63 -->
 
 Le besoin de financement, de 2,2 Md€, est couvert :
 
@@ -1426,7 +1376,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 En 2020, le calendrier de réalisation du projet a été affecté par les confinements liés à la crise sanitaire et par l’annulation partielle de l’autorisation environnementale par le tribunal administratif de Montreuil en novembre. Les travaux du chantier ont repris et les conséquences opérationnelles du contentieux, toujours pendant devant la cour administrative d'appel de Paris, sur le planning sont en cours d’instruction au sein du comité de suivi Axe Nord. Ce comité réunit l'ensemble des parties prenantes sous le pilotage du préfet de région Île-de-France.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1451,7 +1400,6 @@ En 2020, le calendrier de réalisation du projet a été affecté par les confin
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 Prêts à la société concessionnaire de la liaison express entre Paris et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'aéroport Paris-Charles de Gaulle Programme n° 869 65 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1474,7 +1422,6 @@ En 2020, le calendrier de réalisation du projet a été affecté par les confin
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p066-t226 pages=66 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1487,7 +1434,6 @@ En 2020, le calendrier de réalisation du projet a été affecté par les confin
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 Prêts à la société concessionnaire de la liaison express entre Paris et JUSTIFICATION AU PREMIER EURO l'aéroport Paris-Charles de Gaulle Programme n° 869 67 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1503,7 +1449,6 @@ En 2020, le calendrier de réalisation du projet a été affecté par les confin
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1534,7 +1479,6 @@ En 2020, le calendrier de réalisation du projet a été affecté par les confin
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Prêts à la société concessionnaire de la liaison express entre Paris et JUSTIFICATION AU PREMIER EURO l'aéroport Paris-Charles de Gaulle Programme n° 869 69 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1560,7 +1504,6 @@ L’article 24 de la loi organique n° 2001-692 du 1er août 2001 relative aux l
 À terme, les recettes du concessionnaire permettront de rembourser le prêt consenti par l'État. Les remboursements s’inscriront en recettes du compte de concours financiers, selon un échéancier défini lors de la signature de la convention de prêt. Le remboursement de ce prêt, sur une durée de 40 ans, assurera la neutralité financière de ce projet pour les finances de l’État. Par ailleurs, le paiement des intérêts constituera une recette non fiscale du budget général.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p070-t160 pages=70 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1583,7 +1526,6 @@ L’article 24 de la loi organique n° 2001-692 du 1er août 2001 relative aux l
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1618,7 +1560,6 @@ Le cadre d'intervention de ce programme se terminant fin 2021, il n'est pas prop
 ### INDICATEUR 2.3 Nombre d’emplois soutenus
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Avances remboursables et prêts bonifiés aux entreprises touchées par la OBJECTIFS ET INDICATEURS DE PERFORMANCE crise de la covid-19 Programme n° 877 73 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1661,7 +1602,6 @@ Le taux de défaillance prévu (3%) est en deçà de l’évaluation qui avait �
 Compte tenu de la plus grande difficulté de prévision à moyen et long terme, l’indicateur devrait croître sur les prochains exercices.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.2 – Effet de levier sur l’apport d’autres financements
 
@@ -1710,7 +1650,6 @@ Mode de calcul  : Montant annuel des sommes dues et échues impayées / Total du
 En 2020, le taux de recouvrement a été supérieur aux prévisions (100 contre 95 prévus). Les aides octroyées à partir de juillet 2020, bénéficient d’un différé de remboursement du capital de 1 ou 3 ans, de sorte que les entreprises remboursent trimestriellement les intérêts, ce qui constitue encore en 2021 des sommes faibles. Il est attendu que cet indicateur baisse, en répercussion de la hausse des défaillances d’entreprises ou de leurs difficultés pour rembourser les sommes dues. La prévision est donc de 95% en 2021 et 85 % en 2022.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Avances remboursables et prêts bonifiés aux entreprises touchées par la OBJECTIFS ET INDICATEURS DE PERFORMANCE crise de la covid-19 Programme n° 877 75 -->
 
 ### INDICATEUR 1.4 – Part des entreprises industrielles de 50 à 250 salariés dans le volume d’avances distribué
 
@@ -1771,7 +1710,6 @@ Mode de calcul : Montant total accordé en € / Nombre d’emplois concernés
 En 2021, comme en 2020, les montants moyens octroyés par emplois (légèrement au dessus de 10 k€ par emplois) sont inférieurs aux prévisions, ce qui s’explique principalement par l’effet de levier meilleur qu’escompté, et la doctrine d’emploi qui limite sauf cas particuliers le montant maximal par emploi à 20 k€. Ce montant devrait rester stable en 2021.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.2 – Nombre d’entreprises soutenues
 
@@ -1818,7 +1756,6 @@ Mode de calcul : Nombre de salariés employés dans les entreprises bénéficiai
 A mi-septembre 2021, le nombre d’emplois soutenus (8 064) est inférieur aux prévisions (20 000), reflet d’un nombre d’entreprises soutenues inférieur aux prévisions.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 Avances remboursables et prêts bonifiés aux entreprises touchées par la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES crise de la covid-19 Programme n° 877 77 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1843,7 +1780,6 @@ A mi-septembre 2021, le nombre d’emplois soutenus (8 064) est inférieur aux p
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1864,7 +1800,6 @@ A mi-septembre 2021, le nombre d’emplois soutenus (8 064) est inférieur aux p
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 Avances remboursables et prêts bonifiés aux entreprises touchées par la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES crise de la covid-19 Programme n° 877 79 -->
 
 <!-- tableau id=p079-t226 pages=79 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1875,7 +1810,6 @@ A mi-septembre 2021, le nombre d’emplois soutenus (8 064) est inférieur aux p
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1891,7 +1825,6 @@ A mi-septembre 2021, le nombre d’emplois soutenus (8 064) est inférieur aux p
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 Avances remboursables et prêts bonifiés aux entreprises touchées par la JUSTIFICATION AU PREMIER EURO crise de la covid-19 Programme n° 877 81 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1927,7 +1860,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 

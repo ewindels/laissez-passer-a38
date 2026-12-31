@@ -1069,7 +1069,8 @@ Je trouve l'expérience plus immersive et engageante que sur un média tradition
 Autres raisons
 
 <!-- p. 13 -->
-<!-- entete-page: USAGE IPTV -->
+
+## USAGE IPTV
 
 ### 3 millions de Français utilisent l’IPTV et plus de la moitié d’entre eux y accèdent de manière gratuite.
 
@@ -1104,7 +1105,6 @@ Gratuit
 ↗/↘Evolutions significatives à 95 % avec la vague précédente
 
 <!-- p. 14 -->
-<!-- entete-page: USAGE IPTV -->
 
 ### Les consommateurs de services IPTV sont attirés par une large offre de contenus à moindre coût
 
@@ -1215,7 +1215,6 @@ Aucune de ces raisons
 [^1]: 1 %
 
 <!-- p. 15 -->
-<!-- entete-page: USAGE IPTV -->
 
 ### L’IPTV apparaît comme un mode de consommation privilégié pour les consommateurs illicites de contenus sportifs.
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -106,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Engagements financiers de l'État
 
@@ -122,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements financiers de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -143,7 +140,6 @@ Le programme 336 « Dotation en capital du Mécanisme européen de stabilité »
 Le programme 338 « Augmentation de capital de la Banque européenne d’investissement » a été créé en 2013 pour porter la participation de la France à l’augmentation de capital de la Banque européenne d’investissement (BEI), qui constitue l’une des mesures phares du Pacte européen pour la croissance et l‘emploi adopté en juin 2012, sous l’impulsion de la France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Engagements financiers de l'État Mission 9 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -170,7 +166,6 @@ Le programme 338 « Augmentation de capital de la Banque européenne d’investi
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -212,7 +207,6 @@ Le programme 338 « Augmentation de capital de la Banque européenne d’investi
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Engagements financiers de l'État Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -256,7 +250,6 @@ Le programme 338 « Augmentation de capital de la Banque européenne d’investi
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -299,7 +292,6 @@ Le programme 338 « Augmentation de capital de la Banque européenne d’investi
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 117 -->
 
 # Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 
@@ -318,7 +310,6 @@ Le programme 338 « Augmentation de capital de la Banque européenne d’investi
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -343,7 +334,6 @@ Malgré la poursuite de la mutualisation des trésoreries publiques, les fonds d
 [^2]: 2 Ces primes ont été provoquées par la baisse des taux d’intérêt. Elles correspondent à un supplément de prix payé par les investisseurs lors des émissions de titres à moyen et long terme, en raison d’une différence entre le taux facial de ce titre et son taux sur le marché au moment de l’émission.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) RAPPORT ANNUEL DE PERFORMANCES Programme n° 117 15 -->
 
 Les conditions de placement à court terme se sont dégradées, en même temps que les taux à l’émission baissaient, l’abondance de liquidités sur les marchés ne trouvant pas à se placer, ces deux phénomènes (baisse des taux et baisse des opportunités de placement) résultant des actions de politique monétaire de la Banque Centrale Européenne. Le nombre de jours où une cible a pu être définie, pour le solde à la Banque de France en fin de journée, a diminué (113 jours contre 179 en 2013). La rémunération des opérations de dépôts est demeurée légèrement inférieure à l’objectif (2 points de base de moins que l’EONIA, après 4 de moins en 2013).
 
@@ -380,7 +370,6 @@ Les indicateurs de performance restent, en 2014, à peu près au même niveau qu
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -424,7 +413,6 @@ L’Agence France Trésor a couvert toutes ses adjudications en 2014.
 Sur 51 adjudications de BTF opérées en 2014, le taux de couverture moyen s’établit à 300% (plus haut niveau observé depuis 2006). Ce taux de couverture n’a été inférieur à la cible de 200% que trois fois durant l’année : le 6 janvier (198%), le 13 janvier (180%) et le 20 janvier (196%).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 17 -->
 
 Sur 30 adjudications d’OAT et BTAN opérées en 2014 (une de moins qu’en 2013, l’adjudication de titres indexés de juin ayant été annulée du fait de la syndication de l’OAT€i 0,7% 25 juillet 2030), le taux de couverture moyen s’établit à 229%, soit un niveau équivalent à celui de 2013 (227%). Il n’est jamais descendu en dessous de la cible de 150%. Les taux de couverture les plus bas ont été enregistrés le 6 novembre 2014 pour les titres à long terme (162%), le 16 octobre 2014 pour les titres à moyen terme (185%) et également le 16 octobre pour les titres indexés (222%), cette date ayant été marquée par une forte volatilité sur les marchés. Cet indicateur dépend fortement des conditions de marché.
 
@@ -459,7 +447,6 @@ Commentaires techniques
 Source des données : Agence France Trésor Mode de calcul : Cet indicateur consiste à comparer le programme réel d’émission avec le programme d’émission indicatif déterminé ligne par ligne par l’AFT en début d’année. Ce programme suit un calendrier identique à celui des adjudications effectivement mises en œuvre. L’indicateur allocation compare à la fin d’une année les différences de valorisation entre le portefeuille qui a été effectivement émis et celui qui aurait résulté du programme indicatif de référence. Ces deux portefeuilles sont supposés être émis aux mêmes dates mais présentent des compositions différentes en termes d’encours par maturité. L’indicateur mesure la pertinence des choix de l’agence effectués en cours d’année afin de tenir compte des conseils des Spécialistes en Valeurs du Trésor (SVT) et des conditions de marché particulières et qui l’amènent à s’écarter du programme indicatif prédéterminé. Un écart de -10 signifie que le programme réalisé par l’agence est moins coûteux en charge d’intérêt de 10 points de base en équivalent 10 ans (c’est à-dire de 10 points de base pendant 10 années consécutives) que le programme de référence (endettement réalisé de manière normative selon un schéma prédéterminé). L’objectif lié à cet indicateur est d’être au plus près des automates en valeur absolue, conformément aux principes de prévisibilité et de transparence qui ont guidé les émissions de l’AFT depuis sa création.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -492,7 +479,6 @@ Commentaires techniques
 Source des données : Agence France Trésor Mode de calcul : La durée de vie moyenne de la dette négociable est calculée à partir de la maturité résiduelle de l’ensemble des titres à court terme (BTF) et à moyen-long terme (BTAN et OAT, y compris titres indexés). Ces maturités sont pondérées par l’encours de chaque ligne. L’impact des swaps sur la durée de vie moyenne de la dette correspond au produit du montant des swaps réalisés par la différence de maturité entre les swaps receveur et payeur de taux fixe. L’ensemble est rapporté à l’encours total de la dette négociable (BTF, BTAN et OAT).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 19 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -519,7 +505,6 @@ Source des données : Agence France Trésor Mode de calcul : Sont retenues dans 
 En 2014, les conditions monétaires dans la zone euro ont été exceptionnelles et marquées par une surliquidité, en raison notamment des deux baisses successives du taux de la facilité de dépôt par la BCE (juin et septembre). En conséquence, les taux proposés par les contreparties de l’AFT pour ses placements à court terme ont été régulièrement inférieurs à ce qu’aurait exigé l’intérêt du contribuable. Dans ce contexte, une cible n’a pu être définie que 113 jours sur 255 en 2014. La cible a été atteinte sur 90% de ces journées, soit un taux de réussite équivalent à ceux des années précédentes (91% en 2010 et 2013, 90% en 2011, non calculé en 2012).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 5 Placer les excédents ponctuels de trésorerie de l’Etat au meilleur prix
 
@@ -556,7 +541,6 @@ Source des données : Agence France Trésor Mode de calcul : Cet indicateur fait
 En 2014, dans un environnement de liquidité toujours élevée, la rémunération des opérations de dépôts est demeurée inférieure à la cible (EONIA) mais s’en est rapprochée. La performance des opérations de pensions s’est très légèrement améliorée en 2014 par rapport à 2013. À partir de 2015, ces deux indicateurs seront agrégés dans un indicateur commun (« Rémunération des opérations de trésorerie »).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 21 -->
 
 ### OBJECTIF N° 6 Améliorer l’information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor
 
@@ -597,7 +581,6 @@ Le taux d’annonce des établissements publics nationaux s’établit à 97 % e
 Ces résultats confortent ceux obtenus depuis 2010.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Historiquement, la qualité des annonces faites à l’AFT a bénéficié :
 
@@ -638,7 +621,6 @@ Nombre d’incidents ou infractions au cahier interne de procédures
 Ce sous-indicateur permet un suivi qualitatif et quantitatif des différents incidents classés selon les trois catégories suivantes : – non-respect des règles d’habilitation et de délégation ; – dépassement des limites de risques ; – non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 23 -->
 
 Notation externe du contrôle interne
 
@@ -679,7 +661,6 @@ La très nette décrue du nombre total d’incidents recensés en 2014 est princ
 - les erreurs de saisie, efficacement interceptées par les équipes et corrigées, ont vu leur nombre croître du fait d’un recensement plus systématique.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -716,7 +697,6 @@ La très nette décrue du nombre total d’incidents recensés en 2014 est princ
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 25 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -745,7 +725,6 @@ La très nette décrue du nombre total d’incidents recensés en 2014 est princ
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -765,7 +744,6 @@ La très nette décrue du nombre total d’incidents recensés en 2014 est princ
 (*) y.c. FDC et ADP
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 27 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -788,7 +766,6 @@ La très nette décrue du nombre total d’incidents recensés en 2014 est princ
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -832,7 +809,6 @@ Pour assurer la bonne information du Parlement, un suivi extracomptable permet d
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 29 -->
 
 ### RÉSULTATS GÉNÉRAUX
 
@@ -880,7 +856,6 @@ Note : depuis le projet de loi de finances pour 2014, le tableau de financement 
 Dans un contexte de croissance toujours faible, l’émergence d’un risque de déflation a conduit la Banque Centrale Européenne à assouplir davantage sa politique monétaire en 2014. Compte tenu du maintien de la confiance des investisseurs, l’abondance de liquidités à bas coût a permis à la France de bénéficier de conditions de financement de plus en plus favorables. L’écart avec l’Allemagne s’est encore réduit en valeur absolue (il est stable en valeur relative) pour les taux à long terme. Il est resté faible (quelques points de base à peine) pour les taux à court terme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Taux à l’émission des titres à court terme (6 mois) en %
 
@@ -937,7 +912,6 @@ sources : Banque de France, Agence France Trésor
 Taux à moyen et long terme. En 2014, les taux longs ont vivement décru tout au long de l’année. Le TEC10, mesure caractéristique des taux à 10 ans français, a connu une chute annuelle inédite, passant de 2,50 % le 1er janvier à 0,86 % le 31 décembre. En début d’année, l’effet d’entraînement des taux longs américains fut le principal moteur de cette tendance. La reprise économique mitigée incitait la Réserve Fédérale américaine à différer les mesures de resserrement monétaire attendues, entraînant une baisse des taux longs dès le début 2014. La conjoncture économique décevante et les baisses de taux directeurs décidées par la BCE ont accentué la chute des taux souverains en Europe, les obligations d’État restant jugées sûres. À fin 2014, les conditions de financement à moyen et long terme n’ont jamais été aussi avantageuses (taux négatifs ou nuls jusqu’à 3 ans, 0,9 % à 10 ans, 1,9 % à 30 ans).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 31 -->
 
 Taux d’intérêt à long terme en %
 
@@ -976,7 +950,6 @@ sources : Insee, Agence France Trésor
 sources : Eurostat, Agence France Trésor
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p032-t131 pages=32 -->
 - **Titre** : RÉTROSPECTIVE DE LA CHARGE DE LA DETTE
@@ -1012,7 +985,6 @@ En ce qui concerne la charge de la dette, ces deux comptabilités peuvent abouti
 - à des références différentes pour le calcul des provisions pour charge d’indexation du capital des titres indexés : en comptabilité budgétaire, on retient les références d’inflation aux dates anniversaire, soit le 25 juillet, alors qu’en comptabilité générale on retient les références d’inflation en fin d’exercice, soit le 31 décembre (les références au 25 juillet et au 31 décembre correspondent, à peu de choses près, aux indices de prix de mai et d’octobre). Il convient de noter que, pour la charge de la dette, l’approche en comptabilité générale est très proche de celle retenue pour le calcul des déficits publics en comptabilité nationale.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 33 -->
 
 Le tableau suivant compare les résultats selon les deux approches depuis 2011 sur le champ de la dette négociable au sens strict (OAT, BTAN et BTF), qui représente la majeure partie des crédits ouverts sur le programme. On y remarque l’impact de plus en plus sensible de l’étalement des primes et décotes à l’émission, qui contribue à alléger de 3,2 Md€ la charge « maastrichtienne » en 2014 (il était de 3,0 Md€ en 2013 et de 2,3 Md€ en 2012). Cet effet résulte de la baisse prolongée des taux, le stock de titres émis à un taux inférieur à leur taux facial s’accroissant en conséquence progressivement.
 
@@ -1058,7 +1030,6 @@ Les crédits figurant au programme 117 « Charge de la dette et trésorerie de l
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En première loi de finances rectificative, les révisions ont porté uniquement sur la dette négociable au sens strict (OAT, BTAN et BTF), tenant compte essentiellement :
 
@@ -1072,7 +1043,6 @@ En seconde loi de finances rectificative, les révisions ont à nouveau essentie
 - les rémunérations des dépôts des correspondants d’un côté, et les recettes des placements de l’autre, diminuaient de quelques dizaines de M€ par rapport aux estimations initiales, pour un solde s’écartant assez peu de celui prévu en LFI.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 35 -->
 
 <!-- tableau id=p035-t161 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1107,7 +1077,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1139,7 +1108,6 @@ Provision pour indexation du capital des titres indexés. La charge budgétaire 
 BTF. La charge budgétaire a été quasiment stable d’une année à l’autre et nettement moins élevée que ce qui était prévu en LFI, grâce au maintien des taux à très bas niveau. Le taux des BTF à 3 mois s’est ainsi élevé à 0,07 % en moyenne en 2014 alors que le scénario retenu en LFI tablait sur une remontée progressive à 0,5 % en fin d’année, ce qui correspondait à un niveau moyen de 0,34 %.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 37 -->
 
 Au total, la charge de la dette négociable au sens strict (OAT, BTAN et BTF) a diminué de 1,6 Md€ entre 2013 et 2014, cette évolution globale se décomposant comme suit :
 
@@ -1232,7 +1200,6 @@ Autres charges. Sous l’effet des amortissements, la charge nette des dettes re
 En 2014, l’encours nominal de la dette négociable au sens strict (OAT, BTAN et BTF) a progressé de façon plus réduite qu’en 2013 (+69,6 Md€ après 72,2 Md€). La dette à moyen terme (OAT et BTAN) a davantage augmenté (68,1 Md€ contre 64,9 Md€ en 2013), mais l’encours des BTF a été relativement stable en 2014 alors qu’il avait augmenté de 7,2 Md€ en 2013.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le volume de titres indexés a davantage progressé que les années précédentes (+15,6 Md€, incluant 0,8 Md€ de suppléments d’indexation en fin d’année), en raison de l’absence d’amortissement en 2014.
 
@@ -1261,7 +1228,6 @@ La rémunération des fonds non consommables du premier plan d’investissements
 S’agissant du reste de la trésorerie, les dépenses, comme les recettes, sont inférieures à la prévision. Mais le phénomène est un peu plus marqué pour les premières que pour les secondes, si bien que la charge nette est globalement en baisse par rapport à la LFI. Cette contraction des flux est liée au maintien des taux courts à très bas niveau et aux diminutions, en juin et septembre, des taux directeurs de la Banque centrale européenne. Les rémunérations servies sur les dépôts des banques centrales africaines, qui représentent une grande part des dépenses de trésorerie hors fonds non consommables destinés au financement des investissements d’avenir, dépendent en effet directement de ces taux directeurs. Ces derniers sont par ailleurs déterminants pour le marché interbancaire, en particulier l’EONIA qui constitue la référence pour la rémunération des placements de trésorerie.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 117 39 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1287,7 +1253,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -1334,7 +1299,6 @@ La méthodologie employée pour la LFI 2014 et le RAP 2013 a été reconduite :
 - Le programme 117 reçoit désormais un déversement en provenance du programme 309 « Entretien des bâtiments de l’État ».
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 117 41 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -1362,7 +1326,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 Il n’y a pas d’écart entre coûts directs et dépenses directes sur ce programme.
 
 <!-- p. 43 -->
-<!-- entete-page: PROGRAMME 114 -->
 
 # Appels en garantie de l'État (crédits évaluatifs)
 
@@ -1381,7 +1344,6 @@ Il n’y a pas d’écart entre coûts directs et dépenses directes sur ce prog
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1410,7 +1372,6 @@ Du fait de ces contraintes fortes, il est impossible de définir un indicateur s
 Ce soutien a continué à s’exercer en 2014 envers toutes les catégories d’entreprises et envers les principaux secteurs d’activité de l’économie. Ces procédures couvrent toute l’étendue des besoins des exportateurs, de la prospection de nouveaux marchés (assurance prospection) à la négociation des contrats commerciaux (garantie de change) et leur financement (garanties du risque exportateur et assurance-crédit). Le coût budgétaire de l’ensemble des procédures de soutien public gérées par la Coface reste globalement nul, car l’excédent dégagé par la procédure d’assurance-crédit est supérieur aux déficits cumulés des autres procédures.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 45 -->
 
 De loin la plus importante en termes de volumes financiers, la procédure d’assurance-crédit se caractérise en 2014 par un net retour à la hausse des garanties octroyées, avec notamment une augmentation de 57 % du montant des contrats conclus par rapport à 2013. L’encours en assurance-crédit à fin 2014 augmente de 3,8 Mds€ à 65 Mds€ et dépasse le pic atteint en 2011. Ce pic est lui-même largement supérieur au niveau qu’il présentait avant la crise de 2008 (42 Mds€). Les prises en garanties de l’année ont crû de 25 % en montant pour atteindre 15 Mds€, et de 20 % en nombre, ce qui devrait soutenir la dynamique des contrats conclus en 2015.
 
@@ -1435,7 +1396,6 @@ extérieur « pour démocratiser l’accès des PME et des ETI aux soutiens fina
 permis respectivement : (i) le relèvement de 900 M€ à 2 Mds€ du plafond des garanties de cautions et de préfinancements octroyées à la CFDI dans le cadre de la construction de navires de croisière. Cette réforme a été rendue nécessaire par l’accroissement de la taille et donc du prix de ce type de navire ainsi que par la hausse du niveau d’activité cible des chantiers navals français ; (ii) la création d’un mécanisme d’intervention de l’État sur le marché de l’assurance-crédit de court terme (durée de crédit inférieure à deux ans), destiné à être utilisé sur des zones géographiques délaissées par le marché privé. Ainsi en cas de crise, un dispositif public pourra être activé pour prendre le relais des assureurs-crédit privés ; (iii) l’élargissement du champ des bénéficiaires de la garantie de refinancement, créée en 2012, à Bpifrance, à la Caisse des dépôts et consignations (à l’exclusion du fonds d’épargne) et ses filiales, aux banques centrales nationales et à la Banque centrale européenne, aux fonds souverains et aux organismes de retraite et fonds de pension français ou étrangers.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### d) L’année 2014 a vu (i) le développement par Bpifrance d’une activité de prêt direct à l’export, consistant en l’octroi
 
@@ -1452,7 +1412,6 @@ L’assurance prospection offre aux exportateurs un relais de trésorerie et une
 La garantie de change vise à couvrir les entreprises exportatrices françaises contre le risque de variation du taux de change entre le moment où elles soumissionnent pour un contrat à l’étranger et celui où le contrat entre en vigueur. La Coface supporte le risque lié à la variation du cours de change de la devise par rapport à l’euro ainsi que le risque lié à la conclusion ou non du contrat commercial. En 2014, 466 dossiers ont été pris en garantie au titre de cette procédure contre 509 dossiers l’année précédente. L’exercice 2014 s’est caractérisé par une nouvelle baisse du nombre d’entreprises ayant eu recours à cette garantie (73 en 2014 contre 76 en 2013). Parmi ces entreprises, le nombre de PME a cru à 16 PME bénéficiaires contre 10 en 2013. Les couvertures accordées connaissent une baisse de 238 M€ à 1 494 M€. Grâce à la mise en place de couvertures permettant à la Coface de réduire le risque qu’elle porte au titre de cette garantie, le risque budgétaire est maîtrisé. L’encours total de cette procédure a cru à 940 M€ à fin 2014 contre 900 M€ à fin 2013, après avoir atteint un plus bas depuis 2007 à 630 M€ en juin 2014. La position nette réévaluée (PNR) du portefeuille a connu une augmentation (10,19 M€ à fin 2014 contre 8,87 M€ à fin 2013) et reste conforme à l’objectif de position nette réévaluée positive fixé dans le PAP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 47 -->
 
 La stabilisation de taux d’intérêt , procédure gérée par Natixis pour le compte de l’État, permet aux banques qui octroient des crédits à l’exportation d’offrir un financement à taux fixe aux acheteurs étrangers. Le portefeuille de crédits bénéficiant de ce dispositif est en partie couvert par des produits d’échange de taux d’intérêts (« swap »). Le flux des demandes de stabilisation de taux d’intérêt a baissé à 552 M€ en 2014 contre 1,8 Md€ en 2013, passant sous le seuil d’un milliard pour la première fois depuis 2007. L’encours des crédits effectivement stabilisés (conventions de crédit signées et crédits tirés) a continué à croître, passant de 9,5 Mds€ fin 2013 à 10,3 Mds€ fin 2014. Cet encours est couvert par des produits de couverture à hauteur de 8,9 Mds€ à fin 2014. La procédure de stabilisation de taux d’intérêt a dégagé un résultat net positif de 97,2 M€ en 2014 contre 119 M€ en 2013. Ce résultat résulte du différentiel entre les taux court terme et les taux de stabilisation accordés nets de la marge bancaire.
 
@@ -1475,7 +1434,6 @@ Le plan de soutien aux banques mis en œuvre à l’automne 2008 reposait sur la
 - 0,1 Md€ au titre des recettes de dividendes, coupons et primes de rachat, nettes de toute charge, de la SPPE.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### Opérations liées à Dexia
 
@@ -1500,7 +1458,6 @@ L’article 85 de la loi n° 2012-1510 de finances rectificative pour 2012 du 29
 Le 11 février 2013, la Commission européenne a autorisé, de manière temporaire, un plafond de garantie d’un montant de 1,2 Md€ pour une période de six mois, conformément à la réglementation communautaire en matière d’aides d’État. Après la notification par les autorités françaises d’un plan de restructuration du groupe, la garantie et ses modalités ont fait l’objet d’une autorisation définitive de la Commission européenne en date du 29 juillet 2013. Au 31 décembre 2014, l’encours de la garantie octroyée par l’État à la banque PSA Finances s’établissait à 1,5 Md€.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 49 -->
 
 ### Garantie accordée au Crédit immobilier de France
 
@@ -1529,7 +1486,6 @@ L’encours des émissions du FESF au 31 décembre 2014 représente un montant d
 ### Conformément à l’avis d’Eurostat du 2 janvier 2011, les engagements du FESF ont un impact sur la dette maastrichtienne des États membres (dette brute car en dette nette l’impact est nul) à hauteur de la quote-part de ces
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 derniers dans les prêts octroyés par le FESF (hors sur-garanties). L’impact des engagements du FESF sur la dette maastrichtienne de la France est donc de 42,5 Mds€ au 31 décembre 2014, correspondant à la quote-part de la France dans l’encours des prêts déboursés par le FESF au 31 décembre 2014.
 
@@ -1570,7 +1526,6 @@ OBJECTIF 4 Répondre aux besoins des entreprises en garanties du risque exportat
 ### INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1604,7 +1559,6 @@ Afin d’évaluer le risque pris par l’État au titre des garanties octroyées
 Depuis plusieurs années, l’objectif d’un indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit compris entre 2 et 4,5 a été retenu, tant pour le stock de garanties accordées que pour le flux de nouvelles garanties délivrées annuellement. Cet intervalle paraît approprié aux caractéristiques de la procédure d’assurance-crédit publique. En effet, un indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit inférieur à 2 signifierait que l’État se substitue au marché privé pour des catégories de risque que celui-ci peut prendre en charge. A l’inverse, un indice trop élevé serait le signe d’une prise de risque dont les conséquences financières pourraient être difficilement maîtrisables à moyen terme.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires pour 2014 :
 
@@ -1646,7 +1600,6 @@ Source des données : Coface. Mode de calcul : La position nette réévaluée co
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 53 -->
 
 Commentaires techniques
 
@@ -1675,7 +1628,6 @@ Synthèse sur l’objectif :
 L’objectif de satisfaction de la demande des entreprises en couverture de change sous la contrainte d’une gestion à l’équilibre de la procédure est globalement atteint en 2014. En effet, malgré une légère diminution du nombre de bénéficiaires du dispositif, la « position nette réévaluée » du portefeuille de garanties demeure positive à 10,19 M€.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 3 Encourager les PME à prospecter les marchés extérieurs
 
@@ -1718,7 +1670,6 @@ Le premier indicateur mesure l’« effet de levier » du dispositif, c'est-à-d
 Le second indicateur est le « taux de retour en fin de période de garantie ». Il concerne les contrats pour lesquels la période de garantie s’achève au cours de l’année considérée (en 2013 dans le cadre du présent RAP). Cet indicateur permet de mesurer le résultat des actions de prospection conduites par les bénéficiaires au cours de la période pendant laquelle la Coface soutient ces actions. Il est calculé à l’échéance de la période d’indemnisation sur laquelle l’entreprise et la Coface se sont accordés contractuellement. Cet indicateur permet d’évaluer l’efficacité de l’intervention publique sur une période plus courte que le premier indicateur. Ne prenant pas en compte le chiffre d’affaires à l’exportation généré au cours de la période d’amortissement, il n’est pas représentatif du taux de retour global de la procédure d’assurance prospection. L’objectif de moyen terme de cet indicateur est d’atteindre les 25 %.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 55 -->
 
 La définition des paramètres de garantie, la surveillance des délégations accordées à la Coface et les critères de sélection des dossiers d’assurance prospection présentés par les entreprises visent à maximiser l’effet de levier des indemnités versées dans le cadre de la procédure et à limiter les risques liés au dispositif. En effet, l’assurance prospection donne lieu à l’ouverture annuelle de crédits évaluatifs destinés à compenser les pertes du solde technique de la procédure (reversements des bénéficiaires et primes moins indemnités versées) au cours de l’année précédente, ainsi que le montant des créances définitivement irrécouvrables et les frais de gestion du dispositif.
 
@@ -1752,7 +1703,6 @@ Le nombre d’entreprises bénéficiaires de l’assurance prospection a augment
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -1779,7 +1729,6 @@ L’indicateur de « pourcentage des bons risques et des moins bons risques parm
 Le résultat de la garantie du risque exportateur dépend, en dépenses, du montant des sinistres indemnisés dans l’année, et, en recettes, du montant des primes perçues et des récupérations réalisées sur les sinistres passés. Tout comme pour l’assurance prospection, dans le cas où le résultat annuel de la garantie du risque exportateur est déficitaire au titre d’un exercice, l’État procède l’année suivante à un abondement budgétaire à hauteur du solde de financement négatif de la procédure constaté l’année précédente.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 57 -->
 
 Commentaires pour 2014 :
 
@@ -1792,7 +1741,6 @@ Synthèse sur l’objectif :
 Au regard des éléments présentés ci-dessus, l’objectif d’une réponse aux besoins des entreprises exportatrices en matière de garanties de cautions et de préfinancements dans le respect de l’intervention des acteurs du marché privé et sous contrainte d’une limitation de l’exposition de l’État aux entreprises les moins bien notées apparaît néanmoins rempli.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1828,7 +1776,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 59 -->
 
 <!-- tableau id=p059-t256 pages=59 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -1860,7 +1807,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1892,7 +1838,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 61 -->
 
 <!-- tableau id=p061-t256 pages=61 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -1922,7 +1867,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p062-t237 pages=62 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1940,7 +1884,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 (*) y.c. FDC et ADP
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 63 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1961,7 +1904,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2007,7 +1949,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 65 -->
 
 <!-- tableau id=p065-t161 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2042,14 +1983,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution ayant lieu en AE=CP, aucun reste à payer n’est constaté sur ce programme.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 67 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2091,7 +2030,6 @@ Les emprunts destinés à financer des compléments de primes à l’arrachage d
 Les articles 120 et 121 de la loi n°2005-1720 de finances rectificative pour 2005 ont accordé la garantie de l’État au Conseil interprofessionnel du vin de Bordeaux (CIVB) et à l’Interprofession du Beaujolais pour les emprunts destinés au financement de compléments de primes à l’arrachage des vignes. La garantie à l’Interprofession du Beaujolais n’a pas été mise en place car les viticulteurs de cette région n’ont finalement pas été intéressés par cette procédure. La garantie concernant le CIVB porte sur un total de tirages de 16,5 M€ en capital. Le montant de l’encours en capital restant dû est de 10,1 M€ au 31 décembre 2014.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les emprunts destinés à soutenir la filière bois suite à la tempête Klaus.
 
@@ -2145,7 +2083,6 @@ Dans le cadre de son action en faveur du logement, l’État a encouragé l’ac
 - les éco-prêts à taux zéro, créés par l’article 99 de la loi n°2008-1425 de finances pour 2009, ayant vocation à financer des travaux d’amélioration de la performance énergétique globale de logements achevés avant le 1 er janvier 1990 et utilisés ou destinés à être utilisés en tant que résidence principale.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 69 -->
 
 En 2014, la Société de gestion du fonds de garantie de l’accession sociale à la propriété (SGFGAS) a versé 9,14 M€ aux établissements de crédit au titre de l’indemnisation des sinistres (contre 7,2 M€ en 2013 et 5,72 M€ en 2012). Ce montant correspond à la participation de l’État à l’indemnisation des sinistres. La dépense budgétaire a été supérieure au montant des crédits inscrits en loi de finances 2014, ce qui a permis le maintien de la trésorerie à hauteur de 4,51 M€, soit le même niveau qu’à fin 2013. Cinq abondements de l’État au fonds de garantie sont intervenus en 2014 : trois de 2 M€ en mars, juillet et septembre, un de 2,3 M€ courant décembre et le dernier de 0,84 M€ à la toute fin de décembre 2014. La dépense budgétaire constatée en 2014 est en augmentation de 27 % par rapport à l’exécution 2013.
 
@@ -2184,7 +2121,6 @@ L’article 97 de la loi n° 2010-1658 de finances rectificative pour 2010 du 29
 3 Il existe également une base juridique pour la garantie des prêts accordés à l’AFL - Association foncière logement - (1% logement) dans la limite en principal de 300 M€. Aucun tirage n’a été effectué au 31/12/2014.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’article 85 de la loi n° 2011-1978 de finances rectificative pour 2011 du 28 décembre 2011 a renouvelé cette garantie pour les emprunts contractés en 2012, dans la limite de 7 Mds€ en principal. L’article 80 de la loi n° 2012-1510 de finances rectificative pour 2012 du 29 décembre 2012 a renouvelé cette garantie pour les emprunts contractés en 2013 dans la limite de 5 Mds€ en principal. L’article 75 de la loi n° 2013-1279 de finances rectificative pour 2013 du 29 décembre 2013 a renouvelé cette garantie pour les emprunts contractés en 2014 dans la limite de 7 Mds€ en principal.
 
@@ -2236,7 +2172,6 @@ Cette action retrace les dépenses liées à la mise en jeu de la garantie de l�
 - du risque nucléaire réassuré par le biais de la Caisse centrale de réassurance (CCR).
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 71 -->
 
 Comme en 2013, seules les garanties relatives aux passifs environnementaux d’entreprises ont donné lieu une dépense budgétaire, à hauteur de 1,65 M€.
 
@@ -2263,7 +2198,6 @@ Il est également à noter l’extinction en 2013 et 2014 de deux dispositifs du
 - L'État a accordé, par l’article 6 de la loi 2008-1061 du 16 octobre 2008 de finances rectificative, sa garantie aux financements levés par la Société de prise de participation de l’État (SPPE) ; ce dispositif n’a plus d’activité notable depuis juin 2013.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - Ce même article a accordé la garantie de l'État à la Société de financement de l’économie française (SFEF), pour les émissions de titres de créances en euros et en devises d’une maturité maximale de cinq ans, destinées à financer des prêts aux établissements de crédit agréés en France, satisfaisant aux exigences légales de fonds propres et disposant de collatéraux de bonne qualité. La SFEF bénéficie de la garantie des établissements financiers emprunteurs et de collatéraux nantis à son profit. La SFEF a emprunté et prêté l’équivalent de 77 Mds€. Les prêts ont été intégralement remboursés (le dernier prêt étant arrivé à maturité le 22 septembre 2014) et l’encours est nul au 31 décembre 2014.
 
@@ -2299,7 +2233,6 @@ La garantie accordée au Crédit Immobilier de France (CIF) n’a donné lieu à
 Les crédits inscrits sur cette action sont destinés à couvrir les appels en garantie émis au titre des procédures de la Coface bénéficiant de la garantie de l’État (assurance-crédit, assurance prospection, garantie de change, garantie du risque économique et garantie du risque exportateur), et du dispositif de stabilisation de taux d’intérêt géré par Natixis.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 73 -->
 
 La consommation des AE et CP en 2014 correspond à la perte technique (après frais de gestion) des procédures déficitaires en 2013, du fait de la non existence d’une période complémentaire et de la difficulté de fournir des chiffres, même provisoires, avant la fin de l’année.
 
@@ -2327,7 +2260,6 @@ En 2014, la consommation est en hausse de 2,6 % par rapport à 2013 et s’élè
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2362,7 +2294,6 @@ Une dotation de 47,4 M€ était prévue en 2014 pour couvrir les autres appels 
 La loi n° 2014-1655 de finances rectificative du 29 décembre 2014 a annulé un montant de 20,1 M€ sur cette action.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 Appels en garantie de l'État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 114 75 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2391,7 +2322,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -2440,7 +2370,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 Appels en garantie de l'État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 114 77 -->
 
 ### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -2482,7 +2411,6 @@ Les charges calculées prises en compte pour la détermination des coûts direct
 En 2013, ce montant comprenait une reprise de la provision pour engagements relative à la Société du Fonds de Garantie à l’Accession Sociale à la Propriété (SFGAS) de 282 M€. Ses hypothèses de calcul avaient été revues au cours de l’exercice. Pour mémoire, ce montant avait de nouveau été  ajusté en 2013 après détermination des données de la CAC, lors des travaux de certification des comptes de l’État. En 2014, la même provision a été dotée de 26 M€ et elle s’établit à 203 M€ au 31 décembre 2014.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLR 2014 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -2491,7 +2419,6 @@ De façon cumulée, les charges calculées entrant dans la composition des coût
 Il est à noter que les charges calculées entrant dans la composition des coûts directs ne comprennent pas la variation des dépréciations et provisions pour risques constituées au titre de deux fonds sans personnalité morale gérés par la Caisse Centrale de Réassurance et intégrés dans les comptes de l’État. En 2014, il s’agit d’une reprise cumulée de 65 M€ affectée historiquement à un domaine fonctionnel technique.
 
 <!-- p. 79 -->
-<!-- entete-page: PROGRAMME 145 -->
 
 # Épargne
 
@@ -2510,7 +2437,6 @@ Il est à noter que les charges calculées entrant dans la composition des coût
 <!-- /sommaire -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2537,7 +2463,6 @@ En matière d’épargne-logement, les produits concernés (comptes d’épargne
 Enfin, à travers les dépenses fiscales qui lui sont rattachées, le programme s’intéresse à la constitution, via l’assurance-vie, d’une épargne de long terme, source de stabilité pour le financement de l’économie et d’une possibilité de meilleurs rendements pour les souscripteurs, ainsi qu’à la contribution des encours de l’assurance-vie au financement des entreprises. Après une année 2012 marquée par une collecte nette négative (-3,7 milliards d’euros) puis un regain d’attractivité en 2013 (collecte nette de 11 milliards d’euros sur l’année), l’assurance-vie confirme sa bonne tenue sur l’année 2014 avec une collecte nette positive de 21 milliards d’euros. Les encours ont progressé de 4%, pour s’établir à un montant de 1 515 milliards d’euros. Ce dynamisme retrouvé depuis 2013 s’explique par un rendement de l’assurance-vie relativement attractif comparativement à celui des autres produits d’épargne, notamment réglementés, dans l’environnement actuel de taux bas et par un cadre fiscal demeuré dans l’ensemble favorable. Cette stabilité permet la mise en place par les assureurs d’une allocation d’actifs diversifiée, avec une part très significative d’investissements finançant les entreprises (en actions et en obligations). Le rôle de l’assurance-vie dans le financement de l’économie doit être accru : dans cette optique, la loi de finances rectificative du 29 décembre 2013 a créé un cadre favorable au développement de nouveaux produits, les contrats « vie-génération », qui bénéficient d’un avantage fiscal s’ils sont investis pour plus d’un tiers en actifs de PME et ETI notamment et les contrats proposant des fonds « croissance » offrant à un assuré de bénéficier d’une garantie partielle ou totale du capital s’il reste investi sur une durée ne pouvant être inférieure à huit ans. Les mesures réglementaires permettant le déploiement de ces produits ont été adoptées en 2014.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 145 Épargne 81 -->
 
 En conséquence, la stratégie du programme Épargne ne se limite pas aux dispositifs financés par les crédits inscrits au programme mais porte plus globalement sur la politique publique de l’épargne.
 
@@ -2566,7 +2491,6 @@ En conséquence, la stratégie du programme Épargne ne se limite pas aux dispos
 ### INDICATEUR 3.2 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2610,7 +2534,6 @@ Le second sous-indicateur est construit en rapportant l’encours des prêts acc
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 83 -->
 
 Commentaires techniques
 
@@ -2645,7 +2568,6 @@ Le deuxième sous-indicateur de l’indicateur 1.2 permet de mesurer le niveau d
 La baisse du sous-indicateur s’explique, d’une part, par la diminution de 28% du nombre de prêts PEL accordés (numérateur) en 2014 par rapport à 2013 (soit 14 913 nouveaux prêts PEL accordés contre 20 618 en 2013) et, d’autre part, par l’augmentation du nombre de clôtures de PEL au dénominateur par rapport à 2013 (2,223 millions en 2014 contre 2,136 millions en 2013). La baisse continue du taux de transformation traduit donc une augmentation du nombre de clôtures de PEL sans prêts (+0,3% entre 2013 et 2014). En 2014, les clôtures sans prêts ont représenté 99,3% de l’ensemble des clôtures de PEL contre 99% en 2013.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Ainsi, les titulaires de PEL n’ont pas été incités à clôturer leurs plans dans la perspective de souscrire un prêt d’épargne-logement probablement en raison :
 
@@ -2682,7 +2604,6 @@ Le résultat 2014 du fonds d’épargne s’élève à 1 259 M€ avant dotation
 [^4]: 4 Source : Banque de France
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 85 -->
 
 ### OBJECTIF N° 3 Stimuler le développement de l'épargne individuelle à long terme afin de contribuer au financement de l'économie
 
@@ -2727,12 +2648,10 @@ Les données définitives pour 2014 ne seront disponibles qu’à fin juin 2015.
 A noter que, du fait du changement de base opéré en 2014 (passage de la base 2005 en base 2010), l’indicateur 3.1 a été globalement révisé à la baisse (36,8 % pour la réalisation 2013 en base 2010, contre 38,9 % indiqué dans le PAP 2014 en base 2005). Cette révision vient principalement de la réévaluation de la catégorie « autres participations » venant élargir l’encours total des placements financiers des ménages, et explique ainsi l’éloignement des indicateurs réalisés à la cible précédemment établie. Par ailleurs, dans un souci de réduction du nombre d’indicateur, l’indicateur 3.1 a été abandonné dans le PAP 2015 dans la mesure où ses résultats étaient très indirectement imputables aux leviers d’action du responsable de programme. Néanmoins, les données présentes dans cet indicateur seront fournies chaque année pour la parfaite information du législateur.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La part de l’assurance-vie dans l’ensemble des placements financiers des ménages (indicateur 3.1) est restée stable sur la 1e moitié de l’année 2014 (36,9 % à fin juin 2014, contre 36,8 % à fin 2013) et devrait se maintenir sur le reste de l’année 2014. Après une remontée en 2013, la collecte nette d’assurance-vie a en effet confirmé sa bonne tenue en 2014, notamment grâce à l’attractivité des rendements proposés par les assureurs dans l’environnement actuel de taux bas. Les placements finançant les entreprises (indicateur 3.2) représentaient 58 % des placements des entreprises d’assurance au titre des contrats d’assurance-vie au 31 décembre 2014 et continue ainsi d’occuper une part significative des portefeuilles des assureurs. L’adoption par les assureurs d’un mode de gestion de long terme explique que, d’une année sur l’autre, la part de ces placements n’évolue que modestement. Une réflexion est en cours pour compléter l’indicateur par un suivi plus fin des placements des organismes d’assurance-vie (notamment du financement des seules sociétés non financières) en exploitant les données de la Banque de France.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 87 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2771,7 +2690,6 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2802,7 +2720,6 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 89 -->
 
 <!-- tableau id=p089-t237 pages=89 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2821,7 +2738,6 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 (*) y.c. FDC et ADP
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2860,7 +2776,6 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 91 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -2905,15 +2820,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 91 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p094-t585 pages=94 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2928,7 +2840,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 95 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2973,7 +2884,6 @@ Le montant des annulations/ouvertures de crédits s’est élevé à -102,4 M€
 - et loi de finances rectificative n°2014-1655 du 29 décembre 2014 pour un montant de -35,9 M€ en CP et de -36,6 M€ en AE ; et ii) un report de crédits de +0,3 M€ (arrêté du 27 mars 2014).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p096-t150 pages=96 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2991,7 +2901,6 @@ Un surgel de 30,3 M€ en AE et en CP a été décidé de façon à assurer les 
 Le décret n° 2014-1142 du 7 octobre 2014 a annulé un montant de -28,0 M€ en AE comme en CP. Finalement, la loi de finances rectificative de fin d’année a annulé 3,8 M€ en CP et 4,3 M€ en AE.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 97 -->
 
 <!-- tableau id=p097-t161 pages=97 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3026,7 +2935,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3037,7 +2945,6 @@ En termes d’exécution, il convient de souligner que la consommation de crédi
 Par ailleurs, après les restructurations de prêts du secteur aidé du CFF gérés au sein de l’action 2 du programme 145 intervenues en 2009 et 2010 et une stabilisation de 2011 à 2013, l’exécution 2014 se traduit par un montant de commissions de gestion et de bonifications d’intérêts au titre des prêts spéciaux de 2,39 M€, en baisse de 15% par rapport à 2013.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 99 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3071,7 +2978,6 @@ Les crédits de l’action 1 inscrits en loi de finances initiale pour 2014, soi
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le montant de crédits ouverts en LFI 2014 au titre du paiement des primes d’épargne-logement stricto sensu s’élève à 564,42 M€. Le montant des crédits consommés en 2014 est de 382,05 M€. Indépendamment du niveau de consommation des crédits, le montant de primes d’épargne-logement stricto sensu versées par le Crédit foncier de France (CFF) en 2014 a diminué par rapport à 2013, soit 437,40 M€ contre 520,28 M€ en 2013. Cette évolution s’explique à la fois par une baisse des primes PEL de 15% en montant et de 16% en nombre, et également par une baisse des primes CEL de 40 % en montant et de 35% en nombre par rapport à  2013. Les primes versées en 2014 l’ont été essentiellement aux PEL ouverts avant 2002, soit 94% contre 6% aux PEL ouverts après 2002 de plus de 4 ans.
 
@@ -3107,7 +3013,6 @@ En tout état de cause, l’augmentation de l’encours global de PEL qui s’é
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 101 -->
 
 Les dépenses de fonctionnement regroupent :
 
@@ -3142,7 +3047,6 @@ Par ailleurs, les frais de contrôle de la SGFGAS relatifs aux prêts convention
 La dépense au titre de 2014 s’élève à 1,5 M€, soit une baisse de 14 % par rapport à l’exécution 2013 et un taux de réalisation de 88 % par rapport à la LFI 2014. Le capital restant dû (CRD) global au 31 décembre 2013 qui sert de base de calcul à la prévision de dépense s’est avéré en ligne avec la réalisation (45,3 M€ contre 45,9 M€). Au même titre que les commissions de gestion, le décalage de six mois dans le règlement des bonifications d’intérêt explique que le calcul des bonifications repose sur des CRD intermédiaires distincts du CRD arrêté au 31 décembre 2013.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Épargne Programme n° 145 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3168,7 +3072,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Programme n° 145 Épargne 103 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -3221,7 +3124,6 @@ La méthodologie employée pour la LFI 2014 et le RAP 2013 a été reconduite :
 - Le programme 145 reçoit désormais un déversement en provenance du programme 309 « Entretien des bâtiments de l’État ».
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Épargne Programme n° 145 ANALYSE DES COÛTS PLR 2014 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -3255,7 +3157,6 @@ La quasi-totalité des charges calculées entrant dans la composition des coûts
 Annuellement, la variation de la provision pour primes des plans d’épargne logement est liée à la réglementation applicable et au comportement des épargnants. La provision s’établit à 1 763 M€ au 31 décembre 2014.
 
 <!-- p. 105 -->
-<!-- entete-page: PROGRAMME 168 -->
 
 # Majoration de rentes
 
@@ -3272,7 +3173,6 @@ Annuellement, la variation de la provision pour primes des plans d’épargne lo
 <!-- /sommaire -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3303,7 +3203,6 @@ L’élaboration d’objectifs pour ce programme n’apparaît pas pertinente ca
 - le dispositif est fermé et se borne à honorer les engagements légaux votés par le Parlement.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Majoration de rentes Programme n° 168 107 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3338,7 +3237,6 @@ L’élaboration d’objectifs pour ce programme n’apparaît pas pertinente ca
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Majoration de rentes Programme n° 168 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3365,7 +3263,6 @@ L’élaboration d’objectifs pour ce programme n’apparaît pas pertinente ca
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Majoration de rentes Programme n° 168 109 -->
 
 <!-- tableau id=p109-t237 pages=109 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3384,7 +3281,6 @@ L’élaboration d’objectifs pour ce programme n’apparaît pas pertinente ca
 (*) y.c. FDC et ADP
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Majoration de rentes Programme n° 168 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3405,7 +3301,6 @@ L’élaboration d’objectifs pour ce programme n’apparaît pas pertinente ca
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Majoration de rentes Programme n° 168 111 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3444,7 +3339,6 @@ Le programme a fait l’objet d’une annulation en loi de finances rectificativ
 La loi de finances rectificative n°2014-1655 du 29 décembre 2014 a ainsi permis d’annuler 1,99 M€ (AE=CP) sur le programme.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p112-t150 pages=112 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -3464,7 +3358,6 @@ La réserve de précaution du programme  d’un montant de 11,97 M€ (AE=CP) a 
 - Annulation du solde par LFR de fin d’année : 1,99 M€.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Majoration de rentes Programme n° 168 113 -->
 
 <!-- tableau id=p113-t161 pages=113 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3499,14 +3392,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution de ce programme s’effectuant en AE=CP, aucun reste à payer n’est à relever sur ce programme au 31/12/2014.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Majoration de rentes Programme n° 168 115 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3535,7 +3426,6 @@ Une demande d’information est faite systématiquement chaque année auprès de
 Les demandes de remboursement en 2014 ont émané de 31 sociétés d’assurance, de 10 mutuelles et concernent un nombre de crédirentiers bénéficiaires de l’ordre de 560 000 pour un âge moyen de 79 ans.
 
 <!-- p. 117 -->
-<!-- entete-page: PROGRAMME 336 -->
 
 # Dotation en capital du Mécanisme européen de stabilité
 
@@ -3553,7 +3443,6 @@ Les demandes de remboursement en 2014 ont émané de 31 sociétés d’assurance
 <!-- /sommaire -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3582,7 +3471,6 @@ Le MES repose sur un capital souscrit par les États membres de l’Union europ�
 [^8]: 8 Cette clé de contribution est fondée sur les contributions à la BCE, corrigée pendant 12 ans d’une compensation temporaire en faveur des pays dont le PIB par tête est inférieur à 75 % de la moyenne de l’UE (Estonie, Malte, Slovaquie, Slovénie et, depuis 2014, Lettonie). Cette correction s’appliquera également pendant une durée de 12 ans à compter de la date de son adhésion à tout nouveau membre du MES répondant au même critère.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2014 Dotation en capital du Mécanisme européen de stabilité RAPPORT ANNUEL DE PERFORMANCES Programme n° 336 119 -->
 
 Le MES dispose d’une capacité d’engagement d’environ 500 Md€.
 
@@ -3625,7 +3513,6 @@ Conformément à l’avis d’Eurostat en date du 7 avril 2011, l’impact budg�
 Enfin, la dette du MES, compte tenu de son importante capitalisation, n’est pas imputée aux États membres qui en sont actionnaires (seul le capital appelé a un impact sur la dette au sens de Maastricht).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### INTERVENTIONS DU MES
 
@@ -3652,7 +3539,6 @@ Les résultats de l’exercice d’évaluation complète des banques chypriotes 
 Les données d’exécution budgétaire suggèrent l’atteinte en 2014 d’un surplus primaire, la progression des recettes fiscales demeurant significativement supérieure à ce qui était envisagé au moment de la 4 e revue. Dans ce contexte, la cible de déficit primaire devrait être largement dépassée.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2014 Dotation en capital du Mécanisme européen de stabilité RAPPORT ANNUEL DE PERFORMANCES Programme n° 336 121 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3661,7 +3547,6 @@ Les données d’exécution budgétaire suggèrent l’atteinte en 2014 d’un s
 ### INDICATEUR 1.1 Taux de revues positives
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3694,7 +3579,6 @@ L’indicateur utilisé mesure, dans l’ensemble des États membres bénéficia
 Les trois missions de revue du programme chypriote qui ont eu lieu en 2014 se sont conclues positivement.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation en capital du Mécanisme européen de stabilité Programme n° 336 123 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3728,7 +3612,6 @@ Les trois missions de revue du programme chypriote qui ont eu lieu en 2014 se so
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3755,7 +3638,6 @@ Les trois missions de revue du programme chypriote qui ont eu lieu en 2014 se so
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation en capital du Mécanisme européen de stabilité Programme n° 336 125 -->
 
 <!-- tableau id=p125-t237 pages=125 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3773,7 +3655,6 @@ Les trois missions de revue du programme chypriote qui ont eu lieu en 2014 se so
 (*) y.c. FDC et ADP
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3804,7 +3685,6 @@ Les trois missions de revue du programme chypriote qui ont eu lieu en 2014 se so
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2014 Dotation en capital du Mécanisme européen de stabilité JUSTIFICATION AU PREMIER EURO Programme n° 336 127 -->
 
 <!-- tableau id=p127-t161 pages=127 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3840,14 +3720,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La souscription de la France aux parts libérées du capital autorisé du MES, d’un montant total de 16,3 Md€, a été versée en cinq tranches de 3,3 Md€ chacune. Les deux premières tranches ont été versées le 11 octobre 2012, la troisième tranche le 29 avril 2013, la quatrième le 31 octobre 2013 et la cinquième le 29 avril 2014. Les AE correspondant aux CP consommés en 2014 avaient été ouvertes en 2013.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2014 Dotation en capital du Mécanisme européen de stabilité JUSTIFICATION AU PREMIER EURO Programme n° 336 129 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3873,7 +3751,6 @@ La souscription de la France aux parts libérées du capital autorisé du MES, d
 La souscription de la France aux parts libérées du capital autorisé du MES, d’un montant total de 16,3 Md€, a été versée en cinq tranches de 3,3 Md€ chacune. Les deux premières tranches ont été versées le 11 octobre 2012, la troisième tranche le 29 avril 2013, la quatrième le 31 octobre 2013 et la cinquième le 29 avril 2014. Les AE correspondant aux CP consommés en 2014 avaient été ouvertes en 2013.
 
 <!-- p. 131 -->
-<!-- entete-page: PROGRAMME 338 -->
 
 # Augmentation de capital de la Banque européenne d'investissement
 
@@ -3890,7 +3767,6 @@ La souscription de la France aux parts libérées du capital autorisé du MES, d
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3907,7 +3783,6 @@ Cette augmentation porte le capital souscrit de la BEI de 232,39 Mds€ à 242,3
 La participation de chaque État souscripteur à cette augmentation de capital a été calculée selon la quote-part du capital déjà détenue. Elle s’est élevée à 1,617 Md€ pour la France, qui détenait 16,17 % du capital  de la BEI.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2014 Augmentation de capital de la Banque européenne d'investissement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 338 133 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3940,7 +3815,6 @@ La participation de chaque État souscripteur à cette augmentation de capital a
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3967,7 +3841,6 @@ La participation de chaque État souscripteur à cette augmentation de capital a
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2014 Augmentation de capital de la Banque européenne d'investissement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 338 135 -->
 
 <!-- tableau id=p135-t237 pages=135 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3987,7 +3860,6 @@ La participation de chaque État souscripteur à cette augmentation de capital a
 (*) y.c. FDC et ADP
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4017,7 +3889,6 @@ La participation de chaque État souscripteur à cette augmentation de capital a
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2014 Augmentation de capital de la Banque européenne d'investissement JUSTIFICATION AU PREMIER EURO Programme n° 338 137 -->
 
 <!-- tableau id=p137-t161 pages=137 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4052,14 +3923,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Sans objet puisque le programme n'a pas été doté en 2014, l'augmentation de capital de la BEI ayant été effectuée en 2013.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2014 Augmentation de capital de la Banque européenne d'investissement JUSTIFICATION AU PREMIER EURO Programme n° 338 139 -->
 
 ### JUSTIFICATION PAR ACTION
 

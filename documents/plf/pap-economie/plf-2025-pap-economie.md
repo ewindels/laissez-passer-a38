@@ -162,7 +162,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Économie
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -183,7 +182,6 @@ Bpifrance Assurance Export bénéficie également de crédits sur le programme 1
 2/ Le programme « Statistiques et études économiques » (programme 220) couvre les activités de l’Institut national de la statistique et des études économiques (Insee). Afin d’éclairer le débat économique et social, l’Insee collecte, produit, analyse et diffuse des informations socio-économiques : recensement de la population, enquêtes auprès des ménages et des entreprises. Il produit des études et des données nécessaires à l’analyse des situations macroéconomique, démographique et sociale, françaises ou européennes, qui permettent d’éclairer les acteurs du débat public. L’Insee coordonne également les travaux des services statistiques ministériels et contribue, en lien avec Eurostat et avec ses homologues de l’Union européenne, à la production de statistiques européennes harmonisées. L’Insee est enfin chargée de la tenue de registres nécessaires à la vie économique, sociale et démocratique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 3/ Le programme 305 « Stratégies économiques » porte les moyens, en France et à l’étranger, de la direction générale du Trésor (DG Trésor) ainsi que les crédits de plusieurs opérateurs et les subventions versées à la Banque de France et aux instituts d’émission ultramarins au titre des prestations qu’ils effectuent pour le compte de l’État. Le programme 305 concourt à la conception et à la mise en œuvre des politiques économique et financière de la nation en favorisant une croissance durable et équilibrée – y compris à l’international – de l’économie française, le plein emploi et le redressement de la trajectoire des finances publiques. Le programme finance aussi le traitement adapté des situations de surendettement via les moyens alloués à la Banque de France, chargée de cette mission pour le compte de l’État. Enfin, le programme 305 assure la gestion des moyens et des personnels de l’Agence des participations de l’État (APE) et de l’Économie sociale, solidaire et responsable (ESSR).
 
@@ -204,7 +202,6 @@ Afin d’accélérer le verdissement du tissu industriel français, le ministèr
 ##### 3/ La poursuite de l’appui à la transformation de l’économie
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 Le Plan France Très Haut Débit (programme 343) poursuivra en 2025 les engagements prévus au titre de l’appel à projets « Raccordements complexes » et des décaissements de crédits au rythme de l’avancée des travaux de déploiement des réseaux d’initiative publique (RIP) par les collectivités territoriales. La poursuite du dispositif des conseillers numériques sera financée en 2025 par le programme 343 pour accompagner les Français dans leurs usages quotidiens du numérique. L’année 2025 sera également marquée par la poursuite du dispositif « Accélération et sécurisation du déploiement généralisé de la fibre optique à l’horizon 2025 », porté jusque-là par le programme 364 de la mission relance. Dans le cadre de la politique de généralisation de la fibre optique, particulièrement dans les territoires les plus isolés, ces moyens permettront de soutenir des projets portés par les collectivités dans les zones d’initiative publique dont l’ambition était inférieure à 100 % du FttH (fibre optique jusqu’au domicile). La mise en œuvre d’un filtre cybersécurité dit « anti-arnaque » visant à protéger les français sera poursuivie, limitant la capacité des cybercriminels à exploiter facilement l’utilisation de sites malveillants (vecteurs habituels de diffusion d’une cyberattaque) et en perturbant leurs modèles d’affaires.
 
@@ -225,7 +222,6 @@ Prenant la mesure des crises – sanitaire, géopolitique, inflationniste – qu
 Cet nouvel objectif permet de mesurer concrètement et sur le terrain la dynamique de réindustrialisation en France.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 L’indicateur mesure le nombre net d’ouvertures de sites industriels (entreprises de plus de 20 salariés). Il inclut les augmentations et réductions significatives d’activités industrielles sur un site existant, lorsque l’impact de celles-ci pour le territoire est de fait assimilable à l’ouverture ou la fermeture d’un nouveau site.
 
@@ -260,7 +256,6 @@ Le second indicateur vise à évaluer l’efficacité des dispositifs de soutien
 Ces interventions ont vocation à combler les défaillances du marché qui peuvent exister dans certains cas, notamment pour le financement des TPE, PME ou ETI, sans pour autant se substituer à l’intervention des acteurs privés. Les indicateurs de performance doivent permettre d’apprécier si les soutiens financiers apportés par Bpifrance sont ciblés sur les entreprises dont la croissance est limitée par leur capacité de financement. Ils illustrent la capacité de Bpifrance à être un facteur de croissance pour les entreprises financées et de succès pour leurs projets.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Indicateur 2.1 : Écart de prix moyen de l’électricité pour les entreprises les plus consommatrices d’électricité entre la France et des pays tiers (P134)
 
@@ -294,7 +289,6 @@ La cible proposée en 2025 correspond au maintien d’un différentiel de prix c
 Si les difficultés d’exploitation du parc nucléaire devraient être complètement résorbées à compter de 2025[1], à plus long terme, le déploiement des énergies renouvelables dans chacun des pays et les aboutissements de la réforme du marché européen de l’électricité rendent incertains les niveaux de prix atteignables pour ces consommateurs. Compte tenu des incertitudes pesant sur l’évolution des prix français et allemands, les cibles proposées restent stables à compter de 2025.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 [1] EDF ayant annoncé une cible de production de 315-345 TWh en 2024 et 335-265 TWh en 2025 (vs. 320 TWh en 2022 et 279 TWh en 2023).
 
@@ -329,7 +323,6 @@ Le résultat 2023 indique que le taux de croissance à deux ans des entreprises 
 La cible fixée pour 2025 et au-delà correspond à une stabilité de l’indicateur d’impact. L’évolution de cet indicateur est soumise à de nombreuses inconnues indépendantes de l’action de Bpifrance. Ces aléas incluent notamment le comportement de la demande de financement émanant des entreprises sur les différents segments de marché couverts par la garantie, cette demande étant susceptible de varier en fonction de la conjoncture économique. D’autre part, le recours ou non à la garantie pour servir cette demande dépend du comportement des banques partenaires (politique commerciale, stratégie de gestion du risque, perception de ce niveau de risque en lien avec la conjoncture économique, etc.). Enfin, les performances des entreprises bénéficiaires ainsi que celles du contrefactuel dépendent également de nombreux facteurs indépendants de l’action de Bpifrance, et notamment de l’évolution de la conjoncture économique.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -386,10 +379,8 @@ La cible fixée pour 2025 et au-delà correspond à une stabilité de l’indica
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -467,7 +458,6 @@ La cible fixée pour 2025 et au-delà correspond à une stabilité de l’indica
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -499,7 +489,6 @@ La cible fixée pour 2025 et au-delà correspond à une stabilité de l’indica
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -521,7 +510,6 @@ La cible fixée pour 2025 et au-delà correspond à une stabilité de l’indica
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -550,7 +538,6 @@ Le contexte économique conduit à poursuivre le soutien aux dispositifs suivant
 Les chambres de commerce et d’industrie (CCI) et chambres des métiers de l’artisanat (CMA), continueront de contribuer au développement économique, à l’attractivité des territoires et au soutien des entreprises, tout en poursuivant la transformation initiée en 2018-2022 et en engageant une revue de leurs missions d’accompagnement.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 Enfin, le déploiement du filtre cybersécurité dit « anti-arnaque » se poursuivra afin de protéger les français, en limitant la capacité des cybercriminels à exploiter facilement l’utilisation de sites malveillants et en perturbant leurs modèles d’affaires.
 
@@ -575,7 +562,6 @@ L’action de la direction générale de la concurrence, de la consommation et d
 La DGCCRF continuera en 2025 d’être mobilisée sur les problématiques de relations commerciales. Plus largement, ses actions en matière de loyauté des transactions concourront à limiter le poids du contexte économique sur les consommateurs les plus exposés. La protection du consommateur sur internet se traduira notamment par le renforcement des contrôles des pratiques commerciales des influenceurs, des sites de livraison directe (drop shipping), de mode éphémère (fast fashion) ou de produits présentant un danger. Plus généralement, la DGCCRF poursuivra son action en faveur de la régulation du commerce sur internet et sur les applications digitales afin d’assurer une protection toujours plus élevée, notamment dans le cadre de la règlementation européenne des Digital Service Act (DSA) et Digital Markets Act (DMA).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 La DGCCRF accompagnera les politiques publiques de soutien à la transition écologique et l’évolution des mouvements de consommation, à travers notamment le contrôle des allégations environnementales des produits, les pratiques en matière de rénovation énergétique, de vente des biens d’occasions ou encore d’agriculture biologique.
 
@@ -618,7 +604,6 @@ Prenant la mesure des crises qui se sont succédées, l’Autorité de la concur
 ##### INDICATEUR 4.1 : Évolution des recettes issues du tourisme
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -643,7 +628,6 @@ Le premier indicateur mesure la compétitivité-prix des industries électro-int
 (du point de vue du citoyen)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p024-t124 pages=24 -->
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -675,7 +659,6 @@ Si les difficultés d’exploitation du parc nucléaire devraient être complèt
 [^2]: [2] Le mode de calcul de l’indicateur a été modifié à des fins d’interprétation (pour diviser par le prix du pays de comparaison plutôt que par le prix en France, comme c’était le cas dans le PAP 2023).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 [1] EDF ayant annoncé une cible de production de 315-345 TWh en 2024 et 335-265 TWh en 2025 (vs. 320 TWh en 2022 et 279 TWh en 2023).
 
@@ -712,7 +695,6 @@ Interprétation : Le résultat 2023 indique que le taux de croissance à deux an
 L’indicateur de valeur ajoutée (VA) mesure l’impact économique de la garantie sur la croissance de la VA entre N-1 et N+2, N étant l’année du soutien. Le périmètre de cet indicateur couvre l’ensemble des fonds (développement, transmission, trésorerie) à l’exclusion du fonds « création » (l’analyse d’impact tient compte de la dynamique de la trajectoire économique des entreprises soutenues et de leur contrefactuel avant le soutien, ce qui ne permet pas d’inclure les entreprises en création par construction). La cible fixée pour 2025 et au-delà correspond à une stabilité de l’indicateur d’impact. L’évolution de cet indicateur est soumise à de nombreuses inconnues indépendantes de l’action de Bpifrance. Ces aléas incluent, d’une part, le comportement de la demande de financement émanant des entreprises sur les différents segments de marché couverts par la garantie, cette demande étant susceptible de varier en fonction de la conjoncture économique. D’autre part, le recours ou non à la garantie pour servir cette demande dépend du comportement des banques partenaires (politique commerciale, stratégie de gestion du risque, perception de ce niveau de risque en lien avec la conjoncture économique, etc.). Enfin, les performances des entreprises bénéficiaires ainsi que celles du contrefactuel dépendent également de nombreux facteurs indépendants de l’action de Bpifrance, et notamment de l’évolution de la conjoncture économique.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -751,7 +733,6 @@ L’objectif de cet indicateur est de démontrer que l’action de Bpifrance s�
 La cible fixée pour 2025 et au-delà correspond à une stabilité de l’indicateur d’impact. L’évolution de cet indicateur est soumise à de nombreuses inconnues indépendantes de l’action de Bpifrance. Ces aléas incluent notamment le comportement de la demande de financement émanant des entreprises sur les différents segments de marché couverts par la garantie, cette demande étant susceptible de varier en fonction de la conjoncture économique. D’autre part, le recours ou non à la garantie pour servir cette demande dépend du comportement des banques partenaires (politique commerciale, stratégie de gestion du risque, perception de ce niveau de risque en lien avec la conjoncture économique, etc.). Enfin, les performances des entreprises bénéficiaires ainsi que celles du contrefactuel dépendent également de nombreux facteurs indépendants de l’action de Bpifrance, et notamment de l’évolution de la conjoncture économique.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 #### INDICATEUR
 
@@ -789,7 +770,6 @@ Pour une année de référence N donnée, relativement aux deux indicateurs init
 Le résultat 2023 indique que chaque euro de fonds publics mobilisé en 2022 a permis de couvrir 15,10 € de risques via la garantie, correspondant à un total de 27,18 € de prêts octroyés par les partenaires bancaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 La cible fixée pour 2025 et au-delà correspond à une stabilité de l’indicateur d’impact. Comme pour l’indicateur précédent, l’évolution future de cet indicateur est soumise à de nombreuses inconnues, indépendantes de l’action de Bpifrance.
 
@@ -828,7 +808,6 @@ Cet indicateur permet d’évaluer l’effet de levier de la subvention publique
 Les cibles de cet indicateur sont établies, au numérateur, à partir des hypothèses de chiffre d’affaires additionnel cumulé à l’export réalisé par les entreprises projetées par la Team France Export, prévues dans le contrat d’objectifs et de moyens 2023-2026, soit 4,5 Md€ en 2025 et 6 Md€ en 2026, et ajustées en fonction du résultat obtenu en 2023 (3,3 Md€ de chiffre d’affaires additionnel à l’export) et, au dénominateur, du montant de subventions versées à l’opérateur, soit 98,3 M€ en 2025.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 #### OBJECTIF 3 – Assurer le fonctionnement loyal et sécurisé des marchés
 
@@ -861,7 +840,6 @@ L’indicateur est le taux de suite opérationnelle des enquêtes confiées aux 
 Source des données : système d’information de la DGCCRF
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -898,7 +876,6 @@ L’objectif est de mesurer l’attractivité de la destination France auprès d
 Cet indicateur permet donc de mesurer l’efficacité des politiques publiques menées en matière de tourisme.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 #### INDICATEUR
 
@@ -925,7 +902,6 @@ Périmètre : touristes étrangers en France.
 Les recettes issues du tourisme international démontrent la bonne santé économique du secteur, préservé par les dispositifs de soutien mis en œuvre pendant la crise, et le retour des touristes étrangers, en particulier des clientèles de proximité et américaine. Un dynamisme des recettes est attendu à la suite des Jeux Olympiques et Paralympiques de 2024 dont les retombées économiques devraient être connues en 2025. En point de référence, lors des « années normales », le taux de croissance des recettes du tourisme international est de l’ordre de 2 %. Aussi, sur cette base et dans l’attente de la consolidation des données, la prévision de 62,5 Md€ inscrite en cible pour 2024 a été revue à la hausse à 64,97 Md€. De 2025 à 2027, un taux de croissance annuel de 2 % parait crédible.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -982,7 +958,6 @@ Les recettes issues du tourisme international démontrent la bonne santé écono
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t346 pages=33 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1016,7 +991,6 @@ Les recettes issues du tourisme international démontrent la bonne santé écono
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t152 pages=34 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1058,7 +1032,6 @@ Les recettes issues du tourisme international démontrent la bonne santé écono
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t152 pages=35 -->
 - **Titre** : TAXES AFFECTEES PLAFONNEES
@@ -1090,7 +1063,6 @@ Les recettes issues du tourisme international démontrent la bonne santé écono
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1179,7 +1151,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t609 pages=42 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -1192,7 +1163,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t151 pages=43 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (2)
@@ -1239,7 +1209,6 @@ Les chiffres figurant dans cette présentation sont issus du tome II « Dépense
 Quatre dépenses fiscales du programme 134 soutiennent le secteur du tourisme et de la restauration.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 Les trois principales dépenses fiscales relatives au soutien du tourisme, hors restauration, sont :
 
@@ -1268,7 +1237,6 @@ Avant 2009, la restauration à emporter bénéficiait d’un taux de TVA à 5,5 
 [4] Un second taux réduit de 7 % a été créé par la LFR n° 2011-1978 du 28 décembre 2011, en plus du taux réduit de 5,5 %.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t127 pages=45 -->
 - **Titre** : Tableau° 2 : Mesures de soutien à la restauration et le tourisme (en M€)
@@ -1303,7 +1271,6 @@ Les entreprises qui consomment plus de 0.22 kWh d’électricité pour chaque eu
 Le marché européen de l’électricité prévoit le financement des missions de service public liées à l’électricité (développement du renouvelable, alimentation des zones isolées) par des accises sur la consommation d’électricité, portées en France à 22,5 €/MWh depuis 2016. L’accès régulé à l’électricité nucléaire historique (« ARENH », défini aux articles R. 336-1 et suivants du code de l’énergie) permet aux fournisseurs alternatifs d’accéder, à un prix régulé jusqu’au 31 décembre 2025, à l’électricité produite par les centrales nucléaires historiques d’EDF. Le prix de l’électricité correspondant (42 €/MWh) donne une référence de prix pour les industriels gros consommateurs d’électricité. Le prix le plus récent est de 46,2 €/MWh[1]. Une accise de 22,5 €/MWh représente donc la moitié de ce prix. En prévision de la fin de l’ARENH au 31 décembre 2025, le Gouvernement a conclu un accord avec EDF le 14 novembre 2023. Cet accord vise à garantir l’accès à une électricité compétitive pour les consommateurs français tout en permettant à EDF de financer les investissements nécessaires dans le système électrique français. Il comprend la mise en place d’une nouvelle régulation économique du nucléaire existant et le développement d’une politique commerciale avec des offres de moyen et de long termes. La mise en œuvre effective de cet accord, s’agissant tant de la nouvelle régulation que des différents outils de politique commerciale (contrats d’allocation de production nucléaire (CAPN), contrats de moyen terme, offre commerciale pour les industriels électrosensibles, phase 2 d’Exeltium) est indispensable pour assurer la compétitivité de l’industrie notamment lourde qui joue un rôle clé pour conforter les filières aval et la production en France.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 Afin de soutenir la compétitivité des entreprises électro-intensives, ces dernières bénéficient de dispositifs de réductions d’accises sur l’électricité au travers d’exemptions ou de réductions de l’accise, conformément aux dispositions de la directive 2003/96/CE précitée.
 
@@ -1334,7 +1301,6 @@ Quatorze dépenses fiscales visent à orienter l’épargne vers le financement 
 - huit mesures générales favorisent l’investissement des ménages dans les fonds propres des entreprises et fonds communs de placements à risques (FCPR) sous la forme d’exonérations d’impôts sur le revenu sur les plus-values et les revenus de placements. Plusieurs constats sont à l’origine de ces mesures : l’insuffisance des fonds propres des entreprises françaises par rapport à leurs principaux concurrents (20 % des PME seraient sous-capitalisées[1]), nuisant au financement des investissements de long terme ; le faible niveau d’investissement en actions ou titres assimilés de l’épargne financière des ménages (38,5 % du patrimoine financier des ménages est investi en produits de fonds propres en 2023[2]), reflet d’un faible niveau de culture financière des ménages ainsi que d’une offre de solutions d’épargne dominée par les produits liquides et garantis limitant les possibilités d’investissements à long-terme ; la nécessité de répondre aux besoins massifs de financement de long-terme en mettant en place des incitations à l’épargne en actions par rapport à des placements plus sûrs comme l’épargne réglementée [3].
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 Ces mesures doivent s’apprécier dans leur contexte, et notamment par rapport (1) à des niveaux réduits de fiscalité du capital à l’international, (2) aux régimes fiscaux avantageux de placements alternatifs à l’investissement en actions comme l’épargne réglementée, et (3) de l’évolution de la fiscalité de l’épargne depuis 2018 avec la création du prélèvement forfaitaire unique au taux de 30 % applicable aux revenus du capital.
 
@@ -1370,7 +1336,6 @@ Les FIP et FCPI constituent une part réduite de l’activité du capital dével
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 Lecture  : Epsilon : estimation inférieure à 500 000 € des non-recettes liées à la mesure.
 
@@ -1409,7 +1374,6 @@ Les principales dépenses sont :
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 Lecture : Epsilon : estimation inférieure à 500 000 € des non-recettes liées à la mesure. [1] Cette dépense fiscale figure à titre subsidiaire dans le PAP du programme 134 : elle est rattachée principalement au PAP du programme 103 « Accompagnement des mutations économiques et développement de l’emploi » de la mission Travail et Emploi.
 
@@ -1428,7 +1392,6 @@ Les allègements fiscaux en faveur des impatriés visent à attirer les cadres e
 ##### Tableau n° 5 : Régime fiscal en faveur des impatriés (en M€)
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t113 pages=50 -->
 | N° | Libellé | Fiabilité du chiffrage | Réalisé 2023 | Prévu 2024 | Prévu 2025 |
@@ -1471,7 +1434,6 @@ Réalisé
 2024 Prévu 2025
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t128 pages=51-52 -->
 - **Titre** : Politique publique : Régime des sociétés d’investissement immobilier cotées
@@ -1513,7 +1475,6 @@ Réalisé
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 Lecture  : Epsilon : estimation inférieure à 500 000 € des non-recettes liées à la mesure.
 
@@ -1550,7 +1511,6 @@ Enfin, six mesures d’ordre conjoncturel ont encore une incidence budgétaire a
 - deux mesures relatives à la transmission d’entreprise : l’exonération des bénéfices réalisés au cours des 24 mois suivant leur création, par les sociétés créées entre le 1er juillet 2007 et le 31 décembre 2021 pour reprendre une entreprise ou des établissements industriels en difficulté et le crédit d’impôt pour le rachat des entreprises par les salariés ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 - le crédit d’impôt de compétitivité et d’emploi (CICE) transformé en baisse de charges qui ne persistera qu’à Mayotte (1 012 M€ prévus en 2023 et une prévision de coût de 120 M€ en 2024 et 29 M€ en 2025).
 
@@ -1559,7 +1519,6 @@ A titre informatif, il est signalé sur la dépense relative à l’exonération
 [^1]: [1] Cette présentation intègre dans les mesures éteintes celles qui ont été supprimées par la loi de finances pour 2024
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1586,7 +1545,6 @@ Les crédits de titre 2 du programme 134 s’élèvent à 414,06 M€ en AE et C
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t136 pages=55 -->
 - **Titre** : TRANSFERTS EN CREDITS
@@ -1635,7 +1593,6 @@ Le transferts de crédits hors titre 2 correspond au transfert sortant de 10 469
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 Pour 2025, le plafond d’emplois du programme s’élève à 4 587 ETPT, dont 14,2 % d’agents de catégorie A+, 66,6 % d’agents de catégorie A, 16,5 % d’agents de catégorie B et 2,7 % d’agents de catégorie C.
 
@@ -1680,7 +1637,6 @@ Au total, 664 sorties sont prévues, dont 172 départs à la retraite et 124 au 
 Les dates moyennes de sortie sont estimées comme intervenant au mois de juin pour l’ensemble des agents.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t142 pages=57 -->
 - **Titre** : Les hypothèses d’entrées
@@ -1734,7 +1690,6 @@ La rubrique « Autres » porte sur les effectifs suivants :
 - 21 ETP élèves-ingénieurs de l’école des Mines de Douai.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 La ligne « Opérateurs » retrace les effectifs du programme en poste au sein de l’opérateur Atout France.
 
@@ -1777,7 +1732,6 @@ La répartition par action du plafond d’emplois est détaillée ci-après :
 Le recensement correspond au nombre d’apprentis relevant du T2 pour le programme 134 au titre des recrutements pour l’année scolaire 2024-2025.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t136 pages=59 -->
 - **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1834,7 +1788,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 (en millions d'euros)
 
@@ -1882,7 +1835,6 @@ Les tableaux ci-dessus font état des estimations des coûts moyens d’entrées
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 Les mesures catégorielles s’élèvent à 0,88 M€ au titre de l’année 2025. Elles tiennent comptent des effets de l’extension en année pleine (EAP) des mesures mises en œuvre en 2024 (0,29 M€) et de mesures nouvelles (0,59 M€).
 
@@ -1899,7 +1851,6 @@ Les mesures nouvelles statutaires prévues en 2025 sont les suivantes :
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc) est portée par le Secrétariat général des ministères économiques et financiers : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1945,7 +1896,6 @@ La majorité des engagements non couverts au 31 décembre 2024 concerne :
 - des engagements restant à couvrir principalement liés aux calendriers des projets informatiques (CCED, ARCEP, DGCCRF).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ### Justification par action
 
@@ -1985,7 +1935,6 @@ Ces crédits correspondent à la dotation versée à l’Agence nationale des fr
 - la planification du spectre hertzien et la participation aux négociations internationales ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 - la gestion des fréquences (tenue des bases de données, accord sur l’implantation des émetteurs et délivrance d’une partie des autorisations et de certificats radio, ordonnancement des redevances au profit du budget général) ;
 
@@ -2014,7 +1963,6 @@ Aide au transport de presse (38,5 M€ en AE et en CP) Les sujétions particuli�
 La loi du 20 mai 2005 a désigné La Poste comme prestataire chargé de la mission de service universel postal. La loi du 9 février 2010 a confirmé l’attribution de cette mission à La Poste, pour une durée de quinze ans à compter du 1er janvier 2011. Malgré les gains de performance de La Poste et les hausses tarifaires autorisées par l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep), la baisse continue des volumes du service universel rend cette mission de service public fortement déficitaire. Afin d’accompagner la mutation de ce service, garantir sa pérennité et son caractère abordable, l’État verse à La Poste depuis 2022 une dotation budgétaire annuelle. La dotation est versée pour compenser les surcoûts supportés par La Poste au titre de l’année N-1.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 Commissariat aux communications électroniques de défense (28,22 M€ en AE et 27,92 M€ en CP)
 
@@ -2047,7 +1995,6 @@ Actions en faveur du numérique et des télécoms (5,5 M€ en AE et CP) Ces cr�
 L’action 7 - « Développement international des entreprises et attractivité du territoire » a pour objectifs :
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 - l’information et le soutien des entreprises françaises, notamment les petites et moyennes entreprises (PME) et les entreprises de taille intermédiaire (ETI), afin de favoriser leur internationalisation et leur développement sur les marchés extérieurs ;
 
@@ -2082,7 +2029,6 @@ Les flux financiers liés aux garanties octroyées sont, pour leur part, retrac�
 Évènements contribuant au développement de l’économie française à l’international et à l’attractivité de la France (0,71 M€ en AE et en CP)
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 Cette dotation permet de financer la participation du ministère à l’organisation d’évènements en faveur du développement à l’international des entreprises françaises et de l’attractivité du territoire, comme le sommet Choose France.
 
@@ -2115,7 +2061,6 @@ L’action 08 a pour finalité d’éclairer les décideurs publics au moyen d�
 La dotation de 89 409 € finance la contribution du CGE au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) et la quote-part (40 000 €) du CGE à l’étude intitulée « baromètre du numérique », enquête sur la diffusion des outils numériques et l’évolution de leurs usages faisant l’objet d’un marché annuel lancé avec l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,9 %)
 
@@ -2154,7 +2099,6 @@ Les dépenses relatives à l’acquisition des connaissances incluent :
 - des formations permettant d’acquérir et de développer les nouvelles compétences nécessaires à la mise en œuvre de missions en forte et rapide évolution : langages de programmation pour l’analyse de données, outils cartographiques, expertise en réseaux et technologies de nouvelles générations, compétences rares en matière de SI et données, gestion de projets complexes, développement des soft skills ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 - l’acquisition d’information professionnelle.
 
@@ -2171,7 +2115,6 @@ Dépenses pour immobilisations incorporelles (0,2 M€ en AE et CP) Ces dépense
 Dépenses de prêts et avances (0,02 M€ en AE et CP) Ces dépenses d’opérations financières correspondent à l’indexation du dépôt de garantie sur l’indice des loyers des activités tertiaires (ILAT).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (1,0 %)
 
@@ -2206,7 +2149,6 @@ Elles incluent des dépenses de documentation (abonnements papier et électroniq
 Dépenses d’informatique et de téléphonie (0,7 M€ en AE et en CP) Elles regroupent l’achat et la maintenance des applications, des matériels, des logiciels et les dépenses de téléphonie (abonnements, maintenance, logiciels).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 Dépenses liées aux déplacements (0,3 M€ en AE et en CP)
 
@@ -2249,7 +2191,6 @@ Les dépenses de fonctionnement recouvrent les dotations suivantes :
 Ces crédits contribuent à renforcer la capacité d’expertise de l’administration ; ils permettent de financer des études évaluatives ou prospectives, sectorielles ou structurelles, conjoncturelles ou thématiques relatives aux enjeux économiques dans le contexte international actuel. Sont également réalisées des analyses ou des expertises technico-économiques.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 Ces crédits financent également l’abonnement à des bases de données économétriques.
 
@@ -2278,7 +2219,6 @@ Atout France est, depuis mai 2009, l’agence de développement touristique de l
 L’opérateur et son budget sont présentés en détail dans le volet « Opérateurs ».
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -2301,7 +2241,6 @@ Normalisation et contrôle (2 M€ en AE et en CP)
 La normalisation constitue un facteur important de compétitivité pour les entreprises. Par l’homogénéisation des spécifications des produits et services, elle leur permet l’accès à l’ensemble des marchés mondiaux. Elle constitue également un moyen d’accroître fortement l’impact économique d’une innovation ou d’un titre de propriété industrielle.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 Les pouvoirs publics interviennent en matière de normalisation :
 
@@ -2342,7 +2281,6 @@ L’activité de la direction générale de la concurrence, de la consommation e
 Les contrôles de la DGCCRF, mis en œuvre par les directions départementales chargées de la protection des populations et par le service national des enquêtes (SNE), couvrent tous les champs de la consommation (produits alimentaires et non-alimentaires, services) et tous les stades de l’activité économique (production, importation, gros, distribution, commerce électronique). Ils évoluent avec les nouveaux modes de consommation (commerce numérique, influenceurs, etc.).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 - les règles de sécurité relatives à des produits non alimentaires, ou à des prestations de service nécessitant des précautions particulières
 
@@ -2365,7 +2303,6 @@ En 2025, la DGCCRF financera le relogement de son école à Montpellier, sous la
 L’action 24 porte des dépenses d’intervention en faveur de l’Institut national de la consommation (INC), des associations de défense des consommateurs, du Centre européen des consommateurs France et du Centre de recherche pour l’étude et l’observation des conditions de vie (CREDOC).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,2 %)
 
@@ -2389,7 +2326,6 @@ Ces crédits sont dédiés aux condamnations pécuniaires de l’État (article 
 Ces crédits sont provisionnés afin de s’acquitter des condamnations pécuniaires de l’État (montant en principal) prononcées par les juridictions. Les dépenses de cette catégorie représentent environ 98 % des paiements effectuées au titre des contentieux du fonds de solidarité et de ses dispositifs liés.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2427,7 +2363,6 @@ Ces crédits sont provisionnés afin de s’acquitter des condamnations pécunia
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t151 pages=78 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -2453,7 +2388,6 @@ Le schéma d’emplois des opérateurs s’élève à -42 ETP et se décompose a
 - -10 ETP en 2025 pour Business France.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ## Opérateurs
 
@@ -2482,7 +2416,6 @@ Depuis sa création, ses compétences se sont progressivement accrues pour inclu
 Enfin, la loi n° 2022-300 du 2 mars 2022 visant à renforcer le contrôle parental sur les moyens d’accès à internet a donné une compétence supplémentaire à l’ANFR, qui est chargée depuis l’année 2024, de contrôler que les équipements terminaux d’accès à internet non professionnels comportent bien un dispositif de contrôle parental présentant les fonctionnalités minimales et les caractéristiques techniques fixées par voie réglementaire.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 Au travers de ses missions, l’ANFR joue un rôle essentiel dans le déploiement des technologies radios en France. Par exemple, pour ce qui concerne la 5G, elle poursuit l’action d’harmonisation des fréquences 5G au niveau européen et international et les réaménagements nécessaires à la mise à disposition des fréquences, via la mise en œuvre du Fonds de réaménagement du spectre (FRS). Comme elle assure également le contrôle de l’exposition du public aux ondes, elle a adapté ses moyens et développé son expertise pour renforcer son action à la fois sur les mesures de champs électromagnétiques et de contrôle du débit d’absorption spécifique (DAS) des terminaux et contribuer à l’acceptabilité de cette nouvelle technologie. Elle met aussi en application un programme renforcé des mesures de champs sur le territoire. Afin d’assurer l’information du public, l’ANFR continue de mener des études techniques pour évaluer l’impact du déploiement de cette nouvelle technologie sur le niveau d’exposition aux ondes généré par les antennes ou les terminaux mobiles. Elle poursuit également les actions de concertation, dans le cadre du comité national de dialogue mis en place fin 2018, pour accompagner les déploiements en toute transparence. Gouvernance et pilotage stratégique
 
@@ -2501,7 +2434,6 @@ Dans la mesure où le COP 2021-2024 s’achève fin 2024, un bilan est attendu f
 L’ANFR assurera l’ensemble de ses missions de manière adaptée à la croissance des usages des fréquences et poursuivra le développement de ses missions de surveillance de marchés en mettant en œuvre le contrôle des équipements mentionnés dans la loi n° 2022-300 du 2 mars 2022 visant à renforcer le contrôle parental sur les moyens d’accès à internet. Sur la base du décret d’application n° 2023-588 du 11 juillet 2023, elle contrôlera que les équipements terminaux d’accès à internet (non professionnels) comportent un dispositif de contrôle parental par défaut dont l’activation sera proposée lors de la première mise en service. Cette obligation est effective depuis le 13 juillet 2024 et son contrôle fera l’objet d’une montée en puissance progressive, que ce soit en nombre de contrôles et en effectifs mobilisés.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t151 pages=81 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2544,7 +2476,6 @@ Le montant de la subvention pour charges de service public pour 2025 est diminu�
 (1) LFI et LFR le cas échéant Emplois rémunérés par l’opérateur : En PLF pour 2025, le plafond d’emplois de l’opérateur est diminué de 59 ETPT par rapport à la LFI 2024, correspondant aux recrutements de personnels temporaires qui étaient prévus au titre des JOP sur 2024. Ces emplois cesseront avant la fin 2024. Son schéma d’emplois est de 0 ETP en 2025.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Atout-France
 
@@ -2565,7 +2496,6 @@ Enfin, le rôle de l’opérateur en matière de qualité contribuera en 2025 à
 Atout France est un GIE ; le choix de cette forme juridique s’explique par la volonté de favoriser les cofinancements de tous les acteurs du tourisme, c’est-à-dire près de 1 200 acteurs du tourisme, à la fois publics et privés, entièrement mobilisés autour d’une feuille de route ambitieuse d’attractivité du territoire et de transformation du tourisme français.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 Atout France dispose d’un contrat d’objectifs et de performance, qui est arrivé à échéance à la fin de l’année 2023. Il a fait l’objet d’un avenant pour que sa durée coïncide avec celle de la mise en œuvre du Plan Destination France (PDF), fin 2024.
 
@@ -2599,7 +2529,6 @@ Atout France travaille actuellement à une proposition de COP pour la période 2
 Le niveau de la subvention pour charges de service public (SCSP) en 2025 est inférieur de 3,8 M€ à la loi de finances initiale pour 2024. Cette diminution s’inscrit dans le cadre d’une redéfinition des priorités assignées au groupement et de la mise en œuvre du schéma d’emplois négatif en 2025.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2636,7 +2565,6 @@ Business France est l’établissement public, chargé depuis le 1er janvier 201
 Business France a été placée au cœur de la réforme de l’internationalisation de l’économie française déployée à partir de 2018 afin de rationaliser et simplifier les dispositifs d’accompagnement des entreprises à l’international et de prospection des projets d’investissements étrangers, tout en dégageant des économies. Cette réforme, pilotée par Business France, s’est accompagnée d’une réorganisation de ses activités à la fois sur le territoire français et à l’étranger, du déploiement de nouveaux outils numériques et d’une collaboration et mutualisation accrues avec les divers acteurs compétents en matière d’internationalisation des entreprises au sein de la « Team France Export » et de la « Team France Invest ». Un contrat d’objectifs a été conclu entre Business France et les autorités de tutelle pour la période 2023-2026 ; il définit les priorités, notamment sectorielles, pour l’activité de l’agence et est orienté vers la maîtrise des dépenses, en particulier de fonctionnement et de masse salariale.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 En 2023, Business France a bénéficié d’une hausse de sa subvention pour charges de service public (SCSP) issue du programme 134 (+16 M€) pour atteindre 100,7 M€. Ce montant a été reconduit en 2024 ; il a permis la rénovation de l’offre de service et la modernisation de l’agence, notamment en matière de cybersécurité.
 
@@ -2679,7 +2607,6 @@ Deux subventions pour charges de service public sont versées annuellement à l�
 - au titre du programme 112 « Impulsion et coordination de la politique d’aménagement du territoire » : 3,8 M€ en AE et en CP. Par ailleurs, une subvention de 3,7 M€ est versée en 2025 depuis le programme 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture ».
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2723,7 +2650,6 @@ Le COP se décline ainsi selon trois axes stratégiques : Axe 1  : renforcer la 
 Axe 2 : accroître la promotion de la propriété intellectuelle et l’influence internationale, qui comprend deux objectifs :
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 - promouvoir l’intérêt de la propriété intellectuelle pour dynamiser l’économie française ;
 
@@ -2772,7 +2698,6 @@ Il perçoit toutefois d’autres financements publics, dont :
 Ces financements publics sont estimés à 3 649 105 € pour 2024 (BI 2024).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2798,7 +2723,6 @@ Ces financements publics sont estimés à 3 649 105 € pour 2024 (BI 2024).
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2819,7 +2743,6 @@ Le dispositif des « Conseillers numériques France Services » qui agissent pou
 [1] Volets 3, 4 et 5 de l’Auvergne, volet 2 de la Haute-Savoie, volet 3 du Doubs, volets 2 et 3 de la Bretagne, volet 2 du Cher, volet 2 de l’Indre, volet 2 de la Seine-et-Marne, volet 2 de la Manche, volet 2 de la Dordogne, volet 2 de l’Aude et volet 2 de la Sarthe. Par ailleurs, deux autres projets, le SIEA et la Guyane, ont fait l’objet d’une instruction en comité CESAR.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 ##### Résumé de la présentation stratégique du programme 343
 
@@ -2836,7 +2759,6 @@ La généralisation de la fibre optique jusqu’à l’abonné et de la 4G pour 
 ##### INDICATEUR 2.1 : Déployer le dispositif des conseillers numériques
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2867,7 +2789,6 @@ Au premier trimestre 2024, 14,9 millions de locaux étaient raccordables à la f
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 Précisions méthodologiques
 
@@ -2901,7 +2822,6 @@ La cible indiquée sur l’année 2023 correspond à la projection du nombre de 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -2922,7 +2842,6 @@ Somme du nombre de personnes accompagnées par chaque Conseiller numérique.
 Cet indicateur rend compte du déploiement du dispositif des conseillers numérique au travers de l’accompagnement des personnes.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2959,7 +2878,6 @@ Cet indicateur rend compte du déploiement du dispositif des conseillers numéri
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t152 pages=96 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -3004,7 +2922,6 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2025, le montant pris en compte dans le total 2025 correspond au dernier chiffrage connu (montant 2024 ou 2023); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
@@ -3023,7 +2940,6 @@ Exclusion de l’assiette de la TOCE des dotations aux amortissements afférents
 Taxes sur le chiffre d’affaires des opérateurs du secteur audiovisuel et de communications électroniques Bénéficiaires 2023 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 302 bis KH (abrogé au 01/01/2025) / code d’imposition des biens et services : L453-10 (à compter du 01/01/2025)
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3049,14 +2965,12 @@ Dans la zone dite « d’initiative publique », les réseaux fixes à très hau
 Le PFTHD vise également à financer, par le biais du guichet « cohésion numérique des territoires », des offres d’accès internet à très haut débit lorsque les seules solutions à disposition des usagers présentent des structures de coûts de nature à constituer un obstacle à l’accès effectif aux THD. L’État œuvre également à financer l’exploitation des réseaux à très haut débit en outre-mer en finançant l’achat de capacité sur câbles sous-marins au profit des opérateurs de réseaux locaux, par le biais du guichet « continuité territoriale numérique ». En 2025, des engagements seront pris sur l’appel à projet « Création d’infrastructures de génie civil nécessaires aux raccordements finals » et sur les deux appels à projet « Cohésion numérique des territoires » et « Continuité territoriale numérique » (action 2).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 Par ailleurs, le dispositif « Inclusion numérique », créée au sein du programme 343 en 2024 et dédié à la gestion du dispositif « Conseillers numériques France Services », poursuivra la mise en œuvre de la politique publique globale en faveur de l’inclusion et de la montée en compétences numériques de la population française.
 
 [^1]: [1] Fiber to the Home
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3086,7 +3000,6 @@ Par ailleurs, le dispositif « Inclusion numérique », créée au sein du progr
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 ### Justification par action
 
@@ -3110,7 +3023,6 @@ Pour l’année 2025, un montant de 200 145 200 € permettra de financer cette 
 Un nouvel appel à projet « Création d’infrastructure de génie civile nécessaires aux Raccordements finals » approuvé par l’arrêté en date du 19 avril 2022 est venu compléter les financements octroyés dans le cadre l’appel à projet « RIP » en ouvrant une enveloppe de 150 M€ en deux temps (une première tranche en 2022 et une seconde en 2023) destinés à financer les raccordements les plus complexes à réaliser. En effet, au terme d’une étude pilotée en 2021 par la Direction générale des entreprises (DGE) et l’Agence nationale de la cohésion des territoires (ANCT), il est apparu qu’une absence non anticipée de génie civil en aval des points de branchement optique et en domaine public est une complexité susceptible d’exclure durablement un nombre conséquent de usagers situés en zone d’initiative publique d’un accès aux réseaux en fibre optique. L’État renforce une nouvelle fois son intervention pour lever les derniers freins financiers au raccordement final et ainsi assurer le succès plein et effectif du grand chantier du déploiement de la fibre optique pour tous les français couverts. Aucun engagement de crédits n’interviendra pour 2025, en raison de l’engagement des crédits réalisé à hauteur de 88,7 M€ en 2022 et de 61,3 M€ en 2023. L’enveloppe cible de 150 M€ sera ainsi respectée. Une enveloppe cible de 5 M€ est prévue en décaissement pour 2025 avec une trajectoire de consommation croissante jusqu’à 2027. Ces paiements prévisionnels s’inscrivent dans la continuité des 14 dossiers validés en 2024 au Comité d’engagement subventions-avance remboursable (CESAR).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (41,6 %)
 
@@ -3138,7 +3050,6 @@ Une nouvelle action nommée « autres projets concourant à la mise en œuvre du
 - les frais de fonctionnement du plan, à savoir des frais d’évaluations menées sur le THD, ainsi que des frais de gestion de l’ANCT composés des frais salariaux et d’autres frais dédiés (actions de communication, informatique…) : 800 000 € sont provisionnés pour l’année 2025 sur le P343 avant d’être transférés en base sur le P112. La gestion du fonds pour la société du numérique (FSN), fonds sans personnalité juridique, comportant les sources de financement du PFTHD (trésorerie résiduelle), géré initialement par la Caisse des dépôts et consignations pour le compte de l’État a été transféré au 1er janvier 2023 à l’ANCT. La convention de mandat de gestion passée entre la DGE et l’ANCT, confiant la gestion administrative et budgétaire des crédits dédiés au financement du PFTHD et conclue le 16 août 2023, régit ce nouveau cadre.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 #### ACTION (58,4 %)
 
@@ -3156,7 +3067,6 @@ Une nouvelle action nommée « autres projets concourant à la mise en œuvre du
 L’État a financé la formation et la majeure partie de l’activité des conseillers numériques France Services accueillis par des collectivités territoriales et les acteurs privés associatifs ou relevant de l’économie sociale et solidaire. Cet investissement inédit a marqué un tournant dans l’action publique en faveur de la médiation numérique en visant à développer l’autonomie des usagers en la matière. Le dispositif a ainsi contribué à réduire la fracture numérique. Dans un contexte de maîtrise des finances publiques, il est proposé, dès 2025, de réduire progressivement les financements de l’État du dispositif, les conseillers France Service assurant toujours l’accompagnement aux démarches administratives.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3196,7 +3106,6 @@ L’État a financé la formation et la majeure partie de l’activité des cons
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3217,7 +3126,6 @@ La gestion des moyens de l’Insee s’inscrit dans le cadre défini par le cont
 Le contrat prévoit l’engagement de six projets de transformation : la modernisation des enquêtes auprès des ménages à travers le développement du « multimode », la modernisation des répertoires des entreprises dans le cadre de la mise en place du guichet unique, les évolutions des répertoires administratifs de personnes, l’anticipation des évolutions du recensement, l’optimisation de la gestion des moyens de l’Insee et les transformations numériques de l’Insee (dont la sécurité informatique).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 Il fixe une trajectoire jusqu’en 2025 pour les emplois, les dépenses de personnel et les autres dépenses. Sont également reconduites les simplifications du suivi budgétaire infra annuel et les engagements en matière de qualité de la gestion financière.
 
@@ -3244,7 +3152,6 @@ Les objectifs fixés pour 2025 dans le cadre de la démarche de performance s’
 ##### INDICATEUR 3.1 : Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3282,7 +3189,6 @@ Sources des données :
 - publication des communiqués de presse d’Eurostat. Délais dans les règlements et plan d’action de l’Union économique et monétaire (UEM).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3301,7 +3207,6 @@ Dans le domaine des enquêtes auprès des entreprises, le dispositif Coltrane me
 Depuis plusieurs années, l’Insee développe un programme de modernisation de ses enquêtes auprès des ménages visant à proposer aux personnes interrogées différents modes de réponses (face à face, courrier, téléphone, internet). Désormais, l’ensemble des enquêtes sont examinées dans l’optique d’une refonte (ou d’une conception) en multimode, lorsqu’elle est souhaitable au regard des critères de qualité statistique et d’efficience. Ces refontes sont étagées dans le temps en fonction des possibilités techniques, de complexité croissante, liées au développement des outils de collecte et des gains attendus.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3338,7 +3243,6 @@ Maintenir une collecte dématérialisée durant cette période de migration cons
 L’indicateur relatif aux enquêtes auprès des ménages évolue à partir de 2024. Auparavant, l’indicateur mesurait la de ménages interrogés à qui on proposait le mode de collecte internet pour répondre à une des enquêtes pérennes de l’Insee. Cet indicateur est devenu peu adapté pour plusieurs raisons. D’une part, il ne porte que sur les enquêtes réalisées chaque année, champ sur lequel la plus grande part du développement du multimode est désormais achevée. Les efforts de modernisation de l’Insee se tournent également vers les autres enquêtes. D’autre part, il retrace mal le fait que la réalisation d’une partie des enquêtes par téléphone en multimode contribue, tout comme les enquêtes par internet, à la stratégie de modernisation et de réduction des coûts des enquêtes de l’Insee. À partir de 2024, l’indicateur relatif aux enquêtes auprès des ménages suit, en cohérence avec l’objectif de développement du multimode, la part des enquêtes pour lesquelles est proposé un mode de réponse par internet ou par téléphone en multimode. Cet indicateur mesurera les efforts de l’Insee dans le développement du multimode. À partir du niveau de 60 % en 2023, il progresserait jusqu’à 89 % en 2027.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 #### OBJECTIF 3 – Faire parler les chiffres de l'Insee et aller au-devant de tous les publics
 
@@ -3371,7 +3275,6 @@ En 2024, 89 % des inseenautes interrogés lors de la dernière enquête (réalis
 L’atteinte d’un niveau élevé de reconnaissance de sa pertinence y compris en temps de contextes économiques et sociaux denses en débats (tensions géopolitiques mondiales, élections européennes et nationales) nécessite de la part de l’Insee d’aller au-devant de tous les publics pour écouter les besoins, et de contribuer à la conversation avec des chiffres et analyses neutres et adaptés aux besoins d’informations.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3412,7 +3315,6 @@ L’atteinte d’un niveau élevé de reconnaissance de sa pertinence y compris 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 <!-- tableau id=p113-t152 pages=113 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -3463,7 +3365,6 @@ L’atteinte d’un niveau élevé de reconnaissance de sa pertinence y compris 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3508,7 +3409,6 @@ L’atteinte d’un niveau élevé de reconnaissance de sa pertinence y compris 
 Les transferts de crédits de titre 2 correspondent aux transferts d’emplois mentionnés dans le tableau des transferts de la partie « Emplois rémunérés par le programme » ainsi qu’aux transferts de crédits de masse salariale concomitants détaillés dans la rubrique relative aux « Éléments salariaux ».
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -3555,7 +3455,6 @@ Le schéma d’emplois se traduit par une augmentation de 1,4 ETP. Pour l’ann�
 Toutes catégories confondues, 764 entrées sont prévues. 158 primo-recrutements par voie de concours et 606 entrées constituées des détachements et des agents affectés en position normale d’activité en provenance d’une autre administration, des contractuels et des réintégrations suite à des retours de détachement, de CLD, de congé de formation professionnelle, de congé parental et de disponibilité.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 Les dates moyennes d’entrée sont estimées comme intervenant au mois de juillet pour les agents de la catégorie A+ et de la catégorie A, au mois de juin pour les agents de la catégorie B et de la catégorie C.
 
@@ -3600,7 +3499,6 @@ Les dates moyennes d’entrée sont estimées comme intervenant au mois de juill
 Les 162 ETPT indiqués en « Autres » correspondent aux élèves fonctionnaires scolarisés à l’ENSAE (corps des administrateurs, catégorie A+) et à l’ENSAI (corps des attachés statisticiens, catégorie A).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 <!-- tableau id=p117-t151 pages=117 -->
 - **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -3652,7 +3550,6 @@ Le ratio d’efficience de la gestion des ressources humaines comprend :
 - au numérateur : le nombre de « gérants » consacrant la majeure partie de leur temps de travail à la gestion du personnel (unité de compte : ETP) dans les domaines suivants : gestion administrative, formation, suivi des conditions de travail et pilotage des ressources humaines ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 - au dénominateur : le nombre d’agents gérés (unité de compte : effectifs physiques).
 
@@ -3718,7 +3615,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 La masse salariale hors CAS Pensions progresse de 1,42 M€ entre la LFI 2024 et le PLF 2025.
 
@@ -3754,7 +3650,6 @@ Le coût de sortie des personnels des catégories A+ et A a un profil atypique �
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 Une enveloppe de 1,17 M€ est prévue pour le programme au titre des mesures catégorielles (hors CAS Pensions). Elle permet le financement de l’harmonisation du taux de complément indemnitaire annuel des catégories A et A+ (0,40 M€), la revalorisation des conditions d’emploi des enquêteurs de l’Insee (0,30 M€), le lissage du schéma d’emplois sur la période 2023-2025 (0,2 M€) ainsi que des mesures de repyramidage (0,32 M€) comme la requalification de postes de catégorie C en catégorie B.
 
@@ -3777,7 +3672,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 Les crédits du programme 220 fléchés vers l’action sociale s’inscrivent donc dans la continuité de l’action sociale ministérielle et prolongent cette dernière au bénéfice des agents de l’Insee.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 ### Dépenses pluriannuelles
 
@@ -3815,7 +3709,6 @@ Totaux 77 630 417 6 283 095 6 240 192 9 112 934
 Les autorisations d’engagement non couvertes par des crédits de paiement à fin 2024 sont estimées à 22,5 M€, correspondant essentiellement à des engagements sur des baux privés.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3850,7 +3743,6 @@ L’objectif du recensement est la production de résultats fiables et récents 
 Le recensement de la population, opération essentielle de l’action 01 « Infrastructure statistique et missions régaliennes », donne lieu chaque année à des dépenses d’intervention à destination des communes. Il s’agit de la « dotation forfaitaire de recensement » (DFR) versée chaque année aux communes concernées par le recensement.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 Elle s’établit en 2025 à 20 M€ en AE et en CP. Il est à noter que le recensement de la Nouvelle Calédonie initialement prévu en 2024 est reporté en 2025 et nécessitera le report en 2025 des crédits de paiement prévus à cet effet en 2024. La DFR représente de l’ordre de 75 % des dépenses hors titre 2 de l’action 01. Elle est régie par un décret en Conseil d’État et est établie en tenant compte du volume de la collecte de chaque commune. Les collectivités locales, employeurs des agents recenseurs, fixent librement leur rémunération. Le calcul de la dotation forfaitaire est fondé sur des critères simples et objectifs, garantissant l’égalité de traitement des communes dans sa répartition, qui tiennent compte de la population, du nombre de logements, du mode de collecte (exhaustive ou par sondage) et du taux national de réponse par internet.
 
@@ -3875,7 +3767,6 @@ Les dépenses de fonctionnement hors recensement qui couvrent l’indice des pri
 - les frais de déplacement des enquêteurs en charge des relevés de prix et des enquêtes liées au recensement dans les communautés.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (9,3 %)
 
@@ -3902,7 +3793,6 @@ A cette action il est prévu de rattacher 0,1 M€ en AE et en CP de fonds de co
 Les dépenses de cette action couvrent les frais engendrés par la réalisation et la publication d’études en partenariat avec les acteurs publics en région. Ces frais portent essentiellement sur des dépenses d’impression et de documentation, des frais de déplacement et des dépenses liées à la promotion (participation à des salons, organisation de conférences de presse) et à la communication externe dans le but de faire connaître les travaux de l’Insee.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 #### ACTION (27,9 %)
 
@@ -3941,7 +3831,6 @@ Les dépenses de fonctionnement liées à cette action bénéficieront du rattac
 - l’affranchissement pour le répertoire sur les entreprises et les établissements (SIRENE), les enquêtes auprès des hôtels et des campings et pour les enquêtes de conjoncture ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 - la saisie, en particulier des enquêtes statistiques annuelles d’entreprise (ESANE) et l’achat de fichiers notamment ceux relatifs aux données de caisses nécessaires pour la construction de l’indice des prix ;
 
@@ -3982,7 +3871,6 @@ Cette action recouvre le pilotage, l’organisation et la coordination des fonct
 Ces dépenses sont regroupées en 3 grandes catégories :
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 - les dépenses liées à l’occupation des locaux (16,6 M€ en AE et 19,4 M€ en CP) qui couvrent :
 
@@ -4023,7 +3911,6 @@ Ces dépenses sont regroupées en 3 grandes catégories :
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4042,7 +3929,6 @@ La DG Trésor exerce en outre la tutelle ou le contrôle de plusieurs entités, 
 Le programme 305 porte la rémunération de la Banque de France au titre des missions d’intérêt général que l’État lui confie et la rémunération de la Banque Postale au titre de la mission d’accessibilité bancaire. En 2025, la DG Trésor aura pour priorités la poursuite des actions en faveur de la croissance, de la soutenabilité des finances publiques et de la transformation verte de l’économie. Face à un environnement international toujours plus incertain, elle poursuivra son action en faveur d’une régulation multilatérale efficace.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4065,7 +3951,6 @@ Le programme 305 porte la rémunération de la Banque de France au titre des mis
 ##### INDICATEUR 3.2 : Efficience du traitement des dossiers de surendettement
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4107,7 +3992,6 @@ La croissance du PIB faisant référence est celle donnée par les résultats d�
 « Consensus Économics (Forecast)" : organisme privé chargé de collecter et publier des prévisions macroéconomiques réalisées par plus de 700 économistes pour une centaine de pays.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 Mode de calcul : le tableau fait apparaître les écarts (en points de pourcentage) entre les prévisions de croissance du PIB et d’inflation effectuées par le Gouvernement d’une part, par les instituts de conjoncture d’autre part, et la réalisation constatée. Les valeurs marquées d’une * signifient qu’elles sont en moyenne sur les cinq dernières années.
 
@@ -4143,7 +4027,6 @@ Mode de calcul : il s’agit des recettes fiscales nettes (des remboursements et
 Les services économiques de la direction générale du Trésor (DG Trésor) à l’étranger sont un maillon clé de la mise en œuvre à l’international des politiques économiques et financières de la France et constituent un interlocuteur privilégié de nos entreprises. L’efficacité de leur action est évaluée à travers deux indicateurs. Le premier doit permettre d’apprécier la participation des Services économiques aux travaux d’institutions financières internationales, comme le Fonds monétaire international (FMI) ou l’Organisation de coopération et de développement économiques (OCDE). Ainsi, le taux de réponse apporté par les services économiques aux saisines du bureau de l’administrateur auprès du FMI et de la représentation permanente auprès de l’OCDE illustre leur réactivité et leur capacité d’expertise macroéconomique.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 Le second, relatif à l’animation par les services économiques des communautés d’affaires françaises à l’étranger, doit donner une vision qualitative de l’action du réseau de la DG Trésor à l’étranger et permettre de s’assurer de la bonne implication de ces services dans l’animation et le développement de ces communautés d’affaires françaises.
 
@@ -4194,7 +4077,6 @@ Les SE seront sensibilisés afin que la cible maximale soit atteinte en 2025 et 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 Précisions méthodologiques
 
@@ -4243,7 +4125,6 @@ Précisions méthodologiques
 Le délai moyen de traitement sur l’ensemble de la procédure mesure le temps moyen mis pour traiter l’ensemble des dossiers, de leur dépôt jusqu’à la fin de l’instruction. Celle-ci peut se traduire par différentes décisions (irrecevabilité, clôture, plan conventionnel, procédure de rétablissement personnel, mesures imposées ou recommandées), mettant fin à la mission de la commission de surendettement. Cet indicateur décrit le délai moyen de traitement du stock de dossiers à partir d’un stock et d’un flux de sortie et ne tient pas compte de la durée individuelle de traitement de chaque dossier.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 Source des données : Banque de France.
 
@@ -4281,7 +4162,6 @@ Mode de calcul :
 La hausse du coût complet constatée pour 2023 au titre du traitement d’un dossier de surendettement résulte pour une large part de l’impact de l’inflation sur les différentes composantes de coût concourant à l’exercice de cette prestation -dont les charges de personnel-, ainsi que de la hausse des coûts de maintenance informatique. Pour 2024 et 2025, en raison d’un nombre de dossiers traités par agent stable à 240 et de dépenses informatiques attendues en recul en raison de la fin de l’amortissement en 2024 des outils utilisés pour le traitement des dossiers de surendettement, une baisse du coût unitaire est attendue en 2024, et une hausse limitée en 2025. En revanche, Une amélioration significative de la productivité se traduisant par une baisse du coût complet d’un dossier traité est attendue à partir de 2026 avec la mise en production de projets destinés à renforcer la dématérialisation des dossiers et le pilotage de l’activité. On constate par ailleurs une évolution positive à compter de 2026 du nombre de dossiers traités par agent suite aux gains d’EATP générés par la mise en production des projets informatiques.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -4318,7 +4198,6 @@ La hausse du coût complet constatée pour 2023 au titre du traitement d’un do
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t152 pages=138 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -4371,7 +4250,6 @@ La hausse du coût complet constatée pour 2023 au titre du traitement d’un do
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t157 pages=139 -->
 - **Titre** : TAXES AFFECTEES PLAFONNEES
@@ -4400,7 +4278,6 @@ Cette taxe affectée plafonnée doit permettre d’assurer l’exercice des opé
 Les contributions obligatoires aux FGAO et FGTI ont été respectivement instituées en 1951 et en 1986. Elles ont été créées spécifiquement pour financer l’activité de ces fonds. Elles ne font l’objet d’aucune affectation autre que le financement des FGAO et FGTI. Ces contributions constituent l’unique ressource publique des FGAO et FGTI et représentent la quasi-intégralité de leurs recettes (l’autre partie se compose du produit des recours récursoires réalisés contre les auteurs des dommages et du rendement de produits financiers). Le rendement de ces contributions est défini en adéquation avec les dépenses effectives de chacun des fonds. Le ministre chargé de l’économie est garant de la bonne adéquation entre les recettes et les dépenses des fonds en fixant, par arrêté, le taux ou le montant forfaitaire des taxes. Pour ces raisons, ces taxes ne font pas l’objet d’un plafonnement en loi de finances.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -4430,7 +4307,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 ## Justification au premier euro
 
@@ -4469,7 +4345,6 @@ Le programme 305 ne connaît aucune évolution au titre du PLF 2025.
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 Pour 2025, le plafond d’emplois du programme s’élève à 1 281 ETPT, dont 42 % de catégorie A+, 32 % de catégorie A, 7 % de catégorie B et 18 % de catégorie C.
 
@@ -4516,7 +4391,6 @@ Les 105 autres départs sont des départs en détachement d’agents du ministè
 ###### Hypothèses d’entrées
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t113 pages=143 -->
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
@@ -4562,7 +4436,6 @@ Les dates moyennes d’entrée sont estimées comme intervenant au mois de juill
 La ligne « Autres » comporte les agents de la représentation permanente de la France auprès de l’Organisation de coopération et de développement économique (OCDE).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p144-t151 pages=144 -->
 - **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4613,7 +4486,6 @@ Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les ef
 - des agents contractuels régis par le décret n° 69-697 du 18 juin 1969 portant fixation du statut des agents contractuels de l’État et des établissements publics de l’État à caractère administratif, de nationalité française, en service à l’étranger ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 - des volontaires internationaux en administration (VIA) et les agents de droit local (ADL), affectés dans les réseaux régional et international de la DG Trésor, y compris pour ceux de l’EPIC Business France.
 
@@ -4682,7 +4554,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 La ligne « autres » (-1,08 M€) de la rubrique « débasage de dépenses au profil atypique » comprend principalement -0,61 M€ au titre des rappels sur exercices antérieurs et -0,47 M€ au titre du versement des indemnités de fin de fonctions versées aux ADL et aux agents contractuels.
 
@@ -4704,7 +4575,6 @@ La ligne « autres » (+2,83 M€) de la rubrique « autres variations des dépe
 Le tableau ci-dessus présente les estimations des coûts moyens d’entrées et de sorties et des coûts moyens globaux en année pleine. Ces coûts s’entendent charges patronales incluses (hors cotisations au CAS Pensions) et hors prestations sociales. Les coûts liés aux rémunérations d’activité s’entendent hors charges patronales, hors cotisations au CAS Pensions et hors prestations sociales.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 <!-- tableau id=p147-t151 pages=147 -->
 - **Titre** : MESURES CATEGORIELLES
@@ -4728,7 +4598,6 @@ L’enveloppe de 0,22 M€ est constituée de mesures ministérielles de revalor
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques ».
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -4768,7 +4637,6 @@ En principe, la consommation des crédits du programme se réalise en AE = CP. U
 Le stock d’engagements non couverts par des paiements résulterait ici pour l’essentiel :
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 - des engagements au titre de l’économie sociale, solidaire et responsable (ESSR) (12,1 M€), dont les contrats à impact (CI) , les contrats à impact social, ainsi que diverses opérations menées au niveau des UO régionales (notamment le dispositif local d’accompagnement) ;
 
@@ -4779,7 +4647,6 @@ Le stock d’engagements non couverts par des paiements résulterait ici pour l�
 - des engagements pris par l’administration centrale au titre des marchés portant sur le renouvellement ou la cession du Stade de France (1,6 M€).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -4825,7 +4692,6 @@ Aux termes de l’article L. 141-7 du code monétaire et financier, l’État do
 Les crédits prévus à ce titre pour 2025 s’inscrivent dans le cadre du contrat de performance relatif à la période 2025-2027, à hauteur de 222,5 M€. Ils se répartissent entre les neuf missions qui font l’objet de conventions spécifiques entre l’État et la Banque de France, à savoir en ordre décroissant de crédits le secrétariat des commissions de surendettement (135,5 M€), la tenue du compte du Trésor (63,1 M€), le droit au compte (9 M€), la mise en circulation sur l’ensemble du territoire métropolitain des monnaies métalliques neuves (5,6 M€), l’organisation des séances d’adjudication des valeurs du Trésor et les audits des Spécialistes en Valeurs du Trésor (3,4 M€), la gestion des accords de consolidation des dettes des États étrangers (3,3 M€), le secrétariat du comité consultatif du secteur financier (CCSF – 1,9 M€), l’appui de la Banque de France dans le cadre des relations de la France avec les pays membres des coopérations monétaires Afrique-France (0,6 M€) et l’analyse sur les prêts garantis par l’État (PGE – 0,1 M€). Conformément au nouveau contrat de performance qui lie l’État et la Banque de France, une régularisation des coûts complets définitifs des prestations donnant lieu à rémunération de la Banque de France sera opérée dès l’année suivant l’année d’analyse afin de réduire les délais de régularisation. A titre d’anticipation, un versement complémentaire sera effectué fin 2024 au titre de l’exercice 2023.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 ##### Prestations réalisées pour le compte de l’État par l’Institut d’émission des départements d’outremer (IEDOM) et l’Institut d’émission d’outre-mer (IEOM) (26,6 M€ en AE et CP)
 
@@ -4860,7 +4726,6 @@ En rémunération de ces prestations, les crédits prévus pour 2025 s’élève
 ##### Marchés de prestations intellectuelles de l’Agence des participations de l’État (7,47 M€ en AE et CP)
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 En raison de la spécificité et de la technicité des opérations majeures portant sur les sociétés de son portefeuille (opérations de cession, d’acquisition, d’évaluation d’actifs), l’Agence des participations de l’État (APE) a recours à l’expertise diversifiée de conseils financiers (banques d’affaires) et juridiques (cabinets d’avocats) afin de l’accompagner dans la conduite desdites opérations ainsi que dans l’analyse des perspectives d’entreprises jugées stratégiques par le Gouvernement. Le recours aux prestataires externes est fortement conditionné par les arbitrages pris au plus haut niveau de l’État quant à la mise en œuvre effective des opérations, et ce en fonction du contexte économique, des conditions de marché et des considérations d’opportunité politique.
 
@@ -4897,7 +4762,6 @@ Cette enveloppe couvre les audits et études économiques réalisés par la DG T
 ##### Titre 6 - Dépenses d’intervention
 
 <!-- p. 153 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 ##### Prestations réalisées pour le compte de l’État par la Banque postale (269 M€ en AE et CP)
 
@@ -4931,7 +4795,6 @@ Les dépenses d’intervention portées par le programme 305 recouvrent les cont
 Par ailleurs, suite à l’engagement en 2019 de 7 M€ en AE et au versement la même année de 2,5 M€ de CP au titre de la participation financière de la France à l’installation de l’Autorité bancaire européenne (ABE) à Paris, la tranche 2025 de CP s’élève à 0,58 M€ (le solde sera payé les années suivantes, soit 0,58 M€ de CP en 2026, et un dernier versement de 0,55 M€ en 2027 viendra clore cette opération).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Fonds de concours
 
@@ -4972,7 +4835,6 @@ Constitué de 33 circonscriptions depuis l’automne 2024 au lieu de 32 précéd
 Ces services peuvent également être sollicités, en tant que de besoin, par les autres ministères et administrations ayant vocation à connaître de questions à caractère économique. Les services économiques exercent leur mission d’appui aux entreprises dans le respect des dispositions du décret relatif aux attributions de Business France, opérateur rattaché au programme 134 « Développement des entreprises et régulations », qu’ils peuvent représenter dans les pays où Business France ne dispose pas de bureau, pour l’accomplissement de ses missions à l’étranger.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 ##### Titre 3 - Dépenses de fonctionnement
 
@@ -5007,7 +4869,6 @@ Elle soutient d’abord les têtes de réseaux et les organismes fédérateurs d
 Elle participe au financement des chambres régionales de l’économie sociale et solidaire (CRESS) par le biais de conventions garantissant l’exécution des missions qui leur ont été confiées par la loi du 31 juillet 2014 précitée. Elle soutient un réseau de correspondants dans les administrations déconcentrées travaillant en coordination avec les CRESS dans leurs actions en faveur des structures de l’ESSR.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 Par ailleurs, elle contribue au déploiement opérationnel et au financement des contrats à impact (CI). Ces derniers constituent une nouvelle modalité de financement public-privé, destinée à favoriser l’émergence de projets sociaux eux-mêmes innovants. De tels projets sont proposés par des opérateurs sociaux privés qui entendent fournir des réponses, à la fois ambitieuses et plus efficaces par rapport à l’existant, à des besoins sociaux identifiés, en cohérence avec les politiques publiques mises en œuvre dans le ou les domaines couverts. Les projets concernés sont sélectionnés par l’État dans le cadre d’appels à projets et doivent bénéficier prioritairement aux publics vulnérables économiquement ou socialement, en complément de l’action publique. Les investisseurs publics et privés qui financent les opérateurs sociaux sont remboursés par l’État, avec une rémunération du risque pris et en fonction de l’atteinte des résultats, quantifiés et contractualisés. Ces résultats sont évalués par un tiers indépendant.
 
@@ -5042,7 +4903,6 @@ En 2024, les crédits dédiés au soutien à l’IIS permettront notamment de pr
 L’État poursuivra son soutien à l’accompagnement des projets bénéficiant des fonds d’amorçage. Ces fonds ont vocation à favoriser l’émergence et le développement d’entreprises à impact social sur l’ensemble du territoire français, par des actions de formation, de mises en relation et de financement.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 ###### 3. Développement européen et international et dématérialisation de l’agrément ESUS
 
@@ -5071,7 +4931,6 @@ Un appel à manifestation d’intérêt (AMI) permanent « PTCE émergents » a 
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5092,7 +4951,6 @@ Il n’est pas proposé d’ouverture de crédits supplémentaires sur le progra
 Les versements pourront être réalisés progressivement, au fur et à mesure de la survenance des besoins d’intervention identifiés par l’APE au cours de l’exercice 2025 sur le CAS PFE. En raison de la nécessité d’articuler le rythme de versement au compte d’affectation spéciale « Participations financières de l’État » avec la réalisation effective des opérations financières de nature patrimoniale qui sont envisagées, le responsable de programme est le Commissaire aux participations de l’État.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -5131,7 +4989,6 @@ Les versements pourront être réalisés progressivement, au fur et à mesure de
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p162-t152 pages=162 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -5143,7 +5000,6 @@ Les versements pourront être réalisés progressivement, au fur et à mesure de
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
 ## Justification au premier euro
 
@@ -5159,7 +5015,6 @@ Les versements pourront être réalisés progressivement, au fur et à mesure de
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -5189,7 +5044,6 @@ Les versements pourront être réalisés progressivement, au fur et à mesure de
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 ### Justification par action
 

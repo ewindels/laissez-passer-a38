@@ -151,7 +151,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances à l'audiovisuel public
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -176,7 +175,6 @@ Ce compte retrace :
 - le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -219,7 +217,6 @@ Ce compte retrace :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et recettes
 
@@ -257,7 +254,6 @@ Ce compte retrace :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -308,7 +304,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -342,7 +337,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -384,7 +378,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 841 : France Télévisions
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -417,7 +410,6 @@ Conformément à ces objectifs, l’entreprise a notamment accompli les actions 
 - le maintien de ses engagements en faveur de la création, avec plus de 500 M€ investis dans la création patrimoniale audiovisuelle (fiction, documentaire, spectacle et animation) et cinématographique, au-delà de ses obligations réglementaires, dont 440,4 M€ en 2023 en faveur de la production d’œuvres audiovisuelles européennes et d’expression originale française.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 Sur le plan de la gestion, l’exercice 2023 a été marqué par :
 
@@ -448,7 +440,6 @@ Sur le plan de la gestion, l’exercice 2023 a été marqué par :
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -485,7 +476,6 @@ Les dépenses de programmes représentent le poste essentiel des charges opérat
 [1] France Télévisions a modifié les règles d’amortissement des fictions qu’elle diffuse, auparavant fixées à 80 % à la première diffusion et 20 % à la deuxième diffusion, en les portant respectivement à 66 % - 34 %. A l’appui de données d’audiences, l’entreprise dresse le constat d’une évolution des usages des consommateurs de contenu de fiction, qui plébiscitent plus qu’auparavant les rediffusions. Par ailleurs, son évolution éditoriale vers des fictions premium au potentiel de rediffusion plus élevé plaide également en faveur de cette évolution.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 #### INDICATEUR
 
@@ -535,7 +525,6 @@ La diminution du volume d’heures de fiction diffusées sur les antennes du gro
 Le genre demeure central dans l’offre et la stratégie du groupe.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - Périmètre Historique
 
@@ -593,7 +582,6 @@ Mode de calcul  : étude réalisée chaque année auprès d’un échantillon de
 Source des données : IFOP.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -616,7 +604,6 @@ France Télévisions a lancé en mars la vague 2024 de l’étude de perception 
 - Chaque jour, 14,1 millions de téléspectateurs s’informent grâce aux éditions d’information de France 2 et France 3, dont 5,1 millions pour l’information régionale (en hausse par rapport à 2022) ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - Chaque semaine, les magazines d’information de la rédaction nationale attirent 22,4 millions de téléspectateurs (+4,1 millions par rapport à 2022) ;
 
@@ -673,7 +660,6 @@ Mode de calcul : périmètre 4 écrans de France Télévisions :
 - Sur les écrans numériques (ordinateur, mobile et tablette) : l’ensemble des contenus vidéo consommés sur les univers propriétaires du groupe par le biais de ses « Players ». Les audiences sur YouTube et Facebook ne sont donc pas comptabilisées.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 Couverture hebdomadaire : % d’individus ayant été en contact sur une semaine moyenne avec au moins une des chaînes du groupe France Télévisions (seuil : 10 secondes consécutives).
 
@@ -731,7 +717,6 @@ Mode de calcul : Part d’audience consolidée 24h/24 des antennes nationales de
 Source des données : Médiamétrie et France Télévisions. Base population équipée TV.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -760,7 +745,6 @@ La légère baisse de la couverture hebdomadaire du groupe est à mettre en rega
 [^1]: [1] Source : Médiamétrie – Ad’hoc propriétaire Parent Vidéo 4 écrans (janvier-octobre 2023)
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 France Télévisions maintient en 2023 un haut niveau de part d’audience à 29,3 % (contre 29,4 % en 2022, qui était un point haut depuis 2012), se situant au-dessus des niveaux de 2021 (29,1 %) et de 2020 (28,8 %). Leader sur l’ensemble de la population 4+, le groupe conserve un écart important avec son concurrent direct, à 2,5 points devant le groupe TF1 (contre un écart de 2,8 points en 2022, 2 points en 2021 et 1,9 point en 2020 et 2019), qui se situe à 26,8 % de part d’audience.
 
@@ -787,7 +771,6 @@ Dans le détail, les audiences numériques affichent des niveaux toujours élev�
 - Le site éducatif lumni.fr attire en moyenne 1,2 millions de visiteurs uniques par mois (+1 % sur un an).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -848,7 +831,6 @@ Le nombre d’ ETP en moyenne annuelle est calculé à partir du nombre d’ ETP
 La consolidation de l’équilibre financier de France Télévisions repose sur une condition centrale de maîtrise de sa masse salariale, qui suppose d’engager des réformes structurelles permettant d’améliorer l’efficience de la gestion de l’entreprise et de poursuivre sa transformation numérique et technologique afin de s’adapter aux nouveaux usages, tout en préservant les priorités stratégiques du groupe.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 Les efforts de maîtrise durable et structurelle de la masse salariale se traduisent depuis 2019 par un pilotage renforcé des effectifs et des remplacements, notamment grâce à une meilleure planification et régulation de l’activité, et par l’ouverture à partir de l’été 2019 du dispositif de rupture conventionnelle collective prévu par l’accord conclu le 9 mai avec trois organisations syndicales représentatives du personnel du groupe (la CFDT, FO et la CGT), permettant l’adaptation du cadre social et de la méthode de transformation aux défis du numérique, en assurant à la fois une stabilisation de la masse salariale (hors impact de l’inflation) et un rééquilibrage de la structure socio-générationnelle des compétences internes. Cet accord prévoyait notamment un volet d’accompagnement des départs pour ceux des collaborateurs qui le souhaitaient et un volet de recrutements. Dans ce contexte, le plan de recomposition des effectifs a totalisé 1 238 départs à fin décembre 2022 dont une partie est intervenue en 2023.
 
@@ -889,7 +871,6 @@ La réalisation 2023 correspond à l’arrêté des comptes 2023 sous réserve d
 Source des données : France Télévisions
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -928,7 +909,6 @@ Résultat d’exploitation avant éléments non récurrents L’année 2023 a é
 - Un dépassement des charges d’exploitation (+14,3 M€ par rapport à 2022) qui correspond globalement à l’impact de l’inflation (notamment sur la masse salariale, l’énergie et les frais de missions, déplacements et hébergements), en partie neutralisé par l’impact positif de 24 M€ de l’évolution des amortissements de fiction dans le programme national. France Télévisions a préservé en 2023 une exploitation équilibrée (+3,7 M€) pour la huitième année consécutive (avant éléments non récurrents). Le résultat net est bénéficiaire à hauteur de 13,6 M€ et tient compte d’un résultat exceptionnel de 10,2 M€ (incluant notamment une reprise de provision de 6,2 M€ sur les délais de règlement fournisseurs et une reprise de provision de la quote-part de Salto à hauteur de 4,2 M€).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 #### INDICATEUR
 
@@ -955,7 +935,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 L’index se situe au même niveau qu’en 2022, à savoir 99 %, traduisant les efforts résolus du groupe en faveur de l’égalité salariale.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -988,7 +967,6 @@ L’index se situe au même niveau qu’en 2022, à savoir 99 %, traduisant les 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1028,7 +1006,6 @@ L’index se situe au même niveau qu’en 2022, à savoir 99 %, traduisant les 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1056,7 +1033,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 ## Justification au premier euro
 
@@ -1093,7 +1069,6 @@ Cette ambition s’inscrit dans un cadre budgétaire sous tension, marqué par u
 Pour la première fois depuis 2017, France Télévisions enregistre une hausse en euros courants des concours publics (+50,7 M€). Ce montant a été déterminé, sur la base de projections produites par l’entreprise, dans une logique conservatoire qui visait à permettre à l’entreprise d’absorber le glissement naturel de ses charges et de sa masse salariale, l’inflation et les effets fiscaux induits par la suppression de la contribution à l’audiovisuel public (CAP). L’entreprise a par ailleurs poursuivi ses efforts de gestion pour mettre en œuvre ses priorités stratégiques et atteindre l’équilibre au budget 2023.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2 – L’exécution 2023 se traduit par un résultat d’exploitation bénéficiaire à hauteur de 3,7 M€, après sept années consécutives de résultats d’exploitation à l’équilibre.
 
@@ -1130,7 +1105,6 @@ Le total des charges d’exploitation (2 568,9 M€) est supérieur de 14,3 M€
 - Le programme national est en économie par rapport au budget et en diminution par rapport à 2022. Cette baisse est liée à la modification des taux d’amortissement du genre fiction. Cette modification, qui correspond à la réalité des audiences constatées et aux nouvelles pratiques de programmation, génère, pour ce premier exercice d’application, un impact spécifique positif de 24 M€. Par ailleurs, France Télévisions a maintenu son objectif d’engagement dans la création audiovisuelle à hauteur de 440 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 - Le coût de grille du programme régional de France 3 est en léger retrait par rapport au budget. Les charges, notamment les achats hors programmes, sont en économie du fait d’une baisse de la consommation énergétique et d’effets prix favorables sur les dépenses d’énergie ainsi qu’un niveau d’amortissements inférieur en raison de retards de projets et de mises en service.
 
@@ -1155,7 +1129,6 @@ Le groupe termine l’exercice avec une position de trésorerie de 104,7 M€ au
 La trésorerie positive 2023 prend en compte une augmentation de la capacité d’autofinancement (liée à l’arrêt de la RCC[1] et la liquidation de Salto [2]) et à une hausse des stocks de programmes en lien avec les aménagements des grilles de rentrée.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### Compte de résultat de France Télévisions
 
@@ -1174,7 +1147,6 @@ La trésorerie positive 2023 prend en compte une augmentation de la capacité d�
 [^2]: [2] Aux termes d’un peu plus de deux années d’exploitation et après l’échec de la fusion TF1-M6, la décision de liquidation de SALTO a été prise en février 2023 par ses actionnaires (France Télévisions, dont la participation était portée par sa filiale commerciale FranceTV SVOD, TF1 et M6).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 <!-- tableau id=p037-t171 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1208,7 +1180,6 @@ La trésorerie positive 2023 prend en compte une augmentation de la capacité d�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1236,7 +1207,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 842 : ARTE France
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1265,7 +1235,6 @@ Dans un contexte toujours plus concurrentiel, avec la croissance rapide des plat
 En 2023, ARTE France a perçu une dotation publique de 284,6 M€, incluant 0,8 M€ au titre de la compensation des effets fiscaux induits par la suppression de la contribution à l’audiovisuel public. Cette dotation est en progression de 10,9 M€ par rapport à 2022, à périmètre constant, afin de permettre à l’entreprise de financer les surcoûts liés à l’inflation, au glissement de la masse salariale ainsi qu’aux évolutions de dépenses engagées. La maîtrise des charges en cours d’exercice a permis à ARTE France d’atteindre, d’une part, un niveau d’investissement direct dans les programmes de 151,6 M€, soit un montant supérieur de +0,3 M€ aux prévisions initiales, d’autre part, de dégager une économie de 2,2 M€ qui contribuera au financement du projet immobilier de l’entreprise déployé à compter de 2024 (déménagement et réunion des équipes) et dont le coût et le calendrier de déploiement ont été arrêtés postérieurement à la signature de l’avenant 2023-2024 au COM actuel.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1286,7 +1255,6 @@ En 2023, ARTE France a perçu une dotation publique de 284,6 M€, incluant 0,8 
 ##### INDICATEUR 3.2 : Index égalité femmes-hommes
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1327,7 +1295,6 @@ Le concours financier de l’État et la maîtrise des charges hors programmes o
 Au terme de l’exercice 2023, la part des dépenses d’investissement dans les programmes, rapportées aux dépenses totales de la société (hors coût de diffusion et contribution à ARTE GEIE), s’établit à 79 %, niveau légèrement inférieur à celui de l’exercice précédent mais conforme aux prévisions initiales. Ce léger retrait s’explique par la hausse des charges contraintes de l’entreprise sous l’effet de l’inflation mais aussi du poids croissant des dépenses nécessaires à la modernisation et à la sécurisation des systèmes d’information. Les investissements programmes croissent toutefois de nouveau, en valeur absolue, et se concentrent en priorité vers les œuvres françaises et européennes de création (cinéma, fiction, documentaire et spectacle) avec 88,7 M€ d’engagements en 2023, en augmentation de +1,2 M€ par rapport à 2022 et conformes aux objectifs fixés par le COM 2020-2022 puis reconduits dans l’avenant pour 2023 - 2024.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 Bien qu’en légère baisse par rapport à 2022, ARTE confirme son ambition européenne en diffusant plus de 88,5 % d’œuvres européennes en 2023, niveau supérieur de 3,5 points à la cible fixée par le COM.
 
@@ -1360,7 +1327,6 @@ Analyse globale des résultats et de la performance de l’objectif n° 1
 ARTE France conforte en 2023, avec le soutien financier de l’État, son engagement fort en faveur des programmes, notamment en faveur de la production d’œuvres européennes inédites (cinéma, fiction, documentaire et spectacle). ARTE diffuse toujours très majoritairement des œuvres audiovisuelles et des films produits en Europe.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 2 – Diffuser cette offre de programmes au public le plus large, sur tous les supports, partout en Europe
 
@@ -1399,7 +1365,6 @@ L’audience cumulée de la chaîne s’établit à 21,8 millions de téléspect
 S’agissant de l’audience numérique, la chaîne poursuit sa progression avec 173,0 millions de vidéos vues chaque mois en moyenne au cours de l’année 2023 soit +2,2 % par rapport au niveau de l’année 2022 et +13,1 % par rapport à 2021.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -1445,7 +1410,6 @@ L’entreprise poursuit sa démarche de maîtrise des charges (grâce notamment 
 Les charges de personnel d’ARTE France s’établissent à 22,1 M€ en 2023, en augmentation de +1,3 M€ par rapport à 2022 mais conformes au montant convenu dans le cadre de l’avenant 2023-2024 au COM 2020-2022. Dans un contexte toujours plus concurrentiel, cette hausse permet à l’entreprise de se doter des moyens humains nécessaires à l’accomplissement durable de ses missions (les effectifs s’établissent ainsi à 278,6 ETP, en progression de 6,3 par rapport à 2022), notamment dans son développement numérique, en cohérence avec la stratégie déployée dans le cadre du COM en cours. Cette progression permet également d’accompagner, par des mesures salariales, ses collaborateurs dans le contexte d’inflation et d’engager une réévaluation des rémunérations pour certains métiers en tension pour lesquels les salaires actuellement proposés par ARTE France ne sont plus en ligne avec le marché du travail.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les frais généraux 2023 (7,4 M€) sont en augmentation de +0,8 M€ par rapport à 2022 et en économie de -0,7 M€ par rapport à la cible inscrite dans le PAP 2023. Cette progression est liée à l’effet conjugué, d’une part, de dépenses contraintes (cybersécurité, maintenance des outils et systèmes d’information, généralisation du télétravail, renforcement de la sécurité physique des bâtiments, personnes et installations) et d’autre part, de l’inflation, compensée dans la mesure du possible par une réduction des volumes (à titre d’exemple, le coût de l’électricité a augmenté de 14 % par rapport à 2022 mais l’entreprise a réduit ses consommations de 11 %).
 
@@ -1472,7 +1436,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 L’engagement d’ARTE pour promouvoir l’égalité professionnelle et pour valoriser la place des femmes dans la société se traduit aussi bien au sein de l’entreprise que dans sa programmation. L’index d’égalité femmes-hommes reste très satisfaisant, à 99 sur 100.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ## Présentation des crédits
 
@@ -1507,7 +1470,6 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et pour va
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1548,7 +1510,6 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et pour va
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1579,7 +1540,6 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et pour va
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1612,7 +1572,6 @@ ARTE, chaîne culturelle européenne, a stabilisé en 2023 ses résultats d’au
 - Les audiences antenne se stabilisent à leur niveau record (avec 2,9 % en France) et les audiences numériques continuent leur progression auprès d’un public de plus en plus nombreux, avec 173,0 millions de vidéos vues chaque mois en moyenne sur l’année 2023, soit +2,2 % par rapport au niveau de l’année 2022 et +13,1 % par rapport à 2021, et ce malgré une concurrence accrue des plateformes internationales, mais aussi des chaînes dites « traditionnelles » en voie de « plateformisation ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 - Ces résultats s’expliquent notamment par la politique de communication menée par ARTE France, consistant à assurer des actions de promotion éditoriale des programmes à la fois sur les médias classiques et sur les réseaux numériques. Les nombreux prix obtenus dans les festivals audiovisuel, cinéma, numérique, jeu vidéo et radio en France, en Europe et à l’international confortent cet élan éditorial et l’image de qualité des programmes d’ARTE auprès du public.
 
@@ -1631,7 +1590,6 @@ ARTE France a poursuivi la gestion responsable de ses charges courantes à trave
 Le tableau budgétaire et les comptes sociaux 2023 seront définitivement approuvés par l’Assemblée générale des actionnaires en juin 2024. Ils sont fournis ci-dessous dans leur version provisoire.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p052-t469 pages=52 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1644,7 +1602,6 @@ Le tableau budgétaire et les comptes sociaux 2023 seront définitivement approu
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 <!-- tableau id=p053-t171 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1678,7 +1635,6 @@ Le tableau budgétaire et les comptes sociaux 2023 seront définitivement approu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1706,7 +1662,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 843 : Radio France
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1739,7 +1694,6 @@ Radio France et ses antennes ont suivi en 2023 une actualité particulièrement 
 L’année 2023 aura été marquée par le retour de toutes les équipes au sein de la Maison de la Radio et de la Musique, après un chantier historique débuté en 2009.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 La société a bénéficié en 2023 d’une dotation de fonctionnement de 609,7 M€, soit une dotation en hausse de +43,3 M€ par rapport à la LFI 2022 afin de financer les surcoûts liés à l’inflation, au glissement de la masse salariale ainsi qu’aux évolutions de dépenses engagées, mais également de compenser les effets fiscaux induits par la suppression de la CAP (assujettissement à la taxe sur les salaires représentant un montant de 12 M€ en 2023). Radio France a également bénéficié d’une subvention d’investissement de 13,7 M€ en 2023, dédiée au chantier de réhabilitation de la Maison de la Radio et de la Musique.
 
@@ -1772,7 +1726,6 @@ Cette hausse des ressources publiques allouées à Radio France combinée à une
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1805,7 +1758,6 @@ Les objectifs 2023 relatifs à la diversité de la programmation musicale sur le
 Ces résultats, stables ou en amélioration par rapport aux résultats 2022, sont le reflet de la politique active de soutien à la création musicale et aux talents, notamment francophones, déployée par Radio France.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 #### INDICATEUR
 
@@ -1834,7 +1786,6 @@ Cette réduction s’inscrit dans un contexte de baisse d’activité - qui n’
 Analyse globale des résultats et de la performance de l’objectif n° 1 Les indicateurs fixés pour 2023 afin d’évaluer la richesse et la qualité de l’offre de programmes et d’événements culturels de Radio France, ainsi que sa mise à la disposition de tous les publics, ont tous été respectés, à l’exception du nombre de concerts légèrement en-dessous de l’objectif du fait des contraintes techniques et de la surcharge des salles. Ces résultats illustrent le statut de média public de référence et d’acteur majeur de la musique et de la culture de Radio France, et témoignent de la diversité de son offre radiophonique musicale et culturelle.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 2 – S'adresser au public le plus large dans un environnement numérique
 
@@ -1873,7 +1824,6 @@ Franceinfo voit son audience cumulée diminuer légèrement passant 9,2 % d’au
 France Culture se stabilise à un très haut niveau, avec une audience cumulée de 3,1 % (soit 1,7 million d’auditeurs). Mouv’ voit son audience se stabiliser à 0,7 % d’audiences cumulées et conserve son statut de média radio le plus jeune de France (un tiers de ses auditeurs ont moins de 25 ans).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 FIP voit également son audience se stabiliser à 1,2 %.
 
@@ -1911,7 +1861,6 @@ Les écoutes de podcasts sur les supports Radio France et sa présence sur les r
 L’audience numérique des offres de Radio France progresse ainsi de manière significative et dépasse les objectifs fixés.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -1954,7 +1903,6 @@ Avec près de 15 millions d’auditeurs quotidiens et 269 millions de visites pa
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 Commentaires techniques
 
@@ -2005,7 +1953,6 @@ Le nombre d’ ETP CDI est de 4 070 contre 4 075 dans la prévision pour 2023 (�
 Les ETP CDD sont en baisse à 363 par rapport aux 370 prévus dans la prévision pour 2023 et aux 401 de 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -2056,7 +2003,6 @@ Sources des données : Radio France, comptes 2021 2022, budget 23 et PFA 2023
 Le résultat d’exploitation pour 2023 est estimé à +0,9 M€, soit un écart de +0,9 M€ à la cible (équilibre), et le résultat net pour 2023 est estimé à +0,6 M€ soit un écart de +0,4 M€ par rapport à la cible 2023 et de -0,1 M€ par rapport aux comptes 2022.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 65 -->
 
 La stabilité du résultat par rapport aux prévisions s’explique par des économies conjoncturelles sur l’électricité (-1,6 M€ grâce au maintien en 2023 de l’amortisseur électricité) et la diffusion (dont -0,6 M€ grâce au décalage du calendrier de déploiement du DAB+) qui viennent neutraliser les dépassements notamment sur les amortissements nets plus élevés que prévus (+1,7 M€).
 
@@ -2093,7 +2039,6 @@ Analyse globale des résultats et de la performance de l’objectif n° 3
 La prévision 2023 (avec un résultat net bénéficiaire à +0,6 M€) est marquée par des ressources propres en légère progression et des charges de personnel en ligne avec la prévision initiale. Des économies (ou moindres dépenses) ont été réalisées sur les autres achats et charges externes et les autres charges d’exploitation (électricité, diffusion, droits d’auteurs ..). Les dotations aux amortissements sont supérieures au budget en lien notamment avec les mises en service d’importants projets en fin d’année 2022 et début 2023. Enfin, le résultat financier évolue favorablement, porté par des taux d’intérêts élevés en 2023. L’index de l’égalité femmes – hommes, Radio France reste stable avec un résultat supérieur à la cible.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -2126,7 +2071,6 @@ La prévision 2023 (avec un résultat net bénéficiaire à +0,6 M€) est marqu
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2166,7 +2110,6 @@ La prévision 2023 (avec un résultat net bénéficiaire à +0,6 M€) est marqu
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -2199,7 +2142,6 @@ Les achats et charges externes s’établissent à 186,7 M€ dans la PFA (en li
 - la baisse des frais de déplacement et missions qui s’expliquent par une base 2022 particulièrement élevés pour couvrir des évènements exceptionnels à l’image de la guerre en Ukraine (de 14,9 M€ en 2022 à 14,4 M€ à la PFA soit -0,5 M€) ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 69 -->
 
 - la baisse des honoraires pour -0,9 M€ ;
 
@@ -2238,7 +2180,6 @@ Les investissements correspondant aux acquisitions d’immobilisations prévues 
 Les principales données financières issues de la prévision de fin d’année 2023 sont présentées ci-après.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p070-t555 pages=70 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -2251,7 +2192,6 @@ Les principales données financières issues de la prévision de fin d’année 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
 <!-- tableau id=p071-t171 pages=71 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2285,7 +2225,6 @@ Les principales données financières issues de la prévision de fin d’année 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -2313,7 +2252,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 844 : France Médias Monde
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2350,7 +2288,6 @@ Il s’articule également autour de cinq autres axes spécifiques à France Mé
 Ainsi en 2023, tous médias et toutes langues confondues, France Médias Monde a enregistré 255,5 millions de contacts hebdomadaires, audience globalement en léger recul par rapport à l’année précédente (-2 % par rapport à 2022, soit -4,1 millions de contacts). Ce résultat s’inscrit dans un contexte de fortes tensions internationales où les médias de France Médias Monde subissent l’impact des coupures dans plusieurs pays qui ont représenté en 2023 une perte d’audience en Afrique évaluée à près de 7 millions d’auditeurs/ téléspectateurs (Mali, Burkina Faso, Niger), qui n’a pu être compensée intégralement par les performances enregistrées dans d’autres zones.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 75 -->
 
 À cela s’ajoute un certain nombre d’éléments contextuels qui sont de nature à influer sur la consommation des médias occidentaux et de l’information d’une manière générale, tels que les campagnes de désinformation menées sur les réseaux sociaux pouvant dégrader l’image de la France et de l’Occident dans certaines zones du monde
 
@@ -2383,7 +2320,6 @@ Sur le plan financier, en 2023, l’entreprise a perçu une dotation publique de
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2416,7 +2352,6 @@ En 2023, la part des dépenses de programmes de FMM au sein de ses charges d’e
 Dans le détail, les dépenses de programmes enregistrent une augmentation de 5,5 M€, passant de 181,9 M€ en 2022 à 187,4 M€ en 2023, soit une hausse de 3,0 % (et une légère économie par rapport au budget initial de 188,4 M€). En parallèle, le total des charges d’exploitation de FMM (qui constitue le dénominateur de l’indicateur 1.1) enregistre une hausse comparable (+3,3 %).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 77 -->
 
 Pour mémoire, l’évolution d’une année sur l’autre des dépenses de programmes, dont la composante essentielle est la masse salariale, les médias de FMM produisant la quasi-totalité de leurs contenus en interne, traduit principalement le glissement de la masse salariale résultant de la négociation annuelle obligatoire (NAO) qui prend en compte cette année le rattrapage partiel des effets de l’inflation sur le pouvoir d’achat des collaborateurs de l’entreprise (+3,7 M€ pour les seules rédactions et la direction technique sur un total NAO de +4,5 M€ pour l’ensemble de l’entreprise). Cette évolution prend également en compte l’augmentation de l’activité des rédactions pour un montant net de +0,5 M€ lié à la hausse du recours aux correspondants, des frais de mission et des coûts des prestations de production exécutive réalisées par les filiales à l’étranger ainsi que la réévaluation des droits SACEM, en partie compensées par les économies réalisées sur les opérations exceptionnelles par rapport à 2022 (élections présidentielle et législatives, Coupe du Monde de football, Coupe d’Afrique des Nations, etc.).
 
@@ -2462,7 +2397,6 @@ L’indicateur correspond à la moyenne des pourcentages d’opinions favorables
 Remarque : la diffusion de RFI au Burkina Faso a été interrompue le 3 décembre 2022, et celle de France 24 le 27 mars 2023. Par ailleurs, les diffusions de RFI et de France 24 n’ont pas été rétablies au Mali depuis leur coupure le 17 mars 2022. Les résultats présentés ci-dessus portent donc sur un périmètre restreint hors Mali et hors Burkina-Faso
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 MCD
 
@@ -2509,7 +2443,6 @@ Source des données pour les audiences médias traditionnels (TV/radio) :
 - MCD : pour le Moyen-Orient : Ipsos News Connect 2023 – Base : 15 ans et plus // pour le Maghreb : Kantar – Maghreboscope 2023 Base : Population 15 ans et plus // pour le reste du monde : Kantar / Ifop – Africascope Kantar études ad hoc (ex Mauritanie) auprès de la population 15 ans et plus
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 79 -->
 
 Source des données pour l’empreinte numérique
 
@@ -2553,7 +2486,6 @@ Précisions méthodologiques (2.1.1)
 Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui déclarent avoir entendu parler des marques RFI et France 24, ne serait-ce que de nom, par le nombre total de personnes interrogées.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Sources des données :
 
@@ -2634,7 +2566,6 @@ Les résultats d’audience pour l’Afrique francophone sont issus pour l’ess
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 81 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2645,7 +2576,6 @@ En 2023, l’audience hebdomadaire broadcast de France 24, mesurée dans 72 pays
 En Afrique francophone, l’audience hebdomadaire de France 24 s’établit à 34,1 millions de téléspectateurs, en hausse de 6,5 millions par rapport à 2022 (+23 %). La croissance démographique des pays composant cette zone permet aux médias de FMM de compenser les baisses subies à la suite de l’arrêt des diffusions au Mali (-1,3 million), au Burkina Faso (-1,1 million) et au Niger (-0,4 million). Dans la zone Afrique du Nord et Moyen-Orient, l’audience hebdomadaire de France 24 s’établit à 22,4 millions de téléspectateurs, niveau en hausse de 1,4 million par rapport à 2022. Dans un contexte de très fortes tensions en 2023 à la suite des évènements survenus le 7 octobre en Israël et du conflit entre Israël et le Hamas, le paysage médiatique s’est polarisé. Les audiences de FMM pâtissent dans ce contexte de sa couverture médiatique non partisane, tandis que certaines chaînes panarabes (Al Jazeera et Al Arabia) ont réadapté leurs grilles pour offrir une couverture médiatique beaucoup plus orientée. Par ailleurs comme évoqué précédemment, les médias français peuvent pâtir d’une image dégradée car occidentaux. Malgré tout, France 24 double son audience en Algérie ou aux Émirats Arabes Unis et parvient à progresser globalement dans cette zone.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 En Europe, l’audience hebdomadaire de France 24 s’établit à 8,5 millions de téléspectateurs (en baisse de 1,5 million par rapport à 2022). Cette diminution s’inscrit dans un contexte baissier de consommation des chaînes d’information internationales en général. Celles-ci sont notamment concurrencées par les chaînes d’information nationales ou locales qui traitent aussi l’actualité internationale.
 
@@ -2670,7 +2600,6 @@ En Asie, l’audience hebdomadaire de RFI s’établit à 0,1 million d’audite
 En 2023, l’audience hebdomadaire broadcast de Monte Carlo Doualiya, mesurée dans 14 pays, s’établit à 7,6 millions d’auditeurs, en baisse de 1.7 million par rapport à 2022. Tout comme France 24, elle est impactée par l’instabilité de la zone et la forte polarisation observée au sein des paysages médiatiques locaux prenant clairement position dans le conflit Israël-Hamas, alors que MCD veille à apporter une information vérifiée et équilibrée. Par ailleurs, en Libye son émetteur de Tripoli a été coupé, entraînant mécaniquement une baisse importante de son audience.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 83 -->
 
 #### INDICATEUR
 
@@ -2725,7 +2654,6 @@ Tous environnements confondus, France Médias Monde enregistre en tout plus de 3
 - 18,7 millions de contenus délinéarisés consommés mensuellement pour les offres InfoMigrants (16,6 millions) et ENTR (2,1 millions).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 FMM affiche notamment des volumes de consultations de vidéos sur Facebook en forte progression en 2023 avec 155,1 millions de lancements par mois (+23 % par rapport à 2022). France Médias Monde attire par ailleurs en 2023 de nouveaux abonnés sur les réseaux sociaux (Facebook, Twitter, YouTube et Instagram - avec plus de 100 millions d’abonnés en cumulé), et aura également investi avec succès la plateforme de messagerie instantanée WhatsApp devenant la chaîne d’information la plus suivie sur ce réseau avec plus de 5 millions d’abonnés. En outre, les durées de visionnage des vidéos du groupe restent élevées avec plus de 6 minutes en moyenne par exemple sur YouTube, en progression versus 2022, durée particulièrement élevée pour ce type de plateformes. Ces chiffres sont d’autant plus importants dans le contexte évoqué précédemment d’une moindre valorisation des contenus des médias par les plateformes sociales ayant un double impact :
 
@@ -2764,7 +2692,6 @@ Commentaires techniques
 Conformément à la méthodologie retenue dans le COM 2020-2022, les charges de personnel correspondent au périmètre des comptes 64, hors charges à payer sur litiges et départs négociés et hors impact en masse salariale des nouveaux projets financés par des ressources externes, mais non encore engagés à la signature du COM 2020-2022 (projet ENTR).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 85 -->
 
 N.B. : le chiffre de 2021 a été recalculé afin d’intégrer correctement le retraitement de la masse salariale liée au projet ENTR.
 
@@ -2804,7 +2731,6 @@ L’augmentation globale de la masse salariale de 2,3 M€ entre 2022 et 2023 (d
 La baisse de 3,3 M€ par rapport à la prévision est quasi uniquement due aux économies réalisées en 2023 du fait du retard pris dans les recrutements sur les nouveaux postes prévus dans le budget et dans le comblement des postes vacants en lien avec des tensions sur certains segments du marché de l’emploi. Les effectifs totaux de FMM s’élèvent en 2023 à 1797 ETP (dont environ 40 ETP sur les projets financés par des bailleurs de fonds) contre 1783 ETP en 2022 (dont environ 34 ETP sur les projets bailleurs), soit une augmentation de 14 ETP liée principalement au renforcement des fonctions supports/transverses prévu dans le budget, à l’augmentation des projets financés par les bailleurs de fonds internationaux ainsi qu’à la hausse des intégrations prud’hommales.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -2849,7 +2775,6 @@ Au-delà de ces évolutions, il convient de rappeler que la progression des rece
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 87 -->
 
 Commentaires techniques
 
@@ -2882,7 +2807,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 L’index égalité femmes-hommes présente un total de 100 points en 2023. Cet excellent résultat, qui se confirme année après année, témoigne de la priorité donnée par FMM quant au respect de la parité.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -2917,7 +2841,6 @@ L’index égalité femmes-hommes présente un total de 100 points en 2023. Cet 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 89 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2958,7 +2881,6 @@ L’index égalité femmes-hommes présente un total de 100 points en 2023. Cet 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2989,7 +2911,6 @@ L’index égalité femmes-hommes présente un total de 100 points en 2023. Cet 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 91 -->
 
 ## Justification au premier euro
 
@@ -3030,7 +2951,6 @@ En termes d’activité, l’année 2023 a été marquée par les principaux fai
 - Un contexte de tensions internationales toujours plus fortes fragilisant la diffusion des médias de FMM : suspension de la diffusion de France 24 au Burkina Faso le 27 mars 2023 (qui fait suite à la coupure de RFI depuis décembre 2022), suspension de la diffusion de RFI et France 24 au Niger le 5 août 2023, poursuite de la suspension des deux médias au Mali et en Russie, coupure des émetteurs FM de MCD à Tripoli en Libye (début 2023) et à Khartoum au Soudan (début mai). Face à ces coupures, le groupe FMM mise sur des stratégies de contournement pour continuer d’apporter une information libre et indépendante dans ces régions : maintien de la diffusion en ondes courtes, réception directe par satellite, connexion à distance par VPN, sites miroirs, YouTube et autres accès aux réseaux sociaux disponibles, etc. ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - La poursuite de la lutte contre les infox et toutes les formes de manipulation, à travers notamment une quinzaine d’émissions référentes en la matière ((« Les Observateurs » ou « Info ou Intox » sur France 24, « Les dessous de l’infox » sur RFI, etc.) ainsi que le renforcement en 2023 de la structuration interne du groupe, au niveau transverse, avec la création d’une cellule de vérification et d’investigation numérique au sein de RFI (« InfoVérif »), en complémentarité avec la rédaction des Observateurs de France 24 qui s’appuie sur un réseau de 5 000 observateurs partout dans le monde ;
 
@@ -3049,7 +2969,6 @@ En termes d’activité, l’année 2023 a été marquée par les principaux fai
 Au global en 2023, FMM atteint un nouveau record sur le numérique avec 3,7 milliards de vidéos vues et démarrages audio toutes plateformes confondues (+7 % par rapport à 2022), ainsi qu’une empreinte numérique qui s’élève à 88 millions de contacts chaque semaine. Le groupe enregistre également près de 500 millions de visites dans ses environnements propriétaires. Sur les réseaux sociaux, RFI, France 24 et MCD continuent d’élargir leurs communautés avec un total de 113 millions d’abonnés (YouTube, X, Facebook, Instagram, TikTok, WhatsApp).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 93 -->
 
 À noter que, sur le plan de l’innovation, France Médias Monde s’est dotée en 2023 d’une « feuille de route de l’intelligence artificielle (IA) » pour pouvoir tirer profit des développements de l’IA dans ses activités en l’encadrant, et pour en permettre à tous une utilisation responsable garantissant un contrôle éditorial. Cette feuille de route comporte notamment un « guide des bonnes pratiques de l’IA pour les activités éditoriales », la structuration d’un comité de pilotage interne, une cartographie des usages et un plan de formation.
 
@@ -3066,7 +2985,6 @@ Ce résultat s’inscrit dans le cadre d’une dotation publique globale de 284,
 Après plusieurs années de contrainte budgétaire et de plans d’économies impliquant des efforts importants pour FMM (plan de départs volontaires, réduction des coûts de distribution, modération salariale, renégociation des contrats, économie sur les frais généraux, …), la dotation publique versée à FMM pour 2023 a donc permis à l’entreprise d’assurer ses missions dans un cadre budgétaire qui demeure contraint.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Dans le détail, le compte de résultat analytique « métier » de France Médias Monde pour l’année 2023 se présente comme suit :
 
@@ -3079,7 +2997,6 @@ Les principales évolutions financières sur l’année 2023 par rapport au budg
 - des économies sur les coûts techniques pour 1,1 M€ liées au retard de comblement de postes vacants et recrutements sur les nouveaux postes prévus dans le budget, à la baisse des frais de transmission et à des économies sur certaines prestations techniques (maintenance TV, administration réseaux, etc.). Ces économies ont permis de financer notamment le dépassement ponctuel enregistré sur le renouvellement de l’habillage et des décors de France 24 dans le cadre du lancement de la nouvelle grille de la chaîne ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 95 -->
 
 - une amélioration du résultat financier de 0,9 M€ due à l’augmentation des produits de placement dans le contexte de la hausse des taux d’intérêt ;
 
@@ -3110,7 +3027,6 @@ Au global, la somme de ces différents facteurs se traduit en 2023 par un résul
 - des économies à hauteur de 0,7 M€ prenant en compte la baisse de la variation de provision pour congés/CET/récupérations en partie compensée par la prise en compte pour la première fois cette année d’une nouvelle provision pour congés sur les arrêts maladies, ainsi que la baisse de la provision pour indemnités de départs en retraite (PIDR). En parallèle, l’augmentation d’une année sur l’autre du coût des litiges et départs transactionnels est en grande partie compensée par la non reconduction en 2023 de la prime de partage de la valeur versée en 2022.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Ces évolutions favorables ont permis de financer :
 
@@ -3135,7 +3051,6 @@ Ces évolutions favorables ont permis de financer :
 La loi de finances rectificative du 17 août 2022 a acté la suppression de la CAP dès 2022, avec l’instauration d’un mécanisme transitoire fondé sur le transfert d’une fraction du produit de la TVA jusqu’au 31 décembre 2024. Cette solution, adoptée par voie d’amendement au lieu de la « budgétisation » initialement annoncée par le Gouvernement, permet de maintenir un financement de l’audiovisuel public par une ressource affectée.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 97 -->
 
 Sur les plans fiscaux et financiers, le remplacement de la contribution à l’audiovisuel public (CAP) par une ressource publique désormais non assujettie à la TVA a comme conséquences pour FMM :
 
@@ -3148,7 +3063,6 @@ Ces nouvelles charges sont neutres financièrement pour FMM car intégralement c
 Afin de pouvoir suivre les évolutions de produits et de charges sur la période 2022 - 2023 sur des bases strictement comparables, les conséquences fiscales et financières de la suppression de la CAP ont été neutralisées dans la présentation du compte de résultat analytique « métier » et des principales évolutions décrites ci-dessus.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p098-t171 pages=98 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3182,7 +3096,6 @@ Afin de pouvoir suivre les évolutions de produits et de charges sur la période
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 99 -->
 
 ### Justification par action
 
@@ -3210,7 +3123,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 845 : Institut national de l'audiovisuel
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3249,7 +3161,6 @@ Depuis 2006 l’INA est l’un des responsables du dépôt légal du web de la c
 En application des dispositions de l’article 53 de la loi du 30 septembre 1986, un contrat d’objectifs et de moyens couvrant la période 2020-2022 a été signé le 7 mai 2021 (COM 5). De manière inédite, il comporte un volet commun à l’ensemble des entreprises audiovisuelles publiques, autour de cinq objectifs stratégiques qu’elles ont en partage, en sus d’un volet dédié aux objectifs fixés spécifiquement à l’Institut. Un avenant au COM 5 sera négocié pour l’année 2023 au cours de l’automne 2022.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 103 -->
 
 La dotation publique allouée à l’INA s’est élevée en 2023 à 99,9 M€ (dont 96 M€ en exploitation), en augmentation de 11,3 M€ par rapport à l’exercice précédent (88,6 M€) afin de financer les surcoûts liés à l’inflation, le surcroît d’investissements en travaux de rénovation énergétique mais également de compenser les effets fiscaux induits par la suppression de la contribution à l’audiovisuel public (CAP) en 2022. Ce niveau intègre la dotation complémentaire accordée à l’Institut par la loi du 30 novembre 2023 de finances de fin de gestion 2023 à hauteur de 6,3 M€, en raison d’une rupture de trésorerie sur l’exercice 2023 dans un contexte de forte inflation. Pour l’exercice 2023, le chiffre d’affaires des activités de l’INA devrait s’établir à 42,0 M€, stable par rapport à 2022.
 
@@ -3276,7 +3187,6 @@ Note : Sont présentées ci-après les données prévisionnelles d’arrêté de
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3315,7 +3225,6 @@ Le présent objectif, qui correspond à l’une des missions que l’INA s’est
 L’indicateur retenu pour apprécier la performance de la valorisation des archives auprès du grand public mesure le nombre de vidéos vues gratuitement par le grand public sur les supports numériques propriétaires de l’INA (ina.fr), comme sur les plateformes externes (Facebook, YouTube, Instagram, Twitter, TikTok). Cet indicateur permet de suivre l’activité de média patrimonial de l’INA à destination du grand public. Il reflète la performance des activités éditoriales de l’Institut sur les supports numériques.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 105 -->
 
 Analyse du résultat de l’indicateur 1.1
 
@@ -3360,7 +3269,6 @@ Source des données :
 Internet a profondément transformé l’activité de valorisation des archives de la radio et de la télévision de l’Institut : s’adressant auparavant exclusivement aux professionnels, l’INA s’adresse désormais également au grand public. Après l’ouverture en 2006 de son site ina.fr et la mise à disposition d’une partie de son fonds d’archives au grand public, l’INA s’est engagé dans une politique de curation, de production et d’éditorialisation s’adressant à tous les publics et déployée sur tous les supports, à travers l’animation de multiples vecteurs de diffusion : site Ina.fr, ou encore chaînes YouTube, Dailymotion et réseaux sociaux (Facebook, Twitter, Instagram, TikTok, Snapchat). En 2023, l’INA a poursuivi l’enrichissement de ses offres et a continué d’explorer toutes les opportunités de création et de diffusion offertes par les évolutions technologiques et des usages.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 L’année 2023 a été marquée par une consolidation des audiences sur les plateformes d’audience historiques (Facebook et YouTube qui représentent 70 % des vidéos vues) et une forte croissance sur les plateformes où l’INA a une présence plus récente (Instagram, TikTok). La stratégie éditoriale, marketing et de diffusion, menée en synergie tout au long de l’année explique ces audiences records avec 1,7 milliard de vidéos vues (+32 % par rapport à 2023) :
 
@@ -3401,7 +3309,6 @@ Source des données : INA.
 Remarque : Les données sont prévisionnelles.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 107 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3444,7 +3351,6 @@ Source des données : INA.
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3475,7 +3381,6 @@ Pour l’année 2023, la masse salariale (hors charges d’intermittence) compre
 - Frais généraux rapportés aux charges d’exploitation L’objectif est de limiter le poids des frais généraux. L’effort de maîtrise affirmé dans les précédents COM a permis de les stabiliser à des niveaux acceptables par une identification plus précise au travers d’une comptabilité analytique refondue, des procédures revues et la mise en œuvre de nombreux marchés d’encadrement des coûts récurrents (contractualisation de marchés ayant entraîné une baisse des coûts dans les domaines de la téléphonie, de la reprographie ou encore des supports informatiques).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 109 -->
 
 Pour l’année 2023, la masse salariale (hors charges d’intermittence) comprenant la mesure exceptionnelle destinée à compenser partiellement le coût de l’inflation s’établit à 68,5 M€ contre 66,9 M€ (hors mesure inflation) en 2022, soit un niveau inférieur par rapport aux prévisions du budget initial (69,6 M€) et conforme aux prévisions du budget rectificatif (68,6 M€). La masse salariale des personnels permanents progresse de 1,6 M€ tandis que l’enveloppe consacrée au personnel non permanent, notamment les CDD de remplacement, est stable. Le montant des frais généraux de l’INA s’établit à 3,4 M€ en 2023 soit un niveau supérieur à 2022 essentiellement dû à l’augmentation des dépenses énergétiques dans un contexte fortement inflationniste. Rapportée aux charges d’exploitation, la part des frais généraux s’établit à 7,4 %. Cet indicateur confirme l’efficacité de la démarche de maîtrise des charges engagée depuis 2015 et plus particulièrement sur celles relevant de la catégorie des frais généraux comme la téléphonie, mobile et fixe, les abonnements ou les fournitures administratives.
 
@@ -3539,7 +3444,6 @@ Le chiffre d’affaires réalisé s’établit à un niveau exceptionnel de 42,0
 - les recettes tirées des conventions atteignent 11,7 M€ (stable par rapport à 2022).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -3564,7 +3468,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 L’indicateur 3.3 illustre l’amélioration de l’index égalité femmes-hommes en 2023 (score de 99/100).
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 111 -->
 
 ## Présentation des crédits
 
@@ -3599,7 +3502,6 @@ L’indicateur 3.3 illustre l’amélioration de l’index égalité femmes-homm
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3640,7 +3542,6 @@ L’indicateur 3.3 illustre l’amélioration de l’index égalité femmes-homm
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 113 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3662,7 +3563,6 @@ L’indicateur 3.3 illustre l’amélioration de l’index égalité femmes-homm
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -3693,7 +3593,6 @@ Les chiffres de l’année 2023 sont en croissance et permettent à l’Institut
 - Le lancement sur la plateforme Snapchat : cette plateforme offre un modèle économique aux créateurs de contenus et la promesse d’une cible plus jeune des utilisateurs de ce réseau social. Le lancement a été réussi avec des contenus qui ont déjà cumulé plus de 4 millions de vues sur la plateforme.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 115 -->
 
 Les offres numériques lancées par l’Institut en 2020 ont continué à se développer en 2023 :
 
@@ -3714,7 +3613,6 @@ Enfin, des journalistes de la rédaction INA ont été invités à Votre télé 
 - Culture Prime En 2023, l’INA a poursuivi sa contribution à Culture Prime par la production hebdomadaire de contenus destinés aux réseaux sociaux, des contenus « magazine » ou en réaction à l’actualité. L’INA participe activement aux réflexions sur l’extension de cette offre à de nouveaux supports de distribution (à date limités à Facebook et Instagram).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - INA Podcast
 
@@ -3743,7 +3641,6 @@ La conséquence directe de cette évolution est une diminution globale du volume
 La situation des supports film et radio est assez comparable, entre poursuite du traitement des derniers fonds « inédits » (exemple du fonds Gambais conservé à Saint-Rémy l’Honoré pour les supports film), et remasterisation en hautes résolutions pour des usages éditoriaux et commerciaux en pleine croissance et de plus en plus exigeants en termes de qualité. Les programmes sont ainsi très régulièrement projetés en festival (La Rochelle, Cinéma du réel, Grand Rex Barbara…) ou exploités sur des plateformes avec une nécessité de restauration. Parallèlement, la poursuite des projets d’éditions internationales et surtout l’explosion de l’offre de podcasts exige un très haut niveau de qualité sur les fonds radio.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 117 -->
 
 Des analyses sont en cours pour estimer les volumes de fonds, tous supports confondus, qui resteraient à traiter en tant qu’inédits ou à remasteriser. De ces résultats découlera la définition d’une politique de conservation / élimination raisonnée, étayée notamment par les bonnes pratiques et recommandations d’institutions aux problématiques proches de celles de l’INA.
 
@@ -3762,7 +3659,6 @@ Enrichissement des collections patrimoniales Fin 2023, l’INA collecte, au titr
 Valorisation des archives L’INA a par ailleurs poursuivi sa politique d’organisation et de participation à des projets de valorisation à partir d’archives (colloques, programmes de recherche en partenariat avec des universités). Son activité de soutien auprès du monde de la recherche fait l’objet d’un suivi à travers les indicateurs 5.2 (en 2023, 12 études ont été publiées par l’INA ou avec la contribution de l’INA portant sur les représentations de genre dans les médias, pour une cible fixée à 10 études) et 6.3 du COM5 (en 2023, 115 chercheurs dont le corpus des sources est en tout ou partie constitué de documents issus des collections INA ont fait l’objet d’un soutien spécifique de l’INA en termes d’accompagnement et/ou diffusion pour une cible fixée à 45).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### La transmission des savoirs
 
@@ -3785,7 +3681,6 @@ En prévision des jeux olympiques et paralympiques de Paris 2024, l’INA a ouve
 La question de l’égalité des chances reste au cœur de la stratégie de l’école. En accueillant en septembre dernier les 64 étudiants de la quatrième promotion de la classe Alpha marrainée par Camille Diao, l’INA poursuit sa politique de diversité qui permet d’accompagner des jeunes quel que soit leur parcours et leur besoin spécifique. Ce dispositif est complété par un partenariat avec la Fondation Culture et Diversité mais aussi des projets d’ateliers audiovisuels menés dans des zones prioritaires (Bois l’Abbé, Brignoles).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 119 -->
 
 Les comptes de l’INA en 2023
 
@@ -3806,7 +3701,6 @@ Les charges liées aux amortissements, provisions et à la variation de la produ
 Pour l’année 2023, la masse salariale (hors charges d’intermittence) s’établit à 68,5 M€ (y compris inflation), en hausse de 1,6 M€ par rapport à 2022 (66,6 M€, hors inflation) mais un niveau inférieur aux prévisions du BI (69,6 M€) et quasi conforme au montant inscrit au BR (68,6 M€). La hausse contenue par rapport à 2022 confirme la bonne maîtrise de la masse salariale et les mesures prises en matière d’analyse des besoins opérationnels ; elle est également la conséquence d’un gel temporaire de certains recrutements.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Le résultat exceptionnel s’établit en 2023 à 3,7 M€, en augmentation de 1,8 M€ par rapport à l’exercice 2022 en raison notamment de la hausse des reprises de subventions d’investissements à hauteur des dotations aux amortissements des actifs financés avec la mise en service des travaux du programme France Relance.
 
@@ -3825,7 +3719,6 @@ Compte de résultat 2023 (arrêté prévisionnel des comptes) :
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 121 -->
 
 <!-- tableau id=p121-t171 pages=121 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3859,7 +3752,6 @@ Compte de résultat 2023 (arrêté prévisionnel des comptes) :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -3887,7 +3779,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 847 : TV5 Monde
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3922,7 +3813,6 @@ En 2023, l’action de TV5 Monde s’est inscrite dans le cadre de son plan stra
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 125 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3959,7 +3849,6 @@ Dans un contexte d’augmentation du total des charges d’exploitation de l’e
 Cette augmentation du coût des grilles de programmes est liée à la hausse des dépenses de programmes (poursuite en année pleine de l’émission dédiée aux enjeux environnementaux « A la vie, à la terre », production de la « Piste de la francophonie pour la planète », augmentation des programmes du Sud et indexations contractuelles des redevances aux agences de presse).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 2 – Développer la présence française et francophone dans le paysage audiovisuel mondial
 
@@ -4009,7 +3898,6 @@ Afrique du Nord et Moyen Orient : Kantar Africascope Maghreb ; Ipsos Lebanon –
 Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui déclarent avoir entendu parler de la marque TV5 Monde, ne serait-ce que de nom, par le nombre total de personnes interrogées. En Afrique francophone, 98 % des cadres et dirigeants interrogés, et 83 % des 15 ans et plus, déclarent connaître TV5MONDE, ce qui la classe 2e chaîne internationale sur les deux critères.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 127 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4026,7 +3914,6 @@ En Asie, le résultat tient de nouveau compte de l’intégration du Vietnam au 
 L’indicateur de notoriété qui complète les mesures d’audience de TV5MONDE est en baisse sur la cible des plus de 15 ans au Mali et au Sénégal, tout en restant à un niveau supérieur ou égal à 70 %. En Côte d’Ivoire et RDC où 9 adultes sur 10 connaissent TV5MONDE au moins de nom, les scores sont stables. Au Maghreb la notoriété de la chaîne auprès des cadres et dirigeants continue d’être plus élevée en Algérie et au Maroc, qu’en Tunisie. En Europe la moitié (49 %) des personnes à hauts revenus ciblées par l’étude Ipsos Affluent connaissent TV5MONDE.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -4060,7 +3947,6 @@ Sur les environnements propres les lectures vidéo sont en progression de +31 % 
 L’évolution la plus notable de l’offre numérique de TV5 Monde porte sur l’augmentation progressive du cumul horaire de la consommation non linéaire de programmes qui est passé de 4,9 à 27,9 millions d’heures vues par an entre 2018 et 2023 tous environnements confondus.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 129 -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -4101,7 +3987,6 @@ Ce ratio permet de suivre l’évolution des ressources provenant des financemen
 En 2023, le niveau prévisionnel des ressources propres dégagées par TV5 Monde est en baisse par rapport à 2022 et s’établit à 8,6 M€ (-7.8 %). Ces ressources sont constituées de recettes de distribution à hauteur de 72,8 % (69,9 % en 2022) et de recettes publicitaires à hauteur de 27,2 % (30,1 % en 2022). Elles représentent 7,2 % des ressources d’exploitation contre 8 % en 2022. Après deux ans de hausse, les recettes publicitaires diminuent de 16,5 %, soit -0,5 M€, niveau historiquement bas principalement en raison de la crise économique africaine et de l’augmentation de la concurrence des médias locaux qui captent des recettes autrefois dédiées au marché international. Les recettes de distribution diminuent de 0,3 M€ (-4 % par rapport à 2022) dans la continuité de l’année 2022. Elles subissent non seulement encore les effets de la crise sanitaire mondiale mais également ceux des guerres et conflits armés et de la crise économique qui en découle un peu partout dans le monde ; mais aussi (phénomène auparavant observé essentiellement en Amérique du nord), les recettes d’abonnement reculent également en raison de la transition du marché vers la plateformisation et de la concurrence d’offres pirates qui détournent une part du public local potentiel.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 L’indicateur de suivi « part des ressources propres élargies », qui intègre les ressources versées par les partenaires francophones au budget des « frais communs » de TV5 Monde (chacun d’entre eux finançant son apport en programmes sur son budget propre ; autrement dit hors budget de la chaîne), s’élève à 32,1 % (contre 33,6 % en 2022) du fait de la baisse des ressources commerciales et de la progression de la dotation française.
 
@@ -4147,7 +4032,6 @@ Note : les données sont issues d’une reprévision.
 La baisse porte entièrement sur les effectifs non permanents (-14,5 ETP) et résulte en grande partie de la moindre nécessité de couverture de l’actualité évènementielle (en 2022 était lancée la guerre en Ukraine) mais aussi de la politique de réduction de la précarité. Le nombre de permanents reste inférieur aux objectifs en raison de difficultés de recrutements pour remplacer certains départs dans des secteurs en tension. Ces difficultés sont progressivement réduites à la suite de l’augmentation des salaires à l’embauche pour se rapprocher des normes du marché.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 131 -->
 
 ###### Évolution des frais généraux
 
@@ -4176,7 +4060,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 L’index d’égalité femmes-hommes présente un total de 98 points sur un maximum de 100 points atteignables, en baisse d’un point par rapport à 2022 sur l’indicateur écart de rémunérations car un déficit de candidates féminines a été constaté lors de recrutements sur des postes techniques à des niveaux de salaires élevés.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -4209,7 +4092,6 @@ L’index d’égalité femmes-hommes présente un total de 98 points sur un max
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 133 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4249,7 +4131,6 @@ L’index d’égalité femmes-hommes présente un total de 98 points sur un max
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -4274,7 +4155,6 @@ L’index d’égalité femmes-hommes présente un total de 98 points sur un max
 Sur le plan éditorial, TV5 Monde a poursuivi la sensibilisation aux enjeux environnementaux avec quatre nouveaux numéros de son magazine-documentaire environnemental « A la vie, à la terre » et l’événement « Piste de la francophonie pour la planète » 19H de direct depuis 17 destinations notamment des outre-mer. Les chaînes ont diffusé 3359 heures de programmes labellisés « chaîne de la planète » contre 2737 heures en 2022. Plus généralement, la ligne éditoriale s’inscrit dans la continuation de la promotion des quatre valeurs fondamentales de la Charte TV5 (Diversité culturelle ; Développement des connaissances ; Démocratie ; Développement durable).
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 135 -->
 
 Au cours de l’exercice 2023, les échanges avec la direction de la législation fiscale ont conduit à revoir la quote-part de ressources de TV5MONDE non soumise à TVA, ce qui fait passer de 67 % à 90 % la masse salariale soumise à la taxe sur les salaires, soit un surcoût de 250 k€.
 
@@ -4297,7 +4177,6 @@ Le budget affecté à TV5MONDEplus (hors dépenses destinées à approvisionner 
 Les autres charges d’exploitation (coûts liés à la cybersécurité et à la sûreté des locaux) atteignent 2,4 M€, et sont en augmentation par rapport à 2022 (+0,2 M€).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Compte tenu des autres résultats (financier et exceptionnel) qui représentent globalement une charge de 0,2 M€, le compte de résultat 2023 consolidé par métier de TV5 Monde, incluant sa filiale nord-américaine devrait être exécuté en légère perte (pertes générées par la filiale américaine correspondant à des investissements réalisés pour TV5MONDEplus financés sur les réserves de TV5 USA).
 
@@ -4314,7 +4193,6 @@ Les comptes sociaux de la SAS TV5MONDE dégagent quant à eux un résultat net c
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 137 -->
 
 <!-- tableau id=p137-t171 pages=137 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4348,7 +4226,6 @@ Les comptes sociaux de la SAS TV5MONDE dégagent quant à eux un résultat net c
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 

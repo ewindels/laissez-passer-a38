@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à divers services de l'État ou organismes gérant des services publics
 
@@ -109,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À DIVERS SERVICES DE L'ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l'État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -126,7 +123,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 Avances à divers services de l'État ou organismes gérant des services BILAN DE LA PROGRAMMATION PLURIANNUELLE publics Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -161,7 +157,6 @@ L’indicateur donne le nombre d’avances ayant donné lieu à :
 L’objectif est le strict respect de la durée initiale de l'avance pour toutes les avances accordées.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l'État ou organismes gérant des services publics Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -203,7 +198,6 @@ Précisions méthodologiques (a) Sur le programme 824, les avances successivemen
 Source des données : Direction générale du Trésor.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET RECETTES publics Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -244,14 +238,12 @@ Sur le programme 823, la consommation de crédits de paiement a été inférieur
 - une recette supplémentaire de 0,7 M€ résultant d'un excédent de recette de 2,3 M€ versé par la Cité de la Musique tandis que l'Institut national de recherches archéologiques préventives (INRAP) a versé 1,6 M€ de moins que le montant prévu en LFI.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l'État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 Sur le programme 824, les recettes ont été supérieures de 1,3 M€ et la consommation de CP a été inférieure de 6,0 M€. L'incidence est une amélioration du solde de 7,3 M€. En effet, poursuivant sa politique de désendettement, le BACEA a procédé à un remboursement anticipé de 1,3 M€ tandis que son besoin de financement a été inférieur de 6,0 M€ à celui prévu en LFI.
 
 Sur le programme 825, l'amélioration du solde entre prévision et réalisation est de 15 M€. En effet, l'Office national d'indemnisation des accidents médicaux (ONIAM) n'a pas eu de besoin de financement. 15 M€ de CP prévus en LFI n'ont pas été consommés.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET RECETTES publics Mission 13 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -284,7 +276,6 @@ Le montant de crédits consommés par l’ASP s’élève à 13 488,5 M€. L’
 Sur le programme 823, les remboursements des avances accordées dont bénéficient l’Agence de financement des infrastructures de transport de France (AFITF)(19,7 M€) et la chambre de commerce et d’industrie de Guyane (0,3 M€) sont conformes aux prévisions.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à divers services de l'État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 Quatre remboursements diffèrent de la prévision :
 
@@ -307,7 +298,6 @@ Conformément à la prévision de la LFI, le BACEA a remboursé une partie des a
 En l'absence de besoin de l'Office national d'indemnisation des victimes d'accidents médicaux (ONIAM), aucune avance n'a été octroyée depuis la création du programme 825. Par conséquent, aucune recette n'a été encaissée sur ce programme.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 Avances à divers services de l'État ou organismes gérant des services RÉCAPITULATION DES CRÉDITS publics Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -338,7 +328,6 @@ En l'absence de besoin de l'Office national d'indemnisation des victimes d'accid
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à divers services de l'État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -356,7 +345,6 @@ En l'absence de besoin de l'Office national d'indemnisation des victimes d'accid
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 Avances à divers services de l'État ou organismes gérant des services RÉCAPITULATION DES CRÉDITS publics Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -374,7 +362,6 @@ En l'absence de besoin de l'Office national d'indemnisation des victimes d'accid
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 821 -->
 
 # Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune
 
@@ -389,7 +376,6 @@ En l'absence de besoin de l'Office national d'indemnisation des victimes d'accid
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -402,7 +388,6 @@ Les avances de ce programme s’inscrivent dans le cadre particulier du mode de 
 Conformément aux règles financières applicables en matière d’avances, fixées par l'article 24 de la loi organique relative aux lois de finances (LOLF), l’opération de préfinancement des aides agricoles communautaires par des avances du Trésor est neutre financièrement pour l’État.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 Avances à l'Agence de services et de paiement, au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -437,7 +422,6 @@ Conformément aux règles financières applicables en matière d’avances, fix�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -464,7 +448,6 @@ Conformément aux règles financières applicables en matière d’avances, fix�
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 Avances à l'Agence de services et de paiement, au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -482,7 +465,6 @@ Conformément aux règles financières applicables en matière d’avances, fix�
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -517,7 +499,6 @@ En raison de la mise en œuvre de la nouvelle politique agricole commune(PAC) en
 Initialement estimé à 7,2 Md€, le besoin d’avances du Trésor a dû être relevé à 16 Md€ au titre de l’année 2016 afin d’assurer la continuité du paiement des aides agricoles et, notamment, la transition entre le dispositif national ponctuel d’ATR mis en place fin 2015 et les aides de la PAC payées régulièrement en 2016.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -553,7 +534,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -562,7 +542,6 @@ Le solde (P6) de 841 490 629 € résulte de l'écart en exécution entre les mo
 En effet, les programmes d'avances sont dotés d'un plafond annuel de crédits. Les crédits ouverts mais non consommés ne sont pas reportés sur l'exercice suivant. De même, les avances sont octroyées annuellement. Les montants octroyés mais non consommés sont perdus et n'ouvrent droit à aucun crédit au titre des exercices ultérieurs.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -606,7 +585,6 @@ La loi de finances initiale a ouvert sur ce programme 16 000 M€ de crédits en
 Le montant de crédits consommé par l’ASP s’élève à 13 488,5 M€. L’écart entre le montant des avances octroyées et le montant consommé s’explique par l’évolution constatée de la trésorerie disponible de l’ASP. Les avances ont fait l’objet de tirages qui ont eu lieu entre le 15 février et le 22 décembre 2016.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le remboursement de l’avance a été réalisé en deux versements :
 
@@ -617,7 +595,6 @@ Le remboursement de l’avance a été réalisé en deux versements :
 Le schéma de préfinancement des aides agricoles communautaires combine ainsi avance du Trésor et emprunt bancaire. Le but est de concilier le besoin de financement de l’ASP, en minimisant ses frais financiers, avec les contraintes de trésorerie de l’État.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 823 -->
 
 # Avances à des organismes distincts de l'État et gérant des services publics
 
@@ -632,7 +609,6 @@ Le schéma de préfinancement des aides agricoles communautaires combine ainsi a
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -649,7 +625,6 @@ Les avances de moyen terme doivent financer exclusivement des dépenses d’inve
 L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Elle veille dans la limite de ses prérogatives au respect des règles d’utilisation des avances du Trésor, notamment leur remboursement à la date prévue. Cependant, elle n’assure pas la tutelle des organismes bénéficiaires de l’avance. Elle dispose de moyens limités pour contraindre un service bénéficiaire au remboursement de l’avance.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -684,7 +659,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -711,7 +685,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -729,7 +702,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 (*) y.c. FDC et ADP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -750,7 +722,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -781,7 +752,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p036-t161 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -817,7 +787,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 37 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -826,7 +795,6 @@ Le solde (P6) de 25 000 000 € résulte de l'écart en exécution entre les mon
 En effet, les programmes d'avances sont dotés d'un plafond annuel de crédits. Les crédits ouverts mais non consommés ne sont pas reportés sur l'exercice suivant. De même, les avances sont octroyées annuellement. Les montants octroyés mais non consommés sont perdus et n'ouvrent droit à aucun crédit au titre des exercices ultérieurs.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -860,7 +828,6 @@ Les crédits sont répartis en deux enveloppes. Comme chaque année, une envelop
 Par ailleurs, une enveloppe de 6 M€ a été ouverte pour le financement de l’Agence pour l’enseignement français à l’étranger (AEFE). Elle a permis d’octroyer une avance de 3,2 M€ à l’AEFE. La réduction du montant résulte de l’analyse fine du besoin de financement suscité par les projets de l’AEFE au cours de l’année 2016. Le montant de crédits effectivement consommé par l’AEFE est 2,9 M€. L'avance fera l'objet de remboursements entre 2017 et 2028.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 824 -->
 
 # Avances à des services de l'État
 
@@ -875,7 +842,6 @@ Par ailleurs, une enveloppe de 6 M€ a été ouverte pour le financement de l�
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances à des services de l'État Programme n° 824 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -892,7 +858,6 @@ Un tel mode de financement n’a cependant pas vocation à être pérenne, confo
 La durée classique des avances accordées au BACEA au cours des dernières années est de douze ans. Néanmoins, afin d’assurer leur adéquation au besoin de financement du BACEA, des avances pourraient être octroyées pour une durée plus faible. Ainsi, la convention d’avance établie en 2016 propose au BACEA une durée d’amortissement des avances flexible, assortie d’un plafond de douze ans. Lors de chaque tirage, le BACEA peut déterminer librement la durée de l’emprunt dans la limite de ce plafond, y compris pour une durée infra-annuelle. Ceci permettra d’assurer la correspondance entre la durée de l’avance tirée et le besoin de financement du BACEA.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -927,7 +892,6 @@ La durée classique des avances accordées au BACEA au cours des dernières ann�
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à des services de l'État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -954,7 +918,6 @@ La durée classique des avances accordées au BACEA au cours des dernières ann�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 43 -->
 
 <!-- tableau id=p043-t237 pages=43 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -972,7 +935,6 @@ La durée classique des avances accordées au BACEA au cours des dernières ann�
 (*) y.c. FDC et ADP
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1003,7 +965,6 @@ La durée classique des avances accordées au BACEA au cours des dernières ann�
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Avances à des services de l'État Programme n° 824 45 -->
 
 <!-- tableau id=p045-t161 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1039,7 +1000,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1048,7 +1008,6 @@ Le solde (P6) de 6 000 000 € résulte de l'écart en exécution entre les mont
 En effet, les programmes d'avances sont dotés d'un plafond annuel de crédits. Les crédits ouverts mais non consommés ne sont pas reportés sur l'exercice suivant. De même, les avances sont octroyées annuellement. Les montants octroyés mais non consommés sont perdus et n'ouvrent droit à aucun crédit au titre des exercices ultérieurs.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Avances à des services de l'État Programme n° 824 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1078,7 +1037,6 @@ Les crédits ouverts en LFI pour 2016 à hauteur de 112,6 M€ n'ont pas été i
 Le BACEA poursuit depuis 2015 une trajectoire de désendettement, notamment par une diminution du stock d'avances : d'une part, le montant de crédits ouverts en 2016 est en baisse par rapport à 2015 (167,9 M€) ; d'autre part, le renforcement de la capacité d’autofinancement du BACEA a permis une consommation de crédits inférieure de 6 M€ aux prévisions.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 825 -->
 
 # Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex
 
@@ -1093,7 +1051,6 @@ Le BACEA poursuit depuis 2015 une trajectoire de désendettement, notamment par 
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1106,7 +1063,6 @@ La loi de finances rectificative pour 2011 a instauré un mécanisme de solidari
 En outre, comme le permet l’article 24 de la loi organique relative aux lois de finances, le décret n° 2013-909 du 10 octobre 2013 exonère d’intérêts les avances de l’État à l’ONIAM au titre de l’indemnisation des victimes du Benfluorex.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 51 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1143,7 +1099,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1168,7 +1123,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 53 -->
 
 <!-- tableau id=p053-t237 pages=53 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1186,7 +1140,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 (*) y.c. FDC et ADP
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1218,7 +1171,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de JUSTIFICATION AU PREMIER EURO l'indemnisation des victimes du Benfluorex Programme n° 825 55 -->
 
 <!-- tableau id=p055-t161 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1253,7 +1205,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 

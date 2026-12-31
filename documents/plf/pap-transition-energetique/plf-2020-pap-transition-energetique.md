@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Transition énergétique
 
@@ -100,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transition énergétique Mission PRÉSENTATION DU COMPTE PLF 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -141,7 +138,6 @@ c) Le remboursement aux opérateurs du service public de l'électricité du déf
 d) La compensation, en application de l'article L. 121-36 du même code, des charges imputables aux obligations de service public assignées aux fournisseurs de gaz naturel au titre de l'obligation d'achat de biogaz ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DU COMPTE Transition énergétique Mission 9 -->
 
 e) La régularisation, mentionnée au premier alinéa de l'article L. 121-41 du même code, des dépenses du d du présent 2° ainsi que la charge ou le produit mentionné au second alinéa du même article L. 121-41 et induit par les dépenses du même d ;
 
@@ -154,7 +150,6 @@ h) Lorsqu'elles sont liées à l'implantation d'installations produisant de l'é
 i) Des versements au profit des gestionnaires des réseaux publics d’électricité pour des projets d’interconnexion et pour un montant maximum cumulé de 42,7 millions d’euros.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transition énergétique Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -182,7 +177,6 @@ L’évolution des crédits du CAS « Transition énergétique » entre la loi
 La stabilité des crédits de soutien aux énergies renouvelables (programme 764) par rapport au projet de loi de finances initiale pour 2019 procède quant à elle de deux effets antagonistes : la hausse des dépenses de soutien entre 2019 et 2020 liée à la poursuite du développement des filières renouvelables est compensée par l’augmentation du prix de marché moyen de l’énergie et de la capacité sur la même période.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Transition énergétique Mission 11 -->
 
 <!-- tableau id=p011-t150 pages=11 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -203,7 +197,6 @@ La loi relative à la transition énergétique pour la croissance verte vise à 
 L’augmentation des dépenses du compte d’affectation spéciale « Transition énergétique » contribuera à l’atteinte de ces objectifs à hauteur de 368 M€ en 2020 au titre du grand plan d’investissement.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transition énergétique Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -222,7 +215,6 @@ L’augmentation des dépenses du compte d’affectation spéciale « Transitio
 (+ : excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Transition énergétique Mission 13 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -245,7 +237,6 @@ En outre, les revenus tirés de la mise aux enchères des garanties d’origine 
 La somme de ces trois recettes permettra de couvrir les crédits inscrits dans le projet de loi de finances pour 2020.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transition énergétique Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -280,7 +271,6 @@ La somme de ces trois recettes permettra de couvrir les crédits inscrits dans l
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Transition énergétique Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -307,7 +297,6 @@ La somme de ces trois recettes permettra de couvrir les crédits inscrits dans l
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 764 -->
 
 # Soutien à la transition énergétique
 
@@ -325,7 +314,6 @@ La somme de ces trois recettes permettra de couvrir les crédits inscrits dans l
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -352,7 +340,6 @@ Dans certains cas, la réalisation d’études techniques (ex : identification 
 Concernant le gaz naturel, l’objectif est de porter la part des énergies renouvelables à 10 % de la consommation à l’horizon 2030. Cet objectif passe notamment par un développement de l’injection du biométhane dans les réseaux de transport et de distribution de gaz naturel. Les surcoûts supportés par les fournisseurs de gaz naturel au titre de l’achat du bio-méthane injecté donnent lieu également à compensation via le programme 764, par référence au prix moyen constaté sur le marché de gros du gaz naturel ; le programme supporte aussi la prise en compte des coûts de gestion du dispositif.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Soutien à la transition énergétique Programme n° 764 19 -->
 
 ### 2- Soutenir le développement des effacements de consommation
 
@@ -375,7 +362,6 @@ La loi relative à la transition énergétique pour la croissance verte a introd
 ### INDICATEUR Volume de bio-méthane injecté
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien à la transition énergétique Programme n° 764 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -408,7 +394,6 @@ Les prévisions 2019 et 2020 de la production totale d’électricité se fonden
 Il est à noter que la programmation pluriannuelle de l’énergie pour la métropole sera révisée avant la fin de l’année 2019 et qu’il conviendra d’actualiser les objectifs pour les années suivantes en conséquence dans la prochaine loi de finances.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien à la transition énergétique Programme n° 764 21 -->
 
 ### OBJECTIF
 
@@ -433,7 +418,6 @@ L’indicateur est calculé par la Commission de régulation de l’énergie en 
 Dans le cadre de sa délibération du 11 juillet 2019 relative à l’évaluation des charges de service public de l’énergie, et sur la base des prévisions d’achat des fournisseurs de gaz naturel, la Commission de régulation de l’énergie (CRE) prévoit l’injection d’environ 2,99 TWh PCS de bio-méthane en 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -464,7 +448,6 @@ Dans le cadre de sa délibération du 11 juillet 2019 relative à l’évaluatio
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 23 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -493,7 +476,6 @@ Dans le cadre de sa délibération du 11 juillet 2019 relative à l’évaluatio
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p024-t226 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -507,7 +489,6 @@ Dans le cadre de sa délibération du 11 juillet 2019 relative à l’évaluatio
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -532,7 +513,6 @@ Les montants inscrits correspondent aux charges au titre de 2020. Il est à note
 Conformément au code de l’énergie, le paiement effectif des charges prévisionnelles pour l’année N de mars de l’année N à février de l’année N+1 est ainsi mis en œuvre en prenant en compte outre les charges prévisionnelles au titre de l’année N, des écarts de mise à jour de la prévision au titre de l’année N-1 et de constatation des charges au titre des années antérieures, ainsi que de la régularisation des frais financiers et frais de gestion du dispositif conformément aux évaluations de la Commission de régulation de l’énergie. Toutefois, il convient de rappeler que l’Etat inscrit en loi de finances initiale au titre de l’année N le montant de la meilleure prévision des charges que supporteront chaque année les opérateurs, c’est-à-dire les charges au titre de l’année N estimées par la Commission de régulation de l’énergie. Ainsi, les montants prévus dans le projet de loi de finances pour 2020 correspondent aux charges prévisionnelles des opérateurs au titre de 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -568,7 +548,6 @@ Conformément au code de l’énergie, le paiement effectif des charges prévisi
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -614,7 +593,6 @@ Au regard des prévisions communiquées par la Commission de régulation de l’
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p028-t173 pages=28 -->
 - **Titre** : En 2020, ce coût est composé principalement à 58 % par les charges de la filière photovoltaïque et à 26 % par celles de la filière éolienne.
@@ -656,7 +634,6 @@ Par ailleurs, les éventuels contentieux résultant des procédures d’appels d
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 29 -->
 
 Cette dépense correspond au financement des appels d’offres prévus par l’article L 271-4 du code de l’énergie organisés à partir de 2018 et visant à développer les capacités d’effacement de consommation électrique. Le montant prévisionnel retenu pour l’appel d’offres au titre de l’année 2020 dans le cadre de la délibération du 11 juillet 2019 de la Commission de régulation de l'énergie s’élève à 40 M€.
 
@@ -696,7 +673,6 @@ Afin de favoriser l’injection de biométhane dans les réseaux de transport et
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 04 0,4%
 
@@ -722,7 +698,6 @@ Cette dotation matérialise l’engagement de la France, pris auprès de la Comm
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 765 -->
 
 # Engagements financiers liés à la transition énergétique
 
@@ -739,7 +714,6 @@ Cette dotation matérialise l’engagement de la France, pris auprès de la Comm
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -770,7 +744,6 @@ L’arrêté du 13 mai 2016, pris en application de l’article R 121-31 du code
 Le programme 765 retrace également les remboursements liés aux régimes d’exonération de l’ancienne contribution au service public de l’électricité : les entreprises consommant plus de 7 GWh pouvaient demander le remboursement de la contribution payée au-delà de 0,5 % de leur valeur ajoutée. Cette disposition s’appliquant aux consommations réalisées jusqu’au 31 décembre 2015, des demandes de remboursements, soumises à la validation de la Commission de régulation de l’énergie, ont eu lieu jusqu’en 2018.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Engagements financiers liés à la transition énergétique PRÉSENTATION STRATÉGIQUE Programme n° 765 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -797,7 +770,6 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -820,7 +792,6 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Engagements financiers liés à la transition énergétique PRÉSENTATION STRATÉGIQUE Programme n° 765 35 -->
 
 <!-- tableau id=p035-t226 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -833,7 +804,6 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -848,7 +818,6 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 37 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -884,7 +853,6 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 

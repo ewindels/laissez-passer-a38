@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -226,7 +225,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Enseignement scolaire
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Enseignement scolaire Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -247,7 +245,6 @@ La rentrée 2022 a été aussi l’occasion de mesures importantes en faveur des
 Mais l’école en 2023 sera aussi une école qui participe pleinement à l’ouverture au monde et à préparer les jeunes aux défis sociétaux. Ceux que pose la transition écologique d’abord, que l’école doit prendre en charge au travers des savoirs enseignés, mais aussi en tant que lieu de vie, grâce à son organisation et à son bâti qui sont l’œuvre des collectivités territoriales. Le défi du projet républicain ensuite, qui doit rassembler élèves et personnels autour des valeurs de laïcité et d’égalité notamment.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Enseignement scolaire Mission 11 -->
 
 Afin de faire face à ces enjeux, le président de la République et la première ministre ont souhaité renouveler les méthodes de travail, en laissant une place plus forte à la liberté pédagogique et aux initiatives locales en renforçant le lien entre l’école, les parents, les collectivités territoriales et les acteurs de la société civile.
 
@@ -268,7 +265,6 @@ Les évaluations nationales en français et les évaluations des écoles ou des 
 De la même façon, l’étude TIMSS (Trends in International Mathematics and Science Study), qui a mesuré les performances en mathématiques et en sciences d’environ 4 000 élèves de niveau CM1 et 4 000 élèves de niveau 4e à la rentrée 2019, a montré que la France est en deçà de la moyenne de l’OCDE. Ainsi, la mise en œuvre du Plan mathématiques à l’école primaire, est poursuivie et amplifiée. Il bénéficiera à un nombre de plus en plus élevé de professeurs des écoles. Le collège bénéficiera, lui aussi, de la continuation du Plan mathématiques, avec la poursuite de l’édition de guides de référence et de la formation des professeurs.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Enseignement scolaire Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### Des mesures pour élever le niveau général au collège
 
@@ -291,7 +287,6 @@ La voie professionnelle, quant à elle, est au cœur de la formation aux métier
 Dans un monde de plus en plus ouvert, la maîtrise des langues vivantes est devenue une compétence essentielle pour la réussite des élèves. La mise en place du test Ev@lang collège en anglais au printemps 2022 – 800000 élèves concernés –- a révélé qu’un élève sur deux n’obtient pas le niveau A2 du cadre européen commun de référence (CECRL) en fin de cycle 4 même si 20 % d’entre eux atteignent tout de même le niveau A1+. Sans remettre en cause l’enseignement des autres langues vivantes étrangères, un plan d’actions ambitieux a été lancé à la rentrée pour que 80 % des élèves accèdent au niveau le niveau A d’ici les 3 prochaines années. Parallèlement, la précocité des apprentissages linguistiques à l’école primaire continuera d’être encouragée et développée, notamment par la création d’écoles dites « bilingues » offrant des enseignements « de » et « en » langue vivante étrangère.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Enseignement scolaire Mission 13 -->
 
 ##### Une École engagée pour l’égalité et la mixité
 
@@ -314,7 +309,6 @@ La diversification des modes de scolarisation des élèves en situation de handi
 L’ensemble de ces mesures est conforté par des dispositifs d’appui aux écoles et établissements scolaires (équipes mobiles médico-sociale), aux familles (réseaux départementaux d’accompagnement renforcé pour soutenir les familles) et aux élèves grâce au développement d’une offre de service d’accompagnement spécialisé des enfants en situation de handicap (Sessad). En effet, le succès de l’École inclusive repose sur les capacités collectives et leur coordination, communauté éducative en premier lieu, mais aussi collectivités territoriales, administrations du secteur social et médico-social, professionnels de santé, à continuer de faire en sorte que tous les élèves qui doivent être accueillis le soient, mais aussi que leurs conditions d’accueil, d’accompagnement, notamment pédagogique, et d’apprentissage permettent en toute circonstance leur épanouissement et leur plein accomplissement.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Enseignement scolaire Mission Présentation stratégique de la mission PLF 2023 -->
 
 Cibler la difficulté scolaire pour mieux la prendre en compte et la traiter dès le plus jeune âge est un levier d’action prioritaire. Plusieurs mesures sont maintenant déployées. Le vaste investissement consacré depuis 2017 au dédoublement des classes dans les écoles maternelles et élémentaires en réseau d’éducation prioritaire est un marqueur fort de cette politique de lutte contre les inégalités. Le plafonnement hors éducation prioritaire des classes de grande section, CP et CE1 à 24 élèves permet également d’améliorer les conditions d’apprentissage à un âge déterminant pour l’acquisition des savoirs fondamentaux afin de favoriser l’atteinte de l’objectif « 100 % de réussite en primaire ». Les évaluations repères de début de CP et CE1 sont poursuivies et améliorées afin de faciliter le diagnostic des besoins des élèves par les professeurs pour une meilleure personnalisation des enseignements.
 
@@ -329,7 +323,6 @@ Une plus grande mixité scolaire est nécessaire. La mobilisation des internats 
 De même, une attention particulière continue également d’être portée au maintien d’un service public d’éducation de qualité dans les territoires ruraux isolés, notamment en permettant par l’école la mise en œuvre de projets d’éducation artistique et culturelle et sportifs. L’expérimentation des Territoires éducatifs ruraux (TER) est poursuivie et adaptée en lien avec l’école du futur. L’école doit pouvoir, en associant les collectivités territoriales, contribuer à la dynamisation et à l’attractivité de ces territoires. C’est également le sens de la création de près de 20 établissements service jeunesse sur tout le territoire.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Enseignement scolaire Mission 15 -->
 
 L’importance de l’orientation comme facteur d’égalité des chances n’est plus à démontrer. Accompagner et préparer les élèves vers leur avenir constitue le troisième objectif de la mission « Favoriser la poursuite d’études des jeunes à l’issue de la scolarité secondaire », qui rend compte de l’obligation du collège et du lycée d’apporter une attention particulière à l’orientation des élèves. L’orientation se construit dès la classe de sixième et tout au long de la scolarité grâce au parcours Avenir. Au même titre que le renforcement pédagogique mis en œuvre tout au long de la scolarité, celui des activités liées à l’orientation est déterminant pour lutter contre le décrochage dont le repérage des signes avant-coureurs est une priorité.
 
@@ -346,7 +339,6 @@ Le lycée est également un atout pour faciliter le parcours des élèves vers l
 La transformation du lycée professionnel, permet aux élèves de terminale de choisir entre un module d’insertion professionnelle et d’entrepreneuriat et un module de poursuite d’études. Une meilleure lisibilité des parcours est également favorisée par le développement de campus des métiers et des qualifications d’excellence créés en lien étroit avec chaque région. Les enjeux d’égalité concernent aussi la découverte du monde du travail, alors que les plus informés des élèves sont ceux qui, souvent, poursuivront les études les plus longues et auront les meilleures conditions pour construire progressivement leur parcours. L’expérimentation Avenir pro, mise en place dans une centaine de lycées professionnels en 2021-2022, est étendue. Il s’agit concrètement de proposer un accompagnement personnalisé par des conseillers Pôle emploi qui aide les élèves en dernière année de lycée professionnel (CAP et/ou
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Enseignement scolaire Mission Présentation stratégique de la mission PLF 2023 -->
 
 Bac Pro) à : comprendre le marché du travail et les attentes des employeurs ; identifier leurs atouts et leurs besoins ; connaître les outils et services à leur disposition pour mener leurs démarches ; mettre en œuvre des actions efficaces pour concrétiser leur projet.
 
@@ -373,7 +365,6 @@ Le développement de l’expression orale, qui est au cœur des transformations 
 La pratique régulière de l’activité sportive par les élèves est une condition de leur bonne santé, du dépassement de soi et de la cohésion de groupe. L’éducation physique et sportive en constitue l’élément fondamental. Elle doit pouvoir être complétée par une activité physique régulière. Ainsi les trente minutes d’activité physique quotidienne sont généralisées à compter de la rentrée dans toutes les écoles de France. Les professeurs des écoles seront accompagnés pour faciliter l’intégration de cette activité dans la journée des élèves. En outre, les collèges volontaires mettent en place, à titre expérimental, une organisation des emplois du temps permettant à tout ou partie de leurs élèves de pouvoir faire deux heures d’activités sportives sur le temps périscolaire, dans des clubs ou associations sportives. Cette expérimentation concerne près de 140 collèges dans les 30 académies pour l’année scolaire 2022-2023.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Enseignement scolaire Mission 17 -->
 
 Les enseignements spécifiques d’éducation socio-culturelle assurent également cette mission au sein de l’enseignement agricole en consacrant le rôle fondamental joué par la culture dans le développement personnel du jeune et l’apprentissage de la citoyenneté.
 
@@ -398,7 +389,6 @@ La volonté d’être au plus près des personnels pour renforcer l’attractivi
 La préprofessionnalisation a également permis d’élargir le vivier en ouvrant plus tôt aux étudiants qui le souhaitent l’expérience de l’enseignement et d’attirer vers les métiers de l’enseignement les étudiants en situation financière moins favorisée, en leur offrant la possibilité d’un contrat spécifique d’assistant d’éducation de trois ans, ce qui sécurise leur parcours jusqu’au concours de recrutement. À terme, le dispositif doit bénéficier à 9 000 étudiants de la L2 au M1.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Enseignement scolaire Mission Présentation stratégique de la mission PLF 2023 -->
 
 De plus, le ministère de l’Éducation nationale et de la Jeunesse s’est doté d’un schéma directeur de la formation continue de ses personnels pour les années 2022 à 2025. Il intègre les orientations pour la formation professionnelle tout au long de la vie de la fonction publique. Six axes sont déclinés, notamment : Incarner, faire vivre et transmettre les valeurs de la République et les principes généraux de l’éducation ; Accompagner le développement professionnel de l’ensemble des agents et des collectifs de travail par la transformation des politiques RH et de formation qui illustrent à la fois la volonté de fédérer l’ensemble de la communauté éducative autour d’une conception partagée de ces valeurs mais aussi le souci de valoriser les ressources humaines par la formation et d’accompagner le développement professionnel des personnels. Dans le prolongement de ce schéma, des plans massifs de formation continue sont engagés pour les professeurs des écoles : tous les six ans, ces professeurs bénéficieront d’une formation de 5 jours sur l’enseignement du français (Plan français) et sur l’enseignement des mathématiques (Plan mathématiques). Dans le cadre d’un travail prolongé sur une année scolaire et d’une coopération au sein d’un petit groupe de pairs, ils pourront ainsi préciser leurs connaissances académiques, didactiques et pédagogiques pour enrichir leurs pratiques professionnelles.
 
@@ -417,7 +407,6 @@ L’État est engagé dans le soutien au raccordement des écoles et des établi
 Les flux, les traitements et l’hébergement des données scolaires respectent strictement la vie privée des élèves et de leur famille, ainsi que celle des personnels. Les délégués à la protection des données ministériel et académiques sensibilisent, informent et conseillent les responsables des traitements, mais aussi et plus largement, veillent au respect du cadre légal relatif aux données personnelles.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Enseignement scolaire Mission 19 -->
 
 ##### Au cœur de la République, une école mobilisée pour ses valeurs et le bien être des élèves
 
@@ -442,7 +431,6 @@ Dans son discours d’août 2022 devant les Recteurs, le Président de la Répub
 Ce fonds fait suite au succès de l’expérimentation du plan « Marseille en grand » qui a conduit à accorder davantage d’autonomie pédagogique aux établissements scolaires concernés.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Enseignement scolaire Mission Présentation stratégique de la mission PLF 2023 -->
 
 Doté de 500 millions d’euros d’ici 2027 (avec une enveloppe de 300 M€ d’ici 2025), le FIP permettra de financer au plus près du terrain les projets portés par les équipes pédagogiques afin d’adapter leurs méthodes d’enseignement au plus près des besoins des élèves. Il permettra de les accompagner avec souplesse et réactivité, afin de développer des pratiques innovantes au service de la réussite des élèves, de leur bien-être et de la réduction des inégalités.
 
@@ -484,7 +472,6 @@ Les crédits de paiement sont en augmentation de 6,5 % entre 2022 et 2023. Sur 
 Il s’agit d’un objectif majeur du système éducatif, qui souligne la priorité nationale accordée à la maîtrise des savoirs fondamentaux par tous les élèves et l’enjeu de l’enseignement du premier degré pour assurer cette maîtrise tout au long de la scolarité obligatoire. Les mesures mises en œuvre dans l’enseignement primaire visent à donner aux élèves, dès le plus jeune âge, les bases d’une scolarité réussie. Les deux indicateurs retenus à la mission «  Proportion d’élèves performants et score moyen de l’ensemble des élèves en français à l’entrée en 6 e (ensemble) et « Proportion d’élèves performants et score moyen de l’ensemble des élèves en mathématiques à l’entrée en 6e (ensemble) », remplacent les deux indicateurs apparus au PAP 2022 : « Proportion d’élèves ayant une maîtrise satisfaisante ou très bonne des connaissances et des compétences en français à l’entrée en 6 e » et « Proportion d’élèves ayant une maîtrise satisfaisante ou très bonne des connaissances et des compétences en mathématiques à l’entrée en 6 e  ». Ils rendent également compte de la performance, sur le champ du programme 140 « enseignement scolaire public du premier degré », du cycle 1 au cycle 3 dont l’achèvement coïncide avec la fin de la 6e.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Enseignement scolaire Mission 21 -->
 
 La restitution de cet indicateur sous cette forme permet de concilier, d’une part, son utilisation aisée par les professeurs grâce à des résultats par domaines (fluence, lexique, compréhension de l’écrit, résolution de problème…) et, d’autre part, un rapprochement de la répartition des standards internationaux et de ceux utilisés dans le cycle national d’évaluations sur échantillon CEDRE. Les élèves sont ainsi répartis dans cinq groupes de score, du groupe 1 (scores les plus faibles) au groupe 5 (scores les plus élevés). L’analyse des scores standardisés permettra également de mesurer les progrès de l’équité aussi bien entre filles et garçons qu’entre l’éducation prioritaire (EP) et l’éducation hors EP.
 
@@ -526,7 +513,6 @@ La progression des résultats du premier et seul sous-indicateur ciblé « Prop
 De plus, l’analyse de l’écart des scores standardisés selon le secteur, affiche une tendance à la baisse. Le différentiel entre les élèves scolarisés en Rep+ et hors éducation prioritaire demeure néanmoins de 32 points en 2021 en défaveur des élèves scolarisés en Rep+. Celui entre les élèves scolarisés en Rep et ceux scolarisés hors éducation prioritaire est, lui stable, avec un écart de 20 points.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Enseignement scolaire Mission Présentation stratégique de la mission PLF 2023 -->
 
 De la même façon, l’écart des scores standardisés selon le genre affiche une baisse d’un point par an en faveur des garçons dont le score standardisé 2021 est encore inférieur de 12 points à celui des filles. Des évolutions positives concernant l’équité filles-garçons peuvent donc aussi être attendues.
 
@@ -566,7 +552,6 @@ La progression des résultats du premier et seul sous-indicateur ciblé « Prop
 De plus, l’analyse de l’écart des scores standardisés selon le secteur affiche une très légère baisse. Le différentiel entre les élèves scolarisés en Rep+ et hors éducation prioritaire demeure néanmoins de 39 points en 2021. Celui entre les élèves scolarisés en Rep et ceux scolarisés hors éducation prioritaire se stabilise à 25 points. En revanche, l’écart des scores standardisés selon le genre affiche une hausse de 2 points par an en défaveur des filles dont le score standardisé 2021 est encore inférieur de 7 points à celui des garçons.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Enseignement scolaire Mission 23 -->
 
 Il n’en reste pas moins que l’impact du déploiement du Plan mathématiques devrait être plus important encore que celui du Plan français, car les candidats au concours de recrutement des professeurs des écoles (CRPE) ont plutôt une culture littéraire. Les progrès pédagogiques en mathématiques sont susceptibles d’être plus marqués que ceux attendus en français ce qui justifie la prévision d’une progression plus élevée des élèves en mathématiques et donc le choix des valeurs cibles en mathématiques plus volontaristes tout en réduisant l’écart entre français et mathématiques.
 
@@ -611,7 +596,6 @@ Il s’agit d’un indicateur conjoncturel, qui mesure le taux d’accès d’un
 La population par âge est issue des estimations publiées chaque année par l’INSEE. Les deux dernières années sont soumises à révision ainsi, en 2020, les taux des sessions 2018 et 2019 sont encore provisoires.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Enseignement scolaire Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -649,7 +633,6 @@ Source des données : MENJ – DEPP.
 Champ  : enseignements public et privé, France métropolitaine + DROM hors Mayotte.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Enseignement scolaire Mission 25 -->
 
 Mode de calcul :
 
@@ -694,7 +677,6 @@ Le nombre total de candidats présents à la session 2022 diminue de 0,8 % par 
 En données provisoires, la part des bacheliers dans une génération atteint 79,2 % en 2022, soit 3,4 points de moins qu’en juin 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Enseignement scolaire Mission Présentation stratégique de la mission PLF 2023 -->
 
 43,2 % d’une génération obtient un baccalauréat général, 15,6 % d’une génération obtient un baccalauréat technologique, et 20,4 % d’une génération obtient un baccalauréat professionnel. la part d’une génération qui obtient le baccalauréat diminue le plus fortement dans les voies générale (-1,4 point) et professionnelle (-1,3 point), plus modérément dans la voie technologique (-0,7 point).
 
@@ -735,7 +717,6 @@ Cet indicateur vise à rendre compte des sorties précoces dont la réduction co
 L’abandon scolaire est un facteur important d’exclusion sociale et professionnelle et doit être prévenu à toutes les étapes de la scolarité, ce qui justifie l’ensemble des mesures d’accompagnement et de soutien mises en œuvre de l’école au lycée.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Enseignement scolaire Mission 27 -->
 
 Lutter contre l’exclusion a conduit à fixer un objectif national et européen qui consiste à réduire les sorties sans diplôme du système éducatif et à permettre au plus grand nombre d’élèves d’accéder à un diplôme et à un niveau suffisant de qualification. Afin de parvenir à une « croissance intelligente » et améliorer la performance dans le domaine de l’éducation, deux objectifs ont été fixés pour relever, à l’horizon 2030, le degré d’instruction  dans le cadre de la stratégie de l’Union Européenne en faveur de la croissance et de l’emploi.
 
@@ -760,7 +741,6 @@ La cible 2022 est de 6,5 %, comme celle de 2023, pour se rapprocher des cibles 
 Ce troisième objectif offre une vision globale et transversale plus complète sur la performance du système éducatif. Intégré à la mission, il souligne l’importance du continuum Bac -3/ Bac +3 et est illustré par les indicateurs 3.1 du programme 139 et 2.1 du programme 141. En effet, cet indicateur transversal rend compte non seulement du résultat de l’ensemble du parcours de formation de l’élève proposé par le système éducatif, mais aussi de sa capacité à permettre une poursuite d’études supérieures équitable, au travers de la mesure de la proportion d’élèves de familles appartenant aux PCS défavorisées parmi les élèves des classes préparatoires aux grandes écoles (CPGE).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Enseignement scolaire Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### Indicateur 3.1 : Poursuite d'études des nouveaux bacheliers issus de l'enseignement public et privé
 
@@ -821,7 +801,6 @@ En 2021, en moyenne dans l’UE-27, 41,2 % des jeunes de 25 à 34 ans sont dipl
 Bien qu’ayant dépassé l’objectif Europe 2030, la hausse du niveau de qualification de la population doit se poursuivre. Le taux de poursuite des bacheliers dans l’enseignement supérieur est la première étape qui mène à l’obtention d’un diplôme de l’enseignement supérieur.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Enseignement scolaire Mission 29 -->
 
 La politique d’orientation des lycéens vers l’enseignement supérieur, mise en œuvre dans le cadre d’un continuum de formation qui articule les trois années qui précèdent et les trois années qui suivent le baccalauréat (Bac-3/ Bac+3), déployée sur le territoire a pour objectif de renforcer le niveau de qualification des jeunes. De même, les Parcours Avenir et les heures dédiées dès le collège, le stage professionnel de cinq jours en 3 e, mais surtout l’accompagnement à l’orientation au lycée, notamment dans le cadre du dispositif Parcoursup et le « droit au retour en formation » sont des leviers qui permettent de donner à chaque jeune la possibilité de construire son avenir professionnel, conformément à son potentiel et ses goûts, y compris pour les jeunes qui ont interrompu leur parcours de formation en cours de cursus. Ce sont des défis majeurs auquel répond également le plan de lutte contre le « décrochage » scolaire. Il s’y ajoute le renforcement du dispositif Cordées de la réussite.
 
@@ -832,7 +811,6 @@ La proportion d’étudiants issus de familles défavorisées en CPGE publique e
 L’augmentation de la proportion d’étudiants issus de familles défavorisées en CPGE est un objectif partagé par l’enseignement privé comme en témoigne l’évolution attendue avec une cible 2023 portée à 14 %. L’écart public privé est attendu à la baisse.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Enseignement scolaire Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -968,10 +946,8 @@ L’augmentation de la proportion d’étudiants issus de familles défavorisée
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Enseignement scolaire Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Enseignement scolaire Mission 33 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -1089,10 +1065,8 @@ L’augmentation de la proportion d’étudiants issus de familles défavorisée
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Enseignement scolaire Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Enseignement scolaire Mission 35 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -1138,7 +1112,6 @@ L’augmentation de la proportion d’étudiants issus de familles défavorisée
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Enseignement scolaire Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -1163,7 +1136,6 @@ L’augmentation de la proportion d’étudiants issus de familles défavorisée
 ##### MINISTRE CONCERNÉ : PAP N'DAYE, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1184,7 +1156,6 @@ La priorité réside dans la consolidation des apprentissages des élèves, ce q
 L’acquisition des fondamentaux passe également par la mise en œuvre d’un accompagnement personnalisé des élèves. Pour l’année 2022-2023, les heures d’activités pédagogiques complémentaires consacrées à des activités de lecture et de compréhension de l’écrit, compétences qui conditionnent l’acquisition de toutes les autres, sont destinées en priorité aux élèves dont les besoins de consolidation des connaissances et compétences sont les plus importants. Par ailleurs, dans le cadre des vacances apprenantes, l’école propose des « stages de réussite scolaire » aux élèves volontaires du CP au CM2 à différents moments de l’année : pendant les vacances d’été (juillet et août), d’automne (fin octobre) et de printemps (mars-avril). Ce dispositif s’adresse notamment aux élèves éprouvant des difficultés d’apprentissage en français et/ou en mathématiques. Des professeurs volontaires les animent et en définissent le contenu en fonction des besoins de chaque élève.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Présentation stratégique Programme n° 140 39 -->
 
 Cette priorité accordée aux premières années de la scolarité pour combattre l’échec scolaire avant que les difficultés ne s’enracinent s’est concrétisée dans l’article 11 de la loi pour une école de la confiance, qui énonce que « l’instruction est obligatoire pour chaque enfant dès l’âge de trois ans et jusqu’à l’âge de seize ans  ». Cet abaissement de l’âge de l’instruction obligatoire, entré en vigueur depuis la rentrée scolaire 2019, traduit la volonté de faire émerger, grâce à l’école, une société plus juste. Il vient également conforter l’identité propre de l’école maternelle, dont le programme a été révisé en juin 2021 : véritable école de l’épanouissement, du bien-être et du langage, elle pose les bases des apprentissages ultérieurs et prépare les enfants à devenir des élèves ; en cela, son rôle de tremplin vers la réussite est décisif.
 
@@ -1201,7 +1172,6 @@ Enfin, parce que la lecture conditionne la réussite de la scolarité et permet 
 L’article L. 111-1 du code de l’éducation énonce que la répartition des moyens du service public de l’éducation tient compte des différences de situation, notamment en matière économique, territoriale et sociale. Le principe d’équité est donc au cœur de la politique éducative mise en œuvre par le ministère : il s’agit de rendre l’école plus juste en assurant la continuité du service public sur tout le territoire, en donnant davantage à ceux qui connaissent le plus de difficultés.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Enseignement scolaire public du premier degré Programme n° 140 Présentation stratégique PLF 2023 -->
 
 La rentrée 2021 a été celle d’une priorité réaffirmée en faveur du premier degré, de la maîtrise des savoirs fondamentaux et de la prise en charge dès le plus jeune âge des difficultés d’apprentissage. Le dédoublement des CP et CE1 en réseaux d’éducation prioritaire (Rep) et réseaux d’éducation prioritaire renforcés (Rep+) déjà effectif, s’étend progressivement aux grandes sections de maternelle (GS), tandis que hors éducation prioritaire (EP), les effectifs de ces mêmes classes restent limités à 24 élèves sur tout le territoire. Ces mesures traduisent clairement la volonté de bâtir une école plus juste, en luttant contre les inégalités sociales pour faire réussir tous les élèves, notamment ceux issus des milieux défavorisés.
 
@@ -1214,7 +1184,6 @@ Le numérique constitue également un moyen privilégié de rompre l’isolement
 L’ambition d’une école qui prend en compte les besoins éducatifs particuliers de chaque élève a été réaffirmée comme incontournable par le Président de la République lors de la Conférence nationale du handicap du 11 février 2020. L’inclusion des élèves en situation de handicap au sein de l’école s’améliore de manière continue depuis la loi du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées  : 212 441 élèves en situation de handicap étaient scolarisés dans le 1er degré, dont 90,4 % dans les écoles publiques, soit 192 107 élèves. Plus de 4 800 dispositifs ULIS ont ainsi pu accueillir 50 530 élèves dans le 1er degré public en 2021.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Présentation stratégique Programme n° 140 41 -->
 
 Depuis la rentrée 2019, un service public de l’école inclusive est mis en place dans tous les départements  : l’article 25 de la loi pour une école de la confiance énonce que « [d]es pôles inclusifs d’accompagnement localisés sont créés dans chaque département. Ils ont pour objet la coordination des moyens d’accompagnement humain au sein des écoles et établissements scolaires (...). Ces dispositifs visent à mieux prendre en compte les besoins éducatifs particuliers de l’élève en situation de handicap en vue du développement de son autonomie ». Cette nouvelle forme d’organisation doit améliorer l’accompagnement des élèves en situation de handicap grâce à une plus grande souplesse et en permettant aux accompagnants d’être sur place et disponibles immédiatement. Depuis 2021, les PIAL (premier degré, second degré et inter-degré) sont généralisés et couvrent désormais 100 % du territoire et, pour la première fois, les élèves concernés sont plus nombreux dans le second degré que dans le premier degré, traduisant la continuité des apprentissages permise par l’école inclusive.
 
@@ -1243,7 +1212,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Enseignement scolaire public du premier degré Programme n° 140 Présentation stratégique PLF 2023 -->
 
 - Décret n° 2022-276 du 28 février 2022 relatif à l’attestation du « savoir-nager » en sécurité ;
 
@@ -1298,7 +1266,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Décret n° 2013-77 du 24 janvier 2013 relatif à l’organisation du temps scolaire dans les écoles maternelles et élémentaires ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Présentation stratégique Programme n° 140 43 -->
 
 - Décret n° 2008-463 du 15 mai 2008 modifiant le décret n° 90-788 du 6 septembre 1990 relatif à l’organisation et au fonctionnement des écoles maternelles et élémentaires et l’article D. 411-2 du code de l’éducation ;
 
@@ -1357,7 +1324,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Circulaire du 10 février 2021 relative au projet d’accueil individualisé pour raison de santé ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Enseignement scolaire public du premier degré Programme n° 140 Présentation stratégique PLF 2023 -->
 
 - Circulaire du 12 février 2021 relative à la formation professionnelle spécialisée et au certificat d’aptitude professionnelle aux pratiques de l’éducation inclusive (CAPPEI) ;
 
@@ -1414,7 +1380,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Arrêté du 28 août 2018 modifiant l’arrêté du 28 août 2015 fixant les taux annuels en application du décret n° 2015-1087 du 28 août 2015 portant régime indemnitaire spécifique en faveur des personnels exerçant dans les écoles ou établissements relevant des programmes « Réseau d’éducation prioritaire renforcé » et « Réseau d’éducation prioritaire » ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Présentation stratégique Programme n° 140 45 -->
 
 - Arrêté du 1er août 2018 relatif à la liste des établissements scolaires publics inscrits dans le programme REP+ à la rentrée scolaire 2018 ;
 
@@ -1472,7 +1437,6 @@ En 2021-2022, la baisse des effectifs dans le premier degré public continue de
 L’école primaire est un élément du service public très présent sur le territoire puisque l’on comptait, à la  rentrée scolaire 2021, 43 904 écoles publiques et que deux communes sur trois disposaient d’au moins une école. En 2021-2022, le nombre d’écoles a augmenté de 0,8 % (soit +358 écoles), suite à une diminution de 193 écoles en 2020-2021.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 Présentation stratégique PLF 2023 -->
 
 ##### Environnement (partenaires / co-financeurs)
 
@@ -1505,7 +1469,6 @@ Le modèle d’allocation des moyens d’enseignement du premier degré public p
 ##### INDICATEUR 2.2 : Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 47 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1532,7 +1495,6 @@ L’abaissement à 3 ans de l’âge de l’instruction obligatoire depuis la re
 Parce que les inégalités qui apparaissent dès le plus jeune âge peuvent s’installer durablement, la scolarisation précoce (avant l’âge de trois ans) constitue un levier important pour la réussite scolaire de certains élèves  : elle peut être proposée, en priorité, dans les écoles situées dans un environnement social défavorisé, que ce soit dans les zones urbaines, rurales ou de montagne et dans les régions d’outre-mer, afin de lutter davantage contre les déterminismes sociaux et d’agir dès le plus jeune âge pour favoriser l’acquisition des savoirs fondamentaux (lire, écrire, compter, respecter autrui) par tous les élèves de notre pays.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 Objectifs et indicateurs de performance PLF 2023 -->
 
 Initié à la rentrée scolaire 2017, le dédoublement des classes de CP et de CE1 en réseaux d’éducation prioritaire renforcés (Rep+) et en réseaux d’éducation prioritaire (Rep) constitue la mesure la plus importante prise en faveur de l’éducation prioritaire (EP). L’extension progressive du dédoublement à la grande section de maternelle (GS) en EP se poursuit. Concentrer les moyens sur les premières années de la scolarité obligatoire en divisant par deux les effectifs de ces classes favorise l’acquisition des fondamentaux et permet ainsi de lutter contre l’échec scolaire qui touche plus fortement les élèves socialement défavorisés.
 
@@ -1570,7 +1532,6 @@ L’indicateur 1.3 « scolarisation des élèves du premier degré en situation
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 49 -->
 
 Précisions méthodologiques
 
@@ -1599,7 +1560,6 @@ Cet indicateur, qui se fonde sur une évaluation triennale, a connu deux mesures
 Au niveau global, les réalisations 2020 enregistrent une baisse de 7,8 points pour la maîtrise de la langue française et de 8,3 points pour celle des langages mathématiques, scientifiques et informatiques. Cette baisse concerne l’ensemble des secteurs considérés (Rep+, Rep, hors EP). Toutefois, ces résultats doivent être analysés avec la plus grande prudence : en effet, la crise sanitaire a indéniablement eu des répercussions négatives sur les apprentissages des élèves malgré la continuité pédagogique mise en place ; à cela s’ajoute un « effet vacances » (dont les conséquences en termes de perte d’acquis ont été documentées par la recherche) dans la mesure où le dispositif d’enquête sur échantillon permettant le calcul de cet indicateur a été déployé non pas en fin de CE2 au mois de juin 2020, mais en début de CM1 au mois de septembre. De ce fait, la réalisation 2020 introduit une rupture de série qui rend impossible la comparaison avec celle de 2017.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Enseignement scolaire public du premier degré Programme n° 140 Objectifs et indicateurs de performance PLF 2023 -->
 
 Ces résultats restent toutefois insatisfaisants et justifient pleinement les efforts consentis en faveur des élèves de l’éducation prioritaire et la priorité accordée aux premières années de la scolarité à travers le dédoublement des classes de GS, de CP et de CE1. Cette mesure doit permettre de renforcer la solidité des apprentissages fondamentaux et de réduire la proportion d’élèves en difficulté. Elle a donné lieu, au cours de l’année 2017-2018, à une étude de la direction de l’évaluation, de la prospective et de la performance (DEPP) qui fait état de résultats encourageants : les élèves de classes dédoublées ont en fin de CP des résultats supérieurs aux élèves issus de classes ayant des caractéristiques similaires mais n’ayant pas étudié dans des classes de taille réduite. Toutefois, l’enquête souligne que, pour être pleinement efficace, le dédoublement des classes doit s’accompagner d’une transformation en profondeur des pratiques pédagogiques, qui ne peut s’accomplir que dans la durée.
 
@@ -1645,7 +1605,6 @@ L’application du décret n° 2014-1377 du 18 novembre 2014 relatif au suivi 
 Par ailleurs, le développement des stages de réussite (en particulier pour les élèves de CM2), la redéfinition des cycles, notamment le cycle 3 « CM1-CM2-sixième », et le renforcement du conseil école-collège constituent de puissants leviers pour favoriser la continuité des apprentissages et renforcer la cohérence éducative entre l’école et le collège, leviers qui produisent progressivement leurs effets.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 51 -->
 
 Les réalisations pour l’année 2021 font état d’une nouvelle baisse de la proportion d’élèves en retard à l’entrée en sixième quel que soit le sous-indicateur considéré, notamment en éducation prioritaire (-1 points à 9,3 % « en Rep+  » et -0,8 point à 7 % « en Rep  »). Les écarts entre EP et hors EP continuent à se réduire : ils passent de 5,7 points en 2020 à 4,8 points en 2021 en Rep+, et de 3,2 points à 2,5 points en Rep.
 
@@ -1691,7 +1650,6 @@ Le nombre de notifications d’affectation en ULIS écoles, à la date de calcul
 La proportion d’élèves en situation de handicap parmi les élèves des écoles du 1 er degré, qu’ils soient scolarisés à temps plein ou à temps partiel, reste donnée pour information et ne fait donc pas l’objet d’un ciblage. Cet indicateur est construit comme suit  : 100 x nombre d’élèves en situation de handicap scolarisés / nombre total d’élèves.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 Objectifs et indicateurs de performance PLF 2023 -->
 
 - Pourcentage de postes spécialisés en ULIS écoles occupés par des enseignants spécialisés ou en cours de spécialisation :
 
@@ -1716,7 +1674,6 @@ Entre 2020 et 2021, le « taux de couverture des notifications d’affectation 
 Par ailleurs, malgré la création d’« ULIS écoles » supplémentaires à chaque rentrée scolaire (92 en 2021), les besoins ne sont pas couverts, dans un contexte où nombre d’élèves bénéficiant d’une notification en établissement médico-social (ESMS), mais ne pouvant y être accueillis faute de places disponibles, sont placés en ULIS, ce qui conduit à scolariser en classe ordinaire des élèves en situation de handicap bénéficiant d’une notification d’affectation en ULIS. En 2021, parmi les élèves scolarisés avec l’appui d’une ULIS, 3 349 élèves n’avaient pas reçu de notification ULIS : certains ont une notification de scolarisation en ESMS, d’autres n’ont aucune notification déclarée dans l’enquête (élèves en attente de renouvellement de notification par exemple). Ces deux facteurs, qui tendent à réduire les places disponibles pour les élèves avec une notification ULIS, compliquent l’anticipation des besoins réels de places au moment de la préparation de la carte scolaire.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 53 -->
 
 Compte tenu de ces éléments et de la tendance observée au cours des dernières années, il convient de fixer les cibles 2022 et 2023 des taux de couverture de notifications d’affectations en ULIS écoles respectivement à 90,5  % et 91 %. Une hausse de 2 points par an est ensuite prévue jusqu’en 2025.
 
@@ -1737,7 +1694,6 @@ Au niveau national, le modèle de répartition des moyens d’enseignement utili
 Ce cadre général est complété pour des territoires spécifiques : ainsi, les écoles en éducation prioritaire bénéficient de moyens supplémentaires qui contribuent à faciliter la mise en œuvre de pratiques pédagogiques adaptées aux élèves. L’indicateur 2.2 « écarts de taux d’encadrement à l’école primaire entre éducation prioritaire (EP) et hors EP » rend compte de l’allègement des effectifs d’élèves par classe en éducation prioritaire et des mesures prises en vue d’une plus grande stabilité des équipes enseignantes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1799,7 +1755,6 @@ En 2021, le « nombre d’académies bénéficiant d’une dotation globale éq
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 55 -->
 
 Précisions méthodologiques
 
@@ -1838,7 +1793,6 @@ En 2017, 2018 et 2019, l’effort en faveur de l’éducation prioritaire s’es
 Deux nouvelles mesures, annoncées par le Président de la République en 2019, sont progressivement mises en place : d’une part, le dédoublement des classes de grande section de maternelle en Rep+ et en Rep, qui a pour effet d’accroître les écarts de taux d’encadrement entre EP et hors EP ; d’autre part, la limitation à 24 élèves de l’effectif des classes de grande section de maternelle, de CP et de CE1 hors EP, une mesure dont l’impact est inverse à celui de la précédente et tend à limiter les écarts de taux d’encadrement entre EP et hors EP, comme en témoignent les réalisations 2021 : l’écart entre Rep+ et hors EP s’établit à -5,4, celui entre Rep et hors EP à -4,9.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Enseignement scolaire public du premier degré Programme n° 140 Objectifs et indicateurs de performance PLF 2023 -->
 
 Les cibles 2022 tenaient compte des réalisations 2021 : les écarts entre Rep+ et hors Rep+/Rep étaient fixés à -5,6, ceux entre Rep et hors Rep+/Rep à -5,4. Les cibles seront atteintes et stabilisées à partir de 2023, respectivement à -6 et -5,9.
 
@@ -1847,7 +1801,6 @@ Le sous-indicateur mesurant la « proportion d’enseignants avec 5 ans et plus
 Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plusieurs années marquées par une érosion du vivier d’enseignants expérimentés exerçant en EP, la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire » s’élève en 2021 à 44,1 % (en hausse de 1,3 point par rapport à 2020). Cette progression justifie le maintien de la prévision à 45 % en 2022, et de l’augmenter à 46 % en 2023 pour atteindre les 50 % en 2025.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du premier degré Programme n° 140 57 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1900,7 +1853,6 @@ Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plus
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Enseignement scolaire public du premier degré Programme n° 140 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p058-t226 pages=58 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1951,7 +1903,6 @@ Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plus
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 59 -->
 
 ## Justification au premier euro
 
@@ -2000,7 +1951,6 @@ Ils sont répartis comme suit :
 Deux mesures nouvelles s’ajoutent à ces actions à partir de 2023 :
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 ##### Les contrats locaux d’accompagnement (CLA) : 2 M€
 
@@ -2052,7 +2002,6 @@ Compte tenu du nombre prévisionnel d’agents indemnisés et de l’estimation 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 61 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -2095,7 +2044,6 @@ Compte tenu du nombre prévisionnel d’agents indemnisés et de l’estimation 
 Les données figurant dans la colonne « Effet des corrections techniques pour 2023 » correspondent à des ajustements techniques des plafonds d’emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu’à la correction, à la marge de la répartition du plafond autorisé pour 2023 entre programmes et catégorie d’emploi sans impact sur le plafond ministériel de la mission.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p062-t176 pages=62 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2146,7 +2094,6 @@ Ce programme regroupe la masse salariale consacrée aux personnels intervenant a
 Ces agents appartiennent, pour 99 % à un corps de catégorie A et, pour 1 %, à un corps de catégorie B.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 63 -->
 
 La masse salariale intègre les rémunérations principales et accessoires qui leur sont versées ainsi que les cotisations et les prestations sociales afférentes. Elle comprend également une partie des crédits consacrés à la formation de ces personnels.
 
@@ -2186,7 +2133,6 @@ Par convention, les enseignants du premier degré affectés dans des écoles et 
 Dans la rubrique « Autres » figurent les enseignants rémunérés par les rectorats et affectés auprès de divers opérateurs tels que le Centre national d’enseignement à distance (CNED).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p064-t161 pages=64 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2238,7 +2184,6 @@ S’agissant des prestations sociales, le montant correspondant aux prestations 
 Le montant des dépenses de personnel de ce programme s’élève à 25 612,0 M€ (CAS Pensions compris), soit une hausse de 1 449,9 M€ par rapport à la LFI 2022.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 65 -->
 
 Cette variation (CAS Pensions compris) s’explique principalement par :
 
@@ -2309,7 +2254,6 @@ Heures supplémentaires d’enseignement et crédits de vacations et de suppléa
 - le montant de la cotisation employeur au Fonds national d’aide au logement est de 60,6 M€ ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 95,6 M€.
 
@@ -2359,7 +2303,6 @@ La ligne « Débasage de dépenses au profil atypique » correspond à la dép
 La ligne « Rebasage de dépenses au profil atypique – hors GIPA » correspond principalement à des atténuations de dépenses. Les montants prévisionnels 2023 inscrits dans ce tableau concernent les retenues pour fait de grève (-14,74 M€), les rétablissements de crédits (-31,23 M€). La prévision de dépense assurées par fongibilité, dont le service minimum d’accueil, est estimée à 12,04 M€ pour 2023.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 67 -->
 
 La ligne « Autres variations des dépenses de personnel » correspond notamment aux dépenses liées au surcoût de l’ARE versée aux enseignants non titulaires (1,56 M€). Elle inclut également diverses indemnités versées dans le cadre de mesures interministérielles (prime de fidélisation) soit 2,18 M€, ainsi que des économies et ajustements techniques (-0,04 M€).
 
@@ -2406,7 +2349,6 @@ Les coûts globaux sont calculés à partir des plafonds d’emplois de chaque c
 Au total, les mesures catégorielles représentent une enveloppe estimée à 373,8 M€ (hors CAS Pensions) sur le programme 140.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 Cette enveloppe couvre l’extension en année pleine de la revalorisation et de l’extension de la prime d’attractivité engagée en 2022, bénéficiant ainsi à 58 % des enseignants, ainsi que de l’indemnité servie aux professeurs fonctionnaires stagiaires lauréats des nouveaux concours enseignants. Elle permettra surtout le déploiement de mesures nouvelles de revalorisation des personnels.
 
@@ -2434,7 +2376,6 @@ Par ailleurs, 2,5 M€ permettront d’étendre le bénéfice de l’indemnité
 Ce montant permet enfin la mise en œuvre des dernières mesures issues du protocole Parcours professionnels, carrières et rémunérations à hauteur de 7,8 M€.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 69 -->
 
 ### Dépenses pluriannuelles
 
@@ -2472,7 +2413,6 @@ Totaux 57 330 197 1 004 262 0 0
 L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -2498,7 +2438,6 @@ La scolarisation pré-élémentaire pose les bases des apprentissages ultérieur
 L’école maternelle vise également l’épanouissement de l’enfant auquel elle s’adapte en tenant compte de son développement. La recherche montre l’importance fondamentale de la prise en compte de ses besoins physiologiques et de la dimension affective qui se manifeste par le besoin de sécurité et d’attachement du jeune enfant. Derrière la réussite de chaque élève, il y a une organisation scolaire structurée autour de ces besoins physiologiques, comme le sommeil mais aussi le discours positif et bienveillant d’un adulte, valorisant les progrès, attitude indispensable pour transmettre la confiance en soi et favoriser la réussite scolaire. L’école maternelle construit par ailleurs des passerelles entre l’école et les familles par la qualité de l’accueil et la coopération qu’elle entretient avec les parents ou les responsables légaux.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 71 -->
 
 L’enseignement pré-élémentaire peut également concerner des enfants de moins de trois ans. Les inégalités apparaissant dès le plus jeune âge et pouvant s’installer durablement, la scolarisation précoce constitue un levier essentiel pour la réussite scolaire future. Elle peut être proposée, en priorité, dans les écoles situées dans un environnement social défavorisé, que ce soit dans les zones urbaines, rurales ou de montagne et dans les régions d’Outre-mer. C’est aux élus locaux ainsi qu’aux professionnels de l’éducation nationale d’apprécier l’opportunité de la mise en œuvre de la scolarisation précoce. Par une mobilisation interministérielle, il s’agit d’améliorer la coordination et de renforcer le partenariat entre le ministère de l’éducation nationale et de la jeunesse et les acteurs des politiques sociales et familiales sur les territoires, dans le but de mieux informer les parents d’élèves concernés, notamment ceux qui sont particulièrement éloignés de l’école, de la possibilité et de l’intérêt d’une scolarisation précoce de leurs enfants.
 
@@ -2546,7 +2485,6 @@ Le rapport entre les effectifs d’élèves et le nombre d’écoles maternelles
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2586,7 +2524,6 @@ Une première évaluation scientifique de la mesure de dédoublement a été ré
 L’objectif de 100 % de réussite à l’école primaire vise à garantir, pour chaque élève, l’acquisition des savoirs fondamentaux (lire, écrire, compter, respecter autrui), les premiers apprentissages scolaires étant décisifs pour une scolarité et une insertion sociale réussies.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 73 -->
 
 Depuis la rentrée scolaire 2018, les acquis de tous les élèves de CP et de CE1 sont évalués dans le cadre d’une évaluation repère nationale au mois de septembre. Tous les élèves de CP font, par ailleurs, l’objet d’une évaluation repère supplémentaire à mi-parcours. Les enseignants disposent ainsi d’une base fiable et précise pour mesurer l’état des connaissances et des compétences de chaque élève en début et en milieu d’année de CP, tout comme en début d’année de CE1. Ils peuvent, à partir de ce diagnostic, personnaliser leur enseignement en choisissant les méthodes et les outils pédagogiques les plus adaptés pour amener chacun de leurs élèves à progresser. Des ressources pédagogiques en français et en mathématiques sont mises à la disposition des professeurs des écoles afin de les aider à soutenir leurs élèves sur les compétences les moins bien acquises.
 
@@ -2599,7 +2536,6 @@ Des recommandations pédagogiques sur la lecture, la grammaire et les mathémati
 Priorité de l’enseignement élémentaire, la maîtrise de la lecture est essentielle à la réussite de la scolarité car elle est nécessaire à l’acquisition de tous les autres savoirs. La lecture permet aussi d’acquérir des valeurs essentielles à l’accomplissement humain, telles que le respect de la liberté, de la justice, de soi et d’autrui. C’est donc la mission première de l’école que d’amener tous les enfants à lire d’une manière fluide et autonome. Ainsi, pour renforcer le goût et la pratique de la lecture, l’opération « Un livre pour les vacances » permet chaque année à 800 000 élèves de CM2 de quitter l’école avec les Fables de La Fontaine. Le ministère a également impulsé un plan de constitution de fonds de bibliothèques à partir de projets élaborés par les équipes pédagogiques, conduit en lien avec les communes, particulièrement dans les écoles éloignées d’une bibliothèque dont les élèves ne peuvent avoir accès quotidiennement aux livres.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 ##### Des dispositifs d’accompagnement complètent les enseignements obligatoires
 
@@ -2634,7 +2570,6 @@ La seconde catégorie de dispositifs est davantage centrée sur la prise en char
 Les crédits de fonctionnement de l’action « Enseignement élémentaire » couvrent des dépenses pédagogiques et des frais de déplacement.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 75 -->
 
 ##### Crédits pédagogiques : 1 306 738 € en AE=CP
 
@@ -2677,7 +2612,6 @@ Pour l’année 2023, un protocole transitoire d’une durée d’un an est en c
 Par ailleurs, les deux accords couvrant la période 2009-2011, signés le 4 décembre 2009 avec, d’une part, la Société des auteurs, compositeurs et éditeurs de musique (SACEM) pour l’interprétation vivante d’œuvres musicales, l’utilisation d’enregistrements sonores d’œuvres musicales et l’utilisation de vidéo-musiques, et, d’autre part, avec la Société des producteurs de cinéma et de télévision (PROCIREP) pour l’utilisation des œuvres cinématographiques et audiovisuelles sont reconduits par tacite reconduction par période triennale. Conformément à ces accords, les droits versés à ces deux sociétés sont indexés sur l’indice de l’évolution des salaires dans le secteur des arts, spectacles et activités récréatives.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 Le montant de l’ensemble de ces contributions au titre du programme 140 est estimé à :
 
@@ -2719,7 +2653,6 @@ A compter d’octobre 2021, un livret de parcours inclusif (LPI) élaboré par l
 Le programme personnalisé de réussite éducative (PPRE) permet de coordonner les différentes actions préconisées lorsqu’il apparaît qu’un élève risque de ne pas maîtriser certaines connaissances et compétences attendues à la fin d’un cycle. L’essentiel de ce programme est conduit au sein de la classe.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 77 -->
 
 Le plan d’accompagnement personnalisé (PAP) est un dispositif d’accompagnement pédagogique qui s’adresse aux élèves qui connaissent des difficultés scolaires durables ayant pour origine un ou plusieurs troubles des apprentissages et pour lesquels des aménagements et adaptations de nature pédagogique sont nécessaires, afin qu’ils puissent poursuivre leur parcours scolaire dans les meilleures conditions. Le constat des troubles est fait par le médecin de l’éducation nationale au vu de l’examen qu’il réalise et, le cas échéant, des bilans psychologiques et paramédicaux de l’élève. Le médecin rend un avis sur la pertinence de la mise en place d’un plan d’accompagnement personnalisé. Le plan d’accompagnement personnalisé est ensuite élaboré par l’équipe pédagogique qui associe les parents et les professionnels concernés. La mise en œuvre de ce plan est assurée par les enseignants au sein de la classe.
 
@@ -2755,7 +2688,6 @@ Les enfants issus de familles itinérantes et de voyageurs (EFIV), quelle que so
 La scolarisation de ces enfants est coordonnée par les centres académiques pour la scolarisation des enfants allophones nouvellement arrivés et des enfants issus de familles itinérantes et de voyageurs (CASNAV). Cette action mobilise 1 542 équivalents temps plein ( ETP) d’enseignants du premier degré.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 Les dispositifs pour les élèves nouvellement arrivés en France (ENAF) sont destinés à accueillir des élèves qui viennent d’un autre pays, d’une autre culture, pratiquent une autre langue et qui arrivent au début ou en cours d’année scolaire. Certains ont un passé scolaire important, d’autres sont allés à l’école de manière plus sporadique, d’autres n’y sont jamais allés. Selon les cas, ils arrivent directement dans une classe et partagent leur temps avec des élèves francophones du même âge ou bien débutent dans un dispositif spécifique destinés aux élèves nouvellement arrivés en France pour apprendre un français dit « langue seconde » (FLS).
 
@@ -2782,7 +2714,6 @@ La stratégie nationale 2018-2022 pour l’autisme au sein des troubles du neuro
 Au total, sur la période 2018-2022, 270 emplois ont ainsi été créés.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 79 -->
 
 Pour les élèves éloignés de l’école, la continuité du cursus scolaire est assurée par un enseignement à domicile ou dans un établissement sanitaire ou médico-éducatif. L’élève peut bénéficier de l’intervention d’un enseignant dans le cadre du service d’assistance pédagogique à domicile (SAPAD).
 
@@ -2823,7 +2754,6 @@ La formation et la certification des enseignants spécialisés dans le champ de 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2867,7 +2797,6 @@ Les lauréats de ces concours de recrutement se trouveront à la rentrée 2022 d
 Le master MEEF, organisé par les INSPÉ, dispense une formation universitaire professionnalisante fondée sur des enseignements articulant théorie et pratique autour d’expériences en milieu professionnel. Son contenu est revu afin de consolider sa qualité de diplôme le mieux à même de préparer et former aux métiers de l’enseignement et de l’éducation. Les expériences en milieu professionnel durant le master MEEF s’inscrivent pleinement dans cette perspective. Pour chaque étudiant, l’ensemble du parcours de formation comprend des activités diversifiées correspondant au minimum à l’équivalent de 800 heures d’enseignement et d’encadrement pédagogique hors stage, correspondant à :
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 81 -->
 
 ##### - pour le premier degré :
 
@@ -2904,7 +2833,6 @@ L’exercice en responsabilité devant élèves intervient dans le cadre d’un 
 L’étudiant en master MEEF non alternant effectue une ou des périodes de stage pour une durée de dix-huit semaines, dont, dès la première année, un stage d’observation et de pratique accompagnée de six semaines en milieu scolaire ou dans le champ de l’éducation et de la formation. Il bénéficie d’un tutorat assuré conjointement par un tuteur désigné, dans la mesure du possible, au sein de la structure d’accueil et un personnel désigné par l’INSPÉ. Les tuteurs accompagnent l’étudiant durant cette période d’expérience professionnelle, participent ainsi à sa formation et à sa préparation au concours.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 Avec la réforme du concours, les fonctionnaires stagiaires ne cumulent plus ce statut avec celui d’étudiant. Ils peuvent ainsi se consacrer pleinement à leur formation initiale statutaire. La formation pourra donc être adaptée en fonction du profil du professeur ou du CPE stagiaire. Le type de master obtenu constitue, pour les lauréats du concours externe, un indice de leur degré de familiarité avec la profession d’enseignant ou de CPE. Le fait d’avoir effectué, ou non, une formation en alternance en établissement public local d’enseignement (EPLE) ou en école en constitue un deuxième. La formation adaptée selon leur précédent cursus devient la norme et la personnalisation des parcours de formation initiale s’approfondit.
 
@@ -2925,7 +2853,6 @@ La formation continue est une réponse aux questions et aux situations d’ensei
 L’effort de formation engagé sera poursuivi pour répondre à l’objectif de réussite de tous les élèves en s’attachant à un accompagnement des enseignants leur permettant de développer les pratiques professionnelles les plus appropriées, appuyées sur les apports de la recherche. Les plans de formation sont élaborés au niveau local dans une perspective d’accompagnement des personnels dans l’exercice quotidien de leur métier, d’adaptation aux nouvelles exigences de leur profession et d’actualisation de leurs connaissances tout au long de la carrière. Un objectif d’au moins trois jours de formation continue, adaptée aux besoins rencontrés par les enseignants dans la classe, est assigné au dispositif de formation ministériel.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 83 -->
 
 La priorité a résidé, notamment, dans l’accompagnement des mesures nouvelles, l’ambition étant de combattre la difficulté scolaire dès les premières années de l’école. L’attention a d’abord ciblé les publics les plus fragiles. L’accent a, par exemple, été porté sur la mise en œuvre du dédoublement des classes de CP et de CE1 en éducation prioritaire. Au niveau national, plusieurs séminaires inscrits au plan national de formation (PNF) ont permis aux cadres et formateurs de partager les apports de la recherche quant aux conditions et aux pratiques les plus propices à l’acquisition des fondamentaux dans le cadre de groupes à effectifs réduits. Pour faciliter le déploiement de ces apports auprès des équipes, des parcours M@gistère ont été élaborés. À l’échelon local, les équipes ont pu s’approprier pleinement cette réflexion dans le cadre des 18 demi-journées de décharge de service dont bénéficient les enseignants en REP+ pour participer aux travaux en équipe nécessaires à l’organisation de la prise en charge des besoins particuliers des élèves qui y sont scolarisés, aux actions correspondantes ainsi qu’aux relations avec les parents d’élèves et à la formation.
 
@@ -2948,7 +2875,6 @@ Une attention particulière est également portée à l’évolution des modalit
 Dès la rentrée 2021,1300 formateurs issus de toutes les académies et de tous les départements ont pu bénéficier d’une formation intensive durant 6 jours. Cette formation se prolongera de 4 journées jusqu’au premier trimestre 2023.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 Des modules de formation spécifiques ont été dans le même temps déployés au profit des différentes catégories d’acteurs. Ce réseau de formateurs organise les formations dans chaque école, collège ou lycée, à destination de tous les personnels, quel que soit leur statut. A ce jour, environ 140 000 personnels ont été formés dans les académies. Ce plan de formation doit toucher avant 2025 l’intégralité des agents de l’éducation nationale.
 
@@ -2983,7 +2909,6 @@ Pour la formation initiale comme pour la formation continue, la formation ouvert
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 85 -->
 
 Les crédits de cette action recouvrent les dépenses afférentes :
 
@@ -3014,7 +2939,6 @@ Les crédits prévus pour 2023 permettent de financer les formations liées aux 
 Ils permettent notamment la poursuite et l’accélération des plans de formation continue en mathématiques et en français respectivement mis en œuvre aux rentrées scolaires 2018 et 2020, dans le cadre de la maîtrise des savoirs fondamentaux.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 #### ACTION (8,2 %)
 
@@ -3072,7 +2996,6 @@ Champ : Enseignement public. France métropolitaine + DROM
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 87 -->
 
 #### ACTION (5,9 %)
 
@@ -3117,7 +3040,6 @@ L’agenda social du MENJ prévoit de continuer à travailler sur l’améliorat
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 Des travaux concernant les missions d’inspections sont engagés, dans le prolongement du Grenelle de l’Éducation.
 
@@ -3152,7 +3074,6 @@ Les dépenses de fonctionnement de l’action « Pilotage et encadrement pédag
 Les crédits prévus pour 2023 s’élèvent à 8 423 652 € en AE=CP.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 89 -->
 
 Ce montant permet de couvrir les besoins engendrés par l’arrêté du 14 mars 2022 revalorisant de 10  % les indemnités kilométriques.
 
@@ -3194,7 +3115,6 @@ En 2021-2022, le nombre d’emplois réservés pour les postes adaptés était d
 Dans les deux cas, l’affectation sur poste adapté est conditionnée à l’élaboration, par le fonctionnaire, d’un projet professionnel, avec l’appui des services académiques et de façon individualisée grâce au déploiement d’une « GRH de proximité » dans chaque académie depuis la rentrée 2019.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p090-t156 pages=90 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3217,7 +3137,6 @@ Dans les deux cas, l’affectation sur poste adapté est conditionnée à l’é
 ##### MINISTRE CONCERNÉ : PAP N'DAYE, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Enseignement scolaire public du second degré Programme n° 141 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3246,7 +3165,6 @@ Scolariser et faire réussir tous les élèves, quels que soient leur lieu et le
 Les professeurs ont un rôle central dans l’adaptation de l’école aux besoins éducatifs particuliers des élèves en situation de handicap. Le professeur référent coordonne les équipes de suivi de la scolarisation et assure les échanges avec les familles pour la mise en place du projet personnalisé de scolarisation. Depuis mars 2020, la plateforme « Cap école inclusive » propose à tous des ressources pédagogiques directement mobilisables en classe et par les familles. Elle leur permet de contacter des professeurs ressources qui pourront les accompagner dans la mise en place d’adaptations et aménagements pédagogiques.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Présentation stratégique Programme n° 141 93 -->
 
 La prise en compte des spécificités de chaque territoire participe de la lutte contre les inégalités. Pour les territoires les plus défavorisés, la continuité de la prise en charge éducative avant, pendant et après le temps scolaire et le renforcement des liens entre l’école et la famille permet d’intensifier la lutte contre les déterminismes territoriaux et sociaux. La pondération des heures d’enseignement dans les collèges de Rep+ et les mesures de stabilisation des équipes en éducation prioritaire constituent des leviers essentiels de continuité et de qualité des enseignements dans les établissements qui accueillent le plus grand nombre d’élèves en difficulté. La relance d’une politique d’internat ambitieuse concourt également à l’objectif d’égalité des chances mais aussi de mixité sociale. Cette politique est organisée autour des « internats d’excellence ». 305 établissements labellisés « internat d’excellence » à la rentrée scolaire 2021 sont répartis sur tout le territoire, avec au moins un internat d’excellence par département.
 
@@ -3263,7 +3181,6 @@ Depuis la rentrée 2017, les professeurs se réfèrent aux résultats des évalu
 Parce que la maîtrise des langues vivantes constitue un atout pour faciliter l’insertion professionnelle des jeunes mais aussi l’échange et la mobilité, l’apprentissage des langues vivantes et l’ouverture européenne et internationale des élèves constituent une priorité nationale. À cet effet, le « Plan langues » vise à continuer de développer les classes bilangues, qui permettent aux élèves d’étudier deux langues vivantes dès la classe de 6e. À partir de la classe de 5e, les élèves volontaires peuvent bénéficier d’un enseignement facultatif de langues et cultures européennes. À l’issue de l’année scolaire, un test de positionnement en anglais : « Ev@lang collège », en ligne, réalisé par France éducation international, pourra attester du niveau des élèves de 3e.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Enseignement scolaire public du second degré Programme n° 141 Présentation stratégique PLF 2023 -->
 
 Les apprentissages des élèves continueront d’être étayés par le numérique, qui a montré toute sa pertinence lors de la période de confinement. La plateforme Pix, généralisée, offre aux élèves une campagne de positionnement à partir de la 5e et prépare ceux de 3e et de terminale à la certification de leurs compétences numériques. Depuis la rentrée 2019, le nouvel enseignement commun « sciences numériques et technologie » est suivi par tous les élèves de 2de générale et technologique et la spécialité « numérique et sciences informatiques » est proposée en classe de 1re générale et de terminale générale depuis la rentrée scolaire 2020. L’éducation au et par le numérique, ainsi renforcée, est davantage encadrée avec notamment la création d’un comité d’éthique pour les données d’éducation.
 
@@ -3282,7 +3199,6 @@ Le lycée professionnel doit déboucher sur une insertion professionnelle rapide
 Dans la voie professionnelle, la qualité de l’offre de formation conditionne la bonne insertion des jeunes sortant du système éducatif. Après la création ou la rénovation de diplômes à la rentrée 2018, et la mise en place d’une nouvelle génération de campus des métiers et des qualifications, les « campus d’excellence », la transformation de la voie
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Présentation stratégique Programme n° 141 95 -->
 
 ##### professionnelle entrée en vigueur à la rentrée 2019 (en classe de 2de pour le baccalauréat professionnel, et en 1re
 
@@ -3303,7 +3219,6 @@ Toutes les mesures facilitant l’acquisition des prérequis et la transition ve
 Si la lutte contre les inégalités nécessite des mesures d’accompagnement pédagogique et éducatif plus soutenues en éducation prioritaire, la réduction des inégalités passe également par une allocation équitable des moyens. Guidé par cet objectif général d’équité, l’État se doit ainsi de « promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués » (objectif n° 3).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 Présentation stratégique PLF 2023 -->
 
 Tous les établissements, quelles que soient les caractéristiques des territoires dans lesquels ils se trouvent, doivent pouvoir offrir à leurs élèves les moyens nécessaires à leurs apprentissages, en zones urbaines comme en zones rurales. La réduction des inégalités nécessite un effort spécifique en termes de taux d’encadrement et de stabilité des équipes enseignantes en faveur de l’éducation prioritaire et, plus généralement, des territoires connaissant des difficultés.
 
@@ -3355,7 +3270,6 @@ p : Chiffres provisoires
 Le Gouvernement porte une mesure de revalorisation significative des enseignants, pour leur pleine reconnaissance et au bénéfice de l’amélioration du système éducatif. Sa composition précise fera l’objet d’une concertation approfondie avec les organisations représentatives des personnels, à compter du mois d’octobre.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Présentation stratégique Programme n° 141 97 -->
 
 L’ambition poursuivie est tout d’abord de revaloriser l’ensemble des professeurs tout en renforçant l’attractivité du métier en assurant une rémunération des néo-titulaires de 2 000 € nets et une redynamisation de la progression de carrière. Une enveloppe correspondant à 1 905 M€ en année pleine sera mobilisée à partir de septembre 2023. En 2023, 635 M€ seront consacrés à cet objectif.
 
@@ -3406,7 +3320,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Décret n° 2021-940 du 15 juillet 2021 relatif à la mise en œuvre du contrôle en cours de formation pour le certificat d’aptitude professionnelle, le baccalauréat professionnel, le brevet professionnel, le brevet des métiers d’art et la mention complémentaire ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Enseignement scolaire public du second degré Programme n° 141 Présentation stratégique PLF 2023 -->
 
 - Décret n° 2021-825 du 28 juin 2021 modifiant le décret n° 2015-1087 du 28 août 2015 portant régime indemnitaire spécifique en faveur des personnels exerçant dans les écoles ou établissements relevant des programmes « Réseau d’éducation prioritaire renforcé » et « Réseau d’éducation prioritaire » ;
 
@@ -3459,7 +3372,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Décret n° 2018-666 du 27 juillet 2018 modifiant le décret n° 2014-724 du 27 juin 2014 relatif aux conditions de recrutement et d’emploi des accompagnants des élèves en situation de handicap ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Présentation stratégique Programme n° 141 99 -->
 
 - Décret n° 2018-614 du 16 juillet 2018 modifiant les dispositions du code de l’éducation relatives aux enseignements conduisant au baccalauréat général et aux formations technologiques conduisant au baccalauréat technologique ;
 
@@ -3516,7 +3428,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Décret n° 2014-314 du 13 mars 2014 autorisant la tenue à distance d’épreuves et de réunions de jurys du baccalauréat ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Enseignement scolaire public du second degré Programme n° 141 Présentation stratégique PLF 2023 -->
 
 - Décret n° 2014-6 du 7 janvier 2014 fixant l’expérimentation d’une procédure d’orientation des élèves dérogeant à l’article L. 331-8 du code de l’éducation ;
 
@@ -3569,7 +3480,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Arrêté du 30 mars 2022 modifiant l’arrêté du 16 juillet 2018 relatif aux modalités d’organisation du contrôle continu pour l’évaluation des enseignements dispensés dans les classes conduisant au baccalauréat général et au baccalauréat technologique ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Présentation stratégique Programme n° 141 101 -->
 
 - Arrêté du 28 juin 2021 modifiant l’arrêté du 28 août 2015 fixant les taux annuels en application du décret n° 2015-1087 du 28 août 2015 portant régime indemnitaire spécifique en faveur des personnels exerçant dans les écoles ou établissements relevant des programmes « Réseau d’éducation prioritaire renforcé » et « Réseau d’éducation prioritaire » ;
 
@@ -3620,7 +3530,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Arrêté du 22 juillet 2019 portant réduction de la durée de période de formation en milieu professionnel de certaines spécialités de certificat d’aptitude professionnelle ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 Présentation stratégique PLF 2023 -->
 
 - Arrêté du 19 juillet 2019 relatif aux voies d’orientation ;
 
@@ -3677,7 +3586,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Arrêté du 6 février 2015 relatif au document de recueil d’informations mentionné à l’article D. 351-10 du code de l’éducation, intitulé « guide d’évaluation des besoins de compensation en matière de scolarisation » (GEVA-SCO) ;
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Présentation stratégique Programme n° 141 103 -->
 
 - Arrêté du 6 février 2015 relatif au document formalisant le projet personnalisé de scolarisation mentionné à l’article D. 351-5 du code de l’éducation ;
 
@@ -3740,7 +3648,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Circulaire n° 2016-055 du 29 mars 2016 « Réussir l’entrée au lycée professionnel » ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Enseignement scolaire public du second degré Programme n° 141 Présentation stratégique PLF 2023 -->
 
 - Circulaire n° 2016-053 du 29 mars 2016 relative à l’organisation et l’accompagnement des périodes de formation en milieu professionnel ;
 
@@ -3798,7 +3705,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Présentation stratégique Programme n° 141 105 -->
 
 ##### Éléments de contexte
 
@@ -3841,7 +3747,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 Présentation stratégique PLF 2023 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3880,7 +3785,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 ##### INDICATEUR 3.4 : Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 107 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3905,7 +3809,6 @@ Un jeune qui n’a obtenu ni le baccalauréat général ou technologique (niveau
 Destinés à faciliter la prise en compte des besoins et capacités de chaque élève pour lui permettre de mieux progresser dans ses apprentissages, les dispositifs d’accompagnement pédagogique, d’accompagnement personnalisé et d’accompagnement éducatif doivent ainsi contribuer à réduire la « proportion d’élèves entrant en 3e avec au moins un an de retard » (indicateur 1.6).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### Lutter contre les inégalités scolaires.
 
@@ -3945,7 +3848,6 @@ Mode de calcul  :
 Afin de mettre en cohérence les évaluations triennales avec la mise en œuvre du socle commun de connaissances, de compétences et de culture et la redéfinition des cycles, il a été décidé qu’à partir du PAP 2017, l’indicateur « Proportion d’élèves maîtrisant, en fin de CM2, les compétences 1 et 3 du socle commun (palier 1) » était supprimé au profit du nouvel indicateur « Proportion d’élèves maîtrisant, en fin de 6e les principales composantes du domaine 1 « les langages pour penser et communiquer » du socle commun ».
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 109 -->
 
 À cette occasion, l’évaluation standardisée en fin de CE1, de CM2, et de 3 e, réalisée tous les trois ans (comme pour PISA), a été remplacée par une évaluation standardisée à la fin de chaque cycle, et donc en fin de CE2 (pour le cycle 2, dit cycle des apprentissages fondamentaux), de 6 e (pour le cycle 3, dit cycle de consolidation), et de 3e (pour le cycle 4, dit cycle des approfondissements), sur un rythme toujours triennal.
 
@@ -3976,7 +3878,6 @@ Ces écarts importants ont confirmé le besoin, particulièrement en réseaux de
 Après 2018, la deuxième réalisation de l’évaluation de fin de 6e a eu lieu en 2021. Les résultats ont été inférieurs à ceux attendus, la situation sanitaire et les conditions d’apprentissage difficiles à partir de mars 2020 ont sans doute eu une incidence sur les acquis des élèves. Néanmoins, au regard des réalisations précédentes, les cibles 2024 sont volontaristes et traduisent l’ambition d’élévation générale du niveau des élèves en fin de cycle 3, mais aussi la réduction des écarts entre les élèves scolarisés en éducation prioritaire et ceux scolarisés hors éducation prioritaire. Les futurs élèves de 6e en 2024 scolarisés en réseaux de l’éducation prioritaire (Rep) et Rep+, auront en effet bénéficié des dispositifs de dédoublement mis en place dès 2017 pour les CP en Rep+ et en 2018 pour les CP en Rep, mais aussi de mesures destinées à renforcer l’enseignement des fondamentaux à travers le développement des Plans mathématiques et Français adressés aux professeurs des premier et second degré. En outre, ils pourront bénéficier également du dispositif « Devoirs faits » tout au long de leur année de 6ème, en présentiel ou à travers « e-Devoirs fait ». Le diagnostic précis des acquis des élèves, posé dès leur arrivée au collège grâce aux évaluations nationales de 6e, permet dès lors la mise en place d’une approche individualisée et différenciée du parcours de soutien de chaque élève.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -4016,7 +3917,6 @@ Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisan
 Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisant la composante «  Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques (domaine 1) » sont calculés de la manière suivante : nombre d’élèves qui maîtrisent la composante « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques  » x 100 / nombre total d’élèves de 3e ayant participé à l’évaluation.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 111 -->
 
 Les indicateurs sont présentés avec leur intervalle de confiance à 95 %, indiquant la marge d’incertitude liée à l’échantillonnage.
 
@@ -4074,7 +3974,6 @@ c : (Nombre d’admis au DNB dans les établissements hors EP) / (nombre de pr�
 *EP : éducation prioritaire.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -4116,7 +4015,6 @@ Mode de calcul :
 Pour les premier et troisième sous-indicateurs, il s’agit du rapport entre le nombre de filles inscrites dans les classes terminales visées * 100, et les effectifs totaux de ces classes. Pour le cinquième sous-indicateur, il s’agit du rapport entre le nombre de filles ayant choisi la spécialité indiquée (parmi les deux choix à effectuer) et l’effectif total d’élèves de terminale générale ayant choisi cette spécialité.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 113 -->
 
 Symétriquement, pour les deuxième et quatrième sous-indicateurs, il s’agit du rapport entre le nombre de garçons inscrits dans les classes terminales visées * 100, et les effectifs totaux de ces classes. Pour le sixième sous-indicateur, il s’agit du rapport entre le nombre de garçons ayant choisi la spécialité indiquée (parmi les deux choix à effectuer) et l’effectif total d’élèves de terminale générale ayant choisi cette spécialité.
 
@@ -4147,7 +4045,6 @@ Dans la voie technologique, la proportion de filles en terminale STI2D et ST2S a
 Les réalisations des sous-indicateurs relatifs à la voie professionnelle sont restés stables entre 2020 et 2021, ce qui témoigne d’une stagnation de la proportion de filles en terminale professionnelle des spécialités de production (12,5  % en 2021, contre 12,3 % en 2020 et 12,4 % en 2019) et de la proportion de garçons en terminale professionnelle des spécialités plurivalentes sanitaires et sociales (9,4 % en 2021, contre 9,3 % en 2020). Cependant, et même si les cibles 2022 et 2023 sont ajustées par rapport aux prévisions et cibles inscrites au PAP 2022, au regard des réalisations 2021, la trajectoire positive affichée par des cibles volontaristes est maintenue, en cohérence avec l’objectif d’augmentation de la mixité dans ces filières de la voie professionnelle.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLF 2023 -->
 
 Enfin les réalisations 2020 et 2021 des sous-indicateurs de choix de spécialités dans la voie générale, sont modifiés par rapport au PAP 2022 pour refléter la proportion de filles ou de garçons parmi l’ensemble des élèves ayant choisi la spécialité « Mathématiques » ou HGGSP et non la part des filles et des garçons qui choisissent ces spécialités parmi l’ensemble des spécialités proposées. Les cibles rendent compte d’une volonté d’augmentation importante et régulière de la mixité dans ces deux spécialités, avec un objectif de près d’une fille sur deux choisissant la spécialité « Mathématiques » à l’horizon 2025.
 
@@ -4194,7 +4091,6 @@ Les sous-indicateurs (CAP, baccalauréat professionnel et BTS) sont calculés se
 Il ne s’agit pas du taux d’accès au diplôme d’une cohorte réelle d’élèves mais d’un taux fictif, obtenu en effectuant le produit de taux d’accès intermédiaires observés la même année, pour des élèves de niveaux différents.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 115 -->
 
 Ainsi, pour le CAP, l’indicateur se fonde sur les taux d’accès de 1re année en 2e année, et de 2e année au diplôme du CAP l’année scolaire considérée : dire que le taux d’accès au CAP des élèves de 1 re année de CAP par la voie scolaire est de 73 % en 2018 signifie qu’un élève de 1re année de CAP sous statut scolaire en 2017-2018 a 73 % de chances d’obtenir le CAP, s’il rencontre dans sa scolarité au lycée professionnel les mêmes taux de passage en classe supérieure et de réussite à l’examen que ceux constatés en 2018.
 
@@ -4228,7 +4124,6 @@ Le taux d’accès des élèves de 1re année de BTS au diplôme par la voie sc
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -4274,7 +4169,6 @@ Les cibles de 2022 à 2025 sont orientées à la baisse pour l’ensemble des se
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 117 -->
 
 Précisions méthodologiques
 
@@ -4313,7 +4207,6 @@ Les cibles 2022 à 2025 correspondent à la progression soutenue attendue en coh
 Le « pourcentage de postes spécialisés en ULIS occupés par des enseignants spécialisés ou en cours de spécialisation » a diminué entre 2019 et 2021 pour s’établir à 76,2 %. Toutefois, l’ouverture de la possibilité de délivrer le certificat d’aptitude professionnelle aux pratiques de l’éducation inclusive (CAPPEI) par la voie de la validation des acquis de l’expérience professionnelle (décret n° 2020-1634 du 21 décembre 2020 modifiant le décret n° 2017-169 du 10 février 2017) conduit à anticiper une augmentation sensible du nombre de postes pourvus par des enseignants disposant de cette certification avec une cible en 2025 correspondant à +10 points par rapport à la réalisation 2021.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF
 
@@ -4348,7 +4241,6 @@ Les jeunes sont davantage confrontés au chômage que le reste de la population.
 C’est dans cet objectif que les relations entre l’école, l’entreprise et le monde de la recherche se développent, et que la voie professionnelle et l’apprentissage bénéficient de mesures de nature à faciliter l’intégration sur le marché du travail : conventions de jumelage entre les collèges, les lycées professionnels et les CFA, pour améliorer la transition entre le collège et le lycée, valorisation de la dynamique des campus des métiers et des qualifications en synergie avec les pôles de compétitivités régionaux, création de campus professionnels, réorganisation des réseaux de lycées professionnels, préparation des élèves de la voie professionnelle à l’insertion en milieu professionnel. C’est aussi dans cet esprit que l’appareil de formation en alternance est développé tant par la voie de l’apprentissage que par la voie scolaire, et que l’adaptation du contenu des formations aux besoins du tissu économique et social est engagée avec les régions. Le « taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé » (indicateur 2.2) permet d’apprécier l’impact global de ces mesures sur l’insertion professionnelle des jeunes sortant du lycée.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 119 -->
 
 #### INDICATEUR
 
@@ -4417,7 +4309,6 @@ Il s’agit des bacheliers inscrits dans un établissement d’enseignement sup�
 - Dénominateur : bacheliers session N appartenant à une PCS défavorisée, hors bacheliers agricoles.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLF 2023 -->
 
 Biais possibles  :
 
@@ -4474,7 +4365,6 @@ La politique d’orientation des lycéens vers l’enseignement supérieur demeu
 A partir de la rentrée scolaire 2022, des collèges volontaires en lien avec les centres d’information et d’orientation (CIO) et l’appui des Campus des métiers et des qualifications (CMQ), proposeront aux élèves dès la classe de 5 e, des activités de découvertes des métiers : visites d’entreprises, mini-stages ou rencontre avec des professionnels de différents secteurs d’activité. De plus, l’accompagnement à l’orientation au collège, à travers les 36 heures dédiées en classe de 3e et 12 heures en classe de 4e, et au lycée, dans le cadre des 54 heures annuelles, ainsi que le droit au retour en formation sont des leviers qui permettent de donner à chaque jeune la possibilité de construire son avenir professionnel, conformément à son potentiel et ses goûts, y compris pour les jeunes qui ont interrompu leur parcours de formation en cours de cursus. Ce sont des défis majeurs auquel répond également le plan de lutte contre le « décrochage » scolaire et l’obligation de formation pour les jeunes de 16 à 18 ans mis en place au début de l’année scolaire 2020-2021.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 121 -->
 
 La réalisation 2021 du « taux de poursuite dans les quatre filières de l’enseignement supérieur des nouveaux bacheliers issus de familles appartenant à des PCS défavorisées » a été de 60,2 %, très inférieure à la prévision 2021 inscrite au PAP 2022 (66 %). Néanmoins, l’obligation de formation pour les jeunes âgés de 16 à 18 ans instaurée en début d’année scolaire 2020-21 et le développement des différents dispositifs d’accompagnement à l’orientation, incitent à penser une trajectoire volontariste pour cet indicateur avec une cible 2025 à 68  % (environ +8 points par rapport à la réalisation 2021).
 
@@ -4504,7 +4394,6 @@ Précisions méthodologiques
 Source des données  : Ministère du Travail, de l’emploi et de l’insertion - DARES et MENJ - DEPP, dispositif InserJeunes
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLF 2023 -->
 
 Champ  : Sortants en année N d’une dernière année de formation professionnelle en lycée public ou privé sous contrat, six mois après la fin des études ; FM + DROM hors Mayotte. Les formations prises en compte sont les CAP, baccalauréats professionnels, BTS, Mentions complémentaires de niveau IV et V dispensés dans les EPLE publics et privés sous contrat sous tutelle du ministère de l’éducation nationale.
 
@@ -4531,7 +4420,6 @@ Les réalisations 2021 sont inférieures de 3 à 5 points selon les sous-indicat
 Il convient alors de fixer des cibles en progression constante en termes de taux d’emploi 6 mois après la sortie de formation pour les trois sous-indicateurs.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 123 -->
 
 #### OBJECTIF 3 – Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
@@ -4563,7 +4451,6 @@ Les périodes d’examens (épreuves écrites et orales des DNB, Baccalauréats 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -4617,7 +4504,6 @@ Les dotations académiques tiennent compte de la structure du réseau des collè
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 125 -->
 
 Précisions méthodologiques
 
@@ -4665,7 +4551,6 @@ Dans les Rep+, le temps enseignant est organisé différemment grâce à une pon
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -4702,7 +4587,6 @@ La maîtrise du « pourcentage d’heures d’enseignement non assurées » tr
 La circulaire n° 2017-050 du 15 mars 2017 sur l’amélioration du remplacement précise que les absences de courte durée générées par l’institution doivent pouvoir être anticipées et communiquées le plus tôt possible au chef d’établissement (calendrier des instances, des jurys de concours, etc.). Par ailleurs, cette circulaire permet l’organisation de la formation hors temps de service d’enseignement sur les petites vacances scolaires sur la base du volontariat, et invite les académies à réunir les jurys et à préparer les sessions d’examen le mercredi après- midi de préférence. Enfin, dans le cadre de la programmation des absences prévisibles, le calendrier des formations proposées au sein du plan annuel de formation doit être établi notamment en tenant compte des constats de saisonnalité des absences sur une année scolaire. L’enquête sur les heures d’enseignement non assurées qui constitue la source de cet indicateur n’a pas été conduite en 2020 du fait de la crise sanitaire. La réalisation 2021 pour le sous-indicateur « heures d’enseignement non assurés pour non remplacement d’enseignants absents » est supérieure à la prévision actualisée 2021 inscrite au PAP22, et s’explique en partie par les suites de la crise sanitaire de 2020 (personnels vulnérables bénéficiant d’autorisation spéciale d’absence (ASA)). Néanmoins, un objectif volontariste de diminution des heures de cours non assurées se traduit par des cibles 2022 à 2025 en constante progression.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 127 -->
 
 #### INDICATEUR
 
@@ -4747,12 +4631,10 @@ En sections d’enseignement général et professionnel adapté (SEGPA), ce nomb
 En lycée professionnel, la valeur de l’indicateur augmente de 0,4 points et passe de 20,9 % en 2020 à 21,3 % en 2021. En LEGT pré-bac, il se stabilise au même niveau qu’en 2020 à 3,8 %.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLF 2023 -->
 
 S’agissant des classes post-bac des lycées, après une stabilisation entre 2019 et 2020, le « pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins » augmente fortement en 2021 : +0,9 % pour les CPGE et +2,6 points en STS. Ainsi, l’indicateur au niveau global est en sensible augmentation. Les cibles 2023 à 2025 visent à stabiliser ce pourcentage après une baisse attendue pour 2022 et 2023, traduisant des efforts de mutualisation de spécialités en LEGT et d’optimisation des effectifs en CPGE et STS.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du second degré Programme n° 141 129 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4794,7 +4676,6 @@ S’agissant des classes post-bac des lycées, après une stabilisation entre 20
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Enseignement scolaire public du second degré Programme n° 141 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p130-t192 pages=130 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -4832,7 +4713,6 @@ S’agissant des classes post-bac des lycées, après une stabilisation entre 20
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du second degré Programme n° 141 131 -->
 
 <!-- tableau id=p131-t226 pages=131 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -4885,7 +4765,6 @@ S’agissant des classes post-bac des lycées, après une stabilisation entre 20
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Enseignement scolaire public du second degré Programme n° 141 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4913,7 +4792,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 133 -->
 
 ## Justification au premier euro
 
@@ -4953,7 +4831,6 @@ L’État a la charge des dépenses de fonctionnement à caractère directement 
 Le montant prévu sur le titre 6 pour les crédits pédagogiques alloués aux EPLE pour couvrir les dépenses pédagogiques est de 24,18 M€. Ces reliquats de crédits d’État permettront ainsi aux EPLE de sécuriser le maintien en 2022 des moyens consacrés aux dépenses pédagogiques.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 A ce montant s’ajoutent, en 2023, 9,8 M€ destinés à financer les dépenses des dispositifs d’égalité des chances :
 
@@ -4994,7 +4871,6 @@ En 2022, le programme est déployé dans 67 TER identifiés par les autorités a
 Il est prévu une extension progressive de ce dispositif aux autres académies.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 135 -->
 
 <!-- tableau id=p135-t146 pages=135 -->
 - **Titre** : Les subventions versées aux EPLE se répartissent ainsi par action :
@@ -5037,7 +4913,6 @@ Une négociation est actuellement en cours entre le Ministère de l’Éducation
 La dotation globale de fonctionnement (DGF) versée au territoire de Polynésie française contribue aux dépenses d’éducation et de fonctionnement des établissements d’enseignement publics du second degré (lycées, collèges et centres d’éducation aux technologies appropriées au développement du territoire - CETAD). La convention n° 099 16 du 22 octobre 2016 conclue entre l’État et la Polynésie Française, applicable au 1 er janvier 2017 pour une durée de 10 ans, prévoit que les crédits alloués pour l’année budgétaire en cours sont notifiés par le ministre de l’éducation nationale à la Polynésie française.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p136-t146 pages=136 -->
 - **Titre** : Il est prévu pour 2022 une subvention de 5 544 166 € qui se répartit ainsi :
@@ -5092,7 +4967,6 @@ La dépense prévue à ce titre pour 2023 s’élève à 24 491 375 €. Elle
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 137 -->
 
 <!-- tableau id=p137-t262 pages=137 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -5126,7 +5000,6 @@ La dépense prévue à ce titre pour 2023 s’élève à 24 491 375 €. Elle
 Les données figurant dans la colonne « Effet des corrections techniques pour 2023 » correspondent à des ajustements techniques des plafonds d’emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu’à la correction, à la marge de la répartition du plafond autorisé pour 2023 entre programmes et catégories d’emploi sans impact sur le plafond ministériel de la mission.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p138-t150 pages=138 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -5174,7 +5047,6 @@ Ce programme regroupe la masse salariale consacrée aux personnels intervenant a
 - personnels administratifs et de laboratoire des EPLE.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 139 -->
 
 Hormis les instituteurs et instituteurs spécialisés affectés à ce programme, en nombre très limité, tous les enseignants du programme relèvent de la catégorie A ainsi que les personnels d’inspection et de direction.
 
@@ -5218,7 +5090,6 @@ Par convention, les enseignants du second degré affectés dans des établisseme
 Dans la rubrique « Autres » figurent les enseignants rémunérés par les rectorats et affectés auprès de divers opérateurs tels que le Centre national d’enseignement à distance (CNED).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p140-t136 pages=140 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -5272,7 +5143,6 @@ Dans la rubrique « Autres » figurent les enseignants rémunérés par les re
 En ce qui concerne les prestations sociales, le montant correspondant aux prestations chômage de 102,9  M€ recouvre les dépenses relatives à l’allocation de retour à l’emploi (ARE) et prend en compte les conséquences de la création de la rupture conventionnelle depuis le 1er janvier 2020. Ce mode de rupture de la relation de travail se combine avec le versement de l’ARE.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 141 -->
 
 ##### DÉCOMPOSITION ET ÉVOLUTION DE LA DÉPENSE DE PERSONNEL
 
@@ -5347,7 +5217,6 @@ Indemnités 1 971,2 M€ (hors cotisations employeurs) se répartissant princi
 Heures supplémentaires d’enseignement et crédits de vacations et de suppléances : 1 130,6 M€, non chargés des cotisations employeurs. Ce montant tient compte des vacations.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 ##### Cotisations sociales (part employeur) : 15 005,6 M€ se répartissant ainsi :
 
@@ -5403,7 +5272,6 @@ Le projet de la loi de finances prévoit en outre 413 M€ de crédits de masse
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 143 -->
 
 Le PLF 2023 est construit sur l’hypothèse d’une valeur de point fonction publique de 58,2004 €.
 
@@ -5455,7 +5323,6 @@ Les coûts globaux sont calculés à partir des plafonds d’emplois de chaque c
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 Au total, les mesures catégorielles représentent une enveloppe estimée à 452,5 M€ (hors CAS Pensions) sur le programme 141.
 
@@ -5485,7 +5352,6 @@ Par ailleurs, 1,6 M€ permettront aux psychologue de l’éducation nationale 
 Ce montant permet enfin la mise en œuvre des dernières mesures issues du protocole Parcours professionnels, carrières et rémunérations à hauteur de 6,1 M€.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 145 -->
 
 ### Dépenses pluriannuelles
 
@@ -5519,7 +5385,6 @@ Ce montant permet enfin la mise en œuvre des dernières mesures issues du proto
 L’essentiel des consommations sur ce programme s’effectue en AE=CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion. Cela se traduit chaque année par un différentiel de la consommation en AE et en CP dont le volume n’est pas prévisible, mais qui reste très marginal.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -5551,7 +5416,6 @@ Par ailleurs, la liaison entre l’école et le collège et entre les cycles au 
 Le conseil école-collège a pour objectif de renforcer la continuité pédagogique entre le premier et le second degrés. Il réunit des enseignants du collège et des écoles du secteur de celui-ci et est présidé par le principal du collège et l’inspecteur de l’éducation nationale chargé de la circonscription. Il a vocation à être l’instance privilégiée d’une réflexion pédagogique devant permettre de préciser la progression des exigences méthodologiques et d’harmoniser les pratiques d’évaluation, au profit notamment des élèves les plus fragiles.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 147 -->
 
 ##### Les enseignements au collège proposent une ouverture sur l’Europe et sur le monde
 
@@ -5578,7 +5442,6 @@ Parallèlement environ 400 établissements expérimentent un enseignement d’é
 Depuis la rentrée 2021, dans un cadre expérimental, les académies, par le biais notamment d’appels à projets académiques, pourront proposer un enseignement facultatif « Français et culture antique » (FCA) aux élèves des classes de sixième de collèges relevant notamment des réseaux d’éducation prioritaire et dont les résultats aux évaluations nationales en français en sixième signalent des besoins cruciaux pour les élèves. Près de 300 collèges volontaires ont été retenus par les académies. Ce nouvel enseignement facultatif (jusqu’à 2 heures hebdomadaires) permet d’aborder de manière plus consciente la structure et la sémantique de la langue française par le détour fructueux des langues anciennes et s’inscrit dans la continuité des apprentissages du français au cycle 3, étroitement articulé avec les programmes de français, d’histoire, d’histoire des arts et de l’enseignement moral et civique de la classe de 6e.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 Il est créé à la rentrée scolaire 2022, un parcours « Mare Nostrum » en collège et en lycée, afin de permettre l’alliance européenne des langues anciennes. Le parcours participe au déploiement de l’enseignement des langues et cultures de l’Antiquité (LCA) ainsi qu’au renouvellement de l’enseignement des langues vivantes. Il s’agit de favoriser les rapprochements entre langues anciennes et langues vivantes étrangères ou régionales enseignées dans le second degré. Le parcours permet d’offrir aux élèves un temps spécifique d’une heure supplémentaire par semaine pendant lequel les professeurs de langue ancienne et d’une voire plusieurs langues vivantes étrangères ou régionales, peuvent croiser leurs enseignements autour de thématiques qu’ils auront définies. En tissant des liens entre les langues anciennes et les langues vivantes étrangères et régionales, le dispositif Mare Nostrum est l’occasion de revisiter l’héritage que les pays du pourtour de la Méditerranée ont en partage. Est ainsi valorisé un regard culturel croisé sur les langues, les textes, les paysages, les arts, les sciences, les pratiques techniques et culturelles. Le parcours Mare Nostrum contribue à la formation humaniste des élèves qui se construisent dans une conscience de l’héritage classique au sein de notre société. La mise en synergie des différents enseignements de langues favorise l’acquisition d’éléments de culture littéraire, historique et artistique. Les professeurs engagés dans un parcours Mare Nostrum croisent notamment leurs enseignements autour de thématiques qu’ils auront définies et permettent aux élèves d’accéder à des connaissances sur des œuvres, des faits, des croyances et des institutions caractéristiques des civilisations antiques et contemporaines.
 
@@ -5607,7 +5470,6 @@ L’aisance aquatique en tant que première expérience positive de l’eau s’
 Depuis janvier 2022, l’attestation scolaire du savoir-nager change de désignation afin de perdre sa restriction au cadre « scolaire » et faire apparaître explicitement sa dimension sécuritaire. Elle est désormais désignée « attestation du savoir nager en sécurité » (ASNS) et devient un test unique sur le plan national, permettant la continuité entre le milieu scolaire et extra-scolaire. Ainsi, les élèves pourront faire valoir une attestation obtenue en dehors du temps scolaire et signée par un personnel qualifié. De la même façon, l’attestation obtenue au cours de la séquence d’EPS pourra être prise en compte dans le milieu sportif. Cette attestation est intégrée au livret scolaire de l’élève.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 149 -->
 
 ##### Des dispositifs spécifiques contribuent à réduire les inégalités
 
@@ -5656,7 +5518,6 @@ Les sections d’enseignement général et professionnel adapté (SEGPA) dispens
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -5700,7 +5561,6 @@ Cf. coûts synthétiques transversaux.
 Le lycée d’enseignement général et technologique a pour mission d’assurer la réussite de chaque élève et de favoriser la poursuite des études dans l’enseignement supérieur. La réforme du baccalauréat, entrée en application en 2019 en classe de seconde et en classe de première, a fait évoluer l’offre de formation du lycée général et technologique. Les élèves entrant en première de la voie générale suivent, outre des enseignements communs, trois enseignements de spécialité parmi une liste qui comprend des enseignements à profils littéraires, économiques, scientifiques et numériques. Ces enseignements sont conçus pour préparer les élèves au choix de leur parcours de formation. En classe de terminale, l’élève affine son parcours en suivant deux enseignements de spécialité qui sont évalués en épreuve terminale au baccalauréat. Dans la voie technologique, les sept séries sont maintenues et les élèves suivent trois enseignements de spécialité dans le cadre de leur série.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 151 -->
 
 ##### Les voies générale et technologique préparent au baccalauréat général et au baccalauréat technologique en vue de la poursuite d’études supérieures (universités, IUT, STS, classes préparatoires aux grandes écoles, etc.)
 
@@ -5733,7 +5593,6 @@ La préparation des élèves à la mobilité européenne et internationale et à
 Les dispositifs internationaux évoluent à compter de la rentrée 2022-2023. L’option internationale du baccalauréat (OIB) évolue et devient le baccalauréat français international (BFI) ouvert aux élèves de cycle terminal de la voie générale. Les élèves de classe de première de la voie générale qui s’engagent dans ce dispositif à la rentrée 2022-
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 2023 obtiendront le BFI à la session 2024 du baccalauréat. Chaque élève peut opter pour un parcours bilingue, trilingue ou quadrilingue.
 
@@ -5784,7 +5643,6 @@ Une enveloppe horaire globale est laissée à la libre disposition des établiss
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 153 -->
 
 <!-- tableau id=p153-t156 pages=153 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5840,7 +5698,6 @@ Cf. coûts synthétiques transversaux.
 ##### Convention pour dispositifs pédagogiques : 1 312 530 € en AE=CP
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 #### ACTION (13,4 %)
 
@@ -5880,7 +5737,6 @@ Le baccalauréat professionnel, dont le cursus dure 3 ans, compte près de 100 s
 En fin de troisième, pour environ deux tiers des spécialités de baccalauréats professionnels, les élèves peuvent choisir une famille de métiers qui regroupe les compétences professionnelles communes aux spécialités de baccalauréat concernées.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 155 -->
 
 En seconde professionnelle, l’élève acquiert les compétences professionnelles communes aux spécialités de la famille de métiers qu’il a choisie et effectue 4 à 6 semaines de stage en entreprise. A l’issue de son année de seconde, il choisit sa spécialité en vue de son passage en première.
 
@@ -5903,7 +5759,6 @@ Depuis 2020, 50 campus ont été labellisés dans la catégorie excellence qui r
 Chaque lycéen bénéficie d’un temps dédié à la consolidation, à l’accompagnement et à la préparation de son projet d’avenir.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 L’accompagnement personnalisé en bac professionnel permet, à hauteur de 210 heures sur le cycle de trois ans, de faire bénéficier tous les élèves d’actions leur permettant d’approfondir leurs connaissances, d’acquérir de l’autonomie et des méthodes de travail, d’élargir leur horizon culturel, de développer leur créativité et de les accompagner dans leur projet professionnel.
 
@@ -5947,7 +5802,6 @@ Avant la session 2020, l’unité facultative de mobilité n’était possible q
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 157 -->
 
 <!-- tableau id=p157-t179 pages=157 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5997,7 +5851,6 @@ Cf. coûts synthétiques transversaux.
 ##### Convention pour dispositifs pédagogiques : 958 747 € en AE=CP
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,0 %)
 
@@ -6043,7 +5896,6 @@ Les organismes de formation-CFA sont des structures privées, consulaires, mais 
 Les apprentis suivent leur formation dans un centre de formation d’apprentis (CFA), majoritairement sous tutelle pédagogique du ministère de l’éducation nationale, de la jeunesse ou du ministère de l’agriculture et de l’alimentation, en France métropolitaine et dans les départements et régions d’outre-mer (DROM).
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 159 -->
 
 Les EPLE diversifient leur offre de formation, en complément des formations sous statut scolaire.
 
@@ -6091,7 +5943,6 @@ Enfin, la réorganisation de l’offre de formation dans les académies autour d
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -6121,7 +5972,6 @@ Les formations dispensées en STS sont adaptées au profil des élèves de la vo
 En application de la loi n° 2017-86 du 27 janvier 2017 relative à l’égalité et la citoyenneté, une expérimentation est conduite depuis la rentrée 2017, pour permettre à tous les élèves volontaires préparant le baccalauréat professionnel et disposant d’un avis favorable du conseil de classe, de poursuivre leurs études en STS. Il s’agit de favoriser l’accueil des bacheliers professionnels en STS et de mieux les accompagner pour accroître leurs chances de réussite. L’expérimentation, progressivement étendue à l’ensemble du territoire métropolitain pour la rentrée 2019, ainsi qu’aux BTS agricoles, a été prolongée de trois années supplémentaires par la loi de programmation de la recherche. Le rapport final qui sera produit en décembre 2023 permettra de justifier de l’utilité ou non de sa généralisation et de sa pérennisation. Ce dispositif s’inscrit en cohérence avec la transformation de la voie professionnelle, notamment le module d’accompagnement au choix d’orientation en classe de terminale intégrant la préparation à la poursuite d’études.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 161 -->
 
 Dans le cadre de la session 2021 de Parcoursup, 92,6 % des bacheliers professionnels avec avis favorable à la poursuite d’études supérieures ont reçu une proposition d’admission en BTS et ils sont 96 % en intégrant les candidats qui ont reçu une proposition d’admission de la part des BTS en apprentissage, un taux supérieur à celui de 2020 (91 %).
 
@@ -6154,7 +6004,6 @@ C’est le cas également des 23 cycles pluridisciplinaires d’études supérie
 \2. DGC et DSCG, DNTS, DSAA, préparations diverses post bac, formations complémentaires diplômantes post-niveaux 5 (anciennement III) et 4 (anciennement IV)
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p162-t156 pages=162 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6211,7 +6060,6 @@ Cf. coûts synthétiques transversaux.
 Le droit à l’éducation pour tous les enfants est un droit fondamental consacré par la loi du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 163 -->
 
 Les élèves en situation de handicap, avec des troubles de la santé ou malades, avec des troubles spécifiques du langage et des apprentissages, en grande difficulté d’apprentissage ou d’adaptation, à haut potentiel, en situation familiale ou sociale difficile, nouvellement arrivés en France, les enfants du voyage ou les jeunes scolarisés en centre éducatif fermé peuvent exprimer des besoins pédagogiques très diversifiés.
 
@@ -6240,7 +6088,6 @@ La SEGPA doit permettre aux élèves d’acquérir le socle commun de connaissan
 La mise en réseau d’établissements permet d’améliorer et de diversifier l’offre des champs professionnels susceptibles d’être proposés aux élèves et de renforcer la construction de leur projet d’orientation.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 Les établissements régionaux d’enseignement adapté (EREA) sont des établissements publics locaux d’enseignement (EPLE). Leur mission est de prendre en charge des adolescents en grande difficulté scolaire et sociale ou en situation de handicap. Leur particularité est de proposer, en complément de l’enseignement général adapté et de la formation professionnelle, un accompagnement pédagogique et éducatif en internat éducatif. La circulaire n° 2017-076 du 24 avril 2017 précise que le pilotage doit s’opérer à tous les niveaux (national, académique et au sein des établissements).
 
@@ -6280,7 +6127,6 @@ Les données 2019-2020 sont statistiquement inexploitables car inégalement rens
 Les enfants issus de familles itinérantes et de voyageurs (EFIV), quelle que soit leur nationalité, sont soumis, comme tous les autres enfants présents sur le territoire national, au respect de l’obligation d’instruction et d’assiduité scolaire. La scolarisation en classe ordinaire constitue la principale modalité de scolarisation. Ces élèves peuvent également être scolarisés dans les unités pédagogiques spécifiques de certaines écoles ou suivre un enseignement à distance par le Centre national d’enseignement à distance (CNED).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 165 -->
 
 La scolarisation des EANA comme des EFIV est coordonnée par les centres académiques pour la scolarisation des enfants allophones nouvellement arrivés et des enfants issus de familles itinérantes et de voyageurs (CASNAV).
 
@@ -6301,7 +6147,6 @@ La scolarisation des élèves en situation de handicap repose aujourd’hui sur 
 - L’arrêté du 6 février 2015 relatif au document formalisant le projet personnalisé de scolarisation (PPS) mentionné à l’article D. 3515 du code de l’éducation définit un modèle national de PPS afin d’harmoniser les pratiques des différentes équipes pluridisciplinaires d’évaluation. L’arrêté du 6 février 2015 relatif au document de recueil d’informations mentionné à l’article D. 351-10 du code de l’éducation, intitulé « guide d’évaluation des besoins de compensation en matière de scolarisation » (GEVA-Sco) définit un support national de recueil des informations relatives à la situation de l’élève, qui sera ensuite transmis à l’équipe pluridisciplinaire d’évaluation. Le GEVA-Sco est renseigné par l’équipe de suivi de la scolarisation définie à l’article D. 351-10 du code de l’éducation pour les élèves disposant déjà d’un projet personnalisé de scolarisation et par l’équipe éducative. Ainsi, la scolarisation des élèves en situation de handicap peut prendre la forme d’une scolarisation dans une classe ordinaire avec ou sans appui d’une unité localisée pour l’inclusion scolaire (ULIS – école, collège, LEGT ou LP) ou encore dans une unité d’enseignement d’un établissement ou service médico-social qui peut être implantée dans un établissement scolaire avec toutes les mesures et accompagnements préconisés dans le PPS.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 A la rentrée 2021, 196 968 élèves en situation de handicap sont scolarisés dans le second degré, dont 83,5  % dans les établissements publics (soit 164 524 élèves) ; 4 208 dispositifs ULIS accompagnent 49 750 élèves dans le second degré public dont 41 714 au collège. Comme en scolarisation individuelle en classe ordinaire, les ULIS-collège proposent à leurs élèves de 3e des stages de 3 à 5 jours pour leur permettre de découvrir le monde économique et professionnel, de se confronter aux réalités concrètes du travail et préciser leur projet d’orientation. Les ULIS-lycée professionnel sont incitées à fonctionner en réseau, notamment pour répondre aux besoins de formation professionnelle des élèves.
 
@@ -6333,7 +6178,6 @@ L’arrêté du 25 novembre 2020 précisant le cahier des charges relatif aux co
 Afin d’harmoniser la formation professionnelle des enseignants spécialisés, la certification professionnelle conduit, depuis la rentrée scolaire 2017, au certificat d’aptitude professionnelle aux pratiques de l’éducation inclusive (CAPPEI) régi par le décret du 10 février 2017 relatif à la certification d’aptitude professionnelle aux pratiques de l’éducation inclusive et à la formation professionnelle spécialisée. Le décret n° 2020-1634 du 21 décembre 2020 modifiant le décret n° 2017-169 du 10 février 2017 relatif au certificat d’aptitude professionnelle prévoit entre autres l’accès au CAPPEI par la voie de la validation des acquis de l’expérience. Cette modularité permet ainsi de mieux prendre en compte la diversité des parcours des élèves dont les élèves en situation de handicap.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 167 -->
 
 Une plateforme numérique nationale « Cap école inclusive » est mise à disposition des enseignants, depuis la rentrée 2019, pour leur offrir :
 
@@ -6373,7 +6217,6 @@ Ce montant ne recouvre que les crédits alloués aux dispositifs relais et ne re
 En effet, les crédits concernant l’achat de matériels pédagogiques destinés aux élèves handicapés sont regroupés sur l’action 03 « Inclusion scolaire des élèves en situation de handicap » du programme 230 « Vie de l’élève » et ceux consacrés aux SEGPA et EREA, à l’intégration des primo-arrivants, à la scolarisation des élèves malades ou handicapés et à l’enseignement à l’extérieur de l’EPLE sont répartis entre les actions 01, 02, 03 et 05 du programme 141.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,2 %)
 
@@ -6409,7 +6252,6 @@ C’est une obligation nouvelle pour le jeune de se former et pour les instituti
 - contribuer à la transformation des compétences, notamment liées à la transition écologique et à la transition numérique.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 169 -->
 
 Un des projets de la mise en œuvre de l’obligation de formation consiste à repérer et remobiliser les publics « invisibles » et de les accompagner jusqu’à l’emploi ou l’activité durable grâce à des actions innovantes et à une optimisation de l’offre des solutions cartographiées par territoire.
 
@@ -6436,7 +6278,6 @@ Enfin, le maintien en formation avec la possibilité de redoubler dans son étab
 La mission de lutte contre le décrochage scolaire (MLDS) participe à la prévention des ruptures de formation en repérant les signes précurseurs du décrochage en lien avec les référents décrochage scolaire des établissements et les groupes de prévention du décrochage scolaire (GPDS), en développant une activité de conseil et d’expertise en ingénierie de formation auprès des équipes éducatives, dans les réseaux Formation Qualification Emploi (FOQUALE) et dans les plateformes de suivi et d’appui aux décrocheurs (PSAD) . Les personnels de la MLDS assurent la mise en œuvre d’actions d’information, de remobilisation et de préparation à l’examen, déployées dans des établissements scolaires.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 Les missions et les compétences des personnels impliqués dans la lutte contre le décrochage scolaire ont été redéfinies notamment dans le cadre d’un référentiel national d’activités et de compétences. Depuis la rentrée 2017, un certificat de professionnalisation en matière de lutte contre le décrochage scolaire atteste la qualification des personnels appelés à participer aux missions mises en place dans les services académiques et départementaux, dans les établissements scolaires pour prévenir le décrochage scolaire et accompagner les jeunes qui bénéficient du droit au retour en formation initiale.
 
@@ -6459,7 +6300,6 @@ Le droit au retour en formation est proposé aux jeunes de 16 à 25 ans qui ont 
 Les micro-lycées représentent avec les lycées de la Nouvelle Chance la majorité des structures de retour à l’école. Au cours de l’année scolaire 2021/2022, 3 000 jeunes qui avaient interrompu leur parcours scolaire ont pu reprendre une formation diplômante dans l’une des 78 structures de retour à l’école. Les parcours dans ces structures permettent des passerelles entre les voies et les filières et visent la réussite au baccalauréat avec un taux de réussite se situant entre 75 et 80 %. Les structures de retour à l’école sont appelées à se développer pour enrichir l’offre de retour en formation proposée par l’éducation nationale notamment pour contribuer à la mise en œuvre de l’obligation de formation des jeunes de 16 à 18 ans. Particulièrement innovantes, ces structures constituent le ferment d’une initiative plus large adressée à ceux qui sont plus éloignés de l’école et dont le désir de revenir est moins affirmé, avec une offre diplômante adaptée, un accompagnement spécifique et des parcours fortement sécurisés. Les pratiques qui y sont déployées avec succès alimentent une réflexion utile au combat contre le décrochage et pour le développement de la persévérance scolaire dans l’ensemble du système éducatif.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 171 -->
 
 <!-- tableau id=p171-t156 pages=171 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6504,7 +6344,6 @@ Ce dispositif consiste à détacher de leur entreprise une cinquantaine d’ing�
 L’orientation est une des grandes priorités du ministère de l’éducation nationale et de la jeunesse L’accompagnement à l’orientation a été renforcé dans le cadre des transformations de l’enseignement secondaire, avec la mise en place d’heures dédiées dans l’emploi du temps des élèves et le rôle en matière d’information confié aux régions. En outre, des mesures ont été mises en place en 2019 pour assurer une orientation plus progressive et accompagnée tout au long de la scolarité (réforme du baccalauréat et du lycée général et technologique, transformation de la voie professionnelle, loi pour la liberté de choisir son avenir professionnel, loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance) dans la continuité de la loi n° 2018-166 du 8 mars 2018 relative à l’orientation et à la réussite des étudiants. L’axe désormais privilégié est de contribuer à ce que l’orientation soit un facteur d’égalité des chances afin de viser l’excellence pour tous les élèves.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 ##### Le renforcement de l’accompagnement tout au long de la scolarité
 
@@ -6531,7 +6370,6 @@ Le cadre national de référence entre l’État et la région signé le 28 mai 
 Au niveau des établissements scolaires, l’équipe éducative, et particulièrement les professeurs principaux et les psychologues de l’éducation nationale (PsyEN) accompagnent l’orientation en coordination avec les régions et les partenaires extérieurs que celles-ci mandatent.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 173 -->
 
 Le transfert de responsabilité s’accompagne de dispositions permettant aux régions d’assumer leurs nouvelles compétences, notamment la participation des régions à la production et à la diffusion de l’information aux publics scolaires et universitaires avec le concours de l’ONISEP. Il s’agit d’ancrer l’information dans le contexte local, en prenant en compte les caractéristiques de l’offre de formation régionale et les besoins économiques locaux.
 
@@ -6566,7 +6404,6 @@ DÉPENSES DE FONCTIONNEMENT
 Cf. coûts synthétiques transversaux.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,4 %)
 
@@ -6592,7 +6429,6 @@ Les GRETA et les GIP FCIP, qui regroupent des collèges, lycées et lycées prof
 L’action des GRETA et des GIP FCIP s’inscrit dans le cadre d’une stratégie nationale déclinée dans des plans académiques de développement élaborés et animés par les délégués de régions académiques à la formation professionnelle initiale et continue (DRAFPIC) avec l’appui des délégués académiques à la formation professionnelle initiale et continue (DAFPIC) dans les régions pluri-académies. Les GRETA et les GIP FCIP s’appuient sur les ressources en équipement et en personnel des établissements supports qui mutualisent leurs moyens pour accueillir et orienter le public salarié ou demandeur d’emploi, l’accompagner à définir un projet et un parcours de qualification, et pour mettre en place une offre de formation adaptée à l’économie locale. Les formations proposées sont collectives ou individualisées, conçues sur mesure et de durées variables en fonction des objectifs poursuivis. Elles peuvent se dérouler en alternance avec des périodes de travail en entreprise, dans le cadre de contrat de professionnalisation ou d’apprentissage.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 175 -->
 
 Le réseau des GRETA est engagé dans les dispositifs « Pix », « CléA » et « CléA Numérique » qui visent l’acquisition d’un socle de connaissances et de compétences professionnelles et numériques. Les GRETA sont également investis dans le développement d’une offre de formation appuyée sur les blocs de compétences, pour favoriser l’accès progressif à la certification, en lien avec le déploiement du compte personnel de formation.
 
@@ -6627,7 +6463,6 @@ Ce montant comprend la subvention accordée à l’association Comité d’organ
 En outre, le ministère finance par convention les trois centres nationaux de ressources, des GIP FCIP de Nantes, Montpellier et Créteil, chargés de collecter et de diffuser des données qualitatives et quantitatives sur la formation des adultes.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 #### ACTION (2,0 %)
 
@@ -6659,7 +6494,6 @@ L’article 49 de la loi pour une école de la confiance a offert la possibilit�
 Il s’agit de susciter des vocations parmi les étudiants les moins favorisés en leur offrant une continuité professionnelle et financière. Ce parcours est ouvert aux étudiants à partir de la L2. Ces derniers peuvent se voir progressivement confier des missions d’éducation, pédagogiques et d’enseignement, avec, notamment la première année, une participation à l’aide aux devoirs et aux leçons, particulièrement dans le cadre du dispositif « devoirs faits ». Leur quotité de travail, en école ou en EPLE, est de 8 heures par semaine et les boursiers continuent de percevoir leurs bourses.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 177 -->
 
 Pour faciliter l’acquisition progressive des compétences mentionnées dans le cadre du référentiel des compétences professionnelles des métiers du professorat et de l’éducation, un outil d’accompagnement à l’entrée dans le métier a été élaboré, permettant aux tuteurs, formateurs et étudiants de partager des attendus communs en fin de master et lors de la titularisation. Par ailleurs, l’intégration des fonctionnaires stagiaires est facilitée par l’organisation d’une semaine d’accueil précédant la rentrée scolaire.
 
@@ -6684,7 +6518,6 @@ Depuis janvier 2022, les écoles de la formation continue se structurent dans le
 Le PNF constitue un axe de référence pour l’établissement des « Plans Académiques de Formation » (PAF) contribuant à la déclinaison annuelle du schéma directeur et à la création de viviers de formateurs académiques et de réseaux apprenants thématiques.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 \1. Les actions du PNF s’inscrivent dans une stratégie d’accompagnement des académies qui vise prioritairement les personnels d’encadrement, les responsables de la formation en académie, les formateurs et les équipes ressources académiques en charge de la mise en œuvre des formations, en collaboration avec les INSPÉ.
 
@@ -6713,7 +6546,6 @@ Des éléments de repères ont également été adressés aux INSPÉ pour facili
 Pour la formation initiale comme pour la formation continue, la formation ouverte à distance (FOAD) est mise en œuvre grâce à la plateforme M@gistère tout en s’appuyant sur les ressources offertes par le réseau de création et d’accompagnement des nouvelles offres pédagogiques (Réseau Canopé) et par le Centre national d’enseignement à distance (CNED). 366 parcours de formation sont proposés pour le second degré.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 179 -->
 
 <!-- tableau id=p179-t156 pages=179 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6759,7 +6591,6 @@ Le décret n° 2005-1035 du 26 août 2005 a précisé l’organisation du rempl
 - outre les moyens dédiés habituellement au remplacement des plus longues absences (TZR, CDD), le chef d’établissement est chargé de pourvoir au remplacement de courte durée du professeur absent (moins de 15 jours) par un enseignant de l’établissement dans la même discipline ou dans une discipline connexe, rémunéré en heures supplémentaires effectives (HSE).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 Dans les collèges et les lycées, qui ont la responsabilité d’assurer les remplacements des absences de courte durée (moins de quinze jours), des protocoles sont élaborés dès le début de l’année scolaire. Ils exposent la manière dont la communauté scolaire compte limiter et prendre en charge les absences de courte durée.
 
@@ -6801,7 +6632,6 @@ Ils collaborent avec les autres services de l’État, les corps d’inspection 
 Les personnels de direction peuvent également se voir confier d’autres fonctions concourant à l’exécution du service public de l’éducation, notamment dans les services déconcentrés et en administration centrale.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 181 -->
 
 Dans le cadre du protocole « Parcours Professionnels Carrières Rémunération » (PPCR), le corps des personnels de direction a été revalorisé au 1er septembre 2017. Les décrets n° 2017-955 et n° 2017-958 du 10 mai 2017 ont restructuré ce corps en deux grades, mis en place une nouvelle grille indiciaire et créé un échelon spécial à la hors classe.
 
@@ -6850,7 +6680,6 @@ Les IEN chargés de l’information et de l’orientation (IEN-IO) exercent prin
 Les IA-IPR et les IEN de l’enseignement technique et de l’enseignement général (IEN ET-EG) exercent leur fonction dans le cadre d’une académie sous l’autorité du recteur.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 Les IA-IPR et les IEN sont également en relation fonctionnelle avec l’inspection générale de l’éducation, du sport et de la recherche (IGÉSR).
 
@@ -6910,7 +6739,6 @@ DÉPENSES DE FONCTIONNEMENT
 Cf. coûts synthétiques transversaux
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2023 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 183 -->
 
 #### ACTION (0,3 %)
 
@@ -6954,7 +6782,6 @@ Les décharges d’activité et les autorisations spéciales d’absence pour l�
 Ces partenariats reposent sur des personnels sollicités pour exercer des fonctions diverses au sein du système éducatif et en relation directe avec l’enseignement ou des fonctions liées à l’enseignement auprès d’organismes avec lesquels l’institution entretient des relations. Les personnels exercent ces fonctions en administration centrale, en service déconcentré, en établissement public ou sont mis à disposition d’organismes divers (associations périscolaires, musées, mutuelle générale de l’éducation nationale, etc.).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p184-t204 pages=184 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6977,7 +6804,6 @@ Ces partenariats reposent sur des personnels sollicités pour exercer des foncti
 ##### MINISTRE CONCERNÉ : PAP N'DAYE, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Vie de l'élève Programme n° 230 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7006,7 +6832,6 @@ Cette action peut s’appuyer sur les programmes d’enseignement moral et civiq
 Cette action s’appuie également sur la participation des élèves à des actions éducatives amenées à se développer dans le champ civique et mémoriel, à l’instar du Concours national de la résistance et de la déportation. Les groupes académiques « climat scolaire » accompagnent les équipes des écoles et des établissements qui s’engagent dans une réflexion collective et une action partagée, après la mise en place d’une enquête locale permettant d’établir un diagnostic.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 230 Vie de l'élève 187 -->
 
 L’exigence de respect des personnes, dans leurs différences et leur diversité, et de respect des lois et du règlement intérieur de l’établissement est renforcée par la prévention des discriminations, qui sous-tend l’ensemble de la politique éducative de promotion de l’égalité des droits. Le vade-mecum « Agir contre le racisme et l’antisémitisme » y contribue.
 
@@ -7029,7 +6854,6 @@ En assurant à chaque élève un environnement d’apprentissage épanouissant e
 La participation active à la vie sociale et démocratique de la classe et de l’établissement, au sein du conseil de vie collégienne (CVC), du conseil de vie lycéenne (CVL) ou de l’association sportive, prépare les élèves aux enjeux d’une société démocratique. Le CVL doit être réuni avant chaque séance ordinaire du conseil d’administration et consulté lors de l’élaboration du règlement intérieur et sur la définition des principes généraux d’organisation des études et du temps scolaire. La représentation paritaire des élus aux conseils académiques et au conseil national de la vie lycéenne, soutient la dynamique de l’égalité entre les filles et les garçons. Un conseil pédagogique annuel peut être organisé dans les établissements pour mettre en place les semaines de l’engagement et lancer les projets d’établissement dont les élèves sont des acteurs majeurs.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Vie de l'élève Programme n° 230 Présentation stratégique PLF 2023 -->
 
 L’éducation au développement durable mobilise particulièrement les élèves délégués ou élus, notamment dans le cadre de la démarche de labellisation de leur école ou de leur établissement. un guide de la sobriété écologique sera publié en cours d’année. L’élection des éco-délégués, obligatoire dans toutes les classes de collège et de lycée, est encouragée en CM1 et CM2.
 
@@ -7052,7 +6876,6 @@ Le service public d’éducation doit veiller à la scolarisation inclusive de t
 Consolider la réalisation de l’école inclusive s’appuie sur l’ensemble des mesures mises en œuvre depuis 2019 pour garantir la proximité et la réactivité dans l’organisation d’un accompagnement visant le développement de l’autonomie de chaque élève. Les pôles inclusifs d’accompagnement localisé (PIAL) couvrent l’ensemble du territoire depuis la rentrée 2021, ajustant les réponses aux besoins, en lien avec le service de gestion dédié aux accompagnants de chaque direction des services départementaux de l’éducation nationale (DSDEN).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 230 Vie de l'élève 189 -->
 
 Une attention particulière est portée à la relation avec les familles, par la mise en place systématique d’échanges avec les parents lors d’une nouvelle scolarisation, la rencontre avec l’équipe pédagogique et l’accompagnant et la facilitation des démarches, notamment pour les aménagements de scolarité et d’examen, afin que la communauté éducative soit pleinement consciente des besoins de l’enfant.
 
@@ -7075,7 +6898,6 @@ Le Gouvernement porte une mesure de revalorisation significative des enseignants
 L’ambition poursuivie est tout d’abord de revaloriser l’ensemble des professeurs tout en renforçant l’attractivité du métier en assurant une rémunération des néo-titulaires de 2 000 € nets et une redynamisation de la progression de carrière. Une enveloppe correspondant à 1 905 M€ en année pleine sera mobilisée à partir de septembre 2023. En 2023, 635 M€ seront consacrés à cet objectif.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Vie de l'élève Programme n° 230 Présentation stratégique PLF 2023 -->
 
 La revalorisation visera également à reconnaître une démarche d’engagement des enseignants en faveur de la transformation du système éducatif, au bénéfice de la réussite des élèves. Pour cela, une enveloppe de 300  M€ est inscrite en 2023 et pourra évoluer en fonction du nombre d’enseignants adhérant à cette démarche. Cette part facultative correspondra à l’exercice de missions complémentaires effectivement exercées par les enseignants.
 
@@ -7130,7 +6952,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Décrets n° 2014-1485 du 11 décembre 2014 portant diverses dispositions relatives à la scolarisation des élèves en situation de handicap et n° 2015-85 du 28 janvier 2015 relatif à la composition et au fonctionnement de l’équipe pluridisciplinaire mentionnée à l’article L. 146-8 du code de l’action sociale et des familles ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 230 Vie de l'élève 191 -->
 
 - Arrêté du 20 août 2021 modifiant l’arrêté du 3 novembre 2015 relatif à la périodicité et au contenu des visites médicales et de dépistage obligatoires prévues à l’article L541-1 du code de l’éducation ;
 
@@ -7197,7 +7018,6 @@ Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023 par la 
 - Circulaire n° 2013-100 du 13 août 2013 : prévention et lutte contre le harcèlement à l’école.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Vie de l'élève Programme n° 230 Présentation stratégique PLF 2023 -->
 
 ##### Environnement (partenaires / co-financeurs)
 
@@ -7249,7 +7069,6 @@ Les assistants d’éducation (AED) indiqués n’incluent pas ceux qui sont en 
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 230 Vie de l'élève 193 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -7270,7 +7089,6 @@ Les assistants d’éducation (AED) indiqués n’incluent pas ceux qui sont en 
 ##### INDICATEUR 2.3 : Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7303,7 +7121,6 @@ Les deux premiers indicateurs permettent de mesurer l’évolution de signaux d�
 L’indicateur relatif à la participation des lycéens aux élections des conseils des délégués pour la vie lycéenne (CVL) mesure leur implication pour assurer une représentation lycéenne démocratique dans leur établissement scolaire et leur intérêt pour celles du niveau académique (CAVL) et national (CNVL). Les taux de participation traduisent également la mobilisation des établissements pour prendre en compte cette dimension de la vie scolaire et citoyenne.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 195 -->
 
 Les instances de représentation et d’expression, tels les délégués de classe, les éco-délégués, les conseils de vie collégienne, ainsi que les instances lycéennes, favorisent l’acquisition de valeurs civiques et la culture de l’engagement pour permettre aux élèves de devenir des acteurs responsables de notre démocratie, au service de l’intérêt général. Ces instances contribuent à l’amélioration du climat scolaire.
 
@@ -7350,7 +7167,6 @@ Le dispositif de prévention de l’absentéisme scolaire vise à renforcer l’
 La réussite de chaque élève est un levier important de la persévérance scolaire et de la réduction de l’absentéisme. Elle s’appuie notamment sur le travail personnel de l’élève, qui peut bénéficier gratuitement, après la classe ou les cours, d’une aide aux devoirs au collège et d’un soutien scolaire dans les écoles des départements d’outre-mer. L’élève peut aussi bénéficier d’un accompagnement personnalisé au choix de l’orientation renforcé, à tous les niveaux du collège et du lycée, et sur la transformation de la voie professionnelle pour offrir des parcours attractifs et plus lisibles.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le renforcement pédagogique, dès l’école maternelle puis à l’école élémentaire et au collège contribue à la prévention du décrochage, de même que l’organisation, dans des collèges volontaires, de nouvelles activités de découverte des métiers dès la classe de 5e (visites d’entreprises, mini-stages, rencontres avec des professionnels de différents secteurs d’activité). Les lycées professionnels accompagnent les élèves les plus fragiles dans l’identification des entreprises d’accueil pour leurs périodes de formation en milieu professionnel, et déploient des actions permettant un accès facilité à l’emploi, dans la continuité des modules d’insertion des classes de terminale.
 
@@ -7396,7 +7212,6 @@ LEGT : lycées d’enseignement général et technologique.
 LP : lycées professionnels.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 197 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7415,7 +7230,6 @@ Aucune mise en cause de la laïcité et des valeurs de la République ne doit ê
 Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la gestion des situations de crise, en appui aux établissements concernés, principalement ceux qui concentrent une part importante des actes de violence grave et dans lesquels sont affectés 500 assistants de prévention et de sécurité (APS). Les chefs d’établissement sont formés à la prévention et à la gestion des crises. Ils peuvent s’appuyer, depuis la rentrée 2019, sur une équipe dédiée dans chaque département (DSDEN), mise en place dans le cadre d’un plan de lutte contre les violences scolaires.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -7466,7 +7280,6 @@ La circulaire du 20 août 2018 a exposé les règles de composition des instance
 La charte des droits des lycéens, élaborée par le conseil national de la vie lycéenne (CNVL), doit être remise à la rentrée à chaque élève, avec le règlement intérieur de l’établissement. Elle mentionne les droits des élus lycéens pour favoriser leur reconnaissance par l’ensemble des membres de la communauté scolaire, adultes et élèves.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 199 -->
 
 Les chefs d’établissement, qui doivent réunir le CVL avant chaque séance du conseil d’administration, renforcent la légitimité de cette instance par des réunions fréquentes (au minimum trois fois par année scolaire).
 
@@ -7491,7 +7304,6 @@ Pour veiller à la santé des élèves et à leur bien-être, l’institution sc
 Les actions de prévention, mises en œuvre de la première socialisation à l’entrée au CP, doivent s’intégrer dans un « parcours santé-accueil-éducation », inscrit dans le plan national de santé publique. La mise en œuvre de ce parcours requiert le développement de la coordination entre les équipes éducatives, les personnels de santé scolaire, de la protection maternelle et infantile (PMI) et les professionnels de santé (secteur libéral et hospitalier). La loi n°  2019-791 du 26 juillet 2019 pour une école de la confiance, en son article 13 modifiant l’article L. 541-1 du code de l’éducation et son arrêté d’application, disposent qu’une visite est organisée à l’école pour tous les enfants âgés de trois ans à quatre ans. Elle est assurée par les professionnels de santé du service départemental de la PMI, ou par un médecin de l’éducation nationale lorsque le service de la PMI ne peut la réaliser, afin que tous les élèves en bénéficient. Au cours de la 6e année, la visite effectuée par un médecin de l’éducation nationale permet en particulier un dépistage des troubles spécifiques du langage et des apprentissages.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLF 2023 -->
 
 Ces visites, ainsi que le dépistage de la 12e année effectué par un infirmier de l’éducation nationale, doivent permettre le repérage des situations relevant de la protection de l’enfance, en particulier les risques ou les faits de violences physiques, psychologiques ou sexuelles subies par l’enfant ou l’adolescent, y compris dans la sphère familiale.
 
@@ -7526,7 +7338,6 @@ Le troisième indicateur permet d’apprécier les conditions de prise en charge
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 201 -->
 
 Précisions méthodologiques
 
@@ -7572,7 +7383,6 @@ Pour les élèves relevant d’un dépistage infirmier dans leur 12e année, so
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -7611,7 +7421,6 @@ Pour les sous-indicateurs mesurant la satisfaction globale de vie, les cibles de
 L’ajustement tient compte par ailleurs, pour les élèves se déclarant porteurs de handicap, de la prise en compte des élèves ne déclarant pas de restriction de participation.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 203 -->
 
 Cette modification induit une légère hausse des taux, qui s’ajoute à l’amélioration globale sur la perception du harcèlement observée en 2021 : la cible de 2022 pour les élèves se déclarant porteurs de handicap, avec ou sans restriction de participation est ainsi fixée à 12 % (prévision antérieure de 25 %).
 
@@ -7645,7 +7454,6 @@ Le déploiement de la démarche « École promotrice de santé » vise égalem
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -7674,7 +7482,6 @@ Le statut d’accompagnant des élèves en situation de handicap (AESH), prévu 
 L’organisation de l’accompagnement dans le cadre de pôles inclusifs d’accompagnement localisé (PIAL) vise la coordination des moyens selon une approche plus globale des aides humaines, pédagogiques, éducatives et thérapeutiques. Les professeurs sont mobilisés pour identifier les besoins des élèves et mettre en œuvre les réponses adéquates au niveau de la classe, mais aussi de l’établissement. Les PIAL, qui couvrent l’ensemble du territoire depuis la rentrée 2021, constituent des pôles ressources à destination de la communauté éducative et permettent d’ajuster les réponses aux besoins, en lien avec le service de gestion dédié aux accompagnants de chaque direction des services départementaux de l’éducation nationale (DSDEN).
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 205 -->
 
 Une attention particulière est portée à la relation avec les familles, par la mise en place systématique d’échanges avec les parents lors d’une nouvelle scolarisation, afin que la communauté éducative soit pleinement consciente des besoins de l’enfant, notamment pour mettre en œuvre les adaptations et aménagements pédagogiques préconisés dans le projet personnalisé de scolarisation (article L. 351-4, introduit par la loi du 26 juillet 2019 pour une école de la confiance). Une commission départementale d’affectation spécifique peut être saisie pour chaque enfant ou adolescent en situation de handicap sans solution de scolarisation.
 
@@ -7685,7 +7492,6 @@ La rénovation importante du dispositif d’accompagnement, par une approche plu
 La mise à disposition de matériels pédagogiques adaptés, après avis de la CDAPH, contribue également à l’amélioration de la qualité de vie à l’école d’élèves en situation de handicap. Le MENJ soutient le développement de nombreuses ressources numériques adaptées, accessibles aux élèves à besoins spécifiques et couvrant les divers champs du handicap. La rénovation du dispositif d’accompagnement doit également permettre d’améliorer progressivement la couverture des notifications de matériels pédagogiques adaptés. La cible de 2022 du taux de couverture est ajustée à la baisse, à 75 %, au vu des réalisations de 2021, les cibles de 2023 à 2025 visant une hausse progressive atteignant 85 % en fin de période.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Vie de l'élève Programme n° 230 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7738,7 +7544,6 @@ La mise à disposition de matériels pédagogiques adaptés, après avis de la C
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 230 Vie de l'élève 207 -->
 
 <!-- tableau id=p207-t186 pages=207 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -7793,7 +7598,6 @@ La mise à disposition de matériels pédagogiques adaptés, après avis de la C
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Vie de l'élève Programme n° 230 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7830,7 +7634,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 209 -->
 
 ## Justification au premier euro
 
@@ -7870,7 +7673,6 @@ Une dotation de 5 573 100 € est prévue en 2023 au titre de la prise en cha
 Depuis 2020, les moyens d’accompagnement des élèves en situation de handicap sont globalisés pour l’aide individuelle, l’aide mutualisée et l’accompagnement collectif en ULIS. En effet, dans les Pôles inclusifs d’accompagnement localisés (PIAL), ces trois modalités d’accompagnement peuvent être mises en œuvre.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 Nouvelle forme d’organisation, les PIAL favorisent la coordination des ressources au plus près des élèves en situation de handicap (les aides humaines, pédagogiques, éducatives, et, à terme, thérapeutiques). Leur généralisation à la rentrée 2021, ainsi que la création, depuis la rentrée scolaire 2019, de services de l’École inclusive chargés de la gestion des accompagnants dans les DSDEN et les rectorats, visent à mettre en œuvre sans délai une réponse ajustée aux besoins de chaque élève.
 
@@ -7913,7 +7715,6 @@ Les éléments reportés dans l’action 03 détaillent l’ensemble des moyens 
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 211 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -7954,7 +7755,6 @@ Les données figurant dans la colonne « Effets des corrections techniques pour
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 ##### HYPOTHÈSES DE SORTIE
 
@@ -7999,7 +7799,6 @@ Les autres personnels appartiennent pour 95 % à un corps de catégorie A, 4,5�
 La masse salariale intègre les rémunérations principales et accessoires qui leur sont versées ainsi que les cotisations et les prestations sociales afférentes. Elle comprend également une partie des crédits consacrés à la formation de ces personnels.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 213 -->
 
 ##### ÉVOLUTION DU SCHÉMA D’EMPLOIS À LA RENTRÉE 2023
 
@@ -8042,7 +7841,6 @@ Le schéma d’emplois positif du programme 230 (+4 100 ETP) prévoit une augm
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p214-t136 pages=214 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -8101,7 +7899,6 @@ Rémunérations principales (traitement indiciaire, indemnité de résidence, bo
 - congés de longue durée : 12,5 M€.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 215 -->
 
 Indemnités : 167,0 M€ (hors cotisations employeurs) se répartissant principalement ainsi :
 
@@ -8175,7 +7972,6 @@ En outre, le projet de la loi de finances prévoit 12,5 M€ de crédits de mas
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 Le PLF 2023 est construit sur l’hypothèse d’une valeur de point fonction publique de 58,2004 €.
 
@@ -8206,7 +8002,6 @@ Les coûts globaux sont calculés à partir des plafond d’emplois de chaque ca
 Les coûts de sortie présentés pour la catégorie personnels d’accompagnement et de suivi des élèves et étudiants incluent les accompagnants des élèves en situation de handicap (AESH), ainsi que les assistants d’éducation (AED).
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 217 -->
 
 <!-- tableau id=p217-t136 pages=217 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -8254,7 +8049,6 @@ Par ailleurs, une enveloppe de 27,4 M€ (T2) est prévue pour financer l’ext
 Ce montant permet enfin la mise en œuvre des dernières mesures issues du protocole Parcours professionnels, carrières et rémunérations.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -8288,7 +8082,6 @@ Ce montant permet enfin la mise en œuvre des dernières mesures issues du proto
 L’essentiel des consommations sur ce programme s’effectue en AE=CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion. Cela se traduit par un différentiel de la consommation en AE et en CP de faible proportion.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 219 -->
 
 ### Justification par action
 
@@ -8314,7 +8107,6 @@ Les conditions d’un climat scolaire serein et confiant doivent être instauré
 Le troisième domaine du socle commun de connaissances, de compétences et de culture (la formation de la personne et du citoyen) comporte des apprentissages, comme la capacité à faire preuve de bienveillance et d’empathie et la responsabilité vis-à-vis d’autrui, essentielles pour lutter contre le harcèlement entre élèves. L’interdiction de l’utilisation d’un téléphone mobile par un élève, excepté pour des usages pédagogiques, ou dans des lieux où le règlement intérieur l’autorise expressément, est un principe désormais posé par la loi n° 2018-698 du 3 août 2018 relative à l’encadrement de l’utilisation du téléphone portable dans les établissements d’enseignement scolaire. L’objectif étant de favoriser une vie sociale et des relations apaisées au sein de l’école. Le programme français de lutte contre le harcèlement à l’école (pHARe), expérimenté pendant deux ans, dans six académies et étendu à toutes les académies à la rentrée 2021, concerne l’ensemble des écoles élémentaires et collèges publics depuis la rentrée 2022.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 Le droit à une scolarité sans harcèlement a été inscrit dans le code de l’éducation par la loi n°  2019-791 du 26 juillet 2019 pour une École de la confiance. La loi n° 2022-299 du 2 mars 2022 visant à combattre le harcèlement scolaire crée le délit de harcèlement scolaire. Ce délit peut être commis par les élèves, les étudiants ou les personnels des établissements scolaires et universitaires dans ou en dehors de l’établissement d’enseignement. Les peines maximales encourues sont de dix ans de prison et de 150 000 euros d’amende en cas de suicide ou de tentative de suicide de la victime harcelée. Un stage de « sensibilisation aux risques liés au harcèlement scolaire » peut être également prononcé par le juge.
 
@@ -8339,7 +8131,6 @@ Le plan national de formation (PNF) accompagne le déploiement de cette action q
 La démocratie scolaire est un élément essentiel de la vie des établissements car elle renforce la cohésion entre élèves et les équipes éducatives et offre un cadre (conseil de la vie collégienne ou lycéenne) pour mener une réflexion sur des thématiques rejoignant les préoccupations quotidiennes des élèves. Parmi elles, l’égalité filles-garçons, la prévention des discriminations, la protection de l’environnement. L’élection des éco-délégués, dont l’action contribue à l’éducation au développement durable, est désormais obligatoire dans toutes les classes de collège et de lycée, et encouragée en CM1 et CM2.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 221 -->
 
 Le travail conjoint du Conseil des sages de la laïcité, de l’équipe nationale et des équipes académiques « Valeurs de la République » permet de répondre aux sollicitations des personnels confrontés à des atteintes au principe de laïcité, à des faits de racisme et d’antisémitisme. Le vade-mecum « La laïcité à l’école », régulièrement actualisé, constitue une aide à la résolution des difficultés. Un autre vade-mecum « Agir contre le racisme et l’antisémitisme » est également à disposition des personnels pour comprendre, répondre et prévenir ces phénomènes en milieu scolaire.
 
@@ -8356,7 +8147,6 @@ En transdisciplinarité, la construction de l’esprit critique contribue à la 
 Un partenariat renforcé entre l’autorité judiciaire et les services de l’éducation nationale a été mis en place depuis la rentrée 2015, pour mieux assurer la protection des élèves mineurs à l’encontre de faits portant atteinte à leur intégrité physique ou morale. La transmission d’informations, entre les référents « justice » auprès des recteurs, et les magistrats référents « éducation nationale » auprès de chaque parquet, intervient dans le cadre fixé par la loi n° 2016-457 du 14 avril 2016 relative à l’information de l’administration par l’autorité judiciaire et à la protection des mineurs.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p222-t156 pages=222 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8400,7 +8190,6 @@ Frais de déplacement : 215 930 € (conseillers principaux d’éducation, a
 Cf. coûts synthétiques transversaux.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 223 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -8433,7 +8222,6 @@ Enfin, à partir de septembre 2022, les AED atteignant 6 ans d’ancienneté pou
 En totalisant les AED en préprofessionnalisation et hors préprofessionnalisation, ainsi que les transferts vers le titre 2, les effectifs rémunérés en 2023 sur le hors-titre 2 s’élèvent à 49 671 ETPT.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 ##### Heures supplémentaires pour la continuité pédagogique : 21 072 265 €
 
@@ -8472,7 +8260,6 @@ Institué dans chaque lycée, le fonds de vie lycéenne (FVL) permet de soutenir
 - conforter la vie lycéenne à l’échelle académique.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 225 -->
 
 ##### Personnels en contrat CUI-PEC, affectés à la vie scolaire dans les EPLE d’outre-mer : 18 760 000 €
 
@@ -8514,7 +8301,6 @@ Dans chaque académie, une équipe référente pluri-catégorielle, désignée p
 - d’accompagner la formation des élèves ambassadeurs-santé ;
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 - de faire le lien avec l’institut national supérieur du professorat et de l’éducation (INSPÉ) de l’académie et le comité académique d’éducation à la santé, à la citoyenneté et à l’environnement (CAESCE) ;
 
@@ -8535,7 +8321,6 @@ Au niveau départemental, les comités départementaux d’éducation à la sant
 Les programmes de développement des compétences psychosociales sont notamment mis en œuvre dans le cadre de la prévention des conduites addictives. À ce titre, le ministère de l’éducation nationale et de la jeunesse (MENJ) participe à des expérimentations pilotes de programmes de prévention des conduites addictives sur différents territoires, en partenariat notamment avec la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA). Des ressources, outils et informations concernant ces programmes (Unplugged, Good Behavior Game, Assist, Tabado, « Jouer à débattre sur les addictions », MAAD Apprentis chercheurs et MAAD Digital) sont disponibles en ligne sur la page dédiée du portail Éduscol.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 227 -->
 
 L’éducation à l’alimentation, inscrite dans le code de l’éducation (article L. 312-17-3), fait également partie de la politique éducative de santé. Des outils et des ressources pédagogiques sont mis à disposition de l’ensemble de la communauté éducative sur le portail Éduscol « Éducation à l’alimentation et au goût » et un vade-mecum diffusé à la rentrée 2020 (mesure de la stratégie nationale de santé 2018-2022) pour accompagner la mise en œuvre de cette politique.).
 
@@ -8578,7 +8363,6 @@ Frais de déplacement : 2 591 162 € (personnels itinérants de santé scol
 Cf. coûts synthétiques transversaux.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -8618,7 +8402,6 @@ La stratégie nationale 2018-2022 pour l’autisme (4e plan) au sein des troubl
 - personnaliser les parcours pour assurer une continuité jusqu’à l’insertion professionnelle.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 229 -->
 
 Afin d’accompagner l’augmentation du nombre d’élèves en situation de handicap dans le second degré, et plus particulièrement dans les formations professionnelles, 110 ULIS lycée ont été créées en deux ans, portant leur nombre à 866 à la rentrée 2021. La circulaire n° 2016-186 du 30 novembre 2016, relative à la formation et à l’insertion professionnelle des élèves en situation de handicap, précise les modalités de fonctionnement des ULIS dans les lycées professionnels et en apprentissage. Elle définit les caractéristiques de la formation professionnelle et les dispositifs susceptibles d’être mis en œuvre, notamment ceux en lien avec les établissements du secteur médico-social. Un modèle d’attestation de compétences est mis à disposition de toutes les académies.
 
@@ -8637,7 +8420,6 @@ Le statut d’accompagnant des élèves en situation de handicap (AESH) est pré
 L’organisation de l’accompagnement dans le cadre de pôles inclusifs d’accompagnement localisé (PIAL), dont le déploiement a débuté à la rentrée scolaire 2019 et couvre à la rentrée 2021 l’ensemble du territoire, vise la coordination des moyens selon une approche plus globale des aides humaines, pédagogiques, éducatives et thérapeutiques. Les enseignants sont mobilisés pour identifier les besoins des élèves et mettre en œuvre les réponses adéquates au niveau de la classe, mais aussi de l’établissement. La loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance inscrit dans le code de l’éducation (article L. 351-3) que les PIAL, « créés dans chaque département », « ont pour objet la coordination des moyens d’accompagnement humain au sein des écoles et des établissements scolaires » (publics et privés sous contrat) et « constituent des pôles ressources à destination de la communauté éducative ».
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 La généralisation progressive des PIAL, ainsi que la création, depuis la rentrée 2019, de services de l’École inclusive chargés de la gestion des accompagnants dans les directions des services départementaux de l’Éducation nationale (DSDEN) et les rectorats, visent à mettre en œuvre sans délais une réponse ajustée aux besoins de chaque élève. De juin à octobre, les familles peuvent contacter une cellule départementale, dont l’objectif est d’apporter une réponse dans un délai de 24 heures. Un entretien est organisé avec la famille, l’enseignant et l’accompagnant de l’élève, préalablement à la rentrée scolaire ou, le cas échéant, au moment de la prise de fonction de l’accompagnant, et porte sur les modalités de mise en œuvre des adaptations et aménagements pédagogiques préconisés dans le projet personnalisé de scolarisation (article L. 351-4, introduit par la loi du 26 juillet 2019 pour une école de la confiance). Le livret du parcours inclusif est généralisé depuis janvier 2022.
 
@@ -8672,7 +8454,6 @@ Le MENJ finance des matériels pédagogiques adaptés répondant aux besoins par
 Ce financement concerne les écoles et les établissements scolaires publics et privés sous contrat accueillant ces élèves et tient compte de l’évolution des effectifs. La mise à disposition de ces matériels est réalisée dans le cadre d’une convention de prêt.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 231 -->
 
 ##### Accompagnement spécialisé des élèves en situation de handicap : 1 700 000 €
 
@@ -8709,7 +8490,6 @@ Cf. coûts synthétiques transversaux
 La dotation de 1 089 164 613 € permet de financer 35 708 ETPT d’AESH en moyenne annuelle en 2023.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 #### ACTION (13,6 %)
 
@@ -8751,7 +8531,6 @@ Les missions du service social en faveur des élèves, déclinées dans les proj
 - participer à la formation initiale et continue des travailleurs sociaux.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 233 -->
 
 Les bourses et les fonds sociaux sont destinées aux familles les plus défavorisées, afin d’assurer les frais liés à la scolarité de leurs enfants et de faire face aux situations difficiles que peuvent connaître certains élèves.
 
@@ -8790,7 +8569,6 @@ Cf. coûts synthétiques transversaux.
 Le code de l’éducation (articles L.531-1 et L.531-4) prévoit l’attribution de bourses nationales d’étude aux familles défavorisées lorsque leurs enfants sont inscrits dans un établissement du second degré : il s’agit des bourses de collège et des bourses de lycée. Des aides complémentaires à ces deux dispositifs principaux sont accordées sous forme de primes en fonction de la formation suivie par l’élève, des résultats scolaires ou de la situation de l’élève. Le programme « Vie de l’élève » finance les bourses allouées aux élèves de l’enseignement public. Toutes les bourses nationales sont attribuées en fonction des ressources et des charges des familles.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 Les bourses de collège comportent 3 échelons et peuvent être complétées par la prime d’internat attribuée aux collégiens boursiers internes. Les bourses de lycée se déclinent en 6 échelons et peuvent être complétées par quatre types de dispositifs : la prime d’équipement, la prime de reprise d’études, la prime d’internat et la bourse au mérite attribuée aux lauréats du diplôme national du brevet (DNB) ayant obtenu la mention « bien » ou « très bien ».
 
@@ -8825,7 +8603,6 @@ En outre, la circulaire du 21 juin 2022 applicable depuis la rentrée scolaire 2
 Le montant dédié aux fonds sociaux s’élève à 50 M€ en 2023.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 235 -->
 
 #### ACTION (1,2 %)
 
@@ -8865,7 +8642,6 @@ Les internats d’excellence s’adressent par priorité aux élèves défavoris
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -8907,7 +8683,6 @@ Les actions éducatives peuvent aussi impliquer un nombre important d’acteurs 
 Des subventions sont également allouées aux associations qui complètent l’action du MENJ dans les priorités éducatives définies, en particulier le dispositif « devoirs faits » et le dispositif « École ouverte » qui accueille, pendant les congés scolaires ou certains mercredis et samedis, des élèves scolarisés en éducation prioritaire ou dans des zones rurales isolées.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 237 -->
 
 Le sport scolaire joue un rôle essentiel dans l’accès des jeunes à la pratique volontaire des activités physiques, sportives, artistiques et à la vie associative. Plus d’une centaine d’activités sportives sont proposées par les associations sportives scolaires – facultatives dans les écoles, obligatoires dans les collèges et les lycées – en complément des heures d’éducation physique et sportive. Elles sont présentées lors de la journée du sport scolaire organisée chaque année en septembre, dans le cadre de la « Semaine européenne du sport ». Les associations sportives sont fédérées et organisées par l’Union sportive de l’enseignement du premier degré (USEP) et l’Union nationale du sport scolaire (UNSS) du second degré, qui est aujourd’hui la troisième fédération sportive nationale. Les deux unions nationales, qui reçoivent des subventions annuelles du ministère de l’éducation nationale et de la jeunesse (MENJ) et du ministère chargé des sports, ont signé, en novembre 2017, une convention afin de favoriser leur reconnaissance institutionnelle et développer leurs offres de pratiques, notamment pour favoriser la continuité école-collège.
 
@@ -8941,7 +8716,6 @@ Le dispositif « devoirs faits », mis en place à la rentrée des vacances d�
 - donner du sens aux apprentissages et aux méthodes.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 Ce dispositif s’adresse à des élèves volontaires de la sixième à la troisième sur des plages horaires appropriées pour un volume horaire de l’ordre d’environ 3 heures par semaine et par élève.
 
@@ -8972,7 +8746,6 @@ Le PEAC permet à chaque élève de rencontrer des artistes et des œuvres, de s
 Les ateliers « Ouvrir l’école aux parents pour la réussite des enfants » visent à aider les parents allophones dans la prise en charge de la scolarité de leurs enfants. Ce dispositif bénéficie d’une dotation de 2  M€ en 2023, qui complète celle du ministère de l’intérieur.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 239 -->
 
 ##### Crédits éducatifs divers : 3 222 980 €
 
@@ -9007,7 +8780,6 @@ Il est prévu une extension progressive de ce dispositif aux autres académies.
 Depuis la loi de finances pour 2015 qui a fixé les règles applicables au fonds de soutien au développement des activités périscolaires, les aides sont versées aux communes et écoles privées sous contrat qui mettent en œuvre les nouveaux rythmes et qui inscrivent les activités périscolaires qu’elles organisent dans le cadre d’un projet éducatif territorial (PEdT).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Vie de l'élève Programme n° 230 Justification au premier euro PLF 2023 -->
 
 Seules peuvent en bénéficier les communes qui organisent la semaine scolaire de leurs écoles sur neuf demi-journées ou sur huit demi-journées dont cinq matinées.
 
@@ -9042,7 +8814,6 @@ Les objectifs du pass Culture scolaire sont les suivants :
 - octroyer de nouveaux moyens substantiels à l’éducation artistique et culturelle et ainsi viser 100 % des élèves ;
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 230 Vie de l'élève 241 -->
 
 - tracer les lignes d’un parcours EAC cohérent pour chaque élève ;
 
@@ -9094,7 +8865,6 @@ Le décret n° 2019-1055 et l’arrêté du 30 décembre 2019 précisent les mo
 ##### MINISTRE CONCERNÉ : PAP N'DAYE, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Enseignement privé du premier et du second degrés Programme n° 139 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -9121,7 +8891,6 @@ Le Gouvernement porte une mesure de revalorisation significative des enseignants
 L’ambition poursuivie est tout d’abord de revaloriser l’ensemble des professeurs tout en renforçant l’attractivité du métier en assurant une rémunération des néo-titulaires de 2 000 € nets et une redynamisation de la progression de carrière. Une enveloppe correspondant à 1 905 M€ en année pleine sera mobilisée à partir de septembre 2023. En 2023, 635 M€ seront consacrés à cet objectif.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Présentation stratégique Programme n° 139 245 -->
 
 La revalorisation visera également à reconnaître une démarche d’engagement des enseignants en faveur de la transformation du système éducatif, au bénéfice de la réussite des élèves. Pour cela, une enveloppe de 300  M€ est inscrite en 2023 et pourra évoluer en fonction du nombre d’enseignants adhérant à cette démarche. Cette part facultative correspondra à l’exercice de missions complémentaires effectivement exercées par les enseignants.
 
@@ -9164,7 +8933,6 @@ Le financement par l’État obéit au principe de parité avec l’enseignement
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Enseignement privé du premier et du second degrés Programme n° 139 Présentation stratégique PLF 2023 -->
 
 ##### Environnement (partenaires / co-financeurs)
 
@@ -9215,7 +8983,6 @@ L’organisation du programme 139 « Enseignement privé du premier et du secon
 - Loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République ;
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Présentation stratégique Programme n° 139 247 -->
 
 - Loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées ;
 
@@ -9270,7 +9037,6 @@ L’organisation du programme 139 « Enseignement privé du premier et du secon
 - Décret n° 2019-823 du 2 août 2019 relatif au contrôle de l’instruction dispensée dans la famille ou dans les établissements d’enseignement privés hors contrat et aux sanctions des manquements aux obligations relatives au contrôle de l’inscription ou de l’assiduité dans les établissements d’enseignement privés ;
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Enseignement privé du premier et du second degrés Programme n° 139 Présentation stratégique PLF 2023 -->
 
 - Décret n° 2019-826 du 2 août 2019 relatif aux modalités d’aménagement de l’obligation d’assiduité en petite section d’école maternelle ;
 
@@ -9329,7 +9095,6 @@ L’organisation du programme 139 « Enseignement privé du premier et du secon
 - Arrêté du 13 juillet 2021 fixant le montant de la prime à l’internat à compter de l’année scolaire 2021-2022 ;
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Présentation stratégique Programme n° 139 249 -->
 
 - Arrêté du 8 novembre 2021 portant nomination de la présidente du comité de participation à la gestion du régime additionnel de retraite des personnels enseignants et de documentation :
 
@@ -9380,7 +9145,6 @@ L’organisation du programme 139 « Enseignement privé du premier et du secon
 - Arrêté du 22 novembre 2018 modifiant l’arrêté du 1er août 2018 fixant la liste des campus des métiers et des qualifications établie au titre de l’appel à projets du 10 février 2017 ;
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Enseignement privé du premier et du second degrés Programme n° 139 Présentation stratégique PLF 2023 -->
 
 - Arrêté du 17 juillet 2018 modifiant l’arrêté du 9 novembre 2015 fixant les programmes d’enseignement du cycle des apprentissages fondamentaux (cycle 2), du cycle de consolidation (cycle 3) et du cycle des approfondissements (cycle 4) ;
 
@@ -9437,7 +9201,6 @@ L’organisation du programme 139 « Enseignement privé du premier et du secon
 - Arrêté du 18 février 2015 fixant les programmes d’enseignement de l’école maternelle ;
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Présentation stratégique Programme n° 139 251 -->
 
 - Arrêté du 22 décembre 2014 fixant les modalités d’accomplissement et d’évaluation du stage des maîtres contractuels et agréés à titre provisoire des établissements d’enseignement privés sous contrat ;
 
@@ -9496,7 +9259,6 @@ L’organisation du programme 139 « Enseignement privé du premier et du secon
 - Circulaire n° 2014-083 du 8 juillet 2014 relative aux conditions de recrutement et d’emploi des accompagnants des élèves en situation de handicap ;
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Enseignement privé du premier et du second degrés Programme n° 139 Présentation stratégique PLF 2023 -->
 
 - Circulaire n° 2013-017 du 6 février 2013 relative à l’organisation du temps scolaire dans le premier degré et des activités pédagogiques complémentaires.
 
@@ -9533,7 +9295,6 @@ L’organisation du programme 139 « Enseignement privé du premier et du secon
 ##### INDICATEUR 4.2 : Nombre d'académies bénéficiant d'une dotation en personnels équilibrée
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 253 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -9571,7 +9332,6 @@ L’indicateur 1.3, qui mesure la proportion d’élèves en retard à l’entr�
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -9612,7 +9372,6 @@ En effet, les actions engagées, ou qui vont l’être dans les prochaines anné
 - l’abaissement de l’instruction obligatoire à trois ans introduit par la loi du 28 juillet 2019 pour une école de la confiance ;
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 255 -->
 
 - la place prépondérante accordée aux savoirs fondamentaux à l’école primaire qui s’est traduite par l’élaboration de plans dédiés (mathématiques, français), l’édition de guides pour enseigner les fondamentaux à l’école ou encore par une clarification des programmes de français et de mathématiques au regard de l’objectif de maîtrise des savoirs fondamentaux (lire, écrire, compter, respecter autrui) qui reste une des priorités de l’année scolaire 2022-2023 ;
 
@@ -9654,7 +9413,6 @@ La taille de l’échantillon permet de rendre les intervalles de confiance nég
 Dans le cadre du cycle triennal des évaluations 2017-2019, la première réalisation de l’évaluation de fin de sixième s’est déroulée en 2018. Ces résultats avaient mis en lumière, concernant la composante «  comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit », des réalisations en-deçà des prévisions 2018 actualisées (89,8 % des élèves maîtrisant les compétences attendues à la fin de cycle 3 pour une prévision à 94 %) tout comme ceux de la composante « comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques  » (86,9 % des élèves maîtrisant les compétences attendues pour une prévision à 88 %).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLF 2023 -->
 
 La première évaluation ayant eu lieu en 2018, la seconde est intervenue en 2021.
 
@@ -9681,7 +9439,6 @@ Parmi ces dispositifs d’accompagnement favorisant la réussite scolaire, les p
 Les cibles 2023 et 2025 sont, du fait de la périodicité retenue pour la conduite des évaluations, sans objet.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 257 -->
 
 #### INDICATEUR
 
@@ -9728,7 +9485,6 @@ Cet objectif correspond à l’objectif 1 du programme 141 pour l’enseignement
 La mesure de la performance de l’objectif 2 du programme 139 s’effectue sur la base de 4 indicateurs portant sur chacune des étapes pertinentes de la scolarité dans l’enseignement du second degré, en s’attachant à plusieurs aspects significatifs du parcours des élèves. Les indicateurs relatifs aux diplômes figurent dans les indicateurs de mission du PAP.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le domaine des langages pour penser et communiquer permet l’accès à d’autres savoirs et à une culture rendant possible l’exercice de l’esprit critique. C’est pourquoi la maîtrise des compétences de ce domaine fait l’objet d’un suivi et d’une évaluation, à chaque fin de cycle, de la « proportion d’élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 « les langages pour penser et communiquer » du nouveau socle commun » (indicateur 2.1). Le dispositif « devoirs faits » mis en place depuis l’automne 2017 pour tous les élèves de collège qui le souhaitent participe au soutien des élèves dans leurs apprentissages. Ce dispositif s’est enrichi d’une nouvelle dimension avec le développement des « devoirs faits à la maison » permettant aux jeunes des milieux ruraux de bénéficier d’une aide aux devoirs à distance lorsque les transports scolaires ne leur permettent pas de rester au collège.
 
@@ -9768,7 +9524,6 @@ L’évaluation standardisée actuelle de chaque niveau scolaire (CE1, CM2, troi
 Cette évaluation de fin de troisième est limitée au domaine 1 et porte sur deux composantes du domaine  : « Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit  » et « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques   ». En conséquence, cette modification entraîne une rupture de série consécutive au changement du contenu de l’évaluation. L’indicateur relatif à l’évaluation de fin de troisième (fin de cycle 4) a été renseigné au RAP 2019 puis le sera au RAP 2022.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 259 -->
 
 Bien qu’il n’y ait pas de correspondance stricte entre les sous indicateurs sur le contenu, l’évaluation va continuer à être réalisée au même niveau, en fin de troisième.
 
@@ -9808,7 +9563,6 @@ Les cibles 2023 et 2024 sont, du fait de la périodicité retenue pour la condui
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -9841,7 +9595,6 @@ Par ailleurs, des actions complémentaires à celles-ci seront engagées, dès l
 Elles anticipent également un impact positif du renouvellement de la convention (2019-2024) interministérielle pour l’égalité entre les filles et les garçons, les femmes et les hommes dans le système éducatif. Cette convention s’articule autour de 5 axes d’intervention dont le pilotage de la politique de l’égalité au plus près des élèves et des étudiants, ainsi que l’orientation vers une plus grande mixité des filières de formation.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 261 -->
 
 L’instauration d’un label « Égalité filles-garçons » pour les établissements du second degré s’inscrit dans le même objectif en visant à rendre visible l’ensemble des actions engagées dans les domaines pédagogique et éducatif pour transmettre et faire vivre l’égalité.
 
@@ -9886,7 +9639,6 @@ Cet indicateur mesure la capacité des lycées d’enseignement général et tec
 Il ne s’agit pas du taux d’accès au baccalauréat d’une promotion d’élèves de seconde, mais d’un taux d’accès transversal, produit des taux d’accès de seconde en première, de première en terminale et de terminale au baccalauréat, l’année scolaire considérée. Par exemple, un élève de seconde générale et technologique en 2017-2018 à 90,4 % de chances d’obtenir le baccalauréat général ou technologique, en appliquant à sa scolarité au lycée les mêmes taux de passage en classe supérieure et de redoublement que ceux constatés en 2017 et 2018, ainsi que les mêmes taux de réussite au baccalauréat que ceux de la session 2018.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLF 2023 -->
 
 Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves et apprentis de première année des cycles de formation correspondants.
 
@@ -9913,7 +9665,6 @@ Compte tenu des résultats du baccalauréat 2022, la cible 2022 inscrite au PAP2
 Le taux d’accès des élèves de 1re année de BTS au diplôme par la voie scolaire, qui a nettement augmenté entre 2019 (71 %) et 2020 (77,6 %), reste à un niveau plus élevé en 2021 qu’il n’était en 2019 (76,2 %) et dépasse ainsi la prévision 2021 inscrite au PAP22, ce qui permet d’établir une trajectoire ascendante traduite dans les cibles 2022 à 2025. L’absence de données de réalisation 2021 concernant ce taux d’accès décliné pour les apprentis conduit à ne pas modifier la trajectoire initialement envisagée tout en ajustant la cible 2022 au regard des réalisations 2018 et 2019, plus basses de près de 10 points à celles de 2020 (65 % en 2018, contre 64,6 % en 2019 pour 74 % en 2020).
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 263 -->
 
 #### INDICATEUR
 
@@ -9962,7 +9713,6 @@ Dans ce cadre, le système éducatif français poursuit l’objectif de conduire
 - facilite et encadre le développement de l’alternance dans l’enseignement supérieur.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le principe de continuité Bac-3/Bac+3 s’accompagne d’une meilleure préparation à l’orientation pendant les trois années de lycée, où doivent être présentés l’offre de formation, les méthodes de travail de l’enseignement supérieur, les métiers ainsi que les débouchés.
 
@@ -10027,7 +9777,6 @@ Source des données   : MESR-DGESIP-DGRI SIES et MENJ-DEPP
 Champ  : bacheliers des établissements publics et privés de France métropolitaine + DROM (hors ceux qui relèvent du ministère de l’agriculture).
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 265 -->
 
 Mode de calcul :
 
@@ -10090,7 +9839,6 @@ Cet indicateur est identique à l’indicateur 2.1 du programme 141 « Enseigne
 Concernant ce sous-indicateur, la réalisation 2021 met en évidence une diminution de -1,2 points de la proportion d’élèves de familles appartenant aux PCS défavorisées parmi les élèves de CPGE. Ce constat nous conduit à la fixation de cibles prudentes (11 % pour 2023, 12 % pour 2024 et 13 % pour 2025).
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -10132,7 +9880,6 @@ L’indicateur « taux d’emploi 6 mois après la sortie de formation selon le
 Les taux d’emploi sont disponibles à la fois pour les élèves sortant de formation ayant obtenu le diplôme préparé et pour ceux qui ne l’ont pas obtenu. Seuls les premiers font l’objet d’une prévision ou d’un ciblage, les seconds étant indiqués pour information.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 267 -->
 
 Les résultats agrégés d’InserJeunes témoignent du caractère déterminant du niveau d’études et de l’obtention d’un diplôme sur l’insertion professionnelle. Ainsi les élèves ayant préparé un bac professionnel, qu’ils l’aient obtenu ou non, ont un taux d’emploi supérieur à ceux sortant de CAP.
 
@@ -10157,7 +9904,6 @@ L’indicateur 4.1 (« Scolarisation des élèves en situation de handicap dans
 Toujours pour atteindre l’objectif général d’équité, l’institution veille à ce que les élèves aient effectivement en face d’eux les enseignants dont ils ont besoin. Cela suppose d’assurer aux élèves des conditions d’enseignement comparables sur l’ensemble du territoire en garantissant une répartition équilibrée des moyens alloués aux académies et destinés au financement des maîtres de l’enseignement privé sous contrat (indicateur 4.2).
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -10201,7 +9947,6 @@ L’accueil des élèves en situation de handicap en milieu scolaire est un él�
 Les ULIS offrent aux élèves qui en bénéficient une organisation pédagogique adaptée à leurs besoins ainsi que des enseignements adaptés et permet la mise en œuvre de leurs projets personnalisés de scolarisation. Elles sont parties intégrantes de l’établissement scolaire dans lequel elles sont implantées.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 269 -->
 
 Les réalisations 2021 font état d’une baisse de ces taux de couverture tant pour le premier degré ( 84,1 % en 2021 contre 86 % en 2020) que pour le second degré (80,5 % en 2021 contre 82,4 % en 2020). Elles ne rejoignent pas les cibles qui avaient été fixées avec des évolutions attendues à la hausse (écart à la prévision de -2,9 points pour le premier degré et de -5,5 points pour le second degré au regard de la prévision initiale et de -3,5 points par rapport à la prévision actualisée au PAP 2022).
 
@@ -10220,7 +9965,6 @@ Le décret n° 2017-169 du 10 février 2017 relatif au certificat d’aptitude 
 Outre le renforcement de l’homogénéisation des pratiques et la revalorisation des carrières, ces nouvelles modalités de formation et de certification introduisent davantage d’heures de formation qu’auparavant, ce qui est favorable à une gestion mieux adaptée du vivier des enseignants spécialisés pour améliorer la couverture de besoins parfois difficiles à prévoir. Elles devraient, dans la durée, renforcer l’attractivité de cette certification, et permettre de mieux pourvoir les postes proposés, et ainsi contribuer à tendre progressivement vers la cible fixée pour 2023. Par ailleurs, le décret n° 2020-1634 du 21 décembre 2020 modifiant le décret du 10 février 2017 précité prévoit en outre l’accès au CAPPEI par la voie de la validation des acquis de l’expérience. Cette modularité permettra de mieux prendre en compte la diversité des parcours des élèves en situation de handicap.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -10268,7 +10012,6 @@ Pour l’année 2021, les moyens de l’enseignement privé demeurent répartis 
 Au regard des réalisations 2020 et 2021, et des évolutions qui vont être apportées aux modalités d’allocation des ressources, il apparaît réaliste de fixer une cible 2023 à 25 et une cible, pour les années 2024 et 2025, à 26.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Enseignement privé du premier et du second degrés Programme n° 139 271 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -10308,7 +10051,6 @@ Au regard des réalisations 2020 et 2021, et des évolutions qui vont être appo
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Enseignement privé du premier et du second degrés Programme n° 139 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p272-t164 pages=272 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -10344,7 +10086,6 @@ Au regard des réalisations 2020 et 2021, et des évolutions qui vont être appo
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Enseignement privé du premier et du second degrés Programme n° 139 273 -->
 
 <!-- tableau id=p273-t176 pages=273 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -10399,7 +10140,6 @@ Au regard des réalisations 2020 et 2021, et des évolutions qui vont être appo
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -10440,7 +10180,6 @@ Au regard des réalisations 2020 et 2021, et des évolutions qui vont être appo
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 275 -->
 
 <!-- tableau id=p275-t176 pages=275 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -10479,7 +10218,6 @@ En 2023, l’évolution globale du plafond d’emplois résulte de l’impact du
 La répartition du schéma d’emplois 2023 entre les 1er et 2d degré est indicative, le programme 139 étant commun aux deux degrés d’enseignement. Cette répartition sera ajustée en fonction des besoins.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -10525,7 +10263,6 @@ La rubrique « Services régionaux » regroupe les effectifs pris en charge fi
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 277 -->
 
 <!-- tableau id=p277-t161 pages=277 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -10584,7 +10321,6 @@ Rémunérations principales (traitement indiciaire, indemnité de résidence, bo
 - congés de longue durée : 23,8 M€.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 Indemnités : 423,6 M€ (hors cotisations employeurs) se répartissant principalement ainsi :
 
@@ -10673,7 +10409,6 @@ Le projet de la loi de finances prévoit en outre 183,3 M€ de crédits de mas
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 279 -->
 
 Le PLF 2023 est construit sur l’hypothèse d’une valeur de point fonction publique de 58,2004 €.
 
@@ -10700,7 +10435,6 @@ Le GVT positif estimé à +89,6 M€ (hors CAS pensions) et représente 1,9 %
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 Les indices retenus sont respectivement, pour les coûts d’entrée, les indices de recrutement et pour les coûts de sortie, les indices que détiennent, en moyenne les personnels partant à la retraite.
 
@@ -10739,7 +10473,6 @@ L’ambition poursuivie est tout d’abord de revaloriser l’ensemble des profe
 La revalorisation visera également à reconnaître une démarche d’engagement des enseignants en faveur de la transformation du système éducatif, au bénéfice de la réussite des élèves. Pour cela, une enveloppe de 300  M€ est inscrite en 2023 et pourra évoluer en fonction du nombre d’enseignants adhérant à cette démarche. Cette part facultative correspondra à l’exercice de missions complémentaires effectivement exercées par les enseignants. Au total, 935 M€ seront ainsi consacrés à la revalorisation en 2023. Le coût en année pleine de la revalorisation sera lié à la progression du nombre d’enseignants ayant choisi de s’engager dans les missions facultatives.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 281 -->
 
 <!-- tableau id=p281-t160 pages=281 -->
 - **Titre** : La ventilation provisoire de l’enveloppe entre les cinq programmes de la mission est la suivante (en M€) :
@@ -10757,7 +10490,6 @@ La revalorisation visera également à reconnaître une démarche d’engagement
 Ce montant permet enfin la mise en œuvre des dernières mesures issues du protocole Parcours professionnels, carrières et rémunérations à hauteur de 2,8 M€.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -10788,7 +10520,6 @@ Ce montant permet enfin la mise en œuvre des dernières mesures issues du proto
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 283 -->
 
 ### Justification par action
 
@@ -10818,7 +10549,6 @@ La formation dispensée dans les classes enfantines et les écoles maternelles f
 Le programme d’enseignement de l’école maternelle, modifié en juin 2021, fixe les objectifs à atteindre et les compétences à construire avant le passage à l’école élémentaire. Il réaffirme ainsi la spécificité pédagogique de l’école maternelle et complète, en les précisant, les objectifs et les contenus de l’enseignement, principalement dans les domaines du langage et des premières compétences en mathématiques. Pour faciliter le travail des enseignants, des ressources d’accompagnement, régulièrement actualisées et enrichies, sont mises en ligne sur « Éduscol », le site du ministère destiné à l’information et à l’accompagnement des professionnels de l’éducation, afin de renforcer leurs compétences pédagogiques, notamment en ce qui concerne l’apprentissage des fondamentaux. Des publications concernant l’apprentissage du vocabulaire (« Pour enseigner le vocabulaire à l’école maternelle »), la conscience phonologique, la reconnaissance des lettres et l’écriture (« Pour préparer l’apprentissage de la lecture et de l’écriture à l’école maternelle ») ont enrichi les ressources d’accompagnement au début de l’année 2020.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 Les classes maternelles sont confiées, dans les classes sous contrat simple, à des maîtres agréés et dans les classes sous contrat d’association, à des maîtres contractuels : 10 294 personnes enseignent majoritairement à des élèves de classe pré-élémentaire.
 
@@ -10867,7 +10597,6 @@ L’enseignement primaire constitue une priorité ministérielle amplifiée chaq
 La formation dispensée dans les écoles élémentaires assure l’acquisition et la maîtrise par les élèves des connaissances et compétences du socle commun, entré en vigueur à la rentrée 2016, leur permettant ainsi de s’épanouir personnellement, de développer leur sociabilité, de réussir la suite de leur parcours de formation, de s’insérer dans la société et de participer, comme citoyen, à son évolution.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 285 -->
 
 Depuis la rentrée 2016, la scolarité à l’école élémentaire est organisée en deux cycles de trois ans  : le cycle 2 des apprentissages fondamentaux (CP, CE1, CE2), qui offre la durée et la cohérence nécessaires pour proposer des apprentissages progressifs et exigeants tout en prenant en compte les besoins éducatifs particuliers des élèves, et le cycle 3 de consolidation, commun aux premier et second degrés (CM1, CM2, 6e), qui constitue un levier déterminant pour renforcer la continuité pédagogique entre l’école et le collège et faciliter ainsi la transition.
 
@@ -10892,7 +10621,6 @@ L’ensemble des dispositifs d’accompagnement qui viennent en complément des 
 La réduction des inégalités territoriales constitue également un puissant levier pour la construction d’une école plus juste. L’effort du ministère en faveur des territoires ruraux s’est manifesté, dans le contexte de la crise sanitaire, en allouant des moyens supplémentaires à la rentrée 2020 à l’enseignement public et, à parité, à l’enseignement privé sous contrat afin qu’aucune fermeture de classe dans les communes de zone rurale ne soit programmée sans l’accord préalable du maire.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 Les classes sont confiées à des maîtres agréés ou des contractuels selon la nature du contrat de la classe. Dans le premier degré, ce sont 28 976 personnes physiques qui enseignent majoritairement à des élèves d’élémentaire. Ces enseignants peuvent exercer la fonction de directeur d’école, fonction relevant d’un statut de droit privé, mais pour laquelle ils bénéficient à ce titre du même régime de décharge de service que les directeurs des écoles publiques (un quart de décharge, soit une journée par semaine, un tiers de décharge, soit une journée et demie par semaine, une demi-décharge ou une décharge complète). Depuis le 1er septembre 2017, les décharges varient selon le nombre de classes placées sous leur responsabilité.
 
@@ -10926,7 +10654,6 @@ Depuis la rentrée 2021, des moyens supplémentaires sont alloués à l’enseig
 L’organisation des enseignements dans les classes de collège, définie par l’arrêté du 19 mai 2015 modifié, consiste à permettre à tous les élèves d’acquérir les savoirs fondamentaux et de développer les compétences indispensables à leur parcours de collégiens. Depuis la rentrée 2017, le cadre réglementaire de ces enseignements a été assoupli et l’offre scolaire enrichie selon les choix de chaque établissement pour mieux s’adapter aux profils de tous les élèves.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 287 -->
 
 Tous les élèves du collège bénéficient de 26 heures d’enseignements obligatoires auxquelles peuvent s’ajouter des enseignements facultatifs à l’initiative de l’établissement.
 
@@ -10955,7 +10682,6 @@ L’offre en langues vivantes est ainsi enrichie :
 - de la 5e à la 3e les établissements peuvent proposer aux élèves un enseignement de langues et cultures européennes, s’appuyant sur l’une des langues vivantes étrangères étudiées (jusqu’à 2 heures hebdomadaires) ou un enseignement de latin et/ou de grec (jusqu’à 1 heure hebdomadaire en classe de 5e et jusqu’à 3 heures hebdomadaires en classes de 4e et 3e).
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 Enfin, les partenariats entre les établissements français et étrangers sont encouragés, et les projets menés par les élèves dans ce cadre sont reconnus et valorisés dans leur parcours (reconnaissance des acquis, prise en compte dans l’épreuve orale du diplôme national du brevet).
 
@@ -10980,7 +10706,6 @@ Pour permettre à tous les élèves d’acquérir les connaissances et compéten
 - le programme personnalisé de réussite éducative (PPRE) prévu par l’article L. 311-3-1 du code de l’éducation est un outil essentiel d’aide aux élèves en difficulté consistant en un dispositif d’actions spécifiques d’aide intensive et de courte durée qui peut être mis en place à tout moment de la scolarité obligatoire. Dans ce cadre, les « PPRE passerelles » et des « stages de remise à niveau » destinés à consolider les connaissances en mathématiques et en français facilitent l’entrée au collège des élèves aux acquis les plus fragiles dans une logique de continuité entre premier et second degrés ;
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 289 -->
 
 - le dispositif « devoirs faits » dans les établissements privés sous contrat, permet de proposer gratuitement aux collégiens volontaires de faire leurs devoirs avant de rentrer chez eux sur un temps d’étude accompagnée par des enseignants volontaires. Ce dispositif a vocation à être renforcé pour les élèves qui en ont le plus besoin.
 
@@ -11024,7 +10749,6 @@ Pour l’enseignement en collège, 45 451 enseignants sont mobilisés.
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p290-t156 pages=290 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11062,7 +10786,6 @@ Des changements au lycée, liés à la réforme du baccalauréat, sont entrés e
 Ainsi, dans la voie générale, les séries ont disparu au profit d’enseignements communs permettant d’acquérir une large culture humaniste et scientifique et de trois enseignements de spécialité choisis par l’élève, en première, parmi une liste comprenant des enseignements à profils littéraires, économiques, scientifiques et numériques. Ils sont conçus pour préparer les élèves au choix de leur parcours de formation. L’objectif est de faire émerger des parcours plus divers et plus adaptés aux profils et aux projets des lycéens. Dans la voie technologique, les séries sont maintenues et les élèves de première suivent trois enseignements de spécialité dans le cadre de leur série.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 291 -->
 
 La classe de seconde ne connaît pas de changement organisationnel majeur, mais des évolutions pour renforcer l’accompagnement des élèves vers la réussite. Ainsi, la transition entre la classe de 3 e et la classe de seconde générale et technologique est accompagnée en organisant, notamment, des temps d’accueil pour les nouveaux lycéens. Depuis la rentrée 2018, après avoir passé des tests nationaux de positionnement en français et mathématiques, les élèves de seconde générale et technologique bénéficient d’un accompagnement personnalisé adapté à leurs besoins dans ces disciplines. Outre ces tests, un « accompagnement au choix de l’orientation » a été mis en place depuis la rentrée 2019, en classe de seconde ainsi qu’en classe de première et de terminale pour aider chaque élève à déterminer ses choix de formation et de poursuites d’études.
 
@@ -11087,7 +10810,6 @@ Une marge d’autonomie et d’initiative est donnée aux établissements et aux
 Pour cette action, 31 513 enseignants sont mobilisés.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p292-t146 pages=292 -->
 - **Titre** : Évolution des effectifs (en milliers)
@@ -11141,7 +10863,6 @@ Champ : Effectifs des divisions sous contrat des établissements privés (Fran
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 293 -->
 
 #### ACTION (10,3 %)
 
@@ -11177,7 +10898,6 @@ Préparé en deux ans, le CAP peut voir sa durée ajustée entre un et trois ans
 Le cursus du baccalauréat professionnel, d’une durée de 3 ans, offre depuis la rentrée 2019, des parcours plus progressifs de la seconde à la terminale et un accompagnement personnalisé à l’orientation  : choix d’une famille de métiers en seconde puis spécialisation de la première à la terminale. Il compte près de 100 spécialités dans l’ensemble des champs professionnels. Il permet à son titulaire d’obtenir un emploi de technicien ou d’employé qualifié et également de poursuivre des études, en particulier pour préparer un BTS.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 Afin de faciliter l’insertion professionnelle des jeunes apprentis, les parcours mixtes de formation permettant de terminer en apprentissage un parcours engagé sous statut scolaire sont encouragés. Dans ce cadre, les lycées professionnels ont un rôle central à jouer en matière d’innovations pédagogiques au service des métiers d’avenir.
 
@@ -11206,7 +10926,6 @@ Des mentions complémentaires attestent une spécialisation obtenue après un pr
 Pour cette action, 13 133 enseignants sont mobilisés.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 295 -->
 
 <!-- tableau id=p295-t140 pages=295 -->
 - **Titre** : Le second cycle professionnel en 2021-2022
@@ -11252,7 +10971,6 @@ Pour cette action, 13 133 enseignants sont mobilisés.
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 #### ACTION (3,5 %)
 
@@ -11303,7 +11021,6 @@ Source : MESR-DGESIP DGRI-SIES A2-1
 Champ : France métropolitaine+DOM, y compris Mayotte depuis la rentrée 2011.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 297 -->
 
 <!-- tableau id=p297-t156 pages=297 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11345,7 +11062,6 @@ Le projet personnel de réussite éducative (PPRE) permet de coordonner des acti
 Le plan d’accompagnement personnalisé (PAP) est un dispositif d’accompagnement pédagogique s’adressant aux élèves qui connaissent des difficultés scolaires durables ayant pour origine un ou plusieurs troubles des apprentissages et pour lesquels des aménagements et adaptations de nature pédagogique sont nécessaires. La mise en œuvre de ce plan est assurée par les enseignants au sein de la classe.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 Les élèves à haut potentiel (EHP), anciennement élèves intellectuellement précoces (EIP), font partie des élèves à besoins éducatifs particuliers. Il s’agit de leur proposer des aménagements appropriés afin de leur permettre de développer pleinement leurs potentialités et d’éviter l’installation de difficultés passagères ou durables pouvant aller jusqu’à l’échec scolaire. La scolarité peut être accélérée en fonction du rythme d’apprentissage de l’élève. En cas de difficultés ponctuelles ou durables, ces élèves peuvent bénéficier d’un PPRE ou d’un PAP. Dans chaque académie, un référent EHP interlocuteur privilégié pour les familles et la communauté éducative, est chargé du suivi de cette problématique.
 
@@ -11372,7 +11088,6 @@ La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des ch
 L’article L.111-1 du code de l’éducation, modifié par la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance, précise que le service public d’éducation doit veiller à l’inclusion scolaire de tous les enfants, sans aucune distinction. Il consacre ainsi une approche nouvelle : quels que soient les besoins particuliers de l’élève, c’est à l’école de s’assurer que l’environnement est adapté à sa scolarité.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 299 -->
 
 La scolarisation des élèves en situation d’handicap repose sur plusieurs principes :
 
@@ -11403,7 +11118,6 @@ La plateforme « Cap école inclusive » met en ligne, depuis la rentrée 2019
 Le certificat d’aptitude professionnelle aux pratiques de l’école inclusive (CAPPEI), créé en 2017 par le décret n°  2017-169 du 10 février 2017, certification commune aux enseignants du premier degré et second degrés dans le secteur public comme dans le privé sous contrat, atteste de la qualification professionnelle des enseignants pour l’accompagnement des élèves à besoins éducatifs particuliers liés à une situation de handicap, de grande difficulté scolaire ou à une maladie. Par ailleurs, le décret n° 2020-1634 du 21 décembre 2020 a modifié le décret du 10 février 2017 afin de prévoir l’accès au CAPPEI par la voie de la validation des acquis de l’expérience. Cette modularité permet de mieux prendre en compte la diversité des parcours des élèves en situation de handicap.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 L’inclusion des élèves en situation de handicap s’améliore de manière continue pour que l’École soit réellement inclusive, avec l’appui des professionnels médico-sociaux au profit de tous ces élèves.
 
@@ -11443,7 +11157,6 @@ Sources : MENJ-MESR DEPP enquêtes n° 3 et n° 12 relatives aux élèves por
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 301 -->
 
 #### ACTION (1,0 %)
 
@@ -11473,7 +11186,6 @@ Les fonds sociaux attribués aux collèges et lycées sont destinés à faire fa
 La circulaire du 21 juin 2022 prévoit à compter de la rentrée 2022 des mesures complémentaires à la circulaire n° 2017-122 du 22 août 2017 relative aux aides à la scolarité. Elle autorise l’attribution, sous conditions, de fonds sociaux en faveur d’un public cible du premier degré préalablement défini par l’État, en l’espèce les élèves relevant de l’enseignement du premier degré public ou privé sous contrat. Ce public cible va concerner les élèves réfugiés d’Ukraine.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p302-t179 pages=302 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11516,7 +11228,6 @@ Parallèlement aux aides sociales à la scolarité attribuées sur critères dé
 - Fonds sociaux pour les écoliers : ces fonds sont destinés aux familles des élèves ukrainiens scolarisés dans les écoles.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 303 -->
 
 La dotation pour 2023 s’élève à 4 456 180 €. Ces crédits, identiques à ceux inscrits en 2022, s’appuient notamment sur l’hypothèse que le contexte social demeurera difficile en 2023 en raison des conséquences liées à la forte inflation et à la crise sanitaire qui pourraient perdurer.
 
@@ -11551,7 +11262,6 @@ Mise en œuvre depuis la rentrée 2021, dans trois académies (Aix-Marseille, Na
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -11590,7 +11300,6 @@ Cette participation de l’État couvre principalement :
 - le remboursement au Centre français d’exploitation du droit de copie (CFC) des droits liés à la reproduction des œuvres protégées ;
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 305 -->
 
 - l’achat de matériels informatiques ou techniques et de logiciel pédagogiques dans le cadre des technologies de l’information et de la communication pour l’enseignement (TICE) ;
 
@@ -11629,7 +11338,6 @@ La loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités
 Le contrat en vigueur signé le 22 décembre 2016 entre l’État et le Centre français d’exploitation du droit de copie (CFC) et la Société des éditeurs et auteurs de musique (SEAM) a été renouvelé par l’avenant du 22 décembre 2020 pour la période allant du 1er janvier 2021 au 31 décembre 2024. Il permet aux enseignants des écoles publiques et privées sous contrat d’association de recourir à la reprographie d’œuvres protégées.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 La circulaire du 19 mars 2021, relative à la mise en œuvre du contrat du 22 décembre 2016 concernant la reproduction par reprographie d’œuvres protégées dans les établissements d’enseignement du premier degré public et privé sous contrat, vient présenter et détailler les modalités de mise en œuvre de ce contrat.
 
@@ -11667,7 +11375,6 @@ Assurer la réussite de tous les élèves implique de doter les enseignants d’
 La formation aux métiers de l’enseignement, de l’éducation et de la formation se déroule, depuis la rentrée 2013, au sein des écoles supérieures du professorat et de l’éducation (ESPE), créées par la loi n°  2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République. Avec la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance, depuis la rentrée 2019, les ESPE sont devenues des instituts nationaux supérieurs du professorat et de l’éducation (INSPÉ).
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 307 -->
 
 C’est dans le cadre de masters à vocation professionnelle « Métiers de l’enseignement, de l’éducation et de la formation » (MEEF) que sont formés les enseignants du premier et du second degrés, les documentalistes et les conseillers principaux d’éducation. Les parcours de master proposés comportent des enseignements communs permettant l’acquisition d’une culture professionnelle partagée dont une initiation à la recherche, et des enseignements spécifiques en fonction des métiers, des disciplines ou spécialités, et des niveaux d’enseignement.
 
@@ -11690,7 +11397,6 @@ Dès la première année, le cursus du MEEF intègre pour les étudiants des sta
 L’étudiant en master MEEF non alternant effectue une ou des périodes de stage pour une durée de 18 semaines, dont, dès la première année, un stage d’observation et de pratique accompagnée de 6 semaines en milieu scolaire ou dans le champ de l’éducation et de la formation.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 La réforme de la formation initiale a des répercussions sur les stagiaires lauréats du concours externe. En effet, ces maîtres stagiaires ne cumulent plus ce statut avec celui d’étudiant. Ils peuvent ainsi se consacrer pleinement à leur formation initiale statutaire.
 
@@ -11717,7 +11423,6 @@ Les moyens de la formation continue sont également utilisés pour la spécialis
 Comme dans l’enseignement public, un plan de formation initiale, continuée et continue à la laïcité et aux valeurs de la République a été mis en place depuis la rentrée 2021. Ainsi, il est prévu dans l’enseignement privé sous contrat qu’environ 200 des formateurs issus de toutes les académies et de tous les départements bénéficient d’une formation intensive durant six jours. Ce réseau de formateurs organisera ensuite les formations dans chaque école, collège ou lycée de l’enseignement privé sous contrat, à destination de tous les personnels, quel que soit leur statut. Ce plan de formation est accompagné d’un référentiel commun de compétences et de contenus pour la formation à la laïcité et aux valeurs de la République des enseignants qui a été publié le 12 septembre 2021 à l’intention des enseignants en formation continue, comme des étudiants en formation initiale.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 309 -->
 
 <!-- tableau id=p309-t202 pages=309 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11762,7 +11467,6 @@ La formation des maîtres de l’enseignement privé est dispensée par des orga
 L’article L. 914-1 du code de l’éducation prévoit que les charges afférentes à la formation initiale et continue des maîtres de l’enseignement privé sont financées par l’État, aux mêmes niveaux et dans les mêmes limites que pour la formation initiale et continue des maîtres de l’enseignement public.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 Le montant des crédits consacrés à la formation continue dans l’enseignement privé est déterminé en mettant en œuvre le principe de parité avec le secteur public. Dans le privé, la part des crédits destinée à ce type de formation est proportionnée à la masse salariale.
 
@@ -11808,7 +11512,6 @@ Par cette action, l’État tente de concilier deux impératifs :
 Contrairement à l’enseignement public, l’enseignement privé est dépourvu de maître titulaire sur zone de remplacement (2d degré) ou de brigades de remplacement (1er degré). Le remplacement est donc assuré soit par des maîtres délégués, soit par des maîtres contractuels ou agréés complétant leur obligation réglementaire de service ou effectuant des heures supplémentaires.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 311 -->
 
 <!-- tableau id=p311-t177 pages=311 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11852,7 +11555,6 @@ Au terme de la montée en charge de ces réformes, l’ouverture du RETREP inter
 - à l’âge de 62 ans pour les autres catégories de maîtres.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLF 2023 -->
 
 Le dispositif de départ anticipé en faveur des parents de trois enfants a été placé en voie d’extinction, dans les mêmes conditions que celles applicables aux fonctionnaires.
 
@@ -11893,7 +11595,6 @@ La dotation prévisionnelle pour financer les frais de déplacement des enseigna
 Cette dotation, en hausse par rapport à celle prévue en 2022, prend en compte l’impact de la revalorisation de 10 % de l’indemnité kilométrique en application de l’arrêté du 14 mars 2022 modifiant l’arrêté du 3 juillet 2006 fixant les taux des indemnités kilométriques prévues à l’article 10 du décret n° 2006-781 du 3 juillet 2006 fixant les conditions et les modalités de règlement des frais occasionnés par les déplacements temporaires des personnels de l’État.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2023 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 313 -->
 
 ##### Action sociale : 450 000 €
 
@@ -11914,7 +11615,6 @@ Les visites médicales obligatoires de contrôle, d’expertise et d’embauche 
 ##### MINISTRE CONCERNÉ : PAP N'DAYE, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de l'éducation nationale Programme n° 214 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -11951,7 +11651,6 @@ Les ressources du programme 214 ont pour finalité d’améliorer les résultats
 En outre, dans le cadre de la réforme territoriale de l’État dont la finalité a été rappelée par la circulaire interministérielle du 12 juin 2019, une nouvelle gouvernance dans les services déconcentrés du MENJS et du MESRI est mise en œuvre progressivement sur la période 2020-2022. Elle doit permettre un renforcement du pilotage du système éducatif, notamment à travers une meilleure articulation entre les différents niveaux (régional, académique, départemental, infra-départemental) et une mutualisation accrue des fonctions support.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Présentation stratégique Programme n° 214 317 -->
 
 L’exercice 2023 poursuivra la consolidation de deux réorganisations majeures autour des recteurs de régions, engagées en 2021 :
 
@@ -11996,7 +11695,6 @@ La qualité du pilotage et de l’organisation du système éducatif est évalu�
 Faire réussir tous les élèves est l’objectif majeur de l’École de la confiance en s’appuyant sur l’effort collectif de l’ensemble de ses composantes. Le rôle des enseignants y est fondamental et la politique en matière de ressources humaines doit traduire cette priorité, tant en termes qualitatifs que quantitatifs. Le nombre de postes de professeurs non pourvus à la rentrée scolaire et la durée moyenne de vacance de poste (indicateur 1.1) reste une priorité pour l’ensemble des services chargé des ressources humaines enseignantes. Les cibles fixées sont ambitieuses et l’objectif demeure d’assurer une baisse continue des postes non pourvus.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien de la politique de l'éducation nationale Programme n° 214 Présentation stratégique PLF 2023 -->
 
 Les démarches de maîtrise des coûts des examens et concours se poursuivent (indicateur 1.2). Après une session 2021 encore marquée par le contexte particulier de la crise sanitaire, la session 2022 correspond à un retour à une organisation normale à l’exception de certains aménagements liés au maintien de mesures de prévention sanitaire.
 
@@ -12031,7 +11729,6 @@ Les actions entreprises par les services centraux et déconcentrés portent sur 
 - l’utilisation renforcée des nouvelles technologies : la modernisation des grands systèmes d’information et leur interopérabilité constituent un enjeu majeur pour l’efficience des fonctions support du MENJ (indicateur 3.4) ;
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Présentation stratégique Programme n° 214 319 -->
 
 - la modernisation de la fonction financière ainsi que le développement des contrôles internes comptable et budgétaire permettent de mieux répondre aux objectifs de qualité comptable et d’efficience du pilotage budgétaire.
 
@@ -12068,7 +11765,6 @@ Cette performance illustre la mobilisation de tous les acteurs du programme en v
 ##### INDICATEUR 3.5 : Efficience de la fonction achat
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -12111,7 +11807,6 @@ Le nombre de postes vacants est obtenu par la différence entre le nombre de sup
 La durée moyenne de vacance de postes, exprimée en jour, est le temps moyen nécessaire pour affecter un enseignant sur un poste non pourvu à la rentrée.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 321 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -12167,7 +11862,6 @@ Pour les concours des personnels enseignants, les ratios ont été calculés à 
 Pour chaque examen et concours, le coût moyen est déterminé en rapportant les dépenses aux effectifs de candidats présents au titre d’une même session. Ces effectifs sont obtenus à partir d’extractions de l’application OCEAN et/ou CYCLADES.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLF 2023 -->
 
 Afin de pouvoir continuer à analyser l’indicateur à périmètre constant, seuls sont pris en compte les coûts liés à la session statutaire hors session exceptionnelle de recrutement dans l’académie de Créteil pour le premier degré.
 
@@ -12192,7 +11886,6 @@ Les cibles 2022 tiennent compte de la dématérialisation de la correction des c
 S’agissant des BTS, la cible actualisée 2022 (coût de la session 2021) est portée à 104,5  € par candidat : cette augmentation par rapport à la session 2019 (95,8 €) est notamment liée à l’instauration d’une session de rattrapage, à la mise en place de la dématérialisation des copies, et à l’augmentation des coûts de location de salle en raison des aménagements imposés par la distanciation physique et les mesures de prévention sanitaire. La cible 2023 (coût de la session 2022) et les cibles 2024 et 2025 sont fixées à un taux inférieur à 115 € par candidat présent.
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 323 -->
 
 ##### Concours de recrutement des enseignants
 
@@ -12223,7 +11916,6 @@ Par ailleurs, le MENJ, en lien avec le ministère des Solidarités, de l’auton
 La formation : l’École de la confiance consacre l’importance d’une formation initiale et continue de qualité en faveur des professeurs et de l’ensemble des personnels. Dans ce contexte, la mise en place des écoles académiques de formation continue, dans le cadre du Grenelle de l’éducation, constitue un levier majeur. Pour la première fois, les autorités académiques sont en mesure de rassembler des moyens budgétaires et humains pour construire des plans de formation au plus près des besoins exprimés par les personnels et des priorités ministérielles.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLF 2023 -->
 
 L’efficience et la qualité de la GRH : la gestion dynamique des ressources humaines répond à un objectif d’efficacité documenté par deux indicateurs. Le premier (indicateur 2.1) mesure l’efficience de la gestion des ressources humaines du MENJ. Cet indicateur est à vocation interministérielle : il permet de comparer les performances des départements ministériels. Le second indicateur (indicateur 2.2) illustre les différentes actions des services centraux et déconcentrés pour une meilleure mobilisation de la ressource enseignante et une optimisation de son utilisation, selon trois axes  : la mobilisation de l’ensemble de l’effectif, l’optimisation de la répartition géographique de la ressource enseignante (calibrage du mouvement) et la réduction des surnombres par une amélioration de la gestion prévisionnelle.
 
@@ -12266,7 +11958,6 @@ Le ratio ministériel est maintenu à 0,6 pour le triennal 2023-2025, soit 6 ge
 Cette performance résulte notamment d’une organisation mutualisée des services reposant très majoritairement sur un modèle de gestion intégrée, soutenu par des systèmes d’information RH performants (gestion administrative et financière).
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 325 -->
 
 Il convient de noter que ce ratio ne tient pas compte de la charge de gestion des carrières des personnels de bibliothèque relevant de la fonction publique de l’État, ni de celle des personnels rémunérés par les établissements publics (tels que les universités ou les établissements relevant du ministère des Sports et des jeux olympiques et paralympiques).
 
@@ -12303,7 +11994,6 @@ Toutefois, au regard de l’effort continu mené en lien avec les académies pou
 Une diminution importante de ce volume paraît difficilement envisageable à court terme.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -12359,7 +12049,6 @@ Taux d’optimisation du potentiel de professeurs remplaçants :
 - dénominateur : nombre total de jours dus par le potentiel « net » pour le remplacement et la suppléance (TZR, MAGE et contractuels en CDI).
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 327 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -12392,7 +12081,6 @@ Elles seront réévaluées au regard notamment des solutions techniques qui pour
 Le MENJ poursuit ses efforts d’amélioration de l’efficience de la gestion des moyens à travers la rationalisation des dépenses de fonctionnement courant et de bureautique, la maîtrise des dépenses d’entretien des locaux notamment par l’occupation optimale des surfaces, et le renforcement de la performance de la fonction achats, par la mise en œuvre du plan des achats de l’État. Cet objectif d’efficience accrue s’inscrit dans une recherche continue d’amélioration des conditions de travail des agents, et de prise en compte des transformations bureautiques engendrées par la crise sanitaire et la généralisation du télétravail. Par ailleurs, la réduction des déplacements fait l’objet d’une attention particulière, dans une démarche d’efficience et de réduction de l’empreinte environnementale.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -12436,7 +12124,6 @@ Ainsi, le coût moyen national pour 2023 est estimé à moins de 1 200 € par
 - Le développement, l’impression et la livraison de livrets d’évaluation dans le cadre de l’extension des campagnes d’évaluation des élèves : en effet, il est prévu de généraliser d’ici 2024 les campagnes d’évaluation des élèves sur le même modèle que celui existant actuellement en CP, CE1 et 6 e. À la rentrée 2022, les phases expérimentales seront lancées pour les niveaux CM1 et 4e. À la rentrée 2023, les évaluations seront effectives pour ces niveaux, et les phases expérimentales seront lancées pour les niveaux CE2, CM2, 5e et 3e.
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 329 -->
 
 - La hausse du taux de renouvellement du parc informatique : la conversion massive des postes fixes en ordinateurs portables, opérée suite à la crise sanitaire, accélère le rythme de remplacement des matériels mobiles qui ont une durée de vie de 4 à 5 ans (contre 5 à 6 ans pour les équipements fixes).
 
@@ -12486,7 +12173,6 @@ Ainsi, l’indicateur comprend :
 - les solutions d’impression (services d’impression individuels ou partagés). Sont exclues les solutions d’impression de masse et de reprographie spécifiques (exemple : impression des sujets d’examens et concours) ;
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLF 2023 -->
 
 - les dépenses de télécommunications individuelles (téléphonie fixe et mobile et audiovisuel (solutions de projection, visioconférences, etc.) que ce soit sous forme matérielle (téléphones fixes et portables, vidéoprojecteurs, câblage, etc.), d’abonnement ou de facturation individuelle ou collective (hors frais de transport de données relevant des réseaux LAN (local) et WAN (longue distance)) ;
 
@@ -12539,7 +12225,6 @@ SUN (surfaces utiles nettes) et SUB (surfaces utiles brutes) sont extraites de 
 Les salles de formation sont comptabilisées en SUB mais ne sont pas prises en compte dans les SUN.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 331 -->
 
 Ratio SUN / Poste de travail
 
@@ -12588,7 +12273,6 @@ Les cibles 2023, 2024 et 2025 du ratio d’occupation par poste de travail demeu
 D’autres relogements à moyen terme sont prévus, notamment dans le cadre des opérations financées sur le Programme 348 « Rénovation des cités administratives et autres sites domaniaux multi-occupants ». En effet, les services déconcentrés du MENJ sont intégrés à plusieurs projets de regroupements interministériels des services déconcentrés financés sur le programme 348 , s’inscrivant dans la démarche de réduction des consommations énergétiques, de densification de locaux, de mutualisation de surfaces et d’amélioration des conditions de travail des agents. À titre d’exemple, le rectorat de Besançon sera relogé dans la cité administrative Sarrail en 2024, libérant ainsi 1 521 m² de surface domaniale.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### Administration centrale
 
@@ -12630,7 +12314,6 @@ En ce qui concerne les services déconcentrés, le ratio prévisionnel 2023 rela
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 333 -->
 
 Précisions méthodologiques
 
@@ -12679,7 +12362,6 @@ Le projet Versailles Campus Lesseps prévoit le regroupement des services du rec
 Le détail des coûts et des durées des grands projets informatiques est explicité dans la justification au premier euro (JPE) des « Grands projets informatiques » (Action 8). Comme indiqué dans les précisions méthodologiques, le périmètre des dépenses pris en compte dans cet indicateur comprend depuis 2017 les dépenses de titre 2 ainsi que les dépenses hors titre 2 au titre du maintien en condition opérationnelle, en plus des dépenses hors titre 2, qui étaient jusqu’alors seules prises en compte.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### Projets immobiliers
 
@@ -12714,7 +12396,6 @@ Le projet de regroupement des services du rectorat, de la DSDEN des Yvelines, du
 Les sous-indicateurs de la cible 2022 n’intégraient pas le projet relatif au rectorat de Versailles, mais tenaient en revanche compte de l’élargissement du projet Descartes, ainsi que du projet précité de l’académie de Nancy-Metz, achevé en 2022, ce qui explique le pic du taux d’écart budgétaire sur 2022.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 335 -->
 
 #### INDICATEUR transversal *
 
@@ -12779,7 +12460,6 @@ La politique d’achat des trois ministères, qui intègre également le segment
 - l’accroissement de la concurrence sur les réponses aux appels d’offres ;
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLF 2023 -->
 
 - la diminution du volume d’achats par de nouveaux comportements de consommation empreints notamment d’une dimension environnementale (impression systématique recto/verso, dématérialisation, politique d’affranchissement, etc.) ;
 
@@ -12824,7 +12504,6 @@ Des projets majeurs, sources d’importants gains d’achat potentiels, sont ins
 - la mise en œuvre du service national universel (SNU) : fourniture de biens et services de déplacement, hébergement, restauration, accompagnement.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 337 -->
 
 Les gains 2021 s’élèvent à 4,21 M€ et se décomposent pour :
 
@@ -12833,7 +12512,6 @@ Les gains 2021 s’élèvent à 4,21 M€ et se décomposent pour :
 - 1 M€ au prorata temporis 2021 des marchés notifiés en 2021, obtenus notamment grâce aux opérations relatives à l’informatique (MOE et TMA ; solution vote électronique pour les élections professionnelles ; outils de type « selfcare ») et aux prestations de stockage, de préparation de commandes, de livraison de masques et produits sanitaires ou associés et prestations logistiques connexes.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Soutien de la politique de l'éducation nationale Programme n° 214 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -12871,7 +12549,6 @@ Les gains 2021 s’élèvent à 4,21 M€ et se décomposent pour :
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Soutien de la politique de l'éducation nationale Programme n° 214 339 -->
 
 <!-- tableau id=p339-t178 pages=339 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -12905,7 +12582,6 @@ Les gains 2021 s’élèvent à 4,21 M€ et se décomposent pour :
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Soutien de la politique de l'éducation nationale Programme n° 214 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p340-t226 pages=340 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -12935,7 +12611,6 @@ Les gains 2021 s’élèvent à 4,21 M€ et se décomposent pour :
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Soutien de la politique de l'éducation nationale Programme n° 214 341 -->
 
 <!-- tableau id=p341-t222 pages=341 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -12974,7 +12649,6 @@ Les gains 2021 s’élèvent à 4,21 M€ et se décomposent pour :
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -13017,7 +12691,6 @@ Les gains 2021 s’élèvent à 4,21 M€ et se décomposent pour :
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 343 -->
 
 <!-- tableau id=p343-t136 pages=343 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -13067,7 +12740,6 @@ Le programme 214 est impacté par six transferts en PLF 2023 pour un montant de 
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p344-t332 pages=344 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -13103,7 +12775,6 @@ Ce programme regroupe la masse salariale des personnels titulaires, stagiaires, 
 - personnels chargés du pilotage et de la mise en œuvre des politiques du sport, de la jeunesse, de l’éducation populaire et de la vie associative ;
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 345 -->
 
 - autres personnels (notamment d’inspection, de direction, d’information et d’orientation ou médico-sociaux).
 
@@ -13162,7 +12833,6 @@ Par convention, la rubrique « Services régionaux » regroupe les effectifs d
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p346-t308 pages=346 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -13199,7 +12869,6 @@ Les indicateurs de gestion des ressources humaines sont présentés dans le vole
 S’agissant des prestations sociales, le montant correspondant aux prestations chômage de 6,7 M€ recouvre les dépenses relatives à l’allocation de retour à l’emploi (ARE) et prend en compte les conséquences de la création de la rupture conventionnelle depuis le 1er janvier 2020. Ce mode de rupture de la relation de travail se combine avec le versement de l’ARE.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 347 -->
 
 ##### ÉVOLUTION DE LA DÉPENSE DE PERSONNEL
 
@@ -13264,7 +12933,6 @@ Vacations et suppléances : 19,1 M€ non chargés des cotisations employeurs.
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 23,4 M€.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p348-t150 pages=348 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -13312,7 +12980,6 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » correspo
 Le GVT solde s’élève à 5,5 M€ hors CAS en 2021, soit 0,4 % de la masse salariale du programme. Le GVT positif (9,9 M€ hors CAS, soit 0,7 % de la masse salariale du programme) est compensé pour partie par le différentiel de rémunération entre les sortants et les entrants (GVT négatif pour un montant de -4,4 M€ hors CAS, soit 0,3 % de la masse salariale du programme).
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 349 -->
 
 <!-- tableau id=p349-t136 pages=349 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -13354,12 +13021,10 @@ Au total, les mesures catégorielles représentent une enveloppe estimée à 16,
 Cette enveloppe couvre l’extension en année pleine du plan de requalification de la filière administrative du ministère engagé en 2021 et du relèvement du taux de promotion des agents de la filière technique. Elle permettra également le déploiement de mesures inédites de revalorisation des personnels, notamment en faveur des personnels IATSS, et la poursuite du plan de requalification précité.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 Le Gouvernement porte une mesure de revalorisation significative des enseignants, pour leur pleine reconnaissance et au bénéfice de l’amélioration du système éducatif. Sa composition précise fera l’objet d’une concertation approfondie avec les organisations représentatives des personnels, à compter du mois d’octobre. Son impact sur le programme 214 restera limité.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 351 -->
 
 ### Dépenses pluriannuelles
 
@@ -13405,7 +13070,6 @@ Doté d’un budget prévisionnel de plus de 9 M€, ce projet a dû faire l’
 Le coût du projet intègre une conduite du changement particulièrement importante (35  000 utilisateurs pour un coût global estimé à 22 M€). Ce montant inclut les frais de déplacement des utilisateurs et des formateurs en académie, les indemnités des formateurs, les outils de formation développés par le titulaire dans le cadre du marché. Ce montant a été augmenté de 4 M€ pour tenir compte de la réévaluation induite par le décret n° 2019-139 du 26 février 2019 modifiant le décret n° 2006-781 du 3 juillet 2006 fixant les conditions et les modalités de règlement des frais occasionnés par les déplacements temporaires des personnels civils de l’État.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 Après une phase d’avant-projet de trois ans, le démarrage opérationnel du projet OP@LE a eu lieu le 15 mars 2018. Les ateliers de conception générale se sont déroulés entre mi-avril et fin juillet 2018. Les travaux de conception détaillée ont commencé en 2019 et se sont poursuivis en 2020 et 2021 en parallèle de la réalisation et de la qualification. Des utilisateurs en EPLE ont participé à chaque atelier fonctionnel.
 
@@ -13424,7 +13088,6 @@ Le coût indiqué dans le PAP est inférieur au coût complet présenté dans le
 Le déploiement d’OP@LE va permettre de supprimer à terme les 8 000 serveurs mis à disposition par les collectivités pour permettre de faire fonctionner l’application actuelle GFC. Par ailleurs, la dématérialisation des processus financiers (commandes, factures, etc.) ainsi que la mise à disposition des comptes financiers vers l’infocentre DGFiP permettent des économies sur les coûts suivants : diminution de la consommation papier en EPLE, diminution des coûts de transport, suppression de la redevance des licences pour les logiciels de gestion des immobilisations des EPLE, diminution des frais d’archivage et de fournitures administratives afférentes. Le gain attendu après bascule de tous les établissements sur OP@LE est estimé à 4,5 M€ par an.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 353 -->
 
 Les bénéfices attendus du projet OP@LE sont :
 
@@ -13479,7 +13142,6 @@ Cette projection pluriannuelle se décompose désormais en deux chantiers majeur
 Les travaux de transition ont également conduit à mettre en place un nouveau cadre de pilotage opérationnel et budgétaire avec la création d’un service à compétence nationale : le service de modernisation des systèmes d’information des ressources humaines pour l’éducation (SEMSIRH). Il est chargé de mettre en œuvre cette nouvelle trajectoire du SIRH et de réaliser les activités courantes liées à l’écosystème SIRH du ministère (maintien en condition opérationnelle et mise en œuvre des évolutions).
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 S’agissant du pilotage des chantiers de la nouvelle trajectoire SIRH, un suivi par projet est réalisé depuis 2020 par la DINUM dans le cadre du panorama des grands projets numériques de l’État (dit « Top 50 »). Ainsi la programmation opérationnelle et financière des projets fait l’objet d’une actualisation semestrielle.
 
@@ -13521,7 +13183,6 @@ Le besoin financier lié au pilotage transverse (logistique, délégations aux p
 Un montant de 10,10 M€ en AE=CP s’ajoute à la trajectoire initiale et tient compte d’un redéploiement d’AE (à partir de retraits sur engagements juridiques antérieurs) lors des gestions précédentes et couverts par des CP en cours de gestion.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 355 -->
 
 <!-- tableau id=p355-t140 pages=355 -->
 - **Titre** : Évolution du coût et de la durée
@@ -13557,7 +13218,6 @@ Dans la continuité de la nouvelle trajectoire SIRH, ce nouveau projet portera s
 L’étude menée en 2023 permettra de préciser le coût à terminaison du projet ainsi que l’échéancier annuel jusqu’en 2028.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -13591,7 +13251,6 @@ Le montant des engagements non couverts par des CP au 31 décembre 2022 est esti
 Ces AE non couvertes correspondent essentiellement à des dépenses d’investissement relevant d’opérations immobilières (267 M€ dont 148,2 M€ pour les constructions scolaires et 118,8 M€ de dépenses du propriétaire), de baux nouveaux et renouvelés (198,6 M€), et de dépenses de la sphère du numérique (56,2 M€ toutes opérations confondues).
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 357 -->
 
 ### Justification par action
 
@@ -13647,7 +13306,6 @@ Un rapport annuel est remis par le CSP aux ministres chargés de l’éducation 
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 #### ACTION (3,0 %)
 
@@ -13685,7 +13343,6 @@ Il s’agit également de disposer du profil des élèves à l’entrée de l’
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 359 -->
 
 ##### Opérations d’évaluation et de prospective : 4 563 381 € en AE et en CP
 
@@ -13718,7 +13375,6 @@ Les principales évaluations conduites par les services du MENJ sont les suivant
 - Toujours en matière d’évaluation de politiques publiques, la DEPP met également en place, dans le cadre du déploiement du volet 3 « Équipements et ressources associées » de l’action « Innovation Numérique pour l’Excellence Éducative » des programmes d’investissements d’avenir, une étude visant à mesurer les effets de l’utilisation des équipements mobiles dans les écoles et les collèges sur les apprentissages des élèves et les pratiques d’enseignement (les enquêtes de 2022 ont porté sur le niveau CM2 et porteront en 2023 sur le niveau 6e). Cette étude multidimensionnelle (interrogeant les élèves, les enseignants, les directeurs d’école et les inspecteurs de l’Éducation nationale) complète celle menée dans le second degré, dont les analyses se poursuivront en 2023 afin d’enrichir les premières publications réalisées en 2021 ;
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 - EPODE (Enquête PériODique sur l’Enseignement), conduite par la DEPP en 2018 pour la première fois, vise à décrire les pratiques d’enseignement dans le premier et le second degré. La deuxième édition s’est déroulée en 2022 (report d’une année du fait de la crise sanitaire) fera l’objet d’analyses en 2023;
 
@@ -13743,7 +13399,6 @@ La dotation des frais de déplacement s’élève à 1,43 M€ en AE et CP. Ell
 L’enveloppe de 1,4 M€ est destinée à couvrir plus de 5660 missions pour un coût moyen de 253  €. Sont concernés 277 membres d’inspection et 10 inspecteurs santé et sécurité au travail (ISST).
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 361 -->
 
 #### ACTION (0,5 %)
 
@@ -13791,7 +13446,6 @@ Ils sont destinés à financer :
 - la réalisation d’études et de sondages : 135 000 €.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,6 %)
 
@@ -13847,7 +13501,6 @@ Les crédits dédiés aux dépenses juridiques s’élèvent à 5 979 908 �
 - aux indemnisations accordées à la suite d’accords amiables (cf. articles 17 à 19 de l’arrêté modifié du 26 décembre 2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire du ministère de l’Éducation nationale, de la jeunesse et des sports (MENJS), et du ministère de l’Enseignement supérieur, de la recherche et de l’innovation (MESRI) pris en application des articles 88-III et 105 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique) ;
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 363 -->
 
 - au paiement des consultations juridiques suscitées par le ministère de l’Éducation nationale et de la jeunesse et le ministère de l’Enseignement supérieur et de la recherche ;
 
@@ -13891,7 +13544,6 @@ Les objectifs stratégiques de cette action sont les suivants :
 - concourir à de nouvelles coopérations scolaires fondées sur le numérique.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p364-t156 pages=364 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -13935,7 +13587,6 @@ Un montant de 2 492 690 € en AE et en CP est prévu pour l’année 2023 af
 - le renforcement du socle franco-allemand à travers un effort important de rattrapage des forfaits (frais pris en charge) qui traduit la volonté de renforcer les échanges d’élèves entre la France et l’Allemagne et le souhait de relancer les mobilités au sortir de la pandémie ;
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 365 -->
 
 - la contribution au fonctionnement de l’agence Érasmus+ France / Éducation Formation qui a connu une forte augmentation par volonté d’équilibrer les contributions du ministère de l’Éducation nationale et de la jeunesse et du ministère de l’Enseignement supérieur et de la recherche et de les renforcer afin d’accompagner la montée en puissance d’Érasmus+ ;
 
@@ -13964,7 +13615,6 @@ Un montant de 2 492 690 € en AE et en CP est prévu pour l’année 2023 af
 - la valorisation et la diffusion de la langue française et de la francophonie dans le monde, une priorité réaffirmée de la politique française : en relation avec le plan de promotion de la langue française et du plurilinguisme annoncé par l’Élysée, des actions d’éducation et de formation, conduites par des organismes œuvrant dans le domaine éducatif, comme la conférence des ministres de l’éducation des États et gouvernements de la francophonie (CONFEMEN) et la fédération internationale des professeurs de français (FIPF).
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 #### ACTION (27,3 %)
 
@@ -14016,7 +13666,6 @@ La direction générale des ressources humaines et les services du secrétariat 
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 367 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -14055,7 +13704,6 @@ La prévision de dépense tient compte :
 - de la résorption des restes-à-payer.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 ##### 2/ Les concours de recrutement des personnels et honoraires médicaux : 17 600 000 € en AE et en CP (HT2)
 
@@ -14107,7 +13755,6 @@ La prévision de dépense à ce titre s’élève à 10 433 928 € en AE et 
 - le coût de l’organisation des formations (location de salles, fournitures, publications, documentations, achats de matériels pédagogiques et informatiques, études et recherches).
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 369 -->
 
 La dotation 2023 intègre notamment :
 
@@ -14154,7 +13801,6 @@ Le nombre de journées-stagiaires prévu en 2023 (41 500) est stable par rappor
 Des moyens de formation sont déployés pour accompagner les évolutions significatives dans la gouvernance, le pilotage et les mutualisations des services académiques prévues par le décret n° 2019-1200 du 20 novembre 2019 relatif à l’organisation des services déconcentrés des ministères de l’Éducation nationale et de la jeunesse, de l’Enseignement et de la recherche, et des Sports et des jeux olympiques et paralympiques.(création de services régionaux et de services inter-académiques).
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 ##### 4/ Action sociale : 72 733 629 et 64 033 629 € en AE et en CP
 
@@ -14187,7 +13833,6 @@ Les subventions versées aux associations ou mutuelles couvrent les actions suiv
 - les aides aux personnels fragilisés ou en situation de handicap ainsi qu’à leurs enfants souffrant de handicap : un partenariat entre le ministère et la Mutuelle générale de l’éducation nationale (MGEN) permet d’une part, l’octroi de prestations individuelles en faveur des personnels et de leurs enfants handicapés, d’autre part, la mise en place de réseaux académiques de prévention, d’aide et de suivi (réseaux PAS) et le fonctionnement des centres de réadaptation des personnels de l’éducation nationale, de la jeunesse et des sports ;
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 371 -->
 
 - la participation du ministère à la protection sociale complémentaire des personnels relevant de l’éducation nationale, de la jeunesse, des sports, et de l’enseignement supérieur et de la recherche, versée aux organismes de protection sociale complémentaire qui ont été désignés comme organismes de référence, à l’issue de la procédure réglementaire de mise en concurrence, et jusqu’en décembre 2024. À compter de janvier 2023, et dans le cadre de la mise en œuvre de la réforme de la protection sociale complémentaire santé à compter du 1 er janvier 2025, le ministère adhérera au marché interministériel de prestation en conseil et en actuariat, pour être accompagné durant l’ensemble des étapes de la procédure : assistance pour la conception du régime, la contractualisation, le suivi du dispositif.
 
@@ -14228,7 +13873,6 @@ Cette mesure a permis aux académies qui accueillent chaque année le plus grand
 Le montant total des dépenses de 2017 à 2021 s’élève à 10,9 M€ essentiellement consacrés à la réservation de 460 solutions de logements.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 Dans le cadre du Grenelle de l’éducation, un abondement budgétaire à la hauteur de 5 M€ a été prévu en 2022 afin de financer la réservation de nouveaux logements.
 
@@ -14251,7 +13895,6 @@ Compte tenu de la progression du taux d’emploi de personnes en situation de ha
 Les dépenses portent principalement sur les aménagements de poste (mobilier, matériel informatique, logiciels spécifiques…), les transports domicile-travail, les prothèses auditives, la traduction en langue des signes française (LSF). Les autres dépenses concernent des bilans de compétences, des formations relatives à la compensation du handicap. Pour soutenir le déploiement de la politique handicap, il convient de poursuivre l’investissement financier en vue de favoriser le maintien dans l’emploi, en permettant de développer davantage les dispositifs de reclassement ou de reconversions professionnelles. En effet, ces dispositifs suivent l’esprit des évolutions réglementaires, inscrites dans le cadre de la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique, dont les orientations ont également été reprises par le FIPHFP au sein d’un nouvel axe (intégré au Plan d’actions annuel en 2022), portant sur l’accompagnement des reclassements et sur la préparation des reconversions en cas d’inaptitude survenant au cours de la carrière.
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 373 -->
 
 ###### 5/ L’accompagnement des professeurs affectés dans l’académie de la Guyane sur sites isolés : 200 000 € en AE et en CP
 
@@ -14287,7 +13930,6 @@ Le MENJ participe également au financement de l’EPPPD sous pilotage du minist
 L’EPPPD est chargé de préserver, gérer et mettre en valeur son ensemble culturel et patrimonial. Il est également chargé de développer les projets scientifiques et culturels de l’aquarium tropical et du musée national de l’histoire de l’immigration du palais de la porte dorée.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 Ces établissements jouent un rôle majeur dans la mise en œuvre du service public du numérique éducatif et de l’enseignement à distance créés par la loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République.
 
@@ -14328,7 +13970,6 @@ La subvention pour charges de service public de l’EPPPD est en augmentation de
 Par ailleurs, est allouée à l’EPPPD une subvention de 1 056 989 € pour charges d’investissement au titre de la part de financement du MENJ à son PPI pour 2023. Cette subvention est imputée sur la nouvelle catégorie budgétaire 53.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 375 -->
 
 #### ACTION (32,4 %)
 
@@ -14379,7 +14020,6 @@ Le pilotage de cette action est assuré par la direction du numérique pour l’
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -14423,7 +14063,6 @@ Au-delà des dépenses de fonctionnement de l’administration centrale et des s
 - les frais liés à la prise en charge des recteurs délégués de l’enseignement supérieur et leurs équipes.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 377 -->
 
 - Dépenses de l’occupant : 138 380 875 € en AE et 108 894 270 € en CP
 
@@ -14486,7 +14125,6 @@ Les crédits prévus en 2023 doivent permettre :
 - de garantir le fonctionnement des services et des activités par un taux d’équipement à la hauteur des enjeux couverts par ce ministère (bureautique, communs numériques etc.) ;
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 - de poursuivre les grands projets pluriannuels de refonte des systèmes d’information (SI), supports de processus clefs du ministère (gestion RH, examens et concours etc.) ;
 
@@ -14533,7 +14171,6 @@ Selon les dernières projections, le projet OP@LE devrait quant à lui passer en
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 379 -->
 
 10,10 M€ en AE=CP s’ajoutent à la trajectoire initiale et tient compte d’un redéploiement d’AE (à partir de retraits sur engagements juridiques antérieurs) lors des gestions précédentes et couverts par des CP en cours de gestion.
 
@@ -14573,7 +14210,6 @@ Concernant le pilotage des chantiers de la nouvelle trajectoire SIRH, un suivi p
 Le MENJ est engagé dans une transformation numérique pour offrir de nouveaux services aux usagers. La modernisation des systèmes d’information se double d’une rénovation technique des applications et de leur adaptation permanente aux besoins des différents métiers (simplification, efficience, attractivité, maîtrise).
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 Pour répondre à ces enjeux, le ministère doit maintenir et améliorer le niveau de qualité des services applicatifs déjà en place, avec les objectifs de :
 
@@ -14598,7 +14234,6 @@ Sur l’ensemble du triennal, la hausse de la dépense sera portée par le maint
 Cette hausse sera en partie compensée par les gains liés au décommissionnement découlant de la ré-urbanisation du SI et par l’augmentation du niveau d’internalisation de la maîtrise d’œuvre des systèmes d’information des missions nationales en charge du développement et de la maintenance des applications informatiques nationales au niveau déconcentré.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 381 -->
 
 - Services d’infrastructures : 40 600 000 € en AE et en CP
 
@@ -14635,7 +14270,6 @@ La stratégie de mutualisation des hébergements numériques sur les prochaines 
 - construire une offre à destination des services déconcentrés et des opérateurs, pour maintenir et préserver la qualité d’hébergement des systèmes d’information du ministère et anticiper les évolutions à l’instar du projet de rénovation de la plateforme nationale de confiance numérique (PNCN).
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 Enfin, s’agissant des communs numériques (messagerie, agenda, collaboratif, visioconférence, etc.), une étude a été engagée et vise à actualiser l’environnement numérique de travail (Environnement de Travail Numérique Agent - ETNA) des 1,2 millions d’agents du ministère. Des moyens sont inscrits en 2023 pour poursuivre les travaux de ce projet. Il s’agit notamment de remplacer les outils quotidiens de communication et de collaboration (hors systèmes d’information métiers) déployés à la fin des années 1990.
 
@@ -14672,7 +14306,6 @@ Les priorités ministérielles sur les crédits 2020-2021 ont permis d’engager
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 383 -->
 
 - Formation des informaticiens
 
@@ -14721,7 +14354,6 @@ Les crédits ouverts en AE et CP permettent de conduire les actions suivantes :
 - la réalisation d’enquêtes et d’évaluations ;
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 - la valorisation de l’action ministérielle via la participation à certains évènements (salons Ludovia, Éducatec-Éducatice, InFine, etc.).
 
@@ -14760,7 +14392,6 @@ Pour le site Grenelle les travaux relatifs à l’amélioration de la performanc
 - La rénovation des amphithéâtres qui permettra leurs mises aux normes réglementaires et l’intégration d’équipements « High Tech ». La mise aux standards internationaux de ces amphithéâtres permettra la tenue de conférences nationales et internationales, relayées en direction de publics à distance. Cette opération est évaluée pour 2023 à 3,5 M€ en AE et 0,5 M€ en CP.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 385 -->
 
 - Concernant l’IHEEF, des opérations portant sur l’étanchéité de la verrière, le plan de circulation extérieure y compris parking, le câblage du bâtiment et data center ont été engagés en 2022 pour un montant de 1,88 M€ d’AE et 0,8 M€ de CP. L’apurement des CP pour 1,08 M€ se poursuivra en 2023.
 
@@ -14791,7 +14422,6 @@ La programmation des opérations de construction des établissements, qui prévo
 Le coût des opérations est soumis à une forte augmentation en répercussion notamment de l’augmentation du coût des matériaux et des difficultés rencontrées en cours d’élaboration pour ces opérations complexes. Le recours à des prestataires pour assurer l’assistance à maîtrise d’ouvrage et le choix de marchés globaux de performance pour certaines opérations majeures est privilégié pour les opérations de construction.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 ##### 3/ Opérations immobilières dans les établissements restant à la charge de l’État : 4 000 000 € en AE et 3 200 000 € en CP
 
@@ -14823,7 +14453,6 @@ Cette action regroupe les crédits d’organisation des examens de l’enseignem
 Les principaux acteurs sont la direction générale de l’enseignement scolaire, la direction générale de l’enseignement supérieur et de l’insertion professionnelle, l’inspection générale de l’éducation, du sport et de la recherche, ainsi que les autorités déconcentrées chargées d’organiser les examens, notamment le service inter-académique des examens et concours (SIEC) pour les trois académies d’Île-de-France.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 387 -->
 
 <!-- tableau id=p387-t177 pages=387 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14863,7 +14492,6 @@ Les réformes pédagogiques, notamment concernant la voie professionnelle, ainsi
 Les crédits imputés sur cette action représentent la participation de l’État au financement des dépenses de transport scolaire (terrestre, aérien ou maritime) en Polynésie française, à Saint-Pierre-et-Miquelon et à Wallis-et-Futuna.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p388-t179 pages=388 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14909,7 +14537,6 @@ L’action « Pilotage et mise œuvre des politiques du sport, de la jeunesse, d
 Une délégation régionale académique à la jeunesse, à l’engagement et aux sports (DRAJES) est créée dans chaque région académique (à l’exception de la Guyane), avec à leur tête un délégué. Un service départemental à la jeunesse, à l’engagement et aux sports est prévu dans chaque DSDEN. Le chef du service est le conseiller de l’inspecteur d’académie-directeur académique des services de l’éducation nationale (DASEN) en matière de jeunesse, d’engagement et de sports.
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 389 -->
 
 La délégation régionale académique à la jeunesse, à l’engagement et aux sports assure l'animation et la coordination des politiques publiques du sport, de la jeunesse, de la vie associative, de l’engagement civique et de l'éducation populaire, ainsi que, dans ce champ de compétence, des politiques relatives à l'égalité et à la citoyenneté et au développement de l'emploi, en liaison, si besoin, avec la direction régionale de l’emploi, du travail et de la solidarité.
 
@@ -14942,7 +14569,6 @@ A ce titre, il assure le secrétariat de la commission départementale de la jeu
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -14989,7 +14615,6 @@ A ce titre, il assure le secrétariat de la commission départementale de la jeu
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 391 -->
 
 <!-- tableau id=p391-t178 pages=391 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -15008,7 +14633,6 @@ A ce titre, il assure le secrétariat de la commission départementale de la jeu
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -15047,7 +14671,6 @@ L’évaluation du financement par le PIA des Campus des métiers et des qualifi
 Dans le cadre du Schéma pluriannuel de stratégie immobilière (SPSI) 2019-2023, le Céreq procédera, au dernier trimestre 2023, à son emménagement dans ses nouveaux locaux au sein du campus de l’École Centrale Marseille situé dans le technopôle de Château-Gombert (13e arrondissement de Marseille), une fois achevés les travaux de restructuration et de réhabilitation du bâtiment destiné à accueillir le siège de l’établissement.
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 393 -->
 
 Dans l’optique du déménagement, des objectifs de mutualisation des coûts d’exploitation et de maintenance seront fixés notamment en lien avec l’École Centrale Marseille, occupant principal du campus.
 
@@ -15083,7 +14706,6 @@ L’écart entre le montant de la SCSP inscrit en LFI 2022 et le montant inscrit
 Par rapport à la LFI 2022, la SCSP évolue pour prendre en compte l’augmentation du point d’indice de la fonction publique applicable aux agents de l’établissement.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -15136,7 +14758,6 @@ Plusieurs axes prioritaires sont envisagés par l’établissement dès 2023 :
 - Le développement de nouveaux dispositifs de formation, que ce soit à destination des publics scolaires, dans le cadre de l’offre de service aux établissements ou sur le champ de la formation professionnelle.
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 395 -->
 
 Dans le cadre du Schéma pluriannuel de stratégie immobilière (SPSI) 2019-2024, les cessions prévues de sites du CNED se réaliseront en 2023 et contribueront à la poursuite de la rationalisation de ses surfaces.
 
@@ -15169,7 +14790,6 @@ Par rapport à la LFI 2022, le PLF 2023, prévoit une augmentation de 1,14 M€
 En 2022, l’écart entre le montant inscrit au titre de la LFI (32,75  M€) et le montant de la subvention pour charges de service public prévu au compte de résultat de l’établissement et au tableau des opérations budgétaires (33,83  M€) correspond à la mise en réserve et aux financements complémentaires accordés au titre de dispositifs spécifiques (Ma classe à la maison, devoirs faits…).
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -15211,7 +14831,6 @@ Le prochain COP de FEi qui couvrira la période 2023-2026 est en cours de rédac
 L’année 2023 verra la poursuite des actions engagées les années précédentes au titre du COP 2019/2022, ainsi que d’importants projets de numérisation, notamment pour la gestion des diplômes DELF-DALF (finalisation du développement de la plate-forme GAEL, création d’une banque de sujets).
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 397 -->
 
 Le test de positionnement en langue anglaise Ev@lang Collège devrait être mis en œuvre en 2023 pour la deuxième année : il permet de savoir à quel niveau du cadre européen commun de référence des langues (CECRL) se situent les collégiens en classe de troisième.
 
@@ -15258,7 +14877,6 @@ L’écart de 0,224 M€ entre le montant de la SCSP inscrit en LFI 2022 et le 
 Au PLF 2023, l’emploi sous plafond reste stable par rapport à celui de la LFI 2022.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR ONISEP - Office national d'information sur les enseignements et les professions
 
@@ -15295,7 +14913,6 @@ Le Schéma pluriannuel de stratégie immobilière 2022-2026 est en cours de fina
 Par ailleurs, dans le cadre de la politique achats de l’établissement et de recherche de rationalisation, les actions pour contribuer à la maîtrise des dépenses publiques reposeront en 2023 sur un système de marchés mutualisés. En outre, une attention particulière sera portée à la poursuite du plan de réduction du parc automobile. Enfin, et conformément à la circulaire du Premier ministre n° 6343/ SG des mesures seront prises pour ajuster la température de chauffage des bâtiments propriété de l’Onisep afin de réduire les consommations.
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 399 -->
 
 <!-- tableau id=p399-t150 pages=399 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15343,7 +14960,6 @@ L’écart de 0,019 M€ entre le montant de la SCSP inscrit en LFI 2022 et le 
 Les -25 ETPT sont liés à un abattement de vacance structurelle résultant du transfert de certaines missions aux régions et à la réorganisation de l’opérateur. En raison du transfert d’une partie des missions des DRONISEP vers les régions, l’emploi sous plafond au PLF 2023 est diminué de 25 ETPT par rapport à la LFI 2022.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR Réseau Canopé
 
@@ -15390,7 +15006,6 @@ Réseau Canopé poursuivra sa maîtrise des dépenses, notamment au travers de s
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 401 -->
 
 Par rapport à la LFI 2022, le PLF 2023 ne prévoit pas de modification de la SCSP hors augmentation de la valeur du point d’indice de la fonction publique. En 2022, l’écart entre le montant inscrit au titre de la LFI (83,8  M€) et le montant de la subvention pour charges de service public prévu au compte de résultat de l’établissement (87,2  M€) correspond aux financements d’actions complémentaires spécifiques accordés par la Direction du Numérique Éducatif, la Direction générale de l’enseignement scolaire et la Délégation aux relations européennes, internationales et de coopération du ministère.
 
@@ -15431,7 +15046,6 @@ Pour mémoire, les emplois, délégués par les rectorats, sont inclus dans les 
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Enseignement technique agricole Programme n° 143 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -15454,7 +15068,6 @@ L’enseignement agricole technique jouera pleinement son rôle en 2023 face aux
 Afin de permettre aux jeunes de s’orienter vers des cursus et des filières qui prennent en compte pleinement leurs aspirations, mais également les besoins des professionnels pour permettre leur future insertion professionnelle, le ministère de l’Agriculture et de la Souveraineté alimentaire a renforcé sa collaboration avec le ministère de l’Éducation nationale aux niveaux national, régional et local. L’objectif est de faciliter la construction du parcours de formation des élèves grâce à l’accès à une bonne information sur l’ensemble des filières proposées tant au sein des établissements relevant de l’éducation nationale que dans les établissements agricoles. Il s’agit également de faire savoir que le choix de l’enseignement agricole constitue une chance supplémentaire de disposer d’un emploi d’avenir dans des secteurs multiples qui, chaque année, recrutent. Ainsi, près de 72 % des titulaires d’un BTS agricole sont en situation d’emploi 7 mois après leur diplomation et plus de 92 % le sont après 33 mois (indicateur 1.2).
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Enseignement technique agricole Programme n° 143 405 -->
 
 L’orientation des élèves étant également un enjeu particulier de l’égalité entre les femmes et les hommes, la DGER a mis en place des formations à destination des acteurs de l’orientation évoquant les aspects genrés de celle-ci. De même, les enseignants et les conseillers principaux d’éducation formés au sein de l’ENSFEA (École nationale supérieure de formation de l’enseignement agricole) sont sensibilisés aux enjeux de l’éducation à l’égalité.
 
@@ -15469,7 +15082,6 @@ L’accompagnement des jeunes mobilise également des savoir-faire qui sont prop
 L’accompagnement des élèves en situation de handicap constitue également un engagement fort du ministère chargé de l’agriculture dans le cadre de la politique gouvernementale d’inclusion scolaire des apprenants, avec un nombre d’élèves bénéficiaires en augmentation constante depuis 2018 (+126 %), associé à une augmentation des ETP d’accompagnants des élèves en situation de handicap (AESH) sur la même période (+78  %). Le ministère soutien l’amélioration de la qualité de l’accompagnement du jeune dans sa scolarité par la parution de documents d’accompagnement à destination des équipes de direction et une formation accrue tant initiale que continue pour les AESH, les personnels enseignants, d’éducation, de santé et de direction dans le cadre de leur prise de fonction. Un programme de formation dédié a ainsi été développé avec une expérimentation sur trois régions. Ce programme sera généralisé sur l’ensemble du territoire en 2023.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Enseignement technique agricole Programme n° 143 Présentation stratégique PLF 2023 -->
 
 L’une des missions des établissements de l’enseignement agricole est de participer à l’animation et au développement des territoires dans leurs composantes agricole, sociale, économique, culturelle, sportive et environnementale. Il s’agit pour les établissements d’agir avec et pour leur territoire en lien avec les acteurs du monde agricole et rural, les collectivités territoriales, les organismes de recherche et les associations.
 
@@ -15494,7 +15106,6 @@ Plus généralement, afin de permettre d’objectiver la plus-value de l’ensei
 ##### INDICATEUR 2.1 : Dépense de l’État pour la formation d’un élève de l’enseignement agricole technique
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement technique agricole Programme n° 143 407 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -15521,7 +15132,6 @@ Par ailleurs, l’indicateur relatif à l’insertion professionnelle permet de 
 Dans le cadre du « budget intégrant l’égalité », ces indicateurs sont enrichis de sous-indicateurs permettant de mesurer l’efficacité de l’enseignement agricole en matière d’égalité femmes-hommes.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Enseignement technique agricole Programme n° 143 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -15566,7 +15176,6 @@ Le maintien de conditions sanitaires favorables permet pour les sessions futures
 Pour déconstruire les stéréotypes et au regard des écarts de réussite aux examens entre les genres, l’enseignement technique agricole développe de nombreuses actions en faveur de l’égalité des chances entre les femmes et les hommes, et de la sensibilisation des apprenants et des enseignants à l’approche liée au genre. En effet, un taux de réussite aux examens plus important des femmes peut être observé ces dernières années alors qu’elles bénéficient d’un taux d’insertion professionnelle inférieur aux hommes. Un travail d’analyse et de recherche va être engagé par la
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement technique agricole Programme n° 143 409 -->
 
 DGER sur la question du genre et de la mixité des filières et les actions menées doivent progressivement permettre de réduire l’écart de réussite entre les genres.
 
@@ -15630,7 +15239,6 @@ Mode de calcul : Taux net d’emploi
 L’enquête est effectuée auprès des diplômés de l’enseignement technique agricole par voie scolaire et par apprentissage (CAPA, Bac pro, Brevet professionnel et BTSA). Les diplômés de l’année N-3 sont interrogées sur leur situation au 31 mars de l’année N. L’indicateur est calculé hors élèves ou étudiants ayant poursuivi leurs études.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Enseignement technique agricole Programme n° 143 Objectifs et indicateurs de performance PLF 2023 -->
 
 Chaque diplôme fait l’objet d’une enquête tous les trois ans pour réduire le nombre de personnes à interroger annuellement. Dans le tableau de présentation des indicateurs, pour une année donnée, le taux d’insertion à 33 mois n’est renseigné que pour le diplôme enquêté cette année-là. L’enquête 2020 relative aux diplômés du CAPA n’a pu être réalisée compte tenu du contexte sanitaire.
 
@@ -15662,7 +15270,6 @@ Un sous-indicateur relatif à la subvention des établissements privés de l’e
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Enseignement technique agricole Programme n° 143 411 -->
 
 Précisions méthodologiques
 
@@ -15699,7 +15306,6 @@ Le sous-indicateur « Part de la dépense dédiée à l’enseignement agricole
 Pour mémoire, les crédits destinés à la paie des enseignants des établissements privés sont également pris en charge par le programme 143 mais ne sont pas compris dans cette subvention.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Enseignement technique agricole Programme n° 143 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -15744,7 +15350,6 @@ Pour mémoire, les crédits destinés à la paie des enseignants des établissem
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Enseignement technique agricole Programme n° 143 413 -->
 
 <!-- tableau id=p413-t226 pages=413 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -15774,7 +15379,6 @@ Pour mémoire, les crédits destinés à la paie des enseignants des établissem
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Enseignement technique agricole Programme n° 143 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p414-t222 pages=414 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -15810,7 +15414,6 @@ Pour mémoire, les crédits destinés à la paie des enseignants des établissem
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Enseignement technique agricole Programme n° 143 415 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -15837,7 +15440,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -15892,7 +15494,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 417 -->
 
 <!-- tableau id=p417-t550 pages=417 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -15915,7 +15516,6 @@ La mesure de transfert sortant des crédits de titre 2 concerne :
 - -130 072 € (hors CAS) et 60 862 € (CAS) vers le programme 142 « Enseignement supérieur et recherche agricole », destinés au financement de 2 postes de délégués régionaux chargés d’ingénierie de formation. Cette mesure s’accompagne du transfert sortant de 2 ETPT.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 La mesure de transfert entrant des crédits hors titre 2 concerne :
 
@@ -15954,7 +15554,6 @@ HYPOTHÈSES DE SORTIES
 1092 sorties sont prévues, dont 213 au titre des prévisions de départ en retraite. Les autres mouvements correspondent à des mobilités, des fins de contrats ou des départs en détachement, en disponibilité, en congé parental, en congé longue durée, etc.
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 419 -->
 
 HYPOTHÈSES D’ENTRÉES
 
@@ -15996,7 +15595,6 @@ Le nombre de primo recrutements ne peut être déterminé a priori. Il sera ajus
 Le plafond d’emplois du programme 143 est imputé uniquement sur la catégorie « Autres » qui correspond aux effectifs affectés dans les établissements publics locaux d’enseignement et de formation professionnelle agricole (EPLEFPA), aux enseignants et personnels de documentation de l’enseignement technique agricole privé dit du «  temps plein » et aux apprentis.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p420-t161 pages=420 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -16048,7 +15646,6 @@ Les effectifs du programme sont gérés par des agents rattachés au programme 2
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 421 -->
 
 Il est prévu un versement d’allocations d’aide au retour à l’emploi (ARE) à hauteur de 2,85  M€ pour environ 500 bénéficiaires.
 
@@ -16100,7 +15697,6 @@ Les mesures de restructuration (1,22 M€) correspondent aux montants consacré
 Pour les autres variations des dépenses de personnel, la ligne « Autres » correspond d’une part à la prise en charge par l’État employeur de la protection sociale complémentaire (PSC) à hauteur de 0,04 M€ en 2023, d’autre part à une fongibilité asymétrique, dite « article 44 », réalisée en gestion pour un montant de 21,93 M€, qui correspond à la subvention régie par l’article R. 813-40 du code rural et de la pêche maritime et est versée aux établissements d’enseignement agricole privés du temps plein sous contrat au titre de la rémunération de 466 ETPT. Cette subvention est divisée en deux composantes :
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 - la part « structurelle » correspond à des moyens permanents ;
 
@@ -16132,7 +15728,6 @@ Pour les autres variations des dépenses de personnel, la ligne « Autres » c
 En outre, en gestion 2023, le programme 143 bénéficiera - à due proportion des effectifs enseignants impactés - d’un transfert du MENJS au titre des mesures portant revalorisation du métier d’enseignant.
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 423 -->
 
 ### Dépenses pluriannuelles
 
@@ -16170,7 +15765,6 @@ Totaux 525 581 270 2 799 522 183 050 0
 Au 31 décembre 2023, le montant des engagements non couverts par des paiements devrait principalement correspondre aux restes à payer dus au titre des dépenses informatiques et du contrat d’impact social (CIS). L’objet du CIS est d’accompagner des jeunes issus de milieux modestes dans les domaines de l’aide à l’orientation, du soutien méthodologique, de la connaissance des filières et des métiers et des réseaux, pour leur permettre de définir leur projet professionnel. L’estimation des crédits de paiement sur les engagements d’années antérieures correspond en 2024 à l’échéancier prévisionnel de ce contrat.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -16212,7 +15806,6 @@ Les assistants d’éducation assurent la surveillance des élèves en dehors du
 Les crédits du P143 financent une prise en charge partielle de la contribution des centres de formation d’apprentis et des centres de formation professionnelle pour adultes (CFA-CFPPA) au CAS pensions, pour aider les établissements publics locaux d’enseignement et de formation professionnelle agricole (EPLEFPA) qui emploient un grand nombre d’agents titulaires des corps de l’État affectés en position normale d’activité.
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 425 -->
 
 Par ailleurs, un transfert en base d’un montant de 22 520 € est prévu du programme 143 vers le programme 148 « Fonction publique » pour l’accès aux prestations sociales interministérielles par les agents contractuels sur budget des EPLEFPA.
 
@@ -16254,7 +15847,6 @@ L’évolution des effectifs d’enseignants et de la carte des formations dans 
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES : AE : 39 187 040 € CP : 39 187 040 €
 
@@ -16289,7 +15881,6 @@ L’EPN de Rambouillet s’est spécialisé sur le champ de compétences de l’
 Son activité est organisée au travers de conventions-cadres pluriannuelles déclinées en conventions annuelles d’application.
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 427 -->
 
 ##### Établissements des collectivités d’outre-mer (fonctionnement) : AE : 1 035 592 € CP : 1 035 592 €
 
@@ -16329,7 +15920,6 @@ Cette action regroupe :
 Le Code rural et de la pêche maritime (articles L. 813-9 et R. 813-46) dispose que l’État verse une aide financière aux établissements d’enseignement agricole privés du rythme approprié. Il faut distinguer dans ce cadre deux types d’enseignement, le rythme alternant sous statut scolaire (maisons familiales rurales, MFR) et le rythme dit «  autre » (établissements rattachés à l’Union nationale rurale d’éducation et de promotion, UNREP, à dominante médico-sociale). Ce dernier bénéficie de taux d’encadrement sensiblement plus élevés afin de prendre en compte la spécificité des publics accueillis.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 ##### Établissements privés du temps plein : 257 448 626 € en titre 2 et 146 300 000 en hors titre 2
 
@@ -16366,7 +15956,6 @@ La subvention de fonctionnement couvre le fonctionnement des établissements et 
 Un protocole d’accord signé pour 5 années le 3 mars 2022 par le ministre chargé de l’agriculture et les fédérations des établissements privés du temps plein, le Conseil national de l’enseignement agricole privé (CNEAP) et l’Union nationale rurale d’éducation et de promotion (UNREP), encadre le montant de la subvention de fonctionnement allouée aux établissements privés du temps plein. Une enveloppe maximale de crédits par an de 141,3 M€ en 2022 et de 146,3 M€ pour les 4 années suivantes (2023-2026) est prévue. Cette augmentation du plafond permettra, le cas échéant, d’accompagner une augmentation des effectifs élèves, sans toutefois que le nouveau plafond fixé puisse être dépassé. Le protocole prévoit le montant de subvention unitaire par élève et par régime de scolarisation qui est fixé pour les 5 années du protocole, ainsi qu’un dispositif d’écrêtage financier si le budget plafond annuel venait à être dépassé.
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 429 -->
 
 Au sein de l’enveloppe budgétaire dédiée à ce dispositif, sont également prises en compte les dépenses de frais de déplacements des enseignants affectés sur deux lycées distincts ainsi que les frais de visites médicales des enseignants.
 
@@ -16404,7 +15993,6 @@ Evolution de la maquette budgétaire  : A compter de 2023, les moyens dédiés 
 Par rapport à la LFI 2022 et selon le périmètre 2023 de la maquette budgétaire du programme, les crédits de l’action 3 « Aide sociale aux élèves et santé scolaire (enseignement public et privé) » sont en hausse de 5,5 % (soit +5,6 M€) intégrant d’une part un ajustement à la baisse des crédits pour les bourses sur critères sociaux (-4,6 M€) et d’autre part une très forte hausse des crédits pour l’inclusion scolaire des élèves en situation de handicap (+10,3 M€). Les autres lignes sont stables.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 ##### Bourses sur critères sociaux : AE : 47 611 450 € CP : 47 694 982 €
 
@@ -16437,7 +16025,6 @@ Le ministère en charge de l’agriculture rembourse aux caisses de la mutualit�
 Le Code du travail (article R.4153-40) impose une visite médicale pour les élèves mineurs de 15 ans au moins devant effectuer des travaux dangereux dans le cadre de leur formation professionnelle ou technologique.
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 431 -->
 
 <!-- tableau id=p431-t156 pages=431 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16478,7 +16065,6 @@ Les crédits destinés aux familles dans le cadre du Fonds social lycéen est en
 La dotation proposée en remboursement aux caisses de la mutualité sociale agricole (MSA) correspond à la moyenne des dépenses constatées ces dernières années.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES : AE : 30 599 714 € CP : 30 599 714 €
 
@@ -16528,7 +16114,6 @@ Cette action, renommée « Mise en œuvre de l’enseignement agricole dans les
 - la santé et la sécurité au travail des jeunes engagés dans une formation professionnelle agricole ;
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 433 -->
 
 - la mise en œuvre d’actions en faveur de l’éducation au développement durable, la mise en œuvre d’actions d’animation et de développement du territoire, en appui notamment au projet agro-écologique pour la France et au plan « Enseigner à produire autrement, pour les transitions et l’agro-écologie », le renforcement du rôle particulier des exploitations agricoles et des ateliers technologiques dans la formation, l’expérimentation et l’innovation en vue de la transition agro-écologique ;
 
@@ -16565,7 +16150,6 @@ L’objectif de cette ligne est de promouvoir la formation tout au long de la vi
 Ces crédits sont dédiés à la promotion de la formation professionnelle, en particulier par l’apprentissage et la formation professionnelle continue, la poursuite de la mise en place des dispositifs capacitaires, le développement des formations ouvertes et à distance, le développement de la validation des acquis de l’expérience.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 ##### Insertion, adaptation pédagogique, animation - actions locales : AE : 832 170 € CP : 832 170 €
 
@@ -16610,7 +16194,6 @@ Ces crédits financent :
 - les travaux d’ingénierie des dispositifs de formations réglementées en lien avec les politiques sectorielles du ministère en charge de l’agriculture (certificat individuel produits phytopharmaceutiques Certiphyto, installation en agriculture, insémination artificielle, activités liées aux animaux domestiques, formation à l’hygiène alimentaire dans le secteur de la restauration, bien-être animal lors du transport des animaux vivants, en abattoir ou en élevage, etc.).
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 435 -->
 
 Par ailleurs, la crise sanitaire a mis en évidence certains besoins des établissements en termes d’échanges de pratiques, de mutualisation d’expériences réussies dans le champ de la formation professionnelle, ce que le ministère souhaite accompagner dans le cadre de mise en œuvre de la loi du 5 septembre 2018 « Pour la liberté de choisir son avenir professionnel ».
 
@@ -16650,7 +16233,6 @@ Evolution de la maquette budgétaire : En complément, à compter de 2023, elle
 Par ailleurs, elle intègre désormais les crédits destinés à la formation et l’information des syndicats agricoles transférés depuis le programme 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire et de la forêt ».
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p436-t156 pages=436 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16694,7 +16276,6 @@ Cette ligne couvre les moyens de fonctionnement des centres d’examen, les inde
 Par ailleurs, 0,26 M€ sont gérés directement par les services centraux et permettent la reprographie et la diffusion des sujets des épreuves écrites de l’enseignement technique agricole et l’achat de diverses fournitures, telles que les enveloppes à port prépayé et avec suivi (utilisées pour les envois sécurisés des sujets entre les différents intervenants dans la production et pour les territoires ultramarins), les sujets en braille et les fournitures nécessaires pour la gestion de la production des sujets. L’expression budgétaire 2023 tient compte de l’augmentation du nombre d’élèves à besoin particuliers dans le cadre des examens (règles typographiques des sujets d’examens, agrandissement, etc.).
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 437 -->
 
 ##### Modernisation des systèmes d’information de l’enseignement agricole : AE : 8 937 932 € CP : 8 937 932 €
 
@@ -16721,7 +16302,6 @@ Les crédits sont issus d’un transfert en base provenant du programme 149 « 
 -----------------
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 ##### DISPOSITIF NATIONAL D’APPUI À L’ENSEIGNEMENT AGRICOLE (DNA)
 
@@ -16776,7 +16356,6 @@ Ses missions s’articulent autour des thématiques suivantes (crédits 2022) :
 - Plate-forme « Moveagri » de préparation au départ des jeunes de l’enseignement agricole public en stage à l’étranger / capitalisation et échanges d’expériences
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Enseignement technique agricole Programme n° 143 439 -->
 
 ###### Actions structurelles :
 
@@ -16791,7 +16370,6 @@ Ces actions recouvrent essentiellement :
 - L’appui à la mission examens : reproduction et diffusion des sujets d’examens, y compris sous les formes adaptées pour certains apprenants à besoins particuliers.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Enseignement technique agricole Programme n° 143 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

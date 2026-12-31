@@ -79,7 +79,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - B - Des tensions financières provoquées par un modèle budgétaire déséquilibré — p. 66
@@ -108,7 +107,6 @@ D’importants redéploiements ont été effectués au sein du programme 123 –
 [^1]: 1 Montants exprimés en autorisations d’engagement (AE) au PLF 2025 tels que repris par le document de politique transversale (DPT) Outre-mer.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Sur le programme 138 – Emploi outre-mer, la budgétisation de la dépense portant sur les compensations des exonérations de cotisations sociales pour les entreprises et les travailleurs indépendants ultramarins s’améliore. Le montant final de 1 801 M€ s’est établi légèrement en-deçà de la prévision en LFI à 1 823 M€ et a ainsi pu être couvert sans ouvertures de crédits supplémentaires en fin de gestion. La dette de l’État vis-à-vis des organismes de sécurité sociale n’a toutefois pas été résorbée et se maintient au niveau enregistré en 2024 de 261 M€. Il convient par ailleurs de souligner que ce dispositif d’exonérations qui pèse à hauteur de 60 % dans les crédits de la mission Outre-mer souffre d’une grande complexité normative et opérationnelle, alors même que ses effets positifs sur l’emploi, les salaires ou la performance des entreprises ultra-marines n’ont pas été démontrés2. Enfin, l’exécution du programme 138 affiche une moindre consommation des fonds de concours au profit du service militaire adapté, à hauteur de seulement la moitié des crédits reportés ou rattachés en 2025, lesquels proviennent essentiellement d’aides européennes.
 
@@ -157,7 +155,6 @@ Ces objectifs correspondent respectivement aux deux programmes dont est composé
 Malgré son intitulé, la mission Outre-mer ne représente qu’une part minoritaire de l’intervention de l’État dans les territoires ultra-marins, de 14 % des CP en 2025 d’après le document de politique transversale (DPT) consacré. En tout, 105 programmes budgétaires relevant de 32 missions du budget général contribuent à la politique de l’État en outre-mer, pour un montant total de crédits programmés en PLF 2025 de 19 Md€ en AE et 21 Md€ en CP. S’y ajoutent trois prélèvements sur recettes spécifiques aux collectivités d’outremer chiffrés à 224 M€ en 2025.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : fragmentation des dépenses en faveur des outre-mer
 
@@ -234,7 +231,6 @@ Source : Cour des comptes d’après Chorus
 [^2]: 2 163,0 M€
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : les dépenses de la mission Outre-mer par titre (CP exécutés en 2025)
 
@@ -297,7 +293,6 @@ Les importants redéploiements de ressources en cours d’exercice au sein du pr
 Sur le programme 138, hors fonds de concours, le montant des crédits exécutés est inférieur au montant ouvert en LFI. Cette situation s’explique par des exonérations de cotisations sociales plus faibles que budgétées initialement (1 801 M€ contre 1 823 M€), laissant une marge de manœuvre suffisante pour l’annulation partielle de la réserve de précaution en fin de gestion. Le taux de consommation des crédits disponibles sur ce programme s’établit à 97 % en AE et CP, légèrement en-deçà du niveau de 98 % atteint en 2024, lié à une moindre dépense sur les fonds de concours3.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t175 pages=16 -->
 - **Titre** : Tableau n° 2 : évolution des crédits en gestion 2025
@@ -375,7 +370,6 @@ En définitive, la gestion de la mission Outre-mer n’a pas été entravée par
 [^5]: 5 Conformément à la circulaire du ministre de l’économie, des finances et de la souveraineté industrielle et numérique et de la ministre auprès du ministre de l’économie, des finances et de la souveraineté industrielle et numérique chargée des comptes publics du 30 décembre 2024 relative à la gestion budgétaire de l’État et des organismes publics nationaux et opérateurs financés par l’État qui précise la circulaire du 12 décembre 2024 relative à la mise en œuvre du décret de services votés.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### B - Une LFI ambitieuse en AE et minimaliste en CP
 
@@ -442,7 +436,6 @@ Amendements Exécution 2024 PLF 2025 LFI 2025
 Source : Cour des comptes d’après documents budgétaires et données DGOM
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### C - Un schéma de mise en réserve contesté par le CBCM lors de la programmation initiale
 
@@ -502,7 +495,6 @@ En fin d’année, un décret a annulé 3 M€ d’AE et CP de fonds de concours
 [^7]: 7 En application du III de l’article 15 de la loi organique relative aux lois de finances (LOLF), les AE et CP rattachés par voie de fonds de concours non consommés sont reportables de droit. Les CP ouverts par rattachement de fonds de concours ne sont pas soumis à la règle de plafonnement des reports à 3 % des crédits initiaux. En outre, ils ne sont pas pris en compte dans le calcul de la limite de 3 % des crédits inscrits sur le programme à partir duquel le report est calculé.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t189 pages=22 -->
 - **Titre** : Tableau n° 6 :  mouvements de crédits en gestion 2025
@@ -569,7 +561,6 @@ Au total, ce sont 133 M€ d’AE et 83 M€ de CP qui ont dû être redéployé
 - 95 M€ d’AE non consommés sur le fonds de reconstruction de Nouvelle-Calédonie, qui avaient fait l’objet d’un blocage du CBCM lors de la programmation initiale et ont été finalement libérés suite au CRG2 de septembre puis dans le cadre du schéma de fin de gestion (cf. supra).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La mise à contribution de la ligne budgétaire unique aurait selon la DGOM provoqué des tensions en cours d’année au niveau des responsables de budgets opérationnels dans les territoires. La programmation de cette action s’est ainsi trouvée inférieure de 94 M€ aux crédits de paiement inscrits en loi de finance initiale, du fait de l’application d’un surgel de 15 M€ d’une part et des insuffisances de financement pour Mayotte et la Réunion d’autre part. Au 31 août 2025, le taux d’exécution des CP par rapport à cette programmation était de 93 %.
 
@@ -628,7 +619,6 @@ In fine sur l’ensemble de la mission, la consommation des crédits s’élève
 Les dépenses d’intervention et de personnel constituent la grande majorité des dépenses de la mission Outre-mer, à hauteur respectivement de 88 % et 7 % des CP en 2025.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : évolution des dépenses en CP de la mission par titre de 2021 à 2025
 
@@ -706,7 +696,6 @@ Le plafond d’emploi, initialement fixé à 5589 ETPT contre 6168 en 2024, se r
 [^8]: 8 Depuis 2012, une convention de gestion entre les ministères de l’intérieur et des outre-mer encadre la gestion des personnels du ministère des outre-mer, gérés par le programme 216 pour les crédits de titre 2. 9 À compter de 2021, le périmètre du programme 354 Administration territoriale de l'État comprend les emplois et la masse salariale de la filière préfectorale portés jusqu’en 2019 par le programme 307 Administration territoriale. Les emplois du programme 354 sont dédiés aux services déconcentrés de l’État en région et en département. Les services départementaux regroupent les membres du corps préfectoral, les directeurs départementaux interministériels et leurs adjoints, les effectifs des préfectures, des sous-préfectures, des secrétariats généraux communs ainsi que les représentations de l’État dans les collectivités d’outre-mer.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : évolution des effectifs prévisionnels et réalisés depuis 2019
 
@@ -757,7 +746,6 @@ Les charges à payer sont constituées des dépenses exigibles, pour lesquelles 
 [^11]: 11 Ces dépenses concernent le versement d’une subvention pour charges d’investissement de 1,1 M€ à l’université de La Réunion dans le cadre des CCT ; le paiement des travaux de la route de Petit-Saut en Guyane pour 1,1 M€ ; l’acquisition d’une vedette de surveillance maritime par la Direction de l’Environnement, de l’Aménagement, du Logement et de la Mer de Mayotte pour 0,5 M€ ; et enfin l’opération de réhabilitation du lycée de Wallis et Futuna pour 0,5 M€ (montants en AE).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### A - Des charges à payer en nette augmentation
 
@@ -826,7 +814,6 @@ Les restes à payer sont portés quasi-intégralement par le programme 123 – C
 Ces niveaux de restes à payer s’expliquent en partie par l’existence d’un déséquilibre structurel entre les AE et les CP du programme 123, à hauteur de 150 à 200 M€ chaque année. C’est particulièrement marquant en 2025 puisque la loi de finances initiale a prévu une enveloppe d’AE supérieure de 534 M€ aux CP votés pour le programme 123. De fait, la consommation in fine des autorisations d’engagement a excédé celle des crédits de paiement de 435 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Cela ne saurait toutefois suffire à justifier la génération en 2025 de 787 M€ de restes à payer supplémentaires sur la mission, qui traduit également des difficultés de calibrage des projets et une insuffisante suppression périodique des engagements juridiques n’ayant pas vocation à aboutir à un paiement (soit que les opérations aient été achevées à moindre coût, soit qu’elles n’aient pas été mises en œuvre).
 
@@ -889,7 +876,6 @@ Dépenses obligatoires en 2025 Restes à payer en 2025 CP votés en LFI 2025
 Source : Cour des comptes d’après DPU Note : le graphique compare les niveaux de dépenses obligatoires et de restes à payer en 2025 au niveau de crédits de paiement ouverts en LFI pour les différentes briques du programme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -918,7 +904,6 @@ La consommation des crédits sur le programme 123 s’est élevée à 87 % des A
 Au 31 décembre 2025, les restes à payer atteignent un montant record de 2,7 Md€, soit 3 fois le volume annuel des crédits de paiement de 2025. Il s’agit d’un niveau jamais atteint et de la plus forte progression enregistrée au cours de ces cinq dernières années (+318 M€ par rapport au 31 décembre 2024). La ligne budgétaire unique (LBU), les contrats de convergence et de transformation (CCT) et le fonds exceptionnel d’investissement (FEI) concentrent près de 62 % du volume des restes à payer du programme à la fin 2025. Le pilotage des engagements constitue un enjeu de soutenabilité et de fiabilité budgétaires pour ce programme, malgré le traitement des engagements juridiques devenus inactifs qui a permis de clôturer sur le programme 123, en 2025, 116 M€ d’engagements juridiques (nets de recyclages) créés entre 2011 et 2020 et sans mouvement depuis le 1er janvier 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : évolution de l’exécution des CP et des restes à payer sur le programme 123
 
@@ -1031,7 +1016,6 @@ Source : Cour des comptes d’après Chorus et DGOM
 L’action 1 – Logement, essentiellement constituée de dépenses d’intervention, finance plusieurs activités en faveur de l’habitat des populations ultra-marines : la construction et la réhabilitation de logements sociaux ; le soutien à l’accession à la propriété et l’amélioration de l’habitat existant ; l’accompagnement des politiques d’aménagement et d’acquisitions foncières ; la résorption de l’habitat insalubre ; et enfin l’adaptation du parc social antillais au risque sismique. Les moyens budgétaires du ministère sont complétés par des mesures d’incitation fiscale à l’investissement et par le crédit d’impôt, prolongé jusqu’au 31 décembre 2029, afin de soutenir les bailleurs sociaux dans l’équilibre financier de leurs opérations de logements locatifs sociaux.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les dépenses inscrites en LFI 2025 en faveur du logement outre-mer sont en baisse de 10 % en AE (à 262 M€) et de 4 % en CP (à 186 M€) par rapport à l’an passé.
 
@@ -1078,7 +1062,6 @@ Comme l’a relevé la Cour des comptes12, les crédits du programme 123 affect�
 [^12]: 12 Cour des Comptes, Les contrats de convergence et de transformation (CCT) – exercices 2019 et suivant, avril 2025
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### C - Action 3 – Continuité territoriale
 
@@ -1132,7 +1115,6 @@ L’action 6 – Collectivités territoriales a pour objectif de soutenir les ca
 - les secours d’urgence et de solidarité nationale liés aux calamités ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 - les actions de défense et de sécurité civile (investissement en matière de prévision des risques majeurs et de gestion de crise, contribution de ministère des outre-mer à la présence d’hélicoptères de la Marine nationale stationnés en Polynésie française, lutte contre l’orpaillage illégal en Guyane).
 
@@ -1177,7 +1159,6 @@ Ainsi, 97 projets ont bénéficié d’un financement du FEI en 2025, pour un mo
 [^15]: 15 Créé par la loi d’orientation pour l’Outre-Mer (LOOM) du 13 décembre 2000, le FCR contribue à l’insertion des collectivités ultra-marines dans leur environnement en soutenant des projets de coopération régionale. Alimenté par des crédits d’État, le dispositif FCR peut recevoir des dotations du département, de la région, de toute autre collectivité publique ou de tout organisme public. Le FCR est géré par la mission diplomatique de la Préfecture. Il fonctionne par appel à projets examinés et sélectionnés en lien avec les services de coopération et d’action culturelle des ambassades dans les pays de la zone concernée. 16 Dispositif d’aide exceptionnelle destiné aux entreprises particulièrement touchées par la crise née des événements de mai 2024 en Nouvelle-Calédonie.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t136 pages=44 -->
 - **Titre** : Tableau n° 17 : subventions supérieures à 2 M€ accordées en AE en 2025
@@ -1233,7 +1214,6 @@ Les dépenses exécutées en 2025 font apparaître un écart restreint à la LFI
 Les écarts à la LFI s’expliquent notamment par le rattachement de 54 M€ de fonds de concours issus du Fonds social européen (FSE) au profit du Service militaire adapté (SMA), qui se sont ajoutés à un report de fonds de concours de 13 M€ en AE et de 48 M€ en CP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Parallèlement, les dépenses liées aux exonérations de charges sociales s’établissent à 22 M€ en-deçà de l’enveloppe votée en LFI en AE et en CP.
 
@@ -1298,7 +1278,6 @@ En 2023, l’avantage différentiel global, par rapport aux allègements génér
 [^17]: 17 Rapport de l’IGF et de l’IGAS sur l’évaluation des mesures d’exonération de cotisations sociales spécifiques aux outre-mer, novembre 2024.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 L’évaluation économétrique conduite par l’IGAS et l’IGF à partir de la réforme des barèmes de 2019 ne met en évidence aucun effet significatif des exonérations LODEOM sur l’emploi, ni d’effet mesurable sur les niveaux de rémunération, ni sur les indicateurs de rentabilité financière, alors même que les entreprises ultramarines concernées présentent, en moyenne, des taux de marge supérieurs à ceux observés en France hexagonale. Ces résultats interrogent la cohérence d’un dispositif dont l’objectif affiché est le soutien à l’emploi, mais dont les effets observés relèvent principalement d’une logique de compensation durable de surcoûts structurels, sans impact démontré sur la trajectoire productive des entreprises bénéficiaires.
 
@@ -1335,7 +1314,6 @@ L’exercice 2025 se traduit par une divergence entre ambitions stratégiques et
 Le recours aux fonds de concours a contribué significativement au financement des actions du SMA. Toutefois, le niveau élevé de crédits de paiement non consommés et les reports demandés traduisent des décalages persistants entre programmation et exécution, appelant une vigilance accrue sur la capacité d’absorption des crédits. Les fonds de concours sont issus du FSE pour le SMA dans les DOM, du FEDER pour des travaux d’équipements en faveur du SMA dans les DOM et collectivités d’outre-mer ainsi qu’en Nouvelle-Calédonie. Le reliquat non consommé en CP s’élève à 42 M€ et sera demandé en report par la DGOM.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t136 pages=50 -->
 - **Titre** : Tableau n° 19 :  dotation et reports des fonds de concours au profit du SMA (M€)
@@ -1403,7 +1381,6 @@ La mission Outre-mer s’articule autour de quatre objectifs, dont deux concerne
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après PAP
 
@@ -1442,7 +1419,6 @@ Selon le rapport sur l’impact environnemental du budget de l’État annexé a
 Les dépenses fiscales sont quant à elles estimées sans incidence à hauteur de 76 % et défavorables pour 24 % d’entre elles. Est notamment concernée la réduction de l’accise sur l’énergie au département de Mayotte et en Guadeloupe, Guyane, Martinique et à La Réunion, pour un coût chiffré à 1,2 Md€ en 2025. L’exonération de certains produits, matières premières et produits pétroliers en Guadeloupe, en Martinique et à La Réunion est la deuxième dépense fiscale la plus défavorable en termes de montants (115 M€ en 2025).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t189 pages=54 -->
 - **Titre** : Tableau n° 21 :  impact environnemental des dépenses budgétaires et fiscales de la mission (en Md€)
@@ -1505,7 +1481,6 @@ Le montant des dépenses fiscales de la mission outre-mer pour 2025 est estimé 
 Les dépenses fiscales estimées pour le PLF 2025 au tome II Voies et Moyens s’élèvent à 5,5 Md€ contre 5,6 Md€ en 2024. Ce montant représente 1,8 fois les dépenses budgétaires.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 En 2025, les six plus importantes dépenses fiscales ultramarines représentent 80 % de la totalité des dépenses fiscales ultramarines (contre 87 % en 2024). Sur les vingt-neuf dépenses fiscales de la mission, la moitié est constituée de dispositifs d’exonération ou d’abattement fiscal. La mission Outre-mer comprend ving-neuf dispositifs dont vingt-quatre concernent le programme 123 et cinq le programme 138.
 
@@ -1544,7 +1519,6 @@ Il convient de souligner qu’un retraitement des dépenses fiscales relatives �
 [^26]: 26 Modification du 5° du 1 de l’article 295 du code général des impôts. 27 Prévu à l’article 44 quaterdecies du code général des impôts.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t136 pages=60 -->
 - **Titre** : Tableau n° 22 :  écarts entre prévisions et réalisations des dépenses fiscales (en M€)
@@ -1610,7 +1584,6 @@ Le nombre de bénéficiaires de ces mesures d’allègement est estimé à envir
 En application des nouvelles dispositions de la loi organique relative aux lois de finances (LOLF), un programme d’évaluation des dépenses fiscales est désormais annexé chaque année au PLF. Le programme d’évaluation pour l’année 2025 ne comporte pas de volet consacré aux dépenses fiscales relevant de la mission Outre-mer.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Évaluation du régime d’aide fiscal à l’investissement productif en outre-mer (RAFIP)28
 
@@ -1655,7 +1628,6 @@ Ladom intervient sur deux champs des politiques publiques par l’intermédiaire
 [^29]: 29 Cour des comptes (2022), Contrôle de suivi des recommandations sur l’agence de l’outremer pour la mobilité (non publié).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Le comité interministériel des outre-mer (CIOM) du 18 juillet 2023 a acté un certain nombre de mesures touchant à la politique de continuité territoriale, dont la revalorisation des plafonds de ressources des aides à la mobilité, ainsi que plusieurs mesures intéressant directement les étudiants : le passage du taux d’aide à 100 % pour tous les étudiants éligibles, l’ajout d’un aller-retour supplémentaire la première année d’études, ou encore la hausse de l’âge limite de 26 à 28 ans. Trois nouvelles aides à la continuité territoriales ont également été créées : le passeport pour le retour, le passeport pour la mobilité des actifs salariés, ainsi que le passeport pour la mobilité des entreprises innovantes. Inscrites dans le code des transports à l’occasion de la loi de finances initiale pour 2024, elles ont finalement été mises en application par voie de décret en 202530, à la suite de consultations auprès des collectivités ultramarines concernées et en interministériel. À date, il n’y a donc pas eu de bénéficiaires pour l’année 2025 et, par conséquent, aucun impact budgétaire.
 
@@ -1699,7 +1671,6 @@ Les moyens consacrés par l’État au fonctionnement et aux interventions de l�
 À ces ressources s’ajoute la subvention versée par le fonds social européen (FSE) dont le montant perçu en 2025 devrait s’élever à 6 M€, en-deçà de la budgétisation initiale et du versement obtenu en 2024 de 12 M€.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t136 pages=66 -->
 - **Titre** : Tableau n° 25 :  évolution des financements de LADOM
@@ -1774,7 +1745,6 @@ Au-delà des mesures d’économie portant sur le fonctionnement de l’agence, 
 Les fonds sans personnalité juridique (FSPJ) sont des véhicules contrôlés par l’État ou d’autres personnes publiques et dont la gestion est confiée à des tiers.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 En décembre 2019, le ministère des outre-mer, par le transfert exceptionnel de 17,5 M€ effectué au profit de l’Agence française de développement (AFD), a de fait créé un FSPJ au sein de la mission Outre-mer baptisé « Fonds 5.0 ». Celui-ci a été reconduit en 2021 sous l’appellation « Fonds outre-mer » (FOM) et doté de crédits issus du plan de relance, à hauteur de 30 M€ en AE avec un objectif d’engagements de 15 M€ en 2021 et 15 M€ en 2022.
 
@@ -1811,7 +1781,6 @@ La Cour formule les recommandations suivantes :
 Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024 ... 72 Annexe n° 2 : la programmation et l’exécution budgétaires de la mission Outre-mer ............... 75 Annexe n° 3 : le plan de relance .................................................................................................. 81 Annexe n° 4 : exécution par action et par titre du programme 138 ............................................. 82 Annexe n° 5 : LADOM ............................................................................................................... 83
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t161 pages=72 -->
 - **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
@@ -1837,7 +1806,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 (dématérialisation, utilisation de la méthode des coûts simplifiés, meilleure coordination des équipes, suivi plus étroit de la part des tutelles). La DB partage cette recommandation particulièrement pertinente dans la mesure où LADOM fait face à de grandes difficultés en matière de perception des fonds et de prévisions de ses recettes, comme cela a encore été le cas en 2025.
 
@@ -1854,7 +1822,6 @@ ANNEXES
 Source : Cour des comptes d’après Chorus
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : décomposition des hypothèses de programmation de la mission outre-mer (en M€ de CP)
 
@@ -1903,7 +1870,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### Graphique n° 16 : évolution mensuelle de la consommation des CP de la mission Outre-mer (en M€)
 
@@ -1957,7 +1923,6 @@ Source : Cour des comptes d’après DGOM. Le GVT négatif est nul en raison du 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t136 pages=80 -->
 - **Titre** : Tableau n° 30 :  dépenses d’investissement prévues et exécutées en 2025
@@ -2006,7 +1971,6 @@ Les montants de la relance ont été totalement engagés, mais leur consommation
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : exécution par action et par titre du programme 138
 

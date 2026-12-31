@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -37,7 +36,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 3 -->
 
 # Mission interministérielle
 
@@ -48,7 +46,6 @@ Programme 140 - Enseignement scolaire public du premier degré Programme 141- En
 ## Programme 143 - Enseignement technique agricole
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 5 -->
 
 # Sommaire
 
@@ -72,7 +69,6 @@ Programme 140 - Enseignement scolaire public du premier degré Programme 141- En
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 7 -->
 
 # Synthèse
 
@@ -91,7 +87,6 @@ La mission représente, au sein de la loi de finances initiale pour 2011, 21,6 %
 [^1]: 1 Il s’agit des établissements du ministère chargé des affaires sociales, des quatre lycées de la défense, des établissements scolaires sous tutelle du ministère de la justice (principalement les écoles de la Légion d’honneur), des 12 lycées de la mer et du réseau des établissements à programmes français à l’étranger, composé de plus de 430 établissements en gestion directe ou conventionnés. 2 Hors mission Remboursements et dégrèvements.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 En outre, 52 626 ETPT correspondant à des emplois permanents contribuant à la mission d’enseignement scolaire, ceux des assistants d’éducation, n’apparaissent pas dans les plafonds d’emploi (ministériels et opérateurs).
 
@@ -106,7 +101,6 @@ La gestion budgétaire continue néanmoins à poser des problèmes, qui, liés �
 − les dépenses ont été contenues au niveau de l’autorisation en LFI. Cela est dû principalement à des économies non reproductibles sur les départs en retraite, à des retards ou à des mauvaises évaluations de dépenses sur la mise en œuvre de dispositifs nouveaux (« masterisation », nouvelles primes de fonction). Dans le même temps, les heures supplémentaires ont continué d’augmenter, traduisant l’inadéquation croissante de l’offre de formation aux moyens humains alloués sur le terrain dans le cadre des procédures actuelles de gestion des personnels. Des réformes pédagogiques ont en effet été mises en œuvre au cours des dernières années par l’octroi d’heures supplémentaires. L’effort de maîtrise des effectifs à programmes scolaires constants et à obligations de service des enseignants inchangées trouve là une limite financière importante.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 9 -->
 
 ##### ___________PRINCIPALES RECOMMANDATIONS ___________
 
@@ -121,7 +115,6 @@ La Cour formule quatre principales recommandations au titre de l’exercice 2011
 -Mettre les emplois d’assistants d’éducation sous plafond ministériel ou créer un plafond spécifique, ce que le nombre d’emplois concernés peut justifier.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 11 -->
 
 # Introduction
 
@@ -138,7 +131,6 @@ On peut les regrouper comme suit :
 [^3]: 3 Au PLF 2011, les crédits relatifs aux internats d’excellence ont été rattachés à la mission Ville et logement, programme 147 – Politique de la ville et grand Paris. 4 Le budget consacré au programme « Internats d’excellence et égalité des chances » doit permettre d’une part d’accroître les capacités d’accueil dans les structures labellisés « internats d’excellence » (200 M€) et d’autre part de favoriser le développement de la culture scientifique et de l’égalité des chances (300 M€). En 2011 l’ANRU a ainsi engagé 25 M€ pour l’ouverture de 13 internats nouveaux et au total en fin d’année des projets représentant environ 300 M€ étaient décidés et actés selon le ministère.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La structure des programmes n’a évolué qu’à la marge dans le PLF 2011 : une sixième action, « Actions partenariales », a été créée sur le programme 230-Vie de l’élève afin d’isoler les crédits versés aux acteurs externes du système éducatif qui contribuent à la mise en œuvre de nombreux dispositifs éducatifs5.
 
@@ -167,7 +159,6 @@ Ce tableau montre le déséquilibre entre les programmes relevant du ministère 
 [^5]: 5 Ces crédits étaient précédemment rattachés à l’action 1 « Vie scolaire et éducation à la responsabilité » du programme 230 et à l’action 1 « pilotage et mise en œuvre des politiques éducatives » du programme 214. Les principaux dispositifs financés sont l’accompagnement éducatif, l’école ouverte, l’expérimentation « Cours le matin, sport et culture l’après-midi », le sport scolaire. Il est à noter que ces dispositifs sont assurés soit par des enseignants, soit par des personnels d’éducation (conseillers principaux d’éducation ou assistants de vie scolaire), soit par des intervenants extérieurs à l’éducation nationale : pourtant, au moins pour l’accompagnement éducatif prévu dans les programmes d’enseignement au lycée ou dans le premier degré, ces actions sont normalement de la responsabilité des enseignants et assurés dans le cadre de leurs obligations réglementaires de service.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 13 -->
 
 <!-- tableau id=p013-t173 pages=13 -->
 |  |
@@ -224,7 +215,6 @@ Deux problèmes majeurs se posent : d’une part, la mission n’est pas vérita
 En effet, ainsi que l’ont relevé à maintes reprises les notes d’exécution budgétaire antérieures, l’absence de responsable désigné pour la mission, l’existence de plafonds d’emplois au seul niveau ministériel et l’absence d’approche commune à l’éducation nationale et au ministère chargé de l’agriculture du projet annuel de performances illustrent les limites du caractère interministériel de la mission. Des efforts de rapprochement ont été faits en 2011, mais sont encore limités (signature d’une convention entre les deux ministères le 8 septembre 2011 pour organiser notamment des réunions régulières entre les échelons déconcentrés, développement de l’utilisation de locaux communs pour des formations dispensées par les deux ministères). Des domaines importants de la gestion, où des gains d’efficience sont possibles, restent pour l’instant exclus de ce rapprochement : ainsi, les concours de recrutement des enseignants restent séparés entre ces deux filières, même pour les matières générales (français et mathématique par exemple). La gestion des remplacements des enseignants absents n’est pas non plus coordonnée sur le terrain, ce qui entraîne une inefficience quand, par exemple, des titulaires sur zone de remplacement sont inemployés dans un rectorat alors que l’enseignement agricole recrute simultanément des contractuels dans la même discipline pour faire face à ses besoins.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En outre, le découpage de la mission ne pose pas uniquement un problème de cohérence entre les organisations administratives. Il présente également de nombreuses imperfections, comme l’a signalé la Cour dans son rapport public de mai 2010 sur l’école face à l’objectif de réussite de tous les élèves et son rapport public de 2011 sur les dix ans de mise en œuvre de la LOLF. Son manque de lisibilité rend très malaisé le pilotage et l’évaluation de la politique éducative, alors même que la présentation des budgets mise en place depuis la LOLF devrait normalement être conçue pour permettre de conduire les politiques publiques en reliant les crédits alloués aux objectifs poursuivis, et en y associant des indicateurs permettant de mesurer les résultats obtenus.
 
@@ -239,7 +229,6 @@ L’existence séparée d’un programme Enseignement agricole n’a d’autre j
 Le ministère de l’éducation nationale estime que le regroupement des programmes budgétaires relatifs à l’enseignement public et à l’enseignement privé compliquerait l’analyse et la comparaison des coûts. Pourtant, en sens inverse, la juxtaposition actuelle de ces programmes ne permet nullement de comparer les coûts de ces deux types d’enseignement, puisque l’enseignement public distingue deux programmes correspondant respectivement au premier et au second degré, alors que ces deux degrés sont agrégés dans un seul programme pour l’enseignement privé. En outre, l’enseignement privé agricole n’est pas inclus dans le programme 139-Enseignement privé rattaché au ministère de l’éducation nationale, mais dans le programme 143-Enseignement agricole qui dépend du ministère de l’agriculture. Enfin, au sein du MEN, les comparaisons entre les deux types d’enseignement ont été longtemps limitées par l’utilisation d’indicateurs globaux, fusionnant les champs public et privé : ainsi, par exemple, la cible fixée pour le taux d’accès au baccalauréat en 2010 est de 65 %, sans que les contributions respectives du privé et du public soient définies. Une évolution récente a toutefois permis en 2010 qu’à l’occasion de la publication du rapport annuel de performances pour 2009 et du projet annuel de performances pour 2011, quatre indicateurs soient renseignés spécifiquement pour l’enseignement privé 6 . Dans le PAP 2012 le total atteint onze indicateurs sur vingt-cinq renseignés spécifiquement. En revanche, les indicateurs de l’enseignement agricole ne permettent pas encore des comparaisons entre enseignement public et enseignement privé : trois d’entre eux ne distinguent pas les résultats du public et du privé, et trois autres ne sont calculés que pour l’enseignement public.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 15 -->
 
 Le programme 230-Vie de l’élève  a été créé en 2005 à la demande du Parlement pour diminuer le poids du programme 141-Enseignement du second degré public. Ces deux programmes sont donc séparés, alors qu’ils abondent tous deux les moyens des établissements publics locaux d’enseignement (EPLE), qu’il s’agisse des collèges ou des lycées.
 
@@ -250,7 +239,6 @@ L’architecture retenue pour le découpage des programmes de la MIES ne facilit
 [^6]: 6 Il s’agit des indicateurs relatifs à la maîtrise des compétences du socle commun en fin de CE1 et en partie en fin de 3ème , à la proportion d’élèves issus de PCS défavorisées parmi les élèves de classes préparatoires aux grandes écoles (CPGE) et à la proportion d’élèves venant du privé et entrant en 6ème avec au moins un an de retard.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par ailleurs, au regard de la finalité du programme 143, son périmètre devrait être adapté grâce à un déversement a posteriori7 sur le programme 142 des coûts de l'enseignement supérieur court dont les enseignements sont délivrés dans les lycées, à l’image de ce qui se fait déjà au ministère de l’éducation nationale. A minima, les crédits alloués à ces enseignements devraient être identifiés dans le PAP ou le RAP8.
 
@@ -265,7 +253,6 @@ En attendant ces éventuelles modifications qui auraient des effets tant sur la 
 [^8]: 8 Comme le fait le programme 141 dans une action "enseignement post-baccalauréat dans les lycées" 9 L’agence nationale de rénovation urbaine a conclu une convention avec l’Etat le 20 octobre 2010 qui lui impose des obligations d’information (article 6.1) et le comité de pilotage et de suivi est présidé par le ministre chargé de l’éducation nationale.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 17 -->
 
 Recommandation n°1 : Mettre en cohérence les programmes de la mission avec les objectifs de la politique éducative, et notamment introduire un programme « socle commun ».
 
@@ -297,7 +284,6 @@ Recommandation n°3 : Organiser à moyen terme, comme cela est fait pour l'ensei
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t182 pages=18 -->
 | Programmes | + | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits ouverts (a) | Crédits de paiement (CP) en M€ › Dépenses nettes (b) |
@@ -333,7 +319,6 @@ Alors que la gestion 2010 avait nécessité l’ouverture de crédits de titre 2
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 19 -->
 
 <!-- tableau id=p019-t173 pages=19 -->
 | Programmes | + | Crédits de paiement (CP) en M€ › Exécution 2010 | Crédits de paiement (CP) en M€ › Exécution 2011 | Crédits de paiement (CP) en M€ › Evolution |
@@ -368,7 +353,6 @@ de l’éducation nationale
 Alors que l’article 5 du décret du 27 janvier 2005 relatif au contrôle financier au sein des administrations de l’Etat prévoit que la programmation budgétaire initiale (PBI) doit être visée par le contrôle budgétaire et comptable ministériel (CBCM) au plus tard un mois avant le début de l’exercice concerné, la PBI a été transmise au CBCM le 24 décembre 2010.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Cette PBI a fait l’objet d’un refus de visa de la part du contrôleur financier du ministère de l’éducation nationale, principalement au motif que tout ou partie des suppressions d’emplois par programme prévues pour 2011 (en ETPT et masse salariale) n’avaient pas été réparties par BOP.
 
@@ -389,7 +373,6 @@ Jusqu’en 2010, seule la budgétisation, sur le programme 214-Soutien de la pol
 [^10]: 10 Tableau page 13 du dossier « Examen de la programmation budgétaire initiale, des budgets opérationnels de programmes et des documents prévisionnels de gestion » remis par le CBCM le 4 novembre 2011.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 21 -->
 
 Pour la première fois, au PLF 2011, cette règle a également été appliquée, à juste titre, à la budgétisation des dépenses effectuées au titre des baux pluriannuels des services centraux et déconcentrés du ministère. Un ajustement de la dotation en AE a été inscrit en 2011 à hauteur de 53 M€, représentant le renouvellement prévisible de 285 baux. Toutefois, les baux en cours, qui sont restés budgétés en AE=CP, devront faire l’objet d’un ajustement du plafond d’AE au fur et à mesure de leur renouvellement11. En revanche, l’obligation de mobiliser dès la signature d’un bail la totalité des AE correspondant à sa durée ferme constitue une difficulté en termes de soutenabilité du programme lors d’opérations de relogement à réaliser rapidement.
 
@@ -400,7 +383,6 @@ En ce qui concerne le programme 143-Enseignement technique agricole, du fait de 
 [^11]: 11 Le besoin a bien été pris en compte dans le plafond d’AE pour 2012 12 Circulaire du Premier ministre du 18 janvier 2010 relative aux relations entre les pouvoirs publics et les associations : conventions d'objectifs et simplification des démarches relatives aux procédures d'agrément.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 3 - Les ajustements à la programmation et les mouvements de crédits
 
@@ -423,7 +405,6 @@ Le décret de transfert n° 2011-1897 du 19 décembre 2011 constitue le principa
 Par ailleurs, des virements (décret n° 2011-1858 du 10 décembre 2011) destinés à redéployer les crédits de dépenses de personnel entre les 13 Les reports s’élèvent à 57,1 M€ en AE sur le programme 143-Enseignement technique agricole pour couvrir les incertitudes liées aux difficultés de comptabilisation des AE gérée en année scolaire.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 23 -->
 
 programmes de la mission, afin d’assurer la paie de décembre, ont annulé respectivement 52,4 M€ et 22,6 M€ sur les programmes 141-Enseignement scolaire public du second degré et 230–Vie de l’élève et ont permis l’ouverture de 20 M€ et 55 M€ sur les programmes 214-Soutien de la politique de l’éducation nationale et 140-Enseignement public du premier degré.
 
@@ -476,7 +457,6 @@ L’analyse des dépenses de 2011 est réalisée infra.
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: 25 -->
 
 ### C - LES DEPENSES DE L’EXERCICE
 
@@ -493,7 +473,6 @@ Ce chiffre se justifie essentiellement par les dépenses imputées aux programme
 [^15]: 15 Décret n° 2011-796 du 30 juin 2011 relatif à la suppression du traitement continué dans les régimes de pension des fonctionnaires, des militaires et des ouvriers des établissements industriels de l’Etat. Le traitement continué permettait le paiement du traitement jusqu’à la fin du mois de mise à la retraite. 16 Il s’agit d’une indemnité versée aux préfets des études et aux référents culture en particulier dans le réseau ECLAIR (BO n° 2 du 13 janvier 2011).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 − un dépassement de l’enveloppe inscrite en LFI au programme 141-enseignement scolaire public du second degré pour les heures supplémentaires (62,2 M€). Il est à noter qu’un financement de ces heures avait été supprimé par l’amendement parlementaire II-13917, qui a posteriori apparaît infondé. D’ailleurs leur augmentation a été consolidée dans la loi de finances pour 2012 pour un montant de 43 M€. Au total, les dépenses relatives aux heures supplémentaires ont progressé de 2,8 %.
 
@@ -506,7 +485,6 @@ De même, il permet de lancer de nouveaux dispositifs éducatifs sans créer de 
 [^17]: 17 L’amendement II-39 a affecté 20 M€ inscrits au programme 141-Enseignement scolaire du second degré pour financer les heures supplémentaires prévues par le budget 2011 au financement des emplois de vie scolaire des premier et second degrés. L’exposé de l’amendement précise que : « Cet amendement supprime les crédits destinés aux heures supplémentaires prévus dans le cadre de la loi du 21 août 2007 (TEPA) dans l’enseignement scolaire du second degré et permet de les réaffecter aux missions réalisées par les EVS (action n°1 : vie scolaire et éducation à la responsabilité du programme n°230 : vie de l’élève). Ces crédits sont en effet trop importants eu égard aux missions et fonctionnement des établissements) ». 18 Il est constaté également sur le programme 143 (les dépenses relatives à ce poste dans le secteur public ont progressé de 19 % entre 2008 et 2011).
 
 <!-- p. 27 -->
-<!-- entete-page: 27 -->
 
 Ce recours aux heures supplémentaires permet en partie d’afficher des réductions d’effectifs en en limitant l’impact à court terme sur le terrain. Il pèse en revanche évidemment sur la dépense totale. Il est aussi un révélateur de l’inadéquation entre l’offre de formation prévue et la réalité des moyens disponibles, compte tenu du mode de gestion actuel des enseignants.
 
@@ -527,7 +505,6 @@ L’ensemble des mesures catégorielles envisagées au titre de 2011 a bien ét�
 Le montant des crédits ouverts par la loi de finances 2011 au titre de la contribution au CAS pensions s’élevait à 16 069 M€, tandis que le total des dépenses a été de 15 945 M€, soit une sous-consommation de 124 M€ (0,78 % des crédits ouverts). Le ministère explique cette économie par les effets de la loi du 10 novembre 2010 portant réforme des retraites (à hauteur de 53,9 M€ au titre de la suppression du traitement 19 Lettre du CBCM du 8 avril 2011 continué et de 32,1 M€ au titre du départ anticipé des mères de trois enfants) et par la résorption des surnombres dans le 1er degré (pour 39 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Sur les 124 M€ non consommés, 58 M€ ont été reversés au compte d’affectation spéciale « Pensions » par le décret n°2011-1897 du 19 décembre 2011.
 
@@ -552,7 +529,6 @@ En LFI 2011, les crédits mis en place à ce titre devaient permettre de finance
 [^20]: 20 Projet annuel de performance de la mission Enseignement scolaire pour 2011, page 204. 21 Les catégories concernées sont les assistants d’éducation (AED), qui ont remplacé les maîtres d’internat surveillants d’externat (MI-SE), las auxiliaires de vie scolaire collectifs (AVSCO), les assistants pédagogiques (ASP) et les emplois de vie scolaire (EVS).
 
 <!-- p. 29 -->
-<!-- entete-page: 29 -->
 
 Les dépenses relatives à ce titre se sont élevées en 2011 à 1,28 Md€ pour le MENJVA et à 26,74 M€ pour l’enseignement technique agricole. Il faut noter qu’en affichage le programme 143 fait apparaître une rémunération moyenne pour les assistants d’éducation inférieure à celle des programmes gérés par le MENJVA : il s’agit d’un mode de présentation qui permet de comptabiliser plus de personnels payés alors que dans les faits ils sont moins nombreux mais payés conformément aux textes en vigueur.
 
@@ -569,7 +545,6 @@ Dans sa réponse, le ministère chargé de l’éducation nationale indique que 
 [^22]: 22 Les durées de travail des assistants d’éducation n’étant pas homogènes, la DGESCO conduit une enquête auprès des académies pour évaluer les ETPT correspondant aux contrats. Le chiffre donné en ETPT ne peut donc être tenu pour totalement fiable.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Or la nature permanente ou non d’un emploi ne résulte pas seulement de sa durée mais aussi de la nature du besoin auquel il répond, conformément à la jurisprudence du Conseil d’Etat23. D’ailleurs, ainsi que le précise le guide général sur les dépenses du personnel diffusé par la direction du Budget, le critère de pérennité des emplois n’est pas utilisé dans le calcul du plafond d’emplois des ministères. Celui-ci couvre aussi bien les titulaires que les non-titulaires, y compris occasionnels et saisonniers. L’autorisation parlementaire doit en effet couvrir la totalité des moyens humains rémunérés concourant à la mise en œuvre des politiques de l’Etat : tel était l’objectif majeur du décompte en ETPT, beaucoup plus précis que le décompte en « emplois » en vigueur sous l’empire de l’ordonnance de 1959.
 
@@ -584,7 +559,6 @@ Il convient donc que ces emplois figurent sous l’un des deux plafonds d’empl
 [^23]: 23 Cf. l’arrêt N° 314722 du Conseil d'État du 14 octobre 2009 qui indique notamment : « Considérant, toutefois, que l'existence, ou l'absence, du caractère permanent d'un emploi doit s'apprécier au regard de la nature du besoin auquel répond cet emploi et ne saurait résulter de la seule durée pendant laquelle il est occupé ». 24 Le statut de MI-SE s’est éteint pour l’essentiel en 2009 à l’exception de 305 MI-SE maintenus dans les collectivités d’outre-mer.
 
 <!-- p. 31 -->
-<!-- entete-page: 31 -->
 
 L’article 7 de la LOLF limite le plafond d’emplois à ceux rémunérés sur le titre 225. En sens inverse, si les emplois ne sont pas rémunérés depuis le titre 2, le ministère est dispensé formellement de les décompter sous son plafond. Le fait de ne pas rémunérer des emplois permanents directement depuis le titre 2 mais via des subventions accordées à des structures sous contrôle de l’Etat constitue en quelque sorte un « point de fuite ».
 
@@ -601,7 +575,6 @@ Pourtant si l’on considère les autres critères permettant de caractériser u
 -ils contribuent à la mise en œuvre d’une mission de service public dont la politique est définie par l’État ; les programmes, les 25 Article 7, point III : « « A l'exception des crédits de la dotation prévue au 2° du I, les crédits ouverts sur le titre des dépenses de personnel sont assortis de plafonds d'autorisation des emplois rémunérés par l'Etat. Ces plafonds sont spécialisés par ministère. » 26 L’article 51-5°-f) de la loi organique relative aux lois de finances (LOLF) modifiée par la loi organique du 12 juillet 2005 a prévu une nouvelle annexe (l’annexe « jaune « Opérateurs  de l’Etat» au projet de la loi de finances présentant de manière indicative « les emplois rémunérés par les organismes bénéficiaires d’une subvention pour charges de service public […] et la justification des variations par rapport à la situation existante ». Cette information est insérée dans le volet « opérateurs » des projets annuels de performances (PAP) depuis la loi de finances pour 2006.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 horaires d’enseignement, le temps de travail, l’offre de formation à l’intérieur de l’établissement (filières et options d’enseignement) relèvent de programmes nationaux définis par le MENJVA et de décisions prises par les académies au moment de la répartition des dotations globales horaires des établissements ;
 
@@ -622,7 +595,6 @@ En l’espèce, si les plafonds d’emplois ont vocation à encadrer fidèlement
 [^27]: 27 Le chef d’établissement est chargé notamment de recruter les assistants d’éducation.
 
 <!-- p. 33 -->
-<!-- entete-page: 33 -->
 
 #### 2 - La mise en réserve des crédits
 
@@ -668,7 +640,6 @@ La réserve de précaution a été complétée par un gel de crédits au titre d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: 35 -->
 
 La totalité de la réserve du titre 2 a été restituée en décembre pour assurer le paiement des rémunérations.
 
@@ -697,7 +668,6 @@ Les mouvements de fongibilité effectués sur les programmes 140 et 139, au titr
 [^30]: 30 Note n°2BPSS-07-2336 du 31 août 2007 relative à la mise en œuvre de la fongibilité asymétrique pour la gestion 2007
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En revanche, les mesures de fongibilité observées depuis plusieurs années (20 M€ et 2,28 M€ sur le programme 230 et 23,4 M€ sur le programme 143 en 2011) et destinées à la rémunération des contrats aidés et des auxiliaires de vie scolaire, ne se justifient pas, comme on l’a vu supra.
 
@@ -721,7 +691,6 @@ En revanche, les mesures de fongibilité observées depuis plusieurs années (20
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: 37 -->
 
 ### B - LA GESTION DES EMPLOIS
 
@@ -754,7 +723,6 @@ L’intégration de ces 20 359 ETPT se décompose en :
 effectués par les étudiants qui se destinent aux métiers de 31 Soit 1 825 ETPT pour le programme 140-Enseignement scolaire public du premier degré, 2 2965 ETPT pour le programme 141-Enseignement scolaire public du second degré, 958 ETPT pour le programme 139-Enseignement privé du premier et du second degrés, 83 ETPT pour le programme 230-Vie de l’élève.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 l’enseignement. Ces stages avaient fait l’objet d’une budgétisation en LFI 2010 mais n’avaient pas été pris en compte dans le plafond d’emplois ;
 
@@ -798,7 +766,6 @@ Pour pouvoir mesurer l’évolution du plafond d’emplois entre 2010 et 2011, i
 [^32]: 32 Le décret n° 89-497 du 12 juillet 1989 autorise le recrutement par les chefs d’établissement de personnels vacataires pour une durée maximale de 200 heures.
 
 <!-- p. 39 -->
-<!-- entete-page: 39 -->
 
 #### 2 - Le respect du schéma d’emplois
 
@@ -832,7 +799,6 @@ Le taux de non remplacement d’un départ en retraite sur deux a été respect�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t173 pages=40 -->
 | Ecart au schéma d'emplois | Entrées prévues | Sorties prévues | Dont départs en retraite | Schéma d'emplois |
@@ -878,7 +844,6 @@ En première analyse, le ministère explique cette sous-consommation par :
 − l’impact de la loi portant réforme des retraites qui a généré une économie supplémentaire de 3 079 ETPT. Ce chiffre se décompose en une économie de 1 930 ETPT liés à la suppression du traitement continué, une économie de 2 936 ETPT liée à l’augmentation du nombre de départs en retraite des mères de trois enfants et à l’inverse par des départs moindres que prévu sur les autres motifs de départs en retraite pour 1 787 ETPT ;
 
 <!-- p. 41 -->
-<!-- entete-page: 41 -->
 
 − une économie sur la résorption des surnombres apparus à la rentrée scolaire pour 1 400 ETPT. Alors que le plafond d’emplois du programme141 – Enseignement public du second degré a été corrigé de + 5 600 ETPT, les surnombres constatés se sont élevés à 4 200 ETPT.
 
@@ -912,15 +877,12 @@ Les six programmes de la MIES comportent en 2011 un total de 23 objectifs auxque
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- p. 41 -->
-<!-- entete-page: 41 -->
 
 [^33]: 33 Ont été supprimé en 2011 notamment les indicateurs suivants : taux d’élèves en allemand et prise en charge de l’enseignement des langues étrangères par un maitre du premier degré (programme 140), taux d’élèves en allemand (programme 141), taux d’élèves en allemand (programme 139, indicateur repris deux fois), dispersion académique des emplois du programme 214 par rapport à la moyenne nationale (programme 214) ; sous indicateur relatif à la proportion d’élèves maitrisant en fin de troisième les compétences du socle commun : suppression du total « socle commun » car la maitrise du socle est attendue en fin de scolarité obligatoire et non en fin de troisième.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Source : PAP 2010 et 2011
 
@@ -935,7 +897,6 @@ S’il est sans doute indispensable de disposer de nombreux indicateurs, enquêt
 [^34]: 34 Ont été supprimé en 2011 notamment les indicateurs suivants : taux d’élèves en allemand et prise en charge de l’enseignement des langues étrangères par un maitre du premier degré (programme 140), taux d’élèves en allemand (programme 141), taux d’élèves en allemand (programme 139, indicateur repris deux fois), dispersion académique des emplois du programme 214 par rapport à la moyenne nationale (programme 214) ; sous-indicateur relatif à la proportion d’élèves maitrisant en fin de troisième les compétences du socle commun : suppression du total « socle commun », car la maitrise du socle est attendue en fin de scolarité obligatoire et non en fin de troisième. 35 Il y avait 103 indicateurs pour le même nombre d’objectifs en 2007.
 
 <!-- p. 43 -->
-<!-- entete-page: 43 -->
 
 b) Les indicateurs des programmes
 
@@ -967,7 +928,6 @@ Ainsi les cibles de certains objectifs ont été baissées entre 2009 et 2011, l
 De même, certains indicateurs ne prennent en compte qu’une part limitée de la réalité qu’ils décrivent : ainsi pour le programme 141-Enseignement scolaire public du second degré l’indicateur relatif au taux de remplacement ne reflète que les suppléances et remplacements réalisés après une durée de carence de 15 jours, les absences de moins de quinze jours devant normalement être prises en charge au sein de l’établissement scolaire par des enseignants volontaires. Or ces absences 36 Objectif 3 : contribuer à l’amélioration de la qualité de vie des élèves en général et des élèves à besoins éducatifs particuliers.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 de moins de quinze jours sont remplacées de manière très inégale selon les lieux, et le nombre d’heures de cours perdues peut être très élevé. L’indicateur minore de fait la situation vécue sur le terrain.
 
@@ -990,7 +950,6 @@ Le PAP 2011, tout comme le PAP 2012, recense les trois objectifs les plus repré
 [^37]: 37 Par exemple, les écarts de taux d’encadrement entre les réseaux « ambition réussite » et de « réussite scolaire » et les secteurs hors éducation prioritaire, la proportion des personnels en collège qui enseignent au moins deux matières, la part des surnombres disciplinaires, ou le nombre de postes non pourvus à la rentrée scolaire.
 
 <!-- p. 45 -->
-<!-- entete-page: 45 -->
 
 − « Conduire tous les élèves à la maîtrise des compétences de base
 
@@ -1017,7 +976,6 @@ Si les deux ministères appliquent formellement la LOLF, la réalité de leur fo
 D’une part, le responsable du programme 143-Enseignement technique agricole dispose d’une marge de manœuvre faible lors des phases de programmation. En effet, la quasi-totalité des dépenses (en particulier le financement des établissements d’enseignement) voient leur niveau fixé par décret ou par contrats entre l’Etat et les établissements. Les facteurs déterminant une grande partie des dispositifs ne dépendent que peu du ministère (nombre d’élèves à la rentrée, quantité d’accident du travail, nombre de remplacements nécessaires, programmes scolaires, heures d’enseignement obligatoires, etc.). En outre, les services déconcentrés ont des difficultés à intégrer les contraintes liées à l’évolution de la carte des formations dans le cadre des négociations avec l’enseignement privé. C’est d’ailleurs le cas également pour le secteur privé relevant du ministère chargé de l’éducation nationale.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 D’autre part, l’allocation des moyens au sein du MENJVA ne prend pas en compte les objectifs des politiques publiques38 ni a fortiori les résultats obtenus par rapport à ces objectifs : elle reste fondée essentiellement, d’une part, sur le nombre d’élèves présents dans une structure (académie, département ou établissement scolaire), sans prise en compte des besoins d’enseignement nécessairement différents de ces élèves, d’autre part, sur la structure historique des établissements, qui avantage les zones rurales par rapport aux zones urbaines défavorisées. Les moyens ne sont reliés ni à la réussite ni aux difficultés des élèves.
 
@@ -1032,7 +990,6 @@ Le dialogue de gestion s’enrichit certes d’année en année entre les direct
 [^38]: 38 Les poids respectifs du premier degré du collège et du lycée ne reflètent pas un des axes majeurs de l’éducation nationale depuis huit ans, celui de la mise en œuvre du socle commun de connaissances et de compétences.
 
 <!-- p. 47 -->
-<!-- entete-page: 47 -->
 
 Recommandation n°7 : Améliorer la prise en compte des contraintes liées à l’adaptation de la carte régionale des formations dans les négociations annuelles avec les fédérations représentant les établissements d’enseignement privé.
 
@@ -1067,15 +1024,12 @@ Le plafond fixé pour l’exercice 2011 a été revu à la baisse dans le cadre 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- p. 47 -->
-<!-- entete-page: 47 -->
 
 [^39]: 39 Loi n°2009-135 du 9 février 2009 de programmation des finances publiques pour les années 2009 à 2012 40 Les taux de CAS retenus pour la LPFP pour la période de 2009 à 2012 étaient de 60,76 %, 66,33 %, 71,25 %, ils ont été ramenés à 60,46 %, 65,86 % et 65,72 % en LFI. 41 L’article 16 de la loi n°2010-1645 du 28 décembre 2010 a abrogé l’article 6 de la loi n° 2009-135 qui fixait pour chacune des missions du budget général un plafond de crédits en AE et en CP pour les années 2009-2011.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t303 pages=48 -->
 | Mission "Enseignement scolaire" › En Md€ | Crédits de paiement (CP) › 2009 | Crédits de paiement (CP) › 2010 | Crédits de paiement (CP) › 2011 |
@@ -1094,7 +1048,6 @@ Si la mission a terminé l’exécution du budget triennal en excédent, cela es
 Les dépenses hors CAS pensions ont pour leur part été supérieures à la prévision initiale de près de 1,6 Md€. Selon le ministère de l’éducation, une part significative de ce dépassement (de l’ordre de 320 M€ par an sur la période) est due au non financement dès la LFI 2009 de la hausse de la valeur du point fonction publique intervenue en 2008. Ce dépassement illustre aussi les risques pesant sur la soutenabilité à moyen terme des dépenses de personnel de la mission, à poids des programmes scolaires et règles de gestion des enseignants inchangés (cf. supra).
 
 <!-- p. 49 -->
-<!-- entete-page: 49 -->
 
 ### B - LES DEPENSES FISCALES ET LEUR
 
@@ -1125,7 +1078,6 @@ Seules deux dépenses fiscales sont rattachées aux programmes 141-Enseignement 
 Sur les cinq mesures rattachées à titre principal ou subsidiaire, quatre bénéficient aux ménages par le biais de l’exonération des frais de scolarité, indemnités ou salaires perçus par les élèves ; une cinquième mesure bénéficie aux entreprises (application d’un taux de TVA réduit pour les fournisseurs des cantines scolaires).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Il faut noter que la direction de la législation fiscale est très critique sur l’exonération des indemnités de stage en entreprise versées aux élèves et étudiants car il s’agit d’une mesure ancienne, avec des effets de seuil tenant à la condition de durée maximale des stages (trois mois), présentant des difficultés d’application lorsque le stage n’est pas continu et sans plafonnement du montant de l’exonération, ce qui fait qu’un stage de quatre mois faiblement rémunéré peut être imposable alors qu’un stage de trois mois très bien rémunéré ne l’est pas.
 
@@ -1144,7 +1096,6 @@ En ce qui concerne les autres principales dépenses d’intervention de la MIES,
 [^42]: 42 Le gain financier total pour les enseignants est estimé par le MENJVA à 319 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: 51 -->
 
 Les dépenses hors dispositif de guichet ne représentant que 16 % des dépenses d’intervention (soit 476,6 M€), les marges de manœuvre sont réduites et les économies dégagées forcément modestes. On notera que des économies ont été réalisées en gestion à hauteur de 9,24 M€, principalement sur les subventions versées aux EPLE au titre des crédits pédagogiques et aux associations qui participent aux politiques éducatives. Ces économies portent donc sur des actions éducatives venant en accompagnement des programmes nationaux.
 
@@ -1175,7 +1126,6 @@ En LFI 2011, six opérateurs étaient rattachés au programme 214-Soutien de la 
 Néanmoins, comme l’INRP a été dissous par un décret du 28 décembre 2010 et que l’essentiel de ses activités a été repris par l'Ecole normale supérieure de Lyon, le décret n°2011-409 du
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 15 avril 2011 a transféré au programme 150 –Formations supérieures et recherche universitaire les crédits afférents à l’INRP, le musée national de l’éducation est seul resté au sein de la mission Enseignement scolaire  et a été rattaché au centre national de documentation pédagogique.
 
@@ -1198,7 +1148,6 @@ Au vu des réponses du ministère, le suivi de la performance des opérateurs s�
 [^43]: 43 Les données fournies concernent les principaux opérateurs dont les dépenses représentent 70,8 % du total des dépenses décaissables. Elles excluent les centres régionaux de documentation (CRDP) pour lesquelles les données ne sont pas encore connues. 44 Lettre en date du 1er décembre 2011.
 
 <!-- p. 53 -->
-<!-- entete-page: 53 -->
 
 En outre, il est à noter qu’aucune démarche formalisée de contrôle interne n’est mise en œuvre au sein des opérateurs46.
 
@@ -1225,7 +1174,6 @@ La Cour formule huit recommandations au titre de l’exercice 2011.
 [^45]: 45 Lettre en date du 21 novembre 2011. 46 Cf. audition du secrétaire général et du directeur des affaires financières du MENJVA devant la Troisième chambre de la Cour des comptes le 15 février 2012.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Recommandation n°1 : mettre en cohérence les programmes de la mission avec les objectifs de la politique éducative, et notamment introduire un programme « socle commun ».
 

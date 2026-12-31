@@ -2,7 +2,6 @@
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p016-t193"}
 {"controle": "en-tete-repete", "tableau": "p042-t216"}
-{"controle": "folio-en-entete", "page": 2}
 {"controle": "montant-en-double", "tableau": "p016-t193"}
 {"controle": "plusieurs-montants", "tableau": "p016-t193"}
 {"controle": "saut-niveau-titre", "page": 10}

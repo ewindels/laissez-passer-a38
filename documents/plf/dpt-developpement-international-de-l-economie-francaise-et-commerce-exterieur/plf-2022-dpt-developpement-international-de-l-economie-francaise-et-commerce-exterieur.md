@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -74,7 +73,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Développement international de l'économie française et commerce extérieur
 
@@ -83,7 +81,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## DÉVELOPPEMENT INTERNATIONAL DE L'ÉCONOMIE FRANÇAISE ET COMMERCE EXTÉRIEUR
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement international de l'économie française et commerce extérieur DPT LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -104,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 9 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -127,7 +123,6 @@ Trois priorités ont plus particulièrement été assignées à la politique tra
 L’année 2021 est marquée par la poursuite de la crise sanitaire. Malgré un contexte encore incertain et instable pour les exportateurs français, le volet export du plan France Relance, doté de 247 millions d’euros, a permis tout au long de l’année d’accompagner et d’amplifier la reprise de l’export. Ainsi, au premier semestre 2021, les exportations de biens s’inscrivent en hausse de +18,4 % par rapport au 1er semestre 2020 et de +6,7 % par rapport au 2ème semestre 2020. Les exportations retrouvent progressivement leur niveau d’avant-crise, même si le commerce extérieur de la France est particulièrement exposé à des secteurs très pénalisés par la crise de la Covid (aéronautique et tourisme notamment). En juin 2021, les exportations de biens s’établissaient ainsi à 98 % de leur montant moyen de 2019. S’agissant des services, la reprise des échanges reste affectée par le prolongement des restrictions sur les voyages internationaux. Au premier semestre 2021, les exportations de services se sont ainsi élevées à 116,7 Md€, soit 11,8 % de moins qu’au premier semestre 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Par ailleurs, la crise n’a pas altéré le tissu d’entreprises exportatrices, puisque leur nombre reste orienté à la hausse à près de 132 000 exportateurs au 1er trimestre 2021 (données Douanes), après 125 000 en 2018 et 128 000 en 2019 et 2020. La Team France Export a ainsi témoigné de son utilité et efficacité pour accompagner les entreprises vers la sortie de crise, en lien également avec l’ensemble de l’écosystème export réuni à plusieurs occasions au sein du Conseil stratégique de l’export et des comités stratégiques de filières.
 
@@ -144,7 +139,6 @@ L’adaptation des instruments publics de soutien financier à l’export a ét�
 Le 31 mars 2020, le gouvernement a annoncé un plan de soutien exceptionnel aux entreprises françaises exportatrices axé autour d’un ajustement des outils de soutien financier de Bpifrance Assurance Export et d’un renforcement de l’accompagnement par la Team France Export. Sur le plan financier, il s’est décliné autour de trois objectifs : (i) renforcer le dispositif de cautions et de préfinancements export (taux de garantie des cautions et des crédits de préfinancements rehaussé jusqu’à 90% , seuils d’éligibilité à la garantie maximale relevé de 150  M€ de CA à 1,5 Mds€ de CA , durée de validité portée de 4 à 6 mois) ; (ii) étendre d’un an la période de prospection couverte par les assurances-prospection (AP) ; (iii) élargir le dispositif Cap Francexport de réassurance des crédits export de court-terme (ouverture du dispositif ligne à ligne Cap Francexport et Cap Francexport +)  à tous les pays à l’exception des pays fermés au titre de la politique de financement export 2020, et garanties disponibles relevées à 5 Mds€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 11 -->
 
 En juin 2020, le Gouvernement a annoncé un plan de soutien au secteur aérien, fortement touché par la crise sanitaire. Afin de limiter le risque de défaut à court terme des compagnies aériennes et des loueurs opérationnels, la mise en place d’un moratoire a permis le report d’un an (jusqu’à avril 2021) du remboursement en principal des crédits, sans allongement de la maturité du crédit et les intérêts restant à payer. Par ailleurs, les agences de crédit-export ont contribué à stimuler la demande et à protéger les carnets de commandes des constructeurs comme Airbus et ATR, et in fine l’emploi de leurs salariés et sous-traitants, en continuant à accorder des garanties. Une approche commune a notamment été développée par les principales agences de crédit à l’exportation (ACE) européennes impliquées dans le secteur aérien (Euler Hermes, UKEF, SACE et Bpifrance AE) afin d’assouplir les modalités de paiement et en particulier d’accorder un moratoire de 12 mois de remboursement en principal pour les nouveaux achats d’avions livrés avant octobre 2021.
 
@@ -163,7 +157,6 @@ Les mesures introduites en mars et en juillet 2020 ont quant à elles été pé
 - Le chèque-relance export, qui prend en charge la moitié des dépenses (dans la limite d’un plafond) liées à la participation à un salon international, une opération collective ou à une prestation de prospection individuelle. Au 30 août 2021, 5 686 chèques relance export avaient été délivrés pour un montant d’aides s’élevant à 9 650 000 €. 95% des chèques ont bénéficié à des PME/ETI. 25% des prestations choisies par les entreprises sont délivrés par l’un des organismes publics ou privés agrées (480 opérateurs sont agréés). Trois régions (AURA, IDF, et PACA), concentrent 45% des aides. Le chèque relance export a été prolongé jusqu’au 30 juin 2022 dans la limite des crédits disponibles et pourra financer aussi des formations courtes à l’export des chefs d’entreprises ou des traductions de documents ou site en lien avec une opération de projection à compter d’octobre 2021 (annonce lors du Conseil Stratégique de l’Export du 1er septembre 2021) ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 - Le chèque-relance VIE (cf. ci-après).
 
@@ -184,7 +177,6 @@ Par ailleurs, depuis le début de la crise sanitaire, le Gouvernement porte une 
 L’ensemble des services mobilisés en France et à l’international poursuivent leurs efforts en matière de soutien aux dossiers de diplomatie économique, contrats et filières : mécanisme de suivi interministériel des grands contrats, lancement de la plateforme interministérielle de suivi des dossiers prioritaires, travail réalisé par les 5 Fédérateurs des secteurs prioritaires à l’export (agricole et agroalimentaire, énergies renouvelables, industries créatives et culturelles, santé, ville durable), renforcement des feuilles de route internationale des conseils stratégiques de filières liés au Conseil National de l’Industrie, appui aux déplacements internationaux pour motif impérieux dans le cadre de projets économiques majeurs, soutien aux communautés françaises de la Tech à l’international.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 13 -->
 
 - Des postes diplomatiques fortement mobilisés pour faire valoir nos intérêts économiques dans le contexte de crise
 
@@ -203,7 +195,6 @@ Par ailleurs, chaque ambassadeur a mis en place, sur instruction du MEAE, une li
 Plusieurs secteurs, considérés comme des secteurs d’excellence de l’économie et des entreprises françaises, demeurent sous-performants à l’export, pour des raisons qui peuvent varier d’un secteur à l’autre : atomisation du secteur en un très grand nombre de petites et très petites entreprises ayant plus de difficultés à se projeter à l’international (agro-alimentaire), intégration verticale insuffisante entre grands groupes très internationalisés et tissu de PME/fournisseurs qui ne les accompagnent pas systématiquement dans leurs projets exports (infrastructures / ville durable), cloisonnement très marqué entre segments de l’offre (santé), difficulté à faire travailler ensemble acteurs publics et privés (santé, ville durable, etc.). Afin de remédier à ces difficultés et favoriser des stratégies d’approche collective des marchés, dont les exemples allemand et italien montrent l’efficacité, des politiques de soutien à ces secteurs prioritaires à l’export (anciennement dénommés familles) ont été mises en place depuis 2013, afin de permettre une plus grande intégration de l’offre française dans ces secteurs. Pour certains de ces secteurs, un « Fédérateur » à l’export a été nommé, afin de renforcer la coordination et l’articulation des actions de promotion de la filière menées par les pouvoirs publics et les acteurs privés. Ces fédérateurs sont aujourd’hui au nombre de cinq : ville durable, santé, agroalimentaire, énergies renouvelables, industries culturelles et créatives.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Leurs actions s’articulent et complètent celles des comités stratégiques de filières (CSF) du Conseil national de l’Industrie (CNI) et du CNI International, installé en juillet 2018. Celui-ci vise à favoriser, au sein de chacune des 18 filières industrielles définies comme stratégiques pour l’économie française par le CNI, la prise en compte effective d’un volet international. Les « feuilles de route à l’international » élaborées par chacun des CSF détaillent les actions à mener pour renforcer l'efficacité des filières à l'international (tant en termes de compétitivité que de mise en place d'offres françaises intégrées).
 
@@ -220,7 +211,6 @@ Après une première étape réussie, qui a permis de positionner la France sur 
 En appui aux initiatives des entrepreneurs de ces Communautés French Tech et de l’ensemble des acteurs de l’écosystème tech français, un fonds de soutien, le French Tech Community Fund, a été mis en place en 2019, et renouvelé chaque année. Abondé par l’État à hauteur de 3 M€ par an, ce fonds a pour but de financer, à hauteur de 60 %, des projets portés par les Communautés ou tout autre acteur privé de l’écosystème. Ces projets doivent présenter un impact important et structurant pour les Communautés et les entreprises membres, ou s’insérer dans la stratégie de la French Tech. Peuvent ainsi être financés des organisations d’événements, de présence sur salon, le financement de nouveaux outils, le lancement de plateformes en ligne, etc. En 2020, le French Tech Community Fund a permis de financer 80 projets. Les appels à projets ont à nouveau été lancés en juillet 2021. Les Communautés French Tech et le Community Fund sont des leviers clés du soutien à l’internationalisation des start-ups lauréates des programmes French Tech 120 et Next 40. En complément de ce soutien, sont menées des actions ponctuelles sur sollicitation des entreprises (aide à l’obtention de visas, mise en relation avec les autorités locales, organisation d’événements de visibilité, etc.) ainsi qu’au travers de projets structurels (séminaires Ask MEAE Anything destinés à rapprocher l’écosystème français de la tech et la diplomatie française, etc.).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 15 -->
 
 ## 2. Promotion de l’attractivité du territoire - Faire du Plan de Relance un atout supplémentaire pour promouvoir l’attractivité économique de la France
 
@@ -245,7 +235,6 @@ L’édition 2021 de Choose France le 28 juin est un nouveau succès dans un con
 Près de 400 entretiens bilatéraux se sont tenus entre le Président de la République, les membres du Gouvernement et les dirigeants d’entreprises étrangères et françaises pour aborder dans le détail leurs projets d’investissement en France et les sensibiliser aux atouts de l’économie française.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Ces Sommets sont vecteurs d’annonces concrètes créatrices d’emplois dans tous les territoires. Les trois premières éditions du Sommet Choose France ont ainsi permis d’annoncer 35 projets d’investissement, représentant un total de 6,5 milliards d’euros. À ce jour, 20 projets ont été réalisés, pour un total de 2,3 milliards d’euros, 14 projets sont en cours d’exécution pour un total de 4,2 milliards d’euros, et un seul projet de faible envergure (9 millions d’euros) a été abandonné.
 
@@ -274,7 +263,6 @@ Le Gouvernement promeut la vision d’une mondialisation mieux régulée et d’
 Pour construire et développer le corpus réglementaire de cette mondialisation mieux encadrée, la France et l’Union européenne s’appuient autant sur les organisations internationales spécialisées et les banques multilatérales de développement que sur les grandes orientations agréées  par les chefs d’État et de gouvernement du G7 et du G20. À cet égard, la présidence française du G7, notamment le sommet de Biarritz organisé fin août 2019, a permis à de nouvelles initiatives de progresser (Partenariat Mondial sur l’intelligence artificielle, PMIA, et Charte pour un Internet libre, ouvert et sûr, par exemple). Le PMIA a ainsi été lancé le 15 juin 2020 par 14 pays et l’Union Européenne pour promouvoir le développement responsable et l’utilisation centrée sur l’humain de l’IA.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 17 -->
 
 Enfin,  la France est très active au sein des organismes internationaux chargés d’élaborer les normes nécessaires à une mondialisation mieux encadrée, par exemple au sein de l’OCDE et du Groupe d’Action Financière (GAFI).
 
@@ -291,7 +279,6 @@ S’agissant de la politique commerciale de l’UE, plusieurs axes sont privilé
 - la transparence, l’intégrité financière, la lutte contre le blanchiment de capitaux et le financement du terrorisme international (LBC-FT). Le Gouvernement est à ce titre particulièrement moteur au G7, au G20 et au GAFI et travaille activement à la mise en œuvre de l’Agenda de Paris, adopté lors de la conférence internationale des 26 et 27 avril 2018. La France est active tant au sein du GAFI que des organismes régionaux tels que le GAFI MOAN (pour l’Afrique du Nord-Moyen-Orient). Le Gouvernement contribue ainsi à l’élaboration des normes internationales en matière de LBC-FT et veille à leur application tout en accompagnant certains pays, notamment en Afrique, dans le renforcement de leur cadre réglementaire afin notamment de préserver leur accès aux canaux financiers internationaux. Il s’est particulièrement mobilisé dans le cadre de l’évaluation de la France par le GAFI entre 2020 et 2021 et de l’évaluation par l’OCDE de la mise en œuvre de la Convention sur la corruption. Il œuvre également à l’adhésion de nouveaux pays, notamment du G20, à la convention de l’OCDE sur la lutte contre la corruption d’agents publics étrangers dans les transactions commerciales internationales.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Afin de mettre en œuvre cette vision de la mondialisation régulée, le Gouvernement cherche à défendre la capacité d’influence de la France dans les instances multilatérales, tout en contribuant à l’émergence de positions européennes fortes. Enfin, il s’emploie à dialoguer étroitement avec la société civile et l’associer à l’élaboration des décisions et des normes.
 
@@ -318,7 +305,6 @@ OBJECTIF DPT-3140 : Améliorer la qualité des services favorisant le développe
 [^6]: [6] https://www.welcometofrance.com/welcome-to-la-french-tech
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 19 -->
 
 # AXE 1 : AMÉLIORER ET SOUTENIR LE DÉVELOPPEMENT DES ENTREPRISES À L’INTERNATIONAL
 
@@ -361,7 +347,6 @@ Source des données : Bpifrance Assurance Export
 Au regard des éléments présentés ci-dessus, l’objectif d’une réponse aux besoins des entreprises exportatrices en matière de garanties des cautions et des préfinancements, dans le respect de l’intervention des acteurs du marché privé et sous contrainte d’une limitation de l’exposition de l’État aux entreprises les moins bien notées, apparaît globalement rempli.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## INDICATEUR P305-10832-17032
 
@@ -424,7 +409,6 @@ En 2022, le taux de retour devrait revenir proche de sa cible après une baisse 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 21 -->
 
 Précisions méthodologiques
 
@@ -451,7 +435,6 @@ La prévision pour le PAP 2021 correspondait initialement à la valeur plafond d
 Pour 2022, la cible n’a en revanche pas été révisée car la cible fixée dans le COM de l’agence n’a pas été modifiée à ce stade.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## INDICATEUR P851-3221-3713
 
@@ -497,7 +480,6 @@ La prévision actualisée pour 2021 (concernant les 8 protocoles signés en 2019
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 23 -->
 
 Précisions méthodologiques
 
@@ -540,7 +522,6 @@ Les conclusions de l'enquête des indicateurs de diplomatie économique sur les 
 Pour les prévisions 2021 et 2022, nous pouvons estimer qu’avec un affaiblissement progressif des restrictions liés à la crise, le nombre de « changements favorables » devrait baisser progressivement en 2021 et davantage encore en 2022.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## OBJECTIF DPT-3140
 
@@ -587,14 +568,12 @@ Mode de calcul : Le sous-indicateur évalue le pourcentage de rescrits délivré
 - le pourcentage des rescrits issus de la loi pour un État au service d’une société de confiance délivrés dans les trois mois.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 25 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Deux catégories de rescrits doivent être distinguées. La DGDDI délivre tout d’abord des rescrits fondés sur le code des douanes de l’Union. Elle dispose de quatre mois pour délivrer les renseignements tarifaires contraignants (RTC) pour des marchandises en provenance d'un pays tiers et permettant de déterminer la taxation applicable ainsi que les réglementations afférentes. La DGDDI délivre également des rescrits permettant de s’assurer de l’origine de la marchandise, le renseignement contraignant sur l’origine (RCO). Par ailleurs, les services douaniers délivrent des rescrits fondés sur les dispositions de loi pour un État au service d’une société de confiance pour lesquels elle dispose également de trois mois à compter de la réception de la demande. En 2020, la DGDDI a délivré 327 rescrits sur la base des dispositions de la loi ESSOC, légèrement en retrait par rapport à l'année précédente mais à mettre en perspective eu égard à la crise sanitaire. Le taux de réponse dans les délais réglementaires, excellent en 2020 à 96,7 %, a permis à la fois de réévaluer à la hausse la prévision pour 2021 mais également de se montrer ambitieux pour 2022 avec une cible supérieure à 90 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -618,7 +597,6 @@ Deux catégories de rescrits doivent être distinguées. La DGDDI délivre tout 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 27 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -655,7 +633,6 @@ Cette politique définie et conduite par le MEAE et mise en œuvre par ses opér
 - le soutien à l’internationalisation de nos entreprises et la diffusion de nos règles et normes à l'étranger.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 MANIÈRE DONT LE PROGRAMME CONTRIBUE A LA POLITIQUE TRANSVERSALE
 
@@ -682,7 +659,6 @@ En 2021, le budget initial d’Atout France est de 64,2 M€ dont 25,9 M€ de r
 En 2021, conformément au décret n° 2015-1819 du 30 décembre 2015 portant attribution de produits au budget du ministère de l’Europe et des Affaires étrangères, modifié par le décret n°2018-693 du 2 août 2018, la part du produit des recettes additionnelles des droits de visa (ADP visas) affectée au ministère de l’Europe et des Affaires étrangères s’élève à hauteur de 1,38 M€. Cette part a été fixée, à 3 % des recettes des droits de visa de l’année n-1  ; répartie de manière pérenne entre le financement des vacataires nécessaires à la délivrance des visas (25 %) et le financement de la promotion d’Atout France (75 %). Il n’est mécaniquement pas possible à ce stade de déterminer le montant des crédits qui seront reversés à l’Agence en 2022. Le montant versé à Atout France en 2022 sera en effet déterminé par rapport aux recettes de droits de visa 2021, constatées en début d’année 2022. En raison de l’impact de la crise sanitaire sur l’activité touristique, il  devrait très certainement être faible.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 29 -->
 
 Business France (EPIC créé le 1er janvier 2015 sous triple tutelle du MEAE, de la Direction générale du Trésor et Délégation générale aux Collectivités Territoriales - DGCL) est l’opérateur de l’État en charge du développement international des entreprises, des investissements internationaux en France et de la promotion économique de la France. Il assure une couverture « Team France Export » dans 110 pays : 59 correspondants uniques (52 bureaux BF, 6 CSP, 1 MPS), 20 pays suivis à distance, 31 pays avec partenaires référencés.
 
@@ -709,7 +685,6 @@ Les visas doivent permettre de promouvoir le commerce extérieur en attirant des
 Afin d’améliorer l’attractivité du territoire, la délivrance des visas touristiques s’était accélérée avec la volonté de pouvoir délivrer une majorité de visas en 48h, tout en respectant les procédures de sécurité, mais cet objectif a été temporairement suspendu avec la pandémie de la covid-19. La procédure sera par ailleurs, modernisée et simplifiée avec la mise en place du portail « France-Visas » qui permettra de traiter des demandes en ligne avec une dématérialisation accrue des dossiers.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Une procédure particulière a également été mise en place pour attirer des publics cibles avec la délivrance de passeports talents pour les artistes, chercheurs, créateurs, investisseurs et hommes d’affaires, entres autres.
 
@@ -750,7 +725,6 @@ Cette  loi organise la politique de développement autour de cinq orientations 
 - un pilotage renforcé de cette politique avec une chaîne de décision et de responsabilité clarifiée ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 31 -->
 
 - une exigence accrue de transparence et de redevabilité ;
 
@@ -787,7 +761,6 @@ Les dispositifs ciblant plus spécifiquement le commerce extérieur sont les sui
 - le Fonds d’expertise technique et d’échange d’expérience (FEXTE) finance des programmes de coopération technique et des études de préparation de projet dans les pays en développement. Il est destiné à répondre aux demandes et besoins d’expertise et d’expériences françaises des pays bénéficiaires de l’aide publique au développement (au sens du Comité d'aide au développement de l’OCDE) dans lesquels l’AFD est autorisée à intervenir, tout en contribuant à leur développement durable.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le FEXTE intervient en complémentarité du FASEP géré par la DG Trésor. Tandis que le FEXTE intervient très en amont dans le cycle du projet, sur le renforcement de capacités, permettant par exemple le transfert d’expertise ou encore la conception de schémas directeurs destinés à créer un écosystème favorable à l’offre française. FEXTE et FASEP contribuent ainsi à créer un continuum de soutien aux entreprises françaises dans le cycle du projet. La gouvernance partagée du FEXTE entre l’AFD et la DG Trésor permet de recourir à l’outil le plus adapté en fonction des caractéristiques du projet ;
 
@@ -812,7 +785,6 @@ La contribution à ces fonds, engagée pour 6 M€ en 2021, sera décaissée à 
 L’aide au renforcement des capacités des pays en développement passe notamment par des dons pour l’aide à la réalisation de projets d’investissement. Le Fonds d’étude et d’aide au secteur privé (FASEP) permet de financer des études de faisabilité en amont de projets d'investissement (qui peuvent aussi inclure tout ou partie d’un projet pilote, notamment dans le cadre des dossiers labellisés « FASEP - Innovation verte »), des prestations d'assistance technique, ainsi que des dispositifs de soutien au secteur privé. Ces actions font l'objet d'un examen régulier en comité interministériel. Il s’agit d’un outil à la fois de soutien des entreprises françaises à l’international et d’aide au développement.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 33 -->
 
 L’année 2021 enregistre un accroissement significatif de la demande de FASEP qui ne devrait pas fléchir en 2022 en raison  du volume dédié aux « lignes pays » (la Tunisie, le Maroc et les Territoires palestiniens totalisant une dizaine de millions d’euros de dons disponibles) bénéficiant d’un portage politique de haut niveau et du nouvel appel à projets FASEP « solutions innovantes pour la décarbonation des services essentiels» lancé par la DG Trésor en mai 2021.
 
@@ -835,7 +807,6 @@ Le PRCC propose une grande flexibilité thématique (s’articulant principaleme
 Il est prévu de décaisser 6 M€ de CP en 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p034-t152 pages=34 -->
 - **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
@@ -868,7 +839,6 @@ Cette action finance ainsi l’activité de Business France, qui agit en liaison
 Elle finance par ailleurs la participation du ministère de l’économie, des finances et de la relance aux évènements contribuant au développement de l’économie française à l’international et à l’attractivité de la France.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 35 -->
 
 ## PRÉSENTATION DES CRÉDITS CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -905,7 +875,6 @@ Cette dotation budgétaire correspond essentiellement à la rémunération de Bp
 Les flux financiers liés aux garanties octroyées sont, pour leur part, retracés sur le compte de commerce « Soutien financier au commerce extérieur ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## 3 – Évènements contribuant au développement de l’économie française à l’international et à l’attractivité de la France (0,44 M€ en AE et CP en 2022)
 
@@ -926,7 +895,6 @@ Pour 2021, l’activité resterait dégradée du fait de la crise. Sur l’expor
 Pour 2022, la trajectoire de l’opérateur en matière de subventions est celle prévue par le contrat d’objectifs et de moyens de l’agence. A ce stade, les objectifs métiers de l’agence n’ont pas été révisés (une clause de revoyure étant fixée à l’automne 2021) à l’exception notable des deux indicateurs relatifs aux VIE - nombre total de missions VIE actives sur l’année et nombre de missions VIE au sein de PME/ETI - qui ont été respectivement révisés à 77 % et 79 % de la cible initiale prévue par le COM pour 2022 (soit des nouvelles cibles respectives de 14 300 et 5 950 missions).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 37 -->
 
 <!-- tableau id=p037-t152 pages=37 -->
 - **Titre** : P305 STRATÉGIES ÉCONOMIQUES
@@ -967,7 +935,6 @@ L’action 02 « Développement international de l’économie française » por
 - l’analyse et la veille économique et financière de l’environnement économique international ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - le conseil et la prévision pour l’information du Gouvernement, les prises de position internationales, la préparation des entretiens ou déplacements du président de la République ou des membres du Gouvernement ;
 
@@ -1000,7 +967,6 @@ Le programme 114 « Appels en garantie de l’État » porte les dépenses budg�
 L’objectif principal de ces garanties publiques est d’apporter un appui de nature financière aux entreprises françaises exportatrices. L’intervention de l'État au moyen de garanties dans la structuration financière des contrats à l’étranger et dans les démarches de prospection des entreprises se révèle souvent nécessaire en raison de la durée de ces contrats, de leur montant et du risque de contrepartie, que le marché privé ne peut ou ne veut pas prendre en charge seul.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 39 -->
 
 Ces garanties sont retracées sur le compte de commerce « Soutien financier au commerce extérieur », créé par l’article 47 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, qui reproduit – à l’exception de la ligne Garantie de taux d’intérêt Natixis – la présentation de l’action 04 de ce programme. Des abondements depuis le programme 114 viennent compenser l’évolution du solde du compte de commerce en fonction de la perception de primes ou de récupérations et du versement d’indemnités de sinistres. La rémunération de Bpifrance Assurance Export au titre de sa mission est quant à elle dorénavant retracée à l’action 7 du programme 134 «  Développement des entreprises et régulations » de la mission « Économie ».
 
@@ -1033,7 +999,6 @@ L’augmentation des crédits depuis 2021 prend en compte les évolutions suivan
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Pour 2020, le montant d’engagement présenté (-1,44 M€ d'AE) résulte des engagements effectivement réalisés (317,7 M€), déduction faite de 319,14 M€ d’apurements de divers protocoles. En effet, un effort particulier a été apporté en 2020 à l’exercice d’annulation de protocoles inusités soit parce que l’État receveur a choisi d’autres formes de financement ou des industriels non français soit parce que les opérations ont été abandonnées ou réduites après mise en vigueur du prêt.
 
@@ -1072,7 +1037,6 @@ Par ailleurs, l’opportunité de recourir aux prêts, concessionnels ou non, co
 Les projets concernent principalement les secteurs du transport (ferroviaire, métro aérien), de l’environnement (secteur de l’eau), de l’énergie et du numérique.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 41 -->
 
 ## Crédits de paiement (CP) :
 
@@ -1105,7 +1069,6 @@ Ce système d’information est la traduction informatique du concept de fronti�
 De plus, les crédits alloués au projet France Sésame (Point de Contact Unique Numérique) permettront de développer une plateforme unique réunissant la Direction générale des douanes et droits indirects (DGDDI), la Direction générale de l'alimentation (DGAL) et la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), afin d’améliorer la coordination interministérielle des contrôles et de fluidifier de la circulation des marchandises portuaires.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## PRÉSENTATION DU PROGRAMME 302
 
@@ -1130,7 +1093,6 @@ Dans le cadre de la stratégie du gouvernement en matière de commerce extérieu
 Enfin, la DGDDI continuera de jouer un rôle clé dans le suivi des résultats du commerce extérieur français puisqu’elle est en charge, via son Département des statistiques et des études du commerce extérieur (DSECE), de la production du chiffre du commerce extérieur de la France.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 43 -->
 
 <!-- tableau id=p043-t152 pages=43 -->
 - **Titre** : P219 SPORT
@@ -1163,7 +1125,6 @@ Au regard de la crise sanitaire que traverse le monde, la politique d’accompag
 Une dotation de 0,23 M€ en AE et en CP en PLF 2022 permettra de financer la réalisation d’études dans le champ du sport, notamment dans le cadre du contrat de filière sport.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p044-t152 pages=44 -->
 - **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
@@ -1196,7 +1157,6 @@ Le programme 112 ne contribue pas spécifiquement au développement de cette act
 L’action 13 « Soutien aux opérateurs » a vocation à regrouper les opérateurs financés par le programme 112, tels que Business France ou l’ANCT, via une SCSP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 45 -->
 
 La contribution du programme 112 à la politique transversale se limite à cette action et plus précisément à la subvention versée à Business France.
 
@@ -1237,7 +1197,6 @@ Les dépenses du programme 146 générées par la promotion des exportations son
 La masse salariale associée aux effectifs de la DGA en charge de cette activité est supportée par le seul programme 212 « Soutien de la politique de la défense » qui pilote toutes les dépenses de titre 2 du ministère des armées.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 

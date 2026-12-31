@@ -86,7 +86,6 @@ La mission compte 54,16 Md€ d’autorisations d’engagements (AE) et 60,82 Md
 La prévision initiale du programme 117, qui était de 51,37 Md€ en LFI 2024, a été revue à la baisse : 1,337 Md€ ont été annulés en deux temps, 800 M€ par décret du 21 février 2024, puis 537 M€ en fin de gestion. Le montant exécuté s’est élevé à 49,27 Md€, soit 770 M€ en-deçà du montant des crédits prévus. L’exécution des crédits évaluatifs de ce programme a baissé de 4,61 Md€ par rapport à celle de 2023. Ce montant tient à la charge de la dette négociable, à hauteur de 46,45 Md€, qui se décompose en charge d’intérêts relative aux titres de court terme (6,4 Md€) et de long terme (40,1 Md€).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### La suppression du programme 369 en loi de finances pour 2025 pose la question du traitement des restes à payer
 
@@ -175,7 +174,6 @@ P 117 84,5%
 Source : Cour des comptes
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre
 
@@ -306,7 +304,6 @@ P 114 P 117 P 145 P 344 P 355 P 369
 Source : Cour des comptes
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### II - Une exécution inférieure à la prévision initiale, une prévision insuffisante de crédits évaluatifs
 
@@ -358,7 +355,6 @@ La budgétisation de l’amortissement de la dette covid en dépense de fonction
 [^1]: 1 Cf. note d’analyse de l’exécution budgétaire 2024 du compte de commerce 903 – Gestion de la dette et de la trésorerie de l’État. 2 Dans le PAP du P117, le scénario de taux à moyen et long terme retient l’hypothèse de taux longs qui se maintiendraient voire continueraient à croître dans le contexte du resserrement quantitatif de la politique monétaire de la BCE : le taux à 10 ans s’élèverait alors à 3,3 % fin 2024 et à 3,6 % fin 2025.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 2025, la loi de finances initiale pour 2025 a supprimé le programme 369, sans que le devenir des restes à payer soit précisé.
 
@@ -433,7 +429,6 @@ Les dépenses relatives à la dette covid du programme 369 (6,47 Md€) ne sont 
 Les appels en garantie des PGE s’élèvent à 1,74 Md€ et représentent la quasi-totalité des dépenses d’intervention du titre 6. S’y ajoutent les 74,67 M€ d’appels en garantie au titre de l’action n° 4 du programme 114, qui concernent l’assurance-prospection et la garantie du risque exportateur (cf. annexe n° 3) et 105,0 M€ au titre du programme 145 – Épargne.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : les dépenses 2020-2024 de la mission par titre (CP, en M€)
 
@@ -522,7 +517,6 @@ Sur les dix dernières années, les moyens de la mission Engagements financiers 
 Les autres dépenses budgétaires de la mission (épargne, majorations de rentes jusqu’en 2018, emprunts à risques à partir de 2015, mécanisme européen de stabilité) sont marginales dans l’évolution globale de la dépense. Ces charges avaient diminué de plus 1 Md€ entre 2010 et 2020, principalement sous l’effet de la réduction des dépenses du programme 145 – Épargne. Depuis, la hausse des dépenses résultant d’appels en garantie sur les dispositifs mis en place dans le cadre de la crise sanitaire a partiellement compensé ce mouvement.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Enfin, les dépenses fiscales, dont le périmètre a très peu évolué oscillent depuis 2025 entre 5,5 et 5,7 Md€, avant d’atteindre 6,75 Md€ en 2024.
 
@@ -605,7 +599,6 @@ Les garanties du programme 114 ne peuvent pas être cotées en prévision, car u
 [^4]: 4 L’affichage des quotes-parts diffère selon qu’il s’agisse du LDDS ou des livrets A et bleu. Les emplois verts du fonds d’épargne sont concentrés sur le LDDS à hauteur du montant collecté et le surplus est alloué aux livrets A et bleu.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Une cotation « favorable » des seuls crédits exécutés relatifs aux appels en garantie serait envisageable, à la condition de ne pas produire d’effet pervers. Cette cotation ne pourrait donc pas être prise en compte dans un indicateur visant à augmenter, en termes prévisionnels, les cotations favorables ou neutres au détriment des cotations défavorables.
 
@@ -660,7 +653,6 @@ Cette charge est principalement constituée des intérêts des OAT et titres de 
 [^7]: 7 Le compte de commerce 903 étant aussi complété par un abondement à hauteur de 905 M€ provenant du programme 355 consacré à la reprise de la dette SNCF. 8 En effet, l’impact d’une variation de l’inflation, à la hausse ou à la baisse, se répercute directement sur l’ensemble de l’encours total de ces titres, qui représente près d’un dixième du total de la dette de l’État. La provision pour indexation du capital des titres indexés pour 2022 s’élevait dans le PLF à 4,055 Md€. La dépense d’indexation du capital des titres indexés s’était finalement élevée à 15,53 Md€ sur 2022.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### II - Le programme n° 114 – Appels en garantie de l’État : une sollicitation inférieure à la prévision
 
@@ -694,7 +686,6 @@ Le programme 114 se compose de quatre actions (cf. annexe n° 3) :
 [^9]: 9 Source : CGE prévisionnel 2024 (périmètre dette garantie + garanties liées à des missions d’intérêt général + garanties de passif). Au-delà des engagements hors bilan retracés ci-dessous, une partie des encours fait l’objet de provisions inscrites au bilan (3,8 Md€ pour 2024 à titre provisoire, 4,95 Md€ en 2023, 6,05 Md€ en 2022, contre 6,2 Md€ en 2021, 8,9 Md€ en 2020, 1,9 Md€ en 2019). Les promesses de garantie sont retracées dans un autre agrégat (montant non comptabilisé à ce jour pour 2024, 12,1 Md€ pour 2023, 10,3 Md€ en 2022, 9,2 Md€ en 2021, 10,8 Md€ en 2020). 10 Données provisoires en attente de l’arrêté définitif des comptes certifié par la Cour.
 
 <!-- p. 29 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 29 -->
 
 - l’action n° 2 « Soutien au domaine social, logement, santé » ;
 
@@ -713,7 +704,6 @@ Ce prêt vise à soutenir le financement bancaire des entreprises pour un plafon
 [^11]: 11 Le nombre de bénéficiaires de PGE ayant fait appel à la garantie n’est pas précisément suivi. 12 La garantie de l’État couvre un pourcentage du montant des capital, intérêts et accessoires restant dus de la créance jusqu’à la d'échéance de son terme, sauf à ce qu’elle soit appelée avant, lors d’un événement de crédit, en fonction de la taille de l’entreprise (nombre d’emplois et chiffre d’affaires).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le prêt garanti par l’État dit « Résilience » (PGER)
 
@@ -752,7 +742,6 @@ Source : Cour des comptes
 [^13]: 13 Hausse du prix de certaines matières premières, ruptures de chaînes d’approvisionnement, suspension de paiements en provenance de la Russie ou d’Ukraine ou perte de débouchés commerciaux, etc. 14 Les dépenses de fonctionnement (74,67 M€) correspondent aux appels de garantie passés pour l’action n° 4. Les rémunérations de la gestion des fonds, restent marginales. Pour ces garanties, la rémunération de Bpifrance est portée au programme 134 – Développement des entreprises et régulation.
 
 <!-- p. 31 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 31 -->
 
 ###### 1 - Des dépenses budgétaires croissantes en 2024 et supérieures à la prévision sur les PGE, des appels minimes sur les autres dispositifs de crise
 
@@ -786,7 +775,6 @@ Les estimations transmises par la Banque de France et Bpifrance à la direction 
 [^15]: 15 La déchéance du terme est une mesure qui peut être prise par une banque ou par un organisme de crédit si un emprunteur ne paie pas ses mensualités à bonne date. 16 La sauvegarde (ordinaire ou accélérée) est une procédure préventive qui doit permettre de traiter les difficultés insurmontables d'une entreprise avant qu'elle soit en état de cessation de paiement. Elle a pour but, par la mise en place d'un plan de sauvegarde, de permettre à l'entreprise de continuer son activité (au besoin en procédant à sa réorganisation), de maintenir l'emploi et de payer ses dettes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Au 31 décembre 2024, les garanties ont été appelées, en cumul, à hauteur de 5,03 Md€ (contre 3,28 Md€ fin 2023) et portent sur un montant nominal cumulé de prêts de 8,46 Md€ (contre 4,81 Md€ fin 2023) garanti à hauteur de 7,61 Md€. De janvier à décembre 2024, un montant de 1,741 Md€ de garanties a été appelé et versé, pour un montant nominal de prêt supplémentaire de près de 4 Md€.
 
@@ -818,7 +806,6 @@ rencontrant des difficultés
 La direction générale du Trésor estime que l’exercice budgétaire 2024 correspond au pic des appels en garantie attendu en 2022, qui a été reporté d’une à deux années, pour deux raisons : d’une part, 71 % des entreprises ont choisi une durée maximale de remboursement, ce qui a pour effet d’étendre la période de risque de défaillance et de survenue des appels en garantie ; d’autre part, les PME et TPE ont demandé à 56 % un différé supplémentaire d’amortissement de deux ans sur la période maximale de six ans, ralentissant le taux de remboursement de l’encours en 2021 et 2022, et accélérant ce remboursement les années suivantes. Ce comportement a accru le montant moyen des appels en garantie en 2023 et en 2024. Les entreprises les plus fragiles peuvent en outre bénéficier, dans le cadre de l’accord de place de janvier 2022, d’un différé supplémentaire de deux à quatre ans en cas de risque de restructuration de dette qu’elles peuvent demander jusqu’au 31 décembre 2026, ce qui peut décaler plus encore dans le temps le nombre des appels en garantie.
 
 <!-- p. 33 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 33 -->
 
 c) Des difficultés persistantes d’évaluation des projections d’appels
 
@@ -831,7 +818,6 @@ Tant les hypothèses posées que les modèles utilisés par la Banque de France,
 Les difficultés liées à ce suivi et relevées par la direction générale du Trésor procèdent également du manque d’exhaustivité des informations communiquées par les banques à Bpifrance, qui œuvre à récupérer les données non déclarées et à corriger les anomalies signalées par les banques à la suite de transmission de données erronées et des délais de l’enregistrement des évènements par ses systèmes informatiques. Elles portent à la fois sur le montant de capital restant dû et sur le coût net des appels en garanties. Ce coût net s’obtient en retranchant des pertes brutes correspondant aux appels en garantie les gains liés aux primes de garantie.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les modalités de projection des appels en garantie de l’État sur les PGE
 
@@ -860,7 +846,6 @@ Le coût net estimé correspond au coût brut estimé des garanties appelées ou
 [^17]: 17 Ces hypothèses maximalistes en termes de maturité des PGE et de choix par les entreprises d’un différé de deux ans, ont conduit initialement à estimer des taux de défaut autour de 5 %. 18 Cour des comptes, « Le déploiement des prêts garantis par l’État », rapport public annuel 2022, février 2022.
 
 <!-- p. 35 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 35 -->
 
 Les estimations de la Banque de France doivent être distinguées de la comptabilisation du coût net « constaté » des PGE et PGER en comptabilité générale.
 
@@ -894,7 +879,6 @@ La provision inscrite au titre des PGE dans le compte général de l’État est
 [^19]: 19 Des développements informatiques sont nécessaires à Bpifrance pour assurer la traçabilité de ces recouvrements.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les recettes perçues par l’État sur les exercices 2022 à 2024 se composent des commissions nettes comptabilisées par Bpifrance sur l’année civile. Elles ont été de 564,08 M€ en 2022, de 173,57 M€ en 2023 et ont baissé à 55,25 M€ en 2024. Le CBCM les comptabilise de décembre N-1 à novembre N, d’où des montants de 563,62 M€ en 2022, de 273,20 M€ en 2023 et de 54,5 M€ en 2024.
 
@@ -917,7 +901,6 @@ Au niveau des 22 États contributeurs, le volume de signature des appels en gara
 [^20]: 20 Au moins 65 % des financements sont réservés aux PME.
 
 <!-- p. 37 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 37 -->
 
 Concernant les autres garanties que les PGE dans l’action 3 « financement des entreprises et industrie », les dispositifs de garantie ont pris fin en 2023 pour les prêts garantis par l’État et pour la réassurance opérateurs de voyages et séjours (OVS), les prêts participatifs relance (PPR) et obligations relance (OR). Ces derniers ont été moins appelés que prévu (10,8 M€ exécutés pour 87,9 M€ ouverts en LFI). De même, le « fonds de garantie pour les contrats d'électricité et de gaz » n’a pas été mobilisé et les 30 M€ de crédits ouverts ont été annulés par décret.
 
@@ -946,7 +929,6 @@ Concernant les autres garanties que les PGE dans l’action 3 « financement des
 [^21]: 21 Les montants 2024 ne seront disponibles qu’à l’issue de la campagne de recensement en cours 22 Le PGE « aéronautique » bénéficie aux fournisseurs et aux plateformes de la filière, pour lesquels le plafond d’emprunt, qui tient compte du montant des stocks, a été relevé. 23 Versés à la Caisse des dépôts et consignations sur la base d’une convention de 2011. 24 30 % de l’encours du principal des créances acquises par les fonds (20 000 M€) 25 La quote-part de la France au fonds (19,28 %) est appliquée pour obtenir le montant pour la France 26 Soutien temporaire à l'atténuation des risques de chômage en situation d'urgence. 27 La quote-part française dans le revenu national brut de l'UE, tel qu'inscrit dans le budget de l'UE, est de 17,63 %.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### 2 - Les garanties antérieures à la crise sanitaire, des montants moins élevés
 
@@ -987,7 +969,6 @@ Au total, les dépenses budgétaires pour ces dispositifs se sont élevées à 1
 [^28]: 28 Société de gestion des financements et de la garantie de l’accession sociale à la propriété. 29 Société nationale des poudres et explosifs.
 
 <!-- p. 39 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 39 -->
 
 ### III - Le programme n° 344 - Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
@@ -1014,7 +995,6 @@ La Cour a procédé à l’analyse de ce dispositif dans le cadre de son rapport
 [^30]: 30 Étendues à leurs groupements, établissements publics locaux et services départementaux d’incendie et de secours. 31 Cf. article 6 du décret n° 2014-444 du 29 avril 2014. 32 Cour des comptes, « La sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques », février 2018, page 93 et suivantes. 33 Initialement doté de 50 M€ d’AE en LFI pour 2014 puis de 1,4 Md€ d’AE supplémentaires en LFI pour 2015, le fonds a été porté à 2,999 Md€ d’AE par la loi de finances rectificative pour 2015.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le montant initial d’autorisations d’engagement de 2,999 Md€ a été abaissé à quatre reprises pour rapprocher le montant des engagements des besoins en crédits de paiement pour couvrir l’ensemble des demandes d’aides (43,515 M€ en 2016, 50 M€ en 2017, 250 M€ en 2018, 120 M€ en 2021). Ce montant est de 2,536 Md€ depuis 2021.
 
@@ -1043,7 +1023,6 @@ La différence de 38 335,38 € résulte des frais de fonctionnement, dont 8 335
 [^34]: 34 Le montant des restes à payer et par conséquence, la consommation des CP, évolue soit du fait d’une « désensibilisation » des prêts (passage du dispositif d’aide dérogatoire au dispositif d’aide de droit commun à la suite de refinancements de prêts), soit en raison de l’attribution d’aides à la gestion de l’encours (pouvant être sollicitées jusqu’en 2028) et d’aides complémentaires à la suite de la régularisation d’éventuels impayés. 35 Pour des raisons techniques, une opération neutre de rattachement et d’annulation d’AE et de CP issus de fonds de concours est réalisée pour Dexia et la SFIL chaque année à hauteur de 11,5 M€. 36 Le total des CP disponibles était de 177,41 M€ (déduction faire de la réserve et des surgels).
 
 <!-- p. 41 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 41 -->
 
 Pour corriger cet oubli, le département comptable ministériel a demandé à ce que l’ASP mobilise une partie de sa trésorerie. Cette opération a conduit le responsable de programme à solliciter un reversement de l'ASP du montant de 38 335 €.
 
@@ -1070,7 +1049,6 @@ Lui sont par conséquent rattachées les dépenses fiscales liées aux produits 
 [^37]: 37 2,25 % pour les PEL ouverts à partir du 1er janvier 2024, 2 % en 2023 (ce taux s'applique également aux PEL ouverts entre février 2015 et janvier 2016), 1 % pour les PEL ouverts entre le 1er août 2016 et le 31 décembre 2022 et 1,5 % pour les PEL ouverts entre février et juillet 2016.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Le programme est doté de 71,07 M€ en AE et CP en LFI pour 2024. Les crédits budgétaires ont été exécutés à hauteur de 106,0 M€ en CP, soit une exécution supérieure de 0,8 % aux crédits totaux ouverts pour l’exercice qui étaient de 106,89 M€. Pour garantir le versement des primes d’épargne logement aux titulaires ayant clôturé leurs plans d’épargne logement (PEL) ou mobilisé leurs comptes-épargne-logement (CEL), 0,58 M€ de CP ont d’abord été reportés sur 2024 par arrêté du 12 mars 2024. Ensuite, 35,24 M€ de CP complémentaires ont été ouverts par décret du 30 août 2024 pris en application de l’article 11 de la Lolf, alors que l’usage de la dotation pour dépense accidentelle et imprévisible doit être réservée à des événements réellement imprévisibles, ce qui n’était pas le cas en l’espèce 38.
 
@@ -1091,7 +1069,6 @@ La dépense budgétaire a baissé de 2010 à 2022, avant d’augmenter de nouvea
 [^38]: 38 Crédits ouverts au titre des dépenses accidentelles et imprévisibles du programme 552. Concernant l’appréciation de ces crédits, voir la note d’analyse de l’exécution budgétaire 2024 sur mission Crédits non répartis. 39 1,3 Md€ en 2010. Ce taux a évolué à 2,25 % au 1er janvier 2024.
 
 <!-- p. 43 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 43 -->
 
 Ces clôtures se sont accélérées en 2024. L’évolution des taux de marché comparativement aux taux d’intérêt générationnels des prêts d’épargne-logement incite en effet les ménages à dénouer leur PEL. Dans cet environnement de taux, la hausse des montants de primes versées en 2024 à la suite de la réalisation d’un prêt d’épargne-logement (+33,2 M€) se traduit ainsi par une dépense budgétaire dynamique. Ce constat peut s’interpréter comme un retour vers une utilisation de ce produit d’épargne conformément à sa vocation historique.
 
@@ -1112,7 +1089,6 @@ Alors que le projet de loi de finances pour 2025 prévoyait de doter le programm
 [^40]: 40 Conformément à la LFI pour 2006. La CDP est un établissement public administratif créé par l’article 32 de la LFR pour 1986, susceptible d’intervenir sur le marché secondaire pour en assurer la liquidité et pour amortir des titres de dette publique, concourant ainsi à la qualité de la signature de l’État.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### VI - Le programme n° 355 – Charge de la dette de SNCF Réseau reprise par l’État, une logique de remboursement
 
@@ -1131,7 +1107,6 @@ Les intérêts annuels restants à rembourser sont engagés chaque année en AE 
 Ce programme constitue le support de la contribution française au mécanisme européen de stabilité (MES) instauré en 2012, qui repose sur un capital souscrit par les États dont la monnaie est l’euro. La contribution de la France est de 20,08091 %. Le capital autorisé du MES est fixé à 708,5 Md€ et se compose de parts libérées (81,0 Md€) et de parts appelables (627,5 Md€). La souscription de la France au capital autorisé est de 142,27 Md€, dont 16,26 Md€ de parts libérées. Les dépenses à ce titre sur le programme 336 (16,26 Md€) ont eu lieu de 2012 à 2014, sans qu’il n’y ait eu de versement ultérieur.
 
 <!-- p. 45 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 45 -->
 
 Le MES avait effectué trois dépôts de fonds auprès de la Banque de France en 2012 pour un montant total de 31 Md€. Compte tenu du taux négatif appliqué à la facilité de dépôt, (- 0,4 % depuis mars 2016, puis - 0,5 % à partir de septembre 2019), la Banque de France avait prélevé mensuellement les intérêts dus sur ces dépôts. En 2022, le MES a réduit ses placements auprès de la Banque de France, qui étaient de 11,7 Md€ en janvier, à un montant quasi-nul en fin d’exercice (39 276 €) retiré en 2023. Cette diminution provient du fait que le MES a obtenu, avec la remontée des taux, des opportunités d’investissement plus attractives.
 
@@ -1152,7 +1127,6 @@ La BEI estime que sa soutenabilité à moyen terme est assurée et lui permet de
 La Cour a recommandé en 2023 pour l’exécution 2022 de proposer des indicateurs de performance plus opérationnels et réalistes, ce qui n’a pas été mis en œuvre pour le PLF 2025. S’ils démontrent parfois l’efficacité du suivi, les indicateurs actuels ne sont pas orientés vers la mesure de la performance ou la recherche d’efficience. Leur refonte partielle serait utile.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Sur le programme 117, l’architecture de performance est structurée autour de quatre objectifs41 mesurés par un ou deux indicateurs. Certains de ces indicateurs pourraient être améliorés. Le nombre d’adjudications non couvertes, qui relève du premier objectif, est certes un indicateur mesurable, mais il signale de façon tardive d’éventuelles difficultés : une adjudication non couverte procède d’une situation réellement tendue, voire critique, qu’il conviendrait d’anticiper et de prévenir. Normalement, le dialogue de préparation qu’entretient l’AFT avec les banques permet d’éviter une telle situation.
 
@@ -1171,7 +1145,6 @@ Il associe deux indicateurs de performance. Le premier porte sur le rapport entr
 [^41]: 41 Objectif 1 : Couvrir le programme d'émission dans les meilleures conditions d'efficience et de sécurité ; Objectif 2 : Optimiser la gestion de la trésorerie en fonction des conditions de marché ; Objectif 3 : Améliorer l'information préalable par les correspondants du Trésor de leurs opérations ; Objectif 4 : Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance. 42 Le RAP précise : « Cet indicateur n’est pas significatif (mention n.s.) lorsque le nombre de journées où une cible a pu être définie est faible. » 43 Montant des contrôles documentaires réalisés sur l’année N rapporté au montant des PGE appelés en garantie et indemnisés sur l’année N-1.
 
 <!-- p. 47 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 47 -->
 
 Compte tenu de la fermeture du fonds de soutien relatif aux prêts et contrats financiers structurés à risque depuis le 30 avril 2015, l’indicateur rénové en 2017 du programme 344 vise uniquement le suivi des dossiers par la DGFiP jusqu’à la mise en paiement par l’ASP, pour un très faible enjeu financier, sans rencontrer de difficulté. Un rejet de virement est très peu probable d’ici le terme du programme prévu en 2028. Ce suivi comptable n’a plus pour objectif d’améliorer la performance et l’efficience du programme44 : il devrait être supprimé.
 
@@ -1217,7 +1190,6 @@ La répartition par grandes finalités de ces dépenses fiscales donne la priori
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Les dépenses fiscales liées à l’épargne salariale ont quasiment doublé depuis 2015. Elles représentent plus de la moitié des dépenses fiscales rattachées au programme 145 en 2024.
 
@@ -1236,7 +1208,6 @@ Le rattachement en PLF 2025 de la dépense n°120508 « imposition au taux forfa
 ## Annexes
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1294,7 +1265,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t113 pages=54 -->
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
@@ -1341,7 +1311,6 @@ garantie au titre :
 - l’assurance-prospection, structurellement déficitaire ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 - la garantie du risque exportateur ;
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -102,7 +101,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -131,7 +129,6 @@ Le périmètre des immeubles soumis à loyer budgétaire s’établit désormais
 L’année 2010 a également été consacrée à la préparation de la bascule des loyers budgétaires sous Chorus. En effet, les loyers budgétaires de l’État entre le propriétaire et l’utilisateur sont à partir du 1er janvier 2011 facturés dans le cadre de l’outil de facturation interne de l’application Chorus. Le recours au progiciel de gestion intégré présente notamment l’avantage de la dématérialisation des circuits de facturation. L’année 2010 a ainsi conduit à fiabiliser le périmètre des loyers budgétaires pour permettre l’initialisation des données de tiers dans l’outil Chorus (identification du service exécutant, du tiers service occupant et du service utilisateur).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 #### 3. La mise en place d’un comité de la politique immobilière au sein de chaque ministère
 
@@ -158,7 +155,6 @@ Cette politique de réorganisation doit intégrer les objectifs de la politique 
 L’examen des projets se fait tant sous l’angle des réorganisations – capacité à réaliser fonctionnellement les nouvelles directions à horizon de trois ans – que de celui du respect des critères de la politique immobilière de l’État sur cette même période : diminution des sites, diminution des surfaces afin de tendre vers l’objectif de 12 m2 de surface utile nette par poste de travail, dépenses de réorganisation financées par les cessions des immeubles abandonnés, diminution des flux de loyers, etc.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 9 -->
 
 Ainsi, le dispositif organise-t-il la convergence entre les objectifs poursuivis par la RéATE et ceux de la politique immobilière de l’Etat. Fin 2010, la quasi-totalité des départements métropolitains avaient d’ores et déjà obtenu un avis favorable leur permettant de démarrer leurs opérations immobilières de manière effective.
 
@@ -193,7 +189,6 @@ Enfin, l’opération de recensement a été immédiatement suivie d’une opér
 L’année 2010 a donc été une année cruciale dans l’amélioration de la connaissance du parc immobilier géré par chaque opérateur. Les travaux ultérieurs devront permettront de continuer les différentes phases du chantier dans un objectif de dynamisation et de modernisation de la gestion immobilière.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 #### 7. La mise en place du volet immobilier du projet Chorus et la poursuite de la professionnalisation du service France Domaine
 
@@ -234,7 +229,6 @@ Parallèlement, et sans attendre cet élargissement, l’outil continue d’évo
 - la stabilisation du module immobilier de Chorus, avec notamment le lancement d’un plan de montée en qualité des données.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 11 -->
 
 Ainsi, dans le cadre de la fiabilisation des données, le service France Domaine va lancer un marché d’assistance pour analyser la situation, identifier les anomalies et les actions à mener par chaque acteur, déterminer une stratégie en fonction des priorités qui seront définies, et suivre les corrections qui s’étaleront nécessairement sur plusieurs années.
 
@@ -245,7 +239,6 @@ Enfin, le service France Domaine a poursuivi sa professionnalisation par le reco
 Les services déconcentrés de la DGFiP (service France Domaine) ont en charge les procédures de cessions immobilières. Comme lors des années précédentes, le service élabore, en liaison avec les autres ministères, un programme de cessions, qu’il suit et met à jour.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -282,7 +275,6 @@ Les services déconcentrés de la DGFiP (service France Domaine) ont en charge l
 (+ : excédent ;   - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -294,7 +286,6 @@ Les services déconcentrés de la DGFiP (service France Domaine) ont en charge l
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -323,7 +314,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -339,7 +329,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -365,7 +354,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 721
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Contribution au désendettement de l’État Programme n° 721 19 -->
 
 ### PROGRAMME 721
 
@@ -381,7 +369,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -402,7 +389,6 @@ La contribution 2010 de la politique immobilière au désendettement de l’Éta
 L’écart s’explique par la sous-estimation en loi de finances initiale pour 2010 du volume de cessions prévisionnelles des ministères contribuant au désendettement, estimé initialement à 200 M€ et finalement exécuté à hauteur de 336 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -437,7 +423,6 @@ L’écart s’explique par la sous-estimation en loi de finances initiale pour 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -464,7 +449,6 @@ L’écart s’explique par la sous-estimation en loi de finances initiale pour 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -481,7 +465,6 @@ L’écart s’explique par la sous-estimation en loi de finances initiale pour 
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -522,7 +505,6 @@ L’écart s’explique par la sous-estimation en loi de finances initiale pour 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -536,7 +518,6 @@ L’écart s’explique par la sous-estimation en loi de finances initiale pour 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l’État Programme n° 721 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -549,7 +530,6 @@ Le chef du service France Domaine est le responsable du présent programme. Une 
 ACTION n° 01 : Contribution au désendettement de l’État
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -570,7 +550,6 @@ ACTION n° 01 : Contribution au désendettement de l’État
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p028-t180 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -607,7 +586,6 @@ ACTION n° 01 : Contribution au désendettement de l’État
 Les dépenses du programme 721 sont exécutées en AE = CP.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -656,7 +634,6 @@ Le tableau ci-après reprend certains des éléments évoqués ci-dessus et fait
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 La contribution est calculée par application :
 
@@ -675,7 +652,6 @@ Deux effets de sens contraire expliquent que le taux effectif de versement soit 
 # PROGRAMME 722
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Contribution aux dépenses immobilières Programme n° 722 33 -->
 
 ### PROGRAMME 722
 
@@ -692,7 +668,6 @@ Deux effets de sens contraire expliquent que le taux effectif de versement soit 
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 722 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -725,7 +700,6 @@ En 2010, la part des projets immobiliers « déconcentrés » a fortement augmen
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 722 Contribution aux dépenses immobilières 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -760,7 +734,6 @@ En 2010, la part des projets immobiliers « déconcentrés » a fortement augmen
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 722 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -787,7 +760,6 @@ En 2010, la part des projets immobiliers « déconcentrés » a fortement augmen
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 722 Contribution aux dépenses immobilières 37 -->
 
 <!-- tableau id=p037-t236 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -825,7 +797,6 @@ En 2010, la part des projets immobiliers « déconcentrés » a fortement augmen
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 722 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -883,7 +854,6 @@ En 2010, la part des projets immobiliers « déconcentrés » a fortement augmen
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 722 Contribution aux dépenses immobilières 39 -->
 
 <!-- tableau id=p039-t302 pages=39 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -902,7 +872,6 @@ En 2010, la part des projets immobiliers « déconcentrés » a fortement augmen
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 722 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -916,7 +885,6 @@ En 2010, la part des projets immobiliers « déconcentrés » a fortement augmen
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 722 Contribution aux dépenses immobilières 41 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -939,7 +907,6 @@ Il constate l’encaissement des recettes résultant de la vente des immeubles e
 ACTION n° 01 : Dépenses immobilières
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contribution aux dépenses immobilières Programme n° 722 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -980,7 +947,6 @@ Sur le périmètre limité aux biens faisant l’objet d’une demande de remplo
 Cependant, pour des raisons détaillées dans l’analyse des résultats (confer infra), les limites intrinsèques au périmètre de cet indicateur ont conduit à sa suppression dans le PLF 2011.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 722 Contribution aux dépenses immobilières 43 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1017,7 +983,6 @@ L’objectif d’amélioration de la qualité des évaluations domaniales corres
 L’indicateur vise à mesurer la qualité des évaluations domaniales sur les cessions de plus de 2 millions d’euros, celles qui concentrent les plus forts enjeux et celles qui sont les plus sensibles aux évolutions du marché immobilier. Une situation parfaite se traduirait par un indicateur à 1,0.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contribution aux dépenses immobilières Programme n° 722 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1028,7 +993,6 @@ L’écart constaté en 2010, qui se traduit le plus souvent par un bien cédé 
 Ensuite, certains prix de cession s’expliquent par le caractère exceptionnel des biens concernés mis en vente, tel que l’immeuble de Météo-France localisé sur un quai de Seine à Paris et dont la vente a été réalisée dans le cadre d’un appel d’offre international, permettant d’atteindre un prix supérieur à l’évaluation. Enfin, s’agissant de la vente de biens à l’étranger, une autre cause d’écart entre prix de vente et estimation est à rechercher dans la moindre qualité des évaluations réalisées par les prestataires locaux, dont la méthodologie peut s’écarter sensiblement des standards appliqués par le réseau national des évaluateurs du domaine.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 722 Contribution aux dépenses immobilières 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1049,7 +1013,6 @@ Ensuite, certains prix de cession s’expliquent par le caractère exceptionnel 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contribution aux dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p046-t180 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1086,7 +1049,6 @@ Ensuite, certains prix de cession s’expliquent par le caractère exceptionnel 
 Les outils de suivi ne permettent pas, à ce stade, de préciser la part des CP consommés en 2010 sur engagements antérieurs à 2010.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 722 Contribution aux dépenses immobilières 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1134,7 +1096,6 @@ Les outils de suivi ne permettent pas, à ce stade, de préciser la part des CP 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contribution aux dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -1194,7 +1155,6 @@ La dépense est ainsi principalement (à plus de 39 % en AE et 63 % en CP) exéc
 # PROGRAMME 723
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 Contribution aux dépenses immobilières : expérimentations Chorus Programme n° 723 51 -->
 
 ### PROGRAMME 723
 
@@ -1210,7 +1170,6 @@ La dépense est ainsi principalement (à plus de 39 % en AE et 63 % en CP) exéc
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contribution aux dépenses immobilières : expérimentations Chorus Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1227,7 +1186,6 @@ Ses objectifs stratégiques sont identiques à ceux du programme 722, dont la pr
 Ce programme a permis d’expérimenter l’utilisation du progiciel de dépenses Chorus, qui a entraîné des modifications d’organisation et de suivi budgétaire pour l’ensemble des services concernés par la dépense. Ainsi, la distinction des fonctions de l’ordonnateur entre les services prescripteurs donneurs d’ordre et les Centres de services partagés (CSP), qui transcrivent cet ordre dans l’outil Chorus, a fait émerger une nouvelle répartition des tâches permettant à l’ordonnateur de se recentrer sur son cœur de métier. Ces nouveaux réflexes de fonctionnement ont ouvert le chemin de la généralisation de l’utilisation de Chorus à tous les BOP ministériels en 2011. Ainsi, à compter du 1er janvier 2011, le programme 723 se substitue au programme 722.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 Contribution aux dépenses immobilières : expérimentations Chorus CRÉDITS DU PROGRAMME Programme n° 723 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1264,7 +1222,6 @@ Consommations sur le titre 1 : -829
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contribution aux dépenses immobilières : expérimentations Chorus Programme n° 723 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p054-t236 pages=54 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1288,7 +1245,6 @@ Consommations sur le titre 1 : -829
 (*) y.c. FDC et ADP
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 Contribution aux dépenses immobilières : expérimentations Chorus CRÉDITS DU PROGRAMME Programme n° 723 55 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1329,7 +1285,6 @@ Consommations sur le titre 1 : -829
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contribution aux dépenses immobilières : expérimentations Chorus Programme n° 723 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p056-t137 pages=56 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1340,7 +1295,6 @@ Consommations sur le titre 1 : -829
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 Contribution aux dépenses immobilières : expérimentations Chorus RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 723 57 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1354,7 +1308,6 @@ Consommations sur le titre 1 : -829
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contribution aux dépenses immobilières : expérimentations Chorus Programme n° 723 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1367,7 +1320,6 @@ Sa finalité, le périmètre des dépenses imputables, son pilotage, ses règles
 ACTION n° 01 : Dépenses immobilières
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 Contribution aux dépenses immobilières : expérimentations Chorus JUSTIFICATION AU PREMIER EURO Programme n° 723 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1390,7 +1342,6 @@ ACTION n° 01 : Dépenses immobilières
 La consommation d’AE est globalement négative sur le programme 723 du fait de retraits d’engagement réalisés par les gestionnaires en fin de gestion 2010 pour des montants élevés (plus de 50M€ pour le ministère de la Défense).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contribution aux dépenses immobilières : expérimentations Chorus Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p060-t180 pages=60 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1427,7 +1378,6 @@ La consommation d’AE est globalement négative sur le programme 723 du fait de
 L’attention est attirée sur les AE affectées mais non engagées (AENE) au 31 décembre 2010. Pour la partie de ces AENE relevant du périmètre du programme 723, le montant des AENE des trois BOP ministériels s’élève à 80 537 633 €.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 Contribution aux dépenses immobilières : expérimentations Chorus JUSTIFICATION AU PREMIER EURO Programme n° 723 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1475,7 +1425,6 @@ L’attention est attirée sur les AE affectées mais non engagées (AENE) au 31
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contribution aux dépenses immobilières : expérimentations Chorus Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -1522,7 +1471,6 @@ La dépense est ainsi principalement (à plus de 72 %) exécutée sur le titre 5
 # ANNEXE 1
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2009 (article 144 de la loi de finances pour 2010) Annexe 1 65 -->
 
 ### ANNEXE 1
 
@@ -1543,7 +1491,6 @@ L'État a ensuite engagé, pour l’Ile de France, une opération de renégociat
 Par ailleurs, le ministre chargé du Domaine s’est engagé le 19 mai 2010 devant le Parlement à plafonner le loyer économique annuel des baux nouveaux à Paris et des renouvellements à 400 € / m² hors taxe hors charge. Au début 2011, cette mesure a été étendue à l’ensemble de la région Île-de-France et aux villes les plus importantes de province, après avoir recueilli l’avis du Conseil de l’Immobilier de l'État. Désormais, l'État écarte systématiquement de ses recherches les immeubles dont le loyer économique excède les plafonds fixés par secteur géographique. Cette norme claire constitue un levier puissant d’économies pour le budget de l'État.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2009 (article 144 de la loi de finances pour 2010) Annexe 1 PLR 2010 -->
 
 ### TABLEAU DES ACQUISITIONS DE BIENS IMMOBILIERS PAR L'ÉTAT EN 2010
 
@@ -1623,12 +1570,10 @@ Par ailleurs, le ministre chargé du Domaine s’est engagé le 19 mai 2010 deva
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2009 (article 144 de la loi de finances pour 2010) Annexe 1 67 -->
 
 91.832.871 €
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2009 (article 144 de la loi de finances pour 2010) Annexe 1 PLR 2010 -->
 
 ### TABLEAU DES ACQUISITIONS DES OPÉRATEURS DE L'ÉTAT EN 2010
 
@@ -1653,7 +1598,6 @@ Par ailleurs, le ministre chargé du Domaine s’est engagé le 19 mai 2010 deva
 155.761.321 € 35.380.206 m2 29.810 m2
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2009 (article 144 de la loi de finances pour 2010) Annexe 1 69 -->
 
 ### TABLEAU DE SUIVI DES PRISES À BAIL DE L'ÉTAT EN 2010
 
@@ -1716,7 +1660,6 @@ Par ailleurs, le ministre chargé du Domaine s’est engagé le 19 mai 2010 deva
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2009 (article 144 de la loi de finances pour 2010) Annexe 1 PLR 2010 -->
 
 ### TABLEAU DE SUIVI DES PRISES À BAIL DES OPÉRATEURS DE L'ÉTAT EN 2010
 

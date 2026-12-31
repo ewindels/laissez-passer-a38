@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Culture
 
@@ -117,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -134,7 +131,6 @@ L’action du ministère dans le champ des trois programmes de la mission « Cul
 Le ministère a par ailleurs poursuivi en 2018 son action en matière de mise en sécurité des établissements et de promotion des musées et monuments. En outre, le ministère a pérennisé, par voie réglementaire, le dispositif du fonds d’urgence initialement instauré par la loi de finances rectificatives pour 2015 pour une durée de trois ans à la suite des attentats du 13 novembre 2015. Les crédits afférents au nouveau dispositif sont, à compter de la LFI 2019, portés par le programme 224 « Transmission des savoirs et démocratisation de la culture » et non plus par le programme 131 « Création » via le Centre National des variétés et du Jazz.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 9 -->
 
 ### PRÉSERVER, ENRICHIR, METTRE EN VALEUR ET RENDRE ACCESSIBLE LE PATRIMOINE CULTUREL
 
@@ -153,7 +149,6 @@ Le programme « Patrimoines » est porteur de collaborations fortes avec les col
 L’action internationale a notamment été marquée par l’année européenne du patrimoine culturel, placée sous le signe de l’émulation et des synergies entre acteurs patrimoniaux institutionnels, associatifs, professionnels et les citoyens a été une réussite en France, avec plus de 1500 sites, évènements, projets et dispositifs numériques labellisés sur tout le territoire.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### FAVORISER LA CRÉATION DES ŒUVRES D’ART ET DE L’ESPRIT
 
@@ -176,7 +171,6 @@ Le programme 224 « Transmission des savoirs et démocratisation de la culture �
 En 2018, le ministère de la Culture a poursuivi ses efforts en matière de structuration de l’enseignement supérieur Culture (ESC), ce qui lui a permis d’atteindre des niveaux élevés d’insertion professionnelle de ses diplômés. Ces résultats traduisent la volonté du ministère de soutenir un enseignement professionnalisant, performant et attractif, dans le cadre d’une coopération avec les universités qui a encore été renforcée. Cette politique, reposant notamment sur le développement des partenariats avec les acteurs de la formation et de la recherche.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 11 -->
 
 Dans le cadre de la priorité gouvernementale accordée à la jeunesse et à l’éducation artistique et culturelle (EAC), les ministères chargés de la Culture et de l’Éducation nationale ont maintenu leurs efforts visant notamment la mise en place d’actions et de parcours d’EAC sur l’ensemble du territoire. Les crédits alloués à l’EAC ont ainsi permis, en 2018, d’intensifier de manière significative la dynamique des conventionnements avec les collectivités territoriales et de porter une attention particulière à la petite enfance, aux jeunes en situation spécifique ainsi qu’à ceux résidant dans les zones rurales et quartiers prioritaires.
 
@@ -197,7 +191,6 @@ Le budget de la mission « Culture » s'élevait à 3 102,09 M€ en autorisatio
 La consommation s'est élevée à 2 975,51 M€ en AE et 2 913 M€ en CP, dont 2 266,52 € en AE et 2 204,01 M€ en CP hors dépenses de personnel, et  708,99 M€ en AE=CP en titre 2.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 L'exécution du programme « Patrimoines » s'est élevée à 899,76 M€ en AE et 898,25 M€ en CP en 2018, soit un taux de consommation des crédits ouverts en LFI sur le programme de 97,03 % en AE et de 97,5 % en CP.
 
@@ -237,7 +230,6 @@ Depuis le 1er janvier 2016, certains opérateurs de la mission Culture, notammen
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 13 -->
 
 ### OBJECTIF MCB.3 (P224.2) : Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle
 
@@ -262,7 +254,6 @@ Depuis le 1er janvier 2016, certains opérateurs de la mission Culture, notammen
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -302,7 +293,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Culture Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -346,7 +336,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -404,10 +393,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Culture Mission 17 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 175 -->
 
 # Patrimoines
 
@@ -424,7 +411,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -443,7 +429,6 @@ Après la baisse importante de la fréquentation constatée en 2016, à la suite
 - la fréquentation totale des institutions patrimoniales et architecturales, avec 46,2 millions de visites, enregistre une progression de 8 % par rapport à 2017 ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 21 -->
 
 - la fréquentation des publics de moins de 18 ans, dont les scolaires, enregistre une hausse de 14 % par rapport à 2017 ;
 
@@ -462,7 +447,6 @@ Après la baisse importante de la fréquentation constatée en 2016, à la suite
 - la construction d’une application numérique destinée à faciliter l’accès aux documents publics : appelé @docs, cet outil a vocation à aider l’usager à s’approprier les textes législatif et réglementaire qui encadrent l’accès à des documents d’usage courant. Il est fondé sur le principe d’un « arbre de décisions » qui, en quelques questions, mène l’usager d’une typologie documentaire aux informations concernant sa consultation, tout en l’informant des voies de recours possibles et du détail des textes applicables. Son lancement est prévu au premier trimestre 2019.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ### 3. La mise en valeur des territoires à travers les politiques patrimoniales En 2018, le programme « Patrimoines » s’est attaché à financer des projets irriguant l’ensemble du territoire afin de favoriser l’accès de chacun à la culture :
 
@@ -483,7 +467,6 @@ Après la baisse importante de la fréquentation constatée en 2016, à la suite
 - dans le domaine des musées, la politique territoriale du ministère s’est traduite par un soutien technique et financier permettant l’ouverture ou la réouverture au public de plusieurs équipements dont le musée Camille Claudel à Nogent-sur-Seine ou le musée des Beaux-Arts de Besançon. Le ministère s’est également employé à soutenir des expositions emblématiques, à travers le label « Exposition d’intérêt national », décerné en 2018 à 20 projets. Le nouveau label « Le musée sort de ses murs » a été attribué pour la première fois en 2018 à 19 opérations. Des œuvres de grande qualité ont pu bénéficier du Fonds régional d’acquisition des musées – FRAM (comme Woman Lying on Bed III de George Segal pour le musée de Grenoble ou la correspondance de Paul Valéry à sa fille pour le musée Paul Valéry de Sète) ou du fonds du patrimoine (comme un poème manuscrit d'Arthur Rimbaud, « Patience. D'un été », pour le musée Rimbaud à Charlevilles-Mézières, ou un tableau par Grégoire Guérard, « Le portement de croix », pour le musée de Vauluisant à Troyes) ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 23 -->
 
 - dans le domaine de l’archéologie, le ministère de la Culture a poursuivi sa politique territoriale visant à renforcer la qualité du réseau auprès des différents acteurs de la discipline : services déconcentrés de l’État, services de collectivités territoriales, établissement public, universités et CNRS. La prise en compte des ressources archéologiques dans les projets d’aménagement et les programmes de recherche sur la longue durée ont apporté de nouvelles connaissances sur l’histoire humaine. La fouille préventive sur l’îlot Renaudin à Angoulême, secteur jusque-là peu documenté, a permis de mettre à jour des occupations humaines préhistoriques de la fin du Paléolithique supérieur et du Mésolithique, livrant une séquence sur les climats de première importance pour comprendre les évolutions environnementales. Les fouilles sous l’église Saint-Laurent de Grenoble ont par ailleurs révélé plus de 1500 sépultures dont certaines remontent à l’Antiquité. La politique de soutien à la création de centre de conservation et d’études régionaux s’est notamment traduite par la livraison en 2018 des locaux du centre lorrain basé à Metz. Le projet franc-comtois qui sera implanté à Besançon entre par ailleurs dans sa phase de réalisation. Les « journées nationales de l’archéologie », organisées par le ministère de la Culture et l’INRAP se sont tenues du 16 au 18 juin 2018. Elles ont rassemblé plus de 200 000 visiteurs autour des villages de l’archéologie, des ateliers pédagogiques, des visites de sites, des expositions, des conférences, soit plus de 1300 manifestations. Le label « Maisons des Illustres » a continué à s’élargir, affirmant ainsi son ancrage sur le territoire métropolitain et ultramarin, ainsi qu'au-delà des frontières administratives françaises. Le réseau compte, en 2018, 235 lieux qui représentent une variété d’illustres (écrivains, peintres, scientifiques, personnalités politiques, etc.). Le premier Guide National aux Éditions du Patrimoine recensant l’ensemble des maisons, publié en 2017, a fait l’objet d’une mise à jour en 2018. Au cours de la même année le Guide des maisons des illustres d’Île-de-France a été traduit en anglais, en espagnol, en chinois et en japonais. A ce jour, quatre maisons se situent à l'étranger. Un jumelage en Chine avec la maison de l’écrivain Lǔ Xùn favorise également le rayonnement de ce label à l’étranger.
 
@@ -496,7 +479,6 @@ Le programme « Patrimoines » est porteur de collaborations fortes avec les col
 - les politiques en matière d’espaces protégés se sont poursuivies depuis la loi du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine (LCAP). A fin 2018 : · 9 plans de sauvegarde et de mise en valeur ont été achevés et approuvés ; · 22 nouveaux sites patrimoniaux remarquables ont été créés ; · 38 sites patrimoniaux remarquables ont vu leurs règlements renouvelés ; · 183 projets de sites patrimoniaux remarquables sont en cours ; · près de 140 procédures de périmètres délimités des abords (PDA) sont en cours. Les nouvelles commissions régionales du patrimoine et de l’architecture (CRPA) et la commission nationale du patrimoine et de l’architecture (CNPA), mises en place fin 2017, ont engagé leurs travaux à compter de 2018. Elles sont composées d’élus, de représentants de l’État, de représentants des associations et de personnalités qualifiées ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 - en matière de promotion d’une architecture de qualité, le ministère développe les avis et les conseils délivrés aux particuliers et aux maîtres d’ouvrage, dans les espaces protégés et en dehors, sur les projets de construction, de réhabilitation, d’aménagement ou encore d’équipements. Une mission « Désir et valeurs de l’architecture » a été mandatée par le ministère de la Culture pour actualiser et territorialiser la stratégie nationale pour l’architecture. Cette mission vise, à partie de larges consultations réalisées en 2018, à consolider le rayonnement de la profession d’architecte et sa reconnaissance comme levier de développement culturel, économique, social et environnemental. Les dispositions relatives à la création du label « Architecture contemporaine remarquable » ont été précisées pour mettre en œuvre les conditions d’une meilleure prise en compte de l’héritage architectural des XX e et XXIe siècles ;
 
@@ -513,7 +495,6 @@ L’année européenne du patrimoine culturel 2018, placée sous le signe de l�
 En matière d’architecture, les actions d’animation et de soutien apportées aux différents acteurs et associations, notamment aux conseils de l’architecture, de l’urbanisme et de l’environnement (CAUE) se sont poursuivies. L’année 2018 a été marquée par de nombreuses actions de promotion et de diffusion de l’architecture, telles que la valorisation des grands ensembles et des lotissements, la proclamation du lauréat du grand prix national d’architecture 2018, qui récompense tous les deux ans un architecte pour l’ensemble de son œuvre, et celle des lauréats du concours des « Albums des jeunes architectes et paysagistes 2018 » (AJAP), qui permet de révéler le talent et le savoir-faire de jeunes professionnels. Pour la quatrième année, le ministère a présenté au salon international de l’immobilier de Cannes, sur un stand « Architecture (by) France » et avec un programme de conférences fourni, le savoir-faire et les capacités d'innovation des architectes français.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 25 -->
 
 En matière de patrimoine culturel immatériel (PCI), un effort marqué a été mené dans le renforcement de la formation initiale et continue des professionnels, par l'organisation de plus d'une dizaine de sessions de formation au PCI, en collaboration avec l'Institut national du patrimoine, l'École du Louvre, 6 Masters d'universités de l'hexagone et 4 Ethnopôles labellisés par le ministère. Dans le secteur des archives, l’année 2018 a été marquée par l’essor du portail francearchives.fr, lancé en avril 2017. Ce portail fédérateur, qui associe les ministères de la Culture, des Armées et de l’Europe et des Affaires étrangères, offre aux internautes un accès aux millions de données disséminées sur plusieurs centaines de sites Internet de services d’archives. En 2018, près de 140 000 visiteurs uniques l’ont fréquenté chaque mois et ont accédé aux 43 000 inventaires et instruments de recherche versés par les 72 services qui ont déjà signé la convention de partenariat. Francearchives.fr a également permis la mise à jour, fin 2018, des contenus archivistiques français (+ 10 000 instruments de recherche) accessibles sur le portail européen des archives (APE) ; il offre ainsi une visibilité internationale au patrimoine archivistique français. En matière d’archivage numérique, une première version de production de la solution logicielle VITAM, développée conjointement par les ministères de la Culture, des Armées, de l’Europe et des Affaires étrangères, a été publiée en mars 2018. Le projet ADAMANT, qui vise à implémenter VITAM au sein des Archives nationales, est entré quant à lui en production en novembre 2018. Le service interministériel des Archives de France a par ailleurs mené la cinquième édition de l'appel à projet AD-Essor, destiné à soutenir les initiatives en matière d'archivage électronique dans les services d'archives publics territoriaux, et développé à l’attention de son réseau un outil de préparation des versements électroniques, dont une première version fonctionnelle sortira en 2019. En matière de musées, l’année 2018 a été marquée par la poursuite de la mise en œuvre des mesures préconisées à la suite de la mission « Musées du XXIe siècle ». Une journée professionnelle sur le thème du numérique dans les musées a été organisée à Paris, en octobre 2018. Des résidences de jeunes chercheurs ont été accueillies au musée d’Orsay, au musée Picasso Paris et au musée des Beaux-Arts de Lyon. Le nouveau label « Le musée sort de ses murs », créé afin de distinguer les opérations organisées par les musées pour aller vers les publics les plus éloignés, a connu en 2018 un vif succès. Le prix « Osez le musée », créé en 2017, a été reconduit. Il distingue les musées engagés dans une politique volontariste et novatrice en direction des personnes en situation d’exclusion ou de vulnérabilité sociale et économique. Tant par leur nombre que par leur qualité, les candidatures reçues en 2018 représentaient la diversité des musées en France et témoignaient du dynamisme des territoires dans les politiques de médiation. En cohérence avec les suites de la Mission Musées du XXIe siècle, et à l’initiative du Président de la République, huit chantiers musées ont été lancés par le ministère de la Culture pour répondre aux attentes des musées au regard des problématiques de gratuité, de médiation, ou encore de partenariats.
 
@@ -522,7 +503,6 @@ En matière de patrimoine culturel immatériel (PCI), un effort marqué a été 
 La Délégation générale à la langue française et aux langues de France (DGLFLF) est intervenue systématiquement lorsqu’elle a constaté ou que lui ont été signalés des manquements au cadre légal relatif à l’emploi du français, en particulier dans le domaine de la consommation et de l’affichage public. En 2018, un Vocabulaire de la biologie (611 termes) et un Vocabulaire de la chimie des matériaux (582 termes) ont été édités. Ces publications, également disponibles sous forme numérique, ont rencontré un grand succès auprès des professionnels, des enseignants et du grand public. Le ministère de la Culture a contribué au débat public sur la place des langues de l'immigration dans la société française, en organisant notamment, en partenariat avec la DRAC Île-de-France, une journée d'études « Migrer d'une langue à l'autre ? ». Par ailleurs, le ministère s’est investi dans le projet de normalisation du clavier français, porté par le comité national AFNOR consacré aux interfaces utilisateurs.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 A l’occasion du 35e festival des Francophonies en Limousin, deux journées de rencontres et d’échanges ont été organisées les 3 et 4 octobre 2018, sur le thème « Francophonies : des réseaux, des territoires / Faire vivre la francophonie en France ». Développer la place des langues régionales dans la vie sociale et culturelle a enfin constitué une autre priorité du ministère, sur le territoire métropolitain comme dans les Outre-mer.
 
@@ -553,7 +533,6 @@ A l’occasion du 35e festival des Francophonies en Limousin, deux journées de 
 ### INDICATEUR 3.2 Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -589,7 +568,6 @@ Commentaires techniques
 Source des données : DRAC (hors Mayotte)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Mode de calcul : 1ʳᵉ ligne : I = N1 / N2, exprimé en %, où : N1 = nombre d’arrêtés de prescription de diagnostics pris par le préfet au cours de l’année n suite à l’instruction par les DRAC, déduction faite des actes abrogés au cours de l’année n ; N2 = nombre de dossiers d’aménagement reçus dans les DRAC pour instruction archéologique au cours de l’année n + le stock restant à instruire en fin d’année n-1 ; 2ᵉ ligne : I = N3 / N2, exprimé en %, où : N3 = nombre d’arrêtés de prescription de fouilles préventives pris par le préfet au cours de l’année n suite à l’instruction par les DRAC, déduction faite des actes abrogés au cours de l’année n ; N2 = nombre de dossiers d’aménagement reçus dans les DRAC pour instruction archéologique au cours de l’année n + le stock restant à instruire en fin d’année n-1.
 
@@ -613,7 +591,6 @@ Source des données : 1ʳᵉ ligne : données de l’Opérateur du patrimoine et
 Le ministère s’est engagé à améliorer la connaissance et la conservation des patrimoines et suit, dans ce cadre, des indicateurs relatifs aux procédures de signalement, de protection et de conservation, au développement des programmes de travaux d’entretien dans les monuments historiques et à la qualité de la maîtrise d’ouvrage. Concernant le développement des programmes de travaux d’entretien dans les monuments historiques (indicateur 1.1), axe majeur de la politique patrimoniale du ministère, l’indicateur relatif à la part des crédits d’entretien par rapport aux crédits de restauration consacrés aux monuments historiques dépasse, comme l’an dernier, le niveau minimum préconisé par l’audit de modernisation d’avril 2006 sur « la modernisation et la rationalisation de la maîtrise d’ouvrage et de la maîtrise d’œuvre sur les monuments historiques » (15 %). Il témoigne du fort engagement du Centre des monuments nationaux (CMN), ainsi que des DRAC qui portent au niveau local la politique du ministère en la matière. En matière d’archéologie préventive (indicateur 1.2), les taux de prescription, tant de diagnostics que de fouilles préventives, constatés en 2018 s’inscrivent dans la politique raisonnée du ministère. Le dépassement de la cible pour le taux de prescription de diagnostic s’explique essentiellement par la physionomie des prescriptions qui évoluent : les services régionaux d’archéologie (SRA) reçoivent plus de dossiers urbains et péri-urbains dans le cadre de la densification urbaine, zones propices aux prescriptions d’archéologie ; la mise en place d’un maillage plus efficace de zones de présomption de prescription d’archéologie favorise aussi la hausse de ce taux. Dans ce contexte, la conformité du taux de prescription de fouilles (1,98 %) avec la cible fixée souligne la bonne maîtrise des prescriptions malgré l’évolution des types d’aménagement. Concernant la qualité de la maîtrise d’ouvrage État (indicateur 1.3), le ministère a poursuivi ses efforts pour s’assurer à la fois du respect des coûts des opérations réalisées par l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC) et du respect de la programmation des projets de restauration des monuments historiques réalisés en DRAC. Concernant le respect des coûts des opérations conduites par l’OPPIC, le premier sous-indicateur, qui porte sur les opérations réalisées sous convention-cadre, reste, en 2018, conforme à la cible : la proportion entre le coût total à la réception des travaux et le coût prévu dans l’avant-projet définitif (APD) des opérations passées sous conventions-cadre terminées dans l’année s’établit à 96,89 %. Ce résultat s’explique à la fois par une optimisation soutenue des évaluations des coûts globaux initiaux, la fusion d’appels d’offre, la qualité des offres des prestataires retenus et la non mobilisation des enveloppes d’aléas. Il convient de noter que ce résultat repose sur un nombre d’opérations plus important en 2018 (15 opérations) qu’en 2017 et 2016 (respectivement 6 et 7 opérations). Le chiffre 2018 du second indicateur est également conforme à la cible : pour les opérations sous convention de mandat de maîtrise d’ouvrage en cours et terminées dans l’année, la proportion entre le coût total et le coût prévu dans les conventions de mandats initiales (corrigées uniquement des révisions de prix), qui s’élève à 111,25 %, est inférieure à la cible de 115 %, seuil pour lequel il est estimé que les modifications n’ont pas d’impact sur la structure du projet, par analogie au seuil maximum de tolérance accepté pour les maîtres d’œuvre. Ce sous-indicateur, conforme à la cible depuis cinq ans, témoigne des efforts engagés en matière de suivi des investissements structurants du programme.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 29 -->
 
 ### OBJECTIF N° 2
 
@@ -636,7 +613,6 @@ Commentaires techniques
 Source des données : 1ère et 2ᵉ lignes : elles prennent en compte l’ensemble des musées nationaux (liste établie par le code du patrimoine) sous tutelle de la direction générale des patrimoines relevant du programme 175. À compter  du RAP 2018,  l’EPPPD est intégré au périmètre de calcul de cet indicateur, les crédits et emplois de cet opérateurs ayant été transférés du programme 224 au programme 175. 3ᵉ ligne : enquête nationale du service interministériel des Archives de France de la direction générale des patrimoines auprès de ses réseaux de services d’archives publiques. Compte tenu des délais de collecte des données, les résultats figurant en année n correspondent à ceux de la fin de l’année n-1. Mode de calcul : 1ère ligne : moyenne des taux d’ouverture quotidiens pondérés par la surface (le taux d’ouverture quotidien correspond au rapport entre les surfaces ouvertes au public et les surfaces totales ouvrables de présentation des collections permanentes).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 La valeur de l’indicateur est (N1xN2) / (N3xN4) avec : N1 = nombre total de m² de présentation des collections permanentes réellement ouverts au public ; N2 = nombre réel d’heures d’ouverture au public ; N3 = nombre total de m² de présentation des collections permanentes en état d’être ouverts au public ; N4 = nombre théorique d’heures d’ouverture au public. 2ᵉ ligne : I = N1/N2 exprimé en euros par m² de salles ouvertes avec : N1 : coût total de la surveillance de jour des collections permanentes dans les musées nationaux, avec N1 = X1 + X2 + X3 avec : X1 : dépenses de personnel des corps de surveillance de jour des collections permanentes dont vacations ; X2 : coût de la sous-traitance éventuelle de la surveillance de jour des collections permanentes ; X3 : coût de maintenance des outils de surveillance, des postes de contrôle et des équipements de sécurité des collections permanentes (caméras, câbles, détecteurs, contacteurs, etc.) ; N2 : nombre total de m² de présentation des collections permanentes ouverts dans les musées nationaux. 3ᵉ ligne : Périmètre : ensemble des services d’archives nationales (SCN), des services d’archives départementales (soit 104 services). I = N1 / N2, exprimé en %, où : N1 = nombre de documents mis en ligne au sein du périmètre en année n ; N2 = nombre de documents numérisés en année n.
 
@@ -657,7 +633,6 @@ Commentaires techniques
 Source des données : 1ère et 2ᵉ lignes : Centre des monuments nationaux (CMN) (Observatoire des publics), Domaine national de Chambord, Cité de l’architecture et du patrimoine (CAPA), musées nationaux relevant du programme 175 « Patrimoines » (statistiques sur les musées nationaux services à compétence nationale de l’Établissement public de la Réunion des musées nationaux et du Grand Palais des Champs-Élysées, données des musées nationaux opérateurs et services à compétence nationale), Archives nationales (SCN AN, sites de Paris et de Pierrefitte-sur-Seine), et SCN ANMT (Roubaix). La comptabilisation de la fréquentation des salles de travail des Archives nationales ne fait plus partie du périmètre de calcul à compter du RAP 2015. Le SCN ANOM (site d’Aix-en-Provence) ne reçoit que des lecteurs en termes de fréquentation. 3ᵉ ligne : Centre des monuments nationaux (CMN) (Observatoire des publics), Domaine national de Chambord, Cité de l’architecture et du patrimoine (CAPA), musées nationaux relevant du programme 175 « Patrimoines » (statistiques sur les musées nationaux services à compétence nationale de l’Établissement public de la Réunion des musées nationaux et du Grand Palais des Champs-Élysées, données des musées nationaux opérateurs et services à compétence nationale). Mode de calcul : 1ère ligne : l’indicateur est égal à la somme des entrées payantes et gratuites des musées nationaux, des monuments nationaux ouverts à la visite, gérés par le CMN et du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA) + la somme des scolaires accueillis par les services éducatifs des Archives nationales, des visiteurs reçus dans le cadre de l’offre culturelle. La fréquentation des grandes manifestations nationales (Journées Européennes du Patrimoine, nuit des musées, etc.) est intégrée. 2ᵉ ligne : I = I1 / I2 exprimé en % avec : I1 = somme des personnes de moins de 18 ans ayant fréquenté les musées nationaux, les monuments nationaux, ouverts à la visite, gérés² par le CMN et du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA) + somme des scolaires accueillis par les services éducatifs des Archives nationales ; I2 = somme des entrées payantes et gratuites (collections permanentes, expositions culturelles, offres culturelles) des musées nationaux, des monuments nationaux ouverts à la visite gérés par le CMN et du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA) + somme du nombre de scolaires (âgés de 6 à 18 ans) reçus par les services éducatifs des Archives nationales (SCN AN (sites de Paris et de Pierrefitte-sur-Seine), SCN ANMT (site de Roubaix)) et du nombre de visiteurs reçus dans le cadre de l’offre culturelle et scientifique toutes manifestations confondues. 3ᵉ ligne : I = I1 / I2 exprimé en % avec : I1 = somme des 18-25 ans résidents de l’Union européenne ayant fréquenté les collections permanentes des musées nationaux, des monuments nationaux et des collections permanentes de la CAPA ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 31 -->
 
 I2 = somme des visites (payantes et gratuites) dans l’année des collections permanentes des musées nationaux du programme Patrimoines, des monuments nationaux (monuments nationaux ouverts à la visite et gérés par le CMN et le Domaine national de Chambord) et des collections permanentes de la CAPA.
 
@@ -681,17 +656,14 @@ Source des données et mode de calcul de l’indicateur : Enquête annuelle de s
 La diffusion et la transmission des œuvres patrimoniales constituent un axe fondamental des politiques conduites par le ministère. C’est pourquoi les indicateurs retenus mesurent l’accessibilité physique des collections au public, le niveau et la diversification de la fréquentation physique, ainsi que la satisfaction du public accueilli. D’une manière générale, les résultats pour l’année 2018 en matière de diffusion sont en ligne avec les objectifs retenus et confirment notamment le retour à des niveaux élevés de fréquentation dans les musées et monuments, après une année 2016 atypique marquée par les attentats.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 En matière de fréquentation physique des institutions patrimoniales et architecturales (indicateur 2.2), les résultats 2018 constituent un record pour le panel, avec plus de 46 millions de visites, soit une hausse de 8 % par rapport à 2017. Dans le détail, on observe une hausse de 8 % de la fréquentation pour les musées nationaux et de 7,5 % pour les monuments nationaux, ce qui confirme le retour du public dans l’ensemble des institutions culturelles, après l’important repli enregistré en 2016 puis le progressif retour à la normale constaté en 2017. Dans ce contexte, la fréquentation enregistrée pour l’année 2018 excède même le niveau exceptionnel enregistré en 2014 (43,6 millions de visites). Au sein des musées nationaux, la hausse de fréquentation est principalement portée par la performance du musée du Louvre (+ 26 % en un an, avec presque 10,2 millions de visites) mais aussi par les très bons résultats du MUCEM (+22 %), de la CAPA (+62,5 %), du musée d’Orsay (+6%), du musée du Quai Branly – Jacques Chirac (+8 %) et du Château de Versailles (+5 %). Plusieurs institutions se sont distinguées en 2018 par le succès de leur programmation culturelle à l’instar du musée du Louvre et de l’attractivité des expositions « Campana : un rêve d’Italie » et « Delacroix – 1798-1869 ». On peut citer également le musée d’Orsay, qui a bénéficié du grand succès de l’exposition « Picasso, bleu et rose », et le musée du Quai Branly, avec son exposition consacrée aux « Peintures des lointains ». Seuls quelques établissements, dont les musées des Arts décoratifs, Guimet et Rodin, ont vu leur fréquentation globale s’éroder par rapport à 2017 (respectivement -65 %, -24 % et -13 %). Ce recul s’explique pour l’essentiel par un retour à un niveau de fréquentation traditionnel, après des grands succès de programmation d’expositions temporaires en 2017. La fréquentation des monuments nationaux enregistre une hausse de 7,5 % en 2018 avec plus de 11 millions de visites. Ces résultats en nette progression sont largement corrélés aux performances des monuments les plus inscrits dans les circuits de tourisme internationaux, confirmant par conséquent le retour des touristes étrangers sur le territoire : cinq monuments parisiens (l’Arc de Triomphe avec +6 %, la Sainte-Chapelle avec +20 %, le Panthéon avec +18 %, les tours de Notre-Dame avec +9 % et la Conciergerie avec +13 %), mais aussi le Mont Saint-Michel (+12 %) se distinguent par la progression de leur fréquentation. En outre, le léger recul de la fréquentation du domaine de Chambord (-3,4 %) doit être nuancé compte tenu de l’affluence exceptionnelle suscitée en 2017 par la mesure ponctuelle de gratuité accordée aux résidents du Loir-et-Cher. La politique du ministère en faveur du jeune public s’est poursuivie en 2018. Le nombre de visites des moins de 18 ans (en visite scolaire ou non) accueillis par les musées nationaux et monuments nationaux ainsi que par les services d’Archives nationales est en forte hausse (+13,9 %). La cible de 16 % de moins de 18 ans, exprimée en part de la fréquentation totale, n’est pas atteinte cette année encore mais gagne presque 1 point par rapport à 2017. Cette progression s’explique à la fois par le retour en nombre des scolaires dans les institutions patrimoniales, après les années 2015 et 2016 marquées par les attentats, ainsi que par la richesse des programmes et ateliers à destination des jeunes publics mis en place par les musées et les monuments. Au sein des musées nationaux, la part du jeune public représente 13,5 % de la fréquentation totale, soit plus de 4,4 millions de visites en 2018. Pour les monuments nationaux, elle s’établit à 17 %, soit plus de 1,8 million de visites chez les moins de 18 ans. Les mesures de gratuité en faveur des 18-25 ans résidents de l’Union européenne ont bénéficié à plus de 33 millions de 18-25 ans dans les établissements relevant du programme « Patrimoines » depuis l’entrée en vigueur de la mesure en avril 2009, dont 4,2 millions en 2018. La part des 18-25 ans dans la fréquentation des monuments nationaux et des collections permanentes des musées nationaux s’établit à 10,75 % en 2018, soit un niveau conforme à la valeur prévisionnelle attendue (>10 %). Le nombre de visiteurs entre 18 et 25 ans a progressé de 18 % par rapport à 2017, porté par les bons résultats d’établissements emblématiques d’Île-de-France (Musée du Louvre, Musée d’Orsay, Musée de l’Orangerie, CNAC-GP et Château de Versailles). En outre, la part des jeunes dans la fréquentation globale reste, cette année encore, plus élevée dans les musées nationaux (11,5 % de la fréquentation des collections permanentes) que dans les monuments nationaux (8,8 %).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 33 -->
 
 Au-delà d’une politique d’élargissement de l’accès des institutions aux publics, le ministère de la culture poursuit ses efforts pour offrir aux visiteurs des institutions et des sites patrimoniaux une offre de qualité et cherche constamment à améliorer leur satisfaction. La direction générale des patrimoines organise des enquêtes régulières afin d’analyser l’appréciation des visiteurs (indicateur 2.3) sur les apports culturels, les dispositifs de médiation ou encore le confort et les services. En 2018, le taux de visiteurs pour lesquels la visite a dépassé leurs attentes atteint 23,5 % dans les musées nationaux concernés (soit une hausse de 1,3 points par rapport à 2016), sans pour autant atteindre la cible fixée (26 %). Cette légère hausse peut s’expliquer pour partie par la période d’enquête (en été plutôt qu’en automne), à la haute saison touristique : les visiteurs qui déclarent que l’expérience de visite a dépassé leurs attentes sont statistiquement plus souvent des touristes internationaux. Dans les monuments nationaux, le taux atteint 17,8 % ; cette baisse sensible au regard des performances des années antérieures semble notamment liée à une évolution du périmètre de l’enquête. En 2018, deux monuments emblématiques très fréquentés (le Mont-Saint-Michel et le Panthéon) sont en effet exclus du panel : leur taux très élevé de dépassement des attentes des visiteurs enregistré dans la précédente enquête (respectivement 26 % et 29,5 %) constituent donc l’un des facteurs d’explication de l’évolution constatée en 2018. La même analyse s’applique aux résultats au score de recommandation dans les monuments nationaux, où ce dernier enregistre un recul sensible entre 2016 (51,3 points) et 2018 (41,3 points). Or, en 2016, le score du Mont-Saint-Michel (65 points) pesait fortement sur les résultats de l’indicateur. Dans les musées nationaux, le score de recommandation atteint 46,2 points, en recul de 3,5 points par rapport à 2016 et mais en progression de 1,7 points par rapport à 2015. Ce score en léger retrait par rapport à la cible peut notamment s’expliquer par la période de l’enquête : la grande affluence en période de haute saison touristique peut constituer un facteur important de mécontentement. Il est à noter que d’autres facteurs endogènes aux établissements (tels que la programmation culturelle) peuvent influencer ces résultats. Concernant l’accessibilité physique des collections (indicateur 2.1), les résultats sont légèrement inférieurs aux cibles. Pour les musées nationaux dépendant du programme « Patrimoines », le taux d’ouverture des salles des collections permanentes est, en 2018, en deçà de la valeur attendue des 95 %, notamment en raison des fermetures liées à des travaux, raccrochages ou installations d’expositions (Musées Magnin, les Eyzies, le Château de Pau, par exemple), de mouvements sociaux et d’intempéries (comme à Port-Royal ou au Musée d’Ecouen). Il se maintient néanmoins à un niveau élevé de plus de 90 %, en ligne avec les performances 2016 et 2017. L’indicateur sur le coût de la surveillance de jour des collections permanentes des musées nationaux reste dans la cible fixée pour 2018, et à un niveau équivalent par rapport à 2017. Cette stabilité s’explique par une maîtrise des coûts à surface d’ouverture constante mais aussi par l’évolution de la structure salariale des établissements. Les résultats restent cependant hétérogènes d’un musée à l’autre, en raison des fermetures pour travaux de certains espaces muséographiques mais surtout de la disparité des équipements et de la configuration des locaux. Pour les archives nationales, la part des documents textuels et iconographiques mis en ligne par les services d’archives publiques s’établit à 79 %, en retrait de 1 point de la cible fixée, mais en nette progression au regard des performances des années précédentes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 3
 
@@ -726,14 +698,12 @@ Commentaires techniques
 Source des données : Comptes financiers des musées nationaux suivants : CNAC-GP, Louvre, Versailles, Rodin, Henner-Moreau, Orsay-Orangerie, Guimet, Quai Branly, Arts décoratifs, Château de Fontainebleau, MuCEM et musée Picasso. Comptes financiers du Centre des monuments nationaux (CMN), du Domaine national de Chambord et de la Cité de l’architecture et du patrimoine (CAPA). Mode de calcul : La méthodologie de calcul de l’indicateur a été adaptée cette année au passage à la gestion budgétaire et comptable publique : cette évolution n’emporte toutefois qu’un effet très marginal sur les résultats par rapport au calcul retenu au titre des précédents exercices. Mise à jour de la méthodologie : (N1 – N3) / (N2 – N3 + N4) avec : N1 = montant des « Autres produits » issu du tableau de situation patrimoniale du dernier budget de l’année N ; N2 = montant du « Total des produits » issu du tableau de situation patrimoniale du dernier budget de l’année N ; N3 = somme des produits non encaissables issus du tableau de situation patrimoniale du dernier budget de l’année N (reprises sur amortissements, dépréciations et provisions + produits de cession d’éléments d’actifs + quote-part reprise au résultat des financements rattachés à des actifs). N4 = Valorisation du personnel T2 Il est à noter que le résultat de l’indicateur en 2017 ne prend pas en compte le produit exceptionnel lié au deuxième versement de la licence de marque du Louvre Abu Dhabi (d’un montant 73,4 millions d’euros), afin de ne pas créer d’exception statistique dans la chronique historique des valeurs. En considérant ce versement, le taux de ressources propres du Louvre serait passé de 56,6 % à 67,1 % en 2017 et le taux de ressources propres global aurait atteint 55,78 %.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le ministère de la culture a poursuivi ses efforts en 2018, d’une part, pour mobiliser ses partenaires publics ou privés afin de les inviter à participer aux opérations de travaux de restauration des monuments historiques et, d’autre part, pour accroître la part de ressources propres des établissements publics et des organismes patrimoniaux placés sous sa tutelle. Concernant les travaux de restauration des monuments historiques n’appartenant pas à l’État (indicateur 3.1), l’effet de levier de la participation de l’État atteint la valeur cible fixée par le ministère. En effet, pour 1 € engagé par l’État, les partenaires ont engagé 2,04 €. Ce niveau se situe en légère baisse par rapport aux valeurs 2016 et 2017, sous l’effet du renfort du soutien de l’État sur les territoires à compter de 2018, dans le cadre du fonds incitatif et partenarial en faveur du patrimoine des petites communes (15M € délégués en AE). Hors effet de périmètre lié à la mise en place de ce fonds, l’effet de levier s’établit à 2,28 €, soit une valeur conforme aux niveaux enregistrés en 2016 et 2017. Ce résultat est le fruit de la politique, définie par l’administration centrale et mise en œuvre par les DRAC, qui vise à moduler les subventions en fonction de la capacité financière des propriétaires autres que l’État, afin d’augmenter l’impact de ses interventions. Ces efforts devront être poursuivis dans les prochaines années. Concernant le taux de ressources propres des institutions patrimoniales (indicateur 3.2), les résultats 2018 (54,46 %) dépassent sensiblement la cible fixée à 50 % et affichent une amélioration de 2,8 points par rapport à 2017 (51,7 %). Ce résultat est largement corrélé à la hausse de 8 % de la fréquentation en 2018 par rapport à 2017, dans un contexte de retour des publics, notamment étrangers et scolaires, dans les institutions patrimoniales. Portée par la hausse des recettes de billetterie, la progression du taux de ressources propres est particulièrement sensible au Louvre (+ 9 points, en prenant pour base 2017 le taux retraité de la licence de marque perçue), à la CAPA (+ 5 points), au musée Picasso (+ 3 points) et au château de Fontainebleau (+3 points). Toutefois, il convient de souligner que l’augmentation globale du taux des ressources propres sur l’ensemble du programme 175 est largement corrélée aux performances du musée du Louvre, ce qui masque des réalités très diverses d’un établissement à l’autre.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -766,7 +736,6 @@ Le ministère de la culture a poursuivi ses efforts en 2018, d’une part, pour 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 37 -->
 
 <!-- tableau id=p037-t256 pages=37 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -795,7 +764,6 @@ Le ministère de la culture a poursuivi ses efforts en 2018, d’une part, pour 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -846,7 +814,6 @@ Le ministère de la culture a poursuivi ses efforts en 2018, d’une part, pour 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -885,7 +852,6 @@ Le ministère de la culture a poursuivi ses efforts en 2018, d’une part, pour 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -928,7 +894,6 @@ Le ministère de la culture a poursuivi ses efforts en 2018, d’une part, pour 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 41 -->
 
 <!-- tableau id=p041-t138 pages=41 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -978,7 +943,6 @@ Le ministère de la culture a poursuivi ses efforts en 2018, d’une part, pour 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1010,20 +974,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1070,7 +1030,6 @@ Les crédits portés au titre du programme 175 « Patrimoines » au sein du proj
 À l’occasion des débats parlementaires, des amendements (II-9 et II-311) ont majoré les crédits du programme à hauteur de 0,12 M€, portant le montant inscrit en loi de finances initiales pour 2018 à 927,34 M€ en AE et 897,44 M€ en CP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1121,7 +1080,6 @@ Il convient enfin de préciser qu’aucun crédit n’a été ouvert ou annulé 
 Dans le cadre du schéma de fin de gestion, l’intégralité de la réserve a été levée permettant de financer des opérations d’entretien et de restauration de monuments historiques.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 47 -->
 
 4 M€ en CP ont ainsi été versés à l’OPPIC au titre de la restauration du Pont de Martrou à Rochefort et 21 M€ en AE et 17 M€ en CP ont été provisionnés par versement au CMN au titre des opérations de restauration concernant les monuments retenus dans le cadre de la mission confiée à Stéphane Bern « Patrimoine en péril ». Le reliquat de crédits, d’un montant de 1,18 M€ en AE et 0,28 M€ est venu abonder les crédits disponibles pour les opérations de restauration de monuments hors périmètre de la mission Bern.
 
@@ -1159,7 +1117,6 @@ Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p048-t148 pages=48 -->
 - **Titre** : CPER 2015-2020
@@ -1194,7 +1151,6 @@ Après une phase de négociation menée au premier semestre 2015, l’ensemble d
 Un premier ajustement est intervenu en 2016 conformément à la circulaire du Premier ministre du 8 mars 2016 adressée aux préfets de région afin d’ajuster le contenu des contrats aux nouvelles priorités avec d’éventuelles modifications de programmation et de répartition des crédits dans un cadre budgétaire global inchangé. Dans le cadre de cette révision, des crédits complémentaires ont été arbitrés par le Premier Ministre en septembre 2016, augmentant ainsi le montant de l’enveloppe contractualisée (11,02 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 49 -->
 
 Un second ajustement est intervenu en 2018 afin d’ajuster les montants de certaines opérations inscrites au titre des CPER 2015-2020 (5,7 M€) notamment pour intégrer le montant de l’opération relative au Musée Savoisien de Chambéry dont le montant n’était pas connu au moment de la conclusion des CPER (3,5 M€).
 
@@ -1298,10 +1254,8 @@ L’exécution des crédits sur les opérations CPER s’élève en 2018 à 17,8
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 51 -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p052-t161 pages=52 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1337,7 +1291,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 53 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1372,7 +1325,6 @@ Les restes à payer sur les crédits gérés par les DRAC concernent essentielle
 - des musées territoriaux (8 %), au titre de la rénovation du musée des beaux-arts de Dijon (2,28 M€) en Bourgogne, la rénovation du musée Dobrée à Nantes (1,97 M€) en Pays-de-la-Loire ou la restructuration du musée savoisien de Chambéry (3,28 M€) en Auvergne-Rhône-Alpes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1409,7 +1361,6 @@ L’action 01 « Monuments historiques et patrimoine monumental » distingue les
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
 <!-- tableau id=p055-t139 pages=55 -->
 - **Titre** : Tableau général des crédits consacrés à l'entretien et à la restauration des monuments historiques
@@ -1466,7 +1417,6 @@ Ces crédits correspondent aux crédits de fonctionnement courant à hauteur de 
 - les crédits déconcentrés : 14,08 M€ en AE et 14,28 M€ en CP au titre de l’entretien des monuments historiques appartenant à l’État répartis sur l’ensemble du territoire. Les autres crédits de fonctionnement sont constitués des subventions pour charges de service public à hauteur de 6,23 M€ en AE=CP. Ces crédits sont destinés au Centre des monuments nationaux (CMN) pour l'entretien des monuments nationaux dont il a la charge (5,45 M€) mais également au financement des travaux d’entretien du musée du Louvre (0,47 M€ en AE=CP) et de l’opéra de Paris (0,30 M€ en AE=CP).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 2. DÉPENSES D’INVESTISSEMENT :64,90 M€ en AE et 79,49 M€ en CP
 
@@ -1493,7 +1443,6 @@ Il s’agit des crédits déconcentrés d’investissement finançant la restaur
 Ces dépenses comprennent par ailleurs les versements effectués par les DRAC dans le cadre du fonds partenarial et incitatif visant à aider les collectivités à faibles ressources à entretenir leurs monuments historiques , mis en place en 2018. D’un montant de 14,49 M€ en AE et 2,30 M€ en CP, les aides de l’État ont d’ores et déjà permis d’engager près de 150 opérations d’entretien et de restauration dans onze régions, pour un montant total d’opérations estimé à 40 M€ tous financements confondus.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 57 -->
 
 \4. DÉPENSES D’OPÉRATIONS FINANCIÈRES : 59,14 M€ en AE et 54,14 M€ en CP 11,57 M€ en AE= CP ont été versés aux opérateurs monuments historiques ci-dessous au titre de leur dotation en fonds propres (hors Centre des monuments nationaux et grands projets).
 
@@ -1536,7 +1485,6 @@ L'écart entre la LFI et l'exécution s'explique notamment par :
 - des compléments à hauteur 2,67 M€ en AE et 2,24 M€ en CP au titre de diverses opérations d’investissement, notamment pour ce qui concerne le schéma directeur de Versailles.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### II - AUTRES CRÉDITS DU PATRIMOINE MONUMENTAL (20,51 M€ en AE et 20,49 M€ en CP) 1.DÉPENSES DE FONCTIONNEMENT : 16,32 M€ en AE et 16,63 M€ en CP
 
@@ -1572,7 +1520,6 @@ Les écarts entre la LFI et l’exécution 2018 s'expliquent notamment, après a
 - Crédits centraux : 0,25 M€ en AE et 0,10 M€ en CP ont été exécutés au titre des investissements courants des SCN du champ patrimonial (conservation, restauration des collections et numérisation de documents d'archives).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 59 -->
 
 - Crédits déconcentrés :0,27 M€ en AE et 0,20 M€ en CP correspondant à des études menées préalablement menées à la constitution de sites patrimoniaux remarquables, notamment en Occitanie.
 
@@ -1613,7 +1560,6 @@ Les écarts entre la LFI et l’exécution 2018 s'expliquent notamment, après a
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p060-t151 pages=60 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -1654,7 +1600,6 @@ Dépenses de fonctionnement courant : 4,49 M€ en AE et 3,71 M€
 La subvention versée pour le fonctionnement de la Cité de l'architecture et du patrimoine (CAPA) s’est établie à 17,59 M€ en AE=CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 61 -->
 
 L’écart avec la LFI, d’un montant de 0,33 M€, s’explique par l’octroi d’une dotation complémentaire qui a permis notamment de financer une exposition relative aux trois derniers lauréats du grand prix national d’architecture ainsi que le concours biennal des jeunes architectes paysagistes européens.
 
@@ -1701,7 +1646,6 @@ Les crédits alloués aux collectivités territoriales ont permis de financer :
 - les dispositifs liés aux villes et pays d’art et d’histoire (VPAH) pour 2,85 M€ en AE et 2,30 M€ en CP ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - l’élaboration des études préalables et des documents de gestion relatifs aux sites patrimoniaux remarquables, mais également des travaux engagés par les propriétaires publics aux abords de monuments historiques en secteurs sauvegardés à hauteur de 1,01 M€ en AE et 1,23 M€ en CP ;
 
@@ -1754,7 +1698,6 @@ Les dépenses de fonctionnement s’élèvent à 290,97 M€ en AE et 285,55 M�
 - Crédits centraux : 27,70 M€ en AE et 22,11 M€ en CP
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 63 -->
 
 Ce montant comprend une consommation négative d’un montant de -0,10 M€ correspondant à un retrait d’engagement juridique effectué en cours de gestion.
 
@@ -1777,7 +1720,6 @@ Au regard de la LFI 2018, l'exécution présentée ci-dessus intègre les crédi
 - Crédits déconcentrés : 0,10 M€ en AE et 0,28 M€ en CP Ces crédits ont été exécutés en DRAC pour des dépenses de fonctionnement spécifiques et ponctuelles. Subventions pour charges de service public : 263,16 M€ en AE=CP Les subventions pour charges de service public des opérateurs se décomposent de la façon suivante : 1. Les opérateurs strictement muséaux : Louvre, Branly, Orsay, Guimet, Fontainebleau, Picasso, Henner - Moreau, MuCEM.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p064-t164 pages=64 -->
 - **Titre** : Les crédits de fonctionnement pour charges de service public de ces opérateurs s'élèvent à 150,66 M€ en AE=CP. Ils sont répartis comme suit :
@@ -1829,7 +1771,6 @@ L’écart entre la LFI et l’exécution, d’un montant de 1,98 M€ en AE=CP,
 \3. Les opérateurs dont l’activité muséale n’est pas prépondérante : Institut national d’histoire de l’art et Réunion des musées nationaux-Grand Palais.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 65 -->
 
 <!-- tableau id=p065-t141 pages=65 -->
 - **Titre** : Les crédits de fonctionnement pour charges de service public des opérateurs ayant une activité « non muséale » s'élèvent à 24,60 M€ en AE=CP.
@@ -1884,7 +1825,6 @@ Les dépenses d’investissement de l’action 03 s’élèvent à 5,33 M€ en 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les dépenses d’intervention de l’action 03 s’élèvent à 27,51 M€ en AE et 24,07 M€ en CP
 
@@ -1939,7 +1879,6 @@ Les dépenses d’intervention de l’action 03 s’élèvent à 27,51 M€ en A
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 67 -->
 
 <!-- tableau id=p067-t147 pages=67 -->
 - **Titre** : Ces crédits ont permis de financer les investissements des établissements suivants :
@@ -1984,7 +1923,6 @@ L’écart entre la LFI et l’exécution constatée s’élève à 5,50 M€ en
 Les dépenses de fonctionnement de l’action 04 s’élèvent à 17,14 M€ en AE et 15,86 M€ en CP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les dépenses de fonctionnement courant pour les archives s’élèvent à 16,98 M€ en AE et 15,69 M€ en CP.
 
@@ -2027,7 +1965,6 @@ Les dépenses d’investissement de l’action 04 s’élèvent à 5,73 M€ en 
 - SIAF :1,70 M€ en AE et 1,57 M€ en CP pour le projet informatique VITAM et 0,39 M€ en AE et 0,43 M€ en CP au titre du système d’information archivistique.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 69 -->
 
 <!-- tableau id=p069-t151 pages=69 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2075,7 +2012,6 @@ Ces crédits ont principalement contribué au financement de la construction ou 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les crédits de fonctionnement de l’action 7 ont été consommés à hauteur de 40 000 € en AE=CP au titre du développement des publics, notamment via le Salon de l’apprentissage et des échanges linguistiques « Expolangues ».
 
@@ -2122,7 +2058,6 @@ Une subvention pour charges de service public a été versée au Centre des monu
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 71 -->
 
 <!-- tableau id=p071-t163 pages=71 -->
 - **Titre** : Les dépenses d’investissement s’élèvent à 3,56 M€ en AE=CP et se décomposent comme suit :
@@ -2162,7 +2097,6 @@ Les dépenses d’intervention, consommées à hauteur de 2,63 M€ en AE=CP, pe
 - deux tableaux de Pompeo Batoni, Cérès (L’été) et Bacchus (L’Automne), vers 1750-1764, pour le compte du musée des beaux-arts d’Orléans (0,17 M€) ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - un poème manuscrit d’Arthur Rimbaud, « Patience. D’un été » 1872, pour le compte de la ville de Charleville-Mézières (0,16 M€) ;
 
@@ -2206,7 +2140,6 @@ Au total, l’exécution de l’action 9 s’élève à 138,74 M€ en AE et 138
 - 115,26 M€ en AE=CP au titre du soutien aux opérations d’archéologie préventive détaillée ci-après :
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 73 -->
 
 ### DÉTAIL SUR LE SOUTIEN AUX OPÉRATIONS D’ARCHÉOLOGIE PRÉVENTIVE :
 
@@ -2259,7 +2192,6 @@ Ces investissements ont principalement été réalisés :
 - pour 0,08 M€ en AE et 0,10 M€ en CP au titre de fouilles programmées en Occitanie.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p074-t151 pages=74 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2303,7 +2235,6 @@ Ces crédits ont contribué au soutien d’associations agissant en faveur de la
 Ces crédits ont notamment permis la réalisation des fouilles programmées en région pour 4,42 M€ en AE et 4,19 M€ en CP.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 75 -->
 
 <!-- tableau id=p075-t151 pages=75 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -2320,7 +2251,6 @@ Ces crédits correspondent à la dotation en fonds propres allouée à l’INRAP
 L’écart avec la LFI correspond à l’application de la réserve de précaution.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -2347,7 +2277,6 @@ L’écart avec la LFI correspond à l’application de la réserve de précauti
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 77 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2379,7 +2308,6 @@ L’écart avec la LFI correspond à l’application de la réserve de précauti
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p078-t138 pages=78 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2402,7 +2330,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -20 -20
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 79 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2440,7 +2367,6 @@ La mise en place de réunions hebdomadaires de direction et l’instauration de 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 Compte tenu de la situation financière de l’établissement, aucune mise en réserve n’a été appliquée aux subventions.
 
@@ -2501,7 +2427,6 @@ Enfin, l’établissement a bénéficié d’un transfert de 10 k€ en provenan
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 81 -->
 
 Le résultat de l’année 2018 (+1,2 M€) est supérieur aux prévisions initiales. Cela fait suite à un niveau de charges de fonctionnement moins élevé que prévu initialement (-0,9 M€) ainsi qu’au soutien du ministère de la Culture en gestion.
 
@@ -2546,7 +2471,6 @@ En ce qui concerne la ventilation des dépenses par destination, les principales
 La répartition des dépenses est relativement stable : les dépenses liées aux fonctions support représentent environ 40 % du total, celles consacrées aux publics et aux collections s’élèvent à environ 30 % du total et les dépenses de programmation culturelle représentent environ 25 % du budget de l’établissement.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p082-t150 pages=82 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -2606,7 +2530,6 @@ Le solde budgétaire s’établit à +1,6 M€ et est très nettement supérieur
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 83 -->
 
 <!-- tableau id=p083-t126 pages=83 -->
 - **Unité** : (en milliers d’euros)
@@ -2654,7 +2577,6 @@ L’écart entre la prévision des emplois rémunérés par l’opérateur et la
 L’année 2018 a été une année exceptionnelle pour le Centre des monuments nationaux (CMN), qui a accueilli dans la centaine de monuments qui composent le réseau une fréquentation historique de 10,27 millions de visiteurs. Cette fréquentation record atteste de l’attractivité des monuments de l’établissement auprès des touristes français et étrangers et elle démontre la pertinence des multiples offres culturelles et événementielles proposées par les équipes du CMN sur l’ensemble du territoire.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 En matière de restauration et d’aménagement, l’année 2018 a été marquée par l’achèvement d’un certain nombre d’opérations d’envergure (réouverture du château de Ferney-Voltaire, ouverture de la maison des mégalithes à Carnac, mise en accessibilité et réaménagement des appartements de Marguerite d’Autriche au monastère royal de Brou…) et par la poursuite du chantier de l’Hôtel de la Marine, qui est entré dans la phase de restauration des intérieurs, en vue de son ouverture en 2020.
 
@@ -2698,7 +2620,6 @@ En 2018, le CMN a également lancé une réflexion sur la définition d’un sch
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 85 -->
 
 En fonctionnement, sur le programme 175 « Patrimoines », l’écart s’explique par :
 
@@ -2743,7 +2664,6 @@ Le CMN a par ailleurs bénéficié de transferts de 105 k€ en provenance du pr
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p086-t131 pages=86 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2794,7 +2714,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 87 -->
 
 La ventilation des dépenses de personnel a évolué en gestion avec une répartition plus fine selon les destinations. Leur taux d’exécution est proche de 100 %.
 
@@ -2843,7 +2762,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 38 239 7 824
 Le solde budgétaire s’établit à -7,8 M€. Ce solde est en amélioration de 39 M€ par rapport au budget initial 2018. La variation trouve son origine d'une part dans le décalage de décaissements liées à l'Hôtel de la Marine (-10 M€ par rapport au BI 2018), d'autre part dans l'augmentation des ressources propres (+4,6 M€ par rapport au BI 2018) et des subventions fléchées sur des projets spécifiques (+11 M€ par rapport au BI 2018).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p088-t151 pages=88 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2902,7 +2820,6 @@ La trésorerie est abondée de 44 M€ au terme de l’exercice 2018. La trésor
 Le plafond d’emploi des emplois rémunérés par l’établissement est respecté.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 89 -->
 
 ### CNAC-GP - Centre national d'art et de culture - Georges Pompidou
 
@@ -2948,7 +2865,6 @@ Le bilan d’achats 2018 sera présenté au conseil d’administration du 12 mar
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 L’écart entre les crédits votés en LFI 2018 et l’exécution 2018 sur le programme 175 « Patrimoines » s’explique en fonctionnement par :
 
@@ -2989,7 +2905,6 @@ L’établissement a aussi bénéficié de la participation financière (263 k�
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 91 -->
 
 <!-- tableau id=p091-t131 pages=91 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3042,7 +2957,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 En ce qui concerne la ventilation des dépenses par destination, on constate une évolution de -10,3 M€ en AE et de -11 M€ en CP entre le BI 2018 et le CF 2018.
 
@@ -3093,7 +3007,6 @@ Tout en restant négatif, le solde budgétaire (-1,7 M€) de l’année 2018 es
 Les recettes sont en baisse de 3,6 M€ par rapport à la prévision initiale. Les recettes propres sont en effet en recul de 5 M€ par rapport à la prévision initiale dont -1,5 M€ de mécénat et parrainage, -0,5 M€ de billetterie, -1,1 M€ de valorisation du domaine et -0,8 M€ de valorisation des collections.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 93 -->
 
 <!-- tableau id=p093-t151 pages=93 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3150,7 +3063,6 @@ L’établissement présente un taux d’exécution du plafond d’emploi de plu
 Par ailleurs, l'accroissement du nombre de conventions (expositions hors les murs, Centre Pompidou provisoires) a eu pour effet d'augmenter significativement le nombre de recrutements hors plafond (+14 ETPT).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 ### EPMQB - Etablissement public du musée du quai Branly
 
@@ -3177,7 +3089,6 @@ Le contrat d’objectifs et de performance couvrant la période 2018-2020 a ét�
 Le bilan 2017 et les perspectives d'achat 2018 ont été présentés au conseil d’administration de mars 2018.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 95 -->
 
 <!-- tableau id=p095-t144 pages=95 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3228,7 +3139,6 @@ L’établissement a aussi bénéficié d’une subvention provenant du fonds in
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p096-t131 pages=96 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3283,7 +3193,6 @@ Avertissement
 Par rapport à la prévision initiale, les taux de consommation d’AE et de CP sont proches de 100 %. Les dépenses relatives aux collections et à la programmation culturelle ont progressé respectivement de 7 % (soit +0,6 M€) alors que celles relatives aux publics (-0,3 M€, soit -6 %), aux bâtiments (-0,5 M€, soit -5 %) et aux fonctions supports (-1,2 M€, soit -5 %) marquent un recul par rapport à la prévision initiale.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 97 -->
 
 Les dépenses se répartissent de la façon suivante : 42 % sur les fonctions supports (dont le contrat multi-services) ; 15 % sur les bâtiments ; 8 % sur les publics ; 17 % sur la programmation culturelle et 18 % sur les collections.
 
@@ -3332,7 +3241,6 @@ Cela fait suite à une contraction des dépenses (-0,7 M€, soit -1 %) portant 
 Les recettes sont par ailleurs en progression (+0,9 M€, soit +2 %) par rapport au budget initial. Les recettes propres évoluent de 0,6 M€, dont 0,2 M€ au titre de la billetterie et 0,4 M€ au titre des activités commerciales.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p098-t151 pages=98 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3387,7 +3295,6 @@ Fin 2018, la trésorerie est abondée de 2 M€. Elle s’établit ainsi à 26,4
 L’écart entre les emplois autorisés sous plafond de l’opérateur et la réalisation est liée à de la vacance frictionnelle.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 99 -->
 
 ### EPV - Etablissement public du musée et du domaine national de Versailles
 
@@ -3436,7 +3343,6 @@ Le contrat de performance couvrant les années 2015-2017 étant arrivé à éch�
 Le bilan achat de l’année 2017, les prévisions pour l’année 2018 et les perspectives de la politique achats pour 2019-2021 ont été présentées au conseil d’administration du 15 mars 2018.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p100-t158 pages=100 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3484,7 +3390,6 @@ L’établissement a également bénéficié de subventions du programme 224, «
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 101 -->
 
 <!-- tableau id=p101-t131 pages=101 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3539,7 +3444,6 @@ En ce qui concerne la ventilation des dépenses par destination, les principales
 - la hausse des dépenses liées à la connaissance du patrimoine et à la diffusion culturelle (+1,7 M€).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p102-t150 pages=102 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3586,7 +3490,6 @@ En effet, les dépenses diminuent de 7 M€ par rapport au BI 2018, dont 6,3 M�
 Les recettes progressent de 28 M€. Cette évolution porte essentiellement sur les recettes propres de billetterie (+7,4 M€) et de mécénat (+21,4 M€).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 103 -->
 
 <!-- tableau id=p103-t151 pages=103 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3645,7 +3548,6 @@ Fin 2018, la trésorerie est abondée de 26 M€. Elle s’établit ainsi à 61,
 Les écarts entre le plafond 2018 notifié et l'exécution 2018 s'expliquent par le décalage de recrutements, toutes catégories confondues.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 ### Etablissement public du château de Fontainebleau
 
@@ -3684,7 +3586,6 @@ Par ailleurs, l’EPCF dispose pour son pilotage :
 A cela s’ajoute notamment une stratégie commerciale présentée au conseil d’administration de décembre 2018 et un plan de gestion des jardins.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 105 -->
 
 <!-- tableau id=p105-t158 pages=105 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3734,7 +3635,6 @@ L’établissement a également bénéficié de subventions du programme 224, «
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p106-t131 pages=106 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3791,7 +3691,6 @@ En ce qui concerne la ventilation des dépenses par destination, les principales
 - la légère hausse de l’enveloppe de fonctionnement en programmation culturelle (+12 %).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 107 -->
 
 <!-- tableau id=p107-t162 pages=107 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3851,7 +3750,6 @@ Tout en restant négatif (-0,1 M€), le solde budgétaire de l’année 2018 es
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p108-t139 pages=108 -->
 - **Unité** : (en milliers d’euros)
@@ -3899,7 +3797,6 @@ En gestion 2018, le plafond des emplois rémunérés par l’État en fonction d
 En 2018, et pour la deuxième année consécutive, Chambord a dépassé le seuil de 1 million de visiteurs, avec 1 017 836 visiteurs accueillis au sein du domaine. Au 1er juin 2018, le Domaine national de Chambord a repris en gestion le Grand parc de Rambouillet par décret n°2018-432 du 1er juin 2018 modifiant le décret statutaire du Domaine national de Chambord.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 109 -->
 
 <!-- tableau id=p109-t158 pages=109 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3941,7 +3838,6 @@ En investissement, l’écart entre les crédits votés et l’exécution 2018 s
 - le versement en gestion d’une subvention destinées à la mise aux normes de la zone d’élevage de Rambouillet (200 k€ en AE=CP).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p110-t149 pages=110 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3985,7 +3881,6 @@ Les actions de coopération culturelle et scientifique avec l’ensemble des act
 L’Inrap a par ailleurs poursuivi son activité de valorisation et de diffusion de l’archéologie auprès des publics. Cela s’est traduit en 2018 par la tenue de la 9eédition des Journées nationales de l’archéologie, l’organisation de 28 expositions temporaires en coproduction ou en partenariat, dont notamment l’exposition intitulée « Néandertal » (mars 2018 – janvier 2019, 153 000 visiteurs) au musée de l’Homme, des actions de médiation sur les chantiers, dans les centres de recherche et hors les murs, et enfin la proposition de 25 parcours d’éducation artistique et culturelle pour 58 classes (1 279 élèves concernés).
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 111 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -4027,7 +3922,6 @@ L’établissement a également bénéficié d’une subvention du programme 224
 Enfin, l’établissement a également bénéficié de transferts d’un montant total de 29,6 M€ dont 29,55 M€ (en AE=CP) au titre du financement du fonds national d’archéologie préventive et 0,08 M€ pour accompagner des actions de coopération, de valorisation et de formation.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -4072,7 +3966,6 @@ Le résultat de l’année 2018 s’élève à +1,1 M€, en progression de 2,9 
 La capacité d’autofinancement s’élève à 5,7 M€. Le niveau du fonds de roulement s’établit à 84 M€.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 113 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4136,7 +4029,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 16 815 7 636
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 Le solde budgétaire affiche un déficit de 7,6 M€, soit une amélioration de 9 M€ par rapport au BI 2018. Elle résulte d’une baisse conjuguée des recettes (-3 M€) et des dépenses (-12 M€). La moindre réalisation des recettes concerne principalement les recettes propres globalisées (-5 M€), atténuée partiellement par des recettes fiscales de la redevance d’archéologie préventive et les autres financements publics, constitués principalement par les indemnités journalières de sécurité sociale. La sous-exécution des dépenses (taux d’exécution de 96 % en AE et 93 % en CP) provient de l’enveloppe de personnel (-4 M€) dans le cadre de mesures visant à maîtriser la masse salariale de l’Inrap et de l’enveloppe de fonctionnement (-7 M€).
 
@@ -4176,7 +4068,6 @@ Le solde budgétaire affiche un déficit de 7,6 M€, soit une amélioration de 
 Le niveau de trésorerie à fin 2018 s’élève à 14,1 M€, soit une variation de trésorerie de +2,5 M€ par rapport à 2017. La trésorerie intègre les encaissements en 2018 du CICE 2014 (3,3 M€) et du CIR 2014 (12,9 M€) pour un total de 16,2 M€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 115 -->
 
 <!-- tableau id=p115-t149 pages=115 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4222,7 +4113,6 @@ En investissement, l’écart s’explique par le versement complémentaire en g
 L’établissement a également bénéficié d’une subvention du programme 224 « Transmission des savoirs et démocratisation de la culture » à hauteur de 216 k€ en AE=CP en compensation de la mesure de gratuité en faveur de la communauté éducative.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p116-t149 pages=116 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4264,7 +4154,6 @@ Le musée dispose d’un contrat d’objectifs et de performance pour la périod
 Un plan d'action achats a été présenté au conseil d'administration de mars 2019.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 117 -->
 
 <!-- tableau id=p117-t142 pages=117 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4311,7 +4200,6 @@ De plus, deux subventions ont été versées depuis le programme 224 « Transmis
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p118-t131 pages=118 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4369,7 +4257,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 119 -->
 
 Le MuCEM a fait évoluer la présentation de ses dépenses par destination entre le BI 2018 et le CF 2018. Du fait de leur faible montant, les dépenses destinées à la valorisation et diffusion culturelle ainsi que celles de recherche et d’enseignement fusionnent avec la destination collections/activités scientifiques de recherche.
 
@@ -4423,7 +4310,6 @@ En devenant excédentaire, le solde budgétaire de l’année 2018 est nettement
 Les recettes étant quasiment constantes par rapport aux prévisions initiales, le solde budgétaire du budget n’en est pas fortement modifié. La diminution des recettes propres de 0,4 M€ par rapport au budget initial (en dépit d’une amélioration des recettes de billetterie de 0,2 M€) est compensée par la progression des autres sources de financement.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p120-t164 pages=120 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4482,7 +4368,6 @@ Fin 2018, la trésorerie est abondée de 224 k€. Elle s’établit ainsi à 8,
 Le MuCEM a respecté le plafond d’emplois fixé, en loi de finances initiale 2018, à 64 ETPT.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 121 -->
 
 ### Musée d'Orsay et musée de l'Orangerie
 
@@ -4527,7 +4412,6 @@ Enfin, un nouveau schéma pluriannuel de politique immobilière est en cours de 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 L’écart entre les crédits votés en LFI 2018 et l’exécution 2018 sur le programme 175 « Patrimoines » s’explique en fonctionnement par :
 
@@ -4580,7 +4464,6 @@ L’établissement a également bénéficié de deux transferts du programme 186
 Le résultat de l’année 2018 s’établit à 216 k€ et est légèrement supérieur aux prévisions initiales (+42 k€).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 123 -->
 
 La capacité d’autofinancement (CAF) s’établit à 1,4 M€, soit une progression de 0,4 M€ par rapport aux prévisions initiales. Cette progression est principalement liée aux recettes encaissables (+0,3 M€). En effet, la progression des dépenses (+0,7 M€) porte essentiellement sur la dotation aux amortissements, comptabilisée comme charge non décaissable.
 
@@ -4621,7 +4504,6 @@ Entre le BI 2018 et le CF 2018, on constate une diminution globale des dépenses
 La répartition des dépenses est relativement stable : les dépenses liées aux bâtiments et domaines représentent l’essentiel des dépenses, avec 47 %. Les fonctions supports (17 %) sont suivies de la programmation et la production culturelle (14 %). Enfin, les dépenses liées aux collections et aux publics représentent chacune 11 % du budget de l’établissement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p124-t150 pages=124 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4666,7 +4548,6 @@ En contrepartie de l’utilisation de l’immeuble du 29, quai Voltaire, destin�
 Par rapport aux prévisions initiales, le solde budgétaire est en nette amélioration grâce à une diminution des dépenses (-7 %, soit -4,5 M€) portant essentiellement sur les investissements (-16 %) et dans une moindre mesure sur le personnel (-3 %). Les dépenses de fonctionnement ont progressé de 2 %. Enfin, les recettes ont progressé de 1,9 M€ (soit +4 %), dont 1,5 M€ au titre des recettes propres, par rapport au budget initial. La fréquentation et les recettes de billetterie ont en effet été meilleures qu’attendu.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 125 -->
 
 <!-- tableau id=p125-t151 pages=125 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4725,7 +4606,6 @@ Fin 2018, la trésorerie est prélevée de 10,8 M€. Elle s’établit ainsi à
 L’écart entre la prévision des emplois rémunérés par l’établissement et la réalisation 2018 s’explique principalement par des vacances de poste liées aux délais de recrutement.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 Par ailleurs, l’établissement a recruté des emplois hors plafond à hauteur de 20 ETPT contre 36 prévus initialement, dont des emplois mécénés (9 ETPT), des apprentis (9 ETPT) et un emploi d’avenir (1 ETPT).
 
@@ -4760,7 +4640,6 @@ Sur proposition de la ministre de la Culture, le Président de la République a 
 Le nouveau schéma pluriannuel de stratégie immobilière 2018-2023 (SPSI) a été remis au ministère en février 2019. Sa validation doit intervenir au cours du premier trimestre 2019.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 127 -->
 
 Le plan d’action achats 2018 (PAA) a été présenté lors du conseil d’administration de novembre 2017. Le PAA 2019 et la programmation à 4 ans ont été transmis aux tutelles le 20 décembre 2018.
 
@@ -4795,7 +4674,6 @@ En investissement, l’écart s’explique par le versement complémentaire en g
 Enfin, une subvention a été versée depuis le programme 224 « Transmission des savoirs et démocratisation de la culture » au titre de la compensation de la mesure de gratuité en faveur de la communauté éducative (836 k€ en AE=CP).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -4850,7 +4728,6 @@ En investissement, une amélioration des ressources de 8,4 M€ est constatée g
 - la valorisation des œuvres d’art, entrées dans l’actif grâce à des dons et legs.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 129 -->
 
 Le niveau des dépenses d’investissement (87 M€) augmente de 24 M€ par rapport au BI 2018 sous l’effet conjugué de l’IAF de -19,7 M€ ainsi que l’ouverture de crédits d’investissement complémentaires pour des acquisitions d’œuvres d’art (soit +4,1 M€ pour le livre d’Heures de François 1er, des plumiers safavides notamment). Les dépenses du centre de conservation du Louvre Liévin se sont élevées à 23 M€ en 2018.
 
@@ -4905,7 +4782,6 @@ En ce qui concerne la ventilation des dépenses par destination, les principales
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p130-t126 pages=130 -->
 - **Unité** : (en milliers d’euros)
@@ -4953,7 +4829,6 @@ On observe une légère baisse des dépenses totales (-2 %) entre le BI 2018 et 
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 131 -->
 
 <!-- tableau id=p131-t126 pages=131 -->
 - **Unité** : (en milliers d’euros)
@@ -5009,7 +4884,6 @@ Les effectifs hors plafond sont quant à eux en baisse. Cela s’explique essent
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 L’écart entre les crédits votés en LFI 2018 et l’exécution 2018 sur le programme 175 « Patrimoines » s’explique en fonctionnement par :
 
@@ -5053,7 +4927,6 @@ Le rapprochement administratif entre les deux anciens établissements publics, J
 En 2018, la fréquentation totale des deux musées s’est élevée à 55 059 visiteurs : 41 724 pour le musée Gustave Moreau et 13 335 pour le musée Jean-Jacques Henner.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 133 -->
 
 <!-- tableau id=p133-t158 pages=133 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5097,7 +4970,6 @@ L’établissement a également bénéficié d’une subvention du programme 224
 L’écart entre le plafond des emplois rémunérés par l’établissement et l’exécution est lié au recrutement sur une année pleine d’agents à temps incomplet.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 ### Musée Picasso
 
@@ -5149,7 +5021,6 @@ L’établissement a également bénéficié de subventions du programme 224 « 
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 135 -->
 
 L’écart entre la prévision des emplois rémunérés par l’opérateur et l’exécution en 2018 est liée à la vacance frictionnelle.
 
@@ -5178,7 +5049,6 @@ Le premier SPSI de l’établissement date du 13 décembre 2012. Il est en cours
 Un plan d’action achats est également présenté chaque année au conseil d’administration avec un objectif d’économies de 3 % par an sur le périmètre comptable des achats de l’établissement.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p136-t158 pages=136 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5228,7 +5098,6 @@ L’établissement a par ailleurs bénéficié :
 - de 210 k€ de transferts depuis le programme 224 « Transmission des savoirs et démocratisation de la culture » dont 30 k€ destinés à financer la diffusion des données publiques culturelles.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 137 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -5279,7 +5148,6 @@ Les dépenses d’investissement s’élèvent à 16,4 M€, en diminution de 12
 Il en résulte un apport au fonds de roulement de 17 M€, ce qui porte le niveau du fonds de roulement à 59 M€
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p138-t149 pages=138 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5325,7 +5193,6 @@ L’établissement s’est doté d’un plan d’action de la stratégie de resp
 L’EPPD dispose d’un plan action achats qui a pour principales finalités la rationalisation des dépenses de gardiennage, de fluide, de téléphonie et de reprographie.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 139 -->
 
 <!-- tableau id=p139-t170 pages=139 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5369,7 +5236,6 @@ Depuis le programme 224 « Transmission des savoirs et démocratisation de la cu
 Enfin, l’établissement a bénéficié d’un transfert de la délégation générale à la langue française et aux langues de France à hauteur de 10 k€ depuis le programme 175 ainsi que d’une subvention issue du Fonds de prévention de la délinquance et de la radicalisation (27 k€).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -5416,7 +5282,6 @@ Le niveau des dépenses d’investissement (1,3 M€) est moins élevé que pré
 L’exécution 2018 permet de dégager un apport au fonds de roulement de 0,8 M€, ce qui porte le niveau du fonds de roulement à 11 M€.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 141 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -5465,7 +5330,6 @@ En exécution 2018, les dépenses se répartissent comme suit : 28 % sur les bâ
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Patrimoines Programme n° 175 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p142-t126 pages=142 -->
 - **Unité** : (en milliers d’euros)
@@ -5527,7 +5391,6 @@ Le solde budgétaire de l’année 2018 (0,7 M€) est nettement supérieur aux 
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 175 Patrimoines 143 -->
 
 Fin 2018, la trésorerie est abondée de 110 k€. Elle s’établit ainsi à 10,7 M€.
 
@@ -5553,7 +5416,6 @@ Fin 2018, la trésorerie est abondée de 110 k€. Elle s’établit ainsi à 10
 L’écart entre la prévision des emplois et la réalisation en 2018 est consécutive à de la vacance frictionnelle.
 
 <!-- p. 145 -->
-<!-- entete-page: PROGRAMME 131 -->
 
 # Création
 
@@ -5570,7 +5432,6 @@ L’écart entre la prévision des emplois et la réalisation en 2018 est consé
 <!-- /sommaire -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5595,7 +5456,6 @@ Dans le cadre de cet ambitieux chantier, l’année 2018 a été consacrée à l
 Parallèlement, les travaux relatifs à l’instauration d’un observatoire de la création artistique se poursuivent. Placé auprès du ministre chargé de la Culture, il contribuera au recueil, à la centralisation et à l’analyse des données statistiques, sociologiques, économiques et sociales produites par l’État, les collectivités territoriales, les établissements publics et les personnes morales de droit public ou privé appartenant aux secteurs concernés. Cet observatoire permettra d’affiner l’évaluation de la politique en faveur de la création artistique. La loi LCAP a par ailleurs habilité le ministère de la Culture à collecter des informations de billetterie des entreprises de la création pour en faire l’un des outils principaux de l’observation de ce secteur. En vertu des dispositions de l’article 48 de cette loi, les entrepreneurs du spectacle vivant détenant une licence sont ainsi tenus de mettre à la disposition du ministre chargé de la Culture les informations de billetterie relatives d’une part au prix global payé par le spectateur, et d'autre part au nom du spectacle, au domaine, à la localisation et au type de lieu de chaque représentation. Grâce à ce dispositif législatif, le ministère de la Culture a mis en place un outil de remontée des données de billetterie, dénommé SIBIL. Si toutes les structures de spectacle vivant ont l’obligation de renseigner SIBIL depuis le 1 er juillet 2018, un déploiement progressif est prévu. A la fin 2018, opérateurs de l’État, structures labellisées, scènes conventionnées et théâtres lyriques d’intérêt national, soit environ 350 structures, ont renseigné des données dans SIBIL. Les moyens pour renforcer la création indépendante et la diffusion des œuvres dans l’ensemble des territoires Une large concertation a été organisée en 2018 pour préciser les orientations stratégiques de la politique de soutien à la création et vérifier la bonne adéquation des instruments et dispositifs aux objectifs concernant le soutien à la création indépendante et à la diffusion dans les territoires. Le soutien apporté aux artistes tout au long de leur parcours reste naturellement la priorité du ministère de la Culture s’agissant du programme 131. S’y ajoutent les priorités gouvernementales en termes d’accès de tous à la culture et d’irrigation culturelle des territoires. Au-delà du soutien à la diversité de la création et à la pérennisation du maillage territorial de l’offre culturelle qui fait la particularité du modèle français, priorité est également donnée aux actions favorisant la vie culturelle des régions et la diffusion des œuvres auprès d’un public plus large. Les moyens financiers alloués au programme 131 ont favorisé le développement de mesures innovantes permettant d’élargir les publics des opérateurs de l’État et des structures labellisées en région et de porter la culture dans les territoires les plus éloignés de l’offre culturelle, qu’ils soient urbains, péri-urbains ou ruraux. Certaines structures labellisées participent ainsi de plus en plus à des projets de territoire en développant activement leurs activités hors-les-murs (MC93, Maison de la Culture d’Amiens, l’Agora d’Evry, le Grand T à Nantes, la Filature nomade dans l’Est, etc.) Ces crédits sont complétés par ceux du programme 224 « Transmission des savoirs et démocratisation de la culture » au sein duquel sont financées des actions éducatives dans les structures labellisées notamment durant les périodes de vacances scolaires. Ces moyens d’intervention œuvrent également pour une plus grande diffusion des œuvres et des spectacles dans les territoires éloignés de l’offre culturelle. Enfin, dans le cadre du plan « Culture près de chez vous », les moyens des opérateurs de l’État ont été renforcés pour mener des actions en faveur des territoires défavorisés (programmes « Micro-Folies » de l’Établissement Public du Parc et de la Grande Halle de la Villette (EPPGHV), « Demos » de la Philharmonie de Paris, tournées en région, diffusion des œuvres…). L’action du programme 131 s’est construite, en outre, dans une logique dynamique de partenariat avec les collectivités territoriales et les réseaux professionnels et privés qui s’est traduite notamment par la poursuite de l’élaboration des schémas d’orientation ou des contrats de filière répondant aux enjeux de chaque territoire en termes de création ou de diffusion. Près de 500 000 euros de moyens nouveaux ont été inscrits en 2018 en faveur de la mise en place de contrats de filière en matière de musiques actuelles et d’arts visuels, notamment à destination de territoires défavorisés (Scène nationale de Brive-Tulle, Scène nationale d’Aubusson, Centre régional de la photographie de Douchy-les-Mines, Centre de développement chorégraphique national de Chorège à Falaise, etc.). L’accompagnement de la structuration des professions et de la pérennisation de l’emploi
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 131 Création 147 -->
 
 Dans le champ du spectacle vivant, le ministère a poursuivi ses efforts, en lien avec les collectivités territoriales, les partenaires sociaux et les professionnels, en faveur du développement d’une politique de l’emploi qui s’organise autour des actions suivantes :
 
@@ -5604,7 +5464,6 @@ Dans le champ du spectacle vivant, le ministère a poursuivi ses efforts, en lie
 - l’orientation des financements de l’État vers l’emploi et l’encouragement du recours à l’emploi pérenne ou, à défaut, à l’allongement de la durée des contrats. Cette orientation a notamment été soutenue dans le cadre du fonds pour l’emploi pérenne dans le spectacle (FONPEPS) financé par le programme 224 « Transmission des savoirs et démocratisation de la culture », encourageant le recours à l’emploi permanent dans les entreprises de spectacle et du secteur phonographique.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Enfin, le ministère continue de soutenir les organismes professionnels et syndicaux, qui contribuent à la structuration professionnelle du secteur dans toutes les disciplines. Ces organismes participent notamment aux instances de dialogue social (Conseil national des professions du spectacle) et à la négociation des conventions collectives. Ils ont un rôle de conseil juridique, économique, social et culturel auprès de leurs adhérents, essentiel à la bonne organisation des professions.
 
@@ -5641,7 +5500,6 @@ Le décret instaurant le conseil national des professions des arts visuels a ét
 ### INDICATEUR 4.2 Intensité de représentation et de diffusion des spectacles
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 149 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5686,7 +5544,6 @@ Mode de calcul : N1/N2 en % où :
 - N2 = Nombre total de fauteuils mis à la vente au cours des saisons n-3/n-2, n-2/n-1 et n-1/n. Les données sont calculées sur trois saisons antérieures (ici, 2015/2016, 2016/2017 et 2017/2018).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5722,7 +5579,6 @@ Sources des données : Collecte de données auprès des opérateurs du spectacle
 2e ligne : (N1-N3) /(N2-N3) en % où : N1 = Montant des autres produits, issu du tableau situation patrimoniale de la liasse budgétaire GBCP pour l'année civile considérée
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 151 -->
 
 N2 = Total des produits issus du tableau situation patrimoniale de la liasse budgétaire GBCP N3 = Somme des produits non encaissables issus du tableau de situation patrimoniale de l'année N (reprises sur amortissements, dépréciations et provisions + produits de cession d'éléments d'actifs + quote-part au résultat des financements rattachés à des actifs). Il faut noter que les recettes propres intègrent notamment les dons, legs et mécénat.
 
@@ -5758,7 +5614,6 @@ Par ailleurs, les structures sont encouragées à développer leur part d’auto
 Dans le secteur des arts visuels, le ministère fixe au Centre National des Arts Plastiques des objectifs en matière d’acquisitions du Fonds national d’art contemporain (FNAC) et de commande publique nationale. La part des crédits du CNAP consacrés aux acquisitions et à la commande publique est stable par rapport à 2017 pour s’établir à 9 %. La part des crédits d’acquisitions versés directement à des artistes dans le budget des fonds régionaux d’art contemporains (FRAC) diminue en revanche de 2 points, passant de 7 % à 5 %, en raison d’une hausse des charges de fonctionnement supérieure à celle des budgets d’acquisition.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 3
 
@@ -5801,7 +5656,6 @@ Mode de calcul :
 5e ligne : N1/N2 en % où : N1 = Nombre cumulé de visiteurs en sortie scolaire (classes accompagnées) dans les murs et hors les murs. N2 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts plastiques subventionnés de l’année civile n.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 153 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5839,7 +5693,6 @@ Quant à la part du public jeune dans le spectacle vivant, elle progresse de 1,5
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -5881,14 +5734,12 @@ Enquêtes DGCA et données collectées auprès des structuressuivantes du specta
 L’objectif poursuivi vise à améliorer la diffusion et la circulation des œuvres et des productions culturelles auprès du public, en France et à l’étranger. Le premier indicateur évalue l’effort de rayonnement territorial des structures subventionnées visant à donner l’occasion à d’autres publics de découvrir les manifestations et spectacles programmés. Le deuxième indicateur mesure l’intensité de la diffusion et de l’exploitation des spectacles.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 155 -->
 
 Le sous-indicateur 4.1.1 mesure la part des représentations en tournée hors ville siège des structures de production et de diffusion sur les trois dernières saisons. Il est en légère hausse de 2 points par rapport au résultat présenté en 2017. Le Théâtre national de Strasbourg continue de voir sa proportion de représentations en tournée augmenter (elle passe de 43 % à 49 %), témoignant de sa capacité de rayonnement en France comme à l’étranger. L’Opéra-comique fait tourner en outre un quart de ses représentations, soit 7 points de plus que pendant la saison 2016-2017, ce qui fait partie intégrante d’une stratégie de développement de ses ressources propres. Le sous indicateur 4.1.2 mesure dans le secteur des arts visuels la proportion de manifestations hors-les-murs organisées par les FRAC durant l’année 2017. Elle est de 81 % en 2018, soit 2 points de plus qu’en 2017. Le sous-indicateur 4.2.1 mesurant le nombre de représentations des créations au siège et en tournée sur trois saisons n’a pu être renseigné, le système de collecte des données piloté par ARTCENA étant toujours en cours de refonte.
 
 Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne des spectacles sur une saison et dans un même lieu. Il est le reflet d’une politique volontariste du ministère de la Culture cherchant à augmenter le nombre de représentations des spectacles au coursd’une saison, ce qui a une influence positive sur l’économie du secteur et l’élargissement des publics visés. En 2018, le nombre de représentations par spectacle s’élève à 3,57, en augmentation par rapport à 2017 et au-dessus de la cible fixée. Cette progression s’explique essentiellement par les résultats des scènes nationales (60 % des représentations du sous-indicateur) dont le nombre de représentations par spectacle passe de 2,31 en 2017 à 3,17 en 2018.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5927,7 +5778,6 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 157 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5958,7 +5808,6 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p158-t237 pages=158 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5996,7 +5845,6 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 159 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6042,7 +5890,6 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p160-t138 pages=160 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -6053,7 +5900,6 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 161 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -6079,15 +5925,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 161 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p162-t448 pages=162-163 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -6103,15 +5946,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 163 -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6160,7 +6000,6 @@ Le montant de la loi de finances initiale est équivalent à celui présenté au
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 165 -->
 
 Avant mouvements sur crédits gelés, la réserve de précaution s’élevait à 21,21 M€ en AE et 19,13 M€ en CP et se décomposait comme suit :
 
@@ -6207,7 +6046,6 @@ Les crédits de la génération de CPER 2015-2020 ont été utilisés en 2018 au
 - concernant l’action 01 : les scènes nationales de Clermont-Ferrand en Auvergne Rhône-Alpes, de Bourges en région Centre - Val de Loire et de Chalon-sur-Saône en Bourgogne Franche-Comté, la SMAC de Dijon en Bourgogne Franche-Comté et la salle de spectacle du Mémorial Acte à Pointe-à-Pitre en Guadeloupe ;
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - concernant l’action 02 : Les réserves du FRAC Île-de-France à Romainville pour un montant de 2,2 M€ en AE et 0,6 M€ en CP, ainsi que le Centre régional de la photographie (CRP) à Douchy-les-Mines dans les Hauts-de -France et le centre d’art contemporain, espace Gantner en Bourgogne Franche-Comté.
 
@@ -6282,7 +6120,6 @@ Les crédits de la génération de CPER 2015-2020 ont été utilisés en 2018 au
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 167 -->
 
 <!-- tableau id=p167-t562 pages=167 -->
 |  |  |  |  |  |
@@ -6304,7 +6141,6 @@ La caisse nationale de retraite de l’Opéra national de Paris ainsi que celle 
 Par ailleurs, les crédits de titre 7 « dépenses d'opérations financières » ont été imputés par erreur, représentant des montants de1 644 000 € en CP et de 2 643 000 € en AE et expliquent l’écart entre la somme des subventions pour charges de service public indiquées dans la partie « Justification au premier euro » et celle résultant des fiches opérateurs.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p168-t161 pages=168 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6340,7 +6176,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 169 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6395,7 +6230,6 @@ La majeure partie des restes à payer des services déconcentrés (45 %) s’ins
 L’estimation des CP 2019 sur engagements non couverts au 31 décembre 2018 s’élève désormais à 24,50 M€.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6432,7 +6266,6 @@ Sur ce montant, la consommation des crédits 2018 s’est élevée à 743,63 M�
 Ces dépenses non prévues en LFI et financées par redéploiement depuis les crédits d’investissement correspondent à la réalisation d’une étude de faisabilité pour l’implantation d’un lieu sur les musiques actuelles en Haute-Marne et d’une étude préalable pour le Zénith de Paris.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 171 -->
 
 ### Subventions pour charges de service public
 
@@ -6453,7 +6286,6 @@ En outre, une dépense d’intervention en investissement de 0,04 M€ en CP des
 La consommation au titre des crédits d’investissement s’établit à 1,16 M€ en AE et 1,28 M€ en CP soit un écart de -50,33 M€ en AE et -21,75 M€ en CP par rapport à la LFI.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Cette sous-consommation s’explique par l’exécution en titre 7 (dotation en fonds propres) de la quasi-totalité des crédits budgétés en titre 5. Ces crédits ont en effet permis de financer des travaux afférents aux opérateurs du programme, effectués dans les opérateurs qui en dont ils assurent la maîtrise d’ouvrage, et de ce fait assurent eux-mêmes la dépense. En début d’année, les opérations immobilières sont budgétées en titre 5 avant de savoir si la maîtrise d’œuvre sera assurée par les opérateurs, ou par l’État / OPPIC.
 
@@ -6499,7 +6331,6 @@ DÉPENSES D’INTERVENTION SUR CRÉDITS CENTRAUX
 L’exécution des dépenses d’intervention en fonctionnement sur crédits centraux s’élève à 69,78 M€ en AE et 70,63 M€ en CP à comparer avec la prévision de la LFI à hauteur de 69,19 M€ en AE=CP. L’écart entre les AE et les CP (0,85 M€) s’explique principalement par des restes à payer sur la commande musicale pour des œuvres effectivement livrées en 2018 (0,04 M€) et sur des subventions à des équipes indépendantes de théâtre (0.81 M€).
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 173 -->
 
 <!-- tableau id=p173-t152 pages=173 -->
 - **Titre** : Si le niveau de consommation des crédits est conforme à celui voté en LFI, la répartition entre dispositifs a fait l’objet d’ajustements en gestion.
@@ -6538,7 +6369,6 @@ Le niveau de consommation des crédits est conforme à la prévision réalisée 
 Le niveau de consommation des crédits est conforme à la prévision réalisée en LFI.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Ces crédits permettent de soutenir les structures se distinguant comme pôles de ressources, de recherche et/ou de valorisation du patrimoine du spectacle vivant, telles que ARTCENA, le Hall de la chanson, le Centre de documentation de la musique contemporaine, le Centre de musique baroque de Versailles, l’Institut de Recherche et Coordination Acoustique/Musique (IRCAM), etc.
 
@@ -6579,7 +6409,6 @@ L’aide à la création et/ou à la restauration des orgues non protégés s’
 Les crédits prévus pour l’ASTP en LFI (0,40 M€) ont été exécutés en investissement à hauteur de 0,30 M€ en AE et 0,18 M€ en CP. Conformément à la convention qui encadre le financement de l’ASTP, la parité avec la Ville de Paris a été respectée.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 175 -->
 
 ### Sécurité / équipement des autres lieux
 
@@ -6592,14 +6421,12 @@ DÉPENSES D’INTERVENTION SUR CRÉDITS DÉCONCENTRES
 Ces dépenses ont permis le financement des dispositifs d’intervention gérés par les DRAC en faveur des institutions labellisées, des artistes, des festivals, des résidences et des lieux structurants de création et de diffusion du spectacle vivant sur l’ensemble des territoires. Elles ont également permis de soutenir la création émergente, de mieux partager les outils de production en faveur des équipes indépendantes, et de favoriser l’irrigation des territoires éloignés de l’offre artistique.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’ensemble des dépenses est décliné par dispositifs et bénéficiaires dans le tableau ci-dessous :
 
 Les dépenses ont été exécutées en fonctionnement à hauteur de 306,86 M€, pour une prévision en PLF de 305,63 M€. L’exécution supérieure de 1,23 M€ entre le prévisionnel et l’exécuté 2018 résulte de délégations de crédits intervenues en gestion (crédits répartis en administration centrale puis délégués en gestion concernant notamment le soutien au compagnonnage des compagnies dramatiques et les crédits attribués aux aides à l’écriture d’œuvres musicales originales).
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 177 -->
 
 Les moyens complémentaires obtenus en 2018 pour un montant total de 2,57 M€, ont notamment permis d’abonder le soutien aux labels (+1,84 M€), aux théâtres lyriques d’intérêt national de Lille, Dijon et Rouen (0,4 M€), et aux contrats de filière pour les musiques actuelles (0,3 M€).
 
@@ -6628,7 +6455,6 @@ Au-delà de ces variations, les dépenses d’intervention de l’action 01 du p
 - les festivals, résidences et autres dispositifs représentent quant à eux environ 4 % des dépenses totales.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### 2) Les dépenses d’intervention en investissement de l’administration déconcentrée
 
@@ -6663,7 +6489,6 @@ Concernant les CP, les crédits ont notamment bénéficié au financement des op
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 179 -->
 
 Les dépenses de dotations en fonds propres s’élèvent à 67,67 M€ en AE et 52,77 M€ en CP et se répartissent entre opérateurs comme suit :
 
@@ -6672,7 +6497,6 @@ Les dépenses de dotations en fonds propres s’élèvent à 67,67 M€ en AE et
 -le versement, par redéploiement depuis les crédits d’investissement du programme (titre 5), de dotations complémentaires pour certains opérateurs : les travaux de la toile du Zénith (3,6 M€ en AE=CP), le financement de travaux d’aménagement notamment du hall d’accueil au Théâtre national de Strasbourg (1,75 M€ en AE=CP), les travaux de mise en conformité du Théâtre national de l’Odéon (1,44 M€ en AE=CP) le financement de diverses opérations de travaux et de réhabilitation d’équipements techniques (11,35 M€ en AE et 4,1 M€ en CP) ; - l’ONP a reçu un complément de subvention de 34,1 M€ en AE et 25,1 M€ répartis entre 33,5 M€ en AE et 24,5 M€ en CP au titre des travaux prévus dans le cadre du projet de la Cité du Théâtre et de son volet Bastille (dont 20,1 M€ en AE=CP issus des crédits de la LFR 2018) pour la création de la salle modulable et des ateliers de l’Opéra Bastille et 0,60 M€ en AE=CP pour le renouvellement d’équipements techniques ; - le versement de crédits, inscrits dans les crédits d’investissement en LFI, destinés à financer la mise en œuvre des agendas d’accessibilité programmée pour un montant de 2,27 M€ en AE=CP ; - la contribution du ministère au remboursement d’une partie de l’avance accordée par l’Agence France Trésor pour le rachat de la salle Pleyel en 2009, qui s’est traduite par le versement d’une subvention d’investissement de 2 M€ en AE=CP à la Cité de la musique – Philharmonie de Paris ; - une subvention versée au Centre national d’art et de Culture Georges Pompidou (2,54 M€ en AE et 1,54 M€ en CP) au titre du financement de travaux de désamiantage de locaux occupés par l’IRCAM ; - la contribution du ministère au financement à hauteur de 0,1 M€ en AE=CP pour l’orgue du Conservatoire national supérieur de musique et de danse de Paris (CNSMDP) et 0,1 M€ pour le financement de la refonte du système d’information du CNV.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p180-t162 pages=180 -->
 - **Titre** : ACTION N° 02 Soutien à la création, à la production et à la diffusion des arts plastiques
@@ -6716,7 +6540,6 @@ Les autres dépenses imputées sur ce titre correspondent :
 -au financement d’aides au projet de 0,02 M€ par redéploiement des crédits d’intervention de l’action ;
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 181 -->
 
 -au financement de salons et de colloques tels que la journée SODAVI, l’événement en faveur des femmes lors de Paris Photo ou les rencontres professionnelles lors des rencontres internationales d’Arles pour un montant total de 0,03 M€ en AE et en CP.
 
@@ -6749,7 +6572,6 @@ Ce niveau de consommation s’explique par :
 Les crédits consommés au titre des dépenses d’investissement s’élèvent à 37,58 M€ en AE et 4,62 M€ en CP, soit une sous-exécution de -0,87 M€ en AE et de -1,78 M€ en CP.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p182-t140 pages=182 -->
 - **Titre** : Le détail de la consommation des crédits est présenté dans le tableau ci-dessous :
@@ -6797,7 +6619,6 @@ Ce niveau de consommation inférieur aux prévisions de la LFI (-4,94 M€ en AE
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 183 -->
 
 DÉPENSES D’INTERVENTION SUR CRÉDITS CENTRAUX
 
@@ -6829,7 +6650,6 @@ L’année 2018 a par ailleurs été marquée par :
 -le financement d’actions en faveur de la scène française comme la Triennale de Milan, exposition internationale de design qui a débuté le 28 février 2019 (0,20 M€)ou de Lille, capitale du design 2020 (0,20 M€) ou la deuxième édition de l’aide aux monographies à l’international qui a permis à cinq galeries françaises de monter un projet à l’étranger (0,05 M€) ; - des moyens accrus pour la photographie dont 0,05 M€ pour le financement d’une base de données gérée par la RMN-GP et en complément du financement de 0,10 M€ depuis le programme 175 ; il faut souligner aussi l’organisation lors de Paris Photo d’un parcours dédié aux femmes ELLE X PHOTO ainsi qu’une conférence au sujet des femmes et de la photographie ; - la mise en place d’un fonds pour les jeunes créateurs de mode qui a bénéficié à 16 marques émergentes pour un montant de 0,30 M€ et l’organisation du 3ᵉ forum de la mode en novembre 2018 ; - la valorisation et la structuration du street art avec notamment le financement d’une étude sur les acteurs de l’art urbain et l’installation d’une fédération des associations du secteur.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p184-t139 pages=184 -->
 - **Titre** : 2) Les dépenses d’intervention en investissement de l’administration centrale
@@ -6857,7 +6677,6 @@ DÉPENSES D’INTERVENTION SUR CRÉDITS DÉCONCENTRES
 Les dépenses ont été exécutées en fonctionnement à hauteur de 24,95 M€ en AE et en CP pour une prévision de 21,76 M€ en AE et en CP. Pour le reste, cette exécution supérieure au montant inscrit au PAP s’explique principalement par une fongibilité de crédits en provenance de l’action 01.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 185 -->
 
 L’ensemble des dépenses est décliné par dispositifs et bénéficiaires dans le tableau ci-dessous :
 
@@ -6882,7 +6701,6 @@ Par ailleurs, une aide de 0,13 M€ en AE=CP versée au titre des ensembles musi
 Les crédits exécutés en fonctionnement par les DRAC se répartissent de la manière suivante :
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - les lieux labellisés mobilisent 62 % des dépenses de l’ensemble, dont 33 % pour les FRAC et 29 % pour les centres d’art contemporains d’intérêt national ;
 
@@ -6929,7 +6747,6 @@ La consommation des crédits hors CPER et hors acquisitions FRAC s’élève à 
 - la poursuite des opérations sur le site verrier de Meisenthal, inscrit au Pacte Lorraine.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 187 -->
 
 <!-- tableau id=p187-t151 pages=187 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -6968,7 +6785,6 @@ Les dépenses exécutées sur cette catégorie, d’un montant de 0,89 M€ en A
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -6995,7 +6811,6 @@ Les dépenses exécutées sur cette catégorie, d’un montant de 0,89 M€ en A
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 189 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -7045,7 +6860,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -10 -10
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7085,7 +6899,6 @@ Par ailleurs, l’établissement a bénéficié du versement d’une subvention 
 Une subvention a été versée par le programme 224 « Transmission des savoirs et démocratisation de la culture » pour les projets Constellation et Caravane Kids (245 k€). Enfin, plusieurs transferts pour un montant total de 41 k€ ont été attribués par le programme 224, par la DRAC Auvergne Rhône-Alpes pour contribuer au financement de plusieurs événements et programmes de formation.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 191 -->
 
 <!-- tableau id=p191-t149 pages=191 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7119,7 +6932,6 @@ Pour affiner la connaissance des publics, une étude de fréquentation a été m
 En 2018, le projet éducatif de l’établissement s’est concentré sur le projet social DEMOS, consistant à créer des orchestres amateurs, qui a achevé sa 3e phase. L’extension du projet à l’ensemble du territoire a permis d’étendre le dispositif à 30 orchestres. La constitution d’un comité d’orientation scientifique (COS) dote l’établissement d’un organe en capacité d’insuffler une dynamique de recherche et d’évaluation, et de formuler des recommandations sur ses futures orientations. La 4e phase, initiée en septembre 2018, a pour ambition d’augmenter significativement le nombre d’orchestres sur le territoire et l’établissement dispose à ce titre d’un complément de dotation.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 L’établissement s’est également engagé dans la phase active du projet de Philharmonie des enfants qui devrait prendre place dans les espaces initialement prévus pour un restaurant d’entreprise et représentant 1 000 m² de surface. Le projet, inspiré de la Cité des sciences, repose sur 3 principes : une expérience ludique et poétique pour l’enfant, un parcours inter-générationnel et des modules accessibles en autonomie. Afin de mener diverses études (étude de public, montage juridique, modèle économique), le ministère de la Culture a attribué une subvention de 175 K€ à l’établissement. L’année 2018 a permis d’une part d’affiner le modèle économique (création d’une filiale) dans l’optique du dépôt d’un dossier de candidature à l’appel à manifestation (AMI) Culture, Patrimoine et Numérique lancé par le Secrétariat général pour l’investissement et instruit par la Caisse des dépôts et consignations, et d’autre part de définir le contenu pédagogique du projet et ses transpositions en termes de scénographie et d’outils numériques.
 
@@ -7155,7 +6967,6 @@ Le contrat d’objectifs et de performance de l’établissement a été adopté
 En PLF 2019, la subvention pour charges de service public est en reconduction par rapport à la LFI 2018 (70,2 M€). L’écart sur le programme 131 entre le niveau de subvention inscrit en LFI 2018 et celui qui a été versé s’explique par les versements suivants :
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 193 -->
 
 En fonctionnement :
 
@@ -7204,7 +7015,6 @@ L’opérateur a enfin bénéficié d’une subvention de 10 k€ du programme 1
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p194-t131 pages=194 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -7261,7 +7071,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 195 -->
 
 <!-- tableau id=p195-t150 pages=195 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7308,7 +7117,6 @@ Les écarts entre la prévision et l’exécution budgétaires s’expliquent po
 L’écart relatif aux financements de l’État fléchés s’explique par une dotation supplémentaire de 2 M€ sur le projet Démos qui n’avait pas été budgétisée au BI 2018.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p196-t151 pages=196 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7363,7 +7171,6 @@ Le remboursement d’emprunt (2000 k€) correspond au remboursement de capital 
 Le plafond d’emplois fixé à 337 ETPT en LFI 2018 est respecté. La vacance frictionnelle explique la sous exécution d’un ETPT.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 197 -->
 
 ### CNAP - Centre national des arts plastiques
 
@@ -7412,7 +7219,6 @@ Le Cnap a par ailleurs bénéficié :
 - du versement d’une subvention exceptionnelle du Fonds du patrimoine de 85 k€ sur le programme 175 « Patrimoines » dans le cadre de l’acquisition d’une œuvre remarquable de l’artiste Dayanita Singh.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p198-t149 pages=198 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7465,7 +7271,6 @@ En fonctionnement :
 - une subvention complémentaire attribuée par le programme 334 à hauteur de 300 k€ pour le fonctionnement de l’observatoire de l’économie de la musique.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 199 -->
 
 En investissement :
 
@@ -7501,7 +7306,6 @@ L’année 2018 a été dense en termes d’activités et de représentations. Q
 Par ailleurs, une cinquième création a du être reportée sur 2019 ; et la dernière création de la saison, « La Locandiera », initialement programmée à l’été 2018 a été décalée à la fin de l’année. Pour ce qui concerne les tournées, 71 représentations ont été données en France et à l’étranger, dont « Les Damnés » à New-York pour 11 dates, « Les fourberies de Scapin » pour 47 dates, et les Singulis pour 13 dates (dont le Maroc et la Belgique). S’agissant des captations audiovisuelles, dont un accord avec Pathé Live, trois spectacles ont fait l’objet d’un enregistrement en public et d’une diffusion en direct (« Le petit maître corrigé », « Britannicus » et « Lucrèce Borgia »).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -7548,7 +7352,6 @@ Sur la SCSP, l’écart porte sur la TVA. En ce qui concerne la dotation en fond
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 201 -->
 
 <!-- tableau id=p201-t131 pages=201 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -7599,7 +7402,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -7652,7 +7454,6 @@ L’écart entre la prévision et la réalisation (déficit de 421 K€) s’exp
 Le solde budgétaire est de l’exercice 2018 est déficitaire (-421 k€). Compte tenu des opérations non budgétaires (dont le décaissement de la paie de décembre), la variation de trésorerie est de -1,3 M€. Cette diminution importante résulte en grande partie des opérations liées à la Cité du Théâtre. En 2017, la totalité des financements avait été perçue d’avance et seule une petite partie des dépenses avait été constatée. En 2018, l’opération miroir s’est produite en raison de l’exécution de la dépense.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 203 -->
 
 <!-- tableau id=p203-t164 pages=203 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7707,7 +7508,6 @@ A noter que les financements perçus pour les travaux du Théâtre du Vieux Colo
 Le plafond d’emplois arrêté par la LFI 2018 est de 409 ETPT (-2 ETPT). En exécution 2018, l’opérateur compte 389 ETPT. L'écart entre la prévision initiale et le plafond d’emploi exécuté en 2018 correspond à des postes de comédiens non pourvus (-10 ETPT) et de la vacance frictionnelle liée aux délais de recrutements.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 ### Ensemble intercontemporain
 
@@ -7750,7 +7550,6 @@ En 2018, l’offre artistique et culturelle de La Villette a réuni plus d’1,3
 En termes de programmation, l’année a été marquée par la participation de l’établissement à la saison « Japonismes 2018, les âmes en résonance » à l’occasion du 160eanniversaire des relations diplomatiques entre la France et Japon. À ce titre, trois événements hors normes ont investi la Grande Halle, dont l’exposition d’art numérique du collectif teamLab présentée pour la première fois en France et qui a enregistré plus de 300 000 visiteurs. Par ailleurs, l’EPPGHV a poursuivi l’accompagnement des nouvelles formes de la « magie nouvelle », autour de deux éditions d’un festival de magie contemporaine. Concernant le soutien à la création, l’EPPGHV a ouvert la Grande Halle et les Folies à la jeune création contemporaine française. L’exposition 100 % Beaux-Arts, réalisée en collaboration avec les écoles nationales supérieures d’architecture de Paris-Villette et de Paris-Malaquais, a été l’une des premières manifestations d’envergure entièrement consacrée à de jeunes artistes issus de l’École nationale supérieure des Beaux-Arts de Paris.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 205 -->
 
 L’attention portée aux enfants, aux jeunes et aux familles s’est confirmée en 2018 comme en témoigne la fréquentation de « Little Villette » (plus de 160 610 personnes). Cet équipement, inauguré en mai 2016, est désormais bien identifié. Il est le support d’une programmation jeune public qui alterne avec des temps forts. Il est également le lieu d’ateliers éducatifs se déclinant autour de la programmation et des activités du Parc. Concernant l’éducation artistique et culturelle, l’EPPGHV a également développé en 2018 un dispositif initié en 2017 consistant à aller à la rencontre des publics à travers des interventions artistiques de petit format par des artistes en résidences ou diffusés dans la saison : les « Pop-Ups ». Ils ont pour caractéristique de s’adresser à l’ensemble des publics d’un même établissement scolaire. Ils ont également été proposés dans des centres sociaux, associations et EPHAD…
 
@@ -7783,7 +7582,6 @@ En 2018, l’EPPGHV a finalisé son nouveau schéma pluriannuel de stratégie im
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 En investissement, l’écart entre le niveau de subvention prévu en LFI 2018 et l’exécution sur le programme 131 « Création » s’explique par les mouvements suivants :
 
@@ -7838,7 +7636,6 @@ Enfin, une dotation de 4 k€a été versée par la Délégation générale à l
 Initialement présenté en déséquilibre (-149 k€), le budget 2018 se clôt avec un résultat positif de 400 k€. Ce résultat s’inscrit dans la continuité des exercices précédents (résultat de 306 k€ en 2015, de 343 k€ en 2016, et de 480 k€ en 2017).
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 207 -->
 
 Le total des charges de l’exercice est en augmentation par rapport au BI 2018 résultant majoritairement des dépenses liées aux manifestations culturelles à mettre en rapport avec le fort niveau de recettes. Hors programme de déploiement des Micro-Folies, le budget réalisé des manifestations culturelles s’élève à 15,4 M€ (incluant un montant de 1,1 M€ d’échanges marchandises)et les recettes de billetterie s’établissent à un niveau exceptionnel de 6 M€ du fait principalement du succès de deux opérations : l’exposition teamLabet le spectacle du Cirque Plume.
 
@@ -7875,7 +7672,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p208-t150 pages=208 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7922,7 +7718,6 @@ Comme chaque année, l’établissement s’efforce également de maximiser le c
 Par ailleurs, l’activité des concessions contribue également à l’évolution des ressources entre le BI et l’exécuté 2018 et ce, pour un montant de 406k€. Cette augmentation résulte des compléments de redevances variables facturés en fonction des résultats enregistrés par les concessionnaires pour un montant de 272 k€ et constitue la majeure partie de l’écart sur les recettes d’exploitation du site. Les principaux autres écarts relatifs à l’exploitation du site proviennent des refacturations de consommations (en particulier, de la consommation des fluides qui augmente de 79 k€) ou de travaux particuliers réalisés à la demande d’occupants du parc et qui leur sont refacturés.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 209 -->
 
 <!-- tableau id=p209-t151 pages=209 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7964,7 +7759,6 @@ Cette augmentation s’explique principalement par le niveau des dépenses d’i
 Elle s’explique également par l’encaissement de la totalité de la subvention de 3 M€ pour le déploiement des Micro-Folies non totalement consommée car destinée au financement de ce déploiement sur 2018 et sur 2019.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p210-t149 pages=210 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -8008,7 +7802,6 @@ La présidence du conseil d’administration est assurée par Catherine Mayenobe
 La directrice générale de l’établissement, Romane Sarfati, a été nommée le 27 mai 2014 par décret du Président de la République. Elle dispose d’une lettre de mission, qui lui a été adressée par la ministre de la Culture le 7 avril 2015.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 211 -->
 
 <!-- tableau id=p211-t158 pages=211 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -8061,7 +7854,6 @@ Enfin, l’établissement a bénéficié d’un transfert de 15 k€ en gestion 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p212-t131 pages=212 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -8114,7 +7906,6 @@ Avertissement
 Les dépenses par destination se répartissent de la manière suivante : 51 % pour les fonctions supports, 17 % pour les dépenses de bâtiments et domaines, 16 % pour la production et commercialisation de porcelaine, 5 % pour les collections, la production culturelle et les dépenses liées aux publics.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 213 -->
 
 On constate une sous exécution des dépenses de fonctions-support, sous l’effet de la diminution des dépenses de personnel notamment, en raison du nombre de postes vacants et des délais de recrutement.
 
@@ -8163,7 +7954,6 @@ Les recettes sont en hausse par rapport à la prévision (+456 k€) et s’éta
 Le solde budgétaire s’établit ainsi à 728 k€, contre une prévision initiale de -215 k€.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p214-t151 pages=214 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8222,7 +8012,6 @@ La trésorerie est abondée de 640 k€, sous l’effet d’un solde budgétaire
 En 2018, l’autorisation d’emplois rémunérés par l’établissement est de 43 ETPT, l’écart de 2 ETPT par rapport à la LFI s’expliquant par des vacances de postes. Le hors plafond s’élève 3ETPT.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 215 -->
 
 ### Opéra comique
 
@@ -8267,7 +8056,6 @@ En investissement, l’écart entre le niveau de subvention prévu en LFI 2018 e
 - l’application de la mise en réserve de précaution sur la subvention d’investissement de 300 k€ (-9 k€) ;
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 - le versement de plusieurs compléments de subvention pour un total de 1 M€, dont 100 k€ pour l’équipement de la salle Berthier, 200 k€ de complément exceptionnel sur les études nécessaires sur les grands chantiers à venir (projet scénique, projet Berthier, sécurisation phase n°2)et 500 k€ pour provision « réclamation des entreprises ».
 
@@ -8318,7 +8106,6 @@ Enfin, les 500k€ reçus pour reversement à l’OPPIC ne sont pas tracés dans
 Le compte financier 2018 présente un excédent de 17 k€. Ce résultat est en hausse de 818 k€ par rapport au budget initial, voté avec un déficit prévisionnel de 801 k€.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 217 -->
 
 Cette amélioration s’explique par des ajustements en cours de gestion sur les subventions de l’État, avec le versement de compléments de subventions de l’État à hauteur de 1,1 M€, dont 500 k€ de subvention exceptionnelle. Le montant de la subvention pour charge de service public diffère du montant présenté dans le tableau « Financement de l’État » du fait de la TVA versée par l’établissement sur cette subvention.
 
@@ -8365,7 +8152,6 @@ Le montant total des dépenses artistiques 2018 est supérieur au BI en AE et en
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p218-t126 pages=218 -->
 - **Unité** : (en milliers d’euros)
@@ -8415,7 +8201,6 @@ Les crédits de fiscalité affectée portent sur des montants CICE perçus par l
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 219 -->
 
 <!-- tableau id=p219-t126 pages=219 -->
 - **Unité** : (en milliers d’euros)
@@ -8467,7 +8252,6 @@ L’année 2018 s’est inscrite dans les grandes lignes de la politique artisti
 - une offre chorégraphique à la fois tournée vers la nouveauté, à travers des créations, et ancrée dans le répertoire avec des œuvres classiques et emblématiques (Orphée, Cendrillon de Noureev ou la Dame aux Camélias de Neumeier).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 En termes de fréquentation, l’Opéra national de Paris (ONP) a accueilli 827 852 spectateurs (contre 840 000 en 2017) à l’occasion de 499 représentations, toutes salles et événements confondus, et pour une offre de 907 970 places à la vente. Les productions lyriques enregistrent des jauges financières inférieures de 4,5 % par rapport à 2017, en raison notamment de l’annulation de 16 représentations. Ces annulations sont essentiellement liées à la rupture des câbles de la porte coupe-feu de Bastille, à des mouvements sociaux et aux manifestations de la fin d’année 2018. Certaines productions ont également connu un succès mitigé et n’ont pas atteint leurs objectifs financiers comme Les Huguenots ou Le Trouvère. En revanche, les jauges financières des productions chorégraphiques présentent une hausse des recettes de 5,5 M€ de recettes supplémentaires par rapport à 2017 (soit 25,3 M€). Cela traduit notamment une hausse sensible de fréquentation, pour une jauge globale de 94 %, dont 94,5 % à Bastille et 93,8 % à Garnier. La très forte hausse de Bastille (+5,8 %) s’explique essentiellement par des productions attractives (Cendrillon, Roméo et Juliette et Millepied/Béjard) qui affichent complet à chaque représentation. La programmation des avant-premières réservées au moins de 28 ans enregistre une jauge de 93 % pour treize représentations proposées. Au total, 26 159 jeunes adultes ont assisté à ces avant-premières, soit une très légère progression par rapport à 2017. Par ailleurs, en 2018, l’Académie a atteint son régime de croisière pour l’ensemble de ses composantes : artistes et artisans en résidence, programmation à destination du jeune public, rayonnement auprès des classes des quartiers défavorisés.
 
@@ -8504,7 +8288,6 @@ Le contrat d’objectifs et de performance (COP) de l’établissement a été s
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 221 -->
 
 En fonctionnement, l’exécution 2018 est conforme au niveau des crédits votés en LFI 2018 à la suite de la levée de la mise en réserve au niveau du programme 131 « Création ».
 
@@ -8547,7 +8330,6 @@ L'Opéra national de Paris a par ailleurs reçu 300 k€ de la Direction Génér
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p222-t131 pages=222 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -8600,7 +8382,6 @@ Avertissement
 En exécution 2018, les dépenses se répartissent comme suit : 66 % sur le théâtre en ordre de marche, 27 % sur les dépenses artistiques, le restant des dépenses portant sur les bâtiments et monuments historiques, l’éducation artistique et culturelle et la valorisation culturelle et commerciale.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 223 -->
 
 Pour la destination « Théâtre en ordre de marche » (TOM), les dépenses sont en légère baisse par rapport au BI 2018 (-1,2 M€ soit -1 %). La destination relative aux dépenses artistiques présente une variation de -5 % par rapport à la prévision, avec une moindre exécution des dépenses sur l’enveloppe de personnel, sous l’effet conjugué de taux de charges patronales sur les cachets d’artistes invités en moyenne inférieurs aux taux de charges retenu dans le cadre de la prévision budgétaire ainsi que de la réalisation d’économies sur les équipes artistiques à la suite de changement de distribution. Les dépenses relatives aux monuments historiques sont en baisse de 2,3 M€ par rapport à la prévision, en lien avec le report à 2019 de l’opération de rénovation patrimoniale des abords nord du Palais Garnier.
 
@@ -8647,7 +8428,6 @@ Les taux d’exécution des dépenses s’établissent à 89 % en AE et 98 % en 
 Le BI 2018 prévoyait un déficit budgétaire à hauteur de 4,9 M€. En raison du versement des crédits d’investissement fléchés pour la construction de la salle modulable, l’établissement enregistre au contraire un excédent budgétaire de 19,1 M€.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p224-t151 pages=224 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8704,7 +8484,6 @@ En 2018, l’ONP a respecté son plafond d’emplois avec une réalisation de 1 
 Les emplois hors plafond correspondent à des CDD d’usages recrutés sur des postes vacants pour la durée d’une production.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 225 -->
 
 ### Orchestre de Paris
 
@@ -8757,7 +8536,6 @@ L’exécution du plafond d’emploi, à hauteur de 147 ETPT, est conforme à la
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 L’écart entre le niveau de subvention prévu en LFI 2018 et celui qui a été exécuté sur le programme 131 « Création » s’explique par les versements suivants :
 
@@ -8811,7 +8589,6 @@ Les emplois hors plafond correspondent à un emploi financé sur recettes fléch
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 227 -->
 
 En fonctionnement, l’écart entre les crédits votés en LFI 2018 et l’exécution sur le programme 131 « Création » s’explique par la levée de la mise en réserve de précaution (139 k€).
 
@@ -8855,7 +8632,6 @@ L’établissement a par ailleurs bénéficié d’une subvention exceptionnelle
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Création Programme n° 131 OPÉRATEURS PLR 2018 -->
 
 En fonctionnement sur le programme 131 « Création », l’établissement a bénéficié de la levée de la mise en réserve de précaution (169 k€).
 
@@ -8908,7 +8684,6 @@ En investissement, l’écart entre les crédits votés en LFI 2018 et l’exéc
 - le versement d’une subvention de M€en gestion, soit1,7 M€ au titre des réaménagements du Hall Grüber, 210 k€ au titre des travaux d’accessibilité et416 k€ au titre des équipements scéniques.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 131 Création 229 -->
 
 L’établissement a par ailleurs bénéficié de versements du programme 224 « Transmission des savoirs et démocratisation de la culture » en soutien aux dispositifs d’éducation artistique et culturelle à hauteur de 124 k€, dont 90 k€ au titre du projet « L’autre saison » et 10 k€ pour le projet de troupe de théâtre avenir.
 
@@ -8928,7 +8703,6 @@ L’établissement a par ailleurs bénéficié de versements du programme 224 «
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 231 -->
-<!-- entete-page: PROGRAMME 224 -->
 
 # Transmission des savoirs et démocratisation de la culture
 
@@ -8945,7 +8719,6 @@ L’établissement a par ailleurs bénéficié de versements du programme 224 «
 <!-- /sommaire -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8974,7 +8747,6 @@ En 2018, la coopération des écoles de l’enseignement supérieur Culture avec
 La performance de l’enseignement supérieur Culture est attestée par l’enquête annuelle d’insertion professionnelle des diplômés Culture, qui indique que, trois ans après leur diplôme, près de 89 % des diplômés en 2015 ont une activité professionnelle dont 86 % dans le champ du diplôme. Le ministère de la Culture a ainsi poursuivi en 2018 le soutien à l’insertion professionnelle des jeunes diplômés des écoles ESC notamment via l’appel à projets « Soutien à la professionnalisation et à la création d’activités ».
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 233 -->
 
 La loi n°2016-925 du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine (LCAP) a créé le CNESERAC conçu comme un lieu d’échange et de dialogue avec les professionnels et les acteurs de la formation et de la recherche, ainsi qu’une instance opérationnelle instruisant les questions sectorielles. Le Conseil est consulté sur les orientations générales de la politique du ministère de la Culture en matière d’enseignement supérieur et de recherche (ESR) dans les domaines de la création artistique, de l’architecture et du patrimoine. Il donne son avis sur les projets de textes législatifs ou réglementaires relatifs à l’ESR, sur le rapport annuel présentant l’état de l’ESC. Il est consulté sur l’accréditation des écoles de la création artistique. Il s’est réuni à deux reprises en 2018 et a délibéré sur plusieurs questions structurantes pour l’enseignement supérieur culture : la politique de site et l’ordonnance du ministère de l’Enseignement supérieur sur l’expérimentation des regroupements d’établissements, les orientations stratégiques en faveur des étudiants, l’entrée des écoles ESC dans Parcoursup.
 
@@ -8997,7 +8769,6 @@ La mobilisation d’outils nouveaux (numérique, formation, actions en dehors de
 Les initiatives dans les autres temps de vie et d'accueil des enfants ont été accompagnées via les contrats locaux d’éducation artistique et culturelle et le Plan Mercredi.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Enfin, cette généralisation de l’éducation artistique et culturelle a pris en compte les enfants et les jeunes en situation spécifique (handicap, décrochage scolaire, protection judiciaire de la jeunesse…), et les tout jeunes enfants, dans les structures d’accueil « petite enfance ». Une expérimentation a été lancée auprès de collectivités volontaires pour développer les territoires 100 % EAC à l’instar de la ville de Cannes.
 
@@ -9016,7 +8787,6 @@ L’adoption d’une stratégie numérique ministérielle a permis au ministère
 Enfin, le ministère a développé une politique volontariste de soutien à l’innovation numérique, en tissant de nouveaux liens avec les acteurs du numérique, dans le secteur de l’économie numérique comme dans celui de la recherche et développement (R&D).
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 235 -->
 
 ### POLITIQUE INTERNATIONALE
 
@@ -9039,7 +8809,6 @@ Le schéma directeur des systèmes d’information du ministère de la Culture p
 Le ministère a également achevé en 2018 le transfert de l’ensemble des serveurs vers le centre informatique des douanes à Osny. Un centre de secours sera bâti en 2019 à Nantes, sur un site du ministère de la Justice, pour sécuriser les services rendus.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 L’année 2018 a vu par ailleurs la mise en production du Système d’information archivistique, correspondant à l’aboutissement du programme ADAMANT. Pour la suite, le ministère de la Culture prendra en charge l’exploitation et l’amélioration du logiciel VITAM, conçu pour l’archivage définitif de millions d’objets numériques. Il élaborera également une solution d’archivage intermédiaire dans le cadre d’une coopération interministérielle, répondant ainsi aux ambitions fortes de l’État en matière d’archivage électronique.
 
@@ -9058,7 +8827,6 @@ En novembre 2018, le ministère a également signé avec la totalité des organi
 Le ministère de la Culture a poursuivi en 2018 son soutien en faveur de l’emploi culturel qui s’est notamment traduit, d’une part, par le renforcement des dispositifs mis en place dans le cadre du Fonds national pour l’emploi pérenne dans le spectacle vivant (FONPEPS) et, d’autre part, par la mise en œuvre, en faveur des artistes-auteurs, d’un mécanisme de compensation des effets liés à la hausse de la contribution sociale généralisée (CSG) conformément à l’engagement gouvernemental visant à leur garantir une neutralité financière face à la réforme de la sécurité sociale en la matière.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 237 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9089,7 +8857,6 @@ Le ministère de la Culture a poursuivi en 2018 son soutien en faveur de l’emp
 ### INDICATEUR 3.6 Indicateur transversal d'efficience de la fonction achats
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9117,7 +8884,6 @@ L’enquête d’insertion a été mise en place en 2008 et renouvelée annuelle
 - au dénominateur : nombre de diplômés (n-3) ayant un emploi en rapport ou non avec la formation reçue + nombre de diplômés (n-3) en recherche d’emploi. Sont donc laissés hors du dénominateur les diplômés (n-3) n’étant pas en recherche d’emploi. La 1ère ligne correspond aux résultats pour les diplômés des écoles nationales supérieures d’architecture, de l’INP et de l’École du Louvre, la 2ème ligne aux résultats des diplômés des écoles nationales supérieures d’art, la 3ème ligne à ceux des diplômés d’établissements d’ESC dans le domaine du spectacle vivant et du cinéma, et la 4ème ligne présente les résultats globaux. Source des données : enquête ESC menée par le ministère entre le 17 janvier et le 24 février 2019.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 239 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -9142,7 +8908,6 @@ Commentaires techniques
 Il s’agit des actions d’éducation artistique et culturelle menées par ou avec des associations ou structures subventionnées par le ministère. L’indicateur comprend : les classes à options, les actions inscrites dans les conventions avec les collectivités territoriales, les actions d’éducation à l’image (école, collège, lycéens et apprentis au cinéma), les projets fédérateurs (résidences d’artistes, jumelages, etc.). L’augmentation d’1/2 point du résultat de l’indicateur revient à faire bénéficier d’actions d’éducation artistique et culturelle près de 55 000 enfants supplémentaires. Le ratio affiché prend en compte au numérateur le nombre de bénéficiaires de ces dispositifs. Le dénominateur décompte le nombre d'enfants et de jeunes scolarisés, dans le primaire et le secondaire, dans les établissements scolaires publics et privés en France. Sources des données : l’outil de collecte et d’analyse ministériel OPUS permet de centraliser les informations des DRAC avec notamment des données relatives au nombre d’enfants scolarisés dans les différentes régions qui issues des informations fournies par le ministère de l’Éducation nationale. En 2018, certaines DRAC n’ont pas été en mesure de renseigner les données concernant cet indicateur.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 2.2 Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires
 
@@ -9179,7 +8944,6 @@ Périmètre : établissements publics d’enseignement supérieur du programme 2
 Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle (Indicateur 2.1) En matière d’éducation artistique et culturelle (EAC), on constate depuis plusieurs exercices que la part des enfants et adolescents ayant bénéficié d’actions d’EAC ainsi que les efforts de développement de l’EAC en territoires prioritaires sont en constante augmentation.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 241 -->
 
 En 2018, la part des enfants et adolescents ayant bénéficié d’une action d’EAC s’établit ainsi à 70 %, soit une augmentation de 18 points par rapport à 2017. Cette réalisation, en deçà de l’objectif fixé, s’explique principalement par le fait que les crédits mis en place au 1er janvier 2018 n’ont pas pu avoir immédiatement un effet en année pleine. Par ailleurs, on notera que certaines DRAC n’ont pas été en capacité de renseigner les données relatives à cet indicateur.
 
@@ -9196,7 +8960,6 @@ Les artistes ont également été particulièrement mobilisés dans ces démarch
 Enfin, dans le cadre d’un pacte républicain, le ministère a renforcé le soutien aux établissements publics placés sous sa tutelle ainsi qu’aux structures qu’il a labellisées. Ces structures ont pu ainsi davantage développer les actions destinées à la jeunesse, tant sur le temps scolaire, que sur les temps périscolaires et de loisirs. Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires (indicateur 2.2) L’indicateur mesurant les efforts de développement de l’EAC dans les territoires prioritaires est en hausse, passant de 3,15 % à 5,05 % entre 2017 et 2018. Cette augmentation est la résultante de deux facteurs cumulés : le doublement des moyens alloués à la politique d’EAC par le ministère entre 2012 et 2018, et l’orientation de ces moyens nouveaux en direction des jeunes habitant les quartiers de la politique de la ville et le monde rural, territoires prioritaires d’action pour le ministère. La réalisation 2018 est légèrement en-deçà de l’objectif fixé du fait principalement que certaines DRAC n’ont pas été en capacité de renseigner les données relatives à cet indicateur. Accessibilité des établissements publics d’enseignement supérieur culturel aux personnes en situation de handicap (indicateur 2.3) Sur les 36 établissements d’enseignement supérieur Culture dépendant du programme 224, 22 sont accessibles aux personnes en situation de handicap, soit un taux de 61,11 %. Ce taux a été revu à la baisse par rapport à 2017 du fait du déclassement de quatre écoles pour les motifs précisés plus bas En 2018, seule l’École nationale supérieure d’architecture (ENSA) de Montpellier-Languedoc-Roussillon a pu être mise en conformité. Ce taux en baisse par rapport à 2017 s’explique par le déclassement de quatre écoles d’architecture et de l’école d’art de Dijon qui, au titre de l’exécution 2017, avaient été considérées comme étant conformes aux exigences d’accessibilité. Pour les ENSA de Grenoble et Paris-Belleville, les travaux sont en cours et devraient s’achever en 2019. Pour l’ENSA de Lyon, l’attestation de vérification de l’accessibilité aux personnes handicapées a relevé des points de non-conformité sur l’ascenseur et l’escalier d’accès au studio son et vidéo. Les échanges pour lever ces réserves sont en cours avec l’OPPIC qui assure la maîtrise d’ouvrage de ces travaux. Il convient ainsi de reconsidérer les données d’exécution de 2017 qui s’établissent à 58,33 % au lieu de 72,22 % comme précédemment renseigné. L’analyse de cette exécution fait donc apparaître une amélioration de cet indicateur. S’agissant des autres établissements restant à mettre en conformité, les futurs travaux d’investissement prévus à plus ou moins long terme sur ces écoles englobent les normes d’accessibilité prévues par la loi de 2005.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 3
 
@@ -9243,7 +9006,6 @@ Sont comptabilisés comme “affectés à la gestion des ressources humaines” 
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 243 -->
 
 Commentaires techniques
 
@@ -9292,7 +9054,6 @@ Commentaires techniques
 Périmètre : bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 par rapport aux effectifs sous plafond d'emplois du ministère. Mode de calcul : le taux d'emploi correspond au calcul suivant : (bénéficiaires de l'obligation d'emploi au 1er janvier de l’année écoulée + nombre d'unités déductibles) / effectif total x 100 Source des données : service des ressources humaines. NB : le résultat de cet indicateur est affiné au cours du 1er trimestre de chaque année pour transmission définitive fin mai au FIPHFP.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 3.6 transversal Indicateur transversal d'efficience de la fonction achats
 
@@ -9319,12 +9080,10 @@ Mode de calcul : le service des achats de l’État a mis en place une méthode 
 Ratio d’efficience de la gestion des ressources humaines (indicateur 3.1) Le coût moyen des fonctions de soutien par ETP varie en fonction de l’exécution des dépenses de fonctionnement en action 7 (action sociale, affaires générales, informatique, communication, dépenses immobilières, études et formation), du poids des dépenses de personnel affecté aux fonctions de soutien ainsi que du nombre d’ETP affectés au ministère de la Culture. En 2018, le coût moyen des fonctions de soutien par ETP est de 8,7 k€, soit un exécuté conforme aux prévisions et traduisant les efforts d’optimisation des moyens développés par le ministère. On note, toutefois, une légère augmentation par rapport à la réalisation de l’exercice précédent. Cette évolution s’explique tout d’abord par l’augmentation des dépenses liées à l’informatique qui passent de 10,89 M€ en 2017 (en CP) à 15,68 M€ en 2018 (+ 43,99 %) et par le retour à un coût moyen de sortie « standard » pour les agents de la filière administrative (passant de 46 644 € par agent en 2017 à 48 200 € en 2018) correspondant à un nombre de départs plus importants des agents de catégorie A en 2018. Ratio d’efficience de la gestion des ressources humaines (indicateur 3.2) En 2018, les effectifs gérés et rémunérés sur titre 2 ont diminué de 8,3 % par rapport à 2017. Le ministère a poursuivi l'effort de réduction considérable du point de vue des effectifs gérants : ceux-ci ont, après plusieurs années de stabilité, diminué de 3,6 % en 2017 puis de 13,3 % en 2018. De ce fait, même si la cible fixée en PAP n'est pas atteinte, le ratio d'efficience de la gestion des ressources humaines a diminué significativement pour la deuxième année consécutive depuis 2012.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 245 -->
 
 Les gains de productivité liés au déploiement en 2016 de l'outil de gestion administrative (RenoiRH) se confirment. La mise en place en juin 2018 du module de pré-liquidation de la paye permet de consolider ces gains de productivité. Toutefois, il convient de préciser que la carrière de l'ensemble des titulaires du ministère est gérée au niveau ministériel. Ainsi, tous les titulaires rémunérés sur titre 3 (environ 3000) ne sont pas décomptés dans les effectifs gérés alors même qu'ils constituent une charge de travail importante (nominations, avancements, promotions, modalités de temps de travail, maladies à demi-traitement, etc.) pour les services RH recensés ici comme "gérants". Le ratio tel que présenté ici peut donc être considéré comme artificiellement majoré et ne rend pas compte de l'efficience effective de la fonction RH. Si on intègre dans l'assiette les agents gérés uniquement en carrière, le ratio PP tombe à 1,95 %. Ratio d’efficience bureautique (indicateur 3.3) L'année 2018 a vu une augmentation du coût des postes du fait de la décision de développer le nomadisme et d'équiper en ordinateur portable l'encadrement. Par ailleurs, le renouvellement des serveurs de l'ensemble des services à compétence nationale et des systèmes de sauvegarde associés a fait évoluer les coûts. On note également parmi les sous-jacents de cette évolution, le recours à davantage de prestations pour le déploiement de l'informatique, le support de proximité et l'inventaire. Ratio d’efficience immobilière (indicateur 3.4) Jusqu'au regroupement effectif des services d'administration centrale du ministère de la Culture dans le cadre du projet Camus, les ratios d'occupation sont réputés constants.L'augmentation du ratio entretien courant par rapport à 2017 s'explique, notamment, par un réajustement des dépenses entre propriétaire et locataire. Part des bénéficiaires de l’obligation d’emploi de personnes handicapées (indicateur 3.5) Le taux d'emploi est en progression constante depuis la loi de 2005 : il est passé de 5,69 % en 2017 à 6,01 % en 2018. Un risque de baisse de ce taux d’emploi, dans l’attente de sa confirmation avant la fin du premier semestre 2019, perdure avec la modification du mode de calcul résultant du décret du 10 juin 2016 et qui concerne la prise en compte des factures des entreprises adaptées (EA) et des établissements et services d’aide par le travail (ESAT) dans le calcul du taux d’emploi lors de la déclaration auprès du FIPHFP. En effet, seule sera prise en compte la valorisation du travail correspondant aux prestations réglées aux EA et aux ESAT dans le calcul de la déclaration auprès du FIPHFP et non le montant TTC des factures réglées à ces établissements, alors qu’auparavant la totalité du montant de ces factures était comptabilisée en unités bénéficiaires, venant en déduction de la contribution du FIPHFP. Efficience de la fonction achats (indicateur 3.6) Le nombre de marchés passés par le ministère en propre et pour l'administration centrale est en baisse significative en 2018 (50 en 2018 contre 84 en 2017, contre 135 en 2016) du fait de l'accroissement du nombre de procédures interministérielles et du recours à l’UGAP. De ce fait, les résultats ministériels de 2018 sur cet indicateur sont inférieurs aux objectifs fixés par la Direction des achats de l’État, lesquels ne tiennent pas compte de l’évolution du portefeuille d’achats considéré. La performance économique des marchés ministériels passés en propre accuse une légère baisse (-10 %) pour l'année 2018. Pour mémoire, l'objectif fixé par la DAE pour les économies d'achats est triennal (2016-2018) est quasi atteint: 12,46 M€ pour un objectif global de 13,5 M€ - soit 92,2 % de réalisé (sous réserve d'une validation finale de la DAE pour les résultats 2018). Par ailleurs, il est à noter que seuls les résultats des marchés de l'administration centrale ont été déclarés dans l'outil de mesure "IMPACT", ce qui exclut les marchés des SCN et des DRAC. Pour les objectifs 2019-2022, il a été décidé par le Comité ministériel des achats du 07/06/2018 de répartir les objectifs par service y compris les SCN et les DRAC. Cette mesure devrait permettre à l'avenir la réalisation complète des objectifs assignés. Les objectifs 2019-2022 n'ayant pas été communiqués à ce jour aux ministères par la DAE il n'est pas possible d'indiquer les prévisions.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9375,7 +9134,6 @@ Les gains de productivité liés au déploiement en 2016 de l'outil de gestion a
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 247 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9418,7 +9176,6 @@ Les gains de productivité liés au déploiement en 2016 de l'outil de gestion a
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p248-t237 pages=248 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9461,7 +9218,6 @@ Les gains de productivité liés au déploiement en 2016 de l'outil de gestion a
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 249 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -9506,7 +9262,6 @@ Les gains de productivité liés au déploiement en 2016 de l'outil de gestion a
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p250-t138 pages=250 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -9562,7 +9317,6 @@ Les gains de productivité liés au déploiement en 2016 de l'outil de gestion a
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 251 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9619,7 +9373,6 @@ En titre 2, les crédits s’élevaient à 710 523 328 € en AE=CP dont :
 ### Hors titre 2, les crédits s’élevaient à620 801 083 € en AE et 555 319 179 € en CP.·
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’amendement n°II-1876 a minoré les crédits du programme 224 hors titre 2 à hauteur de500 000 € en AE=CPafin d’abonder pour un montant équivalent les moyens du Bureau de la musique française positionné sur le programme 334 « Livre et industries culturelles ».
 
@@ -9672,7 +9425,6 @@ Les mouvements suivants ont impacté les crédits ouverts en gestion 2018 :
 - l’arrêté du 7 mars 2018 portant report de crédits a ouvert 1 109 349 € en AE et en CP sur le programme 224 au titre du report des crédits sur fonds de concours.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 253 -->
 
 ### S’agissant des dépenses de personnel :
 
@@ -9687,7 +9439,6 @@ Les mouvements suivants ont impacté les crédits ouverts en gestion 2018 :
 Le détail des fonds de concours et des attributions de produit rattachés en 2018 sur le programme 224 est présenté dans le tableau ci-dessous :
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p254-t151 pages=254 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -9731,7 +9482,6 @@ Aucun mouvement de fongibilité asymétrique n’a été enregistré en 2018.
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 255 -->
 
 La colonne 4 inclut le transfert sortant de 16 ETPT vers le programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » correspondant aux agents du ministère de la transition écologique et solidaire (MTES) de l’énergie et de la mer mis à disposition dans les unités départementales de l’architecture et du patrimoine et les écoles nationales supérieures d’architecture.
 
@@ -9777,7 +9527,6 @@ Les effectifs mis à disposition par le ministère de la culture auprès de la C
 Sont comptabilisés dans la catégorie « autres » les agents affectés dans les services à compétence nationale (1751 ETPT / 1710 ETP), dans les archives départementales (248 ETPT / 249 ETP) et les bibliothèques municipales classées (90 ETPT / 93 ETP), ainsi que les fonctionnaires stagiaires de l’Institut national du patrimoine (36 ETPT / 22 ETP) et du Centre national des hautes études de Chaillot (11 ETPT / 12 ETP).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p256-t136 pages=256 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -9851,7 +9600,6 @@ Nombre d’apprentis pour l’année scolaire 2017-2018 57
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 257 -->
 
 Partant d’une exécution 2017 de 486 675 037 €, le socle d’exécution de l’année 2018 s’élevait à 484 802 253 € après prise en compte de l’impact des mesures de transfert (-1 346 774 euros) et du débasage des dépenses non reconductibles et des recettes exceptionnelles de l’année 2017 :
 
@@ -9889,7 +9637,6 @@ Les autres variations de dépenses entre 2017 et 2018 ont porté principalement 
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les coûts réalisés sont supérieurs aux prévisions établies dans le cadre de la LFI 2018 dans toutes les filières. Dans la filière administrative, le solde des entrées sur les sorties est, comme en 2017, négatif pour les agents de catégorie C et positif pour les agents de catégories de A. Cette tendance, qui se poursuit, explique que les coûts d’entrée soient supérieurs aux coûts de sortie dans filière administrative.
 
@@ -9919,7 +9666,6 @@ Les coûts réalisés sont supérieurs aux prévisions établies dans le cadre d
 L’enveloppe catégorielle de 8,36 M€ a été consommée en totalité. Un transfert en gestion à hauteur de 1,1 M€ sur T3 au profit des établissements publics du Louvre, de la BNF, du Conservatoire national supérieur de musique et de danse de Lyon et du Musée d’Orsay était initialement prévu au titre du plan de rattrapage indemnitaire. La dotation de ces établissements a finalement pris la forme d’une contraction avec le mouvement de sens inverse (du titre 3 vers le titre 2) qui était justifié par la prise en charge pour l’année 2018 des titularisations d’agents contractuels intervenues en 2017 dans le cadre du dispositif Sauvadet qui n’avaient pas pu être consolidées en PLF 2018. Le transfert au titre du plan indemnitaire et celui lié à ces titularisations ont tous les deux été consolidés en base dans le PLF 2019.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 259 -->
 
 <!-- tableau id=p259-t151 pages=259 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -9951,7 +9697,6 @@ Le projet Adamant consiste à faire évoluer les outils et méthodes utilisés p
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -10002,7 +9747,6 @@ Le projet consiste en la réalisation d’une expérimentation d'indexation (tag
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 261 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -10050,7 +9794,6 @@ Le projet portant sur une expérimentation, les gains quantitatifs n'ont pas ét
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - En 2018, les crédits exécutés au titre des CPER 2015-2020 sur le programme 224 ont permis la poursuite des opérations suivantes :
 
@@ -10207,10 +9950,8 @@ Le projet portant sur une expérimentation, les gains quantitatifs n'ont pas ét
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 265 -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p266-t161 pages=266 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -10246,7 +9987,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 267 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -10277,7 +10017,6 @@ Les restes à payer fin 2018 sur le programme 224 « Transmission des savoirs et
 - 16,18 M€ soit 24 % du total des restes à payer concernent les crédits déconcentrés du programme. Les restes à payer les plus significatifs concernent notamment les travaux de construction de l’école d’art de Toulon-Chalucet pour 4,14 M€ et du pôle culturel de Micheville à Villerupt (Grand-Est) pour 3,8 M€, ou la participation de l’État en collaboration avec la ville de Calais aux manifestations de la CERNI la Machine (« les dragons de Calais ») pour 2 M€.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10316,7 +10055,6 @@ Ces crédits non prévus en LFI ont été destinés à la prise en charge de plu
 Certaines dépenses ont été exécutées par erreur en catégorie 32 alors qu’il s’agissait de dépenses de titre 6 (0,14 M€ en AE=CP) et de catégorie 51 (-0,14 M€ en AE). Ces dépenses ont fait l’objet de réimputations dans les catégories correspondantes. A l’inverse, 0,04 M€ en AE et en CP ont été consommés à tort en catégorie 61 alors qu’il s’agissait d’un complément de subvention de fonctionnement courant de l’école nationale supérieure de création industrielle (ENSCI) au titre d’une part de l’appel à projets relatif à la création d’une unité de recherche (20 K€) et d’autre part de la mise en œuvre des communautés d’universités et établissements (16 K€). Après ré-imputations, le montant total des crédits versés au titre de la subvention de fonctionnement des établissements publics d’enseignement supérieur Culture s’élève en réalité à 137,35 M€ en AE et en CP.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 269 -->
 
 La répartition est la suivante :
 
@@ -10331,7 +10069,6 @@ Cette catégorie de dépenses a été exécutée à hauteur de 137,35 M€ en AE
 - 0,14 M€ en AE et en CP au titre de la prise en charge de la formation et de la rémunération de leurs apprentis, dans le cadre du soutien au développement de l’apprentissage dans le secteur public. Par ailleurs, 0,14 M€ en AE et en CP ont été versés à l’école du Louvre au titre de la prise en charge de la rémunération de la nouvelle directrice et 0,2 M€ en AE et en CP transférés en fin de gestion sur le titre 2 pour couvrir les surcoûts liés à l’augmentation de la masse salariale des opérateurs, découlant de la titularisation d’agents contractuels, conformément à la mise en application de la loi dite « Sauvadet ». L’exécution de la subvention pour charges de service public par établissement est retracée dans la partie « opérateurs » du RAP.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p270-t151 pages=270 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -10347,7 +10084,6 @@ Aux dépenses pour immobilisations corporelles de l’État de l’action 01, il
 L’exécution qui se situe en deçà de la prévision en LFI s’explique essentiellement par le retard ou le décalage d’opérations d’envergure et des échéanciers associés ayant permis au programme d’effectuer des redéploiements vers d’autres opérations non financées . Il en est ainsi des projets de réhabilitation et d’extension de l’ École nationale supérieure d’architecture (ENSA) de Toulouse et de l’ENSA Marseille au sein de l’Institut méditerranéen de la ville et des territoires (IMVT). Par ailleurs, certaines opérations budgétées en dépenses pour immobilisations corporelles de l’État (catégorie 51) ont été exécutées soit sur dotations en fonds propres des établissements (catégorie 72), les travaux étant réalisés sous maîtrise d’ouvrage desdites structures (travaux de rénovation des façades du conservatoire national supérieur de musique et de danse de Paris – CNSMDP - ou travaux d’accessibilité aux personnes en situation de handicap pour les écoles d’art de Nice, de Cergy ou encore de l’ENSAD et de l’ENSCI), soit en dépenses d’intervention (Institut international de la marionnette – IIM - et Centre de formation professionnel des techniciens du spectacle – CFPTS-). Ces dépenses sont présentées et justifiées dans les catégories correspondantes.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 271 -->
 
 Par ailleurs, l’OPPIC a reversé au programme par la voie du rétablissement de crédits 0,35 M€ en AE et 0,21 M€ en CP correspondant au solde de travaux sur l’École nationale supérieure d’architecture de Grenoble ainsi que sur les écoles d’art et du spectacle vivant. Ainsi, après retraitement des différentes opérations, les dépenses d’investissement s’élèvent en 2018 à 6,84 M€ en AE et 7,04 M€ en CP ainsi répartis :
 
@@ -10373,7 +10109,6 @@ Par ailleurs, l’OPPIC a reversé au programme par la voie du rétablissement d
 ### Dépenses de transferts aux ménages (catégorie 61) : 24,98 M€ en AE et 24,99 M€ en CP
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Après retraitements des erreurs d’imputations comptables, le montant des dépenses de transferts aux ménages (catégorie 61) s’élève en réalité à 25,62 M€ en AE et 25,63 M€ en CP. Ce niveau de consommation s’explique en partie par le réajustement en cours d’année des crédits délégués au titre du versement des bourses sur critères sociaux tenant compte de la trésorerie et du besoin de financement du CNOUS. En 2018, 21,68 M€ en AE et en CP ont ainsi été versés au CNOUS au titre des bourses sur critères sociaux (BCS), de l’aide au mérite (pour les étudiants boursiers ayant obtenu la mention « très bien » au baccalauréat), et de l’aide à la recherche du premier emploi (ARPE), au profit des étudiants boursiers des établissements d’enseignement supérieure relevant du ministère de la Culture. Sont concernés les étudiants des écoles nationales et écoles territoriales devenus des établissements publics de coopération culturelle, des écoles nationales supérieures d’architecture, de l’ École du Louvre, des Conservatoires nationaux supérieurs de musique et de danse de Paris et de Lyon, du Conservatoire national supérieur d’art dramatique, des établissements d’enseignement supérieure du spectacle vivant, habilités à délivrer les diplômes d’interprètes et d’enseignants (pôles supérieurs, le centre de formation des enseignants de musique et de danse - CEFEDEM -, de l’École nationale supérieure de l’image et du son (ENSMIS/La Fémis). Outre les BCS, on note après ré-imputations 3,94 M€ en AE et 3,95 M€ en CP de bourses et d’aides spécifiques, se répartissant ainsi :
 
@@ -10392,7 +10127,6 @@ Après retraitements des erreurs d’imputations comptables, le montant des dép
 Dépenses d’intervention hors bourses : transferts aux entreprises, aux collectivités territoriales et autres collectivités : 53,36 M€ en AE et 50,90 M€ en CP Il convient de retrancher 0,61 M€ en AE et en CP exécutés par erreur en dépenses d’intervention hors bourses alors qu’il s’agissait des dépenses liées aux différentes aides attribuées aux étudiants des écoles d’enseignement supérieur du ministère de la Culture, et de rajouter 0,4 M€ en AE=CP correspondant à des dépenses d’intervention exécutées à tort en catégorie 31 et 32. Le montant réel des dépenses d’intervention hors bourses s’élève ainsi à 52,82 M€ en AE et 50,37 M€ en CP. La répartition est la suivante :
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 273 -->
 
 ### Crédits d’intervention déconcentrés en fonctionnement : 41,44 M€ en AE et 41,46 M€ en CP Arts plastiques : 16,10 M€ en AE et 16,12 M€ en CP
 
@@ -10411,7 +10145,6 @@ Ce sont des dépenses de formation continue dans le domaine du livre et de la le
 Il s’agit essentiellement de dépenses relatives à l’enseignement supérieur et à la formation dans le domaine du spectacle vivant (5,6 M€ en AE et en CP). Ont notamment été subventionnés à ce titre : l'École nationale des arts du cirque de Rosny (0,61 M€ en AE et en CP), l’Institut international de la marionnette à Charleville-Mézières (0,74 M€), le Jeune Théâtre National (0,96 M€ en AE et en CP) qui accompagne l’insertion professionnelle des diplômés du conservatoire national supérieur d’art dramatique de Paris (CNSAD), l’Orchestre français des jeunes (0,44 M€ en AE et en CP) qui participe à l’insertion et à la formation continue des musiciens classiques, le Studio des variétés, pour le secteur des musiques actuelles (0,31 M€ en AE et en CP), le Hall de la chanson (0,05 M€ en AE et en CP) ou encore l’École supérieure de musique et de danse en Hauts de France (0,14 M€ en AE et en CP). Concernant les écoles d’art, un soutien de 0,05 M€ en AE et en CP a été apporté à l’institut supérieur des arts de Toulouse – département des beaux-arts. Ces crédits ont également contribué à financer la formation continue des architectes à hauteur de 0,22 M€ en AEet en CP. Les organismes bénéficiaires sont le GIP Grands ateliers innovation architecture (0,2 M€), Bellastock, association d’architecture expérimentale œuvrant pour la valorisation des territoires et de leurs ressources (0,02 M€) et l’Union nationale des étudiants en architecture et paysage (5 K€). Au niveau des dépenses de nature transversale, 0,06 M€ en AE et en CP initialement exécutés en catégorie 32 sont ici réimputés au titre du soutien du ministère à l’École nationale supérieure de l’image et du son (ENSMIS/La Fémis) au titre, d’une part, de la mise en place de formations en alternance/apprentissage pour les départements économiques (production, distribution, exploitation) et pour la formation à la Série TV de La Fémis, avec pour objectif de renforcer les liens de l’école avec les secteurs professionnels auxquels elle prépare et son soutien aux jeunes artistes et créateurs d’entreprises issus de l’établissement (0,04 M€) et, d’autre part, du remboursement des frais de concours pour les boursiers (0,02 M€).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Crédits d’intervention en investissement : 5,49 M€ en AE et 2,93 M€ en CP
 
@@ -10430,7 +10163,6 @@ Les crédits consommés au titre des dépenses d’opérations financières se r
 L’exécution des dépenses d’opérations financières est supérieure à la LFI car ces dernières avaient été programmées en dépenses d’investissement (titre 5) bien qu’il s’agisse de crédits directement versés aux opérateurs. Par ailleurs des redéploiements ont également été opérés pour les ENSA d’une partie des crédits de fonctionnement des établissements.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 275 -->
 
 Au-delà des strictes dépenses liées à leurs équipements courants, les crédits complémentaires ont permis aux écoles de poursuivre plusieurs opérations indispensables parmi lesquelles :
 
@@ -10475,7 +10207,6 @@ Dépenses de fonctionnement autres que celles de personnel (catégorie 31) : 4,2
 - aux dépenses connexes (communication, impression, graphisme…) relatives à la mise en place du Pass Culture (0,30 M€ en AE=CP) ;
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - à la mise en place d’une plateforme numérique relative à l’EAC destinée à réunir et à mettre en valeur l’ensemble des initiatives développées permettant la mise en contact des élèves avec des propositions culturelles ou artistiques (0,20 M en AE et 0,15 M€ en CP) ;
 
@@ -10508,7 +10239,6 @@ Dépenses pour immobilisations corporelles de l’État (catégorie 51) : 0,02 M
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 277 -->
 
 La démocratisation culturelle et l’accès de tous à la culture, particulièrement des enfants et des jeunes, des habitants des territoires prioritaires, et des personnes en situation spécifique, constitue la priorité de ce quinquennat, conformément aux orientations données par le Président de la République, qui a fixé l’objectif de 100 % des enfants concernés par l’éducation artistique et culturelle. Le ministère s’est attaché à favoriser l’accès de chaque enfant aux trois dimensions de l’éducation artistique et culturelle que sont la pratique artistique, la fréquentation des œuvres et la rencontre avec les artistes et l’acquisition de connaissances dans le domaine des arts et de la culture. Les ministres de la Culture et de l’Éducation nationale ont travaillé conjointement à mettre en œuvre deux priorités : développer la pratique artistique à l’école et renforcer la place du livre et de la lecture. De même, plusieurs protocoles interministériels contribuent au succès de l’accès à la culture au plus grand nombre : Culture/Santé, Culture/Justice, Culture/Handicap. Le ministère de la Culture s’est également attelé en lien avec le ministère des Solidarités et de la Santé à la mise en place de projets culturels dans les établissements d’accueil des jeunes enfants. Peut aussi être souligné le fonds accessibilité, mis en place en 2018 et doté d’un million d’euros, pour favoriser l’accès des personnes en situation de handicap au spectacle vivant. Les crédits qui y ont été consacrés en 2018 représentent 136,68 M€ en AE et 134,47 M€ en CP auxquels il convient de rajouter :
 
@@ -10521,7 +10251,6 @@ La démocratisation culturelle et l’accès de tous à la culture, particulièr
 En ce qui concerne l’EAC, on note que 108,47 M€ en AE et 108,31 M€ en CP dont 23,38 M€ en AE et 23,22 M€ en CP exécutés au niveau central et 85,09 M€ en AE et en CP en services déconcentrés ont été destinés au financement d’actions artistiques et culturelles à l’école et en dehors de celle-ci, afin d’en permettre l’accès à la petite enfance ainsi qu’aux jeunes en décrochage scolaire ou en situation spécifique.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Axe 1 – développer les pratiques artistiques et culturelles : 62,26 M€ en AE et 62,16 M€ en CP
 
@@ -10546,7 +10275,6 @@ Les actions d’éducation artistique et culturelle autour du livre et de la lec
 Il s’agit de crédits dédiés à l’éducation aux médias, à l’image et à l’information en temps scolaire et hors temps scolaire en lien avec les médias professionnels et médias associatifs de proximité ; et à la diffusion des données publiques. A cet égard peuvent être mentionnées les subventions versées à la Mission centenaire de la première guerre mondiale (0,35 M€) ou au Mémorial de la Shoah (0,10 M€). Un nouveau plan d’Éducation aux médias et à l’information a été lancé en 2018 pour former notamment les jeunes à l’identification des fausses nouvelles. Doté de 3 M€, ce dernier a permis de soutenir la création d’outils, la formation des éducateurs, la mobilisation des bibliothèques dans ce domaine ainsi que l’augmentation du nombre de résidences de journalistes.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 279 -->
 
 Le ministère a également poursuivi son engagement en faveur de l’ouverture et de la réutilisation des données publiques, dans un double objectif de soutien au développement d’une économie numérique de la culture et d’une meilleure visibilité des œuvres et institutions culturelles sur internet. En application de cette stratégie, les crédits centraux (0,90 M€ en AE et 0,87 M€ en CP) ont notamment permis de financer le projet Patrimoine Proche-Orient et Sématique (0,3 M€). Par ailleurs, des subventions ont été versées à la Mission centenaire de la Première Guerre Mondiale dans le cadre de ses célébrations en 2018 (0,35 M€) et au Mémorial de la Shoah (0,10 M€). Les crédits déconcentrés (0,50 M€ en AE=CP) ont permis de mener plusieurs actions de diffusion, de valorisation et de réutilisation des données publiques culturelles. Enfin, au titre de l’entreprenariat culturel, 1,02 M€ en AE et 0,72 M€ en CP ont contribué à la mise en œuvre de l’appel à projets mis en place en 2018 dans le cadre notamment de l'organisation des déclinaisons régionales du forum Entreprendre dans la culture.
 
@@ -10559,7 +10287,6 @@ Le développement de la politique d’EAC nécessite des ressources humaines for
 Les dépenses réalisées en 2018 dans le cadre de la mise en place du Pass Culture ont été justifiées, ci-dessus en dépenses de fonctionnement autre que celles de personnel (catégorie 31). Aucune dépense n’est à inscrire au titre de l’expérimentation du dispositif qui interviendra en tout début d’année 2019. Dans le domaine de l’accès à la culture, au-delà de l’éducation artistique et culturelle, des actions ont été soutenues à hauteur de 42,48 M€ en AE et 40,13 M€ en CP, dont 8,12 M€ en AE et 7,70 M€ en CP au niveau central, et 34,36 M€ en AE et 32,43 M€ en CP en services déconcentrés.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Politiques en faveur des publics en situation spécifique : 6,43 M€ en AE et 6,45 M€ en CP
 
@@ -10578,7 +10305,6 @@ Les grandes fédérations nationales de la pratique amateur en musique, danse ou
 Les crédits, exécutés tant au niveau central (1,95 M€ en AE et 1,64 M€) qu’au niveau des DRAC (2,51 M€ en AE et 2,49 M€), ont permis de soutenir plusieurs aspects liés au numérique.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 281 -->
 
 Ces crédits ont permis d’accompagner les opérateurs culturels dans leur projet de numérisation de leurs patrimoines ou collections ; conformément aux orientations du « Programme national de numérisation et de valorisation des contenus ». Les projets soutenus répondent aux objectifs de démocratisation culturelle et de diffusion au plus grand nombre, notamment à travers le choix des corpus à numériser, ou intègrent des usages numériques participatifs. Afin de renforcer l’efficacité de l’action publique, le programme de numérisation et de valorisation s’inscrit dans un cycle pluriannuel. En 2018, sur crédits centraux (1,13 M€ en AE=CP), le ministère a notamment financé l’appel à manifestations d’intérêt « Culture Patrimoine et numérique ». Il s’agit d’un dispositif de financement et d’accompagnement des acteurs culturels porteurs de projets valorisant la culture et le patrimoine grâce à l’innovation numérique. Ces crédits ont également permis le soutien de l’accord-cadre entre le ministère et l’institut national de recherche dédié au numérique. Cette convention doit faciliter le montage de projets technologiques innovants et expérimentaux, mais répondant à des cas d’usages concrets pour les établissements culturels et leurs publics. Les crédits déconcentrés (2,30 M€ en AE et 2,28 M€ en CP) ont favorisé l’émergence et le développement de pratiques innovantes et numériques. Les DRAC ont ainsi participé au financement de lieux de ressources tels que des espaces cultures multimédias, des médiathèques, des résidences d’artistes mêlant action artistique et expérimentation. En synthèse des actions spécifiques en faveur de l’EAC et de l’accès à la culture, le ministère a mis en œuvre le plan « Culture près de chez vous ». Ce plan a mobilisé 6,5 M€ en 2018 afin de mettre en place une politique offensive fondée sur un dialogue partenarial avec les collectivités territoriales et une implication du plus grand nombre d’acteurs culturels possible :
 
@@ -10609,7 +10335,6 @@ Dernier volet du plan « Culture près de chez vous », le déploiement de deux 
 Véritables espaces de démocratie culturelle, les micro-folies permettent non seulement d’accéder à la culture, mais aussi d’inter-réagir avec elle.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p282-t162 pages=282 -->
 - **Titre** : ACTION N° 06 Action culturelle internationale
@@ -10648,7 +10373,6 @@ Le montant des dépenses de fonctionnement de catégorie 31 s’élève à 0,69 
 Les dépenses d’intervention en matière d’action culturelle internationale s’élèvent à 5,69 M€ en AE et 5,95 M€ en CP. et se répartissent comme suit :
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 283 -->
 
 ### Promotion de la création et des industries culturelles françaises à l’étranger : 0,66 M€ en AE=CP
 
@@ -10657,7 +10381,6 @@ Le soutien aux industries françaises à l’étranger s’opérant notamment da
 Diffusion des cultures étrangères en France et accueil des professionnels de la culture et des artistes étrangers en France : 2,72 M€ en AE et 2,98 M€ en CP En 2018, le ministère de la Culture a maintenu son soutien à l’Institut français en lui octroyant une subvention de 1,13 M€. Opérateur sous tutelle conjointe du ministère de l’Europe et des Affaires étrangères et du ministère de la Culture, l’Institut français poursuit ses missions d’accueil et de diffusion en France des cultures étrangères à travers l’organisation de saisons ou festivals et de coopération. Ainsi en 2018, une saison-croisée France-Israël a pu être organisée. La Maison des cultures du monde a quant à elle été financée à hauteur de 0,49 M€ dont 0,48 M€ au titre de sa subvention annuelle permettant de financer entre autres ses programmes de formation « Courants du monde » ou le festival de l’Imaginaire et 0,01 M€ pour soutenir l’organisation du centenaire Soljénitsyne. Le ministère a par ailleurs, apporté son soutien à plusieurs organisations et festivals également vecteurs des cultures étrangères en France, l’Office national de la diffusion artistique (ONDA) a ainsi été soutenu à hauteur de 0,23 M€, afin de développer ses actions au niveau européen dans le domaine du spectacle vivant; mais aussi l’Organisation internationale de la francophonie (OIF) (0,18 M€), l’association des centres culturels de rencontre (0,17 M€), Campus France (0,11 M€) et le Forum des instituts et des centres culturels étrangers à Paris (FICEP). Ce dernier bénéficie par ailleurs d’un important réseau de directeurs de centres culturels, et est à l’origine du festival Jazzycolors pour lequel il a reçu 0,03 M€. La richesse des formations et de l’expertise française en matière culturelle constitue un véritable facteur d’attractivité et favorise ainsi des échanges avec les systèmes culturels étrangers. Cette attractivité se traduit notamment par la venue chaque année de 250 artistes et professionnels de la culture du monde entier, dans le cadre des différents dispositifs du programme Courants du monde, comme la « Résidence culture » ou le « Séjour culture », qui permettent un véritable échange de savoir-faire.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Elle prend également la forme d’une offre d’expertise désormais structurée et étoffée, en réponse à des demandes provenant de l’étranger dans tous les champs d’expertise du ministère. La « Mission Expertise Culturelle internationale » (MECI) créée en octobre 2018 a ainsi pour rôle de constituer un point d’entrée pour les demandes, d’expertise qu’elles viennent, de rassembler les compétences du ministère et de son réseau élargi (DRAC, établissements publics, réseaux labellisés, etc.) pour structurer des missions sur-mesure de conseil, d’accompagnement et d’ingénierie culturelles, afin de valoriser les savoir-faire et les compétences rares des experts culturels auprès de nos partenaires étrangers, en lien avec le ministère chargé des affaires étrangères et en cohérence avec les priorités stratégiques du ministère de la Culture.
 
@@ -10685,7 +10408,6 @@ En 2018, 708,99 M€ en AE=CP ont été exécutés au titre des dépenses de per
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 285 -->
 
 ### A- Dépenses de fonctionnement autres que celles de personnel (catégorie 31) : 69,89 M€ en AE et 68,95 M€ en CP
 
@@ -10696,7 +10418,6 @@ Dépenses immobilières et frais liés aux locaux : 7,18 M€ en AE et 5,13 M€
 Loyers budgétaires centraux et DOM : 19,14 M€ en AE = CP Il s’agit des crédits versés à la direction de l’immobilier de l’État en contrepartie des locaux mis à la disposition du ministère de la Culture, soit 18,75 M€ en AE et en CP de loyers versés pour les bâtiments occupés par l’administration centrale et 0,39 M€ en AE et en CP pour les bâtiments occupés par les DAC Mayotte, Guyane et La Réunion. Cette exécution est conforme à la LFI après application de la réserve de précaution. Affaires générales : 11,75 M€ en AE et 11,45 M€ en CP Après ré-imputations, ces dépenses s’élèvent à 11,85 M€ en AE et 11,55 M€ en CP. En administration centrale, la dépense s’élève à 10,89 M€ en AE et 10,59 M€ en CP et en services déconcentrés à 0,96 M€ en AE et 0,95 M€ en CP.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La part des dépenses d’administration centrale sur les fonctions logistiquesa augmenté ces dernières années (10,61 M€ en AE sur 11,48 M€ et 10,22 M€sur 11,07 M€ en CP) suite au transfert des dépenses de fonctionnement des DRAC sur le programme 333 « Moyens mutualisés des administrations déconcentrées ». Rentrent notamment dans cette catégorie de dépenses, le marché accueil et surveillance des locaux (3,46 M€ en AE et 3,42 M€ en CP), les moyens mobiles (réparation automobiles, location, carburants, achats de véhicules, frais de transport et de restauration : 0,91 M€ en AE et 0,88 M€ en CP), la prestation nettoyage (0,97 M€ en AE et 0,98 M€ en CP), la prestation voierie (0,1 M€ en AE et 0,09 M€ en CP). En matière de fournitures et d’équipements (fournitures de bureau, consommables pour système d’impression, reprographie, affranchissement courrier, audiovisuel) la dépense s’élève à 1,23 M€ en AE et 1,29 M€ en CP. Enfin, les frais de représentation, de déplacement et de mission s’élèvent à 2,78 M€ en AE et 2,81 M€ en CP. Les dépenses de documentation (revue de presse, veille internet, etc.) s’élèvent à 0,37 M€ en AE et 0,47 M€ en CP. Les dépenses relatives aux affaires juridiques s’élèvent à 0,30 M€ en AE et 0,36 M€ en CP correspondant à l’exécution de décisions issues de contentieux judiciaires ou de règlements à l’amiable, à des honoraires d’avocats, à des frais de justice ou à des prestations juridiques diverses. Formation, concours et mobilité : 5,81 M€ en AE et 6,17 M€ en CP Il s’agit des dépenses liées aux formations suivies par les agents du ministère (3,62 M€ en AE et 4,02 M€ en CP) pour lesquelles on distingue les formations d’ordre général sur les outils bureautiques par exemple (2,82 M€ en AE et 3,21 M€ en CP), les formations liées au poste et aux métiers du patrimoine (0,6 M€ en AE=CP), de la création artistique (0,05 M€ en AE et 0,07 M€ en CP), etdu livre et des médias (0,15 M€ en AE=CP). On retrouve également dans cette catégorie de dépenses des coûts relatifs à l’accompagnement à la mobilité (1,25 M€ en AE et 1,22 M€ en CP), à la préparation aux concours et examens (0,42 M€ en AE et 0,40 M€) ou encore aux indemnités de changement de résidence (0,28 M€ en AE=CP).. Action sociale et prévention : 5,92 M€ en AE et 5,65 M€ en CP Après ré-imputations, ces dépenses s’établissent à 5,94 M€ en AE et 5,67 M€ en CP. Il s’agit principalement de crédits centraux à hauteur de 5,24 M€ en AE et 4,98 M€ en CP. Sont répertoriées au titre de l’action sociale et de la prévention : les actions dites collectives (médecine de prévention, restauration collective, logement social) pour 4,57 M€ en AE et 4,29 M€ en CP, les actions individuelles interministérielles ou ministérielles ainsi que celles en faveur de l’insertion des personnes handicapées pour 0,67 M€ en AE et 0,68 M€ en CP (aide aux vacances et séjours, aides aux familles monoparentales, allocation pour enfants handicapés, secours, aménagement et ergonomie des postes de travail des agents en situation de handicap, accompagnement et intégration de ces agents). Par ailleurs, le taux d’emploi des personnes handicapées au ministère de la Culture a atteint 6,01 % en 2018 (cf. volet performance). De ce fait, le ministère n’a pas été assujetti à la contribution au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP). Informatique : 15,02 M€ en AE et 15,68 M€ en CP Il s’agit de dépenses liées à la mise en place d’applications métiers, de projets, d’infrastructure, de bureautique, de frais d’exploitation, de réseaux d’organisation des systèmes d’information (SI), etc. L’informatique est sujette aux dépenses récurrentes et inéluctables ainsi qu’aux aléas d’exécution dans le temps des marchés pluriannuels. Ce qui explique l’exécution supérieure à la prévision et le décalage AE/CP résultant des bascules d’engagements juridiques d’années antérieures. Les mouvements de fongibilité s’effectuent depuis les dépenses d’investissement en informatique (dépenses pour immobilisation incorporelle de l’État en catégorie 52 inscrites en LFI à hauteur de 5,9 M€ en AE = CP) vers les dépenses de fonctionnement en informatique.
 
@@ -10705,7 +10426,6 @@ La part des dépenses d’administration centrale sur les fonctions logistiquesa
 Ces dépenses, après ré-imputations, s’élèvent à 4,45 M€ en AE et 4,73 M€ en CP. L’exécution supérieure à la prévision s’explique par le rattachement de recettes sur fonds de concours en provenance du mécénat, venant ainsi renforcer chaque année les actions de communication du ministère de la Culture. Ces crédits sont destinés aux manifestations nationales et évènementiels autour du patrimoine, de la création artistique, de la langue française (fête de la musique, journées européennes du patrimoine, Nuit de la lecture, Nuit européenne des musées, campagne de rentrée « Création en cours », semaine de la langue française,etc.) ainsi qu’aux opérations de communication du ministre de la Culture (campagnes de relations presse-relations publiques) à l’occasion de ses déplacements, rencontres et audiences. Les actions de communication englobent également des frais de création, production et montage, graphisme et impression, frais de vidéo et frais de veille.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 287 -->
 
 Études et prospectives : 1,47 M€ en AE et 1,85 M€ en CP Après ré-imputations, ces dépenses s’élevant à 1,51 M€ en AE et 1,89 M€ en CP. Elles ont principalement permis au département des études, de la prospective et des statistiques (DEPS) de mener des études et enquêtes dans les différents domaines de l’activité culturelle afin d’évaluer et d’adapter au mieux l’offre culturelle du ministère. Y figurent par exemple les enquêtes sur les pratiques culturelles des français ou encore sur l’éducation artistique et culturelle (EAC) auprès des jeunes. Des études sont également menées dans le domaine du livre, de la lecture et des industries culturelles (0,4 M€ en AE et 0,5 M€ en CP) et de la création artistique (0,09 M€ en AE et 0,13 M€ en CP).
 
@@ -10725,7 +10445,6 @@ Ce montant correspond pour 12,08 M€ en AE et en CP à la subvention pour charg
 A-   Dépenses pour immobilisations corporelles de l’État (catégorie 51) : 13,36 M€ en AE et 15,79 M€ en CP 1,95 M€ en AE et en CP ont été exécutés par erreur en dépenses d’investissement de l’action 7 alors qu’il s’agit de dépenses d’investissement de l’action 1. De même, 0,45 M€ en AE et en CP sont des dépenses de communication, ré-imputées et justifiées en catégorie 31 (cf. supra). A l’inverse, 0,85 M€ en AE et en CP exécutés à tort en catégorie 72 sont des dépenses d’investissement de catégorie 51. Le montant réel des dépenses d’investissement s’élève donc après retraitement à 11,81 M€ en AE et 14,24 M€ en CP, répartis comme suit :
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les dépenses réalisées via l’OPPIC concernent les opérations suivantes :
 
@@ -10767,7 +10486,6 @@ Il s’agit en réalité de dépenses relatives au plan de rénovation des logem
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 289 -->
 
 La volonté du Gouvernement de favoriser l’emploi durable dans le secteur du spectacle s’est matérialisée par un soutien apporté à différents dispositifs en faveur des artistes. Il s’agit des aides en direction de l’allongement ou de la pérennisation des contrats dans le cadre de la poursuite du FONPEPS mis en place depuis 2017, du soutien apporté au GIP Café Culture et au fonds de professionnalisation et, enfin, de la compensation de la hausse de la contribution sociale généralisée (CSG) pour les artistes-auteurs. La prévision LFI au titre de l’action 08 était de 90 M€ en AE et 25 M€ en CP. La prévision de rattachement de fonds de concours  initialement fixée à 0,89 M€ en AE et en CP au titre du dispositif de soutien à l'emploi dans le secteur de l'édition phonographique s’est révélée supérieure à l’exécution (0,72 M€) du fait de moindres cotisations constatées par la Société civile des producteurs phonographiques (SCPP). Si l’exécution reste inférieure à la LFI, compte tenu du caractère encore récent des différents dispositifs et de leur mise en place progressive, l’année 2018 a été marquée par une montée en charge progressive du FONPEPS par rapport à 2017. Il convient par ailleurs de noter que les crédits consacrés au FONPEPS ont été diminués en cours de gestion, d’une part, du fait, d’un surgel en AE à hauteur de 63,05 M€ et d’autre part, à la suite d’une annulation sur crédits frais de 15,84 M€ en AE et en CP intervenue dans le cadre de la loi de finances rectificative (LFR) n°2018-1104 du 10 décembre 2018.
 
@@ -10799,7 +10517,6 @@ Ces dépenses correspondent aux frais de gestion liés à la mise en œuvre de l
 Ces dépenses correspondent à la prise en charge au titre de 2018 de la compensation de la hausse de la CSG pour les artistes-auteurs. Suite à la hausse de 1,7 points de la CSG au 1er janvier 2018, le ministère de la Culture s’est mobilisé pour verser aux artistes-auteurs une compensation financière non prévue en loi de finances afin de garantir le maintien de leur pouvoir d’achat. Ces crédits ont été versés aux deux organismes gérant le régime de sécurité sociale des artistes-auteurs, l’AGESSA (5,5 M€) et la MDA (7,5 M€). Il convient, après retraitement, de rattacher à cette catégorie les dépenses effectuées au titre de l’aide à la garde d’enfants dite « AGEDATI », gérée par Audiens, pour un montant de 0,17 M€ en AE et en CP. La dépense réelle sur cette catégorie s’élève donc à 13,17 M€ en AE et en CP (cf. tableau infra).
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Dépenses de transferts aux entreprises (catégorie 62) : 2,5 M€ en AE=CP 2,5 M€ en AE=CP ont été versés à l’agence de services et de paiement (ASP), gestionnaire de six mesures relatives au FONPEPS. Cette opération intervenue en fin de gestion 2018 tient compte du solde de trésorerie de l’ASP suite aux versements effectués en 2017 et aux paiements effectifs réalisés par l’organisme depuis la mise en place du dispositif. Il ressortait, en effet, que la prise en charge des paiements à effectuer en janvier 2019 au titre du dernier trimestre 2018 sur les mesures en vigueur nécessitait une mise à disposition de crédits supplémentaires afin de ne pas mettre en péril l’exécution de cette dépense en tout début d’exercice 2019. Enfin les dernières données chiffrées de 2018 témoignent de l’intérêt suscité par la dernière mesure mise en place (dispositif de soutien à l'emploi du plateau artistique de spectacles vivants diffusés dans des salles de petite jauge - APAJ) qui a contribué à la progression de la consommation des crédits du FONPEPS.
 
@@ -10814,7 +10531,6 @@ Il convient de retraiter 0,17 M€ en AE et en CP exécutés à tort en catégor
 - 2,3 M€ en AE et en CP ont permis de conforter l’action du fonds de professionnalisation et de solidarité des artistes et techniciens du spectacle. Ces crédits sont destinés au paiement des indemnisations, via Pôle emploi, des artistes et techniciens arrivant au terme de leurs droits à l’assurance chômage ainsi qu’au volet professionnel et social du fonds qui vise à conseiller et guider ces artistes dans leurs démarches de projet professionnel. L’exécution des crédits de l’action 08 tenant compte des retraitements susmentionnés s’établit donc ainsi :
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 291 -->
 
 ## OPÉRATEURS
 
@@ -10841,7 +10557,6 @@ Il convient de retraiter 0,17 M€ en AE et en CP exécutés à tort en catégor
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -10870,7 +10585,6 @@ Il convient de retraiter 0,17 M€ en AE et en CP exécutés à tort en catégor
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 293 -->
 
 <!-- tableau id=p293-t138 pages=293 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -10893,7 +10607,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -5 -5
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10946,7 +10659,6 @@ L'écart entre la prévision 2018 et l’exécution 2018 est liée à de la vaca
 L’Académie de France à Rome ne dispose pas d’emplois hors plafond.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 295 -->
 
 ### Centre national des arts du cirque
 
@@ -10995,7 +10707,6 @@ L’écart entre le plafond d’emplois voté en LFI et la réalisation est cons
 Les emplois hors plafond correspondent à des contrats d’usage (intervenants pédagogiques financés par les recettes de la formation continue), aux postes de secrétaire scientifique et d’ingénieur de recherche de la chaire ICiMa financé par des subventions autres que celles de l’État. L’écart entre prévision et réalisation s’explique par le report d’avril à octobre du recrutement de l’ingénieur de recherche de la chaire ICiMa.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 ### CNSAD - Conservatoire national supérieur d'art dramatique
 
@@ -11038,7 +10749,6 @@ Par ailleurs, l’établissement a bénéficié d’un versement de 6 k€ desti
 Les effectifs sous plafond rémunérés par l’opérateur représentent 41 ETPT, soit une exécution légèrement inférieure à la prévision en raison des ajustements pédagogiques. Les emplois hors plafond représentent 1 ETPT au compte financier (emplois à temps partiel financés sur des conventions de partenariats et heures mécénat). La réalisation des effectifs affectés et rémunérés par le ministère de la Culture s’élève à 17 ETPT, soit une exécution légèrement inférieure aux prévisions en raison d’un poste en partie vacant sur l’année et d’un départ à la retraite non encore remplacé.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 297 -->
 
 ### CNSMD Lyon - Conservatoire national supérieur de musique et de danse de Lyon
 
@@ -11080,7 +10790,6 @@ Les écarts entre les montants prévus en LFI 2018 et l’exécution budgétaire
 - un complément de subvention de 109 k€ versé au cours de l’exercice (soutien à l’adhésion à la communauté universitaire lyonnaise ; rattrapage indemnitaire ; éducation artistique et culturelle…).
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 #### En investissement :
 
@@ -11133,7 +10842,6 @@ L’exercice 2018 s’inscrit dans la lignée des précédents et traduit une ma
 Les dépenses de personnel représentent, avec un taux de 77,7 %, la plus grande part des charges de fonctionnement.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 299 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -11176,7 +10884,6 @@ Concernant les dépenses de personnel, la différence entre la prévision et l�
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p300-t126 pages=300 -->
 - **Unité** : (en milliers d’euros)
@@ -11224,7 +10931,6 @@ Le solde budgétaire 2018 est déficitaire à hauteur de 107 k€, mais présent
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 301 -->
 
 <!-- tableau id=p301-t126 pages=301 -->
 - **Unité** : (en milliers d’euros)
@@ -11272,7 +10978,6 @@ Pour assurer ses missions, tant en termes de fonctionnement que d’investisseme
 - 20 concerts solidaires ont été organisés dans des structures de la santé ou du handicap (CMPR de Bobigny, Centre médico-social Lecourbe, APF France Handicap…), des EHPAD (Le Clos des Peupliers à Bobigny, Domus Vi à Thiais ou Aubervilliers…), un centre d’hébergement d’urgence pour migrants (Association Aurore). Les élèves en 2e cycle de musique de chambre ont fait au moins un concert par an dans l’une de ces structures pendant leur cursus de deux ans.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 - 20 actions en direction des publics scolaires : dans la programmation 2017-2018 du Conservatoire, 5 concerts étaient destinés exclusivement aux publics scolaires (primaire, collège, lycée). Par ailleurs, le CNSMDP a reçu régulièrement des classes pour des répétitions d’orchestre ou pour des observations de cours complétées par des échanges avec les professeurs et les élèves du Conservatoire. Enfin, dans le cadre de la formation à la médiation développée en partenariat avec la Philharmonie de Paris, les élèves interprètes et musicologues ont mené des ateliers dans des écoles ou des collèges. Les établissements scolaires concernés sont dans leur grande majorité des établissements du 19 e arrondissement, de Pantin, de La Courneuve, en réseau d’éducation prioritaire. Ce sont environ 2000 jeunes d’âge scolaire qui ont été concernés par les actions du Conservatoire, que ce soit dans le cadre d’une programmation adaptée, ou à l’occasion d’accueils conçus spécifiquement pour eux en concertation avec leurs enseignants, ou bien encore d’ateliers dans les écoles. La formation d’artiste intervenant en milieu scolaire (AIMS), réalisée en partenariat avec les 4 autres écoles d’art parisiennes, s’est poursuivie en 2017-2018 et a permis la résidence d’un élève titulaire du certificat d’aptitude (CA) de percussion dans une école de CM1 de Saint-Ouen d’octobre 2017 à juin 2018.
 
@@ -11306,7 +11011,6 @@ En fonctionnement :
 - l’application de la mise en réserve sur la subvention pour charges de service public (-42 k€) ;
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 303 -->
 
 - le versement de deux subventions exceptionnelles dans le cadre du soutien à l’apprentissage (+23 k€)et de la structuration de l’EAC (+32 k€).
 
@@ -11359,7 +11063,6 @@ Le compte de résultat de l’exercice 2018, en droits constatés, s’élève e
 Les investissements, d’un montant total de 7,6 M€ ont été financés par un prélèvement sur le fonds de roulement de 2,6 M€ et par 5,2 M€ de subventions de l’État, dont une subvention exceptionnelle de 4,8 M€ versée début octobre 2018 et fléchée sur les travaux des façades. En raison de ces importantes dépenses d’investissement, le fonds de roulement de l’exercice 2018 ne progresse que de 130 k€.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -11426,7 +11129,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 8 981
 Le solde budgétaire de l’exercice 2018 est en excédent de 111 k€. Le Conservatoire fait face actuellement à d’importants travaux de rénovation de ses façades, si bien que les dépenses d’investissement se sont élevées à 7,4M€.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 305 -->
 
 <!-- tableau id=p305-t164 pages=305 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11483,7 +11185,6 @@ Le besoin de trésorerie a été moindre par rapport aux prévisions initiales, 
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 L'écart entre la prévision et l'exécution 2018pour les emplois sous plafond rémunérés par l’opérateur s'explique par des postes en attente d’être pourvus pour la prochaine rentrée scolaire. Concernant les emplois décomptés hors plafond, le Conservatoire de Paris a poursuivi sa politique de recrutement des apprentis; 4 apprentis ont pu ainsi être affectés au service informatique, au service communication relations publiques mécénat, au service de la production-apprentissage de la scène et au service audiovisuel (pour une partie de l’année). Le Conservatoire a également mis en œuvre le service civique, instauré par la loi n°2010-241 du 10 mars 2010, avec l’accueil d’un service civique auprès du service Production et apprentissage de la scène, notamment pour le suivi des concerts solidaires.
 
@@ -11519,7 +11220,6 @@ En investissement, l’écart s’explique par le versement complémentaire d’
 Par ailleurs, l’établissement a bénéficié de plusieurs transferts d’un montant total de 34 k€, au titre du Fonds national d’aide d’urgence (14 k€), d’actions de coopération (5 k€) et pour financer le lancement d’un programme expérimental d’éducation artistique et culturelle (15 k€).
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 307 -->
 
 <!-- tableau id=p307-t149 pages=307 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11559,7 +11259,6 @@ En 2018, seize nouveaux contrats doctoraux ont été attribués. Le troisième a
 Onze directeurs et directrices ont été nommés en 2018 : Camille Zwenigorodski à l’ENSAP de Bordeaux (1er février 2018), Marie Wozniak à l’ENSA de Grenoble (28 novembre 2018), Nathalie Mezureux à l’ENSA de Lyon (28 novembre 2018), Alain Derey à l’ENSA de Montpellier (28 novembre 2018), Lorenzo Diez à l’ENSA de Nancy (28 novembre 2018), Christian Dautel à l’ENSA de Nantes (28 novembre 2018), Jacques Porte à l’ENSA de Saint-Etienne (28 novembre 2018), François Brouat à l’ENSA de Paris-Belleville (28 novembre 2018), Amina Sellali à l’ENSA de
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 Paris-Est Marne-La-Vallée (28 novembre 2018), Philippe Bach à l’ENSA de Paris-Val de Seine (28 novembre 2018), Jean-Christophe Quinton à l’ENSA de Versailles (28 novembre 2018).
 
@@ -11601,7 +11300,6 @@ L’écart entre les crédits votés en LFI 2018 et l’exécution 2018 sur le p
 - des compléments en cours de gestion destinés à l’ensemble des ENSA (+1 M€ en AE=CP) afin de doter les écoles de moyens supplémentaires notamment au titre des mesures de renforcement du tutorat, des adhésions au ComUE, du soutien aux laboratoires de recherche et aux doctorants ainsi que des actions de formation continue.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 309 -->
 
 En investissement, l’écart s’explique par :
 
@@ -11658,7 +11356,6 @@ L’écart entre les crédits votés en LFI 2018 et l’exécution sur le progra
 (1) cf. commentaires ci-après
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 Sur l’ensemble des ENSA, le résultat en fin d’exercice 2018 (déficit de -2,85 M€) est légèrement supérieur aux prévisions initiales. En effet, le solde s’est amélioré sous l’effet d’une augmentation plus importante des produits (+2,7 M€) que des charges (+2,4 M€). En conséquence, la capacité d’autofinancement (CAF) s’établit à 458 k€, supérieure aux prévisions de +333 k€.
 
@@ -11709,7 +11406,6 @@ La répartition des dépenses est relativement stable : ce sont principalement d
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 311 -->
 
 <!-- tableau id=p311-t126 pages=311 -->
 - **Unité** : (en milliers d’euros)
@@ -11773,7 +11469,6 @@ Le solde budgétaire en fin d’exercice 2018 est déficitaire de 83 M€. Néan
 Fin 2018, la trésorerie cumulée des ENSA est prélevée de 6 M€. Elle s’établit ainsi à 31 M€.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p312-t162 pages=312 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11820,7 +11515,6 @@ Sur le titre 2, l’écart entre le plafond des emplois notifiés et la réalisa
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 313 -->
 
 L’écart entre les crédits votés en en LFI 2018 et l’exécution sur le programme 224 « Transmission des savoirs et démocratisation de la culture » s’explique par : En fonctionnement :
 
@@ -11854,7 +11548,6 @@ En transfert :
 L'écart entre la prévision 2018 et l’exécution 2018 s'explique à la fois par les délais de remplacement des agents partis en cours d’exercice mais aussi par la suppression des contrats aidés et par les transferts d’emplois intervenus tout au long de l’année 2018 et consécutifs aux titularisations d’agents contractuels dans le cadre de la mise en œuvre de la loi dite « Sauvadet ». Les transferts d’emplois nécessaires aux titularisations ont depuis été consolidés en base.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 ### ENSAD - École nationale supérieure des arts décoratifs
 
@@ -11903,7 +11596,6 @@ L’écart entre le niveau de subvention prévu en LFI 2018 et celui qui a été
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 315 -->
 
 L'écart entre la prévision 2018 et l’exécution 2018 s'explique pour partie par de nombreuses vacances de postes liées à des départs d’agents courant 2017 et 2018 non encore remplacés ou remplacés tardivement. Cette sous-exécution du plafond d’emplois sera fortement résorbée en 2019 compte tenu des recrutements réalisés en fin d'année 2018 et programmés sur le premier semestre 2019, ainsi que par l'abattement de 18 ETPT de vacance structurelle du plafond des emplois de l'établissement en loi de finances initiale pour 2019. Les 4 ETPT hors plafond en titre 3 correspondent à deux emplois financés par la fondation Carrasso, un emploi au pôle documentaire pour le récolement des fonds anciens financé par l’ABES et plusieurs enseignants intervenants dans le cadre du programme « Artistes invités en milieu scolaire ».
 
@@ -11943,7 +11635,6 @@ La formalisation d’un plan d’action achat a été amorcée et sera finalisé
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 En fonctionnement, l’écart entre les crédits votés en LFI 2018 et l’exécution sur le programme 224 « Transmission des savoirs et démocratisation de la culture » s’explique par :
 
@@ -11986,7 +11677,6 @@ L’établissement a par ailleurs bénéficié de transfert par le programme 224
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 317 -->
 
 <!-- tableau id=p317-t131 pages=317 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -12037,7 +11727,6 @@ En fonctionnement, l’augmentation des dépenses liées à la programmation cul
 Certaines opérations d’investissement prévues mais non réalisées, ou seulement partiellement, en 2018 (redéploiement des concessions de logement et réaménagement du Petit Chimay, rénovation de sanitaire et modernisation des réseaux informatiques) ont été reportées en 2019.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p318-t150 pages=318 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -12084,7 +11773,6 @@ L’exécution des recettes et des dépenses dégage un solde budgétaire excéd
 Cette nette amélioration s’explique, d’une part, par des recettes propres en hausse grâce au dynamisme des droits d’entrée et de la valorisation des espaces et d’autre part, par une baisse des dépenses, notamment d’investissement, du fait de report sur 2019 de certaines opérations.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 319 -->
 
 <!-- tableau id=p319-t151 pages=319 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12141,7 +11829,6 @@ La trésorerie disponible, au terme de l’exécution du budget pour 2018, s’�
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 Les emplois rémunérés par l’établissement s’élèvent à 104,4 ETPT en exécution. L’autorisation d’emplois votée en LFI 2018 n’a pas été entièrement consommée. Cela s’explique par plusieurs vacances de postes sur 2018, tant dans les fonctions d’enseignement (jury infructueux pour un poste d’enseignant), que dans les fonctions administratives (remplacement d’agents partis à la retraite, difficulté à pouvoir certains postes techniques), ainsi que par la vacance de poste de directeur à l’automne 2018.
 
@@ -12186,7 +11873,6 @@ En transferts :
 .
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 321 -->
 
 <!-- tableau id=p321-t149 pages=321 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12225,7 +11911,6 @@ L’écart entre les crédits votés en LFI 2018 et l’exécution 2018 sur le p
 - Les 6k€ de delta s’expliquent par des versements frictionnels de bourse FNAU versées en 2018 au titre de 2017.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p322-t149 pages=322 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12274,7 +11959,6 @@ En investissement, l’écart s’explique par le versement complémentaire en g
 L’établissement a également bénéficié de 139 k€ de transferts depuis le programme 224 destinés, entre autre, à des bourses Erasmus et de mobilité à l’étranger.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 323 -->
 
 L’établissement a également bénéficié de transferts à hauteur de 76 k€ en AE=CP du programme 175 « Patrimoines » au titre :
 
@@ -12309,7 +11993,6 @@ Les autres emplois rémunérés par ce programme correspondent aux fonctionnaire
 Fin 2018, le nombre d’opérations d’investissement suivies par l’OPPIC en compte de tiers s’élève à 168 (contre 160 à fin 2017). 10 nouvelles opérations ont été inscrites à son plan de charge en 2018.L’établissement a, par ailleurs, poursuivi les travaux de clôture comptable des opérations. Ainsi, 7 opérations ont fait l’objet d’un bilan général et définitif, pour un montant global de 27,7 M€, afin de contribuer à l’amélioration de la sincérité des comptes de l’État. L’année 2018 est marquée par une légère diminution des montants des engagements (-5 %) et une augmentation des paiements (+11 %) par rapport à 2017. Toutefois, le niveau général des engagements reste supérieur aux trois précédentes années. En outre, le nombre de marchés passés d’un montant supérieur à 90 k€ a augmenté de 38 % par rapport à 2017 du fait du lancement de phases d’études de projets (relocalisation de l’École nationale supérieure d’architecture de Marseille, installation à Pantin du Centre national des arts plastiques, opérations CAMUS et quadrilatère des Archives nationales) et de travaux (Institut national de l’audiovisuel, Château de Fontainebleau-modernisation des accueils et Belle Cheminée, aménagement du différé de Pierrefitte pour les Archives nationales).
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -12346,7 +12029,6 @@ et par deux compléments de subvention :
 - l’autre versé pour le projet du Musée de la marine (+165 k€) par transfert du programme 212 du ministère des Armées vers le programme 224.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 325 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -12397,7 +12079,6 @@ L’augmentation des produits est due à des encaissements supérieurs aux prév
 Grâce à ce résultat excédentaire, l’exercice 2018 permet de dégager, pour la deuxième année consécutive, une capacité d’autofinancement, qui s’élève à 1,36 M€. La tendance à la hausse du fonds de roulement se poursuit et se constate également sur le niveau de la trésorerie, tant pour la trésorerie liée aux comptes de tiers que pour celle concernant le budget propre de l’OPPIC. Le niveau de la trésorerie liée aux comptes de tiers s’explique en grande partie par la hausse des encaissements, issus des échéanciers des conventions de mandat et des discussions de gestion sur la convention cadre, ainsi que des versements très concentrés en fin d’année.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12458,7 +12139,6 @@ Solde budgétaire (déficit)       (D2 = B - C)
 L’exécution 2018 dégage un solde budgétaire de 1,29 M€, très nettement supérieur aux prévisions initiales, dû principalement à une baisse des dépenses de fonctionnement et une sous-consommation des enveloppes de personnel et d’investissement.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2018 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 327 -->
 
 <!-- tableau id=p327-t151 pages=327 -->
 - **Titre** : ÉQUILIBRE FINANCIER

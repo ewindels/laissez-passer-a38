@@ -30,7 +30,6 @@ errata: []
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Agriculture, alimentation, forêt et affaires rurales
 
@@ -85,7 +84,6 @@ Passage de la LFI à l'exécution budgétaire
 2,92
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 3 -->
 
 Les dépenses de la mission par nature (en % des CP) :
 
@@ -151,7 +149,6 @@ opérateurs
 [^13]: 13 329 13 622
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ### Synthèse
 
@@ -166,7 +163,6 @@ La mission a été confrontée à des difficultés de trésorerie importantes en
 Sur le titre 2, la mission AAFAR n’a pas respecté le plafond d’emplois fixé par la LFI du fait du plan FEAGA (340 ETPT) pour lequel les crédits avaient été prévus en LFI mais pas les emplois. Elle n’a pas respecté non plus l’enveloppe ouverte en LFI (919,6 M€ contre 916,3M€ ouverts) du fait des arriérés de cotisation retraites des anciens vétérinaires sanitaires (8 M€ sur le programme 206). Sans ces deux dépenses, la mission aurait respecté ses plafonds d’emplois et enveloppe de crédits.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 5 -->
 
 Une fois encore, la programmation des crédits a été réalisée, d’une part en faisant l’impasse sur le financement du refus d’apurement communautaire, qui devient un véritable risque systémique pour le budget du MAAF, et du fonds national de gestion des risques en agriculture (FNGRA), et d’autre part en faisant l’hypothèse de la levée de la réserve de précaution sur le programme 154, qui présente par ailleurs de nombreuses sous-budgétisations.
 
@@ -181,7 +177,6 @@ Les dépenses fiscales s’élèvent à 2,89 Md€ en 2015, en très légère ba
 Les opérateurs sont une composante essentielle de la mission : 65 % des crédits du programme 154 (refus d’apurements compris) et 88 % de ceux du programme 149 leur sont destinés ou transitent par eux. Leur masse salariale (915 M€) progresse de 0,6 % par rapport à 2014 et est presqu’équivalente au titre 2 de la mission AAFAR. Le MAAF assure un suivi assez serré des opérateurs de la mission même s’il peine encore à disposer rapidement des données d’exécution de certains d’entre eux. Après plusieurs années de prélèvements sur leur fonds de roulement, le niveau de trésorerie des opérateurs diminue et est parvenu pour certains à un niveau plancher, pour l’IFCE et l’ONF notamment.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Appréciation d’ensemble
 
@@ -200,7 +195,6 @@ La maquette de performance de la mission a fortement évolué entre 2014 et 2015
 Le refus du MAAF de budgétiser le refus d’apurement communautaire, malgré les recommandations de la Cour, obère la soutenabilité du budget de la mission dans les années à venir du fait de l’importance de cette dépense (812 M€ en 2015, 362 M€ en 2016 tel que prévu à ce jour, au moins 359 M€ en 2017). La menace de la Commission européenne de suspendre les paiements de la PAC en 2016 montre que les efforts du MAAF à travers le plan FEAGA ne suffiront peut-être pas à préserver la France du risque de nouveaux refus d’apurement conséquents dans les années à venir. Il conviendrait d’identifier clairement les causes des refus d’apurement communautaire et de les traiter.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 7 -->
 
 Par ailleurs, le tendanciel naturel des dépenses de la mission rend sa soutenabilité délicate. Le budget voté en LFI correspond en fait à un plancher de dépenses soutenable seulement en l’absence de crise sanitaire ou économique majeure et de refus d’apurement important. Compte tenu du refus d’apurement, des reports des années précédentes et des crises économiques et sanitaires, il est déjà certain que l’exécution 2016 sera très supérieure aux crédits votés en LFI.
 
@@ -221,7 +215,6 @@ La Cour formule trois principales recommandations au titre de l’exercice 2015 
 3) Adopter un programme qui n’anticipe pas la levée d’une partie de la réserve de précaution.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### Sommaire
 
@@ -248,7 +241,6 @@ La Cour formule trois principales recommandations au titre de l’exercice 2015 
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 9 -->
 
 ### Introduction
 
@@ -269,7 +261,6 @@ Les crédits de la mission (2,92 Md€) ne représentent qu’une part minoritai
 La baisse du plafond d’emplois de la mission se poursuit (13 329 ETPT en LFI 2015 contre 13 485 ETPT en LFI 2014 soit -156). Comme en 2014, la mission a dépassé le plafond d’emplois de la LFI mais uniquement du fait des 340 ETPT du plan FEAGA ouverts en LFR. En tenant compte du relèvement du plafond en LFR, l’exécution s’inscrit à 73 ETPT en dessous du plafond. Le schéma d’emplois est réalisé avec une diminution de 173 ETP pour - 165 ETP prévus.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -286,7 +277,6 @@ En 2015, les crédits ouverts de la mission ont augmenté de 32,7 % en AE et de 
 L’exécution 2015 se caractérise par une consommation d’AE et de CP très supérieure aux ouvertures en LFI. C’est le programme 154 qui en est la cause avec un dépassement de 61,5 % pour les AE et de 78,2 % pour les CP. Le programme 154 a en effet été confronté à de nombreuses impasses, qui ont été financées par l’ouverture de crédits en LFR de fin d’année (986,7 M€ en AE et 1 087,7 M€ en CP).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 11 -->
 
 <!-- tableau id=p011-t268 pages=11 -->
 - **Titre** : Tableau n° 1 : Synthèse de la gestion des crédits 2015 de la mission AAFAR (en M€)
@@ -314,7 +304,6 @@ Les principales impasses sur le programme 154 ont été : le refus d’apurement
 [^1]: 1 dont 512 M€ au titre des décisions applicables en 2015 (359 M€ pour la tranche 2015 de la décision ad hoc 47 et 153 M€ pour d’autres décisions intervenues en 2015) et 300 M€ par anticipation sur les 359 M€ de la tranche 2016 de la décision ad hoc 47. 2 Le plan en faveur de l’élevage comporte en 2015 les dépenses suivantes : fonds d’allègement des charges (FAC) (100 M€ en AE et 50 M€ en CP), modernisation des exploitations (30 M€ en AE), mesures agro-environnementales et climatiques (MAEC) (15 M€ en AE), promotion à l’export (10 M€ en AE et CP), convention avec Bpifrance (1,5 M€ en AE et CP).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Contrairement aux années précédentes, le programme 206 a fait l’objet d’une exécution tendue à compter du second semestre en raison des crises sanitaires (FCO, Xyllela fastidiosa et grippe aviaire en toute fin d’année). Ceci a entrainé le dégel de 13,7 M€ d’AE et de 16,7 M€ de CP et l’ouverture de 9,2 M€ d’AE en décret d’avance de novembre alors que 13,15 M€ d’AE avaient été annulées sur ce programme par les décrets du 9 avril et du 9 juin 2015.
 
@@ -327,7 +316,6 @@ Sur le titre 2, la mission AAFAR n’a pas respecté le plafond d’emplois fix�
 [^3]: 3 dont 20 M€ ont été payés en 2015 et 74 M€ reportés en 2016. 4 Parmi les autres impasses du programme, on peut mentionner le remboursement de la taxe affectée pour le lait (15 M€), la convention avec l’IGN pour rénover le registre parcellaire graphique (14,9 M€ en CP), l’accompagnement des entreprises agricoles redevables des aides « plan de campagne » (7,5 M€), le contentieux relatif aux algues vertes (5,1 M€) et le protocole transactionnel de Sivens pour lequel le MAAF a avancé les crédits (3,4 M€ en AE et 2,1 M€ en CP), les ministères chargés de l’écologie et de l’intérieur devant rembourser 40 % du montant. 5 Ces arriérés ont été financés par des rétablissements de crédits sur le titre 2 des programmes du MAAF, mais la limitation à 2 % de la possibilité de faire des virements entre programmes a obligé à recourir au décret d’avance (5,98 M€).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 13 -->
 
 #### 1.2 Une programmation des crédits de plus en plus insoutenable
 
@@ -342,7 +330,6 @@ Comme les années précédentes, la LFI n’a pas doté le fonds national de ges
 [^6]: 6 La LFR 2014 a abondé au titre des investissements d’avenir le programme 154 de 120 M€, versés à FAM pour qu’il les utilise en 2015, 2016 et 2017 (de 40 M€ par an). 7 Les deux tiers de cette somme correspondent aux aides liées à la surface 2008-2010 (366 M€) et 2011-2012 (329 M€) pour lesquelles la Commission, estimant insuffisant le dispositif de contrôle français, a appliqué une correction financière forfaitaire de 1,8 % pour 2008-2010 et de 2 % pour 2011-2012. Le troisième tiers correspond à des primes bovines, au fonds de restructuration sucre, à des droits de paiement uniques, au développement rural et à des restitutions à l’exportation.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t194 pages=14 -->
 - **Titre** : Tableau n° 2 : Refus d’apurement communautaire (en M€)
@@ -365,7 +352,6 @@ S’agissant du FNGRA, non seulement l’Etat ne l’a pas budgété, mais il a,
 La sous-budgétisation du programme 154 ne se limite pas au refus d’apurement communautaire. Ainsi si la sous-évaluation du dispositif TO-DE (le dispositif a finalement représenté, en 2015, 94 M€ de plus que prévu en LFI, soit un surcoût de 22,9 %) relève essentiellement de la difficulté à piloter ce dispositif, aucun crédit n’a été budgété pour financer le report de charges de 2014 sur 2015 (140,5 M€)8. Cette sous-budgétisation conduit à un report de charges  sur 2016 de 74 M€ pour le dispositif TO-DE. Par ailleurs, des dépenses aisément prévisibles comme les crédits de paiement nécessaires pour mobiliser la contrepartie de crédits du FEADER 2007-2013 pour les prêts bonifiés (40,5 M€) et la modernisation des exploitations (30 M€) n’ont pas non plus été budgétés.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 15 -->
 
 La budgétisation a reposé, comme les années précédentes, sur l’hypothèse de la levée de la réserve sur le programme 154. La prévision ab initio de la levée de la réserve de précaution est contraire à l’esprit de la loi organique relative aux lois de finances. Le programme 154 était d’ailleurs insoutenable même en l’absence de réserve de précaution. Par ailleurs, le programme 206 est doté à un niveau qui n’est soutenable qu’en l’absence de crise sanitaire.
 
@@ -378,7 +364,6 @@ La Cour s’interroge sur les modalités d’application de la réserve de préc
 [^8]: 8 Le report de charge de 2014 et des années antérieures lié au dispositif TO-DE et aux contrats vendanges a finalement été apuré par l’article 1er de la LFR pour 2015 qui prévoit l’affectation d’une fraction du produit de la TVA (645,9 M€) aux organismes de sécurité sociale envers lesquels l’Etat a une dette au 30 juin 2015. Un arrêté du 29 décembre 2015 a ainsi prévu l’affectation de 143 M€ à la MSA à ce titre. Ce mode de financement est critiquable en ce qu’il conduit à contourner la norme de dépense en affectant directement une recette au paiement d’une dette de l’Etat.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t257 pages=16 -->
 - **Titre** : Tableau n° 3 : Crédits gelés finalement restitués ou annulés hors titre 2 (en M€)
@@ -398,12 +383,10 @@ Le programme 206, après avoir contribué, comme les années précédentes, aux 
 Sur le programme 154, le MAAF a été confronté en cours d’année à des questions de trésorerie d’une ampleur inédite. Il a procédé au recyclage temporaire massif de crédits pour financer des actions qui ne pouvaient attendre l’adoption de la LFR. Il a ainsi utilisé, à hauteur de 226 M€, les crédits prévus pour le remboursement des exonérations de charges sociales TO-DE pour financer le plan élevage ainsi que différentes dépenses en particulier celles pour lesquelles les contreparties communautaires auraient été perdues si le paiement n’était pas intervenu avant le 31 décembre 2015. De même les crédits prévus pour l’ICHN (232 M€) et les MAE (17 M€) ont été utilisés pour permettre un versement anticipé de 249 M€ au titre de l’apurement communautaire sur le compte du CBCM finances en raison de la situation de ce compte. Dans les deux cas, la LFR a permis de reconstituer les crédits prévus initialement. Les crédits destinés à permettre le paiement de l’ICHN et les MAE n’ont donc été versés à l’ASP qu’en toute fin d’année 2015. L’ASP s’était en tout état de cause révélée incapable de verser les aides de la PAC en 2015 compte tenu du retard dans l’instruction des dossiers lié à la mise en œuvre de la réforme de la PAC9.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 17 -->
 
 [^9]: 9 L’ASP a versé des avances temporaires remboursables aux agriculteurs dont le montant sera déduit des versements des aides 2015 de la PAC qui auront lieu en 2016.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ## 2 Les grandes composantes de la dépense
 
@@ -418,7 +401,6 @@ En 2015, les crédits de titre 2 de la mission AAFAR ont dépassé les crédits 
 [^10]: 10 Hors plan FEAGA et hors transferts avec le MEDDE (CPCM en DREAL et CPCM en DRAF) 11 Une augmentation du plafond a été actée en LFR pour tenir compte du recrutement de 340 contractuels dans le cadre du plan FEAFA, pour lesquels 8,85 M€ avaient été ouverts en LFI (7,75 M€ ont finalement été consommés). 12 Gagées par des annulations sur les programmes 142, 143 et 215
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 19 -->
 
 La masse salariale (hors contribution au CAS pensions) augmente de 2,1 % par rapport à 2014 après une hausse de 2,5 % entre 2013 et 2014. Cette augmentation est principalement attribuable aux mesures diverses (17,3 M€) parmi lesquelles celles relative au plan FEAGA (8,9 M€). L’impact du schéma d’emploi évolue peu par rapport à 2014 (-7,48 M€ en 2015 contre -7,29 M€ en 2014). Les mesures catégorielles restent modestes (1,85 M€) et sont en baisse par rapport à 2014.
 
@@ -443,7 +425,6 @@ Cette sur-exécution s’explique très largement par celle du programme 206, su
 [^13]: 13 Hors refus d’apurement, les dépenses de fonctionnement représentent respectivement 1,9 et 0,9 % des programmes 149 et 154
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Sur le programme 215, les dépenses de fonctionnement s’élèvent à 78,1 M€ en AE et 84,7 M€ en CP (soit 92 % des crédits hors T2 de ce programme). La baisse est significative par rapport à 2014 (-30 % en AE) mais cette année avait été spécifique compte tenu notamment du renouvellement du bail de Vaugirard (25,5 M€ en AE). Si l’effort en fonctionnement demeure réel sur ce programme depuis 2013 (-2,5 % en AE et -4,5% en CP), les marges d’économies apparaissent désormais réduites à périmètre courant. Par ailleurs, en ce qui concerne le programme 206, le contexte sanitaire dégradé qui perdurera vraisemblablement en 2016, fait augurer un maintien des dépenses liées aux activités de contrôle sanitaire à un niveau sensiblement plus élevé que celui connu en 2014.
 
@@ -466,7 +447,6 @@ Les dépenses d’intervention se montent à 1 575 M€ en AE et 1 466 M€ en C
 Le montant des dépenses d’intervention continue de diminuer depuis 2012 (2 105 M€ contre 1 466 M€ en 2015 soit une baisse de 30 %). L’exécution 2015 diminue encore de 2 % par rapport à 2014. Cette baisse globale est toutefois principalement imputable à l’évolution des taux de cofinancement européens et à la réforme de la PAC, plus qu’à des décisions relevant du périmètre national. C’est le cas du transfert de la PNSVA sur le 1er pilier de la PAC (économie de 66 M€ en LFI 2015) et de l’augmentation des taux de cofinancement sur l’ICHN, les prêts à l’installation ou les dotations jeunes agriculteurs.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 21 -->
 
 Les dépenses discrétionnaires restent minoritaires (305 M€ soit 21 % des CP14) et reculent de 56 % depuis 2012. Elles diminuent encore de 24 % entre 2014 et 2015. Les dépenses de guichet (1 161 M€), diminuent moins depuis 2012 (- 18 %) et augmentent même par rapport à 2014 (+ 5 %). Les principaux postes sont les exonérations TO-DE (504 M€ au total), l’ICHN (232 M€), les MAER (96,4 M€) ou les prêts à l’installation (82,9 M€).
 
@@ -479,7 +459,6 @@ Les autres programmes de la mission présentent une exécution plus favorable, m
 [^14]: 14 En 2015 comme au cours des exercices précédents, le soutien aux syndicats agricoles (19,2 M€) continue d’être comptabilisé par le MAAF en dépenses de guichet.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Comme en 2014, le manque de pilotage de certaines dépenses d’intervention concerne donc principalement le programme 154 et pèse sur l’exécution. Il apparaît nécessaire de disposer d’instruments de pilotage plus satisfaisants, en particulier pour le dispositif TO-DE dont le système de rapportage est très imparfait et ne permet pas d’anticiper les risques de dérapage.
 
@@ -502,7 +481,6 @@ Par rapport à l’exécution 2014, les dépenses d’investissement sont en bai
 Les opérateurs restent une composante essentielle de la mission AAFAR avec 88 % des crédits du programme 149 (194 M€ de SCSP) et 65 % de ceux du programme 154 (279 M€ de SCSP). Leur masse salariale (915 M€) est presqu’équivalente au titre 2 de la mission.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 23 -->
 
 ###### 2.5.1 Une part toujours significative des crédits de la mission
 
@@ -526,7 +504,6 @@ En exécution et à périmètre constant, les versements de SCSP diminuent de 1,
 [^15]: 15 Dotation destinée à financer les investissements de l’Agence dans le cadre de la mise en place de la nouvelle PAC 16 L’opérateur a fait face à des difficultés liées au mauvais déroulement des ventes à l’automne
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les SCSP ont été notifiées aux opérateurs brutes et nettes de la réserve de précaution, le niveau de mise en réserve ayant été déterminé en fonction de la situation de chaque opérateur17.
 
@@ -559,7 +536,6 @@ Les dépenses de fonctionnement des opérateurs sont stables entre 2014 et 2015 
 [^17]: 17 3,7 % de mise en réserve pour l’ONF soit 7,2M€ mais dont 6,2 M€ ont été dégelés ; 3,4 % pour l’ASP (après en avoir été exonérée en 2014), mais 2,1 M€ supplémentaires ont été versés en gestion ; 3,2 % pour l’Anses contre 2,86 % en 2014 18 La hausse découle largement de l’affectation de la taxe de défrichement à l’ASP (18 M€) ou de la taxe relative aux vétérinaires certificateurs à FAM (2 M€) 19 - 150 ETP pour l’ONF (après - 268 ETP en 2014, dont 113 correspondaient à une correction technique), - 44 pour l’ASP, - 40 pour FAM et l’IFCE. Seul l’Anses enregistre une augmentation de ses effectifs sous plafond (+10 ETP), du fait de sa nouvelle mission d’autorisation de mise sur le marché. 20 Données prévisionnelles pour l’ASP, l’ONF et l’IFCE 21 L’INAO, l’ODEADOM, l’Agence Bio et l’ASP voient leurs dépenses de fonctionnement progresser entre 2014 et 2015. A l’inverse, les dépenses de fonctionnement du CNFP diminuent de 12 %, et celles de l’IFCE de 6 %.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 25 -->
 
 La gouvernance des crédits PIA est particulière, puisqu’elle est assurée par le CGI. Le MAAF comme la direction du budget ne les pilotent pas directement. Sur les 40 M€ disponibles pour 2015, 71 dossiers ont été sélectionnés en 2015, pour un total de 36,7 M€. Au cours de l’année, 0,56 M€ ont effectivement été payés pour 4 dossiers.
 
@@ -574,7 +550,6 @@ Le suivi de la trésorerie est systématique pour les opérateurs gérant des cr
 [^22]: 22 La trésorerie de l’ONF apparaît la plus préoccupante, avec un besoin de financement qui, même s’il connait une légère amélioration en 2015, s’établit à – 272,9 M€. L’ASP est dans une situation particulière : au 31/12/2015 celle-ci se montait à 331,9 M€ pour le programme 154 mais tient compte des reports de paiement de 2015 sur 2016 de l’ICHN (232 M€) et des MAE régionales (56,3 M€). Elle s’établira donc après paiement à 43,6 M€, en baisse de 46 % par rapport à fin 2014 (81,7 M€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### 2.6 Les dépenses fiscales
 
@@ -591,7 +566,6 @@ S’il n’y a pas eu, en 2015, de changement dans le rattachement de dépenses 
 [^23]: 23 PAP 2016
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 27 -->
 
 L’évaluation a priori du montant des dépenses fiscales de la mission, effectuée par la DLF est également très imparfaite. Plusieurs dépenses dont les montants sont significatifs ne sont pas chiffrées a priori24 : c’est le cas des déductions spécifiques à l’investissement (réformées en LFR 2012, montant prévisionnel pour 2014 de 150 M€), de la déduction pour aléas (39 M€ en 2014) ou de l’abattement sur les bénéfices des jeunes agriculteurs (55 M€ en 2014).
 
@@ -604,7 +578,6 @@ A l’inverse, la proposition de réduction du remboursement de TIC sur le GNR, 
 [^24]: 24 Le nombre de dépenses non chiffrées passe toutefois de 13 en 2014 à 6 en 2015 25 Sept dépenses fiscales sélectionnées par la DLF ont été évaluées par le MAAF
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## 3 Régularité, soutenabilité et performance budgétaires
 
@@ -627,7 +600,6 @@ Les crédits ouverts par le décret d’avance de novembre 2015 sur le titre 2 d
 S’agissant des fonds de concours, il n’est pas fait en gestion de distinction entre crédits budgétaires et crédits sur fonds de concours. Le MAAF explique que des fonds de concours sont versés « en remboursement » de dépenses réalisées en année N-1 ou N-2 et que ces fonds sont utilisés sur des actions de nature identique à celles pour lesquelles ils ont été demandés.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 29 -->
 
 ###### 3.1.5 La signature d’une convention sans engagement d’AE
 
@@ -646,7 +618,6 @@ La LFI 2016 a prévu (hors contribution au CAS pensions) un plafond de CP de 2,7
 [^26]: 26 Un paiement de 1,5 M€ a été fait en fin de gestion et a donné lieu à l’engagement d’AE et à la consommation de CP à hauteur de 1,5 M€. 27 59,4 M€ au titre du reste de la tranche 2016 de la décision du 16 janvier 2015 et 11,6 M€ au titre d’une décision du 13 novembre 2015.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 -un report de charges de 74 M€ sur 2016 pour la compensation par l’État à la MSA des exonérations TO-DE ;
 
@@ -671,7 +642,6 @@ La mission AAFAR, qui avait réussi à réduire le montant des restes à payer c
 [^28]: 28 FAC (50 M€ AE et 100 M€ de CP), fonds national de garantie (13,5 M€ en AE-CP), modernisation des exploitations (30 M€ de CP), mesures agro-environnementales (15 M€ de CP), prise en charge de cotisations (50 M€ en AE-CP), année blanche (25 M€ en AE-CP). 29 Par ailleurs, le Premier ministre a annoncé le 17 février 2016 une baisse des cotisations sociales agricoles de 7 points de base, pour un coût estimé de 500 M€. Si le MAAF indique que cette mesure n’affectera pas le budget de la mission, le directeur du budget précise, quant à lui, que les modalités de financement de cette mesure ne sont pas arrêtées.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 31 -->
 
 ###### 3.2.4 Une soutenabilité à retrouver
 
@@ -690,7 +660,6 @@ La maquette du volet performance des programmes de la mission a fortement évolu
 Le taux de couverture évolue sensiblement par rapport à 2014 : il reste proche de 100 % pour le programme 149 mais progresse de 40 à 61 % pour le programme 154, de 50 à 62 % pour le programme 206 et de 70 % à 90 pour le programme 215.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La nouvelle maquette conserve néanmoins plusieurs limites. Malgré l’amélioration de la couverture des crédits par des indicateurs, plusieurs actions du programme 154 demeurent ainsi très peu couvertes : c’est le cas de l’action 11 « Adaptation des filières à l’évolution des marchés » (2 % des crédits couverts), de l’action 13 « Gestion équilibrée du territoire (49 % des crédits couverts) ou de l’action 12 « Gestion des crises et des aléas de production » (non couverte). Aucun indicateur ne couvre enfin les crédits relatifs aux allègements de cotisations sociales (488 M€) ou ceux liés à la modernisation des exploitations agricoles.
 
@@ -705,7 +674,6 @@ Il n’existe pas de lien systématique entre la démarche de performance et la 
 L’exercice des rapports annuels de performance (RAP) semble assez formel, les RAP de l’année N intervenant trop tard pour qu’ils puissent être utiles dans les choix budgétaires du projet de loi de finances N+2. Ainsi dans le RAP 2014, 5 indicateurs sont renseignés par des données provisoires et 2 sont non-disponibles (soit un quart des indicateurs ne présentant pas de données définitives). Enfin, compte tenu de l’évolution importante de la maquette intervenue en LFI 2015, le suivi des indicateurs apparaît plus limité.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 33 -->
 
 ## 4 Les recommandations de la Cour
 
@@ -732,7 +700,6 @@ Le MAAF n’a que partiellement progressé dans la mise en œuvre des cinq recom
 3) Adopter un programme qui n’anticipe pas la levée d’une partie de la réserve de précaution.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Annexe n° 1 : Le refus d’apurement communautaire
 
@@ -743,7 +710,6 @@ La procédure d’apurement de conformité (à distinguer de l’apurement compt
 Lorsque, à l’issue de ses contrôles, la Commission estime que les paiements ne sont pas conformes aux règles de l’Union européenne ou que les systèmes de gestion et de contrôle de l’Etat intéressé présentent des lacunes, elle récupère auprès de cet Etat le montant indûment payé (corrections financières). Ces corrections peuvent porter sur des dépenses réalisées jusqu’à 24 mois avant le début de la procédure. Lorsque c’est possible, leur montant est calculé soit sur la base des pertes occasionnées soit sur la base d’une extrapolation. A défaut, la Commission a recours à des taux forfaitaires (2 %, 5 %, 10 % ou 25 % des dépenses incriminées, voire davantage) qui tiennent compte de la gravité des manquements dans les systèmes nationaux de gestion et de contrôle.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 35 -->
 
 La plupart du temps, les services de la Commission se rendent sur
 
@@ -756,7 +722,6 @@ Pour compenser cette correction, le ministère de l’agriculture met des crédi
 Depuis le bilan 2013 de l’Etat, sont passées au titre des dépenses d’apurement communautaire des écritures de provisions pour charges ou de provisions pour risques en fonction des dates de notification des décisions de la Commission européenne.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t216 pages=36 -->
 - **Titre** : Annexe n° 2 :  Principales dépenses fiscales de la mission AAFAR

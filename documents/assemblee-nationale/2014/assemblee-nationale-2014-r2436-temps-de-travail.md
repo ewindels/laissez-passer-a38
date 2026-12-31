@@ -341,7 +341,6 @@ Ces effets, s’ils doivent être pris en compte et corrigés, n’invalident en
 Des propositions d’orientations générales concluent ce travail qui, plus qu’à celui d’une commission d’enquête s’intéressant à des faits circonscrits, s’apparente à une tentative d’évaluation de politique publique, mais réalisée dans un temps très limité.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 # PREMIÈRE PARTIE – LA RÉDUCTION DU TEMPS DE TRAVAIL EST
 
@@ -370,7 +369,6 @@ Constatant que l’industrialisation rendait le travail plus astreignant et plus
 Ne pouvant obtenir des employeurs l’amélioration de la condition ouvrière en raison de la concurrence que ceux-ci se livraient et en dépit de la sollicitude d’une partie d’entre eux, cette réduction du temps de travail en usine est devenue une revendication politique, portée devant le Parlement de Grande-Bretagne dès la fin du XVIIIe siècle.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 Les partisans de la réduction du temps de travail dans les usines ne la demandaient pas pour tous les ouvriers mais seulement pour les enfants, en refusant que ces derniers soient laissés sans instruction comme l’étaient les enfants des campagnes et qu’ils rejoignent, sans espoir d’échapper à ce sort, leurs parents dans les mines ou les ateliers, pour y être réduits à un travail à la chaîne, pensé et divisé par d’autres, indifférent à leurs talents.
 
@@ -385,7 +383,6 @@ Mais beaucoup de ceux qui s’émeuvent, à cette époque, du travail des enfant
 Les Gouvernements qui ont adouci les conditions de travail des enfants et des femmes ont interdit aux travailleurs de se coaliser pour défendre leurs droits face aux exigences de leurs employeurs. Les syndicats, qualifiés légalement de coalitions de travailleurs, sont interdits dès le début de l’industrialisation, en
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 France par les lois d’Allarde puis Le Chapelier de 1791, et en Angleterre par deux lois, en 1799 et 1800. Le principe d’un repos hebdomadaire avait même été remplacé, en France, par celui d’un jour sur dix selon le calendrier du 5 octobre 1793. Conjugué à la suppression des fêtes religieuses, ce principe réduisait de moitié le nombre officiel de jours chômés.
 
@@ -402,7 +399,6 @@ Pour que cette subordination soit reconnue par les autorités publiques et que c
 (1) Les femmes n’ont pour leur part obtenu la fin de l’incapacité civile qu’en 1938 en France. (2) Le dol est un agissement trompeur ayant entraîné le consentement qu'une des parties à un contrat n'aurait pas donné, si elle n'avait pas été l'objet de ces manœuvres.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 luttes sociales, qui dépassait la seule commisération des milieux philanthropiques et caritatifs.
 
@@ -423,7 +419,6 @@ Elle plafonnait aussi à 11 heures par jour le travail des filles et des femmes,
 Les circonstances politiques dans lesquelles ces réductions du temps de travail des salariés de l’industrie ont été accordées indiquent qu’elles ne découlent pas spontanément d’une répartition des gains de productivité plus favorable aux salariés qu’à leurs employeurs ou d’une limitation spontanée de la production, passé un seuil de productivité. Ces réductions n’ont été accordées que sous la pression de l’opinion publique, au profit des enfants et des femmes et après des luttes syndicales pour les hommes.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 \3.  Les syndicats ouvriers sont parvenus à donner une audience mondiale à leurs revendications pour la réduction du temps de travail
 
@@ -440,7 +435,6 @@ Pour décider les majorités parlementaires à adopter ces lois, il a fallu que 
 L’alerte sociale fut si chaude pour les Gouvernements européens entre 1917 et 1919 qu’une commission de la législation internationale du travail, présidée par Samuel Gompers, président de la Confédération américaine du travail (American Federation of Labour - AFL) fut réunie entre janvier et avril 1919 en marge de la négociation du traité de paix à Versailles, pour créer l’Organisation internationale du Travail (OIT), souhaitée par les deux réformistes « industrialistes » Roberts Owens et Daniel Legrand.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Le statut de cette organisation constitue la XIIIe partie du Traité. Les Gouvernements signataires, qui ont accepté d’y siéger en tiers entre les représentants des employeurs et des travailleurs, ont admis, dans les attendus du préambule de sa constitution :
 
@@ -461,7 +455,6 @@ Cette dynamique, qui bouleverse la Grande-Bretagne depuis le milieu du XVIIe si�
 La remise en concurrence de l’ensemble des pays sur un marché devenu mondial mobilise à nouveau leur société, par des transferts de capital ou de main-d’œuvre qui enrichissent les uns, appauvrissent les autres et éprouvent dans les deux cas les institutions, rouvrant aux États perdants au change la tentation du repli ou du conflit.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Contre cette tentation, le préambule de la constitution de l’OIT faisait de l’amélioration des conditions de travail et en particulier de la réduction universelle du temps de travail, gage d’un partage plus équilibré de la productivité, un enjeu de la paix mondiale. C’est à cet enjeu et pas seulement à celui de la concurrence entre les pays, les populations, les classes sociales et les individus, que les lois françaises sur le temps de travail de la XIIe législature peuvent être rapportées.
 
@@ -484,7 +477,6 @@ Ces conventions internationales admettent aussi des exceptions sectorielles, qui
 Après la crise économique de 1929, l’exacerbation de la concurrence commerciale entre les pays industrialisés et les guerres qu’ils se sont livrées ont rapidement entravé les efforts de l’OIT pour obtenir une nouvelle baisse du temps de travail des salariés. En témoigne l’échec de la convention n° 47 du 22 juin 1935, inspirée par une idée de John Maynard Keynes, qui posait le principe d’une durée hebdomadaire du travail de 40 heures par semaine, dans le but de partager le travail pour réduire le chômage de masse qui sévissait à l’époque, sans diminuer le niveau de vie des travailleurs. Cette convention n’a été ratifiée que par 15 pays (1). Elle n’est entrée en vigueur qu’en 1957.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Les tendances observées sur le long terme indiquent que la durée annuelle du travail a connu une forte diminution depuis le siècle dernier. Le tableau ci-dessous indique que la durée annuelle du travail a presque été divisée par deux dans la plupart des grands pays industrialisés, passant par exemple de 2 900 heures environ en 1870 à 1 500 ou 1 600 heures en Europe à la fin des années quatre-vingt.
 
@@ -515,7 +507,6 @@ Les salariés des pays industrialisés ont néanmoins profité du plein-emploi d
 (1) L’ont ratifiée : la Nouvelle-Zélande en 1938, la Fédération de Russie, le Bélarus et l’Ukraine en 1956, l’Australie en 1970, la Norvège en 1979, la Suède en 1982, la Finlande en 1989, l’Ouzbékistan, le Kirghizistan et l’Azerbaïdjan en 1992, le Tadjikistan en 1993, la Lituanie en 1994, la Moldavie en 1997 et la République de Corée en 2011.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 ÉVOLUTION DU TEMPS DE TRAVAIL ET DES CONGÉS PAYÉS ENTRE 1956 ET 2004
 
@@ -545,7 +536,6 @@ Elle estime que 168 millions d’enfants travaillent en 2014 alors qu’ils devr
 Pour les autres catégories de salariés, mises à part les femmes travaillant de nuit, l’OIT a renoncé à obtenir une baisse des maximas universels de travail pour promouvoir des normes prenant la forme juridique de recommandations et non plus de conventions. Le préambule de la recommandation n° 116 du 26 juin 1962 ne fait plus de la semaine de 40 heures qu’une norme à atteindre.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 Au cours de son audition, M. Gilles de Robien, ancien député, ancien ministre, délégué du Gouvernement français à l'Organisation internationale du travail (OIT) a expliqué que les lois Aubry avaient exacerbé les disputes sur le temps de travail entre les États membres de l’organisation :
 
@@ -568,7 +558,6 @@ Alors que les durées de travail excessives sont en diminution dans les pays dé
 working hours, laws and policies in a global comparative perspective, Londres-New York, Routledge, 2007. http://www.ilo.org/wcmsp5/groups/public/@dgreports/@dcomm/@publ/documents/publication/wcms_1048 95.pdf
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 Le rapport d’experts ajoute que « certains pays, tels que l’Afrique du Sud, l’Argentine, le Brésil, la Thaïlande, affichent une nette tendance à la baisse de la durée excessive du travail, tandis que dans d’autres pays, tels que le Chili, le Maroc et la Turquie, les horaires prolongés paraissent relativement stables.
 
@@ -593,7 +582,6 @@ l’OCDE, 2001 - § 58 et tableaux E-3, p. 365, E-4 p. 366et E-10, p. 372. - htt
 la réunion tripartite d’experts sur l’aménagement du temps de travail des 17 à 21 octobre 2011, § 58, p. 19. http://www.ilo.org/wcmsp5/groups/public/---ed_protect/---protrav/---travail/documents/publication/wcms_161741.pdf secteurs d’activité. Les semaines de travail sont plus réduites dans l’administration publique, l’éducation et les services sociaux.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 Le rapport insiste enfin sur la situation des travailleurs indépendants qui travaillent en moyenne plus longtemps que les salariés dans tous les pays, même si, dans les pays en développement, une part significative d’entre eux ont un temps de travail réduit par manque de commandes, s’agissant des hommes ou en raison de leurs charges familiales, s’agissant des femmes.
 
@@ -616,7 +604,6 @@ Les principes généraux relatifs au temps de travail ont été fixés en Allema
 − Tout salarié doit respecter un temps de travail de huit heures par jour. Des dérogations permettant d’aller jusqu’à dix heures de travail quotidiennes sont possibles, mais elles doivent être prévues par un écrit signé par chacune des parties. En outre, la durée moyenne de travail constatée sur une durée de six mois ne peut en aucun cas être supérieure à huit heures par jour.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 − Les dimanches et jours fériés sont des jours non travaillés, sauf en cas de dérogation négociée avec le comité d’entreprise ou par accord de branche, lesquels prévoient les conditions de rémunération liées à ces dérogations.
 
@@ -643,7 +630,6 @@ Ils le font d’une manière négociable, plus facilement acceptable par les emp
 internationale, la revue du CEPII n°83, 3e trimestre 2000.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 variations de production qui réclament des horaires de travail variables pour éviter de recourir à une main-d’œuvre intermittente, moins qualifiée que les salariés réguliers, ou de devoir mettre ces derniers au chômage technique.
 
@@ -662,7 +648,6 @@ Cette période de repos doit être répartie sur la semaine mais peut l’être 
 Les obligations de temps de repos compensateur établies par la directive donnent encore matière à de nombreux contentieux interprétatifs dans toute l’Union, quand les salariés sont payés forfaitairement à la tâche ou à la mission, quand leur emploi consiste pour partie dans des gardes sur place ou des astreintes à distance, sans activité prévisible ou régulière, ou bien encore quand leurs heures de travail sont entrecoupées de pauses trop courtes pour être assimilées à des temps de repos.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Leur répartition doit enfin tenir compte des périodes diurnes ou nocturnes entre lesquelles les heures de travail et les heures de repos quotidiennes sont réparties. Les directives prévoient qu’un travail de nuit ne doit pas excéder huit heures en moyenne par période de 24 heures, en raison des risques particuliers qu’il fait peser sur la santé physique et mentale du salarié.
 
@@ -681,7 +666,6 @@ Selon le rapport d’expert de 2011, presque tous les pays ont inscrit dans leur
 Le rapport relève qu’en Asie-Pacifique, en Amérique latine et dans les Caraïbes, un tiers des pays accordent moins de 10 jours de congés et plus de la moitié moins de 15 jours ouvrables tout en étant prodigues en fêtes chômées.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 En Europe, la directive sur l’aménagement du temps de travail impose aux employeurs d’accorder à leurs salariés un congé annuel rémunéré d'au moins quatre semaines. Plusieurs législations octroient une cinquième semaine. La France fait figure d’exception puisque ses salariés bénéficient en moyenne de 6,6 semaines de congés, contre 4 semaines légales en Allemagne.
 
@@ -700,7 +684,6 @@ Leur tarification entre en conflit avec les normes qui définissent le temps de 
 C’est pourquoi le droit du temps de travail s’attache de plus en plus aux temps de repos compensateur et non plus aux maximas, aux normes de travail ou aux catégories d’heures, individualisant les temps de repos et modifiant les coutumes sociales des jours collectivement chômés, fixés auparavant par le comput officiel, les lois et traditions religieuses.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 Incidence de la période de référence choisie pour vérifier le respect des moyennes
 
@@ -729,7 +712,6 @@ Les unes ont souhaité protéger la santé des travailleurs les plus jeunes des 
 D’autres, dans des États moins autoritaires, ont recherché un maintien de l’ordre public à moindre coût, en évitant, par une réglementation, d’avoir à réprimer les contestations collectives des conditions de travail les plus pénibles, dans des secteurs économiques syndicalisés ou dans ceux qui étaient fréquemment exposés à des coalitions spontanées de travailleurs ou à des grèves.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Dans les États démocratiques, ces obligations imposées ont été adoptées par les législations nationales après des élections qui ont porté au pouvoir des majorités favorables à l’amélioration des conditions de vie des salariés, le plus souvent d’inspiration socialiste ou social-démocrate.
 
@@ -738,7 +720,6 @@ Ces obligations ont permis de réduire le temps de travail des salariés en-deç
 Ces obligations ont, au cours des dernières décennies, été assorties de variations croissantes dans la comptabilisation des heures, le calcul des moyennes et le choix des rythmes de travail, jusqu’à conduire à émanciper en pratique les contrats de travail individuels des règles collectives destinées à protéger les salariés des excès et des abus.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 Avant 1919, le temps de travail légal reprend les lois anglaises
 
@@ -763,7 +744,6 @@ Auparavant, selon le rapport de M. Le Garrec, « en 1994, parmi les salariés à
 (1) http://www.assemblee-nationale.fr/11/dossiers/970512.asp
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 \5.  Des limites méthodologiques qui rendent plus difficiles les comparaisons internationales
 
@@ -784,7 +764,6 @@ Enfin, la durée « habituelle » hebdomadaire de travail mesure la durée de tr
 Face à la coexistence de ces différentes définitions de la durée du travail, et si l’on considère que la mesure de la durée du travail est également susceptible de varier considérablement en fonction du champ considéré – temps complet, temps partiel, secteur public, secteur privé, etc. −, la notion de « durée du travail » se révèle particulièrement sujette à controverses.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 La DARES a ainsi attiré l’attention sur les risques engendrés par l’existence de ces différentes définitions dans une publication de juillet 2013 : « selon le champ (salariés, non-salariés, ensemble des actifs occupés), le temps de travail (temps complet, temps partiel, toutes durées du travail) et le concept même de durée, en particulier lorsque la période de référence est hebdomadaire (durée légale, collective, effective ou habituelle), les mesures peuvent donner des résultats très différents et mener à des comparaisons plus ou moins pertinentes » (1).
 
@@ -805,7 +784,6 @@ Parmi les enquêtes internationales les plus exhaustives, l’Organisation de co
 (1) DARES, « La durée du travail des salariés à temps complet », Analyses n°47 (juillet 2013). (2) Exemple tiré de la publication de la DARES Analyses n°47 (juillet 2013).
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 de la durée du travail propres à chaque pays. Ces données ne permettent donc pas de comparer  convenablement les durées de travail.
 
@@ -836,7 +814,6 @@ De surcroît, les durées moyennes hebdomadaires publiées par Eurostat élimine
 (1) Règlement (CE) n° 577/98 du Conseil du 9 mars 1998 relatif à l’organisation d’une enquête par sondage sur les forces de travail dans la Communauté.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Enfin, la méthode de calcul de la durée du travail a connu des évolutions dans un certain nombre d’États, ce qui ne permet pas de disposer de comparaisons fiables dans le temps comme dans l’espace. En France, par exemple, l’enquête Emploi avait lieu jusqu’en 2002 une seule fois dans l’année – généralement au mois de mars. Or ce mois n’est pas représentatif des autres mois de l’année, notamment en termes de jours de congés, ce qui a justifié le passage au questionnement en continu en 2003. Ces ajustements méthodologiques contribuent donc à fausser également les résultats des comparaisons internationales.
 
@@ -855,7 +832,6 @@ Le temps partiel correspond à une toute autre réalité dans d’autres pays de
 Par conséquent, la méthode consistant à exclure les salariés à temps partiel du calcul de la durée annuelle de travail pour ne conserver que les temps complets revient à faire baisser artificiellement cette durée, et à classer le temps de travail en France parmi les moyennes les plus basses de l’Union européenne, ainsi que le rappelle l’économiste M. Frédéric Lerais. Or, selon une enquête de l’INSEE de
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 2010, la durée moyenne hebdomadaire de travail en France, en incluant les temps partiels, s’élèverait ainsi à 37,5 heures, soit une moyenne supérieure à la moyenne européenne (37,2 heures), devant l’Allemagne (35,3 heures), l’Italie (36,9 heures), les Pays-Bas (30 heures) ou encore les Britanniques (36,5 heures) (1).
 
@@ -868,7 +844,6 @@ En outre, il apparaît clairement que le calcul des heures travaillées par les 
 (1) Gérard Bouvier et Fatoumata Diallo, INSEE, Synthèses des biens et services n°1273 (janvier 2010).
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 II.  LA RÉDUCTION DU TEMPS DE TRAVAIL S’EST EXERCÉE EN FRANCE
 
@@ -893,7 +868,6 @@ En 1936, la victoire du Front Populaire aux élections législatives le 3 mai 19
 Le Gouvernement de M. Guy Mollet fait voter la loi du 27 mars 1956 qui accorde une troisième semaine de congés payés aux salariés.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Puis les syndicats obtiennent, lors des accords de Grenelle de mai 1968, une réduction progressive du temps de travail hebdomadaire maximal de 48 à 40 heures tandis que l’assemblée nationale adopte une proposition de loi instaurant une quatrième semaine de congés payés, promulguée l’année suivante.
 
@@ -912,7 +886,6 @@ Comme l’a rappelé M. Hervé Garnier, secrétaire national de la Confédérati
 « Le temps de travail a, selon les périodes, été réduit soit par l’abaissement de la durée légale hebdomadaire, soit par l’octroi de semaines de congés, soit encore par la diminution des heures supplémentaires. »Les baisses du temps de travail hebdomadaire garantissent aux salariés français des repos compensateurs chaque semaine de travail.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 Les congés payés leur rendent, en été, l’habitude des semaines de vacances, que l’on connaissait en hiver dans les campagnes mais qui se sont perdues avec la révolution industrielle et l’exode rural.
 
@@ -931,7 +904,6 @@ La législation favorable aux salariés en la matière, adoptée par les majorit
 Les 40 heures ont cependant été rétablies au sortir de la guerre, par une loi de 1946.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Les grèves générales de 1936, interrompues par les accords de Matignon, ont été vécues par le patronat français comme les signes annonciateurs inquiétants d’une confiscation du capital social des entreprises. Ce souvenir a d’autant plus marqué les esprits et la manière française de réduire le temps de travail que les semaines de grève et les deux semaines par an de congés payés accordées l’été suivant ont affecté la production.
 
@@ -946,7 +918,6 @@ Reprendre cette politique, dans de nouvelles conditions économiques, en 1998, a
 « Je constate que, si les Gouvernements qui ont succédé au mien ont parfois contrarié ou contourné les 35 heures, sans d’ailleurs en obtenir d’effets probants pour la croissance, l’emploi ou la compétitivité de nos entreprises, aucun n’a abrogé les lois qui les instauraient. La réduction du temps de travail a été à mon époque l’un des instruments d’une grande et, je crois, efficace politique pour l’emploi : c’est pourquoi je reste fier d’avoir dirigé le gouvernement qui l’a conduite. »
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 B.  LA RÉDUCTION DU TEMPS DE TRAVAIL PRESCRITE PAR LES LOIS
 
@@ -967,7 +938,6 @@ L’amendement soutenu à l’Assemblée par notre ancien collègue député M. 
 Le nouvel amendement devient les articles 38 et 39 de la loi, et autorise les accords d’entreprise. L’article 39 prévoit, à titre expérimental, qu’une baisse d’au moins 15 % de la durée annuelle de travail des salariés et une baisse des salaires qui pourra être moindre, en contrepartie de l’emploi de 10 % de salariés supplémentaires pendant trois ans donnent droit à un allègement des cotisations patronales de 40 % la première année et de 60 % les deux suivantes.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 La baisse de salaire exigée a nui au succès de cette disposition mais le principe d’une réduction légale du temps de travail à 32 heures en contrepartie de l’annualisation du décompte, donc d’une baisse du nombre des heures supplémentaires, et d’une aide de l’État à l’embauche et au maintien des salaires s’est invité, en 1995, dans la campagne électorale présidentielle. Ce principe a été adopté peu après par la confédération syndicale CFDT lors de son 43e congrès et a donné lieu, le 31 octobre de la même année, à la signature d’un accord interprofessionnel par les organisations patronales, la CFDT, FO et la CGC.
 
@@ -984,7 +954,6 @@ Lors de son audition, M. Gilles de Robien a déclaré : « Je suis incapable de 
 « Je ne dispose pas des statistiques précises recensant les créations d’emplois permises par les différents dispositifs mais je crois me souvenir qu’en un an, la loi incitative que nous avons fait voter a conduit à la conclusion de plus de 3 000 accords d’entreprise, dans les plus grandes comme dans les plus petites.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 « Selon les statistiques de la direction de l’animation de la recherche, des études et des statistiques (DARES), le volet « offensif » du texte avait permis la création de 40 000 à 45 000 emplois et son volet « défensif » d’en sauvegarder entre 50 000 et 55 000. L’application de la loi a donc été un succès. »
 
@@ -1007,7 +976,6 @@ Lors de son audition, M. Lionel Jospin a rappelé le contexte et les objectifs d
 « Nous ne négligions pas les effets possibles pour la société de la réduction du temps de travail, mais, je le redis, elle ne constituait pour nous ni une fin en soi, ni un remède miracle. Elle s’inscrivait dans une politique d’ensemble, avec la mise en place des emplois-jeunes, la création de postes dans le secteur public et la recherche du retour de la croissance. La détermination du Gouvernement à faire massivement reculer le chômage était absolue.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 « Nous voulions aussi faire revenir la confiance dans le pays : la confiance est presque un facteur de production. D’ailleurs, elle est effectivement revenue. C’est seulement quand la croissance a redémarré que nous avons lancé le processus et adopté la première loi sur les 35 heures, promulguée le 13 juin 1998…
 
@@ -1028,7 +996,6 @@ Ces modalités devaient dépendre du résultat des négociations, l’État, se 
 « Ces deux lois ont inauguré un changement de méthode qui, je l’espère, va perdurer d’une alternance à l’autre : une conférence sociale est annoncée ; les pouvoirs publics définissent une feuille de route ; des négociations se déroulent ; une loi est présentée et adoptée. C’est un processus intelligent.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 « Dans le cas des 35 heures, la feuille de route a été remplacée par une première loi, au motif qu’il fallait taper du poing sur la table pour dépasser les blocages constatés. (…)
 
@@ -1047,7 +1014,6 @@ La loi a autorisé les partenaires sociaux des branches, des entreprises et mêm
 La loi n° 2000–37 du 19 janvier 2000 relative à la réduction négociée du temps de travail dite Aubry II a confirmé la norme de travail fixée en 1998 mais elle en change le mode de calcul. Comme le relève le rapport n° 1544 du 14 avril
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 2004 de M. Hervé Novelli au nom de la mission d’information de l’Assemblée nationale sur l’évaluation des conséquences économiques et sociales de la législation sur le temps de travail (1) : « la mesure de la durée du travail a constitué une difficulté importante » pour l’appréciation de cette législation puisque les lois Robien et Aubry visaient le temps effectif défini par la jurisprudence européenne alors que la loi Aubry II considérait le temps de travail collectif défini par accord d’entreprise.
 
@@ -1066,7 +1032,6 @@ Le redécoupage des temps de pause lors du passage aux 35 heures a de ce fait li
 (1) http://www.assemblee-nationale.fr/11/dossiers/970512.asp d’établissements, ainsi que l’a fait remarquer au cours de son audition l’économiste M. Éric Heyer , économiste, Directeur adjoint au département analyse et prévision de l’OFCE : « on a coutume de dire que le passage de 39 heures à 35 heures a diminué la durée du travail de 10 % ; en réalité, cette baisse s’est limitée à 5 % ».
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 La prise en compte ou non des temps de pause a pu de surcroît aggraver certaines inégalités à l’égard du temps de travail. Un autre économiste, M. François-Xavier Devetter,  a ainsi souligné que « les temps de pause, les temps intermédiaires, les temps de déplacement ou d’habillement, qui concernent plutôt les professions non qualifiées, sont moins souvent inclus dans le temps de travail des employés non qualifiés que dans celui des professions qualifiées, ce qui peut expliquer certaines inégalités ». À l’inverse, il a ajouté que la décision d’intégrer les temps de pause dans le temps de travail dans certains accords a pu rogner une partie non négligeable du temps libéré par la réduction du temps de travail.
 
@@ -1083,7 +1048,6 @@ Le changement d’orientation le plus net d’une loi à l’autre fut le sort r
 « Les modifications apportées par la loi Aubry II sont beaucoup plus importantes. En accroissant significativement le surcoût des heures supplémentaires, la loi visait à limiter le temps de travail hebdomadaire, de manière à favoriser, autant qu’il était possible, la création d’emplois. Le régime des heures supplémentaires issu de la loi Aubry II peut être résumé de la façon suivante.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 « D’une part, la bonification des heures supplémentaires comprises entre la 36ème et la 39ème heure obéissait à des règles spécifiques, les heures au-delà de la 39ème continuant à bénéficier des dispositions du régime antérieur (majoration de 25 % pour les quatre suivantes, soit jusqu’à la 43ème, et de 50 % ensuite). Ces règles spécifiques étaient les suivantes : en l’absence d’accord collectif prévoyant expressément une majoration de salaire de 25 %, la bonification des quatre premières heures devait obligatoirement être accordée sous forme de repos, par journée ou demi-journée, pris dans un délai de deux mois, à hauteur de 25 % par heure, soit 15 minutes. Ainsi, l’entreprise qui restait à 39 heures était soumise à une RTT d’une heure.
 
@@ -1100,7 +1064,6 @@ Le but de ces règles de calcul complexes était d’inciter les entreprises à 
 Si l’accord négocié sur le temps de travail parvenait à répartir les 1 600 heures normales sur les périodes de forte activité prévisible de chaque établissement, quitte à travailler plusieurs semaines à la limite du seuil absolu des 48 heures, l’employeur pouvait toutefois réaliser une économie substantielle en échappant à l’application des seuils de sur-tarification des heures supplémentaires.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 Pour ne pas léser les salariés dans cette négociation, la loi Aubry I jouait sur l’autre mécanisme de limitation du recours aux heures supplémentaire – celui du repos compensateur – sur le respect duquel la jurisprudence européenne se montrait en outre particulièrement exigeante.
 
@@ -1121,7 +1084,6 @@ L’existence d’un salaire minimum pouvait toutefois limiter les créations d�
 (1) Les 4 heures de travail retranchées des 39 heures hebdomadaires représentent une baisse du temps de travail de 10,25 % et, si le salaire hebdomadaire reste inchangé, une hausse du salaire horaire des 35 heures restantes de 11,4 %.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 Même en comptant sur des gains de productivité résultant d’une diminution du temps de travail individuel et sur la diminution du volume des heures supplémentaires, les économies réalisées par les entreprises pouvaient peut-être suffire, dans les secteurs à forte intensité capitalistique, à absorber la hausse de 11,4 % du salaire horaire normal. Elles ne suffisaient en revanche pas à rentabiliser des embauches dans des postes faiblement productifs.
 
@@ -1140,7 +1102,6 @@ Dans son rapport n° 1826 (1) sur le projet de loi Aubry II en première lecture
 (1) http://www.assemblee-nationale.fr/11/rapports/r1826.asp
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 « Cette absence de normes d’emplois ne traduit pas un intérêt moindre pour cette question : le présent projet conserve la création d’emplois et la baisse du chômage comme objectif essentiel. Mais le Gouvernement a estimé qu’il n’est pas possible d’assigner aux entreprises un objectif de créations d’emplois sur le long terme, en faisant fi des cycles économiques, des variations de la croissance et en négligeant les mutations inévitables des structures socio-économiques.
 
@@ -1157,12 +1118,10 @@ Les entreprises à forte participation publique comme EDF, GDF, La Poste et la S
 L’incitation à négocier la réduction légale du temps de travail entre partenaires sociaux pour en diminuer le coût pour les entreprises a favorisé les grandes entreprises parce qu’elles sont habituées aux négociations collectives, qu’elles peuvent compenser les variations de leur production et de leur main-d’œuvre et qu’elles disposent des ressources de gestion nécessaires pour élaborer des organisations de travail sophistiquées, utilisant les facilités offertes par la loi pour répartir avantageusement sur douze mois les 1 600 heures de travail annuelles des salariés à temps plein. Le principe du mandatement a aussi, bien qu’inégalement, fait entrer la négociation collective (et les syndicats) dans les PME.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 Trois facilités légales de réduction du temps de travail La modulation La modulation du temps de travail consiste à permettre de s’écarter par excès et par défaut d’une norme horaire de telle sorte qu’elle ne soit respectée qu’en moyenne sur une longue période. Un maximum hebdomadaire de 35 heures qui n’est pas imposé de manière absolu mais seulement en moyenne peut être respecté sur un mois, un semestre ou une année en autorisant par exemple la compensation de semaines de travail allant jusqu’à 48 heures par des semaines de congés supplémentaires. Cette modulation était déjà autorisée par l’ordonnance du 16 janvier 1982 relative à la durée du travail et aux congés payés  qui a instauré les 39 heures et la 5ème semaine de congés payés et par la loi du 19 juin 1987 relative à la durée et à l’aménagement du temps de travail. Elle a été étendue à un calcul des moyennes de travail sur l’année par la loi quinquennale du 20 décembre 1993 relative au travail, à l’emploi et à la formation professionnelle. Les négociations collectives provoquées par les lois Aubry en ont généralisé l’usage dans les entreprises. La loi Aubry II fixe d’ailleurs un équivalent annuel de 1 600 heures à la norme hebdomadaire des 35 heures. Cet équivalent peut être librement réparti sur l’année sous réserve de ne pas dépasser les maxima de 10 heures par jours, de 48 heures par semaine et de 12 semaines consécutives de 44 heures. Cette répartition, dans un programme indicatif obligatoire de répartition du temps de travail, modifiable en principe sous préavis de 7 jours, permet d’éviter les heures supplémentaires. Le compte épargne-temps La modulation du temps de travail nécessite de relever le temps de travail effectif des salariés pour vérifier qu’il respecte en moyenne la norme et décompter les journées et demi-journées de repos accordées individuellement. Le compte épargne-temps avait été instauré en droit du travail par la loi du 25 juillet 1994 relative à l’amélioration de la participation des salariés dans l’entreprise. L’article 16 de la loi Aubry II en a modifié le régime légal. Les jours de repos, s’ajoutant aux congés payés légaux et accordés aux salariés par des accords collectifs en contrepartie de semaines de travail de plus de 35 heures, sont crédités sur ce compte épargne à mesure que les droits en sont acquis. Le forfait pour les cadres La loi Aubry II a créé trois catégories juridiques de cadres salariés pour l’application de la réduction du temps de travail, les cadres dirigeants qui n’y sont pas soumis, les cadres intégrés à une équipe qui sont soumis au régime collectif et les cadres travaillant individuellement sans que leurs horaires soient contrôlés. Leur employeur peut conclure avec ces derniers un contrat de travail fixant leur rémunération au forfait à la journée, à la semaine ou au mois et non plus à l’heure de travail, ce qui les prive du paiement des heures supplémentaires. Un accord collectif doit limiter le nombre annuel de jours d’emplois de ces cadres sans dépasser le maximum légal de 217 jours de travail par an. La jurisprudence tend à remettre en cause les libertés que ces contrats laissent à l’amplitude horaire du travail, supposée fixée par le cadre et non par son employeur, mais néanmoins dépendante de la charge de travail qui incombe au salarié, en s’acheminant vers un décompte obligatoire des heures effectivement passées à la tâche, afin d’assurer au moins la prise de repos compensateur.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 Selon M. Michel Pépin, consultant spécialiste du travail, membre du cabinet ESSOR consultants, lors de son audition : « Les lois Aubry ont fait bien plus que réduire de manière purement quantitative la durée légale du travail. Elles ont ouvert l’éventail de l’aménagement du temps de travail, tant par l’annualisation, qui a élargi la notion de modulation introduite en 1982, que par le forfait annuel en jours, qui s’est beaucoup développé pour les cadres. »
 
@@ -1181,7 +1140,6 @@ Le volume des forfaits de rémunération du temps de travail appliqués aux cadr
 Mme Christiane Charbonnier, directrice de la direction « Droit du travail » de l’UIMM, a décrit la manière dont la convention collective sur la réduction du temps de travail négociée dans la métallurgie avait utilisé les souplesses laissées par la loi :
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 « Nous avons négocié, uniquement au niveau de la branche, les modalités d’application des 35 heures, afin que les entreprises puissent organiser la répartition du volume de l’horaire avec l’ensemble des outils de flexibilité autorisés par la loi mais en perdant le moins possible d’heures productives. Nous y sommes plus ou moins parvenus, compte tenu de ce que permettait la loi.
 
@@ -1200,7 +1158,6 @@ Mme Christiane Charbonnier, directrice de la direction « Droit du travail » de
 « Comment auraient-elles pu remplacer à la fois les salariés qui faisaient de l’administratif, ceux qui faisaient de la recherche, ceux qui faisaient de la production, ceux qui faisaient de la maintenance, ceux qui faisaient du commercial, etc. Il était totalement impossible de partager vraiment les emplois dans les petites entreprises.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 « Certaines ont réduit les horaires de travail sur la journée, ou sur la semaine – environ 3 heures 30 dans les entreprises de la branche. D’autres ont préféré regrouper les heures de repos que les salariés auraient dû avoir en plus sur la semaine, et ont formé des journées supplémentaires de repos. Cela les a conduites à augmenter le nombre de jours non travaillés dans l’année de 4 ou 5 semaines – 21 jours si elles étaient à 38 heures 30, 24 jours si elles étaient restées à 39 heures.
 
@@ -1217,7 +1174,6 @@ Mme Christiane Charbonnier, directrice de la direction « Droit du travail » de
 Comme l’explique Mme Charbonnier, alors que la conjoncture devenait moins favorable, les Gouvernements qui ont succédé à celui de M. Lionel Jospin ont laissé remonter le niveau du chômage en favorisant l’ajustement du temps de travail à la norme légale par l’accomplissement d’heures supplémentaires, décontingentées, puis défiscalisées à compter de 2007, au moment où la crise économique redémarrait.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Cette politique, coûteuse pour les finances publiques, pouvait certes soutenir la demande, selon un schéma keynésien de relance. Elle ne pouvait guère diminuer le chômage parce que la part de la demande supplémentaire satisfaite par l’offre nationale serait produite principalement par des heures de travail supplémentaires. Elle ne pouvait enfin qu’affaiblir la compétitivité de l’économie française en conduisant à une hausse du salaire horaire moyen, en raison de la sur-tarification de ces heures supplémentaires, même à taux réduit et avec des cotisations sociales patronales diminuées.
 
@@ -1236,7 +1192,6 @@ Les principes du passage aux 35 heures dans la fonction publique de l’État on
 [^1]: 1 607 heures dans la fonction publique, comme dans le secteur privé, par l’ajout d’une journée de travail.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 Ces principes ont ensuite été déclinés soit par la voie d’une concertation avec les organisations syndicales, dans les ministères de l’Écologie et de l’Intérieur par exemple, soit par une négociation, comme ce fut le cas au sein du ministère de la Défense ou dans les services du Premier ministre.
 
@@ -1247,7 +1202,6 @@ L’une des principales mesures ayant accompagné la mise en place des 35 heures
 S’agissant de la fonction publique territoriale, c’est la loi n° 2001-2 du 3 janvier 2001 qui a fixé le cadre juridique relatif à la réduction du temps de travail. Mme Lévêque a indiqué que les principales dispositions prévues par cette loi respectent le principe constitutionnel d’autonomie des collectivités, mais que ce dernier est assorti d’une exigence de parité avec la fonction publique de l’État : « les règles relatives à la définition, à la durée et à l’aménagement du temps de travail sont fixées par délibération de la collectivité dans les limites applicables aux agents de l’État ». Toutes les collectivités territoriales ne sont pas passées aux 35 heures pour autant : certaines collectivités, qui avaient conclu dès 1998 des accords de réduction du temps de travail prévoyant parfois des seuils inférieurs aux 1 600 heures annuelles, ont gardé la possibilité de maintenir ces seuils plus favorables. Selon une enquête menée en 2000, citée par Mme Lévêque au cours de son audition, quelques 1 550 collectivités étaient concernées par cette durée inférieure aux 35 heures hebdomadaires.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 La fonction publique hospitalière est, elle aussi, passée aux 35 heures avec la signature d’un protocole national le 27 septembre 2001, suivi dans la majorité des établissements de négociations avec les partenaires sociaux.
 
@@ -1256,7 +1210,6 @@ Ce protocole national a été l’occasion de redéfinir les règles et les gara
 Le protocole national de 2001 prévoyait en conséquence la mise en place d’une durée hebdomadaire de travail de 35 heures à compter du 1er janvier 2002, et de 32,5 heures pour les personnels de nuit à compter du 1er janvier 2004. La durée quotidienne de travail ne peut dépasser, selon cet accord, neuf heures de travail en journée, ou dix heures par nuit. L’accord prévoyait également l’octroi de jours de RTT en fonction de la durée de travail hebdomadaire retenue : 20 jours maximum de RTT pour un maintien à 39 heures, 18 jours pour 38 heures, 12 jours pour 37 heures et enfin 6 jours de RTT pour 36 heures. Le dispositif s’est accompagné d’un plan prévisionnel de recrutement et, dès 2002, de la mise en place de comptes épargne temps (CET).
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 L’exemple du passage aux 35 heures au sein de l’établissement de santé publique
 
@@ -1285,7 +1238,6 @@ Le rapport de M. Bernard Pêcheur sur la fonction publique remis au Premier mini
 (1) Rapport sur la fonction publique remis le 29 octobre 2013 au Premier ministre. (2) Un tel bilan ne serait en effet pas aisé, ainsi que l’a rappelé la DGAFP dans une réponse adressée à la rapporteure :  « si un état des lieux du temps de travail actuel dans la fonction publique peut être envisagé, en revanche et comme le soulignent les rapporteurs de la Cour des comptes, l’établissement d’un bilan exhaustif du passage aux 35 heures dans les trois versants de la fonction publique au début des années 2000 nécessiterait de disposer de données faibles sur le passé, avant et après 2002, et homogènes dans chacun des trois versants ».
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 En conséquence de cette absence de bilan, les données dans le secteur public sont très lacunaires. Concernant la fonction publique d’État, les dernières données relatives au bilan financier portent sur la période de 2002 à 2004, aucun travail significatif de chiffrage de l’impact des 35 heures n’ayant été mené depuis lors selon Mme Marie-Anne Lévêque. En revanche, en l’absence d’éléments, aucun bilan ne peut être dressé de l’incidence de la réduction du temps de travail au sein de la fonction publique territoriale, qu’il s’agisse du fonctionnement des services ou du bilan financier.
 
@@ -1306,7 +1258,6 @@ Les allègements de cotisations patronales Juppé et Aubry ont été fusionnés 
 Cette politique a été poursuivie, sous le Gouvernement de M. François Fillon. L’article premier de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite loi Tepa, qui défiscalisait toute la rémunération des heures supplémentaires et l’exonérait quasiment de cotisations sociales salariales et réduisait les cotisations sociales patronales.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 Il ne s’agissait plus de favoriser la création d’emplois pour faire baisser le chômage mais d’inciter les salariés en poste à réaliser des heures supplémentaires et les entreprises à les déclarer en contrepartie d’exonérations fiscales et sociales. Cette mesure visait à distribuer du pouvoir d’achat en luttant, par la même occasion, contre la dissimulation d’heures supplémentaires pré-existantes mais non déclarées.
 
@@ -1329,7 +1280,6 @@ M. Sébastien Rouchon, dirigeant de l’entreprise « Rouchon Paris » et membre
 (1) Rapport n° 3615, 30 juin 2011.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 combien de nouvelles lois sont-elles venues rendre la fiscalité et le droit du travail encore plus complexes depuis lors ? ». Plus loin, il ajoutait : « de même, les 35 heures ont fatalement contribué à renchérir le coût du travail. Mais combien de nouvelles mesures fiscales et d’augmentations de taux sont venues alourdir la facture des entreprises depuis lors ? ».
 
@@ -1344,7 +1294,6 @@ La réduction du temps de travail s’est par ailleurs accompagnée de réorgani
 L’intensification des conditions de travail, souvent présentée comme l’un des effets néfastes de la réduction du temps de travail, a de même pu prendre sa source dans les profondes mutations du marché du travail, ainsi que le suggère le rapport du Centre de recherche pour l’étude et l’observation des conditions de vie
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 (Crédoc) (1) : « les Français sont de plus en plus concernés par des tensions dans le monde du travail, liées à la persistance d’un taux de chômage élevé, d’une augmentation de la pression temporelle et de l’intensité du travail ». L’essor de la flexibilité externe à l’entreprise peut également justifier une partie de l’intensification des conditions de travail, par le biais par exemple du développement des emplois précaires – emplois à temps partiel, intérim, apprentissage.
 
@@ -1361,7 +1310,6 @@ Outre le fait qu’il ait largement contribué à brouiller les frontières spat
 (1) Crédoc, op. cit. (2004).
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 E.  DES DIFFICULTÉS D’ORDRE MÉTHODOLOGIQUE COMPLEXIFIENT
 
@@ -1388,7 +1336,6 @@ Pour calculer la durée hebdomadaire habituelle, les personnes sondées sont int
 Pour calculer la durée hebdomadaire effective, les personnes sondées sont invitées à se remémorer tous les évènements ayant pu affecter leur durée habituelle de travail : heures supplémentaires effectuées (rémunérées ou non), congés pris, absences pour maladie ou accident de travail, éventuelles perturbations d’horaires de travail pour cause de chômage partiel, intempéries, formations, grèves… Dans un second temps seulement, les personnes déclarent le nombre d’heures effectivement travaillées dans la semaine.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 Compte tenu de ces différences d’approche méthodologique, l’analyse de la durée de travail moyenne hebdomadaire montre que celle-ci peut varier sensiblement selon l’enquête considérée :
 
@@ -1411,14 +1358,12 @@ M. Frédéric Lerais, directeur général de l’Institut de recherches économi
 (1) DARES, op. cit.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 S’agissant des effets sociétaux, l’enquête de référence « RTT et modes de vie » de la DARES a été réalisée en 2001 auprès d’un échantillon de personnes ayant connu seulement les lois de Robien et Aubry I. Mme Dominique Méda, sociologue, a souligné, lors de son audition, qu’aucune enquête de la DARES n’était venue mesurer les effets de la seconde loi Aubry, en raison, selon elle, du caractère « tabou » de la réduction du temps de travail après 2002.
 
 M. Francois-Xavier Devetter a par ailleurs rappelé que l’étude réalisée par la DARES demeure la seule enquête statistique de grande ampleur sur les incidences sociétales de la réduction du temps de travail.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 # DEUXIÈME PARTIE – DANS L’ÉVALUATION DES LOIS DE
 
@@ -1452,7 +1397,6 @@ Le taux de chômage calculé par l’INSEE selon les règles du Bureau Internati
 Cette baisse ne correspond pas un à transfert des demandeurs d’emplois de catégorie A dans les autres catégories de chômeurs, qui admettent ceux qui accomplissent moins de 78 heures de travail dans le mois ou qui, au-delà, n’ont cependant qu’un emploi à temps très réduit. La baisse est identique quand on regroupe les trois catégories A, B et C.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 <!-- tableau id=p072-t088 pages=72 -->
 - **Titre** : NOMBRE DE DEMANDEURS D’EMPLOI DES CATÉGORIES A, B ET C (1)
@@ -1482,7 +1426,6 @@ Cette diminution du temps partiel peut s’expliquer par le fait qu’à partir 
 (1) Chômeurs de catégorie A : demandeurs d'emploi tenus de faire des actes positifs de recherche d'emploi, sans emploi ; de catégorie B : demandeurs d'emploi tenus de faire des actes positifs de recherche d'emploi, ayant exercé une activité réduite courte (i.e. de 78 heures ou moins au cours du mois) ; de catégorie C : demandeurs d'emploi tenus de faire des actes positifs de recherche d'emploi, ayant exercé une activité réduite longue (i.e. plus de 78 heures au cours du mois). (2) DARES, « Le temps partiel subi diminue depuis 1998 », octobre 2001, http://travail-emploi.gouv.fr/IMG/pdf/2001_-_42_-_2_-_Le_temps_partiel_subi_diminue_depuis_1998.pdf (3) DARES, « L’effet des 35 heures sur la durée du travail des salariés à temps partiel », septembre 2002 (n°61), http://travail-emploi.gouv.fr/IMG/pdf/DE061.pdf
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 PART DES SALARIÉS À TEMPS PARTIEL EN 2000 PASSÉS À TEMPS COMPLET EN 2001 SELON QUE L’ENTREPRISE EST PASSÉE À 35 HEURES ENTRE 2000 ET 2001 OU EST RESTÉE
 
@@ -1526,7 +1469,6 @@ La croissance en volume du produit intérieur brut a fortement accéléré entre
 Cette croissance a été tirée par la demande mondiale. L’ensemble de l’Europe occidentale en a bénéficié à l’époque. Selon M. Éric Heyer, directeur adjoint au département analyse et prévision de l’OFCE, la période de 1997 à 2002 « est celle pendant laquelle, au cours des trente dernières années, la croissance économique française a été la plus forte. On invoque souvent un environnement extérieur favorable ; mais ce n’est que partiellement vrai, puisque la croissance de la demande mondiale adressée à la France s’établissait alors à 6,2 %, contre 7,6 % entre 2003 et 2007, période pourtant de moindres performances économiques. »
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 <!-- tableau id=p074-t137 pages=74 -->
 - **Titre** : VARIATION DE LA DEMANDE MONDIALE ADRESSÉE À LA FRANCE
@@ -1564,7 +1506,6 @@ Il rend délicate l’appréciation de l’incidence des lois de réduction du t
 Entre 1997 et 2001, les créations d’emplois en France atteignent un niveau sans précédent depuis les années 1950. En cinq ans, la France a créé 2 millions d’emplois salariés dans le secteur marchand tandis que le PIB progressait sur la période de 16 %, soit une création moyenne de 125 000 emplois par point de PIB supplémentaire.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 <!-- tableau id=p075-t096 pages=75 -->
 - **Titre** : EFFECTIFS D’EMPLOIS SALARIÉS DU SECTEUR MARCHAND
@@ -1593,7 +1534,6 @@ Avant 1997, la France se voyait reprocher une rigidité excessive de son marché
 La croissance des années 1997-2002 a eu peu d’effet sur le taux d’emploi des 15-24 ans qui reste stable, autour de 30 %, depuis le début des années 1990, en raison aussi bien du taux de chômage de cette classe d’âge que de l’allongement de la durée des études. En revanche, le taux d’emploi des 50-64 ans est remonté de
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 7 points entre 1998 et 2003 et même de 8 points pour les femmes de cette classe d’âge contre 5 points pour les hommes.
 
@@ -1674,7 +1614,6 @@ Femmes de 50 à 64 ans
 1998 1999 2000 2001 2002 2003
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 Les créations d’emplois de l’époque ont pu ramener sur le marché du travail des chômeurs de longue durée et maintenir au travail des personnes de 50 à 64 ans qui , auparavant, auraient été mises au chômage avec dispense de recherche d’emploi en attendant de pouvoir toucher leur retraite.
 
@@ -1697,7 +1636,6 @@ Ce taux mesure la déformation de l’économie au bénéfice de l’emploi lors
 Or, en France, on ne peut pas imputer la baisse du chômage à celle de la population, comme cela s’est produit en Allemagne dans les années récentes ni au retrait du marché du travail de chômeurs découragés, sous prétexte que le taux d’emploi aurait varié de la même façon.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 Entre 1997 et 2002, la population française de 20 à 59 ans a augmenté de 1,5 million d’individus. Dans cette classe d’âge, tous, en particulier les plus jeunes, ne sont pas sur le marché du travail mais la part active de cette population, qui ne compte que ceux qui ont un emploi ou en cherchent un activement, même calculée par l’INSEE sur la classe plus large des 15-64 ans selon la définition du BIT, a augmenté elle aussi de plus de 1,1 million d’individus entre 1997 et 2002, passant de 25,5 à 26,6 millions.
 
@@ -1731,7 +1669,6 @@ Si les créations d’emplois nettes d’une année sur l’autre ne suffisent p
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 Si le chômage a baissé quand même, c’est que les créations d’emplois ont été très importantes, surtout entre 1998 et 2001 et bien supérieures à celles qu’une croissance de 3 à 4 % provoquait auparavant dans l’économie française.
 
@@ -1754,7 +1691,6 @@ M. Yves Barou, ancien directeur adjoint du cabinet de Mme Martine Aubry, ministr
 Si la réalité de l’ampleur des créations d’emplois de la période qui vit la mise en œuvre des 35 heures est incontestable, comme l’a rappelé le paragraphe précédent, une controverse subsiste sur l’impact respectif de la croissance économique, de la réduction du temps de travail, et de la baisse relative du coût du travail sur ces créations d’emploi.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 Deux méthodologies sont susceptibles d’y répondre : l’une s’appuie sur des données d’enquêtes auprès des entreprises (c’est le cas des travaux de la DARES, mais aussi de certains travaux réalisés notamment par des chercheurs de l’INSEE), l’autre sur la reconstitution à l’aide d’un modèle macroéconomique des effets des différents facteurs (c’est le cas de l’OFCE).
 
@@ -1771,7 +1707,6 @@ Des modèles économétriques ont permis d’évaluer l’impact des lois Aubry.
 « D’aucuns espéraient, avec les 35 heures, la création de 2 millions d’emplois : ce chiffre a effectivement été atteint pendant la période considérée, mais avec un impact modeste, quoique réel, des 35 heures elles-mêmes. Quant au coût pour les entreprises, il a été compensé en grande partie par une détérioration des finances publiques. Enfin, les études scientifiques attestent que la réduction du temps de travail crée des emplois à court terme, c’est-à-dire dans les cinq années qui suivent sa mise en œuvre ; mais le doute subsiste à moyen et long terme. »
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 Pour quantifier ces créations d’emploi, les économistes de l’OFCE ont été conduits à établir une typologie des entreprises, selon leur attitude à l’égard de la réduction du temps de travail (1) :
 
@@ -1792,7 +1727,6 @@ En réalité un peu moins de 50 % des entreprises ont signé un accord de type A
 (1) Éric Heyer et Xavier Timbeau : « 35 heures : réduction réduite », revue de l’OFCE n° 74, juillet 2000, p. 53 sq, actualisée en juin 2001 dans « 35 heures, où en sommes-nous ? », Lettre de l’OFCE n° 206 du vendredi 1er juin 2001, p. 6. C’est cette dernière évaluation qui est présentée dans le tableau.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 Ce tableau permet également de comprendre l’écart entre les prévisions initiales qui, sur le champ des entreprises concernées attendaient 700 000 emplois, et les 350 00 effectivement créés.
 
@@ -1811,7 +1745,6 @@ Source : Ministère du Travail, INSEE, repris par M. Eric Heyer au cours de son 
 Pour savoir quelle proportion de ces emplois créés est imputable aux lois Aubry, la DARES a exploité statistiquement les formulaires administratifs établis pour soumettre les accords négociés à l’approbation des services de l’État et obtenir, en contrepartie, les allègements de cotisations.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 Elle a également diligenté des enquêtes auprès des chefs d’entreprise pour connaître leur stratégie à l’égard de la réduction du temps de travail. Elle a enfin comparé les résultats de ses enquêtes avec celle de l’INSEE de 2004.
 
@@ -1832,7 +1765,6 @@ M. Stéphane Carcillo, professeur affilié au département d’économie à l’
 « Pour arriver au chiffre synthétique de 350 000, ces études s’appuyaient sur les entreprises qui étaient passées aux 35 heures, avec les incitations financières dites « Aubry I », entre 1998 et 2000. Elles les comparaient aux entreprises restées à cette époque aux 39 heures. Je dois préciser qu’entre 1998 et 2000, le passage aux 35 heures se faisait de manière volontaire…
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 « Ces études ont été menées de manière extrêmement sérieuse, mais avec les données dont on disposait alors. On peut également relever plusieurs problèmes méthodologiques, qui sont encore parfois évoqués dans le débat aujourd’hui.
 
@@ -1851,7 +1783,6 @@ M. Frédéric Lerais, directeur général de l’Institut de recherches économi
 Ainsi, en s’attachant à déterminer, dans la mesure du possible, les échantillons témoins et les biais de sélection, l’ensemble de ces travaux économétriques estime les effets emplois à 6 %-7 % pour le dispositif " de Robien "» – taux assez éloigné de l’objectif des 10 % affiché initialement –, à 6 %-7 % pour " Aubry I ", à 3 %-4 % pour " Aubry II anticipatrice ", et à environ 4 % pour « Aubry général ».
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 RÉSULTATS DES MODÈLES D’ÉTUDE DES EFFETS DES LOIS DE RÉDUCTION DU TEMPS DE TRAVAIL SUR L’EMPLOI
 
@@ -1866,7 +1797,6 @@ Selon M. Frédéric Lerais : « Ces estimations présentent des limites. D’abo
 Que les économistes soient ou non favorables à la réduction du temps de travail, il y a au moins un point de consensus entre eux : l’effet sur l’emploi de la réduction du temps de travail dépend de façon cruciale de son impact sur le coût du travail et par conséquent sur la compétitivité et sur les marges des entreprises.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 Comme l’exprime M. Stéphane Carcillo, professeur affilié au département d’économie à l’Institut d’études politiques de Paris :
 
@@ -1889,7 +1819,6 @@ En sens contraire M. Éric Heyer, directeur adjoint du département analyse et p
 « L’annualisation a représenté, pour les entreprises, un gain considérable en termes de flexibilité et de coût du travail, réduit par la limitation du recours aux heures supplémentaires ; c’est pourquoi, d’ailleurs, elle était une revendication du patronat dès avant les lois Aubry. La réorganisation du travail s’est aussi traduite, comme je l’indiquais, par une augmentation de la productivité horaire.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 « Le troisième facteur réside dans les aides de l’État, ciblées jusqu’à 1,7 SMIC et forfaitaires pour les plus hauts salaires : aux 6,5 milliards d’euros d’allégements de charges Juppé se sont ainsi ajoutés les 10,5 milliards consentis par la loi Aubry 2. »
 
@@ -1908,7 +1837,6 @@ C’est, d’une certaine façon, ce qu’exprime M. Pierre Ferracci, président
 « Dans le groupe Alpha, on peut dire que les créations d’emplois sont dues à la baisse des cotisations, à l’augmentation de la productivité qui a placé l’entreprise dans une bonne dynamique, à la réduction du temps de travail. Mais sans l’effet d’aubaine de la réduction du temps de travail, il n’y aurait sans doute pas eu de créations d’emplois et donc de baisse de cotisations et d’amélioration de l’organisation du travail. Sans les réductions du temps de travail, peut-être aurais-je quand même réorganisé le groupe mais pas forcément à ce moment-là et dans ces proportions. L’effet déclencheur des lois Robien et Aubry est réel. »
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 Quant à savoir si, à l’échelle macroéconomique, la réduction du temps de travail a engendré une hausse du coût du travail et donc une perte de compétitivité et une dégradation de la profitabilité des entreprises qui serait la principale explication de leur inefficacité sur l’emploi, c’est l’observation des données qui peut seule y répondre et c’est précisément l’objet du paragraphe suivant.
 
@@ -1927,7 +1855,6 @@ Les limites des politiques d’exonérations de cotisations sociales avaient aup
 (1) http://www.assemblee-nationale.fr/13/rap-info/i3615.asp (2) Rapport d’information n° 1001, 25 juin 2008.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 M. Yves Bur évoque d’abord le problème du partage des effets des lois Aubry pour constater que : « la réduction du temps de travail est venue brouiller les conditions de l’évaluation : la plupart des évaluations portent sur les créations d’emplois liées à la réduction du temps de travail dans son ensemble, et non sur le seul volet dédié aux allégements.
 
@@ -1946,7 +1873,6 @@ La critique de la dégradation de la compétitivité qui résulterait des 35 heu
 « Pour les exportations de marchandises, le recul est de 4 %, passant de 16,9 % en 1998 à 12,5 % en 2013. 4 %, cela ne paraît pas beaucoup, mais c’est 4 % du total des exportations de marchandises européennes, soit un chiffre tout à fait considérable… À quelques exceptions près, les pertes de parts de marché de la production française ne tiennent pas à un seul secteur ou à une mauvaise implantation de nos entreprises : elles coïncident clairement avec la période des 35 heures, ce qui indique qu’elles sont dues à un environnement global devenu moins favorable pour la compétitivité des entreprises… »
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 Au cours de l’audition de l’ancien Premier ministre, M. Lionel Jospin, l’ancien Président de l’Assemblée nationale, M. Bernard Accoyer souligne de son côté que : « Deux missions parlementaires consacrées à la compétitivité de l’économie française et aux coûts de la production en France ont clairement démontré que c’est à partir du début des années 2000 que la compétitivité de notre pays a décroché. Peut-être trouverez-vous une autre explication. Mais ce fait n’est pas contesté. »
 
@@ -1963,7 +1889,6 @@ Ce document rappelle que le solde de la balance commerciale française s’est a
 (1) Rapport d’information sur la compétitivité de l’économie française et le financement de la protection sociale, 9 novembre 2011, http://www.assemblee-nationale.fr/13/rap-info/i3929.asp
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 SOLDE DE LA BALANCE COMMERCIALE
 
@@ -1984,7 +1909,6 @@ MARCHANDISES DE LA ZONE EURO
 Source : Douanes, Eurostat, repris par le document Approche de la compétitivité française de juin 2011, page 14
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 ..ainsi que la hausse de la part des importations dans la demande intérieure commune à tous les pays européens, mais moins prononcée en Allemagne qu’en France :
 
@@ -2007,7 +1931,6 @@ Le document décrit l’évolution des coûts salariaux comparativement à d’a
 Source : Eurostat, cité par le document Approche de la compétitivité française de juin 2011-http://www.cgpme.fr/upload/docs/Appdelacompetitivitefr.pdf
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 Il souligne enfin que « l’évolution du seul coût horaire ne suffit pas pour juger celle de la compétitivité coût, qui dépend également des gains de productivité. Il faut donc regarder l’évolution du coût salarial unitaire, c’est-à-dire le coût du travail par unité produite… »
 
@@ -2028,7 +1951,6 @@ Source : OCDE, reprise par le document Approche de la compétitivité française
 Le document d’Approche de la compétitivité n’en dit pas davantage sur le coût horaire de la main d’œuvre, insistant par la suite surtout sur la compétitivité hors coût. Ce document analysant l’évolution moyenne de la compétitivité sur la période 2000-2010, ne permet pas de répondre à la question de savoir si les 35 heures sont responsables de la dégradation de la compétitivité.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 Cette dégradation aurait dû se produire au moment et dans les années qui ont immédiatement suivi la mise en œuvre des 35 heures et être en partie corrigé par la suite. Pour répondre à la question, il faut donc aller plus loin dans l’analyse notamment en examinant les évolutions annuelles des différentes mesures de la compétitivité. Et là, le résultat est surprenant : c’est l’inverse qui s’est produit !
 
@@ -2067,7 +1989,6 @@ Comme l’a rappelé M. Éric Heyer, directeur adjoint au département analyse e
 Pour mesurer précisément la compétitivité, il faut en effet comparer le coût unitaire salarial français à celui des pays vers lesquels la France exporte et construire ainsi un indice synthétique de ce cout unitaire relatif en tenant compte de la part de chacun des pays destinataires. C’est ce que fait la commission européenne. Le graphique suivant indique l’évolution du cout salarial unitaire de plusieurs pays relativement à l’ensemble de la zone euro en base 100 en 1997.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 INDICATEURS DE COÛTS UNITAIRES RELATIFS MONTRANT UNE AUGMENTATION DE LA
 
@@ -2106,7 +2027,6 @@ M. Guillaume Duval, rédacteur en chef de la revue Alternatives économiques, a 
 « La France n’a pas connu de dérive des coûts salariaux après la mise en place des 35 heures, ce qui prouve que les mesures de soutien et d’exonérations ont été bien calibrées. Certes, le coût du travail a baissé davantage en Allemagne qu’en France au cours des quinze dernières années, mais c’est à peu près le seul exemple que l’on puisse citer en Europe, et, malgré les 35 heures, le coût du travail a moins augmenté en France que dans les autres pays de l’Union. Les
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 35 heures n’ont pas entraîné de décalage particulier dans le partage de la valeur ajoutée, qui est resté extrêmement stable dans les entreprises.
 
@@ -2161,7 +2081,6 @@ source : Eurostat ; graphique présenté par M. Éric Heyer lors de son audition
 M. Éric Heyer, directeur adjoint au département analyse et prévision de l’OFCE, a présenté à la commission une modélisation des flux macro-économique des compensations du coût du passage des 35 heures qui l’ont reporté des entreprises vers les salariés en poste, au profit d’embauches supplémentaire, et sur les finances publiques. Il en ressort un coût salarial global pour les entreprises de 12 milliards d’euros, compensé par 10,5 milliards d’euros d’aides de l’État. Il ne s’agit cependant que de moyennes macroéconomiques car les facteurs de compensation du coût salarial de la réduction du temps de travail pour les entreprises n’ont pas joué de manière uniforme sur tous les secteurs économiques, sur toutes les entreprises concernées ni sur tous les salariés.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 \4.  Les 35 heures ont amélioré la productivité horaire industrielle
 
@@ -2178,7 +2097,6 @@ L’incidence du temps de travail sur la productivité dépend cependant forteme
 Ainsi selon M. Guillaume Duval : « Les 35 heures n’ont pas non plus été une mauvaise affaire pour l’industrie, même si les entreprises de services ont connu quelques difficultés de mise en œuvre. L’introduction des 35 heures a en effet permis d’accroître la durée d’utilisation des équipements : alors que, en 1996, ils étaient utilisés en moyenne 50 heures par semaine, ils l’étaient 55 heures en 2000, soit une augmentation de 10 %. »
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 « Des industries très capitalistiques ont donc été en mesure de produire 10 % de richesses en plus sans avoir besoin d’investir un euro de capital de plus. Il s’agissait d’un effet très important, qu’avaient anticipé les inspirateurs de la réduction du temps de travail. On peut bien dire que la mise en place des 35 heures a été une bonne chose pour la compétitivité industrielle de la France. »
 
@@ -2197,7 +2115,6 @@ Le même M. Guillaume Duval a proposé à la commission une explication de la d�
 « Quant aux exportations françaises, elles se sont accrues durant la période de mise en place des 35 heures et les comptes extérieurs de la France se sont retrouvés brièvement en excédent. Certes, ils se sont ensuite rapidement dégradés pendant les années 2000.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 « Mais c’est une erreur que d’imputer cette dégradation aux 35 heures. L’économie italienne, qui n’a pas connu de réduction du temps de travail, a subi la même évolution. Le facteur principal, en la matière, c’est l’appréciation de l’euro par rapport au dollar.
 
@@ -2214,7 +2131,6 @@ Le document d’approche des partenaires sociaux précité confirme que les éch
 Cette appréciation de l’euro a eu des incidences sur les exportations françaises à destination du reste du monde mais aussi sur les échanges commerciaux à l’intérieur de la zone parce que, tandis qu’elle se produisait, les économies d’Europe de l’Ouest intégrées à la zone euro ont été confrontées à l’arrivée sur le marché unique de la main-d’œuvre à faible coût d’Europe de l’Est.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 \6.  Les industries européennes se sont adaptées à cette appréciation par des stratégies divergentes
 
@@ -2237,7 +2153,6 @@ La France, l’Italie, et l’Espagne ont connu une diminution de l’emploi et 
 En France, cette réduction de l’offre a détruit le tissu industriel de nombreuses régions mais elle ne s’est pas nécessairement faite au détriment du résultat des grandes entreprises. Celles-ci ont mené à bien leur stratégie de délocalisation de leur production (1).
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 Ce numéro compare les exportations de biens enregistrées par les Douanes au chiffre d’affaires des filiales à l’étranger de groupes français. Il apparaît, à l’étude des données de 2009, que les groupes français réalisent, via leurs filiales à l’étranger, un chiffre d’affaires de 961 milliards d’euros, soit le triple du montant total des exportations de biens de la France (346 milliards d’euros).
 
@@ -2258,7 +2173,6 @@ Les dangers déflationnistes de la stratégie française de reconquête de parts
 (1) Décrite dans le numéro 29 de la revue Études et éclairage du ministère du budget, daté de mars 2012 et intitulé : « Exportations et implantations à l’étranger, deux aspects de l’internationalisation ».
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 Si les lois sur le temps de travail n’avaient eu des effets positifs sur l’emploi qu’à court terme, si elles étaient un handicap à l’embauche et un frein à la croissance des entreprises, ces dernières ne manqueraient pas de demander leur remise en cause.
 
@@ -2281,7 +2195,6 @@ Mme Christiane Charbonnier, directrice de la direction « Droit du travail » de
 « Que feraient les entreprises après une telle modification législative ? Elles n’auraient plus, à chaque fois qu’elles voudraient modifier leurs horaires, à se demander si elles ont bien appliqué toutes les règles sur les heures supplémentaires.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 « Les entreprises qui le souhaiteraient pourraient, soit maintenir leur système actuel, ce que feraient sans doute la plupart des entreprises, soit revoir leur système actuel de temps de travail pour le rendre plus performant : à la hausse ou à la baisse en fonction de la situation dans laquelle elles se trouvent, et pour un coût un peu moindre. »
 
@@ -2300,7 +2213,6 @@ Selon M. Philippe Vivien, directeur général d’Alixio et ancien directeur des
 « Il ne s’agit pas de remettre en cause le principe en soi mais l’illusion que les 35 heures sont devenues le point fixe de la gestion du temps de travail dans les entreprises. L’aménagement du temps de travail, cette notion que l’on a trop tendance à oublier, peut être la meilleure des choses s’il contribue à la performance, au développement, à la compétitivité de l’entreprise et au bien-être des salariés, comme il peut être exactement l’inverse. Plus que le chiffre lui-même des 35 heures, c’est la logique d’aménagement du temps de travail qui importe… Ce n’est pas tant les 35 heures qui interrogent que la capacité d’adapter les usines et les sites. »
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 Selon M. Yves Barou, ancien directeur adjoint du cabinet de Mme Martine Aubry, ministre chargée du travail : « …caractéristique qui étonne beaucoup les étrangers : nous tuons régulièrement les 35 heures mais […] elles sont toujours vivantes. En réalité, il s’agit d’une tendance lourde de l’organisation d’entreprises mondialisées, qui échappe aux déclarations et à l’action politiques… Nombre d’entreprises ont trouvé de bonnes solutions, ce qui explique leur réticence à revenir sur le sujet. »
 
@@ -2317,7 +2229,6 @@ La seule note discordante dans les propos des responsables d’entreprise entend
 Sans remettre en cause les 35 heures, les représentants des entreprises ont suggéré une accentuation de la politique conduite depuis le début des années 1990, en vue de diminuer le coût du travail, en leur accordant des allègements de cotisations patronales et en reportant le financement de la protection sociale sur des impôts assis sur les revenus ou sur des taxes pesant sur la consommation. Cette politique dépasse toutefois celle de la réduction du temps de travail qui lui a emprunté quelques instruments.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 D.  LA RÉDUCTION DU TEMPS DE TRAVAIL A EU UN COÛT MODÉRÉ
 
@@ -2344,7 +2255,6 @@ La prudence méthodologique invitait, en 2004, le rapporteur, qui n’avait peut
 (1) Déposé le 14 avril 2004, en conclusion des travaux de la mission d’information sur l’évaluation des conséquences économiques et sociales de la législation sur le temps de travail http://www.assemblee-nationale.fr/12/rap-info/i1544-T1.asp fructueuse des lois Aubry. Cette prudence permet aujourd’hui d’approcher avec plus de confiance, aux mêmes sources, le bilan économico-comptable de ces lois.
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 M. Hervé Novelli estimait la part des allègements de cotisations patronales provenant des lois de réduction du temps de travail à 8 milliards d’euros en 2003, sur un montant d’allègements généraux de 15,9 milliards d’euros, le reste étant principalement imputable à la ristourne Juppé et marginalement aux allègements Robien.
 
@@ -2363,7 +2273,6 @@ Cette direction a apporté par écrit les éléments de réponse suivants, qui o
 « Ces hypothèses nous amènent à un coût de 11 à 13 milliards. Le dernier chiffrage pour 2013 fait état d’un scénario de référence sans les 35 heures, dont le coût serait de 9,9 milliards, et d’un scénario avec 35 heures, de 22,8 milliards. Le coût brut des allégements de charges spécifiquement lié aux 35 heures s’établit par différence à 12,8 milliards. Le chiffre est cohérent avec celui qu’ont fourni d’autres administrations, notamment la DARES, qui avance celui de 12 milliards. »
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 L’audition du directeur du Budget a permis de compléter sa réponse écrite, à une question de la rapporteure, qui indiquait que : « Le rapport d’information déposé par M. Novelli reposait déjà sur un certain nombre d’hypothèses. Tout d’abord, le champ a été réduit, dans cet exercice, aux seuls allègements à caractère général sur les bas salaires (ristourne bas salaires dite « Juppé », mesures Aubry I et Aubry II, allègements Robien).
 
@@ -2380,7 +2289,6 @@ L’audition du directeur du Budget a permis de compléter sa réponse écrite, 
 « En effet, entre 2006 et 2011, l’examen des distributions salariales produites par l’INSEE permet de constater que les différents déciles de salaires évoluent globalement de la même manière (faible dispersion). Cette hypothèse est moins vérifiée entre 2003 et 2005, puisque la convergence des garanties de rémunération vers le SMIC a donné lieu à une progression plus rapide du premier quintile de revenu par rapport aux revenus plus élevés ; néanmoins, il s’agit d’un effet transitoire.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 « Le scenario de référence (c’est-à-dire avant mise en place des 35 heures) correspond à la somme des allègements Robien et de la ristourne « Juppé », derniers dispositifs en vigueur avant les lois Aubry. Il est toutefois nécessaire de reconstituer le coût de la ristourne « Juppé » en 2003, celle-ci ayant été mise en extinction avant cette date.
 
@@ -2407,7 +2315,6 @@ L’audition du directeur du Budget a permis de compléter sa réponse écrite, 
 (1) ACOSS-Stat n°2 d’octobre 2002.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 généraux (et dont le rendement avait été estimé à environ 2 milliards d’euros lors de la sa mise en place en PLFSS pour 2011)
 
@@ -2449,7 +2356,6 @@ généraux (et dont le rendement avait été estimé à environ 2 milliards d’
 « Bien qu’il s’agisse, comme indiqué précédemment, d’un chiffrage conventionnel, on notera que le coût retenu reste très proche de celui estimé, notamment, par une étude de la DARES et de la direction générale du Trésor de
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 2008 (1), qui évaluait le coût de la RTT sur les allègements de charge à 12 milliards d’euros environ en 2007.
 
@@ -2476,7 +2382,6 @@ L’estimation du coût pour les finances publiques net des recettes fiscales et
 Boissinot et Julien Deroyon (DGTPE), Benoît Heitz et Véronique Rémy (DARES), complément C au rapport du Conseil d’analyse économique-  Salaire minimum et bas revenus : comment concilier justice sociale et efficacité économique ? (2008).
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 Interrogé sur ce point par la rapporteure lors de son audition par la commission, le directeur du Budget, M. Denis Morin, a estimé en pas être en mesure, à la différence de la direction générale du Trésor, de présenter un bilan net certain des 35 heures pour les administrations publiques, la direction du Budget n’étant outillée pour calculer, de manière fiable, que les seuls coûts bruts :
 
@@ -2499,7 +2404,6 @@ Sur la base de cette dépense, il a expliqué les mécanismes économiques en je
 Le graphique suivant, présenté à la commission, décrit ces mécanismes économiques et leur impact à la fois sur le compte des administrations publiques et sur celui des entreprises :
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 IMPACT MACROÉCONOMIQUE DES LOIS AUBRY PRÉSENTÉ PAR M. ÉRIC HEYER À LA
 
@@ -2514,7 +2418,6 @@ Le rapport de 2008 de notre ancien collègue député M. Yves Bur (1) , qui insi
 (1) Rapport d’information n °1001 présenté le 25 juin 2008 par M. Yves Bur, député, au nom de la mission d’information commune de l’Assemblée nationale sur les exonérations de cotisations sociales. http://www.assemblee-nationale.fr/13/rap-info/i1001.asp attribuables à des politiques économiques de réduction du coût du travail, porte un jugement favorable mais légèrement nuancé sur le coût des emplois financés par les allègements de cotisation des lois Aubry :
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 « Si l’on reprend l’estimation de 300 000 emplois créés par la première phase du dispositif, peu sujette à caution, pour une dépense budgétaire qui était alors de l’ordre de 6 milliards d’euros, le coût brut par emploi créé ou sauvegardé serait donc de l’ordre de 20 000 euros, soit un montant proche du coût d’un emploi au SMIC à temps complet.
 
@@ -2537,7 +2440,6 @@ Pourtant, le passage aux 35 heures dans la fonction publique et les entreprises 
 S’agissant de l’application des 35 heures dans les trois fonctions publiques, Mme Marie-Anne Lévêque, directrice générale de la direction générale de l’administration et de la fonction publique (DGAFP) du ministère de la décentralisation et de la fonction publique, entendue par la commission le 23 juillet 2014, a rappelé que :
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 « Au début de la réforme, en 1998, le Gouvernement n’[avait] pas pour projet de transposer à la fonction publique des mesures qui doivent être inscrites dans le code du travail : l’objectif est la création d’emplois dans le secteur privé, il n’est pas envisagé de créer de l’emploi public.
 
@@ -2554,7 +2456,6 @@ La rapporteure a demandé à la Direction du Budget d’estimer le coût engendr
 La direction du Budget indique que cet exercice appelle la plus grande prudence puisque « l’estimation du coût des 35 heures sur les finances publiques… nécessite l’adoption d’un ensemble d’hypothèses ou de conventions. Les chiffrages présentés ci-après doivent donc être considérés comme des ordres de grandeur ».
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 Le montant cumulé estimatif s’élève à 2,5 milliards d’euros, dont près de 700 millions d’euros pour la fonction publique d’État et 1,8 milliard d’euros pour la fonction publique hospitalière, les trois quarts de ce coût étant imputables à des créations de postes.
 
@@ -2588,7 +2489,6 @@ RÉCAPITULATIF DE L’IMPACT BUDGÉTAIRE ENTRE 2002 ET 2005 SUR LES DÉPENSES DE
 (3) Ce chiffrage est cependant certainement surestimé : il se heurte à deux difficultés majeures pouvant minorer l’estimation initiale : i) les crédits devant financer les jours ni pris ni épargnés sont financés sur les vacances d’emploi, ii) l’estimation repose sur des hypothèses de comportements d’épargne supérieurs à ceux observés à ce jour. En outre, une partie de ces dépenses se substitue aux dépenses liées aux créations d’emplois non pourvues.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 L’évolution du coût des comptes épargne-temps a attiré l’attention de membres de la commission alors que le rapport de 2014 de l’Institut Montaigne sur le temps de travail (1) le qualifie de « bombe à retardement ». D’après cet institut, ce coût aurait atteint 1,5 milliard d’euros en 2011, correspondant à 12 millions de jours de congés en souffrance.
 
@@ -2618,7 +2518,6 @@ Mme Marie-Anne Lévêque, directrice générale de la direction générale de l�
 (1) Rapport de l’Institut Montaigne d’octobre 2014 : « Temps de travail : mettre fin aux blocages ». http://www.institutmontaigne.org/res/files/publications/rapport_temps_de_travail_institut_montaigne.pdf
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 1 600 heures annuelles, des cycles de 32 heures et la création concomitante d’emplois…
 
@@ -2641,7 +2540,6 @@ Lors de son audition, Mme Marie-Anne Lévêque a rappelé que l’hôpital publi
 La mise en place des 35 heures dans la fonction publique hospitalière s’est effectuée en deux temps : un premier protocole a été conclu le 27 septembre 2001 pour les personnels non médicaux ; un second protocole en date du 22 octobre 2001 concernait spécifiquement les personnels médicaux. Ce plan prévisionnel de recrutements s’est par ailleurs accompagné de la mise en place de comptes épargne-temps.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 Le protocole visant les personnels non médicaux prévoyait la création de 45 000 emplois non médicaux, répartis entre le secteur sanitaire et le secteur médico-social. Mme Marisol Touraine, ministre des affaires sociales et de la santé, a confirmé ces estimations en février 2014 lors d’une audition au Sénat, en considérant que les 35 heures avaient effectivement permis de créer « 37 000 emplois dans le secteur sanitaire et 8 000 dans le secteur médico-social » (1).
 
@@ -2662,7 +2560,6 @@ Pour sa part, M. Lionel Jospin, lors de son audition, a souligné que :
 (1) Sénat, séance du 27 février 2014, « Bilan sur les 35 heures à l’hôpital ». (2) Cour des comptes, « Les personnels des établissements publics de santé », mai 2006.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 « Je suis néanmoins obligé d’admettre que nous aurions dû attendre deux ans de plus : n’oublions pas qu’il y avait eu des suppressions de postes massives, notamment d’infirmières ; quand nous sommes arrivés aux responsabilités, et surtout quand nous avons commencé d’imaginer appliquer les 35 heures à l’hôpital public, nous avons relevé le numerus clausus pour les médecins, afin de pouvoir en recruter davantage, et nous avons massivement recruté des infirmières.
 
@@ -2687,7 +2584,6 @@ Plus de dix années après la mise en place des 35 heures, le déficit infirmier
 La réduction du temps de travail dans la fonction publique d’État ne devait pas, a priori, engendrer de coût supplémentaire. En pratique, des emplois ont pourtant été créés pour faire face au passage aux 35 heures : la direction du Budget en recense 4 643, pour un coût budgétaire permanent de 132 millions d’euros.
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 La direction du Budget fait également état de diverses mesures temporaires telles que les rachats de jours de RTT, l’indemnisation des heures supplémentaires et des astreintes, pour un coût budgétaire estimé à 551 millions d’euros entre 2002 et 2004.
 
@@ -2708,7 +2604,6 @@ Les entreprises publiques ne sont, pour les plus importantes, que marginalement 
 Il a ajouté que « pour compenser le coût de l’impact emploi, l’entreprise a appliqué des mesures de modération salariale pendant dix-huit mois, qui lui ont permis d’économiser 100 millions d’euros, soit 1,2 % à 1,3 % de la masse salariale, comme l’a montré la Cour des comptes », confirmant les propos de M. Novelli en 2004 selon lequel : « malgré la modération salariale qui a accompagné les accords conclus [dans trois entreprises publiques], l’impact sur les comptes de celle-ci est négatif, puisque les entreprises publiques n’étaient pas éligibles aux aides spécifiques prévues par la loi Aubry I ».
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 M. François Nogué dresse ainsi le bilan suivant de la réduction du temps de travail pour la SNCF, l’une des principales entreprises publiques en termes d’effectifs : « le coût des 35 heures est compris entre 3,5 % et 4 % de la masse salariale ; il s’explique par les 7 000 créations d’emploi, l’absence d’aide de l’État, et le coût supplémentaire des jours de repos ».
 
@@ -2729,7 +2624,6 @@ Comme l’a rappelé M. Yves Struillou, directeur général du travail, sur le p
 Tout en plafonnant la durée journalière à 10 heures, les lois Auroux ont instauré une nouvelle articulation entre normes étatiques et conventionnelles permettant de déroger à cette durée soit par la voie administrative classique, au moyen d’une autorisation délivrée par l’inspection du travail, soit par la voie originale de la négociation collective, au moyen d’un accord d’entreprise.
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 Les lois Auroux ont permis, de surcroît, aux entreprises de disposer, sans autorisation de l’administration du travail, d’un volume d’heures supplémentaires, dont la quotité est fixée par la négociation, à un niveau inférieur ou supérieur à celui défini par décret. Ce mécanisme a donc autorisé les partenaires sociaux à déterminer un seuil via un accord collectif, ce qui leur a donné une autonomie sans précédent pour régir un paramètre essentiel de la marche de l’entreprise.
 
@@ -2748,7 +2642,6 @@ Selon M. Hervé Garnier, secrétaire national de la CFDT, il faut toutefois dist
 Dans des termes différents, M. Lionel Jospin, ancien Premier ministre, a reconnu une différence de nature entre ces deux lois. Il a, en effet, indiqué que la « première loi était conçue comme un encouragement à la négociation collective ;
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 la seconde devait ensuite tirer les conséquences de ces discussions engagées dans les branches et dans les entreprises ». Au total, selon M. Lionel Jospin, « durant la législature (1), (…) 100 000 accords d’entreprise sur la réduction du temps de travail ont été conclus ».
 
@@ -2775,7 +2668,6 @@ Les raisons ayant suscité ce renouveau du dialogue social font, en revanche, l�
 (1) Soit de 1997 à 2002.
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 Ainsi le rapport Novelli soulignait-il en 2004 « le caractère obligatoire des négociations », la signature d’un accord constituant la condition préalable pour bénéficier des aides prévues. Il rappelait néanmoins que les formalités pour obtenir ces aides avaient été simplifiées au fil des lois, passant d’une convention conclue avec l’État dans le cadre de la loi Aubry I, à une simple déclaration auprès des URSSAF dans le cadre de la loi Aubry II.
 
@@ -2796,7 +2688,6 @@ Ministère de l’emploi et de la solidarité. (2) « 35 heures : le temps du bi
 Éditions Desclée de Brouwer, 2001.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 - en conduisant les représentants du personnel à débattre et à négocier sur les conditions de l’individualisation des conditions de travail et non plus seulement sur des durées collectives ;
 
@@ -2815,7 +2706,6 @@ Faisant part de son expérience, M. Jean-Luc Bérard, directeur des ressources h
 M. Pierre Ferraci, président du groupe Alpha, en conclut que « les 35 heures semblent devenues un sujet tabou pour les syndicats et les employeurs ». Il considère qu’il existe deux interprétations possibles au silence actuel des partenaires à cet égard : « On peut se dire que, depuis 2002, ils ont trouvé un équilibre satisfaisant dans les entreprises, qu’ils se sont accommodés des 35 heures, même si beaucoup de voix dissonantes se sont fait entendre – surtout du côté patronat – au moment de leur adoption. Selon cette interprétation positive, la réduction du temps de travail a conduit à des réorganisations et un compromis maintenant satisfaisants. On peut avoir une interprétation plus négative de ce silence : l’application de la réduction du temps de travail a été tellement laborieuse, s’accompagnant d’effets moins favorables à plus long terme, que personne ne sait comment relancer le sujet ».
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 M. Michel Pépin, consultant spécialiste du travail membre du cabinet ESSOR consultants, a confirmé la « frilosité » des partenaires sociaux, des deux côtés de la table de négociation, quand il s’agit de traiter du temps de travail : « La négociation et l’implantation des 35 heures ont laissé de si mauvais souvenirs, du fait de leur complexité et des tensions internes qu’elles ont engendrées, que les entreprises restent prudentes. De leur côté, les salariés et les représentants du personnel craignent, si l’on aborde le sujet, que l’on ne remette en cause des avantages acquis, notamment les jours de RTT ».
 
@@ -2826,7 +2716,6 @@ Il s’agit, ensuite, du déploiement de moyens nécessaires pour mener une tell
 Enfin, les termes du débat ont évolué depuis la mise en place des 35 heures. M. Hervé Garnier a ainsi souligné que « le dialogue social sur le temps de travail et ses usages s’est déplacé vers d’autres sujets liés aux conditions de travail, à l’âge et au genre : la pénibilité, le télétravail, les seniors ou l’égalité professionnelle ».
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 TROISIEME PARTIE - LA RÉDUCTION DU TEMPS DE TRAVAIL (RTT) EST
 
@@ -2851,7 +2740,6 @@ M. Hervé Lanouzière, directeur de l’Agence nationale pour l’amélioration 
 projet de loi n°1786 rectifié relatif à la réduction négociée du temps de travail, 1er octobre 1999.
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 de l’ANACT réalisée en juillet 2014 : « les enquêtes couvrant la période de 2000 à aujourd’hui témoignent d’effets contrastés de la réduction du temps de travail sur les conditions de travail et les inégalités (d’un secteur à l’autre, d’une CSP à l’autre, entre les hommes et les femmes) » (1).
 
@@ -2874,7 +2762,6 @@ Cette enquête a pour particularité de ne prendre en considération que les sal
 (1) ANACT, « L’impact de la RTT sur les conditions de travail », Synthèse, 23 juillet 2014. (2) Audition de Mme Dominique Méda par la commission le 16 octobre 2014.
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 du temps de travail et de création d’emplois sans doute plus favorables à la formulation d’un jugement positif sur les 35 heures et pour les autres, travaillant dans des entreprises n’ayant pas demandé d’aide de l’État. Elle permet ainsi de comparer les effets de ce processus sur les salariés selon les modalités de RTT, qu’il s’agisse du respect des accords, du type de réduction, des effets sur les salaires ou de l’influence des réorganisations du travail.
 
@@ -2889,7 +2776,6 @@ Mme Dominique Méda rappelle que « en ce qui concerne le degré de satisfaction
 « Les modalités de RTT ont également exercé une influence déterminante sur l’appréciation des salariés. Davantage que par une réduction de la durée de travail quotidienne, la RTT s’est majoritairement traduite par l’attribution, à intervalle régulier, d’une journée ou d’une demi-journée de repos ou par des jours de congés supplémentaires. Les salariés faisant état d’un sentiment global d’amélioration de leurs conditions de vie sont précisément ceux qui ont pu bénéficier d’une demi-journée ou d’une journée à prendre régulièrement, ou de jours de congés supplémentaires. Quant aux salariés dont le temps de travail était modulé, ils ont eu tendance à moins faire état d’une amélioration de leurs conditions de vie et de travail ».
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 Comme l’a indiqué Mme Dominique Méda, les enseignements qui peuvent être tirés de cette enquête sont donc très précieux : ils mettent notamment en évidence le caractère déterminant, pour l’appréciation des salariés, de la question des effectifs, des salaires et des modalités concrètes de réduction du temps de travail. La modulation apparaît corrélée à une moindre satisfaction, cependant que la possibilité d’obtenir des blocs de temps (demi-journées ou journées, jours de congé) mobilisables pour d’autres usages – notamment la famille – est liée à une forte satisfaction.
 
@@ -2922,7 +2808,6 @@ L’ensemble des enquêtes et des sondages d’opinion réalisés depuis la mise
 Pour certains chercheurs, cette appréciation globalement positive de la réduction du temps de travail est directement liée au sentiment d’amélioration de la vie quotidienne en dehors du travail, ainsi que l’a souligné M. Jean Viard dans son Éloge de la mobilité : « si les Français conservaient une opinion positive à l’égard des 35 heures, malgré le jugement qu’ils portent sur son inefficacité économique, c’est parce que la loi leur fut surtout profitable dans le secteur du temps libre» (1).
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 Cette analyse est partagée tant au sein du secteur privé qu’au sein du secteur public : de l’enquête « RTT et modes de vie » réalisée à grande échelle en 2001 par la DARES, il résultait que 60 % des sondés considéraient que la RTT avait globalement amélioré leurs conditions de vie. Moins d’un sondé sur sept (13 %) estimait que la RTT avait détérioré ses conditions de vie, tandis que 28 % pensaient que la mise en place de la RTT n’avait rien changé à leur situation.
 
@@ -2952,7 +2837,6 @@ Au cours d’une visite à l’établissement public de santé mentale de Ville-
 (1) Jean Viard, « Éloge de la mobilité, Essai sur le capital temps libre et la valeur travail », éditions de l’Aube,2011 de travail est globalement perçue comme une avancée sociale par l’ensemble des professionnels, car elle contribue à faciliter l’articulation de la vie professionnelle et de la vie personnelle dans un milieu professionnel où les contraintes sont fortes et le personnel très féminisé ».
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 En outre, la faculté de disposer d’un surcroît de temps libre reste plébiscitée par la majorité des actifs. Une étude de la DARES de juillet 2011 (1)
 
@@ -2969,7 +2853,6 @@ Ce constat a également été rappelé à plusieurs reprises au cours des auditi
 (1) DARES, « Analyses » n°54, juillet 2011. (2) DREES, Étude qualitative sur le thème de l’emploi du temps des infirmières et infirmiers du secteur hospitalier (à paraître).
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 \3.  La RTT n’a pas remis en cause l’attachement des salariés au travail
 
@@ -2990,7 +2873,6 @@ S’appuyant notamment sur les travaux menés par le Centre d’études de l’e
 M. Gilles de Robien, ancien député, ancien ministre, délégué du Gouvernement français à l'Organisation internationale du travail (OIT) a également souhaité, au cours de son audition, dénoncer le lien « abusivement fait entre réduction du temps de travail et paresse. La chancelière Angela Merkel aurait, dit-on, comparé la France à un vaste Club Méditerranée (…). Or la réduction du temps de travail ne signifie en rien paresse ou oisiveté : le temps ainsi récupéré peut être utilisé pour se former, se cultiver, passer du temps en famille ou, grâce à la démocratisation des moyens de transport, aller faire connaissance des autres. On ne saurait envisager la réduction du temps de travail comme l’oisiveté des paresseux face au travail des courageux ».
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 L’importance centrale réservée au travail en France expliquerait d’ailleurs, selon le Crédoc (1), que la place faite aux loisirs reste « en-deçà de pays de niveau de richesse comparable » tels que l’Allemagne ou le Royaume-Uni, tant en ce qui concerne « la durée du temps libre disponible » que le « budget consacré aux loisirs et à la culture ». Loin d’avoir métamorphosé la France en une « civilisation du loisir », selon l’expression empruntée au titre d’un ouvrage du sociologue Joffre Dumazedier (2), les 35 heures n’ont pas démenti l’attachement de nos concitoyens à l’égard du travail, qui continue donc d’exercer un rôle central et structurant dans notre société.
 
@@ -3011,7 +2893,6 @@ Crédoc, Cahier de recherche n°305 (décembre 2013). (2) Joffre Dumazedier, « 
 Première n°1377 (novembre 2011).
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 hommes, mais il s’est légèrement réduit pour les femmes. Le temps consacré à la famille a augmenté plus particulièrement chez les familles avec enfants.
 
@@ -3048,7 +2929,6 @@ Chez les personnes exerçant un emploi, c’est-à-dire celles qui sont directem
 Brousse, à paraître en 2015.
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 dégagé par la réduction du temps de travail se soit reporté aux deux tiers sur le temps de loisirs.
 
@@ -3080,7 +2960,6 @@ Les résultats de cette enquête laissaient paraître que la moitié d’entre e
 Or les études réalisées après la mise en place de la RTT montrent que le temps dégagé n’a pas ou peu modifié la structure de l’utilisation du temps libre des Français. Les salariés passés aux 35 heures exercent globalement les mêmes loisirs qu’avant la RTT : contrairement à leurs conjectures, peu de bénéficiaires de la RTT ont mis à profit le temps dégagé pour partir en voyage, pratiquer une activité sportive, ou encore s’investir dans une nouvelle activité culturelle ou associative.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 L’enquête « RTT et modes de vie » avait mis en évidence qu’en dehors du temps familial, les salariés avaient surtout mis à profit le temps dégagé par la RTT pour se reposer : c’était le cas de quatre femmes sur dix et d’un homme sur trois. Les femmes avaient privilégié des activités comme la lecture, l’écoute de musique, la couture ou « s’occuper de soi-même », tandis que les hommes mettaient en avant la pratique d’un sport et les loisirs sur microordinateur
 
@@ -3095,7 +2974,6 @@ La première  est étroitement corrélée au niveau des revenus des ménages. En
 (1) Crédoc, op. cit. (2004).
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 La seconde réponse est à mettre en rapport avec la dégradation des conditions de travail exprimée par une partie des salariés à l’issue de la mise en place des 35 heures. Pour certains, notamment lorsque la réduction du temps de travail ne s’est pas accompagnée de recrutements dans l’entreprise, l’obligation de réaliser les mêmes tâches qu’auparavant, mais dans un temps réduit, a contribué à intensifier leurs conditions de travail. Dès lors, le temps libre dégagé par la RTT est avant tout mis à profit par ces travailleurs pour se reposer, contrariant tout investissement dans de nouvelles activités de loisirs.
 
@@ -3116,7 +2994,6 @@ Aussi la réduction du temps de travail s’est-elle traduite par un investissem
 [^962]: 962 personnes, représentatif de la population française de 18 ans et plus. (2) Jean Viard, op. cité.
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 Selon Mme Dominique Méda, la principale différence réside non pas dans le type d’activité exercée, mais dans le moment choisi pour les exercer, puisque « 90 % des personnes qui ont décalé le moment où elles effectuaient ces activités [sur le temps dégagé par la RTT] déclarent l’avoir fait pour dégager du temps pour faire autre chose le week-end, ou pour effectuer ces activités plus tranquillement ».
 
@@ -3137,7 +3014,6 @@ projet de loi n°1786 rectifié relatif à la réduction négociée du temps de 
 Travail et Emploi n°101 (janvier-mars 2005).
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 associative, à l’inverse des activités professionnelles exigeant des durées de travail élevée ou présentant un caractère pénible ou fatiguant (1).
 
@@ -3164,7 +3040,6 @@ Il semble que cet objectif ait largement porté ses fruits, même si la recherch
 projet de loi n°1786 rectifié relatif à la réduction négociée du temps de travail, 1er octobre 1999.
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 \1.  La RTT a facilité la conciliation entre vie familiale et vie professionnelle
 
@@ -3185,7 +3060,6 @@ Elle a rappelé que les parents d’enfants de moins de douze ans souffraient to
 sur la réduction du temps de travail, Travail et emploi, avril 2002
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 <!-- tableau id=p142-t132 pages=142 -->
 - **Titre** : MANQUE DE TEMPS AVANT LA RTT ET SENTIMENT D’AMÉLIORATION DU QUOTIDIEN APRÈS LA RTT
@@ -3219,7 +3093,6 @@ Pour s’adapter au nouveau « temps social » issu de la mise en place des 35 h
 enfants ? », Premières informations et premières synthèses, janvier 2003 (n°01.2).
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 Lennep, directeur de la DREES, a par exemple indiqué qu’entre 2003 et 2011, les crèches n’effectuant qu’un seul type d’accueil ont vu leur effectif diminuer de 166 000 à 118 000, tandis que le nombre d’enfants de moins de trois ans accueillis au sein de crèches offrant plusieurs types d’accueil est passé de 74 000 à 198 000, les jeunes parents étant à la recherche de solutions de gardes plus flexibles, mieux adaptées à la nouvelle souplesse de leur temps de travail.
 
@@ -3242,7 +3115,6 @@ Dans une étude consacrée aux inégalités de genre dans le passage aux 35 heur
 [^35]: 35 heures, sources et résistances », Travail et Emploi n° 102 (avril-juin 2005).
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 Or cette conception inégalitaire du rapport au temps de travail a connu des évolutions sensibles à l’heure de la réduction du temps de travail, les jeunes pères de famille, en particulier, ayant manifesté un intérêt prononcé pour s’investir davantage dans la vie familiale et notamment dans l’éducation des enfants. Les chercheurs se sont ainsi intéressés au cas de plusieurs délégués syndicaux qui ont souhaité profiter de la mise en place des 35 heures pour repenser leur organisation professionnelle, l’un expliquant que la RTT lui a permis « personnellement » de s’occuper de ses enfants, de les emmener à l’école, de rencontrer les enseignants ou les autres parents d’élèves, un autre estimant que la RTT a permis aux hommes plus qu’aux femmes de se rapprocher de la famille, ces dernières étant pour leur part déjà très investies.
 
@@ -3257,7 +3129,6 @@ Il semble donc que la mise en place de la RTT ait sensiblement encouragé une é
 Prévisions, n°76 (juin 2004).
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 « autorisés » ou « obligés » à prendre en considération des questions auxquelles ils s’étaient peu intéressés jusqu’alors.
 
@@ -3274,7 +3145,6 @@ L’enquête « RTT et modes de vie » montre également que l’incidence de la
 Si la RTT a favorisé l’investissement des hommes dans la sphère familiale, le partage des tâches domestiques n’a pas pour sa part connu de véritable rééquilibrage entre les hommes et les femmes. En effet, selon les données fournies par l’enquête « Emploi du temps » de l’INSEE (1), l’écart de situation entre les hommes et les femmes s’est réduit depuis vingt-cinq ans, mais seulement parce que le temps consacré par les femmes aux tâches domestiques a connu une légère diminution ; le temps masculin, lui, n’a pas augmenté.
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 Les progrès permis par la RTT en termes d’articulation entre vie familiale et vie professionnelle ne doivent donc pas faire oublier que le temps consacré aux activités domestiques demeure très inégalement réparti entre les hommes et les femmes, à plus forte raison chez les parents de jeunes enfants. Le tableau ci-dessous montre qu’hormis les activités de bricolage et de jardinage, effectuées principalement par des hommes, les femmes continuent d’assurer la majorité des autres tâches ménagères (lessive, repassage, ménage, courses alimentaires et préparation des repas), la RTT n’ayant pas modifié en profondeur cet état de fait, du moins au lendemain des lois Aubry.
 
@@ -3303,7 +3173,6 @@ L’analyse vaut également pour les activités propres à la vie de famille, ta
 (1) Layla Ricroch, « En 25 ans, moins de tâches domestiques pour les femmes, l’écart de situation avec les hommes se réduit », Regards sur la parité, INSEE Références (2012). (2) Thibaut de Saint Pol, Mathilde Bouchardon, « Le temps consacré aux activités parentales », DREES, n°841 (mai 2013).
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 Ce constat trouve un écho dans les propos tenus par Mme Dominique Méda lors de son audition. Citant la dernière enquête « Emploi du temps » de l’INSEE, une enquête de l’INED et une enquête de la DREES, la sociologue a rappelé que les femmes sont moins engagées dans la vie professionnelle et plus investies dans le temps domestique : « ce sont principalement les femmes qui restent à la maison quand les enfants sont malades, les habillent ou vérifient qu’ils sont habillés, les aident à faire leurs devoirs, autant de tâches qui limitent ou contraignent fortement leur inscription dans la vie professionnelle ».
 
@@ -3324,7 +3193,6 @@ Cette motivation du choix des femmes pour le temps partiel relativise grandement
 ou « subi » », Analyses n°5 (janvier 2013).
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 En outre, plus de la moitié des salariés à temps partiel pour raison familiale travaillent moins de cinq jours par semaine tout en effectuant un nombre élevé d’heures par semaine : il s’agit principalement dans cette situation de salariés qui exercent à temps partiel sur quatre jours afin de pouvoir garder leurs enfants le mercredi. La question du temps de travail des femmes est donc intimement liée à celle de l’articulation entre vie familiale et vie professionnelle. D’ailleurs, la propension à travailler à temps partiel pour une femme s’accroît à mesure que leur famille s’agrandit : alors que 28 % des mères d’un enfant sont à temps partiel, ce chiffre s’élève à 37 % à partir de deux enfants et grimpe jusqu’à 44 % à partir du troisième enfant.
 
@@ -3345,7 +3213,6 @@ Certains facteurs tels que la situation sociale du salarié, la prévisibilité 
 RTT », Économie et Statistique, n°376-377 (2004).
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 d’autonomie dans ses horaires ; que la durée effective de la RTT correspondait à celle prévue ».
 
@@ -3381,7 +3248,6 @@ AMÉLIORATION OU DÉGRADATION DE LA VIE QUOTIDIENNE ET MODALITÉS DE
 Le facteur de l’âge apparaît également déterminant dans l’appréciation portée sur la réduction du temps de travail. Dès sa mise en place, les jeunes générations se sont exprimées majoritairement en faveur de la réduction du temps de travail.
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 Cet engouement des jeunes générations à l’égard de la réduction du temps de travail ne s’est pas démenti avec le temps, puisqu’en 2011, 57 % des 25–34 ans se prononçaient contre l’abrogation des lois relatives aux 35 heures. De l’autre côté de la pyramide des âges, plus de la moitié des personnes âgées de 65 ans et plus s’expriment pour la fin des 35 heures, alors même qu’elles sont sorties du monde du travail et qu’elles ne sont donc plus concernées par les difficultés de conciliation entre vie professionnelle et vie familiale.
 
@@ -3412,7 +3278,6 @@ Cette tendance des jeunes générations à apprécier le temps libre issu de la 
 (1) Crédoc, op. cit., 2004 l’absence de récupération et dont l’emploi du temps est construit en relation avec les droits à RTT ». Cette inclination n’est d’ailleurs pas propre à la France : au cours d’un entretien d’une délégation de la commission d’enquête avec M. Johannes Danckert, directeur de l’hôpital Vivantes Klinikum Am Urban à Berlin, ce dernier a fait part de l’émergence d’une « nouvelle génération de médecins » érigeant en priorité la capacité à concilier vie familiale et vie professionnelle.
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 Les aspirations liées à l’articulation entre travail et famille ne résulteraient donc pas entièrement du passage aux 35 heures ; elles témoignent d’un mouvement sociétal plus profond, qui s’inscrit dans un horizon historique de long terme de la réduction du temps de travail, d’un temps consacré au travail moins important, non parce que le travail serait déprécié, mais parce que le temps consacré à ses proches prend de la valeur.
 
@@ -3423,7 +3288,6 @@ Les aspirations liées à l’articulation entre travail et famille ne résulter
 La mise en place des 35 heures n’a pas non plus été accueillie de manière homogène entre les femmes et les hommes. L’enquête « RTT et modes de vie » montrait que trois femmes sur quatre ressentaient une amélioration dans leur vie quotidienne suite à la mise en place des 35 heures, avec de fortes différences selon la CSP, les femmes cadres étant beaucoup plus satisfaites que les femmes peu qualifiées. La disparité observée était plus faible pour les hommes interrogés : respectivement 65 % de satisfaits parmi les cadres et professions intermédiaires, et 57 % pour les emplois non-qualifiés.
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 AMÉLIORATION DE LA VIE QUOTIDIENNE SELON LE SEXE ET LA CATÉGORIE
 
@@ -3459,7 +3323,6 @@ Par ailleurs, comme le rappelaient les auteurs d’une étude sur cette question
 Solidarité entre 1998 et 2001.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 En outre, les femmes indiquent aussi fréquemment consacrer le temps gagné à des tâches ménagères qu’elles assument déjà. Lorsqu’elles prennent une journée entière, il s’agit le plus souvent du mercredi afin de s’occuper de leurs enfants. Ainsi, alors que les hommes bénéficient effectivement d’un sentiment de diminution du temps de travail, certaines femmes, et a fortiori celles occupant des emplois peu qualifiés, peuvent avoir un sentiment différent.
 
@@ -3474,7 +3337,6 @@ Certes, on pourrait penser que si les cadres et les professions intermédiaires 
 En conséquence, les cadres et les professions intermédiaires ont pris en moyenne 41 jours de congés en 2010, ce qui correspond à 6,8 semaines de congés, alors que les employés ont pris en moyenne 35 jours de congés soit 5,8 semaines de congés annuels, et les ouvriers 32 jours de congés, soit 5,3 semaines de congés annuels, comme le montre le tableau ci-dessous.
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 <!-- tableau id=p154-t087 pages=154 -->
 - **Titre** : LES CONGÉS DES SALARIÉS EN 2010 SELON LES CATÉGORIES SOCIOPROFESSIONNELLES
@@ -3504,7 +3366,6 @@ Dans un article consacré au bilan que les salariés ont tiré des 35 heures, MM
 (1) Le décompte des semaines se fonde sur les règles en matière de congés payés faisant référence à la notion de jours ouvrables. Sont considérés comme tels tous les jours de la semaine à l’exclusion du dimanche et des jours fériés chômés. Un salarié qui prend une semaine de congé « consomme » donc 6 jours ouvrables, qu’il soit à temps complet ou à temps partiel et quel que soit le nombre de jours habituellement travaillés par semaine. Ainsi, dans l’étude à laquelle il est fait référence, un salarié à temps complet travaillant habituellement 5 jours par semaine et qui prend une journée de congé aura un décompte de 6 x 1,5 = 1,2 jour ouvrable de congés. (2) Patricia Croutte, Georges Hatchuel, « Vacances, week-ends : les incidences des 35 heures », Crédoc, n°161 (février 2003).
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 processus de RTT a conduit à dégrader encore un peu plus leur situation, notamment lorsqu’elles ont subi une modulation de leurs horaires de travail. Par un effet de sélection, les femmes peu qualifiées avec de jeunes enfants étaient donc très peu présentes parmi les salariés occupés, comme une enquête passée en 2003 par la DARES l’a bien mis en évidence. Intitulée « Pourquoi certaines femmes s’arrêtent-elles de travailler à la naissance d’un enfant ? » (1), l’enquête met en évidence que la moitié des femmes s’étant arrêté de travailler à la naissance d’un enfant travaillaient en horaires atypiques, le samedi ou le dimanche et, pour cette raison, n’ont pas pu continuer. On peut donc faire l’hypothèse que les femmes peu qualifiées de l’enquête « RTT et modes de vie », dont pratiquement aucune n’avait de jeunes enfants, avaient réussi à rester dans la population en emploi précisément parce qu’elle n’avait pas de jeunes enfants mais que de ce fait, elles ont sans doute eu à subir plus que d’autres les horaires variables et les modulations.
 
@@ -3519,7 +3380,6 @@ Il convient donc de nuancer les bénéfices sociétaux de la réduction du temps
 (1) Dominique Méda, Marie-Odile Simon, Marie Wierink, « Pourquoi certaines femmes s’arrêtent-elles de travailler à la naissance d’un enfant ? », Premières synthèses, 2003. (2) DARES, op. cit. (janvier 2003).
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 Gaëtan Gorce, qui souhaitait que la société évolue vers une « société de temps choisi », la satisfaction liée à la réduction du temps de travail sur la vie quotidienne en dehors du travail, reste étroitement liée à la faculté de maîtriser son temps.
 
@@ -3538,7 +3398,6 @@ Ainsi, selon les propos de M. Lanouzière, « le temps libéré a été pensé, 
 (1) ANACT, « L’impact de la RTT sur les conditions de travail », 23 juillet 2014.
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 A.  LA DERNIÈRE ENQUÊTE « CONDITIONS DE TRAVAIL », RÉALISÉE EN
 
@@ -3559,7 +3418,6 @@ Lors de sa présentation des effets de la réduction du temps de travail sur les
 Elle a indiqué que le jugement des salariés sur les conditions de travail dépendait fortement du respect ou non de l’accord et notamment du respect de l’obligation de création d’emplois et du calcul du temps de travail à mode de calcul constant dans la loi Aubry I.
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 Pour certains enquêtés, il y a eu intensification du travail : la RTT ne s’est pas traduite par une diminution « proportionnelle » de la charge de travail en termes horaires, quatre salariés sur dix déclarant avoir moins de temps pour effectuer les mêmes tâches ; de même, 22 % des salariés devant respecter des délais ou normes de production strictes ont vu ces délais raccourcis.
 
@@ -3568,7 +3426,6 @@ Il y a eu aussi une exigence accrue de polyvalence, qui a touché près d’un s
 Cette intensification était un phénomène attendu car des gains de productivité horaire étaient généralement nécessaires pour assurer la pérennité de la RTT du point de vue de l’entreprise. Sa perception par les salariés dépend fortement de leur niveau de qualification. Ainsi, l’intensification a été plus fréquemment ressentie par les professions intermédiaires et, surtout, par les cadres.
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 <!-- tableau id=p159-t120 pages=159 -->
 - **Titre** : TRANSFORMATION DES CONDITIONS DE TRAVAIL
@@ -3609,7 +3466,6 @@ simplement plus intense et il épuise les salariés ».
 (1) Elle a également rappelé les résultats de l’enquête Sumer de la DARES qui avait mis en évidence que les salariés ayant vu leur temps de travail réduit avait des horaires plus prévisibles que les autres
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 Cette analyse rejoint celle de M. Yves Struillou qui a indiqué, en se fondant sur des études de la DARES et l’enquête Sumer (1), que l’intensification du rythme de travail est l’un des facteurs les plus flagrants de la dégradation des conditions de travail ressentie par les salariés, le passage aux 35 heures ayant parfois conduit à « concentrer l’activité sur cinq jours dans la semaine, voire moins ».
 
@@ -3632,7 +3488,6 @@ L’accroissement de la polyvalence est d’ailleurs le principal changement rel
 (1) Enquête copilotée par la DARES et la Direction générale du travail visant à décrire les contraintes organisationnelles, les expositions professionnelles de type physique, biologique ou chimique auxquelles sont soumises les salariés.
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 <!-- tableau id=p161-t098 pages=161 -->
 - **Titre** : LES CHANGEMENTS ORGANISATIONNELS LIÉS À LA RTT DÉCLARÉS PAR LES SALARIÉS
@@ -3665,7 +3520,6 @@ Par conséquent, la réforme a conduit à faire « la chasse au temps non produc
 Mécaniquement, cette gestion stricte du temps de travail a pu susciter un sentiment de dégradation des conditions de travail : au sein du groupe Éram, « il en est résulté des crispations et l’équilibre du temps social, du temps de partage et de cohésion en a pâti et avec lui les relations au sein des équipes de travail ».
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 Cette constatation a été partagée par plusieurs des personnes auditionnées par la commission d’enquête.
 
@@ -3690,7 +3544,6 @@ Selon l’étude de l’ANACT précitée, publiée en juillet 2014, le développ
 (1) Jennifer Bue, Sylvie Hamon-Cholet, Isabelle Puech (DARES), « Organisation du travail : comment les salariés vivent le changement », Premières synthèses, n°24.1, 06/2003.
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 L’évolution de la société y contribue également, ainsi que le soulignait Mme Saviane à propos des nouvelles contraintes externes se répercutant sur l’activité des salariés du groupe Éram : « il se trouve aussi que la société française a changé au cours de ces treize années et que, sous la pression de la clientèle, les plages d’ouverture de nos magasins se sont allongées, ce qui nous a contraints à « bricoler » pour disposer des ressources humaines nécessaires ».
 
@@ -3709,7 +3562,6 @@ Selon M. Yves Barou, ces difficultés résultent d’une organisation du travail
 M. Sébastien Rouchon, membre du CJD de Paris en tant que dirigeant de l’entreprise « Rouchon Paris », une entreprise familiale qui emploie en 2014 vingt-cinq collaborateurs, a fait part de sa propre expérience à l’égard de la réduction du temps de travail, même s’il n’était pas encore dirigeant l’entreprise : « C’est ma mère, qui dirigeait l’entreprise à l’époque, qui a réalisé de façon très volontariste le passage aux 35 heures, y voyant une avancée sociale pour l’ensemble de nos collaborateurs ». Il a ensuite expliqué que « comme pour beaucoup de TPE, le passage aux 35 heures a été tout à fait atypique. Il y avait alors huit collaborateurs exerçant tous, à une exception près, des fonctions différentes : une directrice, une commerciale, deux régisseurs, une comptable, un cuisinier, une hôtesse d’accueil et une femme de ménage. Impossible d’envisager, dans ce cas de figure, des créations de postes en contrepartie de la réduction du temps de travail ».
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 Cette nouvelle organisation du travail a entraîné, pour la plupart des salariés de l’entreprise, une intensification des conditions de travail : « certains ont donc dû apprendre à faire autant en moins de temps. Il a fallu se réorganiser et réaliser des gains de productivité ». Au final, selon M. Sébastien Rouchon, le passage aux 35 heures pour ses collaborateurs « aura été une source de stress supplémentaire, qui se conjuguait avec l’arrivée de l’ère numérique et l’accélération fulgurante du rythme des échanges d’informations et du rythme de l’activité ».
 
@@ -3726,7 +3578,6 @@ Selon M. Franck von Lennep, ce sentiment de dégradation des conditions de trava
 Certes, d’autres facteurs que la réduction du temps de travail ont contribué, pour l’hôpital public, à l’intensification des conditions de travail. Il reste que les 35 heures demeurent un facteur de crispation majeur à l’hôpital, parce qu’elles ont marqué pour certains le point de départ de l’intensification des conditions de travail. Ainsi, selon le président de la Fédération hospitalière de France (FHF), M. Frédéric Valletoux : « la réduction du temps de travail a mis les organisations sous tension » ; « le nombre de jours travaillés ayant diminué et l’ensemble des postes n’étant pas pourvus, les agents peuvent être rappelés pendant leurs congés, changent de planning régulièrement, réalisent des heures supplémentaires non régulées par des adaptations des organisations de soins ».
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 \3.  L’importance du contexte dans lequel s’est opérée la RTT
 
@@ -3749,7 +3600,6 @@ En effet, les ouvriers sont généralement soumis à des contraintes horaires fo
 L’étude montre également que les ouvriers travaillent plus souvent au sein d’entreprises ayant conclu des accords défensifs, entraînant de profonds bouleversements organisationnels pour ces salariés : accroissement de la polyvalence (pour 54 % d’entre eux), changements de procédures, ou encore prise en charge de nouvelles tâches.
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 Comme l’a mis en évidence une exploitation de l’enquête « RTT et Modes de vie » réalisée par M. Marc-Antoine Estrade et Mme Valérie Ulrich (1), la dégradation des conditions de travail est particulièrement liée à la mise en œuvre de la modulation. Or, celle-ci « s’applique ainsi aux salariés dont les horaires étaient déjà imprévisibles, alors que la réduction sous la forme d’une demi-journée par semaine ou d’une journée tous les quinze jours concerne surtout des salariés dont l’organisation du temps de travail était déjà régulière (…) La classe des « modulés » est au contraire caractérisée par les femmes faiblement qualifiées, ouvrières de l’agro-alimentaire, de l’industrie des biens de consommation, ou employées non qualifiées du commerce. Ainsi, plus de la moitié des femmes occupant un emploi non qualifié appartient à cette classe. Les ouvriers de la construction y sont aussi nombreux ».
 
@@ -3766,7 +3616,6 @@ M. François Nogué, directeur général délégué « Ressources humaines » de
 Travail et emploi, 2002
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 Le dispositif du forfait annuel en jours, instauré par la loi Aubry II du 19 janvier 2000 et modifié par la loi du 20 août 2008 (1), est certainement en grande partie à l’origine du rapport ambigu que les cadres entretiennent à l’égard des 35 heures.
 
@@ -3785,7 +3634,6 @@ Malgré l’intensification des conditions de travail, l’attitude des salarié
 (1) Ce forfait ne s’applique pas aux cadres dirigeants, qui ne sont pas soumis à la réglementation relative au temps de travail.
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 B.  IL CONVIENT MAINTENANT DE REPENSER LES MODALITÉS DE
 
@@ -3806,7 +3654,6 @@ M. Yves Struillou a pour sa part évoqué au cours de son audition le défi de l
 Il conviendrait ainsi d’envisager la question du temps de travail sous l’angle de l’amélioration des conditions de travail, comme le suggérait M. Franck von Lennep : « les salariés ne nous disent pas spontanément vouloir travailler moins ou plus longtemps », en revanche, « ils demandent à travailler mieux et autrement, et souhaitent que la concertation se développe ».
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 \2.  Encourager et approfondir les négociations relatives aux conditions de travail
 
@@ -3833,7 +3680,6 @@ Pourquoi reparler du temps de travail ?
 (1) « Et si on reparlait (autrement) du temps de travail ? », Note de réflexion, M. Michel Pépin, janvier 2014.
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 - Parce que l’organisation du travail et du temps doit être réappropriée par les partenaires sociaux comme sujet fondamental du dialogue social.
 
@@ -3860,7 +3706,6 @@ En effet, signe de la nouvelle transversalité accordée à la question du temps
 L’ANI affirme ainsi que la performance d’une entreprise repose à la fois sur des relations collectives constructives et sur une réelle attention portée aux salariés et à la qualité de leurs conditions de travail. En conséquence, la compétitivité des entreprises passe notamment par leur capacité à améliorer la qualité de vie au travail, en agissant sur : l’information partagée au sein de l’entreprise, les relations de travail, les relations sociales – construites sur un dialogue social actif, – les modalités de mise en œuvre de l’organisation du travail, le contenu du travail, l’environnement physique, la réalisation et le développement personnel, la possibilité de concilier vie professionnelle et vie personnelle et enfin, le respect de l’égalité professionnelle.
 
 <!-- p. 171 -->
-<!-- entete-page: — 171 — -->
 
 À titre expérimental, l’ANI prévoit que les partenaires sociaux examinent, au niveau de l’entreprise ou de la branche, la possibilité de mettre en place une négociation unique sur la qualité de vie au travail, qui pourra regrouper toutes celles qui, prises parmi les différentes négociations obligatoires, relèvent de la démarche de qualité de vie au travail, sans remettre en cause le contenu des obligations concernées.
 
@@ -3879,7 +3724,6 @@ Les personnes auditionnées apparaissent, à ce sujet, très divisées : une par
 Ainsi, d’après M. Franck Mikula, secrétaire national à l’emploi et à la formation de la CFE-CGC, en raison de la grande complexité des règles relatives au temps de travail, « les acteurs de l’entreprise ne sont pas en mesure d’en appréhender l’ensemble de manière exhaustive et efficace ». Il propose donc que
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 « sur les sujets que le législateur n’aura pas tranchés, la branche puisse de nouveau imposer certaines dispositions, notamment en matière de santé, de rémunération et de conciliation des temps de vie ».
 
@@ -3896,7 +3740,6 @@ Ainsi, M. Guillaume Duval, rédacteur en chef de la revue Alternatives économiq
 De même, M. Pierre Ferracci, président du groupe Alpha, a rappelé « qu’ils s’élaborent à l’échelle nationale, de la branche ou de l’entreprise, les bons accords se nouent avec des forces équilibrées. Vous ne pouvez évacuer d’un trait de plume la situation française : le mouvement syndical est faible, surtout dans les petites entreprises, et les rapports de force sont déséquilibrés. Si vous laissez à chaque entreprise le soin de définir toutes ses normes de temps de travail, en mettant simplement quelques garde-fous, nous allons observer des situations extrêmement dégradées, marquées par une très forte intensification du travail ».
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 Certains intervenants ont, par ailleurs, mis en avant une autre option : celle du dialogue social territorial. M. Hervé Garnier a, par exemple, indiqué que la porosité actuelle des frontières entre le temps de travail, le temps social et le temps familial, justifie « que le dialogue social territorial s’empare de la question », car « certains enjeux territoriaux (…) ont des répercussions sur la qualité du travail et constituent des sujets qui concernent l’ensemble de la cité », tel que le temps de transport.
 
@@ -3913,7 +3756,6 @@ La relance du dialogue social suppose, en second lieu, une amélioration de la p
 De manière surprenante, le concept de « flexibilité » du temps de travail n’apparaît pas rédhibitoire pour la plupart des salariés. Sous réserve de deux conditions : cette flexibilité doit s’accompagner d’un cadre juridique afin d’éviter les dérives; elle doit également s’accompagner de contreparties pour le salarié.
 
 <!-- p. 174 -->
-<!-- entete-page: — 174 — -->
 
 Comme l’a indiqué M. Hervé Lanouzière, directeur de l’ANACT, lors de son audition : « les salariés ne sont pas réfractaires à la flexibilité, ils ne rechignent pas à faire beaucoup d’heures s’ils bénéficient de contreparties, mais l’important pour eux – comme pour les employeurs – est d’avoir un cadre sécurisé ». Il a ajouté que « les gens sont prêts à accepter les souplesses et les contraintes de l’entreprise si les règles sont fixées à l’avance. L’employeur et le salarié doivent savoir ce qu’ils ont le droit de faire ».
 
@@ -3932,7 +3774,6 @@ Les compensations offertes aux salariés ou le cadre juridique étant parfois co
 Le président de la FHF, M. Frédéric Valletoux, a rappelé au cours de son audition les paramètres de ce débat : « l’on voit se développer aujourd’hui des modalités horaires allant d’organisations du travail en sept heures à des cycles de douze heures. La mise en place de l’horaire dérogatoire de douze heures doit obéir à un formalisme strict, mais permet le cas échéant de répondre à des organisations de soins spécifiques – réanimation, urgences, activités chirurgicales, etc. Depuis quelques années, plusieurs établissements sont enclins à étudier cette possibilité organisationnelle pour un plus grand nombre d’activités, y compris dans le secteur médico-social ».
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 Parce qu’elle permet de disposer de davantage de jours de repos, la demande est souvent émise « par les soignants eux-mêmes » selon M. Frédéric Valletoux. Pour ceux qui souhaitent en bénéficier, la journée de douze heures contribue ainsi à un meilleur équilibre entre vie professionnelle et vie privée, en permettant de condenser le temps de travail sur trois journées dans la semaine.
 
@@ -3951,7 +3792,6 @@ Selon M. Franck Morel, ancien directeur adjoint de cabinet de M. Xavier Bertrand
 La difficulté de trouver un équilibre entre flexibilité et protection des cadres au forfait a suscité un contentieux abondant. En effet, deux organisations représentatives des salariés, le CFE-CGC et la CGT, considérant que le dispositif du forfait en jours ne garantissait pas une durée de travail raisonnable, ont présenté des recours devant le comité européen des droits sociaux (CEDS). Le CEDS a fait droit à ces recours à trois reprises en 2001, 2004 et 2010, en considérant que le forfait jours était contraire à la Charte sociale européenne, dont le premier paragraphe de l’article 2 dispose que le travail journalier et hebdomadaire doit respecter une durée « raisonnable ».
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 Lors de son audition, M. Yves Struillou, a rappelé que, dans un arrêt de principe du 29 juin 2011, la Cour de cassation n’avait pas censuré en tant que tel le dispositif du forfait jours. Toutefois, la Haute Cour a rappelé à cette occasion qu’en vertu du premier paragraphe de l’article 17 de la directive 2003/88/CE du Parlement européen et du Conseil, les États membres de l’Union européenne ne pouvaient déroger aux dispositions relatives à la durée du travail que « dans le respect des principes généraux de la protection, de la sécurité et de la santé des travailleurs ». La Cour a donc posé le principe que toute convention de forfait en jours devait être prévue par un accord collectif dont les stipulations assurent la garantie du respect des durées maximales de travail ainsi que des repos journaliers et hebdomadaires.
 
@@ -3970,7 +3810,6 @@ Mme Isabelle Saviane a parfaitement posé le problème au cours de son audition 
 (1) Semaine sociale Lamy, 4 juillet 2011 entre bureau et domicile. Alors qu’on cherchait à favoriser un meilleur équilibre entre vie privée et vie professionnelle, on a en définitive, pour certains, abouti au contraire et transféré partiellement le bureau à la maison. De ce fait, le contrôle du temps de travail qui nous a été demandé en 2001 devient hors de portée ».
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 En l’absence de cadre juridique définissant précisément les règles relatives à l’utilisation des outils informatiques, les réponses apportées par les employeurs relèvent le plus souvent du cas par cas.
 
@@ -3985,7 +3824,6 @@ Mais laisser à l’entreprise le soin de traiter de ces questions, qui parfois 
 Aussi, dans certains secteurs d’activité, la question de la déconnexion a été traitée au niveau de la convention collective. La Direction générale du travail a ainsi évoqué deux accords sur les forfaits jours en date du 11 décembre 2012, conclus dans la branche des employés, techniciens et agents de maîtrise des travaux publics et dans celle des cadres du bâtiment, qui rappellent l’obligation d’assurer le droit au respect du temps de repos et de la vie privée, en faisant un usage limité des moyens de communication technologiques. Dans le même ordre d’idées, l’avenant du 31 janvier 2014 portant révision de la convention collective de la bijouterie, joaillerie et orfèvrerie prévoit que les « titulaires de conventions de forfait en jours et leurs employeurs veilleront à ne pas utiliser ou faire utiliser les moyens de communication informatique à leur disposition pendant les temps impératifs de repos ».
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 # CONCLUSION
 
@@ -4006,7 +3844,6 @@ Les représentants des entreprises qui ont été entendus par la Commission n’
 Cette politique volontariste et efficace a permis aux salariés français qui en ont bénéficié de connaître des temps de travail comparables à ceux des pays les plus avancés, rejoignant, par la loi, mais aussi par la négociation collective suscitée par la loi et qui reste d’une ampleur sans précédent dans notre pays, une tendance mondiale à la baisse du temps de travail observée dans les pays industrialisés depuis le XIXe siècle.
 
 <!-- p. 180 -->
-<!-- entete-page: — 180 — -->
 
 Cette politique n’a pas eu le soutien des organisations d’employeurs même si nombre de directions d’entreprises ont profité de la première loi Aubry pour négocier spontanément une nouvelle organisation du travail. Cette politique est encore accusée, par ses plus anciens détracteurs, d’être la cause de tous les maux qui accablent l’économie française depuis 2001. Le présent rapport fait justice de ces accusations, comme l’avait déjà fait un document d’approche de la compétitivité française, signé conjointement en juin 2011 par des syndicats d’employeurs et de salariés.
 
@@ -4025,7 +3862,6 @@ Ensuite, les salariés les moins qualifiés ont pu souffrir du développement de
 S’agissant des cadres, le jugement exprimé à l’égard des 35 heures est plus ambivalente : s’ils ont en général apprécié la plus grande liberté de gestion de leur temps, au travail comme dans leur vie privée, l’exigence de disponibilité permanente qui a résulté, pour certains, de la mise en place du forfait-jours neutralise en grande partie les bénéfices de la réduction du temps de travail.
 
 <!-- p. 181 -->
-<!-- entete-page: — 181 — -->
 
 Certains secteurs ont enfin connu des difficultés spécifiques : c’est singulièrement le cas de l’hôpital, comme l’a souligné M. Lionel Jospin, notamment en raison de recrutements trop tardifs. Toutefois les difficultés d’organisation existaient auparavant et les lois qui se sont succédé ont ensuite ajouté une part non négligeable de complexité.
 
@@ -4048,7 +3884,6 @@ Le contexte économique mondial et national que nous connaissons aujourd’hui d
 Entre 1998 et 2002 le taux de croissance annuel en France a été supérieur de près d’un demi-point en moyenne à celui de la zone euro, comme en atteste le graphique ci-dessous, tiré de la lettre Diagnostic Prévisions et Analyses Économiques n° 22, publiée par le ministère de l’économie en décembre 2003.
 
 <!-- p. 182 -->
-<!-- entete-page: — 182 — -->
 
 On peut donc légitimement faire l'hypothèse que les 35 heures y ont participé, en améliorant le climat de confiance au sein de la société française. En effet, du côté des ménages, la diminution du chômage, liée en partie à la RTT – et en particulier la baisse du chômage des jeunes, due notamment à la création de 300 000 emplois jeunes – a eu un effet bénéfique sur le moral général, qui s'est accompagné d'une consommation soutenue, notamment de biens d'investissement.
 
@@ -4059,7 +3894,6 @@ Pour espérer réduire sensiblement le chômage en misant sur la seule croissanc
 Au-delà d’une réduction légale donc globale du temps de travail, la commission s’est intéressée aux possibilités de réduire le temps de travail pour s’adapter à une conjoncture économique particulière, notamment à partir de l’exemple allemand.
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 Le dispositif de chômage partiel appelé Kurzarbeit, qui constitue une forme de réduction subie mais négociée du temps de travail, a largement contribué à la sauvegarde des emplois outre-Rhin, notamment dans le secteur industriel. Ainsi, malgré la crise et le recul du PIB allemand de 5,1 % en 2009 contre 2,7 % en France, l’Allemagne a conservé ses emplois quand la France en a perdu 280 000. Au plus fort de la crise, 1,5 million de salariés allemands ont bénéficié du dispositif de chômage partiel pour un coût de 6 milliards d’euros pour l’État fédéral – contre 275 000 en France pour un coût de 600 millions.
 
@@ -4074,7 +3908,6 @@ Le calcul du temps travaillé sur une base essentiellement hebdomadaire, sur leq
 Sachant que les métiers des décennies à venir nécessiteront de plus en plus souvent que les salariés se réorientent et se forment plusieurs fois au cours de leur carrière, il semble important de ménager à chacun du temps pour y parvenir. Il y a là un enjeu d’épanouissement personnel pour les salariés, mais aussi de compétitivité pour notre économie nationale. Pour ce faire, il serait intéressant de commencer par élargir les dispositifs existants et d'offrir un cadre sécurisé aux salariés qui le mettent en œuvre : droit au retour après congés ou formation, maintien des droits à l'indemnisation du chômage, etc.
 
 <!-- p. 184 -->
-<!-- entete-page: — 184 — -->
 
 # d. Clarifier les rôles respectifs de la loi et de la négociation dans la
 
@@ -4097,7 +3930,6 @@ Dans tous les cas, quel que soit le niveau de développement de la négociation 
 (1) Voir la partie du rapport intitulée « L’effet dynamique de la mise en place ces 35 heures sur la négociation collective ». (2) Voir la partie du rapport intitulée « La nécessité d’encourager et approfondir les négociations relatives aux conditions de travail ».
 
 <!-- p. 185 -->
-<!-- entete-page: — 185 — -->
 
 modifier des dispositions législatives relatives au droit du travail par un accord collectif, mais uniquement pour les améliorer
 
@@ -4124,7 +3956,6 @@ Enfin, des efforts restent à faire pour assurer une bonne articulation entre la
 Il subsiste en effet des inégalités majeures entre les deux sexes dans la sphère professionnelle. La réduction du temps de travail a sans doute contribué à les réduire : si le temps récupéré n’a pas été employé de la même manière par les femmes et les hommes, le passage aux 35 heures a permis aux parents, notamment à ceux de jeunes enfants, de dégager davantage de temps à leur consacrer. Et elle a encouragé un meilleur partage des responsabilités familiales en donnant aux pères le temps de s’impliquer davantage dans l’éducation des enfants et dans la vie familiale.
 
 <!-- p. 186 -->
-<!-- entete-page: — 186 — -->
 
 Or l’investissement des pères dans la vie familiale est un point de passage obligé pour l’égalité professionnelle : une grande partie de leur « avantage concurrentiel » par rapport aux femmes, sur le marché du travail, tient à leur plus grande disponibilité pour l’entreprise. Il en va de même pour l’administration. Une enquête réalisée à la demande de la Direction générale de l’administration et e la fonction publique (DGAFP) et le Centre d’études de l’emploi (CEE) montre que l’investissement des hommes dans le travail est permis par le sacrifice de leur vie professionnelle, consenti par les femmes pour s’occuper du foyer. De manière plus générale on peut faire l’hypothèse que le travail à temps plein des hommes (93 % des hommes occupés travaillent à temps plein) n’est possible que grâce au temps partiel des femmes.
 
@@ -4141,7 +3972,6 @@ La réduction du temps de travail constitue donc une réponse pertinente car ell
 *     *
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->
 
 Au terme de son enquête sur l’impact sociétal, social, économique et financier de la réduction progressive du temps de travail, votre rapporteure souhaite insister sur le sens à donner à la dimension progressive de cette politique.
 
@@ -4156,12 +3986,10 @@ Pour le reste, il revient aujourd’hui au législateur, aux partenaires sociaux
 On peut trouver intéressant qu’un nombre non négligeable de chercheurs continuent à penser qu'une nouvelle étape de réduction du temps de travail, couplée à un effort intense de formation, est la seule manière de résorber au plus vite le très grand nombre de chômeurs  – et notamment de chômeurs de longue durée, qui ne peuvent pas être laissés sur le bas-côté. Certains, à l'instar de Juliette Schor (La véritable richesse, Éditions Léopold Charles Meyer, 2013), aux États-Unis, ou de Dominique Méda en France (Réduire le temps de travail reste la solution, Projet, octobre décembre 2013, n° 336-337)considèrent que la réduction de la norme de travail à temps complet est l'un des principaux moyens de rendre effective l'égalité professionnelle entre hommes et femmes, en promouvant la prise en charge, par les hommes, d'une plus grande partie des activités familiales et domestiques. Ce raccourcissement de la norme de travail à temps complet constituerait un mode de partage apaisé du travail, s'opposant au partage sauvage actuel. Il se traduirait pour certains par une réduction du temps de travail et pour d'autres par une augmentation (les travailleurs(ses) à temps partiel très court).
 
 <!-- p. 188 -->
-<!-- entete-page: — 188 — -->
 
 À l'instar de l'économiste Jean Gadrey, ces chercheuses inscrivent leur raisonnement dans une réflexion globale sur la nécessité d'engager nos sociétés dans la reconversion écologique qu'exige la prise en compte des engagements de diminution des émissions de gaz à effet de serre. Au moyen d'une production plus propre, exigeant davantage de travail, ces auteurs imaginent une configuration où ce plus grand volume de travail serait réparti sur l'ensemble de la population active. Le défi consisterait, dès lors, à associer à cette vaste redistribution du travail sa « désintensification », de façon à permettre à chacun d'accéder à un emploi décent. Une telle perspective exige des politiques publiques audacieuses, servies par une information objective et de qualité, – et c’est à quoi le rapport présent souhaiterait avoir contribué.
 
 <!-- p. 189 -->
-<!-- entete-page: — 189 — -->
 
 # TRAVAUX EN COMMISSION
 
@@ -4186,7 +4014,6 @@ Mme Barbara Romagnan, rapporteure. Je voudrais d’abord vous faire part de l’
 Cette commission d’enquête a été créée à l’initiative de l’UDI et adoptée à l’unanimité des groupes. Elle s’est tenue dans un esprit constructif, avec la volonté de dégager des données objectives mais aussi la conscience que des divergences pouvaient s’exprimer compte tenu de nos positions respectives sur l’échiquier politique. Le temps nous a manqué. Un mois de plus aurait sans doute été nécessaire pour que nous puissions avoir davantage d’échanges sur le rapport.
 
 <!-- p. 190 -->
-<!-- entete-page: — 190 — -->
 
 Le choix des visites que nous avons effectuées s’est porté sur un hôpital, car la question de l’hôpital avait été identifiée comme requérant une attention particulière, et sur un pays voisin, car il est parfois utile d’avoir un regard vers l’extérieur. Nous avons retenu l’Allemagne pour sa proximité géographique, mais aussi parce que c’est un pays auquel nous nous comparons très souvent. C’est aussi le premier à avoir mis en place une forme de réduction du temps de travail (RTT).
 
@@ -4203,7 +4030,6 @@ Lorsque l’on parle de réduction du temps de travail, il faut toujours indique
 La question de la part du temps partiel est aussi très importante. En France, 18 % de salariés travaillent à temps partiel, ce qui est bien au-dessous de la moyenne européenne, laquelle se situe aux alentours de 26 %. Le temps partiel est, par ailleurs, inégalement réparti entre les hommes et les femmes. En France, 6 à 7 % des hommes travaillent à temps partiel, contre une femme sur trois. Autre spécificité française, la durée hebdomadaire du temps partiel est plus élevée que dans les autres pays d’Europe, soit en moyenne 23 à 24 heures.
 
 <!-- p. 191 -->
-<!-- entete-page: — 191 — -->
 
 À l’exception notable de la loi Robien en 1996, la mise en place, en France, de la réduction du temps de travail sans baisse des salaires  a été surtout le fait de majorités de gauche. Les lois Aubry ont accompagné la réduction du temps de travail avec une compensation financière par l’État. Le passage à 1 600 heures s’est fait en deux lois, la première incitant les partenaires sociaux à négocier, la seconde fixant plus précisément les modalités de la RTT. La fonction publique a fait l’objet d’efforts spécifiques. La politique de réduction du temps de travail a été interrompue à partir de 2002, au profit d’une incitation à recourir aux heures supplémentaires.
 
@@ -4218,7 +4044,6 @@ S’agissant du coût du travail, nombre d’entre nous étaient d’accord pour
 L’augmentation du coût du travail dont est accusée la RTT n’est absolument pas vérifiée. Elle a été évitée notamment à cause du gel relatif des salaires pendant dix-huit mois en moyenne et par l’annualisation et la réorganisation du travail rendues possibles, l’annualisation permettant de limiter fortement le recours aux heures supplémentaires. Des réorganisations ont pu être utilement opérées, notamment dans l’industrie, où le matériel a pu être davantage utilisé sans avoir à investir un euro supplémentaire. Le taux d’utilisation des machines, en moyenne de 50 heures par semaine, est passé à 55 heures, soit une augmentation de 10 %.
 
 <!-- p. 192 -->
-<!-- entete-page: — 192 — -->
 
 La perte de compétitivité est un des arguments principaux des opposants aux 35 heures, qui s’appuient sur la dégradation du solde extérieur de la France, constatée à partir de 2003. Cette critique repose avant tout sur une simple concomitance qui ne suffit pas à expliquer les causes de cette dégradation, car la compétitivité ne repose pas exclusivement sur le coût. La compétitivité de l’Allemagne, pendant très longtemps, ne reposait pas d’abord sur le coût, mais sur la qualité puisque ses produits étaient chers. On peut aussi estimer que c’est au moment où les 35 heures ont été détricotées que notre solde extérieur s’est dégradé.
 
@@ -4231,7 +4056,6 @@ Les comptes des entreprises n’ont pas été dégradés. Les taux de marge sont
 Les gains de productivité n’ont en revanche pas pu compenser la forte appréciation de l’euro à partir de 2002. L’économie italienne, qui n’a pas mis en place de réduction du temps de travail, a subi la même évolution. Un euro valait 0,9 dollar en 2000, contre 1,6 dollar en 2008, induisant un énorme choc de compétitivité dont ont pâti tous les pays européens, sauf l’Allemagne. Cela étant, c’est l’Allemagne qui est l’exception, pas la France à cause des 35 heures. Cette exception peut s’expliquer par le fait que l’Allemagne a abaissé son coût du travail avec les lois Hartz dès 2004, ce qui lui a donné un avantage comparatif par rapport aux autres pays.
 
 <!-- p. 193 -->
-<!-- entete-page: — 193 — -->
 
 On peut néanmoins s’interroger sur la responsabilité des autres pays. Si tous les pays avaient procédé ainsi, l’avantage comparatif de l’Allemagne aurait été moindre mais c'est une lourde responsabilité, car ce sont des pays où le PIB par habitant est beaucoup plus faible, et les conséquences sociales auraient pu être graves. En outre, depuis la guerre, l’Allemagne a été habituée à réévaluer le mark, donc à être compétitive sur d’autres aspects que le coût, même si, en l’occurrence, elle a cumulé les deux formes d’effort de compétitivité, coûts et hors coûts.
 
@@ -4246,7 +4070,6 @@ Dans la fonction publique territoriale, la réduction du temps de travail a ét�
 Dans la fonction publique d’État, 4 643 postes ont été créés, pour un coût de 600 millions d’euros.
 
 <!-- p. 194 -->
-<!-- entete-page: — 194 — -->
 
 Quant aux entreprises publiques, nombre d’entre elles pratiquaient déjà les 35 heures. Elles se sont adaptées aux lois Aubry, avec un coût limité. Nous avons entendu la SNCF sur cette question. Elles ont pu faire des économies grâce à la modération salariale et au non-paiement d’heures supplémentaires grâce à l’annualisation. Sur ce dernier point, toutefois, nous n’avons pas pu obtenir de chiffres précis.
 
@@ -4261,7 +4084,6 @@ On peut constater d’abord un sentiment général d’amélioration, sans remis
 Il ressort des enquêtes menées sur la qualité de vie hors travail que 60 % des gens considèrent que la réduction du temps de travail a globalement amélioré leurs conditions de vie. Pour 13 % d’entre eux, cependant, elle a entraîné une dégradation. Il s’agit en l’occurrence de personnes dont le temps de travail a été réduit dans le cadre d’accords Robien défensifs visant à limiter les licenciements.
 
 <!-- p. 195 -->
-<!-- entete-page: — 195 — -->
 
 Globalement, les femmes sont plus satisfaites que les hommes, surtout les femmes cadres et les professions intermédiaires. La différence n’est pas tant entre les hommes et les femmes ou les cadres et les personnes peu qualifiées – la satisfaction est globalement importante et au-delà de 50 % pour tous. C’est surtout pour les femmes peu qualifiées sans enfant que la dégradation a été importante, celles qui ont eu des enfants ayant arrêté de travailler parce que leur travail n’était pas compatible avec le fait d’élever des enfants. On constate, en effet, que 28 % des femmes ayant un enfant sont passées à temps partiel et que cette proportion augmente pour atteindre près de 45 % pour les femmes ayant trois enfants.
 
@@ -4278,7 +4100,6 @@ Les jeunes générations se montrent beaucoup plus sensibles à l’incidence de
 Les salariés qui avaient des enfants de moins de douze ans attendaient beaucoup des 35 heures. Leurs attentes ont été satisfaites puisque cette mesure leur a permis de consacrer davantage de temps à leur famille.
 
 <!-- p. 196 -->
-<!-- entete-page: — 196 — -->
 
 Ceux qui ont pu bénéficier des forfaits jours ont un jugement ambivalent sur les 35 heures. S’ils sont contents d’être davantage maîtres de leur temps, ils doivent faire preuve, en retour, d’une disponibilité quasi-permanente. Certes, cette disponibilité n’est pas liée exclusivement aux 35 heures, car notre société a connu de nombreuses évolutions, notamment avec le développement des nouvelles technologies. Pouvoir travailler chez soi a des avantages, notamment pour ceux qui veulent s’occuper de leurs enfants – les femmes le plus souvent. Cela leur permet de partir plus tôt de leur travail pour aller chercher les enfants à l’école et de se remettre au travail plus tard, à la maison, lorsqu’ils dorment. Mais cela veut dire aussi que l’on est joignable tout le temps et que l’on peut travailler en permanence. L’autre inconvénient, c’est la relative destruction des collectifs de travail et la perte des avantages qu’ils comportent en termes de sociabilité et de mobilisation des salariés. Mais, je le répète, cela n’est pas dû exclusivement à la mise en place des 35 heures.
 
@@ -4291,7 +4112,6 @@ Compte tenu du bilan que l’on peut en dresser, je ne vois aucune raison pour n
 La réduction du temps de travail a contribué à protéger l’emploi existant de deux façons : d’une part, la flexibilité qui l’a accompagnée a permis plus de souplesse dans la gestion de l’emploi ; d’autre part, on a constaté une limitation du recours au temps partiel, contrairement à ce qui s’est passé dans les autres pays. En France, les personnes à temps partiel se sont vu proposer de passer à temps plein, et les nouveaux recrutements étaient faits le plus souvent à temps plein. On a donc assisté à un infléchissement de la part du temps partiel dans les emplois globaux.
 
 <!-- p. 197 -->
-<!-- entete-page: — 197 — -->
 
 Il faut clarifier les rôles respectifs de la loi et de la négociation dans la définition des normes sociales. Nous étions tous d’accord pour dire qu’il fallait respecter un ordre public social défini par la loi. Par contre, nous étions en désaccord sur la place de la négociation de branche par rapport à la négociation d’entreprise.
 
@@ -4306,7 +4126,6 @@ Ce rapport est une sorte de petit livre rouge élevant les 35 heures en idéolog
 Il commence par ouvrir la polémique sur les créations d’emplois. Chacun sait que c’est la croissance dont a bénéficié la France dans les années 1997 à 2002 qui a été le facteur des créations d’emplois, pas les emplois aidés que vous saluez à plusieurs reprises dans votre rapport – vous avouez même que ce sont les 300 000 emplois-jeunes qui ont contribué à la baisse du chômage. C’est bien la croissance, l’activité, l’initiative d’entreprendre, de créer pour donner du travail, pour créer des richesses et les partager qui crée de l’emploi !
 
 <!-- p. 198 -->
-<!-- entete-page: — 198 — -->
 
 Il importe de revenir sur des éléments que ce rapport considère comme accessoires ou négligeables, telle la désorganisation du travail que chacun reconnaît et qui atteint son maximum à l’hôpital. M. Jospin lui-même l’a reconnu devant la Commission. L’hôpital français est dans une crise dont il ne se sort pas ; l’évolution de ses coûts n’est pas maîtrisée et posera de très graves problèmes, en grande partie en raison des 35 heures et de l’absence de réforme structurelle.
 
@@ -4319,7 +4138,6 @@ Les conditions de travail des cadres ont été évoquées assez rapidement. Pour
 Enfin, il y a dans ce rapport une confusion absolue, une faute d’analyse profonde. Les lois Robien, sur lesquelles Mme Aubry s’est appuyée, étaient destinées à empêcher que des entreprises licencient et disparaissent. Qu’elles coûtent, c’était normal puisqu’elles permettaient d’éviter que des pans entiers de l’économie ne soient détruits et que des dizaines de milliers de chômeurs supplémentaires ne soient à déplorer. Vous faites l’amalgame avec les lois Aubry qui reposent seulement sur l’idéologie du partage du temps de travail comme moyen de diminuer le chômage. Or avec l’abaissement de l’âge de la retraite de soixante-cinq à soixante ans en 1982, la gauche a démontré que la réduction du temps de travail, au cours de la semaine, de l’année ou de la vie, n’était pas un facteur de réduction du chômage. Au contraire, elle a réduit les capacités, le savoir-faire, la compétitivité nationale, et a eu des conséquences catastrophiques sur la France. Cette confusion entre aménagement du temps de travail par la flexibilité ou la réduction horaire pour éviter qu’une entreprise ne disparaisse – que nombre de pays compétitifs pratiquent – et réduction automatique et systématique du temps de travail est une faute grave, purement idéologique. Au point que la fin du rapport part dans une sorte de délire, avec une invitation à passer aux 32 heures. Or vous-même reconnaissez, madame la rapporteure, que ce n’est pas possible parce que la croissance n’est pas au rendez-vous, admettant du même coup que c’est la croissance qui crée les emplois, et non la réduction du temps de travail.
 
 <!-- p. 199 -->
-<!-- entete-page: — 199 — -->
 
 Plus stupéfiant encore, le dernier paragraphe de votre conclusion nous plonge dans une idéologie tiers-mondiste prônant la décroissance, la diminution de la quantité de travail produite par chacun, la nécessaire régression dans l’usage des technologies et des énergies. Madame la rapporteure, malgré tout le respect que je vous porte, la page 188 de votre rapport résume l’idéologie dangereuse de ce rapport, à l’exact inverse de ce que nous avons entendu au cours des auditions s’agissant des effets catastrophiques des 35 heures sur la compétitivité, l’emploi et la situation économique et sociale de notre pays.
 
@@ -4330,7 +4148,6 @@ Tous les éléments relatifs à la compétitivité et à l’organisation des en
 Quant à qualifier le rapport de « petit livre rouge » et les conclusions de la rapporteure de « délire », c’est une façon par trop excessive d’exprimer son désaccord. Pour ma part, je considère qu’il est assez exhaustif et livre beaucoup de données chiffrées que personne ne peut nier. On peut contester le parti-pris de la conclusion, mais celui qui voudra bien lire sérieusement ce rapport, sans uniquement le survoler ou chercher la diatribe, sera informé. À mon sens, il n’y a pas aujourd’hui, ni du côté du patronat ni du côté des salariés, pas plus que parmi les gens sérieux qui ont travaillé sur ces sujets, une majorité pour dire qu’il faut remettre en cause la réduction du temps de travail mise en place dans notre pays dans les années 2000.
 
 <!-- p. 200 -->
-<!-- entete-page: — 200 — -->
 
 Mme Isabelle Le Callennec. Je tiens à féliciter Mme la rapporteure pour le travail qui a été effectué, même si je suis loin de partager son parti-pris. La Commission d’enquête avait pour objet de mesurer l’impact des 35 heures dans notre pays et de formuler des propositions. Elle a procédé à de nombreuses auditions, et nous avons là un rapport assez complet.
 
@@ -4345,7 +4162,6 @@ Face au défi de la compétitivité, le rapport entend formuler des propositions
 Je m’inquiète du parti-pris de Mme la rapporteure en faveur de la poursuite de la politique de réduction du temps de travail en tirant les leçons du passé. Pour ma part, j’ai plutôt le sentiment qu’il faut travailler davantage pour relever le défi de la compétitivité. Renouer avec la croissance, résorber les déficits passe par la mobilisation des forces de travail à la fois dans le secteur privé et dans le secteur public. Le rapport n’aborde pas suffisamment la réduction du temps de travail dans la fonction publique, qu’elle soit d’État, territoriale ou hospitalière. Cela devrait pouvoir faire l’objet d’un travail entre nous, fourni et abouti, car les Français attendent une harmonisation des temps de travail. Pour ma part, je fais la différence entre les temps de travail à l’hôpital, dans les collectivités territoriales et dans la fonction publique d’État.
 
 <!-- p. 201 -->
-<!-- entete-page: — 201 — -->
 
 Enfin, je crois aux accords d’entreprise, je fais confiance au terrain et au dialogue social au plus près des responsabilités.
 
@@ -4362,7 +4178,6 @@ J’ajoute que les négociations qui ont accompagné le passage aux 35 heures on
 Pour ce qui concerne les effets de la politique de réduction du temps de travail, nous disposons de peu d’informations objectives sur ce qui est advenu après 2002 : toutes les évaluations portent sur les années 1998-2002. La création de 250 000 à 350 000 emplois imputables aux 35 heures s’inscrit dans un contexte de croissance forte, supérieure en France à ce qu’elle était en Europe, et de croissance riche en créations d’emplois – près de 2 millions en cinq ans, ce qui n’est pas rien.
 
 <!-- p. 202 -->
-<!-- entete-page: — 202 — -->
 
 Les 35 heures se sont accompagnées d’une flexibilisation des horaires : on est passé de la norme relativement rigide des 39 heures à la possibilité d’annualiser le temps de travail, de passer au forfait jours pour les cadres – dont je doute, du reste, qu’il se soit in fine traduit, pour ces derniers, par une réduction du temps de travail, au contraire même.
 
@@ -4373,7 +4188,6 @@ L’impact de la réduction du temps de travail dans la fonction publique a ét�
 On compte environ 500 branches professionnelles, en France, dont 200 fonctionnent et 50 organisent une vraie négociation collective active. Nous n’avons pas besoin d’attendre le remodelage des branches que permet la loi relative à la formation professionnelle, à l’emploi et à la démocratie sociale, pour faire avancer la négociation. La question est plutôt de savoir ce que l’on fait des entreprises dépourvues de représentants syndicaux, notamment celles de moins de vingt salariés. De ce point de vue, les partenaires sociaux sont en train de discuter, et j’observe que les lois Aubry sont un bon exemple de ce qu’on peut faire puisqu’avec la notion de salarié mandaté, il a été possible de négocier entreprise par entreprise, y compris dans des entreprises de petite dimension, là où il n’y avait pas de délégués syndicaux, avec des salariés extérieurs dûment mandatés par le syndicat.
 
 <!-- p. 203 -->
-<!-- entete-page: — 203 — -->
 
 Parmi les propositions du projet de rapport, qui recoupent en partie celles de M. Gorges, je retiendrai qu’à terme nous regrouperons probablement le compte personnel de formation, le compte pénibilité, peut-être le compte épargne-temps au sein d’un compte social universel, unique qui puisse porter l’ensemble des droits différés. Ces droits seront-ils gérés depuis l’extérieur et suivront-ils les salariés d’entreprise en entreprise ? Une fongibilité entre ces différents droits est-elle par ailleurs envisageable ?
 
@@ -4388,7 +4202,6 @@ Dans votre conclusion, madame la rapporteure, vous évoquez de façon plutôt su
 Car le vrai débat se situe bien sur le terrain de la compétitivité et dans une perspective internationale. La France travaillant moins que la plupart des autres pays européens, on peut s’interroger. Je suis de ceux qui croient nécessaire d’instaurer une forme de flexibilité dans l’organisation du temps de travail, car les entreprises ont des modes de production différents. Le dialogue social peut constituer une force pour concilier les besoins de l’entreprise et ceux de ses salariés.
 
 <!-- p. 204 -->
-<!-- entete-page: — 204 — -->
 
 Si ce projet de rapport mérite d’être lu, nous n’en partageons pas forcément les conclusions qui ne reflètent pas notre vision de la réduction du temps de travail ni de l’avenir que nous devons préparer dans une période particulièrement difficile.
 
@@ -4403,7 +4216,6 @@ Quant à l’augmentation du coût du travail, il ne faut pas faire l’impasse 
 En tout état de cause, nous n’en sommes pas, dans notre pays, à 35 heures hebdomadaires effectives. Il faut tâcher d’y parvenir : rien de sérieux ne justifie leur remise en cause, même du point de vue des entreprises, car la productivité en
 
 <!-- p. 205 -->
-<!-- entete-page: — 205 — -->
 
 France est parmi les plus élevées d’Europe. Par ailleurs, le chômage massif, et qui augmente, le temps partiel subi, notamment par les femmes, nous préoccupent et doivent nous amener à réfléchir autrement à l’organisation du travail et de notre société.
 
@@ -4418,7 +4230,6 @@ Dans vos conclusions, madame la rapporteure, vous affirmez que le temps d’util
 On montre souvent les échecs des autres pour atténuer la portée des siens propres. Quand j’avais une mauvaise note, enfant, et que je faisais valoir que d’autres en avaient obtenu une moins bonne, mon père me répondait que seuls ceux qui avaient de meilleurs résultats l’intéressaient. Ainsi évoquiez-vous l’Italie. J’ignore si c’est un bon exemple mais ce ne l’est en tout cas pas en matière de constance dans le respect des règles – j’en ai fait à plusieurs reprises l’expérience dans l’exercice de ma profession. Vous avez par ailleurs imputé la réussite de l’Allemagne au mark fort grâce auquel elle a pu baisser le coût du travail. Or si le mark fort favorisait l’Allemagne, pourquoi l’euro fort ne favoriserait-il pas la France ? Certes, on sait très bien que l’euro fort handicape nos exportations. Il convient de préciser surtout que l’Allemagne n’a pas le même code du travail que nous, ni les mêmes normes puisqu’elle transpose les normes européennes a minima alors que la France les transpose à l’excès.
 
 <!-- p. 206 -->
-<!-- entete-page: — 206 — -->
 
 Ensuite, quand nous affirmons que la valeur travail s’est perdue en France, cela ne signifie pas que chacun n’est pas attaché à son travail. Consacrer du temps à sa famille, c’est bien ; mais il faut admettre que les RTT profitent davantage au cadre et à l’agent de maîtrise, qui ont des salaires honorables, qu’à l’ouvrier qui, avec 1 200 euros par mois, aura bien du mal à faire vivre sa famille et ses quatre enfants. Ce n’est d’ailleurs pas un hasard si ce dernier profitera de ses RTT pour faire un petit boulot ici ou là. La réduction du temps de travail, c’est bien, encore faut-il que le salarié soit correctement rémunéré pour qu’il en soit satisfait.
 
@@ -4429,7 +4240,6 @@ Mme Jacqueline Maquet. Je félicite le président pour sa conduite de la Commiss
 En France, la diminution du temps de travail s’est appliquée par le biais de lois successives. Ces évolutions sont malheureusement « irrégulières », selon le projet de rapport, mais elles n’ont pas entraîné de baisse de salaire. Les lois Aubry ont en partie répondu à leur objectif de diminution du chômage, avec la création de 350 000 emplois. Ces lois ont permis à l’économie française de créer plus d’emplois par point de croissance que les économies voisines et plus d’emplois par point de croissance que jamais dans son histoire. De plus, ces lois ont apporté une certaine souplesse dans l’organisation du travail et, par-là, permis d’améliorer la compétitivité. On a pu constater que, durant la période 1998-2002, la France a bénéficié d’un demi-point de croissance de plus que ses voisins, et je pense que les 35 heures y ont participé. Ces lois ont également constitué un incontestable progrès social, grâce auquel les salariés ont pu mieux articuler vie professionnelle et vie familiale. Elles ont, en outre, représenté un grand moment de négociation collective.
 
 <!-- p. 207 -->
-<!-- entete-page: — 207 — -->
 
 Cependant, le projet de rapport, de façon objective, a souligné quelques effets négatifs, notamment sur les entreprises de moins de vingt salariés et pour les cadres. L’annualisation du temps de travail, le forfait jours et la plus grande souplesse qui leur est laissée dans leur organisation ont pu avoir pour corollaire une exigence accrue de disponibilité et contribuer à brouiller la frontière entre vie professionnelle et vie privée.
 
@@ -4446,7 +4256,6 @@ Mme Catherine Coutelle. Je tiens en préambule à remercier la rapporteure et le
 Si les Français portent une appréciation globalement positive sur les effets qu’a eus la réduction du temps de travail sur leurs conditions de vie en dehors du travail, cette appréciation est très hétérogène et varie beaucoup selon les conditions de travail et les conditions de vie des personnes concernées. Cela doit nous inciter à prolonger notre réflexion sur la persistance d’inégalités entre les femmes et les hommes face aux tâches domestiques, même si les pères se sont davantage investis dans l’éducation de leurs enfants. Les enquêtes montrent que les femmes ont profité des 35 heures pour accomplir ces tâches domestiques lorsque le reste de la famille n’était pas à la maison afin d’être plus disponibles pendant le week-end, ce qui, d’une part, rend ce travail domestique invisible et incite, d’autre part, les femmes à opter pour le temps partiel qui leur permet d’effectuer ces tâches ménagères. Dans les années 90, l’explosion du temps partiel a atteint très majoritairement les femmes, qui n’ont pas tiré tous les bénéfices de la réduction du temps de travail.
 
 <!-- p. 208 -->
-<!-- entete-page: — 208 — -->
 
 Les conséquences des 35 heures ont également été perçues très différemment selon la manière dont elles avaient été négociées. Aux termes de la loi Aubry II, les négociations devaient comporter un volet consacré à l’articulation entre vie personnelle et vie professionnelle, qui a souvent été oublié par les syndicats et les délégués du personnel et cela, à mon avis, parce les femmes n’y étaient pas assez représentées.
 
@@ -4459,7 +4268,6 @@ Il faut aussi renoncer à l’idée que les 35 heures sont une spécificité fra
 De même, il faut faire un sort à l’idée préconçue selon laquelle un pays qui réduit son temps de travail est un pays qui travaillerait moins. C’est sans doute paradoxal, mais la seule période depuis trente ans où le nombre d’heures travaillées a fortement augmenté en France, c’est entre 1997 et 2002. Car c’est moins la durée de travail individuel que la situation de l’emploi qui détermine la quantité de travail total sur laquelle repose une économie : en créant 2 millions d’emplois entre 1997 et 2002, la France a ainsi pu faire progresser de 8 % le volume d’heures globalement travaillées.
 
 <!-- p. 209 -->
-<!-- entete-page: — 209 — -->
 
 Il se trouve que j’ai été étroitement associé à la politique de réduction du temps de travail et à l’élaboration des lois Aubry, après m’être penché, en tant que directeur à l’OFCE, sur le passage aux 39 heures. Celui-ci, selon moi, ne s’était pas fait dans de bonnes conditions mais, à ma surprise et bien que la durée du travail ait été diminuée brutalement et sans accompagnement, elle s’est malgré tout soldée par des gains de productivité et un nombre limité de créations d’emplois. Nous avons, pour bâtir les lois Aubry, tiré les leçons du dispositif Robien et de la manière dont il permettait de réduire le temps de travail sans en accroître le coût et sans mettre en difficulté les entreprises, afin qu’elles puissent créer des emplois. En d’autres termes, nous avons combiné le dispositif existant avec un abaissement de la durée légale du travail, annoncé suffisamment en avance pour permettre aux entreprises de s’organiser.
 
@@ -4470,7 +4278,6 @@ Reste un paradoxe qui est la perte des parts de marché de la France depuis 2000
 Nous devons nous interroger ici sur l’impact à long terme des politiques de réduction du coût du travail. Alors que l’Allemagne, habituée à composer avec une monnaie forte et qui, de surcroît, avait conduit des politiques de réduction du coût de son travail, a affronté l’appréciation de l’euro comme un phénomène naturel, pour la France, l’Italie ou l’Espagne, cela a été un choc, duquel nous n’avons pas fini de nous remettre. Aujourd’hui, pour restaurer notre compétitivité, nous devons nous appuyer sur des politiques d’innovation et pas uniquement sur la baisse de coût du travail. L’Allemagne sait adapter ses politiques à la conjoncture. C’est ainsi qu’elle a massivement utilisé la réduction du temps de travail et le Kurzarbeit – ou chômage partiel – pour répondre à la crise. Nous devons, nous aussi, nous défaire de l’idéologie et adopter une attitude similaire.
 
 <!-- p. 210 -->
-<!-- entete-page: — 210 — -->
 
 Il nous faut également nous pencher sur cette particularité de notre pays, où le temps de travail est concentré sur une période courte de la vie, de vingt-cinq à cinquante-cinq ans, alors que l’augmentation de l’espérance de vie devrait nous inciter à mieux organiser le travail tout au long du cycle de vie. Nous devons aussi réfléchir au fait que, chez nous, le temps partiel est contraint, alors que, chez nos voisins européens, il est encadré par la négociation sociale et souvent choisi.
 
@@ -4487,7 +4294,6 @@ Aujourd’hui, la réduction du temps de travail est devenue un cheval de batail
 Que reste-t-il des 35 heures ? Depuis la loi d’août 2008, elles n’existent plus ! Seul demeure dans la loi le seuil à partir duquel sont calculées les heures supplémentaires.
 
 <!-- p. 211 -->
-<!-- entete-page: — 211 — -->
 
 An plan économique, il faut distinguer entre les grandes et les petites entreprises. Les premières y ont gagné, grâce à l’annualisation du temps de travail, qui leur a permis de mieux s’organiser, réorganisation aujourd’hui parfaitement digérée. Elles y ont gagné aussi des compensations financières, évaluées globalement à 12,8 milliards d’euros chaque année, l’exonération des charges sociales constituant pour elles un bonus de plus en plus difficile à justifier au fur et à mesure que les armées passent.
 
@@ -4502,7 +4308,6 @@ Reste le problème du coût du travail. Il faut inverser nos raisonnements pour 
 Il faut également rétablir l’égalité entre les salariés. Pour les inciter à regarder d’un œil favorable la flexibilité, il faut créer un système gagnant-gagnant, grâce à l’instauration pour chaque salarié d’un compte temps universel, qui prendra en compte l’ensemble des données de sa vie active : périodes travaillées mais également périodes de chômage technique, congés de maternité, périodes de formation, financement de la retraite en jours ou en argent, par capitalisation en quelque sorte. Ce dispositif global est le seul capable de répondre à la problématique d’ensemble que nous devons résoudre.
 
 <!-- p. 212 -->
-<!-- entete-page: — 212 — -->
 
 Le rôle de l’État est d’apporter son soutien à une telle évolution, en réservant ses aides aux entreprises vertueuses. L’État employeur a ici une occasion unique de donner l’exemple en résolvant le problème social et financier posé par les millions d’heures non financées et stockées sur les comptes épargne-temps des fonctionnaires hospitaliers. Ces heures pourraient à bon escient être affectées à la formation ou à la retraite. Qui osera contester la valeur du discours de celui qui aura réussi à désamorcer une telle bombe à retardement ?
 
@@ -4517,7 +4322,6 @@ Nos travaux visaient à mesurer les conséquences de l’instauration des 35 heu
 Madame la rapporteure, votre propos introductif ce matin était, si je puis me permettre cette observation, plus lisse que le contenu de votre rapport ! Je ne parlerai pas de vent de fronde, mais il n’en reste pas moins que vous reprenez l’idée, formulée devant nous par Pierre Larrouturou, selon laquelle il faut poursuivre le mouvement de partage du travail, en allant vers la semaine de quatre jours et de 32 heures.
 
 <!-- p. 213 -->
-<!-- entete-page: — 213 — -->
 
 Je regrette qu’à l’issue des auditions, nous n’ayons pas réussi à briser le totem, à nous débarrasser du tabou, alors que nous avons entendu de façon récurrente que les 35 heures étaient une durée purement théorique, puisque le temps de travail moyen se situait plutôt à 39 heures, voire au-delà. Je suis assez d’accord sur ce point avec M. Gorges, et M. le Premier ministre l’a lui-même indiqué lors de son intervention télévisée dimanche soir. Aujourd’hui, nos dirigeants recherchent des artifices pour que nos concitoyens consentent à travailler plus : hier, c’était une journée de solidarité à la place du lundi férié de la Pentecôte, demain, ce sera la reprise du débat sur le travail dominical.
 
@@ -4532,7 +4336,6 @@ Nous devons proclamer – ce que le rapport ne fait pas – que le travail est c
 L’État doit, à mes yeux, comme l’indique ma contribution, favoriser un dialogue social renouvelé et constructif. L’accord national interprofessionnel de janvier 2013 est un bon point de départ, et j’ai d’ailleurs voté la loi qui le mettait en œuvre. L’État doit aider à corriger les inégalités, notamment entre secteurs public et privé – en remettant sur le métier la question du temps de travail, mais aussi en revenant sur la suppression du jour de carence dans la fonction publique. Le dialogue social doit être mieux organisé, et il faut favoriser la négociation dans chaque branche, et même dans chaque entreprise. Faisons confiance aux partenaires sociaux pour définir une position équilibrée afin de permettre aux entreprises d’être compétitives tout en garantissant aux salariés la possibilité de concilier vie personnelle et vie professionnelle.
 
 <!-- p. 214 -->
-<!-- entete-page: — 214 — -->
 
 Cela suppose plusieurs préalables. Tout d’abord, les entreprises dont les salariés souhaiteraient conserver une durée hebdomadaire du travail de 35 heures devraient le pouvoir. Les salariés soucieux d’augmenter la durée hebdomadaire du temps de travail dans leurs entreprises bénéficieraient du rachat progressif, par l’État, des jours de RTT.
 
@@ -4549,7 +4352,6 @@ Notre enquête fait également apparaître l’intérêt d’une réflexion sur 
 Cette approche, sans doute plus adaptée à un environnement professionnel en profonde mutation, permettrait aussi d’aborder la question de l’âge effectif de départ à la retraite, celle de l’entrée sur le marché du travail pour les jeunes, celle des périodes durant lesquelles les salariées ou les salariés souhaiteraient diminuer leur activité pour des raisons personnelles, celle des périodes pendant lesquelles les entreprises ont besoin d’augmenter les cadences de travail pour rester compétitives, ainsi que la question de la valorisation de l’engagement au service de la communauté. Il serait opportun de développer les passerelles entre la fonction publique et le secteur privé afin de permettre un apprentissage réciproque et une plus grande souplesse des carrières.
 
 <!-- p. 215 -->
-<!-- entete-page: — 215 — -->
 
 Voilà mes propositions. Elles sont audacieuses mais offriraient un début de réponse aux problèmes de nos finances publiques ; j’espère qu’elles seront reprises par le Gouvernement. Le travail, il faut le répéter, est avant tout une source d’épanouissement et d’enrichissement humain. Il n’est pas aliénant.
 
@@ -4568,7 +4370,6 @@ J’ai entendu que nous serions les seuls à avoir choisi la voie de la réducti
 Il faudrait, nous dit-on, travailler plus pour créer plus de richesses. Mais ce qui compte, c’est bien le nombre global d’heures travaillées : or, lorsque Lionel Jospin était Premier ministre, ce nombre a sensiblement augmenté, parce que beaucoup de gens travaillaient. Bien sûr, l’appréciation du nombre d’heures travaillées peut varier si l’on se place au niveau individuel : la rentabilité du travail diminue au fur et à mesure que la journée s’allonge, ou la semaine, peut-être parce qu’un travailleur finit par se fatiguer…
 
 <!-- p. 216 -->
-<!-- entete-page: — 216 — -->
 
 Madame Le Callennec, notre commission d’enquête visait justement à éviter de nous contenter de ce que nous avons tous, bien naturellement puisque nous avons tous notre idéologie et que nous appartenons à des groupes politiques différents, « tendance à penser ». Nous voulions justement aller au-delà de ces préjugés et rassembler des éléments objectifs – je ne dis pas que vous n’avez pas fait cet effort, bien sûr. La question du coût du travail ne doit pas être séparée de celle de la valeur créée par ce travail : un salarié bien payé peut produire beaucoup plus de richesses qu’un salarié moins bien payé, qui crée beaucoup moins de richesses. Il ne faut, de surcroît, pas oublier que nous sommes en concurrence avec des pays où les coûts du travail sont très bas : nous ne les rattraperons pas.
 
@@ -4583,7 +4384,6 @@ Madame Coutelle, je note votre remarque sur les femmes, moins bénéficiaires de
 Monsieur Gorges, vous vous demandez pourquoi les 35 heures n’ont pas été supprimées. Les négociations avaient été longues, parfois difficiles, et sans doute les entreprises n’ont-elles pas eu envie d’y revenir. Mais il faut aussi souligner qu’elles en ont retiré des avantages réels sous forme de gains de productivité – surtout les plus grandes d’entre elles, j’en conviens. Au total, le coût du travail a très peu augmenté, en raison de la modération salariale durant au moins dix-huit mois, des baisses de cotisations et des aides de l’État.
 
 <!-- p. 217 -->
-<!-- entete-page: — 217 — -->
 
 Je retiens vos nuances, monsieur Taugourdeau, sur l’utilisation des machines, mais l’augmentation de 10 % du temps d’utilisation de matériel, sans investissement supplémentaire, a constitué un avantage considérable.
 
@@ -4604,7 +4404,6 @@ Je remercie également tous les membres de la Commission qui m’ont quelquefois
 En application de l’alinéa 3 de l’article 144-2 du Règlement de notre Assemblée, la réunion en comité secret de l’Assemblée nationale peut être demandée pendant les cinq jours qui suivent l’annonce au Journal officiel du dépôt de rapport d’une commission d’enquête, afin de se prononcer, le cas échéant, sur la publication du rapport. C’est la raison pour laquelle celui-ci doit demeurer confidentiel jusqu’à la fin de ce délai, soit jusqu’au lundi 15 décembre inclus, si l’annonce du dépôt de rapport au Journal officiel se fait demain.
 
 <!-- p. 218 -->
-<!-- entete-page: — 218 — -->
 
 Je mets aux voix l’adoption du rapport.
 
@@ -4617,7 +4416,6 @@ Il sera publié la semaine prochaine, conformément à notre Règlement.
 Je rappelle que les comptes rendus des auditions ont été disponibles sur le site internet de l’Assemblée au fur et à mesure, et qu’ils sont tous intégralement publiés en ligne.
 
 <!-- p. 219 -->
-<!-- entete-page: — 219 — -->
 
 # CONTRIBUTIONS
 
@@ -4632,7 +4430,6 @@ Contribution de M. Jean-Pierre Gorges ..........................................
 Contribution de M. Pierre-Alain Muet ................................................ 235
 
 <!-- p. 220 -->
-<!-- entete-page: — 220 — -->
 
 # Contribution de M. Thierry Benoit, président de la Commission d’enquête
 
@@ -4651,7 +4448,6 @@ Au-delà des effets de cette mesure sur notre perte de compétitivité et de son
 - La mise en œuvre des 35 heures n’a-t-elle pas généré de véritables iniquités, entre le secteur public et le secteur privé, d’une part, mais aussi entre les grandes entreprises, douées d’une capacité d’adaptation plus importante, et les petites et moyennes structures ? Le rapport de Mme Barbara Romagnan ne mentionne pas suffisamment cette dimension, pourtant essentielle, du
 
 <!-- p. 221 -->
-<!-- entete-page: — 221 — -->
 
 # problème : des disparités persistantes et injustes entre les différents travailleurs selon leurs statuts.
 
@@ -4668,7 +4464,6 @@ La question, pourtant essentielle, du coût des 35 heures et des allégements de
 Prétextant un problème de chiffres, la rapporteure semble occulter une réalité pourtant indiscutable : la France travaille moins que la plupart de ses partenaires et concurrents européens. Les données d’Eurostat sur la durée effective annuelle de travail pour les salariés à temps plein, parfois contestées, n’en reflètent pas moins une certaine réalité. Or, la France, comme État membre de la Zone Euro et du marché unique, ne peut faire abstraction de la situation de ses partenaires européens.
 
 <!-- p. 222 -->
-<!-- entete-page: — 222 — -->
 
 Enfin, la valeur travail, et son importance en terme de dynamisme économique, est sinon éludée, du moins peu valorisée dans ce rapport. Source d’épanouissement personnel et collectif, créateur de richesses, moteur de croissance et de progrès, le travail devrait pourtant figurer au fondement du pacte social français. Loin d’être aliénant, le travail est un vecteur d’enrichissement éducatif et humain. Non seulement il structure une grande partie de la vie sociale mais il joue aussi un rôle fondamental et indispensable dans la création de richesses.
 
@@ -4685,7 +4480,6 @@ Je crois enfin à la force du dialogue social, qui est aux prises avec les réal
 Il appartiendrait ainsi aux partenaires compétents de définir une position équilibrée afin de permettre à leurs entreprises d’être compétitives tout en garantissant aux salariés la possibilité de concilier vie personnelle et professionnelle. Cette dynamique suppose quatre préalables :
 
 <!-- p. 223 -->
-<!-- entete-page: — 223 — -->
 
 - Les entreprises dont les salariés souhaiteraient conserver une durée hebdomadaire du travail de 35 heures le pourront.
 
@@ -4708,7 +4502,6 @@ En ce qui concerne les fonctions publiques, l’État doit se fixer comme object
 - Enfin, le passage aux 39 heures ne peut s’envisager qu’à l’aune d’une réforme structurelle du périmètre d’intervention de l’État, des collectivités territoriales et d’une réforme de la carte hospitalière et de l’organisation des soins, permettant tout à la fois de réduire les dépenses publiques et de garantir un service public de qualité et de proximité.
 
 <!-- p. 224 -->
-<!-- entete-page: — 224 — -->
 
 # 5. Une réflexion sur le temps de travail à l’échelle d’une vie
 
@@ -4723,14 +4516,12 @@ Plus que jamais, la conjoncture actuelle nous oblige à valoriser le travail com
 Député d’Ille-et-Vilaine Président de la commission d’enquête relative à l'impact sociétal, social, économique et financier de la réduction progressive du temps de travail
 
 <!-- p. 225 -->
-<!-- entete-page: — 225 — -->
 
 # Contribution de Mme Kheira Bouziane
 
 Contribution sur la mission de la commission d’enquête relative à l’impact sociétal, social, économique et financier de la réduction progressive du temps de travail Cette commission avait pour objet de déterminer un bilan aussi précis que possible des réformes introduisant une réduction du temps de travail, notamment celle des 35 heures. La question de la réduction du temps de travail est liée à la fois à la question de la conciliation entre vie privée et vie professionnelle, mais également à la question du partage du travail et donc de la création d’emplois (environ 350 000 emplois crées suite à la loi Aubry de 1998). En propos liminaires, je souhaite rappeler que contrairement aux critiques formulées à l’encontre des 35 heures en France, la réduction du temps de travail est une tendance avérée dans de nombreux pays industrialisés et qu’il est indispensable que la durée du travail soit règlementée à un niveau international et national afin de garantir la santé et la sécurité des salariés dans l’entreprise. Au travers des conclusions des travaux conduits par la commission d’enquête, on observe que la législation nationale est écartée pour laisser place à une individualisation des règles et à une montée en puissance du contrat de travail. Cette tendance lourde peut s’avérer dangereuse, dans la mesure où l’inversion de la hiérarchie des normes ne permettra plus aux salariés d’avoir un socle commun de règles. De plus, la volonté d’individualiser les règles du temps de travail ne permet plus de garantir un traitement équivalent des salariés. Une telle individualisation pourrait conduire à terme à la perte de certains acquis sociaux. Or les lois de réduction du temps de travail sont bel et bien considérées par les français dans leur très grande majorité comme une grande avancée sociale et sociétale « améliorant les conditions de vie des travailleurs ». Dans nos sociétés industrialisées, une tendance générale de recherche d’amélioration du cadre de vie s’est fortement manifestée. Les lois de réduction du temps de travail sont venues répondre à ces attentes par l’élaboration de lois symboliques et fortes instaurées par des gouvernements de gauche. Je tiens à souligner également et à rappeler que la loi de réduction du temps de travail et le passage aux 35 heures ont permis de renforcer la place de la négociation collective dans l’entreprise. En effet, c’est une des premières lois, qui imposaient aux partenaires sociaux de négocier pour trouver des modalités de passage aux 35 heures. Aujourd’hui, aucune loi sociale ne peut être mise en place sans le préalable de négociation des partenaires sociaux, véritable avancée pour le dialogue social.
 
 <!-- p. 226 -->
-<!-- entete-page: — 226 — -->
 
 Les travaux de la commission ont permis de relever ces avancées personnelles et collectives, mais aussi d’alerter sur la nécessaire veille et vigilance sur la définition et le respect des bonnes conditions de travail des salariés (risques psychosociaux, charge de travail, télétravail, droit au repos, prise en compte de la pénibilité, situation des cadres au forfait). D’un point de vue économique, on reproche souvent aux 35 heures de ne pas avoir atteint l’objectif défendu, à savoir la création d’emplois. Or, les travaux de notre commission ont mis en exergue le fait que les 35 heures avaient créés des emplois, tout en assurant aux entreprises une baisse de leurs charges. Les 35 heures ne sont nullement responsables de la perte de compétitivité de la France. Je conclurai mon propos en dénonçant les critiques acerbes faites à l’encontre des 35 heures. Les salariés mais aussi les chefs d’entreprises auditionnés ne souhaitent pas la remise en cause des 35 heures, cette loi est plutôt consensuelle. Les différentes études et auditions menées ont apporté un éclairage sur les points d’améliorations qui pourront être apportées à ce dispositif notamment :
 
@@ -4741,17 +4532,14 @@ Les travaux de la commission ont permis de relever ces avancées personnelles et
 Aussi je souhaite que ces dispositions soient désormais mises en application.
 
 <!-- p. 227 -->
-<!-- entete-page: — 227 — -->
 
 # Contribution de Mme Jacqueline Fraysse, pour le groupe GDR (gauche démocrate et républicaine)
 
 <!-- p. 231 -->
-<!-- entete-page: — 231 — -->
 
 # Contribution de M. Jean-Pierre Gorges
 
 <!-- p. 235 -->
-<!-- entete-page: — 235 — -->
 
 # Contribution de M. Pierre-Alain Muet
 
@@ -4772,7 +4560,6 @@ C’est l’étude des effets de la loi Robien qui m’a convaincu que la combin
 (1)  Alain Fonteneau et Pierre-Alain Muet « La Gauche face à la Crise »,  Presses de Sciences-Po, 1985, pages 232-263.
 
 <!-- p. 236 -->
-<!-- entete-page: — 236 — -->
 
 résultant de la réorganisation du travail, le bon calibrage des allègements et une modération salariale en compensent l’impact sur le coût salarial unitaire (1).
 
@@ -4789,7 +4576,6 @@ La création de 2 millions d’emploi en 5 ans est en effet sans précédent dan
 (1)  Article publié en 1996 dans Libération : http://www.liberation.fr/economie/1996/11/25/la-loi-robien-une- etape-vers-les-35-heures_187595 déplacé ce partage par la négociation sociale. En 2000, au moment où culminent à la fois les effets des Lois Aubry et la croissance économique, l’augmentation de l’emploi atteint un rythme jamais connu dans notre pays, 2,7 %  dépassant même le rythme traditionnellement élevé des créations d’emplois aux États-Unis.
 
 <!-- p. 237 -->
-<!-- entete-page: — 237 — -->
 
 … sans compromettre la profitabilité des entreprises, ni la compétitivité-prix qui s’est au contraire améliorée de 1997 à 2002.
 
@@ -4806,7 +4592,6 @@ Il reste toutefois à élucider la critique présentée de façon récurrente pa
 Mon interprétation rejoint celle qui est développée par la rapporteure. Le principal responsable de cette dégradation est la forte appréciation de l’euro depuis l’Union monétaire. Mais alors, pourquoi cette appréciation qui a concerné tous les pays de la zone Euro a-t-elle eu des effets aussi opposés en Allemagne et dans des pays comme la France ? La raison me semble devoir être recherchée en partie dans l’histoire économique de nos nations et cela devrait nous conduire à nous interroger sur la pertinence à long terme du rétablissement de la compétitivité par des baisses de coût du travail. L’Allemagne a toujours été confrontée dans l’après-guerre à des réévaluations du Mark, c’est-à-dire à une hausse de son coût du travail. Cela l’a obligée depuis toujours à combattre cette réévaluation de sa monnaie par des politiques d’innovations qui ont spécialisé son économie dans des produits haut de gamme où la compétitivité-prix joue peu. Le même phénomène s’est d’ailleurs produit en Suisse. La France a au contraire toujours réglé ses problèmes de compétitivité par des dévaluations récurrentes, c’est-à-dire par un ajustement à la baisse de son coût du travail. De ce fait, elle est restée spécialisée dans des produits où la compétitivité-coût joue fortement. Un phénomène comparable a concerné l’Italie et l’Espagne et beaucoup d’autres pays, notamment en Europe du Sud.
 
 <!-- p. 238 -->
-<!-- entete-page: — 238 — -->
 
 De ce fait, l’appréciation de l’euro a moins posé de problème à une économie allemande habituée aux appréciations passées du Mark, d’autant qu’elle a mis en place, dans les années 2002-2004 une stratégie de rétablissement de sa compétitivité-coût quand aucun autre pays ne le faisait. Pour la France, l’Italie ou l’Espagne l’appréciation de l’euro a été en revanche un changement radical dans des économies sensibles à la compétitivité-prix. Cela plaide pour qu’on privilégie dans notre pays comme d’ailleurs dans l’ensemble de l’Europe une compétitivité par l’innovation. Elle a en outre le mérite d’être coopérative, contrairement à la baisse du coût du travail qui n’améliore la situation d’un pays qu’au détriment de ses voisins et conduit à la déflation quand tous la pratiquent.
 
@@ -4817,7 +4602,6 @@ Le rythme annuel des créations d’emplois a été de 400 000 en moyenne sous l
 Dans la période 1997-2002, la croissance française a été supérieure d’un point à ce qu’elle était dans les années précédentes et dans le quinquennat suivant. On pourrait croire  que la France a bénéficié au cours de la période 1997-2002 d’une croissance mondiale particulièrement dynamique comme l’idée en est souvent avancée. Tel n’est pas le cas. Comme le montre le tableau suivant, la croissance mondiale était plus élevée dans les années Balladur-Juppé et plus encore au cours du second quinquennat de Jacques Chirac que dans les années Jospin. Ce n’est pas non plus l’accélération de la croissance européenne qui explique la situation française. Cette croissance a seulement légèrement accéléré et cette accélération serait encore moins perceptible si les fortes performances de la France n’étaient pas incluses dans la statistique de l’Eurozone.
 
 <!-- p. 239 -->
-<!-- entete-page: — 239 — -->
 
 Si le cycle économique en France est très largement corrélé à celui de l’ensemble de la zone Euro, la croissance moyenne au cours d’un cycle est – comme dans tous les grands pays – largement liée à la dynamique de sa demande interne. De ce point de vue, les créations d’emploi jouent un rôle majeur car ce sont ces créations, plus que l’évolution des revenus individuels, qui déterminent la croissance du revenu national global. Si la croissance contribue à la création d’emplois, la réciproque est tout aussi vraie : la création d’emplois génère la croissance par le revenu et par la confiance qu’elle engendre. De ce point de vue les 35 heures ont  contribué.
 
@@ -4843,7 +4627,6 @@ Enfin le coût ex-post des 35 heures est resté faible (2,5 milliards d’euros)
 Rien n’est plus faux que de confondre la durée individuelle du travail et le nombre d’heures travaillées dans l’ensemble de l’économie. La première confusion consiste à ne prendre que les salariés à temps complet en oubliant le temps partiel, ce qui donne dans beaucoup de pays une image très éloignée de la réalité. La durée hebdomadaire moyenne du travail de l’ensemble des actifs est dans notre pays parmi la plus élevée des pays développés d’Europe : 37,5 heures en moyenne en France en 2013 contre 36,5 au Royaume-Uni, 35,3 heures en Allemagne et en Suisse, 33,5 heures au Danemark et 30 heures aux Pays-Bas, champions du temps partiel.
 
 <!-- p. 240 -->
-<!-- entete-page: — 240 — -->
 
 Par ailleurs, c’est pour l’essentiel l’emploi qui détermine le volume total d’heures travaillées dans l’économie. Entre 1993 et 1997, du fait des faibles créations d’emploi et de la réduction individuelle du temps de travail qui avait déjà cours sous Édouard Balladur et Alain Juppé, le volume total d’heures de travail dans le secteur marchand n’a pratiquement pas augmenté. Entre 1997 et 2002, l’ampleur des créations d’emplois a conduit au contraire à une forte augmentation du nombre total d’heures de travail (+ 8 %), malgré la réduction du temps de travail. Par la suite, le nombre total d’heures travaillées n’a pratiquement pas changé, étant en 2011 au même niveau qu’en 2002.
 
@@ -4860,7 +4643,6 @@ Il est temps de sortir du débat idéologique pour engager  une vraie réflexion
 De ce point de vue, l’impressionnant travail de la rapporteure qui a notamment exploré de façon approfondie les conséquences sociales de la réduction du temps de travail et son impact sur l’égalité homme-femmes est une contribution majeure aux réflexions et aux politiques futures.
 
 <!-- p. 241 -->
-<!-- entete-page: — 241 — -->
 
 # COMPTES RENDUS DES RÉUNIONS ET AUDITIONS ET LISTE DES
 
@@ -4887,7 +4669,6 @@ Audition de Mme Isabelle Saviane, directrice des ressources humaines du groupe E
 Audition de M. Hervé Garnier, secrétaire national, et de M. Thierry Trefert, secrétaire confédéral pour la Confédération française démocratique du travail (CFDT) * ; M. Franck Mikula, secrétaire national à l’emploi et à la formation, et de M. Franck Boissart, chargé d’étude pour la Confédération française de l'encadrement-Confédération générale des cadres (CFE-CGC) ; M. Joseph Thouvenel, vice-président confédéral, et de M. Patrice Le Roué, responsable communication pour la Confédération française des travailleurs chrétiens (CFTC) ; M. Nasser Mansouri-Guilani, responsable du pôle Activités économiques, de Mme Michèle Chay, membre de la direction confédérale, et de M. Xavier Reynaud, délégué syndical Renault pour la Confédération générale du travail (CGT), au cours de la réunion du 4 septembre 2014 à 11 heures 15
 
 <!-- p. 242 -->
-<!-- entete-page: — 242 — -->
 
 Audition de M. Jean-François Pilliard, vice-président du Mouvement des entreprises de France (MEDEF) * en charge du pôle social, accompagné de M. Antoine Foucher, directeur des relations sociales, de l’éducation et de la formation, et M. Guillaume Ressot, directeur des affaires publiques, au cours de la réunion du 11 septembre 2014 à 9 heures 30
 
@@ -4908,7 +4689,6 @@ Audition de Mme Christiane Charbonnier, directrice de la direction « Droit du t
 Audition de M. Frédéric Lerais, directeur général de l’Institut de recherches économiques et sociales (IRES), au cours de la réunion du 2 octobre 2014 à 10 heures 30
 
 <!-- p. 243 -->
-<!-- entete-page: — 243 — -->
 
 Audition de M. Michel Didier, président du Centre d’observation économique et de recherche pour l’expansion de l’économie et le développement des entreprises (Coe-Rexecode), M. Jean-François Ouvrard, directeur des études, et Mme Amandine Brun-Schamme, économiste, au cours de la réunion du 2 octobre 2014 à 11 heures 30
 
@@ -4935,7 +4715,6 @@ Audition de M. Gilles de Robien, ancien député, ancien ministre, délégué du
 Audition de M. Hervé Lanouzière, directeur général de l’Agence nationale pour l’amélioration des conditions de travail (ANACT), au cours de la réunion du 30 octobre 2014 à 11 heures 30
 
 <!-- p. 244 -->
-<!-- entete-page: — 244 — -->
 
 Audition de M. François Nogué, directeur général délégué « cohésion et ressources humaines » de la SNCF *, M. Éric Beaudonnet, directeur de la stratégie sociale, et Mme Karine Grossetête, directrice déléguée aux affaires publiques, au cours de la réunion du 6 novembre à 11 heures 30
 
@@ -4962,7 +4741,6 @@ Examen et vote, à huis clos, du rapport, au cours de la réunion du 9 décembre
 * Ces représentants d’intérêts ont procédé à leur inscription sur le registre de l’Assemblée nationale, s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale
 
 <!-- p. 245 -->
-<!-- entete-page: — 245 — -->
 
 # DÉPLACEMENTS DE LA COMMISSION D’ENQUÊTE
 
@@ -5003,7 +4781,6 @@ Personnels soignants :
 - Mme Giulia Galibert, interne au CMP-CATPP adolescents, secteur G16, représentante des internes à la commission médicale d’établissement.
 
 <!-- p. 246 -->
-<!-- entete-page: — 246 — -->
 
 # BERLIN
 
@@ -5050,14 +4827,12 @@ Personnels soignants :
 - M. Schmitt, responsable du site de production de Siemenstadt, Berlin.
 
 <!-- p. 247 -->
-<!-- entete-page: — 247 — -->
 
 # ANNEXES
 
 ANNEXE 1 : RÉSOLUTION CRÉANT LA COMMISSION D’ENQUÊTE
 
 <!-- p. 249 -->
-<!-- entete-page: — 249 — -->
 
 ANNEXE 2 : COMPOSITION DE LA COMMISSION D’ENQUÊTE
 
@@ -5100,7 +4875,6 @@ Mme Kheira Bouziane
 Mme Sylviane Bulteau (jusqu’au 24 juillet 2014)
 
 <!-- p. 250 -->
-<!-- entete-page: — 250 — -->
 
 Mme Fanélie Carrey-Conte
 

@@ -71,7 +71,6 @@ b) Le II est ainsi rédigé ;
 1/3
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 13 N° 1015 -->
 
 « Pour le calcul de la quantité de sucres ajoutés en kilogrammes, celle-ci est arrondie à l’entier le plus proche.
 
@@ -102,7 +101,6 @@ Or, il s’agit d’une urgence de santé publique majeure, largement reconnue a
 2/3
 
 <!-- p. 3 -->
-<!-- entete-page: APRÈS ART. 13 N° 1015 -->
 
 8 études significatives menées entre 2006 et 2012. Il précise ainsi p. 81 que « les sucres, et plus particulièrement sous forme liquide (sodas, nectars, jus de fruits, à base de concentrés, jus de fruits frais, smoothies, etc.) contribuent à la prise de poids, avec un niveau de preuve convaincant » et que « la contribution des sucres à l’excès d’apport énergétique ne doit pas être négligée notamment pour le diabète de type 2, le cancer de l’endomètre et le cancer du sein. »
 

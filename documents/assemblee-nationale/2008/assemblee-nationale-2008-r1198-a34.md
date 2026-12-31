@@ -56,7 +56,6 @@ Député
 ____
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages I.– LE BUDGET 2009 MARQUE LE CARACTÈRE PRIORITAIRE DE LA POLITIQUE DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE — p. 7
@@ -84,14 +83,12 @@ ____
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 L’article 49 de la loi organique du 1er août 2001 relative aux lois de finances (LOLF) fixe au 10 octobre la date limite pour le retour des réponses aux questionnaires budgétaires.
 
 À cette date, 77 % des réponses étaient parvenues à votre Rapporteur spécial. Le retard pris par l’envoi des réponses cette année est regrettable, surtout dans la mesure où les premières transmissions sont parvenues plus tardivement que les années passées au Rapporteur, ne lui permettant pas de prendre connaissance des réponses dans de bonnes conditions.
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 MESDAMES, MESSIEURS,
 
@@ -108,7 +105,6 @@ Trois finalités ressortent particulièrement :
 Au-delà de ces éléments forts, j’évoquerai également, plus brièvement, l’articulation des instruments européens et des instruments nationaux de recherche, les enjeux de la politique spatiale, et le soutien à l’innovation des PME.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 I.– LE BUDGET 2009 MARQUE LE CARACTÈRE PRIORITAIRE DE LA POLITIQUE DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
@@ -125,7 +121,6 @@ Les moyens budgétaires alloués à la recherche progressent de 243 millions d�
 La progression du soutien apporté à la recherche privée au moyen de l’outil fiscal a conduit le Gouvernement à recentrer l’allocation des crédits budgétaires en faveur de la recherche publique, en procédant à 122,5 millions d’euros d’économies sur un certain nombre de dispositifs en faveur de la recherche privée, tels que les contrats de partenariat de l’ANR (réorientés à hauteur de 45 millions d’euros vers des programmes finançant des organismes de recherche publics), ou la recherche aéronautique, dont les aides seront diminuées de 6 millions d’euros, enfin les soutiens à la recherche industrielle diminueront de 71 millions d’euros.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 C’est pourquoi les moyens supplémentaires dédiés à la recherche publique devraient être de 365 millions d’euros, soit des moyens budgétaires en hausse de 243 millions d’euros auxquels s’ajoutent 122,5 millions d’euros dégagés sur les aides à la recherche privée.
 
@@ -142,7 +137,6 @@ La principale mesure de périmètre de ce projet de budget consiste en la « reb
 La répartition des moyens nouveaux en 2009 bénéficie pour 57 % à la recherche privée, et à 43 % à la recherche publique.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 On notera que, malgré la progression des moyens consacrés à la recherche, le ratio de la dépense intérieure de recherche et développement par rapport au produit intérieur de la nation ne parvient pas à suivre la progression de celui-ci : en 2007, ce ratio est de 2,08 % alors qu’il était de 2,23 % en 2002. Toutefois, il convient de se féliciter de la progression de la part des entreprises dans la dépense de recherche, qui progresse depuis 2005 : la recherche privée représente actuellement 63,2 % des travaux de recherche au plan national.
 
@@ -165,12 +159,10 @@ Pour ce qui concerne la recherche, la progression des moyens soutient les object
 Les moyens alloués à la recherche (programmes 172, 187, 193, 188, 189, 190 et programme 192 hors écoles) croissent pour leur part de 824,50 millions d’euros en AE (+ 8,5 %) et de 858,08 millions en CP (+ 9 %). Cette évolution recouvre pour 366 millions d’euros des mesures intéressant les personnels des organismes de recherche et pour 268 millions d’euros des moyens supplémentaires alloués aux organismes, organisations internationales et dispositifs relevant du ministère de l’Enseignement supérieur et de la recherche (MESR). Les programmes hors MESR qui connaissent les évolutions les plus significatives sont le programme 192 (+ 93 millions d’euros hors écoles), et les programmes du MEEDAT, qui sont, avec les programmes du MESR, les principaux supports des mesures relatives au volet recherche du Grenelle de l’environnement.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 Le tableau suivant présente l’évolution des crédits prévue par le présent projet pour chacun des programmes au titre des trois prochaines années. Cette prévision par programme a un caractère seulement indicatif pour les exercices 2010 et 2011.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 <!-- tableau id=p011-t082 pages=11 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (PLF 2009)
@@ -214,14 +206,12 @@ Cette programmation des crédits doit contribuer à la mise en œuvre de plusieu
 - du soutien à la recherche privée, grâce à une montée en puissance du crédit impôt recherche (+ 1 640 millions d’euros entre 2008 et 2011). La montée en puissance du CIR, avec une dépense prévue de 3 milliards d’euros en 2011, conduit à réviser certains dispositifs d’aide aux entreprises sur crédits budgétaires afin de dégager des économies ;
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 - de l’accompagnement de la recherche publique dans sa stratégie d’excellence (effort cumulé : 1,5 milliard d’euros, auxquels s’ajoutent 107 millions redéployés en 2009 du soutien à la recherche privée vers le soutien à la recherche publique). Cet accompagnement consistera à financer de manière ciblée les organismes, et notamment les grandes infrastructures de recherche.
 
 On soulignera que cette progression des moyens dépasse celle qui avait été inscrite dans la loi de programme pour la recherche du 18 avril 2006, laquelle prévoyait un accroissement de 640 millions d’euros pour chacune des années 2009 et 2010 pour les crédits budgétaires et 40 millions d’euros pour les dépenses fiscales.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 II.– LA MONTÉE EN PUISSANCE DU CRÉDIT D’IMPÔT RECHERCHE
 
@@ -250,7 +240,6 @@ Enfin, cet instrument constitue un bel exemple de soutien à la croissance par l
 La Cour des comptes, qui avait largement plaidé pour cette réforme, souhaite aujourd’hui que l’évaluation de ses effets soit sensiblement améliorée.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 III.– LA RÉORGANISATION DE NOTRE SYSTÈME DE RECHERCHE
 
@@ -277,7 +266,6 @@ Ce nouvel effort de pilotage prend deux formes.
 - D’abord, la création, puis la montée en puissance de l’Agence nationale de la recherche (ANR)
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 On rappellera que l’activité de l’ANR comporte deux formes principales.
 
@@ -307,7 +295,6 @@ Le tableau suivant présente la répartition des autorisations d’engagement en
 Le projet type financé en 2007 dure 37 mois, rassemble 3,1 partenaires et bénéficie d’un financement de 425 093 euros (382 642 euros en 2006). L’aide moyenne par bénéficiaire, qui s’élève à 138 594 euros, a progressé de 12,28 % entre 2006 et 2007. L’agence évolue vers une concentration de ses financements sur des projets plus importants. Les établissements publics de recherche et les universités continuent d’être bien représentés dans l’ensemble des bénéficiaires, puisqu’ils obtiennent 81,1 % des financements ANR dont 24,6 % pour les universités (la part de la recherche publique s’accroît par rapport à 2006 où elle était de 77,9 % dont 24 % pour les universités). La part des principaux organismes de recherche passe de 38 % en 2006 à 40 % en 2007. Les universités sont particulièrement présentes dans le secteur non thématique (34,1 % du total des financements).
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 Les dépenses de rémunération (46,71 %) constituent la première destination des financements accordés par l’agence, les dépenses de rémunération des personnels contractuels dans les établissements publics de recherche (hors EPIC) expliquant en grande partie cette situation. L’année 2007 a été la première année de versement d’un « préciput », destiné aux organismes de rattachement des équipes partenaires des projets de recherche, pour un montant de 22,4 millions d’euros.
 
@@ -328,7 +315,6 @@ Systématisant une démarche déjà engagée par plusieurs institutions, la lett
 Cette réorganisation concerne prioritairement le CNRS et l’INSERM.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 C’est ainsi que le CNRS se réorganise en neuf instituts correspondant chacun à un domaine cohérent – mathématique et application, physique et nano-sciences, chimie, technologies, informatique, environnement et biodiversité, sciences de l’univers, physique des particules, sciences humaines et sociales.
 
@@ -343,7 +329,6 @@ Une des principales missions de ces instituts est de réaliser un état des lieu
 Dans le cadre de cette mission, ces instituts sont chargés d’une coordination nationale et doivent associer étroitement des représentants des différents opérateurs concernés par les domaines thématiques, CNRS, CEA, INRA, IRD, CIRAD, les fondations et des agences de financement.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 Cette réorganisation n’est pas sans poser des problèmes de périmètre. Le principal concerne les sciences du vivant, l’INSERM faisant valoir qu’il a reçu une mission très globale en ce domaine, tandis que le CNRS relève à juste titre que ces sciences se sont étendues à un nombre considérable de secteurs dont certains n’ont que peu de liens avec la recherche médicale. Il en va de même dans le domaine des sciences et technologies du logiciel où l’INRIA et le CNRS ont également développé des compétences.
 
@@ -368,7 +353,6 @@ Plusieurs éléments devraient contribuer à corriger progressivement cette situ
 - la mise en œuvre des lois de 2006 sur la recherche, avec en particulier la création des pôles de recherche et d’enseignement supérieur et la mise en œuvre des réseaux thématiques de recherche avancée, et de 2007 sur l’enseignement supérieur.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 On notera qu’à la suite de l’appel à propositions lancé le 22 mai 2006, treize dossiers de réseau thématique de recherche avancée (RTRA) sur les trente-huit présentés ont été retenus et ont, depuis lors, tous été créés. Ces RTRA, qui ont été créés sous la forme de fondations de coopération scientifique (FCS) réunissent 10 universités, 8 organismes de recherche, 17 écoles ou institutions et 13 entreprises industrielles ;
 
@@ -395,7 +379,6 @@ L’Agence d’évaluation de la recherche et de l’enseignement supérieur (AE
 - évaluer les formations et les diplômes des établissements d'enseignement supérieur ;
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 - enfin, valider les procédures d'évaluation des personnels des établissements et organismes mentionnés ci-dessus et donner son avis sur les conditions dans lesquelles elles sont mises en œuvre.
 
@@ -422,7 +405,6 @@ o Unités de la vague C (près de 700 unités dont les équipes d’accueil
 ont été évaluées pour la première fois par des comités d’experts)
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Évaluation des formations :
 
@@ -439,7 +421,6 @@ Cependant, je m’interroge sur les raisons du maintien complet des équipes et 
 Le plafond d’emplois de l’AERES comporte 42 temps pleins de chercheurs et enseignants-chercheurs et 70 postes administratifs, ce qui devient insuffisant eu égard aux demandes d’interventions nouvelles, émanant d’autres ministères, auxquelles elle devra répondre. Le redéploiement de postes des organismes vers l’Agence conforterait la rénovation de la politique d’évaluation lancée avec succès par le ministère.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 IV.– L’AMÉLIORATION DES CARRIÈRES SCIENTIFIQUES ET LES
 
@@ -466,7 +447,6 @@ C.– LA RÉNOVATION DE L’EMPLOI SCIENTIFIQUE
 Le ministère a ouvert un « chantier » sur l’attractivité des carrières de la recherche, parallèlement à la réflexion menée dans le secteur de l’Enseignement supérieur. Deux rapports seront soumis à la concertation préalable à la réforme des carrières scientifiques : le rapport élaboré par la commission présidée par M. Rémi Schwartz, portant sur « l'avenir des personnels de l'enseignement supérieur », ainsi que le rapport établi par l'Académie des sciences, sur « l'attractivité des carrières de la recherche ». Ces rapports ont permis d’établir les objectifs de la réforme future, parmi lesquels on citera l’encouragement de l'excellence afin de rendre plus attractives les fonctions de recherche, le rapprochement des carrières des chercheurs et des enseignants-chercheurs, améliorer l’évaluation de l’ensemble des activités tant pédagogiques que de recherche, développer la mobilité, notamment.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 La politique de gestion prévisionnelle de l’emploi scientifique devra être liée à la stratégie nationale de recherche et d’innovation, dont la définition va être élaborée prochainement pour la période 2009-2012. Cette révision de la stratégie doit établir les défis à relever, établir les priorités et allouer les financements publics de manière cohérente avec les nouveaux axes qui seront établis. Le lien entre stratégie de recherche et moyens en personnel chercheur est dans cette tâche particulièrement important, dans la mesure où plus de 14 500 enseignants-chercheurs et de chercheurs des EPST devraient partir à la retraite dans les cinq prochaines années ; il conviendra donc de faire des choix engageant l’avenir quant au renouvellement des postes ou aux redéploiements souhaitables en fonction des priorités de la recherche française.
 
@@ -479,7 +459,6 @@ L’article L. 954-2 du code de l’éducation, issu de l’article 19 de la loi
 Je souhaite que cette possibilité soit également ouverte aux directeurs généraux des organismes de recherche ; un amendement en ce sens avait été adopté lors de l’examen du projet de loi de finances pour 2008. Cet amendement prévoyait que « Dans un délai de six mois suivant la promulgation de la présente loi, le Gouvernement présente un rapport aux commissions chargées des Finances de chacune des assemblées parlementaires pour déterminer les conditions dans lesquelles les personnels titulaires des établissements publics scientifiques et technologiques de recherche pourront percevoir des rémunérations complémentaires financées sur les ressources autres que celles provenant de la subvention pour charges de service public, ainsi que les modalités selon lesquelles le conseil d’administration desdits établissements fixera les critères d’attribution de ces rémunérations complémentaires. »
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Je considère que cette question demeure plus que jamais actuelle, et prend acte de l’annonce par la ministre de l’Enseignement supérieur et de la recherche de prochaines mesures de réforme des statuts des personnels de la recherche.
 
@@ -496,7 +475,6 @@ L’article L. 954-3 de la loi déjà citée permet, dès le 1er janvier 2009, a
 Les établissements publics scientifiques et technologiques peuvent quant à eux recourir à des agents contractuels recrutés en application des dispositions du décret n° 86-83 du 17 janvier 1986 relatif aux dispositions générales applicables aux agents non titulaires de l'État pris pour l'application de l'article 7 de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l'État. Les agents contractuels sont engagés par contrat à durée déterminée de trois ans renouvelable une fois dans la limite de six ans. Si, à l'issue de cette période maximale de six ans, ces contrats sont reconduits, ils ne peuvent l'être que par décision expresse et pour une durée indéterminée.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 J’avais pris position dès 2007 en faveur de l’extension rapide de cette faculté aux organismes publics de recherche. Le comité de modernisation des politiques publiques du 11 juin 2008 a pris une décision favorable à une telle évolution des statuts des personnels de la recherche, c’est pourquoi il sera proposé un amendement visant à franchir rapidement ce pas et permettre aux organismes d’attirer par des contrats adaptés et favorables les chercheurs prometteurs, tant français qu’étrangers, dont les compétences seront utiles au développement d’un projet de recherche.
 
@@ -505,7 +483,6 @@ Les mesures récemment annoncées par la ministre – le contrat de travail pour
 * *          *
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 V.– LES ENJEUX DE LA POLITIQUE SPATIALE
 
@@ -522,7 +499,6 @@ D’abord, celui de la gouvernance de l’Union européenne dans le domaine de l
 Ce double engagement, qui est un moment important de la construction européenne, devrait, me semble-t-il, conduire à renforcer et à clarifier à la fois le rôle et l’organisation de la Commission – qui devrait être dotée d’une véritable task force en ce domaine – et la pérennité des financements nécessaires – qui ne sont pas des financements purement spécifiques, mais qui, compte tenu de la diversité des applications, concernent un large éventail de politiques européennes. On ne doit pas oublier que les États-unis consacrent aujourd’hui à l’espace six fois plus de moyens que l’ensemble de l’Europe.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 Ensuite, j’aborderai le sujet des relations avec nos partenaires. La France a été pionnière dans la politique spatiale européenne. Elle a mis en œuvre d’importants budgets et développé une capacité industrielle forte. Elle souhaite aujourd’hui légitimement voir s’affirmer la dimension proprement européenne de la politique spatiale. D’autres partenaires, et notamment l’Allemagne, sont entrés un peu plus tard dans cet effort, mais consacrent aujourd’hui des budgets très importants à l’espace et restent, pour l’heure, attachés à la théorie intergouvernementale du juste retour. Il parait indispensable qu’un dialogue approfondi sur les financements et sur les projets permette de dépasser ces divergences. L’affirmation d’une véritable politique industrielle commune à l’échelle de l’Europe pourrait être l’un des éléments propres à retrouver une plus grande cohésion.
 
@@ -531,7 +507,6 @@ On ne saurait enfin sous-estimer la dimension sécurité ou défense de la polit
 Enfin, à l’heure où les États-unis, la Russie et la Chine manifestent un intérêt renouvelé pour les vols habités, l’Europe pourra-t-elle durablement se permettre de rester en retrait ?
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 # EXAMEN EN COMMISSION
 
@@ -554,7 +529,6 @@ M. Daniel Garrigue, rapporteur spécial. La loi relative aux libertés et respon
 La Commission adopte cet amendement.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 M. le rapporteur spécial émet ensuite un avis favorable à l’adoption des crédits relatifs aux Politiques de la recherche, sur lesquels la Commission se prononcera le 22 octobre 2008 dans le cadre du vote sur l’ensemble des crédits de la mission Recherche et Enseignement supérieur.
 
@@ -567,7 +541,6 @@ La Commission adopte ces observations.
 Au cours de sa séance du mercredi 22 octobre 2008 à 8 heures 30, ayant reçu l’avis favorable des rapporteurs spéciaux MM. Laurent Hénart et Daniel Garrigue, et M. Alain Claeys s’en étant remis à la sagesse de la Commission, la commission des Finances a adopté les crédits de la mission Recherche et enseignement supérieur.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 OBSERVATIONS ADOPTÉES PAR LA COMMISSION
 
@@ -584,12 +557,10 @@ Aussi souhaite-t-elle que l’effort de clarification de l’organisation et du 
 5 – La commission des Finances se félicite du renforcement des missions et des moyens confiés à OSEO en direction des PME. Elle souhaite toutefois qu’à côté de la priorité indispensable de financement des PME, OSEO continue à assumer pleinement ses responsabilités en matière d’encouragement et de soutien à l’innovation.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 6 – La commission des Finances demande au Gouvernement de réexaminer la situation des pôles de compétitivité qui n’ont atteint que partiellement leurs objectifs et de ceux qui doivent faire l’objet d’une reconfiguration. La dimension internationale acquise par les pôles doit constituer un élément fondamental de l’appréciation, ainsi que leur faculté d’attirer les financements privés ; en outre leur nombre élevé rend plus difficile leur accès à la dimension internationale qui doit s’inscrire dans une véritable stratégie de développement. La valeur ajoutée des pôles doit être de faire progresser le développement scientifique et économique du territoire qui les accueille. Une politique de fédération des pôles entre eux pourrait également être encouragée, pour leur conférer une taille critique et une meilleure visibilité.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 Article 66
 
@@ -616,7 +587,6 @@ La mobilisation de l’ensemble des acteurs pour cette nouvelle politique a ét�
 Durant la première phase 2005-2008, les pôles ont pour la plupart concentré leurs efforts sur la préparation, la labellisation interne et la présentation des projets de R&D pour répondre aux appels à projets des financements publics. Ils ont également mis en œuvre des actions mutualisées au bénéfice de leurs membres, notamment en matière de coopération internationale.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Pour soutenir l’émergence et le développement des pôles de compétitivité, l’État a mobilisé 1,5 milliard d'euros sur la période 2006 à 2008, pour le financement des projets de R&D, le fonctionnement et l’animation des pôles.
 
@@ -639,7 +609,6 @@ La répartition des fonds alloués par l’État entre les pôles bénéficiaire
 L’analyse des projets retenus de 2005 à 2007 montre une concentration thématique sur les secteurs des techniques de l’information et de la communication (TIC : 36 %) et image/multimédia (12 %), aéronautique/spatial (11 %), biotechnologies/médecine (12 %), et transports (10 %), qui recueillent plus de 80 % des crédits. Cette concentration est conforme aux principaux enjeux de l’économie française pour demain.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 # II.– Les perspectives pour une seconde phase des pôles
 
@@ -662,7 +631,6 @@ Comme le Président de la République l’a annoncé le 26 juin 2008 à Limoges,
 Cette enveloppe globale est ainsi répartie :
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 - crédits d’animation (financement structures de gouvernance et actions collectives) : 50 millions d’euros ;
 
@@ -685,7 +653,6 @@ M. Bruno Le Maire. Je partage l’avis de M. le rapporteur spécial. La dynamiqu
 Par ailleurs, ces pôles n’ont de sens que s’ils possèdent une dimension internationale, voire mondiale. Or beaucoup d’entre eux ne répondent pas à cette exigence et n’arrivent pas à atteindre l’objectif qui leur est assigné, c’est-à-dire de tirer vers le haut un territoire en créant une synergie entre recherche, industrie et économie.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 M. le président Didier Migaud. J’approuve totalement ces observations. Nous ne pouvons pas nous contenter de proroger le dispositif.
 
@@ -704,7 +671,6 @@ La Commission adopte cet amendement.
 * *          *
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 AMENDEMENTS ADOPTÉS PAR LA COMMISSION
 
@@ -742,7 +708,6 @@ Mission Recherche et enseignement supérieur
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 EXPOSÉ SOMMAIRE
 
@@ -765,7 +730,6 @@ Toutefois, cette évolution juridique n’aurait pas pour effet d’accroître l
 Une économie de 10 000 euros en moyenne pourrait être réalisée par emploi, car ce dernier ne mobiliserait plus sur la subvention de l’État que 50 000 euros en moyenne par an au lieu de 60 000. C’est pourquoi il est proposé de réduire la subvention pour charges de service public au titre du programme Recherches scientifiques et technologiques pluridisciplinaires et au titre du programme Recherche dans le domaine de la gestion des milieux et des ressources.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 Amendement n° II-24 présenté par M. Daniel Garrigue, Rapporteur spécial au nom de la commission des Finances :
 
@@ -813,7 +777,6 @@ Alors que deux chercheurs issus de cet institut viennent de recevoir le prix nob
 Une réduction égale des crédits sera portée au programme Recherche dans le domaine des transports, de l’équipement et de l’habitat, qui peut être portée à l’action Recherche et développement dans le domaine de l’aéronautique civile dont les opérateurs disposent de ressources propres importantes renforcées par les récents succès de l’industrie aéronautique.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Amendement n° II-25 présenté par M. Daniel Garrigue, Rapporteur spécial au nom de la commission des Finances :
 
@@ -842,7 +805,6 @@ Afin de conférer aux dispositions du d. de l’article 244 quater B II du CGI u
 La perte de recettes pour l’État est compensée à due concurrence par la création d’une taxe additionnelle aux droits visés aux articles 575 et 575 A du CGI.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 ANNEXE
 

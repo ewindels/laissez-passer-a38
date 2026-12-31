@@ -32,7 +32,6 @@ errata: []
 # Observations définitives
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Économie
 
@@ -51,7 +50,6 @@ Graphique n° 2 : Dépenses fiscales et budgétaires de la mission
 Économie en 2019 (en Md€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ÉCONOMIE 3 -->
 
 ## Synthèse
 
@@ -72,7 +70,6 @@ Comme la Cour le relève depuis plusieurs années, la mission Économie concerne
 [^1]: 1 Direction générale des entreprises (DGE), direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), Autorité de la concurrence, Autorité de régulation des communications électroniques et des postes (ARCEP), etc.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 La maquette budgétaire de la mission a évolué : l’architecture du programme 134 a été simplifié en PLF pour 2019 avec la réduction du nombre de ses actions de 13 à 8. Le PLF 2020 ne simplifie pas davantage la maquette, mais des travaux ont été lancés en 2020 sur la gouvernance de la mission dans l’objectif de mettre en cohérence les politiques publiques liées à l’innovation, l’aide aux entreprises hors innovation et à la régulation et aux contrôles. Aussi, la Cour recommande de poursuivre les efforts engagés afin de clarifier l’architecture des missions ou des programmes concourant au soutien des entreprises (recommandation n° 1 reformulée).
 
@@ -85,7 +82,6 @@ L’année 2019 s’est en effet articulée autour de trois axes : la rationalis
 [^2]: 2 À périmètre constant, en budgétisation (-8,8 % en AE et -1,7 % en CP) et en exécution (-12,6 % et -8,8%)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ÉCONOMIE 5 -->
 
 Plusieurs évaluations de dispositifs d’intervention, ont été conduites et ont débouché sur des évolutions (gestion extinctive du FISAC et des « actions collectives » de soutien des filières de la DGE, projets de réforme des centres techniques industriels et comités professionnels de développement économique, etc.), mais elles doivent être finalisées notamment pour les dépenses d’intervention récemment prises en charge par le programme 134. La recommandation n° 2, reformulée, prévoit d’accroître la lisibilité des dispositifs d’intervention gérés à titre principal par la direction générale des entreprises et d’assurer un meilleur suivi de ceux confiés à des opérateurs externes.
 
@@ -94,7 +90,6 @@ Plusieurs évaluations de dispositifs d’intervention, ont été conduites et o
 Pour mémoire, le programme 343, créé en 2015, a pour objet de subventionner les « réseaux d’initiative publique » (RIP) du plan France très haut débit (PFTHD). Ce dernier est doté d’une enveloppe de dépense de 3,3 Md€ d’ici 2022. Le programme 343 complète à hauteur de 2,4 Md€ les crédits pour les RIP du fonds national pour la société numérique (FSN), fonds sans personnalité juridique géré par la Caisse des dépôts et consignations et doté de 900 M€ par l’ex programme 323 (PIA 1). Depuis 2016, de nouveaux projets (programme continuité territoriale numérique, programme cohésion numérique notamment) se sont ajoutés à la liste des dépenses éligibles au financement PIA de l’action 01 du FSN. En l’absence de financement par des crédits PIA, ces dépenses s’effectuent sur l’enveloppe initialement affectée aux RIP (900 M€) et ont été compensées par le programme 343.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’année 2019 a été la première année de décaissement des crédits de paiement du programme 343, à hauteur de 18 % des crédits votés en LFI (écart de 133,37 M€), alors que l’enveloppe du PIA 1 n’a finalement pas été intégralement consommée. En outre, le suivi est assuré sans distinction entre programmes, ce qui ne facilite pas les prévisions pluriannuelles de consommation des crédits du programme 343. L’enjeu est de taille, car 385 M€ de CP sont prévus en exécution 2020 sur le programme 343 et il a été annoncé en octobre 2019 la réouverture du guichet RIP avec de nouvelles modalités, financé par recyclage d’engagements antérieurs non utilisés. Aussi, la Cour recommande de rendre compte de façon détaillée dans les documents budgétaires de l’utilisation des crédits du programme 343 - Plan France Très haut débit et du PIA 1 et d’en améliorer le pilotage et le suivi (recommandation n° 3 reformulée).
 
@@ -107,7 +102,6 @@ Les subventions pour charges de service public versées aux opérateurs s’éta
 Si l’Institut national de la propriété intellectuelle (INPI) ne bénéficie pas de subvention budgétaire, sa gestion n’en doit pas moins être améliorée, comme la Cour l’a souligné dans un référé du 27 mai 2019. Il conviendrait en particulier de garantir la sécurité juridique du montant des redevances en justifiant le lien entre leur niveau et le coût des services rendus.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ÉCONOMIE 7 -->
 
 ##### 5) Des dépenses fiscales de près de 28 Md €, des avancées à poursuivre en matière de suivi et d’évaluation
 
@@ -118,7 +112,6 @@ Si certains progrès sont intervenus sur la période récente, avec en particuli
 Il serait nécessaire par ailleurs d’effectuer une revue de l’ensemble des fonds sans personnalité juridique en lien avec la mission Économie et de procéder au suivi de leurs décaissements annuels (recommandation n° 5, nouvelle).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # RECOMMANDATIONS
 
@@ -133,7 +126,6 @@ Recommandation n° 4 (direction du budget, direction de la législation fiscale 
 #### Recommandation n° 5 (direction du budget, responsables de programme, nouvelle) : Effectuer une revue de l’ensemble des fonds sans personnalité juridique en lien avec la mission et procéder au suivi de leurs décaissements annuels.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ÉCONOMIE 9 -->
 
 ## Sommaire
 
@@ -146,7 +138,6 @@ Introduction ...................................................................
 3 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SOUTIEN AUX ENTREPRISES ET À L’ÉCONOMIE . 60 3.1 Les dépenses fiscales ............................................................ 60 3.2 Les opérateurs et les taxes affectées ..................................... 71 3.3 Les programmes d’investissements d’avenir et les fonds sans personnalité juridique ........................................................... 83
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -165,7 +156,6 @@ En LFI pour 2019, cette mission représente 1,77 Md€ en AE et 1,94 Md€ en CP
 [^4]: 4 Agence nationale des fréquences (ANFR), Établissement public national pour l’aménagement et la restructuration des espaces commerciaux et artisanaux (EPARECA), Institut national de la propriété intellectuelle (INPI) et Business France.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ÉCONOMIE 11 -->
 
 \2018. Le coût des dépenses fiscales rattachées à titre principal à la mission est estimé à 27,9 Md€ pour 2019.
 
@@ -174,7 +164,6 @@ Schéma n° 1 : Mission Économie (exécution 2019 en CP)
 Source : Cour des comptes d’après Chorus et documents budgétaires (annexes au PLF pour 2020, retraitements Cour)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -187,7 +176,6 @@ Comme la Cour le relève depuis plusieurs années, la mission Économie concerne
 La difficulté principale réside dans la lisibilité du programme 134 - Développement des entreprises et régulations qui regroupe les instruments de soutien aux entreprises, en particulier les petites et moyennes entreprises des secteurs de l’industrie, du commerce, de l’artisanat, et des services du tourisme. Les crédits sont gérés par six entités, aux missions et moyens d’intervention variés pour soutenir les entreprises et plus généralement l’économie. En outre, il ne permet pas d’embrasser d’un seul regard l’ensemble des actions conduites au service des entreprises, car des outils de soutien relèvent d’autres programmes au sein d’autres missions, à l’instar du programme 192 - Recherche et enseignement supérieur en matière économique et industrielle et du programme 423 - Accélération de la modernisation des entreprises qui fait partie de la mission des Investissements d’avenir. Ce morcellement ne permet pas d’évaluer aisément l’effort de l’État en faveur des entreprises.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ÉCONOMIE 13 -->
 
 Graphique n° 1 : Les gestionnaires du programme 134
 
@@ -224,7 +212,6 @@ La maquette du programme 134 a été simplifiée entre le PLF 2018 et le PLF 201
 Une réflexion est conduite en 2020 sur la gouvernance de la mission en poursuivant un objectif de mise en cohérence des politiques publiques autour de trois thématiques : l’innovation, l’aide aux entreprises hors innovation, et la régulation et les contrôles. Les modifications d’architecture impliquent des évolutions d’organisations ou d’objectifs stratégiques à définir précisément et à stabiliser. En outre, le rattachement des dépenses de personnel et des emplois de la DLF au programme 305 pourrait être revu, les personnels étant des agents DGFiP. La Cour appelle donc à mener à son terme la réflexion engagée et renouvelle sa recommandation, en la reformulant, en vue d’une clarification de l’architecture des missions ou des programmes concernés.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### Recommandation n° 1 : (Responsables de programme, reformulée) Poursuivre la clarification de l’architecture des missions ou des programmes concourant au soutien des entreprises.
 
@@ -237,7 +224,6 @@ Comme en 2018, les mesures de périmètre et de transfert affectant la mission �
 Pour le programme 134, les transferts en PLF s’élèvent à 0,52 M€ : un au titre de la nouvelle mission de contrôle de l’ANSSI confiée à l’Autorité de régulation des communications électroniques et des Postes, ARCEP (+ 0,15 M€ en HT2, + 0,17 M€ en T2 pour 2 ETPT), et un pour le programme 333 - Moyens mutualisées et administrations déconcentrées (- 0,18 M€ en HT2, – 0,08 M€ en T2, – 1 ETPT).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ÉCONOMIE 15 -->
 
 #### 1.1.3 Une budgétisation en nette baisse par rapport à 2018 hors programme France Très haut débit, facilitée par des débudgétisations
 
@@ -264,7 +250,6 @@ i) Des débudgétisations à hauteur de 45,1 M€
 La budgétisation 2019 est marquée par la suppression de la dotation budgétaire allouée à l’activité garantie de prêts de Bpifrance Financement (- 40,9 M€). Cette activité vise à garantir les banques commerciales pour des prêts qu’elles accordent aux PME et TPE en France (9 Md€ de prêts par an), notamment pour financer les projets les plus difficiles, comme la constitution d’actifs immatériels ou les phases de création d’entreprises. Depuis 2015, cette activité est financée par l’État et Bpifrance de différentes manières (cf. 2.1.1) dont une dotation budgétaire. En 2019, le financement de l’activité garantie repose entièrement sur le recyclage des dividendes de l’État issus de l’EPIC Bpifrance et sur la réutilisation des fonds disponibles dans certains fonds de garantie, ce qui représente une débudgétisation complète de l’activité.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 De même, le rattachement des missions de soutien public à l’entreprenariat de l’Agence France Entrepreneur (AFE, 4,2 M€) et de la Caisse des dépôts et consignations (plus de 20 M€) à Bpifrance a été réalisé sans compensation budgétaire. Bpifrance a repris ces missions au 1er janvier 2019 sur ses fonds propres (cf. 2.1.1).
 
@@ -277,7 +262,6 @@ Peuvent également être notées : la baisse de la compensation versée en contr
 [^5]: 5 Le réseau des CCI poursuit sa rationalisation et sa réorganisation débutée début 2017, dans le cadre de la loi du 14 mars 2016 relative aux réseaux des CCI et des CMA qui permet de mettre en place des mutualisations régionales et de rationaliser les conditions dans lesquelles elles exercent leurs missions.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ÉCONOMIE 17 -->
 
 iii) des économies de constatation (-9,5 M€)
 
@@ -296,7 +280,6 @@ Pour le programme 343, la budgétisation 2019 est la première année où des ou
 Pour le programme 220, les économies s’inscrivent dans le cadre du contrat avec la direction du budget et le secrétariat général des MEF et du schéma d'emplois égal à – 67 ETP, assorti d'une évolution du plafond d'emplois égale à – 94 ETPT (dont 31 ETPT lié à la mise en œuvre de l’article 11 de la loi de programmation des finances publiques 2018-2022, cf. infra).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Pour le programme 305, la LFI pour 2019 est en baisse de 1,6 % en CP. Outre le transfert au ministère de l’Europe et des affaires étrangères, les principales variations en HT2 sont : une réduction d’environ 4 M€ du coût total des prestations réalisées pour le compte de l’État par la Banque de France et un relèvement d’environ 5 M€ des crédits d’études de l’Agence des participations de l’État (APE) du fait de la prise en charge de dépenses précédemment imputées sur le compte d’affectation spéciale 731 - Opérations en capital intéressant les opérations financières de l’État.
 
@@ -323,7 +306,6 @@ La réserve de précaution initiale (0,5 % pour les dépenses de personnel, et 3
 [^6]: 6 S’agissant du programme 220, l’annulation des crédits de titre 2 n’a porté que sur les crédits hors CAS Pensions. La réserve T2 CAS Pensions a été dégelée en fin d’exercice, mais n’a pas été consommée.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ÉCONOMIE 19 -->
 
 #### 1.2.2 Les mouvements de crédits en gestion sont de montants peu élevés par rapport à 2018
 
@@ -336,7 +318,6 @@ L’ensemble des mouvements opérés en gestion sont présentés en détail dans
 Les annulations ont porté sur 1,8 % des crédits initiaux contre 3 % en 2018. Les crédits non consommés sont plus importants que l’année dernière : ils s’élèvent à 164,19 M€ en CP, contre 46,83 M€ en 2018, du fait principalement de la non-consommation de 133,37 M€ par le programme 343 en raison de retards de cadencement des projets. Le montant des fonds de concours a diminué d’un peu plus de 18 %. Le programme 134 a reçu 4,14 M€, dont 4,03 M€ au titre du service « Guichet
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Entreprises » correspondant à une contribution de l’Institut national de la propriété industrielle (INPI). Pour l’Insee, des rattachements tardifs d’attributions de produits ont été observés pour un montant de 2,2 M€, dont 1,1 M€ rattaché début 2020 au titre de la gestion 2019.
 
@@ -364,7 +345,6 @@ La loi de programmation des finances publiques (LPFP) 2018-2022 a fixé le plafo
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ÉCONOMIE 21 -->
 
 #### 1.3.2 L’écart entre les crédits initiaux et les crédits consommés est faible
 
@@ -375,7 +355,6 @@ Source : Cour des comptes
 L’écart est faible entre la LFI pour 2019 et son exécution : 40,48 M€ en AE et 153,48 M€ en CP, soit respectivement 2,4 % et 8,6 % des crédits de la mission, contre 105,4 M€ en AE et 53,21 M€ en CP en 2018. Il montre une gestion des crédits de la mission sans dépense exceptionnelle en cours de gestion, hors programme 343 responsable les deux années des écarts plus importants (AE en 2018 et CP en 2019). Ce ne fut pas toujours le cas, car la mission a connu le redéploiement de 800 M€ du PIA via le programme 343 pour le CAS PFE (2015) et la recapitalisation d’Areva pour 1 500 M€ en AE=CP (2017).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t198 pages=22 -->
 - **Titre** : Tableau n° 4 : Total des dépenses de la mission Économie
@@ -395,7 +374,6 @@ Les crédits consommés entre 2018 et 2019 baissent à périmètre constant de 1
 L’exécution de la mission Économie pour 2019 est comparable à l’étiage de l’année 2016, le ressaut de 2017 s’expliquant par la prise en charge en cours de gestion de la recapitalisation d’Areva pour 1 500 M€ en AE/CP par le programme 134.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ÉCONOMIE 23 -->
 
 Graphique n° 4 : Exécution 2015-2019 (en Md€ de CP)
 
@@ -408,7 +386,6 @@ Pour la première année de décaissements budgétaires des crédits du programm
 La non-consommation d’AE sur le programme en 2019 résulte des reprises d’engagement permises par les économies constatées sur les dépenses relatives aux projets de RIP (écart entre montant des décisions d’accord préalable de principe et décision de financement, etc.). Le Gouvernement ayant décidé de réengager tous les reliquats disponibles pour soutenir de nouveaux projets RIP, l’ensemble des reports 2019 sur 2020 a été demandé, soit 76,6 M€ (cf. 2.2).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Pour le programme 134, la consommation du programme s’est établie à 872,69 M€ en AE et 902,33 M€ en CP, laissant un disponible de 9,90 M€ en AE et 16,83 M€ en CP.
 
@@ -429,7 +406,6 @@ Pour le programme 220 relatif à l’Insee, le taux d’exécution des CP s’é
 [^7]: 7 Écart entre l’exécution et les crédits disponibles.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ÉCONOMIE 25 -->
 
 Le plafond de la masse salariale a été respecté grâce à un suivi et à un pilotage rigoureux face à une progression importante des personnels contractuels au regard des personnels titulaires, une vacance structurelle minorée et la prise en charge de mesures catégorielles pour 0,30 M€ (cf. 1.3.4.1). S’agissant des crédits HT2, les principaux facteurs d’évolution sont : la suppression des loyers budgétaires (-8,7 M€), l’augmentation de dotation forfaitaire de recensement (DFR) du fait de l’organisation en 2019 du recensement quinquennal de la Nouvelle-Calédonie (+2,1 M€) et les sujets immobiliers (engagement de baux pluriannuels, notamment Besançon et Reims, et acquisition des nouveaux locaux de Mayotte).
 
@@ -440,7 +416,6 @@ Pour le programme 305, l’exécution 2019 a été marquée par : le respect des
 En 2019, la mission Économie se compose principalement de dépenses : de personnel (50,5 % des CP), de fonctionnement (29,6 %) et d’intervention (19,8 %), et marginalement d’investissement (0,2 %).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Graphique n° 5 : Dépenses 2015-2019 de la mission par titre (CP, M€)
 
@@ -451,7 +426,6 @@ Source : Cour des comptes
 Représentant la moitié des CP de la mission, les dépenses de personnel s’établissent à 901,5 M€ en 2019. Deux programmes concentrent plus de 80 % de ces dépenses (graphique n° 6) : celui relatif à l’Insee et celui portant la masse salariale des agents de la DGCCRF et de la DGE.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ÉCONOMIE 27 -->
 
 Graphique n° 6 : Répartition par programme et évolution des dépenses
 
@@ -508,7 +482,6 @@ Graphique n° 7 : Plafond d’emplois de la mission et exécution
 [^10]: 10 000
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Ce mouvement s’est accentué en 2019, avec une cible fixée à 11 540 ETPT, en baisse de 4 % par rapport au plafond défini pour 2018 (12 018 ETPT), sous l’effet principalement de deux réformes engagées dans le cadre du programme « Action publique 2022 » :
 
@@ -529,7 +502,6 @@ Si le plafond d’emplois tel que défini en LFI 2019 s’élève à 11 540 ETPT
 [^9]: 9 Article 11 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques (LPFP) pour les années 2018 à 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ÉCONOMIE 29 -->
 
 192 (mission Recherche et enseignement supérieur). En conséquence, le plafond d’emplois de la mission a été porté de fait à 11 535 ETPT pour 2019. Cette modification a été prise en compte pour la construction du PLF 2020.
 
@@ -552,7 +524,6 @@ Les trois programmes comportant des dépenses de personnel ont respecté leur pl
 Ainsi, les objectifs fixés dans le cadre de la LFI ont été atteints et même dépassés (baisse de 2,6 % entre l’exécution 2018 et 2019), avec une diminution des ETP supérieure aux objectifs fixés dans le cadre du schéma d’emplois (- 326 ETP en exécution 2019, par rapport à une cible de -264, cf. tableau n° 6), qui a contribué à diminuer la masse salariale à hauteur de 13,2 M€ (infra). C’est en particulier le cas pour le programme 134 – Développement des entreprises et régulations, dont la sur-exécution du schéma d’emploi (graphique n° 8) s’inscrit dans un contexte de profonde réforme de la DGE, marquée par la réorganisation des activités des « pôles 3E » des Direccte et la transformation de l’administration centrale. Ainsi, les départs de la DGE ont été supérieurs à la cible sur les « pôles 3 E » et, dans le même temps, les recrutements induits par la transformation de la direction générale n’ont pas été réalisés en 2019 et seront reportés sur 2020, selon la direction du budget.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Graphique n° 8 : Schéma d’emplois de la mission en 2019 (en ETP)
 
@@ -596,7 +567,6 @@ Exécuté 2019
 S’agissant des quatre opérateurs de l’État relevant de ce programme, dont l’INPI et Business France (cf. section 3.2), les objectifs fixés en matière de plafonds d’emplois ont été respectés (2 439 ETPT) et la baisse se poursuivrait en exécution (- 2,7 %).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ÉCONOMIE 31 -->
 
 <!-- tableau id=p031-t198 pages=31 -->
 - **Titre** : Tableau n° 7 : Plafonds et exécution par opérateur en 2018-2019
@@ -656,7 +626,6 @@ Globalement, les dépenses de personnel de la mission Économie ont diminué de 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La diminution de 1,6 % de la masse salariale (670,6 M€, dépenses hors CAS Pensions, présentées dans le graphique n° 10 infra) résulte essentiellement du schéma d’emplois (-13,2 M€) et, dans une moindre mesure, de l’effet du glissement-vieillesse-technicité, dit GVT (- 1,4 M€) et d’autres mesures et rebasages (-1,6 M€). Les dépenses hors CAS Pensions diminuent également à cause du décalage des dates d’entrées qui résulte des difficultés de recrutement rencontrées par certaines structures, telles que l’Autorité de la concurrence.
 
@@ -684,7 +653,6 @@ dépenses de personnel hors CAS Pensions)
 Note : les dépenses 2018 en masse salariale étaient de 681,8 M€, dont 288, 7 M€ pour le P. 134, 270,1 M€ pour le P. 220 et 123 M€ pour le P. 305. Source : données communiquées par le SG des Mef et les responsables de programme
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ÉCONOMIE 33 -->
 
 L’exécution 2019 du programme 134 – Développement des entreprises et régulations se caractérise par une baisse très nette de la consommation liée au schéma d’emplois, une quasi-absence de mesures générales (mécanismes de garantie de pouvoir d’achat/GIPA uniquement) et catégorielles, ainsi que le versement de mesures d’accompagnement en ressources humaines pour les agents concernés par la réforme des « pôles 3E » dans les Direccte. Toutefois, si le BOP de la DGCCRF respecte son plafond d’emplois (2 865 ETPT exécutés contre 2 875 ETPT autorisés) ainsi que son schéma d’emplois (- 45 ETP), les dépenses de personnel de la direction ont dépassé l’enveloppe prévue (tableau n° 9).
 
@@ -693,7 +661,6 @@ Selon les précisions apportées par la direction du budget, le dépassement de 
 -les recrutements d’agents nouvellement entrés sur le marché du travail se sont réduits au profit de profils plus expérimentés, ce qui fait augmenter significativement le GVT négatif : il s’agit de la principale cause de la surconsommation du T2 de la DGCCRF ; - le calibrage des flux d’emplois a également évolué : les recrutements hors concours ont eu lieu plus tôt que prévu en 2019.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t208 pages=34 -->
 - **Titre** : Tableau n° 9 : Consommation des crédits de T2 du programme 134
@@ -725,7 +692,6 @@ Selon les précisions apportées par la direction du budget, le dépassement de 
 La contribution de la mission au compte d’affectation spéciale (CAS) Pensions (230,9 M€ en 2019) est restée en deçà des crédits ouverts à ce titre en LFI (237,4 M€), avec un taux d’exécution de 97,3 %, contre 99,1 % s’agissant des dépenses hors CAS. Les dépenses de CAS Pensions diminuent depuis 2017 (- 2,1 % en 2019), cette baisse étant plus marquée que pour les autres crédits de personnel. Concernant le programme 220, qui porte les crédits de l’Insee, la proportion de personnels contractuels a progressé au cours de l’exercice, entraînant un besoin supplémentaire de crédits hors CAS et, corrélativement, une moindre dépense sur le CAS Pensions.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ÉCONOMIE 35 -->
 
 <!-- tableau id=p035-t199 pages=35 -->
 - **Titre** : Tableau n° 11 : Évolution des dépenses de CAS Pensions depuis 2017
@@ -748,7 +714,6 @@ Cela étant, les montants concernés par cette fongibilité en 2019 restent limi
 [^11]: 11 Le périmètre de la norme « zéro valeur », sous-jacente à la budgétisation, exclut les contributions de l’État au compte d’affectation spéciale (CAS) relatif aux pensions.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### 1.3.4.2 Dépenses de fonctionnement
 
@@ -770,7 +735,6 @@ Pour le programme 305, les dépenses de fonctionnement comprennent la rémunéra
 Pour le programme 134, elles sont principalement constituées des dépenses des deux AAI portées par le programme et sur les crédits métiers de la DGCCRF (frais de déplacement, informatique, formations). Pour l’Autorité de la concurrence, ses mesures d’économie réalisées depuis 2012 ont trait à la mutualisation des achats en recourant au maximum aux procédures marchés existants de la DAE et l’UGAP. En 2019, le rattachement au marché interministériel de transports et d’hébergement a permis de réduire les coûts de chacune des missions de l’ADLC. Pour l’ARCEP, l’installation dans de nouveaux locaux fin 2018 a permis de faire des économies substantielles, de l'ordre de 30 % sur l'ensemble de la durée du bail de 9 ans, avec une réduction d’environ 20 % la surface occupée par l’Autorité.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ÉCONOMIE 37 -->
 
 Pour le programme 220, les efforts de maîtrise des dépenses sont concentrés sur les moyens immobiliers au regard de l’évolution des effectifs. C’est ainsi qu’une discussion a été entamée en 2018 avec le propriétaire des locaux occupés par la direction régionale de la Réunion, qui doit se traduire à terme par une restitution de surfaces et une diminution importante du loyer et des charges sous forme de rétablissements de crédits. De même, pour son implantation à Mayotte pour la mise en place d’un recensement annuel à compter de 2021, l’Insee a privilégié l’achat (1,7 M€ en AE/CP), plus efficient à moyen/long terme. En sens inverse, des évènements imprévus ont dû être pris en charge : le déménagement des locaux à Besançon (3,7 M€ en AE12) et la nouvelle prolongation des locations à Metz en raison du retard des travaux de réhabilitation de l’ancienne gare impériale pour 0,7 M€. Au total, les loyers et les dépenses liées aux implantations de l'Insee s’établissent à 16,1 M€ en 2019 contre 24,0 M€ en 2018, dont 8,7 M€ au titre de la suppression des loyers budgétaires.
 
@@ -783,7 +747,6 @@ Les dépenses d’intervention représentent encore 18,3 % des crédits de la mi
 [^12]: 12 Le futur déménagement de la direction régionale de Bourgogne / Franche-Comté n’interviendra que fin 2020, mais le montage juridique relevant de la préfecture impliquait l’engagement de 12 années de loyers dès 2019.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t198 pages=38 -->
 - **Titre** : Tableau n° 13 : Évolution des dépenses d’intervention 2018/2019
@@ -803,7 +766,6 @@ La compensation carbone au titre de 2018, versée en 2019, a bénéficié à 286
 Les dépenses les plus élevées sont majoritairement des dépenses récemment supportées par le programme 134. Les dépenses « historiques », essentiellement des transferts aux entreprises, sont en forte baisse à l’instar des subventions aux CTI-CPDE (-17,4 %), celles relatives aux mouvements consuméristes (-11,5 %), ou ont été supprimées : l’aide aux départs des commerçants, le comité professionnel de distribution de carburant, et les subventions APCE. Le FISAC (-80,5 % depuis 2014), et les actions collectives (- 84,6 depuis 2015) sont en voie d’extinction (cf. annexe n°5).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ÉCONOMIE 39 -->
 
 L’évaluation des dépenses d’intervention en matière d’aides aux entreprises est conduite dans le cadre d’action publique 2022 et consiste à examiner chacune des aides pour en évaluer l’efficacité. Cela a entrainé la mise en gestion extinctive du FISAC et du dispositif des « actions collectives » en 2019. Le rapport « Plateformes d’accélération vers l’industrie du futur : organisation, missions et financements des centres techniques industriels (CTI) et comités professionnels de développement économique (CPDE) » remis en juin 2019 par Mme Anne-Laure Cattelot et M. Bruno Granjean pourrait notamment conduire à la suppression des dotations budgétaires à compter de 2021. De même, la mission lancée conjointement par les ministères de l’économie et des finances et de la culture pourrait déboucher sur une évolution des dispositifs d’aide à la distribution de presse.
 
@@ -812,7 +774,6 @@ L’évaluation des dépenses d’intervention en matière d’aides aux entrepr
 Pour le programme 220, les dépenses d’intervention relèvent exclusivement du recensement de la population avec la dotation forfaitaire de recensement (DFR), dont les modalités de collecte ont été modernisées depuis 2015. Le développement de la dématérialisation des enquêtes auprès des ménages et des entreprises a permis, notamment, de réduire les coûts de ces enquêtes, la DFR versée par l’Insee aux communes ou aux EPCI concernés diminuant de 13,70 % entre 2019 et 2015 (cf. 2.3). Corrélativement, pour l’Insee, l’allègement des opérations de suivi et de pilotage au profit de contrôles qualité ciblés et d'une amélioration des traitements statistiques a permis de réduire les coûts de personnel comme les coûts de fonctionnement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### 1.3.4.4 Dépenses d’investissement
 
@@ -838,7 +799,6 @@ Pour le programme 134, les dépenses d’investissement porte portent en sur le 
 Comme les années précédentes, près de 95 % des restes à payer reposent sur le programme 343- Plan France Très haut débit du fait du temps nécessaire pour mener à bien les travaux d’infrastructure.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ÉCONOMIE 41 -->
 
 <!-- tableau id=p041-t198 pages=41 -->
 - **Titre** : Tableau n° 15 : Évolution des restes à payer 2019/2020
@@ -861,14 +821,12 @@ Les restes à payer du programme 134 – Développement des entreprises et régu
 Les restes à payer concernent principalement : les aides du dispositif FISAC (11,76 M€), l’engagement du bail de l’ARCEP à hauteur de 17,1 M€, les restes à payer des conventions antérieures à 2019 du commissariat aux communications électroniques de défense CCED (15,7 M€), les « actions collectives » de la DGE (7,8 M€), le bail de l’Autorité de la concurrence (6,7 M€) et les actions des pôles de compétitivité (6,3 M€). Le montant des charges à payer de 2019 sur 2020 est en baisse, car il s’élève à 2,24 M€, contre 3,89 M€ en 2018. Elles portent principalement sur les crédits de la DGE (1,47 M€) au titre notamment des actions d’attractivité de la French Tech (0,45 M€), de l’agence du numérique (0,2 M€), des « actions collectives » de la DGE, des projets informatiques et études pour l’ARCEP (0,38 M€) et la DGCCRF (0,32 M€).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 S’agissant du programme 305 – Stratégie économique et fiscale, le montant des restes à payer qui s’élève à 15,4 M€ est en nette hausse par rapport à 2018, en raison principalement d’engagements réalisés pour les audits de l’APE dont l’exécution a pris du retard et de la gestion pluriannuelle des CP associés aux 7 M€ d'AE ouverts en PLF 2019 au titre de l’installation de l’Autorité bancaire européenne (ABE) à Paris. Sur ces 7 M€ d'AE, 2,5 M€ de CP seulement ont été consommés en 2019 et, pour des années futures, un décalage s’est opéré, réduisant significativement le volume des CP à décaisser en 2020 et augmentant celui des CP des années ultérieures (de 2021 à 2027). Le montant des charges à payer est stable entre 2018 et 2019 (0,1 M€).
 
 S’agissant du programme 220 – Statistiques et études économiques, sur les 43,7 M€ de restes à payer, 40,7 M€ correspondent à des engagements juridiques saisis depuis 2017 encore effectifs : 6,6 M€ correspondent à des dépenses programmées sur l’exercice 2020, essentiellement sous forme de loyers. En miroir, 3 M€ portent sur des engagements juridiques sur années antérieures à 2017 et qui devraient être clôturés. Les charges à payer s’élèvent à 3,2 M€ en CP.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ÉCONOMIE 43 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -881,7 +839,6 @@ L’activité de garantie de prêts de Bpifrance financement, mission d’intér
 Depuis 2013, l’activité garantie de prêts de Bpifrance financement est partiellement financée par l’État. En 2019, elle ne l’est plus par voie de dotation budgétaire. La débudgétisation est complète avec le recours intégral au recyclage des dividendes de l’État issus de l’EPIC Bpifrance et à la réutilisation des fonds disponibles dans certains fonds de garantie (cf. infra). La prise en charge d’une partie du coût de l’activité garantie de prêts par une réduction du dividende versé in fine à l’État, et non par voie de dotation budgétaire, constitue une contraction de dépenses et de recettes sur laquelle il conviendrait de revenir.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t198 pages=44 -->
 - **Titre** : Tableau n° 16 : Financement de l’activité de garantie de Bpifrance (M€)
@@ -904,7 +861,6 @@ La DGE a entamé à l’automne 2018 une démarche de transformation entrée ple
 En 2019, le schéma d’emploi arbitré était de -110 ETP sur le périmètre de la réforme des Direccte pour une sur-exécution à hauteur de -121 ETP. En 2020, le schéma d’emplois a de nouveau été arbitré à -110 ETP sur le périmètre. Parallèlement, les crédits de titre 2 connaissent une baisse sous l’effet du schéma d’emplois : 129,45 M€ en LFI 2018 pour 122 M€ en LFI 2019. En LFI 2020, le montant des crédits a été voté à 118 M€. Par ailleurs, des mesures indemnitaires ont été mises en œuvre afin d’accompagner les agents concernés par la restructuration (0,94 M€ en 2019 financés à hauteur de 0,88 M€ par un abondement du Fonds d’accompagnement interministériel des ressources humaines (FAIRH) et 1 M€ en 2020, financé à 50 % par le FAIRH et à 50 % par le programme 134). Au total, 430 postes devraient être supprimés sur les trois prochaines années.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ÉCONOMIE 45 -->
 
 La DGCCRF s’engage également dans un travail de rationalisation et de recentrage de ses missions sur des tâches à forte valeur ajoutée, tant en administration centrale que dans ses services déconcentrés. Son plan de transformation est en cours d’élaboration, mais d’ores et déjà la direction générale vise de numériser les petits contrôles pour permettre aux personnels de se concentrer sur les contrôles plus pointus qui nécessitent une montée en compétences. En 2020, la DGCCRF souhaite concentrer ses interventions sur les enquêtes au service de la lutte contre les fraudes économiques. Elle ciblera plus particulièrement ses actions en prenant compte les nouveaux modèles économiques et les risques émergents. Cette veille a pour objectif de s’assurer de la loyauté des marchés au bénéfice à la fois des consommateurs et des entreprises.
 
@@ -917,7 +873,6 @@ Pour mémoire, le programme 343, créé en 2015, a pour objet de subventionner l
 En budgétisation 2019, à la mi-2018, les services du responsable de programme prévoyaient l’épuisement des CP du programme 323/PIA 1 au cours de l’exercice 2019 nécessitant d’ouvrir 163,4 M€ de CP complémentaires pour la première fois sur le programme 343. Cette prévision était fondée sur la prévision de consommation des crédits PIA 1, qui s’est avérée moindre que prévue initialement, et sur les besoins de paiement des collectivités. Les échanges entre l’agence du numérique et les collectivités locales ont conduit à réajuster ce montant au second semestre à près de 90 M€. Toutefois, le décaissement de CP en fin de gestion n’a porté que sur 30 M€, soit environ 18 % des crédits budgétés. Comme il reste au 31 décembre 2019, 15 M€ de CP non consommés sur le programme 323/PIA 1, les crédits du programme 343 n’auraient pas dû être mobilisés en complément en 2019.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t346 pages=46 -->
 - **Titre** : Tableau n° 17 : Consommation du FSN et du P343 au 31/12/2019 (en M€)
@@ -936,7 +891,6 @@ Cette forte sous-exécution résulte du retard de plusieurs projets compte tenu 
 Une meilleure budgétisation s’avère d’autant plus nécessaire que, face aux situations disparates des territoires en haut débit, le Gouvernement a annoncé la généralisation de la couverture numérique en fibre optique pour tous les territoires à horizon 2025, en complément de l’objectif de très haut débit pour tous en 2022. Il a également annoncé en octobre 2019 la réouverture du guichet RIP du PFTHD avec de nouvelles modalités de calcul de la subvention d’État, financé par recyclage des retraits d’engagements antérieures (estimées à ce jour à 280 M€). Ces modalités ont fait l’objet d’une consultation publique en décembre 2019 et le nouveau cahier des charges a été publié le 20 février 202013.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ÉCONOMIE 47 -->
 
 En parallèle, pour la zone d’initiative publique, le Gouvernement souhaite accélérer et sécuriser le déploiement du très haut débit avec :
 
@@ -951,7 +905,6 @@ Ce dispositif peut déboucher : - soit sur la confirmation de choix de maîtrise
 [^13]: 13 Arrêté du 7 février 2020 relatif à l'approbation du cahier des charges de l'appel à projets « France très haut débit - Réseaux d'initiative publique - version 2020 ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### 2.2.2 Un pilotage et un suivi des dépenses budgétaires à améliorer
 
@@ -983,7 +936,6 @@ Tableau n° 18 : Écarts entre programmation, crédits disponibles et
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ÉCONOMIE 49 -->
 
 Pour libérer des marges de manœuvre au sein du FSN, l’exécution 2019 est marquée par des désengagements d’AE du fait de :
 
@@ -1015,7 +967,6 @@ L’exercice 2019 est marqué par la forte sous-exécution des CP ouverts, mais 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Recommandation n° 3 : (DGE, direction du budget, reformulée) : Rendre compte de façon détaillée dans les documents budgétaires de l’utilisation des crédits du programme 343 - Plan France Très haut débit et de ceux du PIA 1 et en améliorer le pilotage et le suivi.
 
@@ -1034,7 +985,6 @@ Un contrat pour la période 2019-2022, signé le 6 février 2019, entre l’Inse
 Cette responsabilisation du gestionnaire, corrélée à un assouplissement de certaines modalités de gestion et de contrôle, s’accompagne d’un volet de performance et d’engagements renforcé destiné à s’assurer de la bonne exécution du contrat. La DB et le SG MEF s’engagent sur une trajectoire de crédits et un schéma d’emplois (cf. infra) et offrent à l’Insee une certaine souplesse de gestion (stabilité des taux de mise en réserve, rationalisation du calendrier des réunions, etc.). L’Insee s’engage sur une stratégie de modernisation mesurée par six indicateurs (en plus de ceux du PAP), la mise en œuvre d’indicateurs de bonne gestion financière et une réflexion poussée sur le contrôle interne et la chaîne de dépense. Un rapport annuel sur la gestion de l’année N sera ainsi rendu par l’Insee avant le 15 mars de l’année N+1.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ÉCONOMIE 51 -->
 
 <!-- tableau id=p051-t250 pages=51 -->
 - **Titre** : Tableau n° 20 : Trajectoire des crédits et des emplois de l’Insee
@@ -1057,7 +1007,6 @@ La généralisation du recensement en ligne étant effective depuis 2015 sur tou
 [^14]: 14 En particulier, le taux de réponse par internet au recensement de la population (sous-indicateur) est passé de 46 à 48 % entre 2017 et 2018, avec une prévision actualisée de 52 % pour 2019 (supérieure à la cible de 50 % fixée pour 2022). En outre, le pourcentage d’enquêtes auprès des entreprises utilisant le dispositif Coltrane a crû de 33 % en 2017 à 59 % en 2018, avec une prévision pour 2019 s’élevant à 80 %.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le décret du 15 décembre 2015 relatif aux modalités de calcul de la dotation forfaitaire de recensement (DFR) a mis en place une formule de calcul introduisant un coefficient correctif lié au taux de réponse internet, en complément des deux autres critères habituels (le nombre d'habitants et de logements). Ce coefficient correctif est déterminé chaque année par arrêté du ministre de l'économie et des finances. La DFR pour 2019 s'est élevée à 19,4 M€, contre 22,5 M€ en 2015. La réduction liée à l'augmentation du taux internet a toutefois été en partie compensée par celle du point d'indice de la fonction publique et par celle de la population et des logements.
 
@@ -1082,7 +1031,6 @@ Tableau n° 21 : Impact du taux de réponse par internet sur la baisse de la
 La dotation budgétaire versée à la Banque de France en rémunération des six prestations qu’elle accomplit pour le compte de l’État s’inscrit, depuis 2013, dans une tendance baissière favorisée par la mise en place de réformes, en particulier en matière de traitement du surendettement (mise en œuvre progressive du plan de modernisation du réseau à échéance finale fin 2020, simplification et accélération du traitement du surendettement, dématérialisation des dossiers de surendettement), qui ont permis à la Banque de France de réaliser d’importants gains de productivité et, partant, de réduire ses coûts.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ÉCONOMIE 53 -->
 
 Comme prévu en LFI, 240,7 M€ ont effectivement été versés à la Banque de France, contre 243,9 M€ en 2018, soit une baisse de 1,31 %. En outre, le montant des crédits inscrits pour la Banque de France en 2019 a couvert en intégralité le coût de la prestation qu’elle effectue pour le compte de l’État, sans recourir à une réduction du dividende de l’État contraire au principe d’universalité (règle de non-compensation des dépenses et des recettes).
 
@@ -1110,7 +1058,6 @@ Tableau n° 22 : Coûts engagés par la Banque de France pour les missions
 Le nombre de dossiers de surendettement reçus et traités (132 605 dossiers déposés sur les 11 premiers mois de l’année 2019 contre 151 310 fin novembre 2018 sur 11 mois) confirme la baisse des années antérieures (-12,4 % par rapport à fin novembre 2018 ; -42,5 % par rapport à 2014). Cette baisse, bien supérieure à celle du coût des prestations, doit conduire à réexaminer les modalités de traitement des dossiers de surendettement pour en réduire le coût.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### 2.4.2 La rationalisation du réseau de la DGT
 
@@ -1121,7 +1068,6 @@ Pour la DGT, la LFI pour 2019 a été marquée par une importante mesure de tran
 En parallèle, la DGT s’est attachée, au cours des cinq dernières années, à déployer des moyens vers les nouvelles zones de croissance, afin de pouvoir répondre au mieux à ses missions d’analyse macroéconomique et de promotion des intérêts économiques français, tout en réduisant sa présence dans d’autres parties du monde et a adopté depuis 2002 une organisation par grandes régions. L’exécution 2019 s’inscrit dans la même trajectoire que les années précédentes : le réseau international et le réseau régional de la DGT absorbent la majeure partie du schéma d’emploi de la direction générale (- 22 ETP sur un total de – 30 ETP).
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ÉCONOMIE 55 -->
 
 ### 2.5 La démarche de performance de la mission
 
@@ -1144,7 +1090,6 @@ Dans les PAP pour 2019 et 2020 de la mission, 12 objectifs ont été définis, a
 Les résultats de la mission s’améliorent, selon les dernières données disponibles portant sur l’exercice 2018 (graphique n° 12) : ainsi, 82 % des indicateurs avaient atteint leur cible ou étaient en amélioration, contre 61 % en 2017. En particulier, les résultats des deux indicateurs identifiés comme particulièrement représentatifs de la mission15 ont progressé en 2018. Ils concernent les entreprises aidées par Bpifrance et la position de la France dans un classement international établi par l’OCDE (« Doing Business »), ce dernier constituant un indicateur ad hoc au niveau de la mission, complétant les 17 autres indicateurs de performance des programmes (graphiques n° 13).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Toutefois, la proportion d’indicateurs insuffisamment ou pas renseignés atteignait 9 % en 2018. Pour apprécier la performance de la mission, ces résultats doivent être mis en regard avec l’évolution de l’ensemble des moyens financiers alloués à cette politique publique, au-delà des seuls crédits budgétaires (cf. section 3).
 
@@ -1187,7 +1132,6 @@ Source : Cour des comptes, d’après les données de la direction du budget
 [^15]: 15 Les indicateurs de mission ont été introduits, par une circulaire d’avril 2009, pour faciliter l’appropriation de la démarche de performance par l’ensemble des acteurs et donner une plus grande visibilité à ce dispositif. Il s’agissait de mettre en avant, au début des PAP, des indicateurs emblématiques de l’action de l’État et dont le suivi relève de l’autorité politique.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ÉCONOMIE 57 -->
 
 ##### Graphique n° 13 : Résultats des deux indicateurs de mission
 
@@ -1212,7 +1156,6 @@ D’autre part, le programme 305 – Stratégie économique et fiscale comporte 
 [^16]: 16 Indicateur relatif à l’efficience du soutien public de Busines France en matière d’internationalisation des entreprises. S’agissant du COM de l’Insee, celui-ci rappelle les indicateurs de performances définis dans le PAP 2019 (1.1, 2.1 et 3.1).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Graphique n° 14 : Crédits budgétaires (en M€) et nombre d’indicateurs
 
@@ -1233,14 +1176,12 @@ Enfin, s’agissant du programme 343, marqué par une forte sous-exécution en 2
 Le calcul de l’indicateur ne prend pas en compte les technologies hertziennes (satellite, 4G fixe/LTE, soit les réseaux mobiles), mais uniquement les technologies filaires. Or l’objectif d’une couverture intégrale du territoire en très haut débit repose sur la mobilisation de ces technologiques en développement pour 15 % des locaux de la zone d’intervention des collectivités territoriales. Un travail est en cours afin de faire évoluer cet indicateur, qui pourrait intégrer des données issues du futur observatoire des débits de l’Arcep et permettre une meilleure appréciation des évolutions de la performance entre 2020 et 2022. Il pourrait également être envisagé de produire un indicateur plus large, concernant les zones couvertes 17.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ÉCONOMIE 59 -->
 
 Au-delà de telles améliorations de la maquette de la performance, il conviendrait de distinguer un nombre limité d’objectifs stratégiques et d’indicateurs associés relevant de la responsabilité des ministres, et des objectifs de gestion, relevant des responsables de programme, comme la Cour l’avait préconisé dans le RBDE 2018, parallèlement au développement des revues de dépenses et évaluations de politiques publiques.
 
 [^17]: 17 Les données fournies par l’Arcep devraient porter tant sur les zones d’initiative privée que publique. Ainsi, il pourrait être envisagé de produire un indicateur plus large sur l’ensemble du territoire (zone privée et publique) pour fournir une information exhaustive aux parlementaires, bien qu’aucun crédit du programme ne soit affecté sur des zones d’initiative privée.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 # 3 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SOUTIEN AUX ENTREPRISES ET À L’ÉCONOMIE
 
@@ -1257,7 +1198,6 @@ En définitive, la mission correspond davantage à une logique de périmètres a
 Les dépenses fiscales correspondent aux dispositions fiscales dérogatoires induisant un coût pour le budget de l’État, telles que recensées chaque année dans l’annexe des PLF relative à l’évaluation des voies et moyens. Pour 2019, leur coût est estimé à 99,4 Md€, dont plus du quart (28 %) au titre des dépenses fiscales rattachés à la mission Économie, qui représentent près de 28 Md€.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ÉCONOMIE 61 -->
 
 Graphique n° 15 : Dépenses fiscales de l’État en 2019 (prévisions)
 
@@ -1284,7 +1224,6 @@ Note : une dépense fiscale est rattachée au programme 343 – Plan France trè
 [^19]: 19 Il n’est pas tenu compte de la dépense fiscale relative à l’exonération des intérêts des prêts familiaux (n° 140125), qui était rattachée au programme 305 et a eu une dernière incidence budgétaire en 2018, soit 1 M€ selon le PAP 2020 (sans incidence budgétaire en 2019 et 2020).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 La montée en puissance du CICE (de 6,4 Md€ en 2014 à 19,4 Md€ en 2018), avec une imputation progressive et cumulative des créances, explique l’augmentation significative des dépenses fiscales de la mission au cours des dernières années. Hors CICE, le coût des autres dépenses fiscales peut être estimé à 8,7 Md€ pour 2019, ce qui correspondrait à une légère diminution, de l’ordre de 2 %, par rapport à 2018, étant toutefois précisé que les documents budgétaires retiennent des méthodologies de chiffrage annuel non homogènes (infra), rendant plus complexe leur suivi dans le temps.
 
@@ -1301,7 +1240,6 @@ La montée en puissance du CICE (de 6,4 Md€ en 2014 à 19,4 Md€ en 2018), av
 [^20]: 20 Ce graphique retrace la chronique des dépenses fiscales du programme 134 entre 2013 et 2020, sur la base des données publiées dans les PAP 2015 à 2020 dudit programme et en se fondant sur la méthode d’évaluation suivante : pour les prévisions publiées en PAP n + 1, lorsqu’une dépense est non chiffrée, il a été repris, lorsqu’il existe, le dernier montant chiffré (l’exécution n-1 ou la prévision n).
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ÉCONOMIE 63 -->
 
 Par ailleurs, il est à noter que la dépenses fiscale n° 090112 (exonération de la cotisation minimum de cotisation foncière des entreprises – CFE –  des redevables réalisant un très faible chiffre d’affaires), portant sur les impôts locaux mais prise en charge par l’État, représente un coût de 152 M€ en 2019 et en 2020.
 
@@ -1320,7 +1258,6 @@ Le volume des dépenses fiscales de la mission devrait baisser significativement
 [^24]: 24 Dans les PAP de la mission, ces dépenses fiscales sont identifiables par la présence d’un « - » dans la colonne relative au chiffrage 2019 (dépense fiscale supprimée ou non encore créée).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Entre les PLF pour 2019 et 2020, le nombre des dépenses fiscales rattachées à la mission a évolué de la façon suivante (évolutions détaillées en annexe n° 6) :
 
@@ -1339,7 +1276,6 @@ Ainsi, comme la Cour l’avait souligné dans la précédente NEB, publiée en m
 [^26]: 26 En 2019, les conférences fiscales et les conférences budgétaires ont constitué deux exercices séparés mais coordonnés. La DB a ainsi été représentée aux conférences fiscales et celles-ci se sont tenues en amont des réunions de ministres de la procédure budgétaire. Ce calendrier, et la production des comptes rendus dans les délais prévus, a permis de verser au dossier des réunions de ministres les conclusions des échanges entre la DLF et les ministères techniques dans le cadre des conférences fiscales.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ÉCONOMIE 65 -->
 
 En outre, l’articulation de ces dispositifs avec les objectifs des programmes apparaît mal établie. Il en va ainsi, par exemple, du programme 305 – Stratégie économique et fiscale, piloté par la direction générale du Trésor et auquel étaient rattachées en 2019 les dépenses fiscales liées à l’exonération des droits d’enregistrement pour les actes portant changement de régime matrimonial (32 M€), l’exonération des intérêts des prêts familiaux ou encore la taxation à taux réduit (impôt sur les sociétés) de certains revenus perçus par les caisses de retraite et de prévoyance. Ces trois dispositifs ont toutefois été supprimés en 2020. Enfin, contrairement au RAP pour 2018, le PAP ne précise pas les objectifs généraux poursuivis par chaque dépense fiscale.
 
@@ -1356,7 +1292,6 @@ Ainsi, 18 dépenses fiscales étaient présentées comme non chiffrées pour 201
 [^27]: 27 Sur 75 dépenses fiscales recensées dans le PAP pour 2020, étant toutefois précisé que sont également décomptées des dépenses supprimées dans le tableau de suivi triennal.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Cependant, il est à noter qu’un bureau des chiffrages et études statistiques a été créé au sein de la direction de la législation fiscale (DLF), en septembre 2019, afin de précisément de renforcer la fonction de chiffrage. Par ailleurs, l’estimation du coût des dépenses fiscales se heurte à plusieurs difficultés, en particulier :
 
@@ -1373,7 +1308,6 @@ La déclaration de TVA ne comprend qu’une case globale « taux réduit », ce 
 [^28]: 28 En effet, une obligation déclarative n’est pas systématiquement prévue à chaque création de dépense fiscale.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ÉCONOMIE 67 -->
 
 Un exercice particulièrement complexe s’agissant des droits de mutation
 
@@ -1392,7 +1326,6 @@ Il reste que les méthodologies de chiffrages devraient être harmonisées dans 
 [^30]: 30 Par exemple, l’exécution 2017 (15,77 Md €) est très proche de la prévision (15,72 Md€ en PAP 2017), l’écart étant plus marqué en 2018 (19,41 contre 20,96 en PAP 2018).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Par ailleurs, il est regrettable que la partie liminaire de ces documents (présentation stratégique de la mission et récapitulation des crédits) ne mentionne pas les dépenses fiscales, en dépit de leur coût élevé (27,9 Md€). En particulier, au-delà des quelques pages du PAP relatives aux dépenses fiscales de chaque programme, il serait intéressant de présenter leur chiffrage total, au niveau de la mission, et son évolution sur la période récente. Il convient enfin de rappeler que la Cour a préconisé, dans son dernier rapport annuel sur le budget de l’État (mai 2019), de compléter les documents budgétaires, en précisant les objectifs auxquels concourent les dépenses fiscales rattachées à chaque programme et en les assortissant, pour les plus significatives, d’indicateurs de performance.
 
@@ -1405,7 +1338,6 @@ En matière d’évaluation de l’efficacité de l’efficience des dépenses f
 [^31]: 31 Préparé par la direction du budget, le PAP de la mission Économie présente ainsi, pour chaque programme concerné, un coût total à partir des seules dépenses chiffrées pour l’année considérée, tandis que le montant prévisionnel par mission présenté dans l’annexe Voies et moyens tient compte, pour les dépenses recensées comme « non chiffrées », du montant correspondant au dernier chiffrage connu (2018).
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION ÉCONOMIE 69 -->
 
 Le comité de suivi du CICE
 
@@ -1424,7 +1356,6 @@ Lors de l’entrée en vigueur du dispositif, la loi a prévu qu’un comité se
 [^32]: 32 Aux termes de l’exposé des motifs de l’article 7 du PLF 2020, la limitation dans le temps de dépenses fiscales « a pour principal objectif de permettre au Gouvernement d’établir, pour la période 2020-2023 un programme d’évaluation des dépenses fiscales », qui est présenté sous forme de tableau dans l’étude d’impact (pp. 123-124).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 À cet égard, l’article 20 de la LPFP pour 2018-2022 prévoit que les créations ou extensions de dépenses fiscales instaurées par un texte promulgué à compter du 1er janvier 2018 ne sont applicables que pour une durée maximale de quatre ans, précisée par le texte qui les institue. Il s’agissait ainsi de permettre la fixation d’ « une échéance d'évaluation, à l’approche de la date d'extinction du dispositif, afin de justifier sa pertinence avant d'en proposer la reconduction au Parlement », aux termes du rapport annexé à la LPFP. Six dépenses fiscales de la mission Économie sont concernées par les dispositions précitées de la LPFP (cf. liste en annexe n° 6). Le programme d’évaluation tel que présenté en PLF 2020 prévoit notamment, en lien la mission Économie :
 
@@ -1435,7 +1366,6 @@ Lors de l’entrée en vigueur du dispositif, la loi a prévu qu’un comité se
 Cette démarche marque un progrès certain et il convient de poursuivre la mise en œuvre effective de ce programme d’évaluations. Au-delà des dispositifs bornés dans le temps, un certain nombre de dépenses fiscales de la mission demeurent non évaluées, y compris lorsque leurs coûts sont significatifs. Tel est par exemple le cas de celle relative à la restauration (taux de 10 % applicable aux ventes à consommer sur place, à l’exception des ventes de boissons alcooliques), dont le coût est estimé à plus de 2,9 Md€ pour 2019. Le PAP de la mission pourrait être complétée par une liste des évaluations récentes et celles prévues pour l’année à venir, outre une
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION ÉCONOMIE 71 -->
 
 <!-- tableau id=p071-t146 pages=71 -->
 |  |
@@ -1455,7 +1385,6 @@ En 2019, comme l’année précédente, la mission comptait quatre opérateurs d
 Les subventions pour charges de service public (SCSP) versées aux trois opérateurs concernés ont représenté au total 136,5 M€ en 2019 (programme 134), soit environ 7,6 % des CP de la mission Économie. Par rapport aux crédits ouverts en LFI 2019, le taux d’exécution est de 98,8 %.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Graphique n° 18 : Part des CP consommés de la mission au titre des
 
@@ -1489,7 +1418,6 @@ En exécution, les subventions aux opérateurs de la mission ont progressé de 4
 - l’extension de ses missions à la gestion du signal horaire, conformément à la loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique (« loi ELAN ») : pour 2019, 5 M€ de crédits supplémentaires ont ainsi été ouverts au titre de l’exécution du marché de prestation de diffusion du signal horaire ;
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION ÉCONOMIE 73 -->
 
 - la suppression de la taxe additionnelle à l’imposition forfaitaire pour les entreprises de réseaux (TA-IFER), dans le cadre du mouvement de suppression de petites taxes engagé par le Gouvernement : pour compenser celle-ci, le financement de l’ANFR a été rebudgétisé, à hauteur de 2,5 M€ (supra), avec ainsi une lisibilité accrue du budget de l’État.
 
@@ -1513,7 +1441,6 @@ Tableau n° 24 : Évolution comparée des dotations budgétaires et des
 Les crédits de paiement consommés en 2019 au titre des subventions versées aux opérateurs de la mission Économie s’élèvent à 136,5 M€, contre 138,1 M€ inscrits en LFI 2019 (- 1,2 %). Cet écart entre la prévision et l’exécution tend à diminuer depuis plusieurs années : il s’élevait par exemple à - 5,2 % en 2017. L’exécution 2019 est ainsi davantage conforme au budget initial.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Graphique n° 19 : Crédits ouverts et consommés depuis 2015 au titre
 
@@ -1550,7 +1477,6 @@ Créé par la loi relative à la mise en œuvre du pacte de relance pour la vill
 Cet EPIC intervient au profit des centres commerciaux de proximité dégradés installés dans les quartiers prioritaires de la politique de la ville et zones franches urbaines, sous la forme de rénovation ou réhabilitation de ces centres, en vue d’une rétrocession à des opérateurs privés. Ses priorités d’intervention ont été définies dans un contrat d’objectifs pour 2016-2020, prévoyant un programme d’investissements de 80 M€. Depuis janvier 2020, l’établissement a été dissous et ses missions reprises par la nouvelle Agence nationale de cohésion des territoires (ANCT), créée par la loi du 22 juillet 2019. Ses ressources ont ainsi été transférées à un autre programme 112 – Impulsion et coordination de la politique d’aménagement du territoire (PLF 2020).
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION ÉCONOMIE 75 -->
 
 #### 3.2.2 Points d’attention concernant l’INPI et Business France
 
@@ -1565,7 +1491,6 @@ Dans un référé récent sur l’INPI (27 mai 2019), la Cour a formulé plusieu
 [^33]: 33 Ces informations sont toutefois présentées dans les « évaluations des voies et moyens » annexées aux projets de loi de finances.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 La gestion de l’INPI : les principales observations formulées par la Cour en 2019
 
@@ -1580,7 +1505,6 @@ Par ailleurs, il est à noter que les recettes nettes liées aux redevances ont 
 [^35]: 35 Pour l’exercice 2019, cet écart est notamment dû à une hausse non anticipée des annuités de maintien en vigueur des brevets européens (de 6,4 M€ par rapport à 2018 et 12,1 M€ par rapport à 2016, alors que l’activité de délivrance de brevets est relativement stable sur cette période) ainsi qu’à une hausse tendancielle des recettes liées à la gestion du RNCS (de 7 M€ par rapport à 2016, 2018 étant une année exceptionnelle pour les raisons évoquées plus haut).
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION ÉCONOMIE 77 -->
 
 En tout état de cause, il conviendrait de garantir la sécurité juridique du montant des redevances de l’INPI, en justifiant le lien entre leur niveau et le coût des services rendus, comme la Cour l’avait recommandé, dans le référé précité du 27 mai 2019. Concernant la mise en place d’une comptabilité analytique (recommandation n° 3 du référé précité), les tutelles ont demandé à l’opérateur que les travaux engagés à cette fin aboutissent pour l’exercice comptable 2021.
 
@@ -1604,7 +1528,6 @@ Dans le cadre du programme 134 – Développement des entreprises et régulation
 Cette évolution s’inscrit dans le cadre d’une nouvelle démarche de contractualisation pluriannuelle avec ses autorités de tutelle et la direction du budget. Signé en décembre 2018, le nouveau contrat d’objectifs et de moyens (COM) fixe à l’agence des objectifs dans chacun de ses métiers et lui garantit, en contrepartie d’engagements en matière de gestion, la prévisibilité de la trajectoire de ses subventions publiques. S’agissant de la
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 SCSP allouée au titre du programme 134, le COM prévoit qu’elle passe de 95,1 M€ en 2018 à 85,1 M€ en 2022 (-10,5 %), avec un taux de mise en réserve limité à 0,5 %.
 
@@ -1619,7 +1542,6 @@ Cette réforme vise à rationaliser l’action des acteurs publics compétents e
 -en matière de pilotage, l’actualisation de la cartographie des risques pesant sur l’agence, l’identification des risques majeurs et la définition d’un plan d’actions pour chacun d’eux, ainsi que la mise à jour du schéma pluriannuel de stratégie immobilière 2017-2020 et la réalisation d’un audit sur le processus de règlement des fournisseurs.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION ÉCONOMIE 79 -->
 
 Au-delà du programme 134 (92,3 M€ en 2019), l’opérateur bénéficie d’autres ressources budgétaires :
 
@@ -1668,7 +1590,6 @@ Note : sont notamment pris en compte (« autres ressources », relevant du titre
 [^36]: 36 Cette subvention est versée par le ministère de l’agriculture et de l’alimentation au titre de la reprise de certaines activités de Sopexa et de l’Adepta (opérations commerciales entre entreprises ou BtoB, salons).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Enfin, il ressort du budget de l’agence que la subvention allouée au titre du programme 134 ne représente que moins d’un quart de ses ressources. En effet, le compte financier de Business France fait état, en comptabilité budgétaire, de 477,38 M€ de recettes, dont 101,13 M€ de SCSP, et de 462,31 M€ de dépenses en CP, dont 100,13 M€ de dépenses de personnel.
 
@@ -1685,7 +1606,6 @@ En 2019, les crédits des CTI ont diminué par rapport à 2018 (supra), avec le 
 [^37]: 37 En 2019, les organismes bénéficiant d’une subvention étaient l’Institut français du textile habillement, l’Institut français de la mode, le Centre technique de la teinture et du nettoyage et l’Institut technologique Forêt-cellulose-bois-construction-ameublement.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION ÉCONOMIE 81 -->
 
 Tableau n° 26 : Évolution des dotations budgétaires et des plafonds des
 
@@ -1708,7 +1628,6 @@ En cohérence avec les conclusions du rapport de juin 2019 sur les CTI et CPDE (
 Les CCI et chambres régionales des métiers et de l’artisanat (CRMA) bénéficient de taxes affectées, qui sont plafonnées selon les modalités présentées dans le tableau ci-après. La taxe pour frais de chambres représentait 34 % du budget des CCI en 2016, selon un rapport d’inspection de mars 2018. Une baisse de 100 M€ de son plafond a été prévue en LFI 2019, poursuivant la baisse observée depuis plusieurs année (ce plafond était ainsi de 1,05 Md€ en 2015, contre 675 M€ en 2019).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Tableau n° 27 : Taxes affectées aux CCI et CRMA, plafonds et
 
@@ -1739,7 +1658,6 @@ En juillet 2018, lors de l’assemblée générale extraordinaire de CCI France,
 [^38]: 38 L’article 15 du PLF pour 2020 prévoyait ainsi, pour la TA-CFE, de passer d’une taxe régionale perçue au profit des CCI de région, comportant 18 taux différents, à une taxe nationale à taux unique perçue au profit de CCI France, et de même pour la TA-CVAE (affection au profit de CCI France). Par ailleurs, la baisse annoncée d’imposition de 400 M€ nécessite de prévoir une trajectoire dégressive du taux d’imposition de la TA-CFE, le taux unique de celle-ci devant être ramené, à terme, à 0,8 %.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION ÉCONOMIE 83 -->
 
 <!-- tableau id=p083-t146 pages=83 -->
 |  |
@@ -1758,7 +1676,6 @@ Enfin, deux autres dispositifs de fiscalité peuvent être rattachés à la miss
 Aucun rétablissement de crédits issus du PIA n’est intervenu en 2019 en gestion, contrairement à l’année précédente. Par ailleurs, les dépenses réalisées en 2019 au titre de fonds de concours se sont élevées à 0,6 M€ de CP sur ce même programme 134, concernant différents projets (tableau n° 28).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t212 pages=84 -->
 - **Titre** : Tableau n° 28 : Dépenses réalisées au titre du PIA en 2019, P. 134 - Développement des entreprises et régulations (en K€)
@@ -1782,7 +1699,6 @@ D’autre part, les actions ci-dessous sont rattachées à un fonds de concours 
 [^39]: 39 Le fonds de concours, référencé 1-2-000362, a été rattaché au programme 134 et abondé par la Caisse des dépôts et consignations (CDC), dans les conditions définies par la convention du 12 décembre 2014 relative au PIA, signée entre l’État et la CDC.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION ÉCONOMIE 85 -->
 
 Sur longue période, les actions des deux premiers PIA, lancés en 2010 et en 2014, susceptibles d’être rattachées à la mission Économie représenteraient, selon une annexe budgétaire du PLF 2020, une enveloppe totale d’environ 10 Md€ (graphique n° 21), détaillée en annexe n° 7. S’agissant des décaissements intervenus en lien avec la mission et des éventuels retours financiers, leur suivi est plus complexe40.
 
@@ -1807,7 +1723,6 @@ Contrairement aux PIA 1 et 2, dont les programmes supports avaient été ouverts
 [^40]: 40 Au second trimestre 2019, les enveloppes des actions du PIA 1 et 2 s’élevaient au total à 46,7 Md€ et les décaissements représentaient, en cumul, plus de 23 Md€.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 En premier lieu, la complexité d’un suivi extrabudgétaire demeure pour le Parlement, avec la création de divers fonds sans personnalité juridique (infra). D’autre part, le choix a été fait de regrouper les crédits du PIA 3 dans une mission ad hoc, plutôt que de les rattacher à des missions existantes, ce qui aurait présenté l’avantage d’une lisibilité plus grande sur les moyens financiers alloués aux politiques publiques concernées. En particulier, les objectifs poursuivis par le programme 423 – Accélération de la modernisation des entreprises (mission Investissements d’avenir) ne sont pas sans lien avec ceux du programme 134 relatif au développement des entreprises (mission Économie). Une réflexion devrait être engagée en vue d’une simplification de l’architecture budgétaire.
 
@@ -1820,7 +1735,6 @@ Les FSPJ sont des véhicules financiers contrôlés par l’État ou d’autres 
 [^41]: 41 L’initiative n° 19 du GPI (« Soutenir le développement du très haut débit ») relève du troisième axe du plan visant à « ancrer la compétitivité sur l’innovation ».
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION ÉCONOMIE 87 -->
 
 S’agissant de la mission Économie, certains fonds disposent de crédits budgétaires au titre de la mission : c’est le cas du FISAC, mis en gestion extinctive (supra), tandis que les crédits du fonds national pour la société numérique, qui constitue également un FPSJ, sont complétés à hauteur de 2,4 Md€, pour les réseaux d’initiative publique, dans le cadre du programme 343 relatif au très haut débit (supra). Plusieurs autres fonds sans personnalité juridique sont susceptibles d’être rattachées à la mission, directement ou indirectement. Quelques exemples en sont présentés dans l’annexe n° 8.
 
@@ -1833,7 +1747,6 @@ Leur périmètre évolue par ailleurs : par exemple, le fonds de modernisation, 
 [^42]: 42 Le PIA, un outil à préserver, une ambition à refonder, comité de surveillance des investissements d’avenir, sous la présidence de Mme Barbizet, novembre 2019.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Cependant, en l’absence d’un document public recensant l’ensemble des fonds, analogue à la liste des taxes rattachées présentée en PLF, et compte tenu de la difficulté de procéder au suivi extrabudgétaire de leurs dépenses, il est pour le moins complexe d’en établir un recensement exhaustif. Ceci supposerait aussi d’examiner précisément leurs activités, au regard des objectifs poursuivis par la mission Économie.
 
@@ -1844,7 +1757,6 @@ Il a été indiqué que le responsable de la fonction financière ministérielle
 #### Recommandation n° 5. (direction du budget et responsables de programme, nouvelle) Effectuer une revue de l’ensemble des fonds sans personnalité juridique en lien avec la mission Économie et procéder au suivi de leurs décaissements annuels.
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION ÉCONOMIE 89 -->
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1863,7 +1775,6 @@ Rapport public thématique : BpiFrance Une mise en place réussie, un développe
 Rapport particulier sur l’Institut national de la consommation, Exercice 2010 à 2015, décembre 2016 : https://www.ccomptes.fr/fr/publications/linstitut-national-de-la-consommation
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Rapport public thématique : Les réseaux fixes de haut et très haut débit, Un premier bilan, janvier 2017 : https://www.ccomptes.fr/sites/default/files/EzPublish/20170131-rapport-reseaux-haut-tres-haut-debit.pdf
 
@@ -1941,7 +1852,6 @@ Si cette démarche marque un progrès certain, il conviendra de veiller à la mi
 mises en place depuis plusieurs années visant à simplifier les modalités de déclaration de l’impôt pour répondre aux attentes de nos concitoyens. Enfin, s’agissant du nombre de bénéficiaires des dépenses fiscales, ces informations émanent majoritairement de données fiscales. En conséquence, pour de nombreuses dépenses fiscales ne faisant pas l’objet d’une obligation déclarative, le nombre de bénéficiaires n’est pas indiqué, faute de données fiables disponibles.
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION ÉCONOMIE 97 -->
 
 #### Annexe n° 3 : Détails des mouvements de gestion 2019 de la mission Économie et liste des principaux transferts
 
@@ -1976,7 +1886,6 @@ mises en place depuis plusieurs années visant à simplifier les modalités de d
 Les programmes de la mission ont été concernés par seize décrets de transfert, pour un solde positif de 11,49 M€ en AE et 10,77 M€ en CP, montants qui ne représentent que 0,6 % des crédits initiaux. Ce montant un peu plus important qu’en 2018 correspond pour l’essentiel au transfert suivants, portant principalement sur le programme 134 :
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 En dépenses de personnel :
 
@@ -1993,12 +1902,10 @@ En hors dépenses de personnel :
 -des transferts entrants pour le programme 134 de 2,92 M€ en AE/CP au titre de la contribution aux dépenses de fonctionnement du commissariat aux communications électroniques de défense (CCED) : 0,44 M€ en AE/CP du programme 144 - Environnement et prospective de la politique de défense ; 0,44 M€ en AE/CP du programme 302 - Facilitation et sécurisation des échanges ; 0,73 M€ en AE/CP du programme 310 -Conduite et pilotage de la politique de la justice et 1,31 M€ en AE/CP  des programmes 152 - Gendarmerie nationale et 176 - Police nationale ;
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION ÉCONOMIE 99 -->
 
 -un transfert entrant pour le programme 134 de 1,2 M€ du programme 347 - Présidence française du G7 en AE/CP au titre de l’indemnisation des commerçants affectés par la tenue du sommet du G7 à Biarritz en août 2019.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 #### Annexe n° 4 : Liste des dépenses imprévues financées en gestion par le programme 134
 
@@ -2009,7 +1916,6 @@ L’exécution 2019 a été marquée, comme en 2018, par la prise en charge par 
 -l’indemnisation des commerçants ayant subi d’importantes pertes à la suite du sommet G7 à Biarritz (1,2 M€) en transférant un reliquat de 1,2 M€ du programme 347 - Présidence française du G7. Les crédits ont été versés au FISAC et ensuite transférés à la Caisse nationale déléguée pour la sécurité sociale des travailleurs indépendants (CNDSSTI).
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION ÉCONOMIE 101 -->
 
 #### Annexe n° 5 : Dépenses d’intervention du programme 134 – Développement des entreprises et régulations
 
@@ -2057,7 +1963,6 @@ L’exécution 2019 a été marquée, comme en 2018, par la prise en charge par 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 #### Annexe n° 6 : Liste des dépenses fiscales de la mission créées, supprimées ou modifiées depuis le PLF pour 2019
 
@@ -2084,7 +1989,6 @@ La variation de ce nombre s’explique par les raisons suivantes :
 [^44]: 44 Dans les PAP de la mission, ces dépenses fiscales sont identifiables par la présence d’un « - » dans la colonne relative au chiffrage 2019 (dépense fiscale supprimée ou non encore créée).
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION ÉCONOMIE 103 -->
 
 -la dépense fiscale n° 400112, relative à l’exonération partielle d’ISF des titres détenus par les salariés et mandataires sociaux ;
 
@@ -2107,7 +2011,6 @@ La variation de ce nombre s’explique par les raisons suivantes :
 3) Enfin, la dépense fiscale n° 920301, relative à l’exclusion de l’assiette de la taxe sur les services fournis par les opérateurs de communications électroniques (TOCÉ) des dotations aux amortissements afférents aux matériels et équipements acquis pour les besoins des infrastructures et des réseaux de communications électroniques, créée par la loi n° 2009-258 du 5 mars 2009 relative à la communication audiovisuelle et au nouveau service public de la télévision a été classée à l’occasion du PLF 2020. Par ailleurs, la dépense fiscale n° 210204 relative à la déduction exceptionnelle à l’IR et à l’IS de 40 % du prix de revient de certains biens limitativement énumérés, pratiquée sur la durée normale d’utilisation des biens, a été renumérotée en n° 200401 en PLF 2020.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Les autres modifications apportées depuis le dépôt du PLF 2019 sont les suivantes.
 
@@ -2124,7 +2027,6 @@ Les autres modifications apportées depuis le dépôt du PLF 2019 sont les suiva
 -la dépense fiscale n° 300206, relative aux exonérations des produits retirés par les sociétés d’investissement immobiliers cotées (SIIC), ainsi que par leurs filiales ou des filiales de sociétés de placement à prépondérance immobilière à capital variable (SPPICAV) ou des filiales conjointes de ces dernières sociétés, et provenant de la location d’immeubles, de la sous-location des immeubles pris en crédit-bail ou dont la jouissance a été conférée à titre temporaire par l’État, une collectivité territoriale ou leurs établissements publics, de certains droits réels immobiliers et de certaines plus-values de cession, a été modifiée par l’article 45 de la LFI 2019,qui augmente le taux de distribution des plus-values de cession des sociétés mentionnées à l’article 208 C du CGI, de 60 % à 70 % ;
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION ÉCONOMIE 105 -->
 
 -la dépense fiscale n° 320134, relative au crédit d’impôt pour le rachat des entreprises par les salariés, a été modifiée par l’article 110 de la LFI 2019, qui applique cette mesure aux opérations de rachat réalisées jusqu’au 31 décembre 2022, modifie les modalités de calcul de la dépense fiscale en la proportionnant aux droits de vote attachés aux actions ou parts de la société rachetée détenues indirectement par les salariés pour les exercices clos à compter du 31 décembre 2019, et porte à 18 mois l’exigence minimale de présence du ou des salariés repreneurs dans l’entreprise ;
 
@@ -2143,7 +2045,6 @@ Les autres modifications apportées depuis le dépôt du PLF 2019 sont les suiva
 -la dépense fiscale n° 120504, relative à l'imposition au taux forfaitaire de 19 % des gains nets provenant de la cession des titres souscrits en exercice des bons de parts de créateur d'entreprise attribués jusqu'au 31 décembre 2017 et au taux forfaitaire de 12,8 %, après application le cas échéant de l'abattement de l'article 150-0 D ter du CGI, pour les bons attribués à compter du 1er janvier 2018, a été modifiée par les articles 10 et 11 de la LFI pour 2020 qui ouvrent la possibilité d'appliquer une décote sur le prix d'émission des bons de souscription de part de création d'entreprise (BPSCE) et étendent le régime d'imposition des gains de cession des BPSCE aux entreprises étrangères sous conditions ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 -la dépense fiscale n° 570204, relative à l'enregistrement gratis des constitutions et dissolutions de sociétés de bains-douches et organismes de jardins familiaux, de sociétés coopératives artisanales et de sociétés mutualistes, a été supprimée par l'article 29 de la LFI pour 2020 ;
 
@@ -2158,7 +2059,6 @@ Les autres modifications apportées depuis le dépôt du PLF 2019 sont les suiva
 -la dépense fiscale n° 110216, relative à la réduction d'impôt au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital de PME (européenne) et la dépense fiscale n° 110228, relative à la réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité, ont été modifiées par l'article 137 de la LFI 2020 qui proroge d'un an le rehaussement du taux de la réduction d'impôt « Madelin » (de 18 % à 25 %) pour les versements effectués jusqu'au 31 décembre 2020 ;
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION ÉCONOMIE 107 -->
 
 -la dépense fiscale n° 110245 relative à la réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité investis dans les entreprises corses a été modifiée par l'article 137 de la LFI pour 2020 qui baisse le taux de la réduction de 38 % à 30 % ;
 
@@ -2175,7 +2075,6 @@ Les dépenses fiscales de la mission Économie concernées par les dispositions 
 -la dépense fiscale n° 230102, relative à la déduction exceptionnelle en faveur de l'investissement des PME dans la robotique et la digitalisation industrielles, a été créée par l'article 55 de la LFI 2019 et s'applique aux biens acquis neufs, fabriqués, ou pris en location dans le cadre d'un contrat de crédit-bail ou de location avec option d'achat, à compter du 1er janvier 2019 et jusqu'au 31 décembre 2020 par des petites et moyennes entreprises industrielles ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 -la dépense fiscale n° 200404, relative à la déduction exceptionnelle en faveur de l'investissement des entreprises utilisatrices d'engins fonctionnant au gazole non routier (GNR) dans l'acquisition de matériels fonctionnant avec des carburants alternatifs a été créée par l'article 60 de la loi LFI 2020 et s’applique aux matériels et outillages utilisés pour des opérations industrielles, matériels de manutention et moteurs installés dans ces matériels acquis à l'état neuf à compter du 1er janvier 2020 et jusqu'au 31 décembre 2022 ;
 
@@ -2186,7 +2085,6 @@ Les dépenses fiscales de la mission Économie concernées par les dispositions 
 -la dépense fiscale n° 300204 relative à l'exonération d'impôt sur les sociétés de la valeur nette de l'avantage en nature consenti par les personnes morales qui ont pour objet de transférer gratuitement à leurs membres la jouissance d’un bien meuble ou immeuble a été modifiée par l'article 136 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 qui prévoit que cette dépense fiscale n'est applicable qu'aux avantages en nature consentis au cours d'un exercice ouvert jusqu'au 31 décembre 2023.
 
 <!-- p. 109 -->
-<!-- entete-page: MISSION ÉCONOMIE 109 -->
 
 #### Annexe n° 7 : Évolution des enveloppes des PIA 1 et 2 en lien avec la mission Économie depuis 2010
 

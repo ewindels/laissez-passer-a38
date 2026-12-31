@@ -32,7 +32,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023
 
@@ -74,7 +73,6 @@ errata:
 # Présentation générale
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Présentation générale Voies et Moyens II Introduction PLF 2023 -->
 
 ## Introduction
 
@@ -103,7 +101,6 @@ La partie 2 « Liste des dépenses fiscales », également diffusée dans un f
 Enfin, la partie 3 « Annexe » propose d’abord une répartition des dépenses fiscales selon la mission et le programme auxquels elles sont rattachées à titre principal dans la version papier ainsi qu’à titre subsidiaire dans la version dématérialisée, puis une table de correspondance juridique.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2023 Sous-partie I - Le concept de dépense fiscale Présentation générale Voies et Moyens II 7 -->
 
 ## Sous-partie I - Le concept de dépense fiscale
 
@@ -130,7 +127,6 @@ La notion de dépense fiscale doit être distinguée de celles de « remboursem
 A titre d’exemple, la dépense fiscale « Crédit d’impôt au titre de l’emploi d’un salarié à domicile », qui constitue un crédit d’impôt, se traduit pour une part par une minoration des recettes d’impôt sur le revenu au regard de la quotité d’impôt qui aurait résulté de l’application de la norme. Cette minoration n’est pas retracée par la comptabilité budgétaire. Le crédit d’impôt donne lieu d’autre part, pour la part excédant l’impôt effectivement dû, à un remboursement en numéraire au profit de contribuables. Seul ce remboursement, à l’instar de l’ensemble des remboursements et dégrèvements sur impôts d’État, constitue une « dépense en atténuation de recette » imputée sur les recettes fiscales brutes de l’État. Le coût de la dépense fiscale constitue la somme de ces deux composantes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Présentation générale Voies et Moyens II Sous-partie I - Le concept de dépense fiscale PLF 2023 -->
 
 #### PRÉSENTATION DE LA NORME PAR IMPÔT
 
@@ -165,7 +161,6 @@ L’impôt sur les sociétés touche l’ensemble des bénéfices réalisés en 
 - au taux réduit de 15 % pour une fraction des bénéfices sous réserve de respecter plusieurs conditions dont un plafond de chiffre d’affaires, qui fait partie intégrante de la norme, dans la mesure où elle prend ainsi en compte la capacité contributive particulière et les charges des plus petites entreprises.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Sous-partie I - Le concept de dépense fiscale Présentation générale Voies et Moyens II 9 -->
 
 Conformément aux dispositions combinées des articles 84 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, 4 de la loi n° 2019-759 du 24 juillet 2019 portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés et 39 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, le taux normal de l’impôt sur les sociétés est abaissé progressivement pour atteindre 25 % en 2022, selon la trajectoire suivante :
 
@@ -198,7 +193,6 @@ La norme fiscale de référence est la taxation au barème de l’impôt sur la 
 Le nombre de dérogations à cette norme reste quantitativement limité et celles-ci sont toutes considérées comme des dépenses fiscales. Tel n’est cependant pas le cas de l’abattement de 30 % consenti sur la valeur nette de la résidence principale et du plafonnement de l’impôt sur le revenu et de l’impôt sur la fortune immobilière à 75  % des revenus de l’année précédente. Le premier est considéré comme faisant partie de la norme, en raison de son caractère général et de la nature particulière et nécessaire du bien considéré tandis que le second permet de mettre en œuvre un principe général de limitation de la pression fiscale instauré par le Parlement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présentation générale Voies et Moyens II Sous-partie I - Le concept de dépense fiscale PLF 2023 -->
 
 ##### Les droits de mutation à titre gratuit
 
@@ -261,7 +255,6 @@ En revanche, l’application du taux réduit de TVA pour soutenir économiquemen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Sous-partie I - Le concept de dépense fiscale Présentation générale Voies et Moyens II 11 -->
 
 #### L’accise sur les énergies
 
@@ -274,7 +267,6 @@ En conformité avec ce cadre européen, les énergies soumises à l’accise son
 Pour chaque catégorie fiscale, est prévu un tarif normal différent (articles L. 312-35 à L. 312-37 du CIBS). Les écarts entre ces tarifs normaux ne constituent pas des dépenses fiscales. Pour chaque catégorie fiscale, le tarif normal est le tarif de référence par rapport à laquelle les dépenses fiscales, entendues comme des dérogations à ce tarif normal, sont calculées.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présentation générale Voies et Moyens II Sous-partie I - Le concept de dépense fiscale PLF 2023 -->
 
 En outre, existent des modulations géographiques (articles L. 312-38 à L. 312-41 du CIBS), des tarifs réduits[1] (y compris nuls), des tarifs réduits au bénéfice de certains secteurs d’activité (articles L. 312-42 à L. 312-78 du CIBS) ainsi que des tarifs particuliers au bénéfice de certains produits (articles L. 312-79 à L. 312-87 du CIBS). Ces modulations, tarifs réduits et tarifs particuliers constituent, sauf exception[2], des dépenses fiscales. La norme de référence est constituée par le tarif normal de la catégorie fiscale correspondante.
 
@@ -297,7 +289,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 [^3]: [3] En application de la loi organique relative aux lois de finances (LOLF), article 51 5°b.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Sous-partie II - Chiffres-clés Présentation générale Voies et Moyens II 13 -->
 
 ## Sous-partie II - Chiffres-clés
 
@@ -328,7 +319,6 @@ La loi de programmation des finances publiques (LPFP) pour les années 2018 à 2
 En 2021, le montant total des dépenses fiscales est estimé à 89,6 Md€. Les prévisions de recettes fiscales nettes (RFN) s’élèvent à 295,7 Md€. Le rapport prévu par la LPFP au titre de 2021 s’élève ainsi à 89,6 / (295,7 + 89,6) = 23 %. La limite fixée par la LPFP 2018-2022 est respectée en 2021.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présentation générale Voies et Moyens II Sous-partie II - Chiffres-clés PLF 2023 -->
 
 En 2022, la prévision de montant total des dépenses fiscales est estimée à 94,2  Md€. Les prévisions de RFN s’élèvent à 315 Md€. Le rapport fixé dans la LPFP au titre de 2022 s’élève ainsi à 94,2 / (315 + 94,2) = 23 %. La limite fixée par la LPFP 2018-2022 est ainsi également respectée en 2022.
 
@@ -369,7 +359,6 @@ La loi organique n° 2021-1836 du 28 décembre 2021 dispose qu’à compter du 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Sous-partie II - Chiffres-clés Présentation générale Voies et Moyens II 15 -->
 
 <!-- tableau id=p015-t196 pages=15 -->
 - **Titre** : Il est également demandé de présenter, pour chaque mission, l’évaluation de l’écart entre le montant exécuté au titre d’une année et la prévision. L’évaluation de l’année 2021 est ainsi présentée :
@@ -407,7 +396,6 @@ La loi organique n° 2021-1836 du 28 décembre 2021 dispose qu’à compter du 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présentation générale Voies et Moyens II Sous-partie II - Chiffres-clés PLF 2023 -->
 
 <!-- tableau id=p016-t149 pages=16 -->
 - **Titre** : Dépenses fiscales par impôt
@@ -560,10 +548,8 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Présentation générale Voies et Moyens II Sous-partie II - Chiffres-clés PLF 2023 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Sous-partie II - Chiffres-clés Présentation générale Voies et Moyens II 23 -->
 
 ### Dépenses fiscales les plus coûteuses
 
@@ -588,7 +574,6 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Présentation générale Voies et Moyens II Sous-partie II - Chiffres-clés PLF 2023 -->
 
 ### Dépenses fiscales dont le fait générateur est éteint
 
@@ -666,10 +651,8 @@ Le tableau ci-dessous détaille l’ensemble des dépenses fiscales dont le fait
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Sous-partie II - Chiffres-clés Présentation générale Voies et Moyens II 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Présentation générale Voies et Moyens II Sous-partie III - Évolution depuis le précédent PLF PLF 2023 -->
 
 ## Sous-partie III - Évolution depuis le précédent PLF
 
@@ -705,7 +688,6 @@ Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Sous-partie III - Évolution depuis le précédent PLF Présentation générale Voies et Moyens II 29 -->
 
 #### DÉPENSES FISCALES PARVENUES À ÉCHÉANCE
 
@@ -741,10 +723,8 @@ Les dépenses fiscales échues sont définies comme les mesures dont le fait gé
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Présentation générale Voies et Moyens II Sous-partie III - Évolution depuis le précédent PLF PLF 2023 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Sous-partie III - Évolution depuis le précédent PLF Présentation générale Voies et Moyens II 31 -->
 
 #### DÉPENSES FISCALES SUPPRIMÉES PAR LE LÉGISLATEUR
 
@@ -771,7 +751,6 @@ Les dépenses fiscales supprimées par le législateur sont définies comme les 
 Comme il y avait été invité par la commission des finances de l’Assemblée nationale, le Gouvernement a été amené à préciser la notion de dépense fiscale à l’occasion du PLF pour 2009 en redéfinissant les critères permettant d’intégrer une disposition fiscale dans le champ des dépenses fiscales. Ainsi, le caractère général d’une mesure fiscale a été réévalué et le critère d’ancienneté n’entre plus depuis 2009 dans la définition de la norme fiscale car il conduisait à exclure du recensement opéré par le fascicule Voies et Moyens des dispositifs qui conservent toutefois le caractère de dépense fiscale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Présentation générale Voies et Moyens II Sous-partie III - Évolution depuis le précédent PLF PLF 2023 -->
 
 #### CLASSEMENTS
 
@@ -796,7 +775,6 @@ Au titre du présent Voies et Moyens tome II, aucune renumérotation n’a été
 [^1]: [1] Cf. Rapport d’information sur Les niches fiscales de la commission des finances de l’Assemblée nationale, présenté par MM. Didier Migaud, Président, Gillez Carrez, Rapporteur général, Jean-Pierre Brard, Jérôme Cahuzac, Charles de Courson et Gaël Yanno, rapport n° 946, 5 juin 2008.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Sous-partie IV - Évolution proposée dans le présent PLF Présentation générale Voies et Moyens II 33 -->
 
 ## Sous-partie IV - Évolution proposée dans le présent PLF
 
@@ -821,7 +799,6 @@ Le tableau suivant recense les augmentations de dépenses fiscales proposées en
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Présentation générale Voies et Moyens II Sous-partie IV - Évolution proposée dans le présent PLF PLF 2023 -->
 
 ### Suppressions et diminutions de dépenses fiscales
 
@@ -845,7 +822,6 @@ Le tableau suivant recense les augmentations de dépenses fiscales proposées en
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Sous-partie IV - Évolution proposée dans le présent PLF Présentation générale Voies et Moyens II 35 -->
 
 #### DIMINUTIONS
 
@@ -868,7 +844,6 @@ Le tableau suivant recense les augmentations de dépenses fiscales proposées en
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Présentation générale Voies et Moyens II Sous-partie V - Méthodologie de chiffrage des dépenses fiscales PLF 2023 -->
 
 ## Sous-partie V - Méthodologie de chiffrage des dépenses fiscales
 
@@ -906,7 +881,6 @@ Pour chaque dépense chiffrée, la fiabilité de l’estimation est précisée d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Sous-partie V - Méthodologie de chiffrage des dépenses fiscales Présentation générale Voies et Moyens II 37 -->
 
 Par ailleurs, ce chiffrage n’intègre pas les effets secondaires d’une dépense fiscale qu’il est impossible de prendre en compte. En effet, une aide fiscale peut inciter les contribuables à modifier leur comportement, ce qui peut avoir des conséquences sur d’autres impôts. Les coûts qui figurent dans le présent document ne représentent donc que la conséquence immédiate et directe de la mesure concernée.
 
@@ -939,7 +913,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 La norme fiscale de référence utilisée pour chiffrer le coût de chaque dépense fiscale est présentée pour chacune d’entre elles. Elle consiste à ne pas tenir compte de l’avantage procuré par la dépense fiscale lors de la détermination de l’impôt.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Présentation générale Voies et Moyens II Sous-partie V - Méthodologie de chiffrage des dépenses fiscales PLF 2023 -->
 
 ### Principes de numérotation des dépenses fiscales
 
@@ -1012,10 +985,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Sous-partie V - Méthodologie de chiffrage des dépenses fiscales Présentation générale Voies et Moyens II 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Présentation générale Voies et Moyens II Sous-partie VI - Indicateurs de performance PLF 2023 -->
 
 ## Sous-partie VI - Indicateurs de performance
 
@@ -1104,10 +1075,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Présentation générale Voies et Moyens II Sous-partie VI - Indicateurs de performance PLF 2023 -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Sous partie VII - Programme d'évaluation Présentation générale Voies et Moyens II 45 -->
 
 ## Sous partie VII - Programme d'évaluation
 
@@ -1138,7 +1107,6 @@ Pour l’année 2023, le programme d’évaluation se concentrera sur les théma
 - les dépenses fiscales constitutives d’aides d’État au sens de l’article 107 du Traité sur le fonctionnement de l’Union européenne (TFUE), autorisées par la Commission européenne sous réserve de la remise d’un rapport d’évaluation de leur efficience. Tel est le cas de la réduction d’impôt sur le revenu au titre des souscriptions au capital des PME prévue aux articles 199 terdecies -0 A et 199 terdecies-0 AA du CGI) ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Présentation générale Voies et Moyens II Sous partie VII - Programme d'évaluation PLF 2023 -->
 
 - les dispositifs fiscaux relatifs au soutien au logement ;
 
@@ -1153,7 +1121,6 @@ Par ailleurs, une réflexion d’ensemble sera initiée sur l’adaptation des d
 # Liste des dépenses fiscales
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ## Impôt sur le revenu
 
@@ -1240,7 +1207,6 @@ Finalité : Aider à la prise en charge familiale des personnes âgées
 <!-- /champs -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 49 -->
 
 ##### 100114 – Déduction des travaux de grosses réparations supportés par les nus-propriétaires dans le cas de démembrements de propriété consécutifs à une succession ou une donation
 
@@ -1323,7 +1289,6 @@ Finalité : Aider les personnes ayant des enfants mariés à charge
 <!-- /champs -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ### Calcul de l'impôt
 
@@ -1408,7 +1373,6 @@ Finalité : Aider les personnes invalides
 <!-- /champs -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 51 -->
 
 ##### 110107 – Maintien du quotient conjugal pour les contribuables veufs ayant des enfants à charge
 
@@ -1517,7 +1481,6 @@ Finalité : Aider les associations d'intérêt général
 <!-- /champs -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 110202 – Crédit d'impôt au titre des cotisations versées aux organisations syndicales représentatives de salariés et aux associations professionnelles nationales de militaires
 
@@ -1624,7 +1587,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 53 -->
 
 ##### 110211 – Réduction d'impôt pour frais de comptabilité et d'adhésion à un centre de gestion ou une association agréés
 
@@ -1731,7 +1693,6 @@ Finalité : Développer le financement des entreprises sur capitaux
 <!-- /champs -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 110218 – Réduction d'impôt au titre de la souscription de parts de fonds communs de placement dans l'innovation (FCPI)
 
@@ -1838,7 +1799,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 55 -->
 
 ##### 110226 – Réduction d'impôt sur le revenu pour investissements et cotisations d'assurance de bois et forêts jusqu'au 31 décembre 2022
 
@@ -1945,7 +1905,6 @@ Finalité : Aider les personnes âgées ou handicapées
 <!-- /champs -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 110238 – Crédit d'impôt à raison des intérêts des prêts souscrits entre le 1er septembre 2005 et le 31 décembre 2008 en vue du financement de leurs études par les personnes âgées de vingt-cinq ans au plus
 
@@ -2026,7 +1985,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 57 -->
 
 ##### 110241 – Réduction d'impôt au titre des cotisations versées aux associations syndicales autorisées ayant pour objet la réalisation de travaux de prévention en vue de la défense des forêts contre les incendies sur des terrains inclus dans les bois classés
 
@@ -2107,7 +2065,6 @@ Finalité : Aider le secteur audiovisuel (production)
 <!-- /champs -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 110245 – Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP) investis dans les entreprises corses
 
@@ -2214,7 +2171,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 59 -->
 
 ##### 110249 – Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) : Nouveau dispositif Malraux
 
@@ -2295,7 +2251,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 110252 – Réduction d'impôt sur le revenu majorée en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans le secteur intermédiaire dans les zones présentant un déséquilibre entre l'offre et la demande de logements accompagnée d'une déduction spécifique sur les revenus tirés de ces logements (sous conditions de loyer plus strictes et conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire
 
@@ -2376,7 +2331,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 61 -->
 
 ##### 110259 – Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer dans le secteur intermédiaire jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER INTERMEDIAIRE OUTRE-MER
 
@@ -2483,7 +2437,6 @@ Finalité : Aider le secteur sylvicole
 <!-- /champs -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 110263 – Réduction d'impôt accordée au titre des souscriptions en numéraire au capital d'entreprises de presse
 
@@ -2590,7 +2543,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 63 -->
 
 ##### 110267 – Crédit d'impôt sur le revenu au titre du premier abonnement à un journal, à une publication périodique ou à un service de presse en ligne d'information politique et générale
 
@@ -2672,7 +2624,6 @@ Finalité : Accroître l’offre de logements locatifs à loyers abordables
 <!-- /champs -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 #### Dispositions diverses
 
@@ -2755,7 +2706,6 @@ Finalité : Aider les personnes victimes d’actes terroristes
 <!-- /champs -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 65 -->
 
 ### Traitements, salaires, pensions et rentes viagères
 
@@ -2840,7 +2790,6 @@ Finalité : Orienter l'épargne des salariés vers le capital de leur entreprise
 <!-- /champs -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 120109 – Exonération du salaire des apprentis et des gratifications versées aux stagiaires versées à compter du 12 juillet 2014
 
@@ -2949,7 +2898,6 @@ Finalité : Inciter les salariés à utiliser les transports en commun pour le t
 <!-- /champs -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 67 -->
 
 ##### 120116 – Exonération des gratifications allouées à l'occasion de la remise de la médaille d'honneur du travail
 
@@ -3056,7 +3004,6 @@ Finalité : Aider les expatriés (salariés)
 <!-- /champs -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 120126 – Exonération des pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, de la retraite du combattant et des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, ainsi que de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits
 
@@ -3137,7 +3084,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 69 -->
 
 ##### 120129 – Exonération de l'aide financière versée par l'Etat aux créateurs ou repreneurs d'entreprises (art. L. 5141-2 du code du travail)
 
@@ -3244,7 +3190,6 @@ Finalité : Aider les personnes victimes de l'amiante
 <!-- /champs -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 120134 – Exonération de l'aide financière versée par l'employeur ou par le comité d'entreprise en faveur des salariés afin de financer des services à la personne
 
@@ -3351,7 +3296,6 @@ Finalité : Inciter les militaires à une seconde carrière professionnelle
 <!-- /champs -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 71 -->
 
 ##### 120141 – Exonération de l'indemnité de départ volontaire versée dans le cadre d'une restructuration ou d'une réorganisation du ministère de la défense
 
@@ -3432,7 +3376,6 @@ Finalité : Aider les personnes victimes des essais nucléaires
 <!-- /champs -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 120144 – Exonération de l’impôt sur le revenu des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015
 
@@ -3514,7 +3457,6 @@ Finalité : Favoriser le recours aux heures supplémentaires
 <!-- /champs -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 73 -->
 
 #### Exonérations des prestations familiales et sociales
 
@@ -3623,7 +3565,6 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 <!-- /champs -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 120205 – Exonération de l'allocation personnalisée d'autonomie (APA)
 
@@ -3707,7 +3648,6 @@ Finalité : Aider les personnes retraitées
 <!-- /champs -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 75 -->
 
 ##### 120402 – Abattements des articles 150-0 D ou 150-0 D ter du CGI au gain d'acquisition d'actions gratuites dont l'autorisation d'attribution par l'assemblée générale intervient du 8 août 2015 au 31 décembre 2017 et abattement de 50 % (ou le cas échéant de l’article 150-0 D ter) lorsque cette autorisation d’attribution intervient à compter du 1er janvier 2018.
 
@@ -3790,7 +3730,6 @@ Finalité : Développer la distribution de stock-options
 <!-- /champs -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 120504 – Imposition au taux forfaitaire de 19 % des gains nets provenant de la cession des titres souscrits en exercice des bons de parts de créateur d'entreprise attribués jusqu’au 31 décembre 2017 et au taux forfaitaire de 12,8 %, après application le cas échéant de l’abattement de l’article 150-0 D ter du CGI, pour les bons attribués à compter du 1er janvier 2018.
 
@@ -3871,7 +3810,6 @@ Finalité : Augmenter l'épargne des salariés dans le capital de leur entrepris
 <!-- /champs -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 77 -->
 
 ##### 120508 – Imposition au taux forfaitaire des prestations de retraite versées sous forme de capital : 12,8 % pour la part correspondant aux produits provenant d'un plan d'épargne retraite ; 7,5 % pour les autres prestations de retraite servies sous forme de capital
 
@@ -3956,7 +3894,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 #### Déductions
 
@@ -4039,7 +3976,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 79 -->
 
 ##### 130208 – Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009 : Dispositifs ROBIEN classique et ROBIEN recentré
 
@@ -4120,7 +4056,6 @@ Finalité : Augmenter l'offre de logements loués dans certaines zones
 <!-- /champs -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 130213 – Déduction des dépenses d'amélioration afférentes aux propriétés non bâties
 
@@ -4201,7 +4136,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 81 -->
 
 ##### 130217 – Déduction des intérêts d'emprunt supportés par les nus-propriétaires de logements dont l'usufruit est détenu temporairement par un bailleur social (opérations "d'usufruit locatif social")
 
@@ -4284,7 +4218,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ### Revenus de capitaux mobiliers
 
@@ -4395,7 +4328,6 @@ Finalité : Orienter l'épargne vers les projets de développement industriel ou
 <!-- /champs -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 83 -->
 
 ##### 140105 – Exonération des intérêts des livrets d'épargne populaire
 
@@ -4502,7 +4434,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 140119 – Exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d'assurance-vie
 
@@ -4609,7 +4540,6 @@ Finalité : Favoriser l'épargne des contribuables modestes
 <!-- /champs -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 85 -->
 
 ##### 140126 – Exonération temporaire à hauteur de 50 % des revenus de capitaux mobiliers perçus à l'étranger par des personnes physiques impatriées
 
@@ -4692,7 +4622,6 @@ Finalité : Aider les entreprises de divers secteurs
 <!-- /champs -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ### Plus-values des particuliers
 
@@ -4777,7 +4706,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 87 -->
 
 ##### 150119 – Exonération des plus-values immobilières au titre des cessions d'immeubles au profit des collectivités territoriales ou de certains établissements publics et sociétés en vue de leur cession par ceux-ci à des organismes en charge du logement social, réalisées du 1er janvier 2014 au 31 décembre 2022
 
@@ -4858,7 +4786,6 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 <!-- /champs -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 #### Plus-values réalisées lors de la cession d'immeubles : Modalités de calcul
 
@@ -4943,7 +4870,6 @@ Finalité : Aider l'acquisition d'oeuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 89 -->
 
 ##### 150405 – Exonération de la taxe forfaitaire pour les cessions et exportations de métaux précieux, bijoux, objets d'art, de collection et d'antiquité réalisées par des non-résidents
 
@@ -5026,7 +4952,6 @@ Finalité : Aider les dirigeants de PME partant à la retraite
 <!-- /champs -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 150518 – Abattement majoré appliqué aux plus-values sur cessions de titres acquis moins de dix ans après la création d'une PME
 
@@ -5109,7 +5034,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 91 -->
 
 ##### 150705 – Exonération conditionnelle des gains réalisés par les fonds communs de placement dans le cadre de leur gestion
 
@@ -5216,7 +5140,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 150710 – Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR)
 
@@ -5297,7 +5220,6 @@ Finalité : Orienter l'épargne vers le capital des PME
 <!-- /champs -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 93 -->
 
 ### Bénéfices non commerciaux
 
@@ -5384,7 +5306,6 @@ Finalité : Réduire les zones à faible densité médicale
 <!-- /champs -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ##### 160205 – Exonération, dans la limite de 14,5 % d'un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs
 
@@ -5469,7 +5390,6 @@ Finalité : Inciter les médecins au conventionnement avec la sécurité sociale
 <!-- /champs -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 95 -->
 
 ##### 160302 – Déduction forfaitaire de 3 % déclarée par les médecins conventionnés
 
@@ -5552,7 +5472,6 @@ Finalité : Aider le secteur artistique (jeunes artistes plastiques)
 <!-- /champs -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 ### Bénéfices agricoles
 
@@ -5641,7 +5560,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu Liste des dépenses fiscales Voies et Moyens II 97 -->
 
 ##### 170307 – Report d'imposition de l'indemnité destinée à couvrir les dommages causés aux récoltes par des évènements climatiques à l'exercice de constatation de cette perte
 
@@ -5726,7 +5644,6 @@ Finalité : Encourager la production d'énergies renouvelables
 <!-- /champs -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu PLF 2023 -->
 
 #### Dispositions diverses
 
@@ -5813,7 +5730,6 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 <!-- /champs -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 99 -->
 
 ## Impôt sur le revenu et impôt sur les sociétés
 
@@ -5902,7 +5818,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu et impôt sur les sociétés PLF 2023 -->
 
 ##### 200310 – Crédit d'impôt en faveur de l'innovation
 
@@ -5985,7 +5900,6 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /champs -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 101 -->
 
 ##### 200402 – Déduction exceptionnelle en faveur des acquisitions de véhicules de 3,5 tonnes et plus fonctionnant exclusivement au gaz naturel, ou au biométhane, ou au carburant ED95, ou au B100, ou au dual fuel de type 1 A
 
@@ -6070,7 +5984,6 @@ Finalité : Aider le secteur artistique
 <!-- /champs -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu et impôt sur les sociétés PLF 2023 -->
 
 #### Dispositions diverses
 
@@ -6179,7 +6092,6 @@ Finalité : Aider les associations d'intérêt général
 <!-- /champs -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 103 -->
 
 ##### 210313 – Crédits d'impôt "Prêt à taux zéro" et "Prêt à taux zéro renforcé PTZ+"
 
@@ -6286,7 +6198,6 @@ Finalité : Aider le secteur artistique
 <!-- /champs -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu et impôt sur les sociétés PLF 2023 -->
 
 ##### 210321 – Crédit d'impôt "Eco prêt à taux zéro"
 
@@ -6393,7 +6304,6 @@ Finalité : Aider certains départements, territoires et collectivités d'Outre-
 <!-- /champs -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 105 -->
 
 ##### 210326 – Taxation au taux de 10% des revenus issus de certains actifs de propriété industrielle
 
@@ -6500,7 +6410,6 @@ Finalité : Favoriser les créations d'entreprises
 <!-- /champs -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu et impôt sur les sociétés PLF 2023 -->
 
 ##### 210330 – Crédit d’impôt en faveur des entreprises agricoles disposant d’une certification d’exploitation à haute valeur environnementale en cours de validité au 31 décembre 2021 ou délivrée au cours de l’année 2022
 
@@ -6581,7 +6490,6 @@ Finalité : Clarifier et adapter temporairement le traitement fiscal de l’amor
 <!-- /champs -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 107 -->
 
 ### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -6666,7 +6574,6 @@ Finalité : Donner leur plein effet à certaines aides exceptionnelles perçues 
 <!-- /champs -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu et impôt sur les sociétés PLF 2023 -->
 
 ##### 220107 – Exonération des aides versées par le fonds de solidarité institué par l'ordonnance n° 2020-317 du 25 mars 2020, d’impôt sur le revenu, d’impôt sur les sociétés et de toutes les contributions et cotisations sociales d'origine légale ou conventionnelle
 
@@ -6751,7 +6658,6 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /champs -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 109 -->
 
 ##### 230103 – Déduction exceptionnelle en faveur des navires, bateaux ou équipements répondant à des enjeux écologiques
 
@@ -6858,7 +6764,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu et impôt sur les sociétés PLF 2023 -->
 
 #### Amortissements
 
@@ -6943,7 +6848,6 @@ Finalité : Développer la participation des salariés aux résultats de l'entre
 <!-- /champs -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 111 -->
 
 ##### 230410 – Provision pour charges exceptionnelles ou pour risques afférents aux opérations d'assurance crédit des entreprises d'assurance et de réassurance
 
@@ -7026,7 +6930,6 @@ Finalité : Favoriser le secteur du transport fluvial
 <!-- /champs -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu et impôt sur les sociétés PLF 2023 -->
 
 #### Régimes spéciaux d'imposition
 
@@ -7109,7 +7012,6 @@ Finalité : Augmenter les dépenses de recherche (jeunes entreprises)
 <!-- /champs -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 113 -->
 
 ##### 230605 – Exonération du bénéfice réalisé par les entreprises créées en zones de restructuration de la défense (ZRD)
 
@@ -7216,7 +7118,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Liste des dépenses fiscales Voies et Moyens II Impôt sur le revenu et impôt sur les sociétés PLF 2023 -->
 
 ##### 230609 – Exonération d’impôt sur les bénéfices pour les entreprises créées dans les zones de développement prioritaire (ZDP)
 
@@ -7303,7 +7204,6 @@ Finalité : Aider certains espaces géographiques
 <!-- /champs -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 115 -->
 
 ## Impôt sur les sociétés
 
@@ -7391,7 +7291,6 @@ Finalité : Aider les entreprises de divers secteurs
 <!-- /champs -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Liste des dépenses fiscales Voies et Moyens II Impôt sur les sociétés PLF 2023 -->
 
 ##### 300109 – Exonération des syndicats professionnels et de leurs unions pour leurs activités portant sur l'étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu'ils représentent
 
@@ -7472,7 +7371,6 @@ Finalité : Favoriser les reprises d'entreprises
 <!-- /champs -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 117 -->
 
 #### Exonérations de produits
 
@@ -7555,7 +7453,6 @@ Finalité : Harmoniser la situation des personnes qui ont la disposition d'un li
 <!-- /champs -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Liste des dépenses fiscales Voies et Moyens II Impôt sur les sociétés PLF 2023 -->
 
 ##### 300205 – Exonération des établissements publics et des sociétés d'économie mixte chargés de l'aménagement par une convention contractée, en application du deuxième alinéa de l'article L. 300-4 du code de l'urbanisme ainsi que des sociétés d'habitations à loyer modéré régies par l'article L. 411-2 du code de la construction et de l'habitation, pour les résultats provenant des opérations réalisées dans le cadre d'une zone d'aménagement concerté
 
@@ -7636,7 +7533,6 @@ Finalité : Augmenter les dépenses de recherche (universités)
 <!-- /champs -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 119 -->
 
 ##### 300209 – Exonération des droits d'adhésion perçus par les sociétés d'assurance mutuelles
 
@@ -7745,7 +7641,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Liste des dépenses fiscales Voies et Moyens II Impôt sur les sociétés PLF 2023 -->
 
 ### Provisions et amortissements
 
@@ -7833,7 +7728,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 121 -->
 
 #### 320115 – Non-assujettissement à l'impôt sur les sociétés des résultats des activités des associations conventionnées (art. L. 5132-7 du code du travail) et des associations de services aux personnes agréées (art. L. 7232-1 du code du travail) ou autorisées (art. L. 313-1 du code de l'action sociale et des familles) et taxation au taux réduit des revenus de leur patrimoine foncier, agricole et mobilier
 
@@ -7914,7 +7808,6 @@ Finalité : Aider l'acquisition d'oeuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Liste des dépenses fiscales Voies et Moyens II Impôt sur les sociétés PLF 2023 -->
 
 #### 320119 – Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires
 
@@ -8021,7 +7914,6 @@ Finalité : Aider le secteur artistique (industrie musicale)
 <!-- /champs -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 123 -->
 
 #### 320129 – Crédit d'impôt pour dépenses de production d'oeuvres audiovisuelles
 
@@ -8128,7 +8020,6 @@ Finalité : Aider le secteur audiovisuel
 <!-- /champs -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Liste des dépenses fiscales Voies et Moyens II Impôt sur les sociétés PLF 2023 -->
 
 #### 320136 – Crédit d'impôt à raison des investissements effectués dans le secteur du logement social dans les départements d'outre-mer avant le 31 décembre 2025
 
@@ -8209,7 +8100,6 @@ Finalité : Aider le secteur audiovisuel (production)
 <!-- /champs -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 125 -->
 
 #### 320141 – Imposition au taux réduit de 19 % des plus-values de cession de locaux professionnels ou de terrains à bâtir, situés dans les zones les plus tendues, au profit d’une personne morale, sous réserve que le cessionnaire s’engage à transformer ces immeubles en locaux d’habitation ou à y construire de tels locaux dans un délai de 4 ans, une prolongation de ce délai, n’excédant pas une année et renouvelable une fois, peut être accordée sur demande de l’acquéreur
 
@@ -8290,7 +8180,6 @@ Finalité : Encourager la mobilité durable
 <!-- /champs -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Liste des dépenses fiscales Voies et Moyens II Impôt sur les sociétés PLF 2023 -->
 
 #### 320144 – Crédit d'impôt pour dépenses de création audiovisuelle et cinématographique, redevances versées aux organismes de gestion collective et rémunérations versées directement aux auteurs
 
@@ -8398,7 +8287,6 @@ Finalité : Favoriser la production de logements locatifs intermédiaires dans l
 <!-- /champs -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Impôt sur les sociétés Liste des dépenses fiscales Voies et Moyens II 127 -->
 
 #### 320148 – Crédit d’impôt pour dépenses d’édition d’œuvres musicales
 
@@ -8427,7 +8315,6 @@ Finalité : Soutenir les investissements dans le secteur de l’édition musical
 <!-- /champs -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Liste des dépenses fiscales Voies et Moyens II Autres impôts directs PLF 2023 -->
 
 ## Autres impôts directs
 
@@ -8490,7 +8377,6 @@ Finalité : Aider les dirigeants d'entreprise
 <!-- /champs -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Autres impôts directs Liste des dépenses fiscales Voies et Moyens II 129 -->
 
 ##### 440102 – Exonération partielle des bois et forêts, des parts de groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA
 
@@ -8571,7 +8457,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Liste des dépenses fiscales Voies et Moyens II Autres impôts directs PLF 2023 -->
 
 #### Réductions de droits
 
@@ -8602,7 +8487,6 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et Moyens II 131 -->
 
 ## Droits d'enregistrement et de timbre
 
@@ -8689,7 +8573,6 @@ Finalité : Aider l'acquisition d'oeuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Liste des dépenses fiscales Voies et Moyens II Droits d'enregistrement et de timbre PLF 2023 -->
 
 ### Mutations à titre gratuit
 
@@ -8774,7 +8657,6 @@ Finalité : Aider le secteur immobilier
 <!-- /champs -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et Moyens II 133 -->
 
 ##### 520108 – Exonération de droits de mutation pour les successions des victimes d'opérations militaires ou d'actes de terrorisme
 
@@ -8855,7 +8737,6 @@ Finalité : Favoriser les reprises d'entreprises
 <!-- /champs -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Liste des dépenses fiscales Voies et Moyens II Droits d'enregistrement et de timbre PLF 2023 -->
 
 ##### 520111 – Exonération des dons et legs consentis à des associations d'utilité publique de protection de l'environnement et de défense des animaux
 
@@ -8936,7 +8817,6 @@ Finalité : Aider les organismes d'utilité publique
 <!-- /champs -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et Moyens II 135 -->
 
 ##### 520116 – Exonération de droits de mutation des successions des sapeurs-pompiers décédés en opération de secours et des personnes décédées dans l’exercice de missions de sécurité civile
 
@@ -9017,7 +8897,6 @@ Finalité : Aider les organismes d'intérêt général
 <!-- /champs -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Liste des dépenses fiscales Voies et Moyens II Droits d'enregistrement et de timbre PLF 2023 -->
 
 ##### 520122 – Exonération de droits de mutation des successions des policiers, des gendarmes et des agents des douanes décédés dans l'accomplissement de leur mission
 
@@ -9098,7 +8977,6 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /champs -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et Moyens II 137 -->
 
 ##### 520127 – Exonération de droits de mutation des dons en numéraires reçus par les victimes d'actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches
 
@@ -9179,7 +9057,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Liste des dépenses fiscales Voies et Moyens II Droits d'enregistrement et de timbre PLF 2023 -->
 
 #### Abattements
 
@@ -9264,7 +9141,6 @@ Finalité : Aider les anciens combattants
 <!-- /champs -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et Moyens II 139 -->
 
 #### Déductions de l'actif
 
@@ -9347,7 +9223,6 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /champs -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Liste des dépenses fiscales Voies et Moyens II Droits d'enregistrement et de timbre PLF 2023 -->
 
 ### Mutations à titre onéreux - Taxe de publicité foncière
 
@@ -9434,7 +9309,6 @@ Finalité : Inciter les collectivités locales à participer au financement de l
 <!-- /champs -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et Moyens II 141 -->
 
 ##### 530203 – Exonération des cessions de parts de fonds communs de placement à risques, de certains fonds professionnels spécialisés, de fonds professionnels de capital investissement et de sociétés de libre partenariat
 
@@ -9516,7 +9390,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Liste des dépenses fiscales Voies et Moyens II Droits d'enregistrement et de timbre PLF 2023 -->
 
 ##### 530208 – Exonération des cessions réalisées par les SAFER
 
@@ -9597,7 +9470,6 @@ Finalité : Favoriser la transmission d'entreprises
 <!-- /champs -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et Moyens II 143 -->
 
 ### Actes soumis à un droit fixe d'enregistrement ou à une taxe fixe de publicité foncière
 
@@ -9682,7 +9554,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Liste des dépenses fiscales Voies et Moyens II Droits d'enregistrement et de timbre PLF 2023 -->
 
 #### 550105 – Exonération du droit de partage de 2,5% à hauteur de la valeur des immeubles situés à Mayotte pour les partages de succession et les licitations de biens héréditaires établis entre le 1er janvier 2018 et le 31 décembre 2025
 
@@ -9767,7 +9638,6 @@ Finalité : Favoriser les échanges d'actifs au sein de groupes de sociétés
 <!-- /champs -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et Moyens II 145 -->
 
 #### Dispositions diverses
 
@@ -9852,7 +9722,6 @@ Finalité : Favoriser l'investissement vers des actifs plus risqués et plus cib
 <!-- /champs -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Liste des dépenses fiscales Voies et Moyens II Taxe sur la valeur ajoutée PLF 2023 -->
 
 ## Taxe sur la valeur ajoutée
 
@@ -9937,7 +9806,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et Moyens II 147 -->
 
 #### 710105 – Non applicabilité provisoire de la TVA en Guyane et à Mayotte
 
@@ -10044,7 +9912,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Liste des dépenses fiscales Voies et Moyens II Taxe sur la valeur ajoutée PLF 2023 -->
 
 #### 710110 – Taux de 2,10 % applicable à certaines opérations relatives au logement social outre-mer qui sont éligibles soit aux prêts locatifs sociaux, soit au crédit d’impôt sur les sociétés en faveur de l’investissement dans les logements neufs outre-mer
 
@@ -10129,7 +9996,6 @@ Finalité : Développer les emplois de service à la personne
 <!-- /champs -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et Moyens II 149 -->
 
 ##### 720108 – Exonération des prestations de services et des livraisons de biens qui leur sont étroitement liées, effectuées dans le cadre de la garde d'enfants par les établissements visés aux deux premiers alinéas de l'article L. 2324-1 du code de la santé publique et assurant l'accueil des enfants de moins de trois ans
 
@@ -10213,7 +10079,6 @@ Finalité : Aider les collectivités locales et les organismes à but non lucrat
 <!-- /champs -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Liste des dépenses fiscales Voies et Moyens II Taxe sur la valeur ajoutée PLF 2023 -->
 
 ##### 720206 – Exonération des produits de leur pêche vendus par les marins-pêcheurs et armateurs à la pêche en mer
 
@@ -10299,7 +10164,6 @@ Finalité : Aider le secteur hôtelier
 <!-- /champs -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et Moyens II 151 -->
 
 ##### 730206 – Taux de 10% applicable à la fourniture de logements dans les terrains de camping classés
 
@@ -10406,7 +10270,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Liste des dépenses fiscales Voies et Moyens II Taxe sur la valeur ajoutée PLF 2023 -->
 
 ##### 730212 – Taux de 10% applicable aux éléments constitutifs des aliments pour animaux producteurs de denrées alimentaires destinés à la consommation humaine, aux engrais, aux amendements calcaires et produits phytopharmaceutiques utilisables en agriculture biologique et aux matières fertilisantes ou supports de culture d'origine organique agricole
 
@@ -10487,7 +10350,6 @@ Finalité : Développer les emplois de service à la personne
 <!-- /champs -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et Moyens II 153 -->
 
 ##### 730216 – Taux de 5,5 % dans le secteur de l’accession sociale à la propriété et dans le secteur du logement locatif social pour les logements financés par un prêt locatif aidé d’intégration (PLAI), pour les logements financés par un prêt locatif à usage social (PLUS) lorsqu’ils relèvent de la politique de renouvellement urbain, ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain
 
@@ -10568,7 +10430,6 @@ Finalité : Favoriser l'emploi dans le secteur de la restauration
 <!-- /champs -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Liste des dépenses fiscales Voies et Moyens II Taxe sur la valeur ajoutée PLF 2023 -->
 
 ##### 730222 – Taux de 10% de TVA applicable pour les ventes et les livraisons à soi-même aux investisseurs dits « institutionnels » de logements locatifs intermédiaires situés dans des zones caractérisées par un déséquilibre important entre l’offre et la demande de logement , lorsqu’ils répondent à des critères de mixité avec des logements locatifs sociaux, ainsi que pour les livraisons de logements locatifs intermédiaires à l’association foncière logement, ou aux sociétés qu’elle contrôle, lorsqu’ils sont situés dans des quartiers ciblés de la politique de la ville ou à leur proximité
 
@@ -10649,7 +10510,6 @@ Finalité : Soutenir le secteur sportif
 <!-- /champs -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et Moyens II 155 -->
 
 ##### 730226 – Taux de 5,5 % applicable aux prestations de collecte séparée, de collecte en déchetterie, de tri et de valorisation matière des déchets des ménages et assimilés
 
@@ -10730,7 +10590,6 @@ Finalité : Aider l'acquisition d’œuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Liste des dépenses fiscales Voies et Moyens II Taxe sur la valeur ajoutée PLF 2023 -->
 
 ##### 730230 – Taux de 10 % applicable aux droits d’admission aux expositions, sites et installations à caractère culturel, ludique, éducatif et professionnel ainsi qu’aux loteries foraines
 
@@ -10837,7 +10696,6 @@ Finalité : Aider le secteur audiovisuel
 <!-- /champs -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et Moyens II 157 -->
 
 #### Taux particuliers
 
@@ -10946,7 +10804,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Liste des dépenses fiscales Voies et Moyens II Taxe sur la valeur ajoutée PLF 2023 -->
 
 ### Régimes particuliers
 
@@ -11029,7 +10886,6 @@ Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Accise sur les énergies Liste des dépenses fiscales Voies et Moyens II 159 -->
 
 ## Accise sur les énergies
 
@@ -11116,7 +10972,6 @@ Finalité : Aider les secteurs du transport maritime et aérien
 <!-- /champs -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Liste des dépenses fiscales Voies et Moyens II Accise sur les énergies PLF 2023 -->
 
 #### Tarifs réduits
 
@@ -11199,7 +11054,6 @@ Finalité : Aider certains secteurs industriels
 <!-- /champs -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Accise sur les énergies Liste des dépenses fiscales Voies et Moyens II 161 -->
 
 ##### 800211 – Tarif réduit pour les produits énergétiques (hors gaz naturels et charbons) utilisés dans les installations grandes consommatrices d’énergie exerçant une activité considérée comme fortement exposée à la concurrence internationale (niveau d'intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
@@ -11306,7 +11160,6 @@ Finalité : Aider certains secteurs industriels
 <!-- /champs -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Liste des dépenses fiscales Voies et Moyens II Accise sur les énergies PLF 2023 -->
 
 ##### 800216 – Tarif particulier pour le superéthanol E85, carburant essence comprenant au moins 65 % d'éthanol
 
@@ -11413,7 +11266,6 @@ Finalité : Aider les entreprises de transport public
 <!-- /champs -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Accise sur les énergies Liste des dépenses fiscales Voies et Moyens II 163 -->
 
 ##### 800224 – Tarif réduit (remboursement) pour les gazoles utilisés dans les massifs montagneux pour le damage des pistes et le déneigement des voies ouvertes à la circulation publique
 
@@ -11520,7 +11372,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Liste des dépenses fiscales Voies et Moyens II Accise sur les énergies PLF 2023 -->
 
 ##### 800228 – Minoration de tarif pour les essences commercialisées en Corse
 
@@ -11603,7 +11454,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Accise sur les énergies Liste des dépenses fiscales Voies et Moyens II 165 -->
 
 ### Électricité
 
@@ -11688,7 +11538,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Liste des dépenses fiscales Voies et Moyens II Accise sur les énergies PLF 2023 -->
 
 ##### 820204 – Tarif réduit pour l’électricité consommée par les transports collectifs ferroviaires et routiers (train, métro, tramway, câble, autobus hybride rechargeable et électrique, trolleybus)
 
@@ -11796,7 +11645,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Accise sur les énergies Liste des dépenses fiscales Voies et Moyens II 167 -->
 
 ##### 820208 – Tarif réduit pour l'électricité consommée pour les besoins de l'activité de manutention portuaire dans les ports maritimes et certains ports fluviaux exposés à la concurrence internationale (niveau d'intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
@@ -11881,7 +11729,6 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /champs -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Liste des dépenses fiscales Voies et Moyens II Accise sur les énergies PLF 2023 -->
 
 #### Tarifs réduits
 
@@ -11964,7 +11811,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Accise sur les énergies Liste des dépenses fiscales Voies et Moyens II 169 -->
 
 ##### 830204 – Tarif réduit (remboursement) pour les gaz naturels utilisés comme carburants ou combustibles pour les travaux agricoles et forestiers
 
@@ -12051,7 +11897,6 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /champs -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Liste des dépenses fiscales Voies et Moyens II Accise sur les énergies PLF 2023 -->
 
 ##### 840202 – Tarif réduit pour les charbons consommés dans les installations grandes consommatrices d'énergie exerçant une activité considérée comme fortement exposée à la concurrence internationale
 
@@ -12080,7 +11925,6 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /champs -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Autres droits Liste des dépenses fiscales Voies et Moyens II 171 -->
 
 ## Autres droits
 
@@ -12146,7 +11990,6 @@ Finalité : Diminuer le coût d’utilisation des véhicules pour certaines miss
 <!-- /champs -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Liste des dépenses fiscales Voies et Moyens II Autres droits PLF 2023 -->
 
 ##### 930102 – Exonération pour les véhicules de collection
 
@@ -12231,7 +12074,6 @@ Finalité : Diminuer les coûts d’acquisition des véhicules pour les personne
 <!-- /champs -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 Autres droits Liste des dépenses fiscales Voies et Moyens II 173 -->
 
 ##### 940102 – Exonération pour les véhicules dont la source d’énergie est exclusivement l'électricité, l'hydrogène ou une combinaison des deux
 
@@ -12314,7 +12156,6 @@ Finalité : Diminuer le coût d’acquisition des véhicules pour les familles
 <!-- /champs -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Liste des dépenses fiscales Voies et Moyens II Autres droits PLF 2023 -->
 
 ##### 940202 – Réduction de la masse en ordre de marche, prise en compte dans le tarif de la taxe, à hauteur de 400 kg pour les véhicules comportant au moins huit places assises dont disposent les personnes morales
 
@@ -12397,7 +12238,6 @@ Finalité : Favoriser l'accès des personnes modestes à la télévision
 <!-- /champs -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 Autres droits Liste des dépenses fiscales Voies et Moyens II 175 -->
 
 #### 950102 – Dégrèvement en faveur des personnes de condition modeste au titre des "droits acquis"
 
@@ -12480,7 +12320,6 @@ Finalité : Aider les personnes handicapées
 <!-- /champs -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Liste des dépenses fiscales Voies et Moyens II Autres droits PLF 2023 -->
 
 #### 970103 – Réduction des émissions de CO2, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 40 %, ou de deux CV, pour certains véhicules de tourisme dont la source d'énergie comprend le superéthanol E85
 
@@ -12587,7 +12426,6 @@ Finalité : Diminuer le prix d’acquisition des véhicules les plus onéreux
 <!-- /champs -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 Autres droits Liste des dépenses fiscales Voies et Moyens II 177 -->
 
 ### Composantes de la taxe générale sur les activités polluantes
 
@@ -12676,7 +12514,6 @@ Finalité : Diminuer le coût de gestion des déchets outre-mer
 <!-- /champs -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Liste des dépenses fiscales Voies et Moyens II Autres droits PLF 2023 -->
 
 #### Exonérations
 
@@ -12708,7 +12545,6 @@ Finalité : Soutien aux procédés de productions recourant à la co-incinérati
 <!-- /champs -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 Impôts locaux Liste des dépenses fiscales Voies et Moyens II 179 -->
 
 ## Impôts locaux
 
@@ -12795,7 +12631,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Liste des dépenses fiscales Voies et Moyens II Impôts locaux PLF 2023 -->
 
 ##### 040109 – Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2015 dans un quartier prioritaire de la politique de la ville (QPV) ou créés ou étendus entre le 1er janvier 2015 et le 31 décembre 2022 dans un QPV peuvent être exonérés de CFE en l'absence de délibération contraire d'une commune ou d'un établissement public de coopération intercommunale
 
@@ -12876,7 +12711,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 Impôts locaux Liste des dépenses fiscales Voies et Moyens II 181 -->
 
 ##### 040112 – Exonération en faveur des établissements dans une zone de développement prioritaire (ZDP) pouvant bénéficier de l’exonération de CFE
 
@@ -12961,7 +12795,6 @@ Finalité : Aider les personnes âgées ou modestes
 <!-- /champs -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Liste des dépenses fiscales Voies et Moyens II Impôts locaux PLF 2023 -->
 
 ##### 050102 – Exonération en faveur des immeubles à caractère social
 
@@ -13068,7 +12901,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2023 Impôts locaux Liste des dépenses fiscales Voies et Moyens II 183 -->
 
 ##### 050110 – Exonération des immeubles situés dans un quartier prioritaire de la politique de la ville (QPV) et rattachés à un établissement implanté dans un QPV pouvant bénéficier de l'exonération de cotisation foncière des entreprises
 
@@ -13175,7 +13007,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Liste des dépenses fiscales Voies et Moyens II Impôts locaux PLF 2023 -->
 
 #### Dégrèvements à la charge de l'Etat
 
@@ -13284,7 +13115,6 @@ Finalité : Aider le secteur immobilier public pour travaux d'économies d'éner
 <!-- /champs -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 Impôts locaux Liste des dépenses fiscales Voies et Moyens II 185 -->
 
 ### Taxe foncière sur les propriétés non bâties
 
@@ -13369,7 +13199,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Liste des dépenses fiscales Voies et Moyens II Impôts locaux PLF 2023 -->
 
 ##### 060105 – Exonération en faveur des zones humides
 
@@ -13478,7 +13307,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 Impôts locaux Liste des dépenses fiscales Voies et Moyens II 187 -->
 
 ##### 060202 – Association foncière pastorale
 
@@ -13563,7 +13391,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Liste des dépenses fiscales Voies et Moyens II Impôts locaux PLF 2023 -->
 
 ##### 070204 – Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation
 
@@ -13648,7 +13475,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 Impôts locaux Liste des dépenses fiscales Voies et Moyens II 189 -->
 
 ##### 090105 – Exonération en faveur des établissements existants ou créés dans les ZFU créées en 1996
 
@@ -13755,7 +13581,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Liste des dépenses fiscales Voies et Moyens II Impôts locaux PLF 2023 -->
 
 ##### 090109 – Exonération en faveur des établissements existants au 1er janvier 2015 dans un quartier prioritaire de la politique de la ville (QPV) ou créés ou étendus entre le 1er janvier 2015 et le 31 décembre 2022 dans un QPV
 
@@ -13862,7 +13687,6 @@ Finalité : Aider les entreprises
 <!-- /champs -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 Impôts locaux Liste des dépenses fiscales Voies et Moyens II 191 -->
 
 ##### 090113 – Exonération en faveur des établissements créés dans une zone de développement prioritaire
 
@@ -13975,7 +13799,6 @@ Finalité : Accompagner la politique de redéploiement des armées
 # Annexes
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Annexes Voies et Moyens II Répartition par mission et programme PLF 2023 -->
 
 ## Répartition des dépenses fiscales par mission et programme
 
@@ -14026,7 +13849,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2023 Répartition par mission et programme Voies et Moyens II Annexes 195 -->
 
 ### Aide publique au développement
 
@@ -14062,7 +13884,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Annexes Voies et Moyens II Répartition par mission et programme PLF 2023 -->
 
 <!-- tableau id=p196-t259 pages=196 -->
 - **Titre** : P131 – Création
@@ -14109,7 +13930,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 Répartition par mission et programme Voies et Moyens II Annexes 197 -->
 
 ### Économie
 
@@ -14188,7 +14008,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 Répartition par mission et programme Voies et Moyens II Annexes 199 -->
 
 <!-- tableau id=p199-t423 pages=199 -->
 - **Titre** : P343 – Plan France Très haut débit
@@ -14222,7 +14041,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Annexes Voies et Moyens II Répartition par mission et programme PLF 2023 -->
 
 ### Engagements financiers de l'État
 
@@ -14272,7 +14090,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 Répartition par mission et programme Voies et Moyens II Annexes 201 -->
 
 ### Gestion des finances publiques
 
@@ -14328,7 +14145,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Annexes Voies et Moyens II Répartition par mission et programme PLF 2023 -->
 
 <!-- tableau id=p202-t142 pages=202 -->
 - **Titre** : P334 – Livre et industries culturelles
@@ -14375,7 +14191,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 Répartition par mission et programme Voies et Moyens II Annexes 203 -->
 
 <!-- tableau id=p203-t142 pages=203 -->
 - **Titre** : P123 – Conditions de vie outre-mer
@@ -14411,7 +14226,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Annexes Voies et Moyens II Répartition par mission et programme PLF 2023 -->
 
 ### Recherche et enseignement supérieur
 
@@ -14460,7 +14274,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2023 Répartition par mission et programme Voies et Moyens II Annexes 205 -->
 
 ### Santé
 
@@ -14512,7 +14325,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Annexes Voies et Moyens II Répartition par mission et programme PLF 2023 -->
 
 ### Solidarité, insertion et égalité des chances
 
@@ -14562,7 +14374,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2023 Répartition par mission et programme Voies et Moyens II Annexes 207 -->
 
 ### Sport, jeunesse et vie associative
 
@@ -14600,7 +14411,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Annexes Voies et Moyens II Répartition par mission et programme PLF 2023 -->
 
 ### Écologie, développement et mobilité durables
 
@@ -14637,7 +14447,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2023 Répartition par mission et programme Voies et Moyens II Annexes 209 -->
 
 <!-- tableau id=p209-t142 pages=209 -->
 - **Titre** : P205 – Affaires maritimes, pêche et aquaculture
@@ -14716,7 +14525,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Annexes Voies et Moyens II Répartition par mission et programme PLF 2023 -->
 
 <!-- tableau id=p210-t696 pages=210 -->
 - **Titre** : P217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables
@@ -14728,7 +14536,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2023 Répartition par mission et programme Voies et Moyens II Annexes 211 -->
 
 ### Travail et emploi
 
@@ -14776,7 +14583,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Annexes Voies et Moyens II Répartition par mission et programme PLF 2023 -->
 
 ### Cohésion des territoires
 
@@ -14857,7 +14663,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Annexes Voies et Moyens II Répartition par mission et programme PLF 2023 -->
 
 <!-- tableau id=p214-t304 pages=214-215 -->
 - **Titre** : P112 – Impulsion et coordination de la politique d'aménagement du territoire
@@ -14893,7 +14698,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2023 Répartition par mission et programme Voies et Moyens II Annexes 215 -->
 
 <!-- tableau id=p215-t248 pages=215 -->
 - **Titre** : P147 – Politique de la ville
@@ -14927,7 +14731,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Annexes Voies et Moyens II Correspondance juridique PLF 2023 -->
 
 ## Correspondance juridique des dépenses fiscales et des modalités de calcul de l'impôt
 
@@ -15422,7 +15225,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Annexes Voies et Moyens II Correspondance juridique PLF 2023 -->
 
 <!-- tableau id=p226-t304 pages=226-227 -->
 | Code des douanes | Dépense fiscale |
@@ -15474,7 +15276,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2023 Correspondance juridique Voies et Moyens II Annexes 227 -->
 
 <!-- tableau id=p227-t300 pages=227 -->
 | Bulletin Officiel des Finances Publiques | Dépense fiscale |
@@ -15504,7 +15305,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Annexes Voies et Moyens II Correspondance juridique PLF 2023 -->
 
 <!-- tableau id=p228-t114 pages=228 -->
 | Code des impositions sur les biens et services | Dépense fiscale |

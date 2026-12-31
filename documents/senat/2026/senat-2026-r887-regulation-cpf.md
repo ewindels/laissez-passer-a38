@@ -45,7 +45,6 @@ Sénateur
 (1) Cette commission est composée de : M. Claude Raynal, président ; M. Jean-François Husson, rapporteur général ; MM. Bruno Belin, Christian Bilhac, Michel Canévet, Emmanuel Capus, Thierry Cozic, Thomas Dossus, Albéric de Montgolfier, Mme Sophie Primas, MM. Didier Rambaud, Stéphane Sautarel, Pascal Savoldelli, vice-présidents ; Mmes Marie-Carole Ciuntu, Frédérique Espagnac, MM. Marc Laménie, Hervé Maurey, secrétaires ; MM. Pierre Barros, Arnaud Bazin, Grégory Blanc, Mmes Florence Blatrix Contat, Isabelle Briquet, M. Vincent Capo-Canellas, Mme Marie-Claire Carrère-Gée, MM. Raphaël Daubet, Vincent Delahaye, Bernard Delcros, Vincent Éblé, Rémi Féraud, Stéphane Fouassin, Mme Nathalie Goulet, MM. Jean-Raymond Hugonet, Éric Jeansannetas, Christian Klinger, Mme Christine Lavarde, MM. Antoine Lefèvre, Dominique de Legge, Victorin Lurel, Jean-Marie Mizzon, Claude Nougein, Olivier Paccaud, Mme Vanina Paoli-Gagin, MM. Georges Patient, Jean-François Rapin, Mme Ghislaine Senée, MM. Laurent Somon, Christopher Szczurek, Mme Sylvie Vermeillet, M. Jean Pierre Vogel.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -72,7 +71,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - B. UN ARSENAL LÉGISLATIF RENFORCÉ DEPUIS 2022, PERMETTANT UNE INTENSIFICATION DES CONTRÔLES — p. 41
@@ -99,7 +97,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - II. UN OBJECTIF POUR LA PROCHAINE MANDATURE : PERMETTRE AU CPF DE RÉPONDRE AUX BESOINS EN COMPÉTENCES DE LA NATION — p. 79
@@ -115,7 +112,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -132,7 +128,6 @@ Le rapporteur spécial de la mission « Travail, emploi et administration des mi
 Avant la loi pour la liberté de choisir son avenir professionnel de 2018, le CPF était comptabilisé en heures, les formations éligibles devaient être inscrites sur des listes d’éligibilité et sa gestion était intermédiée. Ce système présentait, de l’avis général, des limites structurelles importantes. Pour y remédier, la réforme de 2018 a poursuivi deux ambitions majeures, étroitement liées : simplifier radicalement le dispositif pour en favoriser l’appropriation par les actifs, et faire du CPF un instrument au service de l’individu, indépendamment de sa situation professionnelle.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Elle s’est traduite par trois évolutions décisives. D’abord, la monétarisation du CPF a remplacé la comptabilisation en heures, rendant le droit à la formation immédiatement compréhensible. Ensuite, la désintermédiation, par l’application « Mon Compte Formation » (MCF), gérée par la Caisse des dépôts et consignations, a permis à tout actif d’accéder directement à ses droits et d’acheter une formation en ligne.
 
@@ -147,7 +142,6 @@ Source : France compétences
 Le choix du législateur de réformer en profondeur le compte personnel de formation a permis un développement inédit de son utilisation par les actifs. L’offre de formation sur ce véritable « marché libre » s’est ainsi considérablement étoffée atteignant 185 517 formations distinctes, menant à 3 674 certifications répertoriées en 2025. Conséquence de cet essor quantitatif considérable, le coût du CPF pour les finances publiques a lui aussi connu une très forte augmentation : il atteint environ 2 milliards d’euros par an depuis 2023.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Évolution des montants engagés par France compétences et du nombre de
 
@@ -179,7 +173,6 @@ Les trois principaux schémas de fraude au CPF
 [^1]: 1 Cour des comptes, La formation professionnelle des salariés. Après la réforme de 2018, une stratégie nationale à définir et un financement à stabiliser, juin 2023.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 2) L’usurpation d’identité. Elles peuvent viser le titulaire du compte, via l’ingénierie sociale – c’est-à-dire le ciblage de populations particulièrement susceptibles à la fraude – le « phishing » ou l’achat massif d’identifiants issus de fuites de données. Elles peuvent également viser des organismes de formation légitimes, dont l’identité est utilisée à leur insu pour percevoir indûment des fonds publics voire usurper l’identité d’acteurs publics, comme Mon Compte Formation, afin de renforcer la crédibilité de leurs démarches frauduleuses.
 
@@ -200,7 +193,6 @@ Parallèlement, la Caisse des dépôts a vu ses pouvoirs de sanctions renforcés
 [^1]: 1 Loi n° 2022-1587 du 19 décembre 2022 visant à lutter contre la fraude au compte personnel de formation et à interdire le démarchage de ses titulaires ; Loi n° 2025-594 du 30 juin 2025 contre toutes les fraudes aux aides publiques ; Loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 La fraude au CPF est ainsi de mieux en mieux appréhendée, si bien que de nombreux acteurs frauduleux s’orientent désormais vers l’apprentissage. La lutte contre cette fraude pourrait toutefois être mieux coordonnée. Le rapporteur spécial émet une recommandation (n° 1) en ce sens.
 
@@ -217,7 +209,6 @@ Source : commission des finances du Sénat
 Cet instrument fait en effet l’objet d’un usage quasiment paritaire : les femmes représentent depuis 2020 environ 50 % des bénéficiaires. Si les actifs en première partie de carrière sont majoritaires, on constate une présence satisfaisante des 56 ans et plus (environ 10 %), et des jeunes entre 16 et 25 ans (15 %), tranches d’âge traditionnellement peu actives dans les dispositifs de formation.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Surtout, la majorité des utilisateurs du CPF (79 %) ne sont pas cadres, et plus de la moitié de ces utilisateurs (58 %) sont de niveau bac ou infra-bac, soit près de deux tiers. Seuls 29 % des bénéficiaires sont de niveau supérieur ou égal à bac + 3. Les titulaires d’un master ou d’un doctorat ne représentent que 16 % du public mobilisant son CPF.
 
@@ -232,7 +223,6 @@ Source : commission des finances du Sénat, d’après les données de la Caisse
 Quelle que soit l’année depuis 2020, la proportion de dossiers de formation visant une certification inscrite au RNCP est relativement stable et systématiquement minoritaire : le RNCP ne représente ainsi que 17,4 % des formations suivies en 2025. Les formations inscrites au répertoire spécifique sont les plus sollicitées, avec – selon les années, de 40 à 47 % du total. Enfin, les actions non certifiantes représentent à elles seules 38,1 % des formations suivies 2025, dont 5 % au titre des bilans de compétences et entre 17 et 30 % au titre du seul permis de conduire.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 ## 2. Au regard de son coût budgétaire, l’impact du CPF sur les trajectoires professionnelles est insuffisant
 
@@ -251,7 +241,6 @@ Source : France compétences (2024)
 [^1]: 1 Dares, « Quels sont les usages du compte personnel de formation ? », février 2023.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 Si l’impact du CPF sur les trajectoires professionnelles est discuté, son coût pour la société, en revanche, est certain.
 
@@ -276,7 +265,6 @@ Les mesures de régulation du CPF depuis 2024
 3) Le plafonnement des droits mobilisables. En 2026, la mobilisation des droits au CPF a été plafonné pour le suivi de formations inscrites au répertoire spécifique (1 500 €), pour les bilans de compétences (1 600 €) et pour les permis de conduire du groupe léger (900 €).
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 <!-- tableau id=p015-t137 pages=15 -->
 - **Titre** : Impact budgétaire des mesures de régulation instituées depuis 2024
@@ -306,7 +294,6 @@ B. METTRE EN PLACE, LORS DE LA PROCHAINE MANDATURE, UNE VÉRITABLE POLITIQUE D�
 Un point a réuni l’ensemble des personnes auditionnées par le rapporteur spécial : la nécessité de développer les participations et co-financements (appelés « abondements volontaires ») d’acteurs publics ou privés, en complément du CPF, au financement des formations répondant à des besoins en compétences identifiés. Cela permet en effet de développer l’effet de levier du CPF, préservant les finances de France compétences. Cela permet également de s’assurer que les formations suivies le soient bien dans une optique professionnelle et qu’elles sont pertinentes au regard des besoins des branches professionnelles (dans les secteurs en tension), des régions (en fonction des territoires et des bassins d’emploi) et des entreprises.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Répartition des sources de financements du CPF
 
@@ -321,7 +308,6 @@ Il s’agit toutefois d’un défi de taille, car ces abondements sont aujourd�
 Afin d’y inciter, le rapporteur propose de s’appuyer sur les mesures de régulation existantes, en prévoyant qu’elles puissent être adoucies, voire levées, en présence de co-financements substantiels. Le « ticket modérateur » pourrait ainsi disparaître si un co-financeur est prêt à investir, par exemple, 100 € dans une formation ; de même, le plafonnement pourrait être levé si le titulaire obtient un abondement couvrant, par exemple, la moitié du reste à charge après plafonnement. Il formule également plusieurs propositions techniques afin d’encourager le versement d’abondements. Le rapporteur propose enfin que, lorsque le déficit de France compétences sera résorbé, une partie de ses recettes fiscales soit fléchée vers le financement de tels abondements afin d’orienter les travailleurs vers les compétences stratégiques (recommandation n° 6).
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 # LES RECOMMANDATIONS DU RAPPORTEUR SPÉCIAL
 
@@ -344,7 +330,6 @@ Recommandation n° 5 : Pour assurer la qualité des formations suivies et améli
 Recommandation n° 6 : Lorsque le déficit de France compétences sera entièrement résorbé, flécher une partie de ses recettes fiscales vers le financement d’abondements volontaires du CPF.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 # PREMIÈRE PARTIE LE COMPTE PERSONNEL DE FORMATION : UN ESSOR
 
@@ -371,7 +356,6 @@ Enfin, le CPF d’avant 2018 fonctionnait selon une logique essentiellement inte
 [^1]: 1 Loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. 2 Loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Les organismes paritaires collecteurs agréés (OPCA)
 
@@ -400,7 +384,6 @@ En 2022, la France se classait ainsi 26 sur 81 pays de l’OCDE étudiés dans l
 [^1]: 1 Antoine Foucher, Sortir du travail qui ne paie plus, L’aube, Paris, 2024. 2 OCDE, « PISA 2022 results (volume 1). The state of learning and equity in education », 2023. 3 CEDEFOP, Prévenir l’obsolescence des compétences, Note d’information, juillet 2012.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 ## dans quatre pays européens montrait qu’un quart des travailleurs considérait leur niveau actuel de compétences comme inférieur au niveau exigé lors de leur entrée dans la profession.
 
@@ -421,7 +404,6 @@ Elle s’est traduite par trois évolutions décisives. D’abord, la monétaris
 [^1]: 1 Ibid.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 ## 1. La monétisation du CPF constitue le cœur de la réforme
 
@@ -442,7 +424,6 @@ Ces montants d’alimentation annuelle sont conditionnés à une activité supé
 [^1]: 1 Article L. 5151-5 du code du travail. 2 Article L. 5151-2 du code du travail. 3 C’est-à-dire ne disposant pas d’un diplôme ou titre professionnel enregistré et classé au niveau 3 du RNCP (CAP, BEP).
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 ## 2. Un dispositif de formation continue pensé pour les salariés, mais également adapté à d’autres publics
 
@@ -467,7 +448,6 @@ Parmi les publics fragiles pour lesquels la formation peut avoir une plus-value 
 [^1]: 1 Cf. infra. 2 Article L. 422-9 du code général de la fonction publique.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Toutefois, peu de travailleurs accueillis en ESAT mobilisent leur CPF (seulement 0,22 % du total des titulaires).
 
@@ -498,7 +478,6 @@ La loi de 2018 a au contraire confirmé l’existence de deux répertoires.
 D’abord, le répertoire national des certifications professionnelles (RNCP), où sont recensées et classées environ 5 100 certifications avec un niveau correspondant à la nomenclature fixée par le cadre national. Les formations inscrites au RNCP sont souvent longues et rigoureuses, de l’ordre de 6 mois à 5 ans, telles des formations universitaires ou académiques.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Ensuite, le répertoire spécifique (RS), qui enregistre environ 1 150 « certifications et habilitations correspondant à des compétences professionnelles complémentaires aux certifications professionnelles »1.
 
@@ -523,7 +502,6 @@ Source : France compétences
 [^1]: 1 Article L. 6113-6 du code du travail.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 La certification professionnelle constitue un enjeu central pour les organismes de formation, qui adaptent le contenu de leurs formations aux standards des certifications selon les compétences visées. Elle permet également de rendre l’offre de formation plus lisible et de s’assurer qu’elle correspond aux besoins des acheteurs et des financeurs. Enfin, ces certifications sont obligatoires pour qu’une formation soit éligible à certains financements publics, en particulier ceux de l’apprentissage ou du CPF.
 
@@ -552,7 +530,6 @@ Ce service dématérialisé a pris la forme de « Mon Compte Formation » (MCF).
 [^1]: 1 Loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Le fonctionnement de Mon Compte Formation
 
@@ -581,7 +558,6 @@ Dans ce cadre, la Caisse des Dépôts et Consignations assure le fonctionnement 
 En outre, la Caisse des dépôts a développé un portail similaire destiné spécifiquement aux élus, dénommé « Mon Compte Élu », pour la mobilisation de leur CPF au service de leur droit individuel à la formation.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Mon Compte Élu
 
@@ -594,7 +570,6 @@ Une fois cet agrément obtenu, l’organisme de formation est autorisé à propo
 Source : Caisse des dépôts et consignations
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 ## II. UN ESSOR QUANTITATIF IMPRESSIONNANT, UN COÛT TRÈS
 
@@ -615,7 +590,6 @@ Ce véritable succès quantitatif s’observe également du côté de la « dema
 De même, le nombre de dossiers a également été multiplié par trois en six ans : 1,49 millions de dossiers ont été acceptés en 2024, alors qu’ils n’étaient qu’environ 500 000 en 2018. Le nombre de formations suivies a en fait connu une augmentation très importante jusqu’en 2021, doublant presque par rapport à la somme des formations suivies durant les deux années précédentes ; mais il a ensuite connu une forte décrue à mesure qu’entraient en vigueur de nombreuses mesures de régulation et de lutte contre la fraude (cf. infra).
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Nombre de dossiers acceptés entre 2019 et 2025
 
@@ -648,7 +622,6 @@ La réforme de 2018 a créé France compétences comme acteur central du finance
 [^1]: 1 Articles L. 6331-1 et L.6331-3 du code du travail.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 De manière plus anecdotique, les contrats à durée déterminée (CDD) donnent lieu au versement d’une contribution distincte au financement du CPF.
 
@@ -682,7 +655,6 @@ En tant que gestionnaire du CPF et de la plateforme Mon Compte Formation, c’es
 Une convention d’objectif et de performance entre la Caisse et l’État organise les modalités de financement de la première pour garantir la continuité des financements. Elle permet à France compétences d’allouer les fonds nécessaires au financement des formations des bénéficiaires.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 La dotation est versée mensuellement par France compétences à la Caisse des dépôts, au regard des besoins de trésorerie du mois suivant. Une réunion mensuelle est organisée entre la Caisse, la délégation générale à l’emploi et à la formation professionnelle (DGEFP) et France compétences afin de valider le montant demandé. L’appel de fonds est basé sur le montant de prévision de décaissement du mois à venir sur la base des factures reçues le mois précédent, le solde du mois précédent non décaissé, un montant de trésorerie de précaution1 et éventuellement le montant des frais de gestion dus.
 
@@ -697,7 +669,6 @@ En 2026, le budget révisé adopté par le conseil d’administration de France 
 [^1]: 1 Correspondant au coût moyen journalier pour entre 7 et 10 jours.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Évolution des montants engagés par France compétences
 
@@ -735,7 +706,6 @@ Le compte personnel de formation représente un peu moins de 15 % des dépenses 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 ## Avec près de 2 milliards d’euros, le CPF constitue la deuxième principale dépense de France compétences, loin derrière l’apprentissage (9,7 milliards d’euros).
 
@@ -762,7 +732,6 @@ Toutefois, cette résorption n’a été possible que grâce au versement de sub
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 ## 3. Les co-financements, par abondements publics ou dotations des employeurs, sont insuffisamment développés
 
@@ -781,7 +750,6 @@ Enfin, les abondements du CPF peuvent provenir des employeurs ou des Opco, qui p
 Les employeurs peuvent finement contrôler leurs financements au titre de ces dotations : ils peuvent sélectionner directement la formation ou la certification à cofinancer, ils ont la possibilité de fixer une durée limite pour l’utilisation de cette dotation, et si les fonds ne sont pas utilisés avant l’échéance, l’employeur est remboursé.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Les différents types de dotations versées par les employeurs
 
@@ -808,7 +776,6 @@ Malgré le consensus qui les entourent, ils demeurent toutefois marginaux. Ainsi
 Ainsi, en 2025, les abondements proviennent majoritairement des titulaires eux-mêmes (156 millions d’euros) et de France Travail (47,4 millions d’euros). Les Opco (19,1 millions d’euros) et les régions (3,26 millions d’euros) ferment ce classement.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Enfin, les dotations employeurs ont représenté 25,6 millions d’euros en 2025, pour un peu plus de 17 000 titulaires. Selon la DEGFP, le montant des dotations variait de 1 euro à plus de 20 000 euros, le montant moyen était de 1 223 euros et le montant médian était, quant à lui, de 350 euros.
 
@@ -821,7 +788,6 @@ Répartition des sources de financement du CPF depuis le lancement de Mon Compte
 Source : Commission des finances du Sénat, d’après la Caisse des dépôts et consignations
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 # DEUXIÈME PARTIE UNE EFFICACITÉ AMOINDRIE PAR LA FRAUDE ET
 
@@ -850,7 +816,6 @@ Il y a d’abord la collusion illicite entre le titulaire du compte et l’organ
 Il existe ensuite des phénomènes de fraude par usurpation d’identité. Elles peuvent viser le titulaire du compte, via l’ingénierie sociale – c’est-à-dire le ciblage de populations particulièrement susceptibles à la fraude – le « phishing » ou l’achat massif d’identifiants issus de fuites de données, afin d’engager des dossiers de formation fictifs. Elles peuvent également viser des organismes de formation légitimes, dont l’identité est utilisée à leur insu pour percevoir indûment des fonds publics. Certains fraudeurs usurpent ainsi l’identité ou les signes distinctifs d’acteurs publics, comme Mon Compte Formation, afin de renforcer la crédibilité de leurs démarches frauduleuses.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Il y a enfin un troisième mode opératoire, plus difficile à cerner mais également frauduleux : les formations réelles mais non éligibles à un financement public. Il s’agit notamment de formations proposées sans habilitation à former ou à certifier, de formations à distance, en langues ou en bureautique, vendues à des prix très supérieurs à leur coût réel, ou encore des formations de complaisance (méthode Montessori pour les parents).
 
@@ -871,7 +836,6 @@ L’effet des mesures contre la fraude adoptées fin 2022 (cf. infra) peut égal
 [^1]: 1 Cour des comptes, Recentrer le soutien public à l’apprentissage et à la formation professionnelle, Note thématique, Contribution à la revue de dépenses publiques, juillet 2023.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 En 2023, 1,45 millions de dossiers avaient été acceptés, contre 2,09 millions de dossiers acceptés en 2022. Ce serait donc près de 600 000 dossiers qui auraient été acceptés en 2022 dans des conditions rendues illicites à la fin de cette année-là. Les montants engagés par France compétences étaient quant à eux de 1 839 millions d’euros en 2023, contre 2 081 millions d’euros en 2022 : le coût de la non-régulation en 2022 pourrait donc être estimé, très imparfaitement, à environ 250 millions d’euros, soit environ un dixième des dépenses de l’année 2022.
 
@@ -894,7 +858,6 @@ De même, le recours à la sous-traitance par les organismes de formation a ét�
 [^1]: 1 Loi n° 2022-1587 du 19 décembre 2022 visant à lutter contre la fraude au compte personnel de formation et à interdire le démarchage de ses titulaires. 2 Article L. 6323-8-1 du code du travail. 3 Article L. 6323-9-2 du code du travail. 4 Décret n° 2023-1350 du 28 décembre 2023 vise à interdire le démarchage des titulaires du CPF.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Enfin, la loi a renforcé les prérogatives de la Caisse des dépôts et consignations, en lui octroyant un droit de recouvrement forcé de ses créances1, en renforçant la coopération entre la Caisse, les services de contrôle de l’État et France compétences2, notamment en matière de partage d’information et en instituant un contrôle systématique des organismes de formation avant leur référencement sur la plateforme Mon Compte Formation3.
 
@@ -917,7 +880,6 @@ Elle a d’abord renforcé les moyens de contrôle et d’investigation des admi
 [^1]: 1 Article L. 6323-44 du code du travail. 2 Article L. 6333-7-1 du code du travail. 3 Article L. 6323-9-1 du code du travail. 4 Loi n° 2025-594 du 30 juin 2025 contre toutes les fraudes aux aides publiques 5 Loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 La loi contre les fraudes sociales et fiscales a également renforcé les obligations des bénéficiaires, en interdisant au titulaire d’utiliser son CPF pour financer une formation qu’il a déjà validée – sauf pour les formations en langues – ou encore en instaurant une obligation pour le titulaire de passer l’examen à l’issue de la formation, sous peine de ne pas pouvoir mobiliser son CPF pour la payer et de devoir rembourser à la Caisse des dépôts les sommes déjà versées.
 
@@ -938,7 +900,6 @@ des contrôles
 Grâce à l’arsenal législatif renforcé exposé supra, la Caisse des dépôts a pu intensifier ses contrôles. Avant même la loi de 2022, l’accès à Mon Compte Formation a été sécurisé par le recours à France Connect+ depuis le 25 octobre 2022. Toutefois, jusqu’à fin juin 2024, seule l’identité numérique de La Poste permettait l’identification et l’authentification d’une personne en ligne dans France Connect+. Depuis lors, France Identité a permis de renforcer encore la sécurisation de l’accès à Mon Compte Formation.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 La Caisse traite également les signalements qu’elle reçoit afin de diligenter un contrôle de l’organisme de formation selon la récurrence ou la gravité du manquement. Elle utilise ensuite ces signalements comme preuves dans les litiges qui peuvent l’opposer aux organismes de formation mis en cause. Selon la Caisse, une baisse significative des signalements peut être constatée depuis la mise en œuvre de France Connect+.
 
@@ -957,7 +918,6 @@ Ce contrôle en amont vise à sécuriser l’accès des organismes de formation 
 La Caisse réalise également des contrôles en aval sur l’effectivité des prestations (dits « contrôles de service fait »). Elle réalise enfin des contrôles a posteriori, en ciblant les organismes de formation présentant le plus de risques (campagnes de contrôle de masse ou sur échantillon portant sur la qualité de l’offre de formation, et la conformité à la réglementation).
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Dans ce cadre, la Caisse cherche à détecter les comportements suspects et ainsi à mieux cibler les contrôles à réaliser sur la base d’un faisceau d’indices, fondé sur l’analyse des données de connexion, des données relatives aux dirigeants des organismes de formations et de modalités de ventes des actions de formation (l’adaptation du prix de vente au solde du CPF étant un signe sérieux de pratique frauduleuse), des incohérences dans les dossiers de formations, etc.
 
@@ -984,7 +944,6 @@ Les organismes qui souhaitent obtenir la certification Qualiopi afin de délivre
 [^1]: 1 Article L. 6316-1 du code du travail.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 \4. L’adéquation des moyens pédagogiques, techniques et d’encadrement aux prestations mises en œuvre ;
 
@@ -1013,7 +972,6 @@ En outre, une démarche d’évaluation a été initiée en mars 2025 par les po
 - l’adéquation de la formation avec le projet professionnel des bénéficiaires.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Enfin, la loi contre les fraudes sociales et fiscales crée, dans le champ de la formation professionnelle, un dispositif dénommé InserFormPro, qui a vocation à constituer le « pendant » d’Inserjeunes et d’Insersup dans le champ de l’éducation secondaire et des études supérieures. Ce dispositif tend à rendre publiques, pour chaque certification inscrite au RNCP ou au répertoire spécifique, ainsi que pour certaines actions « de droit », le nombre de candidats inscrits et le nombre de candidats présents à chaque session d’examen et le taux de réussite des candidats présents à la session d’examen, en mentionnant à chaque fois leur voie d’accès à la certification.
 
@@ -1032,7 +990,6 @@ France compétences peut également supprimer certaines certifications et, méca
 La Caisse des dépôts peut également prononcer des sanctions lorsqu’elle relève des manquements. En principe, ces sanctions prononcées par la Caisse des dépôts sont des sanctions administratives et ne peuvent être infligées qu’à l’issue d’une procédure contradictoire. Certaines mesures peuvent toutefois être mises en œuvre préalablement à la procédure contradictoire, comme des rappels à l’ordre, des mises en demeure ou encore des signalements émis auprès d’autorités compétentes.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 C’est notamment le cas des mesures conservatoires qui peuvent être prises pour assurer la préservation immédiate du service public, des droits des usagers et des fonds publics en cas de manquement grave ou d’atteinte aux intérêts publics. Il s’agit de mesures de prévention visant à arrêter les agissements frauduleux pouvant mettre en péril le service.
 
@@ -1065,7 +1022,6 @@ Source : Caisse des dépôts et consignations
 Les sanctions de déréférencement les plus longues (soit de 9 à 12 mois) sont appliquées lorsque sont constatés des manœuvres frauduleuses, ou plus largement des faits susceptibles d’être sanctionnés pénalement. Au titre de la fraude, le nombre de déréférencements d’organismes de formation est de 237 sur l’exercice 2025.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Les organismes de formation disposent de voies de recours afin de contester les décisions prises par la Caisse des dépôts devant le juge administratif. Entre fin 2020 et le 31 décembre 2025, 580 recours contentieux devant le juge administratif, au fond ou en référé, ont été formés par 339 organismes différents.
 
@@ -1084,7 +1040,6 @@ Les Acteurs de la compétence, principal représentant des organismes de formati
 Enfin, l’attention du rapporteur spécial a été attirée sur le déport de la fraude au CPF, de mieux en mieux appréhendée, vers le secteur de l’apprentissage. Aussi, le ministre du travail et des solidarités a décidé, par une instruction du 17 février 2026, de cibler 75 % des contrôles de ses agents sur les prestataires dispensant des actions de formation par l’apprentissage ou financées au titre du CPF.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Le rapporteur spécial approuve la priorité donnée par le Gouvernement à la lutte contre ces fraudes « jumelles », mais déplore que cette orientation ait été prise si tard, alors que des signaux inquiétants avaient été révélé dès 2023 par la Cour des comptes1.
 
@@ -1109,7 +1064,6 @@ Ainsi, alors que 20 373 organismes de formation étaient actifs début 2022, ils
 [^1]: 1 Cour des comptes, La formation professionnelle des salariés. Après la réforme de 2018, une stratégie nationale à définir et un financement à stabiliser, juin 2023.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Il en va de même pour les certifications. Le travail de révision des répertoires, mené depuis 2019 par France compétences, a contribué très largement à la régulation, par la qualité et la lisibilité des certifications professionnelles. Dans un rapport de 20221, la Cour des comptes jugeait ainsi que « la gestion de la certification professionnelle par France compétences est rigoureuse et sélective. À travers cet enregistrement, France compétences détient ainsi un levier important pour contribuer à la qualité des formations et des certifications qui peuvent être délivrées. »
 
@@ -1142,7 +1096,6 @@ Le second constat a été relayé par France compétences, qui indique manquer d
 [^1]: 1 Cour des comptes, France compétences, Observations définitives S2022-0600, février 2022. 2 Cour des comptes, Recentrer le soutien public à l’apprentissage et à la formation professionnelle, Note thématique, Contribution à la revue de dépenses publiques, juillet 2023.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Le rapporteur spécial partage surtout le premier constat relatif au manque de coordination et à l’enchevêtrement des responsabilités, qui peuvent ralentir voire nuire à l’action des régulateurs. Plusieurs auditions ayant souligné les difficultés de coordination entre les nombreux acteurs de la lutte contre la fraude (direction général de la concurrence, de la consommation et de la répression des fraudes – DGCCRF – Tracfin, Office national anti-fraude – ONAF – DGEFP, juridictions, Caisse des dépôts, France compétences, etc.), malgré, pour ne pas dire à cause, de la prolifération des comités de pilotage et des instances de coordination.
 
@@ -1155,7 +1108,6 @@ Cette meilleure coordination doit être l’occasion de faire converger les crit
 Recommandation : Réorganiser la lutte contre la fraude à la formation professionnelle, et particulièrement au CPF, en améliorant la coordination de l’ensemble des parties prenantes.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 ## II. L’EFFICACITÉ DU CPF : UN CONSTAT MITIGÉ AU REGARD DU
 
@@ -1182,7 +1134,6 @@ Surtout, les jeunes représentent environ 15 % des bénéficiaires utilisant leu
 Source : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 L’enjeu du CPF est également de faire bénéficier d’un accès à la formation les publics éloignés de l’emploi et relativement peu qualifiés. À cet égard, les données disponibles donnent à voir des résultats plutôt satisfaisants : les cadres représentent seulement 20 % des titulaires utilisant leur CPF, une proportion globalement stable depuis 2020.
 
@@ -1199,7 +1150,6 @@ Source : commission des finances du Sénat, d’après les données de la Caisse
 S’agissant des niveaux de qualification, la majorité des utilisateurs (58 %) sont de niveau bac ou infra-bac, soit près de deux tiers. Seuls 29 % des bénéficiaires sont de niveau supérieur ou égal à bac + 3. Les titulaires d’un master ou d’un doctorat ne représentent que 16 % du public mobilisant son CPF, ce qui témoigne d’un recours mieux ciblé que pour d’autres dispositifs de formation professionnelle, comme l’apprentissage.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Répartition des bénéficiaires du CPF par niveau de diplôme
 
@@ -1216,7 +1166,6 @@ Toutefois, si le CPF concerne bien les publics considérés comme prioritaires, 
 Entendus par le rapporteur spécial, les représentants de la direction du budget lui ont fait part de leur étonnement quant aux formations les plus suivies par les titulaires du CPF. Alors que l’intention du législateur était de permettre une élévation des qualifications de l’ensemble de la population, le public qui utilise son CPF s’oriente en majorité vers des actions de formation non qualifiantes, comme les bilans de compétences, ou vers des formations et non diplômantes, comme des formations en langues vivantes, plutôt que vers les formations inscrites au RNCP.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Formations les plus suivies par le biais du CPF en 2025
 
@@ -1254,7 +1203,6 @@ Le tableau ci-dessus confirme le motif de cet étonnement : de très loin, les f
 La Caisse des dépôts et consignations a alerté le rapporteur spécial sur la surreprésentation des actions éligibles « de droit » au CPF, comme les permis de conduire, les bilans de compétences ou les actions de VAE parmi les plus suivies : cette surreprésentation est notamment due au fait que les actions de formation inscrites au RNCP sont plus spécialisées et donc nécessairement plus « diffuses » dans le classement.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Toutefois, force est de constater que la domination du classement des formations les plus suivies par les transports et les langues vivantes accrédite la thèse selon laquelle les actions « de droit » ou inscrites au répertoire spécifique sont davantage suivies que les formations inscrites au RNCP.
 
@@ -1294,7 +1242,6 @@ Au vrai, cette intuition est validée par les données sur le nombre d’utilisa
 Les formations inscrites au répertoire spécifique sont les plus sollicitées, avec – selon les années, de 40 à 47 % du total. Enfin, les actions « de droit » représentent à elles seules 38,1 des formations suivies 2025, dont 5 % au titre des bilans de compétences et entre 17 et 30 % au titre du seul permis de conduire. En 2024, les formations d’aide aux créateurs et repreneurs d’entreprises (ACRE) représentaient 7 % du total, tandis que celles en vue du passage du permis moto représentaient 10 % de l’ensemble des formations suivies !
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 <!-- figure id=p058-f340 pages=58 -->
 - **Titre** : Évolution du nombre d’utilisateurs par catégorie d’action éligible
@@ -1321,7 +1268,6 @@ Selon la Caisse des dépôts et consignations, les différentes enquêtes menée
 La Caisse des dépôts a également mis en avant des effets sur le travail des bénéficiaires du CPF : 43 % des personnes, salariées à l’inscription en formation, estiment que la formation a eu un effet sur leur façon de travailler, qu’elle leur a permis d’accomplir de nouvelles tâches (22 %), d’être plus performantes dans leur travail (30 %) ou de travailler différemment, de prendre des initiatives nouvelles (22 %).
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Bien souvent, lorsqu’un actif cherche un emploi ou souhaite en changer, le CPF constitue le premier levier de formation auquel il recourt de façon autonome. En outre, le « passeport de compétences », adossé au CPF et qui recueille l’ensemble des données sur les qualifications du titulaire, offre une nouvelle manière de valoriser les acquis des bénéficiaires facilitant les démarches de reconversion vers des métiers aux compétences proches.
 
@@ -1336,7 +1282,6 @@ Les pessimistes quant à l’impact du CPF insistent également sur la faible pa
 [^1]: 1 Dares, « Quels sont les usages du compte personnel de formation ? », février 2023.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Surtout, ceux qui doutent de l’impact du CPF sur les trajectoires professionnelles convoquent l’étude précitée de la Dares pour insister sur le fait que 20 % des utilisateurs du CPF n’ont aucun objectif professionnel. Si ces utilisateurs suivent majoritairement des formations en langues étrangères ou en bureautique, une part significative des 25 % d’utilisateurs qui mobilisent leur CPF pour passer le permis de conduire invoquent des motifs personnels, qu’il s’agisse des « activités de la vie quotidienne » (71 %) ou « des loisirs » (49 %).
 
@@ -1355,7 +1300,6 @@ Ce coût global ne permet toutefois pas d’appréhender finement l’efficience
 [^1]: 1 Cour des comptes, La formation professionnelle des salariés. Après la réforme de 2018, une stratégie nationale à définir et un financement à stabiliser, juin 2023.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 De 2021 à 2025, les coûts horaires des formations souscrites augmentent continuellement. Cette hausse n’est pas uniforme et est principalement portée par les actions éligibles par exception législative : bilans de compétences (+ 6 %), permis de conduire (+ 6 %) et accompagnement à la VAE (+ 4 %).
 
@@ -1381,7 +1325,6 @@ financées par le CPF entre 2020 et 2025
 Cette hausse du prix moyen global observée entre 2023 et 2024 s’explique par les mesures de régulation (cf. infra) ayant participé à modifier la part relative des différents types de formation. Ces évolutions ont également eu pour effets de renforcer la part des demandeurs d’emploi dans le total des bénéficiaires, alors qu’ils choisissent généralement des formations plus longues – et donc plus coûteuses en valeur absolue – que les salariés.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Coûts d’une action CPF en 2023 selon la nature
 
@@ -1407,7 +1350,6 @@ Si les formations non certifiantes (permis de conduire, bilan de compétence, VA
 Une heure de formation en bilan de compétences coûte dix fois plus cher qu’une heure de formation préparant à une certification inscrite au RNCP.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Évolution des coûts horaires par catégorie de formation éligible
 
@@ -1418,7 +1360,6 @@ Source : commission des finances du Sénat d’après les données de la Caisse 
 Résultat, une part très significative (44 % en 2021 et de 30,8 % en 2025) des dépenses publiques au titre du CPF permet le suivi de formations non-qualifiantes, et la grande majorité de ces dépenses (83,6 % en 2021, 74,3 % en 2025) finance le suivi des formations qui ne sont pas inscrits au répertoire national des certification professionnelles (RNCP).
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Évolution des dépenses au titre du CPF par catégorie d’action éligible
 
@@ -1444,7 +1385,6 @@ Au sein même de ces catégories, en particulier entre formations éligibles « 
 Au niveau des types de formation, force est de constater que les formations en langues étrangères constituent un cas particulier, tant du fait de la part importante qu’elles occupent dans l’offre de formation (32,2 %) que du fait de leur coût horaire extrêmement important (176,5 euros par heure), qui représente vingt fois le coût horaire moyen des formations en travail social.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Part de chaque domaine de formation et coût horaire de chaque domaine
 
@@ -1461,7 +1401,6 @@ Enfin, le rapporteur ne peut s’empêcher de remarquer que, si le CPF ne coûte
 Les droits au CPF étant acquis pour leurs titulaires, le rapporteur spécial considère qu’il convient de les traiter comme un engagement hors-bilan, c’est-à-dire comme une sorte de garantie : en théorie, l’État doit 89,4 milliards d’euros de formation aux titulaires de CPF selon la DGEFP.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Évolution du nombre de CPF actifs et du solde moyen de droits inscrits sur ces comptes
 
@@ -1486,7 +1425,6 @@ Mais le risque financier que font peser ces droits acquis sur les finances publi
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Un point de taux de recours en plus aurait pour effet, au niveau actuel du nombre de compte et de solde moyen, une hausse de 850 millions d’euros des dépenses publiques – et un retour du taux de recours à son niveau de 2021 (5,2 %) une dépense supplémentaire de 2,2 milliards d’euros ! Or, ni la Caisse des dépôts, ni France compétences ne disposent des réserves correspondant aux droits mobilisables.
 
@@ -1495,7 +1433,6 @@ Par comparaison, le taux de non-recours au RSA, dont le coût pour les finances 
 Il est permis d’espérer que les mesures de régulation introduites depuis 2024 pour responsabiliser les titulaires nous préviennent d’un tel scénario.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 # TROISIÈME PARTIE AU-DELÀ DE LA RÉGULATION BUDGÉTAIRE, METTRE LE COMPTE PERSONNEL DE FORMATION
 
@@ -1522,7 +1459,6 @@ En faisant participer les titulaires au financement de leurs formations, cette m
 [^1]: 1 Bruno Coquet, « L’apprentissage sous pression », OFCE Policy Brief, 5 mai 2026. 2 IGF et Igas, Conséquences financières de la réforme de l’apprentissage et de la formation professionnelle, avril 2020.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Les demandeurs d’emploi en ont été exemptés en tant que public fragile et prioritaire. De même, les titulaires bénéficiant d’un co-financement dans le cadre d’un abondement complémentaire sont également exemptés de participation obligatoire. Cette seconde exonération vise à diversifier et encourager l’investissement dans les compétences par des financeurs tiers, en cohérence avec les besoins du marché de l’emploi. En ce sens, cette exonération constitue un levier stratégique pour encourager la dynamique du co-financement. Enfin, les bénéficiaires d’un abondement de la branche accidents du travail et maladie professionnelles (ATMP) ou dans le cadre de la mobilisation du C2P en sont également exonérés.
 
@@ -1545,7 +1481,6 @@ S’agissant de formations non-certifiantes, dont l’éligibilité même au CPF
 [^1]: 1 Décret n° 2024-394 du 29 avril 2024 relatif à la participation obligatoire au financement des formations éligibles au compte personnel de formation.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 L’enjeu résidait dans les niveaux de ces plafonds, qui ont été fixés par décret du 24 février 20262 aux sommes de :
 
@@ -1568,7 +1503,6 @@ Entre 2018 et 2024, l’éligibilité des formations « de droit » était allé
 [^1]: 1 Rapport n° 139 (2025-2026), tome III, annexe 31, fait par M. Emmanuel Capus et Mme Ghislaine Senée au nom de la commission des finances du Sénat, sur le projet de loi de finances pour 2026. 2 Décret n° 2026-127 du 24 février 2026 relatif aux conditions d’éligibilité au compte personnel de formation et au plafonnement de prise en charge par ce compte de certaines actions de formation. 3 Loi n° 2023-479 du 21 juin 2023 visant à faciliter le passage et l’obtention de l’examen du permis de conduire.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 CPF de tous les permis, y compris les permis moto, poids lourds ou remorques.
 
@@ -1595,7 +1529,6 @@ Cette hausse a été jugulée par la restriction de l’accès au CPF pour finan
 [^1]: 1 Décret n° 2024-444 du 17 mai 2024.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 En 2026, l’éligibilité au CPF des permis de conduire du groupe léger a été à nouveau restreinte : elle est désormais subordonnée au fait que le titulaire soit demandeur d’emploi ou qu’il bénéficie d’un financement par un tiers (employeur, Opco, etc.), qui constitue le signe que l’obtention du permis de conduire vise effectivement un objectif professionnel.
 
@@ -1616,7 +1549,6 @@ Cette mesure avait en effet fait l’objet d’oppositions très importantes des
 [^1]: 1 QPS Les études, « Le recours au CPF : une analyse territoriale », Caisse des dépôts et consignations, n° 40, mars 2023.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 ## de compétences au CPF a ainsi été jugé comme une bonne mesure par les Acteurs de la compétence.
 
@@ -1643,7 +1575,6 @@ Le gain lié à l’inéligibilité de droit des formations « ACRE » est estim
 [^1]: 1 Décret n° 2026-126 du 24 février 2026 définissant les conditions d’éligibilité au compte personnel de formation des bilans de compétences mentionnés au 2° de l’article L. 6313-1 du code du travail.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 <!-- tableau id=p074-t186 pages=74 -->
 - **Titre** : Impact budgétaire des mesures de régulation instituées depuis 2024
@@ -1679,7 +1610,6 @@ formations suivies
 Les personnes entendues par le rapporteur spécial ont indiqué avoir constaté des renoncements à la formation à la suite de la mise en place de certaines mesures de régulation, en particulier celles qui agissent sur la demande.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 La mesure dont l’impact est le mieux connu est l’instauration du « reste à charge » en 2024, sur laquelle nous disposons d’un peu de recul. Selon la direction du budget, le nombre de bénéficiaires mobilisant leur CPF a diminué de 15,8 % l’année qui a suivi l’instauration du « reste à charge » par rapport à l’année précédente. À ce sujet, les Acteurs de la compétence ont déploré « une baisse flagrante et durable du nombre de dossiers validés depuis cette date (…). Le niveau antérieur n’a jamais été retrouvé. »
 
@@ -1698,7 +1628,6 @@ Si le lien de causalité n’est pas fermement établi, il pourrait bien s’agi
 Si l’impact des mesures de régulation sur le public mobilisant son CPF semble assez bien attesté, l’impact incitatif en faveur de la co-construction des parcours professionnels des exonérations liées au co-financements est encore incertain. En effet, sur les 1,39 million de dossiers exonérés, seuls 45 759 ont fait l’objet d’un dotation employeur et seulement 8 658 ont bénéficié d’un abondement de leur Opco en 2025 selon la DGEFP. Les co-financements continuent de ne représenter que 4,1 % des financements du CPF.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Enfin, plusieurs personnes auditionnées ont fait part au rapporteur spécial de leurs inquiétudes quant à l’effet du plafonnement introduit en 2026 sur la qualité des formations. Les Acteurs de la compétence ont ainsi indiqué que « les plafonds retenus pour le répertoire spécifique ont été fixés à un niveau insuffisant au regard des coûts réels de nombreuses certifications concernées ». De fait, le plafonnement général des droits mobilisables au titre du répertoire spécifique avait été fixé en fonction du coût moyen de l’ensemble des formations inscrites, sans prise en compte des variations de coût entre les formations éligibles à ce répertoire.
 
@@ -1717,7 +1646,6 @@ a) Des effets d’anticipation qui limitent l’efficacité des mesures de régu
 L’efficacité des mesures de régulations, principalement celles qui affectent l’offre de formation en restreignant l’éligibilité au CPF, est fortement atténuée par des comportements d’anticipation.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Nombre moyen de dossiers validés par jour durant chaque semaine
 
@@ -1740,7 +1668,6 @@ S’agissant du reste à charge et du plafonnement, la direction du budget a sur
 Ainsi, la participation forfaitaire obligatoire peut être contournée en transformant plusieurs actions de formation en une seule, plus longue et plus onéreuse. Le reste à charge étant forfaitaire, cette consolidation permet de payer une seule fois une somme qui aurait autrement été payée plusieurs fois.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 De même, la direction du budget a indiqué craindre le développement d’un procédé de contournement inverse du plafonnement introduit par la loi de finances pour 2026 : lorsqu’une action de formation longue et coûteuse est concernée par le plafonnement, il est possible de la scinder en deux actions de formation plus courtes et moins onéreuses afin de passer sous le seuil de plafonnement. Cette opération dite de « saucissonnage » pourrait contribuer à limiter considérablement l’efficacité du plafonnement.
 
@@ -1751,7 +1678,6 @@ Si ces pratiques de contournement étaient effectivement observées, le rapporte
 Recommandation : Lorsque les effets combinés du « reste à charge » et du plafonnement seront évalués avec davantage de recul, envisager une meilleure articulation entre ces deux mesures, par exemple en créant un reste à charge unique proportionnel au coût de la formation, dont demeureraient exemptés les demandeurs d’emploi et les bénéficiaires d’un co-financement.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 ## II. UN OBJECTIF POUR LA PROCHAINE MANDATURE : PERMETTRE
 
@@ -1778,7 +1704,6 @@ Les abondements des Opco soutiennent les besoins identifiés à la maille de bra
 Les abondements des régions répondent aux enjeux territoriaux de développement économique et d’employabilité, en atténuant l’impact des mutations de l’emploi (par exemple dans les bassins d’emploi désindustrialisés) ou en finançant des investissements dans les compétences d’avenir (comme en région Pays-de-la-Loire en matière de transition écologique).
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Enfin, ceux des employeurs permettent d’inscrire la formation individuelle dans une logique de gestion prévisionnelle des emplois et des compétences. Surtout, plusieurs études soulignent en outre l’impact renforcé d’une formation suivie avec le CPF lorsque celle-ci fait l’objet d’un co-financement, notamment lorsque ce co-financement vient de l’employeur1.
 
@@ -1801,7 +1726,6 @@ L’objectif est d’accroître le nombre de conventions ciblant précisément l
 [^1]: 1 QPS Les études, « Les dotations des employeurs sur les comptes personnels de formation : typologie des publics concernés et de l’utilisation des dotations entre 2020 et 2023 », Caisse des dépôts et consignations, n° 44, juin 2025. 2 Bourgogne Franche-Comté, Guadeloupe, Pays de la Loire, Grand Est, et Haut de France. 3 AFDAS/Intermittent spectacle, AKTO/Branche EEP, Uniformation/branche mutualité, ATLAS/Branche BET, Uniformation/France Travail, OCAPIAT/Branche secteur alimentaire, OPCO Santé, Uniformation/UCANSS.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 ## 2. Systématiser les abondements devrait permettre de renforcer la pertinence des formations suivies et de mieux maîtriser les dépenses du CPF
 
@@ -1822,7 +1746,6 @@ Ceci est d’autant plus étonnant que certains Opco, tel celui du secteur agric
 Afin de supprimer cette différence de traitement qui ne semble pas justifiée, il convient de permettre aux FAF de prendre en charge la participation forfaitaire obligatoire pour la formation des non-salariés.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 b) Envisager divers ordres de mobilisations des fonds pour favoriser les
 
@@ -1853,7 +1776,6 @@ Alternativement – et c’est l’option qui a la préférence du rapporteur sp
 [^1]: 1 Décret n° 2025-1156 du 3 décembre 2025 portant sur la mobilisation des droits inscrits sur le compte personnel de formation.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Ainsi, la participation forfaitaire obligatoire n’est d’ores et déjà pas due lorsque le titulaire bénéficie d’un abondement complémentaire de son employeur ou d’un Opco. Cette exigence pourrait être renforcée, en mettant en place un plancher d’abondement qui permettrait d’éviter le versement de dotations purement symboliques – les dotations d’un euro étant fréquentes – qui ne permettent pas une véritable co-construction du parcours.
 
@@ -1878,7 +1800,6 @@ Le CPF ainsi réformé pourrait donc devenir un instrument pour « sortir du tra
 [^2]: 2 Ibid.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Ce CPF rénové, articulé avec les autres dispositifs de formation professionnelle, pourrait ainsi servir de clé de voute de cette politique publique.
 
@@ -1897,7 +1818,6 @@ En outre, le CPF joue un rôle dans le cadre des projets de transition professio
 Toutefois, seuls les droits acquis au titre du CPF sont mobilisables dans le cadre des PTP, et non les éventuels abondements, dans la mesure où une personne en cours de transition ou de reconversion n’aura pas besoin de faire une nouvelle formation rapidement.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Le CPF et les projets de transition professionnelle (PTP)
 
@@ -1926,7 +1846,6 @@ En 2025, le prix moyen des formations financées par le compte personnel de form
 Si les pouvoirs publics souhaitaient financer l’intégralité de la différence entre le prix moyen des formations et le plafonnement pour la moitié de ces dossiers, le coût de sa politique d’abondement est estimé par le rapporteur spécial à environ 186 millions d’euros par an. Mais c’est là une hypothèse très ambitieuse, dans la mesure où les abondements d’autres financeurs (régions, Opco, entreprises) auraient également vocation à être développés.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 b) Le rapporteur spécial propose de financer cette politique à coûts constants
 
@@ -1937,7 +1856,6 @@ Ainsi, la Cupfa fait l’objet, chaque année dans la loi de finances, d’un pl
 Recommandation : Lorsque le déficit de France compétences sera entièrement résorbé, flécher une partie de ses recettes fiscales vers le financement d’abondements volontaires du CPF.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -1956,7 +1874,6 @@ Cette réforme s’est traduite par trois évolutions décisives.
 La première est la monétarisation du CPF. Celle-ci a remplacé la comptabilisation en heures, rendant le droit à la formation immédiatement compréhensible. Toutefois, l’expression des droits en euros, plutôt qu’en heures, ne signifie pas que ces derniers viennent en contrepartie d’une cotisation, puisqu’ils sont attribués à chaque travailleur à raison de 500 euros par année travaillée, dans la limite de 5 000 euros. Le dispositif est financé par l’opérateur France compétences grâce à une taxe affectée, la contribution unique à la formation professionnelle et à l’apprentissage (Cufpa), prélevée sur les entreprises et qui a vocation à financer non seulement le CPF, mais aussi la formation professionnelle dans son ensemble.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 La désintermédiation constitue la deuxième évolution permise par la réforme de 2018. Grâce à l’application « Mon compte formation » (MCF), gérée par la Caisse des dépôts et consignations (CDC), tout actif peut accéder directement à ses droits et acheter en ligne une formation.
 
@@ -1973,7 +1890,6 @@ Le préjudice financier dû à la fraude au CPF est difficile à estimer. J’av
 De nombreuses mesures ont été prises pour lutter contre ces pratiques frauduleuses. Ainsi, l’accès à MCF a été sécurisé par l’identification via FranceConnect+ et la certification au titre du référentiel de qualité Qualiopi est désormais obligatoire pour un organisme de formation qui souhaite bénéficier de fonds publics. Enfin, l’arsenal législatif contre la fraude a été renforcé dès 2022, puis en 2025 et, tout récemment, avec la loi du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales. Ces mesures ont produit des effets notables : depuis 2022, le nombre d’organismes de formation référencés et de certifications inscrites aux répertoires a été réduit d’un tiers, ce qui témoigne des actions de purge menées par les régulateurs en la matière. Beaucoup a donc déjà été fait, et c’est heureux.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Il me semble, toutefois, que la lutte contre la fraude pourrait bénéficier d’une meilleure coordination entre les différentes parties prenantes, nombreuses et dispersées : la CDC, France compétences, la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), Tracfin, l’Office national anti-fraude (Onaf), etc. La plateforme Agora permet déjà de faciliter la communication entre ces acteurs ; j’émets une recommandation pour poursuivre en ce sens. Certaines personnes auditionnées ont évoqué le regroupement au sein d’un groupement d’intérêt public (GIP) ; j’y suis favorable, à condition que cela conduise à mutualiser des moyens, et non à créer une nouvelle structure dotée de moyens propres.
 
@@ -1986,7 +1902,6 @@ Surtout, l’effet du CPF sur les trajectoires professionnelles est incertain. B
 Rapportés au coût du dispositif, ces résultats sont quelque peu décevants. Les formations non certifiantes – permis de conduire, bilan de compétence, VAE –, parmi les plus suivies, sont plus chères que les formations diplômantes rapportées à la durée de formation. Ainsi, une heure en bilan de compétences coûte dix fois plus cher qu’une heure de formation préparant à une certification inscrite au RNCP. En outre, le coût unitaire de certains types de formations paraît extrêmement élevé : en langue étrangère, par exemple, le coût horaire moyen est en moyenne 16 fois plus élevé que celui des formations inscrites au RNCP.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Pour maîtriser les dépenses liées au CPF et juguler la fraude, diverses mesures de régulation budgétaire ont été adoptées entre 2024 et 2026. Parmi elles, il faut mentionner, tout d’abord, l’instauration d’un ticket modérateur pour le titulaire, à hauteur de 100 euros, dont sont exonérés les demandeurs d’emploi et les bénéficiaires d’un cofinancement de leur formation. Viennent ensuite diverses restrictions d’éligibilité, s’appliquant aux formations dispensées dans le cadre de l’aide à la création ou à la reprise d’une entreprise (Acre), depuis 2025, et aux permis de conduire du groupe léger lorsque les bénéficiaires ne sont pas demandeurs d’emploi ou bénéficiaires d’un co-financement, depuis 2026. Enfin, je relève le plafonnement des droits mobilisables, à 1 500 euros pour le suivi de formations inscrites au répertoire spécifique, à 1 600 euros pour les bilans de compétences et à 900 euros pour les permis de conduire du groupe léger.
 
@@ -1997,7 +1912,6 @@ Elles présentent toutefois quelques effets plus regrettables. Par exemple, si l
 Enfin, le reste à charge et le plafonnement, qui s’appliquent à chaque action de formation, pourraient être contournés par des opérations de consolidation ou, au contraire, de « saucissonnage » d’actions de formation, à mesure que l’offre s’adapte aux mesures de régulation. Voilà pourquoi je recommande que, lorsque l’impact combiné de ces mesures sera mieux évalué, elles puissent éventuellement être fusionnées, par exemple en créant un ticket modérateur dépendant du coût de la formation, ce qui permettrait d’éviter les effets de seuil et les pratiques de segmentation.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Pour l’avenir, il me semble que le meilleur moyen de combiner la liberté des individus et la pertinence des formations financées par le CPF est de développer les cofinancements, c’est-à-dire les abondements volontaires versés par les entreprises, les branches professionnelles ou encore les régions.
 
@@ -2012,7 +1926,6 @@ Afin d’inciter les usagers à obtenir des cofinancements, je propose de nous a
 Enfin, lorsque le déficit de France compétences sera résorbé, je recommande qu’une partie de ses recettes fiscales soit fléchée vers le financement de tels abondements, afin d’orienter les travailleurs vers des compétences stratégiques, utiles à la Nation.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Ces propositions me paraissent de nature à améliorer sensiblement la qualité des formations suivies par le biais du CPF, sans revenir sur les mesures d’économies adoptées les années précédentes et sans coût nouveau pour les finances publiques. Je les soumets à la sagesse de notre commission.
 
@@ -2031,7 +1944,6 @@ M. Rémi Féraud. – La baisse très significative des montants engagés par Fr
 Dans la lignée des propos de Christine Lavarde, l’essentiel n’est-il pas finalement d’appliquer la recommandation n° 2, c’est-à-dire de mettre en place un véritable contrôle des organismes de formation et de ce qu’ils proposent ? Plutôt que de questionner la stratégie des bénéficiaires, n’est-ce pas à la racine, du côté de l’offre, que nous devons être plus vigilants ?
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 M. Jean-Marie Mizzon. – La réforme du compte personnel de formation s’est-elle accompagnée de dispositions concernant l’établissement des centres de formation ? Il fut une époque où les contrôles étaient inexistants : on pouvait ouvrir un centre de formation, même en l’absence totale de diplôme. Sommes-nous plus vigilants désormais sur l’identité des personnes ou des entités qui s’installent comme organismes de formation ? Les contrôles portent-ils sur les diplômes requis ?
 
@@ -2046,7 +1958,6 @@ C’est tout l’enjeu de ce qui est fait en ce moment : essayer de freiner le m
 M. Laménie a posé une question globale sur les effectifs, que j’ai posée également lors de mes auditions. Il est très difficile de savoir exactement combien de personnes travaillent sur le compte personnel de formation. Les équipes de France compétences comptent certes 91 personnes, mais il faut y ajouter les plus de 6 000 personnes travaillant pour la CDC et qui peuvent intervenir sur le CPF – mais ces personnes peuvent remplir d’autres missions pour la CDC. La CDC a d’ailleurs inauguré récemment une antenne à Angers dans laquelle plusieurs services sont affectés à la gestion du CPF.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 De la même façon, il est difficile d’estimer combien de personnes sont affectées à la lutte contre la fraude, puisque cette compétence est partagée avec d’autres organismes et que les personnels concernés ne traquent pas que la fraude au CPF. Dans le rapport d’information, je suggère d’ailleurs de réfléchir à la création d’un GIP afin de faciliter l’échange d’informations et les mutualisations de moyens sur les différentes possibilités de lutter contre la fraude.
 
@@ -2063,14 +1974,12 @@ L’objectif est bien, je le répète, de réguler le système sans casser la dy
 C’est le sens de ma proposition tendant à dynamiser la politique d’abondement par les entreprises, les régions, l’État ou par France Travail. En modifiant éventuellement l’ordre, c’est-à-dire en faisant passer le CPF après les abondements extérieurs, nous pourrions compenser les plafonds et aller vers des formations véritablement professionnalisantes, au service de la Nation et utiles pour nos territoires.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Monsieur Mizzon, il est toujours possible aujourd’hui d’ouvrir un organisme de formation tout à fait librement. La seule différence désormais est que, pour bénéficier des fonds publics, il faut justifier d’une certification Qualiopi. Cela doit en théorie garantir la qualité de l’organisme formateur et l’absence de fraude.
 
 La commission a adopté les recommandations du rapporteur spécial et autorisé la publication de sa communication sous la forme d’un rapport d’information.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -2109,7 +2018,6 @@ La commission a adopté les recommandations du rapporteur spécial et autorisé 
 ## M. Antoine FOUCHER, président de Quintet conseil.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 ## Table ronde des opérateurs de compétences
 
@@ -2138,7 +2046,6 @@ La commission a adopté les recommandations du rapporteur spécial et autorisé 
 - Mme Nathalie CARRA-MASSINI, directrice Synergies et Performance.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 <!-- tableau id=p099-t143 pages=99 -->
 - **Titre** : TABLEAU DE MISE EN ŒUVRE ET DE SUIVI (TEMIS)
@@ -2153,7 +2060,6 @@ La commission a adopté les recommandations du rapporteur spécial et autorisé 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 <!-- tableau id=p100-t100 pages=100 -->
 | AXE N° 2 – METTRE EN PLACE UNE VÉRITABLE POLITIQUE D’ABONDEMENTS VOLONTAIRES DU CPF | AXE N° 2 – METTRE EN PLACE UNE VÉRITABLE POLITIQUE D’ABONDEMENTS VOLONTAIRES DU CPF | AXE N° 2 – METTRE EN PLACE UNE VÉRITABLE POLITIQUE D’ABONDEMENTS VOLONTAIRES DU CPF | AXE N° 2 – METTRE EN PLACE UNE VÉRITABLE POLITIQUE D’ABONDEMENTS VOLONTAIRES DU CPF | AXE N° 2 – METTRE EN PLACE UNE VÉRITABLE POLITIQUE D’ABONDEMENTS VOLONTAIRES DU CPF |
@@ -2164,7 +2070,6 @@ La commission a adopté les recommandations du rapporteur spécial et autorisé 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 6 Lorsque le déficit de France compétences sera entièrement résorbé, flécher une partie de ses recettes fiscales vers le financement d’abondements volontaires du CPF.
 

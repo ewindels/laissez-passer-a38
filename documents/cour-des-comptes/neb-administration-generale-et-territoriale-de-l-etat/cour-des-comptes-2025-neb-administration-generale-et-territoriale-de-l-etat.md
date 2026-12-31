@@ -79,7 +79,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA MISSION AGTE — p. 65
@@ -108,7 +107,6 @@ La loi spéciale du 20 décembre 2024 prévue par l’article 45 de la loi organ
 Même si une diminution des dépenses est constatée, surtout en autorisations d’engagement, le niveau de consommation des crédits sur la période des services votés et plus généralement sur le 1er semestre 2025 ne montre pas de décrochage budgétaire par rapport aux années précédentes. Cette période d’incertitude aura cependant eu des effets sur la consommation de certains crédits ; plus généralement, elle aura conduit les gestionnaires à une prudence accrue en gestion.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Une trajectoire budgétaire préservée par le « bouclier » de la LOPMI, avec des crédits de paiements en hausse du fait des grands projets immobiliers
 
@@ -153,7 +151,6 @@ La rétrocession des crédits numériques aux directions métiers au cours de l�
 Dans sa précédente note d’analyse de l’exécution budgétaire, la Cour soulignait que cette instabilité de l’organisation budgétaire de la fonction numérique, avec deux mouvements successifs de concentration des crédits puis de déconcentration opérés en cinq ans, interrogeait. Elle soulignait la nécessité de mesurer, dans le cadre d’un exercice d’évaluation ad hoc, l’efficacité de cette nouvelle réforme de la fonction numérique et particulièrement sa capacité à assurer un meilleur pilotage des grands projets. En 2025, la sous-consommation des crédits numériques du programme 216, représentant respectivement 66 % des crédits inscrits en LFI en AE et 75% en CP, ne fait que conforter ce point de vigilance, même si des facteurs exogènes peuvent aussi l’expliquer en partie (notamment la séquence de services votés).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Des délais de délivrance de titres de séjour toujours dégradés
 
@@ -218,7 +215,6 @@ Les crédits consommés sur cette période par le programme 232 ont concerné de
 [^1]: 1 La déclinaison du cadre gestion réglementaire et administratif est succinctement rappelée en annexe n°3.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Un avis pour l’essentiel favorable du CBCM sur la programmation en services votés
 
@@ -239,7 +235,6 @@ S’agissant du programme 232, les crédits mis à disposition s’élevaient, a
 Le responsable de programme a procédé à une mise à disposition de 25% des crédits 2025 de la CNCCFP en titre 2 (1,28 M€ en AE et en CP) et en hors titre 2 (0,56 M€ en AE et 0,85 M€ en CP) pour ses frais de fonctionnement courants et le paiement de son loyer. Pour le reste, 0,74 M€ en AE et en CP en titre 2 et 14,37 M€ en AE et 16,29 M€ en CP en hors titre 2 ont été versés dans la première quinzaine de janvier 2025, selon les coûts identifiés par les préfectures lors d’une enquête nationale de recensement des besoins opérée en fin d’année. Le programme 232 a donc été en mesure, avant la publication de la loi n° 2025-127 du 14 février 2025 de finances pour 2025, de procéder aux dotations nécessaires.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 Le programme 354 a également disposé, dès le début de gestion, de 25% des crédits de titre 2, soit 508 396 971 €, et 149,9 M€ en AE et 137,4 M€ en CP de crédits de hors titre 2.
 
@@ -254,7 +249,6 @@ Outre le fait que ce contexte budgétaire atypique n’a duré qu’un mois et d
 Cette période d’incertitude aura, cependant, pu avoir des effets sur la consommation de certains crédits ; plus généralement, elle aura conduit les gestionnaires à une prudence accrue en gestion durant une grande partie de l'année, en étant de nature à décaler certains engagements budgétaires.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution de la consommation de crédits sur les exercices 2023 à 2025 à trois échéances (AE, en euros)
 
@@ -271,7 +265,6 @@ La mission AGTE présente une forte diminution de ses crédits en AE inscrits en
 Ce niveau d’AE 2025 ne constitue qu’un retour à une norme de dépenses plus proche de celle de 2023 (4859,60 M€), après le pic d’AE découlant de l’engagement en juin 2024 des travaux de construction du site unique de la direction générale de la sécurité intérieure (DGSI) pour un montant de 837 M€.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 En revanche, les CP inscrits en LFI 2025 à hauteur de 4947,93 M€ sont en hausse de 8,3% par rapport à 2024 (où ils s’établissaient à 4657,12 M€), dans la suite logique des engagements précités en 2024 pour payer les travaux de la DGSI, mais également financer l’opération de déménagement d’une partie des services du ministère de l’intérieur de Paris vers Saint – Denis.
 
@@ -303,7 +296,6 @@ La programmation initiale est également marquée par la poursuite de la mise en
 [^2]: 2 La méthode et les outils utilisés pour la programmation de ces crédits sont mentionnés en annexe n° 4. 3 L’enveloppe prévisionnelle de crédits prévue par la LOPMI est rappelée en annexe n° 4.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le responsable de programme 216 indique que les montants de la LFI 2025 diffèrent de ceux prévus dans l’annuité de la LOPMI pour 2025 : ils sont inférieurs s’agissant des crédits de hors titre 2, en raison essentiellement de la consolidation des économies du décret d’annulation du 21 février 2024 (85 M€) et d’un redéploiement de 45 M€ en CP en faveur du programme 152 -  gendarmerie nationale rendu possible par l’économie faite sur le coût du projet immobilier du site unique de la DGSI (-75,5 M€). L’augmentation limitée concernant les crédits de titre 2 (+ 4,2 M€ en AE/CP) s’explique par les mesures catégorielles non intégrées lors de l’élaboration de la LOPMI.
 
@@ -324,7 +316,6 @@ Dans le cadre d'une réforme visant à améliorer l'action du représentant de l
 [^4]: 4 Décret n° 2025-38 du 9 janvier 2025 portant mesures nécessaires à la désignation d'un représentant de l'Etat dans les collectivités de Saint-Barthélemy et de Saint-Martin.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 Dans ce contexte, un changement d'architecture budgétaire a eu lieu au sein du programme 354
 
@@ -347,7 +338,6 @@ Par ailleurs, et conformément à la réforme de la fonction numérique du minis
 [^5]: 5 36,07 M€ en 2024, 22,24 M€ en 2023, 24,68M€ en 2022, 23,68 M€ en 2021. 6 Rapport consultable au lien ci-après : file:///C:/Users/emmanuel.bouyer@ccomptes.fr/Documents/1869B~1.RAP/21324A~1.RAP/LESDPE~1.HTM
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Il convient enfin de signaler un rétro transfert entrant sur le programme 232 de 4,65 M€, depuis le programme 151 – Français de l’étranger et affaires consulaires, au titre des dépenses engagées pour les élections européennes des français à l’étranger.
 
@@ -368,7 +358,6 @@ Dans ces conditions, il a émis un avis favorable sous réserve pour l’ensembl
 [^7]: 7 Dans ses observations définitives de mars 2024 sur « Le secrétariat général du comité interministériel de la prévention de la délinquance et de la radicalisation, Exercices 2018-2022 », la Cour des comptes avait souligné le « statut insuffisant et de moins adapté » de cette administration interministérielle, le ministère ayant indiqué qu’il envisageait la création d’une telle délégation interministérielle. Lien : https://www.ccomptes.fr/sites/default/files/2024-02/20240304-S2024-0061-Secretariat-general-CIPDR_0.pdf 8 Le gouvernement a adopté en octobre 2024 des mesures devant conduire la fonction publique à faire cinq milliards d'euros d'économies additionnelles, dans le cadre du projet de loi de finances 2025, consistant, notamment, à modifier les règles encadrant les congés maladie. Ces mesures ont été modifiées lors du vote de la LFI (remboursement des congés maladie à 90% et passage à 3 jours de carence).
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ### III - La gestion des crédits et sa régularité
 
@@ -379,7 +368,6 @@ L’année 2025 a été marquée par un volume d’annulation de crédits très 
 [^9]: 9 En 2024, 217,49 M€ en AE et 284,49 M€ en CP ont été annulés, la LFG ayant procédé à des ouvertures de crédits pour respectivement 140,36 M€ en AE et 144,16 M€ en CP. 10 En 2023, 8,69 M€ d’AE et 2,67 M€ de CP ont été annulés, la LFG ayant procédé à des ouvertures de crédits pour respectivement 15 M€ en AE et 5,48 M€ en CP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Tableau n° 2 : de la LFI à l’exécution 2025 des crédits de la mission AGTE en 2025
 
@@ -394,7 +382,6 @@ La LFG a annulé pour 6,40 M€ en AE et 4,09 M€ en CP sur le programme 232, a
 Par ailleurs, l’année 2025 a été marquée par le décret n°2025-374 du 25 avril 2025 portant annulation de crédits pour un montant total de 76,89 M€ en AE et 95,14 M€ en CP pour la mission AGTE, essentiellement, là encore, sur le programme 216 à hauteur de 49,78 M€ en AE et 67,92 M€ en CP.  Ce décret a annulé un montant en crédits de hors titre 2 de 5,11 M€ en AE et 5,21 M€ en CP pour le programme 232 soit l’intégralité de la réserve de précaution en hors titre 2. Le programme 354 a, pour sa part, eu 22 M€ de crédits de hors titre 2 annulés, qui ont porté sur la réserve de précaution du programme.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 Les programmes 216 et 354 ont également été concernés par le décret n°2025-655 du 16 juillet 2025 portant annulation de crédits pour un montant équivalent en AE et CP : soit 12,59 M€ d’annulations de fonds de concours pour le programme 216, et 0,48 M€ pour le programme 354 (également en fonds de concours). En outre, un décret n°2026-19 du 20 janvier 2026 a procédé à l’annulation de crédits, pour 2025, d’un montant 7,25 M€ d’AE et CP pour le programme 216 et 0,30 M€ (en AE et en CP) pour le programme 354.
 
@@ -411,7 +398,6 @@ La réserve totale de la mission, tous titres confondus, s’établit à 282 M�
 [^11]: 11 Arrêté du 10 mars 2025 portant report de crédits, journal officiel du 14 mars 2025.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : la réserve et son utilisation pour la mission AGTE en 2025
 
@@ -426,7 +412,6 @@ En 2025, une mise en réserve des crédits du programme 232 « Vie politique » 
 Les mêmes taux de mise en réserve ont été appliqués au programme 354 à hauteur de 0,5 % pour les crédits de titre 2 (soit 10,38 M€ en AE et en CP) et 5,5 % pour les crédits de hors titre 2 (soit 36,49 M€ en AE et 32,06 M€ en CP), avec une ventilation différenciée entre les dépenses de fonctionnement courant, d’immobilier et de numérique. Les crédits de hors titre 2 relatifs aux titres n'ont pas fait l’objet de gel en raison du caractère non pilotable de ces dépenses (versement de la redevance SIV à l'ANTS).
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Le programme 354 a bénéficié d’un dégel de 7,5 M€ de ses crédits de titre 2 (HCAS) en fin de gestion, et de 14,5 M€ en AE et 8,5 M€ en CP sur les crédits de hors titre 2, ces derniers ayant permis de financer : les travaux d'urgence liés à la situation de crise des territoires de Mayotte et de La Réunion induits respectivement par le passage des cyclones "Chido" et "Garance" à hauteur de 11,5M€ et 5,5 M€  et une subvention (SCI) destinée à l'ANTS de 3,19 M€. Par ailleurs, deux dégels "techniques" de 22 M€ en AE et CP, puis de 4,47 M€ en AE et 6,03 M€ en CP ont également été mis en œuvre par le CBCM afin de permettre les annulations de crédits prévus respectivement par le décret du 25 avril 2025, précédemment mentionné, et la LFG.
 
@@ -447,7 +432,6 @@ Les délégués du préfet sont des agents titulaires de catégorie A ou B, mis 
 En 2025, la compensation budgétaire pour le financement de la masse salariale des délégués du préfet mis à disposition par le programme 354 a donné lieu à deux décrets de transfert en provenance du programme 147 pour des montants respectivement de 4,46 M€ en
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 AE et CP et 74,91 ETPT (décret n° 2025-624 du 9 juillet 2025), et 4,77 M€ en AE et CP et 80,55 ETPT (décret n° 2025-1158 du 3 décembre 2025).
 
@@ -470,7 +454,6 @@ En conclusion, il est désormais impératif de mettre fin à ces décrets de tra
 Le programme 216 bénéficie d’une attribution de produits dont le but est de rémunérer les personnels du comité des finances locales (CFL) et de l’observatoire des finances et de la gestion publique locales (OFGL) qui en constitue une formation spécialisée12. Cette attribution provient des prélèvements sur recettes de l’État opérés au bénéfice des collectivités territoriales13. Les dépenses de fonctionnement hors titre 2 relèvent en revanche du programme 122 – Concours spécifiques et administration et non du programme 216. Si les produits attribués sont bien la contrepartie des prestations fournies par l’État, en l’espèce la DGCL (qui prépare les travaux et délibérations du comité des finances locales et en exécute les décision), les fonds ne proviennent pas d’un tiers puisqu’ils ne quittent jamais la caisse de l’État, ce qui n’est pas conforme aux dispositions de l’article 17 de la LOLF ainsi que cela a été relevé les années précédentes, et dans une communication du Procureur général14.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Après une baisse en 2024, il est constaté une augmentation des effectifs ainsi que du montant exécuté (+13%) en 2025.
 
@@ -493,7 +476,6 @@ Dans le cadre de la contradiction, le ministère de l’intérieur dit être con
 [^12]: 12 L’article L. 1211-4 du code général des collectivités territoriales précise que « Les missions mentionnées au présent article [missions du comité des finances locales] peuvent être exercées par une formation spécialisée du comité, dénommée observatoire des finances et de la gestion publique locales ». 13 Le dispositif actuel repose sur deux articles suivants du code générale des collectivités territoriales (CGCT). L'article L. 1211-5 du CGCT qui prévoit qu'une dotation, destinée à couvrir les frais de fonctionnement du comité des finances locales et le coût des travaux qui lui sont nécessaires est prélevée sur les ressources prévues pour la dotation globale de fonctionnement ouverte en LFI de l'année « n ». L'article R. 1211-17 du CGCT qui dispose que la dotation prévue à l'article précité est versée au trésor public et rattachée au budget du ministère de l'intérieur selon la procédure de fonds de concours pour dépenses d'intérêt public. 14 Communication du Procureur général près la Cour des comptes n° 61-169 du 30 mai 2011. 15 Transfert sur le programme 216, ainsi que la Cour a déjà eu l’occasion de l’indiquer dans la NEB 2024 relative à la Mission « Relations avec les collectivités territoriales » : « (Recommandation réitérée) : Regrouper les crédits de fonctionnement et d’investissement propres de la direction générale des collectivités locales, y compris ceux du comité des finances locales et de l’observatoire des finances et de la gestion publique locales au programme 216 – Conduite et pilotage des politiques de l’intérieur (DGCL). »
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La DB confirme pour sa part qu’il pourrait être envisagé une révision des modalités de financement du comité des finances locales (CFL) et de l’observatoire des finances et de la gestion locale (OFGPL) pouvant prendre la forme d’un financement par crédits budgétaires. Toutefois, une telle évolution supposerait d’arrêter de nouvelles modalités de contribution des collectivités territoriales. Il pourrait être ainsi procédé à un abondement du programme 216 en budgétisation, associé à une réduction à due proportion des crédits actuellement portés sur la mission « Relations avec les collectivités territoriales ».
 
@@ -516,7 +498,6 @@ Ce niveau de consommation s’explique selon le responsable de programme par plu
 [^16]: 16 Budget opérationnel crédits numériques (« CNUM »).
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 Les éléments complémentaires d’explication demandés par la Cour dans le cadre de l’instruction se résument à énumérer différents constats de retards ou d’aléas liés à la consommation des crédits numériques, sans apporter d’informations sur les raisons précises ayant conduit à certains reports tels que, par exemple, le projet de « datacenter » cofinancé avec le programme 176 (45 M€ en AE et 24 M€ en CP), dont il est indiqué qu’il a été « reporté à 2026 » sans que la raison n’en soit explicitée ; une précision a été apportée dans le cadre de la contradiction17.
 
@@ -533,7 +514,6 @@ Elle soulignait la nécessité de mesurer, dans le cadre d’un exercice d’év
 [^17]: 17 Dans le cadre de la contradiction, le ministère de l’intérieur précise que le projet de « datacenter » a été reporté, afin de disposer du temps nécessaire pour affermir un projet structurant pour le ministère et créer les conditions de réussite (modalités de gouvernance, études, actualisation des coûts, etc.). Le projet devrait faire l’objet d’une réunion du comité financier interministériel (direction du budget, CBCM, RFFiM, RPROG 216 et 176) en fin d’année 2026 pour valider le principe du projet et permettre l’affectation des autorisations d’engagement. 18 Cette recommandation est ainsi libellée : « Elaborer une doctrine de suivi technique et budgétaire des projets informatiques et numériques afin d’en améliorer la programmation, l’exécution et le contrôle budgétaire (CBCM, DGPN, DGGN, DGSCGC, DEPAFI) » 19 La recommandation non reconduite dans la NEB AGTE 2024 était ainsi libellée : « Poursuivre l’identification des besoins pluriannuels de financement des différents projets d’investissements numériques et du maintien en condition opérationnelle des applications du ministère de l’intérieur et des Outre-mer et en assurer le suivi dans un document actualisé (Secrétaire général du ministère de l’intérieur et des outre-mer). »
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Il est d’ailleurs noté que, dans le cadre de la contradiction, le CBCM indique partager également la préoccupation de la Cour sur les changements successifs d’organisation budgétaire de la fonction numérique et la sous-consommation des crédits numériques.
 
@@ -548,7 +528,6 @@ S’agissant du programme 232, l’absence d’échéances électorales majeures
 Source : Cour des comptes
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 ###### Graphique n° 7 : LFI et exécution 2021 – 2025 (AE, en Md€)
 
@@ -559,7 +538,6 @@ Source : Cour des comptes
 Source : Cour des comptes
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### A - L’évolution des dépenses par titre
 
@@ -570,7 +548,6 @@ Source : Cour des comptes
 Si elle reste globalement stable avec une proportion de dépenses de personnel continuant à représenter les deux tiers des crédits, la structure de la mission évolue toutefois avec des dépenses de fonctionnement en retrait, autour de 25% tandis que les dépenses d’investissement voient leur part relative augmenter.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 #### B - Emplois et dépenses de personnels
 
@@ -627,7 +604,6 @@ Pour la gestion 2025, l’exécution du plafond d’emplois du programme 216 s�
 Selon le responsable de programme 216, qui a été interrogé par la Cour à ce sujet, cette surconsommation s’explique par des emplois pris en charge sous plafond ministériel (essentiellement des personnels administratifs de catégorie A) en raison du dispositif mis en place dans le cadre de la convention dite « Sandhurst »20, dont la masse salariale est remboursée à 100% et pour lesquels il a été arbitré par la direction du budget que le dépassement en ETPT devait être pris sous plafond d’emplois ministériel : soit 15 emplois en 2025 pour une consommation de 9,59 ETPT, étant souligné que ces emplois ne sont pas décomptés dans le schéma d’emploi.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Sont également avancées : des erreurs d’imputation budgétaire au sein de la direction des entreprises et partenariats de sécurité et des armes (DEPSA), pour un total de 15,24 ETPT21 ; une consommation plus élevée que prévu (de +18,24 ETPT) sur la catégorie des inspecteurs du permis de conduire et dans certains SGAMI (+17,15 ETPT) qui s’explique notamment par des départs moindres que prévus.
 
@@ -642,7 +618,6 @@ L'exécution du plafond d'emplois du programme 354 en 2025 s'établit à 29 213 
 [^20]: 20 Le traité relatif au renforcement de la coopération pour la gestion coordonnée de la frontière commune du 18 février 2018, dit « traité de Sandhurst », signé entre la France et le Royaume-Uni, prévoit des modalités de coopération entre les deux États pour la lutte contre l'immigration irrégulière, et comprend à cette fin un volet opérationnel et un volet financier. Il fixe en particulier le principe d'une contribution britannique au financement d'un dispositif de prévention des traversées de la Manche. 21 Ces ETPT correspondant à des personnels actifs de police rémunérés sur le programme 216 pour lesquels, au vue des missions exercées, la DGPN / DRHFS a accepté une reprise en paie par le programme 176 au 1er janvier 2026. 22 Le secrétariat général de la CNCCFP comptait 47 emplois permanents en 2025. L’effectif permanent de la commission est ainsi resté stable en 2025, avec une consommation de 45,38 ETPT.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 ###### Graphique n° 11 : plafond d’emplois et exécution de 2021 à 2025 pour les opérateurs
 
@@ -692,7 +667,6 @@ Le schéma d’emploi du programme 216 pour 2025 est donc nul. Pour mémoire, la
 [^23]: 23 Se reporter au chapitre pour un exposé détaillé par opérateur.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le programme 232 - vie politique n’est pas soumis à un schéma d’emploi.
 
@@ -709,7 +683,6 @@ En conclusion, la réalité n’en demeure pas moins que le schéma d’emploi f
 [^24]: 24 Les rencontres de l’administration territoriale de l’État ont été annoncées par le ministre de l’intérieur et des outre-mer le 12 février 2024. Elles ont été organisées dans l’ensemble des départements français, avec pour objet d’identifier collectivement les moyens d’améliorer le service rendu aux usagers. Les restitutions ont été présentées en juillet 2025. Elles se sont, notamment, traduites par la création de 101 emplois sur le programme 354. 25 Programme 176 – police nationale (29,5 ETPT) ; programme 152 – gendarmerie nationale (17,5 ETPT) ; programme 216 - conduite et pilotage des politiques de l’intérieur (3 ETPT) ; programme 161 - sécurité civile (0,5 ETPT).
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 ###### 2 - Les dépenses de personnels et la gestion des crédits de titre 2
 
@@ -756,7 +729,6 @@ Pour le programme 216, l’écart constaté entre la LFI 2025 et l’exécution 
 [^26]: 26 Cette indemnité (acronyme « ISSPATS ») bénéficie à certains fonctionnaires administratifs, techniques et spécialisés, ainsi que de certains personnels militaires, exerçant au sein de la police nationale, de la gendarmerie nationale et des secrétariats généraux pour l'administration du ministère de l'intérieur, cf. décret n°2024-378 du 25 avril 2024.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Il existe également une sous-consommation des crédits du CAS pensions de l’ordre de 12,8 M€ entre la LFI 2025 (262,1 M€) et les crédits exécutés (249,3 M€), notamment en raison de l’augmentation du nombre d’emplois de contractuels sur le programme, même si l’analyse d’impact global les concernant doit être relativisée car ils contribuent aussi à renchérir la masse salariale.
 
@@ -773,7 +745,6 @@ Pour autant, l’exécution 2025 est supérieure à la LFI 202528 pour le progra
 [^27]: 27 Un récapitulatif des mesures catégorielles ayant impacté la mission AGTE est présenté en annexe n° 6. 28 6,71 M€ en 2025 contre 5,34 M€ en LFI 2025.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 En ce qui concerne le programme 354, une sous consommation est également relevée entre la LFI 2025 et l’exécution 2025. Elle est imputable en partie, selon le responsable de programme, à la période des services votés, dont les effets se sont prolongés tout au long de la gestion et ont durablement pesé sur l’exécution30. Elle s’explique également par des difficultés d’attractivité sur certains postes pérennes, pourvus par des contractuels, générant ainsi des dépenses hors CAS pensions se situant à un niveau moyen inférieur à celui des titulaires (cette situation ayant entrainé une sous-consommation du CAS pensions en 2025, soit 571,76 M€ consommés pour 574,93 M€ de crédits ouverts en LFI).
 
@@ -788,7 +759,6 @@ Les deux programmes 216 et 354 ont eu recours de manière croissante aux personn
 [^29]: 29 Article 12 de la LOLF. 30 Sur les quatre premiers mois de l’année 2025, la consommation s’établit à 484,77 M€ hors CAS Pensions et 187,75 M€ au titre du CAS Pensions ; à titre de comparaison, sur la même période en 2024, la dépense atteignait 491,41 M€ hors CAS Pensions et 180,02 M€ en CAS Pensions. 31 Décret n° 2025-86 du 30 janvier 2025. 32 Ne sont pas décomptés 2 agents entrants et 3 agents sortants en attente de paiement / recouvrement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t133 pages=40 -->
 - **Titre** : Tableau n° 7 :  effectifs des contractuels et masse salariale – programmes 216 et 354
@@ -812,7 +782,6 @@ Les personnels contractuels du programme 216 sont principalement recrutés sur d
 Les dépenses de fonctionnement représentent de façon structurelle une part importante de des crédits de la mission et de leur exécution, la deuxième après les crédits de titre 2. Ces dépenses baissent toutefois en 2025, passant à 23,54% des crédits consommés de la mission contre un tiers en 2024, la part des crédits consommés en investissement étant par ailleurs en hausse.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 <!-- tableau id=p041-t136 pages=41 -->
 - **Titre** : Tableau n° 8 :  dépenses de fonctionnement de la mission par programme 2023 – 2025
@@ -838,7 +807,6 @@ Ainsi, les dépenses de contentieux progressent de seulement 1% en valeur relati
 En ce qui concerne les subventions pour charge de service public (SCSP), celle du CNAPS connait une progression de 0,9 M€ en 2025 correspondant principalement au rebasage de la SCSP pour tenir compte de l’évolution tendancielle des dépenses de personnels à la suite des mesures générales de la fonction publique. En revanche, celle de l’ACMOSS baisse de 3,8 M€ entre 2024 et 2025. En effet, la SCSP a été réévaluée en LFI 2025 à 15,9 M€, pour une exécution de 18,9 M€ en 2024.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Pour le programme 232, dont les crédits disponibles ont été sensiblement majorés du fait des reports de crédits de 2024 (comme cela a déjà été évoqué précédemment33), les variations entre les exécutions 2024 (236,37 M€) et 2025 (34,10 M€) s’expliquent par le calendrier électoral qui détermine le nombre de scrutins à organiser et donc le niveau de dépenses de fonctionnement correspondantes qui comprennent, principalement, les remboursements aux candidats, la mise sous pli ainsi que l’acheminement de la propagande électorale. L’écart entre les prévisions d’exécution et l’exécution 2025 s’explique, notamment, par la reconstitution du stock national de précaution d’enveloppes de propagande engagée début novembre pour parer à tout scrutin inopiné (même si elle a accusé du retard et s’effectuera en majeure partie entre janvier et avril 2026).
 
@@ -851,7 +819,6 @@ Les dépenses d’investissement qui représentent habituellement une faible par
 [^33]: 33 L’enveloppe prévisionnelle 2025 du titre 3 ayant été revue à la hausse, à 47,04 M€ (suite au CRG 2). 34 Cette enveloppe « EMIR » correspond à une mutualisation des crédits entre préfectures d’une même région permettant de financer des projets importants dans le cadre du programme national d’équipement, qu’une préfecture seule serait moins ou pas en mesure de financer.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 <!-- tableau id=p043-t133 pages=43 -->
 - **Titre** : Tableau n° 9 :  dépenses d’investissement de la mission 2023 - 2025
@@ -881,7 +848,6 @@ Pour autant, il demeure une sous-exécution des dépenses numériques par rappor
 [^35]: 35 Un point sur ces deux projets est présenté au chapitre 2.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Concernant le programme 354, les dépenses d’investissement ont augmenté en raison de la volonté du responsable de programme de monter en puissance sur l’investissement immobilier et numérique.
 
@@ -898,7 +864,6 @@ Les dépenses d’intervention représentent une faible part des crédits de la 
 Les crédits d’intervention relèvent des programmes 216 - Conduite et pilotage des politiques de l’intérieur pour les dépenses discrétionnaires et 232 - Vie politique pour les dépenses de guichet. Le programme 354 - Administration territoriale de l'Etat ne comporte aucun crédit de titre 6 en budgétisation. Il est, en revanche, reversé à l'opérateur France Titres (ANTS) le produit de la redevance d'acheminement qui s'est élevé à 29,2M€ en 2025, perçu à l'occasion de la délivrance des certificats d'immatriculation. Ces crédits, assimilés à une subvention classique, ne font que transiter par le programme 354, à travers une attribution de produit, avant versement à l'agence.
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
 <!-- tableau id=p045-t133 pages=45 -->
 - **Titre** : Tableau n° 10 :  dépenses d’intervention de la mission 2023 – 2025
@@ -923,7 +888,6 @@ Le montant des restes à payer du programme 216 au titre des crédits du secrét
 Il est à noter que les annulations de crédits intervenues en 2024 ont eu un impact sur 2025, en ce qui concerne la vidéoprotection : l’enveloppe déconcentrée, pour l'année 2024, n’a finalement pas été mise à la disposition des préfets mais les crédits ont été délégués en 2025, ce qui explique la progression de la consommation comparativement à l'exercice précédent.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 L’année 2026 marquera d’importantes évolutions avec la transformation du SG-CIPDR en délégation interministérielle, le transfert à la direction des libertés publiques et des affaires juridiques du « programme K » (protection des sites sensibles), et le transferts du « programme S » (sécurisation des établissements scolaires et équipements des polices municipales) à la direction des entreprises et des partenariats de sécurité et des armes (DEPSA) qui s’est déjà vue transférée en 2024 les crédits de vidéoprotection.
 
@@ -944,7 +908,6 @@ Au 31 décembre 2025, le niveau total des charges à payer portées par le progr
 [^36]: 36 Données provisoires.
 
 <!-- p. 47 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 47 -->
 
 Enfin, en ce qui concerne les autorisations d’engagement affectées et non engagées (AENE), il convient de rappeler que si, pendant une période de deux ans, aucune consommation d’autorisation d’engagement n’intervient au titre d’une opération pour laquelle une décision d’affectation est intervenue, l’ordonnateur doit procéder au retrait de ces autorisations d’engagement affectées et non consommées37.
 
@@ -965,7 +928,6 @@ Le montant des restes à payer constatés au terme de l’exercice 2025 sur le p
 [^37]: 37 Article 158 du décret GBCP n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 En termes de perspectives budgétaires, le responsable de programme 232 souligne que le coût budgétaire associé à l’extension de la protection fonctionnelle aux candidats et au remboursement des dépenses de sécurité des candidats à une élection en cas de « menace avérée » pendant les six mois qui précèdent le scrutin, prévus par la loi n° 2024-247 du 21 mars 2024 renforçant la sécurité et la protection des maires et des élus locaux et dont les modalités d’application ont été précisées par le décret n° 2026-8 du 8 janvier 2026 pris en application de l'article L. 52-18-4 du code électoral, est très complexe à anticiper. Il s’agit effectivement d’un point de vigilance budgétaire, à surveiller à l’avenir.
 
@@ -986,7 +948,6 @@ Cette cotation doit inciter, ainsi que les coûts budgétaires afférents, à me
 [^38]: 38 Page 54.
 
 <!-- p. 49 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 49 -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1015,7 +976,6 @@ Concernant le futur site unique de la DGSI, le marché public global sectoriel d
 L’année 2025 a été principalement marquée par : la remise des études de conception de niveau avant-projet définitif (APD) le 9 février 2025 ; une reprise des études de niveau APD par le groupement, à la demande de la direction de projet ; le démarrage des travaux de terrassement à compter du 24 octobre 2025 ; la remise du dossier de conception de niveau projet (PRO) le 28 novembre 2025 ; la notification du lot n°2 du marché d’assurances relatif aux garanties post-livraison du site le 8 décembre 2025.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les premières analyses du dossier « PRO » par la maîtrise d’ouvrage font apparaître un nombre limité de non-conformités et motifs de reprises d’études, sans point critique identifié à ce stade selon le responsable de programme. En l’état des informations communiquées à la Cour dans le cadre de la présente note d’analyse budgétaire sur ce projet dont les données détaillées sont classifiées, il n’apparaît pas ressortir de point d’alerte sur le déroulé général du projet.
 
@@ -1050,7 +1010,6 @@ Le montant des ressources ouvertes en LFI sur le programme 216 au titre de l’a
 [^39]: 39 Créé dans le cadre du grand plan d'investissement 2018-2022, il vise en particulier la rénovation des cités administratives et autres sites domaniaux multi-occupants. En 2025, le programme 354 a transféré au programme 348 un total de 0,3 M€ en AE et 1,5 M€ en CP. 40 Rapport disponible sur le site de la Cour des comptes : https://www.ccomptes.fr/fr/publications/les-depenses-de-contentieux-et-de-protection-fonctionnelle-du-ministere-de-l’interieur 41 Ce qui, exception faite de l’année 2020, atypique en raison de la crise sanitaire dite du « Covid 19 », ne s’était pas produit depuis 2017 42 Le tableau récapitulant les dépenses par type de contentieux est présenté en annexe n°8.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Le transfert en 2025 des dépenses de protection fonctionnelle des agents de la gendarmerie et de la police nationales aux programmes 152 – gendarmerie nationale et 176 – police nationale respectivement pour 2,2 M€ et 16 M€, conformément aux recommandations de la Cour dans son rapport précédemment évoqué43, conduit à un débasage logique des crédits en LFI car les forces de sécurité intérieure représentaient la quasi-totalité de ces dépenses, dans un contexte marqué par une décision du conseil d’Etat rappelant les cas limitatifs de recours à cette protection juridique44.
 
@@ -1079,7 +1038,6 @@ Pour autant, la Cour relevait dans son rapport, précité, la progression import
 [^47]: 47 L’article L. 211-10 du code la sécurité intérieure prévoit que « l'État est civilement responsable des dégâts et dommages résultant de crimes et délits commis, à force ouverte ou par violence, par les attroupements ou rassemblements armés ou non armés, soit contre les personnes, soit contre les biens. Il peut exercer une action récursoire contre la commune lorsque la responsabilité de cette dernière se trouve engagée ». L’attroupement doit concerner non pas des individus violents se détachant d’un groupe non violent, mais un groupe agissant de manière collective et dans des conditions peu organisées et relativement spontanées. Il faut qu’il y ait également menace d’utiliser la force ou usage effectif de la force. Enfin, les agissements à l’origine du dommage doivent être constitutifs d’un crime ou d’un délit.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : évolution des provisions pour litiges liées aux attroupements
 
@@ -1114,7 +1072,6 @@ Le ministère de l’intérieur attire l’attention sur la part prépondérante
 Ces éléments n’apparaissent pas de nature à remettre en cause le principe d’un rebasage nécessaire des crédits contentieux, et confirment même l’analyse de la Cour.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### C - Les dépenses de la préfecture de police de Paris relevant de la mission AGTE
 
@@ -1167,7 +1124,6 @@ En second lieu, est créé un sous-indicateur Durée moyenne de recrutement sur 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Source : ministère de l’intérieur
 
@@ -1202,7 +1158,6 @@ L’indicateur Délai de délivrance des renouvellements de titres de séjour da
 [^53]: 53 Il convient de noter une incohérence puisque le RAP 2024 mentionne une cible 2024 à 50.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 L’indicateur Taux d'équipement des sous-préfectures et des préfectures en point d'accueil numérique (PAN) disparaît dans le PAP 202554.
 
@@ -1246,7 +1201,6 @@ Aucune revue des dépenses56 n’a eu lieu en 2025 sur les programmes de la miss
 [^56]: 56 Après le déploiement des plans d’urgence et de relance, le Gouvernement avait souhaité mettre en place des outils de nature à soutenir le rétablissement des comptes en sortie de crise. Dans cette optique, les revues de dépenses se veulent un exercice complémentaire des outils existants pour éclairer la préparation et la discussion, au Parlement, des textes financiers, articulées avec les calendriers budgétaire et parlementaire,
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1271,7 +1225,6 @@ Comme le souligne la Cour dans ses observations définitives d’octobre 2025 su
 [^57]: 57 Mission de Modernisation de l’Accessibilité et de la Réception des Communications d’Urgence pour la Sécurité, la Santé et les Secours. Elle rassemble des représentants de la DGGN, de la DGPN, de la DGSCGC, de la DGOS, des agences ANFSI, ANSC et ANS. Dans le cadre de ces travaux, l’ANSC accompagne la DGSCGC, principalement sur le plan technique, les éléments métiers restant une prérogative du ministère. 58 « L’agence du numérique de la sécurité civile et le projet NEXSIS – Exercices 2019-2024 », https://www.ccomptes.fr/fr/publications/lagence-du-numerique-de-la-securite-civile-et-le-projet-nexsis. 59 Réseau de services d’urgence et de secours, aux normes européennes . 60 Le programme 349 finance l’accompagnement de transformations via les crédits de la direction interministérielle de la transformation publique (DITP), et du fonds pour la transformation de l’action publique (FTAP). 61 Face à l’hétérogénéité et l’obsolescence des systèmes de gestion des appels et des opérations des services d’incendie et de secours (SIS), le ministère de l’intérieur s’est engagé en 2016 dans le développement d’un système national : le projet NexSIS. L’agence du numérique de la sécurité civile (ANSC), dont la gouvernance est partagée entre l’État et les SIS, a été créée en octobre 2018 pour porter ce projet. Depuis 2023, le projet est rentré en phase de déploiement opérationnel, mais sa généralisation reste un défi important, selon la Cour dans son rapport, précité.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Ce financement de l’ANSC, non identifié dans le projet annuel de performance annexé au projet de loi de finances 2025 du programme 216, interroge à double titre. D’une part, la rétrocession des crédits numériques opérée en 2024 avait vocation à redonner aux directions métiers compétentes (en l’espèce le programme 161) leurs responsabilités budgétaires en matière numérique ; d’autre part, le critère tiré de l’existence d’un rôle de tutelle n’emporte pas en lui-même de conséquences budgétaires, et ne saurait justifier une contribution du programme 216.
 
@@ -1327,7 +1280,6 @@ La trésorerie prévisionnelle du CNAPS au 31 décembre 2025 s’établit à 6,7
 [^63]: 63 Le tableau n°15 présente une vue agrégée et simplifiée de l’évolution des ressources et des dépenses des opérateurs à l’échelle de la mission ; un tableau plus détaillé est présenté ensuite pour chacun des opérateurs. 64 Surveillance et gardiennage, transport de fonds, protection physique des personnes, sécurité cynophile, sûreté aéroportuaire, agences de recherche privée, protection armée des navires. Ces activités sont encadrées par les articles L. 611-1 et suivants du code de la sécurité intérieure. 65 20,3 en 2023 ; 17,5 M€ en 2022 et 2021 ; 17,3 M€ en 2019. 66 Le sujet de la rénovation du système d’information du CNAPS est évoqué dans les observations définitives de la Cour sur le CNAPS publiées le 7 juin 2023. 67 Budget rectificatif numéro 1.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 En matière de personnel, l’établissement a été principalement confronté à des vacances de postes de longue durée, touchant surtout des postes d’encadrement (- 600 000 € en AE/CP). Le recrutement du CNAPS est toutefois demeuré soutenu avec 78 recrutements réalisés en 2025, dont 34 sur des emplois permanents, à comparer aux 83 recrutements opérés en 2024, exercice marqué par l’organisation des jeux olympiques. Le CNAPS compte 214 ETPT en 2025 (contre 220 en 2024), son plafond d’emplois ayant été abaissé à 217 ETPT en raison du transfert de 4 ETPT au service national des enquêtes administratives de sécurité (SNEAS)68.
 
@@ -1396,7 +1348,6 @@ L’établissement a enregistré une progression de ses effectifs qui sont pass�
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Source : ministère de l’intérieur.
 
@@ -1437,7 +1388,6 @@ Le niveau de trésorerie au 31 décembre 2025 est de 68,90 M€ contre 35,80 M�
 [^72]: 72 Contrats aidés et apprentis.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t133 pages=72 -->
 - **Titre** : Tableau n° 16 :  ressources et dépenses de l’ANTS (en CP, en M€)
@@ -1477,7 +1427,6 @@ Le programme 232 est concerné par l’exonération de l’impôt sur le revenu 
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications 2025 de la Cour en lien avec les politiques publiques concernées par la NEB AGTE
 
@@ -1502,7 +1451,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : cadre de gestion réglementaire et administratif en période de services votés
 
@@ -1548,7 +1496,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : outils utilisés pour la programmation des dépenses de personnel
 
@@ -1573,7 +1520,6 @@ ANNEXES
 temporaires, une grille de traitement a été arrêtée pour chaque catégorie (A, B et C) d’agent recruté. Sur les 47 agents permanents, 18 sont fonctionnaires (soit 38 %). La moyenne en pourcentage du nombre de fonctionnaires depuis 2021 se situe à 35,80 %.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ##### Annexe n° 6 : les mesures catégorielles mises en œuvre en 2025
 
@@ -1621,7 +1567,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ##### Annexe n° 7 : bilan des élections tenues en 2025 et de leur impact budgétaire
 

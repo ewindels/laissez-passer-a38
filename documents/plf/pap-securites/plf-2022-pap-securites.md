@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -171,7 +170,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## SÉCURITÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -196,7 +194,6 @@ La préparation des forces de l’ordre à la prise en compte des menaces actuel
 Ces défis, doublés de l’exigence d’exemplarité à l’égard des forces de l’ordre, rendent nécessaire un effort sans précédent de renforcement des formations initiales et continues.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Sécurités Mission 9 -->
 
 ### Protéger la population grâce à une offre de sécurité flexible
 
@@ -219,7 +216,6 @@ Face à l’augmentation des violences sexuelles, sexistes et intrafamiliales, l
 L’espace cyber constitue un nouvel enjeu stratégique pour la sécurité intérieure. La menace terroriste islamiste reste à un niveau élevé et le cyber-djihad continue d’être une des armes principales des organisations terroristes internationales pour diffuser leur propagande et effectuer des recrutements. Par ailleurs, la criminalité organisée s’y développe conjointement à une délinquance protéiforme et foisonnante. Pour lutter contre la cybercriminalité, la gendarmerie s’engage tout d’abord dans la sensibilisation des usagers aux dangers d’internet. Le programme Cybergend regroupe 5 400 enquêteurs (perspective 2022 : 7 000 cyber-gendarmes) ayant pour objectif de garantir une réponse rapide et adaptée aux signalements ou plaintes liés à des faits de cybermenaces, afin d’assurer la pleine appréhension de ces faits et une réponse adaptée. Les effectifs des services de renseignement de la police poursuivent également leur montée en puissance. Pour sa part, la police nationale renforce son action, en mobilisant plus de 400 investigateurs en cybercriminalité, un réseau actif de plus de 900 enquêteurs sur internet et les réseaux sociaux, 19 laboratoires d’investigations opérationnelles sur le numérique et le laboratoire de criminalistique numérique du Service national de police scientifique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### Optimiser l’organisation territoriale pour accroître l’efficacité des services de sécurité
 
@@ -236,7 +232,6 @@ La lutte contre l’insécurité routière mobilise quotidiennement policiers et
 Par ailleurs, le ministre de l’Intérieur met en place un plan de contrôle de conduite sous stupéfiants. Afin d’accroître le dépistage par les forces de l'ordre de la conduite après usage de stupéfiant, un effort important a été réalisé dès 2021 et sera poursuivi en 2022 pour procéder à l’achat de kits de dépistage. En effet, dans les accidents mortels, 13  % des conducteurs contrôlés sont positifs aux stupéfiants et 65 % de ces conducteurs ont entre 18 et 34 ans.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Sécurités Mission 11 -->
 
 En ce qui concerne l’éducation routière, la délégation poursuivra en 2022 la réforme du permis de conduire afin d’améliorer l’accès à un permis de conduire moins cher.
 
@@ -261,7 +256,6 @@ Les priorités fixées pour l’année 2022 pour la sécurité civile s’articu
 Le ministère de l’Intérieur poursuivra son action de gestion des crises et post-crises en accentuant son travail d’animation de la cellule interministérielle de crise (CIC).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -315,7 +309,6 @@ Le ministère de l’Intérieur poursuivra son action de gestion des crises et p
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Sécurités Mission 13 -->
 
 ### OBJECTIF 3 : (P176.4/P152.4) Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
@@ -355,7 +348,6 @@ Le ministère de l’Intérieur poursuivra son action de gestion des crises et p
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -401,7 +393,6 @@ Le ministère de l’Intérieur poursuivra son action de gestion des crises et p
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sécurités Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -434,7 +425,6 @@ Le ministère de l’Intérieur poursuivra son action de gestion des crises et p
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurités Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p016-t168 pages=16 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -465,7 +455,6 @@ Le ministère de l’Intérieur poursuivra son action de gestion des crises et p
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sécurités Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -506,7 +495,6 @@ Le ministère de l’Intérieur poursuivra son action de gestion des crises et p
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurités Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p018-t168 pages=18 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -555,7 +543,6 @@ Le ministère de l’Intérieur poursuivra son action de gestion des crises et p
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -578,7 +565,6 @@ Structure interministérielle, l’office anti-stupéfiant (OFAST) est chargé d
 Priorité gouvernementale au même titre que la lutte contre les stupéfiants, la lutte contre les violences intrafamiliales est devenue un motif majeur d’intervention de police et de traitement des procédures. Un traitement spécifique doit être accordé à tous les faits de violences intrafamiliales. Outre l’information sans délai du procureur de la république de tous les faits de violences intrafamiliales portés à la connaissance des services de police, même en l’absence de plainte de la victime et la recherche d’armes à feu détenues par l’auteur, un officier de police référent «  violences intrafamiliales » est désigné dans chaque circonscription de sécurité publique. La création ou le renforcement des brigades de protection de la famille (BPF) est la priorité dans l’organisation des services d’enquête. Le nombre de professionnels à vocation d’assistance, d’aide et de soutien dans les commissariats sera également augmenté.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Police nationale Programme n° 176 21 -->
 
 La lutte contre les séparatismes est également une action prioritaire. Les services de renseignement de la police poursuivent leur montée en puissance. Les effectifs et les moyens de la direction générale de la sécurité intérieure (DGSI), la direction du renseignement de la préfecture de police de Paris (DRPP), la sous-direction antiterroriste (SDAT) et la sous-direction de la lutte contre la cybercriminalité (SDLC) de la DCPJ, le service central du renseignement territorial (SCRT), ainsi que le service national des enquêtes administratives et de sécurité (SNEAS) sont renforcés. Ces services travaillent sur la détection et le suivi des individus radicalisés. Les contrôles réalisés dans le cadre des plans de lutte contre la radicalisation débouchent sur des sanctions ou des fermetures d’établissements de type séparatistes.
 
@@ -597,7 +583,6 @@ La mobilisation des forces de police sera renforcée de janvier à juin 2022 pou
 Enfin, il s’agit de bâtir dès 2022 la police nationale à horizon 2030, conformément aux orientations définies par le président de la République lors de la clôture des travaux du Beauvau de la sécurité. Il s’agit, en particulier, de poursuivre la réforme de la police nationale avec la généralisation des DDPN, le renforcement de la formation des policiers et la poursuite de la réforme de la gestion du temps de travail. L’objectif est également de faire entrer la police nationale dans l’ère de la transformation numérique, dans un contexte de simplification de la procédure pénale. Ainsi, et dans l’attente d’une prochaine loi de programmation pluriannuelle, 493,21 M€ en AE et 264,11 M€ en CP sont alloués au titre de 2022 au titre du fonctionnement et de l’investissement, ainsi que 15 M€ de dépenses de masse salariale afin de porter des mesures catégorielles visant à :
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 - mieux valoriser les métiers et les fonctions les plus exposés ;
 
@@ -650,7 +635,6 @@ Enfin, il s’agit de bâtir dès 2022 la police nationale à horizon 2030, conf
 ### INDICATEUR 6.1 Nombre de bénéficiaires de l’indemnité journalière d’absence temporaire (IJAT)
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -693,7 +677,6 @@ Précisions méthodologiques
 Les atteintes volontaires à l’intégrité physique des personnes, regroupent 31 index de l’état 4001 : les 15 index des violences physiques non crapuleuses et crapuleuses, puis les 16 index violences sexuelles. Les menaces en sont exclues.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le nombre de victimes de violences physiques non crapuleuses et violences sexuelles et le taux de criminalité sont « suivis », car une partie du travail des forces de police consiste à révéler ce type d’infractions, aujourd’hui non révélé par les victimes.
 
@@ -742,7 +725,6 @@ Précisions méthodologiques
 Les atteintes aux biens regroupent 36 index de l’état 4001 : vols à main armée (armes à feu), autres vols avec violences sans armes à feu, vols avec entrée par ruse, cambriolages, vols liés à l’automobile et aux deux-roues à moteur, autres vols simples au préjudice de particuliers, autres vols simples (à l’étalage, chantiers...), les destructions et les dégradations de biens.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 25 -->
 
 Pour les cambriolages, sont retenus les index 27 (locaux d’habitation principale) à 28 (résidences secondaires) de l’état 4001.
 
@@ -789,7 +771,6 @@ Pour la police nationale, six indicateurs rattachés à cette mission permettent
 - le taux de signalisation papillaire des personnes mises en cause au FAED est directement lié à tous les maillons de la chaîne criminalistique et exige que les efforts du plan d’action en faveur de la police technique et scientifique interviennent conjointement sur tous ces maillons : capacité de recueil des traces, qualité des traces recueillies, alimentation en signalisations de la base de référence du fichier automatisé des empreintes digitales (FAED), performance technique du FAED et de ses spécialistes. L’alimentation du FAED contribue ensuite à l’amélioration du taux d’élucidation des crimes et délits. L’amélioration de la sécurité de nos concitoyens suppose une présence plus importante des policiers sur le terrain et doit également se traduire par des temps d’intervention raccourcis et comparables d’un espace à l’autre.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - les indicateurs 2.4 et 2.5 (respectivement « recentrage des forces sur leur cœur de métier » et « délai moyen d’intervention ») permettent de mesurer la performance opérationnelle des forces de police sur le terrain.
 
@@ -838,7 +819,6 @@ Afin de poursuivre les efforts concernant les taux d'élucidation des vols avec 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 27 -->
 
 Précisions méthodologiques
 
@@ -879,7 +859,6 @@ Enfin, pour accroître la valeur des avoirs criminels saisis et pour lutter plus
 - poursuivi le développement de partenariats avec des forces de sécurité de pays étrangers.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.3 – Généralisation de la police technique et scientifique
 
@@ -930,7 +909,6 @@ Afin de maintenir l'orientation à la hausse du taux de couverture des cambriola
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 29 -->
 
 Précisions méthodologiques
 
@@ -973,7 +951,6 @@ Somme des délais d’interventions/Nombre d’interventions effectuées.
 Afin de s’orienter vers un délai moyen d’intervention nocturne inférieur à 10 minutes, la police nationale modernise ses centres d’information et de commandement (CIC) et renforce ses patrouilles.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.6 – Nombre d’heures de patrouille de voie publique effectuées par la police nationale
 
@@ -1021,7 +998,6 @@ L’indicateur 3.1.2 « part d’engagement des forces mobiles en maintien d�
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 31 -->
 
 Précisions méthodologiques
 
@@ -1060,7 +1036,6 @@ L’indicateur 4.3 « indice d’efficacité du dépistage des stupéfiants su
 Ces deux indicateurs ont vocation à montrer les effets de l’action dissuasive menée par les forces de l’ordre. Ils permettent, d’une part, de suivre l’évolution de l’objectif principal de réduction du nombre de tués et, d’autre part, d’évaluer la performance des unités dans la lutte contre ces infractions majeures.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 4.1 – Nombre de tués en zone police
 
@@ -1119,7 +1094,6 @@ Sources des données : DCSP, DCCRS et Préfecture de Police de Paris.
 Mode de calcul : évolution du nombre d’infractions d’alcoolémie entre l’année A et l’année  A-1/évolution du nombre d’accidents corporels dus à l’alcool entre l’année A et l’année A-1.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 33 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1154,7 +1128,6 @@ Mode de calcul : évolution du nombre d’infractions de conduite sous influenc
 Afin d'améliorer cet indice, la police nationale mène ou soutient des actions de prévention liées aux dangers de la conduite après consommation de produits stupéfiants et maintient un niveau élevé de dépistage  en ciblant les lieux et les périodes correspondant aux comportements à risques. Elle rappelle en outre le caractère illégal de ces consommations. Introduit par la loi du 26 janvier 2016, le dispositif du prélèvement salivaire destiné à caractériser la conduite après usage de produits stupéfiants simplifie de façon notable la procédure applicable à ces infractions, en permettant le remplacement progressif du prélèvement sanguin par une opération réalisée sur le terrain et sans l'intervention d'un médecin. En facilitant le travail des policiers, cette réforme a d'ores et déjà permis d'accroître le nombre des contrôles et de renforcer la lutte contre ce facteur important d'insécurité routière.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -1217,7 +1190,6 @@ Sources des données : Extraction du logiciel de rédaction des procédures LRP
 Mode de calcul : (Nombre de préplaintes en ligne pour lesquelles le délai avant enregistrement de la plainte est inférieur ou égal à 10 jours/Nombre des préplaintes en ligne ayant donné lieu à plainte)*100.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 35 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1244,7 +1216,6 @@ Précisions méthodologiques
 Somme des agents éligibles au 31/12/N à l'indemnité journalière d'absence temporaire : CC, CEA, ouvriers d'état et personnels administratifs et techniques (effectifs des unités de service général - compagnies de maintien de l'ordre -, des unités motocyclistes zonales et de leurs détachements.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1282,7 +1253,6 @@ Somme des agents éligibles au 31/12/N à l'indemnité journalière d'absence te
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 37 -->
 
 <!-- tableau id=p037-t230 pages=37 -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1315,7 +1285,6 @@ Somme des agents éligibles au 31/12/N à l'indemnité journalière d'absence te
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1356,7 +1325,6 @@ Somme des agents éligibles au 31/12/N à l'indemnité journalière d'absence te
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 39 -->
 
 <!-- tableau id=p039-t319 pages=39-40 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1395,10 +1363,8 @@ Somme des agents éligibles au 31/12/N à l'indemnité journalière d'absence te
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 41 -->
 
 <!-- tableau id=p041-t226 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1424,7 +1390,6 @@ Somme des agents éligibles au 31/12/N à l'indemnité journalière d'absence te
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1452,7 +1417,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1489,7 +1453,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les crédits de titre 2 pour 2022 s'élèvent à 10 321,8 M€ en autorisation d'engagement (AE) et crédits de paiement (CP) dont +15 M€ au titre du Beauvau de la sécurité. Ils sont en augmentation de 1,64% par rapport aux crédits inscrits en LFI 2021.
 
@@ -1542,7 +1505,6 @@ En conséquence, en cumulant les deux programmes, l’augmentation des crédits 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 45 -->
 
 <!-- tableau id=p045-t456 pages=45 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1570,7 +1532,6 @@ Concernant les dépenses de personnel, le solde des transferts s'élève à - 24
 - le transfert d'un poste budgétaire de la Direction Générale de l'Aviation Civile au ministère de l'intérieur au titre de sa contribution au fonctionnement du SNDV (service national des données de voyages) correspondant à 1 ETPT d'ingénieur SIC pour un coût de 54 427 € HCAS ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - la création expérimentale d'un pôle interdépartemental Dublin dans le cadre de la réforme migratoire en IDF, 5 ETPT sont transférés du programme 354 « Administration générale et territoriale de l'État » vers le programme 176 pour un coût total s'élevant à 237 201 € dont 154 022 € HCAS ;
 
@@ -1611,7 +1572,6 @@ Concernant les dépenses de personnel, le solde des transferts s'élève à - 24
 Le plafond d'emplois du programme est fixé à 150 606 ETPT, répartis dans neuf catégories d'emplois, par métiers et/ou par statut.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 47 -->
 
 Depuis le PLF pour 2020, les personnels administratifs ont été subdivisés en trois catégories d'emplois distinctes (personnels administratifs de catégorie A, personnels administratifs de catégorie B et personnels administratifs de catégorie C) pour en assurer un suivi plus fin.
 
@@ -1654,7 +1614,6 @@ Parmi les 8 198 sorties figurant dans le tableau de l'évolution des emplois à
 Dans le tableau de l'évolution des emplois à périmètre constant, les 8 959 entrées comprennent notamment, au-delà des 8 133 primo recrutements, les réintégrations (retours de disponibilité ou de détachements), ainsi que les entrées d'agents sur le programme « Police nationale » en provenance d'autres programmes du ministère de l'Intérieur ou d'un autre ministère.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1694,7 +1653,6 @@ La catégorie « Opérateurs » comprenait jusqu'en 2021 les effectifs de l'inst
 Sont regroupés dans la catégorie « Autres », les compagnies républicaines de sécurité (CRS) dont la compétence est nationale, et les services tels que le centre automatisé de constatation des infractions (CACIR), la musique de la police nationale, l’office central pour la répression de l’immigration irrégulière et de l’emploi d’étrangers sans titre (OCRIEST)
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 49 -->
 
 et les offices centraux de la police judiciaire. Cette catégorie compte aussi le service des forces d'interventions de la police nationale (FIPN).
 
@@ -1737,7 +1695,6 @@ Dans le cadre d'une optimisation du fonctionnement de l'administration centrale,
 Nombre d'apprentis pour l'année scolaire 2021-2022 :  920,00
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le volume en hausse d'apprentis relève du plan « 10 000 Jeunes » adopté par le ministère de l'Intérieur pour les accompagner dans leur parcours de formation et favoriser leur accès au marché de l'emploi. Ces contrats d'apprentissage ont également vocation à bénéficier aux jeunes confrontés aux plus grandes difficultés, notamment dans les quartiers de reconquête républicaine, cette mesure participant à la politique d'égalité des chances du ministère.
 
@@ -1778,7 +1735,6 @@ La contribution versée au titre de la subvention d'équilibre au fonds spécial
 La dépense prévisionnelle relative à l'allocation d'aide au retour à l'emploi est estimée à 13,8 M€ pour 1 341 bénéficiaires.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 51 -->
 
 <!-- tableau id=p051-t141 pages=51 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1836,7 +1792,6 @@ La ligne « Autres » de la catégorie de dépenses « Autres variations de dép
 ° l'ajustement du schéma d'emplois lié à la lutte contre la radicalisation à hauteur de 0,1 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La ligne « Prestations sociales et allocations diverses - catégorie 23 » de la catégorie de dépenses « Autres variations de dépenses de personnel » comprend les dépenses au titre des prestations sociales complémentaires pour un montant de 26,7 M€.
 
@@ -1879,7 +1834,6 @@ Les coûts moyens des personnels administratifs de catégorie C et des ouvriers 
 Le coût moyen par ETPT du programme est de 45 534 € hors CAS Pensions et de 67 210 € CAS compris.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 53 -->
 
 <!-- tableau id=p053-t136 pages=53-54 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1938,14 +1892,12 @@ Le coût moyen par ETPT du programme est de 45 534 € hors CAS Pensions et de 6
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant des mesures catégorielles s'élève à 37,5 M€ HCAS pour 2022, dont 15 M€ au titre du Beauvau de la sécurité. Les mesures nouvelles seront mises en œuvre sous réserve de l’avis favorable du guichet unique.
 
 Le PLF pour 2022 poursuit la mise en œuvre du protocole pour la valorisation des carrières, des compétences et des métiers dans la police nationale pour un montant de 13,74 M€. En 2022, les effets du protocole correspondent principalement à des mesures statutaires pour un montant de 11,5 M€ dont 0,4 M€ au titre du repyramidage du corps de conception et de direction, 8,6 M€ au titre du corps de commandement et 2,5 M€ au titre du corps d'encadrement et d'application.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 55 -->
 
 La mise en œuvre du protocole social signé le 19 décembre 2018 par le ministre de l'intérieur avec les organisations représentatives du corps d'encadrement et d'application se finalise en 2022, à hauteur de 3,21  M€ au titre de la réforme de la filière d'investigation.
 
@@ -1984,7 +1936,6 @@ Ces trois volets d’une politique active du logement contribuent à une fidéli
 En 2022, l’enveloppe prévue s’élève à 24,59 M€ en AE et 23,64 M€ en CP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Dépenses pour la famille
 
@@ -2005,7 +1956,6 @@ Des subventions sont accordées aux opérateurs sociaux à hauteur de 3 M€ (a
 Sur le volet accompagnement des personnels de police, le programme de mobilisation contre le suicide (PMS) bénéficie d’un budget d’1 M€ pour permettre le financement des actions de prévention, de formation, d’amélioration des conditions de travail, des réseaux de soins et de soutien, de management et de partenariats, qui sont autant de ressources dans la lutte contre le suicide.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 57 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2060,7 +2010,6 @@ Ce projet poursuit les objectifs suivants :
 L'évolution du coût et de la durée du projet s'expliquent par la réussite de l'expérimentation conduite et par la décision de poursuivre le projet et de doubler le nombre d'équipements mis à la disposition des policiers.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 A la suite de la réussite du premier marché, l’accord cadre NEO a donc été renouvelé. Ce nouveau support juridique prévoit que l’ensemble des crédits d’engagements réservés à la location des terminaux soient engagés dès 2021 pour toute la durée du marché (31,7 M€).
 
@@ -2104,7 +2053,6 @@ L’opération de Meaux comprend la construction d’une annexe des services de 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 59 -->
 
 ### AOT-LOA / SAINT LOUIS
 
@@ -2151,7 +2099,6 @@ L’opération de Château-Thierry concerne la construction d’un commissariat 
 L’opération de Voiron, pour un montant total de 15,3 M€ TTC, comprend la construction d’un commissariat de police de 1 590 m² de SHON, pour 90 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 16,3 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
@@ -2187,7 +2134,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond �
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 61 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2220,7 +2166,6 @@ En 2022, les CP demandés sur AE antérieures à 2022 représentent 361 M€, s
 De la même manière, les estimations de CP 2023, 2024, et au-delà sur engagements non couverts au 31/12/2021 concernent l’immobilier titre 3 (baux pluriannuels) et titre 5 dont notamment la construction du commissariat de police de Noisel/Torcy, la construction de l’hôtel de police de Cayenne, la construction de l'hôtel de police d'Annecy, la réhabilitation de l'hôtel de police du 14ème arrondissement et de l'hôtel de police d'Angers, etc.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2258,7 +2203,6 @@ Les effectifs CRS, sécurité publique et préfecture de police figurent à titr
 La fonction « renseignement » intègre par convention la totalité des effectifs de la direction générale de la sécurité intérieure (DGSI). À Paris et dans les départements de la petite couronne, la fonction « renseignement » est en outre assurée par une partie des effectifs de la direction du renseignement de la préfecture de police. Dans le reste du territoire, les effectifs des services du renseignement territorial de la sécurité publique y concourent également.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 63 -->
 
 <!-- tableau id=p063-t150 pages=63 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2314,7 +2258,6 @@ Cette répartition indicative des effectifs est issue des données restituées p
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 3,9 %
 
@@ -2371,7 +2314,6 @@ Cette répartition indicative des effectifs est issue des données restituées p
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 65 -->
 
 L’action 04 « Police des étrangers et sûreté des transports internationaux » rassemble plusieurs aspects de la police des étrangers :
 
@@ -2419,7 +2361,6 @@ L’action 05 « Missions de police judiciaire et concours à la justice » ra
 - leur arrestation et leur déferrement aux autorités judiciaires compétentes.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Cette action concerne essentiellement la direction centrale de la police judiciaire (DCPJ, 100 % de son activité), la direction centrale de la sécurité publique (DCSP, 40 % de son activité) et, à Paris, la direction régionale de la police judiciaire (DRPJ).
 
@@ -2457,7 +2398,6 @@ L’ensemble des moyens de fonctionnement et d’équipement mutualisés entre l
 La sous-action « Commandement, études et coopération internationale » rassemble les fonctions d’état-major (commandement, organisation des services, prospective) et les activités de coopération internationale (hors domaine judiciaire qui relève de l’action 05). Elle réunit la direction de la coopération internationale de sécurité mutualisée entre la police et la gendarmerie nationales. Elle inclut également les activités du cabinet du directeur général de la police nationale, de l'inspection générale de la police nationale (IGPN) et de l'inspection générale des services (IGS) (audits, études et procédures disciplinaires).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 67 -->
 
 La sous-action « Gestion des ressources humaines, formation et soutien des personnels » regroupe le recrutement, la formation et la gestion des personnels ainsi que les affaires sociales. Les services concernés sont la direction des ressources et des compétences de la police nationale (DRCPN) et la direction centrale du recrutement et de la formation de la police nationale (DCRFPN). S’y ajoutent les directions zonales et territoriales au recrutement et de la formation (DZRFPN et DTRFPN), ainsi que les écoles de police.
 
@@ -2503,7 +2443,6 @@ Les dépenses de fonctionnement des services concernent les postes suivants :
 - les achats courants des services hors immobilier et dépenses opérationnelles (matériel de bureau, téléphonie, reprographie, affranchissement, dépenses de cohésion et de représentation), pour la moitié du montant programmé. A noter le besoin particulier en AE (41,2 M€) lié au renouvellement des marchés de téléphonie fixe et mobile ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - les frais médicaux imputables au service (16,5 M€) ;
 
@@ -2536,7 +2475,6 @@ Sera également à prendre en compte les premières formations qui seront déplo
 Dans le cadre de la lutte contre la cybercriminalité, la DCRFPN enrichit régulièrement son offre: l'actualisation des outils pédagogiques existants en investigations numériques, avec notamment l’enquête sous pseudonyme, constituera une mission stratégique certaine au cours de l’année à venir.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 69 -->
 
 La mise à disposition de nouveaux systèmes d’information européens (EES, ETIAS) dans lesquels la France est engagée au côté des États membres, mais également les projets technologiques stratégiques de déploiement d’outils métiers tels que le pilotage de l’événement, la gestion de l’activité et la sécurisation des équipages PEGASE 2, l’outil RH GesTT (gestion des temps de travail) pour les plus importants, vont nécessiter la formation massive d’effectifs en 2022.
 
@@ -2565,7 +2503,6 @@ Enfin, plusieurs domaines particuliers font actuellement l’objet du développe
 - les dépenses d’alimentation (18,67 M€ en AE et 18,29 M€ en CP) qui concernent essentiellement les forces mobiles. En effet, le décret du 2 octobre 1946 constitue la base juridique de l’alimentation des personnels des CRS lorsqu’ils sont en service et de la prise en charge par l’État des repas obligatoires au moyen d’une prime d’alimentation.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ainsi, à résidence, la prime est versée pour couvrir les seuls repas des personnels des corps actifs, ces derniers étant astreints aux repas et restant à disposition constante de l’administration lorsqu’ils se sustentent.
 
@@ -2600,7 +2537,6 @@ En ce qui concerne les matériels de protection et d’intervention, 19,76 M€
 Les prévisions pour l’achat de munitions (14,74 M€ en AE et en CP) ont été valorisées à partir du nombre de fonctionnaires utilisant chaque type de munitions et de la quantité de munitions consommées par chaque agent dans le cadre de la formation continue. La quantité de munitions par fonctionnaire correspond à la consommation minimale définie par instructions du DGPN, dans le cadre du règlement d’emploi des forces de police. Elles prennent en compte notamment les besoins des unités spécialisées (antennes RAID, BRI, DCPJ) et les besoins en munitions d’entraînement des recrues supplémentaires. Pour 2022, ces crédits permettront le remplacement réglementaire des munitions de service 9 mm et le renforcement des formations des policiers (0,5 M€). Enfin, l’acquisition des munitions de maintien de l'ordre (grenades lacrymogènes, fumigènes, de désencerclement) sera aussi valorisée sur ces crédits.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 71 -->
 
 En outre, 3,78 M€ en AE et en CP ont été provisionnés pour l’achat d’armement. Ces crédits doivent permettre le remplacement et l’entretien des armes de service, de maintien de l’ordre et de force intermédiaire ainsi que l’ensemble des périphériques et accessoires (aide à la visée, porte-chargeurs et étuis). Par ailleurs, 0,5  M€ en AE et CP sont dédiés au renforcement des formations des policiers.
 
@@ -2629,7 +2565,6 @@ Les crédits de fonctionnement participent également à la maintenance et au re
 - 17,67 M€ en AE et 18,33 M€ en CP pour les applications métiers de la police. En effet, lors de la création de la DNUM en 2020, les systèmes d’information de la police ont entièrement été transférés hors applications métiers. Ces crédits permettent donc le financement de la partie application du sac à dos numérique « police nationale ». Ils comprennent notamment les dépenses de maintien en condition opérationnelle, majoritairement orientées vers l’aide à l’investigation, à l’instar du logiciel Mercure (1,1 M€ en AE et CP), les outils d’analyse des aubettes, ou d’ANACRIM ainsi que le financement des applications des services de renseignement intérieur.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - 32,68 M€ en AE et 38,54 M€ dédiés aux grands projets d’équipement liés aux systèmes d’informations et de communications de la police en 2022. Il s’agit notamment de prendre en compte l’objectif de doublement du parc de terminaux NEO pour la police, qui passera à 100 000 unités. Le coût de la location des terminaux est de 9,76 M€ en CP. L’achat d’accessoires est également pris en charge sur cette enveloppe. Les crédits de fonctionnement seront également mobilisés pour la mise en œuvre du PCSTORM sur le terrain (actionneurs, bulles tactiques et passerelles). Dans ce cadre l’expérimentation visant à intégrer PC STORM sur les terminaux NEO, initiée en 2020 continuera en 2022. Par ailleurs, ces crédits financeront l’acquisition de caméras piétons.
 
@@ -2670,7 +2605,6 @@ Les acquisitions de véhicules légers et lourds tiennent compte de la taille du
 Les critères techniques de réforme du parc léger sont le kilométrage (170 000 km) ou l’âge du véhicule (8 ans). Le critère prépondérant est le roulage : ainsi, un véhicule de patrouille atteint ses limites en termes de roulage à partir de 7 ans. Pour le parc lourd, les critères sont de 220 000 kilomètres et/ou de 11 ans pour les véhicules aménagés et spécifiquement de 230 000 kilomètres ou 11 ans pour les véhicules de reconnaissance des CRS. Le besoin de renouvellement est donc régulier et important (environ 3 000 véhicules par année afin de réduire les impacts du vieillissement de la flotte automobile du parc de la police nationale).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 73 -->
 
 En 2022, le montant consacré au parc automobile de la police nationale s’élève à 153,56 M€ en AE et CP. Ces crédits permettent le renouvellement de véhicules légers et ainsi diminuer le vieillissement du parc. Par ailleurs, ces crédits contribueront au remplacement des véhicules du parc lourd, plus particulièrement des véhicules de maintien de l’ordre (des CRS, de la sécurité publique et de la préfecture de police). De plus, ces dépenses prennent en compte le financement des véhicules blindés d’intervention dans les antennes RAID ainsi que l’acquisition et le rétrofit des engins lanceurs d’eau.
 
@@ -2713,7 +2647,6 @@ Ces ressources devront notamment permettre de financer :
 - l’ENP Oissel.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Une part des crédits de construction est également attribuée aux services de renseignement intérieur.
 
@@ -2770,7 +2703,6 @@ Attributions de produits :
 - 2-3-00845 – Rémunérations des prestations fournies par la direction générale de la police nationale outre-mer et à l’étranger (0,005 M€)
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 75 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2806,7 +2738,6 @@ La dotation à la RMN-GP correspond au versement de crédits fait à l’établi
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p076-t140 pages=76 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2825,7 +2756,6 @@ La dotation à la RMN-GP correspond au versement de crédits fait à l’établi
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Police nationale Programme n° 176 77 -->
 
 ## OPÉRATEURS
 
@@ -2870,7 +2800,6 @@ L’ENSP s’inscrit dans une démarche pérenne de valorisation et de diversifi
 Afin de garantir l’adéquation entre son offre de formation et l’évolution des environnements professionnels, l’ENSP poursuivra la mise à jour des contenus pédagogiques en fonction des besoins opérationnels des directions d’emploi.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 OPÉRATEURS PLF 2022 -->
 
 Elle mettra en œuvre par ailleurs de nouvelles modalités d’apprentissages partagés bénéficiant aux trois corps de la police nationale.
 
@@ -2903,7 +2832,6 @@ La participation au dispositif d'égalité des chances via le déploiement des �
 Le rayonnement de l’École à l’international sera conforté par la poursuite et l’approfondissement des partenariats internationaux avec les agences européennes et internationales (CEPOL FRONTEX, INTERPOL...), les académies européennes et les services de police étrangers. Plus exigeante dans l’admission des cadres de police étrangers, l’ENSP veillera à consolider le niveau des résultats obtenus par ce public dans leur scolarité.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Police nationale Programme n° 176 79 -->
 
 \4. Poursuivre les objectifs de modernisation et de performance
 
@@ -2955,7 +2883,6 @@ La notification du marché de travaux est prévue en début décembre avec des t
 La subvention pour charges de service public est reconduite à hauteur de 27 535 118 €. Elle doit permettre de couvrir le surcoût lié à l'augmentation des incorporations. En LFI 2021, l'ENSP a bénéficié d'une dotation en fonds propres de 936 000 €. Néanmoins, lors du conseil d'administration de l'ENSP du 27 novembre 2020, la dotation en fonds propres a été diminuée en BI 2021 à 570 000 €.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2987,7 +2914,6 @@ Le plafond d'emploi 2022 de l'ENSP est maintenu au même niveau que celui de 202
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gendarmerie nationale Programme n° 152 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3018,7 +2944,6 @@ Renforcer la fonction « contact » c’est aussi œuvrer au profit du sentime
 ### Pour fournir une offre de sécurité adaptée et optimiser son empreinte au sol, la gendarmerie nationale poursuit le déploiement du dispositif de gestion des évènements (DGE) et d’un outil d'analyse décisionnelle qui apportent une aide
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Gendarmerie nationale Programme n° 152 83 -->
 
 au commandement en faveur d'une réponse opérationnelle plus efficace au regard des réalités de la délinquance constatée.
 
@@ -3043,7 +2968,6 @@ Pour ce faire, la gendarmerie doit être en capacité d’organiser, planifier e
 ### Pour anticiper les mutations de son environnement autant que les progrès technologiques, elle renforce également sa démarche capacitaire. Le pôle stratégique capacitaire, composé d’un groupe d’officiers de cohérence opérationnelle à
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gendarmerie nationale Programme n° 152 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 la DGGN, poursuit une réflexion globale sur les grands besoins capacitaires (sécurité et ordre public, investigation, cyber, commandement) selon des thématiques transverses (optimiser l’offre de sécurité du quotidien pour la population, gérer les crises et interventions majeures, s’adapter aux nouveaux contextes et nouvelles menaces, équiper et entraîner sur mesure le gendarme au meilleur coût). Dans le cadre des mutualisations interservices et des économies de moyens, le pôle stratégique capacitaire s’attache également à porter des convergences nouvelles envisageables entre les FSI.
 
@@ -3060,7 +2984,6 @@ L’espace cyber constitue un nouvel enjeu stratégique pour la sécurité inté
 À l’instar de la cybercriminalité, la délinquance environnementale et l’éco-criminalité forment de nouvelles frontières de la délinquance, en voie de développement. Pour répondre à cette menace, l’Office central de Lutte contre les atteintes à l’environnement et à la santé publique (OCLAESP), rattaché à la gendarmerie, a été renforcé en 2020 de 13 antennes territoriales, conduisant en permanence environ 100 enquêtes dont 55 % concernent le domaine de la santé et 45 % la protection de l’environnement.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Gendarmerie nationale Programme n° 152 85 -->
 
 Sujet important de préoccupation des citoyens, la lutte contre toutes les formes de discriminations et les discours de haine constitue par là même une nouvelle frontière de la délinquance en direction de laquelle la gendarmerie adapte et renforce son dispositif. En ce sens, l’Office central de lutte contre les crimes contre l’humanité, les génocides et les crimes de guerre (OCLCHGCG) amène une expertise dans la lutte contre les crimes internationaux les plus graves, les formes de criminalité qui leur sont liées ou dans la lutte contre la haine et l’intolérance à l’égard des membres de certains groupes. Il a été renforcé de 10 ETP supplémentaires et s’est aussi doté d’une cellule appelée ASTREE, dédiée à la coordination des investigations ouvertes à la suite des crimes et délits commis en raison de la prétendue race, origine, nationalité, religion, orientation sexuelle ou identité de genre de la victime.
 
@@ -3081,7 +3004,6 @@ La gendarmerie cherche en permanence à s’adapter aux évolutions de la socié
 L’optimisation de la ressource constitue un autre défi de la transformation RH. La création de postes de Majors à responsabilités supérieures comblera les postes de commandement d’unités durablement vacants tout en valorisant les parcours de sous-officiers. Une bourse nationale aux emplois pour les sous-officiers sera également disponible en septembre 2021 afin de pourvoir des postes d'encadrement durablement vacants dans des unités de gendarmerie en déficit d'attractivité. Une meilleure définition des postes tenus par les corps militaires de soutien assurera quant à elle un recentrage de leur activité sur le soutien opérationnel des unités.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gendarmerie nationale Programme n° 152 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### Un engagement résolu pour l’innovation et l’expansion technologique afin de mieux équiper les unités et mieux accompagner le futur dès à présent
 
@@ -3100,7 +3022,6 @@ La recherche de financements extérieurs doit en outre permettre d'appuyer ces t
 Au-delà des moyens, des transformations organisationnelles de la gendarmerie à différents niveaux ont permis d'alléger les contraintes et d'améliorer le fonctionnement des unités de terrain. Tout d'abord la réforme de l'organisation territoriale de la gendarmerie, en l'adaptant aux transformations de la carte administrative (réduction du nombre de régions), resserre le lien entre la gendarmerie et les différents services déconcentrés de l'État. La constitution d'une véritable communauté de la transformation, avec la création au sein de la DGGN en 2021 d'un service de la transformation, accompagne et valorise la dynamique de transformation organisationnelle et numérique de la gendarmerie. L’intelligence artificielle est ainsi mise en œuvre pour déployer une application métier visant à aider les commandants d’unité élémentaire dans la planification opérationnelle de leur service (Assistant P4S).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Gendarmerie nationale Programme n° 152 87 -->
 
 La crise de la Covid-19 a également démontré la nécessité de modifier les méthodes de travail afin d’accroître la résilience de l’Arme pour mieux fonctionner. Le travail à distance « hors temps de crise » continuera d’être développé lorsqu’il est possible et efficient. Des réflexions sont en cours pour évaluer la possibilité d'étendre le travail à distance jusqu'au niveau des échelons déconcentrés de commandement. Afin d’accompagner le personnel dans ce changement, une boîte à outils ainsi que deux modules de formation à distance ont déjà été mis en place, comprenant un plan d’action pour un travail à distance épanouissant.
 
@@ -3145,7 +3066,6 @@ La crise de la Covid-19 a également démontré la nécessité de modifier les m
 ### INDICATEUR 5.2 Efficacité de la brigade numérique
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3182,7 +3102,6 @@ L’indicateur 1.2 « Evolution du nombre de crimes et délits en matière d’
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 89 -->
 
 Précisions méthodologiques
 
@@ -3227,7 +3146,6 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 - l’amélioration de l’information et de l’accueil du public favorisée, pour les personnes les plus vulnérables, par l’action des Maisons de Protection des Familles (72 MPF existantes ; 2 en cours de création; objectif à terme d’une MPF par
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 GGD/COMGEND) ainsi que par le réseau des 2 300 correspondants territoriaux prévention de la délinquance (CTP) exerçant la fonction de « référent aînés-violences intrafamiliales » au sein de chaque unité élémentaire ;
 
@@ -3286,7 +3204,6 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages, la
 - développe les diagnostics de vulnérabilité (référent sûreté au niveau départemental) et les consultations de sûreté (correspondants sûreté dans les unités élémentaires) auprès des entreprises et professions sensibles (prévention technique de la malveillance) ;
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 91 -->
 
 - développe les bonnes pratiques associant le citoyen à la prévention des AAB (accompagnement des dispositifs de « participation citoyenne », développement d’applications smartphone, réunions publiques…) ;
 
@@ -3337,7 +3254,6 @@ L’indicateur 2.1 « Taux d’élucidation ciblés » mesure les taux d’é
 L’indicateur 2.2 « Lutte contre les filières, l'économie souterraine et les profits illicites » mesure l'action réalisée par la gendarmerie en matière de démantèlement d'activités illégales, tels que le trafic de produits stupéfiants ou l'aide à l’entrée, à la circulation et au séjour irréguliers d’étrangers. Le haut niveau de porosité avec d'autres types de délinquance (appropriation, violences aux personnes, exploitation des victimes de la misère humaine mais aussi terrorisme et radicalisation) appelle un traitement et une réponse judiciaires forts, où la saisie des avoirs criminels est un levier puissant, massivement mis en œuvre. Mesurées dans cet indicateur, ces saisies donnent notamment lieu à des retours aux unités, soit par affectations de biens mobiliers, soit par attributions financières de la part de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués ou du fonds de concours drogue.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 L’indicateur 2.3 « Généralisation de la police technique et scientifique » mesure le taux annuel de cambriolages pour lesquels un transport aux fins d’investigations de police technique et scientifique (PTS) a été réalisé, le taux annuel de signalisation des personnes mises en cause au Fichier national automatisé des empreintes génétiques (FNAEG), et le taux annuel de signalisation des personnes mises en cause au Fichier automatisé des empreintes digitales (FAED). L’évaluation des opérations de criminalistique est essentielle dans la mesure où elles concourent à la résolution des affaires judiciaires.
 
@@ -3378,7 +3294,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 93 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3435,7 +3350,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 La baisse du nombre de personnes mises en cause pour trafic et revente de produits stupéfiants et donc des avoirs criminels s’explique par l’impact de la crise sanitaire. En effet, les confinements successifs et les restrictions de circulation ainsi que la multiplication des contrôles de flux des forces de gendarmerie ont entravé la capacité de déplacements de ce type d’auteurs et modifié leur mode opératoire. De surcroît, ce même renforcement des contrôles de flux sur le territoire et aux frontières, mis en place au cours de la crise sanitaire, a permis d’agir simultanément sur la lutte contre l’immigration irrégulière.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Afin d’améliorer la lutte contre les filières, la gendarmerie nationale :
 
@@ -3492,7 +3406,6 @@ Mode de calcul
 Sous-indicateur 2.31 = nombre annuel de crimes et délits constatés pour lesquels au moins un transport a été réalisé aux fins d’investigations de police technique et scientifique (PTS) rapporté au nombre annuel de crimes et délits constatés.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 95 -->
 
 Sous-indicateur 2.32 = nombre annuel de prélèvements biologiques réalisés sur des mis en cause rapporté au nombre annuel de personnes mises en cause dans le cadre des infractions relevant de l’article 706-55 du code de procédure pénale.
 
@@ -3553,7 +3466,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3607,7 +3519,6 @@ Afin d’atteindre l’objectif fixé et d’améliorer l’empreinte au sol, la
 - décline la mobilité numérique au niveau national par notamment l'outil numérique individuel « Néogend » qui permet aux militaires d'accéder aux informations nécessaires à l’accomplissement de leurs missions et de conduire un certain nombre de procédures depuis le terrain. Dès 2022, l’ensemble des personnels d’active de la gendarmerie seront équipés à titre individuel d’un NEO2. De novembre à avril 2022, ce sont 110 000 équipements qui seront déployés, complétés par des outils numériques collectifs (10 000 tablettes) à destination de la réserve opérationnelle. En parallèle, la gendarmerie équipe actuellement ses militaires d’un ordinateur portable, par le dispositif « Ubiquity », permettant de poursuivre en mobilité les opérations effectuées jusqu’alors au sein d’une brigade.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 97 -->
 
 - développe la politique de sécurité du quotidien axée sur la proximité avec la population et le contact avec les usagers.
 
@@ -3660,7 +3571,6 @@ Réserve gouvernementale, les escadrons de gendarmerie mobile sont engagés sur 
 En outre, la GM assure de nombreuses autres missions telles la sécurisation d'édifices publics, les escortes de convois sensibles, la participation aux plans gouvernementaux, ou encore la protection de certaines ambassades. Enfin, la GM apporte un appui aux unités territoriales dans la lutte contre la délinquance. Le concours des escadrons de gendarmerie mobile (EGM) constitue à ce titre un élément essentiel des dispositifs de lutte contre les atteintes aux biens, de renforcement des zones de sécurité prioritaires (ZSP) ou des quartiers de reconquête républicaine (QRR) ainsi que des dispositifs estivaux et hivernaux de protection des populations (DEPP – DHPP). Dans le contexte actuel de lutte contre l’immigration clandestine et de menace terroriste, cet appui des EGM aux unités territoriales s'intègre totalement dans le dispositif de contrôle des flux et des frontières.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Dès lors, l’optimisation de l’emploi des forces mobiles consiste à concilier :
 
@@ -3714,7 +3624,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 99 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3759,7 +3668,6 @@ L’indicateur 4.3 « Indice d’efficacité du dépistage des stupéfiants sur
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -3814,7 +3722,6 @@ Sources des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 101 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3861,7 +3768,6 @@ Afin de maintenir un taux d'efficacité satisfaisant, la gendarmerie nationale 
 - développe les dépistages de produits stupéfiants en ciblant les lieux et les périodes correspondant aux comportements à risques. Une attention particulière sera portée sur les jeunes conducteurs.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -3913,7 +3819,6 @@ Les campagnes d’évaluation de la qualité de l’accueil se poursuivent. La c
 - poursuivre les enquêtes de satisfaction dans les départements et territoires d’outre-mer.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 103 -->
 
 ### INDICATEUR 5.2 – Efficacité de la brigade numérique
 
@@ -3959,7 +3864,6 @@ La confirmation des très bons résultats de l’indicateur relatif au « déla
 Afin d'améliorer le temps de prise en charge, des actions sont entreprises pour avertir l’usager sur les périodes d’affluence.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3989,7 +3893,6 @@ Afin d'améliorer le temps de prise en charge, des actions sont entreprises pour
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 105 -->
 
 <!-- tableau id=p105-t206 pages=105 -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -4015,7 +3918,6 @@ Afin d'améliorer le temps de prise en charge, des actions sont entreprises pour
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4046,7 +3948,6 @@ Afin d'améliorer le temps de prise en charge, des actions sont entreprises pour
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 107 -->
 
 <!-- tableau id=p107-t206 pages=107 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -4075,7 +3976,6 @@ Afin d'améliorer le temps de prise en charge, des actions sont entreprises pour
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p108-t226 pages=108 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4096,7 +3996,6 @@ Afin d'améliorer le temps de prise en charge, des actions sont entreprises pour
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 109 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4126,7 +4025,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4164,7 +4062,6 @@ Le schéma d’emplois s’établit à + 185 ETP en 2022 pour le programme 152 �
 En hors titre 2, les crédits accordés au programme 152 permettent de financer les dépenses récurrentes, la poursuite du plan de réhabilitation immobilière et les dépenses inéluctables. Le PLF de l’exercice budgétaire 2022 est marqué par les annonces liées à la concertation du Beauvau de la sécurité. Les crédits HT2 sont complétés par ceux inscrits dans le cadre du plan de relance.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 111 -->
 
 ### Beauvau de la sécurité
 
@@ -4209,7 +4106,6 @@ L’année 2022 sera marquée par la deuxième année du plan de relance axé au
 - financer l'activité de la gendarmerie mobile (1 M€).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -4258,7 +4154,6 @@ L’année 2022 sera marquée par la deuxième année du plan de relance axé au
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 113 -->
 
 Le plafond d'emplois 2022 du programme 152 est réparti en dix catégories d'emplois par métier et/ou statut :
 
@@ -4320,7 +4215,6 @@ Le tableau de l'évolution des emplois retrace les flux d'entrée et de sortie d
 Pour les catégories des personnels civils administratifs et techniques ainsi que pour les officiers du corps technique et administratif (OCTA) et sous-officiers du corps de soutien technique et administratif de la gendarmerie nationale
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 (CSTAGN), les prévisions d’entrées intègrent le plan de substitution d’emplois (OG / SOG vers personnels civils ou vers corps militaires de soutien).
 
@@ -4364,7 +4258,6 @@ Le nombre d’entrées prévues dans les catégories d’officiers et le nombre 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 115 -->
 
 Dans la ligne « Autres » figurent les emplois :
 
@@ -4416,7 +4309,6 @@ Cette répartition par action repose, d’une part, sur la ventilation dans leur
 Dans le respect de l’effort global de réduction des effectifs, 33 emplois en administration centrale seront supprimés annuellement sur le quinquennal 2018-2022, dont le suivi est assuré au moyen d’une sous-action «  administration centrale et cabinet » afin de suivre les réductions de postes pour chaque action.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -4461,7 +4353,6 @@ Parmi les « Autres cotisations » dues par l’employeur :
 Concernant les prestations sociales et allocations diverses (catégorie budgétaire 23), le montant prévu au titre du versement de l’allocation d’aide au retour à l’emploi (ARE) s’établit à 13,9 M€.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 117 -->
 
 <!-- tableau id=p117-t166 pages=117 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4519,7 +4410,6 @@ La ligne « Autres » des « Autres variations des dépenses de personnel »
 - 7 M€ sont inscrits pour la provision du surcoût de rémunérations liée aux opérations extérieures (OPEX) : stable par rapport à la LFI pour 2021.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - GIPA – Mesures bas salaires :
 
@@ -4578,7 +4468,6 @@ L'écart constaté entre les coûts d'entrée et de sortie des personnels civils
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 119 -->
 
 <!-- tableau id=p119-t322 pages=119-120 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4623,7 +4512,6 @@ L'écart constaté entre les coûts d'entrée et de sortie des personnels civils
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Une enveloppe de 32,6 M€ (hors CAS Pensions) dont 14,64 M€ de mesures nouvelles (13 M€ au titre du Beauvau de la sécurité), est prévue pour les mesures catégorielles statutaires et indemnitaires des effectifs du programme « Gendarmerie nationale ». Les mesures nouvelles seront mises en œuvre sous réserve de l’avis favorable du guichet unique.
 
@@ -4658,7 +4546,6 @@ Une enveloppe de 32,6 M€ (hors CAS Pensions) dont 14,64 M€ de mesures nouvel
 - prime montagne (2,01 M€) ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 121 -->
 
 - indemnité d’expertise IRCGN (0,13 M€) ;
 
@@ -4689,7 +4576,6 @@ Une enveloppe de 32,6 M€ (hors CAS Pensions) dont 14,64 M€ de mesures nouvel
 Ces crédits correspondent au montant annuel versé au titre de la convention pluriannuelle d’objectifs et de moyens conclue entre la gendarmerie nationale et la Fondation Maison de la Gendarmerie. Cette convention s’inscrit dans le cadre de la politique sociale mise en œuvre par le ministère des Armées. Elle permet de contribuer à l’action sociale de la fondation. Les crédits sont notamment employés pour les stages de reconstruction des blessés par le sport et pour le financement de prestations sociales diverses telles que l’aide à l’hébergement et l’aide financière.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4744,7 +4630,6 @@ Le projet initial NEOGEND était prévu sur la période 2016 à 2020, il est auj
 Le coût du projet initial était de 62,4 M€. Le coût complémentaire du projet est de 66,9 M€ permettant de prendre en charge le coût de NEO sur les années 2021 à 2024, un passage à un forfait 4G contenant plus de data, et une extension du périmètre des gendarmes bénéficiaires de NEOGEND (de 60 000 à 100 000 environ). Au total, le coût réactualisé est de 129,3 M€.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 123 -->
 
 N.B. Le traitement comptable d’arrondi pour le PAP pour 2021 peut entraîner a posteriori des modifications de données des RAP et des PAP.
 
@@ -4797,7 +4682,6 @@ Partenaire : DEXIA ;
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p124-t141 pages=124 lignes=AE|CP -->
 - **Unité** : (en millions d'euros)
@@ -4855,7 +4739,6 @@ Mise à disposition du bien immobilier : 19 janvier 2010.
 Partenaire : Centor 36 SNC ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 125 -->
 
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
@@ -4905,7 +4788,6 @@ Partenaire : SAS Auréa ;
 Cette AOT concerne un ensemble immobilier au profit du nouveau pôle régional de la gendarmerie sur l’emprise du quartier Maréchal de Castellane à Sathonay-Camp (Rhône). Cet ensemble comprend des zones de bureaux, de locaux techniques (ateliers, magasins de stockage, station de carburants, stand de tir, station de lavage, stationnement, cabine de peinture, soute à munitions, chenil), des logements (422 logements et 102 hébergements pour les gendarmes adjoints volontaires) et des locaux d’environnement (centre médical, gymnase, pôle alimentation, hôtellerie, aires de sports).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Date de signature des documents contractuels : 27 mai 2009.
 
@@ -4932,7 +4814,6 @@ Partenaire : Sathonay Camp Services SAS ;
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 127 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4981,7 +4862,6 @@ Les 2 975,9 M€ en AE non couvertes par des paiements au 31/12/2021 concernen
 - AOT Sathonay 159,2 M€ ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - AOT La Valette 39,6 M€.
 
@@ -5002,7 +4882,6 @@ Fin 2022, 1 204,5 M€ en AE ouvertes en 2022 ne seront pas couvertes par des C
 - les moyens lourds de projection et d’intervention (79,4 M€) principalement imputables au renouvellement des marchés de maintien en condition opérationnelle aéronautique.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 129 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5053,7 +4932,6 @@ Fin 2022, 1 204,5 M€ en AE ouvertes en 2022 ne seront pas couvertes par des C
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 22,6 %
 
@@ -5108,7 +4986,6 @@ Fin 2022, 1 204,5 M€ en AE ouvertes en 2022 ne seront pas couvertes par des C
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 131 -->
 
 ### Dépenses de fonctionnement (1 806,6 M€ en AE 1 214,6 M€ en CP)
 
@@ -5143,7 +5020,6 @@ Cette dotation supplémentaire permettra de renforcer l’action des formateurs 
 La dotation prévue pour cette dépense est stable par rapport à l'an dernier. Elle permet de financer la mutation des gendarmes en métropole et outre-mer. La mobilité, inhérente à l’état militaire, vise à concilier au mieux l’intérêt du service (satisfaire en gestion les besoins identifiés au référentiel d’organisation, pourvoir les postes à responsabilité) et les aspirations personnelles des militaires. Pour l’institution, il est essentiel de fluidifier la gestion des personnels pour satisfaire les objectifs de performance. À la sortie de sa formation initiale, le militaire se voit affecter dans son premier poste puis, tout au long de sa carrière, demeure soumis à l’obligation de mobilité selon des procédures d’affectation qui diffèrent en fonction des statuts (avancement, temps de présence, besoins en gestion, etc.).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Alimentation des forces mobiles (31,9 M€ en AE et en CP)
 
@@ -5192,7 +5068,6 @@ Les crédits obtenus dans le cadre du Beauvau de la sécurité permettront, d’
 Cette dotation, en hausse en AE (+ 4,7 M€), permet l’acquisition des munitions de service courant ainsi que celles nécessaires au service de la gendarmerie mobile. Elle permet en outre de répondre aux besoins de formations initiales et continues de l'ensemble des gendarmes. À ce titre, le Beauvau de la sécurité prévoit une enveloppe de 3  M€ d’AE/CP dédiés à l’acquisition de munitions.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 133 -->
 
 ### Achat, location et entretien de matériels / Matériels d'analyse, de détection et de contrôle (17,9 M€ en AE et 17,7 M€ en CP)
 
@@ -5245,7 +5120,6 @@ Les crédits dédiés à l'informatique permettront de :
 - financer l’acquisition de petits matériels par les régions de gendarmerie.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Enfin, pour approfondir l’effort fourni par la gendarmerie nationale pour son parc numérique, 26,1 M€ des crédits du Beauvau de la sécurité seront consacrés à l’acquisition de matériels destinés aux missions listées ci-dessus. Ces crédits serviront notamment à :
 
@@ -5290,7 +5164,6 @@ Cette ligne de dépenses couvre l’ensemble des coûts énergétiques. Les 87,5
 Ces montants correspondent aux subventions versées par la gendarmerie nationale à diverses associations (centre national sur le droit des femmes et des familles, le CNR 114…).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 135 -->
 
 ### MOYENS LOURDS DE PROJECTION ET D'INTERVENTION (126,4 M€ en AE et 33 M€ en CP)
 
@@ -5335,7 +5208,6 @@ La gendarmerie nationale avait prévu d’affecter 15 M€ AE/CP au renforcement
 En application du décret n° 93-130 du 28 janvier 1993, une subvention d’investissement peut être accordée aux collectivités territoriales qui financent des opérations immobilières de construction de casernements de gendarmerie. Cette aide en capital représente 20 % des coûts plafonds des opérations réalisées par les communes dont la population est inférieure ou égale à 10 000 habitants et qui ne bénéficient pas du concours financier d’une ou plusieurs autres collectivités. Le programme est alors limité à 20 EUL (équivalents unité-logement). Elle est de 18 % dans les autres cas, le programme ne pouvant alors excéder 40 EUL. Le coût de référence utilisé pour le calcul de la subvention est le coût-plafond de l’EUL, il est revalorisé trimestriellement selon l’indice INSEE du coût de la construction (ICC). Cet EUL correspond à un logement nu pour 75 % et à une quote-part de locaux de service et techniques pour 25 %. Il est compté un EUL par officier ou sous-officier de gendarmerie, 1/3 EUL par gendarme adjoint volontaire et 1/4 EUL par militaire du corps de soutien technique et administratif de la gendarmerie.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’autorisation juridique correspond au montant de subvention attribué à la collectivité territoriale, à sa demande et avant le début des travaux.
 
@@ -5393,7 +5265,6 @@ Concernant les crédits HT2, les 50 M€ de prévision de fonds de concours et d
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et éducation routières Programme n° 207 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5436,7 +5307,6 @@ Ces mesures concernent notamment :
 Cette politique volontariste a permis d'obtenir des résultats dès 2018.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Sécurité et éducation routières Programme n° 207 139 -->
 
 ### Bilan
 
@@ -5463,7 +5333,6 @@ En matière de sécurité routière, l’action locale est portée dans chaque d
 En ce qui concerne l’éducation routière, la délégation poursuivra en 2022, la réforme du permis de conduire afin d’améliorer l’accès à un permis de conduire moins cher. Les dispositifs de la conduite encadrée et de la conduite supervisée sont en cours de finalisation et la publication des textes est envisagée à la fin de l’année 2021. Par ailleurs, l’accès au permis de conduire se modernise avec notamment une adaptation des questions du code de la route aux enjeux de sécurité routière et la mise en place d’une plateforme de réservation en ligne des places d’examen pratique du permis de conduire. De plus, les questions de l'examen théorique général du code de la route feront l'objet d'une traduction en langue des signes. Enfin, il convient de rappeler que les volontaires du service national universel (SNU) bénéficient et continueront à bénéficier de la gratuité de la préparation à l'examen du code de la route et du remboursement de la première présentation à cet examen.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et éducation routières Programme n° 207 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -5478,7 +5347,6 @@ En ce qui concerne l’éducation routière, la délégation poursuivra en 2022,
 [^1]: [1] Le coût total de l’insécurité routière est établi depuis 2014 selon les recommandations de la mission Quinet. Selon cette méthode, le coût total de l’insécurité routière est de 38 Md€ en 2020. Cependant, le projet de recherche M-VASEM de l’Université Gustave Eiffel, intégré au projet européen VALOR, a produit une estimation différente de la valeur unitaire d’un tué ou d’un blessé grave sur l’ensemble des coûts supportés. Les résultats donnent une valeur de la vie statistique 1,6 fois plus importante et une valeur du blessé grave 2 fois plus importante que les valeurs établies avec la méthode Quinet. En partant de ces chiffres, on peut estimer un coût de l’insécurité routière à 58 Md€ en 2020.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 141 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5524,7 +5392,6 @@ Mode de calcul :
 Tout accident corporel de la circulation routière doit faire l’objet d’un bulletin d’analyse d’accident corporel de la circulation (BAAC), rempli par le service de police ou de gendarmerie compétent géographiquement. Les BAAC, centralisés par les services de la police et de la gendarmerie nationales, sont ensuite envoyés à l’ONISR pour de nouveaux contrôles « qualité » s’ajoutant à ceux déjà intégrés aux logiciels de saisie utilisés par les forces de l’ordre.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La base annuelle du fichier BAAC pour l’année N n’est arrêtée qu’en mai de l’année N+1. Les indicateurs principaux d’accidentalité sont labellisés par l’Autorité de la Statistique publique.
 
@@ -5561,7 +5428,6 @@ L’enjeu est de créer les conditions favorables à l’obtention du permis de 
 L’objectif est également d’augmenter le taux de réussite des candidats dès leur première présentation à l’examen du permis de conduire, traduisant une amélioration de la qualité de la formation et un coût maîtrisé de l’examen pour les candidats.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 143 -->
 
 Les leviers d’actions sont :
 
@@ -5611,7 +5477,6 @@ Sont pris en compte pour le calcul de l’indicateur annuel, les délais médian
 - l’indicateur annuel est la médiane, des douze délais mensuels d’une année civile. Ce délai médian est celui en dessous duquel la moitié des candidats attend une place d’examen après un échec à l’épreuve pratique du permis de conduire.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Par construction, l’indicateur ne prend pas en compte les délais supérieurs à une année, étant considéré qu’au-delà de ce délai, le candidat ne peut qu’avoir fait le choix délibéré de ne pas se représenter dès qu’il en avait l’occasion.
 
@@ -5644,12 +5509,10 @@ En 2021, une nouvelle promotion d’examinateurs du permis B a été recrutée a
 En complément de ce dispositif, la DSR a fait appel aux IPCSR retraités volontaires afin de réaliser des examens du permis de conduire. Ces deux dispositifs ont été reconduits en 2021.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 145 -->
 
 S'agissant de l'indicateur du coût unitaire du permis de conduire pour l'administration, la mobilisation d’un effectif plus important d’IPCSR a généré une légère hausse des dépenses de fonctionnement à laquelle s’ajoute une augmentation de la masse salariale. Le coût des formations initiales des DPCSR et des IPCSR a également augmenté depuis 2018 en raison de la prise en charge nouvelle du permis A2 et du niveau supérieur moto pour l’ensemble des agents en formation initiale. Enfin, la prise en charge du coût de formation de la nouvelle promotion d’examinateurs de la Poste a participé à l’augmentation du coût du permis de conduire.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5678,7 +5541,6 @@ S'agissant de l'indicateur du coût unitaire du permis de conduire pour l'admini
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 147 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5705,7 +5567,6 @@ S'agissant de l'indicateur du coût unitaire du permis de conduire pour l'admini
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p148-t226 pages=148 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5724,7 +5585,6 @@ S'agissant de l'indicateur du coût unitaire du permis de conduire pour l'admini
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 149 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5742,7 +5602,6 @@ S'agissant de l'indicateur du coût unitaire du permis de conduire pour l'admini
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5780,7 +5639,6 @@ S'agissant de l'indicateur du coût unitaire du permis de conduire pour l'admini
 Les restes à payer que devrait présenter la comptabilité du programme 207 fin 2021 seront intégralement réglés en 2022 et en 2023. Ils concernent principalement des dépenses de communication, d’études ou d’investissement dans les centres d’examen du permis de conduire.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 151 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5822,7 +5680,6 @@ Les études et les expertises réalisées relèvent principalement des thèmes s
 L’action 1 comprend enfin l’activité support (hors titre 2) du programme.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p152-t150 pages=152 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5872,7 +5729,6 @@ Les observatoires locaux de l’accidentologie routière, mis en place en 2006, 
 - la contribution à la planification locale en participant à l’élaboration du Document Général d’Orientations (DGO), à son suivi annuel, et à la définition des actions locales retenues dans le Plan départemental d’action et de sécurité routière (PDASR), ainsi qu’à leur évaluation.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 153 -->
 
 ### 5) Fonctionnement de l’Observatoire national interministériel de sécurité routière (0,06 M€ en AE et en CP)
 
@@ -5899,7 +5755,6 @@ La dissolution en 2018 de la Fondation Sécurité Routière (FSR) s’est accomp
 Pour fédérer des compétences complémentaires, l’ONISR développe ses partenariats avec des acteurs du monde académique comme l’Université de Bordeaux (équipe « Prévention et Prise en Charge des Traumatismes »), l’Université de Strasbourg (équipe « Multi-échelles et Biomécanique du laboratoire Icube ») et l’Université de Rennes 2 (laboratoire Mouvement, Sport, Santé « M2S »). Ces études référencées sont toujours en cours.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - La structuration du programme d’études et recherches en sécurité routière
 
@@ -5944,7 +5799,6 @@ Des études liées à la sécurité routière sont également confiées au rése
 - la diffusion de connaissances en sécurité routière (contribution au bilan annuel de l’ONISR et production d’études des grands enjeux de sécurité routière).
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 155 -->
 
 ### ACTION 50,2 %
 
@@ -5989,7 +5843,6 @@ La communication constitue un levier fondamental de la lutte contre l’accident
 La communication passe par des campagnes de communication et d’information diffusées sur les différents médias (télévision, radio, presse, affichage, internet), la participation à des événements, des relations presse et des relations publiques soutenues, l’utilisation d’internet et des réseaux sociaux, et la mobilisation de relais (réseau public local, entreprises, associations...).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les dépenses pour la communication en direction du grand public se répartissent comme suit :
 
@@ -6018,7 +5871,6 @@ Sous réserve de la situation sanitaire, la DSR participe annuellement à une vi
 Enfin, la sécurité routière organise des événements en propre : diffusion de documentation lors des grands départs en vacances sur les autoroutes, prix et challenge innovation, colloque sur la sécurité routière en entreprise, journées nationales de la sécurité routière au travail.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 157 -->
 
 #### Évaluations et enquêtes (0,34 M€ en AE et en CP)
 
@@ -6055,7 +5907,6 @@ La diversité des actions menées constitue la richesse de la politique de sécu
 Aux côtés des actions menées directement ou en collaboration, les préfectures peuvent soutenir des projets portés par des partenaires locaux, entreprises, collectivités locales ou associations. À ce titre, un appel à projets est lancé chaque année en déclinaison du PDASR. Peuvent ainsi être subventionnées des collectivités locales, des associations portant des projets de sécurité routière, y compris des associations professionnelles ou des clubs d’entreprises de sécurité routière.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Enfin, les crédits déconcentrés couvrent également les frais d’animation et de fonctionnement du réseau local des acteurs interministériels contribuant à la mise en œuvre de ces actions.
 
@@ -6088,7 +5939,6 @@ Dans les accidents mortels, 13 % des conducteurs contrôlés sont positifs aux s
 En 2020, les forces de sécurité intérieure ont pu réaliser 465 000 dépistages de stupéfiants et 90 000 prélèvements lors de contrôles routiers. A titre de comparaison, le volume des contrôles relatifs à l’alcoolémie  dépasse 9,4 millions par an.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 159 -->
 
 Afin d’accroître le dépistage, un effort important supplémentaire sera réalisé à partir de 2022 pour procéder à l’achat de kits de dépistage de prise de produits stupéfiants et de kits de vérification.
 
@@ -6132,7 +5982,6 @@ La réforme vise également à moderniser l’accès au permis de conduire, nota
 - l’adaptation des questions du code de la route aux enjeux de sécurité routière.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Enfin, les volontaires du service national universel (SNU) bénéficient de la gratuité de la préparation au code et le remboursement de la première présentation à l’examen théorique général. En raison de la crise sanitaire, les modalités de réalisation du SNU ont été revues pour la cohorte 2020. Ainsi, les jeunes volontaires qui ont pu réaliser les missions d’intérêt général ont eu la possibilité de suivre le séjour de cohésion de la cohorte 2021. Le remboursement de la première présentation à l’examen théorique général (ETG) concernera ceux ayant suivi les deux phases. Pour la cohorte 2021 du SNU,la prise en charge financière de la gratuité de la préparation à l’examen du code de la route et du remboursement de la première présentation à l’ETG des 16 500 jeunes volontaires est réalisée sur le programme 163 relavant du ministère de l’éducation nationale. Par ailleurs, il a été mis en place, à compter du 2 juillet 2021, une télé procédure spécifique d’inscription au permis de conduire pour les jeunes qui ont accompli le SNU.
 
@@ -6173,7 +6022,6 @@ Le programme 207 finance les dépenses de fonctionnement des bureaux chargés de
 - les frais de structure (ex : fluides, téléphonie, fournitures, prestations de ménage) (4,89 M€ );
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 161 -->
 
 - les frais de déplacement des personnels de l’éducation routière (4,42 M€) ;
 
@@ -6222,7 +6070,6 @@ La formation du personnel de l’éducation routière (IPCSR et DPCSR) est régi
 Géré au niveau central, ce poste regroupe les dépenses récurrentes liées à l’activité «éducation routière» dans les services déconcentrés comme les dépenses liées au dispositif de contrôle de qualité des examens mis en place en 2017.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 3) Le permis à un euro par jour (4 M€ en AE et CP)
 
@@ -6259,7 +6106,6 @@ Toutes les dépenses relatives au «permis de conduire à un euro» relèvent du
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité civile Programme n° 161 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6280,7 +6126,6 @@ Le programme 161 « Sécurité civile » porte, au sein de la mission « Sécuri
 \2. Le renforcement de son rôle d’animation des services départementaux d’incendie et de secours (SDIS), notamment par le développement des mutualisations entre SIS, favorisées par l’essor des référentiels techniques portant label de sécurité civile française inhérents aux équipements de protection individuelle et relatifs à l’habillement ainsi qu’aux équipements et matériel roulant. Malgré la crise sanitaire, l’appel à compétences sur l’ensemble de la protection textile a permis de concevoir une tenue qui couvre l’ensemble du champ des missions des SIS (feux de bâtiments, feux d’espace naturels et secours routier), intègre la haute visibilité lorsqu’elle est nécessaire et augmente la protection des sapeurs-pompiers notamment vis-à-vis du risque de toxicité des fumées. En matière de santé au travail, la mise sur le marché de la nouvelle cagoule de protection filtrante marque une avancée majeure. Ces approches innovantes ont permis de concevoir des équipements polyvalents qui permettent d’optimiser la dépense publique locale. L’accompagnement de la diffusion d’un corpus doctrinal au bénéfice des services d’incendie et de secours, grâce à l’élaboration d’un vade-mecum et d’un mémento facilite l’appropriation des guides de doctrine et de techniques opérationnelles et participe à l’amélioration de la réponse opérationnelle. En matière de secours d'urgence aux personnes (SUAP), une première série de mesures interministérielles visant à diminuer la pression sur les services d’incendie et de secours permettra d’améliorer la qualité de la réponse opérationnelle, en lien avec l’ensemble des acteurs concernés. En parallèle de ces travaux nationaux, la DGSCGC anime depuis le premier trimestre 2019 une vaste concertation de son réseau de sécurité civile afin d’avoir la vision la plus complète de la situation du SUAP. Cette animation vise d'une part à relayer les orientations prises nationalement et, d’autre part, à faire remonter les bonnes pratiques et les préoccupations de l’ensemble des SIS. Les réflexions issues de cette animation sont développées par 15 groupes de travail qui ont vocation à enrichir et à compléter les travaux conduits en partenariat avec le monde de la santé au niveau départemental, régional et national et aussi à faciliter le partage d’expérience au sein de la communauté des SIS.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 161 Sécurité civile 165 -->
 
 \3. La création d’un État-Major de la Sécurité Civile (EMSC) au 1er trimestre 2021 afin d’assurer le rôle pleinement opérationnel de la DGSCGC dans la gestion des crises tout en étant garante de la bonne coordination interservices et interministérielle. À ce jour, l’EMSC est composé du Centre opérationnel de gestions des crises (COGIC) et du Pôle transverse d’information géographique et géomatique (PTI2G).
 
@@ -6307,7 +6152,6 @@ Le programme 161 « Sécurité civile » porte, au sein de la mission « Sécuri
 - Le projet de convergence et de gestion des obsolescences des réseaux radio, destiné à augmenter la durée de vie du réseau au bénéfice des utilisateurs et contributeurs que sont les SDIS, la brigade de sapeurs-
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité civile Programme n° 161 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 pompiers de Paris (BSPP), le bataillon des marins pompiers de Marseille (BMPM) et le SAMU, démarche lancée en 2015 ;
 
@@ -6332,7 +6176,6 @@ L’objectif de l’année 2022 demeure le renforcement de l’efficacité des m
 - Le développement des capacités du groupement d’intervention du déminage, avec la formation des agents spécialisés pour poursuivre l’activité tout en préparant les départs à venir du service. Il s’agit d’être capable de répondre en toute sécurité aux demandes d’interventions des démineurs en matière de lutte contre le terrorisme (intervention en cas d’acte terroriste aux côtés des forces d’intervention, lors d’interpellations ou de perquisitions judiciaires en matière de terrorisme ou sur des colis suspects). Le groupement d’intervention du déminage doit par ailleurs conserver son expertise historique et sa capacité d’intervention sur les munitions de guerre dans le respect de la réglementation relative aux installations classées pour la protection de l’environnement (ICPE) et de la politique de prévention des accidents majeurs
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 161 Sécurité civile 167 -->
 
 (PPAM) déclinée par le directeur général de la sécurité civile. Ainsi, la collecte, le stockage puis la destruction des munitions de guerre constitue la mission historique des démineurs de la sécurité civile. Il est enfin prévu de contribuer au démantèlement des munitions chimiques en poursuivant la phase opérationnelle qui se traduit par l’organisation de transferts entre le centre de coordinations de Suippes et l’usine SECOIA, gérée par le ministère des armées ;
 
@@ -6351,7 +6194,6 @@ Les quatre axes stratégiques ont été déclinés en un plan d’action à vis�
 En cohérence avec les orientations gouvernementales visant à recentrer l’action des administrations centrales sur l’élaboration de la doctrine ainsi que le pilotage et à transférer à l’échelon territorial les mesures de gestion, l’année 2022 sera marquée par la mise en œuvre des mesures visant à déléguer aux préfets la gestion des officiers des sapeurs-pompiers professionnels et volontaires à l’exception de ceux relevant du cadre d’emploi de conception et de direction et, au centre national de la fonction publique territoriale ainsi qu’aux centres de gestion, l’organisation des concours et des examens professionnels des officiers de sapeurs-pompiers professionnels, compétences exercées jusqu’ici au niveau central.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité civile Programme n° 161 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 S’agissant des sapeurs-pompiers professionnels, pour l’année 2022, les principaux objectifs porteront sur :
 
@@ -6380,7 +6222,6 @@ En lien avec la stratégie d’action définie, qui met l’accent sur des zones
 - En intervenant à l’étranger dans la gestion des crises multiformes pour faire face aux catastrophes de toutes natures dans un contexte de dérèglement climatique et de situations complexes ainsi qu’en participant à divers projets et exercices européens ou internationaux permettant de préparer la réponse à ces crises.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 161 Sécurité civile 169 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -6405,7 +6246,6 @@ En lien avec la stratégie d’action définie, qui met l’accent sur des zones
 ### INDICATEUR 4.1 Taux de déploiement du système NEXSIS 18-112 au sein des SIS
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6455,7 +6295,6 @@ Les départements méditerranéens sont :
 - pour la nouvelle région Occitanie : l’Aude, le Gard, l’Hérault, la Lozère, les Pyrénées-Orientales,
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 171 -->
 
 - pour la Corse : la Haute-Corse et la Corse-du-Sud,
 
@@ -6508,7 +6347,6 @@ Dénominateur : nombre d’hélicoptères en base sur l’année.
 La réduction de la flotte d'hélicoptères à 34 appareils sur une cible de 38, suite à divers accidents survenus ces dernières années, accélère son vieillissement, mais surtout génère des fermetures de bases ou de détachements. Ces facteurs nuisent à la disponibilité de la flotte et expliquent la révision à la baisse de la prévision. Par ailleurs, les difficultés majeures de mise en œuvre du nouveau marché de MCO hélicoptères viennent aggraver considérablement la disponibilité technique et les délais de régénération du potentiel des appareils, ce qui a un impact fort sur la disponibilité opérationnelle en base.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.2 – Taux de disponibilité opérationnelle des avions de la sécurité civile
 
@@ -6549,7 +6387,6 @@ L’objectif - porte sur l’action 12 relative à la neutralisation des engins 
 L’intensité de la menace terroriste et le niveau d’expertise acquis par le service le conduisent à être de plus en plus sollicité au niveau international.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 173 -->
 
 ### INDICATEUR 3.1 – Taux d'évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD)
 
@@ -6607,7 +6444,6 @@ Le nombre total d’interventions est le nombre des départs pour interventions 
 Le calcul du délai d’intervention est la différence entre l’heure de réception de la demande et l’heure d’arrivée sur les lieux.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Premier sous-indicateur : Interventions sur objets suspects dans les délais des équipes prépositionnées :
 
@@ -6646,7 +6482,6 @@ L’agence bénéficie avec le décret n° 2021-970 du 21 juillet 2021 relatif a
 L’agence du numérique de la sécurité civile fournit, depuis 2020, un premier service opérationnel, l’AML (advanced mobile location), permettant la géolocalisation des appels d’urgence par satellite et wifi : cette localisation à 10 mètres près a permis de sauver plusieurs vies en accélérant la localisation des personnes en détresse, et est partagée par de nombreux numéros en dehors des numéro 18 et 112. Cette géolocalisation est exigée par le code européen des communications électroniques : les travaux de l’ANSC et de la DGSGC ont permis à la France de se mettre en conformité avec l’échéance qui avait été fixée par le code précité à décembre 2020.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 175 -->
 
 Par ailleurs, une version de secours et de soutien opérationnel a été fournie au SDIS de Seine-et-Marne et est opérationnelle depuis 2020 permettant un ultime secours en cas de panne de sa solution actuelle.
 
@@ -6689,7 +6524,6 @@ Sous réserve de la sécurisation des ressources pour la mise en œuvre de l'exp
 - de réaliser la migration vers NexSIS 18-112 au sein de 6 SIS par une version répondant aux exigences fonctionnelles et techniques des SIS leur permettant de disposer d’un outil capable de traiter de manière opérationnelle les demandes d’assistance.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 L’écart entre les chiffres de la mise à disposition et les chiffres prévus pour la migration s’explique par les opérations de déploiement à réaliser par l’agence et les SIS : paramétrage de la solution, peuplement des données, réalisation des interfaces, conduite du changement, vérification. Certains SDIS ont prévu 8 mois pour l’ensemble de ces opérations après mise à disposition.
 
@@ -6711,7 +6545,6 @@ Cette durée du déploiement est mesurée par un indicateur inscrit dans le cont
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 177 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6742,7 +6575,6 @@ Cette durée du déploiement est mesurée par un indicateur inscrit dans le cont
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6771,7 +6603,6 @@ Cette durée du déploiement est mesurée par un indicateur inscrit dans le cont
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 179 -->
 
 <!-- tableau id=p179-t226 pages=179 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6797,7 +6628,6 @@ Cette durée du déploiement est mesurée par un indicateur inscrit dans le cont
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6835,7 +6665,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 181 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6874,7 +6703,6 @@ La principale évolution du programme concerne la réintégration des dépenses 
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Trois transferts touchent les crédits HT2 :
 
@@ -6918,7 +6746,6 @@ Le plafond d’emplois 2022 du programme 161 est réparti en huit catégories d�
 - les catégories « Personnels administratifs » : les personnels administratifs sont décomposés en trois catégories d'emplois (personnels administratifs de catégorie A, de catégorie B et de catégorie C) ;
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 183 -->
 
 - la catégorie « Personnels techniques » regroupe les personnels appartenant aux différents corps techniques du ministère de l’Intérieur ;
 
@@ -6966,7 +6793,6 @@ HYPOTHESES D’ENTREES
 479 entrées (agents arrivant sur le programme) sont prévues en 2022 dont 193 contrats de volontaires de l’armée de terre.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -7012,7 +6838,6 @@ La répartition par action et par catégorie d’emplois est la suivante :
 - l’action 12 « Préparation et interventions spécialisées des moyens nationaux » comprend 2 236 ETPT. Elle se décline en 14 personnels administratifs de catégorie A, 18 personnels administratifs de catégorie B, 25 personnels administratifs de catégorie C, 444 personnels techniques, 1 303 personnels militaires, 48 ouvriers d’État, 79 personnels de la catégorie « hauts fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale et 305 personnels du corps d’encadrement et d’application de la police nationale ;
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 185 -->
 
 - l’action 13 « Soutien aux acteurs de la sécurité civile » comprend 38 ETPT dont 12 personnels administratifs de catégorie A, huit personnels administratifs de catégorie B, sept personnels administratifs de catégorie C, dix personnels techniques, un ouvrier d’État.
 
@@ -7061,7 +6886,6 @@ Le montant de la cotisation employeur au FSPOEIE (subvention d’équilibre au f
 Concernant les prestations sociales et allocations diverses (catégorie budgétaire 23), le montant prévisionnel est de 165 669 € pour un nombre prévisionnel de 330 bénéficiaires.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ce montant intègre 85 000 € pour 17 personnels bénéficiaires au titre du versement de l’allocation d’aide au retour à l’emploi (ARE).
 
@@ -7119,7 +6943,6 @@ La ligne « Autres » de la rubrique « rebasage des dépenses au profil atypi
 - les versements des astreintes (+ 2,30 M€) ;
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 187 -->
 
 - le remboursement au ministère des armées des personnels mis à disposition dans le cadre du protocole Héphaïstos (+ 0,19 M€) ;
 
@@ -7159,7 +6982,6 @@ Les coûts moyens d’entrées et de sorties ont été calculés, pour les perso
 Très marginalement, des coûts d’entrées supérieurs aux coûts de sorties peuvent être observés sur certaines catégories. Selon les cas, cette situation est la conséquence des recrutements de candidats possédant plus d’ancienneté sur les postes à pourvoir et dans une moindre mesure d’une recherche de plus grandes qualifications chez les entrants.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p188-t136 pages=188 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -7198,7 +7020,6 @@ Par ailleurs, une enveloppe de 302 770 € s’y ajoute dans le cadre de deux m
 Les mesures nouvelles seront mises en œuvre sous réserve de l’avis favorable du guichet unique.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 189 -->
 
 ### ACTION SOCIALE - HORS TITRE 2
 
@@ -7215,7 +7036,6 @@ Les indicateurs immobiliers sont regroupés dans le PAP du programme 216 « Cond
 Le ratio d'efficience bureautique figure dans le PAP du programme 216 « Conduite et pilotage des politiques de l'intérieur ».
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7251,7 +7071,6 @@ Le ratio d'efficience bureautique figure dans le PAP du programme 216 « Conduit
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 191 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7281,7 +7100,6 @@ L'action n°11 «Prévention et gestion de crises» comprend :
 L'action 11 du programme 161 ne contribue pas au plan de relance.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p192-t150 pages=192 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7327,7 +7145,6 @@ Depuis 2017, le CNCMFE est installé au sein des locaux de l’École nationale 
 Ces crédits sont destinés au financement des exercices de gestion de crise dans les préfectures de département, ainsi que dans les préfectures de zone de défense et de sécurité. Dans le cadre de la programmation tri-annuelle régie par une instruction du ministre, plus de 500 exercices sont réalisés chaque année.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 193 -->
 
 ### Activité des centres opérationnels de zone (COZ), des états-majors interministériels de zone (EMIZ) (75 600 € en AE et en CP) :
 
@@ -7360,7 +7177,6 @@ Ces crédits sont destinés à permettre la poursuite du déploiement du systèm
 Les secours d'extrême urgence sont destinés aux victimes d'accident, sinistre ou catastrophe liés à tous les cataclysmes naturels, accidents technologiques ou actes de malveillance ayant entraîné sur un plan collectif, du fait de leur gravité, une évacuation des populations, une importante détérioration ou la destruction de biens meubles ou immeubles. Cette aide n'est pas une indemnisation ni un moyen destiné à financer des dépenses de reconstruction ou de rééquipement liées aux pertes subies. Les crédits d'extrême urgence permettent d'aider financièrement les sinistrés à faire face à leurs besoins essentiels immédiats (nourriture, habillement, objets de première nécessité...).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Dans ce cadre, un crédit annuel est ouvert dans la Loi de Finances au budget du Ministère de l'Intérieur (Programme 161 - titre 6 « crédits d'extrême urgence »). Il est géré par la Direction Générale de la Sécurité Civile et de la Gestion des Crises. Lorsque les circonstances l'exigent, le Ministre de l'intérieur informe les préfectures concernées du déclenchement du dispositif de « secours d'extrême urgence ». Il a été déclenché pour les victimes de la tempête Alex ou des orages dans l’Oise.
 
@@ -7393,7 +7209,6 @@ En complément de son action opérationnelle, l’État participe financièremen
 - Il contribue également au financement du service de même nature, mis en place en zone Sud-Ouest, par le GIP ATEGERI (groupement d’intérêt public aménagement du territoire et gestion des risques).
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 195 -->
 
 ### ACTION 72,4 %
 
@@ -7421,7 +7236,6 @@ L’action 12 est structurée en cinq sous-actions représentatives des différe
 - la sous-action 3 « Préparation et intervention des moyens nationaux aériens – Hélicoptères » regroupe les crédits nécessaires à l’activité de secours à la personne par hélicoptère en milieux difficiles (littoral, montagne). Les dépenses réalisées permettent d’assurer le soutien, la préparation et la formation des équipages ainsi que la maintenance de premier et deuxième niveaux des machines. Ces dernières sont soumises à des visites techniques périodiques toutes les 800 heures de vol effectuées au centre de maintenance du groupement d’hélicoptères de la sécurité civile (GHSC) situé à Nîmes. Les 34 machines de la flotte permettent de maintenir le service dans les 23 bases en métropole et outre-mer 24 heures sur 24 toute l’année (25 appareils basés) et dans les détachements temporaires supplémentaires en montagne (Alpes et Pyrénées) et sur les littoraux atlantique (Lacanau) et méditerranéen (Le Luc) pendant les périodes de fortes fréquentation touristique (jusqu’à 29 appareils basés au total). Le dimensionnement de la flotte hélicoptères à 34 appareils ne permet plus d’assurer la charge des détachements estivaux et fragilise le fonctionnement du GHSC. Le plan de relance a permis de programmer l’achat de deux nouveaux hélicoptères H145D3 plus performants que l’actuel EC145C2. Ces deux appareils seront livrés en fin d’année 2021 - début 2022, pour une prise d’alerte opérationnelle courant 2022 (les dépenses sont imputées sur le programme 363 de la mission « Plan de relance »).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - la sous-action n°4 « Préparation et intervention des moyens nationaux du déminage » englobe les missions de collecte, neutralisation et destruction des munitions de guerre, les interventions sur objets suspects, l’assistance aux services d’intervention spécialisés (RAID, GIGN, BRI, DGSI…) dans le cadre de la lutte antiterroriste, la sécurisation des voyages officiels ainsi que l’expertise au bénéfice des autorités judiciaires ou la réalisation de formation de services spécialisés français ou étrangers. Pour assurer ces différentes missions et être en mesure de les exercer de manière adéquate sur l’ensemble du territoire, les 25 centres de déminage, le centre de formation et de soutien et le centre de stockage de munitions chimiques se sont attachés à remplir deux objectifs : réduire les stocks de munitions et intervenir dans les meilleurs délais sur les objets suspects notamment dans le cadre de la lutte antiterroriste. En 2020, le niveau de l’action des démineurs est resté stable par rapport à 2019 tant par son volume (420 tonnes de munitions collectées en 2020) que par le nombre d’interventions (11 471 interventions en 2020). En 2021, le stock reste encore élevé (529 tonnes au 1er juillet 2021) en raison du contexte de la crise sanitaire et de la difficulté d’accès aux terrains de destruction mis à disposition par le ministère des Armées.
 
@@ -7448,7 +7262,6 @@ Les dépenses prévues en 2022, bénéficiant aux moyens nationaux de sécurité
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 197 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -7481,7 +7294,6 @@ La dotation prévisionnelle doit permettre d’assurer le maintien en condition 
 Ces crédits permettent également d'assurer le maintien en condition opérationnelle des équipements d'intervention spécifiques ou à haute valeur ajoutée (véhicules opérationnels majeurs, capacités de détection et d'identification NRBC, module d'appui à la gestion de crise MAGEC poste de commandement mobile de la DGSCGC) du groupement des moyens nationaux terrestres mis en œuvre par les ForMiSC. Ils permettent également le maintien à niveau des outillages des ateliers de soutien matériel et mécanique.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La dotation prévisionnelle doit permettre d'assurer le maintien en condition opérationnelle des véhicules du groupement des moyens nationaux terrestres utilisés par les ForMiSC et des véhicules du groupement d'intervention du déminage, ainsi que celui des équipements spécifiques mis en œuvre par les deux groupements, notamment les robots mis en œuvre par les démineurs et les matériels spécialisés des ForMiSC.
 
@@ -7518,7 +7330,6 @@ Pour le GID, Les crédits correspondent aux baux de location pour les centres de
 Ils correspondent enfin aux baux de location des hangars permettant le stockage de l'élément de sécurité civile rapide d'intervention médicalisée (ESCRIM) des FORMISC avec un bailleur privé pour un montant de 30 000€/an, et un hangar de stockage du module d'hébergement d'urgence de la réserve nationale (RN).
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 199 -->
 
 ### Autres dépenses immobilières de l'occupant (3 024 000 € en AE et 4 586 400 € en CP) :
 
@@ -7561,7 +7372,6 @@ L'ESCRIM, déployé à l'occasion des catastrophes, tout particulièrement les t
 Les crédits d'investissements sont destinés aux études et aux marchés de travaux pour les opérations immobilières d'ampleur de la Direction générale, pilotées par la DEPAFI, en tant que délégataire.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ces dépenses visent :
 
@@ -7610,7 +7420,6 @@ Ces crédits doivent aussi permettre le traitement d'obsolescences avioniques su
 Le budget investissement de la réserve nationale a pour objectif l’acquisition de moyens innovants inhérents aux risques majeurs (inondations, crises migratoires…) et à l'évolution des crises de sécurité civile ainsi qu’à l’amélioration des moyens détenus. Il contribue à l'achat de nouveaux équipements comme le module de conservation de corps, déployé lors de la tempête ALEX, puis à l'Institut médico-légal de Paris pendant l'état d'urgence sanitaire ou encore en 2020 au Liban.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 201 -->
 
 ### ESCRIM Investissement (80 640€ en AE et en CP) :
 
@@ -7658,7 +7467,6 @@ Il s’agit du paiement des prestations réalisées par les moyens nationaux de 
 L’action n° 13 « Soutien aux acteurs de la sécurité civile » correspond aux activités de coordination et   de formation des autres acteurs de sécurité civile (services départementaux d’incendie et de secours — SDIS — et associations de sécurité civile).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### La coordination des autres acteurs de la sécurité civile comprend :
 
@@ -7714,7 +7522,6 @@ L'action 13 du programme 161 ne contribue pas au plan de relance.
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 203 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -7755,7 +7562,6 @@ Les ascendants de sapeurs-pompiers volontaires décédés en service commandé a
 L'activité de sapeur-pompier volontaire est à but non lucratif. Elle ouvre droit à des indemnités horaires ainsi qu'à des prestations sociales et de fin de service. La prestation de fidélisation et de reconnaissance des sapeurs-pompiers volontaire (NPFR) est une prestation de fin de service créée par la loi du 27 septembre 2016 relative aux sapeurs-pompiers professionnels et aux sapeurs-pompiers volontaires, en remplacement de la prestation de fidélisation et de reconnaissance (PFR). Le code général des collectivités territoriales dispose que l'État participe au financement de la NPFR. Son montant est fixé annuellement par arrêté du ministre chargé de la sécurité civile.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Participation de l'État au budget spécial de la ville de Paris - Brigade de sapeurs-pompiers (96 205 000 € en AE et en CP) :
 
@@ -7794,7 +7600,6 @@ L'État verse à l'ENSOSP une dotation en fonds propres destinée à couvrir le 
 Le projet « NexSIS 18-112 », système d'information et de commandement unifié des services d'incendie et de secours et de la sécurité civile est porté par l'agence du numérique de la sécurité civile (cf. volet opérateur du PAP) qui touche à ce titre une dotation en fonds propres en plus de la subvention pour charge de service public.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 205 -->
 
 ### ACTION 1,7 %
 
@@ -7844,7 +7649,6 @@ L'action 14 du programme 161 ne contribue pas au plan de relance.
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -7891,7 +7695,6 @@ Cette ligne budgétaire est destinée au renouvellement du parc automobile des s
 Subventions aux organismes qui concourent aux travaux de prospectives sur les métiers de la sécurité civile (18 000 € en AE et en CP).
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 207 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -7927,7 +7730,6 @@ La répartition entre la subvention pour charge de service public (SCSP) et la d
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p208-t140 pages=208 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -7950,7 +7752,6 @@ Comme pour les crédits, les emplois des opérateurs ne concernent que l'ANSC.
 Le schéma d'emploi est à 0 et le plafond d'emploi est inchangé en 2022.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 161 Sécurité civile 209 -->
 
 ## OPÉRATEURS
 
@@ -7987,7 +7788,6 @@ La stratégie de l'établissement public est définie à travers les trois ambit
 Dans la continuité du premier déploiement au sein du SDIS préfigurateur en novembre 2021, l'agence poursuivra en 2022 la mise à disposition du système d'information NexSIS 18-112 au sein de SDIS pilotes. En parallèle, l'agence continuera à préparer les autres SIS désireux d'accueillir NexSIS 18-112. Le respect de la trajectoire de déploiement constituera un engagement fort de l'agence au cours de cet exercice.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Sécurité civile Programme n° 161 OPÉRATEURS PLF 2022 -->
 
 En outre, l'agence entreprendra la construction d'un SErvice des COmmunications d'URgence Intelligent et Résilient.
 
@@ -8021,7 +7821,6 @@ Pour 2022, tout en maintenant constante la contribution de l'État, une augmenta
 Les dotations en fonds propres sont ainsi réduites à due concurrence, soit un montant de 2 M€.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 161 Sécurité civile 211 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

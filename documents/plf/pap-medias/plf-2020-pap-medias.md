@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Médias livre et industries culturelles
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Médias livre et industries culturelles Mission 9 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -129,7 +126,6 @@ Dans le prolongement de l’appel à projets conduit avec succès en 2015 a ét�
 Présentes également sur tout le territoire, au plus près des populations, les radios associatives constituent, depuis la libéralisation des ondes au début des années quatre-vingt, un acteur irremplaçable du paysage médiatique français, qui là encore contribue à l’expression du pluralisme et à la cohésion sociale. Réformé en 2015 afin d’encourager encore plus efficacement les radios qui remplissent le plus activement la mission de communication sociale de proximité que le législateur leur a reconnue, le fonds de soutien à l’expression radiophonique locale (FSER) voit sa dotation maintenue en 2020, comme les années précédentes, au niveau historiquement haut atteint en 2017 (30,8 M€).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias livre et industries culturelles Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 S’agissant du livre et de la lecture, la politique de l’État a pour objectif fondamental de soutenir le développement et la diversité de la création littéraire et de promouvoir la diffusion la plus large possible du livre et des pratiques de lecture. La régulation de l’économie du livre et les interventions en faveur du secteur ont ainsi pour ambition, dans un environnement évolutif, de préserver la diversité et la qualité de la création en maintenant les équilibres vertueux qui prévalent entre les différents acteurs de la « chaîne du livre », auteurs, éditeurs et libraires. Le développement de la lecture sur tout le territoire et en faveur de tous les publics, en particulier dans les territoires insuffisamment couverts, est également l’une des priorités du ministère de la culture, de même que l’adaptation de la Bibliothèque nationale de France (BnF) à un environnement en mutation et la valorisation du patrimoine des bibliothèques territoriales, qui constituent des enjeux de long terme. Enfin, l’accompagnement des projets de développement numérique, portés aussi bien par les acteurs de la création (éditeurs) et de la diffusion (libraires) que par les institutions patrimoniales, constitue également un des axes forts de la politique ministérielle en faveur du livre et de ses usages.
 
@@ -159,7 +155,6 @@ Les crédits inscrits au PLF 2020 pour la mission « Médias, livre et industri
 En 2020, trois priorités orientent l’action de l’État dans le domaine des médias, s’agissant en particulier de la presse écrite : conforter le pluralisme de l’information (tant en matière de diversité de l’offre que d’accessibilité sur tout le territoire des publications de presse), favoriser la transition numérique du secteur et continuer d’accompagner l’Agence France-Presse (AFP) dans son développement. Dans le contexte de crise persistante que connaît le secteur des médias et de la presse en particulier, il est important que les dispositifs régissant les aides à la presse conservent la stabilité nécessaire pour garantir une visibilité aux acteurs du secteur, tout en s’adaptant au plus près de leurs sous- jacents économiques et techniques afin de conserver leur pleine efficience. Les réformes récentes, comme celle de l’aide au portage menée en septembre 2017, ont porté sur l’ajustement des paramètres de l’aide pour la rendre plus incitative, sans modifier les principes de son fonctionnement ; les crédits alloués à cette aide ont cependant été recalibrés à la baisse en 2018 ainsi qu’en 2019, en cohérence avec la baisse relative des volumes portés depuis quelques années pour les titres éligibles. L’enveloppe allouée au dispositif est cependant stabilisée en 2020. Les aides au pluralisme, cœur historique du dispositif de soutien public au secteur, sont sanctuarisées.  Les aides à la modernisation ont quant à elles été réformées en 2016 et les dispositions introduites (attractivité renforcée du fonds stratégique pour le développement de la presse, création du fonds de soutien à l’émergence et à l’innovation dans la presse) portent leurs fruits, permettant de mettre en place un véritable « écosystème de l’innovation ». Le soutien à l’Agence France-Presse a été accentué dans le cadre du financement par l’Etat du plan de transformation de l’agence, indispensable à la pérennisation de son modèle économique (à cette fin, une dotation exceptionnelle a été attribuée en gestion 2019 et 4,5 M€ sont prévus au PLF 2020). La dotation courante de l’AFP pour la compensation de ses missions d’intérêt général a par ailleurs été réhaussée en LFI 2019 (+2 M€ par rapport à la LFI 2018) et le sera également en 2020 (+1,5 M€ par rapport à la LFI 2019). Parallèlement, les relations financières entre l’État et l’Agence sont redéfinies dans le nouveau contrat d’objectifs et de moyens pour la période 2019-2023, en cours de finalisation. Au-delà des aides directes à la presse et à l’AFP, la réforme du cadre législatif de la distribution de la presse vendue au numéro est entrée dans sa phase finale : le projet de loi réformant la loi Bichet a fait l’objet d’une consultation publique et a été discuté en première lecture au Parlement ; le vote prochain de ce nouveau texte, très attendu par l’ensemble des acteurs, devra permettre de résoudre les difficultés rencontrées par le secteur de la distribution.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Médias livre et industries culturelles Mission 11 -->
 
 Pour ce qui concerne la politique en faveur du livre et de la lecture, la priorité est accordée à la lecture publique. En effet, si la lecture publique relève d’abord de la compétence et donc de la responsabilité des collectivités territoriales, l’Etat continue à encourager et à accompagner leurs efforts en matière de développement de l’offre de lecture, de diversification des supports et de professionnalisation du réseau de lecture publique, en intégrant les objectifs prioritaires assignés en matière d'éducation artistique et culturelle. C’est pourquoi, relayant une ambition présidentielle approfondie par le rapport d’Erik Orsenna remis en février 2018, le plan Bibliothèques du gouvernement a pour objectif de soutenir l’extension de l’ouverture des bibliothèques (« ouvrir plus ») et l’élargissement de leurs missions vers les champs éducatif, culturel et social (« offrir plus »).
 
@@ -170,7 +165,6 @@ Outre la priorité donnée par le ministère de la culture à l’extension de l
 L’action du ministère de la culture en faveur des différents acteurs de la chaîne du livre reste, quant à elle, fondée sur des interventions directes, sur des mesures de régulation et sur des études intéressant le secteur du livre. Cette action s'exerce depuis les trois niveaux complémentaires que sont l'administration centrale, le Centre national du livre (Cnl) et l'administration déconcentrée. L'objectif constant de la politique menée est de soutenir la diversité et la qualité de la création éditoriale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias livre et industries culturelles Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 La budgétisation des ressources du Cnl en 2019, précédemment financé sur taxes affectées, a permis la sécurisation de son financement. Le montant des crédits alloués à l’établissement en 2020 lui permettra de couvrir ses dépenses de fonctionnement comme d’investissement courant et l’ensemble des interventions correspondant à sa mission de soutien au secteur professionnel du livre, au même niveau qu’en 2019.
 
@@ -202,7 +196,6 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Médias livre et industries culturelles Mission 13 -->
 
 ### OBJECTIF: Favoriser l'accès du public aux bibliothèques et le développement de la lecture (P334)
 
@@ -219,7 +212,6 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -256,7 +248,6 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Médias livre et industries culturelles Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -297,7 +288,6 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Médias livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -310,7 +300,6 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 180 -->
 
 # Presse et médias
 
@@ -328,7 +317,6 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 <!-- /sommaire -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Presse et médias Programme n° 180 19 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -351,7 +339,6 @@ Afin d’élargir le soutien au pluralisme, l’aide aux quotidiens nationaux d�
 Parallèlement, le fonds de soutien à l’émergence et à l’innovation dans la presse, créé en 2016, a atteint sa pleine maturité et intervient à travers trois dispositifs complémentaires : l’accompagnement des titres nouveaux par des bourses d’émergence, le soutien des programmes d’incubation tous médias confondus, ainsi que le lancement de programmes de recherche et développement dans le secteur. Il s’agit d’un changement notable de perspective puisque, désormais, l’action des pouvoirs publics ne vise plus seulement à préserver les conditions existantes du pluralisme, mais également à le renforcer.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse et médias Programme n° 180 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 L’État contribue par ailleurs à la restructuration de la distribution de la presse, tant au numéro que par abonnements. Concernant le fonds d’aide au portage de la presse, qui comporte une aide aux éditeurs et une aide aux réseaux de portage, une réforme intervenue en septembre 2017 a permis de pérenniser le soutien public à ce canal de distribution, tout en s’adaptant aux évolutions de ce marché. Après une diminution de 5  M€ du fonds d’aide au portage de la presse en LFI 2019, en cohérence avec la baisse relative des volumes portés constatée depuis quelques années pour les titres éligibles, l’enveloppe allouée est stabilisée en PLF 2020. Le cadre tarifaire du transport postal de presse, établi pour les années 2016-2020 pour conforter le service public de distribution postale de la presse et indispensable pour assurer la distribution des publications sur tout le territoire, arrive à échéance et doit faire l’objet de discussions entre les acteurs concernés pour les années à venir ; une mission exploratoire sera prochainement désignée à cette fin. Par ailleurs, l’État continue à apporter son concours à la distribution au numéro des quotidiens d’information politique et générale (IPG) et à soutenir la restructuration industrielle indispensable à la pérennité du secteur, notamment dans le cadre du protocole de conciliation signé en mars 2018 entre Presstalis, seule société de messageries à assurer la distribution des quotidiens, les coopératives d’éditeurs concernées et l’État. A la demande des coopérateurs de Presstalis, 9 M€ sont transférés pendant 4 ans du fonds stratégique pour le développement de la presse (FSDP) vers l'aide à la distribution de la presse quotidienne nationale afin de conforter la situation de la messagerie. Après un premier transfert effectué en gestion 2018, ce mouvement a été inscrit en LFI 2019 et est prévu en PLF 2020 conformément aux engagements pris. . En outre, le projet de loi portant réforme de la loi Bichet a été examiné au Parlement en première lecture et devrait être adopté prochainement, permettant de renforcer la régulation du secteur et de mieux responsabiliser les acteurs.
 
@@ -364,7 +351,6 @@ Outre l’existence de tarifs postaux spécifiques et bonifiés, les aides indir
 Complémentaires de la presse écrite et des autres médias professionnels, les médias de proximité (publications, sites de presse en ligne, webtélés, webradios...) non professionnels, citoyens et participatifs, contribuent de manière croissante à la vitalité du débat démocratique, en donnant la parole aux habitants des territoires, urbains et ruraux, et en favorisant son partage dans l’espace public. Le ministère de la culture a décidé d’engager une politique volontariste et durable en leur faveur. Le fonds de soutien aux médias d’information sociale de proximité connaît une stabilité de ses crédits pour 2020 (1,6 M€).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Presse et médias Programme n° 180 21 -->
 
 Le programme 180 « Presse et médias » intègre en outre les crédits dédiés au soutien des radios associatives locales par le biais du Fonds de soutien à l’expression radiophonique locale (FSER). Elément essentiel de la politique de libéralisation des ondes radiophoniques, ce fonds finance l’aide publique aux radios locales associatives accomplissant la mission de communication sociale de proximité que le législateur leur a confiée, tant dans l’hexagone qu’en outre-mer. Au travers des différentes subventions ainsi attribuées, l’objectif poursuivi est de contribuer à la pérennité d’un secteur radiophonique de proximité non concurrentiel qui participe au pluralisme, à l’équilibre du paysage radiophonique français et au maintien du lien social. Réformé en 2015 pour renforcer la sélectivité des aides versées au bénéfice des radios les plus actives dans la communication sociale de proximité, le FSER a vu ses moyens accrus en 2017, afin de faire face à l’augmentation du nombre de radios associatives éligibles autorisées à émettre par le Conseil supérieur de l’audiovisuel (CSA), dans un contexte de diminution des autres ressources dont elles bénéficient par ailleurs. La dotation du fonds, est maintenue en 2020, comme les années précédentes, au niveau ainsi atteint en 2017 (30,8 M€).
 
@@ -393,7 +379,6 @@ Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’interm�
 ### INDICATEUR Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -435,7 +420,6 @@ Sources des données : AFP
 Concernant le sous-indicateur 1.1.1, retraité des effets de change, la croissance de la vidéo en 2018 par rapport à 2017 s'est élevée à 10,6 ou 10,7 %. En 2019, celle-ci devrait être de 10,8 % et atteindre 19,7 M€. La vidéo est au cœur de la stratégie de développement de l’Agence. Elle a bénéficié de la mise en place fin 2017 d’une nouvelle régie de vidéo live à Hong Kong, de l’augmentation des effectifs de la régie de Paris et de la diffusion de la vidéo live par Internet. Elle devrait continuer à progresser à un rythme très soutenu dans le futur, en raison notamment de l’accroissement des moyens et des investissements de l’Agence dans ce domaine, avec notamment la création d’une troisième régie de vidéo live à Washington en janvier 2019, qui lui permet désormais de couvrir l’ensemble des fuseaux horaires avec les deux autres régies de Paris et de Hong Kong.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 23 -->
 
 À taux de change similaires, le chiffre d’affaires du groupe hors France et hors Europe (1.1.2) pourrait augmenter de 1,1 % par rapport à 2018, passant de 59,8 M€ en 2018 à 60,4 M€ en 2019 (aux taux de change du premier semestre 2019).
 
@@ -472,7 +456,6 @@ Les autres charges d’exploitation seraient maîtrisées, et progresseraient de
 Cet objectif est décliné à travers un indicateur qui vise à mesurer l’impact des aides sur les titres de presse d’information politique et générale à travers l’évolution de leur diffusion et à comparer cette évolution avec le développement de la consultation des sites d’actualité et d’information généraliste.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR mission Diffusion de la presse
 
@@ -506,7 +489,6 @@ Le second sous-indicateur quantifie l’évolution du nombre de visites des site
 Dans un contexte budgétaire contraint, la recherche de l’efficacité et du meilleur ciblage des dispositifs d’aide constitue naturellement une exigence majeure, qui est au cœur de la démarche conduite dans le cadre du programme 180 « Presse et médias ». Deux indicateurs s’efforcent de mesurer le degré d’atteinte de cet objectif, concernant les dispositifs de soutien à la presse écrite, inscrits (pour ce qui concerne les aides directes) à l’action 2 « Aides à la presse » du programme.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 25 -->
 
 L’indicateur 3.1 mesure l’effet de levier des aides à la mutation et à la modernisation industrielle de la presse imprimée et des aides aux innovations technologiques de la presse en ligne, accordées dans le cadre du fonds stratégique pour le développement de la presse (FSDP).
 
@@ -545,7 +527,6 @@ Précisions méthodologiques
 L’indicateur est mesuré par le rapport entre le montant des aides accordées à la presse d’information politique et générale et le montant total des aides. Les aides directes prises en compte sont les suivantes : les aides à la distribution hors transport postal (aide au portage, aide à la modernisation de la distribution de la presse quotidienne nationale), les aides au pluralisme (aide aux publications nationales d’information politique et générale à faibles ressources publicitaires, aide aux quotidiens régionaux, départementaux et locaux à faibles ressources de petites annonces, aide au pluralisme de la presse périodique régionale et locale) et le fonds stratégique pour le développement de la presse.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les bourses d’émergence du Fonds de soutien a l’émergence et à l’innovation dans la presse n’ont pas été comptabilisées, étant donné qu’elles peuvent être attribuées à des titres qui n’ont pas encore l’homologation de la CPPAP.
 
@@ -576,7 +557,6 @@ L’indicateur 4.1 « Part des subventions sélectives au sein du Fonds de sout
 Cet indicateur est complété par des indicateurs de suivi supplémentaires, non assortis de cibles mais dont l’évolution permet d’éclairer le Parlement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 27 -->
 
 #### Part des radios bénéficiant d’une subvention sélective (indicateur de suivi)
 
@@ -613,7 +593,6 @@ La part du budget du FSER consacrée aux subventions sélectives traduit le cara
 La sanctuarisation des moyens du FSER en PLF 2020 (30,75 M€), conjuguée à une révision du barème de la subvention d’exploitation depuis 2017, devrait permettre, si le nombre de radios bénéficiaires se stabilise, de conserver le taux de progression observé depuis deux ans.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -646,7 +625,6 @@ La sanctuarisation des moyens du FSER en PLF 2020 (30,75 M€), conjuguée à u
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -677,7 +655,6 @@ La sanctuarisation des moyens du FSER en PLF 2020 (30,75 M€), conjuguée à u
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 31 -->
 
 <!-- tableau id=p031-t226 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -694,7 +671,6 @@ La sanctuarisation des moyens du FSER en PLF 2020 (30,75 M€), conjuguée à u
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -725,7 +701,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 33 -->
 
 <!-- tableau id=p033-t281 pages=33 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -760,10 +735,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -781,7 +754,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -819,7 +791,6 @@ Dans le cadre du nouveau fonds de soutien à l’émergence et à l’innovation
 Le montant des CP 2020 demandés sur AE antérieures à 2020 (12,04 M€) correspond aux crédits estimés nécessaires en 2020 pour couvrir des engagements antérieurs relatifs aux ex-fonds d’aide à la modernisation de la presse et d’aide aux services de presse en ligne avant 2012, ainsi qu’aux trois ex-sections du FSDP jusqu’en 2013 et au fonds stratégique unifié à partir de 2014.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 37 -->
 
 <!-- tableau id=p037-t152 pages=37 -->
 - **Titre** : Les estimations de CP pour 2021, 2022 et au-delà de 2022 sur les engagements non couverts au 31  décembre 2019 se ventilent de la façon suivante :
@@ -836,7 +807,6 @@ Le solde des AE 2020 non couverts par des paiements au 31 décembre 2020, esti
 La différence importante observée entre les « Engagements sur années antérieures non couverts par des paiements au 31/12/2018 » du RAP 2018 (46 903 141 €) et l’« Évaluation des engagements non couverts par des paiements au 31/12/2019 » du PAP 2020 (30 536 252 €) s’explique par le travail important de « nettoyage », initié dès 2015 et poursuivi les années suivantes, qui permet d’identifier, parmi les restes à payer du programme, les engagements antérieurs à 2019 qui ne donneront plus lieu à des paiements et qui donc font l’objet de retraits d’engagement avant d’être clôturés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -872,7 +842,6 @@ La situation économique difficile de l’AFP, dans le contexte de crise persist
 La compensation des MIG relève de la catégorie 62 (transferts aux entreprises) et les abonnements relèvent de la catégorie 31 (dépenses de fonctionnement autres que celles de personnel).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 39 -->
 
 ### ACTION n° 02 39,0%
 
@@ -925,7 +894,6 @@ Les « aides à la modernisation » regroupent les dispositifs destinés à fa
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SOUS-ACTION 01 : AIDES À LA DIFFUSION (39,39 M€)
 
@@ -954,7 +922,6 @@ En complément de l’aide au portage, le souhait de renforcer le soutien au dé
 Les bénéficiaires sont les VCP ou porteurs de presse effectuant sur la voie publique ou par portage à domicile la vente de publications quotidiennes et assimilées, au sens de l’article 39 bis A du code général des impôts, ainsi que d’hebdomadaires d’information politique et générale (depuis 2014). L’exonération est applicable aux employeurs pour les porteurs de presse payante et pour les porteurs de presse gratuite, au titre de leur rémunération effective relative à l’activité de portage de presse. Il s’agit ainsi d’une dépense de « guichet », versée automatiquement aux acteurs remplissant les conditions. L’organisme gestionnaire en est l’Agence centrale des organismes de sécurité sociale (ACOSS).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 41 -->
 
 <!-- tableau id=p041-t152 pages=41 -->
 - **Titre** : Le montant nécessaire pour compenser cette exonération est estimé pour 2020 par l’ACOSS à 12 887 903 € (v. ci-dessous) :
@@ -993,7 +960,6 @@ L’aide attribuée au titre de la 3e section bénéficie à des quotidiens qui
 Le montant total de crédits alloués en 2020 aux trois sections du fonds relatif aux quotidiens est inscrit en reconduction par rapport à 2019 soit 9,16 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p042-t114 pages=42 -->
 |  | Nombre de bénéficiaires 2018 | Aide versée en 2018 | Montant moyen de l’aide en 2018 |
@@ -1047,7 +1013,6 @@ Le total des crédits pour financer l’aide aux QFRPA est fixé à 1,40 M€ e
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 43 -->
 
 - Sous-action n° 2-3 : Aide au pluralisme de la presse périodique régionale et locale (1,47 M€)
 
@@ -1093,7 +1058,6 @@ Depuis 2006, 434 salariés de la presse quotidienne nationale (PQN) ont adhéré
 L’aide à la distribution de la presse a été réformée et divisée en deux sections par le décret n°  2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse et au fonds stratégique pour le développement de la presse.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La 1ère section, dotée de 27 M€ en 2020, correspond à l’aide à la distribution de la presse quotidienne nationale d’information politique et générale vendue au numéro en France. Presstalis est la seule société de messagerie qui distribue sur tout le territoire français les quotidiens nationaux d’information politique et générale, supportant à ce titre les contraintes logistiques et d’urgence spécifiquement attachées à cette activité.
 
@@ -1124,7 +1088,6 @@ Le fonds se compose de trois dispositifs d’intervention :
 - l’attribution de bourses pour les entreprises de presse émergente d’un montant pouvant atteindre 50 000 € dans le but de soutenir le lancement d’entreprises de presse, notamment en direction de jeunes entreprises de presse qui ne disposent pas encore d’un agrément accordé par la Commission paritaire des publications et agences de presse (CPPAP), afin de bénéficier d’un accompagnement financier et d’un suivi administratif leur offrant les moyens de faire face à leurs premières dépenses et de développer leur concept éditorial et leur plan d’affaires. Ce dispositif est également ouvert aux médias émergents disposant d’un numéro de CPPAP ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 45 -->
 
 - le lancement d’appels à projets pour des programmes d’incubation, dédiés aux médias émergents, visant à renforcer le dynamisme et l’attractivité de l’entrepreneuriat de presse. Ces programmes d’incubation sont très attentifs aux moyens d’hébergement, mais aussi de conseil et de formation aux entrepreneurs dans les médias, entendus au sens le plus large (titres de presse papier, sites de presse en ligne, mais aussi radios, télévisions, webradios, webtélés…) ;
 
@@ -1162,7 +1125,6 @@ En 2019, 232 demandes ont été instruites et 130 ont obtenu une subvention, soi
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les dossiers de candidature des structures aidées au titre du fonds de soutien aux médias d’information sociale et de proximité sont pré-instruits par les DRAC qui sont par ailleurs chargées de mettre en paiement les subventions précédemment validées lors d’une commission en administration centrale.
 
@@ -1190,7 +1152,6 @@ Depuis le 28 février 2007, l’aide publique aux radios locales associatives es
 - les subventions annuelles de fonctionnement, comportant deux aides : i) la subvention d’exploitation, dont l’attribution revêt un caractère automatique, est déterminée par application d’un barème fixé par arrêté conjoint des ministres chargés de la Culture et de l’Action et des Comptes publics ; ii) la subvention sélective à l’action radiophonique, introduite par le décret du 25 août 2006, est attribuée par le ministre de la Culture sur proposition d’une commission consultative. Conçue comme un outil incitatif, elle a pour objet de soutenir les services de radio ayant réalisé des actions particulières dans un certain nombre de domaines tels que l’emploi, l’intégration, la lutte contre les discriminations, la culture et l’éducation ; le barème de cette subvention est fixé par arrêté conjoint des ministres chargés de la Culture et de l’Action et des Comptes publics ; elle représente au plus 25 % du montant total des subventions de fonctionnement attribuées chaque année.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 47 -->
 
 <!-- tableau id=p047-t192 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1227,7 +1188,6 @@ L’origine des recettes des radios est très variable :
 - les recettes publicitaires jouent un rôle non négligeable pour une soixantaine de radios pour lesquelles elles dépassent 10 % de leur chiffre d’affaires ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - les autres ressources dont bénéficient les radios de catégorie A proviennent des aides à l’emploi versées pour le compte de l’État par l’Agence de Services et de Paiement (principal bailleur public après le FSER), des aides versées par le Commissariat général à l'égalité des territoires (CGET), des subventions des collectivités locales, du produit de certaines activités radiophoniques ou non radiophoniques, des cotisations et des dons. Ces autres ressources s’élèvent en moyenne à 59 000 € en 2018.
 
@@ -1259,7 +1219,6 @@ Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Int
 Le niveau de dotation prévu en 2020, en reconduction par rapport à 2019, permet d’assurer la couverture des coûts salariaux des journalistes français travaillant à Médi1.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 334 -->
 
 # Livre et industries culturelles
 
@@ -1278,7 +1237,6 @@ Le niveau de dotation prévu en 2020, en reconduction par rapport à 2019, perme
 <!-- /sommaire -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Livre et industries culturelles Programme n° 334 51 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1299,7 +1257,6 @@ Si la lecture publique est une compétence décentralisée, l’État accentue s
 L’État joue en outre un rôle moteur en matière d’expérimentation et d’innovation dans les pratiques de lecture. Cette politique passe soit par des opérations expérimentales sur les objectifs nationaux que constituent l’éducation artistique et culturelle ou l’éducation aux médias et à l’information, soit par un soutien aux associations qui développent des actions originales en direction de certains publics, en particulier les plus éloignés de la lecture (publics empêchés notamment). En la matière, la Bibliothèque publique d’information (Bpi), établissement public de référence, joue un rôle de laboratoire au service de toutes les bibliothèques, en expérimentant certaines pratiques pour élargir et diversifier les publics qui la fréquentent.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Livre et industries culturelles Programme n° 334 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 L’État s’attache parallèlement à la valorisation des collections patrimoniales dont les personnes publiques sont propriétaires, qu’elles soient conservées au sein de la Bibliothèque nationale de France (BnF) ou bien dans des bibliothèques relevant de collectivités territoriales. L’Etat soutient ainsi l’enrichissement, le signalement et la numérisation de ces collections, notamment au travers de la politique de coopération de la BnF dont Gallica et le catalogue collectif de France constituent les programmes les plus emblématiques. Il s’emploie aussi à préparer, au travers de l’adaptation du dépôt légal, la conservation de la production numérique, toute à la fois reflet de l’activité des industries culturelles et partie essentielle de notre patrimoine de demain.
 
@@ -1332,7 +1289,6 @@ Dans ce contexte, l’année 2020 sera principalement marquée, dans le domaine 
 - de façon transverse aux trois axes de la politique du livre (patrimoine, lecture publique, économie du livre), la mise en œuvre, à la suite du rapport de Pierre Lungheretti, de l’opération « 2020, année de la BD », dont la réalisation a été confiée au CNL et à la Cité internationale de la bande dessinée et de l’image (CIBDI).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Livre et industries culturelles Programme n° 334 53 -->
 
 Dans le secteur de la musique enregistrée, l’année 2020 sera marquée par le renforcement des moyens en faveur de la filière, à travers la création d’un nouvel établissement public à caractère industriel et commercial (EPIC), dénommé Centre national de la musique (CNM), qui sera doté de moyens budgétaires supplémentaires à hauteur de +8  M€ en 2020.
 
@@ -1361,7 +1317,6 @@ En outre, le ministère poursuit ses actions en faveur du développement de l’
 Enfin, dans le domaine de la lutte contre le piratage des œuvres culturelles en ligne, qui repose sur une approche en premier lieu pédagogique, une dotation budgétaire est prévue en faveur de la Haute autorité pour la diffusion des œuvres et la protection des droits sur Internet (HADOPI), créée par la loi n° 2009-669 du 12 juin 2009 favorisant la diffusion et la protection de la création sur Internet. La Haute autorité exerce ainsi depuis 2010 sa mission de protection des œuvres sur Internet et met en application la procédure de « réponse graduée » contre le piratage, et la poursuivra en 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Livre et industries culturelles Programme n° 334 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1378,7 +1333,6 @@ Enfin, dans le domaine de la lutte contre le piratage des œuvres culturelles en
 ### INDICATEUR Part de marché des librairies indépendantes
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 55 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1421,7 +1375,6 @@ Sources de données  :
 - 3e ligne : rapports annuels des bibliothèques municipales traités dans la base de données du service du livre et de la lecture du ministère de la culture.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1454,7 +1407,6 @@ Sources des données :
 - Système d’information de la BnF
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 57 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1490,7 +1442,6 @@ La diversité, la vitalité, l’exigence et la plus large diffusion possible de
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -1531,7 +1482,6 @@ Sources des données :
 La prévision 2019 comme la cible 2020 de l’indicateur prennent acte de la résilience du circuit des librairies indépendantes, mais aussi d’une probable légère baisse de leur part de marché en raison de la reprise en 2018 de la progression de la vente en ligne à un rythme plus soutenu que sur la période 2014-2017, notamment sur le marché des ventes de livres d’occasion. Les effets de cette concurrence accrue sont cependant tempérés par la régulation de l’économie du secteur et les effets bénéfiques de la politique de soutien à la librairie renforcée à partir de 2013. Le commerce de librairie pourra, par ailleurs, bénéficier de la politique plus générale de redynamisation des centres-villes initiée par le Gouvernement, notamment concernant les villes moyennes.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 61 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1558,7 +1508,6 @@ La prévision 2019 comme la cible 2020 de l’indicateur prennent acte de la ré
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1583,7 +1532,6 @@ La prévision 2019 comme la cible 2020 de l’indicateur prennent acte de la ré
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 63 -->
 
 <!-- tableau id=p063-t226 pages=63 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1605,7 +1553,6 @@ La prévision 2019 comme la cible 2020 de l’indicateur prennent acte de la ré
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -1637,10 +1584,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 65 -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1672,7 +1617,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 495 000 € en AE=CP sont transférés depuis le programme 131 « Création » au titre de la création du Centre national de la musique et de la dissolution conjointe du Centre national de la chanson, des variétés et du jazz (CNV).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 67 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -1714,7 +1658,6 @@ L’évaluation des engagements non couverts par des paiements au 31/12/2019, so
 Ce montant sera couvert en CP 2020 à hauteur de 13,9 M€, en CP 2021 à hauteur de 9,2 M€. Les CP 2020 demandés sur AE nouvelles s’établissent ainsi à 292,5 M€ (sur un montant total de CP de 306,4 M€).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p068-t154 pages=68 -->
 - **Titre** : L’estimation des CP pour 2021, 2022 sur AE nouvelles en 2020 ou antérieures à 2020 se décompose comme suit :
@@ -1727,7 +1670,6 @@ Ce montant sera couvert en CP 2020 à hauteur de 13,9 M€, en CP 2021 à haute
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 69 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1757,7 +1699,6 @@ En ce qui concerne la Bibliothèque nationale de France (35 millions de document
 - adopter une gestion exemplaire et responsable, tournée vers l’avenir : la réorganisation de la fonction ressources humaines, en cours, se concentre, d’une part, sur une gestion prévisionnelle des ressources humaines intégrant la dynamique des mutations professionnelles opérées depuis plus de dix ans et, d’autre part, sur la poursuite de l’accompagnement au changement des métiers et des compétences, tout en attachant un soin particulier à l’amélioration des conditions de travail.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Par ailleurs, la BnF a conclu depuis janvier 2013, via sa filiale BnF-Partenariats, des contrats avec des entreprises privées afin de mettre en œuvre des partenariats de numérisation susceptibles de bénéficier de financements dans le cadre du programme des investissements d’avenir.
 
@@ -1780,7 +1721,6 @@ En 2018, une mesure de périmètre a été opérée en lien avec la structuratio
 Parmi les dispositifs ainsi mis en œuvre, il convient de citer celui des «  contrats territoire-lecture » (CTL) qui constitue un outil de soutien majeur au développement de la lecture, en particulier dans les quartiers prioritaires. Avec la création complémentaire en 2018 des « contrats départementaux lecture-itinérance » pour soutenir les animations itinérantes mises en œuvre par les bibliothèques départementales au service des petites bibliothèques, ces contrats, portés au niveau déconcentré par les directions régionales des affaires culturelles (DRAC), se sont imposés comme un outil efficace pour ancrer le livre et la lecture dans les territoires et, parfois, mettre en exergue le rôle des bibliothèques dans l’aménagement culturel et économique du territoire.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 71 -->
 
 L’action spécifique en faveur de l’économie du livre vise, quant à elle, à promouvoir et à préserver la diversité de la création éditoriale. Elle s’attache, pour cela, à la défense des grands équilibres économiques du secteur et à l’amélioration de la situation de l’édition et de la distribution indépendantes.
 
@@ -1795,7 +1735,6 @@ Les interventions économiques directes en faveur du secteur du livre sont essen
 Jusqu’en 2018, le Cnl assurait ces missions en s’appuyant sur les ressources tirées de deux taxes affectées. Ce mode de financement, abandonné à partir de 2019, dans le cadre de la démarche gouvernementale de suppression des taxes à faible rendement, a été remplacé par l’attribution au Cnl d’une subvention pour charges de service public. A cette occasion, le Cnl se voit libéré de certaines charges qu’il avait été conduit à assumer dans une période récente par le ministère de la culture (financement de la numérisation patrimoniale de la BnF ou du Bureau international de l’édition française notamment). En tout état de cause, cet ajustement de périmètre est sans incidence sur le niveau du soutien apporté au secteur.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p072-t149 pages=72 -->
 - **Titre** : Les crédits de l’action « Livre et lecture » sont répartis en 4 sous-actions, comme suit :
@@ -1891,7 +1830,6 @@ public (catégorie 32)
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 73 -->
 
 ### Dépenses de fonctionnement courant (9,8 M€ € en AE et en CP)
 
@@ -1933,7 +1871,6 @@ Les crédits de fonctionnement et d’investissement du Cnl sont intégrés à l
 Ces crédits, intégrés à la sous-action 2 « Quadrilatère Richelieu », sont destinés au financement de la rénovation et de l’aménagement du site Richelieu de la Bibliothèque nationale de France (BnF).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La rénovation du site historique du quadrilatère Richelieu, dont les espaces sont partagés entre la Bibliothèque nationale de France (BnF), l’Institut national d’histoire de l’art (INHA) et l’École nationale des Chartes (ENC), permettra de renforcer le rayonnement de ce pôle scientifique et culturel en matière d’histoire de l’art.
 
@@ -1973,7 +1910,6 @@ Les crédits d’intervention restant inscrits au programme 334, prévus à haut
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 75 -->
 
 ### SOUS-ACTION 03 : DÉVELOPPEMENT DE LA LECTURE ET DES COLLECTIONS
 
@@ -2008,7 +1944,6 @@ Les crédits d’intervention délégués aux directions régionales des affaire
 De formes juridiques diverses (principalement des associations et des établissements publics de coopération culturelle), les structures régionales pour le livre sont co-financées par les régions et l’État. Elles ont pour principale mission la création d’un espace d’échanges et de coopération entre professionnels de toute la chaîne du livre. Elles constituent par ailleurs un centre de ressources pour ces professionnels, dans une période où les évolutions technologiques d’une part, législatives et réglementaires d’autre part, sont nombreuses et rapides. Elles jouent un rôle important de coordination régionale pour le signalement, la conservation et la valorisation du patrimoine écrit. En outre, elles informent le public sur les métiers du livre dans leurs différentes composantes. 3,3 M€ leur seront consacrés en 2020.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Dans le domaine patrimonial, ces crédits d’intervention déconcentrés subventionnent à hauteur de 0,2 M€ les acquisitions et l’enrichissement des collections, à travers les Fonds régionaux d’acquisition des bibliothèques (FRAB), en complément des financements apportés par les régions.
 
@@ -2045,7 +1980,6 @@ Ces crédits ont principalement vocation à :
 - soutenir l’organisation de manifestations littéraires de qualité à un niveau local, associant des acteurs de la filière (libraires et éditeurs), et qui contribuent à valoriser la création éditoriale et les auteurs en assurant la visibilité de la production des éditeurs, notamment des plus petits d’entre eux, pour lesquels ces salons constituent des lieux privilégiés pour la diffusion de leurs ouvrages.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 77 -->
 
 ### ACTION n° 02 7,8%
 
@@ -2073,7 +2007,6 @@ C’est pourquoi, dans cette période de reprise qui reste à consolider, la cr�
 En outre, le soutien à la diversité et au renouvellement des acteurs de ce secteur se traduit également au travers du dispositif du crédit d’impôt en faveur de la production phonographique, qui représente une dépense fiscale d’environ 9 M€ par an. Ce crédit d’impôt constitue en effet un vérotable instrument structurel d’incitation à la prise de risque et de promotion de la diversité musicale.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p078-t152 pages=78 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2109,7 +2042,6 @@ Enfin, d’autres organismes dédiés au développement, à la structuration et 
 La subvention versée par le ministère de la Culture à la HADOPI sur les crédits du programme 334 « Livre et industries culturelles » constitue la totalité du budget de la Haute autorité. Elle finance les missions d’appui au développement de l’offre légale et de protection des œuvres contre le téléchargement illégal que le législateur a confié à la Haute autorité (incluant le dispositif de réponse graduée par l’envoi de messages d’avertissement aux internautes, la mise en place de procédures de labellisation des offres légales et des moyens de sécurisation, l’observation des usages licites et illicites) ainsi que les frais de fonctionnement de cette autorité publique indépendante (masse salariale, dépenses courantes).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 79 -->
 
 En 2020, les moyens de la HADOPI connaissent une diminution de 0,35 M€ par rapport à la LFI 2019 mais correspondent au montant réellement exécuté en 2019, dans un contexte de réflexions en cours portant sur l’attribution de nouvelles missions à la HADOPI, et sur l’évolution des modalités de réponse graduée, dans un objectif de plus grande efficacité.
 
@@ -2134,7 +2066,6 @@ Le CNM sera ainsi chargé des missions suivantes, qui auront vocation à couvrir
 Au-delà des 7,5 M€ de mesures nouvelles destinés à asseoir sa création, le budget du CNM intègre les ressources du CNV transférées depuis le programme 131 (Création), soit 0,5 M€. A terme, les financements précédemment fléchés vers les structures qui intégreront son périmètre, comme indiqué ci-dessus dans la sous-action 01, pourront également compléter la dotation de l’établissement.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2181,7 +2112,6 @@ Au-delà des 7,5 M€ de mesures nouvelles destinés à asseoir sa création, le
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 81 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -2205,7 +2135,6 @@ Les emplois du CNM correspondent aux emplois du CNV transférés en 2020 depuis 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -2232,7 +2161,6 @@ Les principaux enjeux de l'année 2020 seront :
 - poursuivre les démarches de transformation aussi bien dans le domaine du numérique (développement du dépôt légal numérique pour les collections audiovisuelles et cinématographiques, mutualisé avec le CNC, dématérialisations de nouveaux services), qu’en matière de fonctionnement (évolution de l’organisation du service public, notamment) ainsi qu’un pilotage exigeant de ses dépenses.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 83 -->
 
 <!-- tableau id=p083-t150 pages=83 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2276,7 +2204,6 @@ La subvention pour charges de service public connaît une hausse de 2,456 M€ e
 Le plafond d’emplois de la BnF connaît une diminution de 13 ETPT entre 2019 et 2020 au titre de la contribution de l’établissement à l’effort de réduction de l’emploi public.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2020 -->
 
 ### BPI - BIBLIOTHÈQUE PUBLIQUE D'INFORMATION
 
@@ -2314,7 +2241,6 @@ Après une phase d’études complémentaires, l’année 2020 devrait être mar
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 85 -->
 
 La subvention pour charges de service public est stable par rapport à 2019 et s’établit à 6,888 M€. En 2019, l'écart de SCSP entre le tableau de financement et le compte de résultat est lié à la réserve de précaution.
 
@@ -2374,7 +2300,6 @@ Le CNM se voit confier les missions suivantes relatives au soutien public du sec
 - participer au développement de l’éducation artistique et culturelle dans son champ de compétence.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2020 -->
 
 Gouvernance et pilotage stratégique
 
@@ -2420,7 +2345,6 @@ En PLF 2020, la subvention pour charges de service public versée par le program
 Le plafond des emplois rémunérés par l’établissement s’élève à 111 ETPT, incluant un transfert de 35 ETPT en provenance du programme 131 au titre du plafond d’emploi de l’actuel CNV, ainsi qu’un relèvement technique de 76 ETPT au titre des autres structures ayant vocation à rejoindre le CNM sur la base du volontariat.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 87 -->
 
 ### CNL - CENTRE NATIONAL DU LIVRE
 
@@ -2456,7 +2380,6 @@ Le ministre de la Culture a annoncé, en janvier 2019, le lancement d’une nouv
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2020 -->
 
 Le montant total de la subvention pour charges de service public et de la dotation en fonds propres est de 24,718  M€. Ce montant reste stable par rapport à 2019.
 
@@ -2498,7 +2421,6 @@ Pour remplir sa mission culturelle et économique, le CNC attribue des aides don
 Sa gouvernance répond directement au dualisme de son statut, décidé par le législateur : en effet, le CNC est à la fois l’administration centrale de l’Etat en charge de la politique du cinéma, et un établissement public placé sous la tutelle des ministres chargés de la culture[1] et du budget[2]. Son Président exerce donc à la fois les fonctions d’une d’un directeur d’administration centrale, placé à ce titre sous l’autorité directe du ministre, et de Président de l’établissement.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 89 -->
 
 Le président du CNC, nommé par décret du président de la République, dirige l’établissement et préside son conseil d’administration. Le nouveau président du Centre a été nommé le 24 juillet 2019 par décret en Conseil des ministres pour un mandat de trois ans renouvelable. Sa lettre de mission est en cours de préparation.
 
@@ -2523,7 +2445,6 @@ En 2020, le CNC mettra en œuvre les préconisations du rapport sur le financeme
 [^2]: [2] Article 174 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique et arrêté du 1 er juillet 2013 fixant la liste des personnes morales de droit public relevant des administrations publiques mentionnées au 4° de l'article 1er du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2020 -->
 
 <!-- tableau id=p090-t150 pages=90 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2568,7 +2489,6 @@ En 2020, le CNC mettra en œuvre les préconisations du rapport sur le financeme
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 91 -->
 
 ### CINÉMATHÈQUE FRANÇAISE
 

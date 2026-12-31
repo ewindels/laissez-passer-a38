@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -168,7 +167,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## TRANSFORMATION ET FONCTION PUBLIQUES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transformation et fonction publiques Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -195,7 +193,6 @@ Enfin, sont rattachés au programme les opérateurs que sont les écoles intermi
 Le programme 348 « Rénovation des cités administratives » a vocation, dans le cadre des objectifs de la politique immobilière de l'État et du grand plan d'investissement (GPI), à financer le plan de rénovation des cités administratives, notamment pour permettre aux administrations de disposer d'un parc immobilier mieux adapté à leurs missions, optimisé et moins coûteux, répondant aux objectifs de service public aux usagers dans les territoires et présentant une meilleure performance énergétique. Ce programme, non pérenne, a été créé en 2018 et doté d’un milliards d’euros. Il est piloté par la direction de l’immobilier de l’État (DIE).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Transformation et fonction publiques Mission 9 -->
 
 ### 3/ Le programme 349 devenu « Transformation publique »
 
@@ -220,7 +217,6 @@ Le ministère de la transformation et de la fonction publiques, à travers les 6
 L’ensemble des travaux lancés par le Gouvernement doit permettre de placer la DGAFP, en qualité de DRH de l’État, en capacité de piloter des politiques de ressources humaines profondément rénovées. La DGAFP conduira ainsi en 2022 la modernisation du statut des fonctionnaires pour permettre aux agents et aux administrations d’exercer pleinement leurs missions à travers six chantiers prioritaires :  la réforme de la haute fonction publique, les conférences de perspectives salariales, l’amélioration de l’attractivité territoriale de la fonction publique, le développement de l’apprentissage au sein de la fonction publique, le pilotage des élections professionnelles de décembre 2022 dans un cadre rénové des instances de dialogue social dans la fonction publique et enfin, la poursuite de la négociation sur la protection sociale complémentaire, engagée en 2021.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transformation et fonction publiques Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 La DIE poursuivra les projets de rénovation immobilière initiés. 38 projets ont été validés par cette direction en phase programme et ont fait l’objet de mise à disposition des AE et CP correspondants. Le dispositif de sélection des cités et des travaux a conduit à hiérarchiser les objectifs majeurs du programme 348. De manière globale, il a été décidé de maintenir les objectifs de travaux, prioritairement de performance énergétique, au sein de l'enveloppe dédiée et fermée et, en contrepartie, de prolonger dans certains cas les délais de livraison, initialement prévus en 2022.
 
@@ -229,7 +225,6 @@ A partir du 1er janvier 2022, les crédits hors masse salariale de la DITP bascu
 Le programme 352 poursuivra la dynamique initiée depuis 2019 en faveur de l'innovation et de la transformation numériques. Le Gouvernement, lors du comité interministériel de transformation publique du 21 juillet 2021, a réaffirmé l’objectif d’accélérer la transformation numérique de l'État. Le fonds pour l’accélération des starts-up d’État permettra  de poursuivre la dynamique de transformation numérique du service public  initiée par la direction interministérielle du numérique. En 2022, les objectifs du programme se déclineront ainsi autour de deux axes : favoriser l'émergence de produits numériques utiles aux usagers et aux agents ; développer des méthodes de recrutement innovantes pour résoudre les défis publics.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Transformation et fonction publiques Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -271,7 +266,6 @@ Le programme 352 poursuivra la dynamique initiée depuis 2019 en faveur de l'inn
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transformation et fonction publiques Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -287,7 +281,6 @@ Le programme 352 poursuivra la dynamique initiée depuis 2019 en faveur de l'inn
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Transformation et fonction publiques Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -318,7 +311,6 @@ Le programme 352 poursuivra la dynamique initiée depuis 2019 en faveur de l'inn
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transformation et fonction publiques Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p014-t114 pages=14 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -347,7 +339,6 @@ Le programme 352 poursuivra la dynamique initiée depuis 2019 en faveur de l'inn
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Transformation et fonction publiques Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -384,7 +375,6 @@ Le programme 352 poursuivra la dynamique initiée depuis 2019 en faveur de l'inn
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Transformation et fonction publiques Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p016-t114 pages=16 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -429,7 +419,6 @@ Le programme 352 poursuivra la dynamique initiée depuis 2019 en faveur de l'inn
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -456,7 +445,6 @@ Pour ce faire, la direction de l’immobilier de l’État (DIE) a mis à dispos
 Au plan opérationnel, la mise en œuvre du projet de chaque cité sélectionnée relève de la responsabilité du préfet de département, maître d’ouvrage en sa qualité de syndic de la cité. Un comité de pilotage rassemblant sous son autorité l’ensemble des services concernés et une équipe projet sont mis en place pour chaque cité. La DIE, en tant que responsable du programme, assure le pilotage et le suivi de la bonne mise en œuvre des projets et le maintien des performances prévues. Elle assure, tout au long de la mise en œuvre des étapes des projets, un accompagnement et un suivi de leur bonne réalisation. La DIE participe à l'ensemble des comités de pilotage des cités pour assister les préfets dans leurs arbitrages nécessaires afin de respecter les enveloppes allouées et atteindre les gains énergétiques estimés.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION STRATÉGIQUE Programme n° 348 occupants 19 -->
 
 L’année 2018 a permis de compléter la connaissance technique du parc immobilier des 54 cités administratives dans lesquelles des audits techniques et énergétiques ont été lancés, afin de permettre d’identifier les sites nécessitant des interventions lourdes ainsi que la nature de ces travaux (restructuration immobilière, gros entretien renouvellement, construction ou reconstruction éventuellement sur un nouveau site avec acquisitions foncières).
 
@@ -497,7 +485,6 @@ Dans le cadre de l’enveloppe fermée de 1 Md€, la DIE a anticipé dès le d�
 ### ---
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Les projets retenus sont variés, avec dans tous les cas, une forte dimension d'amélioration de la performance énergétique. Figurent donc des cités relevant de grandes villes (Lille, Nantes, Rouen…) mais également de villes moyennes (Charleville-Mézières, Guéret, Albi…). Pour la très grande majorité des projets, il s’agit de rénovation énergétique, de mise à niveau et de restructuration immobilière, comprenant les opérations nécessaires de désamiantage le cas échéant, afin de garantir la pérennité des ouvrages. Dans certains cas, le choix a été fait, parmi plusieurs scénarios, de choisir celui d’une construction neuve innovante tant sur le plan énergétique qu’immobilier, sur un nouveau site, la cité actuelle ne pouvant pas faire l’objet d’une rénovation optimisée.
 
@@ -516,7 +503,6 @@ Cette variété et cette recherche d’innovation sont le fruit des études appr
 ### INDICATEUR 2.1 Efficience énergétique - Coût du kwhep économisé
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -557,7 +543,6 @@ Les économies d’énergie prévues dans les projets sont de deux types :
 2) des gains issus de la suppression de factures énergétiques, au titre de la libération de biens locatifs et domaniaux, actuellement occupés par des services emménageant, à l’issue des travaux, dans les cités lauréates, cités dont l’occupation est ainsi optimisée.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La prévision d'économie d'énergie attendue a été revu à la baisse en raison de l’abandon du projet de Melun dont le budget n’a pas été réalloué à un autre projet afin de faire face à la hausse probable des prix et révisions dus à la crise sanitaire.
 
@@ -602,7 +587,6 @@ La prévision d'optimisation de la surface occupée est légèrement amélioré,
 Par ailleurs la cible 2023 est modifiée, en effet, les indicateurs du P348 reposent sur des prévisions qui correspondent aux résultats attendus du programme une fois l'ensemble des opérations réalisées. Aussi, les résultats attendus du programme tels que transcrits par les indicateurs évoluent au fur et à mesure que la DIE affine ses prévisions.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 23 -->
 
 ### OBJECTIF
 
@@ -641,7 +625,6 @@ La prévision d'efficience énergétique, comme la prévision d'économie d'éne
 Par ailleurs la cible 2023 est modifiée, en effet, les indicateurs du P348 reposent sur des prévisions qui correspondent aux résultats attendus du programme une fois l'ensemble des opérations réalisées. Aussi, les résultats attendus du programme tels que transcrits par les indicateurs évoluent au fur et à mesure que la DIE affine ses prévisions.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -670,7 +653,6 @@ Par ailleurs la cible 2023 est modifiée, en effet, les indicateurs du P348 repo
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 348 occupants 25 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -697,7 +679,6 @@ Par ailleurs la cible 2023 est modifiée, en effet, les indicateurs du P348 repo
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p026-t226 pages=26 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -710,7 +691,6 @@ Par ailleurs la cible 2023 est modifiée, en effet, les indicateurs du P348 repo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -732,7 +712,6 @@ Le programme 348 a été doté, en LFI 2018 de 20 M€ en autorisations d’enga
 Les 266 430 438€ à ouvrir en crédits de paiement en 2022 couvrent des engagements 2022 pour 37 407 293 €. Pour le reste, les crédits de paiement permettent de couvrir des restes à payer antérieurs au 31/12/2021. L'année 2021 est caractérisée par l'engagement de la majeure partie des marchés de travaux des cités administratives retenues. Les paiements pour ces marchés de travaux seront donc réalisés notamment en 2022. Cette programmation est établie sur la base des échanges réalisés avec les préfets et les porteurs de projets.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -759,7 +738,6 @@ Les 266 430 438€ à ouvrir en crédits de paiement en 2022 couvrent des engage
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 29 -->
 
 Le montant des restes à payer au 31/12/2021 a été évalué par l'agrégation des échéanciers des projets retenus pour le financement sur le programme 348.
 
@@ -772,7 +750,6 @@ Les CP demandés sur les exercices 2022, 2023 et 2024 sont d'un montant supérie
 - pour les marchés suivis en loi MOP, le séquençage prévu des notifications au fur et à mesure que les tranches de travaux seront livrés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -817,7 +794,6 @@ Les prestations intellectuelles pour 2022 concernent en particulier les cités d
 L’action 12 identifie les dépenses de gros entretien et de réhabilitation portant sur des travaux lourds à la charge du propriétaire, qui seront mises en œuvre pour la restructuration des cités administratives de l’État (travaux d’isolation par l’intérieur ou l’extérieur, changement menuiseries, réfection de toiture et étanchéité, ventilation double flux, pompes à chaleur, installation de panneaux photo-voltaïques, désamiantage…). L'action 12 comprend l'ensemble des travaux à l'exclusion des acquisitions et des constructions neuves.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 31 -->
 
 Les montants ont été déterminés à l’aide des échéanciers établis par les préfets et porteurs de projets. Il n'y a pas d'AE en LFI 2022, les travaux sont inclus dans les montants affectés sur tranche fonctionnelle ouverte à l'issue de la validation du programme de travaux.
 
@@ -869,7 +845,6 @@ En CP, le montant a été déterminé à l’aide des échéanciers établis par
 ### MINISTRE CONCERNÉE : AMÉLIE DE MONTCHALIN, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Transformation publique Programme n° 349 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -904,7 +879,6 @@ Le baromètre des résultats de l’action publique présenté pour la première
 En cohérence avec un programme de transformation publique qui place les citoyens et les usagers au cœur de l’action publique, la DITP est en charge de coordonner les services publics en contact avec les usagers afin qu’ils convergent non seulement vers des standards élevés de qualité de service mais aussi vers des principes d’engagement communs, notamment ceux portés par la loi ESSOC et la transparence sur les résultats.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Transformation publique Programme n° 349 35 -->
 
 Le programme Services Publics +, lancé par la ministre de la Transformation et de la Fonction publiques le 28 janvier 2021 formalise les engagements de service public commun à l’ensemble des administrations publiques. Il s’appuie sur une plateforme adossée à service-public.fr qui permet d’afficher les résultats des services publics à la maille de chaque point de contact avec les usagers, et permet à ces derniers de partager leur expérience. Services Publics + est ainsi un programme d’excellence opérationnelle en même temps qu’un programme de transformation interne qui fait des usagers et des agents les acteurs de l’amélioration continue des services publics.
 
@@ -941,7 +915,6 @@ La DITP apporte son soutien aux administrations publiques pour conduire leur tra
 En 2022, la DITP disposera de 15,9 M€ destinés au financement de ces missions.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Transformation publique Programme n° 349 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### Le Fonds pour la transformation de l’action publique
 
@@ -956,7 +929,6 @@ L’année 2018 a été marquée par la mise en place du fonds. La loi de fina
 La loi de finances pour 2019 a poursuivi la dynamique de transformation en ouvrant une nouvelle enveloppe de 245 M€ en AE. 32 lauréats ont été sélectionnés à l’issue des deux sessions de l’année (16 pour chacune). Une partie de ces projets fait appel aux technologies innovantes d'intelligence artificielle et de big data pour garantir une meilleure fiabilité des bases de la fiscalité directe locale, pour améliorer la sécurité de la navigation maritime, pour faciliter l’actualisation des cartes marines, pour le traitement des événements déclarés par les exploitants nucléaires français, etc. Les opérateurs sont représentés parmi les lauréats à l’image du soutien apporté à la modernisation du centre d'étude et d'expertise pour les risques, l'environnement, la mobilité et l'aménagement (CEREMA). Des améliorations concrètes seront permises pour les agents avec, par exemple, la création d'une interface utilisable en mobilité permettant d'accéder lors des contrôles en entreprise aux données pertinentes pour les agents de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF). L’appui au déploiement de la télémédecine (notamment en milieu pénitentiaire ou à destination des agents des préfectures, de la police et de la gendarmerie) ainsi que l’accompagnement des usagers et de certains publics éloignés de l’emploi font également partie des thématiques qui se distinguent en 2019. Parallèlement, il a été décidé de déconcentrer une partie de l'enveloppe du fonds aux préfets de région afin d'accompagner leurs projets de transformation dans le cadre de la réforme de l'organisation territoriale de l'État. Une première enveloppe de 6 M€ a ainsi été mise à disposition des préfets de régions fin juillet 2019. Cette enveloppe a été complétée en 2020 avec la déconcentration de 28 M€ supplémentaires aux préfets de région, conformément à la circulaire du 12 juin 2019 relative à la mise en oeuvre de la réforme de l'organisation territoriale de l'État. Au total, les financements attribués par le FTAP en 2019 ont atteint un peu moins de 170 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Transformation publique Programme n° 349 37 -->
 
 Pour l’année 2020, une nouvelle enveloppe de 200 M€ en AE a été ouverte. La première session a conduit à la sélection de 16 nouveaux lauréats en juin 2020. Ces lauréats ont bénéficié d’un financement important de 140 M€ en raison de la présence de projets d’envergure répondant directement à des priorités du Gouvernement comme la mise en place d’une identité numérique sécurisée pour faciliter les démarches administratives dématérialisées et la refonte des systèmes d’information de la politique agricole commune. Les opérateurs de l’État représentent un tiers des lauréats. A l'automne 2020, 19 nouveaux lauréats ont été sélectionnés. Le montant total accordé  au titre de la seconde session 2020 s’établit à 112 M€. Parmi les projets retenus plus d'un tiers concerne une politique publique liée à l'environnement et à la transition écologique. Les reports des crédits de 2019 ont permis d'abonder les ressources disponibles pour couvrir les montants attribués aux projets lauréats en 2020.
 
@@ -977,7 +949,6 @@ Ue  nouvelle enveloppe de 80 M€ en AE sera ouverte en 2022 et réabondera l'e
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Transformation publique Programme n° 349 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1021,7 +992,6 @@ Sources des données : direction interministérielle de la transformation publiq
 Mode de calcul : nombre de lauréats pour lesquels le contrat est signé dans les 6 mois qui suivent la date de leur sélection par le comité de pilotage du FTAP / nombre de lauréats désignés par le comité de pilotage du FTAP (l’année de réunion du comité de pilotage détermine l’année de rattachement des lauréats et donc des résultats)
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Transformation publique Programme n° 349 39 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1065,7 +1035,6 @@ Mode de calcul : nombre de projets ayant un impact direct sur la qualité de tra
 L'évaluation de l'impact direct se fait sur la base du lien entre le projet et l’amélioration des conditions de travail des agents. Il est précisé que certains projets ont un impact sur les usagers et sur les agents. Ils sont alors comptabilisés pour les deux sous-indicateurs.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Transformation publique Programme n° 349 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1099,7 +1068,6 @@ Cette méthode de calcul du rendement permet d'évaluer l'atteinte de la cible d
 Les cibles affichées s'appuient sur les prévisions de dépenses budgétaires et de réalisations des jalons remontées par les porteurs de projets courant 2021.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transformation publique Programme n° 349 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1126,7 +1094,6 @@ Les cibles affichées s'appuient sur les prévisions de dépenses budgétaires e
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Transformation publique Programme n° 349 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1149,7 +1116,6 @@ Les cibles affichées s'appuient sur les prévisions de dépenses budgétaires e
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transformation publique Programme n° 349 43 -->
 
 <!-- tableau id=p043-t226 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1169,7 +1135,6 @@ Les cibles affichées s'appuient sur les prévisions de dépenses budgétaires e
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Transformation publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1210,7 +1175,6 @@ Les cibles affichées s'appuient sur les prévisions de dépenses budgétaires e
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Transformation publique Programme n° 349 45 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1248,7 +1212,6 @@ Totaux 181 143 689 91 969 574 53 075 924 13 860 000
 A partir du 1er janvier 2022, les crédits de la DITP basculent du programme 218 vers le programme 349. Les restes à payer de la DITP ont été intégrés à cet échéancier pluriannuel.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Transformation publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1280,7 +1243,6 @@ Les projets éligibles sont ensuite sélectionnés sur la base des cinq critère
 \1. L’ambition en matière d’amélioration de la qualité de service aux usagers et des conditions de travail des agents
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Transformation publique Programme n° 349 47 -->
 
 \2. Le caractère stratégique et novateur du projet proposé, en cohérence avec l’action du Gouvernement en matière de transformation publique (cohérence avec les priorités stratégiques ministérielles ou interministérielles, notamment déclinées dans les réformes prioritaires (OVQ), dans les feuilles de route ministérielles, dans les décisions du comité interministériel de la transformation publique (CITP) ainsi que dans les plans de transformation) ;
 
@@ -1309,7 +1271,6 @@ Une partie de l'enveloppe du FTAP a été déléguée aux préfets de régions p
 L'enveloppe initiale devrait être totalement attribuée à fin 2021. Le projet de loi de finances pour 2022 prévoit l'ouverture de 80 M€ d'autorisations d'engagement afin de poursuivre la dynamique initiée depuis 2018. La moitié de cette nouvelle mesure sera destinée aux projets de transformation portés par des administrations déconcentrées de l'État. En parallèle, le projet de loi prévoit l'ouverture de 168,7 M€ de crédits de paiement (CP) pour couvrir les besoins de décaissement des projets lauréats des appels à projets de 2018 à 2020 ainsi que ceux des projets qui auront été sélectionnés en 2021 et début 2022.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Transformation publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p048-t151 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1358,7 +1319,6 @@ La DITP participe notamment :
 - l’accompagnement de la transformation des administrations centrales dans leur organisation et leur fonctionnement suite à la circulaire du Premier ministre du 5 juin 2019 afin de renforcer leur efficacité et de simplifier le paysage administratif ;l’accompagnement des managers publics pour réussir les réformes et les former aux nouveaux défis managériaux ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Transformation publique Programme n° 349 49 -->
 
 - au déploiement du programme Services Publics + défini par le CITP et qui constitue l’une des réformes prioritaires placée sous le responsabilité de la ministre de la Transformation et de la Fonction publiques, comprenant la conception, le développement et la maintenance d’une plateforme adossée au site service-public.fr ;
 
@@ -1391,7 +1351,6 @@ En 2022, la DITP poursuivra la mise en œuvre de deux projets à forte valeur in
 Pour 2021, les crédits de fonctionnement demandés sont répartis comme suit : 11,9 M€ en AE et en CP seront consacrés à l’accompagnement, la conduite et au suivi de l’exécution des projets de transformation publique portés par la DITP, notamment ceux décidés lors des CITP (transformation des directions d’administration centrales, du réseau territorial de l’État, lancement des principaux chantiers de transformation de chaque ministère, ainsi que ceux portés en propre par la DITP). 0,6 M€ seront spécifiquement dédiés au déploiement et à la conduite du changement pour les nouveaux outils Services Publics + et PILOTE (pilotage des politiques prioritaires par la donnée).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Transformation publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -1414,7 +1373,6 @@ En 2022, la DITP continuera d’assurer le paiement de la cotisation annuelle de
 ### MINISTRE CONCERNÉE : AMÉLIE DE MONTCHALIN, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Innovation et transformation numériques Programme n° 352 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1451,7 +1409,6 @@ Le programme 352 concourt à la réalisation de deux objectifs principaux :
 Le programme permet de financer l'émergence et le développement de produits et services numériques innovants pour résoudre des problèmes de politiques publiques. La création de ces services publics repose sur des outils performants et des méthodes de travail agiles et ouvertes. À ce titre, le programme 352 a permis de renforcer l’accompagnement technique et méthodologique aux administrations, en soutenant notamment le développement d’incubateurs ministériels, pour les aider à déployer des services innovants qui répondent le mieux aux besoins des usagers et des agents publics.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Innovation et transformation numériques PRÉSENTATION STRATÉGIQUE Programme n° 352 53 -->
 
 ### 2 - Développer des méthodes de recrutement innovantes pour résoudre les défis publics
 
@@ -1484,7 +1441,6 @@ Pour mener à bien la transformation numérique de l'État, la DINUM s'emploie �
 ### INDICATEUR 2.3 Nombre d'intrapreneurs formés à la méthode Startup d'État
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Innovation et transformation numériques Programme n° 352 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1533,7 +1489,6 @@ Un sous-indicateur permettant  de mesurer la part des femmes dans les intrapren
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Innovation et transformation numériques Programme n° 352 55 -->
 
 Précisions méthodologiques
 
@@ -1574,7 +1529,6 @@ Dans l’approche startup d’État, lorsqu’une phase d’investigation confir
 Un des objectifs du programme beta.gouv.fr est de permettre le lancement de services numériques publics qui résolvent les problèmes des citoyens, entreprises ou agents publics. Les investigations récemment terminées avant l’été 2021 ou prévues pour le deuxième semestre permettent d’estimer qu’en 2021, environ 49 startups d’État seront lancées.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Innovation et transformation numériques Programme n° 352 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 En dépit de la forte croissance des investigations, la cible 2022 du nombre de lancements de startups d’État est stable pour deux raisons :
 
@@ -1631,7 +1585,6 @@ Source des données :  tableau de suivi de l’incubateur des services numériqu
 Mode de calcul :  des millions de personnes ou 90% des usagers potentiels utilisent directement ou bénéficient d'un impact positif du produit.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Innovation et transformation numériques Programme n° 352 57 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1675,7 +1628,6 @@ La prévision 2021 a été actualisée : 39 entrepreneurs d’intérêt génér
 Pour cette cinquième promotion, le programme des entrepreneurs d’intérêt général a confirmé son attractivité, avec 471 candidatures reçues, permettant de soutenir un nombre en légère diminution de projets numériques dans les administrations : 15 projets seront ainsi soutenus contre 17 en 2020 et 15 en 2019.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Innovation et transformation numériques Programme n° 352 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Concernant la part des femmes dans les recrutements, la bonne évolution des chiffres du programme des entrepreneurs d’intérêt général est le résultat d’une politique volontariste pour attirer un maximum d’entrepreneures  : mobilisation de réseaux dédiés à la promotion de la diversité hommes-femmes (Ladies4Code, Women in Data Science, Women who Code, Data Women, R Ladies…), discours inclusif lors des évènements de présentation du programme, mise en avant d’entrepreneures lors des actions de communication.
 
@@ -1709,7 +1661,6 @@ Compte tenu des contraintes de financement, les cibles prudentes pour 2022 et 20
 En 2021, seulement 30% des entrepreneurs d’intérêt général pérennisés ont été des femmes. Compte-tenu de l’objectif du programme EIG d’atteinte la parité dans les recrutements, il paraît tout à fait réaliste d’afficher une même cible pour la pérennisation des profils féminins.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Innovation et transformation numériques Programme n° 352 59 -->
 
 ### INDICATEUR 2.3 – Nombre d'intrapreneurs formés à la méthode Startup d'État
 
@@ -1739,7 +1690,6 @@ A l’été 2021, nous constatons une part quasi égale des femmes et des hommes
 La cible 2022 maintient cet objectif d’égalité dans le recrutement des intrapreneurs.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Innovation et transformation numériques Programme n° 352 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1766,7 +1716,6 @@ La cible 2022 maintient cet objectif d’égalité dans le recrutement des intra
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Innovation et transformation numériques Programme n° 352 61 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1791,7 +1740,6 @@ La cible 2022 maintient cet objectif d’égalité dans le recrutement des intra
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Innovation et transformation numériques Programme n° 352 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p062-t226 pages=62 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1806,7 +1754,6 @@ La cible 2022 maintient cet objectif d’égalité dans le recrutement des intra
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Innovation et transformation numériques Programme n° 352 63 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1823,7 +1770,6 @@ La cible 2022 maintient cet objectif d’égalité dans le recrutement des intra
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Innovation et transformation numériques Programme n° 352 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1850,7 +1796,6 @@ La cible 2022 maintient cet objectif d’égalité dans le recrutement des intra
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Innovation et transformation numériques Programme n° 352 65 -->
 
 Les restes à payer constatés au 31 décembre 2020 s’élevaient à 5,6 M€, dont 3,1 M€ hors fonds de concours. La DINUM prévoit de les solder intégralement en 2021.
 
@@ -1859,7 +1804,6 @@ Au 31 décembre 2021, les restes à payer prévisionnels sont estimés à 3  M�
 Dans l’échéancier récapitulatif des CP ci-dessus, le montant de CP programmés en  2022 permet de couvrir plus de 82 % des engagements de 2022. Ces engagements devraient par la suite être soldés en totalité en 2023.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Innovation et transformation numériques Programme n° 352 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1901,7 +1845,6 @@ En 2022, les crédits seront dédiés à trois principaux postes de dépenses :
 - accompagnement à l'accélération des startups d'État par la mobilisation de coachs à profils d'entrepreneurs du numérique, spécialisés dans la croissance de produits numérique, via un appel interne tous les six mois (« programme Gamma ») ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Innovation et transformation numériques Programme n° 352 67 -->
 
 - cofinancement de l'accélération des startups d'État via les appels à projets trimestriels FAST (Fonds d'accélération des Startups d'État) ;
 
@@ -1941,7 +1884,6 @@ Au titre de ces coopérations, le montant des rattachements attendu en 2022 s’
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Innovation et transformation numériques Programme n° 352 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les crédits de titre 2 de cette action concernent le soutien au recrutement de profils rares dédiés à l'innovation numérique, notamment, les entrepreneurs d'intérêt général (EIG), les designers d'intérêt général (DIG),  la brigade d'intervention du numérique et le commando UX, chargés de diffuser la culture d’innovation numérique au sein de l’État.
 
@@ -1978,7 +1920,6 @@ Les crédits de fonctionnement (0,3 M€) correspondent aux dépenses d'accompag
 ### MINISTRE CONCERNÉE : AMÉLIE DE MONTCHALIN, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Fonction publique Programme n° 148 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2007,7 +1948,6 @@ La DGAFP est à la fois garante de la cohérence statutaire et de l’animation 
 L’action de la DGAFP couvre donc l’ensemble de la politique conduite en matière des ressources humaines au sein de la fonction publique. Les crédits du programme 148 ne rendent compte que partiellement de cette mission.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Fonction publique Programme n° 148 71 -->
 
 Les moyens financiers alloués à cette mission portent sur les trois actions interministérielles suivantes :
 
@@ -2032,7 +1972,6 @@ La DGAFP conduira en 2022 la modernisation du statut des fonctionnaires pour per
 - L’attractivité territoriale de la fonction publique cherche à renforcer la présence d’agents publics sur l’ensemble du territoire au plus près des administrés dans les territoires les moins attractifs et développer la mobilité au sein des territoires en ouvrant les emplois à de nouveaux publics. Les leviers mobilisables de l’attractivité consistent à élargir l’accompagnement des agents (prise en compte des conjoints, accès aux logements et télétravail) et faire des territoires peu attractifs des accélérateurs de mobilités (établir des priorités d’affectation). Ces actions pourront se traduire par la structuration de partenariats avec les acteurs des trois versants et en dehors de la fonction publique et par la construction de parcours de mobilité.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Fonction publique Programme n° 148 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 - Le développement de l’apprentissage au sein de la fonction publique doit permettre aux jeunes, éprouvés par la crise sanitaire, de reprendre confiance dans leur avenir professionnel. L’État, en tant qu’employeur, se doit de se montrer exemplaire afin d’offrir de nouvelles perspectives de recrutement aux apprentis. Pour ce faire, l’État s’engage à améliorer la transparence de publication des offres d’apprentissage, de simplifier et moderniser les démarches en dématérialisant les procédures de passation des contrats d’apprentissage.
 
@@ -2068,7 +2007,6 @@ L’ensemble des travaux lancés par le Gouvernement doit donc permettre de plac
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 73 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2097,7 +2035,6 @@ L’absorption du « Fonds d’Accompagnement interministériel RH » (FAIRH) pa
 - l’objectif 7 : "Accompagnement des agents publics" qui comprend un indicateur : "S'assurer de l'efficience des projets co-financés". Cet objectif vise à mesurer le nombre d'agents bénéficiaires du fonds.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -2136,7 +2073,6 @@ Cet objectif porte sur l’action du ministère en matière de formation des fon
 La dimension « recrutement» inclut depuis 2009 les classes préparatoires intégrées (CPI). A compter de la rentrée 2021, le modèle des CPI disparaît pour donner naissance à un nouveau standard, celui des Classes Prépas Talents (CPT), mises en place pour promouvoir de façon renforcée l’égalité des chances. Les Prépas Talents sont destinées aux étudiants les plus méritants de l’enseignement supérieur pour préparer les concours externes, voire les 3e concours, de catégorie A ou B donnant accès à certaines écoles de service public. Près de 1 700 places sont offertes en 2021, à raison de deux Prépas Talents au moins par région.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 75 -->
 
 Ces classes préparatoires sont présentes sur tout le territoire, intégrées soit à des écoles de service public, soit à des universités dont des instituts de préparation à l’administration générale (IPAG) ou à des instituts d’études politiques dont des centres de préparation à l’administration générale (CPAG). Elles s’appuient aussi sur le réseau existant des classes préparatoires intégrées des écoles de service public.
 
@@ -2184,7 +2120,6 @@ Le coût de prise en charge employeur des élèves intègre, à partir de 2021, 
 Les prévisions pour 2022 et 2023 sont établies à partir des prévisions établies dans le contrat d’objectifs et de moyens validé en avril 2021. Elles tiennent compte des impacts de la crise sanitaire dont notamment ceux liés aux enseignements à distance (coûts des plateformes) ainsi que ceux liés aux aménagements des épreuves des concours et de classement et à la mise en œuvre de mesures prophylactiques. Elle tient également compte de la création de 6 places « égalité des chances » à compter de la promotion 2022-2023.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Pour les IRA :
 
@@ -2215,7 +2150,6 @@ Les prestations d’action sociale interministérielle contribuent en particulie
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 77 -->
 
 Précisions méthodologiques
 
@@ -2250,7 +2184,6 @@ La loi n° 2019-828 du 6 août 2019 de transformation de l’action publique pr�
 - Prévenir et traiter les discriminations, les actes de violence, de harcèlement moral ou sexuel ainsi que les agissements sexistes.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Dans la fonction publique d’État, cette obligation s’applique distinctivement à tous les ministères et leurs établissements publics. Les plans d’action devaient être élaborés par les administrations au plus tard au 31 décembre 2020 et transmis avant le 1er mars 2021 au ministre chargé de la fonction publique pour les départements ministériels et avant le 31 décembre 2021 au ministre de tutelle pour les établissements publics administratifs (EPA).
 
@@ -2293,7 +2226,6 @@ Afin de répondre à ces différents enjeux, le ministère de la transformation 
 - Le site Place de l’emploi public : plateforme de publication des offres d’emploi pour les 3 versants de la fonction publique et qui permet également aux candidats de postuler en ligne. Le site propose en permanence près de 45 000 offres d’emploi sur les 3 versants ce qui favorise le développement d’une culture de transparence en matière de recrutement et vise à encourager la mobilité des agents publics en interministériel et/ou inter-versant de la fonction publique. Place de l’emploi public est également un levier et un outil de suivi et d’accompagnement de l’OVQ « améliorer les processus de recrutement » en permettant d’automatiser et d’industrialiser une partie du processus de recrutement afin de réduire les délais de recrutement ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 79 -->
 
 - La Place de l’apprentissage et des stages : plate-forme de publication des offres d’apprentissage et de stage pour le périmètre fonction publique d’État. Le PASS est une offre de service à destination des employeurs publics afin de publier leurs offres et favorise la diffusion de l’offre d’apprentissage qui est proposée au sein de la fonction publique afin de susciter plus de candidatures et de favoriser le recrutement d’apprentis.
 
@@ -2338,7 +2270,6 @@ L’objectif de réduire la durée moyenne de publication des offres d’emploi 
 - Le guide « Structurer la fonction recrutement » s’inscrit dans la mise en œuvre opérationnelle des dispositions de la loi d’août 2019 de transformation de la fonction publique qui élargissent les possibilités offertes aux employeurs publics en matière de recrutement et procède ainsi du plan d’action pour la transformation de la fonction RH recrutement déployé, selon une logique interministérielle, par la DGAFP tout au long de l’année 2020. En 2021, dans une logique d’autodiagnostic, les employeurs publics sont invités à évaluer la qualité et la performance de leur fonction RH recrutement, en dialogue avec la DGAFP.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 5.2 – Recrutement des apprentis
 
@@ -2387,7 +2318,6 @@ Note : les données
 Mode de calcul : le nombre d’agents ayant changé d’employeur en 2019 (en restant dans le même versant ou en changeant de versant) est divisé par le nombre d’agents présents dans la fonction publique en 2018 et 2019
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 81 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2431,7 +2361,6 @@ Le taux de consommation effective pour 2020 est de 41%. Cette sous-consommation 
 La prévision du taux de consommation effective des plafonds de co-financement alloués est fixée à 77% en 2021 avec une cible à 78% en 2022. Cette amélioration pourra s’appuyer sur la mise en place à partir de 2020 d’un suivi qualitatif et quantitatif renforcé des projets lauréats du fonds.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -2472,7 +2401,6 @@ Ces trois nouveaux sous-indicateurs permettent de disposer à la fois d’une vi
 La somme des prévisions et cibles de ces deux sous-indicateurs n’est pas égale à celle du premier, en effet, dans le cadre d’un projet de transformation de service, un agent peut à la fois bénéficier de dispositifs indemnitaires et d’un ou plusieurs autre(s) dispositif(s) d’accompagnement. Les prévisions et cibles sont fondées sur les premiers éléments de bilan de mise en œuvre du fonds pour l’année 2019.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonction publique Programme n° 148 83 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2503,7 +2431,6 @@ La somme des prévisions et cibles de ces deux sous-indicateurs n’est pas éga
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Fonction publique Programme n° 148 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2532,7 +2459,6 @@ La somme des prévisions et cibles de ces deux sous-indicateurs n’est pas éga
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonction publique Programme n° 148 85 -->
 
 <!-- tableau id=p085-t226 pages=85 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2554,7 +2480,6 @@ La somme des prévisions et cibles de ces deux sous-indicateurs n’est pas éga
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2589,7 +2514,6 @@ La dotation de titre 2 prévue au PLF 2022 sur l'action 1 "Formation des fonctio
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 87 -->
 
 <!-- tableau id=p087-t136 pages=87 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -2627,14 +2551,12 @@ Le transfert des crédits du Centre interministériel de services informatiques 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La mesure de périmètre PLFSS/PLF, d'un montant de 0,74 M€, vise à transférer sur le P148 (dont le responsable est la DGAFP) les crédits nécessaires au financement du déploiement de la plateforme Place de l’emploi public (PEP) au sein de la fonction publique hospitalière.
 
 La DGAFP a en charge le pilotage de la plateforme et a, de ce fait, financé depuis 2019 les coûts liés à son développement pour le compte de la fonction publique territoriale et hospitalière. La mesure consiste, d’une part à rembourser la DGAFP des coûts avancés pour la FPH depuis 2019 calculés sur la base d’un ratio des effectifs de la FPH sur les effectifs totaux de la fonction publique (21 %) et, d’autre part à prévoir le financement pérenne du dispositif, dont le coût annuel des licences attribuées à chaque établissement.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 89 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2657,7 +2579,6 @@ Bien que le CISIRH ait organisé chaque mois des tests pour s’assurer qu’il 
 A partir de 2023, les millions de données transmises mensuellement au GIP-MDS devront être complétées de données RH qui pour une part d’entre elles restent à saisir dans les SIRH par les gestionnaires ministériels et pour une grande part à transmettre au CISIRH en dehors du circuit des données de paye, en vue de leur intégration dans les fichiers DSN formatés selon les critères du GIP.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Par ailleurs, en termes de gestion le CISIRH va se trouver confronté aux retours des organismes sociaux une fois qu’ils auront reçu et exploité les fichiers. Leurs demandes de corrections ou de précisions seront à traiter par les ministères pour les données agents, ou par la DGFiP pour les données de paye. Une fois ces saisies correctives effectuées par les employeurs et le comptable de la paye, elles seront de nouveau transmises au CISIRH qui les intégrera dans le CTDSN pour envoi au GIP-MDS, porte d’entrée de tous les organismes sociaux. On voit là apparaître, pour les données des agents de l’État, des cycles correctifs d’allers-retours qui nécessiteront des moyens supplémentaires et qui s’inscriront de manière pérenne dans les besoins du CISIRH.
 
@@ -2688,7 +2609,6 @@ Le marché initial, conclu pour cinq ans en vue de construire et mettre en produ
 Les gains associés au projet actuel ne peuvent être évalués à ce stade, et s’ils peuvent être identifiés ce sera par les responsables et acteurs actuels du déclaratif des agents de l’État, la DGFiP et les organismes sociaux (décommissionnement des applications informatiques en charge des anciennes normes déclaratives). En ce qui concerne le CISIRH, le service est un nouvel acteur de la chaîne du post-paye et la création de ce projet a nécessité la mise en place d’une équipe dédiée et de moyens adaptés à la création du concentrateur-traducteur de la DSN pour le compte de l’État employeur.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 91 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2729,7 +2649,6 @@ Les engagements non couverts par des paiements au 31 décembre 2021 et faisant l
 - 10,5 M€ pour le CISIRH, liés aux calendriers des projets informatiques.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2771,7 +2690,6 @@ Les Classes Prépas Talents, qui remplacent à compter de 2021 le dispositif des
 Enfin, la DGAFP contribue également au financement des actions de préparation aux concours organisées par le réseau universitaire des IPAG-CPAG (instituts et centres de préparation à l’administration générale).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 93 -->
 
 <!-- tableau id=p093-t176 pages=93 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2815,7 +2733,6 @@ La subvention pour charges de service public permet de former chaque année 820 
 La subvention pour charges de service public (SCSP) de l’ENA pour l’année 2022, sous réserve des arbitrages sur le futur Institut national de service public qui la remplacera, s’établit à 32 634 264 €.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D'INTERVENTIONS : 21,1 M € en AE et 18,3 M€ en CP
 
@@ -2857,7 +2774,6 @@ Depuis une modification intervenue en 2012, le décret n°2006-21 du 6 janvier 2
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 95 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -2898,7 +2814,6 @@ Suite aux annonces du gouvernement lors de la tenue du conseil supérieur de la 
 Un montant de 13,32 M€ en AE et en CP est prévu pour 2022 pour environ 11 000 bénéficiaires.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### b) Le logement temporaire : 0,9 M€ en AE et en CP
 
@@ -2947,7 +2862,6 @@ Dans ce contexte, le programme 148 intervient pour la prise en charge des travau
 Aux crédits alloués en 2022 pour la restauration collective viendront s’ajouter 35 000€ de ressources supplémentaires au titre des fonds de concours.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 97 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -2987,7 +2901,6 @@ Pour le PLF 2022, par souci de cohérence avec le périmètre du ministère de l
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### APPUI ET INNOVATION RH : 6,86 M€ EN AE ET 6,89 EN CP
 
@@ -3024,7 +2937,6 @@ Créé par une circulaire du 22 février 2019 du secrétaire d’État auprès d
 Financé à hauteur de 1 M€ sur le programme 148, il a vocation à terme à être financé à l’aide des pénalités payées par les employeurs publics de l’État ne respectant pas leurs obligations légales en matière de nominations équilibrées (art. 6 quater de la loi n°83-634).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 99 -->
 
 Le FEP est piloté par la direction générale de l’administration et de la fonction publique (DGAFP), en lien avec le Service aux droits des femmes et à l’égalité (SDFE). Il continue à cofinancer des projets, à l’initiative des administrations, services déconcentrés et établissements publics de l’État, qui visent à promouvoir l’égalité professionnelle entre les femmes et les hommes, suivant les thématiques suivantes : appui à la mise en place d’une politique de promotion de l’égalité professionnelle, dispositifs favorisant la mixité des métiers et la constitution de viviers mixtes, organisation de sensibilisations ou formations à l’égalité professionnelle, amélioration de l’articulation entre vie professionnelle et vie personnelle, actions de prévention et de lutte contre les violences sexuelles, le harcèlement et les agissements sexistes, ainsi que des études et travaux de recherche sur les inégalités de traitement entre les femmes et les hommes. Ainsi, le FEP a notamment contribué à financer des actions telles que des séminaires et théâtres-forums, la constitution de réseaux de femmes, la création de plates-formes numériques d’entraide et d’échanges pour les femmes en outre-mer, la formation et l’accompagnement de référents Égalité et de personnels en charge des recrutements, ainsi qu’une étude sur le plafond de verre dans les carrières universitaires hospitalières.
 
@@ -3055,7 +2967,6 @@ Les moyens attribués en 2022 vont permettre d’assurer la mise en œuvre des p
 - renforcer le SIRH interministériel RenoiRH et son volet décisionnel : les crédits s’élèvent à 7,1 M€ en AE et 6,62 M€ en CP. Ils vont permettre au CISIRH de tenir ses engagements vis-à-vis des ministères et des établissements publics partenaires, y compris avec l’arrivée du ministère de l’Éducation nationale, de la jeunesse et des sports, en :
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - doublant le nombre de paliers d’évolution annuels (passant de 2 à 3 dans une première étape puis à 4), en poursuivant l’extension notable du périmètre fonctionnel de l’application,
 
@@ -3082,7 +2993,6 @@ Au-delà des applications SIRH (RenoiRH, RenoiRH décisionnel et développement 
 - les activités support des missions du service (formations techniques, frais de publication des marchés, communication, assistance juridique), dont le coût est estimé à 0,06 M€.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 101 -->
 
 ### ACTION 6,7 %
 
@@ -3114,7 +3024,6 @@ En 2022, les co-financements seront accordés dans la limite des moyens alloués
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -3148,7 +3057,6 @@ En 2022, les co-financements seront accordés dans la limite des moyens alloués
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 103 -->
 
 <!-- tableau id=p103-t140 pages=103 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3167,7 +3075,6 @@ En 2022, les co-financements seront accordés dans la limite des moyens alloués
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Fonction publique Programme n° 148 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -3216,7 +3123,6 @@ Les activités de l’INSP se déploieront selon cinq axes :
 - assurer le recrutement et la formation initiale de plusieurs corps de l’encadrement supérieur de l’État, au bénéfice en particulier du nouveau corps des administrateurs de l’État, de celui des conseillers de tribunal administratif et de cour administrative d’appel et de celui des conseillers de chambre régionale et territoriales des comptes ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Fonction publique Programme n° 148 105 -->
 
 - veiller au développement d’une culture administrative décloisonnée, interministérielle et inter fonctions publiques, en exerçant notamment la responsabilité de la coordination et du suivi du tronc commun élaboré de façon collaborative par les écoles formant les hauts fonctionnaires (14 écoles en 2021) ;
 
@@ -3246,7 +3152,6 @@ On peut d’ores et déjà indiquer que le déroulement de la scolarité des él
 Le montant de la subvention pour charge de service public (SCSP) attribuée à l'École nationale d'administration (ENA) est de 32 634 264 € avant mise en réserve. Le montant de la SCSP a augmenté en application du décret   n° 2020-1469 du 27 novembre 2020 relatif à la rémunération des élèves de l'École nationale d'administration et des stagiaires des cycles préparatoires de l’École nationale d'administration et de l'ouverture de classes prépa talents au sein de l'ENA. Un montant complémentaire de 1,44 M€ a été attribué au titre de la SCSP pour l’année 2021 pour compenser le maintien de rémunération des élèves et des stagiaires ENA dont la mise en œuvre a été actée par le décret n°2020-1469 du 27 novembre 2020,
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Fonction publique Programme n° 148 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3288,7 +3193,6 @@ Le réseau des instituts régionaux d’administration (IRA) représente le disp
 Les missions des instituts et ce modèle interministériel mutualisé de formation des attachés contribuent directement à l’objectif n° 2 « optimiser la formation initiale et continue des fonctionnaires » du programme Fonction publique au travers de l’indicateur de performance que représente le coût complet du recrutement et de la formation initiale d’un élève.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Fonction publique Programme n° 148 107 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -3341,7 +3245,6 @@ Le montant de la subvention pour charge de service public attribuée aux Institu
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3378,7 +3281,6 @@ Le dimensionnement des moyens humains dévolus à la DGAFP répond aux enjeux st
 La transformation numérique de la fonction RH, portée par le centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH), constitue l’un des axes majeurs du chantier transverse de rénovation du cadre des ressources humaines. Le CISIRH contribue à la modernisation de la fonction « ressources humaines » de l’État dans les domaines fonctionnels et informatique propres à ce secteur. Son offre mutualisée de construction et d’exploitation d’applications informatiques RH s’adresse à l’ensemble des ministères, de leurs établissements publics et à ses directions de rattachement (DGAFP, DB et DGFiP).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la transformation et de la fonction publiques PRÉSENTATION STRATÉGIQUE Programme n° 368 111 -->
 
 Cette offre s’inscrit dans le cadre de la feuille de route de la stratégie de transformation numérique de la fonction ressources humaines de l’État. Cette feuille de route SIRH AP 2022 est en cours de revue  par la DGAFP pour la période 2022-2024. Le CISIRH anticipe d’ores et déjà sa prise en compte dans sa trajectoire de déploiement. Ces orientations seront reprises dans le cadre d’un contrat d’objectifs et de moyens, dont l’élaboration est en cours sous l’égide de ses directions de tutelle. Les projets engagés et mis en production, dont les deux grands projets informatiques RenoiRH et DSN (déclaration sociale nominative), sont confortés pour les prochaines années et leur extension de périmètre auprès de nouveaux partenaires est déjà inscrit dans les calendriers de conceptions et de déploiements du service.
 
@@ -3403,7 +3305,6 @@ Les moyens humains dévolus à la DITP sont renforcés pour mener à bien ces mi
 Dans ce contexte, la DITP poursuit en 2022 la mise en œuvre de plusieurs projets à forte valeur interministérielle : le baromètre des résultats de l’action publique, sous forme de tableau de bord des réformes prioritaires prévu par la circulaire du Premier ministre du 18 novembre 2020, le suivi des feuilles de routes des préfets, suite à la circulaire du 19 avril 2021 donnant une nouvelle dynamique à la territorialisation de l’action publique, et le renforcement de la mise en place de la nouvelle plateforme SP+, enjeu prioritaire du ministère de la transformation et de la fonction publiques afin d’outiller sa politique en faveur de l’expérience usagers.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3412,7 +3313,6 @@ Dans ce contexte, la DITP poursuit en 2022 la mise en œuvre de plusieurs projet
 Les indicateurs de performance du programme attachés à ces moyens sont ceux des programmes 349 et 148.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la transformation et de la fonction publiques PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 368 113 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3439,7 +3339,6 @@ Les indicateurs de performance du programme attachés à ces moyens sont ceux de
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3460,7 +3359,6 @@ Les indicateurs de performance du programme attachés à ces moyens sont ceux de
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la transformation et de la fonction publiques PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 368 115 -->
 
 <!-- tableau id=p115-t226 pages=115 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3475,7 +3373,6 @@ Les indicateurs de performance du programme attachés à ces moyens sont ceux de
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3517,7 +3414,6 @@ Les indicateurs de performance du programme attachés à ces moyens sont ceux de
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la transformation et de la fonction publiques JUSTIFICATION AU PREMIER EURO Programme n° 368 117 -->
 
 <!-- tableau id=p117-t136 pages=117 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -3566,7 +3462,6 @@ Pour 2022, le plafond d’emplois du programme s’élève à 421 ETPT, dont 14,
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉVOLUTION DES EMPLOIS
 
@@ -3618,7 +3513,6 @@ Le programme comprend 421 ETPT :
 Les apprentis relevant du périmètre du programme 368 sont portés sur le PAP du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la transformation et de la fonction publiques JUSTIFICATION AU PREMIER EURO Programme n° 368 119 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -3682,7 +3576,6 @@ Il est prévu le versement de 0,22 M€ au titre de l’allocation de retour à
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique – hors GIPA » à hauteur de -0,2 M€ correspond à des rappels sur exercice antérieur.
 
@@ -3712,7 +3605,6 @@ Les tableaux ci-dessus font État des estimations des coûts moyens d’entrées
 Les coûts liés aux rémunérations d’activité s’entendent hors charges patronales, hors CAS « Pensions » et hors prestations sociales.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la transformation et de la fonction publiques JUSTIFICATION AU PREMIER EURO Programme n° 368 121 -->
 
 <!-- tableau id=p121-t136 pages=121 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -3732,7 +3624,6 @@ L’enveloppe de 0,1 M€ permet le réajustement du régime indemnitaire des em
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc.) est portée par le secrétariat général du ministère de l'économie, des finances et de la relance : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3768,7 +3659,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la transformation et de la fonction publiques JUSTIFICATION AU PREMIER EURO Programme n° 368 123 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3820,7 +3710,6 @@ Cette action regroupe les moyens affectés :
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p124-t114 pages=124 -->
 | EFFECTIFS › Catégorie d'emplois | ETPT |

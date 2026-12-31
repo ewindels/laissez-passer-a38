@@ -68,7 +68,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
     - C - La stabilité des autres dépenses du budget général — p. 106
@@ -123,7 +122,6 @@ Ces travaux et leurs suites sont réalisés par les six chambres que comprend la
 Trois principes fondamentaux gouvernent l’organisation et l’activité de la Cour, ainsi que des chambres régionales et territoriales des comptes, et donc aussi bien l’exécution de leurs contrôles et enquêtes que l’élaboration des rapports publics : l’indépendance, la contradiction et la collégialité.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’indépendance institutionnelle des juridictions financières et
 
@@ -178,7 +176,6 @@ Ont été entendus :
 - en son rapport, Mme Pappalardo, rapporteure générale, rapporteure du projet devant la chambre du conseil, assistée de M. Pelé, conseiller maître en service extraordinaire, M. Vazeille, conseiller référendaire, et de M. Canivenc, auditeur, rapporteurs devant la formation interchambres chargée de le préparer, et de M. Laboureix, conseiller maître, contre-rapporteur devant cette même formation ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - en ses conclusions, sans avoir pris part au délibéré, Mme Hirsch de Kersauson, procureure générale, accompagnée de Mme Camby, première avocate générale, et de M. Ferriol, avocat général.
 
@@ -203,7 +200,6 @@ Le rythme de progression des dépenses de l’État s’est accru mais l’amél
 *
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Le déficit budgétaire s’est de nouveau creusé en 2019
 
@@ -236,7 +232,6 @@ L’évolution de la dette publique a toutefois été en partie freinée par le 
 L’accroissement de la dette de l’État ne s’est toutefois pas traduit par une augmentation de la charge d’intérêts. Au contraire, la poursuite de la baisse des taux d’intérêt et la diminution de l’inflation ont réduit la charge de la dette entre 2018 et 2019 (- 1,4 Md€). La forte croissance de la dette de l’État depuis la crise de 2008 (+ 98 %) la rend néanmoins très vulnérable à une hausse des taux.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Les recettes nettes de l’État ont fortement diminué en 2019, en raison de l’augmentation de la fraction de TVA affectée à la sécurité sociale
 
@@ -269,7 +264,6 @@ Les crédits du budget général ouverts par la loi de finances pour 2019 se son
 L’amélioration sensible de la budgétisation des dépenses et de la gestion des risques observée en 2018 se confirme en 2019. Les sous-budgétisations identifiées par la Cour s’établissent à 1,44 Md€, un niveau proche de celui de 2018 et très inférieur à ceux des années précédentes. L’ajustement du niveau des crédits aux dépenses a permis de limiter le montant des crédits mis en réserve pour gérer les aléas. Comme en 2018, et pour la seconde fois en plus de trente ans, aucun décret d’avance n’a été nécessaire en 2019. Les ouvertures et annulations de crédits en cours de gestion, réalisées uniquement dans la loi de finances rectificative (LFR) de fin d’année, demeurent nettement plus faibles que la moyenne constatée au cours des dix dernières années. En fin d’année, les dépenses du budget général ont été inférieures de 2,4 Md€ à la prévision initiale, avec une économie de 1,8 Md€ sur la seule charge de la dette.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 En ce qui concerne les normes de dépenses, le plafond défini dans la LFI sur le périmètre des « dépenses pilotables » a été respecté : en exécution, les dépenses se sont établies 1 Md€ en dessous de ce plafond. Toutefois, le Gouvernement avait annoncé, en début d’année 2019, vouloir réaliser 1,5 Md€ d’économies pour contribuer au financement des mesures décidées à la suite des mouvements sociaux de l’automne 2018 : cette ambition n’a donc pas été tenue. De surcroît, compte tenu de l’accélération des dépenses en 2019, le plafond fixé par la loi de programmation des finances publiques de janvier 2018 sur le même périmètre des dépenses pilotables a été dépassé de 3,3 Md€.
 
@@ -312,7 +306,6 @@ Au terme de son analyse de l’exercice 2019, la Cour met de nouveau l’accent 
 [^1]: 1 L’ensemble des recommandations s’adressent au ministre de l’action et des comptes publics.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 \8. Compléter les documents budgétaires en précisant les objectifs auxquels concourent les dépenses fiscales rattachées à chaque programme et en les assortissant, pour les plus significatives, d’indicateurs de performance (recommandation reconduite).
 
@@ -345,7 +338,6 @@ Le deuxième chapitre présente les recettes, fiscales et non fiscales, du budge
 [^2]: 2 L’analyse d’ensemble de la situation et des perspectives des finances publiques fera l’objet d’une publication de la Cour en juin 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le troisième chapitre analyse les dépenses de l’État. Sur le champ du budget général, elles ont augmenté de 1,8 % en 2019 (hors fonds de concours et attributions de produits), sensiblement plus vite qu’en 2018 (0,3 %). Elles sont toutefois légèrement inférieures à la prévision initiale, comme en 2018. Si, sur les deux périmètres de la norme, les dépenses ont respecté les plafonds prévus dans la loi de finances initiale, les dépenses pilotables ont en revanche dépassé le plafond prévu dans la loi de programmation des finances publiques pour 2018-2022, sous l’effet des mesures de soutien au pouvoir d’achat adoptées à la fin de l’année 2018.
 
@@ -374,7 +366,6 @@ Cette partie analyse le solde budgétaire de l’année 2019 (A), puis présente
 En 2019, le déficit budgétaire de l’État s’est élevé à 92,7 Md€, un niveau en hausse de 16,7 Md€ par rapport à 2018. Il est toutefois moins important que celui prévu dans la loi de finances initiale.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t197 pages=24 -->
 - **Titre** : Tableau n° 1 : formation du solde budgétaire 20194
@@ -424,7 +415,6 @@ Ce fort accroissement du déficit budgétaire était prévu dès la préparation
 [^5]: 5 Par rapport à la prévision révisée du solde 2018 présentée dans ce même PLF. 6 Les entreprises acquièrent une créance de CICE au titre d’une année n en fonction de la masse salariale éligible (salaires inférieurs à 2,5 Smic) versée au cours de cette année n. Les entreprises peuvent ensuite imputer cette créance sur l’impôt (IS ou IR) calculé en n+1 au titre de l’année n, dans la limite du montant de l’impôt dû. Les PME (moins de 250 salariés) bénéficient en outre du droit à remboursement immédiat de la fraction qui excède l’impôt dû. Les autres entreprises peuvent imputer le reliquat de créance sur leurs impôts des trois exercices suivants ; si la créance n’a pas pu être imputée en totalité au terme du 3ème exercice, l’entreprise peut demander le
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Ces deux opérations sont toutefois exceptionnelles. La première n’aura plus d’effet en 2020 et la seconde verra son impact sur le solde budgétaire diminuer au cours du temps avec l’extinction des créances de CICE des entreprises : dès 2020, le coût budgétaire du CICE devrait diminuer de plus de moitié et se situer aux environs de 9 Md€8.
 
@@ -455,7 +445,6 @@ Atteignant 92,7 Md€, le déficit budgétaire de l’État en 2019 est inférie
 L’effet des mesures les plus importantes intervenues en 2019 est proche de celui estimé : le coût du crédit d'impôt pour la compétitivité et l'emploi (CICE) en 2019 a été légèrement moins élevé que prévu (19,2 Md€ selon le PLF pour 2020 contre 19,6 Md€ dans le PLF pour 2019) ; il en est de même de la perte de recettes d’IR décalées en 2020 (5,2 Md€ contre 5,9 Md€ dans le PLF pour 2019) ; en sens inverse, la prime d’activité a coûté 0,8 Md€ de plus que prévu.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La moindre dégradation du solde budgétaire résulte, pour une large part, de recettes beaucoup plus dynamiques qu’attendu en loi de finances initiale et qu’en 2018 : plus de la moitié de l’écart s’explique par les recettes fiscales, dont le rendement a été supérieur de 7,8 Md€ à la prévision initiale ; les recettes non fiscales ont également dépassé de 1,5 Md€ la prévision de la LFI. Les autres sources d’amélioration sont les dépenses nettes du budget général, légèrement inférieures à la prévision (- 2,4 Md€), grâce notamment à de moindres charges de la dette, et les comptes spéciaux, dont le solde total est en amélioration de 3,1 Md€ par rapport à la prévision de la LFI.
 
@@ -502,7 +491,6 @@ Néanmoins, plusieurs éléments, notamment ceux qui ont permis l’amélioratio
 [^11]: 11 Depuis 2014, la Cour présente dans le rapport sur le budget de l’État un solde budgétaire « retraité des éléments exceptionnels ». Ce retraitement comporte deux volets : un volet relatif aux programmes d’investissements d’avenir, qui permet de lisser l’impact de ces PIA selon leurs versements effectifs, et un volet « opérations exceptionnelles ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Même s’il est difficile d’identifier l’ensemble des éléments exceptionnels, leur retraitement conduirait à ne constater qu’une amélioration modeste du solde de l’État en 2019.
 
@@ -537,7 +525,6 @@ Les recettes nettes (fiscales et non fiscales) du budget général de l’État 
 [^16]: 16 Dont 10,9 Md€ au titre des acquisitions d’immobilisations incorporelles et corporelles. 17 Ces décalages concernent notamment les recettes et trouvent une illustration avec la mise en œuvre du prélèvement à la source en 2019 : les retenues sur les revenus d’activité et de remplacement du mois de décembre 2019 sont rattachées en comptabilité générale à l’exercice 2019, année de perception de ces revenus ; les retenues étant encaissées par l’État avec un mois de retard, donc en janvier 2020, elles constituent des recettes budgétaires de l’année 2020. 18 Notamment les charges à payer, les produits à recevoir et les provisions pour risques et charges.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t198 pages=32 -->
 - **Titre** : Tableau n° 3 : recettes du budget général de l’État (en Md€)
@@ -577,7 +564,6 @@ Source : Insee, comptes nationaux jusqu’en 2018, ministère de l’action et d
 En l’absence des deux mesures exceptionnelles temporaires (mise en œuvre du prélèvement à la source et cumul du CICE et des allègements de cotisations qui s’y substituent), ainsi que des autres mesures nouvelles et de transfert, les recettes fiscales nettes auraient progressé « spontanément » de 9,4 Md€ et dépassé les 300 Md€. La croissance spontanée des recettes fiscales atteint ainsi 3,2 %, soit un peu au-dessus de celle du PIB en valeur (+ 2,8 %). L’élasticité des recettes fiscales par rapport au PIB s’est donc établie à 1,1, un niveau proche de la moyenne de longue période 2001-2019 (1,02). L’impôt sur le revenu (+ 3,6 %), mais surtout l’impôt sur les sociétés (+9,5 %) et les autres recettes fiscales nettes (+ 4,8 %), ont crû spontanément plus vite que le PIB. Ces recettes ont bénéficié d’une dynamique forte de leurs assiettes (cf. ci-après).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les recettes non fiscales se sont, pour leur part, élevées à 14,0 Md€ en 2019, un niveau comparable à celui de 2018 (13,9 Md€).
 
@@ -623,7 +609,6 @@ Le PSR au profit de l’Union européenne est inférieur de 0,4 Md€ à la pré
 [^21]: 21 Le FCTVA assure aux collectivités locales la compensation, à un taux forfaitaire, de la TVA dont elles s'acquittent pour leurs dépenses d'investissement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### C - Des dépenses en forte augmentation, conformément à la loi de finances initiale
 
@@ -658,7 +643,6 @@ Le montant total des sous-budgétisations s’est maintenu à son niveau de 2018
 Par ailleurs, si la mise en réserve de crédits a légèrement augmenté en 2019 par rapport à 2018 (6,2 Md€ contre 5,5 Md€), elle continue de s’établir à un niveau inférieur à la moyenne de la décennie écoulée (8,2 Md€) et permet aux gestionnaires d’avoir une meilleure maîtrise des enveloppes qui leur sont allouées.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’exécution globalement conforme des dépenses au budget voté a permis de limiter les mouvements de fin de gestion (0,2 Md€ d’ouvertures nettes) et de les inclure dans une LFR déposée et promulguée selon un calendrier à nouveau anticipé par rapport aux années précédentes. Pour la seconde fois consécutive en plus de trente ans, aucune ouverture de crédits par voie de décret d’avance n’a été réalisée.
 
@@ -691,7 +675,6 @@ Les risques identifiés par la Cour en juin 2019 se sont matérialisés en cours
 En 2019, le besoin de financement de l’État, correspondant essentiellement à l’amortissement de la dette et au déficit à financer, s’est situé à un niveau très élevé (220,5 Md€), en nette hausse (+ 28,6 Md€) par rapport à 2018. Entre 2010 et 2018, il avait assez peu varié, en s’établissant en moyenne à 188 Md€ au cours de cette période. Le besoin de financement se situe toujours à un niveau très supérieur à celui atteint avant la crise de 2008 (109,1 Md€ entre 2001 et 2007).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : besoin de financement de l’État (en Md€)
 
@@ -731,7 +714,6 @@ Ce besoin de financement a été essentiellement couvert par des émissions de d
 Les encaissements de primes à l’émission, nettes des décotes à l’émission, se sont établis à un niveau très élevé (19,9 Md€ en 2019 après 10,8 Md€ en 2018, voir infra). Cette ressource de trésorerie a notamment permis de diminuer, de 6 Md€, l’endettement en titres à court terme (bons du Trésor à taux fixe et à intérêt précompté, BTF), alors qu’une hausse de 15 Md€ était prévue en LFI.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Le fort accroissement (+ 11,5 Md€) des dépôts des correspondants du Trésor28 a de nouveau contribué à accroître le solde de trésorerie du compte de l’État à la Banque de France, diminuant d’autant le besoin d’endettement de l’État. Cette forte croissance provient notamment des banques centrales africaines (+ 3,1 Md€) et de la centralisation de la trésorerie de la caisse d’amortissement de la dette sociale (Cades) (+ 3,1 Md€). La dynamique de l’encours des dépôts des correspondants depuis plusieurs années tient notamment au fait que l’absence de rémunération de ces dépôts est attractive dans un contexte de taux à court terme devenus négatifs.
 
@@ -752,7 +734,6 @@ Source : Agence France Trésor
 La réduction du programme d’achats nets de la Banque centrale européenne (BCE) dans le cadre de sa politique d’assouplissement quantitatif (quantitative easing, QE) puis son arrêt fin 2018 avant sa reprise en novembre 2019, conjugués au maintien d’une demande soutenue et variée de la part d’investisseurs internationaux, ont contribué au relèvement de la part de la dette de l’État détenue par les non-résidents (55 %), après cinq années de diminution. Corrigée des opérations de rachat de titres par la BCE, la proportion de détenteurs non résidents est proche de 70 % et n’a pas connu de tendance baissière au cours des dernières années.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : proportion de l’encours total de dette détenue par les non-résidents
 
@@ -777,7 +758,6 @@ L’AFT émet depuis le 24 janvier 2017 des « obligations vertes », qui sont d
 En 2019, l’AFT a poursuivi ses émissions d’obligations vertes. Les trois émissions réalisées par adjudication en 2019, pour un montant de 5,9 Md€, ont porté le total de la « dette verte » à 20,7 Md€ à la fin de l’année 2019. Cela fait de l’AFT la première entité émettrice au monde de « titres verts » en 2019.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Ces émissions rencontrent une demande de la part des investisseurs et
 
@@ -829,7 +809,6 @@ De nouveau, le niveau de primes, nettes des décotes, sur les émissions et rach
 Les primes n’étant pas comptabilisées dans la dette au sens de Maastricht en comptabilité nationale (cf. encadré pour une définition), le ratio de dette publique à la fin de l’année 2019 (98,1 points de PIB pour les administrations publiques dans leur ensemble) en a donc été réduit de 3,2 points de PIB.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### La dette publique au sens du Traité de Maastricht33
 
@@ -864,7 +843,6 @@ Source : Agence France Trésor
 La charge d’intérêts a fortement diminué entre 2018 et 2019, de 1,4 Md€ en raison de la poursuite de la baisse des taux d’intérêt (- 1,6 Md€) et à la diminution de l’inflation qui réduit la charge sur les titres indexés (- 0,8 Md€). Ces effets ont plus que compensé l’impact de l’accroissement du volume de dette de l’État (+ 1,0 Md€).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 De ce fait, le taux apparent de la dette, c’est-à-dire le rapport entre la charge totale d’intérêts versés et la dette totale émise par l’État, a de nouveau diminué en 2019 pour s’établir à 2,1 %.
 
@@ -895,7 +873,6 @@ Cette aggravation est en grande partie due à des mesures nouvelles aux effets e
 [^34]: 34 La charge d’intérêts maastrichtienne diffère de la charge budgétaire sur la comptabilisation : des intérêts versés (les charges sont enregistrées en continu et non au moment de leur décaissement) ; des primes et décotes, qui font l’objet d’un étalement sur la durée de vie du titre, quand la comptabilité budgétaire n’enregistre aucune écriture ; et de la charge d’indexation du capital des titres indexés.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Mais la dégradation du déficit est aussi la conséquence des mesures décidées au mois de décembre 2018, à la suite des mouvements sociaux de l’automne, qui se traduisent par des dépenses ou de moindres recettes pérennes pour l’État (7 Md€ en 2019).
 
@@ -942,7 +919,6 @@ Les recettes nettes du budget général de l’État en 2019 se sont élevées �
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : recettes nettes du budget général – passage de la LFI à l’exécution (Md€)
 
@@ -979,7 +955,6 @@ Pour une grande part, les nouveaux allègements de cotisations sociales se subst
 [^35]: 35 Le coût du CICE diminuera progressivement : la prévision en LFI pour 2020 est de 9,0 Md€, et son coût devrait être résiduel en 2023.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Cette mesure de transfert de fiscalité avec les administrations de sécurité sociale constitue la principale mesure nouvelle fiscale, les autres mouvements se compensant globalement.
 
@@ -1023,7 +998,6 @@ Le montant des mesures nouvelles relatives aux autres recettes fiscales nettes (
 [^36]: 36 La censure en 2017, par le Conseil constitutionnel, de cette taxe créée en 2012 a conduit l’État à rembourser d’importantes sommes indues en 2017 (5,3 Md€) et 2018 (4,2 Md€). En 2019, les remboursements ont été quasiment nuls (0,03 Md€).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t205 pages=60 -->
 - **Titre** : Tableau n° 10 : mesures nouvelles en 2019 sur les recettes fiscales nettes (Md€)
@@ -1069,7 +1043,6 @@ Source : direction du budget, calculs Cour des comptes
 Les recettes fiscales nettes ont crû spontanément de 3,2 %, soit un peu plus rapidement que le PIB en valeur (+ 2,8 %). L’élasticité des recettes fiscales nettes par rapport au PIB s’est donc établie à 1,1, soit un niveau proche de la moyenne de longue période 2001-2019 (1,02).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : élasticité des recettes fiscales nettes au PIB
 
@@ -1109,7 +1082,6 @@ Si le service de traitement des déclarations rectificatives (STDR), permettant 
 [^37]: 37 Le produit de l’impôt progresse plus rapidement que son assiette dès lors que celle-ci croît plus vite que l’indexation du barème (en général l’inflation). 38 La fraction affectée à l’État a reculé de 0,3 Md€ en raison de la hausse des fractions attribuées au compte d’affectation spéciale Transition énergétique (+ 0,1 Md€) et à l’agence de financement des infrastructures de transport de France (AFITF ; + 0,2 Md€).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t210 pages=64 -->
 - **Titre** : Tableau n° 12 : encaissements du service de traitement des déclarations rectificatives (STDR ; en M€)
@@ -1167,7 +1139,6 @@ Le produit de l’IR, désormais prélevé à la source, a excédé de 1,3 Md€
 [^39]: 39 Dans le cadre de « l’année blanche » et afin de ne pas faire peser une double charge fiscale sur les contribuables en 2019, les revenus de l’année 2018 n’ont pas été imposés à l’exception des revenus exceptionnels. De par leur nature, ces revenus ne sont pas renouvelés chaque année (primes de départ à la retraite, régularisations de salaire versées en 2018 au titre de 2017 ou d’années antérieures, rachat de jours de CET au-delà du 10è jour…).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Au titre de ces deux facteurs, les recettes nettes d’IR auraient dû excéder la prévision initiale d’environ 3,7 Md€.
 
@@ -1212,7 +1183,6 @@ Les droits de donation et de succession ont, dans les deux cas, dépassé de 0,6
 [^42]: 42 Retenues à la source sur les revenus distribués à des non-résidents ; retenues à la source sur les bénéfices réalisés en France par les sociétés étrangères ; prélèvements sur les produits des bons et contrats de capitalisation et assimilés (assurance-vie) ; prélèvements sur la valeur en capital des bons et titres anonymes ; prélèvements sur les produits (des bons de caisse, titres de créance négociables, dépôts, PEL, comptes courants et autres créances) dont les bénéficiaires sont anonymes, ou qui ont été versés dans un État ou territoire non coopératif ; prélèvements sur les produits de placement à revenu fixe de source étrangère et sur les bons et contrats de capitalisation et d’assurance-vie de source étrangère.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 L’impôt sur la fortune immobilière (IFI) a également excédé la prévision de 0,6 Md€ en raison de la poursuite, au second semestre 2018, de la hausse des prix de l’immobilier à un rythme supérieur à ce qui était prévu en PLF pour 2019. Cela a revalorisé les actifs des assujettis et conduit à l’assujettissement de nouveaux contribuables qui ont dépassé le seuil d’assujettissement. La plus-value provient également de la hausse du taux de recouvrement, de l’effet base favorable de 2018 et de l’encaissement de recettes du service de traitement des déclarations rectificatives (STDR) pour 0,1 Md€ alors qu’aucun produit n’avait été inscrit en loi de finances initiale à ce titre.
 
@@ -1257,7 +1227,6 @@ En dépit des progrès engagés, l’exercice 2019 démontre à nouveau que les 
 Il apparaît également indispensable de mieux expliquer la dynamique des recettes fiscales une fois l’année révolue en décomposant soigneusement les évolutions entre les mesures nouvelles et les évolutions spontanées. Ces explications pourraient figurer dans une annexe au projet de loi de règlement ou enrichir l’annexe Voies et moyens.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ### Des recettes non fiscales stables
 
@@ -1304,7 +1273,6 @@ Ainsi, à l’exception des dividendes et recettes assimilées (- 0,5 Md€), to
 - le remboursement de certains prêts et avances (+0,2 Md€) consentis dans le cadre des programmes d’investissements d’avenir ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 - une « amende d’intérêt public » (0,5 Md€) à la charge des sociétés de services technologiques Google France et Google Ireland Limited, dans le cadre d’une convention judiciaire d’intérêt public46 ;
 
@@ -1329,7 +1297,6 @@ Ainsi, alors qu’en 2013, les entreprises financières n’étaient à l’orig
 La progression avait été particulièrement marquée en 2016 et 2017, notamment sous l’effet, d’une part, du paiement en actions, plutôt qu’en numéraire, des dividendes d’EDF (1,7 Md€ en 2016, 1,3 Md€ en 2017) et, d’autre part, de la politique active de perception d’acomptes sur dividendes dont a fait l’objet la CDC.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### 1 - Les dividendes des entreprises financières
 
@@ -1358,7 +1325,6 @@ Dans le cas d’EDF, l’État a choisi, à compter de 2015, de se faire payer e
 [^51]: 51 En dépit de la nature des activités de Bpifrance, son dividende est classé avec ceux des entreprises non financières.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### Graphique n° 18 : évolution des dividendes des entreprises non financières
 
@@ -1393,7 +1359,6 @@ Les recettes perçues par l’État sont diminuées par un prélèvement sur rec
 [^54]: 54 Selon les informations disponibles dans Chorus. 55 Ce montant, supérieur aux 190 M€ perçus par les opérateurs en 2019, inclut des sommes reçues par ces derniers au cours des années antérieures et qui sont donc versées avec retard à l’État.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### A - La poursuite de la remontée du prélèvement européen
 
@@ -1434,7 +1399,6 @@ Sur la dernière année de la programmation 2014-2020, la LFI pour 2020 prévoit
 Des corrections de bases difficiles à anticiper peuvent intervenir. Deux sont d’ores et déjà certaines. D’une part, l’actualisation des bases de ressources propres traditionnelles, qui n’a pu intervenir fin 2019 faute d’adoption du budget rectificatif n° 4 de l’Union européenne, est reportée sur 2020, ce qui a conduit à modifier la prévision entre le PLF et la LFI en intégrant un accroissement de charge de 151 M€ (comprenant également l’actualisation de la clé de contribution à la correction britannique et du produit définitif des droits de douane). D’autre part, la Commission a notifié en janvier 2020 une révision des bases de revenu national brut (RNB) due à l’ajout d’une série de données sur le logement dont l’impact sur le PSR-UE est de 300 M€. Par ailleurs, la Commission a prononcé en 2019 une réserve générale sur la méthode de calcul du RNB. L’évaluation de l’impact budgétaire éventuel n’est pas connue, la direction générale de l’Insee devant transmettre à la Commission un nouvel inventaire de RNB d’ici au 31 mars 2020.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Il convient par ailleurs de relever le risque que fait peser sur le budget de l’Union européenne, et donc sur les contributions des États-membres, le niveau très élevé des restes à liquider (RAL), c’est-à-dire des engagements pris par l’Union qui n’ont pas encore donné lieu à des paiements. Atteignant près de 300 Md€ fin 2019, ils représentent un risque sur l’exécution 2020 et sur celle des premières années d’exécution de la programmation 2021-2027 en cours de discussion57.
 
@@ -1467,7 +1431,6 @@ Enfin, s’y ajoutent le produit de la fiscalité transférée (37,4 Md€) et l
 Source : Cour des comptes (données DB)
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 La loi de programmation des finances publiques (LPFP) pour 2018-2022 a mis en place à compter de 2018 un mécanisme contractuel par lequel l’État garantit la prévisibilité et la stabilité des concours financiers, en contrepartie du respect par les collectivités d’une trajectoire compatible avec les engagements européens de la France. Ce mécanisme se substitue à celui qui reposait sur la réduction des concours financiers de l’État aux collectivités territoriales, conformément aux dispositions de la LPFP pour 2014-2019.
 
@@ -1506,7 +1469,6 @@ Le PSR de compensation d’exonérations de fiscalité directe locale a égaleme
 [^59]: 59 90 M€ pour la dotation de solidarité rurale et 90 M€ pour la dotation de solidarité urbaine.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Enfin, le montant des prélèvements sur recettes issus de la réforme de la fiscalité directe locale a diminué en 2019 de 127 M€ du fait des minorations votées en LFI 2019 dans le cadre du dispositif des variables d’ajustement60.
 
@@ -1537,7 +1499,6 @@ Les produits de fiscalité transférée par l’État aux collectivités locales
 [^61]: 61 Sous l’effet de la hausse du rendement global de la TVA.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### Les prélèvements sur recettes : un mécanisme dont la justification est incertaine
 
@@ -1570,7 +1531,6 @@ Au regard des recettes fiscales, les autres composantes des recettes de l’Éta
 Les recettes non fiscales se sont élevées à 14,0 Md€ en 2019, soit un montant stable par rapport à 2018 (13,9 Md€). Ce rendement est supérieur de 1,5 Md€ à ce qui était attendu en loi de finances initiale, en raison de plus-values sur différentes catégories de recettes, notamment les amendes. La Cour souligne l’insuffisance de l’information sur les « retours » pour l’État en provenance des PIA, dont les montants devraient augmenter sensiblement au cours des prochaines années. La Cour note toutefois l’amélioration de cette information dans le PLF pour 2020.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Les prélèvements sur recettes (PSR), d’un montant total de 61,9 Md€ en 2019, ont augmenté de 0,9 Md€ en 2018. Le PSR au profit de l’Union européenne s’est élevé à 21,0 Md€ en 2019, soit 0,4 Md€ de plus qu’en 2018, mais 0,4 Md€ de moins qu’attendu en LFI, pour des raisons a priori ponctuelles et non pérennes. Les prélèvements sur recettes au profit des collectivités territoriales se sont élevés à 40,9 Md€, en augmentation de 0,6 Md€ par rapport à 2018. Cette progression des PSR-CT est conforme au nouveau cadre contractuel entre l’État et les collectivités locales mis en place par la loi de programmation des finances publiques (LPFP) pour 2018-2022.
 
@@ -1595,7 +1555,6 @@ Source : Cour des comptes
 [^62]: 62 Dépenses nettes des remboursements et dégrèvements, hors fonds de concours et attributions de produits.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 La hausse des dépenses inscrite dans la loi de finances initiale s’est réalisée au cours de l’exécution. Hors fonds de concours et attributions de produits63, les dépenses nettes du budget général atteignent 330,3 Md€, en hausse de 6,0 Md€ à champ constant par rapport à 2018. Elles s’établissent néanmoins à un niveau inférieur de 2,4 Md€ à la LFI pour 2019. L’augmentation globale du niveau de dépenses recouvre des évolutions contrastées selon les natures de dépenses.
 
@@ -1640,7 +1599,6 @@ Cette hausse est principalement portée par l’accélération des dépenses d�
 [^64]: 64 Les mesures de périmètre et de transfert sur le champ des dépenses budgétaires nettes entre 2018 et 2019 (- 0,7 Md€) sont essentiellement constituées de mesures de périmètre (- 1,1 Md€), en partie compensées par des mesures transfert (+ 0,3 Md€) et le déplacement d’une dépense d’un compte spécial vers le budget général (+ 0,1 Md€).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### Graphique n° 24 : évolution des dépenses du budget général (Md€)
 
@@ -1678,7 +1636,6 @@ La hausse des dépenses d’intervention de la mission Solidarité, insertion et
 [^66]: 66 L’allocation aux adultes handicapés (AAH) a fait l’objet d’un rapport récent de la Cour des comptes (Cour des comptes, L’allocation aux adultes handicapés, rapport public thématique, novembre 2019, 251 p., disponible sur www.ccomptes.fr).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ###### La prime d’activité en 2019 : une accélération des dépenses plus forte que prévu
 
@@ -1703,7 +1660,6 @@ Enfin, le recul des dépenses sur le champ de la mission Agriculture, alimentati
 [^70]: 70 Ces chiffres portent sur la seule mission Travail et emploi. La mission Enseignement scolaire, qui finance une partie croissante du dispositif (un transfert de 124 M€ de crédits a été effectué en 2019 entre les missions Travail et emploi et Enseignement scolaire), a engagé à partir de 2016 la transformation de 56 000 contrats aidés en autres contrats pour l’accompagnement des élèves en situation de handicap (AESH). 71 Le dispositif, créé en 1985, permet aux employeurs relevant du régime de protection sociale des professions agricoles de bénéficier d’une exonération ou de réductions de cotisations pour les emplois saisonniers. Les remboursements de cotisations effectués par la caisse centrale de la mutualité sociale agricole (CCMSA) étaient pris en charge par le budget général. Dans le cadre de la transformation du CICE, la part des exonérations correspondant aux allègements généraux (356 M€) est désormais compensée par l’affectation d’une fraction de TVA à la MSA et à l’Unedic.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ##### B - Des emplois en diminution mais des dépenses de personnel qui continuent à augmenter
 
@@ -1734,7 +1690,6 @@ Le glissement vieillesse technicité (GVT), c’est-à-dire l’évolution des r
 [^73]: 73 L’écart entre les périmètres courant et constant s’explique par des mesures de transfert et de périmètre. Il s’est essentiellement creusé entre 2008 et 2011, du fait des transferts de personnels en lien avec la mise en œuvre de la loi sur l’autonomie des universités (2009 à 2011) et des mesures de décentralisation, qui correspondent pour l’essentiel à la décentralisation des personnels techniciens, ouvriers et de service (TOS) vers les collectivités territoriales (2008 et 2009). 74 Le protocole PPCR (parcours professionnels, carrières et rémunérations), signé en novembre 2015, prévoit une refonte progressive des grilles indiciaires et l’incorporation dans le traitement principal (et donc la soumission aux cotisations sociales) de certaines primes.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 L’impact des mesures générales est quant à lui très faible en 2019 (+ 11 M€), de même que l’effet du schéma d’emplois (+ 11 M€)75, l’effet des suppressions de postes réalisées en 2019 étant pour une large part compensé par l’extension en année pleine de l’effet des créations de postes de 2018 dans les ministères considérés comme prioritaires.
 
@@ -1763,7 +1718,6 @@ La progression de la masse salariale a ensuite ralenti en 2018. Cet exercice a t
 L’exercice 2019 est marqué par une baisse des effectifs. La LFI pour 2019 prévoyait la suppression nette de 1 571 emplois, avec des disparités importantes entre ministères. Pour la première fois depuis 2012, des suppressions de postes étaient prévues au ministère de l’éducation nationale (- 1 800 ETP). Les suppressions de postes se poursuivaient dans plusieurs ministères, notamment aux ministères de l’action et des comptes publics (- 1 947 ETP) et de la transition écologique et solidaire (- 811 ETP). Toutefois, les effectifs continuaient à augmenter aux ministères de l’intérieur (+ 2 153 ETP), de la justice (+ 1 300 ETP) et des armées (+ 1 000 ETP).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ###### Graphique n° 27 : évolution du nombre de postes entre 2012 et 2019
 
@@ -1794,7 +1748,6 @@ La masse salariale du ministère de l’éducation nationale a augmenté de 13,7
 Entre 2012 et 2017, la hausse de la masse salariale résulte, à parts quasi égales, de l’augmentation du nombre d’emplois et de celle du niveau de rémunération moyen. L’accroissement de la masse salariale a ainsi été porté par la revalorisation du point d’indice et, dans une moindre mesure, par les effets du protocole PPCR, dont les deux tiers du coût sont concentrés sur le périmètre de l’éducation nationale, de l’enseignement supérieur et de la recherche. La progression de la masse salariale s’est ensuite modérée, atteignant + 1,6 % en 2019 (après + 2,5 % en 2018 et + 4,0 % en 2017).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ###### Graphique n° 29 : schémas d’emploi de l’éducation nationale
 
@@ -1825,7 +1778,6 @@ Les créations nettes d’emplois de la mission Justice ont été inférieures e
 [^77]: 77 Les durées de formation avaient été réduites pour permettre une accélération des recrutements, comme prévu dans les Plat 1 et 2.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 c) Ministère des armées
 
@@ -1856,7 +1808,6 @@ Le rythme de progression des contributions au CAS Pensions versées en fonction 
 La succession d’exercices excédentaires depuis 2013 conduit à un solde cumulé de 7,9 Md€ fin 2019, représentant 1,6 mois de prestations. D’après les prévisions fournies dans le cadre du vote de la LFI pour 2020, le solde devrait s’établir à + 9,3 Md€ fin 2020, sans que cette situation ne préjuge de l’équilibre à moyen terme du système de pension des fonctionnaires.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ##### C - La stabilité des autres dépenses du budget général
 
@@ -1887,7 +1838,6 @@ En 2019, les dépenses d’investissement (12,4 Md€ en crédits de paiement) o
 [^78]: 78 Les loyers budgétaires consistaient en un dispositif de facturation interne aux administrations visant à les sensibiliser au coût de leur occupation du parc domanial de l’État. En 2019, il a été mis fin à ce dispositif pour les administrations civiles, entraînant mécaniquement une baisse des dépenses de fonctionnement de 0,9 Md€, comptabilisée en mesure de périmètre dans le projet de loi de finances pour 2019. La mission Gestion des finances publiques et des ressources humaines est la plus concernée (0,3 Md€). 79 Une partie des dépenses du PIA sont des dépenses de fonctionnement.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ###### Le programme d’investissements d’avenir : une normalisation budgétaire partielle, une montée en charge progressive
 
@@ -1916,7 +1866,6 @@ Néanmoins, la consommation des autorisations d’engagement et des crédits de 
 [^82]: 82 Au 30 septembre 2019. 83 Il s’agit d’un règlement anticipé, en 2018, d’une indemnité de contrat de 326 M€ (dont 295 M€ de titre 5) liée à l’abandon en 2014 du projet de taxe nationale sur les véhicules de transport de marchandise (dite « écotaxe »).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 <!-- tableau id=p110-t210 pages=110 -->
 - **Titre** : Tableau n° 20 : missions dont les dépenses d’investissement ont été significativement plus faibles que prévu (crédits de paiement, M€)
@@ -1954,7 +1903,6 @@ Les dépenses qui relèvent du périmètre des « dépenses pilotables de l’É
 Par conséquent, les normes de dépenses établies par la loi de programmation des finances publiques pour les années 2018 à 2022 (voir les définitions en annexe n° 3) n’ont été que partiellement respectées. Les contournements de la charte de budgétisation identifiés par la Cour sont moins nombreux et atteignent des montants moins importants.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ###### 1 - Des normes de dépenses partiellement respectées
 
@@ -1992,7 +1940,6 @@ LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 113
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 La sous-exécution de l’objectif fixé en LFI 2019 tient notamment au compte d’affectation spéciale Transition énergétique, dont les charges ont été revues à la baisse en LFR (- 575 M€88), et à la mission Action et transformation publiques (- 260 M€), dont la montée en charge plus lente que prévu conduit à reporter le décaissement des crédits.
 
@@ -2023,7 +1970,6 @@ Si l’objectif de dépenses pilotables de la loi de finances initiale a été r
 Source : Cour des comptes. Pour l’année 2019, la programmation de la LPFP est fournie à champ constant par rapport à la LFI pour 2019.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 En revanche, sur le périmètre des dépenses totales de l’État (Odete), plus large que celui de la norme pilotable, les plafonds prévus dans la LFI 2019 comme dans la LPFP ont été respectés. Les dépenses se sont élevées à 431,3 Md€, contre une prévision en LFI de 434,1 Md€ et un plafond 432,0 Md€ (à périmètre 2019) dans la LPFP. La sous-exécution de 2,8 Md€ par rapport à l’objectif de la LFI est en grande partie due à la moindre charge de la dette (- 1,8 Md€).
 
@@ -2065,7 +2011,6 @@ En 2019, les dépenses nettes du budget général se sont élevées à 330,3 Md�
 Le constat d’une exécution des dépenses proche de la programmation de la LFI recouvre en réalité, selon les missions, des situations de sous-exécution ou de sur-exécution. Les cinq missions (hors remboursements et dégrèvements) dont l’exécution dépasse la prévision présentent ensemble un dépassement de 1,9 Md€, soit près de deux fois plus qu’en 2018.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 <!-- tableau id=p118-t210 pages=118 -->
 - **Titre** : Tableau n° 23 : missions dont l’exécution s’écarte le plus de la LFI (crédits de paiement, M€)
@@ -2104,7 +2049,6 @@ Dans la continuité de ces mesures, la loi de programmation des finances publiqu
 [^93]: 93 Pour une analyse des évolutions des aides au logement depuis 2015, voir Cour des comptes, « Les aides personnelles au logement : des évolutions insuffisantes, une réforme à mettre en œuvre », Rapport public annuel, janvier 2020, La Documentation française, disponible sur www.ccomptes.fr. 94 Et non plus des revenus de l’année N-2. 95 En dépit de son appellation, la réforme concerne l’ensemble des aides personnelles au logement, à savoir les aides personnalisées au logement (APL), allocations de logement familiale (ALF) ou encore allocations de logement sociale (ALS).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Selon le Gouvernement, la mesure se traduirait par une économie de
 
@@ -2137,7 +2081,6 @@ L’amélioration de la budgétisation et de la gestion des risques budgétaires
 [^97]: 97 Cour des comptes, Le budget de l’État en 2018, mai 2019, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ###### 1 - Une poursuite de l’amélioration des prévisions de dépenses
 
@@ -2170,7 +2113,6 @@ La sous-budgétisation des surcoûts tenant aux Opex-Missint a atteint son nivea
 [^100]: 100 Les crédits ouverts par la loi de finances initiale au sein de la mission Immigration, asile et intégration ne couvrent ainsi que les deux tiers des dépenses de cette prestation, s’élevant en exécution à 498 M€. La Cour estime que la programmation des crédits relative à l’allocation pour demandeurs d’asile comporte des éléments d’insincérité. 101 La notion de « surcoût » ne s’entend donc pas ici comme un écart par rapport à une prévision mais comme un écart par rapport au coût de fonctionnement théorique des forces armées si elles n’étaient pas engagées.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Les remboursements perçus de la part d’organisations
 
@@ -2205,7 +2147,6 @@ Source : données direction du budget, calculs Cour des comptes
 [^103]: 103 Cour des comptes, Le budget de l’État en 2017, mai 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 La réserve de précaution a donné lieu à 3,6 Md€ de dégels pour consommation et à 2,4 Md€ de dégels pour annulation. Ces niveaux sont équivalents à ceux observés en 2018 (respectivement 2,8 Md€ et 2,0 Md€), ce qui confirme l’amélioration de la gestion des risques budgétaires.
 
@@ -2238,7 +2179,6 @@ Une démarche de mise en conformité de la dotation est néanmoins engagée. La 
 [^104]: 104 Cette réduction concerne les programmes 109 « Aide à l’accès au logement » (support budgétaire des aides personnelles au logement), 157 « Handicap et dépendance » (support des allocations et aides en faveur des personnes handicapées) et 302 « Inclusion sociale et protection des personnes » (support de la prime d’activité). Source : circulaire n° DF-1BE-19-3842 du 12 décembre 2019. 105 Les crédits sont mis à disposition par décret annulant les crédits sur la dotation et ouvrant un montant équivalent sur la mission concernée. 106 Il a été décidé lors de la discussion du PLF 2019 de transférer le financement de la prime à la conversion du compte d’affectation spéciale Aide à l’acquisition de véhicules propres au programme 174 de la mission Écologie, développement et mobilité durables (article 41 de la LFI pour 2019). 107 Ils financent diverses actions liées à la sécurité extérieure et intérieure de l'État.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 ##### C - Des reports de crédits contenus, des restes à payer qui poursuivent leur hausse
 
@@ -2271,7 +2211,6 @@ Les restes à payer sur le budget général (y compris fonds de concours et attr
 [^111]: 111 À l’exception de 2018, où les restes à payer se sont stabilisés par rapport à 2017, à hauteur de 110 Md€ (Cour des comptes, Rapport sur le budget de l’État en 2018, mai 2019, La Documentation française, disponible sur www.ccomptes.fr).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Ils augmentent également sur les missions Aide au développement (+ 1 Md€), qui porte des engagements croissants de l’Agence française de développement, et Écologie (+ 0,7 Md€), en raison d’engagements liés à la fermeture de la centrale nucléaire de Fessenheim. En sens inverse, les restes à payer de la mission Investissements d’avenir diminuent en 2019 (- 0,6 Md€), en cohérence avec le calendrier de mise en œuvre du PIA 3112.
 
@@ -2300,7 +2239,6 @@ Les crédits du budget général ouverts par la loi de finances pour 2019 se son
 L’amélioration sensible de la budgétisation des dépenses et de la gestion des risques observée en 2018 se confirme en 2019. Les sous-budgétisations identifiées s’établissent à 1,44 Md€, un niveau proche de celui de 2018 et très inférieur à celui des années précédentes. L’ajustement du niveau des crédits aux besoins a permis de limiter le niveau des crédits mis en réserve. Les ouvertures et annulations de crédits en cours de gestion, uniquement prévues par la LFR de fin d’année, demeurent nettement plus faibles que la moyenne constatée au cours des dix dernières années. En fin d’année, les dépenses du budget général ont été inférieures de 2,4 Md€ à la prévision initiale, avec une économie de 1,8 Md€ sur la seule charge de la dette.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 S’agissant des normes de dépenses, l’objectif défini par la loi de finances initiale sur le périmètre des dépenses pilotables a été respecté, mais l’ambition de réduire la cible de 1,5 Md€, annoncée par le Gouvernement en début d’année 2019 pour contribuer au financement des mesures décidées à la suite des mouvements sociaux de l’automne 2018, n’a pas été tenue : après réintégration des mesures de contournement de la norme, les dépenses pilotables se sont établies 0,7 Md€ en deçà de la cible de la LFI mais 0,8 Md€ au-dessus de l’objectif révisé. Sous l’effet de l’augmentation des dépenses en 2019, le plafond fixé par la loi de programmation des finances publiques sur le champ des dépenses pilotables a été dépassé de 3,3 Md€.
 
@@ -2325,7 +2263,6 @@ De surcroît, les moyens mis en œuvre par l’État dans la conduite des politi
 [^113]: 113 Somme des dépenses des budgets annexes et comptes spéciaux (données direction du budget, hors Pensions, Avances aux collectivités territoriales, Avances à divers services de l’État ou organismes chargés d’un service public, Participation de la France au désendettement de la Grèce, Participations financières de l’État, Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire, Exploitations industrielles des ateliers aéronautiques de l’État et Opérations avec le Fonds monétaire international).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : les moyens de l’État au service des politiques publiques
 
@@ -2366,7 +2303,6 @@ Dès lors, apprécier la dynamique d’ensemble des moyens financiers que l’É
 [^116]: 116 Cette observation illustre une difficulté générale que l’on rencontre dès lors que l’on souhaite mesurer l’évolution des dépenses de l’État sur un périmètre constant.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Les notes d’analyse de l’exécution budgétaire en 2019, poursuivant le chantier entrepris pour l’exécution 2018, se sont attachées à présenter l’ensemble des autres moyens financiers mobilisés pour la conduite de l’action publique. Elles témoignent de la variété des leviers financiers à disposition de l’État mais aussi de la place parfois modeste des crédits budgétaires dans le financement de certaines politiques publiques. À titre d’exemple, seuls 13,1 % des moyens financiers concourant à la mise en œuvre des politiques publiques portées par la mission Économie sont des crédits budgétaires.
 
@@ -2393,7 +2329,6 @@ Après ce retraitement, le montant total des dépenses des budgets annexes et co
 [^117]: 117 Il s’agit d’opérations résultant d’une activité de production de biens ou de prestation de services donnant lieu au paiement de redevances (cf. article 18 de la LOLF).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 <!-- tableau id=p138-t210 pages=138 -->
 - **Titre** : Tableau n° 25 : dépenses des budgets annexes et des comptes spéciaux en 2019 (Md€)
@@ -2438,7 +2373,6 @@ Les dépenses des budgets annexes et comptes spéciaux constituent une contribut
 [^119]: 119 Cour des comptes, note d’exécution budgétaire Contrôle de la circulation et du stationnement routier, 2018, disponible sur www.ccomptes.fr.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ###### 2 - Un pilotage insuffisant
 
@@ -2473,7 +2407,6 @@ La Cour recommande, dans la NEB pour 2019 du budget annexe Publications officiel
 [^121]: 121 Il retrace notamment les crédits concourant aux activités d’imprimerie, de documentation numérique, de maintenance des outils de production. 122 La LOLF permet de déroger au principe de non-affectation des recettes pour permettre le financement d’une activité de production de biens ou de prestation de services donnant lieu au paiement de redevances.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Similairement, la Cour propose, dans la NEB pour 2019 du compte d’affectation spéciale Contrôle de la circulation et du stationnement routier, soit de le supprimer, soit d’en réviser le périmètre et l’architecture. Créé par la loi de finances pour 2006, le compte n’atteint en effet pas l’objectif qui lui était fixé de lisibilité de l’usage des recettes des amendes issues de la verbalisation par radar. Il n’intègre pas l’ensemble des recettes issues de la verbalisation des infractions de circulation et de stationnement et, inversement, verse 35 % de ses recettes à un programme sans rapport avec la sécurité routière123.
 
@@ -2504,7 +2437,6 @@ Les taxes affectées constituent un ensemble hétérogène. Une partie de cette 
 [^126]: 126 Le principe d’universalité est défini à l’article 6 de la LOLF, qui prévoit : « Le budget décrit l’ensemble des recettes et des dépenses budgétaires. Il est fait recette du montant intégral des produits sans contraction entre les recettes et les dépenses. L’ensemble des recettes assurant l’ensemble des dépenses, toutes les recettes et toutes les dépenses sont retracées sur un compte unique ». 127 Conseil des prélèvements obligatoires, La fiscalité affectée : constats, enjeux et réformes, 2013. 128 Annexe Voies et moyens du PLF 2019, tome I.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 Au total, en 2019, de l’ordre de 150 impositions de toutes natures sont affectées à des tiers autres que les collectivités territoriales et les organismes de sécurité sociale, pour un montant total de 30,2 Md€ (contre 214 taxes recensées en 2013 pour un montant équivalent).
 
@@ -2541,7 +2473,6 @@ Source : Cour des comptes (données PLF pour les années 2014 à 2019).  * Pour 
 [^130]: 130 Un écrêtement de plus de 1,1 Md€ est prévu sur cette même affectation en 2020 (source : PLF pour 2020, Voies et moyens, Tome 1). 131 Ils correspondent à 16,9 % des concours financiers qui leur sont versés par l’État.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ##### C - Une démarche de simplification de la fiscalité affectée à poursuivre
 
@@ -2578,7 +2509,6 @@ Enfin, le CPO recommande de renouveler et d’enrichir les outils de pilotage de
 [^135]: 135 Conseil des prélèvements obligatoires, Les taxes affectées : un instrument à mieux encadrer, 2018.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ### Des dépenses fiscales en progression et rarement évaluées
 
@@ -2637,7 +2567,6 @@ En outre, depuis 2015, le chiffrage du coût des dépenses fiscales en année n 
 [^137]: 137 Définies selon le tome II de l’annexe Voies et moyens des projets de loi de finances, qui les présente et évalue leur coût, comme « les dispositions fiscales dérogatoires induisant un coût pour le budget de l’État ».
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 La révision à la hausse de 1,2 Md€ du coût global des dépenses fiscales en 2019 entre l'estimation en PLF pour 2019 et celle réalisée en PLF pour 2020 résulte avant tout de mesures nouvelles, que ne compense pas une baisse due à une mesure exceptionnelle de périmètre portant sur les dépenses fiscales relatives aux taux réduits de TVA.
 
@@ -2666,7 +2595,6 @@ Après une relative stabilité en 2014 et 2015, la hausse du coût des dépenses
 Le nombre de dépenses fiscales ayant eu un impact budgétaire en 2019 est estimé à 441 par l’administration. Le coût des dépenses fiscales est particulièrement concentré : les 15 premiers dispositifs représentent plus de 57,3 % du total estimé pour 2019, soit 56,95 Md€ selon le chiffrage du PLF pour 2020.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 <!-- tableau id=p152-t198 pages=152 -->
 - **Titre** : Tableau n° 28 : les 15 principales dépenses fiscales en 2019 (M€)
@@ -2716,7 +2644,6 @@ La LPFP 2014-2019 prévoyait un double plafonnement, en montant, du coût total 
 [^139]: 139 Chiffrage définitif du PLF pour 2020. 140 Selon les termes du Tome 2 de l’annexe Voies et moyens du PLF pour 2020, « Les dépenses fiscales s’analysent comme “des dispositions législatives ou réglementaires dont la mise en œuvre entraîne pour l’État une perte de recettes et donc, pour les contribuables, un allégement de leur charge fiscale par rapport à ce qui serait résulté de l’application de la norme, c’est-à-dire des principes généraux du droit fiscal français ». Or cette norme est par nature conventionnelle, et certaines dérogations, dès lors qu’elles sont durables, peuvent finir par être considérées comme faisant partie de la norme de l’impôt.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 La LPFP 2018-2022 a fixé un plafond, désormais exprimé en pourcentage, examinant le rapport entre le coût annuel des dépenses fiscales et la somme des recettes fiscales du budget général, nettes des remboursements et dégrèvements, et des dépenses fiscales141.
 
@@ -2749,7 +2676,6 @@ En matière d’évaluation des dépenses fiscales, les trois dernières lois de
 Enfin, l’identification du nombre de bénéficiaires, première étape d’une démarche évaluative, n’est pas disponible pour près de la moitié (224 sur 468) des dépenses fiscales recensées, représentant ensemble un tiers du coût des dépenses fiscales. Dans le même temps, un certain nombre de dispositifs bénéficient à un nombre élevé de contribuables et leur identification exacte serait d’un intérêt limité143.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 La carence dans l’évaluation porte sur des dispositifs de toutes natures et montants, y compris parmi les plus coûteux.
 
@@ -2788,7 +2714,6 @@ Un certain nombre de dépenses fiscales du programme 304 Inclusion sociale et pr
 [^145]: 145 Le programme 134 compte trois objectifs : « renforcer l’efficacité des aides aux entreprises », qui porte sur le soutien offert par Bpifrance, « améliorer l’efficacité du soutien public à l’internationalisation des entreprises », auquel est rattaché l’action de Business France et de Bpifrance Assurance Export, et « assurer le fonctionnement loyal et sécurisé des marchés », destiné notamment à évaluer l’action de la DGCCRF.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ###### Les dépenses fiscales défavorables à l’environnement
 
@@ -2823,7 +2748,6 @@ Cet objectif ne s’est toutefois pas traduit par un suivi précis de ces fonds 
 [^148]: 148 Le budget de l’État en 2017, résultats et gestion, mai 2018 et Le budget de l’État en 2018, résultats et gestion, mai 2019, La Documentation française, disponibles sur www.ccomptes.fr. 149 Le fonds d’urgence en faveur du logement et le fonds d’appui aux politiques d’insertion. 150 IGF-IGAS-CGAAER, La création d’un fonds d’aide aux victimes de produits phytopharmaceutiques, janvier 2018. 151 IGF CGEDD-IGA, La recomposition du littoral, mars 2019.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 ###### Des moyens financiers très significatifs : l’exemple de la mission Cohésion des territoires
 
@@ -2858,7 +2782,6 @@ La dotation en capital de ce fonds avec des titres d’entreprises détenues par
 Créé en 2012, le fonds national d’accompagnement vers et dans le logement est un fonds géré par la Caisse de garantie du logement locatif social (CGLLS), pour le compte de l’État. Il dispose en recettes des astreintes prononcées à l’encontre de l’État par le juge administratif au titre du droit au logement opposable. Il finance des actions d’accompagnement et de gestion locative adaptée en faveur des publics prioritaires, sur le fondement de conventions passées avec des associations.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 Ce fonds, dont le montage complexe a été régulièrement critiqué154, permet à l’État de récupérer les astreintes prononcées à son encontre au titre du droit au logement opposable (27 M€ en 2019155). Le caractère circulaire du fonds n’est pas satisfaisant. La politique d’accompagnement vers le logement pourrait être financée directement par le budget général sans transiter par ce fonds.
 
@@ -2887,7 +2810,6 @@ Dans le cadre de la stratégie nationale de prévention et de protection de l’
 [^157]: 157 Cour des comptes, note d’exécution budgétaire de la mission Solidarité, insertion et égalité des chances en 2019, disponible sur www.ccomptes.fr. 158 Cour des comptes, notes d’exécution budgétaire du compte d’affectation spéciale Participations financières de l’État en 2018 et en 2019 ; Le budget de l'État en 2018 (résultats et gestion), mai 2019, La Documentation française. Documents disponibles sur www.ccomptes.fr.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2958,7 +2880,6 @@ Le suivi porte sur la mise en œuvre des dix recommandations formulées dans le 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 ###### 1 - Recommandations relatives à la présentation des lois de finances
 
@@ -2999,7 +2920,6 @@ programmes auxquels elles sont rattachées (n° 8), la direction du budget parta
 Les recommandations n° 9 et 10 du RBDE pour 2018 (recommandations nouvelles) relatives aux fonds sans personnalité juridique, la première invitant à effectuer une revue d’ensemble de ces fonds et la seconde à rattacher au budget de l’État les opérations du Fonds pour l’innovation et l’industrie, ne sont pas mises en œuvre mais recueillent l’accord de la direction du budget ; la Cour les reconduit.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 La recommandation n° 7 du RBDE pour 2017, relative à la mise en place d’un dispositif de suivi infra-annuel de la norme, est mise en œuvre, selon la direction du budget, dès lors qu’un suivi de la norme pour l’année en cours est présenté au moment du programme de stabilité en avril, puis du projet de loi de finances rectificative de fin d'année en novembre. L’information est en effet disponible en cours d’année ; la Cour considère que la mise en œuvre est en cours. Cette recommandation du RBDE pour 2017 n’a pas été reconduite dans le RBDE pour 2018.
 
@@ -3050,7 +2970,6 @@ Au terme de cette troisième et dernière année de suivi, 34 recommandations co
 Le taux de recommandations mises en œuvre passe de 54 % à 60 %, cette augmentation portant en totalité sur la catégorie « totalement mises en œuvre ». Le taux de recommandations non mises en œuvre diminue nettement, passant de 34 % à 20 %. Le taux de refus augmente légèrement, de 10 % à 12 %, et la proportion des recommandations devenues sans objet augmente de 2 % à 8 %.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 ##### C - Le suivi des recommandations des NEB pour 2018
 
@@ -3212,7 +3131,6 @@ T2 ..................... Titre 2 (dépenses de personnel)
 <!-- /sommaire -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 #### Annexe n° 1 : les subventions exceptionnelles accordées aux communes
 
@@ -3262,7 +3180,6 @@ Les articles L. 2335-2 et D. 2335-3 du code général des collectivités territo
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 #### Annexe n° 2 : relations financières entre l’État et la protection sociale
 
@@ -3316,7 +3233,6 @@ ANNEXES 181
 * Le coût 2019 est celui supporté par les régimes au titre des mesures faisant l’objet d’une compensation. Les versements budgétaires de l’État au titre de 2019 permettent d’apprécier le respect du principe de neutralité en trésorerie fixé par l’art. L. 139-2 du code de la sécurité sociale. Source : Cour des comptes à partir de l’état semestriel des relations financières entre l’État et la sécurité sociale au 31 décembre 2019 (champ : tous régimes de base).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 <!-- tableau id=p182-t210 pages=182 -->
 - **Titre** : Tableau n° 35 : les principales exonérations de cotisations sociales prises en charge par l’État (coût* et compensation)
@@ -3353,7 +3269,6 @@ Les normes de dépenses établies par la loi de programmation des finances publi
 Cette nouvelle définition présente des progrès notables mais continue d’exclure des dépenses pour lesquelles des marges de manœuvre existent, comme les décaissements des opérateurs dans le cadre des PIA.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 #### Annexe n° 4 : les obligations assimilables du Trésor, « émissions de référence »
 
@@ -3374,7 +3289,6 @@ ANNEXES 185
 ###### et dates des adjudications de l'OAT « 0,50 % mai 2029 »
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 #### Annexe n° 5 : les impôts et taxes affectés à des tiers autres que les organismes de sécurité sociale et les collectivités territoriales
 
@@ -3433,7 +3347,6 @@ ANNEXES 187
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 <!-- tableau id=p188-t223 pages=188 -->
 - **Titre** : Annexe n° 7 : évolution des sous-budgétisations identifiées, par rapport à 2018 (M€)
@@ -3478,7 +3391,6 @@ ANNEXES 189
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 #### Annexe n° 9 : les fonds de concours et attributions de produits
 
@@ -3535,7 +3447,6 @@ Source : lois de finances initiales et de règlement des exercices 2008 à 2017,
 Les dépenses sur FDC et ADP sont plus dynamiques que celles du budget général. Leur part dans la hausse annuelle des dépenses brutes du budget général augmente (4,7 % en 2017, 5,6 % en 2018 et 20,3 % en 2019, cf. graphique infra). Leur part dans le total des dépenses nettes du budget général est ainsi passé de 1,3 % en 2017 à 1,7 % en 2019.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 <!-- tableau id=p192-t212 pages=192 -->
 - **Titre** : Graphique n° 49 : composition de la hausse des dépenses du budget général en 2017, 2018 et 2019 (CP en Md€)
@@ -3606,7 +3517,6 @@ Proposition n° 7 : Doter l’État de moyens de pilotage infra-annuels des taxe
 Proposition n° 8 : Confier la collecte à l’État ou aux Urssaf, sauf si l’affectataire recouvre des taxes dont les bénéficiaires ne sont pas des bénéficiaires des interventions financées par ces taxes.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 <!-- tableau id=p194-t241 pages=194 -->
 - **Titre** : Annexe n° 11 : liste des budgets annexes et comptes spéciaux en 2019
@@ -3664,7 +3574,6 @@ Proposition n° 8 : Confier la collecte à l’État ou aux Urssaf, sauf si l’
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 <!-- tableau id=p196-t223 pages=196 -->
 - **Titre** : Annexe n° 12 : suivi des recommandations des RBDE pour 2017 et 2018
@@ -3711,7 +3620,6 @@ Proposition n° 8 : Confier la collecte à l’État ou aux Urssaf, sauf si l’
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 <!-- p. 199 -->
 
@@ -3738,7 +3646,6 @@ ANNEXES 199
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 <!-- tableau id=p200-t160 pages=200 -->
 | Mission › Travail et | Recommandation (formulation au sein de la NEB 2017) › Prendre en compte pour le vote de la loi de finances initiale les prévisions les plus récentes de dépenses en matière d’allocations | 1ère publi-cation | N° reco réfé-ré | Degré de mise en œuvre dans la NEB sur 2019 › Refus de | Devenir de la recomman-dation |
@@ -3786,7 +3693,6 @@ ANNEXES 199
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 <!-- p. 203 -->
 
@@ -3810,7 +3716,6 @@ ANNEXES 199
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 <!-- tableau id=p204-t160 pages=204 -->
 | Mission | Recommandation (formulation au sein de la NEB 2017) › Doter le secrétaire général d’outils de pilotage des effectifs et de la masse salariale | 1ère publi-cation | N° reco réfé-ré | Degré de mise en œuvre dans la NEB sur 2019 › Mise en | Devenir de la recomman-dation |
@@ -3867,7 +3772,6 @@ Je me réjouis que la Cour confirme pour 2019 l’amélioration de la qualité d
 Au final, la dépense de l’État a été inférieure de 1,0 Md€ au plafond fixé en LFI sur le champ de la norme de dépenses pilotables, conformément aux prévisions inscrites dans le projet de loi de finances rectificative et dans la fourchette déterminée par le Premier ministre afin de financer les mesures d’urgences économiques et sociales annoncées par le Président de la République en décembre 2018. Cet effort a également permis de financer les deux principaux aléas rencontrés en cours de gestion, une dynamique de la prime d’activité encore plus forte qu’anticipé et le décalage de la réforme de la contemporanéisation au revenu des aides personnelles au logement. Je souligne que l’exécution s’est déroulée dans des conditions saines, notamment mesurables par le niveau de reports généraux (hors fonds de concours), au plus bas depuis l’entrée en vigueur de la LOLF ce qui confirme la maîtrise des reports de charges. Enfin, en
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 2019, si les dépenses pilotables ont été supérieures au plafond fixé par la loi de programmation des finances publiques (LPFP) de janvier 2018 pour l’annuité 2019, compte tenu des décisions prises pour répondre à la crise sociale, la progression de dépenses totales de l’État (Odete), qui porte sur un champ plus large, a elle été inférieure au plafond prévu en LPFP. J’attire en outre l’attention de la Cour sur la mise en œuvre de réformes importantes et génératrices d’économies structurelles en 2019, comme celle de l’audiovisuel public ou de la baisse du nombre de contrats aidés.
 

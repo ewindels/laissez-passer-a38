@@ -1255,7 +1255,6 @@ Les soldes présentés ici diffèrent des soldes comptables dans la mesure où i
 # PARTIE II « OBJECTIFS / RÉSULTATS »
 
 <!-- p. 44 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : assurer un niveau de vie adapté aux retraités.
 
@@ -1292,7 +1291,6 @@ Les revenus d’activité et les pensions, tous régimes confondus, sont évalu�
 Compte tenu de sa source, cet indicateur est fourni avec retard : les données relatives à l’année n ne sont pas disponibles avant l’automne de l’année N+ 2 (pour le projet de LFSS de l’année N+ 3).
 
 <!-- p. 46 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : assurer un niveau de vie adapté aux retraités.
 
@@ -1337,7 +1335,6 @@ Il convient cependant de relever que la mesure de cet indicateur à l’aide de 
 Pour l’analyse du périmètre des revenus susceptibles d’être pris en compte, se reporter au quatrième rapport du COR adopté en janvier 2007 (pages 47 et suivantes). En particulier, les différentes études citées par le Conseil relatives à l’intégration des dépenses de santé dans l’analyse concluent à des effets modestes sur le niveau de vie moyen relatif des personnes âgées (de -1 point à +3 points en 1990, selon la méthodologie considérée).
 
 <!-- p. 48 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : assurer un niveau de vie adapté aux retraités.
 
@@ -1380,7 +1377,6 @@ Quelles que soient les hypothèses retenues, les cas-types présentés correspon
 Précisions méthodologiques : tous les montants sous-jacents sont en euros courants. Les taux de remplacement atteints en 2008 sont sensibles à l’hypothèse de revalorisation des pensions au 1er janvier 2008 ; ils sont légèrement différents de ceux publiés dans le quatrième rapport du COR, ces derniers étant fondés sur des montants en euros constants.
 
 <!-- p. 50 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : assurer un niveau de vie adapté aux retraités.
 
@@ -1419,7 +1415,6 @@ Aux termes de la loi du 21 août 2003, le coefficient de revalorisation des pens
 Précisions méthodologiques : l’indicateur retenu permet d’approcher l’évolution du pouvoir d’achat des pensions à condition que le niveau des prélèvements pesant sur celles-ci – CSG, CRDS et, pour les régimes complémentaires, cotisation d’assurance maladie – reste stable.
 
 <!-- p. 52 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : assurer un niveau de vie adapté aux retraités.
 
@@ -1458,7 +1453,6 @@ Précisions méthodologiques : l’enquête annuelle auprès des caisses de retr
 Il est à noter que les montants présentés ici sont sensiblement inférieurs pour les hommes à ceux publiés par le COR dans son quatrième rapport. En effet, l’indicateur prend en compte ici l’ensemble des retraités et non les seuls retraités nés en France et âgés de 60 ans et plus. L’écart s »explique par le fait que les retraités d’une caisse française nés à l’étranger ont des pensions moyennes nettement moins élevées du fait de carrières incomplètes effectuées en France.
 
 <!-- p. 54 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite .
 
@@ -1485,7 +1479,6 @@ Construction de l’indicateur : l’indicateur, à construire, rapporte le nomb
 Précisions méthodologiques : le fait de retenir un indicateur sous forme de proportion permet de neutraliser, d’une année à l’autre, l’impact dû à la variabilité des effectifs des cohortes des populations éligibles à la mesure.
 
 <!-- p. 55 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
 
@@ -1512,7 +1505,6 @@ Construction de l’indicateur : l’indicateur, à construire, rapporte le nomb
 Précisions méthodologiques : de même que pour l’indicateur n°2-1, le fait de se référer à une proportion permet de neutraliser, d’une année à l’autre, l’impact dû à la variabilité des effectifs des cohortes des populations éligibles à la mesure.
 
 <!-- p. 56 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
 
@@ -1558,7 +1550,6 @@ Construction de l’indicateur : l’indicateur reprend les départs en retraite
 Précisions méthodologiques : champ CNAV. L’extension de l’indicateur aux régimes alignés se heurte à la difficulté du dénombrement des doubles comptes, c’est-à-dire des personnes qui perçoivent une pension de plusieurs de ces régimes. Les chiffres sur les effectifs de nouveaux bénéficiaires de retraites anticipée « longues carrières » en fin d’années 2004, 2005 et 2006 sont issues du Système National des Statistiques Prestataires (SNSP). La donnée pour 2007 découle des prévisions menées pour la Commission des comptes de la Sécurité sociale de septembre 2007.
 
 <!-- p. 58 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
 
@@ -1631,7 +1622,6 @@ Construction de l’indicateur : l’indicateur retenu donne la répartition du 
 Précisions méthodologiques : champ CNAV – métropole. Pour les années 2003 à 2006, il s’agit de taux mesurés l’année d’attribution de la pension, qui peut être différente de celle de la date d’effet. Les données sont issues des statistiques de la CNAV, disponibles chaque année pour l’année N-1.  Pour 2006, il s’agit des attributions du premier semestre uniquement.
 
 <!-- p. 62 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
 
@@ -1670,7 +1660,6 @@ Construction de l’indicateur : cet indicateur est construit sur la durée moye
 Précisions méthodologiques : champ CNAV – métropole et DOM. Il s’agit de la durée moyenne tous régimes non limitée des assurés (droit commun et retraites anticipées), dont la pension de droit direct contributif prend effet au cours de l’année considérée. Les durées moyennes sont issues des projections réalisées pour la Commission des comptes de la Sécurité sociale de septembre 2007. Elles sont observées en 2004 et 2005, partiellement projetées en 2006 et projetées pour 2007.
 
 <!-- p. 64 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
 
@@ -1697,7 +1686,6 @@ Construction de l’indicateur : l’indicateur vise à suivre le nombre d’ass
 Précisions méthodologiques : source CNAV.
 
 <!-- p. 66 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
 
@@ -1738,7 +1726,6 @@ Construction de l’indicateur : le nombre de versements pour la retraite compre
 Précisions méthodologiques : données de source CNAV. Le barème appliqué lors du calcul du montant du rachat dépend de la date de la demande d’évaluation. Ainsi, une partie des versements effectués une année donnée font référence aux barèmes des années précédentes.
 
 <!-- p. 68 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : garantir la solidarité entre retraités
 
@@ -1781,7 +1768,6 @@ Pour l’année 2005, la proportion des titulaires de l’allocation supplément
 Précisions méthodologiques : source DREES L’allocation supplémentaire du minimum vieillesse – bénéficiaires au 31 décembre 2005 n°105, décembre 2006 et numéros précédents. Effectifs France entière, arrondis au millier près. Les effectifs présentés portent sur les régimes suivants : CNAVTS, Mutualité sociale agricole (exploitants et salariés agricoles), Caisse des Dépôts et Consignations (Service de l’allocation spéciale vieillesse, FSPOEIE pour les ouvriers de l’Etat, CNRACL pour les personnels fonctionnaires des collectivité locales et des hôpitaux), ORGANIC (commerçants), CANCAVA (artisans), ENIM (marins), CAVIMAC (cultes), SNCF et CANSSM (mines) et sur les fonctionnaires de l’Etat et les autres régimes spéciaux (RATP, EDF/GDF, SEITA, CRPCEN, CCIP…).
 
 <!-- p. 70 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : garantir la solidarité entre retraités
 
@@ -1809,7 +1795,6 @@ Précisions méthodologiques : l’indicateur portant sur le taux de pauvreté d
 Les revenus d’activité et les pensions sont évalués nets des prélèvements sociaux, mais bruts des impôts. Il est à noter que les valeurs présentées dans l’annexe associée au PLFSS 2007 reposait sur un concept plus étroit de la pauvreté (50% du revenu médian), les taux de pauvreté affichés apparaissent inférieurs.
 
 <!-- p. 72 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : garantir la solidarité entre retraités
 
@@ -2193,7 +2178,6 @@ En tout état de cause, le mécanisme décrit n’est pas purement automatique. 
 Précisions méthodologiques : données de source INSEE, La situation démographique en 1999 (et numéros suivants relatifs aux années 2000 à 2005) pour les valeurs de l’espérance de vie à 60 ans, tous sexes confondus, utilisées dans le calcul du ratio (champ métropole). Il convient de noter que l’espérance de vie qui sert de référence au titre de l’année n, publiée cinq ans auparavant (n-5), porte sur une période triennale antérieure (n-7 à n-9). En effet, l’INSEE publie avec quasiment deux ans de décalage ces données ; celles-ci sont relatives à une triennale pour des raisons de lissage, qui permet de neutraliser l’effet d’évènements exceptionnels tels une épidémie de grippe ou une canicule.
 
 <!-- p. 90 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°5 : garantir la viabilité financière des régimes de retraite.
 

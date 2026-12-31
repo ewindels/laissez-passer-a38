@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Développement agricole et rural
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### DÉVELOPPEMENT AGRICOLE ET RURAL
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2014 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -109,7 +106,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 ÉQUILIBRE DU COMPTE ET RECETTES Développement agricole et rural Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -129,7 +125,6 @@ Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -142,7 +137,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Développement agricole et rural Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -166,7 +160,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -182,7 +175,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Développement agricole et rural Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -198,7 +190,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 775 -->
 
 # Développement et transfert en agriculture
 
@@ -216,7 +207,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -241,7 +231,6 @@ L’objectif stratégique du programme 775 retenu pour la programmation 2014-202
 A cet objectif est associé l’indicateur unique intitulé « Part d’ETP consacrée aux actions prioritaires du PNDAR contribuant directement à l’agro-écologie, par les organismes bénéficiaires du programme 775 ». Il tient compte du pourcentage d'ETP consacrés aux thématiques prioritaires principales (conception et conduite de systèmes de production basés sur les principes de l’agro-écologie, anticipation et adaptation aux dynamiques globales de changement) du Programme national de développement agricole et rural.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Développement et transfert en agriculture Programme n° 775 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -250,7 +239,6 @@ A cet objectif est associé l’indicateur unique intitulé « Part d’ETP cons
 ### INDICATEUR 1.1 Part d'ETP consacrée aux actions prioritaires du PNDAR contribuant directement à l'agro-écologie, par les organismes bénéficiaires du programme 775
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -279,7 +267,6 @@ L’objectif principal du programme consiste à fournir aux agriculteurs les él
 Cet indicateur a été introduit pour la première fois dans le PAP 2014. On estime qu'en 2014, deux tiers des ETP de ces organismes ont été consacrés à l'agro-écologie ce qui est conforme à la cible de plus de 50 % visée pour 2015. Les résultats définitifs de l'indicateur ne seront connus qu’en juin 2015 à l’issue des assemblées générales des organismes bénéficiaires, auxquels ils rendent compte de la réalisation de leurs programmes. Les données ainsi validées lors des assemblées générales qui se tiennent entre mars et avril N+1 ne parviennent à la DGPAAT qu’en juin N.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -318,7 +305,6 @@ Cet indicateur a été introduit pour la première fois dans le PAP 2014. On est
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -349,7 +335,6 @@ Cet indicateur a été introduit pour la première fois dans le PAP 2014. On est
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -369,7 +354,6 @@ Cet indicateur a été introduit pour la première fois dans le PAP 2014. On est
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -398,7 +382,6 @@ Cet indicateur a été introduit pour la première fois dans le PAP 2014. On est
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -437,7 +420,6 @@ La LFI 2014 prévoyait des crédits à hauteur de 125 500 000 € pour le CASDAR
 - 71 339 107 € en CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p024-t152 pages=24 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -454,7 +436,6 @@ La LFI 2014 prévoyait des crédits à hauteur de 125 500 000 € pour le CASDAR
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -490,7 +471,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -499,7 +479,6 @@ La majorité des dossiers financés par le CASDAR est payée en deux ans, à hau
 Sur les 12,4 M€ non couverts par des paiements au 31 décembre 2014, seuls 12 535 € concernent la fonction support, le reste relevant de l’action « développement et transfert ».
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -548,7 +527,6 @@ Ces crédits ont été imputés par erreur et relèvent de la sous action 02 (fo
 Ces crédits relèvent de la catégorie « transferts aux autres collectivités ». Il s‘agit d’une erreur d’imputation.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITES AE = 61 239 857 € CP = 60 867 622€
 
@@ -586,7 +564,6 @@ Le programme pluriannuel 2014-2020 en faveur du progrès génétique animal se d
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 29 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -629,7 +606,6 @@ La fonction support du programme 775 couvre :
 - les frais relatifs à des actions de communication.
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 776 -->
 
 # Recherche appliquée et innovation en agriculture
 
@@ -647,7 +623,6 @@ La fonction support du programme 775 couvre :
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -682,7 +657,6 @@ Ces modalités complètent le dispositif existant ; ainsi en 2014, le programme 
 - les appels à projets : chaque année, des thématiques de recherche sont définies par le ministre chargé de l’agriculture, en tenant compte des besoins des filières professionnelles et des attentes de la société. Ces appels à projets sont largement ouverts : peuvent notamment y répondre les organismes de recherche, les instituts techniques, les établissements d’enseignement agricole, les chambres d’agriculture, les associations professionnelles, les bureaux d’études, etc. Les opérations financées sont choisies après évaluation par un jury ou par des comités scientifiques. Ces appels à projets annuels sont lancés dans des délais permettant d’engager l’ensemble des actions au cours de l’année civile.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Recherche appliquée et innovation en agriculture RAPPORT ANNUEL DE PERFORMANCES Programme n° 776 33 -->
 
 En 2014, cinq appels à projets ont été financés par le programme 776 : « innovation et partenariat », « recherche technologique pour la compétitivité et la durabilité des filières, de la production à la commercialisation », « semences et sélection végétale », « réseaux mixtes technologiques (RMT) », et « projets pilotes pour la transition agro-écologique des exploitations agricoles et ateliers technologiques des établissements d’enseignement agricole » qui s’inscrit dans le plan « enseigner à produire autrement » du projet agro-écologique du ministère de l’agriculture, de l’agroalimentaire et de la forêt. Les établissements d’enseignement technique agricole peuvent participer à ces projets dans le cadre de leur mission « Développement, expérimentation et innovation ».
 
@@ -697,7 +671,6 @@ En 2014, cinq appels à projets ont été financés par le programme 776 : « in
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -729,7 +702,6 @@ Aussi, la part des financements portant principalement sur des problématiques d
 Après avoir enregistré une forte progression de 13,5 points en 2013, la part des appels à projets impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT) se stabilise à 52,8% conformément à la prévision actualisée 2014. Cette stabilité ne sera que temporaire dans la mesure où les RMT « nouvelle génération » agréés pour la période 2014-2018 commencent à travailler ensemble, notamment sur les questions touchant aux modalités de soutien des projets « Innovation et partenariat ». Par ailleurs, une grande majorité (71%) des projets « Recherche technologique » lauréats associe des UMT.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -768,7 +740,6 @@ Après avoir enregistré une forte progression de 13,5 points en 2013, la part d
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -799,7 +770,6 @@ Après avoir enregistré une forte progression de 13,5 points en 2013, la part d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 37 -->
 
 <!-- tableau id=p037-t237 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -820,7 +790,6 @@ Après avoir enregistré une forte progression de 13,5 points en 2013, la part d
 (*) y.c. FDC et ADP
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -841,7 +810,6 @@ Après avoir enregistré une forte progression de 13,5 points en 2013, la part d
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -880,7 +848,6 @@ La LFI 2014 prévoyait des crédits à hauteur de 125 500 000 € pour le CASDAR
 - 104 254 047 € en CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p040-t152 pages=40 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -899,7 +866,6 @@ La LFI 2014 prévoyait des crédits à hauteur de 125 500 000 € pour le CASDAR
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -935,14 +901,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant des engagements non couverts par des CP au 31 décembre 2014 correspond à l’échéancier de paiement des programmes de développement agricole et rural des instituts techniques agricoles et à leurs actions d’accompagnement, qui se déroulent sur un à deux ans, ainsi qu’aux projets sélectionnés dans le cadre d’appel à projets, qui se déroulent sur trois ans et demi.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -984,7 +948,6 @@ Ce mode de financement concerne les projets de recherche à moyen et long terme 
 - « innovation et partenariat » (8 M€ en AE) : il vise à mobiliser les acteurs du développement agricole et rural sur des projets de recherche appliquée et d’innovation conduits en partenariat, dont l’objet est la production de résultats opérationnels sous une forme facilement communicable aux agriculteurs ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - « recherche technologique pour la compétitivité et la durabilité des filières, de la production à la commercialisation » (3 M€ en AE) : il constitue une évolution de l’appel à projets « recherche finalisée » en ce qui concerne d’une part les thématiques, du fait d’une orientation plus marquée sur les questions technologiques (capteurs, outils d’aide à la décision, mesures…) et d’autre part, une ouverture au partenariat avec les instituts techniques agro-industriels afin de favoriser le décloisonnement des activités de recherche des instituts techniques agricoles et des instituts techniques agro-industriels ;
 
@@ -1014,7 +977,6 @@ Ce programme, qui était antérieurement financé en totalité sur le programme 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 45 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

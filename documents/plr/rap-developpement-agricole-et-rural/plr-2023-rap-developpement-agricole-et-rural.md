@@ -102,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Développement agricole et rural
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -117,7 +116,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -134,7 +132,6 @@ La structuration unique des acteurs de la recherche et du développement pour le
 - le programme 776 pour le volet « recherche appliquée et innovation en agriculture » : il a pour objectif d’orienter les structures chargées de la recherche appliquée en agriculture vers la conception et la mise à disposition d’innovations finalisées nécessaires à la transition agroécologique et à la conduite des projets répondant aux enjeux prioritaires définis dans le PNDAR. En particulier, il soutient les projets contribuant à la reconception des systèmes agricoles classiques et/ou permettant la substitution d’intrants fossiles et de synthèse par des solutions fondées sur les principes de l’agroécologie. Il mobilise principalement le réseau des instituts techniques agricoles (ITA), en encourageant les dynamiques inter-instituts, ainsi que l’ensemble des acteurs du continuum « recherche, enseignement et développement » dans le cadre de projets partenariaux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 En 2023, le CASDAR était doté d’un budget de 126 millions d’euros en AE et en CP ouverts en LFI, auxquels se sont ajoutés des reports de 2022, à hauteur de 19,5 M€ en AE et de 101,2 M€ en CP (arrêté du 23 février 2023 portant report de crédits).
 
@@ -155,7 +152,6 @@ Sur les deux programmes, des projets dits « commissionnés » ont également é
 Dans le cadre de cette nouvelle programmation 2022-2027, le paysage des appels à projets a été simplifié, avec la mise en œuvre d’appels à projets nationaux révisés, désormais au nombre limité de trois et opérés par FranceAgriMer : « Connaissances », « Co-innovations » et « Démultiplication ». Au total, en 2023, 161 projets ont été déposés sur ces appels à projets puis expertisés par les jurys (soit 6 projets de plus qu’en 2022). Le ministère de l’Agriculture et de la Souveraineté Alimentaire en a retenu 46 au regard de l’enveloppe disponible de 20,3 M€. Enfin, une attention particulière a été portée à la mise en œuvre d’actions d’animation et de capitalisation transversale sur un ensemble de thématiques prioritaires, de manière à favoriser la coordination des travaux, à mesurer les avancées et à mobiliser l’ensemble des acteurs dans une logique de résultat.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 En particulier, une première action d’animation transversale, sur l’un des 9 thèmes et enjeux prioritaires, a été lancée en 2023 (sur la base de CP 2022). Cette action a porté sur le thème particulièrement prégnant de l’accompagnement et l’adaptation des systèmes de production face aux aléas et au changement climatique, avec Chambres d’agriculture France comme chef de file. L’objectif est d’élargir progressivement ce type d’animation transversale aux autres thèmes et enjeux prioritaires du PNDAR.
 
@@ -176,7 +172,6 @@ Les principales réformes associées ont été engagées et mises en œuvre :
 - un chantier a été lancé pour mieux mesurer l’impact des travaux conduits dans le cadre du PNDAR, en transposant la méthode ASIRPA (méthode basée sur l’analyse de l’impact sociétal et de la recherche), développée par l’institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE), aux projets soutenus par le CASDAR. Neuf études de cas ont été conduites sur les années 2022 et 2023 : elles permettent d’objectiver et de mettre en évidence les impacts ex-post du soutien par le CASDAR, sur les neuf secteurs et territoires concernés par ces études. Une journée de sensibilisation à l’impact a également été organisée (le 15/11/2023), à destination de tous les acteurs du développement agricole. Enfin, en 2024 aura lieu une dixième étude de cas, et un guide méthodologique sera finalisé pour pouvoir multiplier les études de cas, qui seront à l’avenir coordonnées par des acteurs variés du développement agricole. A l’issue sera réalisée une méta-analyse transversale, dans le but d’évaluer le caractère non substituable des dispositifs financés par le CASDAR.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et recettes
 
@@ -215,7 +210,6 @@ Compte tenu du compte prévisionnel de l’agriculture pour 2022 publié par l�
 Cependant, ces crédits supplémentaires n’ont pas pu être engagés avant la fin de gestion 2023 compte tenu de leur date de mise à disposition tardive. Ils seront engagés en 2024 pour financer des projets qui répondent aux thématiques prioritaires du PNDAR.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -268,7 +262,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -300,7 +293,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 775 : Développement et transfert en agriculture
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -327,7 +319,6 @@ L’objectif stratégique du programme 775 pour la programmation 2022-2027 est d
 -« Nombre d’agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE-30 000) ».
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -338,7 +329,6 @@ L’objectif stratégique du programme 775 pour la programmation 2022-2027 est d
 ##### INDICATEUR 1.2 : Nombre d'agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE- 30 000)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -371,7 +361,6 @@ L’indicateur « nombre de documents de diffusion de connaissances inscrits dan
 Cette augmentation régulière du nombre de documents déposés sur RD-Agri reflète les résultats des travaux menés dans le cadre des programmes financés par le programme 775.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 #### INDICATEUR
 
@@ -396,7 +385,6 @@ Sources des données : Les DRAAF labellisent chaque année les nouveaux GIEE et 
 Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE-30 000) passe de 19 000 agriculteurs fin 2020 à plus de 28 500 fin 2023. Cependant, cet indicateur présente un retard important sur l’objectif fixé et une faible amélioration par rapport à la réalisation 2022, elle-même fortement dégradée par rapport à la réalisation 2021. Cette augmentation du nombre d’agriculteurs en transition agro-écologique (près de 10 000 en 3 ans) est le résultat des travaux menés par les bénéficiaires du programme 775 (Chambres d’agriculture et ONVAR) et des services déconcentrés du MASA (DRAAF/DAAF).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -435,7 +423,6 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -484,7 +471,6 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -515,7 +501,6 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ## Justification au premier euro
 
@@ -560,7 +545,6 @@ Les crédits de la LFI 2023 (60 480 000 € en AE et en CP) ont été impactés,
 Ainsi, les ressources disponibles en 2023 pour le programme 775 ont été de 74 738 470 € en AE et de 96 972 601 € en CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p024-t171 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -594,7 +578,6 @@ Ainsi, les ressources disponibles en 2023 pour le programme 775 ont été de 74 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 Le montant des restes à payer du programme 775 au 31 décembre 2023 est de 23 327 628 €.
 
@@ -603,7 +586,6 @@ La part des restes à payer relevant d’appels à projets est de 5 879 512 € 
 Le reste relève des programmes annuels dont le solde est versé en n+1 après transmission de comptes rendus de réalisation de l’année n, d’actions d’accompagnement et de la fonction support du programme 775.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -647,7 +629,6 @@ Les crédits de l’action « développement et transfert » ont financé en AE,
 - 2,79 M€ le projet commissionné Clima Terra.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 La sous-exécution du programme 775 est de l’ordre de 0,26 M€ en AE et 25,62 M€ en CP soit un taux de consommation respectif de 99,6 % et de 70,8 % des crédits mis à disposition. Ces reliquats ont été intégrés à la demande de reports 2023 sur 2024.
 
@@ -692,7 +673,6 @@ Les crédits de l’action 1 : « développement et transfert » ont financé pr
 Les crédits de cette sous-action financent habituellement les actions support du programme 775 telles que les dépenses de fonctionnement du programme. Il s’agit principalement des frais de logistique afférents à la gestion et à la mise en œuvre des programmes et projets (organisation de réunions techniques, frais de déplacements d’experts et des membres de commissions et jurys, stages, formations...) ainsi que les frais engagés pour des travaux d’évaluation des programmes et des projets (comités scientifiques, évaluations externes...) ou de contrôle de l’utilisation des crédits par les corps de contrôle de l’État.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 En 2023 cette fonction support a été mobilisée à hauteur de :
 
@@ -714,7 +694,6 @@ En 2023 cette fonction support a été mobilisée à hauteur de :
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -749,7 +728,6 @@ o des programmes de développement agricole et rural des chambres d’agricultur
 # PROGRAMME 776 : Recherche appliquée et innovation en agriculture
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -768,7 +746,6 @@ Le PNDAR permet le financement d’actions structurantes sur la période 2022-20
 Dans ce cadre, le programme 776 a financé en 2023 des actions de recherche appliquée qui peuvent être réparties selon quatre modalités : les programmes pluriannuels mis en œuvre par des ITA qualifiés (58 % des financements programmés pour 2023), des appels à projets (34 %), des projets commissionnés sur des problématiques constituant des priorités d’actualité ou des situations d’urgence (5 %) et des animations transversales qui permettent de mutualiser des travaux sur des thématiques prioritaires d’intérêt commun au sein du réseau des ITA (moins de 1 %).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 En 2023, la deuxième tranche du financement des programmes pluriannuels des ITA et inter-instituts s’est élevée à 46,7 M€. Ce mode de financement concerne des actions de recherche appliquée structurantes à moyen et long termes développées par les ITA. L’instruction de ces programmes par la DGER a permis de s’assurer que les actions ont été mises en œuvre conformément aux programmes pluriannuels et aux orientations du PNDAR.
 
@@ -783,7 +760,6 @@ Enfin, le programme 776 a également financé des actions transversales d’anim
 L’effet levier constitué par le financement du programme 776 vise également à décrocher des financements européens. En 2023, les ITA ont développé leur participation au programme cadre « Horizon Europe », en particulier dans le cadre de projets multi-acteurs. Les résultats du réseau des ITA sur les appels à projets Horizon Europe du Cluster 6 ont eu un taux de succès de 48 %, supérieur à l’ambition visée de 30 %, témoignant de l’intérêt et de la qualité des projets déposés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -796,7 +772,6 @@ L’effet levier constitué par le financement du programme 776 vise également 
 ##### INDICATEUR 1.3 : Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -828,7 +803,6 @@ La subvention prévisionnelle indique la valeur absolue de la somme des subventi
 Les cibles des indicateurs témoignant de la capacité des instituts techniques agricoles à développer des partenariats multi-acteurs au niveau européen sont atteintes en 2023. Les résultats des appels à projets Horizon Europe 2023 du Cluster 6 restent très positifs pour le réseau ACTA. Il convient cependant de toujours considérer la variabilité intra-annuelle des résultats issus des appels à projets du Programme Cadre de Recherche et d’Innovation européen dans l’analyse des résultats passés et la projection des résultats sur les années à venir. Les ITA participent à 19 projets financés : 3 sur la destination « Farm to Fork », 1 sur la destination « Climat », 8 sur la destination « Gouvernance », 4 sur la destination « Biodiversité », 1 sur la Destination « Communauté », 2 sur la mission « Sol ». Les financements décrochés par 9 ITA sur cette vague d’appels à projets s’élèvent à 4,75 M€ pour un taux de succès de 48 % (19 projets financés pour 40 projets déposés). Le taux de succès et les montants mobilisés sont supérieurs à la cible et aux financements mobilisés sur la programmation précédente Horizon 2020. On note toutefois une augmentation du taux de succès et du nombre de projets financés, malgré une diminution de l’enveloppe globale par rapport à 2022. Cette diminution de l’enveloppe globale (en rapport avec le taux de succès) est due au fait que les budgets obtenus individuellement par les ITA par projet sont légèrement inférieurs à 2022 et à la spécificité de l’année 2022 qui a vu un seul projet (AgriFoodTEF) contribuer à 40 % (2,5 M€) de l’enveloppe globale. Ces résultats continuent de démontrer l’ampleur du réseau partenarial tissé par le réseau ACTA, la qualité des projets soumis et des collaborations établies et enfin les compétences acquises par les équipes des Instituts techniques et de l’ACTA, et montre les résultats permis par le renforcement par l’ACTA des capacités d’appui et de coordination pour le montage de projets.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 L’objectif de 30 % de succès ayant été atteint en 2023, l’objectif de croissance a été relevé pour 2024.
 
@@ -857,7 +831,6 @@ La méthode de calcul de cet indicateur a été revue avec la nouvelle programma
 La diffusion des travaux et de leurs résultats auprès des agriculteurs, des conseillers agricoles et autres techniciens constitue un enjeu majeur pour rendre concrètes les innovations financées avec l’appui du programme 776. Les activités de transfert des instituts techniques agricoles prennent des formes variées (formation, colloques, réunions, diffusion écrite, outils d’aide à la décision,) et empruntent divers canaux de diffusion. Cet indicateur concernant la diffusion d’articles reflète la capacité du réseau ACTA-ITA à diffuser largement les résultats obtenus via les médias traditionnels et numériques. L’indicateur pour l’année 2023 enregistre une diminution sensible par rapport à l’année précédente. On note globalement une perte de vitesse des supports traditionnels sur papier avec une diminution de moitié des articles publiés dans la presse technique nationale, des ouvrages et brochures techniques ainsi que des publications scientifiques à comité de lecture. A contrario, les articles dans des actes de colloque et les articles web sont restés stables par rapport à l’année dernière. À noter que le travail d’harmonisation du mode de calcul de l’indicateur mené en 2022 s’est traduit par une révision des cibles pour répondre à des critères plus restrictifs.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 #### INDICATEUR
 
@@ -887,7 +860,6 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 Les rencontres et journées techniques ont rassemblé deux fois plus de monde par rapport à 2022, année de sortie de la crise sanitaire liée à la Covid. L’année 2023 a été l’occasion de plusieurs grandes manifestations techniques qui attirent un fort public d’agriculteurs et de professionnels (Les Culturales, Désherb’Avenir…). De la même manière, le nombre de formations proposées aux agriculteurs et conseillers est à peu près identique mais le nombre de participants a augmenté de 30 %. Les sites internet sont des vecteurs incontournables de diffusion et transfert des références acquises par le réseau des ITA. L’indicateur relatif à la fréquentation des sites internet est lié aux outils de suivi mis en place. Plusieurs instituts ont opéré un changement d’outil de mesure de l’audience de leurs sites en 2023, dans la continuité du mouvement initié en 2022 afin de se mettre en conformité avec le règlement général sur la protection des données (RGPD). Cet indicateur a connu une légère progression en 2023, ce qui témoigne ici également de la capacité du réseau à communiquer. La dégradation par rapport à 2021 s’explique par un changement du mode de calcul. Pour mémoire, plusieurs instituts ont opéré un changement d’outil de mesure de l’audience de leurs sites en 2023 afin de se mettre en conformité avec le RGPD, ce qui explique la baisse constatée entre 2021 et 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -926,7 +898,6 @@ Les rencontres et journées techniques ont rassemblé deux fois plus de monde pa
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -976,7 +947,6 @@ Les rencontres et journées techniques ont rassemblé deux fois plus de monde pa
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1007,7 +977,6 @@ Les rencontres et journées techniques ont rassemblé deux fois plus de monde pa
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ## Justification au premier euro
 
@@ -1052,7 +1021,6 @@ Les crédits de la LFI 2023 d’un montant de 60 480 000 € en AE et en CP ont 
 Au total sur le programme 776, les crédits ouverts s’élèvent à 33 617 176 € en AE et à 93 104 005 € en CP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p042-t171 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1086,7 +1054,6 @@ Au total sur le programme 776, les crédits ouverts s’élèvent à 33 617 176 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 Les restes à payer au 31 décembre 2023 s’élèvent à 56 253 500 € contre 58 442 935 € en 2022. La légère baisse témoigne des efforts réalisés pour rattraper le retard dans les décaissements induit en particulier par les avenants de prolongation accordés dans le cadre de la crise Covid.
 
@@ -1095,7 +1062,6 @@ Ce reliquat correspond à hauteur de 43 898 696 € soit 78,04 % au restant dû 
 La part des soldes des programmes annuels dont les programmes Inter instituts des ITA représente 19,40 % soit 10 910 517 €, celle des actions d’accompagnement est de 2,24 % soit 1 258 351 €. Le reliquat des dépenses de fonctionnement est de moins de 1 % et s’élève à 185 935 €.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1127,7 +1093,6 @@ Les programmes des instituts techniques agricoles ainsi que les appels à projet
 Le niveau de reliquat de CP correspond principalement au restant dû sur les projets pluriannuels engagés les années antérieures. En effet, des seconds versements sont prévus en cours de projet et le paiement du solde est réalisé à la remise des justificatifs techniques et financiers.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 <!-- tableau id=p045-t157 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1168,7 +1133,6 @@ L’appel à projet relatif au plan national de lutte contre le dépérissement 
 - La prolongation jusqu’au 31 décembre 2025 des travaux de la cellule Recherche Innovation Transfert (RIT), coordonnés par l’ACTA, sur la période 2024-2025 avec un financement additionnel de 420 026 € en AE et de 126 008 € en CP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 À travers les dispositifs de projets commissionnés, il a été financé :
 
@@ -1198,7 +1162,6 @@ La sous-exécution est de 294 060 € en AE et de 479 995 € en CP soit un taux
 Le reliquat en AE correspond au retard pris dans la refonte du logiciel Darwin. Le reliquat en CP correspond principalement au solde restant dû sur les dépenses de fonctionnement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 <!-- tableau id=p047-t157 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1225,7 +1188,6 @@ L’exécution de 232 540 € en AE et de 140 257 € en CP couvre :
 - les dépenses de formations ou d’études dans le champ du développement agricole et rural permettant une amélioration des missions menées dans le cadre du programme : 3 000 € en AE et en CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1263,7 +1225,6 @@ Deux versements pour un montant total de 1 543 040 € de CP ont été réalisé
 Le montant réalisé en AE de 29 178 944 € indiqué dans le tableau ci-dessus est minoré d’un montant 694 559 € correspondant aux retraits sur engagements antérieurs réalisés lors de l’instruction de soldes.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 - ACTA : 5 292 524 € en AE et 5 317 321 € en CP
 

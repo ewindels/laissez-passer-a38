@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -64,7 +63,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Provisions
 
@@ -75,7 +73,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Provisions Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -91,7 +88,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Provisions 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -109,7 +105,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PROGRAMME 551 -->
 
 # Provision relative aux rémunérations publiques
 
@@ -128,7 +123,6 @@ Présentation des crédits et des dépenses fiscales 12
 Justification au premier euro 15
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -153,7 +147,6 @@ Justification au premier euro 15
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 551 Provision relative aux rémunérations publiques 13 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -176,7 +169,6 @@ Justification au premier euro 15
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p014-t237 pages=14 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -188,7 +180,6 @@ Justification au premier euro 15
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 551 Provision relative aux rémunérations publiques 15 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -204,7 +195,6 @@ Justification au premier euro 15
 La dotation « Provision relative aux rémunérations publiques » vise à permettre le financement de mesures en matière de rémunération « dont la répartition par programme ne peut être déterminée avec précision au moment du vote des crédits » (article 7 de la loi organique relative aux lois de finances). Cette provision est répartie en cours de gestion, dans la limite des crédits ouverts, par arrêté ministériel (article 11 de la loi organique relative aux lois de finances). Le PLF pour 2014 ne comporte pas de crédits inscrits sur cette dotation. En effet, les crédits destinés à la rémunération des agents de l’Etat en 2014 ont été intégralement répartis entre les missions et programmes supportant des crédits de masse salariale.
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 552 -->
 
 # Dépenses accidentelles et imprévisibles
 
@@ -223,7 +213,6 @@ Présentation des crédits et des dépenses fiscales 18
 Justification au premier euro 21
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -248,7 +237,6 @@ Justification au premier euro 21
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 552 Dépenses accidentelles et imprévisibles 19 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -271,7 +259,6 @@ Justification au premier euro 21
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -284,7 +271,6 @@ Justification au premier euro 21
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 552 Dépenses accidentelles et imprévisibles 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 

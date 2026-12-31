@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Transition énergétique
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transition énergétique Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -144,7 +141,6 @@ g) Des versements au profit de la Caisse des dépôts et consignations correspon
 h) Lorsqu'elles sont liées à l'implantation d'installations produisant de l'électricité à partir d'une source d'énergie renouvelable, les dépenses mentionnées à l'article L. 311-10-2 du code de l'énergie.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Transition énergétique Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -184,7 +180,6 @@ Une annulation de crédits en AE et CP à hauteur de 862,3 M€ sur l’ensemble
 L’affectation de recettes au CAS a été ajustée en loi de finances rectificative 2017 pour prendre en comptel'annulation de 862,3 M€ en AE et CP au global sur le CAS.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transition énergétique Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -223,7 +218,6 @@ L’affectation de recettes au CAS a été ajustée en loi de finances rectifica
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Transition énergétique Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -238,7 +232,6 @@ L’affectation de recettes au CAS a été ajustée en loi de finances rectifica
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 764 -->
 
 # Soutien à la transition énergétique
 
@@ -254,7 +247,6 @@ L’affectation de recettes au CAS a été ajustée en loi de finances rectifica
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Soutien à la transition énergétique Programme n° 764 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -293,7 +285,6 @@ La loi de transition énergétique pour la croissance verte prévoit que des app
 ### INDICATEUR 2.1 Volume de bio-méthane injecté
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien à la transition énergétique Programme n° 764 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -332,7 +323,6 @@ Concernant l’électricité renouvelable, la production des filières solaire e
 S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse en 2017 par rapport à 2016 (+88 %) à 407 GWh. Les résultats restent néanmoins inférieurs à la cible fixée pour 2017 (0,6 TWh).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -373,7 +363,6 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 17 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -406,7 +395,6 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -425,7 +413,6 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 (*) y.c. FDC et ADP
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -454,7 +441,6 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -488,7 +474,6 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 21 -->
 
 <!-- tableau id=p021-t161 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -524,7 +509,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -535,7 +519,6 @@ En outre, afin de prévenir toute surcompensation en 2017, il a été tenu compt
 Ainsi, ce sont 24 % des compensations pour les charges prévisionnelles 2017 communiquées par la CRE dans sa délibération du 13 juillet 2016 sur le périmètre du CAS qui ont été versées début 2018, assurant la compensation intégrale des opérateurs.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -575,7 +558,6 @@ Les fournisseurs historiques sont tenus de conclure des contrats d’achat de l�
 Dans sa délibération du 13 juillet 2016, la Commission de régulation de l’énergie a prévu que la production d’électricité renouvelable soutenue en 2017 par les mécanismes précités s’élèverait à environ 48 TWh pour un surcoût de 5 650 M€ (hors complément de rémunération) dont 5 624 M€ sur le périmètre du CAS.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p024-t153 pages=24 -->
 - **Titre** : Cette prévision est détaillée par filière dans le tableau suivant :
@@ -607,7 +589,6 @@ Les compensations versées aux opérateurs au titre du soutien aux énergies ren
 Cette action correspond au financement des appels d’offres prévus par l’article L271-4 du code de l’énergie visant à développer les capacités d’effacement de consommation électrique. Ces appels d’offres seront organisés à partir de 2018. Le montant est par conséquent nul pour 2017.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 25 -->
 
 <!-- tableau id=p025-t181 pages=25 -->
 - **Titre** : ACTION N° 03 Soutien à l'injection de bio-méthane
@@ -639,7 +620,6 @@ Dans le détail, 1,9 M€ de charges prévisionnelles 2016 ont été payées en 
 Dans sa délibération du 13 juillet 2017 relative à l’évaluation des charges de service public de l’énergie, la CRE a mis à jour la prévision des charges de biométhane au titre de 2017 à 37,3 M€, soit -12,6 M€ par rapport à la prévision initiale sur laquelle s’est basée le versement des compensations des charges prévisionnelles 2017.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 765 -->
 
 # Engagements financiers liés à la transition énergétique
 
@@ -655,7 +635,6 @@ Dans sa délibération du 13 juillet 2017 relative à l’évaluation des charge
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Engagements financiers liés à la transition énergétique Programme n° 765 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -696,7 +675,6 @@ Le programme 765 retrace également deux autres dépenses :
 En 2017, 115 M€ de remboursements ont été pris en charge par le programme 765.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 Engagements financiers liés à la transition énergétique RAPPORT ANNUEL DE PERFORMANCES Programme n° 765 29 -->
 
 ### Focus sur la réforme du financement des charges de service public de l’énergie
 
@@ -743,7 +721,6 @@ Concernant le CAS « Transition énergétique », 76 % des charges 2017 ont ét�
 ### INDICATEUR 1.1 Réduction du déficit de compensation de la CSPE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Engagements financiers liés à la transition énergétique Programme n° 765 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -766,7 +743,6 @@ L’arrêté définissant l’échéancier de remboursement de la dette d’EDF 
 L’annuité 2017 a été versée conformément à cet échéancier révisé.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Engagements financiers liés à la transition énergétique Programme n° 765 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -807,7 +783,6 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -840,7 +815,6 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Engagements financiers liés à la transition énergétique Programme n° 765 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -883,7 +857,6 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -917,7 +890,6 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 35 -->
 
 <!-- tableau id=p035-t161 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -953,14 +925,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les crédits du programme 765 ouverts en LFI et en LFR ont permis de payer l’intégralité de l’annuité de remboursement à EDF du déficit de compensation accumulé au 31/12/2015 par le dispositif avant réforme, soit 1 228 M€ de désendettement global versé aux opérateurs, ainsi que les remboursements liés aux régimes d’exonération de l’ancienne CSPE à hauteur de 115 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1001,7 +971,6 @@ A partir de 2017, la CRE est en mesure d’affecter les régularisations de comp
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p038-t162 pages=38 -->
 - **Titre** : ACTION N° 03 Remboursement d'anciens plafonnements de CSPE

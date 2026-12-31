@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sécurités
 
@@ -121,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -150,7 +147,6 @@ Confrontées à une pression migratoire persistante, marquée par l’émergence
 Parallèlement, la gendarmerie et la police nationales resteront pleinement mobilisées dans la lutte contre la radicalisation et le terrorisme qui restera, en 2020, une priorité nationale. Les deux forces maintiendront leur effort en matière de sécurisation des sites, d’identification et d’anticipation de la menace terroriste et des phénomènes de radicalisation. En matière d’intervention, la mise en œuvre conjointe police-gendarmerie du schéma national d’intervention (SNI) marque une évolution majeure dans la conception de l’action des forces d’intervention.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 9 -->
 
 ### Assurer le maintien de l’ordre
 
@@ -175,12 +171,10 @@ L’année 2020 sera consacrée à renforcer l’organisation, la préparation 
 En parallèle, plusieurs grands projets relevant des politiques d’anticipation, de préparation et de gestion des crises seront poursuivis en 2020 avec l’objectif de permettre la diffusion toujours plus rapide des informations. Les outils existants seront ainsi modernisés (refonte du portail ORSEC, évolution du système d’information numérique standardisé utilisé pour dénombrer le nombre de victimes), des dispositifs d’alerte des populations seront déployés et une Cellule de Réponses Téléphonique chargée de prendre le relais des Cellules d’Information du Public des préfectures lors d’une crise majeure ou de la Cellule Interministérielle d’Aide aux Victimes lors d’un attentat sera créée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 Enfin, en cohérence avec les priorités gouvernementales visant à recentrer l’action des administrations centrales sur l’élaboration de la doctrine ainsi que le pilotage et à transférer à l’échelon territorial les mesures de gestion, l’année 2020 sera marquée par les différentes mesures visant à déléguer aux services d’incendie et de secours la plupart des compétences en matière de gestion des ressources humaines exercées encore au niveau central.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 11 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -233,7 +227,6 @@ Enfin, en cohérence avec les priorités gouvernementales visant à recentrer l�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### OBJECTIF: (P176.4/P152.4) Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
@@ -273,7 +266,6 @@ Enfin, en cohérence avec les priorités gouvernementales visant à recentrer l�
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Sécurités Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -308,7 +300,6 @@ Enfin, en cohérence avec les priorités gouvernementales visant à recentrer l�
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p014-t114 pages=14 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -339,7 +330,6 @@ Enfin, en cohérence avec les priorités gouvernementales visant à recentrer l�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Sécurités Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -380,7 +370,6 @@ Enfin, en cohérence avec les priorités gouvernementales visant à recentrer l�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurités Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p016-t114 pages=16 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -419,7 +408,6 @@ Enfin, en cohérence avec les priorités gouvernementales visant à recentrer l�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Sécurités Mission 17 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -434,7 +422,6 @@ Enfin, en cohérence avec les priorités gouvernementales visant à recentrer l�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 176 -->
 
 # Police nationale
 
@@ -453,7 +440,6 @@ Enfin, en cohérence avec les priorités gouvernementales visant à recentrer l�
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -482,7 +468,6 @@ Après les fusions de circonscriptions de sécurité publique menées en 2014, 2
 Levier complémentaire et facteur d’efficacité pour la police nationale, la logique de partenariat et de proximité avec la population, ainsi que la diffusion d’une culture de la prévention et de la délinquance, demeureront l’un des axes structurants de la politique de sécurité du quotidien. La participation citoyenne sera notamment approfondie avec une sollicitation accrue des réseaux de solidarité de voisinage. Cet appui sera davantage structuré, l’ensemble des dispositifs existants ayant vocation à faire l’objet d’une formalisation. L’expertise rendue auprès des entreprises et des institutions par les référents sûreté de la police nationale dans le cadre de la prévention situationnelle, destinée à rendre les espaces de vie urbains moins criminogènes, sera également renforcée par une rénovation de leur doctrine d’emploi et l’augmentation de leur champ de compétence.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Police nationale Programme n° 176 21 -->
 
 ### Un travail de fond approfondi contre les formes les plus graves de la criminalité
 
@@ -503,7 +488,6 @@ Face aux évolutions récentes des mouvements revendicatifs, qui s’expriment n
 L’action des policiers sera facilitée par les dispositions de la loi du 10 avril 2019 visant à renforcer et garantir le maintien de l’ordre public lors des manifestations. Celle-ci rend notamment possibles les inspections visuelles et fouilles de bagages, les visites de véhicules ainsi que l’interpellation, voire le placement en garde à vue, d’individus dissimulant leur visage sans motif légitime.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Afin de couvrir les besoins matériels liés à l’ordre public, le programme 176 fera l’objet d’un abondement de 10 M€ en 2020. Celui-ci permettra d’étendre l’équipement en protection pare-coups aux effectifs de sécurité publique et de la police aux frontières susceptibles d’intervenir en renforts des forces mobiles (6 M€), de renouveler et d’étendre le parc de véhicules lourds des compagnies républicaines de sécurité (véhicules d’armement, d’appui tactique et de soutien opérationnel et engin lanceur d’eau – 4 M€).
 
@@ -522,7 +506,6 @@ Première brique du réseau radio du futur dont le déploiement est prévu pour 
 En matière d’investissement immobilier, l’effort porté ces dernières années sera prolongé. Dans le cadre du triennat 2018-2020, le parc immobilier de la police nationale bénéficiera de crédits d’investissement à hauteur de 147,49 M€ en AE et 137,92 M€ en CP. Parmi les nouvelles opérations, l’année 2020 verra le lancement des opérations de construction du commissariat de Torcy (12,35 M€), de Basse-Terre (9 M€), de Mérignac (5,10 M€) ainsi que la construction de l’hôtel de police de Cayenne (34 M€). La programmation 2020 permettra, en outre, de poursuivre l’effort de rénovation des commissariats et hôtels de police avec la mise aux normes des laboratoires de la police technique et scientifique, des stands de tir, des infrastructures des compagnies républicaines de sécurité et des écoles de police, la rénovation des écoles de police.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Police nationale Programme n° 176 23 -->
 
 <!-- tableau id=p023-t168 pages=23 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -550,7 +533,6 @@ En matière d’investissement immobilier, l’effort porté ces dernières ann�
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -595,7 +577,6 @@ De l’autre, le périmètre de plusieurs indicateurs a été élargi de façon 
 Dans son ensemble, la structure globale de la maquette de performance a été conservée. Ainsi en 2020, la stratégie du programme 176 se décline en 5 objectifs, 14 indicateurs et 26 sous-indicateurs (+4 sous-indicateurs par rapport au PLF 2019).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 25 -->
 
 ### OBJECTIF
 
@@ -635,7 +616,6 @@ Mode de calcul :
 Les données (nature d’infraction et indexation 4001) sont renseignées directement par les agents lors de la prise de plainte ou lors de la rédaction du procès-verbal de la constatation d’une infraction dans le logiciel de rédaction des procédures de la police nationale (LRPPN), qui alimente la base STIC-FCE 4001. Le ministère de la justice ne participe pas à l’alimentation du STIC-FCE, mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué). Les indicateurs sont construits sur la base du lieu d’enregistrement des infractions. Les données concernent la France entière, DOM COM compris.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -684,7 +664,6 @@ Mode de calcul : Les données (nature d’infraction et indexation 4001) sont 
 Les consolidations effectuées par le SSMSI après la remontée de données, ainsi que la requalification de procédures peuvent entraîner a posteriori des modifications de données des RAP et des PAP.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -723,7 +702,6 @@ Pour la police nationale, six indicateurs rattachés à cette mission permettent
 - L’indicateur 2,5 « taux d’engagement des effectifs sur le terrain » rapporte l’ensemble des activités réalisées hors des locaux à l’activité totale. Les activités réalisées à l’extérieur des locaux sont susceptibles d’augmenter l’effet dissuasif de la présence policière sur le terrain et peuvent contribuer à l’amélioration des délais d’intervention. Il convient néanmoins de préciser que la constatation des infractions, réalisée lors des opérations de surveillance à l’extérieur des locaux de service, s’accompagne d’une augmentation du travail procédural réalisé à l’intérieur des locaux ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - les indicateurs 2.4 et 2.6 (respectivement « recentrage des forces sur leur cœur de métier » et « délai moyen d’intervention ») permettent de mesurer la performance opérationnelle des forces de police sur le terrain.
 
@@ -772,7 +750,6 @@ Précisions méthodologiques
 Une personne est mise en cause (MEC) lorsqu’elle fait l’objet d’une procédure référencée au 4001. Il s’agit d’une personne à l’encontre de laquelle il existe une ou plusieurs raisons plausibles de soupçonner qu’elle a commis une des infractions enregistrées dans le logiciel de rédaction des procédures de la police nationale (LRPPN) aux index 55 et 56.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 29 -->
 
 Les procédures en matière d’aide à l’entrée, à la circulation et au séjour irrégulier d’un étranger (organisateurs ; passeurs ; logeurs ; employeurs ; fournisseurs ; conjoints de complaisance) sont enregistrées dans le STIC-FCE 4001 à l’index 70.
 
@@ -823,7 +800,6 @@ Enfin, pour accroître la valeur des avoirs criminels saisis et pour lutter plus
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -876,7 +852,6 @@ Mode de calcul :
 Afin d’orienter à la baisse le taux des missions périphériques, la police nationale travaille à réduire les tâches annexes : réduction des gardes statiques et des escortes, transfèrements judiciaires ou participation à des commissions consultatives sans valeur ajoutée pour les forces de sécurité intérieure.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 31 -->
 
 La police nationale poursuit notamment un effort de simplification des procédures à droit constant, avec la généralisation du recours aux visioconférences pour la présentation des personnes gardées à vue aux magistrats, la limitation des investigations engagées pour les infractions d’une gravité modérée, l’identification et la suppression des tâches annexes.
 
@@ -927,7 +902,6 @@ Mode de calcul :
 Somme des délais d’interventions/Nombre d’interventions effectuées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -977,7 +951,6 @@ Mode de calcul :
 La police nationale optimise l’emploi de ses forces mobiles, en permettant à ces unités de renforcer les échelons locaux, soit en maintien de l’ordre, soit en sécurité de proximité.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 33 -->
 
 S’agissant de l’activité de maintien de l’ordre, les récents mouvements revendicatifs, en particulier celui des «  gilets jaunes », ont mis en avant l’action d’unités spécialisées, spécifiquement formées et entraînées à ce type d’interventions.
 
@@ -1020,7 +993,6 @@ Mode de calcul :
 Nombre de tués, consolidé à 30 jours sur l’année N.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Commentaires :
 
@@ -1065,7 +1037,6 @@ Afin d’améliorer cet indice, la police nationale mène ou soutient des action
 Il est à noter que la modification du L.234-3 du code la route permet dorénavant aux officiers et agents de police judiciaire d’effectuer un dépistage d’alcoolémie suite à la constatation de toute infraction routière. Cette simplification permet d’harmoniser le cadre du dépistage d’alcoolémie avec celui des stupéfiants, qui prévoyait déjà un dépistage pour toute infraction routière constatée.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 35 -->
 
 ### INDICATEUR Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants
 
@@ -1104,7 +1075,6 @@ L’objectif est de renforcer la communication de la police nationale sur la qua
 - l’indicateur 5.1.2 « taux d’obtention d’un rendez-vous dans les 10 jours après une préplainte en ligne » mesure la capacité des services de police à finaliser l’enregistrement des plaintes dans des délais réduits.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Délai de prise en charge de l'usager après l'arrivée au commissariat
 
@@ -1161,7 +1131,6 @@ Mode de calcul : (Nombre de préplaintes en ligne pour lesquelles le délai ava
 Le taux d’obtention d’un rendez-vous dans les 10 jours à la suite d’une préplainte en ligne est corrélé aux disponibilités des victimes pour se rendre aux commissariats et à la capacité des forces de l’ordre pour les accueillir. L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commissariat en fluidifiant l’accueil des victimes et leur prise en charge. Dans chaque commissariat, des référents accueil sont chargés de cette mission.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1199,7 +1168,6 @@ Le taux d’obtention d’un rendez-vous dans les 10 jours à la suite d’une p
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p038-t391 pages=38-39 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1233,10 +1201,8 @@ Le taux d’obtention d’un rendez-vous dans les 10 jours à la suite d’une p
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1279,7 +1245,6 @@ Le taux d’obtention d’un rendez-vous dans les 10 jours à la suite d’une p
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 41 -->
 
 <!-- tableau id=p041-t550 pages=41-42 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -1320,10 +1285,8 @@ Le taux d’obtention d’un rendez-vous dans les 10 jours à la suite d’une p
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 43 -->
 
 <!-- tableau id=p043-t226 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1349,7 +1312,6 @@ Le taux d’obtention d’un rendez-vous dans les 10 jours à la suite d’une p
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -1377,7 +1339,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1413,7 +1374,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
@@ -1459,7 +1419,6 @@ Le PLF 2020 prévoit une dotation de 142 M€ en AE pour couvrir le renouvelle
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 47 -->
 
 <!-- tableau id=p047-t380 pages=47 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1490,7 +1449,6 @@ Concernant les dépenses de personnel, le solde des transferts s’élève à - 
 - Gestion du corps des adjoints techniques du ministère de l’intérieur et de l’outre-mer (ADTIOM) : - 47 769 € dont - 32 265 € HCAS et -1 ETPT sont transférés du programme 176 vers le programme 216 « Conduite et pilotage des politiques de l’intérieur » dans le cadre de la création de ce corps, sa gestion étant assurée par la DRH du ministère ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Traitements des actifs : - 47 769 € dont - 32 265 € HCAS et -1 ETPT sont transférés du programme 176 vers le programme 216 « Conduite et pilotage des politiques de l’intérieur » compte tenu de la prise en charge, par la DRH, du traitements de la PRE des actifs, des indemnités d'enseignement et de jury des actifs, de la part performance de l'IRP et de la PSI outre-mer ;
 
@@ -1531,7 +1489,6 @@ Concernant les dépenses de personnel, le solde des transferts s’élève à - 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 49 -->
 
 Le plafond d'emplois du programme est fixé à 149 058 ETPT, répartis dans neuf catégories d'emplois (par métier et/ou par statut).
 
@@ -1572,7 +1529,6 @@ Les entrées participent aux 10 000 créations d’emplois pour la police et la 
 À ce titre, 1 473 emplois sont créés dans la police en 2020.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le programme contribue par ailleurs à la compensation de la création d'emplois sur le programme 161 « Sécurité civile » à hauteur de 8 ETP.
 
@@ -1612,7 +1568,6 @@ La catégorie « Opérateurs » comprend les effectifs de l'institut national de
 Sont regroupés dans la catégorie « Autres », les compagnies républicaines de sécurité (CRS) dont la compétence est nationale, et les services tels que l’unité de coordination de la lutte antiterroriste (UCLAT), le centre automatisé de constatation des infractions (CACIR), le centre national d’information routière (CNIR), la musique de la police nationale, l’office central pour la répression de l’immigration irrégulière et de l’emploi d’étrangers sans titre (OCRIEST) et les offices centraux de la police judiciaire. Cette catégorie compte aussi le service des forces d'interventions de la police nationale (FIPN) regroupant les GIPN et le RAID.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 51 -->
 
 La catégorie « Administration centrale » comprend notamment les administrations centrales des directions actives, aussi bien dans leur composante opérationnelle renforcée dans le cadre des différents plans que de leur partie non opérationnelle dite fonctions support (la DGSI, le service du renseignement territorial de la sécurité publique, etc.), la direction des ressources et des compétences de la police nationale, le cabinet du directeur général ainsi que l’inspection générale de la police nationale.
 
@@ -1654,7 +1609,6 @@ Dans le cadre d'une optimisation du fonctionnement de l'administration centrale,
 Nombre d'apprentis pour l'année scolaire 2019-2020 :  469
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -1722,7 +1676,6 @@ La dépense prévisionnelle relative à l’allocation d’aide au retour à l�
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 53 -->
 
 La ligne « Autres » des dépenses débasées de la prévision d'exécution 2019 comprend, d'une part, les dépenses liées au contentieux de l'avantage spécifique d'ancienneté (ASA) pour un montant de - 10 M€ et, d'autre part, les recettes attendues au titre des rétablissements de crédits liés aux MAD (mis à disposition), aux indus de paie et aux adjoints de sécurité pour un montant de 23,5 M€.
 
@@ -1757,7 +1710,6 @@ Il est prévu de verser au titre de l'indemnité de garantie individuelle de pou
 Le montant prévisionnel des mesures bas salaires s'élève à 3,36 M€ au bénéfice de 11 660 agents.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Glissement Vieillesse-Technicité (GVT)
 
@@ -1794,7 +1746,6 @@ L'impact positif des schémas d'emploi, notamment par le recrutement de personne
 Le coût moyen par ETPT du programme est de 45 523 € hors CAS Pensions et de 67 715 € CAS compris.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 55 -->
 
 <!-- tableau id=p055-t136 pages=55-56 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1850,7 +1801,6 @@ Le coût moyen par ETPT du programme est de 45 523 € hors CAS Pensions et de 6
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le montant des mesures catégorielles s’élève à 192,36 M€ pour 2020.
 
@@ -1869,7 +1819,6 @@ L’extension en année pleine sur 2020 de la hausse entrée en vigueur au 1er j
 Enfin, les négociations conduites au cours du 1er semestre 2019 en application de ce protocole sur l’organisation du temps de travail, les heures récupérables et la fidélisation fonctionnelle et territoriale ont permis de faire aboutir un certain nombre de mesures emblématiques et attendues, en particulier telles que l’indemnisation d’une partie du flux des heures récupérables des CEA (26,5 M€) et d'engager les réflexions sur la réforme de la filière OPJ, qui intègrent la revalorisation de la prime versée aux agents exerçant ces missions (2,2 M€).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 57 -->
 
 <!-- tableau id=p057-t136 pages=57 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1910,7 +1859,6 @@ Le montant du budget prévisionnel consacré à ces actions en 2020 est de 9,33�
 Ces dépenses permettent notamment de financer, à hauteur de 0,26 M€, les mesures d’aide à l’insertion des personnes handicapées au sein de la police nationale telles que la prise en charge des frais de transport domicile-travail ou des aides à la vie quotidienne.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1971,7 +1919,6 @@ N.B. La révision des données d’exécution des années précédentes par le S
 Cet outil numérique mobile vise à améliorer l’efficacité et la rapidité du travail quotidien des forces de sécurité, augmentant ainsi leur présence sur le terrain et leur proximité avec les citoyens, tout en renforçant l’efficience du contrôle.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 59 -->
 
 De plus, NEO permet de valoriser une image de modernité dans l’action de l’État en matière sécuritaire.
 
@@ -2024,7 +1971,6 @@ Ce nouveau système d’information et de communication, notifie en 2018, vise �
 Le projet Plate-forme Convergée pour Services à Très haut débit Opérationnels Résilients Mobiles (PC STORM) vise à créer une architecture de cœur de réseau maîtrisée par l’État, gérant les utilisateurs et les profils associés, et permettant d’accéder à un même ensemble de services professionnels indépendamment de l’équipement d’extrémité et du réseau d’accès. Ce cœur de réseau doit être capable de s’adosser à différents réseaux d’accès mobiles fixes ou tactiques, en particulier les « bulles tactiques » à très haut débit souhaitées par les forces d’intervention.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Il a des adhérences avec les projets suivants :
 
@@ -2078,7 +2024,6 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 La convention-cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 61 -->
 
 <!-- tableau id=p061-t127 pages=61 lignes="Autorisations d'engagement|Crédits de paiement" -->
 - **Unité** : (en millions d'euros)
@@ -2129,7 +2074,6 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### AOT-LOA / SAINT-CYR AU MONT-D'OR
 
@@ -2173,7 +2117,6 @@ L’opération de Meyzieu concerne la construction d’un commissariat de police
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 63 -->
 
 ### AOT-LOA / MULHOUSE
 
@@ -2194,7 +2137,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond �
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -2231,7 +2173,6 @@ En 2020, les CP demandés sur AE antérieures à 2020 représentent 398 M€, s
 De la même manière, les estimations de CP 2021, 2022, et au-delà sur engagements non couverts au 31/12/2019 concernent le marché de l’habillement, l’immobilier titre 3 (baux pluriannuels) et 5 dont notamment le relogement du commissariat de police de Saint-Denis et des laboratoires parisiens de l’INPS et la réhabilitation-extension de l’hôtel de police de Saint-Étienne.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2281,7 +2222,6 @@ La fonction « renseignement » intègre par convention la totalité des eff
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 02 29,1%
 
@@ -2338,7 +2278,6 @@ CRS.
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 67 -->
 
 L’action 03 « Sécurité routière », dont l’objectif est d’améliorer la sûreté des déplacements routiers par la prévention des conduites a risque et le respect des règles applicables aux déplacements routiers, porte sur :
 
@@ -2394,7 +2333,6 @@ Ce sont principalement les effectifs de la police aux frontières, de la sécuri
 L’action 04 « Police des étrangers et sûreté des transports internationaux » regroupe 13 833 ETPT sur des fonctions de contrôle des flux migratoires, de sûreté des transports et de lutte contre l'immigration clandestine.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Par convention, la totalité des effectifs de la police aux frontières (PAF) est affectée a cette action. Contribue également a cette action une partie des effectifs de la sécurité publique, de la préfecture de police et des CRS. A Paris et en Petite Couronne, les missions de police de l’immigration sont a titre principal assurées par une partie des effectifs de la direction des renseignements généraux de la préfecture de police. Cette répartition indicative des effectifs est issue des données restituées par la main courante informatisée en ce qui concerne la sécurité publique et la préfecture de police et des données du système WinSG s’agissant des CRS.
 
@@ -2438,7 +2376,6 @@ L’action 05 « Missions de police judiciaire et concours a la justice » regr
 Par convention, la totalité des effectifs de la direction centrale de la police judiciaire (DCPJ) et de la direction de la police judiciaire de la préfecture de police sont affectés a cette action. Une partie des effectifs de la direction centrale de la sécurité publique (DCSP), de la direction de la police urbaine de proximité et de la direction de l'ordre public et de la circulation contribue également a cette action, sur la base des restitutions de la main courante informatisée. Figurent également sur cette action, les effectifs affectés a l'Institut National de Police Scientifique (INPS), établissement public administratif crée en 2005 et érigé en opérateur.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 69 -->
 
 <!-- tableau id=p069-t152 pages=69 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2474,7 +2411,6 @@ La sous-action « Gestion des ressources humaines, formation et soutien des pe
 La sous-action « Gestion des moyens » concerne les activités centrées sur les équipements et les infrastructures, l’informatique et la gestion financière centralisée du programme. Le service concerne est principalement la direction des ressources et des compétences de la police nationale (DRCPN).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p070-t152 pages=70 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2528,7 +2464,6 @@ Les dépenses de fonctionnement des services concernent les postes suivants :
 La création d’un véritable concours interne pour recruter dans le corps d’encadrement et d’application (CEA) est prévue et sera ouvert à tous les agents des trois fonctions publiques (d’État, territoriale et hospitalière).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 71 -->
 
 Offrir plus de postes dans les métiers de la police signifie tout d’abord d’inciter les candidats à se tourner vers le métier de policier pour avoir davantage d’inscriptions aux concours. Il convient ensuite de gérer cet accroissement de candidats aux épreuves de sélection (organisation logistique des concours). Enfin, il convient de disposer des moyens pédagogiques nécessaires afin de réussir les incorporations et les formations initiales. Ces trois contraintes doivent toutes être surmontées pour réaliser les objectifs de recrutements.
 
@@ -2557,7 +2492,6 @@ Par ailleurs, la formation du personnel de police technique et scientifique (PTS
 Ainsi, à résidence, la prime est versée pour couvrir les seuls repas des personnels des corps actifs, ces derniers étant astreints aux repas et restant à disposition constante de l’administration lorsqu’ils se sustentent.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 En déplacement, tout le personnel déplacé est nourri par l’administration à concurrence du petit déjeuner et des deux repas journaliers.
 
@@ -2588,7 +2522,6 @@ Les prévisions pour l’achat de munitions (8,49 M€ en AE et en CP) ont ét�
 En outre, 2,29 M€ en AE et en CP ont été provisionnés pour l’achat d’armement. Ces crédits doivent permettre le remplacement et l’entretien des armes de service, de maintien de l’ordre et de force intermédiaire ainsi que l’ensemble des périphériques et accessoires (aide à la visée, porte-chargeurs et étuis).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 73 -->
 
 Par ailleurs, 37,89 M€ en AE et 35,89 M€ en CP sont prévus en AE et CP pour les achats, la location et l’entretien des matériels. Ces crédits permettront notamment l’acquisition des kits PTS et de sécurité routière nécessaires aux services de police. Ils pourront être également utilisés pour le remplacement des cinémomètres et des éthylomètres de plus de 10 ans encore en service dans les unités, mais également pour l’aménagement par l’établissement central logistique de la police nationale de certains véhicules spécialisés (canins, de surveillance ou de maintien de l’ordre).
 
@@ -2625,7 +2558,6 @@ Ces dépenses concernent principalement :
 - une subvention est également allouée à la fondation Jean Moulin pour l’emploi d’un moniteur de sport.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -2662,7 +2594,6 @@ Une part des crédits de construction est également attribuée aux services de 
 Les crédits consacrés aux enveloppes spécifiques de maintenance du parc immobilier de la police nationale devraient atteindre 50 M€ en 2020, soit +3 M€ par rapport à 2019. Ces enveloppes thématiques concernent la mise aux normes des laboratoires de la police technique et scientifique, des stands de tir, des infrastructures des compagnies républicaines de sécurité et des écoles de police, la rénovation des écoles de police.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 75 -->
 
 Le solde des crédits permet de financer diverses opérations de maintenance lourde hors enveloppes spécifiques, dont des opérations en faveur des services de renseignement.
 
@@ -2711,7 +2642,6 @@ Au total, 26,78 M€ en AE et CP devraient être perçus au cours de l’exerci
 - participation d’États membres au financement des vols communs organisés par la police nationale dans le cadre d’opérations de reconduite à la frontière d’une part, au fonctionnement des centres de coopération policière et douanes, d’autre part (0,05 M€).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2750,7 +2680,6 @@ Au total, 26,78 M€ en AE et CP devraient être perçus au cours de l’exerci
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 77 -->
 
 <!-- tableau id=p077-t139 pages=77 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -2771,7 +2700,6 @@ Au total, 26,78 M€ en AE et CP devraient être perçus au cours de l’exerci
 Rappel du schéma d’emplois 2020 en ETP
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -2814,7 +2742,6 @@ L’École nationale supérieure de la police s’inscrit dans une démarche pé
 Afin de garantir l’adéquation entre son offre de formation et l’évolution des environnements professionnels, l’ENSP poursuivra la mise à jour des contenus pédagogiques en fonction des besoins opérationnels des directions d’emploi.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Police nationale Programme n° 176 79 -->
 
 Elle mettra en œuvre par ailleurs de nouvelles modalités d’apprentissages partagés bénéficiant aux trois corps de la police nationale.
 
@@ -2841,7 +2768,6 @@ Acteur majeur de la formation au plan national, l’ENSP entend renforcer son po
 Le rayonnement de l’École à l’international sera également conforté par la poursuite et l’approfondissement des partenariats internationaux avec les agences européennes et internationales (CEPOL, EUROMED, INTERPOL, FRONTEX…), les académies européennes et les services de police étrangers. Plus exigeante dans l’admission des cadres de police étrangers, l’ENSP veillera à une meilleure progression de leur niveau en cours de scolarité. Elle expérimentera en 2020 une formation au bénéfice de cadres de police étrangers issus de partenaires de l’Union Européenne.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 OPÉRATEURS PLF 2020 -->
 
 \4. Poursuivre les objectifs de modernisation et de performance
 
@@ -2889,7 +2815,6 @@ La progression de 1,3 M€ de la subvention pour charge de service public, par 
 La différence du montant de la subvention pour charges de service public entre le tableau de financement de l’État et le compte de résultat s’explique par la mise en réserve.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Police nationale Programme n° 176 81 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2927,7 +2852,6 @@ L’INPS contribue à la réalisation de l’action « Missions de police judic
 Avec une prévision de 1,7 million de prélèvements en 2022, l’activité d’analyse de l’INPS continuera sa progression au cours des années à venir, dans un contexte de sollicitation croissante des laboratoires d’analyse publics par les juridictions. La poursuite de cette montée en puissance concernera notamment la toxicologie et la biologie génétique, discipline phare de l’Institut tournée à la fois vers les analyses liées aux affaires criminelles et délictuelles du haut du spectre, notamment les attentats, et vers le traitement de la délinquance du quotidien.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Police nationale Programme n° 176 OPÉRATEURS PLF 2020 -->
 
 L’INPS veillera à gérer ces flux d’activité en répondant de manière toujours plus performante aux sollicitations des enquêteurs et des magistrats, via notamment la réduction de ses délais de production conformément à son contrat d’objectifs. L’établissement poursuivra par ailleurs l’effort de réduction du coût moyen des analyses en optimisant et en modernisant ses modes de gestion.
 
@@ -2952,7 +2876,6 @@ L’INPS poursuivra l’adaptation de son fonctionnement aux grandes orientation
 Conformément au plan d’action interministériel du 17 février 2015, l’INPS poursuivra son engagement en matière d’« administration exemplaire », via notamment une gestion maîtrisée des consommables, une vigilance particulière sur la responsabilité sociale et environnementale de la fonction achat, ainsi qu’une limitation de l’impact environnemental des déplacements via notamment poursuite du plan de renouvellement de son parc automobile.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Police nationale Programme n° 176 83 -->
 
 Dans le cadre de ses obligations réglementaires et des lignes ministérielles, l’INPS s’engagera également dans l’approfondissement de la démarche de maîtrise des risques métiers et financiers.
 
@@ -3002,7 +2925,6 @@ La différence du montant de la subvention pour charges de service public entre 
 L’objectif de référence de l’INPS a fait l’objet d’une déflation de 1 ETPT en 2019 dans le cadre de la réforme de la nomenclature du corps de commandement, destinée à mettre en cohérence les affectations dans les différentes structures et organisations avec le volume du corps. Un objectif de référence de 869 effectifs a donc été notifié à l’établissement.
 
 <!-- p. 85 -->
-<!-- entete-page: PROGRAMME 152 -->
 
 # Gendarmerie nationale
 
@@ -3020,7 +2942,6 @@ L’objectif de référence de l’INPS a fait l’objet d’une déflation de 1
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gendarmerie nationale Programme n° 152 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3053,7 +2974,6 @@ Par ailleurs, la « sécurité du quotidien » se décline au niveau national 
 La démarche de contact se trouve par ailleurs facilitée par le déploiement des équipements mobiles connectés « NEOGEND » au profit de l’ensemble des gendarmes affectés en unités opérationnelles de métropole ou d’outre-mer. Élément central de modernisation et d’amélioration de la proximité avec la population, ce nouvel outil (tablette tactile ou téléphone multimédia) permettra dès 2020 de traiter en mobilité des procédures impliquant certains usagers et introduira les technologies de paiements en ligne. Ainsi, un contrevenant (excès de vitesse, port de la ceinture de sécurité) aura désormais la possibilité de régler directement le montant dû et n’aura plus à suivre la procédure papier usuelle.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Gendarmerie nationale Programme n° 152 87 -->
 
 Parallèlement, pour améliorer l’accès aux services de la gendarmerie et une prise en compte plus rapide des sollicitations des citoyens-usagers, une « brigade numérique » a été créée début 2018. Cette nouvelle unité offre aux citoyens la possibilité d’entrer en contact avec les gendarmes par l’interface de leur choix (smartphone, tablette, ordinateur), à tout moment et en tout point du territoire. Complémentaire de l’accueil physique des citoyens, ce dispositif, qui a déjà enregistré 100 000 interactions avec les usagers, donne un libre accès aux éléments d’information les plus couramment sollicités et permet d’être mis en relation 24 h/24 par messagerie instantanée avec un gendarme-opérateur pour toute demande d’assistance, à l’exclusion des urgences (traitées via le 17 ou le 112). L’offre de service de cette « brigade numérique » s’est enrichie en 2019 d’un portail de signalement en ligne des violences sexuelles et sexistes, accessible 24 heures sur 24 et 7 jours sur 7.
 
@@ -3076,7 +2996,6 @@ Spécialement formée et entraînée pour faire face aux situations les plus dé
 Ainsi, dans ce contexte d’engagements récurrents, la gendarmerie doit veiller au maintien de ses capacités opérationnelles. L’effort portera donc sur ses « moyens-pivots » (blindés, hélicoptères) et ses forces mobiles. De même, elle mettra en œuvre le soutien adapté à la bonne conduite de ces opérations.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gendarmerie nationale Programme n° 152 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### POURSUIVRE LA LUTTE CONTRE LA RADICALISATION ET LE TERRORISME
 
@@ -3095,7 +3014,6 @@ Enfin, à l’étranger, dans le cadre de ses engagements internationaux et de f
 Son expérience des théâtres d’opérations extérieures fait de la gendarmerie un acteur incontournable dans l’arc sahélien et plus généralement dans les zones sensibles, capable d’être employée au profit de missions civiles (de type UE et ONU) comme de missions militaires de gestion de crise sous mandat OTAN (accompagnement des forces armées au Mali, au Niger, au Tchad, en Côte d’Ivoire, au Liban, en République centrafricaine et en Jordanie).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Gendarmerie nationale Programme n° 152 89 -->
 
 Selon les engagements de politique étrangère qui seront pris par le Président de la République et le gouvernement, la gendarmerie pourrait être amenée à renforcer encore davantage son engagement dans la bande sahélo-saharienne en 2020.
 
@@ -3120,7 +3038,6 @@ Depuis le 6 novembre 2017, elle dispose en son sein d’un Centre National de S�
 La gendarmerie continuera également à s’investir en 2020, aux côtés de l’ensemble des acteurs concernés dans la lutte contre la délinquance routière. Dans cette perspective, elle ciblera son action pour dissuader efficacement les comportements dangereux au volant, avec une attention particulière envers les conduites sous influence de produits stupéfiants. Les missions sur la route seront prioritairement orientées pour rechercher et faire cesser les infractions graves et génératrices d’accident. Les unités de gendarmerie privilégieront à ce titre des dispositifs permettant un accompagnement pédagogique de la sanction auprès des usagers. Parallèlement, les actions de prévention, notamment auprès des publics particulièrement vulnérables (jeunes, piétons, cyclistes, conducteurs de deux roues) seront maintenues.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gendarmerie nationale Programme n° 152 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 L’engagement de la gendarmerie dans la détection et le démantèlement des filières d’immigration irrégulière sera maintenu, en étroite coordination avec la police aux frontières (PAF). La crise migratoire persistante, marquée par l’émergence de nouveaux phénomènes (traversées irrégulières de la Manche notamment) et sa très nette amplification dans certains territoires d’outre-mer, impose une plus forte sécurisation des frontières. En prenant en compte les enjeux liés à la gestion des frontières extérieures de l’Union européenne, la gendarmerie poursuivra en 2020 son engagement dans le cadre de l’agence FRONTEX (96 gendarmes engagés en 2018) et de sa montée en puissance.
 
@@ -3137,7 +3054,6 @@ Pour améliorer la qualité au travail du personnel, la gendarmerie est engagée
 Enfin, les conditions de vie et de travail des gendarmes et de leurs familles dépendent de l’état des infrastructures immobilières et de l’amélioration de la protection des casernes contre les risques d’attaques terroristes ou toutes autres formes d’atteintes, qui requièrent la plus grande attention. La priorité est donc accordée à la réfection des logements et casernes et à leur sécurisation.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Gendarmerie nationale Programme n° 152 91 -->
 
 ### PRÉPARER L’AVENIR ET CONDUIRE LE CHANGEMENT
 
@@ -3154,7 +3070,6 @@ Par ailleurs, pour adapter ses capacités d’investigation afin de satisfaire l
 L’année 2020 verra enfin le plein déploiement du Service des Achats, de l’Innovation et de la Logistique du Ministère de l’Intérieur (SAILMI) et de la Direction du Numérique (DNUM). La gendarmerie prendra toute sa part pour la réussite de ces réformes inscrites au plan de transformation ministériel.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gendarmerie nationale Programme n° 152 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 <!-- tableau id=p092-t182 pages=92 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -3182,7 +3097,6 @@ L’année 2020 verra enfin le plein déploiement du Service des Achats, de l�
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 93 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3216,7 +3130,6 @@ L’indicateur 1,2 « Evolution du nombre de crimes et délits en matière d’
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -3267,7 +3180,6 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 - la démarche de réponse systématique pour chaque violence intra-familiale [VIF] déclarée. Le nombre de victimes de VIF identifiées sur les 6 premiers mois 2019, supérieur à 33 000 dont près de 25 000 femmes, milite en faveur de sa poursuite.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 95 -->
 
 ### INDICATEUR Evolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone gendarmerie
 
@@ -3330,7 +3242,6 @@ développe les contrats opérationnels de protection dans le cadre de la police 
 - favorise la police technique et scientifique ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - renforce l’emploi des unités de recherches dans la lutte contre la délinquance de masse ;
 
@@ -3371,7 +3282,6 @@ L’indicateur 2.2 « Lutte contre les filières, l’économie souterraine et
 L’indicateur 2,3 « Généralisation de la police technique et scientifique » mesure le taux annuel de cambriolages pour lesquels un transport aux fins d’investigations de police technique et scientifique (PTS) a été réalisé, le taux annuel de signalisation des personnes mises en cause au Fichier national automatisé des empreintes génétiques (FNAEG), et le taux annuel de signalisation des personnes mises en cause au Fichier automatisé des empreintes digitales (FAED). L’évaluation des opérations de criminalistique est essentielle dans la mesure où elles concourent à la résolution des affaires judiciaires.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 97 -->
 
 L’indicateur 2.4 « Recentrage des forces sur le cœur de métier » mesure le poids des missions périphériques imposées aux unités de gendarmerie. Il s’agit de limiter le nombre des missions qui ne concernent pas directement la sécurité des personnes et des biens et qui obèrent les capacités opérationnelles des unités, en veillant notamment au respect des conditions d’emploi des unités. Son suivi vise à identifier les marges de manœuvre en matière d’emploi des effectifs.
 
@@ -3420,7 +3330,6 @@ Afin d’orienter à la hausse les taux d’élucidation, la gendarmerie nationa
 - systématise l’engagement des moyens de la criminalistique ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - optimise la recherche, la collecte et l’exploitation du renseignement criminel en s’appuyant sur une chaîne intégrée adossée à l’ensemble des échelons de la gendarmerie départementale et des gendarmeries spécialisées ;
 
@@ -3485,7 +3394,6 @@ Afin de renforcer la lutte contre l’économie souterraine et les profits illic
 - systématise dans les enquêtes le dépistage et l’identification des biens illégalement acquis par les délinquants ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 99 -->
 
 - s’appuie sur une chaîne fonctionnelle « avoirs criminels » favorisant la formation des personnels et leur faisant bénéficier d’un appui technique permanent. En 2020, les cellules régionales des avoirs-criminels poursuivront la formation des militaires des unités opérationnelles, pour maintenir à un haut niveau la valeur des avoirs criminels identifiés et/ou saisis ;
 
@@ -3538,7 +3446,6 @@ Afin d’orienter à la hausse le taux de couverture des cambriolages et les tau
 - met à disposition de l’ensemble des unités un tableau de bord d’aide au pilotage ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - tire profit des évolutions technologiques avec la poursuite du déploiement du FAED V2. Désormais, tous les groupements de gendarmerie départementale possèdent un terminal de signalisation T41 (ordinateur avec scanner). En complément, 125 capteurs biométriques raccordés au dispositif T41 ont également été déployés en 2018 dans 125 unités élémentaires à forte activité judiciaire, leur permettant de relever et de transmettre les empreintes digitales directement depuis le terminal installé à la brigade de gendarmerie et ainsi d’alimenter de manière plus efficiente le FAED en relevés décadactylaires. Il est prévu de déployer 45 nouveaux capteurs biométriques en 2020.
 
@@ -3593,7 +3500,6 @@ L’année 2020 permettra d’approfondir la démarche notamment au niveau de l
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 101 -->
 
 Précisions méthodologiques
 
@@ -3660,7 +3566,6 @@ Afin de maintenir un délai moyen d’intervention inférieur à 14 minutes, la 
 - renforce les capacités d’appui mutuel entre les unités en décloisonnant les limites territoriales habituelles.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF
 
@@ -3700,7 +3605,6 @@ Cet indicateur mesure la part de l’engagement des forces mobiles en préventio
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 103 -->
 
 Précisions méthodologiques
 
@@ -3751,7 +3655,6 @@ Si l’exécution de la mission de police sur la route repose en premier lieu su
 - L’indicateur 4,1 « Nombre de tués » permet de mesurer l’efficacité de l’action menée par tous les acteurs de la sécurité routière, dont la gendarmerie nationale, pour rendre plus sûre l’utilisation des axes routiers et autoroutiers.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - Les deux autres indicateurs permettent d’évaluer la performance des unités dans la lutte contre les infractions les plus génératrices d’accidents à travers deux indices d’efficacité d’action.
 
@@ -3808,7 +3711,6 @@ Afin d’orienter à la baisse les accidents de la circulation routière, la gen
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 105 -->
 
 Précisions méthodologiques
 
@@ -3835,7 +3737,6 @@ Afin de maintenir cet indice à une valeur supérieure à 1, la gendarmerie nati
 - maintient un niveau élevé de dépistages de l’alcoolémie en ciblant les lieux et les périodes correspondant aux comportements à risques. Des opérations de sécurité routière seront ainsi menées autour des établissements de nuit, des zones touristiques, et des périodes de fête en fonction des analyses réalisées au niveau local par les commandants d’unité.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants
 
@@ -3884,7 +3785,6 @@ L’indicateur 5,1 « Taux de satisfaction des usagers » mesure de manière g
 L’indicateur 5.2 « Efficacité de la brigade numérique » mesure la qualité de service de la brigade numérique que ce soit sur le plan de la satisfaction usager que sur la réactivité des opérateurs de cette unité.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 107 -->
 
 ### INDICATEUR Taux de satisfaction des usagers
 
@@ -3947,7 +3847,6 @@ Sous-indicateur 5.21 = Mesure de la satisfaction des usagers, sous la forme d�
 Sous-indicateur 5.22 =Cet indicateur mesure le délai de prise en charge des demandes des usagers sur le chat et les réseaux sociaux par la brigade numérique. Calcul automatique par l’application EASIWARE du délai entre la réception de la demande et la première réponse de l’agent.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Source des données
 
@@ -3972,7 +3871,6 @@ La confirmation des résultats de l’indicateur relatif au « délai entre la 
 - de poursuivre l’amélioration de la qualité de la donnée extraite du reporting.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 109 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4002,7 +3900,6 @@ La confirmation des résultats de l’indicateur relatif au « délai entre la 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p110-t164 pages=110 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -4028,7 +3925,6 @@ La confirmation des résultats de l’indicateur relatif au « délai entre la 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 111 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4059,7 +3955,6 @@ La confirmation des résultats de l’indicateur relatif au « délai entre la 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p112-t136 pages=112 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -4088,7 +3983,6 @@ La confirmation des résultats de l’indicateur relatif au « délai entre la 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 113 -->
 
 <!-- tableau id=p113-t226 pages=113 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4109,7 +4003,6 @@ La confirmation des résultats de l’indicateur relatif au « délai entre la 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -4139,7 +4032,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 115 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4181,7 +4073,6 @@ Enfin, la gendarmerie nationale participe à la compensation de la création d�
 Au total, il en résulte un schéma d’emplois s’établissant à + 490 ETP en 2020 pour le programme 152 «  Gendarmerie nationale ».
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### SUR LE PÉRIMÈTRE HORS TITRE 2
 
@@ -4222,7 +4113,6 @@ L’effort à destination de la gendarmerie mobile se poursuit avec :
 - Moyens de télécommunication : la dotation en AE sur le titre 3 des moyens de télécommunication intègre 61,7 M€ pour couvrir les engagements pluriannuels relatifs au nouveau projet NEOGEND. Il permettra de couvrir la location des terminaux ainsi que les abonnements.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 117 -->
 
 - Reprographie : les AE de l’activité reprographie intègrent 15,2 M€ nécessaires à l’engagement sur 3 ans sur marché SOLIMP.
 
@@ -4268,7 +4158,6 @@ Pour les dépenses de personnel, le solde des transferts s’élève en titre 2 
 - renforcement du commandement spécialisé pour la sécurité du nucléaire (CoSSen) : 309 620 €, dont 163 832 € HCAS, correspondant à 4 ETPT, sont transférés au programme 152 en provenance des programmes 176 « Police nationale » et 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » au titre de la hausse de l’activité du CoSSen et de sa nouvelle compétence d’enquête concernant les personnes accédant à certaines catégories de sources de rayons ionisants ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - renforcement des effectifs de la plateforme Chorus : - 60 170 €, dont - 41 546 € HCAS, correspond à -1 ETPT, sont transférés du programme 152 vers le programme 216 « Conduite et pilotage des politiques de l’intérieur » compte tenu de l’activité de cette plateforme ministérielle ;
 
@@ -4312,7 +4201,6 @@ Le plafond d'emplois 2020 du programme 152 est réparti en dix catégories d'emp
 - la catégorie « Sous-officiers du corps de soutien technique et administratif de la gendarmerie nationale » (SO-CSTAGN) ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 119 -->
 
 - la catégorie « Volontaires » qui comprend les aspirants de gendarmerie issus du volontariat (AGIV) et les gendarmes adjoints volontaires (GAV) ;
 
@@ -4364,7 +4252,6 @@ Cette colonne comporte également une modification de la répartition par corps 
 Le tableau de l'évolution des emplois retrace les flux d'entrée et de sortie du programme. Le plan de recrutement sera adapté en cours de gestion 2020 en fonction des évolutions à la hausse ou à la baisse constatées par rapport aux prévisions de départ.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les prévisions d’entrées intègrent le plan de substitution d’emplois qui se poursuit à raison de 300 ETP pour l'année 2020 (substitution d'OG et de SOG par des personnels civils ou des militaires des corps de soutien).
 
@@ -4412,7 +4299,6 @@ Dans la ligne « Autres » figurent les emplois :
 - du commandement des réserves de la gendarmerie : 33 ETPT.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 121 -->
 
 <!-- tableau id=p121-t136 pages=121 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4450,7 +4336,6 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  310
 L’indicateur de gestion des ressources humaines du programme est porté par le programme 216 «  Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’Etat ».
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p122-t136 pages=122 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4510,7 +4395,6 @@ Le montant prévisionnel des attributions de produits pour l’année 2020 est d
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 123 -->
 
 Le solde des transferts en 2020 (- 220 ETPT) est de - 9,65 M€ hors CAS Pensions.
 
@@ -4567,7 +4451,6 @@ Le GVT positif est estimé à + 57,35 M€ (le GVT positif indiciaire est de 1,7
 De plus, faisant suite aux travaux techniques interministériels, une provision prudentielle du GVT positif à hauteur de 11 M€ est inscrite pour 2020.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le GVT négatif résulte principalement du remplacement des départs définitifs par des primo-recrutements. Il est estimé à - 74,56 M€ (soit -1,77 % de la masse salariale hors Cas pensions).
 
@@ -4620,7 +4503,6 @@ Les coûts d’entrée et de sortie des personnels militaires sont calculés sur
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 125 -->
 
 <!-- tableau id=p125-t326 pages=125-126 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4655,7 +4537,6 @@ Les coûts d’entrée et de sortie des personnels militaires sont calculés sur
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Une enveloppe de 91,2 M€ (hors CAS Pensions) est prévue pour les mesures catégorielles statutaires et indemnitaires des effectifs du programme « Gendarmerie nationale » :
 
@@ -4688,7 +4569,6 @@ Une enveloppe de 91,2 M€ (hors CAS Pensions) est prévue pour les mesures cat�
 Ces crédits correspondent à une attribution de produits résultant de prestations réalisées au profit de l’association pour la gestion des informations sur le risque en assurance (AGIRA) et reversée directement à la Maison de la gendarmerie nationale.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 127 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4747,7 +4627,6 @@ Le coût du projet initial était de 62,43 M€. La gestion en a porté le coû
 N.B. Le traitement comptable d’arrondi pour le PAP 2020 peut entraîner a posteriori des modifications de données des RAP et des PAP.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### GAINS DU PROJET
 
@@ -4804,7 +4683,6 @@ Modification du contrat : le contrat n’a pas été modifié depuis sa signatu
 N.B. Le traitement comptable d’arrondi pour le PAP 2020 peut entraîner a posteriori des modifications de données des RAP et des PAP.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 129 -->
 
 <!-- tableau id=p129-t140 pages=129 lignes="Autorisations d'engagement|Crédits de paiement" -->
 - **Unité** : (en millions d'euros)
@@ -4864,7 +4742,6 @@ Partenaire : Centor 36 SNC ;
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p130-t127 pages=130 lignes="Autorisations d'engagement|Crédits de paiement" -->
 - **Unité** : (en millions d'euros)
@@ -4922,7 +4799,6 @@ Mise à disposition du bien immobilier : 27 juillet 2012.
 Partenaire : Sathonay Camp Services SAS ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 131 -->
 
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
@@ -4941,7 +4817,6 @@ Modification du contrat : le contrat n’a pas été modifié depuis sa signatu
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -4986,7 +4861,6 @@ Les 1 856,4 M€ en AE non couvertes pas des paiements au 31/12/2019 concernen
 - AOT Mulhouse 17,5 M€ ;
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 133 -->
 
 - AOT Sathonay 170,9 M€ ;
 
@@ -5009,7 +4883,6 @@ Fin 2020, 1 321 M€ en AE ouvertes en 2020 ne seront pas couvertes par des C
 - les moyens lourds de projection et d’intervention (16,1 M€)
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5060,7 +4933,6 @@ Fin 2020, 1 321 M€ en AE ouvertes en 2020 ne seront pas couvertes par des C
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 135 -->
 
 ### ACTION n° 03 22,9%
 
@@ -5099,7 +4971,6 @@ Fin 2020, 1 321 M€ en AE ouvertes en 2020 ne seront pas couvertes par des C
 L’action 04 comprend l’ensemble des fonctions de commandement et de soutien dont la finalité est de contribuer à la réalisation des autres actions du programme. Elle a pour objet de renforcer l’efficacité d’une institution dont la performance repose pour l’essentiel sur une ressource humaine à statut militaire, en optimisant la gestion des ressources financières qui y sont consacrées (le titre 2 représente plus de 80 % de son budget) et des moyens opérationnels alloués.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p136-t152 pages=136 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5148,7 +5019,6 @@ En 2020, la gendarmerie consacrera 57,7 M€ (AE et CP) aux frais de déplaceme
 Par rapport à la LFI 2019, la baisse des crédits sur cette activité s’explique pour partie par le moindre recours à la réserve opérationnelle. Les crédits liés à l’activité de la gendarmerie mobile sont préservés.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 137 -->
 
 ### Changements de résidence (40,8 M€ en AE et en CP)
 
@@ -5203,7 +5073,6 @@ Le montant des CP permettra de couvrir les engagements des deux dernières anné
 Le niveau des crédits permet de couvrir le besoin de formation et de recyclage des unités.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Achat, location et entretien de matériels (13 M€ en AE et 15 M€ en CP)
 
@@ -5258,7 +5127,6 @@ Le périmètre de ces activités, dont les restes à payer des années précéde
 Il est ainsi notamment transféré, le maintien en condition opérationnelle d’une trentaine de systèmes informatiques différents (applications métiers serveurs, plate forme cartographique).
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 139 -->
 
 ### Informatique individuelle T3 (6,9 M€ en AE et 4,1 en CP)
 
@@ -5309,7 +5177,6 @@ Cette ligne de dépenses couvre les coûts de chauffage et d’eau des unités. 
 Ces montants correspondent aux subventions versées par la gendarmerie nationale à diverses associations (centre national sur le droit des femmes et des familles, conseil supérieur de la formation et de la recherche stratégique, le CNR 114, l’institut d’études démographiques…).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### MOYENS LOURDS DE PROJECTION ET D’INTERVENTION (23,7 M€ en AE et 24,8 M€ en CP)
 
@@ -5364,7 +5231,6 @@ Aucun investissement nouveau n’est prévu sur ce périmètre. Les CP permetten
 En application du décret n° 93-130 du 28 janvier 1993, une subvention d’investissement peut être accordée aux collectivités territoriales qui financent des opérations immobilières de construction de casernements de gendarmerie. Cette aide en capital représente 20 % des coûts plafonds des opérations réalisées par les communes dont la population est inférieure ou égale à 10 000 habitants et qui ne bénéficient pas du concours financier d’une ou plusieurs autres collectivités. Le programme est alors limité à 20 EUL (équivalents unité-logement). Elle est de 18 % dans les autres cas, le programme ne pouvant alors excéder 40 EUL. Le coût de référence utilisé pour le calcul de la subvention est le coût plafond de l’EUL, il est revalorisé trimestriellement selon l’indice INSEE du coût de la construction (ICC).
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 141 -->
 
 Cet EUL correspond à un logement nu pour 75 % et à une quote-part de locaux de service et techniques pour 25 %. Il est compté un EUL par officier ou sous-officier de gendarmerie, 1/3 EUL par gendarme adjoint volontaire et 1/4 EUL par militaire du corps de soutien technique et administratif de la gendarmerie.
 
@@ -5414,7 +5280,6 @@ En hors titre 2, 42,9 M€ en AE et en CP devraient être perçus au cours de l
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PROGRAMME 207 -->
 
 # Sécurité et éducation routières
 
@@ -5432,7 +5297,6 @@ En hors titre 2, 42,9 M€ en AE et en CP devraient être perçus au cours de l
 <!-- /sommaire -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et éducation routières Programme n° 207 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5471,7 +5335,6 @@ Le fichier national des accidents corporels (BAAC) enregistre 73 253 personnes b
 Les années 2016 à 2018 ont été consacrées à la traduction effective des mesures actées dans le plan d’action de la sécurité routière de janvier 2015 ou décidées lors du Comité interministériel de la sécurité routière des 2 octobre 2015 et 9 janvier 2018.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Sécurité et éducation routières Programme n° 207 145 -->
 
 A ce jour, la plus grande partie des mesures du plan gouvernemental de janvier 2015 a été mise en œuvre : elles concernent notamment l’abaissement du taux d’alcoolémie pour les conducteurs novices, l’interdiction du port de tout écouteur au volant ou au guidon, le renforcement de la protection des usagers les plus vulnérables, l’observation de la diminution de la vitesse maximale autorisée sur des routes bidirectionnelles, l’expérimentation du double prélèvement salivaire en matière de contrôle de l’usage des stupéfiants, ou l’amélioration de la signalisation (support de panneaux « fusibles »).
 
@@ -5498,7 +5361,6 @@ Au niveau local, la mobilisation s’effectue sous la responsabilité du préfet
 Réduction de la vitesse maximale autorisée sur certaines routes. La vitesse excessive ou inadaptée aux circonstances est présente en 2018 dans 27 % des accidents (en causes multiples). Cette proportion est plus élevée que la moyenne chez les conducteurs de deux-roues motorisés (45 %). La réduction de 90 km/h à
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et éducation routières Programme n° 207 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 80 km/h des vitesses maximales autorisées sur les routes à double-sens sans séparateur central est entrée en application le 1er juillet 2018 et sera évaluée durant deux ans.
 
@@ -5523,7 +5385,6 @@ Il convient de sensibiliser deux publics différents, jeunes et adultes, à une 
 ### Protéger et responsabiliser les usagers de deux-roues motorisés. En 2018, les usagers des deux-roues motorisés (cyclomotoristes et motocyclistes) représentent 23 % de la mortalité routière pour seulement 2 % du
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Sécurité et éducation routières Programme n° 207 147 -->
 
 trafic. Il est donc indispensable de continuer à améliorer la pratique du motocyclisme, en agissant à la fois sur la formation, l’équipement (encourager le port des bottes et d’une protection gonflable thorax/abdomen) et sur la visibilité (autoriser l’allumage de jour des feux antibrouillard).
 
@@ -5554,7 +5415,6 @@ Que ces mesures et dispositifs relèvent de la sécurité routière ou concernen
 ### INDICATEUR Délai d'attente médian aux examens et coût unitaire d'obtention du permis de conduire
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5602,7 +5462,6 @@ Tout accident corporel de la circulation routière doit faire l’objet d’un b
 Les départements d’outre-mer correspondent à la Guadeloupe, la Guyane, la Martinique, Mayotte et la Réunion.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 149 -->
 
 LES CONDUCTEURS NOVICES DÉSIGNENT ICI LES CONDUCTEURS DONT L’ANCIENNETÉ DU PERMIS DE CONDUIRE EST INFÉRIEURE À DEUX ANS.
 
@@ -5639,7 +5498,6 @@ L’enjeu est de créer les conditions favorables à l’obtention du permis de 
 L’objectif est également d’augmenter le taux de réussite des candidats dès leur première présentation à l’examen du permis de conduire, traduisant une amélioration de la qualité de la formation et un coût maîtrisé de l’examen pour les candidats.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les leviers d’actions sont :
 
@@ -5689,7 +5547,6 @@ Sont pris en compte pour le calcul de l’indicateur annuel, les délais médian
 - l’indicateur annuel est la médiane, des douze délais mensuels d’une année civile. Ce délai médian est celui en dessous duquel la moitié des candidats attend une place d’examen après un échec à l’épreuve pratique du permis de conduire.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 151 -->
 
 Par construction, l’indicateur ne prend pas en compte les délais supérieurs à une année, étant considéré qu’au-delà de ce délai, le candidat ne peut qu’avoir fait le choix délibéré de ne pas se représenter dès qu’il en avait l’occasion.
 
@@ -5716,7 +5573,6 @@ Enfin, pour pallier la hausse du délai de passage, une offre d’examens suppl�
 La mobilisation d’un effectif plus important d’IPCSR a généré une légère hausse des dépenses de fonctionnement à laquelle s’ajoute une augmentation de la masse salariale. Le coût des formations initiales des DPCSR et des IPCSR a également augmenté depuis 2018 en raison de la prise en charge nouvelle du permis A2 et du niveau supérieur moto pour l’ensemble des agents en formation initiale. L’exercice 2019 correspond à un point d’équilibre entre les effectifs d’IPCSR et le nombre de permis délivrés, le coût unitaire du permis de conduire ne devrait pas connaître d’évolution et est à présent stabilisé à environ 65,5 €.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5745,7 +5601,6 @@ La mobilisation d’un effectif plus important d’IPCSR a généré une légèr
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 153 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5772,7 +5627,6 @@ La mobilisation d’un effectif plus important d’IPCSR a généré une légèr
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p154-t226 pages=154 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5792,7 +5646,6 @@ La mobilisation d’un effectif plus important d’IPCSR a généré une légèr
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 155 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5833,7 +5686,6 @@ Les crédits  permettant de développer et maintenir les systèmes d’informat
 En effet, dans le cadre de la création de cette nouvelle direction en janvier 2020 et dans un souci d’optimisation et de recherche d’efficacité, l’intégralité des crédits dédiés aux systèmes d’information  de toutes les directions du ministère est transférée à cette nouvelle direction.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5871,7 +5723,6 @@ En effet, dans le cadre de la création de cette nouvelle direction en janvier 2
 Les restes à payer que devrait présenter la comptabilité du programme 207 fin 2019 seront intégralement réglés en 2020. Ils concernent principalement des dépenses de communication, d’études, d’investissements des centres d’examen des permis de conduire et de fonctionnement des cellules d’éducation routière.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 157 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5913,7 +5764,6 @@ Les études et les expertises réalisées relèvent principalement des thèmes s
 L’action comprend enfin l’activité support (hors titre 2) des autres actions du programme qui regroupe notamment l’exécution de la dépense et la gestion des ressources humaines de la délégation à la sécurité routières (DSR) en liaison avec la direction des ressources humaines du ministère de l’intérieur.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p158-t152 pages=158 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5963,7 +5813,6 @@ Les observatoires locaux de l’accidentologie routière, mis en place en 2006, 
 - la contribution à la planification locale en participant à l’élaboration du Document Général d’Orientations (DGO) et à la définition des actions locales retenues dans le Plan départemental d’action et de sécurité routière (PDASR), ainsi qu’à leur évaluation.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 159 -->
 
 ### 5) Fonctionnement de l’Observatoire national interministériel de sécurité routière (0,03 M€ en AE et en CP)
 
@@ -5992,7 +5841,6 @@ La dissolution en 2018 de la Fondation Sécurité Routière (FSR) s’est accomp
 Pour fédérer des compétences complémentaires, l’ONISR développe ses partenariats avec des acteurs du monde académique comme l’Université de Bordeaux (équipe « Prévention et Prise en Charge des Traumatismes »), l’Université de Strasbourg (équipe « Multiéchelles et Biomécanique du laboratoire Icube ») et l’Université de Rennes  2 (laboratoire Mouvement, Sport, Santé « M2S »).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - La structuration du programme d’études et recherches en sécurité routière
 
@@ -6048,7 +5896,6 @@ Des études liées à la sécurité routière sont également confiées au rése
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 161 -->
 
 Cette action est orientée vers le volet « prévention », indispensable pour assurer l’efficacité et l’acceptabilité de la politique de sécurité routière.
 
@@ -6090,7 +5937,6 @@ La communication en direction du grand public de la sécurité routière s’app
 Depuis 2016, leur principe éditorial insiste sur les dommages collatéraux d’un accident autour de la première victime ; les proches, la famille, les amis, l’entourage et les collègues voient également leur vie durablement modifiée.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les thèmes de campagne et les publics visés sont notamment définis au regard des facteurs de l’accidentologie analysée par l’ONISR.
 
@@ -6117,7 +5963,6 @@ La DSR participe annuellement à une vingtaine de salons et manifestations afin 
 Enfin, la Sécurité routière organise des événements en propre : diffusion de documentation lors des grands départs en vacances sur les autoroutes, prix et challenge innovation, colloque sur la sécurité routière en entreprise, journées nationales de la sécurité routière au travail.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 163 -->
 
 #### Évaluations et enquêtes (0,34 M€ en AE et en CP)
 
@@ -6158,7 +6003,6 @@ En outre, dans le domaine de la communication locale, des efforts de rationalisa
 - d’avoir recours le plus possible aux supports de communication nationaux réalisés par la DSR et mis à leur disposition ;
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - de soumettre au département de la communication et de l’information (DCI) de la DSR, les demandes de communications locales.
 
@@ -6204,7 +6048,6 @@ Elle permet :
 - le renforcement, en liaison avec l’éducation nationale, des enseignements en milieu scolaire préalables aux attestations délivrées : attestation de première éducation à la route (APER), attestation scolaire de sécurité routière (ASSR), brevet de sécurité routière (BSR) et attestation de sécurité routière (ASR).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 165 -->
 
 Depuis 2006, un effort particulier est réalisé en direction des jeunes de 16 à 25 ans à travers le dispositif du permis à un euro par jour mis en place en partenariat avec les banques et les écoles de conduite.
 
@@ -6264,7 +6107,6 @@ Ces crédits se décomposent en moyens consacrés :
 Le programme 207 finance les dépenses de fonctionnement des cellules chargées de l’éducation routière dans les services déconcentrés pour un total de 8,64 M€ en AE et 8,29 M€ en CP. Ces dépenses recouvrent notamment :
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - les frais de déplacement des personnels de l’éducation routière, y compris la réserve nationale des IPCSR (3,6 M€) ;
 
@@ -6311,7 +6153,6 @@ Ce budget permet de couvrir le coût de la formation initiale des inspecteurs du
 Cette formation initiale post-concours est dispensée aux IPCSR et DPCSR dans le cadre de conventions signées avec l’Institut national de sécurité routière et de recherches (INSERR), groupement d’intérêt public.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 167 -->
 
 #### Formation continue des personnels des services déconcentrés (0,7 M€ en AE et en CP)
 
@@ -6350,7 +6191,6 @@ Pour les jeunes exclus du crédit bancaire et inscrits dans une démarche de for
 Toutes les dépenses relatives au « permis de conduire à un euro » relèvent du titre 6.
 
 <!-- p. 169 -->
-<!-- entete-page: PROGRAMME 161 -->
 
 # Sécurité civile
 
@@ -6369,7 +6209,6 @@ Toutes les dépenses relatives au « permis de conduire à un euro » relèv
 <!-- /sommaire -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité civile Programme n° 161 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6396,7 +6235,6 @@ Organisées autour de 15 groupes de travail, les réflexions issues de cette ani
 ### 3. Le renforcement de son rôle d’animation des acteurs, en particulier associatifs qui concourent à la sécurité civile ainsi qu’à divers dispositifs d’engagement citoyen au service de la sécurité civile (service civique,
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 161 Sécurité civile 171 -->
 
 réserves…). Au-delà de la mise en œuvre des processus d’agrément des acteurs associatifs et des formations que ceux-ci assurent aux côtés des organismes publics, la direction générale poursuivra en 2019 une action structurante de convergence des procédures.
 
@@ -6425,7 +6263,6 @@ Le système aura bientôt 10 ans. L’équipe projet de SINUS à la DGSCGC a pro
 - La mise en œuvre du plan projet du programme « NexSIS 18-112 », système d’information et de commandement unifié des services d’incendie et de secours et de la sécurité civile par l’agence du numérique de la sécurité civile. Ce nouvel établissement public à gouvernance partagée, dont la tutelle sera assurée par la direction générale, est en phase de préparation depuis le début de l’année 2019 afin d’assurer le développement, de préparer le déploiement et d’intégrer la maintenance des outils et services du programme « NexSIS 18-112 » ;
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité civile Programme n° 161 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - Le déploiement et le raccordement des derniers services d’incendie et de secours au réseau Antarès notamment dans les départements d’outre-mer non encore dotés, avec la livraison des études sur la couverture de la Guyane et l’achèvement des travaux à Mayotte ;
 
@@ -6450,7 +6287,6 @@ Le système aura bientôt 10 ans. L’équipe projet de SINUS à la DGSCGC a pro
 La DGSCGC définit et soutient l’action des sapeurs-pompiers et des acteurs de la sécurité civile.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 161 Sécurité civile 173 -->
 
 Tant pour les sapeurs-pompiers professionnels que volontaires, les dispositions relatives à la formation ont été totalement revisitées, dans une logique de simplification et de responsabilisation des acteurs en fonction de leur compétence. Ainsi, plus de 80 % des formations sortent du champ de l’agrément. En contrepartie, les organismes de formation feront l’objet d’une évaluation périodique. L’État définit le cadre général pour garantir l’unicité nationale au moyen de deux référentiels nationaux. L’un basé sur les compétences à détenir pour exercer une activité ou un emploi, l’autre déterminant les critères d’évaluation.
 
@@ -6483,7 +6319,6 @@ En lien avec la stratégie d’action définie, qui met sur l’accent sur des z
 - en intervenant à l’étranger dans la gestion des crises multiformes pour faire face aux catastrophes de toutes natures dans un contexte de dérèglement climatique et de situations complexes ainsi qu’en participant à divers projets et exercices européens ou internationaux permettant de préparer la réponse à ces crises.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité civile Programme n° 161 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6508,7 +6343,6 @@ En lien avec la stratégie d’action définie, qui met sur l’accent sur des z
 ### INDICATEUR Taux d'adhésion des SDIS à l'infrastructure complémentaire Acropole-Antarès
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 175 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6545,7 +6379,6 @@ La surface de terrain brûlé est fonction de l’intensité de l’aléa climat
 - Nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatique pendant la campagne « saison feux » : plus le chiffre obtenu est bas, plus le dispositif est réputé efficace.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR mission Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
@@ -6601,7 +6434,6 @@ Pour les hélicoptères, le cycle de programmation des visites de chaque apparei
 Pour les avions, le suivi de cet indicateur dépend étroitement de l’adéquation entre le risque et le niveau d’alerte, et de la capacité du titulaire (Sabena technics) du marché de MCO (maintenance en condition opérationnelle) à tenir ses engagements en termes de performance dans la réalisation des interventions sur les appareils pour assurer leur disponibilité.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 177 -->
 
 ### INDICATEUR mission Efficience des opérations de secours aux personnes en hélicoptère en milieux difficiles
 
@@ -6660,7 +6492,6 @@ Le taux d'alertes tenues n'atteint pas sa cible au 30 juin 2019, mais la prépar
 L’objectif - porte sur l’action 12 relative à la neutralisation des engins explosifs par les démineurs de la sécurité civile. Le personnel du groupement d’intervention du déminage (GID) assure une disponibilité permanente pour les missions de protection de la population et de lutte anti-terroriste.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 À ce titre, il assume deux activités principales :
 
@@ -6718,7 +6549,6 @@ Précisions méthodologiques
 Source des données : les données sont récupérées au travers d’un compte rendu mensuel des activités sur objets suspects des centres et antennes de déminage.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 179 -->
 
 Pour les équipes non prépositionnées, le délai d’intervention « cible » est fixé à 120 minutes.
 
@@ -6775,14 +6605,12 @@ Mode de calcul : Numérateur : nombre de sapeurs-pompiers exploitant l’infras
 Dénominateur : nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, Moyens nationaux) soit 250 000 (dont 200 000 volontaires).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 La dépense budgétaire relative au projet ANTARES sera transférée en 2020 sur le P216. La compétence sera reprise par la nouvelle DNUM (direction du numérique) du ministère de l’Intérieur. Le pilotage de l’action reste en 2020 à la DGSCGC pour le volet « mutualisation » des services de secours et d’incendie.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 181 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6813,7 +6641,6 @@ La dépense budgétaire relative au projet ANTARES sera transférée en 2020 sur
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6842,7 +6669,6 @@ La dépense budgétaire relative au projet ANTARES sera transférée en 2020 sur
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 183 -->
 
 <!-- tableau id=p183-t226 pages=183 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6868,7 +6694,6 @@ La dépense budgétaire relative au projet ANTARES sera transférée en 2020 sur
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -6906,7 +6731,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 185 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6950,7 +6774,6 @@ D'autres transferts interviennent notamment dans le cadre de la mutualisation de
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p186-t136 pages=186 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -6983,7 +6806,6 @@ D'autres transferts interviennent notamment dans le cadre de la mutualisation de
 Le programme 161 « Sécurité civile » est affecté par une mesure de périmètre de 36 000 € en titre 2 hors CAS (+1 ETPT) au titre du remplacement d'un départ à la retraite d'un personnel navigant relevant du statut militaire des sapeurs-pompiers de Paris et mis à disposition du groupement des moyens aériens (Titre 3) par un personnel technique (Titre 2).
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 187 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -7031,7 +6853,6 @@ Par ailleurs, le programme est affecté par les mesures de périmètre et transf
 - un transfert sortant de 1 ETPT depuis le programme 161 vers le programme 216 « Conduite et pilotage des politiques de l’Intérieur » dans le cadre de la création du service ministériel des achats (SMA) ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - une mesure de périmètre de + 1 ETPT suite au remplacement d’un personnel navigant relevant du statut des sapeurs-pompiers de la brigade des sapeurs-pompiers de Paris et mis à disposition du groupement des moyens aériens (titre 3) par un personnel technique (titre 2).
 
@@ -7065,7 +6886,6 @@ HYPOTHESES D’ENTREES
 441 entrées (agents arrivant sur le programme) sont prévues en 2020 dont 203 contrats de volontaires de l’armée de terre.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 189 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -7109,7 +6929,6 @@ La répartition par action par catégorie d’emplois est la suivante :
 - l’action n° 14 « Fonctionnement, soutien et logistique » comprend 70 ETPT dont 23 personnels administratifs, 18 personnels techniques, 26 personnels militaires, 2 ouvriers d’État et 1 personnel de la catégorie « Hauts fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -7149,7 +6968,6 @@ Concernant les prestations sociales et allocations diverses (catégorie budgéta
 Le montant prévu au titre du versement de l’allocation d’aide au retour à l’emploi (ARE) s’établit à 92 111  € pour 15 personnels bénéficiaires.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 191 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -7194,7 +7012,6 @@ La ligne « Autres » de la rubrique « Rebasage des dépenses au profil atypi
 - le paiement des indemnités de service en campagne versées aux formations militaires de la sécurité civile (+ 2,3 M€) ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - le versement des astreintes (+ 2,05 M€) ;
 
@@ -7236,7 +7053,6 @@ En raison du faible nombre de personnels dans certaines catégories d’emplois,
 Le coût moyen des personnels administratifs de catégorie B et des ouvriers d’Etat est globalement inférieur au coût d’entrée, les personnels nouvellement recrutés étant plus onéreux que les personnels déjà présents en raison du niveau de qualification souhaité plus élevé.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 193 -->
 
 <!-- tableau id=p193-t136 pages=193 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -7279,7 +7095,6 @@ Une enveloppe catégorielle de 1 964 851 € hors CAS est prévue pour les pers
 Les mesures concernant les personnels administratifs et techniques, gérés par la direction des ressources humaines (DRH) du ministère sont présentées dans le projet annuel de performance du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’Etat », en raison de leur caractère transversal et du rattachement au programme 216 de la direction des ressources humaines, qui les a conçues et en pilote la mise en œuvre.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Pour 2020, ces mesures s’élèvent, pour les personnels affectés sur le programme « Sécurité civile », à 70 620 € (dont 31 886 € de mesures statutaires et 38 734 € de mesures indemnitaires).
 
@@ -7308,7 +7123,6 @@ Les indicateurs immobiliers sont regroupés dans le PAP du programme 216 « Co
 Le ratio d’efficience bureautique figure dans le PAP du programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 195 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7319,7 +7133,6 @@ Avec la création de la direction du numérique, les grands projets informatique
 Ne subsiste désormais sur le programme 161 que le volet « infrastructures » du projet SAIP, i.e. les sirènes qui ne constituent pas un grand projet informatique.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -7353,7 +7166,6 @@ Ne subsiste désormais sur le programme 161 que le volet « infrastructures »
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 197 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7379,7 +7191,6 @@ Ne subsiste désormais sur le programme 161 que le volet « infrastructures »
 - l’activité opérationnelle (produits retardant, carburants des aéronefs et application du protocole Héphaïstos).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p198-t152 pages=198 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7424,7 +7235,6 @@ Ces crédits sont prévus pour le maintien en condition opérationnelle du maté
 Le centre national civil et militaire de formation et d’entraînement aux événements de nature nucléaire, radiologique, biologique, chimique ou explosive (CNCMFE-NRBCE) a été créé par le décret n°  2014-338 du 14 mars 2014, sous forme de service à compétence nationale. Installé à Aix-en-Provence et s’appuyant sur 7 centres d’entraînement zonaux, il a pour mission d’assurer la formation et l’entraînement des personnels des trois ministères partenaires (intérieur, armées, santé). Son financement est assuré conjointement par ces mêmes partenaires, dans le cadre du protocole interministériel conclu le 26 février 2015, conformément aux dispositions de l’article 6 du décret précité.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 199 -->
 
 Depuis 2017, le CNCMFE est installé au sein des locaux de l’École nationale supérieure des officiers de sapeurs-pompiers (ENSOSP).
 
@@ -7459,7 +7269,6 @@ Ces crédits sont destinés à mettre en œuvre le volet NRBCE du contrat géné
 Ces crédits sont destinés à permettre la poursuite du déploiement des infrastructures matérielles du système d’alerte et d’information des populations (SAIP), le volet numérique du programme ayant été transféré au programme 216.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -7488,7 +7297,6 @@ Ces crédits sont également mobilisés pour le fonctionnement des partenariats 
 En complément de son action opérationnelle, l’État participe financièrement à diverses actions de prévention des feux de forêt :
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 201 -->
 
 - une subvention à l’Entente pour la forêt méditerranéenne (0,21 M€), pour différentes actions :
 
@@ -7526,7 +7334,6 @@ L’action n° 12 est structurée en cinq sous-actions représentatives des dif
 - La sous-action n° 1 « Préparation et intervention des moyens nationaux aériens – Avions » recouvre le périmètre des flottes d’avions stationnés sur la base de la sécurité civile (12 bombardiers d’eau amphibies Canadair CL415, 11 bombardiers d’eau ravitaillés au sol dont 7 Tracker et 3 avions polyvalents bombardiers d’eau Dash 8 Q 400, et 3 avions d’investigation, de coordination et de liaison Beechcraft King 200). L’État, à travers la DGSCGC, pourvoit au maintien en condition opérationnelle des équipages et des aéronefs. Le fait marquant de 2019 est la livraison du premier des 6 Dash qui vont remplacer progressivement les Tracker, Le M75 est opérationnel depuis juillet 2019 et a été intégré dans le dispositif de lutte contre les feux de forêt, Les Dash, sont des avions multi missions qui offriront des capacités de transport de personnes et de fret, et d’évacuation sanitaire. Les moyens aériens nationaux de lutte contre les feux de forêt sont mis, pour emploi, à la disposition des préfets des zones de défense et de sécurité et plus particulièrement des préfets des zones de défense et de sécurité Sud, Sud-Est et Sud-Ouest. Le retrait des Tracker a été engagé avec la mise hors service d’un premier avion après la saison des feux de forêt 2018. Le dramatique accident du 2 août 2019 au cours duquel le pilote a perdu la vie a ramené la flotte des Tracker à 7 aéronefs ;
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - La sous-action n° 2 « Préparation et intervention des moyens nationaux terrestres » correspond à l’ensemble du spectre des missions des formations militaires de la sécurité civile (ForMiSC). L’état-major du commandement des formations militaires de la sécurité civile et les trois unités d’instruction et d’intervention de la sécurité civile (UIISC) constituent les renforts nationaux et maintiennent en permanence (hors campagne nationale de lutte contre les feux de forêt) un premier échelon d’intervention de 262 militaires prêts à intervenir en 3 h sur toute catastrophe (feux de forêt, catastrophes naturelles et technologiques, crises sanitaires, assistance aux populations et participation à la gestion de crise) en France ou à l’étranger. En fonction de la typologie de la crise, il peut être complété par un deuxième échelon portant le nombre de sapeurs-sauveteurs mobilisés jusqu’à 600 pour une durée d’un mois sans relève. En période estivale, de fin juin à fin septembre, les ForMiSC déploient en moyenne 474 personnels (chiffres 2019) dans le cadre de la campagne nationale de lutte contre les feux de forêt. Il convient d’ajouter à cet effectif le personnel militaire permanent qui assure la veille opérationnelle et la coordination de la gestion de crise au sein des EMIZ (état-major interministériel de zone de défense et de sécurité) de métropole et des outre-mers ainsi qu’au centre opérationnel de gestion interministérielle des crises (COGIC) ;
 
@@ -7553,7 +7360,6 @@ L’action n° 12 est structurée en cinq sous-actions représentatives des dif
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 203 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -7580,7 +7386,6 @@ Les centres délocalisés sont les 3 unités militaires de la sécurité civile,
 Ces crédits sont consacrés à l’acquisition d’effets d’habillement, de matériels de campement, de couchage et d’ameublement nécessaires aux personnels et aux unités des moyens nationaux. S’agissant pour une bonne partie d’entre eux d’équipements de protection individuelle (EPI) à l’image des treillis et des vestes « feux de forêt », ils nécessitent un renouvellement programmé, dont une moitié est consacrée au seul renouvellement des EPI feux de forêt du GMNT (groupement des moyens nationaux terrestres).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Entretien courant des bâtiments (1 200 000 € en AE et 1 200 000 € en CP)
 
@@ -7623,7 +7428,6 @@ Les crédits sont dédiés au soutien (alimentation, hébergement, achats de fou
 L’élément de sécurité civile rapide d’intervention médicale (ESCRIM) est l’hôpital de campagne projetable de la sécurité civile française. Il est armé par 33 sapeurs-pompiers professionnels et volontaires du service d’incendie et de secours du Gard et 42 sapeurs-sauveteurs des unités militaires de la sécurité civile. Aérotransportable, il intervient dans les territoires d’outre-mer et dans le cadre des missions internationales de secours d’urgence à la suite de catastrophes naturelles, technologiques ou sociales.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 205 -->
 
 Les crédits programmés doivent permettre d’assurer le maintien en condition opérationnelle de cet équipement unique au travers de la maintenance des structures (tentes) et des équipements médicaux, le recomplètement des lots de matériels et fournitures y compris les médicaments.
 
@@ -7668,7 +7472,6 @@ Il s’agit des programmes pluriannuels engagés pour la mise aux normes de la f
 Les crédits inscrits au PLF sont destinés à financer la poursuite de la rénovation avionique des hélicoptères  EC145 notamment pour maintenir leur capacité de vol aux instruments (9 M€ en AE et 4,2 M€ en CP). Il s’agit également d’engager les dépenses nécessaires pour passer les avions-Canadair au nouveau standard GNSS (Global Navigation Satellite System, c.-à-d. utilisation des données satellitaires), 6 M€ en AE et 1 M€ en CP.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Réserve nationale Investissement (300 000 € en AE et 300 000 € en CP)
 
@@ -7722,7 +7525,6 @@ L’action n° 13 « Soutien aux acteurs de la sécurité civile » corresp
 - l’harmonisation nationale de l’organisation et du fonctionnement des SDIS ;
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 207 -->
 
 - l’animation de la politique nationale en faveur du volontariat des sapeurs-pompiers ;
 
@@ -7776,7 +7578,6 @@ Une dotation destinée à appuyer les équipements structurants des services d�
 Destiné à soutenir financièrement les services d’incendie et de secours sur des projets structurants, le programme « NexSIS 18-112 », système d’information et de commandement unifié des services d’incendie et de secours et de la sécurité civile, rentre pleinement dans ce dispositif et sera le principal bénéficiaire de cette dotation pour les prochaines années.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Il convient de noter que l’agence du numérique de la sécurité civile, établissement public porteur de ce programme a été créée par le décret 2018-856 du 8 octobre 2018
 
@@ -7815,7 +7616,6 @@ Sur la même base de participation qu’en 2019, la participation de l’État e
 La brigade de sapeurs-pompiers de Paris (BSPP) est une unité militaire de l’armée de terre. Le décret n°  2000-1162 du 28 novembre 2000 fixe ses missions et son organisation. Sa gestion est assurée dans le cadre du budget spécial de la ville de Paris et son financement est prévu par le code général des collectivités territoriales (articles L.  2512¬19, L.2522 2 et L. 3421-2). Le ministère de l’intérieur participe à hauteur de 25 % au budget de la brigade.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 209 -->
 
 ### Participation de l’État au budget spécial de la ville de Paris — Protection civile (500 000 € en AE et 500 000 € en CP)
 
@@ -7863,7 +7663,6 @@ L’État verse à l’ENSOSP  une dotation en fonds propres destinée à couvr
 - l’inspection générale de la sécurité civile (IGSC) ;
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - les fonctions de gestion des ressources humaines, d’optimisation financière, d’analyse juridique et soutien logistique ;
 
@@ -7922,7 +7721,6 @@ Ces crédits couvrent les dépenses de télécommunications (téléphonie fixe, 
 Ils permettent également les acquisitions des petits équipements tels que les téléphones portables, les équipements radio des moyens nationaux, les postes informatiques, et la location de copieurs.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 211 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -7935,7 +7733,6 @@ Cette ligne budgétaire est destinée au renouvellement du parc automobile des s
 ### Subventions aux organismes qui concourent aux travaux de prospectives sur les métiers de la sécurité civile (18 000 € en AE et 18 000 € en CP)
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -7986,7 +7783,6 @@ Cette ligne budgétaire est destinée au renouvellement du parc automobile des s
 Rappel du schéma d’emplois 2020 en ETP
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 161 Sécurité civile 213 -->
 
 ## OPÉRATEURS
 
@@ -8016,7 +7812,6 @@ Les missions accomplies pour le système d’information « NexSIS 18-112 �
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Sécurité civile Programme n° 161 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

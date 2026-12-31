@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -142,7 +141,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Engagements financiers de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements financiers de l'État Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -169,7 +167,6 @@ Le programme 369 « Amortissement de la dette de l’État liée à la Covid-19
 En 2022, comme en 2020 et 2021, la mission a été largement mobilisée face aux conséquences économiques résultant de la crise sanitaire pour permettre à l’État et aux collectivités territoriales d’assurer leur financement et pour accompagner les entreprises dans la gestion du choc qu’elles ont subi. Cet accompagnement s’est notamment traduit par la poursuite de dispositifs exceptionnels de garanties de l’État pour soutenir le financement bancaire des entreprises et par le portage de la part française des dépenses du Fonds de garantie paneuropéen de la banque européenne d’investissement.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Engagements financiers de l'État Mission 9 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -207,7 +204,6 @@ En 2022, comme en 2020 et 2021, la mission a été largement mobilisée face aux
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements financiers de l'État Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -264,10 +260,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Engagements financiers de l'État Mission 11 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements financiers de l'État Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -315,7 +309,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Engagements financiers de l'État Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -375,7 +368,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 117 : Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -404,7 +396,6 @@ Les fonds déposés au Trésor ont légèrement augmenté à fin 2022. La centra
 Les opportunités de placement à court terme ont été limitées en 2022. Suite au retour des taux monétaires en territoire positif en septembre 2022, le conseil des gouverneurs de la BCE, par décision du 8 septembre 2022, a temporairement suspendu le plafond de taux d’intérêt à 0 % pour la rémunération des dépôts gouvernementaux afin de préserver la transmission de sa politique monétaire. Alors que la remontée des taux monétaires en territoire positif aurait dû inciter à placer l’essentiel de le trésorerie sur le marché, cette mesure temporaire conduit à une situation similaire à celle des années précédentes : l’AFT n’a, la plupart du temps, pas reçu assez d’offres de placements à un taux dans l’intérêt du contribuable, c’est-à-dire en pratique supérieur au taux appliqué au dépôt des liquidités de l’État par la Banque de France, pour envisager une réduction du solde du compte à la Banque de France au niveau des cibles habituelles.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Bilan stratégique Programme n° 117 17 -->
 
 Le taux d’information préalable par les correspondants du Trésor de leurs flux financiers reste conforme aux objectifs en 2022 (taux d’annonce de 99 % pour l’ensemble des collectivités territoriales et des établissements publics).
 
@@ -437,7 +428,6 @@ La notation du système de contrôle a été réalisée par un auditeur externe 
 ##### INDICATEUR 4.2 : Incidents d'exécution des opérations de dette et de trésorerie
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -487,7 +477,6 @@ L’AFT a pour objectif d’assurer la sécurité des opérations de financement
 L’Agence France Trésor a couvert toutes ses adjudications en 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 117 19 -->
 
 Sur 51 adjudications de BTF en 2022, le taux de couverture moyen atteint un niveau élevé, à 314  %. Le taux le plus bas a été enregistré lors de l’adjudication du 12 décembre (171 %), la fin d’année correspondant traditionnellement à une période moins active sur les marchés.
 
@@ -534,7 +523,6 @@ Source des données  : Agence France Trésor
 Mode de calcul  : la mesure de l’indicateur repose sur la différence entre la rémunération effective des placements et la rémunération qui aurait été constatée si ces placements avaient été exactement rémunérés à l’€STR, Euro Short-Term Rate. L’€STR est l’indicateur du niveau de taux d’intérêt des prêts au jour le jour sur le marché interbancaire. L’€STR est basé sur un échantillon de banques déclarantes représentatif de la réalité de ce marché, il constitue ainsi une cible pertinente pour apprécier la rémunération des placements de trésorerie.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -575,7 +563,6 @@ Historiquement, la qualité des annonces faites à l’AFT a bénéficié :
 (ii) de l’ajout en 2011 à l’application de tenue du compte à la Banque de France d’un module dit de « supervalidation », qui offre la possibilité de bloquer les virements supérieurs à un million d’euros initiés par les comptables publics et qui n’ont pas été annoncés la veille. Le dispositif de « supervalidation » concourt à l’amélioration des taux d’annonce : les auteurs de défauts d’annonce sont systématiquement rappelés à leur obligation, et le report au jour suivant des opérations non annoncées dont l’exécution a été refusée par l’AFT constitue une incitation au respect de l’obligation d’annonce.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 117 21 -->
 
 #### OBJECTIF
 
@@ -641,7 +628,6 @@ Cette évaluation est retranscrite par une note allant de 1 à 4 :
 - note 4 le dispositif existant ne permet pas de couvrir les risques identifiés engendrés par les opérations de l’agence.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -678,7 +664,6 @@ Le nombre d’incidents sans impact sur le compte du Trésor a augmenté en 2022
 Si ces incidents opérationnels ont affecté la fluidité du déroulement des opérations, aucun n’a généré de risque sur la continuité financière de l’État.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 117 23 -->
 
 ## Présentation des crédits
 
@@ -717,7 +702,6 @@ Si ces incidents opérationnels ont affecté la fluidité du déroulement des op
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -763,7 +747,6 @@ Si ces incidents opérationnels ont affecté la fluidité du déroulement des op
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 117 25 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -786,7 +769,6 @@ Si ces incidents opérationnels ont affecté la fluidité du déroulement des op
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -831,7 +813,6 @@ Les crédits figurant à ce programme 117 ne tiennent pas compte du résultat de
 Le besoin de financement a été inférieur de 17,6 Md€ à celui projeté en LFI, essentiellement en raison d’un déficit budgétaire et d’autres besoins de financement moins élevés que prévu. Les autres ressources de trésorerie sont négatives à -11,4 Md€ en 2022. La hausse des taux en 2022 a en effet occasionné la réception en trésorerie d’un volume important de décotes à l’émission (voir explications complémentaires ci-dessous). L’endettement à court terme a évolué de -6,9 Md€ d’une fin d’année à l’autre au lieu d’une stabilité envisagée en LFI. Les fonds déposés au Trésor par les correspondants ont augmenté de +1,2 Md€ par rapport à fin 2021. Les disponibilités du Trésor en fin d’année ont diminué de 35,2 Md€.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 27 -->
 
 <!-- tableau id=p027-t188 pages=27 -->
 | montants en milliards d’euros | Exécution 2019 | Exécution 2020 | Exécution 2021 | 2022 LFI (1) | 2022 LFR1 (2) | 2022 LFR2 (3) | Exécution 2022 (*) |
@@ -872,7 +853,6 @@ Si un titre émis comporte un coupon d’intérêt inférieur au taux de marché
 Concernant les souches nouvellement créées, l’écart entre le taux de marché et le taux de coupon provient de deux effets. En premier lieu, les nouveaux titres sont créés avec un taux de coupon arrondi au quart de pourcent, soit tous les 0,25 % (les taux de coupons des titres indexés sur l’inflation est arrondi au dixième de pourcent, soit 0,1  %). Il existe donc généralement un écart entre le taux de coupon et celui qui est demandé par le marché. En second lieu, le taux de coupon est toujours positif ou nul. L’émission à un taux d’intérêt négatif entraîne donc l’encaissement de primes à l’émission.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLR 2022 -->
 
 Concernant l’émission de titres sur des souches anciennes, l’écart provient du fait que le taux de marché au moment de la réémission correspond rarement au taux de coupon de cette souche. Celui-ci est en effet fixé lors de la création du titre pour toute sa durée de vie. Or, d’une part les taux d’intérêt varient, d’autre part la durée d’emprunt à la réémission est inférieure à la durée initiale du titre (les taux d’intérêt sont en général différents selon les maturités).
 
@@ -891,7 +871,6 @@ source : Banque centrale européenne source : Bloomberg
 Taux courts. Dans un contexte de relèvement des taux directeurs de la BCE, les taux d’intérêt à court terme ont augmenté. En moyenne sur 2022, les taux à l’émission de court terme ont été de 0,19  % pour l’ensemble des BTF, après -0,67 % en 2021, et de -0,02 % pour les BTF à 3 mois, après -0,68 % en 2021.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 29 -->
 
 Taux d’intérêt à court terme
 
@@ -906,7 +885,6 @@ source : Banque de France ; Agence France Trésor
 Inflation. En 2022, les prix à la consommation ont fortement augmenté. L’évolution des références qui servent au calcul des provisions budgétaires pour charge d’indexation des titres indexés a été de +5,24  % pour l’inflation française et de +8,06 % pour l’inflation en zone euro, après respectivement +1,29 % et +1,85 % en 2021. Contrairement aux taux, qui affectent uniquement les émissions, l’inflation se répercute sur la totalité de l’encours de titres indexés. Elle peut donc induire des variations rapides de la charge de la dette. À raison d’un encours de l’ordre de 250 Md€, une variation de l’inflation de +/1 % se traduit par une variation de la charge d’indexation de +/-2,5 Md€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLR 2022 -->
 
 Références pour les charges d’indexation – France indice base 100 en 2015
 
@@ -942,7 +920,6 @@ La charge nette de la dette a augmenté en 2022 (50,7 Md€, après 37,8 Md€
 Conformément à l’article 28 de la loi organique n° 2001-692 relative aux lois de finances, les dépenses et les recettes sont comptabilisées au titre du budget de l’année au cours de laquelle elles sont payées ou encaissées, quelle que soit la date de la créance. Conformément à l’article 27 de cette même loi organique, l’État tient par ailleurs une comptabilité générale fondée sur le principe de la constatation des droits et obligations.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 31 -->
 
 En ce qui concerne la charge de la dette, ces deux comptabilités aboutissent à des résultats différents. Les écarts entre les deux approches tiennent :
 
@@ -982,7 +959,6 @@ Le tableau suivant compare les résultats selon les deux approches, depuis 2018,
 Les crédits figurant au programme 117 « Charge de la dette et trésorerie de l’État » ont été modifiés lors de l’examen au Parlement du projet de loi de finances pour 2022. Les montants prévus dans ce projet ont été revus en augmentation de 1 133 M€, pour atteindre 38 656 M€ en loi de finances initiale, en raison de la prise en compte des dernières informations connues. En application de l’article 10 de la loi organique n°  2001-692 relative aux lois de finances, ces crédits ont un caractère évaluatif.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1015,7 +991,6 @@ Les révisions ont porté principalement sur la dette négociable, pour tenir co
 - de la hausse des taux d’intérêt de court terme : la charge nette d’intérêt sur les BTF a été révisée à la hausse.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 33 -->
 
 <!-- tableau id=p033-t164 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1049,7 +1024,6 @@ Les révisions ont porté principalement sur la dette négociable, pour tenir co
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1087,7 +1061,6 @@ Charge d’intérêts des OAT. D’une année à l’autre, la charge nette budg
 Provision pour indexation du capital des titres indexés. L’augmentation des prix en 2022 a été supérieure à celle attendue en LFI. La charge budgétaire d’indexation du capital a ainsi été plus élevée de 10,7 Md€ qu’anticipée en LFI. D’une année à l’autre, la charge d’indexation (hors effet volume) a augmenté de 11,9 Md€. L’effet volume sur les titres indexés est de +0,6 Md€. Ainsi la charge d’indexation a augmenté de 12,5 Md€ entre 2021 et 2022.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 35 -->
 
 BTF. Les BTF ont produit une dépense budgétaire en 2022, du fait du passage des taux courts en territoire positif. Le taux à l’émission des BTF s’est élevé à 0,19 % en moyenne en 2022, après -0,67 % en 2021.
 
@@ -1131,7 +1104,6 @@ Autres charges. Les frais de gestion de la dette, essentiellement composés des 
 En 2022, l’encours nominal de la dette négociable a progressé de +112,3 Md€, après +136,3 Md€ en 2021. La dette à moyen-long terme (OAT) a augmenté de +119,2 Md€ et l’encours de BTF a été diminué de -6,9 Md€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p036-t172 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1172,7 +1144,6 @@ L’impact budgétaire de la gestion de trésorerie de l’État correspond, d�
 En 2022, les placements de trésorerie ont généré une charge nette, comme depuis 2015, malgré l’augmentation des taux de court terme et de leur passage en territoire positif en septembre : la rémunération du compte à la Banque de France est restée majoritairement négative durant l’année.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 37 -->
 
 Enfin, la rémunération des fonds non consommables des investissements d’avenir est à son rythme de croisière depuis 2015.
 
@@ -1193,7 +1164,6 @@ Enfin, la rémunération des fonds non consommables des investissements d’aven
 # PROGRAMME 114 : Appels en garantie de l'État (crédits évaluatifs)
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1222,7 +1192,6 @@ Du fait des contraintes fortes qui pèsent sur le responsable de programme et de
 ##### Depuis le 1er janvier 2017, la gestion des garanties publiques à l’export autrefois gérées par la Coface pour le compte de l’État est mise en œuvre par le groupe Bpifrance, au sein d’une entité dédiée, Bpifrance Assurance Export. Ce
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Appels en garantie de l'État (crédits évaluatifs) Bilan stratégique Programme n° 114 41 -->
 
 transfert de la Coface à Bpifrance a coïncidé avec le passage à un schéma de garantie directe. Ainsi, depuis 2017, l’ensemble des flux relatifs aux garanties publiques à l’export est retracé sur un compte de commerce intitulé «  Soutien financier au commerce extérieur », qui reproduit – à l’exception de la ligne Garantie de taux d’intérêt Natixis – la présentation de l’action 4 du programme 114. Ce compte porte également les flux relatifs au dispositif de garantie à la construction navale géré par la caisse française de développement industriel (CFDI), prévu par l’article 119 de la loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005 et porté par l’action 3 de ce programme.
 
@@ -1245,7 +1214,6 @@ Les entreprises peuvent souscrire un prêt garanti par l’État auprès de leur
 Le montant du prêt peut atteindre jusqu’à 3 mois de chiffre d’affaires 2019 ou 2 années de masse salariale pour les entreprises innovantes ou créées depuis le 1er janvier 2019. Aucun remboursement n’est exigé la 1re année. 2 à 4 mois avant la date anniversaire du PGE, le chef d’entreprise décide de la décision sur le remboursement  : il peut décider de rembourser immédiatement son prêt, de l’amortir sur 1 à 5 ans supplémentaires, ou de mixer les 2. Dans le cadre du dialogue approfondi et régulier auquel les banques invitent leurs clients avant qu’ils ne prennent cette décision, les banques s’engagent à proposer de façon personnalisée les modalités d’amortissement qui correspondent le mieux à la situation du client et à ses besoins. Ainsi, il est possible d’intégrer dans la phase d’amortissement une nouvelle période d’un an où seuls les intérêts et le coût de la garantie d’État seront payés, en restant dans une durée totale de prêt de 6 ans (durée maximale voulue par la Commission européenne). Il est par ailleurs rappelé que dans le cadre du plan de résilience économique et sociale, pour les entreprises particulièrement touchées par les conséquences économiques du conflit ukrainien, le gouvernement a décidé de relever le montant du PGE pour qu’il puisse atteindre 35 % du chiffre d’affaires.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Bilan stratégique PLR 2022 -->
 
 S’agissant des taux, les petites et moyennes entreprises qui souhaitent étaler le remboursement de leurs PGE pourront bénéficier de taux bancaires compris entre 1 % et 2,5 % en fonction du nombre d’années de remboursement. Dans les conditions actuelles de taux, les banques se sont engagées à proposer une tarification maximale de :
 
@@ -1278,7 +1246,6 @@ Quatre produits de réassurance publique des risques d’assurance-crédit (CAP,
 Afin de renforcer l’efficacité de ces premières mesures, un programme complémentaire de réassurance publique des encours d’assurance-crédit, dit « CAP Relais », avait également été mis en œuvre par la Caisse centrale de réassurance, agissant avec la garantie de l’État. Il offrait une réassurance globale et transitoire des portefeuilles des assureurs-crédits, permettant à ces derniers de maintenir, dès la prise d’effet du dispositif, les encours assurés, dans l’attente de la montée en puissance des dispositifs de soutien à l’accès à l’assurance-crédit déployés depuis le début de la crise et qui reposent sur une réassurance ligne par ligne des opérations. Il prenait la forme d’un schéma de réassurance proportionnelle avec une répartition des pertes et une cession des primes selon une quote-part de 75  % pour le réassureur public et 25 % pour les assureurs-crédit. Les assureurs conservaient ainsi une part des risques réassurés. En outre, le schéma intégrait un plafond de pertes (« Loss CAP ») en fonction de la sinistralité maximale pouvant être pris en charge par le dispositif. Ce plafond était défini à un niveau de sinistralité équivalent à 5 fois les primes cédées par les assureurs-crédit. Au regard de la prolongation des restrictions sanitaires en fin d’année dernière, ce programme avait été reconduit avec les principaux acteurs participants. L’accord reposait sur la reconduction du dispositif jusqu’au 30 juin 2021, avec une forte révision du partage des primes et des risques à hauteur de 80 % pour les assureurs (contre 25 % précédemment) et 20 % pour le réassureur public (contre 75 % précédemment). CAP Relais a pris fin comme prévu le 30 juin 2021, à l’instar des autres schémas de réassurance globale des portefeuilles d’assurance-crédit mis en place par nos principaux partenaires européens.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Appels en garantie de l'État (crédits évaluatifs) Bilan stratégique Programme n° 114 43 -->
 
 Aucune dépense n’est intervenue en 2022 au titre de la garantie de l’État sur les dispositifs CAP, CAP+ et CAP Relais.
 
@@ -1297,7 +1264,6 @@ Ce Fonds de garantie est de nature temporaire avec une période d’investisseme
 Aucune dépense n’était intervenue en 2020 au titre de la garantie de l’État sur ce dispositif en raison du retard de son opérationnalisation, les premières opérations ayant été signées fin 2020. Le déploiement du PEGF s’est accéléré à compter de la fin du premier semestre 2021 permettant, au 31 décembre 2021, d’atteindre un montant de signature s’élevant à 18 Md€, puis 20,9 Md€ à la fin 2022. Le retard initial dans la mise en œuvre opérationnelle du Fonds a engendré un retard sur les appels en garantie en raison du laps de temps nécessaire, qui s’élève de 3 à 6 mois en moyenne, entre l’approbation des opérations, la signature puis le décaissement aux bénéficiaires finaux. Ce dispositif a donné lieu à un appel en garantie fin 2021 (0,19 M€ pour la France), et à trois appels en garantie au cours de l’année 2022 pour un total de 1,2 M€ à la charge de la France.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Bilan stratégique PLR 2022 -->
 
 ##### Garantie de l’État sur des fonds investis dans des prêts participatifs Relance (PPR) et obligations Relance (OR) octroyés à des PME et ETI
 
@@ -1334,7 +1300,6 @@ Le schéma prévu intègre un plafond de pertes (« Loss Cap ») permettant de
 ##### INDICATEUR 4.1 : Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 45 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1376,7 +1341,6 @@ Les deux sous-indicateurs retrouvent leurs niveaux respectifs d’avant-crise, �
 - l’indice moyen pondéré du portefeuille des risques de l’assurance-crédit diminue également en flux, à un niveau légèrement en dessous de sa moyenne de long terme.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### Synthèse sur l’objectif
 
@@ -1427,7 +1391,6 @@ Mode de calcul : Nombre de PME ayant bénéficié d’au moins un contrat de ga
 L’indicateur de « position nette réévaluée » (PNR) mesure la performance des couvertures mises en place pour limiter le risque pris par l’État au titre de la procédure de garantie de change. En effet, afin de mettre en place une couverture contre les évolutions défavorables des taux de change, Bpifrance Assurance Export acquiert sur le marché, dans le cadre de la gestion de la garantie de change, des couvertures qui limitent les effets des variations indésirables du cours des devises qu’elle couvre. La PNR représente la valeur de marché du portefeuille de garanties de change (elle mesure l’écart entre les couvertures mises en place et les obligations de paiements contractées par Bpifrance Assurance Export pour le compte de l’État). L’objectif de moyen terme est de conserver chaque année une valeur positive à cet indicateur pour être en permanence potentiellement bénéficiaire dans le cadre de cette procédure. En 2022, l’indicateur est toujours positif malgré un niveau en baisse par rapport aux années précédentes.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 47 -->
 
 L’indicateur de « nombre de PME ayant bénéficié d’une garantie de change » a pour but de refléter l’attrait de ce produit pour les exportateurs. Cet indicateur traduit l’objectif de réponse à la demande des PME en matière de couverture de change pour leurs opérations d’exportation. Il peut donc être impacté négativement par une baisse de la demande affectant cette garantie liée au niveau des cours de change. La catégorie des PME est plus vulnérable aux effets des variations du cours des devises dans le cadre de leurs opérations d’exportation que les grands groupes, habitués à gérer ce type de problématique et disposant de plus de moyens pour y faire face. A ce titre, les PME constituent une cible importante pour cet instrument.
 
@@ -1464,7 +1427,6 @@ La méthode de calcul a été modifiée au 1er janvier 2017. Alors que l’anci
 Le seul sous-indicateur retenu depuis 2019, pour rendre compte de la performance de la procédure d’assurance prospection est le « taux de retour global ». Il concerne les contrats s’achevant au cours de l’année considérée. Cet indicateur permet de mesurer le résultat des actions de prospection conduites par les bénéficiaires. Il est calculé à l’échéance de la période d’amortissement sur laquelle l’entreprise et Bpifrance Assurance Export se sont accordées contractuellement. L’objectif de moyen terme est de maintenir cet indicateur aux alentours de 50  % et, si possible, d’en faire augmenter graduellement le niveau.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### Synthèse sur l’objectif
 
@@ -1511,7 +1473,6 @@ La garantie du risque exportateur est composée de deux instruments : la garant
 L’introduction en 2013 d’un objectif relatif aux procédures de garantie du risque exportateur répondait au besoin d’évaluer la performance de cet outil très important dans le processus d’exportation des entreprises, en particulier des petites et moyennes entreprises (PME) et des entreprises de taille intermédiaire (ETI). Cet objectif consiste à répondre aux besoins des exportateurs en matière de garanties de cautions et de préfinancements, tout en maîtrisant le risque pris par l’État dans le cadre de ces procédures.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 49 -->
 
 Afin d’évaluer ce risque, un indicateur portant sur la proportion de « bons risques » (entreprises notées BBB- ou mieux) et de « moins bons risques » (entreprises notées CCC ou moins) parmi les entreprises bénéficiaires de la garantie du risque exportateur a été introduit. Cet indicateur porte sur les exportateurs qui sollicitent la mise en place des cautions et des crédits de préfinancement et non sur les établissements bancaires qui octroient ces concours financiers et qui, à ce titre, sollicitent la garantie de Bpifrance Assurance Export agissant pour le compte et avec la garantie de l’État. En effet, la garantie du risque exportateur couvre le risque pris par les banques que les exportateurs ne remboursent pas les crédits de préfinancement ou les cautions si celles-ci sont appelées par l’acheteur. C’est donc sur les exportateurs – et non sur les banques bénéficiaires de la garantie – que porte le risque pris par l’État.
 
@@ -1526,7 +1487,6 @@ En 2022, on observe une légère diminution du pourcentage des moins bons risque
 Au regard des éléments présentés ci-dessus, l’objectif d’une réponse aux besoins des entreprises exportatrices en matière de garanties de cautions et de préfinancements dans le respect de l’intervention des acteurs du marché privé et sous contrainte d’une limitation de l’exposition de l’État aux entreprises les moins bien notées continue d’être rempli.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -1569,7 +1529,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 51 -->
 
 <!-- tableau id=p051-t192 pages=51 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1608,7 +1567,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1638,7 +1596,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 53 -->
 
 <!-- tableau id=p053-t178 pages=53 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1666,7 +1623,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p054-t212 pages=54 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1704,7 +1660,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 55 -->
 
 ## Justification au premier euro
 
@@ -1749,7 +1704,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p056-t164 pages=56 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1770,7 +1724,6 @@ La loi n° 2022-1499 du 1er décembre 2022 de finances rectificatives pour 202
 L’évolution des crédits du P114 s’est inscrite en 2022 dans un contexte de fortes incertitudes jusqu’à la fin d’année 2022 sur les anticipations et prévisions d’appels en garantie au titre des dispositifs créés depuis 2020 pour soutenir les entreprises. Ainsi, le montant de la dernière échéance d’appels en garantie au titre des prêts garantis par l’État (PGE) s’est révélé supérieur de 40 M€ à la prévision retenue pour la loi de finances rectificative de fin de gestion : le ministre chargé des finances a donc informé les commissions de l’Assemblée nationale et du Sénat chargées des finances du dépassement et des modalités d’exécution des crédits du programme 114, conformément à l’article 10 de la LOLF.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 57 -->
 
 <!-- tableau id=p057-t164 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1806,7 +1759,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les dépenses du programme 114 sont réalisées en AE=CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1838,7 +1790,6 @@ S’agissant de la garantie des emprunts destinés à financer des compléments 
 Trois appels en garantie de l’État sont intervenus en 2022 et ont fait l’objet de versements à la Caisse régionale du Crédit agricole de la Corse.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 59 -->
 
 <!-- tableau id=p059-t161 pages=59 -->
 - **Titre** : ACTION 02 – Soutien au domaine social, logement, santé
@@ -1878,7 +1829,6 @@ En 2022, la SGFGAS a versé 22,5 M€ aux établissements de crédit au titre d
 L’écart constaté entre les crédits ouverts en LFI (50 M€ en AE et en CP) et l’exécution (24 M€ en AE et en CP) s’élève à 26 M€, soit un taux d’exécution de 48 %. Cette réalisation en terme de taux d’exécution s’avère sensiblement inférieure à celle de 2021 (taux d’exécution de 54 %, soit un réalisé de 31 M€ pour des crédits LFI 2021 de 57 M€).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLR 2022 -->
 
 La couverture des indemnisations (23 M€) a été réalisée grâce aux abondements du FGAS consentis par l’État (24 M€). Le solde comptable, d’un montant à l’ouverture de 17,5 M€, diminué des indemnisations de sinistres et augmenté des deux abondements de l’État intervenus en 2022 (12 M€ en mai et 12 M€ en novembre), s’élève à la fin de l’année 2022 à 19,0 M€. Ce niveau peut être considéré comme globalement satisfaisant pour assurer la bonne gestion des procédures de fin d’année et de début d’année suivante.
 
@@ -1899,7 +1849,6 @@ En 2022, le nombre moyen de déclarations de sinistres par les établissements d
 Si la sinistralité augmente de manière dynamique depuis 2010, il convient cependant de souligner qu’elle reste très faible au regard de l’encours des prêts garantis par l’État. Le taux de sinistralité flat constaté pour la génération la plus exposée à un risque de sinistre (2012), hors établissements extinctifs, s’élève en effet en 2022 à 0,29 %.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 61 -->
 
 Les garanties concernant les fonds d’épargne  (garanties données aux épargnants et à la CDC) n’ont donné lieu à aucun appel en garantie en 2022.
 
@@ -1937,7 +1886,6 @@ Le montant des indemnisations (avances et pertes finales) a été de 1 257 155
 Ces garanties ont donné lieu en 2022 à une dépense budgétaire de 0,51 M € dans le cadre de trois appels en garantie. Cette dépense est imputable à la garantie relative aux passifs environnementaux accordée à la Société nationale des poudres et explosifs (SNPE). Dans le cadre d’une garantie de passif, l’État s’est en effet engagé, dans l’article 98 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010, sous certaines conditions, à prendre en charge dans la limite de 216 M€ une partie du coût de la dépollution des terrains des filiales de la SNPE cédées à Safran et transférées depuis juin 2016 dans la joint-venture Airbus Safran Launchers, devenue ArianeGroup.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLR 2022 -->
 
 ###### Garantie du financement de la ligne ferroviaire à grande vitesse Sud Europe Atlantique (LGV SEA)
 
@@ -1970,7 +1918,6 @@ Ce dispositif n’a donné lieu à aucun appel en garantie en 2022.
 Ces trois dispositifs n’ont donné lieu à aucun appel en garantie en 2022.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 63 -->
 
 ###### Garantie aux opérateurs de voyages et de séjour (OVS)
 
@@ -2020,7 +1967,6 @@ Introduite par la loi de finances pour 2022 et en gestion par la Caisse centrale
 S’agissant des versements du budget général à un compte spécial, les dépenses sont enregistrées en titre 3. Pour autant, la nature de la dépense sous-jacente – imputée sur le compte de commerce 915 «  Soutien financier au commerce extérieur » – reste de la dépense d’intervention (titre 6) dans la mesure où il s’agit des flux nets avec les assurés.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLR 2022 -->
 
 Le programme 114 compense en année N, pour chacune des procédures, l’éventuel déficit constaté en année précédente (N-1) sur chaque section dédiée du compte de commerce, étant précisé que l’éventuel versement du budget général intervenu en année N-1 au titre de la compensation du déficit de l’année N-2 n’est pas pris en compte pour le calcul du déficit de la procédure considérée.
 
@@ -2054,7 +2000,6 @@ Les autres dispositifs de soutien financier au commerce extérieur n’ont donn�
 Ce dispositif a donné lieu à trois appels en garantie en 2022, pour un total de 1,2 M€. L’écart par rapport à la prévision initiale en LFI de 471 M€, établie en 2021, s’explique par les délais associés à l’approbation des projets, leur signature, leur décaissement puis les défauts se matérialisant in fine et engendrant des appels par rapport à la prédiction ex ante.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 65 -->
 
 Au 31 décembre 2022, le montant total de la garantie mobilisée signée s’élève à 20,9 Md€ (soit 85 % de la contribution des États membres), et celui des opérations à plus de 187 Md€ (soit 94 % du total des investissements prévus initialement).
 
@@ -2075,7 +2020,6 @@ Aucun appel en garantie de l’État n’est intervenu sur les dispositifs suiva
 # PROGRAMME 145 : Épargne
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Épargne Programme n° 145 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2102,7 +2046,6 @@ Une partie des dépôts effectués sur ces produits d’épargne réglementée e
 En matière d’épargne-logement, les produits concernés (CEL et PEL) sont destinés à soutenir l’effort d’épargne des ménages souhaitant réaliser un investissement immobilier. Ils permettent notamment aux ménages de se constituer un apport personnel pour souscrire un prêt immobilier d’épargne-logement destiné à l’acquisition de leur résidence principale. Pour les PEL et CEL ouverts jusqu’au 31 décembre 2017, l’épargne-logement est bonifiée par une prime d’État, selon la génération du PEL soit lors de la fermeture du produit soit, comme pour tous les CEL, lorsqu’un prêt d’épargne-logement est réalisé. Le paiement de ces primes est imputé sur le budget de l’État. En 2022, l’encours de PEL et de CEL a atteint 320 Md€, soit un encours en baisse (-2,4 %) comparativement à 2021 (328 Md€) (source SGFGAS).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 145 Épargne 69 -->
 
 Enfin, à travers les dépenses fiscales qui lui sont rattachées, le programme s’intéresse à la constitution, via l’assurance-vie, d’une épargne de long terme, source de stabilité pour le financement de l’économie et d’une possibilité de meilleurs rendements pour les souscripteurs, ainsi qu’à la contribution des encours de l’assurance-vie au financement des entreprises. Selon les données de la Fédération française de l’assurance (FFA), la collecte nette en 2022 s’établit à 14,3 Md€ (par comparaison, elle s’établissait en 2021 à 23,7 Md€, niveau inédit depuis 2010). A la fin de l’année 2022, l’encours des contrats d’assurance vie s’élève à 1 842 Md€.
 
@@ -2137,7 +2080,6 @@ Le prélèvement forfaitaire unique (PFU), entré en vigueur le 1er janvier 20
 ##### INDICATEUR 2.1 : Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Épargne Programme n° 145 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2192,7 +2134,6 @@ Mode de calcul : Il s’agit du rapport entre le prélèvement effectué par l
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 145 Épargne 71 -->
 
 Commentaires techniques
 
@@ -2221,7 +2162,6 @@ La dépense budgétaire liée au paiement des primes d’épargne-logement dépe
 Le taux de transformation de l’épargne logement en prêt d’épargne logement en 2022  (0,3 %) est globalement stable depuis 2018, comme prévu dans le PAP 2022.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Épargne Programme n° 145 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF
 
@@ -2254,7 +2194,6 @@ L’indicateur porte sur les placements des assureurs, mesurés en stock et non 
 En 2021, la part des placements des assureurs finançant les sociétés non financières est en légère hausse (au T3), ce qui est probablement dû à deux facteurs : (i) la décollecte en fonds euros et la collecte croissante en unités de compte, plus investis en actions et obligations d’entreprises ; (ii) les effets de valorisation importants sur le marché actions en 2021 qui fait mécaniquement augmenter la part des actions dans le portefeuille des assureurs. Les données provisoires pour 2022 font état d’une légère baisse qui peut s’expliquer par la forte volatilité sur les marchés actions et obligations en 2022 qui n’a pas été compensée par une collecte restée dynamique en unités de compte.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 145 Épargne 73 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2293,7 +2232,6 @@ En 2021, la part des placements des assureurs finançant les sociétés non fina
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Épargne Programme n° 145 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2340,7 +2278,6 @@ En 2021, la part des placements des assureurs finançant les sociétés non fina
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 145 Épargne 75 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2381,7 +2318,6 @@ En 2021, la part des placements des assureurs finançant les sociétés non fina
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Épargne Programme n° 145 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2435,7 +2371,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 145 Épargne 79 -->
 
 <!-- tableau id=p079-t614 pages=79 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2448,7 +2383,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Épargne Programme n° 145 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -2489,7 +2423,6 @@ Le programme 145 a bénéficié en 2022 de reports de crédits non consommés en
 Les montants mis en réserve initiale ont fait l’objet, en AE et CP, d’une annulation partielle dans le décret n°  2022-512 du 7 avril 2022 portant ouverture et annulation de crédits à titre d’avance, puis d’une ouverture pour le même montant dans la loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 et enfin d’une annulation totale en fin de gestion dans la loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 145 Épargne 81 -->
 
 <!-- tableau id=p081-t171 pages=81 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2508,7 +2441,6 @@ Une réserve de précaution de 2 408 337 € a été constituée en début d�
 Enfin, le montant de la réserve de précaution a été intégralement annulé en fin de gestion par la loi n°  2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Épargne Programme n° 145 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p082-t164 pages=82 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2542,12 +2474,10 @@ Enfin, le montant de la réserve de précaution a été intégralement annulé e
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 145 Épargne 83 -->
 
 L’exécution du programme s’effectue très majoritairement en AE égales aux CP. Le montant de 126 589 € (compte tenu d’un retrait d’engagement sur exercice antérieur intervenu en cours d’année à hauteur de 4  602 €) correspond à des engagements en 2022 devant donner lieu à paiements en 2023.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Épargne Programme n° 145 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2585,7 +2515,6 @@ Les frais de gestion rémunèrent la prestation de la SGFGAS chargée de verser
 Cette prestation s’est élevée à 0,44 M€ pour 2022. Elle couvre les frais du dernier trimestre de l’année 2021 ainsi que ceux des trois premiers trimestres 2022 dus à la SGFGAS et générés par la gestion quotidienne des primes d’épargne-logement (dépenses courantes de personnel, dépenses informatiques, dépenses de matériel ainsi que dépenses liées aux charges fixes supportées par la SGFGAS et dont une quote-part est imputée sur la gestion des primes d’épargne-logement).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 145 Épargne 85 -->
 
 Les dépenses de fonctionnement intègrent également les frais de gestion de la SGFGAS au titre de son rôle dans l’animation réglementaire, les traitements statistiques et le contrôle des opérations de l’épargne logement  ; ces frais se sont élevés en 2022 à 0,51 M€, soit un niveau sensiblement moindre que celui de 2021 (0,63 M€).
 
@@ -2617,7 +2546,6 @@ Cette action finance les frais de gestion et de contrôle engagés par la SGFGAS
 L’exécution 2022 se traduit par une dépense globale de 0,08 M€.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Épargne Programme n° 145 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p086-t175 pages=86 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2646,7 +2574,6 @@ La dépense imputée sur cette action en 2022 correspond aux frais de gestion de
 # PROGRAMME 336 : Dotation du Mécanisme européen de stabilité
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Dotation du Mécanisme européen de stabilité Programme n° 336 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2681,7 +2608,6 @@ Les interventions du MES sont subordonnées à une stricte conditionnalité, ada
 Le MES repose sur un capital souscrit par les États membres de l’Union européenne dont la monnaie est l’euro selon une clé de contribution fixée à l’annexe I du traité instituant le MES (légèrement supérieure à 20  % pour la France, non révisée durant l’année 2022). Suite à l’adhésion de la Lituanie fin 2014, le capital autorisé du MES est fixé à 704,8 Md€, et se compose de parts libérées (80,5 Md€) et de parts appelables (624,3 Md€). La souscription de la France au capital autorisé est de 142,6 Md€, dont 16,3 Md€ de parts libérées. Le MES dispose d’une capacité d’engagement de 500 Md€, dont 86,2 Md€ en cours d’utilisation au 31/12/2022 (cf. supra).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Dotation du Mécanisme européen de stabilité Bilan stratégique Programme n° 336 89 -->
 
 Les instruments d’assistance du MES disponibles sont :
 
@@ -2712,7 +2638,6 @@ Le nouveau traité n’est pas encore entré en vigueur en raison des procédure
 La souscription de la France aux parts libérées du capital autorisé du MES, d’un montant total de 16,3  Md€, a été versée en cinq tranches de 3,3 Md€ chacune. Les deux premières tranches ont été versées le 11 octobre 2012, la troisième tranche le 29 avril 2013, la quatrième le 31 octobre 2013 et la cinquième le 29 avril 2014. Le capital du MES a été marginalement réajusté suite à l’adhésion de la Lettonie et de la Lituanie en 2013 puis 2014, sans impact sur le capital libéré par la France, maintenu à 16,3 Md€. Toutefois, ce capital libéré a également varié de manière marginale à la suite de la fin de la période de transition de certains États membres fondateurs du MES, qui avaient bénéficié, en raison de critères économiques, d’une correction temporaire de leur contribution au capital du MES durant douze ans à compter de la date d’adoption de l’euro. Afin de doter rapidement le MES de l’ensemble de son capital, les autres États membres (dont la France) ont alors contribué temporairement davantage au capital du MES. Le remboursement des avances a été effectué à la fin des périodes de transition, soit en janvier 2019 pour la Slovénie (avec un versement reçu par la France de 7,2 M€), en janvier 2020 pour Malte (versement reçu de 2,9 M€) et en janvier 2021 pour la Slovaquie (versement reçu de 27,6 M€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Dotation du Mécanisme européen de stabilité Programme n° 336 Bilan stratégique PLR 2022 -->
 
 ##### AUTRE VERSEMENT PAR LA FRANCE
 
@@ -2737,7 +2662,6 @@ Conformément à l’avis du comptable européen Eurostat en date du 7 avril 201
 Enfin, la dette du MES, compte tenu de son importante capitalisation, n’est pas imputée aux États membres qui en sont actionnaires (seul le capital appelé a un impact sur la dette au sens de Maastricht, cf. supra).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Dotation du Mécanisme européen de stabilité Bilan stratégique Programme n° 336 91 -->
 
 ##### INTERVENTIONS DU MES
 
@@ -2752,7 +2676,6 @@ Aujourd’hui, le MES est engagé dans le financement de trois programmes d’as
 En août 2022, la Grèce est sortie du régime de surveillance renforcée, et est entrée dans le régime de surveillance post-programme, au même titre que Chypre et l’Espagne. Cette surveillance post-programme régulière biannuelle est menée par la Commission européenne et par la BCE afin d’identifier d’éventuels risques dans la capacité à rembourser les prêts. Les derniers rapports de surveillance post-programme de la Commission, publiés après les missions réalisées à l’automne 2022 auprès de Chypre, de l’Espagne et de la Grèce, concluent à la capacité de ces pays à rembourser leurs prêts à court terme.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Dotation du Mécanisme européen de stabilité Programme n° 336 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -2787,7 +2710,6 @@ En août 2022, la Grèce est sortie du régime de surveillance renforcée, et es
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Dotation du Mécanisme européen de stabilité Programme n° 336 93 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2828,7 +2750,6 @@ En août 2022, la Grèce est sortie du régime de surveillance renforcée, et es
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Dotation du Mécanisme européen de stabilité Programme n° 336 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2860,7 +2781,6 @@ En août 2022, la Grèce est sortie du régime de surveillance renforcée, et es
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Dotation du Mécanisme européen de stabilité Justification au premier euro Programme n° 336 95 -->
 
 ## Justification au premier euro
 
@@ -2901,7 +2821,6 @@ Un montant de 2 280 000 € en AE et CP sur le programme 336 a fait l’objet
 Enfin, la réserve de précaution de 2 666 551 € a été annulée en fin de gestion dans la loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Dotation du Mécanisme européen de stabilité Programme n° 336 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p096-t184 pages=96 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2916,7 +2835,6 @@ Enfin, la réserve de précaution de 2 666 551 € a été annulée en fin de
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Dotation du Mécanisme européen de stabilité Justification au premier euro Programme n° 336 97 -->
 
 <!-- tableau id=p097-t164 pages=97 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2950,7 +2868,6 @@ Enfin, la réserve de précaution de 2 666 551 € a été annulée en fin de
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Dotation du Mécanisme européen de stabilité Programme n° 336 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2986,7 +2903,6 @@ Aucune dépense n’a donc été effectuée en 2022 sur le programme 336.
 # PROGRAMME 338 : Augmentation de capital de la Banque européenne d'investissement
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3003,7 +2919,6 @@ Depuis l’année 2020, marquée d’une part par la sortie du Royaume-Uni de l�
 En 2022, aucune dépense n’est intervenue sur le programme 338.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Augmentation de capital de la Banque européenne d'investissement Présentation des crédits et des dépenses fiscales Programme n° 338 101 -->
 
 ## Présentation des crédits
 
@@ -3036,7 +2951,6 @@ En 2022, aucune dépense n’est intervenue sur le programme 338.
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3068,7 +2982,6 @@ En 2022, aucune dépense n’est intervenue sur le programme 338.
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Augmentation de capital de la Banque européenne d'investissement Justification au premier euro Programme n° 338 103 -->
 
 ## Justification au premier euro
 
@@ -3101,7 +3014,6 @@ En 2022, aucune dépense n’est intervenue sur le programme 338.
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p104-t164 pages=104 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3135,7 +3047,6 @@ En 2022, aucune dépense n’est intervenue sur le programme 338.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Augmentation de capital de la Banque européenne d'investissement Justification au premier euro Programme n° 338 105 -->
 
 ### Justification par action
 
@@ -3157,7 +3068,6 @@ Ce programme n’a pas été doté de crédits en loi de finances pour 2022. Au
 # PROGRAMME 344 : Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3190,7 +3100,6 @@ L’instruction de l’ensemble des dossiers étant achevée, le fonds de soutie
 Ce transfert a été juridiquement acté par une délégation de gestion signée le 13 novembre 2017 (publication au journal officiel du 18 novembre 2017) entre le Ministre de l’Économie et des Finances et le Ministre de l’Action et des Comptes publics.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Bilan stratégique Programme n° 344 109 -->
 
 ##### Constats et évolutions au 31 décembre 2022
 
@@ -3221,7 +3130,6 @@ Ainsi, au 31 décembre 2022, le fonds de soutien assure la gestion de 1000 prêt
 Depuis l’ouverture du fonds, le montant d’aide global versé aux bénéficiaires s’élève à 1  353,19 M€ dont 47,95 M€ en 2015, 210,78 M€ en 2016, 174,25 M€ en 2017,194,82 M€ en 2018, 182,24 M€ en 2019, 177,81 M€ en 2020, 179,17 M€ en 2021 et 186,06 M€ en 2022.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Bilan stratégique PLR 2022 -->
 
 ##### Impacts sur la gestion 2023 et orientations stratégiques pour 2024
 
@@ -3244,7 +3152,6 @@ Les axes principaux de travail seront, pour les années à venir :
 ##### INDICATEUR 1.1 : Part (en nombre) des rejets de virement
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Objectifs et indicateurs de performance Programme n° 344 111 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3283,7 +3190,6 @@ Comme attendu dans les prévisions et conformément à l’objectif fixé à l�
 Cet indicateur permet ainsi d’attester de la qualité du service rendu aux entités bénéficiaires et de l’efficacité de la gestion.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -3318,7 +3224,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Présentation des crédits et des dépenses fiscales Programme n° 344 113 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3362,7 +3267,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p114-t152 pages=114 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3404,7 +3308,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Présentation des crédits et des dépenses fiscales Programme n° 344 115 -->
 
 <!-- tableau id=p115-t136 pages=115 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -3434,7 +3337,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -3479,7 +3381,6 @@ Au-delà des crédits de paiement votés en loi de finances initiale pour 2022 �
 [^1]: 1 À noter que 11,5 M€ d’AE initialement non affectées ont été techniquement désengagées en 2022 pour permettre l’engagement de ces AE « fléchées » fonds de concours. L’opération est donc neutre budgétairement sur le montant total des AE dont a bénéficié le programme.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Justification au premier euro Programme n° 344 117 -->
 
 Les crédits de paiement restant disponibles ont permis d’honorer l’ensemble des aides dues aux collectivités locales, conformément aux échéanciers de paiement annexés aux conventions signées avec l’État.
 
@@ -3508,7 +3409,6 @@ Outre la réserve de précaution à hauteur de 7,426 M€, le programme 344 n�
 Suite à l’annulation en décembre 2022 des crédits mis en réserve, la réserve disponible en fin de gestion était donc nulle.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p118-t164 pages=118 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3542,7 +3442,6 @@ Suite à l’annulation en décembre 2022 des crédits mis en réserve, la rése
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Justification au premier euro Programme n° 344 119 -->
 
 Au global, ce sont 3 milliards d’euros d’engagements qui ont été ouverts sur le fonds de soutien, dont 50  M€ ouverts en loi de finances initiale 2014, 1,427 Md€ en loi de finances initiale pour 2015 et 1,5 milliard d’euros en loi de finances rectificative pour 2015, le reste provenant d’attributions de fonds de concours à hauteur 11,5  M€ par année depuis 2014 (soit au total 103,5 M€). Ces engagements sont suffisants pour couvrir, sur la durée de vie du fonds jusqu’en 2028, le versement de l’ensemble des aides notifiées.
 
@@ -3567,7 +3466,6 @@ c) 7 855,14 € ont été consommés au titre de la convention signée avec l�
 Au total, le montant d’engagements non couverts par des paiements au 31 décembre 2022 s’élève à 1 221,29 M€.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -3613,7 +3511,6 @@ En matière de crédits de paiement :  la consommation de CP s’élève à 37 
 - règlement des frais de gestion de l’Agence de services et de paiement au titre de l’année 2022 à hauteur de 7 855,14 €
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Justification au premier euro Programme n° 344 121 -->
 
 Au titre des dépenses d’intervention
 
@@ -3636,7 +3533,6 @@ Le niveau des aides effectivement versées en 2022 s’est élevé à 186,168 M
 En conséquence, l’ASP disposera au 1er janvier 2023 d’un solde de trésorerie à hauteur de 4,623 M€ pour le règlement des échéances d’aide en début d’année 2023.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3658,7 +3554,6 @@ En conséquence, l’ASP disposera au 1er janvier 2023 d’un solde de trésorer
 # PROGRAMME 369 : Amortissement de la dette de l'État liée à la covid-19
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Amortissement de la dette de l'État liée à la covid-19 Programme n° 369 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3687,7 +3582,6 @@ Le responsable du programme est le directeur général du Trésor, président de
 ##### INDICATEUR 1.1 : Taux de réalisation de l'objectif annuel inscrit dans l'échéancier
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Amortissement de la dette de l'État liée à la covid-19 Objectifs et indicateurs de performance Programme n° 369 125 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3714,7 +3608,6 @@ L’atteinte de l’indicateur permet de vérifier que le montant des crédits d
 L’échéance prévue pour 2022, de 1,9 Md€, a été versée à la CDP qui a procédé aux amortissements de dette de même montant.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Amortissement de la dette de l'État liée à la covid-19 Programme n° 369 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -3747,7 +3640,6 @@ L’échéance prévue pour 2022, de 1,9 Md€, a été versée à la CDP qui a
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Amortissement de la dette de l'État liée à la covid-19 Programme n° 369 127 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3783,7 +3675,6 @@ L’échéance prévue pour 2022, de 1,9 Md€, a été versée à la CDP qui a
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Amortissement de la dette de l'État liée à la covid-19 Programme n° 369 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -3820,7 +3711,6 @@ Le montant de dette de 165 Md€ correspond au surcroît de dette issu de la cr
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Amortissement de la dette de l'État liée à la covid-19 Justification au premier euro Programme n° 369 129 -->
 
 <!-- tableau id=p129-t164 pages=129 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3854,7 +3744,6 @@ Le montant de dette de 165 Md€ correspond au surcroît de dette issu de la cr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Amortissement de la dette de l'État liée à la covid-19 Programme n° 369 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -3884,7 +3773,6 @@ Le P369 abonde le compte d’affectation spéciale « Participations financièr
 En 2022, les165 Md€ ont été engagés et 1,9 Md€ versés à la CDP et employés par celle-ci pour amortir de la dette.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Amortissement de la dette de l'État liée à la covid-19 Justification au premier euro Programme n° 369 131 -->
 
 <!-- tableau id=p131-t172 pages=131 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

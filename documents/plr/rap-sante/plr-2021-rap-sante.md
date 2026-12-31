@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -126,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Santé
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -147,7 +145,6 @@ Le programme 183 « Protection maladie » assure, en complément des politiques
 Le programme 183 finance également le Fonds d’indemnisation des victimes de l’amiante (FIVA). Créé en 2001, cet établissement public administratif assure la réparation des préjudices subis par les victimes de l’amiante, dont la nocivité a été mise en évidence par les études scientifiques et notamment le rapport de l’INSERM de 1996 et dont l’utilisation a été interdite en 1997. Le FIVA est ainsi l’organisme d’indemnisation complémentaire pour les victimes reconnues atteintes d’une maladie professionnelle et l’unique organisme d’indemnisation pour les personnes ne bénéficiant pas d’une couverture contre les risques accidents du travail et maladies professionnelles, notamment celles atteintes de pathologies causées par l’amiante du fait de leur exposition à un titre autre que professionnel (familial, domestique ou environnemental).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Mission Santé 9 -->
 
 ##### BILAN DES RÉFORMES
 
@@ -178,7 +175,6 @@ La consommation des crédits sur ce fond de concours s’est élevée en 2021 à
 - des prestations d’appui et des matériels médicaux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Malgré cette crise, et contrairement au constat effectué en 2020, le Plan national santé environnement (PNSE) 4 a pu être validé en mai 2021 et les autres plans d’action à dimension nationale ont été progressivement réactivés notamment sur le champ de la santé mentale.
 
@@ -203,7 +199,6 @@ Compte tenu de la crise sanitaire, des mesures exceptionnelles ont été prises 
 [2] La mise en œuvre du PNSP présente plusieurs défis : mettre en place des services et des outils répondant efficacement aux enjeux de promotion de la santé et de prévention, tout en donnant davantage de cohérence aux actions du gouvernement et aux services de santé.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Mission Santé 11 -->
 
 <!-- tableau id=p011-t149 pages=11 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU PLAN FRANCE RELANCE
@@ -254,7 +249,6 @@ Cet indicateur est basé sur des données auto-déclarées et peut donc être af
 L’enquête EU-SILC/SRCV ne couvre pas les personnes placées dans des institutions, par exemple, les personnes résidant dans des établissements de soins de santé et de services sociaux qui sont plus susceptibles d’être en mauvais état de santé perçue que les personnes vivant dans des ménages privés. Il est donc probable que, dans une certaine mesure, cette source de données surestime le pourcentage de la population en très bon ou bon état de santé.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### Indicateur 1.2 : Espérance de vie
 
@@ -306,7 +300,6 @@ En 2020, 68,5 % des 16 ans et plus déclarent être en bonne ou très bonne san
 En 2020, l’espérance de vie en bonne santé à la naissance est de 65,9 ans pour les femmes et 64,4 ans pour les hommes. Elles sont toutes deux en légère progression par rapport à 2019. On observe également que l’écart entre les femmes et les hommes est nettement moins important qu’en ce qui concerne l’espérance de vie à la naissance. Ce faible écart se retrouve aussi au niveau de l’espérance de vie en bonne santé à 65 ans (pour 2020  : 12,1 ans pour les femmes et 10,6 ans pour les hommes, en légère progression par rapport à 2019, respectivement 11,5 ans et 10,4 ans). En moyenne, une personne ayant la chance d’être en bonne santé à 65 ans, pourra espérer le rester jusqu’à un peu plus de 75 ans. La crise de la Covid-19 pourrait progressivement modifier ces indicateurs.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Mission Santé 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -340,7 +333,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -374,7 +366,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Mission Santé 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -424,7 +415,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 204 : Prévention, sécurité sanitaire et offre de soins
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -449,7 +439,6 @@ Les contrats d’objectifs et de performance (COP) sont également un outil de p
 La SNS souligne la nécessité de promouvoir la recherche en santé des populations dans toute sa dimension interdisciplinaire et d’accroître les contributions de la recherche pour appuyer les décisions en matière de définition et d’évaluation des politiques de santé. Le périmètre de la politique de santé, inscrit dans l’article L1411-1 du code de la santé publique, inclut ainsi explicitement la production, l’utilisation et la diffusion des connaissances utiles à son élaboration et à sa mise en œuvre, ainsi que la promotion des activités de formation, de recherche et d’innovation dans le domaine de la santé.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Bilan stratégique Programme n° 204 19 -->
 
 Pour 2021, outre le suivi des différents appels à projets de recherche, l’essentiel de l’activité de recherche a consisté à coordonner et suivre les différents projets de recherche nécessaires à la lutte contre la covid-19 dans le cadre de la cellule interministérielle recherche ainsi qu’à l’élaboration du contrat d’objectifs, de moyens et de performance (COMP) de l’Institut national de la santé et de la recherche médicale (INSERM).
 
@@ -502,7 +491,6 @@ Ce sujet a progressivement fait l’objet d’une préoccupation croissante pour
 La gestion de l’épidémie de covid-19 mobilise depuis 2020 de nombreux acteurs du système sanitaire. Des efforts considérables ont été réalisés en faveur de développements rapides d’examens de diagnostics biologiques et de leur déploiement. Un appui aux établissements de santé a été mis en place afin de renforcer les moyens de prise en charge des patients atteints de covid-19. La mise à disposition dans des délais très courts de nouveaux systèmes d’information et le déploiement de systèmes existants pour servir la gestion de l’épidémie ont pu être réalisés. Ainsi, des remontées de résultats de dépistages de covid-19 pour mettre en œuvre la stratégie de contact tracing et destinées à briser les chaînes de contamination ont été permises par le déploiement d’outils préexistants et dans des conditions permettant de garantir la sécurité et l’intégrité des données.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Bilan stratégique PLR 2021 -->
 
 Par ailleurs, le développement de systèmes d’information (SI) sécurisés et accessibles, y compris en situation de mobilité, a été poursuivi afin de renforcer l’information et la sécurité des patients. Dans un contexte de menace épidémique, les actions en faveur du renforcement de la prévention et de la lutte contre les moustiques vecteurs ont été menées tant sur les axes de la recherche, que de la formation et des systèmes d’information dédiés.
 
@@ -521,7 +509,6 @@ Ces évolutions s’appuient sur l’expertise développée par l’administrati
 Une attention particulière est également prêtée aux spécificités des outre-mer, notamment en matière d’amélioration de la performance de l’offre de soins, afin que les outils de modernisation de cette offre soient adaptés aux besoins des populations ultra-marines. L’Agence de santé de Wallis-et-Futuna a ainsi bénéficié dans le cadre du Ségur de la santé d’un soutien financier sans précédent pour accompagner la modernisation de son système de santé garantissant la qualité et la sécurité des prises en charge. Celui-ci se poursuit en 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Bilan stratégique Programme n° 204 21 -->
 
 Les crédits mobilisés par le fonds de concours « Participations diverses aux politiques de prévention, sécurité sanitaire et d’offre de soins » sur le programme 204 ont permis d’organiser une partie de la réponse à la crise sanitaire notamment sur le territoire de Wallis-et-Futuna.
 
@@ -542,7 +529,6 @@ Les crédits mobilisés par le fonds de concours « Participations diverses aux 
 ##### INDICATEUR 2.2 : Pourcentage de signalements traités en 1h
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -593,7 +579,6 @@ Précisions méthodologiques
 Le cahier des charges des programmes de dépistage des cancers fixé par arrêté paru au Journal officiel le 21 décembre 2006 prévoit que les personnes de 50 à 74 ans doivent être invitées par les structures de gestion (89 structures de gestion sur le territoire national, en majorité départementale, maintenant 17 centres régionaux de coordination des dépistages des cancers avec un par région) à se faire dépister pour le cancer colorectal tous les deux ans. Les indicateurs sont ainsi calculés sur deux ans, période au cours de laquelle l’ensemble de la population d’un département est invité à participer au dépistage. Les structures de gestion établissent les listes de personnes concernées à partir des fichiers d’assurance maladie (tous régimes) et reçoivent les identités des personnes dont les tests ont été pratiqués, directement depuis les centres de lecture.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 Un changement du test utilisé dans le dépistage organisé en 2015 devait permettre une hausse du taux de participation notamment car il est d’utilisation plus aisée pour les personnes. L’augmentation de participation enregistrée s’avère décevante. Un arrêté en date du 1er octobre 2020 a prévu une nouvelle modalité d’envoi des kits à domicile suite à commande en ligne pour la population éligible sur invitation. Un site de commande en ligne dédié a été officiellement lancé le 1er mars 2022.
 
@@ -646,7 +631,6 @@ Nombre de personnes déclarant fumer au moins une fois par jour du tabac (cigare
 Les données 2021 ne seront disponibles qu’au cours du second semestre 2022 (dû au décalage de calendrier de réalisation et d'exploitation du baromètre 2021).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -673,7 +657,6 @@ En 2020, les résultats du baromètre ont montré une légère augmentation du p
 Les résultats du Baromètre Santé de Santé publique France pour l’année 2021, attendu pour le second semestre 2022, seront nécessaires pour avoir une vision globale des effets des efforts poursuivis dans la lutte contre le tabac, et le cas échéant, des conséquences de la crise sanitaire sur la consommation de tabac.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 #### OBJECTIF 2 – Prévenir et maîtriser les risques sanitaires
 
@@ -736,7 +719,6 @@ Le périmètre de l’ensemble des signalements est le suivant :
 - par le système d’information sanitaire des alertes et des crises (SISAC).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Objectifs et indicateurs de performance PLR 2021 -->
 
 La prise en compte (ou traitement) s’entend comme : l’attribution (ou la délégation) du signalement selon les procédures établies dans le cadre de la démarche qualité du CORRUSS.
 
@@ -763,7 +745,6 @@ Depuis le 27 janvier 2020, le centre de crise sanitaire est activé pour répond
 La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion de ces événements. En revanche, les activités connexes, notamment celles visant à évaluer les procédures définies dans la démarche qualité du CORRUSS ont été suspendues.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -826,7 +807,6 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -849,7 +829,6 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
 <!-- tableau id=p029-t136 pages=29 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -893,7 +872,6 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p030-t114 pages=30 -->
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes Consommées* en 2021 en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts Consommés* en 2021 en 2021 -924 579 +416 319 848 |
@@ -941,7 +919,6 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 31 -->
 
 <!-- tableau id=p031-t164 pages=31 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -981,7 +958,6 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1014,10 +990,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 33 -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1064,7 +1038,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 35 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1111,7 +1084,6 @@ Les dépenses liées à des systèmes d’information s’établissent en 2021 �
 Elles concernent principalement le marché TousAntiCovid porté par l’Institut national de recherche en sciences et technologies du numérique (INRIA) pour un montant total de 22,66 M€ en CP, le marché SIDEP porté par l’Assistance publique – Hôpitaux de Paris (AP-HP) pour un montant total de 30,88  M€ en CP et les outils de prise de rendez-vous pour la vaccination contre la COVID 19 gérés par les sociétés Doctolib, Keldoc et MAIIA, pour un montant total de 38,75 M€ en CP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 - Communication
 
@@ -1146,7 +1118,6 @@ Par ailleurs, des dépenses résiduelles liées à des marchés d’achat de mat
 13,76 M€ ont été versés au Resah et à UniHA (RéUni) dans le cadre du marché conclu par la DGS le 26 octobre 2020 en vue de concevoir et exploiter un portail de commandes et l’infrastructure logistique afférente pour assurer l’approvisionnement national en équipements de protection individuels (EPI) des établissements sanitaires et médico-sociaux.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 37 -->
 
 - Agences de santé
 
@@ -1178,7 +1149,6 @@ Enfin, des crédits ont été employés pour la collecte par l’écoorganisme 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p038-t164 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1212,7 +1182,6 @@ Enfin, des crédits ont été employés pour la collecte par l’écoorganisme 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 39 -->
 
 ### Justification par action
 
@@ -1246,7 +1215,6 @@ Cette action recouvre d’abord le soutien aux politiques de santé publique, av
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 Actions de pilotage, de soutien et de partenariats pour relayer la politique de santé publique (2,24 M€ en AE et 3,77 M€ en CP)
 
@@ -1281,7 +1249,6 @@ La France a assuré le financement de la contribution obligatoire à l’organis
 Des crédits du Fonds européen sont venus alimenter le P204 pour des projets «  innovation dans le domaine de la santé » et ont permis la prise en charge d’actions européennes.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 41 -->
 
 La France s’est également engagée sur 5 ans à financer l’installation et les premières étapes du développement de l’Académie OMS. L’engagement, à hauteur de 10 M€ en AE, a été acté en gestion 2020, avec un premier versement de 2 M€ en CP.
 
@@ -1334,7 +1301,6 @@ Ces crédits ont été dédiés au fonctionnement du Haut Conseil de la santé p
 Un premier retour d’expérience Covid19 a été organisé par le HCSP et avec les partenaires des groupes de travail organisé en visioconférence le 12 mars 2021 et a rassemblé une centaine de personnes. Celui-ci a été complété par un séminaire « regards croisés sur les crises sanitaires : approches systémique et syndémique » organisé au Ministère le 8 décembre 2021.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 3/ L’édition d’une revue trimestrielle intitulée « actualité et dossier en santé publique » (ADSP) portant sur des thématiques de santé.
 
@@ -1369,7 +1335,6 @@ Par ailleurs, la DGS a poursuivi la modernisation de nombreux systèmes d’info
 - le Portail des signalements (PSIG) SI en lien avec la déclaration des événements indésirables graves par les patients, professionnels de santé ou autres professionnels, et leur diffusion la plus rapide vers les agences en charge de l’évaluation et de l’expertise ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 43 -->
 
 - le système d’information des centres antipoison (SICAP). Les travaux se sont poursuivis en 2021 et ont été regroupés en grands chantiers portant sur la rénovation du service décisionnel (SID), du service des cas médicaux (SCM) sans reprise des données, et celle du service des agents et compositions (SAC) ;
 
@@ -1408,7 +1373,6 @@ En 2021, les sommes suivantes ont été versées :
 - benfluorex : 0,4 M€
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p044-t180 pages=44 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 12 – Santé des populations
@@ -1446,7 +1410,6 @@ Des crédits ont financé, notamment, des actions d’interprétariat en santé,
 La DGS a par ailleurs soutenu l’Institut national d’études supérieures agronomiques de Montpellier (réseau RESEDA) afin de développer des actions de prévention et de promotion de la santé au bénéfice des élèves des établissements de l’enseignement agricole.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 45 -->
 
 ##### Santé de la mère et de l’enfant (0,19 M€ en AE/CP)
 
@@ -1480,7 +1443,6 @@ Cette action concerne donc une très grande diversité de pathologies (maladies 
 Les orientations des différents plans mis en œuvre dans ce cadre (plan maladies neuro-dégénératives 2014-2019 et la feuille de route 2021-2022, stratégie décennale de lutte contre les cancers 2021-2030 et sa première feuille de route 2021-2025,  programme national de lutte contre le tabac 2018-2022, stratégie nationale de santé sexuelle et sa première feuille de route 2018-2020, feuille de route « santé mentale et psychiatrie », etc.) s’inscrivent pleinement dans la stratégie nationale de santé. Ils mettent en avant la priorité donnée à la prévention, à la réduction des inégalités et des pertes de chances, ainsi qu’à l’amélioration du dépistage et de l’accès aux soins.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p046-t152 pages=46 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1522,7 +1484,6 @@ Des crédits ont par ailleurs été consacrés à l’appui à la mise sur le ma
 Enfin, des crédits ont été versés pour soutenir l’activité d’observation et d’évaluation du groupement d’intérêt public « Observatoire français des drogues et des toxicomanies » dans le champ des substances psychoactives licites et illicites.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 47 -->
 
 ##### Santé mentale (1,13 M€ en AE/CP)
 
@@ -1559,7 +1520,6 @@ Une action d’interprétariat (ISM Interprétariat) d’un montant de 0,201 M�
 Les cancers sont aujourd'hui la première cause de mortalité en France et demeurent la première cause de mortalité prématurée, un grand nombre d’entre eux étant évitables (poumons, voies respiratoires supérieures). Le pronostic de certains cancers est très nettement amélioré par un dépistage et une prise en charge précoces. L’INCa coordonne les actions dans ce domaine et met plus particulièrement en œuvre la stratégie décennale de lutte contre les cancers 2021-2030 et sa première feuille de route 2021-2025.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 La subvention pour charges de service public allouée à l'INCa est définie en fonction de l’évolution des missions et de l’activité de l’opérateur. Cette dotation tient compte d’une part des économies prévues sur les dépenses de fonctionnement et d’autre part du plafond d’emploi fixé à l’opérateur.
 
@@ -1587,7 +1547,6 @@ Ces crédits regroupent principalement des dépenses d’intervention sous forme
 Ils sont constitués, dans une moindre mesure, de dépenses de fonctionnement destinées essentiellement au développement de normes et de référentiels techniques et à la réalisation de mesures ou d’études prévues par certains plans et réglementations (plan radon, plan national santé environnement 4, plan d’action interministériel amiante).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 49 -->
 
 <!-- tableau id=p049-t152 pages=49 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1622,7 +1581,6 @@ Ces crédits ont permis de financer les actions suivantes :
 - le plan national santé environnement (PNSE) 4 « Mon environnement, ma santé » (2021-2025) lancé en mai 2021. Ce plan a pour objectif de mieux connaître les impacts de l’environnement sur la santé, de mieux former et informer les professionnels et le public, de communiquer auprès des citoyens pour permettre à chacun d’évoluer dans un environnement favorable à sa santé et enfin de faire connaître et de valoriser les bonnes pratiques dans les territoires ; une de ces actions phares vise la mise en place de la Start Up d’État « Recosanté » pour rendre les données santé-environnement compréhensibles et accessibles pour tous les citoyens ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 - les 3eet 4e plans nationaux d’actions pour la gestion du risque lié au radon dans l’habitat individuel et les établissements recevant du public ;
 
@@ -1677,7 +1635,6 @@ Ces crédits ont permis de financer les actions suivantes :
 - l'évaluation de l'efficacité des unités mobiles de filtration d'air pour réduire l'exposition aux aérosols/virus de la covid.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 51 -->
 
 ##### Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (22,19 M€ en AE et CP)
 
@@ -1715,7 +1672,6 @@ Une attention particulière est également apportée à la démarche qualité du
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 ##### Organisation de la veille et des vigilances sanitaires (10,89 M€ en AE et 12,47 M€ en CP ; dont 10,22 M€ en AE et 11,61 M€ pour la gestion de crise)
 
@@ -1746,7 +1702,6 @@ Enfin, la DGS a été certifiée ISO9001 en 2015 sur ses activités de réceptio
 La présentation des dépenses imputées au fonds de concours dédié à la gestion de crise de la covid-19 figure dans les éléments transversaux.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 53 -->
 
 <!-- tableau id=p053-t161 pages=53 -->
 - **Titre** : ACTION 17 – Politique des produits de santé et de la qualité des pratiques et des soins
@@ -1790,7 +1745,6 @@ Le financement alloué aux comités de protection des personnes (CPP) a permis �
 L’année 2021 a été marquée par l’entrée en application du règlement européen relatif aux dispositifs médicaux et par la préparation des CPP à l’entrée en application, en 2022, des règlements européens relatifs aux médicaments et aux dispositifs médicaux de diagnostic in vitro. Ainsi, des actions ont été menées afin de préparer les CPP au respect des futures échéances en matière de délai de rendu des avis et d’amélioration de l’organisation et des conditions de leur fonctionnement.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 ##### Autres actions
 
@@ -1832,7 +1786,6 @@ Objectif : réaliser une « boîte à outils » sur le bon usage des antibiotiq
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 55 -->
 
 <!-- tableau id=p055-t152 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1873,7 +1826,6 @@ Cette action, qui finance notamment l’Agence de santé du territoire des îles
 La LFI 2021 prévoyait, au bénéfice de l’Agence de santé de Wallis-et-Futuna, des crédits d’investissement relevant du Ségur de la santé, à hauteur de 45 M€. Une première délégation de ces crédits d’un montant de 1,5 M€ en AE et CP a été versée en 2021 à l’Agence de santé afin de financer l’acquisition d’équipements biomédicaux et techniques ainsi qu’une partie des études préalables permettant d’élaborer le plan pluriannuel d’investissement.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 Par ailleurs, des crédits d’un montant de 3 M€ en AE et en CP transférés depuis le programme 364 « Cohésion » de la mission « Plan de relance » ont été versés à l’Association Nationale pour la Formation permanente du personnel Hospitalier (ANFH), dans le cadre d’une aide au recrutement d’apprentis, à hauteur de 3  000€ par contrat et dans la limite d’un plafond de 1 000 contrats signés au niveau national, dans la fonction publique hospitalière (FPH).
 
@@ -1906,7 +1858,6 @@ Ces crédits concourent également à l’assistance à maitrise d’ouvrage (AM
 Des crédits issus du fonds de concours du programme 204 « Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins » ont également contribué à organiser une partie de la réponse à la crise sanitaire en particulier par le financement de travaux d’étude et d’appui à l’aide à la décision.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 57 -->
 
 Ces crédits ont enfin permis, à hauteur de 3,3 M€ en AE et 0,9 M€ en CP, de poursuivre en 2021 la mise en œuvre du programme Performance Hospitalière pour des Achats Responsables (PHARE), programme de transformation des achats hospitaliers, dont le calendrier avait été retardé en 2020 du fait de la crise sanitaire. Toutefois et malgré le rattrapage amorcé sur l’exercice 2021, la gestion de la pandémie n’a pas permis de mettre en œuvre l’ensemble des actions du programme PHARE dans les délais initialement prévus.
 
@@ -1939,7 +1890,6 @@ L’Agence de santé de Wallis-et-Futuna a bénéficié d’une augmentation de 
 Toutefois, afin de couvrir une partie des surcoûts de dépenses liés à la gestion de la crise sanitaire de la COVID-19, deux délégations spécifiques de crédits d’un montant total de 4 271 575 € ont été effectuées au cours de l’exercice 2021 à l’Agence de santé. Il s’agit de crédits issus du fonds de concours «  Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins » créé pour financer des dépenses rendues nécessaires par la crise sanitaire de la Covid-19 et alimenté par des crédits de l’assurance maladie versés, en 2021, sur le programme 204 par Santé publique France. Ces crédits supplémentaires ont permis dès le mois de mars 2021 à l’Agence de santé de Wallis-et-Futuna de se doter des moyens nécessaires pour organiser la gestion de la pandémie en particulier par l’organisation de SAS terrestres permettant d’isoler préalablement toute personne souhaitant se rendre sur le territoire des îles Wallis et Futuna.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 ##### L’Agence du Numérique en santé (ANS) (0,48 M€ en AE et CP)
 
@@ -1954,7 +1904,6 @@ L’ANS est par ailleurs financée par des crédits de l'assurance maladie.
 Ces crédits ont permis notamment de financer des fédérations de professionnels en santé, pour un montant de 115 000€, qui contribuent, par leur expertise, à la réorganisation et à l’amélioration continue du système de santé.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 59 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1997,7 +1946,6 @@ Ces crédits ont permis notamment de financer des fédérations de professionnel
 Les crédits versés aux opérateurs sont destinés notamment à des projets de recherche, des études épidémiologiques, des projets de prévention des addictions et des développements de systèmes d’information.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2021 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2037,7 +1985,6 @@ La trajectoire 2021 passe de 131 ETPT au BI 2021 à 129,3 emplois sous-plafond a
 Le schéma d’emplois initialement prévu à hauteur de -3 ETP pour 2021 a finalement été réalisé à hauteur de -8 ETP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Opérateurs Programme n° 204 61 -->
 
 ## Opérateurs
 
@@ -2070,7 +2017,6 @@ Cette stratégie est structurée autour de 4 axes :
 - s’assurer que les progrès bénéficient à tous.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Opérateurs PLR 2021 -->
 
 Le contrat d’objectifs et de performance (COP) 2021-2025 de l’Institut National du Cancer a été validé par le CA du 17 décembre 2021. Il prend en compte les objectifs et les priorités fixés par la stratégie décennale de lutte contre les cancers.
 
@@ -2119,7 +2065,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Opérateurs Programme n° 204 63 -->
 
 <!-- tableau id=p063-t164 pages=63 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2164,7 +2109,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p064-t130 pages=64 -->
 - **Unité** : (en milliers d'euros)
@@ -2221,7 +2165,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Prévention, sécurité sanitaire et offre de soins Opérateurs Programme n° 204 65 -->
 
 <!-- tableau id=p065-t141 pages=65 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2283,7 +2226,6 @@ Prénéoplasie : -989 482 €
 FIAC : 312 627
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Opérateurs PLR 2021 -->
 
 La trésorerie non fléchée augmente de 9,3 M€ et s’établit à 30 601 631 € au 31 décembre 2021 (CF 2021). Elle sera mobilisée pour contribuer au financement de la stratégie décennale de lutte contre le cancer.
 
@@ -2313,7 +2255,6 @@ La trajectoire 2021 passe de 131 ETPT au BI 2021 à 129,3 emplois sous-plafond a
 # PROGRAMME 183 : Protection maladie
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Protection maladie Programme n° 183 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2338,7 +2279,6 @@ Afin de fournir au Parlement une vision plus complète de l’efficience des dis
 Concernant l’AME, le délai moyen d’instruction des demandes s’est ainsi établi à 33 jours en 2021 contre 30 jours en 2020. L'allongement de ce délai est en partie lié à la mise en place en 2021 d'un quatrième pôle chargé de l'instruction des demandes d'AME (cf. infra) et du temps nécessaire pour l'appropriation des spécificités de l'AME pour les agents. En outre, dans le contexte de la crise sanitaire, des absences au sein des effectifs des pôles instructeurs ont nécessairement pesé sur le bon respect des délais d'instruction.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Protection maladie Programme n° 183 69 -->
 
 Le second indicateur du programme porte sur les actions de contrôle menées sur les dossiers AME. Il a été recentré depuis 2018 sur les contrôles effectués par les services de l’agent comptable, en prenant en compte à la fois le volume de contrôles le plus élevé et les actions ciblées sur le principal « risque » du dispositif que constituerait une attribution des droits à tort. Ainsi, un échantillon significatif de dossiers déjà instruits est soumis à un contrôle aléatoire et approfondi des services de l’agent comptable, portant sur l’ensemble des conditions d’octroi de l’AME. En 2021, le taux de dossiers contrôlés s'établit à 14,6% et dépasse donc l'objectif fixé à 12%.
 
@@ -2367,7 +2307,6 @@ Le traitement totalement dématérialisé des quittances, valant acceptation des
 ##### INDICATEUR 2.2 : Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Protection maladie Programme n° 183 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2416,7 +2355,6 @@ Mode de calcul :
 L’indicateur mesure le pourcentage de dossiers de demande d’AME attribués et renouvelés ayant fait l’objet d’un contrôle aléatoire approfondi par l’agent comptable (justification de l’identité, des ressources déclarées, de la stabilité et de la régularité de la résidence), rapporté au nombre total de dossiers de demande d’AME attribués et renouvelés. Les taux de contrôle par l’agent comptable indiqués par les CPAM et CGSS sont agrégés par la CNAM pour obtenir le taux moyen national. A compter du 01/10/19, seuls les pôles centralisateurs effectuent ces contrôles pour les demandes en métropole.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection maladie Programme n° 183 71 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2445,7 +2383,6 @@ D’autres actions de contrôles sont menées sur l’AME, notamment dans le cad
 - Ayant accès à l’outil Visabio depuis l’été 2020, les caisses peuvent détecter les dissimulations de visas et vérifier que les demandeurs de l’AME ne disposent pas de visas et sont donc bien en situation irrégulière. En 2021, les caisses ont interrogé Visabio 269 970 fois et trouvé un visa dans 6,6 % des cas. Le visa détecté pouvant être en cours ou échu, le rejet du dossier d’AME n’a pas été systématique.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Protection maladie Programme n° 183 Objectifs et indicateurs de performance PLR 2021 -->
 
 Depuis le 1er janvier 2021, le service du contrôle médical de l’assurance maladie peut être sollicité pour accorder la prise en charge de certains soins. En effet, le bénéfice de certaines prestations, programmées et non urgentes est soumis pour les majeurs à une condition d’ancienneté à l’AME, fixé à neuf mois. Dans les cas où un défaut de prise en charge pourrait entraîner, pour le bénéficiaire, des conséquences vitales ou graves et durables, une dérogation à cette condition est possible après accord du service du contrôle médical de l’assurance maladie.  En 2021, les caisses ont reçu neuf demandes d’accord préalable : six ont été considérées comme infondées en raison d’une ancienneté à l’AME supérieure à neuf mois ou parce qu’il s’agissait d’une prestation dont la prise en charge n’est pas soumise à cette procédure et trois ont donné lieu à des refus de prise en charge.
 
@@ -2480,7 +2417,6 @@ Mode de calcul : suivi mensuel de l’évolution des délais moyens des offres d
 Les offres « présentées » correspondent aux demandes transmises au FIVA, traitées par le juriste responsable du dossier, validées en pré-visa par l’agence comptable et envoyées à la victime.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection maladie Programme n° 183 73 -->
 
 #### INDICATEUR
 
@@ -2518,7 +2454,6 @@ En dehors de ces éléments conjoncturels, des facteurs exogènes limitent l’a
 En excluant du calcul ces offres complémentaires, la proportion des décisions présentées dans le délai légal augmente de 10 points pour atteindre 85 %.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Protection maladie Programme n° 183 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### Indicateur 2.2 « Pourcentage des offres payées dans le délai réglementaire de deux mois »
 
@@ -2529,7 +2464,6 @@ La mise en œuvre en 2020 d’un processus entièrement numérique de prise en c
 Pour un certain nombre de dossiers, le FIVA reste toujours dépendant de la transmission par la victime des pièces nécessaires au paiement, élément susceptible d’impacter le délai réglementaire.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Protection maladie Programme n° 183 75 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2568,7 +2502,6 @@ Pour un certain nombre de dossiers, le FIVA reste toujours dépendant de la tran
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Protection maladie Programme n° 183 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2618,7 +2551,6 @@ Pour un certain nombre de dossiers, le FIVA reste toujours dépendant de la tran
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Protection maladie Programme n° 183 77 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2650,7 +2582,6 @@ Pour un certain nombre de dossiers, le FIVA reste toujours dépendant de la tran
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Protection maladie Programme n° 183 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2679,7 +2610,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection maladie Programme n° 183 79 -->
 
 ## Justification au premier euro
 
@@ -2722,7 +2652,6 @@ Cet amendement a procédé au rétablissement des crédits votés en première l
 La maquette n'a pas été modifiée.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Protection maladie Programme n° 183 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2742,7 +2671,6 @@ Ce tendanciel de dépenses a été mis à jour en septembre 2021 afin d’intég
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection maladie Programme n° 183 81 -->
 
 <!-- tableau id=p081-t164 pages=81 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2776,7 +2704,6 @@ Ce tendanciel de dépenses a été mis à jour en septembre 2021 afin d’intég
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Protection maladie Programme n° 183 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -2816,7 +2743,6 @@ Les crédits de l’action « Aide médicale de l’État » (AME) recouvrent 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection maladie Programme n° 183 83 -->
 
 L’exécution des crédits pour 2021 est en hausse de 7% (soit 65 M€) et s’élève à 994 354 300 €.
 
@@ -2837,7 +2763,6 @@ L’AME de droit commun a été instaurée le 1er janvier 2000 pour assurer la 
 Les prestations de ville constituent 36 % des dépenses en 2021, dont 36 % de dépenses de médicaments et dispositifs médicaux, 40 % d’honoraires des médecins généralistes et spécialistes, de chirurgiens-dentistes et d’auxiliaires médicaux, 8 % de frais d'analyse de biologie médicale et 7 % de frais de transports. Les soins en établissements hospitaliers représentent, en 2021, 64 % de la dépense totale engagée par l’assurance maladie, dont un quart présentant une sévérité particulière. D’après le rapport de l’OMS sur la santé des réfugiés et des migrants dans la région européenne publié en janvier 2019, les mauvaises conditions de vie lors des transits ou dans les pays d’accueil sont responsables de la dégradation de leur état de santé, d’où la nécessité de favoriser l’accès aux soins de ces personnes.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Protection maladie Programme n° 183 Justification au premier euro PLR 2021 -->
 
 En 2019, dernière année pour laquelle les données par pathologie étaient disponibles, les bénéficiaires de l’AME étaient ainsi soignés à l’hôpital pour des pathologies relevant majoritairement de l’hépatogastro-entérologie, pneumologie, neurologie médicale, diabète-maladies métaboliques-endocrinologie ainsi que des affections cardio-vasculaires, s’agissant des séjours en médecine qui représentent près de la moitié des séjours des patients AME. L’obstétrique représente 22 % des séjours hospitaliers, et la chirurgie 18 %. Quant aux séances, 53 % concernent la dialyse, 29 % la chimiothérapie et 16 % sont des séances de radiothérapie. Ces dépenses des établissements publics et publics à but non lucratif en médecine, chirurgie, obstétrique représentent les deux tiers des dépenses hospitalières de l’AME en 2020 (284 M€). Viennent ensuite les soins de suite et de réadaptation pour 15 % (74 M€), la psychiatrie (14 %, 65 M€), les soins en cliniques hors hospitalisation (10 %, 50 M€) et l’hospitalisation à domicile (2 %, 10 M€).
 
@@ -2864,7 +2789,6 @@ Dans ce contexte, il convient de rappeler qu’en parallèle, la mesure de rédu
 En poursuivant les mêmes objectifs de solidarité nationale et de santé publique que l’AME, le dispositif des « soins urgents » permet la prise en charge ponctuelle des frais hospitaliers de personnes en situation irrégulière, qui ne peuvent bénéficier de l’AME notamment parce qu’elles n'en remplissent pas la condition de résidence, et des demandeurs d'asile majeurs pendant le délai de carence de 3 mois avant leur accès à la protection maladie universelle.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection maladie Programme n° 183 85 -->
 
 Ces soins ont un périmètre restreint. Ils concernent les soins dont l'absence mettrait en jeu le pronostic vital ou pourrait conduire à une altération grave et durable de l’état de santé, les soins destinés à éviter la propagation d’une maladie ainsi que les soins des femmes enceintes ou des nouveau-nés, dispensés exclusivement en établissement hospitalier.
 
@@ -2889,7 +2813,6 @@ Un second niveau de contrôle est effectué au moment de la liquidation des fact
 D’après les dernières données de facturation de 2021, la dépense sur les soins urgents s’élève à 61,5 M€. Depuis 2004, une dotation forfaitaire est versée par l’État à la CNAM au titre de ces dépenses. Compte-tenu de l'entrée en vigueur des mesures de périmètre pré-citées, elle a été augmentée de 30  M€ pour s’établir à 70 M€ à compter de l'année 2020.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Protection maladie Programme n° 183 Justification au premier euro PLR 2021 -->
 
 ##### 3°) L’AME humanitaire et les autres dépenses de l’AME
 
@@ -2940,7 +2863,6 @@ La dotation de l’État au FIVA s’élevait à 8 M€ en LFI. La réserve de
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection maladie Programme n° 183 87 -->
 
 Lecture du tableau : les charges sont constituées des versements aux victimes directes et aux ayants-droit, ainsi que des charges administratives. Les produits sont constitués des dotations respectives de l’État et de la branche AT/MP de la sécurité sociale. Les reprises sur provisions correspondent à des offres émises n’ayant pas été acceptées au cours de l’année précédente.
 

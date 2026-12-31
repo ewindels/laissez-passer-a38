@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -81,7 +80,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Immigration, asile et intégration Mission 7 -->
 
 ### MISSION
 
@@ -92,7 +90,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Immigration, asile et intégration Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -109,14 +106,12 @@ La stratégie du ministère dans le domaine budgétaire est facilitée par la mi
 - Simplifier les règles et les conditions de séjour pour les migrants légaux et les demandeurs d’asile Le visa de long séjour valant titre de séjour (VLS-TS), mesure n°20, est entré en vigueur le 1er juin 2009. Il supprime les démarches en préfecture pour la délivrance du premier titre de séjour dans les trois mois de l’arrivée en France, en fusionnant le visa de long séjour (VLS), délivré en poste consulaire à l’étranger, et le titre de séjour (TS) qui relève de la préfecture. Cette mesure concerne environ 100 000 personnes par an. Elle s’est accompagnée de la mesure n°164 qui permet, par une externalisation des tâches annexes à l’instruction des demandes de visa (accueil téléphonique des usagers et prise de rendez-vous pour déposer une demande de visa ; collecte des dossiers…), d’améliorer les conditions d’accueil dans les consulats et le traitement des demandes. Enfin, la signature le 9 décembre 2008 (mesure n° 169) d’un contrat d’objectifs et de moyens avec l'Office français de protection des réfugiés et apatrides (OFPRA) a eu pour objectif de permettre à cet établissement public de mener plus efficacement sa mission.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE Mission Immigration, asile et intégration 9 -->
 
 - Renforcer les capacités d’accueil et d’intégration des migrants légaux La création de l’Office français de l’immigration et de l’intégration (OFII), nouvel opérateur issu de la fusion de l’agence nationale d’accueil des étrangers et des migrations (ANAEM) et d’une partie de l’agence nationale de cohésion sociale (ACSE), a permis de rendre plus lisible, tant pour l’usager que le citoyen, les actions d’intégration et de renforcer l’efficacité et la cohérence des actions menées (mesure n°169). Cet établissement public est désormais chargé, outre les missions traditionnelles de l’ANAEM, de l’intégration des étrangers durant les cinq premières années de leur séjour en France et de leur formation linguistique. En ce qui concerne les demandes de naturalisations par décret, l'objectif de la mesure n°21 est de supprimer le double niveau d’instruction existant afin d'en réduire les délais. Une expérimentation de six mois est en cours dans 21 préfectures depuis le 1er janvier 2010. La généralisation de la nouvelle procédure à l’ensemble des préfectures devrait être effective à compter du 1er juillet 2010. L'année 2009 a été marquée par un effort important de résorption des stocks de dossiers de naturalisation en instance.
 
 - Améliorer les contrôles aux frontières et renforcer la lutte contre l’immigration clandestine Afin de réduire les délais d’attente aux guichets de la police aux frontières pour les ressortissants d’Etats tiers soumis à visa, la mesure n° 17, dite « PARAFES » s'est concrétisée par l'installation en 2009 de 15 sas automatiques de contrôle dans les aéroports parisiens de Roissy - Charles de Gaulle et d’Orly, installation qui se poursuivra dans les aéroports parisiens en 2010 et 2011, et à terme dans les principaux aéroports et ports en province et outre-mer. Trois autres réformes concernent les centres de rétention administrative (CRA) ; elles prévoient : - le transfert progressif, jusqu’à la fin 2011, de la garde et des escortes des CRA de la gendarmerie nationale et de la sécurité publique vers la police aux frontières (PAF) ; - l'élaboration et la mise en place de tableaux de bord de gestion dans les centres gérés par la PAF, afin de mieux connaître la structure des coûts de fonctionnement dans l’optique éventuelle de leur réduction ; - la fermeture d’unités de la PAF dans des départements à faible activité ; en 2009, sept directions départementales ont été fermées. Afin d’améliorer le taux d’exécution des mesures préfectorales prononcées, des pôles interservices d’éloignement (PIE), à vocation juridique, ont été expérimentés en 2009 dans quatre premières préfectures ; d’autres pôles seront constitués au cours de l’année 2010. Enfin, dans le cadre de la réforme de l’administration territoriale de l’Etat, le ministère a, conjointement avec le ministère de l’intérieur, de l’outre-mer et des collectivités territoriales piloté la création de « services de l’immigration et de l’intégration » dans les préfectures chef-lieu de région et certaines préfectures de département, conformément à la circulaire du Premier ministre en date du 31 décembre 2008.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Immigration, asile et intégration Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -148,7 +143,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Immigration, asile et intégration 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -179,7 +173,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Immigration, asile et intégration Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -225,7 +218,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 303
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 Immigration et asile Programme n° 303 15 -->
 
 ### PROGRAMME 303
 
@@ -246,7 +238,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Immigration et asile Programme n° 303 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -259,7 +250,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 La politique publique portée par le programme "Immigration et asile" de la mission "Immigration, asile et intégration" a pour objectifs de conforter la politique traditionnelle d'asile de notre pays et de maîtriser l'immigration en luttant contre l'immigration irrégulière et en organisant mieux l'immigration légale. Repris dans le Pacte européen sur l'immigration et l'asile du 16 octobre 2008, ces objectifs sont désormais partagés par l'ensemble des Etats membres de l’Union européenne. La très forte croissance du flux de la demande d'asile constatée en 2008 s'est poursuivie durant l'année 2009 avec une nouvelle hausse de + 11,9 %. Celle-ci s'est caractérisée par une hausse des premières demandes (+ 22,8 %), qui représentent l’essentiel des demandes et requièrent les délais d’instruction les plus importants, alors que les réexamens ont en revanche diminué (- 22,6 %). Le contrat d’objectifs et de moyens entre l’Etat et l’Office français de protection des réfugiés et apatrides (OFPRA), signé en décembre 2008, a permis à ce dernier de mieux s’adapter à l’évolution du contexte et d’accroître de près de 7  % en 2009 le nombre de décisions prises. Toutefois, compte tenu de la très forte augmentation de la demande d'asile, ces efforts continus d’amélioration de l’efficacité du processus de traitement des dossiers n’ont pas permis d’atteindre les objectifs ambitieux de réduction des délais de traitement des demandes qui avaient été initialement fixés. De même, la durée d’instruction des recours et le stock de dossiers en compte devant la Cour nationale du droit d’asile (CNDA) se sont accrus en 2009. La durée moyenne de séjour en Centre d'accueil pour demandeurs d'asile (CADA) étant directement liée aux délais d’instruction des dossiers, l’évolution de la demande d’asile a eu un impact direct sur la fluidité du dispositif d’accueil et d’hébergement. La mise en œuvre d’un suivi et d’un pilotage fins des publics hébergés dans les CADA a néanmoins permis de maintenir un fonctionnement satisfaisant de ce dispositif, le mieux adapté, de par sa spécificité, aux besoins des demandeurs d’asile. La maîtrise des flux migratoires, quant à elle, a pour ambition de permettre à notre pays d'accueillir les compétences et les talents dont il a besoin, tout en luttant dans le même temps contre l'immigration irrégulière. La circulation des personnes en situation régulière a bénéficié en 2009 des premiers apports des mesures de la révision générale des politiques publiques (RGPP). La mise en place depuis le 1er juin 2009 du visa de long séjour valant titre de séjour (VLS/TS) allège les formalités administratives nécessaires pour rentrer et séjourner légalement dans notre pays. Cette simplification des procédures concerne annuellement environ 100 000 personnes, dont plus de la moitié d'étudiants. De même, la mise en place de quinze dispositifs "PARAFES" pour le passage automatisé rapide aux frontières Schengen dans les aéroports de Roissy Charles de Gaulle et d'Orly permet aux passagers citoyens de l'Union européenne de l'Espace économique européen et de la Confédération Suisse qui le souhaitent de franchir la frontière en quelques secondes. Ces premières installations seront bientôt suivies d'autres, dès 2010. En 2009, les autorisations d'entrée sur le territoire comme le nombre d'admissions au séjour ont diminué. Dans un contexte de crise économique mondiale, la détérioration de la situation de l'emploi a notamment entraîné une diminution de l'immigration professionnelle. Parallèlement, l'immigration familiale a poursuivi sa décroissance. Le rééquilibrage de l'immigration en faveur de l'immigration professionnelle, notamment pour les flux en provenance des pays tiers à l’UE, qui a marqué une progression certaine entre 2007 et 2008, enregistre de ce fait conjoncturel un léger retournement de tendance en 2009.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 303 Immigration et asile 17 -->
 
 Contrepartie de l'organisation de l'immigration légale, la lutte contre l'immigration irrégulière s'est concentrée en 2009 sur les trafiquants, les organisateurs de filières ou les employeurs d'étrangers sans titre de séjour et a enregistré d’excellents résultats : 4 734 trafiquants de migrants ont été interpellés par les services de police et de gendarmerie contre 4 314 en 2008, soit une progression de 9,7 % ; 145 filières clandestines ont également été démantelées contre 101 en 2008 et 17 en 2007 ; enfin, 1367 opérations conjointes ont été menées contre les employeurs d’étrangers sans titres de séjour contre 1 220 en 2008 (+ 12 %). En outre, l'application du principe suivant lequel un migrant en situation illégale a vocation soit à partir volontairement, soit à être reconduit dans son pays a donné lieu en 2009 à 29 288 retours forcés ou volontaires. L’objectif fixé à 27 000 a donc été dépassé. Toutes les décisions d’éloignement ou de non admission se faisant sous contrôle juridictionnel, des "pôles interservices d'éloignement " (PIE) ont été expérimentés auprès de préfectures qui le souhaitaient pour conforter le suivi des procédures et améliorer le taux d’exécution des mesures préfectorales prononcées. Par ailleurs, le chantier de mise en cohérence des systèmes d’information relatifs à l’immigration a été poursuivi. Des dispositions ont été notamment prises pour accélérer la mise en œuvre du système AGDREF2, déployer les nouveaux dispositifs biométriques aux frontières PARAFES et VISABIO et, concomitamment, généraliser la collecte des données biométriques dans les consulats à l’occasion de la délivrance des visas. Dans le souci d'améliorer la coordination et l'efficacité de l'action publique, le ministère a œuvré à la mise en place au 1er janvier 2010 des Services de l'immigration et de l'intégration (SII) dans les préfectures chef lieu de région et dans d’autres préfectures qui le jugeaient opportun, dotant ainsi les préfets les plus concernés d'un outil global et adapté. Ces créations au niveau déconcentré ont été précédées au niveau de l'administration centrale par le regroupement des agents dans des locaux implantés à proximité du cabinet du ministre, permettant ainsi de fédérer à la fois les compétences et les moyens. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -284,7 +274,6 @@ Contrepartie de l'organisation de l'immigration légale, la lutte contre l'immig
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Immigration et asile Programme n° 303 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -331,7 +320,6 @@ Contrepartie de l'organisation de l'immigration légale, la lutte contre l'immig
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 303 Immigration et asile 19 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -370,7 +358,6 @@ Contrepartie de l'organisation de l'immigration légale, la lutte contre l'immig
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Immigration et asile Programme n° 303 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -389,7 +376,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 303 Immigration et asile 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -430,7 +416,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Immigration et asile Programme n° 303 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -490,7 +475,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 303 Immigration et asile 23 -->
 
 <!-- tableau id=p023-t314 pages=23 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -509,7 +493,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Immigration et asile Programme n° 303 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -536,7 +519,6 @@ Action n°03 (14,39%)
 Action n°04 (12,03%)
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 303 Immigration et asile 25 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -555,7 +537,6 @@ ACTION n° 03 : Lutte contre l’immigration irrégulière
 ACTION n° 04 : Soutien
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -604,7 +585,6 @@ Le flux annuel des étudiants n'est donc pas retenu dans la mesure de l'immigrat
 Définition du numérateur : la mesure de l'immigration économique s'obtient en additionnant tous les premiers titres de séjour octroyés pour des motifs professionnels et les changements de statut d'étudiant en tout motif d'activité professionnelle. Cela inclut la prise en compte des délivrances d'autorisation de travail et l'analyse de la codification de la CSP, en particulier pour les étrangers admis au séjour au motif "visiteurs".
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 303 Immigration et asile 27 -->
 
 La population des demandeurs d'asile et des saisonniers n'apparaît pas dans ce ratio. Toutefois, compte tenu des nouvelles mesures prévues dans le CESEDA pour les saisonniers, les étrangers attributaires d'une carte triennale au motif "saisonnier" seront comptabilisés au numérateur et au dénominateur de ce ratio.
 
@@ -644,7 +624,6 @@ Mode de calcul :
 Le pourcentage d'hébergement en CADA des demandeurs d'asile (DA) en cours de procédure remplissant les conditions d'accès à cet hébergement est établi à partir du nombre de demandeurs d’asile hébergés en CADA au 31 décembre (source OFII), rapporté au nombre de demandeurs d’asile en cours de procédure remplissant les conditions d’accès à cet hébergement. Ce dernier chiffre est calculé sur la base des stocks de dossiers de l'Office français de protection des réfugiés et apatrides (OFPRA) et de la Cour nationale du droit d'asile (CNDA), pondérés positivement par le taux de mineurs accompagnants et négativement par celui des personnes en cours de réexamen.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Le nombre de dossiers en instance à la CNDA est désormais fourni par l'outil Skipper. Il est passé de 14 700 au 30 juin, à 21 800 au 30 septembre pour atteindre 25 845 au 31 décembre 2009
 
@@ -687,7 +666,6 @@ Cet indicateur est largement tributaire des difficultés de sortie des réfugié
 Avec une hausse des premières demandes de 20,5 % en 2008 et de 22,8 % en 2009, la demande d'asile confirme la dynamique de croissance dans laquelle elle s'inscrit depuis la fin de l’année 2007. Conjuguée à l'allongement des délais d'instruction des dossiers, notamment devant la Cour nationale du droit d’asile (CNDA) - les stocks de dossiers en instance devant la CNDA ont en effet augmenté de 30 % sur l’année 2009 -, cette hausse se traduit par une augmentation de la population des demandeurs d'asile en cours de procédure et une détérioration de l'indicateur relatif à ceux hébergés en CADA (constance du numérateur, hausse du dénominateur). Cette situation vient confirmer l’importance de la décision prise par le Gouvernement de créer 1 000 nouvelles places en CADA dès juillet 2010. Face à cette augmentation du nombre de demandeurs d'asile en cours de procédure, l'Etat a renforcé les capacités de prise en charge de ce public dans le dispositif d'urgence. Cette augmentation a pour effet une détérioration de l'indicateur relatif à la proportion des demandeurs d'asile hébergés en CADA sur la totalité des personnes en cours de procédure hébergées dans un dispositif financé par l’Etat (constance du numérateur, hausse du dénominateur). L’effort de pilotage déployé par le ministère depuis 2008 pour garantir la fluidité du dispositif national d'accueil des demandeurs d'asile a permis de maintenir le taux d'occupation des places de CADA par des demandeurs d'asile en cours de procédure à un niveau identique à celui de 2008. Il n’a cependant pas permis d’atteindre l'objectif fixé de 85 %. L'insuffisance des solutions de sortie dans le droit commun, aussi bien pour les réfugiés que pour les déboutés, reste un obstacle majeur. Il est cependant important de noter que, parmi les 21,3 % de personnes hébergées en CADA qui ne sont plus considérées sur le plan juridique comme demandeurs d’asile, une majorité d’entre elles (12,7 % du total des personnes hébergées) se trouve dans les délais réglementaires qui leur sont accordés pour quitter le dispositif national d'accueil (1 mois pour les déboutés et 3 mois renouvelables une fois pour les réfugiés et bénéficiaires de la protection subsidiaire). Seuls 8,6 % des personnes hébergées en CADA se trouvent en présence indue, à raison de 5,1 % pour les déboutés et 3,5 % pour les réfugiés et bénéficiaires de la protection subsidiaire, soit 1,6 % au dessus de l’objectif national (à savoir 4 % pour les déboutés et 3 % pour les réfugiés). OBJECTIF n° 3 : Garantir l’examen des demandes d’asile conformément aux textes en vigueur
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 303 Immigration et asile 29 -->
 
 ### INDICATEUR 3.1 : Nombre, délai et coût de l’examen d’une demande d’asile par l’OFPRA
 
@@ -717,7 +695,6 @@ La fluctuation de la demande d'asile se traduit mécaniquement par un accroissem
 En 2009, la demande d'asile a poursuivi son augmentation et a été supérieure de près de 12 % à celle de 2008. Cette évolution est essentiellement liée à l'accroissement de la première demande d'asile, qui a été de 22,8 %. Les premiers pays concernés par cette hausse sont l'ensemble Serbie-Kosovo (en augmentation de 66,8 % par rapport à 2008), l'Arménie (+50,3 %), le Sri Lanka (+33,4 %). Dans le même temps, la demande d'asile chinoise, en nette diminution ces dernières années, a pratiquement doublé au cours de l'année 2009, passant de 804 demandes en 2008 à 1 545 demandes. Grâce au contrat d'objectifs et de moyens (COM) signé en décembre 2008 avec le ministère, l'OFPRA a pu réaliser un effort d'adaptation important qui lui a permis de maintenir le taux de productivité par agent à un niveau équivalent à celui de 2008. En outre, des redéploiements de personnels internes à l’établissement ont permis à l'OFPRA d'augmenter en 2009 son nombre de dossiers traités de près 7 %. Dans le contexte de très forte hausse de la demande d’asile, cette progression significative de l’activité de l’OFPRA n’a cependant pas permis d’atteindre les objectifs en termes de délai moyen d'instruction d'un dossier (95 jours prévus en 2009) ; celui-ci s’est ainsi accru à 118 jours. La publication d'une nouvelle liste de pays d'origine sûrs le 4 décembre 2009 et l'ajout de pays tels que la Serbie, l'Arménie et la Turquie devraient avoir en 2010 une incidence à la baisse sur la demande d'asile et les délais de traitement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### OBJECTIF n° 4 : Renforcer la mobilisation des services de police et des unités de gendarmerie dans la lutte contre l’immigration irrégulière
 
@@ -752,7 +729,6 @@ Commentaires techniques
 Source des données : Ministère de l'Intérieur, de l'Outre-mer et des collectivités territoriales – Direction centrale de la police aux frontières (DCPAF) (application base GESTEL)
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 303 Immigration et asile 31 -->
 
 Mode de calcul : Sont comptabilisés pour cet indicateur les étrangers effectivement éloignés du territoire national (hors outre-mer), en application d’une mesure d’éloignement administrative (arrêtés préfectoraux de reconduite à la frontière, expulsion, réadmission), ou judiciaire (interdiction temporaire ou définitive du territoire). Les retours volontaires sont également comptabilisés. Commentaires : En 2009, le nombre de retours aidés est de 8 268 et le nombre de retours forcés de 21 020 (pour respectivement 10 075 et 19 721 en 2008).
 
@@ -794,7 +770,6 @@ Source des données : Ministère de l'Intérieur, de l'Outre-mer et des collecti
 Nombre de personnes mises en cause pour infraction à la législation sur les étrangers : ce sous-indicateur est alimenté par l’état 4001, base de données statistiques commune à la police et à la gendarmerie nationales. Sous l’index 69, sont comptabilisés l’ensemble des faits constatés et l’ensemble des personnes mises en cause pour infraction à la législation des étrangers. Les forces de sécurité portent leur effort sur ces contrevenants, ce qui conduit à avoir un objectif à la hausse. Proportion d'étrangers mis en cause pour travail dissimulé : ce sous-indicateur correspond à l’index 93 de l’état 4001. Il comptabilise, à partir du nombre total de personnes mises en cause pour travail dissimulé, le pourcentage de ressortissants étrangers. Proportion d'étrangers mis en cause pour emploi d’étrangers sans titre de travail : ce sous-indicateur correspond à l’index 94 de l’état 4001. Il comptabilise la part des employeurs d’origine étrangère mise en cause pour l'emploi d'étrangers sans titre de travail. Ces deux derniers sous indicateurs permettent d’éclairer les résultats obtenus dans la lutte contre le travail illégal en précisant la part des étrangers mis en cause parmi l’ensemble des contrevenants. Par définition ces sous indicateurs ne peuvent faire l’objet d’une prévision.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -831,14 +806,12 @@ Les données relatives aux dépenses et aux utilisateurs (207 en 2008 et 302 en 
 [^1]: 1 Articles L.552-1 à L.552-7 du CESEDA
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 303 Immigration et asile 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les dépenses moyennes par agent consacrées à la dotation en moyens informatiques enregistrent en 2009 une baisse de 16 % par rapport à 2008, qui permet de considérer que la cible 2011 de 980 € devrait être atteinte. Ces dépenses intègrent l'ensemble des opérations liées au regroupement de l'administration centrale parisienne. Elles tiennent compte en particulier de l'achat de nouveaux postes de travail (matériels et logiciels) pour les utilisateurs qui bénéficiaient jusqu'alors du matériel informatique des ministères qui les hébergeaient (santé et intérieur) et du recours à des prestataires de service extérieurs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -891,7 +864,6 @@ Précisions méthodologiques
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 35 -->
 
 <!-- tableau id=p035-t149 pages=35 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -932,7 +904,6 @@ Le nombre des entrées s’élève à 42 ETPT en 2009, dont 13 transferts au tit
 Les recrutements ont été plus faibles que prévus (29 ETPT pour une prévision de 60) afin, notamment, de respecter le plafond de crédits autorisé. Ces efforts importants ont induit une vacance de 15 ETPT par rapport au plafond d’ETPT inscrit en LFI 2009.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -974,7 +945,6 @@ Les recrutements ont été plus faibles que prévus (29 ETPT pour une prévision
 Le MIIINDS ne possède pas de corps en propre. Aux termes de conventions de gestion passées avec les ministères d'origine des agents, la gestion des personnels est partagée. La gestion statutaire est assurée par les ministères d'origine, tandis que la gestion de proximité est réalisée par le MIIINDS. En outre, il convient de noter que la plupart des agents gérants sont polyvalents et interviennent sur plusieurs registres de la fonction " Ressources Humaines ", voire sur d'autres fonctions. Les quatre ministères partenaires sont les ministères sociaux, le ministère des Affaires étrangères et européennes, le ministère de l'Intérieur, de l’outre-mer et des collectivités territoriales et les ministères économiques et financiers.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 37 -->
 
 <!-- tableau id=p037-t137 pages=37 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1033,7 +1003,6 @@ L'indemnité dite de garantie individuelle de pouvoir d'achat, prévue par le d�
 La création récente du MIIINDS n’a pas permis de mettre en place de mesures catégorielles propres au ministère.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### MESURES INDIVIDUELLES
 
@@ -1072,7 +1041,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 Le nombre d’agents indiqués pour les congés de longue durée, revenus de remplacement du conté de fin d’activité, capital décès et allocations pour perte d’emploi correspond au nombre de bénéficiaires durant l’année. Le nombre d’agents indiqués pour les remboursements domicile travail est la moyenne des agents ayant perçu cette prestation durant l’année. Les données concernant le nombre de bénéficiaires relatif aux dépenses « accidents de service, de travail et maladies professionnelles » et « autres » ne sont pas disponibles.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 39 -->
 
 ### DÉPENSES HORS PERSONNEL
 
@@ -1113,7 +1081,6 @@ Les crédits du PLF 2009, qui s’élevaient à 433,24 M€ en AE et 436,04 M€
 Les crédits ouverts (520,15 M€ en AE et 520,41 M€ en CP) se révèlent supérieurs aux crédits de la LFI de respectivement 77,35 M€ en AE et 75,16 M€ en CP. Ces écarts s’expliquent à titre principal par l’augmentation, comme en 2008, des flux de demandeurs d’asile (+ 22,8 % des premières demandes) alors que pour l’élaboration du PLF, les crédits ont été budgétisés sur la base d’une hypothèse de stabilisation de la demande à la fin de l’année 2007. Le caractère essentiellement exogène de l’évolution du flux de demandeurs d’asile qui constitue un déterminant important de la dépense, a nécessité l’ouverture de crédits additionnels sur le programme à hauteur respectivement de 86,95 M€ en AE et 87,27 M€ en CP (dont 8,00 M€ en AE/CP en loi de finances rectificative de fin d’année). En particulier, dans le cadre d’un décret d’avances, les dispositifs suivants de la politique de garantie de l’exercice du droit d’asile ont été abondés : l’allocation temporaire d’attente (ATA) à hauteur de 44,60 M€ (AE/CP), l’hébergement d’urgence à hauteur de 23,00 M€ (AE/CP), les dispositifs exceptionnels mis en place à la suite du démantèlement d’une zone située à proximité du port de Calais où se regroupait des migrants en situation irrégulière, à hauteur de 0,75 M€ (AE/CP).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Par ailleurs, le programme a également bénéficié de crédits reportés de l’exercice 2008 (6,57 M€ en AE et 12,49 M€ en CP) couvrant notamment un report croisé en provenance du programme 104 à hauteur de 3,00 M€ pour la reconstruction du centre de rétention administrative de Vincennes et un report de 3,32 M€ d’AE au titre du remboursement, par le ministère de l’intérieur, de l’outre mer et des collectivités territoriales, de frais supportés en 2008 par le ministère en charge de l’immigration au titre de la zone d’attente pour les personnes en instance (ZAPI) de Roissy. Enfin, la montée en puissance des quatre fonds du programme cadre solidarité des flux migratoires (fonds retour, fonds frontières extérieures, fonds d’intégration et fonds pour les réfugiés) et de la contribution de la Commission européenne au fonctionnement du réseau européen des migrations ont permis un rattachement de 8,94 M€ (AE/CP) de fonds de concours et attributions de produit, proche de la prévision figurant dans la LFI (8,73 M€). Au regard des mesures de régulation budgétaire, le montant de la réserve de précaution constituée en début d’exercice s’élevait à 18,95 M€ en AE et à 19,09 M€ en CP. En gestion, deux mesures de dégel ont bénéficié au programme. La première, dans le cadre du plan de relance de l’économie, a impacté le titre 5 à hauteur de 0,76 M€ en AE et 0,90 M€ en CP. La seconde, intervenue à l’été, en raison des tensions créées par les flux croissants de demandeurs d’asile a conduit à libérer le solde de la réserve, soit 18,19 M€  en AE/CP, pour répondre aux besoins des dispositifs d’accueil des demandeurs d’asile.
 
@@ -1148,7 +1115,6 @@ Compte tenu de ces éléments préliminaires, les crédits ouverts non consommé
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 41 -->
 
 <!-- tableau id=p041-t180 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1201,7 +1167,6 @@ Les restes à payer au 31 décembre 2009 concernent essentiellement trois types 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1243,7 +1208,6 @@ Par décision du Conseil de modernisation des politiques publiques, les crédits
 - pour l’action 04 « soutien » : 1,63 M€ en AE/CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 43 -->
 
 Les crédits de l’action 01 ont été rendus fongibles avec ceux de l’action 04 « soutien » destinés également aux investissements dans le réseau mondial visa (RMV2), ce qui explique l’absence de consommation de crédits d’investissement au titre de l’action 1. On se reportera à l’action 04 pour le détail des dépenses au titre de l’année 2009. ACTION n° 02 : Garantie de l’exercice du droit d’asile
 
@@ -1281,7 +1245,6 @@ La subvention pour charges de service public 2009 de l’OFPRA, initialement pr�
 Remarque préliminaire : Un changement de nomenclature budgétaire est intervenu au début de l’année 2009 et n’a pas été pris en compte dans toute sa mesure par les services déconcentrés. On constate de ce fait un grand nombre d’erreurs d’imputation dans les données INDIA.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p044-t149 pages=44 -->
 - **Titre** : Le tableau de passage suivant retrace la situation entre les données INDIA et celles de l’exécution comptabilisée par le ministère :
@@ -1307,7 +1270,6 @@ Au titre de ses obligations liées à la convention de Genève, la France assure
 Entre 2002 et 2007, un grand nombre de plates-formes a été créé, offrant des prestations hétérogènes et très variables selon les départements. La prise en charge des demandeurs d’asile par les plates-formes peut s’effectuer dès l’arrivée sur le territoire, après l’admission au séjour pour le dépôt d’une demande d’hébergement en CADA ou encore, en cas de refus d’admission au séjour, tout au long de la procédure d’asile. Les plates-formes assurent une première évaluation sociale, la délivrance d’une information juridique et administrative, l’ouverture des droits à la couverture maladie universelle (CMU), l’orientation vers une solution d’hébergement d’urgence, la domiciliation (décret du 14 août 2004). Certaines plates-formes proposent également des services et prestations complémentaires (interprétariat, aide à la scolarisation, suivi de procédure, etc.). 2 La nomenclature d’exécution prévue sur le BOP 303 en 2008 ne permettait pas de distinguer les crédits relatifs aux CADA, à l’hébergement d’urgence et à l’accompagnement social des demandeurs d’asile. Celle-ci a donc été rétablie en 2009 mais l’on constate que les montants indiqués présentent malgré tout un certain nombre d’erreurs d’imputation et le service de l’asile du ministère a donc choisi de s’appuyer sur ses propres remontées d’informations.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 45 -->
 
 Depuis 2008, et dans la perspective de la généralisation de la régionalisation de l’admission au séjour des demandeurs d’asile, intervenue au 1er mai 2009, le ministère a poursuivi la rationalisation de l’organisation du premier accueil des demandeurs d’asile. Dans ce contexte, il a décidé de confier à l’OFII, dès le 1er janvier 2010, la coordination du pilotage du premier accueil et de l’accompagnement des demandeurs d’asile, ainsi que le financement de cette mission. Ce transfert de compétence à l’opérateur relève d’une logique politique forte, s’intégrant dans les missions de l’Office prévues à l’article L. 5223-1 du code du travail : l’OFII aura alors la responsabilité de la mise en œuvre effective, dans chaque région, des modalités d’accueil et d’accompagnement des demandeurs d’asile.
 
@@ -1332,7 +1294,6 @@ La consommation a atteint 72,82 M€ en AE/CP : ces services sont amenés à com
 La consommation a atteint 62,92 M€ en AE/CP : afin de répondre aux besoins d'hébergement d'urgence des demandeurs d'asile relevant des services déconcentrés, ce poste budgétaire a dû être abondé à deux reprises en gestion par le responsable de programme, pour un total de près de 42,00 M€, dans le cadre d’une part de la levée de la mise en réserve et d’autre part du décret d’avance n° 2009-1368 du 9 novembre 2009.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 En moyenne, environ 9 500 places d'urgence du dispositif déconcentré ont pu être financées au cours de l'année 2009 (estimation sur la base d'un prix moyen journalier de 17,96 €). Une enquête trimestrielle effectuée auprès des services déconcentrés évalue le nombre de places d’hébergement d’urgence ouvertes à plus de 11 000 places en fin d’année 2009.
 
@@ -1364,7 +1325,6 @@ Des crédits du fonds européen pour les réfugiés (FER) ont été rattachés e
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 47 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1402,7 +1362,6 @@ démantèlement de la zone de regroupement des migrants en situation irréguliè
 En application de l’article R.553-9 du Code de l’entrée et du séjour des étrangers et des demandeurs d’asile (CESEDA), seules les dépenses de fonctionnement courant des CRA et LRA sont prises en charge sur le budget du ministère. Elles couvrent les frais d’hébergement et de restauration des personnes en rétention administrative. Pour la mise en œuvre de ces attributions, le ministère a conclu des conventions de gestion relatives au fonctionnement hôtelier des CRA avec le  ministère de l’intérieur (direction générale de la police nationale – DGPN - et direction générale de la gendarmerie nationale  - DGGN). Les crédits font l’objet de notifications d’AE et de délégation de CP au profit des Commissaires résidents en région de gendarmerie, des Secrétaires généraux de l’administration de la police (SGAP) pour les CRA et aux préfectures pour les LRA. La dotation prévue en 2009 était de 28,80 M€ (AE et CP) ; cette dotation a été calculée sur la base de 2 030 places en CRA et d'un coût moyen de place en CRA de 38,84€. Les crédits consommés s’élèvent à 31,45 M€ en AE et 28,72 M€ en CP. Ces montants ne tiennent pas compte, contrairement à INDIA, d’engagements antérieurs à 2009 mais dont le retrait a été comptabilisé sur l’année 2009. La consommation des CP est conforme à la prévision initiale.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### 2 – FRAIS D'ÉLOIGNEMENT DES MIGRANTS EN SITUATION IRRÉGULIÈRE (DOTATION DE LA LFI 2009 : 42,00 M€ EN AE/CP)
 
@@ -1431,7 +1390,6 @@ En application des articles R. 553-8 et R. 553-14 du CESEDA, les étrangers main
 Le service public hospitalier intervient dans les CRA en application des articles L.6112-1 et L.6112-8 du code de la santé publique, dans des conditions précisées par voie de convention passée entre le préfet responsable du CRA et un établissement public hospitalier voisin. La sous-action a été dotée de 5,00 M€ en AE/CP par la LFI 2009.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 49 -->
 
 Les crédits consommés s’élèvent à 6,42 M€ en AE et 7,03 M€ en CP. Les éléments entrant dans le calcul des coûts de la prise en charge sanitaire dans les CRA ont été fixés par une circulaire interministérielle du 7 décembre 1999 ; les normes de 1999 sont cependant imparfaitement utilisées pour la détermination des financements afférents. Ainsi, face à la réalité et aux situations locales (capacité de négociation avec les centres hospitaliers, ouverture de places en cours d'année, historique des institutions), des écarts par rapport aux conditions de référence peuvent se rencontrer. L'exercice budgétaire 2009 fait ainsi ressortir une différence significative entre la prévision et l'exécution des crédits.
 
@@ -1463,7 +1421,6 @@ En 2009, 598 ETPT ont été consommés correspondant à une masse salariale de 3
 216 ETPT de catégorie C (36,1 % des ETPT) :   9 409 617 €.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1501,7 +1458,6 @@ Le ministère a obtenu un rattachement de crédits en provenance du Fonds europ�
 Les crédits de fonctionnement courant des services et du cabinet ouverts en LFI (7,71 M€) ont été consommés à hauteur de 6,80 M€ en AE et 6,94 M€ en CP. Ils ont notamment permis de financer les travaux et le regroupement des services parisiens qui sont, depuis le mois de mai 2009, regroupés sur deux sites domaniaux rapprochés de l’Hôtel du ministre, au 101 rue de Grenelle (au 68 rue de Bellechasse et au 3-5 rue Barbet de Jouy). Par ailleurs, les loyers budgétaires ont été acquittés en 2009 pour un montant total de 3,42 M€ (AE/CP), conforme à la dotation votée en LFI.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 51 -->
 
 <!-- tableau id=p051-t226 pages=51 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1524,7 +1480,6 @@ Les crédits de la LFI (8,27 M€ en AE et 11,27 M€ en CP) ont été consommé
 Lot 1 – réalisation du système de gestion ; Lot 2 – réalisation du dispositif biométrique ; Lot 3 – réalisation du système statistique ; Marché d’assistance à la maîtrise d’ouvrage (AMOA). Les lots 1 et 3 avaient fait l’objet de notifications fin novembre 2008 et d’autorisations d’engagement à hauteur de 7,90 M€. En 2009, outre des achats de licences pour 0,40 M€, la notification du lot 2 (biométrie) a été prononcée en mai 2009 pour un montant de 3,70 M€ et la tranche relative à la réalisation du contrat d’assistance à la maîtrise d’ouvrage en janvier 2009 pour un montant de 1,90 M€. Pour ces marchés, la consommation de crédits de paiement s’élève à 5,10 M€. Les applications existantes de gestion des dossiers d’étrangers (AGDREF1) et de gestion des éloignements (ELOI), qui seront ultérieurement reprises par AGDREF2, ont fait l’objet en 2009 d’opérations de maintenance pour un montant de 0,30 M€ en AE et 0,10 M€ en CP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Par ailleurs, sous la présente rubrique de l’action soutien figurent également des actions transversales de pilotage et de gestion des systèmes d’information du ministère (2,20 M€ en AE et 2,10 M€ en CP), dont un contrat d’assistance à la maîtrise d’ouvrage de toutes les applications du ministère, AGDREF2 exclue. L’écart constaté par rapport aux crédits de paiements votés en LFI (11,30 M€) découle du retard de 6 mois pris dans les spécifications du projet.
 
@@ -1545,7 +1500,6 @@ Les crédits de la LFI (3,93 M€ en AE et 3,73 M€ en CP) ont été consommés
 Ce projet déploie des systèmes de contrôles biométriques aux frontières (passeports, visa), en s’appuyant sur les données biométriques collectées par les consulats. Lancé en 2006, il a achevé sa phase de développement en mars 2009. Les crédits ont permis de généraliser le déploiement des stations d’enrôlement biométrique et de contrôle dans les points de passage aux frontières ainsi que sur le territoire (police des frontières, gendarmerie, douanes), et de faire évoluer le système afin d’optimiser les moyens de contrôle. La sous consommation par rapport aux crédits ouverts en LFI se justifie, essentiellement, par le report à 2010 des augmentations de capacité de la base de données centrale.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 53 -->
 
 ### PARAFES (LFI : 1,10 M€ EN AE/ CP – CONSOMMATION : 1,40 M€ EN AE ET CP).
 
@@ -1576,7 +1530,6 @@ Le rattachement de 2,76 M€ était prévu en LFI 2009 au titre du Fonds pour le
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2009 -->
 
 ## OPÉRATEURS
 
@@ -1621,7 +1574,6 @@ Avertissement
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévu en LFI 2009.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 303 Immigration et asile 55 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -1639,7 +1591,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2009 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1689,7 +1640,6 @@ La subvention 2009 initialement prévue en LFI à hauteur de 29,00 M€ a été 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 303 Immigration et asile 57 -->
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -1718,7 +1668,6 @@ La subvention 2009 initialement prévue en LFI à hauteur de 29,00 M€ a été 
 L’année 2009 marque la 1ère année de mise en œuvre du contrat d’objectifs et de moyens 2009/2011 de l’OFPRA signé le 9 décembre 2008 par les ministres chargés de l’asile et du budget. Le budget exécuté de l’année 2009 est composé pour les 2/3 de crédits de personnel et pour le 1/3 restant par des crédits de fonctionnement. L’analyse de la consommation des crédits 2009 fait apparaître un taux satisfaisant d’utilisation des crédits de personnel (98 %), une grande partie des crédits restés disponibles provenant de la baisse des allocations versées pour perte d’emplois. La gestion des effectifs a été optimale. À l’exception des mouvements intervenus en fin d’année, tous les départs ont été remplacés en temps réel. Le taux de consommation des crédits de fonctionnement atteint 99% et n’appelle donc pas de commentaire.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Immigration et asile Programme n° 303 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1845,7 +1794,6 @@ MIGRATIONS
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 303 Immigration et asile 59 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1870,7 +1818,6 @@ L'action "soutien" regroupe l’ensemble des moyens de personnel et de fonctionn
 L'écart par rapport à l'exécution 2008 (+ 55 M€) met en évidence d'une part l'incidence financière de l'augmentation de la demande d'asile (+ 36 M€) et d'autre part la montée en charge des dépenses liées aux investissements informatiques dont ont bénéficié les actions "Circulation des étrangers et politique des visas" et "Lutte contre l'immigration irrégulière". L'écart par rapport à la prévision 2009 (+ 66 M€) s'explique par des ouvertures additionnelles de crédits à hauteur de 86 M€ au bénéfice de l'action "Garantie de l'exercice du droit d'asile" intervenue en cours d'exercice pour répondre aux besoins liés à la forte augmentation de la demande d'asile. Ces ouvertures de crédits ont été opérées par décret d'avance (68,4 M€) et par loi de finances rectificative (8 M€) pour l’essentiel. Par ailleurs, la dotation a été également majorée par un redéploiement interne au sein du programme (8 M€) en provenance de l'action "soutien" ainsi que par des rattachements de fonds européens (fonds de concours issus du Fonds européen pour les réfugiés). L'action "Lutte contre l'immigration irrégulière" (- 12 M€) enregistre des dépenses d'éloignement moins importantes que prévues (- 6 M€) et une exécution des fonds de concours non conforme à la prévision (- 6 M€).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Immigration et asile Programme n° 303 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p060-t143 pages=60 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -1908,7 +1855,6 @@ L'écart par rapport à l'exécution 2008 après déversement externe enregistre
 - de la réduction des déversements (- 5 M€) du programme 124 "Conduite et soutien des politiques sanitaires et sociales" effectués notamment sur l'action "Garantie de l'exercice du droit d'asile" - d'un déversement plus important sur le programme 104 avec la prise en compte des investissements informatiques (6,7 M€) et par une augmentation du poids relatif des ETPT établissant la clef de répartition. Par rapport à la prévision 2009, les déversements externes opérés en LFI et en exécution sont d'un niveau équivalent. Il convient donc de se référer pour l'analyse des écarts aux explications données dans "l'analyse des résultats" de la rubrique "dépenses exécutées après ventilation interne".
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 303 Immigration et asile 61 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1946,7 +1892,6 @@ L’écart constaté (- 7 M€) entre l'exécution en coûts directs (505 M€) 
 # PROGRAMME 104
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2009 Intégration et accès à la nationalité française Programme n° 104 63 -->
 
 ### PROGRAMME 104
 
@@ -1967,7 +1912,6 @@ L’écart constaté (- 7 M€) entre l'exécution en coûts directs (505 M€) 
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1984,12 +1928,10 @@ Le programme 104 "Intégration et accès à la nationalité française" au sein 
 - Moderniser et rendre plus efficaces les modalités d'accompagnement des étrangers dans ce parcours. L'année 2009 a ainsi vu la mise en œuvre des mesures édictées par la loi du 20 novembre 2007, telles que les tests et les formations à l'étranger en matière de connaissance de la langue française et des valeurs de la République pour les migrants familiaux, le contrat d'accueil et d'intégration pour la famille et la généralisation du bilan de compétences professionnelles. 97 736 contrats d’accueil et d’intégration ont été signés en 2009, contre 103 952 en 2008. 22,3 % d’entre eux ont fait l’objet d’une prescription de formation linguistique. L'apprentissage du français étant sanctionné par le diplôme initial de langue française (DILF), en 2009, 15 101 étrangers ont obtenu ce diplôme contre 11 123 en 2008. Au 31 décembre 2009, la procédure de test de connaissance de la langue française et des valeurs de la République et de formation a été mise en place dans six pays où l’Office français de l’immigration et de l’intégration (OFII) est implanté, couvrant 70 % des populations concernées. 21 814 dossiers ont été reçus et 6 478 personnes ont bénéficié d’une formation. Des conventions ont été signées pour une mise en place dans 29 autres pays. Enfin, 55 618 bilans de compétence professionnelle ont été prescrits et 37 588 réalisés au 31 décembre 2009. La politique d'intégration a également cherché un meilleur accompagnement des jeunes vers l’emploi ou de soutien des femmes migrantes, notamment en matière de rattrapage linguistique, par l’expérimentation du dispositif « Ouvrir l’école aux parents » ou par la reprise par l’OFII des formations linguistiques précédemment organisées par l’ACSE. Ce programme vise enfin à améliorer, par le biais d’accords-cadres avec des partenaires économiques et sociaux, l’accès à l’emploi des migrants primo-arrivants. De même, depuis sa création en décembre 2008, 26 entreprises et organismes, grands et petits, se sont vu attribuer le label diversité, concernant ainsi 492 226 salariés. Il promeut également l'apport et la place des migrants dans notre société par la Cité nationale de l'histoire de l'immigration. L’année 2009 a également été une année de transition en ce qui concerne l’organisation locale de l’Etat appelée à mener les politiques d’intégration du ministère. La création d’un nouvel opérateur, l’Office français de l’immigration et de l’intégration (OFII), s’est accompagnée du transfert en 2009 aux services territoriaux de l’Etat de la responsabilité des subventions précédemment gérées par l’ACSE en matière d’intégration. En 2010, les directions régionales de la jeunesse, des sports et de la cohésion sociale prendront en charge le pilotage et l’animation de la politique régionale d’intégration.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 104 Intégration et accès à la nationalité française 65 -->
 
 Le parcours d'intégration peut s’achever, dans le cadre d’un choix individuel, par l’acquisition de la nationalité française. En 2009, un peu plus de 108 000 personnes ont acquis la nationalité française par décret et par mariage. Enfin, à la suite des décisions prises par le Conseil de modernisation des politiques publiques, deux chantiers importants ont été engagés. Dans le cadre de la révision générale des politiques publiques (RGPP), les procédures de naturalisation par décret feront l'objet de mesures de déconcentration en préfecture. L’année 2009 a donc été consacrée à la préparation de cette réforme (mesures de simplification, refonte des systèmes d'information afférents, création de référentiels et formation des préfectures expérimentatrices…). L’administration centrale et les préfectures ont parallèlement engagé un effort très important de résorption des stocks de dossiers en attente, lesquels, en un an, ont diminué de presque 30 %. Le décret n° 2009-1671 du 28 décembre 2009 précise les conditions de l’expérimentation de déconcentration menées sur 21 départements à partir du 1er janvier 2010 dans une perspective de généralisation de la déconcentration à partir du 1er juillet 2010. L'année 2009 a également été une année importante pour la clarification des compétences et l'évolution des opérateurs. La refonte des ressources de l'Agence nationale de l'accueil des étrangers et des migrations (ANAEM) a été votée par le Parlement dans le cadre de la loi de finances initiale pour 2009 en remplaçant les principales redevances par des taxes et en supprimant les exonérations qui ont perdu leur pertinence au fil du temps. Cette évolution importante fonde notamment le principe selon lequel l'action publique en matière d'immigration doit être fortement autofinancée. De nouvelles compétences ont été fixées à l’établissement par la loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre les exclusions. Ainsi, un nouvel opérateur a été créé par la fusion d'une partie des actions de l'Agence nationale pour la cohésion sociale et l'égalité des chances (ACSE) et de l'ensemble des activités de l'Agence nationale de l'accueil des étrangers et des migrations (ANAEM). Pour prendre en compte ces évolutions, le décret n° 2009-331 du 25 mars 2009 a substitué la dénomination « Office français de l'immigration et de l'intégration » à la dénomination « Agence nationale de l'accueil des étrangers et des migrations ». Cette création permet une actualisation et un élargissement des missions et des compétences de l’établissement public à l’intégration des migrants pendant leurs cinq premières années de résidence et à l’ensemble de la formation linguistique des étrangers. La création de ce nouvel opérateur vise à rendre plus lisible, tant pour l'usager que le citoyen, les actions d'intégration et à renforcer l'efficacité et le professionnalisme des actions menées. La clarification des compétences ministérielles entre les ministères chargés, d'une part, de l'intégration, et, d'autre part, de la politique de la ville a également été prise en compte par un transfert de 40 millions d'euros du programme 104 "Intégration et accès à la nationalité" vers le programme 147 "Politique de la ville" en loi de finances initiale pour 2009. Enfin, la politique d'intégration menée par le ministère de l'immigration, de l'intégration, de l'identité nationale et du développement solidaire (MIIINDS) s'incarne au niveau européen : après la conférence sur l’intégration de la présidence française de l'Union européenne des 3 et 4 novembre 2008, des travaux ont été poursuivis autour de projets communs telle la définition d’indicateurs d’intégration. Par ailleurs, le MIIINDS a mis en place, en liaison avec la Commission européenne, le Fonds européen pour l'intégration, dont le directeur de l'accueil, de l'intégration et de la citoyenneté est l'autorité responsable pour la France et dont les financements complèteront, le cas échéant de manière significative, les financements publics pour les actions innovantes en matière d'intégration des étrangers.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2002,7 +1944,6 @@ Le parcours d'intégration peut s’achever, dans le cadre d’un choix individu
 ### INDICATEUR 2.1 Nombre de dossiers de demande de naturalisation ayant fait l’objet d’une décision par ETP d’agent instructeur
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2009 Intégration et accès à la nationalité française CRÉDITS DU PROGRAMME Programme n° 104 67 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2049,7 +1990,6 @@ Le parcours d'intégration peut s’achever, dans le cadre d’un choix individu
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Intégration et accès à la nationalité française Programme n° 104 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2090,7 +2030,6 @@ Le parcours d'intégration peut s’achever, dans le cadre d’un choix individu
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2009 Intégration et accès à la nationalité française CRÉDITS DU PROGRAMME Programme n° 104 69 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2109,7 +2048,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p070-t236 pages=70 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2144,7 +2082,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2009 Intégration et accès à la nationalité française CRÉDITS DU PROGRAMME Programme n° 104 71 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2191,7 +2128,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -2216,7 +2152,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 104 Intégration et accès à la nationalité française 73 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2243,7 +2178,6 @@ Action n°13 (0,02%)
 Action n°14 (2,48%)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Intégration et accès à la nationalité française Programme n° 104 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2282,7 +2216,6 @@ Cadre général : les résultats du programme peuvent être affectés par de mul
 Un opérateur principal du ministère de l'immigration, de l'intégration, de l'identité nationale et du développement solidaire, l’Office français de l’immigration et de l’intégration (OFII) et un opérateur secondaire, la Cité nationale de l'histoire de l'immigration (CNHI), interviennent dans la mise en œuvre du programme.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 104 Intégration et accès à la nationalité française 75 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -2295,7 +2228,6 @@ ACTION n° 13 : Aide au retour et à la réinsertion
 ACTION n° 14 : Naturalisation et accès à la nationalité
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2335,7 +2267,6 @@ Le besoin de formation étant lié à la structure de la population migrante à 
 La cible est calculée sur la base de 26 % de prescriptions de formations linguistiques estimées en 2007. Il faut toutefois noter la difficulté de la définition du numérateur « nombre d’étrangers ayant suivi une formation linguistique ». En effet, la notion de nombre de personnes ayant suivi une formation est porteuse de biais : rapporter au nombre de signataires du CAI de l’année la totalité des personnes en formation dans l’année, même si elles relèvent de CAI signés les années précédentes, majorerait le taux de manière erronée ; lui rapporter les personnes qui relèvent de la formation linguistique au seul titre de la signature du CAI dans l’année mais qui, du fait de délais divers, pourraient n’y entrer que l’année suivante, minorerait le taux et les ferait disparaître des statistiques. Aussi, il a été retenu comme numérateur le nombre de prescriptions linguistiques rapportées au nombre de signataires dans l’année, qui, s’il ne rend pas compte des éventuels abandons en cours de formation, permet des informations plus homogènes et comparables.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 104 Intégration et accès à la nationalité française 77 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2363,14 +2294,12 @@ Nombre de dossiers /agent : le nombre de dossiers traités annuellement (décisi
 Durée moyenne d’instruction d’un dossier de naturalisation : cette moyenne est constituée de deux délais : les dossiers des demandeurs ayant plus de 10 ans de résidence qui doivent être traités dans les 12 mois et les dossiers des demandeurs ayant moins de 10 ans de résidence qui sont traités dans les 18 mois. Le départ officiel du délai est le dépôt du dossier en préfecture attesté par la délivrance d'un récépissé, sa fin est la prise de décision juridique (décret de naturalisation ou notification de la décision défavorable). La cible est fixée par référence à la durée moyenne pour chacune des deux catégories de dossiers ; la première catégorie représente environ 60 % du total et la seconde 40 % en 2009.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Nombre de dossiers /agents : L’année 2009 enregistre une très nette hausse du nombre de dossiers de demande naturalisation traités par ETP d’agent instructeur. Ce résultat a pu être atteint grâce à la mobilisation de tous les agents de la sous-direction de l'accès à la nationalité française (SDANF), à une meilleure appropriation de l’application PRENAT, à un meilleur fonctionnement de celle-ci et enfin à une rationalisation accrue des modalités d'instruction. Ces efforts conjugués ont permis non seulement d’accroître très sensiblement la productivité individuelle (+ 30 % par rapport à 2008 et + 16 % par rapport à l’objectif 2009) mais également de contribuer fortement à la résorption du stock des demandes de naturalisation en attente de traitement, impliquant des arrivées de dossiers en provenance des préfectures en progression de 16 %. La pertinence de cet indicateur prendra fin en 2011 avec la déconcentration de certaines procédures de naturalisation par décision de l’autorité publique en juillet 2010 (mesure RGPP 21). Durée moyenne d’instruction d’un dossier de naturalisation : Il y a eu, en 2009, une grande amélioration des délais d'instruction des demandes de naturalisation par décret. En effet, alors que le délai réel constaté sur la totalité de l'année 2008 était de 545 jours, il s'établit à 467 jours au premier trimestre 2009, 400 jours au second trimestre, 342 jours au troisième trimestre et 327 au quatrième trimestre (soit – 40 % par rapport à la moyenne 2008). Cette très sensible amélioration est due à l'effort fait tant par la sous-direction de l'accès à la nationalité française que par les préfectures pour résorber les stocks de dossiers en attente (-30 % sur l‘ensemble du processus pour l'année 2009) dans la perspective de la déconcentration des procédures aux préfectures en 2010.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 79 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2399,7 +2328,6 @@ Nombre de dossiers /agents : L’année 2009 enregistre une très nette hausse d
 Le programme 104 « Intégration et accès à la nationalité française» comporte quatre actions regroupant majoritairement des crédits d’intervention. Depuis le 1er janvier 2009, les crédits de fonctionnement courant et les crédits de personnel sont mutualisés au sein de l’action 4 « soutien » du programme 303 « Immigration et asile ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p080-t113 pages=80 -->
 |  | AE | CP |
@@ -2438,7 +2366,6 @@ Le programme a bénéficié de crédits reportés de l’exercice 2008 (2 566 31
 La consommation de crédits 2009 est inférieure de respectivement 5 712 185 € en AE et 6 479 807 € en CP aux crédits ouverts. Le  taux d’exécution atteint 93 % en AE et 92 % en CP. Les crédits non consommés correspondent, dans une proportion de l'ordre de 80 % (4 774 617 € en A€ et 4 959 617 € en CP), à des crédits de fonds de concours (FEI et FER) rattachés tardivement au programme en 2009 et qui n'ont pas pu être totalement utilisés avant la fin de gestion. Leur report sur l'exercice 2010 a été demandé. Par ailleurs, un tiers de la sous-consommation résiduelle des AE résulte de la levée tardive en fin de gestion de la mise en réserve de précaution. Enfin, les crédits d’intervention délégués par le ministère ont été sous consommés.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 81 -->
 
 ### VENTILATION DES ÉCARTS ENTRE LA LFI ET LES CRÉDITS CONSOMMÉS
 
@@ -2472,7 +2399,6 @@ Les écarts entre les crédits consommés et la LFI (3 437 841 € en AE et 2 67
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p082-t180 pages=82 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2507,7 +2433,6 @@ Les écarts entre les crédits consommés et la LFI (3 437 841 € en AE et 2 67
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 83 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2537,7 +2462,6 @@ Les crédits de l'action 11 sont intégralement destinés à l'Office français 
 - 15 101 ont réussi le DILF, soit un taux de réussite à l’examen de 89,7% (16 831 personnes se sont présentées en 2009) ; Les dépenses relatives à l’ensemble des formations linguistiques et au DILF au titre du CAI ont été de 24,53 M€. Le nombre de séances de formation civique organisées en 2009 a été de 4 686, contre 4 961 en 2008. Le coût des formations civiques et vivre en France a été de 5,87 M€.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Le nombre de bilans de compétences professionnelles prescrit entre le 1er février et le 31 décembre 2009 est de 55 618 et 37 588 bilans ont été réalisés. Cette action a coûté 4,50 M€. Pour le contrat d’accueil et d’intégration pour la famille, les premières sessions de formation sont intervenues à partir de septembre 2009 pour 531 contrats. Concernant les tests réalisés et les formations dispensées aux migrants familiaux dès le pays de résidence, les pays où l’OFII est représenté sont le Maroc, la Tunisie, la Turquie, le Mali, le Sénégal, et le Canada : ils représentent environ 70% des populations intéressées par le dispositif. 19 450 personnes ont été soumises à un test de connaissance du français et 17 782 à un test de connaissance des valeurs de la République. 5 372 personnes ont bénéficié d’une formation linguistique et 3 784 d’une formation aux valeurs de la République. Pour les pays où l’OFII n’est pas représenté, 30 conventions ont été signées à ce titre au cours de l’année 2009 avec les Alliances françaises et Instituts français. Cette action a couté 1,40 M€, formations comprises. Enfin, la reprise au 1er juillet 2009 des formations linguistiques hors CAI, précédemment organisées par l’ACSE, a coûté 6,98 M€ en 2009 avec un report de factures sur 2010, pour plus d’un million d’heures de formation. Au titre de ses ressources propres, en 2009, l'OFII a bénéficié de l'augmentation de ses recettes propres, augmentation liée à leur refonte dans le cadre de la loi de finances pour 2009. Cette augmentation a toutefois été limitée par des recettes de timbres inférieures aux prévisions inscrites au budget primitif de l’établissement (cf. partie opérateurs). Le besoin de financement des dépenses d'intervention a ainsi été couvert en grande partie par les ressources propres de l'opérateur et une reprise sur son fonds de roulement mais il a été néanmoins nécessaire de lui allouer une subvention de 4,70 M€ en fin de gestion.
 
@@ -2548,7 +2472,6 @@ Eu égard à ces évolutions, le fonds de roulement de l’opérateur qui s’é
 En prévision, avait été inscrit un montant de 5,37 M€ en AE et CP correspondant à des rattachements de crédits de fonds de concours destinés à l'OFII et attendus du Fonds européen d'intégration (FEI) au titre de la programmation de la France 2007-2009, soit : 30 % du montant du concours du FEI au titre du programme 2007 (1 539 789 €), 30 % du montant du concours du FEI au titre du programme 2008 (1 326 742 €), 50 % du montant du concours du FEI au titre du programme 2009 (environ 2 500 000 €). La première tranche de crédits du programme 2007 du FEI a été rattachée au programme 104 sur la gestion 2008 pour un montant de 2 566 318 €, soit 50 % du concours du FEI à ce programme 2007 finalement retenu. Ces crédits ont fait l'objet d'un report sur l'exercice 2009. En gestion 2009, les rattachements effectifs de crédits du FEI au programme 104 ont été de 5 595 070  € en AE et CP correspondant à 50 % des concours du FEI finalement alloués s'agissant des programmes 2008 et 2009 de ce fonds. En exécution 2009, ont été engagés et versés à l'OFII, les 2 566 318 € correspondant à la 1ère tranche du concours du FEI au programme 2007 de ce fonds. Le report sur l'exercice budgétaire 2010 des crédits rattachés en cours de gestion 2009 a été sollicité. La présentation de l'OFII et de ses missions est détaillée dans la partie “opérateurs” du projet annuel de performances du programme 104 pour l'année 2009.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 85 -->
 
 <!-- tableau id=p085-t150 pages=85 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2588,7 +2511,6 @@ La “Cité nationale de l'histoire de l'immigration” (CNHI), établissement p
 S'agissant essentiellement d'un établissement de type culturel, le programme "chef de file" relève de la mission Culture (programme 224 « Transmission des savoirs et démocratisation », action 04 « Actions spécifiques en faveur des publics »). La Cité propose un musée national avec une exposition permanente, des expositions temporaires, un réseau de partenaires et des manifestations en région, des colloques et des séminaires scientifiques, des activités pédagogiques pour les enseignants et les scolaires, des ressources en ligne et des collections sur la présence étrangère en France depuis deux siècles, une médiathèque de 80 places en accès libre et gratuit, 20 000 références dont 10 000 ouvrages, 8 000 articles de périodiques, 800 films. En 2009, elle a accueilli 105 000 visiteurs et a eu 454 000 connections internet.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Pour autant, les missions qui lui sont confiées au titre de l'intégration des personnes migrantes et issues de l'immigration, notamment par la valorisation de la mémoire de l’apport des immigrés à la France justifient l'intervention politique et financière du programme 104. La Cité associe en effet, à son site central à Paris, le musée de la Porte Dorée, un réseau de partenaires, qui a pour dessein de regrouper des associations, des institutions culturelles, des entreprises, des chercheurs et des collectivités locales en France et à l’étranger pour contribuer à l'évolution des représentations sur l’immigration et, ainsi, à la cohésion sociale. L’année 2010 devrait voir une meilleure association de ces partenaires aux travaux menés localement pour les nouveaux programmes régionaux d’intégration des personnes immigrées.
 
@@ -2625,12 +2547,10 @@ Les dépenses d’intervention en faveur de l'intégration des personnes immigr�
 - les allocations forfaitaires régulières et secours occasionnels versés à des réfugiés d'Afrique du Nord, marocains ou tunisiens, anciens chefs, caïds ou fonctionnaires des anciens protectorats français : la dépense initialement prévue, soit 314 000 € a été exécutée à hauteur de 252 490 € seulement en raison d'une révision de la base des bénéficiaires.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 87 -->
 
 - les allocations destinées à récompenser et encourager les parcours d'intégration : environ 1,00 M€ avait été réservé en prévision d'une aide financière intitulée "parcours de réussite professionnelle" (PARP). Cependant, la mise en œuvre effective de ce dispositif est intervenue tardivement dans l'année (arrêté du 19 octobre 2009) et n'a pu concerner qu'un public restreint à la rentrée universitaire 2009-2010. Le montant de crédits de paiement consacré en 2009 au financement du dispositif PARP a été de 244 800 € seulement. 2) Le volume très important des dépenses imputées en transferts aux entreprises est lié, en particulier, aux activités d'accompagnement des résidents des foyers des travailleurs migrants (FTM) et de maîtrise d'œuvre urbaine et sociale (MOUS), le principal intervenant étant la société d'économie mixte ADOMA. Ainsi, cette dernière a été destinataire de 51% des 10,10 M€ qui ont été consacrés, à l'échelon national, aux activités FTM et MOUS-FTM. En dehors de ce secteur, 0,19 M€ de crédits de paiements ont été utilisés en administration centrale pour soutenir des initiatives d'entreprises agissant dans les domaines de l'intégration par l'emploi ou de la promotion de la diversité. Les services déconcentrés ont, pour leur part, consacré 0,33 M€ de crédits de paiement à des transferts aux entreprises. 3) Les transferts aux collectivités territoriales correspondent intégralement à des interventions déconcentrées en bonne partie héritées des actions précédemment financées par l'ACSE. 4) L'essentiel des interventions du programme 104 sont mises en œuvre par des organismes répertoriés dans la catégorie des autres collectivités, principalement des associations et, transitoirement, l'établissement public ACSE. 4.1. L'ACSE a été sollicitée pour achever la mise en œuvre sur les six premiers mois de 2009 des marchés de formations linguistiques pour publics dits "hors CAI" en vigueur au 31 décembre précédent et pour gérer en 2009 l'aide transitoire au logement (ATL) ainsi que le financement du dispositif "Ouvrir l'école aux parents". L'ensemble de ces activités a représenté une consommation de CP de 11 222 543 € en 2009. 4.2. Le deuxième poste important pour les interventions de l'action 12 est celui relatif au financement des centres provisoires d'hébergement pour les réfugiés (CPH) pour lequel l'exécution a été globalement proche de la prévision : 11,24 M€ en AE auxquels il convient d'ajouter 0,93 M€ imputés à tort sur les transferts aux entreprises, soit 12,17 M€ au total et 12,23 M€ en CP pour 12,00 M€ prévus, soit moins de 2 % d'écart. 4.3. Les autres interventions en faveur de la promotion sociale et professionnelle des étrangers en situation régulière et des réfugiés s'établissent à un montant de 31 673 624 € en CP répartis sur un tissu dense d'intervenants principalement associatifs. Certaines de ces interventions ont été financées par des crédits de fonds de concours européens du Fonds européen d'intégration (FEI) ou du Fonds européen pour les réfugiés (FER). 4.3.1. Du fait de la reprise par l’Etat de la gestion des activités précédemment confiées à l'ACSE, ces dépenses sont pour la première fois majoritairement déconcentrées : 17 399 375 € de CP contre 14 274 248 € pour les activités relevant de l'échelon national. La dépense déconcentrée inclut un montant de 2 547 021 € de CP imputé sur des crédits du FER au titre des premières tranches des programmes 2008 et 2009 de ce fonds. Les services déconcentrés ont également été sollicités en gestion pour la prise en charge de dispositifs d'hébergement de réfugiés non budgétés en PLF ainsi que l'hébergement de personnes déplacées, hébergées dans un premier temps à Malte, et que la France s'est engagée à accueillir (coût : 0,45 M€). Pour financer ces activités non prévues lors de la construction du PLF, le responsable de programme a dû faire appel à la fongibilité des crédits au sein du programme 104 notamment à partir des disponibilités de ses actions 11 et 13. 4.3.2. Les interventions non déconcentrées, également pour partie reprises d'activités précédemment gérées par l'ACSE, ont porté sur des actions en faveur de l’intégration sociale culturelle et professionnelle. Les 14 274 248 € de CP non déconcentrés consacrés en 2009 aux transferts aux autres collectivités comprennent des crédits du Fonds européen d'intégration (FEI -1ère tranche du programme 2009) à hauteur de 2 567 627 € et des crédits du Fonds européen pour les réfugiés (FER -1ère tranche du programme 2008) à hauteur de 165 000 €.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Eléments d'information sur les principales consommations par destination de la dépense :
 
@@ -2647,7 +2567,6 @@ Pour mémoire, le montant inscrit en LFI 2009 était de 2,00 M€  en AE et en C
 Pour mémoire, le montant de crédits inscrits en LFI 2009 était de 30,50 M€ en AE et CP ; le montant consommé a été de 33,73 M€ en AE et 32,92 M€ en CP (source : India-Lolf). Dans le cadre de la modernisation de l’État, il a été décidé, après rationalisation des interventions de l’État annoncée lors du Conseil de modernisation des politiques publiques (CMPP) du 4 avril 2008, une répartition plus claire des missions et des moyens entre les différents programmes. A cet effet, 40,00 M€ sont transférés du programme 104 vers le programme 147 "Équité sociale et territoriale et soutien" (mission « Ville et logement »). Ce transfert concrétise la décision gouvernementale de confier l'ensemble des crédits destinés à une même politique publique à un seul responsable de programme en vue d’une meilleure efficacité et une meilleure lisibilité de l'action publique. 3.1- Les aides et secours à des réfugiés. En exécution 2009, on recense les dépenses suivantes :
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 89 -->
 
 - 1 287 500 € (CP) dont 165 000 € en provenance du Fonds européen pour les réfugiés (FER), versés par l'échelon non déconcentré du programme à des associations pour des aides d'urgence et d'intégration au bénéfice des réfugiés statutaires et bénéficiaires de protection internationale ayant pour but d'assurer une prise en charge médicale, sociale et psychologique ou d'aider ces publics à s'intégrer en France ;
 
@@ -2658,7 +2577,6 @@ Pour mémoire, le montant de crédits inscrits en LFI 2009 était de 30,50 M€ 
 - 252 490 € (CP) d’allocations forfaitaires régulières et secours occasionnels à des réfugiés d'Afrique du Nord, anciens chefs, caïds ou fonctionnaires des anciens protectorats français qui, ayant choisi la fidélité à la France, ont dû s'y réfugier au moment de l'indépendance de leur pays. En 2009, cette action intègre également le financement d’une vingtaine de projets relatifs à l’aide à l’accès au logement et à l’emploi des réfugiés pour un montant de 750 000 € délégués aux services déconcentrés de même que 2 694 450 € de crédits du FER (première tranche des programmes 2008 et 2009 de ce fonds). Le maillage de la nomenclature d'exécution 2009 du programme ne permet pas de préciser le montant des mandatements se rapportant à ces thématiques gérées à l'échelon déconcentré. Enfin, les services déconcentrés ont également été sollicités en gestion pour la prise en charge de deux dispositifs d'hébergement en faveur de réfugiés non budgétés en LFI à hauteur de 2,30 M€ et ont eu à assurer l'hébergement de personnes déplacées, hébergées dans un premier temps à Malte, et que la France s'est engagée à accueillir (coût : 0,45 M€). Pour financer ces activités non prévues lors de la construction du PLF, le responsable de programme a dû faire appel à la fongibilité des crédits au sein du programme notamment à partir des disponibilités des actions 11 et 13 de celui-ci. 3.2- Les interventions en faveur de la promotion sociale et professionnelle des personnes immigrées 3.2.1 Dispositifs à financement national L’Etat leur a consacré 13,61 M€ en AE et 13,30 M€ en CP. L'Etat soutient traditionnellement les actions en faveur de l’intégration des personnes immigrées. En 2008, ce soutien permettait d’attribuer des subventions à une quarantaine d'organismes, toutes unités de budgétisation (UB) de l’action 12 confondues. Depuis la loi de finances initiale pour 2009, le programme 104 a repris la gestion directe des financements précédemment délégués à l'Agence nationale pour la cohésion sociale et l'égalité des chances (ACSE) sur son action 12. Ainsi, compte tenu des évolutions de périmètre, le programme a eu en 2009, en charges directes, un nombre plus important d’interventions au niveau central : une quarantaine d’organismes ont été subventionnés au sens strict de ce financement, s’ajoutant aux dispositifs nationaux spécifiques (ouvrir l’école aux parents, PARP, formation séculière des Imams, rémunération des stagiaires de la formation professionnelle) et aux actions inscrites sur d’autres UB (FTM : 9 bénéficiaires, réfugiés : 10 bénéficiaires,) ou fonds de concours (30 bénéficiaires), soit un peu moins d’une centaine d’organismes en gestion contre une quarantaine les années précédentes. Pour mémoire, le projet "ouvrir l'école aux parents", mené en coopération avec le ministère de l'éducation nationale vise à faciliter l'apprentissage du français par les parents migrants d'enfants scolarisés, présents en France depuis longtemps et dont l'absence de maîtrise de la langue constitue un frein à leur insertion, notamment dans la recherche d'emploi. Ce dispositif engagé sur 12 départements a, compte tenu de son succès, été étendu à 31 départements à la rentrée scolaire 2009.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### 3.2.2 Dispositifs à financement territorial
 
@@ -2677,7 +2595,6 @@ Pour l’exécution 2009 des crédits déconcentrés, le maillage de la nomencla
 Pour mémoire, le montant inscrit en LFI 2009 était, hors crédits du Fonds européen d’intégration (FEI), de 12,00 M€ en AE et en CP ; le montant consommé a été de 15,49 M€ en AE et CP (source : India-Lolf). Dans le cadre de la modernisation de l'Etat et de la clarification des missions des opérateurs des différents ministères, l'ACSE devenant opérateur du seul ministère chargé du logement et de la politique de la ville, le financement du soutien aux résidents en foyers de travailleurs migrants (FTM) est désormais inscrit directement dans les actions du programme 104. La mise en œuvre du plan de traitement des foyers de travailleurs migrants (prorogé de 2007 à 2013 par la convention Etat-UESL du 20/12/2006) relève d’une politique volontariste de l’Etat de faire évoluer cette catégorie spécifique de logements–foyers vers un statut de droit commun par leur passage en résidence sociale, ce qui implique d’importants travaux dans la très grande majorité des cas. Le programme 104 soutient ces projets par des aides financières aux gestionnaires de foyers. Il finance également des missions d’ingénierie sociale visant la mise en réseau des partenaires locaux pour l’inscription des foyers dans les dispositifs sociaux, la formation des agents des organismes gestionnaires, la sensibilisation/information des résidents sur leurs droits et devoirs, et la mise en œuvre d’actions en faveur de l’accès aux droits. L’aide transitoire au logement (ATL), créée en 1978, sert par ailleurs à solvabiliser les résidents les plus défavorisés qui, résidant dans les FTM les plus éloignés des normes actuelles de logement, ne peuvent percevoir l'aide personnalisée au logement (APL), cette aide étant subordonnée notamment à des conditions de ressources des résidents et à des normes de logement. Le coût de l’ATL pour le programme 104 diminue progressivement avec la transformation des FTM en résidences sociales qui remplissent, elles, les conditions de l’APL. En 2009, pour mieux accompagner le plan de traitement des FTM, le programme 104 a dégagé, par redéploiement en gestion, des crédits supplémentaires, notamment à partir de la subvention destinée à l‘OFII. Le montant redéployé s’est élevé à 3,49 M€ (AE/CP).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 91 -->
 
 Les dépenses 2009 se sont réparties comme suit :
 
@@ -2713,7 +2630,6 @@ La prévision de rattachement effectuée lors de la confection du PAP 2009, soit
 - 1ère tranche du programme 2009 du FEI à hauteur de 50 % du concours attendu : 0,72 M€. Les premières tranches des programmes 2008 et 2009 du FEI ont été rattachées en gestion 2009 à raison de 50 % des montants des concours approuvés par les instances européennes soit 3,51 M€ (0,74 M€ pour la 1ère tranche du programme 2008 du FEI et 2,77 M€ pour celle du programme 2009). Ces crédits n’ayant pu être consommés avant la clôture de la gestion 2009, leur report sur l’exercice 2010 a été demandé en AE et CP. Dans ce cadre, la prise en charge de dépenses d’assistance technique a conduit à demander un report croisé vers l’action soutien du programme 303 «Immigration et asile » pour un montant de 0,45 M€ (AE et CP).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p092-t147 pages=92 -->
 - **Titre** : ACTION n° 13 : Aide au retour et à la réinsertion
@@ -2745,7 +2661,6 @@ Pour mémoire, le montant inscrit en LFI 2009 était de 1,50 M€ en AE et CP ; 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 93 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2770,7 +2685,6 @@ Pour mémoire, le montant des crédits inscrits dans la LFI 2009 était de 1,80 
 Afin de pouvoir assurer le remplacement de divers matériels informatiques et d’un véhicule, des crédits ont été redéployés en gestion.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2009 -->
 
 ## OPÉRATEURS
 
@@ -2804,7 +2718,6 @@ Avertissement
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévu en LFI 2009. Les emplois consolidés intègrent les effectifs de l’OFII et de la CNHI, qui n’est pas opérateur principal du programme.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2009 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 95 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -2835,7 +2748,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (3) Selon les informations fournies dans le RAP du programme chef de file. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2009 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2883,7 +2795,6 @@ Action 11 : la subvention pour charges de service public versée a été ajusté
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2009 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 97 -->
 
 <!-- tableau id=p097-t131 pages=97 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2926,14 +2837,12 @@ L’OFII a maitrisé, en 2009, ses dépenses de fonctionnement, notamment de per
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévues en LFI 2009. Le plafond d’emplois fixé pour l’année 2009 a été respecté. La réalisation 2009 inclut les neuf agents qui ont été transférés à l’OFII en provenance de l’ACSE à la date du 31/12/2009 correspondant à 8,8 ETP. Par ailleurs, 8 transferts supplémentaires ont été actés fin 2009 depuis l’ACSE vers l’OFII ; leur mise en œuvre interviendra dans le courant de l’année 2010.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’article 67 de la loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion fonde les compétences de l’OFII en ajoutant aux missions de l'ANAEM les compétences de l'Agence nationale pour la cohésion sociale et l'égalité des chances (ACSE) en matière d'intégration des migrants primo-arrivants et de formation des étrangers à la langue française et prévoit que des agents non titulaires de l’ACSE affectés aux missions antérieurement exercées par celle-ci en matière d'intégration sont transférés à l'OFII. Afin de préparer ces transferts tout en respectant son plafond d’emplois, l’OFII a privilégié l’offre de ses emplois vacants aux personnels de l’ACSE créant ainsi un sous-effectif temporaire comblé dès le 1er janvier 2010 par le recrutement de 7 agents supplémentaires de l’ACSE. Au total, à la fin du premier semestre 2010, une trentaine d’agents de l’ACSE devrait avoir été recruté par l’OFII.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2009 Intégration et accès à la nationalité française ANALYSE DES COÛTS Programme n° 104 99 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3018,7 +2927,6 @@ IMMIGRATION ET ASILE
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Intégration et accès à la nationalité française Programme n° 104 ANALYSE DES COÛTS PLR 2009 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -3063,7 +2971,6 @@ Modalités de déversement
 Le programme 104 "Intégration et accès à la nationalité française" bénéficie du déversement de l'action "soutien" du programme 303 " immigration et asile" pour les moyens en personnel et de fonctionnement nécessaires à la mise en œuvre des actions de politique publique. Ce déversement est complété par un déversement externe du programme 124 "Conduite et soutien des politiques sanitaires et sociales" qui prend en compte le concours apporté par le personnel du ministère des affaires sociales en services déconcentrés, régionaux et départementaux, dans la mise en œuvre de la politique publique de l'action "Autres actions d'intégration des étrangers en situation régulière".
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2009 Intégration et accès à la nationalité française ANALYSE DES COÛTS Programme n° 104 101 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3086,7 +2993,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Intégration et accès à la nationalité française Programme n° 104 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p102-t113 pages=102 -->
 |  |  |

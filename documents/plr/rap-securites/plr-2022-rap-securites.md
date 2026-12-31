@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -173,7 +172,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sécurités
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -198,7 +196,6 @@ Cette volonté de proximité se traduit également par l’association étroite 
 Elle s’illustre également par un plan ambitieux de dématérialisation et de déploiement d’applications dans les services et en ligne. Ainsi, sont déployées les applications THESEE, premier service de plainte en ligne pour les escroqueries commises sur Internet, et Masécurité.interieur.gouv.fr, guichet unique des forces de sécurité intérieure visant à guider l’usager vers la démarche en ligne, le service ou l’information correspondant à son besoin selon son statut qu’il soit victime, témoin ou simplement à la recherche d’informations. Ce changement de pratique permet à la fois de simplifier le parcours des usagers et d’optimiser l’organisation du travail des services de police.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Sécurités Mission 9 -->
 
 - Renforcer les moyens des forces de sécurité intérieure et préparer l’avenir
 
@@ -225,14 +222,12 @@ Le programme 207 « Sécurité et éducation routières » a pour finalité de
 En 2022, 3 260 personnes ont perdu la vie sur les routes de France métropolitaine, soit 16 personnes tuées de plus qu’en 2019 (+0,5 %).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 L’année 2022 a vu le retour des actions de prévention sur le terrain après deux années plus difficiles compte tenu des contraintes sanitaires liées à la pandémie, ainsi que par le lancement à l’échelon local des travaux d’élaboration des documents généraux d’orientations (DGO) relatives à la période 2023-2027.
 
 L’année 2022 marque enfin les 50 ans de la sécurité routière en tant que politique publique. L’importance de l’évènement s’est exprimée par la publication d’ouvrages et la tenue de manifestations de sensibilisation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Sécurités Mission 11 -->
 
 <!-- tableau id=p011-t149 pages=11 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU PLAN FRANCE RELANCE
@@ -284,7 +279,6 @@ Le décret du 23 mars 2022 a transféré 167,7 M€ en AE et 166,4 M€ en CP 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### OBJECTIF 2 : (P176.2/P152.2) Renforcer l'activité des services pour mieux combattre la délinquance
 
@@ -335,7 +329,6 @@ Le décret du 23 mars 2022 a transféré 167,7 M€ en AE et 166,4 M€ en CP 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Sécurités Mission 13 -->
 
 ##### OBJECTIF 5 : Assurer l'efficacité et l'efficience des dispositifs de lutte contre les feux de forêt (P161)
 
@@ -351,7 +344,6 @@ Le décret du 23 mars 2022 a transféré 167,7 M€ en AE et 166,4 M€ en CP 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -397,7 +389,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Sécurités Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -451,7 +442,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurités Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -533,7 +523,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Sécurités Mission 17 -->
 
 <!-- p. 19 -->
 
@@ -542,7 +531,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 176 : Police nationale
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -571,7 +559,6 @@ La police nationale a enfin été très fortement engagée sur la lutte contre l
 Au plan de la transformation numérique, la police nationale a accéléré la dématérialisation de ses processus et le déploiement de ses applications dans les services ou en ligne. Ce tournant numérique est un marqueur fort du lien police-population, les usagers privilégiant désormais les supports numériques pour effectuer tous types de démarches. Le site Moncommissariat.fr, devenu Masécurité.interieur.gouv.fr, guichet numérique unique des forces de sécurité intérieure, accompagne et guide l’usager vers le service ou l’information correspondant à son besoin, qu’il soit victime, souhaite signaler un fait ou simplement s’informer. Le « tchat » H24 a enregistré 140 000 échanges durant la seule année 2022. Ce changement de pratique permet à la fois de simplifier le parcours des usagers et d’optimiser l’organisation du travail des services de police.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Police nationale Programme n° 176 21 -->
 
 L’année 2022 a également vu la mise en service de la plateforme THESEE, premier service de plainte en ligne pour les escroqueries commises sur Internet. 54 700 plaintes ont été recueillies du 15 mars 2022 au 31 décembre 2022.
 
@@ -596,7 +583,6 @@ L’année 2022 a enfin été marquée par la constitution de la réserve opéra
 En 2022, la police nationale est entrée dans une phase de réorganisation majeure, tant du point de vue géographique que du point de vue fonctionnel. La généralisation des directions départementales après plusieurs années d’expérimentation progressive en outre-mer et dans huit départements métropolitains s’est poursuivie en 2022.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 Bilan stratégique PLR 2022 -->
 
 L’année 2022 a également été marquée par la préparation des événements sportifs de l’année 2023 (Coupe du monde de Rugby) et 2024 (Jeux Olympiques de Paris). Dans ce cadre, elle a initié une profonde réorganisation de son dispositif de sécurisation des transports en commun qui entrera progressivement.
 
@@ -647,7 +633,6 @@ Parallèlement, un mouvement de relocalisation de vingt services du ministère d
 ##### INDICATEUR 6.1 : Nombre de bénéficiaires de l’indemnité journalière d’absence temporaire (IJAT)
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Police nationale Programme n° 176 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -682,7 +667,6 @@ Mode de calcul :
 Nombre de victimes : Les données correspondent au nombre de victimes de faits commis en zone police nationale. Les données (nature d’infraction et indexation 4001) sont renseignées directement par les agents lors de la prise de plainte ou lors de la rédaction du procès-verbal de la constatation d’une infraction dans le logiciel de rédaction des procédures de la police nationale (LRPPN), qui alimente la base du 4001. Les taux sont calculés sur l’ensemble des personnes habitant en zone police nationale.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -721,7 +705,6 @@ Le nombre de victimes de violences intrafamiliales a également augmenté. Cette
 La police nationale poursuit en outre le développement de lieux de prise en charge des victimes de violences conjugales alternatifs aux commissariats. La signature de plusieurs conventions permet ainsi d’assurer des permanences de prises de plainte au sein des établissements de santé ou médicaux-sociaux, y compris les maisons des femmes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Police nationale Programme n° 176 25 -->
 
 A souligner, les victimes de violences sexuelles, qu’elles soient conjugales ou commises en dehors du cadre familial, sont peu identifiées au travers des plaintes enregistrées par les services de sécurité. En effet, d’après l’enquête Genese, en 2020, un peu plus d’une victime de violences sexuelles conjugales sur sept (15 %) et un peu moins d’une victime de violences sexuelles hors cadre familial sur dix (9 %) a déposé plainte dans un commissariat ou une brigade de gendarmerie.
 
@@ -762,7 +745,6 @@ Mode de calcul :
 La collecte des données, réalisée au niveau de chaque direction active de la police nationale, est centralisée par le service statistique ministériel de la sécurité intérieure (SSMSI) et fait l’objet d’une restitution mensuelle consolidée semestriellement et annuellement. Depuis 2019, le taux d’élucidation des homicides intègre l’index 6 de l’état 4001 « coups et blessures volontaires suivis de mort ». Les données concernent l’ensemble du territoire national.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -827,7 +809,6 @@ Mode de calcul  :
 - indicateur 2.3.2 « Taux de signalisation biologique » : Nombre de prélèvements ADN « individus » effectués par les policiers / Nombre de personnes mises en cause (MEC).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Police nationale Programme n° 176 27 -->
 
 - indicateur 2.3.3. « Taux de signalisation papillaire » : Nombre de prélèvements papillaires « individus » effectués par les policiers / Nombre de personnes mises en cause (MEC).
 
@@ -888,7 +869,6 @@ Mode de calcul  : Somme des délais d’interventions / Nombre d’intervention
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -921,7 +901,6 @@ En matière de lutte contre les stupéfiants, le nombre de mis en cause augmente
 Depuis 2020, 104 cellules de renseignement opérationnel sur les stupéfiants (CROSS) sont déployées dans l’ensemble des départements de métropole et d’Outre-mer. Ces structures ont vocation à centraliser toutes les informations en matière de stupéfiants pour permettre l’élaboration d’une documentation enrichie et la définition de stratégies d’enquêtes par l’analyse du renseignement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Police nationale Programme n° 176 29 -->
 
 Au 31 décembre 2022, la police nationale compte 2 438 points de deal (dont 348 pour la PP, soit 62 de moins par rapport à décembre 2021), Le renforcement de la présence policière et l’action coordonnée entre les services expliquent la diminution du nombre de points de deal. Un portail de signalements destinés à associer la population à la détection et au démantèlement des réseaux alimentant les points de deal a également été lancé.
 
@@ -948,7 +927,6 @@ S’agissant des cambriolages, le nombre de transports pour constatation est en 
 Quant aux signalisations, l’effort est toujours marqué et soutenu afin de consolider l’alimentation et les résultats en matière d’identification du FNAEG et du FAED. Le service national de police scientifique (SNPS) reste vigilant sur le niveau des signalisations réalisées par les services d’investigation des différentes directions actives, notamment par l’intermédiaire de ses délégations zonales en lien étroit avec les directeurs zonaux.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le taux de signalisation biologique progresse de 92,82 % à 94,82 % entre 2021 et 2022 et le taux de signalisation papillaire passe de 81,82 % à 82 % sur la même période. La progression limitée du taux de signalisation papillaire résulte d’une augmentation du nombre de prélèvements papillaires « individus » de 2,24 % entre 2021 et 2022 alors que le nombre de mis en cause progresse de 2,01 % sur la même période. Ainsi, 387 306 prélèvements ADN « individus » et 565 202 prélèvements papillaires « individus » ont été réalisés en 2022.
 
@@ -969,7 +947,6 @@ En 2022, le délai moyen d’intervention se situe à 8 minutes et 29 secondes c
 Le nombre d’heures fonctionnaires consacrées aux patrouilles de voie publique augmente de 282 175 heures (en passant de 46 993 634 heures en 2021 à 47 275 809 heures en 2022) en raison principalement de la hausse du nombre d’heures consacrées aux activités diverses de police générale et de sécurisation mettant en exergue l’implication des services de police sur la voie publique.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Police nationale Programme n° 176 31 -->
 
 #### OBJECTIF 3 – Optimiser l'emploi des forces mobiles
 
@@ -1015,7 +992,6 @@ Alors à 33,11 % en 2021, il s’établit pour 2022, à 29,21 % et recule ains
 La moyenne de l’emploi en maintien de l’ordre passe ainsi de 13,28 u/j à 11,88 u/j soit une diminution de -10,54 % (-1,40 u/j).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 4 – Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
@@ -1076,7 +1052,6 @@ Mode de calcul   : Évolution du nombre d’infractions d’alcoolémie entre 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Police nationale Programme n° 176 33 -->
 
 Commentaires techniques
 
@@ -1113,7 +1088,6 @@ Cet indicateur présente toutefois un biais : toute hausse du nombre d’accide
 - le nombre de dépistages d’alcoolémie réalisés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Indicateur 4.3 « Indice d’efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l’usage de stupéfiants »
 
@@ -1166,7 +1140,6 @@ Commentaires techniques
 Précisions méthodologiques
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Police nationale Programme n° 176 35 -->
 
 Le délai entre la pré-déclaration et la finalisation de la plainte n’est pas exclusivement dépendant des services de police. Il est, en effet, fortement influencé par les disponibilités des victimes pour se déplacer au commissariat.
 
@@ -1191,7 +1164,6 @@ La police nationale s’adapte à l’utilisation croissante des outils numériq
 Enfin, la loi de programmation du ministère de l’intérieur prévoit de créer un nouveau cadre pour permettre la prise de plainte par l’utilisation en visioconférence ou à domicile. Optionnelle pour une victime d’atteintes aux biens, ce dispositif a vocation à constituer un réel avantage pour les victimes en matière d’accueil et d’accessibilité aux services de police (suppression du déplacement dans un commissariat pour déposer plainte, réduction du temps d’attente avant le dépôt de plainte, mise à disposition des documents en format numérique) et pour les forces de sécurité intérieure (désengorgement des services d’accueil dans les commissariats).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 6 – Évaluer la dépense fiscale
 
@@ -1218,7 +1190,6 @@ Mode de calcul : Somme des agents éligibles au 31/12/N à l’indemnité journ
 En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2021 (Présidence française du Conseil de l’Union européenne (PFUE), manifestations en Corse…). En conséquence, le nombre de bénéficiaires de l’indemnité journalière d’absence temporaire (IJAT) a augmenté. Cette hausse se poursuivra avec la création de nouvelles unités de force mobile.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 37 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1282,7 +1253,6 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p038-t465 pages=38-39 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1341,10 +1311,8 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1402,7 +1370,6 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 41 -->
 
 <!-- tableau id=p041-t334 pages=41-42 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1458,7 +1425,6 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p042-t547 pages=42-43 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1491,7 +1457,6 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 43 -->
 
 <!-- tableau id=p043-t340 pages=43 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1526,7 +1491,6 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p044-t136 pages=44 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -1577,7 +1541,6 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 45 -->
 
 <!-- tableau id=p045-t136 pages=45 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -1630,7 +1593,6 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p046-t136 pages=46 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1651,7 +1613,6 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 47 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1679,7 +1640,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1744,7 +1704,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 49 -->
 
 Total des autorisations de fongibilité asymétrique délivrées au programme : 84 500 000 €.
 
@@ -1773,7 +1732,6 @@ Pour le titre 2, les crédits ont été modifiés en AE et en CP, par les mouvem
 - Le décret n° 2022-935 du 27 juin 2022 portant virement de crédits pour un montant de 126 523 € dont 94 447 € hors CAS pensions et 32 076 € de CAS pensions pour -2 ETP se décomposant en :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - un transfert en provenance du programme 176 « Police nationale » de la mission « Sécurités » et destiné au financement d’un emploi pour le recrutement d’un conducteur au secrétariat général du ministère de l’intérieur pour un montant CAS compris de 45 950 €;
 
@@ -1806,7 +1764,6 @@ Les crédits hors titre 2 du programme 176 « Police nationale » ont été m
 - le décret n° 2022-415 du 23 mars 2022 portant transfert de crédits en provenance du programme 363 « Compétitivité » destiné au financement de la mise à niveau numérique, de la modernisation des moyens, de projets d’investissement et de divers dispositifs relevant du ministère de l’intérieur d’un montant de 107 430 000 € en AE et 105 930 000 € en CP ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 51 -->
 
 - le décret n° 2022-934 du 27 juin 2022 portant transfert de crédits :
 
@@ -1851,7 +1808,6 @@ Les crédits hors titre 2 du programme 176 « Police nationale » ont été m
 - le décret n° 2022-935 du 27 juin 2022 portant virement de crédits à destination du programme 216 « Conduite et pilotage des politiques de l’intérieur », pour :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - le financement des projets numériques du Beauvau de la sécurité pour un montant de 6 041 000 € en AE et en CP ;
 
@@ -1900,7 +1856,6 @@ Elles se répartissent de la façon suivante :
 - Attributions de produits : 18,27 M€ en AE et CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 53 -->
 
 ###### Les attributions de produits :
 
@@ -1957,7 +1912,6 @@ Les crédits perçus en 2022 correspondent principalement :
 - aux participations financières d’autres agences européennes à différents projets de la DCPJ et de la DCPAF (Europol, Eurojust, Cepol).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p054-t136 pages=54 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2004,7 +1958,6 @@ En 2022, les crédits d’investissement et de fonctionnement ont été abondés
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 55 -->
 
 <!-- tableau id=p055-t267 pages=55 -->
 - **Unité** : (en ETPT)
@@ -2041,7 +1994,6 @@ La consommation ETPT de l’année 2022 s’élève à 147 904 ETPT pour un p
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 Les corrections techniques regroupent les transferts sortants d’ ETPT internes au ministère de l’intérieur (décrets de virement).
 
@@ -2082,7 +2034,6 @@ Dans le tableau de l’évolution des emplois à périmètre constant, les entr�
 Les sorties recensent, au-delà des 2 982 départs à la retraite, les fins de contrats, les démissions des policiers adjoints et autres contractuels, les décès, les sorties des agents du programme « Police nationale » vers d’autres programmes du ministère de l’intérieur ou vers un autre ministère ainsi que les fins de stage, licenciements, révocations et radiations.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 57 -->
 
 Les objectifs fixés dans le cadre de la politique de substitution des personnels actifs affectés à des fonctions administratives par des personnels administratifs et techniques à hauteur de 500 ont été dépassés en 2022.
 
@@ -2126,7 +2077,6 @@ La catégorie « Service à l’étranger » regroupe les effectifs de la dire
 Les directions départementales de la sécurité publique et de la police aux frontières (DDSP et DDPAF), les secrétariats généraux pour l’administration de la police outre-mer, ainsi que la direction de la sécurité de proximité de l’agglomération parisienne (DSPAP) et la direction de l’ordre public et de la circulation (DOPC) de la préfecture de police de Paris figurent dans la catégorie « Services départementaux ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 Sont regroupés dans la catégorie « Autres », les compagnies républicaines de sécurité (CRS) dont la compétence est nationale, le centre automatisé de constatation des infractions routières (CACIR), le centre national d’information routière (CNIR), la musique de la police nationale, l’office central pour la répression de l’immigration irrégulière et de l’emploi d’étrangers sans titre (OCRIEST) et les offices centraux de la police judiciaire. Cette catégorie compte aussi le service des forces d’interventions de la police nationale (FIPN) regroupant les GIPN et le RAID.
 
@@ -2168,7 +2118,6 @@ Sont regroupés dans la catégorie « Autres », les compagnies républicaines
 Le programme compte en moyenne 472 apprentis sur l’année scolaire 2021/2022. Les principales filières d’emplois accueillant des apprentis au sein du programme 176 sont sur la filière administrative, la filière technique et la filière systèmes d’information et de communication.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 59 -->
 
 <!-- tableau id=p059-t136 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2238,7 +2187,6 @@ La dépense relative aux allocations pour perte d’emploi s’est élevée à 1
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - Les mesures de transfert correspondent aux transferts mis en œuvre en LFI 2022 et en gestion 2022.
 
@@ -2287,7 +2235,6 @@ Elle correspond au rebasage de certaines dépenses ou recettes exécutées en 20
 Le montant de cette ligne s’élève à 25,63 M€ HCAS, correspondant aux variations constatées sur le programme 176 au cours de l’exécution 2022, notamment :
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 61 -->
 
 - les dépenses au titre des prestations sociales se sont élevées à 56,46 M€ HCAS correspondant à une augmentation de 21,60 M€ HCAS par rapport à l’exécution 2021. Ces dépenses ont notamment été impactées par la mise en œuvre de la prestation sociale complémentaire (décret n° 2021-1164 du 8 septembre 2021) dont la dépense est estimée à 19,95 M€ en 2022.
 
@@ -2312,7 +2259,6 @@ La dépense au titre de l’indemnité de télétravail s’est élevée à +0.4
 - Les économies liées à la politique de substitution de personnels actifs par des personnels administratifs s’élève à -3,41 M€ HCAS.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p062-t136 pages=62 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2402,7 +2348,6 @@ Les dépenses et réductions de recettes suivantes sont exclues du calcul des co
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 Les mesures catégorielles se sont élevées à 52,12 M€ hors CAS Pensions en 2022 et correspondent notamment aux mesures déclinées ci-dessous.
 
@@ -2427,7 +2372,6 @@ Par ailleurs, les mesures indemnitaires suivantes introduites en PLF 2022 ont po
 - l’ouverture aux personnels de la police nationale du bénéfice de l’indemnité temporaire de mobilité (0,36 € HCAS).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 65 -->
 
 Enfin, plusieurs mesures sont intervenues en gestion en 2022 pour un montant de 15,16 M€ :
 
@@ -2477,7 +2421,6 @@ Cette politique active du logement contribue à la qualité de vie et à la fid�
 En 2022, les dépenses exécutées en matière de logement s’élèvent à 28,52 M€ en AE et 22,28 M€ en CP sur le titre 3.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - Dépenses au titre de la politique ministérielle en faveur de l’enfance
 
@@ -2516,7 +2459,6 @@ Par ailleurs, des subventions ont été allouées aux opérateurs sociaux (assoc
 Sur le volet accompagnement des personnels de police, les dépenses du programme de mobilisation contre le suicide (PMS) de 1,47 M€ (+107 % par rapport à 2021) ont permis le financement d’actions de prévention, de formation et d’amélioration des conditions de travail, qui sont autant de ressources dans la lutte contre le suicide. Au titre du PMS, deux associations sont subventionnées dans le cadre de protocoles signés en 2021 avec Policiers Entraide Prévention Suicide PEPS/ SOS policiers en détresse et Alerte Police en Souffrance (APS) (20 000 € pour PEPS et 15 000 € pour APS).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 67 -->
 
 ### Dépenses pluriannuelles
 
@@ -2571,7 +2513,6 @@ Ce projet poursuit les objectifs suivants :
 L'évolution du coût et de la durée du projet s'expliquent par la réussite de l'expérimentation conduite et par la décision de poursuivre le projet et de doubler le nombre d'équipements mis à la disposition des policiers.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 A la suite de la réussite du premier marché, l’accord cadre NEO a donc été renouvelé. Ce nouveau support juridique prévoit que l’ensemble des crédits d’engagements réservés à la location des terminaux soient engagés dès 2021 pour toute la durée du marché (31,7 M€).
 
@@ -2605,7 +2546,6 @@ L’opération de Meaux comprend la construction d’une annexe des services de 
 Les évolutions contatées correspondent à des révisions de prix.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 69 -->
 
 <!-- tableau id=p069-t126 pages=69 lignes=AE|CP -->
 |  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
@@ -2655,7 +2595,6 @@ La notification du contrat est intervenue en mai 2006 et le bâtiment a été li
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### AOT-LOA / MONTEREAU, CHATEAU-THIERRY, VOIRON ET MEYZIEU
 
@@ -2696,7 +2635,6 @@ L’opération de Mulhouse, dont le coût global actualisé est de 82,84 M€, 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 71 -->
 
 <!-- tableau id=p071-t164 pages=71 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2730,12 +2668,10 @@ L’opération de Mulhouse, dont le coût global actualisé est de 82,84 M€, 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2022 concernent le domaine immobilier pour près de 65 % (26 % fonctionnement, 38,5 % investissement), les équipements et moyens mobiles pour 10,8 %. Le solde se répartit entre informatique, fonctionnement courant et autres domaines.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 73 -->
 
 ### Justification par action
 
@@ -2775,7 +2711,6 @@ Les effectifs des compagnies républicaines de sécurité (CRS), sécurité publ
 La fonction « renseignement » intègre par convention la totalité des effectifs de la direction générale de la sécurité intérieure (DGSI) et du service national des enquêtes administratives de sécurité (SNEAS). Cependant, à Paris et dans les départements de la petite couronne, la fonction « renseignement » est assurée par une partie des effectifs de la direction du renseignement de la préfecture de police. Sur le reste du territoire, les effectifs des services du renseignement territorial de la sécurité publique y concourent également.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p074-t152 pages=74 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2819,7 +2754,6 @@ L’action 02 « Sécurité et paix publiques » regroupe :
 - l’exercice de la police administrative, hormis dans les domaines de la sécurité routière et des étrangers qui font, l’un et l’autre, l’objet d’une action séparée ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 75 -->
 
 - les fonctions d’accueil et de contact avec les usagers (et en particulier celui des victimes) intègrent les forces de sécurité publique et de la préfecture de police ainsi que les compagnies de service général des CRS.
 
@@ -2854,7 +2788,6 @@ Cette répartition indicative des effectifs est issue des données restituées p
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p076-t161 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Sécurité routière
@@ -2910,7 +2843,6 @@ Cette répartition indicative des effectifs est issue des données restituées p
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 77 -->
 
 <!-- tableau id=p077-t337 pages=77 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Police des étrangers et sûreté des transports internationaux
@@ -2938,7 +2870,6 @@ L’action 04 « Police des étrangers et sûreté des transports internationau
 Par convention, la totalité des effectifs de la police aux frontières (PAF) est affectée à cette action. Contribue également à cette action une partie des effectifs de la sécurité publique, de la préfecture de police, des CRS et des DTPN. À Paris et en Petite Couronne, les missions de police de l’immigration sont à titre principal assurées par une partie des effectifs de la direction de la sécurité de proximité de l’agglomération parisienne de la préfecture de police. Cette répartition indicative des effectifs est issue des données restituées par la main courante de la police nationale.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p078-t152 pages=78 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2979,7 +2910,6 @@ L’action 05 « Missions de police judiciaire et concours à la justice » ra
 ##### - la recherche et la constatation des infractions pénales,
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 79 -->
 
 ##### - le rassemblement des preuves,
 
@@ -3010,7 +2940,6 @@ Par convention, la totalité des effectifs de la direction centrale de la police
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p080-t161 pages=80 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Commandement, ressources humaines et logistique
@@ -3044,7 +2973,6 @@ La sous-action « Gestion des ressources humaines, formation et soutien des per
 La sous-action « Gestion des moyens » concerne les activités centrées sur les équipements, les infrastructures, l’informatique et la gestion financière. Les services concernés sont principalement l’établissement central logistique de la police nationale (ECLPN) et les secrétariats généraux pour l’administration du ministère de l’intérieur (SGAMI).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 81 -->
 
 <!-- tableau id=p081-t152 pages=81 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -3113,7 +3041,6 @@ Le décret de transfert du 23 mars 2022 a abondé le programme 176 de 107,4 M�
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - DÉPENSES DE FONCTIONNEMENT
 
@@ -3144,7 +3071,6 @@ Un montant de 10,48 M€ a été consommé pour la formation continue des perso
 - les formations organisées par les directions zonales au recrutement et à la formation de la police nationale (préparation des policiers à la lutte contre la menace terroriste, développement des capacités d’investigation en lien avec les mutations technologiques et les évolutions de la criminalité, l’amélioration des relations police-population, développement des compétences managériales des encadrants et de la prévention des risques psychosociaux, maîtrise des outils informatiques et transmissions, la qualification officier de police judiciaire, etc.) ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 83 -->
 
 - les formations organisées par les structures de formation nationales qui répondent aux besoins des services et directions actives (animateurs activités physiques et professionnelles, tireur qualifié, personnes ressources aux risques nucléaires, radiologiques, biologiques, chimiques et explosifs (NRBC), permis C et D, stage motocycliste, etc.) ;
 
@@ -3185,7 +3111,6 @@ Les dépenses de fonctionnement consacrées aux moyens mobiles, pour un montant 
 Les dépenses de fonctionnement liées aux moyens mobiles sont constituées :
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - des dépenses d’entretien et de réparation, pour 47 M€ en AE et 48,19 M€ en CP, contre 45,33 M€ en AE et 45,31 M€ en CP annoncés en PAP. Cet écart est expliqué principalement par le surcoût lié à l’externalisation de l’entretien des véhicules et par l’augmentation du coût des pièces détachées ;
 
@@ -3236,7 +3161,6 @@ Ces dépenses regroupent le marché d’externalisation de l’habillement, le r
 - Les dépenses directement effectuées par les services (4,95 M€ en AE et 4,12 M€ en CP) correspondant aux achats spécifiques (DCCRS, SNPS, PAF et PJ notamment).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 85 -->
 
 - Achat d’armement et de munitions pour 31,91 M€ en AE et 36,77 M€ en CP
 
@@ -3289,7 +3213,6 @@ Ces dépenses comprennent :
 -40,25 M€ en AE et 42,70 M€ en CP pour les dépenses d’acquisition et de renouvellement des consommables informatiques (visio, serveur, casques, matériels téléphoniques, etc.) et leur entretien ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 -1,88 M€ en AE et 1,88 M€ en CP consacrés aux équipements des commissariats et des radios des fonctionnaires.
 
@@ -3346,7 +3269,6 @@ Le solde concerne principalement des subventions à associations ayant un objet 
 Une subvention est allouée au titre des charges de service public à l’école nationale de la police nationale (ENSP) pour un montant de 27,16 M€ en AE et en CP.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 87 -->
 
 - DÉPENSES D’INVESTISSEMENT
 
@@ -3457,7 +3379,6 @@ Afin de permettre aux effectifs de police de réaliser leurs missions dans un ca
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 89 -->
 
 Globalement, les impacts de la crise sanitaire (raréfaction et renchérissement du coût des matières premières, report du démarrage des chantiers) ont encore pesé en 2022 sur l’activité immobilière de la police nationale. Toutefois, la police nationale a maintenu les efforts non seulement pour finaliser des opérations engagées sur des triennaux précédents mais aussi pour lancer des projets nouveaux structurants pour les services (construction des hôtels de police de Nice et de Marseille, sécurisation de l’hôtel de police du Morne-Vergain aux Abymes…).
 
@@ -3486,7 +3407,6 @@ En somme, le programme police a procédé au renouvellement de 4 419 véhicules
 L’écart entre les prévisions du PAP et le niveau d’exécution constaté (25,16 M€ en AE et 27,54 M€ en CP) s’explique par les difficultés rencontrées sur les supports juridiques de commande des moyens mobiles. Le retrait pendant plusieurs mois des constructeurs Stellantis et Renault des marchés d’acquisitions de moyens mobiles a ralenti la préparation des commandes. Par ailleurs, la sous-consommation s’explique par l’allongement des délais de livraison des véhicules en raison de la pénurie mondiale de semi-conducteurs.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - DÉPENSES D’ÉQUIPEMENTS : 8,08 M€ EN AE ET 7,10 M€ EN CP
 
@@ -3521,7 +3441,6 @@ Elles comprennent notamment :
 Par ailleurs, un montant de 2,46 M€ en AE et CP de subventions destinées notamment à la fédération sportive de la police nationale, initialement programmé en titre 3, a été exécuté en titre 6, expliquant ainsi l’écart observé entre la prévision et la dépense constatée.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 91 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3568,7 +3487,6 @@ En ce qui concerne l’ENSP, la subvention pour charges de service public est id
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 L’ENSP continue d’améliorer l’exécution de son plafond d’emplois, qui est passé de 94,3 % en 2020 à 96,8 % en 2021 et 97,3 % en 2022 (279,22 ETPT pour un plafond d’emplois de 287 ETPT).
 
@@ -3591,7 +3509,6 @@ L’ENSP continue d’améliorer l’exécution de son plafond d’emplois, qui 
 Le plafond d’emplois de l’ENSP (287 en 2021) n’a pas évolué en 2022, compte-tenu de sa sous-consommation structurelle, bien que l’augmentation du nombre d’élèves à l’ENSP se soit poursuivie.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Opérateurs Police nationale Programme n° 176 93 -->
 
 ## Opérateurs
 
@@ -3636,7 +3553,6 @@ Elles comportent, outre les partenariats avec les secteurs public et privé (for
 Le nombre des JFS servis au titre de l’activité partenariale de l’ENSP a cru de 17 % en 2022 (20 446,5 contre 17 492,5).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Police nationale Programme n° 176 Opérateurs PLR 2022 -->
 
 ##### 3 – Les activités de recherche pour la police nationale
 
@@ -3681,7 +3597,6 @@ Pour rappel, la réserve de précaution du programme n’a pas été dégelée. 
 Le programme 231 Vie étudiante a financé les cordées (dispositif d’égalité des chances en matière d’éducation) et le programme 148 Fonction publique a subventionné les classes Prépa Talents du Service public.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Opérateurs Police nationale Programme n° 176 95 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -3733,7 +3648,6 @@ L’équilibre général 2022 se réalise par un résultat bénéficiaire et une
 La dernière partie de la SCSP de l’ENSP d’un montant de 30 062 € ayant été versée en décembre 2022, elle n’apparaît pas dans le compte financier de l’opérateur qui affiche donc un montant total de SCSP de 27,13 M€ perçu en 2022. Les 30 062 € supplémentaires seront pris en compte dans un budget rectificatif 2023 par l’opérateur.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Police nationale Programme n° 176 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p096-t141 pages=96 -->
 - **Titre** : TRÉSORERIE
@@ -3809,7 +3723,6 @@ Le niveau élevé de la trésorerie est la conséquence du décalage sur 2023 de
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Opérateurs Police nationale Programme n° 176 97 -->
 
 <!-- tableau id=p097-t351 pages=97 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3853,7 +3766,6 @@ Le solde budgétaire est déficitaire de 1,18 M€ et induit une variation nég
 L’ENSP n’a pas pu présenter un second budget rectificatif en fin d’année en raison du renouvellement d’une partie des membres du CA. Cela a conduit à une exécution budgétaire moins satisfaisante que prévue.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Police nationale Programme n° 176 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3881,7 +3793,6 @@ Malgré une politique volontariste et la mise en place d’un nouvel outil de pi
 # PROGRAMME 152 : Gendarmerie nationale
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3906,7 +3817,6 @@ Pour ce faire, la gendarmerie a bénéficié d’une augmentation de ses effecti
 La densification de la présence sur le terrain passe également par une adaptation aux spécificités territoriales. Plusieurs expérimentations ont été lancées ces dernières années montrant des résultats concluants. Le dispositif de gestion des événements (DGE) a notamment permis de concentrer, à moyens constants, davantage d’effectifs sur des missions de présence sur la voie publique, en mutualisant entre plusieurs unités les équipes dédiées quotidiennement aux interventions, et en programmant leur service à l’aide d’un algorithme ciblant les créneaux espace-temps les plus sensibles. Par ailleurs, le dispositif d’appui interdépartemental (DAI) s’est étendu et a permis d’améliorer la réactivité des militaires en s’affranchissant des limites départementales tout en assurant la continuité du service public dans des enclaves ou des territoires isolés. Actuellement, ce dispositif bénéficie à presque 8 000 militaires au sein de 701 unités.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Gendarmerie nationale Programme n° 152 101 -->
 
 Afin d’améliorer son offre de service, la gendarmerie continue d’innover, notamment en matière de sécurité des transports publics. Après avoir déployé des patrouilles de réservistes à bord des trains régionaux, elle expérimente depuis octobre 2022 un nouveau concept de PSIG « contrôle des mobilités » agissant dans les transports ferroviaires au niveau interdépartemental. Les premiers résultats obtenus attestent de la pertinence du dispositif.
 
@@ -3927,7 +3837,6 @@ Sur le haut du spectre, suite au déclenchement de la guerre en Ukraine, la gend
 Tout au long de l’année, la gendarmerie a été engagée dans des missions de maintien de l’ordre avec des opérations d’ampleur face à des manifestants souvent violents. À titre d’exemple, en octobre 2022, alors que 1  500 gendarmes mobiles sont engagés dans les Deux-Sèvres dans le cadre des manifestations interdites contre les bassines de rétention d’eau, soixante-et-un militaires ont été blessés à l’occasion de heurts avec des groupes d’opposants radicaux particulièrement organisés. La gendarmerie mobile a également été sollicitée dans les Antilles où elle est intervenue pendant plusieurs mois dès la fin 2021. Son action s’est poursuivie sans discontinuer, dans les outre-mer et en métropole dans un contexte de forte activité migratoire (105 000 étrangers en situation irrégulière pris en compte en 2022, triplant ainsi le nombre d’heures consacrées à cette mission depuis 2019). Parallèlement, elle a participé à la sécurisation du procès des attentats du 13 novembre à Paris tout au long du premier semestre.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 Bilan stratégique PLR 2022 -->
 
 Par ailleurs, dans un contexte de fin des restrictions liées à la crise sanitaire, la gendarmerie a enregistré en 2022 une hausse de la délinquance sur sa zone de compétence. Les constatations en matière d’atteintes volontaires à l’intégrité physique (AVIP) sont en augmentation (+12 %), avec une proportion élevée de faits commis dans la sphère familiale. Le nombre de faits d’atteintes aux biens (AAB) connaît également une hausse par rapport à 2021 (+15 %). L’augmentation des infractions relatives aux atteintes aux personnes s’explique principalement par la reprise d’une activité post-covid (cessation de restrictions de circulations, réouverture des écoles, etc.). Par ailleurs, la hausse des violences intrafamiliales, sujet d’attention majeur pour la gendarmerie, peut en partie s’expliquer par la libération de la parole des victimes grâce aux différentes campagnes de sensibilisation et aux dispositifs spécifiques mis en place pour mieux prendre en compte les victimes. S’agissant de l’évolution de la délinquance, le nombre de faits constatés en 2022 demeure en deçà des faits enregistrés en 2019, année qui précède la crise COVID, plus représentative de l’activité normale en zone de responsabilité de la gendarmerie. Pour faire face à ces phénomènes délictueux, la gendarmerie se mobilise en augmentant sa présence de voie publique. Le nombre d’heures de patrouilles a ainsi cru de 3,9 % entre 2021 et 2022. L’activité dans les transports en commun est en augmentation de 6,5  % par rapport à 2021.
 
@@ -3942,7 +3851,6 @@ S’agissant de la sécurité du quotidien, la gendarmerie s’appuie sur la dis
 Conditionnant ce maillage, l’entretien du parc immobilier a été une des priorités du Beauvau de la sécurité. Ainsi, 150,8 M€ ont bénéficié à des investissements immobiliers essentiels, parmi lesquels la sécurisation des casernes, enjeu majeur dans un contexte de risque terroriste élevé et de contestation radicale avec des moyens violents. Cette enveloppe a également permis de financer l’entretien courant et de lancer la réfection du parc domanial, notamment sur les grands projets de Balma, Satory et l’EOGN.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Gendarmerie nationale Programme n° 152 103 -->
 
 Cette valorisation des infrastructures est un levier du renforcement de la présence de voie publique et du lien avec la population. Elle s’accompagne de la fourniture de moyens qui viendront compléter ou remplacer la dotation des unités pour mieux fonctionner avec des outils renouvelés. Le parc automobile bénéficie ainsi d’un renouvellement conséquent par l’attribution de crédits à hauteur de 126,8 M€. Par ailleurs, la gendarmerie s’est dotée de 15 000 caméras-piétons supplémentaires en 2022, destinées à équiper 4 000 unités en métropole et outre-mer.
 
@@ -3957,7 +3865,6 @@ Face aux enjeux majeurs de la lutte contre les violences intrafamiliales et les 
 Les axes majeurs de l’année 2022 se prolongent au travers des ambitions portées par la loi d’orientation et de programmation du ministère de l’Intérieur. La densification du maillage territorial, la hausse des effectifs, le durcissement de la formation, les investissements dans le numérique et dans l’immobilier, la valorisation des compétences du gendarme, doivent permettre à la gendarmerie de s’adapter en permanence aux nouvelles formes de délinquance et aux besoins de nos concitoyens.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 Bilan stratégique PLR 2022 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4000,7 +3907,6 @@ Les axes majeurs de l’année 2022 se prolongent au travers des ambitions port�
 ##### INDICATEUR 5.2 : Efficacité de la brigade numérique
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 105 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4043,7 +3949,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -4092,7 +3997,6 @@ Les violences dites « non-crapuleuses » et sexuelles connaissent une hausse
 En effet, la lutte contre les VIF et celle contre les violences faites aux femmes, priorité gouvernementale, se traduisent par de nombreuses mesures visant à inciter à une dénonciation plus systématique des faits, pour :
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 107 -->
 
 - faire évoluer les comportements dans la société ;
 
@@ -4141,7 +4045,6 @@ National (métropole, outre-mer, gendarmeries spécialisées).
 Mode de calcul
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2022 -->
 
 Sous-indicateur 2.11 = nombre annuel de faits élucidés pour les index de l’état 4001 relatifs aux vols avec violences (index 15 à 26) rapporté au nombre annuel de faits constatés pour les mêmes index.
 
@@ -4210,7 +4113,6 @@ National (métropole, outre-mer, gendarmeries spécialisées).
 Mode de calcul
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 109 -->
 
 Sous-indicateur 2.31 = nombre annuel de crimes et délits constatés pour lesquels au moins un transport a été réalisé aux fins d’investigations de police technique et scientifique (PTS) rapporté au nombre annuel de crimes et délits constatés.
 
@@ -4275,7 +4177,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -4326,7 +4227,6 @@ Le nombre de personnes mises en cause pour trafic ou revente de produits stupéf
 Il est à noter que cet indicateur ne reflète qu’une partie de l’action de la gendarmerie dans la lutte contre les infractions liées aux stupéfiants. En effet, ce chiffre ne prend pas en compte l’index 57 (usage des stupéfiants) pour lequel les infractions comptabilisées sont en forte augmentation (+10 % en 2022) grâce notamment à la mise en œuvre de l’amende forfaitaire délictuelle (AFD). Le recours à cette procédure simplifiée s’élève à +46  %. En effet, cette procédure a eu pour effet de réduire de 16 % les infractions comptabilisées en usage-revente de stupéfiants puisqu’en application des politiques pénales locales et selon les quantités trouvées, certains faits sont qualifiés désormais en « usage de stupéfiants ».
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 111 -->
 
 Concernant les trafics démantelés, la gendarmerie enregistre une hausse de +8.4 % en 2022 agrémentée d’une captation record des avoirs criminels par la GN de 379 millions d’€ (contre 321 millions d’€ en 2021) sur les dossiers en lien avec les infractions à la législation des stupéfiants.
 
@@ -4359,7 +4259,6 @@ En 2022, l’activité des unités de gendarmerie a conduit à la saisie de 30 
 - la saisie d’autres biens meubles qui représentent 26 % des saisies en nombre.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2022 -->
 
 La valeur totale des avoirs criminels appréhendés dans le cadre des infractions ECOFI en 2022 atteint 240 M€ soit plus de 63 % du total de l’année et a progressé de 12 % par rapport à 2021. Les saisies dans le cadre de la lutte contre le trafic de produits stupéfiants sont restées stables en valeur et représentent 10 % du total.
 
@@ -4390,7 +4289,6 @@ En 2022, le nombre d’heures de patrouille de voie publique s’élève à 46 
 Cette hausse s’inscrit pleinement dans les priorités gouvernementales. En effet, la gendarmerie s’est engagée dans une démarche proactive de réorganisation et de développement de projets innovants permettant d’augmenter au quotidien son empreinte au sol dans les territoires relevant de sa compétence.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 113 -->
 
 Ainsi, le dispositif de gestion des évènements (DGE), la mise en œuvre des quartiers de reconquête républicaine et le mode d’action d’opérations de contrôle de flux permettent de gagner en efficience dans l’occupation renforcée de la voie publique par une prévention ciblée et une réponse adaptée localement aux phénomènes de délinquance constatés. Cette présence renforcée permet un contact régulier avec les commerçants, les élus et la population s’inscrivant dans la police de sécurité du quotidien mise en œuvre par l’institution.
 
@@ -4438,7 +4336,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4485,7 +4382,6 @@ Périmètre
 La métropole et les 5 départements d’outre-mer (Guadeloupe, Guyane, Martinique, Mayotte, Réunion).En concordance avec le périmètre de l’ONISR, les collectivités ultramarines (Polynésie, Nouvelle Calédonie, St Martin, St Barthélémy, Wallis et Futuna, St Pierre et Miquelon.) sont exclues du calcul.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 115 -->
 
 Mode de calcul
 
@@ -4548,7 +4444,6 @@ Sources des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4581,7 +4476,6 @@ En 2022, la gendarmerie a réalisé 673 226 dépistages (559 382 dépistages e
 Celle-ci s’est traduite par une augmentation des infractions relevées de 9,1 % par rapport à 2021 (99 988 infractions relevées en 2022 contre 93 525 infractions relevées en 2021).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 117 -->
 
 #### OBJECTIF 5 – Renforcer la transparence du service public de sécurité intérieure
 
@@ -4644,7 +4538,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4671,7 +4564,6 @@ La note moyenne attribuée par les usagers de la brigade numérique pour le trai
 Quant au délai de prise en charge des demandes par la brigade numérique, il a largement diminué passant de 2 minutes en 2021 à 30 secondes en 2022. Les signalements des violences sexuelles et sexistes sont par ailleurs traités en priorité dans un délai moyen inférieur à 30 secondes.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 119 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4720,7 +4612,6 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p120-t449 pages=120-121 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -4765,7 +4656,6 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 121 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4809,7 +4699,6 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p122-t646 pages=122-123 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -4851,7 +4740,6 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 123 -->
 
 <!-- tableau id=p123-t643 pages=123-124 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4888,7 +4776,6 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p124-t487 pages=124 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4901,7 +4788,6 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 125 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4944,7 +4830,6 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p126-t136 pages=126 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -4998,7 +4883,6 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 127 -->
 
 <!-- tableau id=p127-t136 pages=127 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -5029,7 +4913,6 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5059,7 +4942,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 129 -->
 
 ## Justification au premier euro
 
@@ -5112,7 +4994,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Total des autorisations de fongibilité asymétrique délivrées au programme : 24 695 135 €.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 Le programme 152 a bénéficié d’ouverture de crédits hors titre 2 à hauteur de 1 647 015 731 € en CP s’expliquant comme suit :
 
@@ -5161,7 +5042,6 @@ Le P152 n’a pas vu sa maquette modifiée en 2022.
 Par décret n° 2022-935 du 27 juin 2022 portant virement de crédits :
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 131 -->
 
 - 1 031 908 € ont été transférés du programme 152 vers le programme 216 « Conduite et pilotage des politiques de l’intérieur » au titre du financement de huit personnels au profit de la Direction des Affaires Européennes et Internationales (DAEI) ;
 
@@ -5204,7 +5084,6 @@ Par décret n° 2022-936 du 27 juin 2022 portant transfert de crédits depuis l
 Par décret n° 2022-1464 du 24 novembre 2022 portant transfert de crédits depuis le programme 129 « Coordination du travail gouvernemental » et destinés au financement de matériels NRBC d’un montant de 278 012 € ;
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 Par décret n° 2022-1512 du 2 décembre 2022 portant transfert de crédits depuis le programme 212 « Soutien de la politique de défense » et destinés au financement du remboursement d’un versement excédentaire de l’indemnité compensatrice due à la SNCF d’un montant de 7 224 800 € ;
 
@@ -5257,7 +5136,6 @@ Pour le hors titre 2, 63,3 M€ (en AE) ont été rattachés au P152. Toutefois
 - 0,4 M€ au titre de la rémunération des prestations fournies par la GN outre-mer et à l’étranger.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 133 -->
 
 <!-- tableau id=p133-t136 pages=133 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -5306,7 +5184,6 @@ Dans le cadre du schéma de fin de gestion 2022, la réserve de précaution a fa
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p134-t275 pages=134 -->
 - **Unité** : (en ETPT)
@@ -5348,7 +5225,6 @@ La colonne « transferts de gestion 2022 » (4) correspond au transfert d’un
 La colonne « corrections techniques » (8) prend en compte :
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 135 -->
 
 - des transferts d’ ETPT par décret n° 2022-935 du 27 juin 2022 portant virement de crédits :
 
@@ -5397,7 +5273,6 @@ Le tableau de l’évolution des emplois retrace l’ensemble des flux d’entr�
 L’évolution des emplois présents entre le 31 décembre 2021 et le 31 décembre 2022 pour le programme « Gendarmerie nationale » est de + 154 ETP, hors mesures de transfert et de périmètre et hors corrections techniques :
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 - +185 ETP au titre du schéma d’emplois présenté dans le PAP 2022 ;
 
@@ -5434,7 +5309,6 @@ Les départs plus importants des sous-officiers, des volontaires et des personne
 Il est à préciser que le réalisé compte 136 ETP de flux internes liés au recrutement des officiers « semi-direct » et « issus du rang » par voie de concours interne (depuis la sous-catégorie « sous-officiers »).
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 137 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5490,7 +5364,6 @@ Dans la ligne « Autres » relative à la réalisation 2022 exprimée en ETPT
 - du commandement de la gendarmerie dans le cyberespace : 145 ETPT.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p138-t136 pages=138 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -5547,7 +5420,6 @@ Les principales filières d’emplois des apprentis sont :
 - Rh-Management : 15 % (64 apprentis)
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 139 -->
 
 - Autres : 12 % (51 apprentis) : droit, sécurité-défense (stratégie, relations internationales, géopolitique…), criminologie, budget...
 
@@ -5626,7 +5498,6 @@ Dans la rubrique « Cotisations et contributions sociales », les taux appliqu
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 Le montant affiché dans la ligne « Impact des mesures de transferts et de périmètre » (-0,81 M€) correspond aux transferts budgétaires 2022.
 
@@ -5651,7 +5522,6 @@ Le décret n° 2022-994 du 7 juillet 2022 portant majoration de la rémunérati
 Le coût des mesures bas salaires s’élève à 18,57 M€ pour 2022 pour un nombre de bénéficiaires estimé à 21 307 personnels (militaires et civils).
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 141 -->
 
 Elles résultent :
 
@@ -5712,7 +5582,6 @@ S’agissant des dépenses sous enveloppe :
 - la dépense au titre de la réserve opérationnelle est de 78,09 M€ ;
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 - la dépense au titre de la PRE est de 16,60 M€ ;
 
@@ -5794,7 +5663,6 @@ Par ailleurs, les personnels civils entrent et sortent du programme au fil de le
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 35,26 M€ ont été dépensés pour les mesures catégorielles statutaires, indiciaires et indemnitaires, contre  32,64 M€ prévus dans le PAP pour 2022.
 
@@ -5822,7 +5690,6 @@ L’écart de 2,62 M€ entre la prévision inscrite dans le PAP pour 2022 et l
 Ces crédits correspondent au montant annuel versé au titre de la convention pluriannuelle d’objectifs et de moyens conclue entre la Gendarmerie nationale et la Fondation Maison de la Gendarmerie en novembre 2020 pour 3 ans (2020-2022). Cette convention s’inscrit dans le cadre de la politique sociale mise en œuvre par le ministère des Armées. Elle permet de contribuer à l’action sociale de la fondation. Les crédits sont notamment employés pour les stages de reconstruction des blessés par le sport et pour le financement de prestations sociales diverses telles que l’aide à l’hébergement et l’aide financière.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 145 -->
 
 ### Dépenses pluriannuelles
 
@@ -5881,7 +5748,6 @@ Ainsi, tant la durée (extension de 2020 à 2024) que le périmètre (notamment 
 Le coût du projet initial était de 62,4 M€. Le coût complémentaire du projet allié à celui du projet STORM est de 141,6 M€. Au total, le coût réactualisé est de 229,1 M€ (dont 204 M€ de hors-titre 2).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 N.B. Le traitement comptable d’arrondi pour le PAP pour 2021 peut entraîner a posteriori des modifications de données des RAP et des PAP.
 
@@ -5917,7 +5783,6 @@ Partenaire : SA HLM ERILIA.
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 147 -->
 
 ##### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
@@ -5963,7 +5828,6 @@ Partenaire : SAS Claude Decaen.
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p148-t126 pages=148 lignes=AE|CP -->
 |  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
@@ -6008,7 +5872,6 @@ Partenaire : Centor 36 SNC.
 Cette AOT concerne une caserne comprenant notamment le groupe de commandement de la compagnie de gendarmerie et de ses unités subordonnées (brigade territoriale, brigade de recherches, brigade motorisée, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires), la construction de logements (67 logements et 24 hébergements pour les gendarmes adjoints volontaires), des zones de bureaux et de locaux techniques (garage, magasins de stockage, station de carburants, station de lavage, stationnement, soute à munitions, chenil).
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 149 -->
 
 Date de signature des documents contractuels : 24 mars 2010.
 
@@ -6050,7 +5913,6 @@ Partenaire : Sathonay Camp Services SAS.
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p150-t126 pages=150 lignes=AE|CP -->
 |  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
@@ -6064,7 +5926,6 @@ Modification du contrat : le contrat n’a pas été modifié depuis sa signatu
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 151 -->
 
 <!-- tableau id=p151-t164 pages=151 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6100,7 +5961,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le montant du reste à payer du P152 s’élève à 3 012,7 M€, il est constitué comme suit :
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 - 81 % de ces crédits concernent le périmètre du titre 3 pour un montant de 2 438,7 M€, en forte augmentation du fait du passage progressif en AE pluriannuelles des baux locatifs, des marchés d’énergie et de certains marchés notamment aéronautique ;
 
@@ -6125,7 +5985,6 @@ Par unité de budgétisation, la répartition est la suivante :
 Entre fin 2021 et fin 2022, le reste à payer du programme 152 évolue de 564 M€.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 153 -->
 
 ### Justification par action
 
@@ -6165,7 +6024,6 @@ Entre fin 2021 et fin 2022, le reste à payer du programme 152 évolue de 564 M
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p154-t161 pages=154 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Sécurité routière
@@ -6202,7 +6060,6 @@ Entre fin 2021 et fin 2022, le reste à payer du programme 152 évolue de 564 M
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 155 -->
 
 <!-- tableau id=p155-t161 pages=155 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Missions de police judiciaire et concours à la justice
@@ -6239,7 +6096,6 @@ Entre fin 2021 et fin 2022, le reste à payer du programme 152 évolue de 564 M
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p156-t161 pages=156 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Commandement, ressources humaines et logistique
@@ -6311,7 +6167,6 @@ L’intégralité des crédits transférés sur le programme 152 par le décret 
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 157 -->
 
 #### SOUS-ACTION
 
@@ -6330,7 +6185,6 @@ Au-delà des dépenses inéluctables (loyers, énergie, droits individuels), les
 Le fonctionnement courant est directement lié à l’activité quotidienne et à la gestion des unités de gendarmerie.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 ###### Dépenses de fonctionnement courant (61,8 M€ en AE et 49,4 M€ en CP)
 
@@ -6377,7 +6231,6 @@ Ce poste concerne les frais directement liés à l’enquête et non rattachés 
 Le fonctionnement des moyens mobiles est lié à l’emploi des véhicules du parc de la gendarmerie. Il en dimensionne sa mobilité.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 159 -->
 
 ###### Entretien et réparation de véhicules (34,5 M€ en AE et 33,9 M€ en CP)
 
@@ -6434,7 +6287,6 @@ Cette dépense concerne :
 - Habillement : les dépenses d’habillement consacrées aux dotations individuelles des gendarmes et aux commandes institutionnelles (paquetages écoles, effets spécialistes, réservistes et marché VETIGEND).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 Elle s’élève en 2022 à 97,6 M€ en AE et 56,1 M€ en CP soit un écart avec le PAP de -46 M€ en AE et 1,5 M€ en CP. La sous-consommation en AE s’explique par un report en 2024 du renouvellement du marché externalisé d’habillement.
 
@@ -6497,7 +6349,6 @@ Le logement du personnel en caserne conditionne le fonctionnement du service de 
 - casernes ou annexes de casernement louées à des collectivités territoriales sur la base du décret n° 93-130 du 28 janvier 1993 ou à des organismes HLM sur le fondement du décret n° 2016-1884 du 26 décembre 2016 dont le loyer est invariable durant neuf ans ;
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 161 -->
 
 - casernes ou annexes de casernements sur les baux « loi de 1948 » dont le taux évolue chaque année par décret ;
 
@@ -6544,7 +6395,6 @@ D’un montant de 3 M€ en AE et en CP, les dépenses de carburéacteur sont c
 La dépense consacrée aux moyens mobiles en 2022 s’élève à 141,6 M€ en AE et 126,8 M€ en CP soit un écart au regard du PAP de +9,7 M€ en AE et de -24,7 M€ en CP. La surconsommation en AE a été financée par la mise à disposition de la réserve de précaution avec des commandes opérées en avance de phase pour 2023. La gendarmerie nationale a commandé 2 900 véhicules en 2022.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 Cette dépense couvre également le financement du plan de renouvellement des VMO et des VCT de la GM initié dans le cadre du plan de renouvellement souhaité par le ministère de l’intérieur.
 
@@ -6591,7 +6441,6 @@ L’autorisation juridique correspond au montant de subvention attribué à la c
 Les modalités de paiement peuvent prendre deux formes. La première est un paiement en deux fractions (les deux tiers sont réglés à la mise hors d’eau des bâtiments et le tiers restant à la livraison). La seconde est un paiement global à la livraison.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 163 -->
 
 ##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS (176,2 M€ en AE et CP dont 112,9 M€ de titre 2 et 63,3 M€ de hors titre 2)
 
@@ -6643,10 +6492,8 @@ Concernant les crédits hors titre 2, 63,3 M€ (en AE) ont été rattachés au
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2022 -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Gendarmerie nationale Programme n° 152 165 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6668,7 +6515,6 @@ Concernant les crédits hors titre 2, 63,3 M€ (en AE) ont été rattachés au
 # PROGRAMME 207 : Sécurité et éducation routières
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et éducation routières Programme n° 207 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6711,7 +6557,6 @@ Cette politique volontariste a permis que les années 2018 et 2019 retrouvent un
 ##### Au niveau local, l’année 2022 a été marquée par le retour des actions de prévention sur le terrain après deux années plus difficiles compte tenu des contraintes sanitaires liées à la pandémie. Les coordinations de sécurité routière ont pu
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Sécurité et éducation routières Programme n° 207 169 -->
 
 prévoir, déployer de nombreuses actions auprès de publics variés et intervenir à nouveau dans les écoles et les centres de formation ainsi qu’auprès des entreprises.
 
@@ -6740,7 +6585,6 @@ La délégation à la sécurité routière a maintenu sa communication grand pub
 Par ailleurs, les 50 ans de la sécurité routière en tant que politique publique ont été célébrés en juillet 2022. A cette occasion, ont été créées une grande exposition itinérante « En route pour la vie », un ouvrage historique et un podcast.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et éducation routières Programme n° 207 Bilan stratégique PLR 2022 -->
 
 Depuis fin 2019, la sécurité routière adopte une nouvelle signature de communication qui se manifeste dans chaque campagne et se veut bienveillante et fraternelle : « vivre, ensemble ».
 
@@ -6755,7 +6599,6 @@ Depuis fin 2019, la sécurité routière adopte une nouvelle signature de commun
 ##### INDICATEUR 2.1 : Délai d'attente médian aux examens et coût unitaire d'obtention du permis de conduire
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Sécurité et éducation routières Programme n° 207 171 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6793,7 +6636,6 @@ Le fichier national des accidents corporels de la circulation routière, dit fic
 Les données fournies pour 2022 sont des estimations, considérées comme des résultats quasi-définitifs et labellisées, mais ces estimations ne peuvent être réalisées que pour certains indicateurs : les informations relatives au permis de conduire ne sont pas encore suffisamment consolidées pour permettre d’estimer le nombre de tués parmi les jeunes conducteurs (moins de 2 ans de permis) ou le nombre de conducteurs sans permis impliqués dans les accidents. Les données 2022 ne seront connues et publiées par l’ONISR qu’à partir de fin mai 2023, et les valeurs définitives seront intégrées dans le projet annuel de performances pour 2024.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et éducation routières Programme n° 207 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -6830,7 +6672,6 @@ D’après les résultats provisoires, 170 personnes sont décédées sur les ro
 La mortalité en deux-roues motorisés (cyclomoteur et motocyclette) est supérieure à celle de 2019 et représente 41  % des tués en 2022 (69 personnes tuées contre 50 tués). Si la mortalité piétonne recule fortement par rapport à 2019 (-26 %), elle stagne sur la décennie.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Sécurité et éducation routières Programme n° 207 173 -->
 
 #### OBJECTIF
 
@@ -6874,7 +6715,6 @@ Le dénominateur (nombre de permis) correspond au nombre de permis de catégorie
 La réduction des délais de passage à l’examen pratique du permis de conduire constitue un des objectifs majeurs de la réforme du permis de conduire engagée en 2014. La valeur de l’indicateur du délai moyen a baissé de 30 jours entre 2013 et 2017, passant de 93 jours à 63 jours sous l’effet conjugué de plusieurs mesures : mise en place depuis l’été 2014 d’une augmentation de 12 à 13 passages d’examens pratiques B par jour pour un inspecteur et par le recentrage de l’activité des inspecteurs du permis de conduire sur l’examen pratique du permis de conduire B. Le transfert de l’épreuve théorique générale aux organismes agréés le 13 juin 2016 a par ailleurs conforté cette tendance.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et éducation routières Programme n° 207 Objectifs et indicateurs de performance PLR 2022 -->
 
 Depuis 2018, une évolution réglementaire est intervenue modifiant le calcul du délai d’attente puisque désormais un candidat ayant échoué à l’examen pratique peut se représenter à l’épreuve après 2 jours et non plus 7 comme précédemment. Ainsi à partir de 2018, les valeurs communiquées sont calculées en prenant en compte cette nouvelle réglementation.
 
@@ -6903,7 +6743,6 @@ Ces mesures ont permis d’augmenter le nombre de permis délivrés qui atteint 
 Par ailleurs, le montant des dépenses prises en compte pour 2022 est légèrement en hausse par rapport à 2021, notamment en raison du remboursement des salaires des examinateurs de la catégorie B mis à disposition par La Poste et des coûts de formation afférents.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Sécurité et éducation routières Programme n° 207 175 -->
 
 ## Présentation des crédits
 
@@ -6946,7 +6785,6 @@ Par ailleurs, le montant des dépenses prises en compte pour 2022 est légèreme
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et éducation routières Programme n° 207 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7004,7 +6842,6 @@ Par ailleurs, le montant des dépenses prises en compte pour 2022 est légèreme
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Sécurité et éducation routières Programme n° 207 177 -->
 
 <!-- tableau id=p177-t342 pages=177 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -7039,7 +6876,6 @@ Par ailleurs, le montant des dépenses prises en compte pour 2022 est légèreme
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité et éducation routières Programme n° 207 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p178-t136 pages=178 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -7089,7 +6925,6 @@ Par ailleurs, le montant des dépenses prises en compte pour 2022 est légèreme
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Sécurité et éducation routières Programme n° 207 179 -->
 
 <!-- tableau id=p179-t136 pages=179 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -7100,7 +6935,6 @@ Par ailleurs, le montant des dépenses prises en compte pour 2022 est légèreme
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -7146,7 +6980,6 @@ Lors de l’examen du projet de loi de finances 2022 par le Parlement, le progra
 Le montant des crédits hors titre 2 votés en loi de finances initiale a ainsi atteint la somme de 51  026 161 € en AE et de 50 131 161 € en CP.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Sécurité et éducation routières Programme n° 207 181 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7193,7 +7026,6 @@ Les crédits de la réserve de précaution initiale se sont élevés à 2,04 M
 Les crédits de la réserve de précaution ont été annulés par le décret n°  2022-1530 du 8 décembre 2022 portant répartition des crédits ouverts et annulés par la loi n° 2021-1549 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p182-t164 pages=182 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7227,7 +7059,6 @@ Les crédits de la réserve de précaution ont été annulés par le décret n°
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Sécurité et éducation routières Programme n° 207 183 -->
 
 Les engagements non couverts par des paiements fin 2022 sont estimés à 8,19 M€. Ils étaient de 7,81 M€ fin 2021.
 
@@ -7250,7 +7081,6 @@ Ces restes à payer se ventilent ainsi :
 Ils seront réglés en 2023.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -7283,7 +7113,6 @@ Après correction de ces éléments, le montant des dépenses relevant en réali
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Sécurité et éducation routières Programme n° 207 185 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -7312,7 +7141,6 @@ Les crédits attribués dans ce cadre permettent de renforcer le pilotage et les
 L’ONISR assure au titre de ses missions statistiques la collecte, la mise en forme, l’interprétation et la diffusion au plan national ou international des données statistiques françaises se rapportant à la sécurité routière. Les indicateurs principaux d’accidentalité routière sont labellisés par l’Autorité de la Statistique Publique. L’ONISR assure par ailleurs pour le compte de la Délégation à la Sécurité Routière (DSR) la programmation et le suivi des études sur l’insécurité routière, et l’évaluation des nouvelles mesures de sécurité prises ou envisagées. Depuis 2017, l’ONISR est composé de deux bureaux, l’un en charge des productions statistiques (STAT) et l’autre du pilotage et de la valorisation des études, recherches et des évaluations (ÉTUD).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2022 -->
 
 Ces crédits permettent de financer les frais de fonctionnement de l’ONISR, autres que ceux pris en charge par d’autres lignes du programme 207. A titre d’exemple, la publication du bilan annuel de l’accidentalité est financée sur ces crédits.
 
@@ -7359,7 +7187,6 @@ Des délégations de crédits aux responsables des BOP régionaux du programme o
 ##### 2. Études de recherche de l’administration centrale : 1 304 177 € en AE et 1 168 812 € en CP
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Sécurité et éducation routières Programme n° 207 187 -->
 
 L’ONISR confie à des partenaires publics, parapublics et privés la conduite d’études permettant d’approfondir et de développer les connaissances sur la sécurité routière sous différents aspects (économique, comportemental, sociologique, juridique, technologique).
 
@@ -7394,7 +7221,6 @@ En 2022, ce fonds a financé le projet dénommé « Éthylowheel ». L’objec
 https ://www.ethylowheel.com/
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p188-t161 pages=188 -->
 - **Titre** : ACTION 02 – Démarches interministérielles et communication
@@ -7428,7 +7254,6 @@ Après correction, le montant des dépenses relevant en réalité de l’action 
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Sécurité et éducation routières Programme n° 207 189 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -7457,7 +7282,6 @@ Enfin, la délégation s’appuie sur une plateforme de gestion de données publ
 - Les dangers de l’alcool en conduisant pour le grand public : grande campagne radio et TV réalisée avec des animateurs des grandes chaînes de télévision et de radio afin d’installer le mot d’ordre « Quand on tient à quelqu’un, on le retient. ».
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2022 -->
 
 - Les dangers de l’alcool en conduisant à l’occasion de la coupe du monde : Avec deux films prenant comme porte-parole Yoann Riou, commentateur sportif.
 
@@ -7502,7 +7326,6 @@ Les autres dépenses liées à la communication nationale correspondent aux opé
 - évaluation globale du rapport des Français avec la sécurité routière par l’intermédiaire de sondages d’opinion ou baromètres ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Sécurité et éducation routières Programme n° 207 191 -->
 
 - édition ;
 
@@ -7539,7 +7362,6 @@ Enfin, l’action de sensibilisation « La Route se partage » lors du Tour de
 La préfecture d’Ille-et-Vilaine, qui coordonne l’opération « La Route se Partage » tout au long des deux Tours de France avec les départements concernés par le passage de la caravane, a bénéficié en 2022 d’une délégation de crédits de 215 000 € en AE et CP, tous titres de dépenses confondus.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2022 -->
 
 La présence des stands de la Sécurité routière aux couleurs de l’opération et les actions de sensibilisation dédiées non seulement aux cyclistes mais aussi à tous les automobilistes ont été unanimement saluées par la presse locale. La mobilisation des préfectures et des bénévoles pour animer les stands au départ ou à l’arrivée de la course ne s’est pas démentie. Comme les années précédentes, à l’occasion des Fan Park et Ateliers du Tour, manifestations dédiées à la sécurité et à la pratique du cyclisme, les coordinations ont animé de nombreuses actions de prévention et de sensibilisation. Ces événements concentrés sur deux ou trois jours ont été l’occasion de multiplier les possibilités de sensibilisation des visiteurs.
 
@@ -7574,7 +7396,6 @@ L’année 2022 a été marquée par le retour des associations sur le terrain p
 Après rationalisation au niveau national des critères d’octroi, des subventions sont versées à des associations ayant une envergure nationale pour soutenir les actions qu’elles mènent en faveur de la lutte contre l’insécurité routière et favoriser l’émergence d’innovations.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Sécurité et éducation routières Programme n° 207 193 -->
 
 Les 20 associations soutenues ont proposé en 2022 des projets très élaborés (développement de sites internets dédiés aux séniors permettant de s’auto-tester, rajeunissement du site internet dédié aux actions locales de prévention pour les élèves de classes de primaire).
 
@@ -7600,7 +7421,6 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptab
 Après correction de ces éléments et hors AENE, le montant des dépenses relevant en réalité de l’action 03 est de 17 876 045 € en AE et de 17 493 676 € en CP.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p194-t152 pages=194 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -7649,7 +7469,6 @@ Ces dépenses couvrent :
 - les frais liés aux formations des délégués au permis de conduire et à la sécurité routière (DPCSR) et des inspecteurs au permis de conduire et à la sécurité routière (IPCSR) organisées par l’échelon déconcentré et la documentation ;
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Sécurité et éducation routières Programme n° 207 195 -->
 
 - le remboursement des rémunérations des examinateurs de la catégorie B mis à disposition par la société La Poste ;
 
@@ -7686,7 +7505,6 @@ Le coût moyen de la formation initiale pour un examinateur B est de 15 179 �
 Sous maîtrise d’ouvrage de la DSR, l’INSERR a organisé des formations destinées aux DPCSR et IPCSR déjà en poste.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2022 -->
 
 Les principales formations dispensées en 2022 concernent les permis poids-lourds (aptitude à faire passer les épreuves des divers permis poids-lourds et perfectionnement du groupe lourd), le perfectionnement de la conduite moto, l’audit de suivi du label qualité des formations au sein des écoles de conduite, l’approfondissement et l’évaluation du permis B ainsi que le renouvellement des qualifications des IPCSR pour la réalisation des examens du permis de conduire et la gestion des conflits.
 
@@ -7725,7 +7543,6 @@ L’exécution des crédits est conforme à la prévision en ce qui concerne les
 Après correction, les dépenses d’intervention considérées comme relevant, en 2021, de l’action 03 atteignent le montant de 1 485 539 € en AE et 1 485 569 € en CP.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Sécurité et éducation routières Programme n° 207 197 -->
 
 ##### 1. Construction CEPC – Voirie et réseaux divers : 54 678 € en AE et en CP.
 
@@ -7748,7 +7565,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 Les centres concernés par les dépenses présentées ci-dessus figurent dans le tableau ci-après :
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Sécurité et éducation routières Programme n° 207 199 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7788,7 +7604,6 @@ Le programme 207 ne verse aucune subvention pour charge de service public. Il s�
 # PROGRAMME 161 : Sécurité civile
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Sécurité civile Programme n° 161 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7819,7 +7634,6 @@ Au-delà de l’activité récurrente liée à la lutte contre les feux de forê
 À ce titre, elle assure l’animation de la cellule interministérielle de crise (CIC), lorsqu’elle est activée par la Première ministre au sein du centre de crise Beauvau, pour la gestion des crises majeures.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 161 Sécurité civile 203 -->
 
 En 2022, la CIC a été activée pour la gestion de plusieurs événements comme la crise en Ukraine, le COVID, la sécheresse, un événement climatique en Corse, la pénurie de carburants, la canicule et le délestage électrique et gazier.
 
@@ -7848,7 +7662,6 @@ Dans ce domaine, peuvent être également cités :
 - La poursuite du développement du système d’alerte et d’information des populations (SAIP) avec la fin du déploiement de la première vague des sirènes d’alerte au titre de laquelle 2156 sirènes ont été installées et raccordées (dont 28 en 2022) sur le territoire métropolitain, et le démarrage de la seconde vague qui vise à l’installation d’environ 400 sirènes supplémentaires pour la période 2022 – 2026 ;
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Sécurité civile Programme n° 161 Bilan stratégique PLR 2022 -->
 
 - Le déploiement du vecteur d’alerte FR-Alert en France hexagonale, mais aussi à Mayotte et à La Réunion, permettant ainsi de pouvoir diffuser des messages d’alerte via la technologie du cell broadcast. En partenariat avec d’autres directions du ministère de l’Intérieur, d’autres vecteurs d’alerte sont en cours de déploiement (Cell Broadcast pour les autres territoires des outre-mer, diffusion par la technologie du SMS géolocalisé pour l’ensemble du territoire national) ou de développement (vecteur satellitaire Galileo) ;
 
@@ -7877,7 +7690,6 @@ En matière de secours et soins d’urgence aux personnes (SSUAP), dans le prolo
 Dans les domaines relatifs aux statuts et aux conditions d’emplois des sapeurs-pompiers professionnels et volontaires, l’année 2022 a été marquée notamment par :
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 161 Sécurité civile 205 -->
 
 - la mise en œuvre des mesures visant à déléguer aux préfets la gestion des officiers des sapeurs-pompiers professionnels et volontaires à l’exception de ceux relevant du cadre d’emploi de conception et de direction ;
 
@@ -7900,7 +7712,6 @@ Un travail en profondeur a été réalisé en 2022 en vue du renforcement de l�
 La nouvelle capacité du groupement des moyens aériens par l’armement d’un système de surveillance qui consiste en l’installation d’un capteur optronique sur un avion de type Beech 200 a démontré son efficacité lors de plusieurs missions. Ce nouveau moyen permet d’apporter une aide opérationnelle supplémentaire que ce soit dans la lutte contre les feux de forêt ou dans d’autres missions de sécurité du ministère. La décision de modifier un deuxième avion Beech 200 a été prise en 2022 pour une mise en œuvre opérationnelle avant la saison de feux de forêt 2023.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Sécurité civile Programme n° 161 Bilan stratégique PLR 2022 -->
 
 La flotte des hélicoptères a été renforcée avec l’acquisition de deux hélicoptères de type H145 commandés dans le cadre du plan de relance de l’économie au titre du soutien à l’industrie aéronautique. Deux appareils supplémentaires (option affermie fin 2021) ont pu être commandés et ont été réceptionnés fin 2022.
 
@@ -7931,7 +7742,6 @@ L’ESCRIM (Élément de Sécurité Civile Rapide et d’Intervention Médicale)
 En lien avec la stratégie d’action définie, qui met l’accent sur des zones et thématiques spécifiques et vise une approche de complémentarité des expertises, la DGSCGC a programmé en 2022, près de 350 actions qui permettent de valoriser le modèle français de sécurité civile et les entreprises de la filière :
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 161 Sécurité civile 207 -->
 
 - Au niveau européen et international, et en particulier au sein de l’Union européenne alors que le mécanisme de protection civile de l’Union, dont la France est le premier contributeur en termes de modules et d’experts mis à disposition, ainsi qu’auprès des Nations-unies et des autres organisations internationales pertinentes. Lors de la présidence française du Conseil de l’Union européenne, au premier semestre 2022, la DGSCGC a engagé avec ses partenaires une réflexion sur les impacts du changement climatique et les réponses attendues dans un cadre européen de coopération et de solidarité. Cette réflexion s’est notamment appuyé sur la montée en puissance du réseau européen de connaissances (« Knowledge network ») et a ouvert la voie à des travaux amenés à se pérenniser ;
 
@@ -7962,7 +7772,6 @@ En lien avec la stratégie d’action définie, qui met l’accent sur des zones
 ##### INDICATEUR 4.1 : Taux de déploiement du système NEXSIS 18-112 au sein des SIS
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8016,7 +7825,6 @@ La superficie brulée au regard de l’aléa météorologique permet quant à el
 Centrés sur les départements méditerranéens, ces indicateurs montrent leur limite en 2022 avec l’extension géographique du risque. Soumis à une sécheresse chronique depuis le début de l’année, c’est l’ensemble du territoire national qui a été concerné par les feux d’espaces naturels pendant l’été 2022.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 209 -->
 
 Durant la saison feux, la superficie brulée totale s’élève à près de 60  000 ha (presque 6 fois plus que la moyenne annuelle sur la dernière décennie), pour environ 8000 incendies recensés (soit 2,3 fois plus que la moyenne annuelle sur la dernière décennie). Plus de la moitié de ce bilan est réalisé hors départements méditerranéens, notamment dans le sud-ouest (plus de 30 000 ha) et dans l’ouest (8 000 ha).
 
@@ -8055,7 +7863,6 @@ Cet indicateur permet de mesurer la capacité des hélicoptères de la sécurit�
 Le « nombre d’hélicoptères disponibles en base » utilisé au numérateur constate le nombre d’appareils réellement opérationnels et présents sur les bases. En revanche, le « nombre d’hélicoptères en base », utilisé en dénominateur, correspond au plan d’armement annuel théorique en appareils des bases hélicoptères.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -8098,7 +7905,6 @@ Cette situation s’explique, principalement, par la forte activité lors de la 
 La montée en puissance de la flotte de DASH8 s’est poursuivie sur les années 2021 et 2022, avec des appareils livrés en novembre 2021 et juillet 2022. Le sixième et dernier DASH8 MRE du marché rentrera en service en juin 2023, portant ainsi, avec les deux anciens DASH8 MR, cette flotte à huit appareils.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 211 -->
 
 #### OBJECTIF
 
@@ -8168,7 +7974,6 @@ Nombre d’interventions des équipes prépositionnées dans les délais / Nombr
 Second sous-indicateur : Interventions sur objets suspects dans les délais des équipes non prépositionnées
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -8217,7 +8022,6 @@ Présentation du contexte
 NexSIS 18-112 est un système d’information unique et interopérable de traitement des appels du 18 et du 112 et de gestion des opérations de secours. Sa conception, son déploiement et sa maintenance sont assurés par l’agence du numérique de la sécurité civile (ANSC), établissement public créé en 2018, placé sous la tutelle administrative et financière de la direction du numérique du ministère de l’Intérieur et celle fonctionnelle de la direction générale de la sécurité civile et de la gestion des crises.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 213 -->
 
 Ce système d’information met en œuvre les outils et les applications numériques nécessaires au traitement des demandes de secours reçues sur les numéros d’appel d’urgence 18 et 112. Il permet également la gestion opérationnelle des opérations de secours et des interventions assurées par les services d’incendie et de secours et, à terme, par les moyens nationaux de la sécurité civile. Il a également pour vocation de faciliter le suivi des opérations de secours d’envergure et les remontées d’information aux autorités. Par ailleurs, la solution mise en œuvre par l’ANSC permet l’interopérabilité du système d’information des SIS avec ceux des organismes publics et privés concourant aux missions de la sécurité civile, notamment ceux des services de sécurité publique et de santé.
 
@@ -8242,7 +8046,6 @@ D’un point de vue budgétaire et financier, l’ANSC a poursuivi ses actions p
 Enfin, dans la continuité de la notification du marché SECOURIR relatif à la construction d’un réseau de collecte et d’acheminement intelligent des communications d’urgence de la sécurité civile (réseau indispensable à la connexion de NexSIS 18-112 avec les appels d’urgence), l’ANSC a entrepris la réalisation de la plateforme de ce réseau pour une livraison en début d’exercice 2023. Le raccordement des SIS à ce réseau leur permettra d’améliorer et de sécuriser le dispositif de collecte des communications d’urgence téléphoniques et multimédia, supervisées, résilientes et dynamiques.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLR 2022 -->
 
 Faits marquants de 2022
 
@@ -8255,7 +8058,6 @@ Le conseil d’administration du 5 juillet 2022 a ainsi adapté le calendrier de
 Enfin, l’année 2022 a conduit à la mise en place d’une nouvelle stratégie de déploiement, renforçant notamment l’esprit de co-construction de la solution avec les SIS, permettant d’identifier les équipes pluridisciplinaires en charge de la mise en service progressive d’un service opérationnel. Cette approche s’appuie notamment sur des «  mises à l’épreuve du réel » permettant de confronter le produit aux attentes des utilisateurs finaux dans les conditions de leur activité opérationnelle quotidienne.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 215 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -8302,7 +8104,6 @@ Enfin, l’année 2022 a conduit à la mise en place d’une nouvelle stratégie
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8371,7 +8172,6 @@ Enfin, l’année 2022 a conduit à la mise en place d’une nouvelle stratégie
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 217 -->
 
 <!-- tableau id=p217-t495 pages=217 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -8384,7 +8184,6 @@ Enfin, l’année 2022 a conduit à la mise en place d’une nouvelle stratégie
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8425,7 +8224,6 @@ Enfin, l’année 2022 a conduit à la mise en place d’une nouvelle stratégie
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 219 -->
 
 <!-- tableau id=p219-t150 pages=219 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -8474,7 +8272,6 @@ Enfin, l’année 2022 a conduit à la mise en place d’une nouvelle stratégie
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p220-t136 pages=220 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -8516,7 +8313,6 @@ Enfin, l’année 2022 a conduit à la mise en place d’une nouvelle stratégie
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 221 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8554,7 +8350,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -8605,7 +8400,6 @@ Trois transferts ont impacté les crédits Hors-titre 2 :
 - 21 664 € sortant à destination du programme 216 au titre de la contribution au centre national ressources et résilience (toutes les contributions du ministère de l’Intérieur sont rassemblées sur le programme 216).
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 223 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -8652,7 +8446,6 @@ Les crédits disponibles ont été réduits de :
 - 1 500 000 € en AE et en CP par décret de virement au P152 relatif à la base hélicoptère de la Guadeloupe.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 D’autres mouvements de crédits sont venus abonder les crédits disponibles :
 
@@ -8709,7 +8502,6 @@ Les attributions de produits se sont élevées à 239 879 € :
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 225 -->
 
 ##### RÉSERVE DE PRÉCAUTION
 
@@ -8747,7 +8539,6 @@ Une fongibilité asymétrique de 322 393 € a été réalisée au profit des 
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p226-t127 pages=226 -->
 - **Unité** : (en ETPT)
@@ -8793,7 +8584,6 @@ En 2022, les apprentis (39,92 ETPT) n’ont pas été comptabilisés. Une corre
 La LFI ne prévoyait aucune création d’emploi sur le programme. Ce schéma d’emplois a été respecté.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 227 -->
 
 Sont intervenues en 2022 sur le programme 161, 524 sorties pour une prévision de 479 et 524 entrées pour une prévision de 479. L’écart entre la prévision et l’exécution des entrées s’explique par les difficultés de recrutement du programme 161 en 2022. L’écart entre le prévisionnel des sorties et l’exécution se justifie par des démissions ou des mobilités non anticipées de certains agents.
 
@@ -8847,7 +8637,6 @@ L’effectif global du programme s’établit à 2428,88 ETP (hors apprentis) a
 Sont comptabilisés dans la rubrique « Autres » les personnels des services délocalisés de la sécurité civile (unités d’instruction et d’intervention de la sécurité civile, centres de déminage, base d’avions et bases hélicoptères, établissements de soutien opérationnel et logistique).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p228-t136 pages=228 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -8885,7 +8674,6 @@ Le montant du titre 2 correspond aux dépenses totales hors CAS pensions consomm
 La répartition des apprentis est de 50 % dans la filière administrative, 43 % dans la filière technique, et 7 % dans la filière des systèmes d’informations et de communication.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 229 -->
 
 <!-- tableau id=p229-t136 pages=229 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -8951,7 +8739,6 @@ Le montant de l’allocation pour le retour à l’emploi exécuté au titre de 
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 En 2022, les mesures générales ont été exécutées à hauteur de 2 246 681 € :
 
@@ -9008,7 +8795,6 @@ La ligne « dont autres » de la rubrique « Autres variations des dépenses 
 - la prime télétravail 0,02 M€ ;
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 231 -->
 
 - la rupture conventionnelle pour -0,03 M€.
 
@@ -9055,7 +8841,6 @@ Le coût d’entrée des personnels administratifs de catégorie B et C sont sup
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 L’enveloppe catégorielle exécutée en 2022, représente pour les personnels affectés sur le programme au titre des mesures statutaires et indemnitaires, 2 346 494 € en hors CAS pensions. L’enveloppe en LFI était de 889 131 € soit une différence de +1 457 363 €.
 
@@ -9102,7 +8887,6 @@ Trois mesures non prévues en PLF 2022 ont été exécutées :
 Aucune dépense sociale en hors titre 2 n’a été effectuée en 2022 sur le programme 161, les crédits étant supportés par le programme 216 « Conduite et pilotage des politiques de l’Intérieur ».
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 233 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -9115,7 +8899,6 @@ Les indicateurs immobiliers sont regroupés dans le RAP du programme 216 « Con
 Le ratio d’efficience bureautique figure dans le RAP du programme 216 « Conduite et pilotage des politiques de l’Intérieur ».
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p234-t164 pages=234 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -9149,14 +8932,12 @@ Le ratio d’efficience bureautique figure dans le RAP du programme 216 « Cond
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 235 -->
 
 La hausse des restes à payer estimés au 31 décembre 2022 par rapport à fin 2021 s’explique principalement par le renouvellement de deux marchés principaux de maintien en condition opérationnelle : pour les avions de la sécurité civile et pour les moteurs des hélicoptères.
 
 Ces marchés ont été engagés courant 2022 pour une durée de 5 ans, ce qui sous-tend la hausse des engagements non couverts dont l’apurement s’étalera jusqu’en 2027.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ### Justification par action
 
@@ -9199,7 +8980,6 @@ L’action n° 11 « Prévention et gestion de crises » comprend :
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 237 -->
 
 Le décret de transfert du 23 mars 2022 a abondé le programme 161 à hauteur de 4,3  M€ en AE/CP. Sur l’action 11 « Prévention et gestion des crises », 1 M€ en AE et 0,6 M€ en CP ont permis de renforcer le plan d’acquisition de matériels NRBC.
 
@@ -9245,7 +9025,6 @@ Les crédits exécutés au titre de cette activité sont présentés en dépense
 Les AE correspondent à des délégations aux préfectures pour le démontage de sirènes ex-RNA. S’agissant des CP, ils ont été versés à la préfecture des Bouches du Rhône dans le cadre d’un marché passé pour le démantèlement de toutes les sirènes ex-RNA non utilisées dans la ville de Marseille.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### Exercice de gestion de crise (98 047 € en AE et 92 200 € en CP) :
 
@@ -9280,7 +9059,6 @@ L’utilisation de produits retardants, terrestres ou aériens, constitue un des
 En 2022, les moyens nationaux déploient 4 détachements d’intervention retardant terrestre ainsi que 7 avions bombardiers d’eau de type DASH qui utilisent quasi exclusivement du retardant aérien.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 239 -->
 
 Ces moyens ont été particulièrement sollicités à l’occasion des incendies du Var (Bauduen 18 juin), de Gironde (Landiras, La Teste 12 juillet), des Bouches-du-Rhône (Tarascon 14 juillet), d’Ardèche (Lussas 27 juillet) et de Lozère (Saint-Rome 8 août).
 
@@ -9327,7 +9105,6 @@ L’exécution 2022 demeure proche de la programmation LFI.
 La sous-direction de la préparation, de l’anticipation et de la gestion des crises (SDPAGC) assure le suivi de conventions avec des partenaires extérieurs (établissements publics, associations) :
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - pour la mise à disposition des expertises métiers en matière de gestion de crise et de prévention des risques (veille et information de la population et des autorités, formation, participation et accompagnement des acteurs nationaux ou locaux lors de RETEX, sensibilisation, planification) en ce qui concerne les risques littoraux et portuaires, climatiques, sismiques et industriels ;
 
@@ -9358,7 +9135,6 @@ Immédiatement après une catastrophe d’une ampleur considérable, afin de ré
 Ces crédits non pilotables du fait de leur objet, ont été mobilisés pour aider des sinistrés d’évènements qui se sont déroulés au second semestre 2021 : inondations dans l’Oise, le Gard, Le Lot-et-Garonne et les feux de forêt dans le Var.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 241 -->
 
 <!-- tableau id=p241-t161 pages=241 -->
 - **Titre** : ACTION 12 – Préparation et interventions spécialisées des moyens nationaux
@@ -9382,7 +9158,6 @@ L’action 12 est structurée en cinq sous-actions représentatives des différe
 - La sous-action 2 « Préparation et intervention des moyens nationaux terrestres » correspond à l’ensemble du spectre des missions des formations militaires de la sécurité civile (ForMISC). Elle regroupe les crédits nécessaires au maintien en condition opérationnelle des trois unités (Nogent-le-Rotrou, Corté et Brignoles) et de leur état-major, à l’entretien et à l’acquisition des véhicules et matériels (renouvellement annuel du parc) et au maintien d’une capacité de projection de 262 militaires en trois heures et jusqu’à 600 militaires en 72 heures, pour intervenir en métropole, outre-mer et à l’international. Les missions confiées peuvent résulter de catastrophes naturelles, technologies, NRBC, de crises sanitaires, d’un besoin d’assistance aux populations et prendre diverses formes de participation à la gestion de crises, en France ou à l’étranger. Le groupement des moyens nationaux terrestres (GMNT) est confronté à un nombre important de missions dont la complexité et la diversité croissantes nécessitent une accélération du renouvellement et de l’adaptation de ses moyens matériels. En effet, le champ de première intervention des formations militaires de la sécurité civile (FORMISC) s’élargit en raison de l’évolution des crises de sécurité civile, de l’accroissement des phénomènes météorologiques extrêmes et de la récurrence d’événements de grande ampleur tels que les inondations et les feux de végétation. L’année 2022 s’est caractérisée par un nombre élevé de demandes d’assistance par le biais du mécanisme de protection civile de l’Union ainsi que par un très fort engagement opérationnel sur le territoire national, en réponse à des crises de toutes natures : crises humanitaire et migratoire, inondations, tempêtes, feux de forêts, crise sanitaire. À titre d’illustration, les FORMISC ont effectué 194 missions opérationnelles, hors campagne feux de forêts, dont 13 à l’étranger (Madagascar traitement de l’eau potable ; Pologne, Moldavie, Roumanie escortes de convois au profit de l’Ukraine, Grèce, Tchad, Pakistan – 337 sapeurs sauveteurs projetés) et quatre sur le territoire national ultra-marin (La Réunion, Guadeloupe, Nouvelle-Calédonie – 99 sapeurs sauveteurs projetés). Afin de répondre aux sollicitations opérationnelles à l’étranger, le GMNT a renforcé l’intégration de ses moyens au sein du mécanisme de protection civile de l’Union avec la certification par l’OMS de l’hôpital de campagne ESCRIM. En 2022, les FORMISC ont également maintenu un haut niveau de préparation opérationnelle pour l’ensemble des modules d’intervention. A l’international, les trois unités d’instruction et d’intervention de la sécurité civile (UIISC) ont participé à 5 exercices internationaux et conduit 37 actions de formation à l’étranger.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - La sous-action 3 « Préparation et intervention des moyens nationaux aériens – Hélicoptères » regroupe les crédits nécessaires à l’activité de secours à la personne par hélicoptère en milieux difficiles (littoral, montagne…). Les dépenses réalisées permettent d’assurer le soutien, la préparation et la formation des équipages ainsi que la maintenance de premier et deuxième niveaux des appareils. En plus de la maintenance courante et périodique, toutes les 800 heures de vol, ces hélicoptères sont soumis à une visite technique lourde au centre de maintenance du groupement d’hélicoptères de la sécurité civile (GHSC) situé à Nîmes. Avec 33 EC145 suite à la perte d’un hélicoptère par accident en septembre 2021, et des carences dans l’exécution du marché de soutien des EC145, la DGSCGC a été davantage en dificulté en 2022. Elle a alors bénéficié d’une mise à disposition de 2 EC145 par le prestataire logistique (de juillet 2021 à janvier 2022 pour le premier, et de septembre 2021 à mars 2022 pour le second), et a également loué un troisième EC145 d’avril à octobre 2022. En outre, le plan de relance a permis de programmer l’achat de quatre nouveaux hélicoptères H145 plus performants que l’actuel EC145-C2. Les deux premiers appareils ont été livrés en décembre 2021, pour une prise d’alerte opérationnelle en juillet 2022 (les dépenses sont imputées sur le programme 363 de la mission « Plan de relance »). Les 2 suivants ont été livrés en décembre 2022 avec une prise d’alerte opérationnelle fin décembre 2022 et début janvier 2023. La flotte hélicoptères est donc aujourd’hui composée de 37 hélicoptères. L’arrivée des H145 permet au GHSC d’affiner le cahier des charges du remplacement de la flotte hélicoptères. Parallèlement, la DGSCGC a procédé à la location d’hélicoptères lourds dans le cadre de la lutte contre les feux de forêt, appareils très complémentaires à la flotte avion.
 
@@ -9391,7 +9166,6 @@ L’action 12 est structurée en cinq sous-actions représentatives des différe
 - La sous-action 5 « Préparation et Intervention des moyens nationaux de soutien » regroupe les crédits nécessaires à l’activité des établissements de soutien opérationnel et logistique (ESOL) de Méry-sur-Oise et de Marseille : mise en œuvre des flux logistiques de matériels commandés par la DGSCGC à destination des services opérationnels, maintien en condition opérationnelle des véhicules des moyens nationaux et des matériels de la réserve nationale (RN), mise en œuvre des matériels de la RN en intervention. Outil essentiel concourant à une capacité de soutien et d’intervention nationale, les ESOL permettent ainsi, en complément des autres moyens nationaux, d’apporter une réponse adaptée lors du déroulement de crises. Cette sous-action comprend également les dépenses relatives à l’immobilier des moyens nationaux ainsi que les dépenses d’équipement de la réserve nationale et de l’ESCRIM.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 243 -->
 
 <!-- tableau id=p243-t152 pages=243 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -9440,7 +9214,6 @@ La majorité des dépenses de carburant est présentée à l’action 14.
 Il s’agit presque intégralement du remboursement de l’ensemble des sommes dues dans le cadre des « dauphins polynésiens ». Un accord sur le montant de la contribution du ministère de l’intérieur à l’entretien de ces hélicoptères positionnés en Polynésie par le ministère des armées est intervenu en 2021. 2 889 970 € en AE et en CP ont été consacrés pour rembourser les coûts de fonctionnement. Cette dépense couvre la période 2021.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### Dépenses de fonctionnement courant (4 162 € en AE et en CP) : erreur d’imputation, concerne l’action 14.
 
@@ -9479,7 +9252,6 @@ Pour le déminage, ces crédits sont principalement employés pour les frais de 
 Pour le GMNT, ces montants concernent les frais de formations liées aux différents domaines d’intervention des FORMISC (feux de forêt, NRBC, secourisme…).
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 245 -->
 
 ##### Gestion de crise / grands rassemblement (2 795 715 € en AE et 2 743 382 € en CP) :
 
@@ -9526,7 +9298,6 @@ L’exécution du MCO des avions, en lien avec le renouvellement de marché et u
 Cette rubrique regroupe les crédits nécessaires au maintien en condition et à l’utilisation des équipements de transmission opérationnelle en service dans les trois unités (Nogent-le-Rotrou, Corte et Brignoles) et de l’état-major des formations militaires de la sécurité civile (ForMiSC). L’exécution couvre les coûts de maintenance, les frais d’abonnement et d’exploitation pour des usages sur le territoire national et à l’étranger, y compris en zones blanches (moyens satellitaires).
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### MCO des véhicules et matériels majeurs (2 598 154 € en AE et 2 307 098 € en CP) :
 
@@ -9567,7 +9338,6 @@ L’écart entre la dépense constatée et la programmation LFI (66 M€) porte
 S’agissant de l’acquisition des avions multi-rôles MRBET (bombardier d’eau et transport), le retard de livraison du 4 e appareil en janvier 2022 (initialement prévu en novembre 2021) a décalé le paiement du solde de l’appareil sur la gestion 2022. Toutefois, le troisième acompte du 5e avion avait été réalisé en novembre 2021 pour limiter le report de charges sur 2022 et ainsi stabiliser l’exécution à hauteur de 63,5 M€ en CP.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 247 -->
 
 Autres dépenses immobilières de l’occupant (176 548 € en AE et 88 278 € en CP) : dépenses de titre 5 qui se rattachent aux marchés principalement exécutés sur le titre 3 (cf. supra)
 
@@ -9626,7 +9396,6 @@ Pour le GMNT, l’exécution traduit la poursuite du plan d’équipement, de re
 Les investissements réalisés permettent le renouvellement et la modernisation des matériels de la réserve nationale (pompes, barrages,).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p248-t161 pages=248 -->
 - **Titre** : ACTION 13 – Soutien aux acteurs de la sécurité civile
@@ -9672,7 +9441,6 @@ Il finance également le régime d’indemnisation des sapeurs-pompiers volontai
 L’action 13 ne contribue pas au plan de relance.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 249 -->
 
 <!-- tableau id=p249-t152 pages=249 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9722,7 +9490,6 @@ Cette ligne est dédiée à l’organisation des concours de sapeurs-pompiers pr
 Conformément aux règles de la gestion budgétaire et comptable publique des organismes et opérateurs de l’État, une subvention pour charge de service public (SCSP) est allouée chaque année à l’agence du numérique de la sécurité civile (ANSC) au titre de sa fonction de pilotage de la transformation numérique des outils de gestion des appels d’urgences et des opérations des services d’incendie et de secours. L’ANSC a bénéficié d’un versement complémentaire compte-tenu de son niveau de trésorerie en cours de gestion 2022, ce qui explique l’écart à la programmation initiale (5,0 M€).
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 Fonctionnement du centre national civil et militaire de formation et d’entraînement aux évènements de nature NRBC-E (1 735 € en AE et en CP) : erreur d’imputation, concerne l’action 14.
 
@@ -9763,7 +9530,6 @@ La brigade de sapeurs-pompiers de Paris est une unité militaire de l’armée d
 L’État participe, sur le fondement de l’article L.2512-19, aux dépenses de fonctionnement de la BSPP, y compris les dépenses d’entretien, de réparation, de loyer de casernement dans la double limite des dotations inscrites au budget de l’État et des paiements effectués par la préfecture de police au cours de l’exercice considéré. Cette participation, imputée au budget de la DGSCGC, est égale à 25 % des dépenses inscrites au budget spécial de la préfecture de police. Ces dépenses sont constituées à 78 % de dépenses de personnel.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 251 -->
 
 La contribution versée de 97,1 M€ couvre 90 % de la contribution au budget 2022 et le solde de la contribution au budget 2021 (versé à l’appui du compte administratif, le solde de l’annuité 2022 sera versé en 2023).
 
@@ -9800,7 +9566,6 @@ Le montant total des crédits de paiement 2022 se compose donc du versement aux 
 Le montant de la participation de l’État au budget de fonctionnement de l’école nationale supérieure des officiers de sapeurs-pompiers s’inscrit désormais dans le cadre du contrat d’établissement 2022/2026. L’exécution au titre de l’année 2022 respecte la trajectoire LFI et se décompose comme suit :
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - 2 712 984 € au titre de la subvention de fonctionnement ;
 
@@ -9840,7 +9605,6 @@ L’action n° 14 « Soutien à la politique de sécurité civile » comprend
 L’action n° 14 supporte également la veille des événements de sécurité civile et la mobilisation des chaînes opérationnelles appropriées en cas de crise, de par l’activité du centre opérationnel de gestion interministérielle des crises (COGIC), du centre de crise Beauvau et de la cellule interministérielle de crise (CIC) lorsque celle-ci est activée mais également de la cellule interministérielle d’information du public et d’aide aux victimes (cellule Infopublic).
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 253 -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
 
@@ -9885,7 +9649,6 @@ La CIC a été activée à plusieurs reprises en 2022, sur différents formats e
 Cette activité soutenue en 2022 explique la hausse de la dépense par rapport aux prévisions LFI (0,11 M€).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### Autres dépenses immobilières de l’occupant (9 016 € en AE et 3 849 € en CP) - Entretien courant des bâtiments (1 740 € en AE et en CP) :
 
@@ -9938,7 +9701,6 @@ Ces crédits sont utilisés pour les dépenses nécessaires au maintien en condi
 La commande engagée est destinée au renouvellement du parc automobile des services centraux de la DGSCGC.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 255 -->
 
 ##### Dépenses informatiques et télécom mutualisées (10 309 en AE et en CP) :
 
@@ -9953,7 +9715,6 @@ Il s’agit de l’acquisition de matériel informatique.
 Il s’agit de subventions accordées à divers organismes et instances, notamment dans le cadre de la coopération européenne. L’exécution 2022 a été marquée par des subventions à l’Entente pour la forêt méditerranéenne ainsi que des versements pour l’exercice européen de sécurité civile « DOMINO » organisé en mai 2022 durant la PFUE.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -10003,7 +9764,6 @@ L’ANSC est le seul opérateur auquel la DGSCGC verse une subvention pour charg
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 257 -->
 
 La consommation (10,45 ETPT) n’a pas atteint le plafond en raison du départ de deux agents (non remplacés) en cours d’exercice.
 
@@ -10024,7 +9784,6 @@ La consommation (10,45 ETPT) n’a pas atteint le plafond en raison du départ 
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Sécurité civile Programme n° 161 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -10045,7 +9804,6 @@ D’un point de vue budgétaire et financier, l’ANSC a également poursuivi se
 Enfin, dans la continuité de la notification du marché SECOURIR relatif à la construction d’un réseau de collecte et d’acheminement intelligent des communications d’urgence de la sécurité civile (réseau indispensable à la connexion de NexSIS 18-112 avec les appels d’urgence), l’ANSC a entrepris la réalisation de la plateforme de ce réseau pour une livraison en début d’exercice 2023. Le raccordement des SIS à ce réseau leur permettra de grandement améliorer le dispositif de collecte des communications d’urgence téléphoniques et multimédia, supervisées, sécurisées et dynamiques.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 161 Sécurité civile 259 -->
 
 <!-- tableau id=p259-t149 pages=259 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10087,7 +9845,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Sécurité civile Programme n° 161 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p260-t141 pages=260 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10128,7 +9885,6 @@ En fin d’exercice 2022, le montant de la trésorerie de l’établissement est
 Le déficit budgétaire d’un montant de 0,198 M€ est supporté par un prélèvement sur la trésorerie.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 161 Sécurité civile 261 -->
 
 <!-- tableau id=p261-t144 pages=261 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10185,7 +9941,6 @@ Le déficit budgétaire d’un montant de 0,198 M€ est supporté par un prél
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Sécurité civile Programme n° 161 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p262-t141 pages=262 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10247,6 +10002,5 @@ Le tableau des équilibres financiers traduit le financement du déficit budgét
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 161 Sécurité civile 263 -->
 
 En 2022, les 12 ETPT sous-plafond n’ont pas été consommés en totalité (10,45 ETPT) en raison du départ de deux agents (non remplacés) en cours d’exercice. Cette situation explique notamment la baisse des charges de personnel mentionnée supra. Pour l’exercice suivant, l’agence pourvoira aux départs des personnels pour atteindre le seuil des personnels sous-plafond.

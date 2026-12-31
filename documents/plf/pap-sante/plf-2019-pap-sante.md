@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Santé
 
@@ -103,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -124,7 +121,6 @@ La prévention et l’éducation en santé sont ainsi au cœur des politiques du
 Les agences sanitaires apportent par ailleurs leur concours à la réalisation des objectifs de santé publique. A ce titre, le programme 204 leur verse une subvention pour charges de service public.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 9 -->
 
 Le programme 183 « Protection maladie » vise à financer principalement l’aide médicale de l’État (AME), pour les étrangers résidant en France depuis plus de trois mois qui ne remplissent pas les conditions de séjour ni d’affiliation à la sécurité sociale, aide dont la gestion est assurée par la caisse nationale d’assurance maladie et à contribuer au financement de l’indemnisation des victimes de l’amiante grâce au fonds d’indemnisation des victimes de l’amiante (FIVA). L’évolution de la dotation du programme pour 2019 (+53 M€) s’explique principalement par la progression projetée des effectifs de bénéficiaires de l’AME qui en est le déterminant essentiel, et ce malgré une dynamique d’évolution des coûts moyens relativement faible sur les derniers exercices.
 
@@ -153,7 +149,6 @@ La politique de santé est définie dans le cadre de la SNS. Cette stratégie ma
 Le périmètre des soins couverts, comme les conditions d'accès à l'AME, ne sont pas modifiés. La politique de contrôle et de lutte contre la fraude sera cependant renforcée concernant l'accès à l'AME afin que la mise en œuvre de la solidarité nationale s’accompagne d’une gestion rigoureuse de ce dispositif. Pour ce faire, l’instruction des demandes d’AME sera centralisé en 2019 autour de trois caisses « pivot » (Paris, Bobigny et Marseille) et des procédures harmonisées seront mises en place : après une phase test de juillet à décembre 2018, la reprise progressive des dossiers des caisses locales par les trois pôles est prévue de février 2019 à juin 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -195,7 +190,6 @@ Source des données : enquête statistique sur les ressources et les conditions 
 Mode de calcul : compilation des données issues des informations recueillies lors d’enquêtes déclaratives. Fraction d’une espérance de vie. Il s’agit d’une enquête intégrant différents facteurs (financier, sociale, conditions de vie)  des personnes interrogées en face à face. Les données sont collectées annuellement au moyen d'une enquête en panel. Les données de l’année N ne sont disponibles à l’année N+1.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Mission Santé 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -219,7 +213,6 @@ Mode de calcul : compilation des données issues des informations recueillies lo
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -250,7 +243,6 @@ Mode de calcul : compilation des données issues des informations recueillies lo
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 204 -->
 
 # Prévention, sécurité sanitaire et offre de soins
 
@@ -269,7 +261,6 @@ Mode de calcul : compilation des données issues des informations recueillies lo
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -294,7 +285,6 @@ Sept priorités spécifiques à la politique de santé de l’enfant, de l’ado
 La SNS, comme les plans et programmes nationaux, donneront lieu à un suivi annuel ainsi qu’à des évaluations pluriannuelles permettant d’apprécier les résultats sanitaires obtenus et l’impact sanitaire, social et économique au regard des ressources mobilisées, et d’en tirer les enseignements nécessaires à l’adaptation des politiques publiques. Les résultats du suivi annuel et des évaluations sont soumis pour avis à la Conférence nationale de santé et au Haut-conseil de santé publique, avant d’être rendus publics.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins PROJET ANNUEL DE PERFORMANCES Programme n° 204 15 -->
 
 Ces priorités recouvrent largement les axes principaux du programme 204 :
 
@@ -319,7 +309,6 @@ Des efforts particuliers devront être consacrés au développement des interact
 Le développement de systèmes d’informations (SI) sécurisés et accessibles y compris en situation de mobilité sera poursuivi afin de renforcer l’information et la sécurité des patients. Dans un contexte de menace terroriste renforcée, le travail de définition des doctrines sanitaires de préparation et d’intervention adaptées aux différentes menaces (par arme de guerre, nucléaires, radiologiques, biologiques, chimiques (NRBC), etc.) sera poursuivi, en lien avec les travaux interministériels. Cet axe sera accompagné par la mise en place de moyens adaptés et par le renforcement du dispositif de formation à l’attention de l’ensemble des acteurs de crise sanitaire. Une attention particulière sera accordée aux mesures d’accompagnement et de suivi des victimes, autour du renforcement du réseau des cellules d’urgence médico-psychologiques et du système de gestion sanitaire des victimes d’attentats dont le déploiement sera poursuivi en lien avec celui des SAMU pour permettre une identification rapide des victimes et le suivi de leur parcours de soins. Dans le cadre de la réforme des vigilances sanitaires, le portail des signalements des événements sanitaires indésirables a été ouvert en mars 2017. Cette action de simplification et fiabilisation des déclarations sera poursuivie et amplifiée par l’interopérabilité de ce portail avec les SI des agences de sécurité sanitaires.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ### Moderniser l’offre de soins
 
@@ -345,7 +334,6 @@ Une attention particulière sera également prêtée aux spécificités des Outr
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 2 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -392,7 +380,6 @@ L’indicateur est constitué par le rapport entre le nombre de personnes âgée
 Jusqu’en 2008-2009, le taux de couverture vaccinale était en progression. Depuis la pandémie H1N1, une baisse constante de la couverture vaccinale grippale est observée. Cette baisse concerne principalement les personnes âgées de 65 ans ou plus, chez lesquelles la couverture sur la période 2016-2017 est de plus de 15 % inférieure à celle de la saison 2008-2009. Ce recul est sans doute multifactoriel, lié à la mauvaise perception de la gravité potentielle de la grippe, à une moindre confiance dans la vaccination en général et au fait que la vaccination doit être répétée tous les ans.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Afin de renforcer le réflexe de vaccination, il convient d’améliorer l’information sur la grippe et son vaccin, de sensibiliser les populations cibles et de faciliter l’accès au vaccin tout en simplifiant les pratiques auprès des professionnels de santé. Plusieurs leviers d’action sont envisageables :
 
@@ -439,7 +426,6 @@ La prévision d’évolution, qui a été calculée en 2014, part du réalisé 2
 - pour la période 2014-2015, une progression de 1 point de pourcentage ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 2 19 -->
 
 - pour les années suivantes, une progression différenciée selon les régions en fonction du taux de participation initial de façon à atteindre la cible de 50 % à l’échéance du plan (résultats des années 2019-2020).
 
@@ -484,7 +470,6 @@ Le Programme national de réduction du tabagisme (PNRT) 2014-2019 porte trois ax
 Cela se traduit par des actions visant à dénormaliser l’usage du tabac à aider à l’arrêt du tabac et à diminuer l’accessibilité des produits du tabac. Ces actions sont poursuivies et amplifiées sur la période 2018-2022 dans le cadre du nouveau programme national de lutte contre le tabac qui ajoute un volet économique aux volets sanitaires et sociaux du programme précédent.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Le PNRT fixe un objectif de -10 % de la prévalence quotidienne pour les 15-75 ans entre 2014 et 2019.
 
@@ -523,7 +508,6 @@ Mode de calcul de l’indicateur Nombre d’unités de distribution (UDI) d’ea
 La qualité microbiologique de l’eau distribuée s’est nettement améliorée entre 2012 et 2015, passant de 16,7 % d’unités de distribution (UDI) présentant des dépassements des limites de qualité pour les paramètres biologiques à 12,5 %. Depuis 2015, ce pourcentage s’est stabilisé. Toutefois, malgré la diminution de l’indicateur, le pourcentage de population alimentée par de l’eau ayant été non conforme au cours de l’année est stable depuis 2013 (environ 2,6 % de la population). Les non conformités microbiologiques concernent principalement les petits réseaux de distribution :
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 2 21 -->
 
 sur l’année 2017, 17 % des UDI desservant moins de 500 habitants ont été non conformes, alors que seulement 5,7 % des UDI desservant plus de 500 habitants ont été non conformes,
 
@@ -568,7 +552,6 @@ Mode de calcul de l’indicateur Le calcul de cet indicateur est basé sur le ra
 La prévision actualisée fixée pour cet indicateur a été à la hausse pour l’année 2018 à 95 % et avec un maintien de traitement des signalements à un haut niveau de réactivité.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Cette réévaluation de la prévision respecte le cadre de la politique de qualité mise en œuvre au sein du CORRUSS et prend en compte l’analyse de l’impact des situations sanitaires exceptionnelles sur le fonctionnement du bureau. Cette cible retenue est plus adaptée pour fournir un indicateur sur l’activité du CORRUSS et prend déjà en compte des marges de progression par rapport aux années précédentes. Elle garantit la poursuite de la démarche de sécurisation des processus de réception et d’analyse des signalements. Le CORRUSS poursuit par ailleurs la démarche d’évaluation de l’efficacité des actions d’améliorations mises en œuvre reposant sur des indicateurs et un contrôle interne réalisé de façon hebdomadaire.
 
@@ -600,7 +583,6 @@ L’Agence poursuit depuis ses projets d’optimisation des processus, notamment
 Ce projet vise à atteindre dès 2018 les délais réglementaires attendus. Concernant le délai moyen des nouvelles demandes d’AMM en procédure nationale, l’Agence vise un délai moyen de 150 jours, ce qui en deçà du délai réglementaire de 210 jours. Concernant le délai moyen des nouvelles demandes d’AMM en procédure de reconnaissance mutuelle et décentralisée, l’objectif est d’atteindre un délai de 30 jours soit le délai réglementaire attendu. Les premiers résultats sont encourageants puisque pour les centaines nouvelles demandes adressées depuis le mois de décembre 2017, le délai moyen a été ramené à 40 jours.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -639,7 +621,6 @@ Ce projet vise à atteindre dès 2018 les délais réglementaires attendus. Conc
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -676,7 +657,6 @@ Ce projet vise à atteindre dès 2018 les délais réglementaires attendus. Conc
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 <!-- tableau id=p025-t237 pages=25 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -696,7 +676,6 @@ Ce projet vise à atteindre dès 2018 les délais réglementaires attendus. Conc
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### DÉPENSES FISCALES1
 
@@ -722,20 +701,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -774,7 +749,6 @@ Les mesures de transferts qui impacterons le programme 204 en 2019 sont les suiv
 - Un transfert vers le programme 148 « Fonction publique » à hauteur de 25 421 € en AE/CP destiné à couvrir l’ouverture de trois prestations d’action sociale interministérielle aux agents de l’Agence nationale de sécurité du médicament (ANSM).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 29 -->
 
 <!-- tableau id=p029-t138 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -810,7 +784,6 @@ Les mesures de transferts qui impacterons le programme 204 en 2019 sont les suiv
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -851,7 +824,6 @@ Les engagements non couverts par des crédits de paiement au 31 décembre 2018 s
 - 3,17 M€ à des charges et restes à payer relatifs à des subventions auprès d’associations et à des conventions.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -892,7 +864,6 @@ Partenariat associatif (0,72 M€ en AE-CP)
 Le réseau associatif, par son aspect transversal, constitue un partenaire essentiel à la réalisation des priorités de santé publique, avec l’articulation de ses actions avec celles de l’ensemble des acteurs que sont les agences régionales de santé (ARS), les opérateurs ou encore l’Assurance maladie. Les partenariats établis avec des associations de dimension nationale qui assurent une fonction de tête de réseau seront ainsi poursuivis, avec pour objectifs le développement de la santé publique et de ses savoir-faire en appui à l’élaboration et à la mise en œuvre de la politique de santé.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 En complément des actions thématiques, des actions seront également financées en direction des territoires avec trois têtes de réseaux dont l’objectif est l’implication des villes dans les politiques de santé. Les réseaux ont une couverture nationale comportant près de 120 villes ou communautés d’agglomération, dont l’ensemble des capitales régionales. Les associations principales qui sont subventionnées sont les suivantes : association « élus santé publique et territoires », association « réseau français des villes-santé de l’organisation mondiale de la santé (OMS) », association « plate-forme nationale des ressources ateliers santé ».
 
@@ -917,7 +888,6 @@ Affaires européennes et internationales (0,255 M€ en AE-CP)
 Dans un monde globalisé, les enjeux de santé publique ne peuvent être pensés en termes strictement nationaux. L’action internationale est un levier indispensable à la réalisation des objectifs nationaux en santé publique, eux-mêmes contribuant aux objectifs du développement durable (ODD), que la communauté internationale a défini en septembre 2015, en particulier l’ODD n° 3, consacré à la santé et au bien-être. L’action internationale en santé est mise en œuvre via une stratégie d’influence auprès des instances européennes et internationales, et des projets collaboratifs, notamment européens, qui contribuent au développement du cadre de vie en bonne santé souhaité par les citoyens. En ce sens, le PNSP s’articule avec les priorités de la stratégie de la France en santé mondiale 2017 –
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 33 -->
 
 2021, notamment l’accès à la couverture santé universelle, la sécurité sanitaire internationale, l’action sur les déterminants de la santé et la place de la prévention dans le continuum de soins.
 
@@ -946,7 +916,6 @@ L’identification des connaissances nécessaires à l’élaboration des politi
 - une contribution à la mise en place d’un parcours doctoral national en santé travail ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - la poursuite des actions de soutien aux grandes études en santé, notamment par l’exploitation, pour répondre à des besoins de connaissances utiles à l’élaboration des politiques de santé, de données recueilliespar les grandes études de cohorte en population générale (CONSTANCES, ELFE).
 
@@ -967,7 +936,6 @@ Ces crédits seront consacrés au développement de systèmes d’information de
 - la gestion des données recueillies et traitées par les centres antipoison : une solution téléphonique avancée est programmée afin de faire bénéficier les centres antipoison d’un service permettant notamment d’enregistrer et réécouter les conversations téléphoniques ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 35 -->
 
 - le déploiement au niveau national de la dématérialisation des certificats de décès, projet interministériel de simplification administrative au profit des familles, des collectivités territoriales, des opérateurs funéraires et de l’État.
 
@@ -998,7 +966,6 @@ La subvention pour charges de service public allouée à l’ANSP est définie e
 La présentation détaillée de l'ANSP figure dans la partie « Opérateurs » du présent projet annuel de performance.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 12 0,2 %
 
@@ -1040,7 +1007,6 @@ Par ailleurs, des crédits spécifiques sont destinés à soutenir les actions e
 Enfin, des crédits sont mobilisés pour soutenir l’Etablissement public SUPAGRO et le réseau d’éducation pour la santé RESEDA, lequel développe des activités d’éducation à la santé auprès de jeunes en établissements scolaires agricoles.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 37 -->
 
 ### Santé de la mère et de l’enfant (0,40 M€ en AE et CP)
 
@@ -1065,7 +1031,6 @@ Les actions en direction des jeunes s’intègrent dans différents plans, progr
 En matière de santé de l’enfant, ils permettront de soutenir des actions visant à améliorer la prévention des troubles sensoriels et des apprentissages, d'améliorer et de promouvoir la qualité de l'accueil et de la prise en charge des enfants malades en milieu intra et extra hospitalier, par la création, l’édition et la diffusion d'outils destinés aux enfants, aux familles, aux équipes soignantes et à toutes personnes concernées par la prise en charge de l'enfant.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Traumatismes et violences (0,12 M€ en AE et CP)
 
@@ -1107,7 +1072,6 @@ Outre la subvention pour charge de service public (SCSP) versée à l’Institut
 En France, plus d’un million de personnes sont atteintes de la maladie d’Alzheimer ou d’une maladie apparentée selon les dernières estimations de l’Agence nationale de santé publique (données 2014). La gravité de l’impact de ces maladies impose des mesures de soutien à la fois des malades et de leurs proches, et une recherche de mesures de prévention. Par ailleurs, près de 200 000 personnes souffrent de la maladie de Parkinson et plus de 100 000 de sclérose en plaques. Le plan « Maladies neuro-dégénératives » 2014-2019 traite de l’ensemble de ces maladies et concerne donc des populations adultes de tous âges. Les orientations de ce plan s’inscrivent dans la stratégie nationale de santé (SNS) et la stratégie nationale de recherche, ainsi que dans un contexte européen et mondial.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 39 -->
 
 - Les maladies liées au vieillissement
 
@@ -1134,7 +1098,6 @@ Malgré une diminution régulière de la consommation moyenne d’alcool pur par
 Le versant sanitaire de la lutte contre les usages de drogues illicites s’appuie à la fois sur la prévention, la prise en charge et la réduction des risques et des dommages auprès des usagers. Dans le cadre du plan gouvernemental de lutte contre les drogues et les conduites addictives 2013-2017, des évolutions des pratiques de prise en charge ont été prévues, en particulier s’agissant des modalités de traitements de substitution aux opiacés ou en développant l’intervention précoce auprès des jeunes avant l’installation d’une pratique addictive. Le plan vise notamment à prendre en compte les populations les plus exposées pour réduire les risques et les dommages sanitaires et sociaux.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Le plan « Priorité prévention » prévoit la poursuite de la démarche d’expérimentation des salles de consommation à moindre risque initiée en 2016. A côté des mesures sectorielles, ce plan vise à déployer une stratégie globale de prévention, en particulier en direction des enfants et adolescents, visant l’ensemble des usages nocifs et des comportements addictifs (alcool, tabac, drogues illicites, jeux…), notamment via un renforcement des consultations jeunes consommateurs (CJC) au plus près des jeunes.
 
@@ -1169,7 +1132,6 @@ Des crédits seront consacrés au soutien :
 - des actions en matière de lutte contre la douleur, concernant notamment la fibromyalgie ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 41 -->
 
 - des actions d’associations contribuant au niveau national à la promotion de la prévention des maladies chroniques et à l’accompagnement des personnes atteintes de maladies chroniques et de leurs proches, comprenant la promotion de la santé buccodentaire.
 
@@ -1198,7 +1160,6 @@ Des crédits seront en outre mobilisés concernant des actions d’évaluation e
 Le siège du Centre International de la recherche sur le Cancer (CIRC) est implanté à Lyon depuis 1972. Fruit d’une initiative française, le CIRC est l’agence spécialisée de l’Organisation mondiale de la Santé pour le cancer. La vétusté des bâtiments actuels a conduit le CIRC, la Métropole du Grand-Lyon, la Région et l’Etat à rechercher une solution de relocalisation. Une convention cadre signée en décembre 2015 prévoit la répartition des financements du projet entre l’Etat (17 M€), la Région (13 M€) et la Métropole du Grand-Lyon (18 M€), cette dernière assurant également la maîtrise d’ouvrage du projet. La contribution du ministère des solidarités et de la santé s’établit à 5,333 M€. Le montant prévu en 2019 s’établit à 1 M€ en CP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Institut national du cancer (INCa) (42,16 M€ en AE/CP)
 
@@ -1239,7 +1200,6 @@ Ils sont constitués, dans une moindre mesure, de dépenses de fonctionnement de
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 43 -->
 
 Outre la subvention pour charge de service public (SCSP) versée à l’agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSéS) à hauteur de 14 489 747 €, 2 020 000 € de subventions versées à divers établissements contrôlés sont comptabilisés dans la catégorie SCSP.
 
@@ -1286,7 +1246,6 @@ Financements des actions sur les expositions environnementales dont les principa
 - l’acquisition de connaissances en matière d’exposition de la population aux fibres d’amiante.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Financement de travaux dans le domaine de la qualité des eaux de consommation qui permettent :
 
@@ -1335,7 +1294,6 @@ Une attention particulière est également apportée à la démarche qualité du
 540 000 € de subvention versée à l’ANSéS pour ses missions relatives au laboratoire Biotox sont comptabilisés dans la catégorie SCSP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 45 -->
 
 ### Organisation de la veille et des vigilances sanitaires
 
@@ -1381,7 +1339,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 - l’organisation et la coordination du fonctionnement des comités de protection des personnes dans la recherche impliquant la personne humaine, dans le cadre de l’entrée en vigueur en 2019 du règlement européen relatif aux essais cliniques de médicaments et en particulier du portail européen ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - la conception des politiques relatives aux médicaments à usage humain, aux dispositifs médicaux, aux produits cosmétiques, aux matières premières à usage pharmaceutique ;
 
@@ -1419,7 +1376,6 @@ La subvention pour charges de service public allouée à l’ANSM est définie e
 La présentation détaillée de l'ANSM figure dans la partie « Opérateurs » du présent projet annuel de performance.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 47 -->
 
 ACTION N° 19 8,5 %
 
@@ -1459,7 +1415,6 @@ Il accompagne, par ailleurs, la mise en œuvre des réformes résultant notammen
 Ces crédits concourent également à l’assistance à maîtrise d’ouvrage (AMOA) dans le développement et l’exploitation de différents systèmes informatiques (SI) dans le domaine de l’offre de soins compte tenu de l’usage des outils numériques devenu aujourd’hui indispensable pour améliorer leur qualité (hôpital numérique, télémédecine, etc.). Le principal projet porte sur IMOtEP (outil de gestion des internats en médecine, odontologie et pharmacie).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### L’agence de santé de Wallis et Futuna (35,5 M€ en AE et 36,8 M€ en CP)
 
@@ -1486,7 +1441,6 @@ Il s’agit de crédits destinés à gestion des tâches administratives et logi
 Ils prennent également en charge l’information au public relative à la VAE et des prestations d’hébergement, d’exploitation et de maintenance du système d’information de gestion de la délivrance des certifications professionnelles.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 49 -->
 
 <!-- tableau id=p049-t127 pages=49 -->
 - **Titre** : OPÉRATEURS
@@ -1522,7 +1476,6 @@ Les deux transferts impactant les SCSP allouées aux agences en PLF 2019 sont le
 - le transfert en provenance du programme 124 « Conduite et soutien des politiques sanitaires sociales, du sport, de la jeunesse et de la vie associative » de 180 393 € en valorisation salariale de +8 ETPT des cellules d’intervention en région (CIRe) pour l’ANSP . Il s’agit de la dernière mesure de transfert des emplois des CIRe des ARS vers l’ANSP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2019 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -1560,7 +1513,6 @@ Rappel du schéma d’emplois 2019 en ETP -42
 Les opérateurs du programme 204 participent à la politique nationale de la rationalisation des effectifs en 2019 soit -42 ETP (schéma d’emploi) par l’application d’un taux de -2,5 %  des ETPT (ANSM : -23 ETPT ; ANSP : -15 ETPT ; INCa : -4 ETPT).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 51 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1593,7 +1545,6 @@ L’ANSM poursuit ses actions de maîtrise de la dépense en 2019 avec une SCSP 
 La réduction des ETPT en 2019 (-23 postes)est valorisée à -1,38 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2019 -->
 
 De surcroît, l’ANSM participe à l’effort de réduction des dépenses publiques par une diminution des dépenses de 5% de l’assiette de fonctionnement, soit -1,31 M€ en 2019 ; qu’elle renouvellera en 2020 pour un montant de 1,23 M€ soit un montant cumulé de -2,54 M€
 
@@ -1641,7 +1592,6 @@ Pour son fonctionnement, l’ANSP s’appuie sur quatre instances principales mi
 En termes de pilotage stratégique, un contrat d’objectifs et de performance (COP) a été signé le 12 février 2018 entre la ministre chargée de la santé et le directeur général de l’agence pour cinq années (2018-2022). Le COP prévoit une évaluation à mi-parcours pour apprécier l’adéquation aux priorités de l’établissement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 53 -->
 
 ### Activités de l’établissement, perspectives 2019
 
@@ -1676,7 +1626,6 @@ Les grandes campagnes annuelles récurrentes d’information et de prévention c
 La loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé instaure la possibilité pour la réserve sanitaire de compléter les moyens habituels des centres et maisons de santé, des professionnels de santé conventionnés ainsi que des établissements d’hébergement pour personnes âgées dépendantes ou des établissements qui accueillent des personnes en situation de handicap, lorsqu’une situation sanitaire exceptionnelle nécessite de compléter l’offre de soins et que ces structures ou ces professionnels ne peuvent pas pourvoir eux-mêmes à leurs besoins. Le décret d’application n°2016-1007 du 21 juillet 2016 simplifie son régime, assouplit les modalités de sa mobilisation et en précise les conditions de mise en œuvre par les directeurs généraux des ARS. L’agence mettra en œuvre un nouveau cadre d’emploi. À partir de l’expérience acquise au cours de ces dernières années, un cadre global d’emploi des stocks stratégiques est en cours de développement pour en définir les conditions de constitution, les objectifs et les modalités de gestion. Il s’agira notamment d’accentuer les efforts de dynamisation du stock.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2019 -->
 
 ### FINANCEMENT
 
@@ -1708,7 +1657,6 @@ En 2018, l’ANSP reçoit du ministère des Solidarités et de la Santé, une su
 En 2019, la SCSP en provenance du ministère des Solidarités et de la Santé s’élève à 153,56 M€ avant transfert. L’agence reçoit également du ministère de l’emploi et du travail des crédits sous la forme de transferts du programme 111 « Amélioration de la qualité de l'emploi et des relations du travail » dans le cadre d’une convention pluriannuelle qui s’inscrit dans le cadre du 3e Plan santé au travail 2016-2020, à hauteur de 970 000 €.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 55 -->
 
 <!-- tableau id=p055-t149 pages=55 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1747,7 +1695,6 @@ L’année 2019 sera la dernière de mise en œuvre du plan cancer 2014-2019. Le
 L’INCa a construit son action opérationnelle sur trois piliers articulés autour du Plan cancer : les réponses aux besoins des usagers fondées sur une expertise de qualité et indépendante, la coordination des actions de lutte contre les cancers, l’intégration de l’ensemble des dimensions liées aux pathologies cancéreuses. Pour la réalisation de ces objectifs, l’INCa a défini des orientations stratégiques relatives à la santé publique et aux soins, à l’élaboration de recommandations de bonnes pratiques et du médicament, à la recherche et à l’innovation et à la communication et à l’information.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2019 -->
 
 Des actions emblématiques ont été réalisées dans le cadre du plan cancer, pour lesquelles il convient de citer à titre d’exemples les plus récents : la transformation des structures de dépistage en centres régionaux ; les évolutions du dépistage du cancer colorectal et l’organisation du dépistage du cancer du col de l’utérus ; la création des infirmiers de pratiques avancées ; les recommandations sur le cancer du sein, du poumon, les mélanomes ; le lancement du programme Horizon scanning sur les médicaments innovants ; des actions de communication au titre de la prévention (lutte contre le tabagisme, nutriscore...) ; des actions au titre de la recherche avec de nouvelles labellisations de structures ou des programmes d’actions intégrées de recherche ; et des actions relatives aux données de santé.
 
@@ -1789,7 +1736,6 @@ En 2018, les financements de l’État représentent 91 % des recettes, soit 79,
 En 2019, la répartition de l’effort sur les emplois a pris en compte une diminution globale de 2,5 % des effectifs sous plafond soit une baisse de -4 ETPT.
 
 <!-- p. 57 -->
-<!-- entete-page: PROGRAMME 183 -->
 
 # Protection maladie
 
@@ -1807,7 +1753,6 @@ En 2019, la répartition de l’effort sur les emplois a pris en compte une dimi
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Protection maladie Programme n° 183 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1838,7 +1783,6 @@ Pour mesurer les efforts accomplis, les objectifs et indicateurs de performance 
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 59 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1885,7 +1829,6 @@ Mode de calcul : L’indicateur mesure le pourcentage de dossiers de demande d�
 Les taux de contrôle par l’agent comptable indiqués par les CPAM et CGSS sont agrégés par la CNAM qui détermine le taux moyen national.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1924,7 +1867,6 @@ Le délai légal continue d’être respecté en 2018 puisque le délai moyen de
 Le principe de réparation intégrale qui a présidé à la création du FIVA (article 53 I de la loi n°2000-1257 du 23 décembre 2000) exige un traitement personnalisé de chaque demande. De ce fait, la complexité médicale ou administrative de certaines demandes, en particulier celles concernant les pathologies graves, ne permet pas toujours un traitement dans le respect du délai légal de 6 mois, sauf à dégrader la qualité du service rendu aux victimes.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 61 -->
 
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
@@ -1950,7 +1892,6 @@ Les mesures mises en place depuis 2012 (dématérialisation des documents et cir
 Le délai réglementaire continue d’être respecté en 2018 avec un délai moyen de paiement pour les victimes de 1 mois et 1 semaine sur les quatre premiers mois de l’année et une prévision de réalisation estimée à 95 %. Au-delà de ce pourcentage, il demeure un aléa correspondant aux cas où l’absence de pièces nécessaires au paiement par l’agence comptable requiert des relances pouvant entraîner le non-respect du délai réglementaire.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1977,7 +1918,6 @@ Le délai réglementaire continue d’être respecté en 2018 avec un délai moy
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 63 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2002,7 +1942,6 @@ Le délai réglementaire continue d’être respecté en 2018 avec un délai moy
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p064-t237 pages=64 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2015,7 +1954,6 @@ Le délai réglementaire continue d’être respecté en 2018 avec un délai moy
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 65 -->
 
 ### DÉPENSES FISCALES3
 
@@ -2040,7 +1978,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2055,7 +1992,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 67 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2089,7 +2025,6 @@ Totaux 942 900 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2121,7 +2056,6 @@ iii) l’aide médicale pour les personnes gardées à vue (5 e alinéa de l’a
 Ces trois derniers dispositifs donnent lieu à des délégations de crédits aux directions départementales chargées de la cohésion sociale, pour paiement des dépenses de soins directement aux professionnels et établissements de santé.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 69 -->
 
 ### Acteurs du dispositif
 
@@ -2176,7 +2110,6 @@ Sur 106 CPAM ou CGSS, dix seulement concentrent 64 % de la dépense : ainsi, la 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Prises en charge au titre des « soins urgents »
 
@@ -2203,7 +2136,6 @@ Afin de renforcer l’efficience de la gestion de l’AME, les trois caisses d�
 Les crédits de l’action « Aide médicale de l’État » (AME) recouvrent des dépenses de transferts indirects aux ménages (catégorie 61).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 71 -->
 
 Pour 2019, les crédits prévus au titre de l’action AME s’élèvent à 934,9 M€, montant en progression de 5 % par rapport à la dotation initiale votée en LFI 2018, afin de couvrir l'évolution tendancielle de la dépense. Ce montant se justifie comme suit :
 
@@ -2247,7 +2179,6 @@ ACTION N° 03 0,8 %
 Les personnes affiliées au régime général et aux régimes soumis à l’application du livre IV du code de la sécurité sociale bénéficient d’une couverture contre les accidents du travail et maladies professionnelles, entièrement financée par les contributions des employeurs.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Cette législation ancienne (1898), qui fut la première législation en matière de protection sociale, permet aux victimes de maladies professionnelles ou d’accidents du travail d’obtenir une indemnisation forfaitaire de leurs préjudices. Ce compromis historique est la pierre angulaire d’un dispositif d’indemnisation qui se veut essentiellement non contentieux et dérogatoire au droit commun, posant le principe de l’immunité civile de l’employeur, par un régime de responsabilité sans faute. La réparation dite forfaitaire n’assure donc pas la réparation de tous les préjudices.
 
@@ -2282,7 +2213,6 @@ Le conseil d’administration a notamment pour rôle de définir la politique d�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 73 -->
 
 <!-- tableau id=p073-t140 pages=73 -->
 - **Titre** : Tableau des charges et des produits du FIVA de 2016 à 2019
@@ -2326,7 +2256,6 @@ Les prévisions de dépenses du FIVA pour 2019 s’élèvent à 364,9 M€ et re
 - le taux de rejet poursuivrait sa hausse et atteindrait 16 % sur ces deux années.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Evolution des recettes
 

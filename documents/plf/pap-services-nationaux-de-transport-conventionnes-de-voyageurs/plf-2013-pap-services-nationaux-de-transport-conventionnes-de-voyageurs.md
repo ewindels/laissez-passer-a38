@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -79,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -114,7 +112,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2013 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -134,7 +131,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Services nationaux de transport conventionnés de voyageurs 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -149,7 +145,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -167,7 +162,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -183,7 +177,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -201,7 +194,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Exploitation des services nationaux de transport conventionnés Programme n° 785 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -232,7 +224,6 @@ Il retrace plus précisément en dépenses :
 Ce programme permet donc de contribuer au financement de l’exploitation des trains d’équilibre du territoire, en assurant la transparence nécessaire à la maîtrise des coûts d’exploitation de ces trains par l’exploitant et en garantissant le respect par l’exploitant des obligations de service public qui lui sont assignées.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 Exploitation des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 785 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -247,7 +238,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -282,7 +272,6 @@ La contribution à l’exploitation a été calculée sur la base de prévisions
 Source des données : simulation audit KPMG, prise en compte de l’impact de l’avis ARAF sur le document de référence du réseau pour l’année 2012, du décompte de la SNCF pour l’exercice 2011 et du devis de la SNCF pour l’exploitation des TET en 2012.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 17 -->
 
 ### INDICATEUR 1.2 : Taux de remplissage
 
@@ -324,7 +313,6 @@ La ponctualité des trains est définie relation par relation et mesurée, pour 
 Source des données : SNCF.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -351,7 +339,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 Exploitation des services nationaux de transport conventionnés 19 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -376,7 +363,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -391,7 +377,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -406,7 +391,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p022-t170 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -435,7 +419,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2013 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -477,7 +460,6 @@ Les prévisions conventionnelles pour l’année 2013 nécessitent, à nouveau, 
 - la réévaluation de certaines charges facturées au prix réel, telles que l’augmentation du coût des services en gare suite à l’établissement d’un barème pour les prestations communes de gares et connexions supérieur aux hypothèses retenues pour la convention, ou bien un renchérissement du poste lié aux échanges de matériels du fait de locations plus importantes que prévu auprès des autres activités par l’exploitant ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 - la compensation du manque à gagner pour la SNCF résultant de majorations tarifaires inférieures aux dispositions prévues par la convention.
 
@@ -511,7 +493,6 @@ Il s’agit en particulier de financer le contrôle de la qualité de service pe
 A cet effet, il est prévu une dotation de 200 000 € pour couvrir le coût des travaux d’étude et d’enquête de satisfaction. Ces dernières, concentrées sur la qualité de service perçue par les passagers clients des trains d’équilibre du territoire, et complémentaires aux enquêtes réalisées en propre par la SNCF, permettent à l’autorité organisatrice de s’assurer de l’objectivité des informations concernant l'exploitation de services de transport conventionnés par l'État.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -529,7 +510,6 @@ A cet effet, il est prévu une dotation de 200 000 € pour couvrir le coût des
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -566,7 +546,6 @@ Compte tenu des potentiels d'utilisation très inégaux des matériels, la prior
 ### La durée de vie résiduelle des voitures Corail offre, à l'inverse, une certaine souplesse, qui peut permettre d’envisager, le cas échéant, pour tenir compte des contraintes financières, la réalisation de nouvelles rénovations avant leur
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2013 Matériel roulant des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 786 27 -->
 
 remplacement. Un renouvellement anticipé aurait l'avantage, en revanche, de contribuer à rendre l'offre commerciale des trains d'équilibre du territoire plus attractive.
 
@@ -585,7 +564,6 @@ Les premiers paiements relatifs aux investissements dont les modalités sont en 
 ### INDICATEUR 1.2 Nombre de trains supprimés du fait d’une cause matériel roulant (du point de vue de l’usager) (nouvel indicateur)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -612,7 +590,6 @@ La contribution au matériel roulant est la somme des amortissements et frais fi
 Source des données : SNCF.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2013 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 29 -->
 
 ### INDICATEUR 1.2 : Nombre de trains supprimés du fait d’une cause matériel roulant (du point de vue de l’usager) (nouvel indicateur)
 
@@ -631,7 +608,6 @@ Les défaillances de matériel roulant sont la première cause de suppression de
 Source des données : SNCF.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -658,7 +634,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 Matériel roulant des services nationaux de transport conventionnés 31 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -683,7 +658,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -698,7 +672,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2013 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -713,7 +686,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p034-t170 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -782,7 +754,6 @@ AE nouvelles en 2013
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2013 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -816,7 +787,6 @@ Sur la durée de la convention, pour la période 2011-2013, la compensation tota
 Pour l’année 2013, la convention prévoit que la SNCF investisse un montant de 118,8 M€ dans la régénération des matériels roulants.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### ACTION n° 02 Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés
 

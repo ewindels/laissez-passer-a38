@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -168,7 +167,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Économie
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -205,7 +203,6 @@ Afin de soutenir le rebond du secteur du tourisme, un plan de reconquête et de 
 En 2022, la continuité du financement des aides aux entreprises versées dans le cadre de la crise sanitaire par le fonds de solidarité de la mission Plan d’urgence face à la crise sanitaire a été assurée par la mission Économie, avec des ouvertures de crédits en loi de finances rectificative d’août 2022 à hauteur de 694 M€. Les dernières entreprises éligibles avaient jusqu’au 15 juin 2022 pour déposer leur dossier complet pour bénéficier du dernier régime d’aide (« coûts fixes » en février 2022). Ces crédits financeront aussi la prise en charge des contentieux liés aux différents dispositifs du fonds de solidarité.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Économie Mission 9 -->
 
 Bpifrance a répondu aux défaillances du marché en facilitant l’accès au crédit des entreprises et en jouant un rôle contracyclique. Outre l’accompagnement des PME, les financements et garanties accordés par Bpifrance ont permis de soutenir l’innovation et de contribuer au transfert de technologies. En 2022, Bpifrance a développé une offre renouvelée, grâce à l’effet levier des crédits du plan France Relance qui ont permis d’abonder son fonds de garantie et d’accroître son activité (prêts verts, prêts Croissance Relance, fonds propres labellisés Relance, Fonds France Relance État-Région).
 
@@ -226,7 +223,6 @@ Enfin, la DG Trésor a été fortement mobilisée dans le cadre de la réponse �
 Outre les dispositifs exceptionnels qu’elle pilote, la DGE a poursuivi en 2022 le soutien à la compétitivité de l’économie, notamment à travers le dispositif de compensation carbone pour prévenir le risque de délocalisation des industries, le financement des compensations versées à La Poste au titre de ses missions du transport de presse, de l’aménagement du territoire et du service universel postal, ou encore le soutien à l’internationalisation des entreprises et les enjeux d’innovation, sous la forme notamment d’un accompagnement renforcé des start-ups.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### 3/ La mission a assuré son rôle de garant de la régulation des marchés et de la protection des consommateurs
 
@@ -249,7 +245,6 @@ L’ARCEP a poursuivi la mise en œuvre de ses missions pour répondre aux besoi
 La mission Économie, s’inscrivant dans les orientations définies par le comité interministériel de la transformation publique, comprend deux acteurs ayant signé avec la direction du Budget et le secrétariat général des ministères économiques et financiers un contrat pluriannuel courant jusqu’en 2022. L’agence Business France et l’Insee ont ainsi respectivement signé en 2018 et 2019 ces contrats, qui leur offrent un cadre pluriannuel stable fixant des objectifs et des moyens jusqu’en 2022, permettant d’engager leurs actions dans la durée, compte tenu de la nature de leurs activités et de leurs projets.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Économie Mission 11 -->
 
 ##### 2/ La technologie au service d’une amélioration de la collecte et de l’exploitation des données
 
@@ -272,7 +267,6 @@ En matière d’innovation, la DGE a continué en 2022 de mener plusieurs action
 La Mission French Tech a renouvelé les programmes French Tech Next40/120, dédiés à l’accompagnement de 120 startups stratégiques à fort potentiel. Elle a également mis en place de nouveaux programmes déclinant les axes stratégiques de « France 2030 » : FT Green20, pour faire émerger les nouveaux champions technologiques de la transition écologique, FT Agri20 pour les startups de l’agroalimentaire et FT Deepnum20 pour l’innovation de rupture en matière numérique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 La politique de soutien à l’innovation s’est également appuyée sur les pôles de compétitivité qui regroupent, dans une démarche partenariale, entreprises, centres de formation et organismes de recherche, sur des projets d’innovation afin d’aider les entreprises de leur territoire à acquérir une visibilité internationale et des positions clés sur les marchés. La phase IV s’est achevée en 2022. Des conventions annuelles de transfert des crédits d’animation ont été signées avec les régions en 2022, l’État restant garant de la délivrance et de la qualité du label « pôles de compétitivité ».
 
@@ -311,7 +305,6 @@ Le périmètre des entreprises analysées est le suivant :
 - Population de comparaison : échantillon d’entreprises non bénéficiaires de la garantie en T ayant des caractéristiques observables similaires aux entreprises soutenues (secteur, taille, âge, ratios financiers, croissance passée, soutiens préalables de Bpifrance …). Cet échantillon est reconstitué via des techniques d’appariement sur score de propension (appariement avec le plus proche voisin, avec remise).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Économie Mission 13 -->
 
 A partir de 2021, l’indicateur d’impact mesure le différentiel de taux de croissance de la valeur ajoutée entre T-1 (un an avant le soutien en garantie) et T+2 (deux années après) entre l’échantillon des entreprises soutenues et la population de comparaison. L’indicateur était auparavant calculé sur la période allant de T à T+2, ce qui conduisait à légèrement sous-estimer les impacts du dispositif (dans la mesure où celui-ci peut contribuer à dynamiser l’activité des entreprises bénéficiaires dès l’année de soutien).
 
@@ -338,7 +331,6 @@ En septembre 2021, la Banque mondiale a annoncé arrêter la publication du rapp
 Les réalisations 2021 et 2022 de l’indicateur ne sont donc pas disponibles.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -388,7 +380,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Économie Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -444,10 +435,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Économie Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -520,7 +509,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Économie Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 19 -->
 
@@ -529,7 +517,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 134 : Développement des entreprises et régulations
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et régulations Programme n° 134 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -556,7 +543,6 @@ Le programme a également assuré la continuité des mesures de soutien du plan 
 En outre, le programme a été mobilisé pour assurer la poursuite du financement des aides versées par le fonds de solidarité des entreprises (programme 357), activé dans le cadre de la crise sanitaire.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Développement des entreprises et régulations Bilan stratégique Programme n° 134 21 -->
 
 Dans ce contexte encore fortement bouleversé, l’exécution 2022 a confirmé l’intérêt stratégique du programme 134 comme levier de financement pérenne d’actions structurantes en faveur du monde économique et comme support budgétaire permettant le financement ponctuel de mesures d’urgence face à la crise. Le programme confirme ainsi son rôle dans le soutien aux acteurs économiques les plus touchés, le développement de filières stratégiques et la protection des populations.
 
@@ -579,7 +565,6 @@ Parmi ses missions au profit du développement de l’économie française, la d
 En 2022, Bpifrance a développé une offre renouvelée, grâce à l’effet levier des crédits du plan de relance qui ont permis d’abonder son fonds de garantie et d’accroître son activité (prêts verts, prêts croissance relance, fonds propres label relance, fonds relance État-région).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et régulations Programme n° 134 Bilan stratégique PLR 2022 -->
 
 ##### b) Le déploiement de programmes de soutien à l’innovation
 
@@ -608,7 +593,6 @@ Pour mener à bien ses missions, la direction générale de la concurrence, de l
 ##### En 2022, sur l’ensemble de ses attributions (concurrence, protection économique du consommateur, loyauté, sécurité), la DGCCRF a renforcé son investissement sur les secteurs en fort développement et à fort enjeu, en particulier le
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Développement des entreprises et régulations Bilan stratégique Programme n° 134 23 -->
 
 commerce en ligne, les places de marché, et les activités liées à la transition écologique. Trois orientations ont guidé son programme national d’enquêtes : les pratiques commerciales en matière de transition écologique (allégations environnementales, rénovation énergétique, nouvelles mobilités, etc.), la meilleure régulation des pratiques de l’économie numérique (places de marché en ligne, influenceurs, etc.) et les enjeux de fonctionnement loyal de l’économie et de protection du pouvoir d’achat. Cette dernière orientation s’est renforcée progressivement au cours de l’année 2022 du fait de la prégnance des préoccupations relatives au pouvoir d’achat dans le contexte inflationniste.
 
@@ -639,7 +623,6 @@ L’Autorité de régulation des communications électroniques, des postes et de
 ##### L’ARCEP a également assuré ses missions de contrôle de l’Agence nationale de la sécurité des systèmes d’information (ANSSI) et de régulation de la distribution de la presse. En 2022, l’ARCEP a notamment mis en
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et régulations Programme n° 134 Bilan stratégique PLR 2022 -->
 
 consultation publique un avenant à l’accord interprofessionnel « assortiment et plafonnement » relatif à la presse et publié deux décisions relatives au montant de péréquation entre entreprises de presse.
 
@@ -664,7 +647,6 @@ Enfin, l’ARCEP a poursuivi ses travaux liés à l’empreinte environnementale
 ##### INDICATEUR 3.2 : Taux de mise en conformité des opérateurs suite à une demande de l'administration
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -713,7 +695,6 @@ Commentaires techniques
 Source des données : Le calcul est effectué par le pôle évaluation de Bpifrance sur la base d’informations fournies par les services statistiques publics, principalement l’INSEE.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 Modalités de calcul :
 
@@ -748,7 +729,6 @@ L’indicateur 1.1 affiche un écart de performance positif en faveur des entre
 Ces bons résultats se traduisent également via le taux de pérennité à trois ans des entreprises aidées (indicateur 1.2). En 2022, le taux de survie à trois ans des entreprises créées et soutenues par Bpifrance en 2017 est de 5,9 points supérieur à celui des entreprises de comparaison contre 5,6 points en 2020 et 5,8 points en 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 27 -->
 
 #### OBJECTIF 2 – Améliorer l'efficacité du soutien public à l'internationalisation des entreprises
 
@@ -787,7 +767,6 @@ En 2021, cet indicateur était resté stable à 26 545 € alors que l’obje
 En 2022, l’indicateur est en forte amélioration et atteint 17 391 € par rapport à une cible non révisée de 16 000 € maximum. Bien que la cible n’ait pas été atteinte – ce qui s’explique par des résultats d’activité encore affectés par les conséquences persistantes de la crise sanitaire (annulations d’évènements) et le contexte du conflit en Ukraine -, Business France se distingue par une meilleure performance en 2022 relativement à 2021 : le coût moyen pour l’État d’une opération d’internationalisation à laquelle l’agence a apporté son concours est en effet en baisse de 34,5 % par rapport à 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Assurer le fonctionnement loyal et sécurisé des marchés
 
@@ -834,7 +813,6 @@ Le niveau de l’indicateur 3.1 Taux de suite opérationnelle des enquêtes de p
 Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs à la suite d’une demande de l’administration, l’atteinte de la cible (97 %, supérieur à la cible fixée de 95 %) témoigne du haut niveau de mise en conformité des opérateurs économiques, à la suite des demandes adressées par l’administration, pour remédier à un manquement en matière de protection économique ou de sécurité du consommateur. Des suites appropriées sont, en outre, mises en œuvre vis-à-vis du professionnel lorsque la contre-visite donne lieu à de nouveaux constats d’anomalies.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 29 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -897,7 +875,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs à la 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -927,7 +904,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs à la 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 31 -->
 
 <!-- tableau id=p031-t290 pages=31 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -955,7 +931,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs à la 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p032-t222 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -999,7 +974,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs à la 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 33 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1044,7 +1018,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs à la 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -1095,7 +1068,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs à la 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1116,7 +1088,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs à la 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1207,10 +1178,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 43 -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p044-t177 pages=44 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -1235,7 +1204,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 45 -->
 
 <!-- tableau id=p045-t177 pages=45 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -1251,7 +1219,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 A noter qu’à compter de 2023, les dépenses fiscales seront désormais présentées par grands objectifs de politiques publiques, avec un nouvel indicateur de performance associé à l’une de ces dépenses, portant sur le suivi du prix de l’électricité pour les industries électro-intensives.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1298,7 +1265,6 @@ A noter qu’à compter de 2023, les dépenses fiscales seront désormais prése
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 47 -->
 
 Les amendements adoptés lors du débat parlementaire se sont traduits par une augmentation des crédits hors titre 2 du projet de loi de finances de 163 682 480 € en AE et en CP. Ce montant recouvre :
 
@@ -1339,7 +1305,6 @@ Répartition de crédits
 Le programme a bénéficié de crédits de titre 2 à hauteur de 181 636 € en AE/CP en provenance du programme 551 « Provision relative aux rémunérations publiques » de la mission « Crédits non répartis » destinés au financement de mesures interministérielles (arrêté portant répartition de crédits du 24 octobre 2022).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### En crédits hors titre 2
 
@@ -1388,7 +1353,6 @@ Le programme 134 a bénéficié de deux arrêtés de report de crédits génér
 - Un report de 113 350 000 € en AE et 111 350 000 € en CP (arrêté du 25 mars 2022 - JO n° 75 du 30 mars 2022) en provenance du programme 357 « Fonds de solidarité » destiné à financer les aides engagées dans le cadre de la mise en œuvre du plan Tourisme, notamment le soutien au secteur de l’évènementiel.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 49 -->
 
 Le programme 134 a en outre bénéficié d’un arrêté de report de crédits de fonds de concours (arrêté du 1 er février 2022 JO n° 28 du 03 février 2022) de 301 279 € en AE et 384 589 € en CP.
 
@@ -1435,7 +1399,6 @@ Deux annulations ont eu lieu (décret n° 2022-1007 du 15 juillet 2022) concern
 - FDC 341 « Téléservice Guichet entreprise » à hauteur de 74 711 en AE-CP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p050-t140 pages=50 -->
 - **Titre** : La consommation de ces ressources issues des différents fonds est répartie de façon suivante :
@@ -1480,7 +1443,6 @@ La réserve de précaution initiale hors titre 2 (38 681 680 € en AE et 36�
 - dans le cadre du schéma de fin de gestion, le dégel de l’intégralité des crédits restants en réserve, soit 36 681 680 € en AE et 36 870 931 € en CP, pour assurer le financement des arbitrages de fin de gestion.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 51 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1518,7 +1480,6 @@ Les corrections techniques correspondent principalement au retraitement des appr
 La structure des emplois du programme se caractérise en gestion par une prédominance des agents de catégorie A (66 %), soit une hausse de 2 points au regard de l’exécution 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p052-t164 pages=52 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1564,7 +1525,6 @@ Les primo-recrutements comprennent les concours externes et internes (dès lors 
 Le nombre des entrées est plus élevé que prévu en LFI 2022 au regard des sorties également plus nombreuses.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 53 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1616,7 +1576,6 @@ Auparavant intégré à la rubrique « Autres », le service à compétence na
 La ligne « opérateurs » retrace les 19 ETPT mis à disposition auprès de l’opérateur Atout France.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p054-t136 pages=54 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1661,7 +1620,6 @@ Les principales filières d’emplois qui accueillent les apprentis au sein du p
 Cet indicateur est présenté dans l’indicateur 3.3 du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 55 -->
 
 <!-- tableau id=p055-t136 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1721,7 +1679,6 @@ Le montant des prestations relatives à l’allocation d’aide au retour à l�
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 L’exécution des crédits de titre 2 hors CAS Pensions du programme 134 s’est élevée en 2022 à 282,20 M€, soit une exécution inférieure de -5,39 M€ à la LFI 2022 et s’explique par :
 
@@ -1763,7 +1720,6 @@ Les coûts afférents aux rémunérations d’activité s’entendent hors charg
 Les coûts d’entrée et de sortie correspondent à la moyenne des coûts liés à des natures de flux divers. Ils intègrent par exemple les contrats de courte durée (remplacement de 3 à 6 mois).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 57 -->
 
 <!-- tableau id=p057-t136 pages=57 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1791,7 +1747,6 @@ S’agissant des mesures indemnitaires, 3,10 M€ au titre de l’harmonisation
 L’action sociale ministérielle est portée par le secrétariat général du Ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique. Les principaux dispositifs, montants et bénéficiaires sont présentés dans le RAP du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p058-t164 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1825,7 +1780,6 @@ L’action sociale ministérielle est portée par le secrétariat général du M
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 59 -->
 
 Au 31 décembre 2022, les engagements non couverts par des CP s’élèvent à 231 376 344 € principalement au titre de :
 
@@ -1844,7 +1798,6 @@ Au 31 décembre 2022, les engagements non couverts par des CP s’élèvent à 2
 - des engagements pluriannuels (baux) pour l’ l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (13,4 M€), de l’Autorité de la concurrence (4,35 M€) et de la Direction générale de la concurrence, de la consommation et de la répression des fraudes (1,71 M€).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 ### Justification par action
 
@@ -1886,7 +1839,6 @@ Les écarts entre la LFI 2022 (715 155 509 € en AE et 715 615 879 € en
 - Les annulations de crédits au titre de la deuxième loi de finances rectificative n° 2022-1499 du 1er décembre 2022 d’un montant de – 1 000 000 € en AE et en CP portant annulation des crédits dans le cadre du schéma de fin de gestion, et tenant compte de l’actualisation à la baisse du montant de la compensation versée à La Poste au titre de sa mission d’aménagement du territoire pour l’année 2021 ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 61 -->
 
 - Les retraits d’AE sur engagements juridiques d’années antérieures pour un montant de -485 292,16 €.
 
@@ -1927,7 +1879,6 @@ Ces crédits correspondent à des actions en faveur du numérique et concernent�
 - des dépenses de fonctionnement du Commissariat aux communications électroniques de défense (222 068 € en AE et 325 188 € en CP) ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Les subventions pour charges de service public de l’ANFR (39,07 M€ en AE et en CP)
 
@@ -1966,7 +1917,6 @@ Des éléments de justification complémentaires figurent dans la partie « op�
 Cette dépense correspond à la dotation versée à l’agence nationale des fréquences (ANFR) d’un montant de 3 478 000 € en AE et en CP pour préparer les Jeux Olympiques et Paralympiques de Paris 2024 (investissements dans l’acquisition de matériels radioélectriques supplémentaires pour permettre un contrôle simultané sur un grand nombre de sites différents).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 63 -->
 
 <!-- tableau id=p063-t161 pages=63 -->
 - **Titre** : ACTION 07 – Développement international des entreprises et attractivité du territoire
@@ -2009,7 +1959,6 @@ Le programme 134 prend en charge le financement initial de l’intégralité de 
 Par ailleurs, 0,2 M€ ont été versés dans le cadre d’une transaction avec un des membres du groupement d’intérêt public Expo 2025, préalablement à la liquidation de l’actif du groupement.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 Enfin, 0,03 M€ ont été dépensés au titre de l’évènement « Bercy France Export 2022 : pour des échanges décarbonés ».
 
@@ -2041,7 +1990,6 @@ L’exposition universelle de Dubaï sur le thème « Connecter les Esprits, Co
 Les crédits ouverts en LFI 2022 au titre du fonctionnement courant s’élevaient à 89  409 €. Ces ressources ont été diminuées de 40 000 €, en raison du transfert à l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) de la contribution du Conseil général de l’économie (CGE) au financement de l’étude « baromètre du numérique ».
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 65 -->
 
 <!-- tableau id=p065-t152 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2073,7 +2021,6 @@ L’action 13 enregistre une consommation des crédits HT2 inférieure de 220 1
 La dotation LFI 2022 au titre du fonctionnement courant s’élevait à 5,50 M€ en AE et 7,54 M€ en CP. Compte tenu de la réserve de précaution (0,22 M€ AE et 0,30 M€ en CP), de reports obtenus pour 0,87 M€ en AE et 1,54 M€ en CP, du transfert en gestion en provenance du programme 134 (CGE) pour 0,04 € en AE et CP et de l’annulation dans le cadre de la loi de finances rectificative de fin d’année de 0,80 M€ en AE et en CP, la ressource disponible s’est établie à 5,39 M€ en AE et à 8,02 M€ en CP, consommée à hauteur de 98 % en AE et 80 % en CP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p066-t162 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2116,7 +2063,6 @@ Les dépenses d’organisation du débat public, de concertation, et des groupes
 Les dépenses de fonctionnement courant, d’action sociale et de prévention d’un montant de 0,30 M€ en AE et 0,33 M€ en CP couvrent les achats de fournitures et matériel de bureau ainsi que des prestations d’action sociale.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 67 -->
 
 <!-- tableau id=p067-t136 pages=67 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2167,7 +2113,6 @@ L’action 15 enregistre une consommation des crédits HT2 inférieure de 3700�
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 Au 31 décembre 2022, la consommation des crédits HT2 de l’Autorité de la concurrence s’élevait à 4  086 369,67 € en AE et 5 406 523,13 € en CP.
 
@@ -2236,7 +2181,6 @@ L’exécution de ce poste est légèrement inférieure à sa prévision (écart
 L’exécution est supérieure aux prévisions de 0,23 M€. En effet, les frais de déplacement ont repris leur niveau de 2019 plus rapidement que prévu.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 69 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -2280,7 +2224,6 @@ Les écarts entre la LFI (526 880 558 € en AE et 529 151 759 € en CP) 
 - le transfert de crédits à destination de l’Autorité de la concurrence d’un montant de 30 000 € en CP ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 - le décret portant annulation de crédits fonds de concours (1-2-00341) d’un montant de 74 711 € en AE et en CP (décret n° 2022-1007 du 15/7/2022) ;
 
@@ -2329,7 +2272,6 @@ La sous-exécution des crédits disponibles s’élève 2 978 M€ en AE et 3�
 La consommation correspond à l’achat de bases de données et au financement d’études qui concernent notamment la valorisation de l’offre française de décarbonation de l’industrie au travers des certificats d’économie d’énergie (CEE) ou encore l’évaluation de la faisabilité de la normalisation de la mesure du contenu CO2 des batteries.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 71 -->
 
 ##### Les dépenses informatiques pour le Guichet entreprises (-0,04 M€)
 
@@ -2376,7 +2318,6 @@ Ces crédits correspondent à l’exercice des missions de la DGE :
 - des outils de communication notamment des abonnements à des solutions d’organisation de webinaires et de gestion et d’envoi des lettres d’information ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 - des opérations de communication visant à renforcer la notoriété de la DGE (marché pour l’édition d’un rapport annuel, achat de goodies, d’espaces et de partenariats) ;
 
@@ -2413,7 +2354,6 @@ Cette dépense correspond à la compensation des coûts indirects induits par le
 Cette dépense est ciblée sur l’animation et la gouvernance des pôles de compétitivité dans le cadre de la phase IV. Des conventions de transfert de crédits d’animation sont signées entre l’État, les régions et les principaux interlocuteurs des pôles (8 878 914 € en AE et 9 038 460 € en CP).
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 73 -->
 
 ##### Le soutien aux filières - actions collectives en gestion extinctive et actions en faveur du tourisme (-0,97 M€ en AE et 0,30 M€ en CP)
 
@@ -2468,7 +2408,6 @@ Cette dépense correspond au versement d’une subvention à l’Institut nation
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### L’Association française de normalisation (AFNOR) (6,04 M€ en AE et en CP)
 
@@ -2499,7 +2438,6 @@ Dans le cadre du plan de résilience économique et sociale visant à soutenir l
 - 60,7 M€ en AE et en CP au titre de l’aide aux entreprises électro ou gazo-intensives dont les dépenses de gaz et d’électricité représentent une part élevée des charges, soit au moins 3 % du chiffre d’affaires, et qui du fait du renchérissement de leurs dépenses énergétiques, risquent de devenir déficitaires en 2022. Le guichet est ouvert depuis le 4 juillet 2022.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 75 -->
 
 <!-- tableau id=p075-t161 pages=75 -->
 - **Titre** : ACTION 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur
@@ -2542,7 +2480,6 @@ Les dépenses de fonctionnement réalisées en 2022 se sont élevées à 9,21 M
 En raison d’une erreur d’imputation budgétaire, une dépense d’intervention de 1,38  M€ apparaît en subvention pour charges de service public. Les montants indiqués ci-dessous intègrent la correction de cette erreur.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les dépenses de fonctionnement correspondent aux postes suivants :
 
@@ -2585,7 +2522,6 @@ Par ailleurs, au cours de l’année 2022, une subvention exceptionnelle de 1,5�
 Ces subventions ont été de 2,59 M€ en AE et en CP. Elles ont été versées dans le cadre de conventions annuelles qui s’inspirent de la convention type prévue par la circulaire du 29 septembre 2015 du Premier ministre sur les nouvelles relations entre les pouvoirs publics et les associations. Ces conventions de financement distinguent, au sein du projet associatif, les activités des associations qui ne relèvent pas du champ économique et celles qui sont considérées comme relevant de la sphère économique.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 77 -->
 
 Ont été définies comme relevant du service d’intérêt économique général assuré par les associations de consommateurs les actions suivantes :
 
@@ -2631,7 +2567,6 @@ L’action 25 enregistre une consommation supérieure de 677 046 593 € en A
 Cette dépense correspond aux crédits ouverts en loi de finances rectificative n° 2 du 16 avril 2020 afin d’accélérer la production de machines de « meltblown », ou les solutions alternatives (électrospinning, …), nécessaires pour la production des matériaux utilisés pour la confection de masques.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 La consommation d’un montant de 3 486 554 € en CP est intervenue à partir des reports de crédits non consommés en 2021 et correspond aux demandes de remboursement d’entreprises. Les crédits non consommés ont été demandés en report pour 2023 afin de solder les restes à payer.
 
@@ -2646,7 +2581,6 @@ En 2022, la continuité du versement des aides aux entreprises, instaurées dans
 Les entreprises éligibles pouvaient déposer leur dossier jusqu’au 15 juin 2022 afin de pouvoir bénéficier du dernier régime d’aide (aide « coûts fixes » en février 2022). Ces crédits, dont le solde a été demandé en report, permettront de prendre en charge les contentieux liés aux différents dispositifs du fonds de solidarité.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 79 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2698,7 +2632,6 @@ Les entreprises éligibles pouvaient déposer leur dossier jusqu’au 15 juin 20
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p080-t164 pages=80 lignes="Réalisation 2021|Prévision 2022|Réalisation 2022" -->
 - **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L’ÉTAT
@@ -2731,7 +2664,6 @@ Le schéma d’emplois a été respecté par l’ANFr et Business France qui aff
 L’INPI n’a pas respecté son schéma d’emplois (+16 ETP) : un dépassement de 2 ETP s’explique par la mise en place du guichet unique des formalités des entreprises.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Développement des entreprises et régulations Opérateurs Programme n° 134 81 -->
 
 ## Opérateurs
 
@@ -2772,7 +2704,6 @@ En lien avec les objectifs fixés dans le contrat d’objectifs et de performanc
 Le schéma pluriannuel de stratégie immobilière (SPSI) pour la période 2021-2025 a été approuvé en juin 2021. Il s’inscrit dans la continuité du précédent SPSI et permettra une optimisation des surfaces et locaux de l’agence ainsi qu’une rationalisation des surfaces d’occupation. Il présente les orientations de l’agence, qui souhaite relocaliser le site de Villejuif dans le cadre du Grand Paris ZAC Campus Grand parc, substituer la prise à bail des sites de Saint- Dié-des-Vosges, Brest, Aix-en-Provence et La Réunion par des locaux domaniaux sous convention d’utilisation et maintenir en bon état les bâtiments existants sur le budget propre de l’agence.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p082-t149 pages=82 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2819,7 +2750,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Développement des entreprises et régulations Opérateurs Programme n° 134 83 -->
 
 <!-- tableau id=p083-t164 pages=83 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2858,7 +2788,6 @@ Les charges de personnel, en exécution, recouvrent strictement le périmètre c
 L’accroissement de la trésorerie par rapport au niveau de 2021 (+2 672 000 €) provient du solde des opérations financées par le fonds de réaménagement du spectre (FRS), c’est-à-dire les remboursements au fonds nets des avances aux occupants des bandes de fréquences (+8 518 000 €) et de la variation négative (-5 846 000 €), induites essentiellement par les décaissements sur les fonds des dispositifs « mesure des ondes » et « aides à la réception télévisuelle ».
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p084-t144 pages=84 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -2923,7 +2852,6 @@ L’accroissement de la trésorerie par rapport au niveau de 2021 (+2 672 000�
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Développement des entreprises et régulations Opérateurs Programme n° 134 85 -->
 
 <!-- tableau id=p085-t164 pages=85 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2971,7 +2899,6 @@ Les autres encaissements ou décaissements non budgétaires relèvent de régula
 L’augmentation de la trésorerie de l’ANFR entre fin 2021 et fin 2022 (+2 672 000 €) résulte du solde de trésorerie 2022 du fonds de réaménagement du spectre (FRS). Le budget initial 2022 prévoyait en effet 20 M€ d’encaissements et 20 M€ de décaissements au titre du FRS : l’impact prévisionnel du FRS sur la variation de trésorerie de l’ANFR entre fin 2021 et fin 2022 était donc nul. Or, le solde de trésorerie du FRS en 2022 est finalement de +8,5 M€ (13,1 M€ d’encaissements et 4,6 M€ de décaissements).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p086-t136 pages=86 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3016,7 +2943,6 @@ L’exécution 2022 intègre la débudgétisation intégrale des sommes perçues
 Le plafonnement a permis un reversement à l’État de 85,1 M€ en sus des dividendes qui se sont élevés à 23,4 M€ au titre de l’exercice 2021.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Développement des entreprises et régulations Opérateurs Programme n° 134 87 -->
 
 ###### Bilan en matière de gouvernance et de pilotage stratégique
 
@@ -3061,7 +2987,6 @@ Dans le cadre de la remise aux normes des locaux abritant les archives de l’IN
 Par ailleurs, en application de la circulaire du Premier ministre du 13 avril 2022 relative aux conditions de chauffage des bâtiments de l’État, l’INPI a réalisé un bilan de la consommation énergétique de ses locaux et décidé un plan d’actions afin de sensibiliser et accompagner les agents vers la sobriété énergétique. Les mesures prises dans le cadre de ce plan ont été présentées au Conseil d’administration de l’établissement en juin 2022.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p088-t149 pages=88 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3101,7 +3026,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Développement des entreprises et régulations Opérateurs Programme n° 134 89 -->
 
 <!-- tableau id=p089-t164 pages=89 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3142,7 +3066,6 @@ La diminution de trésorerie de 41,3 M€ constatée en 2022 s’explique princ
 Ce montant correspond au solde budgétaire de l’exercice 2022 (déficit – Cf. ci-dessous tableaux dépenses et recettes).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p090-t164 pages=90 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3203,7 +3126,6 @@ Ce montant correspond au solde budgétaire de l’exercice 2022 (déficit – Cf
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Développement des entreprises et régulations Opérateurs Programme n° 134 91 -->
 
 <!-- tableau id=p091-t141 pages=91 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3251,7 +3173,6 @@ Enfin, sont venus s’ajouter à ces variations le décaissement du dividende de
 Au budget initial, une partie significative des encaissements et décaissements non budgétaires avaient été positionnés à tort en opérations au nom et pour le compte de tiers.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p092-t136 pages=92 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3301,7 +3222,6 @@ Business France déploie son activité dans le cadre d’un contrat pluriannuel 
 - la promotion de l’image économique de la France et de ses territoires à l’international.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Développement des entreprises et régulations Opérateurs Programme n° 134 93 -->
 
 Business France est au cœur de la réforme de l’internationalisation de l’économie française lancée par le Gouvernement en 2018, afin de rationaliser et de simplifier les dispositifs d’accompagnement des entreprises à l’international et de prospection des projets d’investissements étrangers, tout en dégageant des économies. Cette réforme, pilotée par Business France, s’est accompagnée d’une réorganisation de ses activités tant sur le territoire national qu’à l’étranger, du déploiement de nouveaux outils numériques et d’une collaboration et mutualisation accrues avec les divers acteurs compétents en matière d’internationalisation des entreprises (via la «  Team France Export » qui regroupe notamment les régions, Bpifrance et les chambres de commerce et d’industrie) et en matière d’attractivité (via la « Team France Invest »).
 
@@ -3350,7 +3270,6 @@ Le nombre de projets d’investissements étrangers aboutis détectés par la T
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2022 -->
 
 En 2022, Business France a bénéficié de deux subventions : 85,1 M€ en provenance du programme 134 et 4,7 M€ du programme 112 « Impulsion et coordination de la politique d’aménagement du territoire ». Par ailleurs l’opérateur a reçu un transfert de 3,6 M€ du programme 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture » au titre de la reprise des activités Sopexa/Adepta.
 
@@ -3383,7 +3302,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Développement des entreprises et régulations Opérateurs Programme n° 134 95 -->
 
 <!-- tableau id=p095-t141 pages=95 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3428,7 +3346,6 @@ En 2022, l’agence a bénéficié de subventions pour charges de service public
 Les ressources propres de Business France ont augmenté de 28 % par rapport à 2021 pour atteindre 96,7 M€ en 2022, en raison notamment (i) de l’ouverture progressive des frontières qui a entraîné la reprise de l’activité VIE en 2022, avec une hausse des ressources hors IFE de 4,2 M€, (ii) du rebond des événements collectifs notamment les salons dont le chiffre d’affaires a augmenté de 15,7 M€ par rapport à 2021, des événements B to B et des ateliers dont le chiffre d’affaires a augmenté de 0,5 M€ sur la même période, (iii) du dynamisme, soutenu par la poursuite des chèques relance export, sur les prestations individuelles dont le chiffre d’affaires a augmenté de 0,8 M€ en 2022 par rapport à 2021. Le taux de couverture (hors IFE, provisions et frais financiers) des charges par les ressources propres de l’agence s’établit à 51,7 % en 2022 (contre 47,9 % en 2021, 45,2 % en 2020 et 55,1 % en 2019).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2022 -->
 
 ###### Charges
 
@@ -3477,7 +3394,6 @@ Hors indemnités des VIE, les dépenses de fonctionnement ont augmenté de 32 %
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Développement des entreprises et régulations Opérateurs Programme n° 134 97 -->
 
 <!-- tableau id=p097-t141 pages=97 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3543,7 +3459,6 @@ Le solde budgétaire est déficitaire de 42,5 M€ en 2022, contre un excédent
 Les opérations pour compte de tiers (4,2 M€ encaissés et 4,1 M€ décaissés en 2022) correspondent essentiellement à des programmes d’accompagnement à l’export financés par les régions et gérés par Business France, ainsi qu’au volet international du dispositif Community Fund, financé sur les crédits French Tech du programme 134 et piloté par Business France.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2022 -->
 
 La trésorerie s’élève fin 2022 à 120,4 M€ dont 69,6 M€ dus aux dépôts de garantie reçus des entreprises au titre de l’activité VIE et 15 M€ au titre du plan de relance (qui ont vocation à être décaissés en 2023).
 
@@ -3577,7 +3492,6 @@ Concernant le hors plafond 2022, tel que prévu dans le budget initial 2022 de l
 # PROGRAMME 343 : Plan France Très haut débit
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Plan France Très haut débit Programme n° 343 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3604,7 +3518,6 @@ Dans la zone d’initiative publique, la très grande majorité des projets de R
 Au 30 septembre 2022 (derniers résultats disponibles), les résultats des déploiements filaires étaient satisfaisants, grâce à la mobilisation d’un mix de technologies comportant une part très majoritaire de fibre, et complété par des technologies hertziennes et satellitaires. Ces résultats permettent d’envisager la tenue de l’objectif d’un accès au THD pour tous à fin 2022. Selon les données de l’Arcep, la part de locaux éligibles à un débit supérieur à 30 Mbit/s (THD)
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Plan France Très haut débit Programme n° 343 101 -->
 
 par le biais d’une technologie filaire (FttH, câble, DSL) est passée de 74 % (31 millions de locaux) au 30 juin 2021 à 83 % (35,9 millions de locaux) au 30 septembre 2022. La croissance du THD filaire est portée par celle du FttH  : 77 % de locaux sont éligibles à la fibre optique jusqu’à l’abonné.
 
@@ -3629,7 +3542,6 @@ Le numérique a joué un rôle clé pour assurer la résilience de notre économ
 Le Gouvernement a décidé ainsi de renforcer ses investissements en lançant un nouvel appel à projets (AAP) « Plan France Très Haut Débit – Réseaux d’initiative publique (RIP) » le 8 janvier 2021.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Plan France Très haut débit Programme n° 343 Bilan stratégique PLR 2022 -->
 
 En outre, le Gouvernement a une nouvelle fois affirmé en 2022 sa volonté d’œuvrer pour l’accélération du PFTHD en soutenant la généralisation de la fibre optique (ou de débits équivalents) avec la publication le 17 avril 2022 d’un cahier des charges, permettant un mécanisme de financement du raccordement des locaux les plus complexes à couvrir. Le PFTHD va donc encore accélérer le déploiement des réseaux à THD, partout sur le territoire, et devrait parvenir à la généralisation de la fibre optique fin 2025, afin de s’assurer notamment que tous les habitants en zone rurale puissent bénéficier d’une connectivité numérique de qualité au domicile ou au travail.
 
@@ -3650,7 +3562,6 @@ Au 30 juin 2022, le dispositif comptait 18 opérateurs labellisés proposant p
 Certaines collectivités territoriales proposent une subvention complémentaire comprise entre 100 € et 600 €. Les modalités de ces subventions varient en fonction des territoires et subventionnent le reste à charge, après prise en compte de la subvention de l’État.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Plan France Très haut débit Programme n° 343 103 -->
 
 L’ensemble de ces actions permettent de s’inscrire pleinement dans l’objectif européen de la «  Gigabit Society » en 2025, qui vise l’accès à des débits d’au moins 100Mbit/s pouvant être améliorés jusqu’à 1Gbit/s pour l’ensemble des foyers européens, conformément à la feuille de route sur la boussole numérique.
 
@@ -3661,7 +3572,6 @@ L’ensemble de ces actions permettent de s’inscrire pleinement dans l’objec
 ##### INDICATEUR 1.1 : Nombre cumulé de locaux (foyers et entreprises) éligibles à la FttH au titre de l’année N dans la zone d’initiative publique France entière
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Plan France Très haut débit Programme n° 343 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3702,7 +3612,6 @@ Néanmoins, les données du T3 2022 publiées en décembre 2022 par l’Arcep �
 La dynamique soutenue de raccordements en zone d’initiative publique est amenée à se poursuivre dans les prochains trimestres.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Plan France Très haut débit Programme n° 343 105 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3741,7 +3650,6 @@ La dynamique soutenue de raccordements en zone d’initiative publique est amen�
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Plan France Très haut débit Programme n° 343 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3786,7 +3694,6 @@ La dynamique soutenue de raccordements en zone d’initiative publique est amen�
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Plan France Très haut débit Programme n° 343 107 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3836,7 +3743,6 @@ La dynamique soutenue de raccordements en zone d’initiative publique est amen�
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Plan France Très haut débit Programme n° 343 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3863,7 +3769,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Plan France Très haut débit Programme n° 343 109 -->
 
 ## Justification au premier euro
 
@@ -3909,7 +3814,6 @@ En raison d’une erreur d’imputation lors de l’engagement de l’appel de f
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Plan France Très haut débit Programme n° 343 Justification au premier euro PLR 2022 -->
 
 Une erreur matérielle dans la rédaction d’un amendement adopté en LFI pour 2022, a entraîné la minoration des autorisations d’engagement et des crédits de paiement du programme « Plan France Très haut débit » de 198 856 €. Deux virements en gestion en provenance du P305 et du P220 sont venus abonder d’autant le programme afin de rétablir l’enveloppe initialement prévue en PLF.
 
@@ -3932,7 +3836,6 @@ La deuxième loi de finances rectificative du 1er décembre 2022 et son décret 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Plan France Très haut débit Programme n° 343 111 -->
 
 <!-- tableau id=p111-t164 pages=111 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3966,7 +3869,6 @@ La deuxième loi de finances rectificative du 1er décembre 2022 et son décret 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Plan France Très haut débit Programme n° 343 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -4012,7 +3914,6 @@ Le solde de CP à verser, alors prévu en CRG2 à 300 M€, a été ramené en 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Plan France Très haut débit Programme n° 343 113 -->
 
 Au 31 décembre 2022, le solde de trésorerie de la Caisse des dépôts et consignations est de 151  240 468 € pour le programme 343 (et de 43 222 163 € pour le programme 364).
 
@@ -4057,7 +3958,6 @@ En raison d’une erreur d’imputation lors de l’engagement de l’appel de f
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Plan France Très haut débit Programme n° 343 Justification au premier euro PLR 2022 -->
 
 Une mesure de périmètre est intervenue en LFI 2022 visant à la rebudgétisation d’un montant de 22 M€ des crédits dédiés au PFTHD et présents sur le Fonds pour la société numérique.
 
@@ -4096,7 +3996,6 @@ En raison d’une erreur d’imputation lors de l’engagement de l’appel de f
 # PROGRAMME 220 : Statistiques et études économiques
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Statistiques et études économiques Programme n° 220 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4123,7 +4022,6 @@ Les difficultés de la période n’ont pas interrompu les chantiers de transfor
 Dans le cadre de la présidence de l’Union européenne, que la France a assurée au premier semestre de 2022, l’Insee a présidé les formations statistiques du Conseil européen. Cette présidence a permis de faire progresser la réflexion sur l’évolution de la loi statistique européenne (le « règlement 223 » de 2009) et de conclure un compromis avec le Parlement européen sur un règlement afférent aux statistiques agricoles.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Statistiques et études économiques Bilan stratégique Programme n° 220 117 -->
 
 2022 est aussi la dernière année du contrat pluriannuel signé en 2019 avec la direction du Budget et le secrétariat général des ministères économiques et financiers. Ce contrat a offert à l’Insee un cadre pluriannuel stable fixant des objectifs et des moyens, permettant à l’Institut d’engager dans la durée ses projets de modernisation.
 
@@ -4158,7 +4056,6 @@ L’ambition de l’Insee est d’éclairer le débat économique et social et d
 ##### INDICATEUR 3.1 : Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Statistiques et études économiques Programme n° 220 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4200,7 +4097,6 @@ En 2022, l’ensemble des tables des comptes trimestriels a pu être diffusé au
 Les engagements ont aussi été respectés en matière de diffusion des indices économiques conjoncturels. Le strict respect des dates de publication reste la cible pour l’année en cours.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Statistiques et études économiques Programme n° 220 119 -->
 
 #### OBJECTIF
 
@@ -4237,7 +4133,6 @@ Le pourcentage d’enquêtes auprès des entreprises (Insee ou SSM) utilisant le
 Concernant le pourcentage de ménages interrogés à qui on propose le mode de collecte internet pour répondre à une des enquêtes pérennes de l’Insee, la proportion progresse en 2022 pour atteindre 64 %. L’écart à la cible traduit essentiellement la consolidation de la taille des échantillons des différentes enquêtes, qui s’ajuste au cours du temps et dont dépend par construction l’indicateur. L’Insee développe par ailleurs l’utilisation d’internet pour les enquêtes qui ne sont pas réalisées chaque année, comme l’enquête Logement et qui ne sont donc pas prises en compte dans l’indicateur.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Statistiques et études économiques Programme n° 220 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Faire parler les chiffres de l'Insee et aller au-devant de tous les publics
 
@@ -4270,7 +4165,6 @@ Dans le contexte difficile de poursuite de la crise sanitaire, puis de la guerre
 L’indicateur mesurant la pertinence de l’Insee du point de vue des utilisateurs de son site s’établit à 86  % en 2022, au niveau de la cible mais en légère décroissance par rapport aux années précédentes. L’année 2022 a été marquée par le cumul de deux périodes de réserve, relatives aux élections législatives et présidentielles. Pendant 7 semaines au total, les publications de l’Insee se sont limitées aux indicateurs conjoncturels et ses experts ne sont pas intervenus dans les médias. Le nombre de répondants qui déclarent ne pas connaître l’Insee s’est ainsi accru (5 % contre moins de 2 % les années précédentes). Or, la majorité des répondants ne connaissant pas l’Insee n’exprime pas une opinion favorable.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Statistiques et études économiques Programme n° 220 121 -->
 
 ## Présentation des crédits
 
@@ -4317,7 +4211,6 @@ L’indicateur mesurant la pertinence de l’Insee du point de vue des utilisate
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Statistiques et études économiques Programme n° 220 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4356,7 +4249,6 @@ L’indicateur mesurant la pertinence de l’Insee du point de vue des utilisate
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Statistiques et études économiques Programme n° 220 123 -->
 
 <!-- tableau id=p123-t222 pages=123 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4395,7 +4287,6 @@ L’indicateur mesurant la pertinence de l’Insee du point de vue des utilisate
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Statistiques et études économiques Programme n° 220 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4435,7 +4326,6 @@ L’indicateur mesurant la pertinence de l’Insee du point de vue des utilisate
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Statistiques et études économiques Programme n° 220 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -4484,7 +4374,6 @@ L’indicateur mesurant la pertinence de l’Insee du point de vue des utilisate
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Statistiques et études économiques Programme n° 220 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p126-t136 pages=126 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -4534,7 +4423,6 @@ L’indicateur mesurant la pertinence de l’Insee du point de vue des utilisate
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Statistiques et études économiques Programme n° 220 127 -->
 
 ## Justification au premier euro
 
@@ -4567,7 +4455,6 @@ Les actions n° 01 « Infrastructures Statistiques et missions régaliennes �
 L’exécution budgétaire de l’année 2022 s’est encore vue perturbée par la crise sanitaire sur les premières semaines avant de rejoindre progressivement la structure de dépenses connue jusqu’en 2019, marquée notamment par le poids important des frais de déplacement et des dépenses liées à l’enquête annuelle de recensement. Les difficultés d’approvisionnement persistantes rencontrées par le secteur du bâtiment continuent d’entraîner des retards dans la réalisation du programme de travaux d’entretien immobilier qui justifient pour partie la sous-exécution constatée, laquelle résulte également de certains rattachements tardifs de recettes.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p128-t136 pages=128 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -4618,7 +4505,6 @@ TRANSFERTS ET VIREMENTS DE CRÉDITS
 -88 736 € en AE et en CP à destination du programme 302 « Facilitation et sécurisation des échanges » pour l’hébergement de serveurs de l’Insee dans le centre d’Osny ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Statistiques et études économiques Programme n° 220 129 -->
 
 -16 058 € en AE et en CP à destination du programme 156 « Gestion fiscale et financière de l’État et du secteur public local » dans le cadre de l’offre de services Cloud Nubo.
 
@@ -4662,7 +4548,6 @@ RÉPARTITION DE CRÉDITS :
 Les recettes perçues au titre de l’immatriculation au « Legal Entity Identifier (LEI) dont l’Insee assure la gestion pour la France sont d’un niveau comparable à l’année 2021. Cependant, le niveau des recettes perçues au titre des attributions de produits marque un recul en 2022 (-0,6 M€) qui s’explique essentiellement par la diminution du nombre de conventions payantes signées entre l’Insee et ses partenaires institutionnels.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p130-t136 pages=130 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4710,7 +4595,6 @@ Aucun mouvement de fongibilité asymétrique n’a eu lieu en 2022.
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Statistiques et études économiques Programme n° 220 131 -->
 
 En LFI 2022, le plafond autorisé d’emplois s’élevait à 5 028 équivalents temps plein travaillés (ETPT).
 
@@ -4754,7 +4638,6 @@ Toutes catégories confondues, 780,5 départs sont intervenus en 2022, dont 211,
 Les autres départs définitifs comprenant les radiations, les décès, les départs hors du programme d’agents d’autres programmes ou d’autres administrations accueillis en détachement ou en mobilité, les démissions d’agents titulaires, les démissions d’agents contractuels, les fins de contrat non suivies d’un renouvellement (qui concernent majoritairement les enquêteurs, mais également les superviseurs du recensement), et les promotions inter-catégorielles.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2022 -->
 
 Le nombre de départs constatés en 2022 est conforme aux prévisions de départ indiquées dans le PAP 2022 (781 sorties).
 
@@ -4794,7 +4677,6 @@ Les dates moyennes d’entrées sont estimées au 13 juillet pour les agents de 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Statistiques et études économiques Programme n° 220 133 -->
 
 <!-- tableau id=p133-t127 pages=133 -->
 - **Unité** : (en ETP)
@@ -4843,7 +4725,6 @@ Les enquêteurs sont affectés aux seules actions 01 et 08 et représentent 12,6
 Nombre d’apprentis pour l’année scolaire 2021-2022 : 18
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2022 -->
 
 Les effectifs d’apprentis pour l’année scolaire 2021/2022 s’élèvent à 18, en augmentation de 4 contrats au regard de la période 2020/2021 et se répartissent ainsi :
 
@@ -4903,7 +4784,6 @@ Le ratio est stable par rapport à 2021, les effectifs gérants évoluant dans l
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Statistiques et études économiques Programme n° 220 135 -->
 
 Le montant des allocations de retour à l’emploi s’est élevé à 0,93 M€ pour 179 bénéficiaires.
 
@@ -4961,7 +4841,6 @@ L’exécution des crédits de titre 2 hors CAS Pensions du programme s’est é
 - mise en œuvre de la mesure de revalorisation des débuts de carrière grilles de la catégorie B (+0,06 M€).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2022 -->
 
 - d’une sous-estimation de l’effet des mesures générales (+3,94 M€), détaillée ainsi :
 
@@ -5001,7 +4880,6 @@ Le tableau ci-dessus détaille par catégorie les coûts moyens d’entrée et d
 Il est à observer que, pour la catégorie A+, le coût des sortants est inférieur au coût global. Ceci est la conséquence de la politique d’essaimage des corps de l’Insee vers les services statistiques ministériels et autres organismes, les entrées correspondant pour une partie importante à des agents seniors alors que les sorties correspondent souvent à des agents en première partie de carrière. Par ailleurs, il convient de relever la forte volatilité de ces données, les calculs étant établis sur une très petite population et étant donc très sensibles aux profils individuels des mobilités constatées.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Statistiques et études économiques Programme n° 220 137 -->
 
 Il est à relever que, afin d’éviter une rupture de séries, les coûts pour les agents des catégories A+ et A n’intègrent pas les élèves fonctionnaires scolarisés à l’ENSAE et à l’ENSAI, transférés sur le programme 220 en 2017, mais dont la structure de rémunération diffère très sensiblement de celle des titulaires.
 
@@ -5046,7 +4924,6 @@ Au titre des mesures indemnitaires, l’exercice 2022 a vu la mise en place du p
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, …) est portée par le secrétariat général des ministères économiques et financiers. Les principaux dispositifs, montants et bénéficiaires sont présentés dans la partie « JPE » du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission «  Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p138-t164 pages=138 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5080,14 +4957,12 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Statistiques et études économiques Programme n° 220 139 -->
 
 En fin d’année 2022, le montant des restes à payer est de 47,82 M€ soit une diminution de 1,04 M€ par rapport au 31/12/2021.
 
 Cette variation est essentiellement liée à la contractualisation de baux entre l’INSEE et ses différents co-contractants. En effet, au cours de l’année 2021, de nombreux engagements (AE) ont été effectués afin de permettre notamment le renouvellement de trois baux. Ces opérations budgétaires pluriannuelles de fin d’année se sont concrétisées par des consommations de CP en 2022. En conséquence, une diminution des RAP est constatée de l’ordre de 1,04 M€.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -5129,7 +5004,6 @@ Tous les ans, les populations légales sont authentifiées par décret à la fin
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Statistiques et études économiques Programme n° 220 141 -->
 
 ##### TITRE 2 : DÉPENSES DE PERSONNEL
 
@@ -5168,7 +5042,6 @@ Les transferts aux collectivités territoriales correspondent pour l’essentiel
 Les transferts aux autres collectivités concernent des subventions à des organismes de statistiques internationaux.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p142-t178 pages=142 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Action régionale
@@ -5208,7 +5081,6 @@ Seuls les « acteurs publics en région » (APR) bénéficient d’un service 
 Au titre de cette action, 522,86 ETPT ont été consommés, répartis en 26,53 ETPT d’agents de catégorie A+, 244,96 ETPT d’agents de catégorie A, 222,20 ETPT d’agents de catégorie B et 29,16 ETPT d’agents de catégorie C. Par rapport au RAP 2021 (610,84 ETPT) les effectifs de l’action n° 06 diminuent de 87,98 ETPT, soit -14,40 %,
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Statistiques et études économiques Programme n° 220 143 -->
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT
 
@@ -5246,7 +5118,6 @@ L’action n° 08 « Information économique, démographique et sociale » re
 - les études sociales : en collaboration avec d’autres organismes d’études, l’Insee réalise des documents de synthèse sur les évolutions de la société française, la référence majeure sur ce point étant la publication annuelle « France, portrait social ».
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p144-t172 pages=144 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5289,7 +5160,6 @@ Les dépenses de fonctionnement de cette action, soit 5,1 M€ en AE et 4,9 M�
 Les dépenses d’investissement très limitées (0,02 M€ en AE et 0,07 M€ en CP) correspondent à des dépenses informatiques liées à l’urbanisation, aux métiers et à la cartographie des métiers.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Statistiques et études économiques Programme n° 220 145 -->
 
 <!-- tableau id=p145-t161 pages=145 -->
 - **Titre** : ACTION 09 – Pilotage, soutien et formation initiale
@@ -5333,7 +5203,6 @@ L’action n° 09 « Pilotage, soutien et formation initiale » recouvre le p
 Au titre de cette action, 1 269,88 ETPT ont été consommés, répartis en 105,37 ETPT d’agents de catégorie A+, 438,68 ETPT d’agents de catégorie A, 531,80 ETPT d’agents de catégorie B et 149,02 ETPT d’agents de catégorie C. Par rapport au RAP 2021 (1 286,09 ETPT), les effectifs de l’action n° 09 diminuent de 16,21 ETPT, soit -1,26 %.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2022 -->
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT
 
@@ -5386,7 +5255,6 @@ Ces dépenses correspondent à des versements à des associations de restauratio
 # PROGRAMME 305 : Stratégies économiques
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Stratégies économiques Programme n° 305 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -5413,7 +5281,6 @@ Sur le plan international, la DG Trésor a poursuivi son activité au sein des 
 Les services économiques de la DG Trésor à l’étranger ont poursuivi en 2022 leur travail en soutien de l’économie et des entreprises françaises dans le cadre de la gestion de sortie de crise Covid ou de la guerre en Ukraine.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Stratégies économiques Programme n° 305 149 -->
 
 Enfin, la DG Trésor a poursuivi ses activités en matière de gestion de la dette et de la trésorerie de l’État via l’AFT, de tutelle des opérateurs (AFD, Business France, BPI, …), de suivi des politiques publiques et engagements en matière de transition écologique et de lutte contre le réchauffement climatique, de recherche d’une fiscalité internationale juste et efficace, de renforcement de la lutte contre la criminalité financière, y compris la cybercriminalité et le terrorisme, de soutien aux pays à faibles revenus et à la réduction des inégalités et enfin de soutien à l’internationalisation des entreprises.
 
@@ -5440,7 +5307,6 @@ Enfin, la DG Trésor a poursuivi ses activités en matière de gestion de la de
 ##### INDICATEUR 3.2 : Efficience du traitement des dossiers de surendettement
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5484,7 +5350,6 @@ Prévision de croissance et d’inflation des instituts de conjoncture : Consens
 Mode de calcul : le tableau fait apparaître les écarts (en points de pourcentage) entre les prévisions de croissance du produit intérieur brut (PIB) et d’inflation effectuées par le Gouvernement d’une part, par les instituts de conjoncture d’autre part, et la réalisation constatée.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 151 -->
 
 #### INDICATEUR
 
@@ -5524,7 +5389,6 @@ Cette prévision de croissance était, à l’époque de la rédaction du RESF 2
 La prévision du RESF 2022 apparaît aujourd’hui bien supérieure à la croissance désormais envisageable pour 2022 (+1,4 point par rapport à la première estimation), du fait de l’impact sur l’activité de la guerre en Ukraine (forte inflation importée, notamment des matières premières, rebond des tensions d’approvisionnement au premier semestre, incertitude accrue notamment). Ainsi, malgré la forte résilience de l’économie française face à la dégradation de l’environnement international, notamment portée par le soutien public aux ménages et entreprises, le niveau d’activité en 2022 serait inférieur à celui prévu dans le RESF 2022.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLR 2022 -->
 
 Indicateur 1.2 : Fiabilité des prévisions de recettes fiscales
 
@@ -5567,7 +5431,6 @@ Le résultat est exprimé en pourcentage.
 [^3]: [3] Le prix du pétrole (principale variable d’hydrocarbure considéré dans les modèles) est conventionnellement gelé à sa dernière valeur connue lors de la prévision.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 153 -->
 
 #### INDICATEUR
 
@@ -5612,7 +5475,6 @@ Cet indicateur, également mis en place à compter de 2021, évalue la qualité 
 L’analyse des réponses au questionnaire montre un taux de satisfaction de 82 %, ce qui reflète une animation de la communauté d’affaires locale jugée par cette dernière plus que satisfaisante. La prévision de 75 % est donc dépassée même si le résultat est légèrement en retrait par rapport à celui de 2021 (88 %).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Assurer un traitement efficace du surendettement
 
@@ -5670,7 +5532,6 @@ Indicateur 3.1 : Délai moyen de traitement d’un dossier sur l’ensemble de 
 Les importantes mesures de simplification et d’accélération de la procédure de traitement des dossiers de surendettement, entrées en vigueur le 1er janvier 2018, ont permis de réduire de manière significative les délais de traitement des dossiers de surendettement, le délai moyen étant passé de 4,5 mois en 2019, 4 mois en 2020 et 3,6 mois en 2021.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 155 -->
 
 En 2022, il est prévu que ce délai moyen s’établisse autour de 4,5 mois. Cette prévision d’écart s’explique par des délais particulièrement courts observés en 2020 (4 mois) et 2021 (3,6 mois) résultant de circonstances exceptionnelles : i) l’effondrement des dépôts en 2020 qui a permis aux unités d’apurer leurs stocks ; ii) la modération des dépôts depuis. Pour mémoire, dès lors qu’un débiteur entre dans la procédure de surendettement, il bénéficie de tous ses effets protecteurs, quel que soit le délai d’instruction.
 
@@ -5685,7 +5546,6 @@ En l’état actuel des estimations, le coût moyen d’un dossier en 2022 est e
 Quant à la productivité, après le rebond observé en 2021 en lien avec la croissance entre 2020 et 2021 du nombre de dossiers déposés, elle est attendue à 215 dossiers par agent, soit le niveau de 2020, en lien cette fois-ci avec la baisse du nombre de dossiers déposés entre 2021 et 2022.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégies économiques Programme n° 305 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5728,7 +5588,6 @@ Quant à la productivité, après le rebond observé en 2021 en lien avec la cro
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Stratégies économiques Programme n° 305 157 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5763,7 +5622,6 @@ Quant à la productivité, après le rebond observé en 2021 en lien avec la cro
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Stratégies économiques Programme n° 305 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p158-t222 pages=158 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5801,7 +5659,6 @@ Quant à la productivité, après le rebond observé en 2021 en lien avec la cro
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Stratégies économiques Programme n° 305 159 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5849,7 +5706,6 @@ Quant à la productivité, après le rebond observé en 2021 en lien avec la cro
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Stratégies économiques Programme n° 305 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p160-t164 pages=160 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -5898,7 +5754,6 @@ Quant à la productivité, après le rebond observé en 2021 en lien avec la cro
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Stratégies économiques Programme n° 305 161 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5926,7 +5781,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -5965,7 +5819,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits du programme 305 prévus en PLF ont été concernés par le seul amendement (n° 934) du Gouvernement en 2e lecture à l’Assemblée nationale. Une erreur matérielle a toutefois entraîné une exemption du P305 du champ de cet amendement. La compensation de cette erreur est intervenue par décret de virement du 27 juin 2022 prélevant 184 k€ en AE et CP sur le programme 305 à ce titre.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Stratégies économiques Programme n° 305 163 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -5996,7 +5849,6 @@ Aucune attribution de produits n’a été constaté en 2022. Les rattachements 
 Par ailleurs, les crédits ouverts en 2022 ont été abondés par des reports d’un montant de 15,59  M€ en AE et de 11,04 M€ en CP pour les crédits généraux (arrêté du 17 mars 2022) et de 2,36 M€ en AE et 2,42 M€ en CP pour le FdC ANC (arrêté du 1er février 2022), le FdC « Développement de l’économie sociale et inclusive » n’ayant fait l’objet d’aucun report.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2022 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -6044,7 +5896,6 @@ En fin de gestion 2022, un dégel intégral de la réserve des crédits de T2 du
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Stratégies économiques Programme n° 305 165 -->
 
 <!-- tableau id=p165-t127 pages=165 -->
 - **Unité** : (en ETPT)
@@ -6088,7 +5939,6 @@ L’évolution entre 2021 et 2022 s’explique par les fortes difficultés de re
 Le nombre de mouvements s’est élevé en 2021 à 368 sorties (pour 338 prévues en PLF 2022) et 351 entrées (pour 315 prévues), soit un schéma d’emplois réalisé à hauteur de -17 ETP pour -23 prévus en LFI correspondant à un arbitrage ministériel (atténuation de 6 ETP du schéma d’emploi initial) obtenu en gestion au regard de la charge d’activité de la direction depuis la crise en Ukraine.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2022 -->
 
 Le nombre des départs à la retraite constatés (-28 ETP) est supérieur à la prévision du PLF 2022 (-29 ETP). Les autres sorties comportent 201 départs au titre des démissions d’agents contractuels ou de fins de contrat non suivies d’un renouvellement, et 133 départs au titre de la mobilité.
 
@@ -6135,7 +5985,6 @@ La ligne « autres » recouvre les effectifs de la représentation permanente 
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Stratégies économiques Programme n° 305 167 -->
 
 En 2022, la consommation d’emplois s’est élevée à 1 236,65 ETPT, dont :
 
@@ -6187,7 +6036,6 @@ Outre les agents de corps directionnel (attachés économiques (1) : décret n
 - les volontaires internationaux en administration (VIA) et les agents de droit local (ADL), affectés dans les réseaux régional et international de la DG Trésor.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p168-t126 pages=168 -->
 | Effectifs inclus dans le plafond d’emplois › Intégralement gérés | Effectifs inclus dans le plafond d’emplois › Partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | Effectifs hors plafond d’emplois › Intégralement gérés (CLD, disponibilité, etc.) | Effectifs hors plafond d’emplois › Partiellement gérés (agents en détachement sortant et en MAD entrante) |
@@ -6261,7 +6109,6 @@ Le montant des prestations relatives aux allocations d’aide au retour à l’e
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Stratégies économiques Programme n° 305 169 -->
 
 L’exécution 2022 des crédits du titre 2 hors CAS « Pensions » s’est élevée à 109,20 M€, soit +0,63 M€ par rapport à la LFI (108,57 M€). Cette légère sur-exécution s’explique principalement :
 
@@ -6286,7 +6133,6 @@ La ligne « Autres » (+0,61 M€) de la rubrique « Rebasage de dépenses a
 La ligne « Autres » (+3,80 M€) de la rubrique « Autres variations des dépenses de personnel » comprend principalement la variation du coût de l’indemnité de résidence à l’étranger (IRE) (+2,40 M€) et le complément indemnitaire d’activité (CIA) (+0,62 M€) ainsi que divers ajustements (dont +0,09 M€ au titre de l’indemnité télétravail).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2022 -->
 
 Le coût du GVT positif s’élève à +1,35 M€, soit +1,24 % de la masse salariale.
 
@@ -6338,7 +6184,6 @@ Cette variation du coût de l’indemnité de résidence à l’étranger expliq
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Stratégies économiques Programme n° 305 171 -->
 
 Les mesures catégorielles réalisées en 2022 s’élèvent à 1,04 M€, hors CAS « Pensions », soit une exécution supérieure de 0,63 M€ (+150 %) par rapport à la prévision de 0,41 M€ inscrite en LFI 2022, qui s’explique principalement par la mise en œuvre des mesures suivantes, qui n’étaient pas connues au moment de la rédaction du PAP 2022 :
 
@@ -6353,7 +6198,6 @@ Les mesures catégorielles réalisées en 2022 s’élèvent à 1,04 M€, hor
 Les dépenses d’action sociale (aide aux familles, logement, restauration, secours, etc.) sont portées par le programme 218 « Conduite et pilotage des politiques économique et financière » de la mission « Gestion des finances publiques et des ressources humaines ». Les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE de ce programme dont le responsable est la secrétaire générale des ministères économiques et financiers.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p172-t164 pages=172 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6387,7 +6231,6 @@ Les dépenses d’action sociale (aide aux familles, logement, restauration, sec
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Stratégies économiques Programme n° 305 173 -->
 
 Le montant des CP nécessaires à compter de 2023 pour couvrir les engagements non couverts au 31/12/2022 correspond notamment :
 
@@ -6404,7 +6247,6 @@ Le montant des CP nécessaires à compter de 2023 pour couvrir les engagements 
 - pour 2,7 M€ pour les engagements de l’administration centrale (y compris AFT, CIRI) à des marchés en cours (commissaires aux comptes, mises à disposition non encore remboursées, commandes de fin de gestion payées dès le début 2023, diverses factures parvenues en fin d’année 2022, etc) ainsi que des engagements relatif au dossier d’examen du renouvellement de la concession du Stade de France (qui expire en 2025).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -6451,7 +6293,6 @@ Les dépenses afférentes à cette action sont des dépenses de l’administrati
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Stratégies économiques Programme n° 305 175 -->
 
 ##### TITRE 3 - DÉPENSES DE FONCTIONNEMENT
 
@@ -6476,7 +6317,6 @@ Les contrats de performance ont été signés le 16 février 2022 avec l’IEOM 
 En 2022, les crédits consommés s’élevaient à 26,5 M€ en AE et en CP, soit un taux d’exécution des crédits ouverts en LFI de 100 %. Ils se répartissaient ainsi entre les deux instituts d’émission : 4,26 M€ au profit de l’IEDOM, principalement pour le traitement du surendettement, et 22,24 M€ au profit de I’IEOM pour les missions confiées par l’État.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2022 -->
 
 ##### Prestations intellectuelles réalisées pour le compte de l’APE (10,70 M€ en AE - 8,76 M€ après REJB* de 1,94 M€ - et 4,81 M€ en CP)
 
@@ -6515,7 +6355,6 @@ Contributions de l’État à des organismes d’études et de recherche en mati
 - à l’association Bruegel, pour un montant de 0,21 M€ en AE et CP ;
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Stratégies économiques Programme n° 305 177 -->
 
 - à l’Institut Louis Bachelier (ILB), pour un montant de 0,76 M€ en AE et CP (dont 0,06 M€ au titre d’une subvention complémentaire visant à instituer une nouvelle fondation, pour une période limitée de 2022 à 2024) ;
 
@@ -6557,7 +6396,6 @@ Constitué de 32 circonscriptions depuis le 1er septembre 2022 placées sous l�
 Ces services peuvent également être sollicités, en tant que de besoin, par les autres ministères et administrations ayant vocation à connaître de questions à caractère économique. Les services économiques exercent leur mission d’appui aux entreprises dans le respect des dispositions du décret relatif aux attributions de Business France (BF), opérateur rattaché au programme 134 « Développement des entreprises et régulations », qu’ils peuvent représenter dans les pays où BF ne dispose pas de bureau, pour l’accomplissement de ses missions à l’étranger.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p178-t152 pages=178 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6603,7 +6441,6 @@ Les dépenses d’investissement de 98 632 € en AE et 67 582 € en CP co
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Stratégies économiques Programme n° 305 179 -->
 
 Sous l’impulsion de la secrétaire d’État à l’Économie Sociale Solidaire (ESS) et Responsable (SE ESSR) placée en juillet 2020 auprès du ministre chargé de l’économie, l’action 04 du programme 305 créée en 2021 porte les crédits mobilisés par l’État sur les quatre axes suivants :
 
@@ -6645,7 +6482,6 @@ L’enveloppe est dédiée à la dématérialisation de la procédure de l’agr
 Ces dépenses de fonctionnement comprennent également des crédits destinés à l’animation des réseaux de l’ESS dans les services déconcentrés de l’État (DREETS et DEETS).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2022 -->
 
 ###### Dépenses d’intervention dans le cadre du développement de l’ESSR et du soutien à l’IIS (13,2 M€ en AE et 7,5 M€ en CP)
 
@@ -6684,14 +6520,12 @@ Le DLA accompagne les entreprises de l’ESS dans la consolidation de leur modè
 Dans ce cadre, les structures bénéficient d’un parcours d’accompagnement mis en œuvre par des chargés de mission DLA au sein d’opérateurs au niveau départemental et régional. Ces opérateurs sont désignés (au sein de chaque département et région) à travers des appels à projets de 3 ans (2020-2022), et financés par l’intermédiaire  d’un financement socle assuré par l’État et la Caisse des Dépôts, ainsi que de financement complémentaires variant selon chaque région (conseil régional, EPCI, fonds européens, etc.).
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Stratégies économiques Programme n° 305 181 -->
 
 La gestion de l’intégralité de ces crédits d’intervention est déléguée aux services déconcentrés auprès des DREETS qui attribuent, via des conventions, des subventions aux opérateurs des DLA locaux.
 
 L’écart d’exécution de 0,3 M€ entre les AE et le CP s’explique par le solde en 2022 de restes à payer sur les conventions conclues entre les DREETS et les opérateurs des DLA locaux au titre de l’année 2021.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6717,7 +6551,6 @@ L’écart d’exécution de 0,3 M€ entre les AE et le CP s’explique par le
 # PROGRAMME 367 : Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d'affectation spéciale « Participations financières de l'État »
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6740,7 +6573,6 @@ En vertu de la LFI 2022, le programme 367 a ainsi bénéficié d’une ouverture
 L’année 2022 a rapidement confirmé le principe d’une forte articulation en gestion entre le programme 367 et le CAS PFE, notamment dès le 25 mars 2022 avec l’abondement du CAS PFE depuis le programme 367 à hauteur de 1 748 M€ préalablement à une augmentation de capital de la société EDF d’un montant de 2 654 M€. Le très net ralentissement des opérations de financement auprès d’entreprises affectées par les conséquences économiques de la crise sanitaire liée à la COVID-19 d’une part, conjugué à une forte hausse des dépenses d’intervention de l’État auprès d’entreprises, principalement EDF d’autre part, a conduit l’État à adapter la gestion des crédits au plus près des besoins réels de financement des entreprises du portefeuille de l’APE.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2022 sur le compte d'affectation spéciale « Participations financières de l'État » Financement des opérations patrimoniales envisagées en 2021 et en 2022 Bilan stratégique Programme n° 367 185 -->
 
 Dans un premier temps, par le biais de l’arrêté du 25 mars 2022 portant report de crédits, 1  046 M€ ont été annulés sur le programme 358 pour report à due concurrence sur le programme 367. Cette opération était motivée par la nécessité de sécuriser le moment venu, le financement de nouvelles opérations en capital, et de maintenir tout au long de la gestion un solde comptable positif d’environ 1 350 M€ au titre des opérations hors Covid, alors même qu’aucune recette de cession n’était attendue au cours des mois suivants.
 
@@ -6749,7 +6581,6 @@ Dans un second temps, la loi n° 2022-1157 du 16 août 2022 de finances rectifi
 En définitive, le CAS PFE a bénéficié d’un abondement global à partir du programme 367 à hauteur de 11  457,10 M€ en 2022, permettant entre autres d’assurer dès son lancement le financement du rachat sur le marché des titres EDF. Si le programme 367 a ainsi pleinement rempli son rôle de sécurisation du financement des opérations patrimoniales du CAS PFE en 2022, l’État veille à ajuster au plus près la budgétisation de ce programme au regard (i) du niveau d’exécution réel constaté à chaque gestion (ii) des prévisions d’intervention du CAS PFE.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -6784,7 +6615,6 @@ En définitive, le CAS PFE a bénéficié d’un abondement global à partir du 
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2022 sur le compte d'affectation spéciale « Participations financières de l'État » Financement des opérations patrimoniales envisagées en 2021 et en 2022 Présentation des crédits et des dépenses fiscales Programme n° 367 187 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6825,7 +6655,6 @@ En définitive, le CAS PFE a bénéficié d’un abondement global à partir du 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6857,7 +6686,6 @@ En définitive, le CAS PFE a bénéficié d’un abondement global à partir du 
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2022 sur le compte d'affectation spéciale « Participations financières de l'État » Financement des opérations patrimoniales envisagées en 2021 et en 2022 Justification au premier euro Programme n° 367 189 -->
 
 ## Justification au premier euro
 
@@ -6891,7 +6719,6 @@ En définitive, le CAS PFE a bénéficié d’un abondement global à partir du 
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p190-t164 pages=190 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6925,7 +6752,6 @@ En définitive, le CAS PFE a bénéficié d’un abondement global à partir du 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2022 sur le compte d'affectation spéciale « Participations financières de l'État » Financement des opérations patrimoniales envisagées en 2021 et en 2022 Justification au premier euro Programme n° 367 191 -->
 
 ### Justification par action
 
@@ -6971,7 +6797,6 @@ Au démarrage de la gestion 2022, le programme 367 disposait :
 - D’autre part des crédits ouverts en loi de finances initiale pour 2022 à hauteur de 748 M€.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Justification au premier euro PLR 2022 -->
 
 ###### Sur ces 1 748 M€ :
 

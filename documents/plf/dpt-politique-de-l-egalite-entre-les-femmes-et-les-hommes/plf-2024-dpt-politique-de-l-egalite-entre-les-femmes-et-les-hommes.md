@@ -186,7 +186,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique de l'égalité entre les femmes et les hommes DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 ### Présentation stratégique de la politique transversale
 
@@ -227,7 +226,6 @@ Plusieurs mesures phares sont à signaler notamment :
 - La généralisation de l’accompagnement pluridisciplinaire des familles endeuillées ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 11 -->
 
 - Le déploiement dans chaque département d’une structure médico-sociale de prise en charge globale des femmes victimes de tous types de violences, adossée à un centre hospitalier, dans laquelle devra être généralisé le recueil de plainte (« maisons des femmes »).
 
@@ -276,7 +274,6 @@ Parmi les mesures phares figurent notamment :
 - L’accompagnement de 10 000 jeunes femmes désirant poursuivre des études supérieures dans les filières de la tech et du numérique ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique de l'égalité entre les femmes et les hommes DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 La dynamique du Plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027 s’inscrira dans le sillon tracé lors du quinquennat précédent par les mesures annoncées par le Président de la République dès le 25 novembre 2017 à l’occasion de la Journée internationale de lutte contre les violences à l’égard des femmes, puis lors du Comité interministériel de l’égalité entre les femmes et les hommes (CIEFH), le 8 mars 2018, et par le lancement du Grenelle des violences conjugales le 3 septembre 2019. L’action publique a continué de s’intensifier depuis, s’appuyant sur la mobilisation du Parlement.
 
@@ -291,7 +288,6 @@ En matière d’égalité professionnelle, la loi du 5 septembre 2018 pour la l
 Pour piloter son action, le ministère chargé de l’Égalité entre les femmes et les hommes et de la Lutte contre les discriminations s’appuie sur une administration centrale, la Direction générale de la cohésion sociale, et en son sein, le Service des droits des femmes et de l’égalité entre les femmes et les hommes ; dans les territoires, dans les régions et départements, en métropole comme dans les Outre-mer, sur le réseau déconcentré des droits des femmes, placé sous l’autorité des préfets. Cette organisation vise notamment à apporter des réponses au plus près des besoins de la population et à faire remonter au niveau national les initiatives inspirantes qui peuvent donner lieu à des généralisations sur le territoire national.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 13 -->
 
 En outre, le réseau interministériel des hautes et hauts fonctionnaires à l’égalité des droits (HFED), régulièrement réuni par la ministre chargée de l’Égalité entre les femmes et les hommes, constitue également un relais efficace dans tous les ministères pour la mise en œuvre des politiques d’égalité, tant en interne que dans les politiques publiques qu’ils portent. En outre, il est à noter que tous les ministères ont mis en place un Plan d’action Égalité et ont tous obtenu et conservé le label « Égalité professionnelle ». En outre, certains ministères ont mis en place des instruments de politique intégrée à l’égalité couvrant, à la fois, les mesures qu’ils mènent à l’extérieur en faveur des femmes et de leurs droits et des actions, en interne, tels que le ministère de la Culture.
 
@@ -320,7 +316,6 @@ En outre, certains crédits ne figurent plus au budget de l’État, comme ceux 
 ##### Concernant le déploiement de la politique d’égalité sur le territoire national, les crédits, comptabilisés dans le tableau récapitulatif des crédits concourant au DPT, s’établissent à 5,28 Md€ en CP, en augmentation de
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique de l'égalité entre les femmes et les hommes DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 3,36 Md€ par rapport à 2023. Cette augmentation est due essentiellement à deux facteurs : un nombre accru de programmes contributeurs à l’évaluation des crédits favorisant la politique d’égalité et surtout une augmentation des crédits évalués par certains programmes.
 
@@ -379,7 +374,6 @@ Les plus forts contributeurs au DPT Égalité en 2024 sont, en matière d’inte
 Concernant le déploiement de la politique d’égalité femmes-hommes, à l’extérieur du territoire national dans le cadre de la diplomatie féministe affirmée par la France, les crédits comptabilisés dans le tableau récapitulatif des crédits concourant au DPT s’établissent à 521,16 M€ en CP contre 449,12 M€ en CP pour 2023, en augmentation de 16 % (+72,04 M€) portés principalement par le ministère de l’Europe et des Affaires étrangères et les ministères économiques et financiers (P209 Solidarité à l’égard des pays en développement ; P110 Aide économique et financière au développement, notamment).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 15 -->
 
 Afin de retracer de la façon la plus juste possible l’effort de l’État en faveur de l’égalité entre les femmes et les hommes, le ministère chargé de l’Égalité entre les femmes et les hommes, avec la direction du budget, a accompagné chacun des ministères, en lien avec leur haute ou haut fonctionnaire à l’égalité et les services budgétaires, pour mieux comprendre et réaliser cet exercice de valorisation des actions menées, qu’elles soient intégrées à leurs politiques publiques ou menées dans le cadre de dispositifs spécifiques. Le ministère chef de file de ce DPT et la direction du budget poursuivront leurs efforts d’amélioration continue de ce document dans les prochaines années.
 
@@ -408,7 +402,6 @@ Le DPT Égalité est structuré en 6 axes :
 La politique de prévention et de lutte contre les violences sexistes et sexuelles est, par définition, transversale à différentes politiques publiques et concerne plusieurs ministères, dont le ministère de l’Égalité entre les femmes et les hommes (P137) ; le ministère de l’Intérieur et de l’Outre-mer (P176 Police nationale ; P152 Gendarmerie nationale ; P216 Conduite et pilotage des politiques de l’intérieur) ; le ministère de la Justice (P101 Accès au droit et à la justice ; P107 Administration pénitentiaire ; P310 Conduite et pilotage de la politique de la justice ; P166 Justice judiciaire), mais également les ministères en charge des Solidarités et des Familles (P124 Conduite et soutien des politiques sanitaires et sociales), de la Transition écologique et de la Cohésion des territoires (P177 Hébergement, parcours vers le logement et insertion des personnes vulnérables, P162 Interventions territoriales de l’État, P203 Infrastructures et services de transports).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique de l'égalité entre les femmes et les hommes DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Les actions mises en œuvre, lesquelles déclinent des dispositifs nationaux, s’inscrivent également dans des engagements internationaux (voir infra Axe 6 « Promouvoir les droits des femmes à l’international »).
 
@@ -441,7 +434,6 @@ Cette mobilisation, qui s’organise autour des trois axes Prévenir, Protéger,
 - Les 7 mesures complémentaires annoncées par le Premier ministre le 9 juin 2021 à la suite des rapports d’inspection sur les féminicides survenus à Mérignac et à Hayange, qui concernent la prise de plainte et le recueil de preuves pour les victimes de violences conjugales et sexuelles à l’hôpital ; le déploiement de 3 000 téléphones grave danger (TGD) début 2022 ; le plan de renforcement de la mise en œuvre des bracelets antirapprochement (BAR) ; le renforcement du contrôle de la détention et de l’acquisition des armes ; la création d’un fichier unique de suivi des auteurs de violences conjugales ; la simplification des instances locales de pilotage et de coordination des acteurs chargés de la politique de lutte contre les violences au niveau local.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 17 -->
 
 - Les 3 mesures complémentaires, annoncées le 25 novembre 2021 par le Premier ministre, pour renforcer la mise à l’abri et la protection des victimes, ainsi que la sensibilisation auprès des jeunes : la création de 1 000 nouvelles places d’hébergement en 2022 ; la disponibilité de 5 000 TGD, d’ici fin 2022, pour protéger les victimes ; la réalisation d’une semaine de l’égalité entre les filles et les garçons à l’école, à l’occasion du 8 mars 2022.
 
@@ -484,7 +476,6 @@ Le Grenelle de lutte contre les violences conjugales, et les mesures prises en p
 - Une augmentation sans précédent des crédits associés à cette politique.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique de l'égalité entre les femmes et les hommes DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Une nouvelle impulsion est aussi donnée dans le Plan interministériel pour l’égalité entre les femmes et les hommes avec notamment :
 
@@ -511,7 +502,6 @@ Afin de mieux documenter le risque de MSF en France, le ministère chargé de l�
 Par ailleurs, l’étude MSF-MAP, en cours de déploiement, permettra d’affiner ces résultats dans les départements franciliens (qui concentrent la majorité des populations les plus à risque d’excision) et d’actualiser les données nationales qui remontaient à 2014. Les résultats sont attendus d’ici la fin de l’année 2023.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 19 -->
 
 Le ministère chargé de l’Égalité entre les femmes et les hommes a par ailleurs financé des outils pédagogiques innovants sur le sexe féminin mutilé, grâce à la 3D qui rend facilement accessible l’information et la compréhension d’un sujet encore tabou dans nos sociétés Conçues et réalisées par l’association GAMS, ces vidéos mises en ligne en mai 2023 peuvent être utilisées par les travailleurs sociaux et personnels de la communauté éducative en charge des séances d’éducation à la sexualité.
 
@@ -538,7 +528,6 @@ Parce que l’éducation à la vie affective, relationnelle et sexuelle particip
 Dans le champ des médias, l’Arcom s’est vu confier, par le législateur, de nouvelles compétences en matière de contrôle de l’image des femmes dans les programmes audiovisuels, notamment les publicités. Depuis la loi du 24 juin 2020 visant à lutter contre les contenus haineux sur Internet, l’Arcom est chargé d’un observatoire de la haine en ligne. Par ailleurs, en 2022, l’association « Pour les femmes dans les médias » a lancé, en collaboration avec les ministères de la Culture et de l’Égalité entre les femmes et les hommes, une nouvelle charte sur la parité femmes-hommes dans le secteur des médias, signée par 47 structures médiatiques. À l’occasion du Forum Génération Égalité, sommet mondial sur l’égalité entre les femmes et les hommes qui s’est tenu du 30 juin au 2 juillet 2021, le ministère chargé de l’Égalité entre les femmes et les hommes s’est associé aux ministères de l’Europe et des Affaires étrangères et de la Culture pour élaborer une charte internationale d’engagements des industries culturelles et créatives en faveur de l’égalité. Celle-ci a été signée par 80 structures issues de 24 pays (ministères, entreprises, associations) qui se sont engagées sur des actions concrètes à réaliser dans les cinq prochaines années.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique de l'égalité entre les femmes et les hommes DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Concernant le sport, dans le cadre de l’organisation des Jeux Olympiques et Paralympiques de Paris en 2024, le ministère de l’Égalité entre les femmes et les hommes pilote une mesure du Plan Héritage de l’État : la création du label Terrain d’égalité, en partenariat avec le ministère des Sports et la Délégation interministérielle aux grands évènements sportifs (DIGES). Ce label s’adresse aux organisateurs de grands événements sportifs internationaux (GESI). Il vise à promouvoir l’égalité entre les femmes et les hommes, d’une part, et à prévenir et lutter contre les discriminations et les violences sexistes et sexuelles dans le domaine de l’événementiel sportif, d’autre part. Ce label, annoncé officiellement en mars 2022 par les ministres de l’égalité et des sports, a été ouvert aux candidatures en juin 2023.
 
@@ -553,7 +542,6 @@ L’espérance de vie en bonne santé à la naissance, qui tient compte de la su
 En amont de l’élaboration de la nouvelle Stratégie nationale de santé (SNS) par le Gouvernement, le Haut Conseil de la Santé publique a produit en mars 2023 une analyse des principaux problèmes de santé de la population et détermine des domaines d’action prioritaires et des objectifs pour les cinq années à venir, à la demande du Secrétariat général des ministères chargés des affaires sociales (SGMAS) et de la Direction générale de la santé (DGS). Il préconise notamment de prendre en compte le sexe et le genre pour mieux soigner.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 21 -->
 
 Si la mortalité des hommes causée par le tabac est en recul depuis ces dernières années, celle des femmes, en revanche, connaît une croissance continue. Entre 2000 et 2015, le nombre de décès attribuables au tabac a doublé chez les femmes, passant d’environ 8 000 (3,1 % de tous les décès chez la femme à près de 20 000 décès (6,9 %) : un décès sur 14 parmi les femmes est attribuable au tabac. Le cancer du poumon a augmenté de 71 % chez les femmes entre 2000 et 2014 – il a baissé de 15 % chez les hommes en France. Les femmes touchées ont majoritairement entre 55 et 74 ans où la mortalité est actuellement supérieure à celle par cancer du sein.
 
@@ -566,7 +554,6 @@ Dans le domaine de la santé sexuelle, bien que la France occupe la première pl
 Dans le domaine de la lutte contre le cancer : avec environ 3 000 nouveaux cas par an, le cancer du col de l’utérus représente le 12e cancer le plus fréquent chez les femmes en France, responsable de 1 100 décès chaque année. La prévention du cancer du col de l’utérus repose sur la vaccination des adolescents dès 11 ans, puis sur la réalisation d’un dépistage de 25 à 65 ans. Aujourd’hui, ce cancer touche prioritairement des femmes en situation de précarité qui se font moins dépister. L’enjeu est de permettre à ces femmes, les plus à risque de développer un cancer, d’accéder à ce dépistage. Le programme vise à toucher 40 % des femmes ne réalisant pas spontanément un dépistage, soit 7 millions de femmes. Il est prévu de lancer une campagne de vaccination contre le HPV gratuite généralisée dans les collèges, pour tous les élèves à la rentrée scolaire 2023-2024 dans les classes de 5e. Le cancer du sein est le cancer le plus fréquent chez la femme et la première cause de décès par cancer chez la femme. En 2023, on compte plus de 61 214 nouveaux cas annuels estimés et environ 12 100 décès recensés en 2018. On estime qu’une femme sur 8 sera confrontée à cette maladie au cours de sa vie. Le dépistage organisé garantit, à chaque femme, un égal accès au dépistage sur l’ensemble du territoire avec un niveau de qualité élevé. La mammographie de dépistage est prise en charge à 100 % par l’Assurance maladie.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique de l'égalité entre les femmes et les hommes DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Les maladies cardio-neurovasculaires (CNV) et leurs complications sont la deuxième cause de mortalité en France, avec plus de 140 000 décès chaque année. Elles sont la première cause de décès chez les personnes très âgées (85 ans et +) et première cause de décès chez les femmes tous âges confondus. En 2022, la direction générale de la santé soutient la semaine nationale de prévention de la Fédération Française des Diabétiques, qui portera plus particulièrement sur le double risque du diabète et du tabagisme.
 
@@ -587,7 +574,6 @@ Ce pan essentiel de l’égalité entre les femmes et les hommes est porté, dan
 Le ministère chargé du Travail/Emploi est également très impliqué, mais les programmes concernés sont décomptés dans l’axe 5 Agir contre la pauvreté et l’exclusion sociale.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 23 -->
 
 La stratégie déployée à l’échelle interministérielle repose sur l’implication des partenaires sociaux et par le vote de lois structurantes, dont la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel qui, sur l’égalité salariale femmes-hommes, oblige à passer d’une obligation de moyens à une obligation de résultats, par la mise en place de l’Index égalité professionnelle entre les femmes et les hommes, assortie de pénalités financières conséquentes. L’obligation de calcul de l’index concerne toutes les entreprises d’au moins 50 salariés depuis le
 
@@ -614,7 +600,6 @@ Le Label Égalité professionnelle entre les femmes et les hommes, créé en 200
 Représentant 20 % de l’emploi en France (5,53 millions d’agents publics, dont 62 % de femmes), la fonction publique se doit d’être exemplaire en matière d’égalité professionnelle, de façon à favoriser la cohésion sociale et à être représentative de la société qu’elle sert. La loi du 6 août 2019 de transformation de la fonction publique est venue renforcer les engagements et les obligations des employeurs publics, avec notamment : l’obligation, pour les employeurs publics, d’élaborer et de mettre en œuvre un plan d’action égalité professionnelle assortie des pénalités en cas de non-respect, l’obligation de mettre en place un dispositif de signalement des violences sexuelles et sexistes, la suppression du jour de carence pour les congés maladie des femmes enceintes, l’extension du dispositif des nominations équilibrées, la reconnaissance de l’état de grossesse comme critère de discrimination au sein du statut général des fonctionnaires, etc.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique de l'égalité entre les femmes et les hommes DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Pour favoriser l’autonomie économique des femmes, en 2021, le ministère chargé de l’Égalité entre les femmes et les hommes a lancé un premier appel à projets avec un budget de 500 000 € dont l’objectif était de valoriser des actions innovantes en matière d’autonomie et d’insertion économiques par l’entrepreneuriat, par l’insertion des femmes les plus éloignées du marché du travail, par la promotion de la mixité dans les métiers de l’environnement, du numérique, du bâtiment ou de l’aéronautique. 16 projets innovants et ambitieux ont été financés sur l’ensemble du territoire national. En 2022, un nouvel appel à projet, doté d’un budget de 1 M€, a permis de financer 28 structures sur tout le territoire national (Outre-mer compris). Fin 2022, le ministère a également soutenu des projets de prévention et de lutte contre les violences sexistes et sexuelles au travail à hauteur de 800 000 euros.
 
@@ -629,7 +614,6 @@ Le Palmarès de la féminisation des instances dirigeantes du SBF 120 a pour obj
 La création d’entreprises par les femmes reste encore modeste en France, ce qui nuit à la réussite économique de notre pays : 33 % des créateurs d’entreprises sont des femmes et leurs projets sont plus réduits. Les politiques de soutien à l’entrepreneuriat sont multiples : Plan esprit d’entreprendre du MESRI pour les jeunes ; programme « Entrepreneuriat pour tous » de Bpifrance pour les habitants des territoires fragiles ; Semaines de sensibilisation des jeunes – Femmes et entreprenariat, lancées à l’initiative de l’association 100 000 entrepreneurs en collaboration avec plusieurs ministères dont le ministère chargé de l’Égalité entre les femmes et les hommes et le ministère de l’Éducation nationale et de la Jeunesse. Toutes ces actions ont un impact significatif sur le soutien à l’entrepreneuriat féminin puisque l’enjeu de mixité y est intégré.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 25 -->
 
 Initié il y a dix ans sous forme d’expérimentation, les « plans d’actions régionaux » pour l’entreprenariat des femmes (PAREF) ont été pérennisés en 2017 puis renforcés. L’État et la Caisse des dépôts (CDC) ont souhaité intensifier leurs efforts en signant un nouvel accord-cadre 2018-2020 et en y associant deux réseaux bancaires :
 
@@ -662,7 +646,6 @@ Pour permettre une plus grande cohérence de la politique à l’échelle de l�
 Par ailleurs, cette culture de l’égalité a vocation à s’intégrer désormais dans les Journées Défense et citoyenneté à laquelle participent les jeunes de 16 à 25 ans, ainsi que dans le Service National Universel (SNU) porté par le programme P163 « Jeunesse et vie associative » de la mission « Sport, jeunesse et vie associative », lancé en 2019 pour des jeunes volontaires de 15 à 17 ans. Parmi les thématiques abordées lors de la phase de cohésion, l’égalité femmes-hommes est traitée dans le module « citoyenneté et institutions nationales et européennes ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique de l'égalité entre les femmes et les hommes DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Le service civique s’inscrit dans un objectif de développement des politiques de jeunesse innovantes en favorisant notamment l’insertion des jeunes dans la cité à travers leur engagement, tout en leur permettant de développer leurs compétences dans un continuum éducatif. Il a vocation à faire émerger une génération de citoyennes et citoyens engagés, souhaitant consacrer du temps au service de la collectivité, à travers une expérience reconnue et valorisée dans leur parcours d’insertion dans la société.
 
@@ -685,7 +668,6 @@ Les inégalités entre les femmes et les hommes, régulièrement constatées, r�
 Le Président de la République a annoncé, le 13 septembre 2018, une nouvelle stratégie de prévention et de lutte contre la pauvreté qui porte deux ambitions majeures d’investissement social : dans l’Éducation et la formation, d’une part, dans l’accompagnement et l’émancipation sociale par l’emploi, d’autre part.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 27 -->
 
 Outre les programmes des ministères de l’Égalité femmes-hommes et de l’Éducation nationale (voir l’Axe 1), les ministères portant principalement cet axe d’action sont, principalement, ceux en charge de la Solidarité (P304 Inclusion sociale et protection des personnes), de l’Emploi (P102 Accès et retour à l’emploi) et de l’Outre-mer (P138 Emploi outre-mer).
 
@@ -708,7 +690,6 @@ Concernant les personnes âgées, la dernière hausse du minimum vieillesse, en 
 La santé menstruelle et l’accès à des protections périodiques constituent un sujet majeur d’égalité entre les femmes et les hommes. Selon une étude Opinion Way pour Règles élémentaires de 2023, près de 4 millions de femmes âgées de 18 à 50 ans seraient concernées par la précarité menstruelle. 44 % des 18-24 ans auraient des difficultés à se procurer des protections en quantité suffisantes et 330 000 jeunes n’ont régulièrement pas accès à des protections périodiques. Une enveloppe de 5 M€ a été dédiée à cet effet, pour atteindre des publics spécifiques et précaires : les femmes détenues ; les femmes en situation de précarité et les élèves du secondaire dans les quartiers prioritaires ou ruraux. En outre, le programme 137 finance des expérimentations dans différents établissements scolaires (à hauteur de 300 000 euros en 2022, montant renouvelé en 2023) qui visent à sensibiliser les jeunes collégiens et collégiennes en mettant à leur disposition des protections périodiques gratuites. La Première ministre a d’ores et déjà annoncé que ce budget serait doublé d’ici 2026, ce qui devrait être arbitré dans le cadre du Pacte des Solidarités. Cette mesure figure parmi les mesures phare du Plan interministériel de 2023 de même que le remboursement des protections périodiques réutilisables vendues en pharmacie jusqu’à 25 ans d’ici 2024.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique de l'égalité entre les femmes et les hommes DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 L’article 10 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat a acté la déconjugalisation de l’AAH en excluant les ressources du conjoint de la base-ressource utilisée pour le calcul de son montant et en supprimant la majoration du plafond de ressources applicable aux couples. La disposition prévoit également un maintien du calcul actuel de la prestation pour les bénéficiaires en couple qui seraient perdants à la déconjugalisation, afin de ne pas les pénaliser. La déconjugalisation de l’AAH (P157) bénéficiera à 120 000 allocataires (dont 80 000 nouveaux entrants dans la prestation) pour un gain moyen de
 
@@ -727,7 +708,6 @@ Pendant la présidence française du Conseil de l’Union européenne (PFUE), la
 En ce qui concerne l’action extérieure de l’Union européenne, la Commission européenne et le haut représentant de l’Union, pour les affaires étrangères et la politique de sécurité, ont présenté, en novembre 2020, le nouveau plan d’action de l’UE sur l’égalité des sexes et l’émancipation des femmes dans l’action extérieure 2021–2025 (GAP III). Il vise à accélérer les progrès en matière d’émancipation des femmes et des filles, tout en sauvegardant les gains réalisés en matière d’égalité entre les femmes et les hommes, tout au long des 25 années ayant suivi l’adoption de la déclaration et du programme d’action de Pékin.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 29 -->
 
 La France promeut, en outre, l’adhésion du plus grand nombre d’États à la convention du Conseil de l’Europe sur la prévention et la lutte contre la violence à l’égard des femmes et la violence domestique : la « Convention d’Istanbul  ». Elle a soutenu avec succès la ratification de la Convention par l’Union européenne, obtenue en juin 2023.
 
@@ -750,7 +730,6 @@ La promotion de l’égalité de genre est également une priorité de l’agend
 [^2]: [2] Les deux nouveaux programmes sont le 308 (Protection des droits et libertés) et le 624 (Pilotage et ressources humaines, des Services de la Première ministre.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique de l'égalité entre les femmes et les hommes DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 ##### RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -831,7 +810,6 @@ OBJECTIF DPT-76 : Augmenter la part des femmes dans les formations et stages fin
 OBJECTIF DPT-73 : Améliorer la mobilité des étudiantes étrangères vers les universités françaises
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Évaluation des crédits consacrés à la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 31 -->
 
 ### Évaluation des crédits consacrés à la politique transversale
 
@@ -896,10 +874,8 @@ OBJECTIF DPT-73 : Améliorer la mobilité des étudiantes étrangères vers les 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique de l'égalité entre les femmes et les hommes DPT Évaluation des crédits consacrés à la politique transversale PLF 2024 -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Évaluation des crédits consacrés à la politique transversale Politique de l'égalité entre les femmes et les hommes DPT 33 -->
 
 ##### AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -930,7 +906,6 @@ P109 Aide à l'accès au logement
 # Égalité entre les femmes et les hommes
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique de l'égalité entre les femmes et les hommes DPT Egalité entre les femmes et les hommes PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -953,7 +928,6 @@ Dans ce cadre, un indicateur permet de suivre les engagements contractuels défi
 [^1]: [1] sauf 1er janvier, 1er mai et 25 décembre
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Egalité entre les femmes et les hommes DPT 37 -->
 
 #### INDICATEUR P137-2680-2859
 
@@ -990,7 +964,6 @@ Faisant suite aux travaux engagés depuis 2022 par la FNSF pour stabiliser l’�
 L’égalité professionnelle s’inscrit dans les priorités du Plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027, présenté par la Première ministre le 8 mars 2023, dont le pilotage a été confié à la ministre chargée de l’Égalité entre les femmes et les hommes et de la Lutte contre les discriminations Sur les territoires, cette politique est mise en œuvre sous l’égide des préfets de région par les délégations régionales aux droits des femmes (DRDFE) et les Directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS). Compte tenu des compétences en matière de développement économique confiées aux présidents de région, les actions en faveur de l’égalité professionnelle et de l’autonomie économique des femmes s’inscrivent logiquement dans des partenariats avec les régions avec par exemple la conclusion de plans d’actions régionaux en faveur de l’entrepreneuriat des femmes (PAREF).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique de l'égalité entre les femmes et les hommes DPT Egalité entre les femmes et les hommes PLF 2024 -->
 
 Les crédits du programme 137 permettent d’impulser des projets, en partenariat avec des collectivités et des acteurs sociaux locaux, notamment en matière de développement de l’entrepreneuriat des femmes, d’insertion professionnelle notamment des femmes les plus éloignées de l’emploi ou encore d’accroissement de la mixité des filières, en particulier, dans les secteurs professionnels en tension et/ou d’avenir comme le secteur du numérique.
 
@@ -1009,7 +982,6 @@ Les administrations en charge de l’égalité professionnelle et salariale insc
 Les crédits du programme 137 favorisent et accroissent la mobilisation des acteurs (les employeurs, les branches professionnelles, les partenaires sociaux, les associations, les organismes de formations et les usagers eux-mêmes, femmes et hommes), exerçant ainsi un effet de levier opérationnel et financier.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Egalité entre les femmes et les hommes DPT 39 -->
 
 #### INDICATEUR P137-12569-14892
 
@@ -1037,7 +1009,6 @@ L’indicateur relatif au pourcentage des crédits du programme 137 engagés dan
 Le second sous-indicateur qui porte sur la part des crédits du programme 137 dans les projets locaux non financés par du FSE, correspond à l’objectif d’un engagement à hauteur de 40 %. L’objectif est de concentrer les financements du programme 137 sur des projets robustes. Ils feront l’objet d’évaluation. Le soutien à un nombre trop important d’initiatives pour de faibles montants sera évité.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique de l'égalité entre les femmes et les hommes DPT Egalité entre les femmes et les hommes PLF 2024 -->
 
 ### Programmes concourant à la politique transversale de cet axe
 
@@ -1074,7 +1045,6 @@ L’État porte les engagements de la grande cause en poursuivant son action pou
 - L’insertion professionnelle des femmes, notamment par la création d’entreprises, et le développement de la mixité des métiers et des filières professionnelles dans le secteur privé comme dans la fonction publique.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Egalité entre les femmes et les hommes DPT 41 -->
 
 L’affectation de l’aide universelle d’urgence pour les victimes de violences conjugales ainsi que des crédits s’y attachant sur le P137 a également impliqué la création d’une nouvelle action 26 « Aide universelle d’urgence pour les personnes victimes de violences conjugales », faisant suite à un précédent changement de nomenclature intervenu en PLF 2022 instaurant l’action 24 « Accès aux droits et égalité professionnelle » et l’action 25 « Prévention et lutte contre les violences et la prostitution ».
 
@@ -1097,7 +1067,6 @@ De même, en 2022 et 2023, des crédits supplémentaires ont été attribués en
 L’autonomie économique des femmes constitue un enjeu sociétal, social et économique. Cette autonomie économique s’appuie sur les progrès à poursuivre en matière d’égalité salariale entre les femmes et les hommes. La loi du 5 septembre 2018 pour la Liberté de choisir son avenir professionnel a permis, avec l’Index de l’égalité professionnelle entre les femmes et les hommes, le passage d’une obligation de moyens à une obligation de résultats autour de grands objectifs à la fois réalistes et ambitieux : la suppression des écarts de salaire entre les femmes et les hommes, à poste et âge comparable ; la même chance d’avoir une augmentation pour les femmes que pour les hommes ; la même chance d’obtenir une promotion pour les femmes que pour les hommes ; toutes les salariées augmentées à leur retour de congé maternité, dès lors que des augmentations ont été données en leur absence, au moins quatre femmes ou hommes dans les 10 plus hautes rémunérations. La loi Rixain du 24 décembre 2021 : « Accélérer la participation des femmes à la vie économique et professionnelle » complète le dispositif législatif et donne un nouveau coup d’accélérateur en matière d’égalité femmes hommes en instaurant notamment une obligation de communication renforcée autour de l’index d’égalité femmes-hommes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique de l'égalité entre les femmes et les hommes DPT Egalité entre les femmes et les hommes PLF 2024 -->
 
 Il s’agira durant la période 2023-2025 de continuer de mieux faire connaître l’Index, tant auprès des chefs d’entreprise et des responsables de ressources humaines que des salariés afin qu’ils en saisissent toute la portée pour leur entreprise, et d’accompagner les entreprises à améliorer leur résultat. Un meilleur accès des femmes aux fonctions dirigeantes sera aussi visé, en s’appuyant notamment sur l’application progressive de la loi 2021-1774 du 24 décembre 2021 visant à accélérer l’égalité économique et professionnelle.
 
@@ -1120,7 +1089,6 @@ De 2023 à 2025, ce soutien sera accru grâce au financement de permanences d’
 Plus largement, la diffusion de la culture de l’égalité entre femmes et hommes sera réaffirmée et ceci dès le plus jeune âge et auprès de l’ensemble de la société française, au travers de multiples actions de sensibilisation : actions menées au sein de l’éducation nationale lors du choix de l’orientation scolaire afin que les filles ne soient pas cantonnées à un nombre restreint de métiers, sur le respect de l’autre, l’égalité entre filles et garçons, l’éducation à la sexualité, la lutte contre les diverses formes de violences et notamment le cyber harcèlement avec le soutien de projets menés par des associations (concours pour les élèves, plateformes de ressources, etc.), mais également dans le cadre du service national universel (SNU) avec l’introduction de la thématique de l’égalité femmes/hommes dans le module « citoyenneté et institution » ou via le service civique…
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Egalité entre les femmes et les hommes DPT 43 -->
 
 Si les actions en faveur de la culture de l’égalité entre femmes et hommes seront poursuivies dans tous les secteurs de la vie économique et culturelle, avec les associations et les professionnels sectoriels (exemple  : charte sur femmes dans les médias), un effort particulier est produit depuis 2021 dans le domaine des sports avec la création d’un label « Terrain d’égalité », dans le cadre du programme national « Héritage 2024 », visant à faire des Jeux olympiques et paralympiques de Paris 2024 les premiers jeux égalitaires.
 
@@ -1141,7 +1109,6 @@ Enfin, le ministère en charge de l’Égalité organise des campagnes de commun
 # AXE 1 : Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 ### Présentation
 
@@ -1168,7 +1135,6 @@ A l’instar de 2021, 12 enfants mineurs sont décédés dans la sphère familia
 64 départements et collectivités d’outre-mer (60 %) sur 107 enregistrent au moins un décès.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 47 -->
 
 Ces faits représentent 18 % (19 % en 2021 et 18 % en 2020) de l’ensemble des homicides non crapuleux et violences volontaires ayant entraîné la mort sans intention de la donner enregistrés en France en 2022 en 2022 (818 cas recensés)
 
@@ -1203,7 +1169,6 @@ Dès 2017 ans, le Gouvernement a agi avec détermination contre ce fléau que co
 Mais face au nombre de féminicides et pour aller plus loin collectivement, le Gouvernement a organisé le premier Grenelle contre les violences conjugales, lancé le 3 septembre 2019 par le Premier ministre en présence de 11 ministres et secrétaires d’État. Jusqu’au 25 novembre, ce Grenelle des violences conjugales a mobilisé au plan national membres du Gouvernement, élus, experts, administrations, citoyens, associations, institutions, professionnels (policiers, gendarmes, magistrats, travailleurs sociaux, professionnels de santé, enseignants, responsables de centres d’hébergements…).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 11 groupes de travail spécifiques ont travaillé sur des thèmes majeurs : les violences intrafamiliales, l’éducation et la prévention, la santé, le monde du travail, les territoires ultramarins, le handicap, l’accueil en commissariat et gendarmerie, l’hébergement, la justice, les violences psychologiques et l’emprise, les violences économiques. Plus de 180 événements ont eu lieu sur tout le territoire, organisés par les préfets, les procureurs de la République, les directeurs des Agences régionales de santé, les recteurs, les parlementaires, avec l’appui du réseau déconcentré des droits des femmes et de l’égalité entre les femmes et les hommes.
 
@@ -1238,7 +1203,6 @@ Dans ce cadre, plusieurs mesures ont été réalisées, telles que :
 - la création de postes supplémentaires d’intervenants sociaux dans les services de police et de gendarmerie;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 49 -->
 
 - la construction et la mise en place d’une méthode de retour d’expérience pour chaque dossier d’homicide conjugal, à la suite du rapport de l’Inspection générale de la Justice sur les homicides conjugaux de 2015 et 2016 ;
 
@@ -1281,7 +1245,6 @@ En 2022, 13 895 personnes ont été orientées vers les CPCA. 90 % d’auteurs
 Elles ont été renforcées le 25 novembre 2021 par l’annonce du Premier ministre de 3 mesures complémentaires : la création de 1 000 nouvelles places d’hébergement en 2022, avec un financement équivalent à celui prévu en 2021 afin de permettre un accompagnement de qualité ; la disponibilité de 5000 TGD d’ici fin 2022 pour protéger les victimes ; la réalisation d’une semaine de l’égalité entre les filles et les garçons à l’école à l’occasion du 8 mars 2022 pour mobiliser les enseignants et les élèves autour de projets forts sur l’égalité entre les filles et les garçons et en appréhender les différentes facettes .
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 Aujourd’hui 100 % des 54 mesures issues du Grenelle sont engagées ; 87 % d’entre elles sont d’ores et déjà effectives (47 mesures), à l’instar de l’évolution du fonctionnement du 3919 vers le H24 en juin 2021 ou bien encore le déploiement de bracelets anti-rapprochement ; 13 % sont en cours de réalisation, telles le déploiement d’unités dédiées à la prise en charge sanitaire des femmes victimes de violences dans tous les départements.
 
@@ -1320,7 +1283,6 @@ Le Grenelle de lutte contre les violences conjugales, les mesures prises en part
 - Le développement d’une culture de l’évaluation et du résultat retenue (la lutte contre les violences conjugales fait notamment partie des politiques prioritaires du Gouvernement (PPG) avec 6 indicateurs associés, après avoir figuré depuis parmi la liste des réformes prioritaires de l’État)
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 51 -->
 
 - Une augmentation sans précédent des crédits associés à cette politique.
 
@@ -1347,7 +1309,6 @@ Afin d’offrir au plus près des lieux de vie des femmes une première écoute 
 Expérimentés depuis 2020 dans les Hauts-de-France, les points d’écoute itinérants se déplacent dans les zones enclavées ou isolées avec des professionnels formés aux enjeux d’égalité femmes-hommes, en collaboration avec les structures de proximité (associations, communes, centres sociaux, etc.).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 Fort de leur succès, le dispositif a été déployé dans d’autres régions avec le soutien du ministère chargé de l’Égalité entre les femmes et les hommes. Ainsi, 33 vans itinérants sillonneront nos territoires d’ici la fin de l’année 2023.
 
@@ -1380,7 +1341,6 @@ Pour lutter contre les violences sexistes et sexuelles, plusieurs textes législ
 - Loi du 3 août 2018 renforçant la lutte contre les violences sexuelles et sexistes, notamment par la création de nouvelles infractions pour lutter contre les nouvelles formes d’agression : le délai de prescription à 30 ans pour les crimes sexuels commis sur mineurs, le renforcement de la protection des mineurs face aux agressions sexuelles et viols commis par un majeur, la création d’une infraction pour verbaliser le harcèlement de rue, la lutte contre les nouvelles formes d’agression : « raids numériques » sur les réseaux sociaux, upskirting ou voyeurisme, drogue du viol.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 53 -->
 
 - Loi du 1er août 2018 pour la liberté de choisir son avenir professionnel qui consacre son chapitre IV à l’égalité de rémunération entre les femmes et les hommes et à la lutte contre les violences sexuelles et les agissements sexistes au travail. Selon l’enquête Virage conduite en 2015, sur la tranche d’âge 20-69 ans, 1 femme en emploi sur 40 a été confrontée à une situation de harcèlement sexuel au travail au cours de l’année et 1 sur 100 à une forme d’agression sexuelle (hors viol et tentative de viol).
 
@@ -1419,7 +1379,6 @@ Elle est complétée par la loi n° 2020-936 du 30 juillet 2020 visant à prot�
 - Permettre au médecin de signaler aux autorités compétentes des faits de violence exercées au sein du couple lorsqu’il existe des éléments laissant craindre que la victime majeure se trouve sous l’emprise de l’auteur et qu’elle est en danger immédiat. Le professionnel de santé doit s’efforcer d’obtenir l’accord de la victime. En cas d’impossibilité d’obtenir cet accord, il doit l’informer du signalement fait au procureur de la République ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 - Renforcer la répression de certains agissements comme le harcèlement au sein du couple ou encore la lutte contre l’exposition de mineurs à la pornographie.
 
@@ -1442,7 +1401,6 @@ Il est rappelé que l’Office central pour la répression de la traite des êtr
 Ainsi, via la loi de 2016, un renforcement de l’accompagnement des personnes prostituées a été mis en œuvre : il s’appuie sur la création d’un parcours de sortie de la prostitution et d’insertion sociale et professionnelle. Toute personne majeure victime de prostitution, de proxénétisme ou d’exploitation sexuelle peut bénéficier d’un accompagnement adapté assuré par des associations agréées à cet effet. Une commission présidée par le préfet est créée dans chaque département. Elle a pour mission de coordonner l’action départementale en matière de prévention et de lutte contre la prostitution d’une part, et de rendre un avis sur les demandes d’engagement dans un parcours de sortie de la prostitution qui lui sont soumises d’autre part.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 55 -->
 
 L’entrée dans le parcours de sortie fait l’objet d’une autorisation du préfet de département et conditionne l’ouverture de droits spécifiques créés par la loi :
 
@@ -1473,7 +1431,6 @@ L’accompagnement social des personnes en situation ou en risque de prostitutio
 Le ministère de l’éducation nationale et de la jeunesse contribue à la prévention et à la protection par le biais à la fois des séances d’éducation à la sexualité, mais aussi par la publication de ressources comme le guide de lutte contre la prostitution des mineurs (qui rappelle également la procédure de signalement) et le travail avec les associations.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 ##### 3) Un engagement interministériel pour lutter contre le sexisme, les violences sexistes et sexuelles
 
@@ -1496,7 +1453,6 @@ Pendant la crise sanitaire de la Covid-19, une mission parlementaire a été con
 En outre, le ministère de l’Égalité entre les femmes et les hommes a apporté son soutien en 2020-2021 au volet français d’une étude mondiale sur la place des femmes dans les médias (Global Media Monitoring Project - GMMP) qui a lieu tous les 5 ans, permettant d’évaluer les médias d’information français (corpus numérique, radio, audio-visuel, écrit) sous l’angle des sexo-spécificités. Les résultats de cette étude ont permis de prendre la mesure des efforts qui restent à faire : les femmes représentent moins de 40 % des journalistes et moins de 30 % des sujets des nouvelles. Par ailleurs les femmes présentes aux infos sont pour la plupart des femmes « ordinaires » ; elles ne représentent qu’un quart des expert.es.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 57 -->
 
 Enfin, à l’occasion du Forum Génération Égalité, sommet mondial sur l’égalité entre les femmes et les hommes qui s’est tenu du 30 juin au 2 juillet 2021, le ministère chargé de l’Égalité entre les femmes et les hommes s’est associé aux ministères de l’Europe et des Affaires étrangères et de la Culture pour élaborer une charte internationale d’engagements des industries culturelles et créatives en faveur de l’égalité. Celle-ci a été signée par 80 structures issues de 24 pays (ministères, entreprises, associations) qui se sont engagées sur des actions concrètes à réaliser dans les cinq prochaines années.
 
@@ -1517,7 +1473,6 @@ Depuis 2020, le ministère des Sports pilote un plan national de prévention con
 - Le renforcement des moyens destinés à sécuriser les clubs pour repérer et écarter les auteurs mais aussi signaler et sanctionner les comportements violents ou inappropriés. Une cellule de traitement des signalements a d’ailleurs été créée et mise à disposition des acteurs du sport : signal-sports@sports.gouv.fr
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 Le ministère de l’égalité entre les femmes et les hommes est régulièrement associé à ces travaux.
 
@@ -1540,7 +1495,6 @@ Les systèmes d’information existants ne permettent pas de rendre compte de ma
 Il est à noter qu’un accompagnement des collectivités locales sur ce sujet est organisé par l’association Centre Hubertine Auclert, subventionnée par le P. 137, qui, entre autres documents de travail, diffuse le guide « Agir efficacement contre les violences faites aux femmes au niveau local ».
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 59 -->
 
 De même, l’article 61 de la loi du 4 août 2014 sur l’égalité réelle entre les femmes et les hommes prescrit aux collectivités territoriales et aux établissements publics de coopération intercommunale (EPCI) à fiscalité propre de plus de 20 000 habitants de présenter, préalablement aux débats sur le projet de budget, un rapport sur la situation en matière d’égalité entre les femmes et les hommes intéressant le fonctionnement de la collectivité, les politiques qu’elle mène sur son territoire et les orientations et programmes de nature à améliorer cette situation. La lutte contre les violences sexistes et sexuelles doit y figurer.
 
@@ -1565,7 +1519,6 @@ https ://www.interieur.gouv.fr/Interstats/Publications/Hors-collection/Insecuri
 [^6]: [6] Une approche statistique du harcèlement sexuel à partir des données de l’enquête Virage
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -1602,7 +1555,6 @@ L’augmentation des moyens de la FNSF, compte tenu de l’évolution du fonctio
 Faisant suite aux travaux engagés depuis 2022 par la FNSF pour stabiliser l’équipe d’écoutantes et la dimensionner au mieux au trafic d’appels, cet objectif est désormais rehaussé pour 2024 (85  % contre 75 %). Concomitamment aux moyens supplémentaires qui ont été attribués dès 2023 à la FNSF, dans le cadre de son projet de renforcement du fonctionnement de la plateforme, une plus grande progression de l’objectif de qualité de service est en outre visée sur la période 2024-2025 (95 %).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 61 -->
 
 #### OBJECTIF DPT-65 Faire respecter l'école, améliorer le climat scolaire et favoriser l'apprentissage de la responsabilité
 
@@ -1636,7 +1588,6 @@ Les violences sexuelles concernent davantage les filles que les garçons : 17 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 Champ : établissements publics et privés sous contrat du second degré, France métropolitaine et DROM. En 2015-2016, le champ n’intègre pas les établissements privés sous contrat.
 
@@ -1672,7 +1623,6 @@ Précisions méthodologiques
 Source des données  : MENJ – DEPP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 63 -->
 
 Champ  : écoles publiques du premier degré, établissements publics et privés sous contrat du second degré, France métropolitaine et DROM.
 
@@ -1703,7 +1653,6 @@ Les équipes d’établissement qui s’engagent dans une démarche globale d’
 Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la gestion des situations de crise, en appui aux établissements concernés, principalement ceux qui concentrent une part importante des actes de violence grave et dans lesquels sont affectés 500 assistants de prévention et de sécurité (APS). Les chefs d’établissement sont formés à la prévention et à la gestion des crises. Ils peuvent s’appuyer sur une équipe dédiée dans chaque département (DSDEN), mise en place en 2019 dans le cadre d’un plan de lutte contre les violences scolaires.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 #### OBJECTIF DPT-66 Réduire l'insécurité
 
@@ -1745,7 +1694,6 @@ Sous-indicateur 1.16 = nombre annuel de victimes se présentant dans les unités
 Source des données  : Direction générale de la gendarmerie nationale (DGGN).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 65 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1782,7 +1730,6 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 Le tout s’inscrit dans la mise en place d’un parcours « usager » rénové, en cours d’expérimentation, au sein duquel les victimes sont un enjeu prioritaire.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 #### INDICATEUR P176-2192-12196
 
@@ -1828,7 +1775,6 @@ Afin d’orienter à la baisse le nombre de victimes de violences physiques crap
 - la mobilisation des partenariats locaux, notamment avec les polices municipales, bailleurs sociaux, transporteurs publics, responsables d’établissements scolaires, services sociaux, entreprises privées de sécurité, associations de quartiers ...
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 67 -->
 
 Le suivi du nombre de victimes de violences physiques non crapuleuses et sexuelles s’inscrit dans une stratégie de vigilance vis-à-vis du taux de plainte illustrée par l’amélioration de la politique d’accueil des victimes par les services de sécurité, une meilleure articulation avec les intervenants sociaux et les hôpitaux et une plus grande incitation au dépôt de plainte.
 
@@ -1847,7 +1793,6 @@ Parmi les enjeux de la Grande cause nationale du quinquennat consacrée à l’�
 Un soutien financier est ainsi apporté à un numéro d’appel, d’écoute et d’orientation, à destination des femmes victimes de toutes formes de violences. Il est anonyme et accessible 7 jours sur 7 (du lundi au vendredi de 9h à 22h, les samedi, dimanche et jours fériés1 de 9h à 18h), gratuit depuis les téléphones fixes et mobiles en métropole, comme dans les départements d’Outre-mer.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 Ce numéro prend appui sur la permanence téléphonique « 39.19 – Violences Femmes info », gérée par la Fédération nationale solidarité femmes (FNSF) et sur une mise en réseau avec les autres numéros téléphoniques nationaux. Il s’agit du numéro du Collectif féministe contre le viol (CFCV), et des principaux partenaires associatifs : Association européenne contre les violences faites aux femmes au travail (AVFT), Femmes solidaires, Voix de Femmes, Fédération nationale des centres d’information sur les droits des femmes et des familles (FNCIDFF), fédération nationale GAMS et Confédération nationale du planning familial (MFPF), avec lesquels une convention de partenariat a été conclue le 10 décembre 2013. Le 39.19 assure ainsi un premier accueil des femmes victimes de violences, en les orientant vers les associations nationales ou locales partenaires les mieux à même d’apporter une réponse adaptée, complète, directe sur les violences faites aux femmes en particulier conjugales.
 
@@ -1860,7 +1805,6 @@ Dans ce cadre, un indicateur permet de suivre les engagements contractuels défi
 [^1]: [1] sauf 1er janvier, 1er mai et 25 décembre
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 69 -->
 
 ### Programmes concourant à la politique transversale de cet axe
 
@@ -1895,7 +1839,6 @@ La gendarmerie nationale a développé spécifiquement des outils de pilotage af
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 De la sorte, les différents niveaux hiérarchiques sont en mesure d’identifier la prégnance de cette délinquance sur le ressort de leurs circonscriptions et d’adapter les réponses opérationnelles.
 
@@ -1914,7 +1857,6 @@ Les victimes peuvent donc désormais être orientées et accompagnées de chez e
 Au-delà des facilités offertes par l’accès numérique, le recueil d’une plainte reste le but recherché. Pour encourager cette démarche, des conventions de partenariat passées avec les établissements hospitaliers permettent désormais, lorsque l’état de santé d’une victime le justifie, de prendre une plainte à l’hôpital. La libération de la parole de la victime, au plus près des faits, est ainsi grandement facilitée. Cette proximité est de plus renforcée par le déploiement de l’outil informatique Ubiquity, qui permet la prise de plainte en mobilité, tout en ayant accès à l’ensemble des données sécurisées propres à une force de sécurité.  Aussi, dans le but de répondre plus efficacement aux situations d’urgence rapportées par le numéro d’écoute national « 3919 - Violences femmes info » la gendarmerie a élaboré un protocole de coopération opérationnelle avec ce partenaire majeur.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 71 -->
 
 Enfin, en matière de violences conjugales, la qualité du premier contact à l’égard d’une victime, la qualité de son accueil et l’engagement du gendarme dans son accompagnement sont absolument essentiels. Les points d’attention et la qualité de l’accueil et l’accompagnement des victimes constituent une priorité pour la gendarmerie. Aussi, dans la doctrine diffusée, l’accent est ainsi mis sur un suivi continu et concret. Ainsi, au
 
@@ -1937,7 +1879,6 @@ Dans la continuité des travaux du Grenelle des violences conjugales et en compl
 Depuis 2019, les élèves-gendarmes reçoivent, en complément d’une formation transverse relative à la prise en charge des victimes et aux techniques d’audition, une formation initiale spécifique relative à la prise en compte, l’accueil, l’orientation et l’accompagnement des personnes victimes de violences intrafamiliales. Les nouveaux outils d’évaluation du danger ont été intégrés dans le contenu des formations des élèves.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 En unité, la formation continue des militaires pilotée par l’officier adjoint prévention de la délinquance (OAP) a été renforcée depuis février 2020. Au-delà des actions de formation menées en partenariat avec les associations locales d’aide aux victimes et en lien avec les Parquets compétents, un programme de formation uniformisé est désormais dispensé. Cette formation continue comprend un enseignement à distance préalable de 25 minutes suivi d’un module en présentiel de 8 heures. Un recyclage est prévu tous les cinq ans.
 
@@ -1978,7 +1919,6 @@ Au niveau local, la gendarmerie a créé des structures et des moyens consacrés
 En complément, une centaine de protocoles de partenariat ont été conclus entre les groupements de gendarmerie départementale (GGD) et les associations d’aide aux victimes, sur la base des conventions nationales signées par le ministère de l’Intérieur avec le réseau national France victimes, la fédération nationale des centres d’information sur les droits des femmes et des familles (FNCIDFF) et la Fédération nationale Solidarité femmes (FNSF) (renouvelée le 8 mars 2019). Dans ce contexte partenarial fort, des permanences de ces associations sont réalisées dans les brigades de gendarmerie.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 73 -->
 
 Au niveau national, la gendarmerie participe à l’élaboration et la mise en œuvre du plan d’action interministériel pour l’égalité entre les femmes et les hommes piloté par la direction générale de la cohésion sociale. Elle est membre de droit du conseil national de l’aide aux victimes (CNAV) dont l’un des groupes de travail est entièrement consacré aux violences faites spécifiquement aux femmes, aux violences au sein des couples et aux incidences sur les enfants.
 
@@ -2005,7 +1945,6 @@ Le LRPGN est régulièrement contrôlé et mis à jour des évolutions doctrinal
 Une circulaire interne à la gendarmerie (n° 17 672 en date du 2 mars 2016) en vigueur apporte des précisions sur les droits des victimes d’infractions et l’entrée en vigueur des articles 10-2 à 10-5 du code de procédure pénale (CPP). Ces dispositions prévoient notamment, pour les victimes d’actes ayant une motivation discriminatoire, qu’au-delà des droits classiques accordés à toute personne (droit à la réparation du préjudice, droit à un interprète, etc.), une évaluation personnalisée des besoins de protection de la victime soit effectuée par l’enquêteur. Cette dernière peut conduire aux mesures suivantes : audition de la victime dans des locaux adaptés, audition par des enquêteurs bénéficiant d’une formation spécifique ou auditions décalées dans le temps afin de préserver la victime. En 2022, les récépissés de dépôt de plainte ont été refondus afin de les rendre plus compréhensibles pour les victimes.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 Des dispositions sont également prises pour assurer le suivi des interventions. Une inscription de la victime dans la base de données de sécurité publique (BDSP) grâce au module de signalement SIP (sécurisation des interventions et des demandes particulières de protection) est désormais un process fortement engagé. De
 
@@ -2032,7 +1971,6 @@ S’agissant des formations relatives à l’exploitation par le travail et à l
 Au sein de l’Union Européenne, la lutte contre la traite des êtres humains est une des dix priorités opérationnelles identifiées dans le cadre du cycle politique EMPACT (European Multidisciplinary Platform Against Criminal Threats Policy) visant les principales menaces criminelles sur le continent. L’exploitation par le travail étant considéré comme une menace émergente sur le territoire de l’Union et à ses marges, l’OCLTI est une partie prenante active de l’EMPACT TEH et son action a notamment permis à la France d’accéder au statut de co-driver de la priorité pour le cycle 2022-2025.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 75 -->
 
 Au sein de l’EMPACT TEH, l’OCLTI est ainsi leader de plusieurs actions opérationnelles : l’une est dédiée à l’organisation d’une semaine d’actions européennes de lutte contre la traite des êtres humains aux fins d’exploitation par le travail dans le milieu agricole (JAD Workers), qui réunit chaque année les acteurs interministériels de plusieurs pays européens (pour la France : gendarmerie, police, DGT, MSA, …) pour des contrôles coordonnés permettant de détecter et de traiter des situations d’exploitation. Aussi, dans le cadre de la présidence française du Conseil de l’Union Européenne (PFUE), l’OCLTI s’est notamment impliqué dans l’organisation et l’animation d’un atelier dédié à la traite des êtres humains lors de la conférence de haut-niveau dimension extérieure des migrations « lutte contre les filières de passeurs » du 10 mars 2022 à Paris. De septembre 2021 à mai 2022, l’OCLTI a participé en qualité d’expert, aux côtés de la MIPROF, au comité de rédaction d’un rapport de recommandations sur la prévention et la lutte contre la traite des êtres humains à des fins d’exploitation par le travail, dont la version finale a été adoptée par le Comité des Ministres le 27 septembre 2022.
 
@@ -2049,7 +1987,6 @@ La gendarmerie nationale est un acteur de premier plan dans la lutte contre les 
 Pour la répression des crimes et délits commis à raison de l’appartenance réelle ou supposée de la victime à une prétendue race, une nation, une religion, une orientation sexuelle, une identité de genre ou à raison du sexe de la victime, l’OCLCH, par le biais de sa division de lutte contre les crimes de haine, diligente en co-saisine avec les unités de gendarmerie et les services de police, les enquêtes judiciaires les plus complexes sur l’ensemble du territoire national. Ainsi, cette division exerce un rôle essentiel dans la répression des infractions pénales commises contre des femmes en raison de leur genre. Dans ce cadre, l’OCLCH diligente les enquêtes sous la direction des magistrats du pôle national de lutte contre la haine en ligne (PNLH), rattaché au tribunal judiciaire de Paris, ou de tout autre autorité judiciaire du territoire national, parquet ou instruction. Dans le cadre de ses attributions, en application de son décret constitutif et modificatif, il joue pleinement son rôle de coordinateur des procédures les plus importantes et complexes en étroite coopération avec les services centraux de la police nationale, tel que la plateforme Pharos.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 Après la mise en œuvre fin 2022 d’une doctrine nationale de lutte contre les crimes de haine par les unités de gendarmerie, 100 formateurs relais volontaires seront formés en présentiel fin 2023. Ils auront pour mission, au cours du premier semestre 2024, de déployer au profit des gendarmes de tous les départements une formation à l’accueil des victimes de toute forme de discrimination et à la conduite des enquêtes relatives à des infractions motivées par un mobile discriminatoire. Ils constitueront également au sein de chaque département un référent « crime de haine » au profit des enquêteurs, du commandement et des organisations de la société civile.
 
@@ -2074,7 +2011,6 @@ Une expérimentation a été lancée en mai 2022. Elle touche la Réunion et la 
 Le financement actuel s’inscrit dans un projet soutenu par l’AID (Agence Innovation de la Défense) à hauteur de 40 000 €. La fin de l’expérimentation étant prévue fin juin 2023, la synthèse des premiers retours de cette phase expérimentale est prévue courant septembre 2023. Une étude est également en cours concernant l’emploi de l’acronyme « MAEVAS » dans le cadre de la propriété intellectuelle. La philosophie de la gendarmerie, si les résultats sont positifs, sera de poursuivre l’expérimentation, de la généraliser voire de modifier le contenu en fonction des attentes.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 77 -->
 
 En parallèle, la gendarmerie a investi le cyberespace pour lutter contre les violences numériques. Elle a notamment créé le réseau d’enquêteurs spécialisés constitué de 312 N-TECH (enquêteur technologies numériques), 609 enquêteurs sous pseudonyme et 8 800 militaires formés ICM (initiation aux cybermenaces). Ces derniers sont répartis sur l’ensemble du territoire national.
 
@@ -2105,7 +2041,6 @@ Ce réseau dispose de 32 formateurs relais égalité et diversité (F-RED) charg
 Aussi, ce réseau poursuit son œuvre de sensibilisation de tous les personnels de la gendarmerie à tous les niveaux dans la lutte contre les stéréotypes et les discriminations. En 2022, le réseau des RED a sensibilisé
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 25 869 militaires et civils. Depuis l’automne 2017, 81 110 personnels ont été sensibilisés sur un total de 3 203 séances.
 
@@ -2126,7 +2061,6 @@ Le traitement – administratif ou judiciaire – des comportements inadaptés e
 Parallèlement, depuis 2014, la plateforme des signalements internes « Stop-Discri » participe à la prévention des discriminations, du harcèlement moral ou sexuel, des agissements sexistes et des violences au sein de la
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 79 -->
 
 Gendarmerie nationale. L’ensemble des personnels, civils et militaires, d’active ou de réserve, s’estimant victimes eux-mêmes ou témoins de l’une des cinq catégories de faits susmentionnés, peut contacter les opérateurs de l’Inspection générale de la gendarmerie nationale (IGGN). Ces derniers sont au nombre de 5, officier et sous-officiers de gendarmerie, issus d’unités opérationnelles et ayant donc une connaissance des environnements professionnels décrits lors des signalements.
 
@@ -2151,7 +2085,6 @@ La stratégie IGGN 20-24 constitue une approche globale et innovante qui prend e
 La lutte contre les violences faites aux femmes est une priorité majeure de la police nationale. L’institution se mobilise pour apporter son secours aux femmes victimes et s’engage notamment à améliorer le parcours des victimes de violences en facilitant l’accès à leurs droits, à renforcer l’action publique là où les besoins sont les plus importants et à lutter contre la banalisation du sexisme, des violences faites aux femmes et du viol. Elle veille par ailleurs à la formation de ses personnels sur ces thèmes.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 ##### I. LES ACTIONS MENÉES PAR LA POLICE NATIONALE EN FAVEUR DES VICTIMES DE VIOLENCES
 
@@ -2176,7 +2109,6 @@ Entre le 1er décembre 2018 et le 31 mai 2023, 55 077 tchats ont été engagés
 La police nationale agit également en faveur de l’égalité entre les femmes et les hommes par son action de lutte contre la traite des êtres humains, et tout particulièrement contre le proxénétisme. En moyenne, 73  % des victimes de traite et d’exploitation des êtres humains sont des femmes. Cette surreprésentation des femmes est plus marquée pour les victimes d’infractions de proxénétisme qui sont à 95 % des femmes.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 81 -->
 
 ##### I.2. La lutte contre les violences intrafamiliales et conjugales
 
@@ -2195,7 +2127,6 @@ En matière de lutte contre les violences intrafamiliales, l’action de la poli
 - dans le cadre des préconisations ministérielles en matière d’accueil et de prise en charge des publics sensibles, un officier de liaison LGBT est nommé en lieu et place du référent accueil. Il assure le suivi des affaires et des plaintes dans lesquelles les personnes LGBTQIA+ ont été victimes notamment en raison de leur orientation sexuelle ou de leur identité de genre.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 À la suite des travaux menés à l’occasion du Grenelle de « lutte contre les violences conjugales », lancé le 3 septembre 2019, de nouvelles mesures visant à améliorer l’accueil et la prise en charge des victimes de violences conjugales ont été prises. Une doctrine rédigée par la délégation aux victimes de la direction générale de la police nationale développe précisément l’ensemble des mesures à appliquer au sein des services de police. Ces mesures s’articulent autour de deux axes principaux :
 
@@ -2220,7 +2151,6 @@ En Île-de-France, plusieurs maisons des femmes ont vu le jour récemment et am�
 Ces structures prévoient des plateformes animées par des professionnels de diverses disciplines (médecins, psychologues, thérapeutes, juristes…) où sont orientées les femmes en situation de détresse du fait de violences conjugales. Une permanence est également assurée par un enquêteur de la préfecture de police de Paris dans une salle dédiée de l’hôpital. Une ligne téléphonique dédiée aux professionnels de santé lorsque des victimes de violences conjugales se présentent a également été créée. Cette ligne, gérée par des référents du centre d’information et de commandement, permet d’évaluer l’urgence et de déclencher les procédures adéquates en fonction de la gravité des faits (prise de rendez-vous à la maison des femmes).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 83 -->
 
 ##### II. LA FORMATION ET LA SENSIBILISATION DES PERSONNELS DE LA POLICE NATIONALE A L’ÉGALITÉ FEMMES-HOMMES
 
@@ -2249,7 +2179,6 @@ La scolarité des élèves GPX reprend l’ensemble des contenus indiqués supra
 - le modèle de procès-verbal d’audition / plainte ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 - la grille d’évaluation du danger ;
 
@@ -2282,7 +2211,6 @@ Une e-formation « violences conjugales et évaluation du danger  » est acce
 Un guide pratique dédié aux violences intra-familiales a été diffusé auprès des forces de sécurité intérieure en 2022. Il a été conçu et pensé dans une volonté de proposer, en un seul document, l’ensemble des supports et informations à destination des agents de terrain et de formation, afin qu’ils puissent appréhender de manière plus adaptée et efficiente le traitement des violences intra-familiales et l’accueil des victimes. Il contient les dispositions mises en œuvre sous le pilotage de la DGPN, à l’issue du Grenelle de lutte contre les violences conjugales, décline les comportements à adopter lors d’une intervention au domicile ou sur la voie publique et les recommandations en matière d’accueil et de prise en charge des victimes et présente l’ensemble des actes procéduraux que le policier doit accomplir aux différents stades de l’enquête, de l’intervention des policiers jusqu’à la plainte et/ou audition de la victime. 23 569 connexions ont été recensées depuis sa mise en ligne.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 85 -->
 
 #### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
@@ -2307,7 +2235,6 @@ Ainsi, la déclinaison départementale et locale s’appuie sur des diagnostics 
 Sur la base de l’efficacité et de la pertinence de ces actions, par une évaluation méthodique des résultats, ce soutien s’est amplifié en 2022 en direction des victimes les plus vulnérables. Concrètement, compte tenu de l’importance de ces enjeux et de l’implication de nombreux professionnels de proximité pour prendre en charge d’amont en aval les personnes concernées, la prévention de la délinquance a mobilisé plus de 19,5 M€ d’AE en 2022, contre 16,6 M€ en 2021.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 <!-- tableau id=p086-t127 pages=86 -->
 | Prévention des violences faites aux femmes, des VIF, et aide aux victimes (P216-10-02) Programme D (prévention de la délinquance) › Libellé | Exécution 2022 › AE | Exécution 2022 › CP |
@@ -2343,7 +2270,6 @@ Ce même montant est inscrit en PLF pour 2024.
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 87 -->
 
 ##### PRÉSENTATION ET CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE D’ÉGALITÉ
 
@@ -2362,7 +2288,6 @@ Le volet cohésion des territoires comprend les actions visant à renforcer la c
 Ainsi, les mesures de l’objectif stratégique 1 " Lutte contre les violences sexistes et sexuelles; promotion de l’égalité professionnelle et promotion de l’égalité dans la vie politique et sociale; diffusion de la culture de l’égalité " seront financées suite à un transfert de crédits en base de 200 k€ du programme 137 intervenu en 2023 et une vingtaine de structures seront accompagnées, notamment dans la cadre d’un appel à projet annuel.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 #### PROGRAMME P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
@@ -2401,7 +2326,6 @@ Améliorer la prise en charge des femmes sans domicile dans les dispositifs d’
 Des solutions d’hébergement ou de relogement des femmes victimes de violences sont développées pour qu’elles puissent mettre fin à la cohabitation avec l’auteur des faits, en l’absence d’une mesure d’éloignement. L’hébergement permet à la fois la mise en sécurité des femmes et de leurs enfants, un sas pour se reconstruire, et une coupure avec le vécu dans le logement conjugal. Le relogement est une solution alternative quand l’enjeu de sécurité est moins prégnant, ou est proposé à l’issue d’une période de mise en sécurité passée dans l’hébergement.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 89 -->
 
 La priorité donnée à la mise en sécurité des femmes victimes de violences s’est traduite par un effort particulier en faveur de la création de places d’hébergement dédiées. Ce parc a doublé en 5 ans, passant de 5 115 places d’hébergement en 2017 à 10 092 places au 31 décembre 2022. Cette augmentation s’est faite à la faveur du Grenelle contre les violences conjugales et des annonces qui ont suivi. Parmi ces 10  092 places, 43 % se situent en hébergement d’urgence, 32 % en centres d’hébergement et de réinsertion sociale (CHRS), 20 % en logement conventionné au titre de l’ALT1 et 5 % en logement adapté (places en résidences sociales et en intermédiation locative).
 
@@ -2420,7 +2344,6 @@ La coordination entre le 3919 et le 115 a été favorisée. Dans certains dépar
 En 2022, les numéros partenaires des SIAO ont été communiqués à la plateforme d’écoute du 3919 et aux forces de l’ordre afin de faciliter l’articulation avec les 115 lorsqu’un besoin d’hébergement est formulé, notamment la nuit et le week-end. Ces numéros, réservés à un cercle restreint de partenaires, constituent une voie de recours supplémentaire lorsque le 115 est saturé. Ils sont également utiles pour contacter un SIAO différent de celui du département où l’appelant se situe.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 ##### Faciliter l’accès au logement des femmes victimes de violences
 
@@ -2447,7 +2370,6 @@ La politique des transports portée par le P203 de la Direction générale des i
 Le PLF 2020 a été le premier exercice pour lequel la DGITM a été sollicitée pour contribuer au DPT «  Égalité entre les femmes et les hommes ». L’enjeu pour le responsable de programme est de valoriser les actions menées tel que le financement de mesures « transports » correspondant à l’axe 1 « Lutte contre les violences faites aux femmes » du plan interministériel (le développement de la descente à la demande sur les réseaux de bus et le déploiement d’une campagne de communication nationale), mais aussi de mettre en lumière les politiques volontaristes des entités publiques agissant dans le domaine des transports (RATP et SNCF).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 91 -->
 
 Les politiques concernant l’égalité hommes-femmes pour le personnel du ministère des transports ne relèvent pas de la DGITM mais du secrétariat général du ministère. Elles ne seront donc pas évoquées dans cette partie consacrée au P203.
 
@@ -2486,7 +2408,6 @@ Le programme 101 met en œuvre les quatre composantes de cette politique : l’
 L’aide juridictionnelle se traduit par la prise en charge par l’État de tout ou partie des frais de procès ou de contentieux et des rétributions d’avocats ou d’autres auxiliaires de justice (huissiers de justice, médiateurs etc.) auxquels ont à faire face les justiciables les plus démunis financièrement. Elle est attribuée en matière gracieuse ou contentieuse, en demande ou en défense, devant toute juridiction. Elle est versée directement aux auxiliaires de justice.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 <!-- tableau id=p092-t159 pages=92 -->
 - **Titre** : Le tableau suivant récapitule la situation, par type de contentieux, des femmes au regard de l’aide juridictionnelle :
@@ -2521,7 +2442,6 @@ Le programme 101 a financé des associations spécialisées dans l’accompagnem
 - les associations locales bénéficiant d’un agrément spécialisé ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 93 -->
 
 - la Fédération nationale des centres d’information sur les droits des femmes et des familles (FNCIDFF) ;
 
@@ -2554,7 +2474,6 @@ La loi n° 2019-1480 du 28 décembre 2019 visant à agir contre les violences c
 En 2022, le ministère de la Justice a subventionné 191 services ou associations gérant un espace de rencontre, dont 106 œuvraient également en matière de médiation familiale.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 #### PROGRAMME P107 – Administration pénitentiaire
 
@@ -2589,7 +2508,6 @@ Outre l’administration centrale, 187 établissements pénitentiaires et 103 se
 Dans l’exercice de ses missions, l’administration pénitentiaire participe à la politique publique d’égalité entre les femmes et les hommes en contribuant au plan d’action interministériel (PAI) en faveur des droits des femmes et de l’égalité entre les femmes et les hommes, dont l’action témoigne de la volonté de garantir une action publique concertée sur ce sujet.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 95 -->
 
 En direction des personnes placées sous main de justice (en milieu ouvert et en milieu fermé), l’action de la Direction de l’administration pénitentiaire est axée sur :
 
@@ -2602,7 +2520,6 @@ En direction des personnes placées sous main de justice (en milieu ouvert et en
 - Depuis 2017, des appels à projet nationaux à destination des services pénitentiaires d’insertion et de probation sont portés par la sous-direction de l’insertion et de la probation. Ces appels à projet ont vocation à mettre en lumière des thématiques d’actualité, à aborder et à travailler auprès des personnes placées sous main de justice. Au titre de l’année 2022, 280 projets ont été sélectionnés dans ce cadre, toutes thématiques confondues, pour un montant total de 1 134 871 euros. Parmi ces thématiques, figure spécifiquement la lutte contre les violences intrafamiliales. A ce titre, 45 projets ont été retenus, pour un budget total de 131 036 euros. Pour l’année 2023, ce sont 281 projets, toutes thématiques confondues qui ont été retenus, pour un budget total de 1 259 726 euros, dont 42 projets spécifiquement relatifs à la lutte contre les violences intrafamiliales, pour un montant de
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 150 000 euros. En outre, une nouvelle thématique a, pour la première année, fait l’objet d’appels à projets : l « Égalité femmes-hommes », qui fait désormais partie des seize thématiques retenues dans ce cadre par la sous-direction de l’insertion et de la probation (SDIP). Les objectifs poursuivis sont doubles : l’information des femmes détenues sur leurs droits ainsi que la lutte contre les discriminations fondées sur le genre et la promotion de l’égalité femmes-hommes. 16 projets ont ainsi été retenus, sur les 38 présentés, pour un montant de 65 664 euros.
 
@@ -2627,7 +2544,6 @@ Afin d’améliorer la performance des dispositifs de surveillance électronique
 - Batterie : l’autonomie sera de 36h contre 24h sur l’actuel dispositif. L’autonomie et le temps de recharge sont des enjeux au vu de la mobilité des porteurs et des personnes protégées.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 97 -->
 
 - Connectivité GSM : Il faut noter qu’une meilleure résilience réduira considérablement le temps de remise du dispositif aux personnes protégées avec des risques de perte de connectivité plus faibles. Les dispositifs bénéficieront comme actuellement, d’une compatibilité avec tous les opérateurs de télécommunication afin de couvrir presque la totalité du territoire.
 
@@ -2644,7 +2560,6 @@ En ce qui concerne le financement de cette mesure, le déploiement des premiers 
 - Des stages de responsabilisation à destination d’auteurs de violences au sein du couple et de violences sexistes, créés par la loi du 4 août 2014 relative à l’égalité réelle entre les femmes et les hommes. À noter qu’une enquête menée par la DAP en 2015 a mis en exergue l’impact positif du stage auprès des participants. Il permet, en diversifiant le panel de réponse aux auteurs de violences sexistes, de favoriser leur responsabilisation et leurs réflexions sur les rapports de genre. En 2022, les SPIP ont mis en œuvre 291 stages de responsabilisation à destination des auteurs de violences au sein du couple et de violences sexistes.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 - La loi de programmation 2018-2022 (LPJ du 23 mars 2019) et de réforme pour la justice a créée par ailleurs un nouveau stage de lutte contre le sexisme et de sensibilisation à l’égalité entre les femmes et les hommes, outre l’unification des peines de stages existantes dans un objectif d’efficacité et de lisibilité ;
 
@@ -2673,7 +2588,6 @@ En matière de lutte contre les violences intrafamiliale (violences faites aux f
 - soit de renforcer une filière préexistante selon des critères qualitatifs qui constituent un premier niveau, minimal, de déclinaison opérationnelle.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 99 -->
 
 Le rapport de modélisation publié par le ministère le 23 novembre 2021 a été actualisé en 2023 afin de proposer aux juridictions de toute taille des exemples efficients d’organisation et de bonnes pratiques en matière de lutte contre les violences intrafamiliales.
 
@@ -2706,7 +2620,6 @@ L’organisation des tribunaux judiciaires en matière de lutte contre les viole
 Par ailleurs, un nouvel outil informatique, actuellement en cours de construction, permettra de favoriser le suivi transversal et pluridisciplinaire des situations à risque par la juridiction.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 La lutte contre les violences intra familiales constitue ainsi une priorité. La mise en œuvre de cette priorité passa ainsi tant par le volet juridictionnel, organisationnel que des moyens notamment humains. A cet effet, dans le cadre du renforcement de la justice de proximité des juristes assistants ont été recrutés dès 2021. Ainsi, 70 juristes assistants représentant un enjeu budgétaire de près de 3 M€ sont spécifiquement dédiés à ce contentieux.
 
@@ -2733,7 +2646,6 @@ Le programme 310 assure le pilotage et le déploiement des crédits destinés à
 A la suite de la signature du protocole d’accord du 8 mars 2013 puis celle de l’accord du 30 novembre 2018 relatif à l’égalité professionnelle entre les femmes et les hommes dans la fonction publique, et de la publication en 2016 des rapports l’Horty relatif aux « discriminations dans l’accès à l’emploi public » et Descamps-Crosnier intitulé « La force de l’égalité », le ministère de la Justice (MJ) a engagé une profonde réflexion sur les risques de discrimination, et sur la promotion de la diversité et de l’égalité professionnelle au sein de ses services. Il a également choisi de s’engager en faveur de la double labellisation égalité professionnelle et diversité.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive DPT 101 -->
 
 Cette démarche d’obtention des deux labels égalité professionnelle et diversité s’inscrit dans un ensemble plus vaste, qui inclut l’élaboration d’une stratégie RH ministérielle, et d’une feuille de route égalité professionnelle assignée à la haute fonctionnaire chargée de l’égalité entre les femmes et les hommes. Ainsi la préparation de la candidature au label donne de la substance aux diverses initiatives déjà entreprises en la matière et permet d’associer au diagnostic de l’existant un plan d’action pluriannuel.
 
@@ -2768,7 +2680,6 @@ Conformément à ses engagements pris dès la signature de l’accord, le minist
 Le réseau des référents égalité se réunit une fois par mois environ. Ces réunions sont des groupes de travail permettant d’échanger sur les documents qui seront présentés aux OS, d’évoquer les difficultés rencontrées, de prendre en compte les besoins des directions métiers. Le ministère a fait le choix de mener parallèlement la négociation d’un accord avec les OS et la préparation du dossier de candidature au label AFNOR égalité professionnelle puis dans un deuxième temps au double label Alliance égalité professionnelle et diversité. Toutes les réunions comportaient deux parties : échanges sur l’accord (négociation/mise en œuvre) et échanges sur le dossier de labellisation.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 Quelques chiffres :
 
@@ -2805,7 +2716,6 @@ Le secrétariat général a fait l’acquisition d’un jeu de plateau de sensib
 A l’occasion de la journée internationale des droits des femmes, une représentation de théâtre forum, animée par la troupe « co-théâtre » a été organisée en administration centrale. L’objectif était de sensibiliser sur l’égalité femme-homme dans l’environnement professionnel.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Combattre les violences faites aux femmes, protéger les victimes et prévenir la Politique de l'égalité entre les femmes et les hommes récidive 103 DPT -->
 
 ##### 6. Projets lauréats du fond pour l’égalité professionnelle (FEP)
 
@@ -2842,7 +2752,6 @@ LFI 2023 et PLF 2024 :  les moyens consacrés en 2023 et 2024 aux politiques en 
 L’évolution des crédits entre le PLF 2024 et la LFI 2023 est imputable à des mesures nouvelles actées postérieurement à la LFI 2023. Ainsi, les crédits du PLF 2024 de l’action 20 du programme 124 tiennent notamment compte des mesures transversales décidées en 2023 au titre du soutien au pouvoir d’achat des agents : hausse du pont d’indice de 1,5 % au 1er juillet 2023, attribution de 5 points d’indice à tous les agents, à partir de janvier 2024, remboursement de 75 % du forfait de transport collectif, etc.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique de l'égalité entre les femmes et les hommes DPT Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive PLF 2024 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -2885,7 +2794,6 @@ Le responsable du programme 124 est Francis LE GALLOU, directeur des finances, 
 # AXE 2 : Améliorer la santé des femmes
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique de l'égalité entre les femmes et les hommes DPT Améliorer la santé des femmes PLF 2024 -->
 
 ### Présentation
 
@@ -2906,7 +2814,6 @@ En 2020, la Haute autorité de santé et le Haut conseil à l’égalité entre 
 En amont de l’élaboration de la nouvelle Stratégie nationale de santé (SNS) par le Gouvernement, le Haut Conseil de la Santé publique a produit en mars 2023 une analyse des principaux problèmes de santé de la population et détermine des domaines d’action prioritaires et des objectifs pour les cinq années à venir, à la demande du Secrétariat général des ministères chargés des affaires sociales (SGMCAS) et de la Direction générale de la santé (DGS). Il préconise notamment de prendre en compte le sexe et le genre pour mieux soigner. Il rappelle ainsi que les différences de santé entre femmes et hommes résultent d’interactions complexes entre des facteurs biologiques, socioculturels et économiques. Si des spécificités anatomiques et physiologiques participent de ces différences, elles ne sont pas exclusives. Les représentations sociales liées au genre féminin et masculin influencent l’expression des symptômes, le recours aux soins des malades, mais aussi l’interprétation des signes cliniques et la prise en charge des pathologies par les professionnels de santé. À cela, s’ajoutent les conditions de vie, sociales et économiques, qui exposent différemment les femmes et les hommes à des risques de santé. Questionner les inégalités de santé au prisme du genre permet d’analyser plus précisément les pathologies, de formuler de nouvelles hypothèses de recherche et de construire des stratégies de prévention et de traitement.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Améliorer la santé des femmes 107 DPT -->
 
 Le HSCP relève également que les représentations sociales liées au genre influencent les pratiques médicales et l’attitude des patients. Un exemple typique est celui de l’infarctus du myocarde qui est encore sous-diagnostiqué chez les femmes, car considéré à tort comme une maladie d’homme stressé par le travail. Les femmes en minimisent les symptômes et appellent le Samu plus tardivement que les hommes. Un autre exemple est celui des troubles dépressifs qui touchent deux fois plus souvent les femmes que les hommes dont la cause majeure est liée au contexte socio-économique (précarité, charge mentale, violences) qui expose davantage les femmes que les hommes aux risques de dépression.
 
@@ -2923,7 +2830,6 @@ Le nombre de fumeurs en France est estimé à 15 millions, dont 12 millions de f
 S’il est inférieur à celui des hommes, le tabagisme quotidien féminin reste néanmoins considérable et comme chez les hommes se met en place précocement (24 % des filles de 17 ans sont des fumeuses quotidiennes en 2017). Il constitue une source de maladies chez les femmes, d’altérations du déroulement de la grossesse et de maladies du nouveau-né et de l’enfant.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Politique de l'égalité entre les femmes et les hommes DPT Améliorer la santé des femmes PLF 2024 -->
 
 Si la mortalité des hommes causée par le tabac est en recul depuis ces dernières années, celle des femmes, en revanche, connaît une croissance continue. Entre 2000 et 2015, le nombre de décès attribuables au tabac a doublé chez les femmes, passant d’environ 8 000 (3,1 % de tous les décès chez la femme) à près de 20 000 décès (6,9 %) : un décès sur 14 parmi les femmes est attribuable au tabac. Le cancer du poumon a augmenté de 71 % chez les femmes entre 2000 et 2014 – il a baissé de 15 % chez les hommes en France. Les femmes touchées ont majoritairement entre 55 et 74 ans où la mortalité est actuellement supérieure à celle par cancer du sein.
 
@@ -2954,7 +2860,6 @@ En matière de consommation d’alcool, les différences existent et les hommes 
 En 2016, la direction générale de la santé et la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA) ont missionné Santé publique France (agence nationale de santé publique) et l’Institut national du cancer (INCa) pour préparer des recommandations en matière de consommation d’alcool pour le public. Ces repères de consommation à moindre risque, uniques pour l’ensemble de la population adulte (femmes et hommes), ont été publiés en 2017 et ont fait l’objet d’une campagne de communication grand public et auprès des professionnels de santé en 2019 : « maximum 2 verres par jour et pas tous les jours ».
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Améliorer la santé des femmes 109 DPT -->
 
 Une des actions phares du plan Priorité prévention vise à mieux sensibiliser les femmes enceintes sur les risques d’une consommation d’alcool, même peu importante, pendant la grossesse, en renforçant les messages de prévention dans les 16 temps de suivi de la grossesse et en améliorant la visibilité du pictogramme obligatoire figurant sur les boissons alcooliques. Le baromètre santé 2017 faisait état d’un défaut d’information des femmes enceintes sur la notion de zéro alcool pendant la grossesse.
 
@@ -2975,7 +2880,6 @@ C’est parmi les femmes âgées de 20 à 29 ans que les IVG restent les plus fr
 Très marquée à partir de mai 2020, la baisse du nombre des IVG réalisées dans les établissements de santé s’est poursuivie en 2021 (146 700 en 2021, contre 154 200 en 2020 et 171 000 en 2019), tandis que les IVG hors établissement continuent leur progression (76 600 en 2021 contre 62 100 en 2019). 76 % du total des IVG ont été réalisées par méthode médicamenteuse, qu’elles soient réalisées en établissement ou non.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Politique de l'égalité entre les femmes et les hommes DPT Améliorer la santé des femmes PLF 2024 -->
 
 Pour les IVG réalisées en établissement, 9 sur 10 le sont dans le secteur public. La part des IVG réalisées dans le privé se stabilise à 7 % de l’ensemble des IVG pratiquées, contre 32 % en 2001 et 19 % en 2010.
 
@@ -3004,7 +2908,6 @@ Cette loi et le décret du 19 février 2022 ont également permis une prolongati
 La loi du 2 mars 2022 a également supprimé le délai de réflexion de 48h qui était prévu entre l’entretien psychosocial et la deuxième consultation qui permet le recueil du consentement à l’IVG. Cette disposition est également d’application directe. Pour les femmes majeures, ce délai s’appliquait exclusivement aux femmes qui choisissaient d’avoir un entretien psycho social, celui-ci ne constituant pas une obligation.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Améliorer la santé des femmes DPT 111 -->
 
 L’entretien psychosocial est toujours obligatoire pour les femmes mineures et doit être proposé par le médecin ou la sage-femme.
 
@@ -3027,7 +2930,6 @@ Des avancées ont également eu lieu en matière de contraception : rembourseme
 Afin de faciliter l’accès des jeunes femmes à la contraception, la prise en charge intégrale des frais liés à la contraception concerne depuis le 1er janvier 2022 toutes les femmes jusqu’à l’âge de 25 ans inclus et non plus seulement les mineures. L’extension de la gratuité de la contraception aux jeunes femmes de moins de 26 ans est motivée par le recul de l’usage de la contraception, souvent lié à des raisons financières. Dans le cadre de la loi de financement de la sécurité sociale pour 2022, l’Assurance maladie prend en charge à  100 % et sans avance de frais, le coût de la contraception (certaines pilules contraceptives, les implants contraceptifs, les dispositifs intra-utérins, les diaphragmes, la contraception d’urgence hormonale) et les actes qui y sont liés (une consultation par an avec un médecin ou une sage-femme et les examens biologiques potentiels).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Politique de l'égalité entre les femmes et les hommes DPT Améliorer la santé des femmes PLF 2024 -->
 
 La contraception est gratuite pour les mineures. Elle l’est depuis 2013 pour les jeunes filles de 15 à 18  ans et depuis janvier 2020, pour les mineures de moins de 15 ans. En pratique, les jeunes femmes mineures peuvent accéder gratuitement aux différents types de contraception (pilules hormonales de 1 re ou de 2e génération, implant contraceptif hormonal, stérilet, contraception d’urgence hormonale), aux consultations de médecin ou de sage-femme, examens ou actes médicaux en lien avec la contraception.
 
@@ -3052,7 +2954,6 @@ Le programme national de dépistage organisé du cancer du col de l’utérus, p
 Les tests de dépistage dans le programme de dépistage du cancer du col de l’utérus sont l’examen cytologique et le test HPV-HR qui nécessitent tous deux un prélèvement cervico-utérin réalisé par un médecin ou une sage-femme.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Améliorer la santé des femmes DPT 113 -->
 
 Le dépistage est fondé :
 
@@ -3085,7 +2986,6 @@ En 2019, près de 127 000 personnes étaient hospitalisées pour syndrome coron
 123 000 personnes étaient hospitalisées pour AVC dont près de la moitié (59 000) étaient des femmes. Les taux standardisés d’hospitalisation pour SCA ont augmenté de 6,3 % chez les femmes de moins de 65 ans entre 2004 et 2014.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Politique de l'égalité entre les femmes et les hommes DPT Améliorer la santé des femmes PLF 2024 -->
 
 Les femmes atteintes sont en général plus âgées, avec davantage de comorbidités. Pour l’infarctus, l’appel aux secours est plus tardif dans le cas des femmes, avec davantage de symptômes associés à la douleur thoracique.
 
@@ -3114,7 +3014,6 @@ C’est dans cette optique de prévention qu’un entretien postnatal précoce o
 Cet entretien fait partie du parcours des « 1000 premiers jours », dont le gouvernement a fait une priorité, et est une avancée importante pour la santé de la mère, de l’enfant et du couple plus globalement. Il vient en continuité du suivi de la grossesse et en miroir de l’entretien prénatal précoce devenu obligatoire en 2020. Il vient en complément du suivi médical déjà mis en place après l’accouchement, pour la maman et pour le bébé, et qui peut inclure des visites à domicile par une sage-femme après l’accouchement. Par ailleurs et toujours pour mieux accompagner les femmes de la grossesse au post-partum, un projet innovant (article 51) d’un référent parcours périnatalité est expérimenté dans quatre territoires.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Améliorer la santé des femmes DPT 115 -->
 
 La subvention versée à la Fédération française des réseaux de santé en périnatalité contribue notamment à faire connaître via les réseaux de santé de proximité ces dispositifs d’accompagnement et de prise en charge des femmes pendant la période périnatale, période de fragilité particulière, dans tous les domaines y compris celui de la santé mentale.
 
@@ -3137,7 +3036,6 @@ Les différences de prévalence des troubles de la santé mentale entre les homm
 Enfin, les troubles des conduites alimentaires (TCA) concernent tout particulièrement les femmes : les filles sont davantage atteintes de troubles des comportements alimentaires (6,5 %) que les garçons (moins de 3 %).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Politique de l'égalité entre les femmes et les hommes DPT Améliorer la santé des femmes PLF 2024 -->
 
 Les données scientifiques plaidant en faveur d’une meilleure détection précoce des TCA afin d’en améliorer le pronostic, la Fédération française anorexie boulimie (FFAB), avec l’appui de la direction générale de la santé qui la subventionne, développe au niveau national des actions de sensibilisation pour le grand public et de formation pour les professionnels :
 
@@ -3146,7 +3044,6 @@ Les données scientifiques plaidant en faveur d’une meilleure détection préc
 - Des formations au repérage, à l’évaluation, à l’orientation et au suivi coordonné des personnes souffrant de TCA, à destination des professionnels de santé de premier recours (infirmiers, médecins généralistes, pédiatres) et des professionnels fréquemment consultés par les personnes souffrant de TCA pour des symptômes variés (diététiciens, dentistes, nutritionnistes, psychiatres et gynécologues obstétriciens).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Améliorer la santé des femmes DPT 117 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -3183,7 +3080,6 @@ Les CRCDC établissent les listes de personnes concernées à partir des fichier
 Source des données  : Agence nationale de santé publique (ANSP) pour le traitement, à partir des données fournies par les structures de gestion des programmes de dépistage des cancers.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Politique de l'égalité entre les femmes et les hommes DPT Améliorer la santé des femmes PLF 2024 -->
 
 Mode de calcul :
 
@@ -3224,7 +3120,6 @@ La même dynamique de prévention prévaut pour le dépistage du cancer colorect
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Améliorer la santé des femmes DPT 119 -->
 
 Précisions méthodologiques
 
@@ -3265,7 +3160,6 @@ Au regard des évolutions réalisées pour faciliter la remise des kits, une am�
 En 2022, la prévision d’évolution prend en compte la baisse de participation observée en 2020 et deux nouvelles modalités d’accès aux kits (envoi à domicile après commande en ligne et remise du kit par les pharmaciens d’officine).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Politique de l'égalité entre les femmes et les hommes DPT Améliorer la santé des femmes PLF 2024 -->
 
 ### Programmes concourant à la politique transversale de cet axe
 
@@ -3292,7 +3186,6 @@ Le Grenelle contre les violences faites aux femmes du 3 septembre 2019 a permis 
 Le déploiement des centres ressources vie affective, relationnelle et sexuelle et de soutien à la parentalité, mesure issue du programme d’action du Grenelle de lutte contre les violences conjugales, se poursuit sur l’ensemble du territoire. Depuis mars 2022, chaque région de métropole est dotée d’un centre. Trois nouveaux centres ont été créés portant leur nombre total à 12. Ces dispositifs permettent à chaque femme et fille en situation de handicap de trouver des réponses relatives à la vie affective, relationnelle, sexuelle et de soutien à la parentalité. Une communauté de pratiques professionnelles se met actuellement en place afin de valoriser les échanges entre les porteurs des centres ressources et les ARS et de partager les bonnes pratiques. Le développement national d’un portail est actuellement à l’étude afin de porter à la connaissance du plus grand nombre les outils, formations, actions qui seront recensés par les centres ressources et leur offrir une meilleure visibilité.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Améliorer la santé des femmes DPT 121 -->
 
 [Instruction n° DGCS/SD3B/2020/178 du 15 octobre 2020 relative à la diffusion du cahier des charges des centres ressources régionaux « vie intime, affective, sexuelle et de soutien à la parentalité des personnes en situation de handicap »].
 
@@ -3315,7 +3208,6 @@ En 2021, ont été menés des travaux visant à la transformation des dispositif
 Au 31 décembre 2021, étaient dénombrées 5 291 personnes accompagnées, soit une croissance de 43 % entre 2020 et 2021, parmi lesquelles 64 % d’hommes et 36 % de femmes (données sensiblement identiques aux précédents recensements).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Politique de l'égalité entre les femmes et les hommes DPT Améliorer la santé des femmes PLF 2024 -->
 
 Les personnes qui entrent dans l’Emploi accompagné :
 
@@ -3358,7 +3250,6 @@ Il poursuit notamment les finalités générales suivantes :
 - Améliorer la maîtrise des risques sanitaires ;
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Améliorer la santé des femmes 123 DPT -->
 
 - Renforcer la capacité à répondre aux urgences et aux situations exceptionnelles et à gérer les dangers et les crises pouvant menacer la santé de la population ;
 
@@ -3391,7 +3282,6 @@ La loi de financement de la sécurité sociale pour 2013 a permis une prise en c
 L’article L. 4151-1 du code de la santé publique, dans sa rédaction issue de la loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé, prévoit que les sages-femmes peuvent pratiquer les IVG par voie médicamenteuse.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Politique de l'égalité entre les femmes et les hommes DPT Améliorer la santé des femmes PLF 2024 -->
 
 La législation et la réglementation ont évolué de façon importante en 2022 afin de garantir un meilleur accès à l’IVG en France. Deux textes, parus au premier semestre 2022, ont ainsi introduit des modifications importantes afin de renforcer l’accès à l’IVG : la loi n° 2022-295 du 2 mars 2022 visant à renforcer le droit à l’avortement et le décret n° 2022-212 du 19 février 2022 relatif aux conditions de réalisation des interruptions volontaires de grossesse par voie médicamenteuse hors établissements de santé.
 
@@ -3416,7 +3306,6 @@ Le décret a également supprimé l’obligation de prendre le premier médicame
 La loi du 2 mars 2022 prévoit enfin que les agences régionales de santé doivent publier un répertoire recensant, sous réserve de leur accord, les professionnels de santé ainsi que l’ensemble des structures pratiquant l’interruption volontaire de grossesse. Cette mesure est aussi d’application directe.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Améliorer la santé des femmes 125 DPT -->
 
 La stratégie nationale de santé sexuelle, lancée en mars 2017, consacre un axe spécifique à la santé reproductive. Les objectifs prioritaires sont de réduire le nombre de grossesses non désirées et non prévues et d’améliorer l’accès à la contraception adaptée. Cette stratégie vient renforcer les actions déjà menées sur les sujets de l’accès de toutes les femmes à la contraception, d’une part, et de l’accès de toutes les femmes à un droit effectif à l’IVG, d’autre part. Le plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027 prévoit, quant à lui, dans son axe 2 sur la santé des femmes de renforcer l’accès des femmes aux différents modes de contraception et de prévention des IST.
 
@@ -3433,7 +3322,6 @@ Par ailleurs, un partenariat sous forme de convention pluriannuelle a été form
 Tous les services et opérateurs du programme 204 sont concernés.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Politique de l'égalité entre les femmes et les hommes DPT Améliorer la santé des femmes PLF 2024 -->
 
 #### PROGRAMME P231 – Vie étudiante
 
@@ -3468,7 +3356,6 @@ Ainsi, une enveloppe de 8 M€ est consacré sur le P231 pour la distribution d
 Le programme P231 – Vie étudiante participe aussi au soutien d’initiatives étudiantes en faveur de l’égalité des sexes et de la lutte contre les violences sexistes et sexuelles.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Améliorer la santé des femmes 127 DPT -->
 
 Un nombre croissant d’associations s’engagent sur ces thématiques en proposant des ateliers, des conférences ou des projections de films visant à sensibiliser la communauté étudiante à ces enjeux sociaux.
 
@@ -3485,7 +3372,6 @@ Dans le cadre du PLF 2024, les enveloppes allouées au titre de la politique de 
 # AXE 3 : Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 ### Présentation
 
@@ -3514,7 +3400,6 @@ En 2023 continueront d’être développées les actions participant à l’auto
 La stratégie déployée à l’échelle interministérielle repose sur l’implication des partenaires sociaux. Déjà en 2017, les ordonnances Travail ont renforcé la négociation collective relative à l’égalité professionnelle et à la qualité de vie au travail qui datait des dispositifs de la loi du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes, de la loi du 17 août 2015 relative au dialogue social et à l’emploi, de la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, et enfin de l’ordonnance n° 2017-1385 du 22 septembre 2017 relative au renforcement de la négociation collective, complétée par le décret n° 2017-1703 du 15 décembre 2017.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes DPT 131 -->
 
 Les derniers textes en ce domaine ont fortement impacté les négociations de branche et d’entreprise en matière d’égalité professionnelle entre les femmes et les hommes :
 
@@ -3549,7 +3434,6 @@ Sur l’égalité salariale femmes-hommes : la loi permet le passage d’une ob
 4/ Pour lutter contre les violences sexistes et sexuelles, un référent ou une référente, élu/élue du personnel, sera désigné dans les CSE (Comité social et économique) de toutes les entreprises, et un référent ou une référente ressources humaines sera nommé dans les entreprises de 250 salariés ou plus.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 5/ Les inspecteurs et inspectrices du travail et les professionnels et professionnelles de la médecine du travail seront formés de manière systématique pour prévenir les situations de violence, apporter une réponse adéquate et accompagner les victimes.
 
@@ -3580,7 +3464,6 @@ La mixité professionnelle, définie par une représentation entre 40 % et 60 
 Par ailleurs, dans son étude « Les métiers en 2030 », parue en mars 2022, France Stratégie et la DARES identifient plusieurs métiers en tension à prédominance masculine, tels que les métiers du bâtiment, du transport et de la logistique. Mais aussi d’autres métiers en tension à prédominance féminine, tels que les métiers d’aide et de soins aux personnes, les métiers d’enseignants et les personnels de ménage. Accompagner les femmes vers des métiers à prédominance masculine et les hommes vers des métiers à prédominance féminine permet d’élargir le vivier des candidatures potentielles, de répondre aux transformations du marché du travail et aux besoins des acteurs économiques.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 133 DPT -->
 
 Cependant, aujourd’hui, seuls 15,5 % des travailleurs appartiennent à une famille professionnelle mixte, au sens d’une répartition d’hommes et de femmes située dans une fourchette de 40 % à 60 %, même si ce taux a doublé depuis le milieu des années 1980. Cette ségrégation professionnelle est imputable aux effets d’une persistance de parcours scolaires très différenciés selon les sexes et au fonctionnement du marché du travail. Les difficultés d’accès des femmes aux postes à responsabilité et leur concentration dans certains secteurs, globalement moins valorisés, contribuent à la persistance des écarts de rémunération selon le sexe. De ce fait, le développement de la mixité des métiers fait partie intégrante de la politique publique de l’égalité professionnelle.
 
@@ -3613,7 +3496,6 @@ Sur tous les territoires, les directrices et directeurs régionaux des droits de
 Les différents accords-cadres nationaux d’engagement de développement de l’emploi et des compétences (EDEC), conclus entre le ministère chargé du travail, de l’emploi, de la formation professionnelle et du dialogue social, les organismes paritaires collecteurs agréés (OPCA) et les partenaires sociaux du secteur afférent, permettent aussi de travailler la question de la mixité professionnelle avec les acteurs et de préfigurer les futurs plans sectoriels mixité.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Le Label Égalité professionnelle entre les femmes et les hommes, créé en 2004, est un outil permettant de valoriser l’engagement des organismes privés et publics en faveur de l’égalité professionnelle. Il marque l’engagement d’organismes novateurs dans leur approche de l’égalité entre les femmes et les hommes. Il récompense l’exemplarité de leurs pratiques. Ce dispositif incitatif constitue un outil complémentaire aux autres moyens d’intervention de l’action publique que représentent la loi, la planification et la contractualisation avec les opérateurs de l’État. Il propose une méthodologie permettant aux acteurs économiques d’organiser et de faire progresser l’égalité et la mixité professionnelles au sein de chaque structure. Le Label Égalité est identifié comme un réel marqueur de différenciation et s’inscrit dans la politique RSE des entreprises, est un élément de marque employeur et d’exemplarité pour les structures publiques.
 
@@ -3644,7 +3526,6 @@ La fonction publique compte 5,61 millions d’agents publics. E, 2019, 62 % des
 La loi de transformation de la fonction publique est venue renforcer les engagements et les obligations des employeurs publics. En effet plusieurs mesures emblématiques de l’accord ont été inscrites dans le titre V de la loi 6 août 2019 de transformation de la fonction publique. Il s’agit, notamment, de l’obligation pour les employeurs publics d’élaborer et de mettre en œuvre un plan d’action égalité professionnelle d’ici le 31 décembre 2020 assortie de la possibilité d’une pénalité ne pouvant excéder 1 % de la rémunération brute annuelle de l’ensemble des personnel, de l’obligation de mettre en place un dispositif de signalement des violences sexuelles et sexistes, de la suppression du jour de carence pour les congés maladie des femmes en état de grossesse, de l’extension du dispositif des nominations équilibrées, de la conservation des droits à avancement en cas de congé parental ou de la disponibilité pour élever un enfant dans la limite d’une durée de cinq ans, ainsi que 1 000 places en crèches supplémentaires sur trois ans, dont un tiers déployé dès 2019.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 135 DPT -->
 
 Le débat parlementaire a enrichi la loi avec plusieurs mesures, telles que la création d’un statut de témoin assisté pour les personnes victimes d’actes de violences sexuelles ou sexistes dans le cadre des procédures disciplinaires engagées contre les auteurs de ces actes, la reconnaissance de l’état de grossesse comme critère de discrimination au sein du statut général des fonctionnaires, la possibilité de bénéficier d’un aménagement horaire pendant la période d’allaitement de l’enfant, la possibilité de recourir au télétravail de manière ponctuelle ou la création d’un congé de proche aidant.
 
@@ -3673,7 +3554,6 @@ En France, l’inégale répartition des tâches domestiques et de celles liées
 - 30 % des femmes contre seulement 8 % des hommes travaillent à temps partiel (enquête emploi 2017).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 De plus, le taux d’activité des femmes est beaucoup plus impacté que le taux d’activité des hommes par la présence d’un ou plusieurs enfants dans le foyer. Ainsi :
 
@@ -3700,7 +3580,6 @@ Les signataires ont souhaité poursuivre ensemble la dynamique engagée depuis 2
 2 - Lutter contre les stéréotypes sexistes : les stéréotypes de sexe qui sont des représentations schématiques et globalisantes sur ce que sont et ne sont pas les filles et les garçons, les femmes et les hommes légitiment les rôles de sexe en les « naturalisant » : ils font paraître comme biologiques et naturels des rôles de sexe différents et hiérarchisés, assignés aux femmes et aux hommes. Les stéréotypes de sexe sont des agents de la hiérarchie entre les femmes et les hommes, qui outillent les discriminations et servent à légitimer, a posteriori, les inégalités. La lutte contre les stéréotypes de sexe concoure donc à favoriser l’égal accès de toutes et tous à tous les types d’emploi ;
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 137 DPT -->
 
 3 - Favoriser la mixité des métiers : les enjeux d’une plus grande mixité des métiers sont importants. C’est d’abord un enjeu de justice sociale : la liberté de choix de son orientation professionnelle doit être égale pour les filles et pour les garçons, et ce quel que soit le moment de l’orientation. Il s’agit également d’un enjeu économique, en termes d’élargissement de l’attractivité des métiers et des entreprises ainsi que des potentiels de recrutements et de candidatures à la formation et à l’emploi ;
 
@@ -3721,7 +3600,6 @@ Cet accord qui prendra fin en 2024, devrait certainement être renouvelé une fo
 Pour contribuer à l’autonomie économique et à l’insertion professionnelle des femmes, nous pouvons faire mention du dispositif des services emploi/BAIE qui existent au sein des CIDFF (centre d’informations sur les droits des femmes et des familles). Ces dispositifs qui sont actuellement déployés dans 83 CIDFF sur 98 existants proposent un accompagnement global destiné aux femmes qui sont les plus éloignées de l’emploi et les plus vulnérables (victimes de violences, ou à la tête d’un foyer monoparental, par exemple) dans leur démarche d’insertion professionnelle. Ils proposent des accompagnements individuels et collectifs à travers la participation à différents ateliers (atelier de confiance en soi, atelier de prise de parole en public par exemple) et reposent sur l’approche globale de la personne. Ils travaillent étroitement avec les autres pôles existants au sein des CIDFF notamment le pôle juridique en cas de demande d’information juridique. Le développement des services emploi/BAIE est une mesure prévue par le Plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027, avec l’ambition, à terme, de doter l’ensemble des CIDFF existants d’un service emploi.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 ##### Accès des femmes aux responsabilités
 
@@ -3755,7 +3633,6 @@ Depuis 2013, le ministère en charge des droits des femmes publie le  palmarès
 Ce classement, qui met en lumière l’engagement des entreprises en faveur de la féminisation de leurs instances dirigeantes et plus largement en faveur de l’égalité professionnelle entre les femmes et les hommes, est établi à partir de données chiffrées transmises par les entreprises de manière volontaire et déclarative. Le ministère chargé de l’Égalité entre les femmes et les hommes a mandaté un cabinet de conseil pour réaliser le Palmarès 2022, et ce pour la quatrième année consécutive.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 139 DPT -->
 
 Historiquement, le Palmarès était constitué de 4 catégories et 8 indicateurs, visant à déterminer la part des femmes dans les instances stratégiques et aux postes de direction. Depuis 2019, le Palmarès s’est enrichi de nouveaux critères et intègre les dernières avancées législatives, telles que les résultats obtenus à l’Index de l’Égalité professionnelle entre les femmes et les hommes, rendu obligatoire pour les entreprises de plus de 50 salariés, ainsi que le taux de sensibilisation/formation des instances dirigeantes. Il est aujourd’hui constitué de 4 catégories et 10 indicateurs de mesure :
 
@@ -3780,7 +3657,6 @@ Les femmes entrepreneures ont des projets moins ambitieux : 59 % des femmes in
 Un plafond semble être atteint depuis une dizaine d’années en dépit des actions gouvernementales menées et serait en grande partie imputable à la prégnance des stéréotypes de genres et aux représentations sociales : la moindre présence des femmes dans l’entrepreneuriat peut en effet s’expliquer par une plus grande aversion au risque et un manque de confiance en elles. Elle a aussi son origine dans des choix professionnels différents, puisque les femmes sont moins présentes dans les secteurs scientifiques et techniques, les plus favorables à la création d’entreprises.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Comme le montrent certaines études, cette situation est dommageable à la réussite économique de notre pays. A titre d’exemple, selon l’OCDE, la France pourrait gagner 0,4 % de croissance annuelle supplémentaire si autant de femmes que d’hommes créaient leur entreprise.
 
@@ -3807,7 +3683,6 @@ A ce jour, le 4e accord-cadre a été signé entre l’État et Bpifrance le 5 
 - Mobiliser l’ensemble des acteurs de l’écosystème de la création d’entreprise et contribuer ainsi à la coordination et la promotion des actions en faveur de l’entrepreneuriat des femmes.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes DPT 141 -->
 
 Les deux réseaux bancaires historiques, BNP Paribas et les Caisses d’Épargne adhèrent à ce nouvel accord via une charte d’engagement. Cette dernière permet d’accueillir toute structure financière qui souhaite participer au développement de l’entrepreneuriat par les femmes.
 
@@ -3820,7 +3695,6 @@ Par ailleurs, de nombreux acteurs en lien avec les pouvoirs publics accompagnent
 Enfin, il existe des dispositifs d’aide au financement spécifiquement ciblés pour les femmes entrepreneures, telle la « garantie Égalité Femmes » outil visant à soutenir la création, la reprise ou le développement d’entreprises par les femmes. Cette garantie, mise en place par le réseau France Active et dotée par le Fonds de cohésion sociale, se centre plus particulièrement sur les entrepreneures éloignées de l’emploi ou en situation de précarité. Elle a pour objectif de faciliter l’accès des femmes entrepreneures au crédit bancaire pour financer la création et la reprise d’entreprises. Le prêt garanti doit financer les besoins en investissements et le besoin en fonds de roulement. Ou bien les « Femmes business angels » qui réunit près de 150 femmes qui investissent personnellement dans des start-ups à potentiel et les accompagnent afin de les aider à émerger et à se développer.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -3841,7 +3715,6 @@ Les administrations en charge de l’égalité professionnelle et salariale insc
 Les crédits du programme 137 favorisent et accroissent la mobilisation des acteurs (les employeurs, les branches professionnelles, les partenaires sociaux, les associations, les organismes de formations et les usagers eux-mêmes, femmes et hommes), exerçant ainsi un effet de levier opérationnel et financier.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 143 DPT -->
 
 #### OBJECTIF DPT-71 Répondre aux besoins de qualification supérieure par la formation initiale et continue
 
@@ -3882,7 +3755,6 @@ Le premier indicateur présenté ci-après dans le PAP du programme 150 est déc
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 #### INDICATEUR P142-702-702
 
@@ -3926,7 +3798,6 @@ Les femmes continuent de bénéficier de moins bonnes conditions d’emploi que 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 145 DPT -->
 
 Précisions méthodologiques
 
@@ -3986,7 +3857,6 @@ Mode de calcul
 L’insertion professionnelle à laquelle l’indicateur fait référence est une solution durable au regard de l’emploi et se comprend donc au sens large : il peut s’agir d’un CDI, d’un CDD de plus de six mois ou d’une action de formation qualifiante. L’indicateur est calculé pour les jeunes ayant bénéficié du dispositif de formation professionnelle en mobilité, 6 mois après la sortie de la mesure.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Compte tenu du calendrier de restitution de l’indicateur 2022 (février 2023), les données d’insertion sont calculées pour les bénéficiaires ayant terminé leur formation entre le 1er juillet 2021 et le 30 juin 2022 – permettant ainsi d’avoir des données sur 12 mois avec le recul de 6 mois nécessaire. Sont comptabilisés dans le public « Jeunes », les bénéficiaires de 16 à 25 ans inclus au moment de l’entrée dans la formation.
 
@@ -4027,7 +3897,6 @@ L’indicateur 1.1 « Pourcentage d’une classe d’âge obtenant un diplôme 
 Les diplômes retenus sont les premiers diplômes de l’université (DUT, DEUST, licence), les BTS et les autres diplômes : diplômes des formations paramédicales et sociales, des écoles supérieures d’enseignement artistique et culturel, des écoles d’ingénieurs, des écoles de commerce, administratives, de journalisme, juridiques, vétérinaires, etc.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 147 DPT -->
 
 Source des données  :
 
@@ -4073,7 +3942,6 @@ Source des données :
 - Source docteurs : l’enquête IPDOC 2019 du SIES/MESR interroge tous les docteurs diplômés d’une école doctorale française en 2016 (établissements d’enseignement supérieur de France métropolitaine + DOM + TOM).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Mode de calcul :
 
@@ -4114,7 +3982,6 @@ Tous ces sous-indicateurs sont sensibles à la conjoncture économique. Les jeun
 Les cibles sont fixées en cohérence avec l’ambition d’améliorer les résultats d’insertion professionnelle des jeunes diplômés, mais avec prudence néanmoins s’agissant d’un indicateur très sensible aux aléas de la conjoncture économique. Si la crise sanitaire liée à la Covid-19 a créé une situation d’incertitude exceptionnelle et a nourri l’anticipation d’une détérioration du marché du travail justifiant un effort sans précédent de la part du Gouvernement (mesures d’urgence, puis plan de relance, d’une part, plan «  1 jeune 1 solution », d’autre part), de nombreux secteurs économiques sont en phase de recrutement. Cet engagement gouvernemental sans précèdent, conjugué à des situations de tensions fortes sur certains métiers, permet d’anticiper une insertion professionnelle meilleure que les années précédentes. L’inflation et le contexte mondial conduisent toutefois à une approche prudentielle même si le très fort développement de l’apprentissage dans l’enseignement supérieur contribue également à l’amélioration continue de l’insertion professionnelle à tous les niveaux, du BTS au master. Par ailleurs, l’indicateur d’insertion professionnelle des diplômés de BTS est affecté par le changement de la source de données (abandon des enquêtes insertion dans la vie active -IVA IPA et passage à Inserjeunes), qui entraîne une rupture de la série de données et un décalage de la date d’observation. Néanmoins, la conjoncture économique très favorable sur le niveau de technicien ainsi que le fort développement de l’alternance en BTS devraient contribuer à l’amélioration de l’insertion des diplômés de BTS à 24 mois.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 149 DPT -->
 
 Le cadre national des nomenclatures des formations donne une lisibilité renforcée aux diplômes universitaires de licence, licence professionnelle et master, et la professionnalisation des formations fait l’objet d’une attention particulière. Au total, l’objectif est de favoriser une meilleure adéquation entre l’offre de travail pour les jeunes diplômés de ces formations et les compétences pour lesquelles ils ont été formés.
 
@@ -4137,7 +4004,6 @@ Au niveau de l’entreprise, l’employeur doit engager des négociations au moi
 Par ailleurs, pour mettre fin aux écarts de rémunération injustifiés qui persistent, la loi n°  2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel soumet les entreprises d’au moins 50 salariés à une obligation de transparence et de résultat, en instaurant l’Index de l’égalité professionnelle entre les femmes et les hommes. Ce dispositif a été renforcé par la loi n° 2021-1774 du 24 décembre 2021 visant à accélérer l’égalité économique et professionnelle. Il permet, en s’appuyant sur la négociation collective, de mesurer de façon objective les écarts de rémunération et de situation entre les femmes et les hommes, tout en mettant en évidence les points de progression pour lesquels il convient de mettre en œuvre des mesures correctives. L’Index est calculé sur un barème de 100 points, au moyen de quatre à cinq indicateurs selon la taille de l’entreprise.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Ainsi, chaque année au plus tard le 1er mars, les entreprises doivent publier la note globale ainsi que celle obtenue à chaque indicateur de l’Index de manière visible et lisible sur leur site Internet, et transmettre leurs résultats au comité social et économique ainsi qu’à l’inspection du travail.
 
@@ -4150,7 +4016,6 @@ Concernant l’index de l’égalité professionnelle, depuis 2019, 712 mises en
 En 2022, 9 pénalités ont été notifiées auprès des entreprises de plus de 250 salariés ayant un index inférieur à 75 points depuis 4 ans.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes DPT 151 -->
 
 ### Programmes concourant à la politique transversale de cet axe
 
@@ -4181,7 +4046,6 @@ S’agissant de l’action 3 « appui et innovation RH », le programme 148 co
 20191, afin de répondre aux engagements pris par le gouvernement lors de la négociation de l’accord du 30 novembre 2018 relatif à l’égalité professionnelle entre les femmes et les hommes dans la fonction publique, en lien avec un financement d’actions innovantes en ce domaine au titre du fonds d’innovation RH (FIRH). En effet, mis en place dès 2019 par la circulaire du 22 février 2019, le Fonds en faveur de l’Égalité professionnelle, piloté par la Direction générale de l’administration de la fonction publique (DGAFP), en lien avec le Service des droits des femmes et de l’égalité femmes-hommes (DGCS-SDFE), cofinance des initiatives d’employeurs publics par le biais d’appels à projet visant la promotion de l’égalité professionnelle entre les femmes et les hommes. Le FEP, lancé en 2019 pour les employeurs de la fonction publique de l’État, a été étendu aux employeurs des trois versants de la fonction publique en 2022.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Les projets co-financés par le FEP peuvent porter sur des dispositifs d’appui à la constitution de viviers, la mixité des métiers, l’articulation entre vie professionnelle et vie personnelle, la prévention et à la lutte contre les violences sexuelles, le harcèlement et les agissements sexistes, la sensibilisation ou la formation à l’égalité professionnelle, la mise en réseau, au partage d’expériences et à la mutualisation de bonnes pratiques en faveur de l’égalité professionnelle ou la réalisation d’études, travaux de recherche appliqués sur les inégalités de traitement entre les femmes et les hommes dans la fonction publique.
 
@@ -4228,7 +4092,6 @@ Les projets retenus au titre de l’appel à projet 2023 sont localisés sur le 
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 153 DPT -->
 
 <!-- tableau id=p153-t114 pages=153 -->
 | Régions | Nombre de dossiers lauréats | Montants accordés |
@@ -4278,7 +4141,6 @@ A travers ce projet, la DGFIP souhaite offrir, dans le cadre du réseau « Femm
 - Le projet « Jeu de l’égalité » porté par la Cour d’appel de Rouen. Il s’agit d’un jeu de société consistant à dérouler la carrière d’une femme, depuis son recrutement jusqu’à sa retraite en abordant notamment la grossesse, la parentalité, le temps partiel, les promotions, les mutations (coût : 2 988 €). Chaque situation faisant avancer, reculer, ou stagner le pion du joueur sur le plateau, permettant ainsi d’évoquer les conséquences de ces temps de vie sur le déroulement de la carrière et la rémunération.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 - Le projet « Mata, visages calédoniens » porté par l’université de Nouvelle-Calédonie consiste en la diffusion de 25 portraits photos d’agents exerçant un métier dans lequel leur genre est peu représenté (coût : 10 599 €). Le projet MATA porte plus précisément, sur la représentation trop souvent féminine ou masculine de certaines formations ou professions en Nouvelle-Calédonie. Il a pour objectif de :
 
@@ -4307,7 +4169,6 @@ Pour la FPH : les projets concernent majoritairement des actions de sensibilisa
 Le projet proposé consiste en la réalisation de plaquettes et de visuels de communication au format « photos bande-dessinée » (en motion dans le cas d’un usage vidéo) visant à lutter contre les stéréotypes de genre en s’appuyant sur des situations caricaturales, de sorte à en démontrer l’absurdité. Ainsi, les plaquettes et visuels vidéos mettent en évidence au recto, une planche de « photos bande-dessinée » mettant en scène des situations caricaturales dénonçant des stéréotypes de genre et au verso, un texte de sensibilisation définissant les stéréotypes et les situations de discrimination, les références légales et réglementaires et la procédure de signalement face de telles situations.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 155 DPT -->
 
 - Le projet « guide de la parentalité », porté par le Centre Hospitalier de Cannes Simone Veil (coût : 1 536 €), à destination de tous les agents. Le projet consiste en la réalisation d’un guide pédagogique et accessible permettant de dérouler toutes les étapes (préconception, grossesse, naissance, parentalité).
 
@@ -4336,7 +4197,6 @@ Organisé en cinq axes et trente actions, l’accord comporte des avancées ambi
 L’axe 1 est issu de la volonté du Gouvernement et des signataires de l’accord de mettre en place une gouvernance renforcée pour s’assurer de la mise en œuvre effective des mesures en faveur de l’égalité professionnelle dans les trois versants de la fonction publique. Cette gouvernance s’appuie sur un dialogue social structuré, qui permet de suivre et d’évaluer l’efficacité des actions engagées. Des dispositifs contraignants permettant d’impliquer et de responsabiliser toutes les parties prenantes ont été mis en place, afin de mobiliser les leviers nécessaires à tous les niveaux pertinents. L’élaboration et la mise en œuvre d’un plan d’action « égalité professionnelle » a été rendu obligatoire par la loi du 6 août 2020 comprenant quatre axes obligatoires. Il s’agit également de renforcer la connaissance statistique de la situation comparée des femmes et des hommes dans la fonction publique dans la cadre de rapports sociaux uniques et de mettre en place des référents égalité travaillant en réseau.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 L’axe 2 porte sur le renforcement des actions prévues et déjà mises en œuvre dans le cadre du protocole d’accord du 8 mars 2013 relatives à l’égalité professionnelle dans les parcours professionnels, afin de développer la mixité des métiers et de favoriser l’égal accès à tous les emplois, y compris aux emplois d’encadrement et d’étendre le dispositif des nominations équilibrées. L’égal accès concerne toutes les étapes du parcours professionnel (préparation aux concours, recrutements, formations, promotions et mutations), quel que soit le versant de la fonction publique et quel que soit le statut des agents.
 
@@ -4355,7 +4215,6 @@ L’accord du 30 novembre 2018 a également permis le déploiement des actions s
 - L’élaboration d’un guide méthodologique et d’un outil de calcul des écarts de rémunération entre les femmes et les hommes mis à disposition des employeurs de la fonction publique de l’État en janvier 2020 sur le site de la fonction publique ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 157 DPT -->
 
 - La publication d’une charte de fonctionnement des dispositifs de signalement et de traitement des situations de violences sexuelles, de harcèlement sexuel ou moral et d’agissements sexistes en novembre 2019 ;
 
@@ -4374,7 +4233,6 @@ De plus, un décret et un arrêté ont été pris sur l’action 1.6 « Respons
 Le rapport annuel sur l’égalité professionnelle dans la fonction publique, prévu par l’article L.132-11 du CGFP, fut un des éléments permettant de suivre l’impact de la politique d’égalité professionnelle dans la fonction publique. Il contient une sélection de données statistiques concernant l’égalité femmes-hommes et une présentation des mesures mises en œuvre pour assurer l’égalité professionnelle entre les femmes et les hommes. Sur la base d’indicateurs communs aux trois versants de la fonction publique, il présente la situation respective des femmes et des hommes en matière de recrutement, de formation et de promotions professionnelles, de conditions de travail, de rémunération, de pensions et d’articulation entre l’activité professionnelle et la vie personnelle.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Ainsi, la politique de l’égalité entre les femmes et les hommes dans la fonction publique s’articule avec la stratégie portée par le ministère chargée de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations, la DGAFP, qui pilote des politiques RH relatives à l’égalité dans la fonction publique, travaillant en étroite collaboration avec le Service des droits des femmes et de l’égalité femmes-hommes de la Direction générale de la cohésion sociale (DGCS). D’autre part, la DGAFP veille à ce que la dimension de l’égalité professionnelle soit prise en compte dans les différents chantiers en cours pour la fonction publique, dans un esprit de démarche intégrée.
 
@@ -4393,7 +4251,6 @@ Enfin, le programme Mentor2, participe à la formation professionnelle des agent
 [^4]: [4] Embarquement progressif des ministères : ministères sociaux, de la Culture et de l’Agriculture en mai 2021, de la Justice, des services de la Première ministre et de la Transition écologique en juin 2022, de l’Intérieur en septembre 2022, puis des Armées en février 2023, de l’Éducation nationale, de l’Enseignement supérieur et Recherche, de l’Europe et des Affaires étrangères en juin 2023. D’autres institutions (Conseil d’État, Cour des comptes, Présidence de la République et Caisse des dépôts et consignations) sont également embarquées.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 159 DPT -->
 
 #### PROGRAMME P212 – Soutien de la politique de la défense
 
@@ -4424,7 +4281,6 @@ Le ministère a accordé une attention particulière aux femmes et aux hommes qu
 A partir de 2024, cette démarche sera poursuivie avec la mise en œuvre du plan Famille 2. Ce nouveau plan s’inscrit comme un des vecteurs d’une politique ministérielle des ressources humaines résolument moderne et pragmatique, orienté vers le soutien à l’amélioration de la vie quotidienne des familles. Il participe à l’effort ministériel en matière d’égalité essentiellement au travers 12 mesures qui portent notamment sur l’installation de maisons d’assistantes maternelles (0,11 M€ en 2024), le renforcement de la garde d’enfants en horaires atypiques (0,96 M€ en 2024) ou encore sur le renforcement de l’offre de garde en partenariat avec les collectivités (8,20 M€ en 2024). Bien que ce nouveau plan se substitue au plan famille 1 dès 2024, la conduite de certaines mesures relatives à ce dernier est pérennisée et intégrée au programme «  Soutien de la politique de la défense » et poursuivra donc ses effets en matière d’égalité entre les femmes et les hommes. C’est notamment le cas du dispositif de soutien psychologique « écoute défense » visant à apporter une écoute dans des situations aussi variées que le stress psycho-traumatique pour les militaires ou les situations de harcèlement et de souffrance au travail (0,29 M€ en 2024), ou encore de l’effort organisé pour le fonctionnement des crèches favorisant la possibilité pour les personnes chargées de familles d’exercer leur profession (16,5 M€ en 2024).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Concernant plus spécifiquement le personnel militaire, le ministère des Armées a lancé en mars 2019 un plan mixité dont l’objectif est d’apporter des réponses, visibles et concrètes, pour mieux aider chaque militaire, femme et homme, à conduire la pleine réalisation de sa carrière. Il fixe trois axes d’effort prioritaires :
 
@@ -4467,7 +4323,6 @@ Ce plan d’action est en cours de renouvellement sur le fondement des orientati
 Au titre de l’axe sur la santé des femmes du Plan « Toutes et tous égaux », le ministère a présenté une mesure portée par le Service de santé des Armées, visant à « expérimenter d’autres offres de santé à destination des femmes militaires et conjointes de militaires » : rédaction d’un guide sur les besoins spécifiques et les questions propres au personnel féminin dans les armées, sur le territoire national ou en opération extérieure (65 k€), création d’un réseau avec les partenaires civils dans le cadre de l’Inscription territoriale (non chiffrable), prévention, épidémiologie et veille sanitaire conduite par les médecins des forces armées au sujet des pathologies spécifiques à l’état de militaires et aux contraintes inhérentes mais aussi sur les violences, formation des personnels soignants en gynécologie (médicaux ou péri-paramédicaux, sages-femmes, etc.) pour garantir un Diplôme Universitaire en gynécologie chez au moins un personnel de chacun des 20 Centres Médicaux des Armées (CMA) et Centres Médicaux Interarmées (CMIA), estimée à 20 k€.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes DPT 161 -->
 
 Par ailleurs, tant en interne qu’en externe, le ministère des Armées contribue, par des actions de formation et/ou de sensibilisation à la promotion de cette politique. Ainsi, au titre de la prévention et en lien avec la cellule Thémis, chargée de traiter les cas de harcèlement sexuel, de violences sexuelles, d’outrages sexistes et de discriminations de toute sorte (HDV-S) et de veiller à ce que les cas avérés soient sanctionnés de façon adaptée, tout personnel militaire ou civil (en école, centre de formation ou en emploi) doit, au moins une fois dans sa carrière, recevoir une sensibilisation aux HDV-S adaptée à son grade et à son niveau de responsabilité.
 
@@ -4488,7 +4343,6 @@ Son engagement lui a ainsi permis d’obtenir en 2020 le label « Égalité »
 Enfin, le ministère poursuit son action pour faire entendre la position de la France sur les questions de mixité sur la scène internationale, notamment à travers un partage d’expérience avec les organisations internationales (OTAN, UE, etc.) et avec les pays alliés. Il accueillera le programme European orientations on global security (EOGS) en France en novembre 2024, séminaire de formation politico-militaire d’officiers supérieurs féminins alliés et partenaires de l’OTAN, dans le cadre du Halifax Security Forum.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 #### PROGRAMME P613 – Soutien aux prestations de l'aviation civile
 
@@ -4539,7 +4393,6 @@ L’année 2023 a vu la mise en place ou la poursuite des actions suivantes :
 - Index des rémunérations : production des indicateurs
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 163 DPT -->
 
 Pour 2024 sont prévues les actions suivantes :
 
@@ -4580,7 +4433,6 @@ La DGAC poursuit également sa dynamique visant à accentuer l’offre de garde 
 Par ailleurs, la DGAC, pour répondre à une demande croissante des agents, a renforcé son offre de berceaux sur le territoire métropolitain. Ainsi, au 31/12/2022, le nombre de places en crèche a été porté à 82, soit +7 places par rapport à 2021. En 2024, à l’occasion du renouvellement du marché national de réservation de berceaux, la DGAC, soucieuse de renforcer son implication sur le plan égalité femmes/hommes, ambitionne de réserver environ 30 places supplémentaires (dont des berceaux pour répondre aux contraintes des horaires atypiques), soit une augmentation de près de 300 k€ par rapport au budget 2023.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 La DGAC participe également, depuis de nombreuses années, à favoriser le départ de jeunes enfants en colonies de vacances. Cela s’est traduit en 2022 par un versement de subvention de 398  541,16 € à l’Association pour la Réalisation des Actions et des Missions Sociales (ARAMIS), en charge des activités enfants compte tenu de la convention qui la lie à la DGAC. Aussi, l’association ARAMIS a pu permettre le départ de 371 enfants en colonie de vacances en 2022, tous prestataires confondus (dont 152 bénéficiaires des colonies destinées uniquement aux agents DGAC et Météo-France, organisées par un prestataire sélectionné par l’association), pour un montant total de 634 392,08 € (hors participation des familles aux activités enfants).
 
@@ -4607,7 +4459,6 @@ Une référente égalité et une chargée de mission égalité portent la politi
 L’ENAC adhère au groupe égalité de la CGE (Conférence des Grandes Écoles) et à la CPED (Conférence Permanente des chargés de mission Égalité et Diversité). Elle est membre du RESO (Réseau Égalité, une Stratégie en Occitanie) mis en place par la Préfecture. L’ENAC est également partenaire de «  Elles Bougent » depuis 2011, offrant la possibilité à l’ensemble des étudiantes ENAC (ingénieures, pilotes, contrôleuses aériennes, etc.) d’adhérer à l’association. L’école et l’association mènent ensemble un certain nombre d’actions, et plus de 40 diplômées de l’ENAC sont marraines.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 165 DPT -->
 
 Afin de favoriser l’équilibre entre la vie professionnelle et la vie personnelle, un centre de loisirs existe sur le campus de Toulouse pour les personnels et élèves ENAC, ainsi que des places en crèche réservées.
 
@@ -4658,7 +4509,6 @@ Pour l’année 2023-2024, les actions majeures prévues sont :
 - Organiser les journées du 25 novembre 2023 et du 8 mars 2024 pour promouvoir les métiers de l’aéronautique et du spatial auprès des jeunes femmes.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 #### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
@@ -4695,7 +4545,6 @@ Le programme 205 « Affaires maritime, pêche et aquaculture » porte les cré
 - une exploitation durable des ressources maritimes et aquacoles.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 167 DPT -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -4728,7 +4577,6 @@ L’ENSM participe par ailleurs à un groupe de travail organisé par le Cluster
 De plus, la réglementation interne à l’ENSM a été enrichie sur la question de l’égalité (charte des événements festifs, mise à jour du règlement intérieur). Enfin, un index portant sur l’égalité professionnelle pour identifier les voies d’amélioration a été établi sur une base volontaire.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Si la parité dans les formations suivies à l’ENSM n’est pas atteinte, l’évolution sur les 5 dernières années est significative. Ainsi, la part des femmes dans les formations initiales et continues est passée de 9,2 % lors de l’année scolaire 2018/2019 à 12,1 % en 2022/2023. Sur les seules formations initiales, cette évolution est encore plus importante : 10,7 % en 2018/2019 contre 14,1 % en 2022/2023 et une prévision pour la prochaine rentrée de 15,8 %.
 
@@ -4755,7 +4603,6 @@ Enfin, le SE Mer via le programme 205 « Affaires maritimes, pêche et aquacult
 Au-delà des subventions versées, l’administration maritime, et plus généralement les pouvoirs publics, soutiennent les actions visant à promouvoir la parité, notamment celles de Wista France, association française de WISTA International, un réseau international de femmes qui occupent des postes à responsabilités dans le secteur maritime.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 169 DPT -->
 
 #### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
@@ -4788,7 +4635,6 @@ Pour déconstruire les stéréotypes, l’enseignement supérieur agricole déve
 - s’orienter vers une plus grande mixité des filières de formation.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Les établissements de l’enseignement supérieur continuent de mettre en œuvre le plan d’action en faveur de l’égalité professionnelle entre les hommes et les femmes adopté par les conseils d’administration en 2021. Le plan est articulé autour des mesures prévues à l’article 80 de la loi du 2019-828 du 6 août 2019 de transformation de la fonction publique avec différentes actions réparties entre 5 axes :
 
@@ -4823,7 +4669,6 @@ Par ailleurs, l’École nationale du génie de l’eau et de l’environnement 
 Enfin, les fonctionnaires formés par les écoles d’application du ministère sont sensibilisés à toutes les discriminations et à l’égalité entre les femmes et les hommes. Ainsi, des formations systématiques à l’égalité ont été introduites dans les cursus et une journée de formation « Violences sexuelles : connaître les infractions, les prévenir et savoir agir  » a été réalisée en partenariat avec l’association « Colosse aux pieds d’argile ». Cette formation destinée aux directeurs des études et de la vie étudiante des écoles du ministère a été rendue obligatoire dans le cadre du plan « égalité diversité » du ministère.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes DPT 171 -->
 
 #### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
@@ -4854,7 +4699,6 @@ Ces disparités se retrouvent dans les choix d’orientation des étudiantes en 
 En effet, les filles vont moins souvent vers les filières sélectives ou scientifiques. En 2022, les femmes représentent 46 % des candidats ayant émis un vœu d’intégrer la filière de formation IUT et 39  % des candidats ayant accepté une proposition d’admission qui leur a été faite dans cette filière. Pour les CPGE Scientifique, ces pourcentages sont respectivement de 39 % et de 32 %. Ainsi, les femmes ont moins tendance à faire des vœux dans les filières sélectives que les hommes et sont proportionnellement encore moins nombreuses à choisir une formation dans ces filières3. A noter que l’édition 2023 a été enrichie d’indicateurs pour mettre en évidence cette sous-représentation des femmes dans certaines filières, notamment les filières mathématiques et informatiques.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 A la rentrée universitaire 2021-2022, plus de la moitié (56 %) des étudiants de l’enseignement supérieur sont des femmes4. A la session de juin 2021, 61 % des diplômés du cursus master en université sont des femmes. Elles représentent 70 % dans les disciplines de lettres, langues et sciences humaines, 66 % en médecine, odontologie, pharmacie et 62 % en droit et économie. Cependant, les femmes restent minoritaires dans les formations les plus sélectives (29 % dans les formations d’ingénieurs, 40 % en DUT et 41 % en CPGE) et dans les filières universitaires à caractère scientifique (42 %). Parmi les disciplines scientifiques, la part des femmes s’élève à 64 % dans les sciences de la vie et à 30 % dans les sciences fondamentales. Il convient néanmoins de souligner une nette progression dans le nombre de femmes âgées de 25 à 34 ans qui ont obtenu un diplôme égal à bac +2 : elles étaient 28 % en 2011 et 42 % en 2021.
 
@@ -4873,7 +4717,6 @@ Comme pour les étudiants, la part des femmes varie selon les disciplines : en 
 20 % en sciences de l’ingénieur10.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 173 DPT -->
 
 Enfin, pour les personnels non enseignants de l’enseignement supérieur, la part des femmes est de 63 % déclinée comme suit : 88 % pour les adjoints administratifs, 86 % pour les secrétaires administratifs, 74 % de bibliothécaires à 53 % pour les ingénieurs d’études et 39 % pour les ingénieurs de recherche.
 
@@ -4936,7 +4779,6 @@ Au-delà des actions pérennes qui couvrent l’ensemble du champ ministériel, 
 Est ainsi mise à disposition de tous les candidats sur la plateforme, pour chaque formation, une fiche contenant des informations précises et essentielles permettant des choix éclairés, notamment sur le contenu des programmes, les débouchés et les perspectives d’insertion. Pour leur part, les établissements de formation inscrits sur Parcoursup disposent, dans les outils mis à leur disposition sur la plateforme, de données genrées qui leur permettent de conduire une politique volontariste en faveur de l’égalité filles-garçons.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 175 DPT -->
 
 Plus globalement, les données produites par le ministère chargé de l’enseignement supérieur permettent aux acteurs nationaux, académiques et aux chefs d’établissements de produire des stratégies d’évolution. Les bilans Parcoursup par formation, publiés en opendata chaque début d’année civile, intègrent ainsi des données genrées, tout comme les bilans Parcoursup par académie, publiés à l’été (approche par candidats ; approche par formation). L’ensemble de ces données est téléchargeable sur DataESR. Ces données constituent des outils essentiels à une meilleure compréhension, notamment, des freins à la réduction des stéréotypes.
 
@@ -4957,7 +4799,6 @@ Ce rapport propose notamment la création d’un label de l’égalité filles-g
 Le Ministre a retenu les propositions du rapport et les a annoncées en octobre 2021.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Ce plan national d’action comporte plusieurs leviers afin d’avoir de réelles avancées :
 
@@ -4994,7 +4835,6 @@ Afin de promouvoir la place des femmes dans la recherche et la technologie en Fr
 Créé en 2020, le « Prix spécial de l’Engagement » est pérennisé, tout en faisant l’objet d’un processus de sélection différent. Cette année, il met en lumière la carrière d’une femme scientifique au parcours exceptionnel qui s’est par ailleurs distinguée en étant particulièrement investie dans l’orientation des jeunes filles vers les sciences.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 177 DPT -->
 
 - Le ministère en soutien des associations pour agir sur le terrain
 
@@ -5015,7 +4855,6 @@ Le ministère poursuit la structuration et la pérennisation du réseau des char
 Enfin, le ministère contribue, à l’échelle européenne à affermir la position volontariste de la France en matière d’égalité. Dans le cadre de la préparation du programme stratégique de l’Espace Européen de la Recherche (EER) le ministère a soutenu le portage de l’action « Promouvoir l’égalité des genres et favoriser l’inclusion en prenant acte de la déclaration de Ljubljana ». Il participe au groupe de travail de l’Action 5. Les nouvelles exigences européennes d’Horizon Europe pour les appels à projets donnent une nouvelle dimension à la prise en compte des enjeux d’égalité dans la recherche. L’obligation d’avoir un plan d’action en faveur de l’égalité professionnelle pour les établissements est désormais un critère d’éligibilité pour pouvoir déposer un projet. L’équilibre femmes-hommes dans les équipes est un critère de classement et l’intégration de la dimension sexe/genre dans la recherche est un critère d’excellence et un enjeu de qualité scientifique de la recherche. Le ministère diffuse les appels à projet sur la thématique du genre, sensibilise les établissements aux nouveaux critères d’Horizon Europe et participe à des groupes de travail sur le genre et l’inclusivité qui permettent la circulation des bonnes pratiques et d’alimenter les réflexions.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 #### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
@@ -5066,7 +4905,6 @@ Pour ce faire, le programme :
 [^10]: [10] MESR, ESR - Vers l’égalité femmes - hommes ? Chiffres clés 2023
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 179 DPT -->
 
 Le programme 172, doté de plus de 7,8 milliards d’euros, permet de financer :
 
@@ -5099,7 +4937,6 @@ Parmi les 212 272 participations d’inventeurs ayant donné lieu entre 2010 et
 Enfin, entre 2000 et 2022, quatre organismes publics de recherche ont accordé 1916 distinctions, dont 38  % à des femmes.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 ##### La politique d’Égalité menée par le MESR : des actions concrètes en faveur des personnels et des acteurs du terrain
 
@@ -5130,7 +4967,6 @@ Le plan comporte 21 mesures, structurées selon quatre axes principaux :
 - la valorisation de l’engagement des étudiantes, étudiants et des personnels.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes DPT 181 -->
 
 En matière de formation, 48 sessions de formation ont été mises à disposition de tous établissements publics et privés d’ESR depuis octobre 2012. Ces sessions portent sur la prise en charge des VSS, les enquêtes administratives, le rôle et le fonctionnement des dispositifs de signalement, la procédure disciplinaire... Elles sont réalisées par les réseaux VSS-Formation, Jurisup, et par l’IGESR et ont permis de former plus de 2  000 agents.
 
@@ -5159,7 +4995,6 @@ Dans le cadre de la loi du 24 décembre 2021, visant à accélérer l’égalit�
 Pour répondre aux enjeux spécifiques des carrières de personnels d’appui à la recherche, une réflexion est engagée depuis fin 2022 sur les freins à la mixité des filières BIATPSS (personnels ingénieurs, administratifs, techniques, pédagogiques, sociaux et de santé et des bibliothèques). En effet, il est important d’inclure, au- delà des scientifiques, l’ensemble des catégories de personnels du monde de la recherche pour traiter le sujet de l’égalité femmes/hommes. Le groupe de travail, prévu par le plan national d’action 2021-2023 pour l’égalité professionnelle entre les femmes et les hommes du ministère, proposera des recommandations à compter de septembre 2023.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 - Le prix Irène Joliot-Curie, la mise en lumière des femmes scientifiques
 
@@ -5184,7 +5019,6 @@ Le MESR a également élaboré un plan d’action pour l’égalité professionn
 Par ailleurs, le ministère poursuit la structuration et la pérennisation du réseau des chargés de mission et des référents « égalité » de l’ensemble des établissements d’enseignement supérieur et de recherche. Il organise des rencontres annuelles et des ateliers thématiques dans un objectif de partage des bonnes pratiques et de formation. Ainsi, le 22 juin 2023 a eu lieu la 8e journée nationale des missions égalité de l’Enseignement supérieur et de la Recherche, co-organisée par le MESR et l’Université Côte d’Azur. La journée a réuni plus d’une centaine de personnes autour de deux grands thèmes : l’intégration du genre dans les sciences et le rôle de l’enseignement supérieur et de la recherche. Cette journée a également été l’occasion de présenter les actualités du MESR et de réunir les associations partenaires.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 183 DPT -->
 
 Enfin, le ministère contribue, à l’échelle européenne, à affermir la position volontariste de la France en matière d’égalité. Dans le cadre de la préparation du programme stratégique de l’Espace Européen de la Recherche (EER) le ministère a soutenu le portage de l’action « Promouvoir l’égalité des genres et favoriser l’inclusion en prenant acte de la déclaration de Ljubljana ». Il participe au groupe de travail de l’Action 5. Les nouvelles exigences européennes d’Horizon Europe pour les appels à projets donnent une nouvelle dimension à la prise en compte des enjeux d’égalité dans la recherche. L’obligation d’avoir un plan d’action pour l’égalité professionnelle pour les établissements est désormais un critère d’éligibilité pour pouvoir déposer un projet. L’équilibre femmes-hommes dans les équipes est un critère de classement et l’intégration de la dimension sexe/genre dans la recherche est un critère d’excellence et un enjeu de qualité scientifique de la recherche. Le ministère diffuse les appels à projet sur la thématique du genre, sensibilise les établissements aux nouveaux critères d’Horizon Europe et participe à des groupes de travail sur le genre et l’inclusivité qui permettent la circulation des bonnes pratiques et d’alimenter les réflexions.
 
@@ -5255,7 +5089,6 @@ Sa responsabilité incombe au directeur général du travail qui s’appuie sur 
 La contribution du programme à la politique de l’égalité entre les femmes et les hommes s’intègre principalement dans les actions « Qualité et effectivité du droit » et « Dialogue social et démocratie sociale ».
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 185 DPT -->
 
 Le législateur a ainsi fait de la négociation collective le levier central de la prise en compte des problématiques de l’égalité professionnelle entre les femmes et les hommes (cf. présentation de l’objectif 12). La contribution du programme à la politique de l’égalité entre les femmes et les hommes se traduit donc d’abord par des actions d’accompagnement et de sensibilisation des acteurs de la négociation collective.
 
@@ -5302,7 +5135,6 @@ Ainsi l’Anact, en mai 2022, a mis en place la « Mission Égalité Intégrée
 - développer et mettre en œuvre une programmation thématique qui intègre les enjeux d’égalité/inégalité sur les 5 thématiques : performance santé QVT, usure inclusion compétences, dialogue social et négociation, organisations hybrides et télétravail, transitions numériques et écologiques ;
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 187 DPT -->
 
 - systématiser l’intégration de l’égalité en tant que geste professionnel tout au long du cycle d’un projet (analyse de la demande, ingénierie d’étude, d’expérimentation ou de transfert, évaluation, expérimentation de l’éga-conditionnalité pour les subventions Fact et Fabrique) ;
 
@@ -5339,7 +5171,6 @@ La prochaine étape, à partir de 2024, vise à expérimenter l’éga-condition
 Par ailleurs, dans le cadre de la formation syndicale réalisée par les instituts du travail (1,4 M€ par an) et par les OS et OP (29,6 M€ par an), le renouvellement des conventions triennales 2021-2023 avec les Instituts du travail a permis d’actualiser les annexes à la convention afin notamment d’intégrer des thématiques en matière de droits des femmes et de lutte contre les discriminations sexuelles et sexistes. Ainsi, les instituts du travail doivent désormais rendre compte annuellement des formations réalisées sur l’égalité et la discrimination (égalité professionnelle, âge, handicap, origine, orientation sexuelle…), sur la violence sexuelle et sexiste sur lieu de travail.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Enfin, dans le cadre de la formation continue des conseillers prud’hommes (43,4 M€ pour la période 2023-2025) délivrées par les organismes de formation des organisations syndicales et patronales et les instituts du travail, les thématiques telles que l’égalité de traitement ou la lutte contre la discrimination sur le lieu de travail sont bien intégrées aux programmes des stages de formation. A l’occasion du renouvellement des agréments des organismes de formation et des instituts du travail par l’arrêté du 30 janvier 2023 fixant la liste des organismes et établissements publics d’enseignement supérieur agréés au titre de l’article R. 1442-2 du code du travail pour assurer la formation continue des conseillers prud’hommes et du renouvellement des conventions financières pour le cycle de formation prud’homale 2023-2025, la priorité devant être accordée à ces thématiques a été rappelée aux acteurs des formations.
 
@@ -5364,7 +5195,6 @@ Le programme 131 « Création » vise à assurer la diversité et le renouvell
 L’action du ministère de la Culture en matière de soutien à la création repose sur une offre publique aux modalités variées, dans le cadre d’une intervention directe, déléguée, autonome ou partenariale. Le périmètre budgétaire du programme « Création » couvre les interventions du ministère dans les champs du spectacle vivant (action 1), des arts plastiques (action 2), ainsi qu’en faveur du soutien à l’emploi et de la structuration des professions (action 6).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 189 DPT -->
 
 ##### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -5381,7 +5211,6 @@ Pour les 15 opérateurs relevant du programme 131 pour le spectacle vivant et le
 La part des femmes à la tête des structures labellisées s’élève à 35 % au 1er janvier 2023 (sur 372 labels). La parité a progressé au total de 4 points par rapport à 2018, grâce notamment à l’instauration de présélections paritaires dans les nominations. De fortes disparités sont toutefois constatées selon les disciplines, les directions étant davantage féminisées sur le champ des arts visuels (55 % en FRAC, 54 % en centres d’art) et dans les centres de développement chorégraphique nationaux (62 % en CDCN) que dans les centres chorégraphiques nationaux (16 % en CCN) et dans scènes de musiques actuelles (17 % dans les SMAC). C’est particulièrement vrai pour les postes de chefs d’orchestres, avec 2 femmes cheffes d’orchestre pour 14 orchestres en 2022. Dans le champ du théâtre, la part des femmes à la tête des Centres dramatiques nationaux progresse fortement entre 2018 et 2023 (de 22 % à 42 %) et dans une certaine mesure pour les Pôles nationaux de cirque (de 32 à 38 %).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 - Présence des femmes dans les programmations artistiques
 
@@ -5400,27 +5229,22 @@ Le programme 131 a été retenu comme expérimentateur pour tester la mise en pl
 À cet indicateur sont soumis les structures labellisées, mais aussi les opérateurs sous la tutelle du programme (théâtres nationaux, Opéra national de Paris, Opéra-comique, Cité de la musique-Philharmonie de Paris, Orchestre de Paris, Ensemble intercontemporain, EPPGHV, Cité de la céramique). Un indicateur équivalent a été également décliné à l’intention des festivals et des aides à la création. En raison de la crise sanitaire, ces indicateurs n’ont pas pu faire l’objet de collecte de données ni de suivi ces deux dernières années.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes DPT 191 -->
 
 Part des femmes dirigeant des institutions labellisées du programme 131 au 1 er janvier 2023
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 ###### Aides à la création artistique accordées aux équipes artistiques par le ministère de la Culture, 2021
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 193 DPT -->
 
 ###### Part des femmes dans la programmation des opéras, saison 2022-2023
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 ###### Répartition des spectacles programmés selon le sexe de la personne les ayant écrits, traduits, mis en scène, scénographiés et chorégraphiés, saison 2022-2023
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 195 DPT -->
 
 ###### Part des œuvres réalisées par des femmes dans les acquisitions du Fonds national d’art contemporain (FNAC)
 
@@ -5429,7 +5253,6 @@ et des fonds régionaux d’art contemporain (FRAC)
 ###### Part des femmes exposées par les artistes exposés dans les FRAC et centres d’art de 2015 à 2021
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 #### PROGRAMME P224 – Soutien aux politiques du ministère de la culture
 
@@ -5454,7 +5277,6 @@ Le ministère de la Culture contribue à la politique de l’égalité femmes-ho
 Les travaux menés par le département des études, de la prospective et des statistiques (DEPS), service statistique ministériel, permettent de contribuer à une approche par sexe des pratiques culturelles et des professions du secteur.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 197 DPT -->
 
 La 11e édition de l’Observatoire de l’égalité entre les femmes et les hommes du ministère de la Culture a été publiée le 8 mars 2023. Coordonné par le DEPS avec le concours de la mission Diversité-Égalité et de l’ensemble des directions du ministère de la Culture, le rapport livre une photographie chiffrée de la répartition des hommes et des femmes dans les diverses activités et professions de la culture. Les données présentées couvrent l’ensemble des professions et secteurs culturels, tant dans les services du ministère de la Culture qu’au sein de ses opérateurs.
 
@@ -5499,7 +5321,6 @@ L’étude du CNC portant sur les œuvres audiovisuelles aidées entre 2016 et 2
 Par ailleurs, concomitamment à la publication de son rapport au titre de l’exercice 2022, l’Arcom a publié une étude portant sur la représentation des femmes dans les publicités télévisées. Cette étude, 2e du genre après une première réalisée en 2017, est la traduction concrète de la compétence que l’Arcom tire de l’article 14 de la loi du 30 septembre 1986. Les évolutions observées sont globalement positives, puisque la part des femmes dans les messages publicitaires atteint désormais 51 % et que la part des expertes (c’est-à-dire les personnes occupant la position du « sachant » ou apportant des connaissances sur le produit ou le service dont il est fait la promotion) a fortement progressé (34 % en 2022 contre seulement 18 % en 2017). Néanmoins, cette évolution positive ne doit pas occulter la représentation, toujours faible, des femmes dans ce rôle. De même, si l’on constate moins de nudité en 2022 qu’en 2017, les personnages concernés demeurent très majoritairement des femmes. Par ailleurs, si les écarts tendent globalement à se réduire, les proportions d’hommes et de femmes restent souvent inégales lorsqu’on les observe au sein d’une catégorie de produits ou de services. Ainsi, les hommes représentent 70 % des personnages figurant dans des publicités pour des jeux d’argent. A l’inverse, les femmes sont représentées à hauteur de 76  % dans les publicités relevant de la catégorie « Entretien du corps ». Les activités des personnages renforcent généralement les stéréotypes de genre, de même que les champs lexicaux employés (les mots les plus prononcés par les femmes visent davantage à décrire l’apparence, alors que les hommes ont plus recours à des verbes, qui évoquent donc des actions).
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 199 DPT -->
 
 Parallèlement, l’Institut National de l’Audiovisuel (INA) va lancer en 2023 une étude sur la place des femmes dans le documentaire, dont les résultats seront présentés au Festival International du Documentaire (FIPADOC) en 2024.
 
@@ -5516,7 +5337,6 @@ Aux études menées ou soutenues par le ministère de la Culture s’additionnen
 En février 2023, à l’occasion des Assises de l’égalité Femmes-Hommes dans la musique 2023 le Centre National de la Musique a dévoilé la première édition d’un nouveau baromètre, dont l’objectif est d’observer la place des femmes au sein de la filière musicale, à l’échelle artistique, technique et administrative, dans le spectacle vivant aussi bien que la musique enregistrée. Cet état des lieux de la présence des femmes dans la filière musicale met notamment en évidence que les femmes artistes sont deux fois moins visibles que leurs pairs masculins, tandis que dans les entreprises, bien que les effectifs soient davantage paritaires notamment sur les postes permanents, les écarts de salaire sont toujours présents et s’intensifient avec l’âge.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Par ailleurs, le groupe de travail sur les musiques actuelles (GTMA) coordonné par la DGCA lance une Observation Participative et Partagée (OPP) avec les réseaux et fédérations d’acteurs de la filière musicale sur la représentation genrée dans les différentes structures de musique (festivals, lieux, équipes artistiques, enseignements artistiques…). Elle permettra d’établir un état des lieux de la place des femmes aux différents échelons de la gouvernance et parmi les artistes programmées dans l’ensemble du secteur en 2022, grâce à des données comparables. Un questionnaire commun sera diffusé, à partir d’avril 2023 aux adhérents des réseaux et fédérations participant à l’OPP. Les premiers résultats seront disponibles en début d’année 2024. La vingtaine de questions qui compose le questionnaire a vocation à être enrichie dans les prochaines éditions.
 
@@ -5539,7 +5359,6 @@ Projet d’envergure, la plateforme Elles font la culture a été impulsée par 
 Par ailleurs, des recherches de recensement sont également en cours de préparation, avec la publication toujours soutenue par la mission Diversité-Égalité-Prévention des discriminations de l’anthologie de l’association SOME OF US, qui effectue un travail conséquent de recherches iconographiques afin de concrétiser un ouvrage sous la forme d’une anthologie des œuvres et des expositions (monographies et rétrospectives) de plus de 400 artistes contemporaines en France entre 2000 et 2020 – à paraître en 2023 avec Manuella Éditions. Enfin, des recherches qualitatives s’ajoutent à ces recueils de données. L’étude qualitative et quantitative « [Re]production, penser la maternité dans l’art contemporain » lancée en 2020 par les plasticiennes Émilie McDermott et Nour Awada est également soutenue par la mission Diversité-Égalité-Prévention des discriminations. Elle interroge l’impact de la maternité sur les carrières artistiques, au moment clef où l’interruption est souvent la période de l’émergence. Aux côtés de la Délégation aux Arts Visuels de la DGCA, la mission Diversité-Égalité-Prévention des discriminations soutient également la FRAAP, la Fédération des Réseaux et Associations d’Artistes Plasticiennes et plasticiens. La FRAAP réalisera à l’automne une étude sur les rapports de genre qui peuvent, ou non, se jouer autour de l’accès aux machines-outils et aux moyens de production techniques dans les collectifs d’artistes plasticiennes et plasticiens.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 201 DPT -->
 
 ##### E – Les études dans le numérique
 
@@ -5560,7 +5379,6 @@ En collaboration avec le ministère de la Culture, la FILL – Fédération Inte
 Du côté associatif, la mission Diversité-Égalité-Prévention des Discriminations, en collaboration avec la DG2TDC, soutient en 2023 Lecture Jeunesse, pour la valorisation de leur étude « L’influence des objets et pratiques culturelles sur l’orientation des filles dans des filières scientifiques ». La vulgarisation de cette étude aura notamment pour objet d’organiser des évènements autour de la lecture et des vocations scientifiques chez les filles.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 ##### 2. La politique d’égalité de gestion des ressources humaines promues par le ministère de la Culture
 
@@ -5591,7 +5409,6 @@ Le suivi de la situation des femmes au sein du ministère est également assuré
 Le ministère est particulièrement vigilant à l’égard de la nomination de femmes aux postes de responsabilité, en administration centrale et déconcentrée, dans les services à compétence nationale, dans les établissements publics placés sous sa tutelle, y compris dans les établissements dont il partage la tutelle avec d’autres ministères, et dans l’ensemble des structures labellisées. Ainsi, la part des femmes progresse dans l’encadrement de l’administration centrale du ministère et de celui de ses opérateurs. Au 1 er janvier 2023, on recense au sein de l’administration centrale du ministère plus de femmes que d’hommes aux postes de chefferie de bureau (56 %) et de département (58 %). Cependant, au niveau de la sous-direction, la part des femmes est de 36 % ; et elle est de 22 % parmi les postes de chefferie de service. Enfin, quatre postes de direction sur les dix que compte l’administration centrale sont occupés par des femmes, contre trois sur dix au 1er janvier 2022. Dans l’ensemble, les femmes occupent 49 % des postes d’encadrement de l’administration centrale. D’autres corps se féminisent :
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 203 DPT -->
 
 - La part des femmes s’établit à 44 % aux postes de direction générale des affaires culturelles au 1 er janvier 2023, contre 25 % en 2020. Elles sont le plus souvent secrétaires générales (77 %), et sont dans l’ensemble majoritaires aux postes les plus élevés des DRAC (53 %).
 
@@ -5612,7 +5429,6 @@ Le ministère s’attache à la résorption progressive des disparités salarial
 L’objectivation de ces écarts de rémunération et le constat de telles inégalités entre les agentes et les agents titulaires et contractuels ont permis au ministère d’obtenir une enveloppe de 500 000 € (100 000 € par an) sur la période 2018-2022 en vue de commencer à résorber ces disparités. Dans un premier temps, 263 000 € ont été consacrés à l’attribution, en 2020, d’une indemnité exceptionnelle de revalorisation décernée aux agentes et agents à temps partiel. Cette mesure dite « temps partiel » a touché 729 agentes et agents, dont 85 % de femmes, pour un montant moyen de 361 € par agente et agent. Cette mesure a été reconduite pour le même périmètre et pour un montant équivalent en 2021, puis en 2022 (mesure autofinancée).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Toutefois, les principaux leviers de résorptions des inégalités salariales résident dans des changements de plus long terme, afin de corriger les effets liés à la carrière, notamment par l’attention aux processus et habitudes de recrutement, l’encouragement des femmes à passer les concours internes, la formation des femmes nommées et promues.
 
@@ -5631,7 +5447,6 @@ Par ailleurs, le ministère accompagne les établissements publics (EP), service
 - Le ministère poursuit l’accompagnement et le financement d’études et d’enquêtes à l’initiative des acteurs et actrices des secteurs afin d’affiner la connaissance de la place des femmes dans chaque secteur de la culture et de la création, et de formuler des solutions appropriées et efficaces.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 205 DPT -->
 
 - De nombreux chantiers, ouverts ou en cours d’ouverture, sont poursuivis en 2023 : travail sur les stéréotypes sexistes dans les manuels scolaires ; incitation au développement de collections et d’outils de médiation promouvant l’égalité dans la lecture publique ; labellisation éthique des chantiers d’archéologie ; rapprochement avec les fondations et associations œuvrent pour l’accès des femmes aux métiers scientifiques et du numérique, dont notamment le jeu vidéo ; poursuite de la lutte contre les violences sexistes et sexuelles ; etc.
 
@@ -5668,7 +5483,6 @@ Ces priorités sont mises en œuvre au plus près des publics et des territoires
 Le ministère de la Culture contribue à la politique de l’égalité femmes-hommes, consacrée « grande cause nationale » du quinquennat, à travers deux actions : l’action 1 du programme 361 « Soutien aux établissements d’enseignement supérieur et insertion professionnelle » et l’action 7 du programme 224 « Fonctions de soutien du ministère ». Le ministère de la Culture a en outre reçu en octobre 2017 les labels
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Diversité et Égalité professionnelle, délivrés par l’Association française de la normalisation (AFNOR) après avis des commissions de labellisation, et attestant de son engagement en faveur de l’égalité professionnelle.
 
@@ -5685,7 +5499,6 @@ La procédure d’accréditation des établissements d’enseignement supérieur
 Parallèlement, le ministère de la Culture poursuit l’harmonisation et la restructuration de la gouvernance des établissements : modification des règlements intérieurs, mixité des équipes et des intervenants extérieurs, parité dans les conseils d’administration, etc. Depuis la feuille de route «  Égalité 2018-2022 », enrichie chaque année, le ministère s’engage à atteindre une parité réelle à la tête des établissements publics relevant du ministère de la Culture. Les chiffres sont en lente progression au 1er janvier 2023, 42 % des postes de direction des établissements d’enseignement supérieur Culture étaient occupés par des femmes, contre 31 % en 2017. Au sein des trente écoles ayant le statut d’EPN, 50 % des postes de direction sont occupés par des femmes. Mais ce pourcentage retombe à 37 % s’agissant des écoles EPCC et associatives.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 207 DPT -->
 
 En juillet 2022, 18 établissements publics placés sous la tutelle du ministère de la Culture sont nouvellement labellisés, et ont d’ores et déjà obtenu le Label « Diversité » délivré par l’AFNOR, et 15 d’entre eux ont également obtenu le Label Égalité professionnelle. 3 établissements publics déjà labellisés ont vus leurs labels renouvelés. L’enseignement supérieur Culture, tous domaines et statuts confondus, figure déjà en bonne place dans ce processus de labellisation : le Conservatoire national supérieur de musique et de danse de Paris (CNSMDP), l’École nationale supérieure d’architecture (ENSA) de Saint-Étienne, l’École nationale supérieure d’arts de Paris-Cergy ainsi que deux établissements publics dans lesquels se trouvent des écoles (Théâtre national de Strasbourg et Opéra de Paris) détiennent les deux labels Diversité et Égalité. L’ENSA de Versailles a obtenu le label Diversité ; l’Institut national du patrimoine (INP) a obtenu les deux labels. Ce chantier de labellisation, accompagné par un cabinet de conseil, a fait l’objet de 63 121,59 € de dépenses sur l’année 2021.
 
@@ -5704,7 +5517,6 @@ En juin 2022, 46 écoles se sont dotées d’une charte, dont 86 % des 40 étab
 Ces chartes d’engagement éthique ont été diffusées au-delà de l’enseignement supérieur Culture, dans des écoles ne dépendant pas directement de la tutelle du ministère de la Culture. Au sein de la Conférence des écoles de journalisme (CEJ) a ainsi été mis en place un groupe de travail sur l’égalité, piloté et animé par Pascale Colisson et Sandy Montañola, groupe qui a notamment adapté aux 14 grandes écoles publiques de journalisme qui constituent la CEJ le tronc commun des chartes égalité de l’ESC.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 De même, un groupe de travail sur l’égalité dans le jeu vidéo et les expériences numériques, piloté par le CNC depuis début 2019, a adapté ce tronc commun aux écoles privées du secteur, de sorte que plusieurs écoles privées (Rubika, 42) et une école publique (l’École nationale du jeu et des médias interactifs numériques - CNAM-Enjmin) ont adopté une charte d’engagement éthique fin 2019, signée symboliquement en présence du ministre à la Paris Games Week. Cette charte continue d’être diffusée à d’autres écoles. Le groupe de travail a ensuite adapté le document aux entreprises du jeu vidéo et de la création numérique, notamment grâce à l’aide des studios parmi ses membres ; sa signature et son respect est depuis fin 2020 une condition posée à l’adhésion au Syndicat national du jeu vidéo.
 
@@ -5721,7 +5533,6 @@ Dans le cadre des violences conjugales et intrafamiliales détectées sur le lie
 Ce nouveau marché stipule bien la prise en compte des étudiantes et étudiants des établissements publics nationaux et des établissements territoriaux.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 209 DPT -->
 
 L’ensemble de l’ESC, comme l’administration centrale et les établissements publics sous tutelle du ministère de la Culture, a accès à une formation spécifique à la lutte et à la prévention contre les violences et harcèlements sexuels et sexistes, organisée grâce à un marché interministériel de formation piloté par les ministères sociaux. Les formations ont commencé en octobre 2019 et sont dispensées par une agence de conseil, de formation et de communication experte sur la lutte contre les discriminations et les violences sexistes et sexuelles. Au total, 3 562 stagiaires ont été formés sur ces thèmes en 2019 et 2020. Ce plan de formation a fait l’objet de 122 486 € de dépenses entre octobre 2019 et décembre 2020.
 
@@ -5736,7 +5547,6 @@ A la fin de l’année 2020, des questions sur les VHSS ont été incorporées �
 Une note de cadrage relative à l’allocation 2023 des crédits du programme 361 destinés à l’accompagnement de la vie étudiante, l’aide à la mobilité internationale dans les établissements de l’enseignement supérieur culture ainsi qu’à l’aide à la structuration des établissements, a été publiée en mai 2023 par la DG2TDC. Elle a pour objet de préciser les modalités de l’allocation des crédits du programme 361, « transmission des savoirs et démocratisation de la culture », dédiés au soutien à la vie étudiante, à la mobilité internationale et à la structuration des écoles de l’enseignement supérieur culture. Elle comprend un volet Sensibilisation des étudiantes et étudiants à la prévention et à la lutte contre les violences et le harcèlement sexistes et sexuels au sein de l’enseignement supérieur culture. Le ministère de la Culture préconise que chaque étudiant de l’ESC bénéficie d’une session de sensibilisation à la prévention et à la lutte contre les VHSS au moins une fois durant sa formation, de préférence au moment de son admission ou au cours de sa première année de formation. Les dépenses éligibles sont celles engagées ou prévues au titre de l’année civile 2023 pour des actions de sensibilisation en faveur des étudiantes et étudiants des ESC, nationales ou territoriales. Un montant forfaitaire en fonction des effectifs étudiants des établissements sera délégué à chaque école de la Culture selon les barèmes suivants : 1 300 € pour un effectif inférieur à 500 étudiants, 2 700 € pour un effectif compris entre 501 et 1000 étudiants, 4 200 € pour un effectif supérieur à 1001 étudiants. Un bilan de l’utilisation des fonds du ministère sera demandé à chaque établissement en décembre 2023, précisant le nom et les coordonnées du référent prévention des discriminations (RPD), le nombre d’étudiants bénéficiaires de l’action de sensibilisation, le nombre de sessions, le nom de la structure intervenante, ainsi que le résultat de la mesure d’évaluation de l’intervention le cas échéant. Le bilan de l’utilisation des fonds en 2022 (56 établissements répondants) apporte les précisions suivantes :
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 - Montant total dédié par les répondants : 121 903 €
 
@@ -5755,7 +5565,6 @@ S’agissant de la parité entre diplômés de l’ESC insérés dans la vie act
 Les données sont collectées au moyen d’une enquête mise en place depuis 2008, conduite trois ans après l’obtention du diplôme, et en étroite collaboration avec l’ensemble des directions générales et des établissements publics concernés. La 14e édition de l’enquête d’insertion professionnelle en 2022 (DESC14) qui a concerné les diplômés de 2018 fait apparaître les résultats suivants :
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes DPT 211 -->
 
 Le tableau fait ressortir un taux d’insertion professionnelle satisfaisant aussi bien pour les hommes que pour les femmes, respectivement 87 % et 86 % et un taux de personnes en recherche d’emploi subséquemment bas (10 % pour les hommes et pour les femmes).
 
@@ -5768,7 +5577,6 @@ Pour ce qui est du nombre d’étudiants ayant suivi un cursus d’enseignement 
 Au-delà du partenariat étroit avec le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation (groupes de travail, campagne de communication commune), le ministère de la Culture développe des actions communes spécifiques avec des établissements du monde universitaire et du monde éducatif en général. Le ministère de la Culture travaille de concert avec la Conférence permanente des chargé·e·s de mission Égalité et Diversité (CPED) qui réunit les établissements publics d’enseignement supérieur et de recherche, et participe systématiquement aux séminaires de l’Association des femmes dirigeantes de l’enseignement supérieur, de la recherche et de l’innovation (AFDESRI), dans un souci de partage des bonnes pratiques et de rapprochement avec les établissements situés sur le même territoire. Depuis la rentrée 2019, le Conservatoire national des arts et métiers (CNAM) propose une unité d’enseignement « Genre et travail », accessible à tous, y compris aux personnels et étudiants du ministère de la Culture. Un certificat de spécialisation « Égalité professionnelle et mixité au travail » est également en cours de développement.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Le ministère de la Culture a contribué en 2018 à la rédaction et à l’alimentation de la Convention interministérielle pour l’égalité entre les filles et les garçons, les femmes et les hommes dans le système éducatif 2019-2024, et a fait partie des ministères signataires fin 2019. Cette convention poursuit plusieurs objectifs : piloter la politique d’égalité au plus près des élèves et de la population étudiante ; former l’ensemble du personnel à l’égalité ; transmettre aux jeunes une culture de l’égalité et du respect mutuel ; lutter contre les violences sexistes et sexuelles ; et s’orienter vers une plus grande mixité des filières de formation. La convention sera régulièrement suivie et évaluée par un comité de pilotage associant les représentantes et les représentants des ministères signataires, dont le ministère de la Culture.
 
@@ -5785,7 +5593,6 @@ Le ministère de la Culture agit également en matière de déconstruction des s
 - Au 1er janvier 2022, 46 écoles se sont dotées d’une charte, dont 73 % des 40 établissements publics nationaux, 31 % des établissements publics de coopération culturelle et 25 % des associations. Les écoles du patrimoine ainsi que celles du cinéma, de l’audiovisuel et du multimédia ont toutes finalisé leurs chartes éthiques. Dans le secteur de l’architecture et du paysage, 14 établissements ont rédigé une charte, soit les deux tiers ; et 27 écoles de la création artistique sur 74 ont mené à bien cette mission, soit 36 %. La finalisation des chartes dans la moitié restante de l’enseignement supérieur
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 213 DPT -->
 
 Culture, ainsi que le suivi des chartes déjà en place, sont des chantiers suivis en continu par le Ministère et le CNESERAC.
 
@@ -5822,7 +5629,6 @@ Pour maîtriser et réduire les écarts de rémunération entre les hommes et le
 [^1]: [1] Aux côtés du ministère de l’Agriculture et de l’Alimentation, du ministère des Affaires sociales et du ministère de la Cohésion des territoires
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes PLF 2024 -->
 
 Les écarts de rémunération entre les femmes et les hommes font l’objet d’un suivi dans le cadre de l’analyse des données sociales annuelles. Une étude spécifique a été réalisée sur cette question en 2022 permettant d’identifier les causes précises des écarts et de comprendre leur évolution.
 
@@ -5857,7 +5663,6 @@ Il s’agit de s’inscrire dans une gestion anticipée de ces congés de façon
 Des travaux ont été initiés par la Direction des services administratifs et financiers (DSAF) du Premier ministre en mars afin de formaliser une cartographie exhaustive des risques des processus RH, achats et communication au regard des 25 critères de discrimination, dont le critère du sexe, fixés par la loi, pour affiner les orientations stratégiques de la secrétaire générale du Gouvernement dans son engagement et sa politique diversité et égalité professionnelle. Afin de mener à bien ce projet, le recours à des ressources internes plutôt qu’à un cabinet de consultants a été privilégié. La DILA est un acteur engagé de la démarche et participe à l’ensemble de ces ateliers afin de construire une analyse exhaustive de ses processus.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2024 Promouvoir l’égalité professionnelle et l'autonomisation économique des Politique de l'égalité entre les femmes et les hommes femmes 215 DPT -->
 
 En tant qu’éditeur public, la DILA diffuse de nombreux contenus en lien avec les politiques publiques en faveur de l’égalité. Le site vie-publique.fr offre l’accès à tous les rapports et discours publics sur ce thème ainsi qu’à des brèves d’actualité, des interviews, des dossiers (« Les droits des femmes : une politique de l’égalité », « Lutte contre les violences faites aux femmes : une politique publique récente », « Droits LGBT+ : lutte contre les discriminations et politique de l’égalité »…). Certains ouvrages publiés à la Documentation française concernent également ces politiques.
 
@@ -5874,7 +5679,6 @@ Enfin, les actions précédemment déployées (communication et sensibilisation,
 # AXE 4 : Construire la culture de l'égalité des sexes, dès le plus jeune âge
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 ### Présentation
 
@@ -5903,7 +5707,6 @@ Cette convention a bénéficié, depuis le début de l’année 2023, d’une re
 Depuis la rentrée 2022-2023, les établissements du second degré peuvent par ailleurs candidater au label « égalité filles-garçons », un dispositif issu d’une proposition du rapport intitulé « Faire de l’égalité filles- garçons une nouvelle étape dans la mise en œuvre du lycée du XXIe siècle » de juin 2021. L’objectif de ce label est de permettre une plus grande cohérence de l’action pédagogique et éducative au service de l’égalité filles-garçons, à l’échelle de l’établissement scolaire. Le cahier des charges, publié au Bulletin officiel de l’éducation nationale le 10 mars 2022, s’appuie sur 5 leviers d’actions : le pilotage de l’établissement, la formation des personnels, la politique éducative et vie scolaire, la pédagogie mixte et égalitaire, les partenariats et le rayonnement.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 219 DPT -->
 
 A l’issue de la première campagne de labellisation, plus de 550 établissements ont été labellisés, dans l’ensemble des académies. Le plan interministériel 2023-2027 pour l’égalité femmes-hommes fixe notamment comme objectif l’engagement de la totalité des collèges et lycées dans la démarche d’ici 2027. Cette ambition se traduit, dans les académies, par un renforcement de la formation, notamment des référents égalité des collèges et lycées, dont le réseau s’étoffe, ainsi que par l’accompagnement des établissements par les missions académiques.
 
@@ -5918,7 +5721,6 @@ En outre, l’effort pour le développement des séances d’éducation à la se
 Au-delà des programmes sous responsabilité de la direction générale de l’enseignement scolaire, le MENJ met en place d’autres actions efficaces pour atteindre l’égalité hommes-femmes.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 Cette culture de l’égalité a vocation à s’intégrer désormais dans les Journées Défense et citoyenneté à laquelle participent les jeunes de 16 à 25 ans, ainsi que dans le Service National Universel (SNU) porté par le programme P163 « Jeunesse et vie associative » de la mission « Sport, jeunesse et vie associative », lancé en 2019. Parmi les thématiques abordées lors de la phase de cohésion, l’égalité femmes-hommes est traitée dans le module « citoyenneté et institutions nationales et européennes » et est déclinée par des actions concrètes en faveur du vivre ensemble. Les équipes d’encadrement sont paritaires et leur sensibilisation à l’égalité et à la lutte contre les violences sexistes et sexuelles est inscrite au cahier des charges national.
 
@@ -5937,7 +5739,6 @@ La promotion de la mixité dans les filières de formation et les métiers a con
 D’autres actions structurantes concernant la formation des enseignants à l’égalité, notamment dans le cadre des nouvelles écoles supérieures du professorat, l’éducation à la sexualité ou la lutte contre les violences, notamment le harcèlement, seront conduites tout au long de l’année en partenariat avec le ministère de l’éducation nationale, les associations et les collectivités territoriales.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 221 DPT -->
 
 L’action à l’école est fondamentale pour changer la société. Elle doit, pour être efficace, être relayée par d’autres initiatives dans les médias, la publicité, le sport ou les pratiques culturelles.
 
@@ -5948,7 +5749,6 @@ La promotion de la pratique sportive des jeunes, et notamment des jeunes filles 
 La visibilité du sport féminin dans l’audiovisuel est également renforcée via des opérations de communication dédiées, des conventions conclues avec le service public, l’élargissement de la liste des événements sportifs majeurs féminins diffusés, ainsi que par le maintien avec l’Agence nationale du sport du fonds d’aide à la production audiovisuelle, qui vise à accompagner la médiatisation du sport féminin ainsi que de la pratique parasport.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -5977,7 +5777,6 @@ Dans la voie générale, la part de filles en terminale dans l’ensemble des de
 - Langues, littérature et cultures étrangères et régionales – Sciences économiques et sociales, 71 % ;
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 223 DPT -->
 
 Mais seulement :
 
@@ -6027,7 +5826,6 @@ ST2S : sciences et technologies de la santé et du social.
 La confiance et la réussite de tous les élèves sont subordonnées à l’installation durable d’une culture de l’égalité entre les sexes et du respect mutuel qui garantit à chaque élève, fille ou garçon, un traitement égal et une même attention portée à ses compétences, son parcours scolaire, sa réussite et son bien-être. Les choix d’orientation restent cependant fortement liés au genre, et ce dans toutes les filières, générale, technologique ou professionnelle. C’est pourquoi le système éducatif se doit d’offrir aux filles et aux garçons non seulement une information complète sur les métiers, mais aussi de contribuer à la construction d’une image professionnelle dénuée d’a priori en luttant contre les stéréotypes de genre, y compris en termes d’accès aux métiers. La convention interministérielle 2019-2024 pour l’égalité entre les filles et les garçons, les femmes et les hommes dans le système éducatif porte par ailleurs des objectifs de formation des personnels et de sensibilisation des élèves aux enjeux de l’égalité et de la mixité dans l’orientation.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 La mixité des filles et des garçons dans les filières technologiques (ST2D et STS), dans les filières professionnelles (filières production et sanitaire et sociale) et dans la spécialité mathématiques en Terminale générale a encore progressé en 2022, après une hausse en 2021. Cette mixité reste stable dans la spécialité Histoire, géographie, géopolitique et sciences politiques (HGGSP) en Terminale générale. L’augmentation continue de la mixité filles/garçons observée dans les différentes filières ou spécialités témoignent des efforts pour lutter contre les stéréotypes de genre et l’autocensure des élèves, notamment des filles vers la voie menant aux études scientifiques ou des garçons vers une orientation dans les métiers du sanitaire et du social.
 
@@ -6048,7 +5846,6 @@ Dans la voie professionnelle, l’insertion est variable selon les spécialités
 L’indicateur « Poursuite d’études des nouveaux bacheliers » vise une amélioration continue atteignant 85 % en 2026. Sans fixer de cibles particulières pour la poursuite d’étude respective des filles et des garçons, l’objectif d’une mixité accrue des filières de formation doit contribuer à réduire progressivement l’écart actuel.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 225 DPT -->
 
 #### INDICATEUR P143-404-404
 
@@ -6093,7 +5890,6 @@ Avec un taux de réussite global de 84 % pour cette session de juin, ce sont ai
 Ce niveau de réussite est similaire à ceux observés avant la pandémie de Covid-19 et permet de déterminer des cibles ajustées pour les années à venir, avec un taux de réussite moyen attendu de 83 % à partir de 2024.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 #### INDICATEUR P143-404-405
 
@@ -6131,7 +5927,6 @@ Les cibles genrées à 3 mois n’ont pas été définies car un seul des trois 
 Il est à noter que l’intégration prochaine de l’enseignement agricole technique dans InserJeunes, l’application informatique de l’éducation nationale de mesure des taux d’insertion professionnelle pour l’enseignement technique, entraînera une rupture dans les séries de données du fait de changements de méthode.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 227 DPT -->
 
 #### INDICATEUR P141-336-335
 
@@ -6192,7 +5987,6 @@ Il s’agit des bacheliers inscrits dans un établissement d’enseignement sup�
 - Systèmes d’information du SIES : SISE, et de la DEPP : SCOLARITÉ et SI OCEAN – examens et concours.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 - Numérateur : 100 x bacheliers de la session N inscrits en formation initiale dans un établissement d’enseignement supérieur public et privé, dans une des quatre filières que sont l’université, l’IUT, une STS ou une CPGE, l’année scolaire N / N+1 (En STS, il est tenu compte des poursuites d’études des bacheliers (toutes séries) par voie d’apprentissage)
 
@@ -6251,7 +6045,6 @@ A la rentrée scolaire 2023, des collèges volontaires proposent de nouvelles ac
 La promotion de l’égalité entre les filles et les garçons et la prévention des stéréotypes sociaux ou de genre seront au cœur de ces démarches. Ces activités se déploient avec l’appui des Campus des métiers et des qualifications incitées à élargir leurs actions à l’animation de la relation entre l’école et le monde professionnel.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 229 DPT -->
 
 Ce dispositif complète l’accompagnement à l’orientation au collège, à travers les 36 heures dédiées en classe de 3e et les 12 heures en classe de 4e. Au lycée, ce sont les 54 heures annuelles dédiée et une attention particulière sur le droit au retour en formation qui sont les leviers permettant de donner à chaque jeune la possibilité de construire son avenir professionnel, y compris pour les jeunes qui ont interrompu leur parcours de formation en cours de cursus.
 
@@ -6272,7 +6065,6 @@ Le premier indicateur rend compte des subventions allouées par l’Agence natio
 Le développement du sport pour tous nécessite un soutien renforcé aux actions visant les publics les plus éloignés de la pratique et les territoires carencés. Ainsi, l’ANS apporte un soutien particulier aux projets à destination de publics prioritaires. Le MSJOP mesure la proportion des subventions des crédits déconcentrés de l’ANS affectés à ces publics en distinguant les projets en direction des personnes en situation de handicap, des jeunes filles et des femmes, des publics socialement défavorisés. Les évolutions notamment des taux de licences féminines, de manière générale et dans les quartiers prioritaires de la politique de la ville (QPV) font l’objet d’un suivi rigoureux permettant d’identifier et de mettre en évidence les écarts de pratique par rapport au taux de licences délivrées au plan national.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 Un indicateur mesure le nombre de licences délivrées par les fédérations sportives. Il constitue un instrument pertinent de mesure de l’efficacité de l’action publique conduite par le ministère chargé des sports. Ce nombre permet d’apprécier, in fine, l’impact des actions volontaristes de développement menées (information, formation, réglementation visant à garantir la qualité de l’offre…) ou soutenues, d’une part, au plan national, par le biais de projets faisant l’objet de conventions d’objectifs, d’autre part, au plan local, par le biais des projets sportifs fédéraux.
 
@@ -6313,7 +6105,6 @@ Mode de calcul  : part de crédits de la part territoriale consacré aux public
 Pour l’ensemble des sous-indicateurs, il est prévu une stabilité (ou une légère augmentation) des cibles.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 231 DPT -->
 
 #### INDICATEUR P219-775-775
 
@@ -6349,7 +6140,6 @@ Le calcul de l’indicateur du taux de licences dans les quartiers prioritaires 
 Le décompte du nombre de clubs sportifs garantissant l’accueil de personnes en situation de handicap est effectué à partir du site internet « HandiGuide » (http ://www.handiguide.sports.gouv.fr) rénové en 2019/2020. Il permet, d’une part, à ces personnes de trouver un club d’accueil et, d’autre part, aux structures sportives de faire connaître leurs activités. L’inscription d’une structure sportive sur le site Internet fait l’objet, préalablement à sa publication, d’une validation par le service départemental à la jeunesse, à l’engagement et aux sports (SDJES) compétent. Cet outil permet de distinguer d’une part le nombre de  structures – notamment des clubs - déclarant être en capacité d’accueillir des jeunes en situation de handicap, et d’autre part ceux accueillant réellement des personnes en situation de handicap. Sa rénovation conduit à un engagement plus qualitatif des structures qui explique l’écart des chiffres présentés depuis 2019 avec l’outil précédent.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -6393,7 +6183,6 @@ Source des données : les données sont issues de la base de données « Élis
 Mode de calcul : nombre de missions démarrant en année n, réalisées par des volontaires ne détenant aucun diplôme (niveau VI et V hors CAP BEP)/nombre de missions démarrant en année n.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 233 DPT -->
 
 Sous-indicateur 1.1.2
 
@@ -6418,7 +6207,6 @@ Pour les trois sous indicateurs, les cibles prévisionnelles pour 2024, 2025 et 
 Le périmètre du sous indicateur 1.1.1 a été circonscrit à la tranche d’âge 18-24 ans, afin d’être mis en cohérence avec l’indicateur national et européen « Sorties précoces du système scolaire des 18-24 ans selon le sexe en France et dans l’UE27 » de l’enquête Emploi de l’INSEE. La trajectoire est réajustée selon ce nouveau périmètre.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 ### Programmes concourant à la politique transversale de cet axe
 
@@ -6455,7 +6243,6 @@ Ces contrats reposent sur trois piliers et trois axes transversaux :
 - un pilier « cadre de vie et renouvellement urbain », avec pour objectif une amélioration tangible de la vie quotidienne des habitants, en particulier de ceux qui résident dans le logement social. Les contrats de ville programment les créations d’équipements, la mobilité dans le parc résidentiel et l’installation de nouvelles activités dans les quartiers. Ils détaillent les initiatives prises pour l’amélioration des relations entre la police et la population ;
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 235 DPT -->
 
 - un pilier « développement de l’activité économique et de l’emploi », avec pour objectif la réduction des écarts de taux d’emploi entre les territoires prioritaires et l’agglomération de référence, en particulier au bénéfice des femmes et des jeunes.
 
@@ -6488,7 +6275,6 @@ A partir de ces données, depuis 2023, le projet annuel de performance du progra
 - Écart du poids du chômage en QPV par genre.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 Plus généralement, certains dispositifs animés au titre de la politique de la ville contribuent notablement à l’égalité entre les femmes et les hommes :
 
@@ -6513,7 +6299,6 @@ Des « cités éducatives » se déploient sur tout le territoire depuis la re
 Les femmes représentent 52 % de la population des QPV. Elles sont plus éloignées de l’emploi et, lorsqu’elles sont actives, subissent plus souvent des conditions de travail précaires ou le sous-emploi, en assumant parfois seules la responsabilité du ménage dans les situations de familles monoparentales. En conséquence, elles peuvent rencontrer des difficultés liées à l’articulation entre vie professionnelle et vie familiale.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 237 DPT -->
 
 Les femmes habitant en QPV sont confrontées à des difficultés d’insertion professionnelle :
 
@@ -6544,7 +6329,6 @@ La circulaire du 15 octobre 2014 relative aux modalités de mise en œuvre des c
 Enfin, la place des femmes dans l’espace public est particulièrement abordée au travers des marches exploratoires (diagnostics de terrain menées par des groupes de femmes dans leur quartier d’habitation) qui sont promues et développées en partenariat avec le réseau associatif, les acteurs locaux.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 - En matière de politique associative et d’activité de loisirs
 
@@ -6583,7 +6367,6 @@ Le programme 140 participe à la mise en œuvre des mesures du plan interminist�
 - la culture de l’égalité.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 239 DPT -->
 
 L’axe 4, consacré à la culture de l’égalité, engage le ministère pour « irriguer les enjeux d’égalité filles/garçons sur l’ensemble de la chaîne éducative » du Conseil supérieur des programmes aux éditeurs de manuels, dans la formation, la production de ressources, le développement de partenariats avec la société civile ou encore en veillant à la mise en œuvre effective de l’éducation à la sexualité.
 
@@ -6624,7 +6407,6 @@ La valorisation financière du programme « enseignement scolaire public du sec
 Le programme 141 a pour premier objectif de conduire le maximum de jeunes au niveau de compétences attendu en fin de formation initiale et à l’obtention des diplômes correspondants. Il a également pour objet de participer à la formation de futurs citoyens.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 Le socle commun de connaissances, de compétences et de culture est le cadre de référence de la scolarité obligatoire et chaque élève doit parvenir à sa maîtrise au terme de sa scolarité. Celui-ci inclut, notamment dans la formation de la personne et du citoyen, le refus des discriminations et la sensibilité à l’égalité entre les femmes et les hommes.
 
@@ -6657,7 +6439,6 @@ Ces statistiques montrent la permanence d’une distinction des parcours scolair
 À la fin du collège, les filles s’orientent plus vers l’enseignement général et technologique que vers l’enseignement professionnel, et très rarement dans les sections industrielles, indépendamment de leur milieu social d’origine ou de leur réussite scolaire. Dans l’enseignement général et technologique, elles délaissent plus facilement les filières scientifiques et techniques. Ces choix ont des conséquences ultérieures sur les inégalités professionnelles et salariales entre les femmes et les hommes.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 241 DPT -->
 
 Pour accompagner tous les élèves et lutter efficacement contre les inégalités sexuées, sociales, culturelles et territoriales, un accompagnement à l’orientation au collège et au lycée redéfinit et complète le «  parcours Avenir ». Depuis 2015, il permet aux élèves de construire progressivement, tout au long de leurs études secondaires, une véritable compétence à s’orienter, à développer l’esprit d’initiative et à innover au contact d’acteurs économiques.
 
@@ -6688,7 +6469,6 @@ Le programme 230 « Vie de l’élève » concourt à faire respecter l’éco
 Le ministère de l’Éducation nationale et de la Jeunesse mobilise l’ensemble de la communauté éducative afin de promouvoir et soutenir chez les élèves des comportements responsables et de prévenir les manifestations de violence, notamment les violences sexistes et sexuelles qui font l’objet d’une attention particulière. Les actions menées dans les écoles et établissements scolaires s’inscrivent dans le cadre des mesures déployées par le ministère dans le prolongement du Grenelle contre les violences conjugales de 2019, de la convention interministérielle pour l’égalité entre les filles et les garçons, les femmes et les hommes, dans le système éducatif (2019-2024) et du plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 La lutte contre les stéréotypes de genre qui alimentent les violences faites aux femmes passe par un apprentissage du respect mutuel tout au long de la scolarité, dans les enseignements, les actions éducatives et la vie scolaire. Y concourent :
 
@@ -6713,7 +6493,6 @@ Les crédits concourant à cette politique transversale sont, depuis 2020, port�
 Néanmoins le ministère des sports et des jeux Olympiques et Paralympiques (MSJOP) accompagne des projets innovants permettant de déployer des mesures nouvelles en faveur des priorités d’action ministérielle vers les publics féminins.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 243 DPT -->
 
 Afin de mettre en œuvre les priorités définies par la direction des sports, l’Agence a consacré, en 2022, 9,3  % de la part territoriale, soit près de 14,14 M€ (sur 151,66 M€), au soutien à des actions spécifiques liées au développement de la pratique sportive féminine ainsi qu’à l’accès aux responsabilités des femmes et des jeunes filles.
 
@@ -6742,7 +6521,6 @@ Le ministère soutient l’association Femix’Sports pour son action de formati
 Même si la part des licences délivrées à des femmes s’est fortement accrue ces 15 dernières années, le socle de cette population reste fragile. Si le taux des licences féminines a, en effet, progressé de 37  % à 38,1 % entre 2012 et 2022 soit une augmentation de 1,1 point, cette même part a régressé de 0,9 point entre 2020 et 2022. A ce titre, la politique de soutien à la création d’équipements sportifs veille à ce qu’ils soient accessibles et adaptés aux femmes. Il s’agit, par exemple, de la hauteur des modules dans les aires de sport de plein air.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 ##### 3/ La féminisation de l’encadrement technique des activités physiques et sportives et de la fonction d’arbitre
 
@@ -6773,7 +6551,6 @@ Des politiques de prévention et des actions de police administratives sont mise
 Ainsi, dans le cadre des plans de prévention et de lutte contre les violences et discriminations sexuelles et sexistes mis en œuvre par les fédérations sportives, les services déconcentrés du ministère des Sports et les établissements de performance sous sa tutelle (CREPS, Insep), le MSJOP insiste sur la prise en compte de l’éducation au corps, à la sexualité et au numérique et sensibilise à la « culture de l’entraînement » et sur les différentes injonctions (corporelles, nutritionnelles, sexistes…) potentiellement liées.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 245 DPT -->
 
 Le ministère a ainsi développé une politique active de prévention axée sur une offre toujours plus accessible d’outils au service des acteurs du sport, particulièrement en matière de prévention du sexisme et des violences sexuelles. Cette politique vise notamment à la libération de la parole et à son recueil et les suites concrètes qui peuvent y être apportées mais aussi à sensibiliser les athlètes et leurs encadrants sur les discriminations. L’année écoulée a ainsi permis le développement d’un module de sensibilisation tout public sur « les violences sexuelles et sexistes dans le sport ». Un Vade-mecum de la prévention des violences « pour mieux repérer et réagir face aux violences à caractère sexuel dans le champ du sport  », et un guide de l’audition en enquête administrative sur des faits de violences sexuelles ou sexistes dans le champ du sport, pour réduire les risques de violences institutionnelles également ont également été publiés.
 
@@ -6792,7 +6569,6 @@ Les plans de féminisation sont un levier fort pour structurer la politique des 
 Ce label s’adresse aux organisateurs de grands événements sportifs internationaux (GESI). Son objectif est double : promouvoir l’égalité entre les femmes et les hommes d’une part et, d’autre part,  prévenir et lutter contre les discriminations et les violences sexistes et sexuelles dans le domaine de l’événementiel sportif. Sa création s’inscrit dans le cadre du Plan Héritage de l’État pour Paris 2024, coordonné par la délégation interministérielle aux jeux Olympiques et Paralympiques (DIJOP) et résulte d’une collaboration entre des acteurs institutionnels et privés : le MSJOP, le ministère de l’Égalité entre les femmes et les hommes, de la diversité et de l’égalité des chances, avec le ministère chargé des sports et la Délégation interministérielle aux grands événements sportifs (DIGES) et le comité d’organisation des jeux Olympiques et Paralympiques Paris 2024,etc.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 Le label « Terrain d’égalité » permettra d’accompagner les comités d’organisation qui souhaitent :
 
@@ -6823,7 +6599,6 @@ Dans ce contexte, le programme 163 « Jeunesse et vie associative » permet à
 [^1]: [1] Plus de 800 signalements suivis par la cellule nationale dédiée du ministère chargé des sports et traités localement par les services déconcentrés, dont la grande majorité des victimes sont des femmes.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 247 DPT -->
 
 ##### 1) Dans le champ des politiques de jeunesse
 
@@ -6856,7 +6631,6 @@ Dans ce cadre, une attention particulière est apportée aux enjeux de lutte con
 Mis en place en 2010, le Service Civique permet aux jeunes de 16 à 25 ans (30 ans pour les personnes en situation de handicap), sans aucune condition de compétence ou de diplôme, de s’investir dans une mission de six mois à un an, au service de l’intérêt général au sein d’organismes agréés.  Depuis 2010, les engagés sont majoritairement des jeunes femmes (61 % en 2022).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 Une partie des missions de Service Civique dans les associations sont consacrées à la promotion de l’égalité entre les femmes et les hommes dans différents secteurs.
 
@@ -6885,7 +6659,6 @@ Des associations dédient leur projet associatif à la lutte pour les droits des
 - l’association Centres d’entraînement aux méthodes d’éducation active (CEMEA) pour la mise en d’actions favorisant l’accès à l’information et aux droits, permettant l’accès au parcours citoyen et d’accompagner et faciliter l’entrée dans la vie professionnelle de tous les jeunes sur tous les territoires pour un montant annuel de 125 000 € et 2 unités de postes FONJEP (14 328 €) ;
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 249 DPT -->
 
 - l’association Fédération Léo Lagrange pour la mise en œuvre du programme d’égalité de chances pour tous les jeunes pour un montant annuel de 50 000 €.
 
@@ -6922,7 +6695,6 @@ A titre d’illustration, l’INJEP a publié en 2023 une étude sur l’expéri
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -6952,7 +6724,6 @@ Les débouchés professionnels de l’enseignement agricole sont multiples, sans
 En comparant les données sur un temps long avec les données de la rentrée scolaire 2015-2016, on observe que les femmes représentent toujours la moitié des effectifs de l’enseignement agricole technique mais que leur représentation a tendance à se rééquilibrer au sein des filières qui peuvent sembler genrées : +4 % de femmes dans la filière production et -5 % dans la filière services. Ces données confirment une évolution lente mais progressive vers davantage d’équilibre entre les femmes et les hommes au sein des différentes filières.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 251 DPT -->
 
 ##### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE DE L’ÉGALITÉ
 
@@ -6979,7 +6750,6 @@ Dans le cadre de l’activité de ce réseau, des formations à destination des 
 Au-delà de ce réseau, des actions nationales sont mises en place à destination des établissements de l’enseignement agricole pour favoriser l’égalité entre les femmes et les hommes au travers de thématiques diverses : citoyenneté, sport, développement durable et insertion professionnelle.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 A titre d’exemple :
 
@@ -6996,7 +6766,6 @@ Malgré une évolution en matière d’égalité entre les femmes et les hommes 
 L’ensemble des actions menées au sein de l’enseignement technique agricole en faveur de l’égalité femmes-hommes peuvent ainsi être estimées à 7,2 M€ en 2023 et 7,4 M€ en 2023 au titre du programme 143 « Enseignement technique agricole ». En complément, les missions mises en œuvre en région au sein des SRFD/SFD au bénéfice de l’enseignement agricole par des agents relevant du programme 215 « Conduite et pilotage des politiques de l’agriculture » sont équivalentes à 6,3 ETPT au niveau national (soit un coût estimé à 550 000 € en 2023 et 575 000 € en 2024, non inclus dans la contribution du programme 143 au DPT).
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 253 DPT -->
 
 #### PROGRAMME P215 – Conduite et pilotage des politiques de l'agriculture
 
@@ -7027,7 +6796,6 @@ Des actions de sensibilisation sont ainsi menées en administration centrale et 
 L’ensemble de ces dépenses relève de l’action 1 « Moyens de l’administration centrale » et 3 « Moyens des directions régionales de l’alimentation, de l’agriculture et de la forêt, des directions de l’alimentation, de l’agriculture et de la forêt et directions départementales des territoires (et de la mer) » du programme 215.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 #### PROGRAMME P303 – Immigration et asile
 
@@ -7054,7 +6822,6 @@ L’exécution de ces 300 places représente 1 423 500 € en 2022. Ce montan
 P 303 « Immigration et asile » : 1 110 330 € (CADA : 355 875 €, HUDA : 754 455 €) ; P 104 « Intégration et accès à la nationalité française » : 313 170 € (CPH).
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 255 DPT -->
 
 #### PROGRAMME P104 – Intégration et accès à la nationalité française
 
@@ -7091,7 +6858,6 @@ Parmi ces femmes :
 - 62 % ont déclaré avoir eu une expérience professionnelle dans leur pays d’origine et 55 % ont déclaré souhaiter travailler après leur arrivée France.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 ##### 2. Les femmes étrangères rencontrent plus de difficulté que les hommes pour s’insérer professionnellement
 
@@ -7130,7 +6896,6 @@ L’accord-cadre conclu entre l’État, l’OFII et les acteurs du Service publ
 La reconnaissance des savoir-faire et des qualifications des étrangers primo-arrivants pour lutter contre le déclassement socio-professionnel constitue un enjeu important, en particulier pour les femmes. Les femmes étrangères primo-arrivantes sont particulièrement concernées dans la mesure où environ 40 % des femmes signataires du CIR en 2022 avait validé un diplôme d’études supérieures dans leur pays d’origine et environ 60 % d’entre elles avaient déjà exercé une activité professionnelle avant leur arrivée en France.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 257 DPT -->
 
 Deux projets sont notamment menés sur cette thématique :
 
@@ -7153,7 +6918,6 @@ Le projet « Women for women France » soutenu par le ministère de l’Intér
 Le dispositif Ouvrir l’École aux parents pour la réussite des enfants (OEPRE) co-porté par le MIOM et le MENJ depuis 2008 vise à offrir aux parents d’élèves primo-arrivants volontaires, un espace d’apprentissage au sein des établissements scolaires centré sur l’enseignement du français, la découverte des valeurs de la République et le fonctionnement du système éducatif. Le bilan de cette action, pour l’année 2021-2022, indique la participation au travers de 1 079 ateliers de 16 863 parents, dont 37 % primo-arrivants. En 2022-2023, 1 190 ateliers ont accueilli 18 496 bénéficiaires. Les femmes sont les principales bénéficiaires de ces ateliers : elles représentent entre 84 % et 87 % des inscrits selon les années.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 ##### 4. L’égalité entre les femmes et les hommes est un des « fils rouges » des quatre journées de formation civique, avec notamment la laïcité
 
@@ -7178,7 +6942,6 @@ Le gouvernement a lancé en mai 2021 un « plan vulnérabilité » destiné au
 [^1]: [1] Collecte de ces données en cours
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 259 DPT -->
 
 #### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
@@ -7215,7 +6978,6 @@ La DPJJ se donne pour ambition de garantir la continuité du parcours éducatif 
 Elle positionne le service intervenant dans l’environnement naturel du mineur (service de milieu ouvert) comme garant de la cohérence de l’intervention éducative et affirme le nécessaire travail d’articulation entre les différents intervenants au bénéfice des jeunes confiés. Elle affirme, en outre, l’importance d’une gouvernance rénovée et à ce titre confirme la place et le rôle des directions interrégionales (DIR) et territoriales (DT) dans le pilotage et la participation aux politiques transversales en faveur de la jeunesse dans les champs judiciaire, social ou éducatif. 4
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 ##### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -7244,7 +7006,6 @@ Les axes d’interventions privilégiés en la matière pour travailler avec les
 A titre d’exemple, il est possible de citer le projet culturel « Mix’Art » porté par l’association ARIANA qui sensibilise les mineurs en détention aux valeurs citoyennes du vivre-ensemble au travers des arts plastiques. Cette action trouve écho dans l’activité éducative régulière de la PJJ et du travail des professionnels et plus particulièrement au sein de quartiers mineurs mettant en place des activités dites « mixtes » permettant aux filles et garçons incarcérés de se retrouver sur un temps éducatif. L’égalité femmes-hommes est également une thématique portée par le réseau des référents laïcité-citoyenneté qui accompagnent les professionnels de la PJJ dans la construction et la mise en œuvre de projets « citoyens ».
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 261 DPT -->
 
 Dans le champ de l’inclusion par le sport, la DPJJ travaille avec de nombreux partenaires afin de garantir la prise en compte de la mixité dans l’ensemble des conventions nationales signées. Ces derniers invitent, entre autres, à développer la pratique sportive féminine et/ou mixte.
 
@@ -7267,7 +7028,6 @@ Aussi, la DPJJ a publié en février 2017 un document thématique au soutien des
 La mixité garçons-filles qui, volontairement, a été différenciée de la question du genre et de celle de la sexualité, doit constituer un levier éducatif au service de l’apprentissage du vivre ensemble pour les mineurs pris en charge. L’accueil de publics mixtes s’avère également une obligation réglementaire. Ce document vient donc réaffirmer le principe de la mixité pour tous les services de la PJJ tout en donnant aux équipes des outils adaptés pour y faire face. Il décline les leviers éducatifs pouvant être utilisés comme support de l’action des professionnels, dans le cadre d’actions individuelles comme collectives.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 Les enjeux pour l’institution sont notamment :
 
@@ -7288,7 +7048,6 @@ En articulation avec la DT, le service chargé de la mise en œuvre du stage, é
 Les attentes du contenu de ces stages sont également à construire avec les juridictions. La PJJ est chargée de l’élaboration du contenu du stage et de sa mise en œuvre, en faisant toute proposition innovante. Le recours à des institutions partenaires, des collectivités locales ou associations est un levier essentiel pour une mise en œuvre efficiente de la peine de stage, dans l’intérêt de la personne condamnée. Le recours à des supports pédagogiques et ludiques tels que des vidéos, des images, des photo langage, des outils numériques, des ateliers d’écriture, etc., permet de faciliter et de libérer la parole de chaque participant et/ou de faire émerger une dynamique collective.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 263 DPT -->
 
 Les notes DPJJ/DAP du 23 mai 2011, 24 mai 2013 et 9 décembre 2014 déclinent les dispositions relatives aux conditions d’accueil et aux modalités de prise en charge des jeunes filles mineures incarcérées.
 
@@ -7315,7 +7074,6 @@ Cette évolution rend désormais opposable le choix d’affectation des filles d
 Dans le cadre du plan de lutte antiterroriste, la DPJJ a créé, en avril 2015, la mission nationale de veille et d’information (MNVI). Cette mission est composée d’un réseau de 74 référents laïcité et citoyenneté répartis sur l’ensemble du territoire. Au-delà de lutte contre la radicalisation, la MNVI a également pour mission de poursuivre le travail engagé par la PJJ au titre de la citoyenneté et, notamment, partager et tenter de faire adhérer les mineurs pris en charge à une conception de la société basée sur les valeurs de respect de soi et de l’autre, de vivre ensemble, de solidarité, de tolérance. Dans ce cadre, certaines actions mises en place dans le cadre des financements du plan de lutte contre les actes de terrorisme visent à sensibiliser aux discriminations, notamment celles liées au genre.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 Enfin, concernant le dispositif relatif aux mineurs non accompagnés (MNA), la proportion de filles a fortement augmenté en 2022 (6,8 %) par rapport à 2021 (5,2 %). Leur nombre a quasiment doublé, passant de 584 en 2021 à 1012 en 2022. Cette tendance semble se confirmer durant le premier semestre de l’année 2023. En effet, au 15 juillet 2023, 757 jeunes filles ont été comptabilisées pour un total de 8  967 MNA. La proportion de filles est donc de 8,44 %. Les jeunes filles accueillies en 2022 sont principalement originaires de Côte-d’Ivoire, de Guinée et de République démocratique du Congo.
 
@@ -7338,7 +7096,6 @@ Aussi, face à l’augmentation des arrivées de jeunes filles, plusieurs dépar
 [^6]: [6] Loi de programmation de la justice.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 265 DPT -->
 
 #### PROGRAMME P129 – Coordination du travail gouvernemental
 
@@ -7369,7 +7126,6 @@ A l’occasion de l’audit à mi-parcours des services de la Première ministre
 L’année 2022 a notamment été marquée par la nomination, sur un ETP dédié à cet effet, d’une Haute Fonctionnaire à l’Égalité et à la Diversité, également chargée des fonctions de Haute fonctionnaire au handicap et à l’Inclusion et de l’accompagnement professionnels des cadres (catégorie A+). Cette décision, qui a pris effet le 1er avril 2022, démontre la volonté de la Secrétaire Générale du Gouvernement d’impliquer l’ensemble des services de la Première ministre dans ces politiques.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 D’une manière générale, l’implication des services s’est poursuivie dans ces politiques.
 
@@ -7408,7 +7164,6 @@ Une journée Égalité-Diversité a été organisée le 13 septembre 2022. La ma
 Les actions destinées à favoriser l’accès des femmes aux emplois supérieurs de catégorie A+ se sont poursuivies et intensifiées.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 267 DPT -->
 
 Six actions de formations et actions de coaching (Révéler son potentiel Femme cadre de haut niveau) ont été dispensées pour un coût de 14 k€ en AE et CP.
 
@@ -7437,7 +7192,6 @@ L’année 2022 a également été marquée par le lancement du baromètre socia
 - 85 % des agents ont déclaré être en capacité de gérer, de manière générale, leur charge de travail.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 Il s’agit ainsi d’identifier les facteurs de satisfaction comme les axes de progrès et de dégager des priorités pour mettre à jour le plan d’actions en faveur de l’amélioration de la qualité de vie et des conditions de travail.
 
@@ -7466,7 +7220,6 @@ L’objectif est d’inciter les agents à faire remonter les signalements par l
 Afin de poursuivre les actions visant à favoriser un environnement non sexiste et à améliorer la prévention contre les actes de violences sexuelles, de harcèlement sexuel et les agissements sexistes, une refonte des supports de communication a été engagée. En lien avec la Haute fonctionnaire en charge de l’égalité entre les femmes et les hommes et de la diversité, les dépliants et prospectus destinés à l’information des agents ont été revus et mis à jour en 2022.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 269 DPT -->
 
 La communication en lien avec les violences sexistes et sexuelles a également été mise à jour sur l’intranet :
 
@@ -7499,7 +7252,6 @@ L’année 2022 a vu la création de la DIESE, au sein de laquelle une adjointe 
 Depuis 2022, outre le programme de coaching individuel dit « Potenti’elles » à hauteur de 10 000 € (AE/CP), la DIESE est pilote du programme « Talentueuses » dédié aux cadres féminines, incubé en 2021 par la DITP et par la DGAFP pour 200 k€ (AE). Il a permis d’aider 50 femmes à accéder à des emplois de direction en leur permettant de mieux valoriser leur potentiel et leur carrière. Il participe ainsi activement à la mise en œuvre opérationnelle des politiques d’égalité de parité dans les fonctions de direction.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 - Service d’information du Gouvernement (SIG)
 
@@ -7538,7 +7290,6 @@ De même, de nouveaux articles ont été diffusés par le biais de l’infolettr
 - la carte blanche sur les femmes viticultrices, au cours du même mois ;
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 271 DPT -->
 
 - enfin, au cours du mois de juin, un relais de l’information a été diffusé pour inciter les expertes de France Stratégie à s’inscrire sur la plateforme « Les expertes », afin qu’elles soient davantage sollicitées par les médias pour des interviews.
 
@@ -7571,7 +7322,6 @@ En 2023, 18 agents au total devraient être formés à la question de la discrim
 S’agissant des emplois supérieurs, les revues des cadres et des talents menés au cours du 2 e trimestre par le délégué à l’encadrement supérieur des SPM avec les différentes entités des SPM ont permis d’identifier les femmes pour lesquelles un accompagnement valorisera leur parcours et leurs compétences professionnelles et favorisera ainsi leur accès à des responsabilités supérieures. Un accompagnement individuel leur est systématiquement proposé par le délégué à l’encadrement supérieur des SPM. S’ajoute à cette offre la poursuite du programme inter-fonctions publiques « Talentueuses » porté par la DIESE. Avec le doublement du nombre de places de ce programme, passant de 50 à 100 pour 2023, une dizaine de cadres féminins des SPM peut en bénéficier. Le renforcement des actions de repérage et d’accompagnement individualisé menées par le délégué à l’encadrement supérieur, sous l’égide de la DIESE, conduit à la constitution d’un vivier de talents féminins qui participe à la réalisation des objectifs de nomination équilibrée sur les postes à haute responsabilité.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 Enfin, la part respective de femmes et d’hommes parmi les agents promouvables est respectée dans les parts d’agents promus dans les avancements et promotions au choix. Les jurys sont toujours mixtes avec des présidences annuelles alternées entre femmes et hommes. De plus, les membres de jury sont spécifiquement formés et sensibilisés à l’égalité avant d’exercer cette fonction.
 
@@ -7608,7 +7358,6 @@ La référente égalité-diversité du SGDSN a pu suivre le module de formation 
 Enfin, cette année a été l’occasion de mobiliser l’ensemble des acteurs RH de proximité, du réseau de prévention et des représentants du personnel, ainsi que les correspondants égalité-diversité, autour de l’élaboration d’une campagne de sensibilisation aux agissements sexistes et violences sexuelles en milieu professionnel.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 273 DPT -->
 
 Le secrétariat général de la défense et de la sécurité nationale (SGDSN) participe aux travaux de la négociation collective du nouvel accord égalité des services du Premier ministre ; il est régulièrement associé aux actions de sensibilisation conduites par la DSAF.
 
@@ -7645,7 +7394,6 @@ L’année 2023 a également été marquée par la nomination, sur un ETP dédi
 Toutes les actions de formation relative à l’égalité femmes-hommes dispensées aux agents de France stratégie et de son réseau s’intègrent aux formations dédiées proposées par la DSAF.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 France Stratégie s’associe également régulièrement aux actions de sensibilisation conduites par la DSAF (à titre d’exemple, lors de la journée internationale des droits des femmes – 8 mars 2023) et participe aux comités de pilotage de la démarche égalité-diversité.
 
@@ -7686,7 +7434,6 @@ Dans la continuité des travaux entrepris, l’année 2024 sera ainsi consacrée
 - Poursuivre et renforcer les actions de formation et de communication.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 275 DPT -->
 
 Dans le cadre du déploiement de la réforme de l’encadrement supérieur, lancée en juin 2021 et complétée par les lignes directrices de gestion interministérielles du 20 avril 2022, les services de la Première ministre ont adopté en 2023 une feuille de route triennale qui comprend huit actions particulièrement destinées à la promotion de l’égalité et qui visent à l’atteinte des objectifs de primo-nominations et de répartition équilibrées sur les emplois fonctionnels de direction. Le plan managérial de l’encadrement supérieur adopté dans la foulée de la feuille de route décline ces actions en offre de service de la délégation ministérielle à l’encadrement supérieur, qui sera particulièrement attentive aux besoins d’accompagnement des cadres supérieurs féminins.
 
@@ -7723,7 +7470,6 @@ Le budget consacré au programme correspond au budget d’accompagnement de 2 pr
 Une enveloppe d’1 million d’euros devrait être reconduite pour renouveler les plans de médiatisation autour de quatre axes : culture et égalité, égalité professionnelle, violences et santé. Deux ETP y seront consacrés.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 - Direction interministérielle du numérique (DINUM)
 
@@ -7764,7 +7510,6 @@ Au-delà, l’institution est chargée d’une mission de promotion de l’égal
 L’intervention de l’institution en faveur de cette politique est donc fréquente. La valorisation de l’effort financier repose d’une part sur une partie des dépenses de ses personnels, travaillant directement ou indirectement sur ces champs, d’autre part sur son travail de production, de promotion et d’animation d’instances et de réseaux (comités d’entente, secteurs associatifs, actions en local…).
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 277 DPT -->
 
 Les actions développées ci-dessous, si elles incluent les initiatives liées à la politique d’égalité entre les femmes et les hommes au sein de l’institution, comme toute administration avec un objectif d’ambition assumée (mise en œuvre pluriannuelle des actions de son plan égalité entre les femmes et les hommes qui fera l’objet d’un renouvellement à partir de 2024), visent aussi et surtout à mettre en avant son activité externe liée à l’exercice de ses missions et sa contribution à la politique transversale d’égalité.
 
@@ -7799,7 +7544,6 @@ La nomination en octobre 2022 d’une nouvelle référente égalité professionn
 L’effort financier sur les crédits hors titre 2 pour 2022 s’est ainsi élevé à 207 379 € en AE et 145 124 € en CP.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 - Autorité de régulation des communications audiovisuelle et numérique (ARCOM)
 
@@ -7826,7 +7570,6 @@ La HATVP s’est engagée dans une démarche d’évaluation des risques profess
 De plus, des actions de communication sont organisées en faveur de l’égalité et de la diversité. La journée internationale des droits des femmes 2022 a d’ailleurs été l’occasion de procéder, en partenariat avec le Conseil d’État, à l’affichage de dessins humoristiques tournant en dérision des scènes de sexisme dans le milieu du travail.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 279 DPT -->
 
 ##### En 2023
 
@@ -7862,7 +7605,6 @@ S’agissant des dépenses de fonctionnement, les actions suivantes ont un lien 
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 En 2023, une partie de l’effort financier en faveur de l’égalité entre les femmes et les hommes doit être pris en considération au sein des moyens mobilisés pour la mise en œuvre du dispositif « place aux droits » qui se déploiera sur Trappes avec la tenue de différents évènementiels animés par les équipes de l’institution (stands, rencontres avec les acteurs locaux –institutionnels, associatifs) sur l’ensemble des champs du Défenseur des droits et en particulier sur les enjeux de discrimination liée au sexe.
 
@@ -7895,7 +7637,6 @@ La HATVP continue de déployer une politique de recrutement qui assure, depuis l
 La Haute autorité mène une politique en faveur de l’égalité professionnelle par des actions de formation et de valorisation de carrière qui bénéficient à l’ensemble de ses agents. A ce titre, les formations destinées à soutenir le passage d’un concours ou d’une sélection en interne ont permis à plusieurs femmes et hommes de bénéficier d’une telle progression de carrière. La HATVP peut également se prévaloir d’une parfaite équité dans la répartition des postes décisionnaires : sur six directions, trois sont dirigées par des femmes. Cette représentation équilibrée se retrouve également parmi les membres du collège.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2024 Construire la culture de l'égalité des sexes, dès le plus jeune âge Politique de l'égalité entre les femmes et les hommes 281 DPT -->
 
 - Commission nationale de contrôle des techniques de renseignement (CNCTR)
 
@@ -7932,7 +7673,6 @@ Les actions qui n’ont pas pu être mises en œuvre par la CNIL en 2023 sont re
 - le lancement d’une campagne de sensibilisation et l’accès à des contenus exclusifs sur le site www.cnil.fr pour lutter contre le cyberharcèlement ;
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Politique de l'égalité entre les femmes et les hommes DPT Construire la culture de l'égalité des sexes, dès le plus jeune âge PLF 2024 -->
 
 - la formation des managers et des agents afin de promouvoir l’égalité professionnelle entre les femmes et les hommes et de favoriser un cadre de travail sain où les violences et agissements sexistes n’ont pas leurs places.
 
@@ -7941,7 +7681,6 @@ Les actions qui n’ont pas pu être mises en œuvre par la CNIL en 2023 sont re
 # AXE 5 : Agir contre la pauvreté et l'exclusion sociale
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 ### Présentation
 
@@ -7960,7 +7699,6 @@ Les femmes seules représentent 48,7 % des foyers allocataires du RSA, pour 38,
 L’enquête menée par l’Insee en 2012 sur l’hébergement des sans-domicile montrait que les femmes représentent près de deux sans-domiciles sur cinq. La proportion de femmes diminue lorsque l’âge augmente (48 % parmi les 18-29 ans, 31 % parmi les plus de 50 ans). Les hébergements en hôtels ou en logements accueillent une plus forte proportion de femmes et de personnes, en couple ou non, accompagnées d’enfants. Les femmes seules bénéficient de conditions d’hébergement plus stables : elles sont moins souvent sans abri que les hommes seuls et plus rarement hébergées dans des centres que l’on doit quitter dans la journée (6 % contre 20 %). Elles sont plus fréquemment hébergées en logement associatif (31 %) contre 19 % des hommes seuls. Les femmes étrangères sont souvent hébergées en hôtel (33 % contre 7 % de femmes françaises) particulièrement quand elles ont des enfants ; elles sont moins souvent en logement associatif (33 %, contre 55 % des femmes françaises). De plus, 25 % des femmes sans domicile ont un emploi et sont occupées pour près de la moitié d’entre elles dans les services aux particuliers et 15  % le sont dans l’hôtellerie ou la restauration.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 285 DPT -->
 
 Après 75 ans, le taux de pauvreté des femmes est de 3,4 % (au seuil à 60 %) contre 2,2 % des hommes. De nombreuses femmes de cet âge sont également célibataires, du fait de l’espérance de vie inférieure des hommes, particulièrement chez les plus démunis. Surtout, elles ont plus souvent connu des périodes d’inactivité ou n’ont pas occupé d’emploi et perçoivent en conséquence des retraites faibles, une mince pension de réversion ou le minimum vieillesse (Insee 2017 – niveau de vie et pauvreté des femmes et des hommes).
 
@@ -7985,7 +7723,6 @@ Depuis le 1er janvier 2017, les modalités de calcul du RSA ont été modifiée
 1er avril 2020 au 31 mars 2021, 115,99 euros par mois et par enfant. Depuis le 1 er juillet 2022, le montant de la prestation s’élève à 122,93 euros. Ce même montant sera revalorisé de 50  % dès le mois de novembre 2022.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 - le complément familial, attribué aux familles nombreuses modestes, qui passe selon le niveau de ressources, à 182 euros ou à 273,03 euros par mois, pour la période du 1er avril 2022 au 31 mars 2023.
 
@@ -7998,7 +7735,6 @@ La santé menstruelle et l’accès à des protections périodiques constituent 
 Le programme 137 vise à financer des expérimentations dans différents établissements scolaires (à hauteur de 300 000 euros renouvelés en 2023) qui visent à sensibiliser les jeunes collégiens et collégiennes et à mettre à leur disposition des protections périodiques gratuites. Après des premiers résultats positifs en termes de distribution, sensibilisation et implication des établissements et des élèves dans l’académie de Lille en 2020, l’expérimentation s’est poursuivie et a été étendue dans autres 5 départements (Seine-Saint-Denis, Landes, Ardennes, Alpes-Maritimes et La Réunion) en 2021 et 2022 et avec de nouveaux territoires en 2023 (ex  : Mayotte). Il est également prévu de lancer une recherche-action dans 2 territoires (mesure d’effet et d’impact auprès des bénéficiaires).
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 287 DPT -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -8045,7 +7781,6 @@ Commentaires :
 Les bénéficiaires du revenu de solidarité active (RSA) correspondent ici aux personnes ayant un droit ouvert au RSA, c’est-à-dire ayant un droit payable au RSA ou un droit suspendu pendant 4 mois maximum (notamment pour non-respect des devoirs qui leur incombent, non renouvellement de déclaration trimestrielle de ressources, dépassement du seuil de ressources, ou parce que leur demande est en cours de traitement).
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 Les bénéficiaires de l’allocation de solidarité spécifique (ASS) correspondent ici aux personnes indemnisables au titre de l’ASS. Certaines sont effectivement indemnisées ; pour d’autres, le versement de l’allocation est suspendu, pour cause d’activité réduite notamment.
 
@@ -8082,7 +7817,6 @@ En 2022, le taux de retour à l’emploi des femmes est de 8,8 %.
 Dans le but d’améliorer l’accès et le retour à l’emploi durable, une diversité d’outils a été mise en place pour répondre spécifiquement aux besoins des personnes sans emploi et éloignées du marché du travail. La politique de l’emploi est réorientée depuis plusieurs années vers les dispositifs et les modalités d’accompagnement les plus efficaces en matière d’insertion professionnelle durable.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 289 DPT -->
 
 #### INDICATEUR P102-903-4797
 
@@ -8124,7 +7858,6 @@ Les taux de sortie en emploi sont plus élevés dans les entreprises de travail 
 Au regard des taux de retour à l’emploi dans les différents types de structures entre 2018 et 2021, les cibles de 2023 sont réajustées en 2024, 2025 et 2026 pour définir des cibles réalistes et correspondant à une ambition d’amélioration de la qualité des parcours et d’accroissement de l’efficacité de l’accompagnement, tout en veillant au ciblage des publics les plus éloignés du marché du travail. La circulaire de 2024 relative au fond d’inclusion dans l’emploi pourra traduire ces orientations.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 #### INDICATEUR P102-903-2341
 
@@ -8171,7 +7904,6 @@ Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes 
 Point d’attention :  Suite à la conférence de performance tenue en mai 2020, il a été convenu qu’à partir de l’exercice 2021, les données de « réalisation » affichées chaque année correspondraient aux données de l’année N-1. Cette modification a pour but de tenir compte du calendrier des PAP/RAP et de mettre fin aux problèmes de disponibilités de la donnée.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 291 DPT -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -8208,7 +7940,6 @@ La notion d’emploi durable s’apprécie de la manière suivante : CDI ou CDD
 La situation en emploi durable du bénéficiaire s’apprécie sur sa situation un mois après la sortie du dispositif.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 \2. À partir des données extraites des systèmes d’information des Missions Locales (I-Milo), le sous-indicateur de Taux de sortie vers l’emploi et l’alternance des jeunes ayant bénéficié d’un PACEA est calculé comme suit :
 
@@ -8245,7 +7976,6 @@ En prenant en compte l’augmentation du Smic entrée en vigueur au 1er janvier
 Cette mesure, qui incite à la biactivité au sein des foyers, bénéficie largement aux femmes qui sont majoritaires parmi les foyers bénéficiaires. En 2019, les femmes seules représentent 46 % des foyers bénéficiaires contre 27 % pour les hommes seuls. Fin 2022, 46,1 % des foyers bénéficiaires de la prime d’activité étaient composés d’une femme seule (avec ou sans enfant) (contre 45,7 % un an plus tôt), contre 29,7 % pour des hommes seuls.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 293 DPT -->
 
 Fin 2022, la prime d’activité a été versée par les caisses d’allocations familiales (CAF) et les caisses de la mutualité sociale agricole (MSA) à 4,68 millions de foyers résidant en France métropolitaine et dans les Dom (y compris Mayotte), pour un montant moyen de 181 euros par mois. Au total, cette prestation couvre 9,12 millions de personnes à la fin septembre 2022.
 
@@ -8300,7 +8030,6 @@ Source des données :  fichiers de la Caisse nationale des allocations familiale
 Le sous-indicateur 2.2.1 correspond à la part des foyers bénéficiaires dont au moins l’un des membres perçoit une bonification individuelle (et touche donc au moins 0,5 SMIC de revenus d’activité mensuel). Une hausse continue de cet indicateur est visée à partir de 2023, s’inscrivant dans le prolongement de l’augmentation de la part des foyers bénéficiaires de la prime dont au moins l’un des membres perçoit une bonification individuelle. Le Gouvernement n’a pas seulement un objectif de plein emploi ; il a aussi le souhait que l’emploi rémunère plus et que les ressources des foyers soient plus élevées. Ce sous-indicateur est donc proposé à la hausse, car il est souhaité que les revenus soient supérieurs à l’entrée du seuil de bonification.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 Le sous-indicateur 2.2.2, inférieur au premier par construction nous renseigne sur la part des foyers bénéficiaires dont deux des membres adultes perçoivent une bonification. Au regard des premières années de mise en œuvre de la prestation, les objectifs fixés pour chaque sous-indicateur se veulent ambitieux sans être irréalistes. Pour le premier, il est fixé à 92 % en 2024. La prime d’activité étant versée dès le premier euro d’activité, une part non négligeable de bénéficiaires pourrait n’avoir travaillé que quelques heures au cours du trimestre de référence et ne pas prétendre à la bonification individuelle. La cible est fixée à 41,3 % pour les conjoints de personnes déjà bénéficiaires de la bonification pour 2024 : cet indicateur traduit l’objectif d’accroissement de la bi-activité qui augmente les chances de sortir du dispositif pour dépassement de ressources. La reprise économique actuellement observée explique la prévision à la hausse de cette cible.
 
@@ -8342,7 +8071,6 @@ Au dénominateur : nombre de foyers en couple et sans activité au trimestre pr
 Au sein de l’ensemble des couples bénéficiaires du RSA qui reprennent une activité, ce sous-indicateur mesure ainsi la proportion de ceux où une femme a repris une activité. Les modalités de calcul de ces données sont les mêmes que pour l’indicateur 1.1.1.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 295 DPT -->
 
 Pour l’indicateur 2.1.3 :
 
@@ -8377,7 +8105,6 @@ Le sous-indicateur 2.1.4 vise à mesurer le maintien dans l’emploi : plus l�
 #### OBJECTIF DPT-80 Améliorer la qualité et l'efficience de l'offre de services pour les personnes les plus vulnérables
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 ### Programmes concourant à la politique transversale de cet axe
 
@@ -8410,7 +8137,6 @@ Le programme 102 structure l’aide aux demandeurs d’emploi, en particulier le
 L’action du ministère s’appuie sur un service public de l’emploi (SPE) constitué d’acteurs aux offres de services complémentaires, présents sur l’ensemble du territoire et travaillant à développer des synergies locales pour atteindre les objectifs communs du programme : Pôle emploi, les missions locales et les Cap emploi.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 297 DPT -->
 
 En 2024, la mise en place opérationnelle de France Travail conduira à une transformation en profondeur du service public de l’emploi, afin de mener à bien le combat pour le plein emploi. Cette transformation s’inscrira dans la continuité des efforts intervenus ces dernières années pour rapprocher les acteurs du service public de l’emploi, avec la mise en place en 2020 du plan #1jeune1solution, celle du plan de prévention et de lutte contre les tensions de recrutement lancé en septembre 2021, ou encore avec le rapprochement réussi entre Pôle emploi et les Cap emploi, généralisé et rendu pleinement opérationnel en 2022 et 2023.
 
@@ -8425,7 +8151,6 @@ Le programme 102 continuera également, comme les années précédentes, à port
 En 2022, le taux de retour à l’emploi des femmes s’établit à 8,8 %, un taux en progression par rapport à 2021 (+1 point).
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 - Action n° 2 – Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
 
@@ -8452,7 +8177,6 @@ Ces moyens ont été accompagnés de réformes structurelles impulsées par le P
 En 2024, dans le contexte de mise en place de France Travail et afin de concourir à un objectif de plein emploi qui ne pourra être atteint qu’en renforçant l’accompagnement des personnes les plus éloignées du marché du travail, l’IAE demeure un outil privilégié et sera soutenu par une trajectoire de financement toujours dynamique. Ces moyens permettront notamment d’appuyer le renforcement du ciblage et la qualité de l’accompagnement des personnes les plus éloignées de l’emploi en lien avec les prescripteurs habilités, l’amélioration de la qualité des parcours (formation, sorties en emploi, suivi dans la suite du parcours) et un soutien renforcé aux projets présentant une pertinence particulière.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 299 DPT -->
 
 Le Plan d’investissement dans les compétences (PIC) a constitué, avec un budget dédié, un levier supplémentaire pour enrichir le contenu en formation des parcours en IAE. La signature en mai 2018 d’un accord-cadre entre le secteur et les organismes paritaires collecteurs agréés (OPCA) – devenus depuis les opérateurs de compétences (OPCO) – a permis d’encourager une mobilisation à plus grande échelle de la formation pour les salariés en IAE pour atteindre près de 100 M€ en 2023. Le soutien à la formation des salariés de l’IAE se poursuit en 2024 pour conforter cette dynamique.
 
@@ -8477,7 +8201,6 @@ Ce rôle de l’EA en tant que partenaire local de solutions de mises en emploi 
 - développer des partenariats pour une offre partagée et concertée pour accompagner l’inclusion professionnelle.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 - Insertion des jeunes sur le marché du travail
 
@@ -8504,7 +8227,6 @@ Le déploiement le contrat d’engagement jeune (CEJ) mis en œuvre par Pôle em
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 301 DPT -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -8541,7 +8263,6 @@ La prime d’activité est une prestation sociale financée par l’État et ver
 La prime d’activité est caractérisée par des démarches simplifiées et entièrement dématérialisées. Un simulateur en ligne est disponible sur le site www.caf.fr et permet aux personnes de tester rapidement leur éligibilité et de formuler, le cas échéant, une demande en ligne. En septembre 2022, 56,6  % des adultes bénéficiaires de la prime d’activité sont des femmes.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 En termes de composition familiale, les parents isolés avec enfant(s) sont également surreprésentés parmi les foyers bénéficiaires de la prime d’activité : ils sont 20,6 %, dont 18,7 % de mères célibataires avec enfant(s). Un tiers de ces mères bénéficie de la majoration pour isolement. En décembre 2020, selon les données de la
 
@@ -8570,7 +8291,6 @@ Or, d’après les résultats du troisième baromètre « hygiène et précarit
 Ainsi, des femmes en situation de précarité ont révélé privilégier d’autres produits de nécessité plutôt que l’achat de protections hygiéniques. Le coût des protections périodiques fait ainsi souvent obstacle à ce que des personnes en difficulté puissent s’en procurer dans des conditions et à une fréquence normales et satisfaisantes, accentuant le phénomène de précarité menstruelle et présentant des risques sanitaires.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 303 DPT -->
 
 La précarité menstruelle représente un enjeu sanitaire faute d’hygiène et en raison du mauvais usage des produits. Ainsi, le renouvellement insuffisant de protections ou l’usage de produits non adaptés peuvent entraîner des infections ou mener au syndrome du choc toxique.
 
@@ -8601,7 +8321,6 @@ Les actions mises en œuvre ont permis de toucher 700 000 à 800 000 femmes1.
 Près de 11 millions de protections hygiéniques dont environ 30 % sont des protections réutilisables ont pu être distribuées dans près de 300 structures. De nombreuses structures ont pris en compte dans leurs achats les impératifs de santé et d’environnement autour des protections hygiéniques. A titre d’exemple, 53 % des serviettes menstruelles achetées par la Fédération Française des Banques Alimentaires sont en coton biologique.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 Annoncés par le plan interministériel pour l’égalité en entre les femmes et les hommes lancée par la Première Ministre le 8 mars 2023 puis réaffirmés par le pacte des Solidarités , les moyens alloués à la lutte contre la précarité menstruelle sont renforcés en 2024. Ces crédits supplémentaires visent à renforcer notamment la distribution gratuite ou à coût symbolique au sein des épiceries sociales, le renforcement de l’intervention auprès des femmes à la rue et hébergées , l’amplification des actions d’accompagnement et de communication à l’hygiène corporelle et menstruelle et le soutien aux actions de proximité menées par les associations. En effet, le Gouvernement a décidé de doubler les crédits dédiés à la précarité menstruelle qui vont passer à 9.9 M€ d’ici la fin du quinquennat.
 
@@ -8632,7 +8351,6 @@ Au titre des crédits du Programme 304, en 2023, les crédits initiaux consacré
 - Des projets spécifiques d’achats de denrées réalisés par les têtes de réseau ou associations locales afin de diversifier l’offre et couvrir des besoins en produits frais ou en protéines ;
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 305 DPT -->
 
 - Une partie des achats de denrées des épiceries sociales, avec le dispositif dans lequel les personnes concernées achètent à des tarifs très avantageux les denrées et produits de première nécessité dont elles ont besoin, promeut un modèle d’alimentation des personnes en situation de précarité favorisant un accueil de qualité, un accompagnement et des produits diversifiés ;
 
@@ -8671,7 +8389,6 @@ Elle s’élèvera en 2024 à 2,9 M€ au titre de la compensation de charge de
 Les actions des épiceries sociales sont exclues d’office du dispositif d’approvisionnement par les denrées financées par les crédits de l’Union européenne, du fait de l’obligation imposée de gratuité des denrées. Depuis 2014, les associations nationales têtes de réseau des épiceries sociales et solidaires perçoivent ainsi un financement provenant de l’action 14 intitulé « crédits nationaux aux épiceries sociales » (CNES) leur permettant d’acheter des denrées alimentaires. Une dotation de 9,1 M€ est prévue en PLF 2024.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 - Aide alimentaire nationale :
 
@@ -8716,7 +8433,6 @@ Pour accompagner ce volet national, il a été proposé aux DREETS et aux ARS de
 Le budget affecté aux appels à projets lancés par les DREETS était de 1,2 millions d’euros en 2021 et 1,4 millions d’euros en 2022. En outre, 155 000 € étaient prévus en 2022 afin de subventionner les actions de têtes de réseaux associatives tendant à accompagner leurs associations adhérentes dans le développement des modes d’accueil des enfants de moins de trois ans.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 307 DPT -->
 
 ##### Actions menées au titre de l’accompagnement des séparations
 
@@ -8749,7 +8465,6 @@ Le plan de lutte contre la prostitution des mineurs présenté en octobre 2021 a
 - le lancement d’une étude sur le phénomène prostitutionnel dans les territoires ultra-marins ;
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 - des projets expérimentaux portés en 2021 et 2022 par les départements de Seine-Saint-Denis et du Nord.
 
@@ -8780,7 +8495,6 @@ Pour la mesure « petits déjeuners » pilotée par la DGESCO :
 13 % des élèves du réseau d’éducation prioritaire (REP) ne petit-déjeunent pas, ce qui entraîne une baisse de l’attention et des performances scolaires3. Le dispositif des petits déjeuners vise à répondre aux enjeux de lutte contre la précarité alimentaire, de santé, d’inégalité scolaire dans le premier degré. L’aggravation de la situation économique des populations pauvres due à la crise sanitaire plaide pour un renforcement du dispositif.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 309 DPT -->
 
 L’objectif est de cibler 200 000 élèves à horizon 2022, en mars 2020, 155 000 élèves en ont bénéficié selon une fréquence variable et en septembre et octobre 2020, ce sont plus de 55 000 élèves de 241 communes et 554 écoles qui ont reçu des petits déjeuners.
 
@@ -8809,7 +8523,6 @@ Le plan est financé par les crédits du programme 304 action 19, celui de la St
 L’AMI Accueil pour tous a été initié au printemps 2021 par la DIPLP, en coopération avec la CNAF. Ciblé sur 19 départements cumulant un fort taux de pauvreté et une insuffisante couverture en modes d’accueil de la petite enfance, il a permis de sélectionner 21 projets. Ces projets visent à améliorer l’accès aux modes d’accueil des ménages les plus vulnérables socialement grâce à une action tant sur l’offre d’accueil (collectif ou individuel), que sur la demande des parents dans une optique de réduction du non recours. Ces projets seront également suivis au niveau national afin de servir de référence pour favoriser leur essaimage et de nourrir la réflexion en vue de la future COG entre l’État et la CNAF. Au total, ce sont 5,2 millions d’euros qui sont affectés au financement des projets lauréats.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 #### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
@@ -8848,7 +8561,6 @@ La politique en faveur de l’égalité entre les femmes et les hommes se décli
 [^3]: [3] Rapport de Jean-Paul Delahaye relatif à la grande pauvreté et la réussite scolaire (2015).
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale DPT 311 -->
 
 - Action n° 1 – Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi
 
@@ -8877,7 +8589,6 @@ Le fonds de cohésion sociale (FCS) a été créé par la loi de programmation p
 Le volet crédit professionnel solidaire du FCS facilite l’accès au prêt des populations exclues du crédit bancaire désirant financer leur projet de création d’entreprise ou relancer l’activité de leur entreprise à la suite de la crise sanitaire, et des entreprises ou associations contribuant à l’embauche de personnes en difficulté.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 Le FCS intervient, soit en dotant des fonds de garantie existants, soit par engagement de signature sur des portefeuilles de prêts, par un apport en garantie allant jusqu’à 50 % des encours de crédit professionnel et de microcrédit social.
 
@@ -8902,7 +8613,6 @@ Mission : Cohésion des territoires Responsable du programme : Philippe MAZENC, 
 Les aides personnelles au logement (APL) représentent un levier de lutte contre la pauvreté, en permettant notamment aux familles les plus modestes de réduire leur dépense de logement une fois l’aide soustraite. Les APL ne contiennent aucune discrimination en faveur ou en défaveur de l’un ou l’autre sexe. De fait, elles concourent à la politique d’égalité.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 313 DPT -->
 
 Les familles monoparentales représentent plus d’un ménage sur cinq (22,1 %) parmi l’ensemble des foyers bénéficiaires d’une APL. Parmi les près de 1,3 million de familles monoparentales bénéficiaires d’une APL, 92,5 % sont des mères élevant seules un ou plusieurs enfants.
 
@@ -8945,7 +8655,6 @@ La loi pour le développement économique des Outre-mer (LODEOM) du 27 mai 2009 
 Le maintien et la création d’emplois ainsi que l’amélioration de l’employabilité des populations ultramarines constituent une priorité du Gouvernement dans les outre-mer.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 Sources Insee Principaux indicateurs sur l’emploi, le chômage et l’activité par DOM et Insee Institut de la statistique et des études économiques Nouvelle-Calédonie
 
@@ -8966,7 +8675,6 @@ L’État poursuit son effort en faveur d’une politique équilibrée de dével
 Ainsi, le ministère des outre-mer mène une politique ciblée à travers la mise en place de contrats aidés et d’actions de formation qualifiantes, notamment en direction des femmes. Certaines formations n’étant pas dispensées dans les territoires d’origine, les jeunes ultramarins qui souhaitent y accéder pour améliorer leur « employabilité » peuvent séjourner en métropole, dans l’Union européenne ou à l’étranger.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 315 DPT -->
 
 A ce titre, l’agence de l’Outre-mer pour la Mobilité (LADOM), unique opérateur du ministère chargé des Outre-mer, a pour mission première d’accompagner la montée en compétences et de favoriser ainsi l’inclusion dans l’emploi des ultramarins. A ce titre, elle facilite, organise et accompagne des projets de formation certifiante en mobilité dans une perspective d’intégration du marché du travail au profit des ultramarins.
 
@@ -9020,7 +8728,6 @@ Dans le cadre du doublement des places offertes décidé en 2010, avec l’objec
 D’un point de vue méthodologique, par rapport aux gestions précédentes, le SMA a fait évoluer sa notion de bénéficiaire en comptabilisant chaque volontaire dès son entrée dans le dispositif. Par ailleurs, le système d’information LAGON permet d’affiner le suivi des indicateurs qui évolue comme ci-après.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 <!-- tableau id=p316-t128 pages=316 -->
 - **Titre** : 2018 2019 2020 2021 2022
@@ -9066,7 +8773,6 @@ Au total, l’engagement de l’État en faveur de l’égalité sur le programm
 Le programme 123 « Conditions de vie outre-mer » mobilise des crédits pour des actions de lutte contre les violences et des actions de soutien à l’égalité hommes/femmes, dans le cadre de l’action n° 4.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Agir contre la pauvreté et l'exclusion sociale 317 DPT -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -9095,7 +8801,6 @@ Au total, le soutien financier au secteur associatif en faveur de l’égalité 
 L’année 2023 a été marquée par un travail de réflexion entre le ministère chargé des Outre-mer et le Service des droits des femmes pour l’élaboration d’un appel à projets « Égalité femmes-hommes » dont publié à l’été 2023. Outre cet appel à projets, on relèvera en 2023 la création par décret d’un coordonnateur interministériel contre les violences faites aux femmes en outre-mer. La Première ministre a nommé en juin 2023 Mme Justine Bénin.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Politique de l'égalité entre les femmes et les hommes DPT Agir contre la pauvreté et l'exclusion sociale PLF 2024 -->
 
 Enfin, la nouvelle impulsion de la politique menée en matière de prévention et de lutte contre les violences sexuelles et sexistes donnée par le Président de la République le 25 novembre 2017 s’est traduite par l’adoption d’une feuille de route nationale dédiée aux violences sexistes et sexuelles et qui engage l’État jusqu’en 2022. Cette feuille de route fait l’objet d’un suivi interservices régulier.
 
@@ -9108,7 +8813,6 @@ A titre d’exemple, l’action suivante peut être citée :
 # AXE 6 : Promouvoir les droits des femmes à l’international
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 ### Présentation
 
@@ -9133,7 +8837,6 @@ Les travaux de renouvellement de la Stratégie internationale en matière de dip
 \4. droits des femmes et des filles en contexte de crises.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 321 DPT -->
 
 Ces priorités ont été définies en cohérence avec les orientations et les annonces de la ministre de l’Europe et des Affaires étrangères le 8 mars 2023 en la matière.
 
@@ -9162,7 +8865,6 @@ Cet agenda se décline en plusieurs priorités :
 - Pour protéger également les femmes dans l’environnement numérique et promouvoir leurs droits et libertés, la France a lancé le 8 mars 2023 un travail en vue de porter une initiative pour la protection et la liberté d’expression des femmes en ligne et dans l’environnement numérique. Des réflexions sont en cours autour d’un « Laboratoire pour la protection des femmes dans l’espace numérique » (similaire au Laboratoire pour la protection de l’enfance en ligne). La France a par ailleurs formellement adhéré en 2023 au Partenariat contre les violences en ligne lancé par les États-Unis.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 ##### b) La France œuvre à protéger les femmes et les filles des violences sexuelles et fondées sur le genre en temps de conflit et veille à ce que les responsables rendent des comptes via :
 
@@ -9191,7 +8893,6 @@ La promotion de l’égalité de genre est également une priorité de notre age
 - La France mobilise par ailleurs 333 millions d’euros pour financer le Partenariat mondial pour l’éducation (PME) sur le cycle 2021-2025, dont la moitié est consacrée à l’éducation des filles et l’égalité de genre par et dans l’éducation. L’éducation des filles et l’égalité de genre constituent l’un des piliers et fils rouges du plan stratégique 2021-2025 du PME comme demandé par la France et ses alliés (Allemagne, Canada, Danemark et Royaume-Uni). La France a également positionné un poste d’Expert Technique International dédié à l’intégration des enjeux de genre dans les programmes du PME en Afrique francophone au sein du secrétariat du PME.
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 323 DPT -->
 
 - Enfin, l’Initiative « Priorité à l’égalité » (« Gender at the Centre Initiative ») et mise en œuvre par l’initiative des Nations Unies pour l’éducation des filles (UNGEI) et l’Institut international de planification de l’éducation de l’UNESCO (IIPE) vise à favoriser l’accès et le maintien des filles à l’école et renforcer l’intégration des enjeux de genre dans les politiques éducatives dans huit pays d’Afrique subsaharienne (Burkina-Faso, Mali, Mauritanie, Mozambique, Niger, Nigeria, Sierra Leone et Tchad). La France y contribue à hauteur de 6,5 M€ (2019-2022). Le renouvellement de la contribution est envisagé pour la période 2024-2027.
 
@@ -9210,7 +8911,6 @@ La France soutient activement l’engagement en faveur de l’égalité de genre
 Au niveau interne à l’UE, la France œuvre pour que les droits des femmes et des filles demeurent une priorité, malgré un contexte plus difficile au Conseil où les discussions peuvent parfois se cristalliser sur la référence à l’égalité de « genre » (blocages de la Hongrie, de la Pologne et de la Bulgarie en général). En particulier, pendant la présidence française du Conseil de l’Union européenne (PFUE), la France a lancé les négociations sur la proposition de directive relative à la lutte contre les violences faites aux femmes et à la violence domestique, actuellement en cours de négociations, tout en continuant de promouvoir la ratification de la Convention d’Istanbul vis-à-vis des six derniers États membres qui ne l’ont pas encore ratifié.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 La France s’est aussi engagée sur les textes visant à octroyer davantage d’autonomie et de représentativité des femmes dans la sphère économique, en concluant les discussions sur la directive « Women on Boards » et en lançant les négociations avec le Parlement sur la directive sur la transparence salariale, qui a été adoptée le 24 avril 2023.
 
@@ -9233,7 +8933,6 @@ Le plan d’action de l’UE, adopté le 5 juillet 2019 pour la période 2019-20
 - Actions de secours et de réintégration (relief and recovery).
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 325 DPT -->
 
 La mise en œuvre de ce plan d’action doit faire l’objet d’un suivi interne par les services du SEAE (Service européen pour l’action extérieure) et de la Commission européenne ainsi qu’une évaluation à mi-parcours et en fin de parcours par les États membres et le SEAE selon les mêmes modalités d’évaluation du GAP. Le Conseil de l’UE a adopté le 14 novembre 2022 des Conclusions sur l’Agenda FPS qui réitèrent notamment l’objectif de mise en œuvre du plan d’action de l’UE pour la période 2019-2024 et apportent un soutien au « nouvel agenda pour la paix » proposé par le Secrétaire général des Nations Unies dans « Notre programme commun », appelant à placer les femmes et l’égalité de genre au cœur de la paix et de la sécurité.
 
@@ -9252,7 +8951,6 @@ La Stratégie pour l’égalité entre les femmes et les hommes (2018-2022), ain
 ##### a) Les postes, les directions, les ministères dialoguent avec les partenaires de l’action extérieure, les opérateurs dont l’AFD et ses agences, les délégations de l’UE, les autorités nationales en charge du genre, ainsi que les organisations de la société civile.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 Ce dialogue se renforce d’année en année et des efforts sont faits pour le généraliser quelles que soient les régions du monde, tout en tenant compte des contextes locaux. Pour systématiser cet effort, les postes sont encouragés à mobiliser les moyens et outils à disposition notamment :
 
@@ -9285,7 +8983,6 @@ A noter que les efforts de formation et de sensibilisation restent une priorité
 - La France a créé en 2019 le Prix Simone Veil de la République française pour l’égalité femmes-hommes, décerné annuellement sous l’égide du président de la République et remis au lauréat ou à la lauréate à l’occasion des célébrations du 8 mars. Il distingue une personne ou un collectif, sans considération de nationalité, qui œuvre dans le monde en faveur de l’égalité femmes-hommes et de l’amélioration de la condition des femmes et des filles. Le lauréat se voit octroyer 100 000 € pour des actions ou projets dans ces domaines. Il a récompensé 4 lauréats depuis la création du prix, qui agissent dans plusieurs domaines : contre les violences faites aux femmes et les mariages précoces, pour la dépénalisation de l’avortement, les droits des femmes face aux changements climatiques et la protection des Afghanes. En 2023, c’est le Groupement citoyen pour la dépénalisation de l’avortement qui a été récompensé, pour ses actions à cet effet au Salvador, qui est aujourd’hui l’un des pays les plus restrictifs en la matière.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 327 DPT -->
 
 - Le prix franco-allemand des droits de l’Homme a été attribué en 2022 à 15 lauréats, dont Mahsa Amini et aux femmes iraniennes qui défendent la liberté en Iran et Meganne Boho, présidente de la Ligue ivoirienne des droits de femmes ;
 
@@ -9310,7 +9007,6 @@ Les contrats d’objectifs et de moyens fixés par l’État à 11 de ses 12 op�
 L’Agence française de développement (AFD) a poursuivi ses efforts pour atteindre les objectifs ambitieux sur le genre fixés par le contrat d’objectifs et de moyens (COM) 2020-2022 (« 600 M€ par an à horizon 2022, en s’efforçant d’atteindre 700 M€ par an, sous réserve de la disponibilité de ressources en subventions suffisantes »). A l’issue des trois années de mise en œuvre du Contrat d’objectifs et de moyens (COM) 2020-
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 2022, l’objectif consistant à ce que 15 % des subventions aient comme objectif principal l’égalité femmes-hommes (marqueur « CAD 2 ») a été atteint, avec une moyenne de 18 % sur la durée du COM. En 2022, 19 % des projets financés via l’AFD sur les ressources du programme 209 ont eu l’égalité femmes-hommes comme objectif principal (marqueur « CAD 2 » de l’OCDE).
 
@@ -9329,7 +9025,6 @@ Par sa dimension partenariale, le Forum Génération Égalité (FGE) a été une
 Le FSOF est également un espace privilégié de co-construction avec la société civile. Les réunions de concertation avec les organisations de la société civile continuent d’être organisées en amont des réunions de son comité de pilotage. Par ailleurs, plusieurs réunions de dialogue ont été organisées dans le cadre de la présidence française du Conseil de l’Union européenne (PFUE), du suivi du FGE, des négociations multilatérales sur l’égalité de genre mais également pour la préparation de la stratégie sur les droits et santé sexuels et reproductifs lancée en mars 2023, et pour l’élaboration de la prochaine Stratégie en matière de diplomatie féministe.
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 329 DPT -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -9364,7 +9059,6 @@ Afin de veiller au maintien d’une part importante des femmes parmi les étudia
 Cet indicateur est utilisé dans le pilotage de la politique de promotion réalisée au sein des espaces Campus France et figure également dans les objectifs et indicateurs du contrat d’objectifs de Campus France.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 #### OBJECTIF DPT-74 Augmenter la part des crédits bilatéraux ayant un marqueur "genre"
 
@@ -9404,7 +9098,6 @@ La part des crédits bilatéraux pour l’égalité femmes/hommes devrait s’é
 Aucune cible thématique portant sur l’égalité femmes/hommes ne peut à ce stade être établie pour 2024 et 2025 en amont de la tenue du Conseil présidentiel pour le développement (CPD) et du Comité interministériel de la coopération internationale et du développement (CICID) de 2023 qui réaffirmeront et éventuellement réévalueront les priorités de la politique de développement de la France.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 331 DPT -->
 
 #### OBJECTIF DPT-75 Assurer la part des versements du FED pour le sujet égalité femmes hommes
 
@@ -9436,7 +9129,6 @@ Les engagements du 11e Fonds européen de développement (FED) (2014-2020) ont p
 En outre, il convient de rappeler que la programmation du FED fonctionnait de manière pluriannuelle : les stratégies pays définies pour la période 2014-2020 se déclinaient au travers de programmes indicatifs nationaux (PIN) et de programmes d’actions annuels (PAA), ces derniers regroupant des projets dans un ou plusieurs secteurs de concentration. Au sein des PAA, les durées de mise en œuvre (36-48 mois en moyenne) ainsi que des calendriers de décaissement étaient distincts. Les versements pouvaient (et peuvent encore pour les projets en cours) de ce fait être irréguliers d’une année sur l’autre sans que des conséquences politiques puissent en être tirées.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 « Part des versements du FED pour le sujet égalité femmes/ hommes » En 2023, la part des versements du FED pour favoriser l’égalité entre les femmes et les hommes devrait s’élever à 24,57  %. La cible est stable par rapport à celle pour 2022 (24,01 %) et démontre qu’il s’agit d’une priorité relativement constante de l’UE. À noter qu’au moins 85 % des actions mises en œuvre au titre du nouvel instrument NDICI-Europe dans le monde devraient avoir pour objectif principal ou significatif l’égalité de genre, comme défini par le marqueur de la politique d’aide à l’appui de l’égalité homme-femme établi par le comité d’aide au développement de l’OCDE. Au moins 5 % de ces actions devraient avoir pour objectif principal l’égalité de genre ainsi que les droits et l’autonomisation des femmes et des filles.
 
@@ -9465,7 +9157,6 @@ Les prévisions pour 2023 et 2024 sont respectivement de 7,4 % et 7,8 %, cette
 En outre, depuis l’été 2023 un nouveau sous indicateur concernant le Protocole a été créé : il est rattaché à l’objectif « 2 – Promouvoir le multilatéralisme et agir pour une Europe souveraine, unie, démocratique » et à l’indicateur « 2.1 – Optimiser l’effort français en faveur du maintien de la paix ».
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 333 DPT -->
 
 #### OBJECTIF P105-09 Promouvoir le multilatéralisme et agir pour une Europe souveraine, unie, démocratique-
 
@@ -9498,7 +9189,6 @@ L’objectif est de déployer un indicateur permettant de progresser encore vers
 S’agissant d’un indicateur en création, il n’est pas encore possible de fournir d’éventuels résultats déjà obtenus. La nouveauté de cet indicateur est aussi un élément de justification des cibles qui ont été définies : en effet, cet indicateur doit s’accompagner de pédagogie dans un contexte souvent contraint par le temps et les moyens humains. La cible de 20 % en 2023 reflète ce contexte.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 ### Programmes concourant à la politique transversale de cet axe
 
@@ -9525,7 +9215,6 @@ Dans le cadre de la politique de l’égalité entre les femmes et les hommes, l
 - la loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales adoptée définitivement par le Parlement le 20 juillet 2021 qui remplace la loi n° 2014-773 du 7 juillet 2014 laquelle élevait au rang de priorité transversale « la promotion de l’autonomisation des femmes et l’intégration systématique des problématiques de genre dans les actions menées par les acteurs de l’aide et les pays partenaires ». Cette nouvelle loi souligne l’importance accordée à la promotion de l’égalité entre les femmes et les hommes, dans le cadre de la diplomatie féministe de la France. Le rapport annexé (« Cadre de partenariat global ») prévoit que notre politique de développement tende « vers un marquage « égalité femmes-hommes » conforme aux recommandations du plan d’action sur l’égalité des genres de l’Union européenne, soit en pourcentage des volumes annuels d’engagements de l’aide publique au développement bilatérale programmable française : 85 % comme objectif principal ou significatif et 20 % comme objectif principal, suivant les marqueurs du comité d’aide au développement de l’Organisation de coopération et de développement économiques. Dans cette perspective, l’État s’engage à ce qu’en 2025, 75 % des volumes annuels d’engagements de l’aide publique au développement bilatérale programmable française aient l’égalité entre les femmes et les hommes pour objectif principal ou significatif et 20 % pour objectif principal. » ;
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 335 DPT -->
 
 - la stratégie internationale pour l’égalité entre les femmes et les hommes du MEAE (2018-2022), validée par le CICID du 8 février 2018 et actuellement en cours de renouvellement pour un lancement au printemps 2024 ;
 
@@ -9554,7 +9243,6 @@ Dans l’action 2 « coopération bilatérale » sont comptabilisés :
 Depuis 2018, le Fonds de solidarité pour les projets innovants, les sociétés civiles, la francophonie et le développement humain (FSPI), prévoit l’évaluation des projets selon le marqueur genre du CAD de l’OCDE (cf. supra).
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 En 2022 et 2023, une attention particulière a été portée aux projets proposés par les postes pour soutenir l’action de la société civile en faveur de l’égalité entre les femmes et les hommes (projets marqués 2) et celle des organisations féministes dans le cadre du Fonds de soutien aux organisations féministes (FSOF). L’instrument des FSPI/PISCCA/FSPI-R restera particulièrement mobilisé dans les prochaines années pour soutenir des projets éligibles au FSOF.
 
@@ -9585,7 +9273,6 @@ En cohérence avec le troisième Plan Nation d’Action 2021-2025 « Femmes, P
 On notera également l’octroi d’un appel à projets de 10 M€ spécifiquement dédié au renforcement des OSC locales féministes actives sur l’agenda « Femmes, paix et sécurité » au Sahel, en Afrique centrale et au Moyen-Orient. Au global, sur la période 2017-2022, 85 % des financements Minka alloués (soit 900 M€) ont contribué à l’égalité entre les femmes et les hommes, au bénéfice d’une centaine de projets sensibles au genre et aux conflits : 72 projets, représentant 64 % du volume total de financements, ont apporté une contribution significative (CAD 1) ; 27 projets, représentant 21 % du volume de financements, l’ont pour objectif principal (CAD 2). Ces résultats, supérieurs aux objectifs fixés à l’AFD (50 % CAD 1 et CAD 2 dont 20 % CAD 2), positionnent Minka comme un fonds pionnier au sein du dispositif français pour la prise en compte du genre et des violences fondées sur le genre.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 337 DPT -->
 
 ##### 3. L’aide humanitaire
 
@@ -9610,7 +9297,6 @@ Une communauté sécurité-défense a été créée entre le CDCS, la DCSD et le
 Les discussions sur l’actualisation de la Stratégie humanitaire de la République française constituent également un temps fort pour placer les enjeux de genre, au cœur des priorités de l’action extérieure de la France. En parallèle, des échanges ont été organisés avec la direction des opérations de plusieurs ONG, afin d’identifier les meilleurs leviers pour augmenter encore le nombre de projets marqués G2 proposés et in fine soutenus par le CDCS.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 ##### 4. Les Experts Techniques Internationaux (ETI)
 
@@ -9645,7 +9331,6 @@ Afin d’évaluer les crédits du programme participant à la promotion de l’�
 Le FFM opère depuis 2011 en Afrique de l’Ouest et Centrale afin d’accélérer la réduction de la mortalité maternelle et infantile et d’améliorer la santé reproductive, sexuelle, maternelle, néonatale, infantile, de l’adolescent et la nutrition (SRMNIA-N). Il représente un engagement emblématique de la diplomatie française pour l’amélioration de la santé et du bien-être des femmes et des enfants dans la sous-région et la reconnaissance de leurs droits. En 2018, le CICID déclare le FFM comme un outil pour la mise en œuvre de l’égalité entre les femmes et les hommes, grande cause du quinquennat du président de la République.
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 339 DPT -->
 
 Grâce au financement de la France, ce mécanisme innovant de coordination, d’appui technique et de mise en œuvre aux niveaux régional et national réunit les mandats complémentaires et les avantages comparatifs distincts de l’OMS, ONU Femmes, UNFPA et UNICEF. Le FFM constitue aujourd’hui un modèle de fonctionnement permettant de mieux coordonner les stratégies régionales et nationales, d’harmoniser l’appui technique dans les pays et de mobiliser des partenaires et des fonds pour la SRMNIA dans neuf pays (Bénin, Burkina Faso, Côte d’Ivoire, Guinée, Mali, Niger, Sénégal, Tchad, Togo).
 
@@ -9676,7 +9361,6 @@ La France s’était engagée à soutenir financièrement ce fonds à hauteur de
 Lors de la 4e conférence de reconstitution de Londres, en juillet 2021, la France a annoncé qu’elle maintiendrait son effort, avec une contribution de 333 M € sur 2021-2025 équivalent au maintien de son niveau annuel de contribution (66 M€) par rapport au cycle 2018-2020, dont la moitié dédiée à l’éducation des filles et à l’égalité de genre par et pour l’éducation.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 Le PME contribue notamment par son action à la réduction des inégalités de genre en soutenant l’accès à l’éducation des filles, dans 67 pays partenaires. Les données collectées dans le cadre de l’analyse des résultats et des performances du PME sont désagrégées par sexe et permettent de mettre en lumière les inégalités de genre dans l’éducation, les progrès effectués et le chemin qu’il reste à parcourir dans chaque pays. La nouvelle stratégie 2021-2025 du PME met l’accent sur l’éducation des filles dans ces pays partenaires et met en place une enveloppe spécifique de 250 M$ au maximum à disposition de 30 pays partenaires jugés prioritaires. Le rapport de résultats 2021 montre ainsi qu’en 2016, 69 % des pays partenaires du PME comptaient autant de filles que de garçons achevant l’école primaire, contre 42  % en 2002. Ces résultats pourraient toutefois être revus à la baisse des suites de la pandémie de Covid-19 qui pourrait à terme conduire à la sortie durable du système scolaire près de 20 millions de filles (selon l’UNESCO).
 
@@ -9699,7 +9383,6 @@ Le 3e plan national d’action 2021-2025, adopté en marge du Forum Génération
 Dans le cadre de la mise en œuvre du 3e plan national d’action, la France défend la pleine mise en œuvre des dix résolutions composant l’Agenda FPS, selon quatre axes : i) prévenir et protéger les femmes et les filles des violences sexuelles et fondées sur le genre en temps de conflit, ii) lutter contre l’impunité des auteurs de violences sexuelles, iii) renforcer la participation des femmes aux processus de paix et de décisions; iv) inscrire l’Agenda « Femmes, Paix et Sécurité » au cœur de l’agenda diplomatique des prochaines années, notamment dans la perspective du Sommet pour l’Avenir des Nations Unies de 2024. En 2023, la France a demandé aux Nations Unies de nommer un ou une émissaire pour accélérer les progrès en matière de participation des femmes à la vie politique et aux processus de décisions.
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 341 DPT -->
 
 A l’occasion du FGE à Paris, la France a par ailleurs adhéré au Pacte sur les Femmes, la Paix, la Sécurité et l’Action humanitaire aux côtés d’une centaine de signataires (États, agences onusiennes, organisations régionales, société civile, recherche, secteur privé). La France s’est ainsi engagée à prendre des mesures concrètes sur les engagements existants en faveur des femmes et des filles dans cinq domaines clés sur la période 2021-2026 : i) augmentation du financement pour les femmes, la paix et la sécurité et l’égalité de genre dans la programmation humanitaire, ii) participation significative aux processus de paix, iii) sécurité économique et accès aux ressources, iv) leadership et organismes, et v) protection des droits des femmes dans les conflits et les crises.
 
@@ -9718,7 +9401,6 @@ L’avancée des travaux a été présentée à l’occasion d’un évènement 
 L’enquête publique sur cette norme ISO, ouverte de mai à juillet 2023, a permis à l’ensemble des membres de l’ISO de voter et d’émettre des commentaires sur la dernière version de la norme (version développée à l’issue du traitement de 750 commentaires fin 2022 par le groupe de travail dédié). Dans ce cadre, la
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 Commission de normalisation française s’est réunie à deux reprises, afin de traiter les commentaires français et de définir une position commune portée lors de la prochaine réunion du groupe de travail de résolution des commentaires en septembre 2023. La prochaine réunion plénière du Comité projet et du groupe de travail, entérinant la version finale de la norme, est prévue pour novembre 2023. La publication de la norme est attendue pour le printemps 2024, après adoption par vote des membres de l’ISO aux alentours de mi-janvier / fin-février 2024.
 
@@ -9751,7 +9433,6 @@ Le programme 110, dont les crédits s’élèvent dans le projet de loi de fina
 [^1]: [1] Valorisé dans la partie bilatérale du P209.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 343 DPT -->
 
 France participe également à divers fonds sectoriels, tels que le Fonds vert pour le climat ou le Fonds pour l’environnement mondial ;
 
@@ -9776,7 +9457,6 @@ Note méthodologique  : S’agissant des autres contributions multilatérales (
 [^1]: [1] Le marqueur genre est une variable facultative de la déclaration transmise annuellement par les organismes multilatéraux à l’OCDE. Ainsi, ce champ n’a pas été renseigné pour près de 99 % des projets de l’AID, expliquant le faible pourcentage calculé. Attention, un marqueur non renseigné pour un projet ne signifie pas qu’il ne vise pas l’objectif d’égalité femmes hommes, cela indique seulement que la portée du projet n’a pas été évaluée dans cette thématique.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 #### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
@@ -9813,7 +9493,6 @@ Sur le plan interne, l’action menée en faveur de l’égalité entre les femm
 - premièrement, une mise en œuvre coordonnée par le pôle « égalité des chances » du bureau des politiques statutaires et de gestion des ressources humaines de la direction des ressources humaines, en lien avec la Haute Fonctionnaire à l’Égalité des Droits ainsi qu’avec les différents services de l’administration centrale et les postes à l’étranger, du « plan d’action 2021-2024 pour l’égalité professionnelle entre les femmes et les hommes » qu’a adopté le MEAE et qui prévoit cinq axes : (i) évaluer, prévenir et traiter les écarts de rémunération entre les femmes et les hommes ; (ii) garantir l’égal accès aux corps, cadres d’emplois, grades et emplois ; (iii) favoriser l’articulation entre l’activité professionnelle et la vie personnelle et familiale ; (iv) prévenir et traiter les discriminations, les actes de violence, de harcèlement moral et sexuel ainsi que les agissements sexistes ; (v) optimiser la gouvernance de sa politique en faveur de l’égalité professionnelle ; le renouvellement du plan d’action interviendra en 2023 et fera l’objet d’une négociation avec les organisations syndicales représentatives ;
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 345 DPT -->
 
 - deuxièmement, la démarche de renouvellement du label « égalité professionnelle entre les femmes et les hommes » délivré au MEAE par AFNOR Certification le 23 octobre 2017 a abouti au renouvellement du label « égalité professionnelle entre les femmes et les hommes » pour une durée de quatre ans. Le MEAE est par ailleurs engagé dans une démarche de candidature au label diversité ;
 
@@ -9832,7 +9511,6 @@ Il est également important de noter que des indicateurs genrés ont été mis e
 Sur le plan international, la directrice des Amériques et des Caraïbes (AME), qui exerce également la fonction de Haute fonctionnaire à l’égalité des droits, mène une politique active de défense de l’égalité de genre sur le continent américain, en incluant dans ses déplacements sur le terrain des séquences de diplomatie féministe et en promouvant des coopérations en matière d’égalité des droits avec les pays des Amériques où cinq pays ont adopté une diplomatie féministe (Canada, Mexique, Colombie, Chili, Brésil). C’est ainsi que la ministre de l’Europe et des Affaires étrangères a signé le 20 juillet 2023 une lettre d’intention pour renforcer nos actions communes sur cette thématique avec son homologue chilien.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 La HFE dispose pour ses activités propres d’une chargée de mission à plein temps chargé de la coordination des politiques d’égalité conduites par l’ensemble des services du Ministère et qui fait le lien avec les postes diplomatiques
 
@@ -9863,7 +9541,6 @@ Sur l’action 1 « Coordination de l’action diplomatique » sont comptabili
 Sur l’action 1, sont également comptabilisés les crédits de subventions octroyés dans le cadre du comité des subventions du programme 105, qui réunit trois à quatre fois par an les différents services porteurs pour statuer sur le financement de projets associatifs s’inscrivant en soutien des objectifs de politique étrangère poursuivis par la France.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 347 DPT -->
 
 Sur l’action 6 « Soutien » sont comptabilisés les frais de mission et de représentation alloués à la Haute Fonctionnaire à l’Égalité des droits et au référent de la cellule « Tolérance Zéro », de même que les crédits de formation du département de la formation de la direction des ressources humaines concourant spécifiquement à la politique de l’égalité entre les femmes et les hommes.
 
@@ -9896,7 +9573,6 @@ L’action n° 3 « Objectifs de développement durable – ODD » du P185 re
 Parmi cette action, en 2022, 35 000 € ont été valorisés au titre de projets promouvant l’égalité entre les femmes et les hommes. En LFI 2023, 45 000 € de crédits visant l’égalité de genre ont été prévus. En PLF 2024, ce sont 45 000 € de crédits qui devront être mobilisés pour des actions de plaidoyer et de communication visant à faire valoir les positions françaises sur cette politique transversale.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 En 2022, les actions financées à ce titre ont promu l’égalité entre les femmes et les hommes à travers la mise en place de projets portant sur le genre et le changement climatique, le genre et le sport ainsi que par la promotion des femmes dans les filières scientifiques et par l’organisation de débats d’idées sur les droits des femmes.
 
@@ -9923,7 +9599,6 @@ Par ailleurs, Campus France s’est aussi engagé sur la thématique de l’éga
 Dans le cadre des actions menées par les opérateurs sur le terrain, les objectifs de la Stratégie sont également en cours d’intégration. Parmi les projets comprenant un volet en faveur de l’égalité femmes-hommes, nous pouvons mettre en valeur l’action de Canal France International (CFI). Ces dernières années,
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 349 DPT -->
 
 CFI a fait de l’égalité de genre un de ses axes privilégiés de travail dans les initiatives développées à l’international en lien avec des organisations de la société civile. Ciblant principalement les pays du Maghreb et du Moyen-Orient, ces partenariats visent à améliorer l’égalité des chances, l’émancipation et l’autonomie des filles et des femmes par les médias et la prise de parole dans l’espace public. En 2018, 5 projets portaient en priorité sur les liens entre genre et médias contre 15 projets en 2020. Certains partenariats s’inscrivent dans la durée comme le projet « Échos des voix féminines » au Maroc, en place depuis 2018. En Irak et au Yémen, le projet « Manaki » développe depuis 2019 des formations de sensibilisation sur les thématiques du genre et des droits des femmes et des séminaires autour du leadership au féminin. La création de la plateforme web Makanati.net, en partenariat avec l’organisation française Aide Humanitaire et Journalisme (AHJ), a permis de proposer aux femmes journalistes et essayistes un lieu sûr où elles peuvent s’exprimer librement sur des sujets liés aux femmes, à leur rôle dans la société dans son ensemble et dans les médias en particulier. D’autre part, le projet « Medialab Investigation » a soutenu en 2020 la réalisation d’un dossier sur les violences psychologiques à l’égard des femmes mené par une journaliste tunisienne.
 
@@ -9952,7 +9627,6 @@ L’action de protection des femmes fait partie intégrante des priorités en ma
 Lorsqu’une situation de violences est portée à la connaissance des services de ce ministère, ces derniers vont, avec toutes les précautions qui s’imposent face à ce type de situation, accompagner au mieux les victimes dans leurs démarches et leur apporter le soutien et l’assistance dont elles pourraient avoir besoin. La prise en charge ne peut naturellement pas être identique à celle proposée en France, les faits se déroulant à l’étranger et le traitement de ce type de situation pouvant être très variable selon les pays (pour un dépôt de plainte par exemple, pour la mise à l’abri de la victime ou même pour la prise en charge par des structures locales si elles existent). À cela s’ajoute la difficulté d’organiser le retour des victimes en France, si bien sûr elles en expriment le souhait, en raison des difficultés d’accès à ces femmes, des lois et règlements applicables sur place.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 S’agissant des mariages forcés, les services de ce ministère peuvent organiser le rapatriement de nos compatriotes concernés en liaison étroite avec les postes diplomatiques et consulaires, des associations locales spécialisées dans l’accueil des femmes victimes de violence et, éventuellement, les services judiciaires et sociaux en France.
 
@@ -9985,7 +9659,6 @@ Pour l’année 2023, le MTECT a renforcé la mobilisation des services dans la 
 Pour l’administration centrale l’investissement a été important dans le cadre de la mise en place des mesures interministérielles, de la mise en œuvre du protocole d’accord sur l’égalité entre les femmes et les hommes, et des engagements des labels égalité et diversité (index égalité, actions sur le recrutement, l’organisation d’évènements et d’un séminaire égalité, la rédaction du rapport social unique, le renouvellement du marché relatif au dispositif de signalement, …). Les référentes thématiques pour les actions de sensibilisation et de communication ont été maintenues et des référents égalité sont présents dans chacune des directions d’administration centrale (DAC). Ce sont l’équivalent de 5 ETP en AC de catégorie A et A+ qui sont consacrés à la conduite de la politique de l’égalité femmes hommes.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 351 DPT -->
 
 Pour les services déconcentrés, la présence et l’action des référents dans les services a été maintenue avec des quotités de travail allant de 10 à 15 %. Des référents égalité sont présents dans l’ensemble des services déconcentrés (DREAL, DIR(M), DEAL et DM). Ce sont l’équivalent de 5 ETP en SD (hors DDI et hors EP) en majorité de catégorie A et A+ qui œuvrent en faveur de l’égalité femmes hommes et assurent au niveau local l’animation de la thématique, la sensibilisation et la formation, l’organisation d’actions locales et l’application du protocole ministériel.
 
@@ -10018,7 +9691,6 @@ Dans le cadre des coopérations européennes et internationales, le pôle minist
 Le pôle ministériel veille à l’intégration transversale des enjeux de genre dans l’ensemble des enceintes internationales climat et biodiversité pertinentes (Convention-cadre des Nations unies sur les changements climatiques – CCNUCC, Convention pour la Diversité Biologique -CDB, Convention des Nations unies sur la lutte contre la désertification – CNULCD, G7, G20, etc.).
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Politique de l'égalité entre les femmes et les hommes DPT Promouvoir les droits des femmes à l’international PLF 2024 -->
 
 La France dispose d’un Point Focal National Genre et Changement Climatique en continu depuis 2017, qui promeut activement une approche intégrée du genre dans l’ensemble des politiques climatiques  : au niveau national, en se faisait le relais des engagements internationaux auprès des directions d’administration centrale concernées ; au niveau international, en veillant à ce que les considérations de genre soient prises en compte, défendues et promues par l’ensemble des négociateurs français et européens, en matière d’atténuation, d’adaptation, de moyens de mise en œuvre, etc.
 
@@ -10051,7 +9723,6 @@ Dans le cadre des COP, la France porte une vigilance particulière à la composi
 Sur le pavillon France, qui accueillera une trentaine d’évènements durant la COP 28 climat à Dubaï, la France s’est fixé un objectif de parité (minimum 40 % de femmes) au sein des panels, annoncé dès l’appel à candidatures comme condition sine qua non pour qu’une proposition d’évènement soit retenue dans la programmation.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Promouvoir les droits des femmes à l’international 353 DPT -->
 
 ##### Mise en valeur de l’égalité entre les femmes et les hommes dans les coopérations européennes et internationales
 
@@ -10070,7 +9741,6 @@ La stratégie définissant les orientations du Fonds Français de l’Environnem
 # Annexes
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Politique de l'égalité entre les femmes et les hommes DPT Annexes PLF 2024 -->
 
 ### Contrat d'objectif et de moyens des opérateurs
 
@@ -10111,7 +9781,6 @@ Cible : 15 % en moyenne sur la durée du COM
 Cible : 600 M€ par an à horizon 2022, en s’efforçant d’atteindre 700 M€ par an, sous réserve de la disponibilité de ressources en subventions suffisantes.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Annexes 357 DPT -->
 
 ##### FRANCE VOLONTAIRES
 
@@ -10154,7 +9823,6 @@ La promotion de l’égalité entre les femmes et les hommes a été érigée au
 L’agence s’attachera à marquer tous ses projets selon la règlementation du Comité d’aide au développement (CAD) de l’OCDE. Ce marquage repose sur un système de notation à trois valeurs (0, 1, 2) et qui sont déterminés après examen du projet, par des critères précis auxquels il doit répondre. Pour pouvoir noter un projet, l’agence procédera à une analyse genre systématique, et cela dès l’instruction du projet pour donner une orientation sur l’ensemble du projet.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Politique de l'égalité entre les femmes et les hommes DPT Annexes PLF 2024 -->
 
 L’agence s’attachera également à asseoir son positionnement dans le domaine du genre, y compris en renforçant la mobilisation de l’expertise et en fournissant un appui, en interne, aux différents départements thématiques.
 
@@ -10208,7 +9876,6 @@ Business France utilise des outils permettant d’égaliser le niveau de rémun�
 Des mesures spécifiques ont également été mises en place lors des négociations annuelles obligatoires afin de maintenir l’équité salariale et le cas échéant appliquer des mesures de rattrapage.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Annexes 359 DPT -->
 
 \2. La promotion d’un équilibre femmes/hommes à tous les niveaux de responsabilité
 
@@ -10237,7 +9904,6 @@ Faire vivre l’égalité professionnelle entre les femmes et les hommes et cons
 Le Cirad a poursuivi sa politique très volontariste en faveur de l’égalité professionnelle entre les femmes et les hommes, via les actions correctrices issues de l’accord d’entreprise dédié et la coordination du projet Gender-SMART(H2020) financé par la Commission européenne et qui s’est clôturé fin décembre 2022. L’établissement continuera à œuvrer au quotidien dans le but de lutter contre toute forme d’abus ou de discrimination faite aux femmes. Un binôme de référents « violences sexistes et harcèlement sexuel » a été nommé pour être le réceptacle d’alertes et le relais entre les personnels et la direction générale, pour régler les situations critiques. Les efforts sont poursuivis pour identifier, coacher et accompagner les femmes à la prise de postes à responsabilités. Par ailleurs, le Cirad a mis en place une communauté de pratiques « genre dans la recherche » qui mène une animation scientifique autour de ce thème dans les unités de recherche, avec l’objectif que la dimension « genre » soit mieux prise en compte dès le montage des projets de recherche et jusqu’à la valorisation de leurs résultats. D’une manière générale, le Cirad poursuivra, notamment dans le cadre de son nouveau schéma directeur pour l’optimisation des fonctions supports et les chantiers retenus pour la Direction des ressources humaines (DRH), ses actions visant à renforcer son engagement en faveur de la responsabilité sociétale et environnementale (RSE).
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Politique de l'égalité entre les femmes et les hommes DPT Annexes PLF 2024 -->
 
 ##### CAMPUS FRANCE
 
@@ -10278,7 +9944,6 @@ Campus France s’attachera à poursuivre la mise en œuvre des actions engagée
 - 2025 : Mise en œuvre d’au moins 80 % des actions prévues
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2024 Politique de l'égalité entre les femmes et les hommes Annexes 361 DPT -->
 
 ##### CANAL FRANCE INTERNATIONAL (CFI)
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -129,7 +128,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Aide publique au développement
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -154,7 +152,6 @@ En termes de moyens , la loi prévoit la programmation budgétaire de la mission
 En termes d’approche , la politique de développement est refondée sur une logique partenariale, de façon à construire une relation nouvelle avec les pays partenaires, notamment en Afrique, et à associer l’ensemble des acteurs concernés à la construction de notre action. La loi accorde toute leur place à l’ensemble des acteurs français du développement, notamment la société civile, les collectivités locales, la recherche, le secteur privé et les opérateurs dans une logique visant à bâtir une « équipe France du développement ». La loi renforce également le pilotage par l’État de la politique de développement, avec un rôle accru des ambassadeurs, chargés d’organiser et de présider, dans chacun des pays partenaires de la France, un conseil local du développement, nouvelle enceinte de concertation de l’ensemble des acteurs concernés et de l’élaboration de stratégies pays.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Aide publique au développement Mission 9 -->
 
 En termes de redevabilité et de transparence , dans un contexte de hausse des moyens, la loi améliore la redevabilité et la transparence de la politique de développement. Ainsi, elle prévoit la création d’une commission indépendante d’évaluation, placée auprès de la Cour des comptes et chargée d’évaluer l’efficience, l’efficacité et l’impact des stratégies, des projets et des programmes d’aide publique au développement, ainsi que d’une base de données unique regroupant l’ensemble des informations relatives à l’aide publique au développement bilatérale et multilatérale de la France. Comme demandé par la loi, le gouvernement transmettra par ailleurs au 1 er juin au Parlement le premier rapport annuel relatif à la politique de développement de la France.
 
@@ -179,7 +176,6 @@ Dans le cadre des opérations de traitement de la dette des pays pauvres (action
 En 2021, l’exécution des crédits (hors titre 2) s’est élevée à 2 547 M€ en CP, soit un montant légèrement supérieur à celui prévu en LFI (2 314 M€). Les autorisations d’engagement sont également supérieures à celles prévues en LFI (2 835 M € en exécution contre 2 609 M€ en LFI).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aide publique au développement Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 L’année 2021 a été marquée par le versement de la contribution au Fonds européen de développement (659  M€), aux organismes multilatéraux (Action 5 du P209 : 726 M€, dont 54,3 M€ pour les contributions à l’Organisation internationale de la Francophonie, 273 M€ de contributions volontaires aux Nations unies et 396 M€ de contributions volontaires, en particulier aux fonds verticaux. La coopération bilatérale a été mise en œuvre à travers le don-projet (763 M€, dont 592 M€ en CP versés à l’AFD au titre du don-projet), les crédits de gestion et de sortie de crise (229 M€), dont le fonds d’urgence humanitaire (130 M€) et l’aide alimentaire programmée (90 M€), les moyens attribués aux établissements partenaires (Expertise France, CFI, Institut Pasteur, CIRAD), l’attribution de bourses, le volontariat et la coopération décentralisée.
 
@@ -200,7 +196,6 @@ Sur le climat, la France consacre près de 2,7 Md€ d’APD bilatérale à l�
 La France a renforcé son soutien aux pays les moins avancés, parmi les plus vulnérables et les plus fragiles , via ses contributions aux guichets concessionnels de la Banque mondiale et de la Banque africaine de développement. La France a en particulier augmenté de 10 % sa contribution sur 2020-2023 à l’Association internationale de développement (IDA), guichet de la Banque mondiale pour les pays les plus pauvres et le plus grand fonds concessionnel. Cela s’est traduit par une augmentation de 36 % de l’APD allouée aux PMA sur la période 2014-2019 (de 1,9 Md€ à 2,6 Md€). En 2020, les PMA sont destinataires de 19 % de l’APD bilatérale de la France, soit 1,8 Md€ (contre 1,3 Md€ en 2019).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Aide publique au développement Mission 11 -->
 
 <!-- tableau id=p011-t218 pages=11 -->
 - **Titre** : FONDS DE SOLIDARITÉ POUR LE DÉVELOPPEMENT
@@ -248,7 +243,6 @@ Au 31 décembre 2021, le solde du FSD est de 19,02 M€, en légère augmentati
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide publique au développement Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 TOTAL DÉPENSES 738,08 663,30
 
@@ -281,7 +275,6 @@ TOTAL DÉPENSES 738,08 663,30
 [^1]: [1] https://www.diplomatie.gouv.fr/IMG/pdf/releve_de_conclusions_du_comite_interministeriel_de_cooperation_internationale_et_du_developpement_-_08.02.2018_cle4ea6e2-2.pdf
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Aide publique au développement Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -320,7 +313,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aide publique au développement Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -354,7 +346,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Aide publique au développement Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -406,7 +397,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 110 : Aide économique et financière au développement
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -431,7 +421,6 @@ Le programme 110 a la charge du volet économique et financier des grands fonds 
 Le programme 110, dont le niveau d’exécution 2021 s’établit à 1 217,5 M€ en AE et 1 453,2 M€ en CP (soit respectivement une baisse de 68 % et une hausse de 23 % par rapport à 2020), traduit ces objectifs en trois actions, en intégrant les spécificités économiques et financières de l'action du ministère. Il inclut des crédits destinés aux institutions financières internationales, en particulier aux banques multilatérales de développement (action 1 « Aide économique et financière multilatérale » pour 189,9 M€ en AE et 1 007,2 M€ en CP), des crédits d’aide bilatérale (action 2 « Aide économique et financière bilatérale » pour 1 027,6 M€ en AE et 348,7 M€ en CP), notamment des crédits de bonifications destinés à rendre les prêts de l’Agence française de développement (AFD) moins coûteux pour les pays emprunteurs, ainsi que des crédits destinés à l’assistance technique, et enfin des crédits finançant des annulations de dette bilatérales et multilatérales, souvent décidées il y a plusieurs années mais continuant de produire leurs effets (action 3 « Traitement de la dette des pays pauvres » pour 97,3 M€ en CP).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Bilan stratégique Programme n° 110 19 -->
 
 Au niveau multilatéral, l’année 2021 a été marquée par l’annonce lors du One Planet Summit de la hausse de la contribution de la France à la reconstitution du Fonds international de développement agricole (FIDA) et une contribution au Catastrophe Containment and Relief Trust (CCRT), du Fonds monétaire international (FMI), pour atténuer le choc que constitue la pandémie de Covid-19 en réduisant le service de la dette auprès du FMI des pays les plus pauvres. Dans la continuité de l’annonce du sommet du G7 de Biarritz de faire de l’égalité femmes-hommes une priorité, de nouvelles contributions ont été engagées en faveur de l’inclusion financière des femmes en Afrique en 2021. Enfin, le programme a financé une contribution au Fonds fiduciaire pour le financement de la reconstruction du port de Beyrouth (Liban).
 
@@ -456,7 +445,6 @@ S’agissant de la concentration géographique, les contributions versées aux g
 S’agissant des priorités thématiques et notamment de la lutte contre le changement climatique, cinq ans après la signature de l’Accord de Paris, les grandes banques et fonds multilatéraux de développement s’efforcent de consacrer une part plus importante de leur financement pour répondre à la menace du changement climatique. L’engagement d’assurer une activité compatible avec l’Accord de Paris a également été demandé au groupe AFD.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -479,7 +467,6 @@ S’agissant des priorités thématiques et notamment de la lutte contre le chan
 ##### INDICATEUR 2.3 : Frais de gestion du programme 110
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Aide économique et financière au développement Programme n° 110 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -535,7 +522,6 @@ L’AFD finance les prêts concessionnels qu’elle octroie dans les États étr
 (iii)  la ressource à condition spéciale (RCS), correspondant à des prêts du Trésor d’une durée de 30  ans au taux de 0,25 %, sur le programme 853 du compte de concours financiers « Prêts aux États étrangers ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 Objectifs et indicateurs de performance PLR 2021 -->
 
 La ressource de marché seule permet de financer des prêts à conditions de marché. Les crédits de bonification permettent d’abaisser le taux de sortie du prêt, en réduisant sur toute la durée du prêt les échéances en intérêt dues par le bénéficiaire. La RCS procure un avantage financier à l’AFD qui est fonction de la différence entre son taux de refinancement sur les marchés et 0,25  % (avantage que l’on mesure en comparant ce taux fixe de 0,25 % au taux de référence à 10 ans, le TEC 10) ; cet avantage peut être répercuté sur le bénéficiaire sous forme d’un « équivalent-bonification » du taux d’intérêt.
 
@@ -587,7 +573,6 @@ Cet indicateur rapporte le montant de prêts octroyés par le l’AFD avec un co
 Le contrat d’objectifs et de moyens (COM) 2020-2022 de l’AFD fixe une cible de 50 % de financements présentant un co-bénéfice climat, en considérant l’ensemble des financements du Groupe: AFD et Proparco, en prêts et dons. L’indicateur 1.4, ici, a un périmètre plus restreint que celui du COM car il concerne i) l’AFD seulement et ii) les prêts uniquement (la redevabilité budgétaire ici portant sur le programme  110). À partir du PAP 2022, l’indicateur 1.4. et la cible de 50 % qui lui est associée dans les documents budgétaires au Parlement, intègreront Proparco pour être plus aligné au COM.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Aide économique et financière au développement Programme n° 110 23 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -624,7 +609,6 @@ En 2021, la part des ressources subventionnées des fonds multilatéraux consacr
 Le contrat d’objectifs et de moyens (COM) 2020-2022 de l’AFD précise que 85 % du coût pour l’État des financements de l’AFD doivent être à destination de l’Afrique et du Moyen-Orient. L’indicateur 1.2. et la cible de 70  % qui lui est associée déclinent cet objectif pour l’activité de prêts uniquement, qui est par nature moins concentrée sur les pays prioritaires (PP), donc sur l'Afrique, que l’activité de dons.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 Objectifs et indicateurs de performance PLR 2021 -->
 
 La réalisation 2021 est conforme à la cible anticipée en raison d’une reprise de l’activité du Groupe AFD traditionnellement orientée sur l’Afrique suite à une année 2020 particulière.
 
@@ -676,7 +660,6 @@ La santé figure parmi les indicateurs de performance du P110 depuis le projet d
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Aide économique et financière au développement Programme n° 110 25 -->
 
 ##### Indicateur 1.4 - Part des prêts de l'AFD qui sont affectés aux priorités thématiques du CICID
 
@@ -721,7 +704,6 @@ Aussi le coût-État calculé pour une année donnée (à partir des montants de
 À partir de 2020, cet indicateur est modifié (le réalisé 2019 repose sur l'ancienne méthodologie). Il mesure l'impact en APD des bonifications apportées à l’AFD pour prêter aux pays en développement. L’OCDE a fait évoluer sa méthodologie de calcul de l’APD générée par des prêts pour mieux prendre en compte les différences de situations financières entre contreparties bénéficiaires et diminuer l’incitation à octroyer d’importants montants à des pays émergents plutôt que des montants plus faibles et plus bonifiés à des contreparties plus fragiles. L’ancien indicateur d’effet de levier correspondait à l’ancienne comptabilisation de l’APD uniquement basée sur le volume. Ce nouvel indicateur est plus vulnérable à des facteurs exogènes comme les taux d’intérêts.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -772,7 +754,6 @@ Cependant, les coûts administratifs des fonds multilatéraux de développement 
 L'indicateur vise à évaluer le montant des frais administratifs qu’engagent les banques et fonds multilatéraux de développement auxquels la France contribue pour assurer leurs interventions. Cela étant dit, une interprétation très prudente doit être faite des variations à la hausse ou la baisse de l’indicateur. Une valeur en hausse indique soit une croissance plus importante des frais de gestion proportionnellement à celle du montant des engagements totaux de l’institution, soit une baisse du montant total des engagements, à frais de gestion constants. La stabilité du ratio est au minimum souhaitée : elle indique que le montant des frais de gestion augmente au même rythme que celui des engagements de l’institution.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Aide économique et financière au développement Programme n° 110 27 -->
 
 À noter enfin qu’une part importante des frais de gestion ici calculés et affichés ne sont pas portés par nos contributions mais payés par les clients eux-mêmes, par exemple via les intérêts qu’ils payent sur les prêts concessionnels.
 
@@ -816,7 +797,6 @@ En 2021, le taux de satisfaction des projets jugés satisfaisants est de 73 %, 
 Dans le cadre de la volonté du gouvernement d'une aide plus transparente et efficace, avec pour objectif une redevabilité accrue sur les résultats des projets, il apparaît nécessaire de maintenir les frais de gestion sur le canal multilatéral a un niveau relativement faible. La réalisation 2021 de 12 %, proche de la cible, affiche une stabilité avérée.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -859,7 +839,6 @@ Dans le cadre de la volonté du gouvernement d'une aide plus transparente et eff
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 29 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -894,7 +873,6 @@ Dans le cadre de la volonté du gouvernement d'une aide plus transparente et eff
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p030-t222 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -917,7 +895,6 @@ Dans le cadre de la volonté du gouvernement d'une aide plus transparente et eff
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 31 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -948,7 +925,6 @@ Dans le cadre de la volonté du gouvernement d'une aide plus transparente et eff
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -975,7 +951,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 33 -->
 
 ## Justification au premier euro
 
@@ -1019,7 +994,6 @@ Lors de l’examen au Parlement, le P110 a fait l’objet d’un amendement pré
 L'annulation des autorisations d'engagement (AE) en loi de finances rectificative du 1er novembre 2021 pour un montant de 95,4 M€ sur les crédits hors titre 2 s'explique par l'actualisation à la baisse du besoin de bonifications des prêts de l'Agence française de développement (AFD) aux États étrangers liée au maintien d'un environnement de taux très bas et à un plan d'activité 2021. À cela s'ajoutent également des économies réalisées lors de la négociation des initiatives en faveur des femmes AFAWA, auxquelles s'est ajouté un taux de change favorable. Enfin,  une actualisation à la baisse de différents dispositifs tels que la contribution à la fondation américaine Conservation International, ou la rémunération AFD.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 Le programme 110 a bénéficié d'une ouverture de crédits de paiement (CP) en loi de finances rectificative du 1er novembre 2021 pour un montant de 7,46 M€ afin de prendre en charge un versement au bénéfice du Fonds vert pour le climat initialement prévu à partir du Fonds de solidarité pour le développement (FSD). Compte tenu de la crise sanitaire, les recettes de la taxe de solidarité sur les billets d'avions affectées au FSD se sont révélées moindres (150,4 M€ pour un plafond de 210 M€).
 
@@ -1035,7 +1009,6 @@ Le programme 110 a bénéficié d'une ouverture de crédits de paiement (CP) en 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 35 -->
 
 <!-- tableau id=p035-t164 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1069,7 +1042,6 @@ Le programme 110 a bénéficié d'une ouverture de crédits de paiement (CP) en 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 Compte tenu des engagements pluriannuels du programme 110 (fonds multilatéraux, bonifications pour les prêts aux États étrangers de l’Agence française de développement), le montant annuel des crédits de paiement (CP) n’est jamais égal au montant annuel des autorisations d’engagement (AE). Pour un certain nombre d'engagements, les paiements s’étalent sur plusieurs années, ce qui explique les besoins de CP relatifs à des AE antérieures à l’année considérée.
 
@@ -1078,7 +1050,6 @@ Prévision de couverture sur les prochains exercices des engagements à couvrir 
 Note : l’écart avec le montant indiqué ci-dessus (8 686,4 M€) s’explique par le retraitement des décaissements à venir sur l’IFFIm, qui sont effectués depuis le Fonds de solidarité pour le développement depuis 2017 alors que les AE correspondantes ont été consommées sur le programme 110 en 2007. Ces AE font l’objet de retraits d’engagement au fur et à mesure des décaissements (cf. partie « Justification au premier euro »).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -1114,7 +1085,6 @@ Note : l’écart avec le montant indiqué ci-dessus (8 686,4 M€) s’expli
 Depuis la conférence internationale des donateurs pour l’État palestinien organisée à Paris en novembre 2007, la France a versé des aides budgétaires à l’Autorité palestinienne, en particulier via le fonds fiduciaire de la Banque mondiale « Palestinian Recovery and Development Plan Multi-donor Trust Fund » (PRDP-TF), qui accompagne le plan de réformes et de développement de la Palestine. Depuis 2019, la contribution du ministère de l’économie, des finances et de la relance (MEFR) est budgétée sur le programme 110 à hauteur de 8 M€ par an et versée au PRDP-TF.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 39 -->
 
 ##### 2. CONTRIBUTION À DES FONDS SECTORIELS
 
@@ -1141,7 +1111,6 @@ Des contributions pour des actions similaires à des organismes régionaux de ty
 Le FMI a établi neuf centres régionaux d'assistance technique, dont trois au Moyen-Orient (METAC) et six en Afrique (AFRITAC). Ils aident les États à renforcer leurs moyens humains et institutionnels pour concevoir et mettre en œuvre des politiques favorisant la croissance et le recul de la pauvreté. Ils organisent par ailleurs des formations à l'attention des fonctionnaires des pays membres par l'intermédiaire d'un réseau de sept programmes régionaux de formation.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 ###### Middle East Regional Technical Assistance Center (METAC)
 
@@ -1166,7 +1135,6 @@ Un engagement de 6 M€ a été signé fin 2017, soit 1,2 M€ de CP sur cinq 
 Ainsi, 1,2 M€ ont été décaissés en 2021 au titre de l'engagement de 2017, et 2,5 M€ au titre de l'engagement de 2020.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 41 -->
 
 ###### Initiatives en faveur de la mobilisation des ressources intérieures – Action multilatérale : 2 M€ en AE et 6 M€ en CP
 
@@ -1195,7 +1163,6 @@ Un engagement a été réalisé en 2020 pour 5,5 M€. Après un premier décai
 Le Debt Management Facility (DMF) est un fonds fiduciaire multi-donateurs qui soutient la mise en œuvre et la montée en gamme du programme de travail sur la gestion de la dette de la Banque mondiale dans les pays à faible revenu. Ses interventions portent sur le renforcement des capacités institutionnelles d’évaluation, de suivi et gestion des risques liés au portefeuille de la dette publique, de planification de stratégie d’endettement à moyen-terme, d’amélioration de la transparence afin de garantir l’accès à long-terme des pays ciblés aux marchés de capitaux internationaux. L’ensemble des pays francophones d’Afrique subsaharienne ont fait l’objet d’un programme de diagnostic et d’évaluation de la gestion de la dette publique entre 2007 et 2014. Une contribution de la France au DMF s’inscrit dans le renforcement des initiatives sur l’ensemble du continuum de la gouvernance des finances publiques. La maîtrise de l’endettement public et une meilleure mobilisation des ressources vont de pair pour financer une croissance inclusive et durable en Afrique subsaharienne.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 Un engagement de 3 M€ en 2020 a eu lieu. Un premier décaissement de 1,5 M€ est intervenu en 2021.
 
@@ -1216,7 +1183,6 @@ Quatre mois après l’explosion du 4 août qui a dévasté le port de Beyrouth,
 La Banque mondiale, en lien avec l’UE et les Nations unies, a proposé un cadre stratégique «  Reform, Recovery and Reconstruction Framework » (3RF) pour répondre aux besoins urgents de la population et qui poursuit trois priorités  : i) le relèvement socio-économique ; ii) le soutien aux réformes de court et moyen termes nécessaires au relèvement et à la reconstruction ; iii) le renforcement des capacités de coordination, de supervision et de redevabilité dans le cadre du 3RF.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 43 -->
 
 À cet effet, un fonds fiduciaire a été créé pour recueillir les fonds des donateurs en appui au déploiement du cadre 3RF : Lebanon Financing Facility for Reform, Recovery and Reconstruction Multi-Donor.
 
@@ -1237,7 +1203,6 @@ Dans le cadre de la présidence française du G7 et à la suite d’importants i
 - Un versement au fonds Natural Capital Lab (8 M€ en CP) : la convention établissant ce fonds, signée entre la France et la BID, prévoit le paiement d’une contribution de 24 M€ en trois tranches égales de 8 M€ en 2020, 2021 et 2022. Les secteurs prioritaires d’action du Natural Capital Lab sont la lutte contre la déforestation, la transition vers une agriculture responsable et la préservation de la biodiversité. Face à l’urgence de la situation en Amazonie, il est prévu de cibler son action sur la protection de la forêt amazonienne ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 - une contribution apportée à l’ONG Conservation International (CI) de 13 M€ en AE: avec un premier décaissement de 6,5 M€ en 2021. Cette contribution vient compléter une première contribution de la France, apportée au projet « Nos Forêts Futures », destiné à la préservation des forêts tropicales.
 
@@ -1256,7 +1221,6 @@ En 2021, le programme 110 a pris en charge un versement supplémentaire de 47,16
 Le Fonds multilatéral de mise en œuvre du protocole de Montréal (FMPM) est l’outil financier de ce protocole visant à éliminer les substances appauvrissant la couche d’ozone. Il appuie les pays en développement dans leurs démarches de mise en conformité liées à ce protocole. Depuis l’adoption de l’Amendement de Kigali en octobre 2017, le mandat du Protocole de Montréal a été élargi à la lutte contre l'usage des hydrofluorocarbures (HFC), fluides utilisés en remplacement des substances appauvrissant la couche d’ozone mais ayant un très fort pouvoir de réchauffement climatique. Le Protocole de Montréal est reconnu comme l’un des accords multilatéraux pour l’environnement les plus efficaces grâce à un calendrier de réductions fixé et des financements liés à ces réductions. La 10 ème reconstitution du Fonds a été conclue en 2017, avec un budget de 540 M$ dont 500 M$ de nouvelles contributions pour la période 2018-2020. Les contributions des États Parties sont calculées sur la base du barème des quotes-parts de l’ONU qui est ajusté dans le cadre du Protocole de Montréal. Pour la période 2021-2023, les premières estimations du groupe d’experts chargés de la reconstitution prévoient une enveloppe maximale de 809 M$ (cette étude est encore en cours et devrait être finalisée en 2022). Compte tenu de la quote-part française pour le prochain cycle fixée à 7,27  % et un taux de change légèrement moins favorable que lors de la précédente reconstitution, la contribution française estimée ne devait pas dépasser 60 M€ sur trois ans.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 45 -->
 
 En raison des circonstances exceptionnelles liées à la pandémie, les négociations portant sur la nouvelle reconstitution concernant le FMPM pour la période 2021-2023, n'ont pu être finalisées en 2021. Le montant définitif pour cette période ne devrait être connu qu’en 2022 au plus tôt. Afin d’assurer une trésorerie suffisante au Fonds et permettre une continuité de son fonctionnement, il a été décidé lors de la 4 ème réunion extraordinaire des Parties  le 21 mai 2021, que les pays le souhaitant pouvaient verser le montant d’une échéance annuelle correspondant à la reconstitution précédente de la période 2018-2020. La France a utilisé cette possibilité et contribué à hauteur de 11,3 M€ en 2021. Ce montant correspond à une avance sur la contribution pour l’année 2021, sans préjuger du montant final de la reconstitution 2021-2023.
 
@@ -1269,7 +1233,6 @@ La place du secteur privé pour le développement est devenue un thème central 
 ###### Initiative G7 sur l’inclusion numérique financière des femmes : 7,9 M€ en AE et 6 M€ en CP
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 Dans le cadre de la présidence française du G7, une contribution de la France à des initiatives en faveur de l’inclusion numérique financière des femmes en Afrique a été annoncée en juillet 2019. La France s'est engagée à contribuer à hauteur de 25 M$ sur trois ans à plusieurs initiatives complémentaires (infrastructures, identification digitale, recherche, réglementation) pour améliorer l’égalité femmes hommes sur le sujet. Les fonds concernés sont les suivants :
 
@@ -1290,7 +1253,6 @@ L’UNCDF est un fonds des Nations unies. Dans le cadre de son mandat de fournit
 Le J-PAL, Laboratoire d'Action contre la Pauvreté, est un réseau de 194 chercheurs affiliés dans 62 universités du monde entier. Leur mission consiste à lutter contre la pauvreté en veillant à ce que les politiques sociales s'appuient sur des preuves scientifiques. Les financements sont fléchés vers un programme déjà actif, intitulé Digital identification and finance initiative in Africa (DigiFI). Cette initiative permet de collecter des données désagrégées par genre, et de réaliser des études afin de s’assurer que les réformes ne laissent pas de côté les femmes les plus pauvres. La contribution française permet de financer des évaluations, d’octroyer des bourses à des chercheurs africains et de recruter un policy manager chargé de coordonner les activités de recherche pour l’Afrique francophone. Un engagement de 2 M$ a été réalisé en 2020 avec un premier décaissement de 1,3 M$ (1,1 M€) en 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 47 -->
 
 ###### Fonds d’aide au commerce : 6,0 M€ en AE et 2,0 M€ en CP
 
@@ -1311,7 +1273,6 @@ Cette contribution a été complétée d’une garantie de 45 M€ (déjà vot
 ###### Contribution volontaire au CAD OCDE – TOSSD : 1 M€ en AE et 0,45 M€ en CP
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 Le TOSSD ("Total Official Support for Sustainable Development" ou "Soutien Public Total au Développement Durable") est un nouvel indicateur qui vise à recenser les dépenses publiques bénéficiant aux pays en développement et contribuant au développement durable. La première collecte annuelle de données a eu lieu en 2020 sur les flux 2019. Le TOSSD correspond au souhait de moderniser la mesure de l'aide en prenant en compte un périmètre de ressources plus large (flux privés mobilisés, flux non concessionnels, dépenses en faveur de biens et défis publics mondiaux etc.), en permettant à tous les pays donateurs de déclarer, et en vérifiant la comptabilité des ressources de l'Agenda 2030. Les instructions ont été élaborées par un groupe de travail international. L'indicateur a été porté par les pays du G7 dans le cadre de la présidence française du G7, qui en ont reconnu l'utilité (notamment pour l'augmentation de la transparence sur les flux bénéficiant aux pays en développement).
 
@@ -1330,7 +1291,6 @@ Le ministère de l’économie, des finances et de la relance s’est engagé à
 La facilité financière internationale pour la vaccination (IFFIm) est une initiative lancée conjointement par le Royaume-Uni et la France en 2006. Elle doit permettre de lever plus de 6 Md$ d’ici 2026, via des émissions obligataires, pour financer des programmes de vaccination et de renforcement des capacités des systèmes sanitaires dans les pays éligibles au soutien de la Global Alliance for Vaccination and Immunisation (GAVI). Les opérations de vaccination permises par cet instrument de financement sont conduites par GAVI et les fonctions de gestion de l’IFFIm sont confiées à la Banque mondiale.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 49 -->
 
 L’engagement de la France à ce mécanisme innovant de financement de l’aide publique au développement (à hauteur de 30 % du montant total des émissions de l’IFFIm au cours des 20 prochaines années) a été pris en marge de la Conférence de Paris sur les financements innovants du développement en 2006. La France est ainsi le deuxième plus important contributeur à cette initiative après le Royaume-Uni, les autres contributeurs étant l’Italie, l’Espagne, la Norvège, la Suède, les Pays-Bas, l’Afrique du Sud, l’Australie et le Brésil.
 
@@ -1351,7 +1311,6 @@ Le soutien de la France à ces facilités a pris jusqu’ici la forme de prêts 
 S’agissant d’une opération menée par l’AFD pour le compte de l’État, en application de l’article R.  513-29 du code monétaire et financier, l’État verse à l’AFD des bonifications, pour couvrir le coût de l’opération. Ce coût correspond à la différence entre le coût de la ressource levée par l’AFD sur les marchés financiers et celui de la ressource prêtée au FMI en droits de tirages spéciaux (DTS). L’estimation du montant de bonifications à verser à l’AFD dépend de l’évolution des taux d’intérêt et de change des différentes devises composant le DTS (euro, livre sterling, dollar, yen, et renminbi depuis le 1er octobre 2016).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 La consommation des crédits concernant les bonifications FRPC s’élève en 2021 à 1,24 M€ (contre 3,1 M€ prévus en LFI) en raison principalement de la volatilité des taux et des cours des devises du panier constituant le DTS. Cette marge a pu être redéployée au sein du programme 110. Pour rappel, le prêt au FMI est réalisé en DTS et l’évolution du coût des bonifications est dépendante (i) des conditions de financement de l’AFD, (ii) de l’évolution du panier de devises constituant le DTS et (iii) du taux de change des devises formant le DTS par rapport à l’euro.
 
@@ -1372,7 +1331,6 @@ Dans le cadre de la reconstitution du Fonds vert pour le climat pour la période
 ###### Bonifications du prêt de l'AFD au Fonds international de développement agricole (FIDA) : 0,6 M€
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 51 -->
 
 La France a annoncé en février 2018 lors du conseil des gouverneurs sa contribution à la 11 e reconstitution du Fonds de développement agricole (FIDA-11) qui se compose d’un don de 46,6 M$ (36 M€) et d’un prêt très concessionnel de 50 M€ à taux 0.
 
@@ -1401,7 +1359,6 @@ Fin 2019, la 19e reconstitution (AID-19) a mobilisé un montant record de 82 Md
 Pour l’AID-19, la France a annoncé lors de la conférence de reconstitution une contribution de 1  631 M$ entièrement en dons, se maintenant au 5e rang des contributeurs — derrière le Royaume-Uni (1er donateur avec 3 894 M$), le Japon, les États-Unis et l’Allemagne. Les priorités françaises ont bien été prises en compte dans le cadre de ces négociations où, notamment, l’action en faveur du Sahel augmenterait de 30 % par rapport à celle de l’AID-18 et où croîtrait significativement la part des financements contribuant à la lutte contre le changement climatique (cible d’un minimum de 30 % des financements).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 En tenant compte de la couverture de change et du calendrier de paiement accéléré en trois ans (qui génère un crédit d’accélération), cette contribution a été engagée pour un montant de 1 335,4 M€ en 2020. En 2021 a eu lieu le premier décaissement pour un montant de 453,96 M€.
 
@@ -1424,7 +1381,6 @@ En tenant compte de la couverture de change et du calendrier de paiement accél�
 ###### Fonds asiatique de développement (FAsD) : 10,09 M€ en CP
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 53 -->
 
 Le Fonds asiatique de développement (FAsD) constitue le guichet en dons de la Banque asiatique de développement (BAsD), institution financière multilatérale pour le développement dont l’objectif est de soutenir le développement économique et social des pays d'Asie et du Pacifique. Le capital de la BAsD est détenu par 66 États membres, dont 47 de la zone Asie-Pacifique et 19 pays extérieurs.
 
@@ -1445,7 +1401,6 @@ En 2020, le FIDA a soutenu 45 projets et programmes (dont 4 nouveaux) dans 24 pa
 Dans le cadre de la onzième reconstitution (FIDA-11) pour 2019-2021, la France a apporté une contribution stable en dollars de 46,6 M$ (35,9 M€) et un prêt à des conditions très concessionnelles de 50 M€ réalisé par l’AFD pour le compte de l’État et dont le programme 110 fournit les crédits de bonifications (l’élément-don est d’environ 21  M€). Avec ces contributions, la France est revenue parmi les six premiers contributeurs du FIDA, en cohérence avec la forte adéquation du FIDA avec les priorités françaises. Les CP 2021 de 11,66 M€ correspondent au paiement de la dernière tranche de la contribution en don à FIDA 11.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 Conformément aux promesses faites par le Président de la République lors du One Planet Summit de janvier 2021, la France a annoncé, lors dernière réunion de la 12ème reconstitution des ressources du FIDA en février 2021, une augmentation de 50 % de sa contribution. Un engagement de 85,6 M€ a ainsi été réalisé en 2021.
 
@@ -1481,7 +1436,6 @@ Certaines actions bilatérales financées par le programme 110 sont mises en œu
 ###### Rémunération de l'Agence française de développement (AFD) : 2,8 M€ en AE et 3,1 M€ en CP
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 55 -->
 
 Conformément à l’article R. 513-29 du code monétaire et financier, les opérations réalisées par l’AFD pour le compte de l’État et aux risques de celui-ci sont financées sur le budget de l’État. Cette dotation couvre la rémunération de ces opérations, dont les modalités sont fixées par la convention-cadre État/AFD du 20 juillet 2021 et par des conventions spécifiques :
 
@@ -1506,7 +1460,6 @@ La direction des activités institutionnelles de Natixis (Natixis-DAI) reçoit u
 Les crédits concernés par cette ligne servent principalement à rémunérer les missions d'expertise, réalisées par des experts indépendants, dans le cadre de l’évaluation préalable des projets pour lesquels un financement par Prêt du Trésor, voire exceptionnellement par le Fonds d’étude et d’aide au secteur privé (FASEP), est sollicité. Ils peuvent également être utilisés pour rémunérer un prestataire (conseil technique, financier ou autre) en appui au bon déroulement du projet.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 En 2021, les prêts du Trésor ont progressé de 168 % par rapport à 2020 pour atteindre 853 M€ d’engagements (hors apurement) contre 318 M€ en 2020. Cette augmentation n’a toutefois pas engendré de hausse significative du nombre des d’expertises avant lancement des projets en raison de la crise sanitaire qui a fortement limité les déplacements. Le coût individuel des évaluations préliminaires traduit le souci de réaliser au plus juste prix des opérations indispensables à une prise de décision éclairée.
 
@@ -1525,7 +1478,6 @@ Une évaluation dure plusieurs mois et se déroule souvent sur deux exercices bu
 Par ailleurs, dans le contexte de la hausse des moyens consacrés à l’aide publique au développement depuis 2019, la mise en place d’une politique ambitieuse d’évaluation contribue à mieux rendre compte des résultats et de l’impact de notre action. Ainsi, la loi n° 2021-1031 du 4 août 2021 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales prévoit la création d’une Commission indépendante d’évaluation de la politique de développement solidaire et de lutte contre les inégalités mondiales. Une dotation de 3  M€ en AE et en CP était initialement prévus en 2021. La mise en place effective de la commission n’ayant pas encore eu lieu, ces crédits n'ont pas été consommés.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 57 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1546,7 +1498,6 @@ Ces crédits contribuent au financement des activités de prêt de l’AFD. S’
 S’agissant de l’activité de prêt, cet objectif conduit à réserver les outils de prêt les plus concessionnels (consommant le plus de bonifications) à un groupe de pays pauvres prioritaires, principalement situés en Afrique subsaharienne francophone conformément à nos partenariats différenciés. L’AFD est autorisée à intervenir dans des pays émergents
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 (Chine, Inde, Indonésie, Philippines, Brésil, Mexique, Colombie, etc.) uniquement sous forme de prêts faiblement voire, pour les grands pays émergents, non bonifiés.
 
@@ -1577,7 +1528,6 @@ Le FFEM a été reconstitué dans la loi de finances 2019 pour la période 2019-
 ###### Aides budgétaires globales bilatérales : 60,0 M€ en AE et en CP
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 59 -->
 
 Les aides budgétaires globales (ABG) visent à apporter un soutien budgétaire de stabilisation macroéconomique ou un appui aux stratégies nationales ou régionales de développement. Elles bénéficient essentiellement à des pays et institutions d’Afrique subsaharienne. On distingue deux types d’ABG : les aides budgétaires globales bilatérales, dont l’objectif est prioritairement d’apporter un soutien budgétaire à des États confrontés à des chocs macroéconomiques (qu’il s’agisse par exemple de chocs climatiques, sécuritaires ou sur les termes de l’échange), et les aides budgétaires globales aux institutions régionales de développement (à l’instar des Commissions de l’Union économique et monétaire ouest-africaine et de la Communauté économique et monétaire d’Afrique centrale), dont l’objectif est d’accompagner des stratégies de développement et de soutenir l’intégration régionale. Les aides budgétaires globales ont été prioritairement mobilisées ces dernières années pour des États du Sahel.
 
@@ -1602,7 +1552,6 @@ Pour que le projet puisse se matérialiser et que les engagements financiers des
 Une chaire de recherche dédiée aux travaux d’Esther Duflo et Abhijit Banerjee a été créée en 2021 au sein de la Fondation PSL (du nom du groupe universitaire), fondation de droit privé, qui a en charge sa gestion administrative et financière. Les travaux des deux chercheurs menés dans ce cadre seront de plusieurs ordres : poursuite des travaux menés par le J-PAL (Abdul Latif Jameel Poverty Action Lab, laboratoire de recherche pour la lutte contre la pauvreté), en s’appuyant notamment sur des techniques innovantes d’évaluation de politiques publiques ; publications ; conférences et séminaires d’économie du développement ; réflexions sur l’évaluation des modèles politiques et économiques dans le contexte de la pandémie de Covid-19.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 Le soutien à ces travaux (5 M€ en AE et 0,38 M€ de CP en 2021) a vocation à développer le rayonnement de la recherche française en matière d’économie du développement. Le versement initialement prévu de 1 M€ de CP en 2021 a été réparti entre 2021 (0,38 M€) et 2022 (0,62 M€).
 
@@ -1621,7 +1570,6 @@ Comme en 2020, l’année 2021 a enregistré une forte demande de FASEP qui devr
 ###### Fonds d’expertise technique et d’échange d’expériences (FEXTE) : 30 M€ en AE et 6 M€ en CP
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 61 -->
 
 Le Fonds d’expertise technique et d’échange d’expériences (FEXTE) a été créé en 2013 dans un contexte de recentrage et de recherche d’une plus grande efficacité de l’aide au développement française. Cet outil financier a pour finalité de répondre aux demandes et besoins d’expertise française des pays émergents et des pays à revenu intermédiaire à croissance rapide, tout en créant les conditions favorables aux intérêts économiques français. Il permet ainsi de financer des programmes de coopération technique tels que de l’assistance technique résidente, de l’expertise court terme, des actions de formation, des partenariats stratégiques entre institutions publiques, etc., sur un champ sectoriel prioritaire, comme la croissance verte et solidaire ou la gouvernance économique et financière. Le FEXTE vise in fine à établir un environnement institutionnel, normatif et technique propice au choix d’une offre française, dans des secteurs où ses avantages comparatifs sont établis.
 
@@ -1638,7 +1586,6 @@ Du fait notamment du report du nouveau sommet Afrique France, les annonces cons�
 L’EPIC Expertise France a été créée le 1er janvier 2015 par fusion de six opérateurs publics (ADETEF — qui bénéficiait déjà d’une subvention sur le P110 —, ADECRI, FEI, GIP Esther, GIP International et GIP SPSI6). En application de l’article 11 de loi n° 2021-1031 du 4 août 2021 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales, l’EPIC est transformé, le 1er janvier 2022, en société par action simplifiée dénommée « Expertise France » dont le capital est entièrement détenu par l’Agence française de développement. Opérateur public de référence pour l’expertise technique internationale française, la société Expertise France participe à des missions d’intérêt public au service de la politique extérieure, de développement, d’influence et de diplomatie économique de la France. Expertise France a vocation à apporter aux pays partenaires une expertise pour la mise en place de politiques publiques dans de nombreux domaines (développement durable, gouvernance économique et financière et droits humains, emploi, santé etc.). Son rapprochement avec l’Agence française de développement permettra de construire une offre française d’aide au développement plus complète et cohérente.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 À la suite de la signature du nouveau contrat d’objectifs et de moyens (COM) liant Expertise France à ses tutelles sur la période 2020-2022, la dotation d’Expertise France sur le programme 110 se décline de la manière suivante :
 
@@ -1657,7 +1604,6 @@ En 2021, Expertise France a consommé 6,1 M€ en AE et 4,5 M€ en CP et l’
 La France s’est engagée à soutenir le renforcement des capacités commerciales des pays en développement via le Programme de renforcement des capacités commerciales (PRCC) géré par l’Agence française de développement (AFD). Cet engagement résulte de ceux pris par l’Union européenne en décembre 2005 à la conférence ministérielle de Hong Kong de l’Organisation mondiale du commerce (OMC) d’augmenter substantiellement l’aide au commerce des pays en développement.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 63 -->
 
 Le PRCC a été initié en 2002 entre, d'une part, la direction générale du Trésor et la direction générale de la mondialisation, de la culture, de l’enseignement et du développement international (DGM), et d’autre part, l’AFD qui gère le dispositif pour le compte de l’État. Ce programme a été renouvelé en 2006, 2009, 2013 puis 2016. Les évaluations menées en 2009 et 2016 ont montré que le programme répond aux besoins des bénéficiaires et qu’il constitue un produit phare de l’aide au commerce française, connu des acteurs locaux et des autres bailleurs. En conséquence, le PRCC a été renouvelé pour une nouvelle période de trois ans à partir de 2020. La durée de vie de ces projets s’inscrit dans une temporalité longue, cohérente avec l’objectif de renforcement des capacités des maîtrises d’ouvrage faibles, voire très faibles.
 
@@ -1687,7 +1633,6 @@ En 2021, le PRCC a fait l’objet d’un retrait d'engagement juridique bascul�
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1710,7 +1655,6 @@ Les CP consommés en 2021 couvrent les dernières échéances annulées au titre
 Le montant des CP consommés en 2021 s’établit à 73,1 M€ et correspond au quinzième versement de la France.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Aide économique et financière au développement Justification au premier euro Programme n° 110 65 -->
 
 ###### Compensation des annulations de la dette multilatérale des Pays pauvres très endettés (PPTE) envers le Fonds africain de développement : 23,8 M€ de CP
 
@@ -1727,7 +1671,6 @@ Le montant des CP consommés en 2021 s’établit à 23,8 M€ et correspond a
 # PROGRAMME 365 : Renforcement des fonds propres de l'Agence française de développement
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1744,7 +1687,6 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 [^1]: [1] Cette conversion est essentielle au déploiement de l’activité de l’AFD, dans le respect du cadre prudentiel auquel elle est soumise en tant que société de financement. Depuis juin 2021, en application du règlement européen CRR2, les RCS ne sont plus prises en compte au titre des fonds propres pour le calcul du ratio grands risques auquel l’Agence est soumise, et qui limite à 25 % des fonds propres au maximum son exposition sur une géographie.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Renforcement des fonds propres de l'Agence française de développement Présentation des crédits et des dépenses fiscales Programme n° 365 69 -->
 
 ## Présentation des crédits
 
@@ -1779,7 +1721,6 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1816,7 +1757,6 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Renforcement des fonds propres de l'Agence française de développement Présentation des crédits et des dépenses fiscales Programme n° 365 71 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1838,7 +1778,6 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1877,7 +1816,6 @@ Le montant initialement prévu dans le projet de loi de finances pour 2021 a ét
 L’opération de recapitalisation de l’AFD est intervenue en 2021 à hauteur de 1 420 M€. Le solde de crédits ouverts en loi de finances initiale a été annulé en loi de finances rectificative pour 2021 de fin de gestion.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Renforcement des fonds propres de l'Agence française de développement Justification au premier euro Programme n° 365 73 -->
 
 <!-- tableau id=p073-t164 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1911,7 +1849,6 @@ L’opération de recapitalisation de l’AFD est intervenue en 2021 à hauteur 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -1959,7 +1896,6 @@ Les crédits ont été ouverts en loi de finances initiale pour 2021 sur le titr
 # PROGRAMME 209 : Solidarité à l'égard des pays en développement
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Solidarité à l'égard des pays en développement Programme n° 209 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1986,7 +1922,6 @@ Les actions du programme 209 s'articulent autour de trois canaux d'acheminement 
 Le directeur général de la mondialisation, de la culture, de l’enseignement et du développement international (DGM) est responsable de ce programme, dont une partie des crédits est également mise en œuvre par la direction des Nations unies, des organisations internationales, des droits de l’Homme et de la francophonie (NUOI), la direction de la coopération de sécurité et de défense (DCSD) et le centre de crise et de soutien (CDCS) du ministère de l'Europe et des affaires étrangères.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Bilan stratégique Programme n° 209 77 -->
 
 ##### 1. Contribuer à la mise en œuvre des ODD, en renforçant l’investissement dans les biens publics mondiaux, et en concentrant l’aide sur les pays prioritaires.
 
@@ -2007,7 +1942,6 @@ La loi de programmation du 4 août 2021 relative au développement solidaire et 
 La France promeut une politique partenariale de développement qui reconnaît le rôle et la complémentarité de l’ensemble des acteurs, notamment des collectivités territoriales, des organisations de la société civile et des entreprises privées. Dans cet esprit, la loi de programmation du 4 août 2021 relative au développement solidaire et à la lutte contre les inégalités mondiales prévoit la tenue, dans chaque pays où la France est représentée, d’un conseil local de développement, présidé par l’ambassadeur ou l’ambassadrice, afin d’assurer la cohérence des efforts de l’ensemble des acteurs de « l’équipe France » à l’international.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l'égard des pays en développement Programme n° 209 Bilan stratégique PLR 2021 -->
 
 La loi de programmation du 4 août 2021 a fixé l’objectif de doubler le montant (en valeur absolue) de l’aide publique au développement transitant par les organisations de la société civile (OSC) entre 2017 et 2022. En 2020, l’APD transitant par les OSC s’est élevée à 540 M€ (6,7 % de l’APD bilatérale), soit une augmentation de 230 M€ par rapport à 2017. L’APD transitant par les OSC est principalement financée par l’Agence française de développement (272  M€ en 2020). Cette enveloppe comprend le dispositif I-OSC, guichet de financement à destination des OSC de solidarité françaises sur crédits du programme 209 (105,8 M€ en 2020 et 109,9 M€ en 2021). Les financements du MEAE mis en œuvre par des OSC transitent en particulier par le CDCS, le volontariat, les crédits des postes diplomatiques et l’aide alimentaire programmée. Ces financements se sont élevés à 158 M€ en 2020.
 
@@ -2026,7 +1960,6 @@ Le programme 209 a porté en 2021 la contribution française au 11ème Fonds eur
 Les secteurs d’intervention de l’aide française (crises, fragilité, éducation et santé) ainsi que ses priorités transversales (égalité femmes-hommes, climat et l’environnement) étaient bien reflétés dans la programmation du FED, et continueront à l’être dans le NDICI. Par ailleurs, le fonds permettait de soutenir les 19 pays prioritaires de la politique de développement de la France, notamment via une accélération des versements en leur faveur (enveloppes nationales, régionales et intra-ACP). Ces modalités seront également préservées dans le nouvel instrument européen.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Bilan stratégique Programme n° 209 79 -->
 
 ##### 4. Améliorer l'efficacité et l'efficience de l'aide
 
@@ -2063,7 +1996,6 @@ La transparence de la politique de développement est un enjeu majeur pour la Fr
 ##### INDICATEUR 4.2 : Frais de gestion du programme 209
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2128,7 +2060,6 @@ Dans le cadre de l’exercice annuel de déclaration des données d’APD auprè
 - Le marqueur CAD 2 est attribué si l’égalité femmes-hommes constitue l’objectif principal du projet (exemple : projet principalement conçu pour prévenir la violence fondée sur le sexe dans les situations de conflit et/ou y répondre) ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 81 -->
 
 - Le marqueur CAD 1 est attribué si l’égalité femmes-hommes est un objectif important du projet , sans pour autant constituer le principal motif de sa mise en œuvre (exemple : projet visant à assurer l’approvisionnement d’une localité en eau potable, qui comporte des objectifs et des activités spécifiques pour permettre aux femmes et aux filles d’accéder aisément et en toute sécurité aux installations de distribution de l’eau potable) ;
 
@@ -2197,7 +2128,6 @@ Commentaires techniques
 Les pays prioritaires figurent parmi la liste de 19 pays définis par le CICID de février 2018.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2021 -->
 
 Sous-indicateur 1 : « Part des crédits du programme et des taxes destinées à des pays prioritaires »
 
@@ -2232,7 +2162,6 @@ Face à l’augmentation des fragilités dans le monde, la France continue de re
 Les crédits pour le climat, l’adaptation et l’atténuation (marqueurs de Rio) s’élèvent à 18,3  % des crédits bilatéraux du P209 en 2021, en hausse par rapport à la prévision actualisée du PAP 2022 (+  25 %), mais en baisse par rapport à la réalisation 2020, du fait de l’effort consacré au domaine de la santé dans le cadre de la réponse à la pandémie. Cette baisse répond à une légère diminution du marquage « climat » du don-projet de l’Agence française de développement (AFD), qui s’établit à 35,6 % (contre 36,3 % en 2020) et de l’aide-projet gérée par le ministère de l’Europe et des affaires étrangères.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 83 -->
 
 La France s'engage avec détermination en faveur de la mise en œuvre irréversible de l'Accord de Paris et le rehaussement de l'ambition pour le climat dès 2020. Elle s’est ainsi engagée à augmenter les volumes de financements dédiés à la lutte contre le changement climatique pour atteindre 6  Md€ par an de 2021 à 2025, dont un tiers dédié à l’adaptation au changement climatique. Le CICID a également décidé de relever l’ambition sur l’adaptation au changement climatique à 1,5 Md€ d’engagements par an dès 2020 (contre 1 Md€ auparavant), avec une priorité accordée à l’Afrique, aux pays les moins avancés (PMA) et aux pays les plus vulnérables au changement climatique. Le CICID a décidé que les volumes de financements à co-bénéfice « climat » devront représenter au minimum 50 % des engagements de l’AFD, qui s’est engagée à devenir la première institution financière «  100 % accord de Paris » lors du One Planet Summit de décembre 2017.
 
@@ -2257,7 +2186,6 @@ Toutefois, la tendance de cet indicateur, dont le périmètre ne concerne que le
 - 600 M€ de projets de l’AFD devront avoir le genre comme objectif principal (CAD 2).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2021 -->
 
 Par ailleurs, la loi de programmation prévoit que la France « s’engage à ce qu'en 2025, 75 % des volumes annuels d'engagements de l'aide publique au développement bilatérale programmable française aient l'égalité entre les femmes et les hommes pour objectif principal ou significatif et 20 % pour objectif principal ».
 
@@ -2280,7 +2208,6 @@ La France concentre des moyens importants, à la fois bilatéraux et multilatér
 En 2021, 103 M€ ont été alloués au secteur de l’éducation par le biais du programme 209, soit 8,6 % des crédits multilatéraux du programme 209, en baisse par rapport à la réalisation 2020 (- 1,6 point). Cette diminution, en trompe-l’œil, s’explique par la hausse des crédits multilatéraux du programme 209, multipliés par 2 entre 2020 et 2021 (726 M€ de CP en 2021 contre 325 M€ en 2020). Parallèlement, le volume des contributions multilatérales allouées à l’éducation est en augmentation, avec 72 M€ alloués au PME (dont 45 M€ issus du Fonds de solidarité pour le développement et 27 M€ en provenance du programme 209) et 19 M€ à l’Office de secours et de travaux des Nations unies pour les réfugiés de Palestine dans le Proche-Orient, dont 60 % de l’activité en 2019 était destinée à l’éducation.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 85 -->
 
 ##### Sous-indicateur 3 : « Part des crédits multilatéraux pour la santé »
 
@@ -2299,7 +2226,6 @@ Point d’attention méthodologique  : la part des crédits multilatéraux diri
 *Bénin, Burkina Faso, Burundi, République centrafricaine, Comores, Djibouti, Éthiopie, Gambie, Guinée, Haïti, Libéria, Madagascar, Mali, Mauritanie, Niger, République démocratique du Congo, Sénégal, Tchad et Togo
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Renforcer les partenariats
 
@@ -2356,7 +2282,6 @@ Mode de calcul : 100 = année de base 2018 = APD support du P.209 transitant par
 Périmètre : Le sous-indicateur comptabilise l'APD support de l’État – sur le P.209 – transitant par les collectivités territoriales françaises et leurs groupements, reconnus comme tel par le code général des collectivités territoriales. Il comptabilise donc la principale source de financement des collectivités françaises pour leur action extérieure, les appels à projets et les soutiens financiers (financement de mission, etc.) de la délégation pour l'action extérieure des collectivités territoriales (DAECT) du ministère de l'Europe et des affaires étrangères.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 87 -->
 
 Sont exclues du périmètre :
 
@@ -2408,7 +2333,6 @@ Cette baisse en proportion de l’APD (près d’un point de moins qu’anticip�
 Les données pour l'année 2021 ne seront pas consolidées avant juin 2022 et ne peuvent faire l’objet d’une seule estimation prévisionnelle : la part de l’APD bilatérale française transitant par la société civile en 2021 devrait s’établir aux environs de 6,8 %.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2021 -->
 
 En 2020 l’AFD est restée le pourvoyeur français le plus important d’APD transitant par les OSC avec 275  M€, ce qui montre :
 
@@ -2437,7 +2361,6 @@ Toutefois, il convient de noter que la pandémie a rendu impossible l’exécuti
 Concernant les 2es et 3es tranches de projets pluriannuels entamés en 2019 et 2020, des collectivités territoriales ont, en raison des restrictions de circulation et autres obstacles créés par la pandémie, demandé des délais supplémentaires pour mettre en œuvre leurs actions.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 89 -->
 
 ##### 2.3 – Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne
 
@@ -2458,7 +2381,6 @@ Les données des années 2018 et 2019 ont été ajustées conformément à cette
 En 2021, ce montant s’élève à 151,6 M€, soit au-delà de la cible prévue. Cette progression illustre la montée en puissance du partenariat entre la Commission européenne et Expertise France. Sur l’année 2021, 78 % des signatures concernent le continent africain, confirmant l’alignement d’Expertise France avec les priorités de l’aide française. La signature la plus importante pour l’année 2021 concerne le projet économie bleue en Algérie (20,7  M€). Ce montant de signatures continue à progresser par rapport à 2020 hors l’effet exceptionnel lié à la signature du contrat G5 Sahel (151,6 M€ contre 120,7 M€ en 2020 hors G5 Sahel).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF
 
@@ -2498,7 +2420,6 @@ Il convient de noter que la programmation du 11ème FED (2014-2020) est arrivée
 En 2021, la part des versements du FED dans les pays prioritaires de la France s’élève à 21,8 % (chiffre provisoire), en baisse par rapport à la prévision actualisée de 2021 (27,7  %). Pour mémoire, la programmation du 11e FED (2014-2020) est arrivée à son terme et que les engagements ont définitivement été clôturés au 31 décembre 2020. Dès lors, les versements de 2021 et des années suivantes correspondent uniquement aux engagements pris jusqu’à fin 2020 et se poursuivront jusqu’à la clôture financière des programmes en cours. Le FED a fusionné, ainsi qu’une dizaine d’autres instruments européens de financement de l’aide au développement, au sein du nouvel instrument unique de voisinage, de coopération au développement et de coopération internationale de l’UE (NDICI-Europe dans le monde), financé par le budget général de l’Union européenne pour la période 2021-2027. Celui-ci finance désormais les priorités stratégiques françaises.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 91 -->
 
 La baisse mentionnée au regard de la prévision actualisée s’explique principalement par les nombreuses incertitudes qui ont pesé sur les prévisions : fin des engagements du 11e FED au 31 décembre 2020, réorientation de crédits dans le cadre de la réponse à la Covid-19 et fusion du FED au sein du nouvel instrument unique de voisinage, de coopération au développement et de coopération internationale de l’UE, NDICI-Europe dans le monde, financé via le budget général de l’UE à partir de 2021. Les réorientations de crédits (modifications d’enveloppe au sein du FED) ont été faites à partir du 11e FED et non du NDICI et ce, non seulement dans le domaine de la santé mais aussi pour répondre aux enjeux sociaux-économiques dans les pays APD.
 
@@ -2521,7 +2442,6 @@ Parmi les versements réalisés en 2021 (EU Aid Explorer, 8 mars 2022) pour la s
 L’absence de nouveaux engagements du FED depuis le 1er janvier 2021 devrait, de la même manière, conduire à une probable stabilisation puis diminution de la part des versements du FED pour la stabilité internationale et la réponse aux fragilités. Nonobstant l’échéance programmée de l’instrument du FED, la superposition des versements au 11e FED et de la nouvelle allocation du NDICI ne devraient pas impacter le volume de l’aide publique au développement européenne affectée à la stabilité internationale et à la lutte contre les fragilités (sortie de crise, action d’urgence, FAV).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2021 -->
 
 Il est à noter que le nouvel instrument NDICI-Europe dans le monde finance notamment un pilier thématique pour la paix, la stabilité et la prévention des conflits. De même, le pilier de réaction rapide permettra à l’UE d’intervenir rapidement et efficacement pour prévenir des conflits et réagir à des situations de crise ou d’instabilité sur la période 2021-2027.
 
@@ -2546,7 +2466,6 @@ L’absence de nouveaux engagements du FED depuis le 1er janvier 2021 devrait é
 En 2021, la part des versements du FED pour favoriser l’égalité entre les femmes et les hommes s’élève à 20,8 % (chiffre provisoire), en légère hausse par rapport à la prévision actualisée de 2021 (19  %). Les enjeux liés aux droits des femmes ayant particulièrement bien identifiés dans les programmes en réponse à la pandémie de la Covid-19, cette priorité a pu bénéficier des réorientations de crédits à la hausse. Il faut sans doute également prendre en compte une amélioration de la comptabilisation de cet indicateur par la Commission européenne.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 93 -->
 
 Parmi les versements réalisés en 2021 (EU Aid Explorer, 8 mars 2022), on peut noter un programme de prévention des violences sexuelles et sexistes en Zambie (5 M€) ainsi qu’un programme d’appui à l’autonomisation de la femme et à la protection des droits des femmes et des filles à Djibouti (274 k€).
 
@@ -2585,7 +2504,6 @@ Calcul du ratio : rémunération totale AFD sur le montant total versé à l'AF
 Périmètre : P209 et taxes affectées
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -2639,7 +2557,6 @@ La valeur de cet indicateur reflète de façon imparfaite les évolutions sur la
 - facilité de financement des collectivités territoriales : 9,00 %,
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 95 -->
 
 - fonds fiduciaires : 1,00 %,
 
@@ -2668,7 +2585,6 @@ En 2021, la part des versements du FED pour couvrir les frais de gestion s’él
 L’absence de nouveaux engagements du FED depuis le 1er janvier 2021 devrait conduire à une progressive diminution de la part des versements relatifs aux frais de gestion consacrés aux projets financés par le FED, qui arrive à échéance. Ceux-ci sont désormais principalement couverts par le nouvel instrument unique NDICI-Europe dans le monde, financé par le budget général de l’UE pour 2021-2027.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Solidarité à l'égard des pays en développement Programme n° 209 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -2719,7 +2635,6 @@ L’absence de nouveaux engagements du FED depuis le 1er janvier 2021 devrait co
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Solidarité à l'égard des pays en développement Programme n° 209 97 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2762,7 +2677,6 @@ L’absence de nouveaux engagements du FED depuis le 1er janvier 2021 devrait co
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Solidarité à l'égard des pays en développement Programme n° 209 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p098-t222 pages=98 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2799,7 +2713,6 @@ L’absence de nouveaux engagements du FED depuis le 1er janvier 2021 devrait co
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Solidarité à l'égard des pays en développement Programme n° 209 99 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2846,7 +2759,6 @@ L’absence de nouveaux engagements du FED depuis le 1er janvier 2021 devrait co
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Solidarité à l'égard des pays en développement Programme n° 209 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p100-t136 pages=100 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -2886,7 +2798,6 @@ L’absence de nouveaux engagements du FED depuis le 1er janvier 2021 devrait co
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 101 -->
 
 ## Justification au premier euro
 
@@ -2929,7 +2840,6 @@ L’absence de nouveaux engagements du FED depuis le 1er janvier 2021 devrait co
 Crédits de titre 2 et hors titre 2 : aucun amendement n'est venu modifier le montant inscrit dans le projet de loi de finances 2021.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -2970,7 +2880,6 @@ Au 31 décembre 2021, le programme 209 a consommé 97,26 % des crédits disponi
 En 2021, les crédits exécutés ont dépassé l’enveloppe des crédits ouverts en LFI en raison des engagements pris par la France au profit de l’initiative ACT-A (225 M€ en 2021), de l’engagement en Afghanistan (100 M€), de l’engagement à verser en faveur de la Syrie (50 M€), mais également de l’insuffisance des recettes de la taxe de solidarité sur les billets d’avion (TSBA) affectées au Fonds de solidarité pour le développement (- 59,7 M€).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 103 -->
 
 Plusieurs mouvements réglementaires sont intervenus dans le cadre du schéma de fin de gestion :
 
@@ -3022,7 +2931,6 @@ Quatre fonds de concours ont été abondés sur le programme 209 pour un total d
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 ##### Crédits de titre 2 :
 
@@ -3062,7 +2970,6 @@ En complément des mouvements réglementaires détaillés précédemment, le pro
 La consommation du programme 209 s’établit au total à 1 503 ETPT pour une dotation de 1 458 ETPT (soit 103,1 %) en loi de finances rectificative (LFR). L’approche par catégorie LOLF est présentée plus haut (remarques liminaires concernant l’ensemble des programmes).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 105 -->
 
 <!-- tableau id=p105-t149 pages=105 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -3107,7 +3014,6 @@ Il en ressort les éléments suivants :
 - dans la catégorie G2, le solde positif s’explique par la re-transformation de postes d’agents de droit local (ADL - G5) et d'agents contractuels recrutés sur place (CRSP - G3) en titulaires et par des créations prioritaires liées notamment au renforcement des secrétariats généraux d’ambassade (SGA). La crise sanitaire a souligné la nécessité de disposer d’agents titulaires pour occuper certaines fonctions à l’étranger ; elle a également mis en évidence une situation de sous-effectif dans de nombreuses ambassades, en particulier dans les secrétariats généraux subissant la plus forte charge de travail.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 - dans la catégorie G3, le solde positif s’explique par le recours aux agents contractuels pour combler les postes vacants en administration centrale, pourvoir les postes créés dans le cadre du renforcement des missions effectuées à la demande du Président de la République et armer la cellule passe vaccinal chargée de la saisie des données des certificats de vaccination des Français de l’étranger.
 
@@ -3146,7 +3052,6 @@ AMB/ambassadeur de France, MP/ministre plénipotentiaire, EF/emploi fonctionnel,
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 107 -->
 
 <!-- tableau id=p107-t127 pages=107 -->
 - **Unité** : (en ETP)
@@ -3190,7 +3095,6 @@ Par ces recrutements, le ministère contribue à la politique gouvernementale d�
 Le recours aux apprentis permet notamment de mieux faire connaître les métiers de la fonction publique et de susciter des vocations dans certaines filières.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -3256,7 +3160,6 @@ Pour l'ensemble des programmes du MEAE, 3,66 M€ ont été versés pour une mo
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 109 -->
 
 Le socle d'exécution 2020 hors CAS « Pensions » du programme 209 à hauteur de 138,13 M€ HCAS tient compte du débasage de dépenses au profil atypique, parmi lesquelles la garantie individuelle du pouvoir d'achat (GIPA), le compte épargne-temps ainsi que la prime Covid pour un total de 0,59 M€.
 
@@ -3284,7 +3187,6 @@ Les coûts moyens d'entrée sont inférieurs aux coûts moyens de sortie notamm
 Les coûts moyens entrants des ADL sont désormais inférieurs aux coûts moyens sortants suite au remplacement de profils expérimentés par des primo-recrutements.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p110-t136 pages=110 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -3307,7 +3209,6 @@ Les coûts moyens entrants des ADL sont désormais inférieurs aux coûts moyens
 L'enveloppe consacrée aux mesures catégorielles a été consommée à hauteur de 0,28  M€ sur le programme 209. La répartition de l’enveloppe a évolué par rapport aux prévisions initiales. Les enveloppes de revalorisation de la rémunération des ADL, de revalorisation des agents contractuels et CDI et de révision du complément indemnitaire annuel (CIA) des titulaires ont été modulées pour disposer des moyens nécessaires à la révision des barèmes IFSE (indemnité de fonctions, de sujétions et d’expertise) pour les corps ayant adhéré au régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) en 2016. Cinq ans après le lancement du dispositif, il était en effet nécessaire de procéder à des ajustements des barèmes de la principale prime du RIFSEEP. Par ailleurs, la réforme des taux de rémunération des astreintes et des interventions, annoncée en prévision initiale, prendra finalement effet à partir de 2022.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 111 -->
 
 <!-- tableau id=p111-t164 pages=111 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3341,12 +3242,10 @@ L'enveloppe consacrée aux mesures catégorielles a été consommée à hauteur 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 Compte-tenu des engagements pluriannuels portés par le P209 — principalement l’aide projet mise en œuvre par l’Agence française de développement —, le montant annuel des crédits de paiement (CP) est différent du montant annuel des autorisations d’engagement (AE). Les décaissements peuvent effectivement s’étaler sur plusieurs années selon les projets, ce qui explique les besoins de CP relatifs à des AE antérieures à l’année considérée.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 113 -->
 
 ### Justification par action
 
@@ -3394,7 +3293,6 @@ L’écart entre la consommation telle qu’elle apparaît dans Chorus et la con
 - des crédits dédiés à des contributions au comité de subvention, à la rémunération des stagiaires ou encore à des logiciels de performance, retraités dans la rubrique « Autres crédits d’intervention en AC » (488 549 €).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 Les crédits d'appui logistique aux projets de coopération, utilisés principalement par les postes, financent les achats de biens et services payés directement par l’État et pour lesquels il n’est pas possible d’identifier nominativement un bénéficiaire final distinct de l’État français (organisation de colloques, formations ou séminaires, achat d’ouvrages ou de matériel pédagogique, etc.).
 
@@ -3431,7 +3329,6 @@ Ainsi, en accord avec ces recommandations issues de l’évaluation, le MEAE a r
 - évaluation de l’Aide alimentaire programmée (AAP).
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 115 -->
 
 ###### Transfert aux ménages
 
@@ -3474,7 +3371,6 @@ En 2021 ces crédits ont financé 137 missions et 204 invitations, soit 341 bén
 Contrairement à 2020 où la baisse du nombres de bénéficiaires était plus importante (pour rappel, 169 bénéficiaires au total), le niveau constaté en 2021 fait apparaître une légère reprise restant toutefois nettement inférieur aux niveaux connus avant crise (1 099 bénéficiaires en 2019).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 ###### Transfert aux entreprises
 
@@ -3516,7 +3412,6 @@ Les moyens alloués à l'opérateur par le MEAE répondent dorénavant à cette 
 Le mécanisme d'appui représentait 11,3 M€ d'AE et 8 M€ de CP en 2021, financés à hauteur de 65 % par le programme 209 et de 35 % par le programme 110. En plus de soutenir les projets déjà en cours d'exécution, cet appui a permis à Expertise France de s'engager sur quarante nouveaux projets en 2021, d'un montant total de 142,2  M€. Les principaux contrats soutenus portent notamment sur la stabilisation en RDC, l’insertion socio-professionnelle des jeunes au Salvador, l’appui aux politiques publiques en matière de climat et de transition bas-carbone en Côte d’Ivoire ou encore le soutien à la création et la croissance des MPME via l’Initiative Equipe Europe «  Investing in Young Business in Africa ».
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 117 -->
 
 En 2021, l’Agence devrait ainsi présenter, pour la première fois depuis sa création, un résultat positif à hauteur de 1,8 M€, entamant un mouvement de reconstitution de ses réserves avant son passage en société par actions simplifiées.
 
@@ -3544,7 +3439,6 @@ L’action de CFI s’organise selon deux approches différentes et complémenta
 CFI a initié en 2021 la mise en place d’études de l’impact, sur le moyen et long terme, de ses projets sur les bénéficiaires des actions, les contenus médiatiques et leurs éventuels effets sur les changements de comportement, et les populations en termes de développement durable.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p118-t146 pages=118 -->
 - **Titre** : Rémunération de l'AFD
@@ -3592,7 +3486,6 @@ La totalité des crédits consommés en 2021 au titre de la coopération décent
 Concrétisant la trajectoire ascendante de l’Aide publique au développement décidée par le Président de la République et les conclusions du CICID de février 2018 (doublement d’ici 2022 de l’APD transitant par les collectivités territoriales), l’enveloppe attribuée à la DAECT pour 2021 avait été reconduite à hauteur de 10,5 M€, à l’identique de l’enveloppe allouée en 2020. Les effets de la crise ont pu être tempérés et la reprise de l’activité dans le cadre des projets financés par la DAECT a permis une exécution optimale des crédits.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 119 -->
 
 Sur l’ensemble des appels à projets de 2021, 160 projets ont été présentés et 133 acceptés. En parallèle, la DAECT a poursuivi le suivi et la mise en paiement des cofinancements engagés au titre des appels à projets pluriannuels antérieurs initiés en 2019 et 2020. Au total, ce sont donc 263 dossiers qui auront été traités à la DAECT au cours de l’année 2021. Ainsi, la DAECT a délégué 7 981 508 € dans les SGAR en 2021.
 
@@ -3639,7 +3532,6 @@ La différence entre la consommation Chorus et la consommation retraitée s’ex
 Ces crédits permettent aux directions sectorielles de l'administration centrale ainsi qu'aux services de coopération et d'action culturelle des ambassades (SCAC) de mettre en œuvre des actions en faveur du développement durable. Ces actions se traduisent par le versement de subventions à des ONG françaises ou locales ou encore à des organisations internationales, et permettent également l'achat par les SCAC de matériels et de prestations de services (actions de formations, de communication en particulier) qui concourent au soutien d'actions de coopération mises en œuvre avec des partenaires locaux.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 À titre d’illustration, en 2021, cette enveloppe a notamment bénéficié aux projets suivants :
 
@@ -3685,7 +3577,6 @@ Les autorisations d'engagement déléguées par le MEAE à l'AFD ont donné lieu
 Conformément aux objectifs de la politique française de développement, le continent africain continue de concentrer près des deux tiers des dons-projets de l’AFD : 66 % des AE et 65 % des CP.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 121 -->
 
 ##### Ventilation par zones géographiques des consommations d'AE et de CP des dons-projets AFD en 2021
 
@@ -3748,7 +3639,6 @@ Sur le plan sectoriel, ces crédits ont permis à l’AFD d’engager de nombreu
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p122-t126 pages=122 -->
 | CICID – thématiques transversales* | AE | CP |
@@ -3780,7 +3670,6 @@ L'année 2021 a été marquée par une stabilisation du montant des octrois, qui
 Près de 89 % des financements octroyés en 2021 ont bénéficié à des interventions de terrain. Une majorité de ces interventions a concerné l’Afrique. Les financements ont ciblé des secteurs variés, en priorité l’agriculture et la sécurité alimentaire, puis les droits humains et la gouvernance, l’éducation, la santé, ainsi que l’environnement, les énergies et le climat, et dans une moindre mesure le développement économique et l'entrepreneuriat, et l’eau et l’assainissement.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 123 -->
 
 11 % des financements octroyés l’ont été en faveur des projets d’intérêt général, dont 60  % au bénéfice de projets de structuration du milieu associatif et 40 % au profit de projets d’éducation au développement (ECSI).
 
@@ -3819,7 +3708,6 @@ Dans le domaine de la protection civile, huit projets pour un montant d’un peu
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 Créé en 2016 (pour un premier appel à projets organisé en 2017), le Fonds de solidarité pour les projets innovants, les sociétés civiles, la francophonie et le développement humain (FSPI) est l’instrument phare de l’aide projet du MEAE. Cet outil de financement, piloté par le Ministère (administration centrale et/ou postes) complète efficacement la palette des instruments mobilisés en faveur de l'action publique pour le développement. Cet instrument joue un rôle essentiel pour permettre à nos ambassades de mener sur le terrain des actions à impact rapide et visible au bénéfice des populations locales. Le FSPI peut aussi préparer le terrain pour des actions à plus grande échelle grâce à des financements susceptibles d’être octroyés par l’AFD sur les crédits de l'aide projet. Ainsi, le FSPI a permis de financer 265 projets dans 61 pays entre 2017 et 2020.
 
@@ -3856,7 +3744,6 @@ VENEZUELA : projet PISCCA - Renforcement de la société civile vénézuélien
 AFRIQUE DU SUD : mise en place d’un réseau de surveillance commun à l’Afrique du Sud et à Madagascar du virus respiratoire syncitial et de la tuberculose humaine et bovine, dans une approche « One Health » : 491 020 €. Le projet, lancé en 2021, a été conçu pour établir les capacités humaines en techniques avancées de biologie moléculaire et bio-informatique afin de les appliquer à l’étude de deux agents infectieux responsables d’épidémies majeures en Afrique du Sud et à Madagascar, (i) le virus respiratoire syncitial responsable des bronchiolites de l’enfant, et (ii) les bacilles de la tuberculose humaine et bovine dans une approche « One Health » à travers un appui français de l’Institut Pasteur de Madagascar et l’Institut Pasteur de Paris en collaboration avec le National Institute for Communicable Diseases, Centre of Excellence for Biomedical TB Research, Université de Witwatersrand et l’Université de Stellenbosch.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 125 -->
 
 TCHAD : projet PISCCA - Programme d’appui aux initiatives féminines et à la jeunesse tchadienne : 800 000 €. Via le financement de quatorze micro-projets, l’objectif du projet était de favoriser l’autonomisation économique et sociale des femmes tchadiennes et d’appuyer la jeunesse tchadienne afin qu’elle soit éduquée et active tout en agissant sur la structuration et le renforcement de capacités de la société civile.
 
@@ -3882,7 +3769,6 @@ La survenue de la pandémie de Covid-19 et son impact économique mondial ont po
 En 2020, les cinq pays bénéficiaires d’un C2D actif (Cameroun, Congo, Côte d’Ivoire, Guinée et République démocratique du Congo) ont bénéficié de ce dispositif. L’ISSD a donc entrainé la suspension des remboursements au titre des C2D sur l’ensemble de l’année 2021. Les échéances n’ayant pas été remboursées par les pays bénéficiaires, l’AFD n’a pas pu procéder aux versements correspondants sur les différents comptes C2D des banques centrales. Un montant de 24,18 M € a tout de même été programmé en 2021, afin de prendre en compte le cas spécifique du
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 Cameroun. Dans ce pays, le dispositif C2D a connu d’importantes tensions de trésorerie ayant conduit la France et le Cameroun à envisager l’exclusion du C2D du périmètre de l’ISSD et donc le remboursement effectif d’une partie des échéances C2D par le Cameroun. Les autorités camerounaises n’ont finalement pas souhaité appliquer cette exclusion. Ainsi le montant de 24,18 M€ programmé en loi de finances initiale 2021 n’a in fine donné lieu à aucun décaissement effectif en 2021.
 
@@ -3928,7 +3814,6 @@ Cette enveloppe se décompose en deux objets dont la programmation est réalisé
 Le centre des opérations humanitaires et de stabilisation (COHS) est chargé de la planification et de la gestion des programmes humanitaires et de stabilisation mis en place ou soutenus par la France. Il dispose du Fonds d’urgence humanitaire pour mener ses actions.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 127 -->
 
 ##### BILAN 2021 DE L’ACTION HUMANITAIRE ET DE STABILISATION DU CDCS :
 
@@ -3959,7 +3844,6 @@ Le CDCS a maintenu son engagement dans les zones prioritaires tout en se déploy
 - Réactivité face à l’émergence de nouvelles crises: réponse humanitaire à la crise du Tigré en Éthiopie et au Soudan (3,3 M€), réponse aux conséquences du conflit au Haut-Karabagh en Arménie (2 M€), soutien aux populations affectées par le conflit à Gaza (2,4 M€), réponse au séisme en Haïti (1 M€), lutte contre Ebola en Guinée Conakry (0,3 M€) et réponse à la crise alimentaire à Madagascar (0,4 M€).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 ##### 2. Renforcement du suivi et de la redevabilité des actions (gestion des risques, contrôle de gestion et conformité)
 
@@ -3994,7 +3878,6 @@ Le CDCS a contribué, avec les autres directions et ministères concernés, à l
 - amélioration de l’accès bancaire des ONG : création d’un comité de pilotage national du dialogue État-banque-ONG, élaboration en cours d’un guide des bonnes pratiques bancaires à destination des ONG et des banques, expérimentation du mécanisme de provisions visant à faciliter les transferts financiers des ONG via les régies diplomatiques ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 129 -->
 
 - renforcement du respect du droit international humanitaire (DIH) : dans la lignée notamment de la demande du Parlement (article 17 de la loi du 4 août 2021 de programmation relative au développement), élaboration de lignes directrices rappelant le principe de non-criblage des bénéficiaires finaux de l’aide aux populations en situation de risque humanitaire et étendant cette notion à certaines activités de l’AFD sur la base d’un faisceau d’indices et de flexibilités et dérogations répondant aux contraintes des organisations de la société civile, et contribution du CDCS au plan national de formation au DIH ;
 
@@ -4020,7 +3903,6 @@ En outre, selon l’édition 2021 du Rapport mondial sur les crises alimentaires
 Si les conflits restent le déterminant principal des crises alimentaires, les chocs socio-économiques devancent désormais le changement climatique, conséquence notamment de la pandémie de Covid-19. En effet, la pandémie actuelle conduit à l’aggravation des crises alimentaires existantes, tout en créant de nouveaux foyers de crise, et les effets socio-économiques de la pandémie frappent de manière disproportionnée les populations en situation de vulnérabilité des pays les plus pauvres et les plus affectés par l’insécurité alimentaire et la malnutrition.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 La récurrence des crises alimentaires dans le monde a mis en exergue la nécessité de décloisonner les approches de l’urgence humanitaire et du développement. L’AAP s’inscrit pleinement dans ce cadre, en conformité avec les principes de la Convention de Londres relative à l’assistance alimentaire, que la France a ratifiée en 2017.
 
@@ -4045,7 +3927,6 @@ Enfin, à titre exceptionnel, et pour ce qui concerne l'Europe continentale, 0,3
 En lien avec l’engagement français pour l’égalité de genre et pour une diplomatie féministe, plus de 86  % des projets financés par l'AAP intégraient une dimension genre en 2021 (CAD 1 ou 2 de l'OCDE) ; près de 77 % une composante nutrition, avec une attention particulière pour les femmes enceintes et allaitantes et les enfants de moins de deux ans (sur la période dite des « 1 000 premiers jours »). Alors que la France a rejoint en 2021 la Coalition mondiale pour l’alimentation scolaire initiée par le PAM, des projets portant notamment sur les cantines scolaires ont été financés dans plusieurs pays : Afghanistan (projet du PAM de 13 M€), Algérie, Éthiopie, Haïti, Niger, République démocratique du Congo, Tchad et Venezuela.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 131 -->
 
 Le premier opérateur de l’AAP reste le PAM, avec 56,19 M€ en 2021 – dont 18 M€ de crédits additionnels pour son action en Afghanistan, cf. supra. Viennent ensuite : (i) les autres organisations internationales, pour 11,26 % (10,19 M€) : UNRWA (4,25 M€) ; UNICEF (3,41 M€) ; FAO (2,03 M€) et OIM (0,5 M€) ; (ii) les organisations de la société civile, pour 25,74 % (23,29 M€) : le CICR, pour 7,06 % (6,39 M€) ; diverses organisations non-gouvernementales, pour 18,68 % (16,90 M€).
 
@@ -4075,7 +3956,6 @@ Dans le cadre de la convention cadre qui le lie au ministère, le FONJEP assure 
 - Afin de tout de même soutenir l’échange interculturel et l’engagement des jeunes dans des projets de solidarité internationale malgré la crise sanitaire, un nouvel appel à projet permettant des actions en France a été lancé en juin 2020 et renouvelé en 2021. Sur ce dispositif intitulé Initiative en faveur de la solidarité internationale (ISI), le MEAE a soutenu 324 projets en deux éditions, touchant près de 30 000 jeunes, pour un montant total de 900 000 €.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 - le volontariat de compétences (VEC), pour lequel le ministère a modifié son format d’appel à propositions, ouvrant son soutien aux projets de congés solidaires de salariés, qui complète le soutien initial aux projets permettant le déploiement de volontaires retraités. Le MEAE a soutenu douze associations pilotes dans le cadre de la refonte du dispositif du VEC, pour un montant total de 900 000€. Également du fait de la pandémie, 0,4 M€ de sous-réalisations sont à noter.
 
@@ -4113,7 +3993,6 @@ La dotation du Fonds Pacifique pour l’exercice 2021 nette de réserve était d
 - Le second comité directeur, consulté à l’issue d’un nouvel appel à projets, a attribué en novembre 2021 une enveloppe de subventions de près de 800 000 €, pour vingt-un projets retenus, dont les subventions sont versées par l’AFD.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 133 -->
 
 Les projets sélectionnés se sont répartis entre les trois dominantes principales du Fonds Pacifique (économique, sociale et culturelle). Sur les soixante-seize projets retenus par le comité directeur pour l’exercice 2021, quarante-sept projets ont répondu au moins à l’un des trois objectifs prioritaires fixés pour 2021, pour un montant total de 1  662 200 € de subventions, soit 64,4 % des subventions accordées, selon la répartition ci-après:
 
@@ -4152,7 +4031,6 @@ Les autres projets retenus ont porté principalement sur le soutien à la Franco
 [^4]: [4] Le solde transféré inclut la rémunération de l’AFD, soit environ 10 % des crédits transférés. À noter également que deux annulations de projets en Nouvelle-Calédonie totalisant 60 000 € de subventions, ont été connues trop tard pour pouvoir être incluses dans le montant du solde transféré à l’AFD.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 La pandémie de Covid-19 et les crises sanitaire et économique qui l’ont suivie ont nécessité non seulement un renforcement des systèmes de santé, mais aussi un soutien accru dans la recherche et la vaccination, pour mieux se préparer aux prochaines épidémies.
 
@@ -4191,7 +4069,6 @@ Les dépenses consacrées à la Maison de la Francophonie en 2021 se sont élev�
 Traduction d’un engagement pris par la France, la mise à disposition de la « Maison de la Francophonie » a fait l’objet d’une convention entre l’Organisation internationale de la Francophonie (OIF) et l’État, signée à Québec le 18 octobre 2008 et entrée en vigueur le 1er septembre 2009, après approbation sur autorisation du Parlement (loi n° 2009-893 du 24 juillet 2009). Cette convention prévoit la mise à disposition des locaux pour une durée de cinquante ans, pouvant être prorogée pour une durée équivalente par accord entre les parties. La société de valorisation foncière et immobilière (SOVAFIM), détenue par l’État, a acquis l’immeuble auprès de l’État pour 59 M€ en septembre 2008, l’a aménagé et le loue à l’État (MEAE), qui le met à la disposition de l’OIF. À noter que le gouvernement a décidé en 2021 de transformer la SOVAFIM, qui est devenue l’Agence de gestion de l'immobilier de l'État (AGILE).
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 135 -->
 
 À noter que le loyer n'est assujetti ni à la TVA ni à la contribution annuelle sur les revenus locatifs, mais est toutefois indexé en fonction de l'Indice des loyers des activités tertiaires (ILAT). Le MEAE doit par ailleurs rembourser à AGILE les primes d'assurances, la taxe foncière, la taxe sur les bureaux, ainsi que tous droits ou taxes qui pourraient remplacer ultérieurement les dites taxes.
 
@@ -4223,7 +4100,6 @@ Par ailleurs, les efforts se sont poursuivis pour faire face à la crise liée �
 S’agissant des crédits humanitaires, l’augmentation des crédits reflète l’engagement du Président de la République dans la cadre du CICID et réaffirmé lors de la conférence nationale humanitaire en décembre 2020 de porter l’enveloppe à 500 M€ tous canaux confondus en 2022. Pour 2021, la consommation totale s’est établie à 190,4 M€. Cette forte augmentation tient principalement à l’allocation exceptionnelle de 73 M€ aux Nations unies et au Mouvement de la Croix-Rouge et du Croissant-Rouge pour répondre à la crise afghane. En programmation initiale (hors enveloppe Afghanistan), des moyens supplémentaires ont été alloués prioritairement au bureau de coordination des affaires humanitaires des Nations Unies (+ 11,8 M€), au Haut-commissariat aux réfugiés (+ 5,2 M€), au Programme alimentaire mondial (+ 5,2 M€) et au Comité international de la Croix Rouge (+ 4,6 M€).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 En matière de droits de l’Homme, la France, engagée dans la mise en œuvre d’une diplomatie féministe ambitieuse, a contribué au Fonds des Nations Unies pour la population (FNUAP) à hauteur de 19,045 M€ en 2021, dont 18 M€ fléchés pour le « partenariat FNUAP Supplies » (au titre de la contribution supplémentaire de 90 M€, annoncée par la France lors du Forum Génération Egalité pour la période 2021-2025).
 
@@ -4274,7 +4150,6 @@ La France a également poursuivi sa politique d’attractivité, incarnée budg�
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 137 -->
 
 <!-- tableau id=p137-t318 pages=137 -->
 - **Titre** : Autres contributions volontaires
@@ -4300,7 +4175,6 @@ En 2021, le PME s’est engagé à aller encore plus loin en créant une fenêtr
 Les financements du PME à destination des pays partenaires appuient la mise en œuvre des plans de réforme du secteur de l’éducation et participent en particulier à la construction et la réhabilitation d'écoles, à la distribution de manuels scolaires, à la formation des enseignants, à l'évaluation de l'apprentissage, à la livraison de repas scolaires et au renforcement des capacités de gestion.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 En 2021, la France a versé 27,1 M € en AE = CP au titre du programme 209 dans le cadre de sa contribution triennale (en complément de 45,25 M€ via le Fonds de solidarité pour le développement). La France a honoré ses engagements pour le cycle 2018-2020 et débute en 2021 le versement de ses engagements pour la période 2021-2025.
 
@@ -4333,7 +4207,6 @@ L’année 2021 a vu la signature d’une nouvelle lettre d’intention entre CA
 Cette contribution s’inscrit dans le cadre de la mobilisation française en faveur de la protection des forêts tropicales, incarnée notamment par l’Alliance pour la préservation des forêts tropicales et humides (APFTH).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 139 -->
 
 ##### GIEC : 500 000 € en AE = CP versés au budget général et 333 000 € en AE=CP pour l’Université Paris-Saclay en 2021
 
@@ -4360,7 +4233,6 @@ La France a annoncé lors du congrès mondial de l’Union internationale pour l
 En 2021, le bureau exécutif du Fonds a approuvé près de 10 M$ d’investissements pour les récifs coralliens, répartis en deux projets. Le premier, aux Philippines, a pour objectif d’améliorer la gestion et la durabilité financière de trois réseaux d'aires marines protégées. Le second a permis de débloquer des financements pour l’outil dit de «  Pont Bleu » associé au Fonds, dont l’objectif est d’aider les entreprises en phase de démarrage menant des actions positives pour les récifs au moyen d’instruments financiers à caractère concessionnel.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 ##### Panel de haut niveau pour une économie bleue durable : 200 000 € versés en 2021 en AE = CP
 
@@ -4389,7 +4261,6 @@ Pour alimenter le volet financier de ce plan d’action, une contribution de 4 �
 - Programme Forests, Trees and Agroforestry (FTA) pour la transition agro-écologique : une plateforme partenariale de capitalisation, d’évaluation et d’accompagnement des démarches agro-écologiques a été mise en place : la Transformative Partnership Platform (TPP), mobilisant de nombreux pays et institutions du local au global, joue un rôle important dans la dynamique internationale autour de l’agroécologie, et notamment dans la coalition issue du Sommet du Secrétaire général des Nations unies sur les systèmes alimentaires ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 141 -->
 
 - Programme Agriculture for Nutrition and Health (A4NH) pour la nutrition et les systèmes alimentaires durables : trois axes ont été explorés : évaluation quantitative et qualitative de la restauration hors foyer (RHF – pilotes au Vietnam et au Burkina Faso), perception de la qualité nutritionnelle par les consommateurs (Vietnam et Nigéria) et élaboration d’un MOOC, évaluation de la résilience des systèmes alimentaires locaux dans les zones de conflit ;
 
@@ -4418,7 +4289,6 @@ Le Forum Génération Égalité a permis de réunir 40 milliards de dollars de f
 Dans le cadre du Forum génération égalité, co-organisé par la France, le Mexique et ONU Femmes en juin 2021, la France a pris la tête d’une coalition d’action en faveur des droits à la santé sexuelle et reproductive et s’est engagée à financer le dialogue pour l’avortement sécurisé à hauteur de 5 M€ sur cinq ans.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 ##### Initiative d’accès au marché pour les droits à la santé sexuelle et reproductive (DSSR) : 1 000 000 €
 
@@ -4445,7 +4315,6 @@ Conformément à l’engagement présidentiel pris dans le cadre de la Présiden
 En 2021, le Fonds a poursuivi ses activités en République démocratique du Congo, en Guinée et en Irak. Le Fonds continuera de développer ses activités dans de nouveaux pays en 2022 et travaille également sur plusieurs initiatives de plaidoyer (poursuite de la cartographie internationale des besoins en matière de réparations suite à des violences sexuelles en temps de conflit).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 143 -->
 
 ##### IV/ Santé
 
@@ -4474,7 +4343,6 @@ La France est le 2e bailleur historique du Fonds mondial de lutte contre le Sida
 70 M€ ont été versés à partir du programme 209 et 223,8 M€ via le FSD.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 Le FMSTP reste centré sur sa vocation première, la lutte contre le sida, la tuberculose et le paludisme, tout en prenant en compte le contexte du Covid-19 en finançant des mesures visant à limiter l’impact de la pandémie sur les programmes de lutte contre les trois maladies, via la facilité dite C19RM.
 
@@ -4507,7 +4375,6 @@ Ainsi, une participation supplémentaire aux efforts de renforcement du système
 Dans le cadre du Forum génération égalité (FGE), qui s’est tenu en juillet 2021 à Paris, la France a annoncé un nouvel engagement financier au FFM, à hauteur de 50 M€, jusqu’en 2026.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 145 -->
 
 ##### V/ Fragilités et vulnérabilités
 
@@ -4542,7 +4409,6 @@ En 2021, compte tenu de la dégradation du contexte politique et sécuritaire, l
 Suite à la publication de sa nouvelle stratégie interministérielle d’appui à la mobilisation des ressources intérieures (MRI) dans les pays en développement, en juin 2020, la France a décidé de se doter d’un plan d’investissement stratégique de développement 2020-2023 (PISD). Ce dernier constitue la déclinaison opérationnelle de la stratégie interministérielle, et prévoit 60,3 M€ de financement de projets bilatéraux (répartis entre l’AFD et Expertise France) et d’initiatives multilatérales dans le domaine de la MRI sur cette période. S’agissant du volet multilatéral (28,6  M€ au total), la contribution prévue du MEAE s’élève à 2,6 M€ sur 2020-2023 (le reste des financements multilatéraux étant assurées par la DG Trésor sur programme 110).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 Cette enveloppe de 2,6 M€ est destinée au financement de trois initiatives portées par des organisations internationales, ainsi qu’au fonctionnement de la plateforme française qui a été mise en place dans le cadre de la stratégie, et dont le secrétariat est assuré par la Fondation pour les études et recherches sur le développement international (FERDI) :
 
@@ -4576,7 +4442,6 @@ Le contexte sanitaire particulier de l’année 2021 a fortement affecté les é
 La francophonie multilatérale a toutefois su adapter son fonctionnement au contexte de la crise sanitaire afin d’assurer la continuité de ses activités. Elle a notamment renforcé, dès 2020, le recours au numérique dans la mise en œuvre de ses projets. L’OIF a également créé de nouvelles initiatives pour répondre aux besoins des populations de l’espace francophone (création du Fonds la Francophonie avec Elles, mise en place de la plateforme « Veille sur impact Covid-19 »). La planification 2021 a intégré la la réalisation des projets en mode hybride (présentiel et distanciel) permettant la poursuite de ceux-ci.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 147 -->
 
 La Francophonie contribue à l’accomplissement des objectifs de développement durable (ODD) et fait preuve de vigilance en matière de respect de la démocratie et des droits de l’Homme dans l’espace francophone. Elle mène une politique de médiation, d’aide à la sortie de crise et de soutien aux processus électoraux et aux institutions. La France s’appuie ainsi de plus en plus sur la Francophonie pour déployer dans les pays francophones des initiatives conformes aux objectifs de développement durable, en lien avec les priorités que le Président de la République et la Secrétaire générale de la Francophonie se sont fixées lors de leurs entretiens des 20 mars 2019 et 19 mars 2021. La coopération entre les administrations françaises et les institutions francophones s’est développée depuis juin 2019, dans le cadre des « Comités conjoints France-Francophonie », dont la dernière édition a été accueillie par la secrétaire générale de la Francophonie.
 
@@ -4614,7 +4479,6 @@ Par ailleurs, le MEAE a versé une contribution volontaire à la conférence des
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p148-t174 pages=148 -->
 - **Titre** : Jeunes Experts Associés - Fonds fiduciaires
@@ -4642,7 +4506,6 @@ En outre, le MEAE finance des postes de Volontaires des Nations unies (VNU), sp�
 [^1]: [1] Notamment afghanes.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 149 -->
 
 <!-- tableau id=p149-t178 pages=149 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Coopération communautaire
@@ -4668,7 +4531,6 @@ Les conséquences pour le P209 sont importantes. En effet, la contribution fran�
 En 2021, la contribution annuelle française au FED s’établit ainsi à 659,5 M€ contre 842,4 M€ en 2020. Les décaissements ne financent plus que les programmes prévus sur plusieurs années et donc toujours en cours de réalisation.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p150-t152 pages=150 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4708,7 +4570,6 @@ Les dépenses de personnel du P209 font l'objet d'une analyse supra, dans la par
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 151 -->
 
 <!-- tableau id=p151-t161 pages=151 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 09 – Actions de co-développement
@@ -4738,7 +4599,6 @@ Les crédits mentionnés sur cette ligne correspondent à des erreurs d’imputa
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4808,4 +4668,3 @@ Les crédits mentionnés sur cette ligne correspondent à des erreurs d’imputa
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 153 -->

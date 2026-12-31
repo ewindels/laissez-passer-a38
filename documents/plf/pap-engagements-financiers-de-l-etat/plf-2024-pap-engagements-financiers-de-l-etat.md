@@ -185,7 +185,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Engagements financiers de l'État
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements financiers de l'État Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -208,7 +207,6 @@ La mission regroupe huit programmes, dont six sont dotés de crédits dans le PL
 - Le programme 355 « Charge de la dette de SNCF Réseau reprise par l’État » porte les charges d’intérêt résultant de la reprise de dette de SNCF Réseau par l’État à hauteur de 25 milliards d’euros en 2020 et 10 milliards d’euros en 2022, à la suite de la réforme du système ferroviaire décidée en 2018. Ce programme permet de suivre la charge induite par cette dette sur le budget de l’État. Il est nouvellement rattaché, à compter du PLF 2024, à la mission « Engagements financiers de l’État » (il était auparavant rattaché à la mission « Écologie, développement et mobilité durables »).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Engagements financiers de l'État Mission 11 -->
 
 Enfin, deux programmes de la mission ne sont pas dotés de crédits pour l’année 2024 :
 
@@ -252,7 +250,6 @@ Enfin, deux programmes de la mission ne sont pas dotés de crédits pour l’ann
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements financiers de l'État Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -312,10 +309,8 @@ Enfin, deux programmes de la mission ne sont pas dotés de crédits pour l’ann
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Engagements financiers de l'État Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Engagements financiers de l'État Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -389,10 +384,8 @@ Enfin, deux programmes de la mission ne sont pas dotés de crédits pour l’ann
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Engagements financiers de l'État Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Engagements financiers de l'État Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -434,7 +427,6 @@ Enfin, deux programmes de la mission ne sont pas dotés de crédits pour l’ann
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -461,7 +453,6 @@ La gestion de la dette et la gestion de la trésorerie exigent un effort permane
 Le responsable du programme est le directeur général du Trésor. L’AFT, service à compétence nationale rattaché au directeur général du Trésor, est chargé de la mise en œuvre du programme, à l’exception des opérations relatives à la dette non négociable et à la rémunération de la plupart des dépôts des correspondants, qui relèvent de la direction générale des finances publiques (DGFiP).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Présentation stratégique Programme n° 117 19 -->
 
 La Banque de France participe à la mise en œuvre du programme en tant que teneur du compte unique du Trésor ainsi qu’en tant que prestataire de services spécifiques, notamment dans le cadre des adjudications de titres d’État.
 
@@ -494,7 +485,6 @@ Les dépenses de fonctionnement de l’AFT ne sont pas retranscrites dans ce pro
 ##### INDICATEUR 4.2 : Incidents d'exécution des opérations de dette et de trésorerie
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -544,7 +534,6 @@ L’AFT a toujours couvert ses adjudications. Les cibles sont donc fixées à z�
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 117 21 -->
 
 Précisions méthodologiques
 
@@ -583,7 +572,6 @@ Cet indicateur n’est pas significatif (mention n.s.) lorsque le nombre de jour
 Source des données : Agence France Trésor
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -620,7 +608,6 @@ La trésorerie de l’État pouvant être placée sur le marché interbancaire s
 Afin de conduire sa mission de gestion de la trésorerie de l’État, l’AFT réalise en continu des prévisions de trésorerie. Celles-ci s’appuient notamment sur les prévisions et annonces des mouvements de trésorerie de l’État et des correspondants du Trésor. En effet, le compte unique du Trésor à la Banque de France retrace, outre les mouvements de trésorerie des services centraux et déconcentrés de l’État, ceux des établissements publics, des collectivités territoriales ainsi que d’autres organismes, notamment la Banque des États de l’Afrique centrale et une partie des fonds de l’Union européenne. L’anticipation des mouvements des correspondants, qui représentent environ la moitié des flux quotidiens sur le compte du Trésor, conditionne la sécurité de la gestion du compte et le placement dans les meilleures conditions des excédents de trésorerie.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 117 23 -->
 
 Historiquement, la qualité des annonces faites à l’AFT a bénéficié (i) de la mise en place du système d’annonces au Trésor (SAT) en 1999, qui a permis de réduire fortement l’encaisse de fin de journée sur le compte unique à la Banque de France et de mettre en œuvre une véritable gestion active de la trésorerie de l’État ; (ii) de l’ajout en 2011 à l’application de tenue du compte à la Banque de France d’un module dit de « supervalidation », qui assure que les virements supérieurs à un million d’euros qui n’ont pas été annoncés la veille ne puissent être exécutés sans l’approbation préalable de l’AFT.
 
@@ -655,7 +642,6 @@ Le contrôle des risques est un élément essentiel de sécurisation des opérat
 Deux indicateurs sont ainsi définis (qualité du système de contrôle ; suivi des incidents d’exécution), eux-mêmes décomposés en sous-indicateurs.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -719,7 +705,6 @@ Source des données : Audit externe ; Agence France Trésor
 Les cibles sont fixées conventionnellement à la note maximale (1) pour l’audit des dispositifs de contrôle interne et à 0 pour le nombre d’incidents ou infractions au cadre général d’activité.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 117 25 -->
 
 #### INDICATEUR
 
@@ -746,7 +731,6 @@ Source des données : Agence France Trésor
 Les cibles pour cet indicateur sont fixées conventionnellement à 0, quand bien même la probabilité d’obtenir un tel résultat est très faible. Il convient de rappeler que dans de nombreux cas, les incidents sont de nature technique et le fait d’organismes ou de prestataires externes (Banque de France, Euroclear France ou contreparties des opérations de dette ou de trésorerie, par exemple). Dans ces cas, l’AFT n’a pas de prise directe sur leur survenue, quand bien même l’incident ou le dysfonctionnement impacterait le solde du compte, de façon négative (encaissement d’un appel de marge avec un jour de retard, par exemple) ou positive (versement d’espèces retenu une journée supplémentaire en conséquence de la non livraison d’un titre dans le système de règlement-livraison, pour une opération de placement par prise en pension ou de rachat de titre sur le marché secondaire, par exemple).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -779,7 +763,6 @@ Les cibles pour cet indicateur sont fixées conventionnellement à 0, quand bien
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 27 -->
 
 <!-- tableau id=p027-t227 pages=27 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -812,7 +795,6 @@ Les cibles pour cet indicateur sont fixées conventionnellement à 0, quand bien
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -849,7 +831,6 @@ Pour 2023. Le besoin de financement s’établit à 310,3 Md€, contre 304,9 
 Pour 2024. Le besoin de financement est principalement constitué d’un déficit à financer de 144,5 Md€ et d’amortissements de titres à moyen/long terme qui devraient atteindre 160,2 Md€ (155,5 Md€ hors supplément d’indexation, versé aux détenteurs de l’OAT€i qui sera remboursé en 2024). Ce besoin sera principalement couvert par un volume d’émissions de dette à moyen/long terme de 285,0 Md€ et par une hausse des emprunts de court terme de 7,7 Md€. À noter l’affectation de 6,5 Md€ à la Caisse de la dette publique dans le cadre du cantonnement de la dette covid (programme 369 « Amortissement de la dette d’État liée à la Covid-19 »).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 29 -->
 
 <!-- tableau id=p029-t114 pages=29 -->
 | montants en milliards d’euros | Exécution 2021 | Exécution 2022 | 2023 LFI | 2023 révisé | 2024 PLF |
@@ -885,7 +866,6 @@ source : Banque centrale européenne (à fin août) source : Bloomberg
 Scénario de taux à moyen et long terme. Les niveaux de taux actuels reflètent la forte hausse constatée des inflations et la normalisation de la politique monétaire de la BCE. Le scénario de taux repose d’une part sur l’hypothèse d’une poursuite de la hausse des taux directeurs de la BCE d’ici fin 2023 avant d’entamer une baisse courant 2024, en cohérence avec la mission de la BCE de maintien de la stabilité des prix et, d’autre part, sur les autres hypothèses macroéconomiques retenues dans le PLF 2024. Le scénario retient l’hypothèse de taux longs qui se maintiendraient voire continuerait à croître dans le contexte du resserrement quantitatif : le taux à 10 ans s’élèverait alors à 3,4 % fin 2023 et à 3,5 % fin 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLF 2024 -->
 
 Taux d’intérêt à long terme en %
 
@@ -902,7 +882,6 @@ Taux à l’émission des BTF à 3 mois moyenne annuelle
 sources : Banque centrale européenne (prévisions du mois de juin) ; Eurostat (inflation hors énergie et aliments saisonniers, moyenne annuelle glissante)
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 31 -->
 
 Inflation. L’estimation pour 2024 de la provision pour charge d’indexation du capital des titres indexés s’appuie sur les prévisions d’inflation (prix à la consommation hors tabac) retenues pour la construction du projet de loi de finances 2024 (+2,5 % en moyenne annuelle pour la France et +2,8 % pour la zone euro). En pratique les références d’inflation utilisées pour le calcul de cette provision reposent essentiellement sur l’évolution des prix entre mai 2023 et mai 2024, référence d’inflation à la date anniversaire de détachement de coupons. Ces références d’inflation sont anticipées à +2,8 % pour la France et +3,1 % pour la zone euro. Sur le base d’un encours de 260 Md€, indexation incluse, la variation de la charge annuelle d’indexation est actuellement de l’ordre de +/ -0,26 Md€ pour une variation de +/-0,1 % de l’inflation en France et en zone euro.
 
@@ -913,7 +892,6 @@ Références pour la charge d’indexation - Zone euro indice base 100 en 2015
 sources : Insee ; Agence France Trésor sources : Eurostat ; Agence France Trésor
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -949,7 +927,6 @@ sources : Insee ; Agence France Trésor sources : Eurostat ; Agence France T
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 33 -->
 
 ### Justification par action
 
@@ -977,7 +954,6 @@ En outre, l’État ré-abonde, en fonction de la demande des investisseurs, des
 La principale technique d’émission de l’État est l’adjudication. Elle est utilisée tant pour les titres de moyen et long terme que pour les titres de court terme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLF 2024 -->
 
 Les adjudications de titres à moyen et long terme se font à des dates et horaires prédéfinis au moment de la publication du programme indicatif annuel. Les titres à taux fixe à long terme sont émis tous les premiers jeudis du mois, à l’exception du mois de décembre. Les titres à moyen terme et les titres indexés sont émis tous les troisièmes jeudis du mois, à l’exception du mois de décembre. Le calendrier prévoit en outre une date d’adjudication optionnelle, qui est retenue ou non en fonction de la demande des investisseurs. Il s’agit du premier jeudi de décembre. L’adjudication optionnelle peut porter indifféremment sur toutes les catégories de titres. Par ailleurs, l’État émet ponctuellement des titres par voie de syndication.
 
@@ -1016,7 +992,6 @@ De 2022 à 2023 (révisé), la charge budgétaire augmenterait de 5,2 Md€, d�
 - un effet volume de +2,0 Md€ (lié à l’augmentation de l’encours de la dette négociable) ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 35 -->
 
 - un effet taux de +3,0 Md€, en lien avec la hausse des taux de court terme (+4,3 Md€) partiellement compensé par un effet taux négatif sur la dette de moyen-long terme (-1,3 Md€). Le taux de coupon moyen de la dette à moyen-long terme émise en 2022 (0,66 %, portant coupon plein à partir de 2023) a été moins élevé que celui de la dette amortie la même année (1,70 %) ;
 
@@ -1052,7 +1027,6 @@ Compte tenu des évolutions présentées précédemment dans le tableau de finan
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLF 2024 -->
 
 ##### SIMULATION D’UN CHOC DE TAUX ET SENSIBILITÉ À L’INFLATION
 
@@ -1065,7 +1039,6 @@ En raison du refinancement progressif de la dette, l’impact sur le taux d’in
 (*) Charge de la dette en comptabilité maastrichtienne divisée par l’encours de dette en début d’année
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 37 -->
 
 S’agissant de l’inflation, une variation des indices de prix à la consommation de +/-0,1 % induit une variation de la charge d’environ +/-0,26 Md€.
 
@@ -1097,7 +1070,6 @@ Enfin, une remontée des taux liée à une augmentation de la croissance et/ou d
 La gestion de la trésorerie a pour objectif de permettre à l’État d’honorer en toutes circonstances ses engagements financiers. Ceci consiste à s’assurer que la situation de trésorerie rende toujours possible l’exécution des dépenses qui viennent s’imputer sur son compte unique à la Banque de France. Aux termes de l’article 123 du traité sur le fonctionnement de l’Union européenne, la Banque de France a l’interdiction d’accorder des avances à l’État. En conséquence, l’AFT veille à ce que le compte unique du Trésor à la Banque de France présente chaque soir un solde créditeur, une fois exécuté l’ensemble des opérations de la journée. Dans le même temps, afin de minimiser le coût pour le contribuable, elle calibre au plus juste les émissions de dette et place les excédents ponctuels de trésorerie.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 Justification au premier euro PLF 2024 -->
 
 L’État bénéficie du principe de centralisation des trésoreries publiques. En vertu de ce principe, la quasi-totalité des entités publiques françaises ont l’obligation de déposer leurs fonds au Trésor. Par conséquent, le compte unique du Trésor est affecté par l’ensemble des mouvements financiers exécutés par les comptables publics et dont le suivi comptable est assuré par la direction générale des finances publiques. Les mouvements concernent tant la vie financière de l’État que celle des correspondants du Trésor. Ces mouvements sont centralisés en temps réel par la Banque de France sur un compte unique. L’AFT est chargée de la gestion des liquidités disponibles sur le compte. Les relations entre l’État et la Banque de France, en tant que teneur de compte, sont régies par une convention de tenue de compte. Cette convention précise, en particulier, les conditions dans lesquelles l’État peut suivre en temps réel l’imputation sur son compte des opérations réalisées en recettes et en dépenses.
 
@@ -1126,7 +1098,6 @@ La trésorerie laissée sur le compte du Trésor à la Banque de France est rém
 La charge des dépôts des correspondants (hors fonds non consommables destinés aux investissements d’avenir) augmenterait en 2023 et en 2024 sous l’effet de la hausse des taux. Au total, hors fonds non consommables des investissements d’avenir, la trésorerie générerait une recette nette de 0,8 Md€ en 2023 et de 0,2 Md€ en 2024.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 117 39 -->
 
 Pour 2023, les montants de dépense budgétaire seront revus lors du collectif de fin d’année. Les disponibilités (placements et compte du Trésor à la Banque de France) génèrent une recette nette alors qu’une charge nette de 868 M€ était anticipée en LFI, en conséquence de l’évolution de la politique de rémunération non anticipée en loi de finances initiale.
 
@@ -1149,7 +1120,6 @@ Pour 2023, les montants de dépense budgétaire seront revus lors du collectif d
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1184,7 +1154,6 @@ Les PGE Résilience mis en place en avril 2022 visent à soutenir les entreprise
 Le 26 mai 2020, le Conseil d’administration de la BEI a approuvé la structure et la documentation juridique du nouveau fonds de garantie paneuropéen, pour faire face aux conséquences économiques de la pandémie de Covid-19. La création du fonds avait été approuvée dans son principe par le Conseil européen du 23 avril dans le cadre du programme global prévu par l’UE face à la pandémie de Covid-19.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Appels en garantie de l'État (crédits évaluatifs) Présentation stratégique Programme n° 114 43 -->
 
 Ce fonds permet au Groupe BEI d’accroître son appui aux entreprises européennes - principalement aux PME - et dans une moindre mesure à des entités publiques actives dans le secteur de la santé - par la mobilisation de financements supplémentaires pouvant atteindre jusqu’à 200 Md€. Il finance des entreprises qui sont viables sur le long terme mais se trouvent en difficulté dans la crise. Au moins 65 % des financements sont réservés aux PME et au moins 75 % concernent des mécanismes de partage de risque (garanties, contre-garanties, titrisation, etc.) sur des portefeuilles de prêts, contre 25 % maximum pour des financements de type fonds propres.
 
@@ -1215,7 +1184,6 @@ mars 2023.
 La garantie doit être souscrite par l’entreprise à la demande d’un fournisseur dans le cadre d’un contrat de fourniture d’électricité ou de gaz conclu après le 31 août 2022 portant nécessairement en tout ou partie sur l’année 2023 et dont le terme peut être ultérieur à 2023 si le contrat le prévoit, sans toutefois pouvoir aller au-delà du 31 décembre 2024. Ainsi, la garantie publique pourrait être accordée sur les garanties exigées au titre des factures liées à de l’électricité ou du gaz fourni jusqu’au 31 décembre 2024.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Présentation stratégique PLF 2024 -->
 
 ##### Garantie de l’État au titre de prêts et garanties consenties par l’Agence française de développement (AFD) et sa filiale de promotion et de participation pour la coopération économique (PROPARCO) aux entreprises et institutions financières du secteur privé africain
 
@@ -1248,7 +1216,6 @@ Le programme 114 met en œuvre la garantie de l’accession sociale à la propri
 - les éco-prêts à taux zéro (éco-PTZ).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Appels en garantie de l'État (crédits évaluatifs) Présentation stratégique Programme n° 114 45 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1277,7 +1244,6 @@ Le programme 114 met en œuvre la garantie de l’accession sociale à la propri
 ##### INDICATEUR 5.2 : Délais d’indemnisation des banques et de paiement des commissions
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1313,7 +1279,6 @@ Précisions méthodologiques
 Mode de calcul : L’indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit est calculé à partir de l’évaluation du risque financier présenté par les différents pays du monde, réalisée chaque année par l’OCDE. Dans cet exercice, l’OCDE classe tous les pays en huit catégories de risque, numérotées de 0 (risque de très bonne qualité) à 7 (risque le plus dégradé). Un indicateur de risque-pays peut ainsi être associé à chaque prise en garantie. Cet indicateur permet ensuite le calcul des indices moyens pondérés présentés dans l’indicateur 1.1.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 47 -->
 
 Pour les stocks, on somme, pour i égal 0 à 7, les quantités i x (encours sur les pays de catégorie OCDE i), sauf pour la catégorie 0 qui est pondérée par 1, et on divise le chiffre obtenu par l’encours total (toutes catégories confondues, court et moyen termes). La méthode est la même pour les flux (contrats conclus pris en garantie, moyen terme), en remplaçant l’encours par le flux de contrats conclus pris en garantis (moyen terme).
 
@@ -1342,7 +1307,6 @@ L’indicateur « position nette réévaluée » (PNR) permet de s’assurer d
 L’indicateur « nombre de petites et moyennes entreprises (PME) bénéficiant d’une garantie de change » a pour but de refléter l’attrait de ce produit pour les exportateurs. Les PME ayant eu recours à l’assurance change constituent une cible privilégiée de ce produit. Il convient toutefois de noter que l’attractivité de la garantie de change dépend directement de l’évolution du cours des principales devises.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1395,7 +1359,6 @@ Les prévisions pour les prochains exercices font état d’une redynamisation d
 Si le nombre de PME bénéficiaires a connu une forte hausse entre 2016 et 2020, passant de 12 à 62, il s’est légèrement réduit en 2021 et 2022, en-dessous de 50.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 49 -->
 
 Ces résultats légèrement en deçà des prévisions traduisent le manque de profondeur du marché de l’assurance-change publique, en subsidiarité du marché privé, et la difficulté pour Bpifrance Assurance Export à servir de nouveaux clients malgré les efforts réalisés en termes de commercialisation du produit ainsi que la large palette de devises couvertes (44). Dans ce contexte, la cible pour les prochaines années est abaissée à 50.
 
@@ -1434,7 +1397,6 @@ Dans ce contexte, il est proposé de ramener la cible à 50 % pour 2024, mais
 Le taux de retour à terme (sur les dossiers terminés dans l’année) est de 51,8 % au 30 juin 2023.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 4 – Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l'exposition de l'Etat sur les moins bons risques
 
@@ -1475,7 +1437,6 @@ Une grande partie des entreprises correspond à un niveau de risque intermédiai
 Si une contre-garantie est fournie par une entreprise tierce (maison-mère, maîtrise d’œuvre), l’évaluation du risque prend en compte la notation du garant.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 51 -->
 
 Les indicateurs ayant été fusionnés pour les cautions et les préfinancements, les prévisions antérieures au PAP 2022 ne constituent plus un référentiel adapté et ne sont donc pas mentionnées.
 
@@ -1520,7 +1481,6 @@ Source des données : Bpifrance.
 Cet indicateur permet de mesurer en valeur le montant des dossiers contrôlés sur une base documentaire au regard du nombre de PGE indemnisés et réglés sur la même période.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Objectifs et indicateurs de performance PLF 2024 -->
 
 Le contrôle documentaire reflète les contrôles effectués sur les dossiers les plus importants en termes de montant, sur les dossiers échantillonnés et sur les dossiers dont le contrôle de cohérence systématique a détecté une anomalie. Il est important de noter que 100 % des dossiers appelés en garantie font l’objet d’un contrôle de cohérence.
 
@@ -1572,7 +1532,6 @@ Le sous-indicateur 1 mesure le délai qui s’écoule entre la date de la demand
 Le sous-indicateur 2 mesure le délai qui s’écoule entre la date de la validation du dossier de PGE par Bpifrance et la date du versement effectif de la commission de garantie à l’État. Le délai moyen de paiement des commissions était de 60 jours en 2021 et 55 jours en 2022. L’objectif affiché est de ne pas dépasser à partir de 2024 un délai de paiement des commissions de 75 jours, au lieu de 90 jours. À noter que l’essentiel du flux des commissions s’est réalisé sur les années 2020 et 2021, période durant laquelle la grande masse des PGE a été octroyée et décaissée par l’ensemble de la place bancaire. Le délai entre la validation du dossier dans le système d’informations de Bpifrance et le virement des commissions à l’État peut être estimé à 60 jours. Même s’il n’y a pas d’outils dédié pour assurer le suivi de ce délai, le process de gestion des flux de commission avec la génération d’un reporting à fréquence mensuel permet de déterminer ce délai.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1629,7 +1588,6 @@ Le sous-indicateur 2 mesure le délai qui s’écoule entre la date de la valida
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 55 -->
 
 <!-- tableau id=p055-t227 pages=55 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1660,7 +1618,6 @@ Le sous-indicateur 2 mesure le délai qui s’écoule entre la date de la valida
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1688,7 +1645,6 @@ Le sous-indicateur 2 mesure le délai qui s’écoule entre la date de la valida
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 57 -->
 
 ### Dépenses pluriannuelles
 
@@ -1724,7 +1680,6 @@ Totaux 1 902 436 463 0 0 0
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1769,7 +1724,6 @@ Les crédits inscrits sur cette action permettent le financement des appels en g
 Les prêts à l’accession sociale (PAS) et les prêts à taux zéro (PTZ, NPTZ, PTZ+, éco-prêt). Ces financements, accordés par les établissements de crédit et garantis par l’État dans le cadre de son action en faveur du logement, sont gérés par la Société de gestion des financements et de la garantie de l’accession sociale à la propriété (SGFGAS) pour le compte de l’État.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 59 -->
 
 ##### Le Fonds d’épargne et son utilisation. La garantie de l’État a été accordée :
 
@@ -1804,7 +1758,6 @@ La dépense budgétaire au titre de cette action concerne uniquement les prêts 
 L’augmentation des montants de prêts garantis a entraîné une hausse du montant des sinistres pris en charge par l’État entre 2010 et 2019, excepté l’année 2018, atypique, dans la mesure où le Crédit Foncier de France, principal déclarant, a rencontré des difficultés organisationnelles pour déclarer des sinistres.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLF 2024 -->
 
 En 2020, le montant des sinistres s’est avéré sensiblement plus faible qu’en 2019 avec une dépense budgétaire de 36,2 M€ contre 39,0 M€ en 2019, s’expliquant notamment par le ralentissement des déclarations des sinistres dans le contexte des confinements liés à la Covid-19. Pour 2021, la baisse du montant moyen par type de sinistre comparativement à 2020 conduit à un niveau d’indemnisation établi à 33,1 M€.
 
@@ -1847,7 +1800,6 @@ Cette action porte en 2024 les crédits liés aux dispositifs suivants :
 L’État s’est engagé par la loi du 23 mars 2020 de finances rectificative pour 2020, dans le respect du cadre temporaire européen, à garantir jusqu’à 90 % des prêts de trésorerie octroyés par les établissements de crédits, sociétés de financement et intermédiaires en financements participatifs. Compte tenu de la nouveauté du produit, de l’incertitude élevée sur les perspectives économiques et de la sensibilité des estimations au comportement de remboursement des entreprises, les projections budgétaires demeurent très incertaines. Sur la base d’une modélisation réalisée avec la Banque de France, qui repose sur des hypothèses simplificatrices, il est à ce stade anticipé des décaissements d’appels en garantie sur l’année 2023 à hauteur de 1,9 Md€ ; et 1,4 Md€ pour 2024.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 61 -->
 
 <!-- tableau id=p061-t220 pages=61 -->
 - **Titre** : A fin avril 2023, l’encours des PGE octroyés est de 144,3 Md€. La répartition par taille d’entreprises était la suivante :
@@ -1897,7 +1849,6 @@ L’État s’est engagé par la loi du 23 mars 2020 de finances rectificative p
 Il permet à l’État d’octroyer sa garantie à des établissements de crédit, sociétés de financement, entreprises d’assurance et de réassurance et autres établissements garants accordant des cautionnements, garanties ou préfinancements aux entreprises du secteur de la construction navale pour la réalisation d’opérations de construction de navires civils dont le prix de vente est supérieur à 40 M€. Ce régime a été mis en place par l’article 119 de la loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005, modifiée notamment par l’article 108 de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLF 2024 -->
 
 Cette garantie, plafonnée à hauteur de 3 Md€, est gérée depuis le 1er janvier 2023 par Bpifrance Assurance Export. Cette garantie est codifiée dans le code des assurances (article L.432-6), modifiée par l’article 151 de la loi n° 2022-1726 de finances pour 2023. La base légale du dispositif n’a néanmoins pas été modifiée, afin d’en conserver sa singularité.
 
@@ -1930,7 +1881,6 @@ Ces prévisions sont basées sur les dernières estimations de perte réalisées
 Il est prévu une dotation de 1,2 M€ (en AE et CP) pour pouvoir faire face aux éventuels appels au titre des garanties de passif SNPE.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 63 -->
 
 3/ Garantie au titre des prêts participatifs et obligations relance (PPR-OR) : 87,9 M€
 
@@ -1968,7 +1918,6 @@ Deux catégories de dispositifs sont portées par l’action 4 :
 - la procédure de stabilisation de taux d’intérêt de crédits à l’exportation, prévue à l’article 41 de la loi n° 97-1239 du 29 décembre 1997 de finances rectificative pour 1997. Elle est aussi gérée au nom, sous le contrôle et pour le compte de l’État depuis le 1.1.2023 par Bpifrance Assurance Export succédant à Natixis en vertu de l’article 151 de la loi n° 2022-1726 de finances pour 2023.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLF 2024 -->
 
 L’action « Développement international de l’économie française » se décompose en sous-actions qui correspondent chacun à un instrument (ou type d’instrument) mis à la disposition des exportateurs par l’État. Ces garanties publiques sont pour eux des instruments essentiels qui couvrent des risques que le marché privé ne peut pas prendre en charge.
 
@@ -1995,7 +1944,6 @@ Les prévisions concernant le solde en 2023 sont particulièrement déficitaires
 Assurance-crédit. L’assurance-crédit consiste à couvrir les exportateurs, essentiellement à moyen et long terme contre le risque d’interruption (risque de fabrication) de leur contrat, et à couvrir les banques contre le risque de non remboursement des crédits à l’exportation (risque de crédit) qu’elles octroient à des acheteurs étrangers publics ou privés principalement pour les grands contrats de biens d’équipement dans les pays émergents.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 65 -->
 
 L’assurance-crédit est structurellement excédentaire depuis plusieurs années. L’impact de la crise COVID sur certains acheteurs, notamment dans le secteur de l’aéronautique, pourrait néanmoins remettre en cause cet équilibre à moyen terme.
 
@@ -2018,7 +1966,6 @@ La capacité totale de réassurance publique à l’export a été portée à 5�
 Du fait des durées de crédit ainsi que des différents délais d’instruction, ainsi que d’une faible sinistralité à ce stade, il n’est pas attendu de déficit au titre de l’année 2023 sur le compte de commerce 915 (procédure excédentaire, de l’ordre de 1,6 M€ anticipée pour l’année 2023). Aucune dépense n’est envisagée à ce stade sur le programme 114 en 2024 pour cette procédure.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLF 2024 -->
 
 ##### Stabilisation de taux
 
@@ -2047,7 +1994,6 @@ Depuis le transfert de la gestion des procédures de la Coface à Bpifrance Assu
 Le compte de commerce 915 bénéficie d’abondements budgétaires depuis la présente action lorsque des déficits sont constatés à l’issue d’un exercice.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Appels en garantie de l'État (crédits évaluatifs) Justification au premier euro Programme n° 114 67 -->
 
 #### ACTION (10,2 %)
 
@@ -2087,7 +2033,6 @@ En effet, en raison de la nature risquée des contreparties ciblées par le grou
 Le coût net pour la France devrait être au plus de 940 M€ puisque la sinistralité nette du PEGF a été limitée à 20 % dans le règlement juridique du fonds.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 Justification au premier euro PLF 2024 -->
 
 Le déploiement du PEGF a été retardé par rapport au calendrier initial, à la fois en termes d’approbation et de signature des opérations, avec une accélération des approbations et des signatures à compter du deuxième trimestre 2021. En conséquence, l’impact budgétaire pour la France, qui a été nul en 2020 et très faible en 2021, s’est matérialisé depuis 2022.
 
@@ -2124,7 +2069,6 @@ De la même manière, compte tenu du carnet de commandes et des délais de fabri
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Épargne Programme n° 145 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2151,7 +2095,6 @@ Enfin, à travers les dépenses fiscales qui lui sont rattachées, le programme 
 Par conséquent, la stratégie du programme « Épargne » ne se limite pas aux dispositifs financés par les crédits budgétaires inscrits au programme mais porte plus globalement, via les nombreux dispositifs fiscaux, sur l’ensemble de la politique publique de l’épargne.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Programme n° 145 Épargne 71 -->
 
 Cette stratégie a pour objectifs principaux :
 
@@ -2180,7 +2123,6 @@ Cette stratégie a pour objectifs principaux :
 ##### INDICATEUR 2.1 : Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Épargne Programme n° 145 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2215,7 +2157,6 @@ Le financement du logement social et de la politique de la ville est la mission 
 [^1]: [1] D’autres prêts en faveur du logement social, pour un volume sensiblement plus faible (environ 10 Md€), sont adossés à des ressources de la BEI, de la CEB (Banque de développement du Conseil de l’Europe) ou encore de la Section générale de la Caisse des Dépôts et Consignations.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 145 Épargne 73 -->
 
 6,4 % par des prêts en provenance d’autres financeurs[1]. Ainsi, plus de 90 % de la dette des logements sociaux était pourvue par le Fonds d’épargne.
 
@@ -2250,7 +2191,6 @@ L’augmentation de la collecte d’épargne réglementée exerce également une
 [^1]: [1] Source : Banque des territoires (CDC), Perspectives, l’étude sur le logement social, édition 2022.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Épargne Programme n° 145 Objectifs et indicateurs de performance PLF 2024 -->
 
 Le prélèvement prévu en 2020 au titre de 2019 a été annulé au printemps 2020 dans le contexte de la crise sanitaire, afin de consolider les fonds propres du Fonds d’épargne et ainsi augmenter sa capacité d’absorption des chocs économiques. En 2020, le fonds d’épargne a réalisé un exercice déficitaire et se trouvait en déficit de fonds propres en fin d’année. Afin de ne pas aggraver ce déficit de fonds propres et conformément à la pratique qui consiste à ne prélever que les excédents de fonds propres, il a été décidé de ne pas réaliser de prélèvement sur le Fonds d’épargne en 2021. Pour 2022, un prélèvement de 310 M€ (soit un ratio prélèvement / encours de l’épargne réglementée de 0,056 %) a été décidé, correspondant à la totalité de l’excédent de fonds propres constaté fin 2021. En 2023 (au titre de l’année 2022), le prélèvement de l’État a été fixé à 600 M€, ce qui correspond à un ratio prélèvement / encours de 0,094 %.
 
@@ -2281,7 +2221,6 @@ La dépense budgétaire liée au paiement des primes d’épargne logement dépe
 Dans l’environnement actuel de taux de marché, les observations contemporaines en la matière peuvent laisser présager, raisonnablement, une remontée du taux de transformation en 2024. Cette perspective pourrait s’interpréter comme un premier retour vers une utilisation de ce produit d’épargne conformément à sa vocation historique et engendrer un niveau plus conséquent de paiement de primes.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 145 Épargne 75 -->
 
 #### OBJECTIF 2 – Encourager le développement de l'épargne individuelle à long terme afin de contribuer au financement de l'économie
 
@@ -2314,7 +2253,6 @@ Pour une bonne compréhension de cet indicateur, il est utile de rappeler l’é
 Les mesures de la loi PACTE visent à renforcer le financement de long terme des entreprises via l’assurance-vie et l’épargne retraite et continuent de favoriser l’augmentation de cet indicateur, qui a connu une hausse entre 2021 et 2022 (de 18,5 % à 18,8 %).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Épargne Programme n° 145 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2347,7 +2285,6 @@ Les mesures de la loi PACTE visent à renforcer le financement de long terme des
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 145 Épargne 77 -->
 
 <!-- tableau id=p077-t227 pages=77 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2386,7 +2323,6 @@ Les mesures de la loi PACTE visent à renforcer le financement de long terme des
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Épargne Programme n° 145 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2442,7 +2378,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 145 Épargne 81 -->
 
 <!-- tableau id=p081-t663 pages=81 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2455,7 +2390,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Épargne Programme n° 145 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 Parmi les principales dépenses fiscales contribuant à la politique publique financée par le programme, il convient notamment de citer :
 
@@ -2468,7 +2402,6 @@ Parmi les principales dépenses fiscales contribuant à la politique publique fi
 - n° 140101 - Exonération des intérêts et primes versés dans le cadre de l’épargne logement : l’exonération porte à la fois sur les intérêts des PEL de moins de 12 ans ouverts avant le 1er janvier 2018, sur les primes des PEL ouverts avant cette date et sur les CEL ouverts avant cette date. Les PEL et CEL ouverts à compter du 1er janvier 2018 sont désormais fiscalisés dès la première année.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 145 Épargne 83 -->
 
 ## Justification au premier euro
 
@@ -2495,7 +2428,6 @@ Différents dispositifs de soutien au financement du logement induisent égaleme
 L’État encourage enfin les placements dans d’autres produits d’épargne, à travers les dépenses fiscales rattachées au programme 145. En particulier, le régime d’imposition des contrats d’assurance-vie est structuré pour favoriser une détention longue de l’épargne. L’épargne en assurance-vie présente l’avantage d’être liquide pour les assurés tout en se traduisant par des passifs longs pour les assureurs, ce qui leur permet de tenir un rôle d’investisseurs de long terme et de contribuer ainsi au financement des entreprises (actions, obligations et immobilier).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Épargne Programme n° 145 Justification au premier euro PLF 2024 -->
 
 ##### 1. Données relatives à l’épargne des ménages
 
@@ -2543,7 +2475,6 @@ L’épargne contractuelle est constituée principalement des plans d’épargne
 Sources des données : Comptes financiers annuels de la Banque de France (base 2014).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 145 Épargne 85 -->
 
 ### Dépenses pluriannuelles
 
@@ -2579,12 +2510,10 @@ Les dépenses du programme 145 sont programmées annuellement en AE et CP de la 
 - S’agissant de l’action 1, la SGFGAS est chargée pour le compte de l’État de la liquidation des primes d’épargne logement. Le compte de l’État tenu par le mandataire et destiné à permettre le paiement des primes est alimenté par une provision sur une période qui ne peut excéder quatre mois. En fonction des pièces fournies par la SGFGAS et des informations susceptibles d’avoir un impact sur le montant des primes à verser (prévisions de consommation de crédits), la DG Trésor fixe et verse le montant de la provision. Dans le cadre du marché attribué à la SGFGAS, l’État verse trimestriellement une commission de gestion et rembourse les frais exposés par la société. Enfin, l’État rembourse également chaque trimestre à la SGFGAS, en charge du contrôle des opérations d’épargne-logement, les frais exposés au titre de ce contrôle.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Épargne Programme n° 145 Justification au premier euro PLF 2024 -->
 
 - S’agissant de l’action 2, les dépenses sont effectuées en compensation exacte des frais engagés par la SGFGAS (pour la gestion et le contrôle des prêts conventionnés).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 145 Épargne 87 -->
 
 ### Justification par action
 
@@ -2616,7 +2545,6 @@ La gestion extinctive des primes d’épargne logement prendra encore plusieurs 
 [^1]: [1] Pour les PEL ouverts avant cette date, la prime d’État est versée automatiquement à la clôture du PEL, sans condition de souscription à un prêt d’épargne-logement.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Épargne Programme n° 145 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p088-t175 pages=88 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2657,7 +2585,6 @@ Les dépenses d’intervention de l’action 1 concernent le versement de la pri
 - la clôture d’un PEL et la souscription d’un prêt d’épargne logement pour les plans ouverts à compter du 12 décembre 2002 ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 145 Épargne 89 -->
 
 - la clôture d’un PEL et la souscription d’un prêt d’épargne logement d’un montant de 5 000 € minimum pour les plans ouverts à compter du 1er mars 2011 ;
 
@@ -2684,7 +2611,6 @@ Sous l’effet notamment de la hausse des taux de marché observée depuis mars 
 L’analyse comparative de l’ensemble de ces données, associée à la prise en compte des effets de la réglementation en vigueur, permet, dans une certaine mesure, d’extrapoler pour l’année à venir les taux de clôture de l’ensemble des générations de PEL et d’en déduire le montant de primes à payer. Néanmoins, indépendamment des facteurs conjoncturels ou économiques qui influencent les épargnants dans leur décision de clôturer ou non leur PEL, voire de souscrire ou non un prêt immobilier d’épargne logement, la prévision de leur comportement comprend nécessairement une part d’incertitude, source d’imprécision pour la prévision de la dépense budgétaire.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Épargne Programme n° 145 Justification au premier euro PLF 2024 -->
 
 Ce tableau montre l’évolution depuis 2015 des encours de PEL par grandes catégories de plans :
 
@@ -2701,7 +2627,6 @@ Ce tableau montre l’évolution depuis 2015 des encours de PEL par grandes cat�
 Sur la base de ces éléments, et compte tenu en premier lieu du niveau dynamique des dépenses constatées depuis le 1er janvier 2023 comparativement aux données 2022 (+28 % de primes versées entre août 2022 et août 2023) mais aussi des évolutions haussières constatées sur les taux des crédits immobiliers, un montant prévisionnel de primes liées aux plans d’épargne logement a été évalué pour 2024 à 69,6 M€.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 145 Épargne 91 -->
 
 En conclusion, s’agissant des dépenses d’intervention, le montant prévisionnel pour 2024 de primes d’épargne-logement s’élève à un montant total de 69,9 M€ décomposé comme suit :
 
@@ -2751,7 +2676,6 @@ Pour 2024, ils sont ainsi estimés à 300 000 €.
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2768,7 +2692,6 @@ Les crédits du programme correspondent aux charges d’intérêt résultant de 
 Le responsable du programme est le directeur général du Trésor, à laquelle est rattachée l’Agence France Trésor (AFT), service à compétence nationale chargé de la gestion des emprunts et de la trésorerie de l’État. L’AFT assure la mise en paiement des échéances de la dette reprise de SNCF Réseau. Les crédits de ce programme sont évaluatifs, comme pour la charge sur la dette d’État, car une partie des emprunts est à taux variables ou indexée sur l’inflation. La charge budgétaire sur ces emprunts dépend de l’évolution des taux d’intérêt, qui ne sont pas sous le contrôle de l’administration.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 355 95 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2797,7 +2720,6 @@ Le responsable du programme est le directeur général du Trésor, à laquelle e
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p096-t227 pages=96 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2828,7 +2750,6 @@ Le responsable du programme est le directeur général du Trésor, à laquelle e
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Justification au premier euro Programme n° 355 97 -->
 
 ## Justification au premier euro
 
@@ -2850,7 +2771,6 @@ Les crédits portés par ce programme visent à enregistrer la charge de la dett
 À fin de simplification, les emprunts en devises de SNCF Réseau et leurs couvertures contre le risque de change, au moyen de contrats à terme d’échange de devises contre euros, sont synthétisés en engagements en euros. Les flux de paiement sur ces derniers sont identiques aux flux de paiement nets résultant de la somme des emprunts en devises et de leur couverture.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -2882,7 +2802,6 @@ Les crédits portés par ce programme visent à enregistrer la charge de la dett
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Justification au premier euro Programme n° 355 99 -->
 
 ### Justification par action
 
@@ -2915,7 +2834,6 @@ Après amortissement de 8,1 Md€ de principal entre 2020 et 2023, la structure
 Source : AFT - dette de SNCF Réseau reprise par l’État - situation début 2024
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 Justification au premier euro PLF 2024 -->
 
 Pour les emprunts à taux variable et pour ceux indexés sur l’inflation, la prévision de dépense pour 2024 est fondée sur les mêmes hypothèses de taux d’intérêt et d’inflation que pour la dette émise par l’État. Ces hypothèses sont présentées dans le projet annuel de performance du programme 117 « Charge de le dette et trésorerie de l’État ».
 
@@ -2951,7 +2869,6 @@ Le coût total pour l’État lié à la reprise de la dette SNCF s’élèvera 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Dotation du Mécanisme européen de stabilité Programme n° 336 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2988,7 +2905,6 @@ Le MES repose sur un capital souscrit par les États membres de l’Union europ�
 MES par la Lettonie (1er janvier 2026) puis la Lituanie (1er janvier 2027) qui bénéficient, comme prévu par le Traité instituant le MES, d’une période temporaire de correction pour douze ans à compter de leur adhésion au MES. Le capital autorisé du MES s’élève actuellement à 704,8 Md€, et se compose de parts libérées (80,5 Md€) et de parts appelables (624,3 Md€). La souscription de la France au capital autorisé est ainsi de 142,3 Md€, dont 16,3 Md€ de parts libérées.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Dotation du Mécanisme européen de stabilité Présentation stratégique Programme n° 336 103 -->
 
 Le MES dispose d’une capacité d’engagement de 500 Md€, dont 82,6 Md€ déjà utilisés en tenant compte des remboursements prévus sur l’ensemble de l’année 2023.
 
@@ -3021,7 +2937,6 @@ Le traité ainsi révisé est soumis aux procédures nationales de ratification,
 La souscription de la France aux parts libérées du capital autorisé du MES, d’un montant total de 16,3 Md€, a été versée en cinq tranches de 3,3 Md€ chacune. Les deux premières tranches ont été versées le 11 octobre 2012, la troisième tranche le 29 avril 2013, la quatrième le 31 octobre 2013 et la cinquième le 29 avril 2014. Le capital libéré versé par la France a également varié de manière marginale à la suite de la fin de la période de transition de certains États membres fondateurs du MES qui avaient bénéficié, en raison de critères économiques, d’une correction temporaire de leur contribution au capital du MES durant douze ans à compter de la date d’adoption de l’euro. Afin de doter rapidement le MES de l’ensemble de son capital, les autres États membres (dont la France) ont alors contribué temporairement davantage au capital du MES. Le remboursement des avances a été effectué à la fin des périodes de transition, soit en janvier 2019 pour la Slovénie (avec un versement reçu par la France de 7,2 M€), en janvier 2020 pour Malte (versement reçu de 2,9 M€), en janvier 2021 pour la Slovaquie (versement reçu de 27,6 M€) et en janvier 2023 pour l’Estonie (versement reçu de 11,4 M€).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Dotation du Mécanisme européen de stabilité Programme n° 336 Présentation stratégique PLF 2024 -->
 
 Les périodes de transition accordées à la Lettonie (2014-2026), à la Lituanie (2015-2027) et à la Croatie (2023-2035) n’ont pas donné lieu à de telles avances en capital de la part des autres États membres. Elles donneront toutefois lieu à une diminution marginale de la clef de contribution au capital des autres États membres par simple effet de hausse du capital total du MES au dénominateur.
 
@@ -3044,7 +2959,6 @@ Le MES demeure engagé dans le financement de trois programmes d’assistance fi
 L’encours de prêt total du MES au 31 décembre 2023 est de 82,6 Md€.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Dotation du Mécanisme européen de stabilité Programme n° 336 105 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3073,7 +2987,6 @@ L’encours de prêt total du MES au 31 décembre 2023 est de 82,6 Md€.
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Dotation du Mécanisme européen de stabilité Programme n° 336 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p106-t227 pages=106 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3095,7 +3008,6 @@ L’encours de prêt total du MES au 31 décembre 2023 est de 82,6 Md€.
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Dotation du Mécanisme européen de stabilité Justification au premier euro Programme n° 336 107 -->
 
 ## Justification au premier euro
 
@@ -3111,7 +3023,6 @@ L’encours de prêt total du MES au 31 décembre 2023 est de 82,6 Md€.
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Dotation du Mécanisme européen de stabilité Programme n° 336 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -3143,7 +3054,6 @@ L’encours de prêt total du MES au 31 décembre 2023 est de 82,6 Md€.
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Dotation du Mécanisme européen de stabilité Justification au premier euro Programme n° 336 109 -->
 
 ### Justification par action
 
@@ -3169,7 +3079,6 @@ Aucune autre dépense n’est prévue sur le programme en 2024.
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3190,14 +3099,12 @@ Le 1er mars 2020, l’entrée en vigueur de la montée au capital asymétrique d
 Si la BEI a mené une action contra-cyclique d’ampleur en réponse à la crise économique liée à l’épidémie de Covid-19, son assise financière reste solide et aucune ouverture de crédits n’est à ce stade prévue sur le programme 338.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Augmentation de capital de la Banque européenne d'investissement Présentation stratégique Programme n° 338 113 -->
 
 La création, à la demande du Conseil européen, d’un Fonds pan-européen de garantie (doté de 25 Md€ et permettant à la Banque de déployer 200 Md€ de produits financiers) n’a pas non plus d’incidence directe sur le bilan de la BEI ni sur un éventuel besoin de recapitalisation. En effet, ce Fonds fait l’objet d’un véhicule juridique ad hoc et d’un bilan distinct, géré par la BEI (qui en est le mandataire), dont les premières pertes reposent sur des garanties apportées par les États contributeurs (elles-mêmes calculées sur la base de leur pourcentage de détention du capital de la BEI soit 4,7 Md€ pour la France correspondant à 18,78 % de 25 Md€).
 
 Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appelé les instances de gouvernance de la banque à examiner l’adéquation du capital de la BEI avec les besoins de l’Union européenne en les invitant à « revoir le capital de la banque pour mettre en œuvre le Cadre financier pluriannuel et Next Generation EU ainsi que pour contribuer aux objectifs de l’UE en matière de climat et de numérisation ». Des négociations ont été amorcées au Conseil d’administration de la BEI mais sont restées à ce stade préliminaires et aucun calendrier visant à fixer une échéance pour leur conclusion n’a été précisé.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3231,7 +3138,6 @@ Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appel
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Augmentation de capital de la Banque européenne d'investissement Justification au premier euro Programme n° 338 115 -->
 
 ## Justification au premier euro
 
@@ -3247,7 +3153,6 @@ Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appel
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -3283,7 +3188,6 @@ Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appel
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Augmentation de capital de la Banque européenne d'investissement Justification au premier euro Programme n° 338 117 -->
 
 ### Justification par action
 
@@ -3309,7 +3213,6 @@ L’assise financière de la Banque reste solide y compris après l’action vol
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3338,7 +3241,6 @@ Le fonds de soutien est doté d’un comité national d’orientation et de suiv
 Parallèlement, un service à compétence nationale dénommé « Service de pilotage du dispositif de sortie des emprunts à risque » a été créé par décret n° 2014-810 du 16 juillet 2014 et rattaché conjointement aux ministres chargés du budget, des collectivités territoriales et de l’outre-mer. Ses activités, recentrées sur l’exécution des conventions d’aides signées entre l’État et les bénéficiaires (notamment le suivi du paiement des aides jusqu’en 2028 en lien avec l’Agence de services et de paiement, la gestion des dossiers d’aide relevant du dispositif dérogatoire (cf. infra), sont prises en charge depuis la fin de l’année 2017 par les services de la Direction générale des finances publiques (DGFiP), à qui le pilotage et la gestion opérationnelle du fonds de soutien ont été transférés. Ce transfert a été juridiquement acté par la délégation de gestion signée le 13 novembre 2017 entre le ministre de l’économie et des finances et le ministre de l’action et des comptes publics, publiée au Journal officiel du 18 novembre 2017.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Présentation stratégique Programme n° 344 121 -->
 
 ###### La DGFiP assure notamment les missions suivantes :
 
@@ -3355,7 +3257,6 @@ Parallèlement, un service à compétence nationale dénommé « Service de pil
 ##### INDICATEUR 1.1 : Part (en nombre) des rejets de virement
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3394,7 +3295,6 @@ La notion de rejet de virement fait référence à deux situations :
 C’est ainsi qu’en cas de rejets de virement, et donc de non-respect au final des échéances de paiement fixées dans les conventions signées entre les bénéficiaires et les représentants de l’État, chacun des acteurs, dont l’ASP, pourrait objecter une responsabilité limitée à son niveau d’intervention dans la chaîne de paiement.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Objectifs et indicateurs de performance Programme n° 344 123 -->
 
 Cependant, l’organisation finale telle qu’actée permet d’éviter un éparpillement de cette responsabilité. En effet, parallèlement à l’envoi du fichier de virement à la direction régionale des finances publiques (DRFiP) 75, l’ASP est également chargée d’adresser elle-même à chacun des comptables publics un message d’annonce concernant un virement imminent sur leur compte précisant le motif, à savoir une aide au titre du fonds de soutien au profit d’un bénéficiaire précisément identifié.
 
@@ -3409,7 +3309,6 @@ Cette obligation accentue la participation de l’ASP dans l’ensemble de la ch
 Quelles que soient les prévisions concernant le nombre de virements à compter de 2024, l’objectif assigné à l’ASP est l’absence totale de rejet de virement, signe d’efficacité de la gestion du processus de mise en paiement par l’ASP.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3438,7 +3337,6 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Présentation des crédits et des dépenses fiscales Programme n° 344 125 -->
 
 <!-- tableau id=p125-t227 pages=125 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3479,7 +3377,6 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -3513,7 +3410,6 @@ Le montant de crédits de paiement de 187 669 310 € inscrit au projet de lo
 À ce montant de 187,7 M€ s’ajoutera la contribution annuelle de 11,5 M€ (sous forme de fonds de concours) que la Société de financement local (SFIL) et sa filiale, la Caisse française de financement local (CAFFIL) d’une part, et DEXIA d’autre part, non assujetties à la taxe systémique, se sont engagées à verser chaque année au bénéfice du fonds, à hauteur respectivement de 10 M€ et 1,5 M€.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Justification au premier euro Programme n° 344 127 -->
 
 ### Dépenses pluriannuelles
 
@@ -3557,7 +3453,6 @@ Ce montant repose sur :
 - un montant d’autorisations d’engagement de 1 221,291 M€ ouvertes et effectivement consommées mais non couvertes par des paiements au 31 décembre 2022, duquel sont déduits 11,5 M€ correspondant aux AE non fléchées « fonds de concours » qui devront être techniquement désengagées en 2023 pour permettre l’engagement de 11,5 M€ d’AE fléchées « fonds de concours » – ces mouvements restant toutefois neutres sur le montant total des engagements dont bénéficie le programme ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Justification au premier euro PLF 2024 -->
 
 - le reste à charge est diminué des crédits de paiement au titre de la gestion 2023 pour un montant de 197 350 311 € qui correspond aux crédits votés en loi de finances initiale pour 2023 (soit 185,850 M€) et aux crédits fonds de concours (soit 11,5 M€) ;
 
@@ -3574,7 +3469,6 @@ Il convient cependant de noter que le besoin en crédits de paiements, tel qu’
 Ce besoin sera moindre au regard de l’estimation de l’engagement réel de l’État au titre du fonds de soutien dans la mesure où l’ensemble des conventions ont été signées avec leurs bénéficiaires pour un montant total de 2,515 Mds€.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Justification au premier euro Programme n° 344 129 -->
 
 ### Justification par action
 
@@ -3608,7 +3502,6 @@ Ce besoin sera moindre au regard de l’estimation de l’engagement réel de l�
 Ces textes, complétés par la doctrine d’emploi du fonds de soutien du 2 avril 2015 (publiée sur le site www.collectivites-locales.gouv.fr), permettent au fonds de soutien d’asseoir son intervention auprès des bénéficiaires potentiels à travers un dispositif d’aide consolidé et à même de soutenir les entités publiques locales les plus impactées par une progression importante des taux, comme cela a été le cas dès janvier 2015 suite à la décision de la Banque nationale suisse de laisser s’apprécier la devise helvétique entraînant ainsi une hausse conséquente des échéances de prêts et des indemnités de remboursement anticipé des acteurs publics locaux détenteurs de prêts indexés sur la parité EUR/CHF.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 Justification au premier euro PLF 2024 -->
 
 L’aide au titre du fonds de soutien peut être apportée selon trois modalités distinctes :
 
@@ -3633,7 +3526,6 @@ La prise en charge est effectuée dans la limite de 50 % de la totalité des fr
 Au-delà des crédits consacrés au versement des aides, la direction générale des finances publiques, compétente pour le pilotage et la gestion du fonds de soutien depuis la fin de l’année 2017, continue de disposer d’une dotation annuelle dont bénéficiait initialement le Service de pilotage du dispositif de sortie des emprunts à risque (SPDSER) pour l’accomplissement de ses missions, conformément aux dispositions du décret n° 2014-810 du 16 juillet 2014 (en dehors des dépenses de personnel et des dépenses courantes de fonctionnement), à partir des crédits effectivement disponibles au titre du programme 344. Il peut s’agir par exemple de prestations liées à des expertises externes.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Justification au premier euro Programme n° 344 131 -->
 
 <!-- tableau id=p131-t157 pages=131 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3671,7 +3563,6 @@ Concernant les crédits d’intervention (aides versées aux collectivités loca
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Amortissement de la dette de l'État liée à la covid-19 Programme n° 369 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3700,7 +3591,6 @@ Le responsable du programme est le directeur général du Trésor, président de
 ##### INDICATEUR 1.1 : Taux de réalisation de l'objectif annuel inscrit dans l'échéancier
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Amortissement de la dette de l'État liée à la covid-19 Programme n° 369 135 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3729,7 +3619,6 @@ L’atteinte de la cible est analysée par rapport à l’échéancier prévisio
 Les échéances prévues pour 2022 et 2023 ont été versées à la CDP qui a procédé aux amortissements de dette de même montant.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Amortissement de la dette de l'État liée à la covid-19 Programme n° 369 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3758,7 +3647,6 @@ Les échéances prévues pour 2022 et 2023 ont été versées à la CDP qui a pr
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Amortissement de la dette de l'État liée à la covid-19 Programme n° 369 137 -->
 
 <!-- tableau id=p137-t227 pages=137 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3789,7 +3677,6 @@ Les échéances prévues pour 2022 et 2023 ont été versées à la CDP qui a pr
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Amortissement de la dette de l'État liée à la covid-19 Programme n° 369 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -3809,7 +3696,6 @@ Les crédits du programme 369 « Amortissement de la dette de l’État liée �
 Le montant de dette de 165 Md€ correspond au surcroît de dette issu de la crise en 2020 et 2021 par rapport aux estimations de fin 2019. Ce chiffre résulte d’une comparaison entre la trajectoire observée du déficit de la dette de l’État (hors plan de relance) et celle envisagée avant crise.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Amortissement de la dette de l'État liée à la covid-19 Justification au premier euro Programme n° 369 139 -->
 
 ### Dépenses pluriannuelles
 
@@ -3845,7 +3731,6 @@ Totaux 6 474 951 599 8 699 867 964 8 981 065 161 132 372 578 964
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Amortissement de la dette de l'État liée à la covid-19 Programme n° 369 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -3875,7 +3760,6 @@ Les crédits de paiement pour 2024 dédiés à l’amortissement de la dette pub
 Le P369 abonde le compte d’affectation spéciale Participations financières de l’État à partir duquel est réalisé le versement à la CDP. Le P732 aura ainsi vocation à abonder la CDP dans le cadre de l’amortissement de la dette Covid. Les crédits sont inscrits sur deux programmes en LFI : le P369 et le P732. La LFI prévoit sur le CAS PFE une recette et un montant de crédits sur le P732 égaux au montant des crédits ouverts sur le P369 : le programme 369 peut ensuite alimenter le CAS et le P732 du CAS alimente la CDP.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Amortissement de la dette de l'État liée à la covid-19 Justification au premier euro Programme n° 369 141 -->
 
 <!-- tableau id=p141-t157 pages=141 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

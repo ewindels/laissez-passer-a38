@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sport, jeunesse et vie associative
 
@@ -108,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sport, jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -131,7 +128,6 @@ La politique sportive développée au sein du programme « Sport » s’inscrit 
 - l’accroissement de la contribution de la filière économique du sport à la richesse nationale et le développement de l’emploi. Le sport vient ainsi au renfort d’autres politiques publiques, notamment en matière d’action éducative, de santé, d’intégration des personnes handicapées, d’essor des marchés économiques ou encore de rayonnement international à l’occasion de l’organisation de grands évènements sportifs. Enfin, l’engagement d’une démarche de confiance envers le mouvement sportif français, visant notamment à donner d’avantage d’autonomie aux fédérations sportives et au comité national olympique et sportif français ainsi qu’aux acteurs locaux, permettra à l’État de recentrer son action sur les missions essentielles de coordination, de règlementation et de contrôle, notamment éthique. Le programme « Jeunesse et vie associative » regroupe une partie des crédits alloués aux politiques en faveur de la jeunesse et du développement de la vie associative. Ces politiques publiques sont, par nature, partagées entre de multiples intervenants. Les politiques de jeunesse, comme celles qui accompagnent la vie associative ou l’éducation populaire, font en effet l’objet d’une mobilisation interministérielle importante dont il est rendu compte sur le plan budgétaire dans deux documents annexés au projet de loi de finances : le document de politique transversale intitulé « Politiques en faveur de la jeunesse » et le « jaune budgétaire » intitulé « Effort financier de l’État en faveur des associations ». Ces politiques revêtent également une dimension partenariale : elles sont construites en lien avec l’ensemble des échelons des collectivités territoriales mais aussi en étroite collaboration avec les acteurs associatifs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sport, jeunesse et vie associative Mission 9 -->
 
 Dans ce contexte, le programme « Jeunesse et vie associative » permet à l’État de jouer un rôle essentiel d’impulsion et d’innovation, de coordination interministérielle, d’expertise et de régulation.
 
@@ -146,7 +142,6 @@ Comme les enquêtes sur les valeurs des jeunes le montrent régulièrement, ceux
 L’accès des jeunes à l’information en matière d’emploi mais aussi de logement, de santé, de culture et de loisirs est une condition indispensable de cette autonomie. Face à la grande complexité et au foisonnement des offres, le phénomène de non-recours à celles-ci constitue un frein indéniable. Pour surmonter ces difficultés, le ministère a entrepris de repositionner le réseau Information Jeunesse, fort de 1 300 points d’accueil répartis sur l’ensemble du territoire et capable de délivrer une information à la fois généraliste et personnalisée. Par ailleurs, le ministère a entrepris de développer un outil numérique : la « boussole des droits ». Cet instrument, une fois déployé sur les territoires, permettra aux jeunes, de manière simple, intuitive et précise, de trouver le service le plus proche ou l’information indispensable à la poursuite de leur parcours.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sport, jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 La mobilité internationale est également un facteur important d’intégration sociale et professionnelle des jeunes. Ils en tirent des bénéfices à la fois personnels et professionnels : la découverte d’une autre culture et la compréhension mutuelle, l’acquisition de compétences socio-professionnelles grâce à la mobilité et l’engagement, constituent de puissants atouts pour leur avenir. Le ministère dispose d’importants leviers d’intervention dans ce domaine : le service civique, bien sûr, mais aussi les programmes portés par nos deux offices internationaux – l’Office franco-allemand pour la jeunesse (OFAJ) et l’Office franco-québécois pour la jeunesse (OFQJ) – ainsi que par l’agence Erasmus +Jeunesse & Sports. Dans ce domaine, il convient de renforcer la lisibilité et l’accessibilité des offres de mobilité. Les jeunes les plus éloignés de la mobilité et, de manière générale, les jeunes issus de milieux défavorisés constituent des publics prioritaires pour l’ensemble des opérateurs impliqués dans cette politique. Cela suppose de développer des mesures spécifiques afin que tous les jeunes puissent bénéficier d’une telle expérience et en titrer également tous les bénéfices.
 
@@ -175,7 +170,6 @@ Les crédits de personnel, de fonctionnement et d’immobilier, qui corresponden
 (1) La LFI 2017 est présentée au format de la maquette budgétaire retenue pour la programmation 2018-2020 ; elle est également retraitée des modifications de périmètre et de transferts impactant la mission en PLF 2018.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sport, jeunesse et vie associative Mission 11 -->
 
 ### PRINCIPALES RÉFORMES
 
@@ -198,7 +192,6 @@ S’agissant du secteur « Sport », les quatre orientations majeures précitée
 - 4e chantier : simplifier la vie associative sportive (8 mesures).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport, jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 Sur les 30 mesures de simplification administrative identifiée, 26 ont été réalisées à la mi 2017 et 4 sont en cours. La publication des textes réglementaires spécifiques pour les 4 mesures en cours devrait être effective au cours du second semestre 2017. Les mesures en cours visent notamment à simplifier l’architecture des brevets professionnels, à réviser le diplôme de niveau 5 et à alléger et moderniser les garanties d’hygiène et de sécurité relatives à certaines disciplines sportives. Pour le secteur « Jeunesse et vie associative », il s’agira, pour l’année à venir de :
 
@@ -228,7 +221,6 @@ Sur les 30 mesures de simplification administrative identifiée, 26 ont été r�
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sport, jeunesse et vie associative Mission 13 -->
 
 ### OBJECTIF MSF.2 (P219.3) : Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
 
@@ -253,7 +245,6 @@ Sur les 30 mesures de simplification administrative identifiée, 26 ont été r�
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sport, jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -274,7 +265,6 @@ Sur les 30 mesures de simplification administrative identifiée, 26 ont été r�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Sport, jeunesse et vie associative Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -297,7 +287,6 @@ Sur les 30 mesures de simplification administrative identifiée, 26 ont été r�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sport, jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -310,7 +299,6 @@ Sur les 30 mesures de simplification administrative identifiée, 26 ont été r�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 ANALYSE DES COÛTS Sport, jeunesse et vie associative Mission 17 -->
 
 ## ANALYSE DES COÛTS
 
@@ -325,7 +313,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 Les crédits complets de la mission « Sport, jeunesse et vie associative » s’élèvent à 1 360,2 M€ : 52 % (706,4 M€) sont consacrés aux politiques du sport (programme 219) et 48 % (653,8 M€) à la jeunesse et vie associative (programme 163).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport, jeunesse et vie associative Mission ANALYSE DES COÛTS PLF 2018 -->
 
 Les programmes 219 et 163 bénéficient principalement des crédits de soutien du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission « Solidarité, insertion et égalité des chances » :  49 % des crédits déversés par le programme 124 bénéficient au programme 219 (322,0 M€) et  15 % au programme 163 (100,3 M€). La proportion des crédits déversés vers le programme 219 est à relativiser parce qu’une partie des crédits du programme 124 liée au fonctionnement des agences régionales de santé n’est pas déversée, ce qui augmente mécaniquement le poids relatif des crédits déversés sur le programme 219. Néanmoins, le nombre d’agents qui travaillent en lien avec le programme 219 dans le plafond d’emplois ministériel du programme 124 est important. Pour l’essentiel, il s’agit d’agents qui exercent leur fonction dans les pôles « Sports » des DRJSCS ainsi que les conseillers techniques et sportifs (CTS).
 
@@ -363,7 +350,6 @@ Au sein de la mission « Sport, jeunesse et vie associative », les crédits ind
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 ANALYSE DES COÛTS Sport, jeunesse et vie associative Mission 19 -->
 
 ### COMMENTAIRES MÉTHODOLOGIQUES
 
@@ -386,7 +372,6 @@ En parallèle, les crédits immobiliers dans les services déconcentrés transmi
 Nota Bene : pour permettre ces déversements, une répartition des ETPT du plafond d’emplois ministériel 2018 a été déterminée entre l’administration centrale et les services déconcentrés pour chaque programme à partir des résultats de l’exécution du plafond d’emplois ministériel par action présenté en RAP 2016.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 219 -->
 
 # Sport
 
@@ -405,7 +390,6 @@ Nota Bene : pour permettre ces déversements, une répartition des ETPT du plafo
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sport Programme n° 219 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -424,7 +408,6 @@ Afin de figurer durablement dans le top 5 des nations aux Jeux olympiques et dan
 La création d’un programme budgétaire spécifique est prévu pour le financement des jeux olympiques et paralympiques de 2024.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Programme n° 219 Sport 23 -->
 
 ### Deuxième orientation : développer des pratiques sportives pour tous, partout, tout au long de la vie et promouvoir le sport comme facteur de santé et de bien-être
 
@@ -443,7 +426,6 @@ L’objectif de soutenabilité environnementale des manifestations sportives (ac
 Avec 45 000 entreprises, 275 000 emplois et un chiffre d’affaires de 38 milliards d’euros, l’économie du sport constitue un véritable enjeu économique national. Dans le cadre de la nouvelle législature, la démarche d’identification, de mise en œuvre et de développement des leviers de croissance collective de l'économie du sport doit être amplifiée de manière à accroître la profondeur des marchés de l’économie du sport, actuellement au troisième rang de l’Union Européenne. La feuille de route du comité stratégique du contrat de filière, signé en 2016, favorisera l’émergence de nouveaux modèles économiques, l’accélération de la transformation numérique des chaînes de valeur du sport, la structuration d’une offre sport et tourisme, l’amélioration de l’offre notamment par des équipements « démonstrateurs et innovants » et la croissance des sports techniques. A l’international, la structuration de la présence française sur les marchés des grands événements sportifs internationaux (GESI) devra contribuer à la stratégie d’influence française par le sport.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sport Programme n° 219 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -476,7 +458,6 @@ Avec 45 000 entreprises, 275 000 emplois et un chiffre d’affaires de 38 millia
 ### INDICATEUR 5.1 Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -497,7 +478,6 @@ Enfin, il est proposé la reconduction des mêmes indicateurs « mission » : 1.
 L’État, les collectivités territoriales et leurs groupements, les fédérations sportives, les associations et les clubs locaux participent au développement de la pratique sportive. Le ministère chargé des sports intervient, au nom de l’État, pour initier et mettre en œuvre cette politique en faveur du sport en renforçant la connaissance et l’analyse des pratiques sportives, en attribuant des concours financiers et en personnels, en assurant la qualité de l’encadrement, en contribuant à la réalisation d’équipements sportifs et en soutenant l’organisation de grands événements internationaux qui ont un impact certain sur le nombre des licences. Le traitement de la réduction des inégalités d’accès entre les femmes et les hommes, entre les territoires urbains et ruraux, entre les personnes valides et les personnes en situation de handicap, d’une part, et la pratique des adolescents, d’autre part, feront l’objet d’une attention particulière dans le cadre des conventions d’objectifs passées avec les fédérations sportives. En matière d’appui en personnel, environ 1 600 agents du ministère exerçant des missions de conseiller technique sportif (CTS) sont placés auprès des fédérations, au niveau national ou régional (ligues régionales). Ils assurent des missions de développement de la pratique sportive, de promotion de la performance des sportifs français et de formation des cadres en vue des compétitions internationales. L’indicateur de résultat 1.1 associé à l’objectif de réduction des inégalités dans l’accès à la pratique sportive permet d’apprécier, in fine, l’impact des actions volontaristes de développement qu’accompagne le ministère. Les actions proposées se caractérisent par une pratique diversifiée et adaptée aux publics visés, des plans de féminisation et la prise en compte des difficultés rencontrées dans les quartiers populaires. Le ministère soutient prioritairement la pratique sportive licenciée, car le club est porteur de valeurs, constitue un outil en faveur de la « mixité sociale » et favorise l’engagement citoyen. Le club est un espace de rencontres entre des individus que rien ne prédestinait à se côtoyer. Il permet à certains publics qui en sont souvent éloignés d’accéder à des responsabilités. Les études réalisées par le ministère montrent que les personnes socialement défavorisées pratiquent nettement moins d’activités sportives que d’autres publics. Un des objectifs du ministère est de rapprocher la proportion des jeunes filles et des femmes parmi les détenteurs d’une licence sportive (38 % environ) de la proportion de femmes dans la population (51,5 %). De même, l’objectif visant à favoriser l’insertion des personnes handicapées passe par un soutien aux projets des fédérations spécifiques (handisport et sport adapté) mais aussi par une incitation des autres fédérations et des clubs qui leur sont affiliés à intégrer dans leurs activités les personnes handicapées. Le ministère examine avec l’ensemble des partenaires réunis au sein du Conseil national du sport les leviers à actionner permettant d’infléchir ces tendances. Cette politique se traduit également par la valorisation et la diffusion de « bonnes pratiques », la mise en place d’observatoires, de diagnostics, l’animation de réseaux par les quatre pôles ressources nationaux (sport et handicaps, sport éducation mixités et citoyenneté, sports de nature, sport-santé) avec notamment l’organisation de rencontres inter-fédérales. Les subventions allouées par le CNDS dans le cadre de la part territoriale (indicateur 1.2) constituent un soutien à des associations locales dont l’action met en œuvre les priorités ministérielles pour la réduction des inégalités territoriales, sociales, économiques et physiques, le soutien à l’emploi sportif et la promotion du sport comme facteur de santé. La consultation ciblée de l’ensemble des acteurs intéressés prévue cette année permettra à la fois d’amplifier et d’infléchir les actions entreprises en la matière de façon à mieux répondre aux besoins de la population.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 1.1 mission Pratique sportive des publics prioritaires
 
@@ -531,7 +511,6 @@ Le calcul de l’indicateur du taux de licences dans les quartiers prioritaires 
 Le décompte du nombre de clubs sportifs garantissant l’accueil de personnes en situation de handicap est effectué à partir du site internet « handiguide » (http://www.handiguide.sports.gouv.fr) qui permet, d’une part, à ces personnes de trouver un club d’accueil et, d’autre part, aux structures sportives de faire connaître leurs activités. L’inscription d’une structure sportive sur le site Internet « handiguide » fait l’objet, préalablement à sa publication, d’une validation par la direction départementale de la cohésion sociale compétente ou à défaut par le pôle ressources national sport et handicaps. L’outil « handiguide », permet de distinguer d’une part le nombre de clubs déclarant être en capacité d’accueillir des jeunes en situation de handicap, et d’autre part ceux accueillant réellement des personnes en situation de handicap. C’est ce dernier chiffre qui permet de mesurer la réalité de la pratique sportive des personnes en situation de handicap qui a été retenu. Sur les 6534 clubs inscrits sur la base de données à la date du 31 décembre 2016, 69 % d’entre eux ont mis à jour leur fiche permettant d’identifier si l’accueil de personnes en situation de handicap est effectif au sein de leur structure.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -560,7 +539,6 @@ Mode de calcul :
 - Sous-indicateur 1.2.1 : Statistique ORASSAMIS « personnes handicapées » dans la rubrique « statuts des personnes ». S’agissant des crédits alloués en faveur des personnes en situation de handicap, il a été décidé, à partir du PAP 2018 et conformément au contrat de performance liant l’État au CNDS, de cumuler la totalité des crédits attribués aux 2 fédérations spécifiques (handisport et sport adapté) mais aussi les crédits attribués pour le développement des actions des autres fédérations (valides) à destination des personnes en situation de handicap afin d’avoir une vision plus exhaustive des actions réalisées en la matière. La réalisation 2016 (8,1 %) prenait déjà en compte cette nouvelle méthodologie. La réalisation 2015 a été revue : 8,3 % au lieu de 5,9 % précédemment. La prévision initiale du PAP 2017 a été corrigée : 8,5 % au lieu de 7,0 % précédemment.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 - Sous-indicateur 1.2.2 : Statistique ORASSAMIS « Féminin » dans la rubrique « Genre du public bénéficiaire » au lieu de « pratique féminine et accès aux responsabilités » dans la rubrique « objectifs opérationnels » précédemment. Il a été décidé, à partir du PAP 2018 et conformément au contrat de performance liant l’État au CNDS, de ne plus se limiter aux 2 seules modalités « développement de la pratique féminine » et « formation des dirigeantes » (trop réducteur) mais d’élargir le périmètre à toutes les actions (quelle que soit la modalité) dont les bénéficiaires sont les femmes et les jeunes filles. Les réalisations 2015 et 2016 prennent en compte la nouvelle méthodologie. La prévision initiale du PAP 2017 a été également été revue (16,5 %).
 
@@ -591,7 +569,6 @@ Compte tenu des priorités ministérielles annoncées par le CNDS, deux cibles o
 Les prévisions pour 2018 et 2020 se basent sur une progression régulière de la fraction de la part territoriale du CNDS consacrée aux publics, territoires ou thématiques prioritaires avec une volonté d’accentuer l’accompagnement des actions en faveur du public féminin et des actions de prévention de la santé par le sport.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 29 -->
 
 ### OBJECTIF N° 2
 
@@ -635,7 +612,6 @@ Mode de calcul : la rigueur financière des fédérations sportives unisport et 
 - pour les fédérations multisports : 24 en réalisation 2015 et 2016 et en prévision 2017. Les données financières des fédérations agréées bénéficiant d’un soutien financier du ministère des sports sont communiquées au ministère dans les 6 mois suivant la clôture de leur exercice comptable. Les données de synthèse ne sont pas disponibles avant la fin du mois de septembre n+1. Les données présentées en réalisation d’une année n sont élaborées à partir des comptes financiers de l’année n-1. La situation financière des fédérations s’améliorant habituellement selon un processus continu, elles passent d’une situation dégradée à une situation fragile avant de se trouver dans une situation financière satisfaisante.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -663,7 +639,6 @@ Précisions méthodologiques
 Source des données : comptabilités des fédérations recueillies au cours de la campagne de conventions d’objectifs par la cellule de veille financière du bureau des fédérations unisport et des fédérations chargées du handisport et du sport adapté et par le bureau du développement des pratiques sportives, de l’éthique sportive et des fédérations multisports et affinitaires – Direction des sports. Mode de calcul : le taux d’autofinancement d’une fédération correspond au pourcentage des ressources ne provenant pas des subventions du ministère chargé des sports rapporté à l’ensemble des ressources de cette fédération. Le champ de l’indicateur couvre les fédérations unisport et multisports bénéficiant d’un soutien financier du ministère. Les données financières des fédérations agréées bénéficiant d’un soutien financier du ministère des sports sont communiquées au ministère dans les 6 mois suivant la clôture de leur exercice comptable. Les données de synthèse ne sont pas disponibles avant la fin du mois de septembre n+1. Les données présentées en réalisation d’une année n sont élaborées à partir des comptes financiers de l’année n-1.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 31 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -692,7 +667,6 @@ Le double projet des sportifs de haut niveau devra être encore mieux suivi par 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -722,7 +696,6 @@ Sous-indicateur 3.1.1 « Rang sportif apprécié à partir des résultats des fi
 La France était représentée dans 37 sports sur les 39 proposés au programme de Rio. La France ne s’était pas qualifiée en hockey et en beach-volley. La France se maintient à la 7e place au tableau des médailles et à la 6 e place à l’indice POP. On constate une stabilité des nations composant le Top 10, par rapport aux Jeux Olympiques de Londres.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
 La France est bien représentée en finales dans les sports dans lesquels elle était engagée, en revanche la réussite française en termes de médailles est moins importante que les nations classées devant elle au général à l’exception du Japon. Pour l’obtention de titres olympiques, elle a obtenu un taux de réussite de 19 % de sports médaillés d’or par rapport au nombre de sports disputés (6ème nation du Top 10 sur ces 2 indicateurs).
 
@@ -743,7 +716,6 @@ L’indicateur rang de la France est établi à partir de la moyenne des classem
 Plus large que le rayonnement médiatique, périmètre utilisé par l’indicateur du RAP 2012 qui plaçait la France en 5e position, l’indicateur du RAP 2013 positionnait la France à la 3 e place. En 2014, 2015 et 2016 la France se place à la 5e place. Il convient de rappeler que l’excellent résultat 2013 est pour partie lié au fait qu’il s’agissait d’une année post olympique. En 2013, de nombreux pays avaient fait le choix pour des raisons soit sportives de renouvellement de collectif, soit financières de ne pas participer aux épreuves mondiales, entraînant une baisse de la densité de la concurrence internationale profitable à la France.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 <!-- tableau id=p034-t132 pages=34 -->
 - **Titre** : Classement des nations
@@ -781,7 +753,6 @@ Source des données : Bureau des fédérations unisport et des fédérations cha
 Mode de calcul : cet indicateur mesure l’insertion professionnelle des sportif(ve)s de haut niveau deux ans après leur dernière inscription sur la liste des sportifs de haut niveau conformément à l’objectif de double projet sportif et professionnel assigné aux sportif(ve)s de haut niveau. Le champ de l’indicateur couvre l’ensemble des disciplines reconnues de haut niveau. Les données utilisées pour renseigner cet indicateur sont issues d’une enquête réalisée auprès des directeurs techniques nationaux (DTN) à partir des états, fournis par le ministère, de sportif(ve)s de haut niveau classés « Seniors » ou « Elite » deux ans après leurs dernières inscriptions en liste. L’objectif est de réduire sensiblement la proportion d’anciens sportif(ve)s de haut niveau en situation de recherche d’emploi deux ans après leur dernière inscription sur la liste des sportifs de haut niveau, ce qui peut être considéré pour une partie d’entre eux comme un échec au regard de la notion de double projet. Il convient cependant de nuancer les résultats bruts, d’une part parce que de nombreux sportifs sont engagés dans des cursus universitaires ou des formations professionnelles longues et d’autre part du fait de l’étalement des parcours de formation pour maintenir des volumes d’entraînement compatibles avec les exigences de la concurrence internationale. Le nombre de situations inconnues ou non renseignées est de 11 % en 2015 et 12 % en 2016. Au-delà les difficultés des fédérations à avoir connaissance de l’ensemble des situations individuelles des sportifs concernés par cette enquête, le faible taux constaté depuis 2015 du nombre de situations inconnues ou non renseignées démontre l’implication des fédérations dans le suivi socio-professionnel des sportifs de haut-niveau. Pour 2015 et 2016, il est considéré que les non répondants bénéficient d’une insertion professionnelle équivalente à la moyenne des répondants de l’ensemble du panel des fédérations concernées par l’enquête.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 35 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -802,7 +773,6 @@ Deux indicateurs sont associés à cet objectif.
 Le premier indicateur retrace l’évolution du nombre de sportifs de haut niveau, des collectifs nationaux ou espoirs ayant satisfait aux obligations de suivi médical au cours de l’année, rapporté au nombre total de sportifs de haut niveau, des collectifs nationaux ou espoirs.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Le second évalue la proportion de contrôles effectués en dehors des compétitions. Les analyses réalisées à l’occasion des contrôles hors compétition ne produisent qu’une fraction minime de résultats positifs, en raison de la liste de produits interdits plus limitée à l’entraînement qu’en compétition (excluant notamment le cannabis, les corticoïdes, les stimulants…).
 
@@ -828,7 +798,6 @@ Mode de calcul : le nombre de sportif(ve)s de haut niveau (SHN), de sportif(ive)
 Le taux de sportifs de haut niveau ayant bénéficié d’un suivi médical complet (78 % en 2016) est en baisse de 4 points par rapport à 2015. Le taux de sportifs « espoirs » ayant bénéficié d’un suivi médical complet (82 % en 2016) est en baisse de 4 points par rapport à 2015. La baisse de l’indicateur s’explique par les difficultés que peuvent rencontrer certaines fédérations sportives dans la prise en compte de cette obligation de suivi médical complet. Elle peut également résulter du refus de certains sportifs de s’y soumettre mais également en raison de disponibilité insuffisante pour certains sportifs internationaux qui voyagent pratiquement toute l’année en dehors de notre territoire. Par ailleurs, les centres médicaux sportifs, qui peuvent organiser ce suivi médical, ne sont pas toujours en mesure de réaliser la totalité des examens réglementaires prévus (de 6 à 11 examens) en une seule fois, et ne transmettent pas forcément systématiquement les factures et les résultats des examens aux fédérations sportives dans les délais impartis. Il en résulte ainsi une déperdition dans le recueil des résultats des examens et dans la réalisation de ces derniers, liée au refus ou aux difficultés pour certains sportifs de haut niveau à se déplacer à plusieurs reprises. La baisse de l’indicateur chez les SHN et les Espoirs pourrait également s’expliquer par un relâchement des fédérations au regard de la réforme de la surveillance médicale réglementaire introduite par la loi n° 2015-1541 du 27 novembre 2015 et l’arrêté du 13 juin 2016 (pour une application pratique en 2017) qui prévoient une rationalisation des examens médicaux obligatoires pour les SHN et qui laissent aux fédérations le soin de déterminer les examens médicaux nécessaires pour les Espoirs.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 37 -->
 
 Les prévisions pour 2017 et 2018 se basent néanmoins sur une progression régulière du nombre de sportifs de haut niveau des collectifs nationaux ou espoirs ayant satisfait aux obligations de suivi médical complet. L’objectif fixé pour 2020 est d’obtenir une mise en œuvre complète des obligations de suivi médical pour les différentes catégories de sportifs.
 
@@ -859,7 +828,6 @@ Malgré une hausse en 2016 de la part des contrôles hors compétition par rappo
 Cette évolution se heurte à certains obstacles, qui justifient son caractère progressif. En effet, la hausse des contrôles hors compétition suppose une connaissance des lieux d’entraînement, du domicile et l’emploi du temps des sportifs ciblés. Or les informations précises et fiables sur les plannings d’entraînement des sportifs sont difficilement accessibles dans les sports individuels. La difficulté est encore accrue par la volonté de l’Agence, eu égard aux enjeux de santé publique, de ne contrôler pas contrôler exclusivement les sportifs professionnels ou de haut niveau. L’Agence doit donc particulièrement s’appuyer sur ses réseaux, notamment celui des correspondants interrégionaux antidopage, disposant de la connaissance du milieu sportif local.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### OBJECTIF N° 5
 
@@ -896,7 +864,6 @@ Plus de 8 500 diplômes de niveau IV du champ sport (BPJEPS « sport ») ont ét
 En 2016, parmi les titulaires d’un BPJEPS « sport » en emploi, 74,1 % occupent un poste en relation directe avec le diplôme obtenu. Comparé à l’année précédente, le nombre de diplômes délivrés progresse de 6 %, le taux d’emploi (tous emplois confondus) atteint 79,5 % (+1,8 point), tandis que l’indicateur d’insertion recule de 3,3 points à 74,1 %. Compte tenu de variations annuelles importantes observées localement et de l’incomplétude des résultats disponibles pour 2016, il convient de relativiser ce recul qui reflète néanmoins un ralentissement de l’insertion dans des emplois en lien direct avec la formation. Les prévisions actualisées pour 2017, 2018 et 2020 se basent sur une légère amélioration de l'insertion par rapport à 2016.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -927,7 +894,6 @@ En 2016, parmi les titulaires d’un BPJEPS « sport » en emploi, 74,1 % occupe
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -956,7 +922,6 @@ En 2016, parmi les titulaires d’un BPJEPS « sport » en emploi, 74,1 % occupe
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -981,7 +946,6 @@ En 2016, parmi les titulaires d’un BPJEPS « sport » en emploi, 74,1 % occupe
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### DÉPENSES FISCALES1
 
@@ -1007,7 +971,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1048,7 +1011,6 @@ Les principales évolutions sont les suivantes :
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### MESURES DE TRANSFERTS
 
@@ -1089,7 +1051,6 @@ Le deuxième tableau ci-dessus présente un bilan de l’opération en termes de
 Dans le tableau ci-dessous, qui présente la dépense complète par nature, la colonne « 2016 et avant » comprend les dépenses réalisées des années 2006 à 2016. A noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit (cf. texte ci-après).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 45 -->
 
 <!-- tableau id=p045-t135 pages=45 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Unité** : (en millions d’euros)
@@ -1125,7 +1086,6 @@ En 2016, le loyer versé a été de 13,36 M€ en CP (11,66 M€ en AE), en se d
 - 9,06 M€ en CP (8,91 M€ en AE) pour les loyers de fonctionnement L2, L3 et L4, incluant 0,15 M€ de CP au titre de l'indemnisation des chambres (conformément à l'échéancier de paiement de l'avenant n° 9) ainsi que 0,38 M€ d’AE/CP au titre des prestations de sécurité-sûreté complémentaires au contrat, dans le cadre du renforcement du plan Vigipirate (avenant n° 14 – cf. infra).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 En 2017, le montant versé au titre du contrat de PPP devrait être de 13,36 M€ (11,59 M€ en AE), comme en 2016, et se décomposer à l’identique :
 
@@ -1156,7 +1116,6 @@ En 2017 a été signé (le 7 février) l’avenant n° 15, portant sur les les p
 A ce jour, six avenants sont en préparation, dont quatre devraient être finalisés courant 2017 (pavillons, nettoyage, « IRM », modifications/dégradations) et deux vraisemblablement en 2018 (sûreté/sécurité/incendie et climatisation des bâtiments G/H).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 47 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -1193,7 +1152,6 @@ Le montant contractuel initial de 2,80 M€ pour les CPER 2007-2014 concerne deu
 - 2,20 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre (Guadeloupe). Les opérations de restructuration du CREPS avaient été reportées de 2012 à 2013 dans l'attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue le 21 février 2013, ce qui a permis le rattachement du fonds de concours au programme 219 pour un montant de 2,75 M€ (en AE) courant 2013. Le retard pris sur ce programme d'opération explique que l‘engagement de l’État (consommation des AE) ne se soit réalisé intégralement qu’à fin 2015. En application de la loi NOTRe, le CPER a continué à s’exécuter selon les dispositions contractuelles pour les opérations engagées avant 2016. Les hébergements ont été ouverts pour la Coupe Davis 2016 et, pour ce qui concerne le bâtiment de restauration, la réception des travaux a été faite comme prévu en février 2017 mais de nombreuses réserves restent à lever. S’agissant des CP, le rattachement du fonds de concours a été effectif à hauteur de 2,20 M€ courant 2014 mais le rattachement du solde (0,55 M€) au budget de l’État n’a plus lieu d’être. En effet, les travaux de la dernière opération prévue au CPER - à savoir la construction de la salle d'escrime - n’ayant toujours pas démarré, un protocole d’accord a été signé le 26 juin 2017 entre la Ministre et le président du conseil régional, afin d’acter le transfert de la maîtrise d’ouvrage à la région pour cette opération, le financement devant être assuré par une subvention étatique correspondant à la totalité des crédits d’investissement résiduels du programme 219 sur cette opération. S’agissant du CNDS, la délibération n° 2014-19 du 19 novembre 2014 du conseil d’administration de l’établissement avait donné un avis favorable sur les dispositions prévues dans le CPER 2015-2020 des Pays de la Loire visant à, contribuer à hauteur de 5,50 M€ afin que le CREPS puisse disposer d’un complexe sportif pour mener ses différentes missions. Le paiement, qui devait débuter initialement en 2016 avec une convention d’attribution de subvention prévoyant l’échéancier de versement, devrait commencer en 2017 et s’étaler jusqu’en 2022.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p048-t168 pages=48 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1228,7 +1186,6 @@ Quant aux subventions pour charges de service public hors personnel, la seule é
 A noter que deux subventions sont toujours versées à des opérateurs rattachés à d’autres programmes : l’une au profit de l’ASP et l’autre à l’IFCE, tous deux ayant comme programme chef de file le programme 149 « Économie et développement durable de l’agriculture et de la forêt ». Si la subvention à l’IFCE est en légère augmentation par rapport au niveau de la LFI 2017, celle accordée à l’ASP (au titre de la rémunération des stagiaires de l’INSEP en formation professionnelle continue) est stabilisée au niveau atteint les deux dernières années (2016 et 2017).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 49 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1270,7 +1227,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2017 (48,58 M�
 - l’achèvement du contrat de plan État-région concernant le CREPS de Pointe-à-Pitre (0,85 M€). En réalité, ces derniers crédits devraient être transférés à la région Guadeloupe d’ici à la fin de l’année 2017, en application du protocole d’accord signé le 26 juin 2017 entre la ministre des sports et le président du conseil régional - protocole qui acte le transfert de la maîtrise d’ouvrage à la région pour la dernière opération prévue au CPER (construction de la salle d’escrime). Les clés d’ouverture des crédits de paiement sur AE 2018 indiquées dans l’échéancier ci-dessus sont très globales puisqu’elles s’appliquent à l’ensemble du programme 219, où prédominent très largement les crédits d’intervention (plus des ¾ des crédits du programme) pour lesquels AE = CP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1302,7 +1258,6 @@ L’action 1 du programme « Sport » contribue au sport pour tous par :
 - la mise en œuvre d’une fonction réglementaire d’observation et de conseil en matière d’équipements sportifs et de partage des sites de pratique. L’adaptation de ces équipements à l'évolution de la demande sociale et aux nouvelles formes de pratiques est encouragée par l’État. L’État veille également à ce que les règles fédérales concernant les équipements qui accueillent des compétitions soient adoptées selon une procédure régulière et facilite la concertation entre mouvement sportif et collectivités locales pour limiter l’impact financier de ces règles ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 51 -->
 
 - le recensement intégral des équipements sportifs, sites et espaces de pratique, par ses résultats et leur exploitation, fournit une connaissance partagée très précise de l’état du patrimoine sportif de notre pays et contribue à la définition et à la mise en œuvre de stratégies mieux adaptées. Le recensement fait l’objet d’une actualisation en continu et d’une vérification quadriennale exhaustive de ses données. L’analyse de l’offre d’équipements issue des données du recensement des équipements sportifs, espaces et sites de pratiques permet de réaliser un atlas national des équipements sportifs qui offre des indicateurs et des points de repère qui peuvent être partagés par l’ensemble des acteurs du sport ;
 
@@ -1338,7 +1293,6 @@ Les crédits de fonctionnement courant de cette action (0,99 M€ en AE = CP) co
 - la participation de l’État au recensement des équipements sportifs (0,46 M€ en AE = CP, soit la reconduction de la dotation LFI de ces dernières années). Il s’agit de poursuivre la mise en œuvre, par les services déconcentrés, du recensement des équipements sportifs, fondé sur la mise à jour en continu des déclarations obligatoires des propriétaires d'équipement et sur une révision exhaustive des fiches descriptives d'un quart des équipements chaque année (l'objectif étant de conduire par cycle de quatre ans une révision totale des données du recensement). Ce recensement des équipements sportifs est au cœur des problématiques d’aménagement du territoire : c’est un des outils d’observation permettant aux maîtres d’ouvrage d’élaborer des stratégies partagées à même de doter le pays des équipements structurants dont il a besoin et de veiller à réduire les déséquilibres territoriaux, révélés par exemple par l’atlas des équipements sportifs ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - la réalisation de la première tranche d’une nouvelle enquête (après la précédente réalisée en 2010) sur la pratique sportive en France (0,30 M€ en AE = CP). La maîtrise d’œuvre de cette enquête sera réalisée par l’Institut de la jeunesse et de l’éducation populaire (INJEP), en association éventuellement avec un ou plusieurs partenaires publics. La réalisation de la seconde et dernière tranche de cette enquête interviendra en 2019 ;
 
@@ -1369,7 +1323,6 @@ Il y a une triple explication à la forte augmentation de cette dotation par rap
 - enfin, une remise à niveau très importante (+37,90 M€) sur le dispositif, institué en LFI 2017, de remboursement du coût de la compensation, auprès de l’Agence centrale des organismes de sécurité sociale (ACOSS), des exonérations de charges sociales accordées au titre des rémunérations des arbitres et juges sportifs. Au final, le coût de ce dispositif (qui constitue un transfert aux ménages) s’élèvera ainsi à 59,00 M€ en AE/CP en 2018.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 53 -->
 
 Les autres dispositifs relevant de l’action 1 du programme n° 219 voient leur dotation 2017 reconduite en 2018 :
 
@@ -1407,7 +1360,6 @@ Le champ du sport de haut niveau repose sur des critères bien établis qui sont
 Depuis la réforme de l’INSEP (décret du 25 novembre 2009), cet établissement est chargé de l’animation du réseau du sport de haut niveau constitué par les établissements publics du ministère et les structures retenues dans le cadre des parcours de l’excellence sportive des fédérations sportives. Depuis 2013, cette mission s’est considérablement renforcée avec la conduite de plusieurs actions dans le cadre du réseau « Grand INSEP » dont le pilotage est assuré par l’INSEP. Le principal objectif poursuivi par ce dispositif est de renforcer le travail collaboratif entre les établissements (mutualisation, partage d’outils et d’expériences, travaux techniques thématiques conduits par 8 équipes projet, etc.) et donc d’améliorer la qualité de l’accompagnement des sportifs de haut niveau sur l’ensemble du territoire.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La population de sportifs concernés par cette politique est de 6 330 sportifs de haut niveau, auxquels s’ajoutent les sportifs classés « espoirs » (7 380), les partenaires d’entraînement (320) et les sportifs hors liste ministérielle appartenant aux structures retenues dans les PES.
 
@@ -1436,7 +1388,6 @@ Par ailleurs, des aides directes aux sportifs de haut niveau en matière financi
 S’agissant de la retraite des sportifs de haut niveau, instaurée par la loi de financement de la sécurité sociale pour 2012, le ministère assure sur le programme sport la compensation du coût de la validation de trimestres par le versement d’une contribution à la branche vieillesse du régime général de sécurité sociale. Depuis 2016, la couverture des accidents du travail et des maladies professionnelles, instaurée par la loi n° 2015-1541 du 27 novembre 2015 visant à protéger les sportifs de haut niveau et professionnels et à sécuriser leur situation juridique et sociale, est financée par des crédits spécifiques.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 55 -->
 
 <!-- tableau id=p055-t156 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1473,7 +1424,6 @@ Enfin, 0,55 M€ en AE = CP sont destinés à couvrir en 2018le montant de la re
 Par ailleurs, diverses dépenses sont nécessaires à la mise en œuvre des interventions en faveur du sport de haut niveau : marchés d’assistance juridique et financière (notamment pour le suivi de la concession du Stade de France), prestations d’études (en particulier dans le cadre du contrat de filière sport), frais d’organisation de réunions, frais de déplacement d’experts conviés à participer à des réunions organisées par la direction des sports, documentation, etc. Elles sont évaluées à 0,48 M€ en AE = CP pour 2018.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1508,7 +1458,6 @@ La rénovation de la partie Nord du site, qui comprend les locaux d’hébergeme
 Pour 2018, l’annuité de l’ensemble du loyer d’investissement/financement (dit L1) reste fixée à 4,30 M€ en CP, dont 1,69 M€ de CP au titre de l’amortissement imputé en titre 5.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 57 -->
 
 La rénovation de la partie Sud du site, où sont situés les équipements sportifs, est réalisée sous la maîtrise d’ouvrage de l’État. La rénovation de la partie Sud du site, où sont situés les équipements sportifs, est réalisée sous la maîtrise d’ouvrage de l’État. Les opérations en cours, dont la maîtrise d’ouvrage a été déléguée à l’OPPIC, concernent les aménagements extérieurs et la réalisation du terrain de grands jeux de la zone sud-ouest ainsi que l’achèvement de la rénovation du complexe sportif Jean Letessier et de la réfection de l’étanchéité du complexe Marie-Thérèse Eyquem. Une seule opération nouvelle est programmée pour 2018 : il s’agit d’une opération pluriannuelle de mise aux normes des galeries techniques. Au total, en 2018, l’enveloppe des crédits programmés pour la rénovation de la partie Sud du site de l’INSEP s'élève à 2,10 M€ en AE et 2,83 M€ en CP.
 
@@ -1554,7 +1503,6 @@ Ces crédits couvrent :
 2018 constituera la première année de la nouvelle génération de conventions pluriannuelles (2018-2021) qui épouse quasiment la durée de l’olympiade.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Sur cette action, 81,65 % des crédits ont été affectés en 2016 aux fédérations olympiques, 12,67 % aux fédérations non olympiques et 5,68 % aux fédérations multisports. Ces subventions concernent principalement la préparation et la participation aux stages et compétitions sportives des équipes de France.
 
@@ -1599,7 +1547,6 @@ Ce dispositif constitue un transfert aux ménages ;
 Ce dispositif constitue un transfert aux autres collectivités ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 59 -->
 
 9) le financement par les services déconcentrés régionaux d'actions de formation des sportifs, d’insertion sociale et professionnelle des sportifs de haut niveau dans le tissu économique local, à hauteur de 1,70 M€ en AE = CP (comme les années précédentes).
 
@@ -1652,7 +1599,6 @@ Sont imputées sur cette ligne en 2018 des opérations d’investissement immobi
 - 0,10 M€ en AE = CP pour faciliter l’installation d’une cellule du comité paralympique et sportif français (CPSF) à l’INSEP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 03 5,8 %
 
@@ -1688,7 +1634,6 @@ La prévention du dopage est une mission assurée par l’État. Les médecins c
 Le ministère chargé des sports met en œuvre un contrôle des établissements d’activités physiques et sportives et des éducateurs sportifs via les directions départementales chargées de la cohésion sociale (DDCS/DDCSPP) afin d’assurer la sécurité des pratiquants. Dans un souci de prévention des accidents et pour une meilleure adéquation de l’encadrement juridique aux pratiques physiques ou sportives, les directions départementales veillent à l’effectivité des déclarations d’accident et mènent des enquêtes administratives telles que prévues par le code du sport, afin d’éclairer les autorités de tutelle sur leurs conditions de survenue.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 61 -->
 
 Par ailleurs, la sécurité des équipements sportifs représente un enjeu fondamental pour la sécurité des pratiquants et des spectateurs. Le ministère chargé des sports mobilise les compétences de ses personnels en ce qui concerne, d’une part, les procédures d’homologation des enceintes accueillant des manifestations sportives et d’homologation des circuits de vitesse et, d’autre part, la participation aux commissions consultatives départementales de sécurité et d’accessibilité.
 
@@ -1722,7 +1667,6 @@ La lutte contre le dopage ne peut en effet trouver sa pleine efficacité qu’au
 Les crédits de fonctionnement courant de cette action s’élèvent en 2017 à 0,31 M€ en AE = CP,montant identique à celui de ces dernières années. Ils couvrent la réalisation de campagnes de communication visant à promouvoir la sécurité des pratiquant(e)s sportif(ve)s (campagne montagne - hiver et été, campagne de sécurité des loisirs nautiques, campagne sur les risques liés aux baignades, etc.) ainsi que des actions de prévention des accidents avec des partenaires publics (conseil supérieur de la montagne, commission de sécurité des consommateurs, Institut de veille sanitaire, etc.) et l’établissement des cartes professionnelles pour tous les éducateurs sportifs qualifiés, rémunérés et déclarés par les services déconcentrés du ministère chargé des sports.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1759,7 +1703,6 @@ Au niveau national, le ministère chargé des sports mène une action partenaria
 Au niveau local (BOP régionaux), le ministère apporte un soutien financier toujours très substantiel (0,60 M€ en AE = CP), en particulier dans le cadre des contrats locaux de sécurité et d’appels à projets ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 63 -->
 
 5) subventions accordées, au titre de la lutte contre le dopage, à l'Agence française de lutte contre le dopage (AFLD) et à l'Agence mondiale antidopage (AMA), à hauteur de 10,34 M€ en AE = CP, ce qui traduit la priorité donnée à un nouveau renforcement des moyens de ces agences (+12,5 %) par rapport à leur dotation 2017 – qui avait déjà enregistré un accroissement de +10 % par rapport à la LFI 2016
 
@@ -1797,7 +1740,6 @@ Les certifications sont créées en lien avec les partenaires sociaux de la comm
 La formation professionnelle conduisant aux qualifications du sport permet aux employeurs de s’attacher le concours de personnels qualifiés. L’organisation de ces formations peut relever de la sphère privée ou publique.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les établissements publics de formation relevant du ministère des sports et leurs structures associées de formation jouent un rôle déterminant dans ce dispositif. Ils conçoivent et conduisent des formations en poursuivant les objectifs suivants :
 
@@ -1846,7 +1788,6 @@ Ils se décomposent en :
 3) dépenses de fonctionnement courant au niveau central, reconduites au niveau atteint ces dernières années (0,20 M€ en AE et en CP). Ces dépenses sont nécessaires à la mise en œuvre des actions de formation et de promotion des métiers du sport : frais d’organisation de regroupements et groupes de travail (notamment investis dans la rénovation des formations), fonctionnement et prise en charge des déplacements de la commission professionnelle consultative (CPC) des métiers de l'animation et du sport et de la commission de reconnaissance des qualifications (CRQ), achat de documentation, études etc.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 65 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1899,7 +1840,6 @@ Ils couvrent :
 Ce dispositif constitue un transfert aux autres collectivités ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 2) les rémunérations versées par l’État (via l'Agence de services et de paiement – ASP) aux seuls stagiaires de l’INSEP relevant de la formation professionnelle continue et inscrits dans des formations à recrutement national (0,18 M€ en AE et en CP). Le montant de la dépense prévue est calculé sur la base d’un effectif de 55 stagiaires pour un coût moyen par stagiaire de l’ordre de 3 182 €, frais de gestion inclus.
 
@@ -1912,7 +1852,6 @@ Le travail d’ingénierie qui est réalisé consiste en la définition des mét
 Ce dispositif constitue un transfert aux autres collectivités.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Programme n° 219 Sport 67 -->
 
 <!-- tableau id=p067-t127 pages=67 -->
 - **Titre** : OPÉRATEURS
@@ -1944,7 +1883,6 @@ Les transferts (0,175 M€) correspondent à la rémunération, via l’ASP (age
 Le CNDS, opérateur du programme, n’est pas financé par une subvention pour charges de service public mais par des taxes affectées à hauteur de 133,4 M€ en 2018 (soit 128,1 M€ nets de frais d’assiette et de recouvrement).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sport Programme n° 219 OPÉRATEURS PLF 2018 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -1983,7 +1921,6 @@ Rappel du schéma d’emplois 2018 en ETP +4
 Le plafond d’emploi des opérateurs est maintenu à 529 ETPT en 2018 et résulte de l’extension en année pleine du schéma d’emploi de 2017 (-4 ETPT dont -3 pour INSEP, -2 pour les écoles nationales des sports et +1 pour le Musée national du sport) et de créations d’emplois (+4 ETPT dont +3 pour l’INSEP et +1 pour le Musée national du sport).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Programme n° 219 Sport 69 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2018,7 +1955,6 @@ La qualité de la concertation organisée au second semestre 2013, le consensus 
 S’agissant des subventions d’équipement, et à la suite d’un rapport de l’Inspection générale de la jeunesse et des sports diffusé le 11 juillet 2014, le conseil d’administration du CNDS a décidé d’arrêter le guichet ouvert de l’enveloppe générale et de définir des critères d’éligibilité aux subventions plus contraignants. L’intervention du CNDS (hors politique contractuelle) est recentrée sur les équipements structurants d’envergure nationale (10 M€ en 2015 puis 15 M€ en 2016 et 2017) et dans les territoires carencés (25 M€ sur le triennal). Par ailleurs, en 2017, deux nouvelles enveloppes de soutien aux équipements sportifs, d’un montant de 10 M€ chacune, ont été votées : l’une concerne le développement d’équipements sportifs en outre-mer, l’autre concerne des petits équipements de proximité (type aires de fitness et plateaux multisports) dans le cadre du plan « héritage 2024 » destiné à accompagner la candidature de Paris aux Jeux olympiques et paralympiques de 2024. Toutefois, en 2018, dans une logique de concentration de l’action du CNDS, sur le sport pour tous, celui-ci renforcera la sélectivité de ses investissements sur les équipements sportifs en les limitant aux équipements « démonstrateurs » pour les collectivités territoriales.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sport Programme n° 219 OPÉRATEURS PLF 2018 -->
 
 Enfin des dispositions ont été adoptées visant à engager l’établissement dans la simplification des procédures administratives, la rationalisation de l’instruction par les services et des justifications de l’utilisation des fonds.
 
@@ -2047,7 +1983,6 @@ Le solde de ces mouvements portera donc les ressources brutes du CNDS à 133,4 M
 Le conseil d’administration du CNDS qui se réunira à l’automne 2017 sera chargé de répartir les concours financiers de l’établissement entre les différentes enveloppes.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Programme n° 219 Sport 71 -->
 
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
@@ -2101,7 +2036,6 @@ Ces dépenses sont ventilées comme suit :
 - les crédits de paiement sur subventions d’équipement : 67 M€ dont 15,5 M€ pour les stades de l’Euro 2016.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sport Programme n° 219 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p072-t130 pages=72 -->
 - **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
@@ -2154,7 +2088,6 @@ Le montant des opérations ayant un impact négatif sur la trésorerie s’élè
 Le PLF 2018 prévoit le maintien du plafond d’emplois qui sera atteint au 31 décembre 2017, soit 23 ETPT.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Programme n° 219 Sport 73 -->
 
 ### Ecoles nationales des sports
 
@@ -2179,7 +2112,6 @@ Le contrat d’objectifs et de performance 2015-2018 a été finalisé lors du c
 L’Institut français du cheval et de l’équitation (IFCE), sous double tutelle des ministères chargés de l’agriculture et des sports, couvre un champ d’intervention très large lié à la filière équine et à l’équitation. La subvention pour charges de service public du ministère chargé des sports est attribuée au titre des missions qui lui sont dévolues dans les champs du sport de haut niveau, de l’art équestre (Cadre noir de Saumur) et de la formation dans le domaine du sport.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sport Programme n° 219 OPÉRATEURS PLF 2018 -->
 
 L’année 2018 sera marquée par la mise en place du nouveau contrat d’objectif et de performance, actuellement en préparation, qui aura pour objectif d’adapter les missions au besoin de développement de la filière équine. Par ailleurs, l’IFCE devra poursuivre la mise en œuvre de la réorganisation territoriale débutée en 2016, la restructuration de son organigramme, tout en faisant évoluer son modèle économique et augmenter ses ressources propres, notamment en provenance du Cadre noir.
 
@@ -2207,7 +2139,6 @@ Hors périmètre, la subvention pour charges de service public prévue pour l’
 Le montant total des subventions pour charges de service public prévu d’allouer aux 3 écoles (ENSM +ENVSN +IFCE) pour 2017 représente 20,97 M€ (13,13 M€ pour l’ENVSN et l’ENSM et 7,84 M€ pour l’IFCE). Sur ce montant de 20,97 M€, un montant de 19,71 M€ est alloué au titre de la masse salariale, soit 94 %.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Programme n° 219 Sport 75 -->
 
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
@@ -2262,7 +2193,6 @@ Périmètre : ENSM +ENVSN L’équilibre financier s’établit dans le rapport 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sport Programme n° 219 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p076-t162 pages=76 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2301,7 +2231,6 @@ L’Institut national du sport, de l’expertise et de la performance (INSEP) es
 Le programme d’investissement sur la zone Sud (équipements sportifs) se poursuit pour adapter en permanence les installations aux exigences de la haute performance sportive. Après les opérations de rénovation du stade couvert (Halle Maigrot – 2007), de la piste extérieure (stade Omnès – 2010) et des gymnases Paillou (2011) et Eyquem (2013), la construction d’un nouveau complexe sportif couvert (d’Oriola – 2009), d’une aire de tir à l’arc (2013) et d’un centre aquatique (2014), trois opérations sont actuellement en cours de réalisation : réfection d’étanchéité du gymnase Eyquem, rénovation du gymnase Letessier et réalisation d’un terrain de grands jeux extérieur.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Programme n° 219 Sport 77 -->
 
 Le contrat d’objectifs et de performance conclut pour la période 2015-2017 entre en phase d’évaluation pour permettre l’écriture du prochain contrat sur la période 2018-2020, en cohérence avec le projet d’établissement. L’année 2017 a été particulièrement consacrée à l’installation d’une nouvelle cellule de gouvernance (Directeur général, directeurs généraux adjoints), à la consolidation du réseau « Grand INSEP » et à l’optimisation de la relation entre la Direction des sports et l’établissement dans l’installation d’une délégation ministérielle à la haute performance sportive.
 
@@ -2345,7 +2274,6 @@ La subvention de 19,58 M€ de masse salariale comprend une provision de 0,81 M�
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sport Programme n° 219 OPÉRATEURS PLF 2018 -->
 
 S’agissant des autorisations de dépenses inscrites au budget 2017, les autorisations d’engagement et crédits de paiement votés au budget initial 2017 s’expliquent :
 
@@ -2400,7 +2328,6 @@ Le prélèvement de trésorerie nécessaire à l’équilibre financier 2017 ne 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Programme n° 219 Sport 79 -->
 
 Conformément aux instructions budgétaires, seules les dépenses directes par destination sont ventilées dans les différentes rubriques. Ceci explique la prééminence des fonctions support (61,41 % des CP, dont 89,71 % des CP en section d’investissement). Compte tenu des missions assignées à l’établissement, c’est en toute logique que figurent ensuite parmi les principales destinations de dépenses :
 
@@ -2431,7 +2358,6 @@ Le plafond d’emplois alloué à l’INSEP est fixé à 287 ETPT pour 2018. Cet
 Les emplois hors plafond comprennent 6 emplois aidés (emplois d’avenir) et 6 emplois à mi-temps d’agents de surveillance des internats de majeurs dans le cadre de conventions passées avec les fédérations.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sport Programme n° 219 OPÉRATEURS PLF 2018 -->
 
 ### MNS - Musée national du sport
 
@@ -2472,7 +2398,6 @@ Le musée a enregistré 45 825 visiteurs en 2016. De janvier à juillet 2017, la
 La subvention pour charges de service public attribuée au musée à partir du programme 219 « Sport » prévue au PLF 2018 s’élève à 2,91 M€ en AE=CP dont 1,22 M€ au titre de la masse salariale qui comprend les provisions pour le financement des dépenses consécutives à la titularisation des agents contractuels dans le cadre de la loi dite « Sauvadet ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Programme n° 219 Sport 81 -->
 
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
@@ -2524,7 +2449,6 @@ Le Musée national du sport prévoit un solde budgétaire nul pour 2017. Le fond
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sport Programme n° 219 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p082-t148 pages=82 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2545,7 +2469,6 @@ Le Musée national du sport prévoit un solde budgétaire nul pour 2017. Le fond
 Le plafond d’emplois du Musée national du sport s’établit pour 2018 à 21 ETPT, soit une augmentation de 1 ETPT correspondant à l’extension en année pleine de la création d’un emploi à compter du 1er septembre 2017 (augmentation de 0,25 ETPT en 2017 et 0,75 ETPT en 2018).
 
 <!-- p. 83 -->
-<!-- entete-page: PROGRAMME 163 -->
 
 # Jeunesse et vie associative
 
@@ -2564,7 +2487,6 @@ Le plafond d’emplois du Musée national du sport s’établit pour 2018 à 21 
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Jeunesse et vie associative Programme n° 163 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2581,7 +2503,6 @@ Il convient enfin de développer de nouveaux services numériques. Afin de libé
 Sur un plan budgétaire, 20,8 M€ seront consacrés au renforcement des capacités d’intervention des associations. Au-delà, l’État contribue fortement au développement de la vie associative à l’aide de différents dispositifs fiscaux relevant, soit du régime applicable aux organismes (les associations loi de 1901 ne sont en principe pas soumises aux impôts commerciaux), soit d’incitations fiscales aux dons. Le total de ces mesures, rattachées au programme 163, s’élève à plus de 2 Md d’euros.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Jeunesse et vie associative Programme n° 163 85 -->
 
 ### Renouveler les actions d’éducation populaire
 
@@ -2598,7 +2519,6 @@ Comme les enquêtes sur les valeurs des jeunes le montrent régulièrement, ceux
 L’accès des jeunes à l’information, dans tous les domaines, est une condition indispensable de leur accès à cette autonomie. En matière d’emploi bien entendu mais aussi de logement, de santé, de culture, de loisirs. Trop souvent encore, les jeunes se heurtent à des difficultés liées à la grande complexité et au foisonnement des offres dans chacun de ces domaines. Le non-recours les touche particulièrement. Pour résorber ces difficultés, le ministère a entrepris de repositionner le réseau Information Jeunesse. Fort de 1 300 points d’accueil répartis sur  l’ensemble du territoire et capable de délivrer une information à la fois généraliste et précise, ce réseau constitue un outil très important à conforter. Le programme assurera le financement de ce réseau à hauteur de 6,3 M€ en 2018. Parallèlement le ministère a entrepris de développer un outil numérique, la « boussole des droits », qui permettra aux jeunes, de manière simple, intuitive et précise de trouver le service le plus proche ou l’information indispensable à la poursuite de leur parcours. La mobilité internationale est également un facteur important d’intégration sociale et professionnelle des jeunes. Les bénéfices pour ceux-ci sont à la fois personnels et professionnels : la découverte d’une autre culture et la compréhension mutuelle, l’acquisition de compétences socio-professionnelles grâce à la mobilité et l’engagement, constituent de puissants atouts pour leur avenir. Le ministère dispose d’importants leviers d’intervention dans ce domaine : le service civique bien sûr mais aussi les programmes portés par deux offices internationaux – l’Office franco-allemand pour la jeunesse (OFAJ) et l’Office franco-québécois pour la jeunesse (OFQJ) – ainsi que par l’agence Erasmus +Jeunesse  & Sports. Les jeunes les plus éloignés de la mobilité et de manière générale les jeunes issus de milieux défavorisés constituent des publics prioritaires pour l’ensemble des opérateurs impliqués dans cette politique. Cela suppose de développer des mesures spécifiques pour mettre tous les jeunes en situation de bénéficier d’une telle expérience et d’en titrer tous les bénéfices. À titre d’exemple, chaque année, environ 189 000 jeunes bénéficient des programmes de l’OFAJ (8,6 millions de bénéficiaires depuis sa création en 1963), qui permettent de soutenir la mobilité de plus de 60 000 jeunes Français.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Jeunesse et vie associative Programme n° 163 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### Développer le service civique
 
@@ -2624,7 +2544,6 @@ Enfin, dans tous les domaines d’intervention évoqués précédemment, la ques
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 87 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2657,7 +2576,6 @@ Mode de calcul : nombre de missions démarrant l'année n, réalisées par des j
 Au niveau national, 15 % des jeunes quittent l’enseignement sans aucun diplôme ou avec un brevet seul. Pour 2016, la part de ces jeunes réalisant une mission de service civique est de 17,6 %. Ceci témoigne de la mobilisation en faveur d’un service civique ouvert à tous les jeunes qui souhaitent s’engager. Ces derniers sont en outre 25,2 % à avoir un niveau inférieur au baccalauréat (y compris CAP-BEP) pour 28 % en population générale (cf. « Chiffres clés de la jeunesse pour 2016, source INSEE  enquête SRCV-SILC, traitement DJEPVA-MEOS).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 La prévision pour 2018 conduit à une progression de la cible à 26 % incluant les jeunes ayant un CAP-BEP validé. Elle est justifiée par la double volonté de s’inscrire dans la dynamique constatée depuis 2015 et de tendre, comme l’illustre la cible fixée pour 2020, à se rapprocher de la proportion constatée s’agissant de la population générale.
 
@@ -2709,7 +2627,6 @@ Cet indicateur permet de mesurer la satisfaction des jeunes qui ont accompli un 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 89 -->
 
 Précisions méthodologiques
 
@@ -2743,7 +2660,6 @@ Par ailleurs, il est indispensable d’assurer la formation des bénévoles aux 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -2789,7 +2705,6 @@ Les accueils collectifs de mineurs doivent offrir des vacances ou des temps de l
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 91 -->
 
 Précisions méthodologiques
 
@@ -2802,7 +2717,6 @@ Mode de calcul : nombre de contrôles effectués par les fonctionnaires des serv
 Il est prévu de renforcer les contrôles effectués sur les accueils de mineurs avec hébergement et sans hébergement pour atteindre en 2018, respectivement, les taux de 11 % et 10 % d’établissements contrôlés. Plusieurs leviers d’action seront utilisés à cette fin, tels que la définition et la mise en œuvre d’un plan départemental de protection des mineurs en accueils collectifs, ainsi que la mobilisation de l’ensemble des fonctionnaires des services déconcentrés chargés de la jeunesse pour accomplir cette action prioritaire. Par ailleurs, ces contrôles sont priorisés de manière à ce qu’ils portent sur les organisations les plus à risques.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2831,7 +2745,6 @@ Il est prévu de renforcer les contrôles effectués sur les accueils de mineurs
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 93 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2858,7 +2771,6 @@ Il est prévu de renforcer les contrôles effectués sur les accueils de mineurs
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p094-t237 pages=94 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2875,7 +2787,6 @@ Il est prévu de renforcer les contrôles effectués sur les accueils de mineurs
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 95 -->
 
 ### DÉPENSES FISCALES3
 
@@ -2904,15 +2815,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 95 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p096-t555 pages=96 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2927,7 +2835,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 97 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2957,7 +2864,6 @@ Par ailleurs, l’article 39 de la loi n° 2016-1088 du 8 août 2016 relative au
 La structure du programme n’a pas été modifiée entre 2017 et 2018. Il est néanmoins signalé, à compter de 2018, le financement au sein de l’action 1 (développement de la vie associative) du Compte d’engagement citoyen (cf infra).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p098-t168 pages=98 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -2976,7 +2882,6 @@ La structure du programme n’a pas été modifiée entre 2017 et 2018. Il est n
 L’Agence du service civique (ASC) est le seul opérateur financé par le programme « Jeunesse et vie associative ». D’un montant de 447,6 M€, la subvention pour charges de service public (SCSP) qui lui est allouée est en progression par rapport à la LFI 2017 (+62,6 M€, soit +16 %). Le budget ainsi prévu permettra l’indemnisation de 557 000 « mois -jeunes » (somme du nombre de jeunes indemnisés chaque mois d’une année civile) contre 440 000 en LFI 2017 (soit +27 %).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 99 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3012,7 +2917,6 @@ Totaux 540 657 493 1 000 000 0 0
 Le programme 163 comprenant dans sa quasi totalité des crédits de catégorie 32 (subvention pour charges de service public) et de titre 6, il s’exécute en AE=CP. Néanmoins des restes à payer structurels sont constatés chaque année. Les restes à payer estimés pour la fin de l’exercice 2018 s’expliquent pour l’essentiel par les sommes qui resteront à couvrir sur différents marchés de communication et d’informatique relatifs au service civique, à échéance du 31 décembre.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3048,7 +2952,6 @@ Les crédits nécessaires à ces différentes interventions sont inscrits à l�
 Les crédits (23 305 928 €) inscrits à l’action 1 financent six dispositifs visant à promouvoir et développer la vie associative. À périmètre courant, les crédits d’intervention (subventions) alloués à la vie associative  apparaissent en baisse entre la LFI 2017 et le PLF 2018. Cette situation s’explique par la suppression de la réserve parlementaire (7,5 M€ en 2017 sur l’action 1 du programme 163). A périmètre constant (hors réserve parlementaire) les crédits destinés à l’appui à la vie associative sont stables par rapport à la LFI 2017.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 101 -->
 
 ### Le fonds de développement de la vie associative (FDVA) : 8 150 851 €
 
@@ -3071,7 +2974,6 @@ Placés sous l’autorité directe des préfets, les délégués à la vie assoc
 Créé par l’article 39 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, le CEC s’inscrit dans le compte personnel d’activité (CPA) et vise à reconnaître et valoriser l’engagement des bénévoles associatifs à travers l’octroi d’heures de formation citoyenne ou professionnelle adossées au compte personnel de formation (CPF). Sont notamment éligibles à cette valorisation, sous conditions de durée d’engagement, les activités de service civique, de réservistes citoyens (civiques, communaux de sécurité civile, de défense et de sécurité, de la police nationale, de l’éducation nationale), de maîtres d’apprentissage, de dirigeants et encadrants bénévoles associatifs, Dans la limite d’un plafond de 60 heures cumulables au titre du compte d’engagement citoyen, 20 heures de formation peuvent être allouées aux personnes engagées dans l’une de ces formes de citoyenneté, à raison notamment d’une durée d’exercice propre à chaque forme. Ce nouveau droit à formation vaut quel que soit le statut de l’engagé : étudiant dès 16 ans, actif (salarié, agent public, indépendant, chômeur, inactif) ou retraité. Ce droit s’ajoute aux droits à formation acquis au titre de l’activité professionnelle, pour saluer l’importance de l’engagement citoyen au service de la collectivité. Les crédits inscrits au programme 163 pour 2018 ont vocation à financer les heures de formation dispensées mais aussi à prendre en charge les dépenses liées à la mise en place et au fonctionnement du système de déclaration, gestion et validation des droits.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Le soutien national aux associations agréées Jeunesse et éducation populaire (JEP) : 7 245 251 €
 
@@ -3093,7 +2995,6 @@ ACTION N° 02 12,9 %
 En matière de jeunesse et d’éducation populaire, l’État se mobilise, notamment à travers le programme « Jeunesse et vie associative », pour permettre l’accès des jeunes à une information accessible et lisible, favoriser la mobilité locale et internationale ainsi que l’accès à des loisirs sécurisés et de qualité. Pour favoriser l’information des jeunes, le ministère soutient la structuration du réseau « Info-jeunesse » composé du centre d’information et de documentation jeunesse (CIDJ), tête de réseau et centre de ressources national, ainsi que des centres régionaux d’information jeunesse (CRIJ) qui animent un réseau de proximité constitué des bureaux information jeunesse (BIJ) et des points information jeunesse (PIJ). Le ministère encourage les échanges interculturels et la mobilité des jeunes en s’appuyant principalement sur l’Office franco-allemand pour la jeunesse (OFAJ) et l’Office franco-québécois pour la jeunesse (OFQJ). Il contribue également au dialogue et à la coopération internationale dans ce domaine par sa participation à la conférence des ministres de la jeunesse et des sports des pays ayant le français en partage (CONFEJES). L’accès aux loisirs constitue, en particulier pour les enfants et les jeunes qui en sont socialement ou géographiquement éloignés, un complément indispensable à l’éducation reçue en milieu scolaire. Le ministère intervient, en liaison avec d’autres acteurs, pour rendre accessibles aux enfants d’âge scolaire et aux jeunes des loisirs de qualité dans une perspective de mixité sociale. Il participe ainsi à l’élaboration et au financement d’actions conduites dans les territoires prioritaires (zones rurales enclavées et quartiers défavorisés), notamment dans le cadre des projets éducatifs territoriaux (PEDT) élaborés par les collectivités locales. Les séjours de vacances et les accueils de loisirs constituent des étapes essentielles dans le parcours vers l’autonomie des jeunes, en leur offrant souvent leurs premières expériences de vie hors du cadre familial tout en favorisant la mixité sociale. En la matière l’État soutient le développement d’une nouvelle génération de « colos » de qualité et veille à ce que les organisateurs assurent la sécurité physique et morale et la protection des mineurs accueillis collectivement hors du domicile parental. L’action de l’État en faveur de la jeunesse et de l’éducation populaire se traduit également par un soutien aux projets portés par des acteurs de proximité, collectivités territoriales et associations. Cette action vise à permettre aux associations agréées de disposer de structures pérennes leur permettant d’inscrire leurs actions dans une durée suffisante pour produire des résultats. Cela suppose souvent l’intervention d’un salarié qui fédère le concours des bénévoles réguliers ou occasionnels. Le soutien du ministère à cette structuration de l’action associative prend la forme de subventions dédiées à la rémunération d’un salarié associatif versées par l’intermédiaire du FONJEP agissant pour le compte de l’État. L’attribution de ces subventions pluriannuelles s’inscrit dans une démarche de maillage territorial local (plus de 2 800 implantations associatives) en privilégiant les associations faiblement dotées en personnel salarié. Le ministère attribue également via ses directions régionales des subventions à des associations locales. Les crédits nécessaires à la réalisation de ces actions en faveur de la jeunesse et de l’éducation populaire sont inscrits à l’action 2.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 103 -->
 
 <!-- tableau id=p103-t528 pages=103 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3115,7 +3016,6 @@ Les crédits (69 711 938 €) inscrits à l’action 2 financent six dispositifs
 La politique française de coopération internationale en matière de jeunesse s’inscrit dans de multiples cadres : européen, francophonie, bilatéral. Ces coopérations ont toutes pour but de favoriser l’échange de pratiques, de contribuer au développement des politiques de jeunesse dans les pays partenaires mais aussi d’inspirer la politique française.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La coopération européenne en matière de jeunesse intègre les aspects spécifiques de la politique de jeunesse (information, participation, volontariat, métiers de l’animation) mais aussi les aspects transversaux (éducation et formation, insertion sociale et professionnelle). Cette stratégie européenne de jeunesse adoptée pour dix ans (2009-2018) est soutenue par le programme européen Erasmus +qui est amené à jouer un rôle déterminant dans le domaine éducatif : permettre au citoyen d’acquérir les compétences et la créativité dont ils ont besoin, moderniser les systèmes éducatifs, s’adapter aux nouvelles méthodes d’enseignement et d’apprentissage, saisir les nouvelles opportunités et favoriser l’innovation. En France, la gestion et l’animation de ce programme est confiée à deux agences : l’Agence Erasmus+France Éducation & Formation, plus spécialisée dans le domaine scolaire, universitaire de l’apprentissage et de la formation professionnelle et l’Agence Erasmus+Jeunesse & Sport, plus spécialisée dans l’éducation non formelle et le suivi des publics fragiles.
 
@@ -3132,7 +3032,6 @@ Il est essentiel d’informer gratuitement les jeunes sur tous les sujets les co
 Au niveau national, le CIDJ (centre d’information et de documentation jeunesse) est le centre ressource qui élabore l’information de niveau national diffusée dans le réseau. En 2018, le ministère accordera une subvention de 2 182 877 € au CIDJ pour financer le plan d’actions pluriannuel du centre, le fonctionnement de l’association et les missions spécifiques telles que l’animation technique documentaire nationale du réseau Information jeunesse, l’actualisation et le développement d’une base de données documentaire ou la production et la diffusion d’informations en direction des jeunes et des professionnels de jeunesse.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 105 -->
 
 Au niveau régional, les CRIJ (centres régionaux de l’information jeunesse) accueillent les jeunes, produisent des contenus d’information à caractère régional en s’appuyant sur les contenus documentaires diffusés par le CIDJ et assurent l’animation du réseau Information Jeunesse sur l’ensemble de la région. Pour 2018, l’aide financière de 4 152 206 € que le ministère apporte aux CRIJ, calibrée en fonction du nombre de jeunes de 15 à 28 ans de la région et du nombre de départements couverts, est destinée à l’accueil des jeunes et à la coordination de l’animation du réseau régional, au financement de productions documentaires, de formations des personnels et d’actions concertées du réseau.
 
@@ -3147,7 +3046,6 @@ Le développement de cette offre de loisirs éducatifs élargie fait l’objet  
 Le champ de l’animation est caractérisé par une très grande porosité entre le secteur professionnel et le secteur non professionnel. Les brevets d’aptitude aux fonctions d’animateur (BAFA) et de directeur (BAFD) en accueils collectifs de mineurs, qualifications non professionnelles, représentent près de 80 % des certifications délivrées dans le champ de l’animation. Environ 96 000 nouveaux candidats s’inscrivent chaque année et près de 56 000 brevets sont délivrés. Dans le cadre des formations professionnelles de l’animation, près de 5 000 diplômes (BAPAAT, BPJEPS, DEJEPS, DESJEPS) sont délivrés chaque année. Dans les deux cas, les formations sont dispensées par des organismes de formation habilités par l’État. En 2018, le ministère financera à hauteur de 410 840 € l’organisation des examens et certifications (logistique des épreuves, jurys, etc.) et la valorisation des acquis de l’expérience nécessaires à l’obtention des diplômes professionnels du champ de l’animation (brevets ou diplômes d’État). Ces crédits sont inscrits en dépenses de fonctionnement (titre 3). Au-delà de la délivrance de diplômes, le ministère souhaite favoriser l’insertion professionnelle des jeunes dans les métiers de l’animation. Initié dans le cadre du CIEC, le dispositif « Sésame vers l’emploi pour le sport et l’animation dans les métiers de l’encadrement » (SESAME) permettra, dans la continuité des actions engagées depuis 2015, d’accompagner vers un emploi d’éducateur sportif ou d’animateur des jeunes âgés de 16 à 25 ans rencontrant des difficultés d’insertion sociale et/ou professionnelle et résidant au sein d’un quartier prioritaire de la politique de la ville (QPV) ou d’une zone de revitalisation rurale (ZRR). Les crédits mis à disposition des préfets de région (tant par le programme 219 « Sport » que par le programme 163 « Jeunesse et vie associative ») doivent permettre, en complément des dispositifs de droit commun d’aide à l’emploi ou à la formation professionnelle, de prendre toute mesure en vue de favoriser les parcours de qualification et d’accès à l’emploi dans les métiers du sport et de l’animation. Les crédits destinés à ce dispositif, s’agissant du programme 163, s’élèvent à 950 000 € en 2018.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Le soutien aux projets associatifs « Jeunesse Éducation Populaire » (JEP) : 44 337 095 €
 
@@ -3184,7 +3082,6 @@ Ces crédits seront consacrés à diverses dépenses liées aux activités de l�
 Les dépenses de soutien aux activités JEP sont inscrites en dépenses de fonctionnement.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 107 -->
 
 ACTION N° 04 82,8 %
 
@@ -3204,7 +3101,6 @@ Le volontaire bénéficie d’un régime de protection sociale complet, d’une 
 Le service civique est valorisé dans le parcours du jeune par la remise d’une attestation de service civique délivrée par l’État à la personne volontaire à l’issue de sa mission. La période d’engagement pourra par ailleurs être intégrée dans son livret de compétence et son passeport orientation et formation, au bénéfice de son cursus universitaire. Le dispositif bénéficie d’une notoriété générale très bien installée chez les jeunes âgés de 16 à 25 ans. 94 % des jeunes de 16 à 25 ans et 94 % des personnes âgées de 26 ans et plus déclarent en avoir entendu parler. 90 % des jeunes de 16 à 25 ans déclarent en avoir une bonne image. Enfin, 67 % se déclarent intéressés par cette expérience d’engagement. Les anciens volontaires tirent quant à eux un bilan très positif du dispositif : 91 % se déclarent satisfaits de cette expérience. 70 % des anciens volontaires considèrent que leur mission leur a permis de mieux comprendre la société. Plus de 80 % d’entre eux estiment que le service civique leur a permis de découvrir un nouvel environnement professionnel et d'acquérir de nouvelles compétences qui pourront leur être utiles pour leur avenir. (sources : Connaissance, représentations et potentiel d’attractivité du service civique, Regards croisés entre les 16-25 ans et les 26 ans et plus, Baromètre IFOP 2016, sondage Kantar pour l’Agence du Service Civique - Suivi du parcours des jeunes volontaires du Service Civique – Novembre 2016) L’objectif pour 2018 est d’atteindre un effectif de 150 000 volontaires dans le dispositif.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p108-t156 pages=108 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3219,7 +3115,6 @@ Le service civique est valorisé dans le parcours du jeune par la remise d’une
 Une subvention pour charge de service public de 447,6 M€ sera versée à l’Agence du service civique en 2018. Des éléments complémentaires figurent dans la partie « Opérateurs » du présent projet annuel de performances.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Jeunesse et vie associative Programme n° 163 109 -->
 
 <!-- tableau id=p109-t127 pages=109 -->
 - **Titre** : OPÉRATEURS
@@ -3262,7 +3157,6 @@ Aucun crédit n’est alloué à cet opérateur par dotation en fonds propres ou
 En 2018, les ETPT inscrits au programme 163 sont tous destinés à l’Agence du service civique (ASC), opérateur unique du programme. Le plafond d’emplois de l’ASC pour l’année 2018 est stable par rapport au plafond prévu en LFI 2017. Au total, l’ASC disposera en 2018 de 85 ETPT se décomposant en 51 ETPT sous plafond et 34 ETPT hors plafond (dont 1 contrat aidé). Ces 34 ETPT hors plafond sont à rattacher à l’activité liée à la mise en œuvre du programme européen Erasmus+jeunesse & sports au sein de l’Agence et sont intégralement financés par la subvention de l’Union européenne.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p110-t150 pages=110 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
@@ -3298,7 +3192,6 @@ Rappel du schéma d’emplois 2018 en ETP
 Le plafond d’emplois de l’Agence est de 51 ETPT. Compte tenu du dynamisme du service civique, ce plafond est stabilisé par rapport à 2017.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Jeunesse et vie associative Programme n° 163 111 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3315,7 +3208,6 @@ Le contrat d’objectifs et de performance pour la période 2015-2017 conclu ent
 Fin avril 2017, près de 274 000 volontaires ont réalisé une mission d’engagement de service civique depuis la création du programme. Le dispositif bénéficie d’une notoriété générale très forte chez les jeunes âgés de 16 à 25 ans : 94 % des jeunes de 16 à 25 ans déclarent en avoir entendu parler ; 90 % des jeunes de 16 à 25 ans déclarent en avoir une bonne image. Les anciens volontaires tirent un bilan très positif du dispositif : 91 % se déclarent satisfaits de cette expérience. 70 % des anciens volontaires considèrent que leur mission leur a permis de mieux comprendre la société. Plus de 80 % d’entre eux estiment que le service civique leur a permis de découvrir un nouvel environnement professionnel et d'acquérir de nouvelles compétences qui pourront leur être utiles pour leur avenir. (source : enquête Kantar 2016).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p112-t158 pages=112 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3371,7 +3263,6 @@ La subvention pour charges de service public (SCP) attribuée à l’Agence du s
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Jeunesse et vie associative Programme n° 163 113 -->
 
 <!-- tableau id=p113-t148 pages=113 -->
 - **Titre** : DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
@@ -3408,7 +3299,6 @@ La ventilation des dépenses par destination est la suivante :
 - Subvention UE Erasmus +jeunesse & sports : le financement européen des projets éligibles dans le cadre du programme Erasmus +est assuré à hauteur de 15,5 M€. Ces dépenses sont budgétées pour l’essentiel à hauteur des recettes versées par l’Union européenne.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p114-t148 pages=114 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

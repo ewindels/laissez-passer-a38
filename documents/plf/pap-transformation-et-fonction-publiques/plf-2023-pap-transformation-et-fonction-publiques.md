@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -168,7 +167,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Transformation et fonction publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transformation et fonction publiques Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -195,7 +193,6 @@ Elle est également la tutelle budgétaire de deux opérateurs, l’institut nat
 Le programme 349, piloté par la direction interministérielle de la transformation publique (DITP), finance d’une part l’accompagnement des transformations via les crédits de fonctionnement de titre 2 qu’elle gère en propre, et d’autre part la transformation de l’action publique au travers du Fonds pour la transformation de l’action publique (FTAP) à vocation interministérielle.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Transformation et fonction publiques Mission 9 -->
 
 ##### 3/ Programme 352 « Innovation et transformation numériques »
 
@@ -218,7 +215,6 @@ L’effort de renforcement de l’attractivité de la fonction publique est marq
 Il est prévu que le déploiement des outils de gestion des ressources humaines se poursuive en 2023, avec l’adoption du système d’information RenoiRH par le ministère de l’Éducation Nationale pour les personnels non enseignants et par plusieurs Établissements Publics, dont ceux du Ministère des Armées ; avec la généralisation du module d’évaluation professionnelle « Estève » (DGFiP, militaires, magistrats) et du système d’information compétences « SI compétences » ; avec la demande de nouveaux modules pour le SIRH interministériel.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transformation et fonction publiques Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### 2/ Des ressources renouvelées pour accompagner la transformation de l’action publique et du service à l’usager
 
@@ -241,7 +237,6 @@ Dans le cadre du plan de résilience, une enveloppe budgétaire spécifique de 1
 La transition écologique sera intégrée aux discussions et concertations avec les organisations syndicales  ; elle sera également inscrite au cœur des politiques RH, notamment par le développement de la formation aux enjeux de la transition énergétique.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Transformation et fonction publiques Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -295,7 +290,6 @@ La transition écologique sera intégrée aux discussions et concertations avec 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transformation et fonction publiques Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -374,10 +368,8 @@ La transition écologique sera intégrée aux discussions et concertations avec 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Transformation et fonction publiques Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transformation et fonction publiques Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -413,7 +405,6 @@ La transition écologique sera intégrée aux discussions et concertations avec 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Transformation et fonction publiques Mission 15 -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -437,7 +428,6 @@ La transition écologique sera intégrée aux discussions et concertations avec 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -458,7 +448,6 @@ Au regard de cet enjeu, le programme cible ainsi l’investissement immobilier a
 Le programme 348 n’a pas l’ambition de financer la rénovation énergétique de l’ensemble du parc immobilier de l’État et de ses opérateurs. Il s’inscrit dans un cadre plus global. En effet, trois autres vecteurs de financement permettent à la politique immobilière de répondre aux enjeux sociétaux et environnementaux : le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État, les programmes budgétaires des ministères et la mission «  Plan de relance ».
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Présentation stratégique Programme n° 348 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -473,7 +462,6 @@ Le programme 348 n’a pas l’ambition de financer la rénovation énergétique
 ##### INDICATEUR 2.1 : Efficience énergétique - Coût du kwhep économisé
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -512,7 +500,6 @@ Les économies d’énergie prévues dans les projets de rénovation des cités 
 1) des gains sur la facture énergétique des cités lauréates, grâce aux travaux impactant directement et positivement la performance énergétique des immeubles (isolation extérieure ou intérieure, changement de système de chauffage, construction de nouveaux bâtiments à faible consommation, changement des dispositifs d’éclairage, etc.) ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Objectifs et indicateurs de performance Programme n° 348 21 -->
 
 2) des gains issus de la suppression de factures énergétiques, au titre de la libération de biens locatifs et domaniaux, actuellement occupés par des services emménageant, à l’issue des travaux, dans les cités lauréates, dont l’occupation est ainsi optimisée.
 
@@ -559,7 +546,6 @@ L’optimisation des surfaces occupées peut être réalisée comme suit :
 - libération de bâtiments domaniaux ou locatifs, actuellement occupés par des services qui seront in fine installés dans la cité à l’issue des travaux et viendront la densifier (tous les projets comportent des actions de densification par libération de bâtiments, à plus ou moins grande échelle selon l’occupation actuelle et la configuration des bâtiments. Le projet d’Orléans prévoit par exemple la libération de 17 bâtiments, permettant de libérer 13 000 m² de surface utile brute) ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Objectifs et indicateurs de performance PLF 2023 -->
 
 - pour certains projets, augmentation de la surface utile brute des bâtiments existants, grâce à des aménagements de locaux (combles…) (ex : Charleville-Mézières) ;
 
@@ -602,7 +588,6 @@ Comme pour les indicateurs supra, le dispositif de suivi des projets par la DIE 
 La prévision d’efficience énergétique, comme la prévision d’économie d’énergie attendue ont connu une diminution qui s’explique par le retrait des opérations de Melun et de Brest qui ont fait diminuer le nombre total d’opérations retenues de 39 à 37.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Présentation des crédits et des dépenses fiscales Programme n° 348 23 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -643,7 +628,6 @@ La prévision d’efficience énergétique, comme la prévision d’économie d�
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p024-t226 pages=24 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -674,7 +658,6 @@ La prévision d’efficience énergétique, comme la prévision d’économie d�
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Justification au premier euro Programme n° 348 25 -->
 
 ## Justification au premier euro
 
@@ -703,7 +686,6 @@ Sur le volet rénovation des cités administratives, les projets retenus sont va
 Cette variété et cette recherche d’innovation sont le fruit des études approfondies et des échanges itératifs entre la DIE, la communauté interministérielle, en particulier le ministère de la transition écologique, les préfets, les porteurs de projet et les administrations occupantes. L’objectif a été, pour chaque projet, d’étudier l’adéquation entre le budget global proposé, l’état bâtimentaire et les travaux de mise à niveau nécessaires, les travaux de densification, et les travaux d’amélioration de la performance énergétique. Les phases de mise en œuvre des projets constituent des opportunités pour les acteurs économiques de proposer aux porteurs de projet, des solutions innovantes et performantes, complémentaires en termes de matériaux, de technologie afin d’opter, selon un bilan coûts / avantages.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Justification au premier euro PLF 2023 -->
 
 L’ensemble des cités administratives financées par le programme notifieront les marchés de travaux d’ici la fin de l’année 2022. Ainsi l’ensemble des cités seront en chantier entre la fin 2022 et le début de l’année 2023. Plusieurs cités seront par ailleurs livrées dès 2023. A la fin août 2022 l’état d’avancement du programme de rénovation est le suivant :
 
@@ -736,7 +718,6 @@ Sur le volet résilience, les crédits déployés financent principalement des d
 Pour répondre à l’objectif d’accélération de la transition énergétique au sein du parc immobilier de l’État, le périmètre du programme 348 est élargi. Son objet porte désormais sur la « Performance et résilience des bâtiments de l’État et de ses opérateurs ».
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Justification au premier euro Programme n° 348 27 -->
 
 ### Dépenses pluriannuelles
 
@@ -784,7 +765,6 @@ En outre, trois éléments liés au fonctionnement habituel des marchés publics
 - pour les marchés hors MGP, le séquençage prévu des notifications au fur et à mesure que les tranches de travaux seront livrées.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -818,7 +798,6 @@ Les montants en AE et en CP ont été déterminés à l’aide des échéanciers
 Les prestations intellectuelles financées dans le cadre du P348 étant liées à des travaux immobiliers, il s’agit uniquement de dépenses d’investissement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Justification au premier euro Programme n° 348 29 -->
 
 #### ACTION (9,1 %)
 
@@ -863,7 +842,6 @@ Certaines opérations immobilières de rénovation des cités administratives de
 En CP, le montant a été déterminé à l’aide des échéanciers établis par les préfets et les porteurs de projets et correspond pour 2023 aux échéances d’Amiens, Lyon, Lille et Nantes
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p030-t179 pages=30 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -911,7 +889,6 @@ L’ensemble des dépenses de Résilience correspondent à des dépenses d’inv
 ##### MINISTRE CONCERNÉ : STANISLAS GUERINI, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Transformation publique Programme n° 349 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -948,7 +925,6 @@ En cohérence avec un programme de transformation publique qui place les citoyen
 Le programme Services Publics + formalise les engagements de service public commun à l’ensemble des administrations publiques. Il s’appuie sur une plateforme adossée à service-public.fr qui permet d’afficher les résultats des services publics à la maille de chaque point de contact avec les usagers, et permet à ces derniers de partager leur expérience. Services Publics + est ainsi un programme d’excellence opérationnelle en même temps qu’un programme de transformation interne qui fait des usagers et des agents les acteurs de l’amélioration continue des services publics.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Transformation publique Programme n° 349 33 -->
 
 La DITP est également chargée de la simplification administrative au bénéfice des usagers. Elle coordonne les programmes de simplification des documents administratifs et d’amélioration des parcours usagers par événements de vie, dans une approche omnicanale.
 
@@ -995,7 +971,6 @@ Par la délégation de la direction des achats de l’État, un pôle interminis
 En 2023, la DITP disposera de 15,2 M€ destinés au financement de ces missions.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Transformation publique Programme n° 349 Présentation stratégique PLF 2023 -->
 
 ##### Le Fonds pour la transformation de l’action publique
 
@@ -1018,7 +993,6 @@ Depuis 2018, 8 sessions d’appels à projets ont été réalisées. Depuis 2022
 Fort de la concrétisation permise grâce à l’octroi de financements entre 2018 et 2022, un nouveau schéma d’investissement triennal de 330 M€ est ainsi proposé, dont 120 M€ dès la première année en 2023. Ces financements seront attribués aussi bien en administration centrale qu’en services déconcentrés. Le fondement de la gouvernance restera stable : la Direction du Budget, la Direction interministérielle du Numérique et la Direction interministérielle de la Transformation publique demeurent les principaux responsables des arbitrages des projets soumis à leur appréciation.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Transformation publique Programme n° 349 35 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1047,7 +1021,6 @@ Fort de la concrétisation permise grâce à l’octroi de financements entre 20
 ##### INDICATEUR 5.1 : Note d’appréciation des interventions mises en œuvre par les consultants internes de la DITP auprès des autres administrations
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Transformation publique Programme n° 349 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1091,7 +1064,6 @@ Mode de calcul  : nombre de lauréats pour lesquels le contrat est signé dans 
 En ce qui concerne le délai d’instruction moyen des projets, les années 2021 et 2022 ont été marquées par la juxtaposition de l’organisation en parallèle des appels à projets FTAP et de la sélection des projets candidats au fonds innovation et transformation numérique pilotée par la DITP (FITN8), fonds qui s’inscrit dans la dynamique du Plan de relance. Cette évolution a impliqué en 2021 et début 2022 de rationaliser le temps de sélection dévolu au FTAP pour un projet donné, afin de pouvoir absorber la charge consacrée à la sélection des projets au titre du FITN8.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Transformation publique Programme n° 349 37 -->
 
 De façon plus spécifique en 2022, les délais de sélection ont été impactés par les éléments de contexte suivants :
 
@@ -1135,7 +1107,6 @@ Mode de calcul  : nombre de projets ayant un impact direct sur la qualité de t
 L’évaluation de l’impact direct se fait sur la base du lien entre le projet et l’amélioration des conditions de travail des agents. Il est précisé que certains projets ont un impact sur les usagers et sur les agents. Ils sont alors comptabilisés pour les deux sous-indicateurs.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Transformation publique Programme n° 349 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1175,7 +1146,6 @@ Cependant ces pourcentages seront revus à la baisse pour tenir compte des derni
 S’agissant de la rentabilité, une étude menée sur 85 % des projets de l’enveloppe initiale, fondée sur le déclaratif des porteurs fait apparaître les données suivantes : en tenant compte de la valorisation de la masse salariale économisée et des économies de fonctionnement réalisées, les économies annuelles post-déploiement s’établissent à hauteur de 600 M€, auxquelles s’ajoutent les économies indirectes et les nouvelles recettes annuelles pour un montant d’environ 700 M€. Ainsi le taux de rentabilité indiqué d’1,4 semble être un taux qui pourra être atteint a minima.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Transformation publique Programme n° 349 39 -->
 
 #### OBJECTIF
 
@@ -1226,7 +1196,6 @@ Mode de calcul  : nombre de champs synthèse et météo complétés par les ter
 Un fort taux de complétude signale une bonne implication des territoires dans le pilotage local des politiques prioritaires, ainsi qu’un accompagnement soutenu dans la conduite du changement lié au pilotage de politiques publiques par la donnée. La cible de 100 % dans la durée doit permettre à ce que les effets des politiques prioritaires soient effectivement pilotés et perçus par l’ensemble des Français dans leur vie quotidienne et dans l’ensemble des territoires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Transformation publique Programme n° 349 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 4 – Assurer la transparence auprès des citoyens et usagers des résultats des services publics
 
@@ -1273,14 +1242,12 @@ Sources des données : Fiches d’évaluation de fin de mission.
 Mode de calcul : Moyenne des notes (/5) attribuées en fin de mission par les administrations bénéficiaires d’un accompagnement par les équipes de la DITP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Transformation publique Programme n° 349 41 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 Dans sa mission d’accompagnement de la transformation publique, la DITP est en mesure de proposer aux administrations un appui à leur transformation, prenant en compte leurs spécificités et leurs besoins. L’intervention des consultants internes de la DITP auprès des administrations peut être complétée par l’appui de consultants externes (besoin d’une expertise complémentaire, augmentation de la capacité à déployer un projet). L’appui de consultants externes dans un format dit d’ « équipe intégrée » fait partie de l’offre de service de la DITP. Une note maximale de satisfaction des administrations accompagnées directement par les experts de la DITP ou en équipe intégrée dans la durée est ainsi recherchée.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Transformation publique Programme n° 349 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1321,7 +1288,6 @@ Dans sa mission d’accompagnement de la transformation publique, la DITP est en
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Transformation publique Programme n° 349 43 -->
 
 <!-- tableau id=p043-t226 pages=43 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1351,7 +1317,6 @@ Dans sa mission d’accompagnement de la transformation publique, la DITP est en
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Transformation publique Programme n° 349 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p044-t222 pages=44 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -1381,7 +1346,6 @@ Dans sa mission d’accompagnement de la transformation publique, la DITP est en
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Transformation publique Programme n° 349 45 -->
 
 ## Justification au premier euro
 
@@ -1400,7 +1364,6 @@ Dans sa mission d’accompagnement de la transformation publique, la DITP est en
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Transformation publique Programme n° 349 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1436,7 +1399,6 @@ Dans sa mission d’accompagnement de la transformation publique, la DITP est en
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Transformation publique Programme n° 349 47 -->
 
 ### Justification par action
 
@@ -1470,7 +1432,6 @@ Une évolution des modalités de sélection a été effectuée à l’été 2022
 Par ailleurs, le cadencement de la sélection est modifié : les projets ne seront plus sélectionnés par vagues d’appels à projets (AAP) mais feront l’objet d’une instruction selon un mode guichet, expérimenté dans le cadre des fonds «  Plan de relance » et qui permet un temps de réponse diminué. Les projets sont sélectionnés par vagues d’appels à projets (AAP), afin de favoriser une comparaison des projets entre eux et d’en optimiser ainsi la sélection. Le comité d’investissement est composé de la direction du budget (DB), et de la direction interministérielle de la transformation publique (DITP) et de la direction interministérielle du numérique (DINUM). Les projets doivent respecter plusieurs critères pour être éligibles à l’examen de la candidature par le comité : être portés en priorité par l’État et ses opérateurs ; avoir une taille adaptée pour avoir un impact en termes de modernisation de l’action publique ; être cofinancés par le ou les porteurs de projet.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Transformation publique Programme n° 349 Justification au premier euro PLF 2023 -->
 
 Les projets éligibles sont ensuite sélectionnés sur la base des six critères suivants :
 
@@ -1507,7 +1468,6 @@ Depuis 2022, le FTAP intègre également un nouveau critère d’éligibilité r
 Au 120 M€ proposés en 2023 s’ajoutent 121,5 M€ d’AE et 70,3 M€ de CP qui permettront d’honorer les contrats de transformation FTAP issus de la précédente période 2018-2022. Au total, 241,5 M€ en AE et 190,3 M€ en CP sont ainsi prévus en 2023 pour cette action.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Transformation publique Programme n° 349 49 -->
 
 Enfin, le comité d’investissement promeut désormais le financement graduel des projets. Dans ce cas, le FTAP finance une première partie, afin de s’assurer du bon déroulé du projet. Une deuxième candidature peut ensuite être déposée par le lauréat pour faire l’objet d’une nouvelle subvention.
 
@@ -1552,7 +1512,6 @@ La DITP est chargée de mettre en œuvre le programme de transformation de l’a
 - des contribuables : promouvoir l’efficacité des dépenses publiques.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Transformation publique Programme n° 349 Justification au premier euro PLF 2023 -->
 
 La DITP participe notamment :
 
@@ -1579,7 +1538,6 @@ En 2023, la DITP poursuivra la mise en œuvre de deux projets à forte valeur in
 Enfin, la circulaire du Premier ministre n° 6329/SG du 19 janvier 2022 fixe les modalités d’encadrement du recours par les administrations et les établissements publics de l’État aux prestations intellectuelles. La DITP s’est vue confiée la création d’un pôle interministériel d’achat de prestations intellectuelles de conseil qu’elle continuera d’animer en 2023. Parmi ses objectifs, l’internalisation du conseil et le renforcement de la capitalisation par la création d’une base de données partagée sur le recours aux prestations de conseil constituent des chantiers prioritaires.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Transformation publique Programme n° 349 51 -->
 
 <!-- tableau id=p051-t156 pages=51 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1615,7 +1573,6 @@ Le dispositif s’articule également avec le programme des maisons France servi
 La totalité des 4000 postes a été attribuée par le comité de sélection aux structures d’accueil candidates. Près de 140 conseillers numériques sont en cours de formation. Les derniers en sont au stade du recrutement par la structure d’accueil, du conventionnement ou de l’attente du départ en formation. Le dispositif a connu un fort succès auprès des structures d’accueil publiques comme privées, ainsi que du grand public.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Transformation publique Programme n° 349 Justification au premier euro PLF 2023 -->
 
 Le dispositif a été mis en place grâce à la mobilisation de 250 M€ du plan France Relance qui financeront encore le programme à hauteur de 28 M€ en 2023. Il est conjointement piloté par le Ministre de la transformation et de la fonction publiques, le Ministre de la Transition écologique et des Collectivités Territoriales et le Ministre délégué chargé de la Transition numérique et des Télécommunications et relève de la politique prioritaire du Gouvernement « Devenir la première puissance numérique européenne ». Il est opéré par le Programme Société Numérique de l’Agence Nationale de la Cohésion des Territoires, avec l’appui technique de la Banque des Territoires. Il a été décidé une pérennisation du soutien de l’État à ce dispositif avec l’ouverture d’une ligne budgétaire dédiée, doté de 44  M€ dès 2023. Ce dispositif, qui s’inscrit dans le cadre partenarial de la Stratégie nationale pour un numérique inclusif lancée en 2018, s’en retrouve ainsi conforté.
 
@@ -1653,7 +1610,6 @@ Le CIPC déploie son action au niveau interministériel :
 - Proposition de séminaires de travail, de formations et valorisation des actions menées par les référents
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Transformation publique Programme n° 349 53 -->
 
 - Apporter aux citoyens plus de transparence et de lisibilité sur les démarches initiées par l’État et les suites qui leur sont données. Le CIPC pilote la plateforme de la participation citoyenne, en lien avec les ministères, avec le souci de rendre compte en détail des objectifs, des modalités et des suites de chaque concertation initiée par l’État. https ://participation-citoyenne.gouv.fr/
 
@@ -1676,7 +1632,6 @@ Le CIPC déploie son action au niveau interministériel :
 ##### MINISTRE CONCERNÉ : STANISLAS GUERINI, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Innovation et transformation numériques Programme n° 352 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1713,7 +1668,6 @@ Le programme 352 concourt à la réalisation de deux objectifs principaux :
 Le programme permet de financer l’émergence et le développement de produits et services numériques innovants pour résoudre des problèmes de politiques publiques. La création de ces services publics repose sur des outils performants et des méthodes de travail agiles et ouvertes. À ce titre, le programme 352 a permis de renforcer l’accompagnement technique et méthodologique aux administrations, en soutenant notamment le développement d’incubateurs ministériels, pour les aider à déployer des services innovants qui répondent le mieux aux besoins des usagers et des agents publics.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Innovation et transformation numériques Présentation stratégique Programme n° 352 57 -->
 
 ##### 2 - Développer des méthodes de recrutement innovantes pour résoudre les défis publics
 
@@ -1744,7 +1698,6 @@ Par ailleurs, la DINUM a pour objectif de faire monter en compétence des agents
 ##### INDICATEUR 2.3 : Nombre de nouveaux agents publics impliqués dans la diffusion de l'approche Startup d'État
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1783,7 +1736,6 @@ Nombre de nouveaux agents publics impliqués dans la diffusion de l’approche S
 - Part des femmes dans les nouveaux agents publics impliqués dans l’approche Startup d’État
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 59 -->
 
 #### OBJECTIF 1 – Favoriser l'émergence de produits numériques utiles aux usagers et aux agents
 
@@ -1828,7 +1780,6 @@ La DINUM joue un rôle crucial dans l’émergence de ces services à impact nat
 - de l’accompagnement transverse à la montée en qualité des produits ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLF 2023 -->
 
 - de l’accompagnement stratégique à l’industrialisation et à la pérennisation assuré par l’équipe de la mission BETA à la DINUM.
 
@@ -1889,7 +1840,6 @@ NB : le FAST peut également cofinancer la création de nouveaux incubateurs de
 Le Fonds d’accélération des Startups d’État et de Territoire (FAST) est un programme d’accélération proposé par beta.gouv.fr aux produits numériques conçus selon l’approche Startups d’État qui souhaitent bénéficier du soutien de la Direction interministérielle du numérique (DINUM) pour augmenter leur impact et leur qualité de service.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 61 -->
 
 Ce programme est structuré autour d’un cofinancement de la Startup d’État à hauteur de 50  % sur l’année et d’un accompagnement opérationnel et stratégique par une équipe d’experts de beta.gouv.fr.
 
@@ -1934,7 +1884,6 @@ Ce nouvel indicateur fait suite aux évolutions du programme interministériel b
 - de manière résiduelle, de Startups d’État liés à des partenariats avec des ministères et administrations ne disposant pas encore d’incubateur de Startups d’État ou souhaitant bénéficier de l’expertise de la DINUM. En fonction de la création de nouveaux incubateurs publics au sein des ministères et des administrations publiques, une partie de l’activité de l’incubateur de la DINUM pourrait être transféré à d’autres administrations. Par exemple, le ministère de l’agriculture et le ministère de l’éducation nationale ne disposent pas encore de structure de type « incubateur » pouvant construire et exploiter des produits selon l’approche Startup d’État ; dans le cadre de la transformation numérique de ces ministères, ceux-ci pourraient envisager la mise en place d’une telle structure, sans que cela ne soit encore prévu de manière officielle à la date d’aujourd’hui.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLF 2023 -->
 
 La trajectoire prévue à l’incubateur de la DINUM est de 8 nouveaux produits par an de 2022 à 2025, soit une stabilisation du flux entrant, compte tenu du fait que certains des produits numériques lancés en année N à l’incubateur de la DINUM continueront à devoir être opérés et financés sur le programme 352 les années suivantes. Ainsi, un trop grand nombre de nouveaux produits numériques lancés résulterait en une trajectoire à long-terme non soutenable sur le programme 352.
 
@@ -1972,7 +1921,6 @@ Le programme des entrepreneurs d’intérêt général a confirmé son attracti
 Concernant la part des femmes dans les recrutements, le programme confirme son attractivité pour les profils féminins, avec 16 expertes du numérique recrutées, contre 18 experts, ce qui correspond à 47 % de la sixième promotion du programme. On soulignera une augmentation, cette année, de la part des femmes dans les métiers du développement et de la programmation (désormais à 36 %) ainsi que le maintien à 42 % de la part des femmes dans les métiers de la donnée – des chiffres bien supérieurs aux moyennes du marché de l’emploi dans ces domaines.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 63 -->
 
 La bonne évolution des chiffres du programme des entrepreneurs d’intérêt général depuis deux années est le résultat d’une politique volontariste pour attirer un maximum d’entrepreneures : mobilisation de réseaux dédiés à la promotion de la diversité Homme-Femme (Ladies4Code, Women in Data Science, Women who Code, Data Women, R Ladies, Ada Tech School…), discours inclusif lors des événements de présentation du programme, mise en avant d’entrepreneures lors des actions de communication. Par ailleurs, le programme a bénéficié d’un accompagnement spécifique du cabinet MozaïkRH au printemps 2022 pour améliorer le processus de sélection des candidats et candidates au programme en assurant un recrutement inclusif et diversifié.
 
@@ -2004,7 +1952,6 @@ Cet indicateur reflète donc la capacité de l’État à améliorer sa marque e
 Mode de calcul : comptage réalisé auprès de tous les EIG à la fin de la promotion.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2040,7 +1987,6 @@ Le programme interministériel beta.gouv a pour objectif de faire monter en comp
 La trajectoire de croissance du nombre de nouveaux agents publics formés est en hausse sur la période 2022-2025, sans pour autant prévoir une croissance aussi importante que pendant la période 2018-2022, où l’approche Startup d’État était encore émergente au sein du secteur public.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Innovation et transformation numériques Programme n° 352 65 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2073,7 +2019,6 @@ La trajectoire de croissance du nombre de nouveaux agents publics formés est en
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Innovation et transformation numériques Programme n° 352 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p066-t226 pages=66 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2112,7 +2057,6 @@ La trajectoire de croissance du nombre de nouveaux agents publics formés est en
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Innovation et transformation numériques Programme n° 352 67 -->
 
 ## Justification au premier euro
 
@@ -2129,7 +2073,6 @@ La trajectoire de croissance du nombre de nouveaux agents publics formés est en
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -2173,7 +2116,6 @@ Les engagements non couverts par des crédits de paiement au 31 décembre 2022 
 Dans l’échéancier récapitulatif des CP, le montant de CP programmés en 2023 permet de couvrir plus de 82 % des engagements de 2023. Ces engagements devraient par la suite être soldés en totalité en 2024.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Innovation et transformation numériques Programme n° 352 69 -->
 
 ### Justification par action
 
@@ -2225,7 +2167,6 @@ Le co-financement et l’accompagnement des produits numériques du programme be
 - accompagnement au transfert et à la pérennisation des startups d’État en phase de consolidation, sur demande des administrations partenaires du programme beta.gouv.fr, par la mobilisation de coachs à profils de consultants.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLF 2023 -->
 
 ##### 2. La construction et l’accélération de produits numériques prioritaires (2 M€) :
 
@@ -2279,7 +2220,6 @@ Les crédits de fonctionnement (0,3 M€) correspondent aux dépenses d’accom
 ##### MINISTRE CONCERNÉ : STANISLAS GUERINI, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Fonction publique Programme n° 148 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2308,7 +2248,6 @@ La DGAFP est à la fois garante de la cohérence statutaire et de l’animation 
 L’action de la DGAFP couvre donc l’ensemble de la politique conduite en matière des ressources humaines au sein de la fonction publique. Les crédits du programme 148 ne rendent compte que partiellement de cette mission.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Fonction publique Programme n° 148 73 -->
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes :
 
@@ -2339,7 +2278,6 @@ Les chantiers prioritaires de la DGAFP pour 2023 visent à poursuivre la transfo
 - dans la continuité de la signature de l’accord unanime de janvier 2022, la protection sociale complémentaire fera l’objet de négociations ministérielles et la DGAFP organisera la mise en place d’un dispositif d’accompagnement et de suivi des ministères.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Fonction publique Programme n° 148 Présentation stratégique PLF 2023 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2368,7 +2306,6 @@ Les chantiers prioritaires de la DGAFP pour 2023 visent à poursuivre la transfo
 ##### INDICATEUR 5.3 : Taux de mobilité structurelle : changement d'employeur
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Fonction publique Programme n° 148 75 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2413,7 +2350,6 @@ La stabilité du nombre de corps recensés au sein de la fonction publique de l�
 La réforme de la haute fonction publique lancée au printemps 2021 entraîne des mises en extinction des corps ou des fusions. La création au 1er janvier 2022 du corps à vocation interministérielle des administrateurs de l’État intègre d’ores et déjà les corps des administrateurs civils et des conseillers économiques. Treize autres corps sont placés en voie d’extinction dans le cadre de cette réforme. C’est la raison pour laquelle la cible 2023 s’établit à la baisse par rapport au nombre de corps recensés en 2022. Au-delà de cette réforme, seules les réorganisations de services, les restructurations d’établissements publics et d’éventuelles suppressions de corps ministériels aux effectifs réduits, fournissent aujourd’hui, de façon résiduelle, des occasions de procéder à des simplifications et rationalisations statutaires.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 2 – Optimiser le recrutement et la formation initiale des fonctionnaires
 
@@ -2430,7 +2366,6 @@ Les équipes pédagogiques des Prépas Talents sont formées de fonctionnaires e
 Dès lors, les prévisions de l’indicateur 2.1 retraçant l’évolution du coût complet du recrutement d’un élève à l’INSP et dans les IRA doivent s’entendre sous toutes réserves dès lors qu’elles n’intègrent pas les aspects de financement liés au nouveau standard de préparation. Pour rappel, les structures hébergeant les Prépas Talents qui ont été selectionnées à l’AMI 2021 reçoivent au titre du programme 148 une subvention de 6 500 euros par place offerte effectivement pourvue. En 2022, on compte 1 723 préparationnaires. A la rentrée 2022, au titre de l’AMI 2021 et de l’AMI 2022, il est attendu de façon prévisionnelle 1 949 étudiants dans la centaine de Prépas Talents.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Fonction publique Programme n° 148 77 -->
 
 #### INDICATEUR
 
@@ -2478,7 +2413,6 @@ En effet, conformément à l’article 34 du décret n° 2019-86 du 8 février 
 Par ailleurs, le décret n° 2022-569 du 15 avril 2022 a modifié l’article 4 bis du décret n° 99-854 du 4 octobre 1999 relatif au régime indemnitaire des élèves des instituts régionaux d’administration pour maintenir pour les élèves susmentionnées leur régime indemnitaire antérieur à l’identique. Il est prévu un surcoût global de 1000 € par élève.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLF 2023 -->
 
 Les élèves des IRA bénéficient depuis le 1er mai 2022 de la revalorisation du minimum de rémunération dans la fonction publique avec le passage de l’indice majoré 340 à l’indice majoré 352 et, à compter du 1 er juillet 2022, de la revalorisation du point d’indice.
 
@@ -2519,7 +2453,6 @@ Mode de calcul  : le taux de satisfaction résulte du nombre de bénéficiaires
 La prévision 2023 du taux de satisfaction des bénéficiaires témoigne du fort niveau de satisfaction exprimé par les bénéficiaires de la prestation. Cette prévision résulte de la mise en œuvre de la campagne de communication, de la simplification des procédures d’accès à la prestation CESU et de l’étroite collaboration existant entre la DGAFP et le prestataire chargé de l’instruction des demandes. L’ambition affichée dans la perspective du triennal 2023-2025 est de maintenir cet indicateur à ce niveau.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Fonction publique Programme n° 148 79 -->
 
 #### OBJECTIF 4 – Egalité professionnelle
 
@@ -2562,7 +2495,6 @@ Source des données  : plans d’action égalité professionnelle transmis par 
 Mode de calcul : nombre de Ministères ayant réalisé un plan d’action pour l’année X / nombre total de Ministères (11)
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLF 2023 -->
 
 *Sans objet : S’agissant des premiers plans d’action, aux termes des dispositions de l’article 5 du décret du 4 mai 2020, ceux-ci sont transmis au plus tard au 1er mars 2021 ; l’indicateur est en outre nouveau au sein de la documentation budgétaire.
 
@@ -2585,7 +2517,6 @@ Afin de répondre à ces différents enjeux, le ministère de la transformation 
 - la Place de l’apprentissage et des stages (PASS) : plateforme de publication des offres d’apprentissage et de stages est une offre de service à destination des employeurs publics et des candidats à l’apprentissage. Elle permet aux employeurs de publier leurs offres d’apprentissage en un lieu unique, ce qui favorise la diffusion de l’offre d’apprentissage et le recrutement d’apprentis dès lors qu’elle permet aux candidats de trouver plus aisément cette offre. Depuis 2021, le site PASS est relié au site 1Jeune1Solution, ce qui permet d’élargir l’accessibilité des offres d’apprentissage.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Fonction publique Programme n° 148 81 -->
 
 #### INDICATEUR
 
@@ -2624,7 +2555,6 @@ De façon générale, en vue d’améliorer le processus de recrutement dans sa 
 Afin d’optimiser l’utilisation de l’outil Place de l’emploi public en matière de recrutement, et notamment de réduction des délais de recrutement, des outils ad hoc sont mis à disposition des recruteurs sur la PEP afin de leur permettre de rédiger des offres plus attractives et ainsi attirer plus rapidement les bons profils et d’automatiser la gestion du processus de candidature dans l’outil PEP, ce qui contribue à réduire les délais entre les différentes phases du recrutement.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -2671,7 +2601,6 @@ Source des données  : Siasp Insee. Traitement DGAFP - SDessi. Champ : Agents 
 Mode de calcul  : Un changement d’établissement est observé quand l’identifiant de l’établissement (Siret) d’un agent change d’une année sur l’autre. Cependant, un établissement peut changer d’identifiant notamment quand l’entreprise modifie les contours de ses activités ou de ses emplois (restructuration). Dans ce cas de figure l’agent ne change pas à priori d’établissement. En analysant les flux entre Siret d’une année sur l’autre il est possible d’isoler des flux quasi systématiques entre deux identifiants et donc de corriger l’indicateur des restructurations « probables ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Fonction publique Programme n° 148 83 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2680,7 +2609,6 @@ Au cours de ces dernières années, de nombreux chantiers ont été engagés, no
 C’est pourquoi, l’objectif affiché est d’avoir un taux de mobilité qui évolue sensiblement à la hausse au cours des prochaines années.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Fonction publique Programme n° 148 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2721,7 +2649,6 @@ C’est pourquoi, l’objectif affiché est d’avoir un taux de mobilité qui �
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Fonction publique Programme n° 148 85 -->
 
 <!-- tableau id=p085-t226 pages=85 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2751,7 +2678,6 @@ C’est pourquoi, l’objectif affiché est d’avoir un taux de mobilité qui �
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Fonction publique Programme n° 148 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p086-t222 pages=86 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -2786,7 +2712,6 @@ C’est pourquoi, l’objectif affiché est d’avoir un taux de mobilité qui �
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Fonction publique Programme n° 148 87 -->
 
 ## Justification au premier euro
 
@@ -2844,14 +2769,12 @@ La dotation du titre 2 prévue au PLF 2023 sur l’action 1 « Formation des 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Fonction publique Programme n° 148 Justification au premier euro PLF 2023 -->
 
 L’adhésion d’établissements publics à l’action sociale interministérielle au titre de l’article 4-1 du décret n°  2006-21 du 6 janvier 2006 a conduit à un transfert en PLF 2023 de 198 011 € en provenance de six programmes.
 
 Le fonds d’accompagnement interministériel aux ressources humaines (FAIRH), qui relevait de l’action 04 du programme 148, est supprimé à compter du PLF 2023.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Fonction publique Programme n° 148 89 -->
 
 ### Dépenses pluriannuelles
 
@@ -2901,7 +2824,6 @@ Les engagements non couverts par des paiements au 31 décembre 2022 et faisant l
 -2,9 M€ pour les opérations menées par les sections régionales interministérielles d’action sociale (SRIAS) ;
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Fonction publique Programme n° 148 Justification au premier euro PLF 2023 -->
 
 -4,5 M€ pour les classes prépas talents ;
 
@@ -2910,7 +2832,6 @@ Les engagements non couverts par des paiements au 31 décembre 2022 et faisant l
 -1,5 M€ pour les fonds, la formation professionnelle interministérielle et les actions de communication du programme.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Fonction publique Programme n° 148 91 -->
 
 ### Justification par action
 
@@ -2952,7 +2873,6 @@ Les étudiants sont sélectionnés sous conditions de ressources et de mérite, 
 A cet égard, les 5 IRA font partie des structures hébergeant des Prépas Talents depuis 2021. Dans le cadre de l’appel à manifestation d’intérêt au titre de l’année 2021 (AMI 2021), les divers projets portés par les IRA ont été sélectionnés et reçoivent au titre du programme 148 une subvention de 6 500 euros par place offerte et effectivement pourvue.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Fonction publique Programme n° 148 Justification au premier euro PLF 2023 -->
 
 Enfin, la DGAFP contribue également au financement des actions de préparation aux concours organisées par le réseau universitaire des IPAG-CPAG (instituts et centres de préparation à l’administration générale).
 
@@ -2994,7 +2914,6 @@ A l’échelon déconcentré, les crédits sont fixés à 1,4 M€ en AE et CP 
 La subvention pour charges de service public permet de former chaque année 820 attachés d’administration sur deux promotions tout en conservant une formation de 12 mois articulée en deux périodes, 6 mois en institut et 6 mois sur poste en administration, qui comprend un accompagnement renforcé des élèves et une formation tournée vers l’acquisition de compétences. Elle intègre au titre du PLF 2023 les surcoûts correspondant au maintien de la rémunération des élèves à hauteur de 0,8 M€ ainsi que la revalorisation du point d’indice à hauteur de 1,1 M€..
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Fonction publique Programme n° 148 93 -->
 
 ##### Institut national du service public (INSP) : 39,1 M€ en AE et en CP
 
@@ -3028,7 +2947,6 @@ Enfin, 0,09 M€ seront consacrés aux subventions à divers organismes dont l�
 L’action sociale interministérielle finance des prestations visant à améliorer, directement ou indirectement, les conditions de travail et de vie des agents de l’État et de leurs familles. Elle s’intègre dans la politique de gestion des ressources humaines de l’État employeur. Les agents de l’État participent à la définition et au suivi des prestations interministérielles d’action sociale, par l’intermédiaire de leurs représentants siégeant au comité interministériel d’action sociale (CIAS) des administrations de l’État. Celui-ci propose les orientations de l’action sociale, conformément à l’article L.731-2 du Code général de la fonction publique. L’action du CIAS est relayée dans les régions par les sections régionales interministérielles d’action sociale (SRIAS). Les prestations interministérielles d’action sociale sont de nature soit individuelle (chèques-vacances, CESU garde d’enfant, aide à l’installation des personnels), directement gérées par la DGAFP au niveau central, soit collective (logement, crèche, restauration) qui font l’objet de délégations de crédits vers le niveau déconcentré. Depuis une modification intervenue en 2012, le décret n° 2006-21 du 6 janvier 2006 relatif à l’action sociale au bénéfice des agents de l’État permet aux établissements publics nationaux et aux établissements publics locaux d’enseignement d’intégrer le champ de l’action sociale interministérielle, sous réserve du règlement d’une contribution financière à due concurrence des effectifs bénéficiaires. Ainsi, l’adhésion d’établissements publics dans l’action sociale interministérielle a conduit au transfert en PLF 2023 de 0,2 M€ en provenance de 6 programmes différents.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Fonction publique Programme n° 148 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p094-t252 pages=94 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3071,7 +2989,6 @@ Suite à une annonce du gouvernement lors du rendez-vous salarial de juillet 201
 La dotation consacrée au dispositif en 2023 s’élève à 40,1 M€ en AE et en CP correspondant à environ 95 000 bénéficiaires attendus.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Fonction publique Programme n° 148 95 -->
 
 ##### L’aide au logement
 
@@ -3116,7 +3033,6 @@ Le montant consacré en 2023 à cette prestation s’élève à 25,1 M€ en AE
 A cette dotation s’ajoutent 6 M€ de crédits ouverts sur fonds de concours.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Fonction publique Programme n° 148 Justification au premier euro PLF 2023 -->
 
 ##### L’aide au logement - Les réservations de logements sociaux : 0,2 M€ en CP
 
@@ -3158,7 +3074,6 @@ Le montant consacré en 2023 à cette prestation s’élève à 4,8 M€ en AE 
 Le décret du 22 décembre 2016 a conduit la DGAFP à se réorganiser, modifiant dans plusieurs domaines son positionnement vis-à-vis des ministères en mettant en valeur la dimension stratégique et prospective de son action.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Fonction publique Programme n° 148 97 -->
 
 Celle-ci a trouvé sa traduction dans les crédits de cette action avec la création de quatre fonds décrits ci-après. Par ailleurs, les crédits d’études et de communication, également portés par cette action, contribuent à l’appui des politiques de ressources humaines.
 
@@ -3196,7 +3111,6 @@ La politique d’innovation développée grâce au FIRH est très incitative et 
 Le fonds interministériel pour l’amélioration des conditions de travail (FIACT), créé en 2018, a pour objet d’accompagner les employeurs de la fonction publique de l’État dans le développement de projets visant à l’amélioration des conditions de travail, sur la base d’un cofinancement.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Fonction publique Programme n° 148 Justification au premier euro PLF 2023 -->
 
 Chaque année, un appel à projets est lancé par voie de circulaire et un comité sélectionne des initiatives portées par un large panel d’administrations de la fonction publique d’État ayant vocation à être cofinancées, dans le domaine de l’accompagnement de collectifs et/ou d’organisation de travail, de la qualité de vie et des conditions de travail (QVCT) et de la prévention des risques professionnels, y compris psychosociaux et spécifiques.
 
@@ -3233,7 +3147,6 @@ Ses thématiques sont les suivantes : appui à la mise en place d’une politiq
 A titre prévisionnel, en 2023, et même si l’appel à projets n’est pas encore ouvert, il est envisagé le dépôt d’un nombre accru de projets (soit, possiblement 250 à 300 projets environ pour les 3 fonctions publiques), dès lors que le FEP, désormais ouvert aux trois versants, continuera à gagner en visibilité.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Fonction publique Programme n° 148 99 -->
 
 ##### ACCOMPAGNEMENT RH : 3,3 M€ en AE et en CP
 
@@ -3268,7 +3181,6 @@ Le CISIRH présentera à l’examen et à la validation de ce nouveau comité, l
 Dans ce cadre, les projets déjà en production, dont les trois projets informatiques positionnés au cœur des missions du service que sont RenoiRH (SIRH interministériel), Estève (application de dématérialisation des procédures d’évaluation professionnelle) et le CTDSN (concentrateur traducteur de la déclaration sociale nominative pour tous les employeurs de l’État utilisant des services de la DGFiP pour la paye de leurs agents) ou encore les projets dans le domaine des SI décisionnels (outil de simulation d’évolution de la masse salariale et du nombre des agents d’un département ministériel et une version de RenoiRH Décisionnel dédiée aux personnels gérés par les secrétariats généraux communs départementaux), sont non seulement confirmés pour les prochaines années mais leur extension de périmètre et/ou de fonctionnalités ainsi que l’intégration de nouveaux partenaires utilisateurs sont déjà inscrites dans les calendriers projets du service.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Fonction publique Programme n° 148 Justification au premier euro PLF 2023 -->
 
 ##### Dépenses de fonctionnement et d’investissement
 
@@ -3301,7 +3213,6 @@ Les moyens attribués en 2023 vont permettre d’assurer la mise en œuvre des p
 - Les crédits demandés pour ces deux projets s’élèvent à 1,81 M€ en AE et 2,13 M€ en CP.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Fonction publique Programme n° 148 101 -->
 
 Au-delà des applications SIRH (RenoiRH dont GAUdDI (dématérialisation des actes administratifs et des pièces justificatives de la paye), RenoiRH Décisionnel et HR a Suite 9 fonction publique de l’État), de la DSN, d’Estève et du SI compétences, le CISIRH construit et exploite des applications interministérielles facilitant et simplifiant la gestion RH des ministères. Ces dernières continueront à figurer dans la prochaine feuille de route de la transformation numérique RH de l’État pour la période 2023-2027. Les crédits destinés à ces projets permettront de réaliser les opérations suivantes :
 
@@ -3332,7 +3243,6 @@ Au-delà des applications SIRH (RenoiRH dont GAUdDI (dématérialisation des act
 - L’appui aux projets du CISIRH, ainsi que les activités support des missions du service (formations techniques, frais de publication des marchés, communication, assistance juridique) entraîneront une consommation prévisionnelle de 0,41 M€ en AE et 0,46 M€ en CP.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Fonction publique Programme n° 148 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3375,7 +3285,6 @@ Ces montants tiennent compte, pour les deux opérateurs, de la revalorisation du
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Fonction publique Programme n° 148 103 -->
 
 <!-- tableau id=p103-t140 pages=103 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3396,7 +3305,6 @@ Ces montants tiennent compte, pour les deux opérateurs, de la revalorisation du
 Le plafond d’emploi 2023 est stabilisé pour les deux opérateurs par rapport à 2022 avec un schéma d’emploi nul.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Fonction publique Programme n° 148 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -3439,7 +3347,6 @@ La troisième mission de l’INSP est de mettre en œuvre une offre de formati
 - en accompagnant de manière individualisée les cadres supérieurs et dirigeants comme les employeurs.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Opérateurs Fonction publique Programme n° 148 105 -->
 
 ##### Recherche
 
@@ -3488,7 +3395,6 @@ Un futur contrat d’objectifs et de performance poursuivra le développement d
 - un rayonnement international renforcé.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Fonction publique Programme n° 148 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p106-t150 pages=106 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3534,7 +3440,6 @@ Des écarts existent entre le tableau de financement de l’État et les tableau
 Le plafond d’emplois 2023 est stable par rapport à 2022 avec un schéma d’emploi nul.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Opérateurs Fonction publique Programme n° 148 107 -->
 
 #### OPÉRATEUR IRA - Instituts régionaux d'administration
 
@@ -3569,7 +3474,6 @@ L’année 2023 permettra :
 Les missions des instituts et ce modèle interministériel mutualisé de formation des attachés contribuent directement à l’objectif n° 2 « optimiser la formation initiale et continue des fonctionnaires » du programme Fonction publique au travers de l’indicateur de performance que représente le coût complet du recrutement et de la formation initiale d’un élève.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Fonction publique Programme n° 148 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p108-t150 pages=108 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3621,7 +3525,6 @@ Le plafond d’emploi 2023 s’élève à 646 ETPT, stable par rapport à la LF
 ##### MINISTRE CONCERNÉ : STANISLAS GUERINI, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3660,7 +3563,6 @@ La transformation numérique de la fonction RH, portée par le centre interminis
 Cette offre s’inscrit dans le cadre de la feuille de route de la stratégie de transformation numérique de la fonction ressources humaines de l’État qui est en cours de revue par la DGAFP avec les ministères pour la période 2023-2027. Le CISIRH anticipe d’ores et déjà sa prise en compte dans sa trajectoire de déploiement. Ces orientations ont été reprises dans le cadre d’un contrat d’objectifs et de moyens, signé en août 2022 par les directions de rattachement du service (DGAFP, DB et DGFiP) ainsi que par la secrétaire générale des ministères économiques et financiers. Les projets engagés et mis en production, dont les deux grands projets informatiques RenoiRH et DSN (déclaration sociale nominative), sont confortés pour les prochaines années et leur extension de périmètre auprès de nouveaux partenaires est déjà inscrite dans les calendriers de conceptions et de déploiements du service. Ainsi le SIRH interministériel RenoiRH gèrera plus de 400 000 agents de l’État à partir de la fin de l’année 2022 en ayant intégré les personnels non enseignants du ministère de l’Éducation nationale et de la jeunesse et ceux d’une dizaine d’établissements publics (notamment les EP du ministère des Armées). Quant au concentrateur-traducteur de la DSN, il permet depuis le 1 er janvier 2022 à l’État employeur de remplir ses obligations légales en matière de déclaratif social et fiscal au format DSN pour ses 2 millions d’agents payés par la DGFiP, même si d’importantes évolutions restent à mener pour que l’État réponde totalement à la norme fixée en la matière.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage de la transformation et de la fonction publiques Présentation stratégique Programme n° 368 111 -->
 
 A cela s’ajoutent la demande de nouveaux modules pour le SIRH interministériel (indemnitaire, mobilité, formation), la généralisation du module d’évaluation professionnelle « Estève » (DGFiP, militaires, magistrats) et du système d’information compétences « SI compétences » d’ici 2023. Les moyens du CISIRH prennent également en compte les impacts des réformes statutaires en cours dans les SIRH et celle liée à l’organisation de l’administration territoriale de l’État avec la mise disposition des secrétariats généraux communs des directions départementales interministérielles, sur la période 2023 – 2024, d’un infocentre dédié aux personnels dont ils assurent la gestion RH de proximité.
 
@@ -3687,7 +3589,6 @@ La DITP conduit également des projets interministériels innovants en s’appuy
 Les moyens humains dévolus à la DITP sont renforcés en 2023 pour constituer une capacité de conseil interne permettant aux administrations de tenir l’engagement de réduction de leurs dépenses de conseil et renforcer la capacité de pilotage des politiques prioritaires du gouvernement.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3696,7 +3597,6 @@ Les moyens humains dévolus à la DITP sont renforcés en 2023 pour constituer u
 Les indicateurs de performance du programme attachés à ces moyens sont ceux des programmes 349 et 148.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage de la transformation et de la fonction publiques Présentation des crédits et des dépenses fiscales Programme n° 368 113 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3733,7 +3633,6 @@ Les indicateurs de performance du programme attachés à ces moyens sont ceux de
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p114-t226 pages=114 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -3768,7 +3667,6 @@ Les indicateurs de performance du programme attachés à ces moyens sont ceux de
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 115 -->
 
 ## Justification au premier euro
 
@@ -3811,7 +3709,6 @@ Le plafond d’emplois a été construit sur les hypothèses suivantes :
 - la création de 22 ETPT correspondant, compte tenu de la quotité de travail des agents et de leur durée de présence sur l’année civile, à 39 créations en ETP au titre de 2023.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p116-t176 pages=116 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -3860,7 +3757,6 @@ Toutes catégories confondues, 120 entrées sont prévues, dont 56 primo-recrute
 Les autres entrées prévues, au nombre de 64, sont constituées de détachements ou affectations entrants en provenance d’une autre administration, collectivité ou établissement public ou de l’accueil d’agents du ministère dans le cadre d’une mobilité impliquant un changement de programme, des retours de détachements, des réintégrations de CLD, des retours de congé de formation professionnelle, de congé parental et de disponibilité. Les dates moyennes d’entrées sont estimées comme intervenant au mois de juin pour l’ensemble des agents de catégories A+, A, et B.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 117 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3917,7 +3813,6 @@ Le programme comprend 470 ETPT :
 Le recensement correspond au nombre d’apprentis relevant du T2 du programme au titre du recrutement pour l’année scolaire 2022-2023.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p118-t161 pages=118 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3977,7 +3872,6 @@ Il est prévu le versement de 0,26 M€ au titre de l’allocation de retour à
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 119 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique – hors GIPA » à hauteur de -0,11 M€ comprend :
 
@@ -4019,7 +3913,6 @@ Les tableaux ci-dessus font état des estimations des coûts moyens d’entrées
 Les coûts liés aux rémunérations d’activité s’entendent hors charges patronales, hors CAS « Pensions » et hors prestations sociales.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p120-t161 pages=120 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4050,7 +3943,6 @@ Les coûts liés aux rémunérations d’activité s’entendent hors charges pa
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc.) est portée par le secrétariat général du ministère de l’économie, des finances et de la souveraineté industrielle et numérique  : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 121 -->
 
 ### Dépenses pluriannuelles
 
@@ -4086,7 +3978,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -4143,7 +4034,6 @@ Cette action regroupe les moyens affectés :
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 123 -->
 
 <!-- tableau id=p123-t140 pages=123 -->
 - **Titre** : EFFECTIFS
@@ -4197,7 +4087,6 @@ Elle conduit également des projets interministériels innovants en s’appuyant
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p124-t156 pages=124 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

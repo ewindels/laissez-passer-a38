@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participation de la France au désendettement de la Grèce
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLF 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -120,7 +117,6 @@ a) le versement de la France à la Grèce au titre de la restitution à cet Éta
 b) des rétrocessions de trop-perçus à la Banque de France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Participation de la France au désendettement de la Grèce Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -139,7 +135,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 (+ : excédent ; - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -157,7 +152,6 @@ Dans une deuxième convention, signée le 26 juin 2013 avec le ministre de l’�
 Depuis 2014, seul le programme SMP donne donc lieu à la perception de recettes.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -186,7 +180,6 @@ Depuis 2014, seul le programme SMP donne donc lieu à la perception de recettes.
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -211,7 +204,6 @@ Depuis 2014, seul le programme SMP donne donc lieu à la perception de recettes.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs
 
@@ -228,7 +220,6 @@ Depuis 2014, seul le programme SMP donne donc lieu à la perception de recettes.
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -257,7 +248,6 @@ Ce dispositif a été réactivé par l’accord de l’Eurogroupe du 22 juin 201
 Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent à mettre en œuvre l’accord de l’Eurogroupe du 22 juin 2018. Ces dernières présentent les chroniques actualisées des montants devant être transférés jusqu’en 2022 par les États membres au MES. Le MES retrocèdera ensuite ces montants, par tranches, et sur autorisation de l’Eurogroupe, laquelle est donnée sur la base des conclusions des missions de surveillance des institutions.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION STRATÉGIQUE revenus perçus sur les titres grecs Programme n° 795 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -284,7 +274,6 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -309,7 +298,6 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION STRATÉGIQUE revenus perçus sur les titres grecs Programme n° 795 17 -->
 
 <!-- tableau id=p017-t226 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -322,7 +310,6 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -337,7 +324,6 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 19 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -375,7 +361,6 @@ Totaux 263 710 000 117 950 000 98 900 000 0
 En 2019, et dans l’attente d’un nouvel accord de l’Eurogroupe prévoyant la réactivation du dispositif de rétrocession des profits SMP et ANFA au profit de la Grèce, l’ensemble des AE et CP non consommés en 2018 ont été reportés. Au regard du nouvel échéancier de paiement communiqué en annexe à la lettre d’instruction du MES relative aux revenus du programme pour les marchés de titre (SMP), en date du 14 février 2019, l’ensemble des AE et CP disponibles en 2019 sur le programme ANFA excèdent les besoins sur la période 2019-2022. C’est pourquoi ils seront partiellement reportés en 2020, ne nécessitant donc pas d’ouverture de CP sur AE antérieurs.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -422,7 +407,6 @@ L’action 02 de ce programme concerne la mise en œuvre de la restitution à la
 Pour 2020, l’ensemble des crédits nécessaires aux paiements jusqu’en 2022 seront engagés, soit 480,6 M€, et les CP seront ouverts annuellement en fonction des besoins (263,7 M€ pour 2020).
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Rétrocessions de trop-perçus à la Banque de France
 
@@ -439,7 +423,6 @@ Pour 2020, l’ensemble des crédits nécessaires aux paiements jusqu’en 2022 
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -456,7 +439,6 @@ Dans le cas où celles-ci ne seraient plus réunies, il y aurait lieu de revoir 
 Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas échéant, le reversement à la Banque de France de tout ou partie des sommes versées au compte d’affectation spéciale par la Banque de France dans l’hypothèse d’une révision dans ce sens des conventions du 3 mai 2012 et du 26 juin 2013. Le présent programme serait alors doté des crédits nécessaires au reversement à la Banque de France des montants agréés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Rétrocessions de trop-perçus à la Banque de France Programme n° 796 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -481,7 +463,6 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -502,7 +483,6 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Rétrocessions de trop-perçus à la Banque de France Programme n° 796 25 -->
 
 <!-- tableau id=p025-t226 pages=25 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -513,7 +493,6 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -542,7 +521,6 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Rétrocessions de trop-perçus à la Banque de France JUSTIFICATION AU PREMIER EURO Programme n° 796 27 -->
 
 ### JUSTIFICATION PAR ACTION
 

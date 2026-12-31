@@ -26,7 +26,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -214,7 +213,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Cohésion des territoires
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Cohésion des territoires Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -239,7 +237,6 @@ Dans la perspective de rendre le versement des APL plus efficace et de détermin
 ##### Des mesures de soutien financier aux bénéficiaires ont accompagné cette réforme, notamment en direction des étudiants et des ménages qui auraient pu avoir une baisse concomitante de leurs APL et de leurs ressources. Cet
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Cohésion des territoires Mission 11 -->
 
 accompagnement a duré toute la première année et s’est prolongé jusqu’à la fin de l’année scolaire 2022 pour les étudiants.
 
@@ -264,7 +261,6 @@ Le Gouvernement a fait de la rénovation énergétique une priorité, en cohére
 En 2022, plus de 5 milliards d’euros ont été mobilisés par l’État en faveur de la rénovation énergétique du parc privé, grâce aux différentes aides MaPrimeRénov’, MaPrimeRénov’ sérénité et MaPrimeRénov’ copropriétés (3,1  Md€ pour 669 890 logements rénovés générant 8,9 milliards de travaux) distribuées par l’Agence nationale de l’habitat, au taux réduit de TVA à 5,5 % (1,9 Md€) et à l’éco prêt à taux zéro (éco-PTZ) (environ 34 M€ de dépense fiscale annuelle, et de l’ordre de 139 M€ de dépense générationnelle induite par l’émission de 81 932 prêts en 2022). A ces dépenses publiques s’ajoute la valorisation des certificats d’économies d’énergies (CEE).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Cohésion des territoires Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Le dispositif national MaPrimeRénov’ a notamment connu une dynamique très importante due à la bonification de 1 000 euros mise en place dans le cadre du plan de résilience sur les équipements de chauffage fonctionnant aux énergies renouvelables.
 
@@ -287,7 +283,6 @@ Les dix établissements publics fonciers de l’État (EPF), qui bénéficient d
 La politique de la ville intervient dans 1 514 quartiers prioritaires correspondant aux concentrations urbaines de pauvreté les plus importantes tant en métropole qu’en Outre-mer, où vivent 5,5 millions de personnes. La gestion 2022 a été particulièrement marquée par l’achèvement du déploiement des 200 cités éducatives, conformément à l’objectif fixé par le Gouvernement, ainsi que par la reconduction des dispositifs annoncés lors des comités interministériels des villes (CIV) à la suite de la crise sanitaire en 2020 (Quartiers d’été) et 2021 (Bataillons de la prévention). Ces dispositifs ont à nouveau eu un grand succès et ont pu être déployés de manière efficace grâce à un travail partenarial entre les différents acteurs (services déconcentrés de l’État, collectivités locales et acteurs associatifs).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Cohésion des territoires Mission 13 -->
 
 ##### AMÉNAGEMENT DU TERRITOIRE
 
@@ -316,7 +311,6 @@ La Dihal a également piloté en 2022 l’élaboration et la mise en œuvre le v
 Comme en 2021, aucune ouverture de crédits n’a été nécessaire en fin d’année pour couvrir des insuffisances, et aucun report de charge n’est à constater sur l’année 2023, signe de la réussite de la mise en place du pilotage sous enveloppe, qui a été du reste saluée par la Cour des comptes.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Cohésion des territoires Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### INTERVENTIONS TERRITORIALES DE L’ÉTAT
 
@@ -357,7 +351,6 @@ En 2022, la conduite des réformes du ministère de la transition écologique et
 - la réorganisation de la direction générale de l’aménagement, du logement et de la nature (DGALN) pour mettre en œuvre de nouvelles offres de service (1er mars 2022) ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Cohésion des territoires Mission 15 -->
 
 - l’évolution du service du numérique, avec la création de la direction du numérique au sein du secrétariat général (DNUM) (1er juillet 2022) ;
 
@@ -405,7 +398,6 @@ En 2022, la conduite des réformes du ministère de la transition écologique et
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Cohésion des territoires Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Commentaires techniques
 
@@ -458,7 +450,6 @@ Pour l’année 2022, le taux d’effort net est calculé au titre du mois de d�
 Lors de l’évaluation des engagements hors bilan (EHB) 2022, l’évolution de certaines statistiques descriptives entre une base FR6 et FR1 au titre du mois de décembre 2021 avait été étudiée. Les écarts en nombre de ménages bénéficiaires, prestation mensuelle moyenne et montant total des prestations étaient de ± 5 %. Les ressources étant la variable qui évolue le plus sur quelques mois, il est possible que l’utilisation d’une base FR6 par rapport à une base FR1 impacte les résultats en faisant baisser le taux d’effort.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Cohésion des territoires Mission 17 -->
 
 L’indicateur ci-dessus permet non seulement de mettre en valeur les effets des actualisations des différents facteurs pris en compte dans le calcul des aides personnelles au logement, mais aussi de refléter les évolutions conjuguées des loyers et des ressources des allocataires. Les aides personnelles au logement ont pour finalité de diminuer les dépenses de logement (loyers + charges locatives ou mensualités d’emprunt) des ménages disposant de revenus modestes. Il importe donc, au travers de cet indicateur, de pouvoir mesurer leur impact en calculant le taux d’effort consenti par les ménages, après versement des aides. Un taux d’effort peu élevé et stable dans le temps (voire en diminution) traduit une efficacité pérenne des aides personnelles.
 
@@ -477,7 +468,6 @@ L’indicateur pour 2022 est plus bas que celui de juin 2021. En effet, malgré 
 Par contre, l’indicateur calculé de cette façon est plus haut (+0,8 point) que celui de décembre 2020, calculé sur des données consolidées à 6 mois, avant la réforme, avec des ressources de l’année N-2, il est donc aussi plus haut que la cible 2022 qui était construite sur l’ancienne méthode. Cette augmentation semble cohérente avec le fait qu’avant la réforme, on avait dans la base des ménages qui étaient entrés en cours d’année avec des ressources plus élevées en N-2 (prises pour l’indicateur) mais bénéficiant de mesures d’abattement et neutralisation dans le barème pour tenir compte de la baisse récente de leurs ressources du fait d’un changement de situation en cours d’année. Avec la réforme, comme les ressources prises en compte sont plus récentes, pour ces mêmes ménages, on considère des ressources moindres, ce qui fait augmenter leur taux d’effort. Ce phénomène n’apparaît pas en juin avant la réforme car les mesures d’abattement et de neutralisation en cas de changement de situation en cours d’année avaient un effet asymétrique croissant sur la base des bénéficiaires et le calcul du taux d’effort entre juin et décembre, comme l’illustre le tableau ci-dessous.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Cohésion des territoires Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 <!-- tableau id=p018-t176 pages=18 -->
 |  | Unité | Juin 2019 Réalisation | Décembre 2019 Réalisation | Juin 2020 Réalisation | Décembre 2020 Réalisation | Juin 2021 Réalisation (revenus en N-2) | Décembre 2022 Réalisation |
@@ -528,7 +518,6 @@ Source des données  : application nationale sur le numéro unique.
 Mode de calcul : l’indicateur de l’année n est calculé à partir du ratio suivant :
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Cohésion des territoires Mission 19 -->
 
 - Numérateur : nombre de demandeurs de logement social à la fin de l’année n (hors demandes de mutations internes et dont la demande est active, non radiée).
 
@@ -583,7 +572,6 @@ Commentaires techniques
 L’indicateur 3.1 a été subdivisé pour pouvoir mesurer la transformation de la politique de l’hébergement et de l’accès au logement engagée depuis plusieurs années. Il s’inscrit dans le contexte de montée en puissance de l’activité des SIAO et de la mise en œuvre du plan «  logement d’abord » qui doit permettre une orientation directe à un logement adapté (résidence sociale, pension de famille et intermédiation locative). Il mesure la capacité des SIAO à répondre aux demandes qui leur sont adressées par l’orientation vers une place d’hébergement ou un logement. En revanche, il ne mesure pas la croissance de la part des demandes d’hébergement qui transitent par les SIAO.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Cohésion des territoires Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 La refonte du SI-SIAO s’est poursuivie en 2021, avec la reprise par la Dihal du pilotage de ce chantier, mais les problèmes techniques importants perturbent toujours l’enregistrement, l’exploitation et le retraitement des données dans le logiciel.
 
@@ -627,7 +615,6 @@ Sources des données taux de chômage des QPV et celui de leurs agglomérations:
 Cet indicateur a vocation à mesurer l’évolution de la situation sociale des quartiers de la politique de la ville. Les quartiers prioritaires de la politique de la ville ont été définis par la loi de programmation pour la ville et la cohésion urbaine du 21 février 2014, à partir de la concentration de population à bas revenus. Cet indicateur correspond au rapport entre le revenu moyen des résidents des quartiers et celui des unités urbaines environnantes (indicateur de ségrégation socio-spatiale). En dehors de toute ségrégation, le revenu fiscal moyen des quartiers serait voisin de celui des agglomérations qui les abritent, et le rapport proche de 100 %. En cas de forte ségrégation, le rapport s’éloigne de 100 % et se rapproche de 0.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Cohésion des territoires Mission 21 -->
 
 Le rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations, de 45,9 % en réalisation 2022 (calculé par l’INSEE à partir de données fiscales 2020), est stable par rapport au millésime 2021.
 
@@ -666,7 +653,6 @@ Cet indicateur vise à mettre en évidence la pertinence des zones prioritaires 
 En 2019, le taux de création d’entreprises a ’augmenté de 17,9 % en France métropolitaine. Les zones aidées ont connu une augmentation du taux de même importance (14,4 %) ce qui a permis de stabiliser l’écart à -2,5. Cela s’expliquait notamment par un taux de création d’entreprises en France dans les secteurs du commerce, de l’hébergement et de la restauration moins dynamique que par le passé alors qu’il a continué de progresser dans les zones aidées.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Cohésion des territoires Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 En 2020, sur les données consolidées, l’écart s’est réduit à -2,09, grâce notamment à une augmentation du taux de création dans les zones aidées (14,6 %).
 
@@ -677,7 +663,6 @@ Les données pour 2022 n’ont pas pu être renseignées. En effet, l’Insee a 
 Pour la cible 2023, non déterminée dans le PAP 2021, il est précisé qu’en se fondant sur la projection d’un zonage AFR pour 2022, l’indicateur réalisé serait de -0,4 en 2021 : en effet, le nouveau zonage AFR est plus étendu et correspond en moyenne à des territoires plus dynamiques que précédemment.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Cohésion des territoires Mission 23 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -732,7 +717,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Cohésion des territoires Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -812,10 +796,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Cohésion des territoires Mission 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Cohésion des territoires Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -889,7 +871,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Cohésion des territoires Mission 27 -->
 
 <!-- p. 29 -->
 
@@ -898,7 +879,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 177 : Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -927,7 +907,6 @@ En parallèle l’investissement dans la stratégie du Logement d’abord (plan 
 De manière globale, le plan Logement d’abord a permis à 440 000 personnes sans domicile d’accéder au logement (logement social, intermédiation locative, pension de famille) entre 2018 et 2022. Au-delà des bénéfices directs pour l’insertion durable des personnes, la dynamique du Logement d’abord permet d’atténuer la pression structurellement haussière sur le parc d’hébergement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Bilan stratégique Programme n° 177 vulnérables 31 -->
 
 La Dihal a également piloté en 2022 l’élaboration et la mise en œuvre avec les DREETS et DDETS du volet logement de la stratégie française d’accueil des ménages déplacés d’Ukraine, ainsi que leur prise en charge dans les dispositifs d’hébergement citoyen. La mobilisation de tous les acteurs (services de l’État, collectivités territoriales, associations, bailleurs sociaux) a permis une réponse forte et rapide. Au 31 décembre 2022 :
 
@@ -950,7 +929,6 @@ En outre, le Service public de la rue au logement repose sur le principe d’une
 Par ailleurs, dès 2022, les SIAO ont bénéficié d’un renfort pour contribuer activement à la mise en œuvre du Contrat d’engagement jeunes sur son volet « jeunes en ruptures ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Bilan stratégique PLR 2022 -->
 
 Enfin, afin de mieux connaître la demande, améliorer la qualité de l’offre et mieux répondre aux besoins spécifiques, les actions initiées en 2021 se sont poursuivies :
 
@@ -977,7 +955,6 @@ Le programme 177 a également financé la compensation aux employeurs du secteur
 ##### INDICATEUR 2.1 : Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Objectifs et indicateurs de performance Programme n° 177 vulnérables 33 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1028,7 +1005,6 @@ Depuis la mi-2021, dans le cadre d’une feuille de route pluriannuelle, la Diha
 L’indicateur 1.2 recouvre désormais les demandes réalisées au titre du 115 ou au titre de l’insertion pour couvrir l’ensemble des pratiques s’agissant des demandes d’hébergement. Le nombre de personnes logées ou hébergées suite à une orientation par le SIAO est renseigné par les SIAO et les structures d’hébergement et de logement adapté. Les demandes d’hébergement au 115 sont comptabilisées selon le principe d’une demande par personne par jour. Si une personne est hébergée pour une nuit seulement, qu’elle formule le lendemain une nouvelle demande et que cette dernière est pourvue, alors deux demandes et deux réponses positives sont comptabilisées. Une même personne, en revanche, peut techniquement avoir plusieurs demandes dites « insertion » concomitamment, quand bien même la doctrine métier ne le recommande pas.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Objectifs et indicateurs de performance PLR 2022 -->
 
 Mode de calcul :
 
@@ -1055,7 +1031,6 @@ La part de logements sociaux attribués à des ménages sans domicile a augment�
 Le taux de réponse positive du SIAO aux demandes d’hébergement s’établit à 66  % en 2022 et évolue donc à la hausse par rapport à 2021. Si, l’hétérogénéité des modalités de prises en charge d’un territoire et d’un dispositif d’hébergement à l’autre rend complexe son interprétation, la mobilisation forte de moyens avec 197  600 places d’hébergement ouvertes en moyenne sur l’année 2022 (celles sous orientation SIAO) et des efforts soutenus pour orienter vers le logement en alternative à l’hébergement (libération de places dans l’hébergement, notamment grâce à l’ouverture de nouvelles places en logement adapté) ont contribué à cette progression.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Objectifs et indicateurs de performance Programme n° 177 vulnérables 35 -->
 
 #### OBJECTIF 2 – Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
@@ -1093,7 +1068,6 @@ En comparaison aux années précédentes, la démarche de contractualisation a f
 Ces deux indicateurs demeurent inférieurs aux cibles prévues. Un retard a été pris dans la conclusion de ces CPOM, en raison de l’impact de la démarche de contractualisation sur le secteur AHI et de la crise sanitaire en 2020 et 2021. Ainsi, pour mener à bien cette démarche structurante, le calendrier a été desserré de deux ans afin que les gestionnaires de CHRS aient désormais jusqu’au 31 décembre 2024 pour conclure un CPOM avec l’État.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1136,7 +1110,6 @@ Ces deux indicateurs demeurent inférieurs aux cibles prévues. Un retard a ét�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Présentation des crédits et des dépenses fiscales Programme n° 177 vulnérables 37 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1171,7 +1144,6 @@ Ces deux indicateurs demeurent inférieurs aux cibles prévues. Un retard a ét�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p038-t222 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1214,7 +1186,6 @@ Ces deux indicateurs demeurent inférieurs aux cibles prévues. Un retard a ét�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Présentation des crédits et des dépenses fiscales Programme n° 177 vulnérables 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1253,7 +1224,6 @@ Ces deux indicateurs demeurent inférieurs aux cibles prévues. Un retard a ét�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1297,10 +1267,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Présentation des crédits et des dépenses fiscales Programme n° 177 vulnérables 41 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1339,7 +1307,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 L’amendement de l’Assemblée nationale n° 918 a minoré la ressource du programme de 11 556 € en AE et CP dans le cadre de la mise en œuvre du plan d’économies sur les achats de l’État.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 43 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1369,7 +1336,6 @@ Enfin, la loi de finances rectificative n° 2022-1158 du 16 août 2022 a ouvert
 La mise en réserve initiale a été calculée au taux de 4 % de la totalité des crédits ouverts en LFI 2022. Sa levée est intervenue intégralement le 23 novembre 2022.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p044-t164 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1403,12 +1369,10 @@ La mise en réserve initiale a été calculée au taux de 4 % de la totalité d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 45 -->
 
 Le niveau élevé des restes à payer s’explique principalement par le marché national d’hébergement d’urgence avec accompagnement social (HUAS) qui a fait l’objet d’une reconduction en 2022 pour une période de 5 ans (2022-2027) et, dans une moindre mesure, par les conventions relatives au volet Logement des contrats Engagement Jeune pour les jeunes en rupture (CEJ-JR) conclues par les services déconcentrés (5,1 M€) pour une période de 2 ans selon les dispositions de la circulaire interministérielle du 22 avril 2022.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1447,7 +1411,6 @@ Les dépenses portent le versement aux employeurs par l’État de la compensati
 Le dispositif ALT2 a fortement crû dans les années récentes, au rythme du développement des aires d’accueil, dont l’aménagement bénéficie par ailleurs du soutien de crédits d’investissement du programme 135 « Urbanisme, territoires et amélioration de l’habitat ». La loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 a réformé la tarification du fonctionnement des aires d’accueil des gens du voyage, jusqu’alors forfaitaire. Le décret n°  2014-1742 du 30 décembre 2014 et l’arrêté interministériel du 30 décembre 2014 portant application des articles R. 851-2, R.851-5, R.851-6 ont ainsi permis qu’à compter du 1er janvier 2015 le financement des aires tienne compte de leur occupation effective avec l’introduction d’une part variable.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 47 -->
 
 L’allocation de logement temporaire 2 (« ALT2 ») est versée aux gestionnaires selon une part modulable, déterminée en fonction du niveau d’occupation de l’aire d’accueil afin de renforcer l’incitation financière des gestionnaires à développer l’attractivité des aires. L’ALT 2 a fait l’objet d’une réforme entrée en vigueur au 1er janvier 2018, réforme qui vise à ajuster les paramètres de calcul du dispositif afin de le rendre plus efficient. La valorisation de l’occupation effective des places des aires d’accueil a été renforcée en 2018 et s’est poursuivie en 2019 en application de l’arrêté du 9 mars 2018 modifiant le montant mensuel de l’aide forfaitaire prévue à l’article L. 851-1 du code de la sécurité sociale.
 
@@ -1468,7 +1431,6 @@ Enfin, un appui accru a été apporté à l’ONG Solidarités International pou
 Dans le cadre de la Stratégie nationale de prévention et de lutte contre la pauvreté, ont été financés deux dispositifs visant à favoriser le maintien dans le logement, les équipes mobiles de prévention des expulsions locatives et le renfort des Commissions de coordination des actions de prévention des expulsions locatives (CCAPEX) pour un montant de 7,2 M€. Au nombre de 26, les équipes mobiles de prévention des expulsions ont une double mission auprès des ménages à différents stades de la procédure d’expulsion : aller à la rencontre des locataires en situation d’impayé, inconnus des services sociaux ou ne répondant pas aux sollicitations traditionnelles, afin d’éviter l’aggravation des situations notamment dans le contexte de la crise sanitaire, et l’apparition de nouveaux publics menacés d’expulsion  ; et accompagner le traitement des situations d’impayés accumulés. Ont également été financés 73 chargés de mission pour renforcer les Commissions de coordination des actions de prévention des expulsions locatives (CCAPEX). Au sein de 69 départements, ces chargés de mission sont en charge de la coordination des dispositifs de sortie de crise  : mise en place de stratégies de relogement avec les bailleurs sociaux, lien avec les services sociaux des collectivités, etc.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLR 2022 -->
 
 Par ailleurs, un fonds national d’aide exceptionnel aux impayés locatifs a été mis en place en 2021 afin de soutenir les ménages en difficultés de paiement de leur loyer du fait des conséquences économiques de la crise sanitaire. L’objectif de ce fonds, dont les modalités ont été définies par l’instruction du 11 mai 2021, était de prendre en charge l’éventuel différentiel de dépense des fonds de solidarité pour le logement (FSL) des collectivités territoriales en charge de l’apurement des dettes locatives générées par la crise, en remboursant l’écart constaté ex-post entre la situation d’avant crise et l’année de déploiement, sous réserve du respect d’un certain nombre de conditions durant l’exercice budgétaire 2021. En 2022, après examen du respect des conditions d’octroi de l’abondement, 21 départements et métropoles ont bénéficié d’une allocation de crédits de la part de l’État, pour un montant total de 7,6 M€.
 
@@ -1494,7 +1456,6 @@ Par ailleurs, ont été financées des initiatives en faveur de l’insertion so
 Les dispositifs du secteur dit « Accueil, Hébergement, Insertion » (AHI) sont destinés aux personnes en grande difficulté sociale nécessitant une aide globale pour leur permettre d’accéder au logement et de retrouver leur autonomie. Ils s’inscrivent dans le cadre d’un service public de l’hébergement et d’accès au logement des personnes sans abri ou mal logées (« Service public de la rue au logement ») visant à proposer des prestations adaptées à leurs besoins pour leur permettre d’accéder dans les meilleurs délais à un logement de droit commun. Ils ont vocation à :
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 49 -->
 
 - mettre à disposition des personnes sans domicile ou risquant de l’être dans chaque département un dispositif de veille sociale construit autour d’un service intégré d’accueil et d’orientation (SIAO) chargé de coordonner les acteurs de la veille sociale, de gérer le service d’appel téléphonique « 115 », de mettre en correspondance les demandes d’hébergement et de logement formulées avec l’offre disponible, et de suivre les parcours. Ces plateformes départementales visent à favoriser et fluidifier les parcours vers le logement et l’insertion globale des personnes sans domicile. Le dispositif de veille sociale se complète par un réseau d’accueils de jour et d’équipes mobiles (maraudes) ;
 
@@ -1527,7 +1488,6 @@ S’agissant du parc en logement adapté, le nombre de places s’élève au 31 
 La Dihal est responsable au niveau central du pilotage de l’ensemble du dispositif d’accueil généraliste, d’hébergement et d’accès au logement des personnes sans abri ou risquant de l’être (aide au logement temporaire, places d’hébergement d’urgence, de stabilisation et d’insertion, veille sociale, places en logement adapté et différents dispositifs d’accompagnement renforcé), qui relève de la compétence de l’État.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLR 2022 -->
 
 La politique d’accueil et d’hébergement des personnes en situation de rupture ou d’exclusion repose sur deux principes, l’orientation la plus rapide possible vers le logement et l’ancrage dans les territoires. Elle doit veiller à assurer l’inconditionnalité de l’accueil, l’égalité de traitement et la continuité de la prise en charge.
 
@@ -1546,7 +1506,6 @@ L’État a continué à investir fortement dans la stratégie du Logement d’a
 Enfin, les crédits de l’Action 12 du programme intègrent également la compensation par l’État de la revalorisation salariale des professionnels de la filière socio-éducative du secteur privé non lucratif, conformément aux annonces du Premier ministre en février 2022 (« Ségur social »). Cette compensation a représenté en 2022 101 M€ pour les structures financées par cette action.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 51 -->
 
 <!-- tableau id=p051-t152 pages=51 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1591,7 +1550,6 @@ Les dépenses se répartissent comme suit sur les différents dispositifs de vei
 Ces crédits financent le fonctionnement du parc d’hébergement pour les personnes sans domicile, dans le respect des principes d’inconditionnalité de l’accueil et de continuité de la prise en charge (article L. 345-2-2 du code de l’action sociale et des familles). Ces places accueillent tous les publics sans condition autre que le fait d’être dans une situation de détresse médicale, psychologique ou sociale (publics en situation de rupture récente, grands exclus, travailleurs pauvres, etc.). Les crédits sont répartis entre le financement :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLR 2022 -->
 
 - des centres d’hébergement d’urgence qui ont pour mission l’hébergement de personnes ou de familles sans abri et leur accompagnement social, notamment leur appui aux démarches d’accès aux droits, de recherche d’un logement ou d’une autre solution adaptée ;
 
@@ -1628,7 +1586,6 @@ Les CHRS constituent des établissements sociaux autorisés au sens de l’artic
 Le public accueilli en CHRS est diversifié : il s’agit de personnes ou familles éprouvant de grandes difficultés (économiques, familiales, de santé ou d’insertion) qui ne trouvent pas de réponses satisfaisantes dans les dispositifs sociaux et publics habituels.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 53 -->
 
 Le financement des CHRS est assuré par une dotation globale de fonctionnement versée aux établissements concernés. Pour chaque établissement, son niveau est arrêté aux termes d’une campagne tarifaire annuelle. Le montant des dotations 2022 a intégré la poursuite (et la fin) de la convergence des coûts dans le secteur. En parallèle sont établis des contrats pluriannuels d’objectifs et de moyens entre l’État et les opérateurs avec pour objectif de favoriser la transformation de l’offre en fonction des besoins mais également d’améliorer la régulation des dépenses.
 
@@ -1657,7 +1614,6 @@ Pour compenser le coût pour les employeurs de la revalorisation salariale « S
 Ce dispositif permet de soutenir l’accès au logement de ménages en difficulté sociale – orientés par le SIAO – en sécurisant la relation locative par l’intervention d’un tiers agréé par l’État. Il vise à mobiliser des logements du parc locatif privé, en complément du parc locatif social lorsqu’il est insuffisant (en volume) ou mal adapté (en typologie ou localisation des logements disponibles). Deux modalités existent : location / sous-location (location à une association qui sous-loue le logement à un ménage) et mandat de gestion (logement loué directement à un ménage et confié en gestion à une agence immobilière sociale qui assure une gestion locative adaptée pour faciliter la relation entre le bailleur et le locataire). La dépense couvre trois missions : prospection-captation, gestion locative sociale, accompagnement social.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLR 2022 -->
 
 En 2022, 7 347 nouvelles places ont été ouvertes, pour un objectif de 8 850 places. Le nombre de places d’IML créées dans le cadre du plan Logement d’abord a donc été inférieur aux attentes en 2022 ce qui s’explique par la mobilisation très importante des associations spécialisées dans l’IML pour loger les ménages déplacés d’Ukraine. Toutefois, le nombre total de places s’élève à 74 050 à fin 2022 ; il est donc en hausse de 11 % par rapport à fin 2021 (66 703 places) et en hausse de 118 % par rapport au parc existant à fin 2017, avant le plan Logement d’abord. Le parc d’IML financé par l’État a donc plus que doublé en 5 ans, grâce au plan Logement d’abord avec, sur la période 2018-2022, 40 088 places ouvertes, soit 100 % de l’objectif total du plan Logement d’abord (40 000 places).
 
@@ -1680,7 +1636,6 @@ Parmi ces places, peuvent être distinguées les places dédiées aux femmes vic
 Les « Territoires de mise en œuvre accélérée du Logement d’abord » concernent 45 collectivités volontaires pour collaborer de manière resserrée avec l’État pour décliner la stratégie du Logement d’abord. Le soutien financier de l’État porte sur des actions d’ingénierie (coordinateur, études, plateformes de captation de logements pour l’intermédiation locative, plateformes territoriales d’accompagnement, observatoires locaux du sans-abrisme, etc.) et des dispositifs innovants ou renforcés (accompagnements vers et dans le logement de jeunes ou de personnes souffrant de troubles psychiques, de personnes au long parcours de rue ; dispositifs d’accompagnement simultané emploi-logement, etc.).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 55 -->
 
 - Le dispositif ACT « Un Chez-soi d’abord » : 15,8 M€ (AE=CP)
 
@@ -1711,7 +1666,6 @@ La Dihal a piloté en 2022 l’élaboration et la mise en œuvre avec les DREETS
 - Une mesure exceptionnelle de soutien aux personnes mettant à l’abri dans un logement ou un hébergement une ou plusieurs personnes bénéficiaires de la protection temporaire a été mise en place par le décret n° 20221441 du 17 novembre 2022, au titre du soutien à « l’hébergement citoyen ». Elle est versée par l’Agence des services de paiement (ASP).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLR 2022 -->
 
 La mobilisation de tous les acteurs (services de l’État, collectivités territoriales, associations, bailleurs sociaux) a permis une réponse forte et rapide. Au 31 décembre 2022 :
 
@@ -1745,7 +1699,6 @@ La Dihal, en s’appuyant sur un travail interministériel et partenarial, est g
 Au niveau national, la Dihal s’appuie sur les diverses instances compétences sur son périmètre (CNLE, CNH…). Elle apporte un soutien financier aux principales associations intervenant dans le secteur « Accueil-Hébergement-Insertion » (AHI).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 57 -->
 
 <!-- tableau id=p057-t152 pages=57 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1782,7 +1735,6 @@ Elles concernent notamment le soutien aux fédérations locales des centres soci
 Pour mettre en œuvre un accueil rapide de plusieurs dizaines de milliers de ménages déplacés d’Ukraine, des renforts en ingénierie au sein des opérateurs associatifs ont été financés dans chaque département. Les chargés de mission recrutés ont notamment travaillé sur le traitement des milliers de propositions « d’hébergement citoyen » reçues dans les premiers mois du conflit, sur le recensement des possibilités de logement identifiées par les bailleurs sociaux et les collectivités territoriales, ainsi que sur l’orientation des ménages déplacés d’Ukraine vers ces solutions de logement et « d’hébergement citoyen ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1818,7 +1770,6 @@ Les personnels intervenants sur l’Accompagnement Vers et Dans le Logement (AVD
 # PROGRAMME 109 : Aide à l'accès au logement
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Aide à l'accès au logement Programme n° 109 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1843,7 +1794,6 @@ Les aides personnelles au logement se sont élevées en 2022 à près de 15,4 mi
 Le FNAL a bénéficié en recettes d’une fraction de la taxe sur les locaux à usage de bureaux, les locaux commerciaux et les surfaces de stationnement annexées à ces catégories de locaux (TSB) ainsi que de cotisations employeurs prévues à l’article L. 813-4 du CCH. Depuis le 1er janvier 2020, suite à la loi PACTE (Plan d’action pour la croissance et la transformation des entreprises), le taux de cotisation des entreprises de moins de 50 salariés est de 0,1  %, et celui des entreprises de plus de 50 salariés est de 0,5 %. Une contribution en crédits budgétaires de l’État s’ajoute à ces participations. En 2022, cette subvention versée par l’État s’est élevée à 13,1 milliards d’euros, soit plus de 83  % du montant total des aides personnelles au logement (frais de gestion inclus à hauteur de 2 % du montant des aides, soit 15,7 Md€). Contrairement à 2021, le FNAL n’a pas bénéficié de contribution de la part d’Action Logement ni de l’affectation d’une partie de la taxe sur les plus-values immobilières, ainsi les crédits budgétaires ont été augmentés de 5,2 % entre 2021 et 2022 pour compenser cette perte de recettes.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Aide à l'accès au logement Programme n° 109 61 -->
 
 Les aides au logement participent de manière substantielle à l’objectif gouvernemental d’amélioration de l’efficacité de la dépense publique en faveur de la politique du logement. Ainsi, la loi de finances initiale (LFI) pour 2018 a prévu la création d’une réduction de loyer de solidarité (RLS) dans le parc social. Celle-ci a permis d’abaisser le montant des aides personnalisées au logement, pour les bénéficiaires de la réduction de loyer de solidarité, à hauteur de 98  % de la réduction de loyer. Elle a ainsi généré une baisse sensible de la dépense publique relative aux APL (1,3 Md€ en 2022), sans que les allocataires ne subissent de hausse du loyer restant à leur charge. En contrepartie de cet effort financier porté par les bailleurs sociaux, des mesures d’accompagnement par l’État, la Banque des territoires et Action logement ont été mises en place, qui ont également permis de fixer des objectifs élevés en matière de production et de rénovation de logements sociaux dans le pacte productif conclu avec l’ensemble du secteur.
 
@@ -1862,7 +1812,6 @@ De plus, afin de faire face à l’inflation, la loi n° 2022-1158 du 16 août 
 ##### INDICATEUR 1.1 : Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aide à l'accès au logement Programme n° 109 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1912,7 +1861,6 @@ Jusqu’en 2020, les statistiques présentées (réalisation, prévision, cible)
 Afin, d’une part de pouvoir fournir l’indicateur au moment de l’élaboration du RAP en février, d’autre part de prendre un mois plus représentatif de l’année considérée, il a été proposé en 2021 d’observer le taux d’effort des ménages en juin (source  : CNAF – ALLSTAT FR6 au titre de juin 2021). Il s’agissait donc du même indicateur mais calculé sur un autre mois de l’année. Pour l’année 2021, malgré la mise en place de la réforme de la base ressources au premier janvier 2021, l’indicateur prenait toujours en compte au dénominateur les ressources de l’année N -2 ce qui permet aussi de comparer avec les données 2019 et 2020 (cf. tableau présenté plus bas pour avoir les données au mois de juin) et donc de comparer ante et post réforme de contemporanéisation des APL l’indicateur calculé de façon identique : il est apparu que le taux d’effort calculé pour le mois de juin n’était pas impacté par la réforme.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Aide à l'accès au logement Programme n° 109 63 -->
 
 En parallèle, la CNAF a réalisé des travaux pour calculer le taux d’effort basé sur les revenus contemporains pris en compte pour le calcul du droit. En 2022, le nouvel indicateur, en cohérence avec la réforme de la contemporanéisation, est donc plus juste puisqu’il prend en compte le revenu le plus récent connu. Toutefois, pour y parvenir, la CNAF a dû procéder à des ajustements : le taux d’effort est de nouveau calculé sur le mois de décembre, mais il s’agit de données FR1 provisoires et qui peuvent encore évoluer par la suite (ainsi, il est fréquent que les ménages déclarent plus tard des revenus perçus, ce qui pourra conduire à faire baisser le taux d’effort). Les travaux se poursuivent dans l’optique d’avoir pour le prochain exercice un indicateur venant d’une base consolidée à 6 mois.
 
@@ -1955,7 +1903,6 @@ L’indicateur ci-dessus permet non seulement de mettre en valeur les effets des
 Après perception des aides personnelles au logement, les ménages allocataires consacrent en moyenne 19,3 % de leurs revenus (hors aides) au paiement du loyer et des charges. Ce taux d’effort net médian diminue lorsque la taille du ménage augmente : pour chaque type de famille (couple ou non), l’effort net des ménages décroît avec le nombre d’enfants. Par exemple en 2022, le taux d’effort net médian s’élève à 27,1  % pour une personne isolée et à 9,7 % pour les familles monoparentales avec 3 enfants ou plus. Cette baisse du taux d’effort médian net s’explique par une part plus importante de familles vivant dans un logement avec un loyer plafonné lorsque que le nombre d’enfants augmente ; 17 % des personnes vivant seule sans enfant contre 43 % des familles monoparentales avec 3 enfants.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aide à l'accès au logement Programme n° 109 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les aides personnelles au logement conduisent à une forte baisse du taux d’effort médian qui passe, sur l’ensemble des ménages étudiés, de 34,6 % (taux brut) à 19,3 % (taux net), soit une diminution de 44,2 %. Cela démontre l’impact significatif de l’aide sur le budget des ménages.
 
@@ -1987,10 +1934,8 @@ Par contre, l’indicateur calculé de cette façon est plus haut (+0,8 point) q
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Aide à l'accès au logement Programme n° 109 65 -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Aide à l'accès au logement Programme n° 109 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2033,7 +1978,6 @@ Par contre, l’indicateur calculé de cette façon est plus haut (+0,8 point) q
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide à l'accès au logement Programme n° 109 67 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2085,7 +2029,6 @@ Par contre, l’indicateur calculé de cette façon est plus haut (+0,8 point) q
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Aide à l'accès au logement Programme n° 109 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2134,7 +2077,6 @@ Par contre, l’indicateur calculé de cette façon est plus haut (+0,8 point) q
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide à l'accès au logement Programme n° 109 69 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2171,7 +2113,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Aide à l'accès au logement Programme n° 109 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p070-t149 pages=70 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -2184,7 +2125,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Aide à l'accès au logement Programme n° 109 71 -->
 
 ## Justification au premier euro
 
@@ -2233,7 +2173,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Aide à l'accès au logement Programme n° 109 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p072-t187 pages=72 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2267,14 +2206,12 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Aide à l'accès au logement Programme n° 109 73 -->
 
 Un reste à payer de 892 912 € existait au 31/12/2021 et a donné lieu à un report de crédits budgétaires d’un montant de 521 130 € en CP. L’engagement concerné a fait l’objet d’un paiement pour un montant de 521 130 € et un REJB de 371 782 €.
 
 Il ne reste plus de restes à payer sur le programme 109 à la fin de l’année 2022.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Aide à l'accès au logement Programme n° 109 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2321,7 +2258,6 @@ Le tableau ci-après compare l’exécution 2022 à l’exécution 2021, concern
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Aide à l'accès au logement Programme n° 109 75 -->
 
 ##### Charges du FNAL
 
@@ -2349,7 +2285,6 @@ Sur la base des données comptables disponibles en février 2022, la dette de 96
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Aide à l'accès au logement Programme n° 109 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p076-t152 pages=76 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2380,7 +2315,6 @@ Le montant total des subventions que l’État a octroyées en 2021 aux organism
 - Plusieurs associations et fédérations œuvrant dans le domaine de l’accès au logement.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Aide à l'accès au logement Programme n° 109 77 -->
 
 <!-- tableau id=p077-t161 pages=77 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Sécurisation des risques locatifs
@@ -2398,7 +2332,6 @@ Le montant total des subventions que l’État a octroyées en 2021 aux organism
 # PROGRAMME 135 : Urbanisme, territoires et amélioration de l'habitat
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2437,7 +2370,6 @@ Au total, plus de 3 milliards d’euros (en autorisation d’engagement) ont ét
 Aux côtés de ces dispositifs, d’autres outils fiscaux et financiers ciblés en faveur de la rénovation énergétique des logements ont été mobilisés : éco-prêt logement social (éco-PLS) ou fonds de garantie pour la rénovation énergétique (FGRE). En 2022, l’éco-PTZ a fait l’objet de plusieurs nouveaux aménagements : la prolongation de deux ans de l’expérimentation conduite en Île-de-France et dans les Hauts-de-France de distribution par des sociétés de tiers financement jusqu’au 31 décembre 2023, le relèvement du plafond (passant de 30 000 € à 50 000 €) et l’augmentation de la durée possible de remboursement (passant de 15 ans à 20 ans) de l’éco-PTZ « performance énergétique globale » permettant d’encourager les rénovations énergétiques les plus ambitieuses. Une nouvelle catégorie d’éco-
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Bilan stratégique Programme n° 135 81 -->
 
 PTZ a aussi été mise en place, appelé « Mon Éco-PTZ Prime Rénov’ » permettant de simplifier la mobilisation de ce produit pour les ménages ayant bénéficié de MaPrimeRénov’.
 
@@ -2454,7 +2386,6 @@ Le pacte d’investissement 2020-2022 signé le 25 avril 2019 entre le Gouvernem
 Le Plan d’investissement volontaire (PIV) d’Action Logement d’avril 2019 prévoyait par ailleurs, pour la période 2020-2022, 9,1 milliards d’euros (dont 3,5 milliards de prêts et 5,6 milliards de subventions et dotations en fonds propres) de financements complémentaires à ceux de la convention quinquennale 2018-2022, destinés au financement de plusieurs axes de la politique du logement, en complément de l’action de l’État : rénovation énergétique des logements des ménages aux revenus modestes, mobilité des salariés, adaptation des logements au vieillissement et à la dépendance, transformation des locaux vacants en logements, amélioration de l’habitat outre-mer, financement de la résorption des copropriétés dégradées, soutien à la production du logement intermédiaire et social et lutte contre la dégradation de l’habitat ancien. Il a été modifié en février 2021 par un avenant relance prévoyant le redéploiement d’environ 1,5 milliards d’euros de financements du PIV et de la convention quinquennale, afin d’apporter un soutien à la production de logements sociaux, et d’intensifier les services et aides aux salariés fragilisés par la crise. Une enveloppe de 700 millions, dont 450 millions en subventions et 250 millions en prêts, a été déployée sur 2021 et 2022 pour soutenir la production nouvelle de logements sociaux. 432 M€ ont été distribués sur 2021 et 2022, dont 121 M€ de subventions PLUS-PLAI au titre de 2022. Le reliquat de l’enveloppe a été redéployé par Action Logement au profit du financement de la production de logements sociaux par les filiales d’Action Logement Immobilier et du financement de prêts pour la production de PLS, de logements intermédiaires et de structures collectives.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Bilan stratégique PLR 2022 -->
 
 En 2022, la production sociale a progressé de 5 % par rapport à 2021, avec un total 109 751 logements agréés dont 95 679 logements locatifs sociaux au titre des financements du FNAP, 3 639 logements locatifs sociaux en Outre-mer et 10 433 logements locatifs sociaux agréés au titre de la reconstitution de l’offre ANRU. Ces résultats restent toutefois en deçà des ambitions fixées, avec un taux de réalisation de l’objectif de 125 000 logements sociaux (objectif défini dans le cadre du protocole en faveur de la relance de la production de logements sociaux signé en 2021 par l’État et l’ensemble des acteurs du logement) pour la programmation annuelle au titre de l’offre nouvelle en métropole de 76,5 %. Par ailleurs, seulement 30 576 logements très sociaux financés en prêts locatifs aidés d’intégration (PLAI) ont été agréés en 2022 (32,0 %), contre 31 058 PLAI en 2021 (et 32,8 %) : l’année 2022 marque la première année de baisse du PLAI en nombre et en proportion depuis 2016. Cette baisse de la production des logements très sociaux touche notamment les logements foyers : le nombre de résidences sociales est à son plus bas niveau depuis 2017 et le nombre de pensions de famille et de résidences accueil est en baisse de 7  % par rapport à 2021. Les PLAI-adaptés échappent à cette tendance baissière sur les produits les plus sociaux et augmentent par rapport à 2021, avec 2  689 logements agréés.
 
@@ -2473,7 +2404,6 @@ Dans le secteur locatif, quatre principaux dispositifs fiscaux soutiennent la pr
 - Le dispositif de réduction d’impôt sur le revenu, dit « Denormandie dans l’ancien », créé par la loi de finances pour 2019, destiné aux personnes qui acquièrent et rénovent un logement pour le donner en location dans les communes confrontées à un habitat ancien dégradé, relevant du programme Action cœur de ville ou ayant lancé une opération de revitalisation de territoire (ORT). Ce dispositif a vocation à favoriser la revitalisation des centres-villes, en remettant sur le marché des logements vacants. La loi de finances pour 2022 a prorogé le dispositif jusqu’au 31 décembre 2023.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Bilan stratégique Programme n° 135 83 -->
 
 En accession à la propriété, le prêt à taux zéro (PTZ) est un prêt complémentaire sans intérêt destiné aux ménages primo-accédants et distribué sous plafonds de ressources. Il peut financer une opération neuve, l’acquisition d’un logement ancien à la condition d’y réaliser des travaux d’amélioration, ou la vente d’un logement du parc social. Il fait l’objet d’un financement par l’État sous la forme d’un crédit d’impôt sur les bénéfices accordés aux banques qui l’octroient et aux sociétés de financement assujetties à l’impôt sur les sociétés. En 2022, environ 67  000 PTZ ont été émis, hors DOM, soit une baisse du nombre de PTZ de 9 % par rapport à 2021. Le montant total de PTZ émis en 2022 est de 3 460 M€. Le dispositif est prorogé jusqu’au 31 décembre 2023 par la loi de finances pour 2022.
 
@@ -2492,7 +2422,6 @@ En ce qui concerne les opérations de requalification des copropriétés dégrad
 Par ailleurs, l’opération sur le quartier de Pissevin à Nîmes a été déclarée d’intérêt national par décret du Premier ministre le 4 mars 2022. Ce projet fait suite au rapport produit par le préfet du Gard transmis le 1 er juillet 2021 et aux avis favorables émis par les collectivités. L’EPF Occitanie est chargé de la conduite de l’opération de cette cinquième ORCOD-IN pour un budget de l’ordre de 180 M€ sur une durée de 15 ans. Le périmètre de l’ORCOD-IN de Nîmes-
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Bilan stratégique PLR 2022 -->
 
 Pissevin comporte 12 copropriétés et l’ancienne cité universitaire du quartier, propriété de l’État. Dix copropriétés (environ 1 000 logements) présentent des niveaux de difficultés permettant d’envisager un redressement, deux copropriétés (plus de 600 logements) présentent des niveaux de difficultés qui nécessitent un accompagnement renforcé en vue de leur liquidation et de la transformation massive de leurs bâtiments. L’opération prévoit également le recyclage de l’ancienne résidence universitaire Matisse (600 chambres d’étudiants réparties sur 2 tours en R+12 amiantées) qui sera démolie pour laisser place à un programme en cours de définition.
 
@@ -2507,7 +2436,6 @@ Toujours en matière d’aménagement, la loi ELAN a instauré de nouveaux outil
 La mobilisation du foncier public en faveur du logement s’est poursuivie en 2022. Dans la suite des recommandations de la commission pour la relance de la construction durable de logements, la circulaire n°  6318/SG du Premier ministre relative à la Relance durable de la construction de logements - mobilisation du foncier public de l’État pour le logement a mis en place pour l’année 2022 un recensement élargi des fonciers mobilisables et prévu le lancement d’un appel à manifestation d’intérêt pour céder rapidement les sites propices à la production de logements. Sur cette base, la direction de l’immobilier de l’État a mis en place un outil répertoriant les fonciers de l’État pour le logement (ORFEL  : https ://orfel.cerema.fr/) qui présente actuellement une sélection de 350 fonciers environ, disponibles ou libérables à moyen terme et potentiellement propices pour du logement. Ces biens appartiennent à l’État principalement, à des établissements publics ou à la SNCF pour des nombres plus limités. Cet inventaire sera actualisé régulièrement. Parallèlement, un appel à manifestation d’intérêt (AMI) a été lancé pour des projets de logements exemplaires sur des fonciers de l’État disponibles à court terme, portant sur 27 terrains, appartenant principalement à l’État et localisés dans 10 des régions métropolitaines.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Bilan stratégique Programme n° 135 85 -->
 
 Les dix établissements publics fonciers de l’État (EPF) développent également leurs actions, en appui aux collectivités, pour faciliter la mobilisation du foncier, prioritairement à destination d’opérations de logement, mais aussi d’activités économiques. En 2022, les EPF se sont fortement investis dans le recyclage des friches, notamment au travers du fonds friches, la redynamisation des centres-bourgs et centres-villes et le renforcement de la cohésion territoriale. L’année 2022 a par ailleurs été la première année de déploiement de l’activité et de l’ingénierie de l’EPF de Hauts-de-France sur le territoire du département de la Somme suite à son extension en août 2021. En outre, les EPF participent à la mise en œuvre de la réforme prioritaire portant sur la lutte contre l’artificialisation des sols, en intervenant en renouvellement urbain par le recyclage de fonciers déjà urbanisés et par la reconquête des friches. Ils bénéficient pour leur activité d’une ressource fiscale affectée, la taxe spéciale d’équipement. Elle s’élève à 297,5  M€ en 2022 (en incluant les ressources allouées aux deux établissements publics et d’aménagement de Guyane et Mayotte et des deux agences des cinquante pas géométriques de Guadeloupe et de Martinique). Cette ressource fiscale est complétée par une dotation budgétaire de 132,5 M€ (175 M€ en incluant les EPF locaux) allouée suite la mise en place d’un mécanisme de compensation garantissant l’absence de perte de ressource pour les EPF par rapport à 2020 dans le cadre de la réforme de la fiscalité locale.
 
@@ -2522,7 +2450,6 @@ La 10e campagne menée tout au long de l’année 2022 s’est traduite, par la 
 Enfin, en 2022, la démarche « Ateliers de Territoires » a été déployée pour accompagner les collectivités et les services de l’État dans l’élaboration de stratégies de territoires aidant à la mise en place des politiques publiques dans les territoires en manque d’ingénierie et exposés à des situations complexes d’aménagement. Depuis le printemps 2019, un AMI national « Amplifier la transition écologique avec les territoires » est en cours sur 6 sites dans 5 régions, avec un allongement de calendrier important dû à la situation sanitaire et aux élections locales. Avec la conclusion des ateliers sur sites en 2022, la phase de capitalisation des enseignements a débuté en 2022 en vue de l’organisation d’un évènement national en avril 2023. Les ateliers sur site du nouvel AMI national «  Mieux aménager avec des sols vivants 2021-2023 », lancé par la DGALN en mai 2021, se sont déroulés sur les 5 territoires retenus tout au long de 2022. Dans le cadre du Plan Tourisme durable, 3 ateliers ont été lancés sur les 3 territoires lauréats, les phases d’animation sur le terrain dérouleront jusqu’à fin 2023.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Bilan stratégique PLR 2022 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2557,7 +2484,6 @@ Enfin, en 2022, la démarche « Ateliers de Territoires » a été déployée 
 ##### INDICATEUR 5.3 : Développement des pôles urbains d'intérêt national
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 87 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2614,7 +2540,6 @@ Les zones A, B1, B2 et C auxquelles l’indicateur fait référence corresponden
 A noter que la mise à jour du zonage peut influer sur l’amélioration ou la dégradation des indicateurs de pression de la demande et de mobilité.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -2673,7 +2598,6 @@ Mode de calcul : cet indicateur est obtenu en calculant le rapport entre les no
 Le mode de calcul retenu pour ce sous-indicateur mesure un « flux » et non une « cohorte » et ne prend pas non plus en compte la part des personnes hébergées parmi les décisions favorables rendues pour un hébergement et les recours «  logement » réorientés vers un hébergement (autre volet de la loi DALO).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 89 -->
 
 #### INDICATEUR
 
@@ -2732,7 +2656,6 @@ Les taux de mobilité en baisse reflètent la situation actuelle de forte tensio
 Compte tenu de la nécessité de poursuivre l’effort de production avec un objectif ambitieux, tout en répondant au mieux aux spécificités des territoires, la production de logements sociaux est principalement orientée vers les zones les plus tendues, là où la demande est la plus forte. L’analyse de cet indicateur intègre les foyers pour personnes âgées ou handicapées dont la production est décorrélée des problématiques de tension sur la demande de logement.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLR 2022 -->
 
 Cette orientation, mise en évidence par l’indicateur qui rend compte de l’évolution de la part de logements sociaux en zone tendue, se traduit depuis 2014 dans la programmation des aides à la pierre avec la notification des objectifs de logements locatifs sociaux à financer. Ces objectifs, approuvés par le conseil d’administration du FNAP, sont fixés dans chaque région au regard des consultations locales avec les partenaires (élus, bailleurs sociaux et associations) en tenant compte des obligations de mixité sociale en application de l’article 55 de la loi SRU. On relève cependant que la part d’agréments en zone tendue (A/B1) s’est stabilisée à un niveau relativement faible en 2022 (60  %), après une nette diminution entre 2020 et 2021.
 
@@ -2755,7 +2678,6 @@ La réforme des attributions, encore en cours de déploiement dans certains terr
 En effet, la généralisation de la cotation et celle de la gestion en flux (dont les décrets d’application ne datent que de décembre 2019 et février 2020) ne produiront pleinement leurs effets que dans plusieurs années, les bailleurs et les collectivités disposant de jusqu’à fin 2023 pour réaliser ce déploiement. Par ailleurs, les territoires de la réforme des attributions ne sont encore pas tous dotés de conférences intercommunales du logement, dont les orientations en matière de politique d’attribution doivent être déclinées en objectifs par bailleurs et réservataires dans les conventions intercommunales d’attribution.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 91 -->
 
 #### OBJECTIF 2 – Promouvoir la mixité sociale au sein des agglomérations au travers de la mixité de l'offre
 
@@ -2791,7 +2713,6 @@ Cette stabilité est liée au fait que les taux légaux ne sont déterminés qu�
 Par ailleurs, les taux de logements sociaux dans les communes soumises aux obligations de mixité sociale de la loi SRU ont faiblement augmenté entre 2021 et 2022, avec même une très légère baisse constatée parmi les communes soumises au taux de 20 %. Ces valeurs cachent toutefois une hétérogénéité de cas, la situation des communes volontaires ayant produit de nombreux logements pouvant masquer celles de communes moins dynamiques ou ayant rencontré des difficultés pour assurer un haut niveau de production. Par ailleurs, l’indicateur concerne les communes qui restent aujourd’hui déficitaires, sans révéler l’efficacité du dispositif SRU à rendre ou maintenir des communes au-dessus des objectifs légaux qu’il assigne.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLR 2022 -->
 
 A noter, que fin 2020, le bilan du triennal 2017/2019 a été réalisé et montrait un taux d’atteinte moyen sur l’ensemble des communes de 107 % des objectifs sur le triennal. Toutefois, si ce chiffre montre une mobilisation de nombreuses communes pour la production de logement social, 550 communes n’avaient pu atteindre leur objectif et 280 communes avaient fait l’objet d’un arrêté préfectoral de carence. La réalisation en 2023 du bilan triennal de la période 2020-2022 permettra une actualisation de ces chiffres.
 
@@ -2832,7 +2753,6 @@ Sous-indicateur 3.1.2  : «  Gain énergétique moyen pour Habiter mieux  »
 Source des données  : les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. Classeur statistique sous Infocentre.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 93 -->
 
 Mode de calcu l : Pour chaque dossier Habiter Mieux financé, un gain énergétique avant/après travaux est calculé à partir d’un logiciel de simulation numérique.
 
@@ -2855,7 +2775,6 @@ Le gain énergétique moyen sur le programme Habiter Mieux, devenu MaPrimeRénov
 En matière de copropriétés, après une année 2021 marquée par la crise sanitaire, l’Anah a pu faire entrer en phase opérationnelle une part significative des projets inscrits dans le Plan Initiative Copropriétés. Cette tendance positive traduit la montée en charge continue du plan Initiative Copropriétés (PIC) et son appropriation par les acteurs des territoires. Sur l’année 2022, 16 321 logements en copropriétés en difficultés ont bénéficié de 119,1 M€ d’aides et 12 346 logements en copropriétés fragiles ont bénéficié de 93,4 M€ d’aides sur le volet MPR Copro. Au total, depuis le lancement du PIC fin 2018, ce sont 105 582 logements en copropriété en difficulté qui ont été rénovés au sein de 2 172 copropriétés. Le taux de logements aidés en copropriété et le ciblage des opérations programmées sont supérieurs en 2022 par rapport à 2021 (respectivement 35 % au lieu de 30, et 78 % au lieu de 66 %) et dépassent les objectifs, ce qui traduit une meilleure maîtrise des dispositifs par les acteurs locaux (notamment les collectivités) et également une prise de conscience d’une partie des copropriétaires quant à la nécessité de réaliser des travaux d’entretien ou de performance énergétique dans un contexte d’inflation des coûts de l’énergie. Plus généralement, le dispositif MPR copropriétés à destination de toutes les copropriétés de France métropolitaine a vocation à se déployer encore plus massivement en lien avec les obligations de rénovation énergétique des logements liés au critère de décence.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 4 – Promouvoir le développement durable dans le logement et, plus généralement, dans la construction
 
@@ -2896,7 +2815,6 @@ Ces résultats ne remettent pas en cause l’efficacité des politiques publique
 Les mesures mises en œuvre en matière de rénovation énergétique des logements visent à consolider et renforcer cette dynamique. L’année 2021 avait ainsi été marquée par l’élargissement de la prime de transition énergétique, « MaPrimeRénov’", destinée à faciliter l’engagement des travaux de rénovation énergétique, aux propriétaires occupants de revenus intermédiaires, et, dans le cadre exceptionnel du plan de relance, à tous les propriétaires occupants et bailleurs, ainsi qu’à tous les syndicats de copropriétaires. En 2022, dans le cadre du plan de résilience économique et sociale, les forfaits relatifs à l’installation d’un chauffage fonctionnant aux énergies renouvelables ont été bonifiés de 1 000 €.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 95 -->
 
 L’aide MaPrimeRénov’ Sérénité de l’Anah (anciennement « Habiter Mieux Sérénité »), à destination des ménages aux ressources modestes et très modestes, contribue également à la baisse de la consommation énergétique pour ces ménages. En 2021, le gain énergétique minimal à réaliser pour bénéficier de l’aide avait été rehaussé de 25 % à 35 %.
 
@@ -2942,7 +2860,6 @@ Mode de calcul : l’indicateur est calculé par le ratio entre les nombres sui
 - Dénominateur : population de la France.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLR 2022 -->
 
 Indicateur 5-1-2  : Taux global de pénétration opérationnelle à l’échelle de l’EPCI (PLU intercommunal)
 
@@ -3012,7 +2929,6 @@ Mode de calcul : le sous-indicateur comptabilise le nombre de logements créés
 - Dénominateur : somme des populations municipales des communes dotées d’un EPA pour l’année n-2 (soit l’année la plus récemment connue) divisée par 1000 habitants.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 97 -->
 
 A noter, le périmètre des pôles d’intérêt national peut évoluer d’une année sur l’autre en cas de changement de périmètres de compétence des EPA ou de la création/suppression d’établissements.
 
@@ -3049,7 +2965,6 @@ Les lois « Climat et résilience » et « Différenciation, décentralisatio
 Par ailleurs, l’indicateur et la cible relatifs aux SCOT (part de la population couverte par un SCOT) ayant moins de pertinence à mesure qu’ils s’approchaient des 100 %, ont été supprimés dans le PAP 2023, ce qui explique la rupture de continuité de l’indicateur (entre 2022 et 2023). Il sera ainsi remplacé par un nouvel indicateur permettant de rendre compte de la dynamique de modernisation des SCoT à la suite de l’ordonnance du 17 juin 2020 et de l’intégration des objectifs de réduction de la consommation d’espaces naturels, agricoles et forestiers et de lutte contre l’artificialisation des sols prévus par la loi climat et résilience.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLR 2022 -->
 
 Sous-indicateur 5-2 « Intervention des Établissements Publics Fonciers (EPF) d’État et locaux en recyclage de friches »
 
@@ -3076,12 +2991,10 @@ En 2022, la production de logements poursuit la hausse amorcée en 2021 et dépa
 Le développement de l’offre de logements sur les communes couvertes par un EPA a permis d’inverser la tendance baissière de 2019-2020 avec une production passant de 5,66 logements pour 1 000 habitants en 2020 à 7,21 logements en 2021 et 8,95 en 2022. Au niveau national, hors territoires d’intervention des EPA, la production de logements pour 1000 habitants est passée de 7,06 logements en 2021 à 6,91 pour 2022 et marque un tassement de la reprise amorcée en 2021. Elle est à présent bien en deçà de celle des territoires d’intervention des EPA.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 99 -->
 
 En conséquence de cette situation contrastée, le ratio comparant la production de logements dans les EPA et hors EPA s’affiche à 1,29 en 2022 ce qui constitue un résultat supérieur à la valeur-cible fixée à 1. La reprise post crise sanitaire observée sur la production de logements se confirme en effet sur les communes couvertes par un EPA avec une augmentation moyenne de plus de 22 % de logements autorisés en 2022 (déjà +28 % entre 2020 et 2021). Cette hausse de la production masque toutefois une situation différenciée entre les EPA. Certains territoires voient en effet leur production marquer un reflux (-2 à -50 % de logements autorisés par rapport à 2021 pour certains EPA ayant vu une production très forte en 2021, Nice Écovallée Plaine du Var notamment). D’autres ont en revanche doublé leur production en 2022 comme les EPA Alzette-Belval (+111 %) et Sénart (+106 %), L’EPA Orly-Rungis-Seine amont voit même sa production multipliée par 5 en 2022 par rapport à 2021. La variation importante d’une année sur l’autre de la production de logements dans chaque EPA s’explique par le caractère pluriannuel de l’activité de ces établissements.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3144,7 +3057,6 @@ En conséquence de cette situation contrastée, le ratio comparant la production
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Urbanisme, territoires et amélioration de l'habitat Programme n° 135 101 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3174,7 +3086,6 @@ En conséquence de cette situation contrastée, le ratio comparant la production
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p102-t136 pages=102 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -3227,7 +3138,6 @@ En conséquence de cette situation contrastée, le ratio comparant la production
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Urbanisme, territoires et amélioration de l'habitat Programme n° 135 103 -->
 
 <!-- tableau id=p103-t172 pages=103 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3278,7 +3188,6 @@ En conséquence de cette situation contrastée, le ratio comparant la production
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p104-t282 pages=104 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -3320,7 +3229,6 @@ En conséquence de cette situation contrastée, le ratio comparant la production
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Urbanisme, territoires et amélioration de l'habitat Programme n° 135 105 -->
 
 <!-- tableau id=p105-t136 pages=105 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -3352,7 +3260,6 @@ En conséquence de cette situation contrastée, le ratio comparant la production
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3425,10 +3332,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Urbanisme, territoires et amélioration de l'habitat Programme n° 135 111 -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p112-t149 pages=112 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -3455,7 +3360,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Urbanisme, territoires et amélioration de l'habitat Programme n° 135 113 -->
 
 <!-- tableau id=p113-t149 pages=113 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -3468,7 +3372,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -3507,7 +3410,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Il est à noter que les montants mentionnés dans le tableau ci-dessus rendent compte de l’exécution issue de la comptabilité budgétaire brute. Or, outre la consommation effective de crédits durant l’année 2022, ces données intègrent les retraits d’engagements juridiques non recyclés initiés antérieurement à 2022, alors que ces retraits ont pour effet de minorer la consommation effective de l’année. En 2022, les retraits d’engagements juridiques se sont élevés à 71,44 M€, auxquels il faut soustraire un montant de recyclage de 13,20 M€. Par conséquent il convient donc de majorer de 58,2 M€ la consommation d’AE pour obtenir le niveau des nouveaux engagements effectifs effectués en 2022. De plus, la consommation retraitée des erreurs d’imputations des crédits relance sur l’action 10 est de 81,3  M€. La consommation retraitée du programme 135 s’élève ainsi à 1 020,40 M€ en AE et 891,66 M€ en CP, au titre des nouveaux engagements et des paiements réalisés en 2022.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 115 -->
 
 <!-- tableau id=p115-t136 pages=115 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -3546,7 +3448,6 @@ Le décret de transfert du 2 décembre 2022 a ouvert 2,5 M€ additionnels en p
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -3583,7 +3484,6 @@ Les CPER 2021-2027 des régions Auvergne-Rhône-Alpes, Bourgogne, Bretagne, Cent
 Au global, en 2022, 27,1 M€ (AE) ont été engagées au titre du CPER 2021-2027 pour les EPA et 1,2 M€ (AE) pour les PPA (les engagements au titre du précédent CPER étant clos).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 117 -->
 
 <!-- tableau id=p117-t164 pages=117 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3617,7 +3517,6 @@ Au global, en 2022, 27,1 M€ (AE) ont été engagées au titre du CPER 2021-20
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -3657,7 +3556,6 @@ Les crédits de l’action 1 ont permis de financer en 2022 :
 Les crédits dédiés au financement de la construction et de l’amélioration du parc locatif social ont été apportés par voie de fonds de concours via le Fonds national des aides à la pierre (FNAP). Le FNAP est un établissement public national à caractère administratif, créé par le décret n° 2016-901 du 1er juillet 2016, ayant pour objet principal de financer les aides à la pierre (y compris le financement de la réalisation de logements très sociaux et de la mise en œuvre de dispositifs d’intermédiation locative dans les conditions prévues à l’article L. 302-9-1 du CCH). Il peut également financer des actions annexes aux aides à la pierre (actions d’ingénierie ayant pour objectif de promouvoir l’accès au logement des personnes et familles défavorisées, actions d’accompagnement visant à moderniser le secteur du logement social).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 119 -->
 
 ##### Développement et amélioration du parc locatif social
 
@@ -3682,7 +3580,6 @@ Ont également été financées sur certains territoires des actions d’accompa
 A titre d’information, le nombre de logements sociaux (reconstitution de l’offre démolie) financés en 2021 par l’ANRU a presque doublé par rapport à 2021 (5 232 logements) et s’élève à 10 433 logements.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 ###### Synthèse logement locatif social
 
@@ -3727,7 +3624,6 @@ En vertu de la loi n° 2000-614 du 5 juillet 2000 relative à l’accueil et à
 - 6 402,9 € par place caravane pour la réhabilitation des aires d’accueil existante ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 121 -->
 
 - 21 000 € par place caravane pour les terrains familiaux (modifié par circulaire du 10 janvier 2022 des ministres de l’Intérieur et du Logement relative à la relance des schémas départementaux d’accueil et d’habitat des gens du voyage) ;
 
@@ -3763,7 +3659,6 @@ A titre d’information, la part de terrains familiaux locatifs financés en 202
 Les crédits du programme dédiés aux frais de gestion des dispositifs d’accession sociale à la propriété se sont élevés à 3 794 376 € en 2022. Ces crédits correspondent aux commissions de gestion des dispositifs dont est chargée la Société de Gestion des Financements et de la Garantie de l’Accession Sociale à la propriété (SGFGAS) pour le compte du ministère du logement, soit principalement le prêt à taux zéro (PTZ), les prêts garantis par l’État dans le cadre de l’accession sociale à la propriété (dispositif du fonds de garantie de l’accession sociale à la propriété – FGAS) et l’éco-prêt à taux zéro (éco-PTZ). Une répartition analytique des coûts de fonctionnement de la SGFGAS est réalisée entre les différentes commissions, en fonction du temps passé sur chacun des dispositifs financiers gérés par la société.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p122-t180 pages=122 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Lutte contre l'habitat indigne
@@ -3806,7 +3701,6 @@ Cependant, compte tenu notamment du manque de diligence des propriétaires tenus
 - Diverses mesures complémentaires à mettre en œuvre aux différents stades de la procédure (accompagnement social et juridique des ménages, rétablissement des conditions de sécurité pour les occupants) et diverses mesures administratives (recours à un avocat, inscription d’un privilège spécial immobilier, publication des arrêtés…) ;
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 123 -->
 
 - Les dépenses liées à l’appel à projet « Lutte contre l’habitat indigne » en Île-de-France, destiné à dynamiser le traitement de l’habitat indigne dans la région en encourageant les traitements à l’îlot plutôt qu’à l’adresse ;
 
@@ -3844,7 +3738,6 @@ Le programme 135 a par ailleurs effectué en 2022 un versement de 7 M€ au pro
 La consommation de crédits liés au contentieux de l’habitat s’est élevée à 37  M€ en AE et 35,5 M€ en CP en 2022. Les litiges relatifs à l’habitat concernent principalement les contentieux liés à la mise en œuvre du droit au logement opposable (DALO). Outre les frais de justice, il s’agit majoritairement de l’exécution d’astreintes à la charge de l’État versées au profit du fonds national d’accompagnement vers et dans le logement (FNAVDL). La mise en œuvre du
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 DALO donne également lieu, de façon marginale, à des contentieux indemnitaires entraînant des versements au profit des requérants.
 
@@ -3883,7 +3776,6 @@ Les crédits dédiés aux études relatives à la qualité de la construction se
 La loi de finances 2020 a alloué 10 millions d’euros au financement d’un dispositif de soutien aux personnes dont l’habitation a subi de lourds dommages, suite à l’épisode de sécheresse-réhydratation des sols survenu en 2018. Ce dispositif, deux fois prorogé, est arrivé à échéance au 31 décembre 2021 (les versements de l’État, pouvant avoir lieu jusqu’à 3 mois après le dépôt des dossiers, ont pris fin le 31 mars 2022). Les crédits versés aux sinistrés en 2021 se sont élevés à 2,6 M€ en 2021. Pour les dossiers indemnisés en 2022, le montant s’élève à 0,3 M€ en AE et 0,36 M€ en CP.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 125 -->
 
 ##### Indemnisation des diagnostiqueurs
 
@@ -3922,7 +3814,6 @@ La contribution du programme 135 au budget de l’Anah pour la rénovation therm
 Ces crédits viennent en complément du versement de 7 M€ au profit de l’Anah pour la poursuite de l’expérimentation sur les territoires d’accélération LHI.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p126-t161 pages=126 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Soutien
@@ -3972,7 +3863,6 @@ En matière d’aménagement, d’urbanisme et d’habitat, les crédits dédié
 Plus précisément, les études centrales permettent d’améliorer la connaissance sur la mise en œuvre des politiques. Elles ont également un volet prospectif, apportant par exemple des éléments d’éclairage en vue d’évolutions législatives ou réglementaires (études en urbanisme réglementaire, notamment la planification, etc.).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 127 -->
 
 Les études locales portent notamment, s’agissant des questions liées au logement, sur le fonctionnement des marchés locaux, l’offre aussi bien que les besoins en logement, l’attractivité des territoires, l’animation de bases de données, la mise en place de dispositifs d’observation et l’évaluation de plans départementaux.
 
@@ -4009,7 +3899,6 @@ Le Géoportail de l’Urbanisme (GPU) a poursuivi ses évolutions fonctionnelles
 Concernant les start-ups d’État, une dotation budgétaire de 2,7 M€ en AE et 1,9 M€ en CP au profit des Start-ups d’État en 2022 a permis le financement de la construction, l’accélération et la transmission des produits numériques innovants, avec l’approche Start-up (https ://beta.gouv.fr/approche ), proposée dans le cadre du programme beta.gouv.fr de la Dinum, et l’appui de la Fabrique numérique du pôle ministériel.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 Les produits DossierFacile (https ://www.dossierfacile.fr ) et Aides territoires (https ://aides-territoires.beta.gouv.fr ) poursuivent en 2022 la forte accélération déjà constatée en 2021. Les autres financements ont notamment concerné les produits en construction « Zéro logement vacant », « DocUrba », « Sparte » et « UrbanVitaliz ». L’ensemble des impacts de ces produits numériques sont mesurés en continu et publiés sur leur page statistiques et évalués tous les six mois par un comité décisionnel qui acte la poursuite ou l’arrêt du service.
 
@@ -4046,7 +3935,6 @@ La mobilisation des crédits en 2022 à hauteur de 0,8 M€ en AE et 0,6 M€ 
 - assurer la lisibilité de l’action publique sur le territoire en accompagnant les projets des territoires, en particulier dans le cadre de la convention annuelle avec le CEREMA.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 129 -->
 
 <!-- tableau id=p129-t180 pages=129 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Urbanisme et aménagement
@@ -4084,7 +3972,6 @@ Depuis la mise en œuvre du plan ville durable, la politique de la ville durable
 - à la démarche ÉcoQuartiers : les crédits exécutés dans ce cadre ont principalement permis de soutenir la neuvième campagne de labellisation, d’assurer l’animation du club national ÉcoQuartier, de lancer l’évolution de la démarche « ÉcoQuartier 2030 », sous l’égide de Florian Bercault, président de la commission nationale ÉcoQuartier, d’animer des groupes de travail autour d’experts et de collectivités, d’actualiser le référentiel ÉcoQuartier, de financer des études et de développer la plate-forme de gestion des campagnes de labellisation, de déployer des formations pour les services déconcentrés, les collectivités et les acteurs de l’aménagement ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 - Aux actions en faveur du soutien à l’innovation urbaines, dont la démarche ÉcoCité. : les crédits consommés ont permis de prolonger la dynamique relative à l’innovation en faveur de la transition écologique des villes enclenchée par le réseau ÉcoCité et le programme Ville de demain du programme d’investissement d’avenir ;
 
@@ -4115,7 +4002,6 @@ L’exécution budgétaire s’est établie en 2022 à 5,5 M€ en AE et 5,8 M
 Le protocole de coopération État-Fnau pluriannuel 2021-2027, signé entre le ministère en charge de la cohésion du territoire, celui du logement et la FNAU est mis en œuvre suivant les 5 axes  : Politiques d’aménagement, documents d’urbanisme et planification, approches innovantes, accompagnement des transitions et prospective, observation urbaine et territoriale, ingénierie territoriale et enfin coopérations transfrontalières, européennes et internationales.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 131 -->
 
 L’État finance à hauteur de 5,1 M€ les 49 agences d’urbanisme du réseau de la fédération nationale des agences d’urbanisme (FNAU). Une agence a été créée en 2020 en Polynésie française tandis que l’agence Sud Bourgogne a été fermée mi 2021. Suite aux missions de préfiguration de 2021, deux nouvelles agences ont été créées en 2022 à Nice et à Mayotte.
 
@@ -4142,7 +4028,6 @@ Les architectes-conseils et les paysagistes-conseils sont placés sous l’autor
 Ils sont mandatés pour apporter un conseil de haut niveau et une expertise sur les projets d’urbanisme, d’aménagement ou de grands équipements les plus importants et les plus complexes, notamment ceux concernant la rénovation urbaine, pour une meilleure prise en compte des enjeux patrimoniaux ou liés au paysage. En 2022 leur mobilisation a été considérable accrue sur les enjeux de la transition énergétique et le développement des ENR.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 ##### Plan Urbanisme, Construction, Architecture (PUCA)
 
@@ -4179,7 +4064,6 @@ L’État apporte son soutien, dans le cadre du projet du Grand Paris, à la ré
 En 2022, ces opérations ont bénéficié 14,97 M€ en AE et 13,60 M€ en CP. Le détail des financements accordés figure dans le tableau ci-dessous.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 133 -->
 
 ###### Opérations en cours dans les régions autres que l’Île-de-France
 
@@ -4235,7 +4119,6 @@ La ligne « Autres mesures ponctuelles » regroupe des mesures de soutien ponc
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 Compensation budgétaire de la part de la taxe spéciale d’équipement (TSE) assise sur la taxe d’habitation sur les résidences principales (TH) pour les Établissements Publics Fonciers (EPF) et compensation de l’impact de la modernisation des paramètres de la méthode d’évaluation de de la valeur locative des établissements industriels sur la TSE perçue par les Établissements Publics Fonciers, les Établissements publics fonciers et d’aménagement, les Agences des cinquante pas géométriques et la Société du Grand Paris
 
@@ -4250,7 +4133,6 @@ Cette compensation a été payée aux établissements mentionnés ci-dessus en u
 Le montant total exact de la dotation, s’élève à 175,18 M€ en AE = CP (hors réserve). La finalisation de la régularisation du trop-perçu par l’EPFL Tours Val de Loire se fera sur l’exercice 2023.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 135 -->
 
 <!-- tableau id=p135-t161 pages=135 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 09 – Crédits Relance Cohésion
@@ -4289,7 +4171,6 @@ Les besoins en la matière sont d’autant plus importants qu’il n’existe pa
 Les crédits engagés, dépassent la programmation initiale de 10,3 M€ AE en raison d’un redéploiement de 2,4 M€ AE en fin d’année par décret de transfert. En raison du calendrier de l’appel à projets mis en place en 2022, les engagements se sont massivement concentrés sur la fin d’année 2022. Les paiements ayant vocation à s’étaler sur plusieurs annuités et jusqu’à la fin d’année 2024, 3,55 M€ CP ont été consommés au 31 décembre 2022.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 Ces crédits vont permettre la réhabilitation de 168 aires permanentes d’accueil vétustes pour un total de 3  985 places de caravane. Au total sur la période 2021-2022, les crédits France Relance auront donc permis la réhabilitation des 286 aires pour un total d’environ 6500 places.
 
@@ -4322,7 +4203,6 @@ La Banque des territoires et Action Logement sont également parties prenantes d
 En 2021, un projet porté par COALLIA HABITAT avec une subvention de l’État de 2,55  M€ en 2021 pour 150 logements de type T1 a été menée sur la ville d’Antony. Les crédits ont été versés en 2022.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 137 -->
 
 <!-- tableau id=p137-t180 pages=137 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 10 – Crédits Relance Écologie
@@ -4364,7 +4244,6 @@ La mesure a permis de financer :
 - les opérations de rénovation de passoires thermiques (classe DPE G et F) sans restructuration lourde.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4410,7 +4289,6 @@ La mesure a permis de financer :
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 139 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4473,7 +4351,6 @@ Le schéma d’emplois de la CGLLS est légèrement négatif mais ne traduit pas
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLR 2022 -->
 
 Concernant le tableau suivant :
 
@@ -4492,7 +4369,6 @@ NB : Une correction a été apportée à la fiscalité affectée à l’Anah pu
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Opérateurs Programme n° 135 141 -->
 
 ## Opérateurs
 
@@ -4517,7 +4393,6 @@ Les priorités d’actions de l’Anah se sont également portées sur la lutte 
 En ce qui concerne les autres segments d’intervention, les résultats s’inscrivent dans la dynamique de ceux de l’année précédente. Ainsi, on dénombre 14 555 logements traités au titre de la lutte contre l’habitat indigne et très dégradé pour près de 196 M€. L’adaptation des logements à la perte d’autonomie, enjeu majeur de la transition démographique, continue de progresser, avec 27 636 logements adaptés soit près de 96 M€ engagés (+10 % par rapport à 2021). Les aides accordées aux propriétaires bailleurs ont également progressé pour atteindre 4  964 logements rénovés et conventionnés soit 95 M€ d’aides. Le dispositif Loc’Avantages lancé en 2022, afin de favoriser une plus forte mobilisation sociale du parc locatif privé, a permis une progression (+16 %) du développement de logements à loyers maîtrisés. Par ailleurs, 4 777 logements ont fait l’objet de conventionnement sans travaux.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Opérateurs PLR 2022 -->
 
 La consommation des crédits dévolus à l’ingénierie a fortement augmenté par rapport à l’exercice précédent (+23  %) pour atteindre 106 M€. Cette évolution traduit la dynamique des opérations programmées observée ces dernières années mais aussi, et plus globalement, l’importance des moyens mobilisés pour accompagner les collectivités et les bénéficiaires des aides de l’Agence sous la forme de prestations d’assistance à maîtrise d’ouvrage. Ce montant intègre les crédits du Plan de Relance qui ont notamment permis de financer 27 M€ de subventions d’ingénierie dans le cadre du programme Petites Villes de Demain.
 
@@ -4536,7 +4411,6 @@ Le montant total des recettes encaissées par l’Anah en 2022 se situe à 2 81
 Pour mettre en œuvre les politiques dont elle a la charge, l’Agence s’appuie fortement sur les territoires et un réseau comprenant les DREAL, une centaine de délégations locales en DDT(M), 115 collectivités délégataires de compétences (dont 52 collectivités ayant choisi d’être délégataires d’une compétence de type 3, c’est-à-dire d’assurer la gestion complète des dossiers) qui attribuent 53 % des aides de l’Agence, ainsi que du réseau des 2 254 conseillers France Rénov’ répartis dans 551 Espaces Conseils présents sur l’ensemble du territoire, des opérateurs d’ingénierie, auxquels s’ajoutent les partenariats nationaux et locaux engagés notamment dans le cadre du programme «  Habiter mieux » (énergéticiens, caisse d’assurance vieillesse, fédérations des professionnels du bâtiment, etc.).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Opérateurs Programme n° 135 143 -->
 
 <!-- tableau id=p143-t160 pages=143 -->
 - **Titre** : Capacité d’engagement de l’ANAH en 2022 (crédits d’intervention) :
@@ -4578,7 +4452,6 @@ Pour mettre en œuvre les politiques dont elle a la charge, l’Agence s’appui
 L’Anah a perçu les versements attendus, tant des programmes traditionnels que du plan de relance. A noter toutefois que des versements plus importants qu’initialement prévus ont été opérés au bénéfice de MaPrimeRénov’ afin de permettre à l’agence dès le début de l’année 2023 d’avoir les capacités financières d’assurer les décaissements, qui montent en charge progressivement, sur ce dispositif lancé en 2020.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -4633,7 +4506,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Opérateurs Programme n° 135 145 -->
 
 La trésorerie prévisionnelle finale 2022 de l’Anah s’établit à 959 M€ (contre 744,5 M€ fin 2021), dont :
 
@@ -4686,7 +4558,6 @@ Cette évolution s’explique d’une part, par l’écart entre les recettes et
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p146-t141 pages=146 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4746,7 +4617,6 @@ L’écart entre la réalisation 2022 et le budget initial s’explique essentie
 - De plus, des versements plus importants ont été opérés au bénéfice de MPR afin de permettre à l’agence dès le début de l’année 2023 d’avoir les capacités financières d’assurer les décaissements, qui montent en charge progressivement, sur ce dispositif lancé en 2020.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Opérateurs Programme n° 135 147 -->
 
 <!-- tableau id=p147-t164 pages=147 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4788,7 +4658,6 @@ Les bailleurs sociaux peuvent bénéficier d’aides de la CGLLS destinées à 
 - la reprise de patrimoine.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Opérateurs PLR 2022 -->
 
 En 2022, 38 procédures (contre 37 en 2021 et 40 en 2020) ont été instruites, dont :
 
@@ -4835,7 +4704,6 @@ La CGLLS bénéficie d’une dérogation relative aux grands risques conforméme
 En 2022, la CGLLS a accordé 298 M€ de garanties (au profit de 90 organismes), contre 424 M€ en 2021 (pour 96 organismes) soit une diminution de 29 %. Cette baisse s’explique principalement par la baisse des prêts à l’opérateur et plus précisément, des Prêts de Haut de Bilan Chantiers.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Opérateurs Programme n° 135 149 -->
 
 Cette diminution occulte en réalité un fort rattrapage des garanties classiques (garantie à l’opération) accordées. Sur 2022, 318 garanties classiques ont été accordées pour plus de 283 M€ contre 240 garanties pour 196 M€ sur 2021. Cela représente une hausse de 32 % du nombre de dossiers et de 44 % des montants, à mettre en regard d’une hausse de 12,5 % des mises en services totales (atteignant 74 667 logements en 2021 et 84 005 logements en 2022).
 
@@ -4869,7 +4737,6 @@ Cette diminution occulte en réalité un fort rattrapage des garanties classique
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -4922,7 +4789,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Opérateurs Programme n° 135 151 -->
 
 <!-- tableau id=p151-t144 pages=151 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4977,7 +4843,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p152-t141 pages=152 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5034,7 +4899,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Opérateurs Programme n° 135 153 -->
 
 #### OPÉRATEUR ANCOLS - Agence nationale de contrôle du logement social
 
@@ -5065,7 +4929,6 @@ Par ailleurs, pour ce qui concerne les suites données aux contrôles, au 31 dé
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -5116,7 +4979,6 @@ En effet, les ETPT réalisés s’élèvent à 126 (soit -7 % par rapport au B
 Concernant les ETP présents au 31/12/22 (qui ne sont plus mentionnés dans le tableau des emplois depuis 2020), l’agence termine l’année 2022 avec 126 ETP dont 123 sous plafond et 3 hors plafond, soit une sous-exécution de -10 ETP par rapport à la cible.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Opérateurs Programme n° 135 155 -->
 
 En 2022, les charges de fonctionnement hors charges de personnel enregistrent une légère augmentation (82  % d’exécution en AE et en CP) par rapport au compte financier 2021 (76  % en AE et 75 % en CP). Les investissements sont en légère sous-exécution par rapport au BI 2022 (82 % en AE et 78 % en CP)
 
@@ -5154,7 +5016,6 @@ Les autres produits concernent presque uniquement des reprises sur provisions.
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p156-t130 pages=156 -->
 - **Unité** : (en milliers d'euros)
@@ -5216,7 +5077,6 @@ Les autres produits concernent presque uniquement des reprises sur provisions.
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Opérateurs Programme n° 135 157 -->
 
 <!-- tableau id=p157-t127 pages=157 -->
 - **Unité** : (en milliers d'euros)
@@ -5264,7 +5124,6 @@ Doté d’une gouvernance tripartite et collégiale entre l’État, les collect
 Outre le financement des aides à la pierre (y compris le financement de la réalisation de logements très sociaux - PLAI adaptés - et de la mise en œuvre de dispositifs d’intermédiation locative dans les conditions prévues au dernier alinéa de l’article L. 302-9-1 du CCH), il peut également financer des activités annexes aux aides à la pierre (actions d’ingénierie ayant pour objectif de promouvoir l’accès au logement des personnes et familles défavorisées) ou encore des actions d’accompagnement visant à moderniser le secteur du logement locatif social.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Opérateurs PLR 2022 -->
 
 Les dépenses du FNAP prennent, à l’exception de l’enveloppe de fonctionnement (près de 5  k€ en 2022) et des éventuels remboursements aux collectivités suite à des contentieux sur des arrêtés pris au titre de l’article 55 de la loi SRU, la forme de versements à l’État rattachés au programme 135 par voie de fonds de concours. En ce qui concerne les aides à la pierre « classiques », ces versements permettent le paiement des opérations engagées sur le programme 135, avant et après la création du FNAP.
 
@@ -5303,7 +5162,6 @@ Le FNAP finance principalement trois types d’opérations sur le programme 135�
 - Les logements très sociaux (PLAI adaptés) et l’intermédiation locative (IML) en communes SRU.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Opérateurs Programme n° 135 159 -->
 
 Le montant des engagements de financement correspond aux engagements pris par le FNAP dans l’avenant n°  8 (puis avenant n° 9 suite à l’adoption du budget rectificatif n° 1 pour 2022 le 12 juillet 2022) de la convention État-FNAP, dans lequel le FNAP s’engage à apporter une contribution à l’État de même montant que les autorisations d’engagements pris au titre des nouvelles opérations d’aides à la pierre (AE=CP).
 
@@ -5339,7 +5197,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p160-t141 pages=160 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -5383,7 +5240,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Urbanisme, territoires et amélioration de l'habitat Opérateurs Programme n° 135 161 -->
 
 <!-- tableau id=p161-t130 pages=161 -->
 - **Unité** : (en milliers d'euros)
@@ -5438,7 +5294,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p162-t141 pages=162 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5501,7 +5356,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 # PROGRAMME 112 : Impulsion et coordination de la politique d'aménagement du territoire
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -5528,7 +5382,6 @@ Aujourd’hui, la politique d’aménagement est prioritairement orientée vers 
 - Le programme « Petites Villes de demain » est l’une des mesures phares du plan d’action en faveur des territoires ruraux. Ciblant 1 567 communes de moins de 20 000 habitants qui exercent des fonctions de centralité et présentent des signes de fragilité, le programme, déployé à compter de 2021, vise à donner aux élus locaux les moyens de concrétiser leur projet de territoire à travers un accompagnement renforcé se matérialisant notamment par un financement du recrutement de 933 chefs de projet. 23,25 M€ ont été consommés pour ce dispositif sur le programme 112 en 2022, en provenance de la banque des territoires, de l’ANCT et du FNADT.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Bilan stratégique Programme n° 112 165 -->
 
 - Le programme « Nouveaux lieux, nouveaux liens » : il vise à proposer aux citoyens, partout sur le territoire, de nouvelles activités et de nouveaux services regroupés dans des lieux entièrement équipés en numérique, en soutenant ceux qui créent, inventent et portent ces nouvelles activités. Des partenaires publics et privés (par exemple tiers-lieux, espaces de co-working, etc.) y sont impliqués. L’année 2022 a vu se concrétiser l’objectif de déploiement de 300 structures du dispositif des fabriques de territoires dans le cadre du plan France Relance : 16,38 M€ ont été consommés sur le programme 112 pour un soutien à hauteur de 50 k€ à chaque fabrique labellisée et pour le soutien à la structuration des réseaux régionaux de tiers-lieux, les fabriques assurant un rôle de tête de réseau dans les territoires.
 
@@ -5547,7 +5400,6 @@ L’ANCT a assuré un accompagnement des territoires les plus fragiles faisant l
 L’ANCT a également participé au déploiement de programmes nationaux portant sur l’aménagement numérique et mobile, la revitalisation des centres-villes, l’accès aux services, et ce afin de soutenir les projets portés par les collectivités (ex : Territoires d’industrie, « Action Cœur de ville ».). Elle intervient également en appui spécifique aux territoires en transition économique, écologique ou démographique. L’année 2022 a permis la poursuite du programme « Petites villes de demain », destiné à donner aux villes et établissements publics de coopération intercommunale à fiscalité propre de moins de 20 000 habitants exerçant des fonctions de centralités les moyens de concrétiser leurs projets de territoire et du programme « Montagne », mobilisé notamment pour déployer les plans « Avenir Montagnes Investissement » et « Avenir Montagnes Ingénierie » financés par le plan France relance.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Bilan stratégique PLR 2022 -->
 
 ##### 3- Inscrire le partenariat avec les collectivités dans la durée grâce à de nouveaux contrats territoriaux pluriannuels et globaux
 
@@ -5566,7 +5418,6 @@ Ces engagements permettent aussi le financement des projets inscrits dans les pa
 Enfin, l’État poursuit les actions en faveur des territoires concernés par le redéploiement des implantations territoriales des armées à travers les contrats de redynamisation de site de défense (CRSD) destinés à recréer un volume d’emplois et d’activité économique comparable à celui supprimé sur le territoire en cause. 0,77 M€ en AE et 2,5 M€ en CP ont été consommés en 2022 notamment pour la réalisation ou la poursuite des projets des CRSD de Châlons-en-Champagne, Luxeuil-les-Bains et Châteaudun.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Bilan stratégique Programme n° 112 167 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -5585,7 +5436,6 @@ Enfin, l’État poursuit les actions en faveur des territoires concernés par l
 ##### INDICATEUR 3.1 : Soutenir efficacement les collectivités en demande d’ingénierie pour accélérer leurs projets spécifiques
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5624,7 +5474,6 @@ En 2020, sur les données consolidées, l’écart s’est réduit à -2,09, gr�
 Cette réduction de l’écart s’est poursuivie en 2021 pour atteindre -1,4. Le taux de création d’entreprises dans les zones aidées était de 16,8 %, poussé par les secteurs du transport et entreposage (57,43 %), information et communication (26,8 %) et les activités de services administratifs et de soutien (22,3 %). Ces trois secteurs, les plus dynamiques avec les activités spécialisées, scientifiques et techniques, sont aussi les seuls où les créations sont plus élevées dans les territoires aidés.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Objectifs et indicateurs de performance Programme n° 112 169 -->
 
 Les données pour 2022 n’ont pas pu être renseignées. En effet, l’Insee a entrepris un changement de dispositif pour la démographie des entreprises (projet Side) qui nécessite des contrôles approfondis supplémentaires sur les séries de données utilisées pour le calcul de l’indicateur.
 
@@ -5679,7 +5528,6 @@ Premier sous-indicateur : tableau de recensement des projets financés par le F
 Second sous-indicateur : restitutions CHORUS (journal des pièces).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Objectifs et indicateurs de performance PLR 2022 -->
 
 Modalité de calcul :
 
@@ -5708,7 +5556,6 @@ Le second sous-indicateur vise à souligner la gestion budgétaire efficiente et
 Au global, la durée moyenne de réalisation des projets se situe à un peu plus de deux années après engagement des crédits. A noter toutefois que cette durée varie également en fonction de la typologie des projets financés. Les soutiens en ingénierie ou en fonctionnement (études, etc.) portent sur des projets présentant des perspectives de réalisation rapides (trois années au plus tard). A l’inverse, s’agissant des projets d’investissement, les délais de réalisation sont plus importants : en moyenne, ces projets sont réalisés sur une durée de quatre ans. Plus de 80  % des projets sont achevés cinq ans après engagement des crédits.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Objectifs et indicateurs de performance Programme n° 112 171 -->
 
 #### OBJECTIF
 
@@ -5742,7 +5589,6 @@ La cible 2022 avait été calibrée sur le nombre d’accompagnements réalisés
 - une augmentation significative des projets dans le domaine de la mobilité (15 % des projets), même si ceux centrés sur l’appui à l’élaboration des projets de territoires restent majoritaires dans les accompagnements réalisés par l’agence au 30 novembre 2022 (38 % des projets).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5789,7 +5635,6 @@ La cible 2022 avait été calibrée sur le nombre d’accompagnements réalisés
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Présentation des crédits et des dépenses fiscales Programme n° 112 173 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5828,7 +5673,6 @@ La cible 2022 avait été calibrée sur le nombre d’accompagnements réalisés
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p174-t222 pages=174 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5863,7 +5707,6 @@ La cible 2022 avait été calibrée sur le nombre d’accompagnements réalisés
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Présentation des crédits et des dépenses fiscales Programme n° 112 175 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5910,7 +5753,6 @@ La cible 2022 avait été calibrée sur le nombre d’accompagnements réalisés
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p176-t164 pages=176 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -5942,7 +5784,6 @@ La cible 2022 avait été calibrée sur le nombre d’accompagnements réalisés
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Présentation des crédits et des dépenses fiscales Programme n° 112 177 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5984,7 +5825,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Présentation des crédits et des dépenses fiscales Programme n° 112 179 -->
 
 <!-- tableau id=p179-t380 pages=179-180 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -6005,7 +5845,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p180-t442 pages=180-181 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -6026,10 +5865,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Présentation des crédits et des dépenses fiscales Programme n° 112 181 -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -6094,7 +5931,6 @@ Le tableau ci-dessous présente la consommation des crédits par action et dispo
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 183 -->
 
 <!-- tableau id=p183-t679 pages=183 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -6109,7 +5945,6 @@ Le tableau ci-dessous présente la consommation des crédits par action et dispo
 Les crédits du programme 112 ont été majorés de 33 828 299 € en AE et 6 978 299 € en CP au titre du financement interministériel des mesures adoptées par amendement dans le cadre de l’examen du projet de loi de finances pour
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 \2022. Ces mesures portent sur un transfert de l’abondement de la DSIL vers le FNADT afin de financer le bassin minier et le pacte Sambre Avesnois-Thiérache à hauteur de 29 M€ en AE et 2,15 M€ de CP ainsi que 5 M€ en AE et CP au titre du financement de la maison de la créativité de Toulon.
 
@@ -6152,7 +5987,6 @@ Trois décrets de transferts entrants ont abondé les crédits hors titre 2 du p
 - 4 639 938 € en AE et en CP correspond à la contribution du ministère de l’Économie, des Finances et de la Relance et du ministère de l’Intérieur au financement des France Services ;
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 185 -->
 
 - 3 750 € en AE et CP hors titre 2 en provenance du programme 217 « Conduite et pilotage des politiques de l’écologie et mobilité durable » destiné au financement du transfert d’un poste de chargé de communication de la Stratégie de l’Union européenne pour la région alpine (SUERA) à l’ANCT ;
 
@@ -6199,7 +6033,6 @@ En 2022, les ouvertures de fonds de concours sur le programme 112 se sont élev�
 La réserve de précaution du programme a été calculée avec un taux de mise en réserve de 4  % pour les crédits hors titre 2 du programme. Une mise en réserve réduite a été réalisée pour les subventions pour charges de service public de Business France et de l’Agence nationale de la cohésion des territoires (ANCT) conformément aux modalités de détermination des contributions aux opérateurs. Ainsi, la réserve de précaution du programme 112 s’est élevée à 8 128 642 € en AE et 8 942 498 € en CP.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -6249,7 +6082,6 @@ En 2022, la consommation totale des crédits de paiement du programme 112 s’es
 Les CP consommés sur engagements antérieurs à 2022 relèvent des dispositifs d’intervention pour lesquels des engagements pluriannuels fermes sont contractés (PAT, CPER, CCT et pactes de développement territorial, FNADT hors CPER, contrats de ruralité).
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 187 -->
 
 ##### 2) Engagements non couverts par des paiements au 31 décembre 2022
 
@@ -6288,7 +6120,6 @@ Le montant des crédits pour chaque région a été ajusté en programmation ini
 A noter qu’en cours de gestion, les dotations ont été abondées afin de financer de l’ingénierie touristique dans le cadre du plan de reconquête et de transformation du tourisme (Destination France). 345  k€ ont été engagés dans ce cadre dans les outre-mer, valorisés au titre des CCT.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p188-t164 pages=188 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6322,7 +6153,6 @@ A noter qu’en cours de gestion, les dotations ont été abondées afin de fina
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 189 -->
 
 ### Justification par action
 
@@ -6362,7 +6192,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 Ces montants intègrent des opérations réalisées dans Chorus sur des engagements d’années antérieures. Ainsi, il convient de rajouter 11 361 € en AE. En outre, 618 € en AE et en CP ont été imputés à tort sur d’autres actions et doivent donc être déduits à la consommation affichée afin d’obtenir la consommation de l’année.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 La consommation réelle des crédits de fonctionnement de l’action 11 est donc de 876  446 € en AE et 1 006 309 € en CP.
 
@@ -6405,7 +6234,6 @@ La consommation 2022 en CP des CPER 2015 - 20 s’est élevée à 42,3 M€ de 
 La consommation 2022 en AE et CP de la génération des CPER 2021-2027 s’est élevée, pour les crédits classiques à 76,7 M€ en AE (dont plus de la moitié ont été engagés dans six régions : Auvergne-Rhône-Alpes, Hauts-de-France, Centre-Val de Loire, Grand Est, Nouvelle-Aquitaine et Occitanie) et 29,3 M€ en CP (dont plus de la moitié ont été engagés dans six régions également : Auvergne-Rhône-Alpes, Bourgogne-Franche-Comté, Centre-Val de Loire, Grand Est, Nouvelle-Aquitaine et Occitanie).
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 191 -->
 
 Les financements ont été les suivants :
 
@@ -6430,7 +6258,6 @@ Les financements ont été les suivants :
 - les actions s’intégrant dans les programmes nationaux d’aménagement et de développement du territoire, notamment programmes « Territoires d’industries », « Action cœur de ville » et « Petites villes de demain » : 2,93 M€ en AE et 2,07 M€ en CP. À ce titre, les crédits du programme 112 permettent de financer le recrutement de 8 chefs de projets « Territoires d’industries » mais également de développer des actions de construction, d’aménagement et de réhabilitation des territoires. Peuvent être cités, par exemple, la rénovation d’un immeuble vacant pour la création de logements sociaux sur la commune d’Allaire en Bretagne, ou encore la réalisation d’audits sur de sites touristiques majeurs du pays de Langres dans les Hauts-de-France ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 - les actions prévues dans les conventions inter-régionales concernant les sillons fluviaux : 1,12 M€ en AE et 0,51 M€ en CP. La quasi-totalité des crédits ont été utilisés dans le cadre du Plan Rhône-Saône (67 %) et du Plan Loire (30 %). Cet axe permet notamment de financer l’aménagement d’un ouvrage de franchissement cyclable au niveau de Port-sur Saône en Haute-Saône ou encore l’installation de haltes nautiques sur le domaine public fluvial de la Saône en Saône-et-Loire et la valorisation des atouts des patrimoines du bassin par la sensibilisation et l’éducation à la Loire à la Maison de la Loire du Loiret (Centre-Val de Loire).
 
@@ -6461,7 +6288,6 @@ La répartition des financements, au regard des thématiques d’action des CPER
 - les actions prévues dans les conventions inter-régionales concernant les sillons fluviaux : 2,98 M€ en AE et 0,72 M€ en CP. Ces crédits ont permis de financer les plans liés au développement des fleuves. À ce titre, l’aménagement d’un système de transbordement pour le franchissement du barrage de Fumel en Occitanie est financé ou encore la création de la maison de la nature et des Îles à Avignon en Provence-Alpes-Côte-d’Azur.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 193 -->
 
 Pactes de développement territorial (44,25 M€ en AE et 18,85  M€ en CP)
 
@@ -6488,7 +6314,6 @@ Enfin, les crédits consacrés aux contrats de convergence et de transformation 
 - équipements et usages du numérique : avec la production de la cartographie de l’occupation du sol de la Guadeloupe (0,1 M€), l’organisation de l’ édition « numérique en commun » qui réunit des acteurs pour construire les outils partagés de l’inclusion numérique, penser les évolutions des usages numériques, structurer une gouvernance au service des territoires de La Réunion (0,01 M€)
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 - soutien aux filières économiques et à l’emploi, principalement à La Réunion dans le cadre d’un soutien à l’activité agricole des Hauts à hauteur de 0,9 M€. A titre d’illustration, peuvent être mentionnés le financement de la mise en œuvre d’un accompagnement socio-professionnel dans les Hauts de Sainte-Suzanne ainsi que le soutien à la création d’une exploitation agricole associative ;
 
@@ -6514,7 +6339,6 @@ Ensuite, il convient de corriger les différentes erreurs d’imputation. En eff
 En conséquence des ajustements précisés ci-dessus, la consommation réellement imputable à l’action 12 s’élève à 135 155 281 € en AE et 124 828 217 € en CP.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 195 -->
 
 <!-- tableau id=p195-t172 pages=195 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6553,7 +6377,6 @@ La labellisation « France Services » instaurée par la circulaire n° 6094-
 La circulaire du 1er juillet 2019 a par ailleurs acté le principe d’un financement forfaitaire de 30  000 € par structure labellisée France Service, au titre du soutien en fonctionnement, réparti paritairement entre le FNADT (crédits généraux de l’État attachés au programme 112) et le fonds national France Services (FNFS). Ce dernier est alimenté par voie de fonds de concours par les opérateurs nationaux partenaires à la politique d’accessibilité (Pôle emploi, CNAF, CNAMTS, MSA, CNAV) et, après transferts de crédits sur le programme 112, par crédits généraux pour les ministères partenaires (ministère de l’Intérieur, ministère de l’Économie, des Finances et de la Relance et ministère de la Justice). À ce titre, le schéma de financement arrêté pour déterminer les participations des différentes parties en 2022 a été acté par avenant à l’accord-cadre France Services signé en 2022. 2 099 structures portées par des collectivités ou des associations ont ainsi été financées par le FNADT et le FNFS en 2022. Le financement apporté par l’État s’est élevé à 32,97 M€ en AE et 32,7 M€ en CP (dont 1,28 M€ en AE et CP a été mobilisée en 2022 pour financer le déploiement d’animateurs de réseau départemental dans 51 départements). Le FNFS est venu en complément pour un montant de 28,65 M€ en AE et 27,22 M€ en CP. Ces montants comportent une partie des reports au titre des crédits non consommés en 2021. Par ailleurs, la contribution de l’État au profit des France Services installées dans un bureau de poste est assurée par un abattement fiscal dont le coût n’est pas assumé par le programme 112.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 La mise en place d’un accompagnement renforcé aux territoires ruraux (23,26 M€ en AE et 21,68 M€ en CP)
 
@@ -6578,7 +6401,6 @@ Programmes d’accompagnement des territoires confrontés à la fermeture d’in
 Les actions relatives aux programmes d’accompagnement des territoires confrontés à la fermeture d’installations militaires ont entraîné une consommation de 0,77 M€ en AE et 2,48 M€ en CP. Ce programme recouvre les contrats de redynamisation des sites de défense (CRSD) et les plans locaux de redynamisation (PLR) à la suite des deux lois successives de programmation militaire qui organisent l’adaptation de la présence des forces armées sur le territoire. Les CRSD correspondent à des sites concernés par une perte importante d’emplois (perte nette de plus de 200 emplois directs) et qui connaissent une grande fragilité économique et démographique. Pour leur part, les PLR s’adressent à l’ensemble d’un département connaissant un impact significatif (perte nette d’au moins 50 emplois directs). En 2022, plusieurs CRSD ont bénéficié de crédits tels que le CRSD de Châteaudun pour la 1ʳᵉ et la 2ᵉ génération (0,44 M€ en AE et 0,2 M€ en CP), le CRSD de Luxeuil-les-Bains (0,07 M€ en AE et 0,04 M€ en CP), le CRSD de Dachenbronn (0,04 M€ en AE et 0,087 M€ en CP) et le CRSD de Noyon (0,04 M€ en AE). Concernant les crédits de paiements ils ont permis de payer les dettes des engagements antérieurs des PLR de Bordeaux (0,1  M€), de Verdun (0,07 M€) ainsi que les CRSD de Dijon-Longvic (1 M€), de Creil (0,06 M€), de Limoges (0,28 M€) et de Verdun (0,07 M€) et du CRSD de Châlons-en-Champagne (0,65 M€ en CP).
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 197 -->
 
 Au 31 décembre 2022, seul le CRSD de Châteaudun reste ouvert à des nouveaux financements.
 
@@ -6601,7 +6423,6 @@ L’accompagnement spécifique des territoires ruraux, qui accueillent un tiers 
 En 2022, les crédits transférés au programme 112 ont permis le financement de certains axes comme l’embauche de 264 volontaires territoriaux en administration (VTA) pour une enveloppe de 3,9 M€. D’autres actions de l’Agenda rural ont pu être engagées grâce à ces crédits issus du plan de relance comme un renforcement de l’appui en ingénierie sur mesure de l’ANCT à destination des territoires ruraux (4,5 M€), l’installation de simulateurs de conduite dans les missions locales pour 0,45 M€, le soutien à des associations nationales (1,2 M€) ou à des porteurs de projet promouvant l’égalité entre les hommes et les femmes et les droits LGBT (1 M€).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p198-t161 pages=198 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 13 – Soutien aux Opérateurs
@@ -6640,7 +6461,6 @@ Subvention pour charges de service public à Business France (4,7 M€ en AE=CP
 En 2022, la subvention pour charges de service public versée par la DGCL à Business France s’est élevée à 4,7  M€ en AE et CP, soit 5 % de la SCSP totale. Cette subvention a été versée en une fois. Business France est l’un des deux opérateurs rattachés au programme 112. Sa tutelle est exercée à la fois par le ministère chargé de la cohésion des territoires et par les ministères en charge de l’Économie et des Affaires étrangères. Business France reçoit à ce titre une autre subvention versée à partir du programme 134 « Développement des entreprises et du tourisme ».
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 199 -->
 
 Études et évaluations (0,03 M€ en AE et 0,19 M€ en CP)
 
@@ -6676,7 +6496,6 @@ Dépenses d’assistance technique des programmes de coopération territoriale e
 Afin de retracer la consommation réelle de l’action 14, il convient de préciser que les consommations en AE indiquées dans le tableau en début de rubrique doivent faire l’objet de plusieurs retraitements.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 Les clôtures d’engagement juridiques sur des années antérieures à 2022 qui n’ont pas fait l’objet d’une opération autorisée de recyclage doivent être écartées. Ces clôtures ont conduit à un ajustement à la baisse du montant des engagements, en générant une écriture négative dans Chorus.
 
@@ -6712,7 +6531,6 @@ Le premier objectif peut être décliné en deux axes :
 - les interventions économiques (1,08 M€ en CP) : il s’agit principalement d’actions structurantes afin de créer ou rénover des équipements nécessaires au développement économique du territoire. À ce titre, on peut citer des opérations telles que l’extension de la partie ouest de la zone artisanale de la Boitardière à Amboise (37), la réhabilitation du centre d’hébergement à Liart (08) ou encore la création de l’office intercommunal de tourisme du Quercy Blanc (31) ;
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 201 -->
 
 - le soutien à la mobilité (0,4 M€ en CP), où les actions soutenues sont variées : financement d’études, création de structures permettant le développement des nouvelles mobilités (aire de co-voiturage, voies vertes, voies piétonnes), l’achat d’équipements (mini-bus, équipement personnes à mobilité réduite, expérimentation de navette), l’aménagement de sécurité pour des voies de circulation, l’aménagement de pôles multimodaux.
 
@@ -6741,7 +6559,6 @@ Le Pacte État-métropoles a été signé le 6 juillet 2016 et a une triple ambi
 Tout comme pour les contrats de ruralité, seuls des crédits de paiement ont été exécutés sur le programme 112 afin de solder les engagements pris en 2017. Les paiements réalisés ont permis de financer notamment les opérations suivantes : la création de la voie nouvelle Marcel-Dassault à Bordeaux, le projet de démonstrateur du port intelligent métropolitain Aix-Marseille-Provence ou l’étude sur le dimensionnement et l’aménagement des pôles d’échanges multimodaux sur le territoire de Saint-Malo.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6816,7 +6633,6 @@ Tout comme pour les contrats de ruralité, seuls des crédits de paiement ont é
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 203 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -6836,7 +6652,6 @@ Tout comme pour les contrats de ruralité, seuls des crédits de paiement ont é
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p204-t164 pages=204 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -6859,7 +6674,6 @@ Le plafond d’emplois de l’ANCT a été relevé à 345 ETPT en 2022 avec un 
 Au 31 décembre 2022, l’ANCT a consommé 311 ETPT pour les postes sous plafond, soit une sous-consommation de 34 ETPT. La consommation pour les postes hors plafond a été de 16 ETPT, soit une consommation totale de 327 ETPT. Cette sous-consommation du plafond d’emplois s’explique par des délais de recrutement plus importants que prévus et un décalage des arrivées en fin d’année 2022 voire en début d’année 2023 sur les postes concernés par le réhaussement du plafond d’emplois.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Opérateurs Programme n° 112 205 -->
 
 ## Opérateurs
 
@@ -6894,7 +6708,6 @@ Les crédits d’ingénierie de l’agence ont eu en effet 3 origines principale
 Le taux de consommation de ces crédits est de 87 % en AE, soit 22,2 M€ et de 98 %en CP, soit 21,9 M€ décaissés.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Opérateurs PLR 2022 -->
 
 ###### L’agence contribue à la mise en œuvre de plusieurs dispositifs de France relance
 
@@ -6941,7 +6754,6 @@ Les crédits du programme 363 financent la transition numérique des collectivit
 Les crédits du programme 364 portent le dispositif « FRLA » ainsi que les dispositifs d’inclusion numérique. A ce titre, les recettes principalement encaissées en 2022 portent sur le Plan Montagne-AMI mobilité pour 10  M€ en AE et
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Opérateurs Programme n° 112 207 -->
 
 5.15 M€ en CP, l’axe 2 du volet Inclusion numérique du Plan Relance pour 8.22  M€ en CP, le volet 3 (aidants connect) pour 5 M€ en CP, ainsi que les manufactures de proximité pour 780 € en AE et CP.
 
@@ -6993,7 +6805,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 La capacité d’autofinancement de l’agence est de 4,6 M€. Elle lui permet d’assurer le financement de son cycle d’exploitation.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Opérateurs PLR 2022 -->
 
 Concernant les principaux ratios financiers de l’ANCT, la diminution du fonds de roulement est de 10  M€ et le besoin en fonds de roulement de -50,2 M€. La situation patrimoniale de l’agence ne présente pas de risque à long terme compte tenu du résultat bénéficiaire en 2022 et de son niveau de fonds de roulement.
 
@@ -7033,7 +6844,6 @@ Il est à préciser qu’un virement du ministère de l’Agriculture d’un mon
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Opérateurs Programme n° 112 209 -->
 
 <!-- tableau id=p209-t130 pages=209 -->
 - **Unité** : (en milliers d'euros)
@@ -7088,7 +6898,6 @@ Il est à préciser qu’un virement du ministère de l’Agriculture d’un mon
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p210-t141 pages=210 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7150,7 +6959,6 @@ Concernant les recettes, les points suivants sont à souligner :
 Le solde budgétaire réalisé à l’issue de l’exercice 2022 est excédentaire de 3,5 M€, engendrant, in fine, une hausse du niveau de trésorerie de l’opérateur.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2022 Impulsion et coordination de la politique d'aménagement du territoire Opérateurs Programme n° 112 211 -->
 
 <!-- tableau id=p211-t161 pages=211 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7180,7 +6988,6 @@ Le plafond d’emplois de l’ANCT a été relevé à 345 ETPT en 2022 avec un 
 # PROGRAMME 147 : Politique de la ville
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Politique de la ville Programme n° 147 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7205,7 +7012,6 @@ La démarche locale d’évaluation finale de chacun des contrats de ville a ét
 Depuis 2018, le plan de mobilisation nationale en faveur des habitants des quartiers, puis les décisions prises lors du comité interministériel des villes (CIV) du 29 janvier 2021 se déclinent dans tous les champs de l’action publique. Des comités de suivi ont été organisés toute l’année 2021 et au début 2022 pour encourager la mobilisation interministérielle autour de ces mesures. Au titre du programme 147, on peut citer l’amplification du nouveau programme national de rénovation urbaine (NPNRU), dont l’enveloppe est portée de 10 à 12 milliards d’euros, la création de 208 cités éducatives, la reconduction, depuis 2020, de l’opération Quartiers d’été ou le doublement des formations aux valeurs de la République et à la laïcité. Ces mesures ont permis, en s’appuyant sur les acteurs et en mobilisant des dispositifs réactifs et innovants, de répondre aux enjeux éducatifs, de santé, d’emploi et de lien social dans les quartiers.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Politique de la ville Programme n° 147 215 -->
 
 La mobilisation de l’ensemble des acteurs, y compris des entreprises, a été renforcée par l’installation de la grande équipe de la réussite républicaine dans tous les territoires et par le déploiement du Pacte avec les quartiers pour toutes les entreprises (Paqte) avec des entreprises volontaires pour prendre des engagements en faveur des habitants des quartiers.
 
@@ -7238,7 +7044,6 @@ Au 31 décembre 2022, les chantiers ont commencé dans 416 des 453 quartiers du 
 L’Union européenne constitue un partenaire financier de la politique de la ville par ses interventions au titre des fonds structurels en faveur des QPV et de leurs habitants. Pour la programmation 2014-2020, la France s’est engagée à flécher 10 % des fonds européens FEDER et FSE en faveur des QPV et de leurs habitants, soit plus d’un milliard d’euros sur la période. Ces fonds viennent soutenir plus de 200 agglomérations et métropoles dans l’ensemble des régions françaises.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Politique de la ville Programme n° 147 Bilan stratégique PLR 2022 -->
 
 L’état d’avancement des projets des 27 programmes opérationnels régionaux (POR) au 31 décembre 2021 fait état d’une programmation relativement dynamique sur l’urbain : 1 917 projets ont été soutenus pour un montant total d’aide européenne de 779 millions d’euros avec un taux moyen de cofinancement de 30 %.
 
@@ -7267,7 +7072,6 @@ Pour la période de programmation 2021-2027 qui démarre, près de 12 % des cr�
 ##### INDICATEUR 4.2 : Suivi de l’amélioration de la qualité des logements locatifs sociaux dans le cadre du NPNRU
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Politique de la ville Programme n° 147 217 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7307,7 +7111,6 @@ Cet indicateur consiste à mesurer l’écart entre la densité d’établisseme
 L’année 2022 présente une légère augmentation de l’écart toutes catégories confondues entre territoires entrepreneurs et unités urbaines correspondantes (évolution de -39 à -40,1) et une stabilité de l’écart spécifique aux commerces (-3,4). Cet écart est la résultante des effets durables de la crise sanitaire et de son impact sur certains secteurs, notamment l’hébergement-restauration, les services aux ménages et la construction. Toutefois, ce constat en termes d’écart ne doit pas masquer une augmentation sous-jacente des densités d’établissements, que ce soit dans les territoires entrepreneurs ou dans les unités urbaines avoisinantes, traduisant une dynamique positive.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Politique de la ville Programme n° 147 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
 
@@ -7350,7 +7153,6 @@ Les collèges publics hors QPV sont définis comme étant les collèges situés 
 La mesure des évolutions du taux de réussite dans les collèges relevant de la politique de la ville est très délicate. Les adresses des établissements sont géolocalisées à partir d’un référentiel d’adresses qui est en évolution constante, des améliorations étant apportées régulièrement sur la localisation des adresses. Une évolution entre deux millésimes ne reflète donc pas uniquement l’évolution réelle du taux de réussite mais aussi l’évolution du référentiel. Ainsi, entre les années scolaires 2017-2018 et 2018-2019, pour près de 2 % des collèges publics la proximité ou non d’un quartier prioritaire a été requalifiée.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Politique de la ville Programme n° 147 219 -->
 
 Cependant, l’écart de réussite entre les établissements REP+ et l’ensemble des collèges publics à plus de 300  m d’un quartier prioritaire reste, en 2021, comme en 2020 et 2019, supérieur à 10 points.
 
@@ -7390,7 +7192,6 @@ Sources des données taux de chômage des QPV et celui de leurs agglomérations 
 L’indicateur 3.1 a vocation à mesurer l’évolution de la situation sociale des quartiers de la politique de la ville. Les quartiers prioritaires de la politique de la ville ont été définis par la loi de programmation pour la ville et la cohésion urbaine du 21 février 2014, à partir de la concentration de population à bas revenus. Cet indicateur correspond au rapport entre le revenu moyen des résidents des quartiers et celui des unités urbaines environnantes (indicateur de ségrégation socio-spatiale). En dehors de toute ségrégation, le revenu fiscal moyen des quartiers serait voisin de celui des agglomérations qui les abritent, et le rapport proche de 100 %. En cas de forte ségrégation, le rapport s’éloigne de 100 % et se rapproche de 0.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Politique de la ville Programme n° 147 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations, de 45,9 % en réalisation 2022 (calculé par l’INSEE à partir de données fiscales 2020), est stable par rapport au millésime 2021.
 
@@ -7426,7 +7227,6 @@ Mode de calcul : jusqu’à la livraison d’un nombre suffisant d’opérations
 Lecture : Un taux de reconstitution hors QPV des logements sociaux démolis dans le cadre du NPNRU de 83 % signifie que parmi les logements sociaux créés en compensation de logements démolis, 83 % sont situés en dehors des QPV. De même, un taux de reconstitution de l’offre de logements en prêt locatif aidé d’intégration (PLAI) dans le cadre du NPNRU à 58 % signifie que parmi les logements sociaux créés dans le cadre du NPNRU, 58 % ont été financés en PLAI.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Politique de la ville Programme n° 147 221 -->
 
 #### INDICATEUR
 
@@ -7463,7 +7263,6 @@ Le règlement général de l’agence pour le NPNRU indique que « la requalifi
 En 2022, 33 000 des 44 800 requalifications de logements financées par l’ANRU et engagées comptablement visent le label « BBC rénovation 2009 ». L’augmentation de l’engagement des projets par les maîtres d’ouvrages en 2023 va impacter cet indicateur puisqu’au total, autour de 150 000 logements sociaux devraient être requalifiés dans le cadre du NPNRU. En raison d’une erreur matérielle, la cible de l’indicateur 4.2 telle que reportée dans le tableau ci-dessus apparaît à 40 % en lieu et place de 60 %, valeur de référence pour l’année 2023.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Politique de la ville Programme n° 147 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7510,7 +7309,6 @@ En 2022, 33 000 des 44 800 requalifications de logements financées par l’AN
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Politique de la ville Programme n° 147 223 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7549,7 +7347,6 @@ En 2022, 33 000 des 44 800 requalifications de logements financées par l’AN
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Politique de la ville Programme n° 147 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p224-t222 pages=224 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7587,7 +7384,6 @@ En 2022, 33 000 des 44 800 requalifications de logements financées par l’AN
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Politique de la ville Programme n° 147 225 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7628,7 +7424,6 @@ En 2022, 33 000 des 44 800 requalifications de logements financées par l’AN
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Politique de la ville Programme n° 147 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p226-t136 pages=226 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -7658,7 +7453,6 @@ En 2022, 33 000 des 44 800 requalifications de logements financées par l’AN
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Politique de la ville Programme n° 147 227 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7687,7 +7481,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Politique de la ville Programme n° 147 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p228-t177 pages=228-229 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -7708,7 +7501,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Politique de la ville Programme n° 147 229 -->
 
 <!-- tableau id=p229-t311 pages=229-230 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -7729,10 +7521,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Politique de la ville Programme n° 147 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Politique de la ville Programme n° 147 231 -->
 
 ## Justification au premier euro
 
@@ -7779,7 +7569,6 @@ Une ouverture en LFR1 de 18,9 M€ a permis de financer la reconduction du disp
 Les reports ont permis de financer les engagements pris en 2021 (ex : cités éducatives, etc.) qui n’ont pu être réalisé du fait de soucis techniques notamment liés aux outils Dauphin et Gispro. Par ailleurs, les reports ont également permis de financer les restes à payer du programme afin de ne pas déséquilibrer la budgétisation en AE=CP (ex  : marché de professionnalisation des adultes-relais).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Politique de la ville Programme n° 147 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p232-t161 pages=232 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -7827,7 +7616,6 @@ Les délégués du préfet étant systématiquement mis à disposition par d’a
 - par un mouvement de fongibilité asymétrique technique afin de rembourser 17 structures publiques (13,67 ETPT en 2022).
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Politique de la ville Programme n° 147 233 -->
 
 La compensation des programmes budgétaires est forfaitaire (60 000 € pour un agent de catégorie A, 45 000 € pour un agent de catégorie B, CAS inclus). Cependant, la circulaire interministérielle N° CGET/DVCU/2017/114 du 21 avril 2017 relative aux missions, aux conditions d’exercice, aux modalités d’accompagnement et à la gestion administrative des délégués du préfet dispose que les structures publiques distinctes de l’État (collectivités locales, la Poste, etc.) mettant à disposition des délégués du préfet sont remboursées au coût réel.
 
@@ -7867,7 +7655,6 @@ La consommation totale du plafond d’autorisation d’emplois, après retraitem
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Politique de la ville Programme n° 147 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p234-t136 pages=234 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -7920,12 +7707,10 @@ L’exécution réalisée sur les crédits du titre 2 du programme 147 concerne 
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Politique de la ville Programme n° 147 235 -->
 
 L’écart entre l’exécution 2021 et l’exécution 2022 s’explique par un report du paiement de primes spécifiques des délégués du préfet de 2021 en 2022 et par une hausse du taux de modulation moyen des primes.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Politique de la ville Programme n° 147 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p236-t164 pages=236 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7959,7 +7744,6 @@ L’écart entre l’exécution 2021 et l’exécution 2022 s’explique par un 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Politique de la ville Programme n° 147 237 -->
 
 ### Justification par action
 
@@ -7999,7 +7783,6 @@ En conséquence, la consommation réellement imputable à l’action 01 s’él�
 Les consommations affichées s’élèvent à 417 640 € en AE et 344 373 € en CP. Ces montants intègrent des opérations réalisées dans Chorus sur des engagements d’années antérieures. Ainsi, il convient de retirer 80 597 € en AE.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Politique de la ville Programme n° 147 Justification au premier euro PLR 2022 -->
 
 Enfin, il est nécessaire de corriger les différentes erreurs d’imputation réalisées sur le programme. Par conséquence, il convient de rajouter 337 998 € d’AE et 791 737 € de CP.
 
@@ -8036,7 +7819,6 @@ Ces crédits versés principalement sous forme de subventions permettent ainsi d
 Instauré par la loi de programmation du 18 janvier 2005 pour la cohésion sociale, le programme de réussite éducative (PRE) repose sur l’approche globale des difficultés rencontrées par les enfants repérés dans le cadre scolaire par une équipe pluridisciplinaire de soutien. La construction de parcours individualisés d’accompagnement social et éducatif pour les enfants (âgés de 2 à 16 ans), avec leur famille, vise à surmonter ou atténuer les obstacles sociaux, familiaux, psychologiques ou sanitaires qui s’opposent à la réussite scolaire et éducative des jeunes concernés.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Politique de la ville Programme n° 147 239 -->
 
 Ce programme favorise un partenariat étroit entre les acteurs locaux (collectivités territoriales, association, centres de santé, centres médico-psychologiques, etc.) et le ministère de l’Éducation nationale, dans le cadre d’une approche plus territorialisée. Là où il existe, il constitue un axe fort des nouveaux contrats de ville.
 
@@ -8071,7 +7853,6 @@ La dépense principale du dispositif « parentalité et droits sociaux » est 
 D’autre part, ce dispositif finance des actions d’information auprès des habitants des QPV au sujet de leurs droits sociaux (1,3 M€). Ils sont ainsi informés grâce aux permanences juridiques de proximité installés dans les QPV et aussi par l’animation des réseaux d’acteurs de médiation.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Politique de la ville Programme n° 147 Justification au premier euro PLR 2022 -->
 
 ##### 1.4 - Culture et expression artistique (22,9 M€)
 
@@ -8108,7 +7889,6 @@ La prévention et la lutte contre les discriminations recouvre le financement d�
 Ce dispositif est un axe prioritaire au sein des contrats de ville. Le premier objectif porte sur les résidents des QPV, notamment les jeunes, afin qu’ils puissent bénéficier de mesures d’accompagnement. Le deuxième objectif concerne l’accompagnement des communes ou associations dont l’objectif est de contribuer à la réduction de l’écart des taux de chômage observés dans les QPV.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Politique de la ville Programme n° 147 241 -->
 
 Ainsi en 2022, les dépenses du volet « emploi » a atteint 48,9 M€. Les consommations s’imputent principalement pour permettre un accompagnement de premier niveau des jeunes, l’accueil, l’information et l’accompagnement du 1 er niveau (8,2 M€). On retrouve parmi ces mesures le financement des cités de l’emploi, qui se déploient dans les QPV pour apporter des solutions et faciliter l’accès de tous les habitants des quartiers aux mesures d’accès à l’emploi (7,5 M€). Le volet emploi recouvre également l’accompagnement à l’insertion professionnelle (23  M€), la mise en relation de demandeurs et employeurs (4 M€), les écoles de la deuxième chance (2,7 M€), la prévention et la lutte contre l’illettrisme (3,5 M€) ainsi que les actions d’animation territoriale et d’ingénierie spécifique (7,5 M€).
 
@@ -8135,7 +7915,6 @@ Les crédits relatifs aux adultes relais permettent le financement des postes d�
 Le déploiement des postes d’adultes-relais, passés de 4 000 postes en 2018 à 5 000 postes lors du lancement de la mobilisation nationale pour les quartiers en 2019, puis à 6 514 à l’été 2020 avec la création d’un poste d’adulte-relais par QPV, dans le cadre de l’opération « Quartiers d’été », s’est poursuivi. Depuis de l’été 2021, 300 d’entre eux ont été affectés aux bataillons de la prévention, au titre des postes de médiateurs.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Politique de la ville Programme n° 147 Justification au premier euro PLR 2022 -->
 
 Le coût d’un adulte-relais s’est élevé à 20 071,82 € au premier semestre 2021 puis à 21 246,52 € au second semestre 2022, conformément à l’indexation du coût du poste sur les évolutions du SMIC.
 
@@ -8171,7 +7950,6 @@ En cohérence avec le plan #1jeune 1solution et la mise en place du contrat d’
 Par ailleurs, l’année 2022 a été marquée par l’ouverture d’un 20e centre EPIDE, à Alès-La Grand’Combe.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Politique de la ville Programme n° 147 243 -->
 
 En 2022, l’EPIDE a admis 4 291 jeunes, soit une hausse de 51 % par rapport à 2021. La part de jeunes accueillis provenant des quartiers de la politique de la ville atteint 29 % après redressement des données pour les jeunes d’origine ultramarine. Pour atteindre la cible fixée dans le contrat d’objectifs et de performance de l’établissement en matière de part des volontaires issus des quartiers politique de la ville (34 % de QPV en 2022, 38 % en 2023 et 40 % en 2024), une meilleure association avec les acteurs de la politique de la ville est recherchée, notamment aux travers d’actions telles qu’une participation aux opérations « Quartiers d’été », l’organisation de séjours de remobilisation, des actions d’information auprès des associations locales, etc. De plus, le siège de l’EPIDE a été réorganisé afin d’accueillir une direction de projet chargée de la stratégie nationale de recrutement des femmes et des jeunes issus des QPV. La part de femmes a augmenté en 2022 pour atteindre 28 %. D’après les résultats provisoires, à l’issue de leur passage à l’EPIDE 45 % des volontaires accueillis en 2022 ont été insérés durablement (avec une formation ou un contrat de travail).
 
@@ -8199,7 +7977,6 @@ L’action 03 regroupe certains crédits de fonctionnement spécifiques à la po
 Afin de retracer la consommation réelle de l’action 03, il convient de préciser que les consommations en AE hors titre 2 indiquées dans le tableau doivent faire l’objet de plusieurs retraitements. En effet, il est nécessaire de corriger les différentes erreurs d’imputation. Ainsi, 3 331 135 € en AE et 3 709 737 € en CP ont été imputés à tort sur l’action 03 et doivent donc être soustraits à la consommation affichée afin d’obtenir la consommation de l’année. Ces montants intègrent en outre des opérations réalisées dans Chorus générant des montants négatifs, liés aux opérations de retraits d’engagements sur années antérieures et n’ayant pas fait l’objet d’un recyclage. Ainsi, il convient de rajouter 84 349 € en AE.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Politique de la ville Programme n° 147 Justification au premier euro PLR 2022 -->
 
 En conséquence des ajustements précisés ci-dessous, la consommation réellement imputable à l’action 03 hors titre 2 s’élève à 945 965 € en AE et à 974 540 € en CP, auxquels s’ajoutent 1 361 388 € de dépenses de titre 2.
 
@@ -8241,7 +8018,6 @@ Aucune consommation n’est donc réalisée concernant les crédits d’interven
 Aucune dépense d’intervention n’est réalisée sur l’action 03.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Politique de la ville Programme n° 147 245 -->
 
 <!-- tableau id=p245-t161 pages=245 -->
 - **Titre** : ACTION 04 – Rénovation urbaine et amélioration du cadre de vie
@@ -8282,7 +8058,6 @@ Elle apporte son soutien aux collectivités locales, aux établissements publics
 Pour assurer l’ensemble de ses missions, l’agence s’appuie sur un effectif de 144,2 ETPT au 31 décembre 2022.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Politique de la ville Programme n° 147 Justification au premier euro PLR 2022 -->
 
 ##### L’exécution annuelle des recettes
 
@@ -8347,7 +8122,6 @@ Le programme national de rénovation urbaine porte sur 399 projets concernant 54
 L’ensemble des opérations sont désormais clôturées, à l’exception de six opérations (projets de Revin et de Matoury) qui font l’objet de protocoles transactionnels. Les paiements 2022 sur ce programme se sont établis à 126,74 millions d’euros (net des récupérations d’avances). La prise en compte à la fois des restes à payer sur les 6 protocoles transactionnels encore actifs et des restes à recouvrer sur ce programme portent le bilan du PNRU à 11,522 milliards d’euros (incluant les frais de fonctionnement de l’ANRU).
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Politique de la ville Programme n° 147 247 -->
 
 Le taux moyen de subventions ANRU pour les 29 493 opérations ayant bénéficié de ces financements s’établit à 23,2 %, allant de 12,2 % en moyenne pour la reconstitution de logements locatifs sociaux à 73,7 % en moyenne pour les opérations de démolition.
 
@@ -8396,7 +8170,6 @@ Concernant l’exécution financière du NPNRU en 2022, le montant des engagemen
 En cumulé depuis le début du programme, les engagements contractualisés sur le NPNRU sont de 3,77 Md€ de concours financiers, dont 2,8 Md€ de subventions ANRU, et les paiements de 1,027 Md€.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Politique de la ville Programme n° 147 Justification au premier euro PLR 2022 -->
 
 ##### Le programme national de requalification des quartiers anciens dégradés (PNRQAD)
 
@@ -8425,7 +8198,6 @@ Ce programme, pour lequel les 25 projets ont été conventionnés entre 2010 et 
 - les paiements s’élèvent à 88,72 M€, soit 63 % des subventions engagées.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Politique de la ville Programme n° 147 249 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8542,7 +8314,6 @@ Ce programme, pour lequel les 25 projets ont été conventionnés entre 2010 et 
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Politique de la ville Programme n° 147 251 -->
 
 Le programme 147 subventionne les opérateurs listés ci-dessus pour des prestations données, par le biais de transferts budgétaires permettant le financement d’actions précises et définies. A ce titre, aucune prévision ne peut être ainsi réalisée en loi de finances puisque ces transferts sont dépendants des programmations réalisées en cours d’année. En 2022, cela a notamment été le cas du financement de l’ANCT afin de prendre en compte les frais liés à la formation des acteurs politique de la ville. Ces dépenses ont pour caractéristique d’être ponctuelles. Elles s’inscrivent principalement (hors versements à l’ANCT, l’EPIDE et l’ASP notamment) dans la cadre des contrats de ville et du partenariat national. A l’inverse, parmi les crédits mentionnés ci-dessus, seule la dotation versée à l’EPIDE correspond à une subvention pour charges de service public dont le programme assure un suivi spécifique des crédits.
 
@@ -8553,7 +8324,6 @@ Le programme 147 subventionne les opérateurs listés ci-dessus pour des prestat
 # PROGRAMME 162 : Interventions territoriales de l'État
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Interventions territoriales de l'État Programme n° 162 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -8584,7 +8354,6 @@ L’action 09 – plan littoral 21, traduit la mobilisation de l’État en fave
 L’action 10 – fonds interministériel pour la transformation de la Guyane porte, depuis 2020, la majorité des mesures inscrites, au titre de la participation de l’État, dans le contrat de convergence et de transformation (CCT) de la Guyane pour la période 2019-2022, signé, le 8 juillet 2019 avec le président de la collectivité, en vue de réduire les écarts de développement avec l’Hexagone. Elle met en œuvre les opérations prévues pour les cinq volets du contrat  : cohésion des territoires, mobilité multimodale, territoires résilients, territoires d’innovation et de rayonnement et cohésion sociale et employabilité.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2022 Interventions territoriales de l'État Bilan stratégique Programme n° 162 255 -->
 
 L’action 11 – reconquête de la qualité des cours d’eau en Pays de la Loire, inscrite au contrat d’avenir des Pays de la Loire signé le 8 février 2019 par le Premier ministre et la présidente du conseil régional, permet à l’État de poursuivre et intensifier son action, depuis 2020, pour répondre aux enjeux écologiques, économiques, d’aménagement du territoire et de santé publique liés à la qualité des eaux ligériennes très dégradées.
 
@@ -8609,7 +8378,6 @@ L’action 12 – service d’incendie et de secours de Wallis-et-Futuna porte, 
 ##### INDICATEUR 4.1 : Nombre de personnes bénéficiant de l'amélioration du niveau d'équipement
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Interventions territoriales de l'État Programme n° 162 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8650,7 +8418,6 @@ Les seules données disponibles à ce jour pour l’année 2022 sont très parti
 La valeur 2022, estimée sur la base des données déjà traitées, devra être consolidée lorsque l’ensemble des données des mesures de qualité de l’eau seront disponibles.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Interventions territoriales de l'État Programme n° 162 257 -->
 
 #### OBJECTIF 2 – Assurer une remise à niveau des équipements structurants de la Corse
 
@@ -8679,7 +8446,6 @@ La délégation de service public relative au réseau d’initiative publique co
 La remise à niveau des équipements structurants est dorénavant appréciée au regard du nombre de prises raccordées à la fibre optique dans le cadre du volet FttH « fiber to the Home » de la délégation de service public relative à l’établissement et l’exploitation d’un réseau de communication électroniques à très haut débit signée avec SFR collectivités Altice le 8 novembre 2019. Les travaux ont été ralentis par la crise sanitaire entraînant l’arrêt des chantiers pendant plusieurs semaines en 2020. Les différentes opérations sur les chantiers étant calées dans le temps et suivant un ordre précis, le moindre retard ou décalage a impacté l’ensemble de l’opération. Le déploiement de la fibre optique jusqu’à l’abonné devrait être finalisé en 2024.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Interventions territoriales de l'État Programme n° 162 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Réduire l'exposition des populations de Martinique et de Guadeloupe à la chlordécone
 
@@ -8720,7 +8486,6 @@ L’objectif principal de cette action consiste à réduire l’exposition des p
 D’une manière générale, les valeurs de l’indicateur 3.1 sont caractérisées par une forte variabilité interannuelle, liée à un échantillon relativement restreint et à l’impact important que peuvent avoir certaines non-conformités identifiées ponctuellement. Aussi, cet indicateur doit-il être analysé en termes de tendance, sur plusieurs années, ce qui permet de faire ressortir une amélioration des résultats globaux avec l’apparition vraisemblable d’un plancher autour de 2  % de non-conformités toutes matrices confondues. Les données présentées concernent l’ensemble des résultats cumulés des plans de surveillance de Guadeloupe et de Martinique. 2 967 analyses de denrées ont été réalisées en 2022 au travers de plans de surveillance mis en œuvre en Guadeloupe et Martinique. Les données présentées infra ne sont pas définitives, 7 % des résultats étant toujours en attente de retour d’analyses, mais paraissent suffisamment représentatives pour établir des constats.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Interventions territoriales de l'État Programme n° 162 259 -->
 
 ##### Indicateur 3.1
 
@@ -8735,7 +8500,6 @@ Le taux de non-conformité moyen observé sur les denrées animales terrestres (
 Le taux de non-conformité moyen observé sur les denrées halieutiques en Guadeloupe et en Martinique est de 1,71  % en 2022, soit une baisse d’environ 1 point par rapport à 2021. Ce résultat doit être apprécié avec prudence, 103 prélèvements étant toujours en attente de résultats. Au total, 920 prélèvements ont été réalisés et 23 non conformités constatées. D’un point de vue méthodologique, le plan de surveillance mis en œuvre en Guadeloupe cible principalement les produits issus de la pêche côtière et les produits importés. En Martinique, le plan d’échantillonnage appliqué depuis 2016 cible également les crustacés, plus sujets à une contamination par la chlordécone de même que les produits de l’aquaculture. Depuis 2019, le niveau des contrôles a été renforcé de 30 %. 649 prélèvements ont été réalisés en Martinique et 271 en Guadeloupe avec des taux de non-conformités respectivement de 2,31 % et 0,37 %. Cette répartition des résultats est tendancielle, les non-conformités étant principalement issues de produits prélevés sur les étals martiniquais compte tenu d’une pollution du littoral côtier plus diffuse. On notera toutefois le faible taux de non-conformité observé depuis deux ans sur ce territoire, qui restera à confirmer lorsque tous les résultats auront été consolidés
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Interventions territoriales de l'État Programme n° 162 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 4 – Améliorer les conditions de vie de la population guyanaise
 
@@ -8759,7 +8523,6 @@ Commentaire sur le premier indicateur : En 2022, la cible de 2865 élèves insc
 Commentaire sur le deuxième indicateur : La Guyane compte 4 micro-folies dont celle de Saint-Laurent du Maroni qui présentent une forte fréquentation. Les trois micro-folies ont présenté des difficultés qui sont soit liées à la faible capacité d’accueil de publics groupés, soit à l’insuffisance de médiateurs culturels dédiés ou à un changement de direction pour la Canopée des Sciences. Une augmentation de la fréquentation est envisagée pour les années à venir.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Interventions territoriales de l'État Programme n° 162 261 -->
 
 ## Présentation des crédits
 
@@ -8818,7 +8581,6 @@ Commentaire sur le deuxième indicateur : La Guyane compte 4 micro-folies dont 
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Interventions territoriales de l'État Programme n° 162 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8869,7 +8631,6 @@ Commentaire sur le deuxième indicateur : La Guyane compte 4 micro-folies dont 
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Interventions territoriales de l'État Programme n° 162 263 -->
 
 <!-- tableau id=p263-t354 pages=263 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8903,7 +8664,6 @@ Commentaire sur le deuxième indicateur : La Guyane compte 4 micro-folies dont 
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Interventions territoriales de l'État Programme n° 162 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8949,7 +8709,6 @@ Commentaire sur le deuxième indicateur : La Guyane compte 4 micro-folies dont 
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Interventions territoriales de l'État Programme n° 162 265 -->
 
 <!-- tableau id=p265-t136 pages=265 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -8998,7 +8757,6 @@ Commentaire sur le deuxième indicateur : La Guyane compte 4 micro-folies dont 
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -9049,7 +8807,6 @@ L’action 04 a bénéficié, en loi de finances initiale, de l’ouverture de 7
 Cette dotation a fait l’objet de reports à hauteur de 33 799 355 € en AE (31 330 979 € en reports AFITF PEI sur l’année antérieure, 2 093 245 € en reports noyau PEI sur année antérieure et 375 121 € en report PTIC sur l’année antérieure)
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Interventions territoriales de l'État Programme n° 162 267 -->
 
 et 4 588 593 € en CP (2 527 297 € en reports AFTIF PEI sur l’année antérieure et 2 061 296 € en reports PTIC sur l’année antérieure).
 
@@ -9090,7 +8847,6 @@ L’action 12 a bénéficié, en loi de finances initiale, de l’ouverture de 1
 Les dépenses de l’action 12 s’élèvent à 1 659 161 € en AE et 1 659 224 € en CP, soit l’intégralité de sa ressource.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p268-t136 pages=268 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -9141,7 +8897,6 @@ Les crédits ouverts en LFI sur le programme 162 – interventions territoriales
 - 49 600 000 € en AE et 29 400 000 € en CP pour la mise en œuvre des mesures du contrat de convergence et de transformation dans le cadre de l’action 10 – fonds interministériel pour la transformation de la Guyane,
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Interventions territoriales de l'État Programme n° 162 269 -->
 
 - d’un rattachement de fonds de concours en provenance de l’office français de la biodiversité (OFB) à hauteur de 2 800 000 € en AE et 1 600 000 € en CP pour la mise en œuvre des mesures du contrat de convergence et de transformation dans le cadre de l’action 10 – fonds interministériel pour la transformation de la Guyane.
 
@@ -9176,7 +8931,6 @@ La consommation des crédits de ce fonds de concours s’élève à 160 619 37
 La réserve de précaution a été intégralement annulée en fin de gestion, en AE comme en CP après un surgel de 550 000 € en CP.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -9197,7 +8951,6 @@ Le montant contractualisé au titre du P162 – interventions territoriales de l
 La sous-exécution constatée en 2021 a pu être résorbée en 2022 avec l’engagement de l’opération du doublement du pont du Larivot (150 M€). Le taux d’exécution des crédits est de 92 %.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Interventions territoriales de l'État Programme n° 162 271 -->
 
 <!-- tableau id=p271-t164 pages=271 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -9231,7 +8984,6 @@ La sous-exécution constatée en 2021 a pu être résorbée en 2022 avec l’eng
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -9278,7 +9030,6 @@ Les dépenses concernent notamment :
 - le perfectionnement de l’outil de modélisation TNT2 de l’INRAE, permettant de déterminer les flux d’azote en sortie de bassin versant en fonction des pratiques agricoles.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Interventions territoriales de l'État Programme n° 162 273 -->
 
 Des crédits ont également permis l’animation de l’observatoire de l’eau en Bretagne, le soutien au fonctionnement de réseaux et d’associations, et le paiement d’engagements antérieurs pour des mesures agro-environnementales et climatiques en dehors des baies algues vertes.
 
@@ -9323,7 +9074,6 @@ Les crédits sont par ailleurs consacrés au projet de modélisation du dévelop
 L’aide financière apportée aux collectivités locales pour le ramassage des algues vertes est supérieure à la moyenne pluriannuelle (1,65 M€ en 2022 pour une programmation de 1,3 M€). De plus, une expérimentation de ramassage en mer par un navire spécialement conçu à ce titre a débuté en fin d’année et sera renforcée à partir de 2023.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p274-t161 pages=274 -->
 - **Titre** : ACTION 04 – Plans d'investissement pour la Corse
@@ -9371,7 +9121,6 @@ Les mandatements de l’année pour cet axe se sont élevés à 4 437 123 €
 - Nouvelles technologies de l’information et de la communication : 511 076 €
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Interventions territoriales de l'État Programme n° 162 275 -->
 
 ##### Axe 2 : Renforcer les infrastructures de mise en valeur du territoire insulaire : 40 469 943 € en AE et 27 958 022 € en CP
 
@@ -9438,7 +9187,6 @@ Les engagements pour cet axe se sont élevés à 15 670 839 € dont :
 - 1 182 310 € pour le patrimoine urbain (Réhabilitation des remparts de Bonifacio) ;
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLR 2022 -->
 
 - 3 917 078 € pour les équipements culturels et sportifs (Aménagement de la citadelle de Calvi, équipements du stade de Furiani, modernisation des équipements sportifs de l’Arinella, valorisation du site Montlaur sur la citadelle de Bonifacio).
 
@@ -9478,7 +9226,6 @@ Les engagements pour cet axe se sont élevés à 10 955 000 € pour la gesti
 Observation : le montant des autorisations d’engagement consommées en 2022 s’élève à 3 948 899 € sur l’action 08, avant déduction des 31 638 € de retraits d’engagements juridiques bruts (REJB).
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Interventions territoriales de l'État Programme n° 162 277 -->
 
 <!-- tableau id=p277-t152 pages=277 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9522,7 +9269,6 @@ Le plan chlordécone IV (2021-2027) est structuré en 6 stratégies dont 5 compo
 L’objectif de cette stratégie est d’informer la population et les acteurs socio-économiques, de manière transparente, en diffusant une information claire et spécifique afin de mieux protéger l’ensemble des publics des risques liés à la chlordécone. Les crédits ont été essentiellement consacrés à la réalisation d’un bilan de la première année de mise en œuvre du plan chlordécone IV ainsi qu’au déploiement de plans de communication dans le cadre du colloque scientifique « Connaître pour agir » qui s’est tenu du 12 au 14 décembre en Guadeloupe et des « Rencontres chlordécone » qui ont suivi en Guadeloupe et en Martinique les 15 et 16 décembre 2022. Les CP ont permis de payer une prestation d’appui au pilotage du plan chlordécone IV, initiée en fin 2021, visant notamment à mettre en place les moyens d’assurer la restitution de ses avancées à la population.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLR 2022 -->
 
 - Stratégie « recherche » (704 366 € en AE et 379 673 € en CP) :
 
@@ -9557,7 +9303,6 @@ Pour l’élevage, cet accompagnement va être amélioré grâce aux résultats 
 Une démarche de conseil est également proposée pour les producteurs de fruits et légumes par l’intermédiaire des organismes professionnels ou consulaires. Enfin, un soutien a été apporté au comité régional des pêches et des élevages marins pour promouvoir la démarche de labellisation des marins-pêcheurs engagés dans une démarche de traçabilité de leur production.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Interventions territoriales de l'État Programme n° 162 279 -->
 
 <!-- tableau id=p279-t180 pages=279 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 09 – Plan littoral 21
@@ -9597,7 +9342,6 @@ L’appel à projets « Avenir Littoral » a été lancé pour la troisième a
 Au titre du tourisme, le PITE a permis de financer l’appel à projets Tourisme Relance, ainsi que divers investissements dans les stations littorales (La Grande-Motte, Argelès-sur-Mer, Cerbère, Leucate). On peut souligner l’opération de l’ascenseur panoramique de Port-Vendres dans les Pyrénées-Orientales.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLR 2022 -->
 
 ##### Axe 3 - Pour un littoral symbole d’attractivité, d’accueil et de cohésion républicaine : 2 774 484 € en AE et 2 794 992 en CP
 
@@ -9645,7 +9389,6 @@ Observation : le montant des autorisations d’engagement consommées en 2022 s
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Interventions territoriales de l'État Programme n° 162 281 -->
 
 ##### AXE 1 : cohésion des territoires : 8 091 898 € en AE et 908 561 € en CP
 
@@ -9666,7 +9409,6 @@ Les crédits sont destinés à des projets liés aux actions de connaissance, de
 Le retard en matière d’engagement des crédits a été rattrapé en 2022 avec notamment 2,5 M€ engagés sur la gestion des déchets (Extension des capacités de stockage de l’ISNdnD de Saint-Laurent du Maroni), 4,8  M€ en matière d’assainissement d’eau potable et eaux usées. Seules 2 à 3 opérations n’ont pu être engagés en 2022 et le seront dès 2023.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLR 2022 -->
 
 ##### AXE 4 : territoires d’innovation et de rayonnement : 2 081 143 € en AE et 398 393 € en CP
 
@@ -9706,7 +9448,6 @@ D’autre part, ils permettent le soutien aux organismes de formation et d’emp
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Interventions territoriales de l'État Programme n° 162 283 -->
 
 ##### Axe 2 – Accompagner la transition agro-écologique des exploitations agricoles
 
@@ -9736,7 +9477,6 @@ En 2022, les engagements supplémentaires dans les territoires à enjeu eau, fin
 Les crédits sont intégralement versés à l’établissement public en charge du service d’incendie et de secours de Wallis-et-Futuna pour couvrir le paiement des 30 agents ainsi que les frais de fonctionnement des deux centres de secours (formations, équipements opérationnels, etc ...).
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

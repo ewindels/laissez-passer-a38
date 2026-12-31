@@ -1515,7 +1515,6 @@ Pour plus de détails sur les données, se reporter au Système National Inter R
 Une limite de l’indicateur provient du fait que le maillage territorial par bassin de vie ne permet pas d’obtenir une très bonne visibilité sur les phénomènes de faible densité médicale au sein d’une même agglomération. A côté des 1745 zones constituées de bourgs et petites villes qui forment le référentiel rural, on compte 171 bassins de vie des grandes agglomérations, c’est-à-dire des unités urbaines de plus de 30 000 habitants. Or, le bassin de vie de Paris correspond aux départements parisiens et de la petite couronne et ne peut être fractionné. Cependant, ce maillage territorial a l’avantage d’être homogène et cohérent selon les régions et d’une année à l’autre, ce qui permet d’apprécier l’impact des mesures de redressement de manière stable dans le temps.
 
 <!-- p. 50 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : assurer un égal accès aux soins
 
@@ -1554,7 +1553,6 @@ Précisions méthodologiques : calculs DREES. Les résultats sont obtenus à par
 Le champ des médecins libéraux est constitué de tous ceux ayant une activité libérale, qu’il s’agisse de leur activité principale ou non, qu’ils soient remplaçants ou non. Les médecins ayant une activité mixte, libérale et salariée, sont donc classés parmi les libéraux.
 
 <!-- p. 52 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : assurer un égal accès aux soins
 
@@ -1593,7 +1591,6 @@ Précisions méthodologiques : champ France entière. Le nombre et la répartiti
 À terme, l’indicateur pourrait être amélioré par des données cartographiques et par la prise en compte des courbes isochrones ainsi que par des données relatives à la densité de population (éléments obtenus auprès de l’IGN et de l’INSEE). L’analyse pourrait intégrer des paramètres tels que les distances, l’offre libérale, les besoins de la population.
 
 <!-- p. 54 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : assurer un égal accès aux soins
 
@@ -1704,7 +1701,6 @@ Pour plus de détails sur les données, se reporter au Système National Inter R
 Les seuils de 20% et 50% sont arbitraires et purement conventionnels. Si on ne peut en tirer de conclusions directes, ils paraissent néanmoins adaptés à l’examen de la proportion relative d’omnipraticiens et de spécialistes en secteur 2. L’intérêt de l’indicateur réside surtout dans son évolution dans le temps.
 
 <!-- p. 58 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : assurer un égal accès aux soins
 
@@ -1853,7 +1849,6 @@ L’indicateur de consommation d’alcool est produit par le groupe IDA et l’O
 Pour plus de détails, se reporter aux fiches de définition des indicateurs correspondant aux objectifs du rapport annexé à la LPSP (Rapport DGS/DREES, Août 2005 : Objectif n° 1, 2 et  3).
 
 <!-- p. 64 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Développer la prévention
 
@@ -1980,7 +1975,6 @@ Précisions méthodologiques : la mesure principale du taux de couverture vaccin
 D’autres types d’indicateurs pourraient être envisagés (taux de couverture vaccinale des enfants âgés de 6 ans, taux de couverture vaccinale des adolescents en classe de troisième, taux de couverture vaccinale des adultes), mais aucune donnée récente n’est disponible.
 
 <!-- p. 70 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Développer la prévention
 
@@ -2080,7 +2074,6 @@ Construction de l’indicateur : l’indicateur est présenté pour la valeur ob
 Précisions méthodologiques : données régime général. Ces pourcentages sont calculés par rapport au nombre de consultations entrant dans le dispositif (donc hors urgences et moins de 16 ans).
 
 <!-- p. 74 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : améliorer la qualité de la prise en charge des patients par le système de soins
 
@@ -2124,7 +2117,6 @@ La croissance de l’indice est le signe d’un développement des structures d�
 Précisions méthodologiques : dans le cadre des procédures de délivrance ou de renouvellement d’autorisation pour activité de soins sous forme d’HAD par les agences régionales de l’hospitalisation, des bases de données régionales avec consolidation nationale seront mises en œuvre d’ici trois ans (délai d’ouverture de la prochaine campagne d’autorisation et d’instruction des dossiers). Cela permettra de mieux analyser l’absence de recours à l’HAD dans un territoire.
 
 <!-- p. 76 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : améliorer la qualité de la prise en charge des patients par le système de soins
 
@@ -2168,7 +2160,6 @@ Un secteur est considéré comme couvert par un médecin libéral quand la perma
 Précisions méthodologiques : le calcul de l’indicateur est effectué depuis 2005, à partir des enquêtes ad hoc réalisées par la DHOS auprès des Préfets de départements et des conseils départementaux de l’ordre des médecins qui transmettent ces éléments aux DDASS. La périodicité des enquêtes a été fonction de l’actualité des réunions des CODAMUPS et des évolutions réglementaires du dispositif de permanence des soins. A partir de 2007 l’enquête est annuelle et les questions ont été précisées notamment en vue de la construction du présent indicateur. La précision et la qualité des données relatives au nombre de secteurs couverts dépendent du taux de réponse des préfets de département et des conseils départementaux de l’ordre des médecins. Il s’agit de données purement déclaratives. Seules les données pour les départements ayant répondu cumulativement à la question du nombre de secteurs arrêtés et du nombre de secteurs couverts par un médecin libéral (ou une association de permanence des soins) sont comptabilisées. En 2005, 85 DDASS ont répondu cumulativement aux deux questions et 93 DDASS en 2006. Les données recueillies ne permettent pas de différencier les secteurs couverts par des médecins libéraux présents sur le tableau départemental de permanence de façon volontaire, des secteurs couverts par des médecins réquisitionnés par le Préfet. Par ailleurs, les services ne sont pas toujours tenus informés des situations dans lesquelles des secteurs en théorie couverts ne le seraient pas dans les faits.
 
 <!-- p. 78 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : améliorer la qualité de la prise en charge des patients par le système de soins
 
@@ -2249,7 +2240,6 @@ Sont ensuite définies ainsi les 5 classes d’établissements. Soit ICALIN le s
 -E si son score ICALIN est inférieur à 44,5 ; - D si son score ICALIN  est supérieur ou égal à 44,5 et inférieur à 62,5 ; - C si son score ICALIN  est supérieur ou égal à 62,5 et inférieur à 79,5 ; - B si son score ICALIN  est supérieur ou égal à 79,5 et inférieur à 88,5 ; - A si son score ICALIN est supérieur ou égal  88,5.
 
 <!-- p. 82 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : améliorer la qualité de la prise en charge des patients par le système de soins
 
@@ -2298,7 +2288,6 @@ Construction de l’indicateur : au cours de l’année 2006, un certain nombre 
 Précisions méthodologiques : l’EPP concerne l’ensemble des 207 000 médecins
 
 <!-- p. 84 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : améliorer la qualité de la prise en charge des patients par le système de soins
 
@@ -2496,7 +2485,6 @@ Pour plus de détails sur les données, se reporter à l’enquête « Etude Per
 La méthode de constitution des données consiste à recueillir les ordonnances pendant une semaine par trimestre (en jours ouvrables) avec une durée de participation à l’enquête limitée à 3 ans. Les consultations sont les consultations au cabinet ou au domicile du patient. Elles ne donnent pas systématiquement lieu à prescription et peuvent éventuellement ne donner lieu qu’à un renouvellement de prescription.
 
 <!-- p. 92 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°4 : renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses
 
@@ -2575,7 +2563,6 @@ Le réseau ESAC (European Surveillance of Antimicrobial Consumption) a été mis
 - ATC Index with DDDs (OMS), 2006.
 
 <!-- p. 96 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°4 : renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses
 
@@ -2665,7 +2652,6 @@ Les chiffres présentés distinguent les IJ maladie de courte durée de moins de
 Précisions méthodologiques : pour plus de détails sur les chiffres utilisés pour l’élaboration de l’indicateur se reporter à la CNAMTS. Il s’agit de données statistiques en date de soins. Sur cette base, la DSS effectue une prévision pour l’année suivante après avoir corrigé les données des variations saisonnières et des jours ouvrables à l’aide du logiciel Demetra élaboré par Eurostat.
 
 <!-- p. 100 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°4 : renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses
 
@@ -2717,7 +2703,6 @@ Précisions méthodologiques : pour plus de détails sur les chiffres, se report
 En 2005, un  changement de périmètre intervient sur les soins de ville, auparavant les médicaments et dispositifs médicaux prescrits dans le cadre d’une hospitalisation privée étaient rattachées aux dépenses de soins de ville. Depuis 2005, ils sont intégrés dans le suivi des dépenses des établissements privés. L’écart de ratio mesuré en 2005 est donc à champ comparable de 2004. Celui mesuré en 2006 est calculé à partir des données de 2005 sur un périmètre  comparable à celui de 2006.
 
 <!-- p. 102 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°4 : renforcer l'efficience du système de soins et développer la maîtrise médicalisée des dépenses
 
@@ -2757,7 +2742,6 @@ La proportion d’établissements signataires est calculée par rapport aux éta
 Précisions méthodologiques : champ de l'indicateur : France entière. Les données 2007 sont relatives au premier trimestre. L’accord cadre national relatif aux antibiotiques prévoit un comité de suivi des accords d’amélioration des pratiques hospitalières qui permettra notamment de s’assurer de la pertinence des données transmises et de mieux comprendre les écarts observés entre les différentes régions. Ce comité devrait être mis en place courant 2007.
 
 <!-- p. 104 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°4 : renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses
 
@@ -2827,7 +2811,6 @@ Construction de l’indicateur : l’indicateur présenté mesure l’écart ent
 Précisions méthodologiques : source : CNAMTS. L’évaluation des économies est réalisée à partir des données de remboursement du régime général, extrapolées tous régimes. L’extrapolation est réalisée en appliquant le poids du régime général dans les dépenses tous régimes par grand poste (pharmacie, IJ, transport) ; on applique aux montants de dépenses tous régimes les taux de croissance observés sur les données du Régime général moins 0,1 point. Pour les ALD et les génériques, on applique la variation de poids de l’indicateur observée pour le Régime Général au montant de l’économie globale tous régimes attendu.
 
 <!-- p. 106 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°4 : renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses
 
@@ -2909,7 +2892,6 @@ L’analyse de ces deux sous-indicateurs doit être réalisée de manière conjo
 Précisions méthodologiques : champ France entière ; établissements antérieurement sous dotation globale.
 
 <!-- p. 110 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°4 : renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses.
 
@@ -2981,7 +2963,6 @@ Précisions méthodologiques : champ France entière, hors Guyane.
 Le programme de médicalisation des systèmes d'information, ou PMSI, fournit des informations quantifiées et standardisées sur l’activité des établissements de santé. Il permet d’identifier la production des établissements de soins. Seules les informations produites pour l’activité MCO sont actuellement utilisées dans le modèle de financement TAA.
 
 <!-- p. 112 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°4 : renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses
 
@@ -3104,7 +3085,6 @@ Précisions méthodologiques : ONDAM tous régimes, données 2006 et 2007 provis
 Il est à noter que les montants successifs de l’ONDAM année après année sont impactés par des changements de périmètre qui tendent à en élargir le champ. Les principaux changements de périmètre se sont produits en 2006 avec l’intégration dans le champ de l’ONDAM de la prise en charge des cotisations sociales des médecins, du ticket modérateur au titre des ALD 31 et 32, etc… ce qui a accru le périmètre de l’ONDAM de 2,5 Md€. D’autres mesures d’élargissement se sont également produites sur la période récente : d’une part en 2002 pour financer majoritairement le financement des 35 heures dans les établissements sanitaires et médico-sociaux pour un montant de 700 M€ ; d’autre part, en 2003 pour couvrir un transfert de prise en charge entre l’Etat et l’Assurance maladie, pour un montant total de 544 M€. Il s’agit là d’une des explications de son évolution à la hausse sur la fin de la période. Les changements de périmètre sont désormais décrits chaque année dans l’annexe 7 du PLFSS.
 
 <!-- p. 118 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°5 : Garantir la viabilité financière de la branche maladie.
 
@@ -3139,7 +3119,6 @@ Précisions méthodologiques  : champ CNAMTS maladie, millions d’euros courant
 L’objectif pertinent en matière de recours contre tiers consisterait à viser une hausse du taux de récupération. Les données actuellement disponibles ne permettent pas de mesurer ce taux, faute d’une vision globale des créances. La faisabilité d’un tel indicateur est à expertiser.
 
 <!-- p. 120 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif 5 : Garantir la viabilité financière de la branche maladie
 
@@ -3206,7 +3185,6 @@ Rappel des définitions des concepts sous-jacents à l’indicateur : Fraude : a
 Indus notifiés : montants réclamés par un organisme dans des dossiers mettant en évidence des fraudes, fautes ou abus ouvrant des voies de recours adaptés aux cas d’espèces et hors transactions. Pénalités financières : l'article 23 de la loi du 13 août 2004 relative à l'assurance maladie donne compétence au directeur d'un organisme local d'assurance maladie pour notifier, après avis d'une commission ad hoc, une pénalité financière à un assuré, un employeur, un professionnel de santé ou un établissement de santé en cas d'inobservation de règles du code de la Sécurité sociale (CSS) exhaustivement listées par décret. Préjudice subi : montant des prestations versées à tort tel que l’évalue la caisse après investigations et décision d’entreprendre une ou plusieurs actions. Préjudice évité : dans le cas où la fraude a été découverte avant paiement et où le préjudice subi est donc nul, le préjudice évité est égal au montant des prestations que la caisse aurait versé à tort si la fraude n’avait pas été détectée. Dans le cas où la fraude a été découverte après paiement, un préjudice a été subi et le préjudice évité est égal au montant des prestations que l’assurance maladie aurait continué à régler si la fraude n’avait pas été découverte et le paiement arrêté.
 
 <!-- p. 123 -->
-<!-- entete-page: Programme « maladie » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif 5 : Garantir la viabilité financière de la branche maladie
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -122,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -169,7 +167,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -206,7 +203,6 @@ C’est ainsi qu’à l’issue de la loi n° 2020-473 du 25 avril 2020 de finan
 Sous l'effet conjugué de ces deux évènements, le CAS PFE a disposé en 2020 d’un montant de crédits total de 28 436 M€ (dont 25 200 M€ au titre des crédits votés en LFI et LFR successives et 3 237 M€ de solde reporté de 2019 sur 2020) contre 15 417 M€ tels que prévus au démarrage de la gestion 2020 (dont 12 180 M€ votés en LFI 2020).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 Parallèlement, le programme 358 « Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire » a été créé par la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020. Doté de 20 Mds€, il est destiné à abonder en recettes le programme 731 « Opérations en capital intéressant les participations financières de l’État » préalablement à toute opération en fonds propres, quasi-fonds propres et titre de créances visant à renforcer les ressources des entreprises présentant un caractère stratégique et jugées vulnérables en raison de la crise sanitaire liée au Covid-19.
 
@@ -235,7 +231,6 @@ b) 3 150 M€ ont été versés en prévision des appels de fonds à verser au 
 c) 1 104 M€ en prévision de la souscription le 8 septembre 2020 à l’émission d’obligations à option de conversion et/ou d’échanges en actions nouvelles ou existantes (OCEANE) d’EDF dont le règlement est intervenu le 14  septembre 2020 pour un montant de 1 027 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 11 -->
 
 ### II) Au titre des recettes liées à la constitution d’un grand pôle financier : 1 362 M€ (exactement 1 362 000 009 € )
 
@@ -272,7 +267,6 @@ B] L’État, la CDC et La Banque Postale ont signé le 31 juillet 2019 un accor
 Conformément à l’arrêté du 29 septembre 2020 autorisant l’État à céder une participation au capital de la société SFIL, l’État a cédé à la CDC, le 30 septembre 2020, 6 964 292 actions qu’il détenait dans la société SFIL. L’État a perçu la somme de 300 M€ au titre du prix de cession de ces 6 964 292 actions.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ### III) Au titre d’autres opérations diverses en recettes : 71 M€ (exactement 71 000 6801 €)
 
@@ -315,14 +309,12 @@ Au titre des Programmes d’Investissement d’avenir (dont PIA 2), le CAS PFE a
 Tout au long de l’année 2020, différents retours de fonds d’investissements (FNA-Fonds national d’amorçage, FFT3 - Fonds de fonds technologique 3) sont intervenus pour 30,86 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 13 -->
 
 ### IV) Ajustement de la contribution de la France au capital du Mécanisme Européen de Stabilité (MES) : 2,88 M€
 
 La clé de contribution au capital du MES est soumise à une correction temporaire pour les quatre États membres fondateurs du MES (Slovénie, Malte, Slovaquie et Estonie). A l’issue de la période de correction temporaire (soit le 1er  janvier 2021 concernant Malte), les apports en capital du MES sont ajustés et les clés de répartition revues pour l’ensemble des pays membres du MES. Ainsi, la période de correction temporaire se traduisant pour Malte par la souscription à une augmentation de capital du MES et à l’acquisition d’un nombre supplémentaire d’actions, un rééquilibrage à la baisse du nombre d’actions détenues est intervenu corrélativement pour certains pays avec une redistribution de la valeur des parts correspondantes, soit 2 880 002 € pour ce qui concerne la France, qui détient dès lors 1 426 131 parts, soit 252 de moins.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -371,7 +363,6 @@ Le reversement de dotations en capital et de produits de réduction de capital o
 Le calendrier et le montant de cette opération n’étaient pas connus lors de l’élaboration du PLF 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 15 -->
 
 Ligne 04 : 0 €
 
@@ -406,7 +397,6 @@ Les versements du Budget général sur le CAS PFE ont été effectués pour un m
 Seules les opérations concernant les PIA 3 et « Definvest » étaient connues de l’APE au moment de l’élaboration du PLF 2020. Le contexte particulier de la crise sanitaire liée à la Covid-19 survenue au printemps 2020 ayant justifié les abondements du CAS Participations Financières de l’État via le Programme 358 n’a pu, par nature, être anticipé.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -440,7 +430,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Participations financières de l'État Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -464,7 +453,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -498,7 +486,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -531,7 +518,6 @@ b) d’autre part le rapprochement de la SFIL avec la Caisse des Dépôts et Con
 Au printemps 2020, la crise de la Covid-19 a entraîné un arrêt de l'activité économique avec des conséquences considérables et durables sur le bilan des entreprises du portefeuille. Cette situation a amené l'APE à infléchir significativement la politique actionnariale de l’État et à réviser le pilotage des entreprises de son portefeuille.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État BILAN STRATÉGIQUE Programme n° 731 21 -->
 
 Dans ce contexte, l’accompagnement des entreprises en grande difficulté s’est organisé autour notamment de trois approches dont certaines ont très rapidement impacté la gestion budgétaire du CAS PFE :
 
@@ -568,7 +554,6 @@ A ce titre les opérations les plus significatives intervenues en 2020 sont les 
 - Le 8 septembre 2020, l’État a souscrit à 87 831 655 obligations à option de conversion et/ou d’échange en actions nouvelles ou existantes (« OCEANE ») d’EDF à échéance 2024, pour un montant de 1 027,63 M€, dans le cadre de l’émission d’OCEANE par la société EDF et procédé au versement de ladite somme le 14 septembre 2020 ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 BILAN STRATÉGIQUE PLR 2020 -->
 
 - Le 30 juillet 2020, la société Bpifrance Investissement a signé au nom et pour le compte de l’État, un bulletin de souscription (i) à 67 500 parts S1 du Compartiment Support du Fonds Ace Aéro Partenaires (ii) à 82 500 parts S2 du Compartiment Plateforme du Fonds Ace Aéro Partenaires pour un montant total de 150 M€. Les 2 octobre et 30 novembre 2020, il a été procédé à hauteur d’un montant global de 6,53 M€ aux versements au titre (i) des tranches initiales des compartiments Support et Plateforme du Fonds (ii) de la première tranche différée du compartiment Support du Fonds.
 
@@ -589,7 +574,6 @@ A ce titre les opérations les plus significatives intervenues en 2020 sont les 
 ### INDICATEUR 2.2 Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -634,7 +618,6 @@ Source des données  : comptes combinés (article 142-II de la loi n°2001-420 
 Mode de calcul  : les données contribuant à la formation de l’endettement net, de l’EBITDA et des capitaux propres sont issues des entités qui entrent dans le périmètre des comptes combinés de l’APE.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.3 – Taux de rendement de l'actionnaire
 
@@ -677,7 +660,6 @@ En 2020, la valeur du portefeuille coté de l’État (70,6 Mds€ au 31 décem
 - Les secteurs du transport aérien et des infrastructures aéroportuaires, qui pèsent pour 8,0 % du portefeuille coté de l’État, ont également chuté avec l’arrêt des vols de passagers au mois de mars. Air France-KLM a perdu 48,4 % de sa valeur boursière, en ligne avec les performances des principales compagnies aériennes européennes (-61,4 % pour IAG, -41,7 % pour Easyjet et -34,1 % pour Lufthansa). Aéroport de Paris a cédé 39,8 %, sous-performant les principales sociétés aéroportuaires européennes (-34,9 % pour Fraport, -16,6 % pour AENA et -11,7 % pour Flughafen Zurich).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 25 -->
 
 - Le secteur du transport automobile a été pénalisé par la quasi-interruption de la production et des ventes de véhicules en France. Le titre Renault a perdu 15,2 %, tandis que l’indice sectoriel européen a progressé de 3,7 %.
 
@@ -707,7 +689,6 @@ Dans ce contexte exceptionnel, les reports et les annulations de dividendes ont 
 (*) Y compris acomptes sur dividendes
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -765,7 +746,6 @@ En 2020, deux opérations de cessions d’actions sont intervenues au titre de l
 De par leur nature (titres non cotés), ces opérations de cessions ne sont pas prises en compte dans le calcul de l’indicateur 2.1.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 27 -->
 
 ### INDICATEUR 2.2 – Taux des commissions versées par l'État à ses conseils
 
@@ -820,7 +800,6 @@ Les cessions prises en compte sont les suivantes :
 Au titre de 2020, aucune opération de cession n’est retenue dans le calcul de l’indicateur.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -871,7 +850,6 @@ Au titre de 2020, aucune opération de cession n’est retenue dans le calcul de
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 29 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -906,7 +884,6 @@ Au titre de 2020, aucune opération de cession n’est retenue dans le calcul de
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p030-t226 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -927,7 +904,6 @@ Au titre de 2020, aucune opération de cession n’est retenue dans le calcul de
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 31 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -959,7 +935,6 @@ Au titre de 2020, aucune opération de cession n’est retenue dans le calcul de
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1000,7 +975,6 @@ Au titre de 2020, aucune opération de cession n’est retenue dans le calcul de
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1037,7 +1011,6 @@ Au titre de 2020, aucune opération de cession n’est retenue dans le calcul de
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1079,7 +1052,6 @@ L’État peut également procéder à des opérations en capital dans deux autr
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 35 -->
 
 #### Les opérations retracées à l’action 1 au titre de l’année 2020 intéressent les entités suivantes :
 
@@ -1112,7 +1084,6 @@ Afin de poursuivre l’accompagnement du LFB dans sa stratégie de développemen
 Par décision du ministre de l’économie et des finances en date du 8 juin 2020, une avance en compte courant d’actionnaire d’un montant de 76,73 M€ a été octroyée à la société Naval Group par convention en date du 16 juin 2020 et versée le 18 juin 2020.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### - Imprimerie Nationale (IN) : 64,99 M€ (exactement 64 995 000 €)
 
@@ -1147,7 +1118,6 @@ La France a pris l’engagement de contribuer aux recapitalisations des banques 
 Outre sa contribution aux recapitalisations décidées en 2010 au profit de la Banque Ouest Africaine de Développement, en 2015 au profit de la Société Interaméricaine d’investissement, la France s’est également engagée en application des résolutions n° 663 et n° 664 adoptées le 1er octobre 2018 par le Conseil des Gouverneurs de la Banque internationale pour la reconstruction et le développement (BIRD), à participer à l’augmentation générale de capital 2018 et à l’augmentation sélective de capital 2018 de la BIRD. A cet effet, la France a signé, le 29 août 2019, un instrument de souscription par lequel cette dernière a souscrit dans le cadre de l’augmentation générale de capital 2018 à 9 022 parts supplémentaires de 120 635 USD chacune, dont 20 % appelées et 80 % sujettes à appel et dans le cadre de l’augmentation sélective de capital 2018 à 9 185 parts supplémentaires de 120 635 USD chacune, dont 6  % appelées et 94 % sujettes à appel.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 37 -->
 
 Les parts appelées d’un montant total de 284 155 742,50 USD sont libérées sur cinq ans à compter de 2019. Le montant de chaque versement annuel s’élève à 56 831 148,50 USD, soit 51 436 023,95 €.
 
@@ -1186,7 +1156,6 @@ a) En application de l’arrêté du Ministre de l’économie et des finances d
 b) En application de l’arrêté du Ministre de l’économie, des finances et de la relance du 30 octobre 2020, l’État a été autorisé à souscrire à une nouvelle augmentation de capital réalisée par la société par actions simplifiée INSTEX en date du 6 novembre 2020 à hauteur de 1,278 M€, correspondant à 1 278 000 actions ordinaires nouvelles de 1 € de valeur nominale chacune.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1226,7 +1195,6 @@ a) Le 12 mai 2020, l’État a souscrit à 830 083 obligations à option de conv
 b) Le 6 octobre 2020, l’État a souscrit à 207 541 obligations à option de conversion et/ou d’échange en actions nouvelles ou existantes (« OCEANE») SAFRAN à échéance 2027, pour un montant de 24,48 M€ (plus précisément 24 489  838 €) dans le cadre de l’émission d’OCEANE en date du 6 octobre 2020 par la société SAFRAN.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 39 -->
 
 ### ACTION
 
@@ -1263,7 +1231,6 @@ C’est ainsi qu’en application (i) de l’arrêté en date du 27 juillet 2020
 Cette opération relève du périmètre APE.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### B] Concernant les opérations qui n'ont pas été financées à partir des crédits supplémentaires de 20 Mds€ dont a été doté le Programme 731 :
 
@@ -1301,7 +1268,6 @@ Ces opérations ne relèvent pas du périmètre APE.
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 41 -->
 
 <!-- tableau id=p041-t145 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1329,7 +1295,6 @@ Ces opérations ne relèvent pas du périmètre APE.
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1353,7 +1318,6 @@ Ces opérations ne relèvent pas du périmètre APE.
 ## DÉSENDETTEMENT DE L'ÉTAT ET D'ÉTABLISSEMENTS PUBLICS DE L'ÉTAT
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1380,7 +1344,6 @@ En 2020, compte tenu du contexte économique lié à la crise sanitaire ayant fo
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 Désendettement de l'État et d'établissements publics de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 45 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1427,7 +1390,6 @@ Mode de calcul : l’indicateur mesure la part des recettes du compte affectée
 Aucune opération de désendettement n'est intervenue en 2020, les crédits initialement ouverts en loi de finances initiale pour 2020 au titre du Programme 732 ayant été annulés en LFR I (loi n° 2020-289 du 23 mars 2020 de finances rectificative pour 2020).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1462,7 +1424,6 @@ Aucune opération de désendettement n'est intervenue en 2020, les crédits init
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 47 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1503,7 +1464,6 @@ Aucune opération de désendettement n'est intervenue en 2020, les crédits init
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1525,7 +1485,6 @@ Aucune opération de désendettement n'est intervenue en 2020, les crédits init
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 49 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1558,7 +1517,6 @@ Aucune opération de désendettement n'est intervenue en 2020, les crédits init
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1595,7 +1553,6 @@ Aucune opération de désendettement n'est intervenue en 2020, les crédits init
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 51 -->
 
 ### JUSTIFICATION PAR ACTION
 

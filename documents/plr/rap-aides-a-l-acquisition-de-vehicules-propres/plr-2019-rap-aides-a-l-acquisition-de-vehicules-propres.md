@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -98,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aides à l'acquisition de véhicules propres
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aides à l'acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -125,7 +122,6 @@ Le compte retrace :
 - En dépenses : des contributions au financement de l’attribution d’aides à l’acquisition de véhicules propres.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Aides à l'acquisition de véhicules propres Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -148,7 +144,6 @@ L’octroi du bonus écologique est étendu, dans la limite de 4000 €, aux ca
 Le bonus destiné aux acquéreurs de vélos à assistance électrique n’est pas modifié : l’aide est réservée aux ménages non imposables et doit venir en complément d’une aide d’une collectivité locale, sans être supérieure au montant versé par la collectivité et ne peut avoir pour effet de porter le cumul des deux aides au-delà de 200 € ou de 20 % du coût d’acquisition.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aides à l'acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -173,7 +168,6 @@ Le bonus destiné aux acquéreurs de vélos à assistance électrique n’est pa
 Au cours de l’année 2019, le nombre de bonus écologiques versés a été supérieur aux prévisions. Les dépenses liées au bonus écologique dépendent fortement de la prévision et de la réalisation du volume de ventes de véhicules électriques. Plus de 50 000 voitures et camionnettes électriques ont été immatriculées en 2019, contre près de 40  000 en 2018. Plus de 12 000 véhicules à deux ou trois roues ont également été immatriculés en 2019, contre 6 000 en 2018.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Aides à l'acquisition de véhicules propres Mission 11 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -188,7 +182,6 @@ Au cours de l’année 2019, le nombre de bonus écologiques versés a été sup
 Les recettes du malus automobile, qui sont difficiles à anticiper, se sont révélées nettement inférieures aux prévisions initiales. En 2019, 755 600 véhicules neufs immatriculés ont fait l’objet d’un malus, sur un total de 2 240 302 voitures particulières immatriculées, soit 33,7%.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aides à l'acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -222,7 +215,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Aides à l'acquisition de véhicules propres Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -240,7 +232,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aides à l'acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -267,7 +258,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 797 -->
 
 # Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers
 
@@ -283,7 +273,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers Programme n° 797 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -308,7 +297,6 @@ moyenne, dans le cadre de cette politique, est freinée depuis 2017 avec une lé
 ### INDICATEUR 1.1 Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 Contribution au financement de l'attribution d'aides à l'acquisition de OBJECTIFS ET INDICATEURS DE PERFORMANCE véhicules propres au bénéfice des particuliers Programme n° 797 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -329,7 +317,6 @@ moyenne, dans le cadre de cette politique, est freinée depuis 2017 avec une lé
 Suite à l’amélioration des technologies, le niveau moyen des émissions de CO 2 d’un même type de véhicule a baissé avant 2016. Cette baisse a progressivement diminué le caractère incitatif du malus, qui ne joue donc plus son rôle  : les émissions des véhicules, stabilisées aux alentours de 110 g CO2/km avant 2017, ont augmenté à nouveau ces dernières années pour se stabiliser en 2019 à plus de 111 g CO2/km, du fait en particulier de la hausse des ventes de véhicules de gamme moyenne supérieure et supérieure, dont les véhicules utilitaires de sport (« SUV »). Pour l’année 2020, le dispositif a donc été considérablement durci avec un seuil du malus abaissé à 110  g, un montant maximal porté à 20 000 € et un doublement voire triplement des montants de malus afin de lui rendre son caractère incitatif.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers Programme n° 797 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -364,7 +351,6 @@ Suite à l’amélioration des technologies, le niveau moyen des émissions de C
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 Contribution au financement de l'attribution d'aides à l'acquisition de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES véhicules propres au bénéfice des particuliers Programme n° 797 19 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -407,7 +393,6 @@ Suite à l’amélioration des technologies, le niveau moyen des émissions de C
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers Programme n° 797 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -438,7 +423,6 @@ Suite à l’amélioration des technologies, le niveau moyen des émissions de C
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers JUSTIFICATION AU PREMIER EURO Programme n° 797 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -475,7 +459,6 @@ La politique du Gouvernement en faveur de la transition écologique repose sur u
 La gestion du dispositif de bonus a été confiée à l’Agence de services et de paiement (ASP). Elle a pour mission de verser les bonus.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers Programme n° 797 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p022-t157 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -509,12 +492,10 @@ La gestion du dispositif de bonus a été confiée à l’Agence de services et 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers JUSTIFICATION AU PREMIER EURO Programme n° 797 23 -->
 
 L’exercice 2019 n’a pas été exécuté en autorisations d’engagement et crédits de paiement égaux («  AE = CP »). Au 31 décembre 2019, tous les frais de gestion du dispositif bonus-malus n’avaient pas encore donné lieu à des mises en paiement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers Programme n° 797 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -550,7 +531,6 @@ Concernant les cycles à pédalage assisté, le dispositif a été modifié en 2
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers JUSTIFICATION AU PREMIER EURO Programme n° 797 25 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -568,7 +548,6 @@ Concernant les cycles à pédalage assisté, le dispositif a été modifié en 2
 Les crédits transférés à l’Agence de services et de paiement sont légèrement supérieurs aux crédits d’intervention du bonus aux particuliers, en raison d’un rétablissement de crédits sur le programme.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 798 -->
 
 # Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes morales
 
@@ -583,7 +562,6 @@ Les crédits transférés à l’Agence de services et de paiement sont légère
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes morales Programme n° 798 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -598,7 +576,6 @@ Le mécanisme incitatif du « bonus – malus » consiste à gratifier, par le
 Pour la mise en œuvre du dispositif, a été créé le fonds d’aide à l’acquisition de véhicules propres, dont la gestion est confiée à l’Agence de services et de paiement (ASP). Ce fonds est adossé à un compte d’affection spéciale.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 Contribution au financement de l'attribution d'aides à l'acquisition de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES véhicules propres au bénéfice des personnes morales Programme n° 798 29 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -633,7 +610,6 @@ Pour la mise en œuvre du dispositif, a été créé le fonds d’aide à l’ac
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes morales Programme n° 798 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -675,7 +651,6 @@ Pour la mise en œuvre du dispositif, a été créé le fonds d’aide à l’ac
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 Contribution au financement de l'attribution d'aides à l'acquisition de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES véhicules propres au bénéfice des personnes morales Programme n° 798 31 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -706,7 +681,6 @@ Pour la mise en œuvre du dispositif, a été créé le fonds d’aide à l’ac
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes morales Programme n° 798 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -743,7 +717,6 @@ La politique du Gouvernement en faveur de la transition écologique repose sur u
 La gestion du dispositif de bonus a été confiée à l’Agence de services et de paiement (ASP). Elle a pour mission de verser les bonus.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes morales JUSTIFICATION AU PREMIER EURO Programme n° 798 33 -->
 
 <!-- tableau id=p033-t157 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -777,7 +750,6 @@ La gestion du dispositif de bonus a été confiée à l’Agence de services et 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes morales Programme n° 798 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -810,7 +782,6 @@ L’augmentation des immatriculations de véhicules électriques s’est confirm
 Les crédits d’intervention du bonus aux personnes morales sont imputés par erreur aux transferts aux ménages alors qu’il s’agit d’une dépense à destination des entreprises.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes morales JUSTIFICATION AU PREMIER EURO Programme n° 798 35 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

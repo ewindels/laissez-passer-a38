@@ -34,7 +34,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Régimes sociaux et de retraite
 
@@ -113,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -133,7 +130,6 @@ Les régimes de retraite subventionnés par la mission « Régimes sociaux et de
 (1) La LFI 2014 est présentée au format de la maquette budgétaire retenue pour la programmation 2015-2017 ; elle est par ailleurs retraitée des modifications de périmètre et de transferts impactant la mission en PLF 2015. (2) Conformément au projet de loi de programmation des finances publiques, les plafonds des missions du budget général sont présentés hors contribution directe de l'État au CAS Pensions.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Régimes sociaux et de retraite 9 -->
 
 #### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -156,7 +152,6 @@ Cet indicateur correspond à la moyenne des indicateurs correspondant au coût u
 Les principaux régimes de retraite subventionnés par la mission disposent désormais d’une convention d’objectifs et de gestion (COG) signée avec l’Etat pour les années à venir. Chaque COG encadre notamment, pour les années concernées, les frais de gestion des caisses. Sur la base de ce cadrage budgétaire et des éléments dont il est possible de disposer à ce jour sur le nombre de départs à la retraite jusqu’en 2017, une baisse du coût unitaire moyen d’une primo liquidation est envisagée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -182,7 +177,6 @@ Les principaux régimes de retraite subventionnés par la mission disposent dés
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 RÉCAPITULATION DES CRÉDITS Mission Régimes sociaux et de retraite 11 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -203,7 +197,6 @@ Les principaux régimes de retraite subventionnés par la mission disposent dés
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 198 -->
 
 # Régimes sociaux et de retraite des transports terrestres
 
@@ -221,7 +214,6 @@ Les principaux régimes de retraite subventionnés par la mission disposent dés
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -240,7 +232,6 @@ Le programme « Régimes sociaux et de retraite des transports terrestres » est
 - des conducteurs routiers qui ont créé par voie d’accords de branche le régime du congé de fin d’activité subventionné par l’État. L’État doit s'assurer de l'efficacité des dispositifs de retraite spécifiques et de leur adaptation au contexte actuel. Cette obligation s'est illustrée au travers de la réforme des structures de gestion des régimes particuliers de retraite de la RATP et de la SNCF. Compte tenu de la mise en œuvre des normes comptables internationales (IAS-IFRS) et de la nécessité d'isoler les engagements de ces deux entreprises au titre des retraites de leurs agents, la caisse de retraite des agents RATP et celle des agents SNCF ont été respectivement créées par décrets pris à la fin 2005 et en mai 2007. L’intervention financière de l’État contribue à l’équilibre de ces régimes. L'État doit donc être le garant de la bonne utilisation des deniers publics et veiller à la bonne gestion de ces régimes particuliers par les caisses de retraite et organismes concernés. La direction de la sécurité sociale et la direction du budget ont conclu une convention d'objectifs et de gestion (COG) portant sur une période de quatre ans avec la Caisse de retraites du personnel de la RATP et la Caisse de prévoyance et de retraite du personnel de la SNCF (la COG 2014-2017 est en cours de signature au moment de la préparation du présent document). Le présent projet annuel de performances se fonde notamment sur ces COG au travers des différents indicateurs de performance mis en œuvre sur ce programme. Elle s’illustre également par la réforme des régimes spéciaux de retraite des agents de la RATP et de la SNCF, destinée à rapprocher progressivement les régimes spéciaux de celui de la fonction publique. Ainsi, divers décrets de 2008 ont porté application à ces régimes spéciaux, dont ceux de la SNCF et de la RATP, des principes de la réforme mise en œuvre à compter de 2003 au sein de la fonction publique (augmentation de la durée d’assurance pour le taux plein, décote et surcote, etc.). De même, la réforme des retraites de 2010 a été transposée réglementairement à ces mêmes régimes : ses dispositions prendront effet à partir de 2017 afin de respecter le rythme de montée en charge prévu par la réforme de 2008. La loi n°2010-1330 du 9 novembre 2010 portant réforme des retraites a en revanche un effet immédiat sur les salariés des transports routiers qui relèvent des régimes de retraite de droit commun, en particulier pour ce qui concerne le report progressif de l'âge légal de départ à la retraite de 60 à 62 ans, ce qui a conduit les partenaires sociaux à conclure l'accord du 30 mai 2011 portant adaptation des dispositions relatives aux congés de fin d'activité. La modification du calendrier de relèvement de l'âge légal de départ à la retraite prévue par l'article 88 de la loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité sociale pour 2012 accroît les charges du CFA dès 2012. Les mesures générales de la loi n° 2014-40 du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites s’appliquent aux régimes de la SNCF et de la RATP selon les modalités définies par les décrets n° 2014-668 du 23 juin 2014 relatif au régime spécial de retraite du personnel de la RATP et n° 2014-772 du 27 juin 2014 relatif au régime spécial de retraite du personnel de la SNCF (notamment la hausse des cotisations et l’augmentation progressive de la durée d’assurance). Par ailleurs, la date de revalorisation des pensions est décalée du 1er avril au 1er octobre. Le programme 198 comprend trois actions :
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 Régimes sociaux et de retraite des transports terrestres PROJET ANNUEL DE PERFORMANCES Programme n° 198 15 -->
 
 - régime de retraite du personnel de la SNCF, - régime de retraite du personnel de la RATP, - autres régimes (congé de fin d’activité, complément de retraite des conducteurs routiers, pensions des anciens agents des chemins de fer d’Afrique du nord et d’outre-mer et des anciens agents des chemins de fer secondaires). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -265,7 +256,6 @@ Le programme « Régimes sociaux et de retraite des transports terrestres » est
 #### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -299,7 +289,6 @@ Cet accord renvoie par ailleurs la réforme du congé de fin d'activité à un a
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 17 -->
 
 <!-- tableau id=p017-t113 pages=17 -->
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -333,7 +322,6 @@ Les cibles 2017 restent égales aux cibles de 2015. OBJECTIF n° 2 : Contribuer 
 La caisse de prévoyance et de retraite du personnel de la SNCF (CPRP SNCF) est un organisme de sécurité sociale doté de la personnalité morale et placé sous la tutelle de l’État. La caisse est chargée d'une mission de service public au profit des agents et anciens agents de la SNCF ainsi que de leurs ayants droit. Le décret constitutif de la Caisse prévoit l'élaboration et la signature avec l’État d’une « convention d'objectifs et de gestion » (COG). La première COG a été signée le 28 juillet 2010 et couvre la période 2010-2013. La COG 2014-2017 est en cours de signature au moment de la préparation du présent document. Cette seconde convention d’objectifs et de gestion vise à renforcer l’action de la caisse en tant qu’organisme de sécurité sociale via l’amélioration de la qualité de service et de sa performance. La trajectoire financière sous-jacente se caractérise par des efforts significatifs sur les principaux postes budgétaires, et notamment un budget de fonctionnement maîtrisé (-15% sur quatre ans) et un schéma d’emplois respectant la cible fixée transversalement aux organismes de sécurité sociale de réduction des effectifs (-2% par an sur les ETPT). Par ailleurs, dans un souci de cohérence, les indicateurs du programme destinés à suivre la qualité de la gestion de la Caisse sont harmonisés avec ceux des autres organismes de sécurité sociale financés par la mission.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 #### INDICATEUR 2.1 : Dépenses de gestion pour 1 € de prestations servies
 
@@ -380,7 +368,6 @@ Sources des données : caisse de prévoyance et de retraite du personnel de la S
 Mode de calcul : cet indicateur rapporte les seuls frais de personnels (coûts directs) liés au processus de liquidation au nombre de liquidations effectuées sur l’année.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 19 -->
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -410,7 +397,6 @@ Une action portant sur les créances courantes a été initiée en 2011 (accél�
 La Caisse de retraite du personnel de la RATP est un organisme de sécurité sociale de droit privé, doté de la personnalité morale et placé sous la tutelle de l’État. Elle est chargée d'une mission de service public au profit des agents et anciens agents du cadre permanent de la RATP ainsi que leurs ayants droit. Comme pour la caisse de retraite de la SNCF, le décret constitutif de la caisse de retraite de la RATP prévoit l'élaboration et la signature avec l’État d’une « convention d'objectifs et de gestion » (COG). La première COG couvrait la période 2009-2012, une seconde, signée le 25 février 2013, couvre la période 2013-2016. Dans un souci de cohérence, les indicateurs du programme destinés à suivre la qualité de la gestion de la caisse reprennent dorénavant les indicateurs définis par le catalogue des indicateurs cibles communs des organismes de sécurité sociale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 #### INDICATEUR 3.1 : Dépenses de gestion pour 1 € de prestations servies
 
@@ -466,7 +452,6 @@ La fin des mesures d’accompagnement de la réforme de 2008 devrait s’accompa
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 21 -->
 
 Précisions méthodologiques
 
@@ -483,7 +468,6 @@ Certains « indus » récupérés des années précédentes sont parfois compté
 - la caisse est parfois dans l’impossibilité de recouvrer la créance (insolvabilité, décès…) et doit donc l’abandonner. La cible 2017 est une projection technique de la prévision 2016 fournie dans la COG, qui reste égale à l’objectif 2015. Il n’y a pas de prévision sur la volumétrie, à savoir le montant des indus récupérés.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -512,7 +496,6 @@ Certains « indus » récupérés des années précédentes sont parfois compté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 198 Régimes sociaux et de retraite des transports terrestres 23 -->
 
 #### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -539,7 +522,6 @@ Certains « indus » récupérés des années précédentes sont parfois compté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -553,7 +535,6 @@ Certains « indus » récupérés des années précédentes sont parfois compté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -582,7 +563,6 @@ Certains « indus » récupérés des années précédentes sont parfois compté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p026-t170 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -615,7 +595,6 @@ Certains « indus » récupérés des années précédentes sont parfois compté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -651,7 +630,6 @@ Le rapport entre les années validées et les années cotisées s’établit en 
 Années validées (*) 35,5
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p028-t117 pages=28 -->
 |  |  |
@@ -698,7 +676,6 @@ La justification au premier euro d’une subvention à un régime de retraite d�
 Le régime contribue au mécanisme de compensation démographique généralisée à hauteur de 3,7 M€ en 2014 et 5,5 M€ en 2015. Les charges de gestion sont encadrées par la convention d’objectifs et de gestion. Les charges de retraite progressent sous l'effet de la revalorisation annuelle indexée sur l’inflation et du glissement de la pension moyenne. Cette hausse est toutefois atténuée de la baisse des effectifs de pensionnés de droit direct et de droit dérivé. Les cotisations à recouvrer augmentent en raison des revalorisations salariales décidées par l’entreprise SNCF, le GVT (glissement vieillissement technicité) et à la hausse des taux de cotisations salariales et patronales due principalement à la réforme des retraites de 2013, ces trois facteurs étant atténués par la baisse de l’effectif moyen cotisant. Au 31 décembre 2013, le régime comptait environ 274 300 pensionnés affiliés (278 800 au 31 décembre 2012 et 283 600 au 31 décembre 2011) pour près de 155 500 cotisants (156 800 cotisants au 31 décembre 2012 et 158 300 cotisants au 31 décembre 2011). ACTION n° 04 Régime de retraite du personnel de la RATP
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
 <!-- tableau id=p029-t255 pages=29 -->
 - **Titre** : 15,9 %
@@ -738,7 +715,6 @@ Les ressources de la caisse se composent des cotisations des salariés et de l�
 (*) dont bonifications propres au régime de retraite RATP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p030-t149 pages=30 -->
 - **Titre** : Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant pour 2013 :
@@ -774,7 +750,6 @@ La justification au premier euro d’une subvention à un régime de retraite d�
 Le régime contribue au financement du mécanisme de compensation démographique inter-régime généralisée. Les charges de gestion sont encadrées par la convention d’objectifs et de gestion. Les charges de retraite progressent sous l'effet de l’augmentation des effectifs d’allocataires et de la revalorisation annuelle des pensions indexée sur l’inflation. Au 31 décembre 2013, le régime comptait environ 47 950 pensionnés affiliés (47 750 au 31 décembre 2012 et 47 800 au 31 décembre 2011) pour près de 42 700 cotisants (42 300 au 31 décembre 2012 et 43 150 au 31 décembre 2011).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 31 -->
 
 #### ACTION n° 05 Autres régimes
 
@@ -819,7 +794,6 @@ L’État contribue au financement du congé de fin d'activité institué en fav
 L’État garantit les pensions des anciens agents des chemins de fer et des transports urbains d’Afrique du Nord et d’outre-mer. Les pensions des agents des chemins de fer d’Afrique du Nord et du Niger-Méditerranée sont gérées par la Caisse de prévoyance et de retraite du personnel de la SNCF. Les pensions des agents des transports urbains tunisiens et marocains sont gérées par la Caisse de retraite du personnel de la RATP. Les pensions des agents du chemin de fer franco-éthiopien sont gérées par la Caisse des Dépôts. La dotation se décompose de la façon suivante (à partir de l’estimation du nombre des bénéficiaires pour 2015) :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p032-t193 pages=32 -->
 | Régime | Nombre prévisionnel de bénéficiaires | Coût prévisionnel (en euros) |
@@ -838,7 +812,6 @@ Les pensions de certains anciens agents des chemins de fer secondaires d’inté
 L’État finance intégralement via la CARCEPT (Caisse Autonome de Retraites Complémentaires et de Prévoyance du Transport) un complément de pension aux salariés partis à la retraite avec un nombre insuffisant de trimestres pour bénéficier d’une pension complète du régime général (titre II du décret n° 55-1297 du 3 octobre 1955 modifié organisant la CARCEPT) ainsi que le remboursement des trimestres manquants aux salariés sortant d’un congé de fin d’activité (titre III). Le complément de pension est égal à la différence entre le montant de la pension d’assurance vieillesse que le bénéficiaire aurait obtenue s’il avait réuni les conditions pour bénéficier d’une pension au taux plein et celui de la pension qui lui est servie par le régime général de la sécurité sociale. Il prend effet à la même date que la pension de vieillesse de la sécurité sociale. Les dépenses relatives au titre II du décret précité sont évaluées à 1 302 000 € pour une population de 375 personnes. Celles qui découlent du titre III du décret précité sont évaluées à 740 000 € pour 340 bénéficiaires. Une décrue du régime est prévue à l’horizon 2017. Pour 2014, la population du Titre II avait été évaluée à 425 personnes et celle du Titre III  à 597 personnes.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 197 -->
 
 # Régimes de retraite et de sécurité sociale des marins
 
@@ -857,7 +830,6 @@ L’État finance intégralement via la CARCEPT (Caisse Autonome de Retraites Co
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -884,7 +856,6 @@ L'activité de ce régime s'exerce dans un cadre très contraint. En effet, sur 
 Dans le cadre de traitements de masse et de coûts obligatoires, l’optimisation du régime reste le principal objectif vis-à-vis des bénéficiaires et cotisants, tout en garantissant la sécurité comptable des opérations et un raccourcissement des délais de paiement et de remboursement. L’adaptation des outils et des procédures suivies, la sensibilisation et la qualification des personnels sont les principaux leviers qu’il est possible d’actionner pour atteindre ces objectifs. C’est dans ce cadre que l’ENIM poursuit la modernisation de ses outils afin d’obtenir de meilleurs ratios entre les coûts de gestion et les prestations. Dans sa mission de recouvrement des cotisations, l’ENIM doit également veiller à optimiser son action.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2015 Régimes de retraite et de sécurité sociale des marins PROJET ANNUEL DE PERFORMANCES Programme n° 197 35 -->
 
 <!-- tableau id=p035-t144 pages=35 -->
 - **Titre** : Indicateurs de contexte (source : ENIM)
@@ -927,7 +898,6 @@ Les prévisions relatives au nombre de pensions ont été établies en tenant co
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 <!-- tableau id=p036-t129 pages=36 -->
 - **Titre** : Caisse de retraites des marins: flux des pensions de droit direct concédées
@@ -977,7 +947,6 @@ Le rapport entre la durée moyenne d’activité et la durée moyenne de service
 En fait, les données relatives à la durée moyenne d’activité résultent de l’addition de deux sous populations très différentes : d’une part les marins qui ont effectué l’essentiel de leur activité à la mer ; d’autre part, ceux pour qui le régime de retraite des marins a été un régime de « passage » dans une carrière professionnelle et dont l’essentiel des droits à retraite relèvent d’autres régimes, notamment le régime général.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2015 Régimes de retraite et de sécurité sociale des marins PROJET ANNUEL DE PERFORMANCES Programme n° 197 37 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -990,7 +959,6 @@ En fait, les données relatives à la durée moyenne d’activité résultent de
 #### INDICATEUR 1.3 Taux de recouvrement « global »
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1027,7 +995,6 @@ Source des données : ENIM
 Mode de calcul : l’indicateur est construit depuis 2003. La méthode est basée sur celle de l’indicateur RE600 du catalogue des indicateurs cibles communs des organismes de sécurité sociale. Il représente les charges directes et indirectes de personnel (y compris du siège) des agents chargés des primo liquidations, rapporté au nombre de primo liquidations (y compris réversions).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 197 Régimes de retraite et de sécurité sociale des marins 39 -->
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1077,7 +1044,6 @@ Mode de calcul : le taux de recouvrement (à 3 mois et à 1 an) est apprécié p
 La prévision 2015 à 3 mois correspond à l’objectif de taux de recouvrement que l’ENIM s’est fixé dans le cadre de la convention d’objectifs et de gestion. Pour 2014, suite aux intempéries qui ont frappé de manière exceptionnelle les côtes françaises, les modalités concernant le report des cotisations sociales ont été modifiées. Les émissions des cotisations sociales du 1er et du 2nd trimestre 2014 sont décalées respectivement de 2 mois pour le 1er trimestre, de 1 mois pour le 2nd trimestre. Ce décalage ne devrait pas avoir d’incidence sur les taux de recouvrement à 3 mois ou à 1 an.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1102,7 +1068,6 @@ La prévision 2015 à 3 mois correspond à l’objectif de taux de recouvrement 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 197 Régimes de retraite et de sécurité sociale des marins 41 -->
 
 #### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1125,7 +1090,6 @@ La prévision 2015 à 3 mois correspond à l’objectif de taux de recouvrement 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p042-t237 pages=42 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1140,7 +1104,6 @@ La prévision 2015 à 3 mois correspond à l’objectif de taux de recouvrement 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2015 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1166,7 +1129,6 @@ La prévision 2015 à 3 mois correspond à l’objectif de taux de recouvrement 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p044-t170 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1201,7 +1163,6 @@ La prévision 2015 à 3 mois correspond à l’objectif de taux de recouvrement 
 Dotation annuelle pour laquelle les AE sont égales aux CP, il n’y a donc pas de restes à payer.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2015 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 45 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1244,7 +1205,6 @@ La décomposition de ces 10,26 M€ est la suivante :
 -7,15 M€ de charges de personnel ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 -0,91 M€ de dépenses informatiques ; - 1,32 M€ de dépenses de logistique ; - 0,87 M€ pour les dotations aux amortissements et provisions. Les dépenses de personnel prennent en compte une diminution en 2015 de 20 ETP sur l’ensemble des effectifs de l’ENIM soit une baisse totale des emplois autorisés entre fin 2011 et fin 2014 de 15,9 %, ceux-ci passant de 440 ETP à 370 ETP. Les dépenses de logistique et d’informatique sont également en diminution du fait des travaux engagés, qui se poursuivent afin de réduire les différents coûts (politique d’affranchissement, renégociation de contrats, nouveaux marchés…).
 
@@ -1278,7 +1238,6 @@ L’écart s’explique par l’augmentation de la valeur de la pension moyenne.
 En ce qui concerne le nombre des pensions autres que spéciales, la tendance est une quasi stabilité. Pour les pensions spéciales, après effet de la réforme des retraites via un report de l’âge de départ, en 2011 et 2012, la tendance est une légère diminution sur la période d’ici fin 2017 (fin de l’effet de la réforme sur le décalage de l’âge d’ouverture des droits à la retraite). Une fois l’effet « réforme des retraites » intégré, une baisse modérée est prise en compte sur la période. Concernant l’estimation de l’évolution de la pension moyenne des nouveaux entrants, toutes natures de pensions confondues, il a été constaté une évolution assez irrégulière sur la période 2002 à 2010, avec néanmoins une tendance à la baisse jusqu’en 2006, suivie d’une augmentation assez constante jusqu’en 2012 et une baisse à nouveau en 2013. Cette évolution résulte de l’évolution de la structure des pensions liquidées avec une forte baisse des pensions spéciales dont la valeur unitaire est faible. L’analyse séparée de la moyenne des pensions nouvelles pour chacune des sous-catégories apparaît beaucoup plus régulière. Chacune de ces séries a fait l’objet d’une projection distincte pour estimer la pension moyenne des spéciales et celle des autres pensions. Par souci de cohérence, la projection est faite à partir de la période 2007-2013. Le résultat de ces projections permet de valoriser les projections des effectifs et donc de déterminer l’évolution des montants globaux liés aux nouveaux pensionnés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2015 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 47 -->
 
 <!-- tableau id=p047-t185 pages=47 -->
 - **Titre** : Projection des effectifs totaux des nouvelles liquidations de pensions et montant moyen annuel (droit direct et droit dérivé) :
@@ -1305,7 +1264,6 @@ Le budget de l’action sanitaire et sociale de l’ENIM est de 8 M€ dont 5,2 
 - 1,6 M€ pour les aides financières individuelles aux marins et à leurs familles du fait des spécificités des métiers de la mer et particulièrement ceux de la pêche, marqués par une fréquence relativement élevée des accidents du travail. l’ENIM sert à leur famille soit directement soit sous forme de crédits délégués aux services des affaires maritimes, des secours ordinaires ou d’urgence, des secours pour frais d’obsèques ou des aides pour fourniture d’appareillage ou assistance ménagère.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2015 -->
 
 ## OPÉRATEURS
 
@@ -1354,7 +1312,6 @@ Le budget de l’action sanitaire et sociale de l’ENIM est de 8 M€ dont 5,2 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2015 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 49 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1371,7 +1328,6 @@ La première convention d’objectifs et de gestion (COG) de l’ENIM avec l’�
 -l’amélioration du service rendu à l’assuré dans un cadre financier sécurisé ; - le développement de partenariats avec les autres organismes de sécurité sociale qu’il s’agisse d’un partenariat fonctionnel ou en matière informatique ; - la mise en œuvre des politiques générales de l’État (réduction des frais de gestion, lutte contre la fraude, amélioration de la performance écologique de l’ENIM).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2015 -->
 
 <!-- tableau id=p050-t238 pages=50 -->
 - **Titre** : PRESENTATION SOMMAIRE DE LA SECTION DE FONCTIONNEMENT DU BUDGET 2014 (PREVISIONS D’EXECUTION AJUSTEES TENANT COMPTE DU BUDGET RECTIFICATIF 2014) ET DU PROJET DE BUDGET 2015 (A TITRE INDICATIF) DE L’ENIM.
@@ -1404,7 +1360,6 @@ La première convention d’objectifs et de gestion (COG) de l’ENIM avec l’�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2015 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 51 -->
 
 <!-- tableau id=p051-t113 pages=51 -->
 | Branche vieillesse › Nature des opérations | prévision d'exécution 2014 ajustée en k€ | projet de budget 2015 en k€ |
@@ -1451,7 +1406,6 @@ La première convention d’objectifs et de gestion (COG) de l’ENIM avec l’�
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2015 -->
 
 <!-- tableau id=p052-t157 pages=52 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1489,7 +1443,6 @@ Les transferts du programme 205 correspondent à la compensation par l’État d
 (1) voté
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2015 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 53 -->
 
 <!-- tableau id=p053-t131 pages=53 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -1533,7 +1486,6 @@ Les transferts du programme 205 correspondent à la compensation par l’État d
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) LFI ou LFR le cas échéant. Les 7 ETPT rémunérés par d’autres organismes sont des mises à disposition remboursées d’employés d’autres caisses de retraite, CPAM et Caisse de retraite de la SNCF notamment.
 
 <!-- p. 55 -->
-<!-- entete-page: PROGRAMME 195 -->
 
 # Régimes de retraite des mines, de la SEITA et divers
 
@@ -1551,7 +1503,6 @@ Les transferts du programme 205 correspondent à la compensation par l’État d
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1576,7 +1527,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 #### INDICATEUR 2.1 Taux de récupération des indus et trop versés
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 57 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1620,7 +1570,6 @@ Les prévisions de cet indicateur sont le reflet des prévisions démographiques
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Précisions méthodologiques
 
@@ -1663,7 +1612,6 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 - à long terme, elles peuvent faire l’objet de remises gracieuses ou d’admissions en non-valeur, inscrites comme charges au budget du régime, ce qui, mécaniquement, accroît également le besoin de subvention. Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés ou ne disposant que de très peu de cotisants actifs, l’optimisation du taux de recouvrement des cotisations ne constitue pas un enjeu aussi fort que pour d’autres régimes. En revanche, dès lors que ces régimes ont pour activité principale de verser des prestations et que cette activité est potentiellement génératrice d’indus et de trop versés aux assurés, il importe de mesurer l’efficience du régime dans la récupération des sommes qui auraient pu, pour diverses raisons, être liquidées et versées à tort.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 59 -->
 
 #### INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
@@ -1691,7 +1639,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2013 s�
 Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs coûts de gestion, une sensibilisation sur le sujet du recouvrement des indus a permis d’améliorer le taux de recouvrement et le suivi des dossiers susceptibles de déboucher sur un recouvrement. Ces éléments permettent aux deux régimes de prévoir une amélioration progressive du taux de recouvrement.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1730,7 +1677,6 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 61 -->
 
 #### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1767,7 +1713,6 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p062-t237 pages=62 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1780,7 +1725,6 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2015 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 63 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1806,7 +1750,6 @@ Le dernier pensionné de la caisse de retraite de l’imprimerie nationale est d
 Le périmètre du programme 195 n’a connu aucune évolution par rapport à 2014.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p064-t170 pages=64 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1841,7 +1784,6 @@ Le périmètre du programme 195 n’a connu aucune évolution par rapport à 201
 Les crédits du programme 195 sont en AE=CP. Il s’agit en effet de prestations faisant l’objet d’un engagement et d’un paiement la même année.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2015 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 65 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1869,7 +1811,6 @@ Cette première action porte la participation de l’État au régime de retrait
 La justification au premier euro d’une subvention à un régime de retraite démographiquement déficitaire comme celui des mines se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le besoin de financement du régime et donc la justification des moyens d’équilibre qui y sont consacrés par le budget de l’État. Les éléments présentés ci-dessous ont à ce stade de l’année et de la préparation du budget 2015 de la CANSSM un caractère indicatif. Ils permettent de comprendre les équilibres qui ont servi à déterminer la subvention de l’État au régime de retraite.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Les pensions qui constituent la charge essentielle évoluent sous l’effet de deux facteurs principaux. Tout d’abord l’évolution démographique du régime qui combine les effectifs des nouveaux pensionnés ainsi que des retraités décédés et prend en compte le passage en année pleine des flux démographiques enregistrés pour une année. Pour 2015, l’effet démographique est estimé à -59 M€, alors que la pension moyenne baisse très légèrement -1,5 M€. La décroissance des effectifs de pensionnés découle de l’extinction de 15 265 pensions (tous droits confondus) compensée par l’ouverture de 6 611 nouveaux droits (dont 4 821 réversions). La valeur des pensions moyennes est estimée à 6 837 € pour les droits propres et 3 959 € pour les réversions. Cette valeur ne couvre que les avantages servis par le régime minier et ne tient donc pas compte des autres sommes perçues au titre d’autres régimes de base ou bien des retraites complémentaires. Ces prestations légales (pensions) sont complétées par les prestations extralégales servies par l’Agence Nationale pour la Garantie du Droit des Mineurs (ANGDM) principalement constituées d’une aide à domicile. Les hypothèses retenues pour 2015 conduisent à fixer l’enveloppe prévisionnelle à 24 M€.
 
@@ -1908,7 +1849,6 @@ Les pensions qui constituent la charge essentielle évoluent sous l’effet de d
 La deuxième action concerne la participation de l’État au régime de retraite de la SEITA qui, au 1er janvier 2014, comptait 111 cotisants actifs (-32 % par rapport au 1er janvier 2013) et 9 484 pensionnés (-1,3 % par rapport à 2013 dont 2 663 en droits dérivés). Ce régime spécial est fermé depuis 1981 (arrêt des recrutements de personnel sous statut particulier SEITA) et l’État s’est engagé, lors de la privatisation de l’entreprise en 1993, à en assurer l’équilibre après perception de la cotisation annuelle libératoire et du versement le 6 février 1995 d’une soulte d’une valeur de 61 M€ qui couvrait environ 3,5 % des engagements de retraite du régime évalués à l’époque à 1,8 Md€ sur la base d’un taux d’actualisation de 4,5 %. La réserve ainsi constituée et utilisée depuis 1995 a été intégralement mobilisée début 2012 sur décision de l’État, ce qui ne remet nullement en cause l’engagement de ce dernier de couvrir les besoins en financement du régime.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2015 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 67 -->
 
 En 2013, le régime a enregistré 240 nouveaux pensionnés de droits directs dont l’âge moyen de départ en retraite était de 60 ans et 1 mois. La durée moyenne de perception de la pension par les personnes décédées en 2013 a été :
 
@@ -1956,7 +1896,6 @@ Le dernier pensionné de la caisse de retraite de l’Imprimerie nationale est d
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 La participation de l’État au régime de retraite des régies ferroviaires d’outre mer (CRRFOM), régime fermé en extinction qui ne réunit plus que 155 affiliés au 1er juillet 2014, se traduit par le versement d’une subvention couvrant le montant des pensions et les frais de gestion de la Caisse des dépôts gestionnaire du régime. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

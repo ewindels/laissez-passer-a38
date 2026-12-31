@@ -105,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Financement des aides aux collectivités pour l'électrification rurale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission Présentation du compte PLF 2024 -->
 
 ## Présentation du compte
 
@@ -126,7 +125,6 @@ a) les aides liées au financement d’une partie du coût des travaux de dével
 b) les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Financement des aides aux collectivités pour l'électrification rurale Présentation stratégique de la mission Mission 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -145,7 +143,6 @@ Une plate-forme de gestion dématérialisée des subventions a par ailleurs ét�
 La réforme du Facé se poursuit en 2023. Elle vise à répondre à des besoins d’investissement de plus en plus importants et dont la nature évolue au regard de la transition énergétique qui se met en place. Elle doit prendre en compte des critères d’éligibilité des territoires nouveaux comme le recommande la Cour des Comptes. Enfin elle conduira à une amélioration de l’efficacité des aides portant dorénavant sur une caractérisation technique des opérations soutenues qui sera prise en charge par la plate-forme dématérialisée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -175,7 +172,6 @@ Le nombre d’année de restes à payer permet d’apprécier l’état d’avan
 La valeur cible de la part des départements disposant d’un stock de subventions non décaissées représentant plus de 2 années de dotation moyenne est maintenue à 17 % pour 2024 et pour les années suivantes.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Financement des aides aux collectivités pour l'électrification rurale Équilibre du compte et évaluation des recettes Mission 11 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -212,7 +208,6 @@ Le CAS Facé accompagne des opérations d’investissement des collectivités te
 Afin d’assurer la résorption du déficit structurel du CAS résultant de la prise en compte d’engagements de crédits antérieurs à 2012, date de sa création, il est proposé pour 2024 de maintenir le niveau des recettes à 377 M€, à l’identique des exercices antérieurs depuis 2018 compris.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l'électrification rurale Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -254,7 +249,6 @@ Afin d’assurer la résorption du déficit structurel du CAS résultant de la p
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Financement des aides aux collectivités pour l'électrification rurale Récapitulation des crédits et des emplois Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -288,7 +282,6 @@ Afin d’assurer la résorption du déficit structurel du CAS résultant de la p
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Financement des aides aux collectivités pour l'électrification rurale Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -315,7 +308,6 @@ Afin d’assurer la résorption du déficit structurel du CAS résultant de la p
 ##### MINISTRE CONCERNÉE : AGNÈS PANNIER-RUNACHER, MINISTRE DE LA TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Électrification rurale Programme n° 793 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -348,7 +340,6 @@ Le décret n° 2020-1561 du 10 décembre 2020 relatif aux aides pour l’élect
 ##### INDICATEUR 1.2 : Sécurisation des réseaux basse tension en fils nus
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Électrification rurale Programme n° 793 17 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -384,7 +375,6 @@ L’indicateur mesure à un rythme annuel la baisse en pourcentage du stock de d
 Il est prévu en 2024 une amélioration à 20 % des DMA résorbés grâce aux subventions du CAS qui devrait s’amplifier légèrement à 21 % les années suivantes. En effet l’effacement progressif du retard engendré en 2020 par la crise sanitaire pourrait permettre cette progression. La résorption avec les aides devra rester prépondérante en comparaison de la résorption sans financement du CAS.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -410,7 +400,6 @@ Les données portant sur le stock de fils nus et le nombre de fils nus déposés
 L’indicateur mesure la diminution du linéaire de fils nus, élément de fragilité de la distribution électrique rurale. Il est prévu de maintenir un rythme de résorption relativement constant jusqu’à ce que les fils nus résiduels deviennent marginaux (une douzaine d’années).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Électrification rurale Programme n° 793 19 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -463,7 +452,6 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p020-t227 pages=20 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -502,7 +490,6 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Électrification rurale Programme n° 793 21 -->
 
 ## Justification au premier euro
 
@@ -524,7 +511,6 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -562,7 +548,6 @@ Les restes à payer au 31 décembre 2023 sont estimés à 674,28 M€ et prenne
 - une prévision d’exécution 2021 en AE de 344,53 M€ et en CP de 346,35 M€, qui s’explique par le report sur les exercices suivants de la majeure partie des CP ouverts en raison de la nature pluriannuelle des travaux financés. Cette prévision n’est pas définitive et sera actualisée en fin de gestion 2023.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Électrification rurale Programme n° 793 23 -->
 
 ### Justification par action
 
@@ -612,7 +597,6 @@ Les aides relevant de cette action ont pour objet d’aider à l’extension des
 Les travaux relatifs à l’extension des réseaux relèvent de l’application des dispositions de l’article L.342-11 du code de l’énergie.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p024-t174 pages=24 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -652,7 +636,6 @@ Cette action a pour objet d’aider les travaux réalisés pour des raisons esth
 Dans certains départements, le sous-programme rencontre un fort succès et permet de réaliser des aménagements de centre bourg. La mesure est en augmentation par rapport à la LFI 2023.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Électrification rurale Programme n° 793 25 -->
 
 #### ACTION (0,2 %)
 
@@ -697,7 +680,6 @@ Cette action a pour objet d’aider l’enfouissement de réseaux sous maîtrise
 Les demandes d’aides au titre de cette action doivent être présentées par l’autorité organisatrice de la distribution d’électricité concernée qui précise le projet de ligne et les travaux envisagés.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p026-t174 pages=26 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -741,7 +723,6 @@ L’aide porte sur le coût relatif au rétablissement, à la mise en sécurité
 L’enveloppe de la mesure est en diminution. Afin d’éviter l’immobilisation inutile de crédits lorsque les aléas climatiques ne surviennent pas pendant l’année, il est proposé de conserver seulement une enveloppe minimale pour des opérations urgentes. En cas de besoins plus conséquents, ceux-ci pourront être proposés lors de la budgétisation de l’exercice suivant.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Électrification rurale Programme n° 793 27 -->
 
 #### ACTION (26,6 %)
 
@@ -784,7 +765,6 @@ L’enveloppe est en diminution au regard de la résorption progressive du stock
 ##### MINISTRE CONCERNÉE : AGNÈS PANNIER-RUNACHER, MINISTRE DE LA TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -801,7 +781,6 @@ Le montant du programme est arrêté annuellement par le ministre chargé de l�
 Le bien-fondé des opérations à financer fait l’objet d’un examen au cas par cas en comité restreint à l’électrification rurale.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Présentation des crédits et des dépenses fiscales dans les zones non interconnectées Programme n° 794 31 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -846,7 +825,6 @@ Le bien-fondé des opérations à financer fait l’objet d’un examen au cas p
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p032-t227 pages=32 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -878,7 +856,6 @@ Le bien-fondé des opérations à financer fait l’objet d’un examen au cas p
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Justification au premier euro dans les zones non interconnectées Programme n° 794 33 -->
 
 ## Justification au premier euro
 
@@ -898,7 +875,6 @@ Le bien-fondé des opérations à financer fait l’objet d’un examen au cas p
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -942,7 +918,6 @@ Les restes à payer au 31 décembre 2023 sont estimés à 31,18 M€ et prennen
 La répartition des CP prend pour hypothèse que la consommation de CP se concentre traditionnellement sur les années N+2 et N+3.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Justification au premier euro dans les zones non interconnectées Programme n° 794 35 -->
 
 ### Justification par action
 
@@ -992,7 +967,6 @@ La dotation est en diminution par rapport à celle de 2023, de par une faible de
 Cette action a pour objet d’aider à la réalisation d’opérations de production à partir d’installations de proximité en zone non interconnectée, lorsque ces opérations sont justifiées économiquement en évitant ou en différant des solutions classiques d’extension qui se révéleraient plus coûteuses, ou dans le cas où cela serait inenvisageable compte tenu des contraintes environnementales.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLF 2024 -->
 
 Les installations concernées ne doivent pas dépasser le seuil de puissance fixé par le décret n° 2004-46 du 6 janvier 2004 fixant le seuil mentionné à l’article L. 2224-33 du code général des collectivités territoriales (1 mégawatt en France métropolitaine et 2 mégawatts en Guadeloupe, en Guyane, en Martinique, à la Réunion et à Saint-Pierre-et-Miquelon).
 
@@ -1036,7 +1010,6 @@ Cette action a pour objet d’aider à la réalisation d’opérations susceptib
 La dotation prévue se situe à la même hauteur que celle de 2023.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Justification au premier euro dans les zones non interconnectées Programme n° 794 37 -->
 
 #### ACTION (33,3 %)
 
@@ -1078,7 +1051,6 @@ Le volume de l’action est en diminution par rapport à 2023. Malgré une deman
 Cette action a pour objet d’aider à la réalisation d’opérations exceptionnelles présentant un caractère innovant pour la distribution en électricité et développées en partenariat avec le ou les gestionnaires de réseau de distribution concernés. Ces opérations doivent présenter un intérêt certain pour améliorer la qualité de service des réseaux en basse tension, pouvoir être dupliquée sur plusieurs parties du territoire et s’appuyer sur un modèle économique pertinent. En particulier, le coût des opérations, exploitation et entretien inclus, ne doit pas excéder celui d’une opération de raccordement de référence, telle que définie à l’article 1er de l’arrêté du 28 août 2007, ou s’il l’excède, le surcoût doit être proportionné à l’amélioration de la qualité de service.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p038-t157 pages=38 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

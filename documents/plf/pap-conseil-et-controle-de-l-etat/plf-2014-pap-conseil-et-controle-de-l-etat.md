@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Conseil et contrôle de l’État
 
@@ -107,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -146,7 +143,6 @@ Elles ont pour mission de s’assurer du bon emploi de l’argent public et cont
 La Cour des comptes œuvre au respect de ces principes en examinant les comptes des administrations, en contrôlant leur gestion, en évaluant les politiques publiques et en analysant la situation des finances publiques. Le cas échéant, elle met en jeu la responsabilité des comptables publics et des ordonnateurs comptables de fait, ou saisit les instances habilitées à prononcer d’autres sanctions.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Conseil et contrôle de l’État 9 -->
 
 Les chambres régionales et territoriales des comptes remplissent, à l’égard des collectivités territoriales et des organismes publics qui en dépendent, les mêmes attributions d’examen des comptes des comptables publics et de contrôle de la gestion que la Cour des comptes pour l’État, à l’exception des missions de certification des comptes. Les chambres régionales et territoriales des comptes rendent également des avis sur les budgets de ces collectivités, sur leurs marchés et sur leurs délégations de service public.
 
@@ -180,7 +176,6 @@ La loi organique du 17 décembre 2012 transpose en droit français les stipulati
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 <!-- tableau id=p010-t147 pages=10 -->
 - **Titre** : PLAFONDS DE LA MISSION
@@ -207,7 +202,6 @@ Pour leur part, les crédits de frais de justice, composés essentiellement de d
 La réforme constitutionnelle est mise en œuvre à moyens constants et le CESE s’inscrit résolument dans une démarche de performance globale et de meilleure utilisation des deniers publics dans un contexte de nécessaire redressement financier. Il convient de rappeler que si des mesures ambitieuses de gestion n’avaient été prise en début de mandature, les crédits alloués sur le budget de l’ État n’auraient pas permis de faire face à deux difficultés récurrentes : la dégradation de l’équilibre financier de la caisse de retraite des membres et anciens membres d’une part, l’entretien et la modernisation du Palais d’Iéna, partiellement classé monument historique d’autre part. S’agissant de la caisse de retraite, la réforme mise en place au cours de l’année 2011 permet de garantir la viabilité financière du dispositif à moyen terme et ouvre des pistes pour l’avenir. Cette réforme passe par l’alignement sur le régime de la fonction publique de l’État et la mise en place d’une contribution de sauvegarde acquittée par les retraités. Par ailleurs, outre la recherche de recettes de valorisation du Palais d’Iéna depuis 2011, le pilotage financier vise à assurer une meilleure allocation des ressources privilégiant le financement des dépenses d’investissement grâce à la maitrise des dépenses de fonctionnement. Les dépenses du titre 3 ont ainsi diminué de 20 % sur 2 ans, avec des efforts portant notamment sur les déplacements et ce, avec l’accord des membres du Conseil, dans un souci de transparence et d’exemplarité. Un plan pluriannuel d’investissement est en cours de validation, le précédent plan ayant pour objectif de moderniser l’hémicycle de l’assemblée et d’améliorer les performances énergétiques du Palais d’Iéna ; il convient désormais de garantir la mise aux normes des bâtiments (sécurité-incendie et accueil des personnes handicapées) et d’assurer la conservation du bâtiment d’Auguste Perret en vue d’une ouverture élargie au public.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Conseil et contrôle de l’État 11 -->
 
 ### PROGRAMME 164 « COUR DES COMPTES ET AUTRES JURIDICTIONS ADMINISTRATIVES »
 
@@ -234,7 +228,6 @@ En effet, il est probable que le contentieux poursuive sa progression dans les a
 Il est par ailleurs attendu de l’entrée en vigueur au 1er janvier 2014 d’une réforme de la procédure applicable aux contentieux sociaux une amélioration de l’accès au juge des personnes démunies, qui devrait entraîner une baisse du nombre d’ordonnances de tri et l’enrichissement du débat contradictoire pour ce type de dossiers. Cette réforme est donc susceptible de se traduire par un alourdissement de la charge de travail des magistrats et des agents de greffe des tribunaux administratifs.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 Par ailleurs, le dispositif relatif à la question prioritaire de constitutionnalité continue de représenter une charge significative pour les juridictions administratives et, en particulier, pour le Conseil d’État.
 
@@ -267,7 +260,6 @@ Dans le cadre de la mission Conseil et contrôle de l'État, l’indicateur de p
 L’indicateur 1.1 « Production intellectuelle du CESE » représente le cœur du CESE, la fonction consultative ; il permettra de plus dans les années futures de symboliser la volonté du Conseil de mobiliser ses forces vers un fort accroissement du nombre de ses productions.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Conseil et contrôle de l’État 13 -->
 
 ### PROGRAMME 164 « COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES »
 
@@ -310,7 +302,6 @@ L'indicateur unique du HCFP n'est pas retenu au niveau de la mission mais dével
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -344,7 +335,6 @@ L'indicateur unique du HCFP n'est pas retenu au niveau de la mission mais dével
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Conseil et contrôle de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -382,7 +372,6 @@ L'indicateur unique du HCFP n'est pas retenu au niveau de la mission mais dével
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 165 -->
 
 # Conseil d’État et autres juridictions administratives
 
@@ -401,7 +390,6 @@ L'indicateur unique du HCFP n'est pas retenu au niveau de la mission mais dével
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil d’État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -420,7 +408,6 @@ En effet, le délai prévisible moyen de jugement s’est élevé, en 2012, à 9
 Ces résultats positifs ont pu être obtenus grâce, notamment, à la mobilisation de tous les magistrats et personnels, dont le remarquable effort de productivité consenti a facilité l’absorption du contentieux. La réduction des stocks et des délais constatés, tant en première instance qu’en appel ou en cassation, atteste d’une poursuite de l’assainissement de la situation. Cependant ces résultats demeurent fragiles. En effet, le dynamisme des contentieux traditionnels (+6 % en moyenne annuelle depuis près de 40 ans), la poursuite de la montée en puissance des nouveaux contentieux tels que celui du droit au logement opposable (DALO), du revenu de solidarité active (RSA) ou des questions prioritaires de constitutionnalité (QPC), le transfert à la justice administrative du contentieux des plans de sauvegarde de l'emploi (PSE) ainsi que le rattachement prévisible de nouveaux contentieux devraient contribuer à alimenter la progression du contentieux dans les juridictions administratives.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 165 Conseil d’État et autres juridictions administratives 19 -->
 
 La mise en œuvre, à compter du 1er janvier 2014, du décret n°2013-730 du 13 aout 2013 portant modification du code de la justice administrative, qui ne devrait avoir qu’une incidence relativement faible, mais difficilement mesurable à ce stade, sur les flux d’entrées dans la juridiction administrative, fera l’objet d’un suivi régulier. Afin de poursuivre la réduction des délais de jugement des tribunaux administratifs, des cours administratives d’appel et la Cour nationale du droit d’asile et de faire face à l’augmentation constante du nombre des contentieux, il est prévu d’une part la création de 35 emplois en 2014. Dans le même temps, et pour soutenir les efforts budgétaires accordés, le Conseil d’État s’est engagé dans la modernisation de sa gestion des ressources humaines et de certaines procédures contentieuses. Les juridictions veilleront à tirer le meilleur profit d’une aide à la décision. Elles poursuivront également l’adaptation de leurs procédures, permettant ainsi d’adapter le mode de traitement des affaires à leur complexité réelle. Par ailleurs, la mise en œuvre progressive de la dématérialisation des procédures dans tous les niveaux de juridictions devrait contribuer à fluidifier le traitement des dossiers ainsi qu’à une meilleure maitrise des dépenses de frais de justice.
 
@@ -442,14 +429,12 @@ Au titre de la prévention du contentieux, le Conseil d’État poursuit son act
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d’État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ### OBJECTIF 4 Assurer l’efficacité du travail consultatif
 
 ### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d’Etat
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -493,7 +478,6 @@ S’agissant de la Cour nationale du droit d’asile, ce délai prévisible moye
 Le renforcement des effectifs de la juridiction et la mobilisation de l’ensemble des personnels expliquent ces bons résultats obtenus malgré une hausse régulière et importante des entrées, qui s’est élevée à 16,5 % en 2011 et à près de 14 % en 2012.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Un nouveau renforcement de sa capacité de jugement devrait permettre à cette juridiction de poursuivre l’amélioration de  ses délais de jugement et d’atteindre l’objectif cible fixé pour 2015.
 
@@ -531,7 +515,6 @@ Pour les tribunaux administratifs, la prévision initialement fixée pour 2013 d
 S’agissant de la CNDA, l’augmentation régulière du nombre de décisions rendues depuis 2011 a permis de réduire considérablement cet indicateur qui devrait être ramené à 9 mois en 2013, conformément à la prévision. L’objectif cible, fixé à 8 mois pour 2015, semble réalisable.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 23 -->
 
 ### INDICATEUR 1.3 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans au Conseil d’Etat, dans les cours administratives d’appel et dans les tribunaux administratifs et depuis plus d’un an à la Cour nationale du droit d’asile
 
@@ -579,7 +562,6 @@ Sources des données :
 Les données sont issues de l’infocentre des juridictions administratives.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Mode de calcul :
 
@@ -625,7 +607,6 @@ Mode de calcul :
 Ces chiffres traduisent une qualité constante de la justice administrative de première instance et d’appel, ainsi que de celle de la Cour nationale du droit d’asile.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 25 -->
 
 Le taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs est en baisse par rapport à 2012 et très proche de l’objectif cible fixé pour 2015, qui pourrait être atteint dès 2014.
 
@@ -665,7 +646,6 @@ Nombre d’affaires réglées par le Conseil d’État au cours de l’année (e
 - S’agissant des cours administratives d’appel et des tribunaux administratifs, un très gros effort de productivité a été réalisé depuis plusieurs années, grâce notamment au développement des procédures à juge unique, au recrutement d’assistants de justice et à l’amélioration de l’outil informatique. Mais, ces juridictions ayant apuré leur stock, le nombre d’affaires traitées par magistrat est moins exceptionnel. La légère baisse, constatée en 2012, s’explique par un contexte de dossiers plus complexes à traiter, avec l’introduction de la QPC et l’alourdissement du contentieux des étrangers suite à la loi du 16 juin 2011.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 - Dans les cours administrative d’appel, cette évolution de la structure du contentieux rend la prévision du nombre de dossiers traités par magistrat, réalisée lors de l’élaboration du PAP 2013 pour les années 2013, 2014 et 2015, extrêmement ambitieuse. A ce stade, ces objectifs sont toutefois maintenus.
 
@@ -701,7 +681,6 @@ Nombre d’affaires réglées par le Conseil d’État au cours de l’année (e
 - Dans les tribunaux administratifs et les cours administratives d’appel, beaucoup d’agents de greffe sont polyvalents et remplissent plusieurs missions, dont certaines seulement ont un caractère juridictionnel ; compte tenu de l’imbrication des fonctions, le ratio est calculé en prenant en considération l’ensemble des agents de greffe affectés dans ces juridictions, quand bien même ils n’exerceraient pas des tâches de greffe stricto sensu mais des tâches liées au fonctionnement général de la juridiction (accueil, budget, documentation, secrétariat du président).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 27 -->
 
 - Pour les agents de greffe des tribunaux administratifs et cours administratives d’appel, les gains de productivité potentiels sont faibles ; la complexité des procédures et les nouveaux contentieux soumis à des procédures particulières (DALO, RSA, QPC) ne permettent pas d’envisager une augmentation importante du nombre de dossiers réglés par agent. Par ailleurs, l’évolution de la structure du contentieux pourrait avoir une incidence négative sur la productivité de cette population qui est directement corrélée à l’activité des juridictions. A ce stade, les objectifs fixés jusqu’en 2015 ne sont pas remis en cause, même si, compte tenu de l’évolution de la structure du contentieux, ils peuvent être considérés comme très ambitieux.
 
@@ -733,7 +712,6 @@ Nombre de textes examinés par les sections administratives du Conseil d’État
 Les bons résultats obtenus les années précédentes, qui se sont traduits par une large réalisation des objectifs fixés, et la difficulté à fixer des objectifs ambitieux mais réalisables dans ce domaine, au regard de la grande hétérogénéité des textes qui peuvent être soumis aux sections administratives, a conduit à maintenir la prévision en fixant un objectif plancher de 95 % des lois et ordonnances et de 80 % des décrets examinés en moins de deux mois par les sections administrative du Conseil d’État.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -770,7 +748,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 165 Conseil d’État et autres juridictions administratives 29 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -805,7 +782,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p030-t237 pages=30 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -830,7 +806,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -856,7 +831,6 @@ L’ensemble des crédits des titres 3 et 5 est depuis 2012 inscrit globalement 
 L’exercice 2014 ne présentera pas d’évolution très significative par rapport aux budgets alloués ces dernières années au programme 165. Les progressions de crédits de titre 2 seront affectées prioritairement aux actions 3 (tribunaux administratifs) et 7 (Cour nationale du droit d’asile), dont l’activité toujours croissante et l’objectif de réduction des délais de jugement justifient qu’elles bénéficient des créations d’emplois figurant au PLF 2014. Les crédits hors titre 2 sont en diminution, ce qui s’explique par les économies demandées dans le cadre de la trajectoire de rétablissement des finances publiques (-750 K€ de CP). Par ailleurs, le montant élevé des autorisations d’engagement 2013 intégrait les crédits exceptionnels destinés à assurer la couverture financière d’un renouvellement de bail pour une durée ferme de 9 années à la Cour nationale du droit d’asile, ce qui explique en grande partie la nette diminution des AE en 2014, malgré l’intégration d’une enveloppe de 5 M€ qui sera affectée au lancement de l’opération de construction du nouveau bâtiment qui hébergera le tribunal administratif de Basse-Terre.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p032-t143 pages=32 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -903,7 +877,6 @@ L’exercice 2014 ne présentera pas d’évolution très significative par rapp
 Le plafond d'autorisation d'emplois 2014 (PAE) du programme 165 est fixé à 3 738 ETPT. Il est déterminé à partir du PAE 2013 (3 713 ETPT), minoré de 13 ETPT au titre de l’extension en année pleine du schéma d’emplois 2013 et majoré de 26 ETPT au titre des créations d’emplois prévues en 2014 (35 ETP) ainsi que d’une correction technique de 12 ETPT, pour ajustement du PAE au regard des consommations restituées par l’outil CHORUS.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 33 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -945,7 +918,6 @@ Action 1 : Fonction juridictionnelle - Conseil d’État 227 ETPT sont affectés
 - les tribunaux administratifs et les cours administratives d’appel peuvent être saisis de demandes d’avis émanant des préfets ; cette activité requiert, en 2014, 2 ETPT, dont 1 emploi de magistrat.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Action 5 : Fonction études, expertise et services rendus aux administrations de l’État et des collectivités 148 ETPT sont affectés à cette action, dont 34 membres du Conseil d’État, 50 magistrats administratifs, 21 agents du Conseil d’État et 43 agents de greffe. Action 6 : Soutien 580 ETPT seront affectés à cette action, soit 250 agents et 12 membres du Conseil d’État, 23 magistrats administratifs et 295 agents de greffe. Action 7 : Cour nationale du droit d’asile 349 ETPT sont affectés directement à cette action, dont 1 membre au titre de la présidence de la Cour nationale du droit d’asile, 12 magistrats administratifs qui occupent des postes de présidents permanents de formation de jugement et 336 agents. Le plafond d'autorisation d'emploi 2014 (3738 ETPT) est réparti de façon analytique sur les 7 actions du programme :
 
@@ -989,7 +961,6 @@ Action n° 07 - Cour nationale du droit d’asile
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
 <!-- tableau id=p035-t140 pages=35 -->
 - **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
@@ -1043,7 +1014,6 @@ Le Gouvernement a engagé une négociation avec les organisations syndicales afi
 (*) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les coûts moyens d’entrée et sortie sont susceptibles de faire apparaître des fluctuations significatives dues au nombre limité d’emplois du programme, aux modalités de recrutement ainsi qu’à l’exigence de mobilité qu’implique la carrière des membres du Conseil d’État et des magistrats administratifs.
 
@@ -1093,7 +1063,6 @@ Le « glissement vieillesse technicité » positif prévu en 2014 est estimé à
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 85,08M€. Le montant de la cotisation employeur au Fonds national d’aide au logement est de 0,63 M€. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnes titulaires et non titulaires du programme est de 6,67 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 <!-- tableau id=p037-t150 pages=37 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1146,7 +1115,6 @@ Toutefois, le programme « Conseil d’État et autres juridictions administrati
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p038-t113 pages=38 -->
 |  | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
@@ -1172,7 +1140,6 @@ Cette démarche, s’inscrivant nécessairement dans le moyen et le long terme, 
 L’année 2014 ne devrait pas connaître d’opération exceptionnelle en dehors de l’attribution de doubles écrans dans les juridictions où s’ouvrirait une nouvelle chambre ainsi que, de manière générale, de toutes les dépenses d’équipement susceptibles d’être engendrées par la généralisation du déploiement des téléprocédures (Télérecours).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1213,7 +1180,6 @@ Le montant des engagements non soldés au 31/12/2013 s’élève à 104,6 M€. 
 - en investissement : aux marchés pluriannuels passés dans le cadre des opérations immobilières et aux projets informatiques de refonte des applications du contentieux administratif de l’ensemble des juridictions administratives, soit 11 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1242,7 +1208,6 @@ Cette action recouvre l’ensemble de l’activité contentieuse du Conseil d’
 Cette action recouvre l’ensemble de l’activité contentieuse des cours administratives d’appel. Les cours administratives d’appel ont été créées par la loi du 31 décembre 1987 portant réforme du contentieux administratif.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 Elles sont devenues les juges d’appel de droit commun des tribunaux administratifs, à l’exception, notamment, du contentieux des élections municipales et cantonales et des questions préjudicielles des juridictions judiciaires, qui relèvent du Conseil d’État en appel. Il existe actuellement huit cours administratives d’appel (Bordeaux, Douai, Lyon, Marseille, Nancy, Nantes, Paris et Versailles). Les cours administratives d’appel sont organisées et se prononcent conformément aux dispositions du code de justice administrative. Elles sont présidées par un conseiller d’État et sont composées de présidents de chambre, d’assesseurs, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues. ACTION n° 03 Fonction juridictionnelle : Tribunaux administratifs
 
@@ -1269,7 +1234,6 @@ Cette action recouvre l’ensemble de l’activité contentieuse des tribunaux a
 Cette action recouvre l’ensemble de l’activité consultative du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs. Le Conseil d’État est conseiller du Gouvernement. Il examine les projets de loi et d’ordonnance, avant que ceux-ci ne soient soumis au Conseil des ministres, ainsi que les projets de décrets en Conseil d’État. Il émet un avis sur la régularité juridique des textes, sur leur forme et sur leur opportunité administrative. Sauf exceptions, le Gouvernement n’est pas tenu de suivre l’avis du Conseil d’État, mais il ne peut retenir que le texte adopté par le Conseil d’État ou le projet qui lui a été soumis.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Le Conseil d’État peut, par ailleurs, être consulté par le Gouvernement sur toute question ou difficulté d’ordre juridique ou administratif. L’activité consultative du Conseil d’Etat a été notablement renforcée par les dispositions issues de la révision constitutionnelle du 23 juillet 2008, qui permettent au président d'une assemblée parlementaire de soumettre pour avis au Conseil d'État, avant son examen en commission, une proposition de loi déposée par l'un des membres de cette assemblée. L’action consultative du Conseil d’État relève de cinq sections administratives : la section de l’intérieur, la section des finances, la section des travaux publics, la section sociale et la section de l’administration, qui a été créée par le décret n°2008-225 du 6 mars 2008. Les affaires sont réparties entre ces cinq sections, conformément aux dispositions d’un arrêté du Premier ministre et du garde des sceaux, ministre de la justice, pris sur proposition du vice-président du Conseil d’État. Les textes les plus importants, notamment la plupart des projets de loi et des projets d’ordonnance (ainsi que les propositions de loi), sont soumis à l’Assemblée générale, après avoir été examinés par la section compétente. Enfin, les affaires urgentes sont soumises à la commission permanente. Les cours administratives d’appel et les tribunaux administratifs sont également investis d’une fonction consultative. Ils peuvent, en effet, être saisis de demandes d’avis par les préfets.
 
@@ -1295,7 +1259,6 @@ La fonction « études » est exercée par la section du rapport et des études 
 - par l’exercice de fonctions de conseil juridique auprès d’administrations. Cette action comprend également la Cour nationale de la tarification sanitaire et sociale et les tribunaux interrégionaux de la tarification sanitaire et sociale (TITSS), rattachés à la gestion de la juridiction administrative depuis le 1er avril 2012.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 ### ACTION n° 06 Soutien
 
@@ -1334,7 +1297,6 @@ L’intégralité des crédits hors titre 2 est affectée à l’action soutien,
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### FRAIS DE JUSTICE ADMINISTRATIVE
 
@@ -1390,7 +1352,6 @@ Le détail par niveau de juridiction est réparti comme présenté ci-dessous, �
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 <!-- tableau id=p045-t117 pages=45 -->
 | Cours administratives d’appel | AE 2014 en M€ | CP 2014 en M€ |
@@ -1440,7 +1401,6 @@ Les dépenses d’informatique (6,28 M€ en AE et 5,38 M€ en CP) sont entièr
 Les AE demandées en matière d’investissement immobilier vont notamment permettre d’affecter les 5 M€ nécessaires au démarrage de l’opération de construction d’un nouveau bâtiment pour le tribunal administratif de Basse-Terre, respectant les règles liées aux risques sismiques et cycloniques.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 07 Cour nationale du droit d’asile
 
@@ -1474,7 +1434,6 @@ La Cour nationale du droit d’asile concentre la totalité du contentieux provo
 Depuis son rattachement au Conseil d’État en 2009, la CNDA est confrontée à une reprise massive de la croissance du contentieux de l’asile (+15 % en 2009 ; +9,6 % en 2010, +16,5 % en 2011 et +14% en 2012).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 47 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1543,7 +1502,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil d’État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLF 2014 -->
 
 <!-- tableau id=p048-t144 pages=48 -->
 - **Unité** : (en milliers d’euros)
@@ -1590,7 +1548,6 @@ Les crédits de titre 2 de « Soutien » sont reventilés sur toutes les actions
 Enfin, les autres crédits de fonctionnement, y compris informatiques et immobiliers, sont reventilés entre toutes les actions de politiques publiques en fonction des ETPT affectés à chaque action.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 49 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -1601,7 +1558,6 @@ Au niveau des actions, l’évolution entre crédits directs et crédits complet
 La CNDA présente l’évolution la plus marquée (+52 %) en raison de l’intégration des crédits de frais de justice qui représente à elle seule plus de 40 % des crédits hors T2 de cette juridiction.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 126 -->
 
 # Conseil économique, social et environnemental
 
@@ -1619,7 +1575,6 @@ La CNDA présente l’évolution la plus marquée (+52 %) en raison de l’inté
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1646,7 +1601,6 @@ Ce processus s’est accéléré avec la modification du périmètre des section
 La loi organique du 28 juin 2010 précise dans son article 1er que le CESE « promeut une politique de dialogue et de coopération avec des assemblées consultatives créées auprès des collectivités territoriales et auprès de ses homologues européens ». Dès le début de la mandature, des liens plus étroits ont été noués avec le Comité économique et social européen. S’agissant des Conseils économiques sociaux et environnementaux régionaux (CESER), ils sont désormais régulièrement consultés à l’occasion des rapports et avis, surtout s’ils emportent une dimension territoriale forte.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 126 Conseil économique, social et environnemental 53 -->
 
 ### Fonction consultative
 
@@ -1683,7 +1637,6 @@ Le programme ne comprend qu’un seul budget opérationnel de programme (BOP), p
 ### INDICATEUR 2.3 Gestion environnementale de l’institution
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1736,7 +1689,6 @@ Le nombre de personnes participant aux colloques et événements augmente fortem
 Sources de données : CESE
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 126 Conseil économique, social et environnemental 55 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1783,7 +1735,6 @@ Précisions méthodologiques
 Le premier indicateur rassemble l’ensemble des productions intellectuelles du CESE (à l’exception des études et communications) quelle que soit leur provenance (Gouvernement, Parlement, citoyen ou auto-saisine). Sources de données : CESE
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1832,7 +1783,6 @@ Sources de données : CESE
 Le CESE a prévu de s’engager à court terme dans une politique volontaire de réduction de son bilan carbone ; à cet effet un chef de projet a été nommé afin de réfléchir aux moyens disponibles (en complément des travaux d’ores et déjà effectués) pour arriver à cet objectif. A noter toutefois qu’une part très importante du bilan carbone provient des voyages par avion (étranger et outre-mer) que l’on peut très difficilement faire diminuer.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 126 Conseil économique, social et environnemental 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1861,7 +1811,6 @@ Le CESE a prévu de s’engager à court terme dans une politique volontaire de 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1888,7 +1837,6 @@ Le CESE a prévu de s’engager à court terme dans une politique volontaire de 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 126 Conseil économique, social et environnemental 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1911,7 +1859,6 @@ Le CESE a prévu de s’engager à court terme dans une politique volontaire de 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1949,7 +1896,6 @@ Les dépenses de personnel du Conseil économique, social et environnemental, fi
 Elles sont définies par le décret n° 59-602 du 5 mai 1959, modifié. Depuis le 1er juillet 2011, les 233 membres du Conseil économique, social et environnemental perçoivent une rémunération mensuelle brute de 1 838,23 € (rémunération proprement dite et qui correspond au tiers de l’indemnité parlementaire fixée par le décret n°58-1210 du 13 décembre 1958 portant loi organique relative à l’indemnité des membres du Parlement), complétée de l’indemnité de résidence (3 %) soit 55,15 € et d’une indemnité représentative de frais, égale à la somme de ces deux premiers éléments, soit 1 893,38 €, soit un total de 3 786,76 €. Les cotisations à la Caisse de retraites des anciens membres dues par les conseillers en activité s’élèvent à 655,87 € pour une durée de mandat inférieure à cinq ans et 327,93 € pour une durée égale ou supérieure à cinq ans (taux appliqués au 1er juillet 2013). Compte tenu de la CSG et de la CRDS, le montant net mensuel perçu est de 2 833,25 € pour une durée de mandat inférieure à cinq ans et 3 161,18 € pour une durée égale ou supérieure à cinq ans.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 61 -->
 
 Les Présidents des 18 groupes composant le Conseil économique, social et environnemental perçoivent par ailleurs, en application de l’article 3-2e alinéa une indemnité égale à deux fois l’indemnité représentative de frais, au titre des frais de fonctionnement du groupe (3 786,76 €). Par ailleurs, la rémunération des 72 personnalités associées, fixée par le décret 2012-288 du 29 février 2012 se monte à 284 € par présence en réunion de section et à 454,41 € pour chacun des rapports qu’elles sont amenées à présenter. Les crédits nécessaires pour assurer le paiement des indemnités des membres et des personnalités associées sont estimés à 12 322 504 €. Le financement budgétaire de la Caisse de retraites
 
@@ -1990,7 +1936,6 @@ Pour 2014, le financement budgétaire de la Caisse de retraites est prévu pour 
 Le plafond d’autorisation d’emplois (PAE) est fixé à 156 ETPT. Il est déterminé à partir du PAE 2013 (159 ETPT), minoré de 3 ETPT au titre des corrections techniques (ajustement du PAE au regard des consommations effectives restituées dans l’application CHORUS).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Il est prévu en 2014 de compenser les sorties définitives du programme (5 ETP, dont 2 départs à la retraite) par le recrutement d’1 agent de catégorie A et 4 agents de catégorie C, en vue de répondre à l’enrichissement de l’activité de l’institution, la création de nouveaux services et des deux délégations et l’intégration de nouvelles missions suite à la loi organique. Au 31 décembre 2012, l’âge moyen des fonctionnaires du Conseil économique, social et environnemental était de 49 ans et par catégorie, 55 ans pour les administrateurs, 51 ans pour les attachés, 52 ans pour les secrétaires administratifs et 47 ans pour les adjoints administratifs. Au 31 décembre 2012, les effectifs en ETPT étaient de 137,9 et ils sont au 30 juin 2013 de 136,7, ce qui permet d’absorber la réduction du plafond d’emplois à 156 ETPT. Une réflexion est en cours afin d’examiner la répartition du plafond d’emplois entre les différentes fonctions afin notamment de privilégier le cœur de métier du CESE, l’appui à la fonction consultative. Pour 2014, les départs en retraite seront a priori les suivants : un agent de catégorie A et un agent de catégorie C.
 
@@ -2042,7 +1987,6 @@ Il est prévu en 2014 de compenser les sorties définitives du programme (5 ETP,
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 63 -->
 
 Le Gouvernement a engagé une négociation avec les organisations syndicales afin de rénover la grille des fonctionnaires de catégorie C et de revaloriser les bas salaires. Pour ces agents, les mesures bas salaires et la GIPA seraient alors devenues sans objet, et les montants correspondant seront redéployés pour contribuer au financement du coût de la mesure.
 
@@ -2085,7 +2029,6 @@ Le Gouvernement a engagé une négociation avec les organisations syndicales afi
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p064-t150 pages=64 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -2125,7 +2068,6 @@ Le Gouvernement a engagé une négociation avec les organisations syndicales afi
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 65 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2210,7 +2152,6 @@ Totaux 5 715 000 850 000 850 000 2 450 000
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2248,7 +2189,6 @@ Les Conseillers disposent pour l’ensemble de leurs déplacements par chemin de
 Les crédits de déplacement des membres sont estimés à 1 300 000 €.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 67 -->
 
 ### ACTION n° 02 Fonctionnement de l’institution
 
@@ -2284,7 +2224,6 @@ Les crédits de fonctionnement prévus sont de 2 880 000 €. Le montant est en 
 - achats non stockés et fournitures (dont pièces de rechange, eau, gaz, électricité, papier.) : de l’ordre de 0,9 M€, - charges externes (dont entretien des bâtiments, entretien des matériels, colloques, abonnements et achats de livres…) : de l’ordre de 1,1 M€, - formation (y compris formation informatique) : de l’ordre de 0,1 M€, - frais postaux et de télécommunications : de l’ordre de 0,2 M€, - divers autres charges (dont gardiennage, nettoyage des locaux) : de l’ordre de 0,6 M€. Dépenses d’investissement Les crédits demandés sont de 850 000 € et seront destinés principalement à la réfection des bétons « Perret » du palais d’Iéna.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 03 Communication et international
 
@@ -2322,7 +2261,6 @@ Créés par la loi sur les mêmes principes que le CESE, les Conseils économiqu
 Effectifs Les crédits de l’action 3 sont fixés à hauteur de 725 361 € au titre de la rémunération de 9 agents. Les crédits de fonctionnement sont estimés à 450 000 €. Ils sont destinés aux dépenses de communication (400 000 €) et aux actions internationales (50 000 €).
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 164 -->
 
 # Cour des comptes et autres juridictions financières
 
@@ -2341,7 +2279,6 @@ Effectifs Les crédits de l’action 3 sont fixés à hauteur de 725 361 € au 
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2370,7 +2307,6 @@ A l’occasion de la préparation du projet de loi de finances pour 2013, la pr�
 Cette présentation nouvelle permet ainsi au Parlement de disposer d’une vision complète et actualisée de l’action des juridictions financières.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 164 Cour des comptes et autres juridictions financières 71 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2407,7 +2343,6 @@ Cette présentation nouvelle permet ainsi au Parlement de disposer d’une visio
 ### INDICATEUR 6.1 Efficience de la gestion des ressources humaines
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2441,7 +2376,6 @@ Mode de calcul : Le taux est constitué par le rapport entre, au numérateur, le
 La fourchette définie demeure constante afin de garantir un exercice équilibré de cette mission avec les autres activités des juridictions financières ; ce dans un contexte en évolution, notamment du fait de la mise en œuvre de la loi du 13 décembre 2011. La proportion de la masse financière jugée par rapport au montant total des produits de fonctionnement du dernier compte produit à la Cour est de 52 % en 2012, soit plus du double de la cible (15 % - 25 %). Ce taux particulièrement élevé est, toutefois, conjoncturel. Il s’explique par le jugement des comptes de la Caisse des dépôts et consignations, qui représente à elle seule 28 % de la masse financière des organismes entrant dans le champ du contrôle.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 73 -->
 
 ### INDICATEUR 1.2 : Effets sur les comptes des travaux de certification
 
@@ -2478,7 +2412,6 @@ Il s'agit, pour la Cour et les chambres régionales et territoriales des comptes
 - en second lieu, par le délai moyen de réalisation des contrôles (nouvel indicateur 2.2). Pour ce second indicateur, les cibles fixées permettent à la fois de procéder à des investigations de qualité tout en formulant des observations qui demeurent opérationnelles. A moyen terme, un objectif de réduction des délais, compatible avec ce double objectif, a été retenu.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 2.1 : Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
 
@@ -2528,7 +2461,6 @@ Pour les chambres régionales et territoriales des comptes, l’indicateur mesur
 Les cibles fixées pour la Cour et les chambres régionales et territoriales des comptes reflètent la volonté de réaliser les travaux d’examen de la gestion dans un délai raisonnable, c'est-à-dire permettant des investigations de qualité tout en assurant l’actualité des observations formulées. La réduction de délais visée correspond à la volonté d’améliorer l’actualité des recommandations sans nuire à la qualité du contrôle.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 75 -->
 
 ### OBJECTIF n° 3 : Assister les pouvoirs publics
 
@@ -2575,7 +2507,6 @@ Précisions méthodologiques
 Source des données : Assemblée nationale et Sénat
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Mode de calcul : Nombre d'auditions de membres de la Cour ou des chambres régionales et territoriales des comptes durant l'année calendaire considérée. Les membres des chambres régionales et territoriales des comptes peuvent notamment être entendus par le Parlement dans le cadre de leurs travaux au sein des formations interjuridictions.
 
@@ -2615,7 +2546,6 @@ Pour la Cour des comptes :
 - le nombre annuel total de retombées presse toutes citations des chambres régionales des comptes sans limitation de délai recensées entre le 1er janvier et le 31 décembre. L’indicateur est constitué par la somme des retombées des rapports parus dans l’année.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 77 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2660,7 +2590,6 @@ Précisions méthodologiques
 Source des données : Cour des comptes, chambres régionales et territoriales des comptes et Cour de discipline budgétaire et financière. Mode de calcul : Pour la Cour et pour les chambres régionales et territoriales des comptes, le délai est calculé entre la notification du réquisitoire (acte par lequel la procédure de mise en jeu de la responsabilité est lancée par le Parquet) et la lecture de l’arrêt (Cour des comptes) ou du jugement (chambres régionales et territoriales des comptes). Pour la Cour de discipline budgétaire et financière, le délai est calculé entre la date de saisine par la Cour des comptes, par le Parquet ou par un ministre, et la date de lecture de l’arrêt.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2695,7 +2624,6 @@ Ratio entre :
 Les cibles fixées pour ce ratio correspondent à des effectifs permettant de prendre en charge la gestion courante des personnels, notamment des magistrats. La cible définie s’inscrit en cohérence avec les valeurs moyennes constatées pour des administrations disposant de populations comparables. Un objectif d’amélioration, s’appuyant notamment sur une efficience accrue des process est retenu pour la période.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 164 Cour des comptes et autres juridictions financières 79 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2732,7 +2660,6 @@ Les cibles fixées pour ce ratio correspondent à des effectifs permettant de pr
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2767,7 +2694,6 @@ Les cibles fixées pour ce ratio correspondent à des effectifs permettant de pr
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 164 Cour des comptes et autres juridictions financières 81 -->
 
 <!-- tableau id=p081-t237 pages=81 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2792,7 +2718,6 @@ Les cibles fixées pour ce ratio correspondent à des effectifs permettant de pr
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2829,7 +2754,6 @@ Le décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 83 -->
 
 <!-- tableau id=p083-t159 pages=83 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -2874,7 +2798,6 @@ En 2014, le plafond d’emplois du programme 164 demeure stable à 1 840 ETPT. L
 - 47,9 ans pour les agents de catégorie A (47,9 ans pour les agents de la Cour et 47,8 ans pour les agents des CRTC) ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - 51,7 ans pour les agents de catégorie B (50,6 ans pour les agents de la Cour et 52,2 ans pour les agents des CRTC) ;
 
@@ -2915,7 +2838,6 @@ Les départs temporaires prévus, notamment par la voie du détachement et de la
 Il est prévu, dans le cadre juridique existant, 179 entrées au total en 2014 (hors promotions internes) dont 77 de catégorie A+ et 102 de catégories A, B et C. L’objectif est de poursuivre en 2014 la relance des recrutements, initiée en 2013, afin de compenser les départs enregistrés en 2012 et en 2013 consécutivement à la réforme des chambres régionales des comptes et de combler des vacances de postes dans la fonction de contrôle en requalifiant les emplois.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 85 -->
 
 Pour les magistrats, les modes de recrutement privilégiés demeurent les sorties de l’ENA, les recrutements au tour extérieur et les détachements entrants. Les magistrats des CRTC peuvent également être recrutés sur concours au titre de l’article L224-1 du code des juridictions financières. Compte tenu du nombre réduit de postes offerts chaque année et de son coût d’organisation, il a été décidé d’organiser ce concours une année sur deux. Le prochain recrutement sur concours interviendra donc au 1er janvier 2015, les épreuves se déroulant au cours du dernier quadrimestre 2014. Recrutements 155 recrutements sont prévus, soit :
 
@@ -2965,7 +2887,6 @@ Les agents de la Cour des comptes figurent sur la ligne « Administration centra
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p086-t133 pages=86 -->
 - **Titre** : Ventilation des ETPT et de la masse salariale par action
@@ -2983,7 +2904,6 @@ Les agents de la Cour des comptes figurent sur la ligne « Administration centra
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 87 -->
 
 <!-- tableau id=p087-t137 pages=87 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3030,7 +2950,6 @@ Le Gouvernement a engagé une négociation avec les organisations syndicales afi
 Le PLF 2014 intègre un montant de 0,3 M€ au titre de la garantie individuelle du pouvoir d’achat.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p088-t135 pages=88 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -3067,7 +2986,6 @@ Le GVT positif moyen prévisionnel des personnels des juridictions financières 
 Le montant de la contribution employeur au compte d’affectation spéciale pensions est de 48,72 M€ dont 48,30 M€ au titre des personnels civils (taux de 74,60 %) et 0,42 M€ au titre des personnels militaires (taux de 126,07 %). Le montant alloué au titre des personnels civils prend en compte le coût de l’intégration future d’agents ne relevant pas du régime des pensions civiles et militaires de l’Etat et actuellement en position de détachement dans les corps des juridictions financières. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires (taux de 5,4 %) est estimé à 3,89 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de l’ordre de 0,37 M€ (taux de 0,5 %).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 89 -->
 
 <!-- tableau id=p089-t150 pages=89 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -3128,7 +3046,6 @@ L’action sociale mise en œuvre dans les juridictions financières couvre nota
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p090-t113 pages=90 -->
 |  | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
@@ -3150,7 +3067,6 @@ L’action sociale mise en œuvre dans les juridictions financières couvre nota
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 91 -->
 
 Le ratio d’efficience bureautique a été établi en prenant en compte :
 
@@ -3169,7 +3085,6 @@ Le ratio d’efficience bureautique a été établi en prenant en compte :
 - de l'offre de formation des personnels nécessitant l'utilisation de postes informatiques dédiés. Le coût bureautique par poste devrait enregistrer une baisse de 6 % par rapport à 2013 en raison de l’approfondissement de la rationalisation de la politique d'achat (recours au marché interministériel) tout en élargissant significativement l'offre de produits et supports aux utilisateurs des juridictions financières.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p092-t170 pages=92 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3204,7 +3119,6 @@ Le ratio d’efficience bureautique a été établi en prenant en compte :
 Au 31 décembre 2012, le montant des engagements non couverts par des paiements, soit 13,88 M€, correspond pour l’essentiel à des contrats de location d’immeubles (9,3 M€), à des prestations de service aux bâtiments pour 1,9 M€ (travaux, entretien, nettoyage, gardiennage), à des opérations d’informatique et de téléphonie (0,52 M€) et à des prestations de certification des comptes (0,11 M€). Le reliquat concerne diverses dépenses de fonctionnement courant. Au 31 décembre 2013, le montant des engagements non couverts par des paiements est estimé à 11,44 M€, dont 4,96 M€ à payer sur l’exercice 2014 (3,16 M€ hors loyers et 1,8 M€ de loyers) et 6,48 M€, correspondant uniquement à des loyers, à payer sur les exercices suivants.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 93 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3244,7 +3158,6 @@ Le montant des crédits attendus au titre de la rémunération de services rendu
 Les autres crédits de fonctionnement ainsi que les crédits d’investissement du programme sont intégralement affectés à l’action n°27.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 22 Contrôle des finances publiques
 
@@ -3285,7 +3198,6 @@ Les chambres régionales et territoriales des comptes exercent les mêmes contr�
 Par ailleurs, la Cour peut exercer des contrôles à l’égard de certains organismes privés. Elle est ainsi chargée de contrôler la conformité aux objectifs affichés de l’emploi des dons collectés par appel à la générosité publique ou ouvrant droit à un avantage fiscal.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 95 -->
 
 ### ACTION n° 24 Evaluation des politiques publiques
 
@@ -3333,7 +3245,6 @@ Lors des contrôles des comptes des comptables publics, la Cour et les chambres 
 Par ailleurs, à l’égard de l’ensemble des gestionnaires, et notamment des ordonnateurs, en cas d’irrégularité ou de faute de gestion, la Cour et les chambres régionales et territoriales des comptes peuvent également saisir toutes les autorités chargées d’exercer des poursuites, parmi lesquelles la Cour de discipline budgétaire et financière ou le juge judiciaire.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 La Cour de discipline budgétaire et financière sanctionne directement les irrégularités ou les fautes de gestion commises par tous les gestionnaires. ACTION n° 27 Pilotage et soutien des juridictions financières
 
@@ -3372,7 +3283,6 @@ Le montant des dépenses de fonctionnement et d’investissement ne tient pas co
 Toutes les dépenses de fonctionnement indivises de la Cour des comptes et des autres juridictions financières sont affectées à cette action, à l’exception des dépenses liées aux marchés conclus dans le cadre de la certification des comptes de l’État et de la sécurité sociale qui sont inscrites sur l’action n° 21.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 97 -->
 
 Il s’agit des dépenses liées à l’immobilier, à l’informatique et aux télécommunications, au fonctionnement courant ainsi qu’aux ressources humaines. Le budget alloué au fonctionnement des services de la Cour et des chambres régionales et territoriales des comptes (CRTC) s’élève à 24,83 M€ en AE et à 26,06 M€ en CP.
 
@@ -3403,7 +3313,6 @@ Le poste « Ressources humaines » (2,34 M€ en CP) regroupe l’action sociale
 Enfin, des recettes à hauteur de 0,02 M€ sont attendues au titre de la vente de biens mobiliers.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Dépenses d’investissement
 
@@ -3428,7 +3337,6 @@ Les dépenses d’investissement programmées en 2014 portent sur :
 0,05 M€ sont inscrits sur le titre 6 afin de financer les cotisations d’adhésion des juridictions financières aux organisations internationales d’institutions supérieures de contrôle.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières ANALYSE DES COÛTS Programme n° 164 99 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3495,7 +3403,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 ANALYSE DES COÛTS PLF 2014 -->
 
 <!-- tableau id=p100-t123 pages=100 -->
 - **Unité** : (en milliers d’euros)
@@ -3546,7 +3453,6 @@ Les six actions de politique publique du programme 164 (n° 21 à 26) reçoivent
 - 2,8 % sur l’action n° 26 (42 ETPT) ; Ces six actions comptent un total de 1 490 ETPT.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières ANALYSE DES COÛTS Programme n° 164 101 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -3565,7 +3471,6 @@ Après ventilation des crédits indirects (55,52 M€) selon la clé déterminé
 - 6,27 M€ pour l’action n° 26. Au niveau du programme, la variation entre les crédits directs et les crédits complets est de +0,62 % : elle correspond au déversement provenant du programme 309 « Entretien des bâtiments de l’État ».
 
 <!-- p. 103 -->
-<!-- entete-page: PROGRAMME 340 -->
 
 # Haut Conseil des finances publiques
 
@@ -3583,7 +3488,6 @@ Après ventilation des crédits indirects (55,52 M€) selon la clé déterminé
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Haut Conseil des finances publiques Programme n° 340 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3608,7 +3512,6 @@ Le HCFP a été installé le 21 mars 2013 et il a rendu son premier avis sur les
 ### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 340 Haut Conseil des finances publiques 105 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3635,7 +3538,6 @@ Source des données : Haut Conseil des finances publiques. Mode de calcul : prop
 La cible retenue reflète la volonté du Haut Conseil des finances publiques d’apporter un concours utile au Gouvernement et au Parlement en se conformant strictement aux délais prévus par la loi organique du 17 décembre 2012.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3660,7 +3562,6 @@ La cible retenue reflète la volonté du Haut Conseil des finances publiques d�
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 340 Haut Conseil des finances publiques 107 -->
 
 <!-- tableau id=p107-t237 pages=107 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3677,7 +3578,6 @@ La cible retenue reflète la volonté du Haut Conseil des finances publiques d�
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3707,7 +3607,6 @@ En 2014, le fonctionnement du Haut Conseil des finances publiques (HCFP) est pou
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 340 Haut Conseil des finances publiques 109 -->
 
 <!-- tableau id=p109-t137 pages=109 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -3752,7 +3651,6 @@ Le plafond d’emplois du programme 340 est fixé pour l’exercice 2014 à 3 ET
 L’action unique « Haut Conseil des finances publiques » du programme 340 comprend 3 ETPT de catégorie A+.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p110-t137 pages=110 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3808,7 +3706,6 @@ Par ailleurs, dans le cadre de la réglementation applicable à leurs statuts re
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 340 Haut Conseil des finances publiques 111 -->
 
 Le montant prévisionnel de la contribution employeur au compte d’affectation spéciale pensions des personnels civils est de 0,1 M€ (taux de 74,60 %).
 
@@ -3837,7 +3734,6 @@ Le montant prévisionnel de la cotisation employeur au Fonds national d’aide a
 Le Haut Conseil des finances publiques est installé au sein des locaux de la Cour des comptes dont les surfaces sont comptabilisées dans les documents budgétaires relatifs au programme 164 « Cour des comptes et autres juridictions financières » : il utilise notamment une salle de réunion pour accueillir les séances de son collège.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p112-t170 pages=112 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3870,7 +3766,6 @@ Le Haut Conseil des finances publiques est installé au sein des locaux de la Co
 Le programme ayant été créé en 2013 (décret d’avance n° 2013-398 du 13 mai 2013), il n’existe pas d’engagements non couverts par des paiements au 31 décembre 2012. Au 31 décembre 2013, le montant prévisionnel des engagements non couverts par des paiements est estimé à 0,03 M€ dont l’essentiel devrait être constitué de prestations d’expertise.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 340 Haut Conseil des finances publiques 113 -->
 
 ### JUSTIFICATION PAR ACTION
 

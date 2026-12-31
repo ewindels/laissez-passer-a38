@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aides à l'acquisition de véhicules propres
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AIDES À L'ACQUISITION DE VÉHICULES PROPRES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aides à l'acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLF 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -110,7 +107,6 @@ Le compte retrace :
 - En dépenses : des contributions au financement de l’attribution d’aides à l’acquisition de véhicules propres ou au retrait de véhicules polluants.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Aides à l'acquisition de véhicules propres Mission 9 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -143,14 +139,12 @@ Le programme 792 « Contribution au financement de l'attribution d'aides au retr
 Le parc automobile français est âgé. Les véhicules les plus anciens, dont les moteurs sont moins performants et qui ne sont pas équipés de dispositifs efficaces de réduction des émissions de particules, sont particulièrement polluants. C'est le cas des 3 millions de véhicules essence datant d'avant 1997 et des 7 millions de véhicules diesel datant d'avant 2006. Au total, ce sont 10 millions de véhicules dont il faut accélérer la mise au rebut. Le renouvellement de ce parc automobile sera un levier essentiel pour améliorer la qualité de l'air et pour réduire les émissions de gaz à effet de serre. Il contribuera aussi à la sécurité routière.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aides à l'acquisition de véhicules propres Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 Afin d'aider les ménages propriétaires de ce type de véhicule à acheter un véhicule moins polluant, le grand plan d'investissement finance depuis 2018 une prime à la transition. Elle permet de remplacer un véhicule essence d’avant 1997 ou diesel d’avant 2001 (2006 pour les ménages non imposables) par des véhicules plus propres (crit’air électrique, 1 ou 2 émettant moins de 117 gCO2/km) ou un scooter électrique. La prime de base de 1 000 € est doublée pour les ménages non imposables. Au vu de la réalisation 2018 beaucoup plus élevée qu’anticipée avec plus de 250 000 bénéficiaires de la prime à la conversion, les caractéristiques des véhicules éligibles à l’achat seront révisées en fonction des résultats atteints au terme des premiers mois de mise en œuvre de ce dispositif rénové.
 
 En 2018, la prime à la conversion bénéficiera à plus de 250 000 ménages. En 2019, l’amélioration de la performance écologique de la prime permettra de conserver un rythme soutenu de demandes compatible avec l’objectif de 500 000 conversions sur la durée du quinquennat. Ce sont 306 M€ qui seront investis en 2019.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Aides à l'acquisition de véhicules propres Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -170,7 +164,6 @@ En 2018, la prime à la conversion bénéficiera à plus de 250 000 ménages. En
 (+ : excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aides à l'acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2019 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -191,7 +184,6 @@ En 2018, la prime à la conversion bénéficiera à plus de 250 000 ménages. En
 Le nouveau barème de malus proposé pour 2019 permet d’équilibrer budgétairement le compte d’affectation spéciale « Aides à l’acquisition de véhicules propres » dit CAS « Bonus-malus », tout en garantissant l’incitation économique à la baisse des émissions de CO2 des véhicules neufs vendus. Des mesures d’amélioration écologique de la prime à la conversion et le maintien d’un bonus à 6 000 € pour les véhicules électriques permettront de concentrer les aides sur le soutien aux véhicules les moins émetteurs de CO2 et de limiter la hausse du malus. L’augmentation des dépenses du CAS « Bonus-Malus » prévue en 2019 (+ 182 M€ par rapport à la LFI 2018) est ainsi financée par une hausse limitée en valeur du barème du malus et par un élargissement de l’assiette de taxation. Ce nouveau barème introduit notamment un malus pour les véhicules émettant de 117 à 119 gCO2/km, alors que ces tranches n’étaient pas taxées en 2018.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 Aides à l'acquisition de véhicules propres RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -207,7 +199,6 @@ Le nouveau barème de malus proposé pour 2019 permet d’équilibrer budgétair
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aides à l'acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -221,7 +212,6 @@ Le nouveau barème de malus proposé pour 2019 permet d’équilibrer budgétair
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 791 -->
 
 # Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres
 
@@ -239,7 +229,6 @@ Le nouveau barème de malus proposé pour 2019 permet d’équilibrer budgétair
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -254,7 +243,6 @@ Le mécanisme incitatif du bonus-malus automobile, décidé dans le cadre du Gre
 ### INDICATEUR 1.1 Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Contribution au financement de l'attribution d'aides à l'acquisition de OBJECTIFS ET INDICATEURS DE PERFORMANCE véhicules propres Programme n° 791 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -295,7 +283,6 @@ Précisions méthodologiques
 Les adaptations continuelles du dispositif de bonus-malus automobile au marché des véhicules neufs ont permis de conserver la tendance à la baisse des émissions de CO2 des véhicules neufs depuis 2008, à hauteur d’environ 4 gCO2/km par an en moyenne. Cependant, en 2018, les émissions moyennes de CO2 des véhicules neufs resteront, en prévision, globalement au niveau de 2017 compte tenu d’une hausse des immatriculations pour les gammes de véhicules les plus polluants. Toutefois, le durcissement du barème du malus en 2019 permettra d'accroître le caractère incitatif du dispositif afin d’obtenir à nouveau une baisse des émissions de CO2.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -320,7 +307,6 @@ Les adaptations continuelles du dispositif de bonus-malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Contribution au financement de l'attribution d'aides à l'acquisition de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES véhicules propres Programme n° 791 19 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -343,7 +329,6 @@ Les adaptations continuelles du dispositif de bonus-malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -356,7 +341,6 @@ Les adaptations continuelles du dispositif de bonus-malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Contribution au financement de l'attribution d'aides à l'acquisition de JUSTIFICATION AU PREMIER EURO véhicules propres Programme n° 791 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -396,7 +380,6 @@ La gestion du dispositif de bonus-malus a été confiée à l’Agence de Servic
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -430,7 +413,6 @@ La gestion du dispositif de bonus-malus a été confiée à l’Agence de Servic
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Contribution au financement de l'attribution d'aides à l'acquisition de JUSTIFICATION AU PREMIER EURO véhicules propres Programme n° 791 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -464,7 +446,6 @@ Le niveau des aides sera maintenu en 2019 par rapport à 2018 :
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 792 -->
 
 # Contribution au financement de l'attribution d'aides au retrait de véhicules polluants
 
@@ -481,7 +462,6 @@ Le niveau des aides sera maintenu en 2019 par rapport à 2018 :
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -490,7 +470,6 @@ Laurent MICHEL Directeur général de l'énergie et du climat Responsable du pro
 De façon complémentaire aux aides définies dans le programme 791, le dispositif de « prime à la conversion » a pour objectif d’accélérer le renouvellement du parc automobile afin de retirer de ce parc les véhicules les plus anciens qui sont aussi les plus polluants. En outre, le dispositif permettra en 2019 de poursuivre la mise en œuvre la prime à la conversion annoncée dans le Plan Climat, au profit des ménages aux revenus modestes. Ce dispositif est actuellement encadré par les articles D 251-1 et suivants du code de l’énergie. Au 1 er janvier 2018, la prime à la conversion a été considérablement élargie conformément aux objectifs du plan Climat. Ainsi, la mise au rebut des véhicules essence immatriculés avant le 1er janvier 1997 ou diesel immatriculés avant le 1er janvier 2006 si le ménage est non imposable (1er janvier 2001 dans les autres cas) permet d’obtenir une prime à la conversion pour l’achat d’un véhicule Crit’Air 0, 1 ou 2, neuf ou d’occasion, essence ou diesel, émettant moins de 130 g CO2/km. Les ménages non imposables bénéficient d’une surprime de 1 000 €. En 2019, la prime à la conversion sera maintenue mais les critères seront révisés afin d’augmenter son efficacité écologique. Au vu de la réalisation 2018 beaucoup plus élevée qu’anticipée avec plus de 250 000 bénéficiaires de la PAC, les caractéristiques des véhicules éligibles à l’achat seront révisées en fonction des résultats atteints au terme des premiers mois de mise en œuvre de ce dispositif rénové. La gestion du dispositifest confiée, comme pour le programme 791, à l’Agence de services et de paiement (ASP), chargée du suivi des dossiers de demandes d’aides dont le financement est pris en charge par le programme 792 de ce compte d’affectation spéciale.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 Contribution au financement de l'attribution d'aides au retrait de véhicules PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 polluants 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -515,7 +494,6 @@ De façon complémentaire aux aides définies dans le programme 791, le disposit
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -538,7 +516,6 @@ De façon complémentaire aux aides définies dans le programme 791, le disposit
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Contribution au financement de l'attribution d'aides au retrait de véhicules PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 polluants 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -551,7 +528,6 @@ De façon complémentaire aux aides définies dans le programme 791, le disposit
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -589,7 +565,6 @@ En 2018, la prime à la conversion bénéficiera à plus de 250 000 ménages. En
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Contribution au financement de l'attribution d'aides au retrait de véhicules JUSTIFICATION AU PREMIER EURO Programme n° 792 polluants 31 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -623,7 +598,6 @@ Totaux 306 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 

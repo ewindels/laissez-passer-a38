@@ -87,7 +87,6 @@ Programme 552 – Dépenses accidentelles et imprévisibles
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -116,7 +115,6 @@ des décrets d’avance
 Depuis l’exercice 2010, la Cour demande que ne soit plus utilisée la dotation pour dépenses accidentelles et imprévisibles pour se soustraire à la procédure des décrets d’avance. Comme ces derniers, les crédits de la mission Provisions doivent répondre aux critères d’imprévisibilité et d’urgence. Selon les travaux parlementaires cependant, d’autres critères les différencient. Tandis que les décrets d’avance peuvent couvrir tout type de dépenses, la mission « Provisions » doit couvrir exclusivement des dépenses de rémunérations décidées tardivement ou des dépenses liées aux calamités ou imprévisibles. En 2012, comme les autres années depuis la mise en œuvre de la LOLF, cette distinction affichée n’est pas mise en œuvre dans les faits et les crédits de la mission « Provisions » sont utilisés largement en dehors de ce cadre.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION PROVISIONS 5 -->
 
 L’absence de doctrine d’emploi, la faiblesse des montants inscrits sur la mission et l’existence d’autres dispositifs permettant de faire face à des dépenses urgentes et imprévues (mise en réserve, auto-assurance) conduisent à s’interroger sur la nécessité de doter la mission.
 
@@ -129,7 +127,6 @@ Si la dénomination des dotations est fixée par la LOLF, celle de la mission r�
 En 2012, la Cour avait formulé deux recommandations : corriger la dénomination de la mission à l’occasion de la prochaine loi de finances ; préciser la doctrine d’emploi des différentes composantes de la mission. Aucune de ces deux recommandations n’a été mise en œuvre. La Cour réitère, en les précisant, ces recommandations.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -140,7 +137,6 @@ La Cour formule deux principales recommandations au titre de l’exercice 2012 :
 -Recommandation n°2 : limiter l’utilisation de la dotation pour dépenses accidentelles de la mission « Provisions » aux situations de calamités ou aux dépenses réellement imprévisibles.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION PROVISIONS 7 -->
 
 # Introduction et présentation de la mission
 
@@ -161,7 +157,6 @@ La gestion de ces dotations relève de la direction du budget, au terme d’une 
 Cette procédure évite donc les consultations préalables prévues par certaines autres procédures d’assouplissement de l’exécution budgétaire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -194,7 +189,6 @@ La Cour avait constaté en 2010, 2011 et 2012 la diminution des crédits de la m
 Cette année encore, la mission Provisions a connu une baisse de 128 M€ en AE (462 M€ contre 334 M€) et en CP (162 M€ contre 34 M€) entre le projet de loi de finances et la loi de finances pour 2013. L’année dernière, la baisse avait été de 145 M€.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION PROVISIONS 9 -->
 
 En effet, dans le cadre de la procédure d'élaboration et d'examen des projets de loi de finances et des projets de loi de programmation des finances publiques, les dotations de cette mission sont susceptibles de comprendre, à titre conservatoire, des crédits visant à être répartis avant le vote définitif de la loi de finances initiale (notamment la « réserve parlementaire » de l’Assemblée nationale et du Sénat).
 
@@ -213,7 +207,6 @@ Le Gouvernement a tenu compte de ces remarques puisqu’il s’est soumis, via l
 La doctrine d’utilisation des crédits de la mission Provisions pour couvrir des besoins en titre 2, en direct comme en 2008 et 2009 ou via un redéploiement en LFR comme en 2012, est peu claire. Selon les rapporteurs des commissions des finances des deux assemblées (première lecture PLF 2010), cette dotation est destinée à faire face à des dépenses de rémunération dont la répartition par programme ne peut être déterminée avec précision au moment du vote des crédits  et qui ne pourraient pas être couvertes par redéploiement au sein de chaque programme, c’est-à-dire « les mesures générales de revalorisation … non connues au moment du vote de la loi de finances en raison du  non achèvement des négociations salariales ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Or, depuis 2008, aucune utilisation n’a répondu à cette définition. Le seul cas qui aurait pu lui correspondre concerne les besoins du ministère de la Défense en 2012  mais, la dotation  n’ayant pas de crédits, le besoin a été couvert, en LFR, par des annulations de crédits de la dotation pour dépenses accidentelles et imprévisibles. On peut se demander si les modalités de recours à la dotation « rémunérations », telles qu’elles étaient prévues par le législateur organique et par les rapporteurs des commissions des finances du PLF 2010, conservent toujours leur pertinence. La direction du Budget considère plus prudent de conserver cette dotation dans l’hypothèse où une mesure générale en matière de rémunération serait engagée par le Gouvernement dans des délais qui ne permettraient pas de procéder à la répartition par programme de son impact dès le dépôt du projet de loi de finances au Parlement.
 
@@ -228,7 +221,6 @@ Dans un contexte où les administrations sont appelées à rationaliser leur loc
 Ce décuplement fait suite à une insuffisance de crédits constatée en 2011. Le ministère de l’intérieur avait dû reloger une partie de son personnel, le bâtiment de la rue Nélaton nécessitant d’importants travaux de remise aux normes. La nouvelle prise à bail de 256 M€ en AE devait intervenir dès juin 2011. Ces AE ont finalement été ouvertes lors de la 1ère loi de finances rectificative.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION PROVISIONS 11 -->
 
 ### B - La gestion des crédits en cours d’exercice
 
@@ -239,7 +231,6 @@ Alors qu’en 2011, 33 % seulement avaient été consommés, le taux de consomma
 Les écarts entre les consommations de crédits et la dotation initiale sont inhérents au caractère imprévisible de ces dépenses, confirmé par la forte variabilité de leurs montants d’une année à l’autre.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t203 pages=12 -->
 - **Titre** : Tableau n°2 : Crédits ouverts et consommés depuis 2006 sur la dotation pour dépenses accidentelles et imprévisibles (en M€)
@@ -280,7 +271,6 @@ Quatre mouvements réglementaires ont ainsi été effectués à partir de la dot
 - le décret n° 2012-1024 du 4 septembre 2012, publié au Journal officiel du 6 septembre 2012, a ouvert 109 M€ en autorisations d’engagement uniquement au profit du programme Moyens mutualisés des administrations déconcentrées de la mission Direction de l’action du Gouvernement. Ce décret est destiné à engager l’acquisition, par la voie d’un contrat de crédit-bail, de l’immeuble Le Ponant (15ème arrondissement de Paris) occupé par les services de la Préfecture de la région Ile-de-France. Cette opportunité ne pouvait être anticipée au stade de la préparation et du vote de la LFI 2012.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION PROVISIONS 13 -->
 
 Par ailleurs, la troisième loi de finances rectificative pour 2012 n° 2012-1510 en date du 29 décembre 2012 a annulé 18 M€ en AE et en CP sur la mission Provisions, afin de contribuer à garantir le paiement de la solde du mois de décembre des personnels militaires de la mission Défense.
 
@@ -295,7 +285,6 @@ Les annulations de crédits de la mission Provisions n’ont pas excédé le mon
 En 2011, hors décrets non publiés, aucun crédit de paiement n’avait été utilisé sur la dotation pour dépenses accidentelles et imprévisibles. Seuls deux décrets non publiés allouant des crédits de paiement aux fonds spéciaux de 11,28 M€, avaient été pris, les rapports de motivation des décrets étant couverts par le « secret défense ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ## II - Régularité
 
@@ -316,7 +305,6 @@ On peut relever toutefois que ni la lettre de la loi organique ni sa confirmatio
 C’est pourquoi, pour restreindre explicitement le champ de la mission Provisions aux imprévisibilités les plus manifestes, lors de la discussion du projet de loi de finances initiale pour 2008, le ministre du Budget, des Comptes publics et de la Fonction publique s’était engagé  à «réserver l’utilisation de la provision pour dépenses accidentelles et imprévisibles aux seules dépenses présentant un caractère d’urgence et résultant de la survenance d’aléas climatiques et sanitaires».
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION PROVISIONS 15 -->
 
 Or, les utilisations en 2012 de la dotation pour dépenses accidentelles et imprévisibles, pour l’acquisition urgente d’immeubles en crédit-bail ou pour corriger les effets d’un dysfonctionnement informatique, sont éloignées de la lettre de l’article 7-I-1 de la LOLF qui exige une réelle imprévisibilité. La saisie des opportunités immobilières ou la réparation de dégâts des pannes de progiciel ne relèvent pas de cette définition.
 
@@ -331,7 +319,6 @@ Ce travail n’a pas été mené. Au stade de la budgétisation annuelle ou plur
 [^1]: 1 Rapport sur les résultats et la gestion budgétaire de l’État pour l’exercice 2006, p. 135. 2 Rapport sur les résultats et la gestion budgétaire de l’État pour l’exercice 2007, p. 153. 3 Rapport sur les résultats et la gestion budgétaire de l’Etat pour l’exercice 2010
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La direction du Budget estime qu’il n’est pas utile de lever ces ambiguïtés sur la doctrine d’emploi des crédits de la mission, d’une part parce que « le législateur organique a ainsi entendu laisser un pouvoir d’appréciation au Gouvernement dans l'emploi de ces fonds, tout en l’encadrant, dans le but de répondre efficacement à des situations urgentes» et d’autre part parce que « le Parlement est pleinement informé de ce traitement différencié entre budgétisation et gestion et n’a jamais formulé de critiques à cet égard ».
 
@@ -346,7 +333,6 @@ L’absence de doctrine d’emploi, la faiblesse des montants inscrits sur la mi
 La dénomination de la mission ne résulte que de la loi de finances, et non de la LOLF. Elle emprunte un terme défini en comptabilité générale et notamment s’agissant de l’Etat par la norme n° 12 relative aux « provisions pour risques et charges, les dettes non financières et les autres passifs » comme lié à l’existence simultanée d’une « obligation de l’État vis-à-vis d’un tiers », d’une « sortie certaine ou probable de ressources sans contrepartie attendue pour l’État », et d’une « évaluation fiable du montant de l’obligation ». Aucune des deux dotations de la mission ne peut répondre à cette définition.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION PROVISIONS 17 -->
 
 A la suite d’un débat nourri depuis 2009 entre la Cour et la direction du Budget sur l’opportunité d’un changement de nom4 et sur les dénominations possibles (« réserves », « dotations globales »,…), elles sont arrivées à un accord sur le terme « crédits non répartis ». Cet intitulé ne souffre aucune ambiguïté à l’inverse des termes « réserve » et « dotation » qui auraient pu créer des confusions avec, d’une part, les réserves de précaution et de budgétisation et la réserve parlementaire et, d’autre part, avec les dotations aux pouvoirs publics.
 
@@ -365,7 +351,6 @@ Ce changement d’intitulé étant toutefois conditionné à l’avis préalable
 [^4]: 4 D’après la direction du Budget, dans la mesure où les provisions pour risques ou pour charges ne constituent pas des données budgétaires mais une notion comptable bien distincte, la dénomination Provisions ne crée pas de confusion quant à la doctrine d’emploi de ces crédits.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La commission des finances de l’Assemblée nationale n’a toutefois pas présenté un tel amendement en cours de débat parlementaire. L’intitulé de la mission demeure donc inchangé. La direction du Budget estime d’ailleurs que ce changement de dénomination enverrait un mauvais signal en laissant croire qu’il existerait un droit à répartition de ces crédits.
 

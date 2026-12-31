@@ -56,7 +56,6 @@ Député
 ____
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages INTRODUCTION — p. 9
@@ -86,7 +85,6 @@ ____
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
     - 1.– Les Recherches scientifiques et technologiques pluridisciplinaires (programme 172) — p. 31
@@ -123,7 +121,6 @@ ____
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
   - B.– LE RÔLE POSITIF DES FONDATIONS DE RECHERCHE — p. 52
@@ -160,7 +157,6 @@ ____
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 AMENDEMENTS ADOPTÉS PAR LA COMMISSION....................................................................    81
 
@@ -181,7 +177,6 @@ Des autres programmes de la mission, quatre font l’objet du rapport spécial d
 Quant aux programmes 150  Formations supérieures et recherche universitaire et 231  Vie étudiante, ils font l’objet du rapport spécial de M. Laurent Hénart relatif à l’Enseignement supérieur (doc. AN n° 276, annexe n° 34).
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 Observations du Rapporteur spécial
 
@@ -202,7 +197,6 @@ La loi du 10 août 2007 relative aux libertés et responsabilités des universit
 L’effort poursuivi en direction des jeunes chercheurs parait, lui aussi, essentiel à travers la revalorisation des allocations de recherche et la montée en charge du contingent de monitorats d’initiation à l’enseignement supérieur. Mais cet effort devra être encore prolongé si l’on veut porter notamment le taux des doctorants à l’objectif prévu (2 % au lieu de 1,2 % aujourd’hui).
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 Notre pays se situe en bonne place de la recherche mondiale par sa dépense nationale de recherche qui progresse régulièrement, et par son effectif de chercheurs qui a cru de 3 % par an en moyenne depuis 2000. Pourtant, notre pays connaît une régression en termes de publications et d’indice d’impact, qui relève surtout d’un problème culturel et d’un manque d’incitations à publier. Le passage à la gestion par la performance devrait remédier à cette lacune, car les indices de publication et de citation figurent en bonne place parmi les outils de mesure de la performance, pour la plupart des programmes de la mission. Toutefois, votre Rapporteur spécial a pu constater pendant ses auditions que les gestionnaires de programme comme ceux des organismes semblent encore peu motivés par la mise en œuvre de ces objectifs, et ne semblent pas disposer de leviers pour conduire les équipes et les chercheurs à progresser dans ce domaine. Il conviendrait pourtant de trouver les motivations nécessaires pour progresser, car il s’agit d’un élément au moins aussi important que les moyens et les effectifs consacrés.
 
@@ -215,7 +209,6 @@ La France prend une part active à tous les niveaux de la recherche européenne 
 Votre Rapporteur spécial tient à souligner que si l’évaluation des équipes et des personnes est très présente, même si elle doit être améliorée, dans certains domaines de la recherche scientifique, comme le domaine de sciences exactes, elle est moins développée en revanche dans le domaine des sciences humaines et sociales, voire inexistante dans certains cas. Il serait souhaitable que la Cour des comptes consacre une enquête sur les modalités d’évaluation actuelle des unités et des chercheurs en sciences humaines et sociales, tant dans les établissements d’enseignement supérieur que dans les organismes ; il importe en effet de voir de quelle manière les nouveaux modes d’évaluation peuvent leur être appliqués.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 # INTRODUCTION
 
@@ -236,7 +229,6 @@ Les dépenses fiscales supplémentaires s’élèvent ainsi à 455 millions d’
 Le présent projet de loi de finances prolonge ainsi en l’amplifiant la programmation définie par la loi de programme pour la recherche du 18 avril 2006, puisque l’enveloppe de crédits de la mission relevant de cette programmation passe de 19 437 millions d’euros en 2007 à 20 345 millions d’euros en crédits de paiement à structure constante, soit une augmentation de 906 millions d’euros, très au-delà de la progression de 559 millions d’euros prévue par la loi.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 Ce projet de budget s’inscrit également dans la perspective de la stratégie de Lisbonne, les États membres de l’Union européenne s’étant engagés à porter leur effort national de recherche à 3 % du produit intérieur brut d’ici à 2010.
 
@@ -245,7 +237,6 @@ Certes, le ratio de la dépense intérieure de recherche et développement par r
 Votre Rapporteur spécial émet ici le vœu de voir la politique de la recherche bénéficier d’un vrai quinquennat : c'est-à-dire d’une stabilité des objectifs (définis notamment par la loi de programme pour la recherche de 2006 et par la loi sur les universités de 2007), d’une stabilité des responsables tant au niveau ministériel que dans les organismes, d’une stabilité des dispositifs adoptés (ainsi le crédit d’impôt recherche réformé) enfin pour que les acteurs de la recherche puissent se les approprier. Une réelle progression de la dépense de recherche mais aussi de l’efficacité de notre recherche est possible : elle exige une volonté maintenue et un approfondissement de certaines évolutions, ainsi que votre Rapporteur spécial le précisera.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 I.– UN BUDGET QUI S’INSCRIT DANS L’OBJECTIF D’ÉLEVER LA DÉPENSE
 
@@ -289,7 +280,6 @@ Le tableau suivant montre la progression de la dépense nationale de recherche, 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 Depuis 1995, la part des entreprises dans le financement national de la recherche dépasse celle des administrations. En 2006, les entreprises contribuent à la DNRD à hauteur de 55 %, les administrations de 44 % et les associations d’environ 1 %. À partir de 2005, et ce pour la première fois depuis 2001, la part des entreprises dans le financement de la recherche augmente par rapport aux administrations et, dans une moindre mesure, aux associations.
 
@@ -325,7 +315,6 @@ Le tableau suivant présente les indicateurs de l’effort de recherche des prin
 Cette érosion de la part de la recherche dans le PIB se manifeste également aux États-unis. En revanche, le Japon et l’Allemagne parviennent à accroître leur effort de recherche de manière telle que la progression de celle-ci suit l’évolution du PIB.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 3.– La France au sixième rang mondial pour l’effectif de chercheurs
 
@@ -354,7 +343,6 @@ b) La comparaison des effectifs de chercheurs est favorable à notre pays
 En 2004, notre pays employait plus de 200 000 chercheurs en équivalent temps plein ; ce qui, selon les dernières estimations, la place au sixième rang mondial, loin derrière les États-Unis (1 335 000 chercheurs), la Chine (926 000 chercheurs) et le Japon (677 000 chercheurs).
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Cependant, au sein de l’Union européenne, la France occupe la deuxième position, derrière l’Allemagne (271 000 chercheurs) mais devant le Royaume-Uni (158 000) et l’Espagne (101 000).
 
@@ -389,7 +377,6 @@ Lorsque le nombre de chercheurs est rapporté à la population active, la France
 On notera que la proportion de chercheurs du secteur privé est beaucoup plus faible en France (53 %) qu’aux États-Unis, où elle s’élève à 80 %, au Japon (67 %) en Allemagne (60 %). C’est sur cette donnée que se situe notre marge de progression, et le Gouvernement en tient bien compte en s’efforçant d’encourager la recherche privée.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 4.– Le maillon faible : la part des publications des chercheurs et laboratoires français
 
@@ -404,7 +391,6 @@ Comme l’illustre le tableau suivant, la France a vu sa part de publications, t
 Le tableau suivant montre la régression de la part mondiale de la France en matière de publications.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 <!-- tableau id=p016-t101 pages=16 -->
 - **Titre** : PRODUCTION DE LA FRANCE ET ÉVOLUTIONS 2001-2005, PAR DISCIPLINE
@@ -431,7 +417,6 @@ Le ministère de la Recherche fait valoir que l’érosion de la part mondiale d
 On observe toutefois que la culture de la publication n’est pas également présente dans tous les domaines et chez toutes les équipes de recherche. Les incitations à publier et à faire connaître les résultats des travaux de recherche sont souvent très faibles voire nulles en termes de promotion, de carrière, de récompense ou de financement. Certains domaines des sciences humaines et sociales en sont une illustration regrettable. La comparaison faite plus haut par les services du ministère avec la Grande-Bretagne passe sous silence le fait que l’évaluation des organismes, des équipes et des chercheurs est beaucoup plus poussée dans ce pays, et que le renouvellement des crédits est notamment lié à la réalisation de bons indices de publication et de citation.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 Le passage à la gestion par la performance donne une chance de remédier à cette lacune, et l’on constate en effet que les indices de publication et de citation figurent en bonne place parmi les outils de mesure de la performance, pour la plupart des programmes de la mission. Toutefois, les auditions faites par votre Rapporteur spécial montrent que les gestionnaires de programme comme ceux des organismes semblent encore peu motivés par la mise en œuvre de ces objectifs, et ne semblent pas disposer de leviers pour faire conduire les équipes et les chercheurs à progresser dans ce domaine.
 
@@ -450,7 +435,6 @@ Depuis 1965, neuf prix ont été attribués à des Français dans des matières 
 Votre Rapporteur spécial souligne que Yves Chauvin a reçu le prix Nobel de Chimie en 2005 et que Albert Fert, avec Peter Grünberg, a reçu le prix Nobel de physique en 2007.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 B.– LA RECHERCHE PRIORITAIRE AU SEIN DU BUDGET 2008
 
@@ -465,7 +449,6 @@ Le présent projet de loi de finances prévoit une progression des moyens consac
 Le tableau suivant montre la progression de la part des crédits de la recherche au sein du budget de l’État.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 ÉVOLUTION DE LA PART DU BCRD (PUIS DE LA PART RECHERCHE DE LA MIRES) AU SEIN
 
@@ -493,7 +476,6 @@ Une modification intervient au sein de la mission pour accompagner la montée en
 Enfin, à la suite de la réorganisation des ministères réalisée le 31 mai 2007, les crédits de fonctionnement et de communication de l’administration centrale du ministère de l’enseignement supérieur et de la recherche, dont l’essentiel figurait en 2007 au programme 214 Soutien à la politique de l’éducation nationale, sont regroupés en 2008 sur le programme 172. Ces crédits s’élèvent à 7,13 millions d’euros.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 2.– La progression des crédits de base liée aux gains de productivité
 
@@ -516,7 +498,6 @@ Des mesures interviendront en faveur des jeunes chercheurs :
 - le relèvement du dispositif des conventions de recherche pour les techniciens supérieurs (CORTECHS), pour lesquels 300 nouvelles entrées sont prévues ;
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 - la consolidation du contingent annuel de 800 postes de post-doctorant appelle une augmentation de 1,7 million d'euros pour une enveloppe de 28 millions d'euros ;
 
@@ -541,7 +522,6 @@ La montée en charge des appels à projet et des financements incitatifs devrait
 Le budget d’intervention de l’Agence nationale de la recherche serait porté à 955 millions d’euros, soit une progression de 130 millions d'euros. Ces crédits supplémentaires permettront à l’Agence d’accroître à nouveau le montant global de ses appels à projets d’une part, et d’augmenter le dispositif du « préciput » qui prévoit le versement à l’organisme dans lequel le porteur du projet exerce ses fonctions d’une partie du montant des aides allouées par l’Agence dans le cadre de la procédure d’appel d’offres.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Est prise en compte l’augmentation des engagements de l’État pour le financement d’équipements scientifiques dans le cadre des contrats de plan État-régions 2007-2013 : les crédits passeront de 205 à 271 millions d'euros. Enfin, le budget d’intervention de l’Agence OSEO Innovation bénéficiera de 60 millions d'euros de crédits supplémentaires pour être porté à 220 millions d'euros.
 
@@ -558,7 +538,6 @@ Dans le même esprit, l’aspiration de l’INSERM, selon son ancien président 
 Par ailleurs, une évaluation des équipes publiques de recherche dans un cadre ouvert serait instaurée, avec des conséquences opérationnelles dans l'attribution des moyens. Il s’agirait de privilégier la concentration de l’effort de recherche sur quelques grands secteurs particulièrement porteurs d'avenir, notamment la santé, les technologies de l'information et de la communication, les nanotechnologies, l'énergie et le développement durable.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 L’encouragement de l'effort de recherche et d'innovation dans les entreprises, et notamment les PME, devra être développé par une politique active de dépôt de brevets et la création d'entreprise au sein des universités par un dispositif de zone franche fiscale. Certains campus universitaires (en particulier le plateau de Saclay, considéré comme « grand chantier ») pourraient être identifiés et promus campus de réputation mondiale, et la création de campus de réputation européenne dans les régions serait systématiquement encouragée.
 
@@ -567,7 +546,6 @@ Cet effort passerait également par la révision des conditions de l'emploi scie
 Ces nouvelles orientations conduisent à s’interroger sur les modalités de pilotage de la politique publique de recherche.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 II.– LE PILOTAGE DE LA POLITIQUE PUBLIQUE DE LA RECHERCHE
 
@@ -590,7 +568,6 @@ L’un des éléments forts de cette évolution réside dans la mise en place de
 Les crédits de l’ANR poursuivent leur montée en puissance, bien que l’on soit encore loin de la répartition financement des projets / financement des structures en vigueur chez nos concurrents. La part respective de ces deux modes de financement peut certes être discutée. L’affinement du mécanisme du préciput répond dans une bonne mesure aux préoccupations des gestionnaires des structures (grands organismes et universités).
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 Une autre partie du débat réside dans la place que la fonction d’agence de moyens pourrait prendre au sein des grands organismes de recherche. Sous l’impulsion de son dernier président, M. Bréchot, l’INSERM a engagé ce type d’évolution, ainsi qu’on vient de le voir.
 
@@ -615,7 +592,6 @@ L’activité de l’agence revêt deux formes :
 Le tableau suivant présente la répartition des autorisations d’engagement entre les thèmes d’appels à projet de 2005 à 2007. L’ANR réserve une part significative de ses crédits au financement de projets non thématiques, principalement à travers le programme dit « Blanc » doté de 124,70 millions d’euros en 2007.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 <!-- tableau id=p027-t096 pages=27 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENT DE L’ANR (SUBVENTION DE L’ÉTAT)
@@ -648,7 +624,6 @@ Le projet type financé en 2006 dure 35,5 mois, rassemble 3,1 partenaires et bé
 Votre Rapporteur spécial approuve l’ouverture du processus de sélection des dossiers à des personnalités étrangères ou en provenance du secteur industriel. Cette ouverture participe en effet à l’impartialité et à la neutralité du processus de sélection. Il estime que la concentration des moyens doit se poursuivre, le montant moyen de l’aide accordée par partenaire étant encore assez basse. Il convient d’éviter autant que possible le saupoudrage des moyens.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 Il souligne que l’agence devrait simplifier et harmoniser les procédures de soumission de projets afin d’éviter qu’elles ne mobilisent trop longuement les chercheurs ; elle pourrait aussi permettre la présentation sommaire du projet ainsi que l’autorisent les autres agences étrangères comparables.
 
@@ -721,7 +696,6 @@ Universités
 Le nombre de projets impliquant au moins une entreprise progresse, en passant de 383 en 2005 à 413 en 2006, soit une proportion de 25,6 %. Ainsi, sur les 620,5 millions d’euros consacrés aux appels à projets, 111,8 millions, soit 18 %, bénéficient à des entreprises, ce qui représente une progression de 18,7 millions par rapport à 2005. La part des PME est encore limitée à 7,8 %.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 Au total, environ 300 PME ont été soutenues chaque année, avec un fort taux de renouvellement. Par ailleurs, 10 % de ces PME reçoivent plus d’un financement car elles participent à plusieurs projets.
 
@@ -742,7 +716,6 @@ Votre Rapporteur spécial approuve pleinement la montée en puissance du finance
 Il tient à rappeler que la précédente tentative d’imprimer un caractère incitatif au financement de la recherche avait échoué, car le Fonds national de la science, comme le fonds de la recherche technologique avaient été victimes au premier plan des gels et annulations budgétaires, empêchant cette expérience de prendre l’ampleur nécessaire.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 4.– La progression du « préciput »
 
@@ -763,7 +736,6 @@ La responsabilité de gestion du préciput doit être confiée aux établissemen
 Le préciput engagé au titre de 2007 devrait atteindre 48,4 millions d’euros.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 B.– LA PRÉSENTATION DES PROGRAMMES DE LA MISSION
 
@@ -790,7 +762,6 @@ En structure courante, le total des crédits du programme est de 5 004,6 million
 La répartition par EPST privilégie les priorités nationales, à poursuivre (sciences et technologies de l’information et de la communication, sciences du vivant) ou à développer (nanosciences, recherches sur la fusion, environnement et développement durable). Les emplois sont affectés prioritairement et significativement, par chaque établissement, aux centres, laboratoires ou équipes de recherche participant aux pôles de compétitivité retenus par le Comité interministériel de l’aménagement du territoire.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 La prise en compte des extensions en année pleine des créations d’emplois de 2007 représente un solde global de 469,5 ETPT supplémentaires (dont 90,7 pour les chercheurs, 255,8 pour les ingénieurs, techniciens et administratifs (ITA) et 123 pour les contrats à durée déterminée de haut niveau). On rappellera qu’ont été créés cette année, au 1er octobre, 121 postes de chercheurs, 341 de ITA et 164 contrats de haut niveau.
 
@@ -815,7 +786,6 @@ Notre système public de recherche souffre d’une valorisation insuffisante de 
 Les coûts et bénéfices des brevets déposés par les EPST sont présentés dans le tableau ci-dessous, qui réunit des données portant sur les trois dernières années connues.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 <!-- tableau id=p033-t083 pages=33 -->
 - **Titre** : COÛTS ET BÉNÉFICES DES BREVETS DÉPOSÉS PAR LES EPST
@@ -843,7 +813,6 @@ La Cour rappelle qu’en 2000, deux comités interministériels font des STIC, a
 Cependant, note la Cour, « l’effort se relâche. Les instances de veille et de suivi voient leurs travaux suspendus ou perturbés par de longues périodes d’attente du décret de renouvellement. Le département spécialisé créé quelques années plus tôt au CNRS est supprimé. Les crédits incitatifs sont en décrue significative dès 2003 et asséchés en 2004 ; les réseaux de recherche et d’innovation technologiques, au centre du dispositif des STIC, sont contraints à l’inaction. La priorité STIC semble perdue de vue. De récentes publications attestent de la persistance du retard français au risque de gaspiller les fonds publics importants investis dans ce secteur. »
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Certes, des perspectives plus favorables ont été ouvertes en 2005 et 2006, mais la Cour considère qu’elles laissent des questions en suspens : la place et le rôle d’une nouvelle instance de suivi stratégique dédiée aux STIC ; l’articulation des différentes sources de financement ; enfin, la nécessité de disposer d’instruments d’évaluation de cette politique.
 
@@ -860,7 +829,6 @@ Enfin, la Cour consacre un développement au problème du financement dans la du
 À travers cette étude, la Cour aborde les questions liées aux jeunes chercheurs et à leur carrière. Est relevée la déficience des outils de suivi de l’emploi scientifique : les sources d’informations sont hétérogènes et il est difficile de les réunir sous forme d’agrégats. L’harmonisation des données suppose une réflexion sur la convergence des systèmes d’information des organismes, sujet de grande ampleur pour lequel la définition d’un cadre de cohérence a été entreprise.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 Enfin, la valorisation est jugée insuffisante. L’imbrication de multiples structures de valorisation liées aux unités mixtes de recherche est source d’un manque d’efficacité, l’activité de valorisation doit être restructurée dans un cadre mutualisé, des procédures efficaces d’évaluation des coûts complets doivent être élaborées, enfin la vision stratégique d’ensemble en matière de valorisation dans les établissements est à construire, afin que chaque établissement puisse identifier les instruments les plus adaptés à ses projets.
 
@@ -883,7 +851,6 @@ b) Les priorités pour 2008
 Les lignes de force sont de préserver la présence nationale et européenne dans l’espace, porteur d’enjeux de souveraineté, de contribuer à notre développement économique par des activités à haute valeur ajoutée, de permettre, enfin, le développement de la recherche scientifique et technologique au meilleur niveau international dans des secteurs clés comme les sciences de la Terre et de l’Univers.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 Dans un contexte de maîtrise des dépenses publiques spatiales en Europe, qui limite les perspectives pour lancer de nouveaux grands programmes de développement, les pouvoirs publics et l’industrie spatiale française et européenne doivent impérativement coopérer pour assurer notre présence sur le marché commercial des services de lancement et des satellites de télécommunications spatiales.
 
@@ -900,7 +867,6 @@ Ce programme s’inscrit dans le cadre de la mise en œuvre de la stratégie de 
 Le programme 192 est reconduit en crédits de paiement à 576,47 millions d’euros, mais bénéficie d’une enveloppe supplémentaire de 53 millions d’euros, soit une dotation de 697,32 millions d’euros. Il s’agit pour le Gouvernement de marquer la forte priorité pour le financement de la recherche industrielle et de l’innovation, en particulier dans le cadre des pôles de compétitivité.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 Cette enveloppe supplémentaire serait affectée à hauteur de 40 millions d’euros à la poursuite de la montée en charge des financements incitatifs du Fonds de compétitivité des entreprises (porté à 431 millions d’euros) et à hauteur de 3 millions d’euros à une augmentation des moyens d’Oséo-Innovation en faveur des PME situées dans les zones de recherche des pôles. Le dispositif de la Jeune entreprise innovante est corrélativement augmenté à 115 millions d’euros au lieu de 105 en 2007.
 
@@ -927,7 +893,6 @@ La dotation demandée pour le Centre national d’études spatiales (CNES) s’�
 La répartition des crédits entre les actions est la suivante :
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 RÉPARTITION DES CRÉDITS ENTRE LES ACTIONS
 
@@ -964,7 +929,6 @@ En 2008, les crédits budgétaires demandés sur ce programme atteindront, hors 
 Cet effort budgétaire concernera particulièrement les opérateurs de la culture scientifique et technique : la Cité des sciences et de l’industrie et le Palais de la découverte.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Le budget destiné à la Recherche culturelle et culture scientifique se répartit comme suit (en crédits de paiement) :
 
@@ -991,7 +955,6 @@ Aujourd’hui, le ministère de la Culture considère important que le Palais de
 Après une année record en 2005 avec 3,2 millions de visiteurs, la Cité des sciences et de l’industrie a conforté en 2006 ses bons résultats avec 3,055 millions de visiteurs (dont 2,249 millions de visiteurs payants), soit la deuxième meilleure fréquentation enregistrée depuis sa création en 1986. Le site Internet a également poursuivi sa progression avec 6,9 millions de visiteurs, en hausse de 16 % par rapport à 2005. Pour 2007, la Cité prévoit une fréquentation consolidée, à hauteur de 2,9 millions de visiteurs dont 1,58 million de visiteurs payants.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 En 2008, la Cité compte continuer à proposer au public une offre diversifiée. La satisfaction de ses visiteurs a progressé en 2006, et 77 % des visiteurs attribuent à leur visite une note supérieure ou égale à 8/10, soit 5 points de plus qu’en 2005.
 
@@ -1018,7 +981,6 @@ Cependant, la dotation destinée à l’enseignement supérieur privé pour 2008
 Il convient de rappeler que le contrat signé entre le ministère de l’Agriculture et de la pêche et les établissements en 2003 prévoyait pour les cinq années suivantes un accroissement de la contribution de ce ministère en contrepartie du développement des activités de recherche de ses établissements, du recrutement de chercheurs et de doctorants. Les établissements ont investi pour répondre à ces demandes, et participent aujourd’hui à sept pôles de compétitivité, ce qui atteste de la réussite de leur investissement tant dans les hommes que dans les moyens de recherche.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 Or l’engagement de l’État n’a pas été pleinement tenu, ce qui a donné lieu à un retard cumulé de 3,75 millions d’euros à la fin 2007. Cette dette pourrait s’alourdir de 1,6 million d’euros supplémentaire si la dotation prévue était maintenue alors que l’administration elle-même avait estimé l’application du contrat à 24 millions d’euros pour 2008.
 
@@ -1052,7 +1014,6 @@ En équivalents temps-plein de recherche, les enseignants-chercheurs représente
 Il convient de souligner que la population scientifique connaîtra entre 2007 et 2012 des taux de départs à la retraite très élevés, concernant 20 % de cette population, soit près de 16 000 personnes ; ce qui correspond à un taux de départ de 3,3 % et à 2 600 personnes par an.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Pour les organismes de recherche, on n’observe pas, au contraire des universités, de taux de départ très variables entre disciplines. Les disciplines les plus touchées par les départs à horizon 2011 sont les sciences humaines et sociales et la médecine. La physique, la chimie et les sciences de l’univers ne connaissent pas dans les EPST de mouvement de départs massifs entre 2007 et 2011, alors que c’est le cas dans les universités.
 
@@ -1071,7 +1032,6 @@ En ce qui concerne les personnels de recherche, la Cour a constaté des insuffis
 Un certain nombre de réponses ont été apportées par le ministère. La nouvelle direction générale de la recherche et de l’innovation (DGRI) mise en place en mai 2006 s’est dotée d’une direction de la stratégie, et au sein de celle-ci d’un bureau de l’emploi scientifique, notamment chargé d’élaborer les outils de gestion prévisionnelle à moyen et long terme des personnels de recherche. La direction de la stratégie conduit une réflexion sur les missions et métiers des chercheurs, afin d’en anticiper les évolutions, de pouvoir redéployer les compétences en fonction des nouvelles priorités de la recherche, et de préparer les futurs recrutements dans un contexte de départs en retraite importants.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 La loi de programme pour la recherche du 18 avril 2006 a prévu un rapport sur la gestion prévisionnelle des emplois. La DGRI a mis en œuvre la préparation d’un bilan annuel de l’emploi des personnels de la recherche dans les secteurs public et privé, ainsi qu’un premier état indicatif et prévisionnel des recrutements de personnels pour 2008. Celui portant sur 2007 n’avait pas été produit.
 
@@ -1088,7 +1048,6 @@ Cette évolution est à relier avec l’activité contractuelle des organismes e
 En 2005, le rapport d’activité de l’ANR indique que les contrats représentaient 4 500 hommes par an, soit 1 500 contrats à durée déterminée de 3 ans. Pour 2006, l’estimation est de plus de 1 600 contrats de 3 ans. Sur la base de ces deux premières années, l’ANR estime que les crédits permettent de financer environ un contrat de trois ans par projet.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 L’effectif des personnels dits vacataires, recrutés pour des besoins ponctuels, ou des besoins liés à des renforts occasionnels dans les EPST, exprimé en équivalents temps plein travaillé, représente 800 ETPT. Au cours de l’année 2006, plus de 4 600 agents vacataires sont intervenus pour des missions de très courte durée pour le compte des EPST.
 
@@ -1105,7 +1064,6 @@ La loi de programme pour la recherche comporte de nouvelles mesures incitatives 
 La loi relative aux libertés et aux responsabilités des universités de 2007 encourage également les échanges entre le monde universitaire et les organismes. Elle comporte ainsi plusieurs dispositions : possibilité pour les chercheurs d’être élus présidents d’université, participation des chercheurs et des ITA des établissements publics à caractère scientifique et technique (EPST) aux instances des universités qui les hébergent, et surtout possibilité de moduler les services des enseignants-chercheurs. Cette mesure, qui devrait concerner prioritairement les jeunes enseignants-chercheurs les plus féconds en recherche, pourrait permettre à ceux-ci de bénéficier de conditions de travail comparables à celles dont ils bénéficieraient dans un EPST.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 Cependant, il conviendra d’attendre pour prendre la mesure de l’impact de ces réformes sur la réalité de la mobilité, traditionnellement extrêmement limitée : 130 détachements et mises à disposition de la recherche vers l’enseignement supérieur en 2006, et 39 mouvements en sens inverse.
 
@@ -1128,7 +1086,6 @@ Les accueils de chercheurs étrangers s’inscrivent, pour partie, dans des acti
 Le programme d’accueil des chercheurs de haut niveau permet d’accueillir dans les EPST 635 chercheurs confirmés étrangers ou français sur des emplois de contractuels pour une durée maximale de cinq ans. Les directeurs d’organismes de recherche considèrent que cette durée, si elle correspond à certains besoins, ne les satisfait pas tous : le recours à des contrats de droit public, à durée indéterminée, devrait être prévu afin de permettre aux organismes de recruter, en fonction des besoins, des chercheurs étrangers de haut ou très haut niveau, par exemple.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 La procédure d’accueil de chercheurs post-doctorants permet d’engager dans les laboratoires de recherche français, sur les crédits de la recherche universitaire, de jeunes scientifiques étrangers en position post-doctorale sur une période d’un an éventuellement renouvelable six mois. Lancée en 1999, cette possibilité permet chaque année l’accueil de 200 jeunes chercheurs. La loi de finances pour 2007 a financé à hauteur de 4,2 millions d’euros la création de 100 post-doctorats qui viennent s’ajouter aux 700 déjà financés dans les organismes de recherche. L’ensemble représente 9 000 mensualités pour un montant de 27,8 millions d’euros.
 
@@ -1151,7 +1108,6 @@ a) Les réseaux thématiques de recherche avancée
 Les réseaux thématiques de recherche avancée (RTRA) sélectionnés sont au nombre de treize, couvrant l’ensemble des disciplines depuis les mathématiques jusqu’aux sciences humaines, et sont répartis équitablement entre la région parisienne et les autres régions.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 L’ensemble des RTRA sélectionnés concerne environ treize mille personnes (ou plus) dont cinq mille neuf cents chercheurs et enseignants-chercheurs permanents. La taille varie d’un RTRA à l’autre, principalement en fonction des disciplines, allant d’un peu plus de deux cents personnes à plus de mille. N’ont été retenues pour faire partie des RTRA que les équipes les mieux classées par les différents organes d’évaluation.
 
@@ -1170,7 +1126,6 @@ b) Les pôles de recherche et d’enseignement supérieur
 La loi de programme du 18 avril 2006 sur la recherche, en créant les pôles de recherche et d’enseignement supérieur (PRES), a créé un nouvel outil de mutualisation des activités et moyens de recherche pour une dynamique dont les effets se sont traduits en projets concrets.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 Neuf projets structurants ont été retenus, parmi lesquels se trouvent des sites universitaires et scientifiques de tout premier ordre. On en citera quelques uns : « Aix-Marseille université » réunissant les trois universités d’Aix-Marseille ; « Nancy Université » regroupant les universités Nancy I et 2 et l’INP ; « Paris Est Université », regroupant L’École nationale des ponts et chaussées, l’université de Marne la Vallée, l’université Paris 12 Val-de-Marne, l’école supérieure d’ingénieurs en électronique et électrotechnique (ESIEE) et le Laboratoire central des ponts et chaussées ou encore « Université européenne de Bretagne » : les universités de Rennes 1, 2, Bretagne occidentale, Bretagne Sud, l’Agrocampus de Rennes, l’INSA de Rennes, l’antenne de l’ENS Cachan, l’ENST Bretagne et l’ENSC Rennes.
 
@@ -1187,7 +1142,6 @@ Les écoles doctorales évaluées dans le cadre de la première vague sont au no
 L’évaluation des unités de recherche a été conduite, pour la première vague, selon les modalités de fonctionnement antérieures à la création de l’AERES ; le rendu des évaluations réalisées par la MSTP se fera sous la responsabilité de l’Agence.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 Pour la vague suivante, toutes les unités de recherche feront l’objet d’une évaluation in situ par l’agence. L’évaluation devrait porter sur une moyenne de 1 000 unités par an.
 
@@ -1200,7 +1154,6 @@ L’agence disposait pour 2007 d’un budget de 7,73 millions d’euros, dont 2,
 Votre Rapporteur spécial tient à souligner que l’évaluation est très présente, même si elle doit être améliorée, dans certains domaines de la recherche scientifique, tel par exemple le domaine des sciences exactes. Elle est beaucoup plus nouvelle dans le domaine des sciences humaines et sociales, tant dans l’enseignement supérieur que dans les organismes : il serait souhaitable que la Cour des comptes consacre une enquête sur les modalités par lesquelles les établissements, unités et chercheurs sont évalués dans ces domaines, afin de voir de quelle manière les modes d’évaluation peuvent s’y appliquer.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 III.– L’ENCOURAGEMENT À LA RECHERCHE PRIVÉE
 
@@ -1225,7 +1178,6 @@ Il existe aujourd’hui 71 pôles, dont 6 mondiaux et 10 à vocation mondiale. L
 Des contributions financières importantes des collectivités territoriales de tous niveaux (régions, départements et communautés d'agglomérations) viennent abonder tant le fonctionnement des pôles que leurs projets de R&D, soutenus par le Fonds unique interministériel.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 <!-- tableau id=p052-t096 pages=52 -->
 - **Titre** : BILAN DE L’AIDE AUX PROJETS DES PÔLES DE COMPÉTITIVITÉ
@@ -1256,7 +1208,6 @@ Ce dispositif s’est déployé au cours des deux dernières années et a attein
 D’un point de vue quantitatif, une dynamique s’est instaurée, qui s’est traduite par la création de vingt nouvelles fondations d’utilité publique dans le domaine de la recherche dont la dotation a été constituée conjointement par les acteurs privés et par le compte d’affectation spéciale ; huit fondations existantes ont également reçu un appui financier.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 Au total 110 millions d’euros auront été financés sur le compte d’affectation spéciale, 40 millions d’euros ayant été par ailleurs consacrés sur ce fonds à la voiture propre, et ils auront permis de mobiliser 125 millions d’euros privés.
 
@@ -1273,7 +1224,6 @@ Le label Carnot a été créé dans le cadre du pacte pour la recherche de 2006.
 En 2006, 20 structures ont ainsi été « labellisées », et ont reçu 35,3 millions d’euros d’abondement par l’ANR. En 2007, 13 autres structures sont « labellisées », le financement prévu par l’agence étant de 60 millions d’euros par an.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 D.– LA FISCALITÉ : DES RÉFORMES À L’IMPACT ENFIN PERCEPTIBLE
 
@@ -1294,7 +1244,6 @@ a) L’impact du crédit d’impôt recherche sur la recherche des entreprises
 L’évaluation de l’impact du crédit d’impôt recherche (CIR) a longtemps été insuffisante, et son caractère très tardif la prive partiellement de son utilité, ainsi l’enquête effectuée en 2005 n’a pu prendre en compte les conséquences de la réforme de 2004, et la nouvelle enquête commencée en 2006 et poursuivie en 2007 n’est pas achevée et ne donne que peu d’éléments pour prendre position sur l’actuelle réforme. Un rapport au Parlement a été présenté en septembre, mais sans apporter d’éléments plus précis.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 <!-- tableau id=p055-t132 pages=55 -->
 - **Titre** : ÉVOLUTION DU CIR DE 2002 À 2005 (DERNIER EXERCICE FISCAL CONNU)
@@ -1324,7 +1273,6 @@ La réforme prévoit les mesures suivantes :
 - suppression de la part en accroissement ;
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 - majoration du taux du crédit d’impôt jusqu’à 50 % pour les entreprises qui en bénéficient pour la première fois et pour celles qui n’en ont pas bénéficié depuis cinq ans.
 
@@ -1347,7 +1295,6 @@ En ce qui concerne les PME, les conséquences concrètes de la réforme seraient
 - pour les entreprises âgées de 2 à 4 ans : le système nouveau est moins avantageux puisque le crédit d’impôt se limite à 30 % de la dépense de recherche, au lieu de 50 % de la progression.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 Cette réforme semble plus favorable aux entreprises matures qu’aux jeunes sociétés en croissance de moins de cinq ans pour lesquelles la prise en compte du taux de croissance de la dépense de R&D dans le calcul du CIR compensait avantageusement les faibles volumes investis.
 
@@ -1372,7 +1319,6 @@ Cette mesure, créée en 2004, vise à apporter un soutien significatif aux jeun
 Le statut de JEI permet à l’entreprise de bénéficier d’avantages fiscaux (exonération totale des bénéfices pendant 3 ans, suivie d’une « exonération de 50 % pendant 2 ans) et d’exonérations sociales (exonération de cotisations patronales pour les chercheurs, techniciens, gestionnaires de projets de R&D, juristes chargés de la protection industrielle et personnels chargés des tests pré-concurrentiels).
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 Cette mesure a rencontré un vif succès auprès des entreprises innovantes, en particulier des plus jeunes. À fin 2006, les exonérations de charges sociales ont concerné 1 695 entreprises et près de 9 500 emplois impliqués dans la recherche. Elles représentent environ 87 millions d'euros d’exonérations de charges sociales. La mesure est en cours d’évaluation, avec des résultats attendus pour la fin de l’année 2008.
 
@@ -1391,7 +1337,6 @@ Prenant ces considérations en compte, le gouvernement a décidé d'encourager l
 Ainsi, la loi de finances pour 2007 a introduit la possibilité de bénéficier de l’avantage fiscal « Madelin » pour les investissements effectués au travers d’une holding. De manière concrète, cette disposition permet à un couple de déduire de ses impôts 25 % des montants investis dans des PME dans la limite de
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 40 000 euros. Cette disposition est maintenant élargie aux investissements effectués au travers de holdings constituées sous forme de SA et SAS et soumises au régime d'imposition de droit commun.
 
@@ -1414,7 +1359,6 @@ L’agence a connu une forte progression de son activité, parallèlement, elle 
 L’Agence de l’innovation industrielle a été créée fin 2005, avec pour mission de soutenir des projets de taille importante (de 20 millions d’euros à plusieurs centaines de millions d’euros), apportant une rupture technologique et visant des produits ou services déterminés. L’agence intervient en assumant une partie du risque financier, pour inciter les entreprises à orienter leur R&D vers des produits de haute technologie. La taille des projets soutenus et les modalités d’aide font de l’AII un dispositif de soutien à l’innovation complémentaire des autres structures.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Pour l’année 2006, première année de plein exercice, le conseil de surveillance de l’AII a donné son accord à 12 programmes mobilisateurs d’innovation industrielle (PMII), proposant des aides de 727 millions d’euros, dont 292 millions d’avances remboursables.
 
@@ -1431,7 +1375,6 @@ Le Gouvernement a décidé le rapprochement la fusion de l’AII et du groupe OS
 Votre Rapporteur spécial s’interroge cependant sur la rapidité avec laquelle ce projet de fusion intervient, alors que l’AII n’a été mise en place que fin 2005, et que son premier bilan se révèle positif.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 IV.– LA NÉCESSAIRE ARTICULATION ENTRE RECHERCHE NATIONALE ET
 
@@ -1454,7 +1397,6 @@ Les deux tiers des financements se répartissent parmi les six pays qui forment 
 La France arrive en troisième position avec 2 milliards d’euros, soit près de 13 %, derrière l’Allemagne avec 2,9 milliards d’euros, soit 18 % et le Royaume Uni avec 2,26 milliards d’euro, soit 14 %.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 Les 7 424 participations françaises sélectionnées représentent 11 % du total ce qui la place encore en troisième position derrière l’Allemagne avec 9 846 participations, soit 14 % et le Royaume Uni avec 8 077 participations, soit 12 %.
 
@@ -1475,7 +1417,6 @@ Le nouveau Conseil européen de la recherche (CER) est appelé à financer les m
 Le Conseil a lancé en 2007 un appel à projet ciblé sur les jeunes chercheurs, dans l’objectif d’accorder 150 à 200 bourses. La réception de 9 000 dossiers en réponse montre la forte demande d’une évaluation de la grande science académique au niveau européen. Un financement européen de la science de très haut niveau constituerait une évolution positive.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 Le mécanisme financier de partage des risques (Risk Sharing Finance Facility – RSFF) est un instrument soutenu par la France et destiné à couvrir une partie du risque financier pris par la Banque européenne d’investissement (BEI) dans ses opérations de prêts à des projets de R&D. Cette « facilité recherche » bénéficiera d’un budget pouvant atteindre un milliard d’euros sur l’ensemble de la période, après une première phase au cours de laquelle seront engagés environ 500 millions d’euros et une évaluation à mi-parcours.
 
@@ -1500,7 +1441,6 @@ Ainsi, le sixième PCRD a soutenu 56 projets intégrés et 21 réseaux d’excel
 Les équipes nationales ont ainsi réussi à développer leur stratégie de recherche en génomique en participant à plusieurs projets intégrés et réseaux d’excellence de très haut niveau.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 La Commission européenne a mis en place l’instrument des ERA Nets, où les crédits européens prennent en charge les frais d’animation et de coordination alors que les États financent des appels à projets communs. Les ERA Nets, qui sont un instrument de coordination des programmes nationaux de recherche (2 à 3 millions d’euros chacun), ont mis beaucoup plus de temps à démarrer mais ils s’affirment désormais comme un outil essentiel de la recherche européenne.
 
@@ -1521,7 +1461,6 @@ B.– LA NÉCESSITÉ D’UNE MEILLEURE ARTICULATION ENTRE INSTRUMENTS DE RECHERC
 On peut regretter que dans bien des cas, recherche nationale et recherche européenne n’aient pas trouvé une plus grande cohérence. Certes, la recherche européenne, et notamment les outils du PCRDT, est à la confluence de systèmes de recherche dont la genèse et l’organisation sont très différents d’un pays à l’autre. Les duplications n’en sont pas moins nombreuses. Ainsi :
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 - l’Agence nationale de la recherche, ses équivalents britanniques ou allemands, et le nouveau Conseil européen de la recherche (CER), tous fondés sur le principe de l’appel à projet. On notera toutefois que les projets retenus par l’ERC sont d’un volume plus important et qu’ils tendent à privilégier à la fois les jeunes chercheurs et la recherche fondamentale. En termes de simplicité administrative, la comparaison des dossiers d’appel d’offre paraît à l’avantage de l’ERC ;
 
@@ -1534,7 +1473,6 @@ Au-delà, l’un des faits importants résidera peut-être dans l’affirmation 
 Ce n’est qu’à l’échelle de l’Europe, et autour d’un nombre plus ouvert de priorités que cette contradiction pourrait être surmontée. Les discussions actuellement en cours sur Galiléo – et qui mettent en jeu financement communautaire, transfert de ressources inutilisées sur d’autres budgets, et principe intergouvernemental du juste retour – sont bien au cœur de cette problématique. On doit souhaiter qu’elles aboutissent positivement et ouvrent ainsi de nouveaux champs d’action.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 V.– L’EXÉCUTION DES CRÉDITS DE LA RECHERCHE EN 2006
 
@@ -1557,7 +1495,6 @@ En 2006, les crédits votés en loi de finances initiale pour l’ensemble de la
 Pour mieux appréhender l’exécution des crédits consacrés à la recherche, on isolera les crédits de l’ensemble des programmes à l’exception du programme 150 Formations supérieures et recherche universitaire et du programme 231 Vie étudiante. Les crédits des onze programmes restants en 2006, uniquement dédiés à la « recherche », représentent 8 874,73 millions d’euros d’autorisations d’engagement et 8 816,92 millions d’euros de crédits de paiement.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 Toujours pour les programmes « recherche » de la mission, le montant des crédits ouverts après annulations et ouvertures de crédits a représenté 10 110,92 millions d’euros en autorisations d’engagement et 9 889,50 millions d’euros en crédits de paiement.
 
@@ -1574,7 +1511,6 @@ Les emplois autorisés des programmes recherche de notre périmètre (ETPT port�
 La consommation des ETPT des organismes est dans l’ensemble proche de la prévision : le CNRS affiche par exemple une légère sur–consommation par rapport au plafond d’emplois, l’INSERM une sous-consommation.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 Le recours à la fongibilité ne s’exerce pas dans les programmes ici analysés. En effet, les ETPT étant présents dans le budget de l’opérateur et non dans le budget de l’État, on se trouve en pratique avec un seul titre de crédits par programme, voire deux : le titre 3 ou le titre 6. La fongibilité au sens de la LOLF ne trouve donc pas sa place, la seule fongibilité possible consistant en redéploiements d’un opérateur à l’autre. La fongibilité essentielle s’exerce au sein des budgets des établissements.
 
@@ -1595,7 +1531,6 @@ Préconisation n° 3 : La justification des crédits par action pourrait inclure
 En ce qui concerne la gestion de la réserve de précaution, le rapport de performance ne permet guère de percevoir les conséquences des mesures d’annulation de crédits sur les actions en cours ou à entreprendre.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 Préconisation n° 4 : Pour chaque programme, préciser les modalités de gestion de la réserve de précaution en cours d’année, les mouvements de dégel éventuels ainsi que la destination des crédits dégelés.
 
@@ -1614,7 +1549,6 @@ Entre 2006 et 2007, la progression des dépenses globales des EPST et EPIC finan
 Bien que marginale (1,6 %), la part des crédits incitatifs connaît une croissance plus importante que le reste des dépenses. Ces actions passent de 72,5 millions d’euros en 2006 à 109 millions d’euros en 2007. Il est à noter que la quasi-totalité des actions incitatives relève des EPST plutôt que des EPIC.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 La situation des fonds de roulement des EPST et des EPIC est la suivante :
 
@@ -1653,7 +1587,6 @@ Les GIP (IPEV, CNRG et Genopole) font ainsi l’objet d’une mise en réserve c
 À l’exception de l’ANRS, exemptée de toute mise en réserve, les fondations (Instituts Pasteur de Paris et de Lille, Instituts Pasteur du réseau international, institut Curie, CEPH), les associations (CIRM, CIMPA, CEPREMAP) et les organisations internationales (CERN, EMBL, EMBC, CIRC, ESO, CEPMMT, ITER-France) sont soumises à une mise en réserve correspondant à 5 % du montant prévu en loi de finances initiale.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 Enfin, les crédits d’intervention du programme 172 sont soumis à régulation à hauteur de 5 % des crédits ouverts. Les crédits disponibles s’élèvent à 3 788,8 millions d’euros.
 
@@ -1668,7 +1601,6 @@ La gestion de 2006 a montré que la libération des crédits gelés et les déci
 * *     *
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 # EXAMEN EN COMMISSION
 
@@ -1685,7 +1617,6 @@ Votre Rapporteur spécial a présenté deux amendements visant à étendre aux o
 (1) http://www.assemblee-nationale.fr/13/budget/plf2008/commissions_elargies/cra/C003.asp l’étranger. Votre Rapporteur spécial a retiré ces deux amendements en proposant l’adoption d’une observation par laquelle « la Commission, soucieuse que les grands organismes aient, comme les universités depuis la loi du 10 août 2007, la possibilité d’élargir leur recrutement, notamment en direction des chercheurs étrangers de haut niveau ou des chercheurs qu’il paraîtrait souhaitable de faire revenir dans notre pays, demande que le Gouvernement étudie une réforme du recrutement des chercheurs afin d’offrir une alternative adaptée entre le contrat sur convention de recherche souvent trop court et l’emploi statutaire ».
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 La Commission a adopté cette observation.
 
@@ -1704,7 +1635,6 @@ La Commission a adopté cet amendement.
 M. Laurent Hénart, Rapporteur spécial, a présenté un amendement proposant d’isoler au sein du programme Vie étudiante, dans l’action Aides indirectes, les crédits correspondant aux opérations de logement, soit 20 millions d’euros en autorisations d’engagement et 4 millions d’euros en crédits de paiement. Il s’agit de garantir les montants consacrés au logement étudiant dans les contrats de plan État-régions.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 La Commission a adopté cet amendement.
 
@@ -1723,14 +1653,12 @@ Après l’adoption des six amendements de crédits nos II-134, II-132, II-121, 
 * *     *
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 # OBSERVATION ADOPTÉE PAR LA COMMISSION
 
 La commission des Finances, soucieuse que les grands organismes aient, comme les universités depuis la loi du 10 août 2007, la possibilité d’élargir leur recrutement, notamment en direction des chercheurs étrangers de haut niveau ou de chercheurs qu’il paraîtrait souhaitable de faire revenir dans notre pays, demande que le Gouvernement étudie une réforme du recrutement des chercheurs afin d’offrir une alternative adaptée entre le contrat sur convention de recherche souvent trop court et l’emploi statutaire.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 Article 46
 
@@ -1759,7 +1687,6 @@ Des contributions financières importantes des collectivités territoriales de t
 Le Gouvernement prévoit la progression des activités des pôles, qui après une phase de préparation et de lancement, devraient atteindre leur « vitesse de croisière » en 2008. Il y a donc lieu de prévoir une dotation plus importante en 2008 pour accompagner cet essor et respecter les engagements de l’État, formulés dans les conventions signées avec les pôles.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 En outre, cinq nouveaux pôles ont été « labellisés » en 2007, ce qui conduit à prévoir un financement supplémentaire qui leur sera destiné.
 
@@ -1772,7 +1699,6 @@ Les crédits inscrits pour 2008 à l’action 3 du programme Recherche industrie
 Sur la proposition de votre Rapporteur spécial, votre Commission a adopté cet article, sans modification.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 Article 47
 
@@ -1805,14 +1731,12 @@ En 2006, plus de 1 700 entreprises ont bénéficié d’exonérations pour plus 
 Le présent article prévoir deux améliorations du dispositif. Il s’agit d’abord de modifier les modalités de calcul des dépenses de recherche en excluant des charges totales de l’entreprise les impôts et taxes, dépenses qui pénalisent les JEI dégageant des résultats positifs. Ensuite, il est prévu de pouvoir réintégrer dans le dispositif une entreprise qui aurait été momentanément exclue pour non respect des critères. Ces améliorations devraient bénéficier à environ 3 % de jeunes entreprises innovantes supplémentaires, pour un coût de 3 millions d’euros.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 La dotation prévue à l’action 2 du programme Recherche industrielle prévoit une montée en puissance du dispositif des jeunes entreprises innovantes, passant de 105 millions d’euros à 115 millions d’euros pour 2008. Un montant de 7 millions d’euros est prévu pour accompagner l’entrée de nouvelles entreprises dans le dispositif, auquel s’ajoute le montant de 3 millions d’euros lié à l’aménagement du dispositif indiqué ci-dessus.
 
 Conformément à la proposition de votre Rapporteur spécial, votre Commission a adopté cet article, sans modification.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 AMENDEMENTS ADOPTÉS PAR LA COMMISSION
 
@@ -1851,7 +1775,6 @@ Mission Recherche et enseignement supérieur Modifier ainsi les autorisations d'
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 Amendement n° II-121 présenté par M. Daniel GARRIGUE, Rapporteur spécial au nom de la commission des Finances et M. Michel BOUVARD :
 
@@ -1883,7 +1806,6 @@ Article 33
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 Amendement n° II-133 présenté par M. Daniel Garrigue, Rapporteur spécial au nom de la commission des Finances :
 
@@ -1894,7 +1816,6 @@ Est créé un article L.421–1 bis dans le code de la recherche ainsi rédigé 
 * *     *
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 AMENDEMENT NON ADOPTÉ PAR LA COMMISSION
 
@@ -1907,7 +1828,6 @@ Est créé un article L 431 – bis dans le Code de la recherche ainsi rédigé 
 * *     *
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 ANNEXE : LISTE DES AUDITIONS RÉALISÉES PAR VOTRE RAPPORTEUR SPÉCIAL
 
@@ -1944,7 +1864,6 @@ Ministère de l’Enseignement supérieur et de la recherche :
 - M. Gilles Bloch, directeur général de la recherche et de l’innovation, responsable du programme Recherche scientifique et technologiques pluridisciplinaires et du programme Recherche spatiale
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 - M. Philippe Pujes, chargé du programme Recherche spatiale
 

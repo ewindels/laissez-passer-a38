@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -93,7 +92,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -104,7 +102,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -137,7 +134,6 @@ Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -160,7 +156,6 @@ La LFI 2009 prévoyait une augmentation de 11 M€ par rapport à la LFI 2008, s
 La recette constatée en 2009 (110,6 M€) est inférieure de 2,9 M€ aux prévisions de la LFI. Si le chiffre d’affaire des exploitations s’est maintenu à un bon niveau au premier semestre 2008, il s’est ensuite dégradé au cours du second semestre.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -184,7 +179,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -200,7 +194,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -221,7 +214,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 775
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 Développement et transfert en agriculture Programme n° 775 15 -->
 
 ### PROGRAMME 775
 
@@ -238,7 +230,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -267,7 +258,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 ### INDICATEUR 1.1 Nombre d’engagements formalisés portant sur une démarche d’agriculture durable
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 Développement et transfert en agriculture CRÉDITS DU PROGRAMME Programme n° 775 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -306,7 +296,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -337,7 +326,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 Développement et transfert en agriculture CRÉDITS DU PROGRAMME Programme n° 775 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -357,7 +345,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -386,7 +373,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 775 Développement et transfert en agriculture 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -407,7 +393,6 @@ Action n°01 (99,81%)
 Action n°02 (0,19%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -440,7 +425,6 @@ Il consulte également :
 - les services du ministère, qui élaborent la politique de développement agricole et rural et contrôlent la pertinence des projets au regard des orientations définies.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 775 Développement et transfert en agriculture 23 -->
 
 ### Actions :
 
@@ -457,7 +441,6 @@ ACTION n° 01 : Développement et transfert
 ACTION n° 02 : Fonction support
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -496,14 +479,12 @@ L’objectif principal du programme vise à fournir aux agriculteurs les éléme
 Si l’estimation de la « réalisation 2009 » de l’indicateur 1.1 se confirme, elle montrera une poursuite de l’augmentation du nombre des « engagements formalisés portant sur une démarche d’agriculture durable » entre 2008 et 2009 de 4,5 %. Cette augmentation est bien moins importante que celle observée entre 2007 et 2008 qui était de l’ordre de 80 % en raison du renouvellement en 2008 de nombreux engagements quinquennaux, dont notamment la PHAE.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 775 Développement et transfert en agriculture 25 -->
 
 On observe toutefois une augmentation plus faible que prévue du nombre des contrats agro-environnementaux. C’est en effet la prévision des mesures agro-environnementales (MAE), sans doute trop ambitieuse, qui explique que l’estimation 2009 soit inférieure de 6 % aux prévisions.
 
 Si cette tendance se confirme, il faudrait revoir la cible 2011 légèrement à la baisse avec un nombre d’engagements de l’ordre de 175 000 comme prévu dans le RAP 2008 et non pas de 180 000 comme indiqué dans le PAP 2009.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -526,7 +507,6 @@ Si cette tendance se confirme, il faudrait revoir la cible 2011 légèrement à 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 27 -->
 
 <!-- tableau id=p027-t184 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -568,7 +548,6 @@ Si cette tendance se confirme, il faudrait revoir la cible 2011 légèrement à 
 75 % des crédits de paiements ont été versés sur des autorisations d’engagement de l’année. Les 25 % restants correspondent à des engagements non couverts par des CP au 31/12/2008 (appels à projets lancés les années précédentes, programmes pluriannuels des instituts techniques).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -617,7 +596,6 @@ En 2009, les programmes pluriannuels établis avec Coop de France ont mobilisé 
 Coop de France coordonne l'action des fédérations régionales des coopératives. Coop de France a également signé un contrat d’objectifs dont 2009 marque la première année d’application. Ses actions de conseil (conception d’outils méthodologiques, organisation d’évènements) sont orientées sur l’amélioration de l’efficience des intrants, la prévention et la maîtrise des risques, le développement de l’agriculture biologique, la maîtrise de l’énergie et la valorisation de la biomasse, l’accompagnement des projets de qualification et de certification des exploitations, le développement d’approches de conseil global.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 29 -->
 
 D’autres organismes nationaux à vocation agricole (ONVAR) sont intervenus pour 3 164 021 €  en AE et 3 207 932 € en CP.
 
@@ -655,7 +633,6 @@ Ces crédits ont financé les frais de logistique inhérents à la gestion et à
 # PROGRAMME 776
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 Recherche appliquée et innovation en agriculture Programme n° 776 31 -->
 
 ### PROGRAMME 776
 
@@ -672,7 +649,6 @@ Ces crédits ont financé les frais de logistique inhérents à la gestion et à
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -697,7 +673,6 @@ Le programme  « Recherche appliquée et innovation en agriculture » est charg�
 - des indicateurs de réalisation ont été identifiés et validés. Ils permettront de vérifier la qualité des actions réalisées dans le cadre du contrat d'objectifs et, pour les instituts, d'évaluer leurs propres activités. Ainsi, sous l'impulsion du MAAP, l’ACTA tend à permettre une meilleure insertion des ITA dans l’espace européen de la recherche. Des partenariats et des échanges avec des homologues européens des ITA se développent, par exemple dans les domaines de l’arboriculture, de l’agriculture biologique ou du lin. De même, les partenariats mis en place respectivement dans le cadre des UMT et RMT sont clairement identifiés dans chacune des opérations de recherche des programmes. Ces nouveaux instruments issus de la loi d’orientation du 5 janvier 2006 pour favoriser l’innovation par le décloisonnement entre les acteurs de la recherche, de la formation et du développement, sont désormais bien valorisés par les ITA, qui les utilisent de manière privilégiée pour coordonner leurs activités et lancer de nouveaux projets en commun. Les partenariats auxquels participent les ITA favorisent les échanges avec les acteurs de la recherche publique (INRA, Cemagref), avec les agences (ADEME, AFSSA) et avec des établissements de l'enseignement agricole (en particulier pour ces derniers, dans les domaines de l’élevage, des grandes cultures, de la viticulture et de l’agriculture biologique).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 776 Recherche appliquée et innovation en agriculture 33 -->
 
 Enfin, des partenariats sont également recherchés (avec Météo France et Spot Image) dans la perspective de mettre en place d'une part un réseau d'avertissements aux agriculteurs concernant les risques d'apparition de pathologies sur la végétation et d'autre part un dispositif permettant de suivre l'évolution de l'état des cultures sur les parcelles pour optimiser les interventions. S’agissant des appels à projets, deux opérations ont été organisées en 2009 :
 
@@ -727,7 +702,6 @@ L’objectif est d’entreprendre des actions de recherche encourageant la prise
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -766,7 +740,6 @@ L’objectif est d’entreprendre des actions de recherche encourageant la prise
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 Recherche appliquée et innovation en agriculture CRÉDITS DU PROGRAMME Programme n° 776 35 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -795,7 +768,6 @@ L’objectif est d’entreprendre des actions de recherche encourageant la prise
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p036-t236 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -817,7 +789,6 @@ L’objectif est d’entreprendre des actions de recherche encourageant la prise
 (*) y.c. FDC et ADP
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 Recherche appliquée et innovation en agriculture CRÉDITS DU PROGRAMME Programme n° 776 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -846,7 +817,6 @@ L’objectif est d’entreprendre des actions de recherche encourageant la prise
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -867,7 +837,6 @@ Action n°01 (99,54%)
 Action n°02 (0,46%)
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 776 Recherche appliquée et innovation en agriculture 39 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -902,7 +871,6 @@ ACTION n° 01 : Recherche appliquée et innovation
 ACTION n° 02 : Fonction support
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -935,7 +903,6 @@ On observe également que les projets présentés en lien avec une UMT ou un RMT
 2008 et 2009 sont les deux années pour lesquelles les outils UMT et RMT étaient effectivement constitués et opérationnels pour présenter des projets de recherche à l’appel à projets du programme 776. Au regard de ces deux années, le pilotage du programme va chercher à développer encore la qualité des travaux conduits dans ce cadre et vise des valeurs pour l’indicateur du programme 776 de l’ordre de 64 à 66 % pour les prochaines années. La cible indiquée ici pour 2011 avait été établie sur la base des réalisations 2006 et 2007 (respectivement 36,9 % et 34 %), alors que la plupart des RMT n’étaient pas encore constitués.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -958,7 +925,6 @@ On observe également que les projets présentés en lien avec une UMT ou un RMT
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p042-t180 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1001,7 +967,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2009 est de 30 
 - 19 443 378 € pour les projets antérieurs à 2009.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1046,7 +1011,6 @@ Le programme de développement agricole et rural des instituts techniques a perm
 Dans le cadre de l'action « Améliorer l’efficience des intrants », le réseau des ITA a mis en œuvre les actions suivantes : évaluation indépendante des intrants proposés par l’agrofourniture, optimisation d’itinéraires techniques, mise au point d’outils d’aide à la décision. Dans le cadre de l’action « Concevoir des systèmes optimisant les ressources propres de l’exploitation », les ITA ont mis l’accent sur la connaissance des pratiques des agriculteurs au travers d’observatoires (réseaux d’élevage, réseaux de parcelles, enquêtes auprès d’agriculteurs) et la mise au point de systèmes de production. Enfin, un investissement significatif a été réalisé sur l’action « Développer l’agriculture biologique ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 L’action « Mobiliser les ressources génétiques animales et végétales » a permis d’évaluer et d’intégrer les innovations génétiques pour améliorer les productions, que ce soit d’un point de vue sanitaire, de production ou de qualité. Les projets concernant la protection des plantes ont été développés dans le cadre de l’action « Maîtrise des bioagresseurs ». Les travaux conduits visent à mieux comprendre la biologie des bioagresseurs, à développer des modèles de prévision et des outils d’aide à la décision ainsi qu’à mettre au point de nouveaux moyens de lutte efficaces. L’action « Créer les outils de prévention et de maîtrise des risques sanitaires, économiques, environnementaux » inclut la participation à la mise en place du réseau de biovigilance, la maîtrise des risques sanitaires et environnementaux. L’action « Préserver la santé et améliorer le bien-être des animaux » a fait l'objet d'un effort significatif de tous les ITA de l'élevage.
 
@@ -1082,7 +1046,6 @@ Le règlement de l'appel à projets qui précisait qu'une enveloppe de 1 M€  �
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 45 -->
 
 Il convient de noter que 11 637 € en AE et CP ont été exécutés à tort en dépenses pour immobilisations corporelles de l’État et non en dépenses de fonctionnement autres que celles de personnel.
 

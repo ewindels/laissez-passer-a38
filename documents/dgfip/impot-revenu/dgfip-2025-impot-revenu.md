@@ -46,7 +46,6 @@ La CEHR, incluse ici dans le périmètre de l’IR et reclassée dans le « hor
 La CDHR, depuis 2025, vise à assurer une imposition minimale de 20 % du revenu des foyers les plus aisés (environ 14 000 foyers concernés) [encadré 2]. La CDHR s’élève à 0,6 Md€ (+0,7 point de pourcentage à la croissance de l’IR net).
 
 <!-- p. 2 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
 
 Les RICI accordés s’élèvent à 20 Md€, soit une hausse de 0,7 % (contribution de -0,2 point de pourcentage). Le reste des contributions à l’évolution de l’IR net (-0,1 point de pourcentage) est composé d'une variété de petites impositions (par exemple : la taxe des agents généraux d’assurance, l’impôt sur les revenus perçus avant ou après expatriation) [encadré 3].
 
@@ -71,7 +70,6 @@ Note : Les données présentées ici sont celles indiquées sur les déclaratio
 En 2025, les foyers fiscaux déclarent un revenu net total de 1 553 Md€ (+0,7 %) dans un contexte d’inflation limitée (+0,9 %) en comparaison des quatre années précédentes (+3,4 % en moyenne annuelle). La structure du revenu net total demeure stable : il est composé principalement des traitements et salaires (TS), pour 61 %, et des pensions et rentes, pour 27 %.
 
 <!-- p. 3 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
 
 Ces différents types de revenu ont contribué dans des proportions variables à la progression du revenu total [tableau 1]. Les TS ont augmenté de 15 Md€ en 2025, soit une hausse de 1,6 % qui contribue à 1,0 point de pourcentage à la croissance du revenu total. A titre de comparaison, la masse salariale du secteur privé a évolué de 1,9 % en 2025 (Urssaf) et celle du secteur public de 0,8 % (Insee). Les pensions et rentes ont augmenté de 13 Md€ (contribution de 0,8 point), soit une progression de 3,3 %, deux fois plus rapide que celle des TS.
 
@@ -104,7 +102,6 @@ Enfin, la baisse des revenus fonciers s’explique principalement par un montant
 (*) Ce sont les revenus issus d'activités exercées de façon irrégulière ou inhabituelle générant peu de recettes, par exemple : la location temporaire et ponctuelle de bien meublé. Lecture : Les traitements et salaires représentent 61,1 % des revenus déclarés en 2026  et perçus en 2025 Source : DGFiP, fichier des déclarations de revenus (Pote).
 
 <!-- p. 4 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
 
 # L’impôt hors barème acquitté par le dixième de foyers au revenu le plus élevé diminue
 
@@ -142,7 +139,6 @@ n.s. : non significatif. Les revenus des foyers des deux premiers dixièmes sont
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
 
 L’évolution de l’imposition hors barème entre les foyers classés par niveau de revenu est à peu près opposée à celle au barème. L’impôt hors barème croît entre le 4 et le 9 dixième des ᵉ ᵉ foyers classés par décile de RFR, avec des hausses relatives allant du simple au double (entre 4,5 % et 9,6 %), bien que représentant des montants relativement faibles (entre 12 et 74 € en moyenne par foyer selon le dixième). En revanche, pour le dernier dixième, l’impôt hors barème baisse de plus de 20 %, en lien à la fois avec la baisse de leur RFR par part (les RCM diminuent). Le même mouvement est observé sur la CEHR.
 
@@ -180,7 +176,6 @@ En 2025, 13 millions de foyers fiscaux ont bénéficié d’au moins une réduc
 [^1]: 1 Les réductions d’impôt et crédits d’impôt (RICI) sont des dispositifs fiscaux permettant d’abaisser le montant d’impôt sur le revenu dont peuvent bénéficier les contribuables pour certaines dépenses engagées. A la différence des RI, si le montant des CI est supérieur au montant de l'impôt dû, cela donne lieu à un remboursement par la DGFiP.
 
 <!-- p. 6 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
 
 Deux dispositifs participent pour 2,4 points de pourcentage à l’augmentation globale de 0,7 % des RICI : le CI pour les services à la personne (+0,3 Md€, contribution de 1,7 point) et la RI pour les revenus de source étrangère (+0,1 Md€, contribution de 0,7 point). Cette dernière pèse de manière importante, mais elle n’est pas accordée en contrepartie d’une dépense en France : elle vise à effacer une double imposition en cas de revenus perçus hors de France et déjà imposés.
 
@@ -214,7 +209,6 @@ Les foyers fiscaux ayant un revenu supérieur au dernier décile de RFR par part
 En bas de l’échelle des revenus, les foyers fiscaux du premier dixième perçoivent en moyenne 30 € au titre de la restitution de CI. Les foyers des 2 au 4 dixième bénéficient également d’un ᵉ ᵉ versement moyen compris entre 72 € et 141 €.
 
 <!-- p. 7 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
 
 Le montant moyen des RICI augmente avec le niveau de revenu : il atteint 2 503 € pour les foyers du dernier dixième, contre seulement 30 € pour ceux du premier dixième. Cette grande variation a pour conséquence de diminuer l’écart entre le taux d’imposition des premiers et des derniers dixièmes de RFR ; l’écart entre le taux d’imposition du 6e et du dernier dixième passe de 16,3 à 14,6 points après prise en compte des RICI. Ce mécanisme des RICI permet aussi aux foyers des deuxième au cinquième dixièmes de passer d’un taux d’imposition brut positif a un taux d’imposition négatif (de 0,2 % à - 0,8 % pour le deuxième dixième par exemple).
 
@@ -243,7 +237,6 @@ L’impôt net acquitté par les foyers du dernier dixième de revenu représent
 revenu. Source : DGFiP, fichier des déclarations de revenus 2024 et 2025 (Pote)
 
 <!-- p. 8 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
 
 ## Encadré 1 : Calendrier de publication
 
@@ -264,7 +257,6 @@ La loi de finances 2025 a mis en place une contribution différentielle sur les 
 La CDHR est égale à la différence entre 20 % d’un « RFR ajusté » et du total de l’impôt sur le revenu, de la contribution exceptionnelle sur les hauts revenus (CEHR), des prélèvements libératoires sur l’impôt sur le revenu, d’une majoration de 1 500 € par personne à charge et de 12 500 € pour les contribuables soumis à imposition commune. La CDHR est due au titre de l’imposition des revenus de l’année 2025 et a donné lieu au versement d’un acompte de 95 % du montant estimé par le contribuable entre le 1er décembre 2025 et le 15 décembre 2025.
 
 <!-- p. 9 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
 
 ## Encadré 3 : Les mécanismes de calcul de l’IR
 

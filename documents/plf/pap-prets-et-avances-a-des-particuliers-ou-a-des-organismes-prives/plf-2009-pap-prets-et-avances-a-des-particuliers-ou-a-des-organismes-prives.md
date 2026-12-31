@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -87,7 +86,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2009 Prêts et avances à des particuliers ou à des organismes privés Mission 7 -->
 
 ### COMPTE DE CONCOURS FINANCIERS
 
@@ -128,7 +126,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 2° les « Avances aux agents de l’État pour l’amélioration de l’habitat » (ligne de recettes n° 02 et action n° 02 du programme n° 861) ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PLF 2009 -->
 
 3° les « Avances aux associations participant à des tâches d’intérêt général » (ligne de recettes n° 03 et action n° 03 du programme n° 861) ;
 
@@ -137,7 +134,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 La seconde section correspond aux « Prêts pour le développement économique et social » (ligne de recettes n° 06 et action n° 01 du programme n° 862), qui retracent le versement et le remboursement de prêts consentis aux entreprises rencontrant des difficultés ponctuelles de financement.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Prêts et avances à des particuliers ou à des organismes privés 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -159,7 +155,6 @@ La seconde section correspond aux « Prêts pour le développement économique e
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2009 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -189,7 +184,6 @@ Le remboursement des prêts non contentieux est estimé en fonction des conditio
 La baisse des recettes est due à la diminution des encours de prêts pour le développement économique et social.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -210,7 +204,6 @@ La baisse des recettes est due à la diminution des encours de prêts pour le d�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -230,7 +223,6 @@ La baisse des recettes est due à la diminution des encours de prêts pour le d�
 # PROGRAMME 861
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 Prêts et avances à des particuliers ou à des associations Programme n° 861 15 -->
 
 ### PROGRAMME 861
 
@@ -247,7 +239,6 @@ La baisse des recettes est due à la diminution des encours de prêts pour le d�
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances à des particuliers ou à des associations Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -264,7 +255,6 @@ La baisse des recettes est due à la diminution des encours de prêts pour le d�
 ### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances à des particuliers ou à des associations 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -295,7 +285,6 @@ La baisse des recettes est due à la diminution des encours de prêts pour le d�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances à des particuliers ou à des associations Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -324,7 +313,6 @@ La baisse des recettes est due à la diminution des encours de prêts pour le d�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances à des particuliers ou à des associations 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -337,7 +325,6 @@ La baisse des recettes est due à la diminution des encours de prêts pour le d�
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances à des particuliers ou à des associations Programme n° 861 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -361,7 +348,6 @@ Action n°02 (9,38%)
 Action n°04 (87,50%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 861 Prêts et avances à des particuliers ou à des associations 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -380,7 +366,6 @@ ACTION n° 03 : Avances aux associations participant à des tâches d’intérê
 ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances à des particuliers ou à des associations Programme n° 861 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -409,7 +394,6 @@ L'attributaire remet au préfet du département qui a accordé l'avance, dans un
 Le bénéficiaire de l'avance doit, pendant toute la durée de remboursement de l'avance, déclarer au préfet qui a accordé l'avance tout vol, destruction ou rétrocession du véhicule acquis ou loué avec option d'achat à l'aide de l'avance du Trésor.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 861 Prêts et avances à des particuliers ou à des associations 23 -->
 
 ### ACTION n° 02 Avances aux agents de l’État pour l’amélioration de l’habitat
 
@@ -442,7 +426,6 @@ Le montant de l’avance est égal à un pourcentage de la somme exigée par le 
 Les dossiers sont traités par la mission économique concernée ; le comptable assignataire est le contrôleur budgétaire et comptable ministériel du ministère du budget, des comptes publics et de la fonction publique.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts et avances à des particuliers ou à des associations Programme n° 861 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -474,7 +457,6 @@ Précision méthodologique : le délai de traitement des dossiers correspond au 
 Source des données : Ministère du budget : DGFiP.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -491,7 +473,6 @@ Source des données : Ministère du budget : DGFiP.
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p026-t173 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -514,7 +495,6 @@ Source des données : Ministère du budget : DGFiP.
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -561,7 +541,6 @@ Les demandes d’avances formulées par les fonctionnaires de l’État sont en 
 Les demandes d’avances formulées par les agents de l’État au titre de l’amélioration de l’habitat sont en nette diminution depuis plusieurs années.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p028-t213 pages=28 -->
 - **Titre** : ACTION n° 03 : Avances aux associations participant à des tâches d’intérêt général
@@ -604,7 +583,6 @@ Le nombre des demandes d’avance présentées par les agents de l’État à l�
 # PROGRAMME 862
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2009 Prêts pour le développement économique et social Programme n° 862 31 -->
 
 ### PROGRAMME 862
 
@@ -621,7 +599,6 @@ Le nombre des demandes d’avance présentées par les agents de l’État à l�
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -642,7 +619,6 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -667,7 +643,6 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -690,7 +665,6 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -703,7 +677,6 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -717,7 +690,6 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 862 Prêts pour le développement économique et social 37 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -732,7 +704,6 @@ Pilotage : Les actions de ce programme sont mises en œuvre par la Direction gé
 ACTION n° 01 : Prêts pour le développement économique et social
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -753,7 +724,6 @@ Le prêt peut prendre la forme d'un prêt ordinaire ou d'un prêt participatif (
 En gestion, un budget opérationnel de programme unique correspond à cette action.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 862 Prêts pour le développement économique et social 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -796,7 +766,6 @@ Mode de calcul : montant des prêts publics rapporté au montant des financement
 Mode de calcul : nombre de prêts consentis en année n-3 sans incident de paiement au cours des années n-3 à n rapporté au nombre total de prêts consentis en année n-3. Précisions méthodologiques : l'indicateur est élaboré sur la base du suivi des remboursements sur trois exercices. Le non-respect du calendrier initial du prêt est pris en compte comme incident de paiement. Cet indicateur n'est révélateur que d'une partie de l'activité du CIRI et des CODEFI, étant donné que la majeure partie des dossiers traités ne fait pas l’objet de l’octroi d’un prêt. Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -810,7 +779,6 @@ Mode de calcul : nombre de prêts consentis en année n-3 sans incident de paiem
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2009 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 41 -->
 
 <!-- tableau id=p041-t173 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -833,7 +801,6 @@ Mode de calcul : nombre de prêts consentis en année n-3 sans incident de paiem
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 

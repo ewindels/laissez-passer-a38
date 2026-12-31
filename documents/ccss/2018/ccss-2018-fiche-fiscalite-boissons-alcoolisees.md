@@ -54,7 +54,6 @@ Outre les droits de consommation, une cotisation sur les boissons alcooliques, p
 ##### 118 • Les Comptes de la Sécurité Sociale - juin 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 3 • Eclairages -->
 
 <!-- tableau id=p002-t069 pages=2 -->
 - **Titre** : Tableau 1  ●  Tarifs des droits d’accises et de la cotisation sur les boissons alcooliques en 2018
@@ -100,7 +99,6 @@ Par ailleurs, des régimes dérogatoires s’appliquent à certaines boissons pr
 ##### Les Comptes de la Sécurité Sociale - juin 2018 • 119
 
 <!-- p. 3 -->
-<!-- entete-page: 3 • Eclairages -->
 
 # Le produit de la fiscalité des boissons et la répartition de leur consommation
 
@@ -159,7 +157,6 @@ Corse
 ##### 120 • Les Comptes de la Sécurité Sociale - juin 2018
 
 <!-- p. 4 -->
-<!-- entete-page: 3 • Eclairages -->
 
 <!-- tableau id=p004-t076 pages=4 -->
 - **Titre** : Tableau 3 ● synthèse de la fiscalité applicable par type de boisson (droits d’accise et cotisation)

@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Administration générale et territoriale de l’Etat
 
@@ -43,7 +42,6 @@ errata: []
 ###### 0,9 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 0
 
@@ -54,7 +52,6 @@ errata: []
 - Conseil national des activités privées de sécurité (CNAPS)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 5 -->
 
 ## Synthèse
 
@@ -75,7 +72,6 @@ Les constats sur l’année 2016 ne sont pas très différents de ceux de l’an
 La sous budgétisation systématique des crédits de contentieux en LFI, peu conforme au principe de sincérité budgétaire, conduit à ouvrir des crédits en décrets d’avance puis tardivement en loi de finances rectificative et absorbe l’intégralité des crédits de réserve du programme 216-CPPI.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Par ailleurs, 2016 se caractérise comme les autres années par des décrets de transfert, des arrêtés de fonds de concours ou d’attribution de produits tardifs jusqu’en janvier 2017, y compris pour des raisons qui étaient connues avant même la loi de finance initiale.
 
@@ -94,7 +90,6 @@ Si le plan d’action visant à réduire le contentieux s’est poursuivi, il ne
 2- Ne pas recourir aux décrets de transfert lorsque les décisions sont connues avant le vote de la LFI ou que les dépenses ne correspondent pas à des actions du programme d’origine. L’année 2016 n’a pas vu d’évolution significative sur ce point.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 7 -->
 
 3- Mettre fin aux mises à disposition irrégulières et contrôler de manière systématique la régularité des mises à disposition.
 
@@ -117,7 +112,6 @@ Au titre de 2016, la Cour réitère deux de ses recommandations 2015, et précis
 [^1]: 1 Cabinets du premier ministre, du ministre à la ville, la jeunesse et sports, du ministre du travail, de la ministre de la famille, de l’enfance et du droit des femmes, du secrétariat d’État aux anciens combattants et à la mémoire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -140,7 +134,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015... 46 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ......................................................................... 47
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 9 -->
 
 ## Introduction
 
@@ -155,7 +148,6 @@ Le programme 216-CPPI a poursuivi ses objectifs des années passées, sans toute
 Les crédits accordés à la mission en 2016 sont inférieurs à ceux de 2015 : -12 % en LFI, -8,5% en crédits disponibles. Les dépenses reflètent cette tendance à la baisse mais dans des proportions moindres (-3,3%), qui correspond à une consommation des crédits ouverts de 98,1%.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
@@ -176,7 +168,6 @@ Des évolutions plus substantielles sont prévues en 2017 sur le programme 216-C
 [^2]: 2 Mission Écologie, développement et mobilités durables 3 Cabinets du ministre de l’aménagement du territoire, de la ruralité et des collectivités locales et de la secrétaire d’État aux collectivités territoriales
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 11 -->
 
 Les mesures de périmètre prévues en PLF sont été nombreuses en 2016 sur le programme 307-AT, bien que d’ampleur inégale. Les deux principales mesures  du programme pour le titre 2 concernent  le transfert de 684 ETPT des services interministériels départementaux des systèmes d'information et de communication (SIDSIC) vers le programme 333-Moyens mutualisés des administrations déconcentrées4 , correspondant à 42,90  M€, et le transfert de 227,07 ETPT pour la gestion des fonds européens au bénéfice des conseils régionaux à compter du 1er juillet 20155, pour un total de 3,20 M€ en T2 et 400 198 € hors T2.
 
@@ -193,7 +184,6 @@ Le programme 307-AT a également reçu 136 616 € en AE et CP du programme 138 
 [^4]: 4 Mission Direction de l’action du gouvernement. 5 Conformément à la loi n°2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles 6 Mission Outre-mer.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### 1.1.2 La programmation initiale des crédits
 
@@ -212,7 +202,6 @@ Comme pour les années antérieures, mais de manière accrue, ce sont les hypoth
 [^7]: 7 Loi n° 2014-1653 du 29 décembre 2014 8 Les différentes mesures concernent le renforcement du pilotage de la défense contentieuse, la définition de référentiels de coûts et l’identifications des bonnes et mauvaises pratiques, l’approfondissement du dialogue de gestion entre la DLPAJ et ses RUO et l’expérimentation du pilotage régional des crédits, lancée en 2015, poursuivie en 2016 et qui a été généralisée au premier janvier 2017.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 13 -->
 
 Ce plan d’action ne produira cependant ses effets sur le plan budgétaire qu’à moyen terme, l’impact financier des contentieux étant connu à distance de l’acte initial. Même si on peut noter une diminution régulière des dépenses de contentieux depuis 2010, elle apparaît fragile puisqu’après le pic de 2015, une nouvelle augmentation est annoncée en 2017, compte tenu de l’importance des reports de charge 2016. Hors report de charges, l’année 2017 se situerait à un niveau sensiblement équivalent à celui de 2016, selon les prévisions du ministère de l’intérieur.
 
@@ -223,7 +212,6 @@ Dans ce contexte, la seule méthode d’anticipation possible, d’ailleurs appl
 [^9]: 9 Ce contentieux est relatif au calcul de la dotation de compensation de la suppression de la part « salaires » de la taxe professionnelle (DCTP).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t211 pages=14 -->
 - **Titre** : Évolution des dépenses de contentieux
@@ -251,7 +239,6 @@ S’agissant du programme 307, les principales hypothèses travaillées pour le 
 S’agissant de l’enveloppe des contractuels, les crédits destinés à leur rémunération avaient été limités par la lettre plafond du 27 juillet 2014 à un maximum de 14 M€ pour 2015. Cette enveloppe de contractuels a été reconduite pour la budgétisation 2016 contre l’avis du RPROG 307 mais assouplie en gestion, les 14 M€ pouvant être portés à 20 M€ par redéploiement de crédits de T2 disponibles sur le programme (lettre plafond du 17 juillet 2015). La consommation pour l’année 2016 des crédits de l’enveloppe de contractuels s’est élevée à 17,57 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 15 -->
 
 Ce système d’enveloppe limitative de contractuels infra-annuels ne sera pas reconduite en 2017.
 
@@ -266,14 +253,12 @@ Concernant le programme 307-AT, le CBCM a souligné la tension sur les crédits 
 Sur les crédits hors titre 2, il a souligné que les dépenses, prévues à hauteur de 273,28 M€ en AE et 251,54 M€ en CP, engendraient un dépassement des ressources disponibles et anticipaient un dégel de 6 M€. Dans son avis sur le programme, le CBCM a notamment observé que les décisions interministérielles sur le pacte de sécurité n’avaient pas été défavorables au ministère et en déduisait que les 4,63 M€ de charges liées à la lutte anti-terroriste avaient été implicitement arbitrés comme devant être financés sur ses propres ressources Par ailleurs il a appelé à la prudence quant aux prévisions des CP sur le programme d’investissement. Dans ces conditions, il n’a pas émis d’avis favorable sur les crédits hors T2.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le CBCM a donné son visa au document prévisionnel de gestion des emplois et des crédits du programme 232-VPCA et donné un avis favorable sous réserve pour les crédits hors titre 2, compte tenu de la nécessité d’obtenir un report de crédits destinés à couvrir les dépenses des élections régionales 2015, qui s’étaient déroulées en décembre10.
 
 [^10]: 10 La loi n° 2015-29 du 16/1/2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral a reporté les élections régionales, initialement prévues en mars 2015, au mois de décembre
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 17 -->
 
 <!-- tableau id=p017-t239 pages=17 -->
 - **Titre** : 1.2 La gestion des crédits
@@ -301,7 +286,6 @@ Source Chorus-CBCM
 La mise en réserve a été appliquée aux trois programmes de la mission AGTE, à hauteur de 0,5 % pour les dépenses de personnel et de 8% pour les autres dépenses, sur les crédits en LFI.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Cependant, deux types de crédits ont été dispensés de mise en réserve :
 
@@ -320,7 +304,6 @@ Concernant le programme 307-AT, la mise en réserve s’est élevée à 22,38 M�
 [^11]: 11 Loi n°2015-994 du 17 août 2015 relative au dialogue social et à l’emploi 12Décisions n°16 du 12 mai 2016 13 Décision n°33 du 28 juin 2016
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 19 -->
 
 ##### 1.2.2 Les crédits d’avance ont engendré des annulations nettes de crédits pour la mission, seul le programme 216-CPPI bénéficiant d’une ouverture de crédits
 
@@ -333,7 +316,6 @@ Les deux autres décrets ont porté de nouvelles annulations (13 M€ en AE et e
 La seule ouverture de crédits pour la mission a été effectuée au profit du programme 216-CPPI, pour lequel le décret du 2 décembre 2016 a ouvert 10 M€ afin de couvrir les dépenses de contentieux. La loi de finances rectificative a également ouvert 10 M€ pour ce même objet, portant finalement les crédits disponibles à 92,94 M€ en AE et 97,10 M€ en CP. Ce montant, qui aurait pu être anticipé en PLF, puisqu’il correspond à la moyenne des dépenses réelles des années précédentes, n’a finalement pas été utilisé à plein, une partie des crédits prévus pour le contentieux ayant finalement été redéployée au profit du pacte de sécurité. Dans un 14 Une juridiction administrative spécialisée (JAS) dénommée "commission du contentieux du stationnement payant" doit être mise en place à compter du 1er janvier 2018. La loi du 27 janvier 2014 portant modernisation de l'action publique territoriale et d'affirmation des métropoles (MAPTAM) prévoyait la décentralisation du stationnement payant et la création de cette JAS. La loi du 7 août 2015 portant nouvelle organisation territoriale de la République (NOTRe) a fixé la nouvelle échéance de l'entrée en vigueur de la réforme au 1er octobre 2016. Un report de son entrée en vigueur au 1er janvier 2018 a été prévu par l'article 45 de la LFI 2016. La mission de porter le greffe de cette JAS a été confiée au ministère de l'intérieur (P216) au minimum pendant toute la durée de la mise en œuvre de la réforme et de la stabilisation du processus (réunion interministérielle du 05/12/2014).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 courrier adressé au secrétaire général du ministère de l’intérieur, le 9 janvier 2017, le CBCM s’étonne de la sous consommation des crédits de contentieux finalement constatée (82,66M€ en AE et 84,09 M€ en CP), en-deçà des crédits dédiés. Cet épisode témoigne des dysfonctionnements induits par une absence de sincérité dans la budgétisation des crédits de contentieux mais également dans la programmation et l’exécution.  En effet des redéploiements de crédits sont effectués au sein du programme en défaveur des crédits de contentieux alors que les besoins en matière de contentieux sont connus.
 
@@ -354,7 +336,6 @@ Concernant le programme 216-CPPI, 25%, des crédits hors titre 2 ont été ouver
 [^15]: 15 Circulaire n° DF-1BE-3566 relative aux dates limites de fin de gestion applicables à l’exercice 2016
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 21 -->
 
 ###### 1.2.3.3 La récurrence de décrets de transferts inadaptés ou irréguliers
 
@@ -375,7 +356,6 @@ Les délégués du préfet portés par le programme 307-AT font l'objet d’une 
 [^16]: 16 Mission « Politique des territoires »
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - La parution du décret de transfert est systématiquement tardive (2 décembre en 2016).
 
@@ -390,7 +370,6 @@ La Cour avait signalé, dès 2011, l’absence de correspondance entre les actio
 [^17]: 17 Par exemple dans un récent rapport sur les facteurs d’évolution des dépenses de rémunération du programme 307-AT, lettre du Président n°2015-1617-1 18 Mission Anciens combattants, mémoire et miens avec la nation. 19 Décret n°2016-1053 du 1er août 2016 portant transfert de crédits (fondation Auschwitz-Birkenau)
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 23 -->
 
 ##### 1.2.4 La prise en charge par le programme 307-AT et par le programme 216-CPPI de dépenses qui ne leur incombent pas ou n’ont pas été anticipées
 
@@ -409,7 +388,6 @@ Des difficultés avaient été relevées par la Cour, dans la note d’exécutio
 [^20]: 20 Mission Travail et emploi. 21 Mission Direction de l’action du gouvernement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 L’ensemble de ces dépenses sont de peu d’ampleur mais pèsent de manière injustifiée sur un programme en tension.
 
@@ -422,7 +400,6 @@ Comme les autres années, la fongibilité a été peu utilisée par la mission A
 Le programme 232-VPCA a procédé à deux mouvements de fongibilité asymétrique pour un montant total de 10,5 M€ à partir des crédits excédentaires sur le titre 2. Ce mouvement visait à couvrir d’une part l’externalisation de la mise sous pli de la propagande électorale réalisée lors des élections régionales de décembre 2015 (7 M€) et d’autre part le besoin complémentaire en crédits hors titre 2 affiché lors du compte-rendu de gestion de septembre 2016 (3,5 M€).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 25 -->
 
 ##### 1.2.6 Des mouvements portés en LFR qui ne concernent que le programme 216-CPPI
 
@@ -445,7 +422,6 @@ La LFR a consenti au programme 216 une autorisation d’engagement de 228,6 M€
 Les crédits accordés à la mission en 2016 sont inférieurs à ceux de 2015 : -12 % en LFI, -8,5% en crédits disponibles. L’exécution budgétaire reflète cette tendance à la baisse mais dans des proportions moindres (-3,3 %), qui correspond à une consommation des crédits de 98,1 %, traduisant une nette augmentation par rapport à 2015 où seulement 92,65 % des crédits disponibles avaient été consommés.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t219 pages=26 -->
 - **Titre** : 1.3.2 Comparaison LPFP- exécution 2016
@@ -477,7 +453,6 @@ Pour l’année 2016, le report de charge est d’environ 1% en CP, pourcentage 
 Les reports de charges et reports de dépenses de 2015 sur 2016 ont essentiellement concerné le programme 232-VPCA, à hauteur de 65 M€ en
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 27 -->
 
 AE et 163,93 M€ en CP (soit 88,5% de ces dépenses en CP et 84% en AE), ce qui s’explique par la tenue des élections régionales en décembre 2015.
 
@@ -490,7 +465,6 @@ Pour le programme 232-VPCA, les reports de charges prévisionnels de 2016 sur 20
 Pour le programme 216-CPPI, les reports de charge sont estimés à 1 M€ au titre des charges de personnel. Concernant les crédits hors titre 2 le montant des charges à payer en 2017 à rattacher à l’exercice 2016 est en cours de calcul. Il est estimé à 13,7 M€, dont 11,08 M€ au titre des dépenses obligatoires, constituées en majorité de charges dont la certification du service fait, constaté en 2016, a été saisie dans l’outil CHORUS avant le 31 décembre 2016. Le programme 216-CPPI portera également en 2017 les charges à payer au titre du fonds interministériel de prévention de la délinquance, dont les crédits étaient portés en 2016 sur le programme 122 « Concours spécifiques et administration », évaluées à 3,66 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Les reports de charge de 2016 sur 2017 du programme 307-AT s’élèvent à 3,16 M€ en AE/CP en T2 et à 0,75 M€ en AE et 3,58 M€ en CP hors T2.
 
@@ -499,7 +473,6 @@ Les reports de charge de 2016 sur 2017 du programme 307-AT s’élèvent à 3,16
 Le bon déploiement du PPNG est conditionné, ainsi que le démontrent des travaux récents de la Cour, par la maîtrise d’un certain nombre de risques, notamment juridiques et techniques, mais surtout dans la gestion des ressources humaines. La forte diminution du schéma d’emplois prévue en 2017 et 2018 dans le cadre du PPNG, tout comme la tension sur les opérations d’investissement (infra), devront donc faire l’objet d’une attention particulière.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 29 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -540,7 +513,6 @@ Le bon déploiement du PPNG est conditionné, ainsi que le démontrent des trava
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Source : ministère de l’intérieur
 
@@ -559,7 +531,6 @@ La mission a sous exécuté son plafond d’emplois de - 806 ETPT, essentielleme
 [^22]: 22 Conformément à la loi n°2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 31 -->
 
 216-CPPI, elle s’explique essentiellement par les arbitrages annuels effectués sur la répartition des crédits, qui conduisent à affecter la masse salariale en fonction d’un panel de critères plus large que le seul plafond d’emplois. Cette explication s’applique également au programme 307-AT pour lequel on observe de surcroît une diminution des emplois exécutés depuis la mise en place de l’enveloppe limitative consacrée au recrutement de contractuels.
 
@@ -574,7 +545,6 @@ Comme en 2015, une enveloppe consacrée au recrutement de contractuels infra-ann
 [^23]: 23 Cabinets du ministre de l’aménagement du territoire, de la ruralité et des collectivités locales et secrétariat d’État aux collectivités territoriales.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### 2.1.2 L’évolution de la masse salariale
 
@@ -612,7 +582,6 @@ La LFI 2016 prévoit une diminution de 1,9 % des crédits de fonctionnement par 
 Les dépenses de fonctionnement du programme 307-AT représentent 74,44% de l’exécution totale des crédits hors titre en 2016. Entre 2013 et 2016, les crédits de fonctionnement (LFI) ont diminué de 7,50 % à périmètre courant. L’exécution montre la forte dépendance du programme aux rattachements de fonds de concours et d'attributions de produits (hors attribution de produit SIV), sans lesquels la couverture des dépenses courantes ne pourrait être assurée.  Les dépenses de titre 3 sur lesquelles les efforts d’économie ont porté (-10,9 M€ entre 2013 et 2016) sont les dépenses de fonctionnement courant (-4,9 M€), les dépenses de représentation et de communication (-2,2 M€) ainsi que les dépenses informatiques (-3,3 M€).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 33 -->
 
 Dans le cadre de la LFI 2016, deux mesures de modernisation de l’action publique ont été reconduites et ont fait l’objet de dotations spécifiques. La première concerne l’externalisation des fonctions logistiques, immobilières et résidentielles. Depuis le lancement de cette démarche en 2009, 304 dossiers ont été financés. Ceci s’est traduit par une réduction de 403,3 ETPT sur les fonctions support, pour un coût total de reconduction des prestations de 5,98 M€.
 
@@ -625,14 +594,12 @@ Concernant le programme 216-CPPI, les dépenses de fonctionnement sont constitu�
 Concernant le programme 232-VPCA, les crédits inscrits au titre des dépenses de fonctionnement représentaient 2,17 M€ en AE et 2,55 M€ en
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 CP soit 2,6 % des crédits ouverts en loi de finances initiale pour 2016 sur le programme, tous titres confondus. Parmi ces crédits, seuls les crédits de fonctionnement de la Commission nationale des comptes de campagne et des financements politiques (1,34 M€ en AE et 2,50 M€ en CP ouverts en LFI 2016) correspondent à des crédits de fonctionnement courant stricto sensu. En effet, la majeure partie des dépenses de fonctionnement du programme 232-VPCA sont exécutées dans le cadre de l’organisation matérielle des élections (mise sous pli et remboursements aux candidats). Le niveau des dépenses de fonctionnement varie donc en fonction du calendrier électoral et de facteurs qui ne sont pour une part d’entre eux, pas maîtrisables par l’administration : nombre d’électeurs, nombre de candidats, résultats des scrutins. Néanmoins il varie également en fonction de choix organisationnels, tels que le recours ou non à la dématérialisation. Les propositions d’économies présentées dans le PLF 2017, fondées sur la dématérialisation, n’ont cependant pas été retenues (infra).
 
 En gestion 2016, les dépenses de fonctionnement ont été exécutées à hauteur de 89,82 M€ en AE et 134,92 M€ en CP. Le montant de la consommation des crédits de titre 3 au regard des crédits ouverts en LFI 2016 s’explique par le report sur l’exercice 2016 des crédits 2015 non consommés au titre des élections de décembre 2015.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 35 -->
 
 ### 2.3 Les dépenses d’intervention
 
@@ -662,7 +629,6 @@ Les dépenses d’intervention de la mission exécutées se sont élevées en 20
 Les dépenses d’intervention du programme 307 – AT s’élèvent à 24,89 M€ en CP en AE et CP au profit de l’Agence nationale des titres sécurisés (ANTS), au titre des crédits rattachés sur les attributions de produits d’acheminement des certificats d’immatriculations.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Enfin le programme 216-CPPI a versé 240 000 euros de subventions à des associations et groupement d’intérêt public.
 
@@ -679,7 +645,6 @@ Les crédits d’investissement du programme 307 s’élèvent à 44.94 M€, en
 [^24]: 24 Les principales réalisations effectuées dans le cadre du PNE ont concerné des travaux de restructuration de la sous-préfecture de Reims pour un coût total de 7,8 M€ dont 1 M€ exécutés en 2016 ; la poursuite de la restructuration des services de la préfecture à Mayotte et notamment de l'accueil du service des étrangers pour un montant global de 4,8 M€ dont 1,7 M€ exécutés en 2016 ; la dernière phase des travaux de relogement de la sous-préfecture de Montbéliard pour un montant total de 6,4 M€ dont 1,7 M€ exécutés en 2016 ; la poursuite des travaux de relogement de la sous-préfecture d’Aix en Provence pour un coût total de 7,2 M€ dont 2,2 M€ exécutés en 2016 ; la poursuite des travaux de mise aux normes de la sécurité incendie de l’hôtel de la préfecture de Lille pour un coût total de 1,8M€ dont près de 1 M€ exécutés en 2016.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 37 -->
 
 ### 2.5 Le financement des opérateurs
 
@@ -700,7 +665,6 @@ Comme en 2014 et 2015, le plafond d’emplois est de 213 ETPT et la consommation
 La LFI 2017 prévoit de porter le plafond d’emplois à 221 ETPT pour tenir compte de la nouvelle mission du CNAPS de contrôle des organismes de formation en sécurité privée. Compte tenu de l’absence de saturation du plafond d’emplois les années antérieures à hauteur de 8 ETPT, il conviendra d’apporter une attention particulière au recrutement de ces personnes. La tutelle a fixé comme objectifs au titre de l’année 2017 la bonne exécution du schéma d’emplois et la réduction des coûts de fonctionnement de l’établissement. Les résultats obtenus en la matière détermineront une partie de la part variable du directeur du CNAPS.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### 2.5.1.3 Des dépenses maîtrisées
 
@@ -725,7 +689,6 @@ Compte tenu du fait qu’ils participent tous les deux au processus de délivran
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 39 -->
 
 <!-- tableau id=p039-t204 pages=39 -->
 | 2015 | Participation aux dépenses supportées par l'administration territoriale pour la production des titres sécurisés | 2.8 (AE/CP) |
@@ -748,7 +711,6 @@ Ce relèvement s'est traduit par +4 ETPT sous la forme d'une autorisation except
 Les dépenses de fonctionnement avaient considérablement augmenté en 2014 (+22,8 %). L’année 2015 avait vu une nette diminution (-11 %). Avec 2,76 M€ de fonctionnement 2016 (-0,36 % par rapport à 2015) marque une stabilisation des dépenses.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -767,7 +729,6 @@ Dans leurs réponses à la communication du Procureur général, le ministère d
 [^25]: 25 CE, Ass., 21 novembre 1958, Syndicat national des transporteurs aériens : « toute redevance demandée à des usagers en vue de couvrir les charges d'un service public déterminé ou les frais d'établissement et d'entretien d'un ouvrage public, et qui trouve sa contrepartie directe dans les prestations fournies par le service ou dans l'utilisation de l'ouvrage ».
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 41 -->
 
 La réponse de l’administration emporte adhésion implicite à l’analyse de la Cour : l’organisation des sessions d’examen est bien une obligation réglementaire assignée au service public.
 
@@ -786,7 +747,6 @@ Il conviendrait donc de revoir les modalités de financement des dépenses de pe
 [^26]: 26 Décret n° 95-935 portant application de la loi n° 95-66 du 20 janvier 1995 relative à l’activité de conducteur et à la profession d’exploitant de taxi.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 La Cour avait déjà, à l’occasion de l’analyse de l’exécution budgétaire 2010 puis dans une communication du Procureur général, soulevé cette irrégularité. Le ministère avait, dans sa réponse, indiqué que des réflexions étaient en cours afin de concilier le respect de la LOLF et le maintien d’un lien entre le Comité des finances locales et les agents contractuels concernés.
 
@@ -805,7 +765,6 @@ Après la fin des mises à disposition irrégulières, en 2015, au sein de l’A
 [^27]: 27 Cabinets du premier ministre, du ministre à la ville, la jeunesse et sports, du ministre du travail, de la ministre de la famille, de l’enfance et du droit des femmes, du secrétariat d’État aux anciens combattants et à la mémoire
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 43 -->
 
 ### 3.2 La démarche de performance
 
@@ -824,7 +783,6 @@ Le programme 307 a organisé ses indicateurs autour de l’atteinte de quatre ob
 Cependant il faut noter que l’objectif concernant la coordination et la mise en œuvre des politiques publiques, objectif pourtant essentiel, ne fait pas l’objet d’indicateurs d’évaluation. Un schéma type d’évaluation pourrait être proposé et expérimenté sur une politique publique. Le programme 216 organise son évaluation autours de deux axes principaux :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - Optimiser la fonction juridique du ministère (indicateur : taux de réussite de l’État (SGAMI et préfectures) devant les juridictions administratives et Judiciaires) - Rendre la gestion efficiente (4 indicateurs : efficience de la gestion des ressources humaines ; efficience informatique et bureautique ; efficience immobilière ; efficience de la fonction achat).
 
@@ -841,7 +799,6 @@ Il n’existe pas de lien établi par les responsables de programmes et la direc
 Par contre ce lien est établi, pour le programme 232-VPCA, par l’indicateur « coût moyen de l’élection par électeur inscrit sur les listes électorales » qui soutient l’objectif d’organiser les élections au moindre coût. Le coût d’une élection varie en effet en fonction du nombre d’électeurs et du nombre de candidats en présence, données qui déterminent le volume des plis de propagande électorale à envoyer aux électeurs et le montant des remboursements versés aux candidats dans le cadre de leurs frais de propagande électorale et de leurs dépenses de campagne.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 45 -->
 
 Cet indicateur est particulièrement important pour l’année 2017, compte tenu des échéances électorales. Même s’il se heurte à la difficulté liée à la distance (plusieurs années) entre deux élections comparables, ce qui peut rendre la comparaison difficile, il s’avère très intéressant pour évaluer les gains liés à des réformes organisationnelles et le coût du statu quo. Ainsi les hypothèses de budgétisation pour 2017 ont été fondées sur l’abandon de l’envoi de la propagande électorale par courrier, au profit d’une dématérialisation. L’économie a été estimée à 168,9 M€28. La modification législative nécessaire n’a cependant pas été votée.
 
@@ -858,7 +815,6 @@ Deux démarches complémentaires pourraient être engagées : asseoir les réfé
 [^28]: 28 PAP PLF 2017
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -879,7 +835,6 @@ L’année n’a pas vu d’évolution significative sur ce point.
 Après la fin des mises à disposition irrégulières, en 2015, au sein de l’Association des Maires de France et de l’Association nationale d’action sociale des personnels de la police nationale et du ministère de l’intérieur, la Cour constate que les mises à disposition irrégulières n’existent plus, au
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 47 -->
 
 31 décembre 2016, au sein de l’association du corps préfectoral. Sept mises à disposition se poursuivent néanmoins au sein de cabinets ministériels.29
 

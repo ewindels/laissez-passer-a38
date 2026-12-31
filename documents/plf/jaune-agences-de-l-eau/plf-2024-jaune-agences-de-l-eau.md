@@ -29,7 +29,6 @@ errata: []
 # 2024
 
 <!-- p. 3 -->
-<!-- entete-page: Agences de l’eau -->
 
 # Table des matières
 
@@ -69,7 +68,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: Agences de l’eau -->
 
 ## 9.1. Les 11es programmes pluriannuels d’intervention (2019-2024) : Cadrage,
 
@@ -82,7 +80,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: Agences de l’eau -->
 
 # 1. PRÉSENTATION GÉNÉRALE
 
@@ -111,7 +108,6 @@ Ces 11es programmes répondent aux priorités suivantes :
 - La prévention des impacts de l'environnement sur la santé ;
 
 <!-- p. 6 -->
-<!-- entete-page: Agences de l’eau -->
 
 - La solidarité territoriale ;
 
@@ -130,7 +126,6 @@ L’article 46 de la loi de finances pour 2012 fixe un plafond annuel de taxes e
 Les lois de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM) et portant nouvelle organisation territoriale de la République (NOTRe) de 2014 et 2015 fixent un objectif de rationalisation de l’organisation des compétences eau et assainissement en favorisant le transfert à l’échelon intercommunal. Ce transfert doit être achevé au 31 décembre 2026. Les lois précitées ont en outre confié la gestion des milieux aquatiques et la prévention des inondations (GEMAPI) aux intercommunalités, avec une entrée en vigueur au 1er janvier 2018. Les agences de l’eau poursuivent l’accompagnement et la structuration des collectivités concernées. Pour la mise en œuvre de ces compétences décentralisées, les agences de l’eau accompagnent les collectivités pour améliorer la connaissance de leur patrimoine, mettre en place une gestion durable de leurs équipements et restaurer les milieux aquatiques.
 
 <!-- p. 7 -->
-<!-- entete-page: Agences de l’eau -->
 
 ## 1.1. Les démarches de mutualisations inter-agences
 
@@ -153,7 +148,6 @@ En 2022, dans un contexte de sécheresse historique, le Gouvernement a décidé 
 - améliorer la résilience des territoires et la gestion de la ressource en eau, grâce aux solutions fondées sur la nature, aux projets de substitution par transfert ou stockage, à la réutilisation des eaux usées traitées et aux économies d’eau ;
 
 <!-- p. 8 -->
-<!-- entete-page: Agences de l’eau -->
 
 - soutenir les collectivités pour économiser l’eau en luttant contre les fuites dans les réseaux et en prévenant les risques de pénurie d’eau potable par des interconnexions ;
 
@@ -162,7 +156,6 @@ En 2022, dans un contexte de sécheresse historique, le Gouvernement a décidé 
 Par ailleurs, dans la cadre de la loi de finances rectificative pour 2022, les agences de l’eau ont également bénéficié de 50 M€ supplémentaires destinés à financer des opérations de rénovation des réseaux d’alimentation en eau potable des collectivités territoriales. Les aides attribuées avec ces recettes fléchées sont également considérées hors plafond de dépenses.
 
 <!-- p. 9 -->
-<!-- entete-page: Agences de l’eau -->
 
 # 2. ACTIVITÉ DE L’ANNÉE 2022 DES SIX AGENCES DE L’EAU
 
@@ -195,7 +188,6 @@ Les agences de l’eau interviennent en matière de réduction des pollutions di
 Certaines agences financent également des mesures de lutte contre le ruissellement et l’érosion des sols. Ces aides ont vocation à inciter les agriculteurs à adopter des pratiques agricoles plus respectueuses de l’environnement, réduire l’utilisation d’intrants et se diriger vers une agriculture plus pérenne. En 2022, les agences ont engagé 98 M€ en faveur des aides individuelles aux agriculteurs soit 577,3 M€ depuis 2019 (143,3 M€ en 2019, 186 M€ en 2020 et 150 M€ en 2021). L’accompagnement de la transition écologique du monde agricole est très conséquent et s’accentue avec les 11es programmes.
 
 <!-- p. 10 -->
-<!-- entete-page: Agences de l’eau -->
 
 Les agences concentrent leurs actions en la matière sur les zones à enjeux prioritaires telles que les aires d’alimentation de captage d’eau potable, les zones nouvellement classées vulnérables ou encore sur les secteurs de masses d’eau dégradées par l’impact des pratiques agricoles. Entre 2019 et 2022, 1 029 captages dits « prioritaires » identifiés dans le SDAGE ont reçu un financement des agences de l’eau pour la mise en œuvre d’un plan d’actions.
 
@@ -212,7 +204,6 @@ Les agences de l’eau accompagnent techniquement et financièrement des porteur
 La restauration de milieux aquatiques passe également par la restauration de la continuité écologique des cours d’eau. De nombreux barrages ou seuils ont été construits par le passé qui entraînent des effets néfastes sur la qualité de l’eau, provoquant parfois un ralentissement important des écoulements, conduisant au réchauffement de l’eau, à la diminution de son oxygénation ou au développement d’algues. Ils peuvent également empêcher la libre circulation des espèces aquatiques en particulier des poissons migrateurs qui accèdent difficilement à leurs habitats de reproduction ou de croissance. Ainsi, les agences de l’eau luttent pour la restauration de la continuité écologique en rendant franchissables certains ouvrages. En 2022, elles ont pu aider au rétablissement de la franchissabilité de 257 ouvrages en liste 2 sur le territoire métropolitain (soit 1 176 ouvrages en liste 2 depuis 2019).
 
 <!-- p. 11 -->
-<!-- entete-page: Agences de l’eau -->
 
 Les agences de l’eau portent également une attention particulière aux zones humides qui ont des fonctions essentielles pour le vivant dans sa globalité (hydrologiques pour recevoir, stocker et restituer l’eau, physiques et biogéochimiques, car ces milieux sont des filtres naturels et écologiques favorisant le développement d’un écosystème riche, tant pour la faune que pour la flore). En 2022, elles ont contribué à préserver 55 929 ha de zones humides (38 270 ha entretenus, 16 341 ha restaurés et 1 318 ha acquis), ce qui correspond à l’équivalent de plus de 79 000 terrains de football.
 
@@ -235,7 +226,6 @@ Pour diminuer ces pressions, elles orientent principalement leurs actions sur la
 Les sécheresses répétitives de ces dernières années ont des impacts sévères sur les milieux aquatiques et entraînent également des défaillances d’approvisionnement en eau potable. Au niveau national, en 2022, ce sont près de 2300 collectivités qui ont connu des tensions ou ruptures d’alimentation en eau potable (tarissement, baisse importante des niveaux de nappes). Ces tensions ou ruptures peuvent également avoir des incidences sur la dégradation de la qualité de l’eau distribuée (moindre dilution des polluants). Pour remédier à ces difficultés, les agences de l’eau accompagnent les collectivités et les maîtres d’ouvrage pour assurer des économies d’eau (conseil, diagnostic investissement, changement de pratiques), une optimisation de la gestion et de l’efficience (réutilisation d’eau, recyclage, utilisation de réserves ou ouvrages existants, accord de déstockages) ou encore la création de retenues collectives multi-usages.
 
 <!-- p. 12 -->
-<!-- entete-page: Agences de l’eau -->
 
 Au-delà des actions qu’elles engagent avec les acteurs du territoire, les agences poursuivent également les chantiers d’interconnexions de réseaux d’eau potable ou d’autre nature (lutte contre les fuites dans les réseaux d’alimentation en eau potable notamment) afin de garantir et sécuriser l’approvisionnement. A titre d’exemple, en 2022, les agences de l’eau ont permis d’économiser près de 39,4 millions de m3 d’eau grâce aux projets soutenus (soit 142 millions de m3 depuis 2019).
 
@@ -252,7 +242,6 @@ Le littoral français est sujet à de nombreuses menaces telles que la pollution
 Les projets soutenus concourent à la sécurisation des infrastructures de distribution d'eau potable, d'assainissement et de gestion des eaux pluviales en métropole ainsi qu’à la gestion des boues, et par ailleurs, au renforcement de la résilience des écosystèmes. L’enjeu est désormais d’accompagner au mieux les porteurs de projets pour faciliter le paiement des aides attribuées à un rythme soutenu, malgré des retards de réalisation de certaines opérations. Fin 2022, près de 52% des engagements ont fait l’objet de paiements, soit un total de 131,9 M€ de CP.
 
 <!-- p. 13 -->
-<!-- entete-page: Agences de l’eau -->
 
 ## 2.1.3. Sur les schémas directeurs et d’aménagement des eaux (SDAGE) 2022-2027
 
@@ -281,7 +270,6 @@ Les agences de l’eau ont été mobilisées dans le cadre de la première anné
 Pour mener cette réforme, les travaux ont été engagés il y a 2 ans dans le cadre du Comité consultatif sur le prix et la qualité des services publics d’eau et d’assainissement (CCPQSPEA) du Comité national de l’eau. Co-pilotée par les agences de l’eau Artois-Picardie et Rhône-Méditerranée-Corse, la réforme prend acte de la suppression définitive des primes pour performance épuratoire fin 2024 et prévoit, en remplacement des redevances « pollution domestique » et « modernisation des réseaux de collecte », la création d’une redevance de rendement assise sur la consommation d’eau potable de chaque usager final (domestique et industriel) et de deux taxes comportementales assises sur la performance des réseaux d’eau potable et des systèmes d’assainissement.
 
 <!-- p. 14 -->
-<!-- entete-page: Agences de l’eau -->
 
 La réforme sera portée par le PLF 2024 afin d’adapter, à compter du 1er janvier 2025, la fiscalité aux enjeux environnementaux relatifs à la pollution et à la raréfaction de la ressource en eau. Il vise ainsi à renforcer les principes de pollueur-payeur et préleveur-payeur, tout en rééquilibrant la charge fiscale sur l’eau pesant sur les différentes catégories de redevables.
 
@@ -290,14 +278,12 @@ La réforme sera portée par le PLF 2024 afin d’adapter, à compter du 1er jan
 Annoncé en mars 2023, le plan eau s’organise autour de trois axes majeurs : sobriété, optimisation des ressources disponibles (lutte contre les fuites et réutilisation d’eaux usées traitées ou non conventionnelles) et restauration de la qualité de l’eau. Il sera mis en œuvre majoritairement par les agences de l’eau, dont les interventions seront réhaussées d’environ 410 M€, hors contributions à l’office français de la biodiversité et au fonds hydraulique agricole. Le plan eau, qui connaîtra une première marche en 2024 avant d’être pleinement effectif en 2025, sera majoritairement financé en 2024 par la trésorerie des agences de l’eau puis par une hausse des redevances affectées aux agences de l’eau.
 
 <!-- p. 15 -->
-<!-- entete-page: Agences de l’eau -->
 
 ## TABLEAU Suivi des indicateurs du COP 2019-2024 - Bilan des années 2019-2020-2021-2022 des contrats d’objectifs et de performance des
 
 agences de l’eau (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 16 -->
-<!-- entete-page: Agences de l’eau -->
 
 <!-- tableau id=p016-t071 pages=16 -->
 | Activités | Objectifs | Sous-objectifs | N° Indicateur | Libellé de l'indicateur | Libellé de l'indicateur | Unité de mesure | Précision | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Prévisions 2022 | Réalisation 2022 |
@@ -326,7 +312,6 @@ agences de l’eau (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: Agences de l’eau -->
 
 ## 2.2. Exécution budgétaire 2022
 
@@ -353,7 +338,6 @@ Par ailleurs, les encaissements font également l’objet d’opérations non bu
 - le remboursement du premier acompte (5 M€) auquel a procédé l’agence de l’eau Rhône Méditerranée Corse en 2022, relatif à l’avance de trésorerie (d’un total de 10 M€) que l’agence Artois-Picardie lui avait octroyée en 2019, inscrit en encaissement par l’AEAP.
 
 <!-- p. 19 -->
-<!-- entete-page: Agences de l’eau -->
 
 ## 2.2.2. Dépenses
 
@@ -376,7 +360,6 @@ Le plafond d’autorisations d’emplois au titre de l’année 2022 a été ét
 (*) Pour rappel, l’unité ETPT est le produit de la mesure de la quotité de temps de travail par leur période d’activité sur l’année. L’enveloppe « fonctionnement », consommée à hauteur de 86% en AE et 81,2% en CP par rapport aux derniers budgets rectificatifs votés, représente 48,8 M€ en AE et 47,1 M€ en CP (57,9 M€ prévus). Malgré des ajustements en cours d’année, les postes de fonctionnement ont été concernés par des évolutions des frais de formation, des frais postaux (envois dématérialisés croissants), des études finalisées en 2023 et des factures reçues en fin d’année n’ayant pu être prises en compte au titre de l’exercice 2022. Par ailleurs, la montée en puissance de la direction des systèmes d’information et des usages numériques (DSIUN) complexifie les prévisions budgétaires informatiques. Enfin, des charges de régularisation, principalement constituées de remboursements de redevances suite à des réductions / annulations de redevances sur exercices antérieurs, augmentées par certaines agences en BR, n’ont pas été exécutées du fait de leur caractère non maîtrisable (6 M€ pour SN, 1 M€ pour LB et 4 M€ RMC).
 
 <!-- p. 20 -->
-<!-- entete-page: Agences de l’eau -->
 
 L’enveloppe « investissement », exécutée à 93,6% en AE et 89,3% en CP par rapport aux prévisions ajustées, représente 63,8 M€ en AE et 65,1 M€ en CP. Cette sous-exécution s’explique principalement par le retard de certains projets informatiques (logiciels et matériels) consécutif à la mise en place de la DSIUN non totalement stabilisée. De plus, certains travaux, comme ceux du bâtiment du siège d’AEAP, ont été décalés en 2023.
 
@@ -397,7 +380,6 @@ Le solde budgétaire global des six agences est déficitaire à hauteur de 62,5 
 La situation patrimoniale traduisant l’exécution des budgets 2022 rectifiés en comptabilité générale, soit en droits constatés, à la fois en charges et produits et en emplois et ressources ainsi que les incidences sur le fonds de roulement (FDR) des établissements est présentée dans le tableau ci-après.
 
 <!-- p. 21 -->
-<!-- entete-page: Agences de l’eau -->
 
 <!-- tableau id=p021-t071 pages=21 -->
 | en M€ | Situation patrimoniale 2022 › 6 agences › réel | Situation patrimoniale 2022 › 6 agences › prévu | Situation patrimoniale 2022 › AEAG › réel | Situation patrimoniale 2022 › AEAG › prévu | Situation patrimoniale 2022 › AEAP › réel | Situation patrimoniale 2022 › AEAP › prévu | Situation patrimoniale 2022 › AELB › réel | Situation patrimoniale 2022 › AELB › prévu | Situation patrimoniale 2022 › AERM › réel | Situation patrimoniale 2022 › AERM › prévu | Situation patrimoniale 2022 › AERMC › réel | Situation patrimoniale 2022 › AERMC › prévu | Situation patrimoniale 2022 › AESN › réel | Situation patrimoniale 2022 › AESN › prévu |
@@ -427,7 +409,6 @@ L’année 2022 est la quatrième année de mise en œuvre des 11es programmes. 
 Les engagements en matière d’interventions s’élèvent en 2022 à 2 391,3 M€ contre 2 490,5 M€ prévus, soit un taux d’exécution de 96% des prévisions rectifiées en cours d’année. Le taux de réalisation du plafond des dépenses d’intervention 2019-2024 (hors plan de relance et contributions aux opérateurs) sur les quatre années de mise en œuvre des 11es programmes des agences atteint 64,5%. Ce niveau s’avère satisfaisant au vu des impacts de la crise sanitaire sur l’activité économique et de la mise en œuvre du plan de résilience 2022. Les niveaux de réalisation et les écarts aux prévisions, variables suivant les bassins, sont exposés dans les parties dédiées à chaque agence.
 
 <!-- p. 22 -->
-<!-- entete-page: Agences de l’eau -->
 
 A noter les ajustements à la hausse des autorisations d’engagement (AE) en cours d’année liés  :
 
@@ -472,7 +453,6 @@ On observe ainsi une légère diminution des interventions de 2021 à 2022 (de l
 Les paiements des interventions sont constitués des versements relatifs à la fois aux engagements des 11es programmes et à ceux des programmes antérieurs. En 2022, ils atteignent 2 224,3 M€ (contre 2 343,1 M€ rectifiés en cours d’année), soit un taux d’exécution de 94,9%. A noter que 300,4 M€ de ce montant de crédits de paiement (CP) correspondent à des versements d’aides engagées lors des programmes antérieurs, dont 298,7 M€ au titre des 10es programmes.
 
 <!-- p. 23 -->
-<!-- entete-page: Agences de l’eau -->
 
 Ces CP se répartissent selon les domaines de dépenses d’intervention comme suit :
 
@@ -505,7 +485,6 @@ Le rendement des redevances perçues par les agences de l’eau se décompose de
 - Fondées sur six usages différents de la ressource en eau (alimentation en eau potable, irrigation, alimentation d’un canal, refroidissement industriel, hydroélectricité et autres usages économiques), les redevances « prélèvement sur la ressource en eau » atteignent 369,8 M€ en 2022 (357,6 M€ en 2021, 402,3 M€ en 2020, 395,7 M€ en 2019), soit 16,6% du total des redevances encaissées. La redevance perçue au titre de l’usage « Alimentation en eau potable » est prépondérante : elle s’élève à 257 M€ et représente 69,5% des redevances « Prélèvement » en 2022.
 
 <!-- p. 24 -->
-<!-- entete-page: Agences de l’eau -->
 
 - Le rendement de la redevance pour pollutions diffuses atteint 187,1 M€ en 2022, proche de celui de 188,7 M€ en 2021 (96,9 M€ en 2020 et 139,2 M€ en 2019, HORS part de 41 M€ dédiée au programme Ecophyto). Le rendement de cette taxe est très fluctuant, principalement dû à la météo de l’année qui a un impact direct sur les décisions d’achats de produits phytosanitaires.
 
@@ -516,22 +495,18 @@ Le rendement des redevances perçues par les agences de l’eau se décompose de
 - La redevance cynégétique, perçue par les agences de l’eau depuis 2020, atteint 47,48 M€ en 2022 (49,7 M€ en 2021 et 46,5 M€ en 2020), soit une relative stabilité en moyenne sur les trois ans. La comparaison de l’évolution des recettes de redevances encaissées sur la période 2019-2022 est délicate du fait des décalages de certains paiements effectués pour pallier aux problèmes de trésorerie des redevables, en raison du ralentissement de l’activité économique. Toutefois, de 2021 à 2022, on peut observer une diminution de l’ordre de 30 M€ de la redevance pour pollution domestique et une hausse d’environ 20 M€ de la redevance prélèvement pour alimentation en eau potable.
 
 <!-- p. 25 -->
-<!-- entete-page: Agences de l’eau -->
 
 TABLEAU 1 – Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) au titre des 11es programmes d’intervention – Réalisations 2019-2022_Prévisions 2022-2024 hors plan eau (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 26 -->
-<!-- entete-page: Agences de l’eau -->
 
 TABLEAU 2 – Suivi des engagements et des paiements relatifs aux 11es programmes en cours au 31 décembre 2022 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 27 -->
-<!-- entete-page: Agences de l’eau -->
 
 TABLEAU 3 – Suivi des redevances encaissées – Réalisations 2019-2022_Prévisions 2022-2024 hors plan eau (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 28 -->
-<!-- entete-page: Agences de l'eau -->
 
 # 3. AGENCE DE L’EAU ADOUR-GARONNE
 
@@ -552,7 +527,6 @@ Le SDAGE 2022-2027 se fixe quatre catégories d’objectifs majeurs : créer les
 En 2050, sur le bassin Adour-Garonne il est attendu une augmentation de la température de l’air de 2°C, une baisse des débits des rivières de 20 % à 40 %, menant notamment à un déficit entre besoins et ressources en eau de surface de 1,2 milliard de m3. Face à l’urgence climatique, le comité de bassin a voté son plan d’adaptation au changement climatique (PACC) le 2 juillet 2018.
 
 <!-- p. 29 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le siège de l’Agence de l’eau Adour-Garonne est à Toulouse. L’agence compte quatre autres implantations dans le bassin : Bordeaux, Brive, Rodez et Pau. Le comité de bassin a créé 8 commissions territoriales (Adour, Charente, Dordogne, Garonne, Littoral et fleuves côtiers, Lot, Nappes profondes et Tarn-Aveyron).
 
@@ -579,7 +553,6 @@ Par ailleurs, les encaissements font également l’objet des opérations non bu
 - le recouvrement des redevances mutualisées « cynégétique » (43,9 M€) et « protection du milieu aquatique » (6 M€) pour le compte des autres agences, comptabilisé également en décaissements lors de leur reversement.
 
 <!-- p. 30 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 3.2.2. Dépenses
 
@@ -616,7 +589,6 @@ Le solde budgétaire s’élève finalement à 28,4 M€ du fait des recettes et
 L’évolution de la trésorerie de 2021 à 2022 s’explique essentiellement par l’impact de la crise sanitaire et du contexte économique lié au conflit en Ukraine, qui ont eu pour conséquence un ralentissement des demandes de paiement sur les dossiers en cours d’exécution. Aussi le tendanciel pluriannuel de la trésorerie présente une courbe légèrement à la hausse pour lequel l’agence garde une attention particulière. Le contexte économique a également mené à un niveau d’engagement global plus fiable que prévu
 
 <!-- p. 31 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les restes à payer (RAP) en subvention fin 2022 sont de 537,69 M€ (dont 24,6 M€ au titre du plan France Relance et 78,4 M€ au titre du 10ème programme) et les restes à décaisser en avances de 23,24 M€ (dont 10 M€ au titre du 10ème programme). Le taux d’exécution des demandes de paiement reste néanmoins supérieur à celui de 2021 et proche de 100%, ce qui explique la baisse des RAP en subventions et avances (hors MOA) de -58 M€ de 2021 à 2022.
 
@@ -633,7 +605,6 @@ Le tableau ci-après illustre les données 2022 relatives aux recettes et dépen
 Les engagements en matière d’interventions s’élèvent en 2022 à 250,1 M€, dont 32,1 M€ au titre de la contribution à l’OFB (contre 291,6 M€ prévus, après prise en compte des besoins supplémentaires en cours d’année), soit un taux d’exécution de 85,8%.
 
 <!-- p. 32 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les interventions, d’un montant global d’AE de 217,97 M€, pour 254 M€ prévus (hors contributions aux opérateurs de l’eau et de la biodiversité), se répartissent de la manière suivante :
 
@@ -654,7 +625,6 @@ Enfin, pour la prime de performance épuratoire, le taux d’exécution est de 9
 A ces interventions sous forme de subventions ou sous maîtrise d’ouvrage agence, consommant des AE, s’ajoutent les aides octroyées sous forme d’avances remboursables de 1 M€ (15 M€ prévus).
 
 <!-- p. 33 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 3.3.2. Paiements relatifs aux interventions
 
@@ -677,7 +647,6 @@ Le niveau de consommation des crédits de paiement varie suivant les domaines :
 Le montant total de redevances encaissées sur le bassin Adour-Garonne s’élève à 304,6 M€, proche des prévisions. La baisse globale (-12,3 M€) observée par rapport à l’année 2021, s’explique notamment par une légère diminution du produit des redevances pour pollution et collecte domestique (- 4,4 M€). De plus, le rendement des redevances pour prélèvement sur la ressource apparaît de nouveau en baisse (-6,5 M€) comparativement à l’année 2021. S’agissant des redevances fondées sur les autres usages de l’eau (stockage en période d’étiage, protection du milieu aquatique, etc.), elles s’élèvent, au titre de l’année 2022, à 1,8 M€, montant relativement stable depuis 2019. La redevance cynégétique, quant à elle, se maintient à niveau de l’ordre de 4 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: Agences de l'eau -->
 
 Pour mémoire, le 11e programme a été bâti sur le maintien des taux de redevance à leur valeur de 2018. De plus, le changement du système d’information financière de l’agence en 2018 avait imposé des périodes de gel d’opérations, notamment des émissions de redevances tardives qui n’avaient donc pas pu donner lieu à encaissements en 2018. Il en est résulté un report d’encaissements sur la période du 11e programme, marqué notamment par un dépassement du plafond de l’agence de 10,3 M€ minoré à 8,8 M€ en 2019, en application des dispositifs du 2 du III bis de l’article 46 de la loi de finances pour 2012 modifié, puis de 40,2 M€ minoré à 6,2 M€ en 2020, et de 13,3 M€ du plafond modifié en 2021 (mise sous plafond de la part de la redevance pollution diffuse, dédiée au volet national d'Ecophyto, intégrée en 2021 dans la contribution versée à l’OFB) minoré à 10,82 M€.
 
@@ -686,17 +655,14 @@ Par ailleurs, les redevables de l’agence de l’eau Adour-Garonne ont eu massi
 Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements relatifs au 11e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 35 -->
-<!-- entete-page: Agences de l'eau -->
 
 # Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Adour-Garonne au titre des 11e programmes d’intervention – Réalisations 2019-2022_Prévisions 2022-2024 hors plan eau (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 36 -->
-<!-- entete-page: Agences de l'eau -->
 
 Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Adour-Garonne au 31 décembre 2022 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 37 -->
-<!-- entete-page: Agences de l'eau -->
 
 # 4. AGENCE DE L’EAU ARTOIS-PICARDIE
 
@@ -713,7 +679,6 @@ L’objectif 2027 est d’atteindre 50% de masses d’eau de surface en bon éta
 Longtemps épargné, le bassin Artois-Picardie connait désormais régulièrement des tensions au niveau quantitatif. En 2022, les déficits pluviométriques constatés ont conduit à la mise en place de restriction des usages de l’eau dès le mois de mai. Le niveau de « crise sécheresse » a même dû être activé sur le secteur de l’Yser par la préfecture du Nord, mesure inédite sur le bassin. L’année 2022 est la première année de déploiement des contrats d’actions pour la ressource en eau (CARE) sur le bassin Artois-Picardie. Ces contrats visent à disposer de plans d’actions fixant des objectifs de baisse des pressions sur la ressource et d’indicateurs de suivi associés, et à recueillir l’adhésion des acteurs du territoire par la signature de ce contrat. Il permet de mobiliser des aides de l’agence pour les études, l’animation, les travaux de sécurisation de la ressource et de bonifier certaines aides directes aux agriculteurs.
 
 <!-- p. 38 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le siège de l’agence de l’eau est à Douai. L’agence comporte deux autres implantations à Boulogne et à Amiens.
 
@@ -734,7 +699,6 @@ L’écart à la prévision provient principalement de :
 De plus, les ressources propres, encaissées à hauteur de 3,71 M€ pour 2,97 M€ prévus, soit exécutées à 125,3%, sont notamment constituées des frais de gestion pour la perception de la redevance pour pollutions diffuses pour l’ensemble des agences de l’eau de 1,84 M€ et des remboursements de trop perçus sur subventions à la suite d’annulations de dossiers d’intervention de 1,54 M€ pour 0,80 M€ prévus, écart qui explique le niveau de consommation précité.
 
 <!-- p. 39 -->
-<!-- entete-page: Agences de l'eau -->
 
 L’agence a également bénéficié de recettes fléchées à hauteur de 10,44 M€, dont 7,06 M€ relatifs à la mise en œuvre du plan France relance en 2022. De plus, dans le cadre du dispositif (LFR2022) en faveur des opérations de rénovation des réseaux d’alimentation en eau potable pour la réduction des fuites, un encaissement de 3,38 M€ a été réalisé en fin d’exercice.
 
@@ -769,7 +733,6 @@ En complément, les décaissements font également l’objet des opérations non
 Le solde budgétaire excédentaire s’établit à 12,16 M€ (solde déficitaire prévu de 16,56 M€). L’écart à la prévision de 28,72 M€ est principalement lié aux encaissements supérieurs de 14,22 M€, compte tenu de l’absence d’écrêtement pour l’Agence, et à des dépenses inférieures de 14,50 M€ du fait notamment les crédits non consommés à hauteur 12,71 M€ sur l’enveloppe intervention. A noter que 3,75 M€ du solde budgétaire est constitué des opérations fléchées au titre du plan France Relance (0,36 M€) et du dispositif en faveur des opérations de rénovation des réseaux d’alimentation en eau potable pour la réduction des fuites (3,38 M€) non prévu au BR et encaissé en toute fin d’exercice.
 
 <!-- p. 40 -->
-<!-- entete-page: Agences de l'eau -->
 
 Aussi, en fin d’exercice, le niveau de la trésorerie s’élève à 89,98 M€, après un apport à hauteur de 25,59 M€ (prélèvement de 7,75 M€ prévu). Cette hausse porte essentiellement sur la baisse des décaissements pour les subventions et avances remboursables des dossiers d’intervention après un exercice 2021 exceptionnel, une absence d’écrêtement des redevances et des encaissements relatifs aux recettes fléchées en fin d’exercice. Après une diminution constante depuis le début de mise en œuvre du 11ème programme, la trésorerie est en progression fin 2022 pour les raisons évoquées supra. A noter qu’au niveau infra-annuel, l’analyse du plan de trésorerie fait apparaitre un niveau de trésorerie contenu entre 27,34 M€ et 142,06 M€.
 
@@ -778,7 +741,6 @@ En parallèle, compte tenu des autorisations d’engagement d’un total de 154,
 Le tableau ci-après illustre les données 2022 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Artois-Picardie.
 
 <!-- p. 41 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 4.3. Mise en œuvre du 11e programme d’intervention
 
@@ -811,7 +773,6 @@ Selon les domaines, ces crédits de paiement spécifiques aux interventions, hor
 - 42,4 M€ (pour 47,6 M€ prévus) dans le domaine 3, dont 17,33 M€ (pour 22,95 M€ prévus) pour la restauration et gestion des milieux ;
 
 <!-- p. 42 -->
-<!-- entete-page: Agences de l'eau -->
 
 - 17 M€ pour les primes à la performance épuratoire (pour 17 M€ prévus) ;
 
@@ -830,17 +791,14 @@ Pour mémoire, lors de l’élaboration et du vote du 11e programme d’interven
 Par ailleurs, le recours à la télé-déclaration demeure très élevé sur le bassin Artois-Picardie (95,06% en 2022), supérieur aux valeurs-cibles définies dans le contrat d’objectifs et de performance (92,8%). S’agissant des contrôles fiscaux, ils ont porté en 2022 sur 10,18% du montant total des redevances perçues et 12,2% du total des redevables et ont ainsi rempli les exigences mentionnées dans le COP. Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements du 11e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 43 -->
-<!-- entete-page: Agences de l'eau -->
 
 # Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Artois-Picardie au titre des 11e programmes d’intervention – Réalisations 2019-2022_Prévisions 2022-2024 hors plan eau (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 44 -->
-<!-- entete-page: Agences de l'eau -->
 
 Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Artois-Picardie au 31 décembre 2022 (en M€)(source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 45 -->
-<!-- entete-page: Agences de l'eau -->
 
 # 5. AGENCE DE L’EAU LOIRE-BRETAGNE
 
@@ -857,7 +815,6 @@ Le coût de mise en œuvre du programme de mesures 2022-2027 (PDM), qui traduit 
 Le comité de bassin s’appuie sur cinq commissions thématiques (commission mixte CA-CB programme, planification, communication et action internationale, littoral et inondations, plan Loire), cinq commissions territoriales (Allier-Loire amont, Loire moyenne, Maine-Loire-Océan, Vilaine et côtiers bretons, Vienne et Creuse), une commission milieux naturels et un conseil scientifique. Quant au conseil d’administration, il s’appuie sur quatre commissions (programme, budget et finances, aides et évaluation de la politique d’intervention).
 
 <!-- p. 46 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le siège de l’agence de l’eau est à Orléans. L’agence a cinq délégations régionales : Centre-Loire située à Orléans sur le même site que le siège, Allier-Loire amont à Clermont-Ferrand, Maine Loire Océan à Nantes et au Mans, Poitou-Limousin à Saint-Benoît (Poitiers) et Armorique à Ploufragan (Saint-Brieuc).
 
@@ -880,7 +837,6 @@ Par ailleurs, les opérations non budgétaires suivantes font l’objet d’enca
 - les remboursements au titre des dépenses mutualisées (1,42 M€) portées par l’agence pour le compte des autres agences, à savoir les marchés mutualisés lancés les années précédentes, comme les logiciels « achat publics » et « financier », et les marchés portant sur le suivi des algues vertes et sur la gestion des données qualité de l’eau démarrés en 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 5.2.2. Dépenses
 
@@ -909,7 +865,6 @@ En complément, les décaissements font également l’objet des opérations non
 La présentation des principales masses du budget exécuté au regard du dernier budget rectificatif indique que le solde budgétaire déficitaire prévu de -12,61 M€ s’élève finalement à -4,84 M€, en raison principalement de la sous consommation des crédits de paiement à hauteur de 1,9 M€ et de recettes budgétaires supérieures de 5,9 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: Agences de l'eau -->
 
 La trésorerie est abondée de 17,05 M€ (pour un abondement de 15,9 M€ attendu) pour un niveau de trésorerie total de 90,5 M€ au 31 décembre 2022, lié à deux facteurs :
 
@@ -922,7 +877,6 @@ Enfin, le montant total des restes à payer (RAP) s’élève à 599,62 M€, do
 Le tableau ci-après illustre les données 2022 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Loire-Bretagne.
 
 <!-- p. 49 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 5.3. Mise en œuvre du 11e programme d’intervention
 
@@ -951,7 +905,6 @@ Selon les domaines, ces crédits de paiement spécifiques aux interventions, hor
 - 32,5 M€ (pour 37,36 M€ prévus) dans le domaine 1 ;
 
 <!-- p. 50 -->
-<!-- entete-page: Agences de l'eau -->
 
 - 116,48 M€ (pour 116,61 M€ prévus) dans le domaine 2 ;
 
@@ -974,17 +927,14 @@ La baisse constatée du rendement global des redevances perçues de 2021 (381,4 
 Par ailleurs, le recours à la télédéclaration demeure très élevé sur le bassin Loire-Bretagne (95,57% en 2022), supérieur aux valeurs-cibles définies dans le contrat d’objectifs et de performance (94%). S’agissant des contrôles fiscaux, ils ont porté en 2022 sur 9,75% du montant total des redevances perçues et 2,74% du total des redevables, suivant les exigences fixées dans le COP. Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements relatifs au 11e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 51 -->
-<!-- entete-page: Agences de l'eau -->
 
 # Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Loire-Bretagne au titre des 11e programmes d’intervention – Réalisations 2019-2022_Prévisions 2022-2024 hors plan eau (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 52 -->
-<!-- entete-page: Agences de l'eau -->
 
 Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Loire-Bretagne au 31 décembre 2022 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 53 -->
-<!-- entete-page: Agences de l'eau -->
 
 # 6. AGENCE DE L’EAU RHIN-MEUSE
 
@@ -999,7 +949,6 @@ Le bassin Rhin-Meuse présente une population de 4,4 millions d’habitants, un 
 - 100% des masses d’eau souterraines en bon état quantitatif. Le bassin Rhin-Meuse a été une nouvelle fois touché par la sécheresse. Sur les 5 dernières années, 4 forment les étiages les plus sévères mesurés depuis 1982. Aussi, en matière d’alimentation en eau potable, le plan d’aides spécial sécheresse, adopté en octobre 2022, vise à renforcer la résilience des services d’eau potable, soit en favorisant les travaux d’amélioration des rendements, soit en accompagnant les collectivités dans les démarches de sécurisation de l’approvisionnement en eau. Le comité de bassin Rhin-Meuse a mis en place, en son sein, des commissions spécialisées et territorialisées pour préparer ses travaux et élargir la concertation au plus près des territoires. Par délégation du conseil d’administration, la commission des aides financières, composée des administrateurs, délibère sur l’attribution des aides financières accordées aux personnes publiques et privées. La commission des programmes, commission mixte du conseil d’administration et du comité de bassin, est chargée, quant à elle, de faire des propositions sur la préparation ou la révision du programme pluriannuel d’activité de l’Agence de l’eau Rhin-Meuse.
 
 <!-- p. 54 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le siège de l’Agence de l’eau Rhin-Meuse est situé à Rozérieulles, dans l’agglomération messine.
 
@@ -1020,7 +969,6 @@ Les recettes globales s’élèvent à 176,3 M€ (172,2 M€ prévus) pour l’
 Les dépenses budgétaires totales en crédits de paiement (CP) de l’année 2022 s’élèvent à 178,3 M€ (182,1 M€ prévus), soit 97,9% des prévisions rectifiées. Ce taux résulte essentiellement de la consommation satisfaisante des crédits de paiement « intervention ». A noter que les demandes de premiers acomptes, issues des engagements 2021 effectués en majorité en fin d’année, ont fait l’objet de versements en 2022. On constate 27,5 M€ de crédits de paiements supplémentaires « intervention » versés, par rapport à l’exercice 2021. Cette progression s’explique à la fois par les revues de projets régulièrement menées avec les grands comptes, et par l’augmentation du taux de premier acompte relevé à 50% en 2022. Ces dépenses se répartissent suivant les enveloppes présentées dans le tableau ci-après, comme suit :
 
 <!-- p. 55 -->
-<!-- entete-page: Agences de l'eau -->
 
 - l’enveloppe « intervention » à hauteur de 160,4 M€ en crédits de paiement (162,4 M€ prévus) fait l’objet d’un exposé détaillé dans la partie suivante (Cf. 6.3), à noter que 5,3 M€ concernent les paiements des aides du plan « France Relance » et 22,5 M€ correspondent à la contribution à l’OFB ;
 
@@ -1039,7 +987,6 @@ Les dépenses budgétaires totales en crédits de paiement (CP) de l’année 20
 Au vu du niveau des recettes et dépenses budgétaires présentées précédemment, le solde budgétaire de l’année 2022 est déficitaire à hauteur de 1,9 M€, contre un déficit prévu de 9,8 M€ après ajustement en cours d’année. Par ailleurs, l’équilibre financier de l’agence, compte tenu du déficit budgétaire et des financements et besoins, est constitué d’un abondement de trésorerie de 5,6 M€, contre un prélèvement de 1,9 M€ prévu au budget rectificatif. Ainsi, la trésorerie atteint un niveau élevé de 86,9 M€ en fin d’année 2022 (79,3 M€ prévus). Les engagements en cours, mobilisés dès 2021, devraient néanmoins rapidement mobiliser les crédits de paiement compte tenu du niveau de maturité des opérations lors des notifications d’attributions d’aides. La dernière modification du taux de premier acompte des aides attribuées devrait également permettre des décaissements plus importants. De plus, l’agence continue de mener les revues d’opérations avec les grands comptes afin de suivre au plus près l’avancement des dernières opérations financées. Enfin, les restes à payer d’un montant de 272,75 M€ fin 2022, intègrent ceux relatifs aux aides attribuées sous forme de subventions de 266,58 M€, dont 7,81 M€ M€ au titre des aides attribuées au titre du plan France relance (qui font l’objet de recettes fléchées), et 6,17 M€ au titre de marchés contractualisés directement par l’agence et de diverses commandes restant à dénouer. Les RAP se décomposent entre ceux issus du programme en cours de 235,8 M€ et ceux provenant des programmes antérieurs de l’ordre de 37 M€. Pour mémoire, il n’y a plus de reste à décaisser au titre des avances remboursables attribuées depuis fin 2021. A noter que fin 2022, 92% des restes à payer sont constitués d’aides attribuées au cours des quatre dernières années : ceci est le résultat de revues de dossiers menées régulièrement avec les bénéficiaires d’aides, qui permettent de disposer d’un stock d’aides récentes. Cette légère diminution des RAP de 2021 à 2022 s’explique par la stabilisation du niveau des engagements et par l’augmentation des paiements et des annulations réductions. En effet, le montant des annulations réductions est de 13,2 M€, soit le double par rapport à l’année précédente. Un travail de revue des opérations engagées au cours des programmes précédents a été effectué en 2022. Ce chantier, qui n’avait pas été mené depuis trois ans environ, a ainsi permis de solder un nombre plus conséquent de dossiers prescrits ou caduques. Le niveau de trésorerie fin 2022, de l’ordre de 5,8 mois de dépenses, permet d’assurer une couverture des restes à payer et de faire face à la montée en puissance des engagements dans les années à venir. Le tableau ci-après illustre les données 2022 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Rhin-Meuse.
 
 <!-- p. 56 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 6.3. Mise en œuvre du 11e programme d’intervention
 
@@ -1050,7 +997,6 @@ Les engagements de l’agence en matière d’interventions s’élèvent en 202
 - 14,31 M€ (15,5 M€ prévus) dans le domaine 1 « actions de connaissance, de planification et de gouvernance », soit 63,1% des dotations totales prévues sur 6 ans ;
 
 <!-- p. 57 -->
-<!-- entete-page: Agences de l'eau -->
 
 - 52,72 M€ (pour 63,26 M€ prévus) dans le domaine 2 « mesures générales de gestion de l’eau », soit 58,4% des prévisions 2019-2024 ;
 
@@ -1075,24 +1021,20 @@ Les paiements des interventions en 2022 (dont plan de relance et contribution à
 - 22,48 M€ pour la contribution à l’OFB, comptabilisée dans les interventions. Comme évoqué supra, les crédits de paiements en matière d’interventions ont progressé de 27,5 M€ de 2021 à 2022, du fait à la fois des revues de projets régulièrement menées avec les grands comptes et de l’augmentation du taux de premier acompte relevé à 50% en 2022, et également des engagements conséquents opérés fin 2021, dont les paiements sont intervenus en 2022.
 
 <!-- p. 58 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 6.3.3. Recettes de redevances encaissées
 
 Le montant total des redevances encaissées par l’Agence de l’eau Rhin-Meuse s’élève à 164,9 M€ en 2022, en diminution de l’ordre de 3,3 M€ par rapport à l’année 2021, si l’on tient compte de l’écrêtement 2021 à hauteur de 2,4 M€. Cette progression globale s’explique principalement par la diminution des redevances pour prélèvements de 5,3 M€ et de celles pour pollution et collecte non domestique de 2,8 M€, non compensée par la hausse des redevances pour pollution et collecte domestique 4,4 M€. Par ailleurs, la fin de l’exercice 2022 a connu un décalage d’encaissement pour les redevances relatives aux prélèvements des collectivités, dont les dossiers ont été instruits tardivement, pouvant mener à des encaissements en 2023. S’agissant de la redevance irrigation, la baisse significative traduit les conditions météorologiques de l’année 2021 exceptionnellement pluvieuse, qui ont généré des prélèvements moindres pour les activités consommatrices. Concernant les redevances mutualisées (pollutions diffuses et pollution élevage), l’encaissement se situe à un niveau conforme par rapport à la prévision d’émission. Enfin, les redevances assises sur les autres usages de l’eau (0,66 M€) sont relativement stables depuis le début du 11e programme et sont désormais constituées uniquement de la redevance pour protection du milieu aquatique. L’année 2022 était la troisième année de mise en place du plafonnement des redevances des agences de l’eau. Ce plafond, fixé à 160,92 M€ pour l’agence, a légèrement été dépassé. En application des dispositifs du 2 du III bis de l’article 46 de la loi de finances pour 2012 modifié, après consolidation des plafonds entre agences, aucun reversement n’a néanmoins dû être effectué par l’agence de l’eau Rhin-Meuse. Par ailleurs, le recours à la télé-déclaration demeure très élevé sur le bassin Rhin-Meuse (94,7% en 2022), nettement supérieur aux valeurs-cibles définies dans le contrat d’objectifs et de performance (88%). L’Agence de l’eau Rhin-Meuse poursuit également une politique ambitieuse en matière de contrôles puisque respectivement 33,4% du total des redevances et 7% du total des redevables ont fait l’objet d’un contrôle fiscal en 2022, résultats largement supérieurs aux exigences fixées dans le COP. Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements relatifs au 11e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 59 -->
-<!-- entete-page: Agences de l'eau -->
 
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhin-Meuse au titre des 11e programmes d’intervention – Réalisations 2019-2022_Prévisions 2022-2024 hors plan eau (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 60 -->
-<!-- entete-page: Agences de l'eau -->
 
 Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Rhin-Meuse au 31 décembre 2022 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 61 -->
-<!-- entete-page: Agences de l'eau -->
 
 # 7. AGENCE DE L’EAU RHÔNE-MÉDITERRANÉE CORSE
 
@@ -1127,7 +1069,6 @@ Le bassin de Corse s’étend sur 8 722 km2 pour 330 000 habitants (et jusqu’�
 Selon l’état des lieux des masses d’eau actualisé en 2020, 88% des masses d’eau superficielles sont en bon état / bon potentiel écologique sur le bassin Corse, 98,4% sont en bon état chimique, et 100% des nappes souterraines sont en bon état chimique (87% des nappes en bon état quantitatif).
 
 <!-- p. 62 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le schéma directeur d’aménagement et de gestion des eaux (SDAGE) 2022-2027 du bassin de Corse se fixe six orientations fondamentales :
 
@@ -1154,7 +1095,6 @@ Le faible écart entre les prévisions et les réalisations masque des variation
 - la redevance pour pollution domestique avec une sous-réalisation (-5,2 M€) due en partie à des variations entre les montants perçus d’acomptes de l’année N+1 et les soldes ;
 
 <!-- p. 63 -->
-<!-- entete-page: Agences de l'eau -->
 
 - la redevance pour collecte domestique (écart de +2,46 M€) s’analyse de manière semblable, avec une variation d’assiette faible (+0,65%) et une baisse notable des acomptes perçus tenant compte de la hausse du taux de redevance (de 0,15 à 0,16€/m3) pour l’année d’activité 2022, ainsi qu’une augmentation importante des soldes ;
 
@@ -1191,7 +1131,6 @@ Ces dépenses se répartissent suivant les enveloppes présentées dans le table
 - l’enveloppe « fonctionnement », consommée à hauteur de 66,50% en AE et 64,54% en CP du budget rectifié, est mobilisée à hauteur de 8,56 M€ en CP en 2022, pour 13,26 M€ prévus ;
 
 <!-- p. 64 -->
-<!-- entete-page: Agences de l'eau -->
 
 - l’enveloppe « investissement », réalisée à 63,41% en AE et 55,92% en CP par rapport au budget rectificatif, traduit un niveau de paiements de 3,63 M€ en 2022, pour 6,49 M€ prévus.
 
@@ -1214,7 +1153,6 @@ A noter que le niveau de trésorerie fin 2021 s’élevait à 159,8 M€, et var
 Le niveau final des restes à payer (RAP) au 31/12/2022 atteint 1 063,8 M€ (844,9 M€ au titre du 11e programme et 218,9 M€ au titre des programmes antérieurs), soit une baisse de 35,6 M€ de 2021 à 2022. Cette variation traduit l’augmentation des RAP de l’année 2022 d’un montant de 7,66 M€, suite notamment aux 22 M€ supplémentaires affectées à l’agence au titre du plan de résilience 2022. Cette tendance haussière a été limitée avec l’annulation de 43,24 M€ de RAP. A noter que la baisse des RAP fin 2022 est nettement plus importante que prévu, notamment grâce à la politique de relance et de solde engagée depuis 4 années relances systématiques effectuées un an après le conventionnement et 2 mois avant le terme de l’échéance de la convention). De plus, une vigilance accrue lors de l’instruction des aides est consacrée à la maturité des dossiers, ayant un résultat positif sur les engagements en 2021 et 2022. Une baisse progressive des RAP est ainsi attendue dans les années à venir. On observe une poursuite de forte baisse des RAP du 10e programme : ainsi, les RAP des 9e et 10e programmes représentent 20,6% et ceux du 11e programme sont désormais largement majoritaires avec 79,4%.
 
 <!-- p. 65 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le tableau ci-après illustre les données 2022 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Rhône-Méditerranée-Corse.
 
@@ -1231,7 +1169,6 @@ L’agence s’est ainsi engagée en matière d’interventions à hauteur de 48
 - 35,87 M€ (pour 36,9 M€ prévus) dans le domaine 1 « actions de connaissance, de planification et de gouvernance », soit 64,6% des dotations totales prévues sur 6 ans ;
 
 <!-- p. 66 -->
-<!-- entete-page: Agences de l'eau -->
 
 - 157,67 M€ (pour 133,95 M€ prévus) dans le domaine 2 « mesures générales de gestion de l’eau », soit 66,1% des prévisions 2019-2024 ;
 
@@ -1266,7 +1203,6 @@ Ce niveau important de consommation est notamment lié au paiement des subventio
 Le montant total des redevances encaissées en 2022 sur le bassin Rhône-Méditerranée-Corse est de 557,5 M€, en progression de 6 M€ par rapport à 2021.
 
 <!-- p. 67 -->
-<!-- entete-page: Agences de l'eau -->
 
 Cette légère hausse résulte essentiellement du rendement des redevances pour pollution et collecte domestique, en augmentation de 14,4 M€ de 2021 (377,9 M€) à 2022 (392,3 M€). De plus, le montant des redevances pour pollution et collecte non domestique apparaît également en légère progression de l’ordre de 1,4 M€.
 
@@ -1279,19 +1215,16 @@ Enfin, la télé-déclaration a continué d’être largement appréciée par le
 Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements relatifs au 11e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 68 -->
-<!-- entete-page: Agences de l'eau -->
 
 # Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhône-Méditerranée-Corse au titre des 11e programmes d’intervention – Réalisations 2019-2022_Prévisions 2022-2024 hors plan eau (en M€) (source :
 
 MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 69 -->
-<!-- entete-page: Agences de l'eau -->
 
 Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Rhône-Méditerranée-Corse au 31 décembre 2022 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 70 -->
-<!-- entete-page: Agences de l'eau -->
 
 # 8. AGENCE DE L’EAU SEINE-NORMANDIE
 
@@ -1310,7 +1243,6 @@ Le changement climatique devrait augmenter de 2°C l’eau de surface, réduire 
 Le comité de bassin s’appuie sur une commission permanente des programmes et de la prospective (C3P) : commission mixte du comité de bassin et du conseil d'administration et six commissions territoriales. Il a créé un conseil scientifique constitué de chercheurs et d’experts reconnus dans diverses disciplines. Le conseil d’administration, lui, s’appuie sur deux commissions (finances et aides).
 
 <!-- p. 71 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le siège de l’agence de l’eau est à Courbevoie, et l’agence dispose d’implantations également à Sens, Châlons-en-Champagne, Compiègne, Rouen, Hérouville-Saint-Clair (près de Caen).
 
@@ -1329,7 +1261,6 @@ La répartition des redevances encaissées selon les usages est globalement iden
 Les recettes propres (5,1 M€, pour 3,7 M€ prévus), exécutées à 138,6% des prévisions rectifiées, concernent, pour les plus significatifs, les remboursements des trop versés de subvention (4,8 M€), les loyers perçus dans le cadre de la mise à disposition de locaux et loyers divers (0,17 M€). De plus, l’agence a bénéficié de recettes fléchées au titre des crédits de mise en œuvre du plan France Relance à hauteur de 26,17 M€ en 2022, et une subvention depuis le programme 113 à hauteur de 18,34 M€ pour la rénovation des réseaux d’alimentation en eau potable visant à réduire leur taux de fuite, décidée dans le cadre de la LFR2022. Par ailleurs, les opérations non budgétaires faisant l’objet d’encaissements sont majoritairement constituées du flux en retour des avances consenties aux attributaires d'aides de 127,1 M€, conformes des prévisions. De plus, concernant les dépenses mutualisées relatives à la DSIUN, supportées par l’agence de l’eau Seine-Normandie pour le compte des six agences, les remboursements de la part des autres agences se sont élevés à 7,3 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 8.2.2. Dépenses
 
@@ -1354,7 +1285,6 @@ Ces niveaux d’exécution budgétaire aboutissent à la constitution d’un sol
 Aussi, au vu du solde budgétaire déficitaire, complété des encaissements non budgétaires de 134,37 M€, supérieurs aux décaissements non budgétaires de 114,53 M€, l’agence constate un prélèvement de la trésorerie de 47,17 M€. Aussi le niveau de trésorerie s’établit à 147,22 M€ fin 2022 (soit 1,8 mois d’activité). Il atteint ainsi un niveau supérieur de 61,75 M€ à celui prévu au budget rectificatif 2022 (85,47 M€), qui s’explique essentiellement par l’écart de 58 M€ observé entre la prévision et l’exécution des décaissements de subventions aux maîtres d’ouvrage. A noter également le produit fléché de 18,34 M€ versé mi-décembre 2022 (sans engagement ni décaissement sur l’exercice 2022, et conduisant donc mécaniquement à une hausse de la trésorerie à cette hauteur) depuis le programme 113 de l’Etat pour financer les réseaux d’alimentation en eau potable.
 
 <!-- p. 73 -->
-<!-- entete-page: Agences de l'eau -->
 
 Au 31 décembre 2022, le volume global de restes à payer (RAP) s’élève à 1,2 Md€ (subventions et opérations de fonctionnement et d’investissement engagées mais non décaissées). A souligner que dans le cadre du plan d’apurement engagé en 2019 privilégiant notamment la clôture des conventions les plus anciennes et l’examen des conventions arrivant à échéance au regard de la prescription quadriennale, le montant des encours antérieurs au 11e programme (avant 2019) s’élève à 87 M€ au 31 décembre 2022. L’ensemble des conventions engagées avant 2012 a été clôturé. Les RAP relatifs au 11e programme atteignent 1 125 M€, dont ceux spécifiques à la mise en œuvre du plan de relance de 31,7 M€. L’évolution du niveau des RAP de 2021 (1 026 M€) à 2022, à hauteur de 163,7 M€, est maitrisée et tient compte des dégagements de 43,4 M€ opérés en 2022.
 
@@ -1367,7 +1297,6 @@ Le tableau ci-après illustre les données 2022 relatives aux recettes et dépen
 Les engagements en matière d’interventions s’élèvent en 2022 à 904,5 M€ (928,1 M€ prévus), soit un taux d’exécution de 97,4% des prévisions ajustées. Cette quatrième année de mise en œuvre du 11e programme montre un dynamisme particulièrement soutenu des engagements, malgré le contexte de crise. Ce dynamisme a été également accompagné grâce à l’enveloppe supplémentaire décidée dans le cadre de l’adoption du plan de résilience, qui s’est matérialisé par une augmentation des autorisations d’engagement de 18 M€ pour l’agence de l’eau Seine-Normandie. Les engagements de subventions ont atteint 677,6 M€ en 2022, soit 98,6% des prévisions rectifiées (686,9 M€). A noter que la forte hausse des autorisations d’engagements (AE) globales de 2021 à 2022 (+164,1 M€), provient principalement de la progression des engagements de subventions de +116,13 M€.
 
 <!-- p. 74 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les interventions d’un montant global d’autorisations d’engagement de 758,76 M€ (hors contribution à l’OFB de 145,4 M€) se répartissent comme suit :
 
@@ -1394,7 +1323,6 @@ L’année 2022 a été particulièrement marquée par :
 A ces interventions sous forme de subventions ou sous maîtrise d’ouvrage de l’agence, consommant des autorisations d’engagement, s’ajoutent les aides octroyées sous forme d’avances remboursables d’un total de 111,3 M€ (68,7 M€ prévus et 75,5 M€ en 2021), tous domaines d’intervention confondus, en 2022. Ce niveau est le reflet d’une meilleure attractivité de cette modalité d’aide, dans un contexte de remontée des taux d’emprunts pour les maîtres d’ouvrage.
 
 <!-- p. 75 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 8.3.2. Paiements relatifs aux interventions
 
@@ -1421,24 +1349,20 @@ Concernant les redevances qui ne sont pas gérées par l’agence de l’eau, le
 Concernant la télédéclaration, elle s’est largement imposée sur le bassin Seine-Normandie et a encore progressé en 2022 avec 98,7% des redevables y ayant recours, avec notamment la mise en œuvre d’un compte utilisateur unique au sein du portail de télé-services.
 
 <!-- p. 76 -->
-<!-- entete-page: Agences de l'eau -->
 
 Enfin, la politique de contrôle fiscal, déployée depuis 2014 par l’agence, permet de dépasser les cibles fixées dans le contrat d’objectifs et de performance, Ces contrôles ont porté sur les années d’activité 2019, 2020 et 2021. Le taux de redevables contrôlés pour l’année d’origine 2019, dont les contrôles se sont achevés en 2022, s’élève ainsi à 4,6% (pour une cible de 2%), et le pourcentage de redevances contrôlées pour l’année d’origine 2019 est de 18,8 % (soit au-delà de la cible des 5 %).
 
 Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements relatifs au 11e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 77 -->
-<!-- entete-page: Agences de l'eau -->
 
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Seine-Normandie au titre des 11e programmes d’intervention – Réalisations 2019-2022_Prévisions 2022-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 78 -->
-<!-- entete-page: Agences de l'eau -->
 
 Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Seine-Normandie au 31 décembre 2022 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 79 -->
-<!-- entete-page: Agences de l’eau -->
 
 # 9. ANNEXES
 
@@ -1465,7 +1389,6 @@ L’article L. 213-9-1 du code de l’environnement dispose que « pour l'exerci
 - la poursuite et le renforcement des interventions en faveur de la préservation des milieux aquatiques, de la biodiversité et des milieux marins, autrement dit le « grand cycle de l’eau ». Celles-ci poursuivent l’objectif de reconquête du bon état des eaux, fondement des textes communautaires relatifs à la politique de l’eau. Sont par conséquent prioritaires les projets contribuant à l’adaptation au changement climatique, à la lutte contre l’érosion de la biodiversité et à la prévention des impacts de l’environnement sur la santé. De plus, leur révision fin 2021 a conduit à des ajustements entre domaines d’intervention permettant de réaffirmer les grandes priorités des programmes adoptés fin 2018, tout en apportant les inflexions nécessaires compte tenu des retours d’expérience des trois premières années de mise en œuvre, marquées notamment par la crise sanitaire.
 
 <!-- p. 80 -->
-<!-- entete-page: Agences de l’eau -->
 
 Aussi, le plafond global encadrant les dépenses des 11es programmes sur la période 2019-2024 a fait l’objet d’une évolution dans le cadre de l’arrêté 12 janvier 2022, modifiant l’arrêté initial du 13 mars 2019. Les engagements au titre des avances remboursables ont ainsi été plafonnés à hauteur de 0,948 Mds€ et les autorisations d’engagement à hauteur de 12,495 Mds€ réparties suivant leur nature :
 
@@ -1486,7 +1409,6 @@ Aussi, le plafond global encadrant les dépenses des 11es programmes sur la pér
 - à hauteur de 2,156 milliards d’euros par an, en application de l’article 81 de la loi de finances pour 2020, pour intégrer les 51,62 M€ de redevances cynégétiques et droits de timbre associés, perçus par les agences de l’eau à compter de 2020, - à hauteur de 2,197 milliards d’euros par an, en application de l’article 82 de la loi de finances pour 2021, pour intégrer les 41 M€ de part de redevance pour pollution diffuse consacrée au programme national de la politique Ecophyto à compter de 2021. Les domaines d’intervention sont définis selon une nomenclature par ligne programme constituant la nomenclature par destination des dépenses des agences de l’eau. Elle est présentée ci-après.
 
 <!-- p. 81 -->
-<!-- entete-page: Agences de l’eau -->
 
 <!-- tableau id=p081-t071 pages=81 -->
 | Lignes Programme | + | Contenu (items principaux) |
@@ -1511,7 +1433,6 @@ Aussi, le plafond global encadrant les dépenses des 11es programmes sur la pér
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: Agences de l’eau -->
 
 <!-- tableau id=p082-t071 pages=82 -->
 | Lignes Programme | Contenu (items principaux) |
@@ -1532,7 +1453,6 @@ Aussi, le plafond global encadrant les dépenses des 11es programmes sur la pér
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: Agences de l’eau -->
 
 ## 9.2. Les taxes affectées aux agences de l’eau
 
@@ -1565,24 +1485,20 @@ Selon l'article L. 213-10-2 du code de l’environnement, « I. Toute personne, 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: Agences de l’eau -->
 
 La redevance d'une personne ayant des activités d'élevage est assise sur le nombre de ses unités de gros bétail et sur un chargement supérieur à 1,4 unité de gros bétail par hectare de surface agricole utilisée. Le taux de la redevance est de 3 euros par unité. Le seuil de perception de la redevance est fixé à 90 unités et à 150 unités dans les zones visées aux articles 3 et 4 de la loi n° 85-30 du 9 janvier 1985 relative au développement et à la protection de la montagne et, pour les élevages de monogastriques, la conversion des effectifs animaux en unités de gros bétail s'effectue en tenant compte des bonnes pratiques d'alimentation réduisant les rejets de composés azotés. La redevance est perçue à partir de la quarante et unième unité de gros bétail détenue. Son montant est multiplié par trois pour les élevages condamnés pénalement au titre des réglementations relatives à la protection de la qualité des eaux. Pour chaque élément d'assiette, à l'exception des activités d'élevage, le tarif de la redevance est fixé par unité géographique cohérente définie en tenant compte : 1° De l'état des masses d'eau ; 2° Des risques d'infiltration ou d'écoulement des polluants dans les masses d'eau souterraines ; 3° Des prescriptions imposées au titre de la police de l'eau ou relatives à l'eau au titre d'une autre police ; 4° Des objectifs fixés par le schéma directeur d'aménagement et de gestion des eaux et le schéma d'aménagement et de gestion des eaux. » Redevance pour pollution de l’eau d’origine domestique Selon l'article L. 213-10-3 du code de l’environnement, « I. Sont assujettis à la redevance pour pollution de l'eau d'origine domestique : 1° Les personnes abonnées au service d'eau potable, à l'exception de celles acquittant la redevance visée au I de l'article L. 213-10-2 ; 2° Les personnes visées au même I dont les activités entraînent des rejets d'éléments de pollution inférieurs aux seuils visés au IV du même article ; 3° Les usagers visés à l'article L. 2224-12-5 du code général des collectivités territoriales ; 4° Les personnes disposant d'un forage pour leur alimentation en eau, qui mettent en place un dispositif de comptage de l'eau prélevée. II. — L'assiette de la redevance est le volume d'eau facturé à l'abonné (article R. 213-48-2). Pour les personnes visées au 2° du I du présent article, l'assiette de la redevance est plafonnée à 6 000 mètres cubes. Pour les personnes visées aux 3° et 4° du même I, cette assiette comprend également le volume d'eau prélevé sur des sources autres que le réseau de distribution. Le volume d'eau utilisé pour l'élevage est exclu de cette assiette s'il fait l'objet d'un comptage spécifique. Lorsque la tarification de l'eau ne comporte pas de terme proportionnel au volume d'eau consommé, et en l'absence de comptage de l'eau distribuée, l'assiette de la redevance est calculée sur la base d'un forfait par habitant déterminé par décret. III. — L'agence de l'eau fixe, dans la limite de 0,5 euro par mètre cube, un taux par unité géographique cohérente définie en tenant compte : 1° De l'état des masses d'eau ; 2° Des risques d'infiltration ou d'écoulement des polluants dans les masses d'eau souterraines ;
 
 <!-- p. 85 -->
-<!-- entete-page: Agences de l’eau -->
 
 3° Des prescriptions imposées au titre de la police de l'eau ou relatives à l'eau au titre d'une autre police ; 4° Des objectifs fixés par le schéma directeur d'aménagement et de gestion des eaux et le schéma d'aménagement et de gestion des eaux. » Redevance pour modernisation des réseaux de collecte Selon l'article L. 213-10-5 du code de l’environnement, « Les personnes qui acquittent la redevance visée à l'article L. 213-10-2 et dont les activités entraînent des rejets d'eaux usées dans un réseau public de collecte sont assujetties à une redevance pour modernisation des réseaux de collecte. La redevance est assise sur le volume d'eau retenu, avant application d'abattements éventuels, pour le calcul de la redevance d'assainissement mentionnée à l'article L. 2224-12-3 du code général des collectivités territoriales. Les personnes transférant directement leurs eaux usées à la station d'épuration au moyen d'un collecteur spécifique qu'elles ont financé sont exonérées de la redevance pour modernisation des réseaux de collecte. Elle est assise sur le volume d'eaux usées rejetées au réseau d'assainissement si celui-ci est retenu pour le calcul de la contribution aux charges du service d'assainissement en application d'une convention passée entre l'assujetti et le gestionnaire du réseau d'assainissement. Son taux est fixé par l'agence de l'eau en fonction des priorités et des besoins de financement du programme d'intervention mentionné à l'article L. 213-9-1, dans la limite de 0,30 € par mètre cube. Il peut être dégressif, par tranches, en fonction des volumes rejetés. » Selon l’article R. 213-48-10, l'assiette de la redevance prévue à l'article L. 213-10-5 est, sauf en cas d'application du troisième alinéa de cet article, le volume d'eau prélevé sur le réseau d'eau potable ou sur toute autre source retenu pour le calcul du montant de la redevance d'assainissement collectif mentionnée à l'article R. 2224-19-1 du code général des collectivités territoriales, avant application des abattements éventuels des volumes prélevés définis par un barème arrêté par la collectivité ou par une convention passée entre le service d'assainissement et l'établissement raccordé. Lorsque le volume d'eaux usées rejetées au réseau d'assainissement est retenu pour le calcul de la contribution aux charges du service d'assainissement, l'assiette de la redevance est, en l'absence de transmission à l'agence des résultats de mesure de ce volume, calculée selon les dispositions de l'alinéa précédent. Selon l’article L. 213-10-6 du code l’environnement, « Les personnes qui acquittent la redevance visée à l'article L. 213-10-3 et qui sont soumises à la redevance d'assainissement mentionnée à l'article L. 2224-12-3 du code général des collectivités territoriales sont assujetties à une redevance pour modernisation des réseaux de collecte. La redevance est assise sur les volumes d'eau pris en compte pour le calcul de la redevance d'assainissement, à l'exception des volumes d'eau retenus pour le calcul de l'assiette de la redevance mentionnée à l'article L. 213-10-5. Lorsque la tarification de l'eau ne comporte pas de terme proportionnel au volume d'eau consommé, et en l'absence de comptage de l'eau distribuée, l'assiette de la redevance est calculée sur la base d'un forfait par habitant déterminé par décret. Son taux est fixé par l'agence de l'eau en fonction des priorités et des besoins de financement du programme d'intervention mentionné à l'article L. 213-9-1 dans la limite d'un plafond de 0,3 euro par mètre cube. » Redevance pour pollution de l’eau par les activités d’élevage Selon l’article R. 213-48-12 « Toute personne exerçant une activité d'élevage est assujettie à la redevance pour pollution de l'eau d'origine non domestique (IV de l’article L. 210-3-2). Par unités de gros bétail d'une exploitation, on entend les effectifs déclarés chaque année d'animaux d'élevage de cette exploitation répartis par catégorie en fonction de l'espèce animale, du stade physiologique et du mode d'élevage, les effectifs de chaque catégorie étant affectés d'un coefficient de conversion déterminé en tenant compte des rejets azotés des animaux de la catégorie. Le montant de la redevance est triplé pour les redevables ayant fait l'objet d'un procès-verbal d'infraction dans le cadre d'une police administrative spéciale visant à protéger la qualité des eaux en vertu des articles R. 216-8 et R. 216-10 ou du décret n° 77-1133 du 21 septembre 1977 pris pour l'application des articles L. 514-1 et L. 514-2. A la fin de chaque année civile, le préfet communique à l'agence de l'eau la liste des éleveurs verbalisés. » Redevance pour pollutions diffuses Selon l’article L. 213-10-8 du code l’environnement, « I. Les personnes, à l'exception de celles qui exercent une activité professionnelle relevant du 1° du II de l'article L. 254-1 ou du II de l'article L. 254-6 du code rural et de la pêche maritime, qui acquièrent un produit phytopharmaceutique au sens du 1 de l'article 2 du règlement (CE) n° 1107/2009 ou une semence traitée au moyen de ces produits ou commande une prestation de traitement de semence au moyen de ces produits sont assujetties à une redevance pour pollutions diffuses. II. L’assiette de la redevance est la masse de substances contenues dans les produits mentionnés au I : 1° Appartenant, en raison de leur cancérogénicité, de leur mutagénicité sur les cellules germinales ou de leur toxicité pour la reproduction, à une classe de danger prévue par le règlement (CE) n° 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l'étiquetage et à l'emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/ CEE et 1999/45/ CE et modifiant le règlement (CE) n° 1907/2006 ; 2° Appartenant, en raison de leur toxicité aiguë de catégorie 1,2 ou 3 ou en raison de leur toxicité spécifique pour certains organes cibles, de catégorie 1, à la suite d'une exposition unique ou après une exposition répétée, soit en raison de leurs effets sur ou via l'allaitement, à une classe de danger prévue par le règlement (CE) n° 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 précité ; 3° Appartenant, en raison de leur toxicité aiguë pour le milieu aquatique de catégorie 1 ou de leur toxicité chronique pour le milieu aquatique de catégorie 1 ou 2, à une classe de danger prévue par le règlement (CE) n° 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 précité ; 4° Appartenant, en raison de leur toxicité chronique pour le milieu aquatique de catégorie 3 ou 4, à une classe de danger prévue par le règlement (CE) n° 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 précité ; 5° Qui ne répondent pas aux critères des paragraphes 3.6 et 3.7 de l'annexe II au règlement (CE) n° 1107/2009 du Parlement européen et du Conseil du 21 octobre 2009 concernant la mise sur le marché des produits phytopharmaceutiques et abrogeant les directives 79/117/ CEE et 91/414/ CEE du Conseil mais qui sont encore commercialisées ; 6° Dont on envisage la substitution au sens de l'article 24 du règlement (CE) n° 1107/2009 du Parlement européen et du Conseil du 21 octobre 2009 précité. Un arrêté conjoint des ministres chargés de l'environnement et de l'agriculture fixe la liste des substances relevant des 1° à 6° du présent II. ; III. Le taux de la redevance, exprimé en euros par kilogramme, est fixé selon le tableau de référence de catégorie de substance. » L’assiette de la redevance est la masse de substances contenues dans les produits phytopharmaceutiques.
 
 <!-- p. 86 -->
-<!-- entete-page: Agences de l’eau -->
 
 ## Redevance pour prélèvement sur la ressource en eau
 
 Selon l’article L. 213-10-9 du code l’environnement, I. — Toute personne dont les activités entraînent un prélèvement sur la ressource en eau est assujettie à une redevance pour prélèvement sur la ressource en eau. II. — Sont exonérés de la redevance : 1° Les prélèvements effectués en mer ; 2° Les exhaures de mines dont l'activité a cessé ainsi que les prélèvements rendus nécessaires par l'exécution de travaux souterrains et les prélèvements effectués lors d'un drainage réalisé en vue de maintenir à sec des bâtiments ou des ouvrages, ou de rabattre une nappe phréatique conformément à une prescription administrative ; 3° Les prélèvements liés à l'aquaculture ; 4° Les prélèvements liés à la géothermie ; 5° Les prélèvements effectués hors de la période d'étiage, pour des ouvrages destinés à la réalimentation des milieux naturels ; 6° Les prélèvements liés à la lutte antigel pour les cultures pérennes ; 7° Dans la limite d'un maximum de 5 000 mètres cubes par fontaine, les prélèvements destinés exclusivement à l'alimentation en eau des fontaines patrimoniales situées en zone de montagne, à partir d'une ressource classée en catégorie 1, ainsi que la part plafonnée de même manière, destinée à ce même usage, des prélèvements dans une ressource de cette même catégorie pour plusieurs usages. Les fontaines patrimoniales sont celles existant avant 1950. III. — La redevance est assise sur le volume d'eau prélevé au cours d'une année. Lorsqu'une personne dispose d'un forage pour son alimentation en eau, elle est tenue de mettre en place un dispositif de comptage de l'eau prélevée. L'assiette de la redevance est alors majorée par le volume d'eau ainsi prélevé. Lorsque le redevable ne procède pas à la mesure de ses prélèvements, la redevance est assise sur un volume forfaitaire calculé en prenant en compte le caractère avéré ou non de l'impossibilité de la mesure et des grandeurs caractéristiques de l'activité en cause déterminées à partir de campagnes générales de mesure ou d'études fondées sur des échantillons représentatifs. IV. — L'agence de l'eau fixe les montants de volume prélevé au-dessous desquels la redevance n'est pas due. Ces montants ne peuvent être supérieurs à 10 000 mètres cubes par an pour les prélèvements dans des ressources de catégorie 1 et à 7 000 mètres cubes par an pour les prélèvements dans des ressources de catégorie 2. V. — Pour la fixation du tarif de la redevance, les ressources en eau de chaque bassin sont classées en catégorie 1 lorsqu'elles sont situées hors des zones de répartition des eaux définies en application du 2° du II de l'article L. 211-2 ou en catégorie 2 dans le cas contraire. Le tarif de la redevance est fixé par l'agence de l'eau en centimes d'euros par mètre cube, dans la limite des plafonds suivants, en fonction des différents usages auxquels donnent lieu les prélèvements :
 
 <!-- p. 87 -->
-<!-- entete-page: Agences de l’eau -->
 
 <!-- tableau id=p087-t434 pages=87 -->
 | Usages | Catégorie 1 | Catégorie 2 |
@@ -1602,7 +1518,6 @@ Selon l’article R. 213-48-14, l’assiette de la redevance pour prélèvement 
 Selon l’article L. 213-10-10 du code l’environnement, « I. - Une redevance pour stockage d'eau en période d'étiage est due par toute personne qui dispose d'une installation de stockage de plus d'un million de mètres cubes et qui procède au stockage de tout ou partie du volume écoulé dans un cours d'eau en période d'étiage. II. - L'assiette de la redevance est le volume d'eau stocké pendant la période d'étiage. Ce volume est égal à la différence entre le volume stocké en fin de période et le volume stocké en début de période. Les volumes stockés lors des crues supérieures à la crue de fréquence quinquennale et déstockés dans un délai de trente jours à compter de la date à laquelle la crue atteint son maximum ne sont pas pris en compte pour le calcul de l'assiette de la redevance. L'agence de l'eau fixe, dans chaque bassin, la période d'étiage en fonction du régime des cours d'eau. III. - Le taux de la redevance est fixé par l'agence dans la limite d'un plafond de 0,01 euro par mètre cube. »
 
 <!-- p. 88 -->
-<!-- entete-page: Agences de l’eau -->
 
 ## Redevance pour protection du milieu aquatique
 
@@ -1613,37 +1528,30 @@ Selon l’article L. 213-10-12 du code de l’environnement, « I. - Une redevan
 ## Tableaux de suivi des recettes de redevances encaissées – Réalisations 2019-2022_Prévisons 2022-2024 de chaque agence
 
 <!-- p. 89 -->
-<!-- entete-page: Agences de l’eau -->
 
 Suivi des redevances encaissées de l’Agence de l’eau Adour-Garonne – Réalisations 2019-2022_Prévisions 2022-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 90 -->
-<!-- entete-page: Agences de l’eau -->
 
 Suivi des redevances encaissées de l’Agence de l’eau Artois-Picardie – Réalisations 2019-2022_Prévisions 2022-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 91 -->
-<!-- entete-page: Agences de l’eau -->
 
 Suivi des redevances encaissées de l’Agence de l’eau Loire-Bretagne – Réalisations 2019-2022_Prévisions 2022-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 92 -->
-<!-- entete-page: Agences de l’eau -->
 
 Suivi des redevances encaissées de l’Agence de l’eau Rhin-Meuse – Réalisations 2019-2022_Prévisions 2022-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 93 -->
-<!-- entete-page: Agences de l’eau -->
 
 Suivi des redevances encaissées de l’Agence de l’eau Rhône-Méditerranée-Corse – Réalisations 2019-2022_Prévisions 2022-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 94 -->
-<!-- entete-page: Agences de l’eau -->
 
 Suivi des redevances encaissées de l’Agence de l’eau Seine-Normandie – Réalisations 2019-2022_Prévisions 2022-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- p. 95 -->
-<!-- entete-page: Agences de l’eau -->
 
 ## 9.3. Les contrats d’objectifs et de performance 2019-2024 : Axes stratégiques, objectifs opérationnels et indicateurs
 
@@ -1670,7 +1578,6 @@ Ces axes ont été développés et déclinés sous forme d’objectifs opératio
 En réponse aux orientations nationales, la stratégie de mise en œuvre de la politique de l’eau en France s’élabore de manière participative à l’échelle des grands bassins hydrographiques, à travers les comités de bassin qui rassemblent toutes les parties prenantes, et les différentes instances associées, spécialisées par sous-bassin ou par thématique. Le bon fonctionnement de l’ensemble de ces instances est une nécessité pour la dynamique de la gestion locale de l’eau. Les agences de l’eau assurent le secrétariat de ces instances et leur animation.
 
 <!-- p. 96 -->
-<!-- entete-page: Agences de l’eau -->
 
 2/ Connaissance (milieux, pressions) : 4 objectifs, 3 indicateurs (dont 2 de suivi) :
 
@@ -1703,14 +1610,12 @@ L’article 46 de la loi de finances pour 2012 plafonne le montant total des red
 La maîtrise des coûts est un objectif des agences de l’eau, qui poursuivent leurs efforts de recherche d’efficacité, de sélectivité, de simplicité et de lisibilité des différents dispositifs d’aides mis en place. Par ailleurs, les objectifs d’optimisation de leurs moyens, en termes de dépenses propres de fonctionnement et de personnel, mais également de modernisation de leur fonctionnement sont poursuivis sur la période 2019-2024., Ainsi, les agences doivent poursuivre et amplifier les démarches de mutualisation et de dématérialisation, faire évoluer leur organisation et développer des collaborations avec d’autres institutions locales. Le plan d’actions de mutualisation inter-agences validé à l’été 2018 est une réponse structurante et ambitieuse des agences à cet objectif. A ce titre, a été créée en 2021 la direction commune des systèmes d’information des agences. Enfin, les agences veillent à améliorer leur communication et la valorisation des missions qu’elles exercent et actions qu’elles mènent.
 
 <!-- p. 97 -->
-<!-- entete-page: Agences de l’eau -->
 
 ## 9.3.3. Bilan du contrat d’objectifs et de performance 2019-2024 par bassin hydrographique
 
 ## Tableaux de suivi des indicateurs du COP 2019-2024 - Bilan des années 2019-2020-2021-2022 des COP de chaque agence
 
 <!-- p. 98 -->
-<!-- entete-page: Agences de l’eau -->
 
 <!-- tableau id=p098-t112 pages=98 -->
 - **Titre** : Agence de l’eau Adour-Garonne
@@ -1732,17 +1637,14 @@ La maîtrise des coûts est un objectif des agences de l’eau, qui poursuivent 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: Agences de l’eau -->
 
 Agence de l’eau Artois-Picardie
 
 <!-- p. 102 -->
-<!-- entete-page: Agences de l’eau -->
 
 Agence de l’eau Loire-Bretagne
 
 <!-- p. 103 -->
-<!-- entete-page: Agences de l’eau -->
 
 <!-- tableau id=p103-t071 pages=103 -->
 | Activités | Objectifs | Sous-objectifs | N° Indicateur | Libellé de l'indicateur | Libellé de l'indicateur | Unité de mesure | Précision | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Prévisions 2022 | Réalisation 2022 |
@@ -1777,17 +1679,14 @@ Agence de l’eau Loire-Bretagne
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: Agences de l’eau -->
 
 Agence de l’eau Rhin-Meuse
 
 <!-- p. 106 -->
-<!-- entete-page: Agences de l’eau -->
 
 Agence de l’eau Rhône-Méditerranée-Corse
 
 <!-- p. 108 -->
-<!-- entete-page: Agences de l’eau -->
 
 <!-- tableau id=p108-t108 pages=108 -->
 - **Titre** : Agence de l’eau Seine-Normandie

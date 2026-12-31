@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -90,7 +89,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Financement national du développement et de la modernisation de l’apprentissage Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -99,7 +97,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 Textes constitutifs : Loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011, art. 23. Objet : Ce compte retrace : 1º En recettes : a) La part du quota mentionnée au deuxième alinéa de l'article L. 6241-2 du code du travail ; b) Les versements opérés au Trésor public en application des articles L. 6252-10 et L. 6252-12 du même code ; c) Le produit de la contribution supplémentaire prévue à l'article 230 H du code général des impôts ; d) Les fonds de concours. 2º En dépenses : a) Le financement des centres de formation d'apprentis et des sections d'apprentissage pour lesquels la région a conclu une convention et des centres de formation d'apprentis pour lesquels a été conclue une convention avec l'État en application de l'article L. 6232-1 du code du travail ; b) Le financement des actions arrêtées en application des contrats d'objectifs et de moyens mentionnés à l'article L. 6211-3 du même code ou, dans le cas des centres de formation d'apprentis pour lesquels a été conclue une convention avec l'État, des actions de développement et de modernisation arrêtées dans le cadre de cette convention ; c) Le financement d’actions nationales de communication et de promotion de l’apprentissage ; d) Le versement aux entreprises de 250 salariés et plus dépassant le seuil prévu au I de l’article 230 H du code général des impôts d’aides en faveur de l’emploi des personnes mentionnées à ce même I, dans des conditions prévues par décret.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement national du développement et de la modernisation de l’apprentissage Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -120,7 +117,6 @@ Textes constitutifs : Loi n° 2011-900 du 29 juillet 2011 de finances rectificat
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 Financement national du développement et de la modernisation de l’apprentissage ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -144,7 +140,6 @@ b) la « contribution supplémentaire à l’apprentissage », prévue à l’ar
 c) les « recettes diverses et accidentelles » comportent notamment les pénalités versées par les entreprises qui ne se sont pas acquittées de la taxe d'apprentissage auprès d'un organisme collecteur avant le 1er mars, en application de la section 3 du chapitre II du titre V du livre II de la sixième partie du code du travail.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement national du développement et de la modernisation de l’apprentissage Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -164,7 +159,6 @@ c) les « recettes diverses et accidentelles » comportent notamment les pénali
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 Financement national du développement et de la modernisation de l’apprentissage RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -185,7 +179,6 @@ c) les « recettes diverses et accidentelles » comportent notamment les pénali
 # PROGRAMME 787
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 Péréquation entre régions des ressources de la taxe d’apprentissage Programme n° 787 13 -->
 
 ### PROGRAMME 787
 
@@ -201,7 +194,6 @@ c) les « recettes diverses et accidentelles » comportent notamment les pénali
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Péréquation entre régions des ressources de la taxe d’apprentissage Programme n° 787 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -222,7 +214,6 @@ La compensation des disparités de taxe d’apprentissage perçue dans chaque r�
 - la taxe d’apprentissage perçue par apprenti dans chaque région pendant l’année précédente.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 Péréquation entre régions des ressources de la taxe d’apprentissage 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -247,7 +238,6 @@ La compensation des disparités de taxe d’apprentissage perçue dans chaque r�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Péréquation entre régions des ressources de la taxe d’apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -270,7 +260,6 @@ La compensation des disparités de taxe d’apprentissage perçue dans chaque r�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 Péréquation entre régions des ressources de la taxe d’apprentissage 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -283,7 +272,6 @@ La compensation des disparités de taxe d’apprentissage perçue dans chaque r�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Péréquation entre régions des ressources de la taxe d’apprentissage Programme n° 787 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -297,7 +285,6 @@ La compensation des disparités de taxe d’apprentissage perçue dans chaque r�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 Péréquation entre régions des ressources de la taxe d’apprentissage PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 787 19 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -308,7 +295,6 @@ Ce programme a pour but d’affecter mécaniquement et sans contrepartie, en app
 ACTION n° 01 : Péréquation des disparités de la taxe d’apprentissage
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Péréquation entre régions des ressources de la taxe d’apprentissage Programme n° 787 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -325,7 +311,6 @@ Chaque année, les ressources de la section de péréquation du Fonds national d
 Les données relatives à ce second critère sont fournies par la direction de l’évaluation, de la prospective et de la performance (DEPP) du ministère de l’éducation nationale, grâce à la réalisation annuelle de l’enquête dite n° 8.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 Péréquation entre régions des ressources de la taxe d’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 787 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -339,7 +324,6 @@ Les données relatives à ce second critère sont fournies par la direction de l
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Péréquation entre régions des ressources de la taxe d’apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p022-t173 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -372,7 +356,6 @@ Les données relatives à ce second critère sont fournies par la direction de l
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 Péréquation entre régions des ressources de la taxe d’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 787 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -428,7 +411,6 @@ Il est prévu une dépense pour 2012 d’un montant de 200 M€ en AE = CP.
 # PROGRAMME 788
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 25 -->
 
 ### PROGRAMME 788
 
@@ -445,7 +427,6 @@ Il est prévu une dépense pour 2012 d’un montant de 200 M€ en AE = CP.
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -480,7 +461,6 @@ Le programme permet également de financer les actions de modernisation et de d�
 ### INDICATEUR 1.2 Cofinancement effectif du conseil régional dans le cadre des COM apprentissage
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 Contractualisation pour le développement et la modernisation de l’apprentissage PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 788 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -507,7 +487,6 @@ Le programme permet également de financer les actions de modernisation et de d�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -534,7 +513,6 @@ Numéro et intitulé de l’action / sous-action Prévisions FDC et ADP
 Total
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 Contractualisation pour le développement et la modernisation de l’apprentissage PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 788 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -548,7 +526,6 @@ Total
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -569,7 +546,6 @@ Action n° 01 (98,61 %)
 Action n° 02 (1,39 %)
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 Contractualisation pour le développement et la modernisation de l’apprentissage PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 788 31 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -586,7 +562,6 @@ ACTION n° 01 : Contrats d’objectifs et de moyens pour le développement et la
 ACTION n° 02 : Modernisation de l’apprentissage dans les CFA à recrutement national
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -621,7 +596,6 @@ Une convention nationale permettra en 2012 de financer les quelques CFA nationau
 Le recours au Fonds national de développement et de modernisation de l’apprentissage (FNDMA) pour ce type de financement avait été rendu possible par la loi du 30 décembre 2006 pour le développement de la participation et de l'actionnariat salarié et portant diverses dispositions d'ordre économique et social. La transformation du FNDMA en compte d’affectation spéciale ne remet pas en cause cette possibilité.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 Contractualisation pour le développement et la modernisation de l’apprentissage OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 788 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -670,7 +644,6 @@ Explication des valeurs cibles : le cofinancement du conseil régional doit inte
 Le renseignement de cet indicateur implique que l’ensemble des bilans d’exécution soit renseigné de manière fiable.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -685,7 +658,6 @@ Le renseignement de cet indicateur implique que l’ensemble des bilans d’exé
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 Contractualisation pour le développement et la modernisation de l’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 788 35 -->
 
 <!-- tableau id=p035-t173 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -718,7 +690,6 @@ Le renseignement de cet indicateur implique que l’ensemble des bilans d’exé
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -760,7 +731,6 @@ Dans un objectif d’atteinte des 600 000 apprentis à la fin de l’année 2015
 Le montant prévisionnel de dépenses pour 2012 est estimé à 355 M€ en AE = CP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 Contractualisation pour le développement et la modernisation de l’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 788 37 -->
 
 <!-- tableau id=p037-t182 pages=37 -->
 - **Titre** : ACTION n° 02 : Modernisation de l’apprentissage dans les CFA à recrutement national
@@ -790,7 +760,6 @@ De 3 à 4 CFA d’intérêt national devraient ainsi être financés en 2012, po
 # PROGRAMME 789
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 39 -->
 
 ### PROGRAMME 789
 
@@ -807,7 +776,6 @@ De 3 à 4 CFA d’intérêt national devraient ainsi être financés en 2012, po
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -842,7 +810,6 @@ On estime qu’actuellement, le taux moyen d’alternants dans les entreprises d
 Ce programme a principalement pour objectif de financer le « bonus » versé aux entreprises employant plus de 4 % d’alternants ; il pourra également pourra financer des actions de communication et de promotion de l’apprentissage à portée nationale.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 Incitations financières en direction des entreprises respectant les quotas en alternance PROJET ANNUEL DE PERFORMANCES Programme n° 789 41 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -855,7 +822,6 @@ Ce programme a principalement pour objectif de financer le « bonus » versé au
 ### INDICATEUR 2.1 Part des entreprises de plus de 250 salariés employant plus de 4 % d’alternants
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -882,7 +848,6 @@ Ce programme a principalement pour objectif de financer le « bonus » versé au
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 Incitations financières en direction des entreprises respectant les quotas en alternance PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 789 43 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -909,7 +874,6 @@ Numéro et intitulé de l’action / sous-action Prévisions FDC et ADP
 Total
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p044-t237 pages=44 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -924,7 +888,6 @@ Total
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 Incitations financières en direction des entreprises respectant les quotas en alternance PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 789 45 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -945,7 +908,6 @@ Action n° 01 (66,67 %)
 Action n° 02 (33,33 %)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -958,7 +920,6 @@ ACTION n° 01 : Aide de l’État aux entreprises ayant un stock d’alternants 
 ACTION n° 02 : Actions nationales de communication et de promotion de l’apprentissage
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 Incitations financières en direction des entreprises respectant les quotas en alternance PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 789 47 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -993,7 +954,6 @@ Cette action sera encadrée par une instruction du ministère chargé de l’emp
 - les missions locales seront associées au recrutement dès le recensement de l’offre de formation par le développeur.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1030,7 +990,6 @@ Au dénominateur figurent les effectifs de salariés d’entreprises de plus de 
 Explication des valeurs cibles : valeur cible en cohérence avec l’objectif présidentiel de développement du nombre d’alternants (800 000 en 2015).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 Incitations financières en direction des entreprises respectant les quotas en alternance OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 789 49 -->
 
 ### OBJECTIF n° 2 : Diminuer le nombre d’entreprises assujetties à la CSA et favoriser les créations d’emplois en alternance dans l’ensemble des entreprises
 
@@ -1055,7 +1014,6 @@ Mode de calcul : Au numérateur figure le nombre d’entreprises de plus de 250 
 Explication des valeurs cibles : valeur cible en cohérence avec l’objectif présidentiel de développement du nombre d’alternants dans les grandes entreprises (seuil porté de 3 à 4 %).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1070,7 +1028,6 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif pr
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 Incitations financières en direction des entreprises respectant les quotas en alternance JUSTIFICATION AU PREMIER EURO Programme n° 789 51 -->
 
 <!-- tableau id=p051-t173 pages=51 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1103,7 +1060,6 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif pr
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 

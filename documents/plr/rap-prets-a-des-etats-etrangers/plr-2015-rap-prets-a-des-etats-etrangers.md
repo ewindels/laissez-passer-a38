@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -97,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts à des États étrangers
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS À DES ÉTATS ÉTRANGERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2015 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -145,7 +142,6 @@ La deuxième section, qui retrace l’exécution des accords conclus avec les go
 - créditée des remboursements en capital effectués par les États membres de l’Union européenne dont la monnaie est l’euro.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 ÉQUILIBRE DU COMPTE ET RECETTES Prêts à des États étrangers Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -175,7 +171,6 @@ La deuxième section, qui retrace l’exécution des accords conclus avec les go
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2015 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -202,7 +197,6 @@ Les recettes constatées sur la section « Prêts à des États étrangers en vu
 Concernant les prêts à des États étrangers pour consolidation de dettes envers la France, l’écart entre le montant inscrit en LFI (258,14M€) et l’exécution (145,34M€) s’explique principalement par le report du traitement du Soudan (-119,7M€), qui impacte les recettes en capital par refinancement.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 ÉQUILIBRE DU COMPTE ET RECETTES Prêts à des États étrangers Mission 11 -->
 
 ### Justification de l’écart entre le montant des recettes constatées et le montant des recettes prévues au titre de la section n°3
 
@@ -213,7 +207,6 @@ L’écart est de 0,1% sur le programme 853. Les deux échéances semestrielles 
 Il n’y a pas d’écart constaté. L’absence de recette sur la section s’explique par le fait que la Grèce ne remboursera son prêt qu’à partir de 2020. Les intérêts et commissions versées par la Grèce sont comptabilisés en recettes non fiscales du budget général.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -246,7 +239,6 @@ Il n’y a pas d’écart constaté. L’absence de recette sur la section s’e
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS Prêts à des États étrangers Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -268,7 +260,6 @@ Il n’y a pas d’écart constaté. L’absence de recette sur la section s’e
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts à des États étrangers Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -290,7 +281,6 @@ Il n’y a pas d’écart constaté. L’absence de recette sur la section s’e
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 851 -->
 
 # Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
@@ -308,7 +298,6 @@ Il n’y a pas d’écart constaté. L’absence de recette sur la section s’e
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -333,7 +322,6 @@ Compte tenu de la multiplicité des secteurs d’intervention, de la grande vari
 INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 851 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -374,7 +362,6 @@ Différents facteurs exogènes, indépendants de l’activité du programme (év
 En 2015, l’indicateur se situe à 50 %. Huit protocoles signés en 2013 dans cinq pays (Équateur, Indonésie, Jordanie, Tunisie et Vietnam) sont concernés par l’indicateur et quatre sur huit ont fait l’objet d’une imputation dans un délai de deux ans après la signature.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -411,7 +398,6 @@ En 2015, l’indicateur se situe à 50 %. Huit protocoles signés en 2013 dans c
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 851 19 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -440,7 +426,6 @@ En 2015, l’indicateur se situe à 50 %. Huit protocoles signés en 2013 dans c
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -458,7 +443,6 @@ En 2015, l’indicateur se situe à 50 %. Huit protocoles signés en 2013 dans c
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 851 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -479,7 +463,6 @@ En 2015, l’indicateur se situe à 50 %. Huit protocoles signés en 2013 dans c
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -510,7 +493,6 @@ En 2015, l’indicateur se situe à 50 %. Huit protocoles signés en 2013 dans c
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de JUSTIFICATION AU PREMIER EURO Programme n° 851 23 -->
 
 <!-- tableau id=p023-t161 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -546,7 +528,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -563,7 +544,6 @@ Le chiffre des autorisations d’engagement sur années antérieures non couvert
 Par ailleurs, il faut noter que la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volant d’autorisations d’engagement non couvertes par des crédits de paiement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de JUSTIFICATION AU PREMIER EURO Programme n° 851 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -595,7 +575,6 @@ En 2015, les autorisations d’engagement prévues en LFI s’élevaient à 330 
 Les engagements au titre des protocoles RPE se sont élevés à 194 M€. Ils correspondent à six projets : en Côte d’Ivoire, le rééquipement national des hôpitaux de la Côte d'Ivoire (12,35 M€) et la fourniture de 14 ponts métalliques et de leur maîtrise d'œuvre (13,97 M€) ; au Maroc, le financement de 16 rames doubles supplémentaires pour l’extension du réseau de tramway de Casablanca (65 M€) et la mise en place d’une ligne de crédit destinée à la réalisation (par des PME) de projets s’inscrivant dans les priorités de développement économique du Maroc (21 M€) ; aux Philippines, le financement du projet de système intégré de surveillance de l’environnement maritime (projet « PHILO ») (28,52 M€) ; enfin au Salvador, la réhabilitation du système de traitement d'eau potable de Las Pavas et de son réseau d'adduction 53 M€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 À noter que le chiffre d’engagement présenté (115,79 M€) résulte des engagements effectivement réalisés (193,84 M€), déduction faite de 65 M€ d’apurement du protocole Maroc de 2009 (le financement de 16 rames doubles financées en 2015 ayant nécessité une modification par avenant du protocole à hauteur de cette somme) et de 13 M€ d’apurements divers de protocoles inusités.
 
@@ -606,7 +585,6 @@ La consommation de CP représente 182,95 M€. Elle correspond aux paiements eff
 Les écarts constatés entre la prévision et l’exécution s’expliquent par le fait que la concrétisation des intentions de financement liées à des opérations dans les États étrangers dépend de multiples facteurs exogènes (calendrier et priorités politiques du pays bénéficiaire, durée de la négociation, procédures de désignation des prestataires conformément aux règles locales, déroulement du projet lui-même) qui se répercutent sur les calendriers d’engagement et/ou de tirages.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 852 -->
 
 # Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -624,7 +602,6 @@ Les écarts constatés entre la prévision et l’exécution s’expliquent par 
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -643,7 +620,6 @@ Après deux années de stabilité à 81 %, l’indicateur s’est dégradé à 7
 INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l'initiative en faveur des pays pauvres très endettés, et pour lesquels la France faisait partie des cinq plus importants créanciers
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 Prêts à des États étrangers pour consolidation de dettes envers la France OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 852 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -674,14 +650,12 @@ Depuis le projet annuel de performance pour 2010, il a été choisi de suivre l�
 En 2015, le Tchad a atteint le point d’achèvement, ce qui porte à 28 pays le périmètre de l’indicateur (pays PPTE post point d’achèvement pour lesquels la France était l’un des cinq créanciers les plus importants).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 L’indicateur s’établit à 75 % (21 pays sur 28), contre 81 % en 2014 (22 pays sur 27), la dette du Tchad n’étant en effet pas soutenable malgré l’annulation dont ce pays a bénéficié en juin 2015 en Club de Paris (annulation de 100 % de la dette). Concernant les autres pays du périmètre, la dégradation de la soutenabilité de la dette du Ghana, du Cameroun et de la Mauritanie (qui passent d’un risque modéré de surendettement à un risque élevé) n’est pas compensée par une amélioration des Comores et d’Haïti (qui passent en risque modéré). La situation du Burundi, de la République centrafricaine et de Sao Tomé-et-Principe reste inchangée, avec un risque élevé. Plusieurs pays (Ghana, Cameroun et potentiellement Congo pour 2016) apparaissent ainsi dans une situation préoccupante de dette insoutenable malgré les efforts consentis par le passé. Ces pays doivent aujourd’hui mener des politiques de réendettement prudentes, tant en termes de montant que de niveau de concessionnalité.
 
 Par rapport à la situation qui prévalait en 2012, plusieurs pays se sont engagés sur une trajectoire d’endettement non soutenable (en particulier le Ghana et le Cameroun), avec un risque de revenir aux niveaux d’endettement antérieurs à l’initiative PPTE. Inversement, seuls 6 pays sur le périmètre ont une dette soutenable avec un faible risque de surendettement. L’effondrement du prix des matières premières en 2015 (comme le pétrole) a eu un impact négatif très significatif sur les pays exportateurs de matières premières ; cet impact devrait se poursuivre, et potentiellement s’amplifier, tant que les prix restent bas. Ainsi la République du Congo, très dépendante des exportations de pétrole, pourrait passer en risque élevé de surendettement, d’où l’estimation pour 2016 à 71 % (20 pays sur 28).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -716,7 +690,6 @@ Par rapport à la situation qui prévalait en 2012, plusieurs pays se sont engag
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -741,7 +714,6 @@ Par rapport à la situation qui prévalait en 2012, plusieurs pays se sont engag
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -759,7 +731,6 @@ Par rapport à la situation qui prévalait en 2012, plusieurs pays se sont engag
 (*) y.c. FDC et ADP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -780,7 +751,6 @@ Par rapport à la situation qui prévalait en 2012, plusieurs pays se sont engag
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -811,7 +781,6 @@ Par rapport à la situation qui prévalait en 2012, plusieurs pays se sont engag
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p036-t161 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -846,7 +815,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -872,7 +840,6 @@ Les recettes sont constituées des remboursements en capital qui sont effectués
 S’agissant des opérations d’annulation de créances, des crédits budgétaires du programme 110 « Aide économique et financière au développement » de la mission « Aide publique au développement » sont sollicités pour indemniser l’AFD au titre des annulations relevant du cadre de traitements par le Club de Paris ou de décisions françaises (par exemple : dispositions des lois de finances pour 1990 et pour 1995, dites respectivement « Dakar1 » et « Dakar 2 », annulant les créances d’APD sur certains pays d’Afrique sub-saharienne). Pour les créances portées directement par le Trésor, les annulations figurent dans le solde non reporté en loi de règlement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -895,7 +862,6 @@ Les montants d’AE et de CP demandés en LFI 2015 correspondaient pour l’esse
 Par rapport à la prévision en LFI, la consommation n’a concerné que l’apurement des arriérés de l’Argentine vis-à-vis de la France, mis en œuvre dans le cadre de l’accord bilatéral en 2015.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 853 -->
 
 # Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
@@ -912,7 +878,6 @@ Par rapport à la prévision en LFI, la consommation n’a concerné que l’apu
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -933,7 +898,6 @@ Outre les programmes du présent compte de concours financier (programmes 851, 8
 Dans la mesure où le présent programme du compte spécial participe au financement d’instruments d’intervention similaires à ceux mis en place par l’AFD à partir du programme 110, voire dans certains cas cofinancés par le programme 110, ses performances ne peuvent être isolées. De ce fait, il a été décidé que les objectifs structurants définis dans le cadre du programme 110, ainsi que les indicateurs de performance correspondants, seraient communs aux deux programmes et intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -968,7 +932,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -995,7 +958,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 43 -->
 
 <!-- tableau id=p043-t237 pages=43 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1013,7 +975,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 (*) y.c. FDC et ADP
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1034,7 +995,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers JUSTIFICATION AU PREMIER EURO Programme n° 853 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1065,7 +1025,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1101,7 +1060,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers JUSTIFICATION AU PREMIER EURO Programme n° 853 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1112,7 +1070,6 @@ En 2015, l’AFD a consommé 20M€ de CP liés à des AE antérieures pour la b
 Un montant négatif de 280 M€ d’AE a été retranché au programme pour 2015 en raison de la recapitalisation de l’AFD par l’État, qui apportera à l’agence un montant équivalent de ressources sous forme de quasi-capital, en provenance du compte d’affectation spéciale « Participations financières de l’État » (CAS PFE). C’est pourquoi le montant d’AE en - gagées en 2015 n’est que de 480 M€ sur 781 M€ d’AE ouvertes en LFI : 760 M€ d’AE 2015 ont été consommées en 2015 et 280M€ d’AE antérieures à 2015 ont été annulées en 2015 soit une consommation nette d’AE en 2015 de 480 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1152,14 +1109,12 @@ L’AFD a consommé 380 M€ sur les 390 M€ de CP prévus en 2015.
 Aux termes de l’article 3 de la convention du 26 octobre 1998 entre l’État et l’AFD, celle-ci prélève les ressources par dixième du plafond annuel de CP fixé en LFI, à raison d’un prélèvement par mois entre janvier et octobre (en pratique, pour plus de simplicité, l’AFD n’effectue des appels que tous les deux à quatre mois), mais les prélèvements sont interrompus au 1er janvier et au 1erjuillet dans le cas où le solde disponible dans les comptes de l’AFD est supérieur à deux dixièmes du plafond fixé par la LFI, et ils ne reprennent que lorsque le solde redevient inférieur à ce seuil de deux dixièmes.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers JUSTIFICATION AU PREMIER EURO Programme n° 853 49 -->
 
 Compte tenu de la pluriannualité des engagements du programme 853 évoquée ci-dessus, les CP engagés en 2015 correspondent principalement à la mise en œuvre d’engagements antérieurs à 2015 et très marginalement à la mise en œuvre des engagements nouveaux pris en 2015.
 
 La sous-consommation des CP au titre de l’année 2015, de 2,3 %, s’est fortement réduite par rapport à 2014. Elle s’ex-plique par des retards dus à des négociations plus longues pour parvenir aux signatures des prêts, et par voie de conséquence sur les engagements et décaissements des prêts.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 854 -->
 
 # Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
@@ -1176,7 +1131,6 @@ La sous-consommation des CP au titre de l’année 2015, de 2,3 %, s’est forte
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1191,7 +1145,6 @@ Le programme de prêts bilatéraux a donc été interrompu en décembre 2011. Au
 Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement en capital de la Grèce, attendu en 2020. Le compte est donc mis en sommeil.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1224,7 +1177,6 @@ Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1251,7 +1203,6 @@ Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2015 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 55 -->
 
 <!-- tableau id=p055-t237 pages=55 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1269,7 +1220,6 @@ Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement
 (*) y.c. FDC et ADP
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1284,7 +1234,6 @@ Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2015 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro JUSTIFICATION AU PREMIER EURO Programme n° 854 57 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1314,7 +1263,6 @@ Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p058-t161 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1349,7 +1297,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro JUSTIFICATION AU PREMIER EURO Programme n° 854 59 -->
 
 ### JUSTIFICATION PAR ACTION
 

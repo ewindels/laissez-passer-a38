@@ -36,7 +36,6 @@ errata:
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Action extérieure de l’État
 
@@ -49,7 +48,6 @@ errata:
 ###### 0,9 % du budget général hors R & D
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 3 -->
 
 ###### Nombre de dépenses fiscales : 0
 
@@ -61,7 +59,6 @@ Principaux opérateurs :
 - Institut français
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -86,7 +83,6 @@ De manière générale, la mission est marquée par la relative rigidité des gr
 [^1]: 1 Contributions internationales et opérations de maintien de la paix. 2 Subventions pour charges de service public versées aux opérateurs.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 5 -->
 
 Alors que la dégradation des taux de change avait fortement contraint l’exécution 2015, la couverture du risque a à nouveau pu être assurée en 2017 comme en 2016. La mission a cependant une nouvelle fois témoigné de sa faible flexibilité face aux aléas budgétaires d’envergure, comme cette année les surgels des reports et les annulations significatives de crédits.
 
@@ -105,7 +101,6 @@ Les deux déterminants principaux de la soutenabilité de la mission, la masse s
 [^3]: 3 Ministère de l’Europe et des affaires étrangères. 4 Établissements à autonomie financière.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Peu d’évolutions structurelles ayant toutefois été engagées jusqu’à présent sur ces sujets, les observations et recommandations formulées ne peuvent être que réitérées à l’occasion de l’examen budgétaire pour 2017.
 
@@ -124,7 +119,6 @@ Le contrôle interne budgétaire, déployé pour l’ensemble des programmes à 
 Recommandation n° 1 (mise en œuvre incomplète) : Mettre à profit la création d’un outil interministériel de programmation pluriannuelle de l’ensemble des dépenses immobilières, pour apprécier, au plan physico-financier comme au plan de la pertinence, les dépenses et opérations (sur l’ensemble des programmes concernés – 723 et 105) découlant de la stratégie d’implantation du ministère.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 7 -->
 
 La direction de l’immobilier de l’État a annoncé, au cours du deuxième semestre 2017, la mise en place d’une nouvelle application en ligne dénommée « Outil de programmation budgétaire » (OPB), utilisée par toutes les administrations dans le cadre des relations entre responsables de programmes et responsables de BOP sur le CAS 723. Le nouveau cadre de programmation connaît une utilisation effective à compter de début 2018.
 
@@ -143,7 +137,6 @@ Sous réserve que ce comité, qui devra inclure la direction du budget, se donne
 Recommandation n° 1 : Mettre à profit la création d’un outil interministériel de programmation pluriannuelle de l’ensemble des dépenses immobilières, pour apprécier, au plan physico-financier comme au plan de la pertinence, les dépenses et opérations (sur l’ensemble des programmes concernés – 723 et 105) découlant de la stratégie d’implantation du ministère.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -166,7 +159,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 63 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 66
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 9 -->
 
 ## Introduction
 
@@ -185,7 +177,6 @@ En 2017, 42 programmes budgétaires, relevant de 22 missions différentes, conco
 Le budget global de la mission représente 3,00 Md€ en AE et 3,01 Md€ en CP en LFI, soit 45 % des crédits de la politique transverse. Hors masse salariale, les crédits de la mission représentent 2,06 Md€ en AE et 2,07 Md€ en CP.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### 2. Les masses budgétaires et les ressources extrabudgétaires
 
@@ -215,7 +206,6 @@ Après une exécution 2015 fortement contrainte par l’évolution du taux de ch
 [^5]: 5 Montant constaté par le MEAE au 19 janvier 2018. 6 + 3,5 % d’inflation mondiale en 2017 selon le FMI, contre + 1,2 % en France.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 11 -->
 
 D’une manière plus générale, la mission témoigne d’une faible flexibilité face aux aléas budgétaires d’envergure (effet change en 2015, surgel des reports en 2016 et 2017, régulation en 2016 et 2017). En l’absence de réformes plus structurelles encore en attente, les marges de manœuvre en gestion sont limitées, l’essentiel des annulations portant sur la réserve de précaution.
 
@@ -228,7 +218,6 @@ Le MEAE rappelle ainsi qu’il a fait sa part, et qu’il continue de faire sa p
 [^7]: 7 Comme lors du précédent exercice, la direction du budget a toutefois souligné que, s’agissant du seul risque de change, le constat devait être plus nuancé. S’il fait peser une forte contrainte sur le programme 105, en particulier s’agissant des contributions internationales et opérations de maintien de la paix en devises (514,9 M€, soit 45 % des CP HT2), ce risque devrait être relativisé sur les autres programmes : le rapport conjoint IGF-IGAE sur le risque de change (cf. infra) estime les dépenses en devises pour 2015 à seulement 13 % et 3 % du total des crédits budgétaires des programmes 151 et 185.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # 1 L’EXÉCUTION DE LA DÉPENSE
 
@@ -259,7 +248,6 @@ En LFI 2017, les crédits de la mission (3 005,7 M€) diminuent de 48,2 M€ en
 La LFI 2017 a prévu des moyens renforcés afin, d’une part, d’améliorer la sécurité des emprises, intérêts et ressortissants français à l’étranger et, d’autre part, d’assurer l’organisation des élections de 2017. Ces mesures nouvelles se sont accompagnées de redéploiements au sein de la mission, permis par une moindre budgétisation des CIOMP et la poursuite de la rationalisation du fonctionnement.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 13 -->
 
 La dotation du programme 105 s’élève à 1 272,3 M€ en CP hors masse salariale. La baisse des crédits entre 2016 et 2017 (- 7 %) est essentiellement liée à une diminution des CIOMP (- 124 M€, soit - 13 % en raison essentiellement du changement de barème des quotes-parts8 – cf. infra) et des crédits de fonctionnement (- 4,5 % sur le fonctionnement des ambassades). Les crédits liés à la sécurité ont en revanche augmenté en raison du renforcement de la menace (cf. infra). Les crédits d’entretien lourd à l’étranger se sont également accrus afin d’entreprendre les travaux indispensables à la bonne gestion du parc immobilier.
 
@@ -276,7 +264,6 @@ La LFI 2017 confirme la suppression du programme 341, dédié à l’organisatio
 [^8]: 8 Les contributions européennes connaissent néanmoins une augmentation par rapport à la LFI 2016 (+ 4,3 %), du fait notamment de la prise en compte de l’impact complet des retraites à verser aux anciens agents de l’Union de l’Europe occidentale (UEO). 9 Le MEAE précise que la diminution de l’enveloppe de bourses versées à l’AEFE concerne une enveloppe fléchée dans le budget de l’opérateur et n’a pas eu de conséquence structurelle sur celui-ci. Les mesures de trésorerie que l’opérateur a dû mettre en place ont suivi la réduction de sa SCSP. 10 21ème Conférence des parties à la convention-cadre des Nations-Unies sur les changements climatiques.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### 1.1.2.2 Les hypothèses initiales et la qualité de la budgétisation
 
@@ -293,7 +280,6 @@ Les enjeux et risques liés à cette rigidité sont de plusieurs ordres : la cap
 Comme lors des exercices précédents, la Cour rappelle que la notion de rigidité des dépenses doit toutefois être relativisée, ces dépenses n’étant pas toutes obligatoires, stricto sensu, au sens juridique. Certaines pourraient être revues à la baisse, par exemple dans le cadre de renégociations des contributions de la France, comme cela a d’ailleurs été le cas récemment (cf. infra)11.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 15 -->
 
 Une couverture du risque de change à nouveau assurée en exécution
 
@@ -306,7 +292,6 @@ Au titre de l’année 2017, suite à la réception de la lettre-plafond du Prem
 11 Lors de l’examen du précédent exercice, la direction du budget avait notamment rappelé la possibilité de réduire le montant des CIOMP par le renforcement de la dimension budgétaire dans les mandats de négociation au sein des organisations internationales, la promotion d’un paiement des contributions en euros, ou encore une interrogation plus systématique de la présence de la France dans ces organisations en termes de rang, d’efficacité, de contribution à l’influence française et de conformité avec les orientations de la France (à titre d’exemple moins de 500 000 € seraient versés annuellement à une soixantaine d’organisations ou programmes). 12 Pour mémoire, le MEAE estime que ce mécanisme est inopérant lorsque le taux de change est moins favorable que le taux de budgétisation : dans ce contexte, l’achat de devises conduirait, selon lui, à une dépense supérieure aux crédits alloués mettant en jeu la responsabilité de l’ordonnateur, notamment en cas d’inversion de la tendance. La direction du budget estime quant à elle qu’aucun texte ne prévoit que le taux de change mentionné de manière indicative dans les documents budgétaires ne constitue un taux-plancher pour recourir à une couverture. Les dispositions applicables lui semblent juridiquement larges et ne pas avoir emporté une impossibilité juridique de se couvrir, au moins partiellement, dans les circonstances de la gestion 2015. 13 Auxquels s’ajoutent 20 M de dollars américains pour la contribution au Haut-commissariat pour les réfugiés imputée sur la mission Aide publique au développement.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 de budgétisation14 a à nouveau permis une programmation réaliste, notamment sur l’enveloppe des CIOMP. Le MEAE indique que des taux de change plus favorables que le taux de budgétisation ont permis in fine de générer un gain au change de 13,3 M€.
 
@@ -325,7 +310,6 @@ Dans l’attente et afin d’améliorer la couverture du risque de change à moy
 [^14]: 14 Taux fixé à 1,1 dollar américain pour 1 euro en LFI 2017. 15 Les contributions internationales de la France 2007-2014, communication à la commission des finances de l’Assemblée nationale, octobre 2015.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 17 -->
 
 La direction du budget reste quant à elle réservée, dans l'attente d'une instruction plus complète, vis-à-vis de la solution d'une couverture pluriannuelle demandée par le MEAE, en raison notamment de la rigidité de la dépense que cela peut induire, alors même qu’existe un risque de soutenabilité induit par la masse importante des dépenses liées aux contributions internationales, dont il convient de rappeler qu'elles ne sont pas toutes obligatoires stricto sensu et pourraient être revues à la baisse.
 
@@ -340,7 +324,6 @@ Le pilotage de la gestion est également contraint par l’évolution du context
 Lors des précédents exercices, la continuelle dégradation des conditions sécuritaires avait pesé sur l’exécution, entraînant des tensions sur les dépenses de gardiennage et de travaux, et des risques sur les dépenses d’investissement, le contexte sécuritaire ayant également un effet sur la capacité à mener les travaux. Pour surmonter cette difficulté, les 16 La direction du budget rappelle par ailleurs qu’une telle approche a également des limites à prendre en considération sur le plan budgétaire : besoin important d’AE à mobiliser en début de période ; renonciation, le cas échéant, à des gains financiers en cas d’inversement significatif des taux.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 crédits destinés à la sécurité des implantations diplomatiques sur le programme 105 avaient progressé de 13,2 M€ en 2016 (+ 31 %).
 
@@ -363,7 +346,6 @@ Le coût des élections de 2017, moins élevé que prévu (- 2,1 M€ en AE et -
 [^17]: 17 Les dépenses de titre 2 correspondantes sont présentées infra dans la partie sur les composantes de la dépense (67 ETP supplémentaires). 18 Des mesures spécifiques ont également été prévues en matière de formation (0,32 M€, dont les consuls honoraires sur le programme 151), et pour accompagner le déploiement de 40 gardes de sécurité supplémentaires. 19 Deux contributions nouvelles ont par ailleurs été inscrites à des organismes internationaux participant à des actions de contre-propagande.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 19 -->
 
 À l’avenir les réformes électorales proposées par le MEAE permettraient de faire des économies importantes si elles étaient retenues par le législateur, notamment concernant l’envoi dématérialisé de la propagande (9 M€), la fin du vote par correspondance (0,8 M€) ou une réforme des élections européennes consistant à ne plus les organiser dans les États de l’Union européenne où les résidents français pourraient voter directement (3,4 M€).
 
@@ -384,7 +366,6 @@ L’exécution budgétaire 2017 montre une consommation inférieure aux crédits
 L’écart constaté, à l’échelle de la mission, entre la programmation et l’exécution est principalement dû aux annulations en cours de gestion de 199,1 M€ en AE et 208,7 M€ en CP. Ces annulations n’ont été compensées que partiellement par des ouvertures de crédits20. L’écart s’explique également par un reliquat de crédits non consommés de 27,7 M€ en AE et 21,3 M€ en CP (soit 1 % en AE et 0,7 % en CP des crédits disponibles).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le montant des crédits hors titre 2 consommés s’élève à 1,881 Md€ en AE et 1,886 Md€ en CP, soit un taux de consommation par rapport à la LFI de 91 % en AE et CP. Le taux d’exécution par rapport aux crédits disponibles est toutefois supérieur et plus proche de l’enveloppe à disposition du ministère (99 % en AE et CP).
 
@@ -397,7 +378,6 @@ En 2017, le programme 185 a connu une sous-consommation par rapport à l’envel
 [^20]: 20 + 22,7 M€ sur le titre 2 ; + 19,5 M€ en AE et + 21,5 M€ en CP au titre des reports sur le hors titre 2 ; + 14,8 M€ en AE et + 15,1 M€ en CP de crédits de FDC et ADP ; solde positif des transferts / virements de + 10,7 M€. 21 La suspension du vote électronique a entraîné une économie de 0,46 M€. Les campagnes d’information personnalisées des électeurs, par voie numérique pour 80 % des inscrits (14 000 €) et par courrier postal pour les seuls électeurs dépourvus d’adresse électronique (83 000 €), ont évité le recours massif au courrier papier et à l’affranchissement (0,5 M€ en 2012). Les frais d’impression et envoi de la propagande électorale ont aussi été moins coûteux que prévus (- 0,55 M€). Les postes ont enfin fait des économies sur plusieurs plans et ont ainsi pu remonter 0,36 M€ de fonds « libres ».
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 21 -->
 
 ##### 1.2.2 Une baisse des crédits consommés entre 2016 et 2017
 
@@ -414,7 +394,6 @@ L’exécution du programme 185 HT2 est enfin en baisse par rapport à 2016 (- 5
 [^22]: 22 Le MEAE précise que ceci illustre les difficultés rencontrées pour évaluer les crédits nécessaires, une année avant que l’ONU n’ait adopté son budget global des OMP en juin 2017. De même, lors de la budgétisation de ces lignes, le taux de change pour les dépenses passées hors OAT ne pouvait être anticipé.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### 1.3 La gestion des crédits
 
@@ -435,7 +414,6 @@ Il convient de relever que 31,2 M€ de CP hors titre 2 (33,2 M€ titre 2 inclu
 [^23]: 23 Au sein des crédits de sécurité, les lignes « France » (contrats de gardiennage et sécurité passive/fonctionnement) et « Étranger » consacrées à la sécurité passive/fonctionnement et investissement ont été exemptées de réserve du fait de besoins croissants. En contrepartie, un taux de mise en réserve supérieur à 8 % a été appliqué aux enveloppes de gardiennage à l’étranger et d’achat de véhicules blindés. 24 Le ministère estime que l’application d’une réserve légale sur les dépenses obligatoires relevant d’engagements juridiques ou internationaux est contraire à la sincérité budgétaire, lui étant par ailleurs impossible de reporter le montant de la réserve sur d’autres lignes du programme en raison de l’importance de ces dépenses. 25 Un taux minoré de 0,5 % est appliqué à la part de la SCSP correspondant aux charges de personnel et un taux normal de 8 % sur le reste de la SCSP.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 23 -->
 
 Les dégels de crédits ont concerné uniquement les programmes 105 et 151, la réserve du programme 185 ayant été intégralement annulée lors du décret d’avance de juillet 2017.
 
@@ -452,7 +430,6 @@ En complément de la LFI, la mission a bénéficié des reports de crédits de 2
 Les rétablissements de crédits s’établissent à 19,6 M€ en AE et CP pour la mission contre 20,8 M€ en 2016. Par ailleurs, le total des ressources extrabudgétaires (FDC et ADP) s’est élevé à 15,2 M€ dont 3,4 M€ de reports de 2016. En 2016, ces ressources représentaient 18,2 M€ en CP, en 2015 13,9 M€ et moins de 10 M€ en 2014. Le programme 105 en est le principal bénéficiaire (9,8 M€, reports compris). La plus forte augmentation constatée en 2016 était principalement due aux contributions des partenaires privés versées pour le financement de la COP 21 (5,6 M€, reports compris) et à l’abondement de l’ADP relative aux produits additionnels des recettes visas (6 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 1.3.2.2 Des mouvements budgétaires ayant sensiblement modifié les équilibres fixés en LFI
 
@@ -473,7 +450,6 @@ Le ministère ne fait état d’aucune dépense inhabituelle effectuée en fin d
 [^26]: 26 Décrets d’avance du 20 juillet et du 30 novembre 2017, ratifiés par la loi de finances rectificative (LFR) du 28 décembre 2017 – détail en annexe n° 2. La LFR a par ailleurs ouvert 12 500 € sur le programme 105, afin de corriger des erreurs d’imputation. 27 Alliance internationale pour la protection du patrimoine dans les zones de conflit.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 25 -->
 
 S’agissant du programme 185, les paiements non prévus en programmation ont été réalisés en fin de gestion, grâce aux virements de crédits précités effectués depuis le programme 151 (ALIPH-MOPGA) ou par redéploiement29. D’autres dépenses apparues en cours d’année n’ont toutefois pas pu être financées faute de ressources disponibles, principalement le versement complémentaire à la Fondation Alliance française (1,15 M€)30 et la subvention à l’Université franco-allemande (0,5 M€)31. Elles font l’objet d’une reprogrammation sur l’exercice 2018.
 
@@ -484,7 +460,6 @@ S’il n’y a pas eu de cibles d’exécution formellement fixées en 2017, la 
 [^28]: 28 Renouvellement du bail du site de Châtillon (1 M€), sommet sur le climat du 12 décembre (0,6 M€), augmentation des charges d’occupation du site des Invalides facturées par le ministère de l’intérieur, prise en charge des frais bancaires des régies à l’étranger, nominations de nouveaux représentants spéciaux ou candidature française à l’UNESCO, prise en charge de la mise à disposition du chef de cabinet par EDF, lignes en tension sur les frais de mission et de représentation des cabinets. 29 Financement de la candidature de la Ville de Paris pour accueillir l’Exposition universelle de 2025, décidée en mars 2017 (0,1 M€ en 2017). 30 La direction du budget indique que l'absence de versement n'est pas imputable à l'insuffisance de crédits générée par l'annulation de juillet 2017 mais à la remise en cause même de l'opportunité du versement par le MEAE, eu égard aux dernières décisions de justice et à la situation financière effective de la fondation. 31 Le volume de crédits disponibles opposé aux contraintes budgétaires a conduit le MEAE à sous-budgétiser sa contribution à 2,9 M€, contre un engagement de 3,4 M€.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les responsables de programme ont procédé à des redéploiements afin d’optimiser la fin de gestion32. L’annulation des reports (en particulier immobiliers), l’annulation supplémentaire de 4,5 M€ de crédits sur le fonctionnement et l’immobilier en fin de gestion, comme la réalisation de dépenses non prévues ont supposé un ajustement en fin de gestion.
 
@@ -497,7 +472,6 @@ En définitive, compte tenu d’arbitrages moins tardifs qu’en 2015 et 2016, i
 [^32]: 32 Des redéploiements ont notamment été opérés vers des dépenses de gardiennage et des travaux indispensables à la sécurisation des sites en France. Ces redéploiements ont été rendus possibles par des reports d’opérations initialement prévues en 2017.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 27 -->
 
 ### 1.4 L’évolution de la dépense
 
@@ -520,7 +494,6 @@ La mission a donc contribué à l’effort de redressement des finances publique
 [^33]: 33 Pour mémoire, à périmètre constant, les dépenses de la mission ont été supérieures de 98,5 M€ au plafond prévu dans la LPFP pour 2016. Ce dépassement est essentiellement imputable au programme 105 (+ 166,7 M€ par rapport à la LPFP, du fait de la compensation de l’écart de change), alors que les programmes 151 et 185 ont atteint et même dépassé les objectifs qui leurs étaient assignés.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Cette évolution globale masque néanmoins des disparités entre programmes. Concernant le programme 105, les dépenses exécutées en 2017 sont inférieures de 9,1 % (- 115,4 M€) à celles de 2016, alors que la trajectoire pluriannuelle prévoyait une baisse de 4,6 %, en raison des annulations de crédits en gestion.
 
@@ -539,7 +512,6 @@ Le MEAE indique que le principal aléa sur la gestion a été l’ampleur de l�
 Pour le programme 105, l’annulation de 135,8 M€ en CP se traduit par un report de charge des CIOMP sur 2018 (financement de deux OMP couvert budgétairement par le gain au change). Pour le reste du programme, l’annulation des reports de 2016 a induit une reprogrammation des dépenses, soit en diminution des services, soit en report sur 2018.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 29 -->
 
 Le programme 151 a contribué à hauteur de 12,8 M€ en CP aux décrets d’avance. Le MEAE indique qu’il n’y a pas eu de difficultés de gestion particulière dans les services, le surgel sur l’enveloppe de bourses ayant été compensé par une nouvelle ponction sur la trésorerie de l’AEFE34.
 
@@ -552,7 +524,6 @@ Le MEAE signale par ailleurs que la mise en réserve puis l’annulation des cr�
 [^34]: 34 Le déséquilibre induit de 33 M€ sur la trésorerie de l’AEFE a contraint l’opérateur à prendre des mesures avec effet immédiat : report des flux descendants au titre de la sécurité (les EGD font l’avance en 2017 et le remboursement des services centraux est reporté à 2018), recettes supplémentaires grâce à l’avancée de la facturation 2017 et une facture provisionnelle 2018, gel des postes de résidents. Ce sont donc les établissements qui ont été impactés (baisse du niveau de leur trésorerie) tout en soulageant temporairement la trésorerie des services centraux. 35 En particulier, la programmation immobilière, qui bénéficiait de 5 M€ supplémentaires, a dû gérer près de 4 M€ de reports entrainant une reprogrammation entre la France et l’étranger et entre les dépenses de titre 3 et titre 5. Le paiement des loyers budgétaires a sollicité le dégel du solde de la réserve. Le report de charges des sommets Francophonie et Afrique-France budgétés en 2016 mais non soldés (2,9 M€) a conduit à réabonder le budget du protocole afin de faire face au gel des reports.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Selon le CBCM, le MEAE s’attache à consommer régulièrement les recettes extrabudgétaires (FDC et ADP). Seules les recettes de fin de gestion (décembre) ne peuvent être consommées et font l’objet d’une demande de report. En 2018, la demande de ce report à ce titre sur les deux ADP des programmes 105 et 185 (locations d’espaces diplomatiques ou culturels) représenterait moins de 14 % de la recette perçue soit 605 000 €. L’annulation de ces reports ne serait donc pas susceptible de perturber la gestion.
 
@@ -569,7 +540,6 @@ Les dépenses de personnel interagissent avec l’implantation territoriale, les
 [^36]: 36 Pour mémoire, la note relative à l’exercice 2014 faisait état des faibles économies engendrées par la réorganisation territoriale sous le format des postes de présence diplomatique (évaluées à 250 000 € pour les cinq postes alors déjà mis en œuvre).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 31 -->
 
 La Cour a déjà constaté que le MEAE disposait encore de marges de manœuvre sur les rémunérations, notamment concernant le recrutement d’agents de droit local à la place d’expatriés ou le versement des indemnités de résidence à l’étranger (IRE)38. À cet égard, la direction du budget a indiqué, lors de l’examen de l’exercice précédent, que la justification au premier euro serait insuffisamment détaillée concernant la réalisation du schéma d’emplois et les dépenses indemnitaires : en particulier, aucune information ne serait apportée sur le volume de dépenses relatives à l’IRE servie (40 % du titre 2 environ), ni sur son nombre de bénéficiaires. Le MEAE a précisé qu’une réflexion avait été ouverte sur l’IRE, mais qui semble pour le moment limitée à quelques sujets circonscrits (notamment la question de l’abattement de l’IRE pour les couples).
 
@@ -578,7 +548,6 @@ Les dépenses d’intervention reposent essentiellement sur des engagements poli
 [^37]: 37 Le MEAE ne dispose pas d’une planification détaillant, de manière analytique et pluriannuelle, les sous-jacents à la valorisation du schéma d’emplois (coûts d’emplois, flux et dates de flux) au regard de la stratégie de redéploiement des effectifs. Le ministère précise néanmoins que le schéma d’emplois s’inscrit dans la continuité des adaptations du réseau initiées au cours de ces dernières années, notamment du projet MAEDI 21 et des autres axes stratégiques du ministère (l’exercice « grands formats » ; la réforme des postes à présence diplomatique notamment). Dans ce cadre, la mise en œuvre du schéma d’emplois résulte de la programmation des effectifs pour l’exercice à venir et d’un plan de recrutement des agents titulaires et CDI, qui déterminent en gestion les flux à opérer pour adapter les effectifs. La valorisation du schéma d’emplois s’appuie sur des estimations des dates de flux moyennes par catégorie fondées sur les données connues (programmation des effectifs, plan de recrutement) et sur les tendances constatées au cours des exercices précédents. 38 Référé du 21 novembre 2016 relatif à la gestion des ressources humaines du ministère des affaires étrangères.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le MEAE indique qu’il met en œuvre depuis 2009 des outils d'amélioration de la maîtrise de ces dépenses. Il diffuse des instructions aux représentations françaises promouvant la croissance nominale zéro des budgets des organisations internationales et défendant une ligne systématique de rigueur fondée sur l’évaluation de la performance et sur la bonne gestion. Un plan d’action en matière d'évaluation des organisations internationales est mis en œuvre chaque année. Enfin, un comité de pilotage interministériel des contributions internationales a été mis en place, auquel la direction du budget pourrait utilement être associée.
 
@@ -595,7 +564,6 @@ Lors du précédent exercice, le MEAE a déjà indiqué qu’il s’attachait à
 [^39]: 39 Les contributions internationales de la France 2007-2014, communication à la commission des finances de l’Assemblée nationale, octobre 2015.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 33 -->
 
 Le MEAE a entrepris essentiellement deux séries de réformes, qui ont des conséquences en termes de dépenses de fonctionnement mais aussi de dépenses de personnel. Celles-ci concernent, d’une part, l’exercice dit « Grands formats » consistant à rationaliser les dispositifs des ambassades décomptant les moyens les plus importants et, d’autre part, le déploiement des postes à présence diplomatique (PPD), qui à l’inverse consiste à recentrer certains postes de plus petite taille autour d’un nombre limité de missions en allégeant au maximum leurs fonctions de soutien.
 
@@ -610,7 +578,6 @@ D’une manière plus générale, une approche englobante, au niveau des différ
 Le MEAE précise qu’il conduit depuis plusieurs années des réformes structurelles, en particulier s’agissant de la répartition de ses emplois et de la reconfiguration du réseau diplomatique, consulaire et culturel, y compris sur le plan immobilier, ou de la réorganisation de ses opérateurs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Dans le cadre d’Action publique 2022, il indique poursuivre son engagement à moderniser l’action diplomatique de la France, dans un souci d’efficience, avec plusieurs réflexions en cours sur le rôle de ses opérateurs, sur la dématérialisation ou sur son réseau. Un dialogue interministériel serait engagé sur la rationalisation et la mutualisation des réseaux de l’État à l’étranger, à l’initiative du MEAE.
 
@@ -625,7 +592,6 @@ Le montant des AE affectées non engagées (AENE) concernant le programme 105 s�
 [^40]: 40 Concernant les dépenses immobilières, le montant des AENE en France est de 12,7 M€ (positionnés sur la tranche fonctionnelle dédiée au site de la Courneuve). À l’étranger, le total des AE mises en place en 2017 s’élève à 1,8 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 35 -->
 
 Au titre de 2015, la Cour avait interrogé le MEAE sur les conditions de clôture des AENE, dans le cadre de l’application de l’article 158 du décret n° 2012-1246 du 7 novembre 2012. En 2016, une démarche de réduction des AENE et de rappel aux postes des règles d’engagement et clôture comptable, ainsi que l’aboutissement de plusieurs procédures de marchés, ont permis une réduction de 63 % du stock d’AENE entre 2015 et 2016. En 2017, le MEAE indique avoir poursuivi cet effort, en clôturant les tranches fonctionnelles dont les opérations étaient terminées.
 
@@ -634,7 +600,6 @@ Le montant total des restes à payer (RAP), estimé au 31 décembre 2017, est de
 [^41]: 41 Pour le programme 105, les RAP concernent notamment des engagements pluriannuels dont le loyer du bâtiment de la Courneuve (96,1 M€), des baux fermes de location à l’étranger, des contrats pluriannuels de maintenance, diverses opérations d’investissements. Pour le programme 151, les RAP concernent principalement des dépenses liées au développement et à l’hébergement de la solution de vote électronique et des projets informatiques pour la modernisation de l’administration consulaire.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DÉPENSE
 
@@ -651,7 +616,6 @@ En exécution, le total des dépenses du titre 2 s’élève à 951,12 M€ en A
 La Cour note une nouvelle fois que le document prévisionnel de gestion (contrairement à l’article 68 du décret GBCP) comme les éléments de réponse sur le titre 2 sont transmis dans un format unique ministériel pour les deux missions du MEAE (Action extérieure de l’État et Aide publique au développement), le pilotage de la masse salariale étant effectué globalement au niveau du ministère et de fait déconnecté de la nomenclature par programme. Cette pratique conduit à s’interroger sur l’actuelle répartition théorique du titre 2 sur les différents programmes.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 37 -->
 
 ##### 2.1.1 Une sur-exécution de la masse salariale
 
@@ -666,7 +630,6 @@ Hors effet change-prix, les dépenses de personnel ont été globalement maîtri
 [^42]: 42 Les agents expatriés, titulaires ou contractuels, civils ou militaires (depuis 2015) bénéficient d’une indemnité de résidence à l’étranger (IRE) destinée à compenser les charges liées aux fonctions, à leurs conditions d'exercice et aux conditions locales d'existence, notamment le maintien de leur pouvoir d’achat. Les agents sont rémunérés en euros et le mécanisme change-prix consiste à ajuster leur IRE pour compenser les effets de change et de prix. S’y ajoute, depuis 2011, un mécanisme de couverture de perte au change pour les rémunérations, versées en devises, des agents de droit local. 43 Compte tenu des besoins réels de crédits identifiés par le MEAE, le décret d’avance a donc ouvert un montant minoré (- 2,6 M€) par rapport à la sous-budgétisation liée à l’effet change-prix calculée par le ministère. 44 Pour les crédits de titre 2, le MEAE utilise l’outil de budgétisation mis en place par la direction du budget appelé 2BPSS. Cet outil permet de valoriser les déterminants de la masse salariale sur la base des hypothèses retenues au cours des négociations du PLF.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 1er juillet 2016 (+ 2,94 M€ hors CAS) et la mise en œuvre du protocole relatif aux parcours professionnels, carrières et rémunérations (+0,4 M€ CAS Pensions inclus). Ces dépenses non prises en compte lors de la budgétisation ont toutefois été financées sous plafond de dépenses.
 
@@ -689,7 +652,6 @@ En gestion 2017, si des différences peuvent être constatées par catégories p
 [^45]: 45 Direction spécialisée des finances publiques pour l'étranger.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 39 -->
 
 Le schéma d’emplois 2017 fixait ainsi à 115 ETP le nombre de suppressions nettes d’emplois. La mise en œuvre d’un plan de sécurité au travers de 67 créations de postes s’est traduite par une révision de ce schéma d’emplois, pour le porter à - 48 ETP46. La comparaison des consommations de décembre 2016 et de décembre 2017 témoigne d’une réduction de 47 ETP hors transferts47 pour l’exercice 2017.
 
@@ -702,7 +664,6 @@ L’effort a porté principalement sur la catégorie G1 (titulaires/CDI administ
 Mis à part le déploiement du plan de sécurité, le MEAE indique que l’exécution du schéma d’emplois 2017 s’est inscrite dans la continuité des adaptations du réseau de ces dernières années. Appréciées par zone géographique, les suppressions opérées en 2017 ont prolongé l’effort de redéploiement vers l’Asie (pour le programme 151), et le Moyen-Orient 46 Ces 67 créations se répartissent comme suit : 25 postes de coopérants dans le domaine de la sécurité et de la défense en Afrique et au Moyen-Orient (G3 ETI et G4) ; 35 postes de gardes de sécurité (G3) en Afrique et en Asie ; 2 postes de conseillers sécurité (G2) au Kenya et aux Émirats Arabes Unis ; 5 postes en administration centrale (G1 et G3) au centre de crise et de soutien et à la direction de la sécurité diplomatique. 47 Hors schéma d’emplois et en plus des transferts et mesures de périmètres inscrits en LFI, le périmètre des emplois a été modifié en 2017 suite au transfert de 141 experts techniques à Expertise France (115), à l’AFD (23) et à la Commission européenne (3). 48 Pour 2016, le MEAE précisait que le chiffrage devait être finalisé pour le RAP 2016 (en 2015, des précisions avaient été fournies lors de la phase de contradiction). 49 Le MEAE précise que ce déséquilibre a vocation à être résorbé en 2018, une fois que les concours auront permis de recruter les agents titulaires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 (pour le programme 105), tandis que l’Afrique sub-saharienne et les Amériques ont le plus contribué à l’effort de réduction et de redéploiement.
 
@@ -725,7 +686,6 @@ Sur le programme 185 (466,7 M€, soit - 7,0 % par rapport à 2016), malgré une
 [^50]: 50 À périmètre courant, en incluant le programme 341, la dotation de la mission demeure toutefois au niveau de celle de la LFI 2016 (898,2 M€, soit + 0,4 % en 2017).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 41 -->
 
 (- 33 M€ par rapport à la notification) en raison de l’annulation de crédits sur le programme. Les autres opérateurs (Institut français, Atout France, Campus France) n’ont contribué à cette baisse qu’à hauteur de 1 M€.
 
@@ -752,7 +712,6 @@ La maîtrise des dépenses est néanmoins recherchée s’agissant notamment du 
 [^51]: 51 Le MEAE souligne les aléas et contraintes avec lesquels il doit composer : accroissement des dépenses contractualisées, lié notamment à la réduction des personnels de droit local et à la transformation en postes de présence diplomatique ; coût de l’énergie (locaux énergivores dans les pays où la climatisation est de règle ou dans lesquels s’impose l’utilisation de groupes électrogènes) ; hausse du coût du transport aérien ; variations des taux de change et inflation.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Sur le programme 151, le développement des télé-procédures, la dématérialisation et l’optimisation de la chaîne de transmission des documents consulaires constituent les principaux projets visant à la réalisation d’économies à moyen terme. Le MEAE indique qu’en 2017 des économies ont également été réalisées sur les dépenses liées aux élections (information dématérialisée). La mise en place du FDC permettant aux postes de recourir au mécénat pour leurs frais de représentation a permis de réduire les crédits consommés (0,4 M€ levés en 2017).
 
@@ -769,7 +728,6 @@ Les dépenses d’intervention ont été exécutées à hauteur de 90 % pour la 
 [^52]: 52 S’agissant de l’administration centrale, le MEAE rappelle les efforts engagés dans le cadre de son plan d’action achats, en incitant notamment à recourir aux marchés interministériels dès lors qu’ils sont pertinents. Concernant les postes, le ministère souligne la poursuite de la rationalisation des contrats (en privilégiant les contrats à échéance ferme pour permettre une mise en concurrence régulière, les contrats nationaux dans les poste à réseau, la mutualisation des achats entre tous les services de l’État et ses opérateurs), la diffusion de bonnes pratiques en matière d’utilisation des téléphones ou consommation énergétique, les efforts d’anticipation des déplacements et l’expérimentation d’un logiciel dédié pour obtenir les meilleurs conditions tarifaires.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 43 -->
 
 Sur le programme 105, les principaux postes budgétaires sont constitués des dotations réglementées relatives aux CIOMP qui représentent, en exécution, 97 % des dépenses d’intervention du programme (714,8 M€, dont 411,5 M€ de contributions internationales et 303,3 M€ d’OMP)53.
 
@@ -786,7 +744,6 @@ Les évolutions sur la période 2015-2017 sont par ailleurs affectées par les f
 [^53]: 53 Les dépenses discrétionnaires sont résiduelles (24,7 M€) et concernent essentiellement la formation des élites et cadres militaires (10,4 M€), l’ingénierie de sécurité et défense (7,1 M€) et les dépenses de l’état-major (2,3 M€). Elles sont toutefois en hausse par rapport à 2016 (17,8 M€, soit + 40 %), en raison du plan de sécurité. 54 Il convient de noter l’absence de report de CIOMP de 2016 qui auraient pu être payées en 2017. Le report du paiement en 2018 de deux OMP (bureau d'appui des Nations-Unies en Somalie et mission des Nations-Unies au Soudan du Sud) représente quant à lui une différence de - 37,3 M€ par rapport à ce qui avait été programmé en 2017.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les dépenses du programme 151 ont connu une hausse de 11 % en 2017. Le principal dispositif est celui des bourses qui ont atteint 99,2 M€ (87,2 M€ en 2016). Cependant, l’année 2016 avait connu des annulations plus importantes (19 M€ contre 2 M€ en 2017). Malgré cette hausse, le montant versé reste inférieur au coût effectif de la campagne de bourses grâce à l’utilisation de la « soulte » de trésorerie de l’AEFE (dont le niveau atteindrait encore 16 M€ en 2018).
 
@@ -799,7 +756,6 @@ Le MEAE souligne également les baisses des subventions aux opérateurs, des cr�
 [^55]: 55 La quote-part de la France au budget ordinaire de l’ONU est passée de 5,593 % en 2015 à 4,859 % pour 2016, 2017 et 2018. Cette quote-part s’applique également à toutes les organisations spécialisées du système onusien. La quote-part au budget des OMP est quant à elle passée de 7,216 % en 2015 à 6,3109 % en 2016 et à 6,2878 % en 2017. Elle passera à 6,2801 % en 2018 selon l’évolution de la position américaine en la matière (plafonnement ou non). Des économies sont aussi constatées sur les missions en décroissance (MINUL, MINUAD, MINUSTAH, MINUK, ONUCI) malgré la croissance d’autres (MINUSCA, UNSOS). 56 Le MEAE précise que le coût effectif des campagnes de bourses est en augmentation (+ 1,7 % de 2015 à 2016, + 2,6 % de 2016 à 2017). Le nombre de boursiers s’est élevé en 2017 à 24 961, contre 25 656 en 2016 et 25 889 en 2015.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 45 -->
 
 ### 2.4 Les dépenses d’investissement
 
@@ -812,7 +768,6 @@ Le financement d’opérations d’entretien lourd des bâtiments s’est donc p
 S’agissant de l’entretien lourd en France, deux opérations ont été lancées en 2017 sur le programme 105, à hauteur de 0,4 M€ (travaux sur le 57 Celui-ci supporte l’essentiel des dépenses d’investissement immobilier du MEAE. Après deux années marquées par des montants de cessions records (124 M€ en 2014, 235 M€ en 2015), les encaissements ne sont que de 41,3 M€ en 2016 et 29,8 M€ en 2017. Cette tendance risque de se poursuivre car le nombre de biens de valeur ou à caractère patrimonial diminue ou car les opérations envisagées impliquent des relocalisations complexes. Il convient toutefois de noter le maintien à 100 % de retour des produits de cession à l’étranger au MEAE en 2017 (hors contribution forfaitaire au désendettement de l’État), qui est à nouveau prolongé en 2018 et 2019. Le BOP du MEAE a reçu 42,3 M€ en AE et 27,6 M€ en CP contre 31 M€ en AE et 47,4 M€ en CP en 2016, 48,4 M€ en AE et 56,7 M€ en CP en 2015. Plusieurs opérations n’ont pas consommé les CP au niveau prévu, pour cause de ralentissement ou d’appels d’offres infructueux. Le ministère indique avoir affecté la totalité des AE certaines. 58 S’ajoutent également les remboursements par rétablissements de crédits versés par d’autres ministères au titre de leur participation à des projets à l’étranger (ministère des armées) et des crédits versés sur FDC (co-localisation franco-allemande à Dacca : remboursement par la partie allemande).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 site du Quai d’Orsay) par redéploiement de crédits depuis la ligne de l’entretien lourd à l’étranger. La majorité des travaux d’entretien en France est néanmoins engagée sur le programme 723, qui a également financé en 2017 le contrat multiservices multitechniques (2,3 M€). Ce dernier sera re-budgétisé sur le programme 105 à partir de 2018.
 
@@ -829,7 +784,6 @@ La mise en place d’un dispositif de « suivi renforcé » de la dépense sur l
 [^59]: 59 Ce projet doit pour le moment être financé à hauteur de 37 M€ par le produit des recettes de cessions. 18,8 M€ doivent être prélevés en 2018 et 5,5 M€ en 2019. 60 Pour mémoire, la programmation 2015 (98,6 M€) avait été réduite à 48,4 M€ en AE, perturbant l’exécution et créant des surcoûts sur des opérations qui ont dû être reportées.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 47 -->
 
 En 2017, le MEAE indique que la refonte de la gouvernance de la direction de l’immobilier de l’État (DIE) a permis une amélioration sensible des relations, la notification de l’enveloppe du CAS et les délégations trimestrielles s’étant déroulées de façon satisfaisante. La mise en place d’une charte de gestion rénovée du CAS est aussi appréciée.
 
@@ -844,7 +798,6 @@ En-dehors des dépenses immobilières, les crédits d’investissement ont essen
 [^61]: 61 La programmation sur le CAS est contrainte par deux facteurs selon le MEAE. Les recettes de cessions, même si elles peuvent être prévues et évaluées, sont aléatoires quant aux dates de réalisation de la vente, d’encaissement et de remise à disposition des crédits sur le BOP ministériel. Par ailleurs, les aléas locaux ne permettent pas de maîtriser le calendrier de réalisation à 100 % tant en AE qu’en CP, et nécessitent une souplesse pour réajuster la programmation au fil de l’eau.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ### 2.5 Le financement des opérateurs
 
@@ -865,7 +818,6 @@ Selon le MEAE, l’ensemble des opérateurs ont diminué leurs dépenses de fonc
 [^62]: 62 Pour mémoire en 2016, dans ce cadre, des opérations ont également été engagées sur le CAS 723 à hauteur de 10 M€. À partir de 2017, le programme 105 porte l’ensemble des crédits liés à la sécurité des emprises à l’étranger. 63 Le MEAE précise que les dépenses d’informatique (4 M€ en consommation) avaient bien été budgétées (à hauteur de 5 M€), même si cette budgétisation ne figure pas dans le « vert » budgétaire dans les dépenses de titre 5. 64 Pour mémoire, hormis l’appréciation des montants d’exécution de la dépense pour charge de service public, l’effectivité de la réduction des dépenses de fonctionnement des opérateurs ne peut être précisément contrôlée dans le cadre de la NEB.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 49 -->
 
 Pour 2017, le MEAE précise que l’AEFE a absorbé la baisse de sa SCSP, hors crédits liés à la sécurité (passage de 394,4 M€ en LFI 2016 à 381,4 M€ en LFI 2017 – 396,1 M€ sécurité incluse65), par une mobilisation accrue de ses ressources propres et de son réseau. L’annulation de 33 M€ sur sa SCSP a conduit l’opérateur à anticiper la remontée des participations financières des établissements et à reporter le versement à ceux-ci de certaines subventions au titre de 2017. Les restrictions budgétaires ont par ailleurs contraint l’Agence à prendre des mesures plus structurelles pour l’avenir : 180 fermetures de postes sont prévues à la rentrée de septembre 2018, ainsi que des économies sur les dépenses de fonctionnement.
 
@@ -882,7 +834,6 @@ Le plafond d’emplois fixé à 6 846 ETPT représente une baisse de 26 ETPT par
 [^65]: 65 La subvention nette de réserve s’établit à 354,5 M€, en baisse de 33 M€ par rapport à la notification (soit - 8,5 %). Ce montant intègre les crédits dédiés à la sécurité. 66 Dont deux dans le cadre de transferts : l’opérateur a bénéficié du transfert de 2 ETPT et de la masse salariale afférente, permettant de prendre en charge deux commissaires de l’année France-Corée et de la présence française au salon du livre de Francfort.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t194 pages=50 -->
 - **Titre** : Tableau n° 4 : Plafonds d’emplois des opérateurs (en ETPT)
@@ -911,7 +862,6 @@ Il n’existe pas de fonds sans personnalité juridique dans le périmètre de l
 [^67]: 67 À l’occasion de l’analyse de l’exécution de l’exercice 2016, la direction du budget a néanmoins indiqué que l’indemnité de résidence à l’étranger (IRE) devrait toutefois être mise en regard de la dépense fiscale n° 120124 « exonération totale ou partielle des sommes versées aux salariés détachés à l’étranger ». La question de l’inscription de la dépense IRE sur cette ligne spécifique était en instance et le montant de l’exonération fiscale au titre de l’IRE n’était pas connu. La situation n’a pas évolué à ce jour. 68 Un certain nombre de « fonds » existent toutefois, mais qui correspondent en réalité à des dispositifs budgétaires, au sens où ils correspondent bien à des crédits des programmes concernés, simplement leur gestion financière est déléguée à un opérateur qui isole ces opérations dans ses propres comptes. Les problématiques sont alors liées au suivi de la consommation des crédits par les opérateurs, qui n’est pas retracée précisément dans le budget de la mission (consommation intégrale au moment de la délégation des crédits).
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 51 -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -928,7 +878,6 @@ De même, quoique le secrétaire d’État chargé du budget a confirmé, par un
 En réponse à cette dernière communication, le ministre des affaires étrangères et le secrétaire d’État chargé du budget avaient fait connaître au Procureur général, par une lettre du 1er février 2017, leur intention de procéder à la modification du décret précité encadrant le régime des EAF (article 7) pour y inclure les dépenses d’intervention. Tout en prenant acte de cette réponse, la Cour avait alors exprimé de sérieuses réserves quant à la possibilité de régulariser ainsi la situation constatée et critiquée en modifiant le décret précité, pris sur le fondement de l’article 6669 de la loi n° 73-1150 du 27 décembre 1973, désormais irrégulier.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La Cour, tout en maintenant cette position, a pris acte que le décret n° 2017-655 du 27 avril 2017 est venu modifier l’article 7 du décret n° 76-832, dont les dispositions modifiées autorisent désormais les EAF à prendre en charge à la fois des dépenses d’entretien et de fonctionnement et des dépenses d’intervention, dont la liste est limitativement énumérée.
 
@@ -945,7 +894,6 @@ Ce groupe sera notamment chargé d’examiner l’utilité pratique du statut ac
 [^69]: 69 Article 66 de la loi n° 73-1150 : « Un décret en Conseil d'État déterminera les conditions dans lesquelles l'autonomie financière pourra être conférée à des établissements et organismes de diffusion culturelle ou d'enseignement situés à l'étranger et dépendant du ministère des affaires étrangères, ainsi que les règles d'administration et comptables afférentes à l'exercice de cette autonomie ».
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 53 -->
 
 La direction du budget indique avoir répondu favorablement à l’invitation du MEAE de réunir le groupe de travail conjoint. Selon elle, la situation d'incompatibilité avec la LOLF étant bien connue, il conviendra dans ce cadre d'examiner l'ensemble des voies de règlement possibles pour une mise en œuvre dans les meilleurs délais. Celles-ci incluent notamment la possibilité d'une intégration au budget général, selon des modalités qui permettraient de conserver le caractère incitatif à la recherche de recettes propres qui, seul, semble justifier une autonomie financière aujourd'hui. La voie de la création d'entités distinctes de l'État dotées de la personnalité morale, en particulier d'établissements publics, pouvant ou non être regroupés autour d'un EPIC situé sur le territoire national, pourrait également être examinée.
 
@@ -960,7 +908,6 @@ La situation n’a pas évolué depuis 2013 et la mise à disposition des direct
 - statutaires : Les agents non titulaires en CDD ne peuvent pas être mis à disposition (seuls les agents en CDI peuvent l’être) tandis que les agents titulaires recrutés par le MEAE ne peuvent pas occuper simultanément deux positions statutaires (être détachés sur contrat et être en position d’activité en situation de mise à disposition).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 - budgétaires : La rémunération des agents concernés devrait être remboursée au MEAE. Selon le CBCM du MEAE, le coût moyen annuel hors charges sociales d’un agent recruté dans une AF serait d’environ 100 000 € bruts par an, ce qui porterait à 11,3 M€ le coût annuel approximatif des contrats concernés conclus en 2017.
 
@@ -975,7 +922,6 @@ Sur le premier point, il a été estimé que la solution la plus appropriée con
 Le ministre estime également qu’une telle modification de la loi, pour en étendre le champ d'application, pourrait intervenir par voie réglementaire. Une procédure de déclassement a donc été introduite auprès des services du Premier ministre, dont il est attendu qu'ils en saisissent le Conseil constitutionnel. Si ce dernier rendait un avis favorable, un projet de décret en Conseil d’État serait soumis à l'approbation des autorités compétentes. Cette procédure devrait alors aboutir courant 2018.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 55 -->
 
 À la fin du mois de février 2018, les services du secrétariat général du gouvernement ont toutefois informé le MEAE que les dispositions en cause ne pouvaient être regardées comme ayant un caractère réglementaire. À la suite de cet avis négatif au projet de déclassement, le ministère explore donc la voie d’une modification de la loi par amendement législatif de l’article 1er de la loi du 13 juillet 1972 précitée. Le dossier d’amendement de la loi de 1972 a été déposé au guichet unique en mars 2018.
 
@@ -988,7 +934,6 @@ Pour la direction du budget, si le MEAE envisage une régularisation de la situa
 En fonction de la situation financière des entités concernées, une compensation des charges induites par ces rémunérations pour les Alliances françaises pourrait être prévue par un accroissement à due proportion des subventions dont elles bénéficient. Afin de préserver la capacité de pilotage du réseau, des clauses conventionnelles pourraient prévoir spécifiquement les modalités de recrutement afin d'y associer le MEAE.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 3.2 Tout en prenant acte des démarches entreprises, la Cour insistesur sa demande de régularisation, qui devra être réalisée dans les meilleurs délais. Elle souhaite être tenue informée des suites qui seront réservées à ces démarches et de leur aboutissement. La performance et le contrôle interne
 
@@ -1005,7 +950,6 @@ Selon la direction du budget, la construction de l'Europe demeure cependant une 
 [^70]: 70 L’objectif « Construire l’Europe » a été supprimé au PLF 2017 car le MEAE n’était pas en mesure d’agir pleinement sur l’indicateur « Usage du français dans l’UE ». 71 « 1.1 Évaluation de la politique de coopération, de sécurité et de défense » et « 1.2 Veiller à la sécurité des Français à l’étranger ». 72 L’objectif s’intitulait auparavant « Promouvoir le multilatéralisme » alors que son indicateur demeure l’« Évolution des mandats des opérations de maintien de la paix ».
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 57 -->
 
 S’agissant du programme 151, l’objectif 1 « Assurer un service consulaire de qualité » ainsi que ses indicateurs73 sont stables depuis 2011, tandis que le programme 185 a connu plusieurs suppressions d’indicateurs74 et surtout l’intégration de nouveaux objectifs liés aux compétences confiées au MEAE depuis 2014 (commerce extérieur et tourisme). Après l’effort de rationalisation de la maquette de performance du programme 185 sur le dernier triennal, l’architecture a été stabilisée au PLF 2018 avant une concertation sur les objectifs et indicateurs du programme, lancée fin 2017 en vue du PLF 2019, à l’aune de la feuille de route du gouvernement et de la trajectoire financière pluriannuelle.
 
@@ -1018,7 +962,6 @@ Selon le MEAE, l’indicateur « 2.1 Optimiser l’effort français en faveur du
 [^73]: 73 « 1.1 Délais de traitement des documents administratifs et des demandes de titres » et « 1.2 Nombre de documents délivrés par ETPT ». 74 Suppression au PLF 2012 de l’objectif « Relever les défis de la mondialisation », avec une ventilation de ses indicateurs dans la nouvelle architecture puis leur suppression à partir de 2014 ; suppression des indicateurs liés au suivi des contrats des opérateurs et au coût moyen par élève du réseau AEFE au PLF 2015. 75 Comme pour 2016, la direction du budget précise que le niveau des cibles serait discuté et défini afin de refléter l’ambition et la dynamique des actions de politiques publiques engagées. Néanmoins, si le contexte le justifie, des indicateurs à cible plate ou en régression pourraient être envisagés, à condition que ceux-ci témoignent d’une réelle mesure de la performance. L’effort de rationalisation au cours du précédent triennat aurait conduit à réduire le nombre d’indicateurs de suivi, jugés peu pertinents.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 L’indicateur « 3.2 Efficience de la fonction support » de l’objectif 3 est quant à lui le plus représentatif du côté des fonctions supports. Une réflexion est en cours sur de nouveaux indicateurs pour le PLF 2019.
 
@@ -1033,7 +976,6 @@ Au titre de 2016, la Cour s’était intéressée plus particulièrement aux ind
 [^76]: 76 Actuellement, le contexte n’est pas favorable à la diminution des OMP et de leurs effectifs. En 2015, l’évolution était de 27 %, 25 % en 2016 et en 2017, et la prévision 2018 est de 20 %. La cible pour 2020 est de maintenir la prévision de 20 %. 77 Les prévisions 2017, 2018 et la cible 2020 indiquées dans le PAP 2018 affichent une légère croissance (respectivement 61,6 %, 62,2 % et 63 %) et prennent en compte la maîtrise de la progression des effectifs d’élèves (+1,8 %) et des recettes d’écolages. 78 S’agissant du programme 105, les documents budgétaires prévoient plutôt des indicateurs d’efficience de la gestion. Le programme 185 comporte quant à lui deux objectifs de nature politique, tandis que le troisième fait de la recherche de ressources financières externes un objectif à part entière du programme. Aucun de ces indicateurs n’est à proprement parler un indicateur de qualité de service.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 59 -->
 
 Pour 2017, la Cour a analysé, de manière détaillée, un indicateur emblématique de la mission. Le programme 151 ayant notamment fait l’objet d’un focus particulier pour 2016, il a été décidé, en lien avec le MEAE, de se concentrer sur un indicateur du programme 185.
 
@@ -1050,7 +992,6 @@ Dans un contexte budgétaire contraint, l’évolution constatée est notamment 
 [^79]: 79 Sous-indicateur « 3.1.3 Taux d'autofinancement des EAF pluridisciplinaires hors personnel MEAE ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### 3.2.1.4 La traduction budgétaire de la démarche de performance
 
@@ -1063,7 +1004,6 @@ Toutefois, de manière générale pour l’ensemble de la mission et comme lors 
 [^80]: 80 Il convient de rappeler que le suivi de la performance des opérateurs, via le bilan annuel des réalisations au regard des contrats d’objectifs et de moyens, a été supprimé des maquettes RAP/PAP au PLF 2015, à la demande de la direction du budget, dans le but de réduire les tailles des documents budgétaires à destination des parlementaires. 81 Par exemple en 2017, deux évaluations, confiées à des prestataires externes, ont été menées sur le périmètre du programme 185 : évaluation des bourses du gouvernement français ; évaluation de l’action pour le soutien à l’éducation de base dans les pays du G5 Sahel. Le MEAE indique que le suivi des recommandations est un axe de travail important avec la définition de plans d’action de la part des services commanditaires. S’agissant du programme 105, la cellule ministérielle de contrôle de gestion réalise également des études de coût pour mesurer la performance (par exemple dans les PPD) mais également pour aider à la décision (par exemple étude du coût d’un visa).
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 61 -->
 
 ##### 3.2.2 Le contrôle interne budgétaire
 
@@ -1080,12 +1020,10 @@ Le projet a par conséquent été suspendu et une étude doit être menée pour 
 [^82]: 82 Au titre des progrès réalisés, la Cour signalait notamment, à l’occasion de l’examen du précédent exercice, le déploiement d’OASIS (outil d’aide à la saisie des imputations) qui est désormais effectif et a permis l’amélioration des restitutions budgétaires. Le MEAE indique que les premiers résultats témoignent d’une amélioration nécessitant encore d’être poursuivie. La détection des erreurs est en revanche plus rapide et le diagnostic affiné. Une extension de l’outil au programme 209 (mission Aide publique au développement) est également attendue au premier semestre 2018. 83 Par exemple : vérification et mise à jour des fiches de procédure, sensibilisation et formation sur les problématiques de suivi budgétaire, harmonisation des tableaux de programmation et de comptes rendus de gestion entre les programmes, organisation d’un suivi ad hoc de la gestion des crédits de sécurité pour accompagner la montée en puissance de l’enveloppe dédiée, rencontre avec les opérateurs sur le CIB, discussion interministérielle sur le risque de change. 84 Par exemple : formations sur les nouveaux outils de la gestion publique, suivi spécifique lors de la réunion annuelle des chefs de service commun de gestion, séminaires régionaux animés par la sous-direction de la comptabilité du MEAE.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Si les efforts consentis par le ministère sont à relever, ils devront donc être poursuivis afin de doter l’administration centrale et les postes des outils adaptés au contrôle interne budgétaire, puis s’assurer de leur pleine maîtrise dans le cadre d’une démarche continue de sécurisation et d’amélioration de la gestion budgétaire. Cette dernière doit plus largement contribuer à la consolidation du contrôle interne financier au sein du MEAE, en lien avec son autre volet qu’est le contrôle interne comptable.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 63 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1102,7 +1040,6 @@ Le MEAE doit mettre à profit la mise en place de l’OPB pour préciser et form
 Dans cette perspective, le MEAE souligne les échéances qui permettent déjà de valider la stratégie globale concernant les emprises du ministère. Sa programmation immobilière fait ainsi l’objet, en interne, d’un pré-arbitrage de la direction générale de l’administration et de la modernisation (novembre), puis d’un arbitrage final du secrétariat général (novembre/début décembre). Elle concerne l’ensemble des opérations du MEAE, en recettes (projets de cessions) comme en dépenses (acquisitions, prises à bail, investissements).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 La programmation est par la suite présentée à la DIE dans le cadre de la rencontre de dialogue de gestion en présence du CBCM du MEAE (décembre) puis au début de l’année à la commission interministérielle chargée d’émettre un avis sur les opérations immobilières de l’État à l’étranger (CIME).
 
@@ -1119,7 +1056,6 @@ Le MEAE a déjà admis que ces documents, dont la portée est stratégique, ont 
 Au titre de 2015, le MEAE expliquait également que l’établissement d’une programmation pluriannuelle sur le programme 105 était compliqué par l’insuffisance de crédits de paiement, qui réduit sa capacité d’action à moyen et long terme, et par le principe de l’annualité budgétaire. Les actions mises en œuvre au titre de l’entretien du propriétaire sur le programme 105 sont donc programmées sur une base annuelle et pour des montants relativement réduits. Ils font l’objet d’un dialogue de gestion entre les postes et l’administration centrale afin d’assurer la cohérence des investissements.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 65 -->
 
 Cette situation est toutefois en train d’évoluer : les coûts d’entretien du propriétaire à l’étranger, qui étaient jusqu’en 2016 financés quasi-exclusivement sur le programme 723 font l’objet en LFI 2016 d’une budgétisation de 7,2 M€ sur le programme 105 (2,2 M€ en 2015), portée à 12,2 M€ en LFI 2017 et 12,4 M€ en LFI 2018. S’y ajoute la mise en place d’un budget consacré à l’entretien lourd en France sur le programme 105, à partir de la LFI 2018 (7,5 M€ – cf. supra).
 
@@ -1134,7 +1070,6 @@ Pour le MEAE, la création d’un programme destiné principalement aux contribu
 [^85]: 85 Lors du précédent exercice, le MEAE a notamment signalé « la difficulté de gérer ces crédits sur des opérations immobilières pluriannuelles qui sont, pour respecter les règles de l’annualité budgétaire, découpées avec difficulté en tranches ». 86 Lors du précédent exercice, le MEAE s’est dit conscient que « la mise en place d’un outil centralisé et commun de pilotage et de suivi de la programmation et de la dépense constituerait une réelle avancée pour les services gestionnaires ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 La répartition actuelle assurerait une lecture par destination (aide publique au développement ou action extérieure de l’État) et un pilotage efficace des contributions par les responsables de programmes, en lien avec l’ensemble des instruments de l’aide publique au développement à disposition du ministère et les outils de la diplomatie bilatérale et multilatérale. Selon le MEAE, dans l’architecture actuelle, un responsable unique assume la conduite d’une politique publique et la mise en œuvre des moyens budgétaires afférents, en conformité avec la LOLF. Le dispositif actuel apparaîtrait le plus simple, le plus lisible et le plus opérant pour croiser ces différents outils et instruments.
 
@@ -1151,7 +1086,6 @@ Elle aura toutefois l’occasion de revenir sur cette question dans le cadre de 
 Recommandation n° 1 (réitérée) : Mettre à profit la création d’un outil interministériel de programmation pluriannuelle de l’ensemble des dépenses immobilières, pour apprécier, au plan physico-financier comme au plan de la pertinence, les dépenses et opérations (sur l’ensemble des programmes concernés – 723 et 105) découlant de la stratégie d’implantation du ministère.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 67 -->
 
 ##### Annexe n° 1 : Exécution de la mission
 
@@ -1186,7 +1120,6 @@ Recommandation n° 1 (réitérée) : Mettre à profit la création d’un outil 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t189 pages=68 -->
 - **Titre** : 2. Exécution par titre
@@ -1232,7 +1165,6 @@ Recommandation n° 1 (réitérée) : Mettre à profit la création d’un outil 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 69 -->
 
 <!-- tableau id=p069-t199 pages=69 -->
 - **Titre** : 4. Taux d’exécution des crédits disponibles
@@ -1255,7 +1187,6 @@ Recommandation n° 1 (réitérée) : Mettre à profit la création d’un outil 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : Gestion infra-annuelle des crédits
 
@@ -1278,7 +1209,6 @@ Six attributions de produits :
 o Produit de la rémunération de certains services rendus par le ministèredes affaires étrangères 0,01 M€. o Valorisation du patrimoine immatériel du ministère des affairesétrangères en métropole 0,08 M€. o Produit des cessions de biens mobiliers reçus de tiers situés en métropole (investissement) 0,06 M€.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 71 -->
 
 o Produit des recettes perçues au titre de la location d'immeubles diplomatiques et consulaires situés à l'étanger (investissement) 1 M€. o Valorisation du patrimoine immatériel du ministère des affairesétrangères et européennes à l'étranger (programme 105) 1,4 M€. o Produit des cessions de biens mobiliers reçus de tiers situés en outre-mer, à l'étranger ou en Europe (investissement) 0,5 M€.
 
@@ -1310,7 +1240,6 @@ o Le décret d’avance du 20 juillet 2017 a annulé 163,3 M€ de crédits en A
 - 7 963 € en AE et 2,5 M€ en CP sur le programme 151.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Ce même décret a parallèlement ouvert 18,2 M€ en AE et CP sur le titre 2 de crédits hors CAS pour couvrir la perte au change-prix des rémunérations des personnels expatriés, ainsi que la perte au change des rémunérations des agents de droit local.
 
@@ -1329,7 +1258,6 @@ o Programme 105 : les ouvertures de crédits se sont élevées à 7,96  M€ en 
 - Trois autres transferts en titre 2 ont eu lieu sur ce programme : le transfert de la masse salariale de cinq ETPT de conseillers sûreté immigration (CSI) du ministère de l’intérieur (0,9 M€ en AE=CP), une contribution du ministère de la défense aux dépenses de personnel en poste à l’étranger (0,74 M € en AE=CP) et le financement à 50 % des coûts de formation des apprentis (0,059 M € en AE=CP). o Programme 151 : les ouvertures de crédits se sont élevées à 0,39 M€ en AE=CP sur du titre 2 et concernent la contribution du ministère de l’intérieur aux dépenses de personnel pour les élections 2017. Il n’y a pas eu d’annulations. o Programme 185 : les ouvertures de crédits se sont élevées à 8 M€ en AE=CP.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 73 -->
 
 - Contribution du ministère de la culture à la restauration de l’église Sainte-Marie des suffrages de l’Aquila (0,34 M€), endommagée lors du séisme de 2009.
 - Contribution interministérielle au financement de la part française à l’Alliance internationale pour la protection du patrimoine dans les zones de conflit (ALIPH) (7,76 M€).
@@ -1341,7 +1269,6 @@ o Un virement du programme 105 vers le programme 209 d’un montant de 0,5 M€ 
 Une fongibilité asymétrique du titre 2 vers le hors titre 2 a eu lieu en 2016 sur le programme 185 pour un montant de 0,85 M€. Elle a permis d’assurer le financement des postes d’experts techniques internationaux dont la gestion a été transférée à l’opérateur Expertise France et à l’AFD.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : Grandes composantes de la dépense
 
@@ -1377,7 +1304,6 @@ Une fongibilité asymétrique du titre 2 vers le hors titre 2 a eu lieu en 2016 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 75 -->
 
 <!-- tableau id=p075-t189 pages=75 -->
 - **Titre** : 2. Mesures catégorielles et mesures diverses en 2017
@@ -1460,10 +1386,8 @@ Une fongibilité asymétrique du titre 2 vers le hors titre 2 a eu lieu en 2016 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 77 -->
 
 <!-- tableau id=p077-t181 pages=77 -->
 |  |  |  |
@@ -1505,7 +1429,6 @@ Une fongibilité asymétrique du titre 2 vers le hors titre 2 a eu lieu en 2016 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t176 pages=78 -->
 |  |  |  |  |

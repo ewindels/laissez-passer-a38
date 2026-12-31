@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -188,7 +187,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Solidarité, insertion et égalité des chances
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -213,7 +211,6 @@ Le programme finance également l’aide au poste versée par l’État aux éta
 Le programme 137 « Égalité entre les femmes et les hommes » s’inscrit dans une stratégie nationale ambitieuse au service des droits des femmes et de l’égalité. Devenue Grande cause nationale depuis le précédent quinquennat, l’égalité entre les femmes et les hommes est une politique interministérielle marquée par les engagements de chaque ministère autour de trois grands champs d’interventions qui sont la prévention et la lutte contre toutes les violences faites aux femmes, la promotion de dispositifs d’accès aux droit et de l’autonomie économique des femmes avec la réduction drastique de l’inégalité salariale, et la diffusion de la culture de l’égalité femmes-hommes, appuyée par l’exemplarité de l’État et des collectivités publiques et par l’implication de la France dans une diplomatie internationale « féministe » active.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Solidarité, insertion et égalité des chances Mission 9 -->
 
 Enfin, le programme 124 « Conduite et soutien des politiques sanitaires » vise à permettre aux services mettant en œuvre ces politiques publiques d’exercer de façon efficiente leurs missions par un appui de qualité en matière de ressources humaines, de fonctionnement courant, de systèmes d’information, d’immobilier, de conseil juridique, de logistique, de documentation, ainsi qu’en matière d’études, de recherche et de statistiques, de communication, d’affaires internationales et européennes. Il porte également la subvention pour charges de service public versée aux Agences régionales de santé (ARS).
 
@@ -238,7 +235,6 @@ Au titre de la stratégie nationale de prévention et de lutte contre la pauvret
 Sur le champ de l’enfance, la majorité des actions repose sur la mise en place d’un partenariat renforcé entre l’État et les conseils départementaux, dans le cadre d’une contractualisation qui a concerné, en 2022, quatre-vingt-onze départements volontaires, pour un financement par l’État de 131 M€. En outre, un nouveau dispositif de soutien à la parentalité et de promotion de la santé est expérimenté depuis mars 2022 : il s’agit de la remise du sac des 1000 premiers jours au(x) parent(s) comprenant 6 objets incontournables du quotidien pour les premières semaines ou les premiers mois de l’enfant. Ces objets ont pour objectif la sensibilisation des parents aux grands enjeux de la santé, notamment de santé environnementale, et de la parentalité.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité, insertion et égalité des chances Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Quant à la protection juridique des majeurs, le financement de l’application de la prime dite « Ségur » pour les déléguées mandataires et les cadres socio-éducatifs des services mandataires de protection juridique a pu être réalisé (33 M€ ouverts en loi de finances rectificatives).
 
@@ -269,7 +265,6 @@ Les actions en faveur de la mixité des métiers ont été renforcées en 2022 e
 Enfin, en ce qui concerne l’accès aux droits et la diffusion de la culture de l’égalité, afin de renforcer, d’une part leur présence territoriale (QPV, zones rurales, périurbaines, territoires ultramarins), d’autre part leur offre de services, un soutien budgétaire accru a été apporté aux réseaux associatifs des espaces de vie affective, relationnelle et sexuelle (EVARS, ex EICCF) ainsi qu’aux associations nationales ou de proximité intervenant en faveur de la promotion de la culture de l’égalité. L’année 2022 a été marquée par une attention particulière portée à l’égalité entre les femmes et les hommes dans le domaine du sport, dans le contexte notamment de la préparation des JOP de Paris 2024, avec l’élaboration du label « terrain d’égalité » destiné aux grands évènements sportifs internationaux.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Solidarité, insertion et égalité des chances Mission 11 -->
 
 Dans le domaine du soutien aux politiques publiques, le programme 124 a, en 2020, financé les surcoûts exceptionnels générés par l’appui à la gestion de la crise sanitaire, tant sur le plan des dépenses de fonctionnement, en particulier dans le champ numérique, que sur le plan des besoins de renforts en effectifs. Les agents de l’administration centrale et des services territoriaux (au sein des ARS mais aussi dans le réseau des DRJSCS) ont été en première ligne dans la gestion de la crise sanitaire. La cellule de crise (ou centre de crise sanitaire), activée au sein du ministère des solidarités et de la santé dès février 2020, a été amplifiée fortement lors de la 2 e vague de l’automne pour faire face à la surcharge de travail induite par la crise qui a finalement perduré toute l’année. Au niveau territorial, les agences régionales de santé ont été et sont toujours particulièrement mobilisées par l’ampleur de cette crise. Elles ont dû faire face à des dépenses non prévues pour des montants très élevés, notamment au titre de leur masse salariale (renforts temporaires, astreintes et heures supplémentaires) et ont obtenu un renfort en emplois à hauteur de 500 ETP lors de la deuxième vague de la crise à l’automne.
 
@@ -319,7 +314,6 @@ Au dénominateur : nombre de travailleurs (allocataires, conjoints, enfants à c
 Source des données : fichiers de la Caisse nationale des allocations familiales (CNAF)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité, insertion et égalité des chances Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -357,7 +351,6 @@ S’agissant du coût moyen des mesures de protection exercées par les services
 Les résultats de ces indicateurs montrent la poursuite de la politique de convergence tarifaire. Concernant la baisse de la part des services dont la valeur du ratio « moyens alloués/mesures gérées » est supérieure à la valeur moyenne nationale majorée de 10 % (10,5 % à 9 %), elle est liée à une politique volontariste de convergence tarifaire à la baisse de la part des services mieux dotés. S’agissant des services bénéficiant d’un ratio inférieur à 10 % de la valeur moyenne nationale, la part de ces services est stable et confirme le rattrapage des services ayant une valeur de point service très en deçà de la moyenne.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Solidarité, insertion et égalité des chances Mission 13 -->
 
 Le financement sous forme de dotation globale permet donc, grâce à la mise en place d’indicateurs tenant compte de la charge de travail des services, d’améliorer et d’optimiser l’allocation du financement public et de réduire les écarts entre les services les mieux dotés et les moins dotés. Les résultats de cette politique de convergence tarifaire doivent toutefois également s’apprécier au regard des évolutions respectives des budgets et de l’activité (nombre de points).
 
@@ -408,7 +401,6 @@ Compte tenu du développement des passerelles vers le milieu ordinaire et du mor
 En 2021, les ESAT étaient au cœur d’une réflexion plus large visant à transformer l’offre dans la continuité des propositions du rapport IGAS-IGF paru à ce sujet en octobre 2019. Les groupes de travail mis en œuvre avaient pour objectif de donner davantage de souplesse de gestion aux établissements, de faire sauter certains verrous administratifs et de favoriser des partenariats avec d’autres acteurs. L’article 136 de la loi n° 2022-217 du 21 février
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité, insertion et égalité des chances Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale permet ainsi aux travailleurs en ESAT de cumuler une activité partielle dans ce secteur et une activité partielle en milieu ordinaire de travail. Cette mesure a pour vocation d’encourager les travailleurs en ESAT à prolonger leur parcours en milieu ordinaire, dans la perspective d’une sortie du milieu protégé. Un mode de calcul spécifique de l’AAH, adapté à ces situations dites de « double activité », est ainsi entré en vigueur au 1er janvier 2023.
 
@@ -433,7 +425,6 @@ En 2022, 2 083 contrats CDD « Tremplin » ont été créés sur l’ensemble
 Ce sous-indicateur retrace la proportion des bénéficiaires de l’AAH percevant des ressources d’activité, qu’il s’agisse du milieu ordinaire ou du milieu protégé. Ainsi, en 2022, 22 % des bénéficiaires de l’AAH ont perçu des ressources d’activité, soit une proportion supérieure à la cible (20,8 %).
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Solidarité, insertion et égalité des chances Mission 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -483,7 +474,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Solidarité, insertion et égalité des chances Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -561,10 +551,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Solidarité, insertion et égalité des chances Mission 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Solidarité, insertion et égalité des chances Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -628,7 +616,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Solidarité, insertion et égalité des chances Mission 19 -->
 
 <!-- p. 21 -->
 
@@ -637,7 +624,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 304 : Inclusion sociale et protection des personnes
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Inclusion sociale et protection des personnes Programme n° 304 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -670,7 +656,6 @@ Responsable du programme n° 304 : Inclusion sociale et protection des personne
 ##### INDICATEUR 4.1 : Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -711,7 +696,6 @@ Les résultats obtenus fin décembre 2022 témoignent du succès croissant de ce
 - Plus de 14 millions de repas au tarif social ont été servis depuis le début de la mesure.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Inciter à l'activité et au maintien dans l'emploi
 
@@ -765,7 +749,6 @@ Au dénominateur : nombre de travailleurs (allocataires, conjoints, enfants à c
 Source des données : fichiers de la Caisse nationale des allocations familiales (CNAF)
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 25 -->
 
 #### INDICATEUR
 
@@ -832,7 +815,6 @@ Au dénominateur : nombre de foyers RSA et prime d’activité (payés et suspen
 Source des données  : fichiers de la Caisse nationale d’allocations familiales (CNAF)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -861,7 +843,6 @@ Les trois indicateurs ci-dessous permettent de porter une analyse générale sur
 La part des foyers bénéficiaires du RSA sans emploi dont au moins l’un des membres reprend une activité et accède à la prime d’activité (indicateur 2.1.1) reste en hausse comme en 2020 et en 2021. Le résultat obtenu en 2022 de 9,6  % est supérieur à la cible 2022 (de 9 %) et dépasse même l’objectif de 2023 fixé à 9,5 %.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 27 -->
 
 Le second sous-indicateur permet de mesurer la part des foyers bénéficiaires du RSA sans emploi dont au moins l’un des membres reprenant une activité est une femme. Pour l’année 2022, ce taux de 31,6 % se situe au-delà de la cible 2022, fixée à 31 %, et permet d’entrevoir une cible 2023 atteignable.
 
@@ -886,7 +867,6 @@ L’indicateur 2.3 permet d’indiquer si la prime d’activité atteint l’obj
 Pour mémoire, la revalorisation exceptionnelle de la prime d’activité opérée en 2019 a conduit à porter le point de sortie de la prime à 1,5 SMIC (1 806 €) pour une personne seule sans enfant. Le taux de sortie 2022 indique que 5,8 % des foyers bénéficiaires perdent le bénéfice de la prime parce qu’ils perçoivent un revenu supérieur aux conditions d’éligibilité - sachant que ces conditions varient selon la configuration familiale. Ce taux est en recul par rapport à 2020 et 2021 et en deçà de la cible de 2022 fixé à 7 %. Les différentes revalorisations de la prime d’activité ont repoussé le point de sortie du dispositif, pouvant expliquer en partie le fait que les foyers en sortent moins. En outre, l’augmentation du nombre de foyers RSA et prime d’activité en 2022 (+3,81 %) due à l’évolution du marché de l’emploi, associée à la stabilisation du nombre de foyers sortant de la prime d’activité a également contribué à la diminution du taux de sortie de la prime d’activité pour dépassement de ressources.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Améliorer le repérage des enfants en danger ou en risque de danger
 
@@ -922,7 +902,6 @@ Le taux d’appels transmis aux conseils départementaux (deuxième sous-indicat
 Pour mémoire, le service, suite à un appel, qualifie la situation traitée en aides immédiates (conseil, soutien, orientation apportée à l’appelant) ou en informations préoccupantes. Ces dernières correspondent à des appels plus longs mais aussi des restitutions écrites plus longues qui peuvent affecter de fait le nombre d’appels traités par écoutant.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 29 -->
 
 #### OBJECTIF 4 – Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins
 
@@ -964,7 +943,6 @@ Les résultats de ces indicateurs montrent la poursuite de la politique de conve
 Le financement sous forme de dotation globale permet donc, grâce à la mise en place d’indicateurs tenant compte de la charge de travail des services, d’améliorer et d’optimiser l’allocation du financement public et de réduire les écarts entre les services les mieux dotés et les moins dotés. Les résultats de cette politique de convergence tarifaire doivent toutefois également s’apprécier au regard des évolutions respectives des budgets et de l’activité (nombre de points).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1003,7 +981,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 31 -->
 
 <!-- tableau id=p031-t164 pages=31 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1038,7 +1015,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1085,7 +1061,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 33 -->
 
 <!-- tableau id=p033-t225 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1122,7 +1097,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1172,7 +1146,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1212,7 +1185,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1248,7 +1220,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 37 -->
 
 <!-- tableau id=p037-t574 pages=37-38 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
@@ -1265,10 +1236,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 39 -->
 
 ## Justification au premier euro
 
@@ -1319,7 +1288,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p040-t161 pages=40 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1334,7 +1302,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 41 -->
 
 <!-- tableau id=p041-t164 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1368,7 +1335,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1407,7 +1373,6 @@ En 2022, les crédits d’intervention d’un montant de 12 453 041 894 en AE
 - La catégorie « Transfert aux autres collectivités » comprend les frais de gestion afférents à la prime d’activité, au RSA jeunes et au RSA recentralisé.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 43 -->
 
 ##### PRIME D’ACTIVIT֤É
 
@@ -1446,7 +1411,6 @@ L’exécution 2022 se caractérise par des dépenses reposant sur une stabilit�
 L’apurement de la dette de l’État en 2022 (170 M€ pris en compte dans le schéma de fin de gestion) explique l’augmentation des dépenses entre 2021 et 2022.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 ##### RSA JEUNES
 
@@ -1483,7 +1447,6 @@ La candidature du département des Pyrénées-Orientales à l’expérimentation
 Compte tenu l’actualisation des hypothèses de la part de la CNAF en octobre 2022 qui intègrent une amélioration de la situation du marché de l’emploi avec une diminution du taux du chômage, il a été décidé d’ajuster à la baisse, lors de l’élaboration du schéma de fin gestion, le montant des dépenses (-32 M €), en prenant également en compte une créance de 15 M€ de l’État à l’égard de la Sécurité sociale.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 45 -->
 
 Les crédits versés par l’État à ce titre se décomposent comme suit :
 
@@ -1531,7 +1494,6 @@ Les actions en faveur des femmes précaires ont notamment permis de :
 - Sensibiliser sur les menstruations et le bon usage de protections périodiques pour les femmes précaires et les intervenants sociaux.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 Ces actions sont financées par voie de subvention à des associations et près de 60  % des crédits sont gérés au niveau régional. Ce volet territorial vise à encourager les initiatives locales et à créer un effet levier sur les actions déjà initiées par les acteurs locaux. Ces actions sont déployées sur l’ensemble du territoire national.
 
@@ -1572,7 +1534,6 @@ Le déploiement du module e-FSM à l’automne 2021 a permis de réaliser en 202
 Institué par la loi du 1er décembre 1988 relative au Revenu minimum d’insertion, le Conseil national des politiques de lutte contre la pauvreté et l’exclusion sociale (CNLE) est une instance représentative. Sa composition et son fonctionnement sont définis par le code de l’action sociale et des familles (articles L.143-1, R.143-1 à R.143-5 et D.143-6 à D.143-8).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 47 -->
 
 Au titre de l’année 2022, ces crédits ont été alloués aux associations pour assurer au niveau local l’accompagnement pédagogique et logistique auprès des 32 personnes en situation de pauvreté ou de précarité qui siègent au sein du 5e collège du CNLE, participent aux réunions plénières du Conseil et aux travaux menés au sein de groupes de travail. Depuis 2019, les personnes en situation de pauvreté représentent 50 % des membres du CNLE illustrant le « choc de participation » initié dans le cadre de la stratégie de lutte contre la pauvreté et l’exclusion en 2019-2022.
 
@@ -1602,7 +1563,6 @@ Avec le programme national de l’alimentation, l’État soutient des projets q
 L’Union européenne est également partie prenante de la lutte contre la précarité alimentaire à travers le Fonds européen d’aide aux plus démunis (FEAD) qui est intégré pour la période 2022-2027 au sein du Fonds social européen Plus (FSE+). La France a ainsi une dotation de 647 millions d’euros au titre du FSE + contre 587 millions d’euros pour la campagne 2014-2020 du FEAD. Le taux de co-financement national sur les achats de denrées a également été relevé à 90 % (contre 85 % sur la précédente campagne).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p048-t152 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1639,7 +1599,6 @@ Enfin, une nouvelle enveloppe de 40 M€ a été ouverte par voie d’amendemen
 Le montant consacré à l’aide alimentaire est de 115 126 546 € en AE et 109 290 994 € se décompose en deux enveloppes :
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 49 -->
 
 1°) La contribution de la France au FSE+ :
 
@@ -1662,7 +1621,6 @@ Les crédits nationaux financent :
 Le MSAPH participe chaque année à la gouvernance de cet appel à projets avec un budget de 200 k€. Il permet de financer des projets concernant la justice sociale au sein des Projets Alimentaires Territoriaux en agissant sur des projets d’essaimage de projets existants ou de mise en œuvre de projets innovants.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 - Les épiceries sociales :
 
@@ -1692,7 +1650,6 @@ La qualification en travail social recouvre des actions de développement des re
 Le montant des crédits exécutés sur l’action 15 en 2022 s’élève à 2 872 566 € en AE et à 3 133 922 € en CP. L’absence de consommation de crédits de titre 2 s’explique par une trésorerie suffisante de l’ASP (Agence de services et de paiement). En effet, au 1er janvier 2022 le reliquat de crédits de titre 2 couvrait l’ensemble des besoins prévisionnels de l’exercice.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 51 -->
 
 <!-- tableau id=p051-t152 pages=51 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1729,7 +1686,6 @@ Les crédits exécutés ont permis le soutien de plusieurs associations afin de 
 L’AFPA – Agence nationale pour la formation professionnelle des adultes - a également fait l’objet d’une subvention de 93 126 € en AE et de 302 940 € en CP, correspondant à la dernière partie de l’accompagnement méthodologique de la DGCS pour la mise en œuvre de la démarche de révision des référentiels des diplômes d’État de travail social : CAFDES (niveau 7), CAFERUIS (niveau 6).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 D’autres associations : l’association pour la formation, la recherche et l’intervention sociale-France (AFRIS-France), le centre d’études, de documentation, d’information et d’action sociales (CEDIAS), le CNAHES, la 25 e Image, l’ANSA et l’Agence nouvelle ont été soutenues pour97 500 € en AE= CP , également sur des mesures en lien avec la promotion du travail social, comme le développement de la recherche en travail social.
 
@@ -1763,7 +1719,6 @@ Le financement des mesures de protection se caractérise par un système de pré
 Les mandataires individuels sont financés uniquement par l’État et les services mandataires perçoivent un financement à hauteur de 99,7 % par l’État et de 0,3 % par les départements.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 53 -->
 
 <!-- tableau id=p053-t152 pages=53 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1805,7 +1760,6 @@ La mise en place d’indicateurs tenant compte de la charge de travail des servi
 \3. Le « nombre de points par ETP » permet de connaître le rapport entre les moyens en personnel mis en œuvre et l’évolution de l’activité et donne donc des informations sur l’évolution de la qualité de prise en charge des majeurs protégés.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 ###### Tableau de synthèse des indicateurs :
 
@@ -1842,7 +1796,6 @@ La « valeur du point service » diminuait depuis 2016 du fait d’une progres
 La qualité de la prise en charge mesurée par l’indicateur « nombre de points par ETP » progresse en 2022 du fait du recrutement d’ ETP supplémentaires et de la revalorisation salariale (Ségur III).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 55 -->
 
 S’agissant des mandataires individuels, le montant des crédits alloués s’élève à 100 722 654 € en AE et 100 727 767 € en CP.
 
@@ -1865,7 +1818,6 @@ En 2022, 164 services financés ont mis en place ce dispositif, qui mobilise au 
 Le tableau suivant montre la part des intervenants mettant en œuvre ces différentes actions en 2022 :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p056-t161 pages=56 -->
 - **Titre** : ACTION 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables
@@ -1917,7 +1869,6 @@ Les crédits de l’action 17 du programme 304 financent principalement :
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 57 -->
 
 Le montant total des dépenses de fonctionnement sur cette action en 2022 s’élève à 42 459 341 € en AE et 32 275 375 € en CP. L’écart avec les crédits ouverts en LFI provient essentiellement de mauvaises imputations de dépenses, notamment celles liées à la mise en œuvre des sacs de bienvenue dans le cadre du plan des 1000 premiers jours de l’enfant (33,9 M€ en AE et 24,4 M€ en CP).
 
@@ -1952,7 +1903,6 @@ Le montant versé par l’État à l’ASP à ce titre s’est établi à 39,08�
 Par ailleurs, la contribution exceptionnelle de l’État à la prise en charge des MNA confiés à l’ASE mise en œuvre pour la première fois en 2018 a été prolongée en 2022 selon les mêmes modalités que celles arrêtées en 2019. Ainsi, le montant de cette aide a été calculé sur la base de 6 000 € par jeune MNA supplémentaire pris en charge par l’ASE au 31/12/2021 par rapport au 31/12/2020 pour 75 % des jeunes concernés, pour un montant total de 3 080 000 € en AE et en CP (contre 1,656 M€ en 2021) compte tenu de la reprise progressive des flux après l’arrêt induit par la crise sanitaire.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 Dans le cadre d’un programme de relocalisation piloté par l’Union européenne, la France s’est engagé fin 2020 à accueillir 500 mineurs non accompagnés en provenance de Grèce. A ce titre, l’État verse aux conseils départementaux d’accueil un financement exceptionnel de 1.000 € par mineur au titre du premier accueil et de l’acheminement depuis l’aéroport d’arrivée, auxquels s’ajoutent 4.000 € financés par le fond européen « Asile, migration et intégration » (FAMI) à l’appui de leur prise en charge par l’Aide sociale à l’enfance (ASE). En 2022, 330  000 € en AE et en CP ont été dépensés en fonctionnement au bénéfice des conseils départementaux concernés par les différentes vagues d’arrivées (soit 66 derniers mineurs concernés en 2022 pour un total de 431 mineurs accueillis sur la période 2020-2022).
 
@@ -1981,7 +1931,6 @@ L’État a pris en charge 30 % du coût de la mise en œuvre de la prime Ségu
 Dans le cadre du plan de lutte contre les violences faites aux enfants 2020-2022 et le Grenelle des violences conjugales, la création d’un lieu unique de prise en charge des enfants victimes tant sur le plan sanitaire que sur le plan judiciaire a été acté. Ces lieux, dénommés « Unité d’accueil pédiatrique enfant en danger (UAPED) » sont adaptés et sécurisant pour les victimes et leur famille, permettant un accueil par les professionnels favorisant le recueil de la parole et une prise en charge globale. En 2022, 6,1 M€ en AE = CP ont été mobilisés pour accompagner le déploiement de 135 unités et antennes dont une soixante encore en cours de déploiement.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 59 -->
 
 ###### Plan de lutte contre la prostitution des mineurs
 
@@ -2016,7 +1965,6 @@ Les projets lauréats devaient s’inscrire sur au moins l’un des 6 axes prior
 \4. Aménagement des lieux et de l’offre pour favoriser l’éveil culturel et artistique des tout-petits, notamment des plus défavorisés ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 \5. Conciliation des temps entre vie professionnelle et parentalité ;
 
@@ -2050,7 +1998,6 @@ Les CTAI (cellules territoriales d’appui à l’isolement) ont été mises en 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 61 -->
 
 L’AVFS succède à l’aide à la réinsertion familiale et sociale (ARFS). Cette dernière était entrée en vigueur le 1 er janvier 2016 et sa gestion était assurée par un fonds dédié relevant de la Caisse des dépôts et consignations. Afin de mieux l’adapter à la situation des personnes concernées et ainsi de favoriser l’accès des bénéficiaires, le dispositif a été profondément remanié par l’article 269 de la loi de finances initiale pour 2020.
 
@@ -2089,7 +2036,6 @@ Au total, 67 personnes ont bénéficié de l’aide en 2022, pour un montant moy
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 La Stratégie nationale de lutte contre la pauvreté a été lancée en 2018 pour répondre à un triple constat  : la reproduction de la pauvreté sur plusieurs générations, une complexité des dispositifs rendant difficile l’accès aux droits, et un accompagnement des bénéficiaires du RSA vers l’emploi insuffisant.
 
@@ -2128,7 +2074,6 @@ L’année 2022 s’est principalement traduite par :
 - La consolidation du volet mobilité mis en œuvre en 2021, en particulier par la création de 10 nouvelles plateformes de mobilité au sein des CALPAE et par le financement du volet mobilité du Contrat Emploi Jeune – Jeune en rupture (6 M€ délégués).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 63 -->
 
 - Les conventions avec les conseils régionaux : l’objectif a été de poursuivre les conventions en cours, et non de conventionner avec de nouveaux conseils régionaux. Seules six régions se sont emparées du dispositif.
 
@@ -2154,7 +2099,6 @@ Il s’agit d’une nouvelle action créée en PLF 2022 au sein du programme 304
 Les crédits ont été ouverts sur cette nouvelle action, suite à un transfert en base du programme 177 «  Hébergement, parcours vers le logement des personnes vulnérables » au profit du programme 304.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p064-t172 pages=64 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2191,7 +2135,6 @@ Au regard du montant exécuté en 2021 sur le programme 177 (35 149 817 € e
 Il s’agit d’une nouvelle action créée en cours de gestion au sein du programme 304 pour porter le financement d’aides exceptionnelles de solidarité versées de septembre à novembre 2022 (décrets n° 2022-1234 du 14 septembre 2022 et n° 2022-1432 du 14 novembre 2022).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 65 -->
 
 Les crédits ont été ouverts en loi de finances rectificative du 16 août 2022 (1 130 020 000 €).
 
@@ -2222,7 +2165,6 @@ Les foyers bénéficiaires de l’allocation simple pour personnes âgées (cf. 
 La seconde à destination des bénéficiaires de la prime d’activité. Le budget alloué à cette aide était de 100  M€. Son montant s’est donc élevé à 28 € par foyer et à 14 € par enfant à charge. Cette aide a été versée par les CAF et les caisses de la MSA à la mi-novembre.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2269,7 +2211,6 @@ La seconde à destination des bénéficiaires de la prime d’activité. Le budg
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 67 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2305,7 +2246,6 @@ La seconde à destination des bénéficiaires de la prime d’activité. Le budg
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Inclusion sociale et protection des personnes Programme n° 304 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -2324,7 +2264,6 @@ L’AFA a permis la réalisation de 49 adoptions contre 55 adoptions en 2021, ob
 Source : statistiques de l’adoption internationale en 2022 – mission de l’adoption internationale du ministère de l’Europe et des affaires étrangères
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Opérateurs Programme n° 304 69 -->
 
 En 2022, l’AFA a poursuivi son activité en direction des familles en renforçant son dispositif d’accompagnement individualisé et collectif notamment pour la mise en place de nouveaux modules de formation en direction des adoptants (ex, profil des pupilles de l’État, enfants présentant des troubles neuro-développementaux) ou en direction des départementaux (ex, adoption intrafamiliale, le suivi post adoption). Elle a également poursuivi les travaux engagés pour mettre en œuvre et déployer le protocole d’accompagnement des conseils départementaux dans la recherche de familles pour des pupilles en attente d’une adoption qui associe dorénavant 31 départements. En outre, l’AFA a été sollicitée par les départements pour appui sur 34 situations de pupilles de l’État de la part de 21 départements.
 
@@ -2346,7 +2285,6 @@ Dans ce cadre, l’AFA a été mobilisé pour l’élaboration de la convention 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Inclusion sociale et protection des personnes Programme n° 304 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -2403,7 +2341,6 @@ Par ailleurs, l’AFA a 42 026,79 € de recettes propres qui se décomposent 
 - 36 618,09 € de recettes liées à l’activité d’intermédiation financière.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Opérateurs Programme n° 304 71 -->
 
 Les charges se décomposent comme suit :
 
@@ -2449,7 +2386,6 @@ Dans l’attente de l’intégration de l’AFA dans ce nouveau GIP, la mise en 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Inclusion sociale et protection des personnes Programme n° 304 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p072-t130 pages=72 -->
 - **Unité** : (en milliers d'euros)
@@ -2511,7 +2447,6 @@ Dans l’attente de l’intégration de l’AFA dans ce nouveau GIP, la mise en 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Inclusion sociale et protection des personnes Opérateurs Programme n° 304 73 -->
 
 <!-- tableau id=p073-t127 pages=73 -->
 - **Unité** : (en milliers d'euros)
@@ -2557,7 +2492,6 @@ Dans l’attente de l’intégration de l’AFA dans ce nouveau GIP, la mise en 
 # PROGRAMME 157 : Handicap et dépendance
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Handicap et dépendance Programme n° 157 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2578,7 +2512,6 @@ Le Gouvernement a fait du handicap une priorité, comme cela a été rappelé lo
 Une étude de la direction de la Recherche, des Études, de l’Évaluation et des Statistiques (DREES) parue en février 2023 fait état de 7,6 millions de nos concitoyens en situation de handicap et leurs 9,3 millions d’aidants. Dans ce contexte, la feuille de route du Gouvernement participe de la construction d’une société inclusive, plus juste et plus équitable, garante de l’émancipation individuelle des personnes handicapées. Elle s’inscrit dans un travail de co-construction avec les personnes en situation de handicap, les services de l’État, les associations et les collectivités locales. Le développement du service public de l’école inclusive permet désormais la scolarisation de 400 000 enfants en situation de handicap en milieu ordinaire. Avec 40 000 étudiants en situation de handicap, l’enseignement supérieur s’ouvre à une diversité de parcours et de talents afin que chaque jeune soit en capacité de concrétiser ses choix d’études. Afin de développer un accompagnement toujours plus individualisé, la coopération entre l’Éducation nationale et le secteur médico-social est renforcée et les moyens consacrés à l’aide individualisée à la compensation dans l’enseignement supérieur ont été doublés. Le développement de solutions d’accompagnement de proximité et adaptées aux besoins, à l’image de l’habitat inclusif, permet aux personnes d’affirmer leur projet de vie. Différents leviers ont également été mobilisés pour soutenir l’emploi des personnes en situation de handicap et inciter les employeurs à développer des politiques RH inclusives. L’aide à l’embauche ouverte par l’État du 1 er septembre 2020 au 31 décembre 2021 a permis le recrutement de 27 000 travailleurs handicapés. D’autres mesures ont été prises pour faciliter l’accès aux droits, avec le développement des droits à vie (150 000 personnes sont devenues bénéficiaires de l’AAH à vie entre janvier 2019 et octobre 2021) mais aussi l’amélioration de la compensation de tous les handicaps. L’environnement doit s’adapter aux personnes et non l’inverse : l’accessibilité dans tous les domaines de la vie sociale est un impératif national (cadre bâti, transports, culture et loisirs, communication, accessibilité des élections).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Handicap et dépendance Programme n° 157 77 -->
 
 Pour mieux accompagner les personnes présentant un trouble du spectre autistique, une « Stratégie nationale pour l’autisme au sein des troubles du neuro-développement 2018-2022 », prenant la suite du 3e plan autisme, a été présentée le 6 avril 2018 par le Premier ministre. Dotée d’un budget global de 344  M€, elle s’inscrit dans le cadre de la stratégie de transformation de l’offre médico-sociale avec l’objectif de développer davantage de services médico-sociaux et de solutions innovantes s’articulant avec la scolarisation, l’habitat ou l’emploi en milieu ordinaire. Pour les enfants et adolescents, comme pour les adultes, la totalité des mesures proposées sont inclusives.
 
@@ -2599,7 +2532,6 @@ Depuis le 1er octobre 2021, l’AAH ouverte aux personnes présentant un taux d
 Depuis le 1er janvier 2022, un abattement forfaitaire de 5 000 € par an, majoré de 1 400 € par enfant à charge, s’applique sur les revenus du conjoint du bénéficiaire de l’AAH pris en compte pour le calcul du montant de l’allocation. Cet abattement forfaitaire est venu remplacer l’abattement proportionnel de 20 % qui s’appliquait auparavant, et s’applique sur les mêmes revenus. Cependant, l’article 10 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat est venu modifier en profondeur ce dispositif en prévoyant une mesure de déconjugalisation de l’AAH, avec une entrée en vigueur au 1er octobre 2023. La déconjugalisation correspond à la suppression de la prise en compte des revenus du conjoint et à l’application du plafond applicable aux personnes seules pour le calcul de la prestation des bénéficiaires en couple. Toutefois, le décret n° 2022-1694 du 28 décembre
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Handicap et dépendance Programme n° 157 Bilan stratégique PLR 2022 -->
 
 2022 prévoit un maintien du calcul conjugalisé de la prestation pour les bénéficiaires qui seraient perdants à la déconjugalisation.
 
@@ -2628,7 +2560,6 @@ L’année 2022 a ainsi été celle du déploiement des plateformes département
 En appui au déploiement des plateformes, l’ANSA (depuis 2017) et le Collectif France Emploi Accompagné (CFEA) ont été missionnés afin de disposer de remontées quantitatives et qualitatives consolidées.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Handicap et dépendance Programme n° 157 79 -->
 
 La montée en charge des plateformes emploi accompagné est continue sur le territoire. Au 31 décembre 2022, 7  548 personnes étaient ainsi accompagnées, soit 2 257 personnes supplémentaires accompagnées vers le milieu ordinaire de travail sur l’année 2022 (+43 %).
 
@@ -2645,7 +2576,6 @@ Au titre du pilotage, le programme « Handicap et dépendance » finance notam
 ##### Enfin, le programme 157 attribue des subventions aux associations et fédérations nationales des secteurs concernés (0,9 M€).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Handicap et dépendance Programme n° 157 Bilan stratégique PLR 2022 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2668,7 +2598,6 @@ Au titre du pilotage, le programme « Handicap et dépendance » finance notam
 ##### INDICATEUR 4.1 : Taux d'appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 81 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2701,7 +2630,6 @@ Mode de calcul : application de la formule de l’écart type.
 Le sous-indicateur fait apparaître des écarts type qui mesurent la dispersion d’une série de valeurs autour de leur moyenne, soit en l’espèce la dispersion des taux départementaux autour de la moyenne nationale. A noter toutefois qu’on ne distingue pas les premiers accords/renouvellements selon le taux d’incapacité permanente (plus ou moins de 80 %). De plus, de nombreux facteurs exogènes influencent les taux d’accord même s’ils ne sont pas, à ce jour, prépondérants : structure socio-économique, tensions sur le marché du travail, offre de formation, état de l’accessibilité des moyens de transport en commun, prévalence du handicap chez des adultes, etc. Ainsi, l’écart type se lit comme étant l’écart entre le taux d’accord moyen d’un département et la moyenne nationale. Si l’ensemble des départements avait un taux d’accord identique, cette valeur serait nulle. Il est souhaité à la baisse.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -2752,7 +2680,6 @@ Conformément aux circulaires du Premier ministre de juillet 2018 et de juin 201
 Par lettre de mission d’avril 2019, la secrétaire d’État chargée des personnes handicapées a chargé l’IGAS d’une mission relative à l’élaboration de scénarios de création de cette mission nationale de contrôle et d’audit. Le rapport de fin de mission a été publié en février 2020 mais la mise en œuvre des propositions formulées a été retardée compte tenu de la crise sanitaire liée au Covid-19. Cette mission nationale a pour objet d’assurer l’égalité de traitement entre les bénéficiaires, l’équité territoriale dans l’attribution de ces droits et l’efficience de la gestion des demandes par les
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 83 -->
 
 MDPH. Elle serait particulièrement attentive à la juste attribution des prestations attribuées par les MDPH et financées par le budget de l’État, comme l’AAH.
 
@@ -2787,7 +2714,6 @@ Dans le PAP 2022, avaient été fixés deux nouveaux sous-indicateurs, précisan
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -2836,7 +2762,6 @@ Le sous-indicateur « Ratio d’égalité femmes-hommes pour l’accès aux ESA
 Il sera ainsi utile d’avoir des remontées d’information sur les orientations réalisées par les MDPH  ; à cet égard, des résultats sont attendus via le déploiement du Système d’information MDPH piloté par la CNSA.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 85 -->
 
 ##### Sous-indicateur 2.1.3 : Part des travailleurs handicapés (en ESAT) faisant l’objet d’un accompagnement dans l’emploi en milieu ordinaire de travail
 
@@ -2873,7 +2798,6 @@ Cette possibilité pour le travailleur orienté en ESAT entre en vigueur à comp
 En cas de sortie d’ESAT vers le marché du travail, la conclusion d’une convention d’appui entre l’ESAT et l’employeur est désormais obligatoire dans le cadre du parcours renforcé en emploi, en application du décret n° 2022-1561 du 13 décembre 2022. Cette obligation est entrée en vigueur au lendemain de la publication du décret au Journal officiel le 14 décembre 2022.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF
 
@@ -2928,7 +2852,6 @@ Compte tenu du développement des passerelles vers le milieu ordinaire et du mor
 En 2021, les ESAT étaient au cœur d’une réflexion plus large visant à transformer l’offre dans la continuité des propositions du rapport IGAS-IGF paru à ce sujet en octobre 2019. Les groupes de travail mis en œuvre avaient pour objectif de donner davantage de souplesse de gestion aux établissements, de faire sauter certains verrous administratifs et de favoriser des partenariats avec d’autres acteurs. L’article 136 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale permet ainsi aux travailleurs en ESAT de cumuler une activité partielle dans ce secteur et une activité partielle en milieu ordinaire de travail. Cette mesure a pour vocation d’encourager les travailleurs en ESAT à prolonger leur parcours en milieu ordinaire, dans la perspective d’une sortie du milieu protégé. Un mode de calcul spécifique de l’AAH, adapté à ces situations dites de « double activité », est ainsi entré en vigueur au 1er janvier 2023.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 87 -->
 
 ##### Sous-indicateur 3.1.2 : Part des allocataires de l’AAH percevant une rémunération d’activité en milieu ordinaire
 
@@ -2951,7 +2874,6 @@ En 2022, 2 083 contrats CDD « Tremplin » ont été créés sur l’ensemble
 Ce sous-indicateur retrace la proportion des bénéficiaires de l’AAH percevant des ressources d’activité, qu’il s’agisse du milieu ordinaire ou du milieu protégé. Ainsi, en 2022, 22 % des bénéficiaires de l’AAH ont perçu des ressources d’activité, soit une proportion supérieure à la cible (20,8 %).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 4 – Lutter contre les situations de maltraitance des personnes vulnérables
 
@@ -2986,7 +2908,6 @@ Ce changement de dispositif ne permet pas de comparaison avec 2021.
 En 2022, 81 707 appels ont été reçus par la plateforme, dont 80 % concernaient de fait le 3977. Ces appels correspondaient à 26 247 appelants distincts. Au total, 59 % des appelants ont été traités.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 89 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3025,7 +2946,6 @@ En 2022, 81 707 appels ont été reçus par la plateforme, dont 80 % concernai
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3075,7 +2995,6 @@ En 2022, 81 707 appels ont été reçus par la plateforme, dont 80 % concernai
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 91 -->
 
 <!-- tableau id=p091-t172 pages=91 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3117,7 +3036,6 @@ En 2022, 81 707 appels ont été reçus par la plateforme, dont 80 % concernai
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p092-t136 pages=92 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -3155,7 +3073,6 @@ En 2022, 81 707 appels ont été reçus par la plateforme, dont 80 % concernai
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 93 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3197,7 +3114,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 95 -->
 
 <!-- tableau id=p095-t389 pages=95 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -3213,7 +3129,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p096-t149 pages=96 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (6)
@@ -3231,7 +3146,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 97 -->
 
 <!-- tableau id=p097-t177 pages=97 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -3247,7 +3161,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -3294,7 +3207,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Handicap et dépendance Programme n° 157 99 -->
 
 <!-- tableau id=p099-t164 pages=99 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3328,7 +3240,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -3368,7 +3279,6 @@ Les dépenses d’AAH ici retracées comprennent le financement de l’allocatio
 La dotation en LFI 2022 au titre de l’AAH s’élevait à 11 782,92 M€ en AE = CP. L’exécution des crédits de l’allocation aux adultes handicapés s’est élevée à 11 916,43 M€ en AE = CP.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Handicap et dépendance Programme n° 157 101 -->
 
 Une revalorisation légale a eu lieu au 1er avril 2022 à hauteur de 1,8 %, portant le montant maximum de l’AAH à hauteur de 919,86 €. Une revalorisation anticipée des prestations, dont l’AAH, a eu lieu le 1 er juillet 2022, en application de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat (article 9) pour tenir compte de la forte inflation. Celle-ci a porté le montant maximum de l’AAH à hauteur de 956,65  €, soit une hausse de 4 %.
 
@@ -3407,7 +3317,6 @@ Le nombre de bénéficiaires, au 31 mars 2022, est estimé par la CNAF et la CCM
 * Les prévisions du nombre de bénéficiaires de l’AAH étaient anciennement réalisées par la Drees, qui ne produit plus ces prévisions. La prévision 2022 (en moyenne annuelle) a été réalisée par la DGCS, à partir des données semi-définitives de la CNAF et de la CCMSA (collectées par la Drees dans le cadre du suivi de la crise sanitaire).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p102-t140 pages=102 -->
 - **Titre** : Le tableau ci-dessous permet de constater les évolutions sur un an entre mars 2021 et mars 2022.
@@ -3446,7 +3355,6 @@ La création d’une mission de conseil et d’audit a été portée par le gouv
 Dans le cadre de la convention d’objectifs et de gestion (COG) de la CNSA 2022-2024, des moyens humains ont d’ores et déjà été fléchés pour cette mission. Ces moyens ont vocation à être mobilisés pour accompagner et conseiller les MDPH notamment sur la gestion des demandes d’AAH.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Handicap et dépendance Programme n° 157 103 -->
 
 En effet, l’engagement n° 34 de la COG conclue entre la CNSA et l’État fait référence à la mise en place d’une mission d’appui et d’évaluation de la qualité chargée d’accompagner les départements et les MDPH dans l’attribution des droits et des prestations d’autonomie. Cette mission a été rattachée à la CNSA qui doit organiser une phase de préfiguration en étendant le dispositif de l’actuelle mission d’appui aux MDPH, centrée sur le pilotage des flux et des stocks dans un objectif de diminution des délais de traitement, à des missions d’évaluation de la qualité.
 
@@ -3469,7 +3377,6 @@ Les crédits consommés en 2022 intègrent également la mesure d’annualisatio
 Ces crédits couvrent également le financement de frais de gestion de l’ASP dont la consommation en 2022 a été de 2,48 M€ en AE et 2,71 M€ en CP.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p104-t161 pages=104 -->
 - **Titre** : ACTION 13 – Pilotage du programme et animation des politiques inclusives
@@ -3505,7 +3412,6 @@ Les crédits de l’emploi accompagné constituent l’un des axes de développe
 Le P157 concourt aussi à la lutte contre la maltraitance des personnes âgées et /ou handicapées. La politique mise en place par l’État pour lutter contre ce phénomène entend protéger les personnes vulnérables en raison de leur âge ou de leur handicap en facilitant le signalement des faits de maltraitance et en renforçant les contrôles opérés au sein des établissements sociaux ou médico-sociaux. Elle vise également à prévenir et à repérer les risques de maltraitance en accompagnant les institutions et les professionnels dans la mise en œuvre d’une politique active de bientraitance.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Handicap et dépendance Programme n° 157 105 -->
 
 L’action 13 vise enfin à assurer l’accompagnement de l’ensemble des actions du programme, au travers du pilotage et de l’animation d’opérateurs nationaux et locaux, ainsi que le développement d’outils d’observation, d’évaluation et d’études. L’animation de ce réseau d’acteurs repose sur trois priorités visant à assurer un pilotage par objectifs, prévisionnel et territorial.
 
@@ -3536,7 +3442,6 @@ La montée en charge du dispositif s’est faite de manière progressive entre 2
 En 2021, les structures d’emploi accompagné ont évolué en plateformes départementales de services intégrés mutualisant les moyens et savoir-faire des acteurs du médico-social et de l’emploi, sur un même territoire, pour l’accompagnement des personnes handicapées vers et dans l’emploi ordinaire.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2022 -->
 
 La circulaire n° DGCS/SD3B/SD5A/DGEFP/METH/2021/237 du 31 décembre 2021 relative au fonctionnement et au déploiement des dispositifs emploi accompagné en mode plateforme accompagne les agences régionales de santé (ARS) et les directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS) dans cette évolution. Elle cadre la phase transitoire, rénove la gouvernance territoriale qu’elle dote notamment d’un nouvel outil de remontée des données et de pilotage dont elle présente la première version.
 
@@ -3569,7 +3474,6 @@ Le montant dépensé en 2022 pour le CNEFDS s’élève à 194 000 €. La par
 Le Centre national de formation des enseignants intervenant auprès des déficients sensoriels (CNFEDS) de Chambéry assure la formation initiale et continue des enseignants des établissements médico-sociaux publics et privés accueillant les jeunes déficients sensoriels. La convention annuelle d’objectifs entre le ministère des affaires sociales et l’université Savoie Mont Blanc dont le CNFEDS est un département, définit les missions du CNFEDS.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Handicap et dépendance Programme n° 157 107 -->
 
 ###### La lutte contre la maltraitance (482 k€ en AE et 1 759 M€ en CP)
 
@@ -3610,7 +3514,6 @@ En 2022, le 3977 constate :
 - L’accroissement des alertes pour les personnes de plus de 75 ans.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2022 -->
 
 ##### Au niveau local :
 
@@ -3643,7 +3546,6 @@ Le Centre national d’information sur la surdité (CNIS), doté d’un site web
 Cette mission est assurée par la Fondation OVE. En 2022, en application d’une convention pluriannuelle d’objectifs signée pour la période 2022 à 2024, les crédits versés à la Fondation OVE pour le fonctionnement du CNIS sont de 87 725 € en AE = CP.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Handicap et dépendance Programme n° 157 109 -->
 
 ##### Subventions nationales aux associations de personnes handicapées et âgées (0,9 M€)
 
@@ -3664,7 +3566,6 @@ Il s’agit de permettre de répondre rapidement aux condamnations de l’État 
 Ces crédits financent des dépenses d’ingénierie et d’évaluation des politiques publiques relatives au P157 (« Observation et recherche »). Il s’agit de marchés et d’études notamment.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3693,7 +3594,6 @@ Ces crédits financent des dépenses d’ingénierie et d’évaluation des poli
 # PROGRAMME 137 : Égalité entre les femmes et les hommes
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Égalité entre les femmes et les hommes Programme n° 137 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3738,7 +3638,6 @@ En 2022, le budget du programme 137 s’est élevé à 47,4 M€ en AE et 50,6�
 Par la continuation de cet effort budgétaire sans précédent, l’État a porté concrètement les engagements de la grande cause, en renforçant significativement son action sur ces trois axes d’intervention.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Égalité entre les femmes et les hommes Bilan stratégique Programme n° 137 113 -->
 
 L’ensemble des actions portées par le programme est conduit dans le cadre de partenariats. Les crédits d’intervention du programme « Égalité entre les femmes et les hommes » ont vocation à servir de levier, en engageant des acteurs et des financements non seulement nationaux (ministères, instituts de recherche), mais aussi européens, régionaux, départementaux et locaux.
 
@@ -3767,7 +3666,6 @@ En 2022, le ministère en charge de l’Égalité a amplifié ces efforts par la
 L’autonomie économique des femmes constitue un enjeu sociétal, social et économique. L’autonomie économique des femmes s’appuie tout particulièrement sur les progrès, à poursuivre, en matière d’égalité salariale entre les femmes et les hommes. La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a permis, en créant l’Index de l’égalité professionnelle, le passage d’une obligation de moyens à une obligation de résultats autour de grands objectifs, à la fois réalistes et ambitieux : la suppression des écarts de salaire entre les femmes et les hommes, à poste et âge comparables ; la même chance d’avoir une augmentation pour les femmes que pour les hommes ; la même chance d’obtenir une promotion pour les femmes que pour les hommes ; toutes les salariées augmentées à leur retour de congé maternité, dès lors que des augmentations ont été données en leur absence...
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Égalité entre les femmes et les hommes Programme n° 137 Bilan stratégique PLR 2022 -->
 
 Les efforts ont été poursuivis, en 2022, pour mieux faire connaître l’Index, tant auprès des chefs d’entreprises que des salariés, afin d’en saisir toute la portée pour leur entreprise et, également, accompagner les entreprises pour améliorer leurs résultats. Un meilleur accès des femmes aux fonctions dirigeantes a aussi été visé.
 
@@ -3788,7 +3686,6 @@ La diffusion de la culture de l’égalité doit s’opérer dès le plus jeune 
 La diffusion de la culture de l’égalité s’inscrit, également, dans le cadre de l’expérimentation du Service National Universel (SNU), avec l’introduction de la thématique de l’égalité femmes-hommes, dans le module Citoyenneté et institution, qui a aussi vocation à être déclinée par des actions concrètes pendant le séjour de cohésion, de 15 jours consécutifs, proposé à tous les jeunes.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Égalité entre les femmes et les hommes Bilan stratégique Programme n° 137 115 -->
 
 Dans le champ des médias, a été lancée en 2018, en lien avec l’union des annonceurs, les agences de publicité et l’autorité de régulation professionnelle de la publicité (ARPP), une charte d’engagements pour la lutte contre les stéréotypes sexistes et sexués dans la publicité. La charte Parité de l’association « Pour les femmes dans les médias » a été signée en 2019 par 18 grands médias, pour lutter contre le harcèlement et les agissements sexistes dans les médias, avec le soutien du ministère de la Culture et de celui en charge de l’Égalité.
 
@@ -3819,7 +3716,6 @@ Au regard de son rôle d’animation interministérielle de cette politique publ
 Le pilotage du programme 137 est assuré, au niveau national, par la direction générale de la cohésion sociale (DGCS).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Égalité entre les femmes et les hommes Programme n° 137 Bilan stratégique PLR 2022 -->
 
 Les déclinaisons locales du programme relèvent des directrices régionales et directeurs régionaux aux droits des femmes et leurs équipes, placées auprès des secrétariats généraux aux affaires régionales (SGAR), et les délégués départementaux aux droits des femmes et à l’égalité, positionnés au sein des préfectures de département, des directions départementales de l’emploi, du travail et des solidarités (DDETS) ou des directions départementales de l’emploi, du travail et des solidarités et de la protection des populations (DDETSPP). Ces services coordonnent et animent la déclinaison locale des orientations nationales et mettent en place des mesures adaptées aux besoins locaux. Pour ce faire, ils mobilisent différents leviers : budgétaires (près de 75 % des crédits du programme 137 ont été déconcentrés en 2022 : partenariaux, avec les collectivités locales et les réseaux associatifs. Le réseau des hauts fonctionnaires à l’égalité des droits (HFED) constitue, également, un relais efficace au sein de tous les ministères, pour la mise en œuvre des politiques d’égalité.
 
@@ -3840,7 +3736,6 @@ Les déclinaisons locales du programme relèvent des directrices régionales et 
 ##### INDICATEUR 3.1 : Développement de la culture de l'égalité
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Égalité entre les femmes et les hommes Programme n° 137 117 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3887,7 +3782,6 @@ Mode de calcul  : l’indicateur est calculé à partir du nombre de personnes 
 Source : FNCIDFF – Information collectée à partir d’Applistat, outil statistique national permettant aux CIDFF de saisir les fiches de renseignement normalisées établies pour chaque personne reçue par les CIDFF et les annexes financières des CIDFF.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Égalité entre les femmes et les hommes Programme n° 137 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3926,7 +3820,6 @@ En 2022, les CIDFF ont poursuivi leur structuration au moyen de nouveaux modes d
 ##### - Nombre de demandes formulées par le public, en moyenne par ETP
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Égalité entre les femmes et les hommes Programme n° 137 119 -->
 
 #### OBJECTIF
 
@@ -3968,7 +3861,6 @@ La réalisation 2022 est stable par rapport à celle de 2021. Bien qu’inférie
 La réalisation 2022 s’approche de la cible actualisée et confirme l’effet de levier des crédits utilisés dans le cadre du programme 137 en matière d’égalité professionnelle au regard de l’ensemble des crédits tous financeurs confondus (hors FSE).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Égalité entre les femmes et les hommes Programme n° 137 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Mesurer l'impact de la culture de l'égalité
 
@@ -4001,7 +3893,6 @@ La réalisation 2022 est stable par rapport à celle de 2021, ce qui traduit la 
 A noter que l’objectif 3 « Mesurer l’impact de la culture de l’égalité » et l’indicateur 3 « Développement de la culture de l’égalité » sont supprimés à compter de 2023 et remplacés par un nouvel objectif « Aider à la sortie de la prostitution et lutter contre son développement ».
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Égalité entre les femmes et les hommes Programme n° 137 121 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4044,7 +3935,6 @@ A noter que l’objectif 3 « Mesurer l’impact de la culture de l’égalité
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Égalité entre les femmes et les hommes Programme n° 137 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4079,7 +3969,6 @@ A noter que l’objectif 3 « Mesurer l’impact de la culture de l’égalité
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Égalité entre les femmes et les hommes Programme n° 137 123 -->
 
 <!-- tableau id=p123-t222 pages=123 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4114,7 +4003,6 @@ A noter que l’objectif 3 « Mesurer l’impact de la culture de l’égalité
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Égalité entre les femmes et les hommes Programme n° 137 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4155,7 +4043,6 @@ A noter que l’objectif 3 « Mesurer l’impact de la culture de l’égalité
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Égalité entre les femmes et les hommes Programme n° 137 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -4175,7 +4062,6 @@ A noter que l’objectif 3 « Mesurer l’impact de la culture de l’égalité
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Égalité entre les femmes et les hommes Programme n° 137 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4205,7 +4091,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 127 -->
 
 ## Justification au premier euro
 
@@ -4250,7 +4135,6 @@ Les crédits fonds de concours s’établissent au total à 3 443 000 € en 
 Ces crédits correspondent à une contribution de l’agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) au titre de la prévention et de la lutte contre la prostitution.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p128-t136 pages=128 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4264,7 +4148,6 @@ Ces crédits correspondent à une contribution de l’agence de gestion et de re
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 129 -->
 
 <!-- tableau id=p129-t164 pages=129 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4298,7 +4181,6 @@ Ces crédits correspondent à une contribution de l’agence de gestion et de re
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -4341,7 +4223,6 @@ Au titre de dépenses de communication au niveau national, les dépenses s’él
 - La réalisation de 27 portraits de femmes représentantes de chaque pays de l’Union européenne qui œuvrent pour l’égalité en co-production avec le ministère de l’Europe et des Affaires étrangères. Ces portraits ont été présentés à l’occasion de la Journée internationale des droits des femmes et dans le cadre de la présidence française du Conseil de l’Union européenne ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 131 -->
 
 - L’organisation de la dixième édition des rencontres interprofessionnelles de la Mission interministérielle pour la protection des femmes contre les violences et la lutte contre la traite des êtres humains (MIPROF).
 
@@ -4380,7 +4261,6 @@ Ces crédits soutiennent également des actions en matière d’éducation à la
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2022 -->
 
 L’exécution au 31 décembre 2022 sur l’action 24 s’élève à 19 321 136 € en AE et 19 404 410 € en CP.
 
@@ -4409,7 +4289,6 @@ Ces crédits contribuent au financement d’associations favorisant l’égalit�
 Ces actions s’inscrivent dans le cadre de la mise en œuvre d’accords-cadres nationaux  : la convention interministérielle pour l’égalité entre les filles et les garçons, les femmes et les hommes dans le système éducatif, renouvelée pour la cinquième fois, en 2019, pour une durée de 5 ans et destinée à être déclinée dans les territoires  ; l’accord-cadre en faveur de l’entrepreneuriat des femmes, signé en 2021 pour une durée de 3 ans, et décliné en plans d’actions régionaux à l’entrepreneuriat par les femmes.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 133 -->
 
 Enfin, s’agissant de l’égalité professionnelle dans les trois fonctions publiques, le Service Droits des femmes et égalité (SDFE) a, notamment, participé au Comité de sélection du Fonds en faveur de l’égalité professionnelle.
 
@@ -4454,7 +4333,6 @@ Des actions variées sont mises en œuvre, comme :
 - Des actions en matière de lutte contre la pauvreté des femmes, dans le cadre de la stratégie de lutte contre la pauvreté ainsi que des actions d’intégration des personnes réfugiées ;
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2022 -->
 
 - Un projet « Héroïnes » réalisé en faveur des femmes des quartiers politique de la ville est porté par l’association Noyon’ Elles ;
 
@@ -4487,7 +4365,6 @@ Actions en faveur de la santé des femmes et notamment :
 - L’expérimentation « Précarité menstruelle » dans des collèges de Lille (expérimentation initiale) et 5 départements (Seine Saint-Denis, Landes, Ardennes, Alpes-Maritimes et la Réunion) a été poursuivie en 2022, pour un montant total de 300 000 €. Ces expérimentations poursuivent des objectifs de justice sociale, d’éducation à la vie relationnelle, affective et sexuelle incluant la déconstruction des stéréotypes mais aussi de santé sexuelle. Elles visent à sensibiliser les jeunes collégiens et collégiennes, en mettant à leur disposition des protections périodiques gratuites. A ce jour (il manque les remontées pour l’année scolaire en cours), l’expérimentation dans les 5 départements a concerné 55 collèges et plus de 20 000 élèves.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 135 -->
 
 - La prévention et la sensibilisation pour mettre fin aux mutilations sexuelles féminines (MSF). En 2022, les orchidées rouges ont bénéficié d’une subvention nationale de 15 000 € leur permettant d’enrichir l’état des connaissances sur les MSF et le mariage forcé, de développer des outils de prévention (alertes aux parents sur les risques encourus par leurs filles lors des vacances scolaires dans leur pays d’origine, ainsi qu’aux jeunes filles : actions de sensibilisation et de formation des professionnels, de repérage, etc.). Le SDFE conventionne, par ailleurs, avec le GAMS (CPO 2022-2022 : 42 000 € par an) et Excision Parlons-en ! (CPO 2020-2022 : 20 000 € par an)
 
@@ -4522,7 +4399,6 @@ L’action 24 a également permis le financement, en 2022, d’autres actions d�
 [^1]: [1] La nouvelle application statistique permet de mesurer plus précisément l’activité quantitative et qualitative des CIDFF. Cinq indicateurs sont récoltés : le nombre de personnes informées individuellement ; le nombre d’entretiens effectués ; le nombre de demandes traitées ; le nombre de femmes accompagnées dans le cadre d’un suivi violences ou dans le cadre d’un suivi à l’emploi ; le nombre d’informations collectives organisées par le CIDFF.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p136-t161 pages=136 -->
 - **Titre** : ACTION 25 – Prévention et lutte contre les violences et la prostitution
@@ -4561,7 +4437,6 @@ Au niveau central, la consommation des crédits correspond principalement :
 - À des subventions accordées à des associations d’envergure nationale, dans le cadre de conventions pluriannuelles d’objectifs ou de conventions annuelles, pour un montant d’environ 6 M€ ;
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 137 -->
 
 - Au financement de la plateforme téléphonique « 3919 » fonctionnant en H24 avec, en complément, un tchat à destination des victimes de violences sexistes et sexuelles ouvert du lundi au samedi.
 
@@ -4594,7 +4469,6 @@ Par ailleurs, 0,2 M€ ont été exécutés, sur 2022, au titre des référents
 Le financement des centres de prise en charge des auteurs de violences conjugales (CPCA), mobilisant désormais 30 structures dont 25 en métropole et 5 en Outre-mer, a représenté un montant d’environ 6 M€, en 2022.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2022 -->
 
 Afin d’assurer la prise en charge globale, pluridisciplinaire et individualisée des auteurs de violences, ces structures proposent une offre de service s’articulant autour de trois modules : un module socle et deux modules complémentaires.
 
@@ -4629,7 +4503,6 @@ En outre, et à la suite d’un abondement de crédits de l’Agence de recouvre
 - Améliorer l’accompagnement et la prise en charge des personnes qui n’entrent pas en PSP.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 139 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4671,7 +4544,6 @@ En outre, et à la suite d’un abondement de crédits de l’Agence de recouvre
 # PROGRAMME 124 : Conduite et soutien des politiques sanitaires et sociales
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4704,7 +4576,6 @@ Enfin, les secrétariats généraux communs départementaux (SGCD) avaient égal
 Ces réorganisations de grande ampleur ont induit des transferts d’emplois nombreux vers le ministère de l’Intérieur et vers le ministère de l’Éducation nationale, de la jeunesse et des sports : le programme 124 a connu une baisse d’environ un tiers de ses effectifs.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Bilan stratégique Programme n° 124 143 -->
 
 Or la mise en œuvre concrète des mouvements de personnel prévus par la réforme de l’organisation territoriale de l’État a conduit au maintien dans les services d’agents dont les postes ont été transférés. Un rehaussement temporaire du plafond d’emplois en 2022, par correction technique, à hauteur de 116 ETPT a visé à permettre une résorption progressive des inadéquations entre les transferts de postes et la situation réelle des agents.
 
@@ -4731,7 +4602,6 @@ S’agissant des crédits hors titre 2, bien qu’ils aient été moins impacté
 Par ailleurs, la gestion 2022 a été marquée par quelques évènements non prévus en LFI qui ont nécessité des abondements, notamment en LFR, la levée d’une partie de la réserve de précaution ainsi que des redéploiements internes.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Bilan stratégique PLR 2022 -->
 
 En premier lieu, plusieurs condamnations ont porté à un niveau exceptionnel (9,90 M€) le total des dépenses contentieuses exécutées en 2022.
 
@@ -4768,7 +4638,6 @@ L’écart (+11,2 M€ en AE et +10,9 M€ en CP) aux crédits ouverts en LFI,
 ##### INDICATEUR 3.1 : Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 145 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4824,7 +4693,6 @@ Source des données  :
 Direction des ressources humaines (DRH) / Département de la qualité de vie au travail, santé sécurité au travail et médecine de prévention / Mission accidents, maladies et instances médicales
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLR 2022 -->
 
 Mode de calcul :
 
@@ -4857,7 +4725,6 @@ La cible légale fixée à 6 % est l’objectif minimal à atteindre pour les m
 L’atteinte de cette cible repose sur la réalisation du plan d’actions de la politique handicap, animée par le référent handicap national des ministères sociaux et les référents handicap nommés dans chaque direction d’administration centrale et dans chaque service déconcentré. Ils sont chargés du déploiement des différents axes du plan et de l’accompagnement des agents déclarés en situation de handicap tout au long de leur carrière. L’axe dédié à la sensibilisation et à la communication doit permettre une meilleure connaissance du dispositif «  reconnaissance de la qualité de travailleurs handicapés » (RQTH) et des droits associés en faveur du collectif de travail, permettant ainsi le maintien, voire un accroissement, de la cible. Ces actions s’appuient également sur une politique de recrutements de personnes en situation de handicap via la voie dérogatoire de l’article 27 de la loi du 11 janvier 1984, toutes catégories confondues. Ainsi, chaque année, 6 % des postes ouverts aux différents concours sont accessibles aux personnes éligibles par la voie contractuelle. Le recrutement des apprentis en situation de handicap est un objectif prioritaire du 5e plan handicap des ministères sociaux.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 147 -->
 
 Le taux d’emploi de 7,05 % en 2021 était supérieur à la cible prévisionnelle de 6 %. Pour mémoire, il était de 6,56 % en 2020 et 6,1 % en 2019. La campagne actuelle, lancée du 1er février au 30 avril 2023 par le Fiphfp, va permettre d’actualiser le nouveau taux d’emploi 2022 des ministères sociaux dont la cible à atteindre demeure 6 %.
 
@@ -4899,7 +4766,6 @@ Conformément à la méthodologie interministérielle, le dénominateur est éta
 [^1]: [1] Pour rappel, des mesures de transferts des missions « Jeunesse et Sport » vers le ministère de l’éducation nationale et des fonctions « supports » vers les secrétariats généraux communs des préfectures (ministère de l’intérieur) ont réduit en 2021 le nombre des effectifs gérés.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -4964,7 +4830,6 @@ La méthodologie de calcul a été définie depuis 2010 au niveau interministér
 Depuis 2018, le principe des modalités d’imputation des résultats d’efficience économique des achats public, consiste à comptabiliser des économies achat réalisées selon une logique de valorisation de la performance de l’acheteur (imputation au profit du service porteur de la démarche achat concernée) et d’abandonner la logique de suivi budgétaire (imputation au profit du service effectuant la dépense).
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 149 -->
 
 #### INDICATEUR
 
@@ -5022,7 +4887,6 @@ Déduction faite de ces éléments conjoncturels, le ratio s’établit à 2 34
 - et de façon résiduelle le décalage de restes à payer 2021 de dépenses COVID (14 €)
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### 2.2 – Efficience de la gestion immobilière
 
@@ -5061,7 +4925,6 @@ A compter de 2022, la déclaration des gains achat et leur saisie se fait au fil
 S’agissant des systèmes d’information, le périmètre est défini par la liste actualisée annuellement par la direction interministérielle du numérique (DINUM) des 50 projets informatiques sensibles pour le gouvernement. En 2022, aucun projet retenu dans cette liste pour le ministère des solidarités et de la santé n’est financé sur le programme 124.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 151 -->
 
 #### OBJECTIF 3 – Améliorer la qualité du service rendu dans les autres fonctions transversales
 
@@ -5100,7 +4963,6 @@ En 2022, la cible de 0 jour entre la date prévue et la date réelle de mise à 
 Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefois pas deux à trois semaines dans la majorité des cas. Les utilisateurs ont été informés des modifications du calendrier de diffusion.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -5145,7 +5007,6 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conduite et soutien des politiques sanitaires et sociales Programme n° 124 153 -->
 
 <!-- tableau id=p153-t136 pages=153 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -5186,7 +5047,6 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5241,7 +5101,6 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conduite et soutien des politiques sanitaires et sociales Programme n° 124 155 -->
 
 <!-- tableau id=p155-t503 pages=155 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5270,7 +5129,6 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p156-t175 pages=156 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5318,7 +5176,6 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conduite et soutien des politiques sanitaires et sociales Programme n° 124 157 -->
 
 <!-- tableau id=p157-t164 pages=157 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -5367,7 +5224,6 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p158-t136 pages=158 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -5416,7 +5272,6 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 159 -->
 
 ## Justification au premier euro
 
@@ -5465,7 +5320,6 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 Total des autorisations de fongibilité asymétrique délivrées au programme : 1 406 274 €.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p160-t136 pages=160 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5514,7 +5368,6 @@ Un amendement gouvernemental (n° II-936), adopté en 2de lecture à l’Assemb
 - du programme 352 « Innovation et transformation numériques », pour un montant de -69 228 € relatif au remboursement du programme support de la DINUM au titre des Entrepreneurs d’intérêt général (EIG). Ce transfert n’a pas donné lieu à des mouvements d’ ETPT.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 161 -->
 
 - un transfert sortant (décret n° 2022-1512 du 2 décembre 2022) pour -1 ETPT et un montant de – 97 077 € en AE et CP à destination :
 
@@ -5553,7 +5406,6 @@ Tout d’abord, des transferts sont intervenus dans le cadre de refacturations d
 - 60 556 € en AE et CP à destination du programme 217 « Soutien aux politiques publiques des ministères de la transition écologique et solidaire (MTES) et de la cohésion des territoires et des relations avec les collectivités territoriales (MCTRCT) » au titre de la participation des ministères sociaux au financement de l’hébergement interministériel DNS (système des noms de domaine) ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 - 67 437 € en AE et CP à destination du programme 217 « Soutien aux politiques publiques des ministères de la transition écologique et solidaire (MTES) et de la cohésion des territoires et des relations avec les collectivités territoriales (MCTRCT) » au titre de la contribution des ministères sociaux au financement du projet « Messagerie MEL » ;
 
@@ -5590,7 +5442,6 @@ Le décret n° 2022-1517 du 5 décembre 2022 a porté un virement de crédits e
 - 200 000 € en AE et CP en provenance du programme 304 « Inclusion sociale et protection des personnes » au titre du financement d’une campagne de communication sur le volet usage des écrans du site « JeProtègeMonEnfant.gouv.fr ».
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 163 -->
 
 ##### 2) Reports de crédits :
 
@@ -5634,7 +5485,6 @@ Le détail par fonds de concours est précisé dans la partie « origine et emp
 Des crédits à hauteur de 15 548 676,70 € en AE et en CP ont été rattachés par voie de fonds de concours et attribution de produits. A noter, qu’une annulation de crédits sur le fonds de concours n° 1-2-00014 « Participation de l’assurance maladie au pilotage du Ségur numérique (T2 + HT2) », est intervenue, pour un montant de – 1 120 000 € en AE et en CP à des fins de correction technique.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 Le détail par fonds de concours est précisé dans la partie « origine et emploi des fonds de concours et attributions de produits ».
 
@@ -5681,7 +5531,6 @@ Deux arrêtés de répartition sont venus abonder le programme 124 pour couvrir 
 En 2022, cinq fonds de concours destinés à financer des dépenses hors titre 2 ont été abondés et le fonds de concours n° 1-2-00014 a fait l’objet d’une annulation de crédits à hauteur de 1 120 000 € en AE et en CP.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 165 -->
 
 <!-- tableau id=p165-t166 pages=165 -->
 - **Titre** : Des produits de cession ont également été rattachés au programme. La répartition des ouvertures ou annulations se décrit comme suit :
@@ -5734,7 +5583,6 @@ Au cours de la gestion 2022, la réserve de précaution a évolué à la suite d
 - l’annulation de 12,10 M€ en AE et de -3 M€ en CP intervenue dans la loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5784,7 +5632,6 @@ Le plafond actualisé s’élève à 5 029 ETPT en tenant compte des transfert
 La consommation des emplois constatée en 2022 sature le plafond d’emplois actualisé. Ce niveau de consommation traduit une mobilisation importante des services recruteurs pour assurer de manière optimale la qualité de la mise en œuvre des missions des ministères sociaux.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 167 -->
 
 La consommation des renforts de crise en administration centrale s’élève à 69 ETPT ; celle des renforts en services déconcentrés s’élève à 52 ETPT.
 
@@ -5821,7 +5668,6 @@ En 2022, le concours de la filière des B administratifs s’est effectiveme
 Pour rappel, les recrutements d’agents en renforts dans les DREETS et en administration centrale n’impactent pas le schéma d’emplois mais seulement le plafond d’emplois.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5874,7 +5720,6 @@ Les effectifs inscrits dans la catégorie « Autres » correspondent aux élè
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 169 -->
 
 La répartition par action de la consommation 2022 est établie sur la base du poids des effectifs affectés à la mise en œuvre de chaque politique publique et aux fonctions soutien tel qu’observé en administration centrale mais aussi en services déconcentrés sur la base des résultats de l’« Enquête sur les Affectations Opérationnelles » (EAO) la plus récente, au 31 décembre 2021. Il s’agit d’une enquête annuelle pilotée par la DFAS permettant de rendre compte de la répartition des ressources humaines dans les services déconcentrés des ministères sociaux entre les différentes fonctions et missions assurées par ces services.
 
@@ -5913,7 +5758,6 @@ Les prestations sociales et allocations diverses versées en 2022 s’élèvent 
 L’évolution de l’exécution entre 2021 et 2022 s’explique par différents facteurs, liés à la valorisation du schéma d’emplois et aux mesures nouvelles de la gestion 2022 (hausse du point d’indice de la fonction publique, recrutement d’agents en renforts au titre de l’accueil des déplacés ukrainiens, convergence indemnitaire des agents des catégories A et B administratives et mise en œuvre du rendez-vous salarial 2022, notamment les mesures bas salaires).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p170-t175 pages=170 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5965,7 +5809,6 @@ Le GVT négatif, économie réalisée au titre de l’écart de rémunération e
 Le GVT solde est évalué à 1,4 % et à 4,23 M€.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 171 -->
 
 ##### Rebasage de dépenses au profil atypique – hors GIPA
 
@@ -6014,7 +5857,6 @@ Les mesures catégorielles exécutées en 2022 comprennent :
 - la revalorisation de la grille indiciaire de la catégorie B pour un montant de 20 k€ hors CAS Pensions.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 La mesure initiale budgétée à hauteur de 1 M€ pour le financement de la réforme statutaire des inspecteurs de l’action sanitaire et sociale (IASS) n’a finalement pas été mise en œuvre en 2022, et sera  appliquée en 2023 sous enveloppe catégorielle.
 
@@ -6056,7 +5898,6 @@ Ces dépenses se décomposent selon le schéma suivant :
 - 457 475 € pour le poste Autres qui correspond à l’accompagnement et l’amélioration des conditions de travail des travailleurs handicapés (par exemple frais de transport et aménagement des postes de travail) et aux autres dépenses d’action sociale.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 173 -->
 
 <!-- tableau id=p173-t164 pages=173 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6090,7 +5931,6 @@ Ces dépenses se décomposent selon le schéma suivant :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -6139,7 +5979,6 @@ L’écart constaté sur l’action 10 s’explique principalement par les élé
 - la mise en œuvre des prestations d’accompagnement de la Délégation ministérielle du numérique en santé (11,34 M€ en AE et 10,54 M€ en CP exécuté en 2022), dépense exclusivement financée par voie de fonds de concours, donc non inscrite en LFI.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 175 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6186,7 +6025,6 @@ Pour les services déconcentrés, les crédits de fonctionnement courant de l’
 - d’autre part, pour la Direction de la cohésion sociale, du travail, de l’emploi et de la population (DCSTEP) de Saint-Pierre et Miquelon, l’ensemble de son fonctionnement courant.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 En effet, l’essentiel des crédits de fonctionnement courant des D(R)(I)EETS a été transféré en trois temps :
 
@@ -6237,7 +6075,6 @@ En administration centrale, les dépenses de contentieux s’élèvent en 2022 �
 - le contentieux dit « ASCOMETAL », pour lequel l’État a été condamné au titre du retard de transposition en droit français de la directive communautaire imposant aux employeurs de souscrire une assurance obligatoire garantissant le versement de pensions de retraite complémentaire (article 8 de la directive 80-987 du 20 octobre 1980) ; le total des condamnations exécutées en 2022 s’élève à 1 031 247 € ;
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 177 -->
 
 - le contentieux « IGRLAM », pour lequel l’État a été condamné au remboursement (avec intérêts) des sommes versées par l’Instance de gestion du régime local agricole d’assurance maladie complémentaire obligatoire au titre de sa contribution, finalement indue, aux dépenses hospitalières facturées par les hôpitaux à l’Assurance Maladie pour un montant total de 7 135 248 € ;
 
@@ -6284,7 +6121,6 @@ Elles ont financé les actions suivantes :
 - des prestations visant au développement de la formation au numérique des professionnels de santé et des citoyens à hauteur de 0,75 M€ ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 - l’organisation et l’animation de la saison II du comité des citoyens appelé à se prononcer sur l’usage de Mon Espace Santé comme levier de prévention ;
 
@@ -6326,7 +6162,6 @@ L’action n° 11 porte les dépenses dédiées aux systèmes d’information d
 Depuis 2018, les crédits destinés aux infrastructures, ainsi qu’à la bureautique (pour l’administration centrale) du ministère du travail, du plein emploi et de l’insertion sont en effet inscrits sur le programme 124, pour tenir compte de la mutualisation, au sein d’un secrétariat général commun, des fonctions soutien des administrations centrales des ministères sociaux. Les dépenses dédiées aux applicatifs métiers relevant des politiques publiques du travail, de l’emploi et de l’insertion restent, en revanche, essentiellement financées sur le programme 155.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 179 -->
 
 <!-- tableau id=p179-t175 pages=179 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6375,7 +6210,6 @@ Ces dépenses correspondent principalement à des reliquats d’engagements juri
 Les dépenses de fonctionnement s’élèvent en 2022 à 70 872 631 € en AE et 77 058 790 € en CP.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 Le niveau de consommation des CP se situe à un niveau supérieur à celui des AE (+7  M€), en raison d’un montant élevé de restes à payer au 31 décembre 2021.
 
@@ -6424,7 +6258,6 @@ Les autres dépenses de titre 3 exécutées sur l’action 11 en 2022 relèvent 
 Les dépenses d’investissement sur l’action n° 11 s’élèvent à 28 381 € en AE et 128 936 € en CP. Elles concernent l’achat d’équipements réseau pour l’aménagement du nouveau site locatif situé rue Olivier de Serres dans le 15e arrondissement de Paris, qui accueillera en 2023 une partie des agents d’administration centrale des ministères sociaux. Le montant en CP correspond principalement aux paiements d’équipements réseau achetés en 2021 pour la rénovation du réseau local du site principal de Duquesne.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 181 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -6452,7 +6285,6 @@ Un premier site a été trouvé : il s’agit de la Tour Olivier de Serre (TODS
 Cette action porte également les dépenses d’investissement relatives au second grand site domanial de l’administration centrale (« Malakoff »). Cette opération permet à terme le regroupement des services sur deux sites domaniaux (Duquesne et Malakoff) au lieu des divers sites occupés dans le parc locatif privé. Le projet prévoit ce regroupement sur une partie de l’emprise de l’ancien site de l’INSEE à Malakoff. La maîtrise d’ouvrage de l’opération a été confiée à la Direction des finances, des achats et des services (DFAS). Le projet Malakoff est réalisé dans le cadre d’un marché global de performance (MGP) lancé en 2020, associant conception, réalisation et entretien maintenance. Le marché a été notifié le 14 novembre 2022 à un groupement dont le mandataire est la société Eiffage Construction grands travaux, accompagné notamment de l’agence Viguier en tant que concepteur. La déconstruction du bâti actuel est engagée et la livraison du nouvel immeuble est prévue en début d’année 2027. Son armement complet (agencement des espaces, mobilier, fonctionnement à blanc des prestations nécessaires à l’usage du site) permettra une entrée dans les lieux pour les services à partir de septembre 2027.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p182-t152 pages=182 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6505,7 +6337,6 @@ Ces crédits couvrent les dépenses de loyers et de charges locatives prévues d
 En 2022, la prise à bail pour le site TODS a été réalisée pour un montant de 77,4  M€ en AE. Le protocole de sortie du site de Montparnasse (9,2 M€ en AE) et le renouvellement de ce bail pour 2 mois (2,7 M€ en AE) ont également été engagés.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 183 -->
 
 ##### 2. Les autres dépenses immobilières
 
@@ -6544,7 +6375,6 @@ En 2022, les dépenses d’investissement, à hauteur de 207 M€ en AE et 15,5
 L’action n° 14 couvre les dépenses de communication des services de l’administration sanitaire et sociale. Elles sont effectuées par la Délégation à l’information et à la communication (DICOM) des ministères sociaux.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p184-t172 pages=184 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6579,7 +6409,6 @@ La principale dépense exécutée en 2022 sur le champ sanitaire a pour objet la
 Dans un contexte de saturation des services d’urgence l’été dernier, une campagne de communication a par ailleurs incité les Français à appeler le 15 avant de se rendre aux urgences si leur médecin traitant n’était pas disponible.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 185 -->
 
 En fin d’année, le ministère a diffusé des messages pour inciter aux bons gestes pour prévenir la diffusion de la bronchiolite.
 
@@ -6620,7 +6449,6 @@ La communication a porté sur le déploiement de la stratégie nationale sur l�
 Une campagne de sensibilisation pour alerter et prévenir le grand public sur la réalité et les dangers de la prostitution des mineurs a été menée au premier semestre. L’objectif de cette campagne (télévision et digital) était de faire de la prévention auprès des mineurs, potentielles victimes, des parents et des professionnels concernés. La campagne a été financée par des reports croisés issus du programme 304.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 Une campagne nationale de sensibilisation aux numéros d’aide pour les enfants victimes de violences (le 119, le 3018 et le 3020) a été réalisée au dernier trimestre de l’année 2022. L’objectif de la campagne était double  : informer les enfants et leur entourage de l’existence de numéros pour tous types de violences mais aussi rappeler aux enfants victimes ou témoins de violences, l’importance d’en parler à un adulte.
 
@@ -6656,7 +6484,6 @@ Cette action regroupe les crédits nécessaires aux missions de coopération et 
 - piloter le réseau des conseillers bilatéraux, régionaux et multilatéraux (conseillers pour les affaires sociales) en poste dans les ambassades ou représentations / missions permanentes de la France.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 187 -->
 
 Ces crédits sont portés exclusivement par la Délégation aux affaires européennes et internationales (DAEI).
 
@@ -6691,7 +6518,6 @@ Du point de vue des actions pérennes, l’exercice 2022 a été moins impacté 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6734,7 +6560,6 @@ S’agissant des dépenses d’intervention exécutées sur l’action n° 15, 
 Ces moindres dépenses ont permis, par redéploiement au sein du programme, de financer une partie des surcoûts liés à la crise sanitaire constatés par ailleurs.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 189 -->
 
 <!-- tableau id=p189-t178 pages=189 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 16 – Statistiques, études et recherche
@@ -6788,7 +6613,6 @@ En administration centrale, la consommation a été de 1,6 M€ en AE et en CP,
 - l’enquête qualitative sur l’allongement du congé paternité réalisée auprès de pères et de mères d’enfants âgés de moins d’un an ;
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 - la poursuite des opérations de remontée de données individuelles sur l’orientation et l’accompagnement des bénéficiaires du RSA dénommée « Ri-Insertion ». Ces données sont issues des systèmes d’information des conseils départementaux, mais aussi de la caisse nationale des allocations familiales (CNAF), de la mutualité sociale agricole (MSA) et de Pôle emploi. Le premier objectif des RI-Insertion est de faire une photographie à une date donnée des parcours d’insertion des bénéficiaires du RSA. Un deuxième objectif est de permettre d’analyser le parcours d’insertion des bénéficiaires du RSA. Enfin, l’appariement de plusieurs données permet d’étudier les trajectoires d’insertion des bénéficiaires à leurs trajectoires relatives aux minima sociaux, aux allocations chômage et à l’emploi ;
 
@@ -6829,7 +6653,6 @@ La DREES diffuse gratuitement toutes ses publications et ses données sur son si
 Outre les dépenses récurrentes relatives aux assistances à maîtrise d’ouvrage et aux tierces maintenances applicatives des systèmes d’information en production, les crédits ont été mobilisés pour financer  : les prestations d’accompagnement aux enquêtes menées par la DREES, les opérations de transfert de FINESS (référentiel socle des établissements sanitaires, sociaux et médico-sociaux) vers l’ANS, la migration et l’assistance autour du langage R (le langage R remplacera à terme le langage SAS pour les traitements statistiques) et la sécurité des moyens de calcul, de collecte et de diffusion, ainsi que le lancement du travaux relatifs à la nouvelle responsabilité de la DREES en matière d’administration des données, des algorithmes et codes sources (0,45 M€).
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 191 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -6873,7 +6696,6 @@ L’écart de 10,3 M€ en AE et en CP constaté entre les crédits inscrits en
 - un mouvement de fongibilité asymétrique de 1,4 M€ du titre 2 vers le titre 6 pour le financement de la mesure de convergence indemnitaire en faveur des agents de catégorie A et B de la filière administrative.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p192-t180 pages=192 -->
 - **Titre** : ACTION 18 – Personnels mettant en oeuvre les politiques sociales et de la santé
@@ -6910,7 +6732,6 @@ Constitués des personnels mettant en œuvre les politiques sociales et de sant�
 Constitués des personnels mettant en œuvre les politiques pour les droits des femmes, les effectifs de l’action 20 s’élèvent à 166 ETPT annuels, soit 3,3 % des emplois consommés en 2022.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 193 -->
 
 <!-- tableau id=p193-t152 pages=193 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6948,7 +6769,6 @@ Constitués des personnels mettant en œuvre les politiques de la ville, du loge
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p194-t161 pages=194 -->
 - **Titre** : ACTION 22 – Personnels transversaux et de soutien
@@ -6993,7 +6813,6 @@ Cette action regroupe l’ensemble des dépenses de personnel, hors masse salari
 - les dépenses de remboursement des personnels mis à disposition et de gratification des stagiaires.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 195 -->
 
 <!-- tableau id=p195-t152 pages=195 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7036,7 +6855,6 @@ Les dépenses d’action sociale sur le titre 3 s’élèvent en 2022 à 3,2 M 
 En 2022, les dépenses de formation s’élèvent à 2,4 M€ en AE et 2 M€ en CP en administration centrale et en services déconcentrés. Elles ont permis de réaliser, au titre de la formation continue, les formations mises en œuvre en administration centrale et les formations relevant des priorités nationales réalisées en services déconcentrés liées aux métiers de la santé, de la cohésion sociale.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 En administration centrale, les formations transverses relevant des priorités nationales ont notamment porté sur la professionnalisation des acteurs, dans les domaines suivants : ressources humaines, achats publics, économie, finances et gestion, communication, informatique et bureautique, et langues.
 
@@ -7080,7 +6898,6 @@ Le chiffre de 47 740 € en AE et en CP résulte d’erreurs d’imputation (g
 L’action 26 « Formations à des métiers de la santé et du soin », créée en 2022, regroupe les dépenses relatives à la poursuite du financement par l’État de création de places supplémentaires dans les instituts de formation à des métiers de la santé et du soin et à la revalorisation salariale des personnels dans ces instituts.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 197 -->
 
 <!-- tableau id=p197-t152 pages=197 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7105,7 +6922,6 @@ L’abondement du programme 124 prévu en LFI 2022 a permis le financement :
 L’écart entre la prévision inscrite en LFI 2022 et l’exécution s’explique principalement par le fait que certains avenants aux conventions sur les places ouvertes en IFSI ainsi que des conventions relatives à la revalorisation salariale des personnels en IFSI n’aient pas pu être signées ni engagées (deux régions) avant la fin de gestion 2022.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7150,7 +6966,6 @@ L’écart entre la prévision inscrite en LFI 2022 et l’exécution s’expliq
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 199 -->
 
 <!-- tableau id=p199-t136 pages=199 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -7169,7 +6984,6 @@ L’écart entre la prévision inscrite en LFI 2022 et l’exécution s’expliq
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -7196,7 +7010,6 @@ Enfin, dans le cadre de leur mission d’animation territoriale sur la santé et
 Pour le financement de leurs dépenses de fonctionnement, les ARS perçoivent une subvention pour charges de service public de l’État inscrite à l’action 17 du programme 124 ainsi que des contributions des régimes obligatoires d’assurance maladie déterminées par arrêté des ministres chargés de la santé, de la sécurité sociale et de l’agriculture. Ces recettes permettent de couvrir les dépenses de personnel (87 % des dépenses), ainsi que celles de fonctionnement et d’investissement (13 %).
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 201 -->
 
 Le personnel des ARS est diversifié : il rassemble des fonctionnaires ou des contractuels de droit public (environ 80 % des effectifs) et des agents de droit privé régis par les conventions collectives applicables au personnel des organismes de sécurité sociale (environ 20 % des effectifs). Les dépenses d’intervention des ARS sont quant à elles principalement financées soit par l’Assurance maladie, soit par la caisse nationale de solidarité pour l’autonomie, et sont portées par les budgets annexes des agences, via notamment le fonds d’intervention régional (FIR) et le plan d’aide à l’investissement en direction des établissements médico-sociaux (PAI).
 
@@ -7233,7 +7046,6 @@ Enfin, le suivi des CPOM a également été adapté dès 2021 pour permettre un 
 Le secrétariat général des ministères sociaux réunit mensuellement l’ensemble des acteurs du réseau des ARS dans le cadre d’un séminaire des directeurs généraux d’ARS. Par ailleurs, un dialogue budgétaire semestriel avec les ARS a été mis en œuvre ainsi qu’un contrôle de gestion visant à optimiser la répartition et l’utilisation des crédits budgétaires. Le renforcement du niveau départemental des agences, afin de permettre un meilleur maillage de leur action et une plus grande proximité avec les citoyens, a été traduit en objectifs stratégiques dans le cadre de la nouvelle génération de contrats pluriannuels d’objectifs et de moyens et par des mesures visant à valoriser fonctionnellement le positionnement des directeurs des délégations départementales des ARS.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLR 2022 -->
 
 ##### Politique immobilière
 
@@ -7256,7 +7068,6 @@ Opérationnelle au 1er mars 2023, cette structure adossée à l’ARS ARA pours
 Par ailleurs, un double chantier a été lancé en 2022 dans le cadre de la coopération inter-ARS  : d’une part, élaboration des processus (rédaction de fiches techniques déclinables dans tout le réseau des ARS) et d’autre part, mise en place de la stratégie « développement durable » dans les marchés des ARS. Ce dernier chantier est mis en œuvre via des leviers juridiques (clauses techniques et critères de sélection dans les marchés) et via la signature de conventions avec des facilitateurs régionaux (domaines sociaux et environnementaux) pour aider les acheteurs en matière de rédaction de clauses et de suivi de l’exécution des marchés.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 203 -->
 
 <!-- tableau id=p203-t149 pages=203 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7304,7 +7115,6 @@ Le programme 162 finance des actions menées par certaines ARS :
 - les ARS de Martinique et de Guadeloupe bénéficient de crédits pour la lutte contre le chlordécone, notamment pour l’accompagnement des autoconsommateurs de produits agricoles ou de la pêche dans le cadre du programme des jardins familiaux et de la réalisation des dosages de chlordécone dans le sang (chlordéconémie). Ces deux ARS sont également investies dans des actions de communication pour informer la population sur les risques du chlordécone, ainsi que dans le développement de programmes de recherche transversale ;
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLR 2022 -->
 
 - l’ARS de Bretagne est mobilisée, au titre de l’action eau-agriculture en Bretagne (qualité des eaux, recherche des contaminants indésirables, diverses études) et bénéficie de crédits à ce titre.
 
@@ -7321,7 +7131,6 @@ Les ARS sont mobilisées en faveur du développement de la politique de bientrai
 Enfin, le programme 304 « inclusion sociale et protection des personnes » a délégué des crédits aux ARS sur le FIR dans le cadre du plan de lutte contre les violences faites aux enfants et du Grenelle des violences conjugales pour le financement d’« Unité d’accueil pédiatrique enfant en danger (UAPED) » dans le cadre de contrats tripartites préfet/ARS/département. Il s’agit de lieux situés au sein des UMJ ou des services de pédiatrie qui permettent la prise en charge sanitaire et judiciaire des victimes dans un lieu unique sécurisant pour ces dernières.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 205 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -7375,7 +7184,6 @@ Cette situation résulte :
 - d’un abondement de fin d’exercice au titre des emplois dédiés à l’inspection contrôle des EHPAD ;
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLR 2022 -->
 
 - des écritures comptables concernant les provisions et les amortissements avec des dotations supérieures aux reprises.
 
@@ -7437,7 +7245,6 @@ Enfin il est à noter que le montant des transferts (44 M€) indiqué dans le 
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 207 -->
 
 <!-- tableau id=p207-t175 pages=207 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -7493,7 +7300,6 @@ Enfin il est à noter que le montant des transferts (44 M€) indiqué dans le 
 Le solde budgétaire, pour l’ensemble du groupe ARS, est passé d’une prévision de déficit  en budgétisation initiale à +3,4 M€ en exécution ; soit un écart de 0,4 % par rapport à la dotation budgétaire du groupe des 18 ARS. C’est la sous-exécution de la dépense qui conduit à un solde excédentaire alors que la prévision prévoyait un solde déficitaire. Concernant l’enveloppe de personnel, l’écart entre la budgétisation et l’exécution s’explique principalement par la sous-exécution, à hauteur de 197 ETPT, du plafond d’emplois des ARS.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLR 2022 -->
 
 En complément du tableau des dépenses par destinations :
 
@@ -7522,7 +7328,6 @@ En ce qui concerne la trésorerie, les montants indiqués sont ceux de la seule 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2022 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 209 -->
 
 L’exercice 2022 a continué à être marqué par la crise sanitaire mais dans une moindre mesure par rapport à 2021.
 
@@ -7537,7 +7342,6 @@ En exécution, le plafond d’emplois des ARS est sous-exécuté à hauteur de 1
 # PROGRAMME 371 : Prise en charge par l’État du financement de l'indemnité inflation
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Prise en charge par l'Etat du financement de l'indemnité inflation Programme n° 371 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7570,7 +7374,6 @@ Des indicateurs de performance ont été créés afin de suivre l’accès des p
 ##### INDICATEUR 2.1 : Nombre de bénéficiaires de l'indemnité inflation
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2022 Prise en charge par l'Etat du financement de l'indemnité inflation Objectifs et indicateurs de performance Programme n° 371 213 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7602,7 +7405,6 @@ En application de l’article 13 du décret n° 2021-1623 relatif aux modalité
 200 M€ ont été reportés sur l’exercice 2022 afin notamment de permettre le versement à des bénéficiaires qui ne sont couverts par aucun organisme verseur identifié (en particulier certains travailleurs frontaliers, ou encore les artistes-auteurs) ou à des personnes éligibles qui n’en n’ont pas bénéficié via un service en ligne ouvert en mars 2022. Une ouverture supplémentaire de 230 M€ a ensuite été nécessaire en LFR2 pour compenser le coût total enregistré par l’ACOSS.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Prise en charge par l'Etat du financement de l'indemnité inflation Programme n° 371 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Contribuer à l'atténuation du choc d'inflation pour les ménages les plus modestes
 
@@ -7633,7 +7435,6 @@ Pour bénéficier de l’indemnité inflation, il était nécessaire de résider
 Au 31 décembre 2022, l’indemnité inflation a été versée à 38,7 millions de bénéficiaires. Ce nombre comprend également les versements effectués par les caisses des régimes spéciaux de retraite ou par Pôle emploi qui ont été pris en charge par d’autres programmes budgétaires.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2022 Prise en charge par l'Etat du financement de l'indemnité inflation Présentation des crédits et des dépenses fiscales Programme n° 371 215 -->
 
 ## Présentation des crédits
 
@@ -7668,7 +7469,6 @@ Au 31 décembre 2022, l’indemnité inflation a été versée à 38,7 millions 
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Prise en charge par l'Etat du financement de l'indemnité inflation Programme n° 371 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7709,7 +7509,6 @@ Au 31 décembre 2022, l’indemnité inflation a été versée à 38,7 millions 
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2022 Prise en charge par l'Etat du financement de l'indemnité inflation Présentation des crédits et des dépenses fiscales Programme n° 371 217 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7740,7 +7539,6 @@ Au 31 décembre 2022, l’indemnité inflation a été versée à 38,7 millions 
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Prise en charge par l'Etat du financement de l'indemnité inflation Programme n° 371 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -7777,7 +7575,6 @@ Au 31 décembre 2022, l’indemnité inflation a été versée à 38,7 millions 
 Le programme 371 n’a pas été abondé par la LFI 2022, mais par la LFR2, à hauteur de 230  M€. 0,2 Md€ de crédits ouverts en 2021 ont également été reportés sur l’exercice 2022 afin de couvrir la totalité des besoins de compensation, mais aussi de permettre le versement à des bénéficiaires qui n’étaient couverts par aucun organisme verseur identifié (en particulier certains travailleurs frontaliers).
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2022 Prise en charge par l'Etat du financement de l'indemnité inflation Justification au premier euro Programme n° 371 219 -->
 
 <!-- tableau id=p219-t164 pages=219 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7811,7 +7608,6 @@ Le programme 371 n’a pas été abondé par la LFI 2022, mais par la LFR2, à h
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Prise en charge par l'Etat du financement de l'indemnité inflation Programme n° 371 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 

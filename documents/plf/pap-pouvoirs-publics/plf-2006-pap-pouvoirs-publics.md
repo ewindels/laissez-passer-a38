@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNPB.doc 30/09/05 09:02 -->
 
 # Projet de loi de finances
 
@@ -63,14 +62,12 @@ Présentation des crédits de la mission 5 Présentation des crédits par dotati
 3
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Pouvoirs publics -->
 
 # Présentation des crédits de la mission
 
 5
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Pouvoirs publics -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Présentation des crédits par dotation et action
@@ -99,7 +96,6 @@ Présentation des crédits de la mission 5 Présentation des crédits par dotati
 6
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Pouvoirs publics -->
 
 <!-- tableau id=p007-t154 pages=7 -->
 - **Titre** : Présentation des crédits par dotation et titre

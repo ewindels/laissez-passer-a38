@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -84,7 +83,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2011 Gestion du patrimoine immobilier de l’État Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -115,7 +113,6 @@ Le service France Domaine de la Direction générale des finances publiques (DGF
 Plusieurs chantiers ont été lancés dans le cadre des orientations fixées par les deux circulaires du Premier ministre précitées.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PLF 2011 -->
 
 #### 1. La mise en place de conventions d’utilisation
 
@@ -150,7 +147,6 @@ Le préfet de région, particulièrement, voit son rôle précisé : il est char
 L’un des chantiers les plus urgents a concerné le volet immobilier de la réorganisation de l’administration territoriale de l’État (RéATE). Les préfets opèrent une première mutualisation au niveau local des crédits relatifs au financement des opérations immobilières dans le cadre de la réforme de l'administration territoriale (RéATE). A cette mutualisation locale s’ajoute une mutualisation nationale qui permet de financer des avances et des projets dégageant un besoin de financement mais économiquement rentables. Sont hors de ce périmètre les ministères de la défense, de l'enseignement supérieur et de la recherche (universités), de la justice (hors direction de la protection judiciaire de la jeunesse), ainsi que la DGFIP, qui continuent de financer les opérations relatives à leurs services déconcentrés  sur les produits de cession des bâtiments qu’ils utilisent.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 Gestion du patrimoine immobilier de l’État Mission 9 -->
 
 #### 5. Le recensement du parc utilisé par les opérateurs de l’État et la mise en œuvre d’une stratégie immobilière par chaque opérateur
 
@@ -181,7 +177,6 @@ Pour le service France Domaine, comme pour les responsables immobiliers des mini
 La gestion de l’immobilier de l’État et de ses opérateurs dans le logiciel Chorus est mise en œuvre progressivement. Elle a fait l’objet d’un effort important de conduite du changement en 2009 qui se poursuivra dans les années à venir.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission PLF 2011 -->
 
 Par ailleurs, si dans un premier temps le périmètre des travaux a été limité à la seule reprise des fonctionnalités des applications TGPE / STGPE, il a été possible de préparer les futures évolutions du produit qui découleront des travaux de réingénierie du macro-processus actuellement en cours.
 
@@ -224,7 +219,6 @@ Les services déconcentrés de la DGFiP (service France Domaine) ont en charge l
 Un programme pluriannuel de cessions de biens de l’État pour les années 2010-2013 a été présenté, pour la première fois le 9 juin 2010, par le Ministre du Budget, afin de donner aux collectivités locales et aux acquéreurs potentiels une visibilité sur les prochaines opérations menées par l’État.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Gestion du patrimoine immobilier de l’État 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -244,7 +238,6 @@ Un programme pluriannuel de cessions de biens de l’État pour les années 2010
 (+ : excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2011 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -264,7 +257,6 @@ Ces prévisions intègrent les cessions réalisées dans le cadre de la poursuit
 Depuis 2007, cette politique de rationalisation et de réorganisation s’est traduite par la réduction des surfaces de bureaux de l’État de 183 803 m², soit 1,5 % du parc de bureaux de l’État.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2011 RÉCAPITULATION DES CRÉDITS Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -282,7 +274,6 @@ Depuis 2007, cette politique de rationalisation et de réorganisation s’est tr
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -301,7 +292,6 @@ Depuis 2007, cette politique de rationalisation et de réorganisation s’est tr
 # PROGRAMME 721
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2011 Contribution au désendettement de l’État Programme n° 721 17 -->
 
 ### PROGRAMME 721
 
@@ -317,7 +307,6 @@ Depuis 2007, cette politique de rationalisation et de réorganisation s’est tr
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -334,7 +323,6 @@ Cette contribution est fixée au taux de 15 % en application des règles fixées
 Le programme 721 étant alimenté par une partie des produits de cessions, sa performance est mécaniquement liée au volume des ventes réalisées pendant l’année.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -359,7 +347,6 @@ Le programme 721 étant alimenté par une partie des produits de cessions, sa pe
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -382,7 +369,6 @@ Le programme 721 étant alimenté par une partie des produits de cessions, sa pe
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -395,7 +381,6 @@ Le programme 721 étant alimenté par une partie des produits de cessions, sa pe
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -409,7 +394,6 @@ Le programme 721 étant alimenté par une partie des produits de cessions, sa pe
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -430,7 +414,6 @@ Après avoir constaté l’encaissement, en recettes du compte d’affectation s
 ACTION n° 01 : Contribution au désendettement de l’État
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -439,7 +422,6 @@ ACTION n° 01 : Contribution au désendettement de l’État
 Les finalités de cette action recoupent intégralement l’objet du programme 721 décrit ci-dessus.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -453,7 +435,6 @@ Les finalités de cette action recoupent intégralement l’objet du programme 7
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p026-t173 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -487,7 +468,6 @@ Les finalités de cette action recoupent intégralement l’objet du programme 7
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -519,7 +499,6 @@ A ce stade des évaluations, il est fixé à 15 % du montant des produits des ce
 # PROGRAMME 723
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 Contribution aux dépenses immobilières Programme n° 723 29 -->
 
 ### PROGRAMME 723
 
@@ -535,7 +514,6 @@ A ce stade des évaluations, il est fixé à 15 % du montant des produits des ce
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -568,7 +546,6 @@ Au-delà de ces objectifs, un indicateur mérite d’être présenté ici, dans 
 Depuis 2007, le service France Domaine de la DGFiP procède en effet à une étude sur l’évolution des surfaces de bureaux utilisés par les services de l’État sur l’ensemble du territoire métropolitain. Les résultats des dernières années illustrent les effets de la politique immobilière de l’État : la réduction des surfaces a été engagée à partir de 2007 après une croissance observée jusqu’en 2006. Le tableau ci-après présente ces résultats par ministères.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 723 Contribution aux dépenses immobilières 31 -->
 
 <!-- tableau id=p031-t113 pages=31 -->
 | Ministère | Année | Accroissement des surfaces | Diminution des surfaces | Différence | Évolution 2007-2009 |
@@ -620,7 +597,6 @@ Depuis 2007, le service France Domaine de la DGFiP procède en effet à une étu
 Les conséquences immobilières de la réorganisation de l’administration territoriale de l’État, la poursuite de la mise en place de conventions d’utilisation assorties d’engagement de performance immobilière et le déploiement des loyers budgétaires devraient notamment conduire à une accélération du mouvement de réduction des surfaces, de l’ordre de 500 000 m2 supplémentaires.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution aux dépenses immobilières Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -633,7 +609,6 @@ Les conséquences immobilières de la réorganisation de l’administration terr
 ### INDICATEUR 2.1 Écart moyen entre valeur vénale et prix réalisé à la vente, au titre des ventes d’un montant supérieur à 2 millions d’euros
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -658,7 +633,6 @@ Les conséquences immobilières de la réorganisation de l’administration terr
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -681,7 +655,6 @@ Les conséquences immobilières de la réorganisation de l’administration terr
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -694,7 +667,6 @@ Les conséquences immobilières de la réorganisation de l’administration terr
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -708,7 +680,6 @@ Les conséquences immobilières de la réorganisation de l’administration terr
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 723 Contribution aux dépenses immobilières 37 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -737,7 +708,6 @@ Il constate l’encaissement des recettes résultant de la vente des immeubles e
 ACTION n° 01 : Dépenses immobilières
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -746,7 +716,6 @@ ACTION n° 01 : Dépenses immobilières
 La présentation du programme vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 Contribution aux dépenses immobilières 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -775,7 +744,6 @@ Le service France Domaine lance en fin d’année un recensement des biens inuti
 Source des données : France Domaine.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### OBJECTIF n° 2 : Améliorer la qualité des évaluations domaniales
 
@@ -804,7 +772,6 @@ L’objectif d’amélioration de la qualité des évaluations domaniales répon
 L’indicateur 2.1 vise à mesurer la qualité des évaluations domaniales sur les cessions de plus de 2 M€, celles qui concentrent les plus forts enjeux et qui sont les plus sensibles aux évolutions du marché immobilier.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -818,7 +785,6 @@ L’indicateur 2.1 vise à mesurer la qualité des évaluations domaniales sur l
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p042-t173 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -853,7 +819,6 @@ L’indicateur 2.1 vise à mesurer la qualité des évaluations domaniales sur l
 Note : Pour des raisons techniques liées à la réunification des programmes 722 et 723, le total « LFI 2010 + reports 2009 vers 2010 » mentionné ci-dessus pour le programme 723 n’incorpore pas le montant reporté de 2009 vers 2010 du programme 722. Le montant des reports 2009 vers 2010 est de 587 453 647 €  en AE et de 643 654 595 € en CP. Au total, compte tenu du montant de crédits LFI 2010 (870 M€ en AE et en CP), le montant des AE s’élève à 1 457 453 647 € et celui des CP à 1 513 654 595 €.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 43 -->
 
 ### JUSTIFICATION PAR ACTION
 

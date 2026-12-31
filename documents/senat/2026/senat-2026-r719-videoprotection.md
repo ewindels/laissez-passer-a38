@@ -40,7 +40,6 @@ Sénatrice
 (1) Cette commission est composée de : M. Claude Raynal, président ; M. Jean-François Husson, rapporteur général ; MM. Bruno Belin, Christian Bilhac, Michel Canévet, Emmanuel Capus, Thierry Cozic, Thomas Dossus, Albéric de Montgolfier, Mme Sophie Primas, MM. Didier Rambaud, Stéphane Sautarel, Pascal Savoldelli, vice-présidents ; Mmes Marie-Carole Ciuntu, Frédérique Espagnac, MM. Marc Laménie, Hervé Maurey, secrétaires ; MM. Pierre Barros, Arnaud Bazin, Grégory Blanc, Mmes Florence Blatrix Contat, Isabelle Briquet, M. Vincent Capo-Canellas, Mme Marie-Claire Carrère-Gée, MM. Raphaël Daubet, Vincent Delahaye, Bernard Delcros, Vincent Éblé, Rémi Féraud, Stéphane Fouassin, Mme Nathalie Goulet, MM. Jean-Raymond Hugonet, Éric Jeansannetas, Christian Klinger, Mme Christine Lavarde, MM. Antoine Lefèvre, Dominique de Legge, Victorin Lurel, Jean-Marie Mizzon, Claude Nougein, Olivier Paccaud, Mme Vanina Paoli-Gagin, MM. Georges Patient, Jean-François Rapin, Mme Ghislaine Senée, MM. Laurent Somon, Christopher Szczurek, Mme Sylvie Vermeillet, M. Jean Pierre Vogel.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -67,7 +66,6 @@ Sénatrice
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - B. UN EFFET D’AMORÇAGE ÉPUISÉ QUI INVITE À REPENSER LES OBJECTIFS DE CE FINANCEMENT — p. 44
@@ -97,7 +95,6 @@ Sénatrice
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -112,7 +109,6 @@ Ces crédits sont, de plus, mobilisés pour répondre à des besoins exceptionne
 Dans un contexte budgétaire contraint, à défaut d’envisager un relèvement du montant du FIPD, une clarification du cadre de gestion de ces crédits doit être poursuivie. La rapporteure spéciale Florence Blatrix Contat formule 9 recommandations visant notamment à redéfinir la vocation du financement de la vidéoprotection, préciser ses modalités de gestion et de contrôle et engager une véritable évaluation de cette politique publique, toujours dans un cadre protecteur des libertés publiques et des données personnelles.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 ## I. UN FINANCEMENT DE LA VIDÉOPROTECTION ENVISAGÉ DÈS L’ORIGINE COMME UN ACCOMPAGNEMENT ET UNE INCITATION À L’ÉQUIPEMENT DES COLLECTIVITÉS
 
@@ -127,7 +123,6 @@ Chaque année, une circulaire relative à l’emploi de ces crédits, complété
 Enfin, une enveloppe centrale de crédits est conservée par la DEPSA en début de gestion, afin de permettre le financement de projets structurants pour lesquelles les enveloppes départementales seraient insuffisantes, tels la sécurisation des Jeux olympiques et paralympiques de Paris 2024 (JOP), la réparation des équipements endommagés à la suite des violences urbaines de l’été 2023, ou encore divers engagements ministériels (Plan « Marseille en Grand », contrats de sécurité intégrée notamment en outre-mer).
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 B. DES CRÉDITS DONT L’AUGMENTATION SOULIGNE UN BESOIN CROISSANT ET UN AMORÇAGE EFFECTIF DU DÉPLOIEMENT DE LA VIDÉOPROTECTION
 
@@ -146,7 +141,6 @@ Les préfectures interrogées par la rapporteure spéciale ont toutes connu une 
 [^1]: 1 Réponses des préfectures au questionnaire de la rapporteure spéciale.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Dans des départements ruraux comme les Hautes-Alpes ou l’Aveyron, respectivement 14 % et 8 % des communes sont équipées de vidéoprotection de voie publique, représentant 54,5 % et 47,0 % de la population départementale. Les taux de population couvertes indiquent néanmoins que les communes concernées sont les plus peuplées, suggérant une difficulté plus importante pour les communes rurales ou de petite taille à s’équiper.
 
@@ -165,7 +159,6 @@ Depuis 2023, ces crédits ont connu un saut quantitatif, en lien avec les ambiti
 [^1]: 1 Paragraphe 2. « Plus de proximité, de transparence et d'exemplarité » du rapport annexé à la loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Évolution des crédits de vidéoprotection
 
@@ -180,7 +173,6 @@ La couverture croissante du territoire, bien qu’imprécisément mesurée, cond
 Ces dernières années, le FIPD a ainsi représenté entre 43,3 et 56,5 % des crédits des différentes dotations de l’État en faveur du financement de la vidéoprotection, en complément par ordre d’importance, de la dotation d’équipement des territoires ruraux (DETR), de la dotation de soutien à l’investissement local (DSIL), de la dotation politique de la ville (DPV) et, plus marginalement, de la dotation de soutien à l’investissement départemental.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Part des différentes dotations de l’État en faveur du financement de la
 
@@ -199,7 +191,6 @@ Des restes à payer s’étaient accumulés, avec 27,1 millions d’euros fin 20
 La DEPSA, en 2024, en ne déconcentrant pas de crédits aux départements a permis, outre le financement des dernières opérations de sécurisation des JOP 2024 (3,26 millions d’euros) et les réparations des dégradations de l’été 2023 (0,54 million d’euros), d’engager la réduction de ces restes à payer, lesquels ont diminué de 12,7 millions d’euros pour cette seule année. Cela a permis d’atteindre depuis un niveau stabilisé, à 14,4 millions d’euros, ce qui est certes toujours insatisfaisant mais en amélioration.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 La sélection des projets selon leur maturité, c’est-à-dire en fonction de la capacité de leurs porteurs à les mettre en œuvre au cours de l’exercice pour éviter la création d’un reste à payer, est désormais affichée comme une priorité.
 
@@ -216,7 +207,6 @@ B. DES MODALITÉS DE GESTION ET DE CONTRÔLE DES CRÉDITS QUI DOIVENT DAVANTAGE 
 Les modalités de gestion et de contrôle des crédits de financement de la vidéoprotection sont actuellement source de risques importants de restes à payer et de difficultés d’engagement des crédits pour les préfectures. Elles doivent donc évoluer pour viser des gains de lisibilité et de prévisibilité du financement de la vidéoprotection.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 L’adoption d’une circulaire-cadre (recommandation n° 3), une notification le plus en amont possible des crédits délégués aux préfectures (recommandation n° 4) ainsi qu’une priorisation des projets financés prenant davantage en compte la prévalence de la délinquance et les différents contrats et plans d’action relatifs à la sécurité dans les territoires (recommandation n° 5), devraient permettre une doctrine d’emploi de ces crédits plus homogène sur le territoire et une efficacité accrue de la dépense publique. À ce titre, la formalisation du contrôle interne et financier de la DEPSA et l’animation du réseau territorial concerné par le contrôle interne financier doivent être poursuivis (recommandation n° 6).
 
@@ -231,14 +221,12 @@ Par ailleurs, l’état du déploiement de la vidéoprotection sur le territoire
 Il est donc nécessaire que des remontées de données plus précises sur l’état du déploiement de la vidéoprotection soit faite par les préfets (recommandation n° 8).
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Afin de rendre compte plus précisément de la politique de déploiement de la vidéoprotection, il est également primordial de mener un travail transversal de consolidation des données quant à son financement via le FIPD, ainsi que par les autres dotations de l’État que sont la DETR, la DSIL et la DPV. Parallèlement, l’effort des collectivités elles-mêmes dans le financement de la vidéoprotection ne pourra être que reconnu.
 
 Le rapport annuel au Parlement du comité interministériel de prévention de la délinquance, qui n’est plus remis depuis 2019, ou tout autre document, pourrait servir à rendre compte de l’utilisation des crédits de financement de la vidéoprotection (recommandation n° 9).
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # LISTE DES RECOMMANDATIONS
 
@@ -261,7 +249,6 @@ Recommandation n° 8 : imposer des remontées de données plus précises par les
 Recommandation n° 9 : rendre compte au Parlement de l’utilisation des crédits du FIPD alloués à la vidéoprotection, dans le cadre du rapport annuel au Parlement du CIPDR (article D. 132-2 du code de la sécurité intérieure) ou de tout autre document – DEPSA.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 ## I. UN FINANCEMENT DE LA VIDÉOPROTECTION ENVISAGÉ DÈS
 
@@ -280,7 +267,6 @@ Ces équipements sont souvent déployés et opérés par les collectivités terr
 [^1]: 1 Titre V (Vidéoprotection) du livre II (Ordre et sécurité publics) du code de la sécurité intérieure. 2 Article L. 251-2 du code de la sécurité intérieure.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Un cadre protecteur des libertés publiques et des données personnelles
 
@@ -297,7 +283,6 @@ Bien que le financement du déploiement de la vidéoprotection soit, depuis 2024
 [^1]: 1 Article L. 251-3 du code de la sécurité intérieure. 2 Règlement (UE) 2016/679 du 27 avril 2016. 3 L’article 47 de la loi n° 2026-201 du 20 mars 2026 relative à l’organisation des jeux Olympiques et Paralympiques de 2030 prolonge jusqu’au 31 décembre 2027 l’expérimentation permettant le recours à un traitement algorithmique en temps réel des images collectées au moyen de systèmes de vidéoprotection.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 La rapporteure spéciale s’abstient donc dans ce rapport de toute recommandation ou observation ne portant pas sur les acteurs, actions ou crédits relevant de la mission « Administration générale et territoriale de l’État ».
 
@@ -316,7 +301,6 @@ Le titre V du livre II du code de la sécurité intérieure prévoit également 
 [^7]: 7 L’article L. 251-4 du code de la sécurité intérieure prévoit que cette commission est présidée par « un magistrat honoraire ou, à défait, une personnalité qualifiée, nommée par le premier président de la cour d’appel ».
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Cette autorisation est valable pour cinq ans et renouvelable. Si elle est un préalable exigé pour toute demande de subvention au titre du FIPD, elle ne constitue pas une obligation d’installer effectivement les équipements autorisés. Ainsi, les préfectures qui recensent ces autorisations ne disposent pas pour autant nécessairement d’un recensement du nombre de caméras de vidéoprotection sur la voie publique dans leur département, d’autant plus que ces autorisations recouvrent parfois des périmètres au sein desquels peuvent être implantées une ou plusieurs caméras.
 
@@ -329,7 +313,6 @@ Source : commission des finances
 [^1]: 1 Amendement n° 9, présenté par M. Lecerf, au nom de la commission des lois, portant article additionnel après article 2, au projet de loi relative à la prévention de la délinquance. 2 Rapport d’information n° 476 (2005-2006), déposé le 6 septembre 2006, au nom de la commission des Lois constitutionnelles, de législation, du suffrage universel, du Règlement et d’administration générale sur le projet de loi relatif à la prévention de la délinquance, par M. Jean-René Lecerf. 3 En 2014, l’Acsé est remplacée par le Commissariat général à l’égalité des territoires (CGET), lui-même remplacé par l’Agence nationale de la cohésion des territoires (ANCT) en 2020. 4 Loi n° 2007-297 du 5 mars 2007 relative à la prévention de la délinquance. 5 Article 45 de la loi n° 2015-1785 du 29 décembre 2025 de finances pour 2016. 6 Jusqu’en 2016, outre une part des crédits délégués à l’Acsé puis au CGET, le FIPD était également abondé par un montant prélevé sur le produit des amendes forfaitaires de la police de la circulation.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Le secrétariat général du comité interministériel de prévention de la délinquance
 
@@ -352,7 +335,6 @@ Le SG-CIPDR a notamment pour mission la gestion des crédits d’interventions r
 [^1]: 1 Décret n° 2006-52 du 17 janvier 2006 instituant un comité interministériel de prévention de la délinquance. 2 Article D. 132-2 du code de la sécurité intérieure. 3 Décret n° 2016-553 du 6 mai 2016 portant modification de dispositions relatives à la prévention de la délinquance. 4 L’article D. 132-2 du code de la sécurité intérieure prévoit en effet que le comité interministériel de prévention de la délinquance et de la radicalisation « adopte chaque année un rapport transmis au Parlement retraçant les résultats de la politique de prévention de la délinquance et de la radicalisation et exposant les orientations de l’État en ce domaine ». 5 La mission interministérielle de vigilance et de lutte contre les dérives sectaires (Miviludes) créé en 2002, a été rattaché au SG-CIPDR par le décret n° 2020-867 du 15 juillet 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Jusqu’en 2023, ces quatre programmes étaient gérés directement par le SG-CIPDR et relevaient de l’action 10 du programme 216 « Conduite et pilotage des politiques de l’intérieur ». Plusieurs changements sont intervenus avec d’abord le transfert du volet « vidéo-protection de voie publique » du programme S à la DEPSA au 1er janvier 2024, puis, au 1er janvier 2026, celui des autres volets du programme S à la DEPSA et celui du programme K à la direction des libertés publiques et des affaires juridiques du ministère de l’intérieur1. Seules les enveloppes du FIPD correspondant aux programmes D et R sont donc encore confiées en gestion et pilotage au SG-CIPDR et continuent de relever de l’action 10 du programme 216. Ce changement d’architecture budgétaire correspond à une volonté de recentrer l’action du SG-CIPDR sur la prévention de la délinquance et de la radicalisation.
 
@@ -369,7 +351,6 @@ Ce lien avec la politique de prévention de la délinquance est d’autant plus 
 [^1]: 1 Le programme K désormais géré par la DLPAJ est renommé « programme SSC – sécurisation des sites cultuels ». 2 Rapport d’information n° 476 (2005-2006), déposé le 6 septembre 2006, au nom de la commission des Lois constitutionnelles, de législation, du suffrage universel, du Règlement et d’administration générale sur le projet de loi relatif à la prévention de la délinquance, par M. Jean-René Lecerf.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 <!-- figure id=p023-f01 pages=23 -->
 - **Titre** : Évolution du montant des crédits votés du FIPD entre 2019 et 2026 (1)
@@ -391,7 +372,6 @@ Depuis le 1er janvier 2024, conformément aux recommandations du rapport annexé
 [^1]: 1 Loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Si ce transfert de gestion s’est traduit par la création d’une action spécifique au sein du programme 216 (action 11 « Équipements de vidéoprotection de surveillance électronique et de sécurisation du Ministère de l’intérieur, des collectivités, des forces locales et des établissements publics »), ainsi qu’un budget opérationnel de programme (BOP CDPA) distinct de celui du FIPD (BOP CIPD), ces crédits restent néanmoins fortement identifiés au FIPD. Ainsi, les appels à projets de préfectures pour les subventions de vidéoprotection mentionnent toujours ces subventions comme relevant du programme S du FIPD.
 
@@ -482,7 +462,6 @@ Source : commission des finances, d’après les documents budgétaires.
 [^1]: 1 Cette circulaire du ministre de l’intérieur fixe les principales orientations du FIPD que les préfets de départements sont invités à suivre dans l’exécution de l’enveloppe déconcentrée du FIPD qui leur est déléguée.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 B. UN FINANCEMENT REPOSANT SUR UNE LOGIQUE D’APPELS À
 
@@ -503,7 +482,6 @@ Les préfectures de région (ou la préfecture de police et la direction génér
 De plus, une circulaire annuelle d’orientation des politiques soutenues par le FIPD est publiée par le ministère de l’intérieur, et préparée en lien avec le SG-CIPDR et, depuis 2024, la DEPSA. Ainsi, entre 2021 et 2023, y était précisé que 75 % des crédits du programme S devaient être consacrés au financement de la vidéoprotection. Cette circulaire est également accompagnée d’une instruction budgétaire complémentaire relative à l’emploi des crédits du FIPD qui, outre un rappel des règles de subventionnement de ces projets, indique les lignes directrices auxquelles doivent se conformer les préfectures dans l’octroi de leurs subventions (notamment les procédures de contrôle interne financier, les modalités d’instruction des projets, ou encore les règles d’exécution budgétaire dont la date limite d’engagement des crédits).
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 (2) Le processus d’attribution des subventions sur l’enveloppe déconcentrée
 
@@ -520,7 +498,6 @@ La notification aux préfets des crédits qui leur sont délégués, ainsi que l
 [^1]: 1 Ce seuil est par exemple de 50 000 euros pour les appels à projets dans les Hautes-Alpes et 90 000 euros dans les Hauts-de-Seine, d’après les réponses aux questionnaires de la rapporteure spéciale.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Enfin, la troisième et dernière phase de ce processus est l’attribution des aides par le comité de programmation local, l’établissement des actes attributifs signés par le préfet de département, puis la notification de ces subventions aux porteurs de projets. En deçà de 23 000 euros, un arrêté notifie la subvention au porteur de projet. Au-delà de ce seuil, une convention est établie (la règle valable pour les associations bénéficiaires du FIPD est en effet répliquée ici aux organismes de droit public, qu’il s’agisse de collectivités territoriales ou d’établissements publics).
 
@@ -535,7 +512,6 @@ Jusqu’en 2017, le pilotage des crédits FIPD était centralisé, et relevait d
 [^1]: 1 Réponse de la DEPSA au questionnaire de la rapporteure spéciale.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Une enveloppe centrale est donc généralement conservée par la DEPSA en début de gestion. Celle-ci doit permettre le financement des projets structurants pour lesquelles les enveloppes départementales seraient insuffisantes, et doit être mobilisée après épuisement des autres concours de l’État (DETR, DSIL, DPV1). Ces projets sont identifiés par les préfets de département qui, sous couvert des préfets de région, transmettent à la DEPSA les projets candidats. La DEPSA procède ensuite à l’évaluation de ces projets, en lien avec les préfectures de département et région concernées. Cette évaluation tient alors compte des mêmes critères que celle des projets financés sur les enveloppes déconcentrées, notamment en termes de maturité des projets, et de plus-value opérationnelle au regard des enjeux de sécurité locaux. Les projets rattachés à un engagement ministériel (comme cela peut être le cas pour les contrats de sécurité intégrée, ou des opérations telles que le plan « Marseille en grand »2) sont également priorisés lorsqu’est mobilisée cette enveloppe centrale. L’arbitrage entre ces projets se fait au niveau du cabinet du ministre de l’Intérieur.
 
@@ -550,7 +526,6 @@ Le déploiement de la vidéoprotection sur la voie publique peut servir plusieur
 [^1]: 1 Dotation d’équipement des territoires ruraux, dotation de soutien à l’investissement local, dotation politique de la ville. 2 Annoncé par le Président de la République le 2 septembre 2021 dans son discours du Pharo, le plan « Marseille en Grand » prévoit près de 5 milliards d’euros de financement de l’État au profit du « développement des services structurants pour la population marseillaise : les école, les transports, le logement ou encore la sécurité. ». Il doit conduire à ce titre à l’installation de 500 caméras de vidéoprotection. Source : site de la préfecture des Bouches-du-Rhône.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Les usages des équipements de vidéoprotection financés via le FIPD par les communes et leur polices municipales, s’inscrivent ainsi dans un continuum allant d’une fonction a minima d’enregistrement, jusqu’à une utilisation plus proactive de ces dispositifs.
 
@@ -565,7 +540,6 @@ La commune de Charenton-le-Pont (Val-de-Marne) par exemple, qui compte près de 
 [^1]: 1 Réponse de l’Association des maires de France au questionnaire de la rapporteure spéciale. 2 L’autorisation préfectorale d’installation 3 INSEE, RP2022.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 ## montant de 1,64 million d’euros, et qui permet à 8 opérateurs vidéo et un chef de brigade de visionner plus de 170 flux vidéo1.
 
@@ -580,7 +554,6 @@ Ainsi, les équipements de vidéoprotection de voie publique subventionnées au 
 [^1]: 1 Les opérateurs de systèmes de vidéoprotection dénombrent parfois des « flux vidéo » davantage que des caméras pour tenir compte du fait qu’une caméra ou a fortiori un mât support de caméras, peuvent donner lieu à plusieurs flux vidéo en 2 Une subvention de la région Auvergne-Rhône-Alpes de 200 000 euros a également été contribué au financement de cet équipement.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 b) Un subventionnement incitant au raccordement vers les forces de sécurité
 
@@ -593,7 +566,6 @@ Dans les zones urbaines, densément peuplées, le raccordement aux forces de pol
 Si la plupart des équipements de vidéoprotection sont en principe subventionnés à hauteur de 20 à 50 % du coût estimatif du projet, selon notamment les capacités financières de la collectivité porteuse du projet, les raccordements ou déports d’image vers les forces de l’ordre sont en revanche susceptibles de faire l’objet d’un subventionnement à 100 %.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Liste des projets de vidéoprotection de voie publique éligibles aux subventions
 
@@ -620,7 +592,6 @@ Le financement du déploiement de la vidéoprotection représente, dans la loi d
 Les crédits alloués au financement de la vidéoprotection ont en effet connu une augmentation importante, passant de 12,99 millions d’euros en AE comme en CP dans la loi de finances initiale pour 2019, à 21,96 millions dans la loi de finances initiale pour 2026, soit une augmentation de 69,08 %.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Dans le même temps, la part de ces crédits au sein du FIPD a également augmenté, passant de 18,45 % des AE et CP votés pour 2019 à 31,33 % pour 2026, en atteignant sur cette période un pic en 2025, la vidéoprotection représentant alors 33,86 % des crédits du FIPD votés en loi de finances initiale.
 
@@ -637,7 +608,6 @@ De plus, la loi d’orientation et de programmation du ministère de l’intéri
 [^1]: 1 En 2022, le FIPD et le financement du déploiement de la vidéoprotection ont pu bénéficier, en cours d’exécution, d’un abondement de 10 millions d’euros au titre du plan de relance. En 2023, 10 millions d’euros en AE comme en CP ont également été ouverts au titre des réparations des caméras suite aux violences urbaines intervenues à l’été 2023 (cf. les développements du II. A). 2 Loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur. 3 Paragraphe 2. « Plus de proximité, de transparence et d'exemplarité » du rapport annexé à la loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 b) La diminution récente des crédits, au nom des efforts budgétaires, acte
 
@@ -665,7 +635,6 @@ Les crédits alloués au financement de la vidéoprotection ont cependant connu 
 La demande de financements de la vidéoprotection de voie publique au titre du FIPD est soutenue. Les préfectures, si elles connaissent parfois des difficultés à consommer les crédits qui leur sont délégués avant la fin de l’exercice budgétaire, constatent en revanche une demande de financement qui excède régulièrement le montant des subventions qu’elles ont à attribuer.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 À titre d’illustration, pour 2025, la préfecture de l’Isère a instruit 30 dossiers de demandes de subvention pour vidéoprotection de voie publique au titre du programme S du FIPD, lesquelles représentaient une base éligible de 2,95 millions d’euros ; 15 subventions ont finalement été attribuées, pour un montant total de 330 000 euros. De même la préfecture de la Mayenne a instruit, en 2025, 8 demandes représentant une base éligible de 479 576 euros et attribué 3 subventions pour un total de 44 224 euros.
 
@@ -676,7 +645,6 @@ Cette demande importante de financement de la vidéoprotection a pu conduire à 
 [^1]: 1 Contribution écrite de France Urbaine.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 ## II. CE MODÈLE DE FINANCEMENT SE HEURTE TOUTEFOIS À
 
@@ -699,7 +667,6 @@ Source : commission des finances, d’après les données transmises par la DEPA
 [^1]: 1 Cour des comptes, n° 2024-0061, 2024, p. 57.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 a) La publication tardive de la circulaire annuelle du FIPD
 
@@ -733,7 +700,6 @@ spécifiques de mise en paiement
 Pour les subventions dont le montant est inférieur à 23 000 euros, sur production d’une attestation de démarrage des travaux signée du maître d’ouvrage, la subvention est versée à 100 %. Pour les subventions dépassant ce seuil en revanche, un acompte de 75 % est versé sur production de l’attestation de démarrage des travaux, puis le solde de 25 % l’est sur production d’une attestation d’exécution des travaux.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Or, ces subventions financent des équipements dont la mise en service nécessite des travaux plus ou moins importants (notamment lorsque des travaux de génie civil sont nécessaires pour l’extension des réseaux de fibre ou le raccordement des caméras). Dans les cas où la livraison des travaux intervient après la fin de l’exercice budgétaire, un reste à payer peut donc fréquemment se constituer.
 
@@ -756,7 +722,6 @@ L’expérience de la coupe du monde de rugby de l’automne 2023 suggère que d
 [^1]: 1 Réponse de la DEPSA au questionnaire de la rapporteure spéciale.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Ainsi, au début de l’exercice 2024, la DEPSA a été destinataire de 18 demandes de subventions relatives à des dossiers en attente au titre de la sécurisation de la coupe du monde de rugby et non retenus par le SG-CIPDR, du fait de dossiers incomplets. Ces 18 dossiers représentaient un montant de 1,17 million d’euros.
 
@@ -773,7 +738,6 @@ En principe, les crédits de vidéoprotection de voie publique du FIPD ne financ
 [^1]: 1 Réponse de la DEPSA au questionnaire de la rapporteure spéciale. 2 Audition de M. Gérald Darmanin, ministre de l’Intérieur et des Outre-mer, sur les violences urbaines, de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République, le mercredi 19 juillet 2023 : « Vingt millions d’euros seront ainsi dégagées dès cette année pour réparer les 1 000 caméras de vidéoprotection détruites ou attaquées. » 3 Circulaire relative à la mise en œuvre du fonds « violences urbaines » du 21 novembre 2023.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Il convient accessoirement de noter qu’un tel épisode constitue également une incitation, pour les communes qui seraient susceptibles de connaître des dégradations de leurs caméras de vidéoprotection de voie publique, à se tourner vers des dispositifs techniques plus onéreux, tels que des caméras longue distance, ou des mâts plus hauts dont les fondations peuvent également être ignifugées pour protéger les réseaux afférents.
 
@@ -794,7 +758,6 @@ a) L’absence de crédits déconcentrés en 2024
 L’exécution budgétaire des crédits dédiés au financement de la vidéoprotection en 2024 a été marquée par deux faits majeurs qui ont conduit à ce que les enveloppes départementales ne soient pas déconcentrées : une annulation de crédits de 6,17 millions d’euros en début d’exercice, ainsi qu’une reprise en gestion des crédits pas la DEPSA qui a souhaité avant tout
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 ## résorber les restes à payer de 27,13 millions d’euros qui lui ont été transférés.
 
@@ -817,7 +780,6 @@ Pour 2025, les crédits de vidéoprotection ont connu une hausse de l’ordre de
 [^1]: 1 Réponse de la DEPSA au questionnaire de la rapporteure spéciale. 2 Ibid.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 On constate pour l’année 2025 une progression de la consommation comparativement à l’exercice 2024. En effet, la DEPSA a mené, en lien avec la direction des libertés publiques et des affaires juridiques (DLPAJ) du ministère de l’Intérieur, un travail afin de déterminer s’il était juridiquement possible de financer en 2025 les projets lancés en 2024 n’ayant pas pu faire l’objet d’une subvention du fait de l’absence de déconcentration des crédits.
 
@@ -836,7 +798,6 @@ La Cour des comptes, dans son rapport de 2024 sur les exercices 2018 à 2022 not
 [^2]: 2 Cf. supra. En principe, seul le comité interministériel de prévention de la délinquance a une existence juridique, et s’appuie sur un secrétaire général. La réalité est toutefois autre, puisque le secrétariat général, ces cinq dernières années, s’est étoffé, tandis que le comité interministériel s’est à l’inverse très peu réuni. 3 Réponse de la DEPSA au questionnaire de la rapporteure spéciale.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 D’après les données transmises par la DEPAFI, relatives à la campagne 2024 du contrôle interne financier du FIPD1, un taux d’anomalies de 27 % a été relevé à l’échelle du FIPD, dont 65 % d’anomalies formelles (non-respect d’une procédure ou dossiers incomplets par exemple) et 35 % d’anomalies relatives au cadre de gestion. Le programme S, dans son volet vidéoprotection est à ce titre le deuxième programme du FIPD le plus concerné par ces anomalies relatives au cadre de gestion, le problème le plus fréquemment rencontré étant le non-respect des règles de co-financement : en effet, la subvention FIPD versée doit, sauf exceptions, être comprise entre 20 % et 50 % du coût total du projet.
 
@@ -847,7 +808,6 @@ La création de la DEPSA en 2024 a conduit à ce que cette attention particuliè
 [^1]: 1 Cette campagne de contrôle interne financier, animée par la sous-direction de la performance financière de la DEPAFI, repose sur le contrôle réalisé par les services instructeurs des préfectures de département, lesquels font remonter leurs grilles et rapports de contrôle, à la DEPAFI. Un échantillon de 768 dossiers, instruits en 2023, a ainsi pu être analysé pour cette campagne, correspondant à 27 % de l’enveloppe déconcentrée du FIPD pour 2023. 2 Réponse de la DEPAFI au questionnaire de la rapporteure spéciale.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 B. UN EFFET D’AMORÇAGE ÉPUISÉ QUI INVITE À REPENSER LES
 
@@ -866,7 +826,6 @@ Dans des départements ruraux comme les Hautes-Alpes ou l’Aveyron, respectivem
 [^1]: 1 Ibid. 2 Source : réponses des préfectures au questionnaire de la rapporteure spéciale. 3 Il s’agit de données que la DEPSA n’a pas été en mesure de transmettre à la rapporteure spéciale. Dans les questionnaires de la rapporteure spéciale aux préfectures (notamment celles des Hautes-Alpes, de l’Aveyron, de la Gironde, de l’Isère, de la Mayenne, de l’Oise, du Haut-Rhin, de la Saône-et-Loire, des Hauts-de-Seine, de la Seine-Saint-Denis et du Val-de-Marne), hormis les cas précités du centre de supervision départemental de l’Oise et du centre de supervision urbain de la communauté de communes du Grésivaudan en Isère, seul le cas d’un CSU mutualisé à Méru, dans l’Oise ) a été relevé, bien que des projets soient parfois à l’étude. 4 Troisième Comité interministériel aux ruralités du 24 septembre 2021.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Montant moyen des crédits de vidéoprotection en fonction
 
@@ -891,7 +850,6 @@ Cependant, la DEPSA ne dispose pas, à l’échelle nationale, de données fiabl
 [^1]: 1 Cf. paragraphe I. C. 2. a) du présent rapport. 2 Réponse de la DEPSA au questionnaire de la rapporteure spéciale.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Interrogée au sujet de ce manque de données, la DEPSA a indiqué à la rapporteure qu’un recensement était en cours, en lien avec la direction générale de la police nationale et la direction générale de la gendarmerie nationale, sans pour autant pouvoir transmettre ces données. Des données plus anciennes de la DGPN et la DGGN avançaient le chiffre de 52 000 caméras de vidéoprotection sur la voie publique en zone police en 2022 et 38 000 caméras en zone gendarmerie en 2020.
 
@@ -906,7 +864,6 @@ La rapporteure spéciale estime cependant qu’ouvrir la possibilité au FIPD de
 [^1]: 1 Le panorama des polices municipales de Villes de France repose sur des données obtenues après passation d’un questionnaire auprès des adhérents de l’association, dont l’adhésion est ouverte aux élus des villes moyennes, de 10 000 à 100 000 habitants. À titre d’exemple, 55 communes ont ainsi répondu à l’édition 2025 du panorama des polices municipales.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 ## 3. Le FIPD ne représente plus aujourd’hui qu’une part minoritaire du financement de la vidéoprotection
 
@@ -925,7 +882,6 @@ Source : commission des finances, d’après les données transmises par la DEPS
 [^1]: 1 Réponse de la DEPSA au questionnaire de la rapporteure spéciale.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Cependant, on ne constate pas nécessairement de redondance entre ces différentes dotations et le FIPD. En effet, l’emploi de ces dotations n’étant pas exclusivement dédié à la vidéoprotection, mais à des secteurs d’intervention plus large, le FIPD conserve une plus-value liée notamment à un emploi plus homogène, fixé par la circulaire annuelle qui lui est relative.
 
@@ -942,7 +898,6 @@ Lorsqu’un déport d’image n’existe pas (subventionné à 100 %, il ne peut
 [^1]: 1 Réponse de la DEPSA au questionnaire de la rapporteure spéciale. 2 Réponse de l’Association des maires de France (AMF) au questionnaire de la rapporteure spéciale.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Cet effort complémentaire des collectivités territoriales conduit, dès lors, à se questionner sur le juste niveau des subventions des équipements de vidéoprotection, dès lors que ceux-ci sont particulièrement utiles aux forces de sécurité intérieure et aux services enquêteurs, mais que leur fonctionnement est assumé financièrement par les collectivités. La diminution des crédits alloués au financement de la vidéoprotection, ou du moins le non-respect des ambitions prévues par la LOPMI peut sinon, en effet, apparaître en contradiction avec l’objectif de politique publique d’un déploiement accru de la vidéoprotection.
 
@@ -965,7 +920,6 @@ Enfin, ce rattachement correspond également aux recommandations de la Cour des 
 [^1]: 1 Ibid. 2 2 Paragraphe 2.8 « Mieux piloter le continuum de sécurité » du rapport annexé à la loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Ainsi, l’inter-ministérialité du SG-CIPDR n’étant pas particulièrement utile à la gestion des crédits de vidéoprotection du FIPD, et ceux-ci étant déjà étroitement liés aux activités du ministère de l’intérieur en tant que tel, ce rattachement a opéré une clarification des activités du SG-CIPDR et accompagné le resserrement de ses missions. Le financement de la vidéoprotection, en étant ainsi rattaché directement à un service du ministère de l’Intérieur, se trouve normalisé dans son rapport à celui-ci, du point de vue de sa gestion budgétaire, que de son positionnement institutionnel, ce que la rapporteure spéciale voit comme une évolution bienvenue.
 
@@ -986,7 +940,6 @@ La rapporteure spéciale estime donc que le transfert des crédits de vidéoprot
 [^1]: 1 Cour des comptes, n° 2024-0061, 2024, p. 18
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 ## 2. Le contexte particulier des exercices 2024 et 2025 ne permet pas encore de tirer un bilan de ce transfert
 
@@ -1003,7 +956,6 @@ Ce pilotage a permis à la DEPSA d’apurer largement les restes à payer dont e
 [^1]: 1 Réponse de la DEPSA au questionnaire de la rapporteure spéciale.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 En 2025 en revanche, dès la période des services votés, un schéma et un projet de circulaire ont été envisagés pour déconcentrer les crédits de vidéoprotection aux préfectures de départements. Compte tenu du calendrier de l’adoption du budget et des incertitudes sur le montant de l’enveloppe, cette circulaire n’a cependant été publiée que le 10 juin 2025, ne laissant pas aux préfectures le temps nécessaire pour mener de nouveaux appels à projets et consommer en temps voulu leurs enveloppes. Les projets financés en 2025 ont donc été avant tout les projets non-financés de 2024.
 
@@ -1012,7 +964,6 @@ La demande de financements remontée par les préfectures à la DEPSA était ég
 [^1]: 1 Réponse de la DEPSA au questionnaire de la rapporteure spéciale.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 ## III. UNE CLARIFICATION DES OBJECTIFS ET DU FONCTIONNEMENT
 
@@ -1037,7 +988,6 @@ La rapporteure spéciale constate qu’une première orientation serait d’envi
 [^1]: 1 Soit hors transfert en 2026 à la DEPSA de la sécurisation des établissements scolaires et de l’équipement des polices municipales et sapeurs-pompiers. 2 Réponse de la DEPSA au questionnaire budgétaire lors de l’examen du projet de loi de finances pour 2026.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 C’est d’ailleurs ce qu’il semble se dessiner concernant l’année 2026, la DEPSA ayant indiqué à la rapporteure que « la prochaine circulaire de gestion des crédits FIPD relatifs au financement des systèmes de vidéoprotection prévoit de recentrer les crédits et d’assurer le pilotage au niveau central ».1
 
@@ -1050,7 +1000,6 @@ Recommandation n° 1 : pour assurer sa pérennité, redéfinir la stratégie et 
 [^1]: 1 Réponse de la DEPSA au questionnaire de la rapporteure spéciale.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 ## 2. Un repositionnement de la dotation à formaliser
 
@@ -1071,7 +1020,6 @@ DOIVENT DAVANTAGE REFLÉTER LA DOCTRINE D’EMPLOI
 Le fonctionnement actuel du calendrier du financement de la vidéoprotection via le FIPD n’est pas satisfaisant. La rapporteure spéciale a en effet constaté que les circulaires annuelles tardives retardent l’attribution des subventions. Les appels à projets sont donc régulièrement lancés par les préfectures de département avant qu’elles ne disposent des orientations pour l’emploi des crédits du FIPD, ou même du montant de l’enveloppe qui leur sera déconcentrée.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Une précédente tentative de circulaire-cadre triennale a eu lieu entre 2020 et 2022, bien que des circulaires complémentaires aient également été publiées en 2021 et 2022.
 
@@ -1086,7 +1034,6 @@ Recommandation n° 3 : instaurer une circulaire-cadre relative au financement du
 Les préfectures interrogées par la rapporteure spéciale ont souvent relevé que les délais restreints d’instruction des demandes de subventions, pour permettre les attributions de subvention le plus tôt possible, constituent une contrainte importante. Cela conduit à ce que l’arbitrage et la priorisation des projets à financer donnent davantage de poids au critère de la maturité des projets, c’est-à-dire leur capacité à être mis en œuvre dès l’exercice budgétaire en cours, pour limiter la création d’un reste à payer, plutôt qu’à des critères d’opportunité des projets et de plus-value en termes de prévention de la délinquance.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Alors que l’accumulation des restes à payer, et les difficultés de consommation des enveloppe déléguées en fin de gestion sont des problèmes chroniques des crédits du vidéoprotection, la notification précoce des crédits aux préfectures de région – ainsi que le cas échéant à la direction générale des outre-mer ou la préfecture de police – puis aux préfectures de département, doit donc être un objectif primordial de la DEPSA et la DEPAFI. Cela doit permettre un meilleur calibrage des appels à projets avec la connaissance de l’enveloppe disponible dès réception des demandes de subvention. Les préfets auront ainsi également l’opportunité de rediriger au plus tôt les projets vers les guichets les plus appropriés, lorsque cela est nécessaire.
 
@@ -1101,7 +1048,6 @@ Plusieurs pistes d’harmonisation sont ainsi identifiées par la rapporteure sp
 De même, cette répartition pourrait tenir compte davantage de la situation des communes rurales qui auraient moins bénéficié du FIPD que les zones urbaines, depuis une vingtaine d’années, et connaissent des difficultés à engager des dépenses d’investissement importantes. Cela permettrait également de souligner à nouveau la vocation d’amorçage du déploiement de la vidéoprotection de ce fonds, en réorientant les crédits vers les zones qui actuellement connaissent les taux de couverture les plus faibles.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Ensuite, la rapporteure spéciale note qu’il serait opportun de prendre appui davantage sur les plans locaux que sont les plans d’action départementaux de restauration de la sécurité au quotidien (PADRSQ) pour assurer la cohérence de l’action de l’État. L’avis des conseils locaux ou intercommunaux de sécurité et de prévention de la délinquance (CLSPD ou CISPD) pourrait également être un élément requis à l’appui des demandes de subventions d’équipements de vidéoprotection au titre du FIPD, tout comme la cohérence des projets présentés vis-à-vis des éventuels diagnostics locaux de sécurité.
 
@@ -1116,7 +1062,6 @@ Le contrôle interne financier de la DEPSA est actuellement encore en phase de f
 [^1]: 1 Au sein de l’axe 3 de la SNPD 2026-2030 (« Mieux coordonner et mieux outiller la politique de prévention), la mesure 41 vise à « Accompagner les élus dans la sécurisation de l’espace public et des sites sensibles ». L’une de ses modalités de mise en œuvre est ainsi décrite : « Lien avec les référents et correspondants sûreté et la DEPSA et diffusion au profit des préfectures et des forces de sécurité intérieure d’une doctrine d’emploi rénovée de l’emploi des référents sûreté ». 2 Réponse de la DEPAFI au questionnaire de la rapporteure spéciale.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 La rapporteure spéciale considère donc primordial que la DEPSA et la DEPAFI poursuivent ce travail de formalisation du contrôle interne financier, notamment afin de prévenir des défaillances telles que celles qu’a pu connaître le SG-CIPDR. Cela doit aussi reposer sur un développement de l’animation du réseau territorial de l’ensemble des personnels des préfectures en charge de la vidéoprotection, afin que ceux-ci participent également de la mise en œuvre d’un tel suivi rigoureux et permanent du budget opérationnel de programme dont la DEPSA a la charge.
 
@@ -1135,7 +1080,6 @@ En effet, si les données actuellement manquantes sur le nombre de caméras éta
 [^1]: 1 Ibid.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Alors que l’équipement des communes en vidéoprotection de voie publique fait l’objet d’une incitation et d’un soutien de la part de l’État, la rapporteure spéciale regrette que cette politique publique ne fasse pas l’objet de travaux plus approfondis sur ses effets et son efficacité. Une réflexion sur l’efficacité-coût de ces équipements parfois onéreux, ainsi que les dépenses de fonctionnement qui y sont afférentes serait donc nécessaire.
 
@@ -1152,7 +1096,6 @@ Face au manque d’indicateurs actuels sur le financement du déploiement de la 
 [^1]: 1 Réponse de la DEPSA au questionnaire de la rapporteure spéciale. 2 Ibid.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 La rapporteure spéciale préconise ainsi que les préfectures de département procèdent à des remontées de données plus précises sur l’état du déploiement, le suivi analytique par type d’équipement financé, et l’effort d’investissement correspondant des collectivités territoriales. Ces données serviront également au travail d’évaluation de cette politique publique (cf. supra).
 
@@ -1171,14 +1114,12 @@ En complément, il importe, pour la rapporteure spéciale, de faire état plus p
 [^1]: 1 Article D. 132-2 du code de la sécurité intérieure.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 De même, un recensement des projets soumis aux préfectures de départements et non retenus serait intéressant, notamment dans la perspective d’un meilleur calibrage des crédits.
 
 Recommandation n° 9 : rendre compte au Parlement de l’utilisation des crédits du FIPD alloués à la vidéoprotection, dans le cadre du rapport annuel au Parlement du CIPDR (article D. 132-2 du code de la sécurité intérieure) ou de tout autre document – DEPSA.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -1199,7 +1140,6 @@ Si à l’issue de ce contrôle, la réussite du FIPD en tant que fonds d’amor
 Le déploiement de la vidéoprotection est un apparent succès. En effet, l’objectif de ces crédits, dès la création du FIPD en 2007, était d’inciter les collectivités à se doter d’équipements de vidéoprotection de voie publique, y compris les villes moyennes et les territoires ruraux. Dans les départements les plus urbains et les grandes agglomérations, une proportion très élevée de communes sont désormais équipées. Dans les territoires plus ruraux, ce déploiement est plus progressif, mais les préfectures interrogées témoignent toutes d’une dynamique bien réelle et d’un abandon majoritaire des réticences initiales face à la vidéoprotection.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Les crédits alloués au financement de la vidéoprotection ont d’ailleurs progressé ces dernières années, passant de 13 millions d’euros dans la loi de finances pour 2019 à 32 millions d’euros dans la loi de finances pour 2025. Surtout, les collectivités se sont largement approprié cet outil, ce financement étant bien identifié par les porteurs de projets. La déconcentration de ces crédits aux préfets de département permet à ce titre que leur allocation soit la plus adaptée possible aux contextes locaux.
 
@@ -1216,7 +1156,6 @@ De plus, le FIPD n’est plus aujourd’hui le vecteur majoritaire du financemen
 Cette limite budgétaire rend nécessaire une réflexion doctrinale. Alors que la phase d’émergence de la vidéoprotection semble être achevée, l’État doit-il continuer à financer l’installation de nouvelles caméras via le FIPD ? Ou bien doit-il plutôt accompagner les collectivités dans le renouvellement, la modernisation et la mutualisation des dispositifs existants ?
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Pour éviter un saupoudrage de ces crédits, mes recommandations nos 1 et 5 invitent à redéfinir précisément les objectifs de ce financement, ainsi que son positionnement relatif par rapport aux autres financements de l’État : le FIPD doit viser avant tout le financement des projets à forte valeur ajoutée opérationnelle, en encourageant les mutualisations de centres de supervision urbains et le raccordement aux forces de l’ordre et en priorisant les territoires les plus touchés par la délinquance. Sans oublier les communes rurales qui sont de plus en plus nombreuses à s’équiper.
 
@@ -1229,7 +1168,6 @@ Enfin, une troisième limite relève du niveau de connaissance sur l’état du 
 À cet égard, les recommandations nos 2 et 7 à 9 visent à améliorer la connaissance du déploiement de la vidéoprotection, en favorisant l’obtention de données consolidées à l’échelle nationale tant sur l’état du déploiement de la vidéoprotection que sur son financement croisé par les diverses dotations mentionnées ; à mieux évaluer l’efficacité des dispositifs financés et à renforcer l’information relative à l’utilisation de ces crédits.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 En définitive, s’il ne s’agit pas aujourd’hui de débattre de l’opportunité des systèmes de vidéoprotection de voie publique, il convient d’encourager une gestion plus robuste et transparente des crédits de financement de la vidéoprotection et de travailler à un meilleur ciblage des subventions versées. Cela répond tant aux attentes des élus et de nos concitoyens qu’à un impératif de meilleure gestion des deniers publics.
 
@@ -1254,7 +1192,6 @@ M. Olivier Paccaud. – Merci à notre collègue pour son excellent rapport. Vou
 Comme l’a souligné le rapporteur général, les premiers demandeurs sont les services de gendarmerie notamment. Dans le département de l’Oise, nous avons largement développé, depuis 2015, une politique de déploiement de la vidéoprotection via des subventions départementales. Très concrètement, jusqu’en 2026, toutes les communes qui voulaient s’équiper pouvaient bénéficier d’aides à hauteur de 50 %, lesquelles pouvaient se cumuler, depuis 2022, avec des aides spécifiques de la région, voire avec la DETR ou le FIPD – le nombre de communes ayant réussi à bénéficier du FIPD est infinitésimal.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Dans le cadre de votre réflexion, madame la rapporteure spéciale, je me demande si le bon sens ne voudrait pas que l’on fonde le FIPD dans la DETR, d’autant que ce sont plutôt les plus grandes communes qui en sont les bénéficiaires. Or les petites communes souhaitent aussi s’équiper !
 
@@ -1271,7 +1208,6 @@ Voilà quelques jours, j’ai rencontré un maire d’une commune de quelque 1 5
 M. Marc Laménie. – Je remercie Mme la rapporteure spéciale pour son travail d’investigation, qui nous apporte des éclairages.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Avons-nous une idée du montant annuel des crédits que représente le déploiement de la vidéoprotection parmi les subventions versées par les préfectures ? Au-delà du FIPD, d’autres dotations sont effectivement concernées. Et n’oublions pas la fonction publique territoriale au travers des policiers municipaux, des gendarmes, des services départementaux d’incendie et de secours (Sdis).
 
@@ -1292,7 +1228,6 @@ La politique publique de prévention de la délinquance procède d’un travail 
 Sur la question du déploiement, les retours d’expérience sont nombreux. Comme le rappelait Mme la rapporteure spéciale, les résultats des études sont un peu mitigés. Le taux d’élucidation des enquêtes est cependant amélioré grâce à la vidéosurveillance.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Il est souhaitable, selon moi, de travailler sur le maillage territorial à l’échelle d’un bassin de vie, plutôt que de raisonner à l’échelle d’une commune. Ne mettons pas les communes en concurrence, d’autant que certaines d’entre elles déplorent des coûts de maintenance importants pour un matériel qui ne fonctionne pas bien.
 
@@ -1311,7 +1246,6 @@ Madame Goulet, y a-t-il un lien avec le fonds Marianne ? Oui, mais ce n’est qu
 Monsieur Paccaud, les préfets recourent effectivement à la DETR, à la DSIL, à la DPV. Cette politique publique est financée via le FIPD, mais les crédits sont insuffisants pour répondre à toutes les demandes. Certains départements n’ont que quelques dizaines de milliers d’euros pour financer la vidéoprotection, ce qui est insuffisant et ne répond pas aux demandes des communes rurales.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Dans mon rapport, j’ai souligné l’existence du centre de supervision départemental de l’Oise, qui est un outil efficace.
 
@@ -1328,7 +1262,6 @@ Madame Lavarde, le financement de cette politique mérite d’être clarifié. N
 À l’heure actuelle, je le répète, cette politique n’est pas du tout lisible avec des financements étatiques via divers canaux et des financements des collectivités. La Depsa s’attache à apporter de la lisibilité.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Monsieur Laménie, en 2024, le FIPD représentait à peu près 49 % des financements étatiques de la vidéoprotection, soit à peine la moitié, contre quasiment 40 % pour la DETR et 9 % pour la DSIL.
 
@@ -1341,7 +1274,6 @@ Monsieur Capo-Canellas, le FIPD ne finance que le déploiement des équipements 
 La commission adopte les recommandations de la rapporteure spéciale et autorise la publication de sa communication sous la forme d'un rapport d'information.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -1380,7 +1312,6 @@ La commission adopte les recommandations de la rapporteure spéciale et autorise
 - M. Armand PINOTEAU, directeur général adjoint de Villes de France
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 *
 
@@ -1411,7 +1342,6 @@ La commission adopte les recommandations de la rapporteure spéciale et autorise
 - France Urbaine ;
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 # LISTE DES DÉPLACEMENTS
 
@@ -1450,7 +1380,6 @@ La commission adopte les recommandations de la rapporteure spéciale et autorise
 - M. Jonathan BRISSON, chef de la police municipale de Saint-Ouen-sur-Seine.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 <!-- tableau id=p077-t149 pages=77-79 -->
 - **Titre** : TABLEAU DE MISE EN ŒUVRE ET DE SUIVI (TEMIS)
@@ -1469,4 +1398,3 @@ La commission adopte les recommandations de la rapporteure spéciale et autorise
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->

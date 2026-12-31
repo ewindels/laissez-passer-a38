@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Plan de relance
 
@@ -45,7 +44,6 @@ errata: []
 Source : Chorus, traitement Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 3 -->
 
 # Synthèse
 
@@ -60,7 +58,6 @@ Cependant, ce regroupement de trois programmes, l’un consacré à l’écologi
 Au-delà du manque de cohérence de la mission et des programmes qui la composent, la Cour constate que lui sont rattachées des mesures sans lien avec la notion de relance ou de la transformation de l’économie.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ##### Une mission ne portant qu’un peu plus de la moitié des dépenses budgétaires consacrées au plan de relance et des modalités de suivi multiples
 
@@ -75,7 +72,6 @@ La modalité retenue afin de permettre un suivi des crédits correspondant à ce
 Le rythme rapide de décaissement des crédits de la mission a conduit à solliciter de nouvelles ouvertures de crédits en cours d’année 2021, en complément des crédits reportés de 2020 et ouverts en LFI pour 2021 (39,3 Md€ en AE et 22,2 Md€ de CP). Un abondement complémentaire est intervenu en loi de finances rectificative (+4,89 Md€ en LFR1), qui a notamment permis de restaurer les crédits consacrés aux dispositifs d’activité partielle de longue durée et de droit commun, dont 3,74 Md€ avaient été utilisés pour financer l’activité partielle d’urgence. Ce dispositif est normalement financé par le programme 356 – Chômage partiel et aides d’urgence de la mission Plan d’urgence face à la crise sanitaire, qui se trouvait alors à court de crédits. Cette sollicitation injustifiée du programme 364, qui constitue une entorse au principe de spécialité budgétaire, conduit à majorer artificiellement les dépenses de la mission de près de 4 Md€.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 5 -->
 
 La Cour relève que la LFR de fin d’année (LFR 2) n’a pas permis d’adapter les crédits disponibles au titre de la mission Plan de relance à la réalité des besoins anticipés. Lors du dépôt du projet de loi de finances rectificative, au début du mois de novembre 2021, les dépenses de la mission Plan de relance s’établissaient à 14,2 Md€ pour 25,1 Md€ de CP disponibles. Il était très peu probable qu’un décaissement de près de 11 Md€ intervienne au cours des deux derniers mois de l’année.
 
@@ -88,7 +84,6 @@ Sur l’ensemble de l’année, la mission a disposé de 27,1 Md€ de crédits 
 Le reste des dépenses d’intervention de la mission est porté par le programme 362 Écologie (3,2 Md€) notamment pour MaPrimeRénov’ et par le programme 363 – Compétitivité (1,98 Md€) pour divers transferts aux entreprises (renforcement des fonds propres des TPE, PME et ETI, soutien au secteur spatial, appels à projets visant à favoriser les relocalisations industrielles dans les territoires et dans les secteurs critiques).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Programme 362 – Écologie : une spécialisation insuffisante des crédits, une exécution budgétaire à mieux piloter ou documenter
 
@@ -105,7 +100,6 @@ S’agissant des crédits de paiement, une partie des dispositifs étant récent
 [^1]: 1 Présentation stratégique du projet annuel de performance du programme 362, p. 5.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 7 -->
 
 Le niveau important de crédits disponibles en 2022 laisse anticiper un décalage sur plusieurs exercices des décaissements, contribuant à augmenter les dépenses à court terme, alors qu’un quart des crédits de paiement du programme (4,9 Md€) sera mobilisé au-delà de 2022 selon l’état actuel de la programmation.
 
@@ -120,7 +114,6 @@ Le programme 363 a été construit autour de six actions dont la moitié traiten
 Le niveau de crédits ouverts durant la gestion a été supérieur de 15 % (981 M€) en AE et 11% (476 M€) en CP par rapport aux crédits autorisés en LFI pour 2021 (5 910 M€ en CP contre 3 910 M€). La hausse des crédits disponibles pour le programme est issue des reports initiaux (321 M€ AE et 109 M€ CP), des crédits transférés (196 M€ de crédits nets sortants en AE et 172 M€ en CP), des ouvertures en LFR 1 et 2 (791 M€ en AE et 492 M€ en CP) et redéploiements internes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 L’exécution du programme révèle une forte sous-consommation de crédits en 2021 (2,9 Md€ de crédits consommés pour 4,3 Md€ de crédits ouverts). Celle-ci porte essentiellement sur les dispositifs des actions financement des entreprises et mise à niveau numérique de l’État, des territoires et des entreprises. Les prévisions de décaissement n’ont pas assez tenu compte des contraintes de déploiement des mesures, notamment dans le domaine du numérique, témoignant de programmations parfois volontaristes. La loi du 1er décembre 2021 de finances rectificative pour 2021 a procédé à des annulations de crédits de faible ampleur pour ce programme (217 M€ en AE, 99 M€ en CP).
 
@@ -135,7 +128,6 @@ Le schéma de gestion, mêlant reports initiaux (2,67 Md€ AE et 53,46 M€ CP)
 Alors qu’en LFI, l’activité partielle de longue durée (APLD) et l’activité partielle de droit commun concentraient la part la plus importante des crédits du programme (4,45 Md€), les dépenses effectives se sont avérées très inférieures (de 3,7 Md€ en CP) à la prévision initiale. À contrario, les mesures d’aides exceptionnelles à l’emploi – en particulier celles soutenant l’alternance - ont excédé très largement les moyens initiaux, en raison de leur succès et, plus encore, des décisions successives de prolongation. Elles concentrent 43 % des dépenses du programme en CP (5,22 Md€).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 9 -->
 
 L’exécution globale du programme est supérieure aux dépenses réelles de relance du volet Cohésion. Le niveau des crédits consommés est en effet artificiellement rehaussé à hauteur de plus de 30 % par les 3,74 Md€ de crédits du programme (AE=CP) mobilisés en début de gestion pour compenser le déficit de financement de l’activité partielle d’urgence sur le programme 356 de la mission Plan d’urgence. Ils auraient dû, en gestion, être imputés sur ce dernier. Tel n’a pas été le cas, en contravention avec le principe de spécialité budgétaire.
 
@@ -150,7 +142,6 @@ L’un des principaux enjeux pour 2022 concernera la soutenabilité des aides ex
 Si les reports de crédits contribuent à limiter la portée de l’autorisation parlementaire accordée en début de gestion, car ils échappent au vote des deux assemblées, ils peuvent néanmoins s’expliquer s’agissant d’une mission non pérenne et à l’enveloppe budgétaire « fermée ». Cependant, la Cour souligne que ce mécanisme permettant de préserver l’ensemble des crédits non consommés d’une année sur l’autre, qui devrait être réservé à des actions ayant un impact réel sur la politique de relance, s’est aussi appliqué à des dispositifs portés par les programmes de la mission sans lien réel avec cet objectif.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Des décaissements qui se décalent au-delà de 2022
 
@@ -167,7 +158,6 @@ La Cour relève que des moyens humains considérables ont dû être déployés a
 Enfin, la Cour relève le manque de visibilité sur les crédits ayant fait l’objet de décrets de transfert ou de virement. Elle formule une recommandation afin de mieux identifier ces crédits au sein des consommations des programmes budgétaires concernés.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 11 -->
 
 # Recommandations
 
@@ -182,7 +172,6 @@ La Cour rappelle par ailleurs la recommandation qu’elle formule dans sa commun
 [^2]: 2 Cour des comptes, Préparation et mise en œuvre du plan de relance, rapport au titre de l’article 58 2° de la loi organique du 1er août 2001 relative aux lois de finances demandé par la commission des finances du Sénat, mars 2022.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -219,7 +208,6 @@ La Cour rappelle par ailleurs la recommandation qu’elle formule dans sa commun
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 13 -->
 
 <!-- sommaire -->
 - I - Des reports de crédits sur 2022 d’un montant conséquent — p. 85
@@ -235,7 +223,6 @@ La Cour rappelle par ailleurs la recommandation qu’elle formule dans sa commun
 <!-- /sommaire -->
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 15 -->
 
 # Introduction
 
@@ -246,7 +233,6 @@ Dotée, à la suite des reports de 2020 et de la loi de finances initiale pour 2
 [^3]: 3 Ces crédits, estimés à 9 Md€ sur toute la durée du plan de relance, visent à financer le volet investissement public des mesures du « Ségur de la santé » (6 Md€), la part de l’activité partielle prise en charge par l’Unédic (2,2 Md€) et à la majoration exceptionnelle de l’allocation de rentrée scolaire financée par la CNAF en 2020 (0,5 Md€). 4 Ces crédits, estimés à 5,5 Md€ sur toute la durée du plan, vont financer la distribution de nouveaux produits « Climat ». 5 36,2 Md€ en LFI 2021 et 3,1 Md€ en reports de 2020. 6 21,8 Md€ en LFI 2021 et 0,3 Md€ en reports de 2020. 7 Ce plan a été présenté le 12 octobre 2021 et doté de 30 Md€ sur 5 ans. 8 Cette modification a été adoptée par amendement au cours du débat sur la loi de finances pour 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La mission Plan de relance comporte trois programmes.
 
@@ -259,7 +245,6 @@ La mission Plan de relance comporte trois programmes.
 Il a été décidé de confier la responsabilité des trois programmes de cette mission à la direction du budget mais de laisser le soin de la mise en œuvre effective des actions qu’ils contiennent aux services prescripteurs de la dépense. Cette dichotomie entre responsable de programme et porteur la dépense a nécessité le recours quasi exclusif à des conventions de délégation de gestion.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 17 -->
 
 # Chapitre I
 
@@ -282,7 +267,6 @@ Il aurait été possible d’inscrire au sein des missions « ordinaires » du b
 Le principal intérêt de cette mission était de tracer et d’isoler les mesures relevant du plan de relance. Leur inscription au sein d’un support unique permettait de ne pas positionner ces crédits au sein de missions ordinaires qui auraient pu être tentées de considérer ces augmentations de ressources comme pérennes.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### 2 - Un manque de cohérence d’ensemble
 
@@ -295,7 +279,6 @@ Le programme 363 – Compétitivité finance des mesures de soutien aux entrepri
 Le programme 364 – Cohésion contribue notamment au financement de dépenses liées à l’activité partielle « de longue durée », par opposition au dispositif d’activité partielle d’urgence, financé par la mission Plan d’urgence face à la crise sanitaire. Ce programme finance également des dépenses en direction des jeunes, regroupées au sein du plan 1 jeune 1 solution, annoncé par le Gouvernement le 23 juillet 2020 et intégré au plan de relance. Ces dépenses peuvent être directes, à l’image des missions supplémentaires de service civique. Elles peuvent aussi être indirectes, comme c’est le cas de la prime exceptionnelle à l’apprentissage, versée aux entreprises de moins de 250 salariés en contrepartie du recrutement de jeunes apprentis. Le programme 364 est également le vecteur budgétaire d’une dotation exceptionnelle de 750 M€ à l’opérateur France compétences et d’un soutien supplémentaire à Pôle emploi de 250 M€ afin de l’aider à faire face à l’accroissement du nombre de demandeurs d’emplois.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 19 -->
 
 Ainsi que la Cour l’a déjà relevé9, cette grande hétérogénéité des actions portées par chaque programme ne s’inscrit pas parfaitement dans le cadre de la loi organique relative aux lois de finances (LOLF), dont l’article 7 dispose: « Un programme regroupe les crédits destinés à mettre en œuvre une action ou un ensemble cohérent d'actions relevant d'un même ministère et auquel sont associés des objectifs précis, définis en fonction de finalités d'intérêt général, ainsi que des résultats attendus et faisant l'objet d'une évaluation. ».
 
@@ -310,7 +293,6 @@ Au titre du programme 364 – Cohésion sont inscrites des mesures qui réponden
 [^9]: 9 Cour des comptes, Préparation et mise en œuvre du plan de relance, rapport au titre de l’article 58 2° de la loi organique du 1er août 2001 relative aux lois de finances demandé par la commission des finances du Sénat, mars 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 De même, les crédits du programme destinés à favoriser la
 
@@ -323,7 +305,6 @@ Loin de l’ambition initiale de disposer d’un support unique de financement d
 [^10]: 10 montant initial annoncé lors de la présentation du plan le 3 septembre 2020, avant tout autre mouvement (report, transfert, virement…).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 21 -->
 
 ###### Graphique n° 2 : Décomposition des ressources du plan de relance (en AE - ventilation initiale de septembre 2020)
 
@@ -336,7 +317,6 @@ Le choix d’une mission unique, comme indiqué supra, avait notamment objectif 
 33 conventions de délégation de gestion permettent ainsi à la DB de confier l’exécution opérationnelle des dépenses aux ministères compétents. À chacune de ces conventions correspond un budget opérationnel de programme (BOP), entité budgétaire venant matérialiser un périmètre fonctionnel spécifique au sein du programme. Chacun des trois programmes compte entre 9 et 14 BOP, qui mobilisent au total plus de 20 directions d’administration centrale qui font elles-mêmes appel, pour mettre en œuvre les mesures qui les concernent, à leurs services déconcentrés ainsi qu’à des opérateurs ou à d’autres entités publiques.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Ce choix de gestion s’est traduit par la mise en œuvre de multiples instruments de suivi:
 
@@ -347,7 +327,6 @@ Ce choix de gestion s’est traduit par la mise en œuvre de multiples instrumen
 La grande diversité des instruments de suivi et l’absence de centralisation de l’information a rendu difficile la présentation d’une vision consolidée de la consommation des crédits de la mission.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 23 -->
 
 ###### Schéma n° 1 : Délégations de gestion des crédits de la mission Plan de relance aux ministères
 
@@ -358,7 +337,6 @@ AC : administrations centrales DB : direction du budget MAA : ministère de l’
 L’un des objectifs de la mission Plan de relance était de permettre un engagement et un décaissement rapides des crédits. Cette volonté était la fois guidée par le besoin d’agir vite dans un souci de relance économique ainsi que par la volonté de bénéficier de la totalité des cofinancements européens promis à la France. Le plan France relance doit en effet être en partie financé par des crédits européens (39,4 Md€ sur les 100 Md€ de dépenses prévues) et selon un calendrier allant de 2021 à 2026. Les actions amenées à bénéficier d’un cofinancement de l’Union européenne ont été consignées dans le programme national de relance et de résilience (PNRR) de la France. La France a ainsi perçu, le 4 mars 2022, l’intégralité du versement prévu (7,4 Md€) au titre de sa première demande de paiement. Le versement des financements européens est conditionné à l’atteinte de cibles et de jalons parfois sans lien avec le plan de relance. Or, 80 % des crédits européens dont la France devrait bénéficier sont conditionnés à la mise en œuvre d’actions de court/moyen terme (en 2021, 2022 et 2023).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La spécificité de cette mission a conduit le Gouvernement à la placer en dehors du champ de la régulation budgétaire, lui permettant ainsi de ne pas être soumise à une mise en réserve initiale ni à des mouvements de régulation budgétaire en cours d’année.
 
@@ -377,7 +355,6 @@ Ainsi :
 [^12]: 12 Arrêtés de report du 22 janvier 2021, du 23 février 2021 et du 12 mars 2021
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 25 -->
 
 ###### Graphique n° 4 : Calendrier prévisionnel initial de la mission Plan de relance (en Md€, PLF 2021)
 
@@ -386,7 +363,6 @@ Source : PAP 2021, traitement Cour des comptes
 La Cour souligne que ces reports correspondent pour l’essentiel à des dispositifs lancés en 2020 et rattachés en 2021 à la mission Plan de relance.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ## II - Un décaissement en apparence rapide
 
@@ -401,7 +377,6 @@ En complément des reports 2020 et des ouvertures de crédits en LFI, le rythme 
 En 2021, le programme 364 Cohésion devait porter les dépenses d’activité partielle de longue durée (APLD), instaurée en juin 2020, et celles relevant du nouveau régime d’activité partielle de droit commun, appelé à terme à se substituer à l’activité partielle de crise. Le programme 356 Chômage partiel et aides d’urgence aux employeurs et aux actifs de la mission Plan d’urgence face à la crise sanitaire devait quant à lui financer la totalité des restes à payer de l’année 2020, ainsi que deux nouveaux dispositifs d’aide aux employeurs (indemnisation des congés payés pris par des salariés en activité partielle) et aux actifs permittents, créés par voie d’amendement gouvernemental pendant l’examen du PLF au Parlement.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 27 -->
 
 La persistance de la crise sanitaire et les nouvelles mesures
 
@@ -420,7 +395,6 @@ En décembre 2021, la LFR 2 a ouvert 2,27 Md€ d’AE nouvelles sur la mission 
 [^13]: 13 Amendement n°1209 déposé par le Gouvernement en nouvelle lecture dans le cadre des débats en vue de l’adoption du projet de loi de finances pour 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : de la LFI à l’exécution (AE, en Md€)
 
@@ -429,7 +403,6 @@ Source : Chorus, traitement Cour des comptes
 La Cour relève que cette LFR de fin d’année n’a pas permis d’adapter les crédits disponibles au titre de la mission Plan de relance, à la réalité des besoins anticipés. En effet, lors du dépôt du deuxième projet de loi de finances rectificative en novembre 2021, les données d’exécution disponibles permettaient d’établir avec une relative certitude que l’ensemble des CP disponibles au titre de la mission ne seraient pas consommés. En effet, au 31 octobre 2021, les dépenses des programmes de la mission Plan de relance s’établissaient à 14,2 Md€ pour 25,1 Md€ de CP disponibles. Il était très peu probable qu’un décaissement de près de 11 Md€ intervienne au cours des deux derniers mois de l’année, soit un montant correspondant au total des dépenses de la mission au cours des sept premiers mois de 2021.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 29 -->
 
 ###### Graphique n° 6 : de la LFI à l’exécution (CP, en Md €)
 
@@ -442,7 +415,6 @@ Le recours aux reports de crédits, s’agissant d’une mission non pérenne et
 Les actions financées dans le cadre de la mission Plan de relance ont été mises en œuvre rapidement et ont donné lieu à des décaissements rapides et réguliers. Ainsi que la Cour l’a déjà rappelé14, cette rapidité d’exécution a nécessité de mettre en place des mécanismes de recherche active de candidats pour les appels à projets et les appels à manifestation d’intérêts et à communiquer largement sur l’existence des aides de guichet portées par les programmes de la mission. Cependant, ces modalités ne sont pas exemptes de risques, en premier lieu liés à l’existence d’effets d’aubaine, comme cela semble par exemple avoir été le cas pour le soutien à la transition énergétique des équipements sportifs du fait d’un calendrier serré. De même, les mesures de soutien à la demande en « véhicules propres » ont favorisé un effet d’aubaine.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Sur les 27,1 Md€ de crédits de paiement disponibles en 2021 au titre de la mission (issus de reports 2020, de la LFI et de la LFR 1), 18,9 Md€ ont été consommés directement, essentiellement par l’intermédiaire de délégations de gestion et 1,96 Md€ ont été dépensés par les ministères compétents par le biais de décrets de transfert ou de décrets de virement, soit un taux de consommation de 77 %.
 
@@ -453,7 +425,6 @@ Source : Chorus, traitement Cour des comptes
 [^14]: 14 Cour des comptes, Préparation et mise en œuvre du plan de relance, rapport au titre de l’article 58 2° de la loi organique du 1er août 2001 relative aux lois de finances demandé par la commission des finances du Sénat, mars 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 31 -->
 
 ###### Graphique n° 8 : Crédits disponibles et crédits consommés (CP, en Md€)
 
@@ -468,7 +439,6 @@ Source : Chorus, traitement Cour des comptes
 Les dépenses d’intervention de la mission (16,61 Md€) sont portées à près de 70 % par le programme 364 – Cohésion (11,4 Md€), et elles concernent principalement le financement de l’activité partielle de longue durée ainsi que, de manière irrégulière, celui de l’activité partielle exceptionnelle (3,74 Md€, voir encadré supra Un dispositif d’activité partielle d’urgence financé à plus des trois quarts, en 2021, par la mission Plan de relance), et le plan 1 jeune, 1 solution (5,86 Md€). Le reste des dépenses d’intervention de la mission est en partie porté par le programme 362 – Écologie (3,2 Md€) et elles concernent des dépenses de transfert, à destination des entreprises et ménages (MaPrimeRénov’, aide à l’achat de « véhicules propres », soutien aux énergies et technologies vertes). Le programme 363 –Compétitivité est quant à lui à l’origine de 1,98 Md€ de dépenses d’intervention, qui concernent principalement des transferts aux entreprises (renforcement des fonds propres des TPE, PME et ETI, soutien au secteur spatial, appels à projets visant à favoriser les relocalisations et à sécuriser les approvisionnements critique).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : Dépenses par nature (en CP, en Md€) – hors décrets de transfert et décrets de virement
 
@@ -481,7 +451,6 @@ Les dépenses de titre 3 de la mission (1,31 Md€) concernent des dispositifs n
 Selon le rapport sur l’impact environnemental du budget de l’État, annexé au projet de loi de finances pour 2022, l’ensemble des actions du programme 362 – Écologie sont considérées comme ayant un impact favorable sur l’environnement. Certaines dépenses, à l’image de celles de l’action « Biodiversité et lutte contre l’artificialisation » sont cotées positivement au titre de l’ensemble des sous-axes retenus par la classification environnementale du budget vert (climat, eau, déchets, pollutions, biodiversité).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 33 -->
 
 Cette cotation peut cependant être nuancée. Par convention, les dépenses en faveur de la modernisation du réseau ferroviaire, considérées comme de la régénération et de la sécurisation, ont été cotées avec un impact neutre sur l’environnement15. Comme le souligne le rapport sur l’impact environnemental du budget de l’État, « aucune quotepart n’a été appliquée sur la cotation de ce programme au vu du caractère minoritaire des dépenses dites « mixtes ».
 
@@ -490,7 +459,6 @@ La disponibilité des informations relatives au climat est partielle et ne perme
 [^15]: 15 L’instruction du MTE relative à la mise en œuvre territorialisée des mesures du plan de relance portées par le ministère de la transition écologique, du 8 janvier 2021, invite les préfets à ce que « les crédits du plan de relance ne financent pas des infrastructures qui pourraient être considérées comme défavorables à l’environnement au sens de la budgétisation environnementale (par exemple, des infrastructures routières nouvelles de nature à encourager une hausse du trafic routier ou à favoriser le mode routier au détriment d’autres modes de transport) ». 16 Haut conseil pour le climat, Renforcer l’atténuation, engager l’adaptation, rapport annuel, 2021. 17 L’impact du programme sur la mobilité est calculé avec la part modale des transports collectifs terrestres, ferroviaires et fluvial. Or, les moindres déplacements dans le cadre des mesures de confinement permettent imparfaitement d’évaluer les conséquences des opérations réalisées et n’apportent pas d’éléments probants sur la réduction des émissions de gaz à effet de serre.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : Part des dépenses en faveur de l’environnement (en CP, en Md€)
 
@@ -499,7 +467,6 @@ Source : Chorus, traitement Cour des comptes (hors décrets de transfert et de v
 Les deux autres programmes de la mission sont jugés neutres ou globalement neutres pour l’environnement dans la mesure où l’incidence des dépenses budgétaires sur l’environnement est analysée à l’échelle des actions. Aussi, le fonds de transition écologique pour les institutions de création en région et le fonds de transition écologique pour le secteur de la presse ne suffisent pas à qualifier l’action Culture du programme 363 – Compétitivité, à laquelle ils appartiennent, de favorable à l’environnement. Seuls 20 % des CP consommés au titre de la mission en 2021 ont eu un impact favorable sur l’environnement.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 35 -->
 
 # Chapitre II
 
@@ -526,7 +493,6 @@ Le programme finance « la transition de l’économie », notion particulièrem
 [^18]: 18 Présentation stratégique du projet annuel de performance du programme 362, p. 5.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 - l’investissement des régions au titre de la rénovation et de la mobilité (0,6 Md€) ;
 
@@ -553,7 +519,6 @@ L’insuffisante spécialisation des crédits est illustrée par les neuf action
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 37 -->
 
 Enfin, l’imputation de mesures sur le programme 362, qui relèvent également du programme d’investissement d’avenir19, de France 203020 ou des CPER21, contribue à la faible lisibilité de cette architecture budgétaire.
 
@@ -570,7 +535,6 @@ La forte consommation des engagements s’explique (i) par des mouvements budgé
 [^19]: 19 L’enveloppe de 9 Md€ est destinée au financement de l’enseignement supérieur, à la recherche et la valorisation des entreprises innovantes. 20 Les mesures concernent notamment le nucléaire (1 Md€) et la stratégie hydrogène (1,9 Md€). 21 Il s’agit de la rénovation énergétique (1,3 Md€), des mobilités et verdissement des ports (1,1 Md€ : soutien aux petites lignes (300 M€), transports en commun (670 M€) et verdissement des ports (175 M€).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t188 pages=38 -->
 - **Titre** : Tableau n° 2 : Crédits disponibles et consommés en 2021
@@ -600,7 +564,6 @@ Afin de simplifier les modalités de gestion, par décrets de transferts, le pro
 La loi de finances rectificative du 19 juillet 2021 a annulé 474 M€ de la stratégie hydrogène pour être redéployés vers la mesure « industrie du futur » du programme 363 « Compétitivité ». Les ouvertures de crédits ont concerné l’accélération de la mise en œuvre de « Ma Prime Rénov’ » (200 M€), les transports collectifs portés par les autorités organisatrices de la mobilité (50 M€) et les travaux préalables à la reforestation (10 M€).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 39 -->
 
 La loi de finances rectificative du 1er décembre 2021 a ouvert 524 M€ nets de crédits. Des redéploiements (651 M€), principalement sur la transition agricole, la prime à la conversion et la filière automobile, la stratégie hydrogène ainsi que sur la rénovation énergétique, ont été adoptés dans ce cadre.
 
@@ -623,7 +586,6 @@ Grâce à une organisation efficace pour sélectionner les projets, l’envelopp
 [^22]: 22 Ces mesures figurent en annexe n° 7.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’échéancier des décaissements n’était pas réaliste au regard des contraintes liées au déroulement des travaux.
 
@@ -646,7 +608,6 @@ Cette action se caractérise par une réduction des autorisations d’engagement
 L’appel à projets sur la stratégie hydrogène s’est en effet avéré tardif. L’annulation, dès la loi de finances rectificative du 19 juillet 2021, des crédits alloués au complément de rémunération pour soutenir la production hydrogène (-650 M€ soit -90 %) pourrait révéler un manque de maturité du dispositif lors de son inscription au budget.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 41 -->
 
 La lente montée en charge des autres mesures (projets européens de la stratégie hydrogène pour 1,3 Md€, modernisation des filières aéronautiques et automobiles pour 413 M€, soutien au nucléaire pour 200 M€) entraîne un faible taux d’exécution (251 M€ contre 671 M€ de crédits de paiement disponibles, soit seulement 38 %).
 
@@ -669,7 +630,6 @@ Le soutien au ferroviaire destiné au fret, aux trains de nuit et aux petites li
 La diversité des projets soutenus et la variété des mesures mises en œuvre sur trois actions du programme ont contribué à la dispersion des moyens et à un manque d’optimisation de l’effet levier des mesures dû à une sélectivité trop faible.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 a) La biodiversité et la lutte contre l’artificialisation (1,5 Md€ en AE) : des mesures additionnelles sans hiérarchisation
 
@@ -686,7 +646,6 @@ L’abondement tardif d’autorisations d’engagement a contribué à une sous-
 Concernant les mesures pour rendre l’appareil productif plus performant et résilient, les engagements pour le renouvellement des agroéquipements (246 M€ en AE) et les investissements forestiers (148 M€ en AE) ont été plus tardifs. La sous consommation des engagements s’est élevée à respectivement 42 % et 49 %, puisque les AE ont été ouvertes tant pour 2021 que pour 2022.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 43 -->
 
 c) La dotation régionale d’investissement (0,6 Md€ en AE) : une
 
@@ -709,7 +668,6 @@ Les règles d’imputation comptable entre les programmes ont été déterminée
 [^23]: 23 La répartition des crédits était en début d’exercice de 300 M€ au titre de la rénovation énergétique et de 300 M€ pour la mobilité du quotidien. Durant l’année, la ventilation a finalement évolué pour ouvrir 315 M€ pour la rénovation, 266 M€ pour la mobilité et de 19 M€ pour des projets régionaux divers.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 a)  « Ma Prime Rénov’ » (1,4 Md€ en AE et 0,7 Md€ en CP)
 
@@ -718,7 +676,6 @@ L’aide « Ma Prime Rénov’ » est gérée par l’ANAH. Elle a été étendu
 L’articulation concrète entre les crédits communs et ceux du plan de relance n’est pas claire. Par convention du 20 avril 2021, l’État et l’ANAH ont convenu que la répartition entre les deux programmes des décaissements pour « Ma Prime Rénov’ » à destination des ménages modestes et très modestes devrait « assurer une consommation lisse sur l’année des AE » sur le programme 174 avec une estimation de 14,2 M€ par semaine soit environ 740 M€. Une partie de cette aide a donc été imputée sur le programme 362, sans être retracée, alors même que la consommation sur le programme 174 a seulement atteint 709 M€. Alors que la convention prévoit seulement que « l’excédent » soit imputé sur le programme 362, plus de la moitié des crédits concernerait les anciens publics de « Ma Prime Rénov’ » et non les nouveaux bénéficiaires. La répartition des crédits entre les deux programmes reste donc insuffisamment documentée.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 45 -->
 
 <!-- tableau id=p045-t198 pages=45 -->
 - **Titre** : Tableau n° 3 : Consommation des crédits « Ma Prime Rénov’ » sur le programme 36224
@@ -748,7 +705,6 @@ En 2021, seuls 712 M€ en AE et en CP ont été consommés sur le programme 362
 [^24]: 24 Hors « Ma Prime Rénov’ – Copropriétés » et l’intensification des plans nationaux.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t204 pages=46 -->
 - **Titre** : Tableau n° 4 : Consommation des crédits de soutien à la demande en « véhicules propres »
@@ -771,7 +727,6 @@ La mesure relative au renforcement de la résilience des réseaux électriques (
 [^25]: 25 En vertu de l’article 4 de la convention avec l’ASP, les crédits de paiement décaissés sur les deux programmes résultent des engagements opérés sur chacun d’eux, mobilisés alternativement lors des quatre séries de paiement par mois.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 47 -->
 
 Les projets financés ont concerné des tronçons disposant d’un taux de fils nus de 25 % et anticipant les risques liés aux intempéries, alors que le dispositif préexistant contribue à la réparation des dégâts avec un taux de 50 %, selon l’arrêté du 17 avril 2021 instituant des critères de sélection des projets pour la mesure d’amélioration de la résilience des réseaux électriques en zone rurale.
 
@@ -801,7 +756,6 @@ Les dépenses de fonctionnement étaient initialement limitées aux actions de c
 [^26]: 26 Principalement au titre de la rénovation énergétique (173 M€ en AE et 62 M€ en CP), à la décarbonation (11 M€ en AE et 2 M€ en CP), à la transition agricole (12 M€ et 10 M€ en CP) ainsi qu’aux technologies vertes (16 M€ en AE et 11 M€ en CP).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les dépenses d’investissement (4,0 Md€ en AE et 1,7 Md€ en CP) correspondaient, en loi de finances initiale, aux crédits alloués à la rénovation énergétique des bâtiments publics et à l’acquisition automobile de l’État. La consommation s’est cependant limitée à 1,1 Md€ en AE et 159 M€ en CP, principalement au titre du verdissement du parc automobile.
 
@@ -820,7 +774,6 @@ Le programme 362 ne porte aucune dépense de personnel alors même que la mise e
 -l’ADEME a bénéficié de 120 ETP en intérim jusqu’en juillet 2022, dont les deux tiers ont été affectés à l’instruction des dossiers dans les directions régionales ; - l’ASP a mobilisé environ 44 ETP, avec un maximum d’environ 70 ETP de mars à juin 2021 pour le traitement des aides, dans le cadre 27 Les engagements ont été moins mobilisés qu’anticipé sur les mobilités vertes (- 0,5 Md€), les technologies vertes (-1,8 Md€) et l’économie circulaire (-0,3 Md€). De même, les sous-consommations ont concerné les technologies vertes (-0,7 Md€), la rénovation énergétique (-0,4 Md€), la décarbonation (-0,2 Md€) et les dotations d’investissement versées aux régions (-0,2 Md€). 28 Frais de gestion pour l’ADEME (2,5 %), pour l’ASP (1,28 %), pour France Agrimer (1 %).
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 49 -->
 
 de contrats à durée déterminée et par l’intermédiaire de prestataires externes ; - la BPI a augmenté ses effectifs d’un quart jusqu’en août 2021, avec 18 ETP et 16 ETP en intérim ; - France Agrimer a recruté 20 ETP ; - l’office français de la biodiversité, le conservatoire de l’espace littoral et des rivages lacustres et les agences de l’eau29 ont embauché environ 12 ETP ; - l’ANAH a augmenté ses effectifs de 8 ETP.
 
@@ -839,7 +792,6 @@ Les crédits disponibles en 2022 s’élèvent ainsi à plus de 8,5 Md€ en CP,
 [^29]: 29 78 104 € en AE mais aucun CP pour le CELRL, 243 650 € en CP pour l’OFB et 100 380 € en CP pour les agences de l’eau soit 12 ETP avec un coût unitaire de 28 000 €.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : Évolution du profil de décaissements (en Md€)
 
@@ -856,7 +808,6 @@ Ce constat implique que les échéanciers pluriannuels des crédits soient actua
 Les crédits du programme visent à faire évoluer l’offre française pour rendre la France plus compétitive. La compétitivité recherchée est technologique, numérique et militaire et se déploie via le renforcement des fonds propres des entreprise et le soutien à l’attractivité culturelle et à l’export. Six actions structurent le programme dont la moitié traitent spécifiquement de la compétitivité des entreprises (action 1 financement des entreprises, action 2 souveraineté technologique et résilience, action 3 plan de soutien à l’export). Les autres actions de programme concernent à la fois la modernisation des administrations régaliennes, des territoires et des entreprises (action 4 mise à niveau numérique de l’État, des territoires et des entreprises, action 6 commandes militaires) et le soutien au secteur culturel (action 5 culture).
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 51 -->
 
 L’action 4 relative à la mise à niveau numérique de l'État, des territoires et des entreprises s’est avérée propice au rattachement de dépenses courantes prises en charge par d’autres programmes avant 2021. L’action ouvre une enveloppe de modernisation des administrations régaliennes. L’enveloppe pour l’amélioration du service public, qualifiée d’exceptionnelle, a permis de couvrir des dispositifs certes ambitieux mais courants.
 
@@ -865,7 +816,6 @@ Sous couvert de cette action, de nombreux projets immobiliers de la police natio
 De même, l’action 4 a permis le financement de dépenses de fonctionnement courantes du ministère de l’Intérieur. C’est le cas pour la mesure de modernisation et entretien technique des aéronefs de la sécurité civile et de la gendarmerie nationale laquelle finance le maintien en condition opérationnelle des hélicoptères et des avions de la gendarmerie nationale (34 M€) et de la sécurité civile (22 M€), c’est-à-dire les besoins de réparation et de rechanges d’équipements aéronautiques. La logique est renouvelée concernant la mesure d’acquisition de caméras piétons (9,6 M€ ont été ouverts en LFI en AE et en CP) ou pour la mesure équipements spécialisés (11,2 M€ en AE et en CP ouverts en LFI), laquelle a permis l’acquisition de housses tactiques modulaires, tasers, gilets pare-balle, portes plaques, casques et divers équipements de nuit au profit de la gendarmerie nationale et de la police nationale. C’est également le cas pour la mesure système d’alerte et d’information des populations, assurant le maintien en condition opérationnelle des sites SAIP installés depuis 2013 (2,2 M€ en AE et CP ouverts en LFI).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La mesure relative à l’Hébergement et aide au retour des demandeurs déboutés du droit d’asile (37 M€ en AE et 18,5 M€ en CP) a également été intégrée à l’action 4 du programme 363. Pourtant, ces ouvertures de places correspondent à des besoins identifiés depuis plusieurs années et suivent les crédits de la mission Immigration, asile et intégration.
 
@@ -878,7 +828,6 @@ Le CBCM du ministère de l’économie, des finances et de la relance (MEFR) ava
 Le besoin de financement a été traité en cours de gestion par redéploiements internes à la mission et par ouverture en loi de finances rectificative. Les dispositions prises pour financer les mesures de soutien à l’industrie ont conduit le CBCM du MEFR à émettre en avril 2022 un avis complémentaire favorable sur la soutenabilité du P363 pour les dispositifs gérés par le MEFR. Le niveau de crédits ouverts durant la gestion a été supérieur de 15 % en AE (981 M€) et 11 % en CP (476 M€) par rapport aux crédits autorisés en LFI pour 2021 (5 910 M€ en CP contre 3 910 M€). Il résulte des reports initiaux (321 M€ AE et 109 M€ CP), des crédits transférés (196 M€ de crédits nets sortants en AE et 172 M€ en CP), des ouvertures en LFR 1 et 2 (791 M€ en AE et 492 M€ en CP) et des redéploiements internes.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 53 -->
 
 ###### Industrie du futur et soutiens à la relocalisation dans les territoires et dans les secteurs stratégiques, des engagements dynamiques
 
@@ -893,7 +842,6 @@ Ces trois dispositifs constituaient 15 % environ des AE et CP programmés initia
 L’exécution des crédits en AE et CP du programme est inférieure à la moyenne d’exécution des crédits de la mission. Le taux d’exécution de la mission en 2021 s’élève à 83 % des AE et 75 % des CP (crédits disponibles). La consommation sur le seul programme 363 est de 5 234 M€ en AE, soit 76,6 % des AE ouvertes, et de 2 943 M€ en CP, soit 67,8 % des CP ouverts.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les actions financement des entreprises (action 1), mise à niveau numérique (action 4) et commandes militaires (action 6) font chuter le taux d’exécution du programme.
 
@@ -906,7 +854,6 @@ La garantie associée au label « Relance » a été sous-exécutée en raison d
 L’abondement des fonds régionaux d’investissement a été long à mettre en œuvre en raison de la technicité afférente pour contractualiser et du nombre d’acteurs concernés. 250 M€ en AE et CP ont été ouverts en 2021 pour alimenter le compte d’affectation spéciale Participations financières de l’État et financer à parité les prises de participation dans les fonds d’investissement mis en place par les régions par l’intermédiaire du Fonds de Fonds France Relance État-Régions (FFRER), géré par Bpifrance. Cette action vise à renforcer les fonds propres des petites PME dans les territoires, leur compétitivité et leur capacité de résilience et d’investissement à long terme.  Si plusieurs fonds d’investissement régionaux ont été sélectionnés en 2021 pour être co-financés (Auvergne-Rhône Alpes, Bretagne et Aquitaine) et 53 financements de TPE/PME ou ETI ont été validés, 6% des AE et des CP ont été exécutés (15 M€). Selon l’administration, le montant total des investissements ainsi déclenchés (effet de levier) s’élève à 132M€ à la fin d’année 2021 (cible 2022 : 500 M€).
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 55 -->
 
 ##### 2 - Une exécution de l’action mise à niveau numérique de l’État, des territoires et des entreprises qui révèle des prévisions de programmation parfois volontaristes
 
@@ -917,7 +864,6 @@ Tandis que certaines mesures ont été redimensionnées à la baisse et qu’une
 En 2021, 329 M€ en AE et 184 M€ en CP ont été ouverts pour financer trois dispositifs visant à accélérer la numérisation des entreprises. La LFI 2021 a ouvert 36,1 M€ en AE et 22 M€ en CP pour financer un dispositif de sensibilisation des entreprises à la numérisation via des diagnostics numériques gratuits et des parcours de formation. Baissés à 29 M€ en AE et 20 M€ en CP, ils ont été intégralement consommés. De son côté, la mesure digitalisation des commerces, dépense de guichet opérée par l’ASP, a été étendue en cours de gestion au bénéfice de toutes les PME et pas seulement aux PME ayant été fermées durant le deuxième confinement en 2020, pour atteindre l’objectif de distribution de 110 000 chèques de 500 euros.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Le dispositif IA Booster, une mesure du plan de relance dont les crédits ont financé les mesures en faveur de l’industrie
 
@@ -930,7 +876,6 @@ Les décaissements encore peu élevés constatés sur le dispositif Industrie du
 L’exécution de la mise à niveau numérique des administrations régaliennes s’est avérée similaire à celle des projets numériques en général : la consommation des crédits est retardée par les délais de conventionnement mais aussi par la définition des modèles préalables et par les diagnostics amont. Ainsi, la modernisation des administrations régaliennes a notamment été mise en œuvre par la direction interministérielle du numérique et par la direction interministérielle de la transformation publique dans deux axes : « innovation et transformation numérique » (doté de 292 M€) et « sac à numérique de l’agent public» (doté de 208 M€). Si les guichets et appels à projets associés ont tous été lancés entre fin 2020 et le printemps 2021, le volume de projets lauréats n’a pas donné lieu à des consommations immédiates. En effet, un projet numérique validé en comité de relance par ces directions passe souvent par une phase de conventionnement, qui conditionne la mise à disposition des crédits sur les UO, et nécessite certains travaux préparatoires avant d’engager effectivement les crédits obtenus (recherche de cofinancement ministériel, constitution des équipes porteuses du projet, procédure d’achat public, pré-études technique). Cette mécanique conduit à un engagement des crédits, par le ministère lauréat, postérieur de plusieurs semaines ou mois à la validation du projet par le ministère de la transformation et de la fonction publiques.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 57 -->
 
 De même, l’exécution par l’agence nationale de sécurité des systèmes d’information de ses projets de mise à niveau numérique présente une sous-consommation en AE. La LFI 2021 prévoyait l’inscription de la totalité de l’enveloppe nécessaire aux projets (136 M€). La première année a été consacrée à la définition du modèle d’exécution des crédits du plan de relance et à l’ingénierie budgétaire sous-jacente.
 
@@ -949,14 +894,12 @@ Ces actions se fondent toutefois majoritairement sur des dispositifs déployés 
 L’action 2 souveraineté technologique et résilience a bénéficié en 2021 de 1 804 M€ en AE et 959 M€ en CP en 2021 pour financer la recherche, le secteur spatial, ainsi que des projets de relocalisation. 86 % des AE (1 552 M€) et 93 % des CP (891 M€) ont été consommés. 150 M€ en AE et CP ont été consommés pour financer la recherche duale, sous la forme de subventions pour charges de service public à destination du Commissariat à l’énergie atomique et aux énergies alternatives (CEA) et du Centre national d’études spatiales, dans des conditions de gestion identique à celles pratiquées lorsque ce dispositif était repris dans la mission enseignement supérieur. Les crédits disponibles affectés à la relocalisation s’élèvent à 989 M€ en AE et 481 M€ en CP en 2021. L’intégralité des AE a été consommée et 86 % des CP (414 M€).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Le succès du soutien à la relocalisation dans les territoires s’appuie sur un programme de soutien à la production industrielle antérieur au plan de relance. Depuis 2018, le programme « Territoires d’industrie » a permis d’identifier 146 territoires matures pour développer les compétences industrielles et la disponibilité du foncier pour favoriser l’installation des entreprises. Les appels à projet des mesures de soutien à la relocalisation dans les territoires et dans les secteurs critiques en ont tiré profit. La mesure de relocalisation par le soutien à l’investissement industriel dans les territoires vise en effet à accélérer des projets industriels prêts à être engagés rapidement afin de contribuer à la relocalisation des chaînes de production en France. En revanche, le décaissement des aides à la relocalisation des secteurs stratégiques a été progressif, les entreprises bénéficiaires percevant les crédits une fois atteints certains jalons dans leur projet industriel.
 
 Par ailleurs, 95,6 M€ en AE et 63,5 M€ en CP ont été affectés à l’action 3 plan de soutien à l’export en 2021, lequel incite les entreprises françaises à se positionner sur les marchés internationaux. Les crédits ont été consommés (99 % en AE, 98 % en CP). Les actions de Business France et les mesures de soutien à l’export ont bénéficié de 54,2 M€ en AE et CP, intégralement consommés. Le plan de soutien à l’export a contribué à un redéploiement de 2,2 M€ en AE et de 6,1 M€ en CP vers d’autres dispositifs du programme 363 en gestion tandis que 8,3 M€ en AE et CP ont été ouverts en deuxième partie de l’année 2021 pour financer le lancement d’une mesure nouvelle : la campagne internationale sur la marque France pilotée par le ministère de l’Europe et des affaires étrangères.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 59 -->
 
 ##### 5 - L’action n°5 culture, une exécution légèrement inférieure aux prévisions.
 
@@ -975,7 +918,6 @@ Les opérateurs du ministère de l’économie, des finances et de la relance on
 De même, les dispositifs modernisation de presse et aide aux pigistes de de la mesure Presse, délégués par convention de mandat à un prestataire, ont donné lieu à rémunération de ce dernier au moyen des crédits du programme. Les opérateurs perçoivent un pourcentage sur les aides distribuées.).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Mais le financement des frais de gestion sur le programme 363 reste rare. Par exemple, il n’y a pas de coûts de gestion financés sur le programme 363 – Compétitivité pour la mise en œuvre du dispositif de mise à niveau numérique du secteur sportif par l’agence nationale du sport. Les coûts de gestion engendrés par ce dispositif sont pris en charge dans les frais de structures de l’opérateur, dans le cadre de sa subvention pour charge de service public. De même, pour le ministère de la culture, les opérateurs (Centre national du cinéma et de l’image animée, Centre national du livre, Centre national de la musique - CNM) en charge de déployer le soutien aux industries culturelles n'ont pas bénéficié de crédits de fonctionnement depuis le programme 363. Seul le CNM bénéficiait d'une enveloppe du plan de relance non exclusivement consacrée à des interventions à hauteur de 5 M€ en 2021 mais ces crédits ont toutefois été redéployés pour des interventions en faveur des artistes auteurs. Pour les opérateurs tels que l’Anssi, l’Inserm, l’agence nationale de la recherche, le CEA et le CNES, les éventuels coûts de gestion engendrés par les dispositifs ont été pris en charge sur leur budget de fonctionnement propre.
 
@@ -996,7 +938,6 @@ Les frais de gestion peuvent être couverts par des commissions sur les intérê
 Sans méconnaître l’intérêt d’avoir recours à des prestataires habitués à traiter avec les bénéficiaires des dispositifs, l’absence de documentation rigoureuse de suivi sur les coûts de gestion des opérateurs du programme par le responsable de programme obère la capacité d’analyse de leur performance.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 61 -->
 
 ##### 2 - Des moyens humains recrutés pour déployer les dispositifs.
 
@@ -1011,7 +952,6 @@ Sans financement issu du programme 363, les chambres de métiers et de l’artis
 Sur les sept indicateurs créés en 2021 pour mesurer la performance du programme, six concernent les entreprises.  La contribution des garanties publiques au soutien de la compétitivité est évaluée en mesurant à la fois l’écart de taux de pérennité à trois ans des entreprises aidées et en suivant les volumes de capitaux déployés par les véhicules d’investissement bénéficiant de la garantie Bpifrance. L’objectif de sécurisation des approvisionnements dans les secteurs stratégiques et de soutien de l’emploi industriel est quantifié par le nombre d’emplois créés ou maintenus grâce aux dispositifs de relocalisations sectorielles ou territoriales. Le soutien des entreprises à l’export est examiné par l’intermédiaire du nombre de missions VIE engagées dans les PME et ETI et du taux d’impact en termes de courant d’affaire du chèque export. L’accompagnement des entreprises dans la transition numérique se fonde sur le rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 En visant presque exclusivement les dépenses au bénéfice des entreprises, les indicateurs de performance sont loin de couvrir l’ensemble des dépenses du programme. Il n’apparaît toutefois pas utile d’envisager la création de nouveaux indicateurs de performance, dès lors que le programme 363 (tout comme les deux autres) a vocation à être supprimé dans quelques années.
 
@@ -1024,14 +964,12 @@ Toutes les actions du programme sont concernées par le premier objectif de mise
 Le choix de construire l’indicateur budgétaire relatif à la mise à niveau numérique de la France sur l’indice d’intégration de la technologie numérique, développé par la Commission européenne et Eurostat, permet à la fois de faciliter la comparaison internationale et de relier l’action publique française avec la « boussole numérique », stratégie numérique européenne à horizon 2030. Ce choix soutient la limitation des indicateurs utilisés par les professionnels du secteur. Il contraint à suivre les évolutions de méthode mises en place afin d’affiner les projections de performance.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 63 -->
 
 La publication de cet indicateur est effectuée à l’automne de chaque année, dans le cadre de l’édition annuelle de l’'indice relatif à l'économie et à la société numériques (The Digital Economy and Society Index – DESI) et se fonde sur l’enquête annuelle INSEE/Eurostat réalisée auprès des entreprises de plus de 10 salariés. Le résultat de cet indicateur est donc disponible avant la fin de gestion.
 
 Le DESI 2021 positionne la France à la 19e place en matière d’intégration de la technologie numérique, alors qu’elle détenait la 11e place en 2020 et la 13e place en 2019. Ce résultat ramène presque la France à son classement de 2018 (20e). La cible présentée dans le projet annuel de performance pour 2021 était d’atteindre la 10e place. La prévision 2021 a été actualisée dans le projet annuel de performance pour 2022 pour cibler la 11ème position du classement, en raison d’un écart important à combler avec les titulaires des 10ème et 9ème rangs (Lituanie et République Tchèque respectivement). Le passage à la 10e place était envisagé pour 2022. Le décalage entre les prévisions et la réalité peut s’expliquer en partie par un changement de méthode de calcul. Il révèle toutefois la performance comparative des actions de nombreux États-membres concernant spécifiquement la numérisation de leurs PME durant la crise sanitaire.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ## III - Programme n°364 - Cohésion
 
@@ -1050,7 +988,6 @@ Certaines actions comportent des mesures relevant a priori davantage de dépense
 [^30]: 30 Cour des comptes, L’entretien des routes nationales et départementales, rapport public thématique, mars 2022. La Cour observe que « la question de la sécurité des ponts, sur laquelle plusieurs accidents dramatiques ont récemment attiré l’attention, illustre cette méconnaissance du réseau décentralisé : il aura fallu attendre le plan de relance de 2020 pour que l’État, constatant sa méconnaissance du nombre total de
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 65 -->
 
 La dotation complémentaire à France compétences (750 M€) vise quant à elle d’abord à compenser le déséquilibre de l’opérateur provoqué par la baisse des recettes du fait de la crise et la hausse des besoins de financement de l’apprentissage compte-tenu de la dynamique de ce dernier31. Les crédits de l’action 06 semblent en tout point correspondre à des contributions classiques de la France aux actions de coopération internationale, habituellement financées par les programmes relevant du ministère de l’Europe et des affaires étrangères.
 
@@ -1063,7 +1000,6 @@ Hétéroclite dans sa composition d’ensemble, le programme voit ses crédits c
 ponts à vérifier, décide de mettre en œuvre un programme national permettant le recensement et l’évaluation de l’état de ces ouvrages d’art dans les petites communes, ce qui ne peut constituer qu’une première étape ». 31 Voir notamment les notes d’analyse de la Cour sur l’exécution budgétaire de la mission Travail et emploi en 2020 et en 2021.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t200 pages=66 -->
 - **Titre** : Tableau n° 7 :  Répartition des crédits ouverts en LFI 2021, par action (en M€)
@@ -1092,7 +1028,6 @@ La dotation complémentaire octroyée à Pôle emploi (250 M€ en AE et CP) pou
 [^32]: 32 Pour l’emploi fait de ces crédits, qui permettent à Pôle emploi de financer des recrutements supplémentaires, voir les développements relatifs à l’opérateur dans la note d’analyse de la Cour des comptes sur l’exécution budgétaire (NEB) de la mission Travail et emploi en 2021.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 67 -->
 
 AE=CP) figure au titre 633. Il ne s’agit en effet pas d’une subvention pour charge de service public en tant que telle, l’aide de l’État consistant à rehausser les moyens dont l’opérateur dispose pour financer l’apprentissage.
 
@@ -1109,7 +1044,6 @@ Selon la direction du budget, le choix entre délégation de gestion directe et 
 [^33]: 33 Pour l’emploi fait de ces crédits, voir les développements dans la NEB 2021 Travail et emploi 34 Réponse au questionnaire de la Cour.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t188 pages=68 -->
 - **Titre** : Tableau n° 8 : Schéma de gestion du programme en 2021
@@ -1138,7 +1072,6 @@ Des conventions de délégation de gestion ont été signées dès le début de 
 En pratique, cette architecture a pu s’avérer difficile à mettre en œuvre quand des crédits délégués aux BOP du programme contribuaient à financer le renforcement d’actions financées par des programmes traditionnellement portés par d’autres missions du budget général. Tel a notamment été le cas pour le ministère des solidarités et de la santé (BOP DGCS, sur des champs voisins d’actions courantes) et le ministère chargé du logement (BOP Logement et crédits transférés sur le programme 135 pour accélérer les actions déjà engagées d’amélioration et d’humanisation des foyers de travailleurs migrants et centres d’hébergement d’urgence). Les difficultés les plus grandes ont cependant été rencontrées dans le champ de l’emploi et de la formation.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 69 -->
 
 ###### Une complexité de gestion particulièrement forte dans le champ de l’emploi et de la formation
 
@@ -1153,7 +1086,6 @@ La DGEFP a dû en parallèle assurer un suivi thématique spécifique au plan «
 Les crédits alloués aux contrats aidés émargent à la fois sur l’enveloppe socle, l’enveloppe de la stratégie pauvreté et celle du plan de relance. Un même contrat peut être imputé sur plusieurs enveloppes. Les Missions locales sont financées à la fois par l’enveloppe socle, l’enveloppe Plan de relance et l’enveloppe PIC. La DGEFP doit dans le même temps assurer un suivi spécifique des crédits des différents plans (plan 1 jeune 1 solution intégré, plan d’urgence, Stratégie Pauvreté, PIC, PNRR financé par crédits européens), ce qui l’oblige, en lien avec les opérateurs, à un exercice d’imputation précise des crédits parfois difficile.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ##### 2 - Neuf budgets opérationnels de programmes de dimensions très disparates
 
@@ -1174,7 +1106,6 @@ Le principe de l’auto-assurance a été mis en œuvre à l’échelle des mesu
 [^35]: 35 La répartition des crédits autorisés en LFI par BOP figure en annexe n°3. 36 Avis du CBCM auprès des ministères économiques et financiers en date du 27 avril 2021. 37 Les différentes décisions de prolongation sont retracées en annexe n°4. 38 Voir à ce sujet la note d’analyse de la Cour des comptes sur l’exécution budgétaire de la mission Plan d’urgence face à la crise sanitaire en 2021.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 71 -->
 
 Les documents budgétaires remis au Parlement ne font état que des mouvements opérés à l’échelle de la mission, alors même que les mouvements internes au programme portent sur des montants importants.
 
@@ -1187,7 +1118,6 @@ Les besoins supplémentaires ont été couverts par les redéploiements massifs 
 En cours de gestion, les ouvertures nettes de crédits se sont élevées à 6 094,28 M€ en AE et 2 723,4 M€ en CP, soit une augmentation de 51 % en AE et 24 % en CP par rapport aux crédits ouverts en LFI pour 2021. Cette augmentation résulte d’effets croisés :
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 - des transferts nets sortants d’un montant de 2 190,40 M€ en AE (2 607,3 M€ sortants et 416,9 M€ entrants) et 1 459,90 M€ en CP,
 
@@ -1208,7 +1138,6 @@ La LFI a ouvert 11 953,20 M€ en AE et 11 366,30 M€ en CP.
 Le programme a bénéficié de reports croisés de crédits 2020 non exécutés, à hauteur de 2 665,94 M€ en AE et 53,46 M€ en CP, en provenance des programmes 102 et 103. Ces crédits ont été fléchés en direction de dispositifs relevant du plan 1 jeune 1 solution, engagé dès la mi-2020 :
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 73 -->
 
 - l’aide exceptionnelle aux contrats de professionnalisation (230,94 M€ en AE),
 
@@ -1237,7 +1166,6 @@ Le décret n°2021-831 du 28 juin 2021 procède au transfert sortant de crédits
 [^39]: 39 Le détail des transferts réalisés figure en annexe n°6.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Enfin, le décret n° 2021-1509 du 19 novembre 2021 a procédé à des transferts sortants à hauteur de 422,23 M€ en AE et 294,13 M€ en CP, dont la très grande majorité (89,1 % en AE et 87,6 % en CP) l’a été au profit des programmes 102 et 103. Les autres transferts ont bénéficié au programme 135, ainsi qu’aux programmes 139 Enseignement privé et 141 Enseignement scolaire, qui ont notamment bénéficié de crédits de titre 2 de 4,7 M€ et 28,7 M€ (AE et CP) pour le financement des actions néo-bacheliers et cordées de la réussite (hors dispositif étudiants). Au titre enfin du programme 204 Santé publique et prévention, un transfert de 3 M€ en AE et CP a été opéré pour financer l’aide exceptionnelle à l’apprentissage dans la fonction publique hospitalière.
 
@@ -1260,7 +1188,6 @@ Les deux LFR ont ouvert un total de 5 268 M€ en AE et 4 140 M€ en CP :
 - 4 140 M€ en LFR 1 (en AE et CP), pour compenser l’avance faite sur l’action 01 Sauvegarde de l’emploi au profit du programme 356, pour financer le surcroît de dépenses d’activité partielle d’urgence. Calibrée selon une approche prudente, anticipant d’éventuelles nouvelles dépenses, cette ouverture est supérieure de 400 M€ à l’avance réelle au moment de l’examen du PLFR 1 (3,74 Md€) ;
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 75 -->
 
 - 1 488,98 M€ en AE uniquement, en LFR 2, destinés à rehausser les crédits de l’action 02 Jeunes relatifs aux aides exceptionnelles à l’alternance (notamment l’aide exceptionnelle aux contrats d’apprentissage, prolongée jusque mi-2022), dont le niveau d’exécution était significativement supérieur aux besoins ; à permettre l’engagement d’actions au titre du plan Avenir montagnes et à financer le soutien de l’État au titre des « manufactures de proximité » (plan tiers lieux).
 
@@ -1286,7 +1213,6 @@ Le taux d’exécution global du programme atteint 88,4 % en AE et 85,8 % en CP.
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 C’est sur les actions relatives à l’emploi et à la formation que l’écart entre les crédits consommés et les crédits ouverts en LFI est le plus important.
 
@@ -1313,7 +1239,6 @@ Durant l’instruction, la direction du budget, en tant que responsable de progr
 L’analyse des CP par BOP met en évidence un écart entre la répartition initiale des crédits figurée au DRICE, les délégations effectivement réalisées et l’exécution. L’écart est massif s’agissant du BOP
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 77 -->
 
 MTEI (+ 2 868,1 M€ en AE et + 2 374,2 M€ en CP), et s’explique notamment par les ouvertures de crédits en LFR 1. Des redéploiements ont également été opérés au bénéfice du BOP DGCS et du BOP DFAS, s’agissant du soutien aux associations d’aide aux grands marginaux et des dispositifs d’accompagnement des travailleurs handicapés.
 
@@ -1344,7 +1269,6 @@ Ces modalités de financement, non corrigées par le biais d’un transfert en g
 [^40]: 40 Voir à ce sujet la note d’analyse de la Cour des comptes sur l’exécution budgétaire en 2021 de la mission Plan d’urgence face à la crise sanitaire.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 LFR 1 (4,2Md€) auraient dû être ouverts sur le programme 356 et donner lieu à un versement à l’ASP reconstituant de facto la trésorerie constituée par le programme 364 à hauteur des crédits mobilisés pour l’activité partielle d’urgence.
 
@@ -1365,7 +1289,6 @@ La surexécution de la ligne AECA reflète donc à la fois le succès du disposi
 - soit en considérant que son coût correspond au niveau des crédits disponibles sur le P103. Dans ce cas la dépense sur le P364 aurait dû être réduite de 430 M€ (soit un montant légèrement supérieur aux 416,5 M€ transférés du P103 au P364 en fin de gestion). La limite de cette méthodologie résulte dans le fait que l’écart entre les crédits disponibles et l’exécution est diminué par la dynamique observée sur le volume de contrats d’apprentis qui engendre, sur le programme 103, des engagements et des paiements complémentaires au titre de l’AUEA du fait de la prise en charge des deuxièmes et troisièmes années d’aide versées dans ce cadre ;
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 79 -->
 
 - soit en considérant que l’intégralité des dépenses correspondant à l’AUEA aurait dû être prise en charge sur le P103 en 2021.
 
@@ -1392,7 +1315,6 @@ Les principales sous-exécutions constatées en CP, tous crédits confondus (dé
 - l’aide exceptionnelle aux contrats de professionnalisation (AE intégralement consommées, ce qui n’est pas le cas des CP : ‑97,2 M€),
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 - les mesures inscrites au PIC « obligation de formation des 16-18 ans » (-79,7 M€) et Cléa numérique (- 7,5 M€ en AE et ‑23,5 M€ en CP),
 
@@ -1409,7 +1331,6 @@ Sur les autres actions et BOP supports, on note deux sous-consommations importan
 Ces sous-consommations sont compensées par le profil de consommation particulièrement dynamique durant l’année des aides exceptionnelles à l’emploi, qui représentent 43 % des crédits consommés. Le recours à l’aide exceptionnelle à l’apprentissage s’est avéré très supérieur aux prévisions initiales, sous l’effet, notamment, des décisions de prolongation. Les taux d’exécution sont d’autant plus significatifs que des ouvertures massives de crédits ont été réalisées en cours de gestion, par redéploiements internes au programme, transfert du programme 103 et nouvelles autorisations d’engagement en LFR.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 81 -->
 
 <!-- tableau id=p081-t198 pages=81 -->
 - **Titre** : Tableau n° 12 :  Dépenses relatives aux aides exceptionnelles à l’emploi du programme 364 (BP MTEI)
@@ -1429,7 +1350,6 @@ Ces sous-consommations sont compensées par le profil de consommation particuli�
 À l’échelle plus large du plan « 1 jeune 1 solution », l’exécution des crédits du programme apparaît contrastée.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ###### L’exécution du plan « 1 jeune 1 solution »
 
@@ -1446,7 +1366,6 @@ Si la Cour rappelle que « le dimensionnement initial d’une réponse à une cr
 La mission Plan de relance a été explicitement créée dans une logique de centralisation des crédits du plan de relance, destinée à favoriser la visibilité, la lisibilité et le suivi des mesures. Le taux d’exécution des crédits du programme ne présume cependant pas de la consommation effective des crédits, en particulier quand ils ont été transférés ou délégués à un opérateur, ni de l’atteinte des objectifs physiques.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 83 -->
 
 a) La nécessité d’une prise en compte de l’exécution réelle des crédits
 
@@ -1476,7 +1395,6 @@ La réalisation du transfert ne présume par ailleurs pas du taux de consommatio
 Un double suivi de la consommation effective des crédits au regard de ceux ouverts en gestion est donc nécessaire. Il est complémentaire du suivi déjà opéré par la direction du budget, qui se limite aux crédits Plan de relance consommés sur les programmes de destination. Réalisé par la DGEFP, il permet d’opérer une distinction entre crédits socles et crédits transférés du P. 364, les transferts ayant été limités au niveau de la dépense anticipée sur ces programmes.  Il mériterait d’être généralisé à l’échelle du programme.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 b) L’enjeu de la trésorerie des opérateurs
 
@@ -1505,7 +1423,6 @@ La quasi-totalité de la contribution du BOP 0364-MENJ à l’Agence du service 
 S’agissant des opérateurs de compétences (Opco), mandatés par l’État pour assurer la gestion du FNE formation, un suivi ad hoc est régulièrement opéré par la DGEFP, par le biais d’une sollicitation spécifique de chaque opérateur.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 85 -->
 
 # Chapitre III
 
@@ -1520,7 +1437,6 @@ Cette possibilité a été mobilisée puisque tous les crédits non consommés e
 [^41]: 41 Reports de crédits de paiement limités au total des crédits ouverts par les lois de finances 2021.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : Crédits reportés de 2021 vers 2022 (AE et CP, en Md€)
 
@@ -1533,7 +1449,6 @@ Source : direction du budget, traitement Cour des comptes
 Les reports de crédits contribuent à limiter la portée de l’autorisation parlementaire accordée en début de gestion, car ils échappent au vote des deux assemblées, qui ne se prononcent que sur les crédits budgétaires ouverts en LFI. Ainsi, près d’un tiers des ressources allouées en 2022 à chaque programme de la mission sont issues de reports 2021. Cependant, s’agissant, comme rappelé au point 1.2.1, d’une mission non pérenne et à l’enveloppe budgétaire « fermée », cette pratique peut se comprendre. La Cour souligne néanmoins que ce mécanisme permettant de préserver l’ensemble des crédits non consommés d’une année sur l’autre, qui devrait être réservé à des actions ayant un impact réel sur la politique de relance, s’est aussi appliqué à des dispositifs portés par les programmes de la mission mais sans lien réel avec cet objectif (voir encadré supra Des dépenses parfois sans lien direct avec la notion de relance en partie 1.1.1)
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 87 -->
 
 ## II - Un profil de décaissement qui se décale au- delà de 2022
 
@@ -1542,7 +1457,6 @@ Le besoin en CP sur toute la durée de vie de la mission Plan de relance s’ét
 En 2021, 20,8 Md€ de CP ont été consommés, directement ou par l’intermédiaire de décrets de transfert ou de décrets de virement. Il reste donc 26,5 Md€ de CP à décaisser au cours des années 2022 et suivantes.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : État de la consommation des CP de la mission Plan de relance (en Md€)
 
@@ -1555,7 +1469,6 @@ En outre, cette montée en charge plus lente qu’initialement anticipé pourrai
 Enfin, l’objet même de la mission Plan de relance, soutenir des actions ponctuelles et circonscrites dans le temps, doit plaider pour ne plus ouvrir de nouvelles AE au-delà de la fin d’année 2022 et pour supprimer la mission le plus tôt possible après cette date. Elle a formulé une recommandation en ce sens dans sa communication à la commission des finances du Sénat sur la préparation et la mise en œuvre du Plan de relance42 : « pour la mission budgétaire Plan de relance, ne plus ouvrir d’autorisations d’engagement au-delà de fin 2022 ; prévoir sa suppression le plus tôt possible après cette date ».
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 89 -->
 
 ## III - Une information budgétaire à compléter
 
@@ -1570,14 +1483,12 @@ Recommandation n°  1 (DB) : Améliorer l’information budgétaire relative à 
 La Cour souligne également que les modalités de gestion spécifiques des programmes de la mission (plus de 90 % des dépenses intervenant par le biais de délégations de gestion – voir supra) ne permettent pas de disposer d’une visibilité quant au montant des crédits réellement consommés, seuls étant retracés les crédits mis à disposition au titre des différents programmes budgétaires porteurs des dépenses. Au sein de chaque programme destinataire, il conviendrait de pouvoir distinguer, au sein des crédits consommés, ceux issus des programmes de la mission 42 Cour des comptes, La préparation et la mise en œuvre du plan de relance, Communication à la commission des finances du Sénat au titre de l’article 58 2° de la loi organique du 1er août 2001 relative aux lois de finances, mars 2022.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Plan de relance et ceux initialement positionnés sur le programme. La Cour formule en ce sens une recommandation.
 
 Recommandation n°  2 (DB  et responsables des programmes concernés) : Préciser dans les PAP et les RAP de chaque programme recevant des crédits en provenance de la mission Plan de relance par le biais de décrets de transfert et de virement, la répartition, au sein des crédits consommés, entre crédits « ordinaires » et crédits issus de la mission Plan de relance.
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 91 -->
 
 ### Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1602,12 +1513,10 @@ Cour des comptes, Les universités à l’horizon 2030 : plus de libertés, plus
 Cour des comptes, Les finances publiques locales, fascicule 2, novembre 2021, disponible sur www.ccomptes.fr
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Cour des comptes, Le plan #1jeune1solution en faveur de l’emploi des jeunes, insertion au rapport public annuel 2022, disponible sur www.ccomptes.fr
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 93 -->
 
 ### Annexe n° 2 : : Contenu des actions du programme 363 Compétitivité
 
@@ -1636,7 +1545,6 @@ L’action 2 souveraineté technologique et résilience se décline en :
 -Soutien aux projets industriels et à l’approvisionnement dans cinq secteurs prioritaires (les produits de santé, les intrants critiques pour l’industrie, l’électronique, l’agroalimentaire et les télécommunications). Un soutien à l’investissement dans les secteurs critiques visant à renforcer la production nationale. Il prend la forme d’un soutien à l’investissement ainsi qu’un renforcement des outils capitalistiques ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 -Financement de l’année de la gastronomie.
 
@@ -1659,7 +1567,6 @@ o Mesures France Num et digitalisation des commerces: diagnostics numériques gr
 o Dispositif IA Booster proposait un dispositif d’audit et d’accompagnement des PME et ETI ayant acquis un premier niveau de maturité numérique pour mettre en place des solutions d’intelligence artificielle permettant de moderniser l’outil de production.
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 95 -->
 
 o Dispositif Industrie du futur incitant les PME et les ETI industrielles à investir dans les technologies innovantes, par l’octroi d’une subvention en cas d’investissement dans un bien affecté à une activité industrielle ;
 
@@ -1676,7 +1583,6 @@ o Le ministère de l’intérieur a reçu des crédits pour le maintien en condi
 o Le ministère de l’éducation nationale, de la jeunesse et des sports a reçu des crédits pour soutenir la continuité pédagogique et administrative de l’enseignement. La mesure Continuité pédagogique a fait l’objet d’un appel à projets « Pour un socle numérique dans les écoles élémentaires ».   La mesure touchant à la continuité administrative vise à la dotation d’infrastructures informatiques et de télécommunication ou de moyens de communication audiovisuelle et de services numériques applicatifs. Le ministère a reçu des crédits pour soutenir la transformation numérique des fédérations sportives. Deux appels à projets ont été ouverts : le premier pour soutenir le « développement des pratiques » afin de fidéliser les licenciés, numériser le management des organisations sportives et mutualiser de solutions numériques entre plusieurs fédérations ; le second « haute performance » pour permettre aux fédérations se doter de matériels connectés et de ressources humaines spécialisées ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 o Le ministère de l’enseignement supérieur a développé des actions soutenant l’hybridation des formations, la formation des enseignants aux usages du numérique ainsi que l’usage de « plateformes numériques dédiées à la formation. Un appel à projets « services numériques pour la vie étudiante » a été ouvert.
 
@@ -1697,7 +1603,6 @@ o Aide aux acteurs privés pour le secteur musical ;
 o Accompagnement du spectacle vivant subventionné, attribués aux structures labellisées et aux opérateurs (fonds propres, investissement), pour relancer la programmation des institutions et financer leur verdissement ;
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 97 -->
 
 − Soutien à l’emploi artistique et aux établissements artistiques d’enseignement supérieur pour la commande artistique pour les jeunes créateurs et la rénovation des écoles de l’enseignement supérieur culturel ;
 
@@ -1706,7 +1611,6 @@ o Accompagnement du spectacle vivant subventionné, attribués aux structures la
 La mesure 6 commandes militaires se traduit par des commandes aéronautiques destinées au ministère de l’intérieur, destinées à la gendarmerie nationale et à la sécurité civile.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 <!-- tableau id=p098-t246 pages=98 -->
 - **Titre** : Annexe n° 3 :  : Engagements financés par le programme 363 – Compétitivité à atteindre en 2022 pour soutenir la demande de remboursement 2022 du PNRR
@@ -1724,7 +1628,6 @@ La mesure 6 commandes militaires se traduit par des commandes aéronautiques des
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 99 -->
 
 <!-- tableau id=p099-t164 pages=99 -->
 | Culture (1 600 M€) | Investissement dans la filière presse | Achèvement de 6 actions |
@@ -1736,7 +1639,6 @@ La mesure 6 commandes militaires se traduit par des commandes aéronautiques des
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ### Annexe n° 4 : : Contenu des actions du programme 364 Cohésion et répartition des crédits
 
@@ -1757,7 +1659,6 @@ L’action 02 Jeunes, la plus importante en crédits budgétaires, comporte les 
 [^43]: 43 Cour des comptes, Préserver l’emploi : le ministère du travail face à la crise sanitaire, rapport public thématique, juillet 2021.
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 101 -->
 
 L’action 03-Handicap porte les crédits destinés à financer une nouvelle prime à l’embauche des travailleurs handicapés visant à réduire le coût des contrats signés entre le 1er septembre 2020 et le 28 février 2021 (terme initial) et le renforcement des dispositifs vers et dans l’emploi de ces personnes.
 
@@ -1782,7 +1683,6 @@ L’action 07-Cohésion territoriale traduit l’appui financier complémentaire
 - la rénovation des commerces de centre-ville, au travers de plusieurs dispositifs (création d’un fonds de déficit d’opérations d’aménagement commercial ; soutien à des actions collectives en faveur de l’économie de proximité ; prêt croissance pour les TPE ; aide au développement d’un tourisme durable ; développement et modernisation du réseau routier national et renforcement des ouvrages d’art (ponts notamment).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 L’action 08- Soutien aux personnes précaires porte les crédits de soutien exceptionnel aux associations de lutte contre la grande précarité, des mesures de développement et d’amélioration de l’hébergement d’urgence et de l’hébergement temporaire (dont la réhabilitation d’aires d’accueil de gens du voyage), et deux appels à manifestation d’intérêt relatifs aux grands précaires et aux « tiers-lieux alimentation ».
 
@@ -1809,7 +1709,6 @@ L’action 08- Soutien aux personnes précaires porte les crédits de soutien ex
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 103 -->
 
 ### Annexe n° 5 : : Décisions de prolongation des aides exceptionnelles à l’emploi financées par le programme 364 Cohésion
 
@@ -1828,7 +1727,6 @@ L’action 08- Soutien aux personnes précaires porte les crédits de soutien ex
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ### Annexe n° 6 : : Liste des transferts ayant concerné le programme 364 Cohésion
 
@@ -1849,7 +1747,6 @@ Un premier transfert sortant a été opéré par le décret n°2021-84 du 28 jan
 - 2 M€ en AE et 1 M€ en CP à destination du programme 231, au titre des cordées de la réussite des étudiants.
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 105 -->
 
 Le décret n°2021-831 du 28 juin 2021 procède au transfert sortant de crédits à hauteur de 33,59 M€ en AE et 30,83 M€ en CP bénéficiant principalement :
 
@@ -1878,12 +1775,10 @@ FNE formation et 3,1 M€ CP pour le dispositif emplois francs + ;
 Le même décret du 19 novembre 2021 procède à un transfert entrant du programme 103 vers le programme 364, d’un montant de 416,49 M€ en
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 AE. Réalisé en fin de gestion, ce transfert, financé par la sous-exécution des AE du programme 103 du fait du changement des modalités de gestion des aides à l’apprentissage.
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION PLAN DE RELANCE 107 -->
 
 ### Annexe n° 7 : : Programme 362 – Écologie ; Liste des mesures dont l’exécution n’amène pas de remarques significatives
 

@@ -72,7 +72,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - III - PROGRAMME N°350 – JEUX OLYMPIQUES ET PARALYMPIQUES 2024 — p. 53
@@ -114,7 +113,6 @@ Enfin, la loi de finances de fin de gestion a annulé 167,94 M€ en AE et 76,29
 Elle a également ouvert 0,5 M€ en AE et en CP sur le programme 385 – Jeux olympiques et paralympiques d’hiver 2030.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’exécution des crédits représente 96,1 % des AE et de 97,2 % des CP disponibles, et 85,2 % et 90,1 % des crédits ouverts en LFI. Les AE consommées à l’échelle de la mission sont en baisse de 149,8 M€ par rapport à 2024 ; les CP consommés ont diminué de -196,7 M€ par rapport aux CP consommés en 2024, en raison notamment de la fin de la période de préparation des Jeux olympiques et paralympiques : diminution des crédits du programme 350 – Jeux olympiques et paralympiques 2024 (- 88,29 M€ en CP) ; débasage des crédits exécutés en 2024 sur le programme 219 – Sport (- 66,2 M€ en CP) et versés au COJOP (- 59,9 M€ en CP). Le recentrage du Pass’Sport (- 42,9 M€ en CP) et la mise en extinction du service national universel (SNU, - 61 M€) ont également diminué les montants exécutés, en parallèle d’une amélioration du taux d’exécution du fait des mesures de régulation budgétaire. Néanmoins, la subvention pour charge de service public (SCSP) versée à l’agence du service civique (ASC) est en hausse de 130,85 M€ (en AE et en CP) par rapport à 2024, à la suite des efforts de mobilisation de la trésorerie de l’agence en 2024.
 
@@ -177,7 +175,6 @@ Les dépenses d’intervention (titre 6) de la mission représentent 38 % des CP
 Les crédits de personnel (titre 2) supportés par la mission Sport, jeunesse et vie associative comprennent d’une part les emplois de conseillers techniques et sportifs (CTS) relevant du programme 219 – Sport depuis 2020 et qui représentent 9,6 % des crédits de paiement exécutés en 2025 à l’échelle de la mission, et d’autre part les emplois des personnels encadrants des séjours de cohésion du SNU, qui sont portés par le programme 163 – Jeunesse et vie associative depuis l’exercice 2021, mais ne représentent en 2025 que 0,5 % des crédits de paiement exécutés sur ce programme. L’ensemble des dépenses de titre 2 portées par la mission correspond donc à 10,1 % des crédits de paiement exécutés (9,5 % en 2024). Toutefois s’ajoutent à celles-ci les dépenses correspondant à la masse salariale des opérateurs (63,2 M€ en 2025) et établissements publics (60,4 M€ pour les centres de ressources, d’expertise et de performance sportive - CREPS) de la mission. Enfin, la mission n’inclut pas les crédits de personnels (et de fonctionnement) des deux directions d’administration centrale et de leurs services déconcentrés, qui sont imputés sur le programme 214 – Soutien de la politique de l’éducation nationale de la mission Enseignement scolaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t136 pages=12 -->
 - **Titre** : Tableau n° 1 :  crédits ouverts en LFI pour 2025 à périmètre courant
@@ -296,7 +293,6 @@ En LFI 2025, les crédits se sont élevés à 1,57 Md€ en AE et 1,50 Md€ en 
 [^2]: 2 Amendement n°II-1163 présenté par le Gouvernement.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### A - Les hypothèses de budgétisation
 
@@ -355,7 +351,6 @@ Conformément à l’arrêté du 30 décembre 2024, la DAF du ministère de spor
 [^3]: 3 Comité national olympique et sportif français. 4 Comité paralympique et sportif français.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 350 – Jeux olympiques et paralympiques, respectivement les 4 février, 7 février et 4 février, une prévision des dépenses pour les crédits hors titre 2 (HT2) sur le premier trimestre 2025.
 
@@ -390,7 +385,6 @@ La mission Sport, jeunesse et vie associative a bénéficié d’un report de cr
 [^5]: 5 Il s’agit ici de la SOLIDEO Alpes 2030. 6 Idem. 7 Arrêté du 19 février 2025 portant report de crédits de fonds de concours.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Sport en AE et en CP d’une part, 4,95 M€ et 5,10 M€ respectivement en AE et en CP pour le programme 163 – Jeunesse et vie associative d’autre part, pour l’essentiel concernant le fonds « Participations financières privées ou publiques au financement d’actions en faveur de la vie associative » (4,79 M€ en AE et 4,82 M€ en CP).
 
@@ -445,7 +439,6 @@ La circulaire de la direction du budget a fixé le taux de mise en réserve pour
 [^13]: 13 Circulaire NOR BCPB2430981C du 22 novembre 2024 relative au lancement de la gestion budgétaire 2025 et mise en place de la réserve de précaution.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 S’agissant du T2, la réserve a été intégralement dégelée lors des opérations de préliquidation de la paie en décembre. S’agissant du HT2, le décret du 25 avril 2025 a conduit, pour le HT2, à l’annulation de la totalité de la réserve en AE sur le programme 219 – Sport et de 39,70 M€ sur la réserve en AE du programme 163 – Jeunesse et vie associative (dont le solde s’élevait alors à 5 M€), de la totalité de la réserve en CP des différents programmes de la mission, hormis sur le programme 385 – Jeux olympiques et paralympiques d’hiver 2030 (0,4 M€ de réserve en CP).
 
@@ -524,7 +517,6 @@ Aucune loi de finances rectificative n’est intervenue en 2025. La loi de finan
 - 2,5 M€ en AE et 21,89 M€ en CP de crédits HT2 sur le programme 350 – Jeux olympiques et paralympiques 2024.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### E - Les rétablissements de crédits
 
@@ -581,7 +573,6 @@ Le décret n°2024-1253 du 30 décembre 2024 reconduit les crédits de la LFI 20
 [^15]: 15 Le rythme de consommation du programme 350 – Jeux olympiques et paralympiques 2024 en juin 2025 est calculé sur la base de l’exécution de novembre 2025 (17,26 M€ en CP) correspondant à la subvention 2025 versée par l’État à la SOLIDEO, avant le rétablissement de crédits intervenu en décembre 2025 à l’origine du solde négatif (-12,19 M€ en CP) du programme 350 en fin de gestion.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La période des services votés a duré six semaines et s’est traduite par un décalage de la dépense dans le temps. Le niveau de consommation par rapport à 2024 a été rattrapé dès le mois de juin 2025. Le programme 163 – Jeunesse et vie associative, qui représentait, au mois de juin 2025, 65 % des crédits exécutés de la mission, a retrouvé un niveau d’exécution quasi-équivalent. La proportion de crédits exécutés sur le programme 219 – Sport en juin 2025 (45 %) était plus élevée que celle constatée en juin 2024 (41 %). Enfin, concernant le programme 350 – Jeux olympiques et paralympiques 2024, la comparaison entre 2024, année des Jeux, et l’année 2025, correspondant à une diminution importante des crédits ouverts en LFI, n’est pas pertinente.
 
@@ -649,7 +640,6 @@ Le taux d’exécution des crédits est de 96,9 % en AE et 98,3 % en CP par rapp
 [^16]: 16 En 2024, le taux de consommation était de 95,6 et 88,2 % respectivement pour les AE et CP disponibles. 17 En 2024, le taux de consommation était de 86,3 et 85,5 % respectivement des AE et CP ouverts en LFI. 18 Dans le cadre du Plan de relance l’État a mis en place le dispositif « FONJEP Jeunes » pour permettre le soutien de postes jeunes au sein d’associations sous forme d’une aide de 7 164 € attribuée chaque année sur une durée de 3 ans, pour le recrutement d’une personne âgée de 18 à 30 ans. Créé en 2021, ce dispositif a été renouvelé en 2022.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 b) Le programme 219 – Sport
 
@@ -750,7 +740,6 @@ Source : Cour des comptes
 Depuis 2023, la progression de la dépense exécutée est moindre par rapport à la trajectoire observée les années précédentes, et en baisse depuis 2024. Cette évolution résulte de la livraison des équipements supervisés par la SOLIDEO et la fin de la SCSP versée au COJOP, le recentrage de dispositifs de la mission (Pass’Sport) ou leur mise en extinction (SNU), l’achèvement des mesures de soutien exceptionnel adoptées en réponse à la crise sanitaire (compensation billetterie, plan de relance), l’échelonnement dans le temps du versement à l’ANS des crédits du plan 5 000 terrains de sport et les annulations des crédits du plan 5 000 équipements – « Génération 2024 », et le débasage en 2025 des dépenses liées à l’organisation des Jeux olympiques et paralympiques de Paris 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : évolution des dépenses 2020-2025 (AE et CP en Md€)
 
@@ -852,7 +841,6 @@ Dans le périmètre du T2 du programme 219 – Sport, il convient également de 
 [^19]: 19 Jusqu’en 2019, les crédits de personnel et de fonctionnement concourant à la mise en œuvre de la politique publique du sport, de la jeunesse et de la vie associative étaient regroupés au sein du programme 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative et faisaient l’objet de déversements pour les personnels mettant en œuvre les politiques de la mission Sport jeunesse et vie associative. 20 Le RIFSEEP pour les personnels techniques et pédagogiques (PTP) a été mise en œuvre par la DS, conformément aux dispositions de la circulaire du 10 novembre 2023. Il était prévu une mise en œuvre de 2023 à 2025. Tous les PTP qui exercent des missions de CTS au sein de fédérations doivent être bénéficiaires d’une revalorisation de leur régime indemnitaire, y compris, les agents détachés sur contrats (directeurs techniques nationaux et entraineurs nationaux). 21 Note n° 167 en date du 10 octobre 2025.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le plafond d’emplois fixé en LFI 2025 pour le programme 219 – Sport s’élevait à 1 442 ETPT, un niveau identique à 2023 et 2024. Il a été exécuté à hauteur de 1 417 ETPT, soit une sous-consommation de 25 ETPT. La mise en œuvre du schéma d’emplois, autorisé en LFI 2025, s’est traduite par un solde négatif des entrées et des sorties de 11 ETP. Cette sous-consommation s’explique principalement par des décalages de recrutements (gel des recrutements durant la période des services votés, évolution des gouvernances et restructurations internes des fédérations suite aux élections intervenues fin 2024, 15 recrutements prévus en 2025 décalés en 2026, etc.) ; ainsi que des moratoires sur la gestion de CTS (recrutements) instaurés par la direction des sports (DS), au regard de difficultés rencontrées par certaines fédérations.
 
@@ -928,7 +916,6 @@ Pour le programme 219 – Sport, les dépenses de fonctionnement s’élèvent �
 Les dépenses d’intervention (titre 6) ont représenté 512,7 M€ en 2025, soit 38 % des crédits consommés de la mission, en baisse par rapport aux années précédentes (53 % en 2023 et 48,5 % en 2024). Ces crédits diminuent de 31,7 % par rapport à 2024 (- 237,5 M€), marquant une inversion de la dynamique observée depuis plusieurs exercices. Les crédits consommés en 2025 sont inférieurs à ceux de l’année 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les dépenses d’intervention ont connu entre 2017 et 2022 une hausse régulière consécutive à la forte montée en charge du programme 350 – Jeux olympiques et paralympiques 2024 et des dispositifs en charge de la jeunesse et vie associative, ainsi que des transferts de dispositifs du centre national pour le développement du sport (CNDS) vers le programme 219 – Sport en 2018. Les exercices 2020 à 2022 ont par ailleurs été marqués par d’importantes mesures de soutien face à la crise sanitaire.
 
@@ -981,7 +968,6 @@ Elles sont réparties entre le programme 219 – Sport (6,28 M€), le programme
 [^23]: 23 Les dépenses d’intervention en CP s’élèvent en 2024 à 76,7 M€ et en 2025 à 35,5 M€ soit une baisse de 41,2 M€. Le montant exécuté en 2025 tient compte, pour 2,3 M€, de paiements correspondant à la finalisation de la campagne 2024. La différence d’exécution entre la campagne 2024 et 2025 s’élève à 45,8 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : Tableau n° 8 :  dépenses d’investissement et d’opérations financières (en M€)
@@ -1074,7 +1060,6 @@ Les restes à payer du programme 385 – Jeux olympiques et paralympiques d’hi
 [^25]: 25 Le RAP Sport, jeunesse et vie associative 2025 ne reprend pas les montants des restes à payer des deux plans d’équipements sportifs. 26 Le RAP Sport, jeunesse et vie associative 2025 considère ce solde comme un reste à payer théorique.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t136 pages=38 -->
 - **Titre** : Tableau n° 10 :  montants des AE non engagés (en €)
@@ -1117,7 +1102,6 @@ Le paiement de l’indemnité allouée aux volontaires et des aides versées aux
 En 2025, l’objectif de volontaires en service civique, maintenu à 150 000 au stade de la LFI (chiffrage correspondant à l’objectif fixé depuis 2023), a été abaissé à 135 000 à la suite du décret d’annulation du 25 avril. Cet arbitrage tenait compte de l’augmentation de 60,6 M€ de l’enveloppe votée en LFI 2025 par rapport à la LFI 2024 : en effet, l’objectif retenu en LFI était de maintenir la cible, en nombre de jeunes, dans le contexte où l’excès de trésorerie de l’ASC avait été résorbé en 2024, notamment du fait des annulations (100 M€) en gestion en 2024. Le PLF envisageait ainsi initialement un rebasage de 81,2 M€ afin d’atteindre la cible. Ont suivi en avril l’annulation de 26,4 M€ en AE et 31,4 M€ en CP (soit la totalité de la réserve en CP et un solde de 5 M€ sur la réserve en AE) et un surgel de 45,6 M€ en AE et en CP (portant à 50,6 M€ en AE et 45,6 M€ en CP le montant de crédits gelés). Au second semestre, plusieurs dégels ont été arbitrés entre octobre et novembre 2025 (14,7 M€ en AE et 28,7 M€ en CP au total), ainsi qu’un surgel de 0,5 M€ en AE et en CP puis de 15 M€ en parallèle de l’annulation de crédits au moment de la LFG (à hauteur de 21 M€ en AE et 2 M€ en CP sur le service civique). Le RPROG indique que des crédits ont par ailleurs été mobilisés sur le reste du programme pour augmenter les crédits disponibles pour l’ASC, notamment 2 M€ en parallèle du dégel de 15 M€ en fin de gestion. L’exécution de la subvention pour charge de services publics (SCSP) de l’agence s’élève à 544,6 M€ en AE et CP (413,7 M€ en 2024 en AE et en CP), soit 94 % des crédits ouverts en LFI 2025 (579,4 M€ en AE et en CP).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’objectif du nombre de volontaires a été atteint et dépassé en 2025 avec 136 200 jeunes en service civique. En 2024, la cible avait été globalement atteinte avec 149 878 jeunes (148 700 en 2023). Au stade du PLF 2026, la cible envisagée était en baisse (110 000 jeunes) et atteignait finalement 135 000 jeunes en LFI 2026 selon le ministère chargé du budget.
 
@@ -1154,7 +1138,6 @@ Créé par l’article 39 de la loi du 8 août 2016 relative au travail, à la m
 [^28]: 28 Décret n° 2025-1050 du 3 novembre 2025 modifiant le décret no 2014-133 du 17 février 2014 modifié fixant l’organisation de l’administration centrale des ministères de l’éducation nationale, de la jeunesse et des sports et de l’enseignement supérieur et de la recherche. 29 Article L. 5151-5 du code du travail. 30 Article D. 5151-14 du code du travail.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Ce dispositif fait l’objet d’une sous-exécution budgétaire récurrente, du fait d’un taux de recours des bénéficiaires largement inférieur aux prévisions.
 
@@ -1193,7 +1176,6 @@ Enfin, l’objectif 3 « renforcer le contrôle et le suivi des risques au sein 
 [^35]: 35 Le sous-indicateur 2.1.1 était précédemment la « proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La maquette de performance du programme 163 – Jeunesse et vie associative est composée d’indicateurs de suivi et non de moyens, qui n’ont, selon le secrétariat général, « pas d’impact direct sur la budgétisation » et visent à informer sur la mise en œuvre des politiques publiques portées par le programme.
 
@@ -1240,7 +1222,6 @@ Ce dispositif a été mis en œuvre dans l’urgence en 2021, avec des résultat
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La LFI 2025 a initialement ouvert des crédits à hauteur de 74,95 M€ en AE et CP soit –-12 % par rapport à la LFI 2024. Les crédits disponibles suite aux arbitrages rendus (annulation de crédits, transferts, ajustements internes et LFG) se sont élevés à 41 M€ en AE et 37,06 M€ en CP. La consommation de crédits en 2025 a atteint 36,89 M€ en AE et 36,7 M€ en CP soit une baisse de 53,9 % par rapport à l’exécution de CP en 2024. Le taux de consommation des CP par rapport à la LFI 2025 est de 49 % et par rapport aux crédits disponibles de 99 %.
 
@@ -1273,7 +1254,6 @@ Annoncé par le Président de la République le 14 octobre 2021, ce plan visait 
 37Décret n° 2021-1108 du 23 août 2021 modifiant le décret n° 2020-1571 du 11 décembre 2020. 38Décret n° 2023-388 du 22 mai 2023. 39296 au titre des deux premières périodes, et 36 pour la troisième. 40157 dossiers sur les 239 correspondant aux deux premières périodes.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le plan 5 000 équipements - « Génération 2024 »
 
@@ -1338,7 +1318,6 @@ La loi du 23 octobre 2006 portant diverses dispositions relatives aux arbitres a
 Cette mesure visait à mieux reconnaître l’exercice non professionnel de l’activité d’arbitrage et à juguler la crise des vocations arbitrales. Initialement conçue comme un dispositif d’exonération de charges sociales non compensé par le budget de l’État puisque distincte des mesures relevant des politiques de dynamisation de l’emploi, elle fait depuis 2017 l’objet d’une demande de compensation de la part de la direction de la sécurité sociale (DSS) en cohérence avec les conclusions du rapport conjoint de l’IGAS et de l’IGF de juin 2015, établi dans le cadre de la revue de dépenses sur les exonérations et exemptions de cotisations sociales patronales. L'activité arbitrale ne relevant pas d’une situation salariale, en raison de la nécessaire indépendance de cette fonction, les indemnités versées le sont en dehors du système déclaratif général.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 L’enjeu consiste donc à disposer d’une évaluation partagée entre l’ACOSS et l’État du montant
 
@@ -1385,7 +1364,6 @@ Depuis la mise en œuvre de la LOLF en 2006 le nombre d’objectifs du programme
 Concernant l’objectif 1 « réduire les inégalités d'accès à la pratique sportive et promouvoir l'insertion du sport dans les différentes politiques publiques », les niveaux de réalisation des deux indicateurs connaissent en 2025 pour leur majorité une hausse par rapport à 2024 tout en demeurant pour la plupart inférieurs aux cibles fixées44. La « pratique sportive des publics prioritaires » est en progression pour l’ensemble des catégories hors les jeunes (séniors, femmes, clubs accueillant des personnes en situation de handicap (PSH), et les clubs partenaires des missions sport santé), et deux publics dont les montants ne sont pas renseignés (QPV et ZRR). La « proportion de crédits déconcentrés de l’ANS affectée aux publics, territoires ou thématiques prioritaires » augmente pour les publics (PSH, femmes) et les territoires (socialement défavorisés). Concernant les thématiques prioritaires, elle est en hausse (professionnalisation du mouvements sportif) ou en baisse (sport santé). En revanche ces sous-indicateurs sont inférieurs aux cibles.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’objectif 2, « promouvoir la rigueur et l’efficacité financière des fédérations sportives » affiche une dégradation concernant les deux sous-indicateurs : le nombre de fédérations « en situation financière fragile », qui passe de deux à neuf entre 2024 et 2025 pour une cible fixée à troisen 2025 ; le nombre de fédérations « présentant une situation financière dégradée » augmente de quatre à six fédérations, au dessus de la cible fixée en 2025. Le sous-indicateur portant sur le nombre de fédérations « présentant un taux d’autofinancement inférieur à 50 % » diminue de deux à une fédération entre 2024 et 2025, au même niveau que la cible fixée en 2025. Le nombre de fédérations « présentant un taux d’autofinancement supérieur à 80 % » reste stable (82 fédérations) entre 2024 et 2025, dépassant ainsi la cible de 75 fédérations sportives dont 20% ou moins des ressources proviennent de subventions de l’ANS.
 
@@ -1422,7 +1400,6 @@ Les financements publics de la SOLIDEO sont assurés aux deux-tiers par l’Éta
 [^47]: 47 Les titulaires d’un des diplômes délivrés par les services déconcentrés jeunesse et sport sont interrogés. 48 - contribuer au rayonnement de la France, notamment par la performance des sportives et sportifs français dans la continuité des résultats obtenus lors des JOP 2024 ; - faire de la France une nation sportive en remettant le sport au cœur de la société, notamment en renforçant la pratique, particulièrement auprès des publics qui en sont éloignés et en assurant le développement du sport santé ; - renforcer notre modèle sportif en continuant notamment de promouvoir la rigueur financière des fédérations sportives 49 Il s’agit des indicateurs relatifs à la pratique sportive des publics prioritaires et au rang sportif de la France. 50 Décret n°2025-1077 du 12 novembre 2025 relatif à l’établissement public Grand Paris Aménagement et à l’établissement public Société de livraison des ouvrages olympiques, mettant en œuvre les dispositions de l'article 53 de la loi n° 2017-257 du 28 février 2017.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Après plusieurs révisions à la hausse pour tenir compte notamment de l’inflation51, de la prise en charge par l’État de 5 M€ pour le financement des voies, itinéraires, et parcours olympiques et paralympiques (décision du conseil d’administration du 19 juillet 2023), et l’augmentation de la masse salariale (après les augmentations décidées en 2021 2022, et 2023), un arbitrage rendu en mai 2024 a conduit à diminuer de 29,9 M€ la SCSP de la SOLIDEO sur cet exercice, dans un contexte de finalisation de la préparation des Jeux et d’augmentation de la contribution de l’État au COJOP.
 
@@ -1470,7 +1447,6 @@ Le COJOP 2030 est une association loi 1901 dont les statuts ont été signés pa
 La SOLIDEO Alpes 2030 est un établissement public industriel et commercial de l’État créé par le décret n° 2025-119 du 10 février 2025 portant création de l'établissement public Société de livraison des ouvrages olympiques Alpes 2030, placée sous la tutelle conjointe des ministres chargés des sports, de l'urbanisme et du budget. Elle a la responsabilité de la livraison de l'ensemble des ouvrages et de la réalisation de l'ensemble des opérations d'aménagement nécessaires à l'organisation des jeux Olympiques et Paralympiques d'Hiver des Alpes Françaises 2030. L'établissement a également pour mission de veiller à la destination de ces ouvrages et de ces opérations à l'issue des Jeux.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### A - Des crédits essentiellement destinés à la SOLIDEO Alpes 2030 en 2025
 
@@ -1544,7 +1520,6 @@ Malgré les recommandations réitérées de la Cour, cet enjeu majeur de la miss
 [^55]: 55 Les CP consommés en 2024 représentent 1 547,64 M€, cf. Analyse de l'exécution budgétaire 2024, Mission "Sports, jeunesse et vie associative", Cour des comptes.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 #### A - Une augmentation de 75 % du coût des dépenses fiscales de la mission en dix ans
 
@@ -1616,7 +1591,6 @@ Les programmes 350 – Jeux olympiques et paralympiques 2024 et 385 – Jeux oly
 [^58]: 58 Est considérée comme non chiffrable avec un nombre de bénéficiaires indéterminé : Déduction des dépenses exposées par les sportifs en vue de l’obtention d’un diplôme ou d’une qualification pour leur qualification ou conversion professionnelle.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t136 pages=62 -->
 - **Titre** : Tableau n° 15 : coût budgétaire des dépenses fiscales rattachées depuis 2014 (M€)
@@ -1673,7 +1647,6 @@ Plus particulièrement, le scénario 1 élaboré par la mission, représentant u
 [^59]: 59 Créée par la LFR pour 2014, elle est codifiée au 3ème paragraphe de l'article 1655 septies du code général des impôts. Les compétitions pouvant bénéficier des exonérations fiscales sont celles dont la décision d'attribution à la France est intervenue avant le 31 décembre 2017. Par ailleurs, le décret n° 2015-910 du 23 juillet 2015 modifié intègre à la liste des bénéficiaires les organisateurs des Jeux olympiques et paralympiques de Paris 2024 ainsi que ceux de l’édition des Jeux d’hiver 2030 dans les Alpes françaises. 60 Cour des comptes, Les Jeux olympiques et paralympiques de Paris 2024 , septembre 2025. 61 Dans le cadre du PLF 2025, le ministère des sports avait proposé un crédit d’impôt pour les dépenses en sponsoring sportif en faveur du sport féminin (coût estimé 45 M€) ainsi qu’une réduction du taux de TVA sur les activités sportives marchandes (le manque à gagner consécutif à la baisse de la TVA s’élèverait à 583 M€ ; l’évolution à la baisse du taux de TVA aurait mécaniquement un effet sur la fiscalité notamment l’augmentation de l’impôt sur les bénéfices, en générant une augmentation des recettes et des bénéfices. Le manque à gagner serait estimé à 463 M€).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Le Conseil des prélèvements obligatoires dans un de ses rapports sur l’imposition des revenus des particuliers propose des pistes de diminution des dépenses fiscales et recommande de « ramener le taux de la réduction d’impôt sur les dons de 66 % à 50 % de la valeur des dons versés et combiner cette réduction d’avantage avec le versement d’une subvention publique modulée en fonction du montant des dons reçus de personnes physiques résidentes n’ayant pas bénéficié d’une réduction d’impôt »62.
 
@@ -1736,7 +1709,6 @@ Outre les taxes qui lui sont affectées (rendement net de 214,29 M€, en augmen
 En LFI 2025, les SCSP des opérateurs du programme 219 – Sport hors ANS se sont élevées à 50,18 M€ dont 1,33 M€ de réserve initiale. En exécution, sur la période 2019-2025, les SCSP des opérateurs du programme 219 – Sport hors ANS ont augmenté de 14 %, passant de 42,75 M€ à 48,62 M€. L’augmentation de la masse salariale au cours de la période est de 9 %, atteignant 40,26 M€ en 2025.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t189 pages=66 -->
 - **Titre** : Tableau n° 17 :  subventions des opérateurs du programme 219 – Sport, hors ANS (en M€)
@@ -1816,14 +1788,12 @@ Le produit plafonné de ces deux taxes s’élevait à 214,3 M€ (après prél�
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- p. 67 -->
 
 [^65]: 65 Hors données concernant la Solideo 2030, non disponibles. 66 Le plafond était de 34,6 M€ en 2024.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après données SG et RPROG
 
@@ -1860,7 +1830,6 @@ FEJ
 Source : Cour des comptes
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t069 pages=70 -->
 |  |

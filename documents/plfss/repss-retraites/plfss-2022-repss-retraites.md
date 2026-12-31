@@ -87,7 +87,6 @@ L'article L0111-4 du code de la sécurité sociale prévoit que « sont jointes 
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: Sommaire -->
 
 <!-- sommaire -->
   - 2.5. Réduire l’écart de pension entre femmes et hommes — p. 94
@@ -128,7 +127,6 @@ Le système de retraites est sensible aux évolutions socio-démographiques, com
 D’abord, dans l’objectif de garantir la pérennité financière du système de retraite à long terme et en tenant compte des gains d’espérance de vie, plusieurs mesures ont cherché à décaler les départs à la retraite. En 2010, l’âge légal de départ en retraite a été relevé à 62 ans, sauf dispositions particulières pour certaines catégories d’assurés, tandis que l’âge d’atteinte automatique du taux plein a progressivement été porté à 67 ans. La réforme de 2014, a augmenté la durée d’assurance requise pour un départ en retraite à taux plein à raison d’un trimestre toutes les trois générations. La durée d’assurance requise est ainsi portée à 43 ans pour les générations 1973 et suivantes. De plus, de nouvelles ressources ont été mobilisées : transfert de recettes fiscales nouvelles et augmentation entre 2014 et 2017 des cotisations salariales et patronales vieillesse, de 0,3 point chacune. Enfin, plusieurs dispositions ont ralenti le dynamisme des montants de pension : décalage de la date de revalorisation des retraites d’avril à octobre en 2014 puis d’octobre à janvier dans le cadre de la LFSS pour 2018, et revalorisation « maîtrisée » des prestations sociales dont les pensions de retraite à hauteur de 0,3 % en 2019. La LFSS pour 2020 a maintenu une sous-indexation (+0,3 %) pour un quart des pensions perçues par des retraités percevant une retraite globale supérieure à 2 014 € brut. Elle a indexé sur l’inflation (+1 % au 1er janvier 2020) les pensions inférieures ou égales à 2 000 €. Ces mesures de rééquilibrage financier ont été accompagnées de dispositions visant à accroître le caractère solidaire du système de retraite. Un dispositif de reconnaissance des carrières pénibles est mis en place par la loi retraite de 2014, permettant notamment aux salariés concernés de bénéficier de majorations de durée d’assurance et ainsi d’anticiper leur départ à la retraite à taux plein. Ce dispositif a été simplifié, le nombre de critères de pénibilité étant diminué de 10 à 6, afin de faciliter son application effective par les entreprises. Désormais intitulé « compte professionnel de prévention », il est entré pleinement en vigueur à compter de début 2018. En outre, les dispositifs de retraite anticipée pour longue carrière, mis en place depuis 2004 pour les personnes ayant débuté tôt leur parcours professionnel, ont été assouplis à plusieurs reprises. Ils concernent en 2020 près d’un nouveau retraité sur quatre (indicateur n°1-16-1). Afin de réduire la pauvreté des personnes âgées, le montant plafond de l’allocation de solidarité aux personnes âgées (ASPA ou « minimum vieillesse ») a été revalorisé de 10 % entre 2018 et 2020, et atteint 906 € par mois pour une personne seule depuis début 2021 (indicateur n°1-13). De plus, la LFSS pour 2020 a simplifié la transition vers la retraite des bénéficiaires de minima sociaux (AAH et RSA) afin d’éviter une rupture de ressources pour ces assurés. Enfin, des mesures de simplification ont été mises en œuvre afin d’améliorer la lisibilité du système de retraites. Depuis le 1er juillet 2017, les assurés affiliés à plusieurs régimes servant des pensions de retraite selon les mêmes règles (régimes alignés : Cnav, ex-RSI et MSA salariés) bénéficient d’une « liquidation unique » de leur pension de base, celle-ci étant calculée comme s’ils n’avaient relevé que d’un seul régime. Annoncée en 2017, la suppression du RSI est actée à l’article 15 de la LFSS pour 2018. Ainsi, depuis janvier 2020, la sécurité sociale pour les indépendants est intégrée au sein du régime général. Un droit à l’information retraite est mis en place en 2003, et confié au groupement d’intérêt public « info-retraite », afin que chaque assuré dispose, tout au long de sa carrière et au moment de la préparation de son départ à la retraite, d'une vision consolidée de ses droits acquis et d'une évaluation de son futur montant de retraite. De plus, depuis le 13 octobre 2016, un nouveau compte personnel retraite est accessible à tous1. Cette plateforme communique les droits à la retraite (période validée, date éventuelle de départ à taux plein, etc.), les différents interlocuteurs (régimes et caisses de retraite) et permet de mieux comprendre les spécificités de chaque régime de retraite. En parallèle, les procédures de demande de retraite se simplifient, avec la mise en place d’une demande unique inter-régimes de retraite en ligne depuis mars 2019, étendue à la réversion en juillet 2020. Dans le contexte de crise économique et sanitaire, les salariés en activité partielle ont bénéficié en 2020 d’une mesure nouvelle (loi du 17 juin 2020) visant à comptabiliser les périodes d’activité partielle au titre de la retraite de base (le régime complémentaire Agirc-Arrco prévoyant l’affectation de points au titre de l’activité partielle). La suite de cette synthèse revient sur les résultats obtenus au regard des quatre grands objectifs retenus dans ce rapport pour le système de retraites. Objectif n°1 : Assurer un niveau de vie adapté aux retraités et garantir la solidarité entre retraités
 
 <!-- p. 8 -->
-<!-- entete-page: SYNTHESE -->
 
 Les objectifs du système de retraite français par répartition sont notamment de garantir un niveau de vie satisfaisant aux retraités et de veiller à la solidarité entre eux.
 
@@ -182,7 +180,6 @@ Ratio (1) / (2) Niveau de vie médian des retraités  (1) Niveau de vie médian 
 Outre son rôle de remplacement des revenus d’activité, le système de retraites assure également une solidarité entre retraités, en particulier en faveur de ceux aux ressources les plus faibles. En 2019, la proportion de retraités disposant de revenus inférieurs au seuil de pauvreté était de 9,5 %, soit à un niveau inférieur à celui observé pour l'ensemble de la population (14,6 %). Cet écart se réduit de nouveau en 2019, après être resté quasi constant entre 2012 et 2017. En 2019, le taux de pauvreté des retraités augmente de 0,8 point, tandis que celui de l’ensemble de la population diminue légèrement (-0,2 point). Les retraités les plus âgés, parmi lesquels les femmes sont surreprésentées, sont également plus pauvres, du fait de carrières moins favorables et d’une revalorisation de leur pension indexée sur les prix. En 2019, le taux de pauvreté augmente dans des proportions similaires pour les femmes (+0,9 point) et pour les hommes (+0,8 point) (indicateur n°1-1). L’ASPA constitue le principal instrument pour réduire la pauvreté des personnes âgées. Elle concerne 601 000 retraités en 2019 (indicateur n°1-13). Le nombre de bénéficiaires progresse depuis 2017 (+3 % en 2018 et +6 % en 2019) après plusieurs années de diminution régulière. La revalorisation du montant de l’ASPA et des plafonds de ressources correspondants a en effet entraîné une augmentation du nombre de personnes qui y sont éligibles. La baisse des années antérieures s’expliquait quant à elle par l’arrivée à la retraite de cohortes validant des droits à la retraite en constante augmentation, notamment parmi les femmes, et, plus mécaniquement, par le recul de l’âge légal de départ à la retraite (réforme de 2010) qui a limité le nombre de nouveaux retraités.
 
 <!-- p. 9 -->
-<!-- entete-page: SYNTHESE -->
 
 Les minima de pension (minimum contributif, minimum garanti et pension minimale de référence) permettent de majorer le montant de la retraite servie aux assurés qui réunissent les conditions nécessaires pour bénéficier d’une retraite à taux plein mais dont le montant est faible en raison d’une carrière salariale modeste. Le système de retraites réduit en partie les écarts de carrière femmes-hommes et prend en compte les carrières longues
 
@@ -259,7 +256,6 @@ La création à l’automne 2016 d’un compte personnel de retraite en ligne, t
 L’orientation retenue dans les réformes des retraites mises en œuvre au cours des vingt dernières années a consisté à privilégier, parmi les paramètres permettant d’atteindre l’équilibre financier à moyen et long terme, le levier de l’élévation de la durée effective d’activité des générations successives d’actifs. La durée de cotisation requise pour bénéficier d’une retraite à taux plein est progressivement portée à 43 années pour les générations 1973 et suivantes, afin de tenir compte des gains d’espérance de vie à 60 ans. Le report à 62 ans de l’âge minimum du départ en retraite, sauf dispositions particulières en faveur de certaines catégories d’assurés (cf. supra), est effectif pour toutes les générations depuis 2017, et le report à 67 ans de l’âge permettant de bénéficier d’une pension à taux plein sans condition de durée de cotisation sera achevé à l’horizon 2022. La réforme a été transposée aux régimes spéciaux, avec un calendrier particulier. Une augmentation de la durée d’activité liée à l’évolution des paramètres réglementaires (âge, durée) et aux dispositifs incitant à la prolongation de l’activité
 
 <!-- p. 10 -->
-<!-- entete-page: SYNTHESE -->
 
 Depuis 2010, l’augmentation de l’âge moyen de départ en retraite, masquée auparavant par le déploiement des dispositifs de départs anticipés et des effets de composition démographique, est désormais visible : au régime général, il s’établit à 62,8 ans en 2021 (soit un an de plus qu’en 2010) et à 63,1 ans si l’on ne tient pas compte des départs anticipés (indicateur n°2-7). Suite aux différentes réformes, en particulier celles de 1993 et 2003, la durée d’assurance nécessaire pour une retraite à taux plein augmente, depuis la génération 1949. A partir de la génération 1958, la durée d’assurance requise augmente d’un trimestre toutes les trois générations. Depuis la réforme de 2014, la loi prévoit de poursuivre cette augmentation jusqu’à atteindre 172 trimestres à partir de la génération 1973. Pour la génération 1953, la durée validée au titre d’une activité ayant donné lieu à cotisation (durée cotisée) représente 81 % de la durée d’assurance requise pour obtenir une retraite à taux plein contre 59 % pour la génération 1926 (indicateur n°2-8). Cette augmentation est plus sensible chez les femmes que chez les hommes en raison de la progression de l’activité féminine au fil des générations. Au-delà de l’évolution des paramètres d’âge et de durée d’assurance permettant de déclencher la liquidation de la pension, les dispositifs d’incitation à la prolongation d’activité ont également contribué à l’allongement de la durée d’activité. Ils entraînent soit une diminution de la pension en cas de départ en retraite avec une durée de cotisation inférieure à celle requise pour obtenir une pension à taux plein (décote), soit au contraire une augmentation de cette pension lorsque l’assuré retarde la liquidation de ses droits à retraite au-delà de l’âge auquel il réunit cette condition de durée (surcote). La proportion de pensions attribuées avec décote au régime général s’établit à 12,4 % en 2020 soit 3,9 points de plus qu’en 2010 (indicateur n°1-11). La part des pensions attribuées avec surcote est relativement stable mais en légère hausse depuis 2011, et atteint 15,2 % en 2020. D’autres dispositifs visent également à assouplir la transition entre activité et retraite (indicateur n°1-17-1). Le cumul emploi-retraite a été libéralisé en 2009 pour les assurés ayant atteint l’âge légal de départ et totalisant la durée nécessaire à l’obtention du taux plein, ou ayant atteint l’âge automatique du taux plein, et qui ont liquidé l’ensemble de leurs droits à pension. Il concerne 370 000 assurés du régime général (exerçant une activité dans le secteur privé) en 2020. Le nombre de personnes cumulant emploi et retraite au sein du régime général a ainsi plus que doublé depuis 2009. Le cumul emploi-retraite ne permet plus désormais, sauf exceptions, d’acquérir des droits dans un nouveau régime, comme cela était déjà le cas lorsque l’assuré cumulait une retraite et une activité relevant du même régime. Par ailleurs, les règles de cumul pour les allocataires de l’ASPA ont été assouplies. Avec près de 6 200 allocataires (soit moins de 2 %), le recours à ce dispositif reste toutefois limité (indicateur n°1-13). La retraite progressive permet aux assurés ayant atteint l’âge légal de départ de liquider partiellement leurs droits à la retraite et de poursuivre une activité à temps partiel. Ce dispositif utilisé de façon marginale depuis sa création connaît une hausse importante des effectifs depuis 2015, suite à l’assouplissement de ses conditions d’accès. L’âge à partir duquel les assurés peuvent recourir à ce dispositif de transition entre l’activité et la retraite a été abaissé de 62 ans à 60 ans. 23 000 personnes bénéficient de la retraite progressive en 2020 (indicateur n°1-17-2). Cette dernière a été étendue aux salariés ayant plusieurs employeurs à compter du 1er janvier 2018, afin d’assurer une égalité de traitement, à niveau d’activité comparable, entre salariés relevant d’un ou de plusieurs employeurs (assistantes maternelles, employés de services à la personne, etc.) et le sera au 1er janvier 2022 aux salariés en convention de forfait en jours. Une progression de l’emploi des seniors
 
@@ -270,7 +266,6 @@ En incitant les assurés à retarder l’âge de leur départ en retraite, la r�
 Source : Insee, enquêtes Emploi, calculs Dares. Champ : France métropolitaine.
 
 <!-- p. 11 -->
-<!-- entete-page: SYNTHESE -->
 
 Ces résultats positifs interviennent alors même que la conjoncture de l’emploi depuis 2008 n’a pas été propice à des changements d’ampleur des comportements des employeurs en matière d’embauche ou de maintien dans l’emploi des travailleurs âgés. Ils sont toutefois à mettre en regard du recul très significatif du nombre de dispositifs publics de cessation anticipée d’activité et de l’extinction de la dispense de recherche d’emploi pour les chômeurs de plus de 55 ans. Malgré une forte amélioration depuis 2003, le taux d’emploi des 55-64 ans reste inférieur à celui de la moyenne européenne en 2019 (54 % contre 60 % pour l’UE-28). Par ailleurs, seul un tiers des 60-64 ans sont en emploi. L’indicateur relatif à la proportion d’assurés du régime général qui valident un trimestre d’assurance effectivement cotisé durant l’année précédant la liquidation de leur retraite rend également compte de l’amélioration de la situation des travailleurs âgés vis-à-vis de l’emploi. 55 % des personnes partis à la retraite en 2019 ont validé au moins un trimestre durant les deux années précédant la liquidation de leur droit, contre 48 % en 2010 (indicateur n°2-10). Malgré cette amélioration, il reste donc une forte marge de progression en vue de rendre plus fréquentes les transitions entre emploi et retraite sans passage par des périodes interstitielles de chômage ou d’inactivité. Objectif n°4 : Améliorer progressivement la situation financière de la branche
 
@@ -279,7 +274,6 @@ Depuis 2004, le régime général et le fonds de solidarité vieillesse (FSV) so
 Plus généralement, le Conseil d’orientation des retraites (COR) a montré, dans son dernier rapport publié en juin, que le déficit de l’ensemble du système de retraite s’était creusé très massivement sous l’effet de la crise sanitaire. Cette forte dégradation du déficit serait cependant de nature essentiellement conjoncturelle ; le déficit se creuserait ensuite à moyen-terme, avant de se résorber à long terme. Ce résultat, qui prévalait avant la crise sanitaire, n’a pas été fondamentalement modifié par celle-ci. À l’horizon 2030, la part des dépenses de retraite dans le PIB serait un peu moins élevée que dans les projections du précédent rapport (13,7 % contre 13,9 %, dans le scénario de croissance de long-terme à 1,3 %). Cela s’explique par la révision à la baisse de l’hypothèse de gains d’espérance de vie, indépendante de la crise sanitaire. Le solde resterait négatif à cet horizon : - 0,4 point du PIB dans le scénario à 1,3 % (convention dite d’équilibre permanent des régimes ou EPR. À partir de 2030 et jusqu’au début des années 2060, la part des dépenses de retraite dans le PIB baisserait, avec une amplitude variable néanmoins selon les hypothèses de croissance du PIB considérées. Ainsi, la part des dépenses de retraite dans le PIB resterait sur une trajectoire maîtrisée à horizon 2070, et le solde serait de - 0,1 point de PIB (convention EPR, scenario à 1,3 %).
 
 <!-- p. 12 -->
-<!-- entete-page: SYNTHESE -->
 
 ##### Conclusion
 
@@ -296,7 +290,8 @@ Chiffr es cl és
 # 1. DONNEES DE CADRAGE
 
 <!-- p. 16 -->
-<!-- entete-page: 1 • Données de cadrage Dépenses et fi nancement -->
+
+## Dépenses et financement
 
 ### 1.1. Dépenses de retraite dans le produit intérieur brut
 
@@ -313,7 +308,6 @@ Sur un champ un peu plus large incluant notamment les prestations liées à la d
 Depuis la crise de 2008, les dépenses de vieillesse-survie augmentent dans tous les pays observés, à l’exception de l’Allemagne, où elles stagnent. Dans les cinq autres pays considérés (cf. graphique 3), la hausse générale des dépenses de « vieillesse-survie » entre 2010 et 2018, résulte largement des effets démographiques du vieillissement sauf en Espagne et en Suède. Durant cette période, l’effort envers les personnes âgées, net des effets démographiques, baisse en France et en Allemagne (−0,7 et −1,3 point), tandis qu’il s’accroît dans les autres pays. En France, cette baisse résulte du relèvement progressif de l’âge de départ à la retraite et du gel des pensions entre 2014 et 2016. En Allemagne, elle s’explique par les modalités d’indexation du point. La hausse des dépenses la plus importante est en Espagne où elle dépasse 3 points en raison de la montée en charge des réformes de 2011 et 2013 (carrières plus longues et supplément familial), de l’application du nouvel indice de revalorisation des pensions (plus favorable en période de faible inflation) et de la contraction du PIB.
 
 <!-- p. 17 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 1 ● Part des prestations de retraite dans le PIB
 
@@ -328,7 +322,6 @@ Source : Drees-CPS pour la France ; Eurostat-Système européen de statistiques 
 Source : Drees-CPS pour la France ; Eurostat-Système européen de statistiques intégrées de la protection sociale (Sespros) pour les autres pays – calculs Drees.
 
 <!-- p. 18 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 En 2018, parmi les six pays considérés, le niveau de vie médian relatif des personnes âgées est supérieur à celui des personnes d’âges actifs en Italie et en France (ratio de 1,06), ainsi qu’en Espagne (ratio de 1,00). Le taux de pauvreté monétaire de la population âgée de 60 ans ou plus en France (8,4 %) est nettement inférieur à la moyenne des pays de l’UE-28 (16,3 %). A l’inverse, il est supérieur en Allemagne et au Royaume-Uni où le revenu médian des personnes âgées est sensiblement inférieur à celui des moins de 60 ans (respectivement ratio de 0,85 et 0,9).
 
@@ -345,7 +338,6 @@ Sources des données : La masse totale des prestations de retraite est détermin
 - la série « pensions de droit dérivé » inclut les pensions délivrées aux ayants-droit de pensions de retraite, d’invalidité et d’accidents du travail. Elle exclut les capitaux décès et l’assurance veuvage. Dans le deuxième graphique, le montant des prestations sociales est exprimé en pourcentage du PIB et en standard de pouvoir d’achat (SPA), unité monétaire fictive de référence utilisée par l’Institut européen des statistiques, Eurostat, pour effectuer des comparaisons en parité de pouvoir d’achat (PPA). Les PPA sont un taux de conversion qui vise à éliminer les différences de niveaux de prix entre pays. Les PPA expriment le rapport entre la quantité d’unités monétaires nécessaire dans des pays différents pour se procurer le même panier de biens et de services. Les comparaisons menées par Eurostat et reprises ici dans les graphiques 2 et 3 portent sur un champ plus large que celui représenté dans le premier graphique « prestations de retraite ». Elles incluent aussi le minimum vieillesse, les primes de départ à la retraite, les capitaux-décès versés par les organismes d’assurance (au titre du risque « survie »), les allocations compensant la perte d’autonomie des personnes âgées (dans le cas de la France, il s’agit de l’allocation personnalisée d’autonomie ainsi que de l’allocation compensatrice pour tierce personne et la prestation de compensation du handicap versées aux plus de 60 ans, voir rapport «Autonomie ») et les aides versées dans le cadre de l’action sociale des différents régimes. Il convient de préciser que les dépenses de certains systèmes par capitalisation sont sous-estimées car hors du champ de définition de la protection sociale. Pour aller plus loin : « Les retraités et les retraites – édition 2021 », Drees, Collection Panoramas de la Drees - Social « La protection sociale en France et en Europe en 2018 – édition 2020 », Drees, Collection Panoramas de la Drees - Social. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 19 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.2. Dépenses de retraite par régime
 
@@ -366,7 +358,6 @@ Ces évolutions masquent une hétérogénéité des rythmes entre régimes. La m
 [^4]: 4 Bien que la Lura conduise à augmenter les pensions à la liquidation en reflétant désormais la carrière effectuée dans l’ensemble des régimes alignés et, à l’inverse, à diminuer les effectifs de bénéficiaires en minorant les effectifs polypensionnés, ces effets devraient se compenser en considérant les trois régimes et ne devraient pas impacter l’effet volume présenté ici. 5 Y compris ex-RSI
 
 <!-- p. 20 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 1 ● Prestations de retraite entre les différents régimes de base en 2020
 
@@ -381,12 +372,10 @@ Source : DSS – CCSS septembre 2021.
 Source : DSS – CCSS septembre 2021
 
 <!-- p. 21 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 - Précisions méthodologiques Sources des données : Les données sont issues des comptes 2009 à 2020 des branches retraites des régimes de base. Les comptes détaillés de ces régimes figurent dans le rapport à la Commission des comptes de la Sécurité sociale (CCSS) de septembre 2021. Les prestations brutes présentées ici peuvent différer à la marge des prestations nettes présentées dans le cadre de la CCSS. Construction de l’indicateur : Les prestations des régimes alignés incluent les prestations servies par le régime général, l’ex-RSI et la MSA s’agissant des salariés agricoles. Ces régimes sont dorénavant regroupés sous la dénomination « régimes Lura ». Les prestations du régime général excluent les pensions prises en charge pour le régime des industries électriques et gazières (IEG) dans le cadre de l’adossement puisqu’elles sont déjà comptabilisées dans les prestations de retraite versées par la CNIEG. Les fonctionnaires et ouvriers de l’État incluent la fonction publique d’État et le fonds spécial des pensions des ouvriers des établissements industriels de l’État. La CNRACL correspond au régime spécial des fonctionnaires territoriaux et hospitaliers. Le régime agricole inclut uniquement les exploitants agricoles. Les régimes non salariés non agricoles sont le régime des professions libérales (CNAVPL), le régime des cultes (CAVIMAC) et le régime du barreau (CNBF). Enfin, les régimes spéciaux incluent les mines, les IEG, la SNCF, la RATP, les Marins, la Banque de France, le régime des clercs et employés de notaire (CRPCEN), l’Assemblée nationale et le Sénat depuis 2017 et les autres régimes (FSAVCF, Seita, Opéra de Paris...). Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 22 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.3. Contribution des cotisations, recettes fiscales et transferts au financement des principaux régimes de retraite
 
@@ -407,7 +396,6 @@ régime assimilant les cotisations patronales à une subvention d’équilibre (
 [^1]: 1 Il convient de préciser que le bas niveau du ratio du régime des fonctionnaires de l’État (civils et militaires) n’est pas significatif d’un point de vue économique. Ceci tient à une convention comptable propre à ce
 
 <!-- p. 23 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 44,8 points pour aussi atteindre l’excédent (notamment avec 2,8 Md€ de taxes sur les alcools et boissons non alcoolisées), et les salariés agricoles de 5,7 points (avec 0,3 Md€ de prises en charge de prestations par le FSV et la Cnaf) dépassant ainsi l’équilibre (104 %). Enfin, les nombreuses contributions et recettes fiscales perçues par le régime général (5,8 Md€ de forfait social, 7,8 Md€ de taxe sur les salaires, 4,1 Md€ de contribution sociale de solidarité de sociétés – CSSS) et les prestations qui lui sont prises en charge par le FSV et la Cnaf (pour 8,9 Md€ en 2020) améliorent significativement son solde. Son ratio s’améliore de 22 points et le régime général s’approche de l’équilibre (97,1 %).
 
@@ -440,7 +428,6 @@ Le dernier ratio intègre les divers mécanismes d’équilibrage : transferts d
 ###### Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 24 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.4. Dépenses du Fonds de solidarité vieillesse
 
@@ -463,7 +450,6 @@ Entre 2015 et 2019, les charges du FSV sont passées de 19,9 Md€ à 18,8 Md€
 L’année 2020 a vu les dépenses du FSV augmenter de 0,6 Md€ par rapport à 2019 et ce malgré la fin de la prise en charge du MiCo (qui représentait 1,0 Md€ de dépenses). Cette augmentation est due à la crise sanitaire et économique de la Covid-19. La prise en charge des cotisations au titre de la maladie et du chômage ont représenté un supplément de dépenses de 0,9 Md € (0,2 Md€ lié à la maladie et 0,7 Md€ pour le chômage). Les dépenses liées au minimum vieillesse ont augmenté de 0,4 Md€ en lien avec la dernière année de revalorisation exceptionnelle de ce dispositif.
 
 <!-- p. 25 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 Graphique 1 ● Évolution des dépenses annuelles du FSV et poids des dépenses dans l’ensemble des dépenses de retraite des régimes de base
 
@@ -480,7 +466,8 @@ Graphique 1 ● Évolution des dépenses annuelles du FSV et poids des dépenses
 ###### Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 26 -->
-<!-- entete-page: 1 • Données de cadrage Effectifs et démographi e -->
+
+## Effectifs et démographie
 
 ### 1.5. Vieillissement de la population
 
@@ -499,7 +486,6 @@ Les femmes vivent plus longtemps que les hommes, l’écart est de plus de 4 ans
 L’évolution du ratio de dépendance traduit le rapport du nombre d’individus supposés « dépendre » des autres pour leur vie quotidienne – jeunes et personnes âgées – et le nombre d’individus capables d’assumer cette charge. Le ratio de dépendance présenté ci-après (cf. graphique 4) correspond au taux de dépendance des personnes âgées (65 ans ou plus) par rapport à la population de 20 à 64 ans. Son évolution dépend de la mortalité, du taux de fécondité et du solde migratoire. En 2020, la France se situe près de 4 points au-dessus de l’Union européenne avec un ratio de 37,3 %. Le Portugal et l’Italie affichent des ratios élevés, avec 38,6 % et 39,5 % contre 25 % en Irlande. D’après les projections des Nations Unies, le ratio de dépendance en France serait en deçà de la moyenne européenne en 2075 (-0,8 point) mais à nouveau 2 points au-dessus en 2100 avec 66,7 %. Ces ratios devraient être particulièrement élevés à partir de 2050 en Italie, en Espagne et au Royaume-Uni à des niveaux supérieurs à 70 %. Dans les projections des Nations Unies, l’ensemble des ratios en Europe subissent une forte hausse dans les prochaines années. Entre 2020 et 2100 on retrouve une évolution similaire de +30 points pour la France et la moyenne de l’Union Européenne. L’évolution est très élevée au Royaume-Uni avec +41 points, à contrario elle est de +21 points pour le Danemark.
 
 <!-- p. 27 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 1 ● Pyramide des âges de la population en France au 1er janvier 2021
 
@@ -510,7 +496,6 @@ Source : Insee, estimations de population (résultats provisoires et révisées 
 Source : Insee, estimations de population. Champ : France hors Mayotte jusqu'en 2014 et France inclus Mayotte à partir de 2014. (p) résultats provisoires à fin février 2021
 
 <!-- p. 28 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 3 ● Espérance de vie à 65 ans par genre en France
 
@@ -523,12 +508,10 @@ produits par le Conseil d’orientation des retraites. Ce rapport permet au Comi
 Source : Nations Unies, Perspectives de la population mondiale – Révision de 2017. Note : Le ratio de dépendance démographique est défini comme le nombre de personnes âgées de 65 ans et plus pour 100 personnes d’âge actif, à savoir les personnes âgées de 20 à 64 ans.
 
 <!-- p. 29 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 - Précisions méthodologiques Sources des données : Les données et analyses présentées dans cet indicateur sont reprises des statistiques publiées par l’Insee (« Bilan démographique 2020 », Insee Première N°1834-janvier 2021 ; « Projections de population à l’horizon 2070 », Insee Première N°1619-Novembre 2016), du document « Perspectives de la population mondiale : la révision de 2017 » publié par les Nations Unies et des données d’Eurostat (Évolution de la population – Bilan démographique et taux bruts au niveau national – 10/07/2018). Pour plus de détails, se reporter à F. Prioux et M. Barbieri, « L’évolution démographique récente en France », Population, n°67 (4), Ined, 2012. Les données de l’espérance de vie à 65ans en France pour l’ensemble de la population sont extraites d’Eurostat. Définitions : L’espérance de vie à 65 ans représente le nombre moyen d’années restant à vivre au-delà de 65 ans (ou durée de survie moyenne à 60 ans), dans les conditions de mortalité par âge de l’année considérée. Les âges considérés sont ceux au sens du recensement de la population, en « différence de millésime », c’est-à-dire qu’ils sont calculés par différence entre l’année du recensement et l’année de naissance. Pour dresser le bilan démographique, l’Insee estime le solde migratoire de l’année écoulée, c’est-à-dire la différence entre les entrées et les sorties du territoire. En raison de la rareté des données sur les mouvements entre la France et l’étranger (ni les sorties d’étrangers, ni les mouvements de français ne font l’objet de décomptes systématiques), l’Insee s’appuie sur des données partielles de l’Agence nationale de l’accueil des étrangers et des migrations (Anaem), du Ministère de l’Intérieur et de l’Office français pour la protection des réfugiés et des apatrides (Ofpra). Pour ce faire, il complète ces données partielles en prolongeant les tendances passées appréciées à partir des recensements. Depuis juillet 2007, les deux îles de Saint Martin et Saint-Barthélemy, jusqu’alors parties intégrantes de la Guadeloupe, sont devenues des collectivités d’outre-mer, et ne sont plus comptabilisées avec les départements d’outre-mer. Pour plus d’informations sur la mortalité, se rapporter aux indicateurs n°1.2.1 et 1.2.2 (« principales causes de mortalité » et « mortalité prématurée, par genre ») du rapport « Maladie ». Pour des comparaisons internationales en matière d’espérance de vie des seniors (réalisées usuellement à l’âge de 65 ans) et des données sur l’espérance de vie sans incapacité, se reporter à l’indicateur de n°1.3.3 du rapport « Maladie ». Le ratio de dépendance démographique est défini comme le nombre de personnes âgées de 65 ans et plus pour 100 personnes d’âge actif, à savoir les personnes âgées de 20 à 64 ans. Les projections des ratios de dépendance démographique des personnes âgées présentées ici se fondent sur les dernières « variantes moyennes » des projections démographiques. Ces dernières sont issues des Perspectives de la population mondiale – Révision de 2019 des Nations Unies. Les projections de ratio de dépendance pour l’Union Européenne à 28 membres sont issues du rapport OCDE (2018), Panorama des pensions 2017 : Les indicateurs de l'OCDE et du G20, Éditions OCDE. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 30 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.6. Ratio de dépendance démographique (cotisants sur retraités)
 
@@ -547,7 +530,6 @@ Enfin, les ratios démographiques des régimes agricoles et des régimes spécia
 [^2]: 2 Ce ratio est corrigé de la rupture de série affectant les effectifs de cotisants et bénéficiaires de l’ex-RSI.
 
 <!-- p. 31 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 1 ●Nombre d’actifs cotisants et de retraités au régime général et ratio démographique (au 1er juillet de chaque année)
 
@@ -626,7 +608,6 @@ Source : données des régimes, CCSS septembre 2021. * Les données présentées
 - le nombre de cotisants retenu pour le calcul du ratio comprend ceux pris en compte par la commission de compensation démographique, au 1er de juillet de chaque année, mais sans les effectifs de chômeurs et ceux de la CAVIMAC qui sont rajoutés aux effectifs du régime général dans le cadre des calculs de la commission. S’agissant des autres régimes, le nombre total de personnes cotisantes à l’un ou l’autre des régimes vieillesse correspond pour la majorité des régimes à des populations en moyenne annuelle afin d’éviter les doubles comptes. En effet, il est possible de cotiser simultanément à plusieurs régimes de base une année donnée. Les données sur l’importance de ce phénomène ne sont pas disponibles, la moyenne annuelle permettant de pondérée les effectifs par la période réellement cotisée une année donnée. Concernant les effectifs de retraités, les données ne distinguent pas les polypensionnés (les personnes ayant acquis des droits au sein de plusieurs régimes de retraite au cours de leur carrière). Ainsi, la somme des effectifs de retraités présentés ici (indirectement à travers les ratios démographiques) par régimes ne correspond pas à la population effective de retraités en France, mais permet de donner un aperçu de la situation démographique de chaque régime. Pour obtenir une information exhaustive des effectifs de retraités en France, se reporter au recueil de la Drees « Les retraités et les retraites » - édition 2019. Les autres groupes de régimes correspondent : aux fonctionnaires et ouvriers de l’État (FPE et FSPOEIE) ; aux fonctionnaires territoriaux et hospitaliers (CNRACL) ; aux régimes agricoles (MSA salariés et MSA exploitants) ; aux régimes non-salariés non agricoles (RSI, CNAVPL, CAVIMAC, CNBF) ; aux régimes spéciaux hors fonction publique : Mines, IEG, SNCF, RATP, Marins, Banque de France, CRPCEN notamment. Note : le régime social des indépendants a été supprimé au 1er janvier 2018, mais le ratio démographique présenté ici repose sur les données de l’ex-RSI afin de distinguer la dynamique propre à cette population ; toutefois, à compter de 2019, les effectifs présentés sont ceux de l’ancien régime après fusion de ses deux branches, en résulte une rupture de série puisque les cotisants ou les retraités rattachés aux deux branches ne sont plus comptabilisés deux fois. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 32 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.7. Effectifs de retraités
 
@@ -647,7 +628,6 @@ Fin 2019, 31 % des retraités de droit direct sont dits polypensionnés, car ils
 Depuis le 1er juillet 2017, la Cnav, la MSA salariés et la SSI (géré depuis le 1er janvier 2018 par la Cnav) procèdent à la liquidation unique des régimes alignés (Lura). Ainsi, lors de leur départ à la retraite, la pension des polyaffiliés de ces régimes n’est calculée et versée que par un seul de ces régimes. Les personnes concernées sont donc les personnes affiliées à au moins deux des trois régimes Cnav, MSA salariés et SSI. En 2019, 25 % des pensions versées par la Cnav le sont dans le cadre de la Lura. C’est également le cas de 72 % des pensions versées par la MSA Salariés et de 79 % pour de celles versées pat la SSI (cf. graphique 3). La part des pensions versées dans le cadre de la Lura progresse : entre 2018 et 2019. Les femmes sont en proportion moins nombreuses que les hommes parmi les nouvelles pensions liquidées dans le cadre de la Lura à la CNAV (respectivement 20 % contre 30 %, soit un écart de 10 points) et à la SSI (77 % contre 80 %).
 
 <!-- p. 33 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 1 ● Nombre de retraités de droit direct dans l’ensemble des régimes (base et complémentaire)
 
@@ -658,7 +638,6 @@ Sources : EACR, EIR, modèle ANCETRE de la Drees. Champ : Retraités titulaires 
 Sources : EACR, EIR, modèle ANCETRE de la Drees. Champ : retraités titulaires d’un droit direct dans un régime de retraite de base, résidant en France ou à l’étranger, vivants au 31 décembre de l’année n. Le terme « polypensionnés » désigne les retraités titulaires d’un droit direct dans plusieurs régimes de retraite de base au cours de l’année n.
 
 <!-- p. 34 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 3 ● Part des nouvelles pensions de droit direct versées en 2019 au titre de la liquidation unique des régimes alignés (Lura)
 
@@ -669,7 +648,6 @@ Note de lecture : Parmi les nouvelles pensions liquidées en 2019 à la CNAV, à
 Définition : Par retraités de droit direct, on entend l’ensemble des assurés bénéficiant d’un droit propre à une prestation vieillesse versé en rente. Dès lors, sont exclues les personnes bénéficiant exclusivement d’une prestation au titre d’un droit dérivé (pensions de réversion, pensions vieillesse de veufs ou veuves), percevant une prestation de droit direct non contributive au titre du minimum vieillesse (allocation aux vieux travailleurs salariés - AVTS -, …), ou ayant perçu un versement forfaitaire unique (VFU). Construction de l’indicateur : Le modèle ANCETRE (Actualisation annuelle par Calage pour l’Estimation Tous Régimes des Effectifs de retraités) permet d’estimer tous les ans les principales grandeurs tous régimes (effectifs de retraités, montant des pensions, nouveaux retraités, ...). L’enquête annuelle auprès des caisses de retraite (EACR) repose sur des données administratives fournies par les caisses de retraite. Portant sur la situation en fin d’année de quinze régimes de base et cinq régimes complémentaires en 2018, cette enquête couvre la quasi-totalité du champ des retraités. Les données relatives à l’année n sont disponibles en fin d’année n+1. L’échantillon interrégimes de retraités (EIR) est également construit à partir des données administratives des caisses de retraite, mais celles-ci sont regroupées par individu. L’EIR permet notamment, contrairement à l’EACR, d’avoir des informations sur les polypensionnés et donc d’estimer le nombre de retraités. Cette base concerne les retraités nés et résidant en France ou à l’étranger. Le modèle ANCETRE a été conçu pour rapprocher au mieux les données de l’EIR et celles de l’EACR. Il actualise la dernière version disponible de l’EIR en faisant vieillir les retraités déjà présents et en ajoutant de nouveaux retraités. La montée en charge de certains dispositifs comme le recul de l’âge légal est notamment simulée. Les évolutions des effectifs et des pensions des principales caisses de retraite fournies par l’EACR et les évolutions démographiques fournies par l’Insee sont également prises en compte. Les évolutions entre 2008 et 2011, entre 2012 et 2015, ainsi qu’entre 2016-2019 sont à prendre avec précaution, les données 2008-2011 étant estimées à partir de l'EIR 2008, les données 2012-2015 étant estimées à partir de l'EIR 2012 et les données 2016-2019 à partir des résultats de l’EIR 2016. Les données relatives à l'année 2018 estimées à partir du modèle ANCETRE ont été révisées : elles sont à présent calculées à partir de l'EIR 2016. Cette révision peut induire une rupture de série entre les valeurs en 2016 et en 2017. Pour plus d’informations, se reporter au Panorama Drees « Les retraités et les retraites » - édition 2021. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 35 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### 1.7.2. Effectifs de retraités du régime général
 
@@ -686,7 +664,6 @@ légal, mais avec un décalage de cinq ans (huit cohortes en 2016, sept en 2017,
 [^1]: 1 Ainsi, en 2011 seulement huit cohortes de mois de naissance ont pu atteindre l’âge légal en 2011 ; elles étaient sept cohortes en 2012, dix en 2013, neuf en 2014, sept en 2015, huit en 2016 et onze en 2017. A partir de 2018, on compte à nouveau douze cohortes de mois de naissances par an. En ce qui concerne les départs à l’âge du taux plein, on observe les mêmes variations du nombre de cohortes de mois de naissance que pour l’âge
 
 <!-- p. 36 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 Graphique 1 ● Nombre de retraités de droit direct et nombre de nouveaux retraités au régime général (régime de base)
 
@@ -697,7 +674,6 @@ Champ : bénéficiaires d’une pension de droit direct du régime général au 
 Source : Prisme (échantillon 1/20e du SNSP et prévisions pour l’année 2020), Cnav. Champ : bénéficiaires d’un avantage principal de droit direct au régime général (retraités anciens travailleurs salariés et indépendants). Note : en application de la réforme de 2010, l’âge légal de la retraite a augmenté progressivement de 60 à 62 ans jusqu’en 2017. L’âge d’annulation de la décote est porté progressivement de 65 à 67 ans entre 2016 et 2022.
 
 <!-- p. 37 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Des différences en matière de mode de liquidation de pension entre femmes et hommes
 
@@ -710,7 +686,6 @@ anticipée pour longue carrière, de la pénibilité, du handicap ou de l’expo
 Définitions : Par « retraités de droit direct », on entend l’ensemble des assurés bénéficiant d’un droit propre à une prestation vieillesse (au titre d’un avantage contributif). Dès lors, sont exclues les personnes bénéficiant exclusivement d’une prestation au titre d’un droit dérivé (pensions de réversion, pensions vieillesse de veufs ou veuves), ou d’une prestation de droit direct non contributive au titre du minimum vieillesse (allocation aux vieux travailleurs salariés - AVTS -, …). Indications complémentaires : Les effectifs de nouveaux retraités sont comptabilisés par date d'effet (correspondant à la date d'ouverture des droits). Ils sont issus des projections réalisées pour la Commission des comptes de la sécurité sociale. Les données sont entièrement observées de 2003 à 2019 et partiellement projetées en 2020 (environ 95 % de réalisation et 5 % d’estimation). A partir de 2019, les données sur les travailleurs indépendants sont intégrées dans le flux de départs à la retraite du régime général (source : Système d’Information Statistique de Liquidation Unique des Régimes Alignés – SIS Lura). Organisme responsable de la production de l’indicateur : CNAV
 
 <!-- p. 38 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.8. Age de départ à la retraite par génération
 
@@ -727,7 +702,6 @@ Les liquidations avant 60 ans correspondent également à des départs dans des 
 Les départs à 65 ans concernent majoritairement des femmes. En effet, ces dernières disposent en général de carrières moins complètes que celles des hommes, si bien qu’elles remplissent moins souvent la condition de durée d’assurance pour bénéficier d’une pension à taux plein. On remarque qu’un nombre important d’assurées ne part pas en retraite avant 65 ans afin d’obtenir le taux plein par l’âge, qui leur ouvre droit, le cas échéant, au minimum contributif (cf. indicateur n°1-12). D’une génération à l’autre, l’âge de départ en retraite peut évoluer pour différentes raisons : évolution de l’âge légal de départ et de la durée légale d’assurance, impact de mesures nouvelles (décote / surcote, départs anticipés…), situation sur le marché du travail (chômage, dispositifs de cessation anticipée d’activité...), état de santé de l’assuré, etc. Sa distribution ne peut être observée que pour les générations relativement anciennes, afin de tenir compte des départs aux âges élevés et, en particulier, à 65 ans. Par conséquent, cet indicateur ne permet pas de tenir compte des modifications liées à la réforme portant sur le recul de l’âge minimum de départ à la retraite et de l’âge d’acquisition (affectant les personnes nées à partir de 1951).
 
 <!-- p. 39 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 1 ● Âge conjoncturel moyen de départ à la retraite selon le genre
 
@@ -740,7 +714,6 @@ Note de lecture : Pour la génération 1950, 45 % des hommes sont partis à la r
 - Précisions méthodologiques Quel indicateur pour l’âge moyen de départ à la retraite ? L’âge moyen de départ à la retraite doit être calculé par génération car la plupart des paramètres de retraite sont définis selon la génération. Il ne peut être calculé que lorsque les générations sont entièrement parties à la retraite. L’âge conjoncturel de départ à la retraite est l’âge moyen de départ d’une génération fictive qui aurait, à chaque âge, la même probabilité d’être à la retraite que la génération de cet âge au cours de l’année d’observation. Sources des données : Les données présentées ici (échantillon interrégimes des retraités 1997, 2001, 2004, 2008 2012 et 2016) sont produites par la Direction de la recherche, des études, de l’évaluation et des statistiques (Drees). Elles ne couvrent que les assurés nés en France par souci de comparabilité, les EIR antérieurs à 2004 ne portant que sur ce champ. Indications complémentaires : L’âge de départ à la retraite n’est pas nécessairement égal à l’âge de cessation d’activité : une personne peut avoir quitté le marché du travail avant de liquider ses droits à la retraite, et se retrouver dans une autre situation d’inactivité dans la période intermédiaire (préretraite, chômage en dispense de recherche d’emploi, etc.) ; à l’inverse, il est également possible de continuer à exercer une activité après la liquidation des droits à la retraite (cumul emploi-retraite). C’est la raison pour laquelle l’âge moyen de départ des fonctionnaires militaires est particulièrement bas, autour de 45 ans, alors même que la très grande majorité d’entre eux continue d’exercer une activité par la suite, notamment dans le secteur privé. Enfin, lorsque l’assuré a cotisé à plusieurs régimes de retraite pendant sa carrière, l’âge de départ en retraite considéré ici est celui du premier droit liquidé. Organisme responsable de la production de l’indicateur : DSS.
 
 <!-- p. 40 -->
-<!-- entete-page: 1 • Données de cadrage Niveau des pensi ons -->
 
 ### 1.9. Niveau des pensions par sexe
 
@@ -759,7 +732,6 @@ En 2019, les femmes perçoivent une pension de droit direct en moyenne équivale
 Pour l’ensemble des retraités de droit direct, la pension moyenne est versée à hauteur de 71 % par des régimes de base ou intégrés et à 29 % par des régimes complémentaires en 2019 (cf. graphique 3). Toutes les personnes ne sont pas affiliées à un régime complémentaire au cours de leur carrière (affiliés à des régimes intégrés comme la fonction publique par exemple). Si l’on se restreint à des retraités qui ont cotisé une majeure partie de leur carrière à un régime complémentaire, la part complémentaire est plus élevée : ainsi, sur le champ des retraités ayant pour régime principal la Cnav, la MSA salariés ou le SSI, la part de la pension versée par les régimes complémentaires est de 40 %.
 
 <!-- p. 41 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 1 ● Pension moyenne versée au 31 décembre par l’ensemble des régimes (base et complémentaire)
 
@@ -805,7 +777,6 @@ Hommes
 Note : montant arrondi aux 5 € les plus proches Champ : bénéficiaires d’une pension de droit dérivé (qu’elle soit ou non cumulée avec une pension de droit direct) dans un régime de retraite de base ou complémentaire au cours de l’année n, vivants au 31 décembre. Sources : EACR, EIR, modèle ANCETRE de la Drees.
 
 <!-- p. 42 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 3 ● Décomposition de la pension de droit direct moyenne entre pension de base et complémentaire en 2019
 
@@ -814,7 +785,6 @@ Note : la pension brute de base comprend également la part de la pension versé
 Précisions méthodologiques Définition : Par « retraités de droit direct », on entend l’ensemble des assurés bénéficiant d’un droit propre à une prestation vieillesse versée en rente. Dès lors, sont exclues les personnes bénéficiant exclusivement d’une prestation au titre d’un droit dérivé (pensions de réversion, pensions vieillesse de veufs ou veuves), percevant une prestation de droit direct non contributive au titre du minimum vieillesse (Allocation aux vieux travailleurs salariés - AVTS -, …), ou ayant perçu un versement forfaitaire unique (VFU). Sources des données : Le modèle ANCETRE (Actualisation annuelle par Calage pour l’Estimation Tous Régimes des Effectifs de retraités) permet d’estimer tous les ans les principales grandeurs tous régimes (effectifs de retraités, montant des pensions, nouveaux retraités, ...). L’enquête annuelle auprès des caisses de retraite (EACR) repose sur des données administratives fournies par les caisses de retraite. Portant sur la situation en fin d’année de quinze régimes de base et cinq régimes complémentaires en 2019, cette enquête couvre la quasi-totalité du champ des retraités. Les données relatives à l’année n sont disponibles en fin d’année n+1. L’échantillon interrégimes de retraités (EIR) est également construit à partir des données administratives des caisses de retraite, mais celles-ci sont regroupées par individu. L’EIR permet notamment, contrairement à l’EACR, d’avoir des informations sur les polypensionnés et donc d’estimer le nombre de retraités. Cette base concerne les retraités nés et résidant en France ou à l’étranger. Le modèle ANCETRE a été conçu pour rapprocher au mieux les données de l’EIR et celles de l’EACR. Il actualise la dernière version disponible de l’EIR en faisant vieillir les retraités déjà présents et en ajoutant de nouveaux retraités. La montée en charge de certains dispositifs comme le recul de l’âge légal est notamment simulée. Les évolutions des effectifs et des pensions des principales caisses de retraite fournies par l’EACR et les évolutions démographiques fournies par l’Insee sont également prises en compte. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 43 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.10. Niveau des pensions par génération
 
@@ -829,7 +799,6 @@ Sources : EACR, EIR, modèle ANCETRE de la Drees. Champ : bénéficiaires d’un
 La prise en compte d’autres éléments de la retraite que sont les droits dérivés et les majorations pour enfants conduit à réduire les écarts entre hommes et femmes. Ainsi, en 2019, quelle que soit la génération observée et l’âge de départ à la retraite, le montant moyen de la retraite (avantage de droit direct, de droit dérivé et majorations pour enfants) des femmes bénéficiaires d’un droit direct est toujours inférieur d’environ 30 % à celui des hommes de leur génération (cf. graphique 3). Les femmes, et notamment celles des générations les plus âgées, perçoivent en effet plus souvent des pensions de réversion et bénéficient de montants de réversion plus élevés. Cela explique la décroissance au fil des générations du ratio de la pension des femmes sur celle des hommes, lorsque l’on prend en considération la réversion. D’autres avantages accessoires (par exemple, la bonification réservée aux parents d'au moins trois enfants, les allocations du minimum vieillesse pour les plus pauvres) peuvent également s'ajouter à l'avantage principal et sont plus fréquemment perçus par les femmes que par les hommes. Toutefois, les gains de pension de droit direct obtenus par les femmes au fil des générations successives de retraités ont eu pour effet de réduire l’impact favorable des avantages accessoires, compte tenu des règles de cumul entre droits propres et dérivés, et du caractère différentiel du « minimum vieillesse ».
 
 <!-- p. 44 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 2 ● Ecart moyens des pensions entre hommes et femmes en 2019 selon la génération
 
@@ -840,14 +809,14 @@ Note : à la suite d’un changement méthodologique dans le modèle ANCETRE en 
 Note : le champ étant restreint aux personnes vivantes au 31 décembre 2019, cet indicateur peut être biaisé du fait d’une corrélation entre la mortalité et les caractéristiques des retraités (sexe, montant de pension, etc.). Champ : bénéficiaires d’un avantage principal de droit direct dans un régime de base ou complémentaire, résidant en France entière ou à l’étranger, vivants au 31 décembre de l’année 2019. Sources : EACR, EIR, modèle ANCETRE de la Drees.
 
 <!-- p. 45 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Précisions méthodologiques
 
 Définition : Par « retraités de droit direct », on entend l’ensemble des assurés bénéficiant d’un droit propre à une prestation vieillesse versé en rente. Dès lors, sont exclues les personnes bénéficiant exclusivement d’une prestation au titre d’un droit dérivé (pensions de réversion, pensions vieillesse de veufs ou veuves), percevant une prestation de droit direct non contributive au titre du minimum vieillesse (Allocation aux vieux travailleurs salariés - AVTS -, …), ou ayant perçu un versement forfaitaire unique (VFU). Sources des données : Le modèle ANCETRE (Actualisation annuelle par Calage pour l’Estimation Tous Régimes des Effectifs de retraités) permet d’estimer tous les ans les principales grandeurs tous régimes (effectifs de retraités, montant des pensions, nouveaux retraités, ...). L’enquête annuelle auprès des caisses de retraite (EACR) repose sur des données administratives fournies par les caisses de retraite. Portant sur la situation en fin d’année de quinze régimes de base et cinq régimes complémentaires en 2019, cette enquête couvre la quasi-totalité du champ des retraités. Les données relatives à l’année n sont disponibles en fin d’année n+1. L’échantillon interrégimes de retraités (EIR) est également construit à partir des données administratives des caisses de retraite, mais celles-ci sont regroupées par individu. L’EIR permet notamment, contrairement à l’EACR, d’avoir des informations sur les polypensionnés et donc d’estimer le nombre de retraités. Cette base concerne les retraités nés et résidant en France ou à l’étranger. Le modèle ANCETRE a été conçu pour rapprocher au mieux les données de l’EIR et celles de l’EACR. Il actualise la dernière version disponible de l’EIR en faisant vieillir les retraités déjà présents et en ajoutant de nouveaux retraités. La montée en charge de certains dispositifs comme le recul de l’âge légal est notamment simulée. Les évolutions des effectifs et des pensions des principales caisses de retraite fournies par l’EACR et les évolutions démographiques fournies par l’Insee sont également prises en compte. Remarque : Les graphiques 1 et 2 sur le champ des retraités ayant au moins un régime de base à 66 ans. Le ratio présenté dans le graphique 3 concerne l’ensemble des retraités de droit direct et compare les pensions de droit direct de la génération, en 2019. Cette différence de champs explique qu’il ne soit pas possible de recalculer le ratio du graphique 3 à l’aide des données des graphiques 1 et 2. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 46 -->
-<!-- entete-page: 1 • Données de cadrage Focus sur les principaux dispositi fs -->
+
+## Focus sur les principaux dispositifs
 
 ### 1.11. Pensions attribuées avec décote ou surcote
 
@@ -860,7 +829,6 @@ La « décote » est une minoration du taux de liquidation de la pension appliqu
 Source : CNAV, MSA, CNRACL et SRE (champ : pensions civiles).
 
 <!-- p. 47 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 2 ● Part des assurés partant en retraite avec décote selon leur régime principal d’affiliation
 
@@ -875,7 +843,6 @@ La « surcote » permet de majorer la pension des assurés qui poursuivent une a
 Au régime général, la surcote concerne les assurés partis après le 1er avril 2004. Après un démarrage timide, la part des retraités concernés a progressé. Pour les retraités anciens travailleurs salariés, elle est passée de 6,1 % en 2006 à 13,9 % en 2019, encouragée par l’augmentation du taux appliqué (cf. graphique 3). A l’instar de la part des retraités partant avec une décote, le relèvement de l’âge légal de la retraite modifie sensiblement depuis 2011 la part des retraités partis avec une surcote en modifiant le dénominateur. En contenant chaque année le nombre de départs à l’âge légal, la part des assurés liquidant avec une surcote augmente mécaniquement. Celle-ci oscille entre 13 et 15 % avec un creux en 2013 probablement lié à un plus faible nombre de départs à l’âge légal cette année-là.
 
 <!-- p. 48 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 En 2020, la part des bénéficiaires de la surcote au régime général (retraités anciens travailleurs salariés et indépendants) s’établit à 15,2 %. L’augmentation assez soutenue pour 2020 par rapport à 2019 (13,9 % hors anciens travailleurs indépendants) pourrait s’expliquer en partie par le décalage d’assurés souhaitant éviter les coefficients de solidarité Agirc-Arrco. Le gain mensuel moyen s’élevait à 73,2 € en 2019 pour les retraités anciens travailleurs salariés pour près de 8 trimestres de surcote en moyenne (soit un gain mensuel de 8,7 € par trimestre de surcote contre 5 € en 2006) (cf. graphique 4).
 
@@ -886,12 +853,10 @@ Le nombre moyen de trimestres a ainsi été multiplié par quatre depuis l’ann
 Source : Cnav. Champ : régime général. Remarque : Entre 2006 et 2019 (partie gauche du graphique), sont comptabilisés les retraités, anciens travailleurs salariés. A partir de 2019* (partie droite du graphique) sont comptabilisés les retraités anciens travailleurs salariés et indépendants.
 
 <!-- p. 49 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 - Précisions méthodologiques Construction de l’indicateur : Les données du régime général, qui concernent les droits directs contributifs, sont calculées sur la base des dates d'effet (correspondant à la date d'ouverture des droits). Les données sont entièrement observées de 2006 à 2019 et en partie projetées en 2020 (source : Système Nationale des Statistiques Prestataires - SNSP). A partir de 2019, les données sur les travailleurs indépendants sont intégrées dans le flux de départs à la retraite du régime général (source : Système d’Information Statistique de Liquidation Unique des Régimes Alignés – SIS Lura). Par ailleurs, les assurés partis en retraite progressive à partir de 2015 ne sont pas intégrés dans le champ des assurés partant avec une décote ou une surcote. En effet, les paramètres de calcul sur leur première liquidation étant encore provisoires, il a été choisi de les exclure de ces deux catégories (mais ils sont bien présents parmi l’ensemble des retraités). Les données présentées issues de la MSA et des régimes de la fonction publique (FPE et CNRACL) sont calculées sur la base des dates d'attribution et sont disponibles chaque année pour l’année n-1. Les données de la fonction publique d’État concernent les pensions civiles de retraite entrées en paiement l’année étudiée, y compris pensions anciennement cristallisées et soldes de réserve, hors pensions temporaires d’orphelins et pensions des agents antérieurement affiliés aux collectivités publiques de Mayotte (CRFM). La part des pensions attribuées avec surcote correspond au nombre de pensions liquidées avec au moins un trimestre de surcote comparé au nombre de pensions de droit direct liquidées dans le régime la même année. Le gain procuré par la surcote est évalué en comparant pour chaque retraité les montants mensuels de pension avant et après surcote. L’écart entre les deux montants donne l’effet imputable à la surcote. L’indicateur ne donne qu’une description imparfaite de l’impact du dispositif, puisqu’il n’est pas possible de distinguer les « effets d’aubaine » (personnes qui auraient de toute manière prolongé leur activité même en l’absence de surcote) des effets propres du dispositif. Les assurés ne réunissant pas le nombre de trimestres requis pour le taux plein et n’étant pas reconnus inaptes ou invalides ont un taux de liquidation inférieur à 50 % s’ils partent avant l’âge d’obtention automatique du taux plein (67 ans pour les générations 1955 et suivantes). Leur pension est minorée de 1,25 % par trimestre manquant, c’est la « décote ». Le nombre de trimestres manquants correspond, selon le plus favorable à s’assuré, au nombre de trimestres séparant la date d’effet de la pension de l’âge du taux plein, ou au nombre de trimestres d’assurance supplémentaires nécessaires pour obtenir le taux plein par la durée. A l’inverse, les assurés poursuivant leur activité après l’âge légal de départ à la retraite et alors qu’ils ont le nombre de trimestres requis bénéficient d’une majoration de pension, la « surcote ». Le taux de surcote est de 1,25 % par trimestre supplémentaire. La réforme des retraites de 2014 a instauré le principe d’une liquidation unique (calcul et versement) des pensions de retraite de base des assurés nés après 1953 ayant été affiliés à au moins deux des régimes dits alignés (appliquant les mêmes règles de calcul des pensions) : le régime général (RG), l‘ex-RSI et le régime des salariés agricoles (MSA). Entré en vigueur au 1er juillet 2017, le dispositif a des conséquences importantes sur le niveau moyen des pensions et le nombre de liquidations. Organismes responsables de la production de l’indicateur : CNAV, DSS.
 
 <!-- p. 50 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.12. Bénéficiaires du minimum contributif au régime général
 
@@ -900,7 +865,6 @@ Créé en 1983, le minimum contributif relève le montant de la retraite de base
 La part des flux portés au minimum contributif est passée de 41 % en 2006 à 20 % en 2019 pour les retraités anciens travailleurs salariés (cf. graphique 1). Lorsque l’on ajoute les retraités anciens travailleurs indépendants, cette part est de 14 % en 2020. Son évolution sur la période est sensible à l’évolution de la structure des flux de départ en retraite et aux modifications réglementaires. Le 1er avril 2009 est instauré la règle des 120 trimestres cotisés tous régimes pour bénéficier de la majoration. Entre 2009 et 2011 la part des flux portés au minimum contributif a fluctué autour de 45 % suite à des effets de structure de la population. Les départs à 60 ans furent moins nombreux avec l’entrée en vigueur du relèvement de l’âge légal instauré par la réforme de 2010, les départs à 65 ans furent beaucoup plus nombreux avec l’arrivée à cet âge de la génération 1946, première génération du baby-boom. Or ces variations de départs influent fortement sur la part de bénéficiaires du minimum contributif, qui se trouve proportionnellement moins importante parmi les départs à 60 ans qu’à 65 ans. Depuis 2012, on observe une chute du nombre de bénéficiaires (malgré un léger rebond en 2013). Cette baisse brutale, due à la mise en place du minimum contributif tous régimes, est expliquée par deux facteurs. D’une part, la comparaison de la pension tous régimes au plafond autorisé peut engendrer un écrêtement total de la majoration au titre du minimum contributif, le calcul s’opérant auparavant régime par régime. D’autre part, certains assurés n’ont pas encore rempli la condition de subsidiarité, c’est-à-dire avoir demandé toutes ses retraites personnelles à l'ensemble des régimes de base et complémentaires, français et étrangers. En effet, pour beaucoup d’assurés potentiellement bénéficiaires du minimum contributif, le calcul n’a pas encore été effectué au moment de leur départ en retraite (le calcul définitif du minimum contributif peut prendre plusieurs années, si l’assuré est affilié à plusieurs régimes et ne fait pas valoir l’ensemble de ses droits à retraite simultanément). Dans ce cas, si le montant théorique du minimum contributif dépasse le seuil de 15 % du minimum entier majoré (105,8 € par mois au 1er janvier 2021), une avance est versée si l’assuré remplit la condition de subsidiarité. Sinon, la majoration au titre du minimum contributif n’est pas versée tant que le calcul n’a pas été effectué. Avant le changement de la législation en 2012, et sur le champ des retraités anciens travailleurs salariés, environ 254 900 assurés partant en retraite cette même année auraient pu bénéficier du minimum contributif (cf. tableau 1). Suite au changement législatif, 199 800 retraités le perçoivent réellement au 31 décembre 2020 (cf. graphique 1). Parallèlement, l’évolution du nombre de bénéficiaires du minimum contributif depuis 2012 est corrélée à l’évolution des départs à la retraite, affectés par les effets de la réforme 2010 (recul de l’âge légal) et du décret du 2 juillet 2012 (accès élargi à la retraite anticipée). Avec la montée en charge de la réforme des retraites de 2010, le nombre de départs en retraite fluctue chaque année en fonction du nombre de mois au cours desquels aucun départ à l’âge légal n’est possible. En 2020, la chute du nombre de bénéficiaires du minimum contributif est en partie liée au fait qu’au 31 décembre 2020, le nombre de départs à la retraite de 2020 n’est pas complet. En effet, il manque les départs rétroactifs, c’est-à-dire les retraités dont le dossier sera clôturé en 2021 mais qui seront comptabilisés parmi les retraités de l’année 2020. Par ailleurs, le calcul du minimum contributif tous régimes n’a pas encore été effectué pour un nombre important de retraités de l’année 2020. Les données collectées dans l’EIRR (Échanges inter-régimes de retraite) sont incomplètes et ne permettent pas le calcul du minimum contributif dès l’année suivante.
 
 <!-- p. 51 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 1 ● Nouveaux retraités dont la pension est portée au minimum contributif (MICO) du régime général
 
@@ -919,7 +883,6 @@ Source : Cnav constaté, situation fin 2020 (échantillon 1/20e). Champ : assur�
 Source : Cnav constaté, flux de l’année 2020 (échantillon 1/20e). Champ : assurés pour lesquels le calcul du minimum contributif a été effectué en 2020 pour les retraités anciens travailleurs salariés et indépendants. Note : la valeur du montant global des pensions du dernier centile correspond à des montants de pension globale supérieurs au seuil de l'écrêtement car il s'agit d’assurés qui bénéficient de la majoration pour tierce personne qui est exclue du montant de la pension comparée au seuil d’écrêtement.
 
 <!-- p. 52 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p052-t064 pages=52 -->
 - **Titre** : Tableau 1 ● Nouveaux retraités potentiellement bénéficiaires du minimum contributif
@@ -943,7 +906,6 @@ En 2020, pour les retraités anciens travailleurs salariés et indépendants, le
 Source des données : Les données proviennent de la Cnav et couvrent la métropole et les DOM. Construction de l’indicateur : La part des flux portés au minimum contributif est construite en rapportant le nombre des nouvelles pensions qui sont relevées au niveau du minimum contributif (éventuellement majoré) au flux total des nouvelles pensions (droits contributifs directs) de l’année. Ces deux grandeurs sont mesurées sur un échantillon au 1/20e de la population totale des assurés sociaux. Elles sont exprimées en date d’effet. Jusqu’en 2019, les données concernent les retraités anciens travailleurs salariés. A partir de 2019*, les données sur les anciens travailleurs indépendants sont intégrées dans le flux de départs à la retraite du régime général (source : Système d’Information Statistique de Liquidation Unique des Régimes Alignés – SIS Lura). Les données collectées lors des échanges inter-régimes de retraite (EIRR) sont utilisées pour vérifier l'attribution et le montant des retraites de l'intéressé, comme le montant servi au titre du minimum contributif par la Cnav, le montant théorique potentiel du minimum contributif (avant écrêtement), l’information sur le statut du minimum contributif (calculé ou en attente des informations), ou encore la date de subsidiarité, permettent de construire cet indicateur. Les données sont calculées à partir des pensions liquidées pour lesquelles il y a effectivement eu un versement. Les données n’intègrent donc pas les pensions déjà liquidées dont le versement n’est pas encore intervenu. L’indicateur est donc susceptible d’être révisé sur le passé.
 
 <!-- p. 53 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 Evolution du dispositif : La réforme du 21 août 2003 (art. 26) a instauré une majoration du minimum contributif au titre des seules périodes ayant donné lieu au versement de cotisations à la charge de l’assuré. Les périodes considérées comme cotisées sont les périodes ayant donné lieu à des cotisations à un régime de base français. Au 1er avril 2009, le dispositif du minimum contributif majoré a été modifié : la majoration est désormais attribuée sous la condition de totaliser au moins 120 trimestres cotisés tous régimes. Depuis le 1er janvier 2012, pour avoir droit au minimum contributif, l’assuré doit avoir demandé toutes ses retraites personnelles à l'ensemble des régimes de base et complémentaires, français et étrangers, ainsi que des organisations internationales (condition de subsidiarité). Un mécanisme d’écrêtement du minimum contributif a également été mis en place : le total des retraites personnelles (base et complémentaire) de l’assuré ne doit pas dépasser le plafond autorisé pour le minimum contributif. Ce seuil a fait l’objet d’une revalorisation exceptionnelle de 9 % en 2014 dans le cadre des mesures de justice prévues par la dernière réforme des retraites : il est ainsi passé de 1 028 € en 2013 à 1 120 € en 2014. Depuis 2014, le plafond est revalorisé chaque année aux mêmes dates et dans les mêmes conditions que le Smic et s’établit à 1 203,35€ depuis le 1er janvier 2021. Si le plafond autorisé est dépassé, la majoration due au titre du minimum est réduite. Le minimum contributif est servi intégralement dès lors que les assurés justifient d’une durée validée dans le régime au moins égale à la durée requise pour l’application du taux plein, compte tenu de l’année de naissance de l’assuré ; à défaut, il est servi au prorata de la durée d’assurance validée dans le régime. Lorsqu’il est servi entier, le minimum contributif majoré est très proche du niveau du minimum vieillesse, mais ce minimum de pension servi par le régime de base est également complété par la retraite servie par les régimes complémentaires (Arrco, Agirc…).
 
@@ -952,7 +914,6 @@ Evolution du dispositif : La réforme du 21 août 2003 (art. 26) a instauré une
 Source : Cnav constaté, situation fin 2020. *Montants du minimum contributif et du minimum contributif majoré, pour une carrière complète (hors pensions servies par les régimes complémentaires), avant écrêtement éventuel à partir de 2012. Les montants sont exprimés en euros courants, en valeur au 1er janvier de l’année jusqu’en 2008, et au 1er avril entre 2009 et 2014. Les montants au 1er avril 2014 sont identiques à ceux du 1er avril 2013 en raison de l’absence de revalorisation entre ces deux dates. Entre 2015 et 2017, les montants sont exprimés en valeur au 1er octobre de l’année. Les montants au 1er octobre 2018 sont identiques à ceux du 1er octobre 2017. Organisme responsable de la production de l’indicateur : CNAV
 
 <!-- p. 54 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.13. Bénéficiaires du minimum vieillesse
 
@@ -967,7 +928,6 @@ Plus d’un bénéficiaire sur deux est une femme (56 % des bénéficiaires en 2
 En 2020, le minimum vieillesse a bénéficié d’une revalorisation de 4 %. Il est de 903 € en 2020 (contre 868 € en 2019) pour une personne seule et de 1 402 € en 2020 (contre 1 348 € en 2019) pour un couple, soit de l’ordre de 87 % du seuil de pauvreté pour ces configurations familiales. Les allocataires reçoivent en moyenne 367 € mensuels pour l’ASV et 437 € pour l'Aspa (champ France entière) en 2017. La loi de 2014 modifie la prise en compte des revenus tirés de l’exercice d’une activité professionnelle dans l’appréciation des ressources pour la détermination des droits au titre de l’allocation de solidarité aux personnes âgées (Aspa). Ce dispositif permet désormais le cumul partiel de l’Aspa avec les revenus d’activité. Parmi les 387 500 retraités au 31 décembre 2019 ayant eu un report de salaire en 2020, près de 6 200 ont perçu l’Aspa ou une allocation de l’ancien dispositif du minimum vieillesse (complément de retraite appelé aussi L814-2 ou allocation supplémentaire appelée aussi L815-2).
 
 <!-- p. 55 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 1 ● Bénéficiaires du minimum vieillesse et proportion parmi les personnes de 60 ans ou plus et de 65 ans et plus
 
@@ -987,7 +947,6 @@ Note : Rupture de série avant 2009, le champ de l'enquête Drees n'incluait pas
 Précisions méthodologiques ● Sources des données : Le nombre d’allocataires du minimum vieillesse (c'est-à-dire les allocataires de l’ASV ou de l’Aspa) est estimé chaque année par la Direction de la recherche, des études, de l’évaluation et des statistiques (Drees) grâce à une enquête annuelle auprès des principaux organismes prestataires de l’allocation : Cnav (salariés), Mutualité sociale agricole (exploitants et salariés agricoles), Caisse des Dépôts et Consignations (Service de l’allocation de solidarité aux personnes âgées), FSPOEIE pour les ouvriers de l’État, CNRACL pour les personnels fonctionnaires des collectivité locales et des hôpitaux), SSI (commerçants et artisans), Enim (marins), Cavimac (cultes), SNCF et régime des mines. Les allocataires des autres régimes (fonctionnaires de l’État, autres régimes spéciaux et professions libérales) sont estimés en collaboration avec le Fonds de solidarité vieillesse. La proportion des titulaires du minimum vieillesse parmi les personnes âgées de 65 ans ou plus est calculée sur le champ de la France entière en rapportant les effectifs de titulaires de l’allocation au 31 décembre de l’année n de 65 ans ou plus aux effectifs de la population âgée de 65 ans ou plus de l’Insee au 1er janvier de l’année n+1. Champ : La réforme du minimum vieillesse de 2006 instaure une prestation unique : l’Aspa. Depuis 2007, cette prestation se substitue pour les nouveaux allocataires aux anciennes prestations à deux étages. À l’instar de l’ASV, l’Aspa est une allocation différentielle qui est soumise aux mêmes conditions de résidence et de ressources que l’ASV. Ainsi, ce changement est sans conséquence sur l’évolution des effectifs d’allocataires toutes choses égales par ailleurs. L’analyse du profil des bénéficiaires (c’est-à-dire les allocataires ou leur conjoint) du minimum vieillesse est simple lorsque le retraité est une personne isolée ou lorsqu’un allocataire vit en couple avec une personne également allocataire ; dans ce deuxième cas, on compte bien alors deux titulaires distincts de l’allocation. Les ressources prises en compte pour l’attribution sont celles du couple, le barème couple est retenu pour déterminer le montant de l’allocation supplémentaire vieillesse ou de l’allocation de solidarité aux personnes âgées. Elle est versée pour moitié à chacun des allocataires. Toutefois, il se peut aussi qu’un allocataire soit en couple avec une personne qui ne perçoit pas l’allocation (si le conjoint n’est pas éligible à l’allocation ou s’il n’en a pas fait la demande). Dans ce cas, les ressources prises en compte sont bien celles du couple, mais le montant de l’allocation versé ne peut dépasser le plafond pour une personne seule. Il n’est donc pas possible de distinguer parmi les allocataires mariés ne percevant qu’une allocation, ceux qui ont un conjoint non éligible de ceux qui n’ont fait qu’une demande dans le couple. Ainsi, lorsque les revenus du couple sont inférieurs à 16 826,64 € par an (barème 2020), le montant versé au seul allocataire du couple suffit pour atteindre le plafond de ressources du barème couple de 16 826,64 €. Dans la pratique, l’allocation est alors plus souvent versée à l’homme au sein du couple. Organismes responsables de la production de l’indicateur : DSS/Cnav
 
 <!-- p. 56 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.14. Dispositifs compensatoires non contributifs (périodes assimilées, majoration de durée d’assurance ou de pension, AVPF)
 
@@ -1014,7 +973,6 @@ Au régime général, le nombre de trimestres validés au titre de l’AVPF, des
 [^1]: 1 Drees, Etudes & résultats n°1116, Pensions de retraites : les dispositifs de solidarité représentent 16 % des montants versés, juin 2019.
 
 <!-- p. 57 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Les périodes assimilées
 
@@ -1046,7 +1004,6 @@ Les assurés du régime général liquidant leurs droits propres en 2021 valider
 Source : Cnav. Champ : régime général, données prévisionnelles.
 
 <!-- p. 58 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 2 ● Répartition des périodes assimilées selon la cause de l’interruption involontaire d’activité pour les nouveaux retraités en 2021
 
@@ -1121,7 +1078,6 @@ Ensemble
 0
 
 <!-- p. 59 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### L’assurance vieillesse des parents au foyer (AVPF)
 
@@ -1186,7 +1142,6 @@ Une majoration proportionnelle au montant de la pension (de droit direct ou de d
 En 2020, 5,6 millions de pensionnés (anciens travailleurs salariés et indépendants), soit 38 % de l’ensemble des retraités du régime général, bénéficiaient de la majoration de pension pour enfants (cf. graphique 5). Cette proportion a diminué de 4 points en 10 ans, conséquence de la diminution progressive de la taille des familles parmi les nouvelles générations de retraités. Parmi ces bénéficiaires, 56,5 % sont des femmes, cette proportion est stable depuis une décennie. En 2020, près de 17 500 pensionnés (anciens travailleurs salariés et indépendants) du régime général bénéficient de la majoration de pension pour tierce personne. L’effectif des bénéficiaires de cette majoration augmentant moins vite que celui des pensionnés, cette proportion a diminué sur la dernière décennie, passant de 0,17 % en 2005 à 0,12 % en 2020. Parmi ces bénéficiaires, 45 % sont des femmes, cette proportion est stable depuis une décennie.
 
 <!-- p. 60 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 5 ● Bénéficiaires de la majoration pour enfants
 
@@ -1211,7 +1166,6 @@ Source : Cnav, séries labellisées. Champ : effectifs, au 31 décembre de l’a
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p061-t054 pages=61 -->
 | Tableau 3 ● Conditions d’attribution des majorations de durée d’assurance au régime général | - Tableau 3<br>- Conditions d’attribution des majorations de durée d’assurance au régime général |
@@ -1236,7 +1190,6 @@ Source : Cnav, séries labellisées. Champ : effectifs, au 31 décembre de l’a
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p062-t065 pages=62 -->
 - **Titre** : Tableau 5 ● Conditions d’affiliation à l’assurance vieillesse des parents au foyer (AVPF)
@@ -1260,7 +1213,6 @@ Source : Cnav, séries labellisées. Champ : effectifs, au 31 décembre de l’a
 Sources des données : Les masses financières liées aux dispositifs de solidarité dans le système de retraite proviennent des travaux menés par la Drees publiés en 2019 (Drees, Etudes et résultats n°1116, Pensions de retraite : les dispositifs de solidarité représentent 16 % des montants versés, juin 2019). Les travaux ont été réalisés à partir de l’échantillon inter-régimes de retraités (EIR) de 2016 et couvrent tous les régimes de retraite obligatoire. Le poids de chaque dispositif de solidarité a été établi en soustrayant successivement chacun d’entre eux et en estimant l’effet sur le montant de la pension versée. Le champ couvert pour les durées d’assurance présentées dans cette fiche est celui des données de la Cnav de métropole et des DOM. Il s’agit de la durée moyenne tous régimes (droit commun et retraites anticipées), dont la pension de droit direct contributif prend effet au cours de l’année considérée. Les durées moyennes sont issues des projections réalisées pour la Commission des comptes de la sécurité sociale. Elles sont observées de 2005 à 2019, partiellement projetées en 2020 et entièrement projetées pour 2021. Les conditions d’accès et les modalités d’attribution présentées dans cette fiche correspondent à celles appliquées au régime général. Toutefois, l’acquisition de droits retraite au titre de l’AVPF est gérée exclusivement par la branche vieillesse du régime général pour tous les assurés, qu’ils soient ou non affiliés à ce régime. Dans cet indicateur, la décomposition des trimestres par type de report repose sur une convention. En effet, les trimestres retenus sont déterminés selon l’ordre de priorité suivant : les trimestres d’emploi (donnant lieu à cotisations), les trimestres AVPF, les périodes d’invalidité, les périodes militaires, les périodes maladie (maternités incluses), les périodes de chômage, les périodes équivalentes et autres périodes. Si le total des trimestres dépasse 4 pour une année donnée, les trimestres supplémentaires sont écrêtés, dans l’ordre de priorité précédemment présenté. Les MDA, qui complètent la durée d’assurance à la liquidation sans être rattachées à une année particulière, ne sont en revanche pas soumises à cet écrêtement. Elles ne sont toutefois retenues que si l’assuré ne réunit pas le nombre de trimestres requis pour sa génération, et jusqu’à atteindre ce nombre au maximum. Les chiffres présentés ici se concentrent sur les trimestres qui sont effectivement retenus pour le calcul de la retraite. Organismes responsables de la production de l’indicateur : CNAV / DSS
 
 <!-- p. 63 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.15. Bénéficiaires de pensions de réversion
 
@@ -1281,7 +1233,6 @@ La pension de droit direct représente en moyenne 91 % de la pension totale et l
 Sources : EACR, EIR, modèle ANCETRE de la Drees. Champ : Retraités titulaires d’un droit dérivé dans un régime de retraite de base ou complémentaire, résidant en France ou à l’étranger, vivants au 31 décembre de l’année n. Les « Retraités de droit dérivé » sont les retraités titulaires d’un droit dérivé dans un régime de retraite de base ou complémentaire au cours de l’année n et les « Retraités de droit dérivé sans droit direct » sont les retraités titulaires d’un droit dérivé dans un régime de retraite de base ou complémentaire, mais n’étant pas titulaire d’une pension de droit direct dans un régime de retraite de base ou complémentaire au cours de l’année n.
 
 <!-- p. 64 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 2 ● Montant moyen des droits dérivés pour l’ensemble de la population
 
@@ -1316,7 +1267,6 @@ Sources des données :  Le modèle ANCETRE (Actualisation annuelle par Calage po
 ###### Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 65 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### 1.15.2. Bénéficiaires de pension de réversion du régime général
 
@@ -1333,7 +1283,6 @@ Les effectifs de bénéficiaires d’une pension de réversion étaient en augme
 Les personnes dont le conjoint est décédé et dont l'âge est inférieur à celui de l'ouverture du droit à la réversion (55 ans depuis 2009) peuvent bénéficier, sous conditions de ressources, d'une allocation veuvage. Compte tenu du rétablissement par la loi du 17 décembre 2008 de la condition d’âge pour les pensions de réversion, l’allocation veuvage peut être versée avant 51 ans si l’assuré est décédé avant le 1er janvier 2009, avant 55 ans si l’assuré est décédé après cette date. Le versement de l’allocation est limité à 2 ans (sauf dans le cas où le conjoint survivant a au moins 50 ans à la date du décès, alors le service de l’allocation est prolongé jusqu’à 55 ans). Au 31 décembre 2020, on dénombre 4 400 allocataires veuvage (hors travailleurs indépendants gérés par les outils de gestion de la sécurité sociale pour les indépendants). Au cours de l’année 2020, 2 900 allocations veuvage ont été attribuées. Ces effectifs sont en diminution constante depuis 2006.
 
 <!-- p. 66 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Graphique 1 ● Bénéficiaires d'une pension de réversion ou d’une allocation veuvage
 
@@ -1342,7 +1291,6 @@ Champ : salariés (1) : retraités du régime général France entière (2) : ru
 - Précisions méthodologiques Construction de l’indicateur : Les données présentées ici portent sur le seul régime général. A partir de 2019, les travailleurs indépendants gérés par les outils de gestion de la sécurité sociale pour les indépendants sont intégrés aux travailleurs salariés. Le flux de nouveaux bénéficiaires correspond au nombre de retraités ayant une date d’effet au cours de l’année n en paiement au 31/12/n-1, 31/12/n et 31/12/n+1. Ainsi, la série des nouveaux retraités d'une année n est établie en janvier n+2 afin d'obtenir un effectif stabilisé correspondant à la date réelle de départ de la prestation. L’effectif total de bénéficiaires correspond au nombre de pensions de réversion et d’allocations veuvage connu au 31 décembre de l’année (hors comptes suspendus). Il ne tient pas compte des attributions de l’année suivante qui sont à effet rétroactif. Organisme responsable de la production de l’indicateur : CNAV
 
 <!-- p. 67 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.16. Bénéficiaires de retraites anticipées (longues carrières, handicap, amiante, pénibilité, inaptitude ou invalidité)
 
@@ -1359,7 +1307,6 @@ Le dispositif RACL, créé par la réforme des retraites de 2003 qui prolongeait
 Au régime général, le dispositif de retraite anticipée « longues carrières » concerne, en 2020 près de 22 % des nouveaux retraités, anciens travailleurs salariés et indépendants, soit 141 000 départs (cf. tableau 1). Les effectifs concernés par un départ en retraite anticipée « longues carrières » ont varié de manière importante depuis sa mise en place, en lien avec les changements de modalités d’accès au dispositif, et avec les mutations sociodémographiques, notamment l’augmentation de l’âge moyen de fin d’études (effet baissier sur l’effectif de bénéficiaires) et du taux d’activité des femmes (effet haussier sur l’effectif). Ainsi, en 2004, 113 000 assurés du RG ont bénéficié du dispositif. Les flux de bénéficiaires sont restés supérieurs à 100 000 jusqu’en 2008 et ont chuté de près de 80 % en 2009, en raison de l’allongement de la durée d’assurance requise et du durcissement des possibilités de régularisation de cotisations arriérées. Certains départs se sont toutefois reportés sur l’année suivante expliquant le quasi-doublement du nombre de départs en retraite anticipée constaté en 2010. L’augmentation de l’âge légal et les assouplissements du dispositif de retraite anticipée liés au décret du 2 juillet 2012 ont conduit à une hausse notable des effectifs, portant le nombre de nouveaux départs avant l’âge légal à plus de 86 000 en 2012, puis à plus de 144 000 en 2013. Malgré la poursuite du recul de l’âge, la hausse des
 
 <!-- p. 68 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 effectifs s’est poursuivie en 2014, notamment soutenue par l’entrée en vigueur de la loi du 20 janvier 2014 qui étend le champ des périodes prises en compte conduisant à des effectifs de nouveaux bénéficiaires de l’ordre de 156 000. Si la tendance à la hausse s’est prolongée en 2015 et en 2016, elle marque le pas en 2017 en raison de l’entrée en vigueur de la liquidation unique des régimes alignés (Lura) au 1er juillet de cette année-là. Effectivement, l’instauration de la Lura a entraîné une baisse du nombre de liquidations à partir du second semestre de l’année. Depuis 2017, l’effectif suit une tendance à la baisse, qui devrait se poursuivre au cours des prochaines années, toujours du fait des changements sociodémographiques et législatifs.
 
@@ -1386,7 +1333,6 @@ Sources : Cnav pour le régime général, SRE pour la fonction publique d’Etat
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 En 2019, le nombre de départs en retraite anticipée « longues carrières » avait diminué d’environ 19 000 (pour les retraités anciens travailleurs salariés). Une partie de cette baisse, pourrait être expliquée par l’entrée en vigueur des coefficients minorants Agirc-Arrco. Une partie des assurés ont pu reculer leur départ pour éviter ces coefficients. En 2020, les départs en retraite anticipée augmenteraient légèrement : ces mêmes assurés peuvent liquider sans coefficient minorant, mais toujours en RACL pour la plupart. En tenant compte des anciens travailleurs indépendants et des anciens travailleurs salariés, les effectifs de retraités du régime général partis en RACL sont majorés de plus de 12 000 assurés en 2020 par rapport à 2019. Les évolutions des départs anticipés pour les anciens salariés ou exploitants agricoles sont similaires à celles observées pour le régime général. Le nombre de départs anticipés, en forte hausse entre 2009 et 2016, a ensuite diminué entre 2017 et 2020. Parmi les nouveaux retraités, environ 10 100 salariés agricoles et 8 000 agriculteurs exploitants ont bénéficié d’une retraite anticipée en 2020. Cette baisse est liée à la fois à la liquidation unique supprimant les doubles comptes pour les salariés agricoles, et au durcissement des conditions d’éligibilité.
 
@@ -1397,7 +1343,6 @@ Dans la fonction publique, le nombre de bénéficiaires de la retraite anticipé
 Sources des données : Les données du régime général, qui concernent les droits directs contributifs, sont calculées sur la base des dates d'effet (correspondant à la date d'ouverture des droits). Les données sont entièrement observées de 2006 à 2019 et en partie projetées en 2020 (source : Système Nationale des Statistiques Prestataires - SNSP). A partir de 2019*, les données sur les travailleurs indépendants sont intégrées dans le flux de départs à la retraite du régime général (source : Système d’Information Statistique de Liquidation Unique des Régimes Alignés – SIS Lura). Le champ de l’indicateur est complété par des éléments issus de la MSA et des régimes de la fonction publique. Concernant les retraites anticipées pour handicap ou incapacité permanente et les départs pour inaptitude et invalidité, il s’agit de données de flux de nouvelles attributions annuelles. Les données de la MSA ainsi que les données de la FPE correspondent également à des données de flux de nouveaux retraités (en date d’attribution). Les données de la CNRACL (FPT et FPH) correspondent en revanche à des données en date d’effet. Les données de la fonction publique d’État présentées dans cette fiche concernent les pensions civiles de retraite entrées en paiement l’année étudiée, y compris pensions anciennement cristallisées et soldes de réserve, hors pensions temporaires d’orphelins et pensions des agents antérieurement affiliés aux collectivités publiques de Mayotte (CRFM). Organismes responsables de la production de l’indicateur : CNAV, CNRACL, DSS, MSA
 
 <!-- p. 70 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### 1.16.2. Bénéficiaires des autres dispositifs de départ en retraite anticipée (handicap, amiante, pénibilité, inaptitude, invalidité)
 
@@ -1418,7 +1363,6 @@ La prise en compte de l’invalidité dans la fonction publique diffère sensibl
 Les régimes de la fonction publique prévoient deux dispositifs visant à prendre en compte la pénibilité de certains emplois : le départ anticipé pour catégorie active et le départ anticipé pour catégorie insalubre. Les emplois de catégorie active sont des emplois exposés à un risque particulier ou à des fatigues exceptionnelles. La retraite anticipée pour « catégorie insalubre » concerne les agents des réseaux souterrains des égouts et les agents du corps des identificateurs de l’institut médico-légal de la préfecture de police de Paris.
 
 <!-- p. 71 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p071-t064 pages=71 -->
 - **Titre** : Tableau 1 ● Retraites pour inaptitude ou invalidité au régime général et part dans les attributions de pensions
@@ -1481,7 +1425,6 @@ La réforme des retraites de 2010 a introduit le recul progressif de l’âge l�
 - facteurs liés à un environnement agressif, comme l’exposition à certains agents chimiques dangereux, à des températures extrêmes ou encore au bruit ;
 
 <!-- p. 72 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 - rythmes de travail, comme le travail de nuit, le travail en équipes successives alternantes ou encore le travail répétitif caractérisé par la répétition d’un même geste. Une commission pluridisciplinaire est chargée de l’examen des conditions d’exposition aux facteurs de risques professionnels et du lien entre l’incapacité permanente et cette exposition. Ce dispositif ne concerne pas l’ex-RSI, ni les régimes de la fonction publique. L’ordonnance du 22 septembre 2017, relative à la prévention et à la prise en compte des effets de l'exposition à certains facteurs de risques professionnels et au compte professionnel de prévention, modifie les conditions d’accès à ce dispositif pour les salariés dont l’incapacité permanente est consécutive à une maladie professionnelle résultant de l’exposition à un des facteurs de risque de pénibilité suivants : manutentions manuelles de charge, postures pénibles, vibrations mécaniques et agents chimiques dangereux (cf. paragraphe compte prévention pénibilité). Pour ces salariés, à partir du 1er octobre 2017, le passage par une commission pluridisciplinaire est supprimé. En 2019, un peu plus de 1 700 retraites ont été attribuées au titre de l’incapacité permanente au régime général, soit 0,3 % des effectifs (cf. tableau 4).
 
@@ -1530,7 +1473,6 @@ La loi du 21 août 2003 a autorisé les départs avant l’âge légal et à tau
 En 2020, 2 500 nouveaux retraités anciens travailleurs salariés et indépendants du régime général ont bénéficié de ce dispositif, soit 0,4 % de l’ensemble des nouveaux retraités (cf. tableau 5). Après l’ouverture du dispositif en 2005, le nombre de nouveaux bénéficiaires est resté relativement stable avec 1 000 à 1 300 nouveaux départs anticipés pour handicap chaque année jusqu’en 2011. Le nombre de bénéficiaires a fortement progressé en 2012 et
 
 <!-- p. 73 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 2013 compte tenu de l’ouverture du dispositif aux assurés bénéficiant de la RQTH. Une tendance à la hausse, moins marquée et moins régulière, se poursuit jusqu’en 2016. Après avoir été stables autour de 2 900 jusqu’en 2019, les effectifs se replient légèrement en 2020. Moins de 200 anciens salariés agricoles ont bénéficié d’une retraite anticipée pour handicap en 2020. Les régimes de la fonction publique comptent pour cette même année, environ 450 nouveaux bénéficiaires, soit des proportions similaires. Retraites au titre de l’amiante
 
@@ -1545,14 +1487,12 @@ Le compte a été transformé en 2017 : il s’appelle désormais compte profess
 - bénéficier d’une majoration de durée d’assurance pour anticiper leur départ en retraite (73 % des salariés), - utiliser leurs points pour passer à temps partiel (19 %), - financer une formation (9 %). A noter que l’indicateur AT-MP n°1.8 présente l’évolution du nombre de salariés déclarés exposés depuis la mise en place du compte.
 
 <!-- p. 74 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Précisions méthodologiques
 
 Sources des données : Au régime général, les chiffres sur les effectifs de nouveaux bénéficiaires des différents dispositifs sont issus du Système National des statistiques prestataires (SNSP) de la Cnav. Il s’agit de données de flux de nouveaux retraités par année de liquidation de la pension (quelle que soit la date d’effet). Les données relatives au compte professionnel de formation sont issues du système d’information SIPP. Les données de la MSA ainsi que les données de la FPE correspondent également à des données de flux de nouveaux retraités (en date d’attribution). Les données de la CNRACL (FPT et FPH) correspondent en revanche à des données en date d’effet. Jusqu'en 2013, les anciens artisans et commerçants ayant bénéficié d'une retraite attribuée sous forme de versement forfaitaire unique (VFU) sont exclus du décompte des effectifs. Entre mars 2014 et 2019, l’ex-RSI ne versait plus les pensions inférieures au seuil du VFU sous forme de capital mais sous forme de rente, les pensionnés qui en bénéficiaient sont donc comptabilisés dans les effectifs. A partir de 2020, l’ex-RSI est intégré au Régime général. Toutefois, l’évolution des outils de gestion ne permet pas encore d’intégrer les indépendants au régime général pour tous les indicateurs. Dans ce cas, le champ est restreint aux seuls anciens travailleurs salariés. Les données de la fonction publique d’État présentées dans cette fiche concernent les pensions civiles de retraite entrées en paiement l’année étudiée, y compris pensions anciennement cristallisées et soldes de réserve, hors pensions temporaires d’orphelins et pensions des agents antérieurement affiliés aux collectivités publiques de Mayotte (CRFM). La réforme des retraites de 2014 a instauré le principe d’une liquidation unique (calcul et versement) des pensions de retraite de base des assurés nés après 1953 ayant été affiliés à au moins deux des régimes dits alignés (appliquant les mêmes règles de calcul des pensions) : le régime général (RG), l’ex-RSI et le régime des salariés agricoles (MSA). Entré en vigueur le 1er juillet 2017, le dispositif a des conséquences importantes sur le niveau moyen des pensions et le nombre de liquidations dans ces régimes. Organismes responsables de la production de l’indicateur : CNAV, CNRACL, DSS, MSA, SRE.
 
 <!-- p. 75 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.17. Bénéficiaires de cumul d’une activité avec la retraite
 
@@ -1565,7 +1505,6 @@ Environ 388 000 assurés ont cumulé un report de salaire du secteur privé (hor
 [^1]: 1 À l’exception des droits à pension de retraite (régime complémentaire des cadres (Agirc) au titre de la tranche C), dont l’âge d’ouverture ou pour lesquels l’annulation de la décote, est supérieur à l’âge de droit commun.
 
 <!-- p. 76 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p076-t054 pages=76 -->
 - **Titre** : Tableau 1 ● Part des retraités nés en 1946 ayant cumulé un emploi et une retraite, selon le régime principal de retraite et d’emploi
@@ -1595,7 +1534,6 @@ A la fin décembre 2018, environ 190 000 cotisants de la SSI (l’ex-RSI) étaie
 - Suite à l’intégration des indépendants au Régime général en 2020, ces derniers ne font plus l’objet d’un suivi particulier. Ils seront insérés dans le champ de l’effectif RG à partir de 2021. En matière de cumul emploi-retraite, les règles appliquées aux salariés agricoles sont les mêmes qu’au régime général. Pour les non-salariés agricoles, le cumul emploi retraite libéralisé (intra-régime) est possible depuis janvier 2009 sous les mêmes conditions que les autres régimes et est assorti de quelques conditions favorisant l’installation
 
 <!-- p. 77 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 des jeunes agriculteurs. A la MSA, environ 77 600 assurés ont bénéficié du dispositif en 2020 : 26 300 cotisants exploitants agricoles et 51 300 salariés agricoles percevaient une retraite de la MSA (cf. tableau 3).
 
@@ -1647,14 +1585,12 @@ Source : MSA. Champ: Retraités de la MSA ayant pris leur retraite en N-1 ou ava
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ###### Précisions méthodologiques
 
 Sources des données : Dans la mesure où les règles de cumul sont différentes selon les régimes de retraite de base, il n’est pas possible de sommer les différentes données présentées dans le corps du texte de cet indicateur. Pour les cumulants au régime général, les données, issues de l’appariement des données du SNSP de la Cnav et des DADS, portent donc uniquement sur le cumul d’une retraite au régime général avec un emploi dans le secteur privé. En 2020, il existe une population de travailleurs indépendants ayant une retraite au régime général liquidée avant le 31/12/2019. Bien que ces assurés cotisent au régime général depuis 2020, ils ne sont pas encore intégrés dans les données du graphique 1. A partir de 2021, ces assurés seront intégrés au champ, de même que les indépendants en cumul ayant liquidé à partir de 2020. Les éléments concernant les assurés de la SSI percevant des revenus et qui avaient liquidé une pension au régime général sont issus d’un rapprochement des données de l’ex-SSI et de la Cnav. La première opération a eu lieu en 2009 pour une situation arrêtée au 31 décembre 2008. L’opération menée en 2013 sur des données de 2012 a donné lieu à une étude publiée en 2014 (Dardier A. et Gaudemer C. (2014), « Actif au RSI et retraité au régime général à fin 2012», n°82, Zoom, RSI, Juillet). En 2015, la base a été constituée sur les données au 31 décembre 2014 sous forme de panel afin de suivre individuellement la situation de cumul emploi-retraite. Cette base anonymisée contient ainsi 995 097 observations d’assurés cotisants à la SSI âgés de 55 ans et plus. Les éléments concernant les assurés de la Cnav, de l’IRCANTEC ou de la Carpimko percevant des revenus et qui ont liquidé une pension à la CNRACL sont issus d’un rapprochement des données de la Carpimko, de la Cnav, de la CNRACL et de l’Ircantec en 2012, qui a donné lieu à deux études publiées en 2015 (Bac C., Dardier A. et Bridenne I. (2015), «Les salariés au régime général retraités de la fonction publique hospitalière ou territoriale : une seconde carrière après la retraite ?», n°29, Cadr@ge, Cnav, juin ; Bac C., Bridenne I, Dardier A. et. Micallef P. (2015), « Éclairage sur la reprise d’activité des retraités des fonctions publiques territoriale et hospitalière », n°12, QRS, CDC, juillet). Evolutions législatives du cumul emploi-retraite : Avant 2009, le cumul emploi-retraite au sein d’un même groupe de régimes était toujours plafonné. Au sein du régime général, les assurés pouvaient cumuler le bénéfice de leur pension de retraite avec la perception de revenus d’activité, sous une double condition de rupture du lien avec le dernier employeur avant la liquidation de la pension, et de plafond de ressources. Un retraité ne pouvait reprendre une activité auprès de son dernier employeur qu’à l’issue d’une durée minimale de six mois après la liquidation de la retraite. L’addition des ressources des pensions de base et complémentaires et des revenus d’activité ne pouvait excéder la moyenne des trois derniers salaires bruts mensuels d’activité. Depuis le 1er janvier 2007, si le montant de 1,6 SMIC est supérieur aux trois derniers salaires, c’est ce dernier qui est retenu. La loi de financement de la sécurité sociale pour 2009 a institué le cumul emploi-retraite libéralisé en supprimant le plafonnement des revenus pour les retraités ayant liquidé toutes leurs pensions des régimes obligatoires de retraite dès lors qu’ils ont atteint l’âge légal de départ en retraite et qu’ils totalisent la durée d’assurance requise pour obtenir une retraite à taux plein, ou qu’ils ont atteint l’âge d’obtention du taux plein. Le retraité qui ne remplit pas toutes les conditions nécessaires au cumul intégral doit remplir les conditions prévues pour le cumul plafonné. La réforme des retraites de 2014 a modifié les règles du cumul emploi-retraite en supprimant la notion de groupe de régimes et en rendant les cotisations dues dans le cadre de la reprise d’activité non génératrices de droits nouveaux à retraite. Depuis le 1er avril 2017, lorsque le plafond de revenus est dépassé pour le bénéfice du cumul emploi retraite plafonné, la pension n’est plus suspendue mais réduite à due concurrence. Organismes responsables de la production de l’indicateur : Cnav, DSS
 
 <!-- p. 79 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### 1.17.2. Bénéficiaires de la retraite progressive
 
@@ -1707,7 +1643,6 @@ Sources des données : Cnav, MSA et ex-RSI, France entière. Depuis 2020, les ch
 # 2. OBJECTIFS / RESULTATS
 
 <!-- p. 83 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 <!-- tableau id=p083-t140 pages=83 -->
 - **Titre** : LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
@@ -1730,7 +1665,6 @@ Sources des données : Cnav, MSA et ex-RSI, France entière. Depuis 2020, les ch
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 2 • Objectifs / Résultats Obj ectif n°1 : Assurer un ni veau de vi e adapté aux retr aités et g arantir la soli darité entre retr aités -->
 
 ### 2.1. Garantir aux retraités des ressources en phase avec celles des actifs
 
@@ -1763,7 +1697,6 @@ Finalité Le système de retraite remplit une fonction de remplacement des reven
 [^23]: 23 950 23 980 23 900
 
 <!-- p. 85 -->
-<!-- entete-page: Objectif n°1 : Assurer un niveau de vie adapté aux retraités et garantir la solidarité entre retraités 2 • Objectifs / Résultats -->
 
 ###### Graphique 2 ● Cas-types présentant le taux de remplacement net au niveau du salaire moyen
 
@@ -1774,7 +1707,6 @@ Construction de l’indicateur Le taux de remplacement agrégé rapporte le mont
 ###### Organismes responsables de la production de l’indicateur : Insee – DSS
 
 <!-- p. 86 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ##### 2.1.2. Niveau de vie médian des retraités rapporté à celui des actifs
 
@@ -1856,7 +1788,6 @@ Montants mensuels nets de CSG et de CRDS, en euros 2019 2004 2005 2006 2007 2008
 1 Insee première, « Les niveaux de vie en 2014 », n°1614, septembre 2016.
 
 <!-- p. 87 -->
-<!-- entete-page: Objectif n°1 : Assurer un niveau de vie adapté aux retraités et garantir la solidarité entre retraités 2 • Objectifs / Résultats -->
 
 ###### Graphique 2 ● Revenu net moyen des plus de 65 ans rapporté au revenu net moyen dans une sélection de pays de l’OCDE en 2016
 
@@ -1867,7 +1798,6 @@ Construction de l’indicateur L’indicateur proposé rapporte le niveau de vie
 ###### Organismes responsables de la production de l’indicateur : Insee – DSS
 
 <!-- p. 88 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.2. Veiller au maintien du pouvoir d’achat des pensions
 
@@ -1934,14 +1864,12 @@ AGIRC
 Source : DSS. L’évolution des prix a atteint 9,9 % sur la même période. Les pensions AGIRC ont décroché une première fois en 2011, sous l’effet de la faible revalorisation décidée dans le cadre de l’accord AGIRC-ARRCO 2011. Entre 2013 et 2016, les courbes sont parallèles, reflétant une stabilisation du pouvoir d’achat. Les pensions évoluent à nouveau moins rapidement que l’inflation entre 2017 et 2020 sous l’effet de plusieurs mesures : le décalage, en 2018, de la revalorisation des pensions de retraite au 1er janvier (contre le premier octobre) et les mesures de revalorisation maîtrisée mises en œuvre dans le cadre des PLFSS pour 2019 et 2020. La revalorisation de l’ensemble des pensions de base en 2019 a été limitée à 0,3 %. En 2020, une revalorisation différenciée a eu lieu, les pensions inférieures à 2000 € étant revalorisée de 1 % et celles supérieures à 2000 € de 0,3 %. Pour ces raisons, la garantie du pouvoir d’achat prévue par l’article 27 de la loi du 21 août 2003 n’est pas atteinte sur la période. On observe de légères pertes de pouvoir d’achat : 1,3 point pour les pensions du régime général et de la fonction publique inférieures à 2000 € (2,1 points pour les pensions supérieures à ce seuil de revenu), et 2,8 points pour l’ARRCO. La perte est en revanche plus marquée pour l’AGIRC (-4,8 points). En 2021, les pensions du régime général et de la fonction publique ont été revalorisées de 0,4 %, tandis que l’inflation 2020 s’est établie à 0,6 %. Les pensions de l’AGIRC et de l’ARRCO n’ont, quant à elles, pas évolué.
 
 <!-- p. 89 -->
-<!-- entete-page: Objectif n°1 : Assurer un niveau de vie adapté aux retraités et garantir la solidarité entre retraités 2 • Objectifs / Résultats -->
 
 Construction de l’indicateur Les indices sont construits à partir des revalorisations annuelles des pensions et des indices de prix à la consommation mensuels hors tabac publiés par l’Insee (champ métropole + DOM). La LFSS pour 2016 a modifié le mode de revalorisation des prestations de sécurité sociale et notamment des pensions de retraite. Depuis 2016, la revalorisation est fonction de l’inflation constatée sur les douze derniers mois glissants. Auparavant, la revalorisation était égale à la prévision d’inflation pour l’année n établie par la commission économique de la Nation et ajustée sur la base de l’inflation définitive constatée pour n-1. En outre, les dates de revalorisation ont été décalées plusieurs fois, de janvier à avril (LFSS pour 2009), puis à octobre (LFSS pour 2014), et enfin à nouveau à janvier (LFSS pour 2018) avec une année blanche en 2018. L’indicateur étant calculé en moyenne annuelle, il augmente néanmoins en 2018, du fait de la revalorisation d’octobre 2017. Précisions méthodologiques L’indicateur retenu permet d’approcher l’évolution du pouvoir d’achat des pensions à condition que le niveau des prélèvements pesant sur celles-ci reste stable (soit CSG, CRDS, CASA, auxquels s’ajoute la cotisation d’assurance maladie pour les régimes complémentaires).
 
 ###### Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 90 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.3. Lutter contre la pauvreté des retraités
 
@@ -1961,7 +1889,6 @@ Finalité Le système de retraite prévoit plusieurs dispositifs qui visent à g
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: Objectif n°1 : Assurer un niveau de vie adapté aux retraités et garantir la solidarité entre retraités 2 • Objectifs / Résultats -->
 
 ###### Graphique 2 ● Taux de pauvreté des plus de 65 ans dans une sélection de pays de l’OCDE (2016)
 
@@ -1992,7 +1919,6 @@ Précisions méthodologiques L’indicateur est calculé à partir des données 
 ###### Organismes responsables de la production de l’indicateur : Insee – DSS
 
 <!-- p. 92 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.4. Limiter les écarts de pensions
 
@@ -2007,7 +1933,6 @@ L’indicateur rapportant le seuil du 1er décile à la pension moyenne est stab
 Source : EIR 2016 de la Drees. Champ : retraités de droit direct à carrière complète résidant en France ou à l’étranger, vivants au 31 décembre 2016, pondérés pour être représentatifs des retraités de la génération en vie à l’âge de 66 ans. Note de lecture : les 10 % de retraités à carrière complète de la génération 1950 ayant les pensions les plus faibles perçoivent une pension nette qui se situe en dessous de 51 % de la pension nette moyenne de la génération (droits directs uniquement). Entre les générations 1926 et 1950, le rapport entre les 10 % des retraités à carrière complète ayant les pensions les plus élevées et les 10 % ayant les pensions les moins élevées est resté quasi-stable (cf. graphique 2) : les premiers perçoivent une pension nette en moyenne 3 fois plus élevée que les seconds. Néanmoins, alors qu’il n’a pas bougé pour les femmes, ce rapport s’est réduit pour les hommes : alors que pour la génération 1926 les premiers perçoivent en moyenne une pension près de 5 fois supérieurs au second, ce rapport diminue d’un point pour la génération 1950.
 
 <!-- p. 93 -->
-<!-- entete-page: Objectif n°1 : Assurer un niveau de vie adapté aux retraités et garantir la solidarité entre retraités 2 • Objectifs / Résultats -->
 
 ###### Graphique 2 ● Rapport interdécile de pension nette parmi les retraités à carrière complète
 
@@ -2028,7 +1953,6 @@ Source des données : Les données ayant servi à produire ces indicateurs provi
 ###### Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 94 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.5. Réduire l’écart de pension entre femmes et hommes
 
@@ -2043,7 +1967,6 @@ Sources : EACR, EIR, modèle ANCETRE de la Drees, Inflation INSEE / calculs DSS.
 (1) Partie de la retraite dont bénéficiait ou aurait pu bénéficier l’assuré décédé, versée à l’époux survivant Sources : EACR, EIR, modèle ANCETRE de la Drees. Champ : retraités titulaires d’un droit direct dans un régime de retraite de base ou complémentaire, résidant en France ou à l’étranger, vivants au 31 décembre de l’année n. Note de lecture : En 2019, les femmes disposaient en moyenne d’une pension de droit direct inferieure de 37 % à celle des hommes. En prenant en compte les pensions de réversion cet écart est de 24 %.
 
 <!-- p. 95 -->
-<!-- entete-page: Objectif n°1 : Assurer un niveau de vie adapté aux retraités et garantir la solidarité entre retraités 2 • Objectifs / Résultats -->
 
 En 2019, les pensions brutes moyennes en euros constants ont baissé de 1,2 % par rapport à 2018 pour les femmes et les hommes. Entre 2018 et 2019, les écarts de pension de droit direct entre les femmes et les hommes se sont réduits de 1 point, alors qu’avec prise en compte des pensions de réversion ces écarts sont stables depuis 2016 (24 %). L’ensemble des avantages de retraite de droit direct perçus par les femmes s’élève à 1 120 € par mois, soit 63 % du montant moyen perçu par les hommes. Si l’on prend en compte la pension de réversion, la pension des femmes s’élève alors à 1 380 €, soit 76 % du montant perçu par les hommes (écart de 24 %). Si les régimes de retraite de base assurent une certaine redistribution entre genres en raison des dispositions non contributives qui avantagent les carrières incomplètes (notamment les majorations de durée d’assurance pour enfants), la logique des régimes complémentaires est davantage contributive. Ces écarts sont tout d’abord le reflet des inégalités entre femmes et hommes dans la durée des carrières validées pour l’assurance vieillesse. En effet, les femmes interrompent plus fréquemment leurs carrières pour éduquer les enfants et recourent également plus fréquemment au temps partiel. Les règles de validation de trimestres permettent cependant d’amortir pour partie les conséquences d’une activité à temps réduit sur les droits à la retraite. Les écarts de pension par genre découlent également des disparités salariales pendant la vie active qui se reflètent dans les droits à la retraite acquis du fait du caractère contributif du système de retraite français. Ces effets sont néanmoins pour partie atténués par des mécanismes de solidarité entre assurés, dont certains bénéficient majoritairement aux femmes comme les majorations de durées d’assurance pour enfants, l’assurance vieillesse des parents au foyer et les minimas de pensions. Sur une plus longue période, les écarts de pension de droit direct entre les femmes et les hommes se réduisent lentement. En effet, si depuis 2004 les écarts de pensions de droit direct (y compris avec pension de réversion) entre les femmes et les hommes ne cessent de diminuer (passant respectivement de 46 % à 37 % et de 30 % à 24 %, soit une baisse de 9 et 6 points), cette évolution est contenue sur les dernières années. Cela s’explique par le fait que le complément de pension (comprenant la pension de réversion), qui bénéficie davantage aux femmes qu’aux hommes en proportion du montant de pension, a évolué moins vite que les pensions de droit direct. En effet, le montant de la pension de réversion d’une femme dépend du montant que percevait son mari. De plus, avec l’augmentation de la pension de droit direct des femmes, de plus en plus de femmes dépassent la condition de revenu maximum nécessaire pour bénéficier d’une pension de réversion. D’après le Conseil d’orientation des retraites (COR), les écarts entre le montant moyen des pensions des femmes et des hommes devraient continuer de diminuer, atteignant 19 % vers 2025 pour descendre à 11 % vers la fin des années 2050, et se stabiliser autour de 12 % à partir de 2060. Ainsi les écarts de pension entre les femmes et les hommes continueraient de se réduire d’ici 2070, sans disparaître totalement notamment du fait d’écarts de salaire persistants1. Notons que les changements récents de méthodologie dans le rapport du COR relatifs aux hypothèses retenues pourraient modifier les résultats présentés. Précisions méthodologiques Par « retraités de droit direct », on entend l’ensemble des assurés bénéficiant d’un droit propre à une prestation vieillesse versé en rente. Dès lors, sont exclues les personnes bénéficiant exclusivement d’une prestation au titre d’un droit dérivé (pensions de réversion, pensions vieillesse de veufs ou veuves), percevant une prestation de droit direct non contributive au titre du minimum vieillesse (allocation aux vieux travailleurs salariés - AVTS …), ou ayant perçu un versement forfaitaire unique (VFU). L’enquête annuelle auprès des caisses de retraite (EACR) repose sur des données administratives fournies par les caisses de retraite. Portant sur la situation en fin d’année de quinze régimes de base et cinq régimes complémentaires en 2019, cette enquête couvre la quasi-totalité du champ des retraités. Les données relatives à l’année n sont disponibles en fin d’année n+1. L’échantillon inter-régimes de retraités (EIR) est également construit à partir des données administratives des caisses de retraite, mais celles-ci sont regroupées par individu. L’EIR permet notamment, contrairement à l’EACR, d’avoir des informations sur les polypensionnés et donc d’estimer le nombre de retraités. Cette base concerne les retraités nés et résidant en France ou à l’étranger. Le modèle ANCETRE a été conçu pour rapprocher au mieux les données de l’EIR et celles de l’EACR. Il actualise la dernière version disponible de l’EIR en faisant vieillir les retraités déjà présents et en ajoutant de nouveaux retraités. La montée en charge de certains dispositifs comme le recul de l’âge légal est notamment simulée. Les évolutions des effectifs et des pensions des principales caisses de retraite fournies par l’EACR et les évolutions démographiques fournies par l’Insee sont également prises en compte. Il permet d’estimer tous les ans les principales grandeurs tous régimes (effectifs de retraités, montant des pensions, nouveaux retraités, ...). Les évolutions entre 2007 et 2008 et entre 2011 et 2012 sont à prendre avec précaution, les données 2004-2007 étant estimées à partir de l’EIR 2004, les données 2008-2011 étant estimées à partir de l'EIR 2008, les données 2012-2016 étant estimées à partir de l'EIR 2012, et les données 2016-2019 étant estimées à partir de l’EIR 2016.
 
@@ -2052,7 +1975,6 @@ En 2019, les pensions brutes moyennes en euros constants ont baissé de 1,2 % pa
 [^1]: 1 Conseil d’orientation des retraites, rapport annuel du COR – juin 2019, « Évolutions et perspectives des retraites en France »
 
 <!-- p. 96 -->
-<!-- entete-page: 2 • Objectifs / Résultats Obj ectif n°2 : Amélior er la connai ssance par l es assurés de l eurs dr oits à l a r etrai te -->
 
 ### 2.6. Généraliser les dispositifs de droit à l'information des assurés
 
@@ -2067,7 +1989,6 @@ Source : GIP Union Retraite. Le taux d'expédition des RIS reste stable en 2020 
 Le taux d’expédition des EIG a connu une forte baisse en 2016 qui s’explique par la prise en compte pour la première fois de la génération qui atteignait 65 ans en 2016, résultat du recul progressif de l’âge de départ à la retraite. Le taux progresse en 2017 de 3 % pour atteindre 77 % puis atteint 85 et 84 % en 2018-2019. Le taux d’expédition à isopérimètre des EIG, soit sans la deuxième génération à avoir été affectée par le recul de l’âge du taux plein systématique (1952), reste stable par rapport aux années précédentes soit 89 % en 2020 (cf. graphique 2).
 
 <!-- p. 97 -->
-<!-- entete-page: Objectif n°2 : Améliorer la connaissance par les assurés de leurs droits à la retraite 2 • Objectifs / Résultats -->
 
 ###### Graphique 2 ● Part des assurés éligibles à recevoir une estimation indicative globale (EIG)
 
@@ -2078,7 +1999,6 @@ Source : GIP Union Retraite. Depuis 2016, le GIP Union Retraite pilote le déplo
 Source : GIP Union Retraite. Satisfaction des assurés Comme tous les ans depuis la campagne de 2007, le GIP fait réaliser une enquête de satisfaction auprès des destinataires du droit à l’information. Les résultats montrent que la quasi-totalité des bénéficiaires (90 %) jugent la démarche d’envoi systématique « utile », voire « très utile », mais que cette proportion demeure inférieure à celle observée en 2019 (cf. graphique 4).
 
 <!-- p. 98 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ###### Graphique 4 ● Part des bénéficiaires qui jugent la démarche d’envoi systématique « utile »
 
@@ -2095,7 +2015,8 @@ Source : GIP Union Retraite. Construction de l'indicateur Dans le cadre du GIP (
 ###### Organisme responsable de la production de l’indicateur : GIP Union Retraite
 
 <!-- p. 99 -->
-<!-- entete-page: Obj ectif n°3 : Augmenter progressi vement l a dur ée d’ acti vi té et accroître l’ empl oi des tr availl eurs âgés Objectif n°3 : Augmenter progressivement la durée d’activité et accroître l’emploi des travailleurs âgés 2 • Objectifs / Résultats -->
+
+## Objectif n°3 : Augmenter progressivement la durée d’activité et accroître l’emploi des travailleurs âgés
 
 ### 2.7. Accroître l’âge effectif au départ à la retraite
 
@@ -2106,7 +2027,6 @@ Finalité Les réformes de 2003, 2010 et 2014, visant à préserver l’équilib
 (p) : prévision Remarque : Entre 2004 et 2019 (partie gauche du graphique), sont comptabilisés les retraités, anciens travailleurs salariés. A partir de 2019* (partie droite du graphique) sont comptabilisés les retraités anciens travailleurs salariés et indépendants Source : CNAV
 
 <!-- p. 100 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Au régime général, la création de la retraite anticipée pour carrières longues en 2004 a fait baisser l’âge moyen des départs en retraite lors de sa mise en place. Cette baisse a été plus marquée pour les hommes, qui en étaient les principaux bénéficiaires (plus de 85 % au régime général). L’âge moyen de départ en retraite des anciens travailleurs salariés augmente ensuite régulièrement depuis 2008 : il est passé de 61 ans en 2008 à 62,8 ans en 20191. Cette évolution s’explique par la combinaison de plusieurs facteurs, notamment les dispositifs de retraite anticipée, les politiques de relèvement de l’âge légal de départ à la retraite et les effets de structure démographique. En 2020 et 2021, l’âge moyen des retraités anciens travailleurs salariés et indépendants est stable, proche de 63 ans (cf. graphique1).
 
@@ -2115,7 +2035,6 @@ Plus précisément, le durcissement des conditions pour un départ anticipé, ap
 [^1]: 1 L’indicateur retenu ici se fonde sur les données en date d’effet, qui décrivent précisément les comportements de départ mais nécessitent des estimations pour tenir compte des attributions tardives. Ces données sont différentes de celles affichées par la Cnav sur son site internet, évaluées en date de liquidation.
 
 <!-- p. 101 -->
-<!-- entete-page: Objectif n°3 : Augmenter progressivement la durée d’activité et accroître l’emploi des travailleurs âgés 2 • Objectifs / Résultats -->
 
 ###### Graphique 2 ● Structure des âges de départ par année de départ
 
@@ -2158,7 +2077,6 @@ Source : Cnav ; (p) : projection Remarque : Entre 2008 et 2019 (partie gauche du
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Après une période de relative stabilité entre 2006 et 2008, les âges moyens ont augmenté à partir de 2009. Malgré une baisse en 2010 (excepté pour la MSA non-salariés) et en 2013, ces âges tendent à progresser sur l’ensemble de la période 2008 à 2018. Depuis 2018, ils sont relativement stables, voire en recul. Globalement, l’âge moyen de départ en retraite des assurés de la fonction publique a progressé de manière plus marquée que pour les assurés du secteur privé entre 2004 et 2020. Sur cette période, et particulièrement à partir de 2012, les âges moyens de départ en retraite des assurés de la FPT, FPH et FPE ont respectivement augmenté de 4,1 ans, 4,8 ans et 4,1 ans. Cette hausse est notamment la conséquence d’un durcissement général des conditions de départ à la retraite mis en place par la réforme de 2010. Les âges minimums de départ à la retraite ont été progressivement augmentés de 2 ans. La baisse de l’âge moyen de départ en retraite de 2011 malgré le durcissement des conditions de départ s’explique par la suppression, à partir du 1er janvier 2012, du dispositif de départ anticipé pour raison familiale (excepté pour les mères nées entre 1951 et 1955). L’annonce de cette suppression a engendré une hausse importante du recours à ce dispositif en 2011 : la part de ces départs en retraite est passée de 17 % en 2010 à 28 % en 2011 pour la FPT et de 24 % à 41 % pour la FPH. Les départs précoces de 2011 ont en revanche généré un rebond de l’âge moyen de départ en retraite l’année suivante. Dans son rapport sur le vieillissement (Ageing report), la commission européenne publie des âges de sortie du marché du travail par pays. Ces âges sont différents de ceux du départ en retraite, les assurés pouvant cesser leur activité avant leur départ (chômage par exemple), ou après leur départ (cumul emploi-retraite par exemple). Au sein des pays européens, la France se distingue par un âge moyen de sortie du marché du travail plutôt bas. En 2019, d’après le modèle de calcul de commission européenne, cet âge s’établissait à 62,3 ans, soit 1,5 ans plus bas que la moyenne de l’Union européenne.
 
@@ -2179,7 +2097,6 @@ Après une période de relative stabilité entre 2006 et 2008, les âges moyens 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: Objectif n°3 : Augmenter progressivement la durée d’activité et accroître l’emploi des travailleurs âgés 2 • Objectifs / Résultats -->
 
 Construction de l’indicateur Pour le régime général, l’âge pris en compte est celui à la date d’effet de la pension, c'est-à-dire au moment où l’assuré est éligible à une pension de retraite. A partir de 2019*, les données relatives aux travailleurs indépendants sont intégrées dans le flux de départs à la retraite du régime général (source : Système d’Information Statistique de Liquidation Unique des Régimes Alignés – SIS Lura). L’âge moyen de départ en retraite des régimes de la fonction publique (FPE, FPH, FPT) ne tient pas compte des départs pour invalidité et tend à surestimer l’âge de départ. L’écart entre les assurés de la fonction publique et des autres régimes est donc sous-estimé. Les données de la FPE concernent les pensions civiles de retraite entrées en paiement l'année considérée, hors pensions d'invalidité, hors pensions anciennement cristallisées, hors pensions des agents antérieurement affiliés aux collectivités publiques de Mayotte (CRFM), hors pensions principales et hors pensions temporaires d’orphelins. Pour l’ex-RSI, le décompte de retraités jusqu’en 2013 ne présentait pas l'ensemble des retraités ayant acquis des droits dans le régime puisque les assurés ayant bénéficié d'une retraite payée sous forme de versement forfaitaire unique étaient exclus des effectifs de retraités, aussi bien pour le stock que pour le flux. A compter de mars 2014, l’ex-RSI ne verse plus les pensions inférieures au seuil du VFU sous forme de capital mais sous forme de rente et ces derniers sont donc désormais comptabilisés dans les effectifs. Ici, les pensions inférieures au seuil du VFU sont prises en compte à partir de 2014. L’âge conjoncturel est calculé à partir des taux de retraités (nombre de retraités par rapport au nombre d’ayants-droit), pour chaque âge. L’indicateur d’âge moyen de sortie du marché du travail, publié par la commission européenne, est calculé à l’aide du Cohort Simulation Model. Ce modèle permet notamment de calculer des âges de sortie en projection, les âges affichés ici sont ceux pour 2019 (cf. Ageing report pour plus de détails). Pour en savoir plus :
 
@@ -2188,7 +2105,6 @@ Rapport à la Commission des comptes de la Sécurité sociale de juin 2021 (fich
 ###### Organismes responsables de la production de l’indicateur : CNAV / DSS
 
 <!-- p. 104 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.8. Augmenter la durée cotisée et validée lors du départ à la retraite
 
@@ -2213,7 +2129,6 @@ o A des périodes d’assurance attribuées lors d’interruptions de carrière 
 *DAR : Durée d’assurance requise Source : Cnav. Champ : durées tous régimes Note de lecture : lors de leur départ à la retraite, les assurées de la génération 1953 ont validé en moyenne 95 % de la durée d’assurance requise (DAR), alors qu’ils en ont cotisé 81 % en moyenne. Pour la génération 1953, la durée validée au titre d’une activité ayant donné lieu à cotisation (durée cotisée) représente 81 % de la durée d’assurance requise pour obtenir une retraite à taux plein (cf. graphique 1). La durée validée qui prend en compte les périodes assimilés (PA) et les majorations de durée d’assurance (MDA) représente quant à elle en moyenne 95 % de la DAR. Les hommes ont davantage de durée cotisée que les femmes reflétant des carrières plus complètes (91 % de la DAR contre 71 %), mais hommes et femmes valident la même proportion de la durée d’assurance requise pour partir à taux plein (95 %) grâce aux majorations de durée d’assurance (cf. indicateur 1.14). Cet écart de durée cotisée en proportion de la DAR entre les hommes et les femmes est relativement stable entre les générations 1926 et 1953, autour de 20 à 25 points. Hommes et femmes ont des carrières de plus en plus complètes, malgré l’augmentation de la DAR au fil des générations. Alors que les hommes et les femmes de la génération 1926 cotisaient respectivement 75 % et 50 % de la DAR, ces parts sont de 90 % et 70 % pour la génération 1953. Pour les hommes, la hausse de la durée validée, en pourcentage de la DAR, est la plus importante entre les générations 1935 et 1945. Pour les femmes, la durée validée augmente régulièrement à partir de la génération 1935, en lien avec l’amélioration des carrières féminines. En fin de période, la hausse est portée dans une moindre mesure par l’augmentation de l’âge d’annulation de la décote, prévue par la réforme de 2010, entre les générations 1951 et 1955. Les personnes qui attendent l’âge du taux plein pour faire valoir leurs droits à retraite repoussent en conséquence leur départ, ce qui peut les amener à cotiser davantage si elles sont en emploi au moment du départ. Les durées validées évoluent également à la hausse, mais dans une moindre mesure. Ainsi, la durée validée moyenne des hommes, de 91 % de la DAR pour la génération 1926, est de 95 % de celle-ci pour la génération 1953. Pour les hommes, la durée cotisée moyenne rejoint progressivement la durée validée moyenne : les hommes de la génération 1953 valident l’essentiel de leurs trimestres via des cotisations. A l’inverse, la durée validée des femmes a progressé au même rythme que leur durée cotisée, passant de 72 % de la DAR pour la génération 1926 à 95 % de la DAR pour la génération 1953. Au sein de chaque génération, la durée validée varie fortement selon le moment du départ à la retraite. Pour la génération 1953, le nombre moyen de trimestres validés par des hommes partant en retraite avant l’âge légal serait supérieur de 13 trimestres à celui validé par des hommes partant en retraite entre l’âge légal et l’âge d’annulation de la décote (AAD). Comparativement aux assurés qui font valoir leurs droits après l’AAD, ce nombre serait supérieur de 35 trimestres (cf. tableau 2). Ces écarts sont plus prononcés pour les femmes pour lesquelles ces différences de durée validée s’élèveraient respectivement à 23 et 62 trimestres. Ainsi, les personnes ayant les carrières les plus complètes partent en moyenne à la retraite plus tôt que les personnes ayant des carrières incomplètes, qui retardent le plus souvent leur départ afin d’annuler la décote et bénéficier des minimas de pension. Dans le cas des assurés partant avant l’âge légal, le fait d’avoir une carrière complète est même le plus souvent une condition nécessaire pour pouvoir liquider.
 
 <!-- p. 105 -->
-<!-- entete-page: Objectif n°3 : Augmenter progressivement la durée d’activité et accroître l’emploi des travailleurs âgés 2 • Objectifs / Résultats -->
 
 <!-- tableau id=p105-t473 pages=105 -->
 - **Titre** : Tableau 2 ● Durée d’assurance validée en fonction de l’âge de départ en retraite
@@ -2237,7 +2152,6 @@ o A des périodes d’assurance attribuées lors d’interruptions de carrière 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ###### Graphique 2 ● Durée, tous régimes, validée lors du départ en retraite pour les assurés de la génération 1953 (prévisions), par genre
 
@@ -2282,7 +2196,6 @@ Précisions méthodologiques Le champ couvert par cet indicateur est celui des d
 ###### Organisme responsable de la production de l’indicateur : CNAV - DSS
 
 <!-- p. 107 -->
-<!-- entete-page: Objectif n°3 : Augmenter progressivement la durée d’activité et accroître l’emploi des travailleurs âgés 2 • Objectifs / Résultats -->
 
 ### 2.9. Améliorer le taux d’emploi des 55-64 ans
 
@@ -2307,7 +2220,6 @@ Sources : Insee, enquêtes Emploi, calculs Dares pour la France (champ : France 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 1 point chaque année entre 2003 et 2008 (+0,6 point par an en moyenne), elle a été de +1,5 point en 2009 et s’est accru jusqu’à atteindre +3,1 points en 2012. La progression a été plus lente ensuite, +1,1 point par an en moyenne de 2013 à 2020, dont +0,8 point en 2020. Pour les 55-59 ans, la progression du taux d’emploi « sous-jacent », après avoir été de 0,8 point par an en moyenne entre 2003 et 2008, a été particulièrement vive entre 2009 et 2012, supérieure à 2 points chaque année (cf. tableau 1). Ensuite, entre 2013 et 2020, la hausse est revenue à un rythme plus modéré (à nouveau +0,8 point par an en moyenne). Pour les 60-64 ans, le taux d’emploi « sous-jacent » a été stable entre 2003 et 2006 avant de progresser d’environ 1 point chaque année entre 2006 et 2011. La hausse a ensuite atteint 2,9 points en 2012, environ 2 points par an entre 2012 et 2015, puis a ralenti, proche de 1,5 point entre 2017 et 2019 et seulement 0,4 point en 2020. Le taux d’emploi « sous-jacent » des 65-69 ans reste faible, mais a augmenté de près de 5 points entre 2003 et 2020. Pour les 55-59 ans, comme pour les 60-64 ans et les 65-69 ans, la progression du taux d’emploi a été entre 2008 et 2012 nettement plus forte en France que dans l’UE 27 (respectivement de 10,9/5,3/2,2 points en France, contre 5,7/3,4/0,7 points dans l’UE 27), puis ensuite moins forte entre 2012 et 2020 (respectivement pour le taux d’emploi de 6,6/11,3/1,5 points en France, contre 10,0/14,4/3,2 points dans l’UE 27). Les réformes des retraites et le poids des dispositifs publics de cessation anticipée d’activité (préretraites, dispense de recherche d’emploi, retraites anticipées pour carrières longues, handicap, pénibilité ou amiante) sont les principaux déterminants de l’évolution du taux d’emploi des seniors au cours de ces dernières années. Parmi ces dispositifs, seule la retraite anticipée demeure importante (3,3 % des 55-64 ans fin 2020, comptés en retraite anticipée jusqu’à ce qu’ils atteignent l’âge légal d’ouverture des droits à la retraite), les préretraites et la dispense de recherche d’emploi (qui n'admet plus d'entrées depuis 2009) ne concernant plus que des effectifs très résiduels. De fin 2008 à fin 2012, après 3 années de quasi stabilité, la part des 55-59 ans bénéficiant d’une mesure publique de cessation anticipée d’activité a fortement baissé (passant de 13 % à 2 %) pour devenir ensuite très faible (0,5 % fin 2017). Avec le report progressif de 60 à 62 ans de l’âge légal d’ouverture des droits à la retraite, le taux d’emploi des 60-61 ans a fortement progressé à la mi-2011, expliquant l’accélération du taux d’emploi des 60-64 ans en 2012 en moyenne annuelle, la hausse du taux d’emploi des 62-64 ans étant relativement régulière depuis 2007. L’élargissement des conditions de départ anticipé à la retraite pour carrière longue inscrit dans le décret du 2 juillet 2012 a ensuite contribué à une moindre progression du taux d’emploi des 60-61 ans et en conséquence de l’ensemble des 60-64 ans. Au total, entre 2011 et 2020, le taux d’emploi des 60-61 ans a augmenté de 23 points contre 8 points pour les 62-64 ans.
 
@@ -2348,14 +2260,12 @@ Sources : Insee, enquêtes Emploi, calculs Dares pour la France (champ : France 
 Entre 2003 et 2020, la progression du taux d’emploi « sous-jacent » (corrigé des effets de composition démographique) de l’ensemble des 55-64 ans a été supérieure pour les femmes (+21,8 points, contre +18,8 points pour les hommes). Cette progression plus rapide du taux d’emploi « sous-jacent » des femmes s’observe à la fois pour les 55-59 ans et les 60-64 ans : elle est supérieure de 4,3 points à celle des hommes pour les 55-59 ans et de 1,7 points pour les 60-64 ans (cf. tableau 2). Cependant, entre 2008 et 2012, malgré la hausse tendancielle de l’activité féminine, la progression du taux d’emploi « sous-jacent » des 55-59 ans avait été plus forte pour les hommes que pour les femmes, les hommes étant davantage concernés par les dispositifs publics de cessation anticipée d’activité qui ont nettement reculé sur cette période. Pour les 60-64 ans, entre 2006 et 2012, la progression du taux d’emploi « sous-jacent » avait aussi été plus rapide pour les hommes que pour les femmes. A l’opposé, entre 2012 et 2020, la hausse du taux d’emploi « sous-jacent » des 55-59 ans et des 60-64 ans a été plus forte pour les femmes (respectivement de +7,3 et +13,0 points contre +5,7 et +9,5 points pour les hommes). Pour les 60-64 ans, l’élargissement des conditions de départ anticipé à la retraite pour carrière longue (décret de juillet 2012) a eu un impact beaucoup plus important pour les hommes (la proportion de 60-64 ans en retraite anticipée a augmenté de 9,6 points pour les hommes entre fin 2011 et fin 2017, et de 4,7 points pour les femmes).
 
 <!-- p. 109 -->
-<!-- entete-page: Objectif n°3 : Augmenter progressivement la durée d’activité et accroître l’emploi des travailleurs âgés 2 • Objectifs / Résultats -->
 
 Construction de l’indicateur L’indicateur est construit par la Dares à partir des enquêtes emploi de l’Insee. Le taux d’emploi d’une classe d’âge est le nombre de personnes en emploi rapporté à la population totale de la classe d’âge. Le taux d’emploi « sous-jacent » est égal à la moyenne arithmétique des taux par âge détaillé : il n’est donc pas pondéré par la taille des différentes cohortes et permet de neutraliser les effets de composition démographique particulièrement importants de 2001 à 2010 avec le passage de la première cohorte du baby-boom (personnes nées en 1946) dans l’ensemble de la classe d’âge des 55-64 ans entre ces deux années. Au premier trimestre 2013, le questionnaire de l’enquête emploi a été rénové. Les séries de l’indicateur ont été rétropolées afin que les données des années 2003-2012 soient comparables à celles des années ultérieures.
 
 ###### Organisme responsable de la production de l’indicateur : DARES
 
 <!-- p. 110 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.10. Augmenter la proportion d’assurés ayant reporté au moins un trimestre de salaires au cours de l’année précédant la liquidation de leur retraite
 
@@ -2368,14 +2278,12 @@ Finalité Permettre aux salariés âgés de se maintenir en emploi jusqu’à la
 Source : Cnav. Note : Les données retenues sont les reports en glissement sur l’année précédant la liquidation et celle de la liquidation, en fonction du trimestre de liquidation. Pour les liquidations survenues durant le premier trimestre de l’année n, ont été retenus les reports au compte de l’année n -1. Pour les liquidations intervenues durant les 3 derniers trimestres de l’année n, ont été retenus les reports au compte de l’année n. Les résultats sont présentés en base 100, en priorisant les reports au compte comme suit : salaire, autre régime, chômage, invalidité, maladie et aucun report. *Pour l’année 2012, 10 % des nouveaux retraités sont concernés par un problème de remontée d’information. Il s’agit principalement d’assurés pour lesquels les reports de PA chômage manquent et qui sont comptabilisés à tort comme ayant aucun trimestre validé.
 
 <!-- p. 111 -->
-<!-- entete-page: Objectif n°3 : Augmenter progressivement la durée d’activité et accroître l’emploi des travailleurs âgés 2 • Objectifs / Résultats -->
 
 En 2019, 55 % des assurés du régime général ont une présomption d’emploi dans les mois précédant le départ en retraite. En effet, 41 % des assurés ont validé au moins un trimestre au titre d’une activité salariée du secteur privé et 14 % ont validé un trimestre dans un autre régime. La présomption d'emploi reste orientée à la hausse sur la dernière décennie, même si les trois derniers points sont légèrement en retrait. Cette progression est tirée par l'augmentation de la part des assurés validant au moins un trimestre au titre du salaire (+11 points de 2007 à 2019), en raison en partie d’une hausse des départs en retraite anticipée. La proportion des assurés au chômage indemnisé avant de liquider leur retraite a diminué de 5 points, passant de 17 % en 2007 à 12 % en 2019. Néanmoins cette proportion est en augmentation de 5 points par rapport à 2012. Par ailleurs, les reports au compte au titre de l’invalidité fluctuent entre 4 % et 7 % entre 2007 et 2019, avec une augmentation depuis 2015 (+3 points entre 2015 et 2018), mais sont stables en 2019. Après avoir augmenté entre 2007 et 2012, la proportion des assurés ne validant aucun trimestre est en nette diminution et atteint 25 % en 2019 comme en 2018, un niveau inférieur à celui de 2007 (31 %). Des différences importantes existent entre les hommes et les femmes quant à la situation sur le marché du travail à la veille de la retraite. La proportion d’hommes validant au moins un trimestre au moyen de reports de salaires à leur compte individuel atteint 46 % en 2019, quand elle est seulement de 37 % pour les femmes. Néanmoins, cette proportion diminue pour la première fois en 2019 (-2 points pour les hommes et -1 point pour les femmes). Les validations de trimestres dans d’autres régimes sont également plus fortes chez les hommes que chez les femmes jusqu’en 2017, mais il n’y a pas d’écart entre hommes et femmes en 2018 et en 2019. La proportion de personnes en emploi avant le passage à la retraite diminue sur les trois dernières années pour les deux sexes, bien qu’elle décroisse plus vite pour les hommes (-5 points entre 2016 et 2019) que pour les femmes (-2 points entre 2016 et 2019). Néanmoins, par rapport à 2007 cette proportion s’est accrue de 8 points pour les hommes et de 12 points pour les femmes. L’absence de trimestre validé au compte est davantage le fait des femmes : alors que seuls 20 % des hommes ne valident aucun trimestre en 2019, cette proportion atteint 29 % chez les femmes. Pour les femmes, l’absence de report peut s’expliquer par un éloignement plus fréquent du marché de l’emploi. Les données de la Cnav ne renseignent pas sur les liquidations au sein d’autres régimes, mais elles fournissent néanmoins de l’information concernant le statut de pensionné (monopensionné ou polypensionné) : les hommes avec absence de report au compte l’année de la liquidation sont davantage polypensionnés que l’ensemble des hommes ayant liquidé en 2019 (53 % contre 32 %) ; la différence est moins marquée pour les femmes (33 % contre 32 %). Par ailleurs, les personnes nées à l’étranger sont davantage présentes parmi les prestataires sans report au compte que l’ensemble des nouveaux retraités de 2019 (23 %, contre 17 %). Construction de l’indicateur La Caisse nationale d’assurance vieillesse (Cnav) procède à l’analyse des reports de salaires aux comptes individuels des assurés du régime général l’année précédant la liquidation. Pour les liquidations intervenues durant le premier trimestre de l'année, les reports au compte retenus correspondent effectivement à l’année précédant le départ en retraite (soit en n-1). Pour les liquidations intervenues durant les trois trimestres suivants, les reports au compte portent sur l’année même du départ en retraite (soit en n). Le suivi de cet indicateur est effectué à partir d’une base comprenant l’ensemble des flux exhaustifs de nouveaux retraités du régime général depuis 2004. L’indicateur retenu mesure la proportion d’assurés ayant validé au moins un trimestre dans un autre régime de retraite, qui constitue une présomption d’activité dans un secteur d’activité couvert par ce régime - bien que la validation ait également pu être obtenue au titre d’une période équivalente ou assimilée dans ce régime -. L’indicateur est présenté, par date d’effet, en distinguant selon le genre.
 
 ###### Organisme responsable de la production de l’indicateur : CNAV
 
 <!-- p. 112 -->
-<!-- entete-page: 2 • Objectifs / Résultats Obj ectif n°4 : Amélior er progressi vement la situation fi nanci ère de l a branche -->
 
 ### 2.11. Viser l’équilibre financier à moyen terme
 
@@ -2464,12 +2372,10 @@ Source : PLFSS pour 2022
 Source : PLFSS pour 2022 Une dégradation de la situation financière de l’ensemble des régimes de base Globalement, le solde de l’ensemble des régimes vieillesse de base a connu une nette dégradation sur la période 2017-2020. D’un excédent de 2 Md€ en 2017 il passerait à un déficit de 9,7 Md€ en 2025. Ce très fort déficit serait essentiellement porté par la Cnav (cf. tableau 1). Sa situation financière a été nettement dégradée en 2020 (-3,7 Md€) à cause de la crise sanitaire. Le régime général ne représente qu’environ la moitié des sommes dépensées sur le champ de la retraite de base, soit une part bien moindre que pour les autres branches. Toutefois, par son poids dans les dépenses et recettes, le régime général détermine largement la trajectoire des comptes de l’ensemble des régimes de base. D’autant plus que parmi les autres régimes de base, nombreux sont équilibrés soit à travers une intégration financière au régime général Le régime général constitue la majorité du déficit constate Le régime général représente 58 % des recettes tous régimes et 59 % des dépenses. Après 11 années de déficit, la Cnav est redevenue excédentaire en 2016 (+0,9 Md€) et son solde s’est nettement amélioré en 2017 (1,8 Md€). En 2017, les dépenses de prestations du régime ont été nettement freinées par le décalage progressif de l’âge légal de départ en retraite de 60 à 62 ans. Ces dépenses ont également été contenues par une faible revalorisation des pensions (+0,2 % en moyenne annuelle). D’autre part, les recettes de la Cnav ont été très dynamiques sous l’effet de la bonne tenue des produits de cotisations sociales qui ont bénéficié – pour la dernière année – d’une hausse de taux de cotisations déplafonnées et d’une forte progression de la masse salariale du secteur privé (+3,5 %). Par ailleurs, le FSV a bénéficié de mesures visant à réduire ses dépenses et donc améliorer son solde, notamment l’extinction progressive entre 2017 et 2019 de sa contribution au financement du minimum contributif venant diminuer ses dépenses de près de 1 Md€ par an. Ainsi, en 2017, le ratio des recettes sur les dépenses a progressé de 0,7 point si l’on considère uniquement la Cnav et de 1,1 point si l’on regarde l’ensemble Cnav+FSV, ce dernier s’établissant alors à 99,2 %. La situation financière de la Cnav s’est nettement dégradée en 2018 : son excédent s’est quasiment résorbé pour n’être plus que de 0,2 Md€. Le régime a connu des dépenses très dynamiques sous l’effet, d’une part, de flux départs en retraite qui ne sont plus que légèrement freinés par le décalage de l’âge automatique du taux plein (porté progressivement de 65 à 67 ans) et, d’autre part, par une revalorisation en moyenne annuelle plus élevée (+0,6 % après +0,2 % en 2017). Par ailleurs, les recettes de la Cnav ont ralenti, sans nouvelles hausses de taux de cotisations et du fait d’un moindre dynamisme de la masse salariale sous plafond du secteur privé, qui constitue l’assiette de la majorité des cotisations de la CNAV. À l’inverse, le FSV a vu son déficit se réduire de plus de 1,0 Md€ sous l’effet combiné de moindres dépenses portées principalement par une nouvelle baisse de 0,8 Md€ du versement au titre du financement du minimum contributif et de recettes dynamiques tirées par les revenus du capital. Au total, pour la seule Cnav, le ratio des recettes sur les dépenses s’est réduit de 1,3 point mais demeure équilibré (100,1 %) ; si l’on considère la Cnav et le FSV, le ratio s’est dégradé de 0,2 point uniquement à la suite de la réduction du déficit du FSV. En 2019, le solde de la Cnav a connu une nette dégradation en atteignant -1,4 Md€, soit une perte de 1,6 Md€ par rapport à 2018. Cette dégradation résulte d’un ralentissement des recettes affectées au régime (+1,4 % après 1,6 %) ; les dépenses ont aussi ralenti par rapport à 2018 en raison de la décision prise en LFSS pour 2019 de limiter la revalorisation à 0,3 % au lieu de l’inflation constatée. Les cotisations ont nettement ralenti sous l’effet d’une croissance moins soutenue de la masse salariale du secteur privé soumise à cotisations (+3,1 % prévu après 3,5 %) mais aussi de la perte de recettes résultant de l'exonération des heures supplémentaires, soit -1,7 Md€ sur l’ensemble de l’année. En compensation des pertes et de la transformation du CICE en renforcement des allègements généraux, la CNAV a vu sa fraction de taxe sur les salaires affectée augmenter de près de 0,9 Md€. Toutefois, une mesure de la loi PACTE a réduit les recettes fiscales de la branche vieillesse en instaurant un abattement sur l’assiette du forfait social dont la CNAV est attributaire (-0,6 Md€). En 2020, la Cnav comme le FSV ont été très affectés par la crise sanitaire et leurs déficits se sont creusés (respectivement -3,7 Md€ et -2,5 Md€), le ratio des recettes sur les dépenses ne serait alors plus que de 97.3 %. Ces déficits font suite à des recettes en repli pour le FSV. Celles de la Cnav ont été stables en 2020, la CNAV bénéficiant d’un transfert exceptionnel du Fonds de réserve des retraite (FRR) pour 5,0 Md€1 et percevant une hausse des prises en charge de cotisations de la part du FSV (+1.0 Md€ par rapport à 2019), au titre des périodes de chômage, d’arrêt maladie ou même d’activité partielle qui relèvent du FSV. Cependant, les cotisations sociales se sont fortement repliées (-6,0 %), en lien avec la chute de la masse salariale (-5,7 %) et sous l’effet de la mise en place d’exonérations supplémentaires en réponse à la crise (3ème loi de finances rectificative) qui feraient toutefois l’objet d’une compensation de la part de l’État. En parallèle, les recettes du FSV ont diminué de 3.2 % par rapport à 2019 (soit un repli de 0,5 Md€). Ses recettes sont composées pour plus des deux tiers de CSG assises sur les revenus du capital qui ont été frappés par la récession économique, principalement ceux assis sur les revenus des placements. Toutefois, le reste des recettes affectées au fonds, composé de CSG assises sur les revenus de remplacement a progressé de 3,9% venant partiellement compenser la perte de recettes sur les revenus du capital. La hausse de la CSG sur les revenus de remplacement s’explique par l’explosion de l’activité partielle et des arrêts de travail indemnisés : les allocations versées sont en effet considérées comme des revenus de remplacement et soumises à la CSG (à taux réduit). La Cnav a également vu ses dépenses augmenter sous l’effet d’une revalorisation en moyenne plus forte qu’en 2019 (0,8 % après 0,4%, en application de la mesure de la LFSS 2020 revalorisant les pensions supérieures à 2 000 € bruts mensuels de 0,3 % et les autres de 1,0 %) et malgré le repli de sa contribution à la compensation démographique (-0,6 Md€ par rapport à 2019) en lien avec l’effondrement de la masse salariale (-5,7 %) qui constitue l’un des principaux sous-jacents des calculs de la compensation. Malgré la reprise économique attendue en 2021, le déficit de la CNAV (3,7 Md€) se maintiendrait au même niveau qu’en 2020, la branche ne bénéficiant plus comme en 2020 du transfert exceptionnel de 5 Md€ du FRR. Les effets de la reprise seraient toutefois visibles dans la dynamique des cotisations sociales (+7.0 %), tirées à la fois par la croissance de la masse salariale (+6,2 %) et par la non reconduction des exonérations exceptionnelles mises en place en 2020. De même, pour le FSV, les recettes renoueraient globalement avec la croissance (+3,2 %) mais cette progression serait toutefois limitée par une baisse des prélèvements sur les revenus du patrimoine en raison des effets décalés de la crise économique sur ces recettes assises sur les revenus 2020. En 2022, le solde de la Cnav s’améliorerait de 1,2 Md€ malgré des prestations tirées par une revalorisation plus forte (1,1 % prévu après 0,4 % en 2021) cohérente avec les perspectives d’inflation, les recettes bénéficiant de l’amélioration de la conjoncture. À moyen terme, les dépenses croîtraient à un rythme supérieur à celui des recettes, notamment du fait de la plus forte inflation à compter de 2022, et de la démographie qui conduit à une progression des dépenses hors revalorisation proche
 
 <!-- p. 113 -->
-<!-- entete-page: Objectif n°4 : Améliorer progressivement la situation financière de la branche 2 • Objectifs / Résultats -->
 
 [^1]: 1 La loi relative à la dette sociale et à l’autonomie a prévu le versement intégral en 2020, par le FRR à la CNAV, de la fraction de la soulte versée en 2005 par les industries électriques et gazières dans le cadre de l’adossement de leur régime spécial de retraite aux régimes de droit commun, et gérée depuis lors par le FRR pour le compte de la CNAV.
 
 <!-- p. 114 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 de 2,0 % par an. En conséquence, le déficit de la branche retraite du régime général s’élèverait à 7,6 Md€ à horizon 2025 pour le régime général. Le FSV verrait ses dépenses progresser à un rythme plus contenu sur la période en suivant la tendance des prises en charge de cotisations qui en constituent le principal poste. Le fonds profiterait en parallèle de la bonne tenue des produits qui lui sont affectés. Ces recettes augmenteraient chaque année de +0,6 Md€ en moyenne. Son solde se résorberait ainsi progressivement sur la période et son déficit atteindrait 0,3 Md€. Construction du sous-indicateur Fondé sur les comptes de la branche vieillesse du régime général et du FSV pour les exercices clos jusqu’en 2020 et prévisionnels de 2021 à 2025, le premier sous-indicateur rapproche, année après année, le total des charges supportées par la Cnav et le FSV au total de leurs produits et apprécie l’écart éventuel entre ces deux grandeurs. L’équilibre de base du régime est apprécié à l’aide du scénario macroéconomique sous-jacent aux projets de loi de finances et de loi de financement de la sécurité sociale pour 2022. Ce scénario inclut les mesures nouvelles et peut de fait différer des prévisions publiées dans le rapport de la Commission des comptes de la Sécurité sociale. Précisions méthodologiques Les valeurs sont exprimées en milliards d’euros courants. Les charges et produits présentés ici sont cohérents avec la définition retenue pour la LFSS : il s’agit de grandeurs nettes. Ainsi, les charges nettes sont diminuées des reprises de provisions sur prestations et n’intègrent pas les dotations sur provisions et admissions en non-valeur (ANV) sur actifs circulants. Les produits nets ne prennent pas en compte les reprises de provisions sur les produits et sont diminués des dotations aux provisions et ANV. En outre, les écritures symétriques, correspondant à l’écriture de charges qui seront in fine compensées par une écriture équivalente en produits, sont également consolidées, à l’instar de la prise en charge des majorations de pensions pour enfants par le FSV.
 
@@ -2530,7 +2436,6 @@ de 2,0 % par an. En conséquence, le déficit de la branche retraite du régime 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: Liste des sigles utilisés -->
 
 <!-- tableau id=p116-t055 pages=116 -->
 | FSV | Fonds de solidarité vieillesse | S |  |

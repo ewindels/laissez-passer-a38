@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -105,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Conseil et contrôle de l'État
 
@@ -119,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -148,7 +145,6 @@ Les juridictions financières soutenues par le programme regroupent plusieurs au
 La stratégie de contrôle des juridictions financières (Cour et CRTC) s’inscrit dans des plans triennaux déterminés en conférences de programmation réunies par le Premier président de la Cour des comptes. Les priorités communes à la Cour et aux CRTC y sont identifiées, particulièrement dans la mise en œuvre des formations inter-juridictions. Cette modalité d’intervention, dont le recours est accru, permet une approche transversale de la thématique traitée et un délai de traitement réduit. Ces formations (18) ont une durée de vie limitée au temps nécessaire à la réalisation de leurs travaux. Trois formations supplémentaires « outre-mer », « fonction publique » et « finances publiques locales » revêtent cependant un caractère permanent.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 9 -->
 
 La programmation pluriannuelle a pour ambition d’identifier les thèmes sur lesquels les juridictions entendent faire porter leurs efforts afin de mobiliser de façon optimale les ressources sur les questions les plus stratégiques au regard des risques, des enjeux budgétaires et des attentes du citoyen. De ce fait, elle s’attache à la prise en compte du contexte marqué par des tensions internationales vives, des finances publiques contraintes et des attentes sociales et sociétales fortes. Les champs d’action incitent à amplifier le mouvement d’évaluation et d’adaptation des politiques publiques : sécurité, maîtrise des dépenses et réduction de l’endettement, compétitivité de l’économie, conséquences du vieillissement de la population, formation, transformation numérique ou transition écologique.
 
@@ -171,7 +167,6 @@ S’agissant des actions internationales, elles visent à la fois à enrichir le
 Créé par une disposition de la loi organique n°2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques, le Haut Conseil des finances publiques (HCFP) est un organisme indépendant du Gouvernement et du Parlement. Placé auprès de la Cour des comptes et distinct de cette dernière, il est présidé par le Premier président de la Cour des comptes et comprend dix membres : quatre magistrats de la Cour des comptes désignés par son Premier président, quatre membres nommés par les présidents des assemblées parlementaires et par les présidents des commissions des finances de ces assemblées, un membre nommé par le président du Conseil économique, social et environnemental et le directeur général de l’Institut national de la statistique et des études économiques (INSEE).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 La loi organique du 17 décembre 2012 transpose en droit français les dispositions du traité européen sur la stabilité, la coordination et la gouvernance, ratifié par la France en 2012. Ainsi, le Haut Conseil des finances publiques est chargé d’une mission spécifique qui contribue à la bonne gouvernance des finances publiques :
 
@@ -205,7 +200,6 @@ Les ressources qui seront affectées au programme en investissement seront consa
 Les dépenses de frais de justice, composées essentiellement de dépenses d’affranchissement, pour le Conseil d’État, les cours administratives d’appel et les tribunaux administratifs, et de dépenses d’interprétariat, pour la Cour nationale du droit d’asile, sont globalement en forte hausse (+20,3 %) par rapport à 2019. La majeure partie de cette augmentation est due à la hausse prévisible du contentieux de l’asile qui doit être traité par la CNDA dans des délais de plus en plus courts. Ces moyens supplémentaires tiennent également compte de l’augmentation de l’activité contentieuse des autres juridictions, ainsi que des coûts d'affranchissement et d'interprétariat. Toutefois, la poursuite de la dématérialisation des procédures permet de réaliser des économies qui atténuent la hausse de ces dépenses.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 11 -->
 
 ### PROGRAMME 164 « COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES »
 
@@ -234,7 +228,6 @@ En effet, la progression régulière et souvent importante des contentieux de ma
 Par ailleurs, le dispositif relatif à la question prioritaire de constitutionnalité continue de représenter une charge significative pour les juridictions administratives et, en particulier, pour le Conseil d’État.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 La mise en œuvre d’un plan d’action au bénéfice de la Cour nationale du droit d’asile (CNDA) associée à une modernisation des méthodes de travail et à la rationalisation de son organisation ont permis d’accroître considérablement la capacité de jugement de cette juridiction. Elle a jugé 47 314 affaires en 2018, soit 98 % de plus qu’en 2010. Le délai moyen constaté pour les procédures ordinaires s’est établi à 8 mois et 4 jours, et celui des procédures relevant du juge unique à 4 mois et 11 jours, alors qu’il avoisinait globalement 15 mois en 2010.
 
@@ -270,7 +263,6 @@ Par ailleurs, afin de soutenir les autres juridictions, également confrontées 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 13 -->
 
 ### OBJECTIF: Contribuer à l'amélioration de la gestion publique et des politiques publiques (P164)
 
@@ -307,7 +299,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -342,7 +333,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Conseil et contrôle de l'État Mission 15 -->
 
 <!-- tableau id=p015-t114 pages=15 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -373,7 +363,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -409,7 +398,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Conseil et contrôle de l'État Mission 17 -->
 
 <!-- tableau id=p017-t114 pages=17 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -443,7 +431,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -458,7 +445,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 165 -->
 
 # Conseil d'État et autres juridictions administratives
 
@@ -476,7 +462,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -505,7 +490,6 @@ Cependant, en dépit de ces résultats, qui peuvent être jugés satisfaisants, 
 En effet, dans les cours et les tribunaux, la progression des entrées, qui s’est élevée à plus de 8% durant l’année 2018, s’est poursuivie et même amplifiée. Durant le premier semestre 2019, le contentieux a connu une nouvelle augmentation de 2,5% dans les cours et de 11% dans les tribunaux.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Conseil d'État et autres juridictions administratives PRÉSENTATION STRATÉGIQUE Programme n° 165 21 -->
 
 Par ailleurs, le dispositif relatif à la question prioritaire de constitutionnalité continue de représenter une charge significative pour les juridictions administratives et, en particulier, pour le Conseil d’État.
 
@@ -524,7 +508,6 @@ Par ailleurs, la gestion par objectifs sur une période pluriannuelle et la réa
 Enfin, le Conseil d’État veillera au maintien de la qualité de son activité consultative. Le Conseil d’État est en effet consulté, pour avis, par le Gouvernement sur tous les projets de loi et d’ordonnance, sur les principaux projets de décrets ainsi que sur certains projets d’actes de l'Union européenne. En outre, depuis la révision constitutionnelle du 23 juillet 2008, à l’initiative du président d'une assemblée parlementaire, les propositions de loi déposées par les membres du Parlement peuvent également être soumises pour avis au Conseil d'État, avant leur examen en commission. Face à un volume de normes qui a doublé en 15 ans, alors que le nombre des membres du Conseil d’État est relativement stable, le Conseil d’État a su réformer ses procédures et ses méthodes de travail. Ainsi, les objectifs de maîtrise des délais d’examen des textes soumis aux sections administratives ont été atteints et largement dépassés ces dernières années, grâce à l’implication particulière de tous les membres et agents affectés à ces sections et à la montée en puissance de la section de l’administration créée en 2008. Des objectifs ambitieux ont été fixés dans ce domaine, avec une cible maintenue de 95 % des projets ou propositions de loi et d’ordonnance examinés en moins de 2 mois en 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -549,7 +532,6 @@ INDICATEUR Nombre d'affaires réglées par membre du Conseil d'État, par magist
 ### INDICATEUR Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -590,7 +572,6 @@ Dans les tribunaux administratifs et les cours administratives d’appel le dél
 A la Cour nationale du droit d’asile, les délais moyens constatés par catégorie de procédure devraient se dégrader légèrement par rapport à la cible initiale en raison du mouvement de protestation des avocats contre le déploiement des vidéo-audiences à Lyon et Nancy décidé par la juridiction en application de la loi du 10 septembre 2018. Ce mouvement, qui s’est déroulé aux mois de mars et avril 2019 et qui a eu pour conséquence le renvoi d’un grand nombre des audiences à la Cour, a pu être interrompu grâce à l’engagement d’une médiation.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Malgré la baisse déjà constatée du stock des affaires en instance qui est passé de 36 868 dossiers au 31 décembre 2018 à 34 699 dossiers au 30 juin 2019, la priorité donnée au traitement des affaires anciennes pèse sur les délais moyens constatés qui resteront au-delà de l’objectif. Le délai moyen prévisible (quotient du nombre de dossiers en stock par le nombre d’affaires jugées dans l’année) devrait en revanche connaître une baisse significative.
 
@@ -634,7 +615,6 @@ Cet indicateur mesure l’ancienneté du stock.
 Au Conseil d’État, le stock des affaires enregistrées depuis plus de deux ans a considérablement diminué depuis 2014 (-44 %). Cependant, compte tenu de la part croissante de dossiers présentant une complexité particulière ou lourds en instruction et nécessitant parfois de poser une question préjudicielle ou de transmettre une question prioritaire de constitutionnalité, le taux de dossiers de plus de deux ans devrait se stabiliser à un peu moins de 3 %.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 25 -->
 
 Dans les cours administratives d’appel, le pourcentage du nombre de dossiers en instance de plus de deux ans a légèrement augmenté en 2018 à la suite d’une forte progression des entrées (+8 %). Malgré une nouvelle progression attendue en 2019 (+2,5 % au 1er semestre), la part de ces dossiers devrait être contenue à un niveau satisfaisant de l’ordre de 4 % en 2019 et 2020.
 
@@ -680,7 +660,6 @@ Mode de calcul :
 - le taux d’annulation par le Conseil d’État des arrêts des cours administratives d’appel correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les arrêts et ordonnances des cours administratives d’appel, donnant une satisfaction partielle ou totale au requérant.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - le taux d’annulation par le Conseil d’État des jugements des tribunaux administratifs correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les jugements et ordonnances des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant.
 
@@ -732,7 +711,6 @@ Les données brutes désignent l’ensemble des requêtes enregistrées et trait
 Les données nettes désignent l’ensemble des requêtes enregistrées et traitées dans les juridictions au cours d’une période hormis celles référencées comme appartenant aux séries (affaires relatives à une question ayant déjà fait l’objet d’une décision juridictionnelle et n’appelant pas de nouvelle appréciation ou qualification de faits).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -784,7 +762,6 @@ Pour ce qui concerne les agents de greffe, l’utilisation de données brutes da
 S’agissant du Conseil d’État, le nombre d’affaires réglées par agent de greffe a atteint un niveau de 189 en 2017 et de 191 en 2018 du fait d’un taux de couverture exceptionnel en données brutes lié à un nombre particulièrement important de séries contentieuses traitées et d’ordonnances rendues. En 2019, ce chiffre devrait revenir à 180, soit au-dessus de l’objectif de 170. Malgré une légère baisse par rapport aux années précédentes, ce chiffre reste en nette progression par rapport à 2015 (151) et 2016 (157). Pour 2020, la section du contentieux se fixe un objectif de 180 dossiers traités par agent de greffe, supérieur là-aussi à la cible initialement prévue de 170.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Dans les tribunaux administratifs et les cours administratives d’appel, nombre d’agents de greffe sont polyvalents et remplissent plusieurs missions, dont certaines seulement ont un caractère juridictionnel. Compte tenu de l’imbrication des fonctions, le ratio est calculé en prenant en considération l’ensemble des agents de greffe affectés dans ces juridictions, quand bien même ils n’exerceraient pas des tâches de greffe stricto sensu mais des tâches liées au fonctionnement général de la juridiction (accueil, budget, documentation, secrétariat du président).
 
@@ -824,14 +801,12 @@ Mode de calcul :
 Nombre de textes examinés par les sections administratives du Conseil d’État en moins de 2 mois divisé par le nombre total de textes examinés durant l’année. Seuls les textes les plus importants sont examinés par l’Assemblée générale du Conseil d’État (art. R 123-20 du Code de justice administrative).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Les bons résultats obtenus les années précédentes, qui se sont traduits par une large réalisation des objectifs fixés, et la difficulté de fixer des objectifs globaux normés dans ce domaine, au regard de la grande hétérogénéité des textes examinés, a conduit à maintenir la prévision en fixant un objectif plancher de 95 % des lois et ordonnances et de 80 % des décrets examinés en moins de deux mois par les sections administratives du Conseil d’État.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -868,7 +843,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 31 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -903,7 +877,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p032-t226 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -923,7 +896,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -957,7 +929,6 @@ Les progressions des crédits de titre 2 sont affectées à l’action n°3 (tri
 Les crédits hors titre 2 sont en augmentation (+8,4 M€ en CP par rapport à la LFI 2019) en raison notamment du renforcement des moyens de la CNDA (frais de justice et dépenses immobilières) et de la hausse des dépenses immobilières du programme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -996,7 +967,6 @@ Le schéma d’emplois du programme est de +93 ETP. Ces créations d’emplois s
 Des moyens additionnels sont par ailleurs consacrés au cours administratives d'appel et aux tribunaux administratifs (+29 ETP dont 21 juristes assistants), à la commission du contentieux du stationnement payant (+3 ETP) et au Conseil d’État (+2 ETP).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1047,7 +1017,6 @@ Action 3  : Fonction juridictionnelle – Tribunaux administratifs
 1 893 ETPT seront affectés à cette fonction, soit 874 magistrats et 1019 agents de greffe.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Action 4  : Fonction consultative
 
@@ -1095,7 +1064,6 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  4 Le recensement corresp
 Les agents de greffe (hors assistants de justice) sont gérés conjointement par le Conseil d'Etat et le ministère de l'intérieur, et figurent, à ce titre, dans la colonne des effectifs partiellement gérés. Ainsi, une part importante des activités de gestion des ressources humaines est réalisée pour le compte du ministère de l'intérieur.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 <!-- tableau id=p037-t212 pages=37 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1113,7 +1081,6 @@ Les agents de greffe (hors assistants de justice) sont gérés conjointement par
 Un montant de 0,8 M€ est prévu en 2020 au titre de l’allocation d’aide au retour à l’emploi pour 95 bénéficiaires.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -1148,7 +1115,6 @@ Le « glissement vieillesse technicité » solde prévu pour 2020 s’élève 
 - -1,5 M€ au titre du GVT négatif ou effet de noria (-1,06 % de la masse salariale).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1191,7 +1157,6 @@ Les mesures catégorielles concernent :
 Par ailleurs, la prime exceptionnelle de productivité au profit des agents de la CNDA, déjà en base pour un montant de 0,19 M€, est maintenue.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p040-t136 pages=40 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1235,7 +1200,6 @@ Toutefois, le programme « Conseil d’État et autres juridictions administrat
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 La direction de l’équipement poursuit ses efforts en matière de recherche d’économies et d’optimisation de l’entretien de son patrimoine, tout en privilégiant les conditions de confort des occupants et d’accueil du public. Les efforts menés les exercices précédents pour poursuivre la mise en accessibilité des bâtiments seront prolongés en 2020, en association avec l’amélioration de la sûreté des juridictions, qu’il s’agisse d’équipements électroniques ou de traitement des flux public/privé.
 
@@ -1253,7 +1217,6 @@ La recherche d’économies plus substantielles reste une préoccupation de la d
 Le renouvellement du cinquième du matériel bureautique est reconduit. Une légère évolution du parc est prévue en 2020, afin de répondre à l'augmentation des effectifs de la CNDA.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1291,7 +1254,6 @@ Le renouvellement du cinquième du matériel bureautique est reconduit. Une lég
 Le montant prévisionnel des engagements non soldés au 31/12/2019 est évalué à 137,8 M€. Il est principalement constitué des AE couvrant, après 2019, la durée ferme des baux en cours des juridictions administratives (84,4 M€), les dépenses relatives à l'immobilier (37,2 M€), les opérations lancées en matière de projets informatiques (7,5 M€) et les divers engagements pluriannuels (8,7 M€).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1321,7 +1283,6 @@ La section du contentieux du Conseil d’État est chargée de mettre en œuvre 
 Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p044-t152 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1373,7 +1334,6 @@ Les magistrats sont assistés par des agents de greffe qui assurent notamment la
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 ### ACTION n° 03 32,8%
 
@@ -1409,7 +1369,6 @@ Ils sont composés d’un président, de présidents de chambre, de premiers con
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 04 3,2%
 
@@ -1449,7 +1408,6 @@ Les cours administratives d’appel et les tribunaux administratifs sont égalem
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 47 -->
 
 ### ACTION n° 05 1,6%
 
@@ -1502,7 +1460,6 @@ Cette action comprend également les tribunaux interrégionaux de la tarificatio
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’action n°6 comprend les dépenses de personnel non affectées directement à une autre action, ainsi que l’ensemble des dépenses hors titre 2 exposées pour le programme au titre des fonctions support (fonctionnement courant, immobilier, informatique, formation, etc.). Elle comprend les 2 sous-actions suivantes : n°06-01 « frais de justice » et n°06-02 « soutien (hors frais de justice) ».
 
@@ -1551,7 +1508,6 @@ Les dépenses de fonctionnement courant (hors frais de justice) sont imputées s
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 49 -->
 
 La juridiction administrative s’inscrit dans une démarche de maîtrise de ses dépenses de fonctionnement. Ainsi, la recherche systématique d’économies, obtenue notamment grâce à la renégociation de certains baux, la professionnalisation de l’achat public et la dématérialisation des procédures avec la mise en œuvre de Télérecours, permet de limiter l'évolution des dépenses de titre 3 malgré l’augmentation régulière de l’activité des juridictions, et donc des frais de justice, et l'accroissement des charges locatives.
 
@@ -1583,7 +1539,6 @@ L’action n°7 retrace l’activité de la Cour nationale du droit d’asile (C
 La CNDA est une juridiction administrative unique, à caractère national, qui juge en premier et dernier ressort les décisions d’une seule autorité administrative : l’Office français de protection des réfugiés et apatrides (OFPRA). Elle a compétence exclusive – c’est aussi son activité exclusive – pour juger les actes de cette administration, sous le contrôle de cassation du Conseil d’État.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La CNDA concentre la totalité du contentieux généré par les décisions de refus opposées par l’OFPRA aux demandeurs d’asile. Le taux de refus (d’environ 73 %), ainsi que le taux très élevé de recours, contre ces décisions (plus de 86,6% en 2018), placent la juridiction dans la dépendance directe des fluctuations d’activité de l’OFPRA et, d’une façon plus générale, du nombre d’étrangers demandeurs d’asile. La CNDA ne dispose donc d’aucun pouvoir d’autorégulation de son activité juridictionnelle, celle-ci étant la conséquence presque mécanique du nombre de demandeurs d’asile qui se présentent en France. Or, ce nombre est fluctuant, puisqu’il est fonction des événements géopolitiques qui se produisent dans le monde.
 
@@ -1602,7 +1557,6 @@ Pour lui permettre de faire face à la hausse importante et régulière du conte
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 126 -->
 
 # Conseil économique social et environnemental
 
@@ -1620,7 +1574,6 @@ Pour lui permettre de faire face à la hausse importante et régulière du conte
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil économique social et environnemental Programme n° 126 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1661,7 +1614,6 @@ Le conseil des ministres du 4 septembre 2019 a confirmé que le CESE serait un a
 Enfin, la composition du Conseil serait également appelée à évoluer, de 233 à, même si ce chiffre n’est pas définitivement arrêté, environ155 membres.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Conseil économique social et environnemental PRÉSENTATION STRATÉGIQUE Programme n° 126 53 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1682,7 +1634,6 @@ Enfin, la composition du Conseil serait également appelée à évoluer, de 233 
 ### INDICATEUR Gestion environnementale de l'institution
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil économique social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1727,7 +1678,6 @@ Source des données  : le CESE et le prestataire régie événementielle du CES
 Stabilité par rapport à la réalisation 2018.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique social et environnemental Programme n° 126 55 -->
 
 ### INDICATEUR Diffusion des avis du CESE et mention dans la presse de l'institution et de ses travaux
 
@@ -1781,7 +1731,6 @@ Mode de calcul : les taux de présence en section sont calculés de manière di
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil économique social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1805,7 +1754,6 @@ La dotation de 4,2 M€ pour l'organisation d'une convention citoyenne et entame
 La diminution du coût carbone des déplacements des membres est principalement obtenue grâce aux remplacements des transports aériens métropolitains par les transports ferroviaires au fur et à mesure de la mise en place de ligne à grande vitesse (Strasbourg, Bordeaux, Marseille etc.).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique social et environnemental Programme n° 126 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1834,7 +1782,6 @@ La diminution du coût carbone des déplacements des membres est principalement 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1861,7 +1808,6 @@ La diminution du coût carbone des déplacements des membres est principalement 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique social et environnemental Programme n° 126 59 -->
 
 <!-- tableau id=p059-t226 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1880,7 +1826,6 @@ La diminution du coût carbone des déplacements des membres est principalement 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1922,7 +1867,6 @@ En ce qui concerne les personnalités associées, le montant maximum annuel de l
 Instituée par la loi n° 57-761 du 10 juillet 1957, son maintien a été confirmé par l’article 8 du décret n° 59-601 du 5 mai 1959.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 61 -->
 
 Pour ce qui concerne son financement, l’article 2 de son règlement précise qu’il est assuré :
 
@@ -1969,7 +1913,6 @@ Le CESE a mis en place au 16 novembre 2015 un certain nombre de mesures visant �
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2016,7 +1959,6 @@ Pour rendre compte dans le calcul du ratio des spécificités de la gestion des 
 Il convient de préciser que le Conseil économique, social et environnemental assure l’intégralité de la fonction paie, au-delà des opérations de préliquidation de la paie.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 63 -->
 
 Par ailleurs, la gestion des conseillers (paiement des indemnités, de la retraite, suivi administratif), n’est pas prise en compte.
 
@@ -2042,7 +1984,6 @@ Le coût des ARE varie en fonction du nombre d’allocataires, de leur niveau de
 Il est prévu en 2020 l’indemnisation de 4 agents pour un coût total de 165.685 €
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -2089,7 +2030,6 @@ Les coûts d'entrée sont supérieurs aux coûts de sortie pour deux catégories
 - catégorie A : cette différence s'explique par le faible nombre des entrées et des sorties.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 65 -->
 
 <!-- tableau id=p065-t136 pages=65 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2116,7 +2056,6 @@ Les coûts d'entrée sont supérieurs aux coûts de sortie pour deux catégories
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2152,7 +2091,6 @@ Les coûts d'entrée sont supérieurs aux coûts de sortie pour deux catégories
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 67 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2199,7 +2137,6 @@ Les dépenses de cette action sont principalement celles d’indemnisations des 
 Cette action identifie les moyens nécessaires au bon fonctionnement de l’institution dans tous ces aspects, qu’il s’agisse de ressources humaines où un important effort de polyvalence et de formation est réalisé, de gestion logistique où l’accent est mis sur le respect des normes environnementales, ou encore de l’entretien et de la modernisation d’un bâtiment partiellement classé.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p068-t166 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2249,7 +2186,6 @@ A noter que des attributions de produits proviennent de la valorisation du Palai
 Les crédits de fonctionnement nécessaires sont évalués à 707 000€ ; ils sont destinés aux dépenses de communication (657 000€) et aux relations internationales (50 000€).
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 164 -->
 
 # Cour des comptes et autres juridictions financières
 
@@ -2267,7 +2203,6 @@ Les crédits de fonctionnement nécessaires sont évalués à 707 000€ ; ils 
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2302,7 +2237,6 @@ Au-delà des missions fondamentales du contrôle de régularité du maniement de
 - les résultats et la mesure de la performance de la gestion publique.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières PRÉSENTATION STRATÉGIQUE Programme n° 164 71 -->
 
 Par ailleurs, les missions des juridictions financières continuent de s'enrichir. S’agissant des travaux au bénéfice des collectivités et de leurs groupements, il convient de rappeler, d’une part, les dispositions de la loi n°2015-991 du 7 août 2015 (dite loi « NOTRe ») confiant à la Cour des comptes, en liaison avec les CRTC, la conduite d’un dispositif d'expérimentation de certification des comptes de 25 collectivités territoriales ou groupements. Son objectif est d’assurer la régularité, la sincérité et la fidélité des comptes locaux. A la suite d’une première période visant à réunir les conditions préalables à cet exercice (audits adaptés), la réalisation des premières certifications expérimentales sur les comptes sera menée en 2020. Cette année constituera une étape importante pour l’expérimentation dont l’évaluation sur l’opportunité et les modalités d’une généralisation est attendue pour 2023. Un rapport intermédiaire a été publié en juin 2019. D’autre part, la Cour des comptes et les chambres régionales des comptes se sont pleinement saisies des compétences confiées en 2016 sur les cliniques privées et les établissements sociaux et médico-sociaux privés. Les constats issus des premiers contrôles ont été publiés en 2018 et 2019.
 
@@ -2337,7 +2271,6 @@ Dans ce contexte, les crédits demandés en 2020 pour le programme 164, à savoi
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2379,7 +2312,6 @@ Précisions méthodologiques
 Source des données  : Cour et chambres régionales et territoriales des comptes (greffes)
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 73 -->
 
 Mode de calcul : Le taux est constitué par le rapport entre :
 
@@ -2423,7 +2355,6 @@ S’agissant des constats d’audits relatifs aux comptes de l’État, la prév
 S’agissant des constats d’audits formulés sur les comptes du régime général de sécurité sociale, les chantiers engagés dans les branches de prestation et l’activité de recouvrement pour adapter et consolider les dispositifs de contrôle interne, sécuriser les processus les plus à risque et automatiser les contrôles permettent d’envisager une poursuite de la réduction de l’indicateur en 2019 (au-delà de la prévision initiale) et 2020 (conformément à la cible envisagée). L’adoption de mesures nouvelles à incidence comptable pourrait néanmoins conduire à relever des irrégularités dans les traitements comptables mis en œuvre, affectant la réalisation de cette prévision.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF mission
 
@@ -2470,7 +2401,6 @@ Le maintien de la prévision actualisée 2019 et de la cible à 75 % résulte de
 - une amélioration mécanique du suivi des recommandations de la Cour puisque seules les recommandations publiées au cours de l’année n-3 sont désormais intégrées à l’indicateur. Ce choix limite la prise en compte des nouvelles recommandations pour lesquelles les administrations ne disposent pas d’un délai suffisant pour prendre les mesures appropriées et les mettre en œuvre. Il rend plus sincère le résultat de l’indicateur tout en conduisant à son amélioration puisque les recommandations les plus « anciennes » présentent en général un taux de mise en œuvre plus important.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 75 -->
 
 Toutefois cette progression sera probablement compensée. En effet, le recentrage du périmètre de suivi des recommandations de la Cour permettra d’accentuer l’analyse des réponses des administrations. Ce contrôle plus approfondi pourrait affecter le taux puisqu’il pourrait conduire à préciser et, parfois, nuancer voire modifier l’appréciation de certaines réponses apportées par l’administration au moment de la cotation du degré de mise en œuvre des recommandations.
 
@@ -2508,7 +2438,6 @@ Les communications décomptées sont les rapports d’examen de la gestion donna
 Cet objectif correspond à la mission d’assistance, confiée par l’article 47-2 de la Constitution, de la Cour au Parlement et au Gouvernement pour le contrôle de l’exécution des lois de finances et des lois de financement de la sécurité sociale, et pour l’évaluation de politiques publiques.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La réalisation de cet objectif est mesurée par deux indicateurs :
 
@@ -2555,7 +2484,6 @@ Source des données  : Cour des comptes (SRPP)
 Mode de calcul  : Nombre d'auditions durant l'année civile de membres de la Cour ou des chambres régionales et territoriales des comptes devant les commissions parlementaires permanentes du Parlement, les groupes de travail et les parlementaires dans le cadre de leurs missions. Les membres des chambres régionales et territoriales des comptes peuvent notamment être entendus par le Parlement dans le cadre de leurs travaux au sein des formations inter-juridictions.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 77 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2597,7 +2525,6 @@ La cible envisagée initialement intégrait une modification de méthodologie da
 En outre, la prévision actualisée 2019 tient compte des retombées d’ores et déjà dénombrées sur les cinq premiers mois de l’année ; elle en constitue une extrapolation sur l’année complète. Une progression (5 % par rapport à 2018)
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 du nombre des retombées presse des travaux de la Cour est donc finalement attendue. Pour 2020, la prévision est issue de l’actualisation 2019 qui n’anticipe pas de baisse de l’écho médiatique. Les retombées presse pour les chambres régionales et territoriales des comptes présentent une stabilité entre 2018 et 2020.
 
@@ -2632,7 +2559,6 @@ La prévision initiale 2019 de fréquentation du site Internet des juridictions 
 Cet objectif répond à la mission la plus ancienne des juridictions financières de mise en jeu de la responsabilité personnelle et pécuniaire des comptables publics ou de fait par la Cour et les chambres régionales et territoriales des comptes et de mise en jeu de la responsabilité des ordonnateurs et autres gestionnaires publics par la Cour de discipline budgétaire et financière. La Cour et les chambres régionales et territoriales des comptes vérifient la régularité des recettes et des dépenses publiques et s’assurent que les organismes publics tiennent correctement leur comptabilité. Les jugements rendus par les CRTC peuvent être contestés devant la Cour, ceux de la Cour pouvant eux-mêmes être contestés devant le Conseil d’État.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 79 -->
 
 Un indicateur est établi relatifs aux délais de jugement. Il est décomposé pour la Cour, les chambres régionales et territoriales des comptes et la Cour de discipline budgétaire et financière.
 
@@ -2663,7 +2589,6 @@ Pour la Cour et les chambres régionales et territoriales des comptes, la tendan
 Pour la Cour de discipline budgétaire et financière, une moyenne de 36 mois constitue un objectif équilibré compte tenu des délais constatés depuis plusieurs années.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2700,7 +2625,6 @@ Pour la Cour de discipline budgétaire et financière, une moyenne de 36 mois co
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 81 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2735,7 +2659,6 @@ Pour la Cour de discipline budgétaire et financière, une moyenne de 36 mois co
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p082-t226 pages=82 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2757,7 +2680,6 @@ Pour la Cour de discipline budgétaire et financière, une moyenne de 36 mois co
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 83 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2796,7 +2718,6 @@ Le plafond d'emplois (PAE) 2020 a été fixé par la lettre plafond à 1802 ETPT
 Les corrections techniques ont pour objectif de tenir compte de l'exécution constatée en 2018.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p084-t150 pages=84 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2864,7 +2785,6 @@ Il est prévu 58 départs à la retraite, qui se décomposent comme suit :
 - 5 de niveau C.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 85 -->
 
 ### Départs temporaires
 
@@ -2914,7 +2834,6 @@ La prévision intègre également le retour de 35 magistrats (réintégration ap
 Les agents de la Cour des comptes figurent sur la ligne « Administration centrale » et ceux des chambres régionales et territoriales des comptes sur la ligne « Services régionaux ».
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p086-t161 pages=86 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2971,7 +2890,6 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  5
 Source des données : Cour des comptes
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 87 -->
 
 ### Commentaires :
 
@@ -3041,7 +2959,6 @@ Le montant de la contribution employeur au compte d'affectation spéciale pensio
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La ligne « Débasage de dépenses au profil atypique » correspond, au titre de l’exercice 2019, aux dépenses d’indemnisation des jours de congés non pris au titre des comptes épargne temps (CET), aux dépenses liées à la garantie individuelle du pouvoir d'achat (GIPA), aux mesures d’accompagnement des restructurations au titre des réformes de 2012-2013 (décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des CRC) et de 2015 (loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral) ainsi qu’au remboursement des rémunérations des agents mis à disposition à l’extérieur des juridictions financières (0,6 M€) et qu'à une marge de -0,5 M€ au titre d'une provision dans le cas de retours de personnels de disponibilité ou de détachement.
 
@@ -3054,7 +2971,6 @@ Le GVT positif de l’ensemble des personnels des juridictions financières s’
 Le GVT négatif (ou effet de noria) représente une économie de masse salariale de -2,05 M€, soit 1,40 % de la masse salariale hors CAS pensions, le solde total du GVT s’établissant à 0,07 M€.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 89 -->
 
 <!-- tableau id=p089-t136 pages=89 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -3104,7 +3020,6 @@ La seule mesure catégorielle prévue sur le programme 164 est liée à l'applic
 L’action sociale mise en œuvre dans les juridictions financières couvre notamment :
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - la restauration au bénéfice des personnels des juridictions financières ;
 
@@ -3151,7 +3066,6 @@ Périmètre : les chiffres mentionnés concernent le périmètre des immeubles,
 (1-4) Surfaces : les surfaces SUB (surface utile brute) et SUN (surface utile nette) sont calculées conformément aux notes de la direction de l'immobilier de l’État concernant les définitions des surfaces, mesurages d’occupation et ratios. Les surfaces consolidées sont issues des deux réorganisations territoriales issues des lois du 13 décembre 2011 et du 16 janvier 2015.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 91 -->
 
 (8) L’entretien courant est de la responsabilité de l’administration occupante. Il recouvre l’exploitation-maintenance (préventive et corrective), la sécurisation, la modernisation et la rénovation des équipements des bâtiments relevant de l’occupant, hors travaux d’aménagement des espaces, pour l’ensemble des bâtiments domaniaux et locatifs gérés par l’administration.
 
@@ -3170,7 +3084,6 @@ Au titre des travaux lourds en 2020, il est principalement envisagé de procéde
 Au titre des travaux structurants en 2020, les principales opérations concerneront la poursuite des restructurations des circulations verticales et des pièces connexes (emprise Cambon) et de réhabilitation du siège de la Réunion (finalisation attendue en 2022).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p092-t171 pages=92 -->
 - **Titre** : RATIO D'EFFICIENCE BUREAUTIQUE
@@ -3196,7 +3109,6 @@ Ce ratio est justifié par l’exécution de travaux planifiés sur le parc info
 L’activité du support aux utilisateurs a augmenté en 2019 afin d’accompagner les utilisateurs dans le cadre de la migration Windows 10 et d’accélérer la migration des postes de travail.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 93 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3228,7 +3140,6 @@ L’activité du support aux utilisateurs a augmenté en 2019 afin d’accompagn
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le montant des engagements sur années antérieures non couverts par des paiements au 31 décembre 2018 s'élève à 15,71 M€. Le montant prévisionnel des engagements non couverts par des paiements au 31 décembre 2019 est estimé à 28,12 M€, répartis selon les briques présentées dans le tableau ci-après.
 
@@ -3261,7 +3172,6 @@ La couverture des engagements 2020 nécessite un montant de 16,38 M€ en CP dè
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 95 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3305,7 +3215,6 @@ Le montant des crédits de fonctionnement inscrits sur l’action 21 (0,54 M€ 
 Les autres crédits de fonctionnement ainsi que les crédits d’investissement du programme sont intégralement affectés à l’action n°27.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 22 7,4%
 
@@ -3350,7 +3259,6 @@ Pour leur part, les chambres régionales et territoriales des comptes rendent de
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 97 -->
 
 Cette action recouvre l’ensemble des contrôles effectués sur la régularité et la qualité de la gestion des collectivités et organismes publics par la Cour des comptes et les chambres régionales et territoriales des comptes. Il s’agit de la première activité des juridictions financières par le volume des moyens qu’elles y consacrent.
 
@@ -3396,7 +3304,6 @@ La Cour évalue les politiques publiques en en appréciant notamment l’efficie
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 25 3,3%
 
@@ -3443,7 +3350,6 @@ Lors des contrôles des comptes des comptables publics, la Cour et les chambres 
 Par ailleurs, à l’égard des gestionnaires, et notamment des ordonnateurs, en cas d’irrégularité ou de faute de gestion, la Cour et les chambres régionales et territoriales des comptes peuvent également saisir toutes les autorités chargées d’exercer des poursuites, parmi lesquelles la Cour de discipline budgétaire et financière (CDBF) ou le juge judiciaire. La CDBF sanctionne directement les irrégularités ou les fautes de gestion commises par les gestionnaires.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 99 -->
 
 <!-- tableau id=p099-t166 pages=99 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3494,7 +3400,6 @@ Pour les chambres régionales et territoriales des comptes, la même distinction
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -3538,7 +3443,6 @@ Les dépenses se déclinent en deux postes :
 L’exécution des crédits est estimée à 45 % des AE et 31 % des CP sur les crédits centraux de la Cour et à 55 % des AE et 69 % des CP sur les crédits déconcentrés au sein des chambres régionales et territoriales des comptes.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 101 -->
 
 ### Dépenses de fonctionnement courant de la Cour et des chambres régionales et territoriales des comptes : 6,13 M€ en AE et 5,93 M€ en CP
 
@@ -3583,7 +3487,6 @@ Dépenses d’études et d’expertises : 465 000 € en AE et 265 000 € en 
 Des expertises sont commandées en matière de traitement analytique, statistique et graphique de données. Ces actions ont vocation à accompagner les juridictions financières dans les évolutions induites par les outils numériques et l'ouverture des données.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Dépenses diverses : 422 900 € en AE et CP
 
@@ -3625,7 +3528,6 @@ Ces dépenses recouvrent :
 - les dépenses diverses dont des expertises en matière de ressources humaines ou des provisions en vue d’éventuels contentieux : 150 000 € en AE et CP.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 103 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -3657,7 +3559,6 @@ Les crédits d’intervention inscrits sur l’action n°27 s’élèvent pour 2
 - le versement du prix de thèse de la Cour des comptes destiné à récompenser les travaux qui contribuent à la meilleure compréhension, au renouvellement de l’approche théorique et au développement de propositions innovantes dans le champ de la gestion et des finances publiques.
 
 <!-- p. 105 -->
-<!-- entete-page: PROGRAMME 340 -->
 
 # Haut Conseil des finances publiques
 
@@ -3675,7 +3576,6 @@ Les crédits d’intervention inscrits sur l’action n°27 s’élèvent pour 2
 <!-- /sommaire -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3704,7 +3604,6 @@ Le programme 340 a été créé et placé sous la responsabilité du président 
 ### INDICATEUR Avis rendus dans les délais
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Haut Conseil des finances publiques Programme n° 340 107 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3741,7 +3640,6 @@ Mode de calcul : proportion des avis rendus dans les délais légaux et régleme
 Soucieux de contribuer à la qualité de l’élaboration des projets de textes financiers (lois de finances, lois de programmation des finances publiques, programmes de stabilité), le Haut Conseil s’organise pour rendre systématiquement ses avis dans les délais prévus par la loi organique du 17 décembre 2012.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3766,7 +3664,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Haut Conseil des finances publiques Programme n° 340 109 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3789,7 +3686,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p110-t226 pages=110 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3806,7 +3702,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 111 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3848,7 +3743,6 @@ Le plafond d'emplois du programme 340 demeure fixé pour l'exercice 2020 à 3 ET
 Les 3 ETPT du programme représentent un coût total toute charges incluses de 0,43 M€. Il s'agit de trois magistrats de la Cour des comptes (catégorie A+) : le rapporteur général, chargé de diriger le secrétariat permanent du Haut Conseil des finances publiques, ainsi qu’un rapporteur général adjoint et un rapporteur, chargés de préparer les projets d’avis du Haut Conseil et d’assurer le bon fonctionnement de l’institution.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 HYPOTHESES DE SORTIES
 
@@ -3889,7 +3783,6 @@ Les effectifs de la ligne "Administration centrale" correspondent aux effectifs 
 L'action unique "Haut Conseil des finances publiques" du programme 340 comprend 3 ETPT de catégorie A+. Nombre d'apprentis pour l'année scolaire 2019-2020 :  0
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 113 -->
 
 <!-- tableau id=p113-t136 pages=113 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3936,7 +3829,6 @@ Socle Exécution 2019 retraitée 0,29 Prévision Exécution 2019 hors CAS Pensio
 La masse salariale HCAS prévue en 2020 (0,33 M€) connaît une légère augmentation par rapport à la LFI 2019 (0,29 M€) qui s'explique notamment par l'application du GVT positif. Dans le cadre de la réglementation applicable à leur statut respectif, les personnels rattachés au programme 340 peuvent prétendre aux avancements de grades et de corps.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p114-t136 pages=114 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -3967,7 +3859,6 @@ L'action sociale du programme 340 est financée par le programme 164 "Cour des c
 Le Haut Conseil des finances publiques est installé au sein des locaux de la Cour des comptes dont les surfaces sont comptabilisées dans les documents budgétaires relatifs au programme 164 « Cour des comptes et autres juridictions financières » : il utilise notamment une salle de réunion pour accueillir les séances de son collège.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 115 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4003,7 +3894,6 @@ Le Haut Conseil des finances publiques est installé au sein des locaux de la Co
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 

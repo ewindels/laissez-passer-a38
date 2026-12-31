@@ -31,7 +31,6 @@ errata: []
 ##### JANVIER 2024
 
 <!-- p. 2 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 ## SOMMAIRE
 
@@ -62,7 +61,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 ### Messages clés
 
@@ -87,7 +85,6 @@ En termes de réduction des émissions de CO2, MPR permettrait d’éviter 1,8 M
 3,9 % des émissions totales de CO2 du secteur résidentiel, ce qui est proche de l’objectif annuel fixé par la SNBC 2 (2 MtCO2 chaque année). Cependant, au vu des objectifs plus ambitieux du SGPE, ces résultats s’éloignent de la cible (2,5 MtCO2 chaque année).
 
 <!-- p. 4 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 En supposant nuls l’effet d’aubaine et l’effet rebond – une hypothèse évidemment irréaliste –, les travaux subventionnés auraient permis de réduire les émissions de CO2 à hauteur de 70 euros de MaPrimeRénov’ par tonne de CO2 évitée1.
 
@@ -96,7 +93,6 @@ Les données de consommation d’énergie réelle, appariées avec le recours au
 [^1]: 1 Rappelons que, contrairement aux bâtiments publics, le coût de MaPrimeRénov’ est très inférieur au coût des travaux subventionnés (d’un facteur 4 environ), étant donné qu’elle n’en subventionne qu’une partie.
 
 <!-- p. 5 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 ### Synthèse
 
@@ -117,7 +113,6 @@ Des modifications ont continué d’être apportées chaque année au dispositif
 [^1]: 1 Estimation provisoire. Source : Citepa/Baromètre format Secten - octobre 2023.
 
 <!-- p. 6 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Au total, en cumulé sur les deux années 2021 et 2022, 4,4 milliards d’euros ont été dépensés pour MaPrimeRénov’1, contre une dépense annuelle qui était prévue à 400 millions d’euros dans la LFI 2020 et 700 millions d’euros dans la LFI 2021. L’engagement budgétaire de l’État va croître à nouveau fortement en 2024, puisque le PLF 2024 prévoit un budget de 2,7 milliards d’euros, avec notamment un objectif de 200 000 rénovations globales, soit trois fois plus que ce que les ménages ont entrepris en 2022.
 
@@ -132,7 +127,6 @@ Les objectifs quantitatifs assignés à MaPrimeRénov’ ont été dépassés : 
 [^1]: 1 Le plan de relance a ouvert de manière exceptionnelle, pour les deux ans de sa mise en œuvre, cette prime à de nouveaux bénéficiaires : les ménages appartenant aux deux derniers déciles de revenu, non éligibles au dispositif de droit commun, les copropriétés et les propriétaires bailleurs.
 
 <!-- p. 7 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 ###### Rénovation globale, ciblage des gestes et passoires thermiques
 
@@ -151,7 +145,6 @@ En 2022, seuls 67 000 rénovations globales ont été subventionnées par l’en
 [^4]: 4 Un rénovation mono-geste comprend un seul geste de travaux effectué.
 
 <!-- p. 8 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 <!-- tableau id=p008-t171 pages=8 -->
 - **Titre** : Rénovations globales engagées au premier semestre 2023
@@ -177,7 +170,6 @@ Bien que la multiplicité des aides à la rénovation énergétique réduise le 
 [^1]: 1 La typologie des ménages construite par l’Anah se fonde sur les revenus fiscaux de référence (RFR) de l’année N-1 de l’ensemble des personnes du ménage, le nombre de personnes au sein du ménage ainsi que le lieu de résidence. Par exemple, un ménage constitué de quatre personnes sera considéré comme très modeste si son RFR est inférieur à 31 359 € (43 472 € si le ménage habite en Île-de-France), comme modeste si son RFR est compris entre 31 359 € et 40 201 € (entre 43 472 € et 52 925 € en Île-de-France), comme intermédiaire si son RFR est compris entre 40 201 € et 60 336 € (entre 52 925 € et 79 041 € en Île-de-France), et comme supérieur si son RFR est supérieur à 60 336 € (79 041 € en Île-de-France). Pour plus de détails, voir Annexe, partie 3.
 
 <!-- p. 9 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 <!-- tableau id=p009-t127 pages=9 -->
 - **Titre** : Reste à charge par type de ménage entre 2021 et le premier semestre 2023
@@ -209,7 +201,6 @@ Le PLF 2024 améliore nettement l’attractivité des projets de rénovation glo
 [^1]: 1 Par le conseil d’administration de l’Anal le 6 septembre 2023.
 
 <!-- p. 10 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 ###### La répartition géographique des travaux répond aux besoins de rénovation
 
@@ -254,7 +245,6 @@ Source : Anah, ONRE ; calculs du secrétariat
 Nous ne disposons toujours pas des consommations réelles post-travaux subventionnés par MPR, et ne pouvons que produire des statistiques sur la réduction anticipée de la consommation d’énergie, calculée à partir des économies d’énergie théoriques moyennes associées au geste déclaré. Pour MaPrimeRénov’ Sérénité, qui concerne les rénovations globales par les ménages modestes et très modestes, nous disposons en outre du DPE initial et du DPE anticipé post-travaux.
 
 <!-- p. 11 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Les dossiers validés en 2022 dans le cadre de MaPrimeRénov’ permettraient au total d’obtenir un gain énergétique théorique égal à 3,5 TWh/an (soit 0,8 % de la consom-mation énergétique des résidences principales en France en 2020). Au premier semestre 2023, les gains théoriques s’élèvent à 1,8 TWh/an, stable par rapport au premier semestre 2022. Le taux de subvention de MPR ne semble pas corrélé positivement avec l’efficience des gestes en termes de gains énergétiques par euro investi (voir graphique ci-dessous) : l’installation des pompes à chaleur air-eau représente 34 % des gains énergétiques attendus, contre seulement 14 % des primes versées et 19 % des travaux. Peu sollicitée, l’isolation des murs par l’intérieur (2 000 dossiers au premier semestre 2023) engendre un gain moyen par euro de subvention 3,5 fois supérieur à la moyenne. À l’inverse, la chaudière à granulés (8 000 dossiers au premier semestre 2023) et le chauffe-eau solaire individuel (4 000 dossiers au premier semestre 2023) représentent un gain moyen par euro de subvention respectivement 6 et 8 fois inférieur à la moyenne.
 
@@ -303,7 +293,6 @@ Lecture : avec un taux de subvention de 39 %, la pompe à chaleur air-eau a une 
 Source : Anah ; calculs France Stratégie
 
 <!-- p. 12 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Si l’on raisonne à présent en termes d’émission de gaz à effet de serre (GES), à partir des hypothèses moyenne retenues par l’Ademe, les installations d’une pompe à chaleur permettraient l’économie moyenne la plus importante parmi les mono-gestes (6,54 tCO2 par an) et représenteraient 33 % des économies de GES1 générées par les travaux subventionnés par MPR. Comme précédemment, MPR ne semble pas subventionner les gestes les plus performants en termes d’économies de CO2. L’installation d’un chauffe-eau solaire individuel a un taux de subvention égal à 70 %, mais une réduction moyenne des émissions de GES par euro de travaux faible (0,11 kgCO2/an/€). Au contraire, l’installation d’une pompe à chaleur air-eau qui permet une réduction moyenne des émissions de GES de 0,44 kgCO2/an/€ a un taux de subvention plus faible (25 %).
 
@@ -320,7 +309,6 @@ Il faut néanmoins noter que ces estimations ne représentent pas l’impact ré
 [^3]: 3 Rappelons que, contrairement aux bâtiments publics, le coût de MaPrimeRénov’ est très inférieur au coût des travaux subventionnés (d’un facteur 4 environ), étant donné qu’elle n’en subventionne qu’une partie.
 
 <!-- p. 13 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 #### Introduction
 
@@ -341,7 +329,6 @@ Le secteur résidentiel concentre à lui seul 11 % des émissions totales de GES
 [^2]: 2 Ibid.
 
 <!-- p. 14 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Les émissions de gaz à effet de serre du secteur résidentiel, tous gaz confondus, sont majoritairement dues aux applications de chauffage, eau chaude sanitaire et cuisson domestique (qui représentent 89 % des émissions de CO2 équivalentes du secteur résidentiel en 2021).
 
@@ -356,7 +343,6 @@ Pour atteindre ces objectifs, la SNBC 2020 vise un rythme de 370 000 rénovation
 [^3]: 3 Haut Conseil pour le climat (2023), Acter l’urgence, engager les moyens, op. cit.
 
 <!-- p. 15 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Graphique 1 – Évolution des émissions de GES (en MtCO2eq) des bâtiments résidentiels
 
@@ -391,7 +377,6 @@ Dans la synthèse du tableau de bord de la planification écologique, publié le
 [^1]: 1 Ce qui correspond à une baisse de 63 % par rapport à 2015, un objectif donc proche de celui de la SNBC 2020.
 
 <!-- p. 16 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Encadré 1 – Différents concepts de rénovation
 
@@ -418,7 +403,6 @@ Une rénovation énergétique performante est qualifiée de globale lorsqu’ell
 [^2]: 2 Selon la SNBC, une rénovation est performante si elle comporte deux gestes de niveau « performant » dans deux postes différents, et une rénovation globale « très performante » comporte au moins trois gestes de niveau moyen ou performant au sein de trois postes différents, dont a minima deux gestes de niveau performant.
 
 <!-- p. 17 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 ##### 1.2. Description du dispositif MaPrimeRénov’
 
@@ -441,7 +425,6 @@ La loi de finances pour 2020 du 28 décembre 2019 a créé le dispositif MaPrime
 [^8]: 8 À noter néanmoins que cette conditionnalité n’est plus opérante. En effet, les barèmes ont été largement modifiés depuis (à la hausse ou à la baisse) en fonction des dynamiques de sollicitation observées, voire des fraudes constatées. L’équation entre efficacité énergétique et montant d’aide est donc moindre.
 
 <!-- p. 18 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Des forfaits sont également introduits au profit des rénovations globales permettant de plus grandes économies d’énergie.
 
@@ -475,7 +458,6 @@ Des forfaits sont également introduits au profit des rénovations globales perm
 Source : Gouvernement (2023), « MaPrimeRénov’ évolue : les nouveautés en 2023 », dossier de presse, 6 février
 
 <!-- p. 19 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Le plan de relance a alloué une enveloppe de 2 milliards d’euros à MaPrimeRénov’ pour 2021 et 2022, en supplément des dotations annuelles prévues en loi de finance. Au total sur les deux années 2021 et 2022, 4,4 milliards d’euros d’autorisations d’engagement auront été consacrés à MaPrimeRénov’, qui se décomposent en :
 
@@ -540,17 +522,14 @@ Nous n’avons pas cherché dans les travaux du comité à estimer quel a été 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 <!-- p. 19 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 [^1]: 1 Projet annuel de performances de la mission « Écologie, développement et mobilité durables », loi de finances initiale pour 2021.
 
 [^2]: 2 Projet annuel de performances de la mission « Écologie, développement et mobilité durables », projet de loi de finances pour 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 * À partir du 1er janvier 2021, les travaux réalisés depuis octobre 2020 sont éligibles à MaPrimeRénov’.
 
@@ -565,7 +544,6 @@ Note : les dispositions indiquées en noir sont celles afférant au plan de rela
 Source : Gouvernement (2023), « MaPrimeRénov’ évolue : les nouveautés en 2023 », dossier de presse, 6 février
 
 <!-- p. 22 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 En 2023, le budget alloué à MaPrimeRénov’ est pérennisé à hauteur de 2,5 milliards d’euros sur les crédits du ministère de la Transition énergétique1. Le ministère dédit aussi 500 millions d’euros supplémentaire pour augmenter les moyens financiers et humains de l’Agence nationale de l’habitat et une enveloppe de 200 millions d’euros pour la rénovation des passoires thermiques des bailleurs sociaux. S’agissant de la rénovation énergétique, le projet de loi de finances 2023 confirme l’effort inédit engagé par le Gouvernement en faveur de la transition écologique. Le dispositif « MaPrimeRénov’ Sérénité », dispositif de rénovation globale finançant des travaux de rénovation thermique globales pour les ménages modestes, a également été renforcé. Le programme 174 « Énergie, climat et après-mines » du ministère chargé de la Transition énergétique poursuit le financement du dispositif « MaPrimeRénov’ » à hauteur de 2,45 milliards d’euros d’autorisations d’engagement et 2,3 milliards d’euros en crédits de paiement. Au total, grâce à ce dispositif, près de 3 milliards d’euros ont été consacrés en 2023 à la rénovation énergétique des logements privés2.
 
@@ -582,7 +560,6 @@ Pour réussir cet objectif, MaPrimeRénov’ sera restructurée à partir de 202
 [^2]: 2 Fiches missions du PLF pour 2023.
 
 <!-- p. 23 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 - un parcours sans accompagnement constitué d’aides forfaitaires définies par type de travaux visant à soutenir la décarbonation du chauffage des locaux et de la production d’eau chaude sanitaire dans les logements, à destination des ménages dont le bâti a déjà une performance énergétique suffisante (les ménages auront l’obligation de fournir un DPE à l’entrée du parcours).
 
@@ -622,7 +599,6 @@ Pour réussir cet objectif, MaPrimeRénov’ sera restructurée à partir de 202
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 <!-- tableau id=p024-t103 pages=24 -->
 | Geste › Isolation des toitures terrasses | Type de ménage › Supérieur | Subvention 2021 › 15/m2 | Subvention 2022 › 15/m2 | Subvention 2023 › Non éligible |
@@ -652,7 +628,6 @@ Des aides sont prévues pour inciter les ménages à améliorer la performance d
 [^4]: 4 Comme pour le CITE en 2020, les ménages supérieurs sont seulement éligibles aux travaux d’isolation et de rénovation globale.
 
 <!-- p. 25 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Un bonus pour l’atteinte du niveau « Bâtiment basse consommation » (BBC) est aussi octroyé. Il est prévu pour les rénovations ambitieuses qui atteignent l’étiquette énergie B ou A. À travers le bonus « Sortie de passoire thermique », l’État a pour objectif de cibler prioritairement les logements les plus énergivores et d’aider les propriétaires à sortir leur bien de l’état de passoire thermique1. Le forfait de rénovation globale, le bonus BBC et le bonus SPE sont soumis à des audits énergétiques avant travaux.
 
@@ -682,7 +657,6 @@ Au 1er janvier 2022, le programme Habiter Mieux Sérénité2 devient MaPrimeRén
 [^3]: 3 En France, on dénombre 4,8 millions de passoires thermiques, en grande partie occupées par des ménages aux ressources modestes.
 
 <!-- p. 26 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 MaPrimeRénov’ jaune1, avec des financements plus élevés et toujours un accompagnement personnalisé, d’engager des travaux plus ambitieux.
 
@@ -735,7 +709,6 @@ au moins huit mois par an) ;
 [^2]: 2 Cela concorde avec le durcissement des conditions de MaPrimeRénov’ sur la rénovation des bâtiments.
 
 <!-- p. 27 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Depuis le 1er octobre 2023, les ménages aux revenus modestes et très modestes qui réalisent une rénovation globale peuvent ainsi bénéficier d’une aide plus avantageuse. Le taux de financement est porté à 65 % du montant des travaux pour les ménages aux revenus très modestes (contre 50 % auparavant), et à 50 % (contre 35 % auparavant) pour les ménages modestes.
 
@@ -750,7 +723,6 @@ Afin de massifier les rénovations énergétiques de logements et d’encourager
 [^2]: 2 Les prestations d’accompagnement obligatoires définis dans l’annexe I de l’arrêté du 21 décembre 2022.
 
 <!-- p. 28 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 2022 détaille la mission de l’accompagnement, et définie dans l’annexe I les prestations obligatoires de l’accompagnement.
 
@@ -777,7 +749,6 @@ par un professionnel qualifié RGE et avec une assistance à maîtrise d’ouvra
 [^1]: 1 Les conditions de ressources sont les mêmes que pour MaPrimeRénov’.
 
 <!-- p. 29 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Pour résumer, les principaux dispositifs d’aides à la rénovation sont présentés dans le Tableau 5.
 
@@ -796,7 +767,6 @@ Pour résumer, les principaux dispositifs d’aides à la rénovation sont prés
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Note : les aides indiquées en noir sont celles afférant au plan de relance, c’est-à-dire à MaPrimeRénov’ ; en bleu figurent les autres aides existant pour la rénovation énergétique de logements, en dehors du plan de relance.
 
@@ -809,7 +779,6 @@ Suite à des dysfonctionnements techniques de la plateforme internet ayant empê
 [^1]: 1 Décision 2022-199 du 14 octobre 2022 relative aux dysfonctionnements du service « MaPrimeRénov’ ».
 
 <!-- p. 31 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Plusieurs éléments de vigilance ont été soulignés. La procédure de vérification de la régularité des demandes déposées auprès de l’Anah ne permet pas de tenir compte des avis d’impôt dégrevés, bloquant l’accès aux aides aux demandeurs.
 
@@ -824,7 +793,6 @@ De nombreuses dispositions avaient pourtant été mises en œuvre, et ont été 
 [^1]: 1 La population éloignée du numérique est définie comme étant la somme de deux groupes distincts de l’enquête Capacity : les non-internautes, qui ne se connectent jamais à internet, et les internautes « distants » dont les compétences numériques sont faibles au point de ne pas pouvoir réaliser certaines opérations simples comme les démarches administratives en ligne, la recherche d’information, les achats en ligne, etc. Voir France Stratégie (2018), Les bénéfices d’une meilleure autonomie numérique, rapport au secrétaire d’État auprès du Premier ministre, chargé du Numérique, juillet.
 
 <!-- p. 32 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Encadré 2 – Dispositions prises par l’Anah
 
@@ -851,7 +819,6 @@ Le cadre réglementaire de la prime avait été adapté le 8 juillet 2021 avec l
 Afin de vérifier la régularité des demandes, l’Agence accède au service d’interrogation automatique de la situation fiscale des ménages mis en place par la DGFiP. Depuis janvier 2023, le service d’interrogation automatique de la DGFiP envoie automatiquement à l’Anah les dernières informations à jour du demandeur, prenant en compte les avis fiscaux rectificatifs ou de dégrèvement le cas échéant. Toutefois, l’Anah ne s’est pas engagée à régulariser les demandes n’ayant pas pu aboutir en raison de l’absence de prise en compte des avis de dégrèvement.
 
 <!-- p. 33 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 4)  Amélioration de la qualité de l’information apportées aux demandeurs en difficulté
 
@@ -868,7 +835,6 @@ La plateforme france-renov.gouv.fr est la porte d’entrée de l’information p
 Jeudi 13 avril 2023, lors d’une commission d’enquête du Sénat portant sur la rénovation énergétique des bâtiments, la Défenseure de droits a été auditionnée sur les dysfonctionnements de la plateforme MaPrimeRénov’. Elle a indiqué qu’elle avait reçu 900 réclamations supplémentaires depuis la publication de la décision en octobre 2022, principalement due à la médiatisation du sujet, qui a permis à des personnes concernées mais ignorant qu’elles pouvaient saisir la Défenseure de le faire. La Défenseure a affirmé avoir constaté des améliorations dans la gestion des dossiers, notamment avec la mise en place d’un service dédié à la relation avec les usagers. Cependant, les ménages rencontrent encore de nombreux problèmes et les délais de traitement sont encore très longs pour certains dossiers qui peinent à être résolus. Pour ce qui concerne les dysfonctionnements techniques de la plateforme, des améliorations ont été aussi observées, mais l’ensemble des difficultés sont loin d’être résolues. Par ailleurs, de nouvelles difficultés ont été remontées pour les entrepreneurs remplissant le rôle de mandataire financier et sur lesquels pèsent les contraintes financières liées à l’absence de versement de l’aide. Cette situation met en difficulté de petites entreprises.
 
 <!-- p. 34 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 La Défenseure souligne que MaPrimeRénov’ a été mise en place pour les foyers les plus démunis, mais ce sont aujourd’hui encore ces derniers qui pâtissent des dysfonctionnements du service, du manque d’interlocuteurs et du défaut d’information.
 
@@ -885,7 +851,6 @@ Encadré 3 – Description de la base de données MaPrimeRénov’
 La base de données MaPrimeRénov’ est produite par l’Anah (Agence nationale de l’habitat) et l’accès aux données individuelles à des fins statistiques a été habilité par le comité du secret statistique du Conseil national de l’information statistique. Cette base anonymisée contient des informations sur les ménages ayant sollicité MaPrimeRénov’ et sur la nature des travaux réalisés : revenu fiscal, localisation du logement, montants des aides accordées (MaPrimeRénov’ et les aides cumulables), les montants des certificats d’économie d’énergie inscrits à chaque étape du processus, le montant des travaux, la nature des travaux, etc.
 
 <!-- p. 35 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Après retraitement et consolidation des données pour 2020 et 2021, 757 211 dossiers engagés et 915 702 observations (gestes de rénovation) sont recensés. En 2022, 615 645 dossiers engagés et 816 682 observations (gestes de rénovation) sont recensés. Au premier semestre 2023, 283 623 dossiers ont été engagés, soit 391 204 gestes de rénovation.
 
@@ -928,7 +893,6 @@ Cela pourrait être une conséquence de l’augmentation des prix des travaux. E
 [^2]: 2 CAPEB (2023), « Conjoncture du 1er trimestre 2023 », La note de conjoncture de la CAPEB, avril.
 
 <!-- p. 36 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 3 – Variation des prix des principaux travaux subventionnés par MPR
 
@@ -965,7 +929,6 @@ Les rénovations subventionnées par MPR sont loin de représenter l’ensemble 
 [^1]: 1 ONRE (2022), La rénovation énergétique des logements. Bilan des travaux et des aides entre 2016 et 2019. Résultats définitifs, mars.
 
 <!-- p. 37 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Rappelons que toutes ces rénovations ne bénéficient pas de MPR, car MPR cible certains gestes (à titre d’exemple la pompe à chaleur air, dont 800 000 appareils ont été vendus en 2021, est subventionnée par les CEE et non par MPR).
 
@@ -980,7 +943,6 @@ MPR subventionne aussi les propriétaires bailleurs. En 2022, ils représentaien
 [^1]: 1 Voir la typologie des ménages de l’Anah décrite dans la section 1.2 supra et, pour plus de détails, voir Annexe, partie 3.
 
 <!-- p. 38 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 4 – Répartition des dossiers validés selon les revenus des ménages
 
@@ -1032,7 +994,6 @@ Source : Anah ; calculs France Stratégie
 La répartition des dossiers et primes par région repose sur 280 000 dossiers engagés au premier semestre 2023 pour lesquels nous avons l’information concernant la région (99 % des dossiers). À l’exception de deux régions, l’Île-de-France et la région Provence-Alpes-Côte-d’Azur (PACA), la répartition des dossiers engagés est conforme à celle de la population. Seuls 10 % des dossiers sont déposés par les résidents de l’Île-de-France (4 % pour ceux de Provence-Alpes-Côte-d’Azur) alors que cette région abrite 19 % (8 %) de la population française. Cela pourrait s’expliquer par un niveau de vie plus élevé en Île-de-France, dans le cas de PACA par un climat plus doux et dans les deux régions par une part de logements collectifs fort.
 
 <!-- p. 39 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Le zonage en aires d’attractivité des villes 2020 définit l’étendue de l’aire d’attraction d’un pôle de population et d’emploi sur les communes environnantes1.
 
@@ -1059,7 +1020,6 @@ Par rapport aux maisons individuelles, un tiers des départements présentent un
 [^3]: 3 L’aire d’attraction d’une ville désigne un ensemble de communes, d’un seul tenant et sans enclave, constitué d’un pôle de population et d’emploi, et d’une couronne qui regroupe les communes dont au moins 15 % des actifs travaillant dans le pôle. Les communes qui n’appartiennent ni à un pôle ni à une couronne sont les communes hors attraction des villes.
 
 <!-- p. 40 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Carte 1 – Répartition des travaux par zone d’attractivité des villes au premier semestre 2023
 
@@ -1072,7 +1032,6 @@ Carte 2 – Répartition au premier semestre 2023 des travaux…
 a/ … en fonction du nombre de maisons individuelles b/ … en fonction du nombre d’appartements
 
 <!-- p. 41 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Note : le nombre de dossiers pour les appartements inclut MPR Sérénité et Copropriétés au premier semestre 2023.
 
@@ -1085,7 +1044,6 @@ MaPrimeRénov’ peine toutefois à trouver son public dans les logements collec
 Rappelons que les travaux subventionnés par MPR ne représentent qu’une fraction des travaux de rénovation effectués chaque année en France, même s’il est probable qu’ils représentent une part importante des travaux les plus massifs. Il est difficile d’en conclure sur l’efficacité de l’utilisation des aides dans les différents départements car plusieurs facteurs pourraient expliquer un moindre recours : les communes avec un climat plus froid ont plus recours à MPR ; les communes avec un niveau de vie plus élevé y ont moins de recours ; les communes avec une part plus importante des logements collectifs dans les résidences principales ont un recours plus faible au dispositif.
 
 <!-- p. 42 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Il existe en effet une corrélation négative entre le niveau de vie et le recours à MPR (voir Graphique 5) : plus le niveau de vie médian dans un département est élevé, plus le nombre de dossiers sur les résidences principales est faible. Ce résultat est intuitif dans la mesure où les principaux bénéficiaires de MPR sont les ménages modestes et très modestes (63 % des dossiers au premier semestre 2023).
 
@@ -1140,7 +1098,6 @@ Sources : Insee – Anah ; calculs France Stratégie
 Afin de comprendre les disparités territoriales du recours, nous avons au niveau communal effectué une régression linéaire visant à estimer l’impact du niveau de vie, du climat et des logements collectifs sur le recours à MPR. L’encadré 4 présente la méthodologie suivie. Les estimations mettent en exergue que le revenu a un impact négatif et significatif sur le recours à MPR (voir Tableau 6) : plus le revenu médian d’une commune est élevé, plus faible sera le nombre des dossiers demandant l’aide. La température moyenne de l’année influe également sur le recours à MPR : les communes avec une température plus élevée recourent moins à MPR et, inversement, les communes avec une température plus faible ont un recours plus élevé. Une hausse relative de la température d’un degré diminue le recours de 0,9 %. La part des appartements dans les résidences principales a aussi un impact négatif et significatif sur le recours à MPR. Avec une part des appartements dans les résidences principales supérieure de 1 %, le recours à MPR diminue de 0,14 %, confirmant les difficultés du déploiement de MPR Copropriétés.
 
 <!-- p. 43 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 <!-- tableau id=p043-t127 pages=43 -->
 - **Titre** : Tableau 6 – Déterminants du recours à MaPrimeRénov’
@@ -1166,7 +1123,6 @@ où le recours à MPR est défini comme le nombre de dossiers engagés dans la c
 Les départements du Nord, du Pas-de-Calais, du Finistère et de la Moselle cumulent les plus de gains énergétiques, au-dessus de 50 GWh chacun, en accumulant MaPrimeRénov’ Sérénité et MaPrimeRénov’ Copropriétés (voir Carte 3). Cependant, ces départements n’ont pas le gain moyen par dossier le plus élevé, entre 5,6 et 6,7 MWh contre 8 MWh pour le département de l’Ariège, qui a le plus fort gain moyen par dossier. Les départements en Corse, la Lozère et Paris sont ceux qui cumulent le moins de gains énergétiques et ont un gain moyen inférieur à 5,3 MWh.
 
 <!-- p. 44 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Carte 3 – Gains énergétiques totaux de MPR, MPR Sérénité et MPR Copropriétés
 
@@ -1185,7 +1141,6 @@ Lecture : les gains énergétiques estimés des travaux effectués dans l’Ari�
 Sources : ONRE – Anah ; calculs France Stratégie
 
 <!-- p. 45 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Dans le Cantal, la Lozère, l’Aveyron et les Deux-Sèvres, les gains énergétiques estimés permettraient de réduire la consommation résidentielle d’énergie du département de plus de 1,7 % (voir Carte 4). Au contraire, à Paris et dans les Hauts-de-Seine, les gains ne permettraient de réduire que de moins de 0,12 % la consommation énergétique résidentielle.
 
@@ -1200,7 +1155,6 @@ La répartition par période de construction du parc des logements collectifs se
 [^1]: 1 ONRE (2023), « Les rénovations énergétiques aidées par MaPrimeRénov’ entre 2020 et 2022 », octobre.
 
 <!-- p. 46 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 6 – Répartition des économies d’énergie grâce à MPR et surfaces habitables du parc par type de logement et date de construction en 2020-2022
 
@@ -1264,7 +1218,6 @@ Sur l’ensemble de la période 2020-2022, les gains moyens au m² les plus faib
 Ils sont également relativement faibles en Île-de-France, à Paris et petite couronne, ainsi que dans les Yvelines et l’Essonne, où la structure du parc, avec de nombreux logements collectifs où la rénovation est moins importante que dans les maisons individuelles, et la part plus importante de ménages aisés dans la banlieue ouest, expliquent sans doute cette situation. Les gains moyens au m² sont en revanche plus élevés, comme sur la période 2016-2019 pour l’ensemble des aides, dans la diagonale qui traverse le pays, depuis le milieu des Pyrénées (sauf la Haute-Garonne) et des départements ruraux comme le Gers, le Tarn, le Tarn-et-Garonne et le Lot, jusqu’en Lorraine, notamment la Meuse, en passant par la Saône-et-Loire et la Haute-Saône. Ils sont également élevés dans l’Ouest, excepté en Loire-Atlantique.
 
 <!-- p. 47 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Pour les maisons individuelles, prédominantes dans les rénovations, la géographie de 2020 est proche de celle de l’ensemble du parc. En plus des départements du Sud-Est, on peut remarquer des valeurs faibles dans le littoral atlantique, des Pyrénées-Atlantiques jusqu’en Charente-Maritime, et pour des départements de la région Centre-Val de Loire. Inversement, les maisons individuelles de la Seine-Saint-Denis et dans une moindre mesure dans le Val-d’Oise en Île-de-France ont beaucoup bénéficié de MPR.
 
@@ -1279,7 +1232,6 @@ Si certains dispositifs tels que les certificats d’économie d’énergie, MaP
 [^1]: 1 Cour des comptes (2022), « La rénovation énergétique des bâtiments », référé n° S2022-1527, juillet.
 
 <!-- p. 48 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Au premier semestre 2023 comme les années précédentes, les mono-gestes1 sont prédominants, représentant 73 % des dossiers engagés (en baisse de 10 points par rapport à 2021) pour 53 % du montant des primes accordées. 20 % sont constitués de deux gestes, soit 55 874 dossiers au premier semestre 2023 contre 14 % (103 775 dossiers) en 2021. Ces résultats doivent être mis au regard des travaux de l’Ademe qui soulignent2 que les mono-gestes ne sont pas adaptés pour réaliser des rénovations performantes. Les gestes sont nettement moins efficaces isolés que pris au sein d’une rénovation performante multigestes, d’au moins 40 % à 60 %. La structure actuelle des aides, forfaitaire et particulièrement avantageuse sur certaines aides, minimisant le reste à charge associé, favoriserait les rénovations par gestes isolés.
 
@@ -1296,7 +1248,6 @@ Au premier semestre 2023, les installations de pompe à chaleur air-eau et de po
 [^3]: 3 Il faut rappeler que ce type de chaudière n’est plus subventionné par MaPrimeRénov’ depuis 1er janvier 2023.
 
 <!-- p. 49 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 <!-- tableau id=p049-t208 pages=49-50 -->
 - **Titre** : Tableau 7 – Répartition des travaux demandés* entre 2020 et le premier semestre 2023
@@ -1346,7 +1297,6 @@ Au premier semestre 2023, les installations de pompe à chaleur air-eau et de po
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 * Ne sont retenues que les estimations réalisées pour les dix premiers gestes demandés et engagés par les ménages très modestes, modestes et intermédiaires.
 
@@ -1363,7 +1313,6 @@ Source : Anah ; calculs France Stratégie
 Pour les ménages supérieurs, le dispositif MaPrimeRénov’ ne subventionne que les travaux de rénovation globale et jusqu’en avril 2023 les travaux d’isolation. Au premier semestre 2023, les travaux d’isolation des murs par l’extérieur et d’isolation de la toiture en pente-plafond de combles constituent 66 % des dossiers validés et 44 % des primes validées (voir Graphique 7). En troisième position, nous retrouvons la combinaison de deux gestes : l’isolation de la toiture en pente-plafond de combles et l’isolation des murs par l’intérieur (7 % des dossiers validés et 5 % des primes validées).
 
 <!-- p. 51 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Graphique 7 – Gestes les plus demandés par les ménages à revenus supérieurs entre 2021 et le premier semestre 2023 (en nombre et montant des primes, exprimé en part)
 
@@ -1412,7 +1361,6 @@ Source : Anah ; calculs France Stratégie
 Le Tableau 8 présente le total des travaux et des subventions par type de ménage chaque année. Ainsi, au premier semestre 2023, pour 3,6 milliards d’euros de travaux, près de 1,2 milliard d’euros ont été engagés dans le cadre de MPR. Ce chiffre est à mettre au regard des 3 milliards d’euros prévus dans le PLF 2023 pour la rénovation des bâtiments.
 
 <!-- p. 52 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 <!-- tableau id=p052-t141 pages=52 -->
 - **Titre** : Tableau 8 – Montant de MaPrimeRénov’ et montants cumulés des travaux
@@ -1435,7 +1383,6 @@ Selon l’ONRE, dans son étude « Les rénovations énergétiques aidées par M
 [^1]: 1 ONRE (2023), « Les rénovations énergétiques aidées par MaPrimeRénov’ entre 2020 et 2022 », op. cit.
 
 <!-- p. 53 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Tableau 9 – Répartition des aides pour les ménages bénéficiaires de MaPrimeRénov’
 
@@ -1466,14 +1413,12 @@ Tableau 9 – Répartition des aides pour les ménages bénéficiaires de MaPrim
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Lecture : en 2022, 279 394 ménages très modestes ont été bénéficiaires de MaPrimeRénov’, à hauteur de 5 358 euros en moyenne. Ils représentent 45 % des bénéficiaires et 64 % des primes. Parmi eux, 3 076 ont reçu une aide des collectivités territoriales, pour un montant moyen de 1 485 euros.
 
 Source : Anah ; calculs France Stratégie
 
 <!-- p. 55 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Pour les dossiers engagés au premier semestre 2023, une fois toutes les aides cumulées à MaPrimeRénov’, les ménages très modestes ont un reste à charge de 38 % en moyenne1 (47 % avec seulement MaPrimeRénov’, voir Tableau 10). Ce reste à charge est de 55 % (64 % avec MaPrimeRénov’) chez les ménages modestes, 71 % (78 % avec MaPrimeRénov’) chez les ménages intermédiaires et 85 % (90 % avec MaPrimeRénov’) chez les ménages supérieurs.
 
@@ -1505,7 +1450,6 @@ Si l’on étudie le reste à charge par nature des gestes (le Tableau 11 prése
 [^1]: 1 Le reste à charge est calculé à partir des montants de CEE, des aides des collectivités locales, des aides d’Action Logement, des aides des caisses retraites et des autres aides, saisis par le bénéficiaire à l’octroi du solde en 2021.
 
 <!-- p. 56 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Le reste à charge augmente aussi avec le montant des travaux : pour les ménages très modestes bénéficiant uniquement de MaPrimeRénov’, les travaux avec un coût inférieur à 2 500 euros ont un reste à charge moyen de 19 %. Il sera de 39 % lorsque les travaux coûtent entre 2 500 et 4 999 euros.
 
@@ -1533,15 +1477,12 @@ Tableau 11 – Reste à charge par type de ménage et combinaison de gestes
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 <!-- p. 56 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 [^1]: 1 Nous présentons ces deux exemples car ces gestes ont le reste à charge le plus faible parmi les vingt gestes les plus demandés. Ils représentent 2 % des dossiers engagés.
 
 <!-- p. 57 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 * NA signifie que ce geste n’est pas effectué par ce type de ménage.
 
@@ -1562,7 +1503,6 @@ Les départements d’Île-de-France et le Rhône sont les principaux bénéfici
 [^2]: 2 Ademe (2018), Vers la massification de la rénovation énergétique des copropriétés. État des lieux et pistes d’actions, août.
 
 <!-- p. 58 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 En effet, 9 % des logements collectifs en France se situent à Paris, 5 % dans les Hauts-de-Seine et dans le Rhône (voir Carte 5). Cependant, en regardant la part de dossiers par rapport à la part des appartements dans les départements (voir Carte 6), Paris et le Rhône ont un indice inférieur à 1, c’est-à-dire que la part des dossiers dans ces départements est inférieure à leur part des appartements. Au contraire, cet indice est supérieur à 1 pour les Hauts-de-Seine et le Val-de-Marne, ce qui signifie que la part des dossiers est supérieure à la part des appartements dans ces départements. Ceux des Vosges et la Drome, qui ont une faible part des appartements, ont un indice très élevé, supérieur à 3.
 
@@ -1575,7 +1515,6 @@ Lecture : le Val-de-Marne et la Seine-Saint-Denis cumulent plus de 8 % des subve
 Source : Anah ; calculs France Stratégie
 
 <!-- p. 59 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Carte 6 – Part de dossiers MPR Copropriétés par département au premier semestre 2023
 
@@ -1594,7 +1533,6 @@ Lecture : les gains énergétiques cumulés en Haute-Savoie sont supérieurs à 
 Sources : Anah ; calculs France Stratégie
 
 <!-- p. 60 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 #### 3. MaPrimeRénov’ doit privilégier les rénovations de passoires thermiques, garantie d’une meilleure performance énergétique
 
@@ -1621,7 +1559,6 @@ Selon les estimations du SDES sur les données DPE5, la part des passoires therm
 [^5]: 5 La nouvelle méthodologie du DPE combine des critères de consommations énergétiques conventionnelles et d’émissions induites de gaz à effet de serre. Les étiquettes DPE sont estimées sur l’ensemble du parc de logements à partir de 310 000 observations des DPE, collectées par l’Ademe, sur la période de décembre 2021 à mars 2022 et des données fiscales.
 
 <!-- p. 61 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Graphique 8 – Répartition des étiquettes DPE des résidences principales (en %),
 
@@ -1658,7 +1595,6 @@ La répartition des travaux subventionnés par MaPrimeRénov’, MPR Sérénité
 De plus, les montants totaux des subventions par département sont corrélés à la consommation d’énergie (gaz et électricité) du secteur résidentiel (voir Graphique 10). Par exemple, le Nord est le département avec la consommation d’énergie la plus importante et le département qui a le plus bénéficié des dispositifs. Paris et Hauts-de-Seine restent l’exception, ces départements ont une forte consommation d’énergie mais un faible recours.
 
 <!-- p. 62 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 9 – Corrélation entre les dossiers engagés MPR, MPR Sérénité et MPR Copropriétés et le parc résidentiel dans chaque département au premier semestre 2023
 
@@ -1707,7 +1643,6 @@ Nous proposons dans ce contexte d’approfondir l’analyse en étudiant la rép
 Cette analyse ne nous permet pas néanmoins de déterminer la part effective des passoires thermiques soutenues par MaPrimeRénov’, MPR Sérénité et MPR Copropriétés car les rénovations de MPR (hors le forfait « rénovation globale ») ne sont soumises à aucun DPE.
 
 <!-- p. 63 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Graphique 10 – Corrélation entre les montants de subventions de MPR, MPR Sérénité et MPR Copropriétés et la consommation énergétique du parc résidentiel par département
 
@@ -1748,7 +1683,6 @@ Parmi les départements avec un taux de passoires parmi les plus élevés (voir 
 L’analyse de la résorption du taux de passoires révèle que pour la majorité des départements la part des rénovations est supérieure à la part des passoires thermiques, de plus de 10 % (voir Carte 9). Cela peut s’expliquer également par une part de passoires relativement faible. C’est le cas du Héraut, des Pyrénées-Orientales, de l’Aude et du Gard qui ont des indices supérieurs à 1,2 mais une part de passoires inférieure à 8 %. À l’inverse, quelques départements ont une part de rénovations bien inférieure à leur part de passoires thermiques. C’est le cas de l’Île-de-France, de certains départements de l’Auvergne-Rhône-Alpes ou encore de la Haute-Savoie et des Alpes-Maritimes, qui ont plus précisément des indices inférieurs à 0,6. Parmi les indices les plus faibles, on retrouve principalement des départements d’Île-de-France : 0,5 en Seine-Saint-Denis, 0,4 dans le Val-de-Marne, 0,2 dans les Hauts-de-Seine et 0,04 à Paris. Ils s’expliquent par des parts de passoires thermiques relativement plus élevées et surtout par la forte part de logements collectifs. Enfin, la part des rénovations est similaire à celle des passoires thermiques, dans les départements de la Somme, du Bas-Rhin, de la Corse du Sud et du Puy-de-Dôme. La majorité des départements du Centre et du Limousin sont également dans ce cas.
 
 <!-- p. 64 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Carte 8 – Répartition des taux de passoires en 2021
 
@@ -1757,7 +1691,6 @@ Note : les départements en vert foncé représentent les départements avec un 
 Source : Anah ; calculs France Stratégie
 
 <!-- p. 65 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Carte 9 – Répartition des travaux en fonction des passoires thermiques
 
@@ -1786,7 +1719,6 @@ globales conduisant à des gains énergétiques substantiels pour des ménages m
 [^2]: 2 Loc’Avantages permet aux propriétaires de bénéficier d’une réduction d’impôt importante (et optionnellement, une aide financière aux travaux) s’ils mettent en location leur bien à un montant inférieur aux loyers du marché local et sous certaines conditions de ressources du locataire. Ce dispositif a pour objectif la production de logements financièrement accessibles à des ménages modestes, tout en assurant aux propriétaires un rendement locatif intéressant.
 
 <!-- p. 66 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 − MaPrimeRénov’ Copropriétés subventionne des travaux de rénovation énergétique
 
@@ -1812,7 +1744,6 @@ En 2022, 66 604 rénovations globales ont été subventionnées par l’ensemble
 [^1]: 1 Bien que la définition de rénovation globale de MPR ne correspond pas à la définition d’une rénovation performante au sens de la loi, cet indicateur sert de référence en vue des nouveaux objectifs et des modifications dès 2024. Par ailleurs, les données de MPR Sérénité nous permettent d’estimer les sorties de passoires thermiques correspondant à l’atteinte de bâtiments basse consommation.
 
 <!-- p. 67 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 La dynamique des travaux varie selon les types de ménages. En effet, au premier semestre 2023, les rénovations effectuées par les ménages intermédiaires et supérieurs ont doublé : 4 848 au premier semestre 2023 contre 2 443 en 2022. Cette dynamique pourrait s’expliquer par l’augmentation du forfait « rénovation globale » (de 7 000 à 10 000 euros pour les ménages intermédiaires et de 3 500 à 5 000 euros pour les ménages supérieurs) qui a entraîné une baisse du reste à charge (70 % au premier semestre 2023 contre 71 % en 2022 pour les ménages intermédiaires et 86 % au premier semestre 2023 contre 88 % en 2022 pour les ménages supérieurs).
 
@@ -1851,7 +1782,6 @@ Tableau 13 – Part des dossiers et gain énergétique moyen par changement d’
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Note : les données sur les travaux où l’étiquette passant de B, G et E vers A, ou qui restent A et G ont été omis pour respect du secret statistique.
 
@@ -1864,7 +1794,6 @@ Toutefois, des travaux de rénovations ambitieux se traduisant par des gains d�
 Les départements du Pas-de-Calais et du Nord cumulent les plus de gains énergétiques grâce aux rénovations énergétiques, avec plus de 15 000 MWh/an. Cependant, ces gains ne permettent de réduire la consommation énergétique (gaz et électricité) du département que de 0,2 % et 0,1 %, respectivement (voir Carte 10).
 
 <!-- p. 69 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Carte 10 – Gains énergétiques de rénovations globales en pourcentage de la consommation d’énergie résidentielle totale par département au premier semestre 2023
 
@@ -1879,7 +1808,6 @@ Il est également pertinent de poser la question de la capacité du secteur à f
 Trois constats ont été mis en lumière sur l’adaptation de l’offre et des compétences. Le premier constat est le faible nombre d’entreprises en capacité de faire des rénovations performantes. Même s’il reste impossible de dresser un bilan précis du nombre d’entreprises réalisant des travaux de rénovation énergétique, d’après la Direction générale des entreprises (DGE), 725 000 établissements ont une activité potentielle de rénovation énergétique (dont 73 % d’entreprises individuelles), mais avec une part importante du chiffre d’affaires qui porte sur des travaux de construction neuve, des ouvrages de travaux publics (TP) et des travaux d’entretien et d’amélioration hors rénovation. De plus, seuls 7 % de ces établissements sont « reconnus garants de l’environnement » (26 % des travailleurs couverts). Ce chiffre témoigne du faible intérêt des professionnels pour cette qualification, dans un contexte où les signaux économiques sur la massification du marché restent insuffisamment visibles.
 
 <!-- p. 70 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Le deuxième constat concerne les fortes tensions dans ce secteur (aujourd’hui et en prospective) à résorber. Ces métiers connaissent d’importantes tensions de recrutement aujourd’hui : 216 000 projets de recrutements en 2023 (recoupement métiers x secteurs) dont 76 % qui sont anticipés comme difficiles mais avec des différences d’intensité au sein de ces métiers. En effet, il existe des fortes tensions sur les métiers d’ouvriers de la construction et du bâtiment (par exemple pour les couvreurs : taux de recrutements difficiles en moyenne de 87 %) et un peu moins de tensions sur les métiers de l’encadrement (par exemple pour les ingénieurs du BTP, chefs de chantier et conducteurs de travaux [cadres] : 76 %).
 
@@ -1892,7 +1820,6 @@ Le troisième constat est la nécessité d’augmenter le vivier de travailleurs
 À partir des données de l’ONRE, les gains énergétiques moyens théoriques ont été estimés par geste (voir Annexe, partie 4). Le Tableau 14 présente les gains d’énergie anticipés selon le type de gestes et combinaisons de gestes engagés au premier semestre 2023. En 2022, les dossiers engagés dans le cadre de MaPrimeRénov’ permettraient d’obtenir un gain énergétique théorique égal à 3,5 TWh/an (soit un gain de 320 MWh/an par euro de travaux investi et de 1 276 MWh/an par euro subventionné). Cela représente 0,8 % de la consommation énergétique des résidences principales en France en 20201. Au premier semestre 2023, les gains théoriques s’élèvent à 1,8 TWh/an, ce qui est stable par rapport au premier semestre 2022. Rappelons que ces estimations ne représentent pas l’impact réel du dispositif, car elles présentent trois limites principales : d’abord, ce sont des gains théoriques dépendants des moyennes estimées pour les différents gestes ; ensuite, ce sont des majorants de l’effet de MaPrimeRénov’, car une part correspond à de l’effet d’aubaine (des rénovations qui auraient eu lieu sans le dispositif) ; enfin, l’effet rebond2 est ignoré. En tout état de cause, le soutien prédominant des mono-gestes par MPR nuit à l’objectif de diminution de la consommation d’énergie finale et ne garantit pas l’éradication des passoires thermiques, qui permettrait d’atteindre l’objectif de la Programmation pluriannuelle de l’énergie (PPE).
 
 <!-- p. 71 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 L’installation d’une pompe à chaleur air-eau représente 34 % des gains mais seulement 14 % des primes versées (voir Graphique 11). Il s’agit du geste le plus sollicité avec un gain moyen de 13,7 MWh/an (soit un gain de 0,93 kWh/an par euro de travaux investi et de 4,01 kWh/an par euro subventionné). Peu sollicitée, l’isolation des murs par l’intérieur (2 000 dossiers au premier semestre 2023) engendre un gain moyen par euro de subvention 3,5 fois supérieur à la moyenne. À l’inverse, la chaudière à granulés (8 000 dossiers au premier semestre 2023, voir Graphique 12) et le chauffe-eau solaire individuel (4 000 dossiers au premier semestre 2023) représentent un gain moyen par euro de subvention respectivement 6 et 8 fois inférieur à la moyenne.
 
@@ -1907,7 +1834,6 @@ Les combinaisons de gestes avec le gain moyen le plus élevé sont :
 [^2]: 2 Après les travaux de rénovation énergétique, le ménage résident pourrait par exemple choisir d’augmenter sa température de confort. La réduction des gains énergétiques estimés ex ante, à la suite d’un tel changement de comportement, correspond à ce qu’on appelle l’effet rebond. Voir Aussilloux V. et Baïz A. (2020), « Comment accélérer la rénovation énergétique des logements », La Note d’analyse, n° 95, France Stratégie, octobre.
 
 <!-- p. 72 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Tableau 14 – Correspondance entre geste et gain énergétique
 
@@ -1947,14 +1873,12 @@ Tableau 14 – Correspondance entre geste et gain énergétique
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Lecture : au premier semestre 2023, les installations de pompes à chaleur représentent 34 % des gains énergétiques permis par les travaux soutenus par MaPrimeRénov’, soit un gain énergétique total de 618 830 MWh par an. Un gain de 2 kWh par euro de subvention pour 1,2 milliard d’euros de subventions au premier semestre 2023.
 
 Source : Anah, ONRE ; calculs France Stratégie
 
 <!-- p. 74 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Néanmoins, ces deux combinaisons de gestes ainsi que toutes celles ayant un gain énergétique moyen important représentent moins de 1 % des demandes de rénovation des ménages. Cela pourrait s’expliquer par leur coût élevé, car en moyenne les 1 % des travaux avec les gains énergétiques les plus élevés ont un coût de 49 000 euros.
 
@@ -1991,7 +1915,6 @@ Lecture : au premier semestre 2023, les installations de pompes à chaleur air-e
 Source : Anah ; calculs France Stratégie
 
 <!-- p. 75 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Graphique 12 – Nombre et montants des travaux (en milliers d’euros) – Top 10 des gestes soutenus par MaPrimeRénov’ au premier semestre 2023
 
@@ -2054,7 +1977,6 @@ Au premier semestre 2023, comme en 2021 et 2022, ce sont les ménages très mode
 Corrigé de l’effet taille, les différences de gain entre les ménages ne sont pas considérables. Le gain moyen par dossier estimé est de 6,4 MWh/an (soit 0,5 kWh/an par euro de travaux investi et 1,3 kWh/an par euro subventionné) pour les ménages très modestes, 6,3 MWh/an (0,5 kWh/an/€ de travaux et 1,9 kWh/an/€ de subvention) pour les ménages modestes, 6,5 MWh/an (0,5 kWh/an/€ de travaux et 2,9 kWh/an/€ de subvention) pour les ménages intermédiaires et 6,3 MWh/an (0,5 kWh/an/€ de travaux et 5,3 kWh/an/€ de subvention) pour les ménages supérieurs.
 
 <!-- p. 76 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 13 – Gains énergétiques des travaux soutenus par MaPrimeRénov’ par type
 
@@ -2097,7 +2019,6 @@ Source : Anah ; calculs France Stratégie
 Bien que la subvention moyenne par geste soit corrélée au gain moyen par geste (voir Graphique 14), MaPrimeRénov’ ne semble pas financer les gestes les plus efficients en termes de gains énergétiques par euro investi (voir Graphique 15). Au premier semestre 2023, les taux de subvention moyens de la pompe à chaleur air-eau (25 % pour un coût moyen de 15 478 euros et une subvention moyenne accordée de 3 671 euros), de la chaudière à gaz à THPE (24 % pour un coût moyen de 4 769 euros et une subvention moyenne accordée de 1 044 euros) ou encore de l’isolation des murs par l’intérieur (40 % pour un coût moyen de 6 791 euros et une subvention moyenne accordée de 2 353 euros) sont modestes comparés à leurs gains énergétiques par euro de travaux investi (supérieurs à 1 kWh/an/€). À l’inverse, les installations de chauffe-eaux solaires individuels en mono-geste et combinées à l’installation d’une poêle à granulés ont des taux de subvention moyens parmi les plus élevés (70 % pour un coût moyen de 5 470 euros et une subvention moyenne accordée de 3 611 euros et 75 % pour un coût moyen de 9 000 euros et une subvention moyenne accordée de 6 601 euros) et des gains énergétiques moyens par euro de travaux relativement modestes (de 0,17 à 0,35 kWh/an/€).
 
 <!-- p. 77 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Graphique 14 – Corrélation entre subvention moyenne attribuée
 
@@ -2190,7 +2111,6 @@ Lecture : avec un taux de subvention de 25 %, la pompe à chaleur air-eau a une 
 Source : Anah ; calculs France Stratégie
 
 <!-- p. 78 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 ##### 4.2. Estimations des économies d’émission de gaz à effet de serre
 
@@ -2213,7 +2133,6 @@ Source : Base Carbone® de l’Ademe, 2021
 [^3]: 3 Il est à noter que les émissions retenues pour le bois énergie reviennent de facto à négliger le carbone issu de la combustion du bois, ce qui est discutable. Voir Arambourou H. (2023), « Vers une planification de la filière forêt-bois », La Note d’analyse, n° 124, France Stratégie, juillet.
 
 <!-- p. 79 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Pour chaque type de système de chauffage installé, l’analyse des données de l’enquête Tremi 2020 a permis de retenir des scénarios moyens de répartition des vecteurs énergétiques avant travaux1 (situations de référence) :
 
@@ -2244,7 +2163,6 @@ Les installations d’une pompe à chaleur regroupent 33 % des économies de GES
 [^2]: 2 Une forte corrélation existe entre le gain énergétique et les économies de CO2.
 
 <!-- p. 80 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Tableau 16 – Émissions de GES évitées par an, dossiers MaPrimeRénov’ engagés
 
@@ -2276,7 +2194,6 @@ Tableau 16 – Émissions de GES évitées par an, dossiers MaPrimeRénov’ eng
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 Comme précédemment, MPR ne semble pas subventionner les gestes les plus performants en termes d’économies de CO2 (voir Graphique 16). L’installation d’un chauffe-eau solaire individuel en mono-geste ou cette installation accompagnée de l’installation d’une poêle à granulés ont des taux de subvention égal ou supérieur à 70 %, mais des réductions moyennes des émissions de GES par euro de travaux faibles (inferieurs à 0,32 kgCO2/an/€). Au contraire, l’installation d’une pompe à chaleur air-eau en mono-geste ou cette installation accompagnée de l’installation d’un chauffage solaire combiné, qui ont des réductions moyennes des émissions de GES supérieures à 0,44 kgCO2/an/€, ont des taux de subventions plus faibles (25 % et 58 % respectivement).
 
@@ -2333,7 +2250,6 @@ Avec 20 tCO2 évitées en moyenne, l’économie moyenne de GES la plus importan
 [^1]: 1 À noter que les experts rappellent qu’une isolation des murs par l’extérieur et l’intérieur n’est pas un choix pertinent.
 
 <!-- p. 82 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 En 2022, les dossiers engagés dans le cadre de MaPrimeRénov’ permettraient ainsi d’économiser 1,8 MtCO2 (soit 3,9 % des émissions totales de CO2 du secteur résidentiel), montant stable par rapport à 2021. Au premier semestre 2023, les économies permises grâce aux dossiers de MPR s’élèvent à 0,9 MtCO2. En comparaison, les réductions d’émissions associées à 3,4 millions de gestes de rénovation terminés en 2019 s’élèveraient au total à 2,1 millions de tonnes de CO2 par an, d’après l’ONRE1. Ce résultat peut s’expliquer par la part élevée des équipements de chauffage subventionnés par MPR et qui permet de remplacer les chauffages à gaz ou au fioul (à l’exception de la chaudière à gaz à THPE qui n’a été supprimée qu’en janvier 2023).
 
@@ -2350,7 +2266,6 @@ Les données de consommation d’énergie réelle, appariées avec le recours au
 [^2]: 2 Rappelons que, contrairement aux bâtiments publics, le coût de MaPrimeRénov’ est très inférieur au coût des travaux subventionnés (d’un facteur 4 environ), étant donné qu’elle n’en subventionne qu’une partie.
 
 <!-- p. 83 -->
-<!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 
 #### Conclusion
 
@@ -2379,7 +2294,6 @@ Pour cela, la loi n° 2019-1147 du 8 novembre 2019 « Énergie Climat » a pour 
 [^2]: 2 Étiquettes G (2025), F (2028) puis E (2034).
 
 <!-- p. 86 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Résilience pour l’interdiction des logements non décents au sens de la performance énergétique est le suivant :
 
@@ -2408,7 +2322,6 @@ Le nouveau DPE, valable dix ans, décrit le bâtiment ou le logement (surface, o
 [^2]: 2 Ibid.
 
 <!-- p. 87 -->
-<!-- entete-page: Compléments sur MaPrimeRénov’ Annexe -->
 
 En effet, par rapport à l’ancien, le nouveau DPE prend en compte de nouvelles, données pour établir le diagnostic :
 
@@ -2427,7 +2340,6 @@ Tableau A1 – Plafonds de ressources hors Île-de-France
 Source : Anah (2023), « Le guide des aides MaPrimeRénov’ », avril, p. 13
 
 <!-- p. 88 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Tableau A2 – Plafonds de ressources en Île-de-France
 
@@ -2442,7 +2354,6 @@ En analysant la nature des gestes et leur efficience énergétique, l’ONRE obs
 [^1]: 1 ONRE (2022), Résultats de l’enquête Tremi 2020 : les réductions des émissions de gaz à effet de serre liées aux rénovations, septembre.
 
 <!-- p. 89 -->
-<!-- entete-page: Compléments sur MaPrimeRénov’ Annexe -->
 
 Par ailleurs, l’enquête Tremi trouve aussi un lien entre l’efficacité des travaux et nombre de gestes : à mesure que le nombre de gestes réalisés augmente, la baisse moyenne augmente elle aussi. En effet, en 2019, lorsque les travaux incluent plus de cinq gestes de rénovation, les économies s’élèvent en moyenne à 3 200 kgCO2eq par logement. Cela s’explique par une probabilité plus élevée d’impliquer un changement du système de chauffage quand il y a davantage de gestes effectués au sein d’un même logement.
 
@@ -2457,7 +2368,6 @@ Quatre réserves méthodologiques sont à noter. Premièrement, les économies r
 [^1]: 1 Les économies d’énergie dites « conventionnelles » sont des économies d’énergie théoriques, calculées à partir des caractéristiques des logements et coefficients moyens par types de geste et types de logement. Elles peuvent être différentes des économies d’énergie réelles pour diverses raisons comme une qualité technique réelle des rénovations inférieure à celle anticipée et l’amélioration du confort suite aux travaux.
 
 <!-- p. 90 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 L’évaluation de l’efficacité énergétique des travaux de rénovation devrait se fonder sur les gains énergétiques réels, à comportement de chauffage des ménages inchangé, et non sur des gains conventionnels. L’ONRE prévoit en 2024 d’évaluer l’impact des rénovations aidées sur les consommations d’électricité et de gaz à partir des données individuelles de consommation d’un million de ménages.
 
@@ -2470,7 +2380,6 @@ Le dispositif des CEE fixe aux fournisseurs d’énergie des objectifs d’écon
 Afin d’obtenir des CEE, les fournisseurs d’énergie peuvent distribuer des aides financières aux particuliers pour financer partiellement ou totalement leurs travaux d’économies d’énergie. Il est possible d’obtenir une aide CEE pour des travaux standards et/ou des aides bonifiées dites « coups de pouce ». Le montant de l’aide CEE varie selon les fournisseurs d’énergie, la nature des travaux, l’ampleur des économies d’énergie réalisées et les revenus du ménage. Les ménages aux revenus modestes à très modestes peuvent bénéficier d’un soutien renforcé.
 
 <!-- p. 91 -->
-<!-- entete-page: Compléments sur MaPrimeRénov’ Annexe -->
 
 Le « Prêt avance rénovation » pour mieux financer le reste à charge des travaux de rénovation
 
@@ -2495,7 +2404,6 @@ Pour soutenir les Français aux revenus modestes et les aider à améliorer la p
 [^1]: 1 Action Logement, Rénovation énergétique : financez vos travaux.
 
 <!-- p. 92 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Les caractéristiques de ce prêt sont : un taux d’intérêt réduit, un montant jusqu’à 10 000 euros maximum et une durée de remboursement jusqu’à dix ans. Les propriétaires éligibles à ce crédit doivent correspondre à des critères de revenu et de logement.
 
@@ -2516,7 +2424,6 @@ Au premier semestre 2023, les installations de pompe à chaleur air-eau et de po
 [^2]: 2 Il faut rappeler que ce type de chaudière n’est plus subventionné par MPR depuis 1er janvier 2023.
 
 <!-- p. 93 -->
-<!-- entete-page: Compléments sur MaPrimeRénov’ Annexe -->
 
 La baisse du recours de l’installation d’une poêle à granulés peut s’expliquer par la diminution de la prime de 500 euros.
 
@@ -2586,7 +2493,6 @@ Tableau A3 – Répartition des travaux demandés* par les ménages modestes
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 * Ne sont retenues que les estimations réalisées pour les sept premiers gestes demandés et engagés par les ménages.
 
@@ -2603,7 +2509,6 @@ Source : Anah ; calculs France Stratégie
 Les cinq gestes les plus demandés par les ménages intermédiaires sont les équipements de chauffage avec l’installation d’un poêle à granulés, d’une pompe à chaleur air-eau et d’un poêle à bûches. Pour les travaux d’isolation, les ménages intermédiaires privilégient l’isolation des murs par l’extérieur (8 % en nombre).
 
 <!-- p. 95 -->
-<!-- entete-page: Compléments sur MaPrimeRénov’ Annexe -->
 
 Carte A1 – Poids des travaux type chauffage et chauffe-eau en 2022
 

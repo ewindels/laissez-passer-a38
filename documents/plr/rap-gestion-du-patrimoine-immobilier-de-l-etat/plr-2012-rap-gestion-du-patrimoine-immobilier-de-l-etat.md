@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Tableau des acquisitions de biens immobiliers par l’État en 2012 Tableau des acquisitions des opérateurs de l’État en 2012 Tableau de suivi des prises à bail de l’État en 2012 Tableau de suivi des prises à bail des opérateurs de l’État en 2012
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l’État
 
@@ -104,7 +102,6 @@ Tableau des acquisitions de biens immobiliers par l’État en 2012 Tableau des 
 ### GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -131,7 +128,6 @@ A compter de la publication de la circulaire du Premier ministre précitée, l�
 L'État propriétaire travaille en outre à l'instauration de différentes mesures incitatives pour garantir le respect des objectifs de performance immobilière.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 9 -->
 
 #### 2. La généralisation et l’indexation des loyers budgétaires
 
@@ -156,7 +152,6 @@ Pour ce qui concerne la phase stratégique du SPSI, les travaux ont été signif
 Les services déconcentrés de la DGFiP (service France Domaine) ont en charge les procédures de cessions immobilières. Comme lors des années précédentes, le service élabore, en liaison avec les différentes administrations, un programme de cessions, qu’il suit et met à jour. Le processus des ventes immobilières de l’État s’inscrit dans une logique de professionnalisation avec la mise en œuvre d’un programme pluriannuel de cessions de biens de l’État pour les années 2012-2016. Cette politique intègre la priorité gouvernementale de mobilisation du foncier public au service de la construction de logements et de logements sociaux dans le cadre de la loi n° 2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -176,7 +171,6 @@ Les services déconcentrés de la DGFiP (service France Domaine) ont en charge l
 (+ : excédent ;   - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 ÉQUILIBRE DU COMPTE ET RECETTES Mission Gestion du patrimoine immobilier de l’État 11 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -225,7 +219,6 @@ Cependant, la moyenne des prix de vente s’élève à 393 558 €, compte tenu 
 43 % des cessions réalisées en 2012 sont des cessions de gré à gré en dehors de l'exercice du droit de priorité par les collectivités locales (en application de l’article R. 3211-7 du CG3P), 25 % sont la conséquence de l’exercice d’un droit de priorité et 15 % résultent d’un appel d’offres. Les 17 % restants sont des cessions ayant fait l’objet d’autres procédures (adjudication, recours à une agence, échange, etc.).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 Les cessions de gré à gré représentent 28 % de la somme des prix de vente. Ce rapport s’élève à 27 % pour les cessions résultant de l’exercice d’un droit de priorité, 23 % pour celles relevant d’une procédure d’appel d’offres et 22 % pour les autres procédures de cession.
 
@@ -238,7 +231,6 @@ Trois ministères dépassent 10 % du montant total des cessions (Défense : 32 %
 L’écart entre prévision et exécution est en 2012 le plus faible enregistré depuis la création du CAS : entre 2005 et 2011, l’écart en valeur absolue a été en moyenne de 49 %, contre 3 % en 2012, ce qui témoigne d’un net progrès de la budgétisation et du pilotage.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -262,7 +254,6 @@ L’écart entre prévision et exécution est en 2012 le plus faible enregistré
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -276,7 +267,6 @@ L’écart entre prévision et exécution est en 2012 le plus faible enregistré
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Gestion du patrimoine immobilier de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -293,7 +283,6 @@ L’écart entre prévision et exécution est en 2012 le plus faible enregistré
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contribution au désendettement de l’État
 
@@ -311,7 +300,6 @@ L’écart entre prévision et exécution est en 2012 le plus faible enregistré
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -334,7 +322,6 @@ Ce programme a pour objet de retracer la contribution au désendettement de l’
 - à la part des produits de cessions de biens immeubles de l’État et des droits à caractère immobilier attachés aux immeubles de l’État occupés par la Direction générale de l’aviation civile (DGAC), ces produits étant affectés au désendettement du budget annexe « Contrôle et exploitation aériens ». En 2012, la contribution de la politique immobilière au désendettement de l’État s’établit à 62 129 515 €. Rapportée au montant des cessions immobilières encaissées au 31 décembre 2012, soit 514 491 669 €, le taux de cette contribution représente 12 % des produits de cessions 2012. Hors DGAC, la contribution 2012 au désendettement de l’État s’élève à 60,6 M€, soit 11,8 % des produits de cessions de l’année (compte tenu des exceptions à la contribution ci-dessus listées). La différence entre le montant de cette contribution et le total des crédits exécutés sur le programme repris dans le présent document résulte du fait que la partie de la contribution au désendettement relative aux produits des cessions 2011 encaissés au dernier trimestre de l’année a été versée en 2012 et que, a contrario, la contribution au désendettement des produits des cessions encaissés au dernier trimestre de l’année 2012 n’est versée que début de 2013. Ainsi, au total, le montant de la contribution au désendettement payée sur la gestion 2012 s’élève à 61 395 975 €, pour une contribution initialement prévue de 65 M€. Sur ces 61,4 M€ de contribution au désendettement versés en 2012, 2,1 M€ l’ont été au profit du budget annexe « Contrôle et exploitation aériens » et 59,3 M€ ont été reversés au budget général de l’État, dont 21,2 M€ étaient relatifs aux produits de cessions encaissés au cours du dernier trimestre 2011 et 38,1 M€ à ceux qui ont été encaissés durant les trois premiers trimestres 2012. La contribution au désendettement du 4e trimestre 2012, qui devait s’élever à 25,43 M€, sera amputée de 3 M€ en AE et en CP au profit du ministère de l’agriculture. Deux titres de perception avaient en effet été émis en 2011 sur l’Office national des forêts (ONF), pour un montant total de 20 M€, en application d’une convention de bail emphytéotique du 27 juillet 2009. La contribution au désendettement prélevée initialement au taux de 15 % doit être restituée à l’ONF (avec le principal), la convention précitée ayant été abandonnée par décision ministérielle du 10 décembre 2012. Ainsi cette contribution afférente au 4e trimestre 2012 devrait s’établir à 22,6 M€ et sera versée en avril 2013. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 721 Contribution au désendettement de l’État 19 -->
 
 ### OBJECTIF 1 Améliorer la qualité des évaluations domaniales
 
@@ -343,7 +330,6 @@ Ce programme a pour objet de retracer la contribution au désendettement de l’
 ### INDICATEUR 1.2 Mesure de l’écart type des prix réalisés à la vente et évaluations domaniales
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -382,7 +368,6 @@ Le périmètre de cet indicateur porte sur les ventes de l’année recensées d
 En ce qui concerne l’indicateur 1.1, sur l’ensemble des cessions de l’année 2012, environ 852 opérations entrent dans le périmètre de calcul de cet indicateur (cf. précisions méthodologiques). Globalement, il est constaté un écart de 1 % de la somme des prix de vente entre la somme des prix de vente et la somme des évaluations domaniales. Il apparaît que le prix de vente de 55 % des cessions réalisées en 2012 (hors cessions aux collectivités territoriales) est égal à l’évaluation domaniale, 27 % des cessions ont été réalisées à un prix de vente supérieur de 25 % globalement à l’évaluation domaniale tandis que 18 % l’ont été à un prix de vente inférieur de 59 % à l’évaluation domaniale. L’écart négatif par rapport à la valeur domaniale peut s’expliquer par la présence de décote pour logements sociaux, de frais de dépollution ou de l’application d’une marge d’appréciation ne pouvant excéder 10 % de la valeur vénale. La différence entre la réalisation 2012 de l’indicateur et la prévision à mi-2011 s’explique par le fait que cet indicateur avait été calculé rétrospectivement sur un échantillon très faible de cessions pris en compte pour le calcul de l’indicateur, au regard de la masse des opérations rentrant dans le périmètre actuel. En effet, jusqu’en 2011, cet indicateur, antérieurement présenté dans les objectifs de performance du programme 723, était calculé sur les seules cessions d’un montant supérieur à 2 M€ en raison de l’absence d’un outil intégré de pilotage des cessions. Depuis le déploiement de l’Outil de suivi des cessions, à partir du 1er janvier 2012, l’indicateur est calculé sur la totalité des ventes immobilières, quel que soit le montant des cessions. La base de calcul est donc exhaustive et fiable. En ce qui concerne l’indicateur 1.2, le calcul de cet indicateur porte sur le même périmètre que celui de l’indicateur 1.1. Tout comme la détermination de l’indicateur 1.1, la cible de l’indicateur 1.2 avait été calculée sur un échantillon très faible de cessions 2011(environ 2 % des opérations actuelles) dont le prix de vente divergeait de près de 10 % du montant de l’évaluation. Par ailleurs, alors qu’en 2011 le marché immobilier s’était révélé particulièrement dynamique, celui-ci a du faire face à un ralentissement de son activité au cours de l’année 2012.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -417,7 +402,6 @@ En ce qui concerne l’indicateur 1.1, sur l’ensemble des cessions de l’ann�
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -444,7 +428,6 @@ En ce qui concerne l’indicateur 1.1, sur l’ensemble des cessions de l’ann�
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p024-t236 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -461,7 +444,6 @@ En ce qui concerne l’indicateur 1.1, sur l’ensemble des cessions de l’ann�
 (*) y.c. FDC et ADP
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -482,7 +464,6 @@ En ce qui concerne l’indicateur 1.1, sur l’ensemble des cessions de l’ann�
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -503,7 +484,6 @@ En ce qui concerne l’indicateur 1.1, sur l’ensemble des cessions de l’ann�
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 27 -->
 
 <!-- tableau id=p027-t170 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -539,7 +519,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -585,7 +564,6 @@ Le tableau ci-dessous recense les cessions ayant donné lieu à une contribution
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Contribution aux dépenses immobilières
 
@@ -603,7 +581,6 @@ Le tableau ci-dessous recense les cessions ayant donné lieu à une contribution
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -616,7 +593,6 @@ Le tableau ci-dessous recense les cessions ayant donné lieu à une contribution
 Le rôle du service France Domaine est prépondérant dans la mise en œuvre et la rapidité d’exécution des cessions immobilières. Un nouvel indicateur « durée moyenne de vente » a été mis en place en 2012 afin d’objectiver le délai de vente des immeubles de l’État. Il est complété, pour le suivi de l’amélioration de la performance immobilière, par la mise en place d’un indicateur de surfaces. Le programme « Contribution aux dépenses immobilières » supporte les dépenses à caractère immobilier financées au moyen des produits de cessions immobilières de l’État. Ces dépenses ont été réalisées conformément aux orientations de la politique immobilière de l’État décrites dans les circulaires du premier ministre du 16 janvier 2009, tel que notamment l’objectif de ratio d’occupation de 12 m² de SUN par poste de travail. Les projets immobiliers correspondants sont examinés dans le cadre d’instances à caractère interministériel : les comités de politique immobilière organisés au printemps et à l’automne par France Domaine avec la direction immobilière de chaque ministère et, dans le cadre de la RéATE, l’INEI (Instance nationale d’examen des projets immobiliers) qui valide les dossiers immobiliers présentés par les préfets. L’année 2012 a vu l’achèvement d’opérations immobilières importantes réalisées dans le cadre de ce programme. Il s’agit, tout d’abord, de la livraison en juin 2012 d’un nouvel immeuble situé à Ivry-sur-Seine pour l’administration centrale du ministère de l’économie et des finances. S’agissant du ministère de l’écologie, du développement durable et de l’énergie, le programme a financé la poursuite des opérations concernant Météo France (relogement de services sur le site de Toulouse), l’Institut géographique national (relogement sur le site de Saint-Mandé), le pôle scientifique et technologique de Marne-la-Vallée (Institut français des sciences et technologies des transports, de l’aménagement et des réseaux [IFSSTAR], Centre scientifique et technique du bâtiment [CSTB] et Service d’études sur les transports, les routes et leurs aménagements [SETRA]). Le ministère des affaires étrangères a poursuivi le financement des opérations de regroupement de services et postes diplomatiques à l’étranger. Le ministère de l’intérieur a financé les premières opérations lourdes de rénovation des casernes de gendarmerie. Enfin, le ministère des affaires sociales et de la santé a poursuivi, pour son administration centrale, la réhabilitation du site du 14, avenue Duquesne. Elle doit être achevée en juin 2013. Le ministère de la défense a poursuivi le paiement de ses dépenses dites obligatoires, résultant de la bascule au 1er janvier 2009 de restes à payer sur des opérations engagées sur le programme 212 de son budget général. Il a également financé des travaux préalables aux cessions à venir (études, dépollutions, …). La part mutualisée des produits de cessions constituée, sauf exception, de 20 % de ces produits, a permis depuis 2009 de financer des opérations qui n’auraient pu l’être autrement. Ainsi, en 2012, l’enveloppe de mutualisation a notamment financé l’évaluation des biens des opérateurs, les frais liés à la mise en place des Schémas pluriannuels de stratégie immobilière (SPSI) ministériels tels que le métrage et la fiabilisation des surfaces, des marchés de renégociation de baux privés. Ponctuellement, diverses opérations ont bénéficié de financements sur l’enveloppe de produits de cessions mutualisés (relogement de services de l’État, travaux immobiliers, dépenses d’accessibilité pour handicapés, …).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 723 Contribution aux dépenses immobilières 31 -->
 
 Comme en 2010 et en 2011, les produits de cessions d’immeubles anciennement occupés par les administrations entrant dans le champ de la RéATE ont été mutualisés en 2012 pour assurer le financement des projets immobiliers « déconcentrés », préalablement validés par l’INEI. L’année 2012 a ainsi vu la poursuite de la consolidation du volet immobilier de la RéATE. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -627,7 +603,6 @@ Comme en 2010 et en 2011, les produits de cessions d’immeubles anciennement oc
 ### INDICATEUR 1.2 Rendement d’occupation des surfaces : nombre de m2 de SUN par poste de travail
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -662,7 +637,6 @@ Commentaires techniques
 Source des données : France Domaine. Mode de calcul : France Domaine recense, au sein d’un logiciel dédié, les fiches diagnostics SPSI réalisées par des services de l’État. Puis cet outil retraite et agrège les données indiquées dans ces fiches, et calcule la moyenne du rendement d’occupation des surfaces : nombre de m² de SUN par poste de travail. A l’occasion de ces opérations, ce service s’assure que cet indicateur évolue bien à la baisse. Cet indicateur, créé en 2012, couvre un aspect stratégique de la politique immobilière de l’État : l’amélioration des ratios d’occupation exprimés en m2 de surface utile nette (SUN) par poste de travail. L’intérêt de l’indicateur est de constater les évolutions liées à la mise en œuvre de la nouvelle politique immobilière de l’État dans un contexte de réduction des effectifs et de maîtrise des dépenses publiques. Chaque année, les fiches SPSI permettront d’obtenir la moyenne des nombres de m² de SUN par poste de travail pour les immeubles de bureaux occupés par les services de l’État (en propriété ou en location). Le service France Domaine fera retraiter et agréger ces fiches dans un logiciel informatique dédié, « Clik view ». La cible ultime que l’État se doit d’atteindre est de 12 m² par poste de travail. Le dernier résultat connu est relatif à l’année 2009, avec un ratio de 17,8 m² SUN / poste de travail. Cette enquête réalisée en 2010 n’a pas été renouvelée en 2011. Une cible réaliste au vu de ce résultat a été fixée pour 2012 et 2013, permettant de tendre progressivement vers le ratio de 12 m².
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 Contribution aux dépenses immobilières 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -673,7 +647,6 @@ En ce qui concerne l’indicateur 1.1, l’analyse porte sur 800 cessions réali
 - 638 fiches (soit 5,5 %) n’ont pas de nombre de postes de travail renseigné (zéro ou vide). Parmi les données prises en compte figurent celles ayant fait l’objet d’une actualisation par certains départements depuis le courant de l’année 2012, dans le cadre de la mise à jour de leurs fiches SPSI. L’actualisation des données des fiches SPSI a été faible en 2012 ce qui explique le peu d’évolution entre la prévision annoncée en 2012 et le rendement d’occupation des surfaces effectif. La cible à atteindre en 2013 reste fixée à 15 m² de SUN par poste de travail au regard de la moindre connaissance du parc qui va être audité. Une nouvelle campagne générale de fiabilisation des données immobilières relatives au parc de bâtiments à majorité relative de bureaux sera faite dont les résultats seront connus en fin d’année 2013. Cette actualisation systématique permettra une mise à jour complète des ratios d’occupation et la fiabilisation des données immobilières utilisées par France Domaine et par les services utilisateurs. Il s’agit d’une exigence forte à laquelle le service France Domaine, avec le concours de son réseau (responsables de la politique immobilière de l’État) et des services utilisateurs va s’attacher en priorité, dans le cadre de la mise à jour du système d’information immobilier de l’État et de l’actualisation du tableau de bord de l’immobilier de l’État.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -708,7 +681,6 @@ En ce qui concerne l’indicateur 1.1, l’analyse porte sur 800 cessions réali
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 35 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -735,7 +707,6 @@ En ce qui concerne l’indicateur 1.1, l’analyse porte sur 800 cessions réali
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p036-t236 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -774,7 +745,6 @@ En ce qui concerne l’indicateur 1.1, l’analyse porte sur 800 cessions réali
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -811,7 +781,6 @@ En ce qui concerne l’indicateur 1.1, l’analyse porte sur 800 cessions réali
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p038-t137 pages=38 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -822,7 +791,6 @@ En ce qui concerne l’indicateur 1.1, l’analyse porte sur 800 cessions réali
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -843,7 +811,6 @@ En ce qui concerne l’indicateur 1.1, l’analyse porte sur 800 cessions réali
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -964,7 +931,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^200]: 200 669 986
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 41 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1009,7 +975,6 @@ Les BOP régionaux, considérés globalement, représentent 27,58 % de la totali
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1063,7 +1028,6 @@ Les BOP régionaux, considérés globalement, représentent 27,58 % de la totali
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 43 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -1108,7 +1072,6 @@ La consommation du ministère des affaires étrangères concerne principalement 
 Douze opérations concentrent 18,73 M€ d’engagements juridiques d’AE sur un total de consommation d’AE de 47,14 M€. Il s’agit des opérations suivantes, classées par ordre décroissant, dont une partie avait été programmée antérieurement à 2012.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p044-t113 pages=44 -->
 | Tranches fonctionnelles | Description | Consommation d’AE (en €) |
@@ -1169,7 +1132,6 @@ Dépenses d'intervention
 Dépenses d'opérations financières
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 45 -->
 
 ### 4. Présentation des opérations programmées les plus importantes
 
@@ -1202,7 +1164,6 @@ En 2012, les principales dépenses programmées et validées par France domaine 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: ANNEXE -->
 
 # Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2012
 
@@ -1211,7 +1172,6 @@ En 2012, les principales dépenses programmées et validées par France domaine 
 ### SUIVI DES PRISES À BAIL ET DES ACQUISITIONS DE L’ÉTAT ET DES OPÉRATEURS DE L’ÉTAT AU COURS DE L’ANNÉE 2012
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2012 Annexe PLR 2012 -->
 
 L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint au projet de loi de règlement une annexe récapitulant les acquisitions immobilières de l’État et de ses opérateurs et leurs principaux baux réalisés au cours de l’année. Il s’agit de récapituler les acquisitions de plus de 0,5 M€ hors taxes et les prises à bail de l’État et de ses opérateurs dont le loyer est supérieur à un million d'euros hors taxes dans la région Île-de-France et à 0,5 M€ hors taxes dans les autres régions. Les tableaux ci-après font apparaître que l'État a acquis, en 2012, 17 biens d’une valeur supérieure à 500 000 €, soit un montant de 24,6 M€. L'État a par ailleurs pris ou renouvelé le bail de 21 immeubles auprès de bailleurs privés, représentant un loyer global de 59 M€. L’activité de l'État en termes de prises à bail, est marquée par une prise à bail importante réalisée dans le cadre de relogement des services d’administrations centrales du ministère de l’écologie, du développement durable et de l’énergie dans la tour Esplanade à La Défense. Cette prise à bail comporte toutefois une option d’achat qui pourra être exercée en 2015. S’agissant des acquisitions de l'État, seule une opération est imputable aux suites de la tempête Xynthia, alors que 45 biens avaient été acquis dans ce cadre en 2010 et 5 en 2011. Les opérateurs de l'État ont quant à eux acquis 15 biens, d’une valeur totale de 162,3 M€ (dont 55,7 M€ au titre de la seule acquisition du nouveau siège de l’INPI à Courbevoie) et contracté 8 baux privés, pour un montant annuel global de loyers de 6,4 M€. Le recensement des acquisitions et des prises à bail s’inscrit dans la stratégie de l'État pour améliorer la connaissance et la gestion de son patrimoine immobilier. L'État a engagé une action de professionnalisation de la gestion de ses baux privés articulée autour de trois axes :
 
@@ -1222,7 +1182,6 @@ L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint
 - enfin, le ministre chargé du Domaine s’est engagé le 19 mai 2010 devant le Parlement à plafonner le loyer économique annuel des baux nouveaux à Paris et des renouvellements à 400 € / m² hors taxe hors charge. Après avoir été étendue en 2011 à l’ensemble de la région Île-de-France et aux villes les plus importantes de province, cette mesure, qui a recueilli l’avis du Conseil de l’immobilier de l'État, a été confirmée en juin 2012. Désormais, l'État écarte systématiquement de ses recherches les immeubles dont le loyer économique excède les plafonds fixés par secteur géographique. Cette norme claire constitue un levier puissant d’économies pour le budget de l'État.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2012 Annexe 49 -->
 
 ### TABLEAU DES ACQUISITIONS DE BIENS IMMOBILIERS PAR L’ÉTAT EN 2012
 
@@ -1252,7 +1211,6 @@ L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2012 Annexe PLR 2012 -->
 
 ### TABLEAU DES ACQUISITIONS DES OPÉRATEURS DE L’ÉTAT EN 2012
 
@@ -1280,7 +1238,6 @@ L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2012 Annexe 51 -->
 
 ### TABLEAU DE SUIVI DES PRISES À BAIL DE L’ÉTAT EN 2012
 
@@ -1312,7 +1269,6 @@ L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2012 Annexe PLR 2012 -->
 
 ### TABLEAU DE SUIVI DES PRISES À BAIL DES OPÉRATEURS DE L’ÉTAT EN 2012
 

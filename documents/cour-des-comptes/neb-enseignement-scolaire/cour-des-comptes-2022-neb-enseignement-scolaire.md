@@ -77,7 +77,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - A - Dépenses dans le cadre de l’action « Internats de la réussite » — p. 76
@@ -118,7 +117,6 @@ Des abondements de crédits d’un montant total de 707 M€ sont intervenus sur
 Le pilotage des dépenses de personnel demeure l’enjeu majeur de la mission. Les crédits de masse salariale consommés en 2022 se sont élevés à 50,18 milliards d'euros (Md€) hors CAS, contre 49,04 Md€ en 2021 (hors CAS), soit une augmentation de 1,14 Md€ et de 2,3 %.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’exécution 2022 a été marquée par l’impact des diverses mesures interministérielles de revalorisation, et plus particulièrement la revalorisation du point d’indice. S’y sont ajoutées des mesures catégorielles, l’année 2022 ayant vu la poursuite de la montée en charge des mesures issues du Grenelle de l’éducation de 2021 : 357,4 M€ en mesures nouvelles et 144,1 M€ correspondant à l’extension en année pleine des mesures engagées en 2021. Ces mesures expliquent le dynamisme des dépenses de titre 2 de la mission en 2022, tandis que les mouvements structurels (et singulièrement le GVT) n’ont eu qu’une part secondaire dans leur augmentation.
 
@@ -200,7 +198,6 @@ Le tableau ci-dessous offre une vue synthétique des moyens alloués à la missi
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Avec 77,8 Md€ de crédits de paiement, la mission interministérielle enseignement scolaire est le premier poste de dépenses pour l’État en LFI 20222. Elle représente 19,8 % des crédits de paiement du budget général.
 
@@ -269,7 +266,6 @@ Le budget de la mission Enseignement scolaire ouvert en LFI 2022 est en hausse d
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : de la LFI à l’exécution (CP en Md€)
 
@@ -286,7 +282,6 @@ La prévision de dépense du ministère faisait apparaître un dépassement des 
 [^3]: 3 L’écart était de 588,6 M€ sur le T2 par rapport à la LFI réserve déduite.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 Les prévisions d’exécution, affinées en gestion, ont confirmé le risque de déficit identifié en programmation. Lors du second compte-rendu de gestion (CRG), le CBCM estimait l’impasse sur le titre 2 à 1,3 Md€, ce qui aurait nécessité, outre le dégel intégral de la réserve de précaution, une ouverture nette de crédits en fin de gestion. Ce dépassement apparent s’expliquait selon le ministère par l’importance des mesures interministérielles décidées en gestion 2022 (dont la revalorisation du point d’indice de la fonction publique pour un coût estimé à 804,1 M€) et par les actions menées dans le cadre du plan de relance, ainsi que les mesures liées à la crise sanitaire (67,3 M€) pour lesquelles un financement était attendu4. Hors mesures exceptionnelles, l’exécution prévisionnelle du T2 hors CAS aurait été en-deçà des crédits ouverts en LFI.
 
@@ -301,7 +296,6 @@ Les incertitudes identifiées en programmation se sont confirmées en gestion da
 [^4]: 4 Les actions du plan de relance ont été financées par des transferts en provenance du programme 364 – Cohésion (cf. infra).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 2 - Le programme 143 – Enseignement technique agricole
 
@@ -322,7 +316,6 @@ La CBCM a émis un avis défavorable sur le caractère soutenable de la programm
 [^5]: 5 Le projet de protocole (2022-2026) avec le Conseil National de l'Enseignement Agricole Privé (CNEAP) et l’Union Nationale Rurale d’Éducation et Promotion (UNREP), pour les établissements fonctionnant selon le rythme du temps plein (TP), prévoyait un montant annuel plafond du financement par l’État de 141,3 M€ pour 2022 (soit + 10 M€ par rapport au précédent protocole). 6 L’impasse résulte de l’extension en année pleine de la hausse des effectifs à la rentrée 2021 (+ 952 ETP), de la hausse prévisionnelle des effectifs à la rentrée 2022 (+ 972 ETP) et des changements induits par l’arrêté du 23 août 2021 relatif à l’échelonnement indiciaire des accompagnants des élèves en situation de handicap.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -359,7 +352,6 @@ Au cours de la gestion 2022, les AE ont été abondées de 1 189,3 M€ (soit 1,
 [^7]: 7 L’ouverture de crédits en cours de gestion est sensiblement plus élevée qu’au cours de l’exercice 2021 : respectivement 0,4 % en AE et 0,2 % en CP. 8 En 2021, le montant des AE ouvertes en gestion s’élevait à 585,1 M€ et celui des CP à 381,3 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### A - Les mouvements effectués par voie règlementaire
 
@@ -392,7 +384,6 @@ Outre les AENE, les reports concernent principalement des crédits de fonds de c
 [^9]: 9 En 2021, le montant total des reports s’élevait à 254,1 M€ en AE (dont 33,7 M€ de reports sur fonds de concours) et 52,4 M€ en CP (dont 41,5 M€ de reports sur fonds de concours). 10 Contre 52,9 M€ en 20220 et 82,5 M€ en 2021.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 Hors fonds de concours, les reports de crédits généraux sont en forte augmentation par rapport à 2021. Ils s’élèvent à 31,8 M€ en AE et 31,6 M€ en CP (contre 8 M€ en AE et 10,9 M€ en CP en 2021). Ils s’expliquent essentiellement par des charges à payer (en particulier sur le programme 214 : 13,7 M€ en AE et 3,2 M€ en CP) et diverses mesures portées par le programme 230 pour un montant de 10,9 M€ en AE et 11,3 M€ en CP :
 
@@ -425,7 +416,6 @@ Deux décrets de transfert de crédits ont été pris en cours de gestion pour u
 [^11]: 11 Décrets portant transfert de crédits n° 2022-934 du 27 juin 2022 et n° 2022-1512 du 2 décembre 2022. 12 En 2021, il était de 35,7 M€ pour le titre 2 et 30 M€ pour le hors titre 2.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Deux décrets de virement ont permis de redéployer des crédits entre les programmes du MENJ d’une part et ceux du MASA d’autre part. Le montant les plus significatif concerne le redéploiement de crédits hors titre 2 en provenance du programme 149 – Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture et à destination du programme 143 afin de financer la formation des agriculteurs et travailleurs appelés à exercer des responsabilités dans des organisations syndicales ou professionnelles.
 
@@ -458,7 +448,6 @@ Enfin, de nombreux arrêtés portant ouverture de crédits d’attributions de p
 Le décret du 7 avril 2022 portant ouverture et annulation des crédits à titre d’avance a annulé 103,3 M€ de crédits HT2. Cette annulation concerne d’une part, les crédits bloqués sur le programme 143 pour un montant de 12,3 M€ et d’autre part, une part importante des crédits d’intervention du programme 230 destinés à compenser les dépenses engagées par les communes pour l’instruction obligatoire dès trois ans (90 M€ sur les 100 M€ ouverts en LFI). Ce retrait de crédits est motivé par la sous consommation constatée en 2021 ; seuls 14,7 M€ avaient été consommés sur l’enveloppe de 100 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ###### 6 - Répartition de crédits pour mesures générales
 
@@ -485,7 +474,6 @@ En ce qui concerne les programmes du MENJ, certains de ces mouvements sont récu
 [^13]: 13 Arrêtés des 25 octobre 2022 et 6 décembre 2022 portant répartition de crédits. Ces crédits proviennent du programme 551 – Provision relative aux rémunérations publiques qui a été abondé de 2 Md€ en T2 par la loi de finances rectificative pour 2022 du 16 août 2022. 14 Les ouvertures de crédits pour mesures générales enregistrées au cours des trois derniers exercices étaient nettement plus faibles : 45,9 M€ en 2021, 5,1 M€ en 2020 et 0,7 M€ en 2019. 15 Loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 et loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022. 16 Les ouvertures de crédits constatées les exercices précédents s’élevaient à 71,5 M€ en 2020 et à 147,3 M€ en 2018. 17 Ce remboursement est financé à partir des crédits correspondant aux retenues opérées au titre du service non fait sur le salaire des enseignants grévistes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le mouvement le plus élevé concerne celui effectué pour financer en partie la contribution versée par le ministère au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) au titre de la campagne 2022 (17,8 M€ sur le programme 214, soit 2,4 M€ de plus qu’en 2021). Le CBCM a émis un avis favorable à cette demande.
 
@@ -516,7 +504,6 @@ Le détail des mesures de fongibilité asymétrique figure en annexe n° 4.
 [^18]: 18 L’arrêté du 7 juin 2022 portant ouverture de crédits de fonds de concours a rattaché 20 M€ en AE=CP sur le fonds n°1-2-00220 « Participation de Santé publique France au financement de la campagne de lutte contre la covid-19 menée par le ministère de l’éducation nationale, de la jeunesse et des sports - dépenses HT2 » et 8,5 M€ en AE=CP sur le fonds n°1-2-00253 « Participation de Santé publique France au financement de la campagne de lutte contre la covid-19 menée par le ministère de l’éducation nationale, de la jeunesse et des sports - dépenses T2 ». L’arrêté du 5 décembre 2022 a modifié cette répartition comme suit : 15,4 M€ en AE=CP sur le fonds n°1-2-00220 et 13,1 M€ en AE=CP sur le fonds n°1-2-00253.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 En ce qui concerne l’enseignement technique agricole, le mouvement de fongibilité asymétrique qui abonde chaque année les crédits HT2 du programme 143 pour le financement des établissements privés du temps plein s’est élevé 21,26 M€19 (20,89 M€ en 2021) dont le montant a été relevé afin de prendre en compte l’augmentation du point d’indice de la fonction publique.
 
@@ -552,7 +539,6 @@ Au titre de l’année 2022, la mise en réserve initiale des crédits (572,19 M
 [^19]: 19 Cette opération, est prévue par le code rural et de la pêche maritime et formalisée dans le protocole d'accord État / Fédération du temps plein. La subvention dite « article 44 » permet aux établissements de financer le recrutement de personnels enseignants et documentalistes à temps incomplet (moins de 9 heures par semaine), salariés de droit privé, recrutés directement par les chefs d’établissement dans la limite de 15 % de la dotation globale horaire allouée par l’État (part structurelle), et les remplacements de courte durée (part conjoncturelle), les remplacements correspondant aux dispositifs nationaux étant financés prioritairement sous forme d’heures supplémentaires effectives (HSE) de remplacement. 20 La part « personnel » du forfait d’externat (programme 139) ; la rémunération des AED, des AESH, des contrats aidés, des MI-SE de la Polynésie française, des personnels techniques territoriaux de Mayotte (programme 230) ; la part consacrée à la rémunération des personnels dans la subvention pour charges de service public versée aux opérateurs de l’État (programme 214) ; la gratification des stagiaires MEEF (programmes 139, 140, 141 et 230).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Certains postes se vont vus appliquer un taux supérieur à 4 % : les crédits de fonctionnement, de fonds sociaux et de crédits pédagogiques notamment du programme 139, ainsi que les dépenses de fonctionnement courant du programme 214. À l’inverse, la mise en réserve n’est pas appliquée sur les bourses du programme 139 et les crédits d’intervention du programme 140.
 
@@ -577,7 +563,6 @@ correspondant à une provision au titre de renégociation du protocole CNEAP-UNR
 [^21]: 21 Un taux de 0,5 % a été appliqué à l’ensemble des crédits alloués aux établissements du rythme approprié et à 38,47 % des crédits alloués aux établissements du temps plein. Le taux pondéré appliqué aux établissements du temps plein s’établit ainsi à 2,65 %. 22 Le projet de protocole (2022-2026) avec le Conseil National de l'Enseignement Agricole Privé (CNEAP) et l’Union Nationale Rurale d’Éducation et Promotion (UNREP), pour les établissements fonctionnant selon le rythme du temps plein, prévoit un montant annuel plafond du financement par l’État de 141,3 M€ pour 2022 (soit + 10 M€ par rapport au précédent protocole).
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 - 8,7 M€ sur l’activité « Privé du rythme approprié - Hors personnel » correspondant à la différence entre le plafond prévu dans le protocole avec UNMFREO (210 M€) et le montant effectivement dû sur la base des effectifs constatés à la rentrée 202123.
 
@@ -598,7 +583,6 @@ Source : Cour des comptes d’après données ministères
 [^23]: 23 L’Union Nationale Maisons Familiales Rurales Éducation Formation (UNMFREO) pour les établissements fonctionnant selon le rythme approprié. L’application des nouvelles dispositions du protocole (2022-2025) a permis de surgeler 8,7 M€ en début de gestion 2022. 24 Les crédits bloqués sur le privé du temps plein demeurent inchangés à 10 M€. Le détail de ces mouvements figure en annexe 3.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La LOLF prévoit une mise en réserve des crédits limitatifs pour assurer « le respect du plafond global des dépenses du budget général voté par le Parlement ». La mise à disposition de cette réserve « doit être limitée à la couverture des aléas de gestion qui ne pouvaient être anticipés par le responsable de programme (…) ». Or, la nécessité de lever la quasi-totalité de la réserve de précaution avait été exprimée dans les documents prévisionnels de gestion de février et de mars 2022, en contradiction avec le principe même de la réserve tel que défini par la LOLF.
 
@@ -617,14 +601,12 @@ La consommation des crédits ouverts s’améliore par rapport à l’exercice p
 [^25]: 25 Les crédits non répartis qui sont venus abonder les crédits de personnel ont été calibrés après la pré-liquidation de la paie de décembre de façon à équilibrer le titre 2 et non pas estimés au regard de la dépense totale induite par la revalorisation du point d’indice. Ceci explique que les crédits du titre 2 ont été exécutés en quasi-totalité en fin d’exercice. Le surcoût de la revalorisation du point d’indice est de 797 M€ hors CAS pension pour 2022 (dont 785 M€ pour le MENJ) alors que les crédits répartis dont a bénéficié la MIES s’élève à 707 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 ###### Graphique n° 4 : les facteurs d’évolution de la dépense (CP en Md€)
 
 Source : Cour des comptes d’après données ministères
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t141 pages=28 -->
 - **Titre** : Tableau n° 8 : évolution de la dépense en AE, en M€
@@ -642,7 +624,6 @@ Source : Cour des comptes d’après données ministères
 (a) : LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits, y compris les mouvements de fongibilité asymétrique (b) : dépenses totales, y compris fonds de concours, nettes des remboursements et dégrèvements Source : Chorus
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 <!-- tableau id=p029-t132 pages=29 -->
 - **Titre** : Tableau n° 9 : évolution de la dépense en CP, en M€
@@ -659,7 +640,6 @@ Source : Cour des comptes d’après données ministères
 (a) : LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits, y compris les mouvements de fongibilité asymétrique (b) : dépenses totales, y compris fonds de concours, nettes des remboursements et dégrèvements Source : Chorus
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : exécution des dépenses 2018-2028, en Md€
 
@@ -670,7 +650,6 @@ Source : Chorus
 Source : Chorus
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 ###### Graphique n° 7 : LFI et exécution 2018-2022 (AE), en Md€
 
@@ -681,7 +660,6 @@ Source : Chorus
 Source : Chorus
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### B - Les emplois et les dépenses de personnel
 
@@ -694,7 +672,6 @@ Des abondements de crédits d’un montant total de 707 M€ sont intervenus sur
 Le plafond d’emplois de la mission Enseignement scolaire pour 2022 adopté en loi de finances initiale est de 1 038 265 ETPT, en hausse de 0,1 % (+ 503 ETPT) par rapport au plafond voté en 2021. Le schéma d’emplois prévu en loi de finances s’établit à + 34 ETP pour l’ensemble de la mission (le schéma prévisionnel 2021 était nul sur le périmètre MENJ et de - 80 pour le programme 143). En ce qui concerne les enseignants, le schéma prévisionnel 2022 s’établit à - 486 ETP pour l’ensemble de la mission, dont -16 ETP pour le programme 143. Le programme 230 – Vie de l’élève bénéficie d’un transfert de 910 ETP correspondant aux AESH passés en CDI qui étaient jusqu’alors rémunérés sur les crédits d’intervention du programme.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 <!-- tableau id=p033-t132 pages=33 -->
 - **Titre** : Tableau n° 10 : plafond d’emplois 2022 par programme, en ETPT
@@ -718,7 +695,6 @@ Le plafond d’emplois de la mission Enseignement scolaire pour 2022 adopté en 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : plafond d’emplois et exécution de la mission, en ETPT
 
@@ -737,7 +713,6 @@ L’exécution est de nouveau marquée par une sous-réalisation du plafond d’
 [^26]: 26 Des éléments plus détaillés figurent en partie 2. 27 10 512 ETPT en 2020, 11 589 en 2019, 13 867 en 2018 et 16 814 en 2017.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 <!-- tableau id=p035-t132 pages=35 -->
 - **Titre** : Tableau n° 11 : consommation du plafond d’emplois, en ETPT
@@ -769,7 +744,6 @@ Si, pour l’année 2022, le schéma d’emplois prévisionnel envisageait une b
 [^28]: 28 - 3 836 ETPT en 2020, + 8 062 en 2019, + 13 736 ETPT en 2018, + 16 320 ETPT en 2017.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 L’exécution se caractérise par un net infléchissement avec un solde négatif des entrées et des sorties qui entraîne une diminution des équivalents temps plein au MENJ.
 
@@ -847,7 +821,6 @@ prévu
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 C’est, en premier lieu, le programme 141 qui explique ce niveau de sous-réalisation, le nombre d’emplois effectivement pourvus étant inférieur de 1 918 ETP par rapport à la prévision (baisse réelle de 2 268 ETP pour une baisse envisagée de 350 ETP). Les programmes 139, 140 et 214 concourent également à cette sous-consommation, avec un différentiel d’exécution à la baisse de respectivement 851 emplois (P139), 728 (P140) et 800 (P214) par rapport au schéma d’emploi initial.
 
@@ -868,7 +841,6 @@ En conséquence, confronté à de nombreux défis (réduction des effectifs d’
 [^29]: 29 En 2021, on dénombrait 1 598 entrées en moins et 2 381 sorties en plus, par rapport au prévisionnel.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### 3 - La masse salariale et la gestion des crédits de titre 2
 
@@ -898,7 +870,6 @@ En 2022, le montant des crédits de titre 2 consommés sur le périmètre de la 
 Le niveau d’exécution des crédits de T2 au regard des crédits disponibles s’établit à 99,9 %. Ce taux est légèrement supérieur à celui constaté en 2021 (99,6 %). Par rapport aux crédits disponibles, le montant des crédits non consommés de la mission est de 49,1 M€ dont 41,6 M€ sur le seul périmètre du MENJ.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 <!-- tableau id=p039-t138 pages=39 -->
 - **Titre** : Tableau n° 15 : évolution des crédits T2 de la mission, en Md€
@@ -938,7 +909,6 @@ L’augmentation de la masse salariale peut être décomposée en deux facteurs 
 [^30]: 30 La progression avait été de 0,91 Md€ en 2020 (+ 1,35 %), 1,11 Md€ en 2019 (+ 1,66 %) et 1,36 Md€ (+ 2,1 %) en 2018.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t148 pages=40 -->
 - **Titre** : Tableau n° 17 : les différentes composantes de l’évolution de la masse salariale au MENJ, en M€
@@ -973,7 +943,6 @@ Au sein de cette enveloppe, 144,1 M€ qui ont permis de financer l’extension 
 [^31]: 31 Hors programme 143. 32 En 2022 a ainsi été constaté un volume de départs supérieur de 17 % à la prévision retenue pour la LFI (légère progression sur les retraites mais également démissions, temps partiels, disponibilités, détachements, etc.).
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 En complément, 357,4 M€ étaient prévus afin de financer des mesures nouvelles correspondant à la seconde étape de revalorisation décidée dans le cadre du Grenelle de l’éducation. Cette sous-enveloppe a été exécutée à hauteur de 336,7 M€, le ministère expliquant cette sous-exécution de 20,7 M€ par une montée en charge moins importante que prévue s’agissant de la prime d’attractivité (budgétée à 245 M€ charges comprises en 2022 après avoir représenté 162 M€ en 2021, mais exécutée à hauteur de seulement 230,2 M€). Cette enveloppe de mesures nouvelles a également permis de financer d’autres mesures, dont la poursuite de la revalorisation de l’indemnité d’exercice en REP+ (39,7 M€), la revalorisation des rémunérations des AESH (31,5 M€), la revalorisation de l’indemnité de sujétion des directeurs d’écoles (11,4 M€), la revalorisation des IA-IPR et des inspecteurs de l’éducation nationale (7,9 M€) ou encore la revalorisation du RIFSEEP des agents administratifs de catégorie C (11,7 M€) et des personnels de la filière médico-sociale (8,5 M€), la poursuite du plan de requalification des agents de la filière administrative (5 M€) ou encore la revalorisation indemnitaire des personnels de direction (12,9 M€).
 
@@ -992,7 +961,6 @@ Sur le périmètre du MENJ hors enseignement privé, le coût total des heures s
 [^33]: 33 Rapport annuel « Regards sur l’éducation 2022 » publié par l’OCDE en novembre 2022.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t137 pages=42 -->
 - **Titre** : Tableau n° 18 : les heures supplémentaires dans l’enseignement public du second degré
@@ -1035,7 +1003,6 @@ La croissance des heures supplémentaires sur la période récente est notamment
 [^34]: 34 C’est également le cas pour le programme 139 s’agissant de l’enseignement privé sous contrat.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 Diverses mesures interministérielles liées à la revalorisation du SMIC ont conduit à une dépense bien supérieure à celle initialement budgétée
 
@@ -1058,7 +1025,6 @@ L’indemnité de garantie individuelle du pouvoir d’achat (GIPA)37, prévue p
 [^35]: 35 Décret n° 2021-1270 du 29 septembre 2021 portant relèvement du minimum de traitement dans la fonction publique 36 Décret n° 2021-.406 du 8 avril 2021 portant attribution de points d’indice majoré à certains personnels civils et militaires de l’État, personnels des collectivités territoriales et des établissements publics de santé. 37 La garantie individuelle du pouvoir d'achat a pour but de compenser la perte de pouvoir d'achat d’un agent dont la rémunération a peu augmenté au cours des quatre dernières années. Tout agent peut en bénéficier si l'évolution de son traitement indiciaire est inférieure, sur une période de référence de 4 ans, à celle de l'indice des prix à la consommation.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les dépenses de personnel destinées à la formation : une moindre consommation récurrente et une opacité budgétaire
 
@@ -1075,7 +1041,6 @@ Concernant l’enseignement secondaire, la dépense de l’action 10 recouvre é
 Cette moindre consommation des crédits T2 s’additionne à la sous-consommation également récurrente des crédits de fonctionnement ouverts pour la formation et fait l’objet d’une recommandation (voir recommandation n°2).
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
 <!-- tableau id=p045-t152 pages=45 -->
 - **Titre** : Tableau n° 19 : évolution des dépenses de personnel à destination de la formation depuis 2016, en M€
@@ -1106,7 +1071,6 @@ Dans son rapport public thématique intitulé « Devenir enseignant : la formati
 Les crédits de titre 3 ouverts en LFI 2022 se sont élevés à 752,11 M€ en AE et 766,1 M€ en CP (- 9,5 % pour les AE et + 3 % pour les CP par rapport à la LFI 2021).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t138 pages=46 -->
 - **Titre** : Tableau n° 20 : les dépenses de fonctionnement, CP en M€
@@ -1136,7 +1100,6 @@ Le taux d’exécution des crédits de fonctionnement consacrés aux dépenses d
 [^38]: 38 21,8 M€ ont été consommés pour l’acquisition et de la distribution d’autotests dans les lycées et notamment, pour les subventions versées aux collectivités territoriales pour l’acquisition de capteurs CO² au profit de leurs établissements d’enseignement du premier et du second degré.
 
 <!-- p. 47 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 47 -->
 
 ###### Graphique n° 10 : les dépenses de fonctionnement relatives à la formation continue des enseignants (programmes 140 et 141)
 
@@ -1151,7 +1114,6 @@ En 2022, les dépenses d’intervention se sont élevées à 5 342,76 M€, dont
 Elles se répartissent entre dépenses dites « de guichet » et dépenses discrétionnaires.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t137 pages=48 -->
 - **Titre** : Tableau n° 21 : les dépenses d’intervention par catégories, en M€
@@ -1180,7 +1142,6 @@ Les dépenses du service minimum d’accueil (programme 140) ont augmenté de 1,
 [^39]: 39 Ce fonds est présenté au point 4.4. 40 Instauré par la loi « Pour une école de la confiance », l’abaissement de l’âge d’instruction obligatoire a pu se traduire pour certaines communes par une augmentation de leurs dépenses. À ce titre, elles peuvent demander à bénéficier de moyens supplémentaires en application du décret n° 2019-1555 du 30 décembre 2019. L’article 17 de la loi prévoit la possibilité pour les communes de demander la réévaluation de ces ressources au titre des années scolaires 2020-2021 et 2021-2022. Ces crédits devraient être intégrés à la dotation globale de fonctionnement des collectivités en 2025. 41 0,75 M€ ont été versés en 2022 à 35 communes au titre d’une première demande pour l’année scolaire 2020-2021. 42 Les transferts aux communes au titre du droit d’accueil des élèves ont été instaurés par la loi n° 2008-790 du 20 août 2008 pour compenser l’absence d’enseignants grévistes.
 
 <!-- p. 49 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 49 -->
 
 Les dépenses de guichet relevant du MASA se sont élevées à 509,50 M€, soit une hausse de 1,2 % par rapport à 2022. Il s’agit principalement des subventions accordées aux établissements privés du « rythme approprié » (210,3 M€) et ceux du « temps plein » (141,7 M€) qui représentent 69 % des dépenses de guichet.
 
@@ -1203,7 +1164,6 @@ Les fonds sociaux augmentent fortement de 26,4 % (52,5 M€ en 2022). Les crédi
 [^43]: 43 Cette subvention a pour objet le paiement d'heures de suppléance, d'heures supplémentaires et d'heures d'enseignement ou de documentation dispensées par les personnels enseignants mentionnés à l'article R. 813-17 du Code rural et de la pêche maritime.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Les transferts directs aux EPLE augmentent également fortement après trois années de baisse et s’élèvent à 77,7 M€ (+ 15,2 %)44.
 
@@ -1230,7 +1190,6 @@ Le principal poste de dépense demeure la rémunération des assistants d’édu
 [^44]: 44 Les transferts directs aux EPLE permettent de couvrir les dépenses pédagogiques restant à la charge de l’État, conformément à l’article L. 211-8 du code de l’éducation. 45 La part collective de ce dispositif fait l’objet d’un partenariat entre les ministères chargés de l’éducation nationale et de la culture. 46 Des moyens en personnel sont également consacrés aux CLA sous forme d’indemnités pour mission particulière (IMP) ; emplois délégués et heures supplémentaires effectives (HSE). 47 Dont 15,8 M€ au titre des heures supplémentaires accordées aux AED mobilisés au titre de la continuité pédagogique en 2022.
 
 <!-- p. 51 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 51 -->
 
 Les crédits versés aux EPLE permettent de rémunérer les AED et les AESH employés en CDD par les établissements, ainsi que les contrats aidés en outre-mer et les volontaires en service civique.
 
@@ -1259,7 +1218,6 @@ Les actions d'appui à l'enseignement agricole se montent à 7,9 M€ (+ 4,4 M�
 [^48]: 48 Les contrats aidés assurant des fonctions d’auxiliaire de vie scolaire ont été transformés en AESH ; seuls subsistent depuis la rentrée 2020 les contrats aidés correspondant aux emplois de vie scolaire en outre-mer. 49 Décret n° 2022-1140 du 9 août 2022 modifiant le décret n° 2003-484 du 6 juin 2003 fixant les conditions de recrutement et d’emploi des assistants d’éducation 50 Ces crédits d’intervention financent les actions mises en œuvre par les établissements nationaux d’appui (l’EPN de Rambouillet, AgroSup Dijon, l'Institut Agro et l’ENSFEA) pour le compte des établissements de l’ enseignement agricole technique.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’aide exceptionnelle aux établissements d’enseignement technique agricole en difficultés
 
@@ -1278,7 +1236,6 @@ Le montant des AE consommées en 2022 (269,8 M€) est nettement supérieur à c
 [^51]: 51 Les dépenses de titre 5 sur les autres programmes sont marginales : 12 876 € en AE et CP sur le programme 141 ; 023 234 € sur le programme 143. 52 La consommation d’AE s’élevait à 112,6 M€ en 2020 et 153 M€ en 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 53 -->
 
 L’informatique constitue le second poste de dépenses d’investissement qui se répartissent entre les systèmes d’information (22,9 M€ en AE et 20,4 M€ en CP) et les grands projets informatiques (20,7 M€ en AE et 24,8 M€ en CP), soit un total de 43,6 M€ en AE et 45,2 M€ en CP).
 
@@ -1304,7 +1261,6 @@ En LFI 2022, la participation du ministère en faveur du handicap s’est élev�
 [^53]: 53 Il s’agit notamment des projets OCEAN-CLYCADES, nouvelle application de gestion des examens et concours (9,3 M€ prévus en fonctionnement dans la LFI) et d’OP@LE, adaptation à la LOLF de l’application de gestion financière des EPLE (9,3 M€ en AE et 8,6 M€ en CP ouverts en titre 3). Seules les opérations immobilières sont budgétées en titre 5. 54 Source : Fiche DEPP n°1.06 La scolarisation des élèves en situation de handicap. 55 L’analyse se concentre sur les crédits du programme 230. Les enseignants spécialisés rémunérés sur les programmes 140 et 141 participent également à l’inclusion des élèves en situation de handicap, au sein notamment des dispositif ULIS (Unités locales pour l’inclusion scolaire). Ces dépenses, d’environ 1,4 Md€, ne sont pas traitées ici.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : évolution de la dépense réalisée en faveur de la scolarisation des élèves en situation de handicap (action 3 - programme 230)
 
@@ -1319,7 +1275,6 @@ L’accompagnement humain apparait donc aujourd’hui comme le principal levier 
 [^56]: 56 AESH et contrats aidés. Source : rapport conjoint IGF-IGESR La scolarisation des enfants en situation de handicap, à partir des données de la direction générale des ressources humaines (DGRH) et de la direction, des affaires financières (DAF) du MENJS. 57 Une aide humaine ne peut être attribuée qu’à un élève bénéficiant d’un Plan personnalisé de scolarisation (PPS) après décision de la commission des droits et de l’autonomie des personnes handicapées (CDAPH).
 
 <!-- p. 55 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 55 -->
 
 Dans un second temps, des complexités de gestion s’avèrent attachées à cette fonction, du fait notamment de la coexistence de différents statuts d’emploi (CDD, CDI59) et de la persistance d’une double imputation (T2 et HT2) de leur masse salariale. Les personnels AESH peuvent être recrutés soit par l’État soit par un EPLE. Aujourd’hui, ces dépenses de personnel relèvent à la fois du titre 2 du budget de l’État mais aussi du HT2, sans que les règles à l’origine de cette distinction n’apparaissent totalement claires.
 
@@ -1340,7 +1295,6 @@ Au total, le MENJ compte 76 163 ETPT relevant de cette fonction (AESH T2 et AESH
 [^58]: 58 L’accompagnement humain des élèves en situation de handicap, Défenseur des droits, 2022. 59 Le processus de transformation des contrats aidés en CDD et parfois même en CDI des AESH est achevé. 60 Les AED destinés à offrir une aide mutualisée aux élèves étaient recrutés par les établissements scolaires et rémunérés par un établissement mutualisateur à partir d’une dotation versée par le rectorat. 61 Rapport de la mission conjointe IGF/IGESR publié en décembre 2022. 62 Les AESH employés par l’État en CDD et gérés par les rectorats sont historiquement rémunérés sur le titre 2. De plus, le rythme de passage en CDI des AESH est difficile à prévoir selon le ministère.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t138 pages=56 -->
 - **Titre** : Tableau n° 24 : répartition des AESH du MENJ selon leur contrat, en ETPT
@@ -1369,7 +1323,6 @@ Les dépenses relatives à l’inclusion des élèves en situation de handicap n
 Le ministère assure la formation initiale des AESH, qui bénéficient d’une formation obligatoire d'adaptation à l'emploi d'une durée de 60 heures et d’actions de formation continues proposées dans le cadre des plans académiques ou départementaux de formation. Toutefois, l’accès à la formation continue pour les AESH apparaît comme fortement contrainte, et matérialisée par une sous-exécution récurrente des crédits associés à ces dépenses63.
 
 <!-- p. 57 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 57 -->
 
 D’autres charges, comme par exemple, le coût des dépenses de formation initiale64 et continue à destination des enseignants ou à d’autres dispositifs spécifiques à destination des élèves et familles (cellules d’accueil, aménagements dédiés en classe ou lors des examens, etc.) concourent également à l’inclusion des élèves en situation de handicap. Toutefois, il apparait difficile de valoriser avec précision l’ensemble des coûts de l’école inclusive, du fait des défauts des systèmes d’information, insuffisamment précis, ou de la complexité d’une politique qui fait intervenir de nombreux acteurs.
 
@@ -1390,7 +1343,6 @@ S’agissant de l’AAP SNEE, lancé auprès des collectivités territoriales et
 [^63]: 63 Sur la période 2017-2020, le taux d’exécution des crédits consacrés aux dépenses de formation des AESH oscille entre 11,3 % (en 2020) et 58 % (en 2018). 64 Depuis la rentrée 2021, les enseignants bénéficient de modules spécifiquement consacrés à ce sujet, dans le cadre de leur formation initiale délivrée par les INSPé d’une durée minimale de 25 heures soit 5 jours. Ils peuvent également suivre des modules spécifiques d’approfondissement optionnels, sur la base du volontariat.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La mesure « Continuité administrative » a pour objectif d’accélérer la transformation numérique du MENJS, grâce à l’évolution des systèmes d’information et au renforcement de la dématérialisation des démarches et des services aux usagers.
 
@@ -1411,7 +1363,6 @@ Si jusqu’à présent cette hausse était essentiellement déterminée par des 
 Or de nouvelles mesures catégorielles sont annoncées pour 2023 et en cours de négociation. En effet, dans une lettre aux personnels de l’éducation nationale du 16 septembre 2022, le Président de la République a en effet annoncé une revalorisation générale de 10 %, qui pourra atteindre 20 % pour les enseignants réalisant des missions supplémentaires dans le cadre du « pacte » enseignant. Il a en particulier indiqué qu’aucun professeur ne débutera sa carrière à moins de 2 000 €, net, à compter de la rentrée 2023.
 
 <!-- p. 59 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 59 -->
 
 Le projet de loi de finances pour 2023 prévoyait 935 M€ pour revaloriser les salaires des enseignants, pour la période de septembre 2023 à décembre 2023, dont 635 M€ pour la revalorisation de traitement de 10 % (en année pleine 1,9 Md€) et 300 M€ pour les revalorisations des enseignants qui s’inscriront dans le « pacte » enseignant.
 
@@ -1430,7 +1381,6 @@ L’intégration des normes environnementales se fait de manière progressive et
 [^65]: 65 Décret n° 2010-676 du 21 juin 2010 instituant une prise en charge partielle du prix des titres d'abonnement correspondant aux déplacements effectués par les agents publics entre leur résidence habituelle et leur lieu de travail.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Si ces dépenses ne relèvent pas directement du budget du MENJ, il n’en demeure pas moins un impératif de pilotage à l’échelle nationale et de concertation, à la fois au niveau local avec les collectivités locales mais aussi dans une logique interministérielle, afin d’assurer une meilleure efficacité de ces dépenses.
 
@@ -1475,7 +1425,6 @@ D’autre part, la démographie des enseignants participe de l’équilibre, ave
 [^66]: 66 Ce schéma ne tient pas compte des fluctuations infra-annuelles qui amènent à des recrutements plus ponctuels de contractuels, comme ce fut particulièrement le cas lors de la crise sanitaire. 67 Le nombre d’élèves dans le premier degré s’établirait à 6 462 000 à la rentrée 2022, en baisse de 76 600 élèves après une diminution de 78 300 élèves observée entre les rentrées 2020 et 2021. Il poursuivrait sa baisse aux rentrées suivantes, passant de 6 370 800 élèves à la rentrée 2023 à 6 166 200 à la rentrée 2026. La baisse des effectifs se poursuivrait dans les années à venir à la fois dans les niveaux préélémentaire et élémentaire. Cette prévision résulte essentiellement des évolutions démographiques, avec des générations d’élèves de moins en moins nombreuses. Données issues de DEPP, Note d'Information, n° 22.11. 68 Les effectifs devraient rester relativement stables jusqu’en 2023 puis diminuer à partir de 2024. Plus précisément, en 2022 et 2023, des variations minimes sont attendues, avec 3 000 élèves supplémentaires en 2022 et une légère baisse de 5 000 élèves en 2023. Données issues de DEPP, Note d'Information, n° 22.12.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Enfin, des changements structurants dans la politique éducative ont également un impact sur le nombre d’enseignants nécessaires, comme le dédoublement des classes de CP et CE1 puis grande section de maternelle en zones d’éducation prioritaire ou la réforme du baccalauréat.
 
@@ -1537,7 +1486,6 @@ Cette réforme tente de répondre à plusieurs critiques formulées sur les choi
 [^72]: 72 Arrêté du 24 juillet 2020 modifiant l’arrêté du 27 août 2013 fixant le cadre national des formations dispensées au sein des masters MEEF.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Le déplacement du concours en fin de seconde année de master a mécaniquement diminué le vivier de candidats étudiants pour la session 2022. Contrairement à l’année passée, où l’on passait le concours en fin de M1, l’obligation d’être inscrit en M2 a pour conséquence que beaucoup d’étudiants inscrits en M1 l’an dernier étaient déjà lauréats ; inscrits en M2, ils étaient fonctionnaires stagiaires. Les étudiants inscrits en M1 ne pourront quant à eux passer le concours qu’en 2023. Parmi les étudiants, le vivier des candidats aux concours 2022 était donc principalement composé d’étudiants de M1 ayant précédemment échoué au concours et inscrits en M2 ou d’étudiants de M2 n’ayant pas passé le concours en 2021 ou d’étudiants déjà titulaires d’un master.
 
@@ -1600,7 +1548,6 @@ Source : Chorus
 [^81]: 81 Exonération d’impôt sur le revenu des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieure ou leurs congés scolaires ou universitaires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : dépenses budgétaires et fiscales par programme en 2022, en Md€
 
@@ -1645,7 +1592,6 @@ Ce bilan serait toutefois utile et attendu pour l’exercice 2023.
 [^84]: 84 Mesure fiscale 110246 « Crédit d'impôt au titre de l'emploi d'un salarié à domicile (jusqu'en 2017 : pour les contribuables exerçant une activité professionnelle ou demandeurs d'emploi depuis au moins trois mois) » du programme 103 – « Accompagnement des mutations économiques et développement de l’emploi ». 85 Lorsqu’un particulier paye directement un salarié ou acquitte la facture d’un prestataire ou mandataire, il bénéficie automatiquement du crédit d’impôt afférent.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ### II - Les opérateurs
 
@@ -1726,7 +1672,6 @@ L’exécution prévisionnelle constatée en 2022 est quant à elle inférieure 
 [^87]: 87 Principalement pour le CNED (1,2 M€), soit 0,8 M€ de réfection de toitures, 0,2 M€ au titre de l’offre en langues régionales dans les lycées et 0,2 M€ pour les enseignements de spécialité. 88 Selon les données issues de l’enquête réalisée par le MENJ auprès de ces derniers en fin d’année. 89 Résultant du transfert de certaines missions de l’opérateur vers les régions.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Le changement de méthode dans la comptabilisation des emplois des opérateurs, intervenu en 202090, ne permet pas d’avoir une vision globale de ces emplois et rend l’analyse de leur évolution plus difficile. Les variations des emplois hors plafond constatées résultent de la participation du CNED, de l’ONISEP et de Réseau Canopé à des projets financés par le PIA91.
 
@@ -1775,7 +1720,6 @@ Le CNED a perçu 0,5 M€ et Réseau Canopé 1,5 M€ au titre de leur implicati
 [^92]: 92 Ce projet consiste, pour les partenaires impliqués (le GIP Pix, Réseau Canopé et le CNED), à proposer une offre d’accompagnement et de certification à destination des enseignants. Cela fait suite à la création et la diffusion par le MENJ du cadre de référence des compétences numériques professionnelles des enseignants.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 - une formation adaptée proposant une complémentarité « présentiel/en ligne » visant à accompagner les bénéficiaires jusqu’à pouvoir passer une certification Pix ou Pix + Edu ;
 
@@ -1830,7 +1774,6 @@ Le MENJ est également partie prenante dans les opérations relatives aux PIA 3 
 [^95]: 95 Fonds instauré par l’article 67 de la loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’École de la République.. 96 Décret n° 2017-1108 du 27 juin 2017. 97 Le montant forfaitaire par élève sera ainsi diminué dès la rentrée scolaire 2023-2024, puis supprimé lors de la rentrée scolaire 2024-2025.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 #### A - Dépenses dans le cadre de l’action « Internats de la réussite »
 
@@ -1892,7 +1835,6 @@ Il n’y a pas eu, à la rédaction de ce rapport, de redéploiements entre acti
 L’utilisation de ces mécanismes est justifiée par le MENJ par la multiplicité des acteurs et par la nécessaire proximité avec le territoire, les délégations académiques au numérique pour l’éducation (DANE) étant en première ligne lors de la mise en place des partenariats entre les établissements, les académies et les collectivités territoriales.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Le ministère rappelle à cet effet que la convention du 29 décembre 2015 entre l’État et la Caisse des dépôts et consignations (CDC) relative à l’action INEE prévoit le principe de l’AAP dont le cahier des charges est approuvé par arrêté du Premier ministre et la tenue d’une comitologie régulière. Par suite, la CDC reverse au ministère des crédits par voie de fonds de concours, ensuite délégués vers les académies.
 
@@ -1947,7 +1889,6 @@ Le MENJ participera au PIA 4 au titre des dispositifs suivants :
 - les TNE, dotés de 172 M€ au titre du PIA 4 en complément des crédits issus du PIA 3.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ### VI - L’analyse de la performance
 
@@ -1982,7 +1923,6 @@ En outre, conformément à la demande de la direction du budget exprimée dans s
 [^102]: 102 Cour des comptes, Les médecins et les personnels de santé scolaire, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, avril 2020. Disponible sur www.ccomptes.fr
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Ainsi, au niveau de la mission, les nouveaux indicateurs 1.1 « Proportion d’élèves performants et score moyen de l’ensemble des élèves en français à l’entrée en 6e » et 1.2 « Proportion d’élèves performants et score moyen de l’ensemble des élèves en mathématiques à l’entrée en 6e », intègreront dans le PAP 2023 la déclinaison filles/garçons. L’indicateur 2.2 « Taux d’accès au baccalauréat (champs public et privé) » sera également décliné pour les filles et les garçons.
 
@@ -2019,7 +1959,6 @@ Dans le PAP 2021 (et 2022), l’indicateur 2.1 n’avait pas été modifié et n
 [^104]: 104 Il estime que si des évaluations exhaustives sont réalisées en début de sixième et des tests de positionnement en début de seconde, l’atteinte du socle commun en fin de troisième est appréciée par les professeurs tout au long de l’année et validée lors du conseil de classe du troisième trimestre de la classe de troisième. 105 Cour des comptes, Les médecins et les personnels de santé scolaire, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, avril 2020. Disponible sur www.ccomptes.fr 106 Élèves en EP ayant bénéficié d'une visite médicale dans leur 6e année (indicateur ciblé) ; Pour information : élèves ayant bénéficié d'une visite médicale dans leur 6e année, hors EP ; Pour information : élèves en EP dans
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Dans son rapport sur la santé des enfants107, la Cour a recommandé de renforcer le rôle préventif du médecin traitant de l’enfant en lui confiant la responsabilité de tous les examens obligatoires.
 
@@ -2058,7 +1997,6 @@ Les données actuellement manquantes, comme par exemple la participation des fam
 [^110]: 110 Cette évolution est en partie imputable au GVT mais également au besoin accru en personnel de surveillance dans le cadre de la crise sanitaire (dont le suivi des opérations de vaccination) avec un renfort de 49,5 ETPT d’AED.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 L’affichage, en regard, de la dépense totale par élève calculée par la DEPP111, incluant d’autres dépenses comme par exemple celles des collectivités territoriales pour les locaux scolaires, permettrait en outre de mieux apprécier dans sa globalité l’effort consenti par la nation pour chaque niveau d’enseignement.
 
@@ -2107,7 +2045,6 @@ Dans ce contexte, et dans le prolongement des recommandations qu’elle a formul
 Le schéma suivant présente les moyens consacrés par l’État aux politiques publiques dans le champ « enseignement scolaire », en compléments des crédits budgétaires de la mission enseignement scolaire. Il illustre la consolidation des montants de crédits budgétaires (CP) de la MIES, de dépenses fiscales rattachées à titre principal à la mission ainsi que de crédits extrabudgétaires (fonds sans personnalité juridique, décaissements des PIA sur actions rattachées à la MIES).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Ce schéma représente une estimation de l’effort de l’État en faveur de l’enseignement scolaire. Il ne doit pas masquer la difficulté à estimer la dépense totale en matière d’enseignement scolaire. Les données suivantes peuvent néanmoins être rappelées.
 
@@ -2146,7 +2083,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 <!-- tableau id=p092-t175 pages=92 -->
 - **Titre** : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
@@ -2190,7 +2126,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 <!-- p. 95 -->
 
@@ -2229,7 +2164,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 <!-- tableau id=p096-t154 pages=96 -->
 - **Titre** : Tableau n° 32 : la gestion de la réserve de précaution sur les crédits HT2 du programme 143
@@ -2289,7 +2223,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 <!-- tableau id=p098-t141 pages=98 -->
 - **Titre** : les décrets de transfert et de virement, en milliers d’euros
@@ -2359,7 +2292,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 <!-- tableau id=p100-t113 pages=100 -->
 |  |  |  |  |  |
@@ -2421,7 +2353,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ##### données relatives aux recrutements des enseignants
 
@@ -2506,7 +2437,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 <!-- tableau id=p104-t151 pages=104 -->
 - **Titre** : Tableau n° 37 : effectif des personnels du premier degré public en position de disponibilité (situation en avril 2022)
@@ -2616,7 +2546,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ##### données relatives aux dépenses fiscales
 
@@ -2665,7 +2594,6 @@ ANNEXES
 Pour les exercices 2020 et 2021, les données sont issues des RAP, et pour l’exercice 2022, elles proviennent d’un questionnaire réalisé auprès des opérateurs en début d’année 2021. Depuis 2020, du fait d’un changement de méthode, les emplois précédemment inscrits au titre des autres emplois rémunérés par l’État par d’autres programmes ne figurent pas dans le volet opérateurs du RAP. Source : MENJ
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ##### données relatives aux fonds de concours
 
@@ -2706,7 +2634,6 @@ Le fonds a été alimenté par les reports de crédits 2021 sur 2022 (7,5 M€ e
 o FDC 1-2-00489 (T2) au titre de dépenses de personnel à destination des personnels impliqués dans les expérimentations PROFAN. Aucun crédit n’a été rattaché en 2022 mais des reports de crédits 2021 sur 2022 ont été réalisés pour un montant total de 1,3 M€ en AE et CP.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 -Programme 214 :
 

@@ -45,7 +45,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 3 -->
 
 ## Synthèse
 
@@ -72,7 +71,6 @@ Les crédits n’étant pas répartis, l’analyse de leur emploi relève des mi
 Cette mission ne soulève pas de problème de soutenabilité.
 
 <!-- p. 4 -->
-<!-- entete-page: COUR DES COMPTES 4 -->
 
 #### Recommandations de la Cour
 
@@ -93,7 +91,6 @@ Cette recommandation fait l’objet d’un refus de mise en œuvre. Elle est aba
 Réduire le recours à la mission crédits non répartis en prenant en compte de manière plus précise les besoins du programme 129, « coordination du travail gouvernemental » (nouvelle recommandation).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 5 -->
 
 # Sommaire
 
@@ -113,7 +110,6 @@ Réduire le recours à la mission crédits non répartis en prenant en compte de
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: COUR DES COMPTES 6 -->
 
 ## Introduction
 
@@ -132,7 +128,6 @@ Cette procédure évite les consultations préalables prévues pour les décrets
 La direction du budget n’a pas souhaité répondre au rapport provisoire sur cette note d’exécution budgétaire.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 7 -->
 
 ## 1 Résultat 2015 et gestion des crédits
 
@@ -157,7 +152,6 @@ Le passage du PLF à la LFI (-150,8 M€) s’explique par la répartition des c
 Le niveau final d’AE/CP non consommés est faible, traduisant à la fois des crédits disponibles très peu élevés, notamment du fait de l’annulation de 95 % des AE, ainsi qu’un taux de consommation des CP en hausse tendancielle depuis 2011, même s’il est légèrement plus faible qu’en 2014.
 
 <!-- p. 8 -->
-<!-- entete-page: COUR DES COMPTES 8 -->
 
 ### 1.2 Programmation des crédits
 
@@ -202,7 +196,6 @@ Les crédits de la dotation pour dépenses accidentelles et imprévisibles compr
 [^1]: 1 Cf. le référé de la Cour des comptes sur « les subventions portant divers travaux d’intérêt local », 12 février 2015, dont une partie des observations concerne le fonctionnement de la réserve parlementaire
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 9 -->
 
 ###### Graphique n° 2 : En PLF, cette mission est donc sur-dotée et les missions où seront répartis les crédits de la réserve sont sous-dotées.
 
@@ -239,7 +232,6 @@ Source : Cour des comptes
 Si le niveau de consommation des CP est cohérent avec la LFI, l’écart est très important en matière d’AE. La différence concerne les AE pour prises à bail urgentes, intégrées dans la programmation de la mission depuis 2012.
 
 <!-- p. 10 -->
-<!-- entete-page: COUR DES COMPTES 10 -->
 
 ###### Graphique n° 3 : Évolution du taux de consommation des AE
 
@@ -290,7 +282,6 @@ Source : Cour des comptes
 La sur-dotation en AE conduit à un taux de consommation de plus en plus faible. Non seulement les prises à bail étaient gérées en dehors de la mission crédits non répartis avant 2012 mais le montant d’AE réellement consommé n’a jamais dépassé 150 M€ soit la moitié du montant prévu chaque année. Ces opérations de prise à bail urgentes devant rester exceptionnelles, le montant des AE devrait donc être réduit en LFI. Cela permettrait de mieux planifier les opérations immobilières en inscrivant leurs crédits dès le PAP dans leur mission d’affectation.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 11 -->
 
 ###### Graphique n° 4 : Évolution du taux de consommation des CP
 
@@ -343,7 +334,6 @@ Source : Cour des comptes
 Ces annulations sont rendues possibles par une sous-consommation de la provision spécifique en AE du programme pour les éventuelles prises à bail privées des administrations centrales et déconcentrées.
 
 <!-- p. 12 -->
-<!-- entete-page: COUR DES COMPTES 12 -->
 
 ## 2 Grandes composantes de la dépense
 
@@ -369,7 +359,6 @@ En 2015 comme depuis sept ans, aucun crédit n’a été ouvert sur la dotation 
 [^2]: 2 Assemblée nationale, rapport sur le projet de loi de finances pour 2013 au nom de la commission des finances (n° 235), annexe n°12 3 Sénat, Avis sur le projet de loi de finances pour 2016 n° 166 au nom de la commission des affaires étrangères, de la défense et des forces armées, programme 129
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 13 -->
 
 ## 3 Régularité, soutenabilité et performance budgétaires
 
@@ -390,7 +379,6 @@ Si cette mission ne soulève pas de problèmes de soutenabilité, on peut noter 
 [^4]: 4 Article 13 de la LOLF
 
 <!-- p. 14 -->
-<!-- entete-page: COUR DES COMPTES 14 -->
 
 ### 3.3 Démarche de performance
 
@@ -399,7 +387,6 @@ Les crédits n’étant pas répartis, l’analyse de leur emploi relève des mi
 [^5]: 5 À propos des opérations en 2014 : « l’urgence s’attachant à la conclusion de cette transaction, compte tenu de la durée limitée de l’offre, a justifié l’usage de la procédure poursuivie. » ; « caractère urgent au risque d'une déchéance de l'offre commerciale ou de surcoûts s'il fallait attendre la fin de la gestion » ; « le nouveau bail devant être signé rapidement pour sécuriser les bénéfices de l'accord trouvé avec le propriétaire ». 6 La circulaire n°DF-1BE-15-3496 prévoit une limite au 31 décembre pour les AE imputés directement sur les crédits d’une UO ou sur tranche fonctionnelle et jusqu’au 24 décembre pour les AE sur réservation de crédits de gestion courante.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 15 -->
 
 ## 4 Recommandations de la Cour
 

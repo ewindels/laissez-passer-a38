@@ -1057,7 +1057,6 @@ Le programme 134 « Développement des entreprises et régulation » de la missi
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: CP 320.4 136.8 - 37,5 -->
 
 Source : RAP du programme P363 – Compétitivité pour la garantie du label « relance »et le renforcement des fonds de garantie de Bpifrance ; RAP du programme P134 – Développement des entreprises et régulations
 

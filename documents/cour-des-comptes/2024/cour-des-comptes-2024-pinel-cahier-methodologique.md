@@ -78,7 +78,6 @@ Pour bénéficier de la réduction d'impôts grâce aux investissements locatifs
 Au vu du délai de deux années entre la déclaration et la constitution de la base associée au millésime, la Cour a pu obtenir, fin octobre 2022, la déclaration incluant le millésime 2020. La Cour s’est donc appuyée sur une base agrégeant les millésimes antérieurs à 2020.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- tableau id=p006-t198 pages=6 -->
 - **Titre** : Tableau n° 1 : nombre de déclarations par millésime (2044-EB)
@@ -117,7 +116,6 @@ Cette base permet de recueillir chaque année plusieurs dizaines de milliers de 
 L’analyse de cette base a permis de recueillir des données permettant de géolocaliser les « logements Pinel » et leurs propriétaires, d’observer les dynamiques de construction et d’identifier fiscalement les propriétaires et les locataires. Cependant, la base de données ne regroupe pas l’ensemble des déclarations de « logements Pinel », puisque certaines d’entre elles, notamment en début de dispositif, n’ont pas été numérisées.
 
 <!-- p. 7 -->
-<!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 7 -->
 
 La DGFiP n’a pas été en mesure de communiquer à la Cour le volume de déclarations concernées. Par ailleurs, les déclarations de 2021 et 2022 n’ont pas été fournies par la DGFiP.
 
@@ -144,7 +142,6 @@ Ces deux sources de données ont permis de récupérer uniquement les déclarati
 POTE) des locataires et propriétaires Pinel.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 La Cour a fait le choix de se placer au niveau du foyer fiscal et non au niveau de l’individu pour toute l’étude (rappel : à chaque foyer fiscal est associé un identifiant FIP - fichier d’imposition des personnes ; à chaque individu est associé un numéro d’inscription au fichier de simplification des procédures d’imposition (SPI) ; un FIP est constitué d’un ou deux numéros SPI1). Puisque la Cour s’intéresse aux trajectoires de revenus et qu’elle ne dispose de l’information de revenus qu’au niveau du foyer fiscal (i.e. la répartition des revenus par individu au sein du même foyer fiscal n’est pas connue), il lui a semblé préférable, pour des soucis d’interprétation et de cohérence, de se placer sur cette dimension.
 
@@ -163,7 +160,6 @@ Sur cette déclaration, les propriétaires doivent renseigner les nom et prénom
 [^1]: 1 L'application Fichier d'imposition des personnes (FIP) permet la constitution d'une « table de correspondance numéro SPI/numéro FIP », nécessaire à l'interrogation de l'application traitement informatisé de l'impôt sur le revenu, qui fournit les informations disponibles pertinentes relatives à la taxation à l'impôt sur le revenu.
 
 <!-- p. 9 -->
-<!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 9 -->
 
 « hits » s’est avéré réduit, tous les locataires n’ayant pas été retrouvés par la DGFiP. Cela a conduit à une sous-population du nombre de véritables « locataires Pinel », nombre qu’il est donc impossible d’estimer.
 
@@ -188,7 +184,6 @@ Pour contourner cette difficulté, la Cour a tenté d’exploiter la base 2044, 
 [^2]: 2 Langages de programmation informatique utilisés, pour le premier, notamment pour l’analyse statistique et de données, et pour le second, pour la conception d’applications ou de sites web.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - il est possible d’avoir plusieurs locaux dans un même immeuble et de ne déclarer qu’un nom de locataire ;
 
@@ -209,7 +204,6 @@ Au vu de la volumétrie, la Cour a choisi un traitement générique des champs d
 Ainsi, d’une base initiale de 194 689 lignes comprenant des noms de locataires renseignés, la Cour a obtenu 209 666 lignes après découpage des collocations. Ce découpage est de qualité limitée en raison de la faible standardisation du champ (utilisation par exemple de « / », « et », « , », « - »).
 
 <!-- p. 11 -->
-<!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 11 -->
 
 - Le problème des noms ne respectant pas la structure « NOM + PRENOM »
 
@@ -230,7 +224,6 @@ La Cour a obtenu une cohorte de 82 679 locataires identifiés fiscalement, dont 
 Rapporté à la base initiale des 243 931 déclarations Pinel, cela représente 77 478 lignes de déclarations pour lesquelles elle a été en capacité de trouver l’identifiant fiscal d’au moins un locataire du logement, soit 31,8 %. Parmi celles-ci, seules 702 lignes correspondent à un logement en outre-mer et 76 776 dans l’hexagone (les outre-mer représentent moins de 1 % des adresses trouvées, alors que les logements outre-mer correspondent à 1,6 % des déclarations, soit 3 806 lignes contre 240 125 pour l’hexagone).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ### B - Analyse des profils des propriétaires et locataires de « logements Pinel »
 
@@ -247,7 +240,6 @@ Une fois toutes ces informations sur les trajectoires de revenus des individus P
 Ainsi, pour chaque foyer fiscal de locataires, la Cour a analysé la composition de ce foyer via POTE (« Couple », « Personne seule », « Avec une personne à charge », « Avec deux personnes à charge », etc.) et l’adresse du logement. Elle a alors pu vérifier si les barèmes de ressources ont été respectés et comparer l’écart entre les revenus fiscaux de référence du foyer et le barème de la zone (96,83 % des individus respectent les barèmes de revenus).
 
 <!-- p. 13 -->
-<!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 13 -->
 
 ##### Graphique n° 1 : distribution des écarts au plafond des ressources Pinel (en €)
 
@@ -262,7 +254,6 @@ Le premier enjeu était d’identifier géographiquement les logements déclaré
 La Cour part donc du postulat que la plupart de ces adresses n’ont pas été reconnues automatiquement, ce qui a donné lieu à un champ libre. Cela implique diverses erreurs. Par exemple, au lieu du code Insee de commune, est souvent rempli le code postal (qui correspond à plusieurs villes et complique l’identification précise du logement), ainsi que de nombreuses erreurs et confusions. La Cour constate également de nombreuses fautes d’orthographe, mais aussi des confusions entre quartier et commune (Friar's Bay au lieu de Saint-Martin). Elle observe également des erreurs sur les adresses et un code de voie plus fréquemment non rempli (98 % des codes de rue remplis dans l’hexagone, contre 92 % pour les outre-mer). Cela complique l’identification précise des logements en outre-mer.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les experts de la Cour ont retraité le plus de lignes possibles mais les données pour l’outre-mer, même retraitées, doivent être traitées avec précaution.
 
@@ -297,7 +288,6 @@ La distinction outre-mer/hexagone confirme la différence de qualité des décla
 [^3]: 3 Interface de programmation permettant à deux applications de communiquer entre elles.
 
 <!-- p. 15 -->
-<!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 15 -->
 
 Un même travail a été effectué sur les adresses des propriétaires. La localisation exacte du logement du propriétaire n’intéressait pas en soit la Cour, mais elle a permis de calculer la distance entre ces logements et les investissements Pinel.
 
@@ -330,7 +320,6 @@ Premièrement, au vu de la faible qualité de remplissage pour un grand nombre d
 De plus, il n’a pas été identifié une correspondance toujours exacte entre les montants et logements déclarés sur la 2044-EB et sur la déclaration d’impôt (POTE).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 2 - Une seconde difficulté : le cas des sociétés civiles immobilières
 
@@ -351,7 +340,6 @@ De plus, lorsqu’on observe la distribution des prix d’achat, un pic se déta
 [^4]: 4 « La réduction d’impôt (dispositifs « Duflot » et « Pinel ») s’applique également aux contribuables qui acquièrent du 1er janvier 2013 au 31 décembre 2021 des parts de sociétés civiles de placement immobilier (SCPI) réalisant les mêmes investissements. » BOI-IR-RICI-360. 5 À part dans un cas totalement aberrant où le loyer est à 5,7 M€ mensuels, et le prix d’achat à 19 181 €. Pour le reste, seules 15 lignes dépassent les 5 000 € de loyer mensuel, sans atteindre un prix classique d’achat immobilier (maximum 62 000 €).
 
 <!-- p. 17 -->
-<!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 17 -->
 
 ##### Graphique n° 2 : distribution des prix d’achat déclarés (2014-2020)
 
@@ -362,7 +350,6 @@ Source : Cour des comptes d’après les bases de données de la DGFiP
 Source : Cour des comptes d’après les bases de données de la DGFiP
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Une façon de vérifier la première hypothèse est de s’intéresser aux distributions des prix logements identifié de façon certaine comme des SCI. On en profite également pour étudier comment se répartissent deux autres variables très importantes pour identifier les SCI : les loyers et des surfaces.
 
@@ -375,7 +362,6 @@ Source : Cour des comptes d’après les bases de données de la DGFiP
 Source : Cour des comptes d’après les bases de données de la DGFiP
 
 <!-- p. 19 -->
-<!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 19 -->
 
 ##### Graphique n° 6 : distribution comparée des surfaces entre les lignes identifiées comme SCI et les autres (2014-2020)
 
@@ -396,7 +382,6 @@ L’uniformisation des adresses via la Base Adresse Nationale permet de compter 
 [^6]: 6 Comptage des adresses vérifiées uniques. Notons cependant que rien ne nous permet d’affirmer que ces logements ont effectivement bien donné lieu à un avantage fiscal.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Cependant, l’hypothèse d’un unique « logement Pinel » par adresse est réfutée puisque la Cour a observé des immeubles presque entièrement dédiés au dispositif. En moyenne, il existe 4,5 déclarations associées à chaque adresse vérifiée7.
 
@@ -417,7 +402,6 @@ Il ne fait aucun doute que certains outliers relèvent d’erreurs. Des loyers m
 [^7]: 7 Médiane à 1 (ce qui veut dire que l’on a un unique logement par adresse dans la moitié des cas), quantile 75% à 5 et quantile 90% à 12 (c’est-à-dire que 10% des adresses vérifiées ont été renseignées dans au moins 12 déclarations différentes). Le maximal est de 200 déclarations à une même adresse. 8 À titre d’exemple : max (loyer) = 5 700 000 € / mois, max (prix d’achat) = 4 055 253 €, max (surface) = 999 m².
 
 <!-- p. 21 -->
-<!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 21 -->
 
 Ainsi, différents critères ont été appliqués, menant à l’exclusion d’un certain nombre de lignes :
 
@@ -446,7 +430,6 @@ Pour les lignes restantes (188 823 déclarations), la Cour a comparé les loyers
 [^9]: 9 Les SCI correspondent à 7 248 lignes sur les 188 823 restantes (3,8 %). Or, seules cinq déclarations associées de façon certaine à des SCI sont dans les 100 loyers les plus élevés, soit 5 % (37 dans les 1 000 les plus élevés, soit 3,7 %) et 14 dans les 100 loyers les plus faibles, soit 14 % (87 dans les 1 000 les plus faibles, soit 8,7 %). 10 Calcul : 𝑐𝑜𝑒𝑓𝑓𝑖𝑐𝑖𝑒𝑛𝑡 𝑑𝑒 𝑙𝑎 𝑧𝑜𝑛𝑒 𝑑𝑢 𝑙𝑜𝑔𝑒𝑚𝑒𝑛𝑡∗(0,7 + 19
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Cependant, il s’agit seulement du loyer déclaré au moment de l’engagement locatif. La Cour ne dispose d’aucun moyen de vérifier le montant réel du loyer appliqué, ni de la possibilité de vérifier la continuité du respect du plafond pour les années suivantes.
 
@@ -467,7 +450,6 @@ Le second enjeu était de positionner les logements du dispositif Pinel par rapp
 La Cour est ici repartie des calculs de loyer au m² calculés pour la partie précédente, en gardant les mêmes filtres. Par commune puis par EPCI, elle a calculé la différence avec les parcs sociaux et privés, consciente néanmoins des limites d’une telle comparaison. En effet, la principale contrainte relève d’une comparabilité limitée entre un parc privé en 2022 et des « logements Pinel » dont la profondeur de données est comprise entre 2014 et 2020. Une autre limite relève de la difficulté de comparer des chiffres dont la méthodologie de calcul diffère. Enfin, une dernière limite tient du caractère déclaratif des déclarations Pinel, ce qui peut donner lieu à des erreurs qui font varier la moyenne à la hausse ou à la baisse. Pour cela, la Cour encourage à ne considérer que les communes ou les EPCI comprenant au moins cinq déclarations.
 
 <!-- p. 23 -->
-<!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 23 -->
 
 ## V - Description de l’interface utilisateurs
 
@@ -478,7 +460,6 @@ Pour permettre une analyse simplifiée des principales variables d’intérêt d
 Source : Cour des comptes
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Cette application permet à l’utilisateur de naviguer à différentes échelles pour localiser géographiquement les logements déclarés sur la déclaration 2044-EB. Les échelles disponibles sont : région, département, EPCI, commune.
 
@@ -497,7 +478,6 @@ livraison d’un immeuble neuf au sens de la TVA Ont ici été considérés comm
 [^11]: 11 Il existe neuf modalités d’acquisition des logements du dispositif Pinel : (1) logement acquis neuf, (2) logement acquis en l’état futur d’achèvement, logement acquis en vue de sa
 
 <!-- p. 25 -->
-<!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 25 -->
 
 ##### Carte n° 2 : interface utilisateur de l’application « Pinel_explore », zoom sur Bordeaux
 

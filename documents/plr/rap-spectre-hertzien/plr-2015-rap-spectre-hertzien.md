@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### GESTION ET VALORISATION DES RESSOURCES TIRÉES DE L’UTILISATION DU SPECTRE HERTZIEN, DES SYSTÈMES ET DES INFRASTRUCTURES DE TÉLÉCOMMUNICATIONS DE L’ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2015 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -135,7 +132,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 hertzien, des systèmes et des infrastructures de télécommunications de Gestion et valorisation des ressources tirées de l’utilisation du spectre RÉCAPITULATION DES CRÉDITS Mission l’État 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -162,7 +158,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -191,7 +186,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PROGRAMME 761 -->
 
 # Désendettement de l'État
 
@@ -207,7 +201,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Désendettement de l'État Programme n° 761 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -220,7 +213,6 @@ Le responsable du programme est le sous-directeur du budget en charge des commun
 En 2015, aucune dépense n’a été réalisée sur ce programme.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 761 13 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -253,7 +245,6 @@ En 2015, aucune dépense n’a été réalisée sur ce programme.
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Désendettement de l'État Programme n° 761 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -278,7 +269,6 @@ En 2015, aucune dépense n’a été réalisée sur ce programme.
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 762 -->
 
 # Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense)
 
@@ -300,7 +290,6 @@ En 2015, aucune dépense n’a été réalisée sur ce programme.
 *
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -321,7 +310,6 @@ Afin de préserver la programmation budgétaire 2015 du programme 146, la loi n�
 Les redevances acquittées en 2015 par les opérateurs de téléphonie mobile pour les fréquences attribuées en 2011 et 2012 ont été constatées à hauteur de 15,7 M€ pour un montant de 23 M€ prévu en loi de finances initiale pour 2015.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 Optimisation de l'usage du spectre hertzien et interception et traitement des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES émissions électromagnétiques (ministère de la défense) Programme n° 762 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -360,7 +348,6 @@ Les redevances acquittées en 2015 par les opérateurs de téléphonie mobile po
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -389,7 +376,6 @@ Les redevances acquittées en 2015 par les opérateurs de téléphonie mobile po
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 Optimisation de l'usage du spectre hertzien et interception et traitement des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES émissions électromagnétiques (ministère de la défense) Programme n° 762 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -410,7 +396,6 @@ Les redevances acquittées en 2015 par les opérateurs de téléphonie mobile po
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -431,7 +416,6 @@ Les redevances acquittées en 2015 par les opérateurs de téléphonie mobile po
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) JUSTIFICATION AU PREMIER EURO Programme n° 762 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -472,7 +456,6 @@ Un amendement au PLF 2015 a majoré de 100 M€ des crédits du programme 762 co
 L’actualisation de la loi de programmation militaire pour les années 2015 à 2019 a substitué l’essentiel des crédits inscrits en 2015 sur le CAS par 2 144 M€ de crédits budgétaires ouverts en loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015. La LFR de 2015 a donc annulé sur le CAS les 2 144 M€ de crédits de paiement prévus au titre des redevances acquittées par les opérateurs de téléphonie mobile pour la bande de fréquence dite des 700 MHz dont l’attribution était prévue en 2015 ainsi que 4 M€ sur les 23 M€ de crédits de paiement prévus au titre des redevances pour les fréquences attribuées en 2011 et 2012.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p022-t161 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -508,7 +491,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) JUSTIFICATION AU PREMIER EURO Programme n° 762 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -525,7 +507,6 @@ Le solde positif de gestion du CAS est donc de 197 231 €.
 Le montant réel des engagements non couverts par des paiements au 31 décembre 2014 était nul (cf. RAP 2014). Le montant inscrit dans le reste à payer au 31 décembre 2014 (- 3 982 769 €) correspond à des avances payées au titre d’engagements de 2013 et qui restaient à percevoir sur le CAS au profit d’opérations du programme 146 « Équipement des forces ». Ces avances ont été récupérées et consommées par le programme 146 au titre de l’exécution 2015 sur les autres opérations de la sous-action « 07-32 – Communiquer – Syracuse III », plus particulièrement sur l’activité « Environnement Syracuse ». Cela vient solder l’emploi du CAS. Le montant réel des engagements non couverts par des paiements au 31 décembre 2015 est donc nul et le montant de 33 386 € devra être corrigé en conséquence, au titre des travaux de fin de gestion postérieurs au RAP 2015.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -562,7 +543,6 @@ Les autorisations d’engagement et les crédits de paiements consommés en 2015
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) JUSTIFICATION AU PREMIER EURO Programme n° 762 25 -->
 
 <!-- tableau id=p025-t194 pages=25 -->
 - **Titre** : ACTION N° 02 Interception et traitement des émissions électromagnétiques
@@ -592,7 +572,6 @@ Les autorisations d’engagement et les crédits de paiements consommés en 2015
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 763 -->
 
 # Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur
 
@@ -607,14 +586,12 @@ Bilan stratégique du rapport annuel de performances 28
 Présentation des crédits et des dépenses fiscales 29
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur Programme n° 763 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
 Didier LALLEMENT Secrétaire général du ministère Responsable du programme n° 763 : Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 Optimisation de l'usage du spectre hertzien et des infrastructures du réseau PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES physique de télécommunications du ministère de l'intérieur Programme n° 763 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -651,7 +628,6 @@ Didier LALLEMENT Secrétaire général du ministère Responsable du programme n�
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur Programme n° 763 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 

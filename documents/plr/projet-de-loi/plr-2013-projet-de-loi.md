@@ -75,12 +75,10 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 5 -->
 
 # EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 7 -->
 
 ## I. LA SITUATION ÉCONOMIQUE
 
@@ -97,7 +95,6 @@ Enfin, au sein des économies émergentes, le ralentissement de l’activité s�
 Dans cet environnement économique de croissance modeste, le commerce mondial n’a crû que modérément en 2013 (+2,8 %), de même que la demande étrangère adressée à la France (+1,8 %).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2. LA SITUATION EN FRANCE
 
@@ -110,7 +107,6 @@ l’inflation. Cette décélération de la masse salariale, conjuguée au moindr
 [^1]: 1 Données trimestrielles corrigées des variations saisonnières et de l’effet des jours ouvrables. 2 Au sens de la comptabilité nationale.
 
 <!-- p. 9 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 9 -->
 
 ## II. LA NETTE AMÉLIORATION DES FINANCES PUBLIQUES EN 2013
 
@@ -131,14 +127,12 @@ Les finances publiques ont connu, en 2013, une amélioration notable dans la con
 Source : INSEE (SEC 95, base 2010) Les mesures adoptées par le Gouvernement et la majorité ont permis, en 2013, une amélioration structurelle des comptes publics de 1,5 % du PIB, soit de l’ordre de 30 milliards d’euros. Un tel rétablissement, qualifié de « considérable » par la Cour des comptes, est effectivement sans précédent depuis 2002. Il traduit la volonté du Gouvernement et de la majorité d’apurer les déséquilibres budgétaires accumulés pendant dix ans.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Ce rétablissement a été principalement porté par une réforme des prélèvements obligatoires qui, en demandant une contribution plus forte aux ménages aisés et aux grandes entreprises, a conduit à un renforcement de la progressivité de notre système fiscal. Le rendement des mesures en recettes est estimé à 1,4 % du PIB en 2013. En dépense, la croissance de la dépense publique en valeur, à 2 %, a été la plus faible depuis 1998. La dépense publique a évolué à un rythme semblable à la croissance de long terme de la richesse nationale. En conséquence, cette progression de la dépense n’a pas conduit à dégrader structurellement les finances publiques. En résumé, le Gouvernement et la majorité ont amplifié, en 2013, l’assainissement des finances publiques en portant l’effort d’amélioration structurelle de 1 % du PIB en 2012 à 1,5 % en 2013, soit de l’ordre de 50 milliards d’euros d’amélioration pérenne de notre situation budgétaire en deux ans. Comme l’illustre le graphique suivant, le déficit structurel est, en en 2013, proche de son plus bas niveau depuis 2002. Les efforts menés depuis le début de la législature ont donc permis de résorber la totalité des déséquilibres budgétaires accumulés entre 2002 et 2012.
 
 Source : DGT N.B. : Hypothèses de croissance potentielle de la LPFP 2012-2017, SEC 95, en base 2010 à partir de 2011. Cette amélioration pérenne des finances publiques ne s’est toutefois pas entièrement traduite par une diminution à due concurrence du déficit public nominal. Le ralentissement économique est venu amputer d’environ 1 % du PIB l’effort mené pour réduire le déficit public. Cet impact sur les comptes publics s’explique principalement par des manques à gagner sur les recettes publiques, dont la dynamique spontanée a été moins importante que celle du PIB. Ces « effets d’élasticité » expliquent, à eux seuls, une dégradation de 0,4 % de PIB du déficit structurel et du déficit nominal. A noter enfin que les mesures ponctuelles et temporaires tendent à améliorer le solde public de 0,1 % du PIB en raison principalement de la disparition de la dépense, constatée en 2012, de recapitalisation de Dexia. Le tableau ci-après récapitule l’ensemble des éléments expliquant la réduction du déficit nominal en 2013 et détaille les différentes composantes expliquant celle du déficit structurel.
 
 <!-- p. 11 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 11 -->
 
 <!-- tableau id=p011-t136 pages=11 -->
 - **Titre** : Les facteurs expliquant la diminution du déficit structurel et du déficit nominal en 2013 (en % du PIB)
@@ -160,7 +154,6 @@ Le solde budgétaire de l’Etat, hors opérations avec le FMI, s’est établi 
 L’amélioration du solde, de plus de 12 milliards d’euros, résulte de l’effet combiné de la maîtrise des dépenses et d’une augmentation des ressources de l’Etat. En dépense, les dépenses sous norme « zéro valeur », qui regroupent les dépenses nettes du budget général, hors charge de la dette et pensions, les prélèvements sur recettes ainsi que le produit des taxes affectées plafonnées, sont inférieures de 144 millions d’euros à l’autorisation délivrée par la loi de finances initiale, pour s’établir à 279,25 milliards d’euros. Les dépenses de personnel hors pensions sont notamment en légère baisse par rapport à 2012. La stricte maîtrise des dépenses pilotables de l’Etat a permis de gager intégralement, par des économies en dépenses, l’augmentation importante du prélèvement sur recettes au profit de l’Union européenne intégrée en cours de débat du PLF pour 2013 à hauteur de 0,8 milliard d’euros, comme le Gouvernement s’y était engagé. L’augmentation additionnelle de ce prélèvement sur recettes en cours de gestion, pour 0,2 milliard d’euros, a également pu être compensée par des économies sur les crédits des ministères. Ce dépassement important du prélèvement sur recettes en faveur de l’Union européenne, d’un montant total de 1,1 milliard d’euros par rapport à la prévision initiale, est l’un des faits marquants de l’exercice 2013.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La maîtrise des dépenses de l’Etat traduit également l’efficacité des principes de gestion responsable des dépenses publiques fixés par la circulaire du 14 janvier 2013 relative aux règles pour une gestion responsable des dépenses publiques 3 :
 
@@ -175,7 +168,6 @@ Les recettes du budget général (nettes des remboursements et dégrèvements et
 [^3]: 3 Parue au JORF du 15 janvier 2013.
 
 <!-- p. 13 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 13 -->
 
 #### 3. DES ÉCARTS A LA PRÉVISION QUI S’EXPLIQUENT D’ABORD PAR LE CONTEXTE MACROÉCONOMIQUE DÉGRADÉ
 
@@ -198,7 +190,6 @@ Si la nette amélioration des finances publiques en 2013 n’est pas contestable
 Le Haut conseil ayant identifié un écart important dans son avis sur le présent projet de loi, la loi organique prévoit que la suite de la procédure de correction est organisée en deux temps. Dans un premier temps, le rapport préalable au débat d’orientation des finances publiques, qui doit être déposé par le Gouvernement avant la fin de la session ordinaire, « présente les mesures de correction envisagées ». Dans un second temps, le Gouvernement « tient compte d’un écart important au plus tard dans le prochain projet de loi de finances de l’année ou de loi de financement de la sécurité sociale de l’année », c’est-à-dire en PLF pour 2015 ou en PLFSS pour 2015.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le Gouvernement a déjà largement anticipé le rattrapage de l’écart constaté en 2013.
 
@@ -215,7 +206,6 @@ La trajectoire de finances publiques définie par le programme de stabilité pr�
 - les comptes de commerce et les comptes d’opérations monétaires (hors FMI) présentent un solde globalement en ligne avec les prévisions.
 
 <!-- p. 15 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 15 -->
 
 ##### SYNTHÈSE DE LA PRÉVISION À L’EXÉCUTION
 
@@ -249,7 +239,6 @@ La trajectoire de finances publiques définie par le programme de stabilité pr�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### RECETTES DU BUDGET GÉNÉRAL DE LA PRÉVISION À L’EXÉCUTION
 
@@ -300,7 +289,6 @@ La trajectoire de finances publiques définie par le programme de stabilité pr�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 17 -->
 
 #### 4. SYNTHÈSE PATRIMONIALE DE L’EXERCICE 2013
 
@@ -329,7 +317,6 @@ Ces établissements en difficulté financière, ont sollicité en 2013, l’inte
 Ces opérations sont retracées dans les engagements hors bilan de l’Etat.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 A l’échelle européenne, l’Etat a poursuivi ses actions d’assistance par deux versements au MES en 2013 et par la participation de la France à l’augmentation de capital de la BEI.
 
@@ -342,7 +329,6 @@ Le MES inauguré officiellement le 8 octobre 2012, s’est définitivement subst
 Le programme « Augmentation de capital de la BEI » a été créé en loi de finances pour 2013 au sein de la mission « Engagements financiers de l’Etat ». Comme prévu par la décision du conseil d’administration de la BEI du 24 juillet 2012, la France a souscrit à son capital avant le 31 mars 2013, à hauteur de 1,6 milliard €, retracé dans le compte d’affectation spéciale «Participations financières de l’Etat ».
 
 <!-- p. 19 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 19 -->
 
 ##### COMPTE DE RÉSULTAT 2013
 
@@ -398,7 +384,6 @@ Le programme « Augmentation de capital de la BEI » a été créé en loi de fi
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 5. ÉLÉMENTS DE SYNTHÈSE SUR LES FINANCES PUBLIQUES
 
@@ -463,7 +448,6 @@ Le programme « Augmentation de capital de la BEI » a été créé en loi de fi
 (1) Dette notifiée Source : Insee, Comptes Nationaux publiés le 15 mai 2014 selon les principes du système européen des comptes 2010
 
 <!-- p. 21 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 21 -->
 
 <!-- tableau id=p021-t102 pages=21 -->
 | III. ÉLÉMENTS D’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE |
@@ -489,7 +473,6 @@ La loi de finances rectificative n° 2013-1279 du 29 décembre 2013 a réajusté
 - la taxe sur la valeur ajoutée brute : - 10,1 milliards €, pour tenir compte de la dégradation du contexte macroéconomique ainsi que d’un effet base dû à la révision à la baisse des recettes de TVA en 2012. Les recettes non fiscales sont pour leur part révisées à la baisse de 0,3 milliard €. Les prélèvements sur recettes sont revus à la hausse de 2 milliards €.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Au total, les prévisions de recettes rectifiées au 31 décembre 2013 ont évolué comme suit :
 
@@ -529,7 +512,6 @@ Au total, les prévisions de recettes rectifiées au 31 décembre 2013 ont évol
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 23 -->
 
 ##### 2- ÉVOLUTION DES CRÉDITS
 
@@ -573,7 +555,6 @@ La loi de finances rectificative n° 2013-1279 du 29 décembre 2013 a procédé 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 2.1 Les ajustements de crédits
 
@@ -602,7 +583,6 @@ Les ouvertures de crédits hors titre 2 (0,3 milliard € d’AE et 0,7 milliard
 Les annulations de crédits de même montant ont gagé ces ouvertures, concernant 14 missions et 31 programmes, principalement les missions « Défense, Écologie, développement et aménagement durables » et « Recherche et enseignement supérieur ». Ces annulations ont principalement concerné des crédits mis en réserve en début de gestion.
 
 <!-- p. 25 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 25 -->
 
 ##### 3- EVOLUTION DES SOLDES
 
@@ -640,7 +620,6 @@ Aux mesures législatives exposées précédemment se sont ajoutées des mesures
 Ces mesures ne modifient pas le montant net des crédits de l’ensemble du budget général, mais seulement leur ventilation entre les ministères ou à l’intérieur d’un même ministère. C’est le cas, notamment, des transferts, des répartitions de dotation globale et des virements.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 2. LES MODIFICATIONS AFFECTANT- EN AUGMENTATION OU EN DIMINUTION - LE VOLUME DES CRÉDITS
 
@@ -651,12 +630,10 @@ Sont venus accroître les dotations, les crédits reportés de 2012 à 2013, les
 Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’annulations de crédits. Aucune ouverture de crédits n’est constatée sur le budget général. Les annulations de crédits s’élèvent pour leur part à 8 420 millions € en AE et à 2 135 millions € en CP. S’agissant des budgets annexes, les ouvertures concernent les augmentations du fonds de roulement : 26,7 millions € pour le budget annexe des publications officielles et information administrative et 56,4 millions € pour le budget annexe du contrôle et exploitation aériens. En ce qui concerne les comptes spéciaux, une autorisation de découvert complémentaire de 8 470 millions € est demandée sur le FMI, compte doté « pour mémoire » en loi de finances initiale.
 
 <!-- p. 27 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 27 -->
 
 Le tableau des pages suivantes suit récapitule les modifications apportées aux lois de finances initiale et rectificative par les mesures réglementaires et la loi de règlement. Le détail de ces mouvements ventilé entre le titre 2 « Dépenses de personnel » et les autres titres « Autres dépenses » est développé dans les annexes jointes à la loi de règlement conformément au 2° de l’article 54 de la LOLF.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p028-t137 pages=28 -->
 - **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
@@ -694,7 +671,6 @@ Le tableau des pages suivantes suit récapitule les modifications apportées aux
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 29 -->
 
 ##### RECTIFICATIVE PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
 
@@ -720,7 +696,6 @@ Le tableau des pages suivantes suit récapitule les modifications apportées aux
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2. ANALYSE DE L’EXÉCUTION A - LE DÉFICIT BUDGÉTAIRE 2013 S’AMÉLIORE TRÈS SENSIBLEMENT EN UN AN,
 
@@ -760,7 +735,6 @@ Cette évolution recouvre :
 (1) Recettes nettes des remboursements et des dégrèvements (2) IR net = IR brut - remboursements et dégrèvements d'IR et restitutions relatives à la prime pour l'emploi (PPE) (3) Hors CSB
 
 <!-- p. 31 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 31 -->
 
 L'impôt sur le revenu net varie de 59,5 milliards € en 2012 à 67 milliards € en 2013, soit une augmentation de 12,6 % en raison principalement des mesures fiscales prises au titre de l’année 2013.
 
@@ -783,7 +757,6 @@ Les recettes non fiscales s’élèvent à 13,7 milliards €, inférieures de 0
 - les produits des participations de l’État dans les entreprises non financières et les établissements publics non financiers : 4,2 milliards € contre 3,2 milliards € en 2012. Cette évolution s’explique principalement par la hausse de 1,3 milliard € des dividendes de GDF Suez, versés sous forme de titres l’année passée. Les versements de EDF (1,8 milliard €) sont pour leur part de montant équivalent à ceux de 2012. Les produits du domaine de l’État s’établissent à 1,8 milliard € après 3,2 milliards € en 2012. Cette diminution provient d’une recette exceptionnelle de 1,3 milliard € en 2012 enregistrée sur la ligne « redevances d’usage des fréquences radioélectriques » relative à la procédure d’attribution d’autorisations pour l’utilisation de fréquences de la bande 800 MHz dite « 4G ». Le paiement par les administrations de leurs loyers budgétaires (1,1 milliard € en 2013), que l’on retrouve également en dépense est le poste le plus important des produits du domaine de l’Etat. Les produits de la vente de biens et services s’élèvent à 1,1 milliard € en 2013, stables par rapport à 2012. Les remboursements et intérêts des prêts, avances et autres immobilisations financières s’élèvent en 2013 à 0,5 milliard € après 0,7 milliard € en 2012. Pour 2013, ce poste enregistre essentiellement des intérêts sur prêts à des banques ou à des États étrangers (0,2 milliard €), ainsi que des intérêts sur des avances remboursables (0,1 milliard €). Le produit des amendes, sanctions, pénalités et frais de poursuites est de 1,1 milliard € après 1,3 milliard € en 2012. Depuis 2011, les recettes de la ligne correspondant aux amendes forfaitaires de police de la circulation (0,4 milliard €) proviennent du versement du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers ». S’agissant des « autres amendes et condamnations pécuniaires », leur produit s’élève à 0,3 milliard € comme en 2012. En raison de la mise en place depuis le 1er janvier 2011 du CAS « Contrôle de la circulation et du stationnement routiers », le produit des amendes forfaitaires majorées n’est plus enregistré sur cette ligne.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le poste « Divers » s’élève à 2,9 milliards € (3,2 milliards € en 2012) et comprend notamment :
 
@@ -806,7 +779,6 @@ L’analyse en pourcentage de l’exécution totale des dépenses du budget gén
 ##### DÉPENSES DU BUDGET GÉNÉRAL PAR MISSION (HORS R&D)
 
 <!-- p. 33 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 33 -->
 
 ##### DÉPENSES DU BUDGET GÉNÉRAL PAR TITRE (Y COMPRIS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS, HORS DEPENSES EXCEPTIONNELLES ET HORS R&D)
 
@@ -833,7 +805,6 @@ Le montant des dépenses de fonctionnement hors R&D et dépenses exceptionnelles
 La charge de la dette de l’État (titre 4) atteint 44,9 milliards € en 2013, en diminution de 1,4 milliard € par rapport à 2012 (46,3 milliards €). Cette baisse significative tient au faible niveau de l’inflation et des taux d’intérêt. Les taux moyens à l’émission n’ont en effet jamais été aussi bas qu’en 2013 (0,06 % pour les titres à court terme et 1,54 % pour les titres à moyen/long terme à taux fixe), preuve de la confiance des investisseurs dans la stratégie économique et financière du gouvernement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les dépenses d’investissement (titre 5) diminuent de 9,5 %, s’établissant en 2013 à 10 milliards € après 11 milliards € en 2012. Elles sont constituées pour la quasi totalité (8,5 milliards €) par des dépenses pour immobilisations corporelles de l’État.
 
@@ -872,7 +843,6 @@ La variation du solde des CAS résulte des évolutions suivantes :
 - le solde du CAS « Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’Etat» s’élève à - 1,1 milliard € en 2013, soit une diminution de 1,3 milliard € par rapport à 2012, principalement expliquée par la perception exceptionnelle, en 2012, de 1,3 milliard € de recettes au titre de l’attribution d’autorisations d’utilisation de fréquences dans la bande 800 MHz (« dites 4G »).
 
 <!-- p. 35 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 35 -->
 
 Les comptes de commerce présentent un solde excédentaire de 0,1 milliard € en 2013 comme en 2012.
 
@@ -885,7 +855,6 @@ Les comptes d’opérations monétaires sont en déficit de 0,4 milliard € imp
 (En millions €)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### D - LES BUDGETS ANNEXES
 
@@ -902,7 +871,6 @@ S’agissant de la mission « Contrôle et exploitation aériens », l’exercic
 Le plafond des autorisations d’emplois en loi de finances initiale pour 2013 s’établissait à 1 914 921 équivalents temps plein travaillés (ETPT), y compris les budgets annexes. La consommation d’emplois constatée au cours de l’année 2013 s’établit à 1 883 713 ETPT y compris les budgets annexes. Elle est inférieure de 31 207 ETPT au maximum autorisé par la loi de finances initiale et en diminution de 25 026 ETPT par rapport à la consommation constatée en 2012.
 
 <!-- p. 37 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 37 -->
 
 La diminution des effectifs par rapport à 2012 s’explique :
 
@@ -913,7 +881,6 @@ La diminution des effectifs par rapport à 2012 s’explique :
 - par des corrections techniques à hauteur de 2 938 ETPT. Celles-ci n’ont pas d’impact sur les effectifs. Par ailleurs, tous les ministères ont respecté leur plafond d’emplois. L’écart entre la consommation des emplois et le plafond d’emplois autorisé par le Parlement est analysé de manière détaillée, programme par programme, dans les rapports annuels de performances.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## IV. LA SITUATION PATRIMONIALE
 
@@ -972,7 +939,6 @@ immobilisations corporelles et incorporelles immobilisations financières autres
 [^152]: 152 470
 
 <!-- p. 39 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 39 -->
 
 #### 2. LE COMPTE DE RÉSULTAT
 
@@ -1005,7 +971,6 @@ Les produits régaliens nets sont composés essentiellement par des produits fis
 -le produit net de l’impôt sur les sociétés atteint 42 milliards € au lieu de 37,7 milliards € en 2012 soit une augmentation de 4,3 milliards €.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### ÉVOLUTION DE LA STRUCTURE DU COMPTE DE RÉSULTAT (En millions €)
 
@@ -1050,7 +1015,6 @@ RÉSULTAT CHARGES NETTES PRODUITS RÉGALIENS NETS
 charges de fonctionnement nettes charges d'intervention nettes charges financières nettes produits régaliens nets résultat
 
 <!-- p. 41 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 41 -->
 
 DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOÛT 2001 La loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques et la loi organique n° 2013-906 du 11 octobre 2013 relative à la transparence de la vie publique ont modifié les dispositions de la loi organique relative aux lois de finances du 1er août 2001 en ce qu’elles concernent la loi de règlement dans ses articles 37 et 54. Articles du projet de loi : Conformément à l’article 37 modifié de la loi organique relative aux lois de finances du 1er août 2001, la loi de règlement :
 
@@ -1073,7 +1037,6 @@ V – […] peut également comporter toutes dispositions relatives à l’infor
 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et comportant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le cas échéant, l’origine des dépassements de crédits exceptionnellement constatés pour cause de force majeure ; c) la gestion des autorisations d’emplois, en précisant, d’une part, la répartition des emplois effectifs selon les modalités prévues au e du 5° de l’article 51, ainsi que les coûts correspondants et, d’autre part, les mesures justifiant la variation du nombre des emplois présentés selon les mêmes modalités ainsi que les coûts associés à ces mesures ; d) La présentation des emplois effectivement rémunérés par les organismes bénéficiaires d'une subvention pour charges de service public prévue au II de l'article 5 ; e) Le montant des dépenses fiscales ;
 
@@ -1086,12 +1049,10 @@ V – […] peut également comporter toutes dispositions relatives à l’infor
 9 – La liste des subventions versées sur proposition du Parlement au moyen de crédits ouverts dans les lois de finances afférentes à l’année concernée. Conformément à l'article 11 de la loi organique n° 2013-906 du 11 octobre 2013 précitée relative à la transparence de la vie publique, cette liste présente, pour chaque département, collectivité d’outre-mer et pour la Nouvelle-Calédonie : a) l’ensemble des subventions pour travaux divers d’intérêt local versées à partir de programmes relevant du ministère de l’Intérieur ; b) l’ensemble des subventions versées à des associations. Elle indique, pour chaque subvention, le nom du bénéficiaire, le montant versé, la nature du projet financé, le programme concerné et le nom du membre du Parlement, du groupe politique ou de la présidence de l’assemblée qui a proposé la subvention.
 
 <!-- p. 43 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 43 -->
 
 # ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 45 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 45 -->
 
 # PROJET DE LOI
 
@@ -1110,7 +1071,6 @@ V – […] peut également comporter toutes dispositions relatives à l’infor
 Le présent projet de loi de règlement du budget et d’approbation des comptes de l’année 2013, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre des finances et des comptes publics et le secrétaire d’État, chargé du budget qui seront chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 47 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 47 -->
 
 #### Article liminaire :
 
@@ -1136,7 +1096,6 @@ Le solde structurel et le solde effectif de l’ensemble des administrations pub
 Exposé des motifs : Conformément à l’article 8 de la loi organique n°2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques, qui dispose que « la loi de règlement comprend un article liminaire présentant un tableau de synthèse retraçant le solde structurel et le solde effectif de l’ensemble des administrations publiques résultant de l’exécution de l’année à laquelle elle se rapporte », le présent article présente le résultat des administrations publiques au sens de la comptabilité nationale, ainsi que les écarts de ces résultats avec ceux prévus par la loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017 (ci-après « LPFP »). En 2013, le solde public s’est amélioré de 0,6 point de produit intérieur brut (PIB) (-4,3 % après -4,9 % en 2012) malgré une faible progression de l’activité (croissance de 0,3 %). Ce redressement est le résultat d’un important ajustement structurel (+1,1 point de PIB) qui contrebalance les effets d’un contexte économique très défavorable qui a induit un creusement de 0,6 point de PIB du déficit conjoncturel. Les évènements ponctuels et temporaires ont contribué à hauteur de 0,1 point de PIB à l’amélioration du solde public.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 L’ajustement structurel, qui correspond à la variation du solde structurel, est inférieur en 2013 de 0,9 point de PIB à l’ajustement prévu par la LPFP (1,1 point contre 2,0 points de PIB prévus par la LPFP). Cet écart est la résultante d’un écart sur l’effort dit structurel et d’une composante non discrétionnaire (moindre élasticité des recettes à la croissance, interprétée comptablement comme un moindre effort « structurel ») : (i) l’effort dit structurel, qui s’élève à 1,5 point de PIB, reste « considérable » selon les mots de la Cour de comptes, mais est inférieur de 0,4 point à l’effort prévu au moment de la LPFP. Ce dernier écart s’explique, d’une part, par une révision à la baisse de 0,15 point du rendement des mesures nouvelles et d’autre part par un effort en dépense comptablement moindre que celui inscrit en LPFP, principalement imputable à la forte révision à la baisse du déflateur du PIB (de +1,8% à +0,8% soit -0,5 point sur le solde), donc lui aussi de nature conjoncturelle, alors même que la dépense en valeur a été pleinement maîtrisée et a été moins dynamique que prévu au moment de la LPFP (+0,2 point sur le solde). (ii) Par ailleurs, du fait d’une conjoncture défavorable aux recettes, la dynamique spontanée des recettes à croissance donnée (élasticité) a été plus faible qu’anticipé, ce qui a induit une détérioration de 0,5 point de PIB de la composante non discrétionnaire de la variation du solde structurel. Au final, le solde structurel des administrations publiques pour 2013 s’élève à –3,1 % du PIB, contre -1,6 % prévu par la LPFP. Le solde structurel de l’année 2013 présente ainsi un écart de -1,5 point par rapport aux orientations pluriannuelles de solde structurel définies dans la LPFP dont un effet base de -0,6 point de PIB en lien avec l’écart portant en 2012. La méthodologie utilisée pour estimer le solde structurel est celle explicitée dans la LPFP. Conformément aux dispositions de l’article 23, I de la loi organique précitée, la croissance du PIB potentiel retenue pour 2013 est celle qui figure dans le rapport annexé à la loi de programmation des finances publiques, soit 1,4 %. Son estimation est détaillée dans le rapport annexé à la LPFP. Les calculs du présent article sont effectués sur la base du solde 2013 des administrations publiques, publié par l’Insee le 15 mai 2014. Ce solde a été calculé selon les principes du SEC 95, c’est-à-dire le même système de comptabilité nationale que celui qui a servi à l’élaboration de la LPFP et non en SEC 2010 comme l’essentiel des publications du 15 mai (l’Insee a publié une note méthodologique expliquant ces écarts :
 
@@ -1160,7 +1119,6 @@ Concernant l’Etat, le besoin de financement de 3,3% du PIB correspond à un so
 Les données détaillées ci-dessus sont extraites de la notification du compte de l’année 2013 par l’Insee le 31 mars 2014 (données qui sont restées inchangées dans les comptes du 15 mai en SEC 95).
 
 <!-- p. 49 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 49 -->
 
 #### Article 1er
 
@@ -1215,12 +1173,10 @@ I – Le résultat budgétaire de l’État en 2013, hors opérations avec le Fo
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Le I de l’article 37 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances dispose que « la loi de règlement arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle ». Les résultats définitifs de l’exécution de la loi de finances de l’année 2013 présentés dans le présent article sont à rapprocher de l’article 61 de la loi de finances initiale « Dispositions relatives à l’équilibre des ressources et des charges ».
 
 <!-- p. 51 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 51 -->
 
 #### Article 2
 
@@ -1253,14 +1209,12 @@ Le montant définitif des ressources et des charges de trésorerie ayant concour
 Exposé des motifs : Conformément au II de l’article 37 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la loi de règlement arrête le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année, présenté dans un tableau de financement. Tel est l’objet du présent article. Le tableau de financement évalue le besoin de financement de l’État et les ressources mobilisées pour y répondre. Il retrace les flux de trésorerie ayant concouru à l'équilibre financier de l'État et non son équilibre comptable tel qu'il ressort de la comptabilité générale et budgétaire de l'État. Il est précisé que la variation du solde du compte du Trésor comprend à la fois la variation des disponibilités du Trésor à la Banque de France et la variation du montant des placements de trésorerie à court terme de l’Etat. Le besoin de financement de l’État s’établit in fine à 186,3 milliards € en 2013. Les amortissements de titres d’État à moyen et long terme se sont élevées à 106,7 milliards € et l’impact en trésorerie du solde de la gestion, tel que mesuré dans le tableau de financement, a atteint 73,3 milliards €. Sur le total de 6,1 milliards € de dettes reprises remboursées en 2013, 4,5 milliards € correspondent à la dette résiduelle de l’établissement public de financement et de restructuration (EPFR), dette dont la reprise a été autorisée par la loi de finances rectificative du 29 décembre 2013 et qui a été remboursée le 31 décembre 2013.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Les ressources de financement comprennent, en premier lieu, 168,8 milliards € d’émissions de titres à moyen et long terme, nettes des rachats. Ce montant est conforme à la prévision de la loi de finances initiale, à deux ajustements près liés à la révision à la baisse du volume d’amortissements de dette à moyen et long terme (- 1 milliard € au titre des rachats de la fin de l’année 2012 non pris en compte en LFI ;
 
 - 0,2 milliard € au titre de l’indexation moins élevée que prévu du capital de l’OAT indexée remboursée le 25 juillet 2013). L’encours des titres à court terme (BTF) a augmenté en 2013, ce qui a généré une ressource nette en trésorerie de 7,2 milliards €. La variation du compte du Trésor a constitué une ressource de financement pour 7,9 milliards € en 2013, à laquelle se sont ajoutés 6,0 milliards € de primes nettes enregistrées lors des émissions de titres à moyen et long terme (ce montant constitue l’essentiel des 7,7 milliards de la ligne «Autres ressources de trésorerie»). L’encours des dépôts des correspondants a diminué de 5,3 milliards € en 2013. Enfin, la variation nette, appréciée en fin d’année, de la dette négociable de l’État d’une durée supérieure à un an s’établit à 62,1 milliards € en 2013, soit un niveau conforme au plafond fixé par la loi de finances initiale et maintenu inchangé dans la loi de finances rectificative du 29 décembre 2013.
 
 <!-- p. 53 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 53 -->
 
 #### Article 3
 
@@ -1320,7 +1274,6 @@ Charges nettes
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p054-t133 pages=54 -->
 - **Titre** : Produits régaliens nets
@@ -1365,7 +1318,6 @@ II. – Le résultat comptable de l’exercice 2013 est affecté au bilan à la 
 3
 
 <!-- p. 55 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 55 -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -1430,7 +1382,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2013 est appr
 6
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Conformément au III de l’article 37 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la loi de règlement approuve le compte de résultat de l’exercice établi à partir des ressources et des charges constatées dans les conditions prévues à l’article 30. Elle affecte au bilan le résultat comptable de l’exercice et approuve le bilan après affectation ainsi que l’annexe. La présentation du compte de résultat qui regroupe la totalité des charges et des produits d’un exercice comptable est scindée en trois tableaux :
 
@@ -1445,7 +1396,6 @@ Exposé des motifs : Conformément au III de l’article 37 de la loi organique 
 - le passif constitué des obligations à l’égard des tiers qui existent à la date de clôture : dettes financières, dettes non financières, provisions pour risques et charges, trésorerie passive. En outre, le tableau de la situation nette présente deux particularités. Il isole le poste « trésorerie » à l’actif et au passif et il comporte un poste « situation nette » qui ne peut pas être rapproché des capitaux propres d’une entreprise puisqu’il ne comporte ni capital initial ni équivalent de ce dernier. Le compte de résultat et le bilan font l’objet d’analyses détaillées dans le compte général de l’État annexé à la présente loi, et dans le rapport de présentation qui l’accompagne. Le compte général de l’État, défini au 7° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, comprend des états financiers dont les données antérieures sont retraitées des changements de méthodes comptables et de corrections d’erreurs intervenus pendant l’exercice afin d’assurer leur comparabilité.
 
 <!-- p. 57 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 57 -->
 
 #### Article 4
 
@@ -1566,10 +1516,8 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- p. 61 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 61 -->
 
 <!-- tableau id=p061-t106 pages=61 -->
 | Désignation des missions et des programmes | + | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées (en euros) |
@@ -1609,7 +1557,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p062-t106 pages=62-65 -->
 | Désignation des missions et des programmes | + | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
@@ -1725,17 +1672,14 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 65 -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Les mouvements de crédits afférents à la fongibilité asymétrique sont désormais intégrés depuis 2008 dans les mouvements de crédits de l’année (le détail de ces mouvements, ventilés entre titre de personnel et autres titres, est développé dans l’annexe « Développement des crédits ouverts et des dépenses constatées au budget général » jointe à la présente loi, conformément au 2° de l’article 54 de loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances). Dès lors, les montants d’ouvertures et d’annulations complémentaires présentés en loi de règlement sont « nettés » des mouvements liés à la fongibilité asymétrique. Il est rappelé que ces mouvements consistent en une annulation sur le titre 2 (dépenses de personnel) et une ouverture sur les autres titres (autres dépenses). Aucune ouverture de crédit complémentaire n’est constatée à l’exception d’un dépassement de centimes (0,52 € en crédits de paiement) qui s’explique par le fait que les dépenses sont arrêtées en centimes tandis que les crédits le sont en euros.
 
 La présente loi contient des données relatives aux autorisations d'engagement consommées durant l'année qui peuvent différer à la marge avec celles contenues dans les rapports annuels de performances. Ces derniers, en raison du temps nécessaire à leur confection, se basent en effet sur des données d’exécution qui peuvent, s’agissant uniquement des autorisations d’engagement, encore varier très faiblement en raison des derniers travaux techniques de bascule des engagements.
 
 <!-- p. 67 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 67 -->
 
 #### Article 5
 
@@ -1788,7 +1732,6 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2013 sont
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : L’origine des ouvertures complémentaires par programme est détaillée ci-dessous. En ce qui concerne les budgets annexes et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
@@ -1805,7 +1748,6 @@ Exposé des motifs : L’origine des ouvertures complémentaires par programme e
 Les ouvertures et annulations de crédits complémentaires liées à la fongibilité entre titres ne sont pas présentées dans le présent article. Ces mouvements apparaissent dans les comptes des budgets annexes développés dans l’annexe « Comptes des recettes et des dépenses des budgets annexes ».
 
 <!-- p. 69 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 69 -->
 
 #### Article 6
 
@@ -1851,7 +1793,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 2
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p070-t106 pages=70-71 -->
 | Désignation des comptes spéciaux | + | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
@@ -1908,7 +1849,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 71 -->
 
 II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 2014 sont arrêtés, au 31 décembre 2013, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -1936,7 +1876,6 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p072-t103 pages=72 -->
 | Désignation des comptes spéciaux › Financement des aides aux collectivités pour l'électrification rurale - Électrification rurale - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d'utilité publique et intempéries Financement national du développement et de la modernisation de l'apprentissage - Péréquation entre régions et compensation au titre du transfert du versement de l'indemnité compensatrice forfaitaire - Contractualisation pour le développement et la modernisation de l'apprentissage - Incitations financières en direction des entreprises respectant les quotas en alternance Gestion du patrimoine immobilier de l'État - Contribution au désendettement de l'État - Contributions aux dépenses immobilières Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l'Etat - Désendettement de l'État - Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) - Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur Participation de la France au désendettement de la Grèce - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre - Rétrocessions de trop-perçus à la Banque de France Participations financières de l'État - Opérations en capital intéressant les participations financières de l'État - Désendettement de l'État et d'établissements publics de l'État Pensions - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité - Ouvriers des établissements industriels de l'État - Pensions militaires d'invalidité et des victimes de guerre et autres pensions Services nationaux de transport conventionnés de voyageurs - Exploitation des services nationaux de transport conventionnés - Matériel roulant des services nationaux de transport conventionnés | Opérations de l'année (en euros) › Dépenses › 347 744 929,50 346 352 133,08 1 392 796,42 813 707 288,21 450 000 000,00 355 647 209,00 8 060 079,21 570 454 422,45 76 106 405,02 494 348 017,43 1 066 243 429,09 1 066 243 429,09 599 000 000,00 599 000 000,00 9 871 822 759,48 9 871 822 759,48 55 602 377 187,00 51 335 497 818,57 1 898 495 043,34 2 368 384 325,09 312 044 803,00 204 444 803,00 107 600 000,00 | Opérations de l'année (en euros) › Recettes › 374 318 725,56 675 742 003,39 406 382 568,57 11 980,08 1 005 600 000,00 11 091 661 451,42 55 812 453 843,33 325 019 115,00 | Ouvertures de crédits complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations de crédits non consommés et non reportés › 1 007 608,50 0,92 1 007 607,58 45 212 379,79 43 212 380,00 1 999 999,79 207 605 530,90 12 529 121,98 195 076 408,92 627 950,91 627 950,91 148 829 548,52 148 829 548,52 4,00 1,43 1,66 0,91 |
@@ -1945,7 +1884,6 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 73 -->
 
 <!-- tableau id=p073-t103 pages=73 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
@@ -1984,7 +1922,6 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p074-t100 pages=74 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement › Majorations du découvert (en euros) |
@@ -2056,7 +1993,6 @@ III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 201
 6
 
 <!-- p. 75 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 75 -->
 
 IV. Les soldes arrêtés au III sont reportés à la gestion 2014 à l’exception :
 
@@ -2090,12 +2026,10 @@ Le solde débiteur non reporté relatif aux comptes de concours financiers s’�
 - 289 423 948,62 € concernant le compte « Avances aux collectivités territoriales » au titre de l’abandon de créance détenue sur la Nouvelle-Calédonie autorisé par l’article 91 de la loi de finances rectificative pour 2013. Le solde débiteur de 2 658 871,31 € concernant le compte de commerce « Lancement de certains matériels aéronautiques et de certains matériels d’armement complexes» correspond à des pertes sur avances remboursables sous conditions et à des admissions en non valeur. Enfin, le solde débiteur de 8 320 438,98 € concernant le compte d’opérations monétaires « Pertes et bénéfices de change » n’est pas repris en balance d’entrée 2014. Il est soldé au 31 décembre de chaque année en application de l’article 20 de la loi n°49-310 du 8 mars 1949 relative aux comptes spéciaux du Trésor.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Par ailleurs, en ce qui concerne les comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
 <!-- p. 77 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 77 -->
 
 #### Article 7
 
@@ -2120,7 +2054,6 @@ En 2012, faute de recettes significatives (415 821,84 € en 2012), aucune dépe
 Conformément au 4° du IV de l’article 37 de la loi organique relative aux lois de finances, le présent article arrête le solde créditeur du compte d’affectation spéciale intitulé : « Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique » à un montant de 415 821,84 € apuré par la présente loi.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 #### Article 8
 
@@ -2151,7 +2084,6 @@ En conséquence, le compte de commerce « Gestion des actifs carbone de l’Éta
 Conformément au 4° du IV de l’article 37 de la loi organique relative aux lois de finances, le présent article arrête le solde débiteur du compte de commerce « Gestion des actifs carbone de l’Etat » à un montant de 200 101 888,16 € apuré par la présente loi.
 
 <!-- p. 79 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 79 -->
 
 Fait à Paris, le 28 mai 2014
 

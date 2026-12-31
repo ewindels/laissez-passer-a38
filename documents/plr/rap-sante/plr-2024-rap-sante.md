@@ -139,7 +139,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Santé
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -154,7 +153,6 @@ Le programme 204 « Prévention, sécurité sanitaire et offre de soins » contr
 La prévention et l’éducation pour la santé sont également au cœur des politiques publiques portées par le programme. Leur efficacité est mesurée à moyen, voire à long terme mais aussi à court terme. C’est pourquoi, les indicateurs réunis sous l’objectif « Améliorer l’état de santé de la population et réduire les inégalités territoriales et sociales de santé » permettent notamment de mesurer l’efficacité de la politique de prévention sur des sujets de prévention primaire : lutte contre les addictions, entendues sur un spectre élargi, extension de la couverture vaccinale qui constitue une priorité, mais également de prévention secondaire avec les dépistages des cancers. Pour les années couvertes par la crise, la pandémie de Covid-19 a eu un impact sur certains indicateurs de santé, notamment l’espérance de vie qui est désormais repartie à la hausse.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 Les agences sanitaires nationales apportent leur concours à la réalisation des objectifs de santé publique. C’est le cas de l’Institut national du cancer (INCa), agence d’expertise sanitaire et scientifique en cancérologie de l’État, chargée de coordonner les actions de lutte contre le cancer et de l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES), agence d’expertise scientifique qui assure la surveillance et l’évaluation des risques sanitaires. A ce titre, le programme 204 leur verse une subvention pour charges de service public. Pour mémoire, les autres agences sanitaires œuvrant sur le périmètre sont financées par le sixième sous-objectif de l’Ondam, dans le cadre de la loi de financement de la Sécurité sociale (Santé publique France, Agence de la biomédecine, Agence Nationale de Sécurité du médicament et des produits de santé, Établissement Français du Sang).
 
@@ -171,7 +169,6 @@ Le pilotage stratégique des agences nationales par la DGS s’exerce notamment 
 Par ailleurs, le comité des Directeurs généraux adjoints (DGA) des agences sanitaires vient renforcer le niveau d’efficience du système d’agences. Cette instance de dialogue et de réflexion permet d’aborder des problématiques communes à ces dernières notamment en termes de fonctionnement, de partager des bonnes pratiques et des projets permettant de créer ou consolider des synergies entre elles ou encore d’initier des réflexions sur des sujets d’intérêt commun comme par exemple la sécurité des systèmes d’information, ou la maîtrise des risques.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 Le Contrat d’objectifs et de performance (COP) est par ailleurs l’outil de pilotage des agences et identifie les enjeux principaux dans une trajectoire pluriannuelle. Les COP de l’INCa et de l’ANSèS inscrivent dans leurs objectifs une dimension prévention et sécurité sanitaire. Un dispositif de suivi, assorti d’indicateurs permet de mesurer le niveau de mise en œuvre et d’assurer son évaluation. Le COP 2021-2025 de l’INCa s’inscrit dans le cadre de la mise en œuvre de la stratégie décennale de lutte contre le cancer 2021-2030. Pour sa part, l’ANSèS dispose d’un nouveau COP 2023-2027 dont les orientations confortent les missions fondamentales de l’Agence et portent les évolutions à engager pour répondre à de nouveaux enjeux, dans un contexte national mais aussi mondial marqué par les crises sanitaires et autres, et les transformations de la société et de l’environnement - dérèglement climatique, dégradation de la biodiversité notamment, émergence de nouveaux risques.
 
@@ -212,7 +209,6 @@ L’enquête EU-SILC/SRCV ne couvre pas les personnes placées dans des institut
 Début 2021, l’état de santé psychique des actifs s’était fortement dégradé, avec un doublement du risque dépressif et une forte détérioration de la santé perçue (Ils étaient 30 % à déclarer un état de santé altéré en janvier 2021, contre 25 % dans l’édition 2019 de l’enquête Conditions de travail de la DARES), et ce d’autant plus que leurs conditions de travail ont été impactées par la crise sanitaire. Cette dégradation s’est poursuivie en 2022 au sortir de la crise de la Covid-19 avec une baisse de près de 3 points dans le pourcentage de la population qui déclare être en bonne ou très bonne santé (67,9 % en 2021 versus 65,1 % en 2022). En 2023, cette proportion reste stable par rapport à l’année précédente avec 64,9 % des personnes âgées de 16 ans ou plus que si déclare en bonne ou très bonne santé.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### Indicateur 1.2 : Espérance de vie en bonne santé
 
@@ -252,12 +248,10 @@ Cet indicateur est basé sur des données auto-déclarées et est donc, dans une
 L’espérance de vie en bonne santé reflète d’une certaine manière la performance d’un système de santé notamment dans sa capacité à maintenir la population en dehors de la maladie et des incapacités. Entre 2008 et 2023, l’espérance de vie sans incapacité à 65 ans a augmenté de 2 ans pour les femmes et de près de 1 an et 10 mois pour les hommes, soit en moyenne 1,6 mois et 1,4 mois par an respectivement. Ces évolutions traduisent le recul de l’âge à partir duquel apparaissent les maladies chroniques liées au vieillissement et limitant les personnes dans leur vie quotidienne. Elles peuvent aussi indiquer que lorsque ces problèmes de santé surviennent, ils peuvent n’affecter les personnes que temporairement, ou pour des périodes plus courtes, grâce à l’amélioration de leur prise en charge.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 Depuis 2008, l’espérance de vie sans incapacité à la naissance des femmes a diminué de près de 4 mois et celle des hommes a augmenté de près de 10 mois. Contrairement aux indicateurs à 65 ans, l’espérance de vie sans incapacité à la naissance n’a pas cru sur cette période plus vite que l’espérance de vie. Sur l’ensemble de la période, la part des années vécues sans incapacité dans l’espérance de vie a tendance à stagner, pour les hommes comme pour les femmes. Si l’espérance de vie à la naissance et, plus encore, à 65 ans est en France parmi les plus élevées des pays de l’OCDE, il n’en n’est pas de même de l’espérance de vie en bonne santé. Nous vieillissons souvent avec une, voire des, pathologies chroniques en France et nous affichons aussi un nombre de décès prématurés évitables trop important. On estime ainsi à 109/100 000 habitants le nombre de décès évitables chaque année par de la prévention et à 51/100 000 habitants le nombre de décès évitables chaque année par un meilleur accès aux soins (OCDE panorama de la santé – données 2021). En matière de prévention, cela reflète notamment les prévalences du tabagisme, de la consommation d’alcool à risque, et de la sédentarité, encore trop élevées en France.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -295,7 +289,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -337,7 +330,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -387,7 +379,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 204 : Prévention, sécurité sanitaire et offre de soins
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -410,7 +401,6 @@ La Stratégie nationale de santé (SNS) 2018-2022 soulignait la nécessité de p
 Pour 2024, outre le suivi des différents appels à projets de recherche, l’essentiel de l’activité de recherche a consisté à coordonner et suivre les différents projets de recherche en priorité sur les déterminants comportementaux et environnementaux de la santé (Institut pour la recherche en santé publique, IReSP) et les maladies infectieuses émergentes (Agence nationale de recherche sur le sida et les hépatites virales – Maladies infectieuses émergentes, ANRS-MIE). Par ailleurs, la 2e édition du Prix de thèse en santé publique a été organisé par la DGS en 2024 et sera reconduit pour une 3e édition en 2025. L’année 2024 a été aussi l’occasion de relancer les travaux sur les modalités d’organisation de la recherche en temps de crise dans la suite des expériences vécues lors de la gestion de la crise Covid. Ces travaux organisationnels ont été menés dans différents cadres au sein de la stratégie d’accélération MIE (Maladies infectieuses émergentes et Menaces nucléaires, radiologiques, biologiques et chimiques), de l’ANRS-MIE et fait l’objet plus récemment d’une montée en puissance du Centre de crise sanitaire sur ces questions.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 ##### 3. Améliorer la préparation et la gestion des crises sanitaires
 
@@ -425,7 +415,6 @@ Une attention particulière a été également été portée à la consolidation
 Dans un contexte de tensions sur le système de santé, en particulier sur les ressources humaines, la démarche de territorialisation de l’organisation des soins et des parcours s’appuyant sur le décloisonnement des acteurs revêt une importance majeure. Cette approche se concrétise notamment par le déploiement du Service d’accès aux soins (SAS) qui, après une phase pilote conduite dans 22 territoires, couvre désormais la quasi-totalité de la population afin de répondre aux besoins de soins non programmés. De même, le renforcement des dispositifs d’exercice coordonné, tels que les Communautés professionnelles territoriales de santé (CPTS), dont plus de 800 ont déjà été créées ou les maisons et centres de santé pluriprofessionnels (avec un objectif d’ouverture de 700 structures d’ici 2027), doit contribuer à apporter une réponse plus adaptée aux besoins locaux et constitue un facteur d’attractivité des territoires. La modernisation du système de santé implique également une optimisation plus forte des processus à l’instar du système d’information national dédié à la dématérialisation de la gestion des étudiants du 3e cycle des études de médecine, odontologie et pharmacie (Système d’Information de Internes en Médecine, Odontologie, Pharmacie - SIIMOP), dont les travaux de développement arrivent à leur terme, ainsi que l’amélioration de la performance « achats » des établissements de santé dans le cadre du programme PHARE (Performance Hospitalière pour des Achats Responsables).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 Une attention particulière est aussi prêtée aux spécificités des outre-mer, notamment en matière d’amélioration de la performance de l’offre de soins, afin que les outils de modernisation de cette offre soient adaptés aux besoins des populations ultra-marines. C’est dans ce cadre qu’après la définition d’un programme technique détaillé, une consultation a été ouverte visant à la passation d’un marché de conception-réalisation pour la reconstruction de l’hôpital de Futuna d’ici 2027.
 
@@ -446,7 +435,6 @@ Une attention particulière est aussi prêtée aux spécificités des outre-mer,
 ##### INDICATEUR 2.2 : Pourcentage de signalements traités en 1h
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -485,7 +473,6 @@ Mode de calcul de l’indicateur :
 L’indicateur est constitué par le rapport entre le nombre de personnes âgées de 65 ans ou plus pour lesquelles il y a eu délivrance d’un vaccin antigrippal pendant la campagne annuelle de vaccination sur le nombre d’assurés sociaux ou d’ayant droits âgés de 65 ans ou plus (données individuelles DCIR, 98 % des assurés sociaux).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -532,7 +519,6 @@ La population moyenne éligible est obtenue en faisant la moyenne arithmétique 
 L’année 2023 montre une augmentation du taux de participation au dépistage organisé du cancer colorectal, qui s’établit à 35,3 % (+1 point par rapport à 2022).
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 Cette augmentation est à mettre en regard des nouvelles modalités de remise du kit de dépistage du cancer colorectal, comme la possibilité à toute personne éligible de recevoir gratuitement un test de dépistage à domicile. De surcroît, depuis le 1er avril 2022, le kit de dépistage du cancer colorectal peut être remis par un pharmacien d’officine. Ce nouveau procédé, inscrit dans la stratégie décennale (2021-2030) de lutte contre les cancers, vient compléter les autres dispositifs en place afin de rendre plus accessible le dépistage colorectal. Le taux de participation 2023 reste plus élevé chez les femmes (36,7 %) que chez les hommes (33,8 %) et augmente globalement avec l’âge (de 33,5 % chez les femmes de 50-54 ans à 39,7 % chez celles de 70-74 ans et de 31 % chez les hommes de 50-54 ans à 39,2 % chez ceux de 70-74 ans). Il varie également selon les départements.
 
@@ -569,7 +555,6 @@ Mode de calcul de l’indicateur :
 Tabagisme quotidien : nombre de personnes déclarant fumer au moins une fois par jour du tabac (cigarettes, cigares, cigarillos, chichas) / nombre de personnes interrogées.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -586,7 +571,6 @@ Le déploiement de la politique de sécurité sanitaire vise à réduire au maxi
 La mesure du délai de prise en compte des signalements s’inscrit dans le cadre de la démarche de certification ISO 9001 engagée par le ministère.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 #### INDICATEUR
 
@@ -627,7 +611,6 @@ En 2024, 10,2 % des unités de distribution d’eau potable ont présenté des d
 Après une relative stagnation entre 2015 et 2018, puis une amélioration de la qualité microbiologique de l’eau distribuée, on note une stabilisation depuis 2020. Cette amélioration puis stabilisation depuis 2020 peut être liée à une meilleure gestion des installations, notamment une meilleure gestion préventive de l’étape de désinfection dans les unités de production d’eau potable et à la mise en œuvre de mesures de prévention (plan de gestion de la sécurité sanitaire de l’eau par exemple) par les responsables de la production/distribution d’eau potable. Cela peut être le fruit de la sensibilisation de ces derniers par les agences régionales de santé. Les résultats en 2024 sont en très légère amélioration par rapport à 2023 (10,3 % des UDI non conformes en 2023). Cet indicateur repose sur les résultats de près de 400 000 analyses réalisées en 2024 dont 1 % sont non conformes ce qui témoigne, globalement, d’un haut niveau de qualité microbiologique de l’eau.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -672,7 +655,6 @@ La reconduction de la cible respecte le cadre de la politique de qualité mise e
 La prévision actualisée fixée pour cet indicateur reste établie depuis l’année 2023 à 95 %. Cette cible garantit la poursuite de la démarche de sécurisation des processus de réception et d’analyse des signalements. Le CORRUSS poursuit, par ailleurs, la démarche d’évaluation de l’efficacité des actions d’amélioration mises en œuvre reposant sur des indicateurs et un contrôle interne.
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -735,7 +717,6 @@ La prévision actualisée fixée pour cet indicateur reste établie depuis l’a
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -790,7 +771,6 @@ La prévision actualisée fixée pour cet indicateur reste établie depuis l’a
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t430 pages=29 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -818,7 +798,6 @@ La prévision actualisée fixée pour cet indicateur reste établie depuis l’a
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t157 pages=30 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -863,7 +842,6 @@ La prévision actualisée fixée pour cet indicateur reste établie depuis l’a
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -914,7 +892,6 @@ La prévision actualisée fixée pour cet indicateur reste établie depuis l’a
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -947,10 +924,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -997,7 +972,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t151 pages=35 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -1011,7 +985,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1047,7 +1020,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 ### Justification par action
 
@@ -1091,7 +1063,6 @@ Elle contribue également à l’organisation et au financement du partenariat a
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 Par nature très transversale, cette sous-action regroupe notamment une partie du subventionnement associatif, le financement d’études et recherches en santé publique, ainsi que le financement d’actions internationales et de communication.
 
@@ -1110,7 +1081,6 @@ En complément des actions thématiques, des actions sont également financées 
 En complément de l’ensemble des financements dont bénéficient également les outre-mer sur chacune des thématiques de prévention, des crédits ont été alloués pour des action de prévention et de promotion de la santé portées par le volet outre-mer de la stratégie nationale de santé et par le Plan national de santé publique « Priorité Prévention ». Comme les années précédentes, elles concernent principalement l’amélioration des dispositifs d’observations et de connaissance de l’état de santé des populations ultramarines, ainsi que des déterminants comportementaux ou socio-environnementaux, notamment en matière de lutte contre le surpoids et l’obésité. Le suivi de l’étude concernant les comportements alimentaires des populations de l’intérieur en Guyane s’est poursuivi en 2024 ; les résultats et les outils afférents sont attendus pour 2025. En outre, le volet ultramarin du Programme national nutrition santé a également continué le déploiement de ses actions. Un bilan de sa mise en œuvre est en cours de finalisation.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 - Affaires européennes et internationales (0,15 M€ en AE et 2,15 M€ en CP)
 
@@ -1125,7 +1095,6 @@ A noter également, la clôture du financement pluriannuel apporté à l’Acad�
 De plus, la France a contribué, via la Délégations aux affaires européennes et internationales des Ministères sociaux, aux activités de lutte contre les maladies non-transmissibles du bureau régional Europe de l’OMS (OMS Euro). La DGS s’est également engagée dans le groupe de travail sur la santé et l’environnement de l’OMS Euro, ainsi que sur le Protocole Eau de l’OMS UNECE (Commission Économique des Nations Unies pour l’Europe).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 - Information et communication (0,03 M€ en AE et 0,04 M€ CP)
 
@@ -1168,7 +1137,6 @@ Ces crédits ont été dédiés au fonctionnement du Haut Conseil de la santé p
 1/ L’appui logistique apporté aux cinq commissions spécialisées et aux huit groupes de travail permanents (Inégalités sociales et territoriales de santé ; Stratégie nationale de santé et indicateurs ; Sécurité des éléments et produits du corps humain (Secproch) ; Grippe, coronavirus, viroses respiratoires émergentes ; Déchets d’activités de soins à risques infectieux (DASRI) ; Prévention et santé dans toutes les politiques ; Évaluation, stratégie, prospective en santé publique) ; Sécurité sanitaire de l’eau ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 2/ La valorisation des travaux scientifiques et techniques produits par le HCSP : Publication de 47 documents validés et mis en ligne en 2024 via le site (http ://www.hcsp.fr).
 
@@ -1199,7 +1167,6 @@ Les crédits sont également financé le développement de Laboe-SI pour un tota
 - le maintien en conditions opérationnelles et la conduite des évolutions indispensables du fait des évolutions au plan réglementaire des SI de santé publique : Santé Habitat, Hopsy Web, VADIM, Bio2/BioMED, SI Amiante, Transparence Santé, SISAC, Vadim, certificats de santé de l’enfant (CSE, ce projet est repris directement par la Délégation du Numérique en Santé, le certificat 8 mois en expérimentation est remplacé) selon la politique des « 1000 1ers jours » de la vie, et enfin de Géo’DAE (marque État déposée), conformément aux dispositions de la Loi n° 2018-527 du 28 juin 2018 ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 - de garantir l’effectivité et le suivi des actions du plan de traitement en suite des analyses de risques et de sécurité pour une dizaine de systèmes d’information de santé publique ainsi que le respect des échéances du prolongement d’homologations et de nouvelles homologations ; ce chantier s’inscrit dans l’approfondissement des travaux obligatoire (ANSSI) sur la sécurité informatique et la protection des données à caractère personnel. Les travaux SICORRUS ont bénéficié de 0,33 M€ du fonds Européen (HERA/HIP) en AE et en CP.
 
@@ -1226,7 +1193,6 @@ En 2024, les sommes suivantes ont été versées :
 - Benfluorex : 0,38 M€
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t167 pages=43 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 12 – Santé des populations
@@ -1269,7 +1235,6 @@ Les actions menées concourent à la mise en œuvre de la Stratégie nationale d
 L’exécution est légèrement supérieure aux prévisions.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 Ces crédits ont été utilisés principalement pour financer l’action nationale d’associations et autres structures jouant un rôle de centre ressources, d’appui et d’évaluation concernant la santé de populations particulièrement vulnérables : migrants et étrangers en situation de précarité, personnes retenues et placées sous main de justice, population rom et jeunes en insertion.
 
@@ -1301,7 +1266,6 @@ Cette action rassemble les crédits du programme dédiés aux politiques publiqu
 Les orientations des différents plans mis en œuvre dans ce cadre (stratégie nationale de santé sexuelle, stratégie décennale de lutte contre le cancer, programme national de lutte contre le tabac 2023-2027, etc.) s’inscrivent pleinement dans la stratégie nationale de santé (SNS). Ils mettent en avant la priorité donnée à la prévention, la réduction des inégalités sociales et des pertes de chances, ainsi que l’amélioration du dépistage et de l’accès aux soins.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t209 pages=45 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1338,7 +1302,6 @@ En France, plus d’1,1 million de personnes sont atteintes de la maladie d’Al
 Les crédits ont été prioritairement affectés à des actions portées par deux associations contribuant à la mise en œuvre du plan national maladies neurodégénératives 2014-2019 et de la feuille de route 2021-2022, sur les thématiques de l’éducation thérapeutique et de l’accompagnement des personnes dans la vie avec la maladie.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Cancer dont dépistage et maintien à domicile (y compris institut national du cancer) (32,18 M€ en AE et CP)
 
@@ -1361,7 +1324,6 @@ Ils ont en particulier permis de subventionner :
 Enfin, des crédits ont été versés pour soutenir l’activité d’observation et d’évaluation du groupement d’intérêt public « Observatoire français des drogues et des tendances addictives » (OFDT) dans le champ des substances psychoactives licites et illicites.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 Santé mentale (1,08 M€ en AE et 1,07 en CP) L’exécution est légèrement inférieure à la prévision.
 
@@ -1384,7 +1346,6 @@ Une vingtaine d’associations ont été soutenues en 2024, participant à la mi
 Un soutien financier a également été apporté au programme de recherche de l’ANRS-MIE sur la santé sexuelle et reproductive.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t167 pages=48 -->
 - **Titre** : ACTION 15 – Prévention des risques liés à l'environnement et à l'alimentation
@@ -1425,7 +1386,6 @@ Ces crédits regroupent principalement des dépenses d’intervention sous forme
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 Nutrition et santé (1,51 M€ en AE et 1,62 M€ en CP)
 
@@ -1440,7 +1400,6 @@ Pour prévenir la dénutrition, la semaine nationale de la dénutrition est reco
 Enfin, dans le contexte de la « Grande cause nationale 2024 » consacrée à la promotion de l’activité physique et sportive et des Jeux Olympiques et Paralympiques (JOP) de Paris à l’été 2024, une attention supplémentaire a été accordée aux actions du PNNS et de la Stratégie nationale sport-santé en faveur de la promotion de l’activité physique, de l’activité physique adaptée, des mobilités actives et de la lutte contre la sédentarité. Dans ce cadre ont été financées, en cofinancement avec le ministère en charge des Sport, les journées nationales des Maisons Sport Santé de juin 2024 ainsi qu’une évaluation de l’impact de ces structures (0,085 M€).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 Environnement et santé (2,69 M€ en AE et 2,84 M€ en CP)
 
@@ -1497,7 +1456,6 @@ Qualité des eaux (de consommation, thermales, de loisirs, etc.) pour :
 - la mise en place d’un dispositif d’accréditation des organismes de certification des matériaux au contact de l’eau tel que prévu par la directive européenne 2020/2184 sur l’eau potable ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 - le développement du système d’information Aqua-Sise pour la collecte et la valorisation des données du contrôle sanitaire ;
 
@@ -1529,7 +1487,6 @@ Pour 2024, la SCSP versée à l’Anses est augmentée de 2 M€ par rapport à 
 Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » permettent de poursuivre quatre objectifs principaux, à savoir l’organisation de la veille et des vigilances sanitaires, l’élaboration et la mise en application d’actions de prévention des risques infectieux émergents, la conduite d’une politique de préparation des crises sanitaires et, enfin, lors de situations sanitaires exceptionnelles, la gestion des alertes et des crises sanitaires. Une attention particulière est également apportée à la montée en puissance du nouveau service « centre de crises sanitaires » qui nécessite un investissement sur la formation et la spécialisation des agents, ainsi qu’à la démarche qualité du Centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p052-t157 pages=52 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1565,7 +1522,6 @@ Une subvention annuelle est allouée par la DGS à l’ANSES pour assurer le fon
 Préparation des crises sanitaires et prévention des risques infectieux émergents (1,94 M€ AE et 1,92 M€ en CP ainsi que 0,63 M€ en AE et 0,34 M€ en CP au titre du fonds de concours de Financements européens pour des actions innovantes dans le domaine de la santé)
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 La lutte antivectorielle (paludisme, dengue, chikungunya, Zika, oropouche etc.) est un enjeu majeur, notamment dans un contexte de réchauffement climatique, comme en témoignent les inquiétudes ressenties autour des épidémies de Dengue et de la maladie de Lyme. Quatre types d’actions sont principalement mises en œuvre : évaluer les risques de dissémination, renforcer la lutte contre les moustiques, vecteurs potentiels de maladies, informer et mobiliser la population et les professionnels de santé et développer la recherche et les connaissances.
 
@@ -1582,7 +1538,6 @@ L’utilisation du fonds de concours de la gestion COVID avait été prolongé j
 Stocks européens RescUE (203,78 M€ en AE et 148,96 en CP dont 147,77 M€ en AE et 119,12 M€ en CP au titre du fonds de concours « Participation de l’Union européenne à la constitution d’un stock de produits médicaux et non médicaux en cas d’événement nucléaire, radiologique, biologique et chimique (NRBC) ») Il s’agit de deux projets parallèles pilotés par la DGS lancés successivement en 2023 puis 2024, suite à des appels à propositions de la Commission européenne (CE). Ils sont intégralement financés par la CE à hauteur de 150 et 188 M€ HT respectivement. Il s’agit de constituer, stocker et assurer un déstockage urgent en cas de crise de contre-mesures face aux risques NRBC dont pandémies (nucléaires, radiologiques, biologiques et chimiques). Ces stocks de deuxième niveau complètent (mais ne s’y substituent pas) les stocks nationaux. Les stocks sont financés à 100 % par la CE, hors TVA. Même si l’ensemble du projet est géré par la France, la décision d’utilisation de ces stocks revient à la CE. Les crédits budgétaires P204 couvriront la TVA (non financée par l’UE) ainsi que, transitoirement, la part du budget financé par l’UE fin 2026 à l’issue du projet (20 %, selon une règle intangible de l’UE).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t167 pages=54 -->
 - **Titre** : ACTION 17 – Politique des produits de santé et de la qualité des pratiques et des soins
@@ -1629,7 +1584,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 ##### Actions relatives à la politique des pratiques et des produits de santé (1,65 M€ en AE et 2,26 en CP)
 
@@ -1658,7 +1612,6 @@ Institut pour la Recherche en Santé Publique (IReSP) (0,1 M€ en AE et 0,2 M�
 - Objectif : développer la recherche en soins primaires avec et pour les acteurs de ville, notamment la recherche en sciences humaines et sociales. Cela inclura l’utilisation des bases de données de santé les outils d’aide à la décision médicale, et la mise en place d’études interventionnelles dédiées à la prévention et au contrôle des infections et au bon usage des antibiotiques.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 Société française de microbiologie (45 000 € en AE et CP) :
 
@@ -1686,7 +1639,6 @@ Antibio’Malin / Mission nationale PRIMO – CRAtb Normandie via le CHU de Caen
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t157 pages=57 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1724,7 +1676,6 @@ Il se doit donc de porter son attention sur l’amélioration constante des perf
 Cette action, qui finance notamment l’Agence de santé du territoire des îles Wallis-et-Futuna, participe ainsi à la réalisation de ces divers objectifs.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t157 pages=58 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1765,7 +1716,6 @@ Les dépenses de fonctionnement de l’action 19 ont contribué notamment à acc
 Des actions de communication ont également été menées en 2024 par la DICOM des ministères sociaux au titre de la lutte contre l’endométriose (0,8 M€), dans le cadre d’une convention de délégation de gestion.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 Ces crédits concourent par ailleurs au développement de différents systèmes d’information (SI) dans le domaine de l’offre de soins compte tenu de l’usage des outils numériques devenu aujourd’hui indispensable (notamment un SI dédié à la dématérialisation de la gestion des étudiants en 3e cycle de médecine, odontologie et pharmacie – SIIMOP à hauteur de 0,5 M€ en 2024).
 
@@ -1786,14 +1736,12 @@ Le montant de l’annuité du prêt consenti par l’AFD pour le remboursement d
 Ces crédits ont par ailleurs permis, à hauteur de 1,57 M€ en AE et 2,76 M€ en CP, de poursuivre en 2024 la mise en œuvre du programme Performance Hospitalière pour des Achats Responsables (PHARE), programme de transformation des achats hospitaliers. Ainsi, ce programme continue d’accompagner des Groupements Hospitaliers de Territoire, particulièrement dans le déploiement de systèmes d’information dédiés aux achats hospitaliers et le développement de pratiques d’achats complexes au sein d’hôpitaux pilotes. De plus, une subvention de 1,35 M€ a été versée à l’Agence nationale d’appui à la performance des établissements de santé et médico-sociaux (ANAP) pour assurer l’essaimage des politiques de transformation mises au point dans le cadre du programme PHARE, sur les techniques d’achats complexes, d’innovation, durables et sur la logistique et la chaîne globale d’approvisionnement.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 - Autres subventions (0,21 M€ en AE et 0,30 M€ en CP) Ces crédits ont permis de financer, pour un montant de 135 000 €, des fédérations de professionnels en santé, qui contribuent, par leur expertise, à la réorganisation et à l’amélioration continue du système de santé. Il s’agit de structures fédératives regroupant pour la plupart des acteurs du système de soins ambulatoires.
 
 Il s’agit notamment de la Fédération Nationale des Centres de Santé (FNCS), la Fédération nationale dispositifs de ressources et d’appui à la coordination des parcours de santé (FACS), Avenir des Équipes Coordonnées (AVECSanté) ou la Fédération des Communautés Professionnelles Territoriales de Santé (FCPTS). Une subvention d’un montant de 50 000 € à l’Association Nationale pour l’Organisation de la Permanence des soins (ANOPS), une subvention d’un montant de 10 000 € à l’association Derrière la blouse ainsi qu’une subvention d’un montant de 10 000 € à l’association Donner des Elles à la santé ont également été versées en 2024.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1838,7 +1786,6 @@ Il s’agit notamment de la Fédération Nationale des Centres de Santé (FNCS),
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 Au montant de la SCSP allouée à l’ANSES en 2024 (24,2 M€) s’ajoutent des financements fléchés alloués dans le cadre de conventions État (2,2 M€) pour des missions de référence dans le domaine de l’eau, en toxicovigilances, pour des études en alimentation et des missions de recherche. Par ailleurs, 364 k€ ont également été alloués dans le cadre du programme européen de surveillance du COVID dans les eaux usées
 
@@ -1878,7 +1825,6 @@ Pour l’Inca, la baisse de la SCSP en 2024 est liée aux mesures d’économies
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 ## Opérateurs
 
@@ -1911,7 +1857,6 @@ Le suivi de la stratégie décennale est assuré dans le cadre des instances de 
 - Un comité interministériel de pilotage stratégique ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 - Un comité de pilotage opérationnel interministériel ;
 
@@ -1953,7 +1898,6 @@ Le montant de la subvention pour charges de service public (SCSP) versée par le
 - montant définitif 31,8 M€ net application du décret du 21 février 2024 d’annulation de crédits budgétaires de 10 Mds d’€ impactant le P 204 à hauteur de 20 M€, soit une baisse de 1,1 M€ pour l’Inca. A ce montant définitif, s’ajoute une convention d’un montant de 0,38 M€ (cf. Action 14, vaccination HPV).
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -2007,7 +1951,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t154 pages=66 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -2084,7 +2027,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t405 pages=67 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2124,7 +2066,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 Le niveau final de la trésorerie est de 44 M€, en augmentation par rapport au BR (36 M€) et au CF 2023 (24,8 M€) Elle se décompose en :
 
@@ -2154,7 +2095,6 @@ Le niveau final de la trésorerie est de 44 M€, en augmentation par rapport au
 # PROGRAMME 183 : Protection maladie
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2179,7 +2119,6 @@ Concernant l’AME, le délai moyen d’instruction des dossiers de demande d’
 Le deuxième indicateur du programme porte sur les actions de contrôle menées sur les dossiers d’AME. Il a été recentré depuis 2018 sur les contrôles effectués par les services de l’agent comptable, en prenant en compte à la fois le volume de contrôles le plus élevé et les actions ciblées sur le principal « risque » du dispositif que constituerait une attribution à tort des droits. Ainsi, un échantillon significatif de dossiers déjà instruits est soumis à un contrôle aléatoire et approfondi des services de l’agent comptable, portant sur l’ensemble des conditions d’octroi de l’AME.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 En 2024, le taux de dossiers contrôlés s’établit à 15,5 %. D’autres actions de contrôle des bénéficiaires de l’AME sont également menées. Elles ne relèvent pas de l’indicateur mais sont néanmoins détaillées dans le cadre de ce rapport annuel.
 
@@ -2204,7 +2143,6 @@ L’activité de production a suivi une évolution comparable à celle des deman
 ##### INDICATEUR 2.2 : Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2251,7 +2189,6 @@ Commentaires techniques
 Source des données : CNAM
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 Mode de calcul :
 
@@ -2274,7 +2211,6 @@ Grâce à la centralisation de l’instruction des demandes d’AME en métropol
 Depuis 2021, le service du contrôle médical de l’assurance maladie peut être sollicité pour accorder la prise en charge de certains soins. En effet, le bénéfice de certaines prestations, programmées et non urgentes, est soumis pour les majeurs à une condition d’ancienneté à l’AME, fixée à neuf mois. Dans les cas où un défaut de prise en charge pourrait entraîner, pour le bénéficiaire, des conséquences vitales ou graves et durables, une dérogation à cette condition est possible après accord du service du contrôle médical de l’assurance maladie. De 2021 à 2024, les caisses ont reçu 32 demandes d’accord préalable. Sur ce total, 23 demandes ont été considérées comme infondées en raison d’une ancienneté à l’AME supérieure à neuf mois ou parce qu’il s’agissait d’une prestation dont la prise en charge n’est pas soumise à cette procédure. Parmi les 9 demandes d’accord préalable qui ont in fine été instruites par le service médical, seule une demande a fait l’objet d’un accord de prise en charge.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 En outre, les bénéficiaires de l’AME sont inclus dans les programmes nationaux de contrôle de la CNAM, menés a posteriori :
 
@@ -2309,7 +2245,6 @@ Les offres « présentées » correspondent aux demandes transmises au FIVA, tra
 Si le délai légal de 6 mois porte sur l’ensemble des dossiers, le présent indicateur se concentre sur les victimes de pathologies lourdes, en cohérence avec la priorité fixée dans les contrats d’objectifs et de performance successifs.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 La crise sanitaire liée au Covid-19 avait eu un fort impact sur l’activité du fonds pour les exercices récents, avec un recul de cet indicateur au cours de la période 2020-2022 (71 % en 2022 contre 77 % en 2019).
 
@@ -2346,7 +2281,6 @@ Mode de calcul : suivi mensuel de l’évolution des délais de paiement en mois
 Les offres « payées » correspondent aux offres acceptées par le demandeur, validées par l’agence comptable et versées à la victime.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2355,7 +2289,6 @@ La mise en œuvre depuis 2020 d’un processus entièrement numérique de prise 
 Ce résultat est d’autant plus satisfaisant qu’il convient de rappeler que pour un certain nombre de dossiers, le FIVA reste toujours dépendant de la transmission par la victime des pièces nécessaires au paiement, ce qui est de nature à allonger le délai de paiement.
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2394,7 +2327,6 @@ Ce résultat est d’autant plus satisfaisant qu’il convient de rappeler que p
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2441,7 +2373,6 @@ Ce résultat est d’autant plus satisfaisant qu’il convient de rappeler que p
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -2472,7 +2403,6 @@ Ce résultat est d’autant plus satisfaisant qu’il convient de rappeler que p
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -2501,7 +2431,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 ## Justification au premier euro
 
@@ -2547,7 +2476,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2583,7 +2511,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 ### Justification par action
 
@@ -2611,7 +2538,6 @@ En effet, les dépenses enregistrées par la CNAM en 2024 s’élèvent à 1 255
 - +13 % pour les médicaments ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 - +14 % pour les autres soins de villes (y compris actes et consultations externes) ;
 
@@ -2636,7 +2562,6 @@ La prise en charge de ces soins correspond ainsi aux remboursements de frais de 
 Toutefois, cette donnée peut être approchée par le biais du nombre de séjours (hospitalisations et séances[2]) au titre des « soins urgents » sur le champ médecine-chirurgie-obstétrique (MCO) : 15 902 hospitalisations et 11 631 séances ont ainsi été prises en charge en 2023[3], soit une hausse de 12 % et de 26 % par rapport à 2022. Ces éléments sont transmis par l’Agence technique de l’information sur l’hospitalisation (ATIH) qui fournit également des informations sur les soins consommés et ces patients. Ainsi, en 2023, plus de la moitié de ces séjours (hors séances) concernaient le champ de la médecine et un quart relevait des séjours obstétricaux. En 2023, 74 % des séances concernent la dialyse et 14 % la chimiothérapie. L’état de santé des personnes prises en charge apparaît fortement dégradé, comme en témoigne la proportion de séjours sévères (séjours longs présentant certaines complications ou comorbidités associées), qui s’élève à 34 % des séjours en 2023. Ces séjours sévères représentent les trois quarts du volume économique[4] total des séjours pris en charge au titre des soins urgents (hors séances, obstétrique et séjours pour maladies dues à une infection par le
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 VIH). Ainsi, quelle que soit la tranche d’âge, le nombre moyen de journées d’hospitalisation par séjour est plus élevé parmi les patients pris en charge au titre des « soins urgents » que parmi l’ensemble des assurés en population générale (respectivement 8,1 journées et 4,6 journées).
 
@@ -2663,7 +2588,6 @@ Les dispositifs relatifs aux frais de santé des personnes gardées à vue et pl
 Les dépenses relevant de décisions discrétionnaires du Ministre chargé de la sécurité sociale sont quant à elles financées sur le solde restant de l’enveloppe budgétaire, une fois réglées les dépenses précitées. Concernant ces demandes de prise en charge à titre discrétionnaire, la CNAM procède à une étude approfondie des dossiers visant à écarter les demandeurs venus se faire soigner en France sans avoir souscrit d’assurance susceptible de couvrir leurs dépenses de santé et soumet pour décision les dossiers à la DSS. Deux dossiers ont été pris en charge en 2024, respectant les conditions d’octroi de l’aide, pour un montant total de 79 755,97 €.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t288 pages=86 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2707,7 +2631,6 @@ L’ensemble de ces crédits a été consommé durant l’exercice.
 [^4]: [4] Le volume économique est obtenu en valorisant les séjours selon les tarifs nationaux des GHS en vigueur depuis mars 2023. La valorisation des extrêmes, des suppléments journaliers et des coefficients Ségur et de reprise sont pris en compte dans le calcul du volume économique.
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t140 pages=87 -->
 - **Titre** : Comptes du FIVA :
@@ -2745,7 +2668,6 @@ Par amendement à l’article 107 du projet de loi n° 2023-1250 du 26 décembre
 Le FIVA perçoit également des recettes propres, issues principalement des recours subrogatoires qu’il exerce contre les responsables des dommages indemnisés (en cas de faute inexcusable de l’employeur), pour un montant total de 29,1 M € en 2024 (-7,6 M € par rapport à 2023).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 Le résultat comptable d’exploitation s’évalue à la clôture à -14,7 M €, soit moitié moins qu’anticipé par le BR. Cela concourt à l’amélioration du ratio « résultat/produits » qui passe de -26,2 % au 31 décembre 2023 à -3,4 % à fin 2024. L’amélioration du solde des opérations non décaissables (amortissements et provisions) couplée à la réduction du déficit budgétaire (-19,7 M € prévus et -14,8 M€ à la clôture) permet au FIVA de reconstituer sa capacité d’autofinancement (CAF) après trois exercices successifs en forte insuffisance. Avec un apport de 1,4 M €, le niveau de fonds de roulement (FDR) à fin 2024 s’élève à 24,1 M €, ce qui représente moins d’un mois de charges d’indemnisation (0,77 mois). Pour rappel, cet indicateur s’établissait à 0,81 mois en 2023 et 4,1 mois en 2022.
 
@@ -2774,7 +2696,6 @@ Pour tenter d’expliquer la hausse des nouveaux dossiers, l’hypothèse la plu
 S’agissant de la hausse des demandes « supplémentaires », elle est fortement liée à la progression des demandes pour perte de revenus (préjudice économique) qui expliquent à elles seules la moitié de la hausse. Cette croissance trouve une de ses causes dans le revirement de la Cour de cassation redéfinissant la rente versée par la sécurité sociale comme indemnisant un préjudice exclusivement patrimonial, ce qui augmente le revenu de référence du foyer et renforce la possibilité de versement d’un préjudice économique aux ayants droits de la part du FIVA en cas de décès de la victime.
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 Le nombre de rentes servies a, sous l’effet de la non-déduction induite par la nouvelle jurisprudence de la Cour de cassation, fortement progressé, passant de 4 512 en 2022 à 5 955 en 2023 (+32 %) puis à 6 688 en 2024 (+12 %).
 
@@ -2805,7 +2726,6 @@ Le stock des dossiers n’ayant donné lieu à aucune offre à fin 2024 (1 650) 
 # PROGRAMME 379 : Compensation à la sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR)
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2840,7 +2760,6 @@ Pour ce qui concerne la mise en œuvre du plan de relance, le volet investisseme
 ##### INDICATEUR 2.1 : Nombre de places construites ou rénovées en établissement d’hébergement pour personnes âgées
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2883,7 +2802,6 @@ L’enveloppe pluriannuelle consacrée aux investissements du quotidien s’él�
 [^10]: 10 établissements concernés en cible 2024 au lieu de 20 initialement, conformément au tableau des cibles et jalons revu en avril 2023.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 Le soutien aux investissements courants (projets d’équipements pérennes destinés à l’amélioration des services de soins, petites rénovations) doit notamment permettre de réduire les inégalités territoriales en favorisant le renouvellement des équipements et le maintien d’un outil de production de qualité au sein des structures présentant les plus forts besoins.
 
@@ -2904,7 +2822,6 @@ L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la
 Fin 2024, 10 projets d’investissement dans la construction, la rénovation énergétique et la modernisation d’établissements de santé d’un montant supérieur à 20 millions d’euros avaient été contractualisés par les ARS.
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 #### OBJECTIF 2 – Assurer le déploiement du volet « médico-social » du Ségur Investissement en cohérence avec le plan national de relance et de résilience
 
@@ -2931,7 +2848,6 @@ L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la
 A la fin 2024, 5 500 places d’EHPAD avaient été livrées sur les 45 000 prévues dans les projets dont l’accompagnement financier a été validé et contractualisé entre 2021 et 2024. Par ailleurs, 2 600 places de résidence autonomie ont été créées ou rénovées sur les près de 20 000 places contractualisées dans le cadre des projets validés entre 2021 et 2024. Ainsi, sur près de 65 000 places d’hébergement de personne âgées dépendantes financées, plus de 8 000 ont d’ores et déjà été livrées.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -2972,7 +2888,6 @@ A la fin 2024, 5 500 places d’EHPAD avaient été livrées sur les 45 000 pré
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -3022,7 +2937,6 @@ A la fin 2024, 5 500 places d’EHPAD avaient été livrées sur les 45 000 pré
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3059,7 +2973,6 @@ A la fin 2024, 5 500 places d’EHPAD avaient été livrées sur les 45 000 pré
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 ### Dépenses pluriannuelles
 
@@ -3095,7 +3008,6 @@ A la fin 2024, 5 500 places d’EHPAD avaient été livrées sur les 45 000 pré
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3129,7 +3041,6 @@ Aucun crédit n’a été ouvert pour 2024 au titre de la compensation à la sé
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 <!-- tableau id=p101-t167 pages=101 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Ségur investissement du PNRR
@@ -3167,7 +3078,6 @@ Elle correspond à 15,2 % de l’enveloppe prévisionnelle de la FRR pour 2024 (
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p102-t181 pages=102 -->
 - **Titre** : ACTION 03 – Neutralisation des pertes de recettes de la branche Maladie au titre des fonctionnaires territoriaux suite à la bascule de taux Maladie/CNRACL

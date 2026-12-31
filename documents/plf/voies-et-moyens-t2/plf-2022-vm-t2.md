@@ -26,7 +26,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022
 
@@ -67,7 +66,6 @@ errata:
 # Présentation générale
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Présentation générale Voies et Moyens II INTRODUCTION PLF 2022 -->
 
 ## INTRODUCTION
 
@@ -94,7 +92,6 @@ La partie 2 « Liste des dépenses fiscales », également diffusée dans un f
 Enfin, la partie 3 "Annexe" propose d'abord une répartition des dépenses fiscales selon la mission et le programme auxquels elles sont rattachées à titre principal dans la version papier ainsi qu'à titre subsidiaire dans la version dématérialisée, puis une table de correspondance juridique.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE Présentation générale Voies et Moyens II 7 -->
 
 ## SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE
 
@@ -121,7 +118,6 @@ La notion de dépense fiscale doit être distinguée de celles de “rembourseme
 A titre d’exemple, la dépense fiscale “Crédit d'impôt au titre de l'emploi d'un salarié à domicile”, qui constitue un crédit d’impôt, se traduit pour une part par une minoration des recettes d’impôt sur le revenu au regard de la quotité d’impôt qui aurait résulté de l’application de la norme. Cette minoration n’est pas retracée par la comptabilité budgétaire. Le crédit d'impôt donne lieu d’autre part, pour la part excédant l’impôt effectivement dû, à un remboursement en numéraire au profit de contribuables. Seul ce remboursement, à l’instar de l’ensemble des remboursements et dégrèvements sur impôts d’État, constitue une “dépense en atténuation de recette” imputée sur les recettes fiscales brutes de l’État. Le coût de la dépense fiscale constitue la somme de ces deux composantes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Présentation générale Voies et Moyens II SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE PLF 2022 -->
 
 #### Présentation de la norme par impôt
 
@@ -160,7 +156,6 @@ Conformément aux dispositions combinées des articles 84 de la loi n° 2017-183
 - pour les exercices ouverts à compter du 1er janvier 2018, un taux de 28 % s'applique à l'ensemble des redevables jusqu'à 500 000 € de bénéfices ; au-delà, le taux normal de l'impôt sur les sociétés est de 33,1/3 % ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE Présentation générale Voies et Moyens II 9 -->
 
 - pour les exercices ouverts à compter du 1er janvier 2019, un taux de 28 % s'applique à l'ensemble des redevables jusqu'à 500 000 € de bénéfices ; au-delà, le taux normal de l'impôt sur les sociétés est de 31 %. Toutefois, le taux normal de l’impôt sur les sociétés est maintenu à 33, 1/3 % pour les redevables ayant un chiffre d’affaires égal ou supérieur à 250 millions d’euros ;
 
@@ -197,7 +192,6 @@ De nombreux abattements et exonérations structurels ont été assimilés à la 
 Restent donc classés en dépenses fiscales les exonérations et abattements répondant à des objectifs poursuivis par le Gouvernement en matière de politique publique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présentation générale Voies et Moyens II SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE PLF 2022 -->
 
 #### LA TAXE SUR LA VALEUR AJOUTÉE
 
@@ -252,7 +246,6 @@ En revanche, l’application du taux réduit de TVA pour soutenir économiquemen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE Présentation générale Voies et Moyens II 11 -->
 
 #### LES TAXES INTÉRIEURES DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES, LE GAZ NATUREL, LE CHARBON ET L’ÉLECTRICITÉ
 
@@ -265,7 +258,6 @@ La norme fiscale de référence est la suppression du remboursement partiel de T
 Les exonérations ou taux réduits imposés par la directive énergie constituent en revanche la norme fiscale de référence dès lors qu’ils s’imposent aux États-membres. Il s’agit notamment de l’exonération de taxe intérieure de consommation pour les produits pétroliers utilisés par certains bateaux ou utilisés comme carburant ou combustible à bord des aéronefs, à l’exclusion des aéronefs de tourisme privé. A ce titre, ces mesures ont été déclassées à l’occasion du PLF 2009.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présentation générale Voies et Moyens II SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE PLF 2022 -->
 
 #### LES IMPÔTS LOCAUX
 
@@ -280,7 +272,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 [^3]: [3] En application de la loi organique relative aux lois de finances (LOLF), article 51 5°b.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE II - CHIFFRES-CLÉS Présentation générale Voies et Moyens II 13 -->
 
 ## SOUS-PARTIE II - CHIFFRES-CLÉS
 
@@ -315,7 +306,6 @@ En tenant compte des mesures proposées en PLF 2022, le nombre des dépenses fis
 La loi de programmation des finances publiques (LPFP) pour les années 2018 à 2022 dispose en son article 20 que « le rapport entre, d'une part, le montant annuel des dépenses fiscales et, d'autre part, la somme des recettes fiscales du budget général, nettes des remboursements et dégrèvements, et des dépenses fiscales ne peut excéder 28 % pour les années 2018 et 2019, 27 % pour l'année 2020, 26 % pour l'année 2021 et 25 % pour l'année 2022 ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présentation générale Voies et Moyens II SOUS-PARTIE II - CHIFFRES-CLÉS PLF 2022 -->
 
 En 2020, le montant total des dépenses fiscales est estimé à 92,7 Md€. Les prévisions de recettes fiscales nettes (RFN) s’élèvent à 256,0 Md€. Le rapport prévu par la LPFP au titre de 2020 s’élève ainsi à 92,7 / (256,0 + 92,7) = 26,6 %. La limite fixée par la LPFP 2018-2022 est respectée en 2020.
 
@@ -355,7 +345,6 @@ En 2022, la prévision de montant total des dépenses fiscales est estimée à 9
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE II - CHIFFRES-CLÉS Présentation générale Voies et Moyens II 15 -->
 
 <!-- tableau id=p015-t152 pages=15 -->
 - **Titre** : Dépenses fiscales par impôt
@@ -518,7 +507,6 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Présentation générale Voies et Moyens II SOUS-PARTIE II - CHIFFRES-CLÉS PLF 2022 -->
 
 ### Dépenses fiscales les plus coûteuses
 
@@ -545,7 +533,6 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE II - CHIFFRES-CLÉS Présentation générale Voies et Moyens II 23 -->
 
 ### Dépenses fiscales dont le fait générateur est éteint
 
@@ -622,10 +609,8 @@ Le tableau ci-dessous détaille l’ensemble des dépenses fiscales dont le fait
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE II - CHIFFRES-CLÉS Présentation générale Voies et Moyens II 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Présentation générale Voies et Moyens II SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF PLF 2022 -->
 
 ## SOUS-PARTIE III - ÉVOLUTION DEPUIS LE PRÉCÉDENT PLF
 
@@ -681,7 +666,6 @@ Les dépenses fiscales créées sont définies comme les mesures votées depuis 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF Présentation générale Voies et Moyens II 31 -->
 
 #### DÉPENSES FISCALES PARVENUES À ÉCHÉANCE
 
@@ -714,10 +698,8 @@ Les dépenses fiscales échues sont définies comme les mesures dont le fait gé
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Présentation générale Voies et Moyens II SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF PLF 2022 -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF Présentation générale Voies et Moyens II 33 -->
 
 #### DÉPENSES FISCALES SUPPRIMÉES PAR LE LÉGISLATEUR
 
@@ -751,7 +733,6 @@ Au titre du présent Voies et Moyens tome II, 2 classements de dépenses fiscale
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Présentation générale Voies et Moyens II SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF PLF 2022 -->
 
 #### DÉCLASSEMENTS
 
@@ -764,7 +745,6 @@ Au titre du présent Voies et Moyens tome II, aucune renumérotation n'a été o
 [^1]: [1] Cf. Rapport d’information sur Les niches fiscales de la commission des finances de l’Assemblée nationale, présenté par MM. Didier Migaud, Président, Gillez Carrez, Rapporteur général, Jean-Pierre Brard, Jérôme Cahuzac, Charles de Courson et Gaël Yanno, rapport n°946, 5 juin 2008.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE IV - EVOLUTION PROPOSÉE DANS LE PRÉSENT PLF Présentation générale Voies et Moyens II 35 -->
 
 ## SOUS-PARTIE IV - ÉVOLUTION PROPOSÉE DANS LE PRÉSENT PLF
 
@@ -790,7 +770,6 @@ Le tableau suivant recense les augmentations de dépenses fiscales proposées en
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Présentation générale Voies et Moyens II SOUS-PARTIE IV - EVOLUTION PROPOSÉE DANS LE PRÉSENT PLF PLF 2022 -->
 
 ### Suppressions et diminutions de dépenses fiscales
 
@@ -826,7 +805,6 @@ Le tableau suivant recense les diminutions de dépenses fiscales proposées en P
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES Présentation générale Voies et Moyens II 37 -->
 
 ## SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES
 
@@ -864,7 +842,6 @@ Pour chaque dépense chiffrée, la fiabilité de l’estimation est précisée d
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Présentation générale Voies et Moyens II SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES PLF 2022 -->
 
 Par ailleurs, ce chiffrage n'intègre pas les effets secondaires d’une dépense fiscale qu’il est impossible de prendre en compte. En effet, une aide fiscale peut inciter les contribuables à modifier leur comportement, ce qui peut avoir des conséquences sur d'autres impôts. Les coûts qui figurent dans le présent document ne représentent donc que la conséquence immédiate et directe de la mesure concernée.
 
@@ -897,7 +874,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 La norme fiscale de référence utilisée pour chiffrer le coût de chaque dépense fiscale est présentée pour chacune d’entre elles. Elle consiste à ne pas tenir compte de l’avantage procuré par la dépense fiscale lors de la détermination de l’impôt.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES Présentation générale Voies et Moyens II 39 -->
 
 ### Principes de numérotation des dépenses fiscales
 
@@ -970,10 +946,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Présentation générale Voies et Moyens II SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE VI - INDICATEURS DE PERFORMANCE Présentation générale Voies et Moyens II 41 -->
 
 ## SOUS-PARTIE VI - INDICATEURS DE PERFORMANCE
 
@@ -1058,14 +1032,12 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 SOUS-PARTIE VI - INDICATEURS DE PERFORMANCE Présentation générale Voies et Moyens II 45 -->
 
 <!-- p. 47 -->
 
 # Liste des dépenses fiscales
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ## IMPÔT SUR LE REVENU
 
@@ -1127,7 +1099,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 49 -->
 
 ##### 100105 Déduction des avantages en nature consentis en l'absence d'obligation alimentaire à des personnes âgées de plus de 75 ans, de condition modeste, qui vivent sous le toit du contribuable
 
@@ -1210,7 +1181,6 @@ Finalité : Aider les personnes modestes âgées ou invalides
 <!-- /champs -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 100202 Abattement en faveur des contribuables ayant des enfants mariés ou chargés de famille rattachés à leur foyer fiscal
 
@@ -1269,7 +1239,6 @@ Finalité : Aider les personnes vivant seules et ayant eu des enfants à charge
 <!-- /champs -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 51 -->
 
 ##### 110103 Demi-part supplémentaire pour les contribuables (et leurs conjoints survivants) de plus de 74 ans titulaires de la carte du combattant et pour les conjoints survivants de plus de 74 ans des personnes ayant bénéficié de la retraite du combattant
 
@@ -1350,7 +1319,6 @@ Finalité : Aider les personnes ayant des enfants à charge et dont le conjoint 
 <!-- /champs -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 110109 Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge titulaire de la carte d'invalidité ou part supplémentaire par personne rattachée au foyer fiscal titulaire de la carte d'invalidité
 
@@ -1433,7 +1401,6 @@ Finalité : Aider les associations d'intérêt général
 <!-- /champs -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 53 -->
 
 ##### 110202 Crédit d'impôt au titre des cotisations versées aux organisations syndicales représentatives de salariés et aux associations professionnelles nationales de militaires
 
@@ -1514,7 +1481,6 @@ Finalité : Orienter l'épargne vers la rente survie et l'épargne handicap
 <!-- /champs -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 110210 Réduction d’impôt au titre des investissements locatifs et de la souscription au capital de certaines sociétés réalisés jusqu’au 31/12/2017 et au titre des travaux de réhabilitation de logements réalisés jusqu’au 31/12/2023, dans les départements d'outre-mer, a Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française, dans les iles Wallis et Futuna et les Terres australes et antarctiques françaises
 
@@ -1595,7 +1561,6 @@ Finalité : Aider les personnes dépendantes
 <!-- /champs -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 55 -->
 
 ##### 110215 Réduction d'impôt pour frais de scolarité dans l'enseignement secondaire
 
@@ -1676,7 +1641,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 110222 Crédit d'impôt pour la transition énergétique
 
@@ -1757,7 +1721,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 57 -->
 
 ##### 110226 Réduction d'impôt sur le revenu pour investissements et cotisations d'assurance de bois et forêts jusqu'au 31 décembre 2022
 
@@ -1838,7 +1801,6 @@ Finalité : Favoriser les reprises d'entreprises
 <!-- /champs -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 110236 Crédit d'impôt pour dépenses d'équipements de l'habitation principale en faveur de l'aide aux personnes
 
@@ -1919,7 +1881,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 59 -->
 
 ##### 110240 Crédit d'impôt au titre des dépenses engagées par les exploitants agricoles pour assurer leur remplacement
 
@@ -2000,7 +1961,6 @@ Finalité : Développer l'enseignement supérieur
 <!-- /champs -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 110244 Réduction d'impôt au titre des souscriptions en numéraire, réalisées entre le 1er janvier 2006 et le 31 décembre 2023, au capital de sociétés anonymes agréées ayant pour seule activité le financement d’œuvres cinématographiques ou audiovisuelles
 
@@ -2081,7 +2041,6 @@ Finalité : Développer les emplois de service à la personne
 <!-- /champs -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 61 -->
 
 ##### 110247 Crédit d'impôt sur le revenu au titre des intérêts d'emprunt supportés à raison de l'acquisition ou de la construction de l'habitation principale
 
@@ -2162,7 +2121,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 110250 Réduction d'impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle
 
@@ -2245,7 +2203,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 63 -->
 
 ##### 110256 Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les départements et collectivités d'outre-mer
 
@@ -2327,7 +2284,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 110259 Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer dans le secteur intermédiaire jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER INTERMEDIAIRE OUTRE-MER
 
@@ -2409,7 +2365,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 65 -->
 
 ##### 110262 Crédit d'impôt sur le revenu pour travaux forestiers et rémunérations versées pour la réalisation de contrats de gestion de bois et forêts jusqu'au 31 décembre 2022
 
@@ -2490,7 +2445,6 @@ Finalité : Aider le secteur touristique
 <!-- /champs -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 110265 Réduction d'impôt en faveur de l'investissement locatif intermédiaire rénové (Dispositif Denormandie)
 
@@ -2571,7 +2525,6 @@ Finalité : Aider le secteur de la presse
 <!-- /champs -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 67 -->
 
 ##### 110268 Crédit d’impôt destiné à l’acquisition et à la pose de systèmes de charge pour véhicule électrique
 
@@ -2654,7 +2607,6 @@ Finalité : Aider les secteurs artistique et sportif
 <!-- /champs -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 110308 Décharge de paiement d'impôt sur le revenu en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation
 
@@ -2713,7 +2665,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 69 -->
 
 ##### 120104 Exonération du traitement attaché à la légion d'honneur et à la médaille militaire
 
@@ -2794,7 +2745,6 @@ Finalité : Développer l'apprentissage
 <!-- /champs -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 120111 Exonération de la participation des employeurs au financement des titres-restaurant
 
@@ -2875,7 +2825,6 @@ Finalité : Inciter les salariés à utiliser les transports en commun pour le t
 <!-- /champs -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 71 -->
 
 ##### 120116 Exonération des gratifications allouées à l'occasion de la remise de la médaille d'honneur du travail
 
@@ -2956,7 +2905,6 @@ Finalité : Aider les sapeurs-pompiers volontaires
 <!-- /champs -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 120124 Exonération totale ou partielle des sommes versées aux salariés détachés à l'étranger
 
@@ -3037,7 +2985,6 @@ Finalité : Augmenter le nombre de réservistes, de personnes accomplissant un s
 <!-- /champs -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 73 -->
 
 ##### 120128 Exonération de la rente viagère lorsqu'un PEA se dénoue après 5 ans ou un PEP après 8 ans
 
@@ -3118,7 +3065,6 @@ Finalité : Renforcer l'attractivité du territoire
 <!-- /champs -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 120132 Exonération d'impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d'une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires
 
@@ -3199,7 +3145,6 @@ Finalité : Développer les emplois de service à la personne
 <!-- /champs -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 75 -->
 
 ##### 120138 Exonération sous plafond des indemnités reçues par les salariés en cas de rupture conventionnelle du contrat de travail (ou dispositifs assimilés)
 
@@ -3280,7 +3225,6 @@ Finalité : Inciter les militaires à une seconde carrière professionnelle
 <!-- /champs -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 120141 Exonération de l'indemnité de départ volontaire versée dans le cadre d'une restructuration ou d'une réorganisation du ministère de la défense
 
@@ -3361,7 +3305,6 @@ Finalité : Aider les personnes victimes des essais nucléaires
 <!-- /champs -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 77 -->
 
 ##### 120144 Exonération de l’impôt sur le revenu des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015
 
@@ -3442,7 +3385,6 @@ Finalité : Favoriser le recours aux heures supplémentaires
 <!-- /champs -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 #### Exonérations des prestations familiales et sociales
 
@@ -3526,7 +3468,6 @@ Finalité : Aider les allocataires de prestations d'assistance et d'assurance
 <!-- /champs -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 79 -->
 
 ##### 120204 Exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses"
 
@@ -3607,7 +3548,6 @@ Finalité : Aider les personnes handicapées
 <!-- /champs -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 #### Déductions
 
@@ -3692,7 +3632,6 @@ Finalité : Développer la distribution d'actions gratuites
 <!-- /champs -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 81 -->
 
 #### Régimes spéciaux d'imposition
 
@@ -3776,7 +3715,6 @@ Finalité : Favoriser la cession d'entreprises par leurs créateurs
 <!-- /champs -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 120506 Imposition au taux forfaitaire de 30 % de l'avantage (« gain d'acquisition ») résultant de l'attribution d'actions gratuites avant le 28 septembre 2012
 
@@ -3857,7 +3795,6 @@ Finalité : Aider les personnes retraitées à acquérir leur logement
 <!-- /champs -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 83 -->
 
 ##### 120509 Étalement sur quatre ans de l'imposition du montant des primes versées par l’État aux sportifs médaillés aux Jeux olympiques et paralympiques et à leur guide
 
@@ -3916,7 +3853,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 #### Déductions
 
@@ -3999,7 +3935,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 85 -->
 
 ##### 130208 Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009 : Dispositifs ROBIEN classique et ROBIEN recentré
 
@@ -4080,7 +4015,6 @@ Finalité : Augmenter l'offre de logements loués dans certaines zones
 <!-- /champs -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 130213 Déduction des dépenses d'amélioration afférentes aux propriétés non bâties
 
@@ -4161,7 +4095,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 87 -->
 
 ##### 130217 Déduction des intérêts d'emprunt supportés par les nus-propriétaires de logements dont l'usufruit est détenu temporairement par un bailleur social (opérations "d'usufruit locatif social")
 
@@ -4244,7 +4177,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ### Revenus de capitaux mobiliers
 
@@ -4329,7 +4261,6 @@ Finalité : Orienter l'épargne vers l'immobilier social
 <!-- /champs -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 89 -->
 
 ##### 140104 Exonération des intérêts des livrets de développement durable
 
@@ -4410,7 +4341,6 @@ Finalité : Aider l'épargne des jeunes
 <!-- /champs -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 140107 Exonération des lots d'obligations et primes de remboursement attachées à des emprunts négociables émis avant le 1er janvier 1992
 
@@ -4491,7 +4421,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 91 -->
 
 ##### 140119 Exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d'assurance-vie
 
@@ -4572,7 +4501,6 @@ Finalité : Faciliter le financement des investissements des entreprises frança
 <!-- /champs -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 140122 Exonération, sous certaines conditions, des revenus des parts de fonds communs de placement à risques (FCPR) et des produits distribués des sociétés de capital risque (SCR)
 
@@ -4653,7 +4581,6 @@ Finalité : Favoriser la capitalisation des entreprises françaises
 <!-- /champs -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 93 -->
 
 ##### 140127 Exonération des intérêts des sommes inscrites sur un compte épargne d'assurance pour la forêt (CEAF) ouverts jusqu'au 31 décembre 2013
 
@@ -4736,7 +4663,6 @@ Finalité : Aider les entreprises de divers secteurs
 <!-- /champs -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ### Plus-values des particuliers
 
@@ -4821,7 +4747,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 95 -->
 
 ##### 150119 Exonération des plus-values immobilières au titre des cessions d'immeubles au profit des collectivités territoriales ou de certains établissements publics et sociétés en vue de leur cession par ceux-ci à des organismes en charge du logement social, réalisées du 1er janvier 2014 au 31 décembre 2022
 
@@ -4902,7 +4827,6 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 <!-- /champs -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 #### Plus-values réalisées lors de la cession d'immeubles : Modalités de calcul
 
@@ -4987,7 +4911,6 @@ Finalité : Aider l'acquisition d’œuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 97 -->
 
 ##### 150405 Exonération de la taxe forfaitaire pour les cessions et exportations de métaux précieux, bijoux, objets d'art, de collection et d'antiquité réalisées par des non-résidents
 
@@ -5070,7 +4993,6 @@ Finalité : Aider les dirigeants de PME partant à la retraite
 <!-- /champs -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 150518 Abattement majoré appliqué aux plus-values sur cessions de titres acquis moins de dix ans après la création d'une PME
 
@@ -5153,7 +5075,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 99 -->
 
 ##### 150705 Exonération conditionnelle des gains réalisés par les fonds communs de placement dans le cadre de leur gestion
 
@@ -5234,7 +5155,6 @@ Finalité : Encourager les placements des non-résidents dans l'économie franç
 <!-- /champs -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 150708 Exonération ou imposition à taux réduit des gains de cession de valeurs mobilières réalisés dans le cadre d'un plan d'épargne en actions
 
@@ -5315,7 +5235,6 @@ Finalité : Favoriser la capitalisation des entreprises françaises
 <!-- /champs -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 101 -->
 
 ##### 150713 Mécanisme de report d'imposition optionnel de la plus-value de cession à titre onéreux des titres d'organismes de placements collectifs "monétaires" en cas de versement du prix dans un PEA-PME
 
@@ -5374,7 +5293,6 @@ Finalité : Augmenter les cessions de licences et brevets
 <!-- /champs -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 #### Exonérations
 
@@ -5458,7 +5376,6 @@ Finalité : Aider les arbitres
 <!-- /champs -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 103 -->
 
 ##### 160207 Exonération des sommes perçues à titre de dédommagement par les aidants familiaux dans le cadre de la prestation de compensation handicap
 
@@ -5542,7 +5459,6 @@ Finalité : Inciter les médecins au conventionnement avec la sécurité sociale
 <!-- /champs -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ##### 160303 Déduction des dépenses exposées par les sportifs en vue de l'obtention d'un diplôme ou d'une qualification pour leur insertion ou conversion professionnelle
 
@@ -5599,7 +5515,6 @@ Finalité : Aider le secteur artistique (jeunes artistes plastiques)
 <!-- /champs -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 105 -->
 
 ### Bénéfices agricoles
 
@@ -5660,7 +5575,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 #### Régimes spéciaux d'imposition
 
@@ -5717,7 +5631,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 107 -->
 
 ### Bénéfices industriels et commerciaux
 
@@ -5804,7 +5717,6 @@ Finalité : Aider le secteur immobilier
 <!-- /champs -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2022 -->
 
 ### Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux
 
@@ -5863,7 +5775,6 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 <!-- /champs -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 109 -->
 
 ## IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS
 
@@ -5926,7 +5837,6 @@ Finalité : Augmenter les dépenses de recherche
 <!-- /champs -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ##### 200307 Application du taux réduit d'imposition aux répartitions d'actifs effectuées par des fonds communs de placement à risques (FCPR) dont le portefeuille est composé de manière prépondérante de titres de sociétés non cotées
 
@@ -6010,7 +5920,6 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /champs -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 111 -->
 
 ##### 200402 Déduction exceptionnelle en faveur des acquisitions de véhicules de 3,5 tonnes et plus fonctionnant exclusivement au gaz naturel, ou au biométhane, ou au carburant ED95, ou au B100, ou au dual fuel de type 1 A
 
@@ -6066,7 +5975,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -6153,7 +6061,6 @@ Finalité : Aider l'acquisition d’œuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 113 -->
 
 ##### 210307 Exonération des dons reçus par une entreprise ayant subi un sinistre survenu à la suite d'une catastrophe naturelle ou d'un événement ayant des conséquences dommageables
 
@@ -6234,7 +6141,6 @@ Finalité : Aider les associations d'intérêt général
 <!-- /champs -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ##### 210313 Crédits d'impôt "Prêt à taux zéro" et "Prêt à taux zéro renforcé PTZ+"
 
@@ -6315,7 +6221,6 @@ Finalité : Aider le secteur agricole biologique
 <!-- /champs -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 115 -->
 
 ##### 210318 Crédit d'impôt en faveur des métiers d'art
 
@@ -6396,7 +6301,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ##### 210324 Crédit d'impôt en faveur de la compétitivité et de l'emploi
 
@@ -6477,7 +6381,6 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /champs -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 117 -->
 
 ##### 210327 Exonération des aides reçues par les lauréats du concours "French Tech Tremplin"
 
@@ -6558,7 +6461,6 @@ Finalité : Favoriser les créations d'entreprises
 <!-- /champs -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ##### 210330 Crédit d’impôt en faveur des entreprises agricoles disposant d’une certification d’exploitation à haute valeur environnementale en cours de validité au 31 décembre 2021 ou délivrée au cours de l’année 2022
 
@@ -6613,7 +6515,6 @@ Finalité : Encourager l’acquisition de véhicules particuliers et utilitaires
 <!-- /champs -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 119 -->
 
 ### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -6698,7 +6599,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ##### 220106 Exonération des aides exceptionnelles versées par le Conseil de la protection sociale des travailleurs indépendants (CPSTI) ainsi que les instances de gouvernance des régimes de retraites complémentaires, des professionnels libéraux et des avocats en application de l’article 10 de la loi n° 2020-734 du 17 juin 2020 d’impôt sur le revenu, d’impôt sur les sociétés et de toutes les contributions et cotisations sociales d'origine légale ou conventionnelle
 
@@ -6753,7 +6653,6 @@ Finalité : Donner son plein effet à l’aide exceptionnelle octroyée par le f
 <!-- /champs -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 121 -->
 
 ### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés
 
@@ -6840,7 +6739,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ##### 230104 Déduction exceptionnelle en faveur des simulateurs d'apprentissage de la conduite
 
@@ -6924,7 +6822,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 123 -->
 
 #### Crédits d'impôt
 
@@ -6983,7 +6880,6 @@ Finalité : Aider les bénéficiaires de subventions de développement
 <!-- /champs -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 #### Provisions
 
@@ -7066,7 +6962,6 @@ Finalité : Aider le secteur des assurances
 <!-- /champs -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 125 -->
 
 ##### 230411 Provision pour risque d’intervention du fonds de garantie des dépôts et de résolution
 
@@ -7151,7 +7046,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ##### 230602 Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d’aide à finalité régionale (ZAFR) ou qui sont créées entre le 1er janvier 1995 et le 31 décembre 2010 dans les zones de revitalisation rurale (ZRR) et de redynamisation urbaine (ZRU)
 
@@ -7232,7 +7126,6 @@ Finalité : Accompagner la politique de redéploiement des armées
 <!-- /champs -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 127 -->
 
 ##### 230606 Exonération d’impôt sur les bénéfices pour les entreprises qui exercent ou créent une activité dans les bassins d’emploi à redynamiser (BER)
 
@@ -7314,7 +7207,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ##### 230609 Exonération d’impôt sur les bénéfices pour les entreprises créées dans les zones de développement prioritaire (ZDP)
 
@@ -7373,7 +7265,6 @@ Finalité : Aider certains espaces géographiques
 <!-- /champs -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 129 -->
 
 #### Crédits d'impôt
 
@@ -7404,7 +7295,6 @@ Finalité : Aider certains espaces géographiques
 <!-- /champs -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ## IMPÔT SUR LES SOCIÉTÉS
 
@@ -7465,7 +7355,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 131 -->
 
 ##### 300106 Exonération des sociétés immobilières pour le commerce et l'industrie et des sociétés agréées pour le financement des télécommunications
 
@@ -7546,7 +7435,6 @@ Finalité : Soutenir l'économie sociale
 <!-- /champs -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ##### 300111 Exonération des bénéfices réalisés par les sociétés créées pour reprendre une entreprise ou des établissements industriels en difficulté
 
@@ -7629,7 +7517,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 133 -->
 
 ##### 300204 Exonération d'impôt sur les sociétés de la valeur nette de l'avantage en nature consenti par les personnes morales qui ont pour objet de transférer gratuitement à leurs membres la jouissance d'un bien meuble ou immeuble
 
@@ -7710,7 +7597,6 @@ Finalité : Aider le secteur immobilier
 <!-- /champs -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ##### 300208 Exonération des établissements publics de recherche, des établissements publics d'enseignement supérieur, des personnes morales créées pour la gestion d'un pôle de recherche et d'enseignement supérieur et des fondations d'utilité publique du secteur de la recherche pour leurs revenus tirés d'activités relevant d'une mission de service public
 
@@ -7791,7 +7677,6 @@ Finalité : Orienter l'épargne vers l'immobilier
 <!-- /champs -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 135 -->
 
 ##### 300211 Exonération en matière d'impôt sur les sociétés des revenus patrimoniaux perçus par les fondations reconnues d'utilité publique et les fonds de dotation au titre des activités non lucratives
 
@@ -7848,7 +7733,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ### Provisions et amortissements
 
@@ -7909,7 +7793,6 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 137 -->
 
 #### 320113 Déduction des investissements productifs réalisés dans les départements et collectivités d'outre-mer et des souscriptions au capital de sociétés qui réalisent de tels investissements
 
@@ -7990,7 +7873,6 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 #### 320118 Réduction d'impôt sur les sociétés pour les entreprises ayant effectué des versements en faveur de l'achat de Trésors Nationaux et autres biens culturels spécifiques
 
@@ -8071,7 +7953,6 @@ Finalité : Aider le secteur audiovisuel (production)
 <!-- /champs -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 139 -->
 
 #### 320122 Déduction pour les groupements d'employeurs des sommes inscrites à un compte d'affectation spéciale et destinées à couvrir leur responsabilité solidaire pour le paiement des dettes salariales
 
@@ -8152,7 +8033,6 @@ Finalité : Aider le secteur audiovisuel (production)
 <!-- /champs -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 #### 320131 Réduction d’impôt pour souscription au capital des sociétés de presse
 
@@ -8233,7 +8113,6 @@ Finalité : Aider le secteur audiovisuel
 <!-- /champs -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 141 -->
 
 #### 320136 Crédit d'impôt à raison des investissements effectués dans le secteur du logement social dans les départements d'outre-mer avant le 31 décembre 2025
 
@@ -8314,7 +8193,6 @@ Finalité : Aider le secteur audiovisuel (production)
 <!-- /champs -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 #### 320141 Imposition au taux réduit de 19 % des plus-values de cession de locaux professionnels ou de terrains à bâtir, situés dans les zones les plus tendues, au profit d’une personne morale, sous réserve que le cessionnaire s’engage à transformer ces immeubles en locaux d’habitation ou à y construire de tels locaux dans un délai de 4 ans, une prolongation de ce délai, n’excédant pas une année et renouvelable une fois, peut être accordée sur demande de l’acquéreur
 
@@ -8396,7 +8274,6 @@ Finalité : Encourager la mobilité durable
 <!-- /champs -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 143 -->
 
 #### 320144 Crédit d'impôt pour dépenses de création audiovisuelle et cinématographique, redevances versées aux organismes de gestion collective et rémunérations versées directement aux auteurs
 
@@ -8477,7 +8354,6 @@ Finalité : Aider le développement économique des collectivités d'Outre-mer e
 <!-- /champs -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Liste des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2022 -->
 
 ## AUTRES IMPÔTS DIRECTS
 
@@ -8511,7 +8387,6 @@ Finalité : Soutenir le secteur sportif
 <!-- /champs -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 AUTRES IMPÔTS DIRECTS Liste des dépenses fiscales Voies et Moyens II 145 -->
 
 ### Impôt sur la fortune immobilière
 
@@ -8596,7 +8471,6 @@ Finalité : Renforcer l'attractivité du territoire
 <!-- /champs -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Liste des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2022 -->
 
 ##### 440104 Exonération en faveur des petits porteurs détenant moins de 5% du capital ou des droits de vote d'une société d'investissements immobiliers cotée (SIIC)
 
@@ -8653,7 +8527,6 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 147 -->
 
 ## DROITS D'ENREGISTREMENT ET DE TIMBRE
 
@@ -8712,7 +8585,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2022 -->
 
 ### Dispositions communes aux mutations à titre gratuit et à titre onéreux
 
@@ -8773,7 +8645,6 @@ Finalité : Aider certains organismes publics et collectivités locales
 <!-- /champs -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 149 -->
 
 ##### 520105 Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des biens de cette nature
 
@@ -8854,7 +8725,6 @@ Finalité : Aider la famille des victimes d'opérations militaires ou d'actes de
 <!-- /champs -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2022 -->
 
 ##### 520109 Exonération partielle de droits de mutation des bois et forêts, des sommes déposées sur un compte d'investissement forestier et d'assurance (CIFA), des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole
 
@@ -8935,7 +8805,6 @@ Finalité : Aider les associations de protection de l'environnement ou des anima
 <!-- /champs -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 151 -->
 
 ##### 520112 Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse
 
@@ -9016,7 +8885,6 @@ Finalité : Aider les sapeurs-pompiers
 <!-- /champs -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2022 -->
 
 ##### 520118 Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral
 
@@ -9097,7 +8965,6 @@ Finalité : Aider les familles des policiers, gendarmes et agents des douanes d�
 <!-- /champs -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 153 -->
 
 ##### 520123 Exonération de droits de succession sur les immeubles non bâtis ou les droits portant sur ces immeubles, de faible valeur et indivis au sein d'une parcelle cadastrale, pour lesquels le droit de propriété du défunt n'a pas été constaté avant son décès, sous condition de reconstitution des titres de propriété
 
@@ -9178,7 +9045,6 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /champs -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2022 -->
 
 ##### 520127 Exonération de droits de mutation des dons en numéraires reçus par les victimes d'actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches
 
@@ -9259,7 +9125,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 155 -->
 
 #### Abattements
 
@@ -9344,7 +9209,6 @@ Finalité : Aider les anciens combattants
 <!-- /champs -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2022 -->
 
 #### Déductions de l'actif
 
@@ -9427,7 +9291,6 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /champs -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 157 -->
 
 ### Mutations à titre onéreux - Taxe de publicité foncière
 
@@ -9486,7 +9349,6 @@ Finalité : Favoriser les dons aux organismes d'intérêt général
 <!-- /champs -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2022 -->
 
 #### Mutations de biens meubles
 
@@ -9569,7 +9431,6 @@ Finalité : Aider certains espaces géographiques
 <!-- /champs -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 159 -->
 
 ##### 530207 Application du droit d'enregistrement de 3% (0,1% à compter du 1er août 2012) pour les actes et conventions conclues à compter du 6 août 2008 sur les cessions d'actions de sociétés d'économie mixte exerçant une activité de construction ou de gestion de logements sociaux et d'organismes d'HLM
 
@@ -9650,7 +9511,6 @@ Finalité : Favoriser la transmission d'entreprises
 <!-- /champs -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2022 -->
 
 ##### 530212 Application d'un abattement de 300 000 € sur la valeur du fonds ou de la clientèle en cas de cession en pleine propriété de fonds artisanaux, de fonds de commerce, de fonds agricoles ou de clientèles d'une entreprise individuelle ou de parts ou actions d'une société
 
@@ -9707,7 +9567,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 161 -->
 
 ### Partages et opérations assimilées
 
@@ -9790,7 +9649,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2022 -->
 
 ### Droits dus par les sociétés
 
@@ -9877,7 +9735,6 @@ Finalité : Aider le secteur immobilier
 <!-- /champs -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 163 -->
 
 ### Prélèvement de 20% sur l'assurance vie
 
@@ -9934,7 +9791,6 @@ Finalité : Favoriser l'investissement vers des actifs plus risqués et plus cib
 <!-- /champs -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2022 -->
 
 ## TAXE SUR LA VALEUR AJOUTÉE
 
@@ -9993,7 +9849,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 165 -->
 
 #### 710103 Niveau des taux en Guadeloupe, en Martinique et à La Réunion (8,5 % pour le taux normal et 2,1 % pour le taux réduit)
 
@@ -10075,7 +9930,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2022 -->
 
 #### 710108 Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes effectuant une croisière
 
@@ -10156,7 +10010,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 167 -->
 
 ### Exonérations
 
@@ -10241,7 +10094,6 @@ Finalité : Aider la garde des jeunes enfants
 <!-- /champs -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2022 -->
 
 #### Autres exonérations
 
@@ -10324,7 +10176,6 @@ Finalité : Aider le secteur piscicole
 <!-- /champs -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 169 -->
 
 ##### 720207 Exonération de TVA sur les objets d'art, de collection et d'antiquité, importés par les établissements agréés par le ministre chargé des affaires culturelles
 
@@ -10383,7 +10234,6 @@ Finalité : Aider le secteur hôtelier
 <!-- /champs -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2022 -->
 
 ##### 730206 Taux de 10% applicable à la fourniture de logements dans les terrains de camping classés
 
@@ -10464,7 +10314,6 @@ Finalité : Aider le secteur thermal
 <!-- /champs -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 171 -->
 
 ##### 730210 Taux de 10 % dans le secteur du logement locatif social pour les opérations qui ne sont pas éligibles au taux réduit de 5,5 %
 
@@ -10546,7 +10395,6 @@ Finalité : Aider à l'amélioration du logement
 <!-- /champs -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2022 -->
 
 ##### 730214 Taux de 10% pour les services d'aide à la personne fournis par des associations, des entreprises ou des organismes déclarés en application de l'article L. 7232-1-1 du code du travail
 
@@ -10627,7 +10475,6 @@ Finalité : Augmenter la part des énergies renouvelables dans la consommation
 <!-- /champs -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 173 -->
 
 ##### 730221 Taux de 10% pour la restauration commerciale (consommation sur place et vente à emporter en vue d'une consommation immédiate)
 
@@ -10710,7 +10557,6 @@ Finalité : Diminuer la consommation énergétique des logements
 <!-- /champs -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2022 -->
 
 ##### 730224 Taux de 5,5 % pour les droits d’entrée aux réunions sportives
 
@@ -10791,7 +10637,6 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 <!-- /champs -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 175 -->
 
 ##### 730228 Taux de 5,5 % applicable aux importations d’œuvres d’art, d’objets de collection, y compris en provenance d’autre État-membre de l’Union européenne et pour les livraisons d’œuvres d’art effectuées par leur auteur ou ses ayants droits – taux de 10 % applicable aux livraisons d’œuvres d’art effectuées à titre occasionnel par les personnes qui les ont utilisées pour les besoins de leurs exploitations et chez qui elles ont ouvert droit à déduction de la TVA
 
@@ -10872,7 +10717,6 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /champs -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2022 -->
 
 ##### 730232 Taux de 10 % applicable aux livraisons de bois de chauffage et produits de bois assimilés
 
@@ -10955,7 +10799,6 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /champs -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 177 -->
 
 ##### 730302 Taux de 2,10 % applicable aux ventes d'animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA
 
@@ -11036,7 +10879,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2022 -->
 
 ### Régimes particuliers
 
@@ -11119,7 +10961,6 @@ Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 179 -->
 
 ## TAXES INTÉRIEURES DE CONSOMMATION
 
@@ -11180,7 +11021,6 @@ Finalité : Favoriser le secteur du transport fluvial
 <!-- /champs -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2022 -->
 
 ##### 800119 Exonération pour les carburants destinés aux moteurs d'avions et de navires lorsqu'ils sont utilisés dans le cadre de la construction, du développement, de la mise au point, des essais ou de l'entretien des aéronefs et navires et de leurs moteurs
 
@@ -11263,7 +11103,6 @@ Finalité : Favoriser les économies d'énergie
 <!-- /champs -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 181 -->
 
 ##### 800209 Tarif réduit (remboursement) pour le gazole utilisé pour les engins à l’arrêt équipant les véhicules de transport de marchandises et les véhicules à usages spéciaux (dépanneuses, camions-grues…)
 
@@ -11344,7 +11183,6 @@ Finalité : Aider certains secteurs industriels
 <!-- /champs -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2022 -->
 
 ##### 800212 Tarif réduit pour l'E10, carburant essence pouvant contenir jusqu’à 10 % d’éthanol
 
@@ -11425,7 +11263,6 @@ Finalité : Aider certains secteurs industriels
 <!-- /champs -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 183 -->
 
 ##### 800216 Tarif réduit pour l'E85, carburant essence comprenant entre 65 % et 85 % d'éthanol
 
@@ -11507,7 +11344,6 @@ Finalité : Aider le secteur du transport routier
 <!-- /champs -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2022 -->
 
 ##### 800222 Tarif réduit (remboursement) pour le gazole utilisé comme carburant des véhicules de transport public collectif de voyageurs
 
@@ -11588,7 +11424,6 @@ Finalité : Aider le secteur du transport ferroviaire
 <!-- /champs -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 185 -->
 
 ##### 800226 Tarif réduit pour le gazole utilisé pour réaliser des travaux statiques ou de terrassement pour les besoins de certaines activités extractives soumises à une forte concurrence internationale
 
@@ -11669,7 +11504,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2022 -->
 
 ##### 800229 Tarif réduit (remboursement) pour le gazole, le fioul lourd et les gaz de pétrole liquéfiés utilisés pour les travaux agricoles et forestiers
 
@@ -11726,7 +11560,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 187 -->
 
 ### Taxe intérieure de consommation sur la fourniture d'électricité
 
@@ -11811,7 +11644,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2022 -->
 
 ##### 820204 Tarif réduit pour l’électricité consommée par les transports collectifs ferroviaires et routiers (train, métro, tramway, câble, autobus hybride rechargeable et électrique, trolleybus)
 
@@ -11892,7 +11724,6 @@ Finalité : Aider le secteur numérique
 <!-- /champs -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 189 -->
 
 ##### 820207 Tarif réduit pour l'électricité directement fournie, lors de leur stationnement à quai dans les ports, aux navires de pêche, aux navires des autorités publiques et aux navires utilisés à des fins commerciales
 
@@ -11947,7 +11778,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2022 -->
 
 ### Taxe intérieure de consommation sur le gaz naturel
 
@@ -12035,7 +11865,6 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /champs -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 191 -->
 
 ##### 830203 Tarif réduit pour le gaz naturel consommé pour déshydrater les légumes et plantes aromatiques, autres que les pommes de terres, les champignons et les truffes, par les entreprises pour lesquelles cette consommation est supérieure à 800 wattheures par euro de valeur ajoutée
 
@@ -12090,7 +11919,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2022 -->
 
 ### Taxe intérieure de consommation sur les charbons
 
@@ -12177,7 +12005,6 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /champs -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 AUTRES DROITS Liste des dépenses fiscales Voies et Moyens II 193 -->
 
 ## AUTRES DROITS
 
@@ -12212,7 +12039,6 @@ Finalité : Aider le secteur numérique
 <!-- /champs -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Liste des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2022 -->
 
 ### Taxe à l'essieu sur les véhicules lourds
 
@@ -12297,7 +12123,6 @@ Finalité : Diminuer le coût d’utilisation des véhicules de transport de mar
 <!-- /champs -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 AUTRES DROITS Liste des dépenses fiscales Voies et Moyens II 195 -->
 
 ### Taxe sur la masse en ordre de marche sur les véhicules de tourisme
 
@@ -12382,7 +12207,6 @@ Finalité : Exonérer les véhicules hybrides peu émetteurs en dioxyde de carbo
 <!-- /champs -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Liste des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2022 -->
 
 #### Dispositions diverses
 
@@ -12465,7 +12289,6 @@ Finalité : Éviter d’entraver la production de certains véhicules lourds
 <!-- /champs -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 AUTRES DROITS Liste des dépenses fiscales Voies et Moyens II 197 -->
 
 ### Contribution à l'audiovisuel public
 
@@ -12548,7 +12371,6 @@ Finalité : Aider les personnes victimes d’actes terroristes
 <!-- /champs -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Liste des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2022 -->
 
 ### Malus CO2 sur les véhicules de tourisme
 
@@ -12633,7 +12455,6 @@ Finalité : Aider les familles
 <!-- /champs -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2022 AUTRES DROITS Liste des dépenses fiscales Voies et Moyens II 199 -->
 
 #### 970105 Réduction des émissions, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 80 grammes par kilomètre, ou de 4 CV, pour les véhicules comportant au moins 8 places assises dont disposent les personnes morales
 
@@ -12688,7 +12509,6 @@ Finalité : Diminuer le prix d’acquisition des véhicules les plus onéreux
 <!-- /champs -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Liste des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2022 -->
 
 ### Composantes de la taxe générale sur les activités polluantes
 
@@ -12775,7 +12595,6 @@ Finalité : Diminuer le coût de gestion des déchets outre-mer
 <!-- /champs -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2022 AUTRES DROITS Liste des dépenses fiscales Voies et Moyens II 201 -->
 
 #### Exonérations
 
@@ -12806,7 +12625,6 @@ Finalité : Soutien aux procédés de productions recourant à la co-incinérati
 <!-- /champs -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2022 -->
 
 ## IMPÔTS LOCAUX
 
@@ -12867,7 +12685,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 203 -->
 
 ##### 040108 Abattement en faveur des entreprises dont les établissements situés dans les départements d’outre-mer peuvent bénéficier d’un abattement sur leurs bases nettes imposables à la CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
@@ -12948,7 +12765,6 @@ Finalité : Aider le secteur de la presse
 <!-- /champs -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2022 -->
 
 ##### 040111 Exonération en faveur des établissements créés dans un bassin urbain à dynamiser (BUD) pouvant bénéficier de l’exonération de CFE
 
@@ -13029,7 +12845,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 205 -->
 
 ### Taxe foncière sur les propriétés bâties
 
@@ -13114,7 +12929,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2022 -->
 
 ##### 050107 Abattement en faveur des immeubles anti-sismiques des départements d'outre-mer
 
@@ -13195,7 +13009,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2022 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 207 -->
 
 ##### 050111 Exonération des immeubles situés dans un bassin urbain à dynamiser (BUD) et rattachés à un établissement implanté dans un BUD pouvant bénéficier de l’exonération de CFE
 
@@ -13277,7 +13090,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2022 -->
 
 #### Dégrèvements à la charge de l’État
 
@@ -13360,7 +13172,6 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 <!-- /champs -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 209 -->
 
 ##### 050204 Dégrèvement égal au quart des dépenses à raison des travaux d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM
 
@@ -13419,7 +13230,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2022 -->
 
 ##### 060103 Exonération en faveur des terrains plantés en bois
 
@@ -13500,7 +13310,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2022 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 211 -->
 
 ##### 060106 Exonération en faveur des parcelles NATURA 2000
 
@@ -13583,7 +13392,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2022 -->
 
 ##### 060202 Association foncière pastorale
 
@@ -13638,7 +13446,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2022 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 213 -->
 
 ### Taxe d'habitation
 
@@ -13725,7 +13532,6 @@ Finalité : Favoriser l'accès des personnes modestes à la location d'un logeme
 <!-- /champs -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2022 -->
 
 ##### 070204 Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation
 
@@ -13784,7 +13590,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2022 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 215 -->
 
 ##### 090104 Réduction de 25 % des bases imposées en Corse au profit des communes et des EPCI. Suppression des parts départementales et régionales.
 
@@ -13865,7 +13670,6 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 <!-- /champs -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2022 -->
 
 ##### 090107 Exonération en faveur des établissements existants au 1er janvier 2006 dans les zones franches urbaines (ZFU) de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de ZFU
 
@@ -13946,7 +13750,6 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 <!-- /champs -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2022 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 217 -->
 
 ##### 090110 Exonération en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits à la commission du réseau de la diffusion de la presse et revêtent la qualité de diffuseurs de presse spécialistes
 
@@ -14027,7 +13830,6 @@ Finalité : Aider les entreprises
 <!-- /champs -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2022 -->
 
 ##### 090113 Exonération en faveur des établissements créés dans une zone de développement prioritaire
 
@@ -14110,7 +13912,6 @@ Finalité : Accompagner la politique de redéploiement des armées
 <!-- /champs -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2022 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 219 -->
 
 ##### 090202 Dégrèvement exceptionnel de la cotisation foncière des entreprises au titre de 2020 au profit des entreprises de taille petite ou moyenne des secteurs relevant du tourisme, de l’hôtellerie, de la restauration, du sport, de la culture, du transport aérien et de l’événementiel particulièrement affectés par la crise sanitaire
 
@@ -14143,7 +13944,6 @@ Finalité : Accompagner la politique de redéploiement des armées
 # Annexe
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2022 -->
 
 ## RÉPARTITION DES DÉPENSES FISCALES PAR MISSION ET PROGRAMME
 
@@ -14196,7 +13996,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2022 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 223 -->
 
 ### Aide publique au développement
 
@@ -14233,7 +14032,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p224-t371 pages=224 -->
 - **Titre** : P131 – Création
@@ -14267,7 +14065,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2022 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 225 -->
 
 <!-- tableau id=p225-t142 pages=225 -->
 - **Titre** : P212 – Soutien de la politique de la défense
@@ -14359,7 +14156,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2022 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 227 -->
 
 <!-- tableau id=p227-t600 pages=227 -->
 - **Titre** : P343 – Plan France Très haut débit
@@ -14381,7 +14177,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2022 -->
 
 ### Direction de l'action du Gouvernement
 
@@ -14434,7 +14229,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2022 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 229 -->
 
 ### Enseignement scolaire
 
@@ -14483,7 +14277,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2022 -->
 
 ### Médias, livre et industries culturelles
 
@@ -14533,7 +14326,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2022 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 231 -->
 
 ### Outre-mer
 
@@ -14584,7 +14376,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2022 -->
 
 ### Recherche et enseignement supérieur
 
@@ -14631,7 +14422,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2022 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 233 -->
 
 ### Santé
 
@@ -14703,7 +14493,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p234-t315 pages=234 -->
 - **Titre** : P157 – Handicap et dépendance
@@ -14734,7 +14523,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2022 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 235 -->
 
 ### Sport, jeunesse et vie associative
 
@@ -14805,7 +14593,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p236-t615 pages=236 -->
 - **Titre** : P205 – Affaires maritimes
@@ -14833,7 +14620,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2022 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 237 -->
 
 <!-- tableau id=p237-t255 pages=237 -->
 - **Titre** : P181 – Prévention des risques
@@ -14889,7 +14675,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p238-t467 pages=238 -->
 - **Titre** : P217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables
@@ -14932,7 +14717,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2022 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 239 -->
 
 <!-- tableau id=p239-t342 pages=239 -->
 - **Titre** : P111 – Amélioration de la qualité de l'emploi et des relations du travail
@@ -15027,7 +14811,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2022 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 241 -->
 
 <!-- tableau id=p241-t706 pages=241-242 -->
 - **Titre** : P112 – Impulsion et coordination de la politique d'aménagement du territoire
@@ -15063,7 +14846,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p242-t674 pages=242-243 -->
 - **Titre** : P147 – Politique de la ville
@@ -15086,7 +14868,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2022 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 243 -->
 
 ### Avances à l'audiovisuel public
 
@@ -15101,7 +14882,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Annexe Voies et Moyens II CORRESPONDANCE JURIDIQUE PLF 2022 -->
 
 ## CORRESPONDANCE JURIDIQUE DES DÉPENSES FISCALES ET DES MODALITÉS DE CALCUL DE L'IMPÔT
 
@@ -15603,7 +15383,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Annexe Voies et Moyens II CORRESPONDANCE JURIDIQUE PLF 2022 -->
 
 <!-- tableau id=p254-t439 pages=254-255 -->
 | Code des douanes | Dépense fiscale |
@@ -15654,7 +15433,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2022 CORRESPONDANCE JURIDIQUE Voies et Moyens II Annexe 255 -->
 
 <!-- tableau id=p255-t410 pages=255 -->
 | Bulletin Officiel des Finances Publiques | Dépense fiscale |

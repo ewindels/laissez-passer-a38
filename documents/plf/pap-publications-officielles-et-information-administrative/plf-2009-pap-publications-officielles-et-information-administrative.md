@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -83,7 +82,6 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2009 Publications officielles et information administrative Mission 7 -->
 
 ### MISSION
 
@@ -97,7 +95,6 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2009 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -114,7 +111,6 @@ La mission « Publications officielles et information administrative » réunit 
 - moderniser les activités en poursuivant « l’innovation numérique », - renforcer la coopération des deux directions en lui donnant un nouvel élan, - consolider la situation financière et assurer l’équilibre budgétaire. Cette stratégie s’appuie sur les compétences des deux entités, se renforce par la complémentarité des missions et favorise un développement de leur activité. Ensemble, la DJO et la DDF constituent une chaîne intégrée de production, d’édition, de diffusion et d’information, elles fournissent une offre globale multi-supports, elles assurent un service d’intérêt général et se positionnent en prestataires commerciaux dans leur domaine. Lors du Conseil de modernisation des politiques publiques (CMPP) du 12 décembre 2007, la mission d’édition, de diffusion et d’information publique assurée par la DJO et la DDF a été confirmée, les deux entités étant invitées à en intensifier la modernisation et à en revoir l’organisation. Les directions vont proposer des services numériques facilitant l’accès au droit, rénover l’offre d’édition et de diffusion d’ouvrages et périodiques et élargir les prestations de données économiques, juridiques et financières. L’ensemble de ces mesures devrait permettre une diversification des ressources à même de contrebalancer les pertes financières liées aux évolutions d’obligations légales de publications, tout en autorisant certains investissements générateurs d’économies sur le moyen terme, notamment en matière de personnels, dans le secteur de l’imprimerie.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Publications officielles et information administrative 9 -->
 
 ### PRÉSENTATION DE L’ÉVOLUTION PLURIANNUELLE DES CRÉDITS POUR 2009-2011
 
@@ -143,7 +139,6 @@ La mission « Publications officielles et information administrative » réunit 
 Les réformes engagées par les deux directions sont au cœur de cette programmation : D’une part, la DJO et la DDF poursuivent leur coopération en matière d’édition et de diffusion et, après avoir réuni leurs services comptables au 1er janvier 2008, ont rassemblé au 1er juillet 2008 leurs services informatiques, dorénavant rattachés au programme 621 « Accès au droit, publications officielles et annonces légales ». Par ailleurs, les deux directions ont lancé un vaste chantier d’unification de leurs systèmes informatiques avec une première étape pour les systèmes financiers en 2009 et une seconde étape en 2010 avec le système de gestion de la relation clients. Enfin, une collaboration des services « achat-marchés », communication et promotion est mise en œuvre depuis 2008. Au titre de la révision générale des politiques publiques (RGPP), la DDF réorganise le dispositif du renseignement administratif ; après avoir, dès le printemps 2008, étendu les horaires d’accueil téléphonique du « 3939 » et supprimé la surtaxe d’appel, elle va mettre en place en 2009 un centre unique. Les préconisations du CMPP du 12 décembre 2007 ont amené les deux directions à remettre au Secrétaire Général du Gouvernement un projet stratégique commun de développement et d’innovation qui crée les conditions de leur réunion dans une entité commune. Le calendrier et les modalités de mise en place de celle-ci, non encore connus, n’ont pu être actés et chiffrés précisément dans le projet de budget triennal.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Publications officielles et information administrative 11 -->
 
 ### 2009 / 2011 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -163,7 +158,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission TABLEAU D’ÉQUILIBRE PLF 2009 -->
 
 ## TABLEAU D’ÉQUILIBRE
 
@@ -208,7 +202,6 @@ Avertissement
 [^2]: 2 Résultat d’exploitation et dotation aux amortissements
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2009 Publications officielles et information administrative ÉVALUATION DES RECETTES Mission 13 -->
 
 ## ÉVALUATION DES RECETTES
 
@@ -253,7 +246,6 @@ Totaux recettes nettes du budget annexe 197 583 500 193 052 689 -4 530 811
 Totaux recettes nettes y.c. FDC et ADP 197 583 500 193 052 689 -4 530 811
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission ÉVALUATION DES RECETTES PLF 2009 -->
 
 <!-- tableau id=p014-t135 pages=14 -->
 - **Titre** : Recettes des Journaux officiels
@@ -301,7 +293,6 @@ Leur évaluation a été faite à droit constant, de manière sincère, mais vol
 - La Direction des Journaux officiels souhaite développer un projet de valorisation de son site (projet « France Annonces ») et diversifier son offre d’annonces en matière de marchés publics : mise en valeur d’annonces, ventes à la carte de données et publicité. L’ensemble devrait apporter des recettes additionnelles à partir du dernier trimestre 2009 seulement, un investissement préalable étant nécessaire (cf. projets d’investissements). Un objectif de 6 M€ étant visé à fin 2011.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 Publications officielles et information administrative ÉVALUATION DES RECETTES Mission 15 -->
 
 - Une meilleure valorisation de son patrimoine incorporel est également envisagée : d’une part en diversifiant les prestations offertes sur les bases de données économiques (voir ci-dessus), d’autre part en augmentant raisonnablement les montants des redevances pour mise à disposition des bases de données juridiques dont le potentiel économique existant est réel ; le produit attendu sur licences, tout confondu, est de 3,4 M€ en 2009, l’exécution 2007 faisant apparaître un chiffre d’affaires de 0,6 M€. L’ensemble de ces mesures reste insuffisant pour couvrir totalement la perte potentielle de 17 M€ liée au BALO et au BODACC. Les augmentations tarifaires complémentaires ont donc été prévues sur les prestations habituelles :
 
@@ -335,7 +326,6 @@ Leur évaluation a été faite à droit constant, de manière sincère, mais vol
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -353,7 +343,6 @@ Leur évaluation a été faite à droit constant, de manière sincère, mais vol
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -378,7 +367,6 @@ Leur évaluation a été faite à droit constant, de manière sincère, mais vol
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -399,7 +387,6 @@ Leur évaluation a été faite à droit constant, de manière sincère, mais vol
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 19 -->
 
 <!-- tableau id=p019-t260 pages=19 -->
 - **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
@@ -417,7 +404,6 @@ Leur évaluation a été faite à droit constant, de manière sincère, mais vol
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -438,7 +424,6 @@ Leur évaluation a été faite à droit constant, de manière sincère, mais vol
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 21 -->
 
 <!-- tableau id=p021-t260 pages=21 -->
 - **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
@@ -454,7 +439,6 @@ Leur évaluation a été faite à droit constant, de manière sincère, mais vol
 # PROGRAMME 621
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 Accès au droit, publications officielles et annonces légales Programme n° 621 23 -->
 
 ### PROGRAMME 621
 
@@ -471,7 +455,6 @@ Leur évaluation a été faite à droit constant, de manière sincère, mais vol
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès au droit, publications officielles et annonces légales Programme n° 621 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -512,7 +495,6 @@ Afin de prévenir les évolutions réglementaires en matière d’annonces, la D
 ### INDICATEUR 3.2 Efficience de la gestion des ressources humaines
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 621 Accès au droit, publications officielles et annonces légales 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -541,7 +523,6 @@ Afin de prévenir les évolutions réglementaires en matière d’annonces, la D
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès au droit, publications officielles et annonces légales Programme n° 621 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -575,7 +556,6 @@ Afin de prévenir les évolutions réglementaires en matière d’annonces, la D
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 621 Accès au droit, publications officielles et annonces légales 27 -->
 
 ### ACTION n° 02 : Diffusion des données
 
@@ -608,7 +588,6 @@ Afin de prévenir les évolutions réglementaires en matière d’annonces, la D
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès au droit, publications officielles et annonces légales Programme n° 621 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### ACTION n° 03 : Soutien technique, administratif et commercial
 
@@ -642,7 +621,6 @@ Afin de prévenir les évolutions réglementaires en matière d’annonces, la D
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 621 Accès au droit, publications officielles et annonces légales 29 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -676,7 +654,6 @@ Afin de prévenir les évolutions réglementaires en matière d’annonces, la D
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès au droit, publications officielles et annonces légales Programme n° 621 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -700,7 +677,6 @@ Action n°02 (34,01%)
 Action n°03 (25,91%)
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 621 Accès au droit, publications officielles et annonces légales 31 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -711,7 +687,6 @@ La Direction des Journaux officiels (DJO), service du Premier ministre non doté
 - « édition publique et information administrative » (programme 622, dont la Direction de la Documentation Française est responsable). Organisée en deux sous-directions, la Direction des Journaux officiels comprend une dizaine de services qui devraient mobiliser 550 personnels permanents à fin 2008. S’y ajoutent 270 salariés-actionnaires de la Société Anonyme de Composition et d’Impression (SACI-JO) liée à l’État par convention du 31/12/1945 modifiée et implantée dans les mêmes locaux que la Direction des Journaux officiels. Les Journaux officiels remplissent deux missions principales de service public : d’une part, mettre à la disposition de tous les normes juridiques françaises (lois, décrets et conventions collectives) ainsi que les débats parlementaires et les décisions du Conseil constitutionnel, et, d’autre part, publier les annonces légales ou économiques et financières. La finalité du programme est de développer des moyens pour acquérir, traiter et diffuser ces données sous forme imprimée et/ou par voie électronique, dans des conditions garantissant leur intégrité, dans les meilleurs délais et à moindre coût. En plus du Journal officiel Lois et Décrets paraissant 6 jours sur 7, y compris les jours fériés, sont ainsi publiées les éditions des travaux parlementaires (débats, questions et documents), du Conseil économique et social et certains bulletins ministériels. Depuis 1993, les Journaux officiels sont également chargés de la production et de la diffusion des bases de données juridiques officielles mises en ligne sur le site Internet legifrance.gouv.fr. Elles constituent, dans le cadre du projet gouvernemental de mise à disposition du citoyen des données juridiques essentielles, la pierre angulaire du service public de l’accès gratuit au droit, disponible depuis septembre 2002. Les Journaux officiels assurent enfin la publication des annonces légales. Il s’agit des annonces de création, de modification ou de dissolution d’associations ou de fondations d’entreprises, publiées au Journal officiel Associations et Fondations d’entreprise, des avis d’appel public à la concurrence publiés au Bulletin officiel des annonces des marchés publics (BOAMP), des annonces des sociétés cotées en bourse ou faisant appel à l’épargne publique, publiées au Bulletin des annonces légales obligatoires (BALO), et des informations légales sur les entreprises, publiées au Bulletin officiel des annonces civiles et commerciales (BODACC). En regroupant ces annonces au niveau national et en les publiant sur support papier et informatique, les Journaux officiels assurent, en toute transparence, la publicité légale de ces informations nécessaires au bon fonctionnement de la vie économique et sociale. Le découpage du programme 621 s'appuie sur les métiers exercés, en distinguant les opérations de collecte et de traitement des données (action n° 1), les opérations de diffusion (action n° 2) et les activités de soutien (action n°3). Dans l'exercice de ces trois types de métiers, la Direction des Journaux officiels s'est fixée des objectifs pluriannuels ambitieux. Entrée résolument dans la révolution du numérique, elle s'est également engagée dans une stratégie de modernisation sociale et intensifie sa démarche de collaboration avec la Direction de la Documentation Française. Service régalien par excellence, la Direction des Journaux officiels se doit d’être exemplaire dans son engagement au profit de la modernisation de l’Etat et de contribution à la diminution des charges publiques. Ainsi, dans le cadre de la mise en œuvre des décisions prises lors du premier conseil de la modernisation des politiques publiques a été préconisée une organisation nouvelle de la mission d’édition, de diffusion et d’information assurée par la Documentation française et les Journaux officiels, cette refondation se traduisant par la création d’un nouvel organisme qui succèdera, au sein des services du Premier ministre, aux deux entités. L’organisation cible est en cours de définition et le calendrier du processus, non arrêté, ne permet pas au jour de rédaction du présent projet annuel de performances, d’acter précisément certaines évolutions. Les objectifs et indicateurs de performance définis pour le budget 2009 ne présentent donc pas de modification substantielle par rapport à ceux de 2008, en l’absence de définition précise du nouveau périmètre. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès au droit, publications officielles et annonces légales Programme n° 621 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ACTION n° 01 : Intégration et édition des données
 
@@ -720,7 +695,6 @@ ACTION n° 02 : Diffusion des données
 ACTION n° 03 : Soutien technique, administratif et commercial
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 621 Accès au droit, publications officielles et annonces légales 33 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -749,7 +723,6 @@ Cette action regroupe les crédits nécessaires à la collecte, au traitement et
 - Suivi vigilant également pour l’indicateur créé en 2008 (coût moyen de la page traitée pondérée), prenant en compte la nature des productions : volume, support, complexité, dans le cadre de la mutualisation des compétences avec la SACI-JO.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès au droit, publications officielles et annonces légales Programme n° 621 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### ACTION n° 02 Diffusion des données
 
@@ -762,12 +735,10 @@ Cette action regroupe les activités visant à diffuser les publications au moin
 Cette action regroupe les crédits affectés aux activités transversales et concerne les fonctions de direction, ainsi que le service des ressources humaines, l’agence comptable unique DJO-DDF, le service des moyens généraux, la division des systèmes d’information et le service du budget, de la gestion économique et du pilotage. Ces crédits intègrent également le financement des dépenses qui ne peuvent être affectées aux actions 1 et 2 (charges sociales, caisse des pensions, œuvres sociales, indemnisation des départs anticipés, etc…). Une réorganisation importante est intervenue en janvier 2008 sur le plan comptable, avec la création d’un service comptable commun à la Direction des Journaux officiels et à la Direction de la Documentation française, placé sous l’autorité d’un comptable unique et regroupé dans les locaux de la Direction des Journaux officiels. Un seul système informatique pour les modules de comptabilité générale et de comptabilité budgétaire sera utilisé à partir de 2009 (progiciel de gestion intégré ORACLE, fonctionnant à la DJO depuis 2006), première étape vers un système totalement commun (gestion clientèle, achats, etc…) prévu pour 2010.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 621 Accès au droit, publications officielles et annonces légales 35 -->
 
 Dans la même optique d’économies d’échelle, la décision d'unifier la gestion informatique entre la direction de la Documentation Française et la direction des Journaux officiels, prise en 2007, s’est concrétisée en juillet 2008 (sans modification budgétaire jusqu’au 31/12/2008) et se traduira à partir de 2009 par le transfert des personnels et charges informatiques de la DDF vers la DJO. Ces évolutions en matière de personnels et de crédits sont toutefois trop récentes pour faire l’objet d’une traduction révélatrice sur 2009 dans les deux indicateurs dédiés à l’action « soutien » (efficience bureautique et efficience de gestion des ressources humaines),  aucun autre indicateur n’ayant été ajouté, en l’absence de visibilité sur l’organisation future devant succéder aux deux directions actuelles. De même, la création de la nouvelle entité modifiera très certainement les valeurs cibles indiquées au présent projet, sans possibilité de chiffrage plus précis à ce stade.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès au droit, publications officielles et annonces légales Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -806,7 +777,6 @@ Précisions méthodologiques :
 L'objectif est de publier les annonces au BOAMP (Bulletin officiel des annonces des marchés publics) dans des délais les plus courts possibles. La qualité des prestations de la DJO constitue un gage de la pérennité de sa présence dans un secteur désormais largement ouvert à la concurrence. Précisions méthodologiques : Seuls les avis d’appels publics à la concurrence (AAPC) publiés au BOAMP (environ 130.000 annonces par an) sont concernés et non les avis d’attribution du BOAMP ou les avis du BODACC (Bulletin officiel des annonces civiles et commerciales) ou du BALO (Bulletin des annonces légales obligatoires). Le choix a été fait de suivre le délai de publication des seules annonces (avis d’appel d’offres) du BOAMP en raison de l’importance de ces avis en termes de réactivité et d'enjeu économique (point de départ de la procédure des marchés publics); la création d’un indicateur unique fusionnant les 200.000 avis du BOAMP (délai réglementaire de 11 jours, 6 jours à partir du 01/09/06), les 1.900.000 avis du BODACC (sans délai réglementaire mais avec une publication de 15 à 25 jours), les 17.000 avis du BALO (publication dans les 2,5 jours mais souvent avec des avis envoyés 10 ou 15 jours à l'avance pour une édition programmée) ou les 120.000 avis du JOAFE (Journal officiel des associations et fondations d’entreprises, délai d'1 mois) n’aurait pas permis d’avoir une information significative. Le délai examiné est celui entre la date de dépôt de l’annonce par l’annonceur et la date de parution aux Journaux officiels. Commentaire : Des difficultés en 2006 (obligation réglementaire nouvelle de publier les annonces de marché sous 6 jours au lieu de 11 jours jusqu’en septembre 2006) n’ont pas permis d’atteindre les valeurs initialement espérées. Toutefois, les efforts déployés par la DJO ont permis d’obtenir un bon résultat en 2007 (86,6 %), dépassant l’objectif réactualisé. En 2009, la mise en place de la nouvelle plate-forme éditoriale (NPPE) pourrait perturber momentanément les délais de publication, d’où une valeur revue un peu à la baisse (85%). La DJO envisage le suivi  de cet indicateur et son extension éventuelle dans les années à venir à d’autres catégories d’annonces.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Accès au droit, publications officielles et annonces légales 37 -->
 
 ### INDICATEUR 1.3 : Coût moyen de traitement de la page pondérée
 
@@ -833,7 +803,6 @@ Il s'agit de mesurer la pertinence des supports choisis au travers de leur audie
 - Indicateur 3 : il a vocation à évaluer l’action de la Direction des Journaux officiels pour mettre à disposition du plus grand nombre de citoyens l’information juridique et légale en continuant à produire des éditions papiers. Bien que la diffusion gratuite par internet concurrence fortement les ventes de publication papier, la DJO inscrit son action dans une démarche de service public en maintenant une diffusion papier.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès au droit, publications officielles et annonces légales Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 2.1 : Nombre de visiteurs uniques sur les sites divisé par le coût de gestion des sites
 
@@ -879,7 +848,6 @@ Précisions méthodologiques Nature précise des données de base : enquête de 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Accès au droit, publications officielles et annonces légales 39 -->
 
 Précisions méthodologiques : L'objectif d'atteindre le public le plus large doit être réalisé au meilleur coût. Cet indicateur (qui inclut les coûts de fabrication) doit permettre de mesurer la productivité de la DJO. Mode de calcul : ensemble des coûts de fabrication, d’expédition et de distribution pour la période (en euros), incluant les coûts des personnels de la DJO mis à disposition de la Documentation Française. Source de données : comptabilité analytique. OBJECTIF n° 3 : Assurer à moindre coût le soutien
 
@@ -906,7 +874,6 @@ Au numérateur : coût des achats de PC fixes et portables, imprimantes, serveur
 - du contenu du RGI à venir sur le volet bureautique, le passage à Open-Office ayant une incidence notablement différente de celle attachée à une mise à jour vers MS-Office 2007. En effet, s’il s’avérait qu’Open-Office ne soit pas considéré à l’avenir comme une orientation formelle, les dépenses à consacrer à MS-Office 2007 nécessiteraient un quasi doublement du budget licences et donc un accroissement significatif de l’indicateur.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès au droit, publications officielles et annonces légales Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 3.2 : Efficience de la gestion des ressources humaines
 
@@ -921,7 +888,6 @@ Au numérateur : coût des achats de PC fixes et portables, imprimantes, serveur
 Précisions méthodologiques : Effectifs gérants (en ETPT) consacrant la majeure partie de leur temps à la gestion des RH (formation, conditions de travail, pilotage, administration, paye, gestion des pensions et prévoyance), rapportés aux effectifs gérés (effectif physique moyen présent en fin de mois). Il est à noter que cet indicateur ne rend pas totalement compte de la complexité de gestion des ressources humaines dans le cadre de mesures de modernisation nécessitant un accompagnement particulier des personnels. Il faut également souligner le fait que la DJO gère intégralement ses personnels et leurs carrières : recrutement, avancement, départ en retraites et paye. Evaluation : Durant les deux premières années des plans de modernisation sociale (2007/2008), l’effectif géré devrait connaître une hausse sensible, par suite de l’accroissement transitoire du recours aux CDD, afin de mener à bien les grands projets en cours, et du « stock » de salariés entrés dans les dispositifs de préretraite (CATS, CFA, CAAPAT) et restant encore à gérer. Celui-ci devrait commencer à décroître après 2009 (fin du dispositif CATS) puis 2010 (fin du dispositif du CFA) jusqu’en 2012. A noter : en 2009, le programme 621 prend en charge la gestion des personnels informaticiens de la DDF, sur ses crédits et dans son plafond d’emplois, ce qui atténue l’effet de la baisse due aux plans de départs anticipés.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2009 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -957,7 +923,6 @@ Avertissement
 Le plan de cessation anticipée d’activité des personnels (CAAPAT) de la direction des Journaux officiels entre, en 2009, dans sa troisième année d’application. Les chiffres inscrits pour 2009 prennent en compte les seuls départs confirmés dans le cadre de ce dispositif, ce dernier étant basé sur le volontariat. Le second élément marquant est le transfert au 01/01/2009 des personnels informaticiens de la Direction de la Documentation française, soit 18 ETPT, aux fins de constituer une Division des systèmes d’Information (DSI) commune aux deux entités. Ce transfert a pour effet de renforcer le poids des effectifs de cadres et experts dans la structure des emplois du programme. Enfin, en 2009 sera initiée une diminution du recours aux contrats à durée déterminée (CDD), opération rendue possible par les gains de productivité attendus des nouveaux outils tels que la NPPE (nouvelle plate forme éditoriale). Le plafond d’emploi pour 2009 s’établit ainsi à 588 ETPT.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p042-t155 pages=42 -->
 - **Titre** : Le coût moyen par catégorie d’emploi indiqué ci-dessous intègre les rémunérations principales, les primes et les charges sociales.
@@ -1012,7 +977,6 @@ L’écart entre les dépenses de personnel du programme dans les deux tableaux 
 Le rappel des cotisations employeurs concernant les exercices 2006 et 2007 d’un montant de 433 000 € est régularisé en 2008.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p044-t173 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1035,12 +999,10 @@ Le rappel des cotisations employeurs concernant les exercices 2006 et 2007 d’u
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2009 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 45 -->
 
 Le regroupement de services et redistribution des surfaces : opération commencée en 2005 devant se poursuivre après 2011 La nouvelle plate-forme de production éditoriale (NPPE) : opération démarrée en 2005  dont la fin est prévue en 2010. A ces opérations déjà lancées, s’ajoutent le projet « France annonces » ainsi que tous les projets induits par la mise en place d’une direction des services informatique commune avec la Direction de la Documentation française. Le solde des crédits de paiement nécessaires après 2011 pour couvrir les engagements non couverts au 31-12-2009 d’un montant de 3 274 340€  se rapportent quasiment exclusivement à l’opération de regroupement des services.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1078,7 +1040,6 @@ Les crédits de fonctionnement 2009 pour les achats et services extérieurs s’
 Les dépenses d’investissement qui s’élèvent à 0,7 M€ en AE et 1,55 M€ en CP, permettent de continuer à financer deux projets stratégiques : la refonte du système de production des bases de données (300 000 € en AE et en CP) et la nouvelle plate-forme de production éditoriale (1 050 000 € en CP).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2009 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 47 -->
 
 <!-- tableau id=p047-t188 pages=47 -->
 - **Titre** : A ces deux projets stratégiques s’ajoute un troisième : le projet SOLON prévu à hauteur de 400 000 € en AE et 200 000 € en CP. ACTION n° 02 : Diffusion des données
@@ -1120,7 +1081,6 @@ Les crédits de fonctionnement sont équivalents à ceux de 2008. Cette stabilit
 - les dépenses de téléphone, d’études, documentation et diverses collaborations : 0,76 M€ en AE et CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### AUTRES CHARGES DE GESTION COURANTE
 
@@ -1168,7 +1128,6 @@ Les dépenses estimées à 8,4 M€ en AE et à 8,2 M€ en CP sont en hausse de
 - d’autres dépenses comme les frais de mission, les frais de stockage, la maintenance pour 0,3 M€ en AE et 0,6 M€ en CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2009 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 49 -->
 
 ### AUTRES CHARGES DE GESTION COURANTE
 
@@ -1201,7 +1160,6 @@ Les dépenses d’investissement s’établissent à 4,25 M€ en AE et à 4 M�
 # PROGRAMME 622
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2009 Édition publique et information administrative Programme n° 622 51 -->
 
 ### PROGRAMME 622
 
@@ -1218,7 +1176,6 @@ Les dépenses d’investissement s’établissent à 4,25 M€ en AE et à 4 M�
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Édition publique et information administrative Programme n° 622 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1249,7 +1206,6 @@ La Direction de la Documentation française (DDF) confirme sa position de réfé
 ### INDICATEUR 4.1 Efficience de la gestion des ressources humaines
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 622 Édition publique et information administrative 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1278,7 +1234,6 @@ La Direction de la Documentation française (DDF) confirme sa position de réfé
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Édition publique et information administrative Programme n° 622 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -1313,7 +1268,6 @@ La Direction de la Documentation française (DDF) confirme sa position de réfé
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 622 Édition publique et information administrative 55 -->
 
 ### ACTION n° 02 : Renseignement administratif
 
@@ -1332,7 +1286,6 @@ La Direction de la Documentation française (DDF) confirme sa position de réfé
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Édition publique et information administrative Programme n° 622 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### ACTION n° 03 : Soutien
 
@@ -1362,7 +1315,6 @@ La Direction de la Documentation française (DDF) confirme sa position de réfé
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 622 Édition publique et information administrative 57 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1395,7 +1347,6 @@ La Direction de la Documentation française (DDF) confirme sa position de réfé
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Édition publique et information administrative Programme n° 622 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1419,7 +1370,6 @@ Action n°02 (20,47%)
 Action n°03 (11,79%)
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 622 Édition publique et information administrative 59 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1432,7 +1382,6 @@ ACTION n° 02 : Renseignement administratif
 ACTION n° 03 : Soutien
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Édition publique et information administrative Programme n° 622 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1457,7 +1406,6 @@ L’action retrace les différentes activités de la Direction de la Documentati
 L’action retrace l’activité des Centres interministériels de renseignements administratifs (CIRA) en faveur du renseignement administratif par téléphone. Elle regroupe notamment l’activité du secrétariat général des CIRA et les centres implantés à Paris et en région.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 622 Édition publique et information administrative 61 -->
 
 Expérimenté il y a déjà 50 ans et développé depuis à travers 9 centres interministériels en région, le renseignement administratif par téléphone a pris une nouvelle ampleur avec la création fin 2003 puis l’extension du numéro unique «Allô 39-39». Créé à l’initiative du Président de la République comme un instrument pour réduire la fracture numérique, ce service s’appuie sur une plateforme (centre d’appels) qui garantit une réponse rapide aux usagers et les réoriente, en cas de nécessité, vers les services spécialisés soit des CIRA, soit des ministères partenaires. Une réforme de l’information délivrée par téléphone aux usagers sera engagée, dès 2009, dans l’objectif d’améliorer la qualité et l’efficience du renseignement téléphonique. Les neuf CIRA dont la dispersion géographique ne tenait qu’à la volonté, aujourd’hui sans objet, de minimiser le coût pour l’usager de la communication téléphonique, seront regroupés en un centre unique pour leur permettre d’atteindre une taille critique et de rassembler toutes les compétences en un seul lieu. ACTION n° 03 Soutien
 
@@ -1466,7 +1414,6 @@ Expérimenté il y a déjà 50 ans et développé depuis à travers 9 centres in
 Outre les dépenses de titre 2 de la sous-direction en charge de l’administration générale de la Documentation française, le périmètre de cette action est élargi pour 2009, aux dépenses des moyens généraux, de formation, de restauration des agents, de déplacement et de travaux d’investissement. Constituée des départements « Ressources humaines », « Marchés et Achats », « Moyens généraux », « Affaires financières », et d’une « Mission de contrôle de gestion et de contrôle interne », la sous-direction assure un rôle de secrétariat général au sein de la direction. La création d’une division informatique commune située à la DJO conduit pour le PLF 2009 à transférer 18 ETPT et 1,2 M€ de crédits de fonctionnement du programme 622 vers le programme 621.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Édition publique et information administrative Programme n° 622 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1490,7 +1437,6 @@ Précisions méthodologiques :
 Le coût unitaire sur le portail internet « service-public.fr » est établi à partir des données détaillées de comptabilité analytique, hors contributions au contenu venant d’autres services ministériels. Pour le calcul du coût d’un renseignement administratif délivré par téléphone, un compte de résultat annuel a été construit en prenant en compte toutes les charges et les produits se rattachant à la production de ce service pour l’usager, y compris les contributions des plateformes Info Consommation et Info Emploi. Sources des données : les données de calcul sont extraites des systèmes de comptabilité générale et analytique de la Documentation française.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 622 Édition publique et information administrative 63 -->
 
 Explications sur la construction de l’indicateur :
 
@@ -1517,7 +1463,6 @@ Commentaire sur l’indicateur : L’indicateur de qualité du portail « servic
 - c’est également un indicateur de qualité, à travers le coefficient de satisfaction des usagers mesuré globalement par l’enquête d’opinion.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Édition publique et information administrative Programme n° 622 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 2.2 : Indicateur de qualité de service du renseignement administratif par téléphone
 
@@ -1558,7 +1503,6 @@ L’indicateur est calculé selon les modalités suivantes :
 - L’indicateur a une double signification : a) Il permet de mesurer les fluctuations de la diffusion des publications administratives éditées par la Documentation française et de les analyser en échappant au biais de la recherche d’un effet volume par l’augmentation délibérée du nombre de nouveautés. En outre, à nombre de nouveautés constant, il retrace la performance commerciale de la Direction.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 622 Édition publique et information administrative 65 -->
 
 b)  Il permet d’évaluer les résultats de la politique de diffusion, qui vise, à offre éditoriale et coûts constants, à augmenter les ventes, à la fois pour assurer l’équilibre de cette activité commerciale et pour toucher un plus vaste public. La qualité de la diffusion s’applique aussi aux publications éditées par la Documentation française pour le compte des institutions nationales, des ministères et établissements publics. Ainsi, selon l’évolution d’une année sur l’autre de la valeur de l’indicateur, on peut en déduire que :
 
@@ -1584,7 +1528,6 @@ Ce nouvel objectif, mis en place à la suite du changement de cadre budgétaire,
 Précisions méthodologiques : Numérateur : nombre des gestionnaires RH à la direction de la Documentation française. Dénominateur : effectif géré (nombre d’agents compris dans le plafond d’emplois). Le changement de cadre budgétaire de la DDF n’ayant pas modifié la situation de ses agents, une convention de gestion a été établie avec la direction des services administratifs et financiers (DSAF) des services du Premier ministre (programme 129), qui en conséquence continue d’assurer certaines tâches de gestion relatives à sa compétence statutaire. Aux effectifs propres (dénominateur), on peut ajouter 81 agents mis à disposition des CIRA et dont la gestion de proximité est assurée par le département des ressources humaines de la DDF, afin d’évaluer la performance de ce dernier. Une quasi-stabilité du ratio est envisagée, liée à la réduction des effectifs, ainsi qu’à la prise en charge de compétences nouvelles par le département des ressources humaines de la DDF. Source des données : Sous-direction de l’administration (départements des ressources humaines). L’indicateur relatif à l’efficience bureautique présenté au PLF 2008 disparaît en 2009 du programme 622 avec la création d’une division informatique commune à la DDF et à la DJO rattachée au programme 621.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1623,7 +1566,6 @@ Avertissement
 En 2009 le plafond d’emplois pour le programme « Edition et information administrative » est de 385 ETPT dont 4 de catégorie A+, 103 de catégorie A, 55 de catégorie B, 117 de catégorie C et 106 contractuels. L’impact sur le schéma d’emploi du regroupement des 9 CIRA ne se manifestera qu’en 2010 (cf. programmation pluriannuelle).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 67 -->
 
 <!-- tableau id=p067-t144 pages=67 -->
 - **Titre** : Le coût moyen global (y compris charges sociales) est réparti comme suit par catégorie d’emplois :
@@ -1671,14 +1613,12 @@ Le PLF 2009 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 
 Le montant de la contribution employeur au CAS Pensions est de 4,04 M€ au titre des personnels civils (taux de 60,76% à compter du 1er janvier 2009). Le montant de la cotisation employeur au Fonds national d’aide au logement est d’environ 54 000 € en 2009, compte tenu de l’achèvement de l’alignement sur les taux du secteur privé (taux de 0,5%, dont 0,1% pour la rémunération sous plafond de sécurité sociale et 0,4% pour la rémunération déplafonnée).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 69 -->
 
 <!-- tableau id=p069-t173 pages=69 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1701,7 +1641,6 @@ Le montant de la contribution employeur au CAS Pensions est de 4,04 M€ au titr
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1740,7 +1679,6 @@ Les achats et les services extérieurs s’élèvent pour 2009 à 14 091 000 eur
 Les autres charges de gestion courante pour 2009 (droits d’auteurs, concession de logiciels, redevances) s’élèvent à 700 000 euros en AE et 650 000 euros en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 71 -->
 
 <!-- tableau id=p071-t150 pages=71 -->
 - **Titre** : ACTION n° 02 : Renseignement administratif
@@ -1779,7 +1717,6 @@ Les achats et les services extérieurs de l’action 2 pour 2009, d’un montant
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### EFFECTIFS
 

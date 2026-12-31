@@ -177,7 +177,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Travail, emploi et administration des ministères sociaux
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -204,7 +203,6 @@ Dans une logique d’amélioration de la qualité de l’emploi et de sécurisat
 Le programme 155 « Soutien des ministères sociaux » regroupe les moyens nécessaires à l’accomplissement des missions de l’ensemble des champs d’activité des administrations en charge des affaires sociales : santé, travail, emploi, solidarités et cohésion sociale : les emplois et la masse salariale associée, tant en administration centrale qu’en services déconcentrés, le financement des activités de soutien (en particulier les systèmes d’information, les fonctions juridiques, statistiques, la communication ou encore le fonctionnement courant).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 Il porte également la subvention pour charges de service public des agences régionales de santé (ARS), ainsi que celle de l’Institut national du travail, de l’emploi et de la formation professionnelle (INTEFP).
 
@@ -225,7 +223,6 @@ Sur le volet de l’appui aux mutations économiques, des dispositifs permettent
 S’agissant de la préservation de l’emploi, le dispositif d’activité partielle (AP) peut être mobilisé rapidement par les entreprises qui subissent des baisses d’activité. En complément de l’AP, dans un contexte de tensions macroéconomiques et d’extinction progressive de l’activité partielle de longue durée (APLD), le dispositif d’activité partielle de longue durée rebond (APLD-R), institué par l’article 193 de la loi de finances 2025, permet de soutenir les entreprises subissant des difficultés durables qui ne sont pas de nature à compromettre leur pérennité. Ce dispositif prévoit une plus grande conditionnalité des aides versées, via la prise d’engagements renforcés de l’employeur en matière de maintien dans l’emploi et de formation professionnelle et un renforcement du pouvoir de contrôle et de sanction de l’autorité administrative. L’entrée dans ce dispositif est possible jusqu’au 28 février 2026.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 Sur le volet des transitions professionnelles, l’accord national interprofessionnel du 25 juin 2025 en faveur des transitions et reconversions professionnelles prévoit une rationalisation des dispositifs favorisant les mobilités professionnelles à l’initiative des entreprises en remplaçant Transco et Pro A par un seul dispositif appelé « Période de reconversion professionnelle ». Il permet de traiter les mobilités internes ou externes des salariés avec pour objectif de mieux sécuriser les parcours de transition et de reconversion professionnelle, de faire progresser le nombre de bénéficiaires et de renforcer le lien entre formation et emploi, en cohérence avec les besoins des entreprises et des salariés.
 
@@ -240,7 +237,6 @@ Enfin, sur le volet des exonérations de cotisations sociales, la loi de finance
 Le programme 111 « Amélioration de la qualité de l’emploi et des relations du travail » continuera de porter les réformes en matière de modernisation du dialogue social. L’action 1 du programme porte sur la prévention des risques professionnels, des accidents du travail, des maladies professionnelles et sur l’amélioration des conditions de travail. Le cadre de la prévention a été renouvelé par la loi du 2 août 2021, dont la mise en œuvre est quasiment achevée. En 2026, la modernisation des services de prévention et de santé au travail interentreprises (SPST) se poursuivra avec l’élaboration de référentiels d’interopérabilité. L’an prochain sera également lancée la 5ᵉ feuille de route stratégique en santé au travail (PST5), portée par l’État, les partenaires sociaux et les acteurs institutionnels. Elle fixera les priorités 2026-2030 : prévention des risques, lutte contre les accidents graves et mortels, prévention de la désinsertion professionnelle et maintien en emploi. L’agence nationale pour l’amélioration des conditions de travail (ANACT), réorganisée au 1er janvier 2023, accompagnera les transformations du travail (télétravail, adaptation au changement climatique, etc.) dans le cadre d’un nouveau contrat d’objectifs 2026-2030. En parallèle, 2026 verra l’organisation de dialogues de gestion avec les organismes de formation prud’homale et les instituts du travail nouvellement agréés, afin de définir de nouvelles conventions budgétaires et objectifs sur 4 ans. Après l’arrêté du 1er juillet 2025 fixant l’attribution des sièges pour le mandat 2026-2029 et la nomination en décembre 2025 des 14 500 conseillers prud’hommes, un nouveau cycle conventionnel de formation continue sera préparé en 2026. La direction générale du travail poursuivra également l’accompagnement des acteurs (services déconcentrés, entreprises) dans l’appropriation des règles relatives aux comités sociaux et économiques (CSE), dans la continuité des actions engagées depuis 2017. En matière de démocratie sociale, 2026 marquera la deuxième année du cycle 2025-2028 de la représentativité syndicale et patronale.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 L’année sera aussi consacrée à la poursuite de l’index de l’égalité professionnelle et des obligations issues de la loi du 24 décembre 2021 et de ses décrets (2022, 2023) sur la représentation équilibrée femmes-hommes dans les instances dirigeantes des entreprises d’au moins 1000 salariés. La direction générale du travail accompagnera les entreprises dans cette mise en œuvre et en assurera le suivi. Enfin, les services de l’inspection du travail poursuivront la politique du travail dans les territoires à travers un nouveau plan d’action national (PNA), dont les objectifs resteront centrés sur la protection des droits fondamentaux, la prévention des accidents et maladies professionnelles, et la lutte contre les fraudes. La campagne de contrôle sur l’usage abusif des contrats précaires, lancée en 2025, sera prolongée et évaluée en 2026.
 
@@ -271,7 +267,6 @@ Lecture : en 2023, 66,0 % des femmes de 15 à 64 ans occupent un emploi en Franc
 Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 2 : Dynamiser la négociation collective et améliorer les conditions du dialogue social (P111)
 
@@ -303,7 +298,6 @@ L’ordonnance du 22 septembre 2017 relative au renforcement de la négociation 
 Comme le montre l’enquête annuelle « Dialogue social en entreprise » réalisée en 2024, après avoir atteint un pic en 2022, la part d’entreprises ayant engagé au moins une négociation collective poursuit pour la deuxième année consécutive une légère baisse pour l’ensemble des entreprises quelle que soit leur taille exceptée pour celles employant au moins 50 salariés dont le niveau de négociation collective demeure stable entre 2023 et 2024. A l’instar de 2023, malgré la baisse de cet indicateur, son niveau reste égal ou supérieur à celui observé durant la crise sanitaire.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -435,10 +429,8 @@ Comme le montre l’enquête annuelle « Dialogue social en entreprise » réali
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -512,10 +504,8 @@ Comme le montre l’enquête annuelle « Dialogue social en entreprise » réali
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -559,7 +549,6 @@ Comme le montre l’enquête annuelle « Dialogue social en entreprise » réali
 # PROGRAMME 102 : Accès et retour à l'emploi
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -582,7 +571,6 @@ Les structures d’insertion par l’activité économique (SIAE), tout comme le
 Le soutien à la formation se poursuivra en 2026 dans les SIAE, les EA et les EATT, avec un budget dédié dans le Plan d’investissement dans les compétences (PIC) du programme 103, au regard de la nécessité d’accompagner la montée en compétences des personnes en insertion pour favoriser leur accès au marché du travail et compte tenu de la capacité des structures à financer la formation.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ##### Accompagnement vers et dans l’emploi des personnes en situation de handicap
 
@@ -607,7 +595,6 @@ En 2026, l’augmentation du taux d’emploi des 16-25 ans, priorité du quinque
 - L’Établissement pour l’insertion dans l’emploi (EPIDE) accompagne les jeunes âgés de 17 à 25 ans éloignés de l’emploi. Depuis 2021, le recrutement des jeunes issus des quartiers prioritaires de la politique de la ville (QPV) s’est renforcé, la part des jeunes issus de QPV parmi les volontaires à l’insertion (VI) est passée de 29,3 % à 35,4 % entre 2021 et 2024. Un nouveau contrat d’objectifs et de performance (COP) pour la période 2025-2027, signé en juin
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 2025, prévoit une poursuite des projets de développement par l’augmentation de la part des femmes et des jeunes issus de QPV parmi les volontaires ;
 
@@ -640,7 +627,6 @@ En 2026, l’augmentation du taux d’emploi des 16-25 ans, priorité du quinque
 ##### INDICATEUR 3.4 : Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées et dans les entreprises adaptées de travail temporaire sortis en emploi durable
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -688,7 +674,6 @@ Biais et limites : Les contrats des particuliers employeurs ne sont pas repéré
 Sous-indicateur de présence en emploi durable
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 Définition de l’emploi durable : CDD de plus de 6 mois (au moins 180 jours), CDI, ou création d’entreprise.
 
@@ -734,7 +719,6 @@ Source des données : Opérateur France Travail – Fichier historique, Statisti
 Mode de calcul :
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 Le ratio correspond à la part des demandeurs d’emploi en catégorie A ou B des cohortes du mois de juin N-1 à mai N qui ont eu un accès à l’emploi dans les 6 mois suivants leur présence en A ou B. L’accès à l’emploi est validé par une des situations ci-dessous :
 
@@ -781,7 +765,6 @@ L’année 2025 a marqué la première année de mise en œuvre des nouveaux ind
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -841,7 +824,6 @@ Mode de calcul :
 Numérateur : nombre de répondants se déclarant « très satisfaits » et « assez satisfaits » à l’enquête ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 Dénominateur : nombre de répondants à la question posée au cours de l’enquête.
 
@@ -907,7 +889,6 @@ Offres d’emploi pourvues :
 \1. Appariement des offres via les mises en contact avec les DSN, GAEC (période d’activité déclarées) à partir des NIR des demandeurs d’emploi 2. Appariement des offres via les consultations des offres avec les DSN, GAEC (période d’activité déclarées) à partir des NIR des demandeurs d’emploi
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 \3. Pris en compte des mises en contact acceptées (déclaratif) suivies d’une période d’activité qui permet d’objectiver le recrutement via la situation administrative du demandeur d’emploi 4. Dans le cas où les mises en contact de permettent pas de relier directement l’offre à une embauche (DSN), une méthode d’appariement statistique permet de rapprocher l’offre et le recrutement par des variables objectivées (même ROME/PCS, même SIRET, même lieu de travail, même type de contrat de travail, même localisation) 5. Récupération des offres pourvues (sur les dernières offres restantes) à partir des éléments déclaratifs de l’employeur (étape déclarative en attente de réception de la DSN des non-demandeurs d’emploi)
 
@@ -946,7 +927,6 @@ Dans le but d’améliorer l’accès et le retour à l’emploi durable, une di
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Précisions méthodologiques
 
@@ -971,7 +951,6 @@ Point d’attention : Les données de « réalisation » affichées chaque anné
 Les cibles de 2026 à 2028 sont réajustées en cohérence avec les résultats observés pour l’année 2024. Les nouvelles cibles sont donc construites sur la base du résultat de 2024 et d’une ambition de progression des indicateurs de sortie en emploi et en emploi durable. Le maintien des exigences relatives au socle qualitatif des PEC – systématisation de l’entretien tripartite d’entrée, livret dématérialisé, entretien de sortie pour éviter toute sortie sans solution, mobilisation systématique de l’offre de service de France Travail pour les sortants de PEC en fonction de leurs besoins – a vocation à faire progresser le taux d’insertion professionnelle des sortants de PEC, relativement au profil des personnes traitées. Toutefois, il est à noter que la réduction du nombre de contrats pourra à la fois permettre de cibler ceux-ci sur les publics les plus éloignés du marché du travail, et une plus grande sélectivité des employeurs par les prescripteurs, ces deux effets étant susceptibles de jouer en sens inverses sur les taux d’insertion dans l’emploi observés. La circulaire de 2026 relative au fonds d’inclusion dans l’emploi pourra porter ces orientations.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1007,7 +986,6 @@ Les taux de présence en emploi et en emploi durable sont plus élevés dans les
 L’étude publiée par la DARES en janvier 2024, intitulée « Quelle situation professionnelle après un parcours en insertion par l’activité économique ? », tend à confirmer cet effet. L’étude met en évidence que 6 mois après être sortis en parcours d’IAE en 2021, 45 % des bénéficiaires sont en emploi, chiffre en augmentation et s’expliquant a priori plutôt par l’amélioration de la conjoncture du marché du travail que par des variations dans le profil des bénéficiaires ou par les caractéristiques de leurs parcours d’insertion. Elle montre également des taux plus élevés pour les sortants d’AI et d’ETTI que pour ceux d’EI et d’ACI. Si une partie de cet écart peut s’expliquer par le profil des bénéficiaires (les ACI et les EI employant une part plus importante d’anciens demandeurs d’emploi de longue durée ou d’anciens bénéficiaires de minima sociaux) ou par le secteur d’activité (les AI sont par exemple davantage positionnées sur les métiers relevant de l’hôtellerie, du tourisme ou des services à la personne, associés à une meilleure insertion), le meilleur taux de présence en emploi des AI et ETTI s’observe y compris à caractéristiques observées de profil et métier équivalentes. L’écart qui subsiste peut s’expliquer par des différences de profil inobservables dans les données (mobilité, état de santé, , littéracie…), par le fonctionnement même des différents types de structures (les structures d’AI et ETTI conduisant les bénéficiaires à travailler dans des établissements et/ou sur des missions proches du marché du travail conventionnel), ou encore par un potentiel effet stigmate du passage en IAE, moins puissant en intérim en raison d’une dimension « insertion » rendue moins visible par le fonctionnement intérimaire. Au regard des taux de présence en emploi dans les différents types de structures en 2023 et 2024, les cibles sont légèrement revues à la baisse en 2026 afin d’être rendues plus réalistes en tenant compte des moyens contraints, tout en restant ambitieuses et en augmentation par rapport à 2023, et, dans la plupart des cas, par rapport aux cibles 2024 telles que fixées par le PAP 2024. Elles sont revues à la hausse en 2027 et 2028 pour marquer l’ambition, partagée avec le secteur et travaillée dans le cadre des travaux de concertation qui se sont tenus en 2024 et 2025 d’amélioration de la qualité des parcours et d’accroissement de l’efficacité de l’accompagnement, tout en veillant au ciblage des publics les plus éloignés du marché du travail ainsi qu’au maintien du contact avec les entreprises hors IAE. La circulaire de 2026 relative au fond d’inclusion dans l’emploi pourra traduire ces orientations.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 #### INDICATEUR
 
@@ -1053,7 +1031,6 @@ Deux différences méthodologiques importantes par rapport à l’indicateur pr�
 S’agissant du contrat d’engagement jeune et du PACEA, aucune cible n’est définie. Ces deux dispositifs interviennent en complémentarité au bénéfice de l’accompagnement des jeunes vers l’emploi. Le principe du contrat d’engagement jeune réside dans l’accompagnement intensif de jeunes très éloignés de l’emploi en vue de favoriser leur insertion professionnelle durable et donc in fine leur accès à l’emploi, quand le PACEA permet une modalité plus souple de mise en œuvre. La fixation de cibles nécessite au préalable un certain recul, dans un contexte de mise en œuvre de la réforme pour le plein emploi, et de profonde rénovation des étapes d’inscription, d’orientation et d’accompagnement des demandeurs d’emploi.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1102,7 +1079,6 @@ Note : Les trois sous-indicateurs sont indépendants et mettent en exergue des p
 La pérennisation en 2024 des expérimentations « CDD tremplin » et « entreprises adaptées de travail temporaire » (EATT), a induit deux enjeux forts pour les entreprises adaptées qui doivent poursuivre leur concrétisation en 2026 :
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 - D’une part la poursuite de l’engagement des entreprises dans la mobilisation des parcours de transition professionnelle, - D’autre part la diffusion large auprès des employeurs des apprentissages en matière d’accompagnement et de médiation, permettant de faire cohabiter cycle long (parcours « socle ») et cycle court (dispositif de transition – CDD Tremplin et EATT). Les entreprises adaptées et les entreprises adaptées de travail temporaire doivent dans le cadre d’un pilotage territorial resserré mobiliser de manière optimale les moyens nécessaires pour préparer et former les travailleurs handicapés qu’elles accompagnent.
 
@@ -1111,7 +1087,6 @@ Il s’agit de continuer de consolider les processus de professionnalisation de 
 Les cibles de présence en emploi durable à l’issue d’un parcours en entreprise adaptée et en entreprise adaptée de travail temporaire sont fixées, pour les années 2026 et 2027, par l’instruction n° DGEFP/METH/2025/31 du 21 mars 2025 relative aux entreprises adaptées (EA) et entreprises adaptées de travail temporaire (EATT) : agrément, conventionnement, accompagnement, financement, transition professionnelle.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1156,7 +1131,6 @@ Les cibles de présence en emploi durable à l’issue d’un parcours en entrep
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t128 pages=39 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -1197,7 +1171,6 @@ Les cibles de présence en emploi durable à l’issue d’un parcours en entrep
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t222 pages=40 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1223,7 +1196,6 @@ Les cibles de présence en emploi durable à l’issue d’un parcours en entrep
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t143 pages=41 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
@@ -1253,7 +1225,6 @@ Les cibles de présence en emploi durable à l’issue d’un parcours en entrep
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t222 pages=42 -->
 - **Titre** : TAXES AFFECTÉES NON PLAFONNÉES
@@ -1267,7 +1238,6 @@ Les cibles de présence en emploi durable à l’issue d’un parcours en entrep
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1296,7 +1266,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1325,7 +1294,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1344,7 +1312,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 Le transfert entrant de 38,7 M€ correspond aux crédits liés à l’emploi accompagné, dont la gestion est transférée du programme 157 au programme 102.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1398,7 +1365,6 @@ Il a pour ambition :
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t124 pages=47 -->
 - **Titre** : Évolution du coût et de la durée
@@ -1410,7 +1376,6 @@ Il a pour ambition :
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1442,7 +1407,6 @@ Il a pour ambition :
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 ### Justification par action
 
@@ -1504,7 +1468,6 @@ Les allocations dites de solidarité sont versées aux demandeurs d’emploi qui
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 - Le taux journalier moyen (2) est fourni par France Travail. → Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
 
@@ -1527,7 +1490,6 @@ Il est prévu un montant de dépenses pour 2026 de 0,02 M€ en autorisations d�
 - Aux bénéficiaires de l’allocation d’aide au retour à l’emploi formation (AREF) qui se voient refuser ou ont épuisé leurs droits à la rémunération de fin de formation et qui remplissent les conditions d’attribution de l’ASS.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 Il est prévu un montant de dépenses pour 2026 de 27,37 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -1550,7 +1512,6 @@ La prime forfaitaire, qui n’est plus attribuée depuis septembre 2017, est des
 Il est prévu un montant de dépenses pour 2026 de 0,20 M€ en autorisations d’engagement et en crédits de paiement sur le PLF 2026.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (27,9 %)
 
@@ -1597,7 +1558,6 @@ France Travail est chargé des principales missions suivantes (art. L. 5312-1 du
 Les recettes de France Travail sont constituées d’une subvention pour charges de service public de l’État votée en loi de finances et d’une contribution de l’Unédic au titre des contributions des employeurs et des salariés à l’assurance chômage (article L. 5422-24 du Code du travail), ainsi que, le cas échéant, des subventions d’autres collectivités et organismes publics.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 Après le lancement de France Travail en 2024, l’année 2026 sera marquée par la poursuite du déploiement de la réforme pour le plein emploi, avec notamment :
 
@@ -1628,7 +1588,6 @@ Dans ce cadre, les contractualisations « Solidarités » et « Insertion – Em
 ##### Les maisons de l’emploi
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 Les maisons de l’emploi (association ou GIP) associant l’État, France Travail et au moins une collectivité territoriale ou un EPIC (article L5313-3 du Code du travail) :
 
@@ -1657,7 +1616,6 @@ Cette dépense constitue un transfert aux autres collectivités.
 Le PNAD instaure un objectif de 30 % de considérations sociales dans les contrats (marchés, concessions) d’ici 2026 conformément à la loi du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets qui impose des considérations sociales dans tous les marchés publics supérieurs aux seuils européens à compter d’août 2026.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 Ces considérations sociales (marchés réservés et clauses sociales d’insertion en particulier) participent à l’activité économique du secteur de l’insertion par l’activité économique (IAE), des entreprises adaptées (EA) et des Établissements et service d’accompagnement par le travail (ESAT).
 
@@ -1692,7 +1650,6 @@ Le GIP a ainsi pour objet de :
 - Construire et déployer à l’échelle nationale des services numériques publics (patrimoine commun) utilisés par les acteurs de l’insertion et de l’emploi pour faciliter les parcours des personnes en insertion, le travail des acteurs de l’insertion et l’engagement des employeurs, et pilotés par l’impact mesuré sur le terrain en associant les parties prenantes et les usagers à leur développement ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 - Mettre en œuvre des actions en matière numérique pour d’une part diminuer le nombre de personnes invisibles ou NEETS, d’autre part, fluidifier les parcours dans une logique « sans couture » et pour augmenter la part des publics identifiés qui ont effectivement accès à une solution satisfaisante pour avancer dans leur parcours vers l’emploi ;
 
@@ -1727,7 +1684,6 @@ Cette dépense est en nomenclature une subvention pour charge d’investissement
 En PLF 2026, un montant de 2,49 M€ est prévu en autorisations d’engagement et en crédits de paiement afin de financer une subvention d’investissement. Cette dépense est en nomenclature une subvention pour charges d’investissement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 Des informations complémentaires figurent dans la partie « Opérateurs » du présent projet annuel de performance. DÉPENSES D’INTERVENTION
 
@@ -1760,7 +1716,6 @@ Pour information, le tableau ci-dessous retrace les montants de l’ensemble des
 ##### 1 – Les entrées 2026 en contrats aidés
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Les crédits prévus pour le financement des entrées en contrats aidés en 2026 s’élèvent à 33,78 M€ en autorisations d’engagement et 23,35 M€ en crédits de paiement, soit :
 
@@ -1791,7 +1746,6 @@ Le secteur de l’IAE permet le retour vers l’emploi de personnes rencontrant 
 Le financement des cinq catégories de structures d’insertion par l’activité économique (SIAE), que sont les ateliers et chantiers d’insertion (ACI), les associations intermédiaires (AI), les entreprises d’insertion (EI), les entreprises d’insertion par le travail indépendant (EITI) et les entreprises de travail temporaire d’insertion (ETTI) repose sur une aide au poste dont une part est modulée en fonction des résultats de la structure. Le montant des crédits inscrits en projet de loi de finances pour financer les aides au poste de l’Insertion par l’activité économique s’élèvent à 1 293,04 M€ en autorisations d’engagement, et 1 303,57 M€ en crédits de paiement. Pour mémoire, 360,9 M€ des 1 522,6 M€ d’autorisations d’engagement inscrits en LFI 2025 relevaient d’un ajustement technique ayant pour objectif de mieux tenir compte du rythme des décaissements effectifs.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 Comme chaque année, la répartition des crédits sera précisée en fonction des orientations établies par la circulaire annuelle relative au fonds d’inclusion dans l’emploi (FIE).
 
@@ -1822,7 +1776,6 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 - Les entreprises d’insertion (EI) sont des associations ou entreprises du secteur marchand. Elles produisent des biens de services destinés à être commercialisés sur un marché et embauchent des publics moins éloignés de l’emploi que les ACI.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 EI
 
@@ -1867,7 +1820,6 @@ Outre ces cinq types de structures, le Pacte d’ambition pour l’IAE de 2019 p
 Les contrats passerelles ciblent en premier lieu les personnes les plus fragiles. Le dispositif permet à une personne en insertion d’intégrer une entreprise (autre qu’une SIAE) sous contrat passerelle, limité à six mois et renouvelable une fois. Durant ce laps de temps, la personne reste salariée de la SIAE, laquelle se fait rembourser le salaire et les charges afférentes par l’entreprise partenaire.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 Les crédits prévus pour les ACI passerelles en 2026 sont de 26 k€ en autorisations d’engagement et en crédits de paiement. Aucun crédit n’est prévu pour les EI passerelles en 2026. En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
@@ -1896,7 +1848,6 @@ En 2026, 22,2 M€ en autorisations d’engagement et 22,4 M€ en crédits de p
 SEVE Emploi s’adresse à l’ensemble des salariés permanents des structures d’insertion par l’activité économique (SIAE).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 L’objectif de cette expérimentation est de renforcer le retour à l’emploi durable de salariés en insertion en passant par la formation-action de SIAE aux techniques de médiation active pour l’emploi. Il s’agit à la fois d’accompagner les salariés en insertion dans l’affirmation de leur offre de travail et de favoriser l’expression d’un besoin et d’une demande de travail du côté de l’entreprise. En poursuivant cet objectif, les SIAE devront avoir la capacité de proposer une offre de services RH aux entreprises de leur territoire et ainsi favoriser le recrutement, l’intégration au poste de travail et le maintien en emploi de salariés issus de l’IAE. Les structures sélectionnées conjointement par la FAS et la DGEFP pour rejoindre ces programmes bénéficient d’une dotation financière de 20 000 à 22 000 € pour compenser leur mobilisation sur les actions et formations suivies.
 
@@ -1921,7 +1872,6 @@ Ce programme bénéficiera d’une dotation de 2,7 M€ en autorisations d’eng
 ##### Le fonds de développement de l’inclusion (FDI)
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 Le FDI a vocation à soutenir la professionnalisation des structures dans la continuité des travaux de concertation avec le secteur et en lien avec les programmes SEVE Emploi, CVG et TAPAJ. Aucun crédit n’est prévu en PLF 2026 au titre de ce dispositif mais des enveloppes financières pourront être abondées par fongibilité au niveau des services déconcentrés de l’État afin de répondre aux besoins recensés sur les territoires.
 
@@ -1944,7 +1894,6 @@ En revanche, les ACI dont les structures porteuses sont publiques ne sont pas é
 Par conséquent, aucune dotation n’est prévue dans le PLF 2026 en autorisations d’engagement et en crédits de paiement pour l’exonération de cotisations sociales patronales des ACI portés par une structure publique. Cette dépense constituait en nomenclature un transfert aux autres collectivités.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1977,7 +1926,6 @@ Les différentes structures soutenues sont les suivantes :
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 Cette enveloppe de 463,7 M€ en autorisations d’engagement et de 459,9 M€ en crédits de paiement tiennent compte de 50 M€ de financement au titre de la contribution annuelle au fonds de développement pour l’insertion professionnelle des handicapés (FIPH)
 
@@ -2018,7 +1966,6 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 - Les programmes régionaux pour l’insertion des travailleurs handicapés (PRITH)
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 Cette ligne budgétaire est consacrée au financement de la coordination des PRITH dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans. Les PRITH définissent les plans d’actions du service public de l’emploi et de ses partenaires en matière d’emploi et de formation professionnelle des personnes handicapées. Ce dispositif doit permettre d’assurer un pilotage plus efficace de cette politique et d’améliorer la coordination et la lisibilité des actions en faveur des travailleurs handicapés et des entreprises. Les plans d’actions des PRITH élargiront leur périmètre aux nouvelles mesures de la politique en faveur des personnes handicapées notamment des dispositifs d’insertion professionnelle pour les jeunes.
 
@@ -2041,7 +1988,6 @@ Le financement de l’expérimentation est assuré par l’État ainsi que par l
 La participation de l’État pour 2026 s’établit au total à 68,8 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 Comme chaque année, la répartition des crédits entre les différents postes ci-dessous sera réalisée, en lien avec l’Association porteuse de l’expérimentation, dans le cadre de l’annexe financière 2026 à la convention d’objectif et de moyens 2021-2026 signée entre l’État et l’association ETCLD.
 
@@ -2074,7 +2020,6 @@ DÉPENSES D’INTERVENTION
 Les structures de réinsertion professionnelle bénéficient de deux dispositifs.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 Les structures agréées au titre de l’aide sociale, également dénommées structures de réinsertion socio-professionnelle, bénéficient d’une exonération de cotisations patronales de Sécurité sociale (à l’exception des cotisations AT-MP) dans la limite des rémunérations inférieures ou égales au SMIC.
 
@@ -2113,7 +2058,6 @@ DÉPENSES D’INTERVENTION
 ##### Le contrat d’engagement jeune
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 Le contrat d’engagement jeune (CEJ), créé par la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 en remplacement de la Garantie jeunes, a pour objectif d’accompagner vers l’emploi durable les jeunes qui en sont le plus éloignés. Il constitue une modalité d’accompagnement distincte mais complémentaire du PACEA.
 
@@ -2146,7 +2090,6 @@ Aucune revalorisation n’interviendra en 2026 conformément à ce qui est prév
 Un montant de 754,97 M€ en autorisations d’engagement et en crédits de paiement est prévu en PLF 2026 au titre de l’allocation CEJ, dont 634,81 M€ pour les jeunes accompagnés en mission locale et 120,16 M€ pour les jeunes accompagnés par France Travail.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 Ces dépenses constituent un transfert aux ménages.
 
@@ -2177,7 +2120,6 @@ Ces dépenses constituent un transfert aux autres collectivités.
 DÉPENSES DE FONCTIONNEMENT
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 ##### Établissement public d’insertion de la défense (EPIDE)
 
@@ -2210,7 +2152,6 @@ En nomenclature cette dépense constitue un transfert indirect.
 Le parrainage vise à faciliter l’accès ou le maintien dans l’emploi de personnes rencontrant des difficultés d’insertion professionnelle en raison de discrimination géographique et sociale, de leur niveau de qualification ou de fragilités liées à leur situation familiale, en leur proposant un accompagnement individualisé et personnalisé par des bénévoles formés à cet effet assurant un rôle de parrains et marraines. Plus de 450 associations déploient le dispositif, avec près de 15 000 parrains, dont 84 % sont en activité professionnelle, dont 12 % d’agents publics.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 La dépense en PLF 2026 s’élève à 4,54 M€ en autorisations d’engagement et en crédits de paiement. Cette dépense constitue un transfert aux autres collectivités.
 
@@ -2237,12 +2178,10 @@ Cette dépense constitue un transfert aux autres collectivités.
 Le plan d’investissement dans les compétences participe au financement des structures d’accompagnement des jeunes vers l’emploi, notamment les travaux d’agrandissement de centres EPIDE existants et l’ouverture de nouveaux centres afin d’augmenter les capacités d’accueil de l’établissement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 En 2026, le financement de l’État est de 16,20 M€ en crédits de paiement, correspondant à des restes à payer au profit de projets engagés lors des exercices antérieurs.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2292,7 +2231,6 @@ En 2026, le financement de l’État est de 16,20 M€ en crédits de paiement, 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -2318,7 +2256,6 @@ Le plafond d’emplois pour 2026 se compose de :
 - L’impact en schéma d’emplois de France Travail (-515 ETPT).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2343,7 +2280,6 @@ Les jeunes accueillis à l’EPIDE se distinguent du public d’autres dispositi
 L’organisation et le fonctionnement de l’EPIDE sont régis par le code de la défense (articles L. 3414-1 et suivants). L’opérateur est placé sous la triple tutelle du ministre chargé des armées, du ministre chargé de la ville et de celui chargé de l’emploi. L’EPIDE organise les programmes pédagogiques et assure le fonctionnement d’un réseau d’internats appelés « centres EPIDE », répartis sur le territoire métropolitain (exceptée la Corse). En 2025, l’EPIDE compte vingt centres. Le conseil d’administration de l’EPIDE est composé de quinze membres, dont le président, nommé par décret du Président de la République sur proposition des administrations de tutelle. Y sont notamment représentées les trois ministères de tutelle de l’établissement précités. En juin 2025, un nouveau contrat d’objectifs et de performance (COP) a été signé entre l’établissement et les ministres de tutelle. Celui-ci a vocation à fixer les orientations de l’établissement pour la période 2025-2027. Parmi les priorités fixées à l’EPIDE figurent notamment l’augmentation de la part des femmes et des jeunes issus de QPV parmi les volontaires, le renforcement de ses résultats en matière d’insertion professionnelle mais aussi, la structuration d’une démarche de performance au sein de l’établissement sur les volets des ressources humaines, financiers et immobiliers. Perspectives 2026
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 L’année 2026 constituera la seconde année de mise en œuvre du contrat d’objectifs et de performance (COP) de l’établissement 2025-2027. Dans ce cadre, en cohérence avec la mise en œuvre de la loi du 18 décembre 2023 pour le plein emploi, l’EPIDE inscrira pleinement son action au sein du réseau pour l’emploi, afin de répondre d’une manière toujours plus pertinente aux besoins des jeunes les plus éloignés du marché de l’emploi. Par ailleurs, l’année 2026 sera marquée, d’une part, par le fonctionnement en année pleine du centre d’Angers-Avrillé à la suite de son déménagement, lequel a permis d’augmenter le nombre de volontaires accueillis de 75 à 150 et, d’autre part, par l’objectif d’ouvrir un premier centre cœur de quartier au 2d semestre 2026 conformément aux orientations du COP et aux annonces du comité interministériel des villes du 6 juin 2025.
 
@@ -2373,7 +2309,6 @@ En parallèle, avec l’objectif d’augmenter la part des publics QPV et des je
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 Le PLF 2026 prévoit sur le programme 102 :
 
@@ -2408,7 +2343,6 @@ Les tableaux du budget initial 2025 de l’opérateur figurant dans le « Jaune 
 (1) LFI et LFR le cas échéant
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 #### OPÉRATEUR France Travail
 
@@ -2453,7 +2387,6 @@ Le budget de fonctionnement, d’intervention et d’investissement de France Tr
 ##### Perspectives 2026
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 Depuis le 1er janvier 2025, France Travail et l’ensemble du réseau pour l’emploi ont engagé la mise en œuvre des principales dispositions prévues par la loi, ainsi que de différentes priorités gouvernementales. L’année 2026 s’inscrit dans la continuité des avancées réalisées en 2025, avec une accélération des actions sur les leviers avec le plus fort impact sur le retour à l’emploi :
 
@@ -2499,7 +2432,6 @@ Par ailleurs, France Travail poursuivra sa démarche d’efficience afin d’opt
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2537,7 +2469,6 @@ Le GIP a ainsi pour objet de :
 - Participer au développement de démarches numériques innovantes d’intérêt général, en particulier dans le domaine de l’insertion professionnelle.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 Aujourd’hui, La Plateforme de l’inclusion rassemble 35 ETP. Elle regroupe plusieurs services publics numériques utilisés tous les mois par 85 000 professionnels (agents publics ainsi que professionnels en entreprises et en associations) dont 45 000 sur le produit Immersion facilitée. Elle sert et fédère une large communauté active de professionnels de l’insertion socio-professionnelle sur l’ensemble du territoire.
 
@@ -2566,7 +2497,6 @@ La Plateforme de l’inclusion pilote l’ensemble de ses produits sur la base d
 La Plateforme de l’inclusion a été créée en outre en réponse aux difficultés de recrutement et d’attractivité de l’État, notamment sur les métiers du numérique. Elle a permis la réinternalisation de 35 ETP depuis son existence. La liste détaillée des services développés et gérés par le GIP figure ci-après :
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 ##### Perspectives 2026
 
@@ -2579,7 +2509,6 @@ Dans la continuité de la stratégie présentée à la dernière Assemblée gén
 \3. Diversifier les ressources du GIP en développant les logiques de co-investissements, le mécénat, et la monétisation de certains services auprès des entreprises.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p084-t143 pages=84 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2621,7 +2550,6 @@ Dans la continuité de la stratégie présentée à la dernière Assemblée gén
 # PROGRAMME 103 : Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2646,7 +2574,6 @@ Attaché au salarié, le compte personnel de formation (CPF) est un dispositif q
 ##### Le « Projet de transition professionnelle » constitue un outil clé pour favoriser les reconversions professionnelles et l’accompagnement au développement économique des territoires. Il permet aux salariés de mobiliser leur CPF pour
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 financer une formation certifiante visant un métier pour lequel des perspectives crédibles d’emploi sont identifiées par les associations Transitions Pro. Par ailleurs, l’accord national interprofessionnel du 25 juin 2025 en faveur des transitions et reconversions professionnelles, transposé dans le projet de loi portant transposition des accords nationaux interprofessionnels en faveur de l’emploi des salariés expérimentés et relatif à l’évolution du dialogue social, prévoit une rationalisation des dispositifs favorisant les mobilités professionnelles à l’initiative des entreprises en remplaçant Transco et Pro A par un dispositif appelé « période de reconversion professionnelle ». Il permet de traiter les mobilités internes ou externes des salariés en sécurisant les parcours de transition et de reconversion professionnelle, faisant progresser le nombre de bénéficiaires et renforçant le lien entre formation et emploi, en cohérence avec les besoins des entreprises et des salariés. Aux côtés de la formation initiale et de la formation continue, la validation des acquis de l’expérience (VAE) constitue la 3e voie d’accès à la qualification, en vue d’assurer une évolution ou une reconversion professionnelle des candidats et de répondre à l’évolution des besoins en compétences. La mise en place de la plateforme France VAE permet d’offrir un espace unique de gestion des parcours pour toutes les certifications ouvertes à la VAE, avec plus de 500 certifications professionnelles accessibles. Ce chiffre devrait encore progresser en 2026 tout en améliorant et simplifiant le parcours des candidats, en lien avec les architectes accompagnateurs de parcours et les certificateurs. Édifier une société de compétences pour viser le plein emploi
 
@@ -2663,7 +2590,6 @@ L’année 2026 devrait être marquée par le déploiement du nouveau cadre stra
 La formation en alternance est un outil d’insertion durable dans l’emploi, chez les jeunes choisissant l’apprentissage et chez les personnes éloignées de l’emploi optant pour le contrat de professionnalisation. La réforme portée par la loi du 5 septembre 2018 a conduit à une augmentation des entrées en contrat d’apprentissage, de 305 000 en 2017 à plus de 885 000 en 2024, aboutissant à plus d’1 million d’apprentis en contrat cette même année. Cette dynamique s’est accompagnée d’une augmentation du nombre de centres de formation d’apprentis (moins de 1 000 en 2018 à plus de 3 700 fin 2024). En parallèle, l’État poursuivra la mise en place de mesures visant à renforcer la qualité du dispositif, à consolider l’écosystème, à prévenir et lutter contre la fraude et à réguler le financement de l’apprentissage, afin de se rapprocher du coût réel de la formation et d’orienter les fonds vers les publics prioritaires : les premiers niveaux de qualification et les très petites et petites entreprises. La loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale prévoit un élargissement des modes d’alternance via la possibilité d’effectuer une partie de leur formation, pratique ou théorique, dans un pays frontalier de la France. Le premier accord bilatéral sur l’apprentissage transfrontalier a été signé entre la France et l’Allemagne en juillet 2023 et préfigure une série d’autres accords en préparation pour construire un véritable « Espace européen de l’apprentissage ». La loi du 27 décembre 2023 visant à faciliter la mobilité internationale des alternants, pour un « Erasmus de l’apprentissage » fait évoluer le cadre de la mobilité internationale afin de favoriser son développement.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Consolider l’action de régulation de France compétences
 
@@ -2706,7 +2632,6 @@ Les exonérations de cotisations sociales visent à réduire le niveau des prél
 ##### INDICATEUR 4.5 : Taux de présence en emploi et en formation des personnes sortant des organismes de repérage et de remobilisation
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2745,7 +2670,6 @@ Les éléments constitutifs de cet indicateur sont saisis par les services régi
 Mode de calcul :
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 Numérateur : Nombre de contrôles engagés dans l’année (hors contrôles des déclarations d’activités des nouveaux organismes de formation)
 
@@ -2786,7 +2710,6 @@ Les objectifs 2026 à 2028 sont équivalents à la cible 2025, fixée à 1,3 %.
 Les accords d’anticipation des mutations économiques dont les engagements de développement de l’emploi et des compétences (EDEC) sont des accords annuels ou pluriannuels conclu entre l’État (au niveau national ou territorial) et une ou plusieurs organisations ou branches professionnelles ou des acteurs de l’emploi et de la formation (CCI,
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 CMA, association, etc.) pour la mise en œuvre d’un plan d’actions négocié qui a pour objectifs d’anticiper les conséquences des mutations économiques, sociales et démographiques et des transitions numérique et écologique sur les emplois et les compétences et d’adapter les formations et les certifications à ces mutations.
 
@@ -2817,7 +2740,6 @@ Note supplémentaire : l’indicateur a évolué comparativement au PAP réalis�
 La cible fixée en 2025 a été revue afin de correspondre au nouveau périmètre des données. Pour l’année 2026, l’objectif de 265 accords d’anticipation des mutations dont les EDEC vise à répondre aux besoins nationaux et territoriaux des branches professionnelles, des filières et des secteurs en apportant un soutien technique et financier pour développer des démarches de gestion prévisionnelle des emplois et des compétences tout en constituant un levier pour les politiques publiques du ministère du Travail (répondre aux tensions de recrutement, accompagner les transitions numériques et écologiques, promouvoir l’emploi des seniors).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2863,7 +2785,6 @@ S’agissant de l’activité partielle de droit commun, ces entreprises représ
 S’agissant de l’APLD, les entreprises de moins de 50 salariés représentent 60 % et 47 % des entreprises ayant déposé une demande d’indemnisation au titre des heures chômées en application de ce dispositif respectivement en 2023 et 2024. Ce chiffre s’explique par le fait que l’APLD, mobilisable par la voie de la négociation collective, est plus facilement accessible pour les grandes entreprises. De plus, la fin de la possibilité d’entrée dans le dispositif et la reprise économique montre une nette baisse de sa mobilisation (-28 % entre 2023 et 2024), particulièrement par les entreprises de moins de 50 salariés (-58 %). A date (mi-juillet 2025), ces entreprises représentent 44 % de celles mobilisant l’APLD. Ceci justifie donc un niveau de cible pour 2025 et 2026 à environ 45 %. Par ailleurs, il n’est plus possible d’entrer dans le dispositif d’activité partielle de longue durée depuis le 31 décembre 2022 et le bénéfice du dispositif étant accordé dans la limite de trente-six mois, consécutifs ou non, sur une période de référence de quarante-huit mois consécutifs, celui-ci est en cours d’extinction carles entreprises pourront mobiliser le dispositif seulement jusqu’en décembre 2026 au plus tard. C’est pourquoi il n’est pas mentionné de cibles pour l’APLD au-delà de l’année 2026.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 #### OBJECTIF 3 – Faciliter l'insertion dans l'emploi par le développement de l'alternance
 
@@ -2903,7 +2824,6 @@ Dénominateur : nombre total de nouveaux contrats d’apprentissage dans le sect
 En 2024, plus de 885 000 contrats d’apprentissage débutent, soit une hausse de 4 % par rapport à 2023, où plus de 850 000 nouveaux contrats commençaient. Ces résultats s’accompagnent d’une progression du nombre d’organismes de formation par apprentissage ouverts depuis la promulgation de la loi de 2018. Ainsi, fin 2024, la France comptait environ 3 700 organismes de formation déclarant délivrer une formation par apprentissage.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 Afin de favoriser le développement de l’apprentissage tout en conciliant l’impératif de maîtrise des dépenses publiques, les aides aux employeurs d’apprentis ont été redimensionnées en 2023 et 2024 avec un montant de 6 000 € quel que soit l’âge de l’apprenti, uniquement pour la première année d’exécution du contrat. À partir du 24 février 2025, l’aide a été abaissée à 5 000 € maximum pour les entreprises de moins de 250 salariés, 2 000 € pour celles de 250 salariés et plus. Elle reste à hauteur de 6 000 € maximum en cas d’embauche d’un apprenti en situation de handicap quelle que soit la taille de l’entreprise.
 
@@ -2944,7 +2864,6 @@ L’indicateur relatif à l’année n est relatif à la situation en janvier n 
 Les dispositions de la loi du 5 septembre 2018 précitée ont permis aux entreprises de s’inscrire dans une dynamique nouvelle en matière d’apprentissage, positionnant cette voie de formation au cœur des politiques de recrutements, permettant ainsi de favoriser un taux élevé de présence en emploi durable.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 L’apprentissage répond d’une logique de bénéfices réciproques : pour les jeunes, la garantie d’une formation de qualité et l’obtention d’une certification reconnue par l’État et inscrite au répertoire national de la certification professionnelle (RNCP) ; pour l’employeur, un moyen pertinent d’accès à des compétences nouvelles et à des profils adaptés à ses besoins spécifiques.
 
@@ -2975,7 +2894,6 @@ Source des données : L’indicateur était calculé à partir d’une enquête 
 La part des contrats de professionnalisation débutants auprès de bénéficiaires de 26 ans ou plus augmente fortement depuis 2018 : ils représentent 53 % des nouveaux contrats en 2024 contre 21 % en 2018. Ce sont aussi les plus de 25 ans qui ont le meilleur taux dans l’emploi après leur formation.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 Les nouveaux contrats de professionnalisation sont en hausse auprès des certificats de qualification professionnelle (CQP) et les qualifications reconnues dans une convention collective nationale restent bien représentées démontrant l’intérêt de ce type de contrat pour l’acquisition de compétences centrées sur les besoins à court terme des entreprises. La hausse du nombre de nouveaux contrats de professionnalisation expérimentaux s’inscrit également dans cette dynamique, favorisant l’élaboration de parcours sur mesure, ils préparent notamment à des blocs de compétences (partie de certification inscrite au RNCP). Cette expérimentation a fait l’objet d’une reconduction jusqu’à la fin de l’année 2024.
 
@@ -3006,7 +2924,6 @@ Les principes directeurs suivants ont été posés :
 - Un objectif quantitatif de part des demandeurs d’emploi prioritaires dans le total des entrées en formation de l’année, associé aux crédits additionnels qui seront ajustés en conséquence l’année suivante.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 #### INDICATEUR
 
@@ -3064,7 +2981,6 @@ Comme le souligne les rapports de la Cour des Comptes et celui du comité scient
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -3119,7 +3035,6 @@ Le nouveau plan 2024-2027 porte un élargissement du public cible. À ce stade, 
 Les cibles définies pour l’année 2026 tiennent compte des résultats définitifs de l’année 2024.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 #### INDICATEUR
 
@@ -3189,7 +3104,6 @@ Dénominateur : Nombre de formations au bénéfice des bénéficiaires du RSA.
 Les cibles définies pour l’année 2026 tiennent compte des résultats définitifs de l’année 2024.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3242,7 +3156,6 @@ Champ : Nombre de personnes sorties des organismes de repérage et de remobilisa
 Mode de calcul :
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 Pour le 1er sous indicateur : ratio entre numérateur et dénominateur
 
@@ -3263,7 +3176,6 @@ L’offre de repérage et de remobilisation (O2R) a pour objet de déployer des 
 Les indicateurs retenus doivent permettre d’évaluer l’atteinte de ces objectifs au regard des publics accompagnés et de leurs difficultés et de mettre en évidence la typologie des publics accompagnés et la situation à la sortie. Les dépôts des dossiers de candidature ont débuté fin 2024. Les données relatives aux sortants des organismes de repérage et de remobilisation ne seront disponibles que pour l’année 2026.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3323,7 +3235,6 @@ Les indicateurs retenus doivent permettre d’évaluer l’atteinte de ces objec
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 <!-- tableau id=p103-t264 pages=103-104 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -3379,10 +3290,8 @@ Les indicateurs retenus doivent permettre d’évaluer l’atteinte de ces objec
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 <!-- tableau id=p105-t222 pages=105 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -3427,10 +3336,8 @@ Les indicateurs retenus doivent permettre d’évaluer l’atteinte de ces objec
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 <!-- tableau id=p107-t222 pages=107 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -3464,10 +3371,8 @@ Les indicateurs retenus doivent permettre d’évaluer l’atteinte de ces objec
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3506,10 +3411,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 ## Justification au premier euro
 
@@ -3548,7 +3451,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -3563,7 +3465,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 ### Dépenses pluriannuelles
 
@@ -3604,7 +3505,6 @@ Correctif : Génération 2021-2027 Montant contractualisé :
 01 : 3 155 600 € 03 : 89 094 229 €
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 04 : 127 277 471 €
 
@@ -3659,10 +3559,8 @@ Correctif : Génération 2021-2027 Montant contractualisé :
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -3690,7 +3588,6 @@ Correctif : Génération 2021-2027 Montant contractualisé :
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 ### Justification par action
 
@@ -3733,7 +3630,6 @@ Le GIP agence Erasmus+ France / Éducation Formation a été créé par une conv
 - De gérer les fonds dévolus à ces missions dans le respect du règlement relatif aux règles financières applicables au budget général de l’Union européenne et du règlement établissant Erasmus +.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 Le ministère chargé de la formation professionnelle est membre du GIP et sa contribution est déterminée dans le cadre de la convention constitutive du GIP. Aussi, le GIP Erasmus sera financé à hauteur de 0,37 M€ en autorisations d’engagement et en crédits de paiement dans le cadre du PLF 2026.
 
@@ -3772,7 +3668,6 @@ Chaque projet doit répondre aux objectifs principaux que le programme souhaite 
 - Améliorer la connaissance réciproque des systèmes d’enseignement et de formation professionnels ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 En France, sont concernés les établissements et les centres de formation d’apprentis qui préparent aux diplômes suivants :
 
@@ -3811,7 +3706,6 @@ Pour 2026, le principe d’une aide financière aux employeurs d’apprentis est
 Sur le programme 103, 2 158 M€ sont prévus en autorisations d’engagements et 2 369 M€ en crédits de paiement pour soutenir le développement de l’apprentissage, dont 0,03 M€ en crédits de paiement sur l’Aide unique aux employeurs d’apprentis (AUEA).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 En nomenclature, cette dépense constitue un transfert aux entreprises.
 
@@ -3844,7 +3738,6 @@ Le projet de loi de financement de la Sécurité sociale pour 2026 prévoit la s
 Une dotation de 1 042,63 M€ est prévue en PLF 2026 en autorisations d’engagement et en crédits de paiement au titre de la compensation de l’exonération de cotisations patronales des employeurs publics d’apprentis et de l’exonération de cotisations salariales dont bénéficiera le stock apprentis ayant signé leur contrat avant le 1er janvier 2026.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 Cette dépense constitue en nomenclature un transfert aux ménages.
 
@@ -3869,7 +3762,6 @@ Pour 2026, le financement de l’État s’élève à 0 € en autorisations d�
 En nomenclature, cette dépense constitue un transfert aux entreprises.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (5,4 %)
 
@@ -3908,7 +3800,6 @@ Conformément à l’article L. 5315-1 du code du travail, l’Agence nationale 
 - L’égal accès, sur l’ensemble du territoire, aux services publics de l’emploi et de la formation professionnelle.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 Conformément à l’article L. 5315-2 du code du travail, dans le respect des compétences des régions chargées du service public régional de la formation professionnelle, l’AFPA a également pour mission de :
 
@@ -3945,7 +3836,6 @@ Ce nouveau cycle comprend deux volets :
 En 2026, le financement de l’État pour le volet national du Plan d’Investissement dans les compétences, en crédits budgétaires, est de 311 M€ en autorisations d’engagement et de 480 M€ en crédits de paiement, correspondant à de nouveaux engagements de l’État, ainsi qu’à des restes à payer au titre d’anciens dispositifs.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 En nomenclature, cette dépense constitue un transfert aux ménages, un transfert aux collectivités locales et un transfert aux autres collectivités.
 
@@ -3984,7 +3874,6 @@ L’Agence Nationale de Lutte contre l’Illettrisme (ANLCI) a été créée en 
 - De piloter l’Observatoire national de l’illettrisme et de l’illectronisme mis en place en septembre 2023.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 L’ANLCI sera financée à hauteur de 3,21 M€ en autorisations d’engagement et en crédits de paiement dans le cadre du PLF 2026. En nomenclature, cette dépense constitue un transfert aux collectivités locales.
 
@@ -4018,7 +3907,6 @@ Après autorisation accordée par l’autorité administrative, l’employeur pl
 Le taux d’allocation d’activité partielle versée à l’employeur est égal à 36 % de la rémunération antérieure brute du salarié dans la limité de 4,5 SMIC. L’’employeur doit verser au salarié une indemnité correspondant à 60 % de son salaire brut dans la limite de 4,5 SMIC soit environ 72 % du salaire net horaire.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 Le montant inscrit en PLF 2026 au titre de l’activité partielle de droit commun s’élève à 77,64 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -4045,7 +3933,6 @@ Inspiré de l’APLD, ce dispositif, qui repose sur la négociation collective, 
 Les autorisations d’activité partielle de longue durée sont délivrées pour une durée de six mois renouvelables. Le bénéfice du dispositif est accordé pour une durée d’application pouvant atteindre au maximum 24 mois consécutifs au cours de laquelle l’employeur peut bénéficier de 18 mois d’indemnisation consécutifs ou non. Avant chaque renouvellement, l’employeur doit transmettre un bilan des engagements pris et du diagnostic actualisé de la situation de l’entreprise. Ce bilan est accompagné d’un diagnostic économique actualisé ainsi que du procès-verbal au cours de laquelle le comité social et économique (CSE), lorsqu’il existe, a été informé de la mise en œuvre du dispositif. Enfin, un bilan final et un diagnostic actualisé doit être transmis par l’employeur à la sortie du dispositif d’APLD-R.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 Après autorisation accordée par l’autorité administrative, l’employeur place ses salariés en position d’APLD-R et leur verse une indemnité en lieu et place du salaire pour chaque heure chômée. L’indemnité pour les salariés est fixée à 70 % du salaire brut, dans la limité de 4,5 SMIC, et l’employeur reçoit une allocation à hauteur de 60 % de ce salaire brut.
 
@@ -4072,7 +3959,6 @@ Une dotation de 2,3 M€ en autorisations d’engagement et en crédits de paiem
 Cette dépense constitue un transfert aux ménages, aux entreprises et aux autres collectivités.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -4101,7 +3987,6 @@ Les engagements de développement de l’emploi et des compétences (EDEC), conc
 Les EDEC sont également conduits par les services du ministère en charge du travail en région et viennent soutenir les projets des organisations professionnelles dans les territoires.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 Les crédits prévus au PLF 2026 pour le financement d’actions des EDEC s’élèvent à 17,26 M€ en autorisations d’engagement et à 15,23 M€ en crédits de paiement. En nomenclature, ces dépenses constituent des transferts aux entreprises et aux autres collectivités.
 
@@ -4126,7 +4011,6 @@ La loi n° 2022-1598 du 21 décembre 2022 portant mesures d’urgence relatives 
 Le PLF 2026 prévoit 3 M€ en autorisations d’engagement et en crédits de paiement au titre du déploiement et du fonctionnement de ce service.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -4151,7 +4035,6 @@ L’un des enjeux concerne l’accompagnement des entreprises et des actifs conf
 Une dotation de 8 M€ en autorisations d’engagement et 6,78 M€ en crédits de paiement est prévue en PLF 2026 au titre notamment des restes à payer sur le dispositif. En nomenclature, ces crédits constituent un transfert aux autres collectivités.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 #### ACTION (8,3 %)
 
@@ -4187,7 +4070,6 @@ La poursuite du développement de l’apprentissage sera en partie financée par
 Au regard des objectifs qu’il se fixe, l’État continuera de soutenir financièrement l’opérateur en 2026 avec une subvention de 613,04 M€ en autorisations d’engagement et 613,04 M€ en crédits de paiement.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 France compétences poursuivra ses actions de régulation des dépenses en matière de formation professionnelle, avec notamment des contrôles renforcés sur le respect des règles d’accès au CPF par les retraités ou encore le plafonnement de la prise en charge de certaines formations. La nouvelle procédure de financement des CFA sera également déployée à partir du 1er janvier 2026.
 
@@ -4214,7 +4096,6 @@ Le ministère chargé de l’emploi et de la formation professionnelle apporte a
 Le Ministère de l’Économie et des Finances a apporté un soutien technique et financier aux écoles de production en voie de création, par le biais d’un appel à manifestation d’intérêt (AMI) de la banque des territoires lancé en 2021 afin de soutenir le développement du réseau d’écoles à l’horizon 2025.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 Le calendrier prévisionnel du développement du réseau des écoles de production prévoit la reconnaissance et le financement de 7 nouvelles écoles par an pour atteindre 78 écoles en 2026 afin d’accompagner 2 930 élèves (sous réserve du processus de reconnaissance des écoles en 2025 et 2026, processus piloté par l’éducation nationale).
 
@@ -4253,7 +4134,6 @@ Cette dépense constitue un transfert aux entreprises.
 - Les subventions de promotion de l’emploi
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 Les subventions de promotion de l’emploi ont pour objet de permettre le financement d’actions spécifiques et ponctuelles (mobilisation des partenaires, expérimentation d’actions innovantes) auprès de structures ou têtes de réseau. Ce soutien financier porte les missions et objectifs de la DGEFP à savoir l’accès et le retour à l’emploi, l’accompagnement des mutations économiques, le développement et la promotion de l’emploi, l’alternance et la formation professionnelle.
 
@@ -4290,7 +4170,6 @@ Ces financements permettent de mobiliser l’expertise et les méthodes des dire
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 #### SOUS-ACTION
 
@@ -4323,7 +4202,6 @@ Cette exonération, créée par l’article 130 de la loi de finances rectificat
 L’avantage social consiste en une exonération des cotisations patronales de sécurité sociale, de la contribution au fonds national d’aide au logement (FNAL) et du versement transport. Elle est totale jusqu’à 1,4 SMIC puis dégressive.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 Pour les entreprises implantées à compter du 1er janvier 2014, elle est accordée pendant cinq ans à compter de l’implantation, ou à compter de la date d’effet du contrat pour les salariés embauchés au cours de ces cinq années. Pour les entreprises implantées avant le 31 décembre 2013, cette durée est de 7 ans.
 
@@ -4354,7 +4232,6 @@ La loi de finances pour 2025 a prolongé le bénéfice de l’exonération dans 
 Une dotation de 18,21 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2026 pour assurer le financement de ce dispositif d’exonération. Cette dépense constitue un transfert aux entreprises ou un transfert aux autres collectivités, selon le statut de la structure bénéficiaire.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 - Les exonérations pour les organismes d’intérêt général et associations en zone de revitalisation rurale (ZRR-OIG) applicables aux contrats conclus avant le 1er novembre 2007 Ce dispositif d’exonération a été introduit par la loi n° 2005-157 du 23 février 2005 relative au développement des territoires ruraux.
 
@@ -4381,7 +4258,6 @@ Consistant initialement en une expérimentation locale allant du 1er avril 2018 
 Les travaux d’évaluation successifs ont néanmoins mis en évidence d’importants effets d’aubaine associés à ce dispositif. Dans une étude de septembre 2023 (« Les emplois francs incitent-ils à embaucher des personnes résidant dans un quartier prioritaire de la politique de la ville ? », Analyses n° 52, septembre 2023), la DARES a souligné que 77 % des embauches auraient eu lieu y compris en l’absence du dispositif.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 En cohérence avec ces forts effets d’aubaine, le dispositif a été supprimé au 1er janvier 2025. Pour couvrir les contrats engagés jusqu’à la fin 2024, il est prévu en PLF 2026 une dotation de 52,16 M€ en crédits de paiement.
 
@@ -4408,7 +4284,6 @@ Une dotation de 3,5 M€ en autorisations d’engagement et en crédits de paiem
 Ces dépenses constituent un transfert aux ménages.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 #### SOUS-ACTION
 
@@ -4443,7 +4318,6 @@ En conséquence, une dotation de 321,85 M€ en autorisations d’engagement et 
 Cette dépense constitue en nomenclature un transfert aux entreprises.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -4482,7 +4356,6 @@ Le critère d’âge de l’exonération, auparavant fixé à 70 ans, devrait ê
 L’exonération est totale et porte sur l’ensemble des cotisations patronales de sécurité sociale, à l’exclusion des cotisations accidents du travail et maladies professionnelles (AT-MP). Lorsque le salarié intervient auprès d’une personne dépendante, l’exonération est sans plafond de rémunération ; elle est en revanche limitée à 65 fois la valeur du SMIC horaire mensuel lorsqu’il s’agit d’un employeur éligible sur la base du critère d’âge (70 ans actuellement) et non dépendant. Le dispositif n’est pas cumulable avec la déduction forfaitaire de droit commun accordée aux particuliers employeurs, ni avec le complément de libre choix du mode de garde de la prestation d’accueil du jeune enfant (PAJE) versé au titre de la garde à domicile.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 Une dotation de 968,96 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2026 au titre de cette compensation.
 
@@ -4511,7 +4384,6 @@ Une dotation de 1 089,43 M€ en autorisations d’engagement et en crédits de 
 Cette dépense constitue en nomenclature un transfert aux entreprises.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4554,7 +4426,6 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -4586,7 +4457,6 @@ Le plafond d’emplois pour 2026 traduit :
 - La mesure de périmètre portant sur Centre Info (-72 ETPT).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 ## Opérateurs
 
@@ -4629,7 +4499,6 @@ Conformément à l’article L. 5315-2 du code du travail, dans le respect des c
 ##### Perspectives 2026
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 L’année 2026 sera marquée par la signature du deuxième contrat d’objectif et de performance (COP) de l’AFPA qui portera sur la période 2026-2029. Conformément à ses missions de service public, ce cadre stratégique renouvelé doit permettre d’assurer notamment le redressement économique et financier de l’opérateur.
 
@@ -4671,7 +4540,6 @@ La subvention pour charges de service public de l’État à l’AFPA s’élèv
 (1) LFI et LFR le cas échéant
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 #### OPÉRATEUR Centre info - Centre pour le développement de l'information sur la formation permanente
 
@@ -4713,7 +4581,6 @@ Dans le cadre de la démarche de rénovation de l’action publique, la subventi
 (1) LFI et LFR le cas échéant
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR France Compétences
 
@@ -4740,7 +4607,6 @@ Seule instance de gouvernance nationale de la formation professionnelle et de l�
 La poursuite du développement de l’apprentissage sera en partie financée par la hausse des ressources de France compétences (contribution unique à la formation professionnelle et à l’alternance (CUFPA), contribution supplémentaire à l’apprentissage et contribution dédiée au financement du CPF des titulaires d’un CDD). Ces ressources sont en effet pour la plupart assises sur la masse salariale dont l’évolution est anticipée à la hausse. Parallèlement, de nombreuses actions de régulation de la dépense en vue d’un meilleur ciblage de l’utilisation des fonds de la formation professionnelles et de l’apprentissage ont été déployées entre 2024 et 2025, que ce soit au niveau de la formation des CFA (diminution des niveaux de prise en charge ciblée sur les formations de haut niveau et intégration d’un reste à charge), le compte personnel de formation (intégration d’un ticket modérateur, restriction de l’éligibilité des actions de formation à la création et reprise d’entreprise-ACRE aux seules formations menant à une certification enregistrée au Répertoire National des Certifications Professionnelles-RNCP ou au Répertoire Spécifique-RS). Des efforts importants ont également été menés en matière de lutte contre la fraude. Ces économies visant à renforcer l’efficience des dispositifs ont permis de réduire le déficit de l’opérateur et d’assurer le versement des aides.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 Au regard des objectifs qu’il se fixe, l’État continuera de soutenir financièrement l’opérateur en 2026 avec une subvention de 613,04 M€ en autorisations d’engagement et 613,04 M€ en crédits de paiement.
 
@@ -4778,7 +4644,6 @@ France compétences poursuivra ses actions de régulation des dépenses en mati�
 (1) LFI et LFR le cas échéant
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR GIP Les entreprises s’engagent
 
@@ -4809,7 +4674,6 @@ En 2026, les principaux nouveaux objectifs seront :
 - Une nouvelle phase de communication nationale pour encourager les entreprises à s’engager pour une société inclusive et un monde durable.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t143 pages=151 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4847,7 +4711,6 @@ En 2026, les principaux nouveaux objectifs seront :
 # PROGRAMME 111 : Amélioration de la qualité de l'emploi et des relations du travail
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4874,7 +4737,6 @@ Suite à la publication de l’arrêté du 1er juillet 2025 portant attribution 
 ##### L’année 2026 pérennisera le renforcement par la DGT, de l’animation du réseau des acteurs de formation au dialogue social. En parallèle de la mise en place du nouveau cycle prud’homal, une nouvelle convention de gestion
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 sera établie avec l’Agence des services et de paiement pour la gestion des remboursements des défenseurs syndicaux. L’action 3 inscrit la volonté du gouvernement de mettre au premier rang la négociation collective dans l’élaboration de la norme sociale.
 
@@ -4893,7 +4755,6 @@ Ces travaux conduiront à une réforme substantielle des dispositifs existants a
 - En matière de transparence salariale : avant l’embauche ; sur la fixation des rémunérations et la politique de progression salariale au sein de l’entreprise ; par un droit à l’information pour les salariés sur les niveaux de rémunération pratiqués dans l’entreprise ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 - Par la déclaration de sept nouveaux indicateurs présentant les écarts de rémunération constatés parmi l’ensemble des salariés femmes et hommes confondus mais également et particulièrement concernant les femmes et les hommes exerçant un travail de même valeur.
 
@@ -4932,7 +4793,6 @@ INDICATEUR 2.2 : Part des interventions des services de l'inspection du travail 
 ##### INDICATEUR 4.1 : Part des entreprises qui déclarent l'index égalité femmes-hommes
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4973,7 +4833,6 @@ Assurer une présence effective des agents du SIT sur les lieux où sont occupé
 Cet indicateur synthétique est un élément d’information et de pilotage important permettant de mesurer la part des interventions consacrée par les agents du SIT à cet axe prioritaire. Lors de l’intégration de cet indicateur dans le PAP 2024, la trajectoire attendue, établie sur une base prévisionnelle à 60 % pour 2023, était la suivante : 61 % en 2024, 62 % en 2025 et 63 % à partir de 2026. Compte tenu du résultat effectivement atteint en 2023 (63 %), l’objectif a été relevé à ce niveau dès le PAP 2025 et est désormais maintenu à cette valeur. Cette cible tient compte des interventions qui sont à réaliser nécessairement hors des lieux de travail des salariés, par exemple, les examens de document, les auditions pénales, la rédaction des suites à contrôle (procédures pénales, sanctions administratives), les enquêtes liées aux décisions administratives, etc.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Contribuer à la prévention et à la réduction des risques professionnels
 
@@ -5016,7 +4875,6 @@ Objectif 11 : Développer de nouvelles modalités de coopération au service de 
 Thématique égalité professionnelle (traitée de manière transversale dans le nouveau COP, et intégrée également au PST).
 
 <!-- p. 159 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 159 -->
 
 Le dénominateur représente le temps total opérationnel consacré aux projets et actions relevant du COP hors temps d’activité lié au fonctionnement, également directement mesurable dans l’outil GASPAR.
 
@@ -5057,7 +4915,6 @@ Les inspecteurs et les contrôleurs du travail, doivent, à l’occasion de leur
 Lors de l’intégration de cet indicateur dans le PAP 2024, la trajectoire attendue, établie sur une base prévisionnelle à 23 % pour 2023, était la suivante : 24 % en 2024, 25 % à partir de 2025. Compte tenu du résultat effectivement atteint en 2023 (21 %), l’objectif a été revu à 23 % au niveau du PAP 2025 et est désormais maintenu à cette valeur pour le triennal 2026-2028. En effet, une campagne nationale relative à la durée du travail dans certains secteurs d’activité réalisée au cours de l’année 2023 a conduit les agents de contrôle à une présence renforcée dans les entreprises, conduisant ainsi à la révision de la cible de présence sur les chantiers.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF mission 3 – Dynamiser la négociation collective et améliorer les conditions du dialogue social
 
@@ -5078,7 +4935,6 @@ C’est dans ce contexte qu’il convient de lire l’indicateur présenté ci-a
 L’indicateur 3.1 mesure le délai d’extension par l’administration du travail des accords de branche.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 #### INDICATEUR
 
@@ -5111,7 +4967,6 @@ S’agissant de l’indicateur 3.1 « Délai d’extension par l’administratio
 L’égalité professionnelle fait partie des domaines dans lesquels les stipulations négociées au niveau de la branche priment sur les conventions et accords d’entreprise, sauf lorsque ces derniers assurent des garanties au moins équivalentes. Au niveau de l’entreprise, l’employeur doit engager des négociations au moins une fois tous les quatre ans en vue de la signature d’un accord relatif à l’égalité professionnelle. Ce n’est qu’à défaut d’accord conclu à l’issue de ces négociations que le recours à un plan d’action unilatéral annuel est possible. Par ailleurs, pour mettre fin aux écarts de rémunération injustifiés qui persistent, la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel soumet les entreprises d’au moins 50 salariés à une obligation de transparence et de résultat, en instaurant l’Index de l’égalité professionnelle entre les femmes et les hommes. Ce dispositif a été renforcé par la loi n° 2021-1774 du 24 décembre 2021 visant à accélérer l’égalité économique et professionnelle. Il permet, en s’appuyant sur la négociation collective, de mesurer de façon objective les écarts de rémunération et de situation entre les femmes et les hommes, tout en mettant en évidence les points de progression pour lesquels il convient de mettre en œuvre des mesures correctives. L’Index est calculé sur un barème de 100 points, au moyen de quatre à cinq indicateurs selon la taille de l’entreprise.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
 Ainsi, chaque année au plus tard le 1er mars, les entreprises doivent publier la note globale ainsi que celle obtenue à chaque indicateur de l’Index de manière visible et lisible sur leur site Internet, et transmettre leurs résultats au comité social et économique ainsi qu’à l’inspection du travail.
 
@@ -5161,7 +5016,6 @@ Le second sous indicateur mesure la qualité du résultat global des entreprises
 Compte tenu du niveau déjà atteint (92 % des entreprises qui répondent atteignent le niveau de 75 points en 2023), là aussi, une progression modérée est attendue sur la durée : 92 % en 2024 et 2025, puis 93 % pour la période 2026.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -5198,7 +5052,6 @@ Compte tenu du niveau déjà atteint (92 % des entreprises qui répondent atteig
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p164-t222 pages=164 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -5245,10 +5098,8 @@ Compte tenu du niveau déjà atteint (92 % des entreprises qui répondent atteig
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p166-t222 pages=166 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -5269,7 +5120,6 @@ Compte tenu du niveau déjà atteint (92 % des entreprises qui répondent atteig
 La taxe sur les exploitants de plateformes de mises en relation par voie électronique en vue de fournir certaines prestations de transport est destinée au financement de l’Autorité de des relations sociales des plateformes d’emploi (ARPE), établissement public administratif de l’État créée en 2021 placée sous la double tutelle du ministère chargé du travail et du ministère chargé des transports, est chargée de mettre en place, réguler et faire vivre le dialogue social entre les plateformes de mise en relation et les travailleurs indépendants qui y ont recours dans deux secteurs d’activités : le secteur des véhicules de transport avec chauffeur (VTC), et celui de la livraison de marchandises au moyen d’un véhicule à deux ou trois roues, motorisés ou non. La Contribution patronale au dialogue social (0,016 %) est destinée à financer le Fonds paritaire national (FPN) géré par l’Association de l’Association de gestion du fonds paritaire national (AGFPN), en charge de la gestion financière et comptable du FPN. L’AGFPN a désormais la charge d’assurer le versement d’une subvention de fonctionnement au FPN dans la limite des contributions qu’elle percevra.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 167 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5303,10 +5153,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 169 -->
 
 ## Justification au premier euro
 
@@ -5326,7 +5174,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -5360,7 +5207,6 @@ L’année 2025 marque le début du cycle de mesure de la représentativité pou
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 171 -->
 
 <!-- tableau id=p171-t124 pages=171 -->
 - **Titre** : Évolution du coût et de la durée
@@ -5392,7 +5238,6 @@ Le montant total des projets relatifs aux SI représentativité s’élève à 4
 Ces projets génèrent des gains métiers importants. Ils permettent d’optimiser la connaissance de la représentativité des OS et des OP dans les entreprises, ainsi que la qualité des données et leur collecte, en garantissant la fiabilité des résultats des différentes représentativités. En revanche, ils ne génèrent pas de gains quantitatifs (en crédits ou ETPT) pour le ministère.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -5426,14 +5271,12 @@ Au 31 décembre 2025, les engagements non couverts par des paiements, à hauteur
 - 2,44 M€ correspondant aux soldes des AE engagés en 2025 dans le cadre des conventions passées dans la cadre de la formation continue des conseillers prud’hommes ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 173 -->
 
 - 1,24 M€ correspondant aux soldes d’actions engagées par l’administration centrale et les services déconcentrés au titre de l’action 1 « sécurité et santé au travail » ainsi qu’au titre de l’action 3 « Dialogue social et démocratie sociale », hors mesure de la représentativité ;
 
 - 0,65 M€ correspondant à des paiements rattachés à des engagements effectués au titre de la mesure de la représentativité syndicale et patronale suite notamment à la tenue en 2024 des élections professionnelles dans les très petites entreprises ;
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5468,7 +5311,6 @@ L’Anses pilote également le Programme national de recherche en Environnement-
 La mission principale de l’établissement est de concevoir, promouvoir et transférer, auprès des acteurs de l’entreprise, et notamment des PME et TPE, des outils et des méthodes permettant l’amélioration des conditions de travail. Les priorités et les objectifs sont définis dans le cadre d’un contrat d’objectifs et de performance (COP)
 
 <!-- p. 175 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 175 -->
 
 pluriannuel, en fonction de l’évolution des priorités gouvernementales et après concertation des partenaires sociaux. Du fait de sa mission, dès 2025, en 2026 et sur toute sa durée, l’ANACT est un acteur principal de la mise en œuvre du plan santé au travail 5 (PST5).
 
@@ -5491,7 +5333,6 @@ Fonds pour l’amélioration des conditions de travail (FACT) : 2 M€ en AE et 
 La gestion de ce dispositif est confiée à l’ANACT. Le niveau de financement du fonds permet de poursuivre la démarche de diversification des appels à projets engagée dans le cadre de la mise en œuvre des dispositions de la loi du 2 août 2021 pour le renforcement de la santé au travail. En nomenclature, cette dépense constitue un transfert aux entreprises.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (27,6 %)
 
@@ -5523,7 +5364,6 @@ Les crédits d’intervention de cette action financent la formation des conseil
 Conformément aux dispositions de l’article L. 1442-1 du code du travail, l’État organise et finance la formation des conseillers prud’hommes. Pour l’année 2026, le montant de l’ensemble des dépenses relatives à la formation continue des conseillers prud’hommes est budgété à 9.41 M€ en AE et en CP, il finance la première année du cycle 2026-2029. Il est important de souligner que le mandat est de 4 ans, le précédent cycle 2018-2021 du fait du contexte COVID a été prolongé d’un an. Le cycle précédent a été réduit à 3 ans (2023-25) afin de recoller avec le calendrier initial, le cycle actuel aura de nouveau une temporalité de 4 ans (2026-2029). Pour rappel, la formation des conseillers prud’hommes est assurée par des établissements publics d’enseignement supérieur ou par des organismes privés, agréés par le ministère en charge du travail au titre de l’article R. 1442-2 du code du travail. Cette dépense constitue un transfert aux autres collectivités. Conseillers du salarié et subventions aux groupements et associations :
 
 <!-- p. 177 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 177 -->
 
 0,82 M€ en AE et en CP sont prévus ; ils permettront de financer les dépenses suivantes :
 
@@ -5544,7 +5384,6 @@ La loi du 6 août 2015 pour la croissance, l’activité et l’égalité des ch
 Les modalités de prises en charge financière sont définies par le décret n° 2017-1020 du 10 mai 2017. En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (12,3 %)
 
@@ -5576,7 +5415,6 @@ Les crédits d’intervention destinés à cette action permettront essentiellem
 - Financement de la participation des partenaires sociaux à la conception, à la mise en œuvre et au suivi des politiques publiques relevant de la compétence de l’État, notamment par la négociation, la consultation et la concertation ;
 
 <!-- p. 179 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 179 -->
 
 - Financement de la formation économique, sociale, environnementale et syndicale des salariés appelés à exercer des responsabilités syndicales.
 
@@ -5609,7 +5447,6 @@ L’action 04 « Lutte contre le travail illégal » ne porte pas de crédit. El
 Le PLF pour 2022 a créé l’action n° 6 « Renforcement de la sécurité santé au travail », pour porter les crédits permettant de financer les actions initiées dans le cadre de la loi n° 2021-1018 du 02 août 2021 pour renforcer la prévention en santé au travail. Les dispositifs financés en 2022 et 2023 n’ayant pas vocation à être pérennes, ils ne bénéficient pas de financement en 2026.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 181 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5642,7 +5479,6 @@ Le PLF pour 2022 a créé l’action n° 6 « Renforcement de la sécurité sant
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p182-t142 pages=182 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5661,7 +5497,6 @@ Le PLF pour 2022 a créé l’action n° 6 « Renforcement de la sécurité sant
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 183 -->
 
 ## Opérateurs
 
@@ -5700,7 +5535,6 @@ Ainsi, l’agence a pour missions principales de :
 Le conseil d’administration de l’agence est tripartite. Il comprend des représentants des employeurs, des salariés et de l’État ainsi que des personnes qualifiées en matière d’amélioration des conditions de travail. Les priorités de l’Anact et ses objectifs sont définis dans le cadre de contrats pluriannuels d’objectifs et de performance (COP) en fonction de l’évolution des priorités gouvernementales et après négociation avec les partenaires sociaux membres du conseil d’administration.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Perspectives 2026
 
@@ -5731,7 +5565,6 @@ L’axe consacré au pilotage du COP développera les priorités et objectifs ut
 Par ailleurs, en 2026, l’Anact continuera de jouer un rôle essentiel dans la mise en œuvre du nouveau plan de santé au travail, document programmatique de la politique de santé au travail qui permet de susciter et de faire converger les initiatives en la matière en mobilisant tous les préventeurs institutionnels publics et privés. L’année 2025 constitue la dernière année de mise en œuvre du PST4 et une année de construction du nouveau plan, auquel l’Anact contribue. Elle alimente également le bilan du PST4 par l’évaluation des projets mis en œuvre dans le cadre de la dotation exceptionnelle et des appels à projets afférents.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 185 -->
 
 <!-- tableau id=p185-t143 pages=185 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5767,7 +5600,6 @@ Les crédits alloués à l’ANACT se répartissent ainsi :
 Remarque : Le BI 2025 de l’ANACT, présenté au niveau du compte de résultat, est basé sur les données du PLF 2025.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5791,7 +5623,6 @@ Remarque : Le BI 2025 de l’ANACT, présenté au niveau du compte de résultat,
 # PROGRAMME 155 : Soutien des ministères sociaux
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5832,7 +5663,6 @@ Les crédits hors titre 2 s’élèvent en 2026 à 896,4 M€ en AE et 982,1 M�
 ##### INDICATEUR 3.2 : Notoriété des travaux d'études, statistiques, recherche et évaluation de la DREES
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5873,7 +5703,6 @@ Depuis 2017, les données sont issues du logiciel de gestion des personnels, Ren
 La cible actualisée pour 2025 assignée à ce ratio est portée à 7 % en raison du résultat atteint en 2024. Le ministère du travail, de la santé, des solidarités et des familles poursuit sa politique en matière d’insertion et de maintien dans l’emploi des personnes en situation de handicap énoncée dans les différents plans pluriannuels depuis 2005. À ce titre, une nouvelle convention 2025-2028 vient d’être renouvelée avec le Fiphfp. Cette stratégie s’inscrit pleinement dans le cadre du label Diversité obtenu en 2012 et du label Égalité obtenu en 2018, tous deux renouvelés en 2023. La DRH fonde cette politique sur l’action des référents handicap, nommés dans chaque direction de l’administration centrale et dans chaque DR(I)EETS et DEETS. Ils sont notamment en charge du suivi individuel des agents en situation de handicap déclarés. Ils ont également la mission de renseigner et guider tous les agents du collectif de travail.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 191 -->
 
 La DRH conduit par ailleurs depuis plusieurs années une politique favorisant le recrutement de personnes en situation de handicap par différentes procédures telles que la voie dérogatoire, renforcée par celles relatives à l’apprentissage ou l’alternance. En outre, un accompagnement personnalisé des agents en situation de handicap est mis en place par des actions telles que la formation afin de favoriser l’évolution professionnelle des agents concernés, notamment en cas d’évolution de la situation de handicap.
 
@@ -5896,7 +5725,6 @@ Outre les économies de loyer et d’entretien courant qui seront générées pa
 Cet indicateur mesure l’efficience des actions achats conduites au sein du ministère du travail, de la santé, des solidarités et des familles, pour tous les marchés, en administration centrale et en services déconcentrés, rattachés aux programmes budgétaires des missions « Santé, Solidarité, Insertion et égalité des chances » et « Travail et emploi ».
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLF – PAP – Budget général / Budget annexe -->
 
 Il permet la déclinaison ministérielle de l’indicateur « gains relatifs aux actions achat interministérielles » piloté par la direction des achats de l’État (DAE) du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques ».
 
@@ -5946,7 +5774,6 @@ L’indicateur résulte du rapport entre le montant total (en €) des dépenses
 La définition de l’entretien courant a été revue et élargie en 2025 pour prendre en compte l’ensemble des dépenses concourant à l’entretien des bâtiments hors fluides/énergie, entretien lourd, installation d’équipements, aménagement léger et gardiennage. La cible de ce ratio a été fixée en 2025 à 65 €/m². En 2026, cette cible est maintenue au même niveau qui correspond à un ordre de grandeur habituel pour un immeuble tertiaire ancien. 2. Ratio SUB / résident en administration centrale
 
 <!-- p. 193 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 193 -->
 
 L’indicateur SUB/poste de travail a été remplacé en 2025 par celui défini dans la circulaire de la Première ministre n° 6392/SG du 8 février 2023, à savoir le ratio SUB/résident. La cible fixée pour l’administration centrale des ministères sociaux qui était en 2025 de 19 m² SUB/résident est maintenue en 2026.
 
@@ -5985,7 +5812,6 @@ Depuis 2018, le principe des modalités d’imputation des résultats d’effici
 Les travaux menés avec des responsables ministériels des achats en 2023 ont abouti à des propositions d’actualisation des dispositifs de suivi des économies achats et constituent la base du nouveau document de référence. Ce document a pour but d’améliorer le pilotage des achats en fournissant des outils et des méthodes clairs pour mesurer et suivre les économies réalisées, tout en assurant une plus grande transparence et une meilleure responsabilisation des acteurs concernés. Ce nouveau cadre de référence commun pour le suivi des économies réalisées lors des achats effectués par les services de l’État et les établissements publics et organismes de l’État est entré en vigueur en janvier 2025. Ce document vise à clarifier et à simplifier les règles de calcul et de suivi des économies d’achat.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -6010,7 +5836,6 @@ L’indicateur « Notoriété des travaux d’études, statistiques, recherche e
 ##### 3.2 : Notoriété des travaux d’études, statistiques, recherche et évaluation de la Drees
 
 <!-- p. 195 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 195 -->
 
 L’une des missions de la Drees étant de produire des études et statistiques visant à éclairer le débat public, la notion de « notoriété des travaux d’études, statistiques, recherche et évaluation » permet d’appréhender le degré de diffusion de ses travaux auprès du public.
 
@@ -6059,7 +5884,6 @@ La Dares prévoit une augmentation des citations dans la presse pour 2027 et 202
 Concernant les audiences de son site internet pour 2026 et 2027, la Dares continue de promouvoir ses publications en développant sa communication sur les réseaux sociaux, avec la création d’un compte sur le réseau social Bluesky en 2025.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLF – PAP – Budget général / Budget annexe -->
 
 Par ailleurs, la Dares continuera à mettre en ligne davantage de data visualisations et à maintenir les échanges de visibilité avec d’autres acteurs du secteur travail-emploi (France Travail par exemple).
 
@@ -6092,7 +5916,6 @@ Mode de calcul :
 La notoriété des travaux de la Drees s’est accrue sur la période récente du fait d’une communication plus soutenue et d’un contexte de forte attente d’éclairage sur ses sujets d’expertise. La Drees a développé ses productions pour mettre à disposition, en plus d’éclairages sur le moyen et long terme, des analyses plus immédiates, pour éclairer les politiques publiques dans le contexte de crise sanitaire par exemple. Ces travaux ont généré un grand nombre d’articles dans la presse et une hausse du trafic sur le site internet. Le nombre de visiteurs du site internet est en croissance régulière depuis son lancement en 2021 grâce notamment aux actions d’amélioration du site et d’acquisition du lectorat (newsletters, développement des réseaux sociaux…). Il a presque doublé entre 2021 et 2024. Il est à noter que l’audience cumulée des médias ayant cité la Drees en 2024 indique que l’équivalent de 100 % des Français de 15 ans et plus ont été en contact avec l’un des travaux de la Drees 4 fois dans l’année.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 197 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -6138,7 +5961,6 @@ La notoriété des travaux de la Drees s’est accrue sur la période récente d
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p198-t128 pages=198 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -6180,7 +6002,6 @@ La notoriété des travaux de la Drees s’est accrue sur la période récente d
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 199 -->
 
 <!-- tableau id=p199-t222 pages=199 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -6210,7 +6031,6 @@ La notoriété des travaux de la Drees s’est accrue sur la période récente d
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p200-t143 pages=200 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
@@ -6246,7 +6066,6 @@ La notoriété des travaux de la Drees s’est accrue sur la période récente d
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 201 -->
 
 <!-- tableau id=p201-t222 pages=201 -->
 - **Titre** : TAXES AFFECTÉES NON PLAFONNÉES
@@ -6257,7 +6076,6 @@ La notoriété des travaux de la Drees s’est accrue sur la période récente d
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -6288,7 +6106,6 @@ La notoriété des travaux de la Drees s’est accrue sur la période récente d
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 203 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -6330,7 +6147,6 @@ Le solde des transferts sortants impactant les plafonds du programme 155 est de 
 - -1 ETPT et -80 042 euros dont -52 109 euros hors CAS pensions sont transférés au programme 216 « Conduite et pilotage des politiques de l’intérieur » pour contribuer au financement de l’agence des communications mobiles opérationnelles de sécurité et de secours (ACMOSS).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p204-t128 pages=204 -->
 - **Titre** : MESURES DE PÉRIMÈTRE
@@ -6371,7 +6187,6 @@ L’extension en année pleine du schéma d’emplois 2025 (-90 ETP) sur 2026 es
 - -6 ETPT au titre des transferts en base liés à des transferts de compétences vers le ministère en charge de l’économie et des finances (-4 ETPT pour le centre de gestion financière et -1 ETPT pour l’autorité nationale d’audit des fonds européens) et vers l’agence des communications mobiles opérationnelles de sécurité et de secours (ACMOSS), établissement public portant le réseau radio du futur (RRF) et opérateur du ministère de l’intérieur (-1 ETPT).
 
 <!-- p. 205 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 205 -->
 
 <!-- tableau id=p205-t169 pages=205 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -6410,7 +6225,6 @@ HYPOTHÈSES D’ENTRÉES : Les entrées prévues en 2026 (hors promotions vers l
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p206-t122 pages=206 -->
 - **Unité** : (en ETP)
@@ -6459,7 +6273,6 @@ La correction technique affichée au profit des services départementaux rend co
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 207 -->
 
 Les effectifs sont répartis de manière indicative par grands domaines d’activité, sur la base d’une méthode identique aux exercices passés : la répartition est établie avant schéma d’emplois et mesures de transferts, conformément au poids des effectifs affectés à la mise en œuvre de chaque politique publique et aux fonctions transverses et de soutien, telle que cette répartition résulte, pour les services territoriaux de l’enquête activité menée sur les effectifs arrêtés au 31 décembre 2024 et pour l’administration de la situation des effectifs à cette même date.
 
@@ -6492,7 +6305,6 @@ Les emplois relatifs aux agents affectés dans les agences régionales de santé
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLF – PAP – Budget général / Budget annexe -->
 
 Par rapport à la LFI 2025, l’enveloppe des crédits hors CAS Pensions pour 2026 augmente de 1,1 M€. La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses supplémentaires de 5 M€ au titre de la protection sociale complémentaire au bénéfice des agents du ministère, le nouveau dispositif entrant en vigueur au 01.01.2026. L’enveloppe 2026 de contributions au CAS Pensions de 287,7 M€ augmente de 7,2 M€ pour tenir compte de la hausse du taux applicable à compter du 1er janvier 2026 : +4 points de prélèvements, soit un taux de 82,6 % contre 78,6 % en 2025.
 
@@ -6532,7 +6344,6 @@ Par rapport à la LFI 2025, l’enveloppe des crédits hors CAS Pensions pour 20
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 209 -->
 
 Le montant inscrit dans la ligne « autres » de la rubrique « débasage de dépenses au profil atypique » porte sur la prime de fidélisation territoriale pour la Seine-Saint-Denis (-0,15 M€).
 
@@ -6564,7 +6375,6 @@ La ligne « Prestations sociales et allocations diverses - catégorie 23 » corr
 Aucune mesure catégorielle n’est prévue en 2026.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p210-t142 pages=210 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -6593,7 +6403,6 @@ Les crédits d’action sociale hors titre 2 se répartissent sur cinq postes :
 - Le poste Autres correspond majoritairement aux prestations d’action sociale destinées à l’insertion professionnelle des agents en situation de handicap. Le renouvellement de la convention de partenariat avec le fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) prendra pleinement effet en 2026 (convention quadriennale 2025/2028).
 
 <!-- p. 211 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 211 -->
 
 ### Dépenses pluriannuelles
 
@@ -6629,7 +6438,6 @@ Les crédits d’action sociale hors titre 2 se répartissent sur cinq postes :
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -6667,7 +6475,6 @@ L’action 7 permet d’assurer la traçabilité des crédits européens d’ass
 Cette action est uniquement dotée par rattachement de crédits aux fonds de concours dédiés (36-1-1-00863 : contribution du fonds social européen à l’assistance technique programme 155 – HT2 et 36-1-1-00344 contribution du FSE à l’assistance technique programme 155 - T2).
 
 <!-- p. 213 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 213 -->
 
 Le montant des crédits de fonds de concours (en complément des reports de crédits non utilisés l’année antérieure) qui devraient être rattachés en 2026 au programme 155 sur l’action 7 est estimé à 12,8 M€ en AE et en CP, sur la base du montant à programmer et à réaliser dans le cadre de la programmation 2021-2027.
 
@@ -6705,7 +6512,6 @@ Il s’agit plus précisément des agents qui contribuent aux politiques de lutt
 L’action 20 intègre également une partie des agents qui participent aux activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, à la conduite et à la diffusion de travaux d’évaluation des politiques publiques de la mission et au développement de travaux de recherche et d’études. En administration centrale, ces agents sont affectés à la direction de l’animation de la recherche, des études et des statistiques (DARES). Dans les services déconcentrés, ils sont chargés des études, des évaluations et des statistiques. Enfin, l’action 20 intègre 66 agents contractuels affectés majoritairement en services déconcentrés (en métropole et en outre-mer) et qui pilotent les actions financées par le Fonds social européen (FSE). Les rémunérations de ces agents sont financées par des crédits d’assistance technique versés par la Commission européenne sur fonds de concours.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLF – PAP – Budget général / Budget annexe -->
 
 Les effectifs de l’action 20 sont estimés à 2 526,17 ETPT annuels, soit 19,9 % du plafond d’emplois autorisé pour 2026.
 
@@ -6729,7 +6535,6 @@ Les crédits de l’action 21 couvrent la rémunération des agents affectés en
 Leur nombre est estimé à 3 740,47 ETPT, soit 29,5 % du plafond d’emplois autorisé pour 2026.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 215 -->
 
 #### ACTION (18,9 %)
 
@@ -6764,7 +6569,6 @@ Les crédits de l’action 22 couvrent la rémunération des agents qui particip
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits de l’action 23 couvrent la rémunération des agents qui mettent en œuvre les politiques pour les droits des femmes et pour l’égalité entre les femmes et les hommes, en administration centrale et en services déconcentrés.
 
@@ -6807,7 +6611,6 @@ Leur nombre est estimé à 1 876,87 ETPT, soit 14,8 % du plafond d’emplois aut
 Les crédits de cette action financent l’ensemble des dépenses immobilières de l’administration centrale du ministère du Travail, de la Santé, des Solidarités et des Familles et de la direction de la cohésion sociale, du travail, de l’emploi et de la population de Saint-Pierre-et-Miquelon. Il s’agit des loyers privés, de la maintenance, de la mise en conformité et de la remise en état des locaux, des charges locatives, des taxes, de l’installation d’équipements techniques, des dépenses d’entretien et des dépenses de construction du second grand site d’administration centrale à Malakoff. Les crédits de l’administration centrale
 
 <!-- p. 217 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 217 -->
 
 ###### Les dépenses locatives
 
@@ -6834,7 +6637,6 @@ En effet, afin de renforcer l’efficacité du GER engagé sur le site de Duques
 \2. Travaux indispensables d’étanchéité au titre du clos et couvert :
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLF – PAP – Budget général / Budget annexe -->
 
 Le clos et couvert constitue la première barrière contre les déperditions thermiques et les infiltrations d’eau, qui peuvent impacter gravement la structure et les équipements intérieurs. Les diagnostics réalisés sur le site de Duquesne ont mis en évidence plusieurs points de fragilité nécessitant une intervention prioritaire :
 
@@ -6869,7 +6671,6 @@ Les besoins sont estimés à 15,5 M€ en AE et 75,66 M€ en CP pour 2026.
 La quasi-totalité des crédits immobiliers des services déconcentrés des ministères sociaux a été transférée au programme 354 « Administration territoriale de l’État ». Les crédits restants, soit 57 832 € en AE et 57 822 € en CP, couvrent les dépenses effectuées par la direction de la cohésion sociale, du travail, de l’emploi et de la population de Saint-Pierre-et-Miquelon.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 219 -->
 
 #### ACTION (0,2 %)
 
@@ -6911,7 +6712,6 @@ Les crédits d’intervention de l’action 32 couvrent le financement d’actio
 - Les programmes de coopération entre la France et l’Organisation mondiale de la santé (OMS) pour un montant de contributions volontaires évaluées à 400 000 €. Ces programmes relèvent principalement des conventions annuelles et pluriannuelles conclues aux termes de l’accord cadre couvrant la période 2023-2027 (soutien au programme contre les maladies non transmissibles du bureau régional de l’OMS pour l’Europe) ;
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLF – PAP – Budget général / Budget annexe -->
 
 - Les programmes de coopération entre la France et l’Organisation internationale du travail (OIT), pour un montant de contributions volontaires évaluées à 2 500 000 €. Ces programmes relèvent principalement des conventions annuelles et pluriannuelles conclues aux termes de l’accord cadre couvrant la période 2025-2029 (égalité femmes-hommes, transition écologique, accès à la protection sociale, lutte contre le travail des enfants...) ;
 
@@ -6939,7 +6739,6 @@ La subvention pour charges de service public versée aux ARS permet de financer 
 Son montant inscrit en projet de loi de finances pour 2026 s’établit à 627 141 633 €.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 221 -->
 
 #### ACTION (2,6 %)
 
@@ -6982,7 +6781,6 @@ Les crédits de la formation continue sont destinés à financer l’offre minis
 L’essentiel de cette dépense porte sur le remboursement à leur employeur d’origine de la rémunération des personnels mis à disposition du ministère du Travail, de la Santé, des Solidarités et des Familles par d’autres administrations ou venant du secteur privé. Cette dépense permet d’accueillir des personnels dont les compétences techniques ou métiers sur les politiques publiques conduites par les directions d’administration centrale sont particulièrement recherchées.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLF – PAP – Budget général / Budget annexe -->
 
 ##### La subvention pour charges de service public de l’INTEFP (14,4 M€ en AE et CP)
 
@@ -7020,7 +6818,6 @@ Ces crédits sont destinés notamment à l’accompagnement individuel des parco
 Les crédits de fonctionnement des services portés par l’action 35 sont destinés à couvrir :
 
 <!-- p. 223 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 223 -->
 
 - L’ensemble du fonctionnement courant des services centraux des ministères sociaux, du service de l’inspection du travail et des affaires sociales (SITAS) de la collectivité de Wallis-et-Futuna et de Saint-Pierre-et-Miquelon ;
 
@@ -7063,7 +6860,6 @@ Ces prestations concernent en priorité :
 - La mise en œuvre du service public d’information en santé (SPIS).
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLF – PAP – Budget général / Budget annexe -->
 
 Elles peuvent également répondre à des besoins identifiés par les directions et nécessitant de recourir à de l’expertise externe. Frais de contentieux et réparations civiles (1,7 M€ en AE et en CP)
 
@@ -7114,7 +6910,6 @@ Les principales dépenses prévues à ce titre porteront sur :
 - L’appui des travaux de co-présidence française du réseau eHealth Network ;
 
 <!-- p. 225 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 225 -->
 
 - L’accompagnement des programmes France 2030 : stratégie d’accélération santé numérique, et grands défis en santé mentale et pour le bien vieillir, ainsi que l’appui à la construction de la stratégie sur l’IA et les données de santé ;
 
@@ -7157,7 +6952,6 @@ Les crédits pilotés par la DNUM permettent de financer les dépenses suivantes
 Ils sont engagés au bénéfice des politiques publiques portées par les services et visent à accompagner les directions d’administration centrale, les services territoriaux (DREETS) et les agences régionales de santé (ARS) dans la mise en œuvre du plan de transformation numérique des ministères sociaux, conformément à la feuille de route ministérielle « numérique et données » précitée. Services bureautiques et infrastructures (52,7 M€ en AE et 52,5 M€ en CP)
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLF – PAP – Budget général / Budget annexe -->
 
 33,3 M€ de dépenses sont dédiés au fonctionnement et au maintien en condition opérationnelle (MCO) des infrastructures et de la bureautique.
 
@@ -7202,7 +6996,6 @@ Sur le volet « Bureautique », seront menées au titre de l’exercice 2026 les
 - Finalisation des travaux de mise en qualité des annuaires.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 227 -->
 
 5 M€ en AE et CP de mesure nouvelle sont consacrés à l’élaboration d’une nouvelle infrastructure plus résiliente, sécurisée et adaptée aux exigences du développement de l’intelligence artificielle avec les actions suivantes :
 
@@ -7247,7 +7040,6 @@ Ces crédits sont destinés aux plateformes de services mises en œuvre principa
 Ils regroupent également les activités de gouvernance et de stratégie visant notamment une meilleure exploitation de la donnée, de qualification des opportunités technologiques, d’évolution des compétences au profit des nouveaux métiers du numérique et d’animation des réseaux territoriaux. Informatique statistique (1,7 M€ en AE et en CP)
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLF – PAP – Budget général / Budget annexe -->
 
 Une enveloppe de 1,73 M€ en AE et 1,71 en CP sur les crédits inscrits sur cette action est en outre destinée à l’informatique statistique, sous l’égide de la DARES. Au titre de 2026, la DARES poursuit le financement du développement et déploiement du projet de création d’Environnements sécurisés de travail de la DARES et de la DREES (ESTRADD), en partenariat avec le Centre d’accès sécurisé aux données. Cette nouvelle infrastructure informatique vise à sécuriser les données des deux directions statistiques des ministères sociaux et à améliorer les conditions de travail quotidiennes des chargés d’études, s’adapter aux évolutions du cadre règlementaire et accompagner les évolutions des besoins métiers. Les dépenses prévues par la DARES, en matière d’informatique statistique, concernent des évolutions nécessaires pour continuer à exploiter la Déclaration sociale nominative (DSN), le financement de logiciels statistiques, la tierce maintenance applicative de l’application POEM (Indicateurs sur les politiques de l’emploi) et le développement de projets de data visualisation. En outre, ces crédits participent à la mise en conformité des systèmes d’informations de la DARES en cohérence avec la politique de sécurité informatique des ministères sociaux.
 
@@ -7274,7 +7066,6 @@ Les autres projets 2026 intéressants les métiers de la DGS, en lien le plus so
 - LABOé-SI système d’information (SI) développé dans le contexte du retour d’expérience sur la crise pandémique (suite au SIDEP) pour renforcer la surveillance épidémiologique assurée par Santé publique France (SpF) dans l’intérêt de pouvoir identifier précocement une circulation des virus (surveillance), de promouvoir et simplifier le signalement des cas aux Agences Régionales de santé (ARS) sur les pathologies nécessitant une intervention urgente, et un suivi réactif et la mise en place rapide de mesures de gestion ;
 
 <!-- p. 229 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 229 -->
 
 - Afin de faire face à l’augmentation des cas de chikungunya et de dengue, Le SILAV sert à assurer la surveillance entomologique et à gérer les interventions autour des détections et de prospection des traitements et travaux autour des lieux fréquentés par les cas humains de maladies transmises par les moustiques vecteurs, qui impose depuis le 1er janvier 2020 (Décret n° 2019-258 du 29 mars 2019). Il permet la saisie pour les ARS et leurs opérateurs de démoustication, de disposer d’une application SI-LAV Web répondant aux normes technologiques et de sécurité actuelle.
 
@@ -7308,7 +7099,6 @@ Les dépenses transversales et d’appui à l’activité des services recouvren
 En transverse à l’ensemble des champs travail, santé, solidarités, des dépenses seront engagées pour poursuivre la promotion et accompagner le recrutement des métiers du soin et de l’accompagnement social et pour faire connaître la plateforme prendresoin.fr, conçue par France Travail. Le programme prendre soin vise à changer le regard sur ces métiers, et plus particulièrement ceux en tension, et à encourager les publics à se renseigner, à se former et à postuler. Le dispositif est réalisé en partenariat avec France Travail.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLF – PAP – Budget général / Budget annexe -->
 
 Dans le domaine des solidarités ces dépenses pourront concourir à :
 
@@ -7355,7 +7145,6 @@ Dans les domaines du travail et de l’emploi, ces dépenses permettront notamme
 A l’instar des dépenses de fonctionnement relevant de la délégation du numérique en santé, les dépenses de communication menées au titre du Ségur du numérique en santé étaient financées jusqu’en 2025 par des crédits de fonds de concours provenant de l’Agence du numérique en Santé. À compter de 2026, ces dépenses seront transférées sur le budget du programme 155 dans le cadre d’une mesure de périmètre entre l’assurance maladie et l’État (cf. supra). Elles s’élèveront à 1 M€ (AE=CP) et porteront sur la valorisation et la promotion des dispositifs de soutien à l’équipement mis en œuvre par l’État au profit des professionnels de santé et des établissements de santé.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 231 -->
 
 #### ACTION (1,0 %)
 
@@ -7393,7 +7182,6 @@ Les dépenses relatives aux études et aux statistiques des secteurs de la sant�
 Outre les activités récurrentes annuelles, portant sur les retraites, les minima sociaux et la pauvreté ou la protection sociale, les travaux suivants sont prévus en 2026 :
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLF – PAP – Budget général / Budget annexe -->
 
 - les travaux visant à améliorer et compléter le dispositif d’observation statistique des acteurs œuvrant dans les sphères sociale et médico-sociale seront poursuivis, en étroite collaboration avec la DGCS et la DNS notamment pour intégrer le volet Olinpe (collecte des données individuelles des conseils départementaux sur le champ de la protection de l’enfance) dans le projet global de rénovation des SI des conseils départementaux, pour dégager dans la mesure du possible des économies d’échelle ;
 
@@ -7420,7 +7208,6 @@ En 2026, ces crédits permettront aussi de financer une partie des actions en li
 L’utilisation des crédits d’intervention est liée au mode de réalisation des études et recherches pilotées par la DREES. Elles sont confiées à des opérateurs par des conventions pluriannuelles d’objectifs ou à des organismes de recherche et des équipes universitaires grâce à des subventions versées après appel à projets de recherches, le plus souvent en partenariat avec des organismes publics. Ce mode de réalisation garantit la mutualisation des données et le partage de la propriété intellectuelle.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 233 -->
 
 <!-- tableau id=p233-t120 pages=233 -->
 - **Titre** : Éléments de la dépense par nature :
@@ -7455,7 +7242,6 @@ Les crédits mobilisés en administration centrale permettent de couvrir plusieu
 Elle poursuivra par ailleurs le suivi de travaux relatifs à l’enquête sur les conditions de travail et les RPS, à l’évaluation de France Travail et des travaux de recherche sur la place de l’Intelligence artificielle dans le processus de recrutements.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLF – PAP – Budget général / Budget annexe -->
 
 ##### La subvention pour charges de service public au CEREQ (0,9 M€ en AE et CP)
 
@@ -7470,7 +7256,6 @@ Une subvention pour charges de service public d’un montant de 924 121,00 en AE
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 235 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7502,7 +7287,6 @@ Une subvention pour charges de service public d’un montant de 924 121,00 en AE
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p236-t142 pages=236 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -7522,7 +7306,6 @@ Une subvention pour charges de service public d’un montant de 924 121,00 en AE
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 237 -->
 
 ## Opérateurs
 
@@ -7547,7 +7330,6 @@ En matière de santé publique, les ARS définissent, financent et évaluent les
 Les ARS, en lien avec le centre de crise du ministère de la santé et les préfectures, sont amenées à piloter la réponse aux crises sanitaires à l’instar de l’épidémie de COVID-19, qu’il s’agisse de crises de grande ampleur ou plus locales et temporaires (épidémie de « variole du singe », cyclone Chido à Mayotte, chikungunya). Elles contribuent aux côtés des préfectures à l’anticipation et à la gestion des situations exceptionnelles comme, par exemple en 2024, l’accueil des Jeux olympiques et paralympiques de Paris en Île-de-France et dans les autres régions concernées par l’organisation d’épreuves.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLF – PAP – Budget général / Budget annexe -->
 
 Dans un contexte de défis majeurs tant en matière de ressources humaines que d’équilibres financiers des établissements de santé, les ARS assurent l’organisation et la régulation de l’offre de santé en région. Elles définissent dans ce cadre un projet régional de santé avec l’ensemble des acteurs (préfets, collectivités territoriales, professionnels de santé, représentants des usagers, …) sur la base duquel elles délivrent des autorisations d’activité aux établissements de santé et attribuent le budget de fonctionnement des hôpitaux publics, cliniques, centres de soins ainsi que des structures pour personnes âgées, handicapées et dépendantes financées par l’Assurance maladie. Les ARS agissent ainsi aux côtés des collectivités territoriales pour favoriser l’installation de professionnels de santé dans les territoires connaissant des difficultés d’accès aux soins. Elles soutiennent le développement de nouvelles organisations de professionnels de santé (maisons de santé pluriprofessionnelles, centres de santé, communautés professionnelles territoriales de santé) et les collaborations entre professionnels de ville et établissements de santé et médicaux-sociaux. Elles organisent à ce titre la couverture du territoire par les services d’accès aux soins (SAS).
 
@@ -7564,7 +7346,6 @@ Le Conseil national de pilotage des ARS (CNP) occupe une place essentielle dans 
 Le secrétariat général des ministères sociaux réunit mensuellement l’ensemble des acteurs du réseau des ARS dans le cadre d’un séminaire des directrices et des directeurs généraux d’ARS. Par ailleurs, un dialogue budgétaire semestriel avec les ARS a été mis en place ainsi qu’un contrôle de gestion visant à optimiser la répartition et l’utilisation des crédits budgétaires. La nouvelle génération de contrats pluriannuels d’objectifs et de moyens (CPOM) 2024-2028, signés fin 2024, est recentrée sur quatre objectifs stratégiques[1] et permet une prise en compte optimale des projets régionaux de santé de chaque agence. Le partenariat avec les acteurs extérieurs à l’ARS demeure structurant dans les CPOM 2024-2028, avec l’Assurance maladie (lien avec les conventions pluriannuelles de gestion des CPAM notamment sur le développement des Communautés professionnelles territoriales de santé) et avec les conseils départementaux (accords de coopération tripartite Préfecture-ARS-Conseils départementaux).
 
 <!-- p. 239 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 239 -->
 
 En application de la loi « 3 DS », les conseils d’administration des ARS donnent désormais davantage de poids aux élus des collectivités territoriales, dont le nombre de représentants et de voix a plus que doublé. Les conseils d’administration comptent désormais quatre vice-présidents, dont trois issus du collège des collectivités territoriales.
 
@@ -7597,7 +7378,6 @@ Le montant de la subvention pour charges de service public (SCSP) du programme 1
 [^1]: [1] « Permettre à tous nos concitoyens de vivre plus longtemps en bonne santé, par la prévention, la promotion de la santé et l’accompagnement à tous les âges de la vie ; Répondre aux besoins de santé de chacun, sur tout le territoire, avec une offre de santé adaptée ; Rendre notre système de santé plus résilient et mieux préparé face aux défis écologiques et aux crises ; Renforcer l’organisation et le fonctionnement de l’ARS au service de la politique de santé ».
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLF – PAP – Budget général / Budget annexe -->
 
 627 141 633 €, en progression de 14,4 M€ par rapport à 2025 afin de financer notamment les mesures interministérielles de revalorisation salariale et l’augmentation de 4 points du taux de CAS Pensions de 2025. En dehors de la subvention pour charges de service public versée par le programme 155, les ARS perçoivent :
 
@@ -7633,7 +7413,6 @@ Le schéma d’emplois arbitré pour 2026 est de -200 ETP. Pour 2026, ce schéma
 L’INTEFP, créé en 1975, est un établissement public de l’État à caractère administratif placé sous la tutelle de la ministre du travail, de la santé, des solidarités et des familles. Il est composé d’un établissement principal situé à Marcy l’Étoile et de six centres interrégionaux de formation (CIF) situés à Bordeaux, Lille, Montpellier, Nancy, Nantes et Paris.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 241 -->
 
 Les emplois et la principale ressource de l’INTEFP, sa subvention pour charges de service public, sont portés sur le programme 155. Ses missions, définies par le décret 2005-1555 du 15 décembre 2005 modifié par le décret 2021-1706 du 17 décembre 2021, sont les suivantes :
 
@@ -7664,7 +7443,6 @@ Dans ce cadre et pour conduire au mieux l’ensemble de ses missions, l’opéra
 Pas de contribution de l’INTEFP.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p242-t143 pages=242 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT

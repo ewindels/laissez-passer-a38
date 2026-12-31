@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -148,7 +147,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## DIRECTION DE L'ACTION DU GOUVERNEMENT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l'action du Gouvernement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -175,7 +173,6 @@ Cet impact budgétaire pu être absorbé par des redéploiements de crédits et 
 Les autres services du programme 129 ont réussi à maintenir un niveau de consommation soutenu  : certaines dépenses ont diminué, en particulier les dépenses de déplacements ; d’autres dépenses sont au contraire apparues, notamment en raison de la mise en place de mesures logistiques adaptées à la situation sanitaire (masques, matériels et outils permettant le télétravail…). De même, les autorités indépendantes du programme 308 n’ont pas subi d’impact significatif lié à la crise sanitaire ; elles ont procédé, le plus souvent, au décalage dans le temps de leurs projets structurants et au redéploiement de leurs dépenses de déplacements annulés ou reportés afin de financer des mesures d’équipement de travail à distance et d’équipement sanitaire (masques, gel etc.) pour le travail sur site. Ceci leur a permis de poursuivre leurs activités de conseil et de contrôle malgré la crise sanitaire, comme en témoignent les avis publiés par la Commission nationale de l’informatique et des libertés (CNIL) et la Commission nationale consultative des droits de l’homme (CNCDH) relatifs aux mesures gouvernementales prises en raison de la crise sanitaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Direction de l'action du Gouvernement Mission 9 -->
 
 Au-delà de la gestion de la crise sanitaire, la stratégie de la mission s’est articulée, comme les années suivantes, autour de quelques priorités stratégiques récurrentes :
 
@@ -186,7 +183,6 @@ Au-delà de la gestion de la crise sanitaire, la stratégie de la mission s’es
 - moderniser le fonctionnement des services du Premier ministre et contribuer aux efforts de maîtrise des finances publiques et de rationalisation de l’organisation administrative. Les dotations inscrites dans le projet de loi de finances pour 2020 (hors transferts de crédits) ont ainsi été respectées, malgré les dépenses supplémentaires engendrées par la crise sanitaire ; seule une ouverture de crédits (9 M€, uniquement en autorisations d’engagement) a été opérée par la loi de finances rectificative n° 2020-1473 du 30 novembre 2020 sur le programme 129 afin de financer l’engagement de la commande par la DINUM de 50 000 PC portables (cf. supra). L’exécution parfaitement maîtrisée a permis de répondre aux besoins des services, tout en contribuant en fin de gestion à la solidarité interministérielle : la loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 a ainsi annulé 6,55 M€ de crédits de titre 2 et 7,14 M€ en CP en hors titre 2 (ainsi que 1,22 M€ d’AE sur le programme 308, compensée par l’ouverture de 9 M€ d’AE sur le programme 129 évoquée ci-dessus). En outre, les services du Premier ministre se sont engagés dans une démarche de réforme qui s’inscrit dans le cadre de la circulaire du 5 juin 2019 relative à la transformation des administrations centrales et aux nouvelles méthodes de travail, qui invitait notamment chaque ministre à simplifier le paysage administratif par la réduction du nombre d’instances et de commissions rattachées aux administrations centrales. Dans ce cadre, l’année 2020 a vu la suppression de deux opérateurs de la mission (l’institut national des hautes études de la sécurité et de la justice [INHESJ] et le centre interministériel de formation anti-drogues [CIFAD]) et le transfert au ministère de l’intérieur de la mission interministérielle de vigilance et de lutte contre les dérives sectaires (MIVILUDES). Les activités de ces services ont été reprises par les ministères de l’intérieur et de la justice, dans une logique de synergie et de redynamisation de l’action de ces entités.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l'action du Gouvernement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -229,7 +225,6 @@ Au-delà de la gestion de la crise sanitaire, la stratégie de la mission s’es
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -265,7 +260,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -311,7 +305,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -369,7 +362,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Coordination du travail gouvernemental Programme n° 129 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -404,7 +396,6 @@ Du point de vue du contribuable, les efforts de rationalisation se sont poursuiv
 Enfin, du point de vue de l’usager, France Stratégie, dont la mission est d’éclairer la décision politique en offrant une expertise reconnue, a vu ses études et rapports, consacrés notamment à la crise sanitaire, toujours largement consultés, plus de 1,9 million de visiteurs ayant visité son site ou ceux des organismes de son réseau, en forte hausse également par rapport à 2019.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Coordination du travail gouvernemental BILAN STRATÉGIQUE Programme n° 129 17 -->
 
 <!-- tableau id=p017-t168 pages=17 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
@@ -436,7 +427,6 @@ Enfin, du point de vue de l’usager, France Stratégie, dont la mission est d�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -507,7 +497,6 @@ Décomposition par ministère
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 19 -->
 
 Sous-indicateurs « Délai d’application inférieur ou égal à 6 mois », « Délai d’application entre 6 mois et 12 mois » et « Délai d’application supérieur à 12 mois »
 
@@ -552,7 +541,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 *nombre de directives en retard de transposition correspondant à l’objectif de 1 % pour un nombre total de directives en vigueur s’élevant à 1  024 directives.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 <!-- tableau id=p020-t114 pages=20 -->
 | Ministères | Avant échéance | Retard compris entre 0 et 6 mois | Retard compris entre 6 et 12 mois | Retard supérieur à 12 mois |
@@ -604,7 +592,6 @@ C’est à partir de ce tableau consolidé et du recensement des décrets d’ap
 Le processus de publication des textes d’application des lois de la XVème législature a été particulièrement complexe au cours de l’année 2020 en raison de l’État d’urgence sanitaire mis en œuvre par la loi n° 2020-290 du 23 mars 2020 d’urgence pour faire face à l’épidémie de covid-19 et des deux périodes de confinement qui en ont découlé.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 21 -->
 
 Néanmoins, l’application des lois est restée un chantier prioritaire. Au vu des circonstances sanitaires, le processus de suivi des décrets d’application des lois de la XVème législature a été adapté au moyen de RIM dématérialisées. En outre, le ministre auprès du Premier ministre, chargé des relations avec le Parlement, avec la Secrétaire général du Gouvernement, a réuni le comité interministériel de l’application des lois en septembre 2020. Sous leur égide, les directeurs de cabinet des ministres ont été invités à faire un point de situation global sur les mesures d’application des lois en attente de décret, échanger sur les difficultés éventuelles et identifier les solutions permettant d’y remédier, afin de garantir la publication d’un maximum de décrets d’application avant le 31 décembre 2020 et de minimiser le retard pris au premier semestre en raison de la crise sanitaire et de la production normative subséquente.
 
@@ -640,7 +627,6 @@ Plusieurs facteurs peuvent concourir aux retards de transposition constatés : 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -707,7 +693,6 @@ Modalités de calcul :
 La valeur de l’indicateur correspond au nombre de personnes interrogées qui ont un bon niveau de connaissances des risques divisé par le nombre total de personnes interrogées, exprimé en pourcentage.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -742,7 +727,6 @@ A ce titre, la prévision 2021 a été estimée en août 2020 à 80 millions de 
 Enfin, à l’aune des nouvelles lignes directrices modificatives et les recommandations de la CNIL, un nouvel indicateur sera proposé pour mesurer le niveau d’information du citoyen sur les actions du Gouvernement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 2.2 : NIVEAU DE CONNAISSANCE DES CITOYENS SUR LE DANGER DES DROGUES
 
@@ -785,7 +769,6 @@ Le pourcentage de ces crédits additionnels mesure la capacité de la MILDECA à
 La multiplicité des acteurs intervenant dans le champ de la lutte contre les drogues et les conduites addictives suppose de la part des chefs de projets MILDECA (les directeurs de cabinet des Préfets) la construction de partenariats renforcés, pour assurer une cohérence des modes d’interventions et des financements. En effet, la mobilisation des partenaires locaux relevant des services de l’État (ARS, rectorats…) ou des collectivités locales est un facteur de réussite de la politique de lutte contre les drogues et les conduites addictives.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 25 -->
 
 Le réseau des chefs de projet est lui-même animé par la MILDECA. Une instruction annuelle leur est ainsi adressée pour fixer les orientations, priorités et orienter l’engagement des crédits qui leur sont délégués. Un entretien bilatéral par visioconférence a été organisé avec chaque chef de projet régional. Les chargés de mission de la MILDECA sont, chacun, référents et donc les interlocuteurs privilégiés de deux ou trois régions.
 
@@ -833,7 +816,6 @@ Modalités de calcul :
 Ce sous-indicateur rend compte, pour une année donnée, du nombre de références à France Stratégie et aux organismes rattachés précités dans tous les supports médiatiques confondus (presse écrite, Internet, radio, télévision). Les données sont obtenues mensuellement  à partir des restitutions fournies par les sociétés prestataires (Argus de la presse, Kantarmédia et Meltwater).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -881,7 +863,6 @@ Cet indicateur se présente sous la forme d’une note de 0 à 5, où 5 est l’
 Il reflète l’écart entre un niveau de maturité effectif et un niveau de maturité considéré comme adéquat en fonction de l’activité du ministère. Ainsi les ministères  régaliens,  compte  tenu  de  leurs  activités,  doivent atteindre un niveau de maturité plus élevé que les ministères non régaliens. Ces niveaux sont déterminés à l’aide d’un guide méthodologique et d’un questionnaire établis par l‘Agence nationale de la sécurité des systèmes d’information en collaboration avec les départements ministériels. Les données fournies par les ministères peuvent éventuellement être corrigées à partir des constats faits par cette agence lors de ses inspections.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 27 -->
 
 Sous-indicateur : « Niveau d'avancement des grands projets interministériels en matière de sécurité des systèmes d'information »
 
@@ -958,7 +939,6 @@ L’indicateur I(m) est calculé pour chaque département ministériel ‘m’ :
 \10. Contribution programme ATE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -991,7 +971,6 @@ La progression la plus significative concerne :
 - la mise en place à la DINUM d’outils de travail et de prestations d’appui, ayant notamment facilité la continuité d’activité pendant la crise sanitaire : Webconférence, Audioconf, Resana …
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 29 -->
 
 L’indicateur de performance 5.2 niveau de maturité des systèmes d'information ministériels sera  remplacé à partir de 2021 par l’indicateur transversal 7.1 Respect des coûts et délais des grands projets d'investissement.
 
@@ -1044,7 +1023,6 @@ Modalités de calcu l :
 Le nombre de réutilisations publiées sur le site est directement remonté par la plateforme et visible dans la rubrique « métriques ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1100,7 +1078,6 @@ Modalités de calcu l :
 Il s'agit de la moyenne du nombre de postes fonctionnels de l’année N-1 et de l’année N gérés par la DSI de la DSAF et le SGDSN.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 31 -->
 
 ### INDICATEUR 7.2 – Efficience de la gestion immobilière
 
@@ -1168,7 +1145,6 @@ Sources des données :
 - Hors SGDSN: les données sont fournies par la Sous-direction des ressources humaines (SDRH) de la direction des services administratifs et financiers (DSAF) après retraitements d’extractions du système d’information RENOIRH et sollicitation des entités pour la quotité de temps passé des « gérants » sur des activités RH.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Modalités de calcul :
 
@@ -1230,7 +1206,6 @@ Le taux d’écart calendaire (%) est la moyenne pondérée des écarts entre du
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 33 -->
 
 Commentaires techniques
 
@@ -1287,7 +1262,6 @@ Le ratio d’efficience bureautique de la Division des Systèmes d'Information
 Par ailleurs, les dépenses RH sont en baisse par rapport aux prévisions établies lors du PAP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### SGDSN :
 
@@ -1324,7 +1298,6 @@ Pour les sites en gestion sur l’ensemble de l’année, le montant d’entreti
 Le ratio entretien courant/ SUB réalisé en 2020 se monte ainsi à 56,28€ e/m², stable par rapport à celui de 2019 (57,48€/m²), et en  baisse par rapport à la prévision du PAP 2020 (63,40 €/m²).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 35 -->
 
 Cette baisse résulte :
 
@@ -1371,7 +1344,6 @@ En 2020, les effectifs gérés ont diminué d’une centaine d’agents.
 Il n’y a pas actuellement de projet immobilier, informatique ou téléphonique supérieur au seuil de 5 M€ réalisé en 2020, ni programmé entre 2020 et 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 7.5 : EFFICIENCE DE LA FONCTION ACHAT
 
@@ -1384,7 +1356,6 @@ La légère baisse enregistrée en 2020 (4,33) par rapport à la prévision actu
 Si ce taux reste inférieur au taux légal de 6 %, il est cohérent avec les engagements pris conventionnellement auprès du FIPHFP qui prévoyaient d’atteindre un taux d’emploi de 4,5 % au 30 avril 2021.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1447,7 +1418,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il est cohérent avec les eng
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1477,7 +1447,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il est cohérent avec les eng
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 39 -->
 
 <!-- tableau id=p039-t136 pages=39 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -1537,7 +1506,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il est cohérent avec les eng
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p040-t337 pages=40 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1567,7 +1535,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il est cohérent avec les eng
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 41 -->
 
 <!-- tableau id=p041-t136 pages=41 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -1617,7 +1584,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il est cohérent avec les eng
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p042-t136 pages=42 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1649,7 +1615,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il est cohérent avec les eng
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 43 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1676,7 +1641,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1715,7 +1679,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Total des autorisations de fongibilité asymétrique délivrées au programme : 4 680 000 €.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p046-t136 pages=46 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1760,7 +1723,6 @@ Les crédits de titre 2 votés en LFI 2020 pour le programme 129 s’élèvent �
 - du rattachement de 0,03 M€ au titre de l'attribution de produit n° 2-2-00057 et n° 2-3-00029 des cessions de biens mobiliers et de la valorisation du patrimoine immatériel des services du Premier ministre ainsi que des études réalisées par les organismes rattachés au CGSP ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 47 -->
 
 - rattachement de 0,2 M€ au titre du fonds de concours n° 1-1-00501 « Contributions aux actions du Secrétariat général de la mer » au bénéfice du SGMER ;
 
@@ -1807,7 +1769,6 @@ Pour les crédits de titre 2, le montant total du rattachement de fonds de conco
 - 223 331 € par voie de fonds de concours n° 1-1-00501 au bénéfice du Secrétariat général de la mer (SGMer).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Pour les crédits hors titre 2, le montant total des rattachements de crédits par voie de fonds de concours en 2020 s’élève à 24,7 M€ en AE et CP. Ce montant correspond aux fonds de concours suivants :
 
@@ -1851,7 +1812,6 @@ La réserve de précaution, prévue par l'alinéa 4 bis de l'article 51 de la lo
 Il a été procédé à un dégel technique de la réserve de précaution à hauteur de 1 053 281 € en vue de son annulation en loi de finances rectificative.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 49 -->
 
 #### Crédits hors titre 2
 
@@ -1897,7 +1857,6 @@ Un mouvement de fongibilité asymétrique a été réalisé à hauteur de 4,7 M
 En LFI 2020, le plafond d’emplois du programme 129 s’élève à 2 914 ETPT, en baisse de 30 ETPT par rapport au plafond de la LFI 2019 (2 944 ETPT). Comme les années précédentes, ce plafond LFI tient compte des ETPT mis à disposition par le ministère des Armées.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Pour l’année 2020, on observe une consommation effective de 2 613 ETPT. L’écart entre le plafond d’emplois autorisé et la consommation effective d'emplois (- 301 ETPT) provient principalement de la décision de ne plus procéder au remboursement des ETPT jusqu’alors mis à disposition par le ministère des Armées au titre de la participation de ce ministère à la coordination de la sécurité et de la défense nationale. Cette situation ne se renouvellera pas, la LFI 2021 prévoyant le transfert des ETPT au profit du ministère des Armées.
 
@@ -1932,7 +1891,6 @@ Afin de tenir compte des besoins de la DINUM et des cabinets apparus suite au ch
 Le schéma d’emplois réalisé, en excluant les transferts, s’élève à +109 ETP, soit une sur-exécution de 37 ETP, qui s’explique principalement par le dépassement du schéma d’emplois des cabinets rattachés au Premier ministre résultant du changement de la composition du Gouvernement et de l’accroissement de la taille des cabinets ministériels suite au décret n° 2020-682 du 11 juillet 2020.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 51 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1966,7 +1924,6 @@ L'effectif comporte une légère majorité de contractuels (54 %).
 Certains services, tels le Commissariat général à la stratégie et à la prospective, l'Agence nationale de la sécurité des systèmes d'information et la direction interministérielle du numérique, comportent une majorité de personnels contractuels. Ces derniers exercent leurs fonctions en majorité dans les métiers pour lesquels il n'existe pas de filière spécifique au sein de la fonction publique, notamment pour les métiers de la communication, de la publication et de l'informatique de haut niveau.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -1993,7 +1950,6 @@ Nombre d’apprentis pour l’année scolaire 2019-2020 :  70
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 53 -->
 
 Le montant de la contribution de l'employeur au compte d'affectation spéciale des pensions a été de 25,56 M€ au titre des personnels civils (calculé sur la base d'un taux de 74,6 %) et de 4,53 M€ au titre des personnels militaires (calculé sur la base d'un taux de 126,07 %).
 
@@ -2035,7 +1991,6 @@ Le montant des allocations de retour à l'emploi versées en 2020 s'élève à 1
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les précisions suivantes peuvent être apportées :
 
@@ -2088,7 +2043,6 @@ Les coûts moyens globaux par catégories ventilés ci-dessus ne comprennent pas
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 55 -->
 
 Le montant des mesures catégorielles exécuté en 2020 s'élève à 0,98 M€ et intègre notamment la revalorisation du régime indemnitaire des agents du SGDSN, la mise en place d'une part variable et la poursuite de la mise en application du protocole relatif à la modernisation des parcours professionnels, des carrières et des rémunérations (PPCR).
 
@@ -2110,7 +2064,6 @@ Le montant exécuté en 2020 pour l'action sociale hors titre 2 s'élève à 1,9
 La rubrique intitulée « Autres » correspond notamment aux dépenses consacrées aux dépenses de crèche, à l'arbre de Noël, ainsi qu'aux autres dépenses de prêts sociaux et conseils juridiques.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2155,7 +2108,6 @@ FranceConnect est un mécanisme d’identification et d’authentification des u
 FranceConnect s’inscrit dans une démarche globale baptisée « État Plate-forme ». L’ensemble du projet a fait l’objet d’une communication en conseil des ministres le 17 septembre 2014. Les objectifs ont été confirmés par le Premier ministre le 18 juin 2015 à l’occasion de la remise du rapport du Conseil national du numérique. Ce projet fait également l’objet de l’engagement n° 17 du « Plan d’action pour une action publique transparente et collaborative » du Gouvernement signé et remis par le Président de la République le 16 juillet 2015 au Partenariat pour un gouvernement ouvert (PGO).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 57 -->
 
 Un premier projet lancé en 2014 a permis la mise en place de FranceConnect Particulier à l’été 2016, qui offre la possibilité aux usagers français de se connecter aux services en ligne de plusieurs administrations en utilisant les mêmes identifiants. Il a également permis de réaliser des prototypes de l’extension de FranceConnect sur de nouveaux périmètres pour les entreprises (FranceConnect Entreprises) et pour les agents publics (FranceConnect Agent).
 
@@ -2214,7 +2166,6 @@ L’exécution 2020 est à la hausse par rapport à 2019 en raison :
 FranceConnect phase II doit permettre d’atteindre d’ici 2022 la cible de 30 millions d’utilisateurs.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Des crédits du plan de relance (programme 363) compléteront en 2021 le financement du programme 129 pour un montant estimatif de 1,3 M€ en AE et CP. Le plan de relance permettra de financer des dépenses relatives à AgentConnect (développement, sécurité, support, hébergement et appui aux projets ministériels d’intégration à l’écosystème AgentConnect).
 
@@ -2239,7 +2190,6 @@ Le programme couvre ainsi : le projet de solution logicielle Vitam, les trois pr
 L'objectif du projet « solution logicielle Vitam » est de développer une brique logicielle permettant la conservation et la consultation de très gros volumes de documents numériques dans le respect des obligations légales et réglementaires. Cette brique logicielle constitue, pour les trois ministères, le cœur des projets de développement de services d’archivage numérique, mais peut aussi être mise en place pour d’autres organisations (collectivités territoriales, hôpitaux, opérateurs...). 23 entités composent ainsi aux côtés des trois ministères porteurs le Club utilisateurs. La version 1 a été livrée en mars 2018. Le Programme Vitam est depuis 2020 en phase de maintenance et amélioration continue et vient de proposer sa quatrième version.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 59 -->
 
 Le programme Vitam a été retenu dans le cadre de l'action « Transition numérique de l’État et modernisation de l'action publique » du programme d'investissements d'avenir (PIA). Le financement du PIA porte sur le projet de réalisation de la solution logicielle pour un montant de 16,5 M€ versé en deux fois : 12 M€ en 2015 et 4,5 M€ en 2017. Il ne comporte pas de crédits de titre 2. Les tableaux ci-dessous présentent la consommation des crédits hors titre 2 sur le fonds de concours du PIA.
 
@@ -2278,7 +2228,6 @@ La livraison de la version 2 de la solution logicielle a été réalisée à la 
 L’objectif du programme Vitam était de créer un système d’archivage numérique et de le diffuser en open source pour favoriser sa réutilisation par le secteur public. Les premiers objectifs sont remplis et la réalisation va même au-delà grâce aux travaux récemment engagés. Ils permettent à l’État d’offrir une solution logicielle inédite, adoptée par de nombreuses entités, et même de proposer un service enrichi pour ses opérateurs, avec en plus des composants accessibles à tous et adoptés par de plus en plus d’acteurs grâce à la politique active de réutilisation.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p060-t157 pages=60 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2308,7 +2257,6 @@ CP consommés en 2020 sur engagements 2020
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 61 -->
 
 Le suivi des crédits de paiement associés à la consommation des autorisations d'engagement est détaillé ci-dessous :
 
@@ -2343,7 +2291,6 @@ Les principaux postes de dépenses concernés par ces restes à payer sont les s
 - d'autres engagements pluriannuels de type convention de recherche, maintenance programmée et corrective d’équipements, principalement dans le domaine des installations techniques, des réseaux et des systèmes d’information et de communication sécurisés interministériels ou gouvernementaux, dont la couverture se poursuivra en 2021.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### Direction interministérielle du numérique, 53,9 M€ dont :
 
@@ -2352,7 +2299,6 @@ Les principaux postes de dépenses concernés par ces restes à payer sont les s
 - 8 M€ d'engagements pluriannuels liés au déploiement et au fonctionnement du réseau interministériel de l’État.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2400,7 +2346,6 @@ Les missions du service d’information du Gouvernement (SIG) sont les suivantes
 - apporter une assistance technique aux administrations publiques et coordonner la politique de communication de celles-ci, en particulier en matière de campagnes d’information et d’études d’opinion.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 4. Commissions et autres structures rattachées aux services centraux
 
@@ -2446,7 +2391,6 @@ Le comité d’indemnisation des victimes des essais nucléaires (CIVEN) a été
 Les dépenses hors titre 2 de l'action 01 se répartissent comme suit :
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 65 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2481,7 +2425,6 @@ CIVEN (0,4 M€ en AE et CP)
 Les crédits de fonctionnement consommés du CIVEN s'élèvent à 0,4 M€ pour une prévision LFI de 0,55 k€. L'écart constaté s'explique principalement par un changement d’imputation budgétaire au cours de l'exercice 2020 touchant les frais de justice et les intérêts moratoires. Ces dépenses étaient auparavant imputées sur le titre 6 et le sont désormais sur le titre 3.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses de fonctionnement du CIVEN se répartissent de la façon suivante :
 
@@ -2514,7 +2457,6 @@ Elles recouvrent essentiellement les subventions accordées par le Premier minis
 À cela s'ajoute une subvention de 0,04 M€ attribuée pour le compte de la Commission nationale de l’informatique et des libertés (CNIL) à l’Association francophone des autorités de protection des données personnelles.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 67 -->
 
 CIVEN (10,4 M€ en AE et CP)
 
@@ -2552,7 +2494,6 @@ Le SGDSN assure trois missions principales :
 - enfin, le SGDSN assure la gestion des habilitations, des documents classifiés, des communications gouvernementales, la sécurité des systèmes d’information, la cyberdéfense, la tutelle de l’Institut des hautes études de défense nationale (IHEDN) et de l’Institut national des hautes études de la sécurité et de la justice (INHESJ) dont la dissolution prend effet au 1er janvier 2021, conformément au décret n° 2020-1591 du 16 décembre 2020 portant dissolution de l'Institut national des hautes études de la sécurité et de la justice.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’Agence nationale de la sécurité des systèmes d’information (ANSSI), rattachée au SGDSN, est en charge de la cybersécurité.
 
@@ -2590,7 +2531,6 @@ Le groupement interministériel de contrôle (GIC), rattaché au Premier ministr
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 69 -->
 
 Les crédits hors titre 2 de l'action 2 se répartissent comme suit :
 
@@ -2615,7 +2555,6 @@ Communications électroniques sécurisées (13,2 M€ d’AE et 15 M€ de CP)
 Il s’agit des dépenses relatives au déploiement, à la maintenance et au fonctionnement des réseaux sécurisés mis à disposition des services de l’État et soutenus par le SGDSN. S’y ajoutent les liaisons officielles ayant pour objet de bâtir des réseaux sécurisés entre États, et d’assurer des moyens de communication sécurisés dans le cadre des voyages officiels.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Depuis le 1er juillet 2020, cette dépense a été marquée par la création de l’Opérateur des Systèmes d’Information Interministériels Classifiés (OSIIC). Pour mieux organiser et coordonner les missions de la sous-direction du numérique (SDN) de l’ANSSI et du centre de transmissions gouvernemental (CTG), la décision a été prise de fusionner ces deux entités au sein de ce nouveau service à compétence nationale. Il a été créé par le décret n° 2020-455 du 21 avril 2020, entré en vigueur le 1er juillet 2020, lui donnant pour mission de répondre aux besoins en moyens de communication classifiés au profit des plus hautes autorités de l’État et du gouvernement, afin de garantir la confidentialité de leurs échanges et la disponibilité des services associés (téléphonie, données et visioconférence). Il participe, en temps de crise, à la mise en œuvre des plans gouvernementaux et à la continuité de l’État et de l’action gouvernementale. Il assure également la fonction de direction des systèmes d’information du SGDSN, jusqu’alors portée par l’ANSSI.
 
@@ -2648,7 +2587,6 @@ Les subventions pour charges de service public se sont élevées à 10,35 M€, 
 L’écart par rapport à la LFI s’explique notamment par la prise en compte de la décision de dissolution de l’INHESJ au 31 décembre 2020. À ce titre, il a été décidé de réduire de 1 M€ en AE et CP le montant versé à cet institut et de faire appel à ses capacités de trésorerie.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 71 -->
 
 Par ailleurs, la subvention pour charges de service public prévue pour l’IHEDN a été diminuée de 2  M€ en AE et CP. Ce montant a fait l’objet d’un décret de transfert du programme 129 vers le programme 212 « Soutien de la politique de la défense ». Le montant de ce transfert correspond à la contribution de l’IHEDN au financement des travaux de rénovation réalisés par le ministère des armées des locaux que l’institut occupe à l'École militaire.
 
@@ -2681,7 +2619,6 @@ Les dépenses d’investissement réalisées par le SGDSN ont représenté 11,1�
 - 2,3 M€ d’AE et 2,5 M€ de CP ont été affectés aux liaisons sécurisées des hautes autorités de l’État et aux liaisons internationales (achat de matériels destiné au fonctionnement et au développement des liaisons sécurisées : boucle optique gouvernementale, notamment) ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 2,1 M€ d’AE et 2,3 M€ de CP ont été employés pour le pilotage national de la politique de sécurité des systèmes d’information ;
 
@@ -2716,7 +2653,6 @@ Les dépenses d'intervention s'élèvent à 1,5 M€ en AE et 1,8 M€ en CP.
 Les dépenses d’intervention du SGDSN ont représenté 1,5 M€ d’AE et 1,8 M€ de CP et comprennent notamment des subventions à des GIP et à des associations.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 73 -->
 
 La différence entre programmation et exécution s’explique essentiellement par le non-versement en 2020 de subventions au profit de l’agence nationale pour la recherche (ANR) en raison d’un programme de travaux réduits et n’appelant pas de financement au terme de cette année. Les actions réalisées par l’ANR ont été financées par des versements antérieurs, en 2019 notamment.
 
@@ -2744,7 +2680,6 @@ Aujourd’hui, sa mission de coordination interministérielle sur les dossiers e
 Le SGAE est également compétent pour connaître des questions traitées dans le cadre d'autres institutions ou organisations internationales, lorsqu'elles relèvent de la compétence communautaire et font, à ce titre, l'objet d'une coordination communautaire (Organisation mondiale du commerce (OMC), Conférence des Nations-Unies sur le commerce et le développement (Cnuced), etc.). Le SGAE assure en particulier le secrétariat du Comité interministériel à l'alimentation et à l'agriculture (CIAA) dans le cadre de la coordination des positions françaises à la FAO et au Codex Alimentarius. Le SGAE est aussi point de contact national Jumelages et TAIEX (Technical Assistance and Information Exchange Instrument, l'instrument d'assistance technique et d'échange d'information de la Commission européenne dans le processus de transposition, de mise en place et d'application de la législation et des politiques de l’UE).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p074-t155 pages=74 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2783,7 +2718,6 @@ Ces niveaux de consommation à la baisse par rapport à la prévision s’expliq
 En outre, les crédits alloués au SGAE en 2020 avaient été majorés de 0,1 M€ pour conduire des études préalables et des prototypages du futur site internet de la Présidence française de l’Union européenne. La crise sanitaire ayant retardé la nomination du SGPFUE ainsi que les arbitrages sur la stratégie de communication de la PFUE 2022 (1re communication à l’occasion du Conseil des ministres du 4 novembre 2020), ces crédits feront l’objet d’une reprogrammation en 2021.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 75 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2841,7 +2775,6 @@ Ses missions sont définies par le décret n° 2017-1531 du 3 novembre 2017 et 
 - plusieurs entités des programmes 129 et 308 « Protection des droits et des libertés » pour lesquelles des remboursements interviennent, en cours de gestion, au profit de l’action 10 « Soutien », dans le cadre de conventions de prestations (secrétariat général des affaires européennes, commissariat général à la stratégie et à la prospective, mission interministérielle de lutte contre les drogues et les conduites addictives, commission pour l’indemnisation des victimes de spoliation intervenues du fait des législations antisémites pendant l’Occupation, autorités administratives indépendantes).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p076-t155 pages=76 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2875,7 +2808,6 @@ Les dépenses du poste « loyer » du site Ségur-Fontenoy comprennent le loye
 Les dépenses de fonctionnement courant du site Ségur-Fontenoy s’élèvent à 6,7 M€ en AE et 4,1 M€ en CP (soit -1,5 M€ en AE et - 1,2 M€ en CP par rapport à la prévision).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 77 -->
 
 Les principaux postes de dépense présentant un écart à la prévision sont les suivants :
 
@@ -2904,7 +2836,6 @@ Ce poste a enregistré des écarts de - 0,4 M€ en AE et + 0,8 M€ en CP par
 - entretien immobilier (- 0,6 M€ en AE et + 0,2 M€ en CP) : la baisse en AE s’explique par le calendrier des opérations immobilières d’entretien, qui a été perturbé par le contexte de la COVID-19. En outre, le changement de gouvernement a entraîné une évolution de la programmation avec une priorisation donnée aux opérations réalisées en titre 3 plutôt que sur le titre 5. Ainsi, une partie de la dépense a été consacrée à la remise en service des sites des 19, rue de Constantine et 72, rue de Varenne ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - énergie, eau (- 0,9 M€ en AE et + 0,2 M€ en CP) : cette baisse des dépenses de fluides en AE correspond, d’une part, aux économies réalisées lors de la passation des nouveaux marchés et, d’autre part, à la réduction de l’activité sur site pendant les périodes de confinement successives. En CP, la prévision s’est avérée trop juste par rapport à l’exécution ;
 
@@ -2925,7 +2856,6 @@ Les dépenses de fonctionnement courant affichent un écart à la hausse de 0,9�
 Autres dépenses de fonctionnement (1,2 M€ en AE et 1,1 M€ en CP)
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 79 -->
 
 Ce poste recouvre les dépenses relatives aux transports de biens et déménagements, à l'achat de matériels techniques, ainsi qu'à l’achat de mobilier pour l’ensemble des sites des services du Premier ministre. Il enregistre un écart important par rapport à la prévision (+ 0,7 M€ en AE et en CP). Cet écart se vérifie notamment sur le poste « mobilier » (+ 0,4 M€ en AE et en CP) à la suite de la réouverture du site du 19, rue de Constantine et à l’aménagement des locaux de l’agence nationale de la cohésion des territoires (ANCT) à Ségur. Sur le poste «  matériel technique » (+ 0,2 M€ en AE et en CP), l’écart s’explique par les dépenses effectuées dans le cadre de la prévention de la COVID-19.
 
@@ -2944,7 +2874,6 @@ Par rapport à la prévision, les écarts les plus importants concernent les pos
 - les matériels informatiques, téléphoniques et consommables (0,1 M€ en AE et 0,6 M€ en CP) : cette catégorie de dépenses a fait l’objet de remboursements et de régularisation d’écritures comptables, venus minorer le niveau de dépenses ; les dépenses réelles ont représenté 0,6 M€ en AE et 0,7 M€ en CP, montants conformes aux prévisions. Il est à noter que la consommation de cette ligne reste toutefois soutenue en comparaison des années précédentes. En effet, la crise de la COVID-19 a entraîné un recours accru au travail à distance. En conséquence, la DSI a dû équiper un grand nombre d’agents en nomadisme (370 PC déployés), et a donc acheté davantage de PC portables que prévu, ainsi que des tokens sécurisés et licences associées.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Dépenses RH (2,9 M€ en AE et en CP)
 
@@ -2975,7 +2904,6 @@ Accompagnement à la mobilité (0,2 M€ en AE et en CP)
 L’exécution en baisse de 0,2 M€ en AE par rapport à la prévision s’explique par la baisse du nombre des personnels mis à disposition par des personnes morales autres que l’État et l’impossibilité de procéder aux remboursements auprès des services d’origine avant la clôture de l’exercice comptable.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 81 -->
 
 Dépenses de documentation (1,8 M€ en AE et 1,7 M€ en CP)
 
@@ -3010,7 +2938,6 @@ Ces dépenses correspondent principalement à des formations et à de l'assistan
 Séminaires, événementiel, actions de communication et autres dépenses de soutien : 0,8 M€ en AE et 0,5 M€ en CP.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES D'INVESTISSEMENT
 
@@ -3047,7 +2974,6 @@ Les dépenses d'intervention s'élèvent à 11,1 M€ en AE et 10,9 M€ en CP
 - 3,5 M€ en AE et 3,2 M€ en CP versés par le secrétariat général de la mer dans le cadre de la mise en œuvre de l’accord européen « EFFECTOR » (fonds de concours 1-1-00499).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 83 -->
 
 ### ACTION
 
@@ -3093,7 +3019,6 @@ Depuis 2019, France Stratégie héberge le Haut Conseil pour le climat. À ce ti
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -3140,7 +3065,6 @@ Ces dépenses correspondent à la conception d’actions de communications réal
 Outre les dépenses informatiques et les dépenses d’impressions, ces dépenses comprennent notamment l’accès internet « fibre » ainsi que le développement et l’hébergement de sites internet.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 85 -->
 
 L’écart entre la prévision et la réalisation s’explique essentiellement par :
 
@@ -3184,7 +3108,6 @@ L’action 13 correspond aux crédits versés à la Grande chancellerie de la L�
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -3233,7 +3156,6 @@ Cette action regroupe également les crédits du fonds de concours « Produits 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 87 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -3256,7 +3178,6 @@ La prévision de ce poste de dépenses ne peut donc être réalisée avec exacti
 Les dépenses d'intervention recouvrent l'ensemble des subventions allouées au dispositif territorial de la MILDECA (dotation annuelle de 8,5 millions d'euros en AE et CP). Celui-ci décline localement la politique nationale traduite dans le plan national de mobilisation contre les addictions 2018-2022, ainsi que les projets de prévention pilotés au niveau national financés sur crédits LFI.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant indiqué dans la rubrique « collectivités territoriales » a trait aux subventions allouées aux communes et communautés d’agglomération lauréates de l’appel à projets que la MILDECA a lancé en 2018 et 2019 sur la thématique « Prévenir ensemble à l’échelle d’un territoire les comportements à risque des jeunes liés aux substances psychoactives ». Ces conventions sont financées sur la part dite prévention du fonds de concours Drogue.
 
@@ -3305,7 +3226,6 @@ La gestion 2020 de la DINUM sur le programme 129 se caractérise par une consomm
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 89 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -3328,7 +3248,6 @@ Le financement de cette opération a nécessité de mobiliser :
 Les dépenses de fonctionnement 2020 sont réparties comme suit entre les services de la DINUM :
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La consommation sur le programme TECH.GOUV (10,5 M€ en AE et 8,4 M€ en CP) est principalement répartie entre :
 
@@ -3367,7 +3286,6 @@ La consommation pour le département « Infrastructures et services opérés �
 - une participation annuelle au GIP RENATER (Réseau national de télécommunications pour la technologie, l’enseignement et la recherche) ainsi que des dépenses de maintenance, à hauteur de 1,8 M€ en AE et 1,5 M€ en CP.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 91 -->
 
 Enfin, 37,7 M€ en AE et 2,6 M€ en CP correspondent aux dépenses transverses et de communication de la DINUM. Ces dépenses intègrent principalement :
 
@@ -3404,7 +3322,6 @@ Les dépenses d’intervention s’élèvent à 0,2 M€ en AE et CP et correspo
 À partir de 2021, la cotisation versée à l’OGP sera à la charge de la direction interministérielle pour la transformation publique (transfert en LFI 2021 de 0,2 M€ en AE et CP du programme 129 vers le programme 218 « Conduite et pilotage des politiques économiques et financières »).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -3455,7 +3372,6 @@ Les dépenses d’intervention s’élèvent à 0,2 M€ en AE et CP et correspo
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 93 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -3501,7 +3417,6 @@ Les dépenses d’intervention s’élèvent à 0,2 M€ en AE et CP et correspo
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le schéma d'emplois initialement arbitré en LFI s'élevait à - 12 ETP. Les - 4 ETP prévus par l'IHEDN ont été réalisés. L'écart à la prévision s'explique par la suppression de l'INHESJ.
 
@@ -3519,7 +3434,6 @@ Le schéma d'emplois initialement arbitré en LFI s'élevait à - 12 ETP. Les - 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 95 -->
 
 ## OPÉRATEURS
 
@@ -3549,7 +3463,6 @@ La grande chancellerie de la Légion d’honneur (GCLH) a atteint les objectifs 
 - le maintien du haut niveau de réussite aux examens et aux concours des élèves des maisons d’éducation. Pour l'année scolaire 2019-2020, la maison d'éducation des Loges affiche un taux de 100 % de réussite au brevet et de 100 % de mentions, dont 73,7 % de mentions « très bien ». Il convient cependant de noter la baisse des mentions « très bien » due à la prise en compte du contrôle continu en raison de la COVID-19, ce qui, du fait de la sévérité de notation au sein des maisons d’éducation, obligera à engager une réflexion sur les méthodes d’évaluation. La maison d'éducation de Saint-Denis affiche un taux de réussite de 100 % au baccalauréat depuis l'année 2011, et de 97,24 % de mentions en 2020, dont 45,5 % de mentions « très bien » et 40 % de mentions « bien ». En ce qui concerne les classes préparatoires littéraires, près de 70 % des élèves intègrent une grande école (ENS-LSH, HEC, ESSEC, EDHEC, Sciences Po, école du Louvre, CELSA, NEOMA, ISMAPP, ESCP Europe, EM Lyon, SKEMA, AUDENCIA...). Les 30 % restants poursuivent leurs études dans une des grandes universités parisiennes avec lesquelles ont été signées des conventions de validation (Paris IV, Paris-Ouest, Paris VII, Paris VIII et Paris XIII). S'agissant du BTS commerce international, le résultat affiché est de 100 %, dont généralement 95 % des élèves qui poursuivent leurs études (parmi elles, la répartition moyenne est de 54 % en école de commerce et 28 % en université) ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2020 -->
 
 - la qualité du service, en améliorant la conservation et la présentation des collections au musée de la Légion d’honneur (restauration de colliers, d’écritoires et de cannetilles et acquisition d’un insigne de grand-croix de l'ordre des Deux-Siciles de l’époque Premier Empire). Il y a par ailleurs eu une baisse conséquente du nombre de visiteurs au musée en raison de la crise sanitaire ayant engendré plusieurs fermetures complètes du musée lors du 1er confinement et à l’automne 2020 ;
 
@@ -3580,7 +3493,6 @@ L’acquisition et le déploiement du nouveau système d’information des resso
 La subvention pour charges de service public versée à la grande chancellerie de la Légion d’honneur s’est élevée au total à la somme de 24 854 791 € pour 2020. Quant à la dotation en fonds propres, elle s’est élevée à la somme de 2 392 171 €. Cette dotation en fonds propres a permis de financer des opérations d’entretien et de maintien aux normes du patrimoine immobilier de l’Ordre de la Légion d’honneur. Outre les grosses réparations d’investissement, elle a permis notamment la mise en œuvre de diagnostics pour les travaux de rénovation de la grande chapelle de la maison d’éducation des Loges, la finalisation de la restauration des tables en marbre du réfectoire de la maison d’éducation de Saint-Denis, la finalisation de la construction d’un nouvel auvent scolaire à la maison d’éducation des Loges, la mise aux normes de logements de fonction au Palais de la Légion d’honneur, diverses études et relevés géométriques concourant à la mise en place du nouveau schéma directeur du Patrimoine de la Légion d’honneur, ainsi que de nouvelles études pour la restructuration de certains locaux de la maison d’éducation de Saint-Denis dans le cadre du projet de conservation et de préservation des archives de l’Ordre.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 97 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3628,7 +3540,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Au titre de l’année 2020, on note que le compte de résultat affiche un déficit prévisionnel de 1,2 M€ (compte financier non établi à la date du présent RAP 2020), déficit en diminution de 24,4 % par rapport à l’exercice 2019. Les nombreux investissements nécessaires effectués génèrent des dotations aux amortissements importantes, à financer par l’établissement. Toutefois, elles ont baissé en 2020 en raison d’une part, de la fin de l’amortissement d’un bâtiment (bâtiment scolaire de la maison d’éducation de Saint-Denis) et d’autre part, de la faible proportion des intégrations du chapitre 23 vers le chapitre 21 au cours de l’exercice.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2020 -->
 
 Parallèlement, la grande chancellerie de la Légion d’honneur poursuit ses recherches de recettes supplémentaires notamment en augmentant le montant de la pension des élèves des maisons d’éducation et en ayant une politique active en matière de collecte de la taxe d’apprentissage et de locations d’espaces (privatisations et tournages de cinéma), bien que la crise sanitaire due à l’épidémie de COVID-19 n’ait pas permis d’atteindre les niveaux attendus en 2020 sur ces axes de recettes et sur d’autres également (perte de 0,4 M€ au global). En outre, la politique de mécénat est poursuivie et soutenue par les actions du Grand chancelier.
 
@@ -3651,7 +3562,6 @@ L'important niveau de trésorerie (13,9 M€) au 31 décembre 2020 se justifie n
 Ces éléments ramènent le niveau de trésorerie immédiatement disponible à 8,3 M€, soit un montant correspondant à trois mois et 16 jours de fonctionnement (dépenses de fonctionnement et charges de personnel incluses).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 99 -->
 
 <!-- tableau id=p099-t142 pages=99 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3701,7 +3611,6 @@ La grande chancellerie poursuit ses efforts en matière de maintien de ses dépe
 Les charges de fonctionnement ont diminué de 7,08 % par rapport à l’exécution budgétaire 2019, ce qui s’explique d’une part, par le fait qu’il n’y ait pas eu en 2020 de participation aux travaux de restauration de la façade de l’abbaye de Saint-Denis dont le coût était de 0,25 M€ en 2019 sur la section de fonctionnement. Et, d’autre part, cette baisse est également liée à l’impact de la crise sanitaire de la COVID-19 qui a généré une diminution de consommation de certains segments achats (fluides, maintenances correctives reportées, annulation des voyages et sorties pédagogiques, annulation des réceptions, contrôle accru des achats sur bons de commande par la Direction pour maintenir l’équilibre lié aux pertes de ressources propres sur le dernier trimestre de l’exercice).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2020 -->
 
 Par ailleurs, il convient de noter que le remboursement des personnels mis à disposition n’a pas subi d’augmentation en 2020, en raison de départs remplacés par des arrivées avec des échelons ou grades moindres.
 
@@ -3739,7 +3648,6 @@ L'exécution budgétaire 2020 a été fortement impactée par la pandémie de CO
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 101 -->
 
 Les transferts en provenance du programme 138 « Emploi en outre-mer » correspondent à des recettes fléchées en provenance du ministère des outre-mer afin de financer des sessions de formations ultramarines. Le contexte de la crise de la COVID-19 n’ayant pas permis de réaliser ces formations en 2020, elles ont été reportées en 2021.
 
@@ -3791,7 +3699,6 @@ La fiscalité affectée correspond à la taxe d’apprentissage perçue par l’
 Les autres ressources de l’établissement sont incluses dans « autres produits ».
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2020 -->
 
 L’enveloppe d’interventions se compose de l’ensemble des subventions versées par l’Institut à destination :
 
@@ -3856,7 +3763,6 @@ L’enveloppe d’interventions se compose de l’ensemble des subventions vers�
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 103 -->
 
 <!-- tableau id=p103-t165 pages=103 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3913,7 +3819,6 @@ Dans ce contexte inédit, l’année 2020 s’est achevée sur un solde budgéta
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2020 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -3945,7 +3850,6 @@ L'Institut national des hautes études de la sécurité et de la justice (INHESJ
 L’opérateur a bénéficié du financement provenant de programmes de l’État au titre de partenariats dans le cadre de programmes de recherche.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 105 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3991,7 +3895,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p106-t144 pages=106 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4054,7 +3957,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 107 -->
 
 <!-- tableau id=p107-t163 pages=107 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4113,7 +4015,6 @@ Les financements du budget général autre que la SCSP sont dans « autres produ
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2020 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -4136,7 +4037,6 @@ L’assemblée générale du GIP se réunit trois fois par an. Elle a approuvé 
 L’année 2021 sera la 25ème année d’observations du champ des addictions par l’OFDT. La reprise des missions de l’Observatoire des jeux doit se traduire par une modification de la convention constitutive du GIP assortie d’un changement de nom afin de mieux refléter l’ensemble des thématiques traitées par le groupement (addictions avec ou sans produits). Comme en 2020, le financement de l’OFDT est principalement assuré par la subvention pour charge de service public, les contributions de ses membres ainsi que par des conventions avec l’Observatoire européen des drogues et des toxicomanies (agence de l’Union européenne), le Fonds de lutte contre les addictions liées aux substances psychoactives et quatre Agences régionales de santé (ARS).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 109 -->
 
 <!-- tableau id=p109-t150 pages=109 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4188,7 +4088,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 111 -->
 
 <!-- tableau id=p111-t142 pages=111 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4248,7 +4147,6 @@ Malgré la crise sanitaire, le programme de travail de l’OFDT a pu globalement
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p112-t142 pages=112 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4308,7 +4206,6 @@ Malgré la crise sanitaire, le programme de travail de l’OFDT a pu globalement
 En 2019 et 2020, l’OFDT a bénéficié de financements d’Agences régionales de santé ou du Fonds addictions pour la mise en œuvre de projets d’études pluriannuels. Cela se traduit par des prélèvements sur la trésorerie au fur et à mesure de la mise en œuvre des projets.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 113 -->
 
 <!-- tableau id=p113-t136 pages=113 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4338,7 +4235,6 @@ Les emplois hors plafond ne sont plus visés en LFI depuis 2020 mais approuvés 
 ## PROTECTION DES DROITS ET LIBERTÉS
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4383,7 +4279,6 @@ L’optimisation des fonctions support demeure également une préoccupation con
 ### INDICATEUR 2.1 Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Protection des droits et libertés Programme n° 308 117 -->
 
 ### OBJECTIF 3 Optimiser la gestion des fonctions support
 
@@ -4396,7 +4291,6 @@ L’optimisation des fonctions support demeure également une préoccupation con
 ### INDICATEUR 3.4 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4442,7 +4336,6 @@ Conseil supérieur de l’audiovisuel (CSA)
 L'objectif retenu pour le Conseil supérieur de l'audiovisuel vise à mesurer le traitement des saisines (signalements et plaintes) des téléspectateurs, des auditeurs, des associations, des syndicats professionnels, des collectifs et des élus. La protection des publics constitue en effet l’une des missions essentielles de la régulation du secteur de l’audiovisuel ; plus largement, les saisines que reçoit le CSA sont un des principaux outils de veille dont il dispose afin de contrôler le respect des obligations qui incombent aux éditeurs de services de médias audiovisuels. Ces saisines sont reçues principalement par voie électronique, mais aussi par courrier. Les saisines reçues portent principalement sur les programmes et notamment sur des questions de respect des règles déontologiques (diversité des points de vue, respect de la dignité de la personne humaine, etc.), de lutte contre les discriminations, de protection de l’enfance, de qualité des programmes (radio, télévision, SMAD), et de respect, notamment en période électorale, des équilibres des temps de parole politique, mais aussi sur les problèmes de réception radio.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 119 -->
 
 Sources de données :
 
@@ -4513,7 +4406,6 @@ Modalités de calcul : les résultats, exprimés en jours calendaires, sont obte
 - dénominateur : nombre de saisines ayant fait l’objet d’un premier acte d’instruction sur l’année considérée.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Contrôleur général des lieux et privation de liberté (CGLPL)
 
@@ -4562,7 +4454,6 @@ Les données s’appuient sur l’utilisation d’un système automatisé de ges
 [^1]: [1] Un acte d’instruction est un envoi postal ou électronique adressé à l’auteur de la plainte, au mis en cause ou à un tiers par le service des plaintes (hors accusé de réception)
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 121 -->
 
 ### INDICATEUR 1.3 – Nombre de contrôles réalisés
 
@@ -4623,7 +4514,6 @@ Défenseur des droits
 Sous-indicateur : « Taux de résolution amiable des réclamations »
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Sources des données : les données sont fournies par la Direction du réseau et de l’accès aux droits (DRAD) du Défenseur des droits.
 
@@ -4658,7 +4548,6 @@ Cette évolution s’explique notamment par le recul du nombre de dossiers reçu
 L’évolution de cet indicateur, qui est finalement demeuré relativement stable au regard des circonstances exceptionnelles de l’année 2020, devra être appréciée au regard d’une reprise normale de l’activité au cours de l’année 2021.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 123 -->
 
 ### Conseil supérieur de l’audiovisuel (CSA)
 
@@ -4697,7 +4586,6 @@ Le délai moyen d’instruction des dossiers d’instruction s’établit, pour 
 La dégradation de la réalisation 2020 doit évidemment être mise en relation avec le contexte sanitaire exceptionnel. Elle s’explique également par la hausse du déficit entrée / sortie des dossiers du fait de l’augmentation continue des demandes traitées au niveau du seul siège (+ 6 %). Il convient toutefois de souligner le maintien du délai de traitement des dossiers de réclamations par les délégués alors que le nombre de demandes d’informations, donnant lieu à un traitement plus rapide, est en baisse en raison de la fermeture ou des restrictions d’accès aux permanences.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### Commission nationale de l'informatique et des libertés (CNIL)
 
@@ -4706,7 +4594,6 @@ La CNIL a reçu un volume sensiblement équivalent de plaintes en 2020 (13 585) 
 Parmi ces plaintes, après examen de leur recevabilité par le service des relations avec les publics de la CNIL, 9  057 ont été transmises au service des plaintes pour traitement, soit une hausse annuelle de 6,3%.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 125 -->
 
 En 2020, un élément explique tout particulièrement le niveau de délai de première instruction des plaintes : entre le 25 mars et le 2 juin 2020, en raison de la pandémie de COVID-19, des mesures de confinement prises par le gouvernement et en application de l’ordonnance n° 2020-306 du 25 mars 2020 relative à la prorogation des délais échus pendant la période d'urgence sanitaire et à l'adaptation des procédures pendant cette même période, le service des plaintes de la CNIL a dû cesser, sauf exception, d’adresser des courriers aux organismes visés par les plaintes. Toutefois, des courriers ont été préparés pendant cette période sur la base de l’examen des plaintes reçues et ont ensuite pu être envoyés à l’issue de cette période.
 
@@ -4735,7 +4622,6 @@ Le nombre de saisines est en légère augmentation par rapport à l’année 201
 Outre l’augmentation du nombre de saisines, le contexte de crise sanitaire alternant des phases de confinement en télétravail total, des phases de reprise du travail graduelle sur site suivies d’étapes de télétravail quasiment généralisé, soit une répétition de périodes de stop-and-go, a contribué à l’allongement du délai de traitement des courriers. Dans ce contexte, les procédures de réception des courriers sur site, leur enregistrement et leur attribution ainsi que les procédures de validation des réponses, de signature et d'envoi ont dû être réadaptées périodiquement. Le pôle en charge du traitement des saisines a, par ailleurs, subi de nombreuses absences pour maladie dans le contexte de crise sanitaire, lesquelles ne pouvaient être compensées par le recrutement de contractuels occasionnels.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Un projet de service propre à fluidifier les circuits de validation et à rationaliser le traitement des courriers des personnes privées de liberté est progressivement mis en place au sein du pôle en charge du traitement des saisines. Un renfort pérenne d’un ETPT au sein de ce pôle est également envisagé.
 
@@ -4760,7 +4646,6 @@ Malgré cela, aucune saisine n’a donné lieu à un avis tacite. Pour les contr
 En définitive, l’allongement de l’indicateur, qui masque des disparités, s’explique principalement par la prise en charge, par la Haute Autorité, de nouvelles missions qui l’ont très fortement sollicitée, dans un contexte de travail difficile. Pour autant, la Haute Autorité a systématiquement respecté les délais contraints fixés par les textes et s’est attachée à rendre des avis dans des délais satisfaisants dans tous ses domaines d’intervention.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 127 -->
 
 Si la Haute Autorité veillera à diminuer, en 2021, le délai de traitement des avis rendus sur le fondement de l’article 20 de la loi du 11 octobre 2013 (indicateur actuel), il reste que cet indicateur apparaît aujourd’hui inadapté à l’évaluation de la performance de l’institution. Une révision de celui-ci apparaît, dès lors, nécessaire.
 
@@ -4799,7 +4684,6 @@ Pendant la crise sanitaire, les missions de contrôle de l’institution (dont l
 - De mars à juin, des programmes mensuels d’entretiens téléphoniques ont été mis en œuvre, sur le fondement d’un questionnaire type commun aux quatre catégories de lieux de privation de liberté adapté à la marge chaque mois pour tenir compte de l’évolution de la pandémie et des directives. Selon cette procédure, dont les ministres avaient été préalablement informés, le CGLPL a pu suivre la situation de soixante et onze établissements. Ce contrôle à distance d'établissement n'est toutefois pas décompté parmi les lieux de privation de liberté visités.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 - Trois visites ont été programmées en urgence à la suite de signalements jugés particulièrement inquiétants : celles de deux centres de rétention administrative ont donné lieu à une interpellation du ministre de l’intérieur par une lettre immédiatement rendue publique ; celle d’un établissement de santé mentale, où les constats effectués appelaient une position de principe, a conduit à des recommandations en urgence adressées au ministre des solidarités et de la santé.
 
@@ -4826,7 +4710,6 @@ Comme précédemment indiqué (notamment dans le cadre du PAP 2020), les demande
 A ce premier phénomène, déjà à l’origine de la baisse du nombre de vérifications entre 2018 et 2019, se sont ajoutés en 2020 les effets de la crise sanitaire.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 129 -->
 
 En effet, au cours du premier confinement (du 17 mars au 10 mai 2020), aucune vérification n’a pu être conduite. Par la suite, le respect des règles sanitaires a généré une réduction du nombre et de la fréquence des vérifications sur place auprès des gestionnaires des fichiers concernés.
 
@@ -4851,7 +4734,6 @@ Dans le cadre des procédures de mise en demeure closes durant l’année 2020, 
 Cette effectivité doit être considérée au regard, d’une part, de la qualité de l’analyse juridique conduite par le service des sanctions de la CNIL et, d’autre part, du niveau accru de sanction encourue depuis l’entrée en application du règlement général sur la protection des données, l’absence de mise en conformité à la mise en demeure pouvant conduire à l’engagement d’une procédure de sanction, notamment financière pouvant aller jusqu’à 4% du chiffre d’affaires mondial annuel de l’exercice précédent.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -4911,7 +4793,6 @@ Conseil supérieur de l’audiovisuel (CSA)
 Créé par la loi du 17 janvier 1989, le Conseil supérieur de l’audiovisuel (CSA) a pour mission de garantir la liberté de communication audiovisuelle en France. La loi du 30 septembre 1986, modifiée à de nombreuses reprises, lui confie de larges responsabilités, parmi lesquelles : la protection des mineurs et des consommateurs, l’organisation des campagnes électorales à la radio et à la télévision, l’attribution des fréquences aux opérateurs, ainsi que le fait de veiller au respect de l'expression pluraliste des courants d'opinion, de la dignité de la personne humaine et à la rigueur dans le traitement de l'information. De plus, le Conseil est chargé de « veiller à la défense et à l’illustration de la langue et de la culture françaises » sur les antennes. Il a également pour missions de veiller à l’accessibilité des programmes de la télévision aux personnes souffrant d'un handicap auditif ou visuel  ; de veiller à la représentation de la diversité de la société française dans les médias ; de contribuer aux actions en faveur de la protection de la santé, etc. Pour toutes ces missions, le Conseil procède régulièrement à la publication d’avis, de rapports, d’études, et peut formuler des propositions d’évolution de la législation, de la réglementation et de la régulation du secteur de l’audiovisuel. En intervenant publiquement par la voix de ses représentants lors d’événements nationaux et internationaux, il contribue à la visibilité des grands enjeux liés au secteur de l’audiovisuel et à l’animation du débat public sur ces thèmes.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 131 -->
 
 Sources des données :
 
@@ -4956,7 +4837,6 @@ D’une manière générale, ce nouveau cadre légal emporte plusieurs conséque
 - les administrations centrales doivent respecter de nouvelles obligations : désignation d’un délégué à la protection des données, obligation de réaliser une analyse d’impact sur la vie privée des personnes (AIPD) pour les traitements dit à risque (art. 35 RGPD), obligation de consulter la CNIL sur la base de cette analyse s’il demeure des risques élevés (art. 36 RGPD). Ces obligations sont nouvelles et nécessitent un accompagnement important de la CNIL (formations menées par le CNIL auprès des ministères sur les analyses d’impact, formation des délégués…).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 - les traitements relevant de la directive « Police-Justice » (qui représentent environ 40% des dossiers concernés) : une analyse d’impact relative à la protection des données est systématiquement requise et doit être transmise à la CNIL en même temps que la demande d’avis. Cela a conduit certains ministères à suspendre leurs demandes dans l’attente de la réalisation de cette analyse d’impact.
 
@@ -4985,7 +4865,6 @@ S’agissant de sa contribution sur le plan national, la CNCDH a dépassé la pr
 Elle a également adopté 6 avis en lien direct avec le respect des droits de l’homme pendant la crise sanitaire, et s’est fortement mobilisée auprès du Gouvernement et des parlementaires lors des débats sur les projets de lois relatifs à la mise en place ou la prorogation de l’État d’urgence sanitaire.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 133 -->
 
 Parallèlement, la CNCDH a poursuivi sa mission de conseil aux pouvoirs publics en matière de droits de l’homme, en adoptant des avis sur des sujets aussi variés que la protection de l’enfance, les lanceurs d’alerte, la lutte contre la traite des êtres humains, le revenu de solidarité active ou la proposition de loi relative à la sécurité globale.
 
@@ -5008,7 +4887,6 @@ La réalisation 2020 (63) est légèrement supérieure à la prévision actualis
 Si la réalisation 2020 (63) est inférieure à celle de 2019 (68), année marquée par un nombre important d’interventions publiques, elle est en revanche plus élevée que pour les exercices 2017 (53) et 2018 (53).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -5077,7 +4955,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 - dénominateur : nombre de postes de travail bureautique.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 135 -->
 
 ### INDICATEUR 3.2 – Efficience de la gestion immobilière
 
@@ -5147,7 +5024,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 *Sont inclus, parmi les effectifs gérés : les effectifs sous plafonds d'emplois, la mise à disposition, les stagiaires, les collaborateurs non permanents et les délégués territoriaux.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Conseil supérieur de l’audiovisuel (CSA)
 
@@ -5226,7 +5102,6 @@ Sources des données :
 Les données sont fournies par la direction administrative et financière de la CNIL.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 137 -->
 
 Modalités de calcul :
 
@@ -5257,7 +5132,6 @@ En outre, compte tenu de la crise sanitaire, le Conseil a dû accélérer les do
 Enfin, cette hausse est aussi liée à l’augmentation de la masse salariale du pôle support informatique, qui s’est vu doter d’un agent supplémentaire depuis le 1er mai 2019, suite à un reclassement réussi dans le cadre de la politique de ressources humaines du Conseil.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Le Conseil s’est efforcé de contenir l’évolution à la hausse par une importante diminution des coûts de consommables informatiques (-49% par rapport à 2019 et -33% par rapport au prévisionnel actualisé 2020 du PAP 2021) et par un plus grand recours à la dématérialisation pour des économies de papier.
 
@@ -5292,7 +5166,6 @@ Pour apprécier justement ce ratio, il est important de souligner que l’Instit
 Les effectifs gérants du Conseil correspondent aux ETPT affectés au département des ressources humaines, soit 7,52 ETPT pour un effectif géré de 299 en 2020.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 139 -->
 
 Les effectifs du Conseil avaient vocation à augmenter en 2020 pour arriver à saturation du plafond d’emplois désormais fixé à 290 ETPT en raison de l’évolution des missions de l’institution. La crise sanitaire a entraîné un report temporaire de la mise en œuvre d’une partie des recrutements prévus.
 
@@ -5327,7 +5200,6 @@ Les effectifs du Conseil avaient vocation à augmenter de manière significative
 L’augmentation sensible du ratio (3,66 en 2020 contre 2,9 en 2019) malgré le départ d’un bénéficiaire de l'obligation d'emploi est le fruit des efforts pour inciter les agents déjà en poste à faire la démarche de reconnaissance en qualité de travailleur handicapé quand ils pourraient y prétendre, ainsi que de l’embauche d’un renfort titulaire de cette reconnaissance.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -5390,7 +5262,6 @@ L’augmentation sensible du ratio (3,66 en 2020 contre 2,9 en 2019) malgré le 
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 141 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5420,7 +5291,6 @@ L’augmentation sensible du ratio (3,66 en 2020 contre 2,9 en 2019) malgré le 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p142-t150 pages=142 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -5473,7 +5343,6 @@ L’augmentation sensible du ratio (3,66 en 2020 contre 2,9 en 2019) malgré le 
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 143 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5513,7 +5382,6 @@ L’augmentation sensible du ratio (3,66 en 2020 contre 2,9 en 2019) malgré le 
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5554,7 +5422,6 @@ A la suite d’une erreur d'imputation dans Chorus de 52 153,13 € en AE et 5
 De même, à la suite d’une erreur d'imputation de 9 750 € en AE/CP (titre 2), les crédits T2 de la CNCTR doivent être diminués et portés à 2 112 824 € en AE/ CP. En miroir, les crédits T2 de la CSDN doivent être augmentés et portés à 369 032 € en AE/CP.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p146-t164 pages=146 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5587,7 +5454,6 @@ La loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 (LF
 Les crédits ouverts sur le programme 308 s'élevaient donc à 47 055 597 € de crédits de titre 2 et 51 767 092 € en AE et 52 847 395 € en CP de crédits hors titre 2 à la fin de l'exercice 2020.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 147 -->
 
 <!-- tableau id=p147-t136 pages=147 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -5631,7 +5497,6 @@ La totalité de la réserve de précaution (titre 2 et hors titre 2) a été ann
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p148-t128 pages=148 -->
 - **Unité** : (en ETPT)
@@ -5676,7 +5541,6 @@ Le schéma d’emplois arbitré pour le programme 308 en 2020 est de + 24 ETP (d
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 149 -->
 
 <!-- tableau id=p149-t136 pages=149 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -5701,7 +5565,6 @@ Les agents de catégorie A+ et A représentent 16 % de l’effectif total (titu
 A l'inverse, l'action 06 « Autres autorités indépendantes » présente un taux plus important de catégorie B et C, la majorité des agents titulaires étant composée de personnels de soutien, les autres membres étant rémunérés au titre de collaborations.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La consommation des emplois a été retraitée pour certaines AAI afin de prendre en compte la situation des fonctionnaires détachés sur contrat. En effet, ceux-ci sont décomptés dans le progiciel dans la catégorie « Contractuels ».
 
@@ -5718,7 +5581,6 @@ Pour assurer une plus grande cohérence, notamment au regard de la consommation 
 Nombre d’apprentis pour l’année scolaire 2019-2020 :  3
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 151 -->
 
 <!-- tableau id=p151-t136 pages=151 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5780,7 +5642,6 @@ Le montant de l'allocation de retour à l'emploi versé en 2020 s'élève à 0,2
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 S'agissant des principaux facteurs d'évolution de la masse salariale, le détail de certains montants est le suivant :
 
@@ -5826,7 +5687,6 @@ Le recrutement de profils spécialisés et plus expérimentés explique notammen
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 153 -->
 
 Le montant exécuté en 2020 des mesures catégorielles s'élève à 0,31 M€ et se compose principalement de l'évolution des primes (individuelles et collectives) de la CNIL (0,18 M€), de la réforme du cadre de gestion du DDD (0,1 M€) et de la revalorisation des grilles indiciaires dans le cadre du décalage de la mise en œuvre du protocole « Parcours professionnels, carrières et rémunérations » (30 K€).
 
@@ -5846,7 +5706,6 @@ Le montant exécuté en 2020 des mesures catégorielles s'élève à 0,31 M€ e
 Le montant exécuté en 2020 pour l’action sociale hors titre 2 s’élève à 0,17 M€. La rubrique prévention / secours concerne notamment des actions de prévention liées à la qualité de vie au travail prises à l’initiative de la CNIL.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5878,7 +5737,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 [^2]: 2 373 175 =
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 155 -->
 
 ### 1. Consommation sur engagements antérieurs
 
@@ -5893,7 +5751,6 @@ En 2020, la consommation totale des crédits de paiement hors titre 2 du program
 Les engagements non couverts par des paiements au 31 décembre 2020 s'élèvent à 2,3 M€. La CNIL (0,7 M€) et le Défenseur des droits (0,8 M€) représentent plus des deux tiers des restes à payer du programme (67%).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5940,7 +5797,6 @@ Concernant les dépenses de crédits hors titre 2, l’exécution est conforme a
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 157 -->
 
 A la suite d’une erreur d'imputation dans Chorus de 52 153,13 € en AE et 51 890,43 € en CP (titre 3), une dépense du DDD a été agrégée à l'exécution de la CNIL (rémunération de stagiaires). L'exécution de la CNIL pour 2020 doit ainsi être diminuée et revue à 3 376 329,41 € en AE et 3 286 755,03 € en CP. Les crédits du DDD doivent être augmentés en crédits de titre 3, portant le total exécuté à 5 700 405 € en AE et à 6 176 733 € en CP.
 
@@ -5999,7 +5855,6 @@ Exécution 2020 : 0,09 M€ en AE et 0,08 M€ en CP
 Ces dépenses couvrent les transports et l’hébergement des agents en mission.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Les études générales
 
@@ -6062,7 +5917,6 @@ Les dépenses d’investissement de la CNIL se sont élevées à 19 k€ en AE e
 Les dépenses d’intervention de la CNIL se sont élevées à 7 k€ en AE et en CP et correspondent au versement de la subvention de l’Association Francophone des Autorités de Protection des Données Personnelles (AFAPDP) en tant que partenaire privilégié pour la promotion des données personnelles dans l’espace francophone.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 159 -->
 
 ### ACTION
 
@@ -6102,7 +5956,6 @@ Avec l’entrée en vigueur, en outre, de la loi du 24 juin 2020 visant à lutte
 Toutes ces évolutions accroissent en effet sensiblement la charge de travail des équipes du CSA, qui continue dans le même temps d’assurer l’ensemble de ses missions traditionnelles de régulation démocratique, économique, culturelle et sociétale des services de médias audiovisuels.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le Conseil veille à optimiser son organisation et ses procédures internes afin d'absorber ces nouvelles missions plus efficacement. Il maintient, à cette fin, un haut niveau d’investissement informatique indispensable pour améliorer de manière continue ses processus de travail et ainsi gagner en efficacité.
 
@@ -6135,7 +5988,6 @@ Les dépenses de fonctionnement liées au pilotage et à la gestion de la logist
 En revanche, les dépenses de fonctionnement et d’investissement informatiques sont en forte hausse pour poursuivre les travaux de modernisation des systèmes d’information, en lien notamment avec la généralisation du télétravail liée à la crise sanitaire, qui appelle une dématérialisation accrue. Ce poste de dépense permet notamment de financer la mise en production d’un outil complet de gestion des saisines par voie électronique, la mise en place d’un nouveau logiciel permettant le suivi du pluralisme politique dit « ordinaire » hors grandes périodes électorales et lors des échéances électorales majeures telles que les élections présidentielles et législatives, ou encore l’achat d’ordinateurs portables et d’équipement de visioconférence pour les salles de réunion, qui permettent de consolider l’organisation du Conseil pour le télétravail.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 161 -->
 
 ### ACTION
 
@@ -6175,7 +6027,6 @@ Les dépenses de fonctionnement du Contrôleur général des lieux de privation 
 - frais de mission : 0,2 M€ en AE et en CP, soit une baisse de 42 % par rapport à l’année précédente, justifiée par la suspension de 5 mois de mission (2 mois en avril et mai, pendant le confinement, remplacés par un contrôle à distance et trois mois pendant la vacance de Contrôleur général). 94 lieux de privation de liberté ont fait l’objet d’une mission de contrôle en 2020, sur l’objectif usuel de 150 visites ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - communication : 0,1 M€ en AE et en CP ;
 
@@ -6213,7 +6064,6 @@ Le Comité consultatif national d’éthique pour les sciences de la vie et de l
 Les missions du CCNE ont été complétées par la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique. Avant tout projet de réforme sur les problèmes éthiques et les questions de société soulevées par les progrès de la connaissance dans les domaines de la biologie, de la médecine et de la santé, le CCNE initie l’organisation d’un débat public, sous forme d’États généraux, réunissant des conférences de citoyens choisis de manière à représenter la société dans sa diversité. A la suite du débat public, le comité établit un rapport qu'il présente devant l'Office parlementaire d'évaluation des choix scientifiques et technologiques. En l'absence de projet de réforme, le comité est tenu d'organiser des États généraux de la bioéthique au moins une fois tous les cinq ans.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 163 -->
 
 ### 3. Commission nationale consultative des droits de l’Homme
 
@@ -6254,7 +6104,6 @@ La sous-consommation de la CNCDH s'explique principalement par une anticipation 
 Par ailleurs, si l’activité de la CNCDH s’est considérablement accrue pendant la période de confinement, cette augmentation de l’activité n’a pas entraîné d’augmentation des dépenses dans la mesure où les réunions en présentiel ont été annulées dès le mardi 17 mars. L'organisation de la cérémonie de remise du Prix des droits de l'homme de la République française n'a pas pu non plus se tenir en 2020. En conséquence, des économies ont pu être réalisées sur les frais de missions ou de réception, qui constituent habituellement un poste de dépense important.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La CNCDH a engagé la refonte de son site internet en fin de gestion entraînant un décalage du paiement sur l'exercice 2021.
 
@@ -6273,7 +6122,6 @@ La consommation du CCNE est légèrement supérieure aux crédits ouverts en LFI
 Les dépenses d'intervention prévues en LFI ont été employées pour la remise du Prix des droits de l'homme de la République française (14 000 € par lauréat). La sur-exécution de 14 000 € provient d'un décalage de la remise de l'un des prix depuis l'exécution 2018.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 165 -->
 
 ### ACTION
 
@@ -6313,7 +6161,6 @@ Par décret du 22 juillet 2020, Mme Claire Hédon a été nommée Défenseure de
 A la suite d’une erreur d'imputation dans Chorus de 52 153,13 € en AE et 51 890,43 € en CP (titre 3), une dépense du DDD a été agrégée à l'exécution de la CNIL (rémunération de stagiaires). L'exécution de la CNIL pour 2020 doit ainsi être diminuée et revue à 3 376 329,41 € en AE et 3 286 755,03 € en CP. Les crédits du DDD doivent être augmentés en crédits de titre 3, portant le total exécuté à 5 700 405 € en AE et à 6 176 733 € en CP.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -6340,7 +6187,6 @@ Enfin, 2020 aura également été marquée par la poursuite de la déconcentrati
 Les dépenses d’intervention s’élèvent à 1 500 € en AE et 3 000 € en CP et concernent le versement de cotisations aux réseaux internationaux de médiateurs dont le Défenseur des droits est membre.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 167 -->
 
 ### ACTION
 
@@ -6382,7 +6228,6 @@ La loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique a 
 Les crédits de fonctionnement de la HATVP, ouverts en loi de finances 2020, s’élevaient à 2 372 948 € en autorisations d’engagements (AE) et à 2 391 674 € en crédits de paiement (CP).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits de fonctionnement consommés au 31 décembre 2020 s’élèvent à 2 134 226 € en AE et à 2 165 537 € en CP.
 
@@ -6426,7 +6271,6 @@ Créée par la loi n° 2015-912 du 24 juillet 2015 relative au renseignement, la
 - contrôle la mise en œuvre des techniques de renseignement sur le territoire national ;
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 169 -->
 
 - traite les réclamations de toute personne souhaitant vérifier qu’aucune technique de renseignement n’est irrégulièrement mise en œuvre à son égard ;
 
@@ -6467,7 +6311,6 @@ L’activité de contrôle a priori, à laquelle la priorité a été donnée du
 De nouveaux postes de dépenses, modiques, sont corrélativement apparus pour assurer la sécurité sanitaire du personnel de la CNCTR (acquisition de masques essentiellement).
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 171 -->
 
 ### ACTION
 

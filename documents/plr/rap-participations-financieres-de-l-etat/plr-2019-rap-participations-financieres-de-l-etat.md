@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -98,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l'État
 
@@ -113,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -152,7 +149,6 @@ L’ordonnance n° 2014-948 du 20 août 2014 modifiée relative à la gouvernanc
 Ces cessions constituent de droit l’essentiel des recettes du compte, distinctes des revenus courants de ses participations financières (dividendes) reversés au budget général de l’État. Lorsque la cession d’un actif est opérée par une entreprise contrôlée par l’État, le reversement de la recette sur le compte est possible mais doit être expressément autorisé par les organes sociaux ou faire l’objet d’une disposition législative. Cette recette doit avoir une relation directe avec cette cession et ne pas constituer une opération de gestion courante à l’image du versement d’un dividende.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DU COMPTE Participations financières de l'État Mission 9 -->
 
 Les opérations retracées sur le compte sont de deux types :
 
@@ -163,7 +159,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -202,7 +197,6 @@ L’exécution 2019 a donné lieu, tels que retracés comptablement, à l’enca
 Le solde de l’exercice 2019 pour les opérations relevant du périmètre APE est de + 1 776,96 M€. Pour les opérations hors APE, le solde s’élève à -83,97 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 11 -->
 
 ### Concernant les recettes relevant du périmètre APE : 2 355 M€ (exactement 2 355 761 447,20 €) :
 
@@ -245,7 +239,6 @@ c) 1,853 M€ ont été versés sur le CAS PFE depuis le ministère des Outre-me
 d) 0,500 M€ ont été versés sur le CAS PFE depuis le ministère de l'europe et des affaires étrangères en provenance du Programme 105 («Action de la France en Europe et dans le monde») et du ministère de l'économie et des finances en provenance du programme 134  «Développement des entreprises et régulations») préalablement au versement de la somme de 1,250 M€ à la société par actions simplifiée INSTEX au titre de l’avance en compte courant d’actionnaire consentie à la société via une convention d’avance en compte courant d’actionnaire en date du 25 juillet 2019 ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 e) 0,350 M€ ont été versés sur le CAS PFE depuis le ministère de la Culture en provenance du Programme 224 («Transmission des savoirs et démocratisation de la culture») aux fins de libération de la moitié de la souscription au capital de la société par actions simplifiée PASS Culture ;
 
@@ -286,7 +279,6 @@ Au titre des conventions du Programme d’Investissement d’avenir (Action «Fi
 Un ajustement de la contribution de la France au capital du Mécanisme Européen de Stabilité (MES) est intervenu en 2019 à hauteur de 7 M€. En effet, la clé de contribution au capital du MES est soumise à une correction temporaire pour les quatre États membres fondateurs du MES (Slovénie, Malte, Slovaquie et Estonie). A l’issue de la période de correction temporaire (soit le 1er janvier 2019 concernant la Slovénie), les apports en capital du MES ont été ajustés et les clés de répartition revues pour l’ensemble des pays membres du MES. Ainsi, la période de correction temporaire se traduisant pour la Slovénie par la souscription à une augmentation de capital du MES et à l’acquisition d’un nombre supplémentaire d’actions, un rééquilibrage à la baisse du nombre d’actions détenues est intervenu corrélativement pour certains pays avec une redistribution de la valeur des parts correspondantes, soit 7,199 M€ pour ce qui concerne la France.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 13 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -337,7 +329,6 @@ Le reversement de dotations en capital et de produits de réduction de capital o
 - remboursement d’une créance de l’Etat auprès de la Banque Interaméricaine de Développement à hauteur de 22,43 M€ ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 - versement du boni de liquidation de la Société de Financement de l’Economie française (SFEF) pour 0,71 M€ (exactement 71 672,06 €).
 
@@ -374,7 +365,6 @@ Les versements du Budget général sur le CAS PFE ont été effectués pour un m
 Seules les opérations concernant les PIA 3, «Definvest» et la recapitalisation de la SIGUY à hauteur seulement de 0,831 M€ étaient connues de l’APE au moment de l’élaboration du PLF 2019.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Participations financières de l'État Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -407,7 +397,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -431,7 +420,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Participations financières de l'État Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -457,7 +445,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l'État
 
@@ -473,7 +460,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -496,7 +482,6 @@ L’année 2019 a été marquée par la poursuite des cessions ayant vocation à
 En novembre 2019, l’Etat a privatisé la Française des Jeux en réduisant sa participation de 72% à environ 20%, cette opération a été combinée à l’introduction en bourse de la société. L’opération a rencontré un franc succès populaire et a généré une recette de près de 1,9Md€ qui a vocation à abonder le Fonds pour l’Innovation et l’Industrie (FII). A la date de la rédaction du présent Rapport annuel de performance, le versement effectif au FII dépendra des besoins nouveaux d’intervention en fonds propres et quasi-fonds propres via le CAS PFE pour soutenir les entreprises en temps de crise sanitaire liée au coronavirus.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 Opérations en capital intéressant les participations financières de l'État BILAN STRATÉGIQUE Programme n° 731 21 -->
 
 La loi PACTE du 22 mai 2019, à laquelle l’APE a assisté le Ministre de l’économie et des finances tout au long de la conception et des débats parlementaires notamment sur les dispositions relatives aux privatisations, à la levée du seuil minimal de détention dans le capital d’Engie, au renforcement des mécanismes de protection des intérêts français dans les entreprises stratégiques à travers les actions spécifiques, pour ne citer que ces exemples, a rendu possible la privation de l’Aéroport de Paris (ADP). Cette opération n’a pas pu avoir lieu en 2019 comme prévu, compte tenu de la procédure en cours jusqu’en mars 2020, en vue d’un référendum d’initiative populaire. Cela a eu comme conséquence l’absence de désendettement en 2019 via le programme 732 (la Caisse de la dette publique).
 
@@ -531,7 +516,6 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 ### INDICATEUR 2.2 Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -576,7 +560,6 @@ Source des données  : comptes combinés (article 142-II de la loi n°2001-420 
 Mode de calcul  : les données contribuant à la formation de l’endettement net, de l’EBITDA et des capitaux propres sont issues des entités qui entrent dans le périmètre des comptes combinés de l’APE.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 23 -->
 
 ### INDICATEUR 1.3 Taux de rendement de l'actionnaire
 
@@ -613,7 +596,6 @@ Parmi les valeurs ayant marqué les plus fortes baisses en 2019, EDF (-28,1%) et
 Outre cette performance contrastée du portefeuille coté de l’État, il convient d’ajouter un rendement des dividendes perçus en numéraire de 1,9% en 2019, relativement stable par rapport au rendement 2018 de 2,3 %, générant un taux de rendement total de -0,9% (= -2,8% +1,9%) pour l’année.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 <!-- tableau id=p024-t120 pages=24 -->
 | Exercice budgétaire | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
@@ -671,7 +653,6 @@ En 2019, trois opérations de cessions de participations cotées ont été réal
 - la cession le 4 décembre 2019 de 11 350 028 actions FDJ dans le cadre de l’exercice de surallocation pour un montant de 0,22 Md€ ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 25 -->
 
 A titre d’information , deux opérations de cessions d’actions en vue de leur rétrocession aux salariés de l’entreprise concernée sont intervenues en 2019 :
 
@@ -724,7 +705,6 @@ Au titre de 2018 : l’écart entre les recettes de cessions et la valeur bours
 Au titre de 2019 : compte tenu de la date de réalisation des trois cessions, la valeur boursière moyenne sur les six derniers mois suivant l’opération ne peut être calculée à la date de rédaction du Rapport Annuel de Performance pour 2019. En revanche l’indicateur pourra être actualisé au titre de 2019 lors de l’élaboration du projet Annuel de Performance pour 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### Concernant l'indicateur 2.2
 
@@ -739,7 +719,6 @@ Les cessions prises en compte sont les suivantes :
 Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et frais d’études au titre de l’opération de privatisation de La Française des Jeux, le taux particulièrement bas (0,831%) des commissions de placement provient de ce que – dans la majorité des cessions – l’État ne rémunère les syndicats bancaires que sous la forme d’un partage de la surperformance (prix de cession effectif au-dessus du prix garanti par le syndicat). Lorsque le prix de cession correspond à celui qui était garanti contractuellement, la commission est nulle.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 27 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -786,7 +765,6 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -823,7 +801,6 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 29 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -863,7 +840,6 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -902,7 +878,6 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 <!-- tableau id=p031-t157 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -936,7 +911,6 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -980,7 +954,6 @@ Afin de permettre à la société anonyme Imprimerie Nationale de se développer
 Pour atteindre l'objectif fixé en 2015 de construire 30 000 logements intermédiaires, l’État a décidé d’investir directement dans la production de ce type de logements par le biais d'une société à prépondérance immobilière à capital variable (SPPICAV), créée en 2015 et dénommée « Société pour le Logement Intermédiaire».
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 En 2015, l’État a souscrit au capital de la SLI à hauteur de 750 M€ afin de permettre la création de 13 000 logements intermédiaires d'ici 2020. Le versement des fonds est réalisé progressivement en fonction des besoins de la SLI. En 2019, quatre libérations correspondant aux 13e,14e,15e et 16e appels de fonds sont intervenues à hauteur de 91,10 M€.
 
@@ -1015,7 +988,6 @@ b) 51,43 M€ à la Banque internationale pour la reconstruction et le développ
 c) 1,91 M€ à la Société interaméricaine d’investissement (SII) au titre de la libération de la 4e tranche de l’augmentation de capital souscrite en 2015 ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 d) 0,48 M€ à la Banque ouest africaine de développement (BOAD) au titre de la 5 e libération de l’augmentation de capital de 2010.
 
@@ -1050,7 +1022,6 @@ L’IFCIC est un établissement de crédit créé en 1983 à l’initiative du m
 En application de la décision commune signée du ministre de l’Europe et des affaires étrangères et du ministre de l’économie et des finances en date du 15 juillet 2019 relative à l’avance en compte courant d’actionnaire accordée par l’État au profit de la société par actions simplifiée INSTEX crée le 25 janvier 2019 ainsi que de la convention d’avance d’actionnaire conclue en date du 25 juillet 2019 entre l’État et la société INSTEX, il a été procédé le 13 août 2019 à l’unique versement au titre de cette avance en compte courant d’actionnaire à hauteur de 1,25 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 35 -->
 
 ### - SCIC #APTIC : 0,125 M€
 
@@ -1096,7 +1067,6 @@ Ainsi l’EPIC Bpifrance, en tant que détenteur de 389 349 361 actions EDF reç
 - le 17 décembre 2019, 7 157 157 actions EDF au titre de l’acompte 2019.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Afin de permettre à l’EPIC BPI de bénéficier de cette ressource en numéraire, et conformément aux arrêtés en date des 11 juin et 17 juin 2019 ainsi qu’en date des 9 décembre et 16 décembre 2019, l’État a procédé le 20 juin 2019 puis le 20 décembre 2019 auprès de l’EPIC BPI au rachat de ses dividendes en titres EDF à hauteur respectivement de 62,29 M€ et de 58,40 M€, soit à hauteur d’un montant global d'exactement 120,69 M€, soit près de 121 M€.
 
@@ -1137,7 +1107,6 @@ Conformément au décret n°2019-755 du 22 juillet 2019 autorisant la création 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 37 -->
 
 #### Les opérations retracées à l’action 4 au titre de 2019 sont les suivantes :
 
@@ -1177,7 +1146,6 @@ Ces opérations ne relèvent pas du périmètre APE.
 - Taxe sur les transactions financières due lors du rachat de 5 612 243 actions EDF à l’EPIC Bpifrance le 20 juin 2019 : 0,18 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - Ensemble des commissions versées lors de la cession des actions FDJ : 14,76 M€ répartis comme suit :
 
@@ -1212,7 +1180,6 @@ Ces opérations relèvent du périmètre APE.
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 39 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1228,7 +1195,6 @@ Ces opérations relèvent du périmètre APE.
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l'État et d'établissements publics de l'État
 
@@ -1244,7 +1210,6 @@ Ces opérations relèvent du périmètre APE.
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1271,7 +1236,6 @@ Les cessions des participations permises par le projet de loi PACTE devront éga
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Désendettement de l'État et d'établissements publics de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1318,7 +1282,6 @@ Mode de calcul : l’indicateur mesure la part des recettes du compte affectée
 Aucune opération de désendettement n'est intervenue en 2019, les produits de cession étant prioritairement fléchés vers le Fonds pour l’Innovation et l’Industrie (FII).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1351,7 +1314,6 @@ Aucune opération de désendettement n'est intervenue en 2019, les produits de c
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 45 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1392,7 +1354,6 @@ Aucune opération de désendettement n'est intervenue en 2019, les produits de c
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1424,7 +1385,6 @@ Aucune opération de désendettement n'est intervenue en 2019, les produits de c
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 47 -->
 
 <!-- tableau id=p047-t157 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1458,7 +1418,6 @@ Aucune opération de désendettement n'est intervenue en 2019, les produits de c
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 

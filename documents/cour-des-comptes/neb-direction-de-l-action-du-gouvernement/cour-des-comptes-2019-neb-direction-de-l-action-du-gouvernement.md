@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: COUR DES COMPTES 2 -->
 
 ## Direction de l’action du Gouvernement
 
@@ -43,7 +42,6 @@ errata: []
 ###### Graphique n° 1 : Mission Direction de l’action du gouvernement - exécution 2019 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 3 -->
 
 ## Synthèse
 
@@ -66,7 +64,6 @@ L’exercice 2019 se caractérise par une consommation de 1 289,8 M€ en AE et 
 [^1]: 1 Ces données proviennent de la direction des services administratifs et financiers (DSAF). Les retraitements opérés concernent les loyers budgétaires (-148,8 M€ en AE et CP) et les transferts notamment celui de la direction interministérielle de la transformation publique (-13,1 M€ en AE et CP). Ils ne tiennent pas compte des mesures nouvelles.
 
 <!-- p. 4 -->
-<!-- entete-page: COUR DES COMPTES 4 -->
 
 À la suite de la modification de l’appréciation des indemnités versées par le comité d'indemnisation des victimes des essais nucléaires aux bénéficiaires introduite par la loi n° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique, le montant annuel semble se stabiliser autour 10 M€.
 
@@ -79,7 +76,6 @@ La trajectoire budgétaire de la mission apparaît soutenable.
 Enfin, la démarche de performance, tout en restant perfectible, est intégrée par l’ensemble des structures de la mission, qu’il s’agisse des services administratifs ou des autorités administratives indépendantes (AAI).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 5 -->
 
 ### Sommaire
 
@@ -100,7 +96,6 @@ Enfin, la démarche de performance, tout en restant perfectible, est intégrée 
 ££
 
 <!-- p. 6 -->
-<!-- entete-page: COUR DES COMPTES 6 -->
 
 # Introduction
 
@@ -127,7 +122,6 @@ Comme en 2018, la stratégie de la mission en 2019 restait orientée autour de c
 [^2]: 2 Il s’agit de la commission nationale de l’informatique et des libertés (CNIL), du contrôleur général des lieux de privation de liberté (CGLPL), de la commission d’accès aux documents administratifs (CADA), de la commission nationale de contrôle des techniques de renseignement (CNCTR), de la commission du secret de la défense nationale (CSDN), de la haute autorité pour la transparence de la vie publique (HATVP) et l’autorité de régulation de la distribution de la presse (ARDP).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 7 -->
 
 - contribuer enfin aux efforts de maîtrise des finances publiques.
 
@@ -136,7 +130,6 @@ La mission, en 2019, a été l’objet de peu de modifications d’architecture.
 Trois points particuliers ont marqué la gestion 2019 : l’absence de mesures de régulation infra-budgétaire, la délégation de la gestion du programme 333 au ministère de l’intérieur et la sortie des loyers budgétaires.
 
 <!-- p. 8 -->
-<!-- entete-page: COUR DES COMPTES 8 -->
 
 # Chapitre I
 
@@ -177,7 +170,6 @@ La construction du budget 2019 intègre en premier lieu les transferts entre mis
 En second lieu, le tendanciel c’est-à-dire l’augmentation spontanée des dépenses à politique constante d’une année à l’autre est évalué principalement à travers la méthode dite « normative » qui applique aux dépenses de l’exercice précédent des évolutions annoncées par la programmation pluriannuelle et les lettres de cadrage adressées à chaque ministère
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 9 -->
 
 Ainsi, entre la LFI 2018 et la LFI 2019, la plupart des composantes budgétaires ont subi une légère variation en raison des lois de programmation des finances publiques, des normes d’évolution de la dépense et des lettres de cadrage adressées à chaque ministère.
 
@@ -202,7 +194,6 @@ S’agissant des transferts entrants :
 - 8 ETPT et 701 773 € en provenance du programme 624 - Pilotage et ressources humaines de la direction de l'information légale et administrative (DILA), également au titre de la mutualisation des fonctions support sur le site Ségur-Fontenoy. Ainsi, 6 ETPT sont transférés au titre de la mutualisation de la fonction achat, 1 ETPT concerne le médecin de prévention et ETPT est transféré au titre de la gestion des déplacements temporaires ;
 
 <!-- p. 10 -->
-<!-- entete-page: COUR DES COMPTES 10 -->
 
 - 10 ETPT et 780 089 € en provenance des programmes 124 -
 
@@ -229,7 +220,6 @@ Le programme 129 a également fait l’objet de plusieurs mesures de transfert e
 - retrait de 0,12 M€ en AE/CP sur le SGDSN résultant du transfert de missions vers le service parisien de soutien de l'administration centrale (SPAC) du ministère des armées (programme 212 - Soutien de la politique de la défense) et de la mutualisation de liaisons internationales (programme 174 - Préparation et emploi des forces) ;
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 11 -->
 
 - retrait de 0,15 M€ en AE/CP pour le transfert de mission de l’agence nationale de la sécurité des systèmes d'information (ANSSI) à l’autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) (programme 134 - Développement des entreprises et régulation »).
 
@@ -250,7 +240,6 @@ Sur le titre 2, une nouvelle mesure relative à l’augmentation des effectifs (
 L’évolution de la masse salariale se détermine notamment à travers les mesures de transfert, l’impact du schéma d’emplois, le glissement vieillesse technicité (GVT). Ainsi, hors CAS « Pensions », le titre 2 croit de 0,7 M€ en LFI 2019.
 
 <!-- p. 12 -->
-<!-- entete-page: COUR DES COMPTES 12 -->
 
 Hors titre 2, les crédits en LFI 2019 sont relativement stables. Ils diminuent légèrement de 1,4 % en AE et 0,7 % en CP. Cette prévision s’explique en particulier par l’économie générée par la suppression de la mesure exceptionnelle (-0,7 M€ en AE/CP) en 2018, les états généraux de la bioéthique.
 
@@ -281,7 +270,6 @@ Le titre 2 hors CAS « pensions » augmente de 0,15 M€, toutes mesures confond
 Dans ces conditions, le 14 février 2019, le contrôleur budgétaire et comptable ministériel (CBCM) auprès des ministères de l’intérieur et des Outre-mer a émis un avis favorable sur la programmation initiale des crédits hors titre 2, avec deux réserves portant sur l’obtention du report de crédits et sur l’identification, dès le début de la gestion 2019, d’opérations non obligatoires ou inéluctables parmi celles programmées. Le 28 février 2019, la CBCM des services du Premier ministre a donné un avis favorable sur la programmation initiale des crédits hors titre 2 du programme 129 avec deux réserves, l’une au regard des risques non maitrisables liés aux fonds spéciaux et des vols de l’escadron de transport ET 60 et l’autre relative aux dépenses non programmées sur le BOP SIG et concernant le système RIMBAUD3. Pour le programme 308, hors titre 2, elle a prononcé un avis favorable le 1er mars 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 13 -->
 
 S’agissant des crédits de titre 2, la CBCM a visé le document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP) du programme 129 le 1er mars 2019. Conformément à la convention de délégation de gestion du 20 décembre 2018, elle a estimé que la programmation initiale apparaissait soutenable. Elle a aussi donné un avis favorable au DPGECP du programme 333 le 28 février 2019, tandis que le programme 308 n’est pas soumis au contrôle budgétaire selon la loi.
 
@@ -294,7 +282,6 @@ En comparaison de la LFI 2018, les crédits de paiement de mission ont diminué 
 [^3]: 3 Réseau interministériel de téléphonie chiffré.
 
 <!-- p. 14 -->
-<!-- entete-page: COUR DES COMPTES 14 -->
 
 <!-- tableau id=p014-t165 pages=14 -->
 - **Titre** : Graphique n° 2 : passage de la LFI 2018 à la LFI 2019 (CP, en M€)
@@ -312,7 +299,6 @@ En comparaison de la LFI 2018, les crédits de paiement de mission ont diminué 
 Les orientations financières des programmes relevant des services du Premier ministre (SPM) sont présentées bi-annuellement au responsable de ces programmes. En parallèle, d’autres réunions de dialogue de gestion sont organisées plusieurs fois dans l’année entre les responsables de BOP et la direction des services administratifs et financiers. Ce dialogue a permis, malgré la grande hétérogénéité des entités, de gérer la réserve de précaution, de tenir compte des modifications législatives ou réglementaires et d’absorber les aléas de gestion par des réallocations de crédits entre BOP.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 15 -->
 
 ###### Le transfert de la gestion du programme 133 au ministère de l’intérieur
 
@@ -333,7 +319,6 @@ La baisse du taux de mise en réserve a permis une gestion laissant plus de marg
 Le taux de réserve de précaution est appliqué à tous les postes de dépenses du programme, de manière homogène. Par exception, le calcul de la réserve de précaution sur la subvention pour charges de service public des opérateurs ou pour le conseil supérieur de l’audiovisuel (CSA) est pondéré, selon les modalités fixées par circulaire de la direction du budget, afin de tenir compte de la quote-part dédiée aux dépenses de personnel. De plus, les crédits participant au grand plan d’investissement sont déduits de la base taxable. Ainsi, la totalité des crédits LFI de la direction interministérielle du numérique (DINUM), soit 21,8 M€ en AE/CP, sont exonérés.
 
 <!-- p. 16 -->
-<!-- entete-page: COUR DES COMPTES 16 -->
 
 Pour le programme 129, la mise en réserve initiale était ainsi de 1,2 M€ en crédits de titre 2, de 11,7 M€ en AE et de 11,9 M€ en CP hors titre 2.
 
@@ -368,7 +353,6 @@ Pour le programme 308, la réserve de précaution initiale des crédits s’est 
 La totalité de la réserve de précaution (titre 2 et hors titre 2) a été annulée en LFR. En plus, la LFR a annulé 4 990 428 € en AE et 370 364 € en CP.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 17 -->
 
 <!-- tableau id=p017-t165 pages=17 -->
 - **Titre** : Graphique n° 4 : Utilisation de la réserve du PGR 308 (CP)
@@ -397,7 +381,6 @@ Pour le programme 333, la réserve initiale de précaution s'est élevée à 913
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: COUR DES COMPTES 18 -->
 
 #### B - Les mouvements effectués par voie réglementaire ou législative
 
@@ -422,7 +405,6 @@ Les mouvements sur le titre 2 résultent des opérations suivantes :
 - l’arrêté du 29 octobre 2019 portant répartition de crédits entrants à hauteur de 90 736 € en provenance du programme 551- Provision relative aux rémunérations publiques, correspondant au surcoût de la hausse des taux journaliers et de la baisse du seuil des jours pour le paiement des comptes épargne-temps ;
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 19 -->
 
 Les transferts et virements de crédits hors titre 2 ont été effectués en 2019 selon les modalités suivantes :
 
@@ -441,7 +423,6 @@ Les transferts et virements de crédits hors titre 2 ont été effectués en 201
 - le décret n° 2019-1228 du 25 novembre 2019 portant transfert de crédits, du programme 129, à destination de différents programmes, pour un montant de 0,8 M€ en AE/CP. D’une part, 639 895 € en AE/CP ont pour objet le remboursement par le Conseil de l'Union européenne des frais de déplacement des délégués français aux réunions du Conseil et de ses instances entre 2015 et 2018, via le secrétariat général des affaires européennes (SGAE). D’autre part, 160 000 € sont transférés du programme 129 vers le programme 159 - Expertise, économie sociale et solidaire, information géographique et météorologique. Ce mouvement est consécutif au transfert des crédits relatifs à la fondation pour la nature et l'homme en base PLF 2018 ;
 
 <!-- p. 20 -->
-<!-- entete-page: COUR DES COMPTES 20 -->
 
 - le décret n° 2019-1283 du 3 décembre 2019 portant transfert de crédits du programme 174 - Énergie, climat et après-mines vers le programme 129 d’un montant de 0,4 M€ en AE/CP au titre des frais de fonctionnement du Haut conseil pour le climat (HCC) ;
 
@@ -458,7 +439,6 @@ Concernant le programme 333, le report de crédits de 2018 à 2019 s’élevait 
 En LFR, 16,6 M€ en AE et 13,2 M€ en CP ont été annulés.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 21 -->
 
 #### C - Globalisation et fongibilité asymétrique
 
@@ -483,7 +463,6 @@ CP, dont 9 M€ en AE et CP qui seront reportés au titre du financement des tra
 Les charges à payer se chiffrent à 16,7 M€ à fin 2019. Elles atteignaient 14,4 M€ en 2018.
 
 <!-- p. 22 -->
-<!-- entete-page: COUR DES COMPTES 22 -->
 
 Pour le programme 308, les crédits disponibles non consommés en fin d’exercice se sont élevés à 3,2 M€ en AE (3,3 %) et à 3,9 M€ en CP (3,9 %). Au sein de ce reliquat, 2,1 M€ correspondent à des crédits de titre 2.
 
@@ -504,7 +483,6 @@ CP au titre des fonds de concours ou attributions de produits et 0,4 M€ d’AE
 - 31,7 M€ en AE et 3,7 M€ en CP dont 1 M€ en AE et 0,9 M€ en CP au titre des fonds de concours pour le programme 333.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 23 -->
 
 ###### Graphique n° 6 : de la LFI à l’exécution (CP, en M€)
 
@@ -519,7 +497,6 @@ Trois constats ressortent toutefois en ce qui concerne le programme 129. Premiè
 Deuxièmement, la méthode d’estimation des crédits des fonds spéciaux en LFI n’apparaît pas satisfaisante. Pour 2019, il aurait pertinent de redéfinir son socle notamment à partir des exécutions précédentes.
 
 <!-- p. 24 -->
-<!-- entete-page: COUR DES COMPTES 24 -->
 
 Pour 2020, ce point a été en partie corrigé en LFI, un budget revu à la hausse ayant été prévu pour les fonds spéciaux (76 M€).
 
@@ -542,7 +519,6 @@ Les écarts entre les crédits en LFI et la consommation pour le programme 129 s
 Il en va de même des actions n° 15 « Mission interministérielle de lutte contre les drogues et les conduites addictives » et n° 16 « Coordination de la politique numérique », dont les crédits consommés sont supérieurs à ceux prévus en LFI respectivement de 12 M€ en AE et
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 25 -->
 
 11,4 M€ en CP (action n° 15) et de 2,8 M€ en AE et 4,8 M€ en CP (action n° 16) grâce à l’obtention de fonds de concours.
 
@@ -563,7 +539,6 @@ Entre 2018 et 2019, la consommation en AE et CP du programme 333 enregistre une 
 [^4]: 4 Cette situation s’explique par la nature des opérations liées aux loyers externes. Difficilement prévisible, le budget en LFI 2019 a retenu une estimation trop prudente. 5 L’exécution 2018 a été retraitée des loyers budgétaires et des transferts en LFI.
 
 <!-- p. 26 -->
-<!-- entete-page: COUR DES COMPTES 26 -->
 
 #### C - Les emplois et les dépenses de personnel
 
@@ -593,7 +568,6 @@ Pour le programme 129, le plafond d’emplois s’élève à 2 944 ETPT, soit un
 [^6]: 6 « A compter de l'exercice 2019, le plafond des autorisations d'emplois prévu en loi de finances initiale, spécialisé par ministère, conformément à l'article 7 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, ne peut excéder de plus de 1 % la consommation d'emplois constatée dans la dernière loi de règlement, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus ». 7 24 emplois de la sous-direction du pilotage et des services déconcentrés ont fait l’objet d’un transfert en gestion vers le ministère de l’intérieur à compter du 1er mai 2019 pour un montant de 1 918 518 € de crédits de titre 2 afin de préparer la fusion, en PLF 2020, des programmes 333 et 307 ; 12 emplois (1 227 748 € à destination du programme 218 - Conduite et pilotage des politiques économiques et financières) ont également fait l’objet d’un transfert suite au remaniement ministériel du 16 octobre 2018, la prise en charge du cabinet du secrétariat d’État étant assurée par le ministère de l’action et des comptes publics.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 27 -->
 
 Pour l’année 2019, on observe une consommation de 2 802 ETPT (chiffre issu de CHORUS retraité pour le SGDSN), contre 2 763 ETPT en 2018. Celle-ci résulte d’un ensemble de mouvements dont principalement des transferts intervenus en cours de gestion et en PLF et de l’effet en 2019 du schéma d’emplois 2018 (+12 ETPT) et 2019 (+27 ETPT). Le schéma d’emplois réalisé s’élève à 25,3 ETP, soit une sous-exécution de 14,7 ETP. Elle s’explique par des vacances frictionnelles pour le SGDSN et un schéma d’emplois réalisé à -15,6 ETP pour la DINUM.
 
@@ -610,7 +584,6 @@ Ainsi en 2019, les effectifs représentent 1 957 ETPT pour un plafond d’emploi
 Le schéma d’emplois est de -10,8 ETP. Il est conforme aux dispositions de la LFI.
 
 <!-- p. 28 -->
-<!-- entete-page: COUR DES COMPTES 28 -->
 
 ##### 2 - La gestion des crédits de titre 2
 
@@ -643,7 +616,6 @@ Pour le programme 308, la consommation du titre 2 est passée de 42,3 M€ en 20
 Pour le programme 333, les dépenses de personnel se sont élevées à 178 M€ dont 49,9 M€ de CAS « Pensions », contre 177,6 M€ en 2018, soit un accroissement de 0,4 M€ (0,2 %).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 29 -->
 
 <!-- tableau id=p029-t177 pages=29 -->
 - **Titre** : Graphique n° 7 : évolution de la masse salariale de la mission hors CAS « Pensions »
@@ -664,7 +636,6 @@ En 2019, la consommation des crédits de fonctionnement est de 718,7 M€ en AE 
 À périmètre constant, entre 2018 et 2019, les dépenses de fonctionnement de la mission ont augmenté en CP (20,4 M€, soit un accroissement de 3 %) et augmenté s’agissant des AE (124,3 M€, soit une hausse de 21 %). Elles excèdent le montant alloué en LFI de 27,1 M€ en CP, soit 4 % de dépassement. Le programme 129 a consommé 305 M€ en AE et 312 M€ en CP à fin 2019. Il est principalement à l’origine de l’écart positif entre les CP consommés de la mission et ceux votés en LFI dès lors que la consommation sur le titre 3 a dépassé de 24 M€ en CP les crédits prévus en LFI. Celle-ci s’explique notamment par l’augmentation des crédits de fonds spéciaux (18,4 M€ en CP), une plus forte consommation de l’action n° 10 « Soutien » (11 M€) et les fonds de concours rendus disponibles pour le MILDECA et la DINUM.
 
 <!-- p. 30 -->
-<!-- entete-page: COUR DES COMPTES 30 -->
 
 <!-- tableau id=p030-t154 pages=30 -->
 - **Titre** : Tableau n° 3 : dépenses de fonctionnement
@@ -688,7 +659,6 @@ En 2019, la consommation des crédits d’intervention est de 86,1 M€ en AE et
 Concernant le programme 129, quasiment toutes les dépenses d’intervention de la mission sont des subventions accordées à des associations, des fondations ou des instituts de recherche. Elles intègrent, des dépenses d’indemnisation des victimes d’essais nucléaires (CIVEN) pour montant de 10,1 M€ en CP en 2019 (contre 8,9 M€ en 2018). Si la loi n° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique a modifié la méthodologie d’appréciation du droit à indemnisation des demandeurs, il semble que le volume annuel soit stabilisé dorénavant.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 31 -->
 
 <!-- tableau id=p031-t154 pages=31 -->
 - **Titre** : Tableau n° 4 : dépenses d’intervention
@@ -727,7 +697,6 @@ Pour le programme 333, les investissements se répartissent principalement entre
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: COUR DES COMPTES 32 -->
 
 ## IV - Les perspectives associées à la trajectoire budgétaire
 
@@ -762,7 +731,6 @@ Enfin, pour le programme 333, en 2019, les restes à payer s’élèvent à 532,
 [^8]: 8 Les restes à payer correspondent aux engagements juridiques souscrits sur l’exercice 2019 et les exercices passés qui n’ont pas été couverts par des paiements au 31 décembre 2019.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 33 -->
 
 #### B - La soutenabilité à long terme
 
@@ -783,7 +751,6 @@ Le programme 333 sortira de la mission en 2020.
 La LFI 2019 et son exécution ont respecté la norme de la dépense définie dans la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 (1,39 M€ hors CAS « Pensions » en 2019). L’objectif fixé en 2020, à savoir 1,4 M€ hors CAS « Pensions » (y compris le programme 133), est atteignable, surtout il n’apparaît plus adapté.
 
 <!-- p. 34 -->
-<!-- entete-page: COUR DES COMPTES 34 -->
 
 # Chapitre II
 
@@ -802,7 +769,6 @@ Seul le programme 129 finance des opérateurs. Aucun opérateur n’est rattach�
 Le secrétariat général de la défense et de la sécurité nationale (SGDSN) assure la tutelle de l’IHEDN et l’INHESJ. Deux opérateurs sont rattachés à la mission interministérielle de lutte contre la drogue et les conduites addictives (MILDECA) relevant de l’action n° 15 : le Centre interministériel de formation anti-drogue (CIFAD) et l’observatoire français des drogues et des toxicomanies (OFDT). Le CIFAD a été créé le 30 septembre 1992 en Martinique à Fort-de-France pour « combattre le trafic de drogue dans les Antilles, la Guyane et dans les Caraïbes avec le souci de former les hommes et de les conduire à une coopération internationale active dans ce domaine ». Groupement d’intérêt public (GIP) depuis 2003, le CIFAD est un organisme de formation et de coopération internationale participant à la lutte contre le trafic de stupéfiants à destination de la France et de l’Europe. L’OFDT est également un GIP qui a été créé en 1993. L’observation de l’OFDT porte sur les substances psychoactives licites et illicites. L'Ordre de la
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 35 -->
 
 Légion d'honneur, personne morale de droit public sui generis qui bénéficie de la qualité d'opérateur de l'État, est rattaché depuis le 1er janvier 2008 au programme 129. Il gère les ordres nationaux et les écoles de la Légion d’honneur.
 
@@ -830,7 +796,6 @@ Les opérateurs ont élaboré des indicateurs internes de suivi de la performanc
 Les subventions notifiées aux opérateurs sont nettes de la mise en réserve. Celle-ci fait l’objet d’un calcul de réduction pour chaque opérateur, conformément aux modalités décrites dans la circulaire annuelle de la direction du budget relative au cadre budgétaire et comptable des opérateurs de l’État et des établissements publics nationaux et selon la maquette du document de répartition initiale des crédits et des emplois. Les subventions pour charges de service public, versées aux opérateurs sur le titre 3, catégorie de dépense 32, se voient ainsi appliquer un taux de mise en réserve réduit par rapport au taux de mise en réserve applicable aux crédits hors titre 2. Le montant total versé en 2019 a été de 41,2 M€ (41,1 M€ en 2018).
 
 <!-- p. 36 -->
-<!-- entete-page: COUR DES COMPTES 36 -->
 
 S’agissant des opérateurs de la MILDECA, la subvention pour charges de service public de l’OFDT s’élevait en LFI 2019 à 2,8 M€. Pour le CIFAD, la subvention brute pour charges de service public était en LFI 2019 à 0,4 M€.
 
@@ -870,7 +835,6 @@ Entre 2017 et 2018, les dépenses de personnel ont stagné tandis que les dépen
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 37 -->
 
 Les emplois exécutés sont passés de 521,7 ETPT en 2018 à 528 ETPT en 2019, ce qui correspond à une sous-consommation importante du plafond d’emplois (-69 ETPT, soit 12 %). L’essentiel de cette sous-consommation provient des effectifs de l’OLH, dont le plafond d’emplois, de 405 ETPT en 2019, a été exécuté à 338 ETPT. L’IHEDN et l’INHESJ ont atteint leur plafond d’emplois à 165 ETPT lors de l’exercice 2019.
 
@@ -887,7 +851,6 @@ Le programme 129 a reçu des financements au titre des investissements d’aveni
 - le fonds n° 12-1-2-336 « Participation au projet VITAM » à destination du BOP DINUM, abondé par voie de reports de fonds de concours à hauteur de 2,6 M€ en AE et 4,9 M€ dont 2,7 M€ en AE et 3,7 M€ ont été consommés.
 
 <!-- p. 38 -->
-<!-- entete-page: COUR DES COMPTES 38 -->
 
 - le fonds n° 12-1-2-523 « Participation du FIPHFP » à destination des
 
@@ -904,7 +867,6 @@ Dans le projet annuel de performances (PAP) pour 2019, les trois objectifs les p
 Pour 2019, les objectifs et indicateurs principaux de la mission, retenus dans les documents budgétaires (projet annuel de performance, rapport annuel de performance), ne sont pas représentatifs de l’ensemble de la mission, ni en masse budgétaire, ni des trois programmes. Les trois indicateurs retenus ne recouvrent pas le champ des cinq priorités annoncées pour l’année 2019. Enfin, aucun lien n’est établi, pour l’ensemble de la mission, entre les crédits alloués lors de l’élaboration du budget et les résultats des indicateurs.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 39 -->
 
 #### B - L’analyse des indicateurs
 
@@ -919,7 +881,6 @@ Le dispositif de mesure de performance du programme 308 est très fourni et robu
 [^9]: 9 À ce titre, dans ses observations définitives relatives au contrôle de France stratégie du 16 février 2018, la Cour recommandait d’adopter deux nouveaux sous-indicateurs, l’un permettant de mesurer l’apport des travaux de France stratégie et de son réseau au processus de réformes et à la décision politique, l’autre permettant de mesurer le travail de concertation de France stratégie avec les partenaires sociaux et la société civile.
 
 <!-- p. 40 -->
-<!-- entete-page: COUR DES COMPTES 40 -->
 
 Le programme 333 est doté d'indicateurs de performance transversaux (fixés par la direction du budget) relatifs aux fonctions supports. Ceux-ci sont établis dans un objectif d'harmonisation des indicateurs dédiés au fonctionnement des services.
 
@@ -932,12 +893,10 @@ En outre, le secrétaire d’État chargé des relations avec le Parlement, en l
 Pour le second indicateur, les résultats en matière de transposition des directives européennes se sont sensiblement améliorés en 2018, avec un taux de déficit de transposition de 0,5 % contre 0,4 % en 2017. La transposition de 48 directives a ainsi pu être pu être achevée en 2018. 26 d’entre elles, soit 54 %, ont été transposées avant l’échéance, contre 42 %. 19 l’ont été avec moins de six mois de retard, soit 40 % contre 44 % en 2017. L’année 2018 a également permis d’achever la transposition de directives dont le délai de transposition était expiré depuis plus de six mois (4 % contre 6 % en 2017) et de plus d’un an (2 % contre 8 % en 2017). Plusieurs facteurs peuvent concourir aux retards de transposition constatés : les délais et dates d’achèvement des procédures législatives qui ne permettent pas toujours l’adoption, sur leur fondement, des actes réglementaires nécessaires à l’achèvement de la transposition, les délais des consultations obligatoires et facultatives, ou encore la complexité des textes à transposer.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 41 -->
 
 Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), le troisième indicateur relatif au SGDSN se décline en deux sous-indicateurs. Le premier rend compte de la maturité globale en sécurité des systèmes d’information de l’État, à travers une note de 0 à 5. Pour 2018, le résultat s’établit à 2,7/5, soit une valeur identique à celle de 2017. Le second sous-indicateur permet d’apprécier le niveau d’avancement des grands projets interministériels en matière de sécurité des systèmes d’information. Ce sous-indicateur progresse en 2019 pour s’établir à 90 % contre 89 % en 2017.
 
 <!-- p. 42 -->
-<!-- entete-page: COUR DES COMPTES 42 -->
 
 <!-- tableau id=p042-t154 pages=42 -->
 - **Titre** : Tableau n° 7 : résultats du programme 129
@@ -971,7 +930,6 @@ Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 43 -->
 
 <!-- tableau id=p043-t154 pages=43 -->
 - **Titre** : Tableau n° 8 : résultats du programme 308
@@ -1008,7 +966,6 @@ Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: COUR DES COMPTES 44 -->
 
 <!-- tableau id=p044-t154 pages=44 -->
 - **Titre** : Tableau n° 9 : Résultats du programme 333
@@ -1028,7 +985,6 @@ Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 45 -->
 
 ### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

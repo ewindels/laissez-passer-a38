@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances aux collectivités territoriales
 
@@ -102,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -113,7 +110,6 @@ Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 ÉQUILIBRE DU COMPTE ET RECETTES Mission Avances aux collectivités territoriales 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -137,7 +133,6 @@ Ce compte de concours financiers est composé de deux sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -155,7 +150,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Avances aux collectivités territoriales 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -179,7 +173,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -199,7 +192,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Avances aux collectivités territoriales 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -216,7 +208,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 832 -->
 
 # Avances aux collectivités et établissements publics, et à la Nouvelle- Calédonie
 
@@ -233,7 +224,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -244,7 +234,6 @@ Ce compte de concours financiers est composé de deux sections :
 ### Responsable du programme n° 832 : Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -293,7 +282,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -338,7 +326,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -356,7 +343,6 @@ Ce compte de concours financiers est composé de deux sections :
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -377,7 +363,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -402,7 +387,6 @@ Ce compte de concours financiers est composé de deux sections :
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -519,7 +503,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^41]: 41 900 001 41 900 001 0
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -530,7 +513,6 @@ Suite à la demande du Gouvernement de Polynésie française pour faire face à 
 Le Premier Ministre a demandé à ce qu’un abondement du compte d’avance des collectivités territoriales soit présenté dans le cadre de la loi de finance rectificative pour 2013 pour couvrir la dépense, les crédits initiaux en loi de finances (6 M€) étant insuffisants.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -569,7 +551,6 @@ En conséquence de cette décision, une ligne d’autorisation d’engagement et
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 25 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -610,7 +591,6 @@ Aucune avance n’a été octroyée au titre de l’année 2012. Aucune dépense
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -633,7 +613,6 @@ L’article 43 de la loi de finances rectificative pour 2013 dispose :
 Cet article entraîne annulation du titre de perception et permet de constater la perte définitive de recettes en loi de règlement du budget et d’approbation des comptes pour 2013.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 833 -->
 
 # Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
@@ -651,7 +630,6 @@ Cet article entraîne annulation du titre de perception et permet de constater l
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -672,7 +650,6 @@ Ce programme a pour finalité de garantir aux collectivités territoriales et à
 ### INDICATEUR 2.1 Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers)
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -715,7 +692,6 @@ Source des données : DGFiP / Enquête déclarative.
 Mode de calcul : Le ratio est égal au nombre d’opérations réalisées à la date prévue rapporté au nombre d’opérations totales.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR 2013 -->
 
 <!-- tableau id=p030-t053 pages=30 -->
 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers |
@@ -729,7 +705,6 @@ Mode de calcul : Le ratio est égal au nombre d’opérations réalisées à la 
 Dans le cadre d’une démarche de qualité vis-à-vis des départements, au regard des avances sur TICPE relatives à la compensation du transfert du RMI puis du RSA, l’objectif consiste à mettre à disposition les fonds de manière régulière. Par analogie avec la procédure des avances sur imposition, la mise à disposition des fonds est faite le 20 de chaque mois, sauf dans le cas où le 20 est un jour non ouvré, le versement étant alors effectué le premier jour ouvré suivant. L’article 46 de la loi de finances pour 2006 précise que cette part est versée mensuellement, à raison d’un douzième du droit à compensation du département. La régularisation annuelle fait l’objet d’un versement complémentaire, dès que le montant en est connu. La baisse constatée en 2012 (85,08 %) du taux de versement des avances aux collectivités sur la TICPE s’expliquait par les difficultés liées à la mise en œuvre du module comptable du progiciel CHORUS au 1er janvier 2012. En 2013, cet indicateur (91,25 %) a fortement progressé par rapport à 2012 et atteint un niveau supérieur à 2011 grâce à une meilleure maîtrise par les services des DDFIP/DRFIP du module comptable du progiciel CHORUS.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -768,7 +743,6 @@ Dans le cadre d’une démarche de qualité vis-à-vis des départements, au reg
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -799,7 +773,6 @@ Dans le cadre d’une démarche de qualité vis-à-vis des départements, au reg
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 33 -->
 
 <!-- tableau id=p033-t236 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -819,7 +792,6 @@ Dans le cadre d’une démarche de qualité vis-à-vis des départements, au reg
 (*) y.c. FDC et ADP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -840,7 +812,6 @@ Dans le cadre d’une démarche de qualité vis-à-vis des départements, au reg
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -869,7 +840,6 @@ Les crédits ouverts en loi de finances initiales sont votés en amont des donn�
 -la baisse de la prévision des émissions des impôts locaux (TH,TF) - l’augmentation des dépenses des impôts économiques. Cette annulation de crédits correspond à une régularisation des dépenses du programme 833.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -990,14 +960,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^556]: 556 460
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 37 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant de 556 460€ provient essentiellement de sous-exécutions par les services locaux de la DGFiP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1040,7 +1008,6 @@ Les crédits inscrits pour 2013 sur cette action constituent le support budgéta
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 39 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

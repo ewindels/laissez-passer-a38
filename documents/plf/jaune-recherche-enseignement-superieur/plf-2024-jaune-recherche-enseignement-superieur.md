@@ -260,7 +260,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Rapport sur les politiques nationales de recherche et de formations supérieures INTRODUCTION GENERALE PLF 2024 -->
 
 # INTRODUCTION GENERALE
 
@@ -295,7 +294,6 @@ La loi de programmation de la recherche prévoit un volume d’investissement sa
 Cette programmation permettra à l’Agence nationale de la recherche (ANR) de se hisser au niveau des meilleurs standards internationaux : les moyens annuels de l’ANR seront augmentés d’1 Md€ d’ici 2027 afin de lui permettre de porter à 30 % le taux de succès des appels à projets, contre 17 % en 2020, tout en revalorisant significativement l’abondement financier (ou « préciput ») qui revient aux établissements pour soutenir les laboratoires et les unités de recherche.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport sur les politiques nationales de recherche et de formations supérieures INTRODUCTION GENERALE PLF 2024 -->
 
 Au service de cette programmation ambitieuse, la LPR favorisera l’émergence d’une nouvelle génération de chercheurs et d’enseignants-chercheurs en rendant les métiers de la recherche plus attractifs. La loi de programmation de la recherche prévoit un mouvement sans précédent de revalorisations salariales au bénéfice de l’ensemble des personnels de la recherche et de l’enseignement supérieur. Entre 2021 et 2027, 2,5 Md€ seront notamment mobilisés pour la revalorisation des carrières de tous les personnels. Depuis 2021, plus aucun chargé de recherche ou maître de conférences nouvellement recruté ne peut être rémunéré en dessous de deux SMIC. Pour réagir face à la baisse continue du nombre de doctorants, la LPR prévoit pour la première fois une revalorisation progressive du seuil de rémunération de 30 % ainsi qu’une hausse de 20 % du nombre de contrats doctoraux financés dans tous les champs disciplinaires. Par ailleurs, les conditions de travail sont sécurisées par de nouveaux contrats pour les doctorants et post-doctorants et par la création d’un contrat à durée indéterminée de mission scientifique adapté aux projets de recherche de long terme dans le secteur public. La LPR institue aussi une nouvelle voie de recrutement pour les chercheurs et enseignants-chercheurs, les chaires de professeurs juniors, qui bénéficient d’un financement de 200 000
 
@@ -366,7 +364,6 @@ L’innovation est au cœur des transformations de l’économie, notamment en r
 [^1]: 1 Source : Cour des Comptes (2021), Les aides publiques à l’innovation des entreprises : des résultats encourageants, un dispositif à conforter, avril.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport sur les politiques nationales de recherche et de formations supérieures INTRODUCTION GENERALE PLF 2024 -->
 
 - des appels à projets compétitifs encourageant la mise en place de projets collaboratifs associant acteurs académiques (organismes, laboratoires) et acteurs industriels (start-up, PME, ETI et grands groupes) ;
 
@@ -435,7 +432,6 @@ niveau national interprofessionnel et multiprofessionnel. Cet examen garantit qu
 Devenir étudiant est une étape marquante d’un parcours. Elle a ainsi été identifiée lors du 7e comité interministériel de la transformation publique de mai 2023 comme l’un des cinq moments de vie devant faire l’objet de simplification et d’accompagnement renforcé de la part des pouvoirs publics. La large concertation menée en 2022 et poursuivie en 2023 a permis un dialogue territorial fécond autour des enjeux de vie étudiante.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport sur les politiques nationales de recherche et de formations supérieures INTRODUCTION GENERALE PLF 2024 -->
 
 En complément de la réforme des bourses, les étudiants boursiers sur critères sociaux continuent de bénéficier de l’exonération des droits d’inscription universitaires, de l’exonération de la CVEC et de la priorité dans l’attribution d’un logement étudiant. Par ailleurs, en réponse à l’accroissement de la précarité étudiante, renforcée par la crise sanitaire, le Gouvernement a multiplié, depuis début 2020, les dispositifs de soutien financier destinés à préserver le pouvoir d’achat des étudiants en agissant sur les principaux postes de dépenses. Il s’agit notamment du gel de l’indexation des loyers en résidence universitaire, du maintien de la tarification spéciale du repas dans un restaurant universitaire à 1 € pour l’ensemble des étudiants boursiers sur critères sociaux et les étudiants non boursiers attestant de difficultés financières graves constatées par les services sociaux des Crous (et 3,30 € pour les non boursiers) et des aides ponctuelles d’urgence pouvant être accordées par les Crous. Afin de lutter contre la précarité menstruelle, conformément aux annonces du Président de la République, des protections périodiques sont également distribuées gratuitement dans les résidences universitaires des Crous, et certains espaces de restauration, depuis septembre 2021. Par ailleurs, le réseau des œuvres est renforcé en moyens humains pour développer encore plus l’accompagnement social des étudiants, afin d’assurer un meilleur accès aux dispositifs et de lutter contre le non recours aux droits.
 
@@ -468,7 +464,6 @@ INTRODUCTION GENERALE
 Le MESR a engagé une politique de site cohérente, qui puisse répondre aux projets des acteurs afin de les accompagner dans le développement de leur autonomie : le Gouvernement a souhaité faciliter les regroupements en permettant aux établissements d’expérimenter de nouveaux modes d’organisation afin de mieux coordonner l’offre de formation et la recherche au travers de sites cohérents, de contribuer au rapprochement entre universités, établissements d’enseignement supérieur, écoles et organismes de recherche, et de les rendre ainsi plus visibles et attractifs au niveau international. Ainsi, les établissements expérimentaux qui ont émergé en vertu de l ’article 28 de l’ordonnance n° 2018-1128 prise en application de la loi « pour un État au service d’une société de confiance » ont été pour la première fois reconnus par les classements internationaux en 2020. Parmi les 100 meilleures universités mondiales, 5 établissements français, dont 4 établissements publics expérimentaux, ont été reconnus au meilleur niveau international dans les principaux classements généraux en 2021 (ARWU, Leiden, QS et THE). La politique de regroupement insufflée par le Gouvernement fait ainsi la preuve de sa pertinence en mettant enfin en valeur le potentiel scientifique de nos universités au premier plan international parmi les toutes premières au monde. La vague D (2019-2023) a ouvert une nouvelle phase de dialogue avec l’État, au cours de laquelle les évolutions majeures souhaitées par le Gouvernement ont été introduites afin de donner une impulsion nouvelle à la politique contractuelle et aux contrats de site qui en découlent. Cette vague a expérimenté la définition d’une trajectoire pluriannuelle dans un contrat rénové, plus resserré et stratégique. Cette démarche a désormais vocation à être conjuguée avec l’instauration d’un dialogue stratégique et de gestion annuel contrat d’objectifs, de moyens et de performance (COMP) trisannuel permettant de discuter, avec chaque établissement et regroupement concerné, des engagements et moyens réciproques associés. Les COMP sont élaborés et suivis dans le cadre d'un dialogue qui permet d'identifier des objectifs relatifs aux politiques publiques ministérielles prioritaires, des objectifs de pilotage et de gestion, et des objectifs relatifs à la stratégie de l'établissement. Ils se concentrent sur la définition et le suivi d'objectifs stratégiques partagés entre le ministère et l'établissement, en nombre restreint et dont l'atteinte est quantifiable par des indicateurs et des jalons annuels associés, matérialisant leur réalisation. Par cet exercice, il s’agit en fait de permettre aux établissements de renforcer leur autonomie en les responsabilisant. Expérimenté sur 17 établissements en 2023, le dispositif sera poursuivi sur 2024 et 2025. Sept universités ont été accompagnées dans la dévolution de leur parc immobilier. Cette démarche constitue un élément majeur de la stratégie immobilière pour les universités et, au-delà, une forme d’aboutissement de leur autonomie. Une nouvelle vague de dévolution a été initiée en 2022. Treize établissements se sont portés candidats suite à un appel à manifestation d’intérêt du MESR. À ce jour, la phase préalable à l’entrée dans le processus de dévolution est en cours. Elle consiste en des audits pré dévolution menés par l’inspection générale de l’éducation, des sports et de la recherche (IGéSR) qui ont pour objectif de s’assurer que les établissements candidats répondent aux prérequis nécessaires à un transfert en pleine propriété. Cette autonomie est enfin accompagnée par le ministère, que ce soit via les recteurs de région académique avec la mise en œuvre du dispositif ministériel « de suivi, d’alerte et d’accompagnement » ou par la direction générale de l’enseignement supérieur et de l’insertion professionnelle qui développe une véritable « offre de services » à destination des établissements (compétences, outils, savoir-faire, etc., directement mobilisables par les équipes de direction). Le ministère a également été conduit à revoir son organisation au niveau déconcentré afin d’améliorer son efficacité et la relation avec les établissements en transférant la compétence enseignement supérieur, recherche et innovation aux recteurs de région académique et en instituant sept nouveaux recteurs délégués pour l’enseignement supérieur, la recherche et l’innovation dans les plus grandes régions académiques. Dès 2021, cette mesure a pu se déployer pleinement sur les territoires dans le cadre du dialogue stratégique et de gestion mené en premier niveau par les recteurs et les recteurs délégués qui ont pu associer les délégués régionaux académiques à la recherche et à l'innovation (DRARI) dans l’exercice. Enfin, afin de favoriser l’ancrage territorial des universités et l’insertion du site universitaire dans l’environnement économique, social et culturel régional et local, la loi pour la programmation de la recherche introduit dans le contrat pluriannuel des établissements, un volet territorial. L’expérimentation de ce volet territorial pour les établissements en dialogue contractuel en 2021 des régions Auvergne-Rhône-Alpes et Occitanie, n’a pas permis d’aboutir à la rédaction d’un document tripartite. Le MESR a souhaité toutefois que les établissements qui tenaient leur dialogue contractuel en 2022 (Pays de la Loire, Normandie, Nouvelle-Aquitaine, Bretagne, Guyane et Antilles) déclinent ces volets territoriaux en fonction des spécificités de chaque territoire.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport sur les politiques nationales de recherche et de formations supérieures INTRODUCTION GENERALE PLF 2024 -->
 
 #### L’enseignement supérieur français ouvert sur l’Europe et l’international
 
@@ -485,7 +480,6 @@ INTRODUCTION GENERALE
 pour soutenir les établissements français investis dans les projets d’universités européennes. Le financement national, via France 2030, a représenté 17 M€ pour la vague 1 en 2019 et 12,4 M€ pour la vague 2 en 2020. L’engagement de 29,8 M€ pour la vague 3 (prolongation de la vague 1 et lancement de nouvelles alliances) a été avalisé. La 4e et dernière vague fera également l’objet d’un accompagnement financier national. Avec 50 établissements français aujourd’hui parties prenantes, dont 10 coordinations d’alliance, la France est ainsi l’un des pays européens les plus impliqués dans l’initiative des universités européennes. Ces résultats révèlent un fort enthousiasme des établissements d’enseignement supérieur français pour l’initiative « universités européennes », ainsi qu’une grande qualité et ambition de leurs propositions, et font de la France un des principaux contributeurs à ce nouvel outil de construction européenne. L’investissement du ministère en charge de l’enseignement supérieur permet de réaffirmer la priorité gouvernementale de développer un enseignement supérieur qui conjugue excellence et inclusion, formation et recherche. La France consacre un premier budget dans le cadre du troisième programme d'investissement d'avenir (PIA3), pour soutenir les établissements français investis dans les projets d’universités européennes. Malgré ses nombreux atouts (établissements prestigieux, qualité de la formation, excellence scientifique, rayonnement culturel, histoire prestigieuse, qualité de vie, etc.), le nombre d’étudiants en mobilité en France progresse moins vite que dans certains pays qui développent des stratégies d’attractivité offensives pour attirer davantage d’étudiants. Depuis 2018, la stratégie « Bienvenue en France » redéfinit la projection et l’attractivité française : simplification de la politique des visas, multiplication des formations en français langue étrangère et en anglais, démarche de labellisation de l’accueil des étudiants étrangers en France et campagne de communication mondiale. Doté de 10 M€, un fonds de soutien a permis de lancer ces actions dès 2019. Les frais de scolarité sont différenciés en France pour les étudiants extra-européens, afin de donner les moyens de cette politique. Dans le même temps, des exonérations totales ou partielles des droits d’inscription des étudiants étrangers seront accordées par les ambassades et les établissements. La stratégie « Bienvenue en France » doit permettre d’accroitre de manière très significative le nombre d’étudiants internationaux accueillis en France d’ici 2027. En parallèle, des moyens sont mobilisés pour accompagner le déploiement hors de France des campus et formations des universités et des écoles françaises. Il s’agit de construire, en partenariat avec les acteurs locaux, une offre française de formation supérieure à l’étranger, qui renforcera encore l’attractivité de l’enseignement supérieur français. Reconnues comme des institutions d’excellence à l’international, les « universités franco-x » permettent d’attirer l’élite des étudiants locaux ou des pays partenaires, voire ceux d’une région et de faire face à la massification des effectifs étudiants dans les pays concernés. Les universités françaises et campus à l’étranger constituent le dispositif le plus avancé de notre coopération universitaire et la forme visible de notre investissement à l’étranger dans un contexte de concurrence accru entre les pays pour valoriser leurs formations au-delà de leurs frontières. Elles s’insèrent dans la politique de développement de la francophonie et répondent au souhait du Président de la République (2017) de doubler le nombre d’étudiants accueillis dans des campus délocalisés en particulier sur le continent africain en 2022. Dans le contexte de la crise sanitaire actuelle, elles apparaissent comme le poste avancé de l’offre de formation française à l’étranger pour des étudiants empêchés d’effectuer une mobilité en France, en utilisant notamment leurs infrastructures pour développer des formations à distance encadrées localement (déclinaison à l’international de l’initiative française des campus connectés). Les universités « franco-x » sont soutenues académiquement et/ou financièrement par les partenaires universitaires français impliqués ou par l’État (envoi de professeurs, positionnement d’un expert technique international, financement par fonds d’amorçage notamment le fonds de solidarité pour les projets innovants- FSPI). Leur hétérogénéité est grande, tant dans les formules retenues (forme juridique, organisation administrative, importance numérique en nombre de professeurs ou d’étudiants) que dans le degré d’investissement financier et politique du Gouvernement français (accord intergouvernemental ou accord interuniversitaire notamment). Pour le continent africain, trois universités franco- x ont été créées ces dernières années dans la lignée du discours de Ouagadougou prononcé en 2017 par le Président de la République : le Campus franco-sénégalais (CFS), l’Université franco-tunisienne pour l’Afrique et la Méditerranée (UFTAM), en cours de refonte, et le hub franco-ivoirien pour l’éducation. Le MEAE a par ailleurs lancé le 15 avril 2022 un appel à projets pour la création d’un Campus franco-indien en Indopacifique dans le domaine des sciences de la vie pour la santé. Le budget global engagé est de 900 000 €. Quatre projets ont été sélectionnés en 2022 associant partenaires français et indiens. Cette initiative s’inscrit dans la stratégie indopacifique de la France. Elle a pour objectif principal de renforcer les relations institutionnelles avec l’Inde, un partenaire clef de l’espace indopacifique, autour de la thématique stratégique de la santé. C’est aussi la raison d’être d’un projet en gestation, celui du futur campus franco-australien tourné vers les questions relatives à la transition énergétique. Il devrait mobiliser par appel à projet les établissements français de l’ESR avec des partenaires australiens.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport sur les politiques nationales de recherche et de formations supérieures INTRODUCTION GENERALE PLF 2024 -->
 
 #### Faire de l’apprentissage un levier de transformation
 
@@ -536,7 +530,6 @@ insertion durable sur le marché de l’emploi, directe ou après une poursuite 
 Le 24 février 2022, les forces armées russes ont lancé une offensive aérienne, maritime et terrestre sur l’ensemble du territoire de l’Ukraine, transformant de vastes régions en des zones de conflit armé et forçant le déplacement de millions de civils. Face à cette situation sans précédent, le MESR et les acteurs de la recherche se sont mobilisés pour apporter rapidement des réponses. Dès le 28 février 2022, la circulaire relative à la situation internationale et aux consignes aux établissements d’enseignement supérieur et aux organismes de recherche, cosignée par la secrétaire générale du ministère (et du ministère de l’éducation nationale) et les deux directrices générales de la DGRI et de la DGESIP, a précisé les consignes applicables aux étudiants, personnels et chercheurs français présents en Ukraine, en Russie ou en Biélorussie, ainsi que les modalités de mise en œuvre du programme national d’accueil en urgence des scientifiques et des artistes en exil (PAUSE), géré par le Collège de France, pour l’accueil des scientifiques ukrainiens. Cette circulaire a également indiqué la suspension de toutes les nouvelles coopérations bilatérales avec la Russie, y compris les évènements scientifiques à venir, notamment ceux prévus dans le cadre de la présidence française de l’Union européenne. En outre, la conférence ministérielle de Marseille du 8 mars 2022 pour une approche globale de la recherche, de l’innovation et de l’enseignement supérieur, organisée par la présidence française du Conseil de l’Union européenne, a été l’occasion pour cette dernière d’inviter la Commission à soutenir une coordination des actions menées par les États membres en faveur des étudiants, chercheurs et universitaires dont la liberté est en péril. Issue de cette conférence, la Déclaration de Marseille relative à la coopération internationale en matière de recherche et d’innovation a réaffirmé les valeurs et principes communs aux États membres et à l’Union européenne, dont en premier lieu la liberté de la recherche scientifique. Le programme national d’accueil en urgence des scientifiques et des artistes en exil (PAUSE), géré par le Collège de France, a été mobilisé dès le début de la guerre pour assurer l’accueil des chercheurs ukrainiens en France. Le MESR a, à ce titre, financé le fonds spécial « solidarité Ukraine », qui apporte une aide financière forfaitaire pour couvrir les trois premiers mois du séjour d’un chercheur ukrainien et de sa famille. Dans le prolongement du dépôt d’une candidature à ce fonds d’urgence ou au programme PAUSE classique, PAUSE et l’ANR ont conjointement mis en place, sous l’égide du MESR, le programme PAUSE-ANR Ukraine, qui vise à assurer la poursuite d’une activité de recherche au sein d’un laboratoire français. Ce programme coordonné finance pour une durée de six à douze mois la participation d’un chercheur ukrainien à un projet de recherche en cours soutenu par l’ANR. Cette subvention prend en charge le salaire du chercheur et les frais de gestion liés à son intégration dans le laboratoire. Le programme est mis en œuvre en lien avec la National Research Foundation of Ukraine afin d’assurer, lorsque la situation le rendra possible, l’éventuel retour du chercheur en Ukraine et d’envisager la poursuite des collaborations. Une enveloppe de 4,5 M€ s’ajoutant au programme PAUSE classique a ainsi été mobilisée par le ministère et complétée par l’agence nationale pour la recherche (ANR) pour 1,8 M€ en 2022. L’effort est reconduit en 2023. Au total, 239 chercheurs ukrainiens ont été aidés jusqu’ici grâce à PAUSE. Un afflux de demandes en provenance de chercheurs russes est également apparu, de manière concomitante à celles des chercheurs ukrainiens. Leur nombre dépasse désormais celui des demandes ukrainiennes. Dès le début de la guerre, l’ANR a, par ailleurs, pris la décision de suspendre son partenariat avec la Russian Science Foundation, de ne pas participer aux actions de coopérations multilatérales impliquant des institutions russes ou biélorusses et de ne pas financer les projets de l’AAPG 2022 en cours associant des laboratoires russes ou biélorusses. Le programme Horizon Europe a également été mobilisé par la Commission européenne pour développer une politique spécifique de bourses à travers le programme Marie Sklodowzka Curie. Dans ce cadre, la France accueille 14 lauréats dont 3 doctorants et 11 chercheurs postdoctoraux. La durée de leurs bourses s’échelonne de 8 à 24 mois, avec des bourses de 24 mois pour la majorité d’entre eux. Le ministère de l'enseignement supérieur et de la recherche a par ailleurs apporté en 2023 un soutien de 200 000 € au Centre international pour les mathématiques en Ukraine (International Centre for Mathematics in Ukraine, ICMU). S’appuyant sur une forte tradition mathématique ukrainienne, la mission de ce centre est de soutenir la recherche de haut niveau en mathématiques, en mettant l’accent sur la formation des jeunes générations de scientifiques et le développement des mathématiques en Ukraine. Un des grands intérêts de ce projet est qu’il se positionne en Ukraine même, répondant ainsi pleinement à une des demandes de la partie ukrainienne de contribuer à la reconstruction du pays sur place, en évitant l’écueil du brain drain. La mission « Gillet »
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rapport sur les politiques nationales de recherche et de formations supérieures INTRODUCTION GENERALE PLF 2024 -->
 
 Pour permettre à la France de poursuivre son rôle de leader dans le paysage international de la recherche et de l’innovation, la ministre de l’enseignement supérieur et de la recherche a confié en janvier 2023 une mission à Philippe Gillet sur « les évolutions de l’écosystème national de la recherche et de l’innovation », pour répondre à deux objectifs clés : "mieux structurer et organiser le monde de la recherche et de l’innovation" et "simplifier la vie des chercheuses et des chercheurs".
 
@@ -567,7 +560,6 @@ Porter la contribution de l’ESR à la transition écologique : le plan Climat/
 -développer des compétences et des formations au service de la transition écologique ; - produire les connaissances et les innovations de rupture pour contribuer à la mise au point des solutions attendues au service de la transition ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport sur les politiques nationales de recherche et de formations supérieures INTRODUCTION GENERALE PLF 2024 -->
 
 -mobiliser l’expertise scientifique en faveur d’une transition écologique comprise, juste et pertinente ; - amplifier les interactions science/société au service de la transition écologique et du développement soutenable ; - réduire fortement l’empreinte carbone, énergétique et environnementale des opérateurs de l’ESR.
 
@@ -598,7 +590,6 @@ rendant visible leur engagement individuel, est destinée à favoriser la format
 Mais le principal levier transformant pour la réussite de la transition écologique de l’ESR qui est au centre du déploiement du plan Climat/Biodiversité repose sur la production, avant la fin de l’année 2024, d’un schéma directeur « développement durable-responsabilité sociétale et environnementale » (SD DD&RSE) par tous les opérateurs de l’ESR, soit 74 universités, 230 écoles et 15 ONR, placés sous la tutelle du MESR. Ces schémas directeurs ont vocation à traiter de la totalité des activités des établissements, de leur cœur de métier jusqu’aux fonctions supports, en incluant toutes les dimensions de leur mission. Du fait de leur dimension stratégique, leur contenu doit reposer sur les valeurs qui les fondent et sur l’engagement collectif de tous les personnels. Ils sont porteurs d’une vision et d’un projet au service de la transformation de l’institution, qui permet de l’inscrire dans la transition écologique qui doit mobiliser toutes les composantes de notre société, face au dérèglement climatique et à l’érosion de la biodiversité. Dans cette perspective, la dimension « responsabilité sociétale et environnementale » des actions relevant du schéma directeur s’inscrivent pleinement dans ses principes et attendus. Elle permet à chacun de se reconnaître dans la démarche dont le schéma doit être porteur en favorisant la mobilisation individuelle et collective au service de sa réalisation : l’enjeu est de faire de chacun un acteur de cette transformation, quel que soit son métier au sein de l’établissement, ou son statut, étudiant ou personnel, tout en donnant au projet un sens collectif qui mobilise les énergies de tous au bénéfice du bien commun. Leur élaboration repose sur l’autonomie d’initiative stratégique des établissements avec un accompagnement ministériel. Pour porter ces objectifs ambitieux et réussir leur déploiement, les dirigeants des établissements doivent disposer d’une autonomie d’action pleine et entière. En effet, cette démarche  relève de leur responsabilité et de leur engagement personnel pour incarner la construction collective de cette vision stratégique, pour éclairer l’avenir de chaque établissement, pour proposer la trajectoire de leur transformation par étapes pour y parvenir, pour imaginer les méthodes de travail innovantes afin de pouvoir entraîner tous les personnels dans cette démarche, quel que soit leur métier. Le ministère se doit d’accompagner les établissements, dans une approche collective d’apprentissage, et non prescriptive sur la méthode et le contenu, afin que chacun puisse jouer utilement son rôle. À cette fin, le ministère a mis en place un cadre d’animation politique et de partage d’expériences au niveau national, tout en mobilisant les outils existants du dialogue stratégique et de la contractualisation pour accompagner les établissements dans les phases d’élaboration puis de mise en œuvre de ces schémas directeurs. Élaborés de manière libre et autonome par les établissements s’agissant des objectifs qu’ils se donnent et des chantiers qu’ils programment pour y répondre, les schémas directeurs devront néanmoins comprendre des parties obligatoires, pour que chacun puisse apporter sa contribution attendue à la tenue des engagements pris par notre pays, dans le cadre des accords internationaux sur les ODD, le climat et la biodiversité, mais aussi à l’échelle de l’Union européenne dans le cadre du « pacte vert ». Ces composantes obligatoires concernent trois domaines :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport sur les politiques nationales de recherche et de formations supérieures INTRODUCTION GENERALE PLF 2024 -->
 
 - la décarbonation des activités avec la réduction ciblée de l’empreinte carbone des établissements ;
 
@@ -650,7 +641,6 @@ La mesure vise à préserver les capacités d’investissement en R&D des entrep
 -salariés d’une entreprise accueillis à temps partiel au sein d’un laboratoire de recherche (action 1) ; - salariés d’une entreprise s’engageant dans une formation doctorale réalisée à temps partiel dans un laboratoire de recherche (action 2) ; - jeunes diplômés de niveau master embauchés par un laboratoire de recherche et accueillis à temps partiel en entreprise (action 3) ; - jeunes docteurs embauchés par un laboratoire de recherche et accueillis à temps partiel en entreprise (action 4). La mesure couvre entre 50 % et 80 % du salaire des chercheurs concernés, selon le type de collaboration (avec un montant plafonné), en plus de fournir un forfait d'accompagnement de 15 k€ par chercheur et par an au laboratoire de recherche. Le soutien s’applique à la durée des projets de collaboration (36 mois pour l’action 2, entre 12 et 24 mois pour les autres actions) et est retiré par la suite. La mesure vise à soutenir 1 200 chercheurs au total et bénéficie d’une enveloppe globale de 180 M€ sur la durée du plan de relance. La révision à la baisse de la cible par rapport à l’objectif initial (2 000 personnels de R&D bénéficiaires) s’explique principalement par la reprise économique plus rapide que prévue et la prévision initiale très sécuritaire afin de faire face à la situation économique particulière durant la crise de la Covid-19. En effet, la cible initiale a été établie sur la base des prévisions des établissements de recherche établies à la fin 2020 alors que les entreprises étaient amenées à réduire leurs budgets de R&D pour préserver leur trésorerie et que les jeunes diplômés rencontraient des difficultés significatives à trouver un emploi dans des fonctions de R&D. Or, la mesure n’a été effective que courant mai 2021, compte tenu des délais nécessaires pour mettre un dispositif créé ex-nihilo pour contrer les effets de la crise. Il a été en effet nécessaire de (i) mobiliser l’ensemble des établissements de recherche du territoire ; (ii) mettre en œuvre des modalités souples de financement des établissements de recherche leur permettant de s’engager dans le montage de collaborations avec les entreprises en confiance ; (iii) mobiliser un opérateur de financement dédié et créer un outil de suivi spécifique ; (iv) définir un processus d’instruction des projets de collaboration pour garantir le respect des contraintes fixées dans le PNRR (notamment investissement non pérenne, respect de la réglementation européenne en matière d'aides d'État, territorialisation de la mesure, conformité à la politique de sécurité économique de la France). Compte-tenu du contexte de reprise économique courant 2021, de nombreux établissements de recherche ont été confrontés à la défection d’entreprises et/ou de jeunes diplômés qui avaient marqué leur intérêt à la fin de l’année 2020 et ont donc dû relancer des démarches de prospection qui n'ont pas toutes pu aboutir. Le dépôt de nouveaux projets de collaboration est clos depuis le 1er juin 2022 et les contrats de collaboration pouvaient être signés jusqu’au 30 septembre 2022, pour une prise de fonction des personnels de recherche au plus tard le 1er octobre 2022. À date, 104 opérateurs de recherche ont mis en place 1 141 conventions de collaborations avec 836 entreprises bénéficiant à 1 378 personnels de R&D. Le financement alloué s’élève à 146,6 M€. Plus de 70 % des personnels bénéficiaires sont des jeunes diplômés, titulaires d’un master (action 3) ou d’un doctorat (action 4). Les personnels de de R&D bénéficiaires sont répartis sur l’ensemble du territoire national (y compris dans les régions ultra-marines). Selon le critère de localisation de l’entreprise, les cinq régions qui concentrent le plus grand nombre de personnels bénéficiaires sont l’Île-de-France (28 %), Auvergne-Rhône-Alpes (15 %), Occitanie (14 %), Nouvelle-Aquitaine (9 %) et Bretagne (7 %). Les 104 structures de recherche bénéficiaires comprennent 16 organismes nationaux de recherche ou établissements de périmètre national, 46 universités, 35 écoles et 7 autres établissements. 75 % des entreprises bénéficiaires sont des micro-entreprises ou des PME.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rapport sur les politiques nationales de recherche et de formations supérieures INTRODUCTION GENERALE PLF 2024 -->
 
 #### Lieu préfigurateur de PariSanté Campus
 
@@ -693,14 +683,12 @@ Dans la continuité de cette mesure, deux appels à projet « résilience gaz »
 1 057 M€ d’AE ont été affectées ou engagées pour 813 projets portant sur les établissements d’enseignement supérieur et le réseau des œuvres universitaires. Les CP sont consommés au fur et à mesure de l’avancement des travaux. Au 31 décembre 2022, 624 M€ de CP ont été consommés (dont 192,9 M€ en 2021 et 431,1 M€ en 2022).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 # PREMIÈRE PARTIE
 
 ## Les principales orientations et priorités de la politique de recherche et d’enseignement supérieur
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 31 -->
 
 ## 1. Les stratégies nationales d’enseignement supérieur et de recherche et la transformation de l’action publique
 
@@ -739,7 +727,6 @@ Ainsi, les enjeux de société identifiés par le Gouvernement font généraleme
 Recherches (PPR) du troisième PIA (PIA 3) et les 43 Programmes et Équipements Prioritaires de Recherche (PEPR) du plan France 2030 (quatrième PIA). Ces actions sont alors décidées par le Premier ministre, instruites par le MESR, financées par le SGPI, opérées par l’ANR et pilotées par un ou plusieurs organismes nationaux de recherche missionnés (éventuellement en copilotage avec une université dans certains cas) qui assurent de la sorte la coordination nationale entre les acteurs scientifiques et l’articulation entre cette action et les orientations scientifiques des opérateurs.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Enfin, les infrastructures de recherche sont des instruments décisifs, au croisement d’enjeux majeurs de politiques scientifique, économique, européenne et internationale, particulièrement en termes de rayonnement scientifique et de création de richesses économiques. Le suivi stratégique et budgétaire des très grandes infrastructures de recherche (IR*) et des organisations scientifiques internationales (OSI) au niveau ministériel doit veiller au maintien des positions françaises au sein des grands projets européens et internationaux de recherche, sans affaiblir pour autant le soutien aux installations nationales qui restent le premier point d’accès de nos chercheurs.
 
@@ -806,7 +793,6 @@ o Revalorisation du doctorat à travers une meilleure reconnaissance (reconnaiss
 du diplôme dans les conventions collectives, usage du titre de docteur, suivi des docteurs) et une rémunération plus attractive (augmentation de 20 % du nombre de contrats doctoraux financés par le MESR et augmentation de 30 % du seuil de rémunération des contrats doctoraux, augmentation de 50 % du nombre de conventions CIFRE d’ici 2027) ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 33 -->
 
 -Meilleure organisation de la recherche
 
@@ -847,7 +833,6 @@ fondations partenariales, formation tout au long de la vie, etc.).
 Un rapport d’exécution a été transmis au Parlement chaque année, conformément au III de l’article 2 de la LPR qui dispose que « le Gouvernement présente chaque année au Parlement préalablement au débat d’orientation des finances publiques, un rapport sur l’exécution [de l’article 2, i.e. sur la mise en œuvre de la trajectoire financière au sein des lois de finances successives] en vue, le cas échéant, de l’actualisation de cette programmation ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ### 1.2. Les grands chantiers
 
@@ -882,7 +867,6 @@ publique-privée sont financées par les instruments des programmes d’investis
 L’existence de ces différents guichets, la non fongibilité des fonds et des différences de modalités de fonctionnement des appels à projets permettent de proposer ou de soutenir plusieurs stratégies ou orientations dans la programmation, le financement et l’évaluation des projets, et nécessitent une importante coordination interministérielle. Une centralisation et une coordination accrue entre les acteurs stratégiques commanditaires des appels à projets, et au niveau des opérateurs, pourraient favoriser le continuum de recherche entre l’enrichissement du socle de connaissance et la traduction en innovation clinique, sociale, ou industrielle.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 35 -->
 
 Les instruments de financement institutionnels pilotés par les ministères dans le secteur de la biologie/santé sont ainsi multiples :
 
@@ -931,7 +915,6 @@ L’ensemble des appels à projets de recherche en santé a fait l’objet d’u
 #### des thématiques hors santé : https://www.appelsprojetsrecherche.fr/.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Focus sur les actions phares du domaine avec un rôle majeur du MESR :
 
@@ -1004,7 +987,6 @@ Commission européenne, ont permis de financer 61 projets sur 304 soumis, soit u
 20 % impliquant 17,9 M€ de l’ANR.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 37 -->
 
 - Actions thématiques en santé du programme d’investissements d’avenir (PIA) et plan innovation santé 2030
 
@@ -1057,7 +1039,6 @@ Le plan innovation santé 2030 inclut trois stratégies d’accélération en sa
 L’Agence Innovation en Santé, mesure phare du plan innovation santé 2030, a été mise en place fin 2022 pour piloter, en lien avec les ministères et opérateurs concernés, la mise en œuvre du volet santé France 2030. Cette agence coordonne les travaux sur la prospective en santé pour caractériser les besoins à venir du système de santé et anticipera leurs impacts sur le système de prévention et de soin.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Les quatre missions suivantes seront particulièrement clés :
 
@@ -1102,7 +1083,6 @@ Gouvernement. À partir de 2018-2020 des moyens spécifiques pour la recherche o
 d’offres concurrentiels, une véritable structuration et amplification de ce champ de recherche jusque-là assez hétérogène et éparpillé.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 39 -->
 
 En 2023, le renouvellement de la feuille de route est l’enjeu principal sur ce sujet.
 
@@ -1147,7 +1127,6 @@ Enfin la recherche sur les maladies rares bénéficie d’un soutien indirect ma
 Une évaluation du PNMR3 va être réalisée par le HCSP et l’HCERES, dont les conclusions seront utiles pour la rédaction d’un éventuel PNMR4.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 - Plan France médecine génomique 2025 (PFMG 2025)
 
@@ -1174,7 +1153,6 @@ De multiples autres plans ou stratégies en santé sont proposés par le MSP. À
 En support de ces priorités gouvernementales, les outils PPR et PEPR ont été développés, ils sont maintenant incorporés dans les actions France 2030. Pour compléter les PEPR dirigés, un AAP pour des PEPR exploratoires a été lancé et géré par l’ANR. Sur les deux premières vagues, un seul PEPR dans le secteur santé a été sélectionné. Ce PEPR, PROPSY, porte sur la santé mentale et est en cours de déploiement. 3 autres sont en cours d’évaluation en troisième vague.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 41 -->
 
 #### 1.2.1.2. La stratégie de lutte contre le cancer et la recherche sur les cancers pédiatriques
 
@@ -1217,7 +1195,6 @@ La recherche en cancérologie respectera ainsi les meilleurs standards internati
 Les appels à projets de recherche fondamentale en biologie du cancer, en sciences humaines et sociales, en recherche translationnelle, clinique et interventionnelle sur le cancer sont et continueront à être libellés de façon à mobiliser la communauté de recherche la plus large possible en évitant des sujets trop ciblés ; ils seront bien sûr ouverts à la cancérologie pédiatrique sur tous les thèmes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 L’INCa pourra aussi lancer de nouveaux AAP thématiques ciblant spécifiquement les trois axes de la stratégie décennale de lutte contre le cancer à hauteur de 52,9 M€ sur 5 ans.
 
@@ -1274,7 +1251,6 @@ En 2021 cette dotation spécifique a permis de lancer deux appels à projets inn
 -un appel à projets « high risk – high gain de recherche en cancérologie pédiatrique » avec pour objectifs de soutenir des projets de recherche très innovants et audacieux permettant d’ouvrir de nouvelles pistes originales et de produire des avancées concrètes en pédiatrie : 7 projets d’une durée de 24 mois ont été retenus pour un budget total de 1,3 M€ avec un taux de succès de 47 % ; - un appel à projets sur les apports des approches interdisciplinaires en cancérologie pédiatrique. Cet appel à projets a permis de financer 5 projets pour un montant total de 2,95 M€ avec un taux de succès de 63 %.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 43 -->
 
 Le reliquat des crédits alloués à cet AAP disponibles après la sélection de ces 12 projets répondant aux critères qualitratifs de sélection, soit 750 k€ de crédits 2021, a permis d’abonder les appels à projets en cancérologie pédiatrique de 2022 :
 
@@ -1291,14 +1267,12 @@ Ces mesures ont été lancées à l’automne 2022, les résultats devraient êt
 Les satellites et plus largement l’ensemble des moyens spatiaux servent quotidiennement pour nous localiser, communiquer ou scruter notre planète, assurant des services essentiels, de notre sécurité à nos loisirs. Ils répondent également à des aspirations de connaissance et de compréhension de notre Terre et de l'Univers, nous permettant de lutter plus efficacement contre le changement climatique. Pour cela, la maîtrise d’une capacité autonome de lancement de ces satellites est cruciale. Le programme « Recherche spatiale » (programme 193) a donc pour finalité d’assurer à la France et à l’Europe la maîtrise des technologies et des systèmes spatiaux nécessaires pour faire face aux défis de recherche scientifique, de sécurité, de développement économique, d’aménagement du territoire ou encore d’environnement et de numérisation qui se posent ou qui sont susceptibles de se poser à elles. Depuis 2020, le programme 193 relève du ministère chargé de l’économie (depuis mai 2022, du ministère de l’économie, des finances et de la souveraineté industrielle et numérique - MEFSIN) mais il reste inscrit dans la loi de programmation de la recherche, garantissant ainsi une trajectoire ambitieuse au secteur spatial français avec un cadre budgétaire permettant une hausse de 1,5 Md€ (en cumulé) entre 2021 et 2030. Après avoir été fragilisé par la crise sanitaire (arrêt partiel ou total des activités de production, baisse de productivité liée aux mesures sanitaires, décalage ou annulation de commandes sur les marchés commerciaux ou institutionnels étrangers, arrêt des lancements depuis la Guyane pendant le confinement), le secteur spatial est fortement impacté par la crise en Ukraine tant au niveau des lanceurs (arrêt des lancements Soyouz depuis Kourou nécessitant notamment de replanifier le lancement de 4  satellites Galileo et d’un satellite d’observation militaire français, qui devaient être lancés en 2024) que des systèmes orbitaux (replanification des lancements des missions scientifiques Euclid – lancée à bord de Falcon 9 le 1er juillet 2023 - et EarthCare, reconfiguration de la mission Exomars, propulsion électrique des satellites, etc.). Parallèlement, ces crises ont mis en évidence la nécessité de disposer d’infrastructures spatiales souveraines, compétitives et résilientes : l’omniprésence de l’imagerie par satellite au début du conflit ukrainien, la fourniture de terminaux sols Starlink par l’entreprise SpaceX à l’Ukraine ou encore les cyber-attaques sur des systèmes de satellites de télécommunications, démontrent tout l’intérêt de la maîtrise de ces technologies par la France et l’Europe. Les financements du programme 193 abondent trois organismes : la majorité de la subvention de son principal opérateur, le Centre national d’études spatiales (CNES), pour ses activités nationales et bilatérales, la contribution française à l’Agence spatiale européenne (ESA) qui transite par le CNES, et la contribution française à l'organisation européenne pour l'exploitation des satellites météorologiques (Eumetsat) via Météo-France. Le programme 193 s’articule autour de 3 objectifs :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -intensifier le rayonnement international et parfaire l'intégration européenne de la recherche spatiale française ; - garantir à la France la maîtrise des technologies spatiales et un accès à l'espace autonome, compétitif et fiable ; - intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société. La stratégie du programme « Recherche spatiale » est proposée et mise en œuvre pour l’essentiel par son opérateur principal, le Centre national d’études spatiales (CNES) pour lequel un nouveau contrat pluriannuel d’objectifs et de performance État-CNES (COP) a été signé début 2022. Ce COP vise à repositionner le CNES dans un environnement spatial en forte évolution autour de 4 principes directeurs :
 
 1) utiliser toutes les potentialités du secteur spatial comme vecteur de croissance économique, de compétitivité industrielle et de développement d’un nouvel écosystème ; 2) maintenir et développer l’autonomie stratégique de la France et de l’Europe ; 3) maintenir l’excellence scientifique du secteur spatial français et amplifier son rayonnement ; 4) être à l’avant-garde du développement durable du spatial. Grâce à une transformation des modalités d’intervention du CNES, le COP lui permet de se saisir des opportunités d’une filière industrielle de plus en plus mature tout en confortant le CNES dans ses activités à plus forte valeur ajoutée. Une vingtaine d’indicateurs permettront de suivre les engagements du CNES. Ils concernent entre autre l’efficience de l’opérateur, le soutien aux PME et startups ou encore le financement de la préparation du futur. Les enjeux liés à l’enseignement supérieur et la recherche seront principalement suivis au travers de 3 indicateurs et de 3 actions portant sur la valorisation des actions de soutien du CNES à la communauté scientifique pour la recherche spatiale (en particulier l’action proposant de mener des premières scientifiques pendant la période du COP) ainsi que sur la diffusion de la culture scientifique vers la jeunesse. Le soutien à l’excellence scientifique implique d’abord de répondre aux besoins de la communauté scientifique, prolongés par les nouveaux enjeux liés à l’exploration et au vol habité dans les prochaines années. Pour cela, il est notamment prévu d’accentuer les dynamiques partenariales au niveau scientifique, institutionnel et industriel et d’élaborer une politique de la donnée scientifique, en particulier pour les données spatiales. Le CNES est unanimement reconnu par ses partenaires comme une agence spatiale de rang mondial. Il anime par ailleurs une filière spatiale française qui s’appuie sur des entreprises industrielles de pointe (start-ups, PME, ETI, grands groupes) et un écosystème de recherche et de formation (laboratoires, établissements d’enseignement supérieur, centres spatiaux universitaires,  etc.) qui ont su maintenir une place de premier plan au niveau européen voire mondial grâce à un effort constant et important de recherche et d’innovation, ainsi qu’à l’ouverture à de nouvelles perspectives de marché. L’ensemble des acteurs publics et privés de la filière spatiale française contribuent au Comité de concertation État-Industrie sur l’Espace (COSPACE) qui a participé à l’élaboration du plan de relance (365 M€) mis en œuvre entre 2021 et 2022 par le CNES en tant qu’opérateur unique. Le COSPACE alimente également la feuille de route du volet spatial de France 2030 co-présidé par le MEFSIN, le MESR et le MinArm. Doté de 1,5 Md€, ce plan d’investissement vise à préparer l’avenir de la filière en orientant les investissements sur des systèmes et applications présentant les plus fortes perspectives de retombées, tant sociétales qu’économiques. Une plus forte prise de risque et davantage d’incitativité sont recherchées, avec l’objectif que deux-tiers des crédits bénéficient à des acteurs émergents. La recherche est pleinement associée, une cible de 10 % de l’enveloppe globale devant bénéficier aux organismes de recherche ayant été fixée dans le cadre de projets portés par des acteurs économiques. Le volet spatial de France 2030 s’articule autour de trois axes : les projets de constellations européens ou nationaux, le développement de micro-lanceurs et les infrastructures associées, le développement des nouveaux marchés et usages du secteur spatial. Le CNES et Bpifrance sont les deux opérateurs en charge des appels à projets (subventions) et appels d’offres (commande publique) lancés sur les différentes thématiques de la feuille de route spatiale de France 2030. De nombreux appels à projets (microlanceurs, surveillance de l’espace, services en orbite, constellations) et appels d’offres (dispenseur motorisé, surveillance de l’espace, service en orbite, hydrologie, etc.) ont d’ores et déjà été publiés. Plus de 150 M€ étaient engagés mi 2023. La filière spatiale française, industriels et laboratoires de recherche, est également impliquée dans de nombreuses missions scientifiques, d’exploration ou d’observation de la Terre menées dans le cadre de coopérations bilatérales. On peut notamment citer l’Allemagne (projet Merlin de mesure du méthane dont le lancement est prévu en 2024), la Chine (SVOM dédié à l’étude des sursauts gamma qui doit être lancé en 2024 et satellite CFOSAT pour le suivi des vents et des vagues à la surface des océans lancé fin 2018), les États-Unis (signature en 2022 des accords Artemis portant sur l’exploration lunaire, mission SWOT de topographie des surfaces d’eau lancée fin 2022), l’Inde (mission TRISHNA dédiée au suivi de l’évapo-transpiration de la végétation en cours de développement), le Royaume-Uni (mission Microcarb pour la mesure des gaz à effet de serre dont le lancement est prévu en 2025) ou encore le Japon (Martian Moons Exploration (MMX) pour un lancement vers 2026). Au-delà des activités menées au niveau national ou en coopération bilatérale avec des partenaires étrangers, le CNES représente la France au Conseil de l’ESA. La contribution financière française à l’ESA, qui transite par le CNES, correspond à des thématiques globales (programmes scientifiques obligatoires, accès à l’espace, télécommunications, observation de la Terre, navigation, etc.) définies dans le cadre d’une programmation pluriannuelle à l’occasion des Conseils de l’ESA tenus au niveau ministériel. C’est dans ce cadre en particulier qu’ont été développés les lanceurs européens Ariane et Vega, assurant à l’Europe une autonomie d’accès à l’espace. Le dernier Conseil ministériel de l’ESA (CMIN22) s’est tenu à Paris en novembre 2022. Avec une enveloppe de près de 17 Md€, un record, l’Europe a démontré qu’elle prenait la mesure des enjeux stratégiques des activités spatiales, tout un maintenant un niveau d’ambition élevé sur les programmes scientifiques de l’ESA. C’est ainsi que le niveau de financement du programme scientifique obligatoire a été adopté à près de 3,2 Md€, tandis que les programmes optionnels (lanceurs, télécommunications, observation de la Terre, exploration notamment) sont en forte hausse. La France, deuxième contributeur de cette CMIN avec 3,2 Md€ de souscription, a mis en œuvre ses priorités, en particulier sur les lanceurs (préparation du vol inaugural d’Ariane 6, augmentation de la performance A6 et préparation du futur), l’observation de la Terre (souscription en hausse de près de 50 % par rapport à la CMIN 2019, avec un effort important sur les futurs programmes scientifiques, notamment pour l’étude du climat), les télécommunications (la France s’est positionnée en principal contributeur du programme ESA de contribution au projet de l’UE de constellation de connectivité IRIS²) l’exploration (deux astronautes français sélectionnés, et fort positionnement de l’industrie française dans le Gateway lunaire), ou encore la navigation (premier contributeur au programme de positionnement précis en orbite basse LEO PNT). Enfin, en réponse à la demande du Président de la République lors du sommet spatial organisé à Toulouse en février 2022, le groupe consultatif de haut niveau mis en place par l’ESA afin de réfléchir aux ambitions européennes dans les domaines de l’exploration robotique et du vol habité a présenté ses recommandations au conseil de l’ESA au printemps 2023. Il a notamment proposé la mise en place d’un très ambitieux programme européen visant à acquérir une autonomie de transport de fret et d’équipage vers et sur la Lune. Ce point devrait figurer à l’ordre du jour d’un nouveau sommet spatial prévu en novembre 2023 en Espagne, en vue le cas échéant de décisions financières et programmatiques à la prochaine conférence ministérielle de l’ESA en 2025. L’agenda de ce sommet demeure toutefois à valider tant au niveau ESA qu’au niveau UE ; il porterait, outre l’exploration, sur les enjeux climatiques, le space traffic management et les lanceurs.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Au-delà des programmes de l’ESA, l’Union européenne s’est dotée depuis le traité de Lisbonne sur le fonctionnement de l’Union européenne (TFUE) de compétences en matière spatiale. Ainsi la stratégie spatiale française en Europe est définie en cohérence avec les résolutions prises par les ministres européens lors des Conseils compétitivité en configuration espace. La stratégie spatiale de l’UE s’est concrétisée par la mise en place d’un Règlement Espace de l’UE signé en 2021 et d’une nouvelle agence spatiale de l’UE (EUSPA). Regroupés au sein d’un même programme spatial doté d’un budget de 14,8 Md€ dans le nouveau cadre financier pluriannuel de l’UE couvrant la période 2021-2027, l’UE finance les programmes phares que sont aujourd’hui Copernicus (observation de la Terre), Galileo/EGNOS (navigation par satellite), auxquels ont été ajoutés Govsatcom (mise en commun de capacités nationales de communications spatiales sécurisées) et la surveillance de l’espace (SSA). La présidence française de l’Union européenne a permis d’adopter d’importantes conclusions sur le programme Copernicus à l’horizon 2035 ainsi que sur une approche de l’UE pour la gestion du trafic spatial. Elle a en outre rendu possible l’adoption du règlement pour un programme de constellation de connectivité sécurisée début 2023. Des activités de R&D spatiale sont également incluses dans le programme cadre de recherche « Horizon Europe » (1,75 Md€ pour la partie « espace » qui est intégrée dans le cluster 4 – numérique, industrie et espace). Ces activités comprennent pour partie des actions de recherche et innovation au bénéfice de l’ensemble des composantes du programme spatial afin de préparer les générations futures (EGNSS, Copernicus, etc.). Une autre partie est dédiée au soutien de la compétitivité de l’industrie spatiale européenne (télécommunications, observation de la Terre, nouveaux services en orbite et accès à l’espace / lanceurs). Les autres activités concernent les sciences spatiales, les technologies critiques pour la non-dépendance européenne et le soutien aux PME et start-ups (Cassini). Enfin, le programme 193 finance la contribution française à l’Organisation européenne pour l’exploitation des satellites météorologiques (Eumetsat), qui développe et opère une flotte de satellites météorologiques européens en orbite géostationnaire (Meteosat) et en orbite polaire (Metop et EPS), les exploite et en diffuse les résultats auprès des services météorologiques nationaux (Météo-France pour la France). Les satellites de nouvelle génération de ces deux programmes Meteosat Third Generation (MTG) et Meteorological Operational Satellite - Second Generation (METOP-SG) sont actuellement en développement (le satellite MTG-1 ayant été lancé fin 2022). Eumetsat envisage de faire évoluer ses infrastructures d’observation dans le cadre de sa stratégie « Destination 2030 ». Ces nouvelles missions sont proposées comme des extensions des programmes obligatoires MTG et EPS-SG conduits en partenariat avec l’ESA. Il s’agit notamment de la mission DWL (Doppler Wind Lidar), AWS (Arctic Weather Satellite) ou encore d’une nouvelle mission d’altimétrie dans le cadre de l’évolution de Copernicus. Les techniques spatiales étant fortement duales, la coopération avec le ministère des armées est particulièrement importante : le CNES bénéficie ainsi en 2022, via le programme 191 « Recherche duale », de 127,7 M€ de crédits dédiés à la recherche duale.
 
@@ -1311,7 +1285,6 @@ Au niveau international, l’IPCC (International Panel for Climate Change) ou GI
 1) évolution du climat ; 2) adaptation au changement climatique ; 3) réduction des effets du changement climatique. Valérie Masson-Delmotte (CEA) a été responsable, dans le cadre de ses fonctions de coprésidente du groupe 1 du GIEC, de l’évaluation des aspects scientifiques du système climatique et de l’évolution du climat. Le sixième cycle d’évaluation s’est terminé en mars 2023 par l’approbation par les États membres du Giec d’un rapport de synthèse afférent au sixième rapport d’évaluation. Les travaux du 6e cycle ont abouti à la publication de trois rapports: les bases de la science physique (2021), impacts, adaptation et vulnérabilité (février 2022), atténuation du changement climatique (avril 2022). Depuis le 25 juillet 2023, le Britannique Jim Skea, professeur à l’Imperial College London, a été élu président du GIEC et dirigera le 7e cycle d’évaluation qui devrait s’achever en 2028. Robert Vautard (IPSL) a été élu co-président du groupe de travail 1, succédant à Valérie Masson-Delmotte. Il co-préside ce groupe avec Xiaoye Zhang de l’Académie chinoise des sciences météorologiques. Robert Vautard sera membre du nouveau bureau du GIEC et de son comité exécutif.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 47 -->
 
 Les organismes IRD, CIRAD, INRAE et CEA, se sont particulièrement mobilisés dans la conférence internationale One Forest Summit, organisée par le Gouvernement, autour de l’impact des grands bassins forestiers dans le climat. Les équipes se mobilisent dans des projets de recherche internationaux en Afrique (soutien MESR : 1,2 M€ en 2023) dont les objectifs sont de : comprendre le carbone forestier et la biodiversité sur le terrain à l'échelle du paysage ; établir un bilan carbone des forêts tropicales aux plus grandes échelles ; développer la télédétection et l’IA jusqu'à l'arbre ; développer et intégrer des produits avancés de cartographie et de suivi des forêts et des zones humides dans les systèmes nationaux, régionaux et internationaux ; et renforcer localement les capacités et la formation, ainsi que la science citoyenne. Au niveau européen, et dans le cadre de Horizon Europe, plusieurs nouveaux partenariats et missions ont été lancés, dont le partenariat Sustainable Blue Economy, qui vise notamment à développer les jumeaux numériques de l’Océan, ou la Mission Régénérer notre océan et nos eaux qui vise l'étude, la restauration et la protection des eaux européennes d'ici 2030 dans un contexte notamment de changement climatique. Au niveau national, l’appel à projets générique de l’ANR (AAPG) est fortement orienté vers l’étude du changement climatique et de ses impacts, la transition des socio-écosystèmes, leur adaptation et leur durabilité :
 
@@ -1320,7 +1293,6 @@ Les organismes IRD, CIRAD, INRAE et CEA, se sont particulièrement mobilisés da
 -le PPR « Océan et Climat : un océan de solutions » (40 M€, PIA3) qui propose notamment d’améliorer la prévision de la réponse de l’océan au changement climatique et de proposer des scénarios d’adaptation (voir paragraphe 3c) ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -le PPR Outre-mer, dont le responsable de programme est l’IRD, doté de 15 M€ et qui porte sur les enjeux environnementaux spécifiques aux Outre-mer, impactés notamment par le changement climatique. Parmi les Programmes et équipements prioritaires de recherche exploratoires (PEPR) rassemblant les meilleures équipes de recherche à l’échelle nationale, citons :
 
@@ -1335,7 +1307,6 @@ Les organismes IRD, CIRAD, INRAE et CEA, se sont particulièrement mobilisés da
 - Le plan Climat-biodiversité et transition écologique du MESR, piloté par le haut fonctionnaire au développement durable, a été publié et transmis aux opérateurs en février 2023. Ce plan prévoit 5 grands axes et inclut des volets : sensibilisation et formation aux enjeux écologiques, acquisition de connaissances et innovations de rupture, mobilisation de l’expertise scientifique en appui aux politiques publiques, partage des avancées scientifiques pour conforter un dialogue science et société, engagement dans la transition bas carbone. Les opérateurs doivent introduire dans leurs contrats d’objectifs, de moyens et de performance (COMP) avec l’État un volet dédié aux enjeux environnementaux et climatiques assorti de jalons et indicateurs : diminution des gaz à effet de serre, réduction de la consommation d’énergie, production d’un schéma directeur développement durable et responsabilité sociétale, etc.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 49 -->
 
 - « Make our Planet great again » (MOPGA) : à l’initiative du Président de la République le 1er juin 2017, l’accueil de chercheurs ne résidant pas sur le territoire national, désireux de développer en France, et en collaboration avec des partenaires académiques français, des projets de recherche de haut niveau pour développer des recherches sur l’évolution du climat, l’adaptation au changement climatique via les transitions énergétiques et sociales est soutenu par une action dédiée PPR du PIA 3 (30 M€) complétée par au minimum 30 M€ d’investissement des organismes et universités. 43 lauréats de très haut niveau scientifique ont été retenus en 2017-2018. L’Allemagne a rejoint le dispositif avec 13 lauréats sélectionnés. La 1re conférence scientifique s’est tenue à Paris en 2019 et la conférence scientifique à mi-parcours s’est tenue à Strasbourg en 2021. Une conférence de clôture du programme franco-allemand MOPGA a été organisée les 6 et 7 décembre 2022 à Strasbourg. En complément, le MEAE et le MESR ont lancé un programme financé à hauteur de 3,8 M€ (2018-2020) géré par Campus France pour attirer des étudiants souhaitant effectuer des séjours d’études ou de recherche (master, doctorat, postdoctorat). Ce programme a été prolongé par 5 nouveaux appels à candidatures financés par le MEAE depuis 2019. À ce jour, le programme compte 255 lauréats.
 
@@ -1364,7 +1335,6 @@ feuille de route nationale des infrastructures de recherche, qui prend le nom de
 (Flotte océanographique française) qui a mis en œuvre la modernisation du navire hauturier Pourquoi
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Pas ? pour un montant total estimé de 25 M€ et le remplacement du navire semi-hauturier régional n°
 
@@ -1429,7 +1399,6 @@ Axe H8 : Bioéconomie, de la biomasse aux usages : chimie, matériaux, procédé
 Axe H.9 : Sciences de base pour l’énergie ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 51 -->
 
 Axe H.10 : Une énergie durable, propre, sûre et efficace ; Axe H.18 : Transports et mobilité, construction dans les territoires urbains et périurbains Axe H.19 : Sociétés urbaines, territoires, constructions et mobilité.
 
@@ -1460,7 +1429,6 @@ La stratégie nationale biodiversité 2030 a été présentée par la Première 
 -programmes MIRES : 172, 150, 142 + PIA / France 2030 ; - principaux établissements : CNRS, universités, INRAE, Ifremer, IRD, CIRAD, écoles d’agrologie et vétérinaires, CEA, FRB, OFB ; - alliance de recherche : AllEnvi ; - filière(s) : CSF Bois, Agroalimentaire, Industries de la mer, Industries de la construction, Transformation et valorisation des déchets ; - objectifs de développement durable 2030 : 14 et 15 principalement, mais aussi 2.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Plusieurs actions phares sont mises en œuvre dans le cadre de ce grand chantier :
 
@@ -1479,7 +1447,6 @@ Plusieurs actions phares sont mises en œuvre dans le cadre de ce grand chantier
 Afin de permettre l’émergence, à l’horizon 2030-2040, d’une agriculture sans pesticides, mobilisant intensément les principes de prophylaxie et d’agro-écologie, un programme prioritaire de recherche (PPR) du PIA 3 intitulé « Cultiver et protéger autrement », doté d’une enveloppe de 30 M€ et sous pilotage INRAE, vise à permettre des avancées décisives en matière de développement de nouvelles pratiques et de nouveaux systèmes de production agricole n’utilisant pas de pesticides. Annoncés à l’occasion d’une conférence de lancement en juin 2019, 10 projets ont été sélectionnés par un jury international en 2020, avec une réunion de lancement en septembre 2020 et un conventionnement au premier trimestre 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 53 -->
 
 #### Principaux acteurs et moyens mobilisés :
 
@@ -1496,7 +1463,6 @@ Afin de permettre l’émergence, à l’horizon 2030-2040, d’une agriculture 
 - Pour répondre aux grands défis contemporains de l’agriculture et de nos systèmes d’alimentation, deux stratégies d’accélération ont été lancées avec un engagement de 877,5 M€ sur 5 ans. La première, « Systèmes agricoles durables et équipements agricoles contribuant à la transition écologique » (SADEA), vise à affermir la position de la France dans les secteurs technologiques et agro-écologiques clés, tout en améliorant les conditions de travail et l’attractivité du secteur et en relevant le défi environnemental. France 2030 soutiendra la recherche dans ces domaines notamment via deux Programmes et équipements prioritaires de recherche (PEPR, « Sélection végétale avancée face au défi climatique et à la transition agro-écologique » et « Agroécologie et Numérique ») dotés de 95 M€ et pilotés par INRAE et l’INRIA, des Grand Défis tels « robotique agricole » pour développer de nouveaux équipements et « biocontrôle et biostimulants » pour soutenir et développer ces filières, la mise en place de challenges technologiques ou de hackathons, etc. La seconde stratégie d’accélération, « Alimentation durable et favorable à la santé » (ADFS), vise à accompagner les acteurs des filières pour le développement d’une alimentation plus diversifiée et plus équilibrée. Pour cela, elle entend promouvoir l’émergence de leaders technologiques de la foodtech. Les mesures de la stratégie pour mieux comprendre les liens entre santé et alimentation et pour développer l’apport nutritionnel des aliments comprennent notamment un PEPR « Systèmes alimentaires, microbiome et santé », des appels à projets de recherche « Développer les protéines végétales et diversifier les sources de protéines », des challenges technologiques sur l’éco-agilité et sur l’alimentarité des emballages, un Grand Défi « Ferments du futur » pour maintenir le leadership international de la France en matière de produits fermentés, etc.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### 3c - Recherches sur l’Océan
 
@@ -1513,7 +1479,6 @@ Le Comité interministériel de la Mer (CIMER) du 17 novembre 2017 a réaffirmé
 - Un programme de recherche intitulé « Initiative pour le développement de la recherche dans les îles Éparses : feuille de route 2022-2026 » co-piloté par les Terres australes et antarctiques françaises (TAAF) et le MESR a été lancé en 2022. Cette initiative se traduit notamment par le lancement en septembre 2023 d’un appel à projets régional (SIOMPA) doté d’un budget de 4 M€ émanant de l’ANR et de l’AFD en collaboration avec l’Afrique du Sud. Il a pour objectif de soutenir des projets étudiant l'évolution, le fonctionnement et la dynamique des socio-écosystèmes de la région. Le PEPR exploratoire BRIDGES investissant notamment la même zone géographique articulera ses prochaines actions avec les objectifs des projets de recherche retenus dans le cadre de l’AAP SIOMPA.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 55 -->
 
 - Enfin, un PEPR de stratégie « Grands fonds marins » doté de 50 M€ et dont le responsable de programme est l’Ifremer a été lancé en 2022 en complément de l’objectif 10 de France 2030 piloté par le SG mer. Signe de la qualité scientifique des pilotes, le projet et le document de cadrage du PEPR GFM viennent de recevoir un avis favorable du comité international scientifique. Le PEPR exploratoire AtlaSea s’inscrit dans le cadre des recherches menées sur la biodiversité marine, dans la zone économique exclusive de la France. 4 - Santé – Environnement
 
@@ -1560,7 +1525,6 @@ o Axe H.3. Maladies infectieuses et environnement.
 Une priorité antibiorésistance a été définie pour les projets déposés sur ces axes.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 - La préparation d’un programme et équipements prioritaires de recherche exploratoire (PEPR exploratoire) du plan
 
@@ -1615,7 +1579,6 @@ Axe H.10 : Nano-objets et nanomatériaux fonctionnels, interfaces ;
 Axe H.11 : Capteurs, imagerie et instrumentation ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 57 -->
 
 Axe H.12 : Micro et nanotechnologies pour le traitement de l'information et la communication ;
 
@@ -1648,7 +1611,6 @@ En complément, dans le cadre de la démarche de modernisation des infrastructur
 - Intelligence artificielle (IA) Le Président de la République a fixé en mars 2018 un cap ambitieux : faire de la France un leader mondial de l’intelligence artificielle (IA). Après un premier plan national lancé en 2018, une stratégie d’accélération a débuté en novembre 2022. Cette stratégie va diffuser l’IA dans notre économie et prévoit notamment un programme de soutien aux infrastructures matérielles (utilisation pour l’IA du supercalculateur scientifique
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Jean Zay, poursuite du développement de la bibliothèque Scikit-Learn initiée par l’INRIA et au cœur de nombreuses applications en IA), un programme de recherche (PEPR) de 72 M€ et un volet formation pour disposer de davantage de talents développant et utilisant l’IA. En 2023, un appel à manifestations d’intérêt (AMI) doté de 500 M€ et géré par l’ANR vise, en s’appuyant sur les instituts 3IA existants, à construire un réseau « IA-Cluster » d’au plus 10 pôles académiques français de renommée internationale en IA. La France est également un des acteurs de la vague de l’IA générative associée dans le grand public à l’outil ChatGPT. Elle a adapté les outils de sa stratégie IA en ce sens, permis l’entraînement sur le supercalculateur Jean Zay du modèle de langage en accès libre Bloom et décidé le lancement par l’ANR en septembre 2022 d’un AAP pour la recherche sur les modèles génératifs, doté de 5,5 M€. Au niveau européen, la France participe à la rédaction du paquet législatif de l’UE sur l’intelligence artificielle, « Artificial Intelligence Act », qui vise à classer les systèmes d'IA par risque et à leur associer des exigences en termes de développement et d'utilisation. Au niveau international, la France est à l’origine, avec le Canada, du Partenariat Mondial sur l’Intelligence Artificielle (PMIA - GPAI en anglais), lancé en juin 2020. Ce partenariat associe actuellement 28 États et l’Union européenne pour effectuer des recherches et des projets pilotes sur l’IA associant des experts du secteur privé, des gouvernements et de la société civile. Le prochain sommet du PMIA aura lieu en Inde fin 2023.
 
@@ -1667,7 +1629,6 @@ Nano2022, décidé en 2018, a mobilisé près d’1,1 Md€ d’aides publiques,
 En juillet 2022, la stratégie d’accélération en électronique a été annoncée avec une aide de l’État de 1,538 Md€ : participation de l’État au PIIEC (1,252 Md€) et appels à projets ciblés de soutien à des projets de R&D industrielle (iDemo et maturation, 200 M€), PEPR Électronique (86 M€). Elle inclut également des outils non financiers pour le soutien à la souveraineté et à l’autonomie stratégique. Pour la France, les chefs de file du PIIEC sont les industriels français de la stratégie à savoir : ALEDIA, LYNRED, MURATA, SOITEC, STMicroelectronics, TELEDYNE E2V, X-FAB, Renault, VALEO/VSAE, VITESCO et CONTINENTAL. Dans ce cadre, les acteurs de la recherche vont bénéficier d’un soutien de 205,8 M€ pour le CEA et de 33 M€ pour 37 partenaires académiques. Sur des thèmes complémentaires, le PEPR électronique va cibler : la perception numérique (capteur lumineux et imageurs, MEMS, capteurs pour l’environnement), l’électronique pour la conversion (conversion de puissance, de fréquence, d’énergie), les composants pour les télécommunications (composants actifs, passifs, antennes et interconnexion), l’électronique pour le calcul (le design digital, l’intégration avancée, les mémoires).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 59 -->
 
 En 2022, l’UE a par ailleurs annoncé un paquet législatif européen sur les semi-conducteurs, « European Chips Act » pour remédier aux pénuries de semi-conducteurs et renforcer l’avance technologique de l’Europe dans ce domaine. Ce règlement va intégrer l’ensemble des actions européennes en électronique autour de 3 piliers : (i) « Chips for Europe » qui inclut le déploiement d’infrastructures de recherche (lignes pilotes) et l’entreprise commune JU Chips, nouveau nom pour la JU KDT à partir de 2024, (ii) « Security of Supply » qui consiste en de nouveaux premiers déploiements industriels, (iii) « Monitoring and Crisis Response » qui rassemble des outils juridiques visant à rendre l’industrie résiliente aux crises internationales. Pour le pilier (i), la France propose une extension de la ligne pilote du CEA-LETI pour des technologies FDSOI de 7 à 10 nm via le projet NextGen avec un soutien de l’État de 450 M€ et du CEA de 37 M€. Dans ce projet, 263 M€ sont dédiés à des équipements. Pour le pilier (ii), la France propose une nouvelle « mega-fab » pour la production de composants semi-conducteurs à Crolles en Isère, portée par les industriels GlobalFoundries et STMicroelectronics, et l’extension de la ligne de production de silicium sur isolant (SOI) de SOITEC.
 
@@ -1686,7 +1647,6 @@ Le RAN (Radicalisation Awareness Network) est le principal instrument de soutien
 Les nombreuses et rapides transformations auxquelles les sociétés doivent faire face, de la mondialisation à la fragmentation, questionnent leur cohérence et testent leur capacité de résilience et d’adaptation. Ces transformations nécessitent un renforcement de nos connaissances en sciences humaines et sociales (SHS), pour mieux éclairer les politiques publiques et leur efficacité. Le soutien aux humanités classiques et numériques, aux sciences sociales, aux policy studies et à l’aide à la décision publique constituent des secteurs prioritaires pour le MESR.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Principaux acteurs et moyens mobilisés :
 
@@ -1729,7 +1689,6 @@ Un soutien du MESR aux recherches en SHS a été réaffirmé en 2022 par plusieu
 o le MESR a reconduit le financement de 381 semestres supplémentaires de CRCT (Congé pour Recherche Thématique) pour un investissement de 2 M€, avec une multiplication par 4 du nombre de CRCT qui passent par le CNU ; o des accueils en délégations ont été créés dans d’autres organismes que le CNRS (208 k€) : INRIA, INRAE, INED ainsi que dans les Écoles Françaises à l’Étranger (EFE) (350 k€); o un programme expérimental de résidence d’enseignants-chercheurs dans les musées couplé à un accueil en délégation au CNRS est mis en place (26 semestres), afin de développer la recherche partenariale public-public (208 k€) ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 61 -->
 
 o des financements d’appui à la jeune recherche en histoire des arts (InHA) et archéologie (INRAP) ont été accordés ; o un soutien à la mobilité internationale a été offert aux enseignants-chercheurs bénéficiant d’un accueil en délégation CNRS ; o un soutien aux plates-formes techniques et thématiques développées dans les maisons des sciences de l’Homme (MSH) a été apporté, afin de les consolider et les déployer plus largement ; o un soutien à l’infrastructure de recherche Huma-Num (humanités numériques) et à l’infrastructure OPERA (sciences ouverte) a également été apporté, afin de développer de nouveaux modules ; o un soutien à de futurs projets d’infrastructure de recherche, notamment dans le champ des humanités numériques (EquipEx Biblissima), a été apporté ; o un soutien à la recherche partenariale public-public a été engagé, pour préfigurer de futurs laboratoires communs. Plusieurs acteurs, à différents échelons territoriaux, ont été mobilisés ; o l’expérimentation de laboratoires européens, notamment dans le cadre des Alliances universitaires européennes, a été lancée.
 
@@ -1756,7 +1715,6 @@ En classe de terminale, l’accompagnement a été renforcé depuis la rentrée 
 Outre l’accompagnement constant des services d’orientation des académies, accessibles directement depuis la messagerie intégrée aux dossiers des candidats sur Parcoursup et qui permet de poser toute question et d’obtenir des réponses précises dans les 48 heures, un service de conseil personnalisé numérique est disponible pour les lycéens via monorientationenligne.fr et Terminales2022-2023.fr.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Le numéro vert Parcoursup (0800 400 070) permet en outre aux candidats d’obtenir des conseils concernant leur orientation générale, les grandes étapes de Parcoursup et leur dossier individuel Parcoursup. Au-delà, les informations permettant aux lycéens de préparer leur orientation sur le site etudiant.gouv.fr ont été enrichies et des sessions de
 
@@ -1791,7 +1749,6 @@ Pour les candidats qui n’ont pas trouvé leur place parmi les formations propo
 ORE a introduit un principe essentiel : celui de remettre de l’humain à chacune des étapes de l’admission dans l’enseignement supérieur. Pilotées par les recteurs et réunissant l’ensemble des acteurs de l’enseignement secondaire, de l’enseignement supérieur et les acteurs de la vie étudiante, les commissions d’accès à l’enseignement supérieur
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 63 -->
 
 (CAES) accompagnent individuellement les candidats qui les sollicitent jusqu’à la fin de la procédure. En 2022, 18 900 candidats ont saisi la CAES de leur académie.
 
@@ -1808,7 +1765,6 @@ Deux dispositifs complémentaires sont par ailleurs mis en place par le ministè
 Depuis le lancement de Parcoursup en 2018, le ministère a mis en place une démarche d’écoute des usagers qui a permis d’inscrire le développement de la plateforme dans une logique d’amélioration continue et d’optimisation du déroulement de la procédure.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 En complément de cette démarche, le ministère met en place annuellement, via l’institut IPSOS, une étude d’opinion auprès d’un panel de lycéens de terminale de l’année pour les interroger sur leur retour d’expérience de Parcoursup autour des 3 étapes clés de la procédure. L’étude d’opinion 2022 montre que Parcoursup est très majoritairement considéré comme un dispositif utile où l’on trouve ce que l’on recherche. Malgré une tendance très légère à la baisse, les lycéens saluent toujours le fait d’y trouver toutes les formations reconnues par l’État (89 %, + 1%), la liberté de choix pour formuler ses vœux (86 %, - 2 %), le fait de donner des indications claires et homogènes pour chaque formation
 
@@ -1835,7 +1791,6 @@ Parcoursup a en outre accompagné l’essor du cycle pluridisciplinaire d’étu
 Dans ce contexte, l’offre de formation par apprentissage accessible sur Parcoursup a été fortement étendue depuis
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 65 -->
 
 \2020. En 2023, plus de 8 900 formations en apprentissage post bac sont proposées (4 260 en 2020). Au plan global, ce sont plus de 175 000 places en apprentissage qui sont proposées en 2023. L’apprentissage constitue une voie qui répond aux attentes des jeunes : en juillet 2023, plus de 215 500 candidats avaient confirmé au moins un vœu en apprentissage. Les capacités d’accueil en apprentissage avaient déjà fortement progressé en 2022 (+ 32 % par rapport à 2021). Cette progression est notamment très sensible dans les champs BTS et mentions complémentaires qui représentent plus de 90 % de l’offre en apprentissage sur Parcoursup.
 
@@ -1868,7 +1823,6 @@ Pour faciliter l’orientation des bacheliers professionnels et technologiques v
 L’arrêté du 6 décembre 2019 portant réforme de la licence professionnelle prévoit dans son article 17 que les programmes du bachelor universitaire de technologie (BUT) permettent l'accueil en première année d'au moins 50 % de bacheliers technologiques appréciés sur l'ensemble des spécialités portées par chaque IUT. En 2022, 50,9 % d’entre eux (49,7 % en 2021) ont reçu une proposition d’admission en IUT. 20 802 bacheliers technologiques ont accepté une proposition d’admission en IUT, soit 52,9 % d’entre eux (53,8 % en 2021)
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Ces quotas d’appel (obligation de moyens) ne sont pas des « quotas d’admis » (obligation de résultats) : dans tous les cas, les candidats peuvent choisir de ne pas accepter les propositions. En outre, ils s’appliquent aux candidats retenus auxquels une proposition d’admission est adressée : dans les formations sélectives, les candidats, boursiers ou non, non retenus ne participent pas à la phase d’appel en vue de l’admission.
 
@@ -1891,7 +1845,6 @@ D’autres dispositifs participent à la politique d’égalité des chances dan
 « Cordées de la réussite », qui constituent des partenariats entre des établissements dispensant un enseignement supérieur (universités/IUT, grandes écoles, lycées comportant des CPGE ou des STS) d'une part, et des collèges ou lycées d'autre part. Leur objectif est de lutter contre l’autocensure et de promouvoir la poursuite d'études et la réussite des jeunes dans l'enseignement supérieur. Le dispositif s’adresse à des lycéens issus de milieux populaires et résidant dans des quartiers prioritaires de la ville ou en zone rurale isolée. L’enjeu est de leur donner les clés pour s’engager avec succès dans les filières de l’enseignement supérieur, notamment en levant les obstacles psychologiques, sociaux et/ou culturels qui peuvent freiner l'accès des jeunes aux formations de l'enseignement supérieur. Le soutien des élèves concernés se traduit par des actions collectives (ouverture culturelle, visite de campus, etc.) et un tutorat individuel exercé par des étudiants.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 67 -->
 
 En 2020, une nouvelle impulsion a été donnée à ce dispositif par les ministères chargés de l’enseignement supérieur et de l’éducation nationale, renforçant le pilotage interministériel notamment auprès des départements intervenant dans le champ de l’enseignement supérieur, et mobilisant les académies, établissements d’enseignement scolaire et supérieur. Une instruction commune des ministères chargés de l’enseignement supérieur et de l’éducation nationale et de l’Agence nationale pour la cohésion des territoires (ANCT) a été envoyée aux recteurs et aux préfets en juillet
 
@@ -1926,7 +1879,6 @@ Le CPES permet à des étudiants méritants, dans le cadre d’une formation sé
 Apparues tardivement dans la campagne 2022 de Parcoursup, ces formations, au nombre de 27, seront suivies et ont bénéficié d’une communication adaptée pour la campagne 2023.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Plusieurs actions et mesures ont été prises concernant l’accès aux écoles post-CPGE les plus sélectives :
 
@@ -1947,7 +1899,6 @@ S’agissant des écoles sous d’autres tutelles, le ministère chargé de l’
 S’agissant de l’École polytechnique et des Écoles normales supérieures, celles-ci avaient envisagé des mesures de discrimination positive en faveur des boursiers spécifiques : maintien des points de « jeunesse » pour les boursiers se présentant une deuxième fois au concours pour l’École polytechnique ; bonification de points à l’admissibilité, maintenue à l’écrit et progressif en fonction du niveau de bourse, pour les candidats boursiers au concours des Écoles normales supérieures. Sollicité par le Gouvernement sur ces mesures, le Conseil d’État a rendu, le 23 septembre 2021, un avis négatif en raison du statut de militaire d’une part, et de celui d’élève fonctionnaire stagiaire d’autre part. Ces statuts font entrer les concours dans le cadre des dispositions constitutionnelles d’accès à la fonction publique imposant que seul le mérite à l’exclusion de tout autre critère soit reconnu dans le cadre d’épreuves soumises au principe d’égalité entre les candidats. D’autres voies doivent dès lors être envisagées à l’image des admissions sur titres ou en tant qu’étudiants normaliens. Ces étudiants bénéficient, au terme de leur scolarité, des diplômes des Écoles normales supérieures au même titre que les élèves fonctionnaires stagiaires et peuvent être recrutés sur la base d’une diversité dirigée avec des dispositifs valorisant de type « PhD track ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 69 -->
 
 #### III. Une vie étudiante facilitée
 
@@ -1966,7 +1917,6 @@ L’objectif de la contribution pour la vie étudiante et de campus (CVEC) est d
 Par ailleurs, la CVEC soutient le dynamisme des communautés universitaires sur les campus en incitant la réunion de tous les acteurs de l’établissement (services de vie étudiante, organisations représentatives, associations d’étudiants, étudiants, personnalités qualifiées) ou de tous les établissements d’enseignement supérieur liés au Crous pour décider de l’usage de la CVEC.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 S’agissant du logement, depuis juin 2020, la direction générale de l’enseignement supérieur et de l’insertion professionnelle recense au travers la plateforme CLEF, (Info-Centre sur le Logement Étudiant en France), les informations disponibles récupérées auprès des Crous, des autres bailleurs et gestionnaires, sur l’offre existante en structure totalement ou partiellement dédiée qu’il s’agisse des cités universitaires, de résidences étudiantes à caractère social ou de résidences à loyers libres. Lors du 7è comité interministériel de la transformation publique de mai 2023, devenir étudiant et avoir accès à un logement a été identifié comme l’un des cinq moments de vie devant faire l’objet de simplification et d’accompagnement renforcé de la part des pouvoirs publics. Un travail partenarial est engagé dans ce cadre permettre d’éclairer et de faciliter à terme les choix des étudiants dans leur recherche de logement.
 
@@ -1991,7 +1941,6 @@ Le MESR s’est également employé à donner davantage de lisibilité aux dipl�
 [^2]: 2 Cf. enquête Génération 2017, CEREQ, mai 2022 3 Cf. enquête Génération 2013, CEREQ, 2017 4 Cf. L’apprentissage au 31 décembre 2022, DEPP, Note d’information n° 23-35, juillet 2023. 5 Cadre national des formations de 2014 : 45 mentions de licence générale, 176 pour la licence professionnelle et 252 pour le master, auxquels
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 71 -->
 
 En outre, chaque diplôme délivré au nom de l’État par un établissement d’enseignement supérieur garantit à son titulaire un ensemble de compétences, dont l’adaptation aux besoins du marché du travail fait l’objet d’une concertation avec les partenaires sociaux, conformément au décret n° 2019-434 du 10 mai 2019. Le découpage des référentiels en blocs de compétences, prévu par la loi du 5 septembre 2018, facilite l’acquisition progressive des diplômes, par la formation, la VAE ou une combinaison des deux.
 
@@ -2010,7 +1959,6 @@ L’objectif de la valorisation consiste à donner aux établissements les moyen
 s’ajoutent 85 spécialités pour le DUT ; les nomenclatures de mentions peuvent évoluer à la demande des établissements ou des partenaires professionnels, et feront désormais l’objet d’une révision systématique, au minimum tous les 5 ans, en application de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. 6 D’abord au niveau de la licence puis la licence professionnelle, le doctorat et enfin le master
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 L’article 154 de la loi de finances initiale pour 2018 du 30 décembre 2017 a introduit un article L. 2341-2 au
 
@@ -2041,7 +1989,6 @@ En ce qui concerne la mise en œuvre opérationnelle du nouvel outil prévu à l
 En application de la loi du 10 août 2007, relative aux libertés et responsabilités des universités (loi LRU), trois universités (Toulouse 1, Clermont 1 devenue Clermont-Auvergne et Poitiers) expérimentent la dévolution du patrimoine immobilier depuis 2011. Fin 2016, à la suite du bilan positif de l’IGF et de l’IGAENR présenté dans leur rapport de septembre 2016 sur la dévolution du patrimoine immobilier aux universités, quatre universités ont été retenues pour une deuxième vague de dévolution : Aix- Marseille, Bordeaux, Caen et Tours. Cette 2e vague s’est achevée avec la signature des actes de transfert et d’une convention de dévolution en 2019 pour Aix-Marseille Université et l’université de Bordeaux, en 2020 pour l’université de Caen et en 2021 pour l’université de Tours. Le processus de dévolution a incité ces 4 universités à mieux se structurer, à professionnaliser leur direction immobilière et à acquérir une connaissance très fine de leur patrimoine immobilier. La dévolution a également changé la perception des universités sur leurs responsabilités patrimoniales et sur leur rôle dans le paysage immobilier local.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 73 -->
 
 La perspective d’une dévolution a incité les universités à rechercher des pistes de valorisation et à nouer des partenariats avec les collectivités territoriales. Sur la base de ces deux premières expérimentations, réalisées dans des conditions qui ont évolué notamment au niveau financier, un travail préparatoire de rédaction d’un vademecum a été mené conjointement par la DGESIP et la direction de l’immobilier de l’État (DIE) en vue de faciliter et de mieux piloter les prochaines dévolutions. Dans cette dynamique, le lancement d’une nouvelle vague de dévolution a fait l’objet d’un appel à manifestation d’intérêt le 13 décembre 2021. 13 établissements se sont déclarés candidats : l’université Clermont-Auvergne, dont une partie de son patrimoine lui est déjà dévolu, les universités d’Angers, Côte-d’Azur, Lorraine, Lyon 2, Nantes, Reims et Rennes 1, l’université polytechnique des Hauts-de-France, CentraleSupélec, l’INSA de Toulouse et Clermont-Auvergne INP, auxquels s’est ajouté depuis l’ENSI de Caen. À ce jour, la phase préalable à l’entrée dans le processus de dévolution est en cours. 8 de ces établissements ont fait l’objet d’un audit de pré-dévolution par l’inspection générale de l’éducation, des sports et de la recherche (IGéSR) et les audits des autres candidats démarreront d’ici fin 2023. La prochaine étape pour les candidats qui seront retenus à la suite des avis favorables issus des audits sera la signature de protocoles de dévolution. Cette étape permettra aux établissements retenus de poursuivre leur démarche jusqu’au transfert de propriété des biens de l’État.
 
@@ -2066,7 +2013,6 @@ MEEF, en faisant assurer au moins un tiers du temps de formation en MEEF par des
 - valoriser la dimension professionnelle des concours externes de recrutement des professeurs et conseillers principaux d’éducation en les positionnant en fin de M2 à compter de la session 2022. Le changement de la place des concours permettra de tenir compte du niveau acquis dans un master qui comprend une dimension professionnalisante. La formation délivrée par les INSPE est régie par les dispositions applicables à tout diplôme de master précisées par l’arrêté du 22 janvier 2014 modifié fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master et par un arrêté spécifique aux mentions MEEF en date du 27 août 2013 modifié. Le contenu de la formation initiale a été précisé par des dispositifs de formation comprenant un référentiel de compétences et un volume horaire déterminé sur les thématiques suivantes :
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ⁻ la laïcité et les valeurs de la République ; ⁻ la scolarisation des élèves à besoins éducatifs particuliers ; ⁻ l’égalité filles-garçons.
 
@@ -2081,7 +2027,6 @@ En outre, dans une volonté de développer l’internationalisation de la format
 et co-construit avec les INSPE de l'académie de Caen, de Lille et de Rouen, par le biais de leurs universités respectives ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 75 -->
 
 ⁻ projet “AMPIRIC” porté par l’INSPE de Aix-Marseille Université en partenariat avec l’académie d’Aix-Marseille,
 
@@ -2106,7 +2051,6 @@ Ils répondent aux difficultés d’accès à l’enseignement supérieur de pub
 En 2019, dans le prolongement de la loi ORE, le ministère de l’Enseignement supérieur et de la recherche (MESR) a lancé une campagne d’expérimentation a sélectionné, sur appel d’offres, 13 projets. 130 apprenants ont été accueillis dans les premiers Campus connectés.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 En 2020, la consolidation et le déploiement du programme « Campus connecté » entre dans le périmètre du
 
@@ -2153,7 +2097,6 @@ Les chercheurs et les enseignants-chercheurs dont les primes statutaires étaien
 Les enseignants du secondaire affectés dans l’enseignement supérieur et les personnels ingénieurs, techniciens et des bibliothèques bénéfient également de revalorisations indemnitaires, notamment les personnels ITA des EPST qui accusaient un fort retard indemnitaire (RIFSEEP). L’augmentation de la prime d’enseignement supérieur des enseignants du secondaire affectés dans le supérieur a été accélérée et est ainsi passée de 1 260 € par an en 2020 à
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 77 -->
 
 2 308 € en 2023 et 2 785 € à compter du 1er septembre 2023.
 
@@ -2176,7 +2119,6 @@ L’année 2023 a été marquée en matière de dialogue social du fait de la si
 Après le renouvellement général des instances avec les élections professionnelles de décembre 2022, fin 2023, les élections du CNU se tiendont pour renouveler les 3 600 membres titulaires et suppléants de cette instance.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 VIII. L’internationalisation des universités françaises Les universités « FRANCO-X » Les universités françaises et campus à l’étranger dans le monde constituent le dispositif le plus avancé de notre coopération universitaire et la forme visible de notre investissement à l’étranger dans un contexte de concurrence accrue entre les pays pour valoriser leurs formations au-delà de leurs frontières. Elles s’insèrent dans la politique de développement de la francophonie et répondent au souhait du Président de la République (2017) de doubler le nombre d’étudiants accueillis dans des campus délocalisés en particulier sur le continent africain. Reconnues comme des institutions d’excellence à l’international, les « universités franco-x » permettent d’attirer l’élite des étudiants locaux ou des pays partenaires, voire ceux d’une région et de faire face à la massification des effectifs étudiants dans les pays concernés. Elles apparaissent comme le poste avancé de l’offre de formation française à l’étranger. Les universités « franco-x » sont soutenues académiquement et/ou financièrement par les partenaires universitaires français impliqués ou par l’État (envois de professeurs, positionnement d’un expert technique international, financement par fonds d’amorçage notamment le Fonds de Solidarité Prioritaire et d’Innovation-FSPI). Leur hétérogénéité est grande, tant dans les formules retenues (forme juridique, organisation administrative, importance numérique en nombre de professeurs ou d’étudiants) que dans le degré d’investissement financier et politique du Gouvernement français (accord intergouvernemental ou accord interuniversitaire notamment). Pour le continent africain, trois universités franco-x ont été créées récemment dans la lignée du discours de Ouagadougou prononcé en 2017 par le Président de la République. Dans la zone indopacifique deux projets sont en cours de structuration.
 
@@ -2189,7 +2131,6 @@ La création du Campus Franco-Sénégalais (CFS) repose sur un protocole d’acc
 L’université franco-tunisienne pour l’Afrique et la Méditerranée a fait l’objet d’une déclaration d’intention signée par les deux ministres de l’enseignement supérieur et de la recherche français et tunisien en janvier 2018. Elle a mis en œuvre à la rentrée 2019 deux cursus de master : expertise économique et développement des politiques publiques (16 étudiants) ; gestion de l’eau et de l’environnement (10 étudiants) et deux sessions de formation sur des certificats en « soft skills », ouverts avec le programme des Nations Unies pour la Tunisie. Cette offre de formation a été complétée à la rentrée 2020 par 1 licence et 6 masters dont un avec double parcours (60 candidats, juillet 2020). Elle a bénéficié d’un financement du MEAE via le Fonds de solidarité pour les projets innovants (FSPI), du MESR (subvention aux établissements français partenaires, financement du poste de la directrice exécutive, décharge d’enseignement pour un chargé de mission) et des partenaires français qui y ont délégué des enseignants sur des périodes courtes. Le contexte politique tunisien n’a pas permis de poursuivre la structuration de ce projet bilatéral conformément à l’accord. C’est pourquoi les ministres de l’enseignement supérieur de nos deux pays ont mandaté conjointement deux experts de haut niveau pour repenser le projet et renforcer les coopérations. Leur travail vient de débuter.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 79 -->
 
 #### Le hub franco-ivoirien pour l’éducation
 
@@ -2204,7 +2145,6 @@ Le MEAE a lancé le 15 avril 2022 un appel à projets pour la création d’un C
 Sous l’impulsion du discours de la Sorbonne du Président de la République de septembre 2017, la Commission européenne a lancé quatre appels à projet dans le cadre du programme Erasmus+ en 2019, 2020, 2022 et 2023. À ce jour 50 alliances d’universités ont été constituées et bénéficient chacune d’un soutien de l’Union européenne à hauteur maximum de 14,4 M€. En 2023, les « Universités européennes » comptent entre 4 et 12 établissements d’enseignement supérieurs issus de l’Union européenne et des pays signataires de la charte Erasmus+. L’ambition portée par la Commission européenne est d’aboutir à un total de 60 alliances d’universités européennes d’ici 2025, impliquant 10 % de l’ensemble des établissements d’enseignement supérieur européens. Les alliances bénéficient par ailleurs de soutiens nationaux. 22 États membres indiquent accorder un soutien financier à leurs établissements ou envisager de le faire. La France leur a consacré un budget dans le cadre du troisième programme d'investissement d'avenir (PIA3), pour soutenir les établissements français investis dans les projets d’Universités européennes. Le financement national, via France 2030 a représenté 17 M€ pour la vague 1 en 2019, et 12,4 M€ pour la vague 2 en 2020. L’engagement de 29,8 M€ pour la vague 3 (prolongation de la vague 1 et lancement de nouvelles alliances) a été avalisé. La 4e vague fera également l’objet d’un accompagnement financier national. Ces alliances d’établissements d'enseignement supérieur ont pour ambition de définir une stratégie commune et de long terme pour la formation, la recherche et l'innovation, de créer un campus européen interuniversitaire proposant des formations conjointes et favorisant la mobilité des étudiants, doctorants, chercheurs, enseignants et personnels. Elles soutiendront aussi des équipes multidisciplinaires de création de connaissances associant étudiants, enseignants et chercheurs et agiront en tant que modèle de bonnes pratiques afin d'améliorer la qualité, la compétitivité internationale et l'attractivité du paysage européen de l'enseignement supérieur.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 En 2023, 50 établissements d’enseignement supérieur français sont impliqués dans 44 des 50 « universités européennes » existantes, soit une participation française dans plus de deux tiers des projets sélectionnés. Parmi ces établissements français figurent toutes les Idex confirmées et plusieurs I-site. L’initiative des « universités européennes » a été au centre des travaux menés par la présidence française de l’Union européenne en 2022.
 
@@ -2215,7 +2155,6 @@ Ces résultats révèlent un fort enthousiasme des établissements d’enseignem
 Le Premier ministre a lancé le 19 novembre 2018 une nouvelle stratégie d’attractivité en direction des étudiants internationaux. Cette stratégie « Bienvenue en France » vise à permettre d’atteindre l’objectif fixé par le Président de la République d’atteindre 500 000 étudiants internationaux en France en 2027, contre 320 000 en 2018. Dans un contexte de concurrence accrue entre pays pour attirer les étudiants en mobilité, il est nécessaire d’afficher des ambitions fortes et de se doter des outils et des moyens pour renforcer la position de la France, désormais 6e pays d’accueil et 2nd pays non anglophone. Cette stratégie se fonde sur trois piliers, dont le troisième, consacré à l’accompagnement de la projection internationale des établissements d’enseignement supérieur français, est piloté par le ministère de l’Europe et des affaires étrangères, en collaboration avec le MESR et l’AFD. Le premier pilier de cette stratégie consiste à améliorer l’accueil des étudiants en mobilité. Plusieurs axes d’amélioration ont été identifiés : facilité d’obtention des visas long séjour et des cartes de séjour, accès au logement, facilitation des démarches administratives à l’arrivée, intégration dans les communautés étudiantes, cours et accueil plurilingues dans les établissements, cours de français langue étrangère. Certains sujets, par nature interministériels, ont fait l’objet de travaux en étroite collaboration avec les ministères de l’intérieur et de l’Europe et des affaires étrangères. Des améliorations ont d’ores et déjà pu être obtenues : harmonisation des pièces justificatives pour obtenir un visa étudiant, simplification des démarches pour l’accueil des doctorants, dématérialisation du renouvellement des titres de séjour, création de bureaux d’accueil, de guichets uniques ou autres dispositifs adaptés. Afin d’aider les établissements à améliorer rapidement leurs dispositifs d’accueil, le ministère a engagé en 2019 une enveloppe d’amorçage de 10 M€. La moitié a été répartie pour améliorer les bureaux d’accueil dès la rentrée 2019. L’autre moitié a été attribuée sur appel à projets et a permis de soutenir 152 projets portés par 82 établissements, positionnés sur l’un des trois axes de l’appel : parrainage par les pairs, cours de FLE et accueil des étudiants réfugiés, développement de l’offre plurilingue. Ces projets ont représenté un véritable saut qualitatif dans l’accueil des étudiants étrangers. Les établissements peuvent également s’appuyer sur une labellisation Bienvenue en France, lancée par le ministère et mise en œuvre par Campus France : à ce jour, 191 établissements d’enseignement supérieur se sont engagés institutionnellement dans la démarche de labellisation, dont 137 qui ont déposé leur autoévaluation et 120 qui ont été labellisés à l’issue des commissions de labellisation. 135 établissements se sont engagés dans la démarche de labellisation. Parmi les 191 établissements engagés, on compte 67 universités et ComUE - EPE, 58 écoles d’ingénieurs, 29 écoles de commerce & management, 8 écoles d’art, 6 grands établissements, 6 écoles de langues, 4 écoles de gastronomie, 3 instituts catholiques, 1 organisation internationale, 1 école spécialisée. Ce label est un signal fort à destination des candidats à la venue en France. Il fait actuellement l’objet d’une révision de son cahier des charges de manière à intégrer notamment les enjeux de développement durable. Le deuxième pilier de la stratégie « Bienvenue en France » consiste à donner les moyens aux établissements de construire leur stratégie internationale et de poursuivre l’amélioration de leurs dispositifs d’accueil grâce à un système redistributif de droits d’inscription différenciés. Mis en place par un arrêté du 19 avril 2019, ce nouveau système a instauré des droits d’inscription différenciés pour les étudiants extracommunautaires arrivant en France à la rentrée
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 81 -->
 
 2019 pour préparer les diplômes nationaux de licence ou de master ou pour obtenir le titre d’ingénieur. Le dispositif de la réforme permet une mise en œuvre progressive, les établissements étant assujettis à un plafond règlementaire de 10 % d’exonérations sur l’ensemble de leurs étudiants, ce qui leur permet de mettre en place des droits et des exonérations correspondant à leurs priorités stratégiques spécifiques. Ces nouveaux droits permettent à la fois de financer des dispositifs d’accueil au bénéfice de tous et de mettre en place les exonérations voire les bourses que les établissements souhaiteront créer. Le contexte d’instabilité géopolitique que nous traversons a des incidences sur la stratégie Bienvenue en France :
 
@@ -2236,7 +2175,6 @@ S’inscrivant dans une temporalité plus longue, d’autres mesures de transfor
 Par ailleurs, dans le cadre des 60 politiques prioritaires du Gouvernement (PPG) fixées par la Première ministre à la rentrée 2022 autour des engagements pris par le Président de la République devant les Français, cinq politiques prioritaires rassemblant plusieurs chantiers sont inscrites dans la feuille de route du MESR. Ces politiques, et les chantiers prioritaires associés, couvrent un périmètre plus large que les trois réformes prioritaires suivies lors du quinquennat précédent :
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 - « améliorer l'orientation des lycéens vers l'enseignement supérieur via ParcourSup » ;
 
@@ -2271,7 +2209,6 @@ Le MESR contribue depuis plusieurs années au chantier de la « simplification a
 (SAQS). Les actions visent la diminution des normes, une lisibilité pour les usagers, une amélioration de la qualité et la rapidité des services. Ces dernières années, l’action du ministère a été plus particulièrement guidée par la volonté de répondre aux attentes et propositions exprimées par les opérateurs et divers acteurs de l’ESR après la période aiguë de crise sanitaire du printemps 2020. Leurs propositions ont fait l’objet d’expertises juridiques et/ou techniques pour en mesurer la faisabilité, et le cas échéant identifier les bons vecteurs juridiques afin de les traduire rapidement dans le droit, à l’instar de la mesure généralisant le recours au vote électronique lors des élections des conseils des établissements publics d'enseignement supérieur (décret n° 2020-1205 du 30 septembre 2020). La loi de programmation de la recherche (LPR) également intégré un volet « simplification » concernant le quotidien des personnels et la vie des laboratoires. Parallèlement, la loi du 7 décembre 2020 d’accélération et de simplification de l’action publique (loi ASAP), pensée comme un levier de la relance, a traduit dans un volet consacré à des mesures d’assouplissement des règles de la commande publique, plusieurs des attentes exprimées par les acteurs de l’enseignement supérieur et de la recherche.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 83 -->
 
 Par ailleurs, des chantiers de simplification portés par le MESR, et valorisés au niveau interministériel car considérés comme à fort impact pour les usagers, étudiants et personnels, ainsi que pour les établissements, ont été menés rapidement. Ils répondent à des besoins perçus sur le terrain comme la simplification des règles de cumul d’activités applicables aux personnels de l’enseignement supérieur et de la recherche (LPR) avec le passage d’un régime d’autorisation préalable de l’employeur à un régime de déclaration préalable, ou la simplification des modalités de recrutement des enseignants chercheurs associés ou invités ou s’appuient largement sur les nouvelles technologies et la digitalisation comme les Campus connectés. D’autres chantiers, en revanche, de plus grande ampleur, sont en cours de développement tel le Portail unique des appels à projet de la recherche, guichet unique d’accès et de soumission à tous les appels à projets de la recherche française, ou l’identifiant et CV unique pour les chercheurs.
 
@@ -2288,7 +2225,6 @@ parmi lesquelles Parcoursup, la demande de bourses sur critères sociaux, la dem
 Les API statut étudiant et statut étudiants boursier déployées fin 2021 permettent la circulation des données entre administrations publiques notamment. En terme de simplification, ces services exonèrent les étudiants de fournir la preuve de leur statut étudiant et pour certains de leur statut boursier lors de leurs démarches administratives. Les administrations, établissements publics, et les collectivités accèdent à une information certifiée à la source supprimant ainsi les étapes de contrôle, ce qui fiabilise et allège leurs processus. Les cas d’usages sont les services du CNOUS, la tarification réduite des transports (mobilités IDF), les allocations logements (CNAF), les aides régionales.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ## 2. La politique contractuelle, principal instrument de pilotage d’opérateurs autonomes
 
@@ -2321,7 +2257,6 @@ Annoncée par le Président de la République lors du colloque du 13 janvier 202
 -transition écologique et développement soutenable ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 85 -->
 
 -adaptation de l’offre de formation et insertion professionnelle ; - bien être et réussite des étudiants ; - recherche et innovation : en lien avec les organismes nationaux de recherche (ONR), le but est ici de consolider la stratégie de recherche et d’innovation et de renforcer l’attractivité de l’établissement ; - amélioration du pilotage et de la gestion de l’établissement ; - stratégie particulière de l’établissement. Conclus initialement pour une durée de 3 ans, les COMP sont élaborés et suivis dans le cadre d'un dialogue qui permet d'identifier des objectifs relatifs aux politiques publiques ministérielles prioritaires, des objectifs de pilotage et de gestion, et des objectifs relatifs à la stratégie de l'établissement. Le haut niveau d'exigence des objectifs fixés et l'importance des moyens d'origine diverse qui en découle imposent aux bénéficiaires des COMP de présenter des garanties solides en matière de capacité de pilotage stratégique. Cette capacité se matérialise par la rapidité et l'efficacité de mise en œuvre des politiques du MESR, du contrat pluriannuel, et par la performance de gestion financière, RH et immobilière de l'établissement. Les objectifs du COMP ne couvrent pas l'intégralité des activités de l'établissement mais se concentrent sur la définition et le suivi d'objectifs stratégiques partagés entre le ministère et l'établissement, en nombre restreint et dont l'atteinte est quantifiable par des indicateurs et des jalons annuels associés, matérialisant leur réalisation. La mise en place de ces nouveaux contrats sera progressive, avec l'objectif que l'ensemble des établissements concernés y souscrivent d'ici fin 2024. Ils seront ainsi conclus en 3 sessions successives, chacune représentant environ 1/3 du poids relatif des établissements (SCSP). Une première vague de 17 COMP a eu lieu entre mai et juillet 2023. La vague 2 aura lieu à l’automne 2023 et concernera environ 40 établissements. Une troisième vague est prévue en 2024. Au total, environ 140 établissements sont éligibles à ce nouvel outil. Une enveloppe financière de plus de 100 M€ par an sur 3 ans est dédiée pour chacune des 3 vagues. Chaque année, les rectorats assureront un suivi fin du déploiement de chaque COMP (à la place des DSG actuels) et alerteront le MESR en cas de difficultés pouvant remettre en cause l'atteinte d'un ou plusieurs objectifs. Des conséquences financières pourront alors en être tirées. À l'issue des 3 années de déploiement du COMP, un bilan devra être adressé par chaque établissement au ministère qui tirera des conséquences financières du taux d'exécution de chaque objectif et permettra de préparer le COMP suivant.
 
@@ -2336,7 +2271,6 @@ Les évolutions organisationnelles (création des Schéma régional de l'enseign
 - poursuivre la professionnalisation des équipes en charge de la tutelle financière et du contrôle budgétaire pour affermir leurs analyses de soutenabilité budgétaire et leur rôle d’appui et de conseil auprès des établissements.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 L’animation du réseau des services déconcentrés constitue la pierre angulaire du dispositif de pilotage financier. Le dispositif de pilotage s’appuie sur des outils spécifiques de suivi des établissements, basés sur un flux d’informations continu entre les rectorats et l’administration centrale, construits sous différents prismes :
 
@@ -2361,7 +2295,6 @@ Il décline au niveau de chaque organisme les grandes orientations définies par
 Afin de conclure un contrat partagé entre l’établissement et ses tutelles, la négociation contractuelle engagée avec l’organisme s’appuie notamment sur une vision (de cinq à dix ans) de sa stratégie scientifique, sur une évaluation externe de l’organisme et sur un bilan critique du précédent contrat. Cette négociation constitue un moyen d’interroger la manière dont l’établissement assume l’intégralité de ses missions, le caractère intégré de l’exercice de celles-ci, la pertinence et la robustesse de son modèle économique, etc. Ces éléments de diagnostic permettent en premier lieu d’alimenter la définition d’une trajectoire clairement explicitée pour l’établissement, mais également, en tant que de besoin, de préciser son positionnement, ainsi que les efforts à accomplir pour clarifier celui-ci et les partenariats à construire ou à renforcer.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 87 -->
 
 Le contrat fournit le cadre de cohérence des activités de l’établissement sur le moyen terme ; dès lors, il est construit autour d’un nombre limité de grands objectifs structurants. Il constitue un outil de changement interne à l’établissement et donne à ses dirigeants une feuille de route. Il renforce la responsabilité opérationnelle de l’établissement, tout en se distinguant du contrôle financier et/ou économique. Il est assorti d’indicateurs chiffrés, en nombre limité, qui peuvent être des indicateurs de performance ou des indicateurs de suivi. Ces indicateurs sont complétés, le cas échéant, de jalons. L’exécution du contrat fait l’objet d’un suivi annuel présenté en conseil d’administration de l’établissement.
 
@@ -2384,7 +2317,6 @@ L’ANR soutient des projets de recherche sélectionnés au terme d’un process
 -les appels à projets (AAP), sélectionnés sur des critères d’excellence scientifique, auxquels s'ajoute la pertinence économique pour les entreprises ; - des actions plus ciblées visant notamment au développement de partenariats public-privé, au soutien des dynamiques locales ou à la structuration d’une capacité de recherche ponctuelle liée à un besoin spécifique de la société du fait de son actualité.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Ainsi le soutien financier sur projets alloué par l’ANR s’adresse aux équipes de recherche tant du secteur privé que du secteur public. Depuis sa création en 2005, l’agence a soutenu 24 904 projets (à fin 2022).
 
@@ -2399,7 +2331,6 @@ Ce nouveau contrat d’objectifs et de performance se décline en un premier pla
 - la composante « Recherche et Innovation », rassemblant à la fois l’acquisition de connaissances fondamentales et des recherches ciblées, souvent finalisées, qui fait l’objet de l’AAPG. Cette composante utilise l’ensemble des instruments qui permettent de financer soit des projets de recherche individuelle portés par des jeunes chercheures ou des jeunes chercheurs (JCJC), soit des projets de recherche collaborative entre entités publiques dans un contexte national (PRC) ou international (PRCI) et entre entités publiques et privées pouvant présenter une ouverture vers le monde de l'entreprise (PRCE), soit enfin des projets ambitieux et innovants portés par une seule équipe (PRME). La composante « Recherche et Innovation » est structurée en 56 axes de recherche, donnant de la visibilité à des champs disciplinaires (pour 37 de ces 56 axes de recherche) et aux enjeux inter- ou trans-disciplinaires (pour les 19 autres) ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 89 -->
 
 - un ensemble d’actions spécifiques hors AAPG, qui permet d’aborder des sujets très focalisés sur des objectifs précis qui justifient une réponse extrêmement rapide (appels Flash) ou un dispositif particulier (Challenge). Des appels à projets spécifiques, mis en place en dehors du calendrier habituel de l’AAPG, peuvent également être proposés. Ces appels correspondent à des priorités nationales nouvelles, des problématiques scientifiques proposées par des financeurs externes, ou à des appels pilotes ou expérimentaux. Il s’agit par exemple du programme PAUSE-ANR Ukraine pour l’accueil de scientifiques ukrainiens, lancé en 2022 ;
 
@@ -2414,7 +2345,6 @@ Le plan d’action 2024 intègre également des priorités stratégiques défini
 Depuis 2010, l’ANR est aussi le principal opérateur du programme d’investissements d'avenir (PIA), devenu France 2030 en 2021, dans le domaine de l'enseignement supérieur et de la recherche, avec 31 actions qui lui ont été confiées sur l’ensemble des quatre programmes. Elles concernent les centres d'excellence, la santé, les biotechnologies et le champ de la valorisation de la recherche. Au global, l’ANR gère près de 35 Mds€ pour le compte du Secrétariat général pour l’investissement (SGPI), dont 11,2 Mds€ pour les PIA 3 et 4 pour lesquels l’ANR a été désignée opérateur de 8 actions relevant des axes « Soutenir les progrès de l’enseignement et la recherche » et « Valoriser la recherche ».
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Le Programme prioritaire de recherche (PPR) du PIA 3 regroupe un ensemble cohérent d’actions permettant d’investir sur la structuration des moyens de la recherche française à propos de grands enjeux. Il comporte notamment les actions suivantes :
 
@@ -2452,7 +2382,6 @@ Le Programme prioritaire de recherche (PPR) du PIA 3 regroupe un ensemble cohér
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 91 -->
 
 <!-- tableau id=p091-t267 pages=91 -->
 - **Titre** : Enfin, 17 PEPR exploratoires, visant des secteurs scientifiques ou technologiques en émergence, ont également été validés :
@@ -2485,7 +2414,6 @@ Les infrastructures de recherche sont des instruments décisifs, au croisement d
 -de rayonnement scientifique par le soutien aux grands défis de la recherche, de la technologie et de l’innovation ; - de création de richesses économiques, par leurs besoins d’équipements de haute technologie et de haute performance et leur contribution à la chaîne de valeur de l’innovation ; - de présence de notre pays sur l’ensemble des théâtres géopolitiques actuels et futurs que sont l’Europe et les autres continents mais également l’espace, les océans et les pôles ; - de formation et d’attractivité des chercheurs et de diffusion de connaissances clés au sein de la société pour maîtriser l’évolution des concepts et des technologies du XXI e siècle.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 L’édition 2021 de la Feuille de route nationale des infrastructures de recherche compte 108 infrastructures de recherche labellisées. Elle est subdivisée en quatre catégories :
 
@@ -2502,7 +2430,6 @@ Incontournables, les infrastructures de recherche attirent les meilleures équip
 [^7]: 7 Le qualificatif « très grand » dans le label TGIR était mal approprié, certaines « petites » TGIR de par la taille (budget, effectif) coexistant avec de très grandes IR.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 93 -->
 
 #### La stratégie nationale et les enjeux du pilotage des infrastructures de recherche
 
@@ -2525,7 +2452,6 @@ Les IR* financées en titre 3 relèvent de l’action 13 « Grandes infrastructu
 Recherches scientifiques et technologiques pluridisciplinaires.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Les IR* internationales ainsi que les OSI sont financés en titre 6 (dépenses d’intervention-transfert) et sont rattachées à l’action dont elles dépendent selon leur domaine scientifique. Elles figurent tout comme les IR* du titre 3 dans les documents budgétaires.
 
@@ -2560,7 +2486,6 @@ L’harmonisation des pratiques existantes et leur sécurisation sur le plan jur
 Les alliances nationales thématiques de recherche, ou alliances de recherche, ont été créées en 2009 afin de répondre aux évolutions et aux enjeux du système français de recherche et d’innovation : l’accroissement de la performance et de la visibilité de la recherche française passe par la clarification du rôle de ses acteurs, le renforcement de leur autonomie, l’intensification de leurs relations entre elles et avec les autres sphères du monde socioéconomique, notamment les entreprises, l’amélioration de la coordination nationale et européenne et du rayonnement à l’international.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 95 -->
 
 Les cinq alliances de recherche (Aviesan, Ancre, Allistène, AllEnvi et Athéna), couvrent chacune un grand domaine de recherche et réunissent les principaux acteurs publics de la recherche (organismes, universités, écoles) de ce grand domaine ainsi que le CNRS, qui est membre de chacune des alliances au titre de ses dimensions pluri- et interdisciplinaires. Créées sur un modèle léger, contractuel, sans personnalité morale ni allocation par l’État de moyens spécifiques, les alliances participent à l’élaboration des politiques publiques de recherche et d’innovation et de la programmation des moyens de la recherche, en structurant l’expertise des opérateurs, notamment dans le cadre de la préparation de stratégies et de plans nationaux, en coordonnant les priorités des différents opérateurs et en développant des activités collectives de réflexion prospective.
 
@@ -2583,7 +2508,6 @@ Le Hcéres est une autorité publique indépendante (API), depuis le 1er janvier
 -décret n° 2021-1537 du 29 novembre 2021 définissant les règles de la confidentialité et de publicité applicables aux évaluations mentionnées à l’article L114-2 du code de la recherche ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -décret n° 2021-1572 du 3 décembre 2021 relatif au respect des exigences de l’intégrité scientifique par les établissements publics contribuant au service public de la recherche et les fondations reconnues d’utilité publique ayant pour activité principales la recherche publique ;
 
@@ -2616,7 +2540,6 @@ Le collège comprend, jusqu’à son renouvellement prévu à l’automne 2024, 
 Le président, Thierry Coulhon, nommé parmi les membres, dirige le Haut Conseil.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 97 -->
 
 Les décrets de nomination du président et des membres du collège ont été pris le 30 octobre 2020 puis, pour le remplacement des membres démissionnaires, le 27 décembre 2021, le 13 décembre 2022 et le 23 mai 2023.
 
@@ -2653,7 +2576,6 @@ Afin de fournir aux tutelles un outil d’aide au pilotage à travers un diagnos
 Pour finir, en lien avec la perspective de la contractualisation, un travail d’amélioration a été collectivement engagé pour concentrer la force évaluative des rapports et accroître leur impact. Des synthèses rassemblant les conclusions essentielles ont été élaborées à destination des établissements eux-mêmes, ainsi que de leurs principaux partenaires et au premier chef l’État. Les rapports d’université ont été publiés en 2022 accompagnés d’observations du président du Hcéres faisant ressortir les éléments les plus importants de l’évaluation. Et pour qu’un suivi soit réellement assuré, les rapports intègrent désormais non seulement un tableau listant toutes les recommandations formulées dans la conclusion du précédent rapport d’évaluation mais aussi une analyse des contrats d’établissement.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Une évaluation par les pairs, adaptée et diversifiée
 
@@ -2666,7 +2588,6 @@ Les campagnes d’évaluation des unités de recherche, des formations, des éco
 Les transformations de l’organisation du travail du Hcéres – rendues nécessaires par la crise sanitaire de 2020-2022 – ont été poursuivies. La dématérialisation des flux, le travail à distance, les entretiens sur site, en distanciel ou en format hybride notamment, ont été formalisés dans leur usage et font désormais partie des pratiques habituelles.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 99 -->
 
 #### L’évaluation de 2022 en chiffres
 
@@ -2689,7 +2610,6 @@ L’OST réalise en particulier des analyses en appui aux évaluations du Hcére
 L’OST conduit des projets de recherche appliquée et de développement (compréhension et soin des cancers, projet européen INTELCOMP, comparaison des bases de données ouvertes, etc.) qui lui permettent d’améliorer ses données et ses méthodes afin de se maintenir à l’état de l’art.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Promouvoir et garantir l’intégrité scientifique dans l’enseignement supérieur et la recherche
 
@@ -2700,7 +2620,6 @@ Doté de son propre site internet (www.ofis-france.fr), l’Ofis déploie ses ac
 -observatoire (tenue de l’annuaire répertoriant les référents à l’intégrité scientifique, réalisation d’enquêtes) ; - ressources (veille documentaire et règlementaire, partage de bonnes pratiques, mise à disposition d’outils) ; - animation et prospective (groupes de travail, colloques – en 2022 : « Prises de parole des chercheuses et des chercheurs dans l’espace public : quels nouveaux enjeux pour l’intégrité scientifique ? »). Enfin, l’Ofis représente la France dans les instances de coopération européennes et internationales du domaine via deux projets de recherche européens (Responsible open science in Europe et Beyond bad apples) et un engagement affirmé au sein du réseau European network of research integrity offices (ENRIO).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 101 -->
 
 ## 3. L’innovation et le transfert
 
@@ -2747,7 +2666,6 @@ et exercer une activité industrielle. Le crédit d'impôt qui résulte de la pr
 [^8]: 8 Le législateur a choisi de les inscrire parmi les dépenses de recherche éligibles au CIR, bien qu’elles soient en dehors du champ des dépenses de R&D défini dans le référentiel international que constitue le Manuel de Frascati. 9 Taux porté à 50 % pour les dépenses éligibles à compter du 1er janvier 2015 pour les départements d’outre-mer. 10 Taux porté à 50 % pour les dépenses éligibles à compter du 1er janvier 2015 pour les départements d’outre-mer.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -le crédit d’impôt innovation (CII), créé en 2013, dont les dépenses éligibles correspondent à certaines
 
@@ -2780,7 +2698,6 @@ Les dernières évolutions du dispositif CIR ont été votées lors des lois de 
 [^11]: 11 Taux porté à 40 % pour les dépenses d’innovation exposées à compter du 1er janvier 2015 dans les départements d’outre-mer. Depuis le 1er janvier 2020, pour les PME au sens européen dans le cadre de leurs exploitations situées en Corse, le taux de CII est fixé à 35 % pour les moyennes entreprises et à 40 % pour les petites entreprises. 12 Les exonérations de charges sociales du dispositif JEI et JEU ne sont pas comptabilisées ; elles ajouteraient 250 M€ en 2021. 13 60 % dans les départements d’Outre-mer, 35 % pour les moyennes entreprises de Corse et 40 % pour les petites entreprises de Corse. 14 Sans doublon avec les dépenses déclarées au CIR.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 103 -->
 
 6 M€ de dépenses déclarées) pour les PME et à 40 % pour les entreprises de taille intermédiaires (ETI) et les grandes entreprises (GE), dans la limite des 6 M€ de dépenses déclarées.
 
@@ -2815,7 +2732,6 @@ Selon les données de l’OCDE15 de 2020, le financement public de la DIRDE s’
 [^15]: 15 OECD, R&D Direct government funding of BERD, https://stats.oecd.org/ Science and Technology Indicators, juillet 2023. 16 Notons que huit pays avaient ce niveau de soutien en 2019. 17 Les entreprises ayant 4 années pour déposer leur demande de CIR, le MESR publie au cours de l’année civile 2023 des données CIR 2021 provisoires. Au cours de l’année 2024, les données CIR 2021 publiées seront plus complètes, elles deviendront semi-définitives. Enfin, ce sera au cours de l’année 2025 que le MESR publiera les données CIR 2021 définitives.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Tableau 1. Entreprises déclarantes et bénéficiaires du CIR,
 
@@ -2856,7 +2772,6 @@ La classification des bénéficiaires du CIR-recherche selon leur catégorie d�
 [^18]: 18 Sur la logique des politiques de soutien aux activités de R&D, voir Développement et impact du CIR : 1983-2011 (http://cache.media.enseignementsup-recherche.gouv.fr/file/Rapports/85/7/1._Synthese_CIR_Publication_334857.pdf). 19 Plus de 90 % de l’assiette des dépenses déclarées concernent des dépenses de R&D au sens du Manuel de Frascati (OCDE, 2015). 20 Dans le décret n° 2008-1354 du 18 décembre 2008, l’entreprise est la plus petite combinaison d’unités légales constituant une unité organisationnelle de production et jouissant d’une certaine autonomie de décision. Quatre catégories d’entreprises y sont définies : • la catégorie des petites et moyennes entreprises (PME) est constituée des entreprises qui occupent moins de 250 personnes et ont un chiffre d’affaires annuel n’excédant pas 50 M€ ou un total de bilan n’excédant pas 43 M€ ; • la catégorie des entreprises de taille intermédiaire (ETI) est constituée des entreprises qui n’appartiennent pas à la catégorie des PME, qui occupent moins de 5000 personnes et ont un chiffre d’affaires annuel n’excédant pas 1 500 M€ ou un total de bilan n’excédant pas 2 000 M€ ; • la catégorie des grandes entreprises (GE) est constituée des entreprises qui ne sont pas classées dans les catégories précédentes.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 105 -->
 
 Les PME (resp. ETI) représentent 84 % (resp. 14 %) des entreprises bénéficiaires du CIR-recherche, apportent 30 % (resp. 26 %) des dépenses de recherche déclarées et bénéficient d’une part légèrement plus élevée 31 % (resp.
 
@@ -2898,7 +2813,6 @@ Que ce soit pour déclarer des dépenses de recherche ou d’innovation, les PME
 La créance recherche est, au contraire, portée à 60 % par des entreprises du secteur industriel, dans lequel se situent en majorité les grandes entreprises déclarantes.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Graphique 3. Distribution des créances de recherche et d’innovation par grand secteur, en 2021
 
@@ -2965,7 +2879,6 @@ Si la distribution régionale de la créance correspond largement à celle des d
 Sur l’année 2021, le taux moyen du CIR-recherche, 29 % en France métropolitaine, est de 50 % dans les régions ultramarines. Concernant le CII, de 20 % en métropole, il est de 38 % en Outre-Mer et de 35 % en Corse.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 107 -->
 
 <!-- tableau id=p107-t110 pages=107 -->
 - **Titre** : Tableau 3. Distribution régionale du CIR-recherche et du CII, en 2021
@@ -2999,7 +2912,6 @@ Au terme de plusieurs missions21 visant à alimenter la réflexion sur les réfo
 [^21]: 21 Notamment « mission sur les « aides à l’innovation », confiée à Messieurs Jacques LEWINER, Ronan STEPHAN, Stéphane DISTINGUIN et Julien DUBERTRET, pour retracer l’évolution du système des aides à l’innovation en France et formuler des propositions pour simplifier et renforcer les dispositifs de soutien à l’innovation et lever les freins réglementaires ou culturels à l’innovation (mars 2018) et mission sur « le transfert de technologie aux start-ups », confiée à François JAMET (juin 2019).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 - la révision du décret sur le mandataire unique, également réalisée dans le cade la loi PACTE ;
 
@@ -3016,7 +2928,6 @@ Au terme de plusieurs missions21 visant à alimenter la réflexion sur les réfo
 La gestion de la propriété intellectuelle fait partie intégrante de la « chaîne de valorisation » et représente des enjeux décisifs dans le transfert de technologie de la recherche publique vers les entreprises. L’activité des établissements de recherche publique dans ce domaine peut être mesurée notamment par le nombre de demandes de brevets publiées. Parmi les 20 premiers déposants français selon le nombre de demandes de brevets publiées auprès de l’INPI (Institut national de la propriété intellectuelle) ou des principaux autres offices en 2022 se trouvent le CEA à la 3e place (672 demandes publiées), le CNRS à la 6e place (354 demandes publiées), IFP Energie nouvelles à la 15e place (167 demandes publiées).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 109 -->
 
 Quinze établissements de recherche, d’enseignement supérieur et établissements de l’État, dont quatre entrants, sont parmi les 50 premiers déposants de brevets à l’INPI en 2022 (douze en 2021). Huit établissements d’enseignement supérieur sont présents dans le palmarès. Le premier d’entre eux, l’université Claude Bernard Lyon 1 gagne neuf places et se place au 24e rang. Trois entrants : l’institut polytechnique de Grenoble au 40e rang, Aix-Marseille université à la 40e place et l’université de Montpellier au 49e rang. L’action nationale pour la promotion de la propriété intellectuelle s’articule autour de deux axes principaux :
 
@@ -3029,7 +2940,6 @@ La proximité avec les PME et la disponibilité des agents en charge de la diffu
 -des centres de ressources technologiques (C.R.T.), structures d’interface qui assistent directement les entreprises et plus particulièrement les PME dans la définition de leurs besoins, en participant au développement de leurs activités par le biais de l’innovation et de la technologie, et en s’appuyant sur des réseaux de compétences. Ils disposent de moyens technologiques et analytiques propres et proposent une gamme de prestations sur catalogue et sur mesure, qui font l’objet de devis et facturation aux entreprises ; - des cellules de diffusion de technologies (C.D.T.), qui exercent également des activités de conseil et de développement technologique. Ne disposant pas de moyens analytiques et technologiques, les C.D.T. ont essentiellement des activités de diagnostic et de conseil en développement technologique, répondant aux besoins spécifiques des entreprises ;
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -des plates-formes technologiques (P.F.T.), dont la mission est d’organiser, sur un territoire, le soutien apporté à la modernisation des entreprises par un réseau d’établissements d’enseignement du secondaire et du supérieur disposant de plateaux techniques identifiés autour d’une thématique commune. Les P.F.T. ont aussi un objectif pédagogique et d’insertion professionnelle des élèves et étudiants de niveau bac - 3/+3 principalement.
 
@@ -3044,7 +2954,6 @@ Les sociétés d’accélération du transfert de technologie (SATT) et les cons
 − financer les phases de maturation des inventions et de preuve de concept ; − assurer une prestation de services de valorisation auprès des acteurs locaux de la recherche et développement. Les SATT sont des sociétés de droit privé (sociétés par actions simplifiées) dont l’actionnariat strictement public est financé par les fonds du PIA. L’actionnariat est réparti entre les établissements d’enseignement supérieur et de recherche, les organismes de recherche (67 %) et l’État (33 %, portés par Bpifrance). Une « convention bénéficiaire », accompagnée de plusieurs annexes telles que le plan d’affaires sur dix ans ou les statuts de la société, est signée entre les parties, pour permettre la création effective de la société. Des statuts spécifiques ont été rédigés par le comité de pilotage du F.N.V. pour répondre aux contraintes et aux exigences du modèle des SATT. Les SATT de la vague A (Lutech, Erganeo – ex. IdfInnov, Sud-Est, Toulouse Tech Transfert et Conectus) ont été évaluées en décembre 2014. Les quatre SATT de la vague B (AST, Ouest Valorisation, AxLR et Nord) ont été à leur tour évaluées en 2015. Cette évaluation a permis à l’État de dresser un bilan de leur première période triennale d’activité à l’issue de laquelle l’État a validé la poursuite du financement de ces neuf SATT pour une deuxième période triennale. L’évaluation de la deuxième période triennale des vagues A et B a été réalisée fin 2018 et a conduit à la poursuite du financement de ces neuf SATT pour une troisième période triennale. Cependant, une période probatoire d’un an a été arrêtée concernant trois d’entre elles : Erganeo, Ouest Valorisation et Nord, compte tenu de leurs performances qui étaient en deçà des attentes. Un point de rendez-vous a été prévu à un an avec ces trois SATT, avec la mise en place d’un suivi rapproché par l’État. À la suite des efforts de redressement constatés lors de ces trois points de rendez-vous qui ont eu lieu en 2020, l’État a décidé la levée de la période probatoire pour ces 3 SATT (Erganeo, Ouest Valorisation et Nord). Un nouveau point de rendez-vous a été cependant programmé à 18 mois pour les SATT Erganeo et Nord. Ces rendez-vous ont eu lieu en 2021 et ont permis de confirmer la poursuite des efforts de redressement mis en œuvre par ces deux SATT à l’issue de la levée de leur période probatoire en 2020. Trois SATT de la vague C (Sayens – ex. Grand Est, Pulsalys et Grand Centre) ont été évaluées en fin d’année 2016 par l’État afin de dresser un bilan de leur première période triennale d’activité.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 111 -->
 
 Pour la SATT Pulsalys et la SATT Sayens, l’État a décidé d’accorder en 2017 un financement pour la seconde période triennale avec un premier versement permettant la recapitalisation et le recouvrement du besoin de trésorerie. Un point de rendez-vous avec l’État a eu lieu avec Sayens et Pulsalys en 2019, à la suite duquel l’État a accordé le second versement de la seconde période triennale afin de leur permettre de disposer de la trésorerie suffisante jusqu’à leur prochaine évaluation par l’État. Suite à cette évaluation, qui a eu lieu en 2020, l’État a décidé de leur accorder un financement pour la troisième période triennale en deux versements avec un point de rendez-vous à 18 mois. Pour la SATT Grand-Centre, suite à l’évaluation de sa première période triennale d’activité par l’État, un président par intérim a été nommé à la fin du premier semestre 2017, avec pour mission de mettre en place un plan de redressement. Ce plan de redressement n’ayant pas donné satisfaction au regard des objectifs fixés, l’État a décidé, début 2018, de mettre la SATT Grand Centre en extinction, avec une demande de proposition d’un modèle alternatif aux établissements actionnaires sous un délai d’un an. Quatre expérimentations ont été validées par l’État : C-Valo, Agence Aliénor Transfert, Clermont Auvergne Innovation (CAI) et le rapprochement de l’université de la Rochelle avec la SATT AST. La mise en œuvre de l’extinction de la SATT Grand Centre a nécessité des délais plus longs que ceux évalués initialement. La mise en place des conventions et le déblocage des fonds pour l’expérimentation CAI (qui reprend la structure juridique de l’ex- SATT Grand Centre) ont été retardés. L’actionnariat de CAI et le transfert d’actifs de l’ex SATT Grand Centre vers les différents établissements concernés sont effectifs depuis le 17 avril 2023, ce qui solde la clôture de l’ex-SATT Grand Centre. L’évaluation par l’État de la première période triennale d’activité des deux dernières SATT de la vague C (Linksium et Paris-Saclay) a été réalisée en septembre 2017. Leur refinancement pour leur deuxième période triennale d’activité a été décidé en début d’année 2018. Un point de rendez-vous avec l’État a eu lieu avec Linksium et Paris-Saclay en 2019, à la suite duquel l’État a accordé le second versement de la seconde période triennale afin de leur permettre de disposer de la trésorerie suffisante jusqu’à leur prochaine évaluation par l’État. Suite à cette évaluation, qui a eu lieu en 2020, l’État a décidé de leur accorder un financement pour la troisième période triennale en deux versements avec un point de rendez-vous à 18 mois. Par ailleurs, en 2017, 33 M€ ont été alloués pour financer des projets expérimentaux de structures de valorisation dans les territoires ne disposant pas d’une SATT (notamment la Normandie et l’Université « Paris Sciences et Lettres ») et adapter les SATT qui présentent des difficultés de fonctionnement en décidant, le cas échéant, leur remplacement par des organisations ad hoc plus adaptées (c’est le cas des 4 expérimentations complémentaires des SATT créées après l’extinction de la SATT Grand Centre). L’évaluation en 2020, des expérimentations « Normandie valorisation » et « PSL valorisation » après deux années d’activité a été positive. Ces expérimentations ont donc été reconduites dans leurs activités pour 3 ans jusqu’en 2022. 23,25 M€ ont été alloués à 7 expérimentations par décision du Premier ministre (DPM).
 
@@ -3069,7 +2978,6 @@ Les expérimentations (hormis Linkinnov) ont été expertisées fin 2022 dans le
 - 2 M€ pour C-Valo ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 - 4 M€ pour PSL innovation. Pour accélérer le développement des SATT, l’État a décidé de mobiliser 200 M€ maximum sur la période 2022-2024 au sein du volet « Accélération » de l’action FNV dans le cadre du 3e programme d’investissements d’avenir (PIA 3). L’objectif de cet appel à projet est de pérenniser, après échéance du financement du PIA, la mission de valorisation des inventions issues des laboratoires de recherche (maturation, transfert, prestations, etc.) des SATT. Plus précisément, il est attendu, dans le cadre de cet appel à projet, que les SATT renforcent leur :
 
@@ -3105,7 +3013,6 @@ Les SATT classées dans le groupe 3 ne répondent pas de manière satisfaisante 
 − le réseau des SATT propose une action commune déclinée en 7 sous actions, chacune pilotée par une SATT, pour un montant de 19,7 M€ ; − un projet de coordination territoriale entre les SATT Conectus, Sayens et Nord pour un montant de 2,4 M€.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 113 -->
 
 <!-- tableau id=p113-t131 pages=113 -->
 - **Titre** : L’évaluation de ces propositions par l’État a permis le financement d’actions mutualisées à hauteur des montants indiqués dans le tableau ci-dessous :
@@ -3134,7 +3041,6 @@ Dans le cadre du plan France 2030, visant à développer la compétitivité indu
 Pour accélérer la dynamique d’innovation des écosystèmes territoriaux, le Gouvernement déploie sur tout le territoire des Pôles universitaires d’innovation (PUI). Menée dans le cadre de France 2030, cette politique ambitieuse permettra d’accélérer l’utilisation des résultats de la recherche au profit des Françaises et des Français. En s’appuyant pleinement sur la mission d’innovation des établissements publics de l’enseignement supérieur et de la recherche, l’ambition des PUI est d’avoir derrière chaque découverte scientifique le réflexe de l’innovation, d’encourager la prise de risque et de générer davantage de projets innovants issus de la recherche publique, au profit de la société et de l’économie. Dans la continuité de la structuration des écosystèmes d’innovation poussées par l’État depuis 2010 et du plan deeptech lancé en 2019, les PUI capitalisent sur l’ensemble des initiatives, compétences, outils et acteurs de l’innovation existants à l’échelle locale pour en renforcer l’articulation et la coordination, accélérer le transfert et la création de start-up, renforcer les interactions avec les entreprises. Leur capacité à accroître l’efficience et l’impact des acteurs collectivement est au cœur de la démarche engagée. Après une phase d’expérimentation lancée fin 2021 autour de 5 établissements pilotes (Clermont-Auvergne Université, Normandie Université, Sorbonne Université et les universités Montpellier et Strasbourg), un appel à propositions a été ouvert le 7 décembre 2022. À l’issue de la sélection par un comité composé de six personnalités qualifiées, 24 lauréats ont été sélectionnés et 5 autres projets ont été retenus dans une phase d’amorçage afin de s’engager dans une démarche de structuration. 166 M€, opérés par Bpifrance et l’ANR, sont consacrés au déploiement national des PUI, dont 25 M€ issus de la LPR.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Les consortia maturation/pré-maturation
 
@@ -3151,7 +3057,6 @@ Ce plan, initié par le MESR et opéré par Bpifrance à partir de début 2019, 
 − accroître le nombre de start-up deeptech : 500 start-up deeptech par an d’ici 2030 (contre 250 environ en 2021) ; − renforcer la croissance des start-up deeptech : 25 licornes dont 50 % deeptech ; − dynamiser les écosystèmes d’innovation sur les territoires et par filière.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 115 -->
 
 Il comprenait entre 2019 et 2021 :
 
@@ -3166,7 +3071,6 @@ Le concours d'innovation i-Lab initié en 1999 par le ministère chargé de la r
 − 556 M€ mobilisés ; − taux de réussite global sélectif de 15 % ; − plus de 2 200 entreprises créées, avec un taux de pérennité de l’ensemble des entreprises lauréates de 65 % ; − des dizaines d’entreprises cotées sur le marché boursier Euronext, dont 5 d’entre-elles également cotées au NASDAQ : Innate Pharma, Nanobiotix, Plant Advanced Technologies Pat, Erytech Pharma et Cellectis ; − 70 % des projets issus ou en lien avec la recherche publique. Par ailleurs, le concours mobilise chaque année l’écosystème d’innovation français : plus de 50 % des entreprises lauréates sont issues de la recherche française. En 2022, 1/3 des projets ont été maturés dans une SATT, 70 % des brevets étaient déposés par un établissement public et 1 projet lauréat sur 2 était accompagné par un incubateur public.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 En plus de détecter les meilleurs projets, la procédure de sélection vise à accompagner les primo-entrepreneurs en leur permettant de prendre conscience de certaines faiblesses de leur dossier et d’en améliorer la qualité afin de lever des fonds plus facilement. Depuis 2021, le Concours d’innovation i-Lab est inclus dans le périmètre du Programme d’investissements d’avenir (PIA  4). Les crédits sont portés par le programme 425 « Financement structurel des écosystèmes d'innovation », qui regroupe un ensemble de dispositifs d'aide aux entreprises innovantes, sous l’égide du SGPI. Il est financé à hauteur de 30 M€ par an.
 
@@ -3177,7 +3081,6 @@ Les incubateurs ont été créés dans le cadre de la loi sur l’innovation et 
 [^22]: 22 Les projets ou les entreprises « issus de la recherche publique » exploitent des résultats protégés (brevets, logiciels, savoir-faire) issus d’établissements de recherche publique, cette exploitation étant encadrée par un accord de transfert de technologies (cession ou licence). Les projets ou les entreprises « liés à la recherche publique » sont des projets qui s’appuient sur des compétences, des expertises, ou des moyens matériels de laboratoires publics de recherche pour pouvoir démarrer leur activité. Les liens avec ces laboratoires doivent être formalisés par des contrats de collaboration de recherche ou de prestation de service. Les contrats CIFRE sont considérés comme un lien.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 117 -->
 
 #### La jeune entreprise innovante (JEI)
 
@@ -3202,7 +3105,6 @@ Le statut de JEI ouvre également droit à des exonérations fiscales (exonérat
 [^23]: 23 La loi de finances de 2023 annule l’augmentation de l’âge limite de 8 ans à 11 ans pour bénéficier de la partie exonération fiscale, mise en place par la loi de finances de 2022.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Dépenses fiscales relatives aux exonérations totale ou partielle des bénéfices réalisés par les JEI (existantes au 01/01/2004 ou créées entre le 01/01/2004 et le 31/12/2023) et les JEU
 
@@ -3252,7 +3154,6 @@ Le tableau ci-dessous présente le nombre d’établissements, les effectifs con
 Le dispositif CIFRE (convention industrielle de formation par la recherche) a vocation à favoriser les échanges entre les laboratoires de recherche publique et les entreprises, ainsi que l’emploi des docteurs dans les entreprises. Instauré en 1981, ce dispositif est fondé sur une coopération de trois ans entre une entreprise, un laboratoire de recherche et un diplômé de grade master. L'entreprise s'engage à embaucher le diplômé en CDD de 36 mois ou CDI pour lui confier une mission de recherche en liaison directe avec le laboratoire académique.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 119 -->
 
 Ce travail de recherche constitue le socle de la thèse de doctorat à soutenir en fin de convention. L'État verse durant les trois années, une subvention forfaitaire annuelle à l'entreprise de 14 k€. L'employeur s'engage à rémunérer son employé-doctorant au-dessus d’un salaire minimum prédéfini. Il est établi un contrat de collaboration entre l’entreprise et le laboratoire qui définit les conditions de la coopération.
 
@@ -3279,7 +3180,6 @@ Créé en 2006, le dispositif Carnot a pour objectif de favoriser l’apport de 
 Le label Carnot a pour cible les entités qui placent la recherche contractuelle au cœur de leur stratégie. Celles-ci doivent remplir de manière stricte un ensemble de critères permettant de leur attribuer un label attestant de leur capacité à répondre aux demandes des entreprises et leur donnant de la visibilité auprès de ces dernières. Le dispositif consiste à doter de moyens supplémentaires les structures réalisant une part importante de leur activité de recherche en relation avec des entreprises. En effet, l’accroissement de cette part peut entraîner des difficultés de ressourcement scientifique des structures de recherche et cette dotation complémentaire doit permettre aux structures labellisées de développer ce ressourcement afin de conserver l’avance scientifique nécessaire à leur performance et à leur attractivité à l’égard des entreprises. Les instituts Carnot sont fédérés au sein d’un réseau animé par l’association des instituts Carnot. Le ministère de l’enseignement supérieur et de la recherche assure le pilotage du dispositif et fixe ses orientations. Il s’appuie sur l’Agence nationale de la recherche (ANR), missionnée pour appliquer ses décisions et lui rendre compte de la gestion du dispositif et des difficultés rencontrées.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Le dispositif Carnot a connu, depuis sa création, quatre vagues de labellisation. Un comité de sélection de suivi et d’évaluation, dit « Comité Carnot », composé de personnalités qualifiées, est constitué à chaque appel à candidatures. Dans le cadre de la vague actuelle, 39 instituts Carnot sont labellisés depuis 2020. Un appel à candidatures pour une cinquième vague de labellisation, dont les modalités et objectifs précis restent à définir, doit être publié au cours du 2nd semestre 2024. Le dispositif Carnot a, en outre, été consolidé par un fonds de 600 M€, provenant du PIA, réservé à ces instituts. Dans ce cadre, 4 projets destinés à renforcer les liens des instituts Carnot avec les PME et leur développement à l'international et 8 projets destinés à structurer l’offre de compétences des instituts Carnot par filière économique ont été financés sur des périodes de 5 à 6 ans. De plus, afin de permettre à de nouveaux laboratoires de s’impliquer dans la recherche partenariale et donc d’intégrer le dispositif Carnot à terme, 9 Tremplins Carnot avaient été sélectionnés pour trois ans. Il est à noter que sur ces 9 Tremplins Carnot, 7 sont devenus des instituts Carnot lors de la dernière vague de labellisation, témoignant ainsi de la pertinence de ce dispositif. L’ensemble de ces actions est aujourd’hui clos. Concernant le volume d’activité contractuelle, les recettes globales de l’exercice 2021 (constatées en 2022) pour les 39 instituts Carnot s’élèvent à environ 600 M€, contre 530 M€ en 2020 et 550 M€ en 2019. Cela représente une évolution positive de 13 % sur un an, après une baisse de 3,5 % entre 2019 et 2020. Sur ce total, les recettes réalisées auprès des PME et ETI s’élèvent à 143 M€.
 
@@ -3290,7 +3190,6 @@ Le financement Carnot est réparti entre les instituts en fonction du volume d�
 Afin de renforcer la recherche partenariale, les pouvoirs publics ont, dans le cadre du programme d’investissements d’avenir, lancé en 2010 des appels à projets pour la création d’Instituts de recherche technologique (I.R.T.) et d’Instituts de transition énergétique (I.T.E. – ex I.E.E.D.), pour un budget total de 3 Md€ (2 Md€ pour les I.R.T. et 1 Md€ pour les I.T.E.). L’objectif poursuivi est de renforcer la compétitivité par la recherche industrielle dans des filières technologiques stratégiques et la structuration d’écosystèmes puissants et performants d’innovation et de croissance autour de pôles de compétitivité en intégrant dans une même structure les acteurs publics et privés. Les I.R.T. et les I.T.E. organisent et pilotent des activités de recherche technologique orientées « marché » et répondant aux besoins des entreprises. Ils renforcent l’écosystème local d’innovation ainsi que le triangle formation-recherche-innovation sur quelques domaines français d’excellence. Ils apportent également leur soutien aux pôles de compétitivité.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 121 -->
 
 Il y a actuellement 8 I.R.T (B-COM, BIOASTER, JULES VERNE, M2P, NANOELEC, RAILENIUM, SAINT EXUPERY et SYSTEMX) et 7 I.T.E. (EFFICACITY, FRANCE ENERGIES MARINES, INES.2S, IPVF, NOBATEK/INEF4, SUPERGRID INSTITUTE ET VEDECOM) opérationnels. Ces instituts associent des industriels (au total plus de 700 partenaires privés grands groupes dont 70 % des groupes industriels du CAC 40, 150 ETI et 500 PME) et des organismes de recherche, des universités, des écoles, autour d’une feuille de route commune de recherche technologique. À la fin 2022, les IRT et les ITE ont déposé plus de 3 776 titres de propriété intellectuelle, publié 3 423 articles scientifiques dont une grande majorité dans des revues à comité de lecture, déployé de l’ordre d’une centaine de plateformes technologiques et, sans que cela soit jusqu’à présent leur principale finalité, créé 23 start -up. Les I.R.T. et les I.T.E. font régulièrement l’objet d’évaluations (y compris par le HCERES). La dernière évaluation, impliquant des experts externes et qui avait pour but d’éclairer le Gouvernement sur le financement pour la période 2023-2024 (financement qui avait été conditionné à l’atteinte d’objectifs individualisés pour chaque institut), a été finalisée fin 2022. Elle a conduit à une décision de la Première ministre pour le déblocage de la tranche conditionnelle de financement à hauteur de 174 M€ pour l’ensemble des instituts. Ce total porte à 1,5 Md€ l’engagement budgétaire de l’État depuis 2013.
 
@@ -3301,7 +3200,6 @@ Pour faire suite à la phase IV des pôles de compétitivité (2019-2022), l’�
 -faire émerger des écosystèmes plus forts, mieux interconnectés et en capacité de répondre aux défis tant nationaux que régionaux grâce à des rapprochements ; - renforcer le développement de l’action des pôles au niveau européen, pour confirmer les succès de la phase IV et amplifier le rayonnement international de nos écosystèmes d’innovation en mobilisant les financements européens ; - soutenir les PME et start-up françaises dans leurs transformations et leur développement, en accompagnant des projets d’innovation et d’industrialisation technologiquement exigeants et structurants pour les filières industrielles, en cohérence avec le déploiement de France 2030 et les priorités régionales. Les résultats de cet appel à candidatures ont été publiés en mars 2023. Pour cette 5 e phase, 55 pôles sont labellisés, dont 8 pour une période probatoire (allant jusqu’à deux ans).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ## 4. Les coopérations entre acteurs et la politique territoriale
 
@@ -3342,7 +3240,6 @@ Ils n’assurent pas tous une coordination territoriale. Ils portent éventuelle
 Tous les établissements publics expérimentaux sont reconnus et classés en bonne position dans les classements internationaux généraux et spécialisés (l’Université Paris sciences et lettres est première dans le classement des jeunes universités du THE et l’Université Paris Saclay est seizième dans le classement de Shanghai). Les sites ont donc gagné en visibilité.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 123 -->
 
 Ils ont contribué à simplifier le paysage de l’enseignement supérieur et de la recherche via des regroupements significatifs tels que des fusions y compris avec des organismes de recherche (Université Paris Cité, Université Gustave
 
@@ -3393,7 +3290,6 @@ Montpellier, Nantes Université, Université Paris-Panthéon-Assas, Université 
 Toulouse Capitole). L’Université Paris sciences et lettres (Université PSL) a vu ses statuts pérennisés sous la forme d’un grand établissement par décret n° 2022-1475 du 24 novembre 2022.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 D’autres projets de création d’établissements publics expérimentaux sont à l’étude, en particulier à Lyon, en Bretagne et en Bourgogne Franche Comté.
 
@@ -3426,14 +3322,12 @@ Ces EPE témoignent de la dynamique territoriale de ces regroupements portés pa
 Une approche transversale du dispositif de formation, de recherche et d’innovation du territoire à travers les Strater (stratégie territoriale de l’enseignement supérieur et de la recherche) La démarche Strater vise à proposer des outils d’aide à la réflexion stratégique à l’échelle des sites. Elle a pour objectif d’établir des éléments de diagnostic et des analyses de l’enseignement supérieur, de la recherche et de l’innovation sur les différents territoires. Il s’agit de présenter, sous l’angle d’une vision globale de sites (les régions et les sites de regroupements), l’état des lieux de l’enseignement supérieur, de la recherche et de l’innovation (grands chiffres, tendances, structuration des acteurs, potentiel de formation et de recherche). Dix-neuf diagnostics Strater ont été élaborés en 2011 et se sont enrichis au fil des éditions, notamment par la prise en considération des projets lauréats aux différents programmes Investissements d’avenir et leurs conséquences sur les territoires en termes de structuration de l’enseignement supérieur et de la recherche et de financements additionnels. En 2016, les diagnostics ont été établis sur le périmètre des nouvelles régions métropolitaines. La démarche Strater s’est poursuivie en 2017 par l’élaboration de diagnostics sur l’ensemble des 26 sites de regroupements mis en place en application de la loi de 2013 (19 COMUE et 7 associations). L’édition suivante, sur le périmètre des treize régions et des territoires d’Outre-mer, a été publiée en décembre 2020. Les diagnostics ont été reconfigurés pour intégrer les différents niveaux de l’organisation territoriale du système d’enseignement supérieur, de recherche et d’innovation et notamment la dimension régionale, métropolitaine et infra-métropolitaine. Les stratégies de spécialisation des sites et leurs traductions en termes de partenariats avec l’environnement socio-économique et de création ou de développement d’entreprises innovantes sont également intégrées à la démarche. L’édition 2022 a développé une approche analytique : en plus d’une note d’enjeux et de l’analyse « forces faiblesses opportunités menaces », des résumés analytiques en tête de chaque chapitre orientent les Strater vers l’aide à la décision, en mettant en valeur quelques éléments clés et contextuels. 19 Strater (13 pour la France métropolitaine et 6 pour les départements et territoires d’Outre-mer) ont été publiés en juillet 2022. Les aspects de niches d’excellence dans les territoires ont été consolidés. L’accent a été mis sur la caractérisation des sites que ce soit en termes de recherche, de formation ou de dispositifs d’innovation. Une annexe spécifique, commune à tous les Strater et Stratom, apporte des éléments de comparaison entre les régions et leur permet de se situer les unes par rapport aux autres, en fonction d’un certain nombre d’indicateurs. L’édition 2023/2024 est en cours de finalisation selon un périmètre « regroupements » : Comue et associations issues de la loi de 2013, Comue expérimentales, conventions de coordination territoriales et EPE issus de l’ordonnance de décembre 2018 relative à l'expérimentation de nouvelles formes de rapprochement, de regroupement ou de fusion d’établissements d'enseignement supérieur et de recherche.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 125 -->
 
 #### Analyse et diagnostic qui alimentent la réflexion stratégique territoriale
 
 L’exercice Strater a pour objectif de nourrir une réflexion stratégique sur les politiques en matière d’enseignement supérieur, de recherche et d’innovation, à l’échelle de chaque territoire. Il éclaire le processus de contractualisation de site, notamment les contrats d’objectifs, de moyens et de performance (COMP) et les dialogues de performance en apportant des éléments contextuels, des informations sur le programme France 2030 ou sur les classements internationaux. Il peut aussi servir de support aux dialogues stratégiques régionaux entre le recteur de région académique et ses partenaires, en application du décret du 10 décembre 2015 relatif aux régions académiques. Les recteurs ont d’ailleurs été consultés à l’automne 2020 sur les évolutions souhaitées ainsi que les délégués régionaux académiques à la recherche et à l’innovation (DRARI). L’IGESR, ainsi que la Cour des Comptes, les consultent lors de leurs travaux d’expertises en rapport avec le déploiement de l’ESRI dans les territoires. Ils sont également utilisés afin de préparer les déplacements de la Ministre ou des directrices générales. Il peut également alimenter, si les Régions le souhaitent, l’élaboration des schémas stratégiques régionaux de l’enseignement supérieur, de la recherche et de l’innovation. Un projet de numérisation est en cours pour faciliter l’accès aux Strater et Stratom, la recherche d’informations et de données et leur mise à jour au fil de l’eau.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### 4.1.3. Les organismes de recherche et les contrats de sites
 
@@ -3458,7 +3352,6 @@ Le patrimoine immobilier bâti des établissements publics d’enseignement sup�
 La politique immobilière du MESR vise à améliorer l’attractivité des établissements publics d’enseignement supérieur en garantissant un patrimoine de qualité, facteur de réussite des étudiants et d’une recherche reconnue. Les enjeux du MESR dans ce domaine sont la mise à disposition des opérateurs d’un parc immobilier dans un état satisfaisant, répondant à leurs différentes missions (enseignement, recherche, documentation, vie étudiante), qui soit fonctionnel et adapté à l’évolution des usages en vue d’offrir de bonnes conditions de travail et de vie à l’ensemble de la communauté universitaire (étudiants, enseignants, chercheurs, personnels administratifs et techniques). Ce patrimoine doit respecter les normes en vigueur (notamment en termes de sécurité et de sûreté) et favoriser l’inclusion (mise en place des agendas d’accessibilité programmée, les Ad’AP). La politique portée par le MESR doit également accompagner la nécessaire évolution de l’immobilier universitaire vers des campus durables qui prennent en compte la transition écologique et énergétique (rénovation thermique des bâtiments, notamment dans le cadre des obligations du décret éco-énergie tertiaire) et la transition numérique (mise en place de bâtiments intelligents, etc.). Par ailleurs, en cohérence avec la politique immobilière de l’État, les établissements publics d’enseignement supérieur sont encouragés à optimiser leur parc immobilier par une meilleure utilisation des locaux existants et des mutualisations des activités et des espaces, notamment au niveau des sites. Cette démarche doit renforcer la soutenabilité financière de la politique immobilière universitaire en permettant une meilleure maîtrise des coûts de fonctionnement et d’entretien, ce qui répond également à la politique de transition écologique et de sobriété énergétique de l’État. Le MESR accompagne la professionnalisation de la fonction immobilière des opérateurs, qui repose notamment sur un pilotage immobilier performant, rendu possible par une connaissance approfondie du patrimoine tant quantitative que qualitative. Cette connaissance a pu être renforcée avec le déploiement depuis 2016 des outils « référentiel technique - RT-ESR » (collecte de données) et « l’outil d’aide à la décision OAD-ESR » (restitutions, tableaux de bord et indicateurs), mis en place avec la direction de l’immobilier de l’État (DIE). La politique immobilière du MESR vise également à renforcer l’autonomie des établissements dans le domaine immobilier.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 127 -->
 
 Le MESR a également développé des outils, en lien avec les établissements, pour les accompagner dans leurs démarches de valorisation immobilière comme le référentiel immobilier de l’enseignement supérieur et de la recherche, qui permet aux établissements d’évaluer les investissements nécessaires à leurs projets immobiliers. La politique immobilière des établissements doit se traduire par la mise en œuvre d’une véritable stratégie patrimoniale cohérente au niveau des sites avec l’élaboration de schémas directeurs immobiliers. La stratégie mise en œuvre doit rechercher notamment la maîtrise des surfaces et des coûts (anticipation des coûts induits par les investissements immobiliers, programme pluriannuel immobilier, etc.). À cet effet, le MESR relaie auprès de ses opérateurs les campagnes successives de schémas pluriannuels de stratégie immobilière (SPSI), portées par la direction de l’immobilier de l’État (DIE). Le MESR incite les établissements à définir une stratégie immobilière qui réponde à la fois aux objectifs de la politique immobilière de l’État (préservation, optimisation et modernisation) et à leurs missions. Pour la nouvelle vague de SPSI, le MESR prévoit un accompagnement de ses opérateurs qui s’appuie notamment sur les services immobiliers des rectorats et de nombreux échanges en mode itératif, pour améliorer la qualité des SPSI rendus. Par ailleurs, l’existence d’un SPSI à jour fait partie des indicateurs de pilotage des établissements publics de l’enseignement supérieur suivis par le MESR.
 
@@ -3473,7 +3366,6 @@ Les investissements immobiliers réalisés en faveur des établissements publics
 D’autres projets, par leur importance ou par leur spécificité, peuvent faire l’objet d’un financement ad hoc sur le programme 150.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### 4.2.2.1. Les CPER Contrats de plan État-régions 2015-2020
 
@@ -3500,7 +3392,6 @@ Pour la nouvelle génération de CPER 2021-2027, dont la vocation territoriale e
 - les campus durables, au service de la transition environnementale, l’accent étant mis sur la rénovation énergétique et la mise aux normes du parc immobilier universitaire, la sécurisation des campus ainsi que le développement d'une offre de logement social étudiant de qualité ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 129 -->
 
 - la santé, en accordant une attention particulière aux projets de remise à niveau des locaux destinés aux formations de santé ;
 
@@ -3525,7 +3416,6 @@ Les contrats de convergence et de transformation des collectivités d’Outre-me
 Fin 2022, le montant total des crédits mis en place au titre des CCT (hors Guyane et Polynésie française) par le MESR pour la période 2019-2022 s’élève à 13,8 M€ en AE et 7,6 M€ en CP sur le seul programme 150. L’enveloppe prévue pour 2023 au titre des CCT (5,7 M€) portera le montant d’AE mis en place à 19,5 M€ sur le programme 150, ce qui représente un taux d’exécution en AE de 73 %. Les CCT de la Guadeloupe et de La Réunion seront exécutés à 100 % alors que celui de la Martinique à 87 % et de Mayotte à 20 % en raison de l’avancement de la seule opération inscrite (extension du CUFR de Mayotte). Le montant de CP programmé pour 2023 est de 7,8 M€, ce qui porterait le taux de couverture des AE ouvertes entre 2019 et 2023 à 79 %. En 2022, les CCT avaient été étendus à la Polynésie française et à la Nouvelle-Calédonie avec une enveloppe totale de 2,3 M€ dont 1,5 M€ engagés en 2022 pour la Polynésie française (extension de la bibliothèque universitaire de l’université de Polynésie française) et 0,8 M€ en 2023 pour la Nouvelle-Calédonie (opération Vectopôle 2). Une nouvelle génération de CCT pour la période 2024-2027 fera l’objet d’une contribution du MESR afin de financer des opérations immobilières des établissements d’enseignement supérieur implantés en Outre-mer.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### 4.2.2.2. L’opération Campus
 
@@ -3558,7 +3448,6 @@ Au 31 décembre 2022, les engagements sur intérêts intermédiaires hors Saclay
 - le campus innovant du Havre a été abandonné. Certains sites ont eu recours à l’emprunt auprès de la CDC et de la BEI pour financer les opérations immobilières. Trente contrats de prêts ont été signés par les établissements porteurs de projets depuis 2012, principalement en
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 131 -->
 
 2016 et 2017. Quinze contrats l’ont été avec la CDC pour un montant total de 500 M€ et quinze avec la BEI pour un montant total de 1,16 Md €. Ces prêts sont remboursés par les porteurs de projets grâce aux intérêts des dotations non consomptibles perçus annuellement. S’agissant du site de Paris-Saclay, la majorité des opérations immobilières et d’aménagement secondaire prévues ont été validées dans le cadre des financements du programme d’investissements d’avenir. Au total, les montants validés correspondent à :
 
@@ -3577,12 +3466,10 @@ En plus des CPER et de l’Opération Campus, le MESR finance également l’imm
 La politique immobilière des organismes de recherche est un instrument qui doit permettre aux établissements de conduire leurs missions, notamment scientifiques, et tout particulièrement le maintien de l’activité de recherche au meilleur niveau, avec l’exigence de tenir compte de l’évolution des besoins des équipes hébergées pour les doter des moyens nécessaires à l’exercice de leurs activités. L’adaptation des bâtiments aux besoins de la recherche est donc une préoccupation constante de ces établissements, dans le contexte d’une complexité bâtimentaire croissante, avec un niveau technique et réglementaire élevé dû à la nature spécifique des locaux (plateformes techniques, laboratoires, locaux confinés, animaleries, etc.). La part des surfaces strictement tertiaires est en effet minoritaire dans leur patrimoine (moins de 20 % du total).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Cette politique immobilière doit également s’insérer dans les orientations de la politique immobilière de l’État, qui visent à une mutualisation accrue des moyens, des ressources et des bonnes pratiques dans le domaine de l’immobilier. Les opérateurs de l’État que sont les organismes de recherche sont appelés à participer à l’effort commun de rationalisation et de performance immobilière, en particulier pour ce qui concerne leurs locaux tertiaires. Les préoccupations en matière de performance environnementale et de réduction de la consommation d’énergies, en particulier fossiles, sont également devenues de plus en plus prégnantes, même pour les activités scientifiques. Le schéma pluriannuel de stratégie immobilière (SPSI) est le document qui opère l’articulation entre la stratégie de l’établissement et la stratégie immobilière, en tenant compte de la description de l’organisation du travail et de l’usage des locaux. La 3e génération de SPSI a débuté en 2021 pour un certain nombre d’établissements. Ce renouvellement doit permettre de réaliser le bilan des précédents schémas et de mener, sur la base d’un diagnostic technique et fonctionnel, une réflexion prospective sur l’état du parc occupé sur une période de 5 ans à venir, en alignement avec la stratégie de l’établissement et la politique immobilière de l’État. C’est aussi l’occasion d’intégrer des thématiques émergentes depuis les schémas précédents, comme les obligations réglementaires en matière de transition énergétique des bâtiments et l’aménagement des nouveaux espaces de travail, rendu nécessaire par l’évolution des pratiques constatées ces dernières années, et notamment depuis la crise sanitaire. Chaque SPSI doit comprendre un volet diagnostic, présentant un état des lieux du parc immobilier, de l’organisation de la fonction immobilière au sein de l’établissement et des sources de financement consacrées à l’immobilier, ainsi qu’un volet stratégique détaillant les orientations stratégiques concrètes de l’établissement sur un horizon d’au moins cinq années, tant pour ce qui est de la stratégie patrimoniale que pour la stratégie d’intervention sur le parc immobilier. Le SPSI présente le coût et le financement des opérations envisagées, ce qui constitue pour l’établissement l’occasion d’établir une programmation pluriannuelle de ses opérations immobilières, en s’interrogeant sur la mobilisation de son fonds de roulement. Si elle fournit à l’opérateur un instrument de pilotage effectif, la définition d’une telle stratégie constitue également un instrument de dialogue avec les tutelles sur la thématique immobilière et donne à ces dernières une visibilité de moyen et long terme sur l’émergence et la conduite des projets immobiliers de leurs opérateurs. Le partenariat entre les tutelles (DIE+DB+DGRI) s’est incontestablement renforcé ces dernières années pour une meilleure coordination de la politique immobilière de l’État et des expertises appliquées aux opérateurs qui en découlent. Une fois élaboré, chaque schéma est voté par le conseil d’administration de l’établissement concerné, après avoir recueilli l’avis du ou des préfets de région intéressés, du contrôleur budgétaire concerné, de sa ou ses tutelles ministérielles et avoir été approuvé par la direction de l’immobilier de l’État. Sur les 12 organismes de recherche placés sous la tutelle de la ministre chargée de la recherche soumis à cet exercice, 9 ont un SPSI approuvé, en cours ou en fin d’exécution, et 4 ont un SPSI en cours d’élaboration ou de validation. Certains d’entre eux ont commencé la phase d’élaboration de leur SPSI de 3e génération. Dans cet exercice, l’accent est mis sur le diagnostic énergétique et environnemental (consommations et productions énergétiques du parc immobilier, émissions de gaz à effet de serre associées, etc.) et la présentation de la politique environnementale de l’opérateur (grands axes stratégiques, présence d’un schéma directeur énergie), ainsi que le traitement des aspects environnementaux non énergétiques, tels que la gestion de l’eau, des déchets, la réduction des émissions de gaz à effet de serre ou la préservation de la biodiversité. Les réflexions sur les besoins immobiliers et l’évolution de l’organisation des espaces de travail, en lien avec les mutations des modes de travail, doivent également être évoquées.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 133 -->
 
 #### 4.2.4. Rénovation énergétique des bâtiments de l’enseignement supérieur et de la recherche
 
@@ -3609,7 +3496,6 @@ dans le cadre des obligations du décret éco-énergie tertiaire).
 Pour mener à bien cette politique, le MESR a incité les établissements publics d’enseignement supérieur à candidater aux différents appels à projets interministériels qui visaient à une réduction de la consommation énergétique.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Plan de relance
 
@@ -3644,7 +3530,6 @@ a lancé le 10 octobre 2022 un nouvel appel à projets (AAP), dit « Résilience
 Dans le cadre de cet appel à projets « Plan de résilience 2 », 69 établissements publics d’enseignement supérieur relevant du MESR ont obtenu une enveloppe d’un montant total de 31,7 M€ (programme 348) pour 204 projets qui devront être mis en œuvre, selon un calendrier permettant une réduction effective de la consommation d'énergie fossile au cours de la période d’hiver 2023-2024, c'est-à-dire un achèvement des travaux et / ou une mise en service des installations au plus tard avant le 31 janvier 2024.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 135 -->
 
 Les établissements du MESR pourront également bénéficier de la hausse +0,6 Md€ d’autorisations d’engagement et de +0,3 Md€ en crédits de paiement prévue par le PLF 2024 en faveur de la rénovation énergétique des bâtiments de l’État.
 
@@ -3671,7 +3556,6 @@ Les investissements réalisés par l’État, les régions, les autres collectiv
 − la stratégie européenne « Smart specialisation » et accord de partenariat sur le FEDER ; − les stratégies nationales d’enseignement supérieur et de recherche (France Europe 2020) prévues par la loi du 22 juillet 2013 ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 − les schémas régionaux pour l’enseignement supérieur, la recherche et l’innovation (SRESRI) également prévus par la loi ; − les politiques publiques connexes. Le CPER s’inscrit en complémentarité et convergence avec les autres dispositifs de financement existants : investissements d’avenir, opérations campus, contrats de site, contrats des organismes de recherche, fonds structurels européens. 27 contrats CPER ont été signés en 2015. Sur le volet recherche et innovation des CPER, environ 300 projets, construits à l'échelle des sites, ont été retenus dans le cadre de la contractualisation. Un CPIER Vallée de la Seine a également été signé. Il concerne, entre autres, des opérations de recherche interrégionales impliquant les anciennes régions Haute et Basse Normandie et l’Île-de-France. Une enveloppe recherche et innovation de 205,8 M€ relevant du P172 a été contractualisée. L’enveloppe recherche permet le financement d’équipements scientifiques nécessaires aux projets de recherche. L’enveloppe innovation est dédiée principalement au soutien de structures de transfert de technologie labélisées par le ministère : les centres de ressources technologiques (CRT) et les plates-formes technologiques (PFT). Cette somme de 205,8 M€ est composée de :
 
@@ -3700,7 +3584,6 @@ Les investissements réalisés par l’État, les régions, les autres collectiv
 Depuis le 1er janvier 2019, les CPER des régions Guadeloupe, Guyane, La Réunion, Mayotte et Martinique ont été intégrés dans les contrats de convergence et de transformation (CCT) 2019-2022 avec une année de prolongation en 2023.Le financement accordé en 2023 correspond à l’annuité de 2022. L’instruction des contrats de convergence et de transformation 2024-2027 est en cours.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 137 -->
 
 <!-- tableau id=p137-t119 pages=137 -->
 - **Titre** : Engagements des crédits CCT 2019-2022 et 2023
@@ -3747,7 +3630,6 @@ Dans les collectivités d’outre-mer (COM), des contrats de développement ont 
 L’instruction des contrats de développement 2024-2027 est en cours.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### 4.3.1.4 Les CPER 2021-2027
 
@@ -3774,7 +3656,6 @@ Afin de poursuivre les relations partenariales entre l’État et les collectivi
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 139 -->
 
 #### 4.3.2. Les investissements d’avenir
 
@@ -3815,7 +3696,6 @@ Suite à la signature en 2018 d’un avenant à la convention de l’action IHU 
 17 M€, Medinf 11 M€, Lyric 16 M€ et IHU Strasbourg 13 M€). Concernant l’IHU ICAN, la poursuite a été actée sans financement complémentaire, en prolongeant la durée d’éligibilité des dépenses du budget non consommé pour une période de 5 ans.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Similairement, suite à la signature en 2018 d’un avenant à la convention de l’action Santé Biotechnologies entre l’État et l’ANR permettant la prolongation de la dotation non consommable à hauteur de 500 M€, augmentée à
 
@@ -3862,7 +3742,6 @@ IDEX, EQUIPEX, Recherche hospitalo-universitaire en santé - RHU, Espace) et les
 1,3 Md€ ont été décaissés.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 141 -->
 
 L’action IDEX/I-SITE, qui bénéficie d’une enveloppe de 3,1 Md€ (DNC), complète le dispositif initié par le PIA 1 pour doter le pays au total d’une dizaine de grandes universités intensives de recherche (IDEX). Elle porte aussi l’ambition d’associer plus fortement les acteurs de l’enseignement supérieur et de la recherche à leur environnement socio-économique. En outre, afin de reconnaître l’ambition de transformation et la capacité d’innovation de sites dont les forces scientifiques sont plus concentrées sur quelques thématiques d’excellence, l’action IDEX/I-SITE du PIA 2 a permis de sélectionner des I-SITE, « Initiatives Science – Innovation – Territoires –
 
@@ -3903,7 +3782,6 @@ Le PIA 3, créé dans le cadre de la loi de finances initiale pour 2017, est dot
 Investissements d’avenir (programme 421 « Soutien des progrès de l’enseignement supérieur et de la recherche », programme 422 « Valorisation de la recherche » et programme 423 « Accélération de la modernisation des entreprises »). Le PIA 3 suit une structuration de l’amont vers l’aval de la chaîne de valeur, c’est-à-dire de l’enseignement supérieur et la recherche vers l’innovation et le développement d’entreprises. Fin février 2023, environ 681 M€ ont été décaissés (hors programme 423).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Les actions de soutien à l’enseignement et à la recherche
 
@@ -3930,7 +3808,6 @@ d’accompagner les établissements labellisés IDEX ou I-SITE dans la structura
 là encore pour les universités labellisées IDEX ou I-SITE à proposer un projet global et unique d’actions de grande ampleur permettant de bâtir des stratégies plus intégrées dans les domaines correspondant aux missions des établissements d’enseignement supérieur et de recherche. Sur les 19 projets IDéES, 17 projets ont été sélectionnés pour un montant total de 203 M€. Les projets portés par l’Université de Pau et des Pays de l’Adour et Nantes Université n’ont pas été retenus. Il est à noter que pour bénéficier du financement des projets IDéES, les établissements devront avoir été auparavant confirmés comme IDEX ou I-SITE par le jury international. Les Initiatives des universités de Lyon et Bourgogne Franche-Comté ayant été arrêtées, ces établissements ont perdu les financements IDéES associés (27,4 M€) ;
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 143 -->
 
 -Soutien aux Universités européennes : ce troisième volet de l’action GUR est doté d’une enveloppe de
 
@@ -3971,7 +3848,6 @@ de recherche, de formation et d’innovation Instituts interdisciplinaires d’i
 Côte d’Azur à Nice. Les projets ont vocation à développer une recherche interdisciplinaire et de pointe en IA, à être connectés à la recherche de premier plan mondial, à établir un lien agile entre recherche fondamentale, domaines d’intégration et secteurs d’applications de l’IA et à développer la formation en
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 IA. À l’issue de leur évaluation à mi-parcours en 2022, ces instituts ont été prolongés et dotés d’un financement complémentaire (8 M€). Par ailleurs, en complément des Instituts 3IA, 40 chaires de recherche et d’enseignement en IA ont été sélectionnées en 2019 (20 M€) ;
 
@@ -4006,7 +3882,6 @@ de la Mer, est piloté conjointement par l’Ifremer et le CNRS et doté de 40 M
 également être lancé d’ici la fin de l’année 2023.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 145 -->
 
 L’action équipements structurants pour la recherche (ESR) est dotée d’un financement de 350 M€. Trois projets, correspondant à la stratégie de l’État, ont fait l’objet d’un financement de gré à gré : Machine Exascale sous maîtrise d’ouvrage GENCI (80 M€), Collecteur analyseur de données pour la santé (36 M€) et Nano 300 mm sous maîtrise d’ouvrage CEA (10 M€). L’enveloppe consacrée à ces trois projets est estimée à 126 M€.
 
@@ -4039,7 +3914,6 @@ Par ailleurs, toujours dans le cadre de l’objectif n° 5, l’action 5.3 Déve
 Les SATT - incubateurs - accélérateurs (SIA) : l’action SIA opérée par Bpifrance vise à favoriser la création de start- up dans des domaines à forte intensité technologique et, en particulier, par la valorisation des résultats de la recherche publique. Elle préconise des formations à l’entrepreneuriat des chercheurs publics, des programmes d’accompagnement à la création d’entreprise et une approche d’innovation favorisant le rapprochement des différents acteurs de l’écosystème, notamment les SATT, incubateurs et accélérateurs. Deux volets sont prévus : un volet subventions (dont le montant ne peut dépasser 50 % du coût total du projet, celui-ci devant être compris entre 500 k€ et 3 M€), doté de 50 M€, pour financer des initiatives destinées à promouvoir et à accompagner la création de start-up à forte intensité technologique (deeptech) sélectionnées au travers d’appels à projets (AAP) ou d’appels à manifestation d’intérêt (AMI) et un volet fonds propres, doté de 100 millions d’euros, pour le financement d’accélérateurs de start-up et de fonds associés (poursuite d’une action engagée dans le PIA2).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 La première vague de l’appel à projet « Intégration des SATT-Incubateur-Accélérateur » (SIA), lancée le 4 juillet
 
@@ -4074,7 +3948,6 @@ Les 22 structures labellisées lors des 1re et 2e vagues ont remis leur rapport 
 Sur la base de l’analyse de ces rapports, l’État a reconduit pour deux ans (jusqu’en mai 2023) la labellisation de 20 structures. En 2021, l’État a reconduit 5 des 6 structures labellisées au cours des vagues 3 et 4 portant le nombre de structures totales labellisées en 2022 à 25. En 2023, l’État a reconduit la labélisation de 14 des 20 structures labélisées lors des vagues 1 et 2, demandé à 2 structures labélisées de se rapprocher de structures labélisées positionnées sur les mêmes secteurs d’activités (Starburst et CNES dans le spatial, Sequoia et Cap Digital dans la ville numérique) et délabélisé 2 consortia. Le nombre de consortia labélisés FTS est de 16 pour les vagues 1 et 2 et de 5 pour les vagues 3 et 4, portant le nombre total de structures labélisées à 21.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 147 -->
 
 Depuis la création du dispositif jusqu’en décembre 2022, 311 start-up ont perçu un montant total de 88,4 M€ en obligations convertibles (OC). Bpifrance a converti une partie de ses obligations et a réinvesti 11,8 M€ dans 11 start-up.
 
@@ -4115,7 +3988,6 @@ Une première relève de la vague 5 a été clôturée en mai 2020. Une deuxièm
 1er juillet 2020 pour permettre aux entreprises confrontées à la crise de la Covid-19 de déposer leurs dossiers.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 L’enveloppe de la vague 5 s’est élevée à 52 M€. La vague 6 lancée en octobre 2020 a récompensé 56 lauréats pour un montant de 24,5 M€. La vague 7 a été lancée en mai 2021 avec un budget prévisionnel de 60 M€.
 
@@ -4150,7 +4022,6 @@ Le PIA 4, créé dans le cadre de la loi de finances initiale pour 2021, est dot
 34 Md€ dans le cadre de la loi de finances initiale pour 2022. Le dispositif France 2030 a l’ambition de soutenir tout le cycle de vie d’une innovation, de son émergence à l’industrialisation. Ce programme comporte deux volets aux logiques complémentaires : le volet dirigé et le volet structurel. Le premier volet, dit « dirigé », regroupe les financements exceptionnels destinés aux secteurs stratégiques et aux technologies émergentes prioritaires (Programme 424 « Financement des investissements stratégiques »). Le second volet, dit « structurel
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 149 -->
 
 », s’appuie sur des financements pérennes et prévisibles et regroupe notamment les écosystèmes d’enseignement, de recherche et d’innovation (Programme 425 « Financement structurel des écosystèmes d'innovation »). Le périmètre ESRI dispose de ressources à hauteur de 12,25 Md€ (6 Md€ pour le volet « dirigé »
 
@@ -4195,7 +4066,6 @@ recherche fondamentale en support aux industriels de la filière et répondant a
 par le CEA, 5 projets sont actuellement financés dans le cadre de ce PEPR pour un montant de 18,6 M€ ;
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -PEPR Biothérapies et bioproduction de thérapies innovantes : doté de 80 M€ et piloté par l’INSERM, ce
 
@@ -4252,7 +4122,6 @@ Les résultats de la 3e et dernière vague de cet appel seront annoncés à l’
 « maturation-pré-maturation », transverse à l’ensemble des stratégies nationales, a été lancé en décembre 2021 pour soutenir un segment critique du cycle de l’innovation visant à lever des verrous d’ordre technico- économique ou organisationnel et à faire levier sur la diffusion de nouvelles solutions issues de la recherche publique. Cet AAP vise à intensifier la chaîne d’accompagnement de projets d’innovation à fort potentiel, et à accélérer leur transfert vers le monde socio-économique, au bénéfice des stratégies nationales d’accélération.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 151 -->
 
 Un peu plus d’un an après, le 9 janvier 2023, les lauréats ont pu être annoncés.  L’analyse par des experts a conduit à allouer 275 M€ à 17 consortia composés de nombreux acteurs dont les universités, les organismes de recherche, les SATT et les offices de transfert et de technologies.
 
@@ -4287,7 +4156,6 @@ d’excellence et à accompagner les établissements d’enseignement supérieur
 recherche : cet appel a pour objectif d’améliorer la capacité des établissements à développer et à diversifier leurs sources de financement. 44 projets ont été retenus pour un montant de 200 M€ ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -Instituts Hospitalo-Universitaires (IHU) : un appel à projets a été lancé en 2022 et vise à créer de nouveaux
 
@@ -4326,7 +4194,6 @@ collaboratifs. Fin mai 2023, 532 M€ d’aides avaient été alloués. Le 3e ap
 Les relations « science et société », aussi appelées culture scientifique et technique constituent une politique publique attentivement suivie par le MESR. L’appréhension des grands défis sociétaux contemporains (changement climatique, IA, Big data, effondrement de la biodiversité, etc.) nécessite la structuration de relations entre le monde académique et la société civile : une recherche connectée aux préoccupations citoyennes et réciproquement, une société consciente des enjeux scientifiques, dotée d’une culture scientifique suffisante pour prendre part au débat démocratique. Par ailleurs, la conduite et l’élaboration des politiques publiques nécessitent une meilleure prise en compte de l’expertise scientifique. Cela suppose l’intégrité scientifique d’une part, et l’impartialité de la recherche par rapport aux pouvoirs publics d’autre part, en particulier dans un contexte caractérisé par une remise en cause des élites, la montée du relativisme et la propagation incontrôlée de fausses informations, ainsi que l’a montré notamment la crise de la Covid-19.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 153 -->
 
 Enfin, l’acculturation à la méthode scientifique et l’éveil aux sciences est une nécessité, en particulier afin d’attirer les jeunes vers des études scientifiques pour former les nouvelles générations de techniciens, d’ingénieurs et de chercheurs, dans un monde dont la complexité est croissante et les besoins technologiques exponentiels.
 
@@ -4341,7 +4208,6 @@ Le ministère de l’enseignement supérieur et de la recherche est chargé de l
 -la conservation ou la préparation d’échantillons biologiques humains destinés à la recherche (art. L. 1243-3 du code de la santé publique) en vue de cession (art. L. 1243- 4 du code de la santé publique) ; - l’importation ou l’exportation d’échantillons biologiques humains destinés à la recherche (art. L. 1221-12, L. 1235-1 et L. 1245-5-1 du code de la santé publique) ; - l'utilisation d'organismes génétiquement modifiés (OGM) en milieu confiné, à des fins de recherche, de développement ou d’enseignement (art. L. 532-1 à L. 532-5 et R. 532-5 et suivants du code de l’environnement) ; - l’utilisation d'animaux vivants à des fins scientifiques (art. R. 214-87 et suivants du code rural et de la pêche maritime) ; - l’utilisation à des fins de recherche de ressources génétiques ou connaissances traditionnelles associées (art. L. 412- 18 du code de l’environnement).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 L’ensemble de ces procédures est géré de façon dématérialisée, dans la plupart des cas via des plateformes dédiées qui permettent aux responsables d’unités de recherche ou entreprises concernées d’effectuer en ligne les formalités (déclaration ou demande d’autorisation) nécessaires à la poursuite de leurs activités de recherche dans les domaines concernés. Le nombre de dossiers traités est très variable selon l’activité concernée :
 
@@ -4358,7 +4224,6 @@ simplification entrée en vigueur au 1er janvier 2022 ;
 Le ministère de l’enseignement supérieur et de la recherche veille par ailleurs à l’évolution des dispositions précitées pour qu’elles soient en ligne, à la fois avec les attentes de la société et avec les exigences du droit de l’Union européenne dans le champ duquel elles s’inscrivent.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 155 -->
 
 ## 5. Une politique de formation intégrée
 
@@ -4377,7 +4242,6 @@ Si le baccalauréat reste une charnière entre l’enseignement scolaire et l’
 Dans la continuité de cette charte, des travaux ont été conduits avec l’ensemble des acteurs de l’enseignement supérieur. Ils se sont notamment traduits par : la mise en place par l’Onisep de l’outil Horizons21 pour aider les lycéens à faire leur choix d’enseignement de spécialité ; l’articulation des attendus et des conseils dans chacune des formations proposées sur Parcoursup, afin de faciliter le choix des enseignements de spécialité ; la définition des nouveaux éléments d’information qui sont communiqués aux formations d’accueil ; un calendrier et des modalités de transfert vers Parcoursup des résultats aux nouvelles épreuves du baccalauréat. En 2022, comme les deux années précédentes, la crise sanitaire n’a pas permis que les épreuves de spécialités du baccalauréat général et technologique puissent se tenir en mars et que les notes obtenues à ces épreuves finales puissent alimenter les dossiers Parcoursup. Cela devrait être le cas en 2023, ce qui sera un élément d’objectivité supplémentaire dans l’examen des dossiers. Dans ce contexte, le MESR a ouvert le dossier de l’adaptation des classes préparatoires à la suppression des différentes séries du baccalauréat général ; il a abouti au cours de l’année 2020-2021 et a permis, dès l’ouverture de la plateforme Parcoursup, en janvier 2020, aux nouveaux bacheliers d’appréhender les différentes possibilités offertes notamment dans la voie scientifique et la voie économique et commerciale. Une nouvelle phase du chantier d’adaptation des CPGE à la réforme du lycée et du baccalauréat a concerné les programmes de première et seconde années des trois voies scientifiques et technologiques : les programmes de première année sont entrés en vigueur à compter de la rentrée de l’année scolaire 2021-2022 et ceux de seconde année à compter de la rentrée de l’année scolaire 2022-2023. Ajoutons que la réforme de la formation en IUT s’accompagne de l’écriture des programmes nationaux de licence professionnelle-bachelor universitaire de technologie, qui tiennent également compte des nouveaux programmes et nouveaux parcours au sein du lycée général et technologique. De plus, depuis la rentrée 2020, les bacheliers qui hésitent entre différentes formations ou qui n’ont pas de projet d’études suffisamment précis, peuvent s’engager dans un « parcours pour réussir et s’orienter » (PaRéo) et disposer d’une année pour mûrir et affiner leur projet d’études voire leur projet professionnel. Dans ce cadre, les étudiants sont accompagnés par une équipe spécialisée dans le conseil en orientation. Ils découvrent plusieurs disciplines et cursus et en mesurent ainsi les enjeux au regard de leurs intérêts et de leurs capacités afin de faire des choix éclairés dans leur nouvelle candidature sur Parcoursup, dans une perspective de réussite. Vingt-neuf formations « PaRéO » sont ouvertes à la rentrée 2023. Enfin, une expérimentation de parcours de consolidation en sections de techniciens supérieurs (STS) au bénéfice des bacheliers professionnels doit voir le jour au cours de l’année scolaire 2023-2024 dans au moins un établissement volontaire par académie. Cette expérimentation répond aux enjeux de prévention du décrochage et d’adaptation des parcours pour favoriser la réussite des lycéens professionnels identifiés dans le cadre de la réforme de la voie professionnelle annoncée le 4 mai 2023 par le Président de la République. Ces parcours doivent permettre à des étudiants de première année de STS issus de baccalauréats professionnels et identifiés par l’équipe pédagogique comme étant en risque d’échec ou de décrochage de poursuivre leur formation tout en bénéficiant d’un accompagnement personnalisé avec des chances de succès à l’examen fortement améliorées, en deux ans si possible, en trois ans si nécessaire. Cette expérimentation sera généralisée à la rentrée 2024 et concernera tous les établissements proposant des STS.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### 5.1.1. L’orientation au service de la réussite étudiante et de la démocratisation de l’accès à l’enseignement supérieur
 
@@ -4392,14 +4256,12 @@ L’orientation en lycée a été renforcée dès 2018 et constitue une priorit�
 L’accompagnement, essentiel pour une orientation progressive tout au long de la scolarité, est renforcé à tous les niveaux pour permettre à l’élève d’élaborer progressivement son projet d’avenir et de formation. Il s’appuie sur un dialogue entre les élèves, les parents et les membres des équipes éducatives. La réforme du lycée général et technologique et la transformation de la voie professionnelle prévoient de donner à l’élève plus de temps pour faire ses choix et favoriser sa réussite. Les élèves sont accompagnés selon les horaires prévus dans le cadre des marges d'autonomie des établissements (groupes à effectifs réduits, pédagogie différenciée, Mooc, etc.). Dans le cadre de cette réforme, l’accompagnement pour l’orientation a été mis en œuvre pour les classes de seconde dès la rentrée 2018. Ce temps dédié prépare les élèves à l’entrée en classe de première et à leurs choix de spécialités en voie générale ou de série en voie technologique en fonction de leurs goûts et de leurs potentialités. La problématique du choix des enseignements de spécialité permet de mieux personnaliser les parcours et de valoriser toutes les formations, y compris l’apprentissage. Depuis janvier 2019, les régions participent également à l’accompagnement à l’orientation en organisant l’information sur les métiers et les formations (loi pour « la liberté de choisir son avenir professionnel »). Les établissements scolaires sont le lieu principal du processus de l’orientation au plus près des aspirations et des besoins des élèves. Un appui est apporté directement via la plateforme Parcoursup sur laquelle les formations d’enseignement supérieur proposent des informations sur les parcours au lycée, en regard des attendus des formations supérieures. Pour la session 2023, une nouvelle rubrique "Comprendre les critères d’analyse des candidatures" présente de manière plus détaillée et plus lisible les critères qu’utilisent les formations dans l’acceptation des candidatures. Des conseils de la part des formations portant sur les parcours recommandés au lycée et la manière de renseigner son dossier de candidature sont également mis en évidence. En classe de terminale, les lycéens affinent leur projet d’orientation, ils formulent des vœux de poursuite d’études, complètent leur dossier sur la plateforme Parcoursup, s’entraînent à présenter leur projet et se préparent à l’entrée dans l’enseignement supérieur. Ils approfondissent leur connaissance des enseignements et des méthodes d’enseignement par des journées d’immersion dans des établissements de l’enseignement supérieur, des journées portes ouvertes, des séances organisées par les universités et autres établissements de l’enseignement supérieur, etc. Les deux « semaines de l’orientation » organisées dans les lycées ont pour objectif d’amener le lycéen à progressivement construire son projet en identifiant les voies et les contraintes pour y parvenir. Les élèves de terminale bénéficient également d’un accompagnement approfondi grâce à la nomination d’un second professeur principal en classe terminale et au rôle renforcé du conseil de classe en matière d’orientation. En complément, les « printemps de l’orientation » ont été organisés en distanciel en mars 2021 et, pour la plupart des académies, en mode hybride, c’est-à-dire en présentiel et en distanciel en 2022. Originellement organisés pour les élèves de seconde et de première, l’édition de 2021-2022 a permis aux élèves de terminale d’y participer, afin de finaliser leur projet de formation motivé associé à leurs vœux sur Parcoursup et préparer la présentation de leur projet d'orientation lors du Grand oral. En 2023, ce dispositif a été organisé en totalité en présentiel. Le bilan de l’édition 2021 a par ailleurs permis de démontrer les bénéfices apportés aux lycéens. C’est pourquoi il a été décidé que cette opération pourrait s’étendre aux collégiens. Ces trois jours dédiés à l’avancement du projet d’orientation de chaque élève ambitionnent de montrer toute la diversité des parcours de formation, sous statut scolaire, étudiant ou apprenti. Il permet ainsi non seulement aux élèves de connaître les exigences et attendus des filières, mais aussi de s’informer sur leurs débouchés et d’appréhender le monde économique et professionnel en enrichissant leurs représentations. Dans cet objectif, ces « printemps de l’orientation » sont préparés en amont avec les équipes éducatives et ils sont analysés, en aval, pour en tirer un plan d’action pour la suite. Les élèves sont accompagnés par leurs pairs, élèves et étudiants, ainsi que par les acteurs des établissements de l’enseignement supérieur (enseignants de lycée, psychologues de l’éducation nationale, spécialistes du conseil en orientation), les régions et les associations et entreprises partenaires (notamment le collectif mentorat). Un cadrage national permet d’harmoniser la tenue de ces
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 157 -->
 
 « printemps de l’orientation » sur l’ensemble du territoire en en définissant les grands principes et en offrant aux acteurs une boîte à outils nationale créée par l’Onisep et la Courroie adaptable à chaque région académique et académie.
 
 Action labellisée dans le cadre de la présidence française du Conseil de l’Union européenne, le « printemps de l’orientation » est également l’occasion de découvrir les opportunités de mobilité et de formation à l’étranger. Pour prolonger cette dynamique, la priorité est donnée à la formation des cadres et des équipes pédagogiques et éducatives pour renforcer le dialogue entre les acteurs des cycles de l’enseignement secondaire et de l’enseignement supérieur et favoriser un continuum sécurisé, élément clé de la réussite étudiante. Les journées d’études organisées de février à mai 2021 par l’Institut des hautes études de l’éducation et de la formation (IH2EF) ont participé à cette dynamique en réunissant pour la première fois, dans une unité de temps et de lieu, l’ensemble des acteurs du pilotage du continuum bac - 3 / bac + 3. La dimension transversale de ces journées a permis d’approfondir les réflexions sur l’organisation des acteurs en faveur d’une meilleure coordination pour optimiser le pilotage des processus et des moyens d’accompagnement des élèves et des lycéens, la création d’une offre de formation cohérente et adaptée à
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 leurs besoins et la nécessaire subsidiarité territoriale.
 
@@ -4416,7 +4278,6 @@ En 2023, pour répondre aux attentes des usagers, le moteur de recherche et les 
 - une information plus claire pour permettre aux candidats de trouver facilement les informations essentielles à consulter. Il s’agit par exemple du statut de la formation (public/privé), de la nature de la formation (formation sélective, non sélective, en apprentissage), des frais de scolarité ou encore des prochaines dates de journées portes ouvertes ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 159 -->
 
 - une information plus riche, notamment pour mieux anticiper le déroulement de la phase d’admission. Il s’agit d’éléments permettant de répondre aux questions suivantes : cette formation est-elle peu ou très demandée ?
 
@@ -4453,7 +4314,6 @@ Concernant l’accès en STS des bacheliers professionnels, en 2022, cette polit
 Au titre de l’accès aux formations des bacheliers technologiques, dès l’année 2020, le ministère a souhaité, avec la création des Bachelors Universitaires Technologiques (BUT), impulser une politique volontariste pour augmenter le nombre de bacheliers technologiques admis dans cette filière dont la rénovation pédagogique a été pensée pour permettre à des profils variés de mieux réussir. Sauf dérogation justifiée par une absence réelle de vivier, un taux minimal de 50 % de bacheliers technologiques apprécié à l’échelle de l’IUT a été fixé dans 800 formations par les autorités académiques au terme d’une concertation avec les présidents d’université et directeurs d’IUT.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 En 2022, cette mesure a permis de confirmer l’intérêt du dispositif :
 
@@ -4488,7 +4348,6 @@ Dès 2019 les résultats ont été visibles et se sont confirmés chaque année.
 - mobilité des lycéens boursiers de l’académie de Paris vers l’académie de Créteil : on note une hausse de 2 094 lycéens boursiers de l’académie de Paris ayant reçu une proposition d’admission de l’académie de Créteil, soit une progression de 0,3 % par rapport à 2020. Parmi eux, 714 l’ont acceptée ;
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 161 -->
 
 - mobilité des lycéens boursiers de l’académie de Paris vers l’académie de Versailles : on note une hausse de 1 691 lycéens boursiers de l’académie de Paris ayant reçu une proposition d’admission de l’académie de Versailles, soit une progression de 1,2 % par rapport à 2021. Parmi eux, 446 l’ont acceptée.
 
@@ -4513,7 +4372,6 @@ Parallèlement, pour favoriser la réussite des jeunes bacheliers, des « classe
 Enfin, instauré dans le cadre du Comité de suivi de la réforme du lycée et du baccalauréat général et technologique, un groupe de travail dédié à la voie technologique a élaboré en mars 2021 un plan d’actions concerté avec tous les acteurs et partenaires directement concernés par cette voie de formation ainsi qu’avec les ministères chargés de l’éducation nationale, de l’enseignement supérieur, de l’agriculture et des Régions de France, tant du point de vue des modalités d’accueil et de réussite des bacheliers technologiques que de l’offre de formations supérieures dans les territoires.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Ce plan d’actions doit trouver sa concrétisation dans la mise en œuvre d’un schéma régional des formations technologiques de l’enseignement scolaire et supérieur.
 
@@ -4536,7 +4394,6 @@ Les politiques publiques d’aide à l’orientation et leur impact sur l’acc�
 #### solutions-numeriques-pour-l- orientation-vers-les-etudes-superieures.html.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 163 -->
 
 Le second, « Dispositifs territoriaux pour l’orientation vers les études supérieures », doté de 70 M€ de dotations, a vocation à financer des dispositifs d’information, de découverte et d’accompagnement pour les futurs étudiants et leurs familles, visant à faire connaître les contenus d’enseignement, les différents parcours, les taux de réussite en fonction du profil des entrants et les perspectives d’insertion professionnelle au sein de chaque filière. Il vise aussi à soutenir des outils de coordination entre les acteurs (équipes pédagogiques, services d’orientation, milieux professionnels et collectivités), afin de faciliter la transition entre les différents niveaux d’enseignement. 11 premiers projets sur 22 candidatures ont été sélectionnés en 2019 pour un montant total de 37 M€ financés dans le cadre du PIA en 2019. Aux côtés des lauréats de la première vague, six nouveaux projets ont été sélectionnés au printemps 2020 pour un montant de 35 M€.
 
@@ -4557,7 +4414,6 @@ Support de la nouvelle procédure nationale de préinscription pour l’accès a
 La nouvelle procédure a mis fin à l’usage de la règle de départage des candidats par le tirage au sort et aux nombreuses contraintes quant au choix des études (pastilles colorées). Elle est fondée sur la liberté de choix des lycéens et l’accompagnement humain tout au long de l’année :
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -pour des choix d’orientation libres et motivés : sur la base des informations transmises via Parcoursup par les
 
@@ -4588,7 +4444,6 @@ Outre l’enrichissement de l’information apportée à ces candidats, la mise 
 Au-delà de ces actions, dans le cadre d’une collaboration avec l’association des Professionnels de l’accompagnement du handicap dans l'enseignement supérieur (APACHES), un guide illustré a été réalisé pour répondre aux questions sur la transition secondaire-supérieur que peuvent se poser les lycéens en situation de handicap. Avec une déclinaison en pastilles vidéo thématiques, le ministère en a assuré la promotion auprès des jeunes concernés afin de mieux les informer dès le lycée des différentes possibilités d’accompagnement existantes tout au long d'un cursus universitaire et jusqu’à une insertion professionnelle.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 165 -->
 
 Les informations sur la politique d’accompagnement proposées par les établissements ont été développées sur le site etudiant.gouv.fr et sur le site du MESR, rénovés à cet effet. Elles sont portées à la connaissance des candidats sur le site parcoursup.fr.
 
@@ -4619,7 +4474,6 @@ Ainsi, depuis janvier 2020, l’enregistrement des diplômes au Répertoire Nati
 (RNCP) s’effectue après concertation avec les partenaires sociaux, dont les modalités sont prévues par le décret n° 2019-434 du 10 mai 2019, codifié dans le code du travail. La place du monde économique et professionnel dans le processus de création, révision ou suppression de diplômes est ainsi consolidée. En outre, l’ensemble des diplômes inscrits au RNCP doit avoir un référentiel de compétences, constitués en « bloc de compétences » (compétences transversales et compétences spécifiques) c’est à dire « ensemble homogènes et cohérents de compétences contribuant à l’exercice autonome d’une activité professionnelle et pouvant être évaluées et validées ». Les mêmes compétences transversales (ou « soft skills ») sont exigées pour tous les diplômes d’un même niveau : 5 blocs de compétences transversales ont été définis pour le niveau licence et 4 pour le niveau master par exemple.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Ces principes et outils pour organiser de façon cohérente l'offre de formation au niveau national sont compatibles avec le principe d'autonomie des opérateurs de l'État. En effet la loi relative à l’orientation et à la réussite étudiante du 8 mars 2018 confirme la mission de formation et d’accompagnement vers la réussite des établissements d’enseignement supérieur à tous les niveaux de formation. Le dialogue entre chaque établissement et le MESR permet de renforcer la prise en compte de la stratégie d’établissement en matière de formation. Son insertion dans le cadre d’une politique de site fait l’objet d’un dialogue avec le MESR à l’occasion de la préparation du contrat et de la procédure d’accréditation qui permet la délivrance des diplômes nationaux.
 
@@ -4644,7 +4498,6 @@ Par la suite, les réflexions déjà engagées dans le cadre de la licence sur l
 Ces diplômes ou certifications pour reprendre le terme générique du code du Travail s’inscrivent ainsi dans le cadre de la loi n° 2018-166 du 8 mars 2018 relative à l'orientation et à la réussite des étudiants (loi ORE) et répondent à trois objectifs : flexibilisation, adaptation et individualisation des parcours des étudiants pour favoriser leur réussite.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 167 -->
 
 #### Parmi ces objectifs, la personnalisation des parcours de formation, permet, en licence générale comme en licence professionnelle :
 
@@ -4675,7 +4528,6 @@ Plusieurs facteurs, rappelés en 2018 par la ministre chargée de l’enseigneme
 Le point de départ, rappelé devant les partenaires sociaux durant l’été 2019, a été de dire que même si la licence professionnelle (LP) et le diplôme universitaire de technologie (DUT) jouent déjà un rôle essentiel dans la professionnalisation du premier cycle, au travers de leur qualité, de leur visibilité et de leur reconnaissance, ces voies devaient évoluer ensemble pour s’inscrire dans une offre de formation globale.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 L’arrêté du 6 décembre 2019 portant réforme de la licence professionnelle réglemente un seul et même diplôme, la licence professionnelle, diplôme national de niveau bac +3 (niveau 6 du répertoire national des certifications professionnelles - RNCP) conférant à son titulaire le grade de licence. La licence professionnelle est désormais à durée variable et permet l’acquisition de 60, 120 ou 180 ECTS (European Credit Transfer and Accumulation System / système européen de transfert et d'accumulation de crédits), donc accessible directement après le baccalauréat. Par ailleurs, lorsqu’elle est préparée en 180 ECTS au sein d’un IUT, elle prend le nom d’usage de « bachelor universitaire de technologie » (BUT).
 
@@ -4714,7 +4566,6 @@ Outre les principes communs à l’ensemble des LP, la LP-BUT est régie par des
 - le diplôme universitaire de technologie (DUT) maintenu comme diplôme intermédiaire de la LP-BUT.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 169 -->
 
 Si les parcours de licence professionnelle font l’objet d’une construction locale « libre » au sein des UFR, dans le respect toutefois du cadre national des formations, le bachelor universitaire de technologie respecte les programmes nationaux arrêtés par la ministre chargée de l’enseignement supérieur. À ce titre, l’arrêté du 15 avril 2022 modifié relatif aux programmes nationaux de la licence professionnelle « bachelor universitaire de technologie » définit les 24 programmes nationaux des spécialités de LP-BUT et comprend une annexe 1 relative aux dispositions communes à toutes les spécialités.
 
@@ -4743,7 +4594,6 @@ Par ailleurs, depuis la rentrée universitaire 2020, le ministère de l’enseig
 Enfin, dans le cadre de la réponse à la crise sanitaire et pour mieux accompagner les établissements d’enseignement supérieur, l’hybridation des formations a visé à permettre aux établissements de mettre en place des dispositifs de formation, des cours, qui s’appuient sur un environnement numérique (plateforme d’apprentissage en ligne). Dans ce cadre, il a été proposé aux étudiants des ressources pédagogiques et des activités à réaliser en présentiel (c’est-à-dire dans la salle de cours) et à distance (hors de la salle de cours).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### 5.2.2. L’accès au master
 
@@ -4764,7 +4614,6 @@ Un candidat n’ayant pas de proposition en fin de phase d’admission (le 21 ju
 En effet, depuis 2017, s'ils en font la demande, les titulaires du diplôme national de licence qui, malgré plusieurs demandes, ne sont pas admis en première année d'une formation conduisant au diplôme national de master se voient proposer une inscription dans une formation de second cycle tenant compte de leur projet professionnel et de l'établissement dans lequel ils ont obtenu leur licence. Pour cela, ils saisissent le recteur de région académique, via un téléservice national, afin que celui-ci lui présente trois propositions d’admission au sein d’un master correspondant à son parcours. Au titre de l’année universitaire 2023-2024, le téléservice a ouvert le 30 juin 2023 en intégrant les conditions de saisine, modifiées en 2023, prévues à l’article R. 612-36-3 du code de l’éducation. Les conditions de saisine impliquent que les candidatures de l’étudiant :
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 171 -->
 
 - soient au moins au nombre de cinq ;
 
@@ -4787,7 +4636,6 @@ L’instauration de ces mesures s’est accompagnée d’une diminution de la du
 Le devenir professionnel des docteurs répond à des mécanismes spécifiques en comparaison avec les autres sortants du système éducatif. L’insertion des docteurs dans les premiers mois de vie active reste difficile si on le compare aux autres diplômés de l’enseignement supérieur, les problèmes d’accès et de la stabilisation dans l’emploi se résolvent plusieurs années plus tard.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Conscient de ces enjeux, le MESR a révisé les textes relatifs à la formation doctorale, représentant le 3e volet du cadre national des formations, l’objectif étant de garantir aux doctorants une formation de très haut niveau, une meilleure reconnaissance nationale de leur diplôme ainsi qu’une insertion professionnelle dans le domaine académique et dans le secteur privé.
 
@@ -4806,7 +4654,6 @@ Le cadre rénové en 2022 poursuit plusieurs objectifs :
 4/ Affirmer l’importance du suivi de l’insertion professionnelle des docteurs : afin d’améliorer le suivi des docteurs et leur insertion professionnelle, l’article 34 de la LPR complète les attributions du président d'université qui doit désormais présenter chaque année au conseil d’administration un rapport sur l'évolution de la situation professionnelle des personnes auxquelles l'université a délivré le diplôme national de doctorat dans les cinq années précédentes. Ce rapport est transmis au ministre chargé de l'enseignement supérieur et de la recherche et au Haut
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 173 -->
 
 Conseil de l’évaluation de la recherche et de l’enseignement supérieur (HCERES).
 
@@ -4829,7 +4676,6 @@ En décembre 2021, trois ans après l’obtention de leur doctorat en 2018, 92 %
 Ces docteurs bénéficient de conditions d’emploi relativement favorables : 67 % ont un emploi stable, 96 % ont un emploi en tant que cadre et 95 % travaillent à temps plein. Le secteur académique reste le premier employeur des docteurs, même si sa part diminue par rapport aux diplômés de 2016 : 44 % y exercent leur travail contre 47 % des docteurs de la promotion 2016.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ### 5.3. La réforme des formations de santé
 
@@ -4876,7 +4722,6 @@ Pour la rentrée 2023, les capacités d’accueil en 1er cycle des études médi
 17 000 places. Ce nombre est conforme aux objectifs nationaux pluriannuels et reste dans la fourchette possible de places à ouvrir annuellement.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 175 -->
 
 Sur le plan budgétaire, la mise en place de la réforme s’est accompagnée en 2020, d’un financement de 17 M€ supplémentaires dont :
 
@@ -4915,7 +4760,6 @@ Ces dispositions s’appliquent aux étudiants entrés en première année du de
 Un comité de suivi constitué de représentants des directeurs d’UFR de médecine, d’étudiants, du conseil scientifique de médecine, du CNG et des ministères concernés est chargé de piloter et de suivre la mise en œuvre de la réforme du deuxième cycle des études de médecine, et notamment de l’entrée en troisième cycle.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### 5.3.3. Troisième cycle des études de médecine
 
@@ -4952,7 +4796,6 @@ L’ajout d’une quatrième année au DES de médecine générale vise à modif
 Fruit des concertations menées, l’arrêté du 3 août 2023 modifie la maquette de formation du DES de médecine générale et ajoute une phase de consolidation.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 177 -->
 
 #### 5.3.4. La réforme du 3e cycle de pharmacie
 
@@ -4993,7 +4836,6 @@ Ce diplôme permet l’exercice d’infirmier en pratique avancée dans cinq dom
 -mention Maladie rénale chronique, dialyse, transplantation rénale ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -mention Psychiatrie et santé mentale ;
 
@@ -5016,7 +4858,6 @@ Enfin, il faut noter que la loi n° 2021-502 du 26 avril 2021 visant à amélior
 Ainsi, la formation d’Infirmiers de Bloc Opératoire Diplômés d’État (IBODE) a été revue et a conduit à la mise en œuvre d’une nouvelle maquette universitarisée avec une première diplomation universitaire au grade master à l’été 2024.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 179 -->
 
 Cette formation « réingéniée », désormais d’une durée de 2 ans, s’organise autour de 5 blocs de compétences, ce qui facilitera les modalités de validation des acquis et de l’expérience (VAE) mais également la mutualisation possible de certains enseignements transversaux communs à plusieurs formations paramédicales.
 
@@ -5055,7 +4896,6 @@ Deux universités ont été accréditées à délivrer le diplôme de formation 
 Pour faire suite à l’annonce du Premier ministre en février 2022 d’augmenter l’offre de formation universitaire médicale en région Centre Val de Loire, l’université d’Orléans est accréditée à compter de la rentrée universitaire 2023 à délivrer le diplôme national du 1er cycle des études de médecine, dénommé « diplôme de formation générale en sciences médicales » (DFGSM) afin de former à terme 500 médecins dans la région. Cette accréditation vient concrétiser l’engagement du Gouvernement pour améliorer l’offre de formation en santé sur le territoire et repose sur la création d’un département de la formation médicale adossé à l’UFR Sciences et Techniques de l’université d’Orléans. Ce département préfigure la mise en place de l’UFR de médecine, avec une capacité en DFGSM2 de 50 étudiants en 2023,
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 100 étudiants en 2024 et 2025, 150 en 2025 et 2026 et 200 en 2027.
 
@@ -5092,7 +4932,6 @@ La loi de bioéthique du 2 août 2021 et son décret d’application du 27 avril
 Le principe de gratuité du don du corps à des fins d’enseignement médical et de recherche pour le donneur est pleinement affirmé. Outre la création d’un comité d’éthique, scientifique et pédagogique, composé pour moitié de personnalités extérieures à l’établissement, compétent pour apprécier notamment la pertinence du recours au corps humain prévu par des programmes de formation et de recherche, les activités de formation de ces structures ciblent e cycle ainsi que celle des personnels qui
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 181 -->
 
 principalement, en pratique, la formation médicale des étudiants de 3 interviennent dans les blocs opératoires.
 
@@ -5109,7 +4948,6 @@ Les stages, leviers essentiels de l’insertion professionnelle, constituent une
 La crise sanitaire ayant considérablement aggravé les difficultés des étudiants à trouver des stages, la direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP) a encouragé les établissements à utiliser toutes les marges de manœuvre que leur donne le code de l’éducation pour assouplir les règles concernant les stages obligatoires dans les formations : allongement du calendrier universitaire, valorisation des expériences de type engagement étudiant, épreuves de substitution basées sur une mise en situation, etc. Par ailleurs, la loi de programmation de la recherche du 24 décembre 2020, précisée par le décret du 3 septembre 2021, permet aux établissements de demander aux recteurs de région académique de déroger aux 50 heures en présentiel pour les effectuer en tout ou partie à distance ou en distanciel-synchrone.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 \1. La césure.
 
@@ -5128,7 +4966,6 @@ Gouvernement, notamment en matière d’accès à l’emploi, en collaborant act
 1 solution » mise en place sous l’égide du ministère du travail, du plein emploi et de l’insertion. Les conférences d’établissements d’enseignement supérieur et leurs réseaux professionnels ont été également très mobilisés, comme celui des services d’orientation et d’accompagnement à l’insertion professionnelle des étudiants. Le MESR a également conclu ou revitalisé des partenariats avec l’APEC et les fédérations d’employeurs interprofessionnelles, en particulier le METI (mouvement des entreprises de taille intermédiaire).
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 183 -->
 
 \4. L'entrepreneuriat étudiant.
 
@@ -5153,7 +4990,6 @@ Le décret n° 2019-434 du 10 mai 2019 (codifié dans le code du travail) organi
 CSLMD, CTI et CEFDG, ainsi que par la mise en place des bachelors universitaires de technologie (BUT) via les
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 CPN, et l’inscription de ces derniers au RNCP. L’ensemble de ces diplômes fait désormais l’objet d’une révision systématique, au plus tard tous les cinq ans, conformément à la loi pour la liberté de choisir son avenir professionnel.
 
@@ -5174,7 +5010,6 @@ L’inscription des diplômes nationaux au répertoire national des certificatio
 \2020. Ces dispositions œuvrent donc en faveur d’un rapprochement entre formation initiale et formation continue, gage de l’articulation indispensable à une véritable formation tout au long de la vie. Les établissements évalués par le HCERES, la CTI ou le comité consultatif pour l’enseignement supérieur public sont d’ailleurs « réputés de qualité » et de ce fait dispensés de la certification Qualiopi, conformément à la loi pour la liberté de choisir son avenir professionnel. Depuis début 2023, une évolution du règlement d’usage de Qualiopi, construite avec le ministère du travail, du plein emploi et de l’insertion, leur permet d’utiliser le label grâce à cette réputation de qualité.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 185 -->
 
 En 2020 dans le contexte de la crise sanitaire, la formation continue dans les établissements publics sous tutelle du ministère en charge de l’enseignement supérieur avait marqué le pas : ces établissements avaient vu leur chiffre d’affaires diminuer de 10 %, essentiellement dans les écoles, alors qu’en 2019 il avait progressé de 3 %. En 2021, il est fortement remonté, à 472 M€, mais il reste inférieur à celui de 2019 (- 3 %).
 
@@ -5197,7 +5032,6 @@ Les contrats de professionnalisation ont, eux, diminué de près de moitié entr
 Le développement des contrats de travail en alternance répond à la volonté du ministère de s’inscrire dans le cadre de la politique d’ensemble en faveur de l’apprentissage, tout en développant ces leviers de changement et d'amélioration continue dans les établissements : changement pédagogique avec la mise en situation professionnelle systématique et régulière des étudiants, meilleure intégration des milieux socio-économiques dans l’ingénierie et la gouvernance des formations, grâce notamment aux conseils de perfectionnement obligatoires pour les formations en apprentissage, ouverture sociale avec l’accès gratuit et rémunéré des étudiants de milieu modeste aux études supérieures, progrès dans la gestion des établissements grâce au développement de la comptabilité analytique, indispensable à la gestion d’un CFA, lorsque les établissements ont choisi de fonder leur propre CFA, comme la loi pour la liberté de choisir son avenir professionnel les y autorise.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ### 5.6. Les enjeux de la VAE
 
@@ -5216,7 +5050,6 @@ Dans ce cadre, le ministère délégué à l’enseignement et la formation prof
 « Beta » de "France VAE", la plateforme institutionnelle du futur service public de la VAE. Prévue pour expérimenter les fonctionnalités du futur service public, annoncé pour début 2024, elle permet aujourd’hui aux architectes – accompagnateurs de parcours de se référencer. Cette première version ne concerne que quatre secteurs d’activité prioritaires (métallurgie, grande distribution, santé-social et sport) et un peu moins de 200 certifications, dont une quarantaine de l’enseignement supérieur.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 187 -->
 
 ## 6. La construction de l’espace européen de l’enseignement supérieur et de la recherche - l’action et la coopération internationales
 
@@ -5227,7 +5060,6 @@ Dans ce cadre, le ministère délégué à l’enseignement et la formation prof
 Dans le domaine de l’enseignement supérieur, l’Union européenne dispose d’une compétence d’appui qui vise à soutenir, coordonner ou compléter l’action des États membres. Fondée sur la subsidiarité et la « méthode ouverte de coordination », la politique européenne de modernisation de l’enseignement supérieur répond aux principaux objectifs de la résolution du Conseil de l’Union européenne du 18 février 2021 sur un cadre stratégique pour la coopération européenne en éducation et formation en vue de l’établissement d’un espace européen de l’éducation (2021-2030). Elle repose sur des orientations européennes partagées qui se déclinent en textes non contraignants et en objectifs qualitatifs et quantitatifs. À ce titre, la résolution du 18 février 2021 appelle à ce que la proportion de personnes âgées de 25 à 34 ans ayant atteint un niveau d’études supérieur soit d’au moins 45 % d’ici à 2030. En France, en 2021, le taux de diplômés de l’enseignement supérieur pour la classe d’âge 25-34 ans s’élève à 50,3 % (source : OCDE, Regards sur l’éducation 2022 / Insee enquête emploi, traitements MENJ-MESR-DEPP). En 2021, s’agissant de la tranche d’âge des 30-34 ans retenue par l’Union européenne, le taux de diplômés de l’enseignement supérieur s’élève à 49,5 % en France, dépassant largement l’objectif de Lisbonne (atteint en 2019) et la moyenne de l’UE (41,6 % pour l’ensemble de l’UE) (sources : idem). La résolution du Conseil de l’Union européenne du 18 février 2021 identifie les priorités suivantes pour la coopération européenne dans le domaine de l’enseignement supérieur : 1) Encourager une coopération plus étroite et plus poussée entre les établissements d’enseignement supérieur, notamment en promouvant et en favorisant une coopération transnationale harmonieuse, ce qui permettra aux alliances entre établissements d’enseignement supérieur, comme celles relevant de l’initiative « universités européennes », de tirer parti de leurs forces et d’opérer ensemble une transformation de l’enseignement supérieur ; 2) Participer au lancement de l’initiative « universités européennes » dans le cadre du programme Erasmus+, en synergie avec Horizon Europe et d’autres instruments de financement ; 3) Établir un programme pour la transformation de l’enseignement supérieur axé sur l’inclusion, l’innovation, la connectivité, la préparation numérique et écologique et la compétitivité internationale, ainsi que sur des valeurs académiques fondamentales et des principes éthiques stricts, de même que sur l’emploi et l’employabilité ; 4) Encourager des flux de mobilité équilibrés et une circulation optimale des cerveaux ; 5) Promouvoir le rôle des établissements d’enseignement supérieur en tant qu’acteurs centraux du « carré de la connaissance » (éducation, recherche, innovation et service à la société), renforcer les synergies et faciliter la poursuite des travaux entre l’enseignement supérieur et la recherche ; 6) Renforcer la reconnaissance mutuelle automatique des qualifications et des périodes d’études à l’étranger aux fins de la mobilité et de l’apprentissage ultérieur, tout en veillant à ce que les mécanismes d’assurance de la qualité constituent une base solide pour la confiance du public en ce qui concerne l’apprentissage ultérieur et préservent l’autonomie des établissements d’enseignement supérieur. La reconnaissance automatique des activités transnationales communes ainsi que la reconnaissance et la transférabilité des formations courtes, le cas échéant, devraient être développées ; 7) Encourager le recours accru à l’initiative relative à la carte d’étudiant européenne, afin qu’elle profite à tous les étudiants mobiles en Europe ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 8) Favoriser l’adéquation de l’enseignement supérieur au marché du travail et à la société, par exemple en encourageant l’élaboration de programmes en faveur d’un recours accru à la formation par le travail et d’un renforcement de la coopération entre les établissements et les employeurs, dans le plein respect de l’approche globale de l’enseignement supérieur et de l’autonomie des établissements d’enseignement supérieur et en étudiant la possibilité de mettre en place un mécanisme européen de suivi des diplômés. Au niveau national, les établissements d’enseignement supérieur poursuivent les objectifs de l’Union en concertation avec le ministère de l’enseignement supérieur et de la recherche, notamment par un groupe de travail favorisant l’échange de bonnes pratiques. Le programme Erasmus+ et les coopérations européennes qu’il finance permet également de contribuer aux objectifs susmentionnés. Au niveau administratif, les directeurs généraux de l’enseignement supérieur de l’espace européen de l’enseignement supérieur se réunissent sur une base semestrielle. Adoptées sous présidence française du Conseil de l’Union européenne, les conclusions du Conseil sur une stratégie européenne visant à renforcer les établissements d’enseignement supérieur pour l’avenir de l’Europe du 5 avril 2022 fixent en outre quatre objectifs clés permettant de soutenir les établissements d’enseignement supérieur. Aux niveaux institutionnel, national et européen les acteurs de l’enseignement supérieur sont invités à :
 
@@ -5240,7 +5072,6 @@ Erasmus+ est le programme de l’Union européenne pour l’éducation, la forma
 -un Erasmus+ inclusif : le programme vise à développer l'égalité des chances, l'inclusion et la diversité au bénéfice des personnes ayant moins d'opportunités en raison de leur âge, de leur milieu culturel, social et économique, de leur handicap, de leur origine ou encore de leur lieu de vie (zones enclavées) ; - un Erasmus+ durable : l'environnement et la lutte contre le changement climatique sont des priorités politiques essentielles pour l'U.E. Le Pacte vert européen (Green Deal) fixe pour l'Europe l’objectif « d'aller plus loin en devenant le premier continent climatiquement neutre » et de « réduire les émissions d'au moins 55 % d'ici à 2030 ». À cette fin, il insiste sur le rôle clé des écoles, des établissements de formation et des universités dans la sensibilisation et l’éducation au développement durable, notamment des étudiants ; - un Erasmus+ numérique : si la mobilité physique des apprenants reste la vocation première du programme, Erasmus+ 2021-2027 offre des possibilités élargies d'activités numériques et à distance. À cet égard, il répond aux objectifs du plan d'action pour l'éducation numérique dans le contexte des changements rapides et profonds induits par les avancées technologiques et la crise sanitaire. Il offre également des formats plus inclusifs aux participants qui ne peuvent prendre part à des périodes de mobilité longue ; - un Erasmus+ participant à la vie démocratique : le programme se donne pour objectif de contribuer au renforcement de l’identité européenne et de la participation des citoyens européens à la vie politique et sociale aux différentes échelles, de renforcer la compréhension de l'Union européenne dès le plus jeune âge et de favoriser ainsi le sentiment d'appartenance à celle-ci. Le financement des projets de partenariats, qui visent à renforcer les aptitudes et les compétences, constitue une réponse à cet objectif. Enfin, le programme Erasmus+ continuera à soutenir des initiatives phares de l’espace européen de l’éducation comme les universités européennes avec un budget de 1,1 Md€ sur 7 ans. Erasmus+ se décline en trois piliers - l’éducation et la formation, la jeunesse, et le sport - ainsi qu’en trois actions, dites « actions clés » : a) l’action clé 1 – mobilité individuelle à des fins d’éducation et de formation – met l’accent sur la mobilité à tous les âges et pour tous les niveaux de formation ; b) l’action clé 2 – coopération entre organisations et institutions – renforce les projets de coopération internationale et le partage d’expériences entre institutions à tous les niveaux. Cette action clé soutient :
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 189 -->
 
 -les projets en soutien à la coopération, y compris les partenariats de coopération et les projets de partenariat simplifié ; - les partenariats pour l’excellence, y compris les universités européennes, les centres d’excellence professionnelle les académies Erasmus+ des enseignants et l’action Erasmus Mundus ; - les partenariats en faveur de l’innovation, y compris les alliances et les projets prospectifs ; c) l’action clé 3 – soutien à l’élaboration des politiques et à la coopération– renforce les outils et instruments déjà mis en place pour faciliter la mobilité en Europe, ainsi que la coordination des États membres dans les domaines de l’éducation, de la formation et de la jeunesse, contribuant ainsi à l'élaboration de nouvelles politiques publiques favorisant la modernisation et les réformes des systèmes d'éducation européens (MOC – méthode ouverte de coordination, processus de Bologne et de Copenhague, outils de transparence, reconnaissance des qualifications et des compétences, soutien aux « communautés de pratique » dans le cadre de l’initiative universités européennes, etc.). Enfin, les actions Jean Monnet contribuent à la diffusion des connaissances sur les questions d'intégration de l'Union européenne en Europe et dans le monde. Dans les programmations précédentes, ces actions concernaient le seul enseignement supérieur. Désormais elles concernent également les autres secteurs du volet éducation et formation du programme Erasmus+. Les actions Jean Monnet contribuent en particulier à la création de chaires Jean Monnet, de centres d’excellence, de modules d’enseignement Jean Monnet et de groupes de recherche multilatéraux.
 
@@ -5249,7 +5080,6 @@ Erasmus+ est le programme de l’Union européenne pour l’éducation, la forma
 En matière d’enseignement supérieur, le programme Erasmus+ contient un volet de coopération internationale, désormais bien établi, présentant des opportunités de coopération et de renforcement des capacités avec les pays partenaires, dont l’objectif est de rendre l’espace européen de l’enseignement supérieur plus attractif et plus compétitif sur la scène mondiale. En ce qui concerne les masters Erasmus Mundus, la France est le leader européen en termes de candidatures déposées et de projets sélectionnés coordonnés (en 2021 : taux de succès de 50 % et présence dans 51,8 % des projets sélectionnés / source : Agence EACEA). S’agissant de la mobilité internationale de crédits (MIC), en 2022 la France a le second budget le plus élevé sur cette action (26,3 M€), derrière l’Allemagne et devant l’Italie (source : Agence Erasmus+ Éducation / Formation). Les appels à projets pour la MIC ont repris en 2022, après une année blanche en 2021 liée à la mise en place du nouveau programme Erasmus+ (2021-2027). La couverture géographique des candidatures déposées en 2022 en France comprend 89 pays différents (source : idem). Une hausse des fonds alloués aux actions de la dimension internationale d’Erasmus+ observée ces dernières années (avec un focus sur l’Afrique subsaharienne qui représente désormais 26 % d’un total de 2,174 Md€ disponibles pour 7 ans) démontre l’attractivité des activités de mobilité et de renforcement des capacités pour le développement des coopérations universitaires à l’international. Le MESR œuvre, avec le concours de l’Agence Erasmus+ France / Éducation Formation, en faveur d’une prise en compte complète des opportunités de la dimension internationale d’Erasmus+ dans les stratégies d’internationalisation des établissements d’enseignement supérieur français. Le programme Erasmus+ (2021-2027) comprend les domaines prioritaires qui sont financés par les instruments d’action extérieure de l’U.E., à savoir NDICI-L’Europe dans le monde et IPA III. La programmation pour la partie coopération internationale d’Erasmus+ reflète ainsi également les besoins et priorités particuliers des régions couvertes par l’action extérieure de l’Union.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Mise en œuvre du programme Erasmus+ en France
 
@@ -5260,7 +5090,6 @@ En France, l’Agence Erasmus+ France / Éducation Formation (www.europe-educati
 Initié en 1999 à Bologne, un an après la déclaration de la Sorbonne du 25 mai 1998, le « processus de Bologne » a aujourd’hui 24 ans. Entre deux conférences, le travail de suivi et d'approfondissement des réformes est accompli par le groupe de suivi du processus de Bologne (Bologna follow-up group - BFUG) qui a une co-présidence tournante. La France en a assumé la co-présidence au premier semestre 2022 avec l’Azerbaïdjan. Après l’adhésion de San Marino en 2020, il associe actuellement 49 pays du continent européen signataires de la convention culturelle européenne (1954) - incluant la Russie et la Biélorussie, dont la participation aux groupes de travail et structures est à ce jour suspendue -, ainsi que diverses parties prenantes : associations européennes de l’enseignement supérieur - EUA pour les universités, EURASHE pour l’enseignement supérieur professionnel, ESU pour les étudiants, EI-ETUCE pour les enseignants – et organisations internationales telles que le Conseil de l’Europe et l’Unesco. Reposant sur la convergence des systèmes d’enseignement supérieur en Europe pour faciliter leur interopérabilité et favoriser la mobilité des étudiants et la reconnaissance des diplômes en Europe, ce processus a ainsi donné lieu, en 2010, au lancement officiel de l’espace européen de l’enseignement supérieur (E.E.E.S.), avec un double objectif : - faire du continent européen un vaste espace « sans frontières », où la mobilité des étudiants et des enseignants-chercheurs soit naturelle ; - rendre cet espace européen lisible et attractif vis-à-vis du reste du monde.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 191 -->
 
 Le processus de Bologne a entraîné des réformes d’ampleur à l’échelle du continent européen, jouant par là-même un véritable effet-levier pour la modernisation de l’enseignement supérieur européen. Ce processus se caractérise en effet par :
 
@@ -5275,7 +5104,6 @@ Ainsi, pour approfondir la mise en œuvre des réformes qui restent inégales da
 Par ailleurs l’accent a été mis sur la construction de l’identité européenne, en particulier par le projet-pilote de « carte étudiante européenne », ainsi que le développement de formations conjointes et de partenariats internationaux pour intensifier la coopération en enseignement supérieur, recherche et innovation.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 À Rome, en novembre 2020, suite à l’entrée de San Marino comme 49e État de l’E.E.E.S., les ministres des 49 pays membres de l’E.E.E.S. ont retenu la vision, d’ici à 2030, d’un « E.E.E.S. plus inclusif, innovant et interconnecté, capable de soutenir une Europe durable, solidaire et pacifique », avec une série d’engagements pour améliorer la mise en œuvre des réformes et des priorités d’action, en particulier :
 
@@ -5306,7 +5134,6 @@ En ce qui concerne la recherche et l’innovation, la stratégie rappelle l’ob
 Le Pacte vert européen, présenté par la Commission européenne fin 2019, souligne l’importance des investissements en R&I. L’effort de recherche européen demeure inférieur aux 3 % du PIB : en 2021, la moyenne de l’Union européenne en termes d’effort de recherche et développement était de 2,26 % du P.I.B. (chiffres provisoires) contre 2,31 % l’année précédente. En 2020, l’U.E. figurait derrière la Chine (2,40 %), les États-Unis (3,42 %), le Japon (3,26 %) et la Corée du Sud (4,80 %). La même année, la dépense intérieure en R&D de la France s’établissait quant à elle à 2,30 %. Elle est estimée à 2,21 % en 2021 (sources des données : Eurostat). La Commission européenne insiste également, au regard de la cible des 3 %, sur le ciblage des investissements de R&D en soutien des transitions écologiques et numériques (autrement appelé la « directionnalité des politiques de recherche »).
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 193 -->
 
 En ce qui concerne l’innovation, la Commission européenne élabore chaque année un tableau de bord mesurant les performances des États membres dans ce domaine au sens large. Ce tableau de bord utilise 32 indicateurs répartis en
 
@@ -5325,7 +5152,6 @@ Ce tableau de bord européen effectue également une comparaison internationale 
 Japon) et un certain nombre de pays innovateurs émergents (Afrique du Sud, Brésil, Chili, Chine, Inde, et Mexique). La Corée du Sud, le Canada, les États-Unis et l’Australie sont plus performants que la moyenne de l’Union européenne, ainsi que la Suisse (qui est devant le Danemark). Entre 2016 et 2023, les performances de l'UE en matière d'innovation ont augmenté plus rapidement que celles de cinq de ses concurrents mondiaux (Australie, Inde, Japon, Mexique et
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Afrique du Sud) et moins rapidement que celles de six autres concurrents mondiaux (Brésil, Canada, Chili, Chine, Corée du Sud et États-Unis).
 
@@ -5354,7 +5180,6 @@ En parallèle, les États membres et la Commission ont élaboré dans le cadre d
 Ces conclusions prévoient une nouvelle organisation avec la mise en place du forum de l’E.E.R. permanent (et, le cas échéant, de sous-groupes temporaires), composé d’experts des États membres, qui aura en charge la mise en œuvre des actions listées dans le programme stratégique de l’E.E.R. (ERA policy agenda) et de trois groupes satellites permanents (EOSC, infrastructures, partenariats). L’ERAC (comité de l’espace européen de le recherche), qui réunit les DG R&I des États membres, dispose quant à lui d’un rôle stratégique.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 195 -->
 
 Le premier programme stratégique de l’E.E.R. figure en annexe de ces conclusions. Il s’agit d’un catalogue d’actions pour la période 2022-2024 conçues pour contribuer aux domaines prioritaires de l’E.E.R. recensés dans le pacte pour la R&I. Parmi les actions de ce programme stratégique figurent notamment : la réforme de l’évaluation de la recherche, la promotion de carrières attractives pour les chercheurs, la mise à jour des lignes directrices pour une meilleure valorisation des résultats de la recherche, le soutien au développement des établissements d’enseignement supérieur, le rapprochement de la science et des citoyens, la mise en place d’un mécanisme de suivi des réalisations de l’E.E.R.
 
@@ -5379,7 +5204,6 @@ Le budget du programme-cadre de recherche et innovation (PCRI) « Horizon Europe
 -adaptation au changement climatique ; aider au moins 150 régions et communautés européennes à devenir résilientes au changement climatique d'ici 2030 ; - cancer ; collaboration avec le plan européen "vaincre le cancer" (Europe’s beating cancer plan) pour améliorer la vie de plus de 3 millions de personnes d'ici 2030 par la prévention, la guérison et des solutions pour vivre mieux et plus longtemps ;
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -restaurer nos océans et nos eaux d'ici 2030 ;
 
@@ -5414,7 +5238,6 @@ Ces priorités sont mises en œuvre via :
 -les partenariats co-programmés (CP) sont établis sur la base de protocoles d’accord (MoU - memorandum of understanding) entre la Commission et les partenaires. Le MoU procure à ses signataires, la plupart du temps réunis en association, la possibilité d’intégrer dans le programme de travail d’Horizon Europe des appels spécifiques ;
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 197 -->
 
 -les partenariats cofinancés (CF) se fondent sur la signature d’une convention de subvention entre la
 
@@ -5437,7 +5260,6 @@ Sur le plan de la communication et l’accompagnement, suite à une réorganisat
 Pour favoriser l’adéquation entre les appels à projets, d’une part, et les priorités et forces de recherche françaises, d’autre part, le MESR a procédé à une refonte des groupes thématiques nationaux (GTN) en juillet 2021 avec pour objectif de permettre une meilleure représentativité des communautés dans ces instances de concertation pour la préparation des programmes de travail. Une coordination renforcée entre les délégations (associant la représentation permanente auprès de l’UE et le secrétariat général aux affaires européennes) permet de définir et négocier les priorités françaises pour la programmation d’Horizon Europe.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Il convient désormais que ce plan d’action se décline au niveau des opérateurs sur ses trois axes : inciter, accompagner et influencer. Par exemple, la diffusion des bonnes pratiques RH identifiées dans le « guide de bonnes pratiques RH pour favoriser la participation des chercheurs et chercheuses à des projets européens », publié en novembre 2021, constituera un levier pour Horizon Europe et permettra la généralisation des mesures favorisant l’incitation individuelle. Ces incitations individuelles doivent être soutenues par des messages des dirigeants assortis d’un renforcement et d’une réelle professionnalisation des fonctions support accompagnant les déposants et les porteurs de projets.
 
@@ -5452,7 +5274,6 @@ Enfin, l’adéquation entre les priorités des acteurs français et la programm
 À cet égard, on note que l’augmentation de la part captée par l’Espagne est portée par un taux de coordination croissant des projets collaboratifs. De plus, les coordinateurs de projets européens ont une forte visibilité qui facilite leur insertion dans des projets ultérieurs. Cependant, coordonner un projet collaboratif nécessite un investissement important en temps et des compétences spécifiques d’ingénierie de projet ; à ce titre, la coordination s’inscrit dans une stratégie d’ensemble incluant une forme d’engagement dans les partenariats et associations ; cette stratégie permet, entre autres, d’identifier et d’intégrer les groupes de candidats les plus performants, ce qui permet d’améliorer substantiellement le taux de succès et rentabilise finalement l’ensemble de l’approche. Cette stratégie gagnante nécessite un engagement dans le temps. Par conséquent, pour amplifier cette tendance, il conviendra de maintenir les instruments adaptés, de soutenir le déploiement de politiques RH incitatives en direction des chercheurs et enseignants-chercheurs (décharges, primes, etc.), et d’accompagner le renforcement des compétences en ingénierie de projets européens des fonctions support (information, formation, tutoriels, etc.).
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 199 -->
 
 ### 6.3. L’action et la coopération internationales dans l’enseignement supérieur et la recherche
 
@@ -5479,7 +5300,6 @@ Les étudiants en mobilité internationale sont surreprésentés en université 
 Les étudiants originaires d’Amérique retrouvent leur niveau de 2019-2020 (+ 5,9 % par rapport à l’an dernier), les étudiants originaire d’Afrique hors Maghreb et d’Asie-Océanie voient également leurs effectifs croître (respectivement + 3,3 % et + 1,9 %) tandis que le nombre d’étudiants mobiles originaires du Maghreb reste stable. Les étudiants marocains sont les étudiants en mobilité internationale les plus représentés en France (37 700, - 3 %), devant les étudiants algériens (25 900, + 1 %) et les Chinois (22 800, - 8 %). Si la baisse d’effectifs est marquée pour les étudiants chinois, les mobilités d’étudiants provenant d’autres pays d’Asie reprennent sensiblement (+ 11 %), tous comme ceux d’Amérique du Nord (+ 15 %). Le contexte de reprise des mobilités post-Covid présente donc un état contrasté en fonction des zones géographiques avec notamment une reprise plus lente depuis les pays de la zone indo-pacifique qui constituent la première des priorités pour maintenir la France dans le concert des grands pays d’attractivité, malgré un relatif recul par rapport à des pays beaucoup plus offensifs (Allemagne, Australie, Canada, pays du Golfe, Turquie, etc.).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Par rapport à l’ensemble des étudiants internationaux, les étudiants chinois sont relativement moins nombreux à l’université (43 % contre 66 %), mais plus présents en formation d’ingénieurs (7 % contre 5 %) et surtout dans les écoles de commerce, gestion et comptabilité (34 % contre 15 %). Les étudiants algériens sont ceux qui étudient le plus souvent dans les universités (85 %), contrairement aux étudiants marocains (56 %), tandis qu’une part importante (supérieure à 20 %) des étudiants indiens, chiliens, brésiliens et libanais inscrits à l’université en 2022-2023 le sont en doctorat.
 
@@ -5502,7 +5322,6 @@ La France a devancé l'Espagne, qui est classée deuxième avec 58 786 mobilité
 [^24]: 24 https://erasmus-plus.ec.europa.eu/fr/resources-and-tools/factsheets-statistics-evaluations/programme-and-country-factsheets/country-factsheets-2021/erasmus-in-france-in-2021 25 https://chiffrescles2023.campusfrance.org/la-mobilite-europeenne-dans-le-cadre-d-erasmus#reference 26 https://agence.erasmusplus.fr/documents-de-presse/france-premier-pays-denvoi-en-erasmus/
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 201 -->
 
 Le MESR cherche à favoriser les parcours de mobilité internationaux et l’attractivité de l’enseignement supérieur français. Ainsi, dans les conclusions du Conseil du 5 avril 2022 sur une stratégie européenne visant à renforcer les établissements d’enseignement supérieur pour l’avenir de l’Europe, adoptées sous présidence française du Conseil de l’Union européenne, figure un appel à simplifier les procédures administratives des établissements, y compris en poursuivant l’application de la reconnaissance mutuelle automatique des diplômes universitaires et des périodes d’études dans l’Union européenne. Ce texte invite également les États membres à tirer pleinement parti de la récente convention mondiale sur la reconnaissance des qualifications relatives à l’enseignement supérieur. Cette convention constitue le premier cadre normatif international en matière de reconnaissance des qualifications d’enseignement supérieur. La France est le quatrième pays à l’avoir ratifiée. Au niveau bilatéral, le MESR soutient activement les politiques visant à faciliter l’accès à l’enseignement supérieur et à soutenir la mobilité internationale via la signature d’accords de reconnaissance mutuelle des diplômes, qui facilitent la mobilité entrante et sortante, l’organisation de forums universitaires et scientifiques avec des pays cibles, la coordination, le suivi ou la mise en œuvre de programmes structurants.
 
@@ -5519,7 +5338,6 @@ La loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur e
 Europe et de parties prenantes. Le sous-groupe a pour vocation de superviser l’action 9 du programme stratégique de l’Espace européen de la recherche « promouvoir un environnement positif et des conditions de concurrence équitables pour la coopération internationale fondée sur la réciprocité », notamment via des activités comme la mise en place d’initiatives pilotes d’« équipe Europe » sur l’Afrique et la Chine, d’un dialogue multilatéral sur les valeurs et principes de la coopération internationale et la contribution à un agenda européen de la diplomatie scientifique. Le MESR contribue par ailleurs aux travaux menés dans le cadre multilatéral (G7, G20, UNESCO, OCDE, Conseil de l’Europe) ainsi que dans le cadre du processus de Bologne pour la dimension internationale de l’espace européen de l’enseignement supérieur et aux travaux du dialogue Asie-Europe en matière d’éducation (ASEM Éducation).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Parmi les actions les plus emblématiques mises en place ces dernières années, la loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche (LPR) engage un réinvestissement massif pour soutenir la recherche avec plus de 25 milliards d’euros sur 10 ans. Ces investissements ont des répercussions directes sur l’attractivité de la France à l’international, avec en particulier la création des chaires de professeur junior : près de 450 chaires existent à ce jour.
 
@@ -5540,7 +5358,6 @@ En matière d’enseignement supérieur, le dispositif « Bienvenue en France »
 La promotion des campus franco-étrangers (ou franco-X) et des doubles diplômes constitue un autre axe de notre coopération et de la stratégie « Bienvenue en France ». Elle répond à la volonté présidentielle de développer l’enseignement supérieur dans les pays à forte croissance démographique, notamment en Afrique et au Moyen-Orient. Conformément à l’attention particulière portée par le Gouvernement à la coopération avec l’Afrique, deux projets phares ont été lancés sur ce continent depuis 2018 : le campus franco-sénégalais (CFS) et le hub franco-ivoirien. Dans la zone indopacifique, qui fait également l’objet d’une priorité géopolitique, le programme de soutien aux campus franco-indiens lancé en 2022 soutient quatre projets pilotés respectivement par les Université de La Réunion, l’ENS-Lyon, Sorbonne Université et l’Université Côte d'Azur.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 203 -->
 
 L’action du MESR est également mise en œuvre via le déploiement de partenariats Hubert Curien (PHC), qui couvrent le surcoût international des projets de recherche collaborative (30 programmes avec la zone Europe dont un programme régional - PHC Danube), 12 avec l’Asie, 9 avec la zone Maghreb / Moyen-Orient (dont un dispositif régional), 4 avec l’Afrique sub-saharienne, 1 avec la zone Amériques, 2 avec l’Océanie.
 
@@ -5563,7 +5380,6 @@ L’initiative « Make Our Planet Great Again » (MOPGA), lancée par le Présid
 En 2019 l’appel d’offre (AO) MOPGA 2 a été lancé pour accueillir des chercheurs post-doctorants souhaitant effectuer leurs recherches en France sur les sciences du système Terre, les sciences du changement climatique et de la durabilité, la transition énergétique. Parmi les 154 candidats qui ont postulé, 11 furent sélectionnés pour débuter leurs projets en 2020. En 2020, 2 nouveaux AO (MOPGA 3) ont été lancés autour de quatre domaines prioritaires :
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -les sciences du système terrestre ; - les sciences du changement climatique et de la durabilité ; - la transition énergétique ; - les enjeux sociétaux des questions environnementales.
 
@@ -5594,7 +5410,6 @@ En lien avec la tenue du One ocean summit à Brest en février 2022, une attenti
 Sur les 249 dossiers éligibles, 40 ont été retenus pour financement.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 205 -->
 
 ## 7. La politique de ressources humaines
 
@@ -5651,7 +5466,6 @@ Source : MESR-SIES, enquêtes R&D.
 [^27]: 27 Établissements publics scientifiques et technologiques. 28 ISBL : institutions sans but lucratif, telles l’institut Pasteur et l’institut Curie. 29 Chercheurs et personnels de soutien. 30 Y compris enseignants non permanents.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 02 : Evolution des effectifs des personnels de R&D du secteur des administrations par type d'organisme (en ETP)
 
@@ -5716,7 +5530,6 @@ Les entreprises pèsent pour 61 % de l’emploi total affecté à la R&D en 2021
 [^31]: 31 Un autre objectif de l’UE étant une dépense intérieure en R&D à un niveau de 3 % du PIB.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 207 -->
 
 <!-- tableau id=p207-t095 pages=207 -->
 | Emploi scientifique par secteur et type d'établissement en 2021 › Type d'établissement | + | Emploi scientifique par secteur et type d'établissement en 2021 › Effectifs | Emploi scientifique par secteur et type d'établissement en 2021 › Chercheurs (dont ingénieurs de recherche et doctorants financés) › Effectifs | Emploi scientifique par secteur et type d'établissement en 2021 › Chercheurs (dont ingénieurs de recherche et doctorants financés) › En % |  | Emploi scientifique par secteur et type d'établissement en 2021 › Personnels de soutien › Effectifs |  | Emploi scientifique par secteur et type d'établissement en 2021 › Personnels de soutien › En % |  | Ensemble › Effectifs |  | en ETP recherche › Ensemble › En % |  |
@@ -5757,7 +5570,6 @@ La LPR a créé de nouveaux types de contrat :
 [^32]: 32 Source : OCDE MSTI 2022-9.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 - le contrat doctoral de droit privé Prévu à l’article L. 412-3 du Code de la recherche (article 6 de la LPR) et à l’article L.1242-3 du Code du travail, ce contrat s’adresse aux employeurs dont les salariés relèvent du secteur privé comme : entreprises, EPIC, FRUP, EESPIG. Il est éligible au dispositif CIFRE.
 
@@ -5787,7 +5599,6 @@ La LPR a créé de nouveaux types de contrat :
 Commentaires : Le dispositif CPJ monte en puissance depuis 2021. Le nombre de CPJ ouvertes chaque année au MESR augmente : 92 en 2021, puis 137 en 2022 et 177 en 2023, soit un total de 403, auxquelles s’ajoutent quelques unités hors du MESR. Fin 2022, plus d’une centaine de contrats de CPJ étaient signés, dont 76 en vigueur au sein des EPST/EPSCP (tableau). À fin 2022, le Contrat de projet ou d’opération de recherche et le Contrat postdoctoral sont plus pratiqués au sein des principaux EPIC (CEA-civil, CIRAD, CNES, Ifremer, ONERA) et des Instituts sans but lucratif (ISBL) Pasteur et Curie (respectivement 59 et 205 contrats, source MESR-SIES) que leurs équivalents des EPST/EPSCP (Contrat de mission scientifique et Contrat postdoctoral). Les effectifs sont encore modestes : à titre de comparaison, l’ensemble des CDD (hors doctorants rémunérés) représentent 2 469 contrats pour les EPIC/ISBL. Au sein des EPIC/ISBL, le contrat doctoral de droit privé (loi LPR du 24 décembre 2020) se développe à grande vitesse et représente 45 % des effectifs totaux de doctorants rémunérés à fin 2022 (2 343 au total). Pour mémoire, en 2022, il y avait près de 25 000 doctorants rémunérés par un contrat doctoral de droit public (contrat existant déjà avant la LPR, décret n° 2009-464 du 23 avril 2009), dont 4 837 dans les EPST et 19 139 dans les EPSCP.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 209 -->
 
 #### 7.1.3. Le pilotage des emplois pour les organismes de recherche
 
@@ -5810,7 +5621,6 @@ Parmi les missions du ministère en charge de la recherche et de l’enseignemen
 À la rentrée 2022, 70 697 étudiants sont inscrits en doctorat. Le nombre total de doctorants diminue ainsi de 1 % par rapport à 2021-2022 et retrouve son niveau de 2020-2021, après une baisse en 2020 liée à la crise sanitaire. Cette baisse des effectifs sur le long terme s’explique, en partie, par la baisse de la durée moyenne du doctorat. De même, les conditions d’inscription en doctorat sont devenues plus exigeantes, notamment sur le financement. En effet, environ 79 % des doctorants inscrits en première année bénéficient d’un financement dédié pour leurs travaux de recherche, soit une proportion en augmentation de 1 point par rapport à la rentrée 2021 et de 10 points depuis 2012. Une autre particularité du doctorat en France est l’ouverture à l’international qui est forte avec environ 39 % de doctorants étrangers en mobilité internationale (étudiants de nationalité étrangère titulaires d’un diplôme d’études secondaires étranger ou d’un baccalauréat français obtenu à l’étranger). L’évolution des primo-inscriptions est plus marquée : à la rentrée 2022, 15 700 doctorants se sont inscrits en première année de doctorat dans les 295 écoles doctorales accréditées par le MESR, soit - 4 % par rapport à la rentrée précédente. Cette évolution qui touche quasiment toutes les disciplines varie dans son intensité. Les Mathématiques et leurs interactions (- 10 %), la Chimie et science des matériaux (- 15 %), ainsi que les Sciences agronomiques et écologiques (- 13 %) subissent particulièrement cette désaffection. Le nombre de premières inscriptions en Sciences humaines et sociales recule moins fortement ( -5 %). La Biologie, médecine et santé fait exception et continue de voir ses effectifs augmenter (+ 2 %).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 En 2022, le nombre de docteurs diplômés augmente de 2 %, après la hausse de 15 % en 2021. S’établissant à 13 900, le nombre de docteurs diplômés en 2022 retrouve ainsi son niveau d’avant la crise sanitaire liée à la Covid-19. Si depuis 2012, le nombre de docteurs diplômés chaque année diminue de 0,7 % en moyenne par an, cette tendance s’est accélérée les dernières années : entre 2012 et 2017, ce nombre est resté quasiment stable (- 0,2 % par an) ; entre 2017 et 2022, le nombre de docteurs diplômés a baissé de 1,2 % par an en moyenne.
 
@@ -5823,7 +5633,6 @@ La majorité du monde académique s’accorde sur les grands principes qui régi
 -adaptation du concours externe d’entrée à l’INSP (une des 5 épreuves orales d’admission, l’entretien, permet au docteur de présenter son expérience professionnelle issue du doctorat) ; - pour le concours interne, la durée du contrat doctoral est considérée comme service effectif ; - pour le 3e concours, les 3 ans de préparation du doctorat sont considérés comme une activité professionnelle ; - s’agissant des concours externes d’administrateur ou d’administratrice territorial, une épreuve orale est aménagée pour permettre aux titulaires d’un doctorat de présenter leurs travaux universitaires ; - en 2018, a été créé un concours externe spécial d’entrée à l’INSP réservé aux docteurs (« 4e concours »), par spécialité (Sciences de la matière et de l’ingénieur / Sciences de la vie / SHS) et à titre expérimental pour 5 ans à partir de la session 2019. Les places offertes aux docteurs (entre 3 et 5 par an) s'ajoutent aux places déjà offertes aux trois autres voies d'accès de l'INSP (concours interne, externe et troisième concours). Par ailleurs, en 2019, afin de permettre une meilleure compréhension des compétences des docteurs par les entreprises, le doctorat a été inscrit au Répertoire national des certifications professionnelles (RNCP) et bénéficie désormais d’un niveau unique, le niveau 8, dans la grille française des qualifications, qui s’aligne ainsi sur la grille européenne. En effet, la précédente grille de qualifications française ne contenait que 5 niveaux et les niveaux master et doctorat étaient confondus. Dans le cadre du RNCP, les 22 fiches concernant le doctorat, réparties selon la nomenclature des activités professionnelles (NAP) de l’INSEE, viennent consacrer un référentiel unique des compétences liées au doctorat comme capacité à produire des connaissances scientifiques nouvelles de haut niveau avec toutes les déclinaisons liées à une démarche de recherche : conception, élaboration, mise en œuvre, valorisation, transfert, diffusion, formation, encadrement, etc.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 211 -->
 
 La loi de programmation de la recherche (LPR) du 24 décembre 2020 vise à renforcer l’attractivité du doctorat via les mesures suivantes :
 
@@ -5838,7 +5647,6 @@ La loi de programmation de la recherche (LPR) du 24 décembre 2020 vise à renfo
 [^33]: 33 https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032587086
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Initié en vue de la rentrée universitaire 2022, et à titre expérimental, par le MESR et le ministère de la transformation de la fonction publique, la COFRA a pour objectif de faciliter la réalisation de thèses dans l’administration, au service de l’action publique en vue d’ouvrir davantage l’administration à la recherche, lui permettant de bénéficier de réflexions et contenus à la pointe des connaissances scientifiques actuelles. Les administrations qui emploient un doctorant dans le cadre d’une COFRA bénéficient d’un cofinancement de 14 000€ par an et par COFRA sur les 3 ans que dure le contrat de projet, le reste du financement relevant de l’administration d’accueil. En 2022, un premier AMI (appel à manifestation d’intérêt) auprès des administrations d’État, avait permis de conclure une dizaine de Cofra. En septembre 2023, un 2e AMI sera lancé pour une centaine de doctorats.
 
@@ -5849,7 +5657,6 @@ La part des étudiants « étrangers mobiles » - c’est-à-dire venus en Franc
 [^34]: 34 Données issues du Système d’information sur le suivi de l’étudiant (SISE)
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 213 -->
 
 ### 7.4. Valoriser l’engagement professionnel des personnels et reconnaître la diversité du métier de chercheur
 
@@ -5864,7 +5671,6 @@ Depuis sa création, 2 476 enseignants-chercheurs ont été lauréats de l’IUF
 Ces places supplémentaires (+ 20 chaires Fondamentales, + 10 chaires Innovation, + 6 chaires Médiation) résultent des dispositions de la loi de programmation de la recherche (LPR), mises en œuvre dès la campagne 2021. Ainsi pour cette année, ont été nommés lauréats IUF toutes catégories incluses : 100 juniors et 100 seniors, dont 160 en chaire fondamentale, 30 en chaire innovation et 10 en chaire médiation scientifique.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### 7.4.2. Une politique indemnitaire incitative permettant de reconnaître la diversité des missions des enseignants-chercheurs et des chercheurs : la composante C3 du R.I.P.E.C. au sein des E.P.S.C.P. et des E.P.S.T.
 
@@ -5895,7 +5701,6 @@ L’article 32-1 du décret n° 84-431 du 6 juin 1984 modifié fixant les dispos
 [^35]: 35 Tourbeaux J. (2023), « La composante individuelle du régime indemnitaire des enseignants-chercheurs (C3 du RIPEC) – Session 2022 », MESR, Note de la DGRH, n° 3.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 215 -->
 
 Suite à une large concertation lancée par la ministre chargée de l’ESRI le 29 mars 2018 sur l’activité de formation des personnels de l’enseignement supérieur et de la recherche, un arrêté du 30 septembre 2019 a créé un congé pour projet pédagogique (CPP) au bénéfice des enseignants-chercheurs et professeurs titulaires des premier et second degrés affectés dans les établissements d’enseignement supérieur, à l’instar du congé pour recherches ou conversions thématiques (CRCT) accordé aux enseignants-chercheurs pour approfondir leur mission de recherche. Depuis la rentrée 2019, ces congés d’une durée de 6 à 12 mois sont attribués par les présidents ou les directeurs d’établissement, après avis du conseil académique ou de l’organe en tenant lieu. Ils visent à permettre aux intéressés d’approfondir leur mission d’enseignement. Les bénéficiaires sont dans cette période déchargés de leurs obligations de service d’enseignement. Chaque année, une circulaire précise les conditions d’attribution et d’exercice de ce congé. Les demandes et les attributions ainsi que le bilan remis par chaque bénéficiaire à l’issue de ce congé sont déposés sur une application permettant de dématérialiser la procédure et d’envisager un suivi facilité. En termes de bilan, il est à noter que les demandes et attributions de congés ont été freinées par la situation sanitaire. Les établissements ont été invités à une analyse bienveillante et au cas par cas des souhaits de report sur une autre année universitaire pour que les projets de formation ou d’innovation pédagogique portés par les enseignants concernés puissent voir le jour. D’une matière générale, la mobilisation des CPP mérite d’être encore renforcée. En 2022, sur 174 semestres de CPP accordés par les établissements, 5 semestres l’ont été à la suite d’un congé de maternité, d’adoption ou parental. Les chiffres de la campagne 2022-2023 ne sont pas encore disponibles.
 
@@ -5920,7 +5725,6 @@ Au titre de l’année 2021/2022, 309 agents de catégorie A et B ont fait l’o
 -28 ingénieurs de recherche ; - 139 ingénieurs d’études ;
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -39 assistants ingénieurs ; - 103 techniciens. Ce bilan ne prend pas en compte les mobilités internes des personnels ITRF dans le cadre des changements de fonctions au sein d’un établissement. La mobilité des adjoints techniques de recherche et de formation est déconcentrée. En complément des mutations, 273 agents de catégorie A et B ont effectué une mobilité externe interministérielle ou inter fonction publique par détachement sortant.
 
@@ -5951,7 +5755,6 @@ Pour les personnels administratifs, sociaux et de santé (ATSS), dont 16 % envir
 2007 compte tenu des pouvoirs en matière d’affectation que les présidents d’université tirent de l’article L712-2 du code de l’éducation. Cette modalité de recrutement est généralisée à l’ensemble des postes offerts dans l’enseignement supérieur dans le cadre des mobilités dans la cadre de la campagne annuelle de mutation. D’autres postes sont offerts au fil de l’année par le biais de publication sur Choisir le Service Public (CSP). Dans les deux cas, le recrutement est décidé par l'employeur de proximité, à savoir le président de l'université.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 217 -->
 
 #### 7.4.5. La modernisation du régime indemnitaire des personnels BIATSS et IT (RIFSEEP)
 
@@ -5978,7 +5781,6 @@ Dans ce cadre, sur la durée de la LPR, la prévision de la requalification des 
 -2 500 emplois de corps d’adjoints techniques de recherche et de formation (ATRF) en techniciens de recherche et de formation (TECH) ; - 1 450 emplois de TECH en assistants ingénieurs (ASI) ; - 600 emplois d’ASI en ingénieurs d’études (IGE) ; - 100 emplois d’IGE en ingénieurs de recherche (IGR).
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Ce repyramidage prendra la forme de voies d’accès réservées valorisant la reconnaissance des acquis de l’expérience professionnelle des candidats et leur concours au développement de la recherche ou la qualité de leur appui à l’enseignement dans les BAP scientifiques. Ces recrutements s’ajouteront aux autres dispositifs (concours externes, concours internes et listes d’aptitude) qui seront maintenus.
 
@@ -5995,7 +5797,6 @@ Depuis le 1er janvier 2023, le corps des ingénieurs de recherche est restructur
 La mobilité est un facteur déterminant dans le parcours des chercheurs, qu’il s’agisse de mobilité géographique, sectorielle ou du développement de l’interdisciplinarité. Des dispositifs existent pour favoriser cette mobilité en début ou au cours de la carrière. Plusieurs dispositions de la loi sur l’enseignement supérieur et la recherche du 22 juillet 2013 visent à faciliter la mobilité des chercheurs. L’article 73 prévoit que les statuts des personnels enseignants favorisent leur mobilité vers les fondations du secteur de la recherche et les entreprises, en France ainsi qu’à l’étranger, et permettent également aux personnels de poursuivre leurs travaux dans leurs établissements, tout en collaborant avec des laboratoires publics et privés afin d’y développer des applications spécifiques. En outre, l’article 90 de la loi précitée prévoit que le Haut conseil de l’évaluation de la recherche et de l’enseignement supérieur s’assure de la prise en compte dans l’évaluation des personnels de l’enseignement supérieur et de la recherche des missions réalisées dans le cadre des dispositifs prévus par la loi Allègre (voir ci-dessous). La même loi précise dans son article 81 que « les missions réalisées dans le cadre du dispositif prévu aux articles L531-1 et suivants sont intégrées à l’évaluation du personnel de recherche lors de sa réintégration au sein de son corps d’origine ».
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 219 -->
 
 Le décret n° 84-431 du 6 juin 1984, fixant les dispositions statutaires communes applicables aux enseignants-chercheurs, prévoit dans son article 46 5°, la mise en place de concours réservés pour l’accès au corps des professeurs des universités, dans la limite du neuvième des emplois mis au concours, pour les maîtres de conférences et enseignants-chercheurs assimilés qui ont exercé des fonctions importantes dans certains domaines, dont la valorisation et le transfert de technologie. Pour les chercheurs confirmés, ont été créées, dans le cadre des Investissements d’avenir, les « Chaires d’excellence ». S’y ajoute le programme « Chaires industrielles » de l'Agence nationale de la recherche (ANR), qui permet de renforcer le partenariat public-privé et la recherche technologique. Par ailleurs, des facilités de passerelles vers le privé existent pour les chercheurs et enseignants-chercheurs du secteur public. Elles sont encadrées par la loi du 12 juillet 1999 sur l’innovation et la recherche dite « loi Allègre ». Cette loi a créé trois dispositifs : la création d’entreprise, le concours scientifique auprès d’une entreprise et la participation au conseil d’administration ou de surveillance d’une société anonyme. Le concours scientifique est la disposition la plus utilisée par les chercheurs. Il continue à travailler dans son établissement. Il apporte son concours à une entreprise qui assure la valorisation de ses travaux de recherche, en exécution d’un contrat conclu avec la personne publique. Si ces 3 dispositifs ont permis de créer des opportunités de passerelles public-privé pour les chercheurs, leur utilisation au bout de 20 ans était en deçà du potentiel de valorisation de la recherche publique36. C’est pourquoi, le MESR a intégré, dans la loi « PACTE » n° 2019-486 relative à la croissance et la transformation des entreprises du 22 mai 2019, plusieurs modifications visant à simplifier les procédures et sécuriser les agents publics et les employeurs. Le décret n° 2019-1230 du 26 novembre 2019 précise le régime d'autorisation applicable aux personnels de recherche dans ce cadre. Peuvent notamment être citées les simplifications suivantes :
 
@@ -6006,7 +5807,6 @@ Le décret n° 84-431 du 6 juin 1984, fixant les dispositions statutaires commun
 [^36]: 36 Cf. recommandations du rapport de l’Académie des Sciences de 2010 et du rapport Beylat-Tambourin publié en février 2017
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 La problématique des passerelles entre la recherche publique et l’entreprise ne se cantonne pas à la mobilité au sens statutaire des personnels de l’enseignement supérieur et de la recherche vers les entreprises et à l’entrée de personnels de droit privé dans la fonction publique. Les travaux communs entre chercheurs des secteurs publics et privés se multiplient, notamment dans le cadre de structures communes de recherche, dont certaines sont issues des Investissements d’avenir, comme les instituts de recherche technologique. En outre, la création de laboratoires communs entre des organismes de recherche et des petites et moyennes entreprises ou des entreprises de taille intermédiaire est subventionnée depuis 2013, dans le cadre du programme Labcom géré par l’Agence nationale de la recherche. Il existe, par ailleurs, des dispositifs de soutien à la création d’entreprises, comme I-Lab, dont peuvent bénéficier les chercheurs et enseignants chercheurs qui souhaitent s’engager dans l’entreprenariat. Enfin, la libéralisation des règles de cumul pour activités accessoires ou création d’entreprise pour tous les agents publics, ainsi que l’assouplissement des règles de mobilité complètent les possibilités du code de la recherche. Nombreux sont les chercheurs des établissements publics scientifiques et technologiques et des universités à pratiquer l’expertise ou le conseil auprès d’instances publiques ou privées. La LPR a notamment contribué à l’élargissement des mobilités par les dispositifs de cumul d’activités à temps partiel (modification des articles L. 421-3, L.422-1 du code de la recherche et des articles L.952-2-1 et L.952-14-1 du code de l’éducation). En effet, les dispositions prévues par la loi rendent possibles pour les personnels de recherche et les personnels enseignants de l’enseignement supérieur autorisés à accomplir une période de service à temps partiel, l’exercice, en sus de leurs fonctions, d’une activité conforme à leurs missions auprès de tout employeur de droit privé ou public. Par ailleurs, l’article 36 de la LPR a créé une disposition dérogatoire afin de simplifier, pour les personnels de la recherche et l’enseignement supérieur, le régime des autorisations de cumul d'activités qui s’applique pour l’ensemble des fonctionnaires. Une simple déclaration préalable remplace ainsi le régime actuel d’autorisation auquel sont soumis les chercheurs ou enseignant-chercheurs lorsqu’ils veulent exercer une activité accessoire qui relève de leurs missions statutaires. L'exercice d'une activité accessoire par les personnels de l'enseignement supérieur et les personnels de la recherche, dans les cas prévus aux articles L. 951-5 du code de l'éducation et L. 411-3-1 du code de la recherche, est régi par les dispositions du décret n° 2021-1424 du 29 octobre 2021.
 
@@ -6025,7 +5825,6 @@ En 202137, concernant les personnels non enseignants de l’enseignement supéri
 [^37]: 37 Données au 31/12/2021.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 221 -->
 
 Bien que l’augmentation de la part des femmes parmi les enseignants-chercheurs soit sensible au cours des dix dernières années (il y avait respectivement 43 % de MCF et 23 % de PR en 2011), un déséquilibre sexué perdure, au niveau national, dans des proportions proches de celles constatées au niveau européen39. D’une manière plus générale, au fur et à mesure que l’on s’élève dans la hiérarchie des postes universitaires, la proportion des femmes diminue : ainsi, en 2021, 45 % des MCF classe normale et 46 % des MCF hors classe sont des femmes, contre 34 % parmi les PR de 2e classe, 31 % parmi les PR de 1re classe, 27 % parmi les PR de classe exceptionnelle au 1er échelon et 20 % parmi les PR de classe exceptionnelle au 2e échelon.
 
@@ -6046,7 +5845,6 @@ Dans la continuité de la circulaire relative aux biais de sélection dans les p
 [^38]: 38 Vers l’égalité femmes-hommes ? Chiffres clés 2023, Mesr-Sies. 39 Commission européenne, 2021, She Figures. Gender in Research and Innovation Statistics and Indicators, Chapter 6, p. 175 et suivantes. 40 Pépin C. et Tourbeaux J. (2022), « Trajectoire professionnelle des enseignants-chercheurs recrutés en 2021 », MESR, Note de la DGRH, n° 8.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Afin de promouvoir la place des femmes dans la recherche et la technologie en France, le ministère organise chaque année le Prix Irène Joliot-Curie. Créé en 2001, ce prix vise à mettre en lumière la carrière de femmes scientifiques qui allient excellence et dynamisme. Le Prix est organisé par le ministère avec le soutien de l’Académie des sciences et de l’Académie des technologies. Cette année, la catégorie « Jeune Femme scientifique » évolue en récompensant trois jeunes femmes, au lieu d’une dans les éditions précédentes. Créé en 2020, le « Prix spécial de l'engagement » est pérennisé, tout en faisant l’objet d’un processus de sélection différent. Cette année, il met en lumière la carrière d’une femme scientifique au parcours exceptionnel qui s’est par ailleurs distinguée en étant particulièrement investie dans l’orientation des jeunes filles vers les sciences.
 
@@ -6067,7 +5865,6 @@ De nombreuses mesures sont en cours de mise en œuvre et seront poursuivies tout
 Depuis 2015, le ministère de l’enseignement supérieur et de la recherche a mis en place un réseau de référents « racisme-antisémitisme » dans les établissements d'enseignement supérieur et de recherche. Ces référents sont les premiers interlocuteurs des étudiants et des personnels en cas d’incidents racistes, antisémites et discriminatoires. En 2023, le réseau compte plus de 150 membres (enseignants-chercheurs et administratifs) dans les établissements publics à caractère scientifique, culturel et professionnel (EPSCP), les grandes écoles et les établissements publics à caractère scientifique et technologique (EPST). Dans le cadre du nouveau Plan national de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine (2023-2026) présenté le 30 janvier par la Première ministre, le ministère a engagé une série de mesures qui visent à renforcer ce réseau.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 223 -->
 
 Une étroite collaboration a été mise en place entre le ministère, la délégation interministérielle à la lutte contre le racisme, l’antisémitisme et la haine anti-LGBT (DILCRAH), la conférence des chargées de mission égalité (CPED), France Universités, la conférence des grandes écoles et la conférence des directeurs des écoles françaises d'ingénieurs. L'animation et le développement du réseau passent notamment par des réunions nationales, organisées par le ministère avec France Universités. Ces journées ont lieu une à deux fois par an depuis 2016.
 
@@ -6090,7 +5887,6 @@ Dans le cadre du plan interministériel contre la haine et les discriminations a
 Conformément à ses engagements, le ministère accompagne les établissements dans l’adoption de la charte d’engagement LGBT+ de l’autre cercle. La charte a été signée en octobre 2022, en présence de la ministre, par 6 établissements : université de Lorraine, université de Montpellier, Montpellier BS, Kedge, EM Normandie et Centrale Nantes.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 La ministre chargée de l'égalité entre les femmes et les hommes, de la diversité et de l'égalité des chances, Isabelle
 
@@ -6103,14 +5899,12 @@ La loi du 11 février 2005 pour l’égalité des droits, des chances, la partic
 -les prérequis (recensement et professionnalisation des correspondants handicap) ; - les piliers (communication et sensibilisation, recrutement et accueil, maintien dans l’emploi) ; - les fonctions « support » à cette politique (accessibilités numériques et du bâti, crédits handicap, achats, etc.). S’ajoute à cette structuration un quatrième volet en 2023 au titre de l’évaluation et des contrôles compte tenu des enjeux portés par la politique handicap d’inclusion professionnelle (obligation d’emploi, réforme de la DOETH, etc.). Depuis 2005, les employeurs publics se sont vus attribuer des responsabilités accrues en matière d’emploi des personnes en situation de handicap et des plans pluriannuels d’actions ont été mis en œuvre dans chaque département ministériel à partir de 2008 avec l’objectif d’atteindre le taux d’emploi de 6 % de personnes handicapées. C’est dans ce contexte que le premier plan d’actions ministériel, commun à l’éducation nationale et à l’enseignement supérieur, a été pris pour la période 2008-2012. Parallèlement, la loi n° 2007-1199 du 10 août 2007 relative aux libertés et responsabilités des universités a permis à un grand nombre d’établissements d’enseignement supérieur d’accéder aux responsabilités et compétences élargies (RCE), puis la loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche a prévu la mise en place d’un schéma directeur pluriannuel en matière de politique du handicap, couvrant l’ensemble des domaines concernés par le handicap, et devant définir les objectifs que chaque établissement poursuit afin de répondre à l’obligation d’emploi des 6 %. Parallèlement, le ministère de l’éducation nationale et de la jeunesse (MENJ) s’est doté de plans d’actions spécifiques, les personnels du MESR sous plafond d’emploi État étant pris en compte par ce ministère au titre de la déclaration annuelle de l’obligation d’emploi des travailleurs handicapés (DOETH). Par ailleurs, le ministère de l’enseignement supérieur et de la recherche (MESR) a continué sa politique d’accompagnement des établissements d’enseignement supérieur se traduisant par une animation renforcée du réseau des correspondants handicap, un appui en matière réglementaire et la définition d’une démarche et d’un cadre d’exigence pour l’application du droit à compensation et l’accompagnement des personnes en situation de handicap. Ainsi, pendant la période 2014-2016, le ministère leur a permis de déployer leur politique d’insertion des personnes en situation de handicap. Dans cette continuité, la ministre de l’enseignement supérieur, de la recherche et de l’innovation a demandé à l’ensemble des établissements de finaliser leur schéma directeur pluriannuel du handicap (pour les universités) ou leur plan d’actions (pour les autres établissements) avant le 31 décembre 2018. Les documents réceptionnés par la DGRH (dont 80 % des schémas directeurs) ont fait l’objet d’une analyse. Cette dernière a permis d’évaluer les actions engagées et de recenser celles qui pourraient faire l’objet d’un accompagnement plus soutenu par le ministère. Par ailleurs, une quinzaine d’universités a conventionné avec le fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) pour les aider à développer leur politique handicap. Des avancées significatives sont observées régulièrement et des campagnes d’information menées par les établissements incitent chaque année les personnels à se déclarer et à faire connaître leurs besoins particuliers. L’accompagnement des personnes est personnalisé et adapté. Il peut s’agir par exemple de permettre le financement (au moins partiel) de l’aménagement de leur poste de travail, de prévoir une prise en charge pour les déplacements entre le domicile et le travail, ou encore de réaliser des aménagements horaires, organisationnels, voire d’attribuer des allègements de service dans des cas très particuliers, etc. Par ailleurs, le décret n° 95-979 du 25 août 1995 modifié relatif au recrutement des travailleurs handicapés dans la fonction publique – désormais codifié à l’article L352-4 du code général de la fonction publique – offre un dispositif permettant de recruter des bénéficiaires de l’obligation d’emploi (BOE) par contrat, pour un an, à l’issue duquel ils peuvent être titularisés s’ils ont fait la preuve de leur aptitude professionnelle. Ce recrutement constitue la voie à privilégier pour les BOE puisqu’il leur est spécifiquement dédié. C’est pourquoi, le décret n° 2014-997 du 2 septembre 2014 a modifié le décret du 6 juin 1984, fixant les dispositions statutaires communes applicables aux enseignants-chercheurs, et a ouvert le recrutement par la voie contractuelle aux maîtres de conférences. Depuis la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique, deux dispositifs expérimentaux sont mis en œuvre progressivement pour une durée expérimentale de six ans à partir du 1er janvier 2020, concernant :
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 225 -->
 
 -la titularisation dans un corps de la fonction publique des BOE à l’issue d’un contrat d’apprentissage (article 91 LTFP et décret n° 2020-530 du 5 mai 2020) : population particulièrement touchée par les difficultés d’insertion sur le marché de l’emploi. Ce dispositif a fait l’objet de publication complémentaire en 2022 et 2023 (circulaire DGAFP du 6 octobre 2022 fixant des objectifs en la matière aux différents ministères et circulaire du Premier ministre du 10 mars 2023 pour inciter les employeurs au renforcement du recrutement des apprentis, notamment en situation de handicap). La DGRH C1-1 a également publié une circulaire invitant les établissements d’enseignement supérieur à contribuer à l’atteinte des objectifs fixés en date du 8 juin 2023 pour l’année scolaire/universitaire 2023-2024. - l’accès par la voie du détachement à un corps supérieur ou de catégorie supérieure pour les fonctionnaires BOETH (article 93 LTFP et décret n° 2020-569 du 13 mai 2020) : en vue d’aménager des parcours professionnels, en lien avec les 10 engagements pour un État inclusif (circulaire du Premier ministre relative à la mobilisation interministérielle pour un État plus inclusif du 17 novembre 2020). Par ailleurs, ces nouveaux dispositifs s’accompagnent également d’une professionnalisation des acteurs de l’inclusion, à travers les « référents handicap », prévus à l’article 92 LTFP qui dispose que « tout agent a le droit de consulter un référent handicap, chargé de l'accompagner tout au long de sa carrière et de coordonner les actions menées par son employeur en matière d'accueil, d'insertion et de maintien dans l'emploi des personnes handicapées. L'employeur veille à ce que le référent handicap dispose, sur son temps de travail, des disponibilités nécessaires à l'exercice de ses fonctions. La fonction de référent handicap peut être mutualisée entre plusieurs employeurs publics. » Ainsi, la DGRHB-MIPH a réalisé au titre de l’année 2021 une animation de réseau renforcée, actée lors de Comité interministériel du handicap (CIH) du 16 novembre 2020 : quatre forums ont été réalisés en juin 2021 en fonction des typologies et tailles des établissements, avec pour thématique la professionnalisation des référents handicap pour l’inclusion des personnels et des tables-rondes sur le maintien dans l’emploi. Cette animation s’est poursuivie avec la réalisation d’un regroupement des CH de l’enseignement supérieur en janvier 2023 à Paris, préparé au dernier semestre 2022 avec des correspondants handicap volontaires dans le cadre d’un groupe d’échange et de proximité (GEP SUP). Il a porté sur la « fonction handicap » dans le nouveau plan ministériel 2023-2025 : perspectives et démarche. Au titre des réalisations de l’année 2022 et dans la continuité de l’animation de réseau renforcée, initiée en 2021, il convient de noter les travaux du groupe d’échange et de proximité (GEP) de l’enseignement supérieur composé d’une dizaine d’établissements de l’enseignement supérieur, chargé de réfléchir et de proposer des thématiques de travail et des outils. L’objectif est de favoriser l’animation du réseau et les échanges de pratiques, dans une visée de professionnalisation des acteurs. Un guide de la profession de Correspondant Handicap (CH) a été initié en 2022 et est en cours de finalisation. Par ailleurs, le GEP réfléchit à la conception d’un parcours de formation certifiant de niveau 2 qui viendrait compléter la formation initiale des nouveaux CH assurée par la DGRHB-MIPH. Enfin, le Groupe d’Echanges et de Proximité animé par la mission à l’intégration des personnels handicapés (DGRHB-MIPH) prépare un regroupement des CH de l’enseignement supérieur pour janvier 2024. Enfin, il convient de noter que le recensement des BOE est conduit tous les ans par les établissements, au titre de leurs obligations. Les résultats de ce recensement sont remontés à la DGRHB-MIPH, car ils permettent d’alimenter la DOETH ministérielle pour ce qui concerne les agents rémunérés sous plafond d’emploi État des établissements non RCE, ces derniers étant intégrés dans cette déclaration. Le tableau présenté ci-après permet de suivre les évolutions du taux d’emploi entre 2019 et 2023. En 2023, il comporte cinq données nouvelles, permettant de distinguer au sein des établissements non RCE les agents rémunérés sur ressources propres et les agents rémunérés sous plafonds d’emploi État, avec le détail des taux d’emploi correspondants. Ce tableau présente :
 
 -un recensement global ;
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -un recensement pour les établissements RCE ; - un recensement pour les établissements non RCE au titre des effectifs sous plafond d’emploi État (distinct de leurs effectifs sous ressources propres). Il est possible de constater que les établissements d’enseignement supérieur progressent de manière continue, pour atteindre en 2023 pour la première fois un taux global de 4,18 % (sur les effectifs au 31 décembre 2022). La plus forte progression réalisée concerne les établissements RCE, dont le taux passe de 3,95 % à 4,20 %, soit une progression de 0,25 point. Ainsi, l’animation de réseau renforcée mise en place dès 2020 a permis l’augmentation continue du nombre de BOE (tant au sein des établissements non RCE que RCE) et, in fine, l’augmentation globale du taux d’emploi de l’enseignement supérieur, qui dépasse désormais les 4 %.
 
@@ -6147,7 +5941,6 @@ Les organismes de recherche développent également des politiques actives d’e
 [^41]: 41 Pour les établissements RCE, il manque les données pour un établissement. 42 Pour les établissements RCE, il manque les données pour un établissement.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 227 -->
 
 -favoriser la poursuite d’études au niveau doctoral des étudiants et étudiantes en situation de handicap et à en soutenir le déploiement au sein des établissements d’enseignement supérieur ; - accroître le vivier des jeunes diplômés en situation de handicap au plus haut niveau et de permettre, notamment, le recrutement d’enseignants-chercheurs et de chercheurs. Sélectionnés sur des critères d’excellence par un comité scientifique, composé des conseillers scientifiques et pédagogiques placés auprès de la direction générale de l’enseignement supérieur et de l’insertion professionnelle, 30 doctorants bénéficient pendant trois ans d’un financement ministériel (montant moyen annuel chargé d’un contrat 30 184 €) pour entreprendre leur projet de thèse au sein d’une école doctorale. Des prolongations peuvent être accordées dans la limite d’un contingent ministériel annuel qui est passé de 90 mois en 2020 à 180 mois depuis 2021. Le nombre de contrats financés est passé de 9 en 2011, à 25 de 2012 à 2020, puis à 30 depuis 2021. En 2014 le nombre de candidatures - en demande initiale – a dépassé 70 pour atteindre 114 en 2023. Entre 2014 et 2020, avec 25 ou 26 contrats accordés, le taux de sélection est passé de 36 % en 2014 à 26 % en 2023. Au total, sur la période 2011-2023, 306 contrats ministériels ont été proposés. Il est à noter que depuis 2016, le ministère mène une politique incitative et demande aux établissements de financer un contrat sur ressources propres dès lors qu’ils sont bénéficiaires d’un contrat ministériel dans le cadre de la campagne nationale. Sur les cohortes 2014-2018, 44 % des personnes ayant eu un contrat doctoral handicap, financé par le ministère ou leur établissement, ont soutenu leur thèse ; le taux de soutenance le plus élevé (65 %) est pour la cohorte 2015. Enfin, on constate un équilibre entre les sexes (H/F) pour les dossiers déposés. Pour contribuer à lever les obstacles dans l’accès à l’emploi titulaire au sein de l’enseignement supérieur et de la recherche, le ministère met en place des outils, tant au niveau des directions des ressources humaines que des instances universitaires de qualification et de recrutement. L’objectif est de favoriser l’insertion professionnelle des doctorants en situation de handicap au sein des établissements d’enseignement supérieur. Ainsi, depuis 2020, les correspondants handicap des établissements recruteurs apportent aux doctorants, de manière systématique, une information sur le recrutement par la voie contractuelle des MCF et des ingénieurs et personnels techniques de recherche et de formation (ITRF).
 
@@ -6156,7 +5949,6 @@ Les organismes de recherche développent également des politiques actives d’e
 Depuis le 1er janvier 2022, les employeurs publics participent à la protection sociale complémentaire de tout leur personnel. Les fonctionnaires titulaires et stagiaires, les personnels contractuels de droit public, y compris les étudiants, ainsi que les personnels de droit privé comme les apprentis, bénéficient de cette mesure. Pour cela, ils doivent être titulaires ou ayant droit d’un contrat avec une mutuelle, une institution de prévoyance ou une entreprise d’assurance. Lorsque la personne est ayant droit d’un contrat collectif, par exemple un contrat de protection sociale conclu par l’employeur privé du conjoint ou de la conjointe, les cotisations sont éligibles à condition qu’elles ne fassent pas l’objet d’un financement de cet employeur. Le montant du remboursement, versé mensuellement, est fixé à 15 € par mois. Cette amélioration substantielle du pouvoir d’achat des personnels représente un engagement financier pour les établissements qui a été intégré dans les dotations prévues pour le ministère. Ce dispositif transitoire prendra fin le 31 décembre 2024, date à laquelle les conventions de référencement conclues par le ministère chargé de l’enseignement supérieur avec les trois organismes de protection sociale complémentaire (CNP Assurances, INTERIALE et MGEN) arriveront à échéance. Un nouveau régime de participation entrera dès lors en vigueur, défini par l’accord du 26 janvier 2022 avec l’ensemble des fédérations de fonctionnaires et le décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État. À compter du 1er janvier 2025, l’ensemble des personnels actifs du MESR, comme ceux du MENJ et du MSJOP, devront adhérer à ce contrat collectif obligatoire. Cette réforme permettra une amélioration de l’accès des personnels aux soins et du niveau de couverture des risques santé, contribuant ainsi à améliorer les conditions d’emploi des personnels et à renforcer l’attractivité des trois ministères. Les grands principes de la réforme sont les suivants :
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 -un panier de soins avantageux : des garanties de qualité et un niveau de remboursement élevé ; - une prise en charge par l’employeur de la moitié des cotisations des agents ; - une adhésion intéressante pour les retraités, les ayants droit (conjoints et les enfants) ; - la mise en place d’une solidarité intergénérationnelle, familiale et indiciaire entre agents ; - une commission paritaire de pilotage et de suivi, composée de représentants du ministère et des organisations syndicales représentatives.
 
@@ -6185,7 +5977,6 @@ l’enseignement supérieur ;
 -CAP nationale compétente à l’égard des magasiniers des bibliothèques ;
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 229 -->
 
 -CAP académique ou CAP d’administration centrale des adjoints techniques de recherche et de formation du
 
@@ -6200,7 +5991,6 @@ contractuels ;
 Des CAP sont également créées pour leurs corps particuliers, par catégorie, dans chacun des établissements publics scientifiques et techniques.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ## 8. La vie étudiante
 
@@ -6234,7 +6024,6 @@ Les bourses sur critères sociaux (BCS) sont l’élément central du dispositif
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 231 -->
 
 <!-- tableau id=p231-t124 pages=231 -->
 - **Titre** : Évolution des effectifs BCS*
@@ -6272,7 +6061,6 @@ En 2021-2022, 121 établissements d’enseignement supérieur ont reçu un conti
 Sur les 55 347 étudiants ayant effectué un séjour à l’étranger en 2021-2022 (dont 25 955 étaient dans un cursus licence ou de niveau comparable et 29 392 dans un cursus master), 12 780 ont bénéficié d’une aide à la mobilité internationale.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Cela représente 23 % des étudiants mobiles recensés.
 
@@ -6311,7 +6099,6 @@ Pour l’année universitaire 2022-2023, ce dispositif a continué de bénéfici
 Le bilan de l’année 2022, montre que le montant en financement à l’origine s’élevait à 253,4 M€ pour 20 026 prêts accordés. Les crédits garantis présentaient en moyenne un montant de 12 652 €.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 233 -->
 
 #### L’aide Mobilité Parcoursup
 
@@ -6342,7 +6129,6 @@ Cette aide est attribuée à l'étudiant bénéficiaire d'une bourse sur critèr
 Cette aide a pour objectif de répondre aux besoins d'emplois dans le secteur du numérique et de favoriser l'insertion sociale et professionnelle des jeunes, en particulier de ceux qui ne suivent pas de formation et n'occupent pas d'emploi. Elle est attribuée sous conditions de ressources aux jeunes qui suivent une formation labellisée par la GEN et qui ne sont pas financés par ailleurs (ARF, Pôle emploi, etc.). Cette aide a bénéficié à 620 apprenants en 2022 pour un montant de 1,9 M€.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### La restauration universitaire
 
@@ -6365,7 +6151,6 @@ L’amélioration de la santé des étudiants passe par la prévention, la promo
 Les services de santé étudiants disposent de différents outils : ils proposent un examen de santé en priorité aux étudiants vulnérables qui permet une approche globale de la situation, à la fois médicale, psychologique et sociale, et ont vu leurs missions s’élargir aux thématiques de santé mentale, aux conduites addictives, à l’équilibre alimentaire et à la santé par le sport. Ils assurent en outre le suivi sanitaire préventif des étudiants internationaux. Par ailleurs, les services de santé étudiante déploient des actions de prévention par les pairs avec une augmentation des dispositifs d’étudiants relai santé.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 235 -->
 
 Ils effectuent également des repérages précoces de difficultés particulières, de souffrance psychique ou de dépendance. De même, les rôles de veille sanitaire, de conseil et de relais dans le cadre de programmes de prévention et de plans régionaux en santé publique conduisent les services à prendre une part active dans la réalisation de campagnes de prévention et d’éducation à la santé portant notamment sur les conduites addictives, la santé mentale, la santé sexuelle et la nutrition.
 
@@ -6394,7 +6179,6 @@ Les campus universitaires et les résidences étudiantes continuent d’accueill
 Plus que des logements accueillant des étudiants en situation de précarité, les résidences étudiantes sont aussi devenues des lieux de soutien, de coordination et de mise en œuvre des actions de vie étudiante et de solidarité.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Lors du 7e comité interministériel de la transformation publique de mai 2023, « Devenir étudiant et avoir accès à un logement » a été identifié comme l’un des cinq moments de vie devant faire l’objet de simplification et d’accompagnement renforcé de la part des pouvoirs publics. Un travail partenarial est engagé dans ce cadre pour permettre d’éclairer et de faciliter, à terme, les choix des étudiants dans leur recherche de logement quelle que soit leur nature.
 
@@ -6419,7 +6203,6 @@ Les JACES poursuivent leur croissance avec le soutien à nouveau du ministère d
 L’utilisation des ressources financières issues de la contribution de vie étudiante et de campus permet aux services culturels des établissements et des Crous de diversifier leur offre culturelle gratuite et d’intensifier la pratique artistique notamment par une augmentation du nombre d’ateliers et un investissement particulier dans les antennes et sites distants.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 237 -->
 
 Enfin, il convient de souligner les réflexions nouvelles sur les liens entre culture et développement durable qui montrent une prise en compte croissante de ce dernier sujet dans les conditions de vie étudiante.
 
@@ -6440,7 +6223,6 @@ CVEC et renforce la participation des étudiants aux politiques des établisseme
 Le FSDIE a vocation à soutenir les projets associatifs des étudiants dans les champs délimités par l’article L.841-5-1 du code de l’éducation qui sont destinés « à favoriser l’accueil et l’accompagnement social, sanitaire, culturel et sportif des étudiants et à conforter les actions de prévention et d’éducation à la santé ». Des projets inter-établissements sont également éligibles. Les projets de soirées étudiantes et d’événements festifs peuvent recevoir des financements, y compris du FSDIE, dès lors qu’ils sont associatifs et qu’ils intègrent des mesures respectueuses de l’ordre public, de la santé et de la sécurité des étudiants. Enfin les projets soutenus doivent respecter les dispositions législatives et réglementaires en vigueur, notamment pénales, qui répriment les différentes formes de discriminations, et celles relatives à la loi n° 2021-1109 du 24 août 2021 confortant le respect des principes de la République.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Par ailleurs, le MESR soutient financièrement plusieurs associations pour leurs actions en faveur du monde étudiant dans les champs de la solidarité, de la précarité alimentaire, de l’orientation et de l’insertion professionnelle, du handicap, de l’accueil des étudiants internationaux, du logement, de la citoyenneté, de la culture, de la santé, du sport, des discriminations, du développement durable et de la culture scientifique.
 
@@ -6465,7 +6247,6 @@ Dans le cadre d’une feuille de route du MESR visant à accompagner les établi
 La ministre de l’enseignement supérieur et de la recherche a appelé les établissements, lors de sa conférence de rentrée du 15 septembre 2022, à se doter pour l’année 2023 - 2024 d’un schéma directeur de vie étudiante.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 239 -->
 
 Le schéma directeur de vie étudiante (SDVE), pensé à l’échelle de l’établissement et ancré dans son territoire, traduit la volonté de l’établissement d’enseignement supérieur de construire et d’affirmer sa politique de vie étudiante au plus près des besoins des étudiants et selon les spécificités du territoire, en partenariat avec les Crous et les collectivités territoriales.
 
@@ -6496,7 +6277,6 @@ Le MESR s’est engagé, au cours des CIH (Comités interministériels du Handic
 Dans le cadre de la mise en œuvre de la loi ORE du 8 mars 2018, le décret n° 2018-370 du 18 mai 2018 relatif aux conditions de réexamen des candidatures réalisées sur « Parcoursup » a permis la mise en place d’un dispositif d’accompagnement des candidats en situation de handicap. Il facilite leur accès aux formations de l’enseignement supérieur.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Des modalités ont été mises en place pour favoriser l’orientation et l’accompagnement des étudiants :
 
@@ -6553,7 +6333,6 @@ En 2023, les mesures suivantes ont été réalisées :
 Professorat et de l'Éducation (INSPE) pour le professorat des écoles (rentrée 2024).
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 241 -->
 
 Le ministère poursuit l’accompagnement des établissements en :
 
@@ -6576,7 +6355,6 @@ Par ailleurs, afin d’évaluer le besoin de ces établissements, la Direction g
 - une reconnaissance officielle des jeunes aidants par le biais de l’arrêté du 30 juillet 2019 définissant le cadre national de scolarité et d'assiduité des étudiants inscrits dans une formation relevant du ministère chargé de l'enseignement supérieur, reconnaissance confortée dans la circulaire « Engagement, encouragement et soutien aux initiatives étudiantes au sein des établissements d'enseignement supérieur sous tutelle du ministère de l'enseignement supérieur, de la recherche et de l'innovation » du 23 mars 2022. Lors de la Conférence Nationale du Handicap du 26 avril 2023, le Président de la République a annoncé une bonification de quatre points de charges supplémentaires pour les étudiants aidants de parents en situation de handicap boursiers sur critères sociaux. Cette mesure est mise en œuvre dès la rentrée 2023. D’autres populations d’étudiants bénéficient d’accompagnement spécifique, notamment dans le cadre du régime spécial d’études. En ce qui concerne les étudiants ultramarins, entamer des études loin de leur région d'origine peut représenter un défi majeur en raison de l'éloignement géographique, culturel et familial. Ce changement peut susciter des difficultés d'adaptation, un sentiment d'isolement, et générer des besoins particuliers pour garantir leur réussite académique. Le coût élevé de la vie dans certaines métropoles et la différence entre les modes de vie peuvent également constituer des obstacles. Afin de mener ces étudiants à la réussite, des dispositifs ciblés sont en cours d’élaboration. La poursuite d'études des artistes confirmés peut également être complexe en raison de leur implication dans un double projet, professionnel et créatif, et académique. Les horaires atypiques, les déplacements fréquents, et le besoin de s'investir pleinement dans leur pratique artistique peuvent rendre difficile la conciliation entre leur formation et leur carrière. Un guide a été rédigé à l’intention des établissements d’enseignement supérieur. Il a pour objectif d'aider ces derniers à reconnaître les besoins de ces étudiant et à leur proposer des aménagements adaptés à leurs besoins.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ## 9. Le numérique, la diffusion des connaissances, la documentation et la transformation pédagogique
 
@@ -6633,7 +6411,6 @@ Objectif. Faciliter l’activité des personnels du ministère.
 Pour parvenir à ces objectifs, un certain nombre de mesures et/ou actions concrètes seront également à identifier, en coordination avec les établissements et les opérateurs numériques. Leur choix dépendra de leur niveau de mutualisation, d’efficacité et de lisibilité, notamment des démarches engagées avec les acteurs de l’écosystème numérique de l’ESR, ainsi que les autres acteurs nationaux (DINUM) et internationaux (commission européenne, EUA).
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 243 -->
 
 ### 9.2. Les différents domaines d’action
 
@@ -6658,7 +6435,6 @@ Enfin, le 8 juillet 2022, la ministre de l’enseignement supérieur et de la re
 43https://www.enseignementsup-recherche.gouv.fr/cid159041/bilan-du-plan-national-pour-la-science-ouverte-des-engagements-tenus-des-avancees-majeures-realisees-en-3-ans.html 44https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-03/nf-sies-2023-03-26906.pdf 45https://www.enseignementsup-recherche.gouv.fr/cid159131/le-plan-national-pour-la-science-ouverte-2021-2024-vers-une-generalisation-de-la-science-ouverte-en-france.html 46 https://recherche.data.gouv.fr 47https://www.enseignementsup-recherche.gouv.fr/fr/la-feuille-de-route-2021-2024-du-mesri-sur-la-politique-des-donnees-des-algorithmes-et-des-codes-50534
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 L’effort porte également sur la maîtrise des coûts des ressources électroniques acquises auprès du principal éditeur scientifique Elsevier pour les universités et les organismes de recherche. Un accord national, entré en vigueur, en 2019 a permis pour la première fois d’obtenir une baisse du prix de l’abonnement sur 5 ans et d’introduire des clauses facilitant l’accès libre aux publications. Cela permet de réinvestir les économies réalisées dans le Fonds national pour la science ouverte. Les appels à projet lancés en 2019, en 2021 et 2022 permettent
 
@@ -6681,7 +6457,6 @@ OpenEdition, le développement et la valorisation des corpus scientifiques de r�
 [^48]: 48 https://www.couperin.org/negociations/accords-specifiques-so/plan-de-soutien-a-ledition-scientifique-francaise-2022-2026/
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 245 -->
 
 #### 9.2.1.2. Les réseaux documentaires
 
@@ -6708,14 +6483,12 @@ Cette nouvelle étape permettra au GIS Collex-Persée de s’inscrire durablemen
 Lancé le 1er février 2016, le plan « bibliothèques ouvertes + » (2,1 M€ en LFI 2022) s’inscrit dans le cadre du plan national de vie étudiante (PNVE), lancé en octobre 2015 par le Président de la République. Il vise d’une part à étendre les horaires d’ouverture des bibliothèques universitaires en soirée, le week-end et pendant les congés universitaires et d’autre part à améliorer la qualité des services à destination des étudiants.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Entre 2016 et 2019, ce sont au total plus de 100 000 heures d’ouverture qui ont été réalisées et financées grâce à deux appels à projets. Un label « NoctamBU+ » a été attribué aux 96 bibliothèques universitaires ouvertes aux moins 63h par semaine et 245 jours par an. La pérennisation du dispositif a été annoncée en juillet 2019 aux 34 établissements lauréats du premier appel, les crédits alloués ont été pérennisés en 2020 soit environ 1 M€ annuels. Un nouvel appel à projet à l’automne 2019 pour la période 2020-2023 a permis de sélectionner 31 dossiers concernant 56 sites et 71 bibliothèques pour un budget de 500 000 € annuels, soit 2 M€ pour la période 2020-2023. Ce second appel à projet sera lui aussi pérennisé à compter de janvier 2024. Ce sont ainsi plus de 6 M€ sur la période 2020-2023 qui seront consacrés essentiellement à la rémunération du personnel non-titulaire sur les horaires élargis et donc plus de 11 M€ sur la période 2016-2023. En moyenne 50 000 heures de travail étudiant par an ont été financées dans le cadre de PBO+ sur la période 2016 – 2023. Faisant suite aux préconisations du rapport Orsenna49, « Dimanches à Paris » a été lancé conjointement le 13 avril 2018 par la ministre de la culture et la ministre de l’enseignement supérieur et de la recherche. Dès la fin de 2018, le plan d’ouverture des bibliothèques parisiennes le dimanche (2018-2021) a permis d’ouvrir deux bibliothèques dans Paris intra-muros, offrant ainsi 1 700 places de lecture le dimanche durant les 5 années du plan. Ce programme est en cours d’évaluation. Ce sont depuis 2020 au moins 39 bibliothèques universitaires qui sont désormais ouvertes le dimanche et ce chiffre devrait encore s’accroître grâce au retour à une situation sanitaire stabilisée, conjuguée à la construction de nouveaux bâtiments livrés en 2022 ou 2023 et au soutien du ministère. Une grande attention est portée à l’accueil par les bibliothèques qui sont les interlocuteurs privilégiés de l’ensemble des publics de l’université. L’implication et le savoir-faire du réseau des BU se déploie dans le nouveau programme Services Publics + (SP+) qui se généralise depuis l’année 2021. De nombreuses actions sont également menées pour améliorer l’accueil des personnes handicapées et la diffusion de l’édition adaptée ou accessible en bibliothèque, notamment dans la perspective de l’application la directive européenne sur l’accessibilité en 2025. Enfin, dans le champ de la formation, la documentation est fortement impliquée dans la transformation pédagogique et numérique des pratiques : soutien au développement des compétences informationnelles des étudiants, développement de projets de formation en ligne et hybride à destination notamment des doctorants. La période de crise sanitaire a été un catalyseur pour favoriser des propositions de formations à distance et pour une mise en commun des ressources des organismes de formation. En 2021 avec le soutien du MESR et un effort coordonné des réseaux de formations existants, une plateforme de ressources de formation et d’autoformation partagée a vu le jour sous le nom de Callisto. Cette plateforme, alimentée au départ par des modules de préparation à distance aux concours de la filière « bibliothèques », continue de s’enrichir par adaptation de modules existants ou par création de modules originaux spécialement développés. La crise sanitaire a rendu les bibliothèques plus visibles au cœur de la communauté universitaire, comme lieu central de vie pour les étudiants, favorisant la réussite étudiante, véritable relais en particulier pour ceux en difficulté. En termes de capacité d’accueil, les restrictions ont pris fin à la rentrée 2021 mais une moindre fréquentation a perduré durant l’année universitaire 2021-2022 et la reprise observée fin 2022, n’a pas permis de retrouver le rythme de fréquentation antérieur à la crise sanitaire. Ce phénomène est partagé avec les bibliothèques de lecture publique ou de recherche. Les enquêtes ou observations réalisées notamment à la Bibliothèque publique d’information et à la Bibliothèque nationale de France montrent également une reprise tardive et différée de la fréquentation fin 2022.
 
 [^49]: 49 Voyage aux pays des bibliothèques : Lire aujourd’hui, lire demain, rapport d’E. Orsenna et N. Corbin, n° 2017-35, ministère de la culture, février 2018.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 247 -->
 
 L’hypothèse peut être avancée que les habitudes de fréquentation se reconstruisent depuis la rentrée universitaire 2022 dans les usages étudiants, mais qu’elles s’accompagnent de nouvelles modalités pédagogiques distantes, hybrides ou multimodales désormais inscrites dans l’offre de formation et les pratiques universitaires, y compris des bibliothèques.
 
@@ -6752,7 +6525,6 @@ Depuis l’automne 2017, l’intégralité de l’offre de services proposés à
 En 2022, l’enrichissement du baromètre de la science ouverte, outil d’accompagnement de la définition et de la mise en œuvre de la politique de « science ouverte », s’est poursuivi. Le MESR et ses partenaires Université de Lorraine et Inria ont développé une méthodologie originale et innovante pour mieux identifier les données produites par les chercheurs ainsi que les codes et logiciels associés aux travaux de recherche. Ces premiers travaux ont permis d’enrichir début 2023 le baromètre de la science ouverte avec les premiers indicateurs sur les données d’une part et sur les codes et logiciels de la recherche d’autre part. En 2022, le MESR a considérablement enrichi scanR, moteur de la recherche et de l’innovation (https://scanr.enseignementsup-recherche.gouv.fr) qui permet d’analyser le paysage français de la recherche et de l’innovation par une exploitation toujours plus intensive des données disponibles (utilisation de nouvelles sources et amélioration des algorithmes de traitement), quadruplant le nombre de productions scientifiques référencées dans le moteur et densifiant considérablement le graphe reliant auteurs-travaux-institutions-financements. Cette évolution a renforcé les capacités de scanR en matière de compréhension du paysage français de la recherche et de l’innovation. Le site CurieXplore de caractérisation des systèmes nationaux d’enseignement supérieur, de recherche et d’innovation de plus de 150 pays (en collaboration avec le ministère de l’Europe et des affaires étrangères) a fait l’objet de travaux de refonte et d’enrichissement débouchant en 2023 (https://curiexplore.enseignementsup-recherche.gouv.fr).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Les perspectives
 
@@ -6775,7 +6547,6 @@ L’organisation du système d’information (SI) de l’ESR, tient compte de l�
 Les initiatives entreprises par le MESR, outre celles favorisant la production d’indicateurs partagés, l’interopérabilité des applications informatiques utilisées par les différents acteurs, l’urbanisation du SI de l’ESR et la mutualisation des investissements (déjà décrites dans la précédent édition), contribuent notamment à la construction de la souveraineté et de la sécurité numérique française, à l’adaptation du SI pour soutenir les réformes et au développement de nouvelles compétences au sein de l’écosystème de l’ESR.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 249 -->
 
 Ainsi, les projets soutenus par le MESR dans le domaine de la modernisation des modalités d’hébergement et d’exploitation engagent l’ensemble des acteurs à s’interroger sur les pratiques actuelles au regard des nouvelles possibilités technologiques et de la stratégie nationale, en particulier sur le Cloud. Les travaux engagés consistent à construire une offre de service souveraine de bout en bout, et particulièrement pour l’hébergement physique, des plateformes et les équipes d’exploitation. À travers les projets de labellisation de Datacenter, de constitution d’équipes d’exploitation nationales sur certains domaines et de formalisation de l’offre de service, l’écosystème dans son ensemble participe à la construction de sa souveraineté et de sa sécurité numérique. Pour ne faire état que d’un exemple, le projet Partage, porté par le GIP Renater, œuvre à mutualiser la réalisation et l’exploitation d’un service de messagerie souverain, répondant aux besoins fondamentaux des établissements. Cette démarche met les établissements en situation de pouvoir choisir leur outil de messagerie, selon leurs priorités stratégiques.
 
@@ -6796,7 +6567,6 @@ Les premiers résultats de la simplification des démarches de financement sur a
 La ministre de l’enseignement supérieur et de la recherche a confié, le 1er décembre 2022 au Professeur Philippe Gillet la mission de proposer des axes concrets de simplification de la gestion administrative des unités de recherche. Pour faire suite aux propositions de la mission Gillet rendues le 15 juin 2023, sur la simplification de la gestion des UMR, un plan d’actions est en cours de constitution sur la base de propositions des établissements d’enseignement supérieur et de recherche. Ces actions seront expérimentées sur une quinzaine de sites pilotes eux-mêmes en cours de définition. La ministre devrait annoncer le contenu et les modalités de mise en œuvre de ce plan à l’automne 2023.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### 9.3.2. InDéfi-E2SR
 
@@ -6821,7 +6591,6 @@ Les principales mesures de ce plan constituent par ailleurs un engagement intern
 [^50]: 50 https://www.enseignementsup-recherche.gouv.fr/cid159131/le-plan-national-pour-la-science-ouverte-2021-2024-vers-une-generalisation-de-la-science-ouverte-en-france.html
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 251 -->
 
 Dans le cadre de la présidence française du Conseil de l’Union européenne (PFUE), le 10 juin 2022, sous la présidence de la ministre de l’enseignement supérieur et de la recherche, le Conseil a adopté des conclusions sur l’évaluation de la recherche et la mise en œuvre de la science ouverte. Dans ces conclusions, le Conseil propose une action conjointe portant sur trois domaines dans l'ensemble de l'espace européen de la recherche : 1) la réforme des systèmes d'évaluation de la recherche, 2) le renforcement des capacités de publication universitaire et de communication scientifique, et 3) la promotion du multilinguisme pour améliorer la visibilité des résultats de la recherche européenne. Des améliorations dans ces trois domaines rendront les carrières dans la recherche plus attrayantes, faciliteront les échanges scientifiques et rapprocheront la science et la société. Dans cette optique, la Coalition for Advancing Research Assessment (COARA) a été créée le 2 décembre 2022. Elle compte plus de 500 institutions membres, principalement en Europe, et près de cinquante établissements d’enseignement supérieur et de recherche français (universités, organismes, agences) en sont désormais membres, dont le HCERES. La création du chapitre français de COARA est en cours. Dans sa déclaration des ministres de la recherche et de la technologie de Sendai en mai 2023, le G7 a confirmé cette ambition relative à la réforme de l’évaluation de la recherche. Enfin, le 8 juillet 2022, la ministre de l’enseignement supérieur et de la recherche a inauguré Recherche Data Gouv, un écosystème au service du partage et de l’ouverture des données de recherche. L’écosystème Recherche Data Gouv a été pensé pour répondre aux défis de partage et d’ouverture des données de la recherche. Il fédère pour cela en un écosystème unique des dispositifs d’accompagnement des équipes de recherche et une plateforme de confiance pour le dépôt, l’ouverture, le partage et le signalement des données. Recherche Data Gouv représente une solution souveraine permettant à la recherche française de conserver la maîtrise des données de recherche qu’elle produit. Sa mise en œuvre est inscrite dans le deuxième Plan national pour la science ouverte et s’ancre à la Politique des données, des algorithmes et des codes sources du ministère de l’enseignement supérieur et de la recherche.
 
@@ -6834,7 +6603,6 @@ Depuis 2023, le baromètre intègre également des dimensions liées à l’ouve
 [^51]: 51 https://ministeresuprecherche.github.io/bso/
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ### 9.5. Politique des données, des algorithmes et des codes sources
 
@@ -6855,14 +6623,12 @@ Dans le domaine de l’ouverture des données et des codes sources de la recherc
 Grâce à cette première feuille de route, de réels efforts ont été engagés en termes de gestion, ouverture et circulation des données et des résultats concrets en termes d’ouverture et de circulation des données sont nombreux aussi pour les données de recherche ou de l’administration. Bien que les données soient de plus en plus accessibles, leur potentiel est encore insuffisamment exploité. Étendre encore le partage des données et développer plus avant l’exploitation effective des données, d’une part, pour une action et un pilotage plus efficaces au sein du ministère et de l’ensemble de l’ESR, et d’autre part, pour une administration plus aidante vis-à-vis des étudiants, des enseignants-chercheurs, des chercheurs et des agents dans leur ensemble constituent le défi de la prochaine feuille de route 2023-2025 en cours d’élaboration.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Rapport sur les politiques nationales de recherche et de formations supérieures LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 # DEUXIÈME PARTIE
 
 ## Le financement de la recherche et de l’enseignement supérieur
 
 <!-- p. 255 -->
-<!-- entete-page: Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR 255 -->
 
 ## 10. La répartition par objectifs socio-économiques des crédits recherche de la MIRES
 
@@ -6892,7 +6658,6 @@ En 2023, le budget recherche et développement technologique de la mission inter
 Dans le classement par importance décroissante de l’objectif principal, l’objectif « Sciences du vivant » mobilise 18 % des crédits budgétaires ventilés par objectifs. Viennent ensuite les objectifs « Sciences naturelles : Mathématiques/Physique/Chimie » (14 %) et « Espace » (13 %). La recherche au profit de l’objectif « Sciences humaines et sociales » absorbe 11 % des crédits ventilés comme celle de l’objectif « Énergie ». Les crédits budgétaires non ventilés et non répartis par objectifs concernent les moyens qui n’ont pas trouvé leur place dans la nomenclature des objectifs socio-économiques et les moyens communs des opérateurs. Ils représentent 14 % de l’ensemble des crédits.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Rapport sur les politiques nationales de recherche et de formations supérieures LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 #### Crédits budgétaires Recherche de la Mires en 2023 Ventilation par objectifs socio-économiques (en M€)
 
@@ -6938,7 +6703,6 @@ En 2023, 51 % des crédits budgétaires ventilés, destinés à la recherche dan
 Le champ disciplinaire le plus représenté est celui des « Sciences naturelles » pour lequel les crédits engagés s’élèvent à 3,0 Md€. L’objectif « Sciences du vivant » dispose de 1,9 Md€. L’ensemble des disciplines « Sciences humaines et sciences sociales » rassemble 21 % des montants (1,6 Md€), dont l’essentiel est constitué des crédits dédiés à la recherche universitaire.
 
 <!-- p. 257 -->
-<!-- entete-page: Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR 257 -->
 
 #### Avancement général des connaissances - Recherche fondamentale en 2023 (en M€)
 
@@ -6991,7 +6755,6 @@ Les mathématiques, la physique et la chimie et autres sciences naturelles repr�
 L’objectif principal « exploration et exploitation de l’espace » consomme 1,9 Md€ soit 12 % du budget R&D de la Mires, essentiellement par le CNES (0,6 Md€) et le MESR au titre de la contribution française aux programmes spatiaux européens de l’ESA (1,3 Md€).
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Rapport sur les politiques nationales de recherche et de formations supérieures LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ### 10.4. Sciences humaines et sociales - Vie en société
 
@@ -7028,7 +6791,6 @@ Cet objectif représente un budget de 1,7 Md€. Avec 1,2 Md€ d’euros consac
 Cet objectif associe les recherches relatives au contrôle et à la protection de l’environnement, à l’exploration et l’exploitation de la terre et de la mer ainsi que les recherches en amont relatives à ces domaines, et représente 8 % des crédits budgétaires destinés à la recherche. L’ensemble des structures qui réalisent des recherches dans ces domaines y consacre 1,3 Md€ en objectif principal. En 2023, l’ANR s’est engagée pour un montant de 77 M€, soit 7 % de l’objectif. La participation du MESR s’élève à 143 M€ et représente 11 % de l’ensemble de l’objectif, essentiellement dans le cadre des moyens dédiés à la formation par la recherche et à la recherche universitaire. Au travers de ses instituts, le CNRS intervient à hauteur de 55 % (692 M€).
 
 <!-- p. 259 -->
-<!-- entete-page: Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR 259 -->
 
 Le domaine Environnement stricto sensu, rassemble les objectifs « Surveillance et protection de l'atmosphère et des climats », « Recherches sur les technologies et produits propres » et « Autres actions de surveillance et de protection de l'eau, du sol et du sous-sol, et de tous les éléments relatifs à la pollution » ainsi que l’objectif « Recherche climatique et météorologique » pour un montant de 265 M€ en objectif principal.
 
@@ -7088,7 +6850,6 @@ Les crédits affectés à la recherche dans les sciences et technologies de l’
 En 2023, le financement sur crédits budgétaires tourné vers les domaines industriels s’élève à 941 M€. Le MESR intervient à hauteur de 42 % dans le cadre, notamment, des Alliances, des incubateurs et du financement des conventions Cifre. Dans cet ensemble, 124 M€ sont consacrés aux nanotechnologies et biotechnologies environnementale et industrielle. Les sciences pour l’ingénieur (SPI) relatives à la mécanique, au génie des procédés, au génie des matériaux, à l’acoustique, au génie civil, au thermique et à l’énergétique représentent 48 % de la recherche industrielle, soit 456 M€.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Rapport sur les politiques nationales de recherche et de formations supérieures LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 Après avoir été ouverts au titre du plan de relance en 2022, les crédits dédiés à la recherche et développement expérimental dans le domaine de l'aéronautique civile ne sont plus engagés dans le programme 190. En 2023, le programme est en effet mis en œuvre via le plan France 2030.
 
@@ -7121,7 +6882,6 @@ En 2023, 400 M€ sont destinés à la R&D au service du développement. L’ess
 L’objectif « Défense », associé au champ de recherche « Sécurité globale », est déclaré en qualité d’objectif principal pour un montant de 35 M€. En 2023, les crédits liés à la recherche duale (150 M€) sont de nouveau inscrits dans le programme 191. En 2021 et 2022, ils étaient inscrits sur la mission « Plan de relance de l’économie ». Le CEA est le contributeur essentiel pour la défense (12 M€) suivi par l’ANR (11 M€) et le CNRS (10 M€).
 
 <!-- p. 261 -->
-<!-- entete-page: Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR 261 -->
 
 <!-- tableau id=p261-t095 pages=261 -->
 | Crédits budgétaires Recherche de la Mires Ventilation par objectif socio-économique en 2023 (en M€) OBJECTIFS OBJECTIFS OBJECTIFS PRINCIPAUX LIÉS P&L SCIENCES DU VIVANT 2 836 365 3 201 Santé 2 007 193 2 200 Protection et amélioration de la santé 652 109 761 ■ Sciences médicales 1 140 38 1 178 ■ Biotechnologie médicale 215 46 261 Agriculture 687 79 766 Production et technologies agricoles 330 38 368 Sciences agronomiques et alimentaires, 315 22 337 ■ science vétérinaire ■ Biotechnologie agricole 42 18 61 ■ Sciences biologiques 141 94 235 ESPACE 1 932 90 2 022 Espace 1 932 90 2 022 SCIENCES NATURELLES 2 191 258 2 449 ■ Mathématiques 610 45 655 ■ Physique 895 126 1 021 ■ Chimie 663 86 749 ■ Autres Sciences naturelles 23 1 24 SCIENCES HUMAINES ET SOCIALES, 1 742 368 2 110 VIE EN SOCIETE ■ Sciences humaines 797 39 837 ■ Sciences sociales 806 65 871 Infrastructures 46 52 99 Vie en société 91 212 303 Enseignement et éducation 27 62 88 Culture, religion, loisirs, médias 42 36 78 Systèmes politiques et sociaux 23 114 137 ENERGIE 1 701 139 1 840 Combustibles fossiles et dérivés 43 70 114 Fission nucléaire - Fusion nucléaire 1 244 6 1 250 Efficacité énergétique 413 63 477 STIC 1 147 270 1 417 Industries de la communication 587 137 723 ■ Sciences pour l'ingénieur STIC 560 134 694 PRODUCTION & TECHNOLOGIES 941 352 1 292 INDUSTRIELLES Transports terrestres et fluviaux 17 10 27 Transports aéronautiques 4 29 33 ■ Biotechnologies 23 7 30 ■ Nano-technologie, 101 65 166 Autres SPI 632 232 864 Autres sciences de l'ingénieur (mécanique, génie des procédés, génie des matériaux, 456 205 662 acoustique, génie civil, thermique, ■ énergétique) ■ Autre ingénierie et technologies 176 26 202 Autres industries 137 3 140 Services marchands 27 6 33 ENVIRONNEMENT 1 257 655 1 912 Environnement 252 281 533 Surveillance et protection de l'atmosphère et 68 89 157 des climats Autres actions de surveillance et de 165 115 280 protection contre la pollution Recherches sur les technologies et produits 19 77 96 propres Terre et mer 163 32 195 Mer : production et exploitation, recherches 74 5 79 physiques, chimiques et biologiques Terre : exploration et exploitation des plateaux immergés, croûte et enveloppe 23 22 45 terrestres, hydrologie, recherches générales sur l'atmosphère Terre : exploitation de la Terre, prospection 53 1 54 minière, pétrolière et gazière Recherche climatique et météorologique, 13 3 16 exploration polaire, hydrologie Impact des activités agricoles, forestières et 17 10 27 piscicoles sur l'environnement ■ Milieux naturels 825 332 1 157 R&D PVD 400 26 426 DEFENSE/SECURITE GLOBALE 35 132 167 Défense 11 87 98 R&D à des fins militaires financée sur des crédits civils. recherches financées par le 1 66 67 ministère des Armées Recherche stratégique, sciences, 10 20 31 technologies et économies de l’armement Sécurité globale 24 46 70 NON VENTILÉ 1 218 1 218 CREDITS REPARTIS PAR OBJECTIF 15 398 2 658 18 055 CREDITS NON REPARTIS 1 115 CREDITS BUDGETAIRES RECHERCHE 16 513 MIRES ■ Avancement général des connaissances 7 789 1 349 9 139 Source : MESR-SIES, enquête annuelle sur la ventilation des crédits budgétaires MIRES par objectifs socio-économiques. |
@@ -7129,7 +6889,6 @@ L’objectif « Défense », associé au champ de recherche « Sécurité global
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Rapport sur les politiques nationales de recherche et de formations supérieures LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ## 11. Le programme d’investissements d’avenir dans l’enseignement supérieur et la recherche, focus sur France 2030
 
@@ -7142,7 +6901,6 @@ Depuis la LFI 2022, la mission « Investir pour la France de 2030 » intègre au
 Dotés d’une enveloppe de 3 Md€ d’AE en LFI 2021, les PEPR ont pour objectif de structurer les communautés scientifiques en confiant des responsabilités nouvelles à des établissements scientifiques nationaux, en tant que pilotes, chargés d’en assurer la conception, l’animation et l’exécution au terme d’une évaluation par des experts ou un jury scientifique de niveau international. 26 PEPR sont adossés aux stratégies de France 2030 pour un montant programmé par l’État de 1 549 M€ à juin 2023 et couvrent notamment les technologies quantiques, les maladies infectieuses émergentes, la ville durable, l’intelligence artificielle, la cybersécurité, l’hydrogène décarboné, les produits biosourcés, l’agroécologie, les technologies de recyclage, la décarbonation de l’industrie, l’alimentation durable ou les biothérapies. Afin de préparer les ruptures de demain, les PEPR exploratoires viennent compléter les recherches sur ces stratégies, sous la forme d’appels à programmes non thématisés lancés en plusieurs vagues. Au terme des deux premières vagues, ce sont 17 projets de PEPR exploratoires qui ont été retenus en 2021 et 2022 pour un montant de 802 M€. On trouve parmi ces lauréats des programmes relatifs à la santé mentale, à la ressource en eau, aux matériaux innovants, au climat et à la neutralité carbone ou au numérique haute performance. Les résultats de la troisième et dernière vague seront annoncés à la rentrée 2023. Quant aux actions de maturation, elles prennent des formes plus diverses en fonction des besoins des stratégies, allant d’appels à projets de recherche partenariale, de grands défis, ou encore de mise en place de startup studios ou de campus technologiques (comme le campus Cyber) auxquels les établissements d’enseignement supérieur et de recherche contribuent. Dans ce cadre, 15 programmes de pré-maturation et de maturation articulés sur une ou plusieurs stratégies, portés par les organismes de transfert de technologies, et destinés à accompagner la montée en maturité des résultats de la recherche académique, notamment celles issues des PEPR, ont été retenus en 2023 à hauteur de 269 M€. Aux côtés de ces consortiums, 29 pôles universitaires d’innovation, dont 5 retenus pour une "phase d’amorçage", disposent, comme annoncé en juillet 2023, d’une enveloppe globale de 165 M€ afin d’accélérer les dynamiques territoriales d’innovation des établissements dans lesquels ils s’inscrivent. Sur le levier de la formation, « Compétences et métiers d’avenir », doté de 2 Md€, répond aux besoins des entreprises et des institutions publiques en matière de formation, d’ingénierie de formation, initiale et continue, tout au long de la vie et d’attractivité des formations, en vue de permettre l’acquisition des compétences nécessaires aux métiers d’avenir. Pour la première « saison » de cet appel, comprenant 3 relèves, 180 projets lauréats ont été soutenus pour un montant de 800 M€ (424.4), dont 59 diagnostics pour 9 M€ et 121 dispositifs de formation pour 791 M€ de France 2030. Ils permettront de former plus de 3 millions de personnes d’ici 2030, en formation initiale, en alternance ou encore en formation continue. La saison 2 de cet appel, lancée en juin 2023, est dotée de 700 M€ et se déroule désormais au fil de l’eau.
 
 <!-- p. 263 -->
-<!-- entete-page: Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR 263 -->
 
 Sur le volet structurel, outre le financement des outils des PIA 1 à 3 sur intérêts de dotation non consomptible (IDEX, ISITE, IHU, IRT, ITE, Labex, etc.), les actions en faveur de l’ESR reposent sur les AAP « Excellence sous toutes ses formes » (800 M€ prévus), « Accélération des stratégies de développement des établissements d’ESR » (200 M€ prévus) et « Innovation dans la forme scolaire » (250 M€). En 2021 et 2022, ce sont 32 établissements d’enseignement supérieur et de recherche qui ont bénéficié de 621 M€ au titre d’ExcellencES lors des 2 premières vagues de sélection, afin de les accompagner dans la réalisation de leurs projets de transformation. Les lauréats de la dernière vague seront annoncés à la rentrée 2023. 44 établissements lauréats, annoncés en avril 2023, vont également pouvoir accélérer leur politique de développement pérenne de ressources propres, grâce aux 200 M€ de l’AAP ASDESR. Le programme 425.1 accueille également deux actions du plan France 2030, mises en place par la LFI 2022 :
 
@@ -7151,7 +6909,6 @@ Sur le volet structurel, outre le financement des outils des PIA 1 à 3 sur int�
 ; - la seconde, également dotée d’1 Md€ afin de répondre à l’un des objectifs de France 2030 qui est de « produire en France au moins 20 biomédicaments ».
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Rapport sur les politiques nationales de recherche et de formations supérieures LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 ## 12. La dépense d’enseignement supérieur et le coût de l’étudiant
 
@@ -7172,14 +6929,12 @@ Sur le moyen terme, sa croissance avait été particulièrement soutenue de 2007
 [^52]: 52 Tous financeurs et toutes formations initiales confondues (hors formation continue), y compris apprentissage
 
 <!-- p. 265 -->
-<!-- entete-page: Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR 265 -->
 
 Plusieurs acteurs financent la DIE : l’État, les collectivités territoriales, les autres administrations publiques, les ménages, les entreprises, l’Union européenne (tableau 1). Le financement est exprimé ici en financeur initial53, c’est-à-dire principalement avant transfert des bourses d’études aux ménages. L’État est le premier financeur de la DIE du supérieur, du fait de sa prépondérance dans la rémunération des enseignants ainsi que du versement des bourses d’études. En 2022, sa part dans le financement continue de se replier (59,4 % après 61,1 % en 2021 et plus de 65,0 % auparavant) malgré une hausse en niveau car celle-ci est moindre que celle associée aux financeurs privés. Les crédits supplémentaires alloués par l’État en 2022 sont portés par le programme 150 (Formations supérieures et recherche universitaire), par le plan de relance et par le plan d’investissement avenir, via le programme 431 (Soutien des progrès de l’enseignement et de la recherche). Plus précisément, hors plan de relance, la hausse reflète la montée en puissance de loi de programmation de la recherche (LPR) ainsi que la mise en œuvre de dispositions de la loi relative à l’orientation et à la réussite des étudiants (loi ORE) et de la réforme des études de santé (augmentation de la capacité d’accueil dans les filières en tension, mise en place de dispositifs pour accompagner les étudiants vers la réussite en licence, amélioration du taux d’encadrement et hausse du nombre d’étudiants en deuxième année de médecine, maïeutique, odontologie et pharmacie (MMOP) en raison de la disparition du numerus clausus, etc.). Elle s’accompagne de mesures de revalorisation des carrières, au-delà de la hausse du point d’indice de la fonction publique à partir de juillet 2022 (refonte indemnitaire des enseignants chercheurs et des personnels ITRF, revalorisation des jeunes chercheurs, repyramidage des professeurs d’université et maîtres de conférence, financement des chaires de professeur junior, revalorisation du RIFSEEP des personnels administratifs et sociaux, indemnité inflation, poursuite du protocole « parcours professionnels, carrières et rémunérations ». S’ajoute aussi un fonds exceptionnel pour soutenir les établissements face à l’augmentation des coûts de l’énergie. Au total, en 2022, les moyens alloués aux programmes 150 et 231 (seuls programmes de la MIRES retenus dans le champ de la DIE) augmentent de + 1,4 % en euros courants après une progression de + 2,1 % en 2021. Via ces deux programmes, le MESR finance 43,2 % de la DIE de l’enseignement supérieur en 2022. Le MENJ participe à la DIE du supérieur à hauteur de 9,1 % à travers les moyens alloués aux STS et aux CPGE (programme 139 et 141). D’autres ministères concourent également au financement des établissements du supérieur dont ils ont la tutelle. Il en va de même des services du Premier ministre qui portent les crédits du programme d’investissements d’avenir et du plan de relance, dont une partie est allouée à l’enseignement supérieur. Ces crédits progressent en 2022 et sont principalement destinés à la rénovation du bâti des établissements, y compris ceux du CNOUS (programme 362 « Écologie »). Dans une moindre mesure, ils participent à la création de places de formation dans le supérieur (programme 364 « Cohésion ») et l'offre de services numériques (programme 363 « Compétitivité »). La part du financement des collectivités territoriales se stabilise en 2022 à près de 8,0 % de la DIE du supérieur, après un repli de deux points entre 2019 et 2020, conséquence de la perte de la compétence « apprentissage » des régions au profit des organismes professionnels (considérés ici comme des entreprises), à la suite de la loi pour la liberté de choisir son avenir professionnel. Parallèlement, la part des entreprises continue de progresser (18,3 % en 2022 après 17,1 % en 2021, 13,6 % en 2020 et 10,1 % en 2019) car l’apprentissage poursuit son dynamisme, comme en témoigne la nette progression des effectifs d’étudiants pour les formations en alternance (+ 36,3 % en 2022 après + 54,1 % en 2021). Quant aux ménages, leur contribution à la DIE se situe désormais au-delà de son niveau de 2019 (10,5 % en 2022 après 9,7 % en 2021, 9,2 % en 2020 et 10,1 % en 2019) traduisant la reprise des dépenses d’hébergement-restauration, qui avaient été contraintes par les mesures sanitaires liée à la Covid-19, ainsi qu’une hausse des frais d’inscription liée à celle des effectifs dans le secteur privé.
 
 [^53]: 53 Financeur initial et financeur final : ces notions sont introduites pour retracer les transferts entre les différentes unités de financement. Par exemple, les bourses d’études constituent un transfert entre l’État et les ménages. En financement initial, les bourses sont affectées à l’État qui les verse, ce qui mesure la charge qu'il supporte effectivement. En financement final, les bourses sont attribuées aux ménages, qui disposent in fine de cette ressource.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Rapport sur les politiques nationales de recherche et de formations supérieures LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 <!-- tableau id=p266-t113 pages=266 -->
 - **Titre** : Tableau 1 : Financeurs initiaux de la DIE pour l’enseignement supérieur
@@ -7224,7 +6979,6 @@ Depuis 2000, en euros constants, la dépense moyenne a progressé de + 3,8 % sur
 2022p : données provisoires - Champ : France métropolitaine et DROM - Source : DEPP, compte de l’éducation
 
 <!-- p. 267 -->
-<!-- entete-page: Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR 267 -->
 
 <!-- tableau id=p267-t119 pages=267 -->
 - **Titre** : Tableau 2 : Évolution de la dépense moyenne par étudiant
@@ -7255,7 +7009,6 @@ Le coût moyen par étudiant est très différent selon les filières de formati
 2022p : données provisoires - Champ : France métropolitaine et DROM - Source : DEPP, compte de l’éducation
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Rapport sur les politiques nationales de recherche et de formations supérieures LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 En 2022, hors apprentissage, la dépense moyenne par étudiant augmente en euros courants de + 5,4 % à l’université, + 6,1 % en CPGE et + 6,9 % en STS. En tenant compte de l’effet prix, la dépense moyenne par étudiant augmente de +2,4 % dans les universités, + 3,0 % en CPGE et + 3,8 % en STS (tableau 3). À l’inverse, pour les formations en alternance, le coût moyen par étudiant est évalué à la baisse, en lien avec des effectifs très dynamiques. Depuis 2013, la dépense moyenne par étudiant à l’université recule de façon marquée54 (- 10,0 % en euros constants) en raison d’une progression des effectifs (+ 13,2 %) supérieure à celle du financement (+ 1,9 % en euros constants). Dans le même temps, le coût moyen par élève de STS ou CPGE augmente (+ 3,0 % et + 3,2 % respectivement). Les écarts entre filières ont donc tendance à se creuser. Ceci fait suite à une période (2006-2013) pendant laquelle ils ont eu, à l’inverse, tendance à se résorber : tandis qu’à l’université, la dépense accélérait et les effectifs reculaient jusqu’en 2009, à l’inverse pour les STS et CPGE, la croissance de la dépense, plus modérée, accompagnait celle du nombre d’élèves. Tableau 3 - Évolution de la dépense totale, du coût moyen et des effectifs du supérieur par formation des secteurs public et privé sous contrat du MENJ-MESR (*)
 
@@ -7276,7 +7029,6 @@ En 2022, hors apprentissage, la dépense moyenne par étudiant augmente en euros
 [^54]: 54 La baisse de la dépense par étudiant à l’université plus importante entre 2013 et 2014 est également due à un changement de périmètre. Certains établissements dans lesquels la dépense par étudiant est particulièrement élevée ont été retirés du champ de l’université (comme l’Institut de physique du globe, le Museum d’histoire naturelle, l’Observatoire de Paris, etc.). Le périmètre est inchangé depuis 2014. La tendance d’ensemble n’est pas affectée par cette modification.
 
 <!-- p. 269 -->
-<!-- entete-page: Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR 269 -->
 
 ## I- Crédits de la MIRES
 
@@ -7317,7 +7069,6 @@ Afin de mieux identifier ce qui relève de la formation initiale et ce qui relè
 o Les effectifs d’apprentis de l’enseignement supérieur inscrits en CFA et les effectifs inscrits au CNED et préparant une formation complète de niveau post secondaire ou BTS, non retenus par le SIES, o Les élèves d’écoles paramédicales, considérés par le SIES comme étant de niveau secondaire.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Rapport sur les politiques nationales de recherche et de formations supérieures LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
 
 − Le compte de l’éducation ne retient pas les étudiants en formation continue, comptabilisés par le SIES.
 
@@ -7336,14 +7087,12 @@ o Les effectifs d’apprentis de l’enseignement supérieur inscrits en CFA et 
 - À partir de 2014, certains établissements dont la vocation première n’est pas l’enseignement et dans lesquels la dépense par étudiant (calculée en rapportant l’ensemble du budget aux faibles effectifs d’étudiants) est particulièrement élevée, ont été retirés du champ de l’université (comme l’Institut de physique du globe, le Museum d’histoire naturelle, l’Observatoire de Paris, etc.). Ceci permet au compte de l’éducation d’aligner sa définition de l’université sur celle du RAP. Le périmètre est inchangé depuis 2014. Il n’a pas été possible de rétropoler ce mouvement sur les années antérieures.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Rapport sur les politiques nationales de recherche et de formations supérieures LES INDICATEURS DE LA PLR DE LA MIRES PLF 2024 -->
 
 # TROISIÈME PARTIE
 
 ## Les indicateurs de la LPR et de la MIRES
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherches et de formations supérieures LES INDICATEURS DE LA LPR ET DE LA MIRES 273 -->
 
 ## 13. Les indicateurs d’impact de la LPR
 
@@ -7373,7 +7122,6 @@ Tableau 2 : Nombre de projets lauréats au programme H2020 et Horizon Europe
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Rapport sur les politiques nationales de recherche et de formations supérieures LES INDICATEURS DE LA PLR DE LA MIRES PLF 2024 -->
 
 Les valeurs correspondant à la France entière, pour H2020 et Horizon Europe en 2021, ainsi que pour Horizon Europe en 2022 sont fournies au chapitre 14 (objectif 3). Indicateur 3 : Nombre d’établissements d’enseignement supérieur français classés parmi les 100 premiers dans les grands classements internationaux. La présence d’établissements d’enseignement supérieur, de recherche et d’innovation français dans les grands classements internationaux permet, à partir d’un ensemble de critères couvrant non seulement la recherche, mais également l’enseignement supérieur et l’innovation, de témoigner de leurs performances et de leur rayonnement à l’étranger. Améliorer le nombre d’établissements qui y figure et leur classement, c’est améliorer la visibilité nationale, européenne et internationale de notre recherche, notre enseignement supérieur, notre innovation. Cet indicateur repose sur plusieurs grands classements internationaux (classement de Shanghai – ARWU, CWTS Leiden, Times Higher Education – THE et Quacquarelli Symonds – QS) car chaque classement utilise son propre jeu de critères : suivre un seul de ces classements conduirait à un indicateur trop limité.
 
@@ -7419,7 +7167,6 @@ Les valeurs correspondant à la France entière, pour H2020 et Horizon Europe en
 [^55]: 55 En ne distinguant pas PSL de l'ENS Paris 56 Le palmarès de Leiden pris en compte dans ces tableaux est généré à partir du critère Impact scientifique - volume de publication (P)
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherches et de formations supérieures LES INDICATEURS DE LA LPR ET DE LA MIRES 275 -->
 
 #### Valeur en 2022 : 5 établissements classés dans les grands classements internationaux
 
@@ -7458,7 +7205,6 @@ Indicateur 4 : Pourcentage des docteurs diplômés depuis 3 ans ayant un emploi 
 L’enquête sur l’insertion professionnelle des docteurs (IPDoc) a lieu tous les deux ans. La dernière enquête a été faite en 2021 (IPDoc 2021) et la prochaine sera lancée à la fin de cette année (IPDoc 2023). En conséquence, cette fiche du jaune budgétaire ne peut être mise à jour que tous les 2 ans et ne le sera donc pas cette année. Les résultats d’IPDoc 2023 seront publiés courant 2024. Indicateur 5 : Nombre de créations d’entreprises issues de la recherche publique. Cet indicateur est une traduction directe (mais non exclusive) de la valorisation de la recherche publique via la création d’entreprises innovantes, parmi lesquelles on trouve une proportion très significative d’entreprises de haute technologie. L’objectif est de créer 500 start-up de haute technologie à partir de 2030.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Rapport sur les politiques nationales de recherche et de formations supérieures LES INDICATEURS DE LA PLR DE LA MIRES PLF 2024 -->
 
 #### Valeur en 2020 : 238 Valeur en 2021 : 27657 Indicateur 6 : Pourcentage de publications scientifiques accessibles à tous
 
@@ -7477,7 +7223,6 @@ La diffusion en accès ouvert des publications scientifiques est une démarche d
 [^57]: 57 Cet indicateur est issu de l’enquête « Valorisation, transfert de technologie, innovation issue de la recherche publique » mise en place par le Réseau Curie. Il correspond au nombre d’entreprises créées, issues ou adossées à la des titres de propriété intellectuelle détenus par des établissements publics de recherche. Le nombre de répondants à l’enquête s’établissait à 54 pour l’année 2020 et 73 pour l’année 2021. L’enquête 2023 sur les données 2022 sera clôturée le 30 septembre 2023.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherches et de formations supérieures LES INDICATEURS DE LA LPR ET DE LA MIRES 277 -->
 
 ## 14. Les objectifs et les indicateurs de performance de la mission interministérielle recherche et enseignement supérieur
 
@@ -7503,7 +7248,6 @@ Deux indicateurs bibliométriques permettent de positionner la recherche frança
 [^58]: 58 La base de publications de l’OST est une version enrichie de la base Web of Science (identification des institutions françaises plus précise par ex.), ce qui suppose un processus d’actualisation complexe. Par ailleurs, les calculs sur la base de l’OST font des choix sur les types de publication retenus pour se concentrer sur les publications citables (articles de revues et d’actes, articles de synthèse/reviews).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Rapport sur les politiques nationales de recherche et de formations supérieures LES INDICATEURS DE LA PLR DE LA MIRES PLF 2024 -->
 
 #### Graphique 1.A : part mondiale de publications scientifiques des premiers pays publiant, 2010–2021*, compte fractionnaire, %
 
@@ -7558,7 +7302,6 @@ Source : Web of Science en ligne, extraction OST juillet 2023
 [^100]: 100 0 000
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherches et de formations supérieures LES INDICATEURS DE LA LPR ET DE LA MIRES 279 -->
 
 Le tableau 2 fournit la part mondiale de publications de la France par grande discipline depuis 2005 (par ordre décroissant de la part en 2020). En 2021, la part mondiale toutes disciplines de la France étant de 2,3 %, elle est spécialisée dans les disciplines pour lesquelles sa part mondiale est supérieure à 2,3 %. C’est en mathématiques que la France reste la plus spécialisée, avec une part mondiale des publications de 3,8 %. Elle est aussi nettement spécialisée en biologie fondamentale et physique. Sa spécialisation positive est plus modeste en recherche médicale, en sciences humaines et en sciences de la terre et de l’univers.
 
@@ -7585,7 +7328,6 @@ Le tableau 2 fournit la part mondiale de publications de la France par grande di
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Rapport sur les politiques nationales de recherche et de formations supérieures LES INDICATEURS DE LA PLR DE LA MIRES PLF 2024 -->
 
 <!-- tableau id=p280-t126 pages=280 -->
 - **Titre** : Tableau 3 : Indice d’impact des publications françaises par discipline, en compte fractionnaire
@@ -7621,7 +7363,6 @@ En 2021, le financement de la recherche publique par les entreprises implantées
 Indicateur 2-2 : indicateur de financement direct de la recherche privée par le secteur public, exprimé par la part de la dépense intérieure de R&D des entreprises (DIRDE) financée par les administrations.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherches et de formations supérieures LES INDICATEURS DE LA LPR ET DE LA MIRES 281 -->
 
 Le financement direct de la recherche privée par l’État a baissé depuis la fin des années 1990. Ce recul s’accompagne néanmoins d’une hausse des financements publics indirects (CIR, après 2008). En 2021, la part de la DIRDE financée directement par les administrations s’élève à 10,0 % en France, en progression de 1,2 point par rapport à 2020.
 
@@ -7638,7 +7379,6 @@ Indicateur 2-4 : indicateurs relatifs aux dépôts de brevets.
 Deux indicateurs mesurent les parts européenne et mondiale des demandes de brevets déposées par les inventeurs français auprès de l’Office européen de brevets (OEB) et auprès de l’Office américain de brevets (USPTO). Les dépôts de brevets sont majoritairement le fait d’entreprises quel que soit le pays, même si la part des dépôts d’institutions publiques peut varier selon les pays et les domaines technologiques au sein des pays. En 2022 (date de publication de la demande), la France est le 5e déposant auprès de l’OEB, derrière les États-Unis, le Japon, l’Allemagne et la Chine. La part de la France dans les dépôts à l’OEB s’est maintenue pendant une dizaine d’années, avant de fléchir depuis 2017. Elle est passée de 6,7 % en 2010 à 5,4 % en 2022. Un tassement tendanciel de leurs parts respectives s’observe également pour l’Allemagne et le Japon. À l’inverse, entre 2010 et 2022, la part de la Chine est multipliée par près de 6 et celle de la Corée du Sud augmente de plus de 60 %.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Rapport sur les politiques nationales de recherche et de formations supérieures LES INDICATEURS DE LA PLR DE LA MIRES PLF 2024 -->
 
 #### Graphique 2 : part mondiale des pays ayant plus 2 % des dépôts de brevets à l’OEB 2010 et 2022*, en date de publication de la demande
 
@@ -7683,7 +7423,6 @@ USA JPN CHN KOR DEU TWN GBR CAN FRA IND ISR SWE ITA CHE 2010 2022*
 * 2022 : données semi définitives Source : Base OST, OEB (Patstat) et OCDE (Regpat), calculs OST-Hcéres La part de la France au sein des dépôts de l’UE 27 à l’OEB est relativement plus élevée en électronique-électricité et en chimie-matériaux que dans tous domaines (tableau 4) indiquant ainsi une spécialisation de la France au sein de l’UE 27 dans ces domaines. Ce profil technologique de la France par rapport à l’UE 27 est différent de son profil mondial dans la mesure où, par exemple, les États-Unis sont spécialisés en chimie-matériaux et la Chine en électronique-électricité.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherches et de formations supérieures LES INDICATEURS DE LA LPR ET DE LA MIRES 283 -->
 
 <!-- tableau id=p283-t143 pages=283 -->
 - **Titre** : Tableau 4 : Part européenne (%) des dépôts français à l’OEB, par domaine
@@ -7729,7 +7468,6 @@ Source : données Commission européenne - e-corda, version de juin 2023, calcul
 [^59]: 59 Les nombres indiqués ne prennent pas en compte les projets annulés (cancelled) ou dont tous les participants sont bloqués (blocked).
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Rapport sur les politiques nationales de recherche et de formations supérieures LES INDICATEURS DE LA PLR DE LA MIRES PLF 2024 -->
 
 Au vu des dernières données disponibles, l’Allemagne confirme sa première position devant l’Espagne dont la participation a augmenté depuis le 6e programme. Le taux de participation de l’Italie progresse depuis H2020 mais dans une moindre mesure.
 
@@ -7771,14 +7509,12 @@ L’indicateur 3-3 fournit la part des co-publications internationales entre pay
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 # QUATRIÈME PARTIE
 
 ## L’effort de recherche en France et dans le monde
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 287 -->
 
 ## 15. L’effort national de recherche et développement : financement et exécution de l’activité de R&D
 
@@ -7801,7 +7537,6 @@ En 2021, la DIRD des administrations (DIRDA) augmente de 3,6 % en volume, après
 Sa part dans le PIB est de 0,76 %. À son plus haut niveau en 1990 (0,9 %), la part de la DIRDA dans le PIB se maintient autour de 0,8 % du PIB depuis la fin des années 1990.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 ### 15.2. Financement de la recherche : évolution des composantes de la DNRD
 
@@ -7816,7 +7551,6 @@ En 2021, la DNRD augmente de 2,8 % en volume après avoir baissé de 3,2 % en 20
 4,1 % en volume en 2021 après une hausse de 3,4 % en 2020.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 289 -->
 
 ### 15.3. Prévisions pour l’année 202260
 
@@ -7843,7 +7577,6 @@ Dans les administrations, l’enquête est réalisée auprès des institutions q
 [^60]: 60 Au 18 septembre 2023
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 - pour le secteur de l’enseignement supérieur : les établissements d’enseignement supérieur et de recherche sous contrat avec le MESR, les autres établissements d’enseignement supérieur et de recherche, les centres hospitaliers universitaires et les centres de lutte contre le cancer ;
 
@@ -7862,7 +7595,6 @@ Les dépenses de R&D des administrations ont été révisées en 2015. Dans le s
 (49,7 Md€ avant révision) et représentent 2,23 % du PIB en 2015 (2,26 % avant révision).
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 291 -->
 
 ## 16. Les activités de R&D dans le monde et la place de la France
 
@@ -7877,7 +7609,6 @@ En France, la dépense intérieure de recherche et développement expérimental 
 Entre la crise économique et financière mondiale de 2008 et l’année 2017, les dépenses intérieures de R&D de l’UE 27 progressaient à un rythme inférieur à celui d’avant la crise. Depuis 2017, elles progressent à nouveau à un rythme élevé. Les dépenses intérieures de R&D de l’UE 27 augmentent de 3,6 % en volume en 2021 après une diminution de 2,3 % en volume en 2020 en raison de la crise sanitaire. En 2021, la DIRD progresse de 2,7 % en volume en Allemagne et de 3,7 % en volume en France.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 Aux États-Unis, les dépenses intérieures de R&D ont progressé de 2013 à 2015 en moyenne d’environ 3 % par an. Depuis 2015, elles augmentent plus fortement et progressent de 6,3 % en volume en 2020 et de 5,6 % en
 
@@ -7894,7 +7625,6 @@ En revanche, aux États-Unis et en Europe, l’effort de recherche a relativemen
 (2,19 % en 2020) ; en 2021, l’effort de recherche de l’UE 27 est de 2,15 %. De grandes disparités régionales existent toutefois en Europe. Ainsi, l’effort de recherche de la Belgique et celui de la Suède dépassent les 3 % du PIB. Cependant, leurs portées sur l’effort de recherche européen restent restreintes en raison du poids économique limité de ces pays dans l’UE 27. Pour la cinquième année consécutive, l’Allemagne dépasse l'objectif des 3 %, avec des dépenses de recherche représentant 3,13 % de son PIB en 2021.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 293 -->
 
 Rapportées au PIB, les dépenses intérieures de R&D de la France atteignent 2,22 % en 2021. L’effort de recherche de la France est au-dessus de la moyenne de l’UE 27 mais en-deçà de la moyenne des pays de l’OCDE et assez loin de celui de l’Allemagne.
 
@@ -7925,7 +7655,6 @@ En 2021, avec une dépense de 51 Md$ (en parité de pouvoir d’achat courante),
 Royaume-Uni (3,5 % en 2020).
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 Il faut toutefois prendre garde, dans les comparaisons internationales en matière de recherche technologique et industrielle, au fait que la recherche des entreprises françaises ne couvre pas l’ensemble du champ technologique et industriel de notre pays. Une part non négligeable de R&D technologique de haut niveau est assurée au sein d’établissements publics à caractère industriel et commercial (EPIC) comme le CEA, le Cnes, l’Ifremer ou l’Onéra dans leurs domaines de compétence, au sein de certaines fondations comme l’Institut
 
@@ -7958,7 +7687,6 @@ En France, le financement public pour la recherche dont bénéficient les entrep
 (11,6 %) qu’en France (4,9 %).
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 295 -->
 
 L’importance du financement public dépend aussi, essentiellement, de l’importance de la R&D militaire. Même si la distinction entre R&D civile et militaire est délicate à réaliser, il est possible de l’appréhender au travers des crédits budgétaires publics de R&D.
 
@@ -7967,7 +7695,6 @@ En France, les moyens budgétaires publics consacrés à la R&D s’élèvent à
 (0,7 %), du Royaume-Uni (0,7 %) et des moyennes OCDE (0,7 %) et UE 27 (0,7 %). La restriction des crédits budgétaires à leur composante civile conduit à un classement légèrement remanié. Les États-Unis consacrent à la R&D militaire une part de leurs crédits budgétaires (47 %) bien supérieure à celle des autres pays (19 % pour l’OCDE et 4 % pour l’UE 27). De ce fait, les moyens budgétaires publics consacrés à la R&D civile des États-Unis apparaissent relativement faibles (0,4 % du PIB). Le Japon consacre 1,5 % de son PIB au financement budgétaire de la R&D civile, suivi par la Corée du Sud (1,1 %), l’Allemagne (1,1 %) et la France (0,6 %).
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 ## 17. La recherche dans les administrations
 
@@ -7994,7 +7721,6 @@ Le secteur des administrations est composé de trois sous-secteurs institutionne
 [^62]: 62 EPIC : Andra (Agence nationale pour la gestion des déchets radioactifs), BRGM (Bureau de recherches géologiques et minières), CEA civil (Commissariat à l'énergie atomique et aux énergies alternatives), Cirad (Centre de coopération internationale en recherche agronomique pour le développement), Cnes (Centre national d’étude spatial), CSTB (Centre scientifique et technique du bâtiment), Ifremer (Institut français de recherche pour l'exploitation de la mer), Ineris (Institut national de l'environnement industriel et des risques), Ipev (Institut polaire français Paul Émile Victor), IRSN (Institut de radioprotection et de sûreté nucléaire), LNE (Laboratoire national de métrologie et d'essais) et Onera (Office national d'études et de recherches aérospatiales).
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 297 -->
 
 \2. l'enseignement supérieur :
 
@@ -8027,7 +7753,6 @@ Des évolutions contrastées caractérisent ce secteur :
 -les autres dépenses intérieures de R&D de ce secteur sont réalisées au sein de plusieurs EPA et établissements de recherche de la défense. Elles s’établissent à 0,27 Md€ en 2021, et progressent en volume de 3,4 % par rapport à 2020, après la diminution de 2,2 % en volume constatée entre 2019 et
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 \2020. Ce secteur réalise toutefois les deux tiers de la dépense extérieure de R&D du secteur des administrations (DERDA), principalement à destination des entreprises.
 
@@ -8064,12 +7789,10 @@ Dans l’enseignement supérieur, un peu plus de la moitié des ressources consa
 [^63]: 63 Seules sont prises en compte les quotes-parts des ressources effectivement affectées aux travaux de R&D durant l’année de l’enquête. Les surplus non consommés ou affectés à d’autres travaux que la R&D ne sont pas pris en compte.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 299 -->
 
 Dans les institutions sans but lucratif, les ressources contractuelles et les ressources propres constituent les deux principales sources de financement : elles apportent respectivement 45 % et 46 % des fonds.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 ## 18. La recherche-développement dans les entreprises en France
 
@@ -8086,7 +7809,6 @@ En 2021, les effectifs de chercheurs et ingénieurs de R&D s’accroissent de 3,
 ETP. Les effectifs des autres personnels de recherche augmentent de 9,5 % (96 400 ETP).
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 301 -->
 
 ### 18.1. La forte concentration de la recherche et développement des entreprises
 
@@ -8107,7 +7829,6 @@ En 2021, les dépenses intérieures de R&D de l’ensemble des branches industri
 En 2021, les dépenses intérieures de R&D de l’ensemble des branches de services s’élèvent à 10,8 Md€, soit 29,6 % de la DIRDE, ces dépenses augmentent de 10,5 % en volume.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 ### 18.2. Le financement de la recherche en entreprise
 
@@ -8118,7 +7839,6 @@ Sur les 10,9 Md€ de ressources extérieures dont bénéficient les entreprises
 6,1 Md€ sont des financements en provenance d’autres entreprises. L’essentiel de ce financement est le fait d’entreprises appartenant au même groupe (4,8 Md€ en provenance d’entreprises du groupe en France et 1,3 Md€ en provenance d’entreprises du groupe à l’étranger).
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 303 -->
 
 Le financement public des activités de R&D des entreprises se décompose en quatre grands types :
 
@@ -8141,7 +7861,6 @@ Comme les dépenses intérieures de R&D, les financements publics sont concentr�
 Par sa nature d’avantage fiscal, le crédit d'impôt en faveur de la recherche (CIR) n’est pas compris dans le décompte des financements publics. Pour mémoire, en 2020, 15 800 entreprises ont bénéficié du CIR (hors crédit d’impôt innovation et crédit d’impôt collection), pour un montant de créances de 6,5 Md€.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 ## 19. Les activités de R&D dans les régions françaises
 
@@ -8180,7 +7899,6 @@ Cependant, ces interventions n’épuisent pas les formes d’actions locales en
 [^64]: 64 Le champ de la recherche et du transfert de technologie (R&T) couvre l’ensemble des opérations destinées à développer les activités de R&D des organismes et services publics, mais également à soutenir la recherche et l’innovation dans les entreprises, à favoriser les transferts de technologie, à promouvoir les résultats de la recherche, à développer la culture scientifique et technique. Il se distingue du champ R&D qui concerne uniquement les activités créatives et systématiques entreprises en vue d'accroître la somme des connaissances et de concevoir de nouvelles applications à partir des connaissances disponibles.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 305 -->
 
 Les actions en matière de développement économique dépassent ainsi le seul cadre du transfert de compétences au titre des lois de décentralisation et trouvent leur traduction dans le soutien porté à la recherche et l’innovation, publique ou privée. Si le financement par les différents échelons territoriaux en faveur de la R&T reste globalement modeste au regard des dépenses budgétaires de l’État dans ce domaine, il contribue de manière significative au développement d’un environnement local favorable à l’innovation.
 
@@ -8193,7 +7911,6 @@ De 2004 à 2009, les financements des collectivités territoriales en faveur de 
 [^65]: 65 MAPTAM : loi de modernisation de l’action publique territoriale et d’affirmation des métropoles - NOTRe : loi portant Nouvelle Organisation Territoriale de la République.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 <!-- tableau id=p306-t117 pages=306 -->
 | Budget des collectivités territoriales consacré à la R&T de 2019 à 2021 (en millions d'euros) Ventilation par grand type d'opération › 2019 (budget réalisé) | 2020 sd (budget réalisé) | 2021 p (budget prévisionnel) |
@@ -8231,7 +7948,6 @@ Toutes collectivités confondues, le budget R&T métropolitain par habitant de 2
 [^66]: 66 Technologies de l’information et de la communication.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 307 -->
 
 <!-- tableau id=p307-t113 pages=307 -->
 - **Titre** : Budget des collectivités territoriales consacré à la R&T en 2020 (semi-définitif) Dépenses régionales par habitant
@@ -8284,7 +8000,6 @@ Le poids des conseils régionaux dans le budget R&T d’un territoire régional 
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 #### Le budget R&T des conseils régionaux
 
@@ -8314,7 +8029,6 @@ En 2020, en France métropolitaine, les communes et EPCI apportent 146 M€ à l
 [^67]: 67 Établissements publics de coopération intercommunale. 68 Les données concernant la métropole de Lyon sont intégrées aux résultats des communes et EPCI et non à ceux des départements.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 309 -->
 
 En 2020, les conseils départementaux de France métropolitaine apportent 29 M€, principalement en faveur des transferts de technologie - aides en direction des entreprises innovantes et des opérations immobilières de recherche (61 %). La loi NOTRe conserve aux départements la possibilité de participer au financement des sites et établissements d’enseignement supérieur et de recherche implantés sur leur territoire.
 
@@ -8385,7 +8099,6 @@ Note : les données 2020 sont semi-définitives et 2021 prévisionnelles.
 Champ : France métropolitaine ; conseils régionaux, conseils départementaux et assimilés, EPCI à financement propre d'une population totale de plus de 50 000 habitants, communes de plus de 30 000 habitants. D’autres collectivités ciblées sur ces thématiques par les partenaires du SIES sont également interrogées.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 ## 20. Les indicateurs de la recherche et du développement expérimental
 
@@ -8406,7 +8119,6 @@ Champ : France métropolitaine ; conseils régionaux, conseils départementaux e
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 311 -->
 
 <!-- tableau id=p311-t128 pages=311 -->
 - **Titre** : Principaux agrégats financiers de la R&D des entreprises par branche de recherche en 2021
@@ -8419,7 +8131,6 @@ Champ : France métropolitaine ; conseils régionaux, conseils départementaux e
 s : secret statistique.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 ### 20.2. Indicateurs des collectivités territoriales
 
@@ -8468,7 +8179,6 @@ mise à jour août 2023 Source : MESRI-SIES, enquête annuelle sur le financemen
 Champ : France entière; Conseils Régionaux, départementaux et assimilés, EPCI à financement propre d'une population totale de plus de 50 000 habitants, communes de plus de 30 000 habitants. D’autres collectivités ciblées sur ces thématiques par les partenaires du SIES sont également interrogées.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2024 -->
 
 # ANNEXES
 
@@ -8485,7 +8195,6 @@ ANNEXES Annexe 1 : L’activité d’enseignement supérieur au sein des minist�
 Les domaines de l’agriculture, de l’alimentation, de la forêt et du bois correspondent à des enjeux majeurs de société et de sécurité pour les États et les citoyens ainsi que de compétitivité économique. Leur importance renouvelée les place au cœur des priorités internationales, européennes et nationales. L’évolution vers des systèmes plus durables, plus sains dans un contexte de changement climatique est indispensable. La transition agroécologique de l’agriculture et de l’alimentation pour assurer leur multi-performance (économique, sociale, environnementale et sanitaire) ainsi que leur insertion dans une économie circulaire et le développement de la bioéconomie, doivent être soutenue par la formation et la recherche, Plus que jamais ce secteur, déterminant pour la compétitivité de la France mais, plus globalement, pour le développement durable mondial (sécurité alimentaire, partage équitable de la valeur, protection de l’environnement.), a besoin d’un dispositif performant d’enseignement, de recherche et de développement agricoles dédié à ces enjeux et particularités. Ces enjeux sont portés par la Direction générale de l’enseignement et de la recherche (DGER) au sein du ministère de l’agriculture et de la souveraineté alimentaire. La loi de programmation de la recherche permet de répondre aux enjeux en matière agricole et notamment d'accompagnement de la transition agricole vers des modèles durables. Le Plan « Agriculture – Innovation «2025 » a fixé des orientations de recherche, d’innovation et de formation structurées autour de cinq grandes thématiques pour la décennie à venir : agroécologie, bio-économie, bio-contrôle, biotechnologies végétales et agriculture numérique – agroéquipements. Il convient que ces avancées soient transformées en compétences, en innovations et impact sociétal, en gains de compétitivité et en influence. Attirer des étudiants motivés qui constitueront les décideurs et entrepreneurs publics et privés de demain : contribuer à l’innovation dans les exploitations agricoles et les industries, intéresser des étudiants à la recherche et à  l'enseignement ; entretenir des liens durables avec ce réseau, constituent un défi de premier plan pour les écoles agronomiques, vétérinaires et de paysage. S’agissant de la recherche et du transfert de technologie, l'Institut de recherche en agriculture, alimentation et environnement (INRAE) qui regroupe depuis le 1er janvier 2020 l’Institut national de recherche agronomique – INRA et l’Institut national de recherche en sciences et technologies pour l’environnement et l’agriculture - IRSTEA, les instituts techniques agricoles et agro- industriels fédérés respectivement au sein des réseaux de l’association de coordination technique agricole (ACTA) et de l’association de coordination technique pour l’industrie agroalimentaire (ACTIA), ainsi que les établissements d’enseignement supérieur agricole sont mobilisés pour contribuer à la mise en œuvre des politiques agricoles françaises. INRAE se positionne comme un des leaders mondiaux de la recherche publique dans les domaines de l’agriculture, de l’alimentation et de l’environnement, pour répondre à de forts enjeux sociétaux : sécurité alimentaire et nutritionnelle, environnement-santé, agroécologie, gestion des ressources naturelles et des écosystèmes (eau, sol, forêt, etc.), érosion de la biodiversité, économie circulaire et risques naturels à l’échelle des territoires. Les 16 établissements d’enseignement supérieur (10 établissements publics et 6 établissements privés sous contrat avec l’État) dédiés aux enjeux des domaines de l’agriculture, de l’alimentation, de la forêt et du bois garantissent un continuum enseignement-recherche-innovation. Le caractère finalisé des missions et travaux de ces opérateurs et des scientifiques qui y œuvrent, la professionnalisation des formations qu’ils dispensent, leur participation à l’expertise publique et l’appui à l’enseignement technique qu’ils offrent sont indispensables. La visibilité et la reconnaissance des formations et des travaux de l'enseignement supérieur agronomique, vétérinaire et de paysage se traduisent notamment par les places obtenues dans les classements thématiques internationaux en 2023. Outre la création de l'INRAE, un regroupement d'écoles d'agronomie d'une part et une coopération renforcée entre les 4 écoles nationales vétérinaires ont été opérés. Par la constitution d’ensembles homogènes, il s’agit de renforcer la visibilité et l’attractivité de la France sur les questions d’agriculture, d’alimentation, d'environnement et des sciences du vivant au niveau national et international. Il devient indispensable d'une part de renforcer l'impact et l'efficacité de l'enseignement et de la recherche agronomique française pour gérer les grandes mutations, et d'autre part, face à la compétitivité mondiale, d'accroître sa visibilité et sa reconnaissance internationales. L’enseignement supérieur agronomique est structuré autour de deux ensembles complémentaires : -un établissement leader dans les sciences et industries du vivant et de l’environnement, membre de l’Université Paris-
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Saclay : Agro Paris Tech, associé à des laboratoires de l’INRAE dans un ensemble bâtimentaire de 65 000 m2 accueillant 2 000 étudiants, 220 doctorants, 920 enseignants chercheurs et personnels de recherche, 250 personnels d’appui sur le plateau de Saclay depuis la rentrée 2022 ;
 
@@ -8512,7 +8221,6 @@ Six établissements constitués sous une forme associative ont passé un contrat
 -L’École supérieure des agricultures d’Angers (Groupe ESA) ; - L’École d’Ingénieurs de Purpan (EI Purpan) ; - L’Institut supérieur d’agriculture de Lille (ISA Lille), composante du Groupe Junia ; - L’Institut supérieur d’agriculture Rhône-Alpes (ISARA Lyon-Avignon) ; - L'Institut Polytechnique LaSalle Beauvais - Rouen / UniLaSalle ;
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Activités dispensées : Les 16 établissements (10 établissements publics et 6 établissements privés sous contrat avec l’État) assurent, dans le cadre des cursus de référence, des formations d’ingénieurs, de vétérinaires et de paysagistes, soit 16 441 étudiants ou apprentis préparant les métiers d'ingénieur agronome, de vétérinaire ou de paysagiste-concepteur. Les établissements d'enseignement supérieur agricole disposent aussi d’une offre de formation en licences professionnelles, bachelors, masters, doctorats (LMD), complétés par l’Institut agronomique méditerranéen de Montpellier (IAMM) accueillant de son coté 650 doctorants. Ces écoles forment également les cadres supérieurs techniques du ministère ainsi que les professeurs de l’enseignement technique agricole public. Ces établissements mettent en œuvre une politique volontariste tant en faveur de la diversité des recrutements, incluant les passerelles entre l'enseignement technique et l'enseignement supérieur agricoles, que de l’ouverture sociale. Ils répondent également à l'accroissement du nombre d'étudiants avec une offre de places augmentée de 2 700 entre 2015 et 2025. L’enseignement supérieur agricole permet de produire des connaissances et des outils et de les transmettre aux agriculteurs, techniciens, ingénieurs, vétérinaires, paysagistes, enseignants, chercheurs, œnologues et autres cadres du secteur. Il est par nature un enseignement professionnalisant. Des parcours et des référentiels de formation rénovés et adaptés aux besoins et à la diversité des étudiants (pratique, travail sur projets, stages en milieu professionnel, apprentissage, innovations pédagogiques, etc.) sont établis sur la base des besoins et enjeux du secteur. La politique d’orientation et d’insertion professionnelle : Les établissements de l’enseignement supérieur agronomique, vétérinaire et de paysage publics et privés, comme l’ensemble des grandes écoles françaises, accompagnent individuellement leurs étudiants dans leur projet personnel et professionnel afin d’optimiser leur orientation et leur choix de spécialisation. Depuis l’enquête 2016, les écoles disposent, pour le pilotage et l’accompagnement des futurs diplômés, de données sur l’insertion professionnelle constatée 1 an et 2 ans après la fin des études, comme le prévoit la loi n°2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche. Les taux nets d'emploi à 12 mois sont excellents (91 % pour l'ensemble des ingénieurs des écoles publiques et privées et 94 % pour les vétérinaires). Par ailleurs, le ministère de l’agriculture accompagne les établissements d’enseignement supérieur agricole dans la mise en œuvre des nouvelles dispositions en matière d’apprentissage et de formation continue.
 
@@ -8559,7 +8267,6 @@ L'enseignement supérieur est organisé pour constituer un ensemble cohérent de
 En ce qui concerne les grandes écoles militaires (GEM), les chefs d’état-major d’armée définissent la politique de formation et évaluent les organismes de formation initiale et d’enseignement militaire supérieur du premier degré.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Pour les deuxième et troisième degrés, l’état-major des armées dispose d’une direction de l’enseignement militaire supérieur (DEMS). L’évaluation repose sur un processus annuel de questionnaire auprès des stagiaires, des anciens stagiaires et des employeurs. Les remarques formulées sont examinées en conseil de perfectionnement de l’enseignement militaire supérieur qui décide de les prendre en compte ou non.
 
@@ -8620,7 +8327,6 @@ Conformément à la réforme LMD, la scolarité des élèves est organisée sous
 L'École navale constitue le creuset de la formation des officiers de marine. Elle forme les futurs responsables opérationnels des grandes unités de la marine et prépare l’émergence du vivier des officiers amenés à exercer de hautes responsabilités au sein de la défense, au niveau national comme en milieu interallié et international. Tous les élèves de l'école navale suivent une formation scientifique, sanctionnée par l'obtention du diplôme d'ingénieur de l'école navale ou d'un master du domaine « sciences et technologie », tous deux d'un niveau bac +5. Ils reçoivent également une formation humaine et militaire qui les préparent à leur métier d'officier, ainsi qu'une formation poussée à la navigation, comprenant les aspects techniques de propulsion et de fonctionnement d'un navire. En témoignage de l’ambition de la marine pour la formation de ses officiers issus du recrutement semi-direct (concours interne), l’École navale ne les distingue pas, dans ses objectifs de formation, des élèves issus du recrutement direct (classes préparatoires aux grandes écoles – CPGE, recrutement sur titres). La scolarité dure, selon le niveau de recrutement, d’un à trois ans jusqu’à l’obtention du diplôme. La majeure partie provient des CPGE et du recrutement interne. À l’issue de ce cursus, les officiers suivent des sélections et une formation pratique qui dure de trois à dix mois selon la technicité du premier emploi opérationnel. Au 1er janvier 2017, l’EN est devenue un établissement public à caractère scientifique, culturel et professionnel sous la forme de grand établissement (EPSCP-GE). Ce statut lui permet d’adhérer aux communautés d’universités et d’établissements (COMUE), qui visent à la mise en commun de moyens, voire au regroupement physique de certains établissements. En lien avec la stratégie de la marine nationale d’opérer des plateformes de haute technologie, le statut d’EPSCP-GE permet à l’EN :
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 - de maintenir le niveau d’excellence pour la formation scientifique des élèves officiers, qui se voient délivrer le titre d’ingénieur à l’issue de leur scolarité à l’École ;
 
@@ -8691,7 +8397,6 @@ La direction générale de l’armement (DGA) exerce la tutelle sur quatre étab
 - l’École nationale supérieure de techniques avancées Bretagne (ENSTA Bretagne) ;
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Ces établissements publics à caractère administratif s’adaptent en permanence aux évolutions de l’enseignement supérieur. À ce titre, ils :
 
@@ -8758,7 +8463,6 @@ Les EMSLB ont été créées le 1er septembre 2018 suite au regroupement de l’
 L’ESA résulte de la fusion, en 2011, de l’École du service de santé des armées et de l’École de santé navale. Formation administrative jusqu’au 1er septembre 2018, elle fait désormais partie intégrante des EMSLB.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Dans le contexte actuel défavorable de la démographie médicale en France, particulièrement marqué dans certaines spécialités opérationnelles (chirurgie, anesthésie-réanimation, médecine d’urgence, etc.), cet outil de formation initiale est seul à même de permettre au SSA de conserver la maîtrise des flux de recrutement tant en termes quantitatifs que qualitatifs. Sur un marché très concurrentiel, le recrutement « sur étagère » se révélerait, seul, insuffisant pour disposer de la ressource adaptée aux besoins du contrat opérationnel. En revanche, les règles statutaires assurent un retour sur investissement grâce aux liens au service dus au titre des formations dispensées. La sélection opérée lors des concours d’entrée permet de disposer immédiatement d’élèves officiers de carrière capables de suivre une formation universitaire difficile en vue d’acquérir un doctorat d’État, condition d’accès aux corps de praticiens. La formation universitaire est externalisée en secteur civil et réalisée par des unités de formation et de recherche lyonnaises. L’ESA dispose de moyens pédagogiques soutenant et accompagnant les élèves en première année qui permettaient un taux d’accès en 2e année du 1er cycle des études de santé supérieur à celui des étudiants civils. La réforme du premier cycle pour l’accès aux études en santé a été mise en place sur le cycle universitaire 2020-2021 : à la première année commune des études de santé (PACES) succède un accès diversifié soit par le parcours spécifique santé (PASS) soit par la licence avec accès santé (L.AS) : le choix a été fait de n’inscrire les élèves de l’ESA que dans la filière PASS pour leur première chance d’accès aux études en médecine, pharmacie ou odontologie, la deuxième chance pouvant être tentée en L.AS2. L’ESA a mis en place une plateforme e-ECN pour soutenir et aider les élèves médecins dans leur préparation aux épreuves pour l’entrée en 3e cycle des études médicales. Cette plateforme apporte une aide pédagogique significative pendant tout le cursus universitaire. En effet, l’enseignement est réalisé pour une part de plus en plus importante sur le mode numérique, et l’usage des tablettes tend à se généraliser pour les épreuves. L’ESA assure la formation militaire initiale ainsi que la formation militaire complémentaire. La formation en « médecine opérationnelle en santé des armées » est une formation militaire et médico-militaire dispensée parallèlement au cursus universitaire, fournissant une acculturation des élèves praticiens aux spécificités de leur métier en milieu militaire et dans un contexte opérationnel. Cette formation délivre un mastère spécialisé agréé par la Conférence des grandes écoles. La formation militaire dispensée permet alors de disposer de personnels aptes à exercer dans tous les établissements du SSA, ainsi que dans les situations opérationnelles.
 
@@ -8797,7 +8501,6 @@ Les six lycées de la Défense, communément appelés « lycées militaires », 
 -pour les classes préparatoires et les brevets de technicien supérieur (BTS), l’aide au recrutement d’officiers, de sous-officiers et d’agents civils du ministère des armées.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 ### Ministère de la culture
 
@@ -8864,7 +8567,6 @@ Depuis l’ordonnance du 12 décembre 2018 permettant la mise en place d’étab
 Par ailleurs, le ministère de la Culture encourage ces rapprochements afin que les établissements de l’ESC mutualisent certaines activités, accroissent leur visibilité et leur attractivité à l’international et développent des approches transversales et pluridisciplinaires. Il soutient ce processus à travers la mesure « Structuration des partenariats » à laquelle est allouée une enveloppe budgétaire annuelle de 800 K€.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 #### 2. La politique d'orientation et d'insertion professionnelle
 
@@ -8933,7 +8635,6 @@ Erasmus+ Digital est la nouveauté du nouveau programme Erasmus+ 2021-2027 et s�
 800 étudiants étrangers par an. Ces mobilités concernent également 200 enseignants ou personnels administratifs de l’ESC chaque année. Ces mobilités, très ralenties durant la crise COVID n’ont pas encore retrouvé à ce jour leur niveau antérieur.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Le programme Erasmus+ a eu des retombées positives sur les écoles en contribuant à leur ouverture européenne et internationale et en inscrivant la mobilité à l’étranger des étudiants dans les parcours de formation. Dans son ensemble, l’ESC parvient à capter 3,5 % des subventions du programme Erasmus+ en France, alors qu’il ne représente que 1,5 % de la population étudiante nationale. C’est dans cette optique de renforcement de l’internationalisation de l’ESC que le ministère de la Culture a fait son entrée dans le groupement d’intérêt public (GIP) de l’Agence Erasmus+
 
@@ -8994,7 +8695,6 @@ Les établissements publics de coopération culturelle (EPCC) sont placés sous 
 Par ailleurs, ce réseau est complété, d’une part, par un ensemble de 26 établissements habilités par le ministère à dispenser la formation conduisant au diplôme d’État de professeur de danse, et d’autre part, par un ensemble d’établissements agréés par le ministère à dispenser des formations préparatoires à l’entrée dans l’enseignement supérieur pour les domaines des arts plastiques et du spectacle vivant (environ une centaine pour 2021 -2022).
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 #### 2. L'activité des établissements dans les cinq secteurs
 
@@ -9057,7 +8757,6 @@ Elles disposent également d’un savoir-faire reconnu dans la formation de cadr
 Enfin, le choix de rassembler des élèves fonctionnaires et des étudiants civils au sein de cursus de formation uniques contribue à développer des effets de réseaux tout au long de la carrière professionnelle des anciens élèves et permet de leur faire partager une même culture marquée par les valeurs du service public.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 #### La politique d’enseignement supérieur au sein du MTECT
 
@@ -9151,7 +8850,6 @@ Learning Innovation Science Alliance).
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 ENTE), direction générale de l’aviation civile (ENAC), direction générale des affaires maritimes, de la pêche et de l’aquaculture (ENSM, ENSAM), commissariat général au développement durable – service de la recherche et de l’innovation (ENSG, ENM), résultat de l’existence de liens historiques entre certaines directions métiers (ou opérateurs) et les écoles de formation de leurs cadres techniques.
 
@@ -9219,7 +8917,6 @@ spécialistes, experts reconnus des sujets traités, professionnels du monde de 
 % des stagiaires. Elle supervise, conjointement avec Sciences Po Paris, la qualité de l’Institut des hautes études de développement et d’aménagement des territoires en Europe, cycle annuel de formation soutenu par l’État (ANCT), les grandes associations de collectivités territoriales, des entreprises privées et publiques et des organismes professionnels.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 nombreux stages sont proposés aux élèves, à diverses étapes de la scolarité. Le stage long d’un an, situé entre les
 
@@ -9318,7 +9015,6 @@ partenariats institutionnels de référence ;
 trajectoire de progrès de l’école ;
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 convivialité.
 
@@ -9429,7 +9125,6 @@ Durant l’année 2021, l’ENTPE, au travers des personnels qu’elle emploie o
 En termes de résultats, l’activité de l’École a donné lieu à une production soutenue et visible au niveau dont 50 communications avec actes dans des congrès nationaux et internationaux, ainsi que 23 ouvrages ou chapitres d’ouvrages. Elle donne également lieu à un effort important de formation doctorale : ainsi en 2021, 14 (5 femmes dont 3 étrangères et 9 hommes dont 6 étrangers) thèses ont été soutenues tandis que 27 ont démarré au cours de l’année universitaire 2021-2022.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Le lien avec le monde économique s’opère, pour sa part, au travers d’une implication soutenue dans la gouvernance et les projets des pôles de compétitivité et clusters de la région Auvergne-Rhône-Alpes (AURA), sur le champ des territoires et de leur aménagement : CARA, AXELERA, Tenerrdis, Infrastructure Durable Rhône-Alpes,
 
@@ -9528,7 +9223,6 @@ Un centre ministériel d’appui a été mis en place pour accompagner les étab
 L’ENTE organise chaque année les journées de l’e-formation.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 #### Direction générale des affaires maritimes, de la pêche et de l’aquaculture
 
@@ -9603,7 +9297,6 @@ notamment développer des partenariats académiques au niveau régional, nationa
 d’enseignement et de recherche en intensifiant les activités de recherche et de développement notamment dans les domaines de la sécurité et sûreté maritime, l’efficience énergétique et la protection
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 -le quatrième axe doit permettre la réalisation des trois axes précédents. L’ENSM doit se réorganiser sur
 
@@ -9632,7 +9325,6 @@ Nantes et du Havre, le Centre ministériel de valorisation des ressources humain
 Afin d’améliorer encore la synergie, notamment en termes de rayonnement international, l’ENSM a rejoint le site de l’ENSM au Havre depuis la rentrée 2021.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 349 -->
 
 ##### École nationale de l’aviation civile (ENAC)
 
@@ -9685,7 +9377,6 @@ Dans le cadre de l’évaluation par le HCERES de l’ENAC en 2019/2020, le cham
 La formation d’ingénieur ENAC (IENAC) qui recrute chaque année 100 à 120 élèves sous statut d’étudiant sur les statut d’apprenti. Ces ingénieurs sont très majoritairement destinés au secteur privé, seuls environ 10 % intègrent la
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 DGAC. Cette formation a été ré-accréditée en 2020 par la commission des titres d’ingénieur (CTI) pour une durée de
 
@@ -9722,7 +9413,6 @@ Pour la mention « Aéronautique et Espace » de l’université fédérale de T
 -le parcours en navigation par satellite (AS-NAT) qui a pour but de former des cadres ayant une forte connaissance technique des systèmes de navigation et de communication qui seront particulièrement adaptés entièrement réalisée en anglais.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 351 -->
 
 -le parcours « International Air Transport System Engineering and Design » (IATSED) lancé en 2019 vise à répondre aux besoins des entreprises dans le domaine de l’ingénierie des systèmes du transport aérien par une formation poussée aux processus avancés d’ingénierie système, d’ingénierie du logiciel, de la sécurité et de la sureté appliqués à des systèmes complexes nécessitant une vision globale du transport aérien. Cette formation est entièrement réalisée en anglais.
 
@@ -9753,7 +9443,6 @@ Au-delà des formations ci-dessus qui correspondent à des métiers du transport
 -Mastère spécialisé en Airport Management (en partenariat avec Toulouse Business School) ;
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 l’École de l’Air) ;
 
@@ -9796,7 +9485,6 @@ Installée à Toulouse depuis 1982, l’ENM, École nationale de la Météorolog
 L'ENM a ainsi pour mission d'assurer la formation initiale d'ingénieurs et de techniciens, météorologistes spécialistes des sciences et techniques météo-climatiques (français ou étrangers), qui exerceront leur activité professionnelle dans le domaine de l'observation, de la prévision et du conseil météorologiques, de l'étude du de données et d'informations météo-climatiques, depuis la recherche et le développement jusqu'au maintien en conditions opérationnelles d'équipements variés.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 353 -->
 
 Elle forme en particulier le personnel technique de l'établissement public Météo-France, ainsi que les sous- officiers militaires des trois armes spécialistes en météorologie et elle contribue, à travers différents partenariats, à la formation initiale du personnel de certains services météorologiques étrangers. Elle forme également des ingénieurs, non fonctionnaires, qui seront amenés à exercer leur activité dans le secteur privé.
 
@@ -9827,7 +9515,6 @@ Mondiale (OMM, agence de l’ONU dédiée à la météorologie, au climat et à 
 Le recrutement des ingénieurs (fonctionnaires et non fonctionnaires) se fait en sortie de classes préparatoires scientifiques (« mathématiques-physique », « physique-chimie », « physique et sciences de l’ingénieur ») par le concours externe « Mines Telecom », commun à plusieurs écoles du ministère (ENTPE, ENSG). En 2022, l’ENM a ouvert élèves fonctionnaires. Le recrutement des élèves ingénieurs est également réalisé par le biais d’un concours spécial au niveau Master 1 scientifique. De plus, les ingénieurs non fonctionnaires peuvent être recrutés à la sortie des classes préparatoires polytechniques, intégrées aux INP, ou sur dossier au niveau L3. Un concours interne ouvre également la scolarité « ingénieur » aux agents de la fonction publique. Des recrutements sont également proposés à des diplômés de niveau master sur concours externe pour une entrée en deuxième année.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Le recrutement des techniciens supérieurs est également effectué par concours externe et interne. Il s’effectue par le biais de deux filières distinctes :
 
@@ -9850,7 +9537,6 @@ Les diplômes délivrés sont les suivants :
 « Etudes environnementales » ou « Dynamique du climat ».
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 355 -->
 
 ### Ministère de l’économie, des finances et de la souveraineté industrielle et numérique
 
@@ -9895,7 +9581,6 @@ Le GENES est un EPSCP (établissement public à caractère scientifique, culture
 2011, composé de l’école nationale de la statistique et de l'administration économique (ENSAE Paris, implantée à Palaiseau), de l'école nationale de la statistique et de l'analyse de l'information (ENSAI implantée à Bruz), du
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Ses activités sont ancrées dans une démarche profondément pluridisciplinaire dans les domaines de la production statistique et des études économiques. La qualité de la formation et de la recherche de l’établissement est reconnue dans le traitement des données ainsi que son expertise de pointe dans l’économie, la sociologie et la finance.
 
@@ -9930,7 +9615,6 @@ La poursuite du développement de l'ENSAI devra permettre d’accroître sa visi
 France qu’à international, en développant les partenariats avec les grandes écoles et les universités de la métropole rennaise (co-accréditation de mastères ; conventions de partenariat), ainsi que les coopérations avec les écoles et les universités étrangères, notamment africaines.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 357 -->
 
 Le centre de formation continue du GENES a également pour ambition de participer au rayonnement de l’établissement en France et à l’international et à l’accroissement de ses ressources propres, par le développement des certificats, des partenariats opérationnels avec d’autres acteurs intervenant dans le domaine, le renforcement des investissements dans les technologies de la formation (classes virtuelles, « MOOCS
 
@@ -9961,7 +9645,6 @@ L’ENSCI demeure au 1er rang des établissements français de formation – Art
 Le champ du design s’est étendu ces dernières années. Ses méthodologies de conception centrée sur les usages ne se limitent plus aux seules activités industrielles et s’appliquent désormais avec succès à toutes les formes de services : de la conception d’interface (UX design, ou user research) aux problématiques de management et de transformations des organisations, en passant par la conception d’éco-systèmes de recyclabilité dans les processus de production.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Transversal et pluridisciplinaire, le design ne constitue pas encore en France un champ de recherche académique. Avec d’autres établissements relevant du ministère de la culture et l’appui des communautés universitaires dont elle est membre, l’ENSCI porte un projet de création d’un doctorat spécifique, diplôme de
 
@@ -10000,7 +9683,6 @@ Sciences Po et l’École polytechnique. Elle bénéficie du soutien de la Direc
 La Chaire « S’entendre », lancée en 2020 en partenariat avec le groupe CLEN (mobilier de bureau et solutions acoustiques) analyse l’expérience sonore des espaces de travail (notamment les open spaces) afin d’en optimiser l’acoustique.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 359 -->
 
 ### Ministère de l’enseignement supérieur et de la recherche
 
@@ -10025,7 +9707,6 @@ Les unités de formation et de recherche (UFR), créées par délibération du c
 Elles associent des départements de formation et des laboratoires ou centres de recherche. Elles ont une autonomie essentiellement pédagogique et scientifique, cependant accentuée dans les UFR médicales dont le directeur a compétence pour signer au nom de l'université les conventions ayant pour objet de déterminer la structure et les modalités de fonctionnement d'un centre hospitalier universitaire (CHU).
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Les « départements, laboratoires et centres de recherche », créés par délibération du conseil d’administration après avis du conseil scientifique, n’ont pas juridiquement d’autonomie mais constituent souvent des centres d’engagement des dépenses. Les instituts ou écoles internes (article L. 713-9 du code de l'éducation) créés par arrêté après avis du conseil national de l’enseignement supérieur et de la recherche (CNESER), sont ceux qui conservent la plus grande autonomie, notamment financière.
 
@@ -10064,7 +9745,6 @@ Les IUT sont composés de départements de formation et proposent une à plusieu
 24 possibles (15 du secteur secondaire et 9 du secteur tertiaire). Le département constitue l’unité pédagogique de base. À la rentrée 2020, on dénombrait 712 départements de DUT (403 secondaires et 309 tertiaires) dont les promotions sont généralement comprises entre 50 et 150 étudiants. La loi n° 2018-166 du 8 mars 2018 relative à l'orientation et à la réussite des étudiants prévoit la fixation par l’autorité académique d’un pourcentage minimum de bacheliers technologiques retenus dans le cadre de la procédure nationale de préinscription (Plateforme
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 361 -->
 
 Parcoursup), en concertation avec les acteurs institutionnels de terrain. À la rentrée 2020, les formations de DUT recrutaient pour 63,2 % des bacheliers généraux (stable par rapport à la rentrée 2019), 33,6 % des bacheliers technologiques (+ 0,8 %), 1,5 % des bacheliers professionnels (- 0,02 %), 1,7 % des non bacheliers (VAE, etc.) (+ 0,6 %).
 
@@ -10123,7 +9803,6 @@ Val de Loire et Hauts-de-France ;
 - l’université de Mayotte.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 supérieure de chimie de Montpellier présentent la particularité d’être des établissements-composantes respectivement de l’université Polytechnique Hauts-de-France (UPHF), de l'Université PSL, de l’université Clermont
 
@@ -10166,7 +9845,6 @@ Durant les 3 années de sa formation, l'élève-ingénieur suit des enseignement
 Pluridisciplinaire, il permet une diversification de la formation au travers d'enseignements dits de « prérequis » ou «
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 363 -->
 
 En fin de 1re année, les élèves ingénieurs choisissent une formation optionnelle. L'enseignement en option est organisé en fin de 2e année et durant la 3e année. Orienté vers le monde industriel, l'enseignement en option offre également la possibilité de préparer un diplôme national de master et de faire un stage de recherche dans un des laboratoires de l'école. Celui-ci peut déboucher sur une thèse.
 
@@ -10209,7 +9887,6 @@ L'ENS et l'ENS Paris-Saclay présentent la particularité d'être des établisse
 Elles ont également mis en place des centres de recherche très actifs et nombre de normaliens s’engagent dans les
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 #### 1.5) Les grands établissements (article L. 717-1 du code de l'éducation)
 
@@ -10244,7 +9921,6 @@ Toulouse – TSE. Agrosup Dijon est devenue une école interne de l’Institut a
 Cette catégorie juridique comprend également les établissements expérimentaux dont les statuts sont, après évaluation du Haut conseil de l’évaluation et de la recherche et de l’enseignement supérieur, pérennisés par décret, dérogeant sur le fondement de l’article 20 de l’ordonnance du 12 décembre 2018 précitée à la définition juridique de ces établissements (de fondation ancienne ou présentant des spécificités liées à son histoire d’une part ou ne établissements-composantes dotées de la personnalité morale. Au 1er janvier 2024 : Cy Cergy Paris Université,
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 365 -->
 
 Université Grenoble Alpes, Université Paris sciences et lettres.
 
@@ -10297,7 +9973,6 @@ Est, de Paris-Val de Seine associée à l’université Paris- VII, de Lyon (ENS
 Etienne (ENSASE) associée à l’université de Saint-Etienne, de Versailles (ENSAV) à CY Cergy Paris Université, l’École nationale supérieure des techniques avancées associée à l’École polytechnique, l’École nationale supérieure des mines de Paris associée à l’Institut Mines-Télécom, l’École nationale supérieure d'arts de Cergy Versailles et l’École nationale supérieure de paysage de Versailles à CY Cergy Paris Université et le Centre international d’études pédagogiques
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Sont également associés à un EPSCP :
 
@@ -10338,7 +10013,6 @@ Il existe 11 IEP (Aix-en-Provence, Lille, Rennes, Bordeaux, Lyon, Strasbourg, Gr
 Les IEP (mis à part ceux de Strasbourg, de Cergy-Pontoise et de Paris-XII qui possèdent le statut d'école interne à une université) sont des établissements publics d’enseignement supérieur à caractère administratif, bénéficiant de la sauf l’IEP de Paris qui a le statut de grand établissement et qui présente la particularité d’être géré administrativement et financièrement par la Fondation nationale des sciences politiques (FNSP) conformément à l’article L. 758-1 du code de l’éducation.
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 367 -->
 
 Les IEP ont pour objet de former des cadres supérieurs des secteurs public, parapublic et privé. Ils dispensent une formation pluridisciplinaire de haut niveau, souvent qualifiée de formation « Sciences po », centrée sur l’analyse du monde contemporain (droit, économie, gestion, histoire, sciences politiques, langues vivantes).
 
@@ -10367,7 +10041,6 @@ Campus France (créé par la loi n° 2010-873 du 27 juillet 2010 relative à l'a
 Cet établissement public national de coopération à caractère administratif, placé sous la tutelle conjointe des ministres chargés de l’enseignement supérieur et de la recherche, rassemble les établissements d’enseignement supérieur et les organismes de recherche, publics et privés, qui regroupent tout ou partie de leurs activités et de leurs moyens sur le campus de sciences humaines et sociales dénommé Campus Condorcet. L’établissement a pour mission d’assurer la réalisation et le fonctionnement de ce campus. À cette fin, il coordonne la programmation et la réalisation du campus. Il réalise des acquisitions et opérations foncières et immobilières. Il assure pour le compte de l'État, dans le respect des règles de la commande publique, la conception et la réalisation de constructions et d'équipements nécessaires à l'exercice de ses missions. Il assure l'exploitation, la gestion, la promotion et la valorisation du Campus Condorcet. À cet égard, il peut se voir confier la maîtrise d’ouvrage, il gère une bibliothèque consacrée aux sciences humaines et sociales et il accueille des unités de recherche et des
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Il est régi par les articles L. 345-1 à L. 345-7 du code de la recherche et s’agissant de son organisation et de son fonctionnement par le décret n° 2017-1831 du 28 décembre 2017 modifié.
 
@@ -10400,7 +10073,6 @@ La qualification d’EESPIG est accordée ou renouvelée par arrêté du ministr
 Un contrat quinquennal est conclu entre l’État (MESR) et chacun des établissements qualifiés d’EESPIG. Ce contrat définit les conditions dans lesquelles l'établissement exerce les missions du service public de l'enseignement supérieur (art. L. 732-2). Les contrats des EESPIG se déclinent en 3 à 5 axes stratégiques, qui regroupent une dizaine d’objectifs et une quinzaine d’indicateurs. Les crédits qui y sont inscrits sont destinés à accompagner les établissements privés dans la démarche de contractualisation.
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 369 -->
 
 #### 2.2 Les établissements d’enseignement supérieur dits libres
 
@@ -10427,7 +10099,6 @@ Ces établissements ont une vocation plus professionnelle. En grande majorité, 
 La nomination du directeur et du personnel enseignant est soumise à l’agrément du recteur de région académique. En application des dispositions de l’article L. 718-16 du code de l’éducation, un établissement d’enseignement supérieur privé peut être associé à un EPSCP, par décret, sur sa demande et sur proposition de l’établissement auquel cette association est demandée, après avis du CNESER. Dans ce cas, les établissements privés conservent leur personnalité morale et leur autonomie financière mais partagent des objectifs de formation, de recherche, de vie de campus, de services aux étudiants, etc. Sont concernés par le statut d’établissement d’enseignement supérieur privé associé :
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 - l’école spéciale des travaux publics du bâtiment et de l'industrie (ESTP) associée à l’Université Paris-Est par le décret n° 2016-1111 du 11 août 2016 et à l'université de Reims par le décret n° 2017-1832 du 29 décembre
 
@@ -10506,7 +10177,6 @@ Pour l’Université Côte d’Azur – décret n° 2019-785 du 25 juillet 2019 
 - l'École supérieure de réalisation audiovisuelle de Nice (ESRA) – Établissement associé. Pour l’Université
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 371 -->
 
 - l’École supérieure d'ingénieurs en électronique et électrotechnique de Paris (ESIEE Paris)
 
@@ -10553,7 +10223,6 @@ Les COmuE sont une catégorie d’EPSCP assurant la coordination territoriale de
 - Université de Bourgogne Franche-Comté ;
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 - HESAM Université ;
 
@@ -10598,7 +10267,6 @@ Paris Val de Seine et l’INED ;
 Poitiers, le CNED, l’Institut des hautes études, de l’éducation et de la formation, l’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement, l’IEP de Paris, au titre de son campus de
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 373 -->
 
 - La convention de coordination territoriale UniR regroupant les universités rennaises, l’INSA, l’ENSCR, l’IEP l’ENS de Rennes et l’EHES a été fondue dans l’Université de Rennes.
 
@@ -10637,7 +10305,6 @@ L’établissement expérimental bénéficie des responsabilités et compétence
 - Université Gustave Eiffel - décret n° 2019-1360 du 13 décembre 2019 (tutelle des ministres chargés de l'enseignement supérieur, du développement durable, de la recherche et de la culture) ;
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 - Université de Lille – décret n° 2021-1206 du 20 septembre 2021 ;
 
@@ -10674,7 +10341,6 @@ Conformément au deuxième alinéa du XIII de l’article L. 612-3 du code de l�
 La mise en place de nouveaux programmes de lycée à compter de la rentrée 2019 et d’un nouveau baccalauréat à compter de la session 2021 a nécessité l’adaptation des CPGE des filières scientifiques, économiques et commerciales et technologiques. La première phase du chantier s’est concentrée sur les classes préparatoires recrutant jusqu’à par la disparition des séries de la voie générale du lycée : les CPGE des filières scientifique et économique. Cette phase a conduit à la publication de quatre arrêtés du 5 janvier 2021 modifiant les éléments structurels (voies, options, grilles horaires) définis pour les classes préparatoires de ces deux filières. Ainsi, les principales modifications entrant en vigueur à la rentrée scolaire 2021 consistent en la création de la voie informatique (MP2I), par la reconversion de MPSI existantes, et la fusion des deux voies de la filière économique et commerciale, ECS (option scientifique) et ECE (option économique), en une voie « économique et commerciale générale » (ECG). Cette réforme s’est poursuivie à la rentrée scolaire 2022 pour les classes de seconde année et notamment la mise en place de la voie « mathématiques, physique et informatique » (MPI).
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 375 -->
 
 Par ailleurs, il a été procédé à la réécriture des programmes des CPGE de ces deux filières, en conformité avec les nouveaux programmes du lycée et les nouveaux principes des parcours Terminale-CPGE. Les programmes de première année sont entrés en vigueur à compter de la rentrée de l’année scolaire 2021-2022 et ceux de seconde année s’appliqueront à compter de la rentrée de l’année scolaire 2022-2023.
 
@@ -10699,7 +10365,6 @@ La loi n° 2018-166 du 8 mars 2018 relative à l'orientation et à la réussite 
 À compter de la rentrée 2018, un nouveau dispositif appelé « classe passerelle » a été mis en place pour l'accès aux d'admission en STS, bien qu'ils aient reçu en terminale un avis favorable du conseil de classe ou du chef d'établissement. À titre exceptionnel, les bacheliers technologiques peuvent aussi en bénéficier. D'une durée d'une année scolaire au plus selon la situation de chaque bachelier bénéficiaire, cette classe les prépare à l'entrée en STS en consolidant leurs acquis en fonction des attendus des différentes spécialités de STS correspondant à leur projet de poursuite d'études et d'insertion professionnelle (enseignements généraux et professionnels, périodes de stage en entreprise, accompagnement). Les étudiants qui y sont inscrits peuvent selon leur progression intégrer, dès le premier trimestre, une STS. Les bacheliers qui sont accueillis dans ces classes passerelles bénéficient par ailleurs d’une admission de droit dans une section de techniciens supérieurs si, sur proposition de l’équipe pédagogique, l’avis du chef de l’établissement où cette formation a été suivie est favorable. Pour l’année scolaire 2021-2022, les classes passerelles ont été ouvertes pour accueillir 980 élèves. À la rentrée 2022, 59 classes passerelles ont été ouvertes.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 ##### La carte des formations
 
@@ -10730,7 +10395,6 @@ Les contenus pédagogiques du BTS sont arrêtés par le ministre chargé de l’
 La délivrance du DUT et du BTS répond à des modalités de certification différentes. Le DUT est délivré au nom de l’État par le président de l’université à laquelle appartient l’IUT sur proposition du jury contrôle continu. Les modalités de contrôle de ces connaissances et aptitudes sont notamment déterminées par l’arrêté du
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 377 -->
 
 3 août 2005 modifié relatif au diplôme universitaire de technologie dans l’Espace européen de l’enseignement supérieur qui définit le contenu de ce diplôme.
 
@@ -10759,7 +10423,6 @@ Au-delà de leurs points communs et bien qu’une certaine concurrence puisse pa
 Le diplôme universitaire de technologie a été abrogé au profit de la licence professionnelle « bachelor universitaire
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 2022 et des cursus spéciaux (sportifs de haut niveau, semestres décalés) seront diplômés jusqu’en juin 2023.
 
@@ -10790,7 +10453,6 @@ pour préparer un BUT était de 61 400, soit une baisse de - 5,7 % par rapport a
 2020-2021. La création de la LP-BUT, avec la mise en place de quotas plus élevés pour les séries technologiques, conduit à une hausse de + 6,6 points en un an de la part des bacheliers technologiques (bacheliers de la session 2021 ou non) entrant en IUT. En contrepartie, la part des bacheliers généraux parmi les nouveaux entrants en IUT diminue de - 6,6 points en un an, tout en restant prépondérante à 57 %. Les bacheliers professionnels sont toujours aussi peu nombreux à entrer en IUT (moins de 2 %).
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 379 -->
 
 ### Ministère des sports et des jeux olympiques et paralympiques
 
@@ -10822,7 +10484,6 @@ Le Code du sport identifie explicitement les établissements publics de formatio
 Déploiement de la formation : Une feuille de route structurante pour améliorer l’emploi dans le sport, dans un cadre général d’augmentation du nombre de stagiaires formés par les EPF : Les établissements publics de formation du ministère, sont, comme tous les organismes de formation du champ, confrontés aux orientations de la loi sur la liberté de choisir son avenir professionnel (LCAP) de 2018, visant à faciliter l’accès à de nouvelles compétences, à apporter plus de lisibilité et de transparence dans l’offre de formation actuelle. Le nombre d’éducateurs sportifs formés reste relativement stable pour les CREPS avec un volume global de 17 295 diplômés.  On notera une augmentation importante du nombre de diplômés pour l’École nationale des sports de montagne (ENSM) qui s’explique notamment par l’attrait croissant des sports de nature. Dans ce cadre plus global, une feuille de route avait été élaborée en 2021 entre la direction des sports, le cabinet de la ministre chargée des sports et l’Inspection générale de l’éducation, du sport et de la recherche (IGÉSR), afin de décliner les attendus dans le périmètre des diplômes d’État jeunesse et sports. Deux axes de travail ont ainsi été définis : 1. Rationaliser et rendre plus lisible l’offre de certification jeunesse et sports afin de favoriser l’orientation et les
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 \2. Intégrer les blocs de compétences au sein des diplômes jeunesse et sports et revoir leur architecture pour améliorer la transversalité et l’accès à la formation et à l’emploi des futurs professionnels. Ces deux sujets nourrissent au quotidien non seulement l’accompagnement des EPF par la direction des sports comme les perspectives d’évolution des pratiques pédagogiques en établissement. Une nouvelle feuille de route interministérielle visant au développement de l’emploi et de l’insertion par et dans le sport a été signée le 7 novembre 2022 par les ministres du Travail, du plein emploi et de l’insertion, du Sports et des jeux olympiques et paralympiques et de l’Enseignement et de la formation professionnels. Ce cadre de travail renouvelé autour de 5 axes vise à :
 
@@ -10847,12 +10508,10 @@ Déploiement de la formation : Une feuille de route structurante pour améliorer
 - du vol libre, à l'exception de l'activité de cerf-volant acrobatique et de combat. Par ailleurs, les stages de recyclage en EPF continuent d’augmenter en raison de la généralisation de l’introduction de ces exigences dans les diplômes permettant d’encadrer des activités physiques ou sportives en environnement spécifique (à risque). En effet, l’autorisation d’exercer une activité professionnelle rémunérée est soumise, pour les titulaires de certains diplômes du sport (alpinisme, escalade, natation, etc.) au suivi d’un stage de recyclage selon une périodicité fixée par les textes. Une mobilisation en faveur des métiers en tension en particulier dans la filière aquatique : Des états généraux de la filière aquatique se sont tenu en février 2023 avec l’ensemble des acteurs du champ (fédérations, organisations professionnelles, EPF et collectivités), notamment pour renforcer l’attractivité la profession de maître- nageur- sauveteur (MNS). Les suites de cette mobilisation impliquent des campagnes de communication pour susciter des vocations nouvelles mais aussi des travaux visant à améliorer les conditions de travail des MNS. Les EPF étant pleinement impliqués dans la formation de ces professionnels, ils ont un rôle prééminent à jouer à la fois dans le cadre des réformes des certifications mais aussi dans l’accompagnement professionnel des stagiaires et des diplômés. La nouvelle filière de formation aux métiers du sport de l’éducation nationale Depuis 2021, une nouvelle filière « sport » se structure sur certains territoires et dessinant les contours de nouveaux partenariats et de nouvelles collaborations entre les services du périmètre jeunesse et sports et ceux de l’éducation nationale. Ainsi, l’unité facultative du secteur sport-UF2S a été mise en place ainsi qu’une mention complémentaire encadrement dans le secteur sportif- MCE2S. L’UF2S a été élargie à de nouveaux baccalauréats professionnels et technologiques. L’enjeu actuel consiste à renforcer des collaborations pertinentes entre services en fonction des moyens, mais aussi d’être attentifs au suivi des parcours professionnels des jeunes concernés, grâce à un ciblage des métiers carencés. Analyse des données
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 381 -->
 
 -25 956 stagiaires ont fréquenté les établissements publics de formation : 13 274 ont suivi des formations relevant des diplômes d’État (BPJEPS, DEJEPS, DESJEPS, Diplômes de la montagne, Unités Complémentaires). Les autres 12 682 stagiaires s’inscrivent dans des formations relevant du recyclage, de la formation continue, des pré- qualifications, du secourisme ; - La répartition en termes de genre reste la même depuis des années : féminin : 7 982 stagiaires soit 31 % / masculin : 17 761 soit 69 % des effectifs ; - Le volume annuel d’heures – stagiaires pour les 25 956 est de 5 757 296, soit une moyenne de 221,80 par stagiaire dont 80 % en diplômes d’État ; - Sur les 2 206 sessions de formation organisées par les établissements, 600 relèvent de la filière JEPS (diplômes d’État) ; - Les formations en environnement spécifique regroupent quant à elles 7 107 stagiaires (pour un total de 963 122 heures). - Les stagiaires des diplômes de la montagne sont toujours aussi nombreux, soit 5 444. - D’un point de vue géographique, 17 067 stagiaires (65 %) viennent de la région d’origine, contre 7 939 stagiaires d’une autre région (30 %), sans oublier les 950 stagiaires (5 %) dont l’origine n’est pas connue.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- tableau id=p382-t123 pages=382 -->
 - **Titre** : Enquête annuelle sur l'activité des établissements Formations aux diplômes de tous niveaux du ministère des Sports et des jeux olympiques et paralympiques, se déroulant dans les établissements en 2022
@@ -10875,7 +10534,6 @@ Déploiement de la formation : Une feuille de route structurante pour améliorer
 De nombreux chantiers prioritaires sont engagés. Le feuille de route des métiers du sport donne un cadre structurant aux politiques portées. Un Grenelle des métiers du sport qui s’est tenu en juillet 2023 associant autour du MSJOP, les ministères du Travail, du plein emploi et de l’insertion, de l’Enseignement supérieur et de la recherche et de l’Enseignement et de la formation professionnels ainsi que les branches professionnelles a permis de donner un dynamique de travail collective au service de l’attractivité des métiers du sport et de la qualité des formations dans le champ. La dimension emploi et insertion par et dans le sport prend une dimension supplémentaire dans le travail sur la formation. Une coopération renforcée avec le ministère du Travail, du plein emploi et de l’insertion doit permettre de poursuivre ces efforts au services des diplômes du champ du sport. La question de l’hybridation des formations est plus que jamais d’actualité, avec la nécessaire montée en compétence de l’ensemble des formateurs, ainsi que l’outillage des établissements.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 383 -->
 
 ### Ministère de la santé et de la prévention
 
@@ -10894,7 +10552,6 @@ Le projet UniR déployé via un plan d'actions communes a évolué en 2022 pour 
 Concernant les filières de fonction publique, l’année 2022 a été marquée par l’introduction de la réforme de la haute fonction publique dans les cursus des élèves fonctionnaires. Si durant quatre semaines les nouveaux élèves fonctionnaires suivent un programme d’enseignements spécifique à chaque filière ainsi que le séminaire commun commun aux 14 écoles du service public dans leur formation initiale. Suivant la préfiguration de l’Institut national du service public, des modules de formation constitutifs de ce tronc commun sur des sujets tels que les valeurs de la République et les principes du service public, la transition écologique ou encore les inégalités et la pauvreté, sont dispensés auprès de toutes les nouvelles promotions. Par l’insertion de ces thématiques de travail dès l’entrée en formation de ses élèves fonctionnaires, l’EHESP entend contribuer au développement d’une culture commune en faveur d’une action publique efficiente. Un premier bilan de ce tronc commun a pu être réalisé pour mettre en œuvre certaines adaptations dans les cursus des futures promotions. Concernant les formations universitaires, après en avoir obtenu la co-accréditation (avec des partenaires rennais) par le MESR, l’EHESP a élargi sa palette de mentions de masters proposées au public étudiant à compter de la rentrée universitaire 2022-23 : santé publique, administration de la santé, droit de la santé, politiques publiques, villes et environnements urbains, sciences de l’eau. Dans le cadre de cette offre de formation renouvelée, le dispositif d’alternance, via l’apprentissage, est monté en puissance. La formation continue qu’offre l’École a retrouvé un niveau d’activité important en 2022, avec notamment la création de plusieurs diplômes d’établissement et en intégrant des modalités de formation et d’apprentissage innovantes. Par ailleurs, en partenariat avec d’autres structures, l’EHESP a été lauréate avec le projet DINUSA « Programme de formation des dirigeants au numérique en santé » de l’Appel à Manifestation d’Intérêt national « compétences et métiers d’avenir » afin d’accompagner le virage numérique dans les territoires et les organisations de santé.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 #### Une dynamique confirmée en recherche
 
@@ -10909,7 +10566,6 @@ Aboutissement d’un important travail fortement mobilisateur des équipes en in
 L’EHESP a obtenu le renouvellement de l’accréditation internationale du Master of Public health et de l’institution dans son ensemble par l’Agence européenne d’accréditation de la formation en santé publique (APHEA) pour la période 2021- 2026. La pluridisciplinarité et la richesse des enseignements de l’École ont été saluées à l’occasion de l’audit.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 385 -->
 
 #### Renforcement des partenariats locaux et nationaux
 
@@ -10922,7 +10578,6 @@ Suite à la pandémie mondiale de Covid-19, la direction de l’École a souhait
 − Axe 1 : Former les dirigeants, managers et cadres des établissements de santé et produire les connaissances nécessaires aux transformations du système de santé et de ses services − Axe 2 : Transmettre et produire les connaissances nécessaires à la conception, la mise en œuvre et l’évaluation des politiques publiques notamment dans les champs sanitaire et social − Axe 3 : Construire une signature « santé publique » à visibilité internationale pour le site académique rennais. − Axe 4 : Adapter la gouvernance et les moyens aux enjeux, piloter la mise en œuvre pour assurer ses missions Après consultation des instances et remise du rapport de la mission IGAS-IGESR d’accompagnement à son élaboration, l’objectif est de le faire valider par le conseil d’administration de l’EHESP à la fin d’année 2023. S’en suivra en 2024 la définition collective et participative du projet stratégique de l’établissement pour la même période 2024-2027
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 ### Ministère de l’Europe et des affaires étrangères
 
@@ -10973,7 +10628,6 @@ Premier ministre, en l’adaptant au contexte actuel (impact des guerres et des 
 performance et l’attractivité scientifique de la France (séjour de recherche, rayonnement international des les classements internationaux) ;
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 387 -->
 
 -L’inscription de la diplomatie universitaire et scientifique dans le cadre de la feuille de route de l’influence
 
@@ -11040,7 +10694,6 @@ o L’Université franco-allemande (UFA) (3,4 M€ programmés en 2023), qui ras
 mobilités étudiantes. La participation du MEAE au budget de l’UFA s’élève depuis 2017 à 3,4 M€.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 nationalité française et, dans certains cas, à des étudiants d’autres États membres de l’UE d’obtenir une aide du MEAE afin d’étudier au Collège d’Europe, institution de formation spécialisée dans les études européennes ;
 
@@ -11105,7 +10758,6 @@ la gestion des autorisations de près de 120 campagnes annuelles dans le monde ;
 pour les pôles et l’Institut polaire français Paul-Émile Victor (IPEV).
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 389 -->
 
 ### Ministère de l’intérieur et des outre-mer
 
@@ -11132,7 +10784,6 @@ Les liens entre l’ENSP et les partenaires institutionnels sont nombreux :
 -L’ENSP a été nommée référent national de la formation des cadres de la sécurité privée en 2018. À ce incivilités, des conflits et des crises avec pour objectif de protéger les édiles face à la recrudescence des menaces et atteintes auxquelles ils sont exposés ; - Elle est membre du réseau des écoles de service public (RESP) et organise des sessions inter-écoles ; - L’établissement administre un master 2 avec l’Université Lyon III Jean Moulin au profit des élèves commissaires et une licence professionnelle avec Paris II, Panthéon Assas, en faveur des élèves officiers. Depuis 2004, elle assure annuellement la formation dans la police nationale d’une quinzaine d’élèves polytechniciens au titre de la formation humaine de l’école polytechnique. Cette formation présidant à l’envoi des élèves de X en stages en services de police ; - Depuis 2016, la formation pour le ministère de l’intérieur des référents sûreté incombe à l’ENSP. Plus de 1 300 référents sûreté (publics et parapublics) ont ainsi été formés depuis cette date.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 À l’international, l’ENSP est partenaire d’agences européennes (CEPOL et FRONTEX). Enfin, elle forme, en cycle long ou court, des cadres de police étrangers issus des cinq continents (+1 500 depuis 1956) à raison de quinze élèves CPE par site et par an (régime de l’internat pendant 10 mois). Les élèves sont choisis en coordination avec la direction de la coopération internationale de sécurité (DCIS). Cette formation est reconnue au niveau international pour sa qualité et son exigence.
 
@@ -11157,7 +10808,6 @@ La formation initiale doit permettre l’apprentissage des compétences nécessa
 Dans le cadre de la formation continue des officiers et des commissaires, l’ENSP assure les formations statutaires, en œuvre de ces stages présente donc une sensibilité toute particulière. L’ENSP doit également continuer à mettre en place des stages obligatoires lors d’un détachement sur un emploi et lors d’une mobilité fonctionnelle pour les commissaires de police. La formation continue reste un dispositif déterminant pour développer l’ascenseur social interne qui concerne l’ensemble des personnels selon un plan annuel de formation
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 391 -->
 
 1.2 Gérer l’augmentation massive du recrutement des officiers de police (70 en 2019, 300 en 2020 – 200 en janvier et 100 en septembre-, 350 en 2021, 400 à partir de 2022, 449 en 2023 et 460 attendus en 2024).
 
@@ -11188,7 +10838,6 @@ comportements agressifs, auxquels sont particulièrement exposés ces premiers m
 -Développer en formation initiale et continue des officiers et commissaires de police, les thématiques innovantes comme l’Intelligence artificielle et l’aide à la décision engagée en 2022 et accompagner la sensibilisation à la science dans le cadre du tronc commun de la haute fonction publique. - Diversifier les actions de la Chaire de sécurité globale, tant dans les thématiques d’intérêt commun public et privé comme par exemple la cyber sécurité, que dans les modalités de sensibilisation et de partage des
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 -Poursuivre l’élargissement de son périmètre de recherche (historiquement centré sur les sciences
 
@@ -11211,7 +10860,6 @@ Grande école militaire et de service public, créée en 1918, l’EOGN assure l
 Le plan « Gouvernance II des Officiers » a initié une réforme de l’ingénierie de formation pour répondre aux besoins opérationnels et optimiser les temps de commandement. Dans le même temps, un schéma immobilier (2018-2022) a été finalisé pour moderniser les infrastructures et accroître les capacités pédagogiques et d’accueil liées à l’augmentation des effectifs, ainsi qu’un schéma de réalisation dit « EOGN 2030 ».
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 393 -->
 
 #### I. La politique d’enseignement supérieur au sein de l’EOGN
 
@@ -11238,7 +10886,6 @@ Seule école de sécurité intérieure et militaire associée au dispositif, l�
 École de l’INSP, l’EOGN est aussi insérée au réseau des écoles de service public (RESP). Elle est en outre membre de la conférence des grandes écoles (CGE). Elle a adapté en permanence sa pédagogie en s’inspirant des méthodes d’ingénierie pédagogique les plus récentes.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Depuis 2018, la qualité et l’évaluation de la formation est une priorité pour l’EOGN afin de faire évoluer l’outil de formation dans une démarche d’amélioration continue. Ainsi, des évaluations de la formation sont réalisées « à chaud » (Limesurvey) et « à froid » (évaluation opérationnelle de la formation) et un effort important est porté sur la montée en compétence de l’équipe pédagogique et enseignante. Le département de l’ingénierie de la formation numérique a démontré toute son importance ayant irrigué toutes les formations en hybridation et mis en œuvre en 2021 le « campus de l’officier » : outil numérique mis à disposition de tous les officiers de la gendarmerie (dont les élèves) de l’ensemble des cours (MOOC, EAD, vidéos, etc.), classés et mis à jour constamment, disponibles via intranet et internet, sur la plateforme GendForm, ce qui permet une constance de formation dans les unités avec des outils modernes à disposition de chaque officier en charge du maintien en connaissances opérationnelle, juridique, déontologique et technique des gendarmes.
 
@@ -11261,7 +10908,6 @@ Par ailleurs, des officiers professeurs de l'EOGN dispensent des cours au profit
 L’EOGN est une école de l’INSP et déploie, à ce titre, les modules de formation de la haute fonction publique et les stages pratiques au sein de ce réseau. En 2023 elle a réitéré les « Entretiens de l’EOGN » dont la première édition avait eu lieu en 2022. Dans un partenariat avec le Fondation de Royaumont, ces entretiens consistent en une journée d’échange avec de hautes personnalités sur des sujets dimensionnant de société (Anthropologie et Numérique, Autorité et valeurs de la République). Les écoles de l’INSP et les GEM sont invités, créant ainsi un unique moment de réflexion entre hauts futurs cadres de la Nation.
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 395 -->
 
 Avec l’éducation nationale l’EOGN a créé en 2021 les « Matinées Républicaines » : accueil de classes collèges et lycées sous le pilotage de la DASEN 77 aux couleurs mensuelles avec présentation des missions de l’État, de ses institutions dont les institutions militaires et visite du Musée de la gendarmerie. Depuis 2016, l’École organise en son sein des stages de gestion de crise pour les chefs d’établissements scolaires dans le cadre d’une convention cadre.
 
@@ -11296,7 +10942,6 @@ Le second est de préparer ces officiers au commandement opérationnel d'une uni
 Le troisième objectif est de leur donner les connaissances et le niveau de réflexion nécessaires à la tenue d'emplois l’EOGN favorise l’ouverture d’esprit, la rencontre avec les mondes associatifs et privés, la venue de personnalités, grands témoins ou rencontres avec des érudits (Entretiens de l’EOGN par exemple), aux fins de donner les clefs de compréhension de la société qu’ils auront à protéger.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Inauguré en juin 2018, le centre d’entraînement et de simulation au commandement opérationnel (CESCO) a totalement changé son envergure. Il dispense aujourd’hui, dans toutes les formations (initiale, continue, partenariale), des mises en situation opérationnelles par la simulation numérique, complémentaires des stages pratiques sur le terrain. Il a développé le « campus de l’officier », base pédagogique ouverte à tous pour permettre à chacun de mener ses formations selon ses besoins. Il développe en mode « start-up » le « laboratoire de préparation opérationnelle des unités », permettant aux unités de venir s’entraîner, au-delà de leurs formations pratiques, aux situations opérationnelles à venir (gendarmerie départementale et mobile afin de se préparer aux terrains d’actions - référendum en Nouvelle Calédonie, Lutte contre Immigration Irrégulière, grands événements d’ordre public).
 
@@ -11321,7 +10966,6 @@ L'acquisition de connaissances tactiques est au cœur des enseignements et vient
 Le Centre a conçu et anime également un Mooc (Massive open online course : Formation à distance capable de certains partenaires (ex : étudiants en Master de Paris II-Assas), un Mooc relatif à l’intelligence économique (élaboré en partenariat avec l’IAE de Paris-Sorbonne), et prépare actuellement un Mooc sur le management.
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 397 -->
 
 Une expertise destinée à des stagiaires extérieurs à la gendarmerie est également fournie par le CFDG, en France comme à l’étranger, au travers de formations ou de missions d’expertise en organisation ou en pédagogie.
 
@@ -11348,7 +10992,6 @@ Dans le cadre de l’Observatoire National des Sciences et des Technologies de l
 Il contribue à plusieurs projets de recherche nationaux ou internationaux principalement consacrés aux innovations scientifiques et technologiques, au droit, à la sociologie, et qui pourraient avoir une incidence sur le service de la gendarmerie nationale ou un impact dans le concept de sécurité globale.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Enfin, le CREOGN vient de lancer début juillet 2033 la première chaire de recherche de la Gendarmerie. Dénommée « Histoire, Gendarmerie, Sécurité et Territoires » (HiGeSeT), elle est conjointement dirigée par un professeur d’Université de La Sorbonne et un officier supérieur du centre et a pour vocation de nourrir la réflexion de l’Institution sur les cinq piliers qui fondent l’identité du gendarme : la militarité, la territorialité, la légalité, l’adaptabilité et l’humanité. Elle préfigure le lancement prochain d’une seconde chaire « Humanités Numériques » (HumNum) destinée, quant à elle, à animer des thèmes de recherche transverses (alliant sciences exactes et sciences humaines) dans les domaines liés aux nouvelles technologies.
 
@@ -11379,7 +11022,6 @@ Le budget consacré à la formation se répartit, pour l’ENSOSP, entre l’Ét
 Au compte financier, les recettes budgétaires de l’ENSOSP s’élèvent en 2022 à 37,34M€, dont 15% proviennent de l’État (avec 2,71M€ de subvention de fonctionnement et 2,99 M€ pour le remboursement du capital et des intérêts de l’emprunt contracté par l’ENSOSP lors de la délocalisation à Aix-en-Provence; 46% du CNFPT (soit 17,2M€, répartis en 7,2M€ au titre de la cotisation des collectivités territoriales et des établissements publics locaux basée sur 0,9% de leur masse salariale et 10M€ au titre de la surcotisation versée par les SDIS correspondant à 0,86% de leur masse salariale pour la formation des officiers de sapeurs- pompiers), 39% de ressources propres dont 13,97M€ de formations facturées directement et 0,46M€ de recettes européennes fléchées et subventions.
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 399 -->
 
 S’agissant des dépenses (en crédits de paiement) de l’ENSOSP, elles s’élèvent à 28,17M€, correspondant à 16,43M€ de dépenses de personnel (9,17M€ de masse salariale et 7,26M€ pour le remboursement aux employeurs des salaires des officiers de sapeurs-pompiers et des fonctionnaires territoriaux mis à sa disposition), 10,40M€ de dépenses de fonctionnement et 1,34M€ de dépenses d’investissement. Il convient d’ajouter à ce montant les 2,35M€ destinés au remboursement du capital de l’emprunt contracté par l’ENSOSP lors de la délocalisation à Aix-en-Provence.
 
@@ -11428,7 +11070,6 @@ Depuis 2010, l’ENSOSP se positionne de manière proactive afin d’initier l�
 Une ouverture vers l’Amérique latine et en particulier avec la Colombie est également engagée depuis 2018
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Un ouvrage sur la gestion opérationnelle et commandement en espagnol a été conçu en partenariat avec l’association des officiers espagnols et l’Ecole nationale de protection civile de Madrid afin de faciliter l’adhésion des différentes régions à cet outil opérationnel.
 
@@ -11459,7 +11100,6 @@ Le CERISC présente la particularité de fonctionner à partir de l’animation 
 En appui des formations dispensées par l’école, le CERISC a également pour objectif l’enseignement par la recherche dans le cadre de la direction d’études et de mémoires produits par les officiers en formation supérieure.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 401 -->
 
 En 2022, quatre bourses doctorales en droit public, sciences économiques, psychologie sociale et science de l’information et de la communication ont été financées par l’ENSOSP pour un coût de 120 000 €. Une thèse financée par l’ENSOSP (2018-2021) en sciences de gestion a été soutenue avec succès le 5 décembre 2022.
 
@@ -11470,7 +11110,6 @@ Toutes ces mesures démontrent la volonté de l’ENSOSP de valoriser les format
 Les enjeux de la recherche dans le champ de la sécurité civile et plus largement de la protection civile concernent l’amélioration de la formation et de la protection des acteurs du secours tant sur le plan national qu’européen et international. À ce titre, un rapprochement entre le Centre d’études et de recherche interdisciplinaire sur la sécurité civile (CERISC) de l’ENSOSP et le Centre d’essai et de recherche de l’Entente (CEREN) pourrait être envisagé.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 ### Ministère de la justice
 
@@ -11501,7 +11140,6 @@ L’ENM, établissement public administratif de l’État, est placée sous la t
 Depuis 2015, les effectifs des promotions en formation initiale ont été considérablement accrus. D’abord, dans le cadre du plan de lutte contre le terrorisme et la radicalisation, puis en raison de la volonté gouvernementale de renforcer les effectifs des juridictions caractérisée par des vacances de postes. La loi de programmation pour la Justice adoptée en 2019 en est l’illustration. L’ENM accueille chaque année quatre promotions différentes en formation initiale : une promotion d’auditeurs de justice (lauréats des trois concours d’accès à l’ENM, et candidats admis à l’intégration directe de la promotion d’auditeurs de justice), une promotion de stagiaires issus des concours complémentaires et deux promotions de candidats à l’intégration directe recrutés sur dossier par la commission d’avancement (article 22 et 23 du statut de la magistrature). Pour ces promotions de candidats à l’intégration directe, leur formation a été réformée par un décret du 9 mai 2017. Elle prévoit désormais, outre un stage juridictionnel probatoire de six mois, une formation à l’ENM d’un mois. Ces
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 403 -->
 
 Les différents concours d’accès à l’ENM ont été adaptés pour contrôler l’étendue des connaissances des candidats, mais aussi vérifier leurs qualités et compétences personnelles nécessaires à l’exercice des fonctions de magistrat. La diversité du recrutement est effective, grâce à une composition rénovée du jury et au développement couronné de succès de cinq classes préparatoires intégrées désormais dénommées Classes Prépa Talents (Bordeaux, Douai, Paris, auxquelles se sont ajoutées Orléans et Lyon en 2021) comportant au total 85 places. Une nouvelle classe Prépa Talents ouvrira à Besançon à partir d’octobre 2023. En 2016, huit élèves de ces classes égalité des chances ont réussi le concours de l’ENM, outre huit élèves issus des classes préparatoires des années précédentes. En 2017, 11 élèves des trois CPI ont été reçus au concours 2017 (promotion 2018) et huit anciens élèves issus des CPI des années précédentes. En 2018, le taux de réussite était encore en augmentation puisque 13 élèves ont été admis au 1er concours outre, huit élèves des deux promotions précédentes soit un total de 21 élèves reçus. En 2019, on constate une légère baisse puisque cinq élèves ont été admis au 1er concours, outre trois élèves des promotions CPI précédentes. 2020 s’inscrit dans cette diminution du niveau de réussite des élèves des trois classes préparatoires égalité des chances puisque six élèves ont été admis, outre quatre autres issus de la promotion précédente. En 2022, ce sont 11 élèves qui ont été admis au 1er concours et ont rejoint la promotion 2023. L’ENM s’est également engagée dans un dispositif de cordées de la réussite en partenariat avec l’université de Bordeaux, l’école des avocats de Bordeaux, ainsi que l’école du notariat. Sur l’année 2022, ce sont neuf établissements du secondaire, tous situés en zone rurale au profit de près de 300 élèves (environ une moitié de collégiens, l’autre de lycéens), parmi eux près de 35 boursiers du secondaire. Près de 45 étudiants, élèves de classes prépa talents, élèves avocats, auditeurs de justice, ont pris part à cette démarche dédiée à l’orientation des collégiens et lycéens. Il s’agit aussi de leur permettre d’envisager des parcours menant aux métiers du droit. Ces dernières années, les effectifs de ces promotions étaient les suivantes :
 
@@ -11526,7 +11164,6 @@ Les différents concours d’accès à l’ENM ont été adaptés pour contrôle
 -une promotion 2017 de stagiaires du concours complémentaire de 83 personnes. Recrutés en 2016, leur prise de fonction est effective depuis le 18 septembre 2017 ;
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 de fonction est effective depuis le 17 septembre 2018 ;
 
@@ -11561,7 +11198,6 @@ de fonction est effective depuis le 17 septembre 2018 ;
 L’ENM a réalisé la réforme engagée depuis janvier 2009, visant à maintenir le niveau d’excellence de la formation tout en l’adaptant aux besoins exprimés par le ministère depuis 2012 notamment en termes de niveau quantitatif de recrutement Articulée autour des compétences fondamentales du magistrat et pensée de manière globale, cette réforme a permis de mettre en cohérence le recrutement et la formation initiale. Cette dernière est ainsi destinée à valoriser les compétences et les qualités des élèves-magistrats tout en les confrontant aux autres systèmes judiciaires, notamment européens (stages dans des institutions judiciaires et européennes). La pédagogie dispensée en formation initiale est une pédagogie active qui se modernise sans cesse puisqu’avant même l’impact de la pandémie de Covid-19, l’e-formation s’intégrait déjà aux programmes. Désormais elle fait partie intégrante de la formation initiale des futurs magistrats. De même, le recours au coaching a été initié pour accompagner des élèves présentant des difficultés. Ce dispositif a été étendu à l’ensemble des élèves d’une même promotion. Enfin, l’approche par compétence se renforce avec la mise en œuvre d’un référentiel de compétences permettant aux élèves magistrats de mieux se repérer dans l’acquisition des savoir-être et savoir-faire du magistrat. Conçue comme une formation en alternance entre période de stage et période d’étude, la formation initiale poursuit une logique transversale d’acquisition des compétences (éthique et déontologie, culture institutionnelle, entretien judiciaire et communication, administration de la justice) permettant d’allier des savoir-faire à des savoir-être. La seconde période, après le choix des postes, est davantage centrée sur la préparation aux premières fonctions. La formation initiale met également l’accent sur l’ouverture aux autres univers professionnels en favorisant les échanges inter-école avec le RESP, en concluant des conventions avec les écoles du barreau et en organisant de nombreux stages autres que juridictionnels : stage de trois mois en cabinet d’avocat, stage à l’étranger, stage extérieur en administration, en entreprise, dans les médias, au sein du secteur médical et du secteur associatif, stages partenaires dans les services d’enquêtes, en prison, auprès d’un huissier commissaire de justice etc. Au total ce sont plus de 11 stages qui sont organisés durant la formation des auditeurs de justice. L’année 2022 aura été marquée, pour la promotion des auditeurs de justice, par la mise en œuvre du tronc commun haute fonction publique. Cette formation commune aux écoles de la haute fonction publique se répartit en deux blocs. Le premier, à 90 % distanciel de l’ordre de 80 heures s’articule autour de cinq thématiques : « valeurs de la République », « transition écologique », « transition numérique », « rapports à la science » et « inégalités, pauvreté ». Le second bloc est constitué d’une activité nommée projet collectif. Elle consiste en un travail collectif réalisé par
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 405 -->
 
 #### 2. Autres missions assurées par l’ENM : formation continue, formation des publics spécialisés, action internationale
 
@@ -11570,7 +11206,6 @@ Instaurée par le décret du 4 mai 1972, rendue obligatoire en 2008, la place de
 Après avoir formé en 2019 environ 17 600 personnes, dont les 8 000 conseillers prud’hommes issus du renouvellement général de décembre 2017 qui ont achevé leur formation initiale courant 2019, le DFPS a continué à former en 2020 et 2021 un public- cible de 10 000 personnes environ. Si ce nombre est resté stable en 2022, le DFPS formera, en 2023, en incluant les 4 850 conseillers prud’hommes issus du renouvellement de fin 2022, un public-cible de plus de 17 000 professionnels Enfin, la vocation européenne et internationale de l’école se décline dans tous les aspects de la formation (enseignement de langues étrangères, maîtrise de la dimension internationale de la Justice, développement des coopération internationale. Depuis le printemps 2020, le département international de l’ENM a dû adapter l’ensemble de ses activités. Face aux impacts de la crise sanitaire, de nouvelles modalités d’ingénierie pédagogique et de format de délivrance des contenus lors de formations, séminaires, ou expertise technique délivrées dans le cadre de projets d’assistance et de renforcement d’instituts de formation étrangers. Les projets financés par la Commission européenne ont pu être mis en œuvre selon ces nouvelles modalités, et de nouveaux projets ont été présentés pour 2022. L’année 2022 a été marquée par une reprise dynamique de l’activité du département international : l’ENM a ainsi coopéré avec 95 pays et formé, dans le cadre de cette activité, 4 325 magistrats dont 3 810 magistrats étrangers. Tout en maintenant une offre distancielle forte, s’appuyant sur les outils développés pendant la pandémie, le département international a pu reprendre nombre d’activités en présentiel, format très apprécié des bénéficiaires et complémentaire du format distanciel. La stratégie du département international a également été renouvelée par une délibération du Conseil d’administration en novembre 2022, autour d’objectifs pleinement cohérents avec les indicateurs assignés, permettant de donner sens au développement de l’ensemble des projets. Les activités du département international ont ainsi été recentrées autour des finalités suivantes : contribuer à l’émergence d’une communauté internationale partageant des valeurs fondamentales en particulier au sein de l’UE, promouvoir les standards internationaux en matière de formation judiciaire, enrichir la recherche ainsi que les formations dispensées par l’ENM.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 #### L’école nationale des greffes (ENG)
 
@@ -11599,7 +11234,6 @@ Ces enseignements portent tant sur la formation statutaire (1) que sur la format
 #### 1. La formation statutaire :
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 407 -->
 
 #### 1-1 La formation statutaire des greffiers :
 
@@ -11636,7 +11270,6 @@ Un stage extérieur d’une durée maximale de 4 semaines dans une autre adminis
 À la fin de la première partie de formation un entretien noté devant une commission d’évaluation professionnelle est pris en compte pour le classement.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Pour répondre aux enjeux institutionnels et technologiques, l’École nationale des greffes a mis en place une plateforme de formation dématérialisée Moodle afin de permettre aux stagiaires d’avoir accès à des supports pédagogiques complètement dématérialisés et enrichis.
 
@@ -11669,7 +11302,6 @@ Outre l'administration centrale, 187 établissements pénitentiaires et 103 serv
 173 personnes détenues et 14 561 sous placement ou surveillance électronique).
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 409 -->
 
 sur l’ensemble du territoire : établissements pénitentiaires, sièges des directions interrégionales des services pénitentiaires (DISP) mais aussi des structures destinées à l’insertion et à la probation (SPIP) et à la formation des personnels (École nationale de l’administration pénitentiaire).
 
@@ -11704,7 +11336,6 @@ Les équipes pédagogiques sont constituées par domaine d’enseignement et se 
 - le département « droit et service public » est chargé des enseignements juridiques, des normes européennes et internationales, des systèmes pénitentiaires comparés et des droits de l’Homme ;
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 - le département « sécurité » est chargé des enseignements et des pratiques professionnelles dans les domaines de la sécurité ;
 
@@ -11743,7 +11374,6 @@ Le plafond d’emplois de l’école est maintenu à 267 ETPT en LFI 2023. Toute
 La formation continue est principalement assurée dans les directions interrégionales des services pénitentiaires, lesquelles développent des partenariats dans le domaine de l’enseignement supérieur. En 2022, les dépenses pédagogiques de formation s’élèvent à 4 430 057 € avec 406 076,25 € issus du titre 2 et 4 097 990 € issus du titre 3.
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 411 -->
 
 #### 2. La formation dispensée aux personnes détenues pour l’enseignement secondaire et supérieur
 
@@ -11774,7 +11404,6 @@ Une évaluation du niveau de lecture du français est systématiquement proposé
 À l’entrée en détention, 54,8 % des personnes détenues sont déclarées sans diplôme, 13,8 % sont détectées comme ayant des difficultés de lecture (avérées ou graves), parmi elles, 6 % ne parlent pas le français ou le parlent de façon rudimentaire. C’est pourquoi, ces personnes constituent le public pris en charge en priorité en enseignement.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 l’objet d’un suivi individualisé renforcé. Il peut leur être proposé des cours de remise à niveau et d’apprentissage de base. Des enseignements permettant de valider des certificats d’aptitude professionnelle (CAP) et des brevets d’études professionnelles (BEP) sont également dispensés dans certains établissements. Les cours dispensés s’articulent avec les remises à niveau sur les compétences de bases utiles à l’insertion et à la professionnalisation.
 
@@ -11807,7 +11436,6 @@ Il faut retenir l’implication forte des responsables locaux de l’enseignemen
 CNAM ou autres organismes) que des services pénitentiaires pouvant prendre en charge financièrement tout ou partie des coûts de formation.
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 413 -->
 
 technicien supérieur - diplôme universitaire de technologie) ou dans un cursus universitaire (licence-master- doctorat), 55 ont obtenu un diplôme complet, 119 un diplôme partiel. Ils représentent 1,7 % de la population pénale scolarisée.
 
@@ -11828,7 +11456,6 @@ Une convention, signée entre le ministre de la justice et la présidente de Ré
 La signature de cette convention s’est accompagnée d’un renforcement des relations avec Régions de France. Sous leur égide, en 2023, un groupe de travail avec des régions a permis la définition d’une procédure unique d’entrée et de sortie de formation professionnelle en détention. Un modèle type de convention de formation professionnelle, permettant de régir les relations entre l’organisme de formation, la personne détenue et l’établissement pénitentiaire pendant la durée d’une formation professionnelle, a également pu être coproduit avec des régions volontaires. Enfin, des travaux conjoints ont débuté, en lien avec la délégation générale à l’emploi et à la formation professionnelle professionnelle à l’outil unique de partage des données entre les acteurs de la formation professionnelle, AGORA.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 En 2022, 11 408 places de formation étaient proposées aux personnes détenues pour 3 710 821 heures de formation.
 
@@ -11861,7 +11488,6 @@ Pour stimuler le lien entre formation professionnelle et travail, une expérimen
 L’ENPJJ qui comporte un site central à Roubaix, neuf pôles territoriaux de formation (PTF) et deux missions Outre-mer rattachées au PTF Île-de-France, est un service à compétence nationale depuis l’arrêté du 3 mai 2017.
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 415 -->
 
 L’ENPJJ propose des formations aux professionnels de la PJJ :
 
@@ -11908,7 +11534,6 @@ Sur le champ informatique et de la bureautique, la DPJJ intègre pleinement cet 
 Ce dernier objectif s’inscrit dans le cadre de l’accompagnement des agents dans l’évolution de leur carrière
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 L’axe de formation « accompagner l’adaptation à l’emploi » s’est enrichi de la prise de poste en CEF déjà opérée depuis 2019 et les formations d’adaptation à l’emploi ont été détaillées.
 
@@ -11955,7 +11580,6 @@ Par ailleurs, une convention a été signée fin 2015 avec l’université Lille
 Ces heures d’enseignement sont complétées par 14 semaines de stage pour les éducateurs PJJ.
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 417 -->
 
 En 2022-2023, une classe « prépa talents du service public » commune aux éducateurs et directeurs des services a été instaurée en lien avec l’université de Lille. Cette préparation aux concours de directeurs et éducateurs est adossée à un diplôme universitaire spécifique à chaque filière.
 
@@ -12008,7 +11632,6 @@ DU de Rennes - Université Rennes 2 - Directrice Pr. Sylvie Tordjmann
 Le DU n’a pas été reconduit en 2023.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 DU de Marseille – Université de la Méditerranée – Directeur Pr. David Da Fonseca
 
@@ -12017,7 +11640,6 @@ Pas de DU depuis 2019.
 Chacun de ces DU a bénéficié d’une forte implication des DIR-PJJ, toutefois les DU qui ne disposent pas d’un personnel dédié pour assurer un encadrement pédagogique et organisationnel constant restent fragiles tant sur le plan du recrutement des participants que sur le bon déroulement de la formation. Par ailleurs, seul le DU de Paris bénéficie d’une inscription au Registre Spécifique de France Compétences permettant l’inscription de participants via leur Compte Personnel de Formation.
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 419 -->
 
 ### Ministère des Outre-Mer
 
@@ -12062,7 +11684,6 @@ En 2022 sur l’ensemble des outre-mer, 11 512 étudiants et lycéens ont été 
 ### Programme 138 – Emploi outre-mer
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 Le maintien et la création d’emplois ainsi que l’amélioration de l’employabilité des populations ultramarines constituent une priorité du Gouvernement dans les outre-mer. Ainsi, à travers le programme 138, le ministère chargé des outre-mer finance des dispositifs ayant pour objectif de fournir des formations dans l’enseignement supérieur aux jeunes ultramarins, parmi lesquels :
 
@@ -12077,7 +11698,6 @@ Le PLF 2024 prévoit l’extension du programme « cadres de Mayotte » aux terr
 Par ailleurs, l’Institut de formation aux carrières administratives, sanitaires et sociales (IFCASS), constitué en groupement d’intérêt public dont le ministère chargé des outre-mer est membre, prépare un public de jeunes ultramarins à des formations qualifiantes ainsi qu’à divers concours administratifs, prioritairement orientés vers les métiers de la santé et de l’accompagnement social. Dans ce cadre, il a pour objet d’assurer en priorité la formation de jeunes originaires d’outremer résidant dans leur département ou territoire d’origine. Il assure également des prestations de formation continue à destination des professionnels du secteur sanitaire et social ainsi que l’accompagnement à la validation des acquis de l’expérience (VAE) pour l’obtention de diplômes de ce secteur dont notamment le diplôme d’État d’auxiliaire de puériculture. Son financement est assuré en partie par une subvention du ministère chargé des outre-mer d’un montant total de 2,4 M€ en AE et en CP en 2022. 2,5 M€ en AE=CP ont été ouverts en LFI 2023.
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 421 -->
 
 <!-- tableau id=p421-t125 pages=421 -->
 - **Titre** : Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exécution 2022 et prévision / LFI 2023
@@ -12112,7 +11732,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 -->
 
 <!-- tableau id=p422-t064 pages=422 -->
 | ANNEXES Missions-Programmes | Exécution 2022 (M€) › AE | Exécution 2022 (M€) › CP | LFI 2023 (M€) › AE | LFI 2023 (M€) › CP | ETPT › 2022 | ETPT › 2023 |
@@ -12154,7 +11773,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 [^6]: [6] ETPT sous plafond opérateurs.
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 423 -->
 
 <!-- tableau id=p423-t106 pages=423 -->
 - **Titre** : Annexe 3 : Récapitulatif par mission des effectifs d’élèves et d’étudiants 2022-2023
@@ -12208,7 +11826,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 [^10]: 10 439 5 711 15 987
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- tableau id=p424-t075 pages=424-425 -->
 | Secteur privé |  | 13 028 | 13 028 |
@@ -12281,10 +11898,8 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 425 -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 -->
 
 <!-- tableau id=p426-t063 pages=426 -->
 |  | ANNEXES | ANNEXES | ANNEXES | ANNEXES |
@@ -12325,7 +11940,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 427 -->
 
 <!-- tableau id=p427-t075 pages=427-428 -->
 |  |  |  |
@@ -12392,10 +12006,8 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures 429 -->
 
 <!-- tableau id=p429-t063 pages=429 -->
 | ANNEXES | ANNEXES | ANNEXES |
@@ -12444,7 +12056,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- tableau id=p430-t154 pages=430 -->
 | Autres écoles |  |  |  |
@@ -12479,7 +12090,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 431 -->
 
 <!-- tableau id=p431-t075 pages=431 -->
 |  |  |  |  |  |
@@ -12523,7 +12133,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 (*) L'EMPT monte en puissance d'où une augmentation + 80 élèves entre 2021 et 2022. Cette hausse devrait durer plusieurs années. EHESP :445 élèves en formation Fonction Publique et 389 étudiants en formation diplômante École nationale supérieure des officiers de sapeurs-pompiers : formations d’intégration, de professionnalisation et de spécialisation ENS : Les effectifs des établissements pluridisciplinaires ont été ventilés dans les disciplines suivies
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- tableau id=p432-t126 pages=432 -->
 - **Titre** : Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les politiques nationales de recherche et de formations supérieures
@@ -12539,7 +12148,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 433 -->
 
 <!-- tableau id=p433-t078 pages=433 -->
 | École nationale supérieure d'architecture de Lyon École nationale supérieure d'architecture de Marseille École nationale supérieure d'architecture de Montpellier (et La Réunion) École nationale supérieure d'architecture de Nancy École nationale supérieure d'architecture de Nantes École nationale supérieure d'architecture de Normandie École nationale supérieure d'architecture de Paris Belleville École nationale supérieure d'architecture de Paris La Villette École nationale supérieure d'architecture de Paris Malaquais École nationale supérieure d'architecture de Paris Val de Seine École nationale supérieure d'architecture de St Etienne École nationale supérieure d'architecture de Strasbourg École nationale supérieure d'architecture de Toulouse École nationale supérieure d'architecture de la ville & des territoires Paris-Est École nationale supérieure d'architecture de Versailles École nationale supérieure d’architecture et de paysage de Bordeaux École nationale supérieure d’architecture et de paysage de Lille École de Chaillot – Cedhec (située dans l’EPIC Cité architecture et patrimoine) | ENSAL ENSA-M ENSAM ENSA ENSA ENSA ENSAPB ENSAPLV ENSA ENSAPVS ENSASE ENSAS ENSA ENSA ENSAV ENSAP ENSAP CEDHEC | EPA EPA EPA EPA EPA EPA EPA EPA EPA EPA EPA EPA EPA EPA EPA EPA EPA dans un EPIC |
@@ -12553,7 +12161,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 -->
 
 <!-- tableau id=p434-t063 pages=434 -->
 | ANNEXES École supérieure des beaux-arts Nîmes ESBAN EPCC École supérieure d’art et de design d’Orléans ESAD EPCC École supérieure d’art des Pyrénées (Pau, Tarbes) ESAD EPCC École supérieure d’art et de design (Reims) ESAD EPCC École supérieure d’art et de design (Saint-Étienne) ESADSE EPCC École supérieure d’art et de design Toulon Provence Méditerranée ESADTPM EPCC École supérieure d’art et de design (Grenoble, Valence) ESAD-GV EPCC École supérieure d’art et de design (Valenciennes) ESAD EPCC École supérieure d’art Pays Basque (Biarritz, Bayonne) ESAPB EPCC École Média Art Fructidor (Chalon-sur-Saône) EMA EPA local Campus Caribéen des Arts (Fort de France) CCA EPA régional | ANNEXES École supérieure des beaux-arts Nîmes ESBAN EPCC École supérieure d’art et de design d’Orléans ESAD EPCC École supérieure d’art des Pyrénées (Pau, Tarbes) ESAD EPCC École supérieure d’art et de design (Reims) ESAD EPCC École supérieure d’art et de design (Saint-Étienne) ESADSE EPCC École supérieure d’art et de design Toulon Provence Méditerranée ESADTPM EPCC École supérieure d’art et de design (Grenoble, Valence) ESAD-GV EPCC École supérieure d’art et de design (Valenciennes) ESAD EPCC École supérieure d’art Pays Basque (Biarritz, Bayonne) ESAPB EPCC École Média Art Fructidor (Chalon-sur-Saône) EMA EPA local Campus Caribéen des Arts (Fort de France) CCA EPA régional | ANNEXES École supérieure des beaux-arts Nîmes ESBAN EPCC École supérieure d’art et de design d’Orléans ESAD EPCC École supérieure d’art des Pyrénées (Pau, Tarbes) ESAD EPCC École supérieure d’art et de design (Reims) ESAD EPCC École supérieure d’art et de design (Saint-Étienne) ESADSE EPCC École supérieure d’art et de design Toulon Provence Méditerranée ESADTPM EPCC École supérieure d’art et de design (Grenoble, Valence) ESAD-GV EPCC École supérieure d’art et de design (Valenciennes) ESAD EPCC École supérieure d’art Pays Basque (Biarritz, Bayonne) ESAPB EPCC École Média Art Fructidor (Chalon-sur-Saône) EMA EPA local Campus Caribéen des Arts (Fort de France) CCA EPA régional |
@@ -12570,7 +12177,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 435 -->
 
 <!-- tableau id=p435-t095 pages=435 -->
 | Pôle d’enseignement supérieur musique et danse Bordeaux Aquitaine Pôle d’enseignement supérieur spectacle vivant – Pont supérieur École supérieure de musique Bourgogne Franche-Comté Pôle d’enseignement supérieur de la musique Seine Saint-Denis Centre national de danse contemporaine (Angers) Pôle national supérieur de danse Rosella Hightower École de danse de l’Opéra national de Paris (Nanterre) Pôle supérieur d’enseignement artistique Paris Boulogne-Billancourt Institut d’enseignement supérieur de la musique Europe Méditerranée (Aix en Provence) | PESMD ESM Pôle Sup 93 CNDC PNSD PSPBB IESM | Association EPCC Association Association Association Association dans 1 EPIC EPCC Association |
@@ -12589,7 +12195,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- tableau id=p436-t075 pages=436 -->
 | École nationale supérieure des mines de Saint-Etienne (Mines Saint-Étienne) École nationale supérieure des mines d’Alès (IMT Mines Alès) |  |  |
@@ -12600,7 +12205,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2024 437 -->
 
 <!-- tableau id=p437-t050 pages=437 -->
 | bibliographique de l’enseignement supérieur (ABES), centre technique du livre de l’enseignement supérieur (CTLES), bibliothèque nationale et universitaire de Strasbourg (BNUS), Institut national supérieur de formation et de recherche pour l'éducation inclusive, Centre informatique national de l’enseignement supérieur (CINES) 8 communautés d’universités et établissements dont 3 expérimentales71 12 établissements expérimentaux: Université Côte d’Azur, Université Paris Cité, Université polytechnique Hauts-de-France, Université Paris- Saclay, Université Gustave Eiffel, Université Clermont Auvergne, Université de Lille, Nantes Université, Université de Montpellier, Université Paris-Panthéon-Assas, Université Toulouse Capitole, Université de Rennes72 3 nouveaux grands établissements : Université Paris sciences et lettres (Université PSL), Université Grenoble Alpes, et CY Cergy Paris Université 351 lycées publics (EPLE) proposant au moins une classe préparatoire aux grandes écoles 1456 lycées publics (EPLE) proposant au moins une section de techniciens supérieurs Institut national de la jeunesse et de l’éducation populaire Établissements privés 11 établissements privés d’enseignement supérieur (dont 5 instituts catholiques) qui ont obtenu la qualification d’EESPIG 53 établissements privés d’enseignement supérieur technique, dont 33 écoles d’ingénieurs privées, 14 écoles de commerce et de gestion et 6 écoles diverses (communication, journalisme, architecture, mode, design) Lycées privés sous contrat avec l'État 89 lycées privés sous contrat avec l’État proposant au moins une classe préparatoire aux grandes écoles | CPGE STS INJEP CPGE | EPA EPSCP EPSCP SCN Associations loi 1901 EESPIG |
@@ -12609,7 +12213,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2024 -->
 
 <!-- tableau id=p438-t062 pages=438 -->
 | ANNEXES École nationale des sports de montagne Centres de ressource, d’expertise et de performance sportive (17 établissements) décentralisés au 1er janvier 2016, ne sont donc plus des opérateurs du programme 219 - sport depuis cette date | ENSM C.R.E.P.S. | EPA EPLF |
@@ -12629,7 +12232,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 439 -->
 
 ## Annexe 5 : Montant des droits d’inscription
 
@@ -12698,10 +12300,8 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 443 -->
 
 <!-- tableau id=p443-t075 pages=443 -->
 | École nationale des ponts et chaussées | Arrêté du 25 avril 2013 modifié relatif au montant des droits d'inscription à l'École nationale des ponts et chaussées | Oui |
@@ -12718,7 +12318,6 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 ## Annexe 6 : Vague contractuelle C (2024)
 
@@ -12748,7 +12347,6 @@ Par courrier conjoint en date du 14 avril 2021, le MESR et le Hcéres ont inform
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 445 -->
 
 <!-- tableau id=p445-t114 pages=445 -->
 | Site marseillais | Association | Aix-Marseille Université (AMU) pivot d'association |
@@ -12777,7 +12375,6 @@ Par courrier conjoint en date du 14 avril 2021, le MESR et le Hcéres ont inform
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 ## Annexe 7 : L’activité de recherche des autres ministères de la MIRES
 
@@ -12800,7 +12397,6 @@ La loi de programmation de la recherche a permis au fur et à mesure de son dép
 #### L’activité de recherche des établissements d'enseignement supérieur agricole est reconnue au niveau universitaire par les écoles doctorales et par la création d’unités de recherche communes avec des EPST (établissements publics à caractère scientifique et technologique) et les universités. Elle est orientée de manière croissante vers les enjeux liés aux transitions agro-écologiques, climatiques et énergétiques pour permettre une évolution des systèmes de production agricole au niveau des exploitations, des processus de transformation et des modes de distribution et de consommation, des systèmes alimentaires et des systèmes d'interactions entre les acteurs du monde agricole.
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 447 -->
 
 #### Le Ministère chargé de l’agriculture assure un suivi des activités de recherche de ces établissements d’enseignement supérieur par la labellisation de leurs unités de recherche et par un soutien financier aux 958 cadres scientifiques de l’enseignement supérieur agricole public qui travaillent dans ces unités de recherche labellisées.
 
@@ -12831,12 +12427,10 @@ direction générale déléguée à l’expertise et à l’appui aux politiques
 #### Les ITA et les ITAI sont les maillons intermédiaires de la chaîne de l'innovation. Ils garantissent la qualité du transfert et de la diffusion des connaissances produites par les établissements de recherche vers les filières professionnelles et les entreprises. Ils sont fédérés par deux têtes de réseau : l'ACTA pour l'amont des filières de production végétales et animales et l'ACTIA pour l'aval agro-industriel des filières (industries alimentaires et non alimentaires). En 2022, une nouvelle procédure de qualification des instituts techniques a été conduite, pour obtenir la qualification ITA ou ITAI 2023- 2027. L’aide financière accordée aux réseaux ACTA et ACTIA par le MASA leur permet d'assumer une animation transversale des activités des instituts techniques de ces réseaux, pour qu'ils répondent aux objectifs de cette qualification.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 #### Enfin, le ministère contribue aux transferts de technologie effectués par les établissements d’enseignement technique agricole, dans le cadre des missions d’animation des territoires ruraux et de développement, d’expérimentation et d’innovation agricole et agroalimentaire que leur confie la loi. Les exploitations agricoles et les ateliers technologiques des établissements sont des pivots importants du transfert des innovations auprès des filières professionnelles de leur territoire. Grâce à une valorisation par l'enseignement initial et continu, renforcée par le ministère par des décharges d'enseignement et ou des postes d’ingénieur chef de projet, ils se positionnent comme des plateformes de démonstration et d'apprentissage de nouvelles pratiques économiquement viable et respectueuses de l’environnement.
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 449 -->
 
 ### L’activité de recherche du ministère de la transition écologique et de la cohésion des territoires - programme 190
 
@@ -12879,7 +12473,6 @@ Et, dans une nouvelle étape de ces programmes :
 - et dans le domaine de la ville et des territoires durables.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 L’État cherche à renforcer la diffusion des résultats de recherche vers les acteurs locaux, collectivités locales et société civile, et à renforcer l’expression des besoins de recherche à partir d’expériences concrètes.
 
@@ -12914,7 +12507,6 @@ l’Université Gustave Eiffel (UGE), pour l’action 12 ;
 - d’autres organismes sont des opérateurs rattachés à d’autres programmes chef de file : le programme 172 pour le CEA et le programme 181 pour l’INERIS. Leurs contrats quadriennaux permettent d'arrêter les priorités de recherche, fournissant le cadre d'un suivi de l'activité par objectifs et indicateurs de l'activité des laboratoires et des équipes de recherche. Ils disposent chacun d'un conseil scientifique intervenant sur la programmation des recherches de l'établissement.
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 451 -->
 
 La DGAC s'appuie sur deux acteurs : l'Office national d'études et de recherches aérospatiales (ONERA) pour ce qui concerne une part de sa recherche « amont » et Bpifrance pour le soutien aux petites et moyennes entreprises innovantes, nombreuses parmi les équipementiers.
 
@@ -12941,7 +12533,6 @@ Le troisième BOP « établissement public de recherche dans le domaine des tran
 Le quatrième BOP « aéronautique civile (AERO) », sous la responsabilité de la DGAC, conduit à des contrats de recherche avec des laboratoires spécialisés de recherche et d'expérimentation pour l’avionique, l'aérodynamique, les matériaux, l'environnement et, pendant la phase de pré-industrialisation, à des soutiens temporaires de l'industrie de la construction aéronautique, y compris des équipementiers, par des avances remboursables au moment de la commercialisation des aéronefs.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 ### L’activité de recherche du ministère des armées - programme 191
 
@@ -12968,7 +12559,6 @@ explosif (NRBC-E).
 Les thématiques principales restent les suivantes : détection biologique avec en particulier les tests bandelettes et enzymatiques, le séquençage et la PCR, la préparation d’échantillons, les méthodes d’identification, les contre-mesures médicales incluant thérapeutique (modèles animaux) et diagnostic d’agents biologiques (toxines, bactéries et virus), la détection chimique dont le contrôle de contamination et les appareils portatifs, la détection radiologique et d’explosifs, les technologies de décontamination et de protection avec une empreinte logistique allégée. Les sujets prioritaires restent la mise en place de modèles animaux permettant l’évaluation des contre - mesures médicales à venir sur les agents prioritaires du risque biologique, le passage à l’échelle des technologies matures comme les papiers détecteurs de nouvelle génération, et l’amélioration des systèmes de décontamination. Ces développements nécessiteront au préalable d’affiner l’expression du besoin et le concept d’emploi militaires. Les nouvelles orientations 2024 portent sur la relance des travaux de contre-mesures médicales radiologiques pour traiter les contaminations aux éléments radiologiques lourds, l’amélioration des technologies de prélèvement, ainsi que l’identification et la recherche de marqueurs d’exposition. Les travaux de souveraineté en matière de réactifs et appareils biologiques et de diagnostic précoce restent dans les priorités, tout comme l’amélioration des performances de détection anticorps et la mise au point de capteurs d’intérêt pour la protection NRBC.
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 453 -->
 
 Les travaux relatifs à l’action 4 « Autres recherches et développements technologiques duaux » recouvrent les actions menées par le CEA dans les domaines des sciences du vivant (hors programme NRBC-E), de la cybersécurité, des composants et technologies quantiques et de l’énergie. Le domaine de sciences du vivant concerne principalement l’innovation diagnostique et la prévention (maladies infectieuses, thermophysiologie, protection contre les chocs cinétiques, compréhension des effets de l’exposition ponctuelle et cumulée aux rayonnements non ionisants). Cette action thématique mobilise en tant que de besoin des avancées en compréhension des mécanismes moléculaires et cellulaires du vivant.
 
@@ -12989,7 +12579,6 @@ Les principaux projets financés par le programme 191 sont pluriannuels et ident
 NESS (Surveillance de l’utilisation du spectre électromagnétique) : ce projet vise à démontrer la pertinence du concept de capacité en orbite pour la surveillance du spectre électromagnétique, à partir d’un nanosatellite. Ses résultats seront déterminants pour la conception de la prochaine génération de satellites de ROEM (renseignement d’origine électromagnétique). À la suite de l’échec d’un lancement de VEGA-C en décembre 2022, le lancement est prévu fin 2023. CASTOR (Capacité strAtégique Spatiale Télécom mObile Résiliente) : ce projet vise à préparer les futures technologies de satellites de télécommunications (SATCOM) en exploitant les synergies entre les mondes civil et militaire pour répondre aux enjeux de la prochaine génération de SATCOM (flexibilité, mobilité, débit, et niveau de résistance). La livraison et la recette des démonstrateurs de modules d’émission et de réception en bande Ka sont prévues fin 2024.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 CO3D (Constellation Optique en 3D) : il s’agit de l’étude d’une constellation de mini-satellites optiques répondant aux besoins d’une mission de modèle numérique de terrain et modèle de 3D mondial (pour des besoins civils et militaires). Ces deux objectifs reposent sur un même concept de petit satellite à coût récurrent compétitif et sur une architecture système conçue pour un déploiement incrémental permettant d’enrichir progressivement la capacité vis-à-vis des deux besoins de mission exprimés. La guerre en Ukraine ainsi que les l’échec de VEGA-C ont conduit à un délai supplémentaire et à prévoir un lancement au mieux fin 2024. Le CNES et la DGA bénéficieront d’un contrat de licence spécifique durant la phase d’exploitation commerciale dite E2C qui suivra, sous pilotage AIRBUS.
 
@@ -13002,7 +12591,6 @@ Le projet OTOS, qui a pour objet de préparer les technologies nécessaires et d
 Le programme 191 finance un grand nombre d’études de R&T, en particulier dans le domaine des systèmes orbitaux, visant la recherche prospective et notamment les technologies de rupture, la préparation des projets futurs et le développement de la capacité d’expertise nationale. Ces études sont menées avec divers organismes de recherche institutionnels et l’industrie.
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 455 -->
 
 ### L’activité de recherche du ministère de l’économie, des finances et de la souveraineté industrielle et numérique - programmes 192 et 19373
 
@@ -13011,7 +12599,6 @@ Les organismes de formation supérieure et de recherche du programme 192 ont ét
 [^73]: 73 Pour le P193, cf. paragraphe : 1.2.1.3. La recherche spatiale
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- tableau id=p456-t171 pages=456 -->
 - **Titre** : Annexe 8 : La liste des organismes de recherche (principaux organismes sous la tutelle du MESR)
@@ -13050,7 +12637,6 @@ Les organismes de formation supérieure et de recherche du programme 192 ont ét
 Pour cette liste, le critère principal retenu est le financement de la structure et/ou sa participation au conseil d’administration du MESR.
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 457 -->
 
 ## Annexe 9 : Liste des OSI, IR*, IR, Projets
 
@@ -13169,10 +12755,8 @@ Pour cette liste, le critère principal retenu est le financement de la structur
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 465 -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 ## Glossaire des sigles
 
@@ -13234,7 +12818,6 @@ Pour cette liste, le critère principal retenu est le financement de la structur
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 467 -->
 
 <!-- tableau id=p467-t136 pages=467-468 -->
 - **Titre** : C
@@ -13349,10 +12932,8 @@ Pour cette liste, le critère principal retenu est le financement de la structur
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 469 -->
 
 <!-- tableau id=p469-t134 pages=469-470 -->
 - **Titre** : E
@@ -13443,7 +13024,6 @@ Pour cette liste, le critère principal retenu est le financement de la structur
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- tableau id=p470-t489 pages=470 -->
 | F |  |
@@ -13470,7 +13050,6 @@ Pour cette liste, le critère principal retenu est le financement de la structur
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 471 -->
 
 <!-- tableau id=p471-t136 pages=471 -->
 - **Titre** : G
@@ -13590,10 +13169,8 @@ Pour cette liste, le critère principal retenu est le financement de la structur
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 473 -->
 
 <!-- tableau id=p473-t136 pages=473 -->
 - **Titre** : L
@@ -13651,7 +13228,6 @@ Pour cette liste, le critère principal retenu est le financement de la structur
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- tableau id=p474-t148 pages=474-475 -->
 - **Titre** : P
@@ -13758,10 +13334,8 @@ Pour cette liste, le critère principal retenu est le financement de la structur
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 475 -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2024 -->
 
 <!-- tableau id=p476-t136 pages=476 -->
 - **Titre** : U

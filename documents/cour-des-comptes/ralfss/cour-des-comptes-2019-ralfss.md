@@ -61,7 +61,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - Chapitre II Les « niches sociales » : des dispositifs dynamiques et insuffisamment encadrés, une rationalisation à engager — p. 95
@@ -127,7 +126,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - III - Responsabiliser les prescripteurs, les patients et les transporteurs — p. 272
@@ -1454,7 +1452,6 @@ Les comptes des entités intégrées aux tableaux d’équilibre et au tableau p
 [^72]: 72 Le terme de combinaison désigne la consolidation des comptes d’entités qui n’ont pas de liens capitalistiques entre elles, mais qui entretiennent des relations suffisamment étroites pour justifier l’établissement de comptes communs dans lesquels sont éliminées leurs opérations réciproques.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Sous certaines observations portant sur leur présentation et sur la fiabilité des données comptables qui y sont intégrées, les tableaux soumis à l’avis de la Cour fournissent une représentation cohérente des recettes, des dépenses et du solde (tableaux d’équilibre) et des actifs et passifs (tableau patrimonial) des entités comprises dans leurs champs respectifs.
 
@@ -1491,7 +1488,6 @@ Au titre de l’exercice 2018, les projets de tableaux d’équilibre transmis �
 [^73]: 73 Depuis 1996, la comptabilité des organismes de sécurité sociale doit être tenue en droits constatés.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Le sous-ensemble constitué par le régime général et le FSV a dégagé un déficit de 1,2 Md€, après un déficit de 5,1 Md€ en 2017. Le régime général a enregistré un excédent de 0,5 Md€, contre un déficit de 2,2 Md€ en 2017. Le déficit du FSV est passé de 2,9 Md€ en 2017 à 1,8 Md€ en 2018.
 
@@ -1556,7 +1552,6 @@ Conformément aux dispositions de la loi organique relative aux lois de financem
 À cette fin, la Cour s’assure de l’établissement des tableaux d’équilibre à partir des données comptables des entités entrant dans leur champ, de l’élimination de l’ensemble des produits et des charges réciproques de ces entités, de la pertinence des autres retraitements effectués au regard des principes comptables applicables et de la permanence des méthodes mises en œuvre. De manière générale, elle apprécie la qualité de l’information procurée au Parlement dans le cadre et à l’appui des tableaux d’équilibre.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et pour le FSV, et commissaires aux comptes agissant en tant qu’auditeurs contractuels pour certains régimes74).
 
@@ -1603,7 +1598,6 @@ De ce fait, elles minorent les montants des produits et des charges par rapport 
 Ainsi, seuls les soldes figurant dans les tableaux d’équilibre correspondent à l’agrégation des soldes comptables des régimes, tandis que les recettes et les dépenses diffèrent des charges et des produits arrêtés selon le référentiel comptable des organismes de sécurité sociale.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### 2 - La fiabilité des données comptables intégrées aux tableaux d’équilibre
 
@@ -1641,7 +1635,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 [^76]: 76 Par rapport aux 35 régimes mentionnés dans la liste annexée au projet de loi de financement pour 2018, figurent ici 29 régimes (regroupement en un seul régime - le régime agricole - des régimes des salariés et des non-salariés agricoles ; intégration à compter du 1er janvier 2018 au régime général du régime social des indépendants, du régime spécial d’assurance maladie du personnel du Port autonome de Bordeaux et du fonds commun des accidents du travail ; intégration au régime agricole du fonds commun des accidents du travail agricole ; clôture du régime des chemins de fer de l’Hérault).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 a) Les positions exprimées par la Cour sur les comptes des branches
 
@@ -1682,7 +1675,6 @@ En l’absence de réconciliation des montants comptabilisés en créances et en
 Comme les exercices précédents et en l’absence de transmission par l’ACOSS des données individuelles pour 2016, 2017 et 2018 relatives au régime des micro-entrepreneurs, les commissaires aux comptes de la caisse nationale d’assurance vieillesse des professions libérales (CNAVPL) ont estimé ne pas être en mesure de se prononcer sur l’exhaustivité et la fiabilité des cotisations comptabilisées par l’une de ses sections professionnelles, la caisse interprofessionnelle de prévoyance et d'assurance vieillesse des professions libérales (CIPAV).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 En l'absence de contrôles sur les assiettes déclarées par la RATP, qui permettraient de s'assurer de la conformité et de l'exhaustivité des bases servant à l'évaluation des cotisations dues, les commissaires aux comptes de la CRP RATP ont émis une réserve sur les états financiers de la caisse.
 
@@ -1711,7 +1703,6 @@ Le périmètre du tableau patrimonial est moins étendu que celui de la loi de f
 Le tableau patrimonial au 31 décembre 2018 présenté ci-après, qui sera soumis à l’approbation du Parlement dans le cadre du projet de loi de financement de la sécurité sociale pour 2020, figurera à l’annexe A visée à l’article 2 de ce projet de loi.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ###### Tableau n° 15 : tableau patrimonial au 31 décembre 2018
 
@@ -1734,7 +1725,6 @@ En 2018, les capitaux propres se sont améliorés de 11,6 Md€, après 12,8 Md�
 [^78]: 78 Ces derniers n’ont toutefois pas pour objet de compenser les résultats déficitaires des régimes et du FSV relatifs au même exercice. La CADES a pour mission d’amortir la dette sociale qui lui a été transférée. Son résultat mesure donc sa capacité à réduire son endettement propre. Le FRR concourt au financement à long terme des régimes de retraite de base, après déduction du versement annuel de 2,1 Md€ à la CADES prévu de 2011 à 2024.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 L’endettement financier net de la sécurité sociale, qui correspond à la différence entre le passif79 et l’actif financiers80, atteint 86,8 Md€ au 31 décembre 2018. Pour la troisième fois depuis la création du tableau patrimonial, en 2009, il connaît une réduction (de 16,1 Md€ par rapport à 2017), sous l’effet combiné de :
 
@@ -1763,7 +1753,6 @@ Les rapports d’audit émis par les commissaires aux comptes de la caisse natio
 [^82]: 82 La détermination et le rapprochement des actifs et passifs réciproques sont justifiés par des accords de soldes, validés par les agents comptables, ou directement à partir des balances comptables auditées. Plusieurs accords de soldes n’étaient pas disponibles sous leur forme définitive à la date du présent avis. Les montants pour lesquels la réciprocité n’a pu être observée au 31 décembre 2018 sont non significatifs. 83 Certains postes du bilan consolidé des caisses déléguées pour la protection sociale des travailleurs indépendants, telles que les immobilisations, ne seront intégrés aux comptes des branches concernées du régime général qu’au 1er janvier 2020.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 L’ensemble des éléments communiqués à la Cour par les commissaires aux comptes de la CNDSSTI fournissent une assurance raisonnable quant à la correcte ventilation des actifs et passifs de la CNDSSTI entre les régimes de base intégrés au tableau patrimonial et ceux des régimes complémentaires qui n’en relèvent pas.
 
@@ -1790,7 +1779,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 [^84]: 84 En vue de financer une partie des reprises de déficits des branches famille, maladie et vieillesse du régime général et du FSV, la LFSS pour 2011 a prévu le versement par le FRR à la CADES de 2,1 Md€ par an entre 2011 et 2024, soit 29,4 Md€ au total. 85 Par analogie avec le traitement comptable des versements du FRR aux régimes de retraite alors prévu à partir de 2020 (avis n° 2008-10 du conseil national de la comptabilité - CNC -), les versements du FRR à la CADES sont opérés en premier lieu sur les réserves du fonds et, quand celles-ci sont épuisées, sur ses dotations. De ce fait, dans le tableau patrimonial, le montant restant dû à la CADES a été reclassé dans le poste « dotations » du FRR. 86 Dans l’annexe à ses comptes, la CADES mentionne ces ressources en tant qu’engagements reçus du FRR (hors bilan). 87 Avis n° 2003-07 du conseil national de la comptabilité (CNC), modifié par l’avis n° 2008-10 du 5 juin 2008.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 \4. le conseil général de la Banque de France a décidé le transfert de 4,7 Md€ d’actifs financiers à la Caisse de réserve des employés de la Banque de France (régime de retraite non doté de la personnalité juridique), dont, au 1er janvier 2018, 3,2 Md€ de titres de placement et 0,9 Md€ de trésorerie adossée à la réserve spéciale et, courant 2018, une dotation complémentaire en trésorerie de 0,7 Md€ provenant de l’affectation à la réserve spéciale d’une partie du résultat excédentaire de la Banque de France au titre de 2017. Ces transferts ont été effectués en contrepartie de la constatation d’une dette d’un montant identique (soit 4,7 Md€). Compte tenu de sa nature particulière, ce passif, comptabilisé par la Banque de France en « Dettes auprès des établissements de crédit » a été reclassé en « Autres dettes » dans le tableau patrimonial89 ;
 
@@ -1817,7 +1805,6 @@ Enfin, les commissaires aux comptes de la caisse nationale déléguée pour la s
 [^92]: 92 Dans son rapport sur la qualité des comptes des administrations publiques de l’exercice 2013 (Cour des comptes, La qualité des comptes des administrations publiques, La Documentation française, octobre 2014, p. 25, disponible sur www.ccomptes.fr), la Cour a estimé qu’au regard des enjeux financiers liés à ses activités, les états financiers de la CADES devraient faire l’objet d’une certification obligatoire en application de dispositions légales à instaurer.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### ___________ CONCLUSION ET RECOMMANDATION __________
 
@@ -1865,14 +1852,12 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 <!-- p. 93 -->
 
 [^93]: 93 À la suite des évolutions intervenues au 1er janvier 2018.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Source : Cour des comptes, à partir de la liste des régimes annexée au PLFSS 2018 et après prise en compte des évolutions intervenues en 2018.
 
@@ -1903,7 +1888,6 @@ Les « niches sociales » soulèvent plusieurs enjeux : l’information du Parle
 Malgré de réels progrès, le recensement des « niches sociales » et le chiffrage de leur coût présentent encore des lacunes qui conduisent à minorer ce dernier (I). Ces dispositifs dérogatoires sont insuffisamment encadrés, qu’il s’agisse de l’évolution de leur coût, de l’appréciation de leur efficacité au regard de leurs objectifs ou de la maîtrise des risques liés au recouvrement des prélèvements sociaux (II). Il convient de clarifier la norme de référence des « niches sociales » et de réduire leur coût lorsque leur efficacité n’est pas démontrée (III).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ### I - Une multiplicité de dispositifs aux coûts souvent mal retracés
 
@@ -1946,7 +1930,6 @@ Toutefois, le recensement et le chiffrage du coût des dispositifs dérogatoires
 Dans les annexes 5 aux PLFSS annuels, la norme de référence retenue pour recenser les « niches sociales » n’est pas définie de manière stable, ni toujours appliquée telle quelle. Par ailleurs, selon une interprétation contestable de la notion de perte de recettes, cette norme conduit à exclure certaines prises en charge de cotisations assurées par la sécurité sociale elle-même.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### 1 - Une norme variable dans le temps et inégalement appliquée, notamment pour les allègements généraux de cotisations
 
@@ -1987,7 +1970,6 @@ Le chiffrage du coût des « niches » relatives à la CSG sur les revenus de re
 Les « niches » répertoriées à l’annexe 5 au titre des impôts et taxes affectés ne sont pas toutes assorties d’un chiffrage. Ces lacunes concernent notamment les exemptions de taxes sur les salaires (indemnités de rupture du contrat de travail, aides diverses consenties par les employeurs), les exonérations de contribution sociale de solidarité des sociétés (CSSS) accordées à certains types de coopératives ou encore diverses « niches » relatives aux taxes dont sont redevables les entreprises du secteur pharmaceutique.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 L’annexe 5 devrait chiffrer la totalité des dispositifs répertoriés, en donnant la priorité à ceux non encore chiffrés relatifs à la CSG et aux autres impôts et taxes affectés. Par ailleurs, le coût des réductions de cotisations famille et maladie devrait prendre en compte l’incidence de leur application depuis 2019 aux cotisations dues par les employeurs relevant de certains régimes spéciaux (500 M€).
 
@@ -2018,7 +2000,6 @@ De plus, la contraction du coût des exemptions et du rendement des contribution
 Comme indiqué, le tableau de synthèse de l’annexe 5 au PLFSS 2019 fait état, après correction d’erreurs matérielles, d’un montant prévisionnel de 66,4 Md€ de « niches sociales » pour 2019 au titre des régimes de base de sécurité sociale et du FSV.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ###### Tableau n° 17 : tableau complété du coût total des principales
 
@@ -2075,7 +2056,6 @@ En revanche, une information sur le coût des « niches sociales » pour les ré
 [^96]: 96 Faute d’estimation disponible pour 2019.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ### II - Un encadrement nettement insuffisant du coût des « niches sociales »
 
@@ -2117,7 +2097,6 @@ Au-delà de l’effet de l’évolution spontanée de l’assiette (+3,4 Md€),
 [^100]: 100 Ce montant se décompose en 26,2 Md€ de mesures nouvelles et 1,7 Md€ de mesures de périmètre liées à l’intégration d’exonérations ciblées aux allègements généraux. 101 Cette réforme s’est traduite par la création d’une nouvelle réduction de 6 points des cotisations patronales maladie jusqu’à 2,5 fois le SMIC et par un renforcement de l’allègement général dégressif (avec un point de sortie restant fixé à 1,6 SMIC).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 À titre de comparaison, une seule mesure de réduction du coût des allègements généraux est intervenue depuis 2013 : la prise en compte des temps de pause dans le calcul de l’allègement général dégressif à compter de 2015, pour un montant modeste (200 M€).
 
@@ -2150,7 +2129,6 @@ Depuis 1994, des dispositions législatives107 posent le principe d’une compen
 [^105]: 105 La LFSS pour 2019 avait fixé au 1er septembre 2019 l’entrée en vigueur de cette mesure, pour un coût de 600 M€ en 2019. La loi du 24 décembre 2018 portant mesures d’urgence économiques et sociales a avancé celle-ci au 1er janvier 2019, pour un coût supplémentaire de 1,3 Md€ en 2019. 106 Voir 1-, dernier paragraphe supra. 107 Codifiées à l’article L. 131-7 du code de la sécurité sociale.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 À compter de la loi organique du 2 août 2005 sur les lois de financement de la sécurité sociale, seules des LFSS peuvent autoriser des dérogations à ce principe108.
 
@@ -2179,7 +2157,6 @@ Les lois de programmation des finances publiques (LPFP) successives ont instaur�
 [^112]: 112 Article LO. 111-4 du code de la sécurité sociale.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 a) Une règle de la LPFP 2014-2018 peu suivie et non respectée
 
@@ -2214,7 +2191,6 @@ Enfin, la vérification du respect de la règle de la LPFP 2018-2022 est dès à
 [^115]: 115 Notamment en réintégrant le coût de la baisse de 2,15 points des cotisations famille des non-salariés (+1,5 Md€) et celui de l’extension aux régimes spéciaux des réductions famille et maladie (+0,5 Md€) et en neutralisant l’effet baissier de la réduction de 6 points de cotisations maladie sur le coût des exemptions d’assiette (+1 Md€).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ##### 2 - Des évaluations des « niches » sociales sans effet perceptible sur les choix publics
 
@@ -2251,7 +2227,6 @@ Si depuis l’annexe 5 au PLFSS 2016, il est fait mention des résultats des év
 [^119]: 119 Voir par exemple RATHELOT, Roland, SILLARD, Patrick, Zones franches urbaines : quels effets sur l’emploi salarié et les créations d’établissement ?, Économie et statistique, vol. 415, n° 1, 2008, p. 81-96.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 Par ailleurs, les éléments d’évaluation du rapport du comité d’évaluation de 2011 et de la revue de dépenses de 2015 ne sont pas systématiquement repris dans les fiches par dispositif de l’annexe 5. Ainsi, la fiche relative à l’exemption de l’assiette de CSG pour les compléments parentaux ne fait état d’aucun élément d’évaluation ; le rapport du comité d’évaluation avait pourtant produit une analyse de ses effets redistributifs, qui ne tenait cependant pas compte des changements de comportement liés à l’existence même du dispositif.
 
@@ -2286,7 +2261,6 @@ En outre, les erreurs déclaratives des entreprises et de leurs mandataires (exp
 [^120]: 120 Les régularisations correspondent à la somme, en valeur absolue, des redressements (sommes versées par les entreprises aux URSSAF) et des restitutions (sommes reversées par les URSSAF aux entreprises). 121 ACOSS, Rapport d’activité thématique 2016 relatif au contrôle et à la lutte contre la fraude au prélèvement social, juillet 2017. 122 9 CTP possibles pour les exonérations ciblées dans les DOM ; 7 pour les apprentis.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ##### 2 - Un ciblage des contrôles sur place qui ne tient pas nécessairement compte des risques liés aux « niches » sociales
 
@@ -2321,7 +2295,6 @@ Par ailleurs, les procédures de gestion et le dispositif de contrôle interne d
 [^124]: 124 L’allègement général dégressif, la réduction proportionnelle de cotisations famille jusqu’à 3,5 fois le salaire minimum, les contrats d’accompagnement dans l’emploi (CUI-CAE), les contrats d’apprentissage, la réduction de cotisations pour les entreprises en outre-mer (LODEOM), la déduction forfaitaire de 1,5 euro sur les heures supplémentaires pour les entreprises de moins de 20 salariés, l’aide aux chômeurs créant ou reprenant des entreprises (ACCRE) et les jeunes entreprises innovantes (JEI). 125 Comme les dispositifs LODEOM, ACCRE et JEI. 126 Comme les aides à domicile employées par une association ou une entreprise auprès d’une personne fragile. 127 Comme les titres restaurant, l’intéressement et les chèques vacances.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ### III - Clarifier le périmètre des « niches sociales »
 
@@ -2354,7 +2327,6 @@ Par ailleurs, pour ce qui concerne les allègements proportionnels de cotisation
 [^130]: 130 Cour des comptes, Communication à la commission des affaires culturelles, familiales et sociales de l’Assemblée nationale, L’intégration dans un barème des taux de cotisations patronales et des exonérations bas salaires et sur les heures supplémentaires, mai 2008, 57 p., disponible sur www.ccomptes.fr. 131 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2015, chapitre IV Les cotisations sociales : une place prépondérante mais en déclin dans le financement de la sécurité sociale, une cohérence et une lisibilité à rétablir, p. 143-180, La Documentation française, disponible sur www.ccomptes.fr. 132 Haut conseil du financement de la protection sociale, Rapport sur l’état des lieux et les enjeux des réformes pour le financement de la protection sociale, mai 2018.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 En effet, le point de sortie actuel, relativement élevé, des allègements de cotisations maladie et famille peut soulever des interrogations quant à leur efficacité en matière de créations nettes d’emploi et de compétitivité. Si les études portant sur les variations du coût du travail entre 1 et 1,6 fois le SMIC suggèrent généralement un effet positif sur l’emploi133, bien que d’ampleur variable, en revanche, les évaluations portant sur des variations du coût du travail à des niveaux de salaire plus élevés conduisent à des résultats nettement plus contrastés.
 
@@ -2411,7 +2383,6 @@ Source : Cour des comptes.
 [^136]: 136 BENNMARKER, Helge, MELLANDER, Erik, ÖCKERT, Björn, Do Regional Payroll Tax Reductions boost Employment?, Labour Economics, vol. 16, no. 5, 2009, p. 480-489. 137 MALGOUYRES, Clément, MAYER, Thierry, Exports and Labor Costs: Evidence from a French Policy, Review of World Economics, vol. 154, n° 3, 2018, p. 429-454. MALGOUYRES, Clément, Coût du travail et exportations : analyses sur données d’entreprises, rapport de l’Institut des politiques publiques n° 20, janvier 2019. 138 LIEPP, Ibid.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 #### B - Encadrer les « niches sociales » en fonction d’une évaluation de leur efficacité
 
@@ -2442,7 +2413,6 @@ L’avantage procuré par la plupart des dispositifs d’exemptions d’assiette
 [^140]: 140 Par exemple, évaluation ex post par des méthodes statistiques avec contrefactuel, simple indicateur de résultat, analyse qualitative, autre méthode. 141 Par exemple, le nombre d’emplois créés, le surcroît de probabilité de trouver un emploi stable ou de recourir à un emploi à domicile, etc. Lorsque les estimations présentent une forte variance, un intervalle de confiance devrait être précisé. 142 Déduction forfaitaire spécifique (DFS), titres restaurant, avantages accordés par les comités d’entreprise au titre de leurs activités sociales et culturelles (CESU préfinancé) et chèque-repas du bénévole. 143 Prévoyance complémentaire et retraite supplémentaire, indemnités de rupture du contrat de travail ou de cession forcée des fonctions pour les mandataires sociaux, intéressement et participation. 144 Chèques vacances (pour les entreprises dépourvues de comité d’entreprise). 145 Avantages accordés par les comités d’entreprise au titre de leurs activités sociales et culturelles (hors CESU préfinancé) et contribution de ces derniers au financement des chèques vacances.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 S’agissant des dispositifs d’exonération en fonction du salaire, seuls quelques dispositifs ont fait l’objet d’évaluations robustes (notamment l’aide à domicile employée par une association ou une entreprise auprès de personnes fragiles). Pour les autres, à moins qu’une extinction progressive ne soit programmée (exonérations en faveur des travailleurs occasionnels demandeurs d’emploi - TO-DE - du secteur agricole), la valeur du salaire minimum ou du plafond de la sécurité sociale qui sert de référence au calcul de l’avantage pourrait être gelée à son niveau à fin 2019.
 
@@ -2479,7 +2449,6 @@ Le coût des « niches sociales » a fortement augmenté entre 2013 et 2019, sou
 À cet égard, la place aujourd’hui acquise par les allègements généraux de cotisations qui bénéficient à l’ensemble des employeurs de salariés interroge la définition même de la norme de référence en fonction de laquelle des règles particulières sont qualifiées de dérogatoires.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 En tout état de cause, la règle de stabilisation du coût des dispositifs dérogatoires à l’assujettissement aux prélèvements sociaux fixée par la LPFP 2014-2019 n’a pas été respectée, y compris dans son interprétation la moins stricte. Le champ d’application incomplet et le caractère moins contraignant de la nouvelle règle définie par la LPFP 2018-2022 risquent de rendre inopérant ce levier d’encadrement.
 
@@ -2526,7 +2495,6 @@ Au-delà de leurs spécificités, les dispositifs d’indemnisation des arrêts 
 En premier lieu, un nombre significatif d’assurés bénéficient de ces revenus de remplacement de manière simultanée ou successive dans le temps. Ainsi, trois mises en invalidité sur quatre font suite à des arrêts de travail pour maladie de longue durée. En outre, l’attribution d’une pension d’invalidité crée un droit à l’âge légal d’ouverture des droits à la retraite à une pension de retraite pour inaptitude, qui constitue l’un des principaux dispositifs de départ anticipé à la retraite. À cet égard, les dispositifs de revenus de remplacement comportent des effets de substitution entre eux. Ainsi, des indemnités journalières continuent à être versées lorsque l’assurance maladie reconnaît avec retard l’état d’invalidité des assurés malgré l’absence de perspectives d’amélioration de leur état de santé.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 En deuxième lieu, le coût de ces dispositifs apparaît particulièrement dynamique sur la période récente, avec un rythme de progression annuelle moyen de près de 4 % entre 2013 et 2017 pour les indemnités journalières et de 5 % entre 2011 et 2017 pour les pensions d’invalidité. De même, le coût de certains dispositifs de départ anticipé en retraite s’est fortement accru, à l’image des départs anticipés pour carrière longue, dont le coût est passé de 1,6 à 6 Md€ entre 2012 et 2016.
 
@@ -2585,7 +2553,6 @@ Les dépenses d’indemnités journalières pour maladie sont très dynamiques, 
 [^147]: 147 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2012, chapitre XVIII Les indemnités journalières versées au titre de la maladie par le régime général, p. 515-544, La Documentation française, disponible sur www.ccomptes.fr. 148 Un rapport relatif à la prévention, l’efficacité, l’équité et la maîtrise des arrêts de travail, établi par MM. Jean-Luc BÉRARD, Stéphane OUSTRIC et Stéphane SEILLER, a été remis au Premier ministre en février 2019.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ### I - Une forte dynamique des dépenses
 
@@ -2616,7 +2583,6 @@ Les dépenses d’indemnités journalières pour maladie du régime général so
 [^152]: 152 En 2017, au régime général, 539 000 assurés ont reçu des indemnités journalières pour maternité et adoption contre 587 000 en 2010 (-8,2 %). Au cours de la même période, leur durée moyenne par bénéficiaire a légèrement baissé (95,9 jours contre 97,1 jours). 153 Depuis le 1er décembre 2010, les indemnités sont calculées sur la base de 360 jours par an, au lieu de 365 jours auparavant. Depuis 2012, le salaire journalier pris en compte pour le calcul de l’indemnité est plafonné à 1,8 SMIC au lieu du plafond de la sécurité sociale, soit un écart de 19 %. Ces mesures ont engendré des économies pérennes estimées respectivement à 70 M€ et à 130 M€ l’année de leur entrée en vigueur. 154 Un décret du 27 décembre 2013 a supprimé la double condition d’heures travaillées (au cours des 12 mois et des trois mois précédant l’arrêt de travail) ou de durée cotisée (au cours des 12 mois et des six mois précédant l’arrêt). Depuis lors, les conditions alternatives d’heures travaillées ou bien de durée cotisée s’apprécient uniquement sur les 12 mois précédant l’arrêt de travail. 155 En 2017, 143 000 assurés bénéficiaient de 441 M€ d’indemnités au titre d’un temps partiel thérapeutique.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 ##### 2 - Une hausse des dépenses également plus rapide que celle de la masse salariale
 
@@ -2653,7 +2619,6 @@ Comme le montre le graphique ci-après, la part des arrêts les plus courts (moi
 [^156]: 156 La durée moyenne d’indemnisation par bénéficiaire d’un ou de plusieurs arrêts pour AT-MP (904 000 en 2017, soit +4,2 % par rapport à 2013) a augmenté plus fortement, passant de 61,9 jours en 2013 à 66,2 jours en 2017 (+7 %). Ces données rapportent le nombre de journées d’arrêt au nombre d’arrêts constatés sur une année civile. 157 La durée moyenne des seuls arrêts terminés une année donnée (qui ne reflètent donc qu’une partie de la dépense) augmente elle aussi : elle s’élève à 23,3 jours en 2017, contre 21,6 jours en 2011.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : nombre d’arrêts et dépenses d’indemnisation en fonction de la durée des arrêts maladie (2011 et 2017)
 
@@ -2714,7 +2679,6 @@ De plus, les indemnités versées aux assurés affectés par une pathologie chro
 [^158]: 158 Les arrêts de travail pour AT-MP font apparaître une évolution similaire.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ##### 2 - Une fréquence hétérogène des arrêts selon le secteur d’activité
 
@@ -2761,7 +2725,6 @@ Les indemnités journalières se caractérisent aussi par des disparités territ
 [^159]: 159 La méthode utilisée par la CNAM repose sur une proratisation de l’ensemble des dépenses par groupe de pathologies, à partir des données affectées par pathologie pour les arrêts de 180 jours et plus. 160 Il s’agit de dépenses d’indemnisation d’arrêts maladie faisant suite à des grossesses. 161 Maladies neurologiques ou dégénératives, respiratoires chroniques, inflammatoires ou du foie et du pancréas, insuffisance rénale chronique terminale, VIH, maladies rares.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ###### Carte n° 1 : nombre de journées d’arrêts maladie par personne active (2015)
 
@@ -2790,7 +2753,6 @@ L’assurance maladie applique de son propre chef des mesures de simplification 
 [^162]: 162 Pour la maladie : période de référence prise en compte pour apprécier l’ouverture du droit à indemnisation en 2014. Pour les AT-MP et la maternité : calcul depuis 2015 du gain journalier net servant de base de calcul aux indemnités en appliquant au salaire brut un taux forfaitaire de 21 % au titre des prélèvements sociaux, au lieu de déduire des prélèvements différents pour ces deux risques.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 <!-- tableau id=p150-t199 pages=150 -->
 - **Titre** : Tableau n° 20 : attribution et montant des indemnités journalières
@@ -2826,7 +2788,6 @@ La loi du 19 janvier 1978, dite de mensualisation, impose aux employeurs de vers
 [^163]: 163 Le délai de carence ne s’applique pas au deuxième arrêt prescrit pour un motif identique à celui du premier arrêt dans un délai n’ayant pas dépassé 48 heures après la fin de ce dernier. De même, lorsque des arrêts successifs sont prescrits à une personne souffrant d’une ALD, le délai de carence ne s’applique qu’au titre du premier arrêt.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Pour bénéficier de cette indemnisation, le salarié doit justifier d’une
 
@@ -2863,7 +2824,6 @@ Ainsi, le délai moyen de paiement de la première indemnité maladie non subrog
 [^164]: 164 Selon la CNAM, ce montant serait ramené à 215 M€ quand des mesures déjà prises auront fait sentir leurs effets, et pourrait être quasiment annulé si des mesures réglementaires venaient soutenir l’évolution des pratiques de gestion. 165 Pour les années précédentes, les modalités de décompte des effectifs par processus étaient différentes, si bien que la CNAM attribuait à ce processus 4 000 ETP.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 En 2012, la Cour avait recommandé de développer la subrogation166, qui ne concernait en 2010 qu’un tiers des indemnités payées pour la maladie. Bien que le délai moyen de règlement aux employeurs des indemnités subrogées ait été divisé de plus de moitié (17,5 jours en 2017, contre 42 jours en 2013), la subrogation stagne : en 2016, elle concernait seulement 33,6 % des indemnités maladie (soit 2,6 Md€ ou 37 % de leur montant), 23,7 % des indemnités AT-MP (soit 742 M€) et 28,4 % des indemnités maternité (soit 920 M€). À défaut d’un engagement de l’assurance maladie sur les délais de remboursement, la plupart des employeurs sont réticents à faire l’avance du règlement des indemnités.
 
@@ -2894,7 +2854,6 @@ La dématérialisation encore largement inachevée de la liquidation des prestat
 [^168]: 168 Selon l’article R. 323-12 du code de la sécurité sociale, la caisse est fondée à refuser le bénéfice des indemnités journalières afférentes à la période pendant laquelle son contrôle aura été rendu impossible, en dehors du cas d’une ALD.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 ##### 3 - De fréquentes erreurs dans l’attribution et le calcul des prestations, généralement au détriment de l’assurance maladie
 
@@ -2933,7 +2892,6 @@ Ainsi, l’indemnisation continue d’un arrêt de travail est plafonnée à 180
 [^171]: 171 Sauf mention contraire, les indications chiffrées relatives à 2019 correspondent à la situation observée au 2ème trimestre 2019.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 En 2018, la durée moyenne des temps partiels thérapeutiques (TPT) s’élevait à quatre mois. Cependant, 2 831 TPT accordés dépassaient 12 mois. Ce dispositif, qui peut conduire à majorer d’un an le délai maximal de trois ans pendant lequel l’indemnité journalière est maintenue172, appelle une surveillance particulière. De fait, il crée un droit à l’ouverture d’un arrêt de longue durée, au titre d’une ALD, lorsque l’assuré est placé en TPT au moment où il dépasse 180 jours d’arrêt de travail. Cette situation, qui concernait 10 % des TPT en 2018, donne lieu depuis 2019 à une procédure de signalement avant que la durée du TPT n’atteigne 180 jours. Elle devrait permettre de réduire fortement le nombre de TPT de longue durée injustifiés.
 
@@ -2966,7 +2924,6 @@ Les CPAM peuvent détecter le cumul injustifié d’indemnités journalières et
 [^174]: 174 Sur un portail d’informations (AIDA).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 S’agissant des assurés cumulant une retraite et un emploi, le service médical de l’assurance maladie ne reçoit pas les informations utiles de la CNAV pour cibler les contrôles, vérifier que les arrêts de travail sont justifiés et s’assurer que les assurés concernés demeurent aptes au travail.
 
@@ -3005,7 +2962,6 @@ Dans cet ensemble, les fraudes et fautes aux indemnités journalières représen
 Les principaux motifs des fraudes et fautes aux indemnités journalières sont, pour 52 %, la falsification, la contrefaçon, l’utilisation de faux justificatifs en matière de droits ou de prescriptions, pour un préjudice évalué à 6,8 M€. Les autres motifs concernent le cumul d’une activité et d’un arrêt de travail pour un préjudice évalué à 6,1 M€.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 ##### 2 - Une gradation d’actions à l’égard des « gros prescripteurs » d’arrêts de travail dont les effets restent limités
 
@@ -3038,7 +2994,6 @@ Selon la CNAM, la campagne 2016-2017 d’actions du service médical auprès des
 [^179]: 179 Instaurée en 2012, la MSO permet au service médical de proposer au médecin de s’engager sur un objectif de réduction des prescriptions dans un délai convenu. Si le médecin ne respecte pas ses engagements, l’assurance maladie peut, après procédure contradictoire, lui appliquer des pénalités d’un montant maximal égal à deux plafonds mensuels de la sécurité sociale (6 754 € en 2019) ; pour 2016-2017, leur montant moyen s’est élevé à 2 259 €. 180 La MSAP, mise en œuvre pour les prescriptions d’indemnités journalières depuis 2006, permet à l’assurance maladie de subordonner les prescriptions d’un médecin, pour une durée maximale de six mois, à l’accord préalable du service médical. L’assuré est averti par courrier des conditions spécifiques de la prescription de l’arrêt qui lui a été accordé. L’assurance maladie peut appliquer dans les conditions précitées une pénalité financière en cas de récidive faisant suite à deux périodes de mise sous accord préalable ; pour 2016-2017, leur montant moyen a atteint 3 269 €. 181 Ils étaient au nombre de 824 en 2017 et de 543 en 2016.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 <!-- tableau id=p164-t194 pages=164 -->
 - **Titre** : Tableau n° 21 : économies permises182 par les MSO et MSAP (en M€)
@@ -3087,7 +3042,6 @@ L’instauration d’une nouvelle incitation financière, au-delà des couvertur
 [^183]: 183 En 2019, cette action viserait 500 entreprises de plus de 200 salariés (150 en 2018).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 À titre d’illustration, un report sur les employeurs de 20 % du coût de l’indemnisation des arrêts de moins de six mois (pour lesquels les indemnités versées à des assurés en ALD représentent uniquement 20 % du montant total des indemnités correspondantes), procurerait à l’assurance maladie une économie de 0,8 Md€, qui pourrait être compensée par une baisse des cotisations dont sont redevables les entreprises.
 
@@ -3124,7 +3078,6 @@ Les médecins, notamment généralistes, peuvent être démunis pour évaluer la
 L’instauration par la loi du 24 juillet 2019 relative à l’organisation et à la transformation du système de santé d’une obligation de prescription par la voie dématérialisée devrait s’accompagner d’une motivation obligatoire par le médecin, garantie par des contrôles automatisés bloquants, de deux éléments : la cause médicale de l’arrêt - aujourd’hui non systématiquement renseignée par les prescripteurs - et la durée prescrite lorsqu’elle déroge à celle recommandée par les fiches repères. Une fois rendue obligatoire la dématérialisation des arrêts, le contrôle des prescriptions pourrait alors se redéployer vers l’examen de la motivation des durées dérogatoires. En l’absence de justification particulière motivée par le médecin, le médecin conseil pourra plus facilement cibler les patients à examiner et inviter les médecins concernés par des pratiques de sur-prescription à les amender.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 Eu égard à l’effet dissuasif insuffisant des dispositifs de MSO et de MSAP en vigueur, le dépassement sans justification suffisante de la durée d’arrêt prévue par les fiches repères devrait par ailleurs conduire l’assurance maladie à réduire la rémunération sur objectif de santé publique versée au praticien sur-prescripteur.
 
@@ -3165,7 +3118,6 @@ Aux Pays-Bas, devant la hausse des arrêts de travail utilisés comme une altern
 [^188]: 188 IRDES d'après SVR Gesundheit, 2015.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 #### C - Poursuivre la réduction des délais et des dépenses injustifiées ou évitables
 
@@ -3198,7 +3150,6 @@ Sous l’effet de la hausse rapide du nombre et, plus encore, de la durée des a
 [^190]: 190 Conditions de durées d’activité ou cotisées non réunies, reprise non signalée de l’activité d’un salarié, cumul de salaires et d’indemnités pour une même période. 191 Demande d’indemnisation par un salarié d’une entreprise sans salaires et cotisations déclarés au titre de la période concernée ou d’un salarié non pris en compte dans les cotisations déclarées, discordances entre l’attestation de salaires et ceux pris en compte dans les cotisations déclarées, collusions entre employeurs et salariés.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Des efforts convergents des médecins prescripteurs, des employeurs de salariés, des salariés et de l’assurance maladie elle-même sont indispensables pour ralentir la hausse des dépenses tout en répondant aux besoins des assurés.
 
@@ -3257,7 +3208,6 @@ L’éclatement de la prise en charge du risque d’invalidité entre plusieurs 
 [^192]: 192 Plus d’un million d’assurés au total en incluant ceux qui dépassent l’âge légal.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 ### I - Une prise en charge de l’invalidité marquée par des incohérences
 
@@ -3292,7 +3242,6 @@ La prise en charge du risque d’invalidité présente ainsi de fortes disparit�
 [^196]: 196 La radiation des cadres et l’admission à la retraite font l’objet d’une codécision avec le service des retraites de l’État ou la caisse nationale de retraites des agents des collectivités locales (fonctionnaires territoriaux et hospitaliers). 197 L’indemnisation est forfaitaire dans le régime des exploitants agricoles. La pension des professions libérales dépend de la profession et son montant (souvent proche de la pension de retraite) est déterminé selon le cas par les cotisations, les revenus ou le taux d’invalidité. L’invalidité des indépendants présente des modalités proches du régime général mais des minimum et maximum spécifiques. 198 En tenant compte des effets sur la retraite, à état de santé et rémunération équivalents, l’invalidité paraît plus avantageuse dans la fonction publique que dans le secteur privé en cas de mise en invalidité tardive, mais plus défavorable en cas d’invalidité précoce.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 ##### 2 - Une place significative de l’invalidité dans la protection sociale
 
@@ -3337,7 +3286,6 @@ Sur le champ des régimes alignés de retraite de base (régimes général et ag
 [^202]: 202 À l'exception des médicaments à service médical rendu moyen ou faible, des médicaments homéopathiques et de certaines préparations magistrales et hors dépassements honoraires. 203 Cette dernière estimation couvre l’ensemble des pensionnés pour inaptitude, que la pension de retraite ait été ou non substituée à une pension d’invalidité.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 #### B - Une indemnisation des salariés à des niveaux hétérogènes et mal connus
 
@@ -3383,7 +3331,6 @@ Une fois reconnu invalide, l'assuré est classé, en fonction de sa distance à 
 [^207]: 207 La stabilisation correspond à une situation médicale insusceptible d'évolution. 208 En particulier les revenus professionnels. La pension peut être cumulée dans les mêmes conditions avec des allocations chômage (selon la chronologie des indemnisations et périodes d’emploi, la réduction peut porter sur l’allocation chômage), des rentes AT-MP et pensions d’autres régimes, ainsi que des indemnités journalières (à la condition qu’elles indemnisent une affection non stabilisée et non liée de ce fait à l’invalidité). En revanche, la pension n’est pas réduite en cas de bénéfice de l’AAH.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 ##### 2 - Une couverture complémentaire des salariés limitée à certains d’entre eux
 
@@ -3412,7 +3359,6 @@ Initialement aligné sur celui du minimum vieillesse, le montant du plafond de r
 [^212]: 212 Sont notamment pris en compte l’ensemble des prestations d’invalidité et de retraite, de sécurité sociale et complémentaires, et l’ensemble des revenus professionnels. Lorsque l’assuré exerce une activité professionnelle, un abattement égal à 0,2 SMIC (pour une personne seule) est appliqué à ses revenus professionnels mensuels. 213 1 266,82 € pour un couple. 214 Cette allocation peut être servie par les caisses de retraite dans les mêmes conditions aux personnes invalides n’ayant pas atteint l’âge légal de la retraite qui perçoivent une pension de réversion, une pension d’invalidité de veuf ou de veuve, une retraite anticipée (pour longue carrière ou pour handicap) ou une retraite pour pénibilité. Au régime général, ces situations représentaient 0,2 % des allocations versées en 2017. 215 Pour les couples dont les deux conjoints perçoivent l’ASI, le montant maximal de cette prestation atteint 686,43 € s’ils sont mariés, mais 831,97 € s’ils sont pacsés ou vivent en union libre. 216 Soit 289,9 € depuis le 1er janvier 2019. 217 868,20 € en 2019 pour une personne seule. 218 La dépense totale est passée de 20 Md€ en 2009 à 26,5 Md€ en 2017 selon la DREES (Minima sociaux, édition 2019). 220 DREES, Minima sociaux, édition 2019.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 L’attrition sur longue période de l’ASI traduit notamment l’évolution plus lente de son plafond de ressources, indexé sur les prix, que celle des salaires des pensionnés pris en compte pour calculer les pensions qu’elle vient compléter. Contrairement aux autres minima sociaux, le niveau et l’évolution dans le temps du non-recours à l’ASI, assujettie à une récupération sur successions221, ne sont pas suivis.
 
@@ -3449,7 +3395,6 @@ La plupart des pays de l’OCDE ont conservé une définition de l’invalidité
 [^224]: 224 À l’instar des revenus professionnels, une pension d’invalidité peut être cumulée avec une rente AT-MP, qui a un objet différent : la réparation du préjudice subi par le salarié. 225 Une estimation de la Cour sur deux départements et un peu moins de 50 000 assurés en invalidité fait apparaître des situations de cumul dans environ 8 % des cas.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 En France, l’invalidité et le handicap relèvent de définitions et de politiques distinctes. La prise en charge du handicap, à travers notamment l’allocation aux adultes handicapés (AAH), relève de la solidarité financée par le budget de l’État, tandis que la pension d’invalidité est une prestation de sécurité sociale à caractère contributif : la pension servie, contrepartie des cotisations versées, dépend des rémunérations perçues.
 
@@ -3480,7 +3425,6 @@ L’AAH est une allocation différentielle financée par l’état qui procure u
 [^228]: 228 Pour les AT-MP, une « prestation complémentaire pour recours à tierce personne » (PCRTP) remplace la MTP depuis le 1er mars 2013. Son montant dépend du nombre d’actes ordinaires de la vie que l’assuré est incapable d’accomplir seul. 229 En 2018, le régime général a attribué 515 nouvelles MTP pour 6,9 M€ et a versé au total 176 M€ de MTP à 14 170 bénéficiaires, soit moins de 10 % des dépenses de PCH. 230 La loi du 11 février 2005 définit le handicap comme « toute limitation d'activité ou restriction de participation à la vie en société subie dans son environnement par une personne en raison d'une altération substantielle, durable ou définitive, d'une ou plusieurs fonctions physiques, sensorielles, mentales, cognitives ou psychiques, d'un polyhandicap ou d'un trouble de santé invalidant ». 231 La restriction est substantielle lorsque le demandeur rencontre des difficultés importantes d'accès à l'emploi ne pouvant être compensées par l'aménagement du poste de travail et durable si sa durée prévisible est d'au moins un an (article D. 821-1-2 du code de la sécurité sociale). 232 Plus récemment, les durées de service de l’AAH ont été allongées.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 Pensions d’invalidité et AAH ont des finalités différentes et prennent en charge des populations en grande partie distinctes. Ainsi, l’invalidité suppose une activité professionnelle préalable, ce qui n’est pas le cas de l’indemnisation du handicap. En outre, les pensions d’invalidité procurent en moyenne un revenu de remplacement plus élevé que l’AAH233. Enfin, l’invalidité se concentre sur des personnes proches de la retraite.
 
@@ -3515,7 +3459,6 @@ Compte tenu de son coût pour les finances publiques, un éventuel remplacement 
 [^236]: 236 Le cumul d’une pension et d’un revenu professionnel est limité, à compter du troisième trimestre de cumul, au montant du salaire trimestriel moyen précité.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 ### II - Gérer plus activement le risque d’invalidité
 
@@ -3566,7 +3509,6 @@ Composée en majorité et de manière croissante de femmes242, la population des
 [^241]: 241 France stratégie, Les seniors, l’emploi et la retraite, octobre 2018. 242 Au régime général, les femmes représentaient 55 % des entrées en invalidité en 2017, contre 51,9 % en décembre 2011 (DREES). 243 53,3 ans au régime agricole des salariés, 55,6 ans dans les collectivités locales et 56,4 ans dans la fonction publique de l’État (DREES).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 L’état de santé des pensionnés est fragile. Au régime général, l'écart d’espérance de vie à 62 ans entre les personnes ayant bénéficié d’une pension d’invalidité et les autres retraités atteignait, en 2017, 6,1 ans pour les hommes et 4,4 ans pour les femmes244. Les pathologies à l'origine de l’invalidité suivent l'épidémiologie : troubles de la santé mentale (25,8 % en 2018), maladies du système ostéo-articulaire (29,6 %) et tumeurs malignes (11,9 %). Les personnes invalides souffrent souvent de plusieurs pathologies : dans les fonctions publiques territoriale et hospitalière, elles avaient en moyenne, en 2016, 2,2 infirmités au moment de la liquidation de leur pension.
 
@@ -3607,7 +3549,6 @@ Le ministère chargé de la sécurité sociale et la CNAM effectuent des prévis
 [^245]: 245 « Les dossiers de la DREES », octobre 2016. 246 Depuis 2010, les personnes en invalidité ayant une activité professionnelle peuvent continuer à percevoir leur pension au-delà. En 2017, seuls 2 450 pensionnés atteignaient 63 ans. 247 En fonction d’hypothèses de gains de productivité du travail de 1,3 % par an et de taux de chômage de 7 %.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 #### B - Prévenir la désinsertion professionnelle et sociale
 
@@ -3632,7 +3573,6 @@ Enfin, au vu de la fréquente réitération de demandes251 par les titulaires de
 [^249]: 249 24 % en 2018 selon la CNAM (contre 14 % en 2016). 250 Interventions complémentaires des aides de droit commun, destinées aux personnes handicapées et aux employeurs et composées de services, de prestations et d’aides. 251 Les réitérations sont des demandes des assurés portant sur des informations qui leur ont déjà été délivrées. Elles constituent un signe d’'incompréhension et d’insatisfaction des assurés et un surcroît de travail pour les services. Selon l’observation de la CPAM de Haute-Garonne, l’instruction du dossier d’invalidité, avec 37 % de réitérations et 2,5 réitérations en moyenne par assuré se situait en 2015 parmi les trois principaux motifs de réitération.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 ##### 2 - Mieux accompagner financièrement les reprises d’emploi
 
@@ -3665,7 +3605,6 @@ Enfin, la situation d’un assuré ayant une carrière à temps partiel (avec 45
 Dans tous les cas, les règles de cumul de la pension d’invalidité versée par l’assurance maladie et des revenus professionnels ne tiennent pas compte de la pension complémentaire versée, le cas échéant, en application d’un contrat de prévoyance souscrit par son employeur, ce qui est systématiquement le cas si l’assuré est cadre.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 Afin que toute reprise d’activité professionnelle se traduise effectivement par un supplément de ressources pour l’assuré, le montant de la pension devrait être réduit de manière plus progressive à mesure de la hausse des revenus professionnels, en lissant ainsi l’actuel effet de seuil. Cette évolution rendrait les règles de cumul plus équitables et propices à des reprises d’emploi ponctuelles ou à temps partiel par des assurés en situation de fragilité. Afin d’en assurer la neutralité sur le plan financier, elle devrait s’accompagner d’un dispositif moins favorable pour les pensions les plus élevées et les reprises d’emploi les plus fortes.
 
@@ -3694,7 +3633,6 @@ L’organisation et les outils du processus administratif et médical de l’inv
 [^257]: 257 Article L. 341-9 du code de la sécurité sociale : « La pension est toujours concédée à titre temporaire ». 258 Articles R. 341-14 du même code : « La suspension ou la suppression de la pension [...] intervient lorsque la capacité de gain devient supérieure à 50 %. […] la caisse [...] peut, à tout moment, provoquer une expertise médicale sur la capacité de gain qui reste à l’intéressé ». 259 À titre de comparaison, l’AAH est servie aux personnes présentant une incapacité permanente comprise entre 50 et 79 % pour une durée pouvant aller jusqu’à 5 ans. 260 Plans d’accompagnement personnalisés, bilans de compétences, adaptation des postes de travail, aides au reclassement, accompagnement social, y compris avec des partenaires spécialisés (Cap emploi, MDPH, médecine du travail).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 ##### 1 - Mieux intégrer, piloter et contrôler le processus médico-administratif
 
@@ -3723,7 +3661,6 @@ L'évaluation de l'état d'invalidité relève de l'échelon local, généraleme
 [^266]: 266 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2011, Chapitre XV L’invalidité et l’inaptitude dans le régime général, p. 393-426, La Documentation française, disponible sur www.ccomptes.fr. 267 Il aide à évaluer l’incapacité fonctionnelle des assurés et graduer les capacités restantes de l’assuré pour 16 activités. L’outil génère un avis indicatif, le médecin-conseil restant libre de sa décision. 268 De 41 % à 86 % avec une moyenne nationale de 67 %. 269 De 98 à 523 attributions pour 100 000 assurés, pour une moyenne nationale de 240. Cette hétérogénéité s'observe aussi en matière de première attribution et de renouvellement de l’AAH, mais est suivie dans le cadre du programme 157 Handicap et dépendance de la loi de finances annuelle.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 ###### Carte n° 2 : nombre moyen d’entrées en invalidité pour 100 000 assurés du régime général (2010-2017)
 
@@ -3754,7 +3691,6 @@ Toutefois, l’invalidité n’est pas mentionnée au nombre des utilisations pr
 [^271]: 271 Une fois par an en l’absence d’activité professionnelle connue, tous les semestres en cas d’activité et de perception d’une allocation de Pôle emploi, tous les mois dans les autres cas d’activité et tous les trimestres en cas de perception de l’ASI.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 Au regard de l’enjeu du paiement à bon droit des pensions d’invalidité, il importe que l’assurance maladie mette en place un rapprochement systématique des informations déclarées par les pensionnés avec celles contenues dans la base des ressources mensuelles. Au-delà, les informations relatives aux revenus professionnels (pensionnés) et aux ressources (pensionnés titulaires de l’ASI) perçus pourraient être pré-remplies sur les déclarations, les pensionnés étant alors appelés à les confirmer ou à les rectifier en produisant des justificatifs à cet effet.
 
@@ -3789,7 +3725,6 @@ En outre, l’invalidité est un domaine peu connu et suivi, malgré la fragilit
 En dépit de certains progrès, la gestion du risque d’invalidité demeure par ailleurs insuffisamment orientée vers l’accompagnement des pensionnés et vers le paiement à bon droit des pensions en fonction de l’évolution de leurs revenus et est obérée par des procédures et des outils incomplets ou obsolètes. Une gestion plus active s’impose afin de prendre en compte plus étroitement la situation et les besoins des assurés. En permettant de mieux réguler ce risque, les évolutions préconisées par la Cour justifieraient d’intégrer les pensions d’invalidité à l’ONDAM.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 La Cour formule ainsi les recommandations suivantes :
 
@@ -3834,7 +3769,6 @@ Les dispositifs de départ anticipé en vigueur sont aujourd’hui à l’origin
 [^274]: 274 Article L. 351-8 du code de la sécurité sociale.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 ### I - Des dispositifs nombreux, désormais à l’origine d’un départ à la retraite sur deux
 
@@ -3875,7 +3809,6 @@ Avant la réforme des retraites de 2014, la retraite progressive était un dispo
 [^276]: 276 Une alternative aurait pu consister à majorer la pension au titre des périodes cotisées au-delà de la durée d’assurance requise pour le taux plein avant l’atteinte de l’âge légal. Aujourd’hui, un assuré peut obtenir une majoration de pension pour des périodes cotisées au-delà de la durée d’assurance requise pour le taux plein, mais seulement pour les périodes postérieures à l’âge légal (surcote). 277 CNAV/COR/DREES/DSS, Motivations de départ à la retraite, novembre 2012.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 Les assouplissements apportés à l’accès à une retraite progressive ont accru l’attractivité de ce dispositif. Le nombre de ses nouveaux bénéficiaires reste néanmoins limité, avec près de 10 000 départs en 2017.
 
@@ -3914,7 +3847,6 @@ En 2016, les employeurs de salariés ont déclaré que 820 100 de leurs collabor
 [^282]: 282 Les déclarations d’exposition à des facteurs de pénibilité sont susceptibles d’être modifiées : les employeurs ont trois ans pour rectifier leur déclaration en cas de modification favorable au salarié et les salariés peuvent demander la modification de leur déclaration dans un délai de deux ans s’ils s’estiment lésés. 283 Manutention manuelle de charges, postures pénibles, vibrations mécaniques et agents chimiques dangereux.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 ##### 3 - La prise en compte de l’état de santé
 
@@ -3951,7 +3883,6 @@ Introduite par amendement dans la loi de réforme des retraites de 2003, la retr
 [^286]: 286 En 2014, le terme « incapacité permanente » a remplacé celui de « pénibilité ». 287 Ordonnance du 22 septembre 2017 relative à la prévention et à la prise en compte des effets de l'exposition à certains facteurs de risques professionnels et au compte professionnel de prévention. 288 Manutention manuelle de charges, postures pénibles, vibrations mécaniques et agents chimiques dangereux. Pour les salariés dont la maladie professionnelle est consécutive à une exposition à ces facteurs, les conditions de durée et de passage devant la commission sont levées pour un taux compris entre 10 % et 20 %. 289 Constituée par l'ensemble des trimestres validés. Elle comprend les périodes d'activité - effectivement cotisées - et certaines périodes d'interruption d'activité, les trimestres de majoration d'assurance accordés en fonction de certaines situations et les trimestres rachetés. 290 Périodes qui ont donné lieu à cotisations effectives à la charge de l'assuré à un régime de sécurité sociale.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 La RATH a une ampleur modeste : au régime général, 2 776 départs à ce titre sont intervenus en 2017 ; environ 3 000 par an sont projetés sur la période 2019-2023.
 
@@ -4000,7 +3931,6 @@ Le dispositif de départ anticipé pour carrière longue a été modifié à cha
 [^292]: 292 À la suite de cette réforme, sont réputés cotisés quatre trimestres de service national, quatre trimestres d’arrêt maladie ou AT-MP, l’ensemble des trimestres liés au congé maternité (nouveau), deux trimestres au titre de périodes d’indemnisation de l’invalidité (nouveau), quatre trimestres de chômage indemnisé (+ deux trimestres) et l’ensemble des trimestres de majoration de durée d’assurance attribués au titre du compte personnel de prévention de la pénibilité.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 À l’occasion des réformes, la logique sous-jacente aux dispositifs a pu évoluer : passage, en 2012, à une logique de carrière longue plutôt que « très longue » avec la suppression de la condition précitée des huit trimestres, puis en 2014 à une carrière moins contributive avec l’extension du champ des périodes assimilées à des périodes cotisées prises en compte, qui facilite la réunion de l’ensemble des trimestres nécessaires à une carrière reconnue « longue » ; passage pour la préretraite progressive à une logique de « pré-retraite partielle » en 2014 avec la possibilité de partir en retraite progressive avant l’âge légal ; passage à une logique plus collective dans l’évaluation des risques et leur financement pour le C2P en 2017.
 
@@ -4041,7 +3971,6 @@ La diversité de ces approches résulte notamment de la difficulté à définir 
 Certains dispositifs présentent de longue date d’importants facteurs de complexité. Ainsi, la liste des emplois relevant de catégories actives n’a pas été actualisée depuis plus de trente ans pour les affiliés à la CNRACL ; cela soulève des difficultés croissantes d’adéquation entre les corps et cadres d’emploi en vigueur et les conditions de classement de l’époque293, ainsi que des difficultés d’interprétation des textes sur le classement des emplois pour de nombreux employeurs294. Par ailleurs, le droit à bénéficier d’un départ anticipé au titre de la catégorie active repose sur des déclarations des employeurs parfois difficilement vérifiables. Dès lors, le dénombrement exact du nombre d’agents susceptibles de bénéficier d’un départ anticipé au titre des catégories actives est affecté d’incertitudes.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 S’agissant des dispositifs de création récente, la difficulté à cerner les catégories de personnes concernées a pu se traduire par l’instauration de dispositifs jugés trop complexes, soit pour les employeurs (C3P avant sa transformation en C2P), soit pour leurs bénéficiaires (RATH), ce qui a conduit à les adapter.
 
@@ -4068,7 +3997,6 @@ Dans les débats qui ont conduit à l’instauration des dispositifs récents de
 La plupart des dispositifs ne bénéficient pas d’une analyse documentée de l’espérance de vie de leurs bénéficiaires, du fait notamment de leur création récente qui ne permet pas de disposer des données nécessaires (pénibilité, par exemple).
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 Des données existent cependant pour deux dispositifs majeurs : les catégories actives de la fonction publique et les carrières longues.
 
@@ -4095,7 +4023,6 @@ La Cour a examiné l’évolution des départs anticipés en retraite dans trois
 Au régime général, la part des départs anticipés à la retraite entrant dans le champ de l’enquête de la Cour est passée de 24,4 % des départs en 2011 à 46,1 % en 2017. Dans les régimes de fonctionnaires, la part des départs anticipés est même devenue majoritaire au cours de la même période : elle a atteint 56,2 % des départs en 2017, contre 37,7 % en 2011.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 <!-- tableau id=p226-t210 pages=226 -->
 - **Titre** : Tableau n° 27 : nombre de départs anticipés à la retraite au régime général et dans les régimes de fonctionnaires en 2011 et en 2017
@@ -4153,7 +4080,6 @@ L’importance des flux de départs anticipés à la retraite contribue à un ta
 [^301]: 301 Du fait de la structure des emplois et des carrières dans les fonctions publiques territoriale et hospitalière, notamment le nombre élevé d’agents de catégorie C de la filière technique dans la fonction publique territoriale et d’agents relevant de la catégorie active dans la fonction publique hospitalière.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 ###### Activité des seniors en France et dans l’Union européenne
 
@@ -4198,7 +4124,6 @@ Source : CNAV.
 [^303]: 303 Le relèvement de la durée de cotisation nécessaire pour une retraite à taux plein à partir de 2009, l’arrivée de générations ayant commencé à travailler après 16 ans (scolarité obligatoire jusqu'à cet âge à partir de la génération 1953) et le resserrement tardif des justificatifs à produire à l’appui de demandes de régularisation de cotisations arriérées qui permettaient à de nombreux assurés de bénéficier du dispositif de retraite anticipée ont entraîné une chute – de 80 % – des entrées dans ce dispositif en 2009.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 b) Des évolutions contrastées du nombre global de pensions
 
@@ -4247,7 +4172,6 @@ Les réformes des retraites intervenues depuis 2003 ont visé à relever l’âg
 [^306]: 306 HENRY, M., SOULAT, L., Les fonctionnaires relevant de la catégorie active, une population en baisse, Questions retraite et solidarité, n° 21, 2018.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 ##### 1 - Une baisse, suivie d’une progression ralentie de l’âge moyen de départ de l’ensemble des nouveaux retraités…
 
@@ -4356,7 +4280,6 @@ Hommes Femmes
 Note : l’âge moyen des carrières longues ne figure pas à l’annuaire statistique 2014 de la CNAV. Source : Cour des comptes, à partir de données de la CNAV.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 Cet âge moyen a également augmenté pour les catégories actives où certains corps (policiers, douaniers) partent à la retraite en moyenne à un âge proche de leur limite d’âge. Cette augmentation a été plus forte que pour les catégories sédentaires. Ce constat va de pair avec un nombre important de reports de limite d'âge308. En 2017, 55 % des policiers et 48 % des surveillants de la pénitentiaire sont partis à la retraite suite à un report de limite d'âge. Par ailleurs, il peut être observé que les durées de service sont en moyenne plus longues pour les catégories actives que pour les catégories sédentaires309.
 
@@ -4422,7 +4345,6 @@ Ainsi, si les bénéficiaires des carrières longues, de l’inaptitude au cas d
 [^310]: 310 Les durées de carrière assez longues des inaptes ex-invalides (160 trimestres, contre 120 pour les inaptes non-invalides) résultent pour partie de l’assimilation des périodes d’indemnisation de l’invalidité à des périodes cotisées. De même, la carrière des bénéficiaires de départs anticipés pour incapacité permanente comprend en moyenne un nombre élevé de périodes validées au titre d’arrêts de travail pour maladie ou accident du travail ou maladie professionnelle (90 % des hommes et 93 % des femmes ont validé au moins un trimestre à ce titre), ou de chômage (plus de 40 % des bénéficiaires ont connu une période de chômage dans les cinq années précédant leur départ à la retraite).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 #### B - Un important montant de dépenses supplémentaires
 
@@ -4455,7 +4377,6 @@ En 2016, selon la DREES316, les dispositifs de départ anticipé entrant dans le
 [^314]: 314 Données comptables des régimes pour les années considérées. 315 En 2012, cinq ans d’écart entre l’âge d’ouverture de droit commun (60 ans) et celui propre aux catégories actives (55 ans) ; en 2016, pour les assurés nés en 1955, sept ans d’écart entre l’âge d’ouverture de droit commun (62 ans) et celui des catégories actives (maintenu à 55 ans). 316 Sur la base de son échantillon inter-régimes.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 <!-- tableau id=p238-t206 pages=238 -->
 - **Titre** : Tableau n° 31 : part des départs anticipés dans les dépenses de pension de retraite de droit propre en 2016 (en Md€)
@@ -4509,7 +4430,6 @@ La part des 55-69 ans cumulant une activité professionnelle et une pension de r
 [^317]: 317 Voir chapitre III du présent rapport.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 À cet égard, si l’on exclut les systèmes de retraite à cotisations
 
@@ -4540,7 +4460,6 @@ De surcroît, si le C2P demeure financé par des ressources spécifiques, celles
 [^323]: 323 Hormis la prise en compte de certaines primes dans la pension et le cas spécifique des militaires avec un taux de contribution au CAS « Pensions » majoré. 324 Pour effectuer sa déclaration et déterminer l'exposition des salariés aux risques, l'employeur peut utiliser les postes (ou métiers) définis par un accord collectif de branche étendu ou par un référentiel professionnel de branche homologué par arrêté ministériel. Dans une certaine mesure, les branches professionnelles ont ainsi reçu compétence pour préciser le périmètre d’une partie des droits à la retraite.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4597,7 +4516,6 @@ Dans le cadre du présent rapport, la Cour analyse quatre domaines, importants �
 [^325]: 325 DREES, Les dépenses de santé en 2018, édition 2019. 326 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, Chapitre IV Dix ans d’évolution des systèmes de soins et de prise en charge des dépenses de santé en Europe : de profonds changements, des enseignements pour des réformes du système de soins en France, p. 131-168, La Documentation française, disponible sur www.ccomptes.fr. 327 Voir chapitre I du présent rapport.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 Dans un premier chapitre, la Cour examine les dépenses de transport des secteurs sanitaire (5 Md€ en 2017) et médico-social (plus de 1 Md€). Alors que les dépenses du secteur sanitaire, financées à plus de 90 % par l’assurance maladie, sont très dynamiques, les leviers de régulation disponibles sont sous-utilisés devant notamment l’opposition des professionnels du transport. Avec d’autres mesures visant à agir sur l’offre et la demande de transport, la Cour appelle à intégrer au budget des établissements de santé l’ensemble des dépenses qu’ils prescrivent, comme c’est déjà le cas pour la plupart des établissements médico-sociaux.
 
@@ -4642,7 +4560,6 @@ Depuis les précédents constats de la Cour, la situation n’a pas connu d’am
 [^328]: 328 Dans ce chapitre, sont traités les transports effectués par la voie terrestre. 329 L’expression « transports sanitaires » désigne les transports en ambulance ou en VSL ; le « transport assis professionnalisé » les transports en VSL ou en taxi conventionné. 330 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2012, chapitre XI Les transports de patients à la charge de l’assurance maladie, p. 309-338, et septembre 2015, chapitre X L’insuffisance rénale chronique terminale : favoriser des prises en charge plus efficientes, p. 345-378, La Documentation française, disponibles sur www.ccomptes.fr. 331 Rapport conjoint IGAS-IGF-IGA (Revue de dépenses relative aux transports sanitaires, avril 2016) ; rapport présenté par D. EYSSARTIER, pour le ministère de la santé, Rénovation du modèle économique pour le transport sanitaire terrestre, 2010.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 ### I - Des dépenses élevées, croissantes et encore en partie mal connues
 
@@ -4689,7 +4606,6 @@ En Allemagne, les frais de transport sanitaire peuvent être pris en charge par 
 Entre 2011 et 2017, les dépenses de transport de malades (hors budgets des établissements) ont augmenté de 33 % pour le régime général (France métropolitaine), soit de 4,1 % par an en moyenne.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 Cette augmentation s’explique pour près d’un tiers par des évolutions tarifaires et fiscales335 et, pour les deux autres tiers, par l’augmentation du nombre des trajets et distances parcourus. Cette dernière évolution recouvre une hausse de la part des taxis dans le total des trajets, une réduction de celle des VSL et une stabilité de celle des ambulances.
 
@@ -4758,7 +4674,6 @@ Cependant, certaines catégories de dépenses n’ont pu être estimées337, non
 [^336]: 336 Comptes administratifs 2017 des ESMS consolidés par la CNSA. 337 Il s’agit en particulier de l’action sociale des caisses d’assurance maladie, de majorations pour transport de l’allocation d’éducation de l’enfant handicapé (AEEH) financées par certains départements et de l’aide sociale départementale.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 #### B - Des carences importantes quant à la connaissance de la dépense et de la qualité du service rendu
 
@@ -4793,7 +4708,6 @@ Toutefois, des disparités importantes se manifestent entre des départements fo
 [^338]: 338 Données régime général, hors remboursements par l’intermédiaire de mutuelles. 339 Quelques études régionales ont été recensées, dont une publication conjointe ARS / ANAP d’octobre 2013 portant sur les régions Rhône-Alpes et Champagne-Ardenne. 340 Creuse, Haute-Marne, Lozère, Alpes-de-Haute-Provence, Nièvre, Indre, Ardèche, Ardennes, Yonne, Haute-Corse.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 ###### Les transports de malades dans les Bouches-du-Rhône
 
@@ -4830,7 +4744,6 @@ Les obligations applicables aux transports médico-sociaux visent principalement
 [^343]: 343 Le coefficient de corrélation est de 0,55. 344 Dans une communication à la commission des finances du Sénat sur le Fonds de financement de la CMU-C (mai 2015), la Cour avait relevé que la consommation de transports de malades par les bénéficiaires de la CMU-C était supérieure en 2013 de 162 % à la consommation moyenne d’un assuré social. Cet écart ne pouvait être expliqué par la seule incidence des différences d’âge, de sexe et d’état de santé des titulaires de la CMU-C par rapport aux autres assurés du régime général. 345 CNSA, étude « repères » sur la perception des « marqueurs de charges en accompagnement » dans les établissements médico-sociaux, septembre 2018.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 En définitive, le suivi de la qualité des prestations de transport est mal assuré. Seules deux entreprises de transport sur les 5 600 que compte le secteur se sont volontairement engagées dans une démarche de certification selon un référentiel de 2013346, établi par le secteur lui-même. Si certaines ARS et CPAM mènent quelques contrôles, elles échangent peu les informations dont elles disposent. Les plaintes et réclamations qui leur sont adressées ne sont pas consolidées à des fins de connaissance statistique et de correction des situations anormales pouvant être observées.
 
@@ -4910,7 +4823,6 @@ Pour être complet, il conviendrait aussi de prendre en compte près de 70 situa
 [^348]: 348 Ces situations correspondent aux 68 cases blanches du graphique n° 19, et à l’application pour certaines d’entre elles d’un ou de plusieurs motifs d’exonération de la franchise de remboursement à la charge des patients.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 De fait, la réglementation est peu lisible, sinon peu cohérente, comme le montrent les exemples non limitatifs ci-après :
 
@@ -4945,7 +4857,6 @@ Enfin, certains types de transport ne font l’objet d’aucune prise en charge 
 L’inscription prépondérante des dépenses de transports médico-sociaux au budget des ESMS concourt à en assurer la maîtrise. Plusieurs instruments visent en principe à maîtriser les dépenses de transport de malades, mais ils sont dispersés et peu cohérents. L’augmentation rapide des dépenses traduit ainsi une régulation défaillante, qu’il s’agisse de l’offre de transport ou de sa prescription médicale. Elle s’accompagne de fréquentes irrégularités au détriment de l’assurance maladie.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 #### A - Un encadrement insuffisant de l’offre de transport
 
@@ -4982,7 +4893,6 @@ Ils résultent d’un dispositif juridique à trois étages : un arrêté du min
 [^355]: 355 Les agréments obtenus sont cédés avec le véhicule pour un montant qui atteindrait parfois 300 k€ alors qu’ils sont octroyés gratuitement par la puissance publique. Ce « marché gris » constitue un frein pour adapter l’offre aux besoins. 356 Elle comporte à ce jour huit avenants, le plus récent remontant au 20 mars 2017.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 S’agissant des courses effectuées en taxi, la part kilométrique est plus importante que pour les VSL. Des plafonds variables par département, parfois très avantageux, s’appliquent à la facturation à l’assurance maladie des temps d’attente et des retours à vide.
 
@@ -5013,7 +4923,6 @@ Par ailleurs, les délégués de l'assurance maladie rendent visite à des méde
 En direction des professionnels en services hospitaliers, l’assurance maladie déploie souvent des actions de « pédagogie », faute de mieux. En effet et sauf exception, le praticien hospitalier ayant prescrit le transport ne peut être identifié, son identifiant individuel (RPPS) n’étant pas indiqué sur le « bon de transport » qui tient lieu de prescription médicale. Comme la
 
 <!-- p. 268 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 Cour l’a constaté359, la plupart des établissements n’appliquent pas l’obligation légale360 d’identification des médecins qui y exercent. En mai 2017, la CPAM du Var constatait par exemple que 99,8 % des factures de transports issues de prescriptions hospitalières ne comportaient pas le numéro RPPS du praticien.
 
@@ -5042,7 +4951,6 @@ En principe, une prescription médicale préalable doit constater la nécessité
 [^364]: 364 D’après le rapport relatif aux charges et produits pour 2016 (CNAM, juillet 2015). 365 Arrêté du 23 décembre 2006 fixant le référentiel de prescription des transports prévu à l’article R. 322-10-1 du code de la sécurité sociale ; « fiches repères » établies par la CNAM et validées par la HAS portant sur les transports pour séances de dialyse et pour les patients en suivi itératif spécialisé de psychiatrie.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 Le fait que le médecin prescripteur soit tenu d'observer la « plus stricte économie compatible avec la qualité, la sécurité et l'efficacité des soins »366 doit en principe écarter l’usage abusif du transport de malades dans le contexte d’un périmètre étendu de situations prises en charge par l’assurance maladie.
 
@@ -5071,7 +4979,6 @@ Ainsi, en 2018, une cinquantaine de signalements de prescripteurs médicaux ou d
 De même, en 2018, l’ARS Hauts-de-France a reçu 109 plaintes, pour des cas de comportement inadapté à l’égard du patient, d’activité sans attestation préfectorale à jour ou d’exploitation d’ambulances en dehors de l’activité de transport sanitaire. Elles ont entraîné des sanctions à l’encontre de dix entreprises de transport sanitaire (rappel à la réglementation, mise en demeure, retrait temporaire d’agrément).
 
 <!-- p. 272 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 ### III - Responsabiliser les prescripteurs, les patients et les transporteurs
 
@@ -5128,7 +5035,6 @@ Ces initiatives, si elles sont inégalement abouties, ont permis à plusieurs é
 [^370]: 370 ANAP, Améliorer la gestion des transports de personnes handicapées, Tome 1 : Retour d’expériences, mai 2016.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 ##### 2 - Transférer au budget des établissements de santé l’ensemble des dépenses de transport qu’ils prescrivent
 
@@ -5159,7 +5065,6 @@ Avec ces précautions, l’intégration aux budgets des établissements hospital
 [^373]: 373 Note de présentation de la mission « flash » de l’IGAS n° 2018-135, sur la mise en œuvre de l’article 80 de la LFSS pour 2017, p. 7. 374 Des enquêtes ont été diligentées de manière récurrente par la direction générale de la concurrence, de la consommation et de répression des fraudes, notamment en Languedoc Roussillon (14 enquêtes en dix ans), débouchant sur quatre procédures. 375 Un groupe de travail constitué fin 2018 doit rendre ses conclusions en 2019. 376 L’ARS de Nouvelle Aquitaine a engagé un projet en ce sens. 377 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2012, chapitre XI Les transports de patients à la charge de
 
 <!-- p. 276 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 Dans le champ médico-social, la prise en charge des dépenses de transport par les établissements constitue la règle et la facturation à l’assurance maladie par les transporteurs l’exception. Afin de mettre sous tension l’ensemble des dépenses de transport médico-social, il conviendrait d’intégrer ce poste de dépenses aux budgets des centres médico-psycho-pédagogiques (CMPP) et d’action médico-sociale précoce (CAMPS).
 
@@ -5192,7 +5097,6 @@ Afin de faire jouer à la franchise un rôle plus actif dans la maîtrise des d�
 [^380]: 380 Titulaires de la CMU-C, de l’ACS ou de l’AME, femmes enceintes à partir du 6ème mois jusqu’au 12ème jour faisant suite à l’accouchement, assurés de moins de 18 ans. Par ailleurs, un autre plafond, également fixé à 50 € par an, s’applique aux participations forfaitaires demandées aux assurés, sous certaines exceptions, au titre des actes médicaux, des analyses de biologie médicale et des examens de radiologie.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 #### C - Organiser les transports de manière plus cohérente
 
@@ -5225,7 +5129,6 @@ Une orientation analogue devrait s’appliquer au secteur médico-social, dans l
 [^382]: 382 Au-delà de ce seuil, une demande d’entente préalable doit être transmise et le service médical doit donner son accord.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 ##### 3 - Assurer une meilleure adéquation des véhicules aux besoins
 
@@ -5258,7 +5161,6 @@ Une dématérialisation complète de l’ensemble des données entrant dans la f
 [^384]: 384 CNAM, Rapport sur l’évaluation des charges et produits de l’assurance maladie pour 2020, juillet 2019.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -5323,7 +5225,6 @@ En 2018, les juridictions financières ont effectué une enquête sur ce domaine
 [^385]: 385 Les ACE liés à l’activité de praticiens salariés d’établissements privés lucratifs représentent un enjeu limité (11 M€ de dépenses d’assurance maladie en 2017). La quasi-totalité des praticiens intervenant dans ces établissements n’en sont pas salariés et facturent leurs actes dans les mêmes conditions que les praticiens libéraux de ville. 386 Les soins de suite et de réadaptation (SSR) et la psychiatrie n’étaient pas compris dans le champ de l’enquête. 387 CRC Auvergne-Rhône-Alpes, Bourgogne-Franche-Comté, Bretagne, Grand Est, Hauts-de-France, Ile-de-France, La Réunion, Normandie, Nouvelle-Aquitaine, Occitanie, Pays de la Loire. 388 CHU de Caen, de Dijon, de La Réunion et de Lille ; centres hospitaliers de Bagnols-sur-Cèze, de Calais, de Compiègne-Noyon, de la Côte Basque, de Dole, de La Ferté-Bernard, de Guingamp, de Guise, de Moulins-Yzeure, de Niort, de Pontoise, de Saint-Brieuc, de Soissons et de Wissembourg.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 Malgré l’augmentation rapide des dépenses qu’ils enregistrent, les actes et consultations externes restent un domaine d’activité largement méconnu, y compris par les établissements eux-mêmes (I). Au-delà des actions visant à améliorer leur organisation et leur facturation par les établissements de santé, les actes et consultations externes doivent pleinement concourir aux politiques engagées par les pouvoirs publics afin de recomposer l’offre de soins hospitaliers et améliorer l’accès aux soins des patients dans le cadre territorial (II).
 
@@ -5362,7 +5263,6 @@ Un peu plus du quart correspondait à l’activité des services d’urgences (s
 [^391]: 391 L’assurance maladie prend en charge une part prépondérante et croissante des ACE effectués par les établissements publics de santé (84,2 % en 2017, contre 81,9 % en 2013). 392 NGAP : nomenclature générale des actes professionnels. 393 CCAM : classification commune des actes médicaux. 394 ATU : forfait d’accueil et de traitement des urgences.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 <!-- tableau id=p290-t203 pages=290 -->
 - **Titre** : Tableau n° 35 : nature des dépenses d’assurance maladie relatives aux actes et consultations externes en 2017
@@ -5416,7 +5316,6 @@ Ainsi, l’évolution des dépenses liées à la NGAP et à la CCAM reflète pou
 [^396]: 396 Selon le rapport de la commission des comptes de la sécurité sociale de juin 2018, le sous-objectif soins de ville de l’ONDAM aurait connu une augmentation spontanée (avant économies et revalorisations) de 18 955 M€ entre 2010 et 2017, soit +25,4 % au total et +3,3 % de hausse annuelle moyenne. 397 Dossier statistique de la DREES associé à l’avis du Haut conseil pour l'avenir de l'assurance maladie du 22 juin 2017 « Médecine spécialisée et second recours ». 398 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, chapitre V Le virage ambulatoire du système de santé : de nouvelles transformations à engager, en ville comme à l’hôpital, p. 169-202, La Documentation française, disponible sur www.ccomptes.fr. 399 À compter de 2017 ont été créées dans la NGAP des cotations particulières pour les consultations médicales dites complexes et très complexes.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 Par ailleurs, les dépenses liées aux forfaits techniques d’imagerie (FTN), dont la progression était particulièrement élevée, décélèrent en 2017, sous l’effet de mesures tarifaires prises par l’assurance maladie400.
 
@@ -5467,7 +5366,6 @@ L’activité d’ACE est réputée par nature déficitaire pour les établissem
 [^403]: 403 Cour des comptes, Rapport public thématique, L’avenir de l’assurance maladie : assurer l’efficience des dépenses, responsabiliser les acteurs, La Documentation française, novembre 2017, 287 p., disponible sur www.ccomptes.fr ; Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, chapitre V Le virage ambulatoire du système de santé : de nouvelles transformations à engager, en ville comme à l’hôpital, p. 169-202, La Documentation française, disponible sur www.ccomptes.fr. 404 Soit 50 M€ de dépenses supplémentaires pour l’assurance maladie en année pleine. 405 Il s’agit notamment du forfait d’accueil et de traitement des urgences (ATU) et du forfait de sécurité et environnement hospitalier (SE), soit 294 M€ et 55 M€ de dépenses en 2017. Le forfait de sécurité et environnement hospitalier a pour objet de couvrir les dépenses résultant de soins non suivis d’une hospitalisation, mais nécessitant la mise à disposition de moyens techniques propres à ce mode de prise en charge.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 En raison de la faiblesse de leurs outils de comptabilité analytique et du manque de fiabilité des données recueillies, la plupart des établissements contrôlés ont éprouvé des difficultés à documenter cet aspect de l’enquête des juridictions financières.
 
@@ -5500,7 +5398,6 @@ De manière générale, les ACE sont un enjeu peu pris en compte par les établi
 [^407]: 407 De telles instances de pilotage dédiées à l’activité externe ne sont certes pas obligatoires ; elles traduisent néanmoins une approche plus aboutie de l’activité. 408 Les « consultations avancées » sont des consultations réalisées par des praticiens d’un établissement de santé (établissement employeur) dans un autre établissement de santé.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 ###### Une visibilité réduite des ACE dans les hôpitaux contrôlés
 
@@ -5535,7 +5432,6 @@ Les actes et consultations externes sont une catégorie peu analysée et suivie 
 [^414]: 414 Endocrinologie, neurologie, pédiatrie et ophtalmologie. 415 Ce sont les activités de soins qui font l’objet d’une autorisation de l’ARS, la consultation externe n’étant qu’une modalité d’exercice de ces activités.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 #### A - Des innovations organisationnelles à diffuser
 
@@ -5574,7 +5470,6 @@ La mise en place de centres d’appels et de plateformes en ligne peut notableme
 [^417]: 417 Ce circuit comprend une succession d’étapes : accueil administratif, accueil médical, attente, consultation, reprise de rendez-vous ou programmation d’examens complémentaires, paiement, envoi du compte rendu. 418 Il s’agit de la constitution préalable du dossier administratif avant la venue du patient, qui permet un gain de temps à l’accueil le jour de la consultation.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 Le retour rapide d’information vers le médecin traitant est en outre crucial. Si le centre hospitalier de Dole a étendu à l’activité externe la « lettre de liaison » prévue pour l’hospitalisation qui doit être transmise au médecin traitant le jour de la sortie du patient, cette pratique est encore très peu répandue.
 
@@ -5611,7 +5506,6 @@ Historiquement, le financement par l’assurance maladie des séjours et ACE li�
 [^422]: 422 Cour des comptes, Rapport public annuel 2019, Tome II, Le suivi des recommandations de la Cour en 2018, Des exemples de recommandations en cours de mise en œuvre, La télémédecine, p. 380, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 La loi du 13 août 2004 relative à l’assurance maladie avait prévu le passage à une facturation directe en 2009, à l’instar des établissements privés lucratifs et des professionnels libéraux de santé.
 
@@ -5646,7 +5540,6 @@ La facturation aux AMC, qui s’appuie essentiellement sur des échanges papiers
 [^426]: 426 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2017, p. 25-26, La Documentation française, mai 2018, 132 p., disponible sur www.ccomptes.fr. 427 Par la loi de financement de la sécurité sociale pour 2018.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 Surtout, selon la direction générale des finances publiques, la part patient non recouvrée au bout d’un an s’élevait, en 2017, à 550 M€ au titre des séjours et des ACE (soit 3 % de la facturation hospitalière). Dans la plupart des établissements contrôlés, l’éloignement des régies des espaces de consultations est peu propice au paiement de son reste à charge par le patient qui quitte directement l’établissement après les soins. À cet égard, les montants encaissés en régie428 sont réduits par rapport aux sommes facturées aux patients au titre des ACE (8 % au centre hospitalier de Compiègne-Noyon, 5,2 % à celui de La Ferté-Bernard, 3,6 % à celui de Niort, 1,2 % au CHU de Caen, 0,3 % au centre hospitalier de Soissons).
 
@@ -5681,7 +5574,6 @@ Pour corriger les défauts du codage initial, les établissements ont parfois re
 [^430]: 430 Il s’agit de prises en charge impliquant la mobilisation coordonnée de plusieurs professionnels médicaux et paramédicaux ou socio-éducatifs ainsi qu’un temps de synthèse médicale, sans pour autant nécessiter une hospitalisation, conventionnelle ou de jour, ni le recours à un plateau technique.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 Dans les établissements contrôlés, les conditions de rémunération des prestataires de service qui concourent à optimiser les recettes d’ACE n’ont pas appelé, en l’espèce, d’observations. Un renforcement des compétences internes431 des établissements en matière de codage et de vérification de l’exhaustivité et de l’exactitude des ACE facturés à l’assurance maladie apparaît néanmoins nécessaire.
 
@@ -5718,7 +5610,6 @@ Réalisées par des praticiens d’un établissement de santé dans un autre ét
 [^432]: 432 À l’exclusion des consultations réalisées dans les services d’urgences et des consultations d’anesthésiste, obligatoires avant une intervention. 433 Il s’agit du nombre de patients distincts ayant été pris en charge au moins une fois dans un établissement anciennement sous dotation globale de financement (source : ATIH, « chiffres clés de l’activité externe », novembre 2017). 434 Article R. 6132-3 du code de la santé publique.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 ###### Les apports des consultations avancées entre hôpitaux
 
@@ -5747,7 +5638,6 @@ Compte tenu des inégalités qui affectent la répartition géographique de l’
 [^436]: 436 Article L. 6132-2 du code de la santé publique. 437 Ces consultations sont alors désignées sous le terme de consultations hors les murs. 438 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, Chapitre V Le virage ambulatoire du système de santé : de nouvelles transformations à engager, en ville comme à l’hôpital, p. 169-202, La Documentation française, disponible sur www.ccomptes.fr. 439 Cour des comptes, Rapport public annuel 2019, Tome II, Les urgences hospitalières : des services toujours trop sollicités, p. 211-239, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 ###### Des hôpitaux publics qui assurent des soins médicaux de proximité
 
@@ -5780,7 +5670,6 @@ Pour autant, ce pan d’activité est largement méconnu par le ministère de la
 [^443]: 443 Instaurées par la loi de modernisation de notre système de santé du 26 janvier 2016, les CPTS regroupent des professionnels de santé d’un même territoire sur une base volontaire. Elles auront plusieurs missions obligatoires : actions de prévention, garantie d’accès à un médecin traitant, réalisation de soins non programmés (obtention d’un rendez-vous dans la journée en cas de nécessité, organisation de l’accès à des spécialistes dans des délais admissibles) et maintien à domicile des personnes fragiles.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 D’autres progrès de gestion de l’activité d’actes et de consultations externes sont nécessaires, avec un soutien accru du ministère de la santé. Ainsi, les établissements de santé doivent organiser cette activité de manière plus efficiente afin de mieux en maîtriser les coûts et réduire son déséquilibre financier. Par ailleurs, le prochain achèvement de la mise en place d’une facturation directe, longtemps différée, marque un progrès important pour l’exhaustivité et l’exactitude de la facturation des ACE à l’assurance maladie. Il doit s’accompagner d’une clarification du champ des ACE par rapport à celui des séjours hospitaliers de jour.
 
@@ -5823,7 +5712,6 @@ Les efforts substantiels développés par le ministère de la santé, l’ABM et
 [^444]: 444 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2015, chapitre X L’insuffisance rénale chronique terminale : favoriser des prises en charge plus efficientes, p. 345-378, La Documentation française, disponible sur www.ccomptes.fr. 445 HAS, Évaluation médico-économique des stratégies de prise en charge de l’insuffisance rénale chronique terminale en France, octobre 2014. 446 Aux CHU d’Angers et de Rennes, au centre hospitalier du Havre, à l’Assistance publique-Hôpitaux de Marseille et auprès de l’équipe de coordination des prélèvements du centre hospitalier d’Avignon.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 ### I - Des résultats significatifs, mais qui peinent à couvrir les besoins en greffons
 
@@ -5866,7 +5754,6 @@ Le financement du dispositif sanitaire du prélèvement et de la transplantation
 [^448]: 448 Angers, Rennes, Le Havre, Avignon, Marseille. Ce sont ces équipes, composées de médecins et d’infirmiers, qui sont chargées de conduire les entretiens avec les proches.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 COUR DES COMPTES -->
 
 En 2017, plus de 337 M€ ont été consacrés à la greffe par l’assurance maladie, dont 160 M€ pour la tarification à l’activité des séjours liés à l’opération de transplantation elle-même, près de 66 M€ pour le prélèvement, 62 M€ pour le suivi post-greffe donnant lieu à des séjours à l’hôpital, notamment en cas de rejet et 50 M€ pour des activités transversales.
 
@@ -5905,7 +5792,6 @@ Entre 2013 et 2017, le nombre total annuel des greffes d’organe s’est accru 
 [^450]: 450 Coordination sujets décédés et donneurs vivants, astreintes, transports de greffons, typage HLA (incompatibilités), prise en charge des donneurs vivants, etc. 451 Un système analogue de financement (forfaits de prélèvements, GHM, FAG pour la greffe) s’applique à la moelle osseuse.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 COUR DES COMPTES -->
 
 ###### Graphique n° 21 : nombre de greffes, tous organes (2008-2017)
 
@@ -5971,7 +5857,6 @@ Les greffes de moelle ne sont pas, sur un plan global, caractérisées par la m�
 [^455]: 455 Pourcentage de tissus humains importés par les banques parmi les tissus distribués en France. 456 Fémurs, tibias, humérus.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 COUR DES COMPTES -->
 
 L’extrême rareté des bons appariements, qui sont de l’ordre d’une chance sur un million en raison des contraintes immunologiques, rend difficile la couverture des besoins nationaux par les seules ressources des dons faits en France. Ce phénomène est en outre accentué par le nombre réduit de prélèvements en France, qui fait que l’objectif du 2ème plan greffe 2012-2016 de couvrir, à des fins de sécurité, 35 % des besoins par des greffons nationaux n’a pu être atteint457. Pour pallier ces difficultés, la France participe à un réseau mondial interconnecté regroupant 73 pays, qui démultiplie les sources possibles de greffons.
 
@@ -6010,7 +5895,6 @@ Les débats qui ont entouré les campagnes de communication de l’ABM, puis l�
 [^459]: 459 En vertu du principe déontologique primum non nocere (ne pas nuire). 460 Contribution du Comité consultatif national d’éthique à la révision de la loi de bioéthique, septembre 2018, p. 22.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 Sans remettre en cause la disponibilité de greffons, cet afflux a mis en difficulté l’ABM, qui a dû, pendant une courte période, augmenter fortement le nombre de ses agents affectés à la réception, au contrôle et à l’enregistrement des courriers de refus. Elle assure avoir pu dans tous les cas effectuer les vérifications légales obligatoires, si bien qu’aucune personne ayant notifié une opposition au registre national n’a fait l’objet d’un prélèvement.
 
@@ -6035,7 +5919,6 @@ Afin de mieux orienter l’action de la coordination hospitalière et des servic
 [^464]: 464 À Angers, sur plus de 600 cas étudiés, on est ainsi passé de 9 cas non identifiés en 2013 à 2 en 2017 et de 5 non signalés à un seul.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 ##### 3 - Des résultats contrastés pour les prélèvements sur des sujets en état d’arrêt cardiaque Maastricht II et III
 
@@ -6070,7 +5953,6 @@ Selon les données publiées par le United States Renal Data System (USRDS) en 2
 [^465]: 465 Au Havre, par exemple, les premières réunions à ce sujet ont eu lieu à l’automne 2016 et l’autorisation de l’ABM n’est intervenue qu’en juillet 2018, près de deux ans plus tard.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 Le plan greffe 2017-2021 a une ambition encore plus élevée que pour Maastricht III. Ainsi, il vise 1 000 greffes de reins issues de donneurs vivants en 2021. Cet objectif prolonge la progression intervenue depuis le début de la décennie467 et s’inspire des résultats de certains de nos voisins.
 
@@ -6111,7 +5993,6 @@ Cette évolution a eu une portée considérable, puisque 35,5 % des sujets en é
 [^471]: 471 Le prélèvement d’un rein ou d’un morceau de foie est une opération lourde, qui entraîne un arrêt de travail pouvant être prolongé. Selon l’ABM, un donneur sur dix n’a pas repris d’activité professionnelle un an après le don et, à la même échéance, trois sur dix se plaignent toujours de douleurs.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 COUR DES COMPTES -->
 
 29,7 % en 2011 et 41,3 % en 2017. Par ailleurs, des prélèvements sur des sujets souffrant de certaines pathologies (hépatite C) se sont développés et le plan greffe prévoit d’étudier la faisabilité de greffes à partir de porteurs de marqueurs des virus HTLV 1-2 et VIH472. Au-delà, des tentatives de greffe sont engagées dans des cas d’incompatibilité immunitaire entre le donneur et le receveur.
 
@@ -6144,7 +6025,6 @@ En outre, il convient d’améliorer l’efficacité des équipes de coordinatio
 [^474]: 474 INSERM (CepiDc).
 
 <!-- p. 332 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 ##### 3 - Mieux prévenir les pathologies à l’origine de besoins de greffe
 
@@ -6173,7 +6053,6 @@ Ces nouveaux dispositifs, qui se sont multipliés au cours des années récentes
 [^477]: 477 Les premiers éléments de l’évaluation en cours du programme Sophia, qui vise à retarder les complications médicales en aidant les patients diabétiques à prendre en charge leur maladie et qui a progressivement couvert depuis son démarrage en 2008 près de 820 000 patients, sont attendus d’ici fin 2019. 478 Article 68 qui trouve notamment son origine dans les retours d’expérience du plan obésité 2010, interrompu en 2013. 479 45 à 70 ans, indice de masse corporelle supérieur à 25 kg/m2, glycémie comprise entre 1,10 et 1,26 g/l. Les inscriptions sont faites par le médecin généraliste, auprès desquels des campagnes d’information seront menées ; le contenu du programme consiste en dix séances collectives abordant tous les aspects du sujet. 480 Régimes, soutien psychologique, activité physique notamment.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 #### B - Porter une attention renouvelée à l’égalité des chances des patients
 
@@ -6210,7 +6089,6 @@ Ce progrès indéniable s’accompagne toutefois de difficultés qui n’ont pas
 [^481]: 481 En cas d’inscription sur la liste avec contre-indication temporaire, le score d’attribution d’un greffon est augmenté pendant une année au plus. 482 Ainsi, parmi les nouveaux patients en insuffisance rénale chronique terminale (IRCT) ayant débuté une dialyse préemptive en 2016, le taux d’inscription sur la liste d’attente différait fortement selon les régions : 38,2 % en Ile-de-France, 30,9 % en Midi-Pyrénées, mais 16,6 % en Lorraine, 15,6 % en Auvergne, 13,4 % dans les Hauts-de-France, 9 % à la Martinique et 6,5 % à La Réunion. Si l’on compare ces chiffres à ceux de 2014-2015, ces écarts ont augmenté en moyenne. 483 Haute Autorité de santé, Transplantation rénale, accès à la liste d’attente nationale, Méthode et recommandation pour la pratique clinique, octobre 2015.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 Depuis la mise en service d’une nouvelle version de l’algorithme en 2015, l’ABM a atténué la portée de l’absence de mutualisation d’une partie des greffons. Ainsi, elle a unifié les principes d’appariement aux niveaux local et national, mis en œuvre une mutualisation dans le cadre national des greffons non conservés par les établissements (au lieu d’une mutualisation interne aux régions administratives de l’agence) et défini des règles visant à favoriser les jeunes receveurs484 et certaines compatibilités, ainsi qu’à limiter les écarts d’âge entre donneurs et receveurs.
 
@@ -6243,7 +6121,6 @@ Les négligences et mauvaises pratiques qui affectent les données prises en com
 [^486]: 486 Ainsi, foie : 2011-12 et 2018 ; rein : 2015. Le dernier contrôle sur les allogreffes date de 2008-9. Les prochains audits concerneraient le cœur en 2020 et le rein en 2021. 487 Par ailleurs, des difficultés aiguës affectent les cellules souches hématopoïétiques. La base européenne Promise qui permet de suivre cette activité recèle en effet des lacunes importantes. L’ABM signale ainsi qu’en 2016, 5,6 % des allogreffes et 29,9 % des autogreffes n’étaient pas saisies. 488 C’est la date de la première dialyse qui est déversée depuis REIN (application qui suit les patients dialysés), et non celle en cours, qui devrait être prise en compte. L’écart entre ces deux dates à une portée importante pour apprécier la nécessité d’une nouvelle greffe. Seules certaines équipes interviennent pour corriger cette anomalie.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 COUR DES COMPTES -->
 
 #### C - Renforcer la surveillance de l’ensemble des maillons de la chaîne de la greffe
 
@@ -6276,7 +6153,6 @@ L’état de santé des patients greffés appelle lui aussi un suivi attentif. S
 [^490]: 490 Ses résultats ont été évoqués supra à propos des prélèvements sur des donneurs vivants. 491 Ces chiffres, issus des bases de données de l’ABM, sont en légère baisse depuis quelques années, l’âge toujours plus élevé des patients greffés ayant un impact négatif sur le taux de survie.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 COUR DES COMPTES -->
 
 ##### 3 - Suivre plus étroitement les performances des équipes de greffe
 
@@ -6315,7 +6191,6 @@ Afin de favoriser la qualité et la sécurité des soins, l’autorisation des a
 [^493]: 493 Sur laquelle devrait être répartie une dépense moyenne de 69 138 € par patient greffé en 2017. 494 Cour des comptes, Communication à la commission des affaires sociales du Sénat, Le rôle des CHU dans l’offre de soins, décembre 2018, 201 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 COUR DES COMPTES -->
 
 Une réflexion devrait par ailleurs être engagée sur le maillage des laboratoires d’analyse, généralement communs aux organes et à la moelle osseuse. Si, dans le premier cas, la nécessité de sécuriser le suivi et de disposer de résultats très rapidement et à toute heure du jour et de la nuit impose un maillage assez étroit (29 laboratoires au total, soit plus d’un par région495) et un fonctionnement 24 heures sur 24496, les contraintes sont moindres s’agissant des greffes de cellules souches hématopoïétiques. Dans ce dernier cas au moins, des économies d’échelle permettant de réduire les tarifs pourraient être réalisées en spécialisant un nombre réduit de plateformes, dont une ouverture nocturne ne serait pas nécessaire497.
 
@@ -6346,7 +6221,6 @@ Au-delà de réussites indéniables, plusieurs signes préoccupants affectent ce
 [^499]: 499 Cette faiblesse structurelle de notre système de santé a été fréquemment relevée par la Cour. Voir Cour des comptes, Rapport public thématique, L’avenir de l’assurance maladie : assurer l’efficience des dépenses, responsabiliser les acteurs, La Documentation française, novembre 2017, 287 p., disponible sur www.ccomptes.fr. 500 Un typage HLA complet par NGS est facturé 25 € en Allemagne, contre 1 890 € en France.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 Afin de donner un nouvel élan à la politique des greffes, il convient notamment d’actionner les leviers qui peuvent conduire, à moyen terme, à rééquilibrer l’offre et la demande de greffons, d’identifier et de faire prévaloir les modes d’organisation du prélèvement les plus pertinents, de mettre en œuvre un plan de sécurisation des pratiques des équipes de transplantation et des données médicales des patients greffés et de resserrer les règles d’autorisation des activités de transplantation.
 
@@ -6391,7 +6265,6 @@ Indépendamment de ces questions éthiques étrangères à ses attributions, la 
 Cette enquête fait ressortir la diversité de l’offre de PMA, supervisée par l’Agence de la biomédecine et assurée sur la majeure partie du territoire par des centres publics et privés, et l’effort financier significatif consacré à cette activité par l’assurance maladie (I). Pour autant, les résultats de la PMA ne sont pas optimaux, qu’il s’agisse du taux de naissances par tentative, de l’adéquation des dons de gamètes aux besoins ou de la place de la recherche française au niveau international (II). Compte tenu des efforts consentis, les enjeux d’efficience propres à l’assistance médicale à la procréation doivent être mieux pris en compte (III).
 
 <!-- p. 348 -->
-<!-- entete-page: 348 COUR DES COMPTES -->
 
 ### I - Une offre diversifiée, un coût significatif pour l’assurance maladie
 
@@ -6426,7 +6299,6 @@ De premiers résultats confirment les risques propres à la PMA, mis en lumière
 [^503]: 503 L’agence britannique HFEA (Human Fertilisation and Embryology Authority) intervient pour sa part dans les seuls domaines de la PMA et de l’embryologie, sans couvrir le diagnostic prénatal comme le fait l’ABM. 504 À titre d’exemple, la fréquence des malformations congénitales passe en analyse multivariée de 2,4 % pour les naissances hors FIV à 3 % pour les naissances issues de FIV, sans augmentation du risque pour les anomalies chromosomiques (dont la fréquence avoisine 0,12 %). 505 Lorsque le placenta n’est pas localisé en haut de l’utérus. La présence d’un placenta prævia expose à des risques d’hémorragie et de naissance prématurée.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 COUR DES COMPTES -->
 
 Ces constats confirment la nécessité d’un suivi thérapeutique attentif des femmes engagées dans un parcours de FIV et des nouveau-nés qui en sont issus.
 
@@ -6463,7 +6335,6 @@ Pour la FIV, l’activité de don d’ovocytes est exercée à hauteur de 83 % p
 Un peu plus de la moitié des départements, concentrant plus de 70 % de la population des femmes de 20 à 39 ans, disposent d’une offre de fécondation in vitro. Selon le cas, elle émane de structures publiques ou privées, ou relève au contraire d’un seul secteur. Ainsi, pour 14 des 52 départements disposant d’une offre de FIV, cette offre a exclusivement un caractère privé lucratif ; les prestations concernées peuvent alors faire l’objet de dépassements d’honoraires plus ou moins importants.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 COUR DES COMPTES -->
 
 ###### Carte n° 4 : offre de soins en fécondation in vitro (2016)
 
@@ -6488,7 +6359,6 @@ Le coût de la PMA pour l’assurance maladie peut cependant être approché en 
 [^508]: 508 46 laboratoires ont eu une activité inférieure ou égale à 100 inséminations artificielles en 2017, dont 27 ont eu une activité inférieure ou égale à 50 inséminations. 509 Parmi eux, sept centres ont réalisé moins de 150 fécondations in vitro.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 COUR DES COMPTES -->
 
 <!-- tableau id=p354-t210 pages=354 -->
 - **Titre** : Tableau n° 39 : coût d’une tentative de PMA pour l’assurance- maladie (2016)
@@ -6541,7 +6411,6 @@ En valorisant, à l’aide de l’estimation de leur coût moyen, les tentatives
 [^511]: 511 Le montant de la MIG PMA s’est élevé à 19 M€ en 2018. 512 Pour la part qui n’est pas déjà couverte par la MIG AMP.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 COUR DES COMPTES -->
 
 Au regard de cette estimation, le coût moyen pour l’assurance maladie d’une naissance résultant d’une insémination artificielle ressortait en 2016 à 7 088 € et celui d’une naissance résultant d’une fécondation in vitro, toutes modalités confondues, à 13 849 €.
 
@@ -6574,7 +6443,6 @@ Certains pays européens présentent cependant des taux de naissance par tentati
 [^516]: 516 Pour mémoire, les banques de spermes étrangères, au premier rang desquelles la banque danoise, commercialisent des paillettes à des prix compris entre 30 et 200 euros en fonction des exigences d’anonymat des donneurs. Ces opérations s’inscrivent dans un cadre mercantile strictement proscrit par la législation française. 517 Centre d'étude et de conservation des œufs et du sperme humains.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 COUR DES COMPTES -->
 
 #### A - Des marges de progrès en matière de taux de naissances et de grossesses multiples
 
@@ -6627,7 +6495,6 @@ La prise en considération des naissances multiples dans l’appréciation de la
 Forme d’assistance à la procréation la plus simple, la moins invasive et la moins coûteuse, l’insémination est proposée en France en traitement de première intention, tandis qu’elle est moins pratiquée dans la plupart des autres pays européens.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 ###### Graphique n° 23 : recours à la PMA en Europe (2013)
 
@@ -6696,7 +6563,6 @@ Les inséminations artificielles sont elles aussi à l’origine d’un risque a
 [^521]: 521 Finlande, Belgique, Danemark (pour le taux de grossesses multiples liées à une FIV).
 
 <!-- p. 362 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 #### B - Des résultats médiocres en matière de PMA avec don de gamètes, malgré des progrès récents
 
@@ -6731,7 +6597,6 @@ La conjonction de ces mesures a dynamisé l’offre d’ovocytes, qui a doublé 
 [^523]: 523 Les textes imposant de servir en priorité la receveuse, le nombre d’ovocytes recueillis (en moyenne 9,3 pour les prélèvements hors don) peut être insuffisant pour garantir statistiquement une grossesse ultérieure, d’autant que certains ovocytes supportent mal une congélation.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 COUR DES COMPTES -->
 
 b) Le dynamisme des prises en charge en dehors du territoire national
 
@@ -6794,7 +6659,6 @@ En dépit des progrès observés depuis que les personnes sans enfant sont autor
 En France, les donneuses d’ovocytes bénéficient d’une prise en charge à l’euro près de l’ensemble des frais liés au don, qu’ils soient médicaux ou non (transport, hébergement, perte de salaire), sur présentation de justificatifs. Les pays européens qui enregistrent de meilleurs résultats que la France en matière de dons leur attribuent des indemnisations forfaitaires (750 £ au minimum au Royaume-Uni, 900 à 1 000 € en Espagne, 2 000 € en Belgique).
 
 <!-- p. 366 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 Par ailleurs, les centres privés de PMA, qui accueillent près de la moitié des patientes françaises, ne sont pas autorisés à recueillir et conserver les gamètes destinés au don, alors que leur clientèle peut être à même de sensibiliser des donneuses et donneurs potentiels. Dans son rapport de janvier 2018 sur l’application de la loi de bioéthique, l’ABM estimait que la révision de la loi pourrait être l’occasion « de réfléchir à l’opportunité et le cas échéant aux conditions d’une extension au secteur privé lucratif de l’activité de don, pour favoriser le don d’ovocytes ». Une évolution de cette nature demanderait à être fortement encadrée afin de garantir le respect du principe de gratuité du don.
 
@@ -6831,7 +6695,6 @@ Pris en application de la loi relative à la bioéthique de 2011, un arrêté du
 Ce dispositif à double détente, contraignant à passer par une recherche biomédicale autorisée par l’ANSM, puis par une autorisation de l’ABM ou du ministre de la santé, est d’un maniement lourd et complexe pour les équipes médicales, qui ne sont donc pas incitées à rechercher et tester des procédés novateurs en matière de PMA.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 COUR DES COMPTES -->
 
 ##### 2 - Une recherche clinique française plus présente sur la préservation de la fertilité que sur la médecine de la reproduction
 
@@ -6866,7 +6729,6 @@ Jusqu’à récemment, il n’était pas conduit de recherche biomédicale sur c
 Considérée en France comme un soin, la PMA est prise en charge à 100 % par l’assurance-maladie dans la limite de six inséminations intra-utérines et de quatre tentatives de fécondation in vitro pour les femmes. Il n’en est pas de même dans d’autres pays, où l’accès à la PMA obéit à des critères plus souples, mais où la prise en charge, déterminée par les organismes financeurs, est plus restrictive.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 Ce principe de remboursement intégral, propre à la France, connaît certains aménagements, tenant à la fois aux dépassements pratiqués par certains médecins exerçant dans le secteur privé et aux facturations supposées pallier dans certains centres privés de PMA l’incomplétude de la nomenclature.
 
@@ -6897,7 +6759,6 @@ Par ailleurs, l’ABM devrait élargir le champ des évaluations annuelles des r
 [^527]: 527 Dans ce graphique, les résultats standardisés des centres sont présentés dans un ordre décroissant sous la forme de points numérotés, le graphique faisant par ailleurs apparaître un intervalle de confiance autour de la moyenne nationale en fonction du volume d’activité. 528 Pour les seuls transferts d’embryons non congelés. ABM, Évaluation des résultats des centres d’assistance médicale à la procréation pratiquant la fécondation in vitro en France, rapport national des résultats 2016. 529 ABM, Évaluation des résultats des centres d’assistance médicale à la procréation pratiquant l’insémination artificielle intra-utérine in vitro en France, rapport national des résultats 2016.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 #### C - Actualiser la nomenclature des actes de biologie afin d’adapter les financements au coût des nouvelles techniques
 
@@ -6934,7 +6795,6 @@ Par ailleurs, la fréquence des naissances faisant suite à une fécondation in 
 [^533]: 533 L’IMSI (Intracytoplasmic Morphologically Selected Sperm Injection) consiste à sélectionner les spermatozoïdes destinés à être micro-injectés selon leur morphologie examinée visuellement grâce à un fort grossissement. 534 La MIV ou maturation in vitro consiste à prélever des ovocytes immatures au cours de cycles non ou faiblement stimulés. La maturation réalisée en laboratoire peut aboutir à une ICSI ou une cryoconservation.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 COUR DES COMPTES -->
 
 L’insémination artificielle tient une place plus importante dans l’ensemble des tentatives de procréation médicale assistée que dans la plupart des autres pays européens. Le coût de chaque tentative est moins élevé que celui d’une fécondation in vitro, mais les chances de réussite par tentative sont moindres.
 
@@ -6985,7 +6845,6 @@ La transformation numérique de la relation de service des caisses de sécurité
 [^535]: 535 Ordonnance du 8 décembre 2005 relative aux échanges électroniques entre les usagers et les autorités administratives et entre les autorités administratives. 536 Caisses d’allocations familiales (CAF) du Calvados, de l’Hérault et des Hauts-de-Seine ; caisses primaires d’assurance maladie (CPAM) de l’Hérault, de Rouen-Elbeuf-Dieppe et du Val-de-Marne ; caisses d’assurance retraite et de santé au travail (CARSAT) du Languedoc-Roussillon et de Normandie et caisse nationale d’assurance vieillesse (CNAV) en sa qualité de caisse régionale pour l’Île-de-France. 537 En application de l’article R.134-3 du code des juridictions financières, les contrôles des caisses locales précitées ont bénéficié du concours de la mission nationale de contrôle de la direction de la sécurité sociale.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 COUR DES COMPTES -->
 
 ### I - Une mutation inégalement engagée de la relation de service des caisses de sécurité sociale
 
@@ -7020,7 +6879,6 @@ LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L�
 Dans les branches maladie et vieillesse, l’accès aux téléservices est subordonné à la création d’un compte personnel. Dans la branche famille, un compte personnel sous caf.fr est automatiquement créé dès que la qualité d’allocataire est reconnue au foyer ; les assurés qui n’ont pas la qualité d’allocataire ont accès à une offre de téléservices plus restreinte, qui leur permet, par exemple, de demander en ligne certaines prestations.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 COUR DES COMPTES -->
 
 Fin 2018, on dénombrait près de 29,6 millions de comptes personnels Ameli contre 20 millions fin 2015 et, pour la branche vieillesse, 8,5 millions de comptes personnels contre 7 millions fin 2017. De fortes marges de progression demeurent, notamment pour la branche vieillesse.
 
@@ -7062,7 +6920,6 @@ L’offre d’accueil a ainsi été progressivement structurée autour de deux e
 Sous réserve des situations d’urgence, où une prise en charge personnalisée sans rendez-vous reste possible, l’accueil des visiteurs sans rendez-vous est désormais réalisé de façon prioritaire dans les espaces en libre-service ; certaines caisses ont cependant maintenu un accueil au guichet, afin notamment de ne pas heurter les habitudes de leurs assurés. Les assurés ont accès à des bornes multi-services (impression d’une attestation de droits, d’un relevé de carrières…) et à des ordinateurs leur permettant de se connecter au site internet et à leur compte personnel.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 COUR DES COMPTES -->
 
 Le déploiement des bornes et des postes informatiques dans les espaces en libre-service est en voie de généralisation dans les CPAM. S’agissant des CAF, il fera l’objet d’une évaluation en fin d’année. Dans les deux branches maladie et famille, l’animation des espaces en libre-service est principalement assurée par des agents spécialement formés à l’accueil et aux démarches en ligne, dont le rôle est d’accompagner les assurés pour promouvoir l’usage des téléservices. Ils sont parfois complétés par des personnes titulaires de contrats à durée déterminée, notamment dans les CAF.
 
@@ -7116,7 +6973,6 @@ Dans les trois branches famille, maladie et vieillesse, l’usage croissant des 
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 COUR DES COMPTES -->
 
 En ce qui concerne les visites, la réorientation des politiques d’accueil a permis de corriger les facteurs d’inadaptation de la relation de service propres à l’accueil au guichet des assurés munis d’un ticket (temps d’attente élevé, personnalisation réduite du service, fermetures inopinées, incivilités). Les flux d’accueil sans rendez-vous préalable ont été fortement réduits. En l’absence de mesure du nombre d’assurés accueillis dans les espaces en libre-service, l’ampleur de la baisse de la fréquentation des accueils est néanmoins vraisemblablement surestimée.
 
@@ -7147,7 +7003,6 @@ Le numérique peut être un facteur de simplification des démarches en facilita
 [^539]: 539 Enquête de satisfaction 2017.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 COUR DES COMPTES -->
 
 Les demandes de prestations adressées aux CAF par les assurés qui n’en sont pas encore allocataires n’ont pas à être accompagnées de pièces d’état-civil, celui-ci étant vérifié sur un portail d’accès aux données du SNGI (voir infra). De même, dans le cadre du téléservice « déclaration d’un nouveau-né » déployé par la CNAM, le parent qui déclare la naissance d’un nouveau-né est dispensé de l’obligation de fournir la copie de l’extrait d’acte de naissance, compte tenu du contrôle automatisé de l’existence et de l’identité de l’enfant effectué par l’intermédiaire du SNGI.
 
@@ -7182,7 +7037,6 @@ Sous l’effet du développement des téléservices et de la réduction des flux
 [^542]: 542 Circulaire CNAV 2017-03 du 17 janvier 2017.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 COUR DES COMPTES -->
 
 <!-- tableau id=p390-t210 pages=390 -->
 - **Titre** : Tableau n° 43 : évolution des effectifs affectés aux accueils physique et téléphonique (2014-2018, en ETP : CDI+CDD)
@@ -7223,7 +7077,6 @@ Enfin, la liquidation des droits à pension n’est pas automatisée pour les do
 [^543]: 543 Commande de la carte Vitale, délivrance d’une attestation de droit et d’un relevé d’indemnités journalières, transmission d’une déclaration de ressources (2019). 544 La gestion électronique des documents consiste à reconnaître et à lire automatiquement les documents numérisés et à les injecter dans le système d’information des caisses.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 COUR DES COMPTES -->
 
 #### C - Des enjeux de qualité de service qui restent insuffisamment pris en compte
 
@@ -7259,7 +7112,6 @@ LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L�
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 COUR DES COMPTES -->
 
 Les délais de traitement des dossiers font aussi l’objet d’engagements de service en partie renouvelés.
 
@@ -7298,7 +7150,6 @@ Les contacts répétés se concentrent souvent sur un petit nombre d’assurés,
 [^550]: 550 Les réitérations de contact par la voie de canaux distincts ne sont pas prises en compte. Selon la méthodologie retenue par la CNAM, une réitération désigne tout contact qui succède à au moins un premier contact du même assuré sur le même motif/sous-motif et sur le même canal dans la limite de 15 jours après le contact initial. Elle est suivie sur un mois glissant. Les données citées se rapportent à octobre 2018. 551 Mais plus de la moitié des assurés n’ont été en relation avec la caisse qu’une seule fois au cours de la même période.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 COUR DES COMPTES -->
 
 c) Des insuffisances dans la gestion des réclamations
 
@@ -7343,7 +7194,6 @@ En facilitant les échanges de données entre les administrations, le numérique
 [^552]: 552 Délai calculé sur la base d’un échantillon de 4 392 pensions attribuées en novembre et décembre 2018, à partir d’une demande faite en ligne.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 COUR DES COMPTES -->
 
 Dès 2011553, le législateur a posé le principe général d’un échange de données dématérialisées entre les administrations pour traiter les demandes présentées par les usagers, qui vise à dispenser ces derniers de produire des informations ou des données déjà communiquées à la même administration ou à une autre administration participant à l’échange (« dites-le nous une fois »). En principe, en application du décret du 18 janvier 2019554, les assurés ne sont plus tenus de produire, à l’appui de leurs démarches, l’avis d’impôt sur le revenu ou l’avis de situation déclarative à l’impôt sur le revenu et l’attestation de droits aux prestations555, dès lors que ces informations peuvent être obtenues par échange de données, respectivement auprès de la DGFiP et des organismes de sécurité sociale.
 
@@ -7370,7 +7220,6 @@ France Connect connaît à ce jour des applications limitées. Des trois caisses
 La CNAV a été le premier organisme social à proposer aux assurés de s’identifier sans créer de nouveau mot de passe, en utilisant ceux de l’assurance maladie ou de la DGFiP via France Connect. En revanche, elle n’est pas encore entrée dans le dispositif d’échanges, que ce soit en tant que fournisseur ou en tant qu’utilisateur de données qu’elle pourrait automatiquement récupérer lors de demandes de retraite en ligne. Elle prévoit de récupérer automatiquement via France Connect, à partir de 2020, les données fiscales (revenu fiscal de référence et nombre de parts).
 
 <!-- p. 400 -->
-<!-- entete-page: 400 COUR DES COMPTES -->
 
 Enfin, le site caf.fr n’est pas encore équipé de la touche (« bouton ») France Connect au motif que le compte, commun aux personnes composant le foyer allocataire, n’est pas strictement personnel. Le déploiement du dispositif France Connect est prévu en 2020, après une refonte du mode de connexion au compte. Néanmoins, les partenaires administratifs des CAF (services sociaux, conseils départementaux, CPAM) sont habilités, à des degrés divers, à consulter les dossiers des allocataires dans le cadre de l’exercice de leurs missions. En marge de France Connect, un progrès important est attendu de la généralisation, en cours, de l’appel automatisé aux informations contenues dans l’application de gestion des dossiers des ressortissants étrangers en France (AGDREF) à l’occasion du traitement de demandes de prestations, qui conduira à dispenser les demandeurs de produire une copie de leur titre de séjour.
 
@@ -7397,7 +7246,6 @@ Un autre enjeu concerne la refonte des applications de gestion des prestations a
 [^558]: 558 Loi de financement de la sécurité sociale pour 2019. 559 Voir le chapitre IV du présent rapport, Les pensions d’invalidité : une modernisation indispensable au service d’un accompagnement renforcé des assurés.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 COUR DES COMPTES -->
 
 Dans la branche vieillesse, les anomalies qui affectent les données de carrière prises en compte pour l’attribution et le calcul des pensions sont la première cause des erreurs qui ont une incidence financière défavorable pour les assurés ou la sécurité sociale. Une refonte de l’outil utilisé pour les régularisations de carrières, qui interviennent préalablement ou lors de l’attribution des pensions de retraite, est prévue en 2020, en lien avec la montée en charge progressive du répertoire de gestion des carrières unique (RGCU), qui couvre l’ensemble des régimes de sécurité sociale. Elle s’accompagnera de la mise en place d’un téléservice de régularisation des carrières qui permettra aux assurés de compléter ou de modifier leurs données de carrière en joignant des pièces justificatives.
 
@@ -7430,7 +7278,6 @@ Début 2018, une centaine d’actions portées par 40 CAF pouvaient être recens
 [^560]: 560 Défenseur des droits, Dématérialisation et inégalités d’accès aux services publics, janvier 2019. 561 CREDOC, Baromètre du numérique 2018, décembre 2018.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 COUR DES COMPTES -->
 
 Ces initiatives ont alimenté les travaux préparatoires à la définition
 
@@ -7467,7 +7314,6 @@ Le dispositif d’échanges de données entre la CNAF et la CNAV en vue d’orga
 [^562]: 562 Selon la CNAM, les coûts d’expédition d’un courriel sortant, d’un SMS et d’un message vocal s’élèvent respectivement à 0,00048 €, à 0,0462 € et à 0,01992 € (TTC).
 
 <!-- p. 406 -->
-<!-- entete-page: 406 COUR DES COMPTES -->
 
 Le téléservice déployé sur le site caf.fr permettant de demander, sous certaines conditions, à la fois le RSA et la CMU-C, est souvent mal utilisé par les allocataires, une partie d’entre eux validant seulement la demande du RSA.
 
@@ -7494,7 +7340,6 @@ Les caisses de sécurité sociale accueillent les assurés dans leurs propres lo
 [^563]: 563 En application de la LFSS 2019, la CMU-C et l’ACS sont remplacées au 1er novembre 2019 par la complémentaire santé solidaire. La couverture complémentaire restera gratuite pour les personnes qui remplissent aujourd’hui les conditions, notamment de ressources, de la CMU-C. Pour leur part, les personnes qui satisfont aujourd’hui les conditions de l’ACS acquitteront une participation réduite.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 COUR DES COMPTES -->
 
 <!-- tableau id=p408-t210 pages=408 -->
 - **Titre** : Tableau n° 46 : évolution du nombre de sites d’accueil (2014-2018)
@@ -7544,7 +7389,6 @@ Assurée par des conseillers aux compétences plus poussées, l’offre de servi
 [^564]: 564 Cour des comptes, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, L’accès aux services publics dans les territoires ruraux, mars 2019, 154 p. disponible sur www.ccomptes.fr.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 COUR DES COMPTES -->
 
 ##### 2 - Améliorer l’accueil, notamment en rendez-vous, pour traiter les situations complexes
 
@@ -7575,7 +7419,6 @@ Afin d’orienter les assurés vers le mode de relation le plus adapté, les cai
 [^568]: 568 Doublons de déclarations trimestrielles de ressources (format papier / déclaration en ligne) ; doublons de déclarations de grossesse (format papier/format dématérialisé, format papier/caf.fr, format dématérialisé/caf.fr, format papier/flux CPAM). 569 Les demandes d’attribution de la CMU-C peuvent parvenir aux CPAM selon quatre canaux distincts pour les allocataires du RSA (format papier, flux@RSA, caf.fr et ameli.fr). La CPAM Rouen-Elbeuf-Dieppe estime à 45 % le nombre de doublons dans les dossiers de demande de la CMU-C pour les bénéficiaires du RSA.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -7636,7 +7479,6 @@ La Cour formule ainsi les recommandations suivantes :
 \5. À l’annexe 5 au PLFSS, clarifier la norme de référence des « niches sociales », recenser et chiffrer ces dispositifs sur le champ le plus large de manière homogène et stable dans le temps et fournir une information exhaustive sur leur compensation financière par l’État, quelles qu’en soient les modalités (ministère chargé de la sécurité sociale).
 
 <!-- p. 418 -->
-<!-- entete-page: 418 COUR DES COMPTES -->
 
 \6. Poursuivre l’évaluation des allègements généraux, évaluer par des méthodes statistiques robustes les « niches sociales » supérieures à 100 M€ et supprimer ou clôturer les dispositifs inefficaces (ministères concernés par les mesures dérogatoires).
 
@@ -7679,7 +7521,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 419
 \15. Organiser un service d’une durée définie et renouvelable des pensions de 1ère catégorie en fonction de l’âge et de l’état de santé des assurés et déployer un parcours ciblé d’accompagnement vers l’emploi ; renforcer les outils permettant d’identifier les titulaires de pensions qui nécessitent un suivi particulier sur les plans médical, social et professionnel (ministère chargé de la sécurité sociale, CNAM).
 
 <!-- p. 420 -->
-<!-- entete-page: 420 COUR DES COMPTES -->
 
 \16. Doter l'évaluation de l'état d'invalidité d'un référentiel national opposable aux échelons locaux du service médical et ouvrir une réflexion sur une évaluation de l'invalidité et du handicap à partir d'un référentiel commun (ministère chargé de la santé, CNAM).
 
@@ -7720,7 +7561,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 421
 \27. Placer sous un pilotage opérationnel unifié les trois secteurs des transports sanitaires, des taxis conventionnés et des transports médico-sociaux, sur le plan national comme local (ministère chargé de la santé).
 
 <!-- p. 422 -->
-<!-- entete-page: 422 COUR DES COMPTES -->
 
 ###### Chapitre VII – Les actes et consultations externes à l’hôpital : une activité à intégrer à la définition de l’offre de soins
 
@@ -7755,7 +7595,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 423
 \38. Conformément à la recommandation réitérée de la Cour d’une actualisation plus fréquente de cette nomenclature, encadrer dans un délai impératif l’adaptation de la nomenclature des actes de biologie médicale remboursables par l’assurance maladie faisant suite aux avis de la HAS (ministère chargé de la santé).
 
 <!-- p. 424 -->
-<!-- entete-page: 424 COUR DES COMPTES -->
 
 ##### QUATRIÈME PARTIE
 
@@ -8080,7 +7919,6 @@ Le Gouvernement partage la proposition de poursuivre l'évaluation des niches, e
 [^570]: 570 Note de la Cour : la présente réponse, comme les autres reproduites dans le présent rapport, s’appuie sur le projet de rapport adressé le 24 juillet 2019. Elle ne prend donc pas en compte, en particulier, les modifications apportées à son chapitre I par la chambre du conseil le 3 octobre 2019, à la suite de la réunion de la commission des comptes de la sécurité sociale le 30 septembre 2019. À l’occasion de cette réunion, la ministre des solidarités et de la santé et le ministre de l’action et des comptes publics avaient présenté le projet de loi de financement de la sécurité sociale pour 2020.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 COUR DES COMPTES -->
 
 Le Gouvernement partage par ailleurs pleinement la recommandation faite par la Cour sur le contrôle des exonérations. Cette démarche a déjà été initiée sur plusieurs aspects, notamment à l'occasion des travaux menés dans le cadre de l'élargissement récent du champ des allègements généraux. Elle nous semble néanmoins devoir être pensée dans un cadre plus large, en tenant compte d'une part de la nécessité d'assurer aux acteurs économiques et notamment aux entreprises, une lisibilité à moyen terme s'agissant de réduction des prélèvements afin de favoriser l'emploi et la compétitivité, et d'autre part tenant compte du mouvement décidé de centralisation du recouvrement des prélèvements obligatoires autour des Urssaf et de la DGFiP et d'objectifs transversaux de fiabilisation des déclarations et des droits sociaux qui en découlent.
 
@@ -8099,7 +7937,6 @@ Par ailleurs, l'introduction d'un jour de carence d'ordre public doit être expe
 Concernant les pensions d'invalidité, le Gouvernement partage pleinement l'avis de la Cour sur la nécessité de moderniser la politique en matière d'invalidité et d'assurer un accompagnement renforcé des assurés. Le dispositif se révèle trop souvent inadapté aux besoins de ses bénéficiaires, en particulier pour les invalides aux faibles ressources percevant l'allocation supplémentaire d'invalidité (ASI). Comme le souligne la Cour, la réflexion en cours autour du revenu universel d'activité devra permettre de repenser l'articulation entre ce minimum social et l'allocation aux adultes handicapés (AAH). De plus, il est vrai que le niveau du cumul autorisé entre pension d'invalidité et revenus professionnels n'est aujourd'hui pas incitatif à la reprise d'activité à temps partiel, et pourrait présenter un caractère beaucoup plus progressif, pour limiter les effets de seuil. Nous partageons le constat de la Cour sur la priorité que doit constituer l'accompagnement des assurés invalides dans leur démarche de reprise d'activité. Si les invalides bénéficient d'ores et déjà de l'obligation d'emploi des travailleurs handicapés, le suivi médical et social des personnes invalides a vocation à être renforcé dans le cadre des actions de prévention de la désinsertion professionnelle en cours.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 COUR DES COMPTES -->
 
 Pour l'ensemble des dispositifs d'indemnisation, le Gouvernement souscrit pleinement à la recommandation de la Cour d'exploiter toutes les possibilités offertes par la généralisation de la déclaration sociale nominative (DSN) et la refonte des systèmes d'information du service médical, qui doivent bénéficier aux assurés en termes de démarches et de délais d'obtention des prestations ainsi qu'aux organismes en termes de gestion, grâce à une meilleure connaissance de la situation professionnelle des assurés, à un meilleur contrôle des situations et à un calcul plus sécurisé des droits.
 
@@ -8120,7 +7957,6 @@ S'agissant des actes et consultations externes à l'hôpital, le Gouvernement so
 Le Gouvernement partage les recommandations de la Cour qui visent à simplifier les démarches des assurés à l'ère du numérique et accroître l'efficacité des organismes de la sécurité sociale. Il s'agit en premier lieu de généraliser les formalités réalisables sur les espaces personnels ouverts aux assurés sur les sites des organismes, en proposant des téléservices communs aux branches pour déclarer les événements de la vie et en développant les téléservices utilisant le dispositif France Connect, par lequel les assurés autorisent le recueil et l'utilisation des données individuelles qui les concernent. La couverture progressive de 100 % des démarches réalisables en ligne constitue un des axes forts des
 
 <!-- p. 442 -->
-<!-- entete-page: 442 COUR DES COMPTES -->
 
 Conventions d'objectifs et de gestion (COG) 2018-2022 et fait également l'objet d'un suivi dans le cadre du Schéma stratégique des systèmes d'information de la sécurité sociale (SSSI). Mais au-delà de cette approche pour ainsi dire classique, il s'agit davantage de repenser en elles-mêmes les démarches et la manière dont sont servies les prestations grâce notamment à la mobilisation en amont des informations recueillies via la DSN et ses équivalents, en tablant sur la transformation de tout premier plan que ces avancées représentent sur le fond pour la mise en œuvre des politiques publiques, comme cela a d'ailleurs été déjà le cas pour la mise en œuvre du prélèvement à la source de l'impôt sur le revenu.
 
@@ -8147,7 +7983,6 @@ J'ai pris connaissance avec intérêt de vos analyses et de vos recommandations.
 L'Assurance maladie partage la préoccupation de la Cour face à la croissance des dépenses d'indemnités journalières. Cette augmentation se constate dans la durée, bien au-delà de la seule période 2013-2017, l'inflexion constatée au début des années 2010 étant avant tout conjoncturelle. Elle est sous-tendue par une multitude de facteurs, démographiques, macro-économiques et structurels, au premier rang desquels se trouve la dynamique de la masse salariale, qui explique, à elle seule, comme les données présentées dans le rapport l'illustrent, la moitié de la hausse constatée. Dans le même temps, l'augmentation rapide des taux d'emploi des plus de 55 ans consécutive aux dernières réformes des retraites contribue également à la hausse du volume et de la durée des arrêts de travail. Ainsi, l'allongement de la durée des arrêts, présenté par la Cour comme le principal moteur de la croissance des dépenses tient en réalité en grande partie à des facteurs exogènes, par ailleurs signes de vitalité économique, qui complexifient le pilotage et la maitrise des dépenses d'indemnités journalières.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 COUR DES COMPTES -->
 
 Dans ce contexte, l'Assurance maladie mobilise de multiples leviers pour parvenir à limiter cette hausse et à infléchir, durablement, la tendance.
 
@@ -8172,7 +8007,6 @@ De nombreux progrès restent en effet bien évidemment à réaliser, et nous att
 L'Assurance maladie partage le constat de la Cour sur le caractère complexe du dispositif de prise en charge de l'invalidité ainsi que sur son caractère insuffisamment incitatif au retour à l'emploi. C'est pourquoi nous sommes aujourd'hui engagés dans une réflexion avec le Ministère des solidarités et de la santé, afin de repenser l'ensemble du dispositif, de l'évaluation des pertes de capacités de gain ou de travail jusqu'aux droits associés aux différentes catégories d'assurés entrant dans le dispositif.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 COUR DES COMPTES -->
 
 L'Assurance Maladie partage également la recommandation de la Cour de développer l'orientation de la gestion du risque d'invalidité vers l'accompagnement des pensionnés afin de réduire notamment le risque de désinsertion professionnelle. La CNAM a lancé à cet effet une mission nationale spécifique relative à la prévention de ce risque. Cette mission a pour objectif de faire évoluer l'offre de l'Assurance Maladie auprès de l'ensemble des publics exposés à un risque de désinsertion professionnelle au travers d'un processus national coordonné. Elle vise ainsi à rénover la gestion de ce risque, notamment en travaillant à l'amélioration du partage des informations entre les services de l'Assurance Maladie mais aussi avec les acteurs extérieurs (Pôle Emploi, services de santé au travail, employeur). À ce jour, les personnes en invalidité peuvent bénéficier d'un accompagnement à ce titre.
 
@@ -8203,7 +8037,6 @@ Par ailleurs, la Cour recommande de décloisonner les transports de malades et m
 Face aux enjeux significatifs que représentent désormais les actes et consultations externe et afin de clarifier la « circulaire frontière », la CNAM serait favorable à la mise en place d'un dispositif de rescrit sur l'application des tarifs des séjours hospitaliers de jour, comme le recommande la Cour. Cette perspective nécessiterait toutefois de définir une gouvernance ad-hoc et des modalités de diffusion des décisions de nature à garantir leur application homogène dans les établissements hospitaliers.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 COUR DES COMPTES -->
 
 ###### 5. Chapitre sur la politique des greffes
 
@@ -8236,7 +8069,6 @@ S'agissant de la branche maladie, la Cour indique que « la portée de la transf
 Enfin, concernant la politique d'accueil, je tenais à vous informer que l'Assurance Maladie est attachée au maintien d'un maillage territorial étendu. L'offre d'accueil physique est aujourd'hui répartie sur 2 200 sites environ, complétée utilement par la participation à 774 Maison de services au public (MSAP) qui constituent des points d'accueil de proximité territoriale. Cette offre s'inscrit dans une logique de complémentarité avec le canal téléphonique, mail, ainsi que de son offre digitale croissante à partir du compte Ameli. Ce dernier, accessible depuis le web ou les applications smartphone et tablette, comptabilise actuellement plus de 31 millions de comptes ouverts.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 COUR DES COMPTES -->
 
 ###### RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA CAISSE NATIONALE DES ALLOCATIONS FAMILIALES (CNAF)
 
@@ -8279,7 +8111,6 @@ La Cour des comptes mentionne des procédés d’AMP d’introduction récente n
 La plupart des procédés évoqués sont des actes innovants généralement inscrits au sein du Référentiel des actes Innovants Hors Nomenclature (RIHN) et pris en charge à ce titre, sous conditions, via la MERRI G03. C’est notamment le cas de l’IMSI (acte C012) et de la MIV (acte C004). Pour être pris en charge par l’Assurance maladie, ces actes doivent faire l’objet d’une évaluation HAS qui n’a pas encore eu lieu faute de données. En effet l’inscription au RIHN est conditionnée à la réalisation d’une étude visant à colliger les données cliniques manquantes nécessaire à l’évaluation par la HAS. À ce jour, la HAS n’a reçu aucune demande d’évaluation pour ces procédés, le recueil de données lié au RIHN n’étant pas finalisé.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 COUR DES COMPTES -->
 
 Il est également important de rappeler que les exigences d’une autorisation de pratique d’une procédure d’AMP (qui reposent principalement sur le « bénéfice/risque » de la technique) sont différentes des exigences du remboursement par la collectivité (qui nécessitent, en complément du bénéfice/risque, l’évaluation de l’utilité clinique de la technique et notamment de sa place dans la stratégie de prise en charge comparativement aux techniques de références : bases du SA/ASA).
 
@@ -8314,7 +8145,6 @@ La distorsion entre l’offre et la demande en termes de greffe, l’augmentatio
 La Cour souligne le recul de l’activité constaté en 2018, après 8 ans de progression, et appelle à une réflexion approfondie sur les perspectives de réalisation du plan greffe. L’Agence et le ministère ont pris acte de cette décélération et engagé immédiatement, en cohérence avec la recommandation 32 de la Cour, des mesures correctrices destinées à retrouver la trajectoire prévue dans le plan greffe : une seconde campagne exceptionnelle de communication a été réalisée à l’automne ; les agents des services territoriaux de l’Agence ont travaillé avec les réseaux de prélèvement les plus en difficulté ; la prise en charge des machines à perfusion pulmonaire a été décidée ; un soutien aux activités Maastricht 3 et donneurs vivants a été mis en place dans la campagne tarifaire suivante et un cadre plus pérenne est en cours d’élaboration ; une mobilisation renforcée des ARS est mise en place par l’intermédiaire d’un indicateur au sein des CPOM État/ARS ; une communication a été engagée dès le premier semestre auprès des gouvernances hospitalières (directeurs, présidents de CME) des CH et CHU pour activer cette priorité ministérielle. À moyen terme, un travail sur le développement de la formation, le recours à de nouvelles organisations (mutualisation du prélèvement, télémédecine, éducation thérapeutique…) doit être mené.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 COUR DES COMPTES -->
 
 Comme le souligne le rapport, le développement des greffes issues de donneurs M3 et de donneurs vivants est un enjeu majeur pour l’avenir. À ce titre, la consolidation des parcours des donneurs est un facteur clé de succès. La prise en charge des donneurs vivants potentiels (sollicitation, accueil, et suivi de parcours médical, psychologique et social) est une activité qui incombe prioritairement aux services et consultations de néphrologie. L’intégration d’infirmières de pratiques avancées nous paraît de nature à faire progresser l’organisation des soins autour des patients : information, organisation du parcours et suivi des greffés, recrutement, accompagnement et suivi des donneurs vivants mais plusieurs années seront nécessaires pour rendre cette solution opérationnelle.
 
@@ -8353,7 +8183,6 @@ l’activité ; il peut être pertinent d’y associer celle de seuil maximum en
 Comme indiqué par la Cour, l’organisation territoriale dans le domaine du recours à la transplantation s’inscrit pleinement dans le chantier de la réforme des autorisations lancé par la DGOS ; le niveau d’activité ne peut pas être le seul élément de décision. La réflexion devra y être conduite, pour chaque filière de transplantation, selon le bassin de population et l’épidémiologie régionale, la démonstration d’une organisation pluri professionnelle de qualité et d’un niveau d’expertise, d’une animation de son réseau, du rôle structurant de la greffe pour disposer d’une offre de soins complète en matière de défaillance viscérale et d’une cohérence avec les objectifs des Plans greffe ministériels.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 COUR DES COMPTES -->
 
 La continuité de la prise en charge requiert indiscutablement un niveau élevé de moyens (séniorisation de la prise en charge, gardes nocturnes, formation des spécialistes, accès au bloc opératoire, optimisation des moyens techniques lourds – robots machines de perfusions). Une mutualisation des équipes de prélèvements (travail en cours avec la DGOS, devant mener à des expérimentations dans plusieurs régions) et des collaborations inter équipes sont également des approches cruciales pour soutenir l’activité et l’accès global à la greffe par région. Les renforcements de l’évaluation et des conditions d’autorisation seront des mesures incitatives à une telle coopération.
 
@@ -8386,7 +8215,6 @@ Le dispositif d’évaluation fondé sur la méthode des funnel plots a été co
 Il ne serait scientifiquement pas exact d’établir sur la base de cette méthode des indicateurs de performance voire une classification des centres (prenant en charge des cohortes de couples très différentes) qui serait susceptible de dénaturer un dispositif d’évaluation voulu par le législateur (V. le 4° de l’article L. 1418-1 du CSP) et auquel adhèrent les professionnels ainsi que de fragiliser leur activité.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 COUR DES COMPTES -->
 
 Ainsi, l’Agence travaille, comme dans ses autres thématiques, à une information plus pertinente pour les couples (en avertissant des limites) ; cette démarche pédagogique est incontournable pour accompagner l’accès légitime aux données de santé.
 

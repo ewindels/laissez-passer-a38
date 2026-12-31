@@ -74,7 +74,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III LES AUTRES MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION — p. 51
@@ -106,7 +105,6 @@ La période de services votés, en vigueur jusqu’au 15 février 2025, a entra�
 La gestion 2025 se caractérise une nouvelle fois par un recours significatif à la fongibilité dite « asymétrique ». Le programme 156 a mobilisé 60 M€ de crédits de titre 2 pour financer des projets informatiques, tandis que le programme 302 a utilisé 7,8 M€ selon la même logique. Ces mouvements traduisent une surbudgétisation récurrente des dépenses de personnel et permettent de compenser la contrainte pesant sur les crédits de fonctionnement et d’investissement. Ce mécanisme, s’il assure une certaine souplesse de gestion, interroge la sincérité de la budgétisation initiale.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’exécution globale demeure légèrement inférieure à la programmation initiale. Les crédits ont été consommés à plus de 98 %, la sous-exécution étant concentrée sur le titre 2 pour 160 M€, confirmant le caractère surdimensionné de l’enveloppe initiale.
 
@@ -173,7 +171,6 @@ Le troisième et dernier programme, le 218 – Conduite et pilotage des politiqu
 [^1]: 1 Le programme 218 comprend les crédits des directions et services suivants : cabinets ministériels, secrétariat général, directions en charge de missions transversales comme la direction du budget, l’agence pour l'informatique financière de l’État (AIFE), direction des achats de l’État (DAE), inspection générale des finances (IGF), contrôle général économique et financier (CGEFi), direction des affaires juridiques (DAJ) à laquelle est désormais rattachée la mission d’appui au patrimoine immatériel de l’État (APIE), service commun des laboratoires (SCL), autorité nationale des jeux (ANJ), haut fonctionnaire de défense et de sécurité (HFDS), TRACFIN, mission interministérielle de coordination anti-fraude (MICAF), médiateur des ministères économiques et financiers et agence française anti-corruption (AFA).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Mission Gestion des finances publiques
 
@@ -252,7 +249,6 @@ Par amendement gouvernemental n° II-2183 du 18 janvier 2025, la loi de finances
 [^2]: 2 Seuls 5,4 M€ de ces 22,9 M€ supprimés par amendement en LFI sur le programme 156 ont finalement économisés par la réduction du taux d’indemnisation à 90 % du traitement indiciaire au cours des trois premiers mois des arrêts maladie, l’essentiel des économies devant être réalisées par le passage à trois jours de carence pour la fonction publique, mesure qui a été abandonnée.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t149 pages=14 -->
 - **Titre** : Tableau n° 1 : évolution des crédits ouverts en LFI 2024, programmés en PLF 2025 et ouverts en LFI 2025 à périmètre courant (AE et CP, en M€ et en %)
@@ -278,7 +274,6 @@ Par amendement gouvernemental n° II-2183 du 18 janvier 2025, la loi de finances
 Source : Cour des comptes à partir des données des ministères économiques et financiers
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 Les dépenses inéluctables3 ont fait l’objet d’une prévision en forte baisse par rapport à leur évolution dite « tendancielle » en 2025, à hauteur de 332,82 M€, alors qu’elles n’avaient été réduites que de 5 M€ en 20244. L’effort réalisé porte aux trois quarts sur le programme 156 (243,5 M€) et concernerait, selon la DGFiP les crédits du titre 2 à hauteur de 197 M€ (réduction d’effectifs) et les crédits hors titre 2 pour 45,8 M€ (réduction des dépenses immobilières et d’affranchissement), à partir d’une trajectoire construite en retraitant les dépenses exceptionnelles non reconductibles immobilières et informatiques. À la différence du programme 218, la DGFiP n’a toutefois pas communiqué le détail et les bases de calcul de l’effort de 243,5 M€ programmé sur ses crédits.
 
@@ -291,7 +286,6 @@ Les dépenses exceptionnelles et les nouvelles dépenses pérennes - qui se comp
 [^3]: 3 Selon le recueil des règles de comptabilité budgétaire de l’État (arrêté du 4 septembre 2025), les dépenses inéluctables sont les restes à payer à échoir au cours de l'exercice, les dépenses afférentes au personnel en fonction et les dépenses liées à la mise en œuvre des lois, règlements et accords internationaux. 4 Ce tendanciel est calculé sur le court terme et de manière rétrospective. Pour le programme 156, les crédits de titre 2 ont été construits à partir de la prévision d’exécution 2024 retraitée des transferts et des événements exceptionnels intervenus au cours de l’exercice, à laquelle ont été appliqués les différents facteurs d’évolution de la masse salariale, incluant le GVT solde, le schéma d’emplois, les mesures catégorielles, les mesures générales ainsi que les mesures exceptionnelles et pérennes. Hors titre 2, la trajectoire a été construite à partir d’une prévision de dépenses 2024 retraitée, les crédits correspondant à des dépenses exceptionnelles non reconductibles ayant été retirés afin de sanctuariser les crédits destinés à des projets structurants déjà engagés. L’inflation a été prise en compte sur l’ensemble du programme. En particulier, une hypothèse d’inflation annuelle de 6 % a été retenue en lien avec la hausse des tarifs postaux, les dépenses d’affranchissement constituant la principale dépense métier de la DGFiP. 5 Les mesures nouvelles des douanes concernent essentiellement du hors titre 2 : 48,05 M€ de crédits de paiement destinés à l’immobilier, l’informatique, l’acquisition de nouveaux véhicules et le renforcement des moyens techniques de surveillance (les scanners et les vedettes). La valorisation du schéma d’emploi représente 1,23 M€ (hors CAS Pensions) et les transferts d’emplois 1,52 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### II - Une gestion aidée par l’emploi de la fongibilité asymétrique
 
@@ -323,7 +317,6 @@ Dans l’ensemble, pendant la période des services votés, les crédits consomm
 [^6]: 6 Un guide pratique, une foire aux questions animée par la direction du budget et un tableau de suivi ont facilité ce contrôle interne, la traçabilité des dépenses et les contrôles préalables à leur engagement. Un accompagnement plus personnalisé par le responsable de programme est possible à la demande des services.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 L’absence de création nette d’emploi et de recrutement de contractuels pendant cette période n’a pas eu d’effet notable sur le titre 2 de la mission compte tenu de la durée limitée des services votés. Seuls les concours de programmeurs de la DGFiP ont été ouverts pendant cette période7, mais leur volumétrie était très faible.
 
@@ -344,7 +337,6 @@ La direction du budget a reconduit en 2025 une mise en réserve initiale des cr�
 [^7]: 7 Arrêté du 23 janvier 2025 autorisant au titre de l'année 2025 l'ouverture de concours pour le recrutement de contrôleurs des finances publiques affectés au traitement de l'information en qualité de programmeur 8 Selon une foire aux questions sur les services votés (4 février 2025) : « les projets financés totalement ou co-financés sur des crédits européens ne doivent pas être freinés. » 9 Du fait du paiement en janvier des dépenses obligatoires et des restes à payer sur des engagements antérieurs à 2025.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 À l’exception d’un dégel de crédits de paiement de 7,32 M€ sur le programme 218 et de 0,48 M€ sur le programme 302 (et de 15,6 M€ en autorisations d’engagement), la réserve a été annulée en gestion puis par la loi de fin de gestion pour 152,26 M€ de crédits de paiement.
 
@@ -361,7 +353,6 @@ Les 160,2 M€ de crédits de paiement non consommés concernent principalement 
 [^10]: 10 Le cadre d’objectifs et de moyens de la DGFiP n’a pas de caractère contractuel. 11 dont 14,98 M€ relatifs aux fonds de concours et 28,20 M€ aux attributions de produits. 12 Ces données établies en janvier 2026 sont provisoires, les données finales étant présentées dans le RAP. 13 Ces crédits ne feront pas l’objet d’une demande de report.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 #### C - Une dépense totale légèrement inférieure à celle de 2024
 
@@ -428,7 +419,6 @@ Selon le CBCM, l’équilibre du programme 156 a été atteint. Cependant, le re
 [^14]: 14 Fongibilité visant à compenser la réduction de 49,1 M€ des crédits hors titre 2 dans le cadre de la LFI.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Fin septembre, des ressources complémentaires ont à l’inverse été demandées sur le hors titre 2 du programme 302 sous forme d’une fongibilité asymétrique de 11,2 M€ et d’un dégel de 17,5 M€ en AE et de 9,9 M€ en CP.
 
@@ -447,7 +437,6 @@ Le programme 218 s’est trouvé en léger déficit d’exécution lors du secon
 [^15]: 15 Les 1,3 M€ de CP résiduels ont fait l’objet d’un surgel puis d’une annulation en fin de gestion.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ### III - L’analyse de la dépense et de ses composantes
 
@@ -479,7 +468,6 @@ Le schéma d’emploi a été réalisé à un niveau proche de sa cible en 2025,
 [^16]: 16 Recueil des règles de comptabilité budgétaire de l’Etat, Direction du budget, janvier 2023
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t189 pages=22 -->
 - **Titre** : Tableau n° 4 : évolution des effectifs de la mission à périmètre courant (en ETPT)
@@ -504,7 +492,6 @@ La LFI 2025 prévoyait une hausse de 83 M€ des crédits de titre 2 de la missi
 [^17]: 17 « Le plafond des autorisations d'emplois de l'État prévu en loi de finances de l'année, spécialisé par ministère, ne peut excéder de plus de 1 % la consommation d'emplois constatée dans la dernière loi relative aux résultats de la gestion et portant approbation des comptes de l'année, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus. » 18 La DGFiP justifie cette sous-consommation par l’existence d’un taux de vacance de postes dû au décalage entre les dates de départ en retraite, différentes selon les situations individuelles des agents, et les dates d'entrée en école fixées en septembre et octobre. Elle observe que ce taux s’est néanmoins réduit à 1,6 % depuis deux ans, alors qu’il était de plus de 2 % en moyenne les quatre années précédentes, du fait de la diversification croissante des modes de recrutements (contractuels, au choix, interministériels), diversification qui devrait se poursuivre.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 ###### Graphique n° 7 : facteurs d'évolution de la masse salariale de 2024 à 2025 (hors CAS Pensions, en CP, en M€)
 
@@ -527,7 +514,6 @@ Ainsi, la fongibilité asymétrique reste importante sur le programme 156, et s�
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Alors que la masse salariale du programme 302 était sous-dimensionnée avant 2024, la DGDDI parvient désormais à augmenter la fongibilité asymétrique, qui passe de 2,4 M€ en 2024 à 7,8 M€ en 2025 en raison, notamment, d’une sur-provision de 6,5 M€ pour la monétisation de jours de CET à la suite des Jeux olympiques.
 
@@ -552,7 +538,6 @@ Les dépenses « métier » sont les plus conséquentes, avec 675,3 M€ de cré
 [^19]: 19 Décret n° 2025-1171 du 6 décembre 2025 portant virement de crédits.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Au final, ce sont les autres dépenses de fonctionnement courant qui connaissent la plus forte baisse d’une exécution à l’autre, de 16,1 % en crédits de paiement et de 11,3 % en autorisations d’engagement.
 
@@ -579,7 +564,6 @@ Ces « autres dépenses » comprennent les dépenses de communication, en net re
 Elles comprennent enfin les dépenses d’affranchissement non industriel (-8,6 M€ entre 2024 et 2025). Leur baisse résulte de la dématérialisation des déclarations d’impôt des télédéclarants, qui a compensé en grande partie la hausse des tarifs postaux. Elle s’inscrit dans le « dispositif d’optimisation des dépenses et des achats » (DODA) lancé en 2024 sur une thématique imposée, l’affranchissement, et sur « un autre poste de dépenses présentant un enjeu économique important au niveau local », qui a eu pour effet de réduire sur ce périmètre la consommation de crédits de paiement d’un quart, soit de 22,1 M€ en deux ans, de 2023 à 2025. La baisse des frais de déplacement, de 24,5 M€ en 2023 à 19,9 M€ en 2025, est moins marquée mais s’élève néanmoins à 4,6 M€ (- 4,0 M€ entre 2024 et 2025).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### C - Des dépenses d’investissement stables mais surévaluées en prévision et insuffisantes pour apurer la dette technique
 
@@ -631,7 +615,6 @@ L’investissement s’est concentré principalement sur l’informatique et l�
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Pour le programme 156, de la LFI pour 2024 à la LFI pour 2025, les crédits de paiement en investissement évoluent à la hausse de 13,9 M€, passant de 135,6 M€ en LFI pour 2024 à 149,5 M€ en LFI pour 2025, alors que les autorisations d’engagement, baissent de 3,7 M€ (142,3 M€ en LFI pour 2025 contre 144,95 M€ en LFI pour 2024). Ces variations ne traduisent pas une augmentation significative des dépenses d’investissement, globalement bien fléchées dès la programmation initiale. Elles sont la conséquence du fait que la DGFiP a réduit en 2025 de près de 66 000 m² la surface de son parc immobilier, dont 13 800 m² dans le cadre de la finalisation du « nouveau réseau de proximité », tout en densifiant les sites domaniaux rénovés (en application des règles de la politique immobilière de l’État) et en améliorant les performances énergétiques, les conditions de vie au travail et la sécurisation des agents.
 
@@ -652,7 +635,6 @@ Cette sous-consommation est, selon la DGDDI et le secrétariat général du mini
 Afin d’accroître la bonne imputation budgétaire, un travail de fiabilisation de la programmation des natures de dépenses a été engagé entre la sous-direction chargée des finances et celle chargée des systèmes d’information à la DGDDI. Ce travail pourrait être étendu aux dépenses immobilières, et partagé avec le secrétariat général.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 En effet, les dépenses de la DGDDI en matière d’immobilier sont en retrait de 26 % en AE et 40 % en CP par rapport à la LFI pour 2025. Cependant, en tenant compte des autorisations d’engagement affectées sur tranches fonctionnelles mais non engagées (AENE) en 2025, d’un montant de 8,4 M€, les autorisations d’engagement (réalisées et à venir) dans le domaine de l’immobilier excèdent de 5,6 % l’enveloppe initiale, ce qui peut avoir pour effet de contraindre l’exécution future des CP. Par ailleurs, la consommation des CP prévus a été décalée à 2026 en raison du retard pris dans la mise en œuvre de certains projets immobiliers.
 
@@ -669,7 +651,6 @@ Outre l’acquisition de la seconde vedette, l’écart entre l’enveloppe pré
 Pour le programme 218, en plus d’être structurellement sous-exécutées, les dépenses d’investissement sont en net recul par rapport à l’exécution de 2024. La principale brique (31,6 M€) porte sur les projets de l’AIFE, cependant une partie des dépenses prévisionnelles d’investissement ont été imputées sur des dépenses de fonctionnement, pratique qui conduit à afficher à chaque exercice une sous-exécution des dépenses d’investissement et une sur-exécution des dépenses de fonctionnement (dépenses de maintenance liées au « SI CHORUS », prestations d’assistance à maîtrise d’ouvrage ou de maîtrise d’œuvre pour Tracfin.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 De plus, les travaux sur le projet de centre de données de Toulouse ont enregistré un retard qui a conduit à un décalage des dépenses en crédits de paiement sur 2026 (3,3 M€).
 
@@ -692,7 +673,6 @@ Ces crédits doivent garantir le financement des mises à disposition tardives d
 [^20]: 20 Ces dépenses comprennent aussi la contribution de la DGFiP à diverses organisations internationales.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### IV - La poursuite de la hausse des restes à payer :
 
@@ -724,7 +704,6 @@ Le montant des charges à payer du programme 302 s’établit à 8,9 M€ en 202
 Les restes à payer correspondent à des dépenses engagées dont le paiement interviendra sur les exercices 2026 et suivants. Une partie seulement pourra être financée par le report des crédits de 2025 correspondants (50,0 Md€). En dépit de la forte proportion des dépenses informatiques et immobilières, dont le rythme d’engagement est souvent pluriannuel, la croissance régulière des restes à payer sur les programmes 156 et 302 et leur part importante pour le programme 218, doivent conduire les responsables de programme à une vigilance accrue, puisqu’elles rigidifient la programmation des dépenses pour les prochains exercices budgétaires. Une diminution des restes à payer est d’autant plus nécessaire que leur montant, qui correspondait à 75 % des crédits hors titre 2 en 2024, en représente désormais près de 80 %, en exécuté comme en prévisionnel.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 <!-- tableau id=p031-t134 pages=31 -->
 - **Titre** : Tableau n° 8 : restes à payer en fin d’exercice (en CP, en M€)
@@ -752,7 +731,6 @@ En application de la circulaire sur la mobilité du 13 novembre 2020, la DGFiP s
 Si le secrétariat général a dégagé entre 2019 et 2023 des économies d’énergie (de 15 % à périmètre constant), les prochaines actions du SPSI 2024-2028 (mobilisation du plan de sobriété énergétique, réalisation de diagnostics énergétiques) n’ont pas été détaillées. Une réflexion a toutefois été engagée en 2025 autour de la maquette de performance du programme 218, notamment pour inclure un indicateur « vert » (cf. chapitre II, III, B).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ___________________________ RECOMMANDATIONS ___________________________
 
@@ -794,7 +772,6 @@ Ce programme a consommé 8,02 Md€ d’AE et 8,00 Md€ de CP, en très légèr
 À la suite du contrat d’objectifs et de moyens (COM) 2020-2022 signé avec la direction du budget et le secrétariat général des ministères économiques et financiers, la DGFiP a adopté en mai 2023 une feuille de route stratégique pour une durée de cinq ans intitulée « cadre d’objectifs et de moyens » pour les années 2023-2027. À la différence du COM 2020-2022, cette feuille de route n’est pas un contrat. Elle a été établie en cohérence avec les moyens alloués à la DGFiP dans le cadre de la trajectoire financière à cinq ans, établie en août 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Un premier bilan intermédiaire a été publié au premier trimestre 2025, après 24 mois de mise en œuvre : 84 % des 209 actions affichent un état d’avancement satisfaisant ou très satisfaisant au 31 décembre 2024. Parmi les 55 mesures assorties d’un indicateur, dix cibles prévues pour 2027 ont déjà été atteintes ou dépassées à fin 2024. Douze de ces indicateurs sont retranscrits dans le PAP du programme pour 2025.
 
@@ -857,7 +834,6 @@ Depuis 2023, 780 emplois ont été implantés : 622 au titre de la lutte contre 
 En 2025, malgré la révision de la trajectoire d’emplois prévue pour la DGFiP en LFI (550 suppressions d’emplois), l’implantation des renforts au titre de la lutte contre la fraude s’est poursuivie avec 147 emplois supplémentaires affectés à la lutte contre la fraude et au recouvrement des amendes. À la fin de l’année 2025, c’est ainsi plus de 50 % de l’objectif affiché pour 2027 en termes de renfort pour la lutte contre la fraude qui a été réalisé.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le schéma d’emplois pour 2026 tel qu’il est inscrit dans le PLF conduirait à poursuivre ces renforts à un rythme équivalent à celui de 2025, puisque la DGFiP prévoit à ce stade un renfort de 140 emplois en faveur de la lutte contre la fraude.
 
@@ -904,7 +880,6 @@ Le motif selon lequel les crédits prévisionnels du PLF pour 2025 ont été aba
 [^25]: 25 Facturation électronique, Ficoba3, NARA, Paysage, PILAT, Pilier 2, RSP PART et URF. 26 CRM, dématérialisation de la TASCOM, modernisation de TéléIR. 27 Réaménagement pour de cités administratives (Gap ou d’Angers), changement des ouvrants à Clichy 28 À la suite de la réduction de 49,1 M€ des crédits en loi de finances, la DGFiP a réduit de 44,2 M€ les AE et de 34,9 M€ les CP alloués aux dépenses informatiques, le reste portant sur les dépenses immobilières. 29 La licence est disponible jusqu’en 2036. Environ 10 % des programmes informatiques statistiques ont été passés en Python au cours de l’année 2025, et 20 % de plus devraient être remplacés en 2026. L’objectif de terminer cette migration en trois ans n’est donc pas réaliste.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Sur les huit grands projets de la DGFiP, l’engagement des dépenses en 2025 a été inférieur à la prévision actualisée du projet annuel de performance 2026 pour trois d’entre eux : (i) la facturation électronique a bénéficié de financements externes dès 2022 par le plan de relance et le fonds de transformation de l’action publique qui ont été consommés en priorité avant ceux des programmes 156 et 218, créant un écart significatif de 19 M€ entre les engagements et la prévision ; (ii) Ficoba 3 a rencontré un incident technique et connu des ralentissements en interne conduisant à un écart de 0,5 M€ ; (iii) le développement de l’« unification du recouvrement avec les transferts » ou URF30  a été décalé en même temps que l’a été le transfert de l’accise sur les produits énergétiques au 1er janvier 2027.
 
@@ -951,7 +926,6 @@ Le coût complet actualisé des huit projets passe de 479,4 M€ selon les derni
 [^35]: 35 Le projet « Ficoba 3 » a pour objet la refonte totale du fichier des comptes bancaires, dont la version actuelle a été mise en production en 2002 et est en situation d’obsolescence technologique. Le projet vise à moderniser l’application avec une architecture service. 36 Ce projet est en cours de redéfinition sur la base d’un audit de la DINUM. 37 Le projet « recouvrement optimisé des créances du secteur public » vise à unifier progressivement le recouvrement forcé des différents types de créances de la sphère publique (impôts, amendes, condamnations pécuniaires, recettes non fiscales…). 38 Le coût complet est égal au coût d’investissement suivi de deux années de fonctionnement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Cette dérive des coûts et des délais, supérieure à 43 % (contre 30,7 % en 2024) alors que le cadre stratégique prescrit de la contenir à 20 % minimum, a déjà été identifiée par la Cour en 201939 et été soulignée dans un rapport de l’inspection générale des finances relatif au contrat d’objectifs et de moyens 2020-2022 de la DGFiP40. Plus récemment, la Cour a mis en évidence le pilotage défaillant du projet « gérer mes biens immobiliers » (GMBI) 41 qui l’a  conduit fin 2025 à un quadruplement de son coût initial (son coût est alors estimé à 46,95 M€ contre 12,7 M€ à son lancement), ainsi que les lourdes conséquences financières des erreurs de liquidation de certains impôts.
 
@@ -998,7 +972,6 @@ Le bilan de ce contrat pluriannuel n’était pas encore réalisé début 2026 p
 [^43]: 43 Inspection générale des finances, Bilan du contrat d'objectifs et de moyens de la direction générale des finances publiques pour la période 2020-2022, 16 septembre 2022
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### B - Les aides aux débitants de tabac
 
@@ -1051,7 +1024,6 @@ POINTS D’ATTENTION PAR PROGRAMME
 Pour lui permettre de faire face à ces nouvelles missions, les emplois associés à la mission fiscale de la douane sont progressivement transférés à la DGFiP. Le besoin en emplois de la DGFiP pour la reprise globale des taxes douanières transférées a été évalué à 392 ETP et la baisse de charge corrélative à la DGDDI à 495 ETP. Des gains d’emplois, estimés à 102 ETP, doivent être réalisés grâce aux dématérialisations et aux simplifications opérées.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t149 pages=44 -->
 - **Titre** : Tableau n° 15 : chronique des transferts d’effectifs à la DGFiP au titre des missions fiscales
@@ -1114,7 +1086,6 @@ La démarche ministérielle « Bercy vert », lancée en 2020 est pilotée par l
 [^44]: 44 Le lancement des travaux doit être arbitré dans le cadre de futures discussions budgétaires, après une labellisation du projet par la conférence nationale de l’immobilier de l’État et deux avis, du conseil de l’immobilier de l’État, et du secrétariat général pour l’investissement.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Elle a permis de décliner avec efficacité les premières circulaires du 25 février 2020 sur les services publics écoresponsables, du 13 novembre 2020 sur les mobilités et du 10 novembre 2022 sur la sobriété énergétique. Conformément aux instructions du Premier ministre, un plan ministériel de transformation écologique (PMTE) a été élaboré début 2024 : il englobe l’ensemble des objectifs fixés par les textes précédents ainsi que les actions prioritaires définies dans les plans de transition issus des bilans des émissions de gaz à effet de serre (BEGES) réalisés en 2022 et début 2023 sur l’ensemble du périmètre ministériel.
 
@@ -1157,7 +1128,6 @@ Sur le programme 218, l’Agence pour l’informatique financière de l’État 
 Ces recrutements n’ont, d’après les services du ministère, pas contribué à la diminution de dépenses informatiques existantes dans un contexte d’augmentation de périmètre d’intervention des informaticiens. Ils ont néanmoins permis de ne pas recourir à l’achat de prestations externes pour la réalisation de projets ou d’évolutions sur des applications existantes.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 À titre d’illustration, des recrutements affectés à « Chorus Déplacements temporaires » (Chorus DT) ont accompagné le projet d’internalisation de l’outil visant à réduire le recours aux prestations externes. Ce progiciel est jusqu’à présent édité et hébergé par la société SAP Concur, qui a annoncé dès 2022 ne pas répondre au prochain appel d’offres, mettant fin au marché à échéance d’avril 2026. Fin 2023, un marché négocié a été notifié avec SAP Concur pour céder une licence perpétuelle du progiciel Chorus DT à l’AIFE.
 
@@ -1194,7 +1164,6 @@ La seconde dépense fiscale (DF n° 710109 « Exclusion de la base d’impositio
 [^45]: 45 Article 199 quater B du code général des impôts. 46 La DF n° 730225 Exclusion de la TVA des marges commerciales postérieures à la fabrication ou à l'importation des tabacs manufacturés, a été modifiée en DF n° 710109 Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion en 2020.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t149 pages=52 -->
 - **Titre** : Tableau n° 17 : coût budgétaire effectif et prévisionnel des dépenses fiscales rattachées à la mission 2023-2025 (M€)
@@ -1247,7 +1216,6 @@ Source : Cour des comptes
 Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques concernées par la NEB ........................................................ 54 Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire ......... 55
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques concernées par la NEB
 

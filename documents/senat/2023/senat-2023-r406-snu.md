@@ -42,7 +42,6 @@ Sénateur
 (1) Cette commission est composée de : M. Claude Raynal, président ; M. Jean-François Husson, rapporteur général ; MM. Éric Bocquet, Daniel Breuiller, Emmanuel Capus, Bernard Delcros, Vincent Éblé, Charles Guené, Mme Christine Lavarde, MM. Dominique de Legge, Albéric de Montgolfier, Didier Rambaud, Jean-Claude Requier, Mme Sylvie Vermeillet, vice-présidents ; MM. Jérôme Bascher, Rémi Féraud, Marc Laménie, Stéphane Sautarel, secrétaires ; MM. Jean-Michel Arnaud, Arnaud Bazin, Christian Bilhac, Jean-Baptiste Blanc, Mme Isabelle Briquet, MM. Michel Canévet, Vincent Capo-Canellas, Thierry Cozic, Vincent Delahaye, Philippe Dominati, Mme Frédérique Espagnac, MM. Éric Jeansannetas, Patrice Joly, Roger Karoutchi, Christian Klinger, Antoine Lefèvre, Gérard Longuet, Victorin Lurel, Hervé Maurey, Thierry Meignen, Sébastien Meurant, Jean-Marie Mizzon, Claude Nougein, Mme Vanina Paoli-Gagin, MM. Paul Toussaint Parigi, Georges Patient, Jean-François Rapin, Teva Rohfritsch, Pascal Savoldelli, Vincent Segouin, Jean Pierre Vogel.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -69,7 +68,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - C. AU REGARD DES INCERTITUDES, IL EST PRÉFÉRABLE DE SURSEOIR AU PROJET DE GÉNÉRALISATION — p. 39
@@ -85,7 +83,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -114,7 +111,6 @@ Phase 3 : engagement Facultative Au minimum 3 mois
 [^12]: 12 jours consécutifs ou 84 heures réparties au cours de
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 L’expérimentation du SNU est basée sur le volontariat : tous les jeunes âgés de 15 à 17 ans qui possèdent la nationalité française, quel que soit leur lieu d’habitation peuvent décider de s’y inscrire. En 2023, l’objectif fixé par le Gouvernement est que 64 000 jeunes participent au séjour de cohésion.
 
@@ -140,7 +136,6 @@ La représentativité sociale du séjour de cohésion peut être améliorée. Le
 [^1]: 1 La pandémie a conduit à l’annulation du séjour de cohésion sur le territoire métropolitain.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 B. DEUX SCÉNARIOS DE GÉNÉRALISATION DU SNU SONT À L’ÉTUDE
 
@@ -167,7 +162,6 @@ Si le second scénario est plus « réaliste » que le premier en termes de nomb
 Dans le deuxième scénario, l’obligation de participer au séjour de cohésion se retrouverait mêlée avec « l’obligation scolaire », qui s’applique pour les jeunes français ou étrangers jusqu’à 16 ans révolus. Toutefois, il n’est pas certain que le SNU puisse se « fondre » entièrement dans l’obligation scolaire. En l’état actuel du droit, dès lors qu’un voyage scolaire prévoit une nuitée, il n’est pas obligatoire d’y participer, et étendre l’obligation pourrait constituer une atteinte aux libertés individuelles. Ainsi,
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 ### il est probable que la généralisation de deux semaines de séjour de cohésion en hébergement collectif, même sur le temps scolaire, suppose au moins d’adopter une loi.
 
@@ -190,7 +184,6 @@ Des représentants de l’éducation populaire ont déclaré devant le rapporteu
 La généralisation du SNU sur le temps scolaire supposerait cependant de recruter et de former des encadrants longtemps à l’avance. Une « filière » du service national universel nécessiterait ainsi plusieurs années pour être opérationnelle, et son coût serait important.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Par ailleurs, les membres de l’éducation nationale et des corps en uniforme, qui représentent pendant l’expérimentation environ 50 % des chefs de centre, ne seraient plus disponibles dans le scénario d’une généralisation sur le temps scolaire.
 
@@ -211,7 +204,6 @@ Les internats ne seraient plus disponibles, à l’exception du mois de juin, et
 [^1]: 1 Rapport relatif à la création d’un service national universel, Groupe de travail sur le service national universel, Daniel Ménaouine, avril 2018, page 18.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Alors que l’objectif est de 200 jeunes par centre, l’effectif moyen des accueils collectifs de mineurs (ACM) est inférieur à 30 mineurs par séjour (incluant les campings)1. La moyenne des locaux avec hébergement déclarant des ACM est estimée à 96 jeunes hébergés par centre.
 
@@ -232,7 +224,6 @@ Si l’on se fonde sur le coût par jeune prévu pour 2023, qui est de 2 187,5 e
 [^1]: 1 Données de l’INJEP sur l’année 2020-2021 (https://injep.fr/donnee/accueils-collectifs-de-mineurs-colonies-et-centres-de-vacances-centres-aeres-et-de-loisirs-scoutisme-2020-2021/#tab01).
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 En effet, même en prenant en compte les économies d’échelle, la logistique requise pour assurer les séjours de cohésion pour l’ensemble d’une classe d’âge tout au long de l’année est sans commune mesure avec celle qui est actuellement mise en œuvre dans la phase expérimentale du SNU : il serait nécessaire de mettre en place une véritable administration du SNU.
 
@@ -255,7 +246,6 @@ La seconde phase, la mission d’intérêt général (MIG), est censée concrét
 En effet, sur l’ensemble des jeunes ayant effectué le séjour de cohésion entre 2019 et 2021, on compte 11 200 jeunes ayant validé la phase 2 du SNU, ce qui représente 53,7 % des volontaires. Une des raisons est que les structures d’accueil peuvent être réticentes à accueillir des jeunes pour des durées inférieures à plusieurs mois. De plus, il peut être difficile pour des jeunes de trouver une mission d’intérêt général proche de chez eux, en particulier pour ceux qui vivent dans des zones rurales. Ces difficultés sont par ailleurs reconnues au sein de l’administration.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Ensuite, d’un point de vue plus philosophique, l’idée d’un engagement « obligatoire » est paradoxale. Il apparaît au rapporteur spécial qu’il est préférable de faire confiance aux jeunes, dont l’engagement n’est pas à prouver, et de ne pas rendre obligatoire la phase d’engagement du service national universel.
 
@@ -278,7 +268,6 @@ Les recommandations du rapporteur spécial
 \4. Garantir que le Parlement puisse se prononcer sur le service national universel.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 ### I. LE PROJET DE GÉNÉRALISATION DU SERVICE NATIONAL
 
@@ -299,7 +288,6 @@ Les objectifs du SNU sont de favoriser la mixité sociale, d’enseigner aux jeu
 [^1]: 1 Réponses de la DJEPVA au questionnaire du rapporteur spécial
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 L’organisation du service national universel
 
@@ -324,7 +312,6 @@ L’expérimentation menée actuellement du SNU n’est techniquement pas « uni
 [^1]: 1 La direction de la jeunesse, de l’éducation populaire et de la vie associative indique ainsi, dans ses réponses au questionnaire du rapporteur spécial : « Dans son rapport au président de la République, en date du 28 avril 2018, le groupe de travail SNU et son rapporteur, le général de corps d’armée Daniel Ménaouïne, préconisent le rattachement du SNU auprès du ministre en charge de la jeunesse. Ce rattachement souligne le caractère interministériel de cette politique publique majeure et sur le plan symbolique, il délivre un message clair sur la nature du service national universel. »
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 L’expérimentation reprend le modèle qui a été décrit supra : les jeunes participent à un séjour de cohésion en hébergement collectif pendant une durée de deux semaines, et ils sont censés ensuite obligatoirement accomplir la seconde phase, la mission d’intérêt général. Une fois celle-ci accomplie, les jeunes ont la possibilité de réaliser la troisième phase, l’engagement facultatif sur une durée de plusieurs mois.
 
@@ -365,7 +352,6 @@ Développement durable et transition écologique et solidaire.
 Source : réponses de la DJEPVA au questionnaire du rapporteur spécial
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Durant la phase expérimentale, les séjours de cohésion sont organisés en dehors du temps scolaire, durant les vacances d’hiver, de Pâques et d’été.
 
@@ -384,7 +370,6 @@ Pour la session de 2021, les jeunes ont cependant estimé pour 54 % d’entre eu
 [^1]: 1 « Séjour de cohésion 2022 : des motivations et expériences vécues plurielles », INJEP octobre 2022, page 1. 2 Rapport INJEP 2021, page 159. 3 INJEP, 2021, page 151.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 En outre, 42 % et 39 % des jeunes estiment respectivement que la qualité des dortoirs et celle de la nourriture devraient être améliorées1. Ce retour est plus préoccupant, car il sera plus compliqué de maintenir une qualité d’accueil élevée à mesure qu’il sera difficile de trouver des centres d’hébergement capables d’accueillir un séjour de cohésion.
 
@@ -403,7 +388,6 @@ L’INJEP indique ainsi que parmi les participants du séjour de cohésion en 20
 [^1]: 1 INJEP, 2021, page 151. 2 INJEP, « Séjours de cohésion 2022 : des motivations et expériences vécues plurielles », page 2. 3 INJEP, « Séjours de cohésion 2022 : des motivations et expériences vécues plurielles », page 2. 4 « Déploiement du Service national universel sur l’ensemble du territoire français en 2021, enseignements de l’évaluation des séjours de cohésion », INJEP, janvier 2022, page 132.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Sur l’ensemble des jeunes ayant accompli le séjour de cohésion en 2022, on compte 47 % de jeunes souhaitant faire la mission d’intérêt général dans l’armée, et 36 % envisageant de l’effectuer dans la police ou la gendarmerie1. En comparaison, seuls 25 % des jeunes souhaitent effectuer leur mission d’intérêt général dans une association, et 10 % l’envisagent dans une collectivité territoriale.
 
@@ -422,7 +406,6 @@ Le rythme de l’expérimentation s’est déroulé de manière bien plus lente 
 [^1]: 1 INJEP, « Séjours de cohésion 2022 : des motivations et expériences vécues plurielles ». Il faut relever que les chiffres sont proches entre les filles et les garçons : 50 % des garçons envisagent de réaliser leur MIG dans l’armée, contre 44 % des filles. Le pourcentage est pratiquement égal entre les deux sexes pour la police et la gendarmerie.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 <!-- tableau id=p019-t137 pages=19 -->
 - **Titre** : Déroulement de l’expérimentation du service national universel
@@ -450,7 +433,6 @@ Face à l’ensemble de ces difficultés, deux scénarios de généralisation du
 [^1]: 1 La pandémie a conduit à l’annulation du Séjour de cohésion sur le territoire métropolitain. La DJEPVA indique que 5 000 inscriptions avaient été reçues avant l’annulation. En revanche, 7 000 jeunes ont participé au service national universel au titre de la seule Mission d’intérêt général, et 88 jeunes ont pu participer au séjour de cohésion en Nouvelle-Calédonie.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 B. AUCUN DES DEUX SCÉNARIOS DE GÉNÉRALISATION DU SERVICE
 
@@ -475,7 +457,6 @@ Pour cette raison, l’option d’un « mix » entre les deux scénarios n’est
 Au niveau financier, le nombre de centres d’hébergement nécessaires en simultané est moins important dans le scénario 2 que dans le scénario 1, mais en revanche, les centres doivent être disponibles toute l’année. De même, il n’est pas nécessaire de recruter autant d’encadrants sur un temps court dans le scénario d’une généralisation sur le temps scolaire par rapport au scénario d’une généralisation hors temps scolaire, mais cela implique que des encadrants soient affectés de manière quasiment permanente à l’organisation du service national universel.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Le tableau suivant présente les hypothèses retenues dans ce contrôle sur le nombre de centres de séjours et de centres d’hébergement requis dans les deux scénarios.
 
@@ -505,7 +486,6 @@ Le tableau suivant présente les hypothèses retenues dans ce contrôle sur le n
 - pour le nombre de jours de travail moyen par encadrant, il est estimé que chaque encadrant fera en moyenne entre 2 et 3 séjours de cohésion dans le scénario 1, et entre 6 et 8 séjours de cohésion dans le scénario 2. Chaque séjour de cohésion représente 15 jours de travail (12 jours de présence des jeunes, et 3 jours de préparation).
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 \2. Les expérimentations ont été menées jusqu’à présent dans l’optique d’une généralisation hors temps scolaire, ce qui rend leurs enseignements limités pour le scénario d’une généralisation sur le temps scolaire
 
@@ -524,7 +504,6 @@ Il faut relever que les expérimentations qui se sont déroulées entre 2019 et 
 En effet, les centres d’hébergement disponibles ne sont pas les mêmes entre la période des vacances et le temps scolaire : alors que l’hébergement des jeunes s’appuyait pour une part importante sur des établissements scolaires, ceux-ci ne seront désormais plus disponibles. De plus, de nombreux chefs de centre dans la phase expérimentale sont des directeurs d’établissements scolaires, qui ne seront plus disponibles non plus.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Tous ces éléments conduisent à s’interroger sur la sincérité des expérimentations qui ont été menées jusqu’à présent. De nombreuses alertes avaient été émises, au moins dès la session de 2021, sur l’impossibilité technique de généraliser le service national universel hors temps scolaire, mais l’expérimentation a été reconduite dans des formes similaires en 2022 et en 2023. On peut interpréter l’augmentation relativement faible de l’objectif de jeunes devant participer au séjour de cohésion entre 2022 et 2023 comme le signe que l’option d’une généralisation hors temps scolaire était progressivement abandonnée, mais l’objectif d’une généralisation du SNU sur les vacances d’hiver et d’été restait pourtant affirmé.
 
@@ -547,7 +526,6 @@ Ne pas permettre à des jeunes volontaires de participer au séjour de cohésion
 [^1]: 1 Cour des comptes, « La formation à la citoyenneté », octobre 2021, page 71
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 La DJEPVA ainsi que les services de la secrétaire d’État chargée du service national universel ont néanmoins indiqué que des réflexions étaient actuellement en cours pour permettre à ces jeunes d’effectuer le séjour de cohésion.
 
@@ -560,7 +538,6 @@ Les problématiques juridiques sont différentes dans le cas du scénario d’un
 En effet, d’après la secrétaire d’État, l’obligation de participer au séjour de cohésion se retrouverait alors mêlée avec « l’obligation scolaire », qui s’applique pour les jeunes français ou étrangers jusqu’à 16 ans révolus. Les services de la secrétaire d’État ont d’ailleurs ajouté qu’en conséquence, ce scénario de généralisation du SNU ne nécessiterait pas nécessairement une loi.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 L’obligation scolaire
 
@@ -583,7 +560,6 @@ Il n’est pas évident de déterminer si la règle énoncée par la circulaire 
 [^1]: 1 Circulaire n°2011-1172 du 3 août 2011 relative aux sorties et voyages scolaires au collège et au lycée.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Il est donc probable que la généralisation de deux semaines de séjour de cohésion en hébergement collectif, même sur le temps scolaire, suppose au moins d’adopter une loi.
 
@@ -600,7 +576,6 @@ Au-delà de la question de sa faisabilité juridique, le simple fait de « retir
 [^1]: 1 Cour des comptes, « La formation à la citoyenneté », octobre 2021, page 71. 2 https://www.conseil-constitutionnel.fr/decision/2019/2019278L.htm
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 ### II. LA GÉNÉRALISATION DU SÉJOUR DE COHÉSION POSERAIT DES
 
@@ -621,7 +596,6 @@ En 2022, ont été recrutés 5 460 encadrants (507 pour février, 2 377 pour jui
 [^1]: 1 « Déploiement du Service national universel sur l’ensemble du territoire français en 2021, enseignements de l’évaluation des séjours de cohésion », INJEP, janvier 2022, page 56.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Participation et encadrement des jeunes
 
@@ -653,7 +627,6 @@ Le taux d’encadrement effectif au cours de la session est environ d’un adult
 Si l’on prend en compte les dossiers effectivement validés, alors le taux d’encadrement est d’un adulte pour sept jeunes. Ce taux, à nouveau meilleur que les objectifs, s’explique quant à lui par un nombre de dossiers déposés inférieur à la cible retenue en 2022 (50 000 jeunes).
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Pour 2023, le nombre d’encadrants prévus est de 6 500, pour une cible de jeunes participants au séjour de cohésion de 64 000, ce qui donne un taux d’encadrement de près d’un adulte pour dix jeunes. Le taux d’encadrement plus faible en prévision que l’objectif d’encadrement d’un adulte pour huit jeunes laisse à penser qu’il est une nouvelle fois anticipé un nombre de jeunes effectuant le séjour de cohésion inférieur aux prévisions.
 
@@ -674,7 +647,6 @@ Dans le scénario d’une généralisation hors temps scolaire, le nombre de per
 [^1]: 1 « Déploiement du Service national universel sur l’ensemble du territoire français en 2021, enseignements de l’évaluation des séjours de cohésion », INJEP, janvier 2022, page 135. 2 Rapport d’information sur le service national universel, Marianne Dubois et Émilie Guerel, Assemblée nationale, février 2018, page 42.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Concernant le scénario d’une généralisation du SNU sur le temps scolaire, les services de la secrétaire d’État chargée du service national universel estiment les besoins de recrutement à 15 000 encadrants, ce qui correspond aux estimations du rapporteur spécial (entre 14 000 et 16 153 encadrants selon le tableau supra).
 
@@ -683,7 +655,6 @@ Il faut souligner que l’hypothèse retenue dans les estimations du rapporteur 
 [^1]: 1 Au titre de l’article L. 432-4 du code de l’action sociale et des familles, la totalité des heures de travail accomplies au titre du contrat d'engagement éducatif ne peut excéder 48 heures par semaine, mais cette limite est régulièrement dépassée dans la pratique.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 <!-- tableau id=p031-t119 pages=31 -->
 - **Titre** : Emploi du temps type d’une journée du séjour de cohésion
@@ -709,7 +680,6 @@ Ces conditions de travail sont admises par les encadrants dans la mesure où, da
 Quoiqu’il en soit, la généralisation du SNU sur le temps scolaire supposerait de recruter et de former des encadrants longtemps à l’avance, et de leur accorder un statut qui leur permette d’être investis dans l’organisation du séjour de cohésion tout au long de l’année.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 À l’heure actuelle, les encadrants sont recrutés principalement sous contrat d’engagement éducatif, dont les principales caractéristiques sont décrites aux articles L. 432-1 à L. 432-6 du code de l’action sociale et des familles. Or, l’article L. 432-4 dispose que « Le nombre de jours travaillés par une personne titulaire d'un contrat d'engagement éducatif ne peut excéder un plafond de quatre-vingts jours, apprécié sur chaque période de douze mois consécutifs », alors que, dans les estimations réalisées dans le cadre de ce contrôle, le nombre de jours travaillés dans l’année en moyenne par les encadrants serait d’au moins 90 jours.
 
@@ -730,7 +700,6 @@ La DJEPVA a indiqué que les chefs de centre du séjour de cohésion de février
 [^1]: 1 Réponses de la DJEPVA au questionnaire du rapporteur spécial.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Or, la généralisation du SNU sur le temps scolaire impliquerait de fortement diminuer la part des corps en uniforme et de l’éducation nationale au profit de l’encadrement populaire, et plus généralement de services issus du secteur privé.
 
@@ -755,7 +724,6 @@ La disponibilité des centres d’hébergement est une problématique majeure du
 [^1]: 1 Rapport relatif à la création d’un service national universel, Groupe de travail sur le service national universel, Daniel Ménaouine, avril 2018, page 18.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Il convient premièrement de rappeler que les casernes utilisées pour le service militaire n’existent plus aujourd’hui. Le rapport du groupe de travail sur le service national universel indiquait en 2018 qu’ « il n’existe plus aujourd’hui de capacités militaires inemployées qui pourraient, à moindre frais, être réutilisées pour héberger les contingents »1, ce qu’a rappelé la mission d’information « Culture citoyenne » du Sénat : « il n’existe plus aujourd’hui de casernes ou de lieux susceptibles d’accueillir un grand nombre de jeunes, contrairement à l’époque du service national. »2
 
@@ -768,7 +736,6 @@ Parmi les autres options d’hébergement possibles, le rapport de la mission de
 [^1]: 1 Rapport relatif d’un service national sur le service national universel, Groupe de travail sur le service national universel, Daniel Ménaouine, avril 2018, page 18. 2 Mission d’information sur « La redynamisation de la culture citoyenne : Jeunesse et citoyenneté, une culture à réinventer », Stéphane Piednoir (Président) et Henri Cabanel (Rapporteur), juin 2022, page 132. 3 Le groupe de travail sur SNU relevait déjà cette limite dans son rapport de 2018, page 19 : « On ne doit pas ignorer les oppositions ou critiques que susciterait un effort de construction de capacités nouvelles : alors que le parc existant ne suffit pas, et de loin, à répondre aux exigences du droit au logement opposable, alors que l’hébergement d’urgence des populations privées de toit n’a pas suffisamment de capacité alors que les demandeurs d’asile pèsent sur le logement d’urgence, des capacités neuves financées et rapidement construites pourraient apparaitre comme un privilège paradoxal ».
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 b) Les centres utilisables pour le séjour de cohésion sont majoritairement
 
@@ -799,7 +766,6 @@ Répartition des types de centre d’hébergement
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 ### 2. Les centres d’hébergement ne sont pas en nombre suffisant pour accueillir les jeunes dans le cadre d’un scénario d’une généralisation hors temps scolaire
 
@@ -818,7 +784,6 @@ Ce constat était déjà formulé dans le rapport du groupe d’étude sur le SN
 [^1]: 1 Rapport d’information sur le service national universel, Marianne Dubois et Émilie Guerel, Assemblée nationale, février 2018, page 84. 2 Rapport relatif d’un service national sur le service national universel, Groupe de travail sur le service national universel, Daniel Ménaouine, avril 2018, page 19.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 \3. Trouver suffisamment de centres de vacances pour accueillir les jeunes dans le scénario d’une généralisation sur le temps scolaire comporte des coûts importants et présente des difficultés majeures
 
@@ -837,7 +802,6 @@ Alors que l’objectif est de 200 jeunes par centre, l’INJEP précise que l’
 [^1]: 1 Données de l’INJEP sur l’année 2020-2021 (https://injep.fr/donnee/accueils-collectifs-de-mineurs-colonies-et-centres-de-vacances-centres-aeres-et-de-loisirs-scoutisme-2020-2021/#tab01)
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Même si l’objectif du nombre de jeunes par centre devait être abaissé à 150, ce qui correspond au nombre moyen de jeunes par centre constaté au cours de l’expérimentation, il resterait particulièrement difficile à atteindre. Or, la nécessité de recourir à des centres de petite taille conduirait à multiplier le nombre de centres, ce qui augmenterait les coûts du séjour de cohésion.
 
@@ -858,7 +822,6 @@ Enfin, la mise en œuvre d’une politique globale de rénovation des centres de
 [^1]: 1 Chiffres tirées du 27ème rapport sur l’état du mal-logement en France de la Fondation Abbé Pierre, 2022.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 C. AU REGARD DES INCERTITUDES, IL EST PRÉFÉRABLE DE SURSEOIR
 
@@ -886,7 +849,6 @@ Les crédits du service national universel sont retracés dans l’action 06 du 
 L’évolution du coût de la politique comparée à celle de la cible de jeunes est cohérente à partir de 2021. En revanche, les coûts du SNU ont plus que doublé entre 2020 et 2021, alors que la cible de jeunes n’a augmenté que de 25 % sur la même période. Ces chiffres avaient amené le rapporteur spécial à mettre en doute la sincérité des estimations qui avaient été données en 2020.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Évolutions parallèles du coût du service national universel
 
@@ -907,7 +869,6 @@ On pourrait croire que ce différentiel est lié aux mesures de restrictions san
 Toutefois, la situation sanitaire était prise en compte dans le calcul des coûts du SNU en 2021, ce qui a été donné en partie comme explication de la progression du coût par jeune entre 2020 et 2021. L’expérience du confinement en 2020, et les nombreuses incertitudes qui existaient encore au moment de l’examen du projet de loi de finances pour 2021, ont incité à un calcul « prudent » du coût du SNU par jeune.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 En réalité, la principale raison de l’augmentation du coût par jeune en exécution découle des annulations qui ont précédé le séjour de cohésion. Pour 2022, les données transmises par la DJEPVA montrent que 7 302 jeunes qui ont validé leur dossier ont finalement annulé leur présence au séjour de cohésion, ce qui représente un taux de 22,5 % d’annulation. En conséquence, comme cela a été vu en supra, le taux d’encadrement pour la session 2021 a été nettement meilleur que ce que prévoyaient les objectifs.
 
@@ -926,7 +887,6 @@ En effet, la logistique requise pour acheminer l’ensemble d’une classe d’�
 [^1]: 1 Cour des comptes, « La formation à la citoyenneté », octobre 2021, page 72.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Or, malgré la création de la sous-direction du service national universel au sein de la DJEPVA le 1er mars 2022, les moyens consacrés à l’administration sont insuffisants pour organiser la montée en charge du séjour de cohésion.
 
@@ -953,7 +913,6 @@ Coûts prévisionnels du service national universel en 2022
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Répartition des coûts du service national universel
 
@@ -966,7 +925,6 @@ Pour ces raisons, le rapport des inspections générales remis au Premier minist
 [^1]: 1 Rapport et chiffres cité dans le rapport de la Cour des comptes sur « La formation à la citoyenneté » d’octobre 2021, page 71.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 ### 3. Il est préférable de sursoir au projet de généralisation du séjour de cohésion
 
@@ -991,7 +949,6 @@ La seconde phase qui a vocation à devenir « obligatoire » du service national
 Malgré cet objectif louable, la mission d’intérêt général n’est pas satisfaisante en l’état actuel.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Pour mémoire, la « mission d’intérêt général », phase 2 du SNU, consiste en une mission d’engagement d’un minimum de 12 jours consécutifs ou 84 heures réparties au cours des 12 mois suivant l’accomplissement de la première phase. Le cadre de la mission d’intérêt général est défini par un contrat d’engagement.
 
@@ -1010,7 +967,6 @@ Enfin, il peut être difficile pour des jeunes de trouver une mission d’intér
 [^1]: 1 Réponses de la DJEPVA au questionnaire du rapporteur spécial.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Des mécanismes ont été mis en œuvre par l’administration afin de faciliter l’accomplissement de la mission d’intérêt général. Ainsi, il est désormais possible pour le jeune d’autoriser le transfert de ses données au préfet du département et à la mairie de sa commune pour faciliter la recherche d’une mission d’intérêt général. Ces systèmes ne permettent toutefois pas de remédier au problème structurel du manque de mission d’intérêt général.
 
@@ -1029,7 +985,6 @@ Pour la cohorte de 2022, selon les chiffres disponibles en février 2023 :
 [^1]: 1 Mission d’information sur « La redynamisation de la culture citoyenne : Jeunesse et citoyenneté, une culture à réinventer », Stéphane Piednoir (Président) et Henri Cabanel (Rapporteur), juin 2022, Compte rendu du 9 février 2022.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Accomplissement de la mission d’intérêt général par les jeunes ayant effectué le séjour de cohésion en 2022
 
@@ -1046,7 +1001,6 @@ Ensuite, d’un point de vue plus philosophique, l’idée d’un engagement « 
 Recommandation n° 2 : supprimer la phase 2 du service national universel, « la mission d’intérêt général », au profit de la phase 3, la phase d’engagement volontaire sur plusieurs mois.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Devenir volontaire dans une association ou accomplir un service civique pendant plusieurs mois représente toutefois un investissement en temps conséquent pour les jeunes, qui ont déjà un emploi du temps chargé dans l’enseignement secondaire, et qui sont soumis à la pression de la sélection dans l’enseignement supérieur.
 
@@ -1069,7 +1023,6 @@ Le rattachement en juillet 2022 de la secrétaire d’État chargée du service 
 [^1]: 1 « SNU au lycée, généralisation ou obligation ? », SNES-FSU, 26 février 2023.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Dans cette optique, le Président de la République avait déclaré, dans un discours prononcé le 13 juillet 2022 au ministère des armées : « Je vous demande de faire davantage en donnant à nos réserves une nouvelle ambition et en investissant plus et mieux le grand projet de SNU que je porte ». L’enjeu était à la fois de mobiliser le personnel et les centres d’hébergement des armées pour le séjour de cohésion, et de renforcer les liens entre l’apprentissage de la défense et la citoyenneté.
 
@@ -1086,7 +1039,6 @@ Or, cette incertitude sur le degré d’implication des armées dans le disposit
 [^1]: 1 « Sébastien Lecornu, ce ministre très politique taillé pour le costume militaire », Le Figaro, 12 juillet 2022. 2 Réponses des services de la secrétaire d’État chargée du service national universel au questionnaire du rapporteur spécial.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Le rapporteur spécial partage ainsi pleinement le constat de la mission d’information « Culture citoyenne » menée par la commission de la culture du Sénat : « Pour la mission d’information, il est urgent de clarifier les objectifs du service national universel, qui, au gré des interventions politiques, oscillent entre l’héritage du service national et la promotion de l’engagement associatif. »2
 
@@ -1103,7 +1055,6 @@ Recommandation n° 4 : garantir que le Parlement puisse se prononcer sur le serv
 [^1]: 1 INJEP, « Le SNU un an après : enquête auprès des participants de 2021 », février 2023, page 33. 2 Mission d’information sur « La redynamisation de la culture citoyenne : Jeunesse et citoyenneté, une culture à réinventer », Stéphane Piednoir (Président) et Henri Cabanel (Rapporteur), juin 2022, page 136.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -1126,7 +1077,6 @@ La troisième phase est facultative, et elle consistera en un engagement sur le 
 Jusqu’à présent, les expérimentations ont été menées sur la base du volontariat : tous les jeunes âgés de 15 à 17 ans peuvent y participer, à la condition de posséder la nationalité française.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Pour commencer par une note positive, je me suis rendu dans des centres d’hébergement du SNU, et j’ai pu constater que les séjours proposés aux jeunes sont de bonne qualité. Les activités proposées sont variées, et le séjour de cohésion est loin de la caricature d’un « service militaire bis » qui en est parfois faite. Les études menées par l’Institut national de la jeunesse et de l’éducation populaire (Injep) confirment par ailleurs ces retours positifs. J’en profite ainsi pour saluer l’engagement des équipes.
 
@@ -1147,7 +1097,6 @@ La secrétaire d’État a une préférence pour le second scénario, celui de l
 Le scénario d’une généralisation sur le temps scolaire soulève cependant de nombreuses interrogations.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Tout d’abord, ce scénario suppose une articulation entre l’éducation nationale et le SNU qui n’existe pas encore. Il impliquerait aussi de retirer aux élèves de seconde deux semaines de cours, ce qui pourrait être dommageable. Il faudrait trouver une manière de rattraper ces deux semaines.
 
@@ -1166,7 +1115,6 @@ La disponibilité des centres d’hébergement est aussi une problématique maje
 Les sites utilisés pour héberger des jeunes durant l’expérimentation sont essentiellement des internats d’établissements scolaires et des centres de vacances. Si le séjour de cohésion devait être généralisé sur le temps scolaire, les internats ne seraient plus disponibles, et il faudrait s’appuyer davantage sur les centres de vacances. Or, cela pose d’importants problèmes.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Les centres de vacances ne sont pas tous disponibles hors de la période estivale, leur répartition sur le territoire est très inégale, et surtout, ils sont loin d’avoir tous la taille requise pour accueillir des séjours de cohésion.
 
@@ -1189,7 +1137,6 @@ De plus, les centres d’hébergement disponibles seraient de plus en plus chers
 Pour toutes ces raisons, il est probable que le coût du SNU généralisé soit en réalité supérieur à 2 milliards d’euros par an.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Plusieurs personnes auditionnées ont déclaré, et c’est compréhensible, qu’il ne fallait pas s’arrêter au coût du SNU, mais aussi prendre en compte ses bénéfices. Cependant, cela n’interdit pas de se demander si la généralisation du séjour de cohésion est réalisable.
 
@@ -1212,7 +1159,6 @@ M. Jacques-Bernard Magner, rapporteur pour avis de la commission de la culture, 
 Je comprends que la secrétaire d’État tente de mettre en œuvre ce SNU : il s’agit d’une volonté directe du Président de la République. Depuis l’expression de cette volonté, plusieurs ministres se sont attachés à la concrétisation du projet, sans forcément y arriver.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Lorsqu’on s’intéresse à l’éducation populaire, on constate les difficultés à mettre en place un tel dispositif, surtout si l’on vise des objectifs tels que la mixité, la citoyenneté et l’éducation civique. Pour ma part, je pense que l’âge de 16 ans est déjà bien trop tardif pour ce genre d’intervention auprès des jeunes. De plus, quand on examine concrètement les moyens qui devraient être alloués à ce SNU, on reste inquiets, voire pantois. En effet, les grands organisateurs de colonies de vacances ou de séjours destinés aux jeunes sont actuellement en grande difficulté, et de moins en moins d’enfants partent en colonie de vacances pour des raisons diverses. Par conséquent, il faudrait peut-être destiner ce séjour non pas à des élèves de seconde, mais à des élèves de la fin du cours moyen jusqu’à l’entrée en sixième, afin de mener réellement des actions de mixité sociale et scolaire qui sont les objectifs du SNU.
 
@@ -1233,7 +1179,6 @@ Je suis d’accord avec l’idée de surseoir au vu des difficultés ; l’idée
 M. Marc Laménie. – Notre collègue a rappelé les difficultés que ces séjours suscitent en termes d’organisation, d’hébergement ou de personnel encadrant. La généralisation coûterait 2 milliards d’euros.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Plusieurs ministères sont concernés, ce qui pose également des difficultés : l’éducation nationale, la jeunesse, les sports, et la vie associative. Il existe également un lien avec les armées et avec la Journée défense et citoyenneté (JDC). S’agissant du lien avec l’éducation nationale, notre collègue estime que l’âge de 16 ans est déjà tardif, mais il existe d’autres moyens de susciter des vocations, comme les classes « défense » qui existent au collège.
 
@@ -1250,7 +1195,6 @@ Inscrire le SNU dans le parcours scolaire d’une classe d’âge ne serait-il p
 M. Gérard Longuet. – Le SNU est devenu une sorte d’arlésienne au fil du temps. Si le SNU devait s’opérer sur le temps scolaire, il est à craindre qu’il s’effectue au détriment de la qualité de la formation. Je reste très favorable au volontariat, à l’expérience humaine que représente ce SNU, à condition qu’il ne nuise pas à l’enseignement. L’année scolaire en France est parmi les plus brèves dans le monde et très dense. Elle suppose donc déjà des efforts scolaires intenses.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 M. Éric Jeansannetas, rapporteur spécial. – Les problématiques juridiques soulevées par le SNU sont différentes selon le scénario retenu, c’est-à-dire si le SNU sera, ou non, effectué sur le temps scolaire. Ces éléments démontrent la nécessité que le Parlement se saisisse du sujet.
 
@@ -1269,7 +1213,6 @@ Les jeunes de nationalité étrangère, qui fréquentent l’école de la Répub
 Les retours des jeunes sur le séjour de cohésion sont plutôt positifs : 90 % des jeunes l’ayant effectué en 2021 et en 2022 sont satisfaits. Si les participants sont volontaires, les études montrent que les séjours organisés sont de bonne qualité. Je rappelle néanmoins que cette expérimentation n’a concerné au maximum que 32 400 jeunes. Il n’est pas certain qu’elle soit soutenable pour l’ensemble d’une classe d’âge, soit 800 000 personnes.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Le rapport de l’Institut national de la jeunesse et de l’éducation populaire (Injep) portant sur la cohorte de 2021 dresse le constat que les jeunes qui ont fait le séjour de cohésion en sont très satisfaits et s’engagent davantage que les autres. Ce dispositif apporte une vraie valeur ajoutée.
 
@@ -1284,7 +1227,6 @@ L’audition de la ministre serait utile. Notre société a besoin d’une forma
 La commission a adopté les recommandations du rapporteur spécial et autorisé la publication de sa communication sous la forme d'un rapport d'information.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNRD.doc 30/09/05 09:08 -->
 
 # Projet de loi de finances
 
@@ -82,12 +81,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Remboursements et dégrèvements -->
 
 # Récapitulations des crédits de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Remboursements et dégrèvements -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits par programme
@@ -102,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Remboursements et dégrèvements -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -127,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Remboursements et dégrèvements -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -148,7 +143,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 # Programme 200 :
 
@@ -157,7 +151,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # évaluatifs)
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -193,7 +186,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 <!-- tableau id=p011-t078 pages=11 -->
 | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2006 |
@@ -212,7 +204,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -230,7 +221,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 <!-- tableau id=p013-t131 pages=13 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -244,7 +234,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -274,7 +263,6 @@ Action n°04 (67,11%)
 Action n°05 (11,83%)
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 ### Présentation du programme
 
@@ -307,7 +295,6 @@ Ce programme est constitué en cinq actions retraçant respectivement les grande
 Le premier objectif de ce programme consiste à permettre progressivement l’identification précise et complète des dégrèvements ou remboursements concernés (avec en particulier la distinction entre les dégrèvements associés à des mesures législatives particulières et ceux liés à des opérations de dépenses pour ordre), grâce à la mise en œuvre des systèmes d’information futurs (programme COPERNIC et système d’information budgétaire, financier et comptable). Au-delà de cet objectif premier, les administrations concernées se donnent, dans le cadre de ce programme, des objectifs cohérents avec ceux figurant dans leur programme de rattachement principal, et tout particulièrement la recherche d’une plus grande efficience. Cette démarche, déjà largement engagée, notamment avec la mise en œuvre des premiers contrats de performance dès 2000, se poursuivra durant les prochaines années. Elle est axée sur la recherche de simplifications, la réorganisation des processus mais aussi sur le recours aux nouvelles technologies, vecteur privilégié d’une meilleure qualité de service au meilleur coût. Cette démarche générale se traduit ici par le choix d’objectifs visant à assurer que les demandes de remboursements sont instruites et les paiements effectués dans les meilleures conditions de délais.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 ### Présentation des actions
 
@@ -336,7 +323,6 @@ l’exclusion des imputations directes intervenant lors du calcul de l’impôt 
 En outre, en l’état actuel des pratiques et des systèmes d’information, il est fait masse de l’ensemble des motifs de remboursement au titre de l’IS, ce qui donne lieu à des versements globaux. Ainsi par exemple, le mécanisme du crédit d’impôt recherche (CIR) conduit les sociétés à imputer, après autorisation des services de la DGI, leurs créances de CIR en réduction du paiement de leurs acomptes ou du solde de l’impôt sur les sociétés. Ce mécanisme ne conduit à un remboursement que dans le cas où l’imputation n’a pu être effectuée pendant une période qui dépend du type de crédit (3 ans dans le cas du crédit impôt recherche).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 ##### Action n° 04 : Taxe sur la valeur ajoutée
 
@@ -380,7 +366,6 @@ Cet objectif doit être mis en perspective avec les travaux effectués en amont 
 S’agissant des demandes de remboursement de crédits de TVA, l’objectif est de concilier les intérêts des entreprises, qui doivent disposer de leurs fonds le plus rapidement possible, et ceux du Trésor, en luttant efficacement contre la fraude.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 La réalisation de cet objectif s’appuie sur la bonne orientation, dès réception, des demandes grâce à un dispositif d’analyse-risque, sur le traitement efficace des demandes, et sur la généralisation des restitutions par virement.
 
@@ -416,7 +401,6 @@ Sources des données : Les résultats de l’indicateur seront collectés à par
 Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contentieuses traitées dans le délai d’un mois. Il comprend au numérateur le nombre de réclamations contentieuses traitées dans le délai d’un mois et au dénominateur le nombre de réclamations traitées sur l’année : le volume de demandes concerné atteignait 1 120 000 en 2003 ; il était en régression de 70 000 en 2004.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 ## Projet annuel de performances :
 
@@ -463,7 +447,6 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 ### Justification par action
 
@@ -491,7 +474,6 @@ Le montant moyen de la prime est en augmentation depuis la création de la PPE, 
 Le montant global de la prime pour l’emploi devrait atteindre 2 650 M€ en 2005 et 3 100 M€ en 2006 en cohérence avec la réforme annoncée par le gouvernement et mise en œuvre dans le présent projet de loi de finances. Pour une partie, ce crédit d’impôt vient en déduction de l’impôt à payer par les redevables. Seule la part donnant lieu, dès l’envoi de l’avis d’imposition, à un remboursement (environ 78% chaque année) est comptabilisée budgétairement dans cette action. Elle devrait s’élever au final à
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 2 070 M€ en 2005 et 2 407 M€ en 2006. La hausse des remboursements en 2006 est notamment liée au relèvement de la prime pour l’emploi afin d’engendrer un écart plus significatif en faveur des revenus du travail.
 
@@ -574,7 +556,6 @@ Au total, le montant des remboursements et dégrèvements en matière d’impôt
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -638,7 +619,6 @@ Opérations exceptionnelles
 [^5]: 5 000
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -720,7 +700,6 @@ Nombre de remboursements Montant moyen
 Les crédits du programme sont classés en dépenses d’intervention. Elles correspondent pour 2 408 M€ à des transferts aux entreprises et pour 4 102 M€ à des transferts aux ménages.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
 
 Cette action enregistre principalement des dégrèvements prononcés sur impôts directs (1 450 M€ prévus pour 2006), des restitutions opérées dans le cadre de la taxation des revenus des capitaux mobiliers, que ce soit pour les résidents ou les non-résidents (ce poste en forte diminution du fait de la suppression de l’avoir fiscal devrait s’élever à 750 M€ en 2006), les dégrèvements spécifiques à la redevance, suite à son nouveau mode de prélèvement (pour 440 M€ en 2006), ainsi que les restitutions d’excédent de versement de contribution sociale sur les bénéfices (250 M€ en 2006).
 
@@ -743,7 +722,6 @@ Enfin, cette action retrace les intérêts moratoires et les remises de débets 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 # Programme 201 :
 
@@ -752,7 +730,6 @@ Enfin, cette action retrace les intérêts moratoires et les remises de débets 
 # évaluatifs)
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -771,7 +748,6 @@ Enfin, cette action retrace les intérêts moratoires et les remises de débets 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -794,7 +770,6 @@ Numéro et intitulé de l’action / sous-action
 Totaux 11.233.000.000
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 <!-- tableau id=p028-t131 pages=28 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -808,7 +783,6 @@ Totaux 11.233.000.000
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -835,7 +809,6 @@ Action n°03 (20,99%)
 Action n°04 (5,25%)
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 ### Présentation du programme
 
@@ -868,7 +841,6 @@ Le premier objectif de ce programme consiste à permettre progressivement l’id
 Au-delà de cet objectif premier, les administrations concernées se donnent, dans le cadre de ce programme, des objectifs cohérents avec ceux figurant dans leur programme de rattachement principal, et tout particulièrement la recherche d’une plus grande efficience. Cette démarche, déjà largement engagée, notamment avec la mise en œuvre des premiers contrats de performance dès 2000, se poursuivra durant les prochaines années. Elle est axée sur la recherche de simplifications, la réorganisation des processus mais aussi sur le recours aux nouvelles technologies, vecteur privilégié d’une meilleure qualité de service au meilleur coût. Cette démarche générale se traduit ici par le choix d’objectifs visant à assurer que les demandes de remboursements sont instruites et les paiements effectués dans les meilleures conditions de délais.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 ### Présentation des actions
 
@@ -915,7 +887,6 @@ Sont concernées les entreprises qui, pour les besoins de leur activité profess
 Le crédit d’impôt s’élève à 1000 € par salarié employé depuis plus d’un an, pour les établissements situés dans 35 zones d’emplois particulières, et ayant une activité industrielle (en dehors de la construction automobile et navale, de la sidérurgie ou de la fabrication de fibres textiles) ou de recherche scientifique et technique ou de service de direction, d’études, d’ingénierie et d’informatique. Figurent également dans cette action les dégrèvements en matière de taxe professionnelle destinés à rectifier une erreur ou suite à une procédure contentieuse non directement liée à l’un des dispositifs énumérés ci-dessus.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 ##### Action n° 02 : Taxes foncières
 
@@ -970,7 +941,6 @@ Pour les impositions établies au titre de 2005, peuvent bénéficier d’un dé
 - qui habitent avec un ou plusieurs enfants majeurs. Les enfants doivent être inscrits comme demandeurs d’emploi et ne pas disposer de ressources supérieures au RMI.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 - Le plafonnement de la taxe d’habitation en fonction du revenu (article 1414 A du CGI)
 
@@ -1016,7 +986,6 @@ La réalisation de cet objectif s’appuie sur le traitement efficace des décla
 L’indicateur porte sur les délais de traitement de réclamations contentieuses relatives à la taxe d’habitation (TH).
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 <!-- tableau id=p034-t097 pages=34 -->
 - **Titre** : Indicateur n° 1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois.
@@ -1036,7 +1005,6 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 Les résultats de l’indicateur seront collectés à partir des applications informatiques des services concernés.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 ## Projet annuel de performances :
 
@@ -1076,7 +1044,6 @@ Les crédits du programme sont classés en dépenses d’intervention. Les dégr
 Les dégrèvements de taxe professionnelle englobent en premier lieu ceux qui sont liés au mécanisme du plafonnement en fonction de la valeur ajoutée. Ce mécanisme qui bénéficie à 150 000 entreprises par an devrait avoisiner en 2006 un coût de 5,65 Md€ soit un montant proche de ceux des deux années précédentes. La répartition par tranches de chiffre d’affaires du nombre de bénéficiaires et des montants correspondants est représentée dans les graphiques suivants.
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 Nombre d'entreprises
 
@@ -1149,7 +1116,6 @@ Le reste des dégrèvements (343 M€) correspond aux rectifications d’imposit
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1227,7 +1193,6 @@ Depuis le 1er novembre 1999, le traitement des admissions en non-valeur, qui rel
 Les admissions en non-valeur s’établissent à 716 M€ en 2004. La hausse constatée en 2003 et 2004 s’explique par un effet de rattrapage après deux années de baisse. La  moyenne sur les cinq dernières années s’élève à 620 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
 
 800
 

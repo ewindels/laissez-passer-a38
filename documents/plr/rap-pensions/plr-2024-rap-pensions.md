@@ -127,7 +127,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Pensions
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -164,7 +163,6 @@ Le programme 742 retrace :
 - les recettes et dépenses au titre du régime des rentes accident du travail des ouvriers civils des établissements militaires. Le programme 743 retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -181,7 +179,6 @@ Le programme 741, « Pensions civiles et militaires de retraite et allocations t
 Le programme 742, « Ouvriers des établissements industriels de l’État », retrace les dépenses et recettes du Fonds spécial des pensions des ouvriers des établissements industriels d’État (FSPŒIE) et du Fonds rente accident du travail des ouvriers civils des établissements militaires (RATOCEM). En 2024, la dépense du programme 742 représentait 3,1 % de la dépense totale du CAS « Pensions ». Ce taux est relativement stable : en 2016, il était de 3,3 %. Le programme 743, « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les dépenses et recettes consacrées aux pensions militaires d’invalidité et des victimes de guerre et à d’autres allocations viagères. En 2024, la dépense du programme représentait 2,0 % de la dépense totale du CAS « Pensions ». Ce taux est décroissant : en 2016, il était de 3,5 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### Graphique : Répartition entre programmes des dépenses du CAS « Pensions » en 2024 (M€)
 
@@ -200,7 +197,6 @@ Les recettes du CAS Pensions se sont élevées à 64 689 M€ en 2024, soit un m
 - par le montant des crédits ouverts en loi de finances de l’année, éventuellement augmenté des reports de crédits effectués dans les conditions prévues à l’article 21.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 L’obligation d’équilibre porte sur l’ensemble du compte. Toutefois, les dépenses de chacun des trois programmes correspondent à des prestations différenciées par la population qu’elles concernent, par leur logique contributive et redistributive et même par leur gestion. De ce fait, les contributions et subventions qui leur sont affectées visent un équilibre pour chaque programme en budgétisation. Les taux de contribution des employeurs du régime de retraite des fonctionnaires de l’État (programme 741) et les subventions des programmes 742 et 743 peuvent être ajustés chaque année en loi de finances pour assurer cet équilibre.
 
@@ -213,7 +209,6 @@ La loi du 14 avril 2023 de financement rectificative de la sécurité sociale po
 Pour permettre un fonctionnement équilibré du programme 741, et donc du CAS Pensions, dans ce contexte d’augmentation des dépenses, les taux de contribution des employeurs ont nettement progressé depuis la création du CAS « Pensions ». Les taux civils ont progressé en effet de 3,05 points par an en moyenne entre 2006 et 2014 et les taux militaires de 3,26 points.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2024
 
@@ -222,7 +217,6 @@ Note : * Le taux pour 2013 est présenté en moyenne annuelle (74,28 % sur les 1
 Ces taux de contribution ne permettent toutefois plus d’assurer un solde d’exercice équilibré du programme 741, et donc du CAS Pensions, depuis 2022. Ainsi, le solde d’exercice du CAS Pensions est déficitaire de 3 196 M€ en 2024, ce qui porte le solde cumulé du CAS Pensions à 4 600 M€ à fin 2024. L’obligation organique d’équilibre du CAS Pensions demeure donc respectée, cette dernière portant sur le solde cumulé du compte depuis sa création.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Équilibre du compte et recettes
 
@@ -259,7 +253,6 @@ La loi de finances initiale pour 2024 prévoyait un solde cumulé du CAS Pension
 Tableau : Solde cumulé du CAS « Pensions » en fin d’année (en Md€)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECETTES CONSTATEES ET JUSTIFICATION DES ECARTS
 
@@ -344,7 +337,6 @@ Tableau : Solde cumulé du CAS « Pensions » en fin d’année (en Md€)
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 1
 
@@ -353,7 +345,6 @@ Les cotisations salariales versées par les personnels civils et les contributio
 L’exécution des recettes, à 61 228 M€, a été inférieure de 467 M€ à la prévision LFI. Cette sous-exécution résulte de la sous-exécution des contributions des employeurs ministériels, qui s’explique par la difficulté récurrente d’évaluer avec exactitude les modalités de réalisation par les ministères employeurs de leurs schémas d’emplois. Les recettes progressent de +2,4 % par rapport à 2023.
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ###### Retenues pour pensions des personnels civils hors Orange SA et La Poste (lignes 1 + 2 + 3 + 4 + 5 + 7 + 10 + 14)
 
@@ -378,7 +369,6 @@ Alors que cet écart peut être considéré comme relativement faible à l’éc
 - De la difficulté de prévoir avec précision la masse salariale soumise à cotisation et contribution pour les collectivités locales et pour les établissements publics employant des agents de la fonction publique d’État détachés.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Cotisations salariales des agents et contributions employeur d’Orange SA (lignes 6 + 11 + 26) Les recettes encaissées sont inférieures de 12,6 M€ à la prévision LFI (-3,6 %). Cet écart s’explique principalement par la sous-exécution des contributions employeur d’Orange (-11,1 M€).
 
@@ -403,7 +393,6 @@ Retenues pour pension au titre du rachat des années d’études (lignes 9 + 49)
 Les transferts de cotisations et contributions des fonctionnaires ayant intégré la fonction publique territoriale s’inscrivent dans le cadre de la loi du 13 août 2004 relative aux libertés et responsabilités locales modifiée par l’article 59 de la loi de finances n° 2009-1673 du 30 décembre 2009 pour 2010. Ils sont inscrits sur la ligne de recettes n° 61 depuis la LFI pour 2011. Ces versements en provenance de la CNRACL, de 406,3 M€ en 2024, ont été supérieurs de 12,3 M€ à la prévision LFI (+3,1 %). Après une baisse de l’acompte au titre de 2023 de -31,3 M€, l’arrêté du 18 décembre 2023 a fixé les montants définitifs de transferts pour 2024, résultant en une recette de régularisation de +23,1 M€.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ###### Versements du Fonds de solidarité vieillesse (lignes 63 et 64)
 
@@ -424,7 +413,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 Cotisations salariales et patronales (ligne 71) : Comme pour les fonctionnaires d’État, le taux de la retenue pour pension (cotisation salariale) des personnels ouvriers de l’État s’élève à 11,10 % depuis 2020. L’article 42 du décret n° 2004-1056 du 5 octobre 2004 relatif au régime des pensions des ouvriers des établissements industriels de l’État prévoit que l’assiette sur laquelle est appliquée cette retenue correspond au traitement indiciaire brut augmenté, s’il y a lieu, des primes d’ancienneté, de fonction, de rendement ainsi que des heures supplémentaires, à l’exclusion de tout autre avantage. La contribution employeur est assise sur les mêmes éléments de rémunération que la cotisation salariale. Depuis le 1er janvier 2012, ce taux de contribution employeur progresse en fonction de l’évolution de celui en vigueur pour un salarié non cadre sur la première tranche de salaire. Les cotisations prises en compte sont énumérées à l’article 1er du décret n° 2008-1328 modifié du 15 décembre 2008.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Depuis 2019, le taux de la contribution employeur est fixé à 35,01 %, contre 34,63 % en 2018, conformément aux décrets n° 2013-1290 du 27 décembre 2013 et n° 2014-1531 du 17 décembre 2014 modifiant les taux des cotisations d’assurance vieillesse de divers régimes de sécurité sociale et des cotisations d’allocations familiales.
 
@@ -445,7 +433,6 @@ Cette ligne isole les financements en provenance des FSV, FSI et cotisations ré
 Sur l’ensemble du programme 743, les recettes constatées au titre de la gestion 2023 ont été supérieures de 52,1 M€ par rapport à la prévision LFI (+4 %). Ces recettes supplémentaires s’expliquent par une hausse des versements du budget général de +30,5 M€ au titre du financement des retraites militaires d’invalidité et des victimes de guerre. Cette augmentation des versements du budget général résulte de la revalorisation plus haute qu’anticipé en LFI du point de pension militaire d’invalidité (PMI) au 1er janvier 2024, ce qui a entraîné une hausse des dépenses La baisse des recettes par rapport à 2023 (-3 M€) est liée à celle des dépenses, qui sont en diminution tendancielle en raison de la réduction progressive des populations bénéficiaires issues principalement des conflits armés passés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ###### Financement de la retraite du combattant et des pensions militaires d’invalidité et financement des allocations de reconnaissance des anciens supplétifs (lignes 81, 82, 87, 88 et 91)
 
@@ -470,7 +457,6 @@ Ces lignes correspondent à l’action 5 (anciens agents du chemin de fer franco
 En exécution, aucun versement n’a été effectué par le budget général, des réserves liées à des trop-versés de subventions passées ayant été mobilisées lors de l’exercice 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ###### Financement des pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident (lignes 93 et 96)
 
@@ -481,7 +467,6 @@ Ces lignes correspondent à l’action 6 (pensions des sapeurs-pompiers volontai
 Les lignes 94, 97 et 98 correspondent à l’action 7 (pensions des anciens agents de l’ORTF) du programme n° 743. Le programme du budget général qui finance cette action est le programme n° 195 « Régimes de retraite des mines, de la Seita et divers » de la mission « Régimes sociaux et de retraite », à l’action n° 7 « Versements liés à la liquidation de l’ORTF ». Les versements de ce programme et les opérations de recettes constatées par l’association pour la prévoyance collective (APC), qui assure la gestion, pour le compte de l’État, des allocations surcomplémentaires de retraite versées à certains anciens agents de l’ORTF non journalistes sont comptabilisés sur la ligne 94. Les recettes inscrites sur la ligne 98 proviennent d’indus d’allocations. En exécution, le montant des recettes est inférieur de -8 k€ à la prévision LFI.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -520,7 +505,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -564,7 +548,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -616,7 +599,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 741 : Pensions civiles et militaires de retraite et allocations temporaires d'invalidité
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -651,7 +633,6 @@ Le SRE est l’interlocuteur direct et unique du futur pensionné en matière de
 En parallèle, le SRE réalise des analyses de la qualité des données contenues dans les CIR. En 2023, le SRE a lancé ses campagnes du dispositif renforcé de montée en qualité des comptes (DRQC), à destination d’assurés auprès de différents employeurs. Les agents sont sollicités pour vérifier leur compte et ils sont invités à valider les éléments y figurant ou à faire une demande de correction de compte, si nécessaire. L’ensemble de ces opérations, réalisées auprès des employeurs et des assurés, permet à l’usager de disposer d’informations de carrière le plus à jour possible et de simulations de retraite fiables.
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 Afin de dématérialiser totalement le processus de départ à la retraite, une mesure de simplification a été proposée aux employeurs en supprimant le formulaire de demande de radiation des cadres. Actuellement, toutes les directions des Ministères économiques et financiers et La Poste ont mis en place cette simplification. Les employeurs ont jusqu’en 2027 pour entrer dans ce dispositif.
 
@@ -668,7 +649,6 @@ Les fonctionnaires, militaires et magistrats de la fonction publique d’État, 
 En 2023, la Cour des Comptes a mené, avec le cabinet Premium Consulting, un audit du modèle de micro-simulation Pablo V2, qui est l’outil central des différents travaux de prévisions réalisés par le SRE. Ces travaux incluent notamment le calcul des engagements de l’État, les projections du régime pour les rapports du Conseil d’orientation des retraites (COR), ou les documents budgétaires. Cet audit faisait suite à la pose d’une réserve sur le calcul des engagements des retraites de l’État dans la certification des comptes 2022 pour absence d’éléments probants. Au terme d’une trentaine de réunions du groupe de travail, l’audit s’est achevé au premier trimestre 2024, avec la conclusion que Pablo V2 était bien en capacité de rendre compte fidèlement du montant d’engagements de l’État en matière de retraites. Il a aussi débouché sur une levée de la réserve pour le Compte général de l’État 2023, publiée en avril 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -683,7 +663,6 @@ En 2023, la Cour des Comptes a mené, avec le cabinet Premium Consulting, un aud
 ##### INDICATEUR 2.1 : Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -723,7 +702,6 @@ Les résultats du premier sous-indicateur sont sensibles à la variation des don
 L’action sur les coûts du SRE est étroitement liée à la mise en œuvre de la réforme de la gestion des pensions, au travers du compte individuel retraite et du transfert au SRE de la gestion du processus de départ. L’action sur les coûts de gestion des CGR est liée à la modernisation, aux efforts réguliers de simplification des procédures, ainsi qu’à la concentration du réseau aux 1er janvier 2022 et 2023. Le second sous-indicateur traduit dans ses résultats la tendance décroissante des effectifs consacrés, chez les ministères et organismes employeurs, à des activités en rapport avec la retraite des fonctionnaires au sein de l’État.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 La comparaison avec des coûts de gestion qui seraient construits de manière similaire pour d’autres régimes de retraite est favorable au régime État. Elle doit cependant être très prudente, eu égard aux différences de processus et de réglementation des régimes, de périmètre exact des activités prises en compte dans le champ de l’indicateur, et de taux facial de cotisations de retraite acquittées au titre des agents gestionnaires du régime.
 
@@ -764,7 +742,6 @@ Les résultats du sous-indicateur 1.2.1 sont sensibles à la variation des donn�
 Dans le sous-indicateur 1.2.2, on retrouve la tendance baissière des effectifs consacrés à des activités en rapport avec la retraite des fonctionnaires au sein de l’État, les employeurs étant concernés par la majorité des gains liés aux nouveaux processus issus de la réforme de la gestion des retraites. Les pensions étant une dépense obligatoire pour laquelle les principaux paramètres d’évolution (taux de revalorisation des pensions, comportements de départ à la retraite) échappent en grande part au champ d’action du responsable de programme, la voie d’action de celui-ci se situe dans l’amélioration des coûts de gestion, tout en offrant un service plus étendu.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 En 2023, le montant des pensions payées s’élève à 60,04 Md€. Le coût de gestion pour 100 € de pensions versés ressort à 0,154 €.
 
@@ -801,14 +778,12 @@ La dépense de pensions du programme 741 est revue à la hausse par rapport aux 
 Une fois neutralisés les effets de revalorisation des pensions et de changements de comportements de départs à la retraite, cet écart est de 0,10 %.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 La révision est globalement faible en raison d’effets différents qui se compensent. Elle est portée par la révision à la hausse des montants de dépenses de pensions civiles (+130 M€ hors retraite progressive, soit +0,25 %), ce malgré le fait que les départs à la retraite postérieurs à la mise en place à la réforme de 2023 aient été sur-estimés en LFI. En effet, l’impact de cette sur-estimation des départs en retraite en LFI sur les dépenses civiles de 2024 reste contenu pour deux raisons : d’une part, l’écart porte surtout sur la fin d’année 2024, et d’autre part, il se compense avec une pension moyenne des nouveaux entrants initialement sous-évaluée. Les dépenses des pensions militaires sont, au contraire, moindres qu’anticipé (-46 M€, soit – 0,42 %). D’une part, les départs à la retraite ont été moins nombreux que prévu en LFI. D’autre part, les décès ont été plus nombreux qu’anticipé en LFI, avec plus de sorties de pensions de droit direct que prévu.
 
 La prévision de dépense d’ATI a été correctement anticipée, avec une exécution à 141,7 M€ contre 141,2 M€ en prévision. L’analyse ci-dessus est hors retraite progressive. Au titre de la retraite progressive, la dépense exécutée en 2024 est évaluée à 30 M€, ce qui correspond aux versements dus pour les années 2024 et 2023.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ## Présentation des crédits
 
@@ -851,7 +826,6 @@ La prévision de dépense d’ATI a été correctement anticipée, avec une exé
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -907,7 +881,6 @@ La prévision de dépense d’ATI a été correctement anticipée, avec une exé
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -929,7 +902,6 @@ La prévision de dépense d’ATI a été correctement anticipée, avec une exé
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -970,7 +942,6 @@ La prévision de dépense d’ATI a été correctement anticipée, avec une exé
 Par arrêté en date du 7 mars 2024 (NOR : ECOB2400898A), le programme 741 a bénéficié du report de crédits disponibles en fin d’année 2023 conformément aux dispositions du II de l’article 21 de la LOLF, applicables aux comptes d’affectation spéciale : « Les autorisations d’engagement et les crédits de paiement disponibles en fin d’année sont reportés sur l’année suivante dans les conditions prévues aux II et IV de l’article 15, pour un montant qui ne peut excéder le solde du compte ». Contrairement aux programmes du budget général de l’État et aux budgets annexes, les reports de crédits de paiement disponibles du CAS Pensions ne sont pas soumis à la limitation des 3 % de la loi de finances initiale. Le montant des reports de crédits est identique en autorisations d’engagement et crédits de paiement et s’élève à 1 188,28 M€, dont 1 181,07 M€ pour le titre 2.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ### Dépenses pluriannuelles
 
@@ -1006,7 +977,6 @@ Par arrêté en date du 7 mars 2024 (NOR : ECOB2400898A), le programme 741 a bé
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1068,7 +1038,6 @@ Les tableaux suivants détaillent les écarts entre prévision et réalisation r
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 Source : DGFiP, Service des retraites de l’État.
 
@@ -1091,7 +1060,6 @@ Enfin, les autres dépenses du programme 741 (remboursements de trop-perçus, in
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p042-t157 pages=42 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1140,7 +1108,6 @@ Les dépenses de pensions militaires s’élèvent à 10 904,64 M€. Ces dépen
 * : l’exécution 2024 est provisoire à ce stade de l’année, les statistiques définitives étant publiées fin juin 2025.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 <!-- tableau id=p043-t128 pages=43 -->
 - **Titre** : Comparaison des dépenses de pensions militaires entre la prévision LFI et l’exécution
@@ -1178,7 +1145,6 @@ Les dépenses relatives aux affiliations rétroactives (AFR) pour les personnels
 Enfin, les autres dépenses de l’action 2 s’élèvent à 0,43 M€ et correspondent à des remboursements de cotisations et contributions acquittées à tort, aux intérêts moratoires et aux frais de justice.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p044-t157 pages=44 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1215,7 +1181,6 @@ Enfin, les autres dépenses de l’action 2 s’élèvent à 0,43 M€ et corres
 Les dépenses d’allocation temporaire d’invalidité pour 2024 s’élèvent à 141,69 M€. Elles ont été correctement anticipées en LFI, où elles s’établissaient à 141,26 M€. Les autres dépenses correspondent aux intérêts moratoires et frais de justice à payer sur décision de justice défavorable à l’État. Ces dépenses sont inexistantes en 2024.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 <!-- tableau id=p045-t157 pages=45 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1245,7 +1210,6 @@ Les dépenses d’allocation temporaire d’invalidité pour 2024 s’élèvent 
 # PROGRAMME 742 : Ouvriers des établissements industriels de l'État
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1274,7 +1238,6 @@ Les dépenses du programme se sont élevées à 2 083,2 M€ en 2024, soit un ni
 En effet, il y a eu une sous-estimation en LFI 2024 des effectifs moyens de pensionnés de droit direct (+1 221 pensionnés en exécution par rapport à la prévision). A cela s’ajoute une sous-estimation du montant moyen de la pension de droit direct (+1,8 € mensuel) ainsi qu’une sous-estimation de la pension moyenne de droit dérivé (+7,4 € mensuels) due à des prévisions pour la LFI 2024 fondées sur le réalisé 2022 et non 2023.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 Ces écarts de prévision expliquent un montant total de prestations de droit direct supérieur de 31,3 M€ par rapport à la prévision et un montant des prestations de droit dérivé supérieur de 3,5 M€ à la prévision.
 
@@ -1303,7 +1266,6 @@ Le reste de l’écart s’explique par une baisse de 10,2 M€ au titre des cot
 ##### INDICATEUR 3.1 : Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1344,7 +1306,6 @@ Concernant l’indicateur 1.1 « Coût du processus de contrôle d’une liquida
 Concernant le coût unitaire d’un contrôle de liquidation celui-ci enregistre une hausse prévisionnelle pour 2024 (534 € contre 509 € en cible 2024) qui est essentiellement due aux travaux de refonte de l’outil de liquidation LR5.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 #### INDICATEUR
 
@@ -1381,7 +1342,6 @@ Le graphique ci-dessous présente le flux de demandes de contrôle de liquidatio
 A fin 2024, est constaté une poursuite de la baisse des productions de liquidations de 3 183 sur 2023 à 2 844 sur 2024, soit une baisse de 10,85 %. La part des liquidations droits propres traitées diminue passant de 50 % en 2023 à 47 % en 2024.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 2 – Optimiser le taux de recouvrement
 
@@ -1404,7 +1364,6 @@ Source des données : Caisse des dépôts et consignations (CDC)
 Mode de calcul : Le taux est obtenu en rapportant le montant brut des récupérations recouvrées dans l’année à la somme du montant brut des récupérations recouvrées et du montant des abandons de créances dans l’année n. Ce taux se base sur les créances non recouvrées au-delà de deux mois de réclamation.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 Les applications informatiques ne permettent pas d’isoler les montants recouvrés dans l’année faisant référence à l’année en cours ainsi que les créances irrécouvrables correspondantes (le traitement d’un indu peut porter sur plusieurs années et peut se rattacher à une autre année que celle d’annulation).
 
@@ -1443,7 +1402,6 @@ Source des données : Caisse des dépôts et consignations (CDC)
 Mode de calcul : L’indicateur vise à comparer le montant réel des prestations constatées en RAP au montant prévu lors de l’élaboration du PAP 2024 (élaboré à mi-année n-1). L’écart à la prévision est présenté en valeur relative. La fiabilité de la prévision dépend de la pertinence des valeurs de paramètres prises en compte : ces paramètres peuvent être anticipés avec plus ou moins de facilité (revalorisation des pensions, évolution des populations, effets comportementaux liés à la réforme des retraites). Le système des avances constitue un biais dans la mesure où la pension n’est pas versée en totalité.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1454,7 +1412,6 @@ Cet écart de 34,9 M€ s’explique par différents facteurs. Il y a eu une sou
 Ces écarts de prévision expliquent un montant total de prestations de droit direct supérieur de 31,3 M€ par rapport à la prévision et un montant des prestations de droit dérivé supérieur de 3,5 M€ à la prévision.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 ## Présentation des crédits
 
@@ -1501,7 +1458,6 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1540,7 +1496,6 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 <!-- tableau id=p057-t152 pages=57 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1580,7 +1535,6 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1623,12 +1577,10 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 Par arrêté en date du 7 mars 2024 (NOR : ECOB2400898A), le programme 742 a bénéficié du report de crédits disponibles en fin d’année 2023 conformément aux dispositions du II de l’article 21 de la LOLF, applicables aux comptes d’affectation spéciale : « Les autorisations d’engagement et les crédits de paiement disponibles en fin d’année sont reportés sur l’année suivante dans les conditions prévues aux II et IV de l’article 15, pour un montant qui ne peut excéder le solde du compte ».
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 Contrairement aux programmes du budget général de l’État et aux budgets annexes, les reports de crédits de paiement disponibles du CAS Pensions ne sont pas soumis à la limitation des 3 % de la loi de finances initiale. Le montant des reports de crédits est identique en autorisations d’engagement et crédits de paiement et s’élève à 121,05 M€, dont 119,92 M€ pour le titre 2.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1664,7 +1616,6 @@ Contrairement aux programmes du budget général de l’État et aux budgets ann
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 ### Justification par action
 
@@ -1704,7 +1655,6 @@ Cet écart de 34,9 M€ s’explique par différents facteurs.
 Tout d’abord, les revalorisations n’ont pas évolué entre la LFI et l’exécuté : +5,3 % au 1er janvier et +4,6 % au 1er avril comme prévu en LFI 2024.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Enfin, il y a eu une sous-estimation en LFI 2024 des effectifs moyens de pensionnés de droit direct (+1221 pensionnés en exécution par rapport à la prévision) avec +1 120 effectifs moyens de pensionnés de droit direct et 101 pensionnés de droit dérivé supplémentaires. A cela s’ajoute une sous-estimation du montant moyen de la pension de droit direct (+1,3 € mensuel) ainsi qu’une sous-estimation de la pension moyenne de droit dérivé (+7,1 € mensuels) qui est également due au fait que les prévisions établies pour la LFI 2024 se basent sur des prévisions sur le réalisé 2022 et non 2023. Ces écarts de prévision expliquent un montant total de prestations de droit direct supérieur de 31,3 M€ par rapport à la prévision et un montant des prestations de droit dérivé supérieur de 3,5 M€ à la prévision.
 
@@ -1741,7 +1691,6 @@ Enfin, il y a eu une sous-estimation en LFI 2024 des effectifs moyens de pension
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 Le titre 2 de cette action regroupe les prestations diverses et les allocations supplémentaires au titre de la vieillesse et de l’invalidité, tels que les transferts de cotisations réalisés vers le régime général d’assurance vieillesse (CNAV) et le régime complémentaire des agents non titulaires des collectivités publiques (IRCANTEC) pour l’affiliation rétroactive des ex-titulaires sans droit au régime du FSPŒIE.
 
@@ -1779,7 +1728,6 @@ On observe une légère sous exécution de -0,3 M€ des dépenses de l’action
 Les crédits consommés au titre de cette action correspondent notamment aux dépenses dévolues à la gestion administrative du FSPŒIE et engagées par la Caisse des dépôts et consignations. Ces dépenses sont pour partie corrélées aux volumétries à traiter mais recouvrent également des dépenses d’investissements notamment informatiques. Les frais de gestion du régime en 2024 s’élèvent à 6,24 M€ (contre 6,21 M€ prévus en LFI).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p064-t167 pages=64 -->
 - **Titre** : ACTION 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
@@ -1823,7 +1771,6 @@ Les dépenses de titre 3 visent les coûts de gestion du fonds RATOCEM par la Ca
 # PROGRAMME 743 : Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1854,7 +1801,6 @@ Le programme 743 Pensions militaires d’invalidité et des victimes de guerre e
 - l’Association pour la prévoyance collective (APC), qui assure la gestion, pour le compte de l’État, des allocations surcomplémentaires de retraite versées à certains anciens agents de l’ORTF non-journalistes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 ##### Structuration en actions Ce programme se décline en sept actions, en fonction de la nature des différentes allocations :
 
@@ -1879,7 +1825,6 @@ Les dépenses du programme 743 s’inscrivent dans un contexte de baisse tendanc
 - la revalorisation des allocations de reconnaissance et des allocations viagères à compter du 1er octobre 2023 et de la mise en place depuis le 1er janvier 2024 d’une nouvelle rente viagère venant en complément du capital versé à certains bénéficiaires sur l’action 4.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1938,7 +1883,6 @@ Les dépenses du programme 743 s’inscrivent dans un contexte de baisse tendanc
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 69 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1989,7 +1933,6 @@ Les dépenses du programme 743 s’inscrivent dans un contexte de baisse tendanc
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p070-t364 pages=70 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -2022,7 +1965,6 @@ Les dépenses du programme 743 s’inscrivent dans un contexte de baisse tendanc
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
 <!-- tableau id=p071-t136 pages=71 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2033,7 +1975,6 @@ Les dépenses du programme 743 s’inscrivent dans un contexte de baisse tendanc
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -2078,7 +2019,6 @@ Les dépenses du programme 743 s’inscrivent dans un contexte de baisse tendanc
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -2087,7 +2027,6 @@ Par arrêté en date du 7 mars 2024 (NOR : ECOB2400898A), le programme 743 a bé
 Le montant des reports de crédits est identique en autorisations d’engagement et crédits de paiement et s’élève à 69,64 M€, dont 3,07 M€ pour le titre 2.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -2123,7 +2062,6 @@ Le montant des reports de crédits est identique en autorisations d’engagement
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 75 -->
 
 ### Justification par action
 
@@ -2167,7 +2105,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 - pour l’allocation de reconnaissance du combattant : à l’action 01, sous-action 11 du programme n° 169 du budget général Reconnaissance et réparation en faveur du monde combattant, relevant de la mission « Anciens combattants, mémoire et liens avec la Nation » ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - pour les traitements de la Légion d’honneur et de la Médaille militaire : au programme n° 129 du budget général Coordination du travail gouvernemental, relevant de la mission « Direction de l’action du Gouvernement ».
 
@@ -2207,7 +2144,6 @@ Les crédits consommés en titre 3 sur cette action correspondent à des dépens
 Les crédits consommés en titre 6 sur cette action correspondent aux dépenses de pensions dues au titre du code des pensions militaires d’invalidité et des victimes de la guerre (PMIVG) ainsi que les allocations rattachées, versées aux victimes d’actes de terrorisme. Ils s’élèvent à 720,68 M€ en 2024, soit +4,39 % par rapport à la prévision en LFI.
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 77 -->
 
 Ces dépenses représentent 53 % des dépenses totales du programme 743 en 2024. Elles concernent un nombre de bénéficiaires en contraction régulière (145 494 au 01/01/2025 contre 153 996 au 01/01/2024).
 
@@ -2245,7 +2181,6 @@ Des données statistiques détaillées sur les effectifs et les pensions versée
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les dépenses de pensions d’Alsace-Moselle résultent d’un héritage de la législation allemande de 1909. Les ministres des cultes catholique, protestant luthérien, protestant réformé et israélite, dans le cadre du régime concordataire sont rémunérés par l’État, lequel assure également leur régime de retraite.
 
@@ -2275,7 +2210,6 @@ Des données statistiques détaillées sur les effectifs et les pensions versée
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 79 -->
 
 <!-- tableau id=p079-t157 pages=79 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2296,7 +2230,6 @@ Les dépenses 2024 s’élèvent à 58,01 M€, soit +39,11 % par rapport à la 
 La justification des crédits consommés afférents à cette action est développée à l’action 07 du rapport annuel de performances du programme n° 169 du budget général Reconnaissance et réparation en faveur du monde combattant, relevant de la mission « Anciens combattants, mémoire et liens avec la Nation »
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p080-t161 pages=80 -->
 - **Titre** : ACTION 05 – Pensions des anciens agents du chemin de fer franco-éthiopien
@@ -2334,7 +2267,6 @@ Les dépenses de fonctionnement correspondent aux frais de gestion de la Caisse 
 La justification des crédits consommés relatifs à la présente action est développée dans le RAP du programme du budget général n° 198 Régimes sociaux et de retraite des transports terrestres, relevant de la mission interministérielle « Régimes sociaux et de retraite ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 81 -->
 
 <!-- tableau id=p081-t167 pages=81 -->
 - **Titre** : ACTION 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
@@ -2372,7 +2304,6 @@ Les dépenses de fonctionnement correspondent aux frais de gestion de la Caisse 
 La justification des crédits consommés relatifs à la présente action est développée dans le RAP du programme du budget général n° 161 Sécurité civile, relevant de la mission « Sécurités ».
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p082-t167 pages=82 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Pensions de l'ORTF

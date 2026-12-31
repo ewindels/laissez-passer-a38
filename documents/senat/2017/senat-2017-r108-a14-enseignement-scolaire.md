@@ -60,7 +60,6 @@ Assemblée nationale (15ème législ.) : 235, 264 rect., 266 rect., 273 à 278, 
 Sénat : 107 et 109 à 114 (2017-2018)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -92,7 +91,6 @@ Sénat : 107 et 109 à 114 (2017-2018)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 <!-- sommaire -->
   - 8. Des moyens consacrés à l’enseignement technique agricole préservés — p. 38
@@ -109,7 +107,6 @@ Sénat : 107 et 109 à 114 (2017-2018)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: LES PRINCIPALES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 5 - -->
 
 # LES PRINCIPALES OBSERVATIONS DU RAPPORTEUR SPÉCIAL
 
@@ -132,7 +129,6 @@ Sénat : 107 et 109 à 114 (2017-2018)
 Ces mesures s’accompagneront en outre d’une démarche d’évaluation, qui a malheureusement trop longtemps fait défaut au système éducatif.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 \6. Dans le second degré, la politique poursuivie par le Gouvernement reposera sur une approche pragmatique, avec :
 
@@ -153,7 +149,6 @@ Ces mesures s’accompagneront en outre d’une démarche d’évaluation, qui a
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # I. ÉVOLUTION DES CRÉDITS DE LA MISSION « ENSEIGNEMENT SCOLAIRE »
 
@@ -228,7 +223,6 @@ Ces mesures s’accompagneront en outre d’une démarche d’évaluation, qui a
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 ## 1. Une hausse des crédits de la mission de 1,5 milliard d’euros à périmètre courant en 2018
 
@@ -419,7 +413,6 @@ Source : commission des finances du Sénat, d’après les documents budgétaire
 [^10]: 10 000
 
 <!-- p. 9 -->
-<!-- entete-page: I. ÉVOLUTION DES CRÉDITS DE LA MISSION « ENSEIGNEMENT SCOLAIRE » - 9 - -->
 
 L’ensemble des programmes de la mission seront concernés par cette hausse, en AE comme en CP.
 
@@ -494,7 +487,6 @@ Les crédits de la mission « Enseignement scolaire » étant composés à près
 Les dépenses de fonctionnement progresseront de près de 76 millions d’euros en AE et de 29,5 millions d’euros en CP. Cette hausse est principalement portée par l’action 08 « Logistique, système d’information, immobilier » du programme 214 « Soutien de la politique de l’éducation nationale ». Elle résulte d’une augmentation du coût des loyers (+ 33,5 millions d’euros par rapport au projet de loi de finances pour 2017) pour les AE, du fait notamment du désengagement de certains conseils départementaux dans le fonctionnement des centres d’information et d’orientation (CIO), ainsi que d’une hausse des dépenses informatiques (+ 27,1 millions d’euros en AE et + 22,2 millions d’euros en CP par rapport au projet de loi de finances pour 2017). À cet égard, votre rapporteur spécial regrette que les documents budgétaires aient été modifiés entre 2017 et 2018, ne permettant pas une comparaison des différentes lignes des dépenses informatiques.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 La hausse des dépenses d’investissement (titre 5) résulte pour l’essentiel d’une mesure de périmètre : les crédits consacrés aux constructions scolaires du second degré à Mayotte et en Nouvelle-Calédonie, qui étaient inscrits en 2017 sur le programme 123 « Conditions de vie en outre-mer » de la mission « Outre-mer » et qui avaient fait l’objet, en cours de gestion, d’un transfert vers le programme 214 « Soutien de la politique de l’éducation nationale » de la mission « Enseignement scolaire », seront à nouveau portés par le programme 214 en 2018. 90,5 millions d’euros en AE et 61 millions d’euros en CP sont inscrits à ce titre dans le présent projet de loi de finances.
 
@@ -503,7 +495,6 @@ La baisse des dépenses d’intervention (- 175,4 millions d’euros en AE et - 
 [^1]: 1 En effet, conformément aux dispositions de l’article L. 211-8 du code de l’éducation, l’État a la charge des « dépenses de fonctionnement à caractère directement pédagogique dans les collèges, les lycées et les établissements d’éducation spéciale, dont celles afférentes aux ressources numériques, incluant les contenus et les services, spécifiquement conçues pour un usage pédagogique, ainsi que de la fourniture des manuels scolaires dans les collèges, les établissements publics locaux d’enseignement et de formation professionnelle agricole [...] et les établissements d’éducation spéciale et des documents à caractère pédagogique à usage collectif dans les lycées professionnels ».
 
 <!-- p. 11 -->
-<!-- entete-page: I. ÉVOLUTION DES CRÉDITS DE LA MISSION « ENSEIGNEMENT SCOLAIRE » - 11 - -->
 
 Évolution des crédits de la mission « Enseignement scolaire »
 
@@ -584,7 +575,6 @@ La suppression de la réserve parlementaire sera en partie compensée par l’au
 Le projet de loi de programmation des finances publiques pour les années 2018 à 2022 prévoit une augmentation des CP de la mission « Enseignement scolaire » à hauteur de 1,35 milliard d’euros entre 2018 et 2020 (+ 3 %), qui passeront de 51,3 milliards d’euros à 52,6 milliards d’euros.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Trajectoire d’évolution des crédits de paiement de la mission « Enseignement scolaire » inscrite dans le projet de loi de programmation des finances publiques
 
@@ -609,7 +599,6 @@ En 2014, 2015 et 2016, les dépenses de la mission « Enseignement scolaire » o
 [^1]: 1 Loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: I. ÉVOLUTION DES CRÉDITS DE LA MISSION « ENSEIGNEMENT SCOLAIRE » - 13 - -->
 
 Écart au plafond triennal fixé par la loi de programmation
 
@@ -629,7 +618,6 @@ En 2014, 2015 et 2016, les dépenses de la mission « Enseignement scolaire » o
 Au total, sur la période 2014-2016, le dépassement par rapport à la programmation s’élève à 1,18 milliard d’euros.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 # II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL
 
@@ -682,7 +670,6 @@ Contribution au CAS « Pensions » incluse, les dépenses de titre 2 atteindront
 Sur ce montant, 293 millions d’euros sont liés à l’extension en année pleine du schéma d’emplois 2017, 412 millions d’euros aux mesures catégorielles (dont 373 millions d’euros au titre de la mise en œuvre du protocole « parcours professionnels, carrières et rémunérations ») et 31 millions d’euros à l’extension en année pleine du coût de la revalorisation du point d’indice de la fonction publique.
 
 <!-- p. 15 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 15 - -->
 
 Principaux facteurs d’évolution des dépenses de personnel
 
@@ -763,7 +750,6 @@ La loi de refondation de l’école de la République1 prévoyait la création d
 [^1]: 1 Loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’École de la République.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Répartition des 55 000 créations de postes de la mission
 
@@ -800,7 +786,6 @@ Au total, l’extension en année pleine du schéma d’emplois 2017 représente
 Contribution au CAS « Pensions » incluse, ce coût s’élèvera à 293,3 millions d’euros, correspondant à près de 20 % de la hausse des dépenses de la mission « Enseignement scolaire ».
 
 <!-- p. 17 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 17 - -->
 
 Le présent projet de loi de finances intègre en outre une prévision de hausse du glissement-vieillesse-technicité (GVT) de 279 millions d’euros (hors contribution au CAS « Pensions »). Ce montant ne semble pas incohérent au regard du GVT constaté en 2016 (287,6 millions d’euros).
 
@@ -817,7 +802,6 @@ Par ailleurs, le rapport entre le nombre d’admis et le nombre de candidats pr�
 [^1]: 1 Cour des comptes, « Gérer les enseignants autrement, une réforme qui reste à faire », rapport public thématique, octobre 2017.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Statistiques du Capes de mathématiques
 
@@ -915,7 +899,6 @@ Statistiques du Capes de lettres classiques
 Source : commission des finances du Sénat, d’après des données ministère de l’éducation nationale
 
 <!-- p. 19 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 19 - -->
 
 Un phénomène comparable peut être constaté en lettres modernes.
 
@@ -979,7 +962,6 @@ Source : commission des finances du Sénat, d’après des données ministère d
 Pourtant, malgré des seuils d’admissibilité et d’admission très faibles, les taux de rendements aux concours dans certaines disciplines apparaissent extrêmement faibles. Cela est notamment le cas en allemand (- 220 postes), anglais (- 343 postes), lettres classiques (- 145 postes), lettres modernes (- 151 postes) et mathématiques (- 374 postes).
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 <!-- tableau id=p020-t119 pages=20 -->
 - **Titre** : Postes pourvus au Capes 2017
@@ -1020,7 +1002,6 @@ Pourtant, malgré des seuils d’admissibilité et d’admission très faibles, 
 Comme le montre le tableau ci-dessous, les faibles rendements aux concours de recrutements dans certaines disciplines nécessitent d’avoir recours à des personnels contractuels.
 
 <!-- p. 21 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 21 - -->
 
 Principales disciplines de recrutement de contractuels
 
@@ -1060,7 +1041,6 @@ C’est pourquoi votre commission des finances, en application de l’article 58
 [^1]: 1 Inspection générale de l’éducation et inspection générale de l’administration de l’éducation nationale et de la recherche, « L’accueil, la gestion et la formation des personnels contractuels », avril 2014. 2 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 c) Des mesures catégorielles dont le coût est incertain compte tenu du report d’un an des mesures du protocole « Parcours professionnels, carrières et rémunérations »
 
@@ -1081,7 +1061,6 @@ Si aucune création de poste n’était initialement prévue en 2018, l’Assemb
 Au total, les schémas d’emplois des programmes 140 « Enseignement scolaire public du premier degré », 141 « Enseignement scolaire public du second degré » et 139 « Enseignement privé du premier et du second degrés » devraient être positifs (à hauteur de respectivement + 2 800 ETP, + 120 ETP et + 24 ETP), à l’inverse de celui du programmes 214 « Soutien de la politique de l’éducation nationale » (- 200 ETP). Les effectifs des programmes 230 « Vie de l’élève » et 143 « Enseignement technique agricole » seront en revanche stables.
 
 <!-- p. 23 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 23 - -->
 
 Le plafond d’emplois de la mission « Enseignement scolaire » devrait ainsi progresser de 14 223 ETPT par rapport à 2017. Cette hausse sera principalement portée par l’extension en année pleine du schéma d’emplois 2017, à hauteur de + 7 871 ETPT, ainsi que par une mesure de périmètre, 6 400 ETPT résultant de la transformation de contrats aidés en contrats d’accompagnement d’élèves en situation de handicap (AESH).
 
@@ -1131,7 +1110,6 @@ Le plafond d’emplois de la mission « Enseignement scolaire » devrait ainsi p
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 ## 3. Une priorité accordée au primaire qui semble enfin se traduire dans les faits
 
@@ -1163,7 +1141,6 @@ La dépense intérieure d’éducation (DIE) est un agrégat permettant de mesur
 Entre 1980 et 2016, la DIE a été multipliée par cinq en euros courants, passant de 25,7 milliards d’euros à 132,4 milliards d’euros, correspondant à un quasi doublement en euros constants.
 
 <!-- p. 25 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 25 - -->
 
 <!-- tableau id=p025-t119 pages=25 -->
 - **Titre** : Évolution de la dépense intérieure d’éducation
@@ -1200,7 +1177,6 @@ En 2016, la dépense par élève atteignait ainsi 6 300 euros dans le premier de
 Au niveau international, si la dépense par élève du premier degré de la France se situe au-dessous de la moyenne de l’OCDE, avec, en 2014, une dépense s’élevant à 7 400 PPA dollars (parité de pouvoir d’achat) contre 8 730 PPA dollars en moyenne, sa dépense par élève du second degré est supérieure à la moyenne (11 820 PPA dollars contre 10 090 PPA dollars), en particulier dans le second cycle du secondaire (lycée).
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Au total, le coût par élève est plus élevé en France (11 180 PPA dollars) que dans la moyenne des pays de l’OCDE (10 750 PPA dollars) et que dans la moyenne des pays de l’Union européenne (10 880 PPA dollars).
 
@@ -1219,7 +1195,6 @@ Selon le ministère de l’éducation nationale, dans 86 % des cas, les locaux o
 L’année 2018 verra le déploiement de cette mesure aux classes de CP en REP et de CE1 en REP+.
 
 <!-- p. 27 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 27 - -->
 
 Calendrier du dédoublement des classes de CP et de CE1 en REP et REP+
 
@@ -1244,7 +1219,6 @@ L’indicateur 2.2 du programme 140 « Enseignement scolaire public du premier d
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Dans une note de septembre 2017, l’institut des politiques publiques (IPP)1 relève que les effets d’une telle mesure « sont élevés, si on les compare à d’autres politiques scolaires menées à grande échelle et rigoureusement évaluées. Le coût absolu du doublement des classes de CP et de CE1 justifie de cibler cette politique sur les élèves les moins favorisés », comme cela a été le choix du Gouvernement.
 
@@ -1267,7 +1241,6 @@ Les crédits consacrés à ces stages s’élèveront à 35 millions d’euros e
 [^1]: 1 Institut des politiques publiques, « La taille des classes influence-t-elle la réussite scolaire ? », Les notes de l’IPP n° 28, septembre 2017.
 
 <!-- p. 29 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 29 - -->
 
 (3) La poursuite des efforts en matière de scolarisation des enfants de moins de trois ans
 
@@ -1288,7 +1261,6 @@ Dans son rapport sur la réforme des rythmes scolaires2, le groupe de travail s�
 [^2]: 2 « Rythmes scolaires : faire et défaire, en finir avec l’instabilité », Rapport d’information de Jean-Claude Carle, Thierry Foucaud, Mireille Jouve et Gérard Longuet, fait au nom de la commission de la culture, de l’éducation et de la communication et de la commission des finances, n° 577 (2016-2017) - 7 juin 2017.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Il appelait par conséquent à « fonder toute nouvelle réforme sur l’expérimentation, l’évaluation et la contractualisation » (recommandation n° 1).
 
@@ -1303,7 +1275,6 @@ La mise en œuvre de mesures en faveur du premier degré apparaît cruciale. En 
 Par ailleurs, la proportion d’élèves qui maîtrisaient les deux compétences était plus faible parmi les élèves en REP et REP+.
 
 <!-- p. 31 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 31 - -->
 
 Proportion d’élèves de sixième qui maîtrisent les compétences 1 et 3
 
@@ -1328,7 +1299,6 @@ Proportion d’élèves de sixième qui maîtrisent les compétences 1 et 3
 Or ces écarts liés à des déterminismes sociaux se retrouvent dans le second degré. L’édition 2015 de Pisa (programme international pour le suivi des acquis des élèves), qui vise à évaluer dans quelle mesure les jeunes de 15 ans sont « préparés à relever les défis de la société de connaissance », souligne ainsi que parmi les pays de l’OCDE, la France est le pays où les résultats sont le plus fortement corrélés avec le niveau socio-économique et culturel des parents.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 L’objectif que s’est fixé le Gouvernement d’atteindre 100 % des élèves maîtrisant les savoirs fondamentaux, s’il était réalisé, ou ne serait-ce qu’approché, constituerait un progrès incontestable par rapport à la situation existante. Votre rapporteur spécial ne peut qu’en approuver le principe, ainsi que les moyens mis en œuvre pour l’atteindre.
 
@@ -1361,7 +1331,6 @@ Ces dispositions ont été précisées par le décret n° 2014-457 du 7 mai 2014
 Le projet d’expérimentation, qui peut porter sur une, deux ou trois années scolaires doit être proposé conjointement par le ou les conseils d’écoles concernés et la commune ou l’EPCI à l’inspecteur d’académie, directeur académique des services de l’éducation nationale qui l’expertise pour le recteur.
 
 <!-- p. 33 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 33 - -->
 
 Mise en place par les communes volontaires dès la rentrée 2013, la réforme des rythmes scolaires a été généralisée à l’ensemble des communes à la rentrée 2014.
 
@@ -1384,7 +1353,6 @@ Aussi, votre rapporteur spécial se félicite-t-il que le Gouvernement n’ait p
 [^1]: 1 Loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’École de la République.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Selon les chiffres communiqués par le ministère de l’éducation nationale, à la rentrée 2017, 41 % des communes correspondant à 36 % des élèves avaient fait le choix d’un retour à la semaine de quatre jours.
 
@@ -1415,7 +1383,6 @@ Mis en place à la rentrée 2017, le dispositif « devoirs faits » vise à offr
 - par des volontaires du service civil, qui consacreront une partie de leurs 30 heures hebdomadaires à ce dispositif. L’action 01 « Vie scolaire et éducation à la responsabilité » du programme 230 « Vie de l’élève » porte ainsi des crédits s’élevant à 19,7 millions d’euros destinés au paiement d’une
 
 <!-- p. 35 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 35 - -->
 
 « prestation nécessaire à leur subsistance, leur équipement, leur hébergement ou leur transport », dont le montant s’élève à 107,58 euros par mois et volontaire ;
 
@@ -1442,7 +1409,6 @@ Ces crédits permettront de financer :
 - la rémunération des AESH, incluant la transformation de 6 400 ETP contrats aidés en contrats d’AESH (cf. encadré ci-après), à hauteur de 700,5 millions d’euros.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 La professionnalisation des fonctions d’accompagnant des élèves
 
@@ -1469,7 +1435,6 @@ Les facteurs de ce surcoût sont multiples : temps d’instruction plus élevé 
 [^1]: 1 Cour des comptes, « Le coût du lycée », rapport public thématique, septembre 2015.
 
 <!-- p. 37 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 37 - -->
 
 La réforme du baccalauréat, qui devrait intervenir d’ici 2021, pourrait permettre d’apporter un élément de réponse, tant les épreuves de cet examen structurent l’ensemble du deuxième cycle du second degré.
 
@@ -1488,7 +1453,6 @@ C’est pourquoi une réflexion sur ces sujets devrait être urgemment menée pa
 [^2]: 2 Cour des comptes, « Gérer les enseignants autrement, une réforme qui reste à faire », rapport public thématique, octobre 2017.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 ## 8. Des moyens consacrés à l’enseignement technique agricole préservés
 
@@ -1549,7 +1513,6 @@ Le coût unitaire de formation par élève (CUFE) mesure le coût des effectifs 
 [^14]: 14 200
 
 <!-- p. 39 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 39 - -->
 
 Comme le montre le graphique ci-dessous, le CUFE a connu une progression constante depuis 2012, passant de 8 721 euros à 9 620 euros (+ 10,3 %). Cette évolution traduit l’augmentation des effectifs d’encadrants et de celle des coûts moyens par agent.
 
@@ -1604,7 +1567,6 @@ Afin de limiter l’augmentation du coût unitaire de formation par élève, un 
 Différentes mesures sont ainsi mises en œuvre telles que la rationalisation de la carte des formations en fonction des débouchés professionnels, une meilleure information des élèves et des familles sur ces derniers, etc.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Ce taux devrait cependant atteindre 7,8 % en 2017 et 7,7 % en 2018.
 
@@ -1629,7 +1591,6 @@ Une évaluation de cette réforme a été établie par le CGAAER (Conseil géné
 - la hausse du taux de bacheliers professionnels poursuivant en brevet de technicien supérieur agricole (30 % contre 22 % avant la réforme).
 
 <!-- p. 41 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 41 - -->
 
 Évolution du taux de réussite aux examens
 
@@ -1689,7 +1650,6 @@ C’est pourquoi trois groupes de travail se sont réunis les 18 octobre 2016, 2
 Il apparaît indispensable que ces dispositifs aboutissent afin de ne pas amoindrir l’attractivité d’une voie de formation dont les résultats en termes d’insertion professionnelle apparaissent élevés.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Évolution du taux d’insertion professionnelle
 
@@ -1744,7 +1704,6 @@ Le programme 214 « Soutien de la politique de l’éducation nationale » est �
 - le réseau Canopé.
 
 <!-- p. 43 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 43 - -->
 
 <!-- tableau id=p043-t137 pages=43 -->
 - **Titre** : Évolution des crédits et des effectifs des opérateurs
@@ -1784,7 +1743,6 @@ En 2018, le montant des subventions pour charges de service public versées aux 
 Cette hausse résulte d’une augmentation de la subvention versée au Cned (+ 3 millions d’euros). Selon le projet annuel de performances pour 2018, cette progression est destinée à « sécuriser sa trésorerie, suite à des performances commerciales inférieures aux prévisions ». En 2016, l’opérateur affichait ainsi du déficit budgétaire de 7,4 millions d’euros. Votre rapporteur spécial s’interroge sur l’augmentation des crédits consacrés au Cned, alors que dans le même temps, le plafond d’emplois de l’opérateur passera de 2 145 ETPT en 2016 à 2 221 ETPT en 2018 (+ 76 ETPT). Au regard de sa situation financière, une gestion plus économe des effectifs et de la masse salariale de l’opérateur aurait dû être envisagée plutôt qu’une augmentation de ses crédits.
 
 <!-- p. 45 -->
-<!-- entete-page: LES MODIFICATIONS APPORTÉES PAR L’ASSEMBLÉE NATIONALE - 45 - -->
 
 # LES MODIFICATIONS APPORTÉES PAR L’ASSEMBLÉE NATIONALE
 
@@ -1823,7 +1781,6 @@ Ce montant résulte, d’une part, d’une majoration des crédits à hauteur de
 - 0,05 million d’euros sur le programme 143.
 
 <!-- p. 47 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 47 - -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -1844,7 +1801,6 @@ M. Jean-Michel Blanquer, ministre de l’éducation nationale. – Je suis très
 Les moyens doivent être articulés avec des finalités claires, l’augmentation budgétaire n’étant évidemment pas une fin en soi. Nous devons surtout partager avec nos concitoyens des principes clairs sur l’école, d’où la définition de priorités et un lien avec l’autre politique dont j’ai la charge, celle de la jeunesse et la vie associative.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Nos idées fondamentales sont de donner plus à ceux qui ont besoin de plus, d’où l’importance de l’éducation prioritaire ; d’insister sur la qualité des savoirs fondamentaux, c’est-à-dire « lire, écrire, compter, respecter autrui » ; de transmettre les valeurs de la République. C’est la fonction de l’école primaire qui est la première de mes priorités.
 
@@ -1857,7 +1813,6 @@ Nous nous donnons les moyens de cette ambition en programmant 3 900 postes suppl
 Nous voulons aussi réussir une véritable évolution du collège. La mesure emblématique des « devoirs faits », entrée en vigueur hier, sera dotée d’une enveloppe globale de 220 millions d’euros en 2018. Il s’agit de la systématisation d’un véritable soutien scolaire gratuit dans les 7 100 collèges de France, une heure par jour, quatre jours par semaine. Ce dispositif mobilise les professeurs, en heures supplémentaires, ainsi que les assistants d’éducation, les associations et les collectivités territoriales. Quelque 7 000 volontaires du service civique sont mobilisés actuellement ; ils seront ensuite 10 000.
 
 <!-- p. 49 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 49 - -->
 
 Grâce à cet effort collectif, nous franchissons une nouvelle étape en matière de devoirs. L’ambiguïté est levée : oui, il faut donner des devoirs aux élèves pour leur apprendre l’autonomie et le travail personnel. Pour autant, ces devoirs doivent-ils être laissés aux conditions particulières de chacun en fonction de sa famille ? Non. La mesure « devoirs faits » diminue les différences pour que tous les élèves, quelle que soit leur classe sociale, en bénéficient. Nous évaluons à 25 % le nombre d’élèves qui demanderont à s’inscrire. Lors des conseils de classe du premier trimestre, nous inciterons aussi les élèves qui en ont le plus besoin à rejoindre le dispositif.
 
@@ -1874,7 +1829,6 @@ Bien d’autres dotations disent notre détermination à faire de l’école un 
 J’en viens au programme « Jeunesse et vie associative ». Il articule le temps des apprentissages que l’enseignement scolaire porte et le temps de l’accès à l’autonomie et à l’engagement que ce programme budgétaire soutient. C’est toute la cohérence du rattachement de ce programme au ministère de l’éducation nationale lors de la constitution du Gouvernement.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Le but est de donner des bases solides aux jeunes de ce pays pour qu’ils se projettent en confiance vers leur avenir.
 
@@ -1891,7 +1845,6 @@ Nous répondrons de façon spécifique aux besoins de toutes les associations en
 Les dispositions de l’article 43 de ce projet de loi de finances prévoient la suppression du crédit d’impôt sur les taxes sur les salaires (CITS) et du CICE à partir de 2019, au bénéfice d’une réduction des cotisations patronales inscrite dans le projet de loi de financement de la sécurité sociale pour 2018. Cette diminution des cotisations patronales engendrera pour les associations une économie de 1,4 milliard d’euros chaque année à partir de 2019. Ce soutien considérable à la vie associative profitera aux associations qui emploient des salariés. Pour tenir compte des petites associations, dans le cadre de l’examen en séance publique des crédits de la mission « Sport, jeunesse et vie associative » à l’Assemblée nationale la semaine dernière, j’ai proposé un amendement au nom du Gouvernement relevant de 25 millions d’euros les crédits du programme 163 « Jeunesse et vie associative ». Le but est de compenser, selon des modalités d’attribution renouvelées, la diminution de crédits ouverts au bénéfice du tissu associatif après la suppression de la réserve parlementaire. J’ai été très heureux de constater que cet amendement avait été adopté à l’unanimité. C’est le signe que l’ensemble de la représentation nationale a salué l’existence d’une compensation à la suppression de la réserve parlementaire. Ces crédits supplémentaires abonderont le Fonds de développement de la vie associative (FDVA). Comme l’amendement du Gouvernement le précise, ces 25 millions d’euros de crédits supplémentaires s’adresseront en priorité aux associations qui ne bénéficient pas des allègements de charge que j’évoquais précédemment. Il ne s’agit pas de faire renaître la réserve parlementaire. Un groupe de travail sera mis en place pour définir l’échelle et les modalités d’attribution de ces moyens. Le but est d’aller au plus près du terrain, en association avec les représentants de la Nation.
 
 <!-- p. 51 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 51 - -->
 
 Le troisième objectif est d’accroître l’engagement par le service civique, dispositif plébiscité par les jeunes. L’immense majorité d’entre eux en ont une bonne image et neuf anciens volontaires sur dix se déclarent satisfaits de leur expérience. Le service civique est le reflet de la diversité de notre jeunesse ; il s’inscrit pleinement dans la continuité de la politique éducative, avec un quart de volontaires peu ou pas diplômés. C’est une école de l’engagement, de la détermination, de la persévérance, du dépassement de soi, une école de la vie. Ce succès se traduit dans les chiffres : en 2017, environ 130 000 volontaires ont bénéficié du dispositif. Notre objectif en 2018 est de parvenir à 150 000 volontaires. C’est pourquoi les crédits augmentent de 63 millions d’euros pour atteindre 448 millions d’euros. Cette dynamique sera portée par une diversification grandissante des employeurs et, s’agissant du ministère de l’éducation nationale, par une participation de 10 000 volontaires au dispositif « devoirs faits ».
 
@@ -1906,7 +1859,6 @@ M. Gérard Longuet, rapporteur spécial de la mission « Enseignement scolaire �
 Monsieur le ministre, vous arrivez à ce poste précédé d’une réputation flatteuse. Vous avez été recteur dans des territoires difficiles, en Guyane, à Créteil, mais avez également travaillé en administration centrale. Vous avez donc une caractéristique rare à ce poste : vous avez la compétence, manifestement des convictions, et sans doute aussi du caractère, ce qui ne nuit pas dans l’exercice de la fonction. Pour dire la vérité, nous avons plutôt envie de vous soutenir.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Dans ce budget, quel est l’héritage de la politique précédente – qui était bien plus quantitative que qualitative – qui vous ralentit ? Le Président de la République précédent s’était efforcé de mettre en place son programme d’embauches, qui a engendré des difficultés. Dans l’augmentation de 1,3 milliard d’euros de votre budget, quelle est la part du prolongement des « coups partis »  par exemple du fait de la mise en œuvre du protocole « parcours professionnels, carrières et rémunérations » (PPCR) ?
 
@@ -1921,7 +1873,6 @@ Au sein de la commission des finances, nous avions travaillé sur les heures sup
 Je voudrais ensuite vous faire part d’une réflexion de sénateur, plus personnelle. L’école de la confiance suppose que l’école ait confiance en elle-même et qu’elle trouve des alliés. Vous avez des alliés naturels : les élus locaux. Ils peuplent les conseils d’administration des collèges et des lycées ; ils sont présents dans l’enseignement agricole. Mais ils sont assez peu mobilisés, si ce n’est pour des considérations logistiques. Cela les prive d’une participation plus effective à la vie des établissements. Vous avez l’intention de mobiliser des talents nouveaux, aux côtés des enseignants : les volontaires du service civique, le monde associatif – je partage cette conviction. Mobilisez aussi les élus pour des tâches autres que le périscolaire, qui leur a été imposé sans qu’ils soient volontaires, ayant le sentiment qu’avant d’apprendre le macramé et la confection de boîtes en coquillages, il fallait renforcer les enseignements principaux.
 
 <!-- p. 53 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 53 - -->
 
 L’excellente initiative « devoirs faits » nous rappellera de très bons souvenirs d’approfondissements ou de rigolade – les deux sont possibles à l’école.
 
@@ -1942,7 +1893,6 @@ Quant au second degré, vous avez remarqué quelques annulations, par cohérence
 D’une manière plus générale, vous avez fait référence à l’évolution de la gestion des ressources humaines du ministère. J’ai évoqué le rapport de la Cour des Comptes. Nous mènerons des discussions approfondies avec l’ensemble des partenaires. Notre capacité à parler avec les organisations syndicales est très importante pour avancer sereinement sur ces sujets. Tout le monde peut gagner, notamment les professeurs, à une meilleure gestion du système, en termes de ressources humaines et d’organisation du temps de travail.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Il faut accompagner ces efforts d’une véritable stratégie de pré-recrutement : nous devons mener une politique volontariste pour attirer tous les talents vers les fonctions professorales, alors que de nombreux départs à la retraite auront lieu dans les quinze prochaines années. Il nous faudra faire preuve d’intelligence budgétaire. L’enjeu du pré-recrutement a certes été prévu par la loi de 2013, mais de manière extrêmement limitée. Dans le futur, je souhaite que nous puissions mettre en place, par des bourses notamment, un pré-recrutement dès la première année de l’université, voire en amont. Des questions se posent, en mathématique ou en sciences, en particulier, dans l’ensemble des pays du monde. Comme vous l’avez dit, l’objectif est qualitatif.
 
@@ -1953,7 +1903,6 @@ Comment mobiliser les élus locaux, leur intelligence collective ? J’y suis ex
 Les enjeux périscolaires doivent eux aussi évoluer dans le sens de la qualité. On doit sortir du débat entre quatre jours et quatre jours et demi. Mon but est d’aboutir à une situation aussi équilibrée que possible. Nous n’avons pas supprimé le fonds de soutien aux communes pour celles qui restent à la semaine de quatre jours et demi. Nous n’incitons donc pas à revenir à quatre jours, mais nous offrons cette liberté, lorsqu’elle convient à la communauté éducative. J’ai eu un rapport précis sur mon bureau à mon arrivée montrant que l’un ou l’autre système importait peu en vérité.
 
 <!-- p. 55 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 55 - -->
 
 Certains élus se sont sentis mal à l’aise. Nous voulons arriver à une décrispation, afin que chacun se sente à l’aise et actif.
 
@@ -1976,7 +1925,6 @@ Une question concerne les manuels scolaires : selon certaines informations, les 
 M. Jean-Michel Blanquer, ministre. – Pour répondre au rapporteur général, oui, nous avons une stratégie face au recul de la France dans différents classements, notamment Pisa. Regardons d’abord les pays qui ont progressé vite, comme l’Allemagne dans les années 2000 – elle était très en-dessous de la France, elle est aujourd’hui légèrement au-dessus –, mais aussi le Portugal, la Pologne, qui ont réussi de belles performances grâce à des politiques volontaristes, ou les pays asiatiques, tel Singapour, qui ont fortement remonté dans les classements.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Un constat : nos résultats moyens s’expliquent par les écarts entre nos territoires et entre les élèves. Dans la partie ouest de la France, notre système scolaire a des résultats honorables, voire très honorables. Il ne faudrait pas détruire des choses qui fonctionnent bien. Je rappelle que les établissements français à l’étranger sont très attractifs, ce qui doit nous donner confiance en nous-mêmes. L’hétérogénéité des territoires et des publics doit nous conduire à mener une politique très volontariste d’acquisition des savoirs fondamentaux. Que reflètent l’enquête Pisa ou l’enquête Timss, qui concerne des élèves plus jeunes ? Tout simplement un niveau faible en français et en mathématiques, qui prend sa racine à l’école primaire. D’où notre volontarisme dans les territoires les plus défavorisés, en CP et en CE1. L’école maternelle sera rénovée également. Cela portera ses fruits à moyen terme, mais les tout premiers se verront dès la fin de cette année, non dans les résultats à Pisa, mais dans les résultats des élèves. Nous avons laissé s’accumuler les retards des élèves, au nom d’une fausse bienveillance. L’échec en licence peut s’expliquer ainsi par ce qui n’a pas été acquis lors des premières années. Cela s’accompagne d’une stratégie pour le collège, dont les résultats, je l’espère, se reflèteront dans le classement Pisa. La mesure « devoirs faits » en fait partie.
 
@@ -1985,7 +1933,6 @@ Sur la maîtrise des langues étrangères, la future réforme du baccalauréat d
 La question des manuels scolaires est aussi stratégique. La question immédiate porte sur les budgets d’acquisition de manuels dans les collèges. Au-delà, nous devons nous interroger sur les manuels au XXIe siècle et leur économie. Je voudrais vous rassurer sur les enjeux de court terme : nous avons mis 13 millions d’euros dans le budget pour les manuels scolaires, ce qui peut sembler à certains insuffisants, mais en 2016 et 2017, 105 millions d’euros ont été engagés chaque année, en raison des changements de programmes. Revenons à la normale. Cette réponse ne nous exonère pas d’une réflexion plus structurelle. Le financement par l’État des manuels scolaires au collège peut apparaître comme une anomalie, alors que ce sont les communes qui l’assurent pour le primaire et les régions pour les lycées. Des discussions doivent s’ouvrir entre l’État et les collectivités territoriales à ce sujet. On peut vivre avec cette exception mais elle n’a pas de justification logique. Au-delà, c’est le rôle du manuel qui est interrogé. Je fais une différence entre l’école primaire et l’enseignement secondaire et je prends en compte les évolutions technologiques.
 
 <!-- p. 57 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 57 - -->
 
 Nous avons besoin de manuels en papier, particulièrement à l’école primaire. Il ne faut pas aller vers l’extrémité du « tout numérique ». Mais ces manuels peuvent être plus minces, particulièrement dans le primaire, où la fonction structurante du manuel, y compris pour la communication avec les familles, doit être préservée. Or seulement 40 % des élèves ont un manuel à l’école primaire. Nous devons viser 100 %. Cela doit rendre optimistes ceux qui se préoccupent de l’économie éditoriale.
 
@@ -2002,7 +1949,6 @@ M. Emmanuel Capus. – Sur les contrats aidés, je n’ai pas de souci avec la s
 M. Jean Pierre Vogel. – Je souhaite une précision sur les aides majorées dont le montant s’élève à 90 euros accordées aux établissements situés dans des communes bénéficiaires de la DSU ou DSR-cible au titre de la mise en œuvre de la réforme des rythmes scolaires. Ces aides continueront-elles à être attribuées aux communes qui en bénéficiaient jusqu’à présent, pour la rentrée de septembre 2018 ?
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 M. Georges Patient. – Vous avez exercé pendant deux ans en Guyane, que vous connaissez bien. Ma première question porte sur l’insuffisance des établissements scolaires. L’État doit respecter le plan d’urgence, à hauteur de 250 millions d’euros sur cinq ans, soit 50 millions d’euros chaque année. Pour l’an prochain, cette somme est inscrite au budget des outre-mer, nous vous en remercions. Peut-on avoir cette garantie pour les années suivantes ?
 
@@ -2019,7 +1965,6 @@ M. Pascal Savoldelli. – Monsieur le ministre, vous avez dit qu’il fallait fa
 Vous avez évoqué tout à l’heure la question de la disparité territoriale. C’est un fait indéniable, qui ne relève pas de l’idéologie ou de la défense d’un territoire contre un autre : les moyens consacrés par l’État à un élève de l’académie de Paris sont supérieurs de 47 % à ceux consacrés à un élève de l’académie de Créteil. Je veux bien qu’on aborde l’aspect qualitatif, car les enjeux sont très importants et peuvent nous rassembler, mais quand on relève un tel écart de dépenses, il ne s’agit pas seulement d’un rattrapage.
 
 <!-- p. 59 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 59 - -->
 
 Vous avez souligné l’effort que voulez faire pour les réseaux d’éducation prioritaire. Dans la même académie de Créteil, vous avez supprimé 2 000 emplois aidés sur 5 300. Quelles ont été les missions identifiées comme étant devenues caduques ? Quels ont été vos critères ?
 
@@ -2038,7 +1983,6 @@ M. Julien Bargeton. – Monsieur le ministre, vous avez confié à Pierre Mathio
 On parle souvent des bourses des étudiants, mais on évoque beaucoup moins les bourses du secondaire. Pourriez-vous nous dire un mot sur l’effort réalisé dans ce domaine ?
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 M. Didier Rambaud. – On parle beaucoup du recrutement des enseignants, mais moins de leur formation. Quand on fait le tour des établissements dans nos départements, on se rend compte de la crise des vocations, avec un grand nombre de postes non pourvus au Capes. Comment faire pour revaloriser le métier d’enseignant ?
 
@@ -2055,7 +1999,6 @@ Antoine Lefèvre m’a interrogé sur les troubles d’apprentissage et sur la m
 Cette question fait écho à celle soulevée par Gérard Longuet tout à tout à l’heure sur notre capacité à mieux impliquer les élus locaux. Les collectivités territoriales, qui doivent souvent lutter contre les déserts médicaux, peuvent contribuer à élaborer une vision d’ensemble des solutions à mettre en œuvre.
 
 <!-- p. 61 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 61 - -->
 
 Emmanuel Capus m’a questionné sur les contrats aidés. Dans quelle proportion les accompagnants d’élèves en situation de handicap (AESH) s’y substituent-ils ? Les choses se préciseront avec le temps, en lien avec le ministère du travail. Notre priorité est l’accueil des élèves en situation de handicap. Les contrats aidés que nous conserverons viseront à accueillir ces élèves. Ils étaient 50 000 cette année. Toute diminution en termes de contrats aidés sera compensée par des AESH. Une fois encore, les enjeux qualitatifs sont plus importants que les enjeux quantitatifs.
 
@@ -2068,7 +2011,6 @@ Jean Pierre Vogel m’a interrogé sur le financement des activités périscolai
 Pour répondre à Georges Patient, je confirme les engagements pris par le Président de la République il y huit jours en Guyane en faveur des collectivités territoriales pour les constructions scolaires du second degré. L’aide s’élèvera à 250 millions d’euros sur cinq ans. S’y ajouteront 150 millions d’euros sur dix ans pour les constructions scolaires du premier degré. Les sommes en jeu sont très importantes, de l’ordre de 400 millions d’euros. Cet engagement sera tenu. De façon plus générale, nous travaillons à trouver des solutions originales pour la Guyane sur la question des ressources humaines dans l’académie. On pourrait aussi parler de Mayotte. Nous avons besoin de nouvelles règles du jeu, dans l’intérêt de tous. Il est essentiel d’avoir plus de professeurs guyanais, le cas échéant, recrutés et formés différemment. Parmi les objectifs très ambitieux du ministère, nous souhaitons une école supérieure du professorat qui soit la locomotive du système guyanais dans la nouvelle université. C’est ce à quoi nous nous attèlerons avec les élus.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Sophie Taillé-Polian a posé la question des méthodes d’évaluation. C’est un sujet qui n’est pas binaire. La mise en perspective est importante. Il ne s’agit pas d’être pour ou contre l’évaluation, mais de savoir comment nous évaluons les élèves. Les sciences cognitives prouvent qu’il est bon de se tester pour connaître. C’est ce que font les jeunes lorsqu’ils jouent aux jeux vidéo, qui sont composés de tests permanents. En sport, la question du dépassement de soi ne pose aucun problème. Je m’étonne toujours que cela en pose dans le débat scolaire. Vous avez à juste titre repris à votre compte le mot de « confiance ». L’idée est bien d’instituer une sorte de contrat de confiance avec l’élève, non pas pour moins d’évaluation, mais pour plus d’évaluations et pour mieux d’évaluations. Cela inclut l’autoévaluation et l’instauration d’objectifs sur l’année. Nous visons le progrès personnalisé de l’élève.
 
@@ -2079,7 +2021,6 @@ Je n’ai pas très bien compris la question de Pascal Savoldelli. Il n’existe
 Michel Canevet m’a questionné sur la charge horaire dans le premier et le second degré. Ces différences ont des justifications anciennes. Par exemple, les agrégés enseignent 15 heures contre 18 heures pour les professeurs certifiés. Dans le futur, nous nous efforcerons d’affecter davantage les agrégés dans les lycées et dans l’enseignement supérieur. L’agrégation est une magnifique institution française. Elle tire notre système vers le haut. Nous devons donc positionner les professeurs là où ils sont utiles pour les élèves. C’est un exemple d’une politique de gestion des ressources humaines plus qualitative.
 
 <!-- p. 63 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 63 - -->
 
 Pour répondre à Sylvie Vermeillet, le secteur rural est une des priorités du Président de la République. Nous ne devons plus être sur la défensive, mais le temps est à l’offensive. La question des seuils de fermeture ne doit plus être le sujet principal. Notre ambition est d’inverser la logique en rendant les écoles primaires et les collèges ruraux plus attractifs. Je rappelle que les écoles primaires rurales ont des résultats supérieurs à la moyenne nationale, contrairement aux collèges ruraux. Une analyse trop rapide nous conduirait à fermer les collèges dans ces zones et à maintenir les écoles primaires, mais je souhaite aller plus loin et redynamiser les collèges ruraux. Le rural a notamment une capacité d’innovation que je souhaite explorer. L’exemple typique que je cite souvent est le collège de Marciac dans le Gers. Cet établissement comptait 80 élèves il y a vingt ans, contre 250 aujourd’hui grâce à un festival de jazz, à des classes de musique et à l’existence d’un internat. Il ne doit pas y avoir de clivage entre l’urbain et le rural. Les politiques doivent au contraire être très complémentaires. Cela passe par la renaissance des internats ruraux. Un internat, ce n’est pas quatre murs, un lit et un toit, c’est un projet éducatif. Nous relancerons donc prochainement la politique des internats, au bénéfice du rural.
 
@@ -2090,7 +2031,6 @@ Je ne peux pas détailler davantage sur le « plan mercredi ». L’idée est de
 Julien Bargeton m’a interrogé sur la mission « bac ». Elle vient d’être mise en place, ses conclusions seront connues début 2018. De grandes tendances se dégagent, conformément aux engagements de campagne du Président de la République : des épreuves sur quatre matières, le reste en contrôle continu. Bien des éléments restent à définir, ce sera la tâche de la mission. Notre ambition est d’avoir un bac plus « musclé », préparant mieux à la réussite.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Didier Rambaud a évoqué l’enseignement supérieur : il faut mieux prendre en compte les premiers désirs et les forces de l’élève. Nous concilierons excellence et réussite de tous par une capacité de choix plus forte et des effets de levier.
 
@@ -2101,7 +2041,6 @@ Sébastien Meurant m’a interrogé sur les méthodes de management pour mener �
 Christine Lavarde a évoqué le numérique dans le programme d’investissement d’avenir (PIA). Il est exact que nous entrons dans une nouvelle phase. Les engagements pris en matière de tablettes numériques seront honorés. Nous insisterons néanmoins davantage sur la formation des professeurs. Ce PIA dessinera notamment la formation des professeurs du futur, qui mettra plus d’accent sur la dimension numérique.
 
 <!-- p. 65 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 65 - -->
 
 ## 2. Examen du rapport (14 novembre 2017)
 
@@ -2118,7 +2057,6 @@ Pour la première fois, la priorité est mise sur le primaire, qui bénéficie s
 Dans le secondaire, on note une évolution pour les collèges et un point d’interrogation pour les lycées. Les collèges se voient dotés d’une autonomie plus grande : les établissements pourront choisir des orientations et la fermeture autoritaire des filières telles que les classes bi-langues de latin et de grec cesseront.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 La politique nouvelle des « devoirs faits » renoue avec une formule que beaucoup d’entre nous ont connue : nous ne quittions le collège qu’après une étude surveillée. Cela devrait pouvoir se généraliser.
 
@@ -2137,7 +2075,6 @@ M. Jean-Claude Carle, rapporteur pour avis de la commission de la culture. – J
 Je partage les observations de votre rapporteur spécial, d’abord concernant le temps de parole : s’il traite 10 milliards d’euros par minute, je dois, moi, en séance publique, en traiter plus de vingt, soit 400 millions d’euros par seconde ! Cela pose un réel problème. La première ligne du budget de la Nation mérite mieux que deux heures en séance. Je demanderai au ministre d’avoir un débat au Sénat avant les arbitrages budgétaires.
 
 <!-- p. 67 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 67 - -->
 
 Votre rapporteur spécial a raison, la progression du budget n’est pas l’essentiel. Je le dis depuis vingt-deux ans, ce n’est pas seulement sur ce point qu’on peut juger un tel budget. Ce dernier a doublé ces dernières décennies pour atteindre plus de 70 milliards d’euros, et le résultat n’est pas à la hauteur. Le service public de l’éducation peine en effet à assurer sa mission républicaine d’égalité des chances : un fils d’ouvrier a 17 fois moins de chances qu’un fils de cadre d’intégrer une grande école ; 140 000 jeunes sortent chaque année sans qualification du système éducatif – on le sait peu, mais la moitié d’entre eux avaient eu des difficultés en primaire, et notamment avaient redoublé leur CP. Un point positif de ce budget est donc la priorité donnée au primaire, et en particulier au premier cycle d’apprentissage, CP, CE1 et CE2. Je salue le dédoublement des CP en réseau d’éducation prioritaire, qu’il faudrait accompagner d’une pédagogie différenciée.
 
@@ -2154,7 +2091,6 @@ M. Antoine Lefèvre. – Le Premier ministre avait annoncé une réforme des cla
 M. Arnaud Bazin. – La mesure phare de ce budget est le dédoublement des CP, et maintenant des CE1, que chacun approuve. Mais la qualité de l’apprentissage ne dépend pas que du nombre d’élèves, mais aussi de la qualité de l’enseignant lui-même, de l’investissement des familles, du comportement des élèves, des priorités fixées dans l’apprentissage… Un dispositif d’évaluation est-il prévu ? Au bout d’un ou deux ans, on saura bien si les enfants savent mieux lire, écrire et compter.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 J’ai noté avec intérêts vos propos et ceux du ministre sur l’autonomie accrue des collèges. Beaucoup de départements consentent des investissements importants en faveur de l’innovation pédagogique. Le chef d’établissement aura-t-il véritablement toute latitude pour ces innovations ?
 
@@ -2171,7 +2107,6 @@ M. Marc Laménie. – La question des moyens humains réellement devant les él�
 Les formations de base, lecture et écriture, sont essentielles. Le rapporteur spécial des crédits de la mission « Anciens combattants et devoir de mémoire » le sait bien : la Journée défense et citoyenneté (JDC) permet de mesurer le décalage entre ce qui est attendu et la réalité et tout ce qui resterait à faire en dépit de l’augmentation des crédits. L’implication, le dévouement de beaucoup d’enseignants rencontre souvent des situations difficiles. Le mal-être, noté chez les policiers et les gendarmes, existe aussi chez les enseignants.
 
 <!-- p. 69 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 69 - -->
 
 M. Julien Bargeton. – Quand l’opposition dit tant de bien d’un budget, il est difficile d’en rajouter…
 
@@ -2188,7 +2123,6 @@ Arnaud Bazin dit quelque chose de très vrai : la réussite pédagogique est une
 Le dédoublement ne suffit donc pas. Mais une éducation nationale qui dédouble les classes fait un effort suffisant pour que les parents viennent aux réunions et que les professeurs acceptent de travailler ensemble, ce qui n’est pas toujours le cas. L’évaluation de cohortes d’élèves ayant bénéficié du dédoublement est prévue. Le quantitatif ne suffit pas. Les élèves doivent comprendre une idée simple : se former est une chance, ce n’est pas un fardeau, mais c’est un effort ; il ne faut pas attendre, comme une plante, que l’arrosoir vienne vous arroser : il faut travailler ! C’est pour cela que je trouve le dispositif « devoirs faits » formidable : cela crée une communauté de travail.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Je n’ai pas de réponse sur les innovations. Mais j’ai la conviction que les élus locaux ne sont pas suffisamment associés à la vie des établissements. Ils servent de punching ball aux parents mécontents qui se plaignent du menu de la cantine…
 
@@ -2203,7 +2137,6 @@ Il y a 30 000 élèves en moins dans le primaire, mais le diable se cache dans l
 Je n’ai pas été un père de famille très attentif, mais je suis un grand-père relativement soucieux de l’éducation de mes dix petits-enfants. La scolarité des moins de trois ans, outre qu’elle soulage les mères de famille, fait passer au budget de l’État des dépenses qui seraient autrement assurées par les communes ou le monde associatif ; surtout, elle permet d’apprendre aux enfants la sociabilité, qu’ils ne connaissent pas toujours lorsqu’ils sont issus de familles où ne sont pratiqués ni le français ni les traditions – je n’ose dire « bon chic bon genre », ce serait trop versaillais – mais habituelles.
 
 <!-- p. 71 -->
-<!-- entete-page: TRAVAUX DE LA COMMISSION - 71 - -->
 
 Les Francs, qui ne furent que 400 000 à entrer en France en trois siècles, pratiquaient l’égalité entre l’homme et la femme, et cette dernière participait aux combats, ce qui n’était pas le cas chez les Gaulois et encore moins chez les Romains. Dans certaines générations nouvelles, le garçon est considéré comme Dieu sur terre, ce qui n’est pas un service qu’on lui rend. L’avantage de la maternelle, c’est que les garçons apprennent qu’ils ne sont pas Dieu sur terre et qu’il faut respecter les autres.
 
@@ -2218,7 +2151,6 @@ Il faut effectivement organiser le lien entre supérieur et lycée. Nous provinc
 J’ai évoqué la bivalence, l’annualisation du temps de travail, l’utilisation indispensable des heures supplémentaires. Le compte d’affectation spéciale des retraites représente 30 % du budget. Quand on prend une décision, on la paie longtemps. C’est le problème de l’Éducation nationale : tout est petit en apparence, mais multiplié par des dizaines de milliers de classes, cela fait rapidement beaucoup d’argent. Il faut donc être très prudent – c’est le rôle de la commission des finances.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 À l’issue de ces débats, la commission a décidé de proposer au Sénat l’adoption, sans modification, des crédits de la mission « Enseignement scolaire ».
 
@@ -2229,7 +2161,6 @@ J’ai évoqué la bivalence, l’annualisation du temps de travail, l’utilisa
 Réunie à nouveau le jeudi 23 novembre 2017, sous la présidence de M. Vincent Éblé, président, la commission des finances a confirmé sa décision de proposer au Sénat d’adopter les crédits de la mission « Enseignement scolaire ».
 
 <!-- p. 73 -->
-<!-- entete-page: LISTE DES PERSONNES ENTENDUES - 73 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -2250,7 +2181,6 @@ Réunie à nouveau le jeudi 23 novembre 2017, sous la présidence de M. Vincent 
 - M. Guillaume GAUBERT, directeur des affaires financières.
 
 <!-- p. 75 -->
-<!-- entete-page: ANNEXE - 75 - -->
 
 <!-- tableau id=p075-t122 pages=75 -->
 - **Titre** : ANNEXE
@@ -2277,7 +2207,6 @@ Réunie à nouveau le jeudi 23 novembre 2017, sous la présidence de M. Vincent 
 # ANNEXE
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 <!-- tableau id=p076-t099 pages=76 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2300,7 +2229,6 @@ Réunie à nouveau le jeudi 23 novembre 2017, sous la présidence de M. Vincent 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: ANNEXE - 77 - -->
 
 <!-- tableau id=p077-t099 pages=77-78 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2338,10 +2266,8 @@ Réunie à nouveau le jeudi 23 novembre 2017, sous la présidence de M. Vincent 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 <!-- p. 79 -->
-<!-- entete-page: ANNEXE - 79 - -->
 
 <!-- tableau id=p079-t100 pages=79 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2364,7 +2290,6 @@ Réunie à nouveau le jeudi 23 novembre 2017, sous la présidence de M. Vincent 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 <!-- tableau id=p080-t080 pages=80 -->
 |  |  |  |  |  |  |  |  |  |  |  | Source : MEN-DEPP, base « bulletins de salaires », décembre 2016, Système d’information SCOLARITE et enquête n° 16 auprès des établissements privés hors contrat, enquêtes dans les écoles publiques et privées de l’enseignement préélémentaire et élémentaire, RS 2016 |

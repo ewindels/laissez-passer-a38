@@ -140,7 +140,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Aide publique au développement
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -161,7 +160,6 @@ Le pilotage de la politique d’investissement solidaire est renforcé, au nivea
 ##### La mise en œuvre de la politique d’investissement solidaire et durable par le gouvernement repose en particulier sur les crédits budgétaires de la mission interministérielle « Aide publique au développement » qui regroupe les
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Aide publique au développement Mission 9 -->
 
 crédits des deux principaux programmes concourant à cette politique : le programme 110 « Aide économique et financière au développement », mis en œuvre par le ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique (MEFSIN), et le programme 209 « Solidarité à l’égard des pays en développement », mis en œuvre par le ministère de l’Europe et des Affaires étrangères (MEAE). En sus de ces deux principaux programmes, la mission « Aide publique au développement » comprend également deux programmes d’une ampleur budgétaire moindre, à savoir le programme 365 consacré au « renforcement des fonds propres de l’Agence française de développement » supervisé par le MESFIN et le programme 370 « Biens mal acquis », créé en loi de finances pour 2022 et géré par le MEAE.
 
@@ -198,14 +196,12 @@ Précisions méthodologiques
 Cet indicateur rapporte le montant des frais généraux (dépenses de personnel, dépenses de fonctionnement, autres frais administratifs) au produit net bancaire du groupe Agence française de développement (AFD). Il a été créé en PLF 2021.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aide publique au développement Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 Cet indicateur fera l’objet d’une réévaluation dans le cadre de la négociation du prochain contrat d’objectifs et de moyens de l’AFD, qui sera élaboré à la suite des conclusions du Comité interministériel de la coopération internationale et du développement tenu en juillet 2023.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Aide publique au développement Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -243,7 +239,6 @@ Cet indicateur fera l’objet d’une réévaluation dans le cadre de la négoci
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide publique au développement Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- tableau id=p012-t230 pages=12 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
@@ -299,7 +294,6 @@ Cet indicateur fera l’objet d’une réévaluation dans le cadre de la négoci
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Aide publique au développement Mission 13 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -347,7 +341,6 @@ Cet indicateur fera l’objet d’une réévaluation dans le cadre de la négoci
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aide économique et financière au développement Programme n° 110 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -394,7 +387,6 @@ Les objectifs principaux de cette politique sont de réduire la pauvreté et de 
 \10. Aider nos partenaires à lutter contre l’immigration irrégulière et les filières clandestines.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Présentation stratégique Programme n° 110 17 -->
 
 Ces objectifs visent à déployer une aide plus agile en soutenant plus efficacement les pays qui en ont le plus besoin, avec une concentration d’au moins 50 % de l’effort financier pour les pays les moins avancés, et une meilleure articulation avec la lutte contre le changement climatique.
 
@@ -415,7 +407,6 @@ En complément du programme 110, le Fonds de solidarité pour le développement 
 La France veille à la complémentarité entre son action bilatérale et son action multilatérale, dans son rôle d’actionnaire, de financeur et de partenaire dans la mise en œuvre de projets conjoints. Il s’agit à la fois d’agir sur la définition des priorités et des stratégies au sein des institutions multilatérales, d’accroître la visibilité et la portée de l’aide bilatérale française et de toucher des secteurs ou des pays difficilement accessibles pour un bailleur intervenant seul. En tant que gouverneurs pour la France des banques multilatérales de développement
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 Présentation stratégique PLF 2024 -->
 
 (BMD), le ministre de l’économie, des finances et de la souveraineté industrielle et numérique et le directeur général du Trésor sont particulièrement impliqués dans la mise en œuvre de cette complémentarité.
 
@@ -446,7 +437,6 @@ Dans le contexte de hausse des moyens consacrés à l’aide publique au dévelo
 ##### INDICATEUR 2.3 : Frais de gestion du programme 110
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Aide économique et financière au développement Programme n° 110 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -496,7 +486,6 @@ Le calcul de l’indicateur intègre les dons et comptabilise l’élément conc
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -542,7 +531,6 @@ Aussi, le coût-État calculé pour une année donnée (à partir des montants d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Aide économique et financière au développement Programme n° 110 21 -->
 
 Précisions méthodologiques
 
@@ -591,7 +579,6 @@ L’indicateur « Santé », créé en PLF 2021, rapporte le montant des resso
 [^1]: [1] Voir le rapport conjoint des Banques multilatérales de développement sur la finance verte pour l’année 2018 intitulé « Joint report on multilateral development banks’ climate finance ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -638,7 +625,6 @@ Trois indicateurs ont été retenus pour cet objectif :
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Aide économique et financière au développement Programme n° 110 23 -->
 
 Précisions méthodologiques
 
@@ -688,7 +674,6 @@ Les variations à la hausse ou la baisse de ces sous-indicateurs doit être inte
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -717,7 +702,6 @@ L’indicateur vise à évaluer le montant des frais administratifs qu’engagen
 À noter enfin qu’une part importante des frais de gestion ici calculés et affichés ne sont pas portés par nos contributions mais payés par les clients eux-mêmes, par exemple via les intérêts qu’ils payent sur les prêts concessionnels.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 25 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -754,7 +738,6 @@ L’indicateur vise à évaluer le montant des frais administratifs qu’engagen
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p026-t227 pages=26 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -805,7 +788,6 @@ L’indicateur vise à évaluer le montant des frais administratifs qu’engagen
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 27 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -832,7 +814,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -856,7 +837,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 Il n’y a pas d’évolution du périmètre du programme 110 en 2024.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 29 -->
 
 ### Dépenses pluriannuelles
 
@@ -890,7 +870,6 @@ Il n’y a pas d’évolution du périmètre du programme 110 en 2024.
 Compte-tenu de nombreux engagements pluriannuels du programme 110 (fonds multilatéraux pour lesquels les engagements portent généralement sur trois ans, nature pluriannuelle des projets mis en œuvre par l’aide bilatérale, bonifications pour les prêts aux États étrangers de l’Agence française de développement), le montant annuel des crédits de paiement (CP) n’est jamais égal au montant annuel des autorisations d’engagement (AE). Pour un certain nombre d’engagements, les paiements s’étalent sur plusieurs années, ce qui explique les besoins de CP relatifs à des AE antérieures à l’année considérée.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 31 -->
 
 ### Justification par action
 
@@ -920,7 +899,6 @@ Ces différentes participations et contributions permettent d’aider efficaceme
 De plus, la France accorde des prêts à certaines institutions internationales à des taux concessionnels, par exemple au FRPC (Fonds fiduciaire pour la réduction de la pauvreté et pour la croissance) du FMI, à l’Association internationale de développement (AID), guichet concessionnel de la Banque mondiale ou encore au Fonds vert pour le climat.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 Pour soutenir plus directement certaines de ses priorités, la France cofinance avec les institutions multilatérales certaines initiatives communes. Ainsi, dans le cadre de la présidence française du G7, lors du sommet de Biarritz du 24 au 26 août 2019, la France s’est engagée à cofinancer des actions en faveur de l’entrepreneuriat des femmes en Afrique et de la mobilisation des ressources intérieures dans les pays en développement.
 
@@ -953,7 +931,6 @@ Jusqu’en 2023, la France a financé, via le programme 110, le Centre pour l’
 La France s’était engagée en 2018 dans le cadre de la dix-huitième reconstitution de l’Association internationale de développement (AID) à fournir un prêt concessionnel de l’AFD d’un montant de 800 M€. Les bonifications d’intérêt versées par l’État à l’AFD au titre de la présente ligne ont pour objet de neutraliser le coût pour l’AFD de ce prêt de 800 M€, par un décaissement de CP annuel depuis 2018. Le coût budgétaire, étalé sur toute la durée de vie du prêt, est de 383,16 M€. Le besoin de CP pour 2024 est de 14,2 M€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 33 -->
 
 ###### Fonds fiduciaires Banque mondiale : 75 M€ en AE et en CP
 
@@ -984,7 +961,6 @@ A ce titre les contributions françaises suivantes seront rehaussées à hauteur
 - 0,3 € en AE pour le Forum sur le commerce, la durabilité en environnementale et les ODDs, et 0,1 M€ en CP pour 2024.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 La France contribue également, sur le programme 110, à hauteur de 150 000 € à la CNUDCI (Commission des Nations Unies pour le droit commercial international) dont la convention devrait être renouvelée pour la période 2024-2026 pour continuer à apporter un appui aux travaux en vue de l’établissement d’une cour multilatérale permanente pour le règlement des litiges d’investissement. Un premier versement de 50 000 € devrait intervenir en 2024.
 
@@ -1013,7 +989,6 @@ Il représente un indicateur particulièrement pertinent pour la mesure des bien
 Cette contribution volontaire viendrait financer le développement de l’indicateur « Institutions Sociales et Égalité Femme-Homme » (SIGI). Le SIGI mesure les institutions sociales discriminatoires à travers 180 pays, permettant d’établir des comparaisons eu égard aux causes sous-jacentes des inégalités hommes-femmes et de suivre les progrès réalisés par les différents pays. Outre la production de rapports annuels (au niveau mondial et régional), le
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 35 -->
 
 SIGI dispose d’un « simulateur de politique publique », permettant aux décideurs politiques de tester les effets de potentielles réformes politiques sur l’égalité femmes-hommes dans les institutions sociales. La participation au financement du centre s’élèvera à 50 000 € en 2024.
 
@@ -1040,7 +1015,6 @@ Créé à Beyrouth (Liban) en 2004, le METAC dessert quatorze pays du Maghreb, d
 Six centres régionaux d’assistance technique (AFRITAC) ont été créés par le FMI en Afrique. La France soutient, depuis leur création, deux de ces centres : l’un en Afrique de l’Ouest (Bénin, Burkina Faso, Côte d’Ivoire, Guinée, Guinée-Bissau, Mali, Mauritanie, Niger, Sénégal, Togo), l’autre en Afrique centrale (Burundi, Cameroun,
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 Congo, Gabon, Guinée équatoriale, République centrafricaine, République démocratique du Congo, Sao Tomé-et-Principe, Tchad). Ces centres concernent des thématiques prioritaires (notamment la mobilisation des ressources domestiques et le renforcement institutionnel). La reconstitution actuelle négociée fin 2022 pour les deux centres et la période 2023-2026 prévoit une contribution totale de 15 M€ (allant à 1/3 au centre couvrant l’Afrique de l’ouest et 2/3 au centre couvrant l’Afrique centrale) :
 
@@ -1065,7 +1039,6 @@ Ces crédits sont destinés à financer les actions du Groupe d’Action financi
 Le fonds fiduciaire du Programme mondial d’appui aux industries extractives de la Banque Mondiale (EGPS) est le principal instrument d’acheminement de l’assistance financière et technique pour la mise en œuvre de l’Initiative pour la Transparence des Industries Extractives (ITIE) en Afrique et dans le monde. Une contribution de la France à l’EGPS, de 5 M€ pour la période 2020-2025, a été annoncée en juin 2019. Cette contribution s’inscrit dans le cadre des initiatives en matière de financement du développement menées dans le cadre de la présidence française du G7. À la suite de la clôture du fonds fiduciaire Africa Sustainable Extractive Industries (initiative pour les industries extractives soutenables en Afrique), la Banque Mondiale a identifié un reliquat de 2,5 MUSD. Il a été décidé de réaffecter cet excédent, soit environ, 2,13 M€, sur le nouveau fonds EGPS-2, dans la mesure où l’objectif d’aide publique au développement est préservé, permettant ainsi de réaliser une économie de 2 M€. En 2021, 3 M€ en AE ont été engagés pour couvrir la période 2023-2025. Le montant de 1 M€ en CP correspond au paiement de l’annuité 2024, soit le deuxième décaissement de cette période.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 37 -->
 
 ###### Initiatives en faveur de la mobilisation des ressources intérieures – Action multilatérale : 30 M€ en AE et 10 M€ en CP
 
@@ -1086,7 +1059,6 @@ L’Alliance internationale pour la protection du patrimoine dans les zones en c
 Établie par le règlement (UE) 2022/2463 du Parlement européen et du Conseil du 14 décembre 2022, l’Assistance macro-financière plus (AMF+) vise à octroyer des prêts à l’Ukraine, pour un montant maximal de 18 Md€, afin de contribuer à combler le déficit de financement de l’Ukraine en 2023, et à financer la réhabilitation des infrastructures critiques. Afin de renforcer la concessionnalité des prêts à l’Ukraine, le coût des intérêts est pris en charge par l’UE, via le budget européen et des contributions bilatérales des États membres. Au titre de sa quote-part, calculée au prorata du revenu national brut (RNB) de la France dans le RNB total de l’Union, la contribution française est évaluée à 120 M€ par an sur la période 2024-2027, soit 480 M€ au total, qui devrait être fixé par un accord de contribution avec la Commission européenne. Les crédits inscrits en 2024 à ce titre correspondent à l’engagement et au décaissement de la première annuité du financement de l’AMF+.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 ##### 4 - ENVIRONNEMENT : 158,2 M€ en AE et 450,3 M€ en CP
 
@@ -1119,7 +1091,6 @@ La deuxième reconstitution du Fonds vert pour le climat interviendra en fin d�
 Le montant inscrit en PLF 2024 sur le programme 110, correspondant au deuxième versement (305,9 M€ en CP), prend en compte une légère hausse de la contribution (43 M€ en AE) et permet à la France de préserver son rang et de souligner la priorité donnée à l’action climatique.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 39 -->
 
 ###### Bonifications des prêts de l’AFD au Fonds vert pour le climat : 15,8 M€ en CP
 
@@ -1146,7 +1117,6 @@ Les montants inscrits en 2024 correspondent à l’engagement qui sera réalisé
 Le Fonds d’adaptation, administré par la Banque Mondiale et devenu opérationnel en 2010, est le seul fonds multilatéral dédié au financement exclusif de projets d’adaptation dans les pays en développement. Afin de poursuivre l’engagement français de soutien à ce fonds dont l’objectif prioritaire (financer l’adaptation dans les pays les plus vulnérables) est en cohérence avec les orientations françaises, la France souhaite, via le programme 110, contribuer de façon ponctuelle au fonds d’adaptation en 2024, à hauteur de 5 M€ en AE et en CP. En termes d’allocation géographique, sur 73 pays bénéficiaires, 28 sont des pays les moins avancés (PMA).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 ###### Bonifications pour le Fonds pour les technologies propres (CTF) : 3,2 M€ en CP
 
@@ -1165,7 +1135,6 @@ Le projet « bouclier global contre les risques climatiques » Global Shield A
 La part du budget général de l’OCDE allouée à la Direction de la Coopération pour le Développement (DCD) a finalement été revue à la baisse par le Conseil de l’OCDE en décembre 2022 à hauteur de 640 000 €. Une partie importante de cette coupe budgétaire affectera la section « climat, biodiversité et environnement » de l’OCDE, alors même que la France, dans la lignée des commandes politiques de la COP 15 de Montréal et du Global Biodiversity Framework, a récemment appelé la DCD à travailler davantage sur les sujets biodiversité (travaux de collection, reporting et analyse des données sur la finance biodiversité, activité de plaidoyer auprès des banques multilatérales de développement). Pour l’heure, seule l’OCDE produit des chiffres en termes de comptabilisation des financements biodiversité, qui servent de base aux négociations dans le cadre des différentes COP biodiversité. La contribution française, à hauteur de 0,2 M€ en AE et en CP, permettra ainsi à l’OCDE de continuer à pouvoir produire des données et d’accroître ses efforts dans la perspective des prochaines négociations qui auront lieu dès 2024 (COP 16).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 41 -->
 
 ##### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -1192,7 +1161,6 @@ Le Fonds asiatique de développement (FAsD) constitue le guichet en dons de la B
 Dans le cadre du FAsD-13, différentes fenêtres de dons thématiques ont été regroupées en un seul fonds avec un champ d’action élargi incluant les sujets de lutte contre le changement climatique et les questions de genre. La France a annoncé une contribution à hauteur de 52,4 M$ au FAsD-13 (56,9 M$ au FAsD-12), ce qui permet un maintien de sa place dans la reconstitution à 1,9 % et conserve son rang de 5e donateur non-régional. En tenant compte de la couverture de change, du calendrier de paiement accéléré en quatre ans et de la clôture du fonds fiduciaire d’assistance technique et l’utilisation du solde restant, la contribution française a été ramenée à un montant de 50,5 M$ soit 40,8 M€. En 2024, il est prévu de procéder au dernier versement du FAsD-13 pour 10,1 M€ en CP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 En novembre 2023, débuteront les discussions pour la treizième reconstitution du FAsD (FAsD 14) pour la période
 
@@ -1220,7 +1188,6 @@ Les négociations sur la prochaine reconstitution (FIDA-13, couvrant la période
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 43 -->
 
 L’aide économique et financière apportée par la France aux pays en développement prend également la forme du financement d’organismes ou dispositifs de coopération bilatérale : en particulier, la bonification de prêts de l’Agence française de développement (AFD), l’appui direct aux politiques macro-économiques et des actions de soutien aux investissements.
 
@@ -1241,7 +1208,6 @@ Le programme 110 contribue également au renforcement des capacités des pays b�
 - Par ailleurs, conformément aux engagements pris par la France lors de la Conférence ministérielle de l’Organisation mondiale du commerce (OMC) de Doha, le Programme français de renforcement des capacités commerciales (PRCC), cogéré par l’AFD et cofinancé par le ministère de l’économie, des finances et de la souveraineté industrielle et numérique et par le ministère de l’Europe et des affaires étrangères, est le principal outil d’aide bilatérale de la France pour l’aide au commerce. Les projets, identifiés par les agences de l’AFD et les services économiques [2], en lien avec les pays bénéficiaires, permettent par des dons de renforcer les capacités commerciales de ces États (par exemple par la création d’indications géographiques ou la mise aux normes sanitaires d’une unité de production).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 Cette action retrace également les crédits destinés au Fonds français pour l’environnement mondial (FFEM), qui cofinance dans les pays émergents et en développement des projets particulièrement innovants liés à la prévention du changement climatique, la protection de la biodiversité et la gestion des eaux internationales.
 
@@ -1288,7 +1254,6 @@ Une enveloppe de 7 M€ en AE et en CP est prévue pour l’année 2024.
 [^2]: [2] Services à l’étranger de la direction générale du Trésor.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 45 -->
 
 ###### Rémunération de la gestion des outils d’aide-projet : 0,65 M€ en AE et en CP
 
@@ -1313,7 +1278,6 @@ Cette dotation finance les évaluations rétrospectives des actions bilatérales
 Conformément à l’article 2 de la loi du 4 août 2021, une base de données ouverte regroupant les informations relatives à l’aide publique au développement bilatérale et multilatérale de la France a été mise en place. Celle-ci a permis de répondre à une recommandation de l’OCDE, invitant la France à publier des données sur un site global consacré à la transparence de l’aide (revue par les pairs des statistiques d’APD française, 2019). Le programme 110 assure le financement du fonctionnement de la base de données à hauteur de 30 000 € par an. La base de données est accessible à partir du lien suivant : data.aide-developpement.gouv.fr/pages/accueil/
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1346,7 +1310,6 @@ En 2024, il est prévu de verser un montant de 120 M€ en AE et en CP, en coh�
 L’aide au renforcement des capacités des pays en développement passe notamment par des dons pour l’aide à la réalisation de projets d’investissement. Le Fonds d’étude et d’aide au secteur privé (FASEP) permet de financer des études de faisabilité en amont de projets d’investissement (qui peuvent aussi inclure tout ou partie d’un projet pilote, notamment dans le cadre des dossiers labellisés « FASEP - Innovation verte »), des prestations d’assistance technique, ainsi que des dispositifs de soutien au secteur privé. Ces actions font l’objet d’un examen régulier en comité interministériel. Il s’agit d’un outil à la fois de soutien des entreprises françaises à l’international et d’aide au développement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 47 -->
 
 Depuis 2023, la dotation annuelle de 30 M€ est justifiée par une demande croissante des entreprises françaises de bénéficier de cet outil, qui génère des retombées significatives à l’export (projets avals pour la filière). En outre, l’augmentation de l’enveloppe permettra de financer des nouveaux projets dans la suite du plan de relance sur des thématiques de transformation vertes et numériques, dans le but de diversifier encore davantage les entreprises soutenues et d’accroître notre soutien aux entreprises accompagnant la transition écologique des pays émergents. Cet accroissement donnera également la possibilité de financer une partie des études préalables aux grands projets d’infrastructure (en particulier ferroviaires) sur lesquels les entreprises françaises se positionnent.
 
@@ -1369,7 +1332,6 @@ Le président de la République a annoncé la création d’une Maison des monde
 Digital Africa, filiale de Proparco au sein du groupe AFD, a pour objet, par le biais d’activités financières et non-financières, d’accompagner et de financer l’amorçage de projets entrepreneuriaux innovants en Afrique. Cette initiative œuvre ainsi à renforcer les capacités (i) des entrepreneurs africains à concevoir et déployer à grande échelle des innovations numériques au service de l’économie réelle, (ii) des acteurs de l’écosystème entrepreneurial innovant africain et (iii) de tous les acteurs opérant en Afrique qui œuvrent dans le domaine de l’innovation numérique, afin de favoriser les solutions d’incubation, d’accélération et de financement.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 Digital Africa est devenu en 2022 une filiale du groupe AFD et bénéficie d’un financement à part égale du ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique, et du ministère de l’Europe et des affaires étrangères, à hauteur de 5 M€ par an pour chaque ministère sur la période 2022-2024. Les crédits inscrits en 2024 permettront de verser la troisième et dernière tranche de la subvention.
 
@@ -1400,7 +1362,6 @@ La dotation versée à Expertise France pour 2024 se décline en trois lignes :
 La France s’est engagée à appuyer l’initiative fiscale d’Addis-Abeba et à soutenir les efforts en faveur de la mobilisation des ressources intérieures publiques (MRIP) et le renforcement des capacités des administrations des pays partenaires. Dans la dynamique du Sommet de juin 2023 « pour un nouveau pacte financier mondial », le
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 49 -->
 
 Comité Interministériel pour la Coopération et le Développement (CICID) de juillet 2023 a identifié la MRIP comme un levier indispensable du financement du développement durable. La stratégie interministérielle sur la mobilisation des ressources intérieures et le plan d’investissement stratégique pour le développement (PISD 2024-2027), en cours d’élaboration et qui lui sera adossé, présentent les grandes orientations et les priorités sectorielles de la France sur ce sujet. Ils ont vocation à guider les projets de l’AFD et d’Expertise France et servent de cadre de supervision de la coopération française en matière de MRIP, avec une approche fondée sur les résultats et la redevabilité des actions des opérateurs, à hauteur de 10 M€ en AE et en CP. Le reste des crédits inscrits sur 2024 permettra de procéder aux derniers versements des projets engagés respectivement par l’AFD et Expertise France sur la période 2020-2023.
 
@@ -1423,7 +1384,6 @@ Le PRCC a fait l’objet d’un renouvellement en 2023 pour une septième géné
 Compte tenu de leurs coûts budgétaires, les prêts concessionnels sont actuellement inaccessibles aux pays les moins avancés (PMA) qui ne bénéficient que de prêts directs du Trésor (à conditions commerciales), contrairement aux pays à revenus intermédiaires de la tranche inférieure. Les contraintes d’endettement commercial des PMA, conjuguées à la hausse des taux qui renchérit les prêts directs, limitent dès lors le soutien aux investissements dans les PMA. En 2024, cette enveloppe de 50 M€ d’AE de dons adossés aux prêts concessionnels aux PMA permettra d’expérimenter l’octroi de prêt jusqu’à 250 M€ dans ces pays, pour la période 2024-2028. Le paiement des engagements sera effectué à raison de 10 M€ par an, suivant la durée d’exécution des projets financés par ces prêts.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 ##### 4 – RECHERCHE INNOVATION ÉVALUATION : 20 M€ en AE et 28,3 M€
 
@@ -1446,7 +1406,6 @@ L’IDDRI est un think tank français indépendant, qui dispose du statut de fon
 Le Fonds d’innovation pour le développement (FID), hébergé à l’AFD et présidé par Esther Duflo, a débuté son activité en 2021. Il soutient la recherche fondée sur les démarches expérimentales d’évaluation d’impact, dans une perspective de passage à l’échelle des solutions les plus innovantes (technologiques, sociales, financières, méthodologiques ou environnementales) afin de contribuer à une accélération de la mise en œuvre des objectifs de développement durable dans les pays partenaires. Le recours à la subvention est privilégié afin de permettre l’expérimentation de véritables innovations, par nature risquées, y compris pour de petits montants. La soumission de projets est ouverte à l’ensemble des acteurs de l’innovation pour le développement, tels que les organisations de la société civile, les instituts de recherche, les universités et les entreprises sociales. Le FID est chargé de la visibilité de l’action de la France en faveur de l’innovation pour le développement et de la promotion des innovations financées ; une partie de son budget annuel est dédiée à cet effet.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 51 -->
 
 Le FID bénéficiait depuis 2021 de crédits à hauteur de 10 M€ d’AE par an via le programme 110 et de 5 M€ par an via le programme 209.
 
@@ -1473,7 +1432,6 @@ Le FFEM a été reconstitué en 2023 pour la période 2023 - 2026 à hauteur de 
 Dans un contexte de forte dégradation de la sécurité alimentaire mondiale, la France a lancé les initiatives Food and Agriculture Resilience Mission (FARM) en mars 2022, puis Save Crops en septembre 2022. L’initiative FARM, mise en œuvre par Proparco, est destinée à améliorer l’accès aux financements des petits entrepreneurs et TPME agroalimentaires, en particulier pour des besoins de financement de moins de 1 M€, et de soutenir les investissements franco-africains dans le secteur agricole. Cette initiative comporte un volet derisking de 32 M€ et un volet subventions de 8 M€ pour 2024. La création de ce programme a été annoncée par le Président de la République lors de sa visite en Angola en mars 2023.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p052-t161 pages=52 -->
 - **Titre** : ACTION 03 – Traitement de la dette des pays pauvres
@@ -1499,7 +1457,6 @@ Les accords de consolidation donnant lieu à l’annulation des créances porté
 Cette action comprend également les crédits destinés à compenser le coût, pour les institutions multilatérales, de l’initiative d’annulation de la dette multilatérale adoptée au sommet du G8 de Gleneagles (juillet 2005), de manière à préserver leurs moyens d’action en faveur du développement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Aide économique et financière au développement Justification au premier euro Programme n° 110 53 -->
 
 <!-- tableau id=p053-t157 pages=53 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1530,7 +1487,6 @@ La France participe pleinement à la mise en œuvre de l’initiative PPTE, dont
 Pour les pays non éligibles à l’initiative PPTE, la France peut également leur accorder des traitements de dette, conformément à l’approche d’Évian adoptée en 2003 par le Club de Paris. Celle-ci consiste, pour les pays confrontés à une dette non soutenable, en un traitement de la dette au cas par cas permettant de rétablir la viabilité de la dette. Ce traitement peut consister en un rééchelonnement non-concessionnel ou comporter des annulations de dette, selon l’analyse de la soutenabilité de la dette du pays concerné.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2024 -->
 
 ##### Dette multilatérale
 
@@ -1559,7 +1515,6 @@ De même que pour l’AID, la France s’est engagée dans le cadre de l’IADM 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1582,7 +1537,6 @@ La dotation de l’Agence transitera par le compte d’affectation spéciale «�
 Les crédits du présent programme permettent d’honorer les engagements du programme 110 « Aide économique et financière au développement » et du programme 853. En conséquence, les objectifs structurants et les indicateurs de performance correspondants sont communs aux programmes 110 et 853. Ils sont donc intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Renforcement des fonds propres de l'Agence française de développement Présentation des crédits et des dépenses fiscales Programme n° 365 57 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1611,7 +1565,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p058-t227 pages=58 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1642,7 +1595,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Renforcement des fonds propres de l'Agence française de développement Justification au premier euro Programme n° 365 59 -->
 
 ## Justification au premier euro
 
@@ -1658,7 +1610,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1694,7 +1645,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Renforcement des fonds propres de l'Agence française de développement Justification au premier euro Programme n° 365 61 -->
 
 ### Justification par action
 
@@ -1738,7 +1688,6 @@ L’opération de dotation en capital doit être portée par le compte d’affec
 ##### MINISTRE CONCERNÉE : CATHERINE COLONNA, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Solidarité à l'égard des pays en développement Programme n° 209 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1767,7 +1716,6 @@ Le budget 2024 est marqué par les points suivants :
 - la reconduction d’une provision pour crise.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Présentation stratégique Programme n° 209 65 -->
 
 ##### 1/ Contribuer à la mise en œuvre des ODD, en renforçant l’investissement dans les biens publics mondiaux, et en concentrant l’aide sur les pays les moins avancés (PMA) et vulnérables aux dérèglements climatiques
 
@@ -1796,7 +1744,6 @@ La loi de programmation relative au développement solidaire et à la lutte cont
 ##### INDICATEUR 1.3 : Part des crédits du programme et des taxes destinés à des pays prioritaires
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Solidarité à l'égard des pays en développement Programme n° 209 Présentation stratégique PLF 2024 -->
 
 ##### OBJECTIF 2 : Renforcer les partenariats
 
@@ -1815,7 +1762,6 @@ La loi de programmation relative au développement solidaire et à la lutte cont
 ##### INDICATEUR 4.1 : Frais de gestion du programme 209
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 67 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1852,7 +1798,6 @@ Sous-indicateurs 2 à 5 « Part des crédits bilatéraux pour […] »
 Sources des données : MEAE – Données budgétaires du tendanciel du P209 ; OCDE – données d’APD (base SNPC).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLF 2024 -->
 
 Au moment de la rédaction de ce PAP, seules des données provisoires d’APD 2022 sont disponibles pour le MEAE et l’AFD. Les données d’APD sont extrapolées sur les données budgétaires du tendanciel du P209.
 
@@ -1897,7 +1842,6 @@ La France s’engage avec détermination en faveur de la mise en œuvre irréver
 Le groupe AFD assurera également une activité « 100 % compatible avec l’Accord de Paris » : ses interventions seront cohérentes avec les trajectoires d’un développement bas carbone et résilient des pays partenaires et en particulier l’absence d’effets à long terme qui « verrouilleraient » les pays partenaires sur une trajectoire carbonée.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 69 -->
 
 ##### Sous-indicateur 3 : Part des crédits bilatéraux pour l’éducation
 
@@ -1918,7 +1862,6 @@ L’action de la France en matière de santé s’opère majoritairement au nive
 Un rééquilibrage entre les soutiens d’ordre bilatéral et multilatéral est à prévoir dès 2024 conformément à la stratégie pluriannuelle du gouvernement définissant une nouvelle articulation entre les canaux bilatéral, européen et multilatéral visant à assurer la cohérence des financements et à établir les canaux les plus pertinents au regard de nos objectifs. Dans ses conclusions de juillet 2023, le CICID a fait de la santé un objectif politique prioritaire afin de renforcer la résilience face aux risques sanitaires, y compris les pandémies, en investissant dans les systèmes de santé primaires et en appuyant la formation des soignants dans les pays fragiles.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1975,7 +1918,6 @@ Face à l’augmentation des fragilités dans le monde, la France renforce son a
 La France concentre des moyens multilatéraux importants en faveur d’une éducation de base pour toutes et tous. Le gouvernement s’est engagé à augmenter la contribution française au Partenariat mondial pour l’éducation (PME) à hauteur de 333 M€ sur le cycle 2021-2025, contre 200 M€ sur la période 2018-2020, et à porter à 10 M€ par an les contributions volontaires à l’UNESCO. En 2024, 8,8 % des crédits multilatéraux devraient être alloués au secteur de l’éducation.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 71 -->
 
 ##### Sous-indicateur 3 : Part des crédits multilatéraux pour la santé
 
@@ -2020,7 +1962,6 @@ Le comité interministériel de coopération internationale et de développement
 Pour rappel, le CICID de juillet 2023, sous l’autorité de la Première ministre, a confirmé l’introduction d’une cible de concentration de l’effort financier bilatéral de l’État à destination des pays les moins avancés (PMA) et, à partir de 2025 et sur la base de travaux méthodologiques, des pays particulièrement vulnérables aux dérèglements climatiques, à hauteur de 50 %. Par conséquent, le renseignement de cet indicateur pour 2024, 2025 et 2026 est caduque.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 2 – Renforcer les partenariats
 
@@ -2039,7 +1980,6 @@ Enfin, La loi de programmation relative au développement solidaire et à la lut
 Le CPD de mai 2023 puis le CICID de juillet 2023 ont renforcé cette dimension, en particulier en appelant à un plus grand effet levier des financements français sur les investissements privés. Les paramètres mesurant la mise en œuvre de cette approche partenariale pourront être revus dès l’exercice 2024, afin de refléter le suivi des orientations politiques actées au printemps puis à l’été 2023.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 73 -->
 
 Si la période 2020-2021 a été marquée par une diminution de la mobilisation de fonds délégués de l’Union européenne par l’AFD, la montée en puissance du nouvel instrument communautaire pour le développement, le voisinage, et la coopération (NDICI) devrait permettre la reprise de la gestion de fonds délégués par l’Agence.
 
@@ -2088,7 +2028,6 @@ La Base 100 définie dans ce PAP concerne l’année budgétaire 2018.
 Sources des données  : Les données sont collectées auprès des différents services du MEAE, bailleurs des collectivités territoriales françaises au titre du P.209 et consolidées par la Délégation pour l’action extérieure des collectivités territoriales (DAECT) en année N, sur la base des décaissements de l’année N-1.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLF 2024 -->
 
 Mode de calcul :  100 = année de base 2018 = APD support du P.209 transitant par les collectivités territoriales françaises via, en particulier, les appels à projets de la DAECT et les subventions aux associations faîtières œuvrant à l’internationalisation des territoires. La réalisation pour 2018 est de 100 = 6,8 M€.
 
@@ -2132,7 +2071,6 @@ Enfin, une réflexion est menée sur la mise en place de nouvelles formes de sou
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 75 -->
 
 Précisions méthodologiques
 
@@ -2167,7 +2105,6 @@ Le soutien apporté sur les projets européens est au cœur du nouveau modèle �
 Contrat d’Objectifs et de Moyens (COM) 2020-2022 d’Expertise France. Ce modèle différencie les activités bilatérales régies par un principe de juste rémunération et celles réalisées sur financement de bailleurs étrangers (en particulier européens) qui peuvent être structurellement déficitaires mais jugées stratégiques par les tutelles et bénéficier à ce titre du fonds de soutien mis en place dans le COM. Le soutien de l’État évolue ainsi d’une subvention d’équilibre à un dispositif de soutien ciblé sur des projets prioritaires. Le nouveau modèle économique a permis à Expertise France de présenter un résultat à l’équilibre en 2021 et 2022, pour la première fois depuis sa création.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLF 2024 -->
 
 La forte hausse anticipée pour les années 2023 à 2025 s’explique par la croissance prévisionnelle des crédits alloués par les ministères de tutelle au fonds de soutien, conjuguée à la hausse des signatures attendue dans le cadre de l’opérationnalisation de la nouvelle programmation pluriannuelle de l’Union européenne.
 
@@ -2203,7 +2140,6 @@ Sources des données : Commission européenne, DG INTPA, Unité R2 – Planning
 La Commission n’étant pas en mesure de communiquer de données prévisionnelles, les montants indiqués pour les cibles 2024, 2025 et 2026 correspondent à la moyenne des données sur les trois années précédentes.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 77 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2234,7 +2170,6 @@ Il est à noter que l’instrument NDICI, dans lequel le FED a désormais été 
 10e et 11e FED en faveur de la sécurité alimentaire et du soutien macro-économique dans les pays Afrique,
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLF 2024 -->
 
 Caraïbes et Pacifique (ACP), en particulier en Afrique subsaharienne. Les décisions de réengagement des fonds ont été adoptées en comité FED en septembre 2022 pour répondre aux actions envisagées sur trois piliers (1/ renforcement des capacités productives et de résilience agroalimentaire, 2/ assistance humanitaire et 3/ soutien macroéconomique) et la contractualisation avec les pays partenaires est en cours. Pour les années 2024, 2025 et 2026, nous proposons de maintenir des cibles à un niveau stable et correspondant à la moyenne des trois années précédentes.
 
@@ -2261,7 +2196,6 @@ En 2024, la part des versements du FED pour favoriser l’égalité entre les fe
 Il est à noter qu’au moins 85 % des actions mises en œuvre au titre de l’instrument « NDICI-Europe dans le monde » devraient avoir pour objectif principal ou significatif l’égalité de genre, comme défini par le marqueur de la politique d’aide à l’appui de l’égalité homme-femme établi par le comité d’aide au développement de l’OCDE. Au moins 5 % de ces actions devraient avoir pour objectif principal l’égalité de genre ainsi que les droits et l’autonomisation des femmes et des filles. Selon le rapport annuel sur la contribution aux objectifs du règlement NDICI-Europe dans le monde de la Commission européenne, cette cible de 5 % a été dépassée en 2021 (9,7 % des actions conformes au marqueur de l’OCDE).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 79 -->
 
 ##### Sous-indicateur 6 : « Part des versements du FED pour la santé »
 
@@ -2303,7 +2237,6 @@ Sous-indicateur 2 : « Frais de gestion du FED »
 Sources des données : Commission européenne, DG DEVCO, Unité R1 – Planning, Budget, Reporting (données extraites du « Dashboard », plateforme interne de la Commission contenant les informations statistiques sur les instruments européens de l’aide au développement).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLF 2024 -->
 
 La Commission n’étant pas en mesure de communiquer de données prévisionnelles, les montants indiqués pour les cibles correspondent à la moyenne des données sur les trois dernières années.
 
@@ -2318,7 +2251,6 @@ Les frais de gestion du canal multilatéral diffèrent en fonction des organisat
 En 2024, la part des versements du FED pour couvrir les frais de gestion devrait s’élever à 3,01 %, une cible stable par rapport à celle pour 2022 (3,23 %).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Solidarité à l'égard des pays en développement Programme n° 209 81 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2359,7 +2291,6 @@ En 2024, la part des versements du FED pour couvrir les frais de gestion devrait
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l'égard des pays en développement Programme n° 209 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p082-t227 pages=82 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2385,7 +2316,6 @@ En 2024, la part des versements du FED pour couvrir les frais de gestion devrait
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Solidarité à l'égard des pays en développement Programme n° 209 83 -->
 
 <!-- tableau id=p083-t225 pages=83 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -2419,7 +2349,6 @@ En 2024, la part des versements du FED pour couvrir les frais de gestion devrait
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -2453,7 +2382,6 @@ En 2024, la part des versements du FED pour couvrir les frais de gestion devrait
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 85 -->
 
 REMARQUES LIMINAIRES CONCERNANT L’ENSEMBLE DES PROGRAMMES DE LA MISSION « ACTION EXTÉRIEURE DE L’ÉTAT » ET LE PROGRAMME 209 « SOLIDARITÉ A L’ÉGARD DES PAYS EN DÉVELOPPEMENT »
 
@@ -2484,7 +2412,6 @@ Dès 2024, ce schéma d’emplois de +165 ETP s’inscrira dans le cadre des pr
 La ventilation entre les différentes priorités identifiées et, au sein de celles-ci, entre les directions et les différents postes sera fixée à l’issue de la programmation des effectifs pour 2024. La répartition par programme et catégorie est donc à ce stade indicative et pourra être ajustée, dans le strict respect du plafond d’emplois, en fonction des résultats de l’exercice de programmation des effectifs pour 2024. Le rapport annuel de performances (RAP) qui sera annexé au projet de loi de règlement pour 2024 présentera l’exécution des crédits et des emplois. Comme chaque année, les écarts avec les prévisions décrites dans le programme annuel de performance (PAP) seront justifiés.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p086-t151 pages=86 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2539,7 +2466,6 @@ La ventilation entre les différentes priorités identifiées et, au sein de cel
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 87 -->
 
 Ces 1 472 ETPT sont regroupés au sein de l’action 8 et rassemblent les personnels relevant :
 
@@ -2572,7 +2498,6 @@ Ces 1 472 ETPT sont regroupés au sein de l’action 8 et rassemblent les pers
 Sur le programme 209, 5 recrutements d’apprentis sont fermes, et 1 offre est à pourvoir.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p088-t164 pages=88 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2634,7 +2559,6 @@ Le montant prévu au titre du versement de l’allocation d’aide au retour à 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 89 -->
 
 Le socle de prévision d’exécution 2023 hors contribution au compte d’affectation spéciale (CAS) « Pensions » du programme 209 s’élève à 145,23 M€ et tient compte du débasage de dépenses au profil atypique d’un montant de -0,29 M€, correspondant à l’indemnisation des jours compte épargne-temps et à la prime de pouvoir d’achat exceptionnelle créée par décret n° 2023-702 du 31 juillet 2023.
 
@@ -2668,7 +2592,6 @@ Les autres variations comprennent également les prestations sociales et allocat
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 L’évolution des coûts moyens des G1-G2-G3 résulte principalement de la variation du point d’indice en juillet 2023.
 
@@ -2708,7 +2631,6 @@ En outre, le décret n° 2023-519 du 28 juin 2023 a induit sur 2024 une extensi
 La répartition par programme est indicative et sera amenée à évoluer en gestion, dans la limite de l’enveloppe attribuée au ministère. Comme pour les emplois, les écarts avec les prévisions décrites dans le programme annuel de performance seront justifiés dans le RAP.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 91 -->
 
 ### Dépenses pluriannuelles
 
@@ -2744,7 +2666,6 @@ Totaux 3 265 463 377 1 228 392 712 1 108 326 255 1 269 820 203
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -2778,7 +2699,6 @@ Les fonds dédiés à l’aide humanitaire (crédits dédiés à la gestion et s
 Les interventions peuvent être mises en œuvre par le ministère, par des opérateurs (AFD, Canal France International, Expertise France, France Volontaires, CIRAD et Institut de recherche pour le développement) sous la forme de dons-projets, ou par d’autres canaux et instruments tels que les organisations de la société civile, le volontariat international ou encore la coopération décentralisée.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 93 -->
 
 <!-- tableau id=p093-t175 pages=93 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2823,7 +2743,6 @@ Dotations pour opérations aux établissements à autonomie financière (EAF) :
 Ces crédits permettent de financer, en s’appuyant sur les Services de coopération et d’action culturelle (SCAC), des actions de formation ou de diffusion des positions françaises et d’influence sur les sujets relatifs aux axes prioritaires de coopération.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 Bourses : 6 281 218 € en AE=CP
 
@@ -2864,7 +2783,6 @@ Cette évaluation concerne l’instrument FSPI dans toutes ces composantes y com
 L’évaluation a pour objectif de tirer un bilan de la mise en œuvre de la stratégie et de son appropriation par les différentes parties prenantes avant la rédaction d’une nouvelle stratégie qui devra tenir compte de ce bilan et des évolutions sensibles du contexte.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 95 -->
 
 - Délégation Pour La Société Civile, L’engagement Citoyen Et La Jeunesse (CIV) : Évaluation du contrat d’objectifs et de performance (COP) de France volontaire 2022-2024
 
@@ -2895,7 +2813,6 @@ Le contrat d’objectifs et de moyens (COM) 2020-2022 de l’agence affirmait un
 - Opérations bilatérales, financées par la commande publique : ces opérations sont encadrées par des conventions-cadre signées par l’agence et l’institution publique française commanditaire, et donnent lieu à une rémunération destinée à permettre à Expertise France de couvrir ses coûts. Elles font l’objet d’un rapportage spécifique permettant d’assurer une bonne redevabilité sur le soutien financier de l’État et elles ne bénéficient d’aucun soutien économique additionnel de l’État ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 - Opérations financées par un bailleur tiers, lorsqu’elles sont jugées stratégiques pour le placement de l’expertise française et que la rémunération versée par le bailleur ne permet pas de couvrir les coûts d’Expertise France, peuvent faire l’objet d’un soutien économique complémentaire de l’État. Ce mécanisme de soutien (fonds de soutien) est destiné à compenser les coûts non couverts de mise en œuvre du projet pendant toute la phase d’exécution, de son développement jusqu’à sa clôture - audit évaluation.
 
@@ -2918,7 +2835,6 @@ En 2024, les moyens alloués à l’opérateur s’élèveront à :
 En lien avec les orientations du CPD du 5 mai 2023 et les conclusions du CICID du 18 juillet 2023, l’élaboration du nouveau contrat d’objectifs et de moyens (COM) 2024-2026 visera à (i) formaliser la mise en place du fonds de cofinancement, et à (ii) renforcer le mécanisme du fonds de soutien. Ces deux instruments visent, via des mécanismes différents (soutien budgétaire à l’opérateur ou apport de financements complémentaires aux projets de la Commission européenne) à permettre à Expertise France de saisir les opportunités créées par la nouvelle programmation européenne. Afin de nous assurer de l’efficience de ces dispositifs, des cibles en termes d’effet de levier seront déterminées sur la période 2024-2026. En outre, une place importante sera consacrée au dispositif ETI dans le cadre du renforcement du mandat et des moyens confiés à Expertise France pour la gestion de cette commande.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 97 -->
 
 2/ Canal France International :  10 620 946 € en AE et 11 410 420 € en CP
 
@@ -2941,7 +2857,6 @@ Par son histoire et le rôle particulier qu’occupe l’Institut Pasteur (IP) e
 XXe siècle, le fer de lance de la France dans le domaine de la recherche mondiale en santé. Il constitue un levier d’influence pour la France, la « marque Pasteur » étant partout dans le monde un outil de rayonnement de premier ordre. La présence de cadres scientifiques français, dont une vingtaine financée par le MEAE, ainsi que le portage de projets par la France en son sein, permettent la promotion d’un « modèle pasteurien », fondé sur l’universalisme et la liberté académique, et contribuent à la valorisation de l’expertise française en la matière. Le MEAE est aujourd’hui, aux côtés du MESR, une des seules sources de financement direct de la recherche partenariale au sein de ce réseau.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 L’émergence de la COVID-19 a suscité un intérêt accru pour ce réseau de la part d’autres puissances scientifiques. Les Instituts du Réseau, dont un tiers est localisé en Afrique francophone, y compris en Guinée, au Niger et en République centrafricaine, subissent également les conséquences d’un contexte politique bilatéral difficile.
 
@@ -2966,7 +2881,6 @@ L’émergence de la COVID-19 a poussé l’ANRS et le consortium de laboratoire
 Face à la montée en puissance d’acteurs étrangers dans les pays du sud, en particulier en Afrique et en Asie du sud-est, et alors que la crise sanitaire nous invite à renforcer notre investissement dans le domaine de la santé, il apparaît important d’accroître le financement de l’action internationale de l’ANRS|MIE.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 99 -->
 
 Le MEAE contribue au financement de l’agence à travers des outils génériques, comme les experts techniques internationaux et les projets financés sur Fonds de solidarité pour les projets innovants (FSPI).
 
@@ -2998,7 +2912,6 @@ Cette double ambition se traduit par le maintien d’un niveau d’engagement su
 Le CICID du 18 juillet 2023 a adopté de nouvelles orientations, dans la continuité du Conseil présidentiel du développement (CPD) du 5 mai 2023. Afin de poursuivre l’objectif de rendre l’action de la France plus efficace, plus cohérente et plus visible, il a notamment été acté le passage d’une logique d’aide au développement à une approche d’investissement solidaire et durable. Afin de privilégier l’efficacité et l’agilité de notre soutien financier et technique, le CICID a aussi acté la suppression de la liste des « pays prioritaires » de notre aide, au profit d’une cible de 50 % de l’effort financier bilatéral de l’État à destination des pays les moins avancés (PMA). Suivant les orientations de la loi de programmation du 4 août 2021, l’aide bilatérale française se concentre sur les secteurs prioritaires (crises et fragilités, éducation, climat et biodiversité, genre et santé), en appui aux priorités diplomatiques françaises et en soutien aux enjeux d’influence associés. Le suivi de la bonne mise en œuvre de ces orientations est effectué par le MEAE, via notamment l’inclusion de cibles chiffrées dans le Contrat d’Objectifs et de Moyens (COM) de l’Agence[1].
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 Cette déclinaison thématique du don-projet s’inscrit dans la continuité des exercices 2019 à 2023. En 2019, un premier exercice de ventilation sectorielle du « milliard additionnel » de don-projet alloué à l’AFD a conduit à une croissance substantielle de l’activité en don de l’Agence dans les secteurs prioritaires de l’aide française (éducation, santé, etc.). Les montants de subventions consacrés à l’éducation, à la formation et à l’emploi ont ainsi plus que triplé entre 2018 et 2019 (de 82 M€ à 271 M€). Le COM 2020-2022 a renforcé considérablement le pilotage sectoriel de la programmation de l’AFD en don-projet, avec des indicateurs reflétant les priorités de la politique française de développement, sur les zones de crise, l’éducation, la santé, l’égalité femmes-hommes, la sécurité alimentaire, la gouvernance démocratique. Un nouveau COM pour 2024-2026 est en cours d’élaboration afin d’adapter les objectifs et indicateurs, en tenant compte du bilan du COM actuel et en s’appuyant sur les dix objectifs prioritaires définis par le conseil présidentiel pour le développement. En 2020 et 2021, cette ventilation a été complétée pour la première fois par un exercice de programmation géographique fine (fixation des enveloppes par pays en fonction des priorités politiques du CICID), reconduit depuis.
 
@@ -3025,7 +2938,6 @@ Créé en 2016 (pour un premier appel à projets organisé en 2017), le FSPI est
 Le FSPI a permis depuis 2017 de financer 553 projets, dont 94 projets validés en 2023 (se terminant en 2024) pour 61 M€ (dont 30,5 M€ prévisionnels pour 2024).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 101 -->
 
 Au total, depuis six ans, ces projets ont mobilisé 286,2 M€, dont 105,7 M€ (37 %) au bénéfice des dix-neuf pays prioritaires (151 projets).
 
@@ -3058,7 +2970,6 @@ Ce nouveau dispositif est plébiscité par les postes pour son agilité. D’une
 Les deux premiers comités permettent le financement de 97 projets pour 8,2 M€, mis en œuvre sur 12 mois. Un troisième comité se tiendra courant octobre.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 ###### Exemples de projets FSPI-R :
 
@@ -3105,7 +3016,6 @@ Les pays concernés par le FAEC sont les suivants : Afrique du Sud, Angola, Bé
 - Cameroun : Cameroun créative 237 : 950 000 €.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 103 -->
 
 - Nigeria : Participer à la structuration professionnelle des ICC, dans cinq domaines cibles : audiovisuel, jeux vidéo, mode, design et spectacle vivant : 1,2 M€.
 
@@ -3144,7 +3054,6 @@ Le CFS accueille actuellement plus de 1 200 étudiants dans 25 formations (prè
 Le CFS a bénéficié depuis sa création d’un soutien important de la France : financements AFD, FSPI, ETI, bourses. Actuellement, le CFS bénéficie de subventions d’équilibre de l’État sénégalais et de l’État français : 762 000 € ont été versés par les deux États en 2022 ; 1,3 M€ et 762 000 € seront versés respectivement par les États sénégalais et français en 2023.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 Ce soutien financier de la France n’a pas vocation à se pérenniser, car l’objectif du CFS est de développer un modèle économique robuste, basé sur l’offre de formations diplômantes propres : 9 formations de ce type ouvriront à la rentrée 2023. Par ailleurs, le CFS a renforcé ses liens avec les entreprises : en marge du Séminaire intergouvernemental franco-sénégalais (SIG) de décembre 2022, 30 entreprises ou filiales françaises basées au Sénégal se sont engagées au travers d’un accord-cadre à travailler avec le CFS. Le volet innovation et recherche se développe également, avec notamment l’ouverture d’un espace « fablab » électronique et Internet des objets, l’arrivée d’un nouvel ETI dédié au volet entreprenariat, recherche et innovation et la création de dispositifs innovants, les Centre de Recherche, d’Innovation, de Formation et d’Entreprenariat (CRIFE), dont le premier devrait ouvrir prochainement.
 
@@ -3167,7 +3076,6 @@ Dans un contexte de restauration rendue complexe par la configuration du temple
 Cette action a impliqué un engagement financier à hauteur de 4,7 M€ (depuis 2012). La partie cambodgienne, pour sa part, a contribué aux travaux pour 2,5 M€ pour un chantier au coût total à ce jour de 7,2 M€. Ce chantier illustre l’étroitesse des relations de coopération en matière patrimoniale entre la France et le Cambodge, qui co-financent le chantier et en assurent la co-maîtrise d’ouvrage. Celle-ci est partagée entre le MEAE et l’APSARA (l’établissement public cambodgien chargé de la gestion du site d’Angkor), qui assure la conduite du chantier avec 150 ouvriers en permanence.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 105 -->
 
 La subvention de 500 000 € au titre de 2024 (qui devrait être renouvelée en 2025) permettra au MEAE :
 
@@ -3208,7 +3116,6 @@ Ces actions de protection civile s’inscrivent par ailleurs dans deux logiques 
 - la recherche de financements complémentaires, notamment européens.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 Comme en 2023, la DCSD entend organiser en 2024 sa coopération en matière de protection civile autour, des principaux axes suivants :
 
@@ -3237,7 +3144,6 @@ Enfin, la DCSD a pour ambition de développer dès 2024 en Afrique centrale une 
 Du fait des objectifs nouveaux fixés à l’Agence et de la recherche de gains de productivité, les modalités de la rémunération de l’AFD ont été revues et intégrées à la nouvelle version de la convention-cadre État-AFD. Cette révision permet d’abaisser la rémunération moyenne de l’AFD et d’atténuer la hausse de la rémunération qui résulte de l’augmentation significative de son activité depuis 2019, sans affecter le modèle économique de l’Agence.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 107 -->
 
 La rémunération de l’AFD en 2024 s’élèvera ainsi à 97 778 290 €, dont 96 273 183 € au titre de l’exercice 2024 ainsi que 1 505 107 € en AE=CP au titre du remboursement de l’avance de trésorerie 2017-2019 consentie par l’Agence pour le ministère.
 
@@ -3279,7 +3185,6 @@ Afin de redonner aux pays en développement endettés des marges de manœuvres b
 Les aides budgétaires se distinguent des aides budgétaires globales (ABG), imputées sur le programme 110, qui permettent aux États de faire face à des déséquilibres de leurs finances publiques et d’engager des réformes structurelles dans le cadre de programmes validés par la communauté internationale. Les aides budgétaires financées sur le programme 209, d’un montant moyen plus faible, ont quant à elles un caractère variable puisqu’elles dépendent du contexte conjoncturel, notamment en ce qui concerne les situations de crise.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 Cet instrument finance des opérations relevant de la souveraineté d’un État bénéficiaire et de la gouvernance démocratique des États. Les aides budgétaires directes s’inscrivent dans le cadre d’une opération relevant de la souveraineté de l’État bénéficiaire (prise en charge d’arriérés de salaires, de dépenses relevant des ambassades en France, aide à un secteur d’activité ayant vocation à recevoir des subsides de l’État). Une enveloppe de 30 M€ est prévue en 2024 afin de renforcer les capacités de soutien de la France dans le domaine des aides budgétaires. Cette enveloppe comprend les 8 M€ alloués annuellement à l’Autorité Palestinienne.
 
@@ -3300,7 +3205,6 @@ Le FUHS est un instrument souple, en soutenant des actions adaptées aux spécif
 La montée en puissance du pôle « affaires financières » permet au COHS de gérer des budgets en augmentation dans le strict respect des critères de transparence et de redevabilité. En application des standards internationaux de conformité (GAFI, etc.) et des recommandations issues de l’évaluation stratégique du FUHS, le COHS poursuit l’adaptation de son dispositif pour renforcer sa gestion et son efficacité dans un contexte d’augmentation des crédits : poursuite de la structuration des procédures internes ; renforcement du dispositif RH en centrale et en poste ; cartographie des risques et accompagnement des partenaires ; renforcement du pilotage budgétaire et évolution des méthodes d’évaluation.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 109 -->
 
 ##### B/ Une montée en puissance dans le cadre de la rénovation de la politique française d’aide publique au développement
 
@@ -3325,7 +3229,6 @@ En outre, le CDCS allouera une enveloppe d’au moins 10 M€ pour soutenir des
 Enfin, une attention particulière sera portée aux crises dans des zones qui restent encore, faute de moyens, insuffisamment investies, en particulier : Bangladesh, Birmanie, Venezuela, et la situation à Haïti.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 En réponse à la multiplication des catastrophes soudaines, l’enveloppe de réponse aux urgences sera maintenue afin de permettre des envois d’aide en nature en réponse à des crises humanitaires, qu’elles soient dues à des catastrophes naturelles (ex : envois de tentes, couvertures, groupes électrogènes et malles de médicaments d’urgence suite au séisme en Syrie/Turquie de février 2023), ou à des conflits (appui immédiat aux réfugiés soudanais dans les pays frontaliers du Soudan en avril 2023, acheminement de pompes à eau pour répondre à la destruction du barrage de Kakhovka en juin 2023). L’efficacité de cette activité de réponse d’urgence sera renforcée par le maillage des stocks humanitaires pré-positionnés (région parisienne, Guadeloupe, Nouvelle-Calédonie, Polynésie française) permettant d’accroître la rapidité de la réponse, notamment dans le Pacifique (à l’image de la mobilisation de stocks du CDCS en faveur du Vanuatu à la suite du passage de cyclones en mars 2023).
 
@@ -3348,7 +3251,6 @@ L’insécurité alimentaire et la malnutrition mondiales continuent de se dégr
 Selon le dernier rapport en date des Nations Unies (SOFI 2023), jusqu’à 783 millions de personnes dans le monde ont souffert de la faim en 2022, un chiffre relativement stable par rapport à l’année précédente mais largement au-dessus de la période pré-pandémique (+122 millions par rapport à 2019). De 2021 à 2022, des progrès ont été réalisés pour réduire la faim en Asie et en Amérique latine, mais la faim continue d’augmenter en Asie occidentale, les Caraïbes et toutes les sous-régions d’Afrique. Si toutes les régions du monde sont concernées, l’Afrique présente la plus forte prévalence de la faim : la part de la population en situation d’insécurité alimentaires et dans l’incapacité de s’offrir une alimentation saine est parmi les plus élevés au monde. Sur le plan de la malnutrition infantile, aucune région n’est épargnée, et les pays cumulent souvent un « triple fardeau » : en 2022, 22,3 % des enfants de moins de 5 ans étaient affectés par un retard de croissance (sous-nutrition chronique), 6,8 % par l’émaciation (sous-nutrition aiguë) et 5,6 % par le surpoids. En conséquence notamment des effets socio-économiques persistants de la pandémie de Covid-19, à titre principal, et du conflit russo-ukrainien (à un moindre degré), les chiffres de la faim dans le monde ont augmenté de 122 millions de personnes par rapport à l’année 2019.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 111 -->
 
 L’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) et le Programme alimentaire mondial (PAM) avertissent que l’insécurité alimentaire aiguë risque de se détériorer davantage dans 18 foyers névralgiques de l’insécurité alimentaire aiguë dans le monde (« hunger hotspots ») - comprenant un total de 22 pays - au cours de la période de prévision de juin à novembre 2023. L’Afghanistan, le Nigéria, la Somalie, le Soudan du Sud et le Yémen, Haïti, le Sahel (Burkina Faso et Mali) et le Soudan sont au plus haut niveau de préoccupation Le Pakistan, la République centrafricaine, l’Éthiopie, le Kenya, la République démocratique du Congo, la République arabe syrienne, le Myanmar, le Liban, El Salvador, le Nicaragua, le Malawi, le Guatemala et le Honduras font partie des pays particulièrement fragiles au regard de la faim.
 
@@ -3367,7 +3269,6 @@ Le rapport final de l’évaluation stratégique de l’instrument AAP nourrira 
 L’initiative française Food and Agriculture Resilience Mission (FARM), que le Président de la République a portée au Conseil européen et a lancée le 24 mars 2022 lors du sommet extraordinaire de l’OTAN, s’inscrit dans la réponse d’urgence aux enjeux de sécurité alimentaire dans le monde, notamment à la suite de la guerre en Ukraine. Dans le cadre du doublement de la contribution française au PAM entre 2017 et 2022 et en complément de la contribution du programme 110 au FIDA, le MEAE renouvellera en 2024 son soutien à hauteur de 75 M€, comme depuis le lancement de l’initiative en 2022. Celui-ci sera géré conjointement au MEAE par la direction des Nations unies, des organisations internationales des droits de l’homme et de la Francophonie (NUOI) et par la Direction du développement durable (DDD).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 ###### 5/ Provision pour crises majeures : 270 000 000 € en AE=CP
 
@@ -3392,7 +3293,6 @@ Ces orientations stratégiques de la plateforme sont rappelées dans le contrat 
 - l’accroissement de la visibilité du volontariat, notamment auprès des publics cibles ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 113 -->
 
 - l’impulsion d’une nouvelle logique de programmes dédiés au volontariat, qui doivent favoriser le renouvellement des pratiques et la relance des dispositifs ;
 
@@ -3435,7 +3335,6 @@ Trois thématiques prioritaires sont recherchées dans les appels à projets et 
 - développement économique et création d’emplois.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 ##### Opération budgétaire « Coopération décentralisée » : 15 000 000 € en AE=CP
 
@@ -3460,7 +3359,6 @@ b) le déploiement du potentiel de l’expertise territoriale
 La DAECT a ainsi mis en place une dynamique volontariste de soutien aux collectivités territoriales dans le déploiement de leurs projets internationaux et la promotion de leur expertise. Cette dynamique s’appuie sur la mobilisation et la fédération d’un grand nombre d’acteurs de la coopération décentralisée, et vise à créer les conditions favorables à l’utilisation des crédits en augmentation alloués à la DAECT dans le cadre du PLF 2024.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 115 -->
 
 <!-- tableau id=p115-t188 pages=115 -->
 - **Titre** : Tableau récapitulatif
@@ -3501,7 +3399,6 @@ La France contribue également aux fonds dits « verticaux », comme le Parten
 [^2]: [2] En raison de la situation politique, tous les projets au Niger mis en place avec ces différents instruments sont suspendus.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p116-t175 pages=116 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3542,7 +3439,6 @@ Francophonie : 83 000 000 € en AE=CP
 Érigée au rang de priorité par le président de la République, la relance de la Francophonie, couplée à la promotion du multilinguisme, a fait l’objet de plusieurs engagements depuis 2018 : discours à l’Institut de France le 20 mars 2018, ouverture du Sommet de la Francophonie à Érevan le 11 octobre 2018, célébration de la Journée internationale de la Francophonie à la Maison de la Francophonie le 20 mars 2019, incitation à renforcer l’utilisation du français à Bruxelles lors de la conférence des ambassadeurs et ambassadrices de 2019, mise à profit de la présidence française de l’UE pour organiser une Conférence sur la diversité linguistique et la langue française au sein de l’UE. La Francophonie est par ailleurs un espace pour développer des initiatives conformes aux objectifs de développement durable, en lien avec les priorités que le président de la République et la Secrétaire générale de la Francophonie se sont fixées les 20 mars 2019, 19 mars 2021, 19-20 novembre 2022 et 20 mars 2023.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 117 -->
 
 La promotion de la Francophonie contribue à renforcer l’action multilatérale de la France auprès des États membres, y compris sur les sujets politiques et les enjeux globaux, et à maintenir son rayonnement culturel et linguistique dans le monde.
 
@@ -3577,7 +3473,6 @@ L’effort additionnel de la France pourra notamment porter sur :
 - la promotion d’une information libre, plurielle et fiable, notamment via le soutien aux programmes de lutte contre la désinformation ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 - nos coopérations avec les institutions de la Francophonie sur les enjeux globaux, notamment en matière d’environnement (en lien avec l’Institut de la Francophonie pour le développement durable), d’éducation et d’égalité femmes-hommes ;
 
@@ -3616,7 +3511,6 @@ L’évaluation externe de la contribution française à quatre institutions de 
 Les crises actuelles (climat, pandémies, finances, conflits) soulignent le caractère indispensable et central des Nations unies pour y répondre. La France attache à ce titre une importance particulière au système des Nations unies pour la conception, la coordination et la mise en œuvre des réponses aux enjeux globaux. Pour renforcer et rénover le système multilatéral, elle est engagée dans sa réforme afin d’accroître son efficacité, à la hauteur des défis qu’il doit relever.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 119 -->
 
 Cette action passe par une contribution active au débat sur la paix et la sécurité internationales, dont le nouvel agenda pour la paix, mais également par un soutien politique et financier accru au système de développement et d’action humanitaire des Nations unies, pour qu’il puisse remplir le mandat qui lui est confié.
 
@@ -3650,7 +3544,6 @@ ii/ Le soutien aux réfugiés et déplacés internes, en cohérence avec le co-p
 L’Office de secours et de travaux pour les réfugiés de Palestine (UNRWA) continue par ailleurs de faire face à une situation financière très difficile, qui menace la poursuite de ses opérations. La France soutient l’UNRWA et son mandat, qui est essentiel pour répondre aux besoins des millions de réfugiés palestiniens, à travers la fourniture de services d’éducation et de santé, et contribue à la stabilité de la région dans l’attente d’une solution juste et agréée à la question des réfugiés.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 Le soutien financier à l’action humanitaire des Nations unies et du Mouvement de la Croix-Rouge et du Croissant-Rouge témoigne de notre solidarité avec les populations les plus vulnérables et contribue à atténuer les causes d’instabilités dans différentes régions affectées par l’impact du changement climatique ou des conflits.
 
@@ -3673,7 +3566,6 @@ L’éducation est une priorité partagée par la France et l’UNESCO : membre
 Engagée pour le financement de l’éducation, la France a soutenu l’adoption de la déclaration de Paris sur le financement de l’éducation (2021) et l’organisation du sommet sur la transformation de l’éducation (2022). Elle a participé à l’élaboration de la convention mondiale sur la reconnaissance des qualifications relatives à l’enseignement supérieur (2019), ainsi qu’à la préparation de la conférence mondiale sur l’éducation et la protection de la petite enfance (2022).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 121 -->
 
 - Santé mondiale
 
@@ -3702,7 +3594,6 @@ La contribution française permet de donner aux coordonnateurs résidents les mo
 Le budget des coordinateurs résidents est en déficit en raison de la diminution des contributions volontaires (69 M$ en 2022 contre 98 M$ en 2021).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 La France soutient depuis sa création le système des coordinateurs résidents et souhaite être un partenaire constructif pour un financement pérenne et durable. La France accroît donc sa contribution volontaire au système des coordinateurs résidents en 2024à hauteur de 3,5 millions d’euros.
 
@@ -3725,7 +3616,6 @@ Dans la lignée du rapport d’information parlementaire sur les enfants sans id
 Les autres contributions volontaires se traduisent par des versements à des organisations internationales qui n’appartiennent pas à la sphère des Nations unies.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 123 -->
 
 ##### B) Jeunes experts associés (JEA) - Fonds fiduciaires : 4 980 000 € en AE=CP
 
@@ -3786,7 +3676,6 @@ Le maintien du montant demandé correspond au financement de la hausse des recru
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 ##### Partenariat Mondial pour l’Éducation (69 791 951 € en CP)
 
@@ -3797,7 +3686,6 @@ Le Partenariat mondial pour l’Éducation (PME), seul fonds multilatéral dédi
 La poursuite de cet engagement marque la détermination du président de la République à faire de l’éducation une priorité de l’action extérieure de la France, conformément aux conclusions du conseil présidentiel du développement du 5 mai 2023 (CPD) et du CICID du 13 juillet 2023, lesquels s’inscrivent dans la continuité des engagements de la loi de programmation du 4 août 2021. La France est très impliquée au sein des instances de gouvernance du PME, garantissant un bon suivi de ses orientations et un rôle leader parmi les donateurs. Membre du Conseil d’administration du PME depuis décembre 2018, la France est un acteur très présent et influent dans la gouvernance du PME. Elle tient le siège de la circonscription n° 1 des bailleurs, préside le comité de la performance, de l’impact et de l’apprentissage et est membre du comité exécutif et du comité des finances et des risques. Un tiers des effectifs du PME sont délocalisés à Paris. Leur hébergement dans les locaux de la Banque mondiale contribue à conforter la place de la capitale, siège de l’UNESCO, de l’OIF et de l’OCDE, comme centre mondial d’expertise dans le secteur de l’éducation.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 125 -->
 
 Le PME présente un double intérêt :
 
@@ -3818,7 +3706,6 @@ La prochaine conférence de reconstitution du PME est prévue pour 2025. Le proc
 La France a contribué à ECW depuis 2018 à travers la mise à disposition d’une expertise technique (ETI), ainsi qu’en 2018, 2021 et 2022 pour un montant total de 10 M€ (fléchés vers le Liban et le Sahel) via la contribution volontaire versée par NUOI à l’UNICEF. ECW prévoit la mobilisation de 1,5 Md€ sur la période 2023-2026 pour mener à bien son plan stratégique en cours face à la multiplication des crises qui affectent l’éducation. Une contribution pluriannuelle de la France pour le prochain cycle permettrait de répondre également à la demande politique de faire plus pour les droits des femmes et des filles en situation de crise dont l’éducation fait partie. À ce titre, une hausse de la contribution à ECW est envisagée sur le P209 pour la période 2024-2027 à hauteur de 40 € (soit 10 M€ par an).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 ##### Initiatives multilatérales innovantes pour l’éducation et l’égalité de genre dans et par l’éducation (Initiative priorité à l’égalité / Gender at the intiative GCI (10 000 000 € en AE, et 2 000 000 € en CP)
 
@@ -3847,7 +3734,6 @@ La France s’est également engagée à hauteur de 5 M€ sur cinq ans dans un
 La contribution inédite de la France au Fonds des Nations unies pour la Population (FNUAP) à hauteur de 18 M€/an sur cinq ans depuis 2023 est fléchée sur son programme emblématique pour l’achat et la distribution de produits contraceptifs modernes et de produits de santé sexuelle et reproductive : le UNFPA Supplies partnership program.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 127 -->
 
 Lancé en 2007, ce programme est aujourd’hui le plus grand fournisseur de contraceptifs et d’assistance technique en matière de planification familiale, avec un accent particulier sur les pays aux revenus les plus bas. Il contribue dans 54 pays à améliorer l’accès à des contraceptifs modernes, à des médicaments pour la santé maternelle, ainsi qu’à des produits pour un avortement sans risque, en privilégiant une approche fondée sur les droits humains.
 
@@ -3868,7 +3754,6 @@ Dans le cadre des engagements financiers pris lors du FGE, la France s’est eng
 La France s’est engagée à financer un mécanisme innovant d’accès à la contraception à hauteur de 5 M€ sur cinq ans (2021-2025). Créée par la Fondation CIFF (Children Investment Fund), le Fonds des Nations unies pour la population (FNUAP), la fondation Bill & Melinda Gates, le FCDO et USAID, l’Initiative pour l’accès aux marchés dans le secteur de la santé sexuelle et reproductive (Shaping Équitable Market Access for Reproductive Health – SEMA), a été lancée sous la forme d’une nouvelle organisation, hébergée au sein de l’AMREF (Association pour la médecine et la recherche en Afrique), dont le siège est au Kenya et qui dispose d’un bureau régional à Dakar ainsi qu’à Paris. Le SEMA est un partenariat visant à transformer les marchés de la santé sexuelle et reproductive pour que les communautés aient un accès durable à des produits de santé sexuelle et reproductifs complets, de qualité et abordables. Cette initiative permet aux pays de devenir de meilleurs gestionnaires de leurs marchés et d’améliorer la disponibilité des produits. Elle a été lancée en même temps que le Forum Génération Égalité, avec les gouvernements du Nigéria, du Burkina Faso, de l’Afrique du Sud, de l’Inde et de l’Ouganda.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 ##### Affirmative Finance Action for Women in Africa - AFAWA (4 500 000 € en CP)
 
@@ -3891,7 +3776,6 @@ En 2022, le Fonds a notamment élargi son activité de conseil et d’assistance
 Après son engagement sur la période 2019-2022, pour la période 2023-2025, la France renouvelle sa contribution pluriannuelle afin de poursuivre son soutien au Fonds, à hauteur de 6 M€ soit 2 M€ par an.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 129 -->
 
 ##### Autres initiatives dans le cadre du renouvellement de la Stratégie internationale de la France en matière de diplomatie féministe (2024-2028) (55 000 000 € en AE et 15 000 000 € en CP)
 
@@ -3916,7 +3800,6 @@ Dans le cadre de l’accueil du Sommet de la Francophonie à venir en 2024 en Fr
 Le Fonds HRIEF a été créé en 2008 par les pays du « Nord » (Suède, Finlande, Norvège, Danemark, Islande, Pays-Bas, Royaume-Uni, Canada) afin de favoriser l’intégration des principes de droits humains dans les pratiques et les programmes de la Banque Mondiale, et les ancrer davantage dans le cadre du droit international des droits de l’Homme. Le fonds a mobilisé 4,6 M€ en 2022 et dispose actuellement de 2,2 M€ pour l’année 2023. Il permet de co-financer chaque année, par l’intermédiaire d’un appel à projets, des programmes de la Banque mondiale dans les domaines de la gouvernance, de l’infrastructure, des fragilités, conflits et violences, et de l’inclusion sociale afin d’y apporter une assistance technique pour intégrer les principes de droits humains et renforcer les capacités des populations les plus vulnérables à faire valoir leur droit. Il vise également à sensibiliser et renforcer les capacités des agents de la banque sur l’impact économique et social lié à la prise en compte des droits humains dans les principes opérationnels de la Banque par l’organisation de formations, débats et conférences, et participe à la création et à l’animation d’une communauté de praticien sur le sujet.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 En 2023, la France a contribué à hauteur de 100 000 € à ce fonds dont les objectifs sont en adéquation avec les priorités de la stratégie « droits humains et développement », qui engage la France à orienter l’action des banques de développement, y compris la Banque Mondiale, vers une approche de la coopération au développement fondée sur les droits humains (AFDH). Cela constitue une priorité à part entière du plan d’action 2020-2024.
 
@@ -3939,7 +3822,6 @@ Dans le cadre de son adhésion, la France souhaite contribuer de manière progre
 Considérant qu’elle constitue un axe majeur de l’engagement français en faveur de la résilience démocratie, la France révise et renforce son positionnement en matière d’assistance électorale. Ce positionnement se focalise essentiellement sur le canal multilatéral, dont les besoins sont nombreux et croissants (l’ONU, l’UE, l’OSCE et l’International IDEA étant des acteurs majeurs). Que ce soit pour des raisons de doctrine (le champ multilatéral serait le plus légitime pour accompagner des processus nationaux notamment dans l’observation des élections) ou de positionnement stratégique (le canal multilatéral permet de limiter les risques associés à un appui bilatéral), les bailleurs internationaux contribuent en conséquence aux paniers de fonds (baskets funds). Cet appui est assorti d’un siège (pour les représentations diplomatiques présentes dans le pays) à la table des discussions. Ces entrées, au cœur de l’assistance internationale, sont essentielles à nos représentations sur place pour pouvoir prendre part aux négociations.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 131 -->
 
 Pour répondre à ses engagements pris en matière d’assistance électorale, la France appuiera les baskets funds déployés par les organisations internationales (essentiellement le PNUD, mais aussi possiblement l’UE, l’OIF, l’International IDEA, etc.), en fonction des contextes et des besoins. Ces financements seront affectés de manière progressive avec un amorçage de 3 M€ en 2024. La sélection des processus électoraux se fera sur la base des priorités et intérêts géographiques et politiques de la France et sur la base des besoins de financements de la part des organisations internationales.
 
@@ -3964,7 +3846,6 @@ Depuis sa création, CREWS a permis de rassembler plus de 100 M USD grâce à 10
 CGIAR, (anciennement Groupe consultatif pour la recherche agricole internationale), est structuré sous forme d’une organisation internationale dont le siège est à Montpellier, et qui compte une quinzaine de centres de recherche à travers le monde. Ses principaux bailleurs sont la Banque mondiale, la Fondation Bill & Melinda Gates, l’UE, l’Allemagne, et les États-Unis. Un plan d’action renforçant les relations France-CGIAR au plan institutionnel a été cosigné par le MEAE pour 2020-2022 (renouvelé depuis tacitement pour la période 2023-2025), et a permis d’éviter le risque d’un transfert du siège de l’organisation à Rome.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 Au cœur de ce projet de plan d’action figure le montage de projets de recherche partenariaux associant organismes de recherche français (CIRAD, IRD, INRAE), centres CGIAR et institutions de recherche du Sud sur trois thématiques : agriculture et changement climatique, transition agroécologique, nutrition et systèmes alimentaires durable, selon les priorités définies par les organismes de recherche français en agronomie et CGIAR dans une déclaration conjointe en date du 22 mars 2019.
 
@@ -3991,7 +3872,6 @@ Les récifs coralliens sont particulièrement menacés par les pressions cumulat
 La France s’est assuré une place dans la gouvernance du fonds, permettant une convergence avec nos priorités stratégiques en matière de conservation et de restauration des récifs coralliens, notamment en contribuant à hauteur de 4 M€ (2 M€ en 2021, 1 M€ en 2022, 1 M€ 2023). Une nouvelle contribution de 1 M€ permettra de financer de nouveaux projets, notamment en Colombie, dans les Maldives, ou dans les îles Fidji. Le Fonds Mondial pour les récifs coralliens, est à ce jour le seul instrument de finance mixte dédié à la mise en œuvre de l’Objectif de développement durable n° 14 dédié à la vie aquatique. Il pourra être utilement mis en valeur lors de la Conférence des Nations unies sur l’Océan qui sera organisée à Nice en 2025.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 133 -->
 
 ##### CAFI : 6 000 000 € en AE=CP
 
@@ -4010,7 +3890,6 @@ Le MEAE entretient avec l’IDDRI un partenariat stratégique et financier de lo
 À compter de 2023, la convention-cadre 2023-2027 définira le partenariat stratégique entre l’État et l’IDDRI sur cinq ans. Elle sera déclinée en conventions spécifiques annuelles précisant les contributions financières (2,5 M€ en AE, 0,5 M€ en CP pour le MEAE). Dans un contexte de forte concurrence internationale dans le domaine de la diffusion des idées et de la production intellectuelle, ce soutien financier visera à accompagner l’IDDRI dans sa diffusion de la vision française du développement à l’international, notamment concernant la transition vers des sociétés résilientes et alignées sur l’Agenda 2030, et à renforcer le dialogue entre les réseaux de think tanks européens et africains afin d’appuyer leurs capacités locales dans la durée et d’être reconnus comme des partenaires à part entière dans la communauté scientifique internationale pour faire face ensemble aux défis mondiaux.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 ##### Plan d’action Méditerranée exemplaire (PAMEx) : 1 500 000 € en AE=CP
 
@@ -4029,7 +3908,6 @@ Créé en 2002, le Partenariat pour les forêts du bassin du Congo (PFBC) est un
 Débutant en juillet 2023, la facilitation française est pilotée par le MEAE à partir des crédits du P209, qui servent à organiser les réunions statutaires et la logistique liée au facilitateur (500 000 € pour 2023-2025, soit 250 000 € par an), en complément du projet d’appui à la facilitation géré par l’AFD (4 M€ sur 2023-2025). S’inscrivant directement dans la suite du One Forest Summit organisé à Libreville, la facilitation est guidée par une feuille de route dotée de 5 axes prioritaires : promouvoir la coopération scientifique, consolider l’aménagement du territoire et les chaînes de valeur durables, accélérer le développement de mécanismes de financements innovants, accroître la visibilité et la gouvernance du partenariat et renforcer les synergies et les dialogues avec les partenaires du PFBC, en particulier la Chine et le CAFI.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 135 -->
 
 ##### Alliance Solaire Internationale : 1 000 000 € en AE=CP
 
@@ -4052,7 +3930,6 @@ La contribution du MEAE au GIEC en 2023 a été estimée à 300 000 €, à l�
 Ces engagements financiers font de la France le premier contributeur au budget du GIEC et reflètent notre volonté de promouvoir des politiques nationales et internationales de lutte contre le changement climatique ambitieuses et fondées sur la science, seules à même d’atteindre les objectifs fixés par l’accord de Paris.Par ailleurs, le gouvernement français s’est engagé en 2015, lors de l’élection de la française Valérie Masson-Delmotte à la co-présidence du groupe de travail 1 du GIEC, à accueillir et financer l’équipe d’appui technique (TSU)
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 jusqu’en 2022. Cette équipe est hébergée par la Communauté d’universités et d’établissements (COMUE) de Paris-Saclay.
 
@@ -4081,7 +3958,6 @@ Depuis 2021, la contribution de la France au Fonds mondial est abondée à la fo
 En 2023, un accord de contribution pluriannuel a été signé entre la France et le Fonds mondial pour le versement de la contribution de la France versée depuis le programme 209. En 2023, le versement effectué s’est élevé à 30 531 200 €. En 2024, en vertu de cet accord, l’inscription budgétaire sur le programme 209 au titre du Fonds mondial est de 33 454 400 € en CP, l’intégralité des AE pour 2023-2025 ayant été engagée en 2023.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 137 -->
 
 Outre le programme 209, une enveloppe de 393,12 M€ est prévue pour versement depuis le fonds de solidarité pour le développement (FSD).
 
@@ -4106,7 +3982,6 @@ Le Fonds Français Muskoka (FFM) opère depuis 2011 en Afrique de l’ouest et c
 Grâce au financement de la France, ce mécanisme innovant de coordination, d’appui technique et de mise en œuvre aux niveaux régional et national réunit les mandats complémentaires et les avantages comparatifs distincts de l’OMS, ONU Femmes, UNFPA et UNICEF. Le FFM constitue aujourd’hui un modèle de fonctionnement permettant de mieux coordonner les stratégies régionales et nationales, d’harmoniser l’appui technique dans les pays et de mobiliser des partenaires et des fonds pour la SRMNIA dans neuf pays (Bénin, Burkina Faso, Côte d’Ivoire, Guinée, Mali, Niger, Sénégal, Tchad, Togo).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 La contribution française annuelle au FFM s’élèvera à 10 M€ par an jusqu’à 2026 (170 M€ ont été engagés depuis le lancement du FFM en 2011). Les résultats obtenus par le FFM ces douze dernières années sont salués par les quatre agences du système des Nations unies et reconnus par notre pays via les députés français, mandatés dans le cadre des exercices de redevabilité APD (2019, 2021, 2023). Une conférence des Partenaires (CoP) se tiendra au premier second semestre 2023 pour la présentation de la nouvelle stratégie pluriannuelle qui guidera la conception et la mise en œuvre des interventions dans les neuf pays et au niveau régional jusqu’en 2026.
 
@@ -4143,7 +4018,6 @@ La France finance le Fonds pandémies à hauteur de 50 M€ sur cinq ans (2022-
 Il fonctionne par appel à propositions. Le premier appel à propositions s’est clos le 19 juillet 2023. Une enveloppe de 338 M USD permettra le financement de 19 projets concernant au total 37 pays, dont 30 % en Afrique sub-saharienne. Les projets sélectionnés devront participer au renforcement des laboratoires, de la surveillance et des ressources humaines en santé, dans l’objectif plus global de mieux se préparer collectivement aux prochaines pandémies.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 139 -->
 
 ###### VI/ Mobilisation des ressources intérieures : 6 800 000 € en AE et 1 700 000 € en CP
 
@@ -4186,7 +4060,6 @@ Le PISD 2 s’accompagnera d’une montée en puissance des moyens financiers, a
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 1/ Coordonner les acteurs français et assurer le suivi / évaluation de la mise en œuvre de la stratégie française sur la mobilisation des ressources intérieures (120 000 € en 2024). Le MEAE a confié à la Fondation pour les études et recherches sur le développement international (FERDI) la création et l’animation d’une plateforme française d’échanges et de coordination sur la mobilisation des ressources intérieures publiques dans les pays en développement (plateforme MRIP-DEV) et les activités afférentes à la mobilisation de l’expertise française.
 
@@ -4207,7 +4080,6 @@ Le PISD 2 s’accompagnera d’une montée en puissance des moyens financiers, a
 9/ Production d’un papier de recherche sur une thématique à définir liée à la mobilisation des ressources internes (40 000 € en 2024), présentant un fort intérêt pour la coopération française.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 141 -->
 
 ##### Fonds international pour les médias d’intérêt public (IFPIM) : 5,5 M€ en 2024
 
@@ -4249,7 +4121,6 @@ Situé hors du budget de l’UE, le FED était financé par les contributions de
 Contrairement à d’autres programmes de développement multilatéraux, les contributions des États membres de l’UE au FED sont obligatoires. Le montant de l’enveloppe globale et les clefs contributives ont été négociés, pour chaque FED, dans le cadre d’un accord intergouvernemental entre les 28 États membres (puis 27 après le Brexit). Les appels de fonds de la Commission européenne et de la Banque européenne d’investissement (BEI) interviennent trois fois par an, sur la base d’un échéancier et d’un plafond budgétaire proposés par la Commission et adoptés par le Conseil à la majorité qualifiée. Les appels à contribution se fondent sur des prévisions de dépenses établies par la Commission en octobre de l’année n-1 et susceptibles d’être revues en cours d’année, dans la limite du plafond. Une fois la décision adoptée, le paiement est obligatoire. Au cours des dernières années, la France a plaidé avec ses partenaires pour une amélioration des prévisions de décaissements du FED et un lissage des appels de fonds afin d’en limiter les fluctuations.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 Les engagements de la Commission européenne et de la BEI pour des programmes du 11e FED se sont clôturés définitivement le 31 décembre 2020. Néanmoins, du fait de la pluriannualité de la programmation du FED, les
 
@@ -4273,7 +4144,6 @@ La cohérence entre l’aide européenne au développement dans le cadre du FED 
 Dans la perspective de l’adoption du Cadre financier pluriannuel (CFP) 2021-2027, la Commission a proposé une restructuration majeure des instruments d’action extérieure, au nom de la cohérence, de la simplification et de l’efficacité En 2021, l’instrument unique pour le voisinage, la coopération au développement et la coopération internationale de l’UE, le NDICI-Europe dans le monde, a fusionné une dizaine d’instruments européens de financement de l’aide au développement, dont le FED. Il est entièrement financé par le budget de l’UE. Le règlement NDICI est entré en vigueur le 14 juin 2021 (rétroactivement depuis le 1er janvier 2021) et est doté de 79,5 Mds€ pour l’actuel CFP (2021-2027). Le pilier géographique du NDICI est le plus important en termes de volume (75 % des fonds), l’Afrique subsaharienne (29,2 Mds€) et le voisinage (19,3 Mds€) étant les régions les mieux dotées.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 143 -->
 
 Cette refonte de l’aide européenne prévoit également une montée en puissance des instruments financiers (mixage prêts-dons et garanties) à travers la mise en place du Fonds européen de développement durable élargi (FEDD+). Celui-ci s’appuie sur l’expérience du FEDD, mais acte i) une augmentation considérable des moyens à disposition s’agissant des garanties (41 Mds€ de garanties disponibles pour 2021-2027) et ii) un élargissement du périmètre géographique du FEDD+ au-delà de l’Afrique et du voisinage pour couvrir également l’Amérique latine et les Caraïbes, l’Asie et le Pacifique ainsi que les pays bénéficiaires de l’Instrument de pré-adhésion. La garantie du FEDD+ se divise en deux principales composantes : d’une part, trois fenêtres d’investissement dédiées à la BEI (garantissant un volume total d’opérations de 26,7 Md€). D’autre part, six fenêtres d’investissement thématiques, ouvertes à toutes les agences et banques de développement dans le respect de la préférence européenne (pour un montant indicatif d’opérations de garanties de 14 Md€). Le FEDD+ devrait en particulier permettre de mobiliser des financements publics et des capitaux privés en soutien aux initiatives Équipe Europe (IEE) et à la stratégie européenne de financement des infrastructures « Global Gateway » annoncée en décembre 2021.
 
@@ -4292,7 +4162,6 @@ Dans le cadre de la clôture des anciens FED (8, 9, 10 et 11es FED), la Commissi
 À partir de 2024, la décision du Conseil de l’UE du 12 juillet 2022[2] de réengager 600 M€ des fonds désengagés des 10e et 11e FED pour soutenir les pays partenaires les plus fragilisés par la crise alimentaire et ses conséquences économiques représentera un coût budgétaire pour la France de 135 M€ (dont 112 M€ pour le 10e FED et 23 M€ pour le 11e FED). Ces montants ne seront donc pas déduits des prochaines contributions annuelles de la France au
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2024 -->
 
 FED. Cette décision du Conseil est en phase avec les priorités françaises dans la mesure où elle fait référence à la Mission de résilience alimentaire et agricole (FARM) et bénéficiera uniquement aux pays de la zone ACP, en particulier sur le continent africain.
 
@@ -4326,7 +4195,6 @@ Du fait de la possibilité d’une déduction des fonds désengagés restants de
 [^2]: [2] https ://eur-lex.europa.eu/legal-content/FR/TXT/HTML/ ?uri=CELEX :32022D1223
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 145 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4353,7 +4221,6 @@ Du fait de la possibilité d’une déduction des fonds désengagés restants de
 ##### MINISTRE CONCERNÉE : CATHERINE COLONNA, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Restitution des "biens mal acquis" Programme n° 370 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4382,12 +4249,10 @@ Suivant notamment les préconisations du rapport parlementaire « Investir pour
 Plus précisément, la loi vise « les recettes provenant de la cession des biens confisqués aux personnes définitivement condamnées pour le blanchiment, le recel, le recel de blanchiment ou le blanchiment de recel de l’une des infractions prévues aux articles 314-1, 432-11 à 432-16, 433-1, 433-2, 433-4, 434-9, 434-9-1, 435-1 à 435-4 et 435-7 à 435-10 du code pénal, lorsque la décision judiciaire concernée établit que l’infraction d’origine a été commise par une personne dépositaire de l’autorité publique d’un État étranger, chargée d’un mandat électif public dans un État étranger ou d’une mission de service public d’un État étranger, dans l’exercice de ses fonctions, à l’exclusion des frais de justice ».
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Restitution des "biens mal acquis" Programme n° 370 149 -->
 
 Elle précise que les produits correspondants « financent des actions de coopération et de développement dans les pays concernés au plus près des populations, dans le respect des principes de transparence et de redevabilité, et en veillant à l’association des organisations de la société civile. Le ministère de l’Europe et des affaires étrangères définit, au cas par cas, les modalités de restitution de ces recettes de façon à garantir qu’elles contribuent à l’amélioration des conditions de vie des populations ».
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Restitution des "biens mal acquis" Programme n° 370 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4416,7 +4281,6 @@ Elle précise que les produits correspondants « financent des actions de coop�
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Restitution des "biens mal acquis" Programme n° 370 151 -->
 
 <!-- tableau id=p151-t227 pages=151 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -4438,7 +4302,6 @@ Elle précise que les produits correspondants « financent des actions de coop�
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Restitution des "biens mal acquis" Programme n° 370 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -4455,7 +4318,6 @@ Elle précise que les produits correspondants « financent des actions de coop�
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Restitution des "biens mal acquis" Programme n° 370 153 -->
 
 ### Dépenses pluriannuelles
 
@@ -4491,7 +4353,6 @@ Totaux 6 100 806 0 0 0
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Restitution des "biens mal acquis" Programme n° 370 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -4525,7 +4386,6 @@ Le ministère de l’Europe et des affaires étrangères va donc chercher à con
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Restitution des "biens mal acquis" Programme n° 370 155 -->
 
 <!-- tableau id=p155-t161 pages=155 -->
 - **Titre** : ACTION 02 – BMA_Coopération multilatérale

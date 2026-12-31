@@ -85,7 +85,6 @@ Par ailleurs, au 31 décembre 2022, le solde cumulé des crédits du programme 1
 Si elle ne remet pas en cause la trajectoire pluriannuelle de réduction des dépenses de la mission, cette situation amène à s’interroger sur la validité des hypothèses budgétaires retenues pour déterminer l’évolution des effectifs de bénéficiaires concernés.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Des dépenses fiscales onéreuses qui ne font l’objet d’aucune évaluation
 
@@ -118,7 +117,6 @@ La mission se caractérise aussi par le rattachement de cinq dispositifs de dép
 [^1]: 1 Loi n°2022-229 du 23 février 2022 portant reconnaissance de la Nation envers les harkis et les autres personnes rapatriées d’Algérie anciennement de statut civil de droit local et réparation des préjudices subis par ceux-ci et leurs familles du fait de l’indignité de leurs conditions d’accueil et de vie dans certaines structures sur le territoire français.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Mission anciens combattants, mémoire et liens avec la nation
 
@@ -178,7 +176,6 @@ La programmation 2022 a été très peu affectée par la crise sanitaire. Les cr
 [^2]: 2 Les conséquences sur l’organisation financière du transfert entrant du P167 au P169 sont traitées dans le point 2.2.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les mesures de lutte contre l’inflation ont eu des conséquences limitées essentiellement à la hausse du point d’indice de la fonction publique de 3,5 % à compter du 1er juillet 2022 qui a affecté les dépenses de personnel des opérateurs de la mission.
 
@@ -236,7 +233,6 @@ Sur l’année 2022, la mission a donc bénéficié de 3,3 M€ AE et 4,35 M€ 
 Source : Cour des comptes
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t145 pages=14 -->
 - **Titre** : Tableau n° 2 :  évolution de l’exécuté des dépenses de guichet de la mission (en €)
@@ -290,7 +286,6 @@ Le programme 158 n’a par ailleurs pas fait l’objet d’un déplafonnement de
 [^3]: 3 Action 8 : « liens armées jeunesse » du périmètre de l’ancien programme 167. 4 Loi n°2022-1157 du 16 août 2022 de finances rectificative pour 2022. 5 Loi n°2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour autant, les dépenses exécutées sur le les actions 1 et 2 du programme 743 du CAS Pensions au 31 décembre 2022 se sont avérées moins importantes que la contribution du programme 169 en 2022, ce qui montre la difficulté de la prévision sur ces dépenses de guichet.
 
@@ -333,7 +328,6 @@ Les crédits de paiement de la mission de 2 070 M€ à la fin de l’exercice 2
 Source : Cour des comptes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La comparaison entre l’exécution des crédits 2021 et 2022 de la mission montre une baisse de 30,5 M€, qui résulte essentiellement d’une double tendance : la diminution des dépenses de guichet (-61 M€) et l’augmentation des dépenses discrétionnaires (+17 M€) financées par le programme 169. Les dépenses de fonctionnement de la mission (titre 3) augmentent quant à elles de 14,5 M€.
 
@@ -372,7 +366,6 @@ La trajectoire des crédits de paiements (CP) de la mission est définie par la 
 [^7]: 7 Office national des anciens combattants et victimes de guerre, l’Institution nationale des invalides et l’ordre de la Libération - Conseil national des communes « Compagnon de la Libération. 8 La CIVS est la commission chargée d’instruire le bien fondé des demandes d’indemnisation ou de restitution de biens en vue de les soumettre à la décision du Premier ministre. Placée sous l’autorité du SGG, elle est installée à Paris et elle dispose d’une antenne à Berlin. 9 Cf. Article 15 de la loi n° 2018-32 du 22 janvier 2018.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - l’augmentation de 35 centimes de la valeur du point d’indice de la pension militaire d’invalidité servant à calculer les différentes prestations (le coût de cette mesure est estimé à 18,8 M€) et de la valeur de la retraite du combattant (le coût est évalué à 14,04 M€) ;
 
@@ -423,7 +416,6 @@ Ce programme rassemble trois dispositifs d’indemnisation en faveur de victimes
 - les orphelins dont les parents ont été victimes de persécutions antisémites en vertu du décret n° 2000-657 du 13 juillet 2000 ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - les orphelins dont les parents ont été victimes d’actes de barbarie en vertu du décret n° 2004-751 du 27 juillet 2004.
 
@@ -464,7 +456,6 @@ Néanmoins, des crédits supplémentaires (16,56 M€) ont été alloués pour p
 Ces dépenses non prévues en LFI ont pu être financées par les moindres dépenses constatées au cours de la gestion 2022, qui se sont élevées à 36,32 M€. Ces moindres dépenses ont concerné les postes remboursements à la CNAM des dépenses d’assurance-maladie des grands invalides de guerre (-11,94 M€), remboursements des majorations de rentes mutualistes des anciens combattants et victimes de guerre (-11,55 M€), pensions militaire d’invalidité (- 4,09 M€) et retraite du combattant (-3,22 M€) en lien avec la baisse continue des bénéficiaires, journées défense citoyenneté (-2,21 M€) en raison de la prolongation du format adapté jusqu’en septembre 2022, diverses dépenses de réparation (-2,84 M€) et commémoration (-0,47 M€). Le différentiel entre les moindres dépenses constatées au cours de la gestion 2022 et aléas qu’elles ont permis de financer a conduit à une annulation de crédits par la loi de finances rectificative de 19,75 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t199 pages=24 -->
 - **Titre** : Tableau n° 5 :  exécution 2022 du programme 169
@@ -532,7 +523,6 @@ Les crédits du BOP DSNJ augmentent de 13,4 M€ par rapport à 2021 (30,8 M€ 
 - 8 M€ au titre de la JDC. Les modalités d’organisation de la JDC ont évolué au cours de l’année 2022. La JDC organisée en présentiel sur une demi-journée s’est poursuivie et au 1er septembre 2022, le retour à une JDC classique, qui se déroule sur une journée entière, a été retenu. Il en résulte une hausse sensible des dépenses des postes « alimentation » (+1,30 M€) et « transport des jeunes » (+5,61 M€). Par ailleurs, 2022 a été la première année d’application complète du nouveau barème de l’indemnité de déplacement. En effet, en 2021, la politique de conventionnement menée par la DSNJ a permis de contenir les effets budgétaires de la revalorisation (de 8 € à un forfait de 10 € ou 20 € selon la distance entre le domicile du jeune et le site où il effectue sa JDC10) ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - 5,2 M€ imputables aux activités du SMV.
 
@@ -575,7 +565,6 @@ Les dépenses de guichet poursuivent quant à elles leur baisse tendancielle en 
 [^11]: 11 Décret n°2022-1649 du 23 décembre 2022
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Ainsi, les principales évolutions prévues par la LFI 2023 concernent : la diminution de 53,7 M€ de la dotation des pensions militaires d’invalidité par rapport à la LFI 2022 en raison d’une diminution des effectifs pensionnés ; la diminution de 94,7 M€ des crédits dévolus aux retraites du combattant afin de prendre en compte l’attrition naturelle des effectifs bénéficiaires et le décalage d’un mois de versement des retraites lié à un ajustement technique qui provoque une économie non reconductible de 45,5 M€ ; l’abondement à hauteur de 2 M€ des SCSP versés à l’INI (+ 0,7 M€), à l’ONAC-VG (+ 1,3 M€) et au CNCCL (+ 0,03 M€) afin de prendre en compte la revalorisation du point d’indice de la fonction publique.
 
@@ -600,7 +589,6 @@ Les dépenses fiscales concernent principalement le programme 169. Pour autant, 
 Source : Cour des comptes
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Par ailleurs, comme il avait été signalé dans la note d’analyse de l’exécution budgétaire 2021 de la mission « Anciens combattants, mémoire et liens avec la Nation », la dépense fiscale n° 120 143 relative à l’exonération d’impôt sur le revenu des indemnités versées aux victimes des essais nucléaires français est depuis le 1er janvier 2022 rattachée au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du gouvernement » placée sous le contrôle du Premier ministre.
 
@@ -658,7 +646,6 @@ La mise en œuvre des dispositifs de la mission « Anciens combattants, mémoire
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Pour 2022, le montant total des subventions pour charges de service public qui leur a été alloué s’élève à 71.8 M€, en très légère hausse (+1,86 M€) par rapport à 2021.
 
@@ -694,7 +681,6 @@ Sur la même période, le fonds de roulement de l’Office connaît une progress
 ## Annexes
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t156 pages=34 -->
 - **Titre** : Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2020

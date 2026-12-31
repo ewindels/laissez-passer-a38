@@ -72,7 +72,6 @@ errata: []
 #### 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission interministérielle
 
@@ -91,7 +90,6 @@ errata: []
 ## Programme 143 - Enseignement technique agricole
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 3 -->
 
 #### Sommaire
 
@@ -120,7 +118,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -143,7 +140,6 @@ Les six programmes qui composent la mission ne sont pas articulés avec les obje
 [^1]: 1 Il s’agit des établissements du ministère chargé des affaires sociales, des quatre lycées de la défense, des établissements scolaires sous tutelle du ministère de la justice (principalement les écoles de la Légion d’honneur), des 12 lycées de la mer et du réseau des établissements à programmes français à l’étranger, composé de plus de 430 établissements en gestion directe ou conventionnés.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 5 -->
 
 La mission représente, au sein de la loi de finances initiale pour 2011, 21,4 % des crédits de paiement du budget général (hors mission remboursements et dégrèvements) et 50 % des emplois autorisés2. Elle se caractérise par la prépondérance des dépenses de personnel (93,7 % du total). Les dépenses hors personnel étant pour l’essentiel des dépenses obligatoires et inéluctables (bourses d’enseignement par exemple), les marges de manœuvre sont donc réduites, non tant en valeur absolue qu’en pourcentage du volume total des crédits.
 
@@ -160,7 +156,6 @@ L’exécution budgétaire des programmes de la MIES a été caractérisée par 
 [^2]: 2 Hors mission remboursements et dégrèvements.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Sur le titre 2, le pilotage des besoins en fin d’exercice a été plus délicat. Des besoins apparus en cours de gestion ont nécessité des ouvertures de crédits par décret d’avance (décret n°2012-1333 du 30 novembre 2012), en raison notamment d’un calibrage insuffisant des crédits prévus pour la garantie individuelle de pouvoir d’achat et d’économies moindres sur les retenues sur salaires pour grève ou jours de carence. Ces ouvertures de crédits supplémentaires à hauteur de 161,58 M€ n’ont cependant pas été intégralement utilisés. Ainsi le décret n°2012-1411 du 18 décembre 2012 a annulé 60,56 M€ en AE et CP sur les programmes 141, 230 et 214. A l’inverse, le programme 140 a dû, en plus des 134 M€ de crédit ouverts par le décret d’avance, bénéficier d’un virement de 24,5 M€ en AE et CP, en provenance des programmes 214 et 230.
 
@@ -175,12 +170,10 @@ Recommandation n°4 : mettre les emplois d’assistants d’éducation sous plaf
 Recommandation n°6 : réduire le nombre d’objectifs et assurer une bonne adéquation entre objectifs retenus dans les PAP et objectifs assignés au service public de l’éducation par le législateur ; réduire le nombre d’indicateurs pour chaque objectif, en mettant en place des indicateurs pertinents permettant de rendre compte de l’adéquation entre 3 Extrait de la réponse du MEN au questionnaire n°1, question 12 sur la programmation et l’exécution budgétaire.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 7 -->
 
 allocation des moyens et performance, afin d’assurer un pilotage stratégique effectif du service public de l’éducation.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Introduction et présentation de la mission
 
@@ -193,7 +186,6 @@ La mission interministérielle Enseignement scolaire (MIES) est composée de six
 Le tableau ci-dessous offre une vue synthétique des moyens alloués à la mission Enseignement scolaire.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 9 -->
 
 Tableau 1 : plafonds de crédits et d’emplois de la MIES
 
@@ -223,7 +215,6 @@ Les deux principales difficultés reposent sur la segmentation entre premier et 
 [^4]: 4 Cf article 69 de la loi n°2011-1977 du 28 décembre 2011 de finances pour 2012
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Rappel sur les problèmes posés par le découpage actuel des
 
@@ -236,7 +227,6 @@ L’existence séparée d’un programme Enseignement agricole n’a d’autre j
 Le ministère de l’éducation nationale estime que le regroupement des programmes budgétaires relatifs à l’enseignement public et à l’enseignement privé sous contrat compliquerait l’analyse et la comparaison des coûts. Pourtant, en sens inverse, la juxtaposition actuelle de ces programmes ne permet nullement de comparer les coûts de ces deux types d’enseignement, puisque l’enseignement public distingue deux programmes correspondant respectivement au premier et au second degré, alors que ces deux degrés sont agrégés dans un seul programme pour l’enseignement privé. En outre, l’enseignement privé agricole n’est pas inclus dans le programme 139 - Enseignement privé rattaché au ministère de l’éducation nationale, mais dans le programme 143 - Enseignement agricole qui dépend du  ministère de l’agriculture. Enfin, au sein du ministère de l’éducation nationale, les comparaisons entre les deux types d’enseignement ont été longtemps limitées par l’utilisation d’indicateurs globaux, fusionnant les champs public et privé : ainsi, par exemple, la cible fixée pour le taux d’accès au baccalauréat en 2010 est de 65 %, sans que les contributions respectives du privé et du public soient définies. Une évolution récente a toutefois permis en 2010 qu’à l’occasion de la publication du rapport annuel de performances pour 2009 et du projet annuel de performances pour 2011, quatre indicateurs soient renseignés spécifiquement pour l’enseignement privé5. Dans le PAP 2012 le total atteint onze indicateurs sur vingt-cinq renseignés spécifiquement. En revanche, les indicateurs de l’enseignement agricole ne permettent pas encore des comparaisons entre enseignement public et enseignement privé : trois d’entre eux ne distinguent pas les résultats du public et du privé, et trois autres ne sont calculés que pour l’enseignement public.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 11 -->
 
 Le programme 230 - Vie de l’élève  a été créé en 2005 à la demande du Parlement pour diminuer le poids du programme 141 « enseignement du second degré  public». Ces deux programmes sont donc séparés, alors qu’ils abondent tous deux les moyens des établissements publics locaux d’enseignement (EPLE), qu’il s’agisse des collèges ou des lycées.
 
@@ -249,7 +239,6 @@ En outre, le déséquilibre entre les programmes relevant du ministère de l’�
 [^5]: 5 Il s’agit des indicateurs relatifs à la maîtrise des compétences du socle commun en fin de CE1 et en partie en fin de 3ème , à la proportion d’élèves issus de PCS défavorisées parmi les élèves de classes préparatoires aux grandes écoles (CPGE) et à la proportion d’élèves venant du privé et entrant en 6ème avec au moins un an de retard.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t221 pages=12 -->
 - **Titre** : Le schéma ci-dessous donne une vue synoptique des responsables de programme et des montants en jeu :
@@ -304,7 +293,6 @@ agricole (1,30 Mds e)
 Ainsi que l’ont relevé à maintes reprises les notes d’exécution budgétaire antérieures, et en particulier la NEB 2011 (page 13) : « l’absence de responsable désigné pour la mission, l’existence de plafonds d’emplois au seul niveau ministériel et l’absence d’approche commune à l’éducation nationale et au ministère chargé de l’agriculture du projet annuel de performances illustrent les limites du caractère interministériel de la mission. Des efforts de rapprochement ont été faits en 2011, mais sont encore limités (signature d’une convention entre les deux ministères le 8 septembre 2011 pour organiser notamment des réunions régulières entre les échelons déconcentrés, développement de l’utilisation de locaux communs pour des formations dispensées par les deux ministères). Des domaines importants de la gestion, où des gains d’efficience sont possibles, restent pour l’instant exclus de ce rapprochement : ainsi, les concours de recrutement des enseignants restent séparés entre ces deux filières, même pour les matières générales (français et mathématique par exemple). La gestion des remplacements des enseignants absents n’est pas non plus coordonnée sur le terrain, ce qui entraîne une inefficience quand, par exemple, des titulaires sur zone de remplacement sont inemployés dans un rectorat alors que l’enseignement agricole recrute simultanément des contractuels dans la même discipline pour faire face à ses besoins. »
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 13 -->
 
 Face à ces constats, la Cour souhaite que le ministère de l’éducation nationale rende compte des initiatives qu’il a prises pour assurer le pilotage de la mission interministérielle enseignement scolaire, afin de garantir un niveau de coordination satisfaisant des actions concourant à la politique éducative menées par les deux ministères.
 
@@ -315,7 +303,6 @@ Recommandation n°1 : mettre en cohérence les programmes de la mission avec les
 Recommandation n°2 : désigner un chef de file unique pour la mission interministérielle ; le ministère de l’éducation nationale et le ministère chargé de l’agriculture doivent systématiser leurs travaux communs dans tous les champs de la gestion.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -357,7 +344,6 @@ Au titre de la gestion 2012, les autorisations d’engagement comme les crédits
 Il convient de noter l’annulation de 261 M€ sur la programme 143 résultant de la décision de passage du calendrier
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 15 -->
 
 « année scolaire » au calendrier « année civile » au 1er janvier 2013. Le besoin en AE ne couvre que l’année 2012, et non l’intégralité de l’année scolaire 2012-2013.
 
@@ -394,7 +380,6 @@ Les dépenses des cinq programmes ont augmenté de 0,26 % en AE et de 1,05 % en 
 La hausse des dépenses en CP sur le programme 230-Vie de l’élève s’explique par la progression des dépenses d’intervention.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### B - La programmation des crédits
 
@@ -421,7 +406,6 @@ a) La soutenabilité budgétaire appréciée par le CBCM
 Le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique a repris et complété, dans la section consacrée aux contrôleurs budgétaires, les termes du 6 Cette suppression fait suite à la circulaire DF-MGFE-11-3124 du 21 octobre 2011 relative à la programmation budgétaire par activité, qui enjoignait aux ministères d’établir un lien univoque entre les activités et les actions ou sous-actions et préconisait pour ce faire la suppression de sous-actions et la création concomitante d’activités. Une activité a été créée pour chacun des cinq opérateurs (CEREQ, ONISEP, CNED, CNDP et CIEP) au lieu et place des sous-actions afférentes.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 17 -->
 
 décret du 27 janvier 2005 relatif au contrôle financier au sein des administrations de l’Etat. Il a globalement réaffirmé le rôle des contrôleurs en matière de programmation et de suivi de l’exécution budgétaire et a, en particulier, inscrit, en son article 987, l’obligation de soumettre des comptes rendus de gestion au CBCM.
 
@@ -434,7 +418,6 @@ En ce qui concerne la soutenabilité de la gestion 2012, dans sa note n°DCB0032
 Si la validation de la programmation budgétaire initiale et du document prévisionnel de gestion ministériel n’a pas donné lieu à des difficultés majeures, la procédure de suivi de l’exécution budgétaire pour 2012 fait l’objet d’un constat sévère de la part du CBCM. Dans sa note adressée au Secrétaire général du ministère le 7 « L’ordonnateur adresse au contrôleur budgétaire des comptes rendus de gestion et une prévision d’exécution des crédits et des emplois selon une périodicité fixée par l’arrêté mentionné à l’article 105 ». La circulaire du Premier ministre n°5513/SG du 22 février 2011 relative au «renforcement du pilotage et du contrôle de la masse salariale et des emplois de l’État » prévoyait déjà la production au CBCM d’états de suivi de la consommation des emplois et crédits de titre 2.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 13 novembre 20128, ce dernier relève que seuls les documents nécessitant un visa (PBI et DPGM) ont été adressés à ses services dans un temps utile pour leur exploitation, tandis que l’envoi des comptes rendus de gestion (CRG) a été systématiquement tardif. Ainsi, les CRG arrêtés à fin avril ont été transmis aux services du CBCM les 14 juin (pour le hors titre 2) et le 26 juin (pour le titre 2), alors qu’il étaient attendus pour le 15 mai. Les CRG arrêtés à fin août, qui étaient attendus pour le 15 septembre, ont, quant à eux, donné lieu à des transmissions d’informations partielles le 19 septembre (pour les effectifs) et le 4 octobre pour la masse salariale et le hors titre 2. Le compte rendu de gestion officiel et complet n’a été transmis au CBCM que le 5 novembre, alors que les réunions de fin de gestion programmées à la direction du budget avaient eu lieu entre le 1er et le 4 octobre.
 
@@ -449,7 +432,6 @@ En ce qui concerne la comptabilisation des engagements de l’État au titre des
 [^8]: 8 Note n°CBCM00917 du 13 novembre 2012 : Bilan de la procédure de suivi de l’exécution budgétaire du MEN et du MESR en 2012.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 19 -->
 
 S’agissant des conventions pluriannuelles d’objectifs (CPO), la circulaire du Premier ministre du 18 janvier 20109 prévoyait que l’engagement pluriannuel ferme de l’État à l’égard des associations partenaires devait être couvert en AE dès l’année 2011, à hauteur de 75 % du montant global des CPO 2011-2013, soit 113,3 M€. Le solde de 25 % devra éventuellement  être versé en 2013. Par conséquent, la budgétisation de ce poste de dépense en 2012 a été nettement plus élevée en CP (55,4 M€) qu’en AE (2,7 M€).
 
@@ -466,7 +448,6 @@ En application de l’article 51 de la LOLF, la circulaire 1BE-11-3146 du 2 déc
 Cette circulaire prévoyait également la constitution d’une réserve de précaution au titre de la mise en œuvre du « fonds État 9 Circulaire du Premier ministre du 18 janvier 2010 relative aux relations entre les pouvoirs publics et les associations : conventions d’objectifs et simplification des démarches relatives aux procédures d’agrément. 10 Circulaire 1BE-10-3098 du 2 décembre 2011 relative à la mise en œuvre des mesures visant à assurer le respect en gestion du plafond de dépenses global de la loi de finances initiale pour 2012.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 exemplaire »11 ainsi qu’une mise en réserve spécifique portant sur les crédits de hors titre 2 au titre de l’insertion des personnes handicapées dans la fonction publique12.
 
@@ -491,7 +472,6 @@ versées aux établissements publics nationaux consacrée à la rémunération d
 [^11]: 11 La constitution du « fonds État exemplaire » a été fixée par la circulaire n°5451/SG du 11 mars 2010 du Premier ministre. Ce fonds consiste en pratique à geler 100 M€ (soit environ 1 % du budget des achats courants de l’État), puis à redistribuer ces sommes en fonction des performances environnementales atteintes l’année antérieure par chaque ministère. La contribution de chaque ministère est calculée par la direction du budget au prorata des achats courant effectués en 2009. 12 Le gel de crédits complémentaires au titre de l’insertion des personnes handicapées dans la fonction publique a été fixé par la circulaire n°5507/SG du 27 décembre 2010. Le montant de ce gel s’élève au total à 24,6 M€ pour 2012 et a été déterminé pour chaque ministère en fonction de l’objectif annuel de recrutement assigné dans le plan pluriannuel 2010-2012 de recrutement de personnes handicapées.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 21 -->
 
 <!-- tableau id=p021-t193 pages=21 -->
 - **Titre** : Tableau n°4 : mise en réserve des crédits pour 2012
@@ -526,7 +506,6 @@ Au vu des recrutements réalisés par le ministère, la direction du budget a d�
 Concernant les dépenses du programme 143, la mise en réserve des crédits pour le titre 2 a été de 0,5 %. Hors titre 2, le taux pivot de 6 % de gel, prévu par la circulaire 1BE-11-3146 du 2 décembre 2011 de la direction du budget, a été appliqué à toutes les sous-actions du programme 143 à l’exception des dotations relatives aux assistants d’éducation et au CAS pensions des emplois gagés des CFA/CFPPA qui ont bénéficié de l’application du taux de gel de 0,5 % applicable aux dépenses de personnel.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La totalité de la mise en réserve en CP a été levée (hors fonds Etat exemplaire) suite aux tamponnés n°13 du 9 novembre 2012 relatif au gel handicap (0,32 M€) et n°36 du 23 novembre 2012 (26,4 M€).
 
@@ -558,7 +537,6 @@ Les lois de finances rectificatives des 14 mars, 16 août et 29 décembre 2012 o
 La deuxième loi de finances rectificative de l’année a ouvert un total de 88,70 M€ au titre des mesures d’urgence prises pour la rentrée scolaire 2012.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 23 -->
 
 c) Mouvements administratifs en gestion
 
@@ -573,7 +551,6 @@ Le décret n°2012-1356 du 4 décembre 2012 portant transfert de 16 M€ du prog
 Les mouvements de fongibilité asymétrique se sont élevés à 15,58 M€ pour la gestion 2012. Le tableau ci-dessous en fournit le détail :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t212 pages=24 -->
 - **Titre** : Tableau n°6 : mouvements de fongibilité asymétrique réalisés en 2012
@@ -604,7 +581,6 @@ Les autres mesures de fongibilité réalisées par le ministère de l’éducati
 [^13]: 13 La note n°2BPSS-07-2336 du 31 août 2007 relative à la mise en œuvre de la fongibilité asymétrique pour la gestion 2007 précise que : « La fongibilité asymétrique ne constitue pas un mode normal d’affectation des crédits. Elle ne peut intervenir qu’au terme de l’analyse de l’exécution passée et d’une nouvelle prévision d’exécution pour les mois restant de l’exercice ».
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 25 -->
 
 #### 4 - Les opérations de fin de gestion
 
@@ -683,7 +659,6 @@ En 2012, aucune mesure de correction technique n’est intervenue. L’évolutio
 Ces ajustements conduisent à une réduction du plafond de -1,6 % par rapport au plafond 2011, réparties de manière homothétique entre les différents programmes, avec une baisse d’environ 1,1 %, à deux exceptions notables près : le programme 140 Enseignement scolaire public du premier degré qui est deux fois plus sollicité (-2,5 %) et le programme 230 Vie de l’élève  qui ne l’est pas du tout. Ces différences d’ajustement sont dues pour l’essentiel à une différence de traitement dans la définition du schéma d’emplois qui s’est fait clairement au détriment du 1er degré public et au bénéfice du programme Vie de l’élève.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t246 pages=28 -->
 - **Titre** : Tableau n°9 : schéma d’emplois pour la MIES en LFI 2012
@@ -706,7 +681,6 @@ L’examen plus approfondi du schéma d’emplois pour 2012 montre en effet que 
 Selon les explications données par le ministère, ces différences résultent en partie des discussions techniques entre les recteurs et les services centraux du ministère, au moment de la recherche des marges de manœuvre permettant de mettre en œuvre la règle du non remplacement d’un départ sur deux : le 1er degré présentait des marges de manœuvre (des « leviers d’efficience ») que n’offrait pas le second degré. Ces marges de manœuvre portaient en particulier sur les postes de remplaçants et les postes RASED, dont le nombre a été fortement réduit. Quant au traitement particulier réservé à l’enseignement privé sous contrat, aucune explication d’ordre technique ne semble pouvoir expliquer le niveau plus faible des taux de non remplacement observés.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 29 -->
 
 #### 2 - Le plafond d’emplois révisé après la LFR 2012-2
 
@@ -729,7 +703,6 @@ D’après l’avis présenté au nom de la commission des affaires culturelles 
 [^14]: 14 Avis n°78 présenté par Mme Martine Faure au nom de la commission des affaires culturelles et de l’éducation, enregistré au bureau de l’Assemblée nationale le 11 juillet 2012.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - couvrir des actions diverses (24,5 emplois).
 
@@ -760,7 +733,6 @@ Pour les postes de professeurs des écoles, les dispositions relatives au recrut
 [^15]: 15 L’article 8 du décret prévoit seulement que « Le jury peut établir une liste complémentaire de candidats. Le nombre de postes qui peuvent être pourvus par la nomination de candidats inscrits sur la liste complémentaire ne peut excéder 300 % des postes offerts au concours externe ou au concours externe spécial. »
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 31 -->
 
 S’agissant de la mise en œuvre de ces mesures, le ministère précise néanmoins que :
 
@@ -775,7 +747,6 @@ Les dispositions adoptées dans la loi de finances rectificative en août s’in
 [^16]: 16 Projet de loi d’orientation et de programmation pour la refondation de l’école de la République, n° 653, déposé le 23 janvier 2013 enregistré à l’assemblée nationale le 23 janvier 2013 (alinéas 35 à 51).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t221 pages=32 -->
 - **Titre** : Tableau n°11 : tableau de répartition des créations d’emplois proposées dans le cadre du projet de loi d’orientation et de programmation pour la refondation de l’école de la République
@@ -804,7 +775,6 @@ Le schéma d’emploi du ministère devra donc prévoir, pour chaque exercice de
 Pour tenir l’objectif de 54 000 créations de poste en cinq ans, le ministère devra donc pourvoir plus de 10 000 emplois par an en moyenne sur la période, tout en assurant le remplacement des agents le quittant. Si les sorties se maintiennent au niveau constatées en 2012 et 2013, le ministère devra donc pourvoir plus de 40 000 postes chaque année. Ceci pourrait poser des difficultés tant de vivier de recrutement que de soutenabilité du budget triennal (cf. partie III-C).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 33 -->
 
 <!-- tableau id=p033-t191 pages=33 -->
 - **Titre** : Tableau n°12 : Schéma d’emplois pour la MIES, LFI 2013
@@ -829,7 +799,6 @@ a) L’exécution du plafond d’emploi constaté en 2012
 En 2012, le schéma d’emplois a été sous-réalisé à hauteur de -752  EPTPT. En effet, pour un objectif de réduction de -9 904 ETPT prévu après modification du plafond en LFR, la réduction effective a été de -8 926 ETPT.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t197 pages=34 -->
 - **Titre** : Tableau n° 13 : exécution du schéma d’emplois
@@ -874,7 +843,6 @@ b) Les principales difficultés de prévision et d’ajustement
 La principale difficulté, qui affecte à la fois l’exécution du schéma d’emplois, et celle du plafond d’emplois et de la masse salariale, est la prévision des départs en retraite. Ainsi, en 2012, sur une prévision de 28 220 départs en retraite, l’exécution n’a atteint que 21 793 départs effectifs, soit un écart par rapport à la prévision de -6 427(- 23 % par rapport à la prévision).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 35 -->
 
 <!-- tableau id=p035-t197 pages=35 -->
 - **Titre** : Tableau n°14 : exécution de la prévision des départs en retraite
@@ -901,7 +869,6 @@ c) Le sens et la portée de l’autorisation parlementaire
 [^17]: 17 Le taux de rendement brut des concours se définit comme le rapport entre le nombre de lauréat et le nombre de places ouvertes au concours. Le taux de rendement net est le rapport entre le nombre de lauréat effectivement et réellement affectés dans les classes à la rentrée et le nombre de places offertes au concours.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En matière de définition des plafonds d’emplois, les articles 7, 9 et 34 de la LOLF disposent que l’autorisation parlementaire porte sur les seuls plafonds, adoptés par ministère. Pour améliorer la compréhension de l’évolution de ces plafonds, les projets annuels de performances et les rapports annuels de performances présentent également le schéma d’emplois, c'est-à-dire l’évolution des entrées et des sorties de personnels, flux qui permettent d’ajuster le stock et de respecter le plafond adopté par la représentation nationale. Cette information est donc fondamentale car c’est bien la gestion de ces flux qui permet d’atteindre l’objectif, le plafond d’emplois résultant pour l’année N+1 de l’ajustement des entrées et des sorties sur le plafond d’emplois de l’année N.
 
@@ -914,7 +881,6 @@ Le ministère précise néanmoins que « si la réalisation du schéma constaté
 Par définition, l’autorisation parlementaire sur les plafonds d’emplois intervient après la définition du format des concours. Les entrées sont formatées par le processus décrit ci-dessus, et les sorties peuvent être considérées comme un déterminant exogène pouvant faire l’objet d’une prévision. La capacité de la représentation nationale à infléchir de manière significative ces données est donc faible, ce qui relativise la portée de l’autorisation parlementaire sur le plafond d’emplois de ce ministère. Ce constat devrait conduire le ministère à envisager une politique d’ouverture de places au concours plus prudente et à systématiser la pratique observée en 2011 qui permet d’ajuster en N+2 les aléas de la prévision relative à l’année N sur les sorties, constatée a posteriori : le calibrage des places ouvertes au concours devraient ainsi tenir compte des besoins liés au sorties prévisionnelles de l’année, mais aussi des éventuels surnombres générés par la réalisation du schéma d’emplois en N-2.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 37 -->
 
 #### 4 - La masse salariale
 
@@ -947,7 +913,6 @@ Les crédits de la MIES ouverts en titre 2 hors programme 143 ont représenté 5
 La fiabilité de la prévision budgétaire en matière de crédits du titre 2 est très bonne. Le niveau des ajustements de crédits réalisés en cours d’année en lois de finances rectificatives et par des mouvements de gestion est de 62,5 M€, soit à peine 0,1 % du total des crédits du titre 2. L’exécution du budget est néanmoins réalisée à hauteur de 99,97 %, avec une marge de manœuvre de 14,9 M€ sur les 57,95 Md€ de crédits ouverts.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Parmi les mouvements de gestion en cours d’année, il faut noter l’ouverture de 161,6 M€ par décret d’avance n°2012-1333 du 30 novembre 2012, intégralement en titre 2. Ces ouvertures de crédits étaient justifiés par les besoins liés à la garantie individuelle de pouvoir d’achat (GIPA), à des écarts constatés par rapport aux hypothèses retenues en LFI, en particulier pour les retenues sur salaire (grèves et jours de carence) pour un montant de 60 M€.
 
@@ -986,7 +951,6 @@ En 2012 le CAS pensions a représenté 29 % de l’ensemble des crédits du titr
 [^18]: 18 Réponse de la DAF du MEN, questionnaire n°1, question n° 12.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 39 -->
 
 <!-- tableau id=p039-t197 pages=39 -->
 - **Titre** : Tableau n°17 : exécution des crédits CAS pension, en M€
@@ -1012,7 +976,6 @@ L’une des principales difficultés de prévision résiduelles est celle qui co
 [^19]: 19 Le GVT (glissement vieillesse technicité) positif peut être défini comme l’augmentation de la masse salariale résultant des augmentations individuelles de rémunération liées au déroulement de carrière, avancements de grades, promotions, accès aux grades supérieurs par concours interne. Le GVT négatif est défini comme la diminution de la masse salariale résultant de l’effet combiné des départs des agents (notamment à la retraite) et de leur remplacement par des agents dont le traitement est inférieur (ou leur non remplacement). On parle aussi d’effet de Noria. Le GVT solde est le différentiel entre les deux.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t203 pages=40 -->
 - **Titre** : Tableau n°18 : mesure du glissement vieillesse technicité sur les programmes 139, 140 et 141, écart prévision et réalisation
@@ -1036,7 +999,6 @@ Face à cette difficulté, un groupe de travail a été constitué, associant po
 La prévision des sorties est un enjeu essentiel pour le ministère, car elle lui permet de définir le nombre des entrées et de se mettre en mesure de respecter l’objectif qui lui est assigné en matière de schéma d’emplois, en l’occurrence depuis 2012 le remplacement des agents quittant le ministère. Une erreur de prévision et une sous-réalisation entraînent mécaniquement un risque de dépassement du schéma d’emplois, et donc un risque de dépassement du plafond. Par ailleurs, la qualité de la prévision est également un élément important qui permet de fiabiliser la prévision du GVT négatif, donc du GVT solde. Une erreur de prévision peut là encore entraîner un GVT solde supérieur à la prévision, et donc une insuffisance de crédits justifiant un ajustement en cours d’année. C’est manifestement ce qui s’est produit en 2012 sur le  programme 140, qui a justifié à lui seul une grande partie des ajustements opérés par le décret d’avance, puisque les 134 M€ prévu par ce décret ont été complétés par un virement de 24,5 M€ (décret n° 2012-1375 du 10 décembre 2012)20.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 41 -->
 
 c) L’impact des mesures adoptées en LFR 2
 
@@ -1080,7 +1042,6 @@ Le CBCM signale, depuis plusieurs exercices, au titre des risques financiers li�
 L’inversion de tendance en matière de recrutement de personnels à partir du milieu de l’année 2012 devrait donc conduire naturellement à une réduction du nombre d’heures supplémentaires et de contractuels. Cet 20 Techniquement, le fait que sur l’ensemble des programmes de la mission, le niveau de crédits non utilisé ait atteint 75 M€ avant que le transfert de 60,45 M€ opéré par le décret n’intervienne permet de dire que sur les 156 M€ du décret d’avance, seuls 80 M€ semblent avoir été absolument nécessaires, les besoins bien réels du programme 140 pouvant être couverts par des virements provenant des autres programmes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 effet d’éviction au moins partiel aura néanmoins un coût certain pour le ministère et devrait exercer une pression à la hausse sur l’évolution de la masse salariale. En effet, l’heure de service sur les ORS (obligations réglementaires de service) a un coût supérieur à une heure prise en charge en heure supplémentaire. Le ministère évalue ce différentiel à un facteur 1,7.
 
@@ -1097,7 +1058,6 @@ Les dépenses d’immobilier, qui représentent le premier poste budgétaire, fo
 En revanche, certaines dépenses (frais de changement de résidence, frais de déplacement) restent incompressibles.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 43 -->
 
 ### C - Les dépenses d’intervention (titre 6)
 
@@ -1125,7 +1085,6 @@ Les dépenses d’intervention du ministère de l’éducation nationale sont fo
 Les dépenses liées aux bourses et au forfait d’externat sont des dépenses dites de guichet. Elles ne dépendent pas du ministère, et sont dues dès lors que des bénéficiaires répondant aux conditions fixées par la réglementation en font la demande. Leur montant évolue par ailleurs en vertu de règles d’indexation qui s’imposent également au ministère. Le niveau de rigidité de ce type de dépenses est donc très fort et les marges de manœuvre pour les réduire faibles : elles dépendent de l’éventuelle modification des paramètres législatifs ou réglementaires qui régissent leur niveau et les conditions d’ouverture de droits.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les subventions versées aux établissements pour la rémunération des personnels de l’assistance éducative et des contrats aidés sont considérées comme des dotations réglementées. Elles ne sont donc pas censées être concernées par les objectifs de réduction des dépenses. En revanche, elles couvrent des dépenses de rémunération des personnels qui sont payées par la puissance publique pour concourir aux missions du service public de l’éducation. Pour l’exercice 2012, d’après les données communiquées par le ministère, 1 363,08 M€ ont permis de rémunérer 52 837 ETPT dont 48 396 assistants d’éducation, 2 465 auxiliaires de vie scolaire, et 1 976 auxiliaires de vie scolaire mutualisés ; 155 M€ ont permis de rémunérer 37 000 contrats uniques d’insertion en moyenne.
 
@@ -1142,7 +1101,6 @@ Recommandation n°4 : mettre les emplois d’assistants d’éducation sous un p
 Outre cette problématique de mise sous plafond d’emplois, l’analyse détaillée des catégories de dépenses du titre 6 en fonction de leur degré de rigidité révèle que sur 2 957 M€ de dépenses se rapportant à différents dispositifs gérés par le ministère de l’éducation nationale, seuls 5,6 % ressortent de la catégorie des dépenses discrétionnaires. A périmètre constant, c'est-à-dire hors subventions aux associations versées à partir du programme 214, non renseigné pour 2012, ces dépenses discrétionnaires ont diminué de -18,6 % entre 2010 et 2011. Parmi ces dépenses, le poste budgétaire le plus important est constitué des dépenses versées aux EPLE pour le financement des dépenses pédagogiques, en particulier l’acquisition de manuels scolaires (75,95 M€ en 2012, contre 85,38 M€ en 2010, soit une diminution de 11 % en deux exercices).
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 45 -->
 
 <!-- tableau id=p045-t306 pages=45 -->
 - **Titre** : Tableau n°21 : degré de rigidité des dépenses d’intervention
@@ -1167,7 +1125,6 @@ Concernant le programme 143, les dépenses d’intervention représentent 36 % d
 Les crédits consommés sur les lignes 143-41 et 143-14 incluent le financement des mesures en faveur des élèves handicapés qui résultent des dispositions de la loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Compte tenu du caractère obligatoire de cette dépense, elle devient prioritaire dans la ligne 143-41 (fonds social lycéen) et la part des dépenses incluses dans la ligne 143-14 affectées aux auxiliaires de vie scolaire a atteint 3,4 M€ en 2012, alors qu’elle n’était que de 0,61 M€ en 2008.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Le chiffrage prévisionnel des dépenses d’intervention n’appelle pas de remarque particulière : il est fondé sur les obligations règlementaires et contractuelles de l’Etat et, en plus, pour les dépenses de guichet (bourses sur critères sociaux et fonds social lycéen) sur les effectifs de l’année scolaire N-1 auxquels sont appliqués des coefficients d’évolution estimés. Le responsable du programme ne disposant d’aucun levier d’action sur l’évolution de ces facteurs, des différences modérées constatées entre prévision et réalisation ne remettent pas en cause la sincérité de la programmation ou la qualité des prévisions. Il n’en demeure pas moins que l’exécution budgétaire a donné lieu à des reports de charges qui n’ont pu être compensés, compte tenu de la faible élasticité des dépenses, par la levée totale de la réserve de précaution. Après dégel, le report de charges devrait s’élever à 1,7 M€ en CP fin 2012, exclusivement au titre de l’enseignement technique privé du rythme approprié.
 
@@ -1178,7 +1135,6 @@ Seul le programme 214- Soutien de la politique de l’éducation nationale- port
 Les grands projets structurants sont pour l’essentiel des projets informatiques (refonte du système d’information des ressources humaines de l’éducation nationale (SIRHEN) et des projets immobiliers avec les constructions scolaires outre-mer, la construction du rectorat de Toulouse, le regroupement de services académiques déconcentrés dans les académies de Nancy-Metz d’une part et de Martinique d’autre part .
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 47 -->
 
 ### E - Les dépenses fiscales
 
@@ -1204,7 +1160,6 @@ Cinq dépenses fiscales sont rattachées à titre principal ou subsidiaire aux p
 Au total, les dépenses fiscales rattachées à titre principal à la mission Enseignement scolaire représentent 270 M€ soit 0,44 % des crédits ouverts en LFI.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ### F - Les opérateurs
 
@@ -1232,7 +1187,6 @@ En ce qui concerne la maîtrise des dépenses de fonctionnement des opérateurs,
 En matière d’emploi, l’application de la règle du non remplacement d’un fonctionnaire partant à la retraite sur deux a conduit à la suppression de 35 emplois répartis comme suit : -1 pour le CEREQ, - 1 pour le CIEP, -14 pour le CNED, -6 pour l’ONISEP, -13 pour le SCEREN. Le plafond d’emplois alloué aux opérateurs a été respecté avec une consommation de 4 124 ETP pour un plafond fixé à 4 479 ETP en LFI. Cet écart de 355 emplois résulte, selon le MEN, d’une démarche volontariste des opérateurs qui ont gelé des emplois afin de maîtriser leur masse salariale. La baisse des effectifs sous plafond d’emplois n’a pas été compensée par une hausse des effectifs hors plafond, puisque 189 ETP hors plafond ont été consommés en 2012 contre 198 en 2011.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 49 -->
 
 #### 2 - Le rôle des opérateurs dans la stratégie de performance
 
@@ -1255,7 +1209,6 @@ Recommandation n° 5 : mettre en place des contrats d’objectifs et de performa
 L’instruction n’a pas révélé d’irrégularité dans l’exécution budgétaire pour l’exercice 2012.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ### B - La démarche de performance
 
@@ -1284,7 +1237,6 @@ Le nombre d’indicateurs de la mission continue de diminuer, passant de 98 à 9
 [^21]: 21 Dix indicateurs du PAP 2011 ont été supprimés en 2012 (140-3.1, « Proportion d’enseignants inspectés au cours des cinq dernières année », 140-3.4 « Taux de rendement de remplacement », 140-4.3 « Proportion d’écoles de une à trois classes », 141-3.2 « Impact des actions d’insertion des jeunes de plus de 16 ans (MGI) » ; 141-6.1 « Proportion d’enseignants inspectés au cours des cinq dernières années » ; 141-6.3 « Taux de rendement du remplacement » ; 141-7.4 « Pourcentage de collèges et de lycées professionnels à faibles effectifs (moins de 200 élèves) » ; 230-3.2 « Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement » ; 139-5.1, « Proportion d’enseignants inspectés au cours des cinq dernières année » ; 139-5.4 « Proportion d’écoles ayant d’une à trois classes » ; ) Il faut néanmoins noter que certains indicateurs n’ont pas été totalement supprimés : ils sont devenus sous-indicateurs d’un indicateur plus large (c’est le cas des indicateurs 140-4.3 et 141-6.3). Cinq nouveaux indicateurs ont par ailleurs été ajoutés : le 141-1.4 « Proportion de jeunes âgés de18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni étude, ni formation », 141-6.2 « Pourcentage de postes spécialisés
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 51 -->
 
 Aucune modification n’ayant affecté l’organisation du programme 143 en matière d’indicateurs de performance, les observations de la NEB 2011 peuvent être maintenues. Le dispositif assure en effet une large couverture des crédits de la mission, seuls les crédits relatifs aux bourses et à l’aide sociale, soit 6 % du total, n’étant pas couverts par des indicateurs. Par ailleurs, le niveau d’adéquation entre les objectifs définis pour le programme et les indicateurs associés est satisfaisant.
 
@@ -1299,7 +1251,6 @@ S’agissant de la définition des cibles, leur caractère flottant est confirm�
 (coordinateurs ULIS) occupés par des enseignants spécialisés ASH ou en cours de spécialisation » ; 141-1.13 « Proportion d’élèves entrant en 3e avec au moins un an de retard », le 139-2.7 « proportion de jeunes âgées de 18 ans à 24 an ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni étude ni formation » ; 139-2.13 « proportion d’élèves entrant en 3e avec au moins un an de retard ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t209 pages=52 -->
 - **Titre** : Tableau n°25 : évolution de la cible de l’indicateur relatif aux académies
@@ -1328,7 +1279,6 @@ La question de la définition des cibles est également posée pour les indicate
 [^22]: 22 PAP 2012, précisions méthodologiques sur l’indicateur 139-4.1, page 52. 23 L’indicateur P/E constitue le rapport entre le nombre de professeurs sur le nombre d’élèves, l’indicateur H/E représente le nombre d’enseignant pour 100 élèves.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 53 -->
 
 CM2 les compétences du palier 2 du socle, ainsi que les indicateurs 1.7 du programme 141 et 2.1 du programme 139 qui indiquent la proportion d’élèves maîtrisant en fin de 3e les compétences du socle commun devraient tous fixer des cibles à 100 %, en cohérence avec les objectifs assignés au système éducatif par le code de l’éducation. En réalité, les objectifs sont souvent ajustés à la prévision pour l’exercice concerné.
 
@@ -1345,7 +1295,6 @@ Recommandation n°7 : afin d’en garantir la représentativité, calculer les i
 Comme cela avait déjà été indiqué dans le cadre de la NEB 2011, et comme la Cour l’a à nouveau rappelé dans le référé sur l’égalité des chances et la répartition des moyens dans l’enseignement scolaire adressé au ministre de l’éducation nationale le 11 juillet 2012, l’allocation des moyens au sein du ministère ne tient pas suffisamment compte des objectifs des politiques publiques ni des résultats obtenus par rapport à ces objectifs. Elle ne prend pas en considération les besoins d’enseignement différenciés des élèves, les moyens alloués n’étant qu’imparfaitement et très indirectement reliés à la réussite ou aux difficultés réelles des élèves.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### C - La soutenabilité budgétaire
 
@@ -1370,7 +1319,6 @@ Ce plafond a été dépassé de 0,1 Md€ en LFI 2012, de 0,3 Md€ en crédits 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 55 -->
 
 #### 2 - La soutenabilité de la trajectoire au-delà de 2012
 
@@ -1401,7 +1349,6 @@ Les AE affectées non engagées représentaient 77,6 M€ fin 2011, et 100,3 M�
 D’après le ministère, les données extraites de Chorus ne permettent pas de distinguer les engagements juridiques effectués sur les AE affectées au cours des exercices antérieurs. Le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique a néanmoins précisé, à l’article 158 : que « si pendant une période de deux ans, aucune consommation d’autorisation d’engagement n’intervient au titre d’une opération d’investissement pour laquelle une décision d’affectation est intervenue, les autorisations d’engagement correspondantes ne sont pas reportées », disposition qui a entraîné l’annulation de 3,1 M€ en 2012.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 c) Analyse des déterminants et des facteurs de rigidité de la dépense
 
@@ -1431,7 +1378,6 @@ Cet impact a en partie été pris en compte dans le cadre de la loi de programma
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 57 -->
 
 Alors que dans la loi de programmation des finances publiques pour 2011-2014, le triennal 2011-2013 prévoyait en effet une évolution négative des crédits de la MIES hors CAS pension (-0,33 % en 2012 et -0,51 % en 2013), cette tendance a été inversée dans le triennal de la loi de programmation 2012-2017, qui a substitué une augmentation de 0,64 % en 2013 à la baisse programmée, et qui prévoit une augmentation de 0,9 % et 1,04 % des crédits hors CAS pension pour les exercices 2014 et 2015.
 
@@ -1452,7 +1398,6 @@ Recommandation n°2 : désigner un chef de file unique pour la mission intermini
 Recommandation n°3 : respecter la procédure de suivi de l’exécution budgétaire, procédure initiée par circulaire qui a été inscrite à l’article 98 du décret n°2012-1246 du 7 novembre 2012
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Recommandation n°4 : mettre les emplois d’assistants d’éducation sous un plafond spécifique à créer, ce que le nombre d’emplois concernés justifie pleinement.
 
@@ -1463,7 +1408,6 @@ Recommandation n°6 : réduire le nombre d’objectifs et assurer une bonne adé
 Recommandation n°7 : afin d’en garantir la représentativité, calculer les indicateurs 3.1 et 3.2 en intégrant les données correspondant à l’ensemble des élèves et des établissements, quel qu’en soit le statut, public comme privé.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 59 -->
 
 # Annexes
 

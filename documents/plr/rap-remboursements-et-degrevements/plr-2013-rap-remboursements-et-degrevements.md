@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -83,7 +82,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Remboursements et dégrèvements
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -122,7 +119,6 @@ En 2013, la cible de l'indicateur 1.1 « taux de réclamations contentieuses rel
 Par ailleurs, l'exécution 2013 s'est soldée pour ce programme par un niveau de remboursements et de dégrèvements supérieur de 6,6 % aux montants prévisionnels inscrits en LFI et inférieur de 2,0 % au montant révisé en LFR. L'écart observé entre l'exécution et la prévision de la LFI résulte notamment du dynamisme des remboursements relatifs à l'action 01 « taxe professionnelle et contribution économique territoriale ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Remboursements et dégrèvements 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -146,7 +142,6 @@ Par ailleurs, l'exécution 2013 s'est soldée pour ce programme par un niveau de
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -174,7 +169,6 @@ Par ailleurs, l'exécution 2013 s'est soldée pour ce programme par un niveau de
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Remboursements et dégrèvements 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -201,7 +195,6 @@ Par ailleurs, l'exécution 2013 s'est soldée pour ce programme par un niveau de
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 200 -->
 
 # Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs)
 
@@ -219,7 +212,6 @@ Par ailleurs, l'exécution 2013 s'est soldée pour ce programme par un niveau de
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -240,7 +232,6 @@ Le programme retrace les dépenses budgétaires résultant des règles fiscales 
 ### INDICATEUR 1.3 Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -287,7 +278,6 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 En raison de leur spécificité, les remboursements de crédit de TVA effectués au titre des 8e et 13e directives ne sont pas intégrés à l’indicateur. Il en est de même des remboursements forfaitaires agricoles.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois
 
@@ -312,7 +302,6 @@ INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable 
 À fin décembre 2013, la composante TVA de l'indicateur atteignait 89,67 %, c’est-à-dire quasiment le même niveau que celui constaté à fin décembre 2012 (88,79 %) et, partant, un niveau très supérieur à l'objectif précité de 80 %. Au cours de l’année 2013, la composante a connu une évolution en deux temps. Après avoir dépassé le seuil de 90 % sur la quasi-totalité de la période allant des mois de janvier à mai 2013, le niveau de la composante a légèrement diminué à partir du mois de juin 2013 (89,61 %), pour s’établir à 89,46 % au troisième trimestre et à 89,67 % au quatrième trimestre.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 17 -->
 
 Au total, le niveau de cette composante témoigne de la poursuite de la mobilisation des services fiscaux, l’évolution favorable de l’indicateur s’expliquant par les effets cumulés : - du déploiement et de l’appropriation de nouvelles modalités d’exécution comptable des remboursements de crédit de TVA qui se traduisent par la rationalisation du circuit de la dépense ; - d’un léger fléchissement entre 2012 et 2013 du nombre de demandes de remboursement de crédits de TVA traitées. La composante IS de l'indicateur
 
@@ -338,7 +327,6 @@ Le taux de la composante IS de l'indicateur - qui indique le pourcentage des dem
 Les taux indiqués correspondent aux parts de crédits de TVA ayant eu un impact budgétaire au cours de l'année : - en imputation comme moyen de paiement ; - en restitution au titre des excédents remboursés (figurant au programme 200).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 <!-- tableau id=p018-t147 pages=18 -->
 - **Titre** : Pour mémoire, la chronique des recouvrements des soldes bruts d’impôt sur les sociétés est mentionnée dans le tableau suivant.
@@ -372,7 +360,6 @@ S’agissant des seules données relatives à l’IR, 97,36 % des réclamations 
 Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamations ont été traitées dans le délai de 30 jours (98,73 % en 2012), dans un contexte de baisse du flux contentieux (-2,7 %). Le nombre de réclamations traitées, en baisse de 2,2 % permet de couvrir le flux. Comme en matière d’IR, le flux gracieux s’inscrit en augmentation par rapport à 2012 (+1,7 %), en raison du contexte économique dégradé. La non-détention d’un poste de télévision est demeurée le premier motif de dégrèvements, en nombre de dossiers ou en montants dégrevés.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -433,10 +420,8 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) 21 -->
 
 <!-- tableau id=p021-t254 pages=21-22 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -493,10 +478,8 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) 23 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -550,7 +533,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p024-t275 pages=24-25 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -602,10 +584,8 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p026-t236 pages=26 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -628,7 +608,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 (*) y.c. FDC et ADP
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) 27 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -649,7 +628,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -699,7 +677,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 <!-- tableau id=p029-t113 pages=29 lignes="Prévision LFI|Consommation" -->
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
@@ -718,7 +695,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 (*) hors FDC et ADP pour les montants de la LFI Les crédits ouverts pour le programme 200 ont été revus à la hausse entre le PLF 2013 et la LFI 2013 à la suite d’amendements parlementaires. La prévision pour 2013 des remboursements et dégrèvements d’impôt sur le revenu liés à des politiques publiques a ainsi été augmentée de 20 M€ (sous-action 200-12-02), les remboursements et dégrèvements de TICPE ont été revus à la hausse de 40 M€ (sous-action 200-12-04), et les dégrèvements prévus de contribution à l’audiovisuel public ont été augmentés de 8 M€ (sous-action 200-12-06).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -839,14 +815,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^74]: 74 542 568 776 74 570 162 439 -27 593 663
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les restes à payer négatifs qui apparaissent dans le tableau ci-dessus sont le contrecoup des restes à payer positifs constatés en fin de gestion 2012 en raison de l’absence de rapprochement de pièces dans l’outil Chorus en cours de gestion 2012. Cependant, pour une raison technique en cours d’expertise, ces restes à payer positifs n’ont pas été basculés de 2012 vers 2013 (cellule R2). Les restes à payer réels fin 2013 sont donc la somme des montants présentés dans les cellules R1 et R6.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -879,7 +853,6 @@ La consommation de crédits de cette action s’établit à 10 554 M€ au titre
 L’autorisation d’engagement inscrite en LFI pour 2013 s’élevait à 52 400 M€, la prévision ayant ensuite été revue à 47 918 M€ dans le cadre de la loi de finances rectificative pour 2013. L’exécution de la sous-action s’élève finalement à 47 008 M€ en 2013 (49 260 M€ en 2012). La prévision telle qu’elle figure dans la LFI pour 2013 reposait sur une hypothèse de croissance des RCTVA cohérente avec l’évolution constatée par le passé des remboursements compte tenu de l’hypothèse retenue sur la croissance des emplois taxables entre 2012 et 2013 (+2,2 %).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 33 -->
 
 La prévision a été ramenée à 47 918 M€ dans le cadre de la LFR pour 2013, en diminution d’environ 2,7 % par rapport à 2012 (exécution de 49 260 M€ en 2012), cette révision traduisant la diminution des remboursements ordonnancés entre le premier semestre 2012 et le premier semestre 2013. Cette révision était également cohérente avec la révision à la baisse de la croissance des emplois taxables (de +2,2 % à l’automne 2012, à +1,1 % au printemps 2013 et à +0,3 % (y compris effets de structure) à l’automne 2013). Ainsi, s’agissant des entreprises gérées par la direction des grandes entreprises (DGE), le montant cumulé des remboursements demandés a diminué de 10,5 % entre le premier semestre 2012 et le premier semestre 2013, le montant cumulé des ordonnancements des crédits de TVA ayant concomitamment évolué de -7,9 %. Pour ce qui concerne les entreprises non gérées par la DGE, le montant cumulé des remboursements demandés a diminué de 0,6 % pendant la même période, le montant cumulé des ordonnancements des remboursements de crédits de TVA ayant concomitamment évolué de -0,7 %. Cette évolution a bien évidemment trouvé sa traduction dans les dépenses comptabilisées, les remboursements cumulés ne s’élevant qu’à 24 400 M€ à fin juin 2013 contre 25 100 M€ à fin juin 2012. Cette tendance à la baisse s’est globalement poursuivie sur le second semestre et la dépense comptabilisée est finalement sensiblement inférieure à la cible de la LFR (910 M€ de décaissements de moins).
 
@@ -899,7 +872,6 @@ La sous-action a été créée en 2013 afin d’accueillir les remboursements et
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -935,7 +907,6 @@ Cette sous-action concerne notamment les restitutions relatives au crédit d'imp
 La diminution de la dépense entre 2012 et 2013 résulte donc essentiellement du refroidissement du crédit d’impôt pour dépenses d’équipement de l’habitation principale en faveur des économies d’énergie et du développement durable et, dans une proportion moindre, de la diminution de la part restituée du crédit d’impôt au titre des intérêts d’emprunt supportés à raison de l’acquisition ou de la construction de l’habitation.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 35 -->
 
 L’actualisation de la prévision opérée dans le cadre de la LFR pour 2013 s’explique par les effets concomitants de la révision à la baisse de l’estimation de l’économie pour l’État résultant de la mise en œuvre du rabot à 15 %, du dynamisme plus grand qu’escompté des remboursements du crédit d’impôt en faveur du développement durable et du dynamisme également plus grand qu’escompté des remboursements de crédit d'impôt au titre des intérêts d'emprunt supportés à raison de l'acquisition ou de la construction de l'habitation principale. In fine, l’exécution s’inscrit en très légère plus-value par rapport à la prévision de la LFR 2013 (+41 M€). Sous- action 12-03 : Impôt sur les sociétés
 
@@ -948,7 +919,6 @@ Le montant exécuté au titre de cette ligne (3 M€) est en ligne avec la prév
 La cible de la LFI 2013 a été déterminée à partir de la dépense 2012, en tenant compte de l’augmentation du montant de la contribution au titre de 2013 (contribution portée à 131 € en métropole et à 84 € dans les départements d’outre-mer). La prévision a ensuite été légèrement revue à la baisse dans le cadre de la LFR (ramenée à 510 M€). In fine, l’exécution (490 M€) est en plus-value de 20 M€ par rapport à la prévision de la LFR.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p036-t147 pages=36 -->
 - **Titre** : ACTION n° 13 : Remboursements et dégrèvements liés à la gestion des produits de l’Etat
@@ -974,7 +944,6 @@ La cible de la LFI 2013 a été déterminée à partir de la dépense 2012, en t
 La prévision de la LFI 2013 (720 M€) a été établie à partir de l’estimation alors réalisée pour 2012, soit 1 105 M€, déduction faite du montant du remboursement de 385 M€ accordé aux principales banques françaises en 2012 et correspondant à l’amende qui leur avait été infligée en 2010 par l’Autorité de la concurrence pour entente sur la tarification des chèques. La prévision a été fortement abaissée en LFR (ramenée à 566 M€), sur la base de l’exécution 2012 en moins-value sensible par rapport à l’estimation de la LFI. In fine, l’exécution (620 M€) s’inscrit en moins-value par rapport à la cible ainsi révisée (-54 M€). Sous-action 13-07 : Autres remboursements et dégrèvements liés à la gestion des produits de l’État - Admissions en non-valeur - Créances liées aux impôts La prévision de la LFI 2013 (1 885 M€) a été réalisée à partir de l’estimation alors réalisée pour 2012. La prévision a été relevée à 1 970 M€ en LFR de manière à reprendre en base une partie de la moins-value constatée pour 2012 au regard des dépenses constatées. In fine, l’exécution (2 153 M€) s’inscrit en moins-value par rapport à la cible révisée (-183 M€). Les admissions en non-valeur afférentes à la TVA - qui s’élèvent exactement à 1 276 542 754 € - représentent une partie significative de la dépense exécutée. Sous-action 13-08 : Autres remboursements et dégrèvements liés à la gestion des produits de l’État - Dations en paiement, intérêts moratoires, remises de débets Le niveau initial de la cible de la LFI 2013 a été fixé à 996 M€, cette prévision tenant notamment compte : - d’un remboursement prévu à 500 M€ au titre des intérêts moratoires relatifs à la retenue à la source acquittée par des OPCVM et des fonds de pension étrangers à raison de dividendes de source française ; - d’un remboursement attendu à 100 M€ au titre des intérêts moratoires afférents à la taxe sur les services fournis par les opérateurs de communications électroniques en cas de jugement défavorable de la CJUE ; - d’un remboursement anticipé à 150 M€ au titre des intérêts moratoires qui concernent le contentieux « précompte mobilier ».
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 37 -->
 
 La prévision a été revue à 544 M€ dans le cadre de la LFR, cette nouvelle prévision tenant notamment compte : - d’un remboursement prévu à 240 M€ au titre des intérêts moratoires relatifs à la source acquittée par des OPCVM et des fonds de pension étrangers à raison de dividendes de source française ; - d’un remboursement anticipé à 87 M€ au titre des intérêts moratoires qui concernent le contentieux « précompte mobilier ».
 
@@ -1000,7 +969,6 @@ Cette sous-action concerne essentiellement les dégrèvements consécutifs à de
 Cette sous-action concerne essentiellement les dégrèvements consécutifs à des réclamations contentieuses ou gracieuses relatives à l’impôt sur les sociétés. - La prévision de la LFI 2013 (915 M€) a été établie au regard des dépenses constatées les années passées. - La cible a été revue à la hausse dans le cadre de la LFR 2013 sur la base de la dépense exécutée. - In fine, l’exécution (1 020 M€) est en plus-value de 75 M€ par rapport à la cible de la LFR. - Un examen rétrospectif montre que le profil 2013 est un peu différent de celui de 2012, avec un poids des remboursements du second semestre sur les remboursements annuels plus élevé en 2013 qu’en 2012.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Sous-action 13-03 : Autres impôts directs et assimilés
 
@@ -1015,7 +983,6 @@ La prévision de la LFI 2013 (2 100 M€) a été établie à partir de l’esti
 La prévision de la LFI 2013 (552 M€) a été réalisée à partir de l’estimation alors établie pour 2012, en réputant implicitement une stabilité de la dépense relative à la taxe sur les achats de viande. La prévision a été revue à la hausse à 660 M€ dans le cadre de la LFR, sur la base de l’exécution 2012 finalement en moins-value sensible par rapport à l’estimation de la LFI. In fine, l’exécution (456 M€) s’inscrit en forte plus-value par rapport à la cible ainsi révisée (+204 M€). Dans le total exécuté, les remboursements relatifs aux taxes gérées par la direction générale des douanes et des droits indirects s’élève à 56 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 201 -->
 
 # Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs)
 
@@ -1033,7 +1000,6 @@ La prévision de la LFI 2013 (552 M€) a été réalisée à partir de l’esti
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1050,7 +1016,6 @@ Le programme retrace les dépenses budgétaires résultant de l’application de
 ### INDICATEUR 1.1 Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1077,7 +1042,6 @@ Mode de calcul : Exprimé en taux, cet indicateur mesure le pourcentage de récl
 Cet indicateur couvre plus de 25 % du contentieux traité par les services locaux de la DGFiP. Au 31 décembre 2013, il affichait un taux de 97,37 %, supérieur à la cible fixée en 2013 à 96,64 %. Ce bon résultat atteste de la mobilisation et de la réactivité des services locaux de la DGFiP sur le traitement du contentieux de masse. Ce résultat, en retrait par rapport à celui enregistré en décembre 2012, doit être analysé dans le contexte d’une hausse globale de l'activité concentrée sur les dossiers de type gracieux (+7,5 %), exclus du périmètre de l'indicateur. Concomitamment, la hausse du flux des dossiers contentieux de taxe d’habitation est limitée à 1,5 %, l'augmentation du nombre de réclamations relatives à la taxe d’habitation traitées (+1,7 % par rapport à fin 2012) permettant de couvrir le flux. Les erreurs d’affectation à la suite d’une non-déclaration ou d’une mauvaise gestion des déménagements constituent toujours le premier motif de dégrèvement (58 % en nombre de dossiers et 60 % en montants dégrevés).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1124,7 +1088,6 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) 43 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1163,7 +1126,6 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p044-t236 pages=44 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1182,7 +1144,6 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 (*) y.c. FDC et ADP
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) 45 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1203,7 +1164,6 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1230,7 +1190,6 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 (*) hors FDC et ADP pour les montants de la LFI Les crédits ouverts pour le programme 201 ont été revus à la hausse de 64 M€ entre le PLF 2013 et la LFI 2013 à la suite d’amendements parlementaires, cette hausse ayant porté sur l’action 201-01 uniquement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 47 -->
 
 <!-- tableau id=p047-t170 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1266,14 +1225,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les restes à payer négatifs qui apparaissent dans le tableau ci-dessus sont le contrecoup des restes à payer positifs constatés en fin de gestion 2012 en raison de l’absence de rapprochement de pièces dans l’outil Chorus en cours de gestion 2012. Cependant, pour une raison technique en cours d’expertise, ces restes à payer positifs n’ont pas été basculés de 2012 vers 2013 (cellule R2). Les restes à payer réels fin 2013 sont donc la somme des montants présentés dans les cellules R1 et R6.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1304,7 +1261,6 @@ La prévision a ensuite été revue à la hausse dans le cadre de la LFR 2013, e
 In fine, l’exécution (6 868 M€) s’inscrit en légère plus-value par rapport à la LFR pour 2013. Dans le total exécuté, le dégrèvement barémique représente environ 3,7 Md€, les restitutions et remboursements de CVAE ou de taxe additionnelle à la CVAE étant de 1 190 M€. Pour mémoire, les ordonnancements de dégrèvement transitoire se sont élevés à environ 180 M€ en 2013.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p050-t151 pages=50 -->
 - **Titre** : ACTION n° 02 : Taxes foncières
@@ -1345,7 +1301,6 @@ Cette sous-action comprend notamment les dépenses exécutées à la suite de r�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 51 -->
 
 Cette sous-action comprend notamment les dépenses exécutées à la suite de réclamations contentieuses ou gracieuses déposées en matière de taxe d’habitation (TH). Y figurent également, notamment, le plafonnement de la TH en fonction du revenu, le dégrèvement d'office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées et le dégrèvement en faveur des personnes de condition modeste relogées dans le cadre d’un projet conventionné au titre du programme ANRU. La prévision de LFI 2013 (3 697 M€) a été établie à partir de l’estimation actualisée de la dépense 2012 (3 560 M€), en retenant une évolution spontanée de 4,5 %. La prévision a ensuite été ajustée à 3 500 M€ en PLF 2013 pour tenir compte de l’exécution 2012 (3 364 M€). L’action a finalement été exécutée à hauteur de 3 488 M€, en plus-value de 12 M€ par rapport à la LFR 2013. L’augmentation de l’exécution entre 2012 (3 364 M€) et 2013 résulte notamment du surenchérissement entre ces deux années du coût du plafonnement de la taxe en fonction du revenu. ACTION n° 04 : Admission en non valeur d’impôts locaux
 

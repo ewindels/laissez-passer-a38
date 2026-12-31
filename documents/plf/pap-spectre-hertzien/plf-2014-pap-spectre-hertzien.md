@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -86,7 +85,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État
 
@@ -105,12 +103,10 @@ Loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, article 61.
 Le compte retrace : 1° En recettes : a) Le produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences libérées par les ministères affectataires, à compter du 1er janvier 2009 ; b) Le produit de la cession de l'usufruit de tout ou partie des systèmes de communication militaires par satellites de l'État intervenant dans les conditions fixées au II de l'article 61 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 ; c) Le produit de la cession de l’usufruit de tout ou partie des systèmes de communication radioélectrique des services de l’État, dans les conditions fixées au II de l’article 34 du projet de loi de finance pour 2013 ; d) le produit des redevances d’occupation domaniale résultant d’autorisations d’utilisation de points hauts des réseaux de télécommunication et de transmission des services de l’État, dans les conditions fixées au II de l’article 34 du projet de loi de finances pour 2013 ; e) Les versements du budget général ; f) Les fonds de concours ; 2° En dépenses : a) Les dépenses d'investissement et de fonctionnement liées aux services de télécommunications utilisant le spectre hertzien ou visant à en améliorer l'utilisation, y compris le transfert de services vers des supports non hertziens ; b) Les dépenses d'investissement et de fonctionnement liées à l'interception ou au traitement des émissions électromagnétiques, à des fins de surveillance ou de renseignement ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État Mission PLF 2014 -->
 
 c) Les dépenses d’investissement et de fonctionnement destinées à l’acquisition et à la maintenance d’infrastructures, de réseaux, d’applications, de matériels et d’équipements d’information et de communication radioélectriques liées à l’exploitation du réseau  ; d) Les versements au profit du budget général pour un montant qui ne peut être inférieur à 15 % du produit visé au a du 1°. Ces versements ne s’appliquent pas au produit des redevances acquittées par les opérateurs privés pour l’utilisation des bandes de fréquences libérées par le ministère de la défense jusqu’au 31 décembre 2014 et par le ministère de l’intérieur jusqu’au 31 décembre 2018.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES télécommunications de l’État Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -131,7 +127,6 @@ c) Les dépenses d’investissement et de fonctionnement destinées à l’acqui
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2014 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -147,7 +142,6 @@ c) Les dépenses d’investissement et de fonctionnement destinées à l’acqui
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de RÉCAPITULATION DES CRÉDITS télécommunications de l’État Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -193,7 +187,6 @@ c) Les dépenses d’investissement et de fonctionnement destinées à l’acqui
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 761 -->
 
 # Désendettement de l’État
 
@@ -211,7 +204,6 @@ c) Les dépenses d’investissement et de fonctionnement destinées à l’acqui
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Désendettement de l’État Programme n° 761 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -224,7 +216,6 @@ c) Les dépenses d’investissement et de fonctionnement destinées à l’acqui
 La finalité du programme est de contribuer, grâce à la meilleure valorisation possible du domaine public que constituent les fréquences hertziennes, au désendettement de l’État. Cette contribution correspond à une part du produit des redevances versées par les opérateurs privés pour l’utilisation des fréquences libérées par les ministères. Pour 2014, aucune contribution n’est attendue, aucune attribution de fréquences n’étant prévue.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 761 Désendettement de l’État 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -249,7 +240,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Désendettement de l’État Programme n° 761 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -272,7 +262,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 761 Désendettement de l’État 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -284,7 +273,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 762 -->
 
 # Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense)
 
@@ -301,7 +289,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -320,7 +307,6 @@ Ce programme a pour objet la réalisation du plan d'acquisition, d'adaptation et
 Le Délégué général pour l’armement est responsable du programme. La Direction générale de l'armement (DGA) est responsable du budget opérationnel de programme relevant du ministère de la défense.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 762 défense) 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -347,7 +333,6 @@ Le Délégué général pour l’armement est responsable du programme. La Direc
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -372,7 +357,6 @@ Le Délégué général pour l’armement est responsable du programme. La Direc
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 762 défense) 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -387,7 +371,6 @@ Le Délégué général pour l’armement est responsable du programme. La Direc
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -402,7 +385,6 @@ Le Délégué général pour l’armement est responsable du programme. La Direc
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la JUSTIFICATION AU PREMIER EURO Programme n° 762 défense) 25 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -465,7 +447,6 @@ Totaux 11 000 000
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -520,7 +501,6 @@ Les autorisations d’engagement et crédits de paiement de cette action relève
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la JUSTIFICATION AU PREMIER EURO Programme n° 762 défense) 27 -->
 
 <!-- tableau id=p027-t183 pages=27 -->
 - **Titre** : ACTION n° 02 Interception et traitement des émissions électromagnétiques
@@ -550,7 +530,6 @@ Les autorisations d’engagement et crédits de paiement de cette action relève
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 763 -->
 
 # Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l’intérieur
 
@@ -567,7 +546,6 @@ Les autorisations d’engagement et crédits de paiement de cette action relève
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l’intérieur Programme n° 763 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -580,7 +558,6 @@ Les autorisations d’engagement et crédits de paiement de cette action relève
 Dans le cadre de l’optimisation de la gestion de ses réseaux de communication, le ministère de l’intérieur a souhaité, d’une part, libérer une partie des bandes de fréquences qu’il utilise actuellement et les valoriser auprès d’opérateurs privés ou publics et, d’autre part, mettre à disposition de ces opérateurs une partie du réseau physique existant, notamment par la location de capacités d’accès aux points hauts de diffusion, tout en préservant ses besoins opérationnels. Parallèlement à la création de ce nouveau programme, une mission d’inspection conjointe de l’inspection générale de l’administration (IGA), de l’inspection générale des finances (IGF) et du conseil général de l’économie, de l’industrie, de l’énergie et des technologies (CGIET) a été chargée d’examiner la possibilité de céder une partie des bandes de fréquences utilisées par la police nationale, la gendarmerie nationale et la sécurité civile, ainsi que de louer certains points hauts, propriété du ministère de l’intérieur. Concluant à l’absence de ressources attendues à court terme, les programmes 176 « Police nationale », 152 « Gendarmerie nationale » et 216 « Conduite et pilotage des politiques de l’intérieur » ont été respectivement réabondés par amendement au PLF 2013 à hauteur de 50 M€, 30 M€ et 10 M€, et par conséquent, le programme 763 n’est pas doté de crédits en 2014. A moyen terme, les recettes auront vocation à financer les dépenses de fonctionnement et d’investissement destinées à l’acquisition et à la maintenance d’infrastructures, de réseaux, d’applications, de matériels et d’équipements d’information et de communication de ses différents services.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 763 de l’intérieur 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -609,7 +586,6 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l’intérieur Programme n° 763 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -636,7 +612,6 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 763 de l’intérieur 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -649,7 +624,6 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l’intérieur Programme n° 763 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -667,7 +641,6 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 Le programme n’est pas doté en crédits en 2014.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère JUSTIFICATION AU PREMIER EURO Programme n° 763 de l’intérieur 35 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 

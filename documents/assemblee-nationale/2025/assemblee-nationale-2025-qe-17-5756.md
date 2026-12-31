@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Version web : https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5756 -->
 
 # ASSEMBLÉE NATIONALE
 
@@ -35,7 +34,6 @@ M. Thomas Lam interroge M. le ministre de l'économie, des finances et de la sou
 En application de l'article 244 quater B du code général des impôts (CGI), les entreprises industrielles et commerciales ou agricoles imposées d'après leur bénéfice réel ou exonérées en application de certaines dispositions peuvent bénéficier d'un crédit d'impôt au titre de certaines dépenses de recherche (CIR) qu'elles exposent au cours de l'année. Ce crédit d'impôt est un dispositif d'ordre général qui bénéficie à toutes les entreprises au titre des dépenses de recherche qu'elles exposent, quels que soient leur taille, leur chiffre d'affaires, leur secteur d'activité ou leur type de production. Il constitue un outil essentiel de soutien public à la recherche et développement (R&D) et à l'innovation des entreprises en France. À ce titre, la dernière évaluation du CIR publiée par France Stratégie en juin 2021 confirme ses effets positifs en matière de R&D, d'innovation ainsi que sur les performances économiques des entreprises et conclut qu'en moyenne, un euro additionnel de dépense fiscale entraîne un surcroît de dépense de R&D proche d'un euro chez les entreprises bénéficiaires. Cet effet de levier, bien que de moindre ampleur pour les grandes entreprises, n'est pas négligeable eu égard aux retombées économiques de la recherche des grandes entreprises sur l'écosystème de la R&D et sur l'emploi. Aussi, l'introduction de mesures visant à réduire le CIR pour les grandes entreprises pourrait entraîner une diminution importante de la R&D privée, dont elles représentent plus de 40 %. Ces mesures fragiliseraient en outre le CIR au regard du droit de l'Union européenne en matière d'aides d'État. Le Gouvernement a soutenu les initiatives parlementaires, en loi de finances pour 2025, visant à recentrer le CIR sur les dépenses de R&D stricto sensu, suivant les recommandations formulées dans la revue de dépenses réalisée par l'Inspection générale des finances (IGF) en mars 2024, pour une économie annuelle de 440 M€. Une mesure paramétrique du CIR qui conduirait à réduire le soutien à la R&D des grandes entreprises, aurait un impact négatif sur l'écosystème de recherche.
 
 <!-- p. 2 -->
-<!-- entete-page: Version web : https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5756 -->
 
 # Données clés
 

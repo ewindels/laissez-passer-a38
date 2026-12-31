@@ -92,7 +92,6 @@ a) Des dépenses spontanément inférieures aux prévisions
 Comme en 2012, l’exercice 2013 a été marqué par des dépenses inférieures à la prévision, sous l’effet de deux facteurs principaux :
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 5 -->
 
 -une revalorisation des pensions au 1er avril 2013 de 1,30 % alors que sa prévision, égale à celle de l’inflation, était de 1,75 %, minorant la dépense prévue d’environ 170 M€ ;
 
@@ -117,7 +116,6 @@ En dépit de cet excédent moins important que prévu, le solde cumulé du CAS, 
 La Cour a formulé cinq recommandations au titre des exercices 2011 et 2012. Celle concernant la reconstitution du solde cumulé a été totalement mise en œuvre, et deux autres l’ont été partiellement. Parmi celles qui n’ont pas été appliquées figure la publication du décret prévoyant des majorations de retards pour non versement dans les délais des contributions au CAS : après 3 ans de travaux, les projets de décrets ont été transmis aux cabinets des ministères concernés mais n’ont reçu aucune suite depuis lors.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### 4 - Appréciation d’ensemble au regard des trois critères de régularité, performance et soutenabilité
 
@@ -140,7 +138,6 @@ La Cour formule quatre recommandations au titre de l’exercice 2013 :
 - intégrant les coûts des ministères employeurs dans le calcul du coût annuel par ressortissant et en joignant à cet indicateur de coût unitaire un sous-indicateur présentant les coûts de gestion globaux ; et
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 7 -->
 
 −  en menant à bien les travaux de définition d’indicateurs
 
@@ -159,7 +156,6 @@ a) Le CAS Pensions regroupe trois programmes : 741, 742 et 743.
 Une modification de périmètre est intervenue en 2013 avec la création de deux nouvelles sous-actions à l’action n° 1 du programme 741. Ces sous-actions portent les pensions des fonctionnaires mahorais, gérées depuis 2011 par le régime des pensions civiles et militaires de retraites de l’État suite à la loi n° 2001-616 du 11 juillet 2001 modifiée relative à Mayotte, dans son article 64-1 prévoyant le règlement des droits à pension de retraite pour les agents qui ont acquis des droits dans le régime de la caisse de retraite des fonctionnaires et agents des collectivités publiques de Mayotte (CRFM). En fait, l’article 64-1 a décidé l’intégration dans la fonction publique d’État des agents de la collectivité accomplissant des missions relevant de celle-ci, et ce, au plus tard le 31 décembre 2010. La rédaction et la publication des textes réglementaires relatifs à l’application de l’article n’ont pas été faites dans les délais prévus par le législateur. Toutefois, la date a été respectée en gestion dans la mesure où les régimes métropolitains ont financé la CRFM dès 2011 via un dispositif transitoire financé sur le programme
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 9 -->
 
 195 - Régimes de retraite des mines, de la SEITA et divers (mission Régimes sociaux et de retraite)1...
 
@@ -180,7 +176,6 @@ b) Les principales dépenses du CAS (LFI 2013) :
 [^1]: 1 Selon la direction du budget, les montants concernés sont de 6,9 M€ pour 2013. Toutefois, à ce stade, au regard des sommes affichées par le programme 195, un doute subsiste sur le périmètre couvert par ces 6,9 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - les dépenses de transferts de compensation entre régimes obligatoires de base de sécurité sociale visant à compenser les disparités démographiques entre régimes (563 M€ pour les fonctionnaires civils, 102 M€ pour les militaires) et les dépenses liées au transfert État-CNRACL (179 M€). ;
 
@@ -197,7 +192,6 @@ Les taux de contribution employeur (civils, militaires, allocations temporaire d
 [^2]: 2 La durée minimale de service est aujourd’hui de 2 ans, suite à la réforme des retraites de 2010. Elle était auparavant de 15 ans. 3 L’assiette contributive correspond à la partie de la masse salariale des agents publics dite « indiciée ». Elle comprend la masse des traitements et soldes, les bonifications indiciaires ainsi que certaines indemnités prises en compte pour le calcul de la pension de retraite, telles que les indemnités de sujétion spéciale de police ou de gendarmerie, la prime mensuelle de technicité versée aux agents relevant des administrations financières, etc.
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 11 -->
 
 <!-- tableau id=p011-t233 pages=11 -->
 - **Titre** : Tableau n° 1 : évolution du taux de contribution employeur pour les agents civils depuis 2008
@@ -217,7 +211,6 @@ Les cotisations salariales, estimées à 5 436 M€ en LFI, correspondent à une
 Les versements du budget général, estimées à 3 750 M€ en LFI, recouvrent deux types de financement : d’une part, une subvention d’équilibre en faveur du régime des ouvriers des établissements industriels de l’État de 1 388 M€ portée par le programme 742, justifiée par un ratio démographique de 0,4 cotisant  pour 1 pensionné ; d’autre part, un versement pour les pensions militaires d’invalidité et des victimes de guerre et autres pensions de 2 361 M€ correspondant à l’intégralité des recettes du programme 743. Ce dernier versement est principalement assuré par les ministères de la défense, de l’intérieur, et de l’égalité des territoires et du logement.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## I - Des dépenses inférieures à l’autorisation, une réduction des recettes décidée en LFR
 
@@ -247,7 +240,6 @@ L’exécution 2013 présente des éléments de continuité importants au regard
 Les dépenses ont encore été inférieures à l’autorisation sous l’effet de départs en retraite moindre que prévus. Les prévisions d’entrée en pensions se révèlent toujours aussi délicates que lors des exercices précédents, avec à chaque fois des marges non négligeables.
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 13 -->
 
 Le phénomène d’érosion des assiettes du CAS, déjà constaté précédemment au niveau des ministères employeurs, se confirme. En revanche, les assiettes de cotisation d’autres employeurs, tels Orange ou La Poste, se sont souvent révélées supérieures aux anticipations.
 
@@ -264,7 +256,6 @@ Pour l’ensemble des programmes de la mission, deux paramètres interviennent p
 [^4]: 4 Les entrées en paiement de pensions portent sur un champ qui inclut les seuls fonctionnaires titulaires, en poste dans les ministères ou non, partant en retraite. Ne sont pas pris en compte les autres agents des ministères non titulaires.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t203 pages=14 -->
 - **Titre** : Tableau n° 3 : écarts entre les principales hypothèses de budgétisation et la réalisation
@@ -294,7 +285,6 @@ Le coefficient de revalorisation des pensions appliqué en 2013, du fait d’une
 [^5]: 5 L’article L. 16 du code des PCMR renvoie à l’article L. 161-23-1 du code de la sécurité sociale qui revalorise les pensions conformément à l’évolution prévisionnelle en moyenne annuelle des prix à la consommation hors tabac. 6 La revalorisation « inflation » s’applique à l’ensemble des pensionnées, celle « point fonction publique » aux nouveaux retraités. 7 Cette revalorisation du 1er avril 2013 (+ 1,30 %) comprend deux éléments : la prévision d’inflation faite à cette date pour 2013 (1,2 %, donc en retrait par rapport à la prévision du PLF qui était de 1,75 %), et l’ajustement (0,1 %) au titre de 2012 – année durant laquelle l’inflation avait été de 1,9 % alors que la prévision faite au 1er avril 2012 reposait sur l’hypothèse d’une inflation légèrement inférieure (1,8 %).
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 15 -->
 
 b) Les hypothèses démographiques : une surestimation récurrente des
 
@@ -309,7 +299,6 @@ L’allongement de la durée d’assurance requise et la montée en charge du di
 Sans nier les difficultés de prévision des comportements, force est de constater que la surestimation des entrées en paiement de pensions est un phénomène récurrent, excepté en 2011 où elles avaient été sous-estimées de 8 % par rapport à la réalisation. L’ampleur des écarts entre la réalisation et la prévision ne s’est d’ailleurs pas substantiellement réduite au cours des années comme l’atteste le tableau n° 4.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t203 pages=16 -->
 - **Titre** : Tableau n° 4 : Prévisions et réalisations d’entrées en paiement de pensions civiles
@@ -350,7 +339,6 @@ Les prévisions d’entrée en paiement des pensions militaires révèlent des �
 Quant aux « sorties de pensions », provenant essentiellement des décès, elles se sont révélées légèrement inférieures à la prévision, affichant une réduction de 300 pour les pensionnés civils, soit – 0,6 %. Pour les pensionnés militaires, la situation inverse a été constatée, comme l’année précédente, avec 18 600 « sorties » effectives contre 17 900 prévues, soit une hausse de 4 %. Ces sorties plus nombreuses ont contribué à une moindre dépense mais cette évolution a été plus que compensée par la baisse constatée du niveau moyen de la pension des retraités décédés, qu’ils soient civils ou militaires. Au total, la réduction des dépenses liées aux « sorties » a été inférieure de 19 M€ à la prévision.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 17 -->
 
 c) Des pistes d’amélioration à mettre rapidement en œuvre
 
@@ -367,7 +355,6 @@ Le principal facteur susceptible de faire varier les recettes est l’évolution
 [^8]: 8 Fin 2012, 82 % des comptes individuels étaient déclarés complets par les employeurs. Un plan d’action a été mis en place visant à atteindre 100 % à la fin juin 2014. 9 Le SRE a lancé des actions en ce sens auprès des ministères employeurs en vue de la conception d’un dispositif de contrôle interne. Parallèlement, une procédure de sécurisation des informations enregistrées dans les CIR est progressivement mise en place. Elle vise à empêcher toute modification des données du CIR sans l’intervention expresse du SRE.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - la modification de la nature des mesures catégorielles (les mesures indemnitaires ne contribuant pas au CAS10 contrairement aux mesures statutaires par exemple). Depuis quelques années, l’assiette contributive au CAS, sensible à la politique d’emploi et de rémunération, subit l’accent mis sur les mesures indemnitaires. Ces dernières n’entrent pas dans le droit à pension financé par le CAS, les pensions étant assises sur les seuls traitements indiciaires bruts, certaines indemnités spécifiques et les bonifications indiciaires. Il en résulte, de manière structurelle, une érosion des assiettes du CAS, perceptible depuis plusieurs années.
 
@@ -397,7 +384,6 @@ La LFI 2013 a été bâtie sur une hypothèse d’excédent global du CAS afin d
 [^10]: 10 Sauf dans certains cas particuliers : indemnités de sujétions spéciales de police, indemnité mensuelle de technicité, etc.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 19 -->
 
 La Cour avait effectivement recommandé en 2012 une reconstitution du solde en LFI 2013 grâce à des recettes supérieures aux crédits14. En effet, une budgétisation en déficit du compte spécial minorait le taux de la contribution employeur et allégeait artificiellement la charge pesant sur les crédits du titre 2 inscrits sur le budget général. Ceci avait également pour conséquence de réduire la pression sur la « norme de dépenses ». De plus, la perpétuation de cette situation posait un problème de soutenabilité, le  niveau de la « trésorerie » du compte spécial rendant aléatoire le respect de l’article 21-II de la LOLF15. Enfin, cette pratique conduisait à inscrire, par sécurité, une provision sur les crédits de titre 6 de la mission Régimes spéciaux de retraite.
 
@@ -410,7 +396,6 @@ Le solde cumulé du CAS a retrouvé un niveau d’environ 1 Md€, en dépit de 
 [^11]: 11 Le solde d’exécution de l’exercice 2011 était de – 241,2 M€ et celui de 2012 de - 235,2 M€. 12 PAP 2013, p. 12. 13 Il était de 65,39 % en 2011. 14 Intitulé exact de la recommandation était : « Reconstituer le solde cumulé en 2013 et ne pas recourir de façon permanente au programme 195 pour assurer l’équilibre du CAS ». 1515 Cf. paragraphe C.3.b ci-après.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### 1 - Des annulations de crédits en LFR
 
@@ -421,7 +406,6 @@ En dépit de ces annulations, la différence entre les crédits disponibles et l
 Aucun autre mouvement législatif ou réglementaire n’est à signaler, hormis les traditionnels arrêtés de report, pour un montant de 777 M€, représentant 1,4 % des crédits initiaux. Cette proportion reste inférieure à la limite de 3 % fixée par l’article 15-II de la LOLF. Ce montant est comparable à celui des années précédentes.
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 21 -->
 
 <!-- tableau id=p021-t191 pages=21 -->
 - **Titre** : Tableau n° 7 : Mouvements de crédits sur le CAS Pensions16
@@ -455,7 +439,6 @@ Cette disposition a eu pour effet de réduire les recettes du compte spécial de
 [^16]: 16 Les résultats sont donnés pour les crédits de paiement (CP). Ils ne diffèrent quasiment pas des autorisations d’engagement : il existe seulement un écart de 50 000 euros pour le programme 741. 17 En raison, selon le ministère du budget, d’une part d’un excédent plus important concernant les personnels civils et d’autre part par souci de simplification.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 CAS inférieurs à la prévision de la LFI et par l’évolution de son solde cumulé (infra).
 
@@ -510,7 +493,6 @@ Source : ministère du budget.
 La décision du gouvernement de réduire les recettes en fin d’année a permis d’alléger la charge budgétaire des ministères sur le budget général dont les dépenses en crédits de « titre 2 CAS » sont diminuées d’autant, tout en permettant au solde cumulé de s’établir à environ 1 Md€.
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 23 -->
 
 b) Une règle de l’équilibre respectée, mais des décrets sanctionnant les employeurs défaillants qui tardent à être mis en œuvre
 
@@ -527,7 +509,6 @@ Comme l’indique le graphique ci-dessus, le solde budgétaire annuel du CAS a �
 Ce résultat a été atteint en raison notamment des moindres dépenses constatées en cours d’année. Mais, par ailleurs, les versements effectués par les ministères contributeurs ont, dans l’ensemble, respecté la date limite indiquée lors de l’appel de fonds ou sont intervenus avec un 18 Écart entre la somme des recettes et la somme des dépenses enregistrées par le compte depuis sa création.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 retard de quelques jours seulement. Comme en 2012, le ministère de la défense s’est même acquitté de façon anticipée, dès janvier, de la plus grande partie (11/12e) de la subvention provenant du programme 169 - Reconnaissance et réparation en faveur du monde combattant, en direction du programme 743 – Pensions militaires d’invalidité et des victimes de guerre et autres pensions. L’apport en trésorerie de cette anticipation de versement est de près de 2 Md€.
 
@@ -544,7 +525,6 @@ La Cour réitère sa recommandation visant à ce que ces décrets interviennent 
 Avec 51 335 M€ en dépenses et 51 540 M€ en recettes, ce programme présente un solde excédentaire de 204 M€, inférieur à la prévision de la LFI de 689 M€. Deux phénomènes conjugués expliquent ce résultat : les dépenses ont été inférieures aux autorisations de la LFI de 464 M€ mais cette sous-exécution a été plus que compensée par la très forte réduction des recettes de 948 M€, principalement due à la baisse du taux de contribution employeur de décembre 2013.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 25 -->
 
 ##### 1 - Des dépenses en retrait de 464 millions par rapport à la LFI
 
@@ -578,7 +558,6 @@ D’autres facteurs expliquent cette situation :
 - le coefficient de revalorisation des pensions a été sensiblement inférieur au taux retenu pour le calcul des crédits (+ 1,30 % contre + 1,75 %), induisant des moindres dépenses à hauteur de 166 M€. Le phénomène avait joué en 2012 en sens inverse, avec une réalisation de + 2,1 %, légèrement supérieure à la prévision de + 2 %, entraînant une dépense supplémentaire de 35 M€ ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - la composante démographique de la prévision, déjà évoquée (Cf. I-B) explique la moindre dépense s’élevant à 222 M€ (230 M€ en tenant compte de la proportion de décès légèrement supérieure à la prévision) ;
 
@@ -587,7 +566,6 @@ D’autres facteurs expliquent cette situation :
 Les autres écarts relevés (compensation entre régimes, affiliations rétroactives …) sont dans l’ensemble minimes et n’appellent pas d’observations particulières.
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 27 -->
 
 ##### 2 - Des recettes inférieures de près d’1 Md€ à l’évaluation de la LFI
 
@@ -630,7 +608,6 @@ Cet écart à l’évaluation des recettes associées à la LFI s’explique par
 A l’inverse, certaines recettes se sont révélées supérieures à la prévision (recettes de la compensation démographique, recettes de transfert État-CNRACL …). Mais la plus grande partie des recettes supplémentaires s’explique par des mouvements d’assiette plus larges que prévus :
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - c’est le cas des contributions employeurs à caractère libératoire d’Orange (+ 40 M€) et de La Poste (+ 97 M€). Pour ces deux entreprises, les taux d’équité concurrentielle, plus importants que prévus, ont également joué19 ;
 
@@ -649,7 +626,6 @@ Les dépenses du programme ont été inférieures de près de 17 M€ par rappor
 [^19]: 19 Les versements effectués par Orange et La Poste au bénéfice de l’État en contrepartie de la prise en charge par celui-ci des pensions des agents fonctionnaires reposent sur un taux d’équité concurrentiel (TEC). Celui-ci est destiné à neutraliser une éventuelle distorsion de concurrence entre ces entreprises et les autres acteurs des secteurs concernés. 20 Pour les personnels civils uniquement.
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 29 -->
 
 <!-- tableau id=p029-t191 pages=29 -->
 - **Titre** : Tableau n° 10 : Les dépenses du programme 742
@@ -684,7 +660,6 @@ Le principal facteur expliquant que les recettes ont été supérieures la LFI  
 [^21]: 21 Les pensions nouvellement liquidées sont plus élevées que celles des pensionnés ayant-droits et ayant-cause décédés. 22 Le taux de la retenue pour pension des ouvriers de l’État était de 8,76 % au 1er janvier 2013, comme pour les fonctionnaires. La contribution employeur au FSPOEIE était de 33,23 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t221 pages=30 -->
 - **Titre** : Tableau n° 11 : Les recettes du programme 742
@@ -712,7 +687,6 @@ Le programme 743 – Pensions militaires d’invalidité et des victimes de guer
 Ces dépenses d’intervention concernent principalement les versements effectués au titre de la retraite du combattant (action n° 1) et des pensions militaires d’invalidité et victimes de guerre (PMIVG) sur l’action n° 2. Ces crédits sont complémentaires de ceux de plusieurs missions du budget général (Reconnaissance et réparation en faveur du monde combattant, Direction de l’action du Gouvernement, Ville et 23 Font exception les crédits de l’action 3 « Pensions d’Alsace-Lorraine », qui sont des crédits de titre 2.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 31 -->
 
 logement, Régimes sociaux et de retraite…), qui alimentent en recettes le programme 743, sous la forme de subventions.
 
@@ -746,7 +720,6 @@ Les prestations principales, retraite du combattant et pension militaire d’inv
 [^24]: 24 Son montant annuel s’élève donc, depuis le 1er octobre 2012, à 668,64 €.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - le montant de la pension militaire d’invalidité résulte du produit d’un indice par la valeur du point d’indice de PMI, mais l’indice pris en compte varie en fonction de la maladie et du taux d’invalidité, du grade détenu, de la situation du bénéficiaire (incapacité à exercer une profession, besoin d’une assistance …). La valeur du point d’indice est révisée proportionnellement à l’évolution de l’indice INSEE des traitements bruts de la fonction publique de l’État.
 
@@ -757,7 +730,6 @@ Les recettes du programme 743 sont constituées par des subventions du budget g�
 Ces recettes sont chaque année ajustées pour s’adapter à l’évolution des dépenses et parvenir au niveau de solde défini dans la LFI. Toutefois, en 2013, elles ont été encore plus réduites que ne l’aurait exigé cet objectif, de telle sorte que le solde a été plus déficitaire que prévu. En particulier, aucune recette n’a été reçue depuis le budget général (programme 177 – Prévention de l’exclusion et insertion des personnes vulnérables de la mission Égalité des territoires, logement et ville) pour le financement des allocations de reconnaissance des anciens supplétifs ayant participé à la guerre d’Algérie.
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 33 -->
 
 <!-- tableau id=p033-t191 pages=33 -->
 - **Titre** : Tableau n° 13 : Recettes du programme 743
@@ -788,7 +760,6 @@ Ces recettes sont chaque année ajustées pour s’adapter à l’évolution des
 -il est pour le moins surprenant qu’en cours de gestion il ait été décidé de ne pas relancer les appels au financement en faveur des anciens supplétifs. Le ministère du budget, privilégiant le financement de mesures exceptionnelles en faveur de la politique d’hébergement annoncées par le Premier ministre au début de l’année 2013, a retardé l’appel de fonds du SRE au 28 novembre 2013 et la demande de paiement de 17 M€ par le programme 177 (qui finançait les mesures en faveur de l’hébergement) vers le programme 743 au 9 décembre 2013. Toutefois, le débouclage des opérations n’a pas pu intervenir dans CHORUS, entrainant la non comptabilisation des recettes correspondantes à la date de clôture. L’engagement juridique a été dûment effectué, impliquant la consommation des AE en 2013 sur le programme 177 mais pas les CP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ## III - Régularité, performance, soutenabilité
 
@@ -807,7 +778,6 @@ Plusieurs indicateurs ne relèvent pas à proprement parler d’une logique de p
 L’indicateur 3.2 « Taux de recouvrement des cotisations et contributions » du programme 742, introduit à l’occasion du PLF 2012, ne présente guère d’utilité : les taux de réalisation reconstitués pour 2009, 2010 et 2011 étaient déjà de 100 % et les réalisations de 2012 et 2013 ont été du même ordre.
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 35 -->
 
 Enfin, les programmes 741 et 742 présentent bien un objectif intitulé « Optimiser la prévision de dépenses et recettes des pensions », mais dont l’unique indicateur continue à ne porter que sur les dépenses (voir la partie consacrée aux recommandations).
 
@@ -822,7 +792,6 @@ La DGFiP n’a pas souhaité inclure « à ce stade » ces coûts dans le calcul
 [^25]: 25 Les coûts de gestion des pensions civiles et militaires sont en effet portées non sur le CAS Pensions mais sur le programme 156 - Gestion fiscale et financière de l’État et du secteur public local de la mission Gestion des finances publiques et des ressources humaines. Ce programme regroupe les moyens consacrés par la DGFiP aux opérations de recettes (assiette, recouvrement, contrôle) de l’État et des collectivités territoriales, au paiement des dépenses publiques et à la tenue des comptes publics.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Concernant le deuxième chantier ouvert par le SRE, c’est-à-dire la définition d’indicateurs de comparaison de la productivité des régimes obligatoires de retraite de base, les travaux coordonnés par la direction de la sécurité sociale (DSS) se sont poursuivis mais ils n’ont pas débouché sur des résultats tangibles exposés dans les PAP. Le même constat avait été fait l’an passé.
 
@@ -833,7 +802,6 @@ La notion de « soutenabilité », appliquée au CAS Pensions, peut être assimi
 [^26]: 26 Certaines hypothèses méthodologiques mériteraient par ailleurs davantage d’explications. C’est le cas de celle-ci : « Les coûts moyens par catégorie et administration connus en loi de finances 2013, et affectés aux effectifs employeurs recensés au 1/01/2013, ont été augmentés du taux de contribution employeur au CAS Pensions normalisé à 41,1%, afin d’assurer leur homogénéité avec les coûts complets de personnel retenus au sein de la DGFiP, et appliqué au SRE et pour le réseau dans le cadre du calcul de l’indicateur ». Le taux de CAS normalisé correspond à un taux de CAS figé (dit « taux Lépine ») qu’il conviendrait d’actualiser.
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 37 -->
 
 ##### 1 - La hausse du taux des contributions et cotisations
 
@@ -852,7 +820,6 @@ Selon les données de la DGFiP, l’ensemble de ces mesures devrait se traduire 
 [^27]: 27 Le taux de novembre 2012 intégrait une hausse de 0,1 point par rapport aux mois précédents pour financer la réforme du 2 juillet 2012 sur les départs anticipés à la retraite pour carrières longues. Au total, cette mesure devrait être financée par une hausse progressive, entre 2012 et 2020, de 0,25 point de la part salariale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t191 pages=38 -->
 - **Titre** : Tableau n° 14 : Les effets de la réforme de 2010*
@@ -882,7 +849,6 @@ Les récentes réformes se sont traduites par un report des dates de départ à 
 La Cour a formulé 5 recommandations au titre de l’exercice 2011 ; 4 de ces recommandations ont été reconduites à l’identique ou précisées en 2012 et une a été mise en œuvre. Parmi les 4 recommandations maintenues en 2012, 2 ont été mises œuvre partiellement.
 
 <!-- p. 39 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 39 -->
 
 a) une recommandation pleinement mise en œuvre
 
@@ -905,7 +871,6 @@ Améliorer l’estimation des coûts de gestion du programme 741 en :
 Le ministère du budget a produit, pour la première fois, dans le PLF 2014 des informations sur le coût de gestion des pensions dans les ministères employeurs. Il serait toutefois souhaitable que la DGFIP intègre dès le PLF 2015 ces coûts dans l’indicateur qu’elle a bâti. Par ailleurs, il serait tout aussi opportun qu’elle joigne à cet indicateur de coût unitaire (dépenses totales / nombre de ressortissants) un sous-indicateur présentant les coûts de gestion globaux.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En revanche, aucun progrès tangible dans les PAP n’a été réalisé concernant les comparaisons inter-régimes.
 
@@ -922,7 +887,6 @@ Le ministre du budget continue à se montrer hostile à cette recommandation pou
 [^28]: 28 Il s’agit de deux projets de décrets.
 
 <!-- p. 41 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 41 -->
 
 ### B - Récapitulatif des recommandations de la Cour
 

@@ -32,7 +32,6 @@ errata: []
 13, rue Cambon  75100 PARIS CEDEX 01  T +33 1 42 98 95 00
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Crédits non répartis
 
@@ -68,7 +67,6 @@ Le recours à la mission Crédits non répartis pour ce programme, au titre des 
 Réduire le niveau des AE pour les prises à bail à un montant proche du maximum exécuté au cours des cinq derniers exercices.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -109,7 +107,6 @@ Cette procédure évite les consultations préalables prévues pour les décrets
 [^1]: 1 Conformément à la recommandation de la Cour des comptes, la mission Provision a été renommée Crédits non répartis en LFI pour 2015.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # 1 EXÉCUTION DES DEPENSES
 
@@ -155,7 +152,6 @@ En 2016, les crédits sont répartis directement par amendements en cours d’ex
 [^3]: 3 Cf. le référé de la Cour des comptes, Les subventions portant divers travaux d’intérêt local, 12 février 2015, dont une partie des observations concerne le fonctionnement de la réserve parlementaire 4 Conformément à l’observation de la note d’exécution budgétaire pour 2015.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### 2.2 Des besoins largement surévalués
 
@@ -192,7 +188,6 @@ On peut noter qu’à la différence de l’exercice 2015, le décret d’avance
 [^7]: 7 Comme le notent également MM. Bouvard et Carcenac dans le rapport fait au nom de la commission des finances du Sénat sur le PLF 2017
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 3 RECOMMANDATIONS DE LA COUR
 

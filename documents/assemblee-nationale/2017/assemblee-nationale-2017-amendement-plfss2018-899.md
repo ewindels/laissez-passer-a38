@@ -66,7 +66,6 @@ b) Le premier alinéa du II est supprimé ;
 « 3° Conditionnées dans des récipients destinés à la vente au détail soit directement, soit par l’intermédiaire d’un professionnel ;
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 13 N° 899 -->
 
 « 4° Dont le titre alcoométrique n’excède pas 1,2 % vol. ou, dans le cas des bières au sens de l’article 520 A, 0,5 % vol.
 
@@ -105,7 +104,6 @@ Les tarifs fixés aux II et III sont relevés au 1er janvier de chaque année à
 « V. – Pour son application à Mayotte, le montant de la contribution mentionnée au I est fixé à 7,31 euros par hectolitre au-dessus de 5 kilogrammes de sucres ajoutés par hectolitre.
 
 <!-- p. 3 -->
-<!-- entete-page: APRÈS ART. 13 N° 899 -->
 
 « VI. – La contribution est due à raison des boissons mentionnées au I par leurs fabricants établis en France, leurs importateurs et les personnes qui réalisent en France des acquisitions intracommunautaires, sur toutes les quantités livrées à titre onéreux ou gratuit.
 
@@ -126,7 +124,6 @@ II. – Le I entre en vigueur le 1er avril 2018.
 III. – Les pertes de recettes pour les organismes de sécurité sociale sont compensées à due concurrence par la majoration des droits mentionnés aux articles 575 et 575 A du code général des impôts.
 
 <!-- p. 4 -->
-<!-- entete-page: APRÈS ART. 13 N° 899 -->
 
 # EXPOSÉ SOMMAIRE
 
@@ -149,6 +146,5 @@ Enfin une récente étude de l’INRA2 montre que 15 à 27 % des sucres ajoutés
 Eu égard à cette situation, on ne peut se satisfaire d’une taxation qui frappe indistinctement boissons sucrées et non sucrées, d’une part, et parmi les boissons sucrées, impose au même niveau les sodas les plus nocifs et les boissons aromatisées faiblement sucrées.
 
 <!-- p. 5 -->
-<!-- entete-page: APRÈS ART. 13 N° 899 -->
 
 Il s’agit donc de revoir entièrement cette addition de taxation en favorisant les produits les plus appropriés pour la santé des consommateurs.

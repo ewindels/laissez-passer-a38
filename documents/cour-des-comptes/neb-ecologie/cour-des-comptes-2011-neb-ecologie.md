@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 1 -->
 
 ## MISSION INTERMINISTERIELLE
 
@@ -37,7 +36,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 3 -->
 
 # Mission interministérielle
 
@@ -64,7 +62,6 @@ errata: []
 ## Programme 217 – Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 5 -->
 
 ## Sommaire
 
@@ -91,7 +88,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 7 -->
 
 # Synthèse
 
@@ -118,7 +114,6 @@ La mission dispose de 10,02 Md€ d’autorisations d’engagement (AE) et de 9,
 Hors investissements d’avenir (un cinquième des crédits de la mission en 2010, 3,6 Md€), la consommation en AE a augmenté de 5 % soit 591 M€, sous l’effet notamment du contrat de partenariat pour l’écotaxe poids lourds. En revanche, la consommation en CP a baissé de 1 Y compris retraits d’AE. 2 Emplois donnés en périmètre de gestion. En loi de finances, ils deviennent : 61 885 hors opérateurs et 75 730 (opérateurs inclus). 3 Tous programmes confondus, y compris le programme interministériel 207-Délégation circulation et sécurité routières.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 2,09 %, soit 247 M€, malgré le complément de subvention (400 M€) versé à l’AFITF4. Les crédits d’investissement et d’entretien routier ont connu une réduction importante, ainsi que ceux destinés à l’ANGDM5 dont les bénéficiaires sont de moins en moins nombreux.
 
@@ -133,7 +128,6 @@ Les 41 dépenses fiscales de la mission sont évaluées à 2,86 Md€. Alors que
 [^4]: 4 Agence de financement des infrastructures de transport de France. 5 Agence nationale pour la garantie des mineurs.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 9 -->
 
 Les crédits d’intervention absorbent 5,78 Md€ d’AE, soit la moitié des crédits de la mission. Ils sont répartis inégalement entre les différents programmes et actions : 83 % relèvent du programme 203-Infrastructures et services de transport, qui porte notamment les subventions d’équilibre à Réseau ferré de France (2,34 Md€) et à l’AFITF (1,37 Md€). Ces dernières, qui absorbent deux tiers des crédits d’intervention, ont été stabilisées par le Premier ministre pour la période 2011-2013. En conséquence, les diminutions des dépenses discrétionnaires prévues par la loi de programmation 2011-2014 affecteront le tiers restant. Seules certaines dépenses de guichet à caractère social (programme 174-Énergie et après-mines et dans une moindre mesure programme 205-Sécurité et affaires maritimes), conditionnées par l’évolution des pyramides des âges, assurent une baisse certaine de la dépense (-57 M€ en 2011).
 
@@ -144,7 +138,6 @@ Les subventions pour charge de service public accordées aux nombreux opérateur
 À propos de l’exécution 2011, la Cour porte une appréciation d’ensemble nuancée. Le ministère a globalement atteint les objectifs assignés de maîtrise des emplois et de la dépense publique, dans un cadre parfois assoupli, au regard d’autres ministères, grâce au Grenelle de l’environnement. La principale observation critique a trait au financement des infrastructures de transports via l’AFITF, en raison de l’augmentation préoccupante des restes à payer en fin d’année et du caractère incomplet de la description des engagements financiers portés par elle. Ce constat, récurrent mais aggravé en 2011, affecte la soutenabilité, voire la sincérité et la régularité, de la gestion budgétaire de la mission. Le lien entre performance et budgétisation est très indirect : les indicateurs, encore nombreux, apportent un éclairage sur les actions menées sans pour autant influencer le calibrage des moyens.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -163,7 +156,6 @@ La Cour formule quatre principales recommandations au titre de l’exercice 2011
 - Retracer dans les documents budgétaires les dérogations accordées aux opérateurs relatives aux règles générales de maîtrise de la dépense publique, notamment en termes d’emplois et de fonctionnement.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 11 -->
 
 # Introduction
 
@@ -196,7 +188,6 @@ Neuf programmes la composent, sans changement par rapport aux deux exercices pr�
 [^6]: 6 1 975 000 emplois de l’État votés pour 2011.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 − 217 - Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer.
 
@@ -217,7 +208,6 @@ La crise économique, le plan de relance 2008-2009 et le grand emprunt pour les 
 Une large palette de mesures, comme celles sur les milieux naturels, aqueux ou marins et la ville durable, contribue au Grenelle de l’environnement. Les moyens qui y sont dédiés, ainsi que ceux destinés aux transports, par l’intermédiaire de l’agence de financement des infrastructures de transport de France, sont partiellement sanctuarisés pour la période 2011-2013 par décision du Premier ministre.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 13 -->
 
 ## I - LA PROGRAMMATION ET L’EXÉCUTION
 
@@ -244,7 +234,6 @@ Alors que l’année 2011 a été tendue en moyens de fonctionnement suite à la
 [^7]: 7 113 - Urbanisme, paysages, eau et biodiversité ; 159 - Information géographique et cartographique ; 170 - Météorologie et 181 - Prévention des risques. 8 Les moyens transférés du programme 217 du ministère en direction du programme 333-Moyens mutualisés des services déconcentrés au sein de la mission Direction de l’action du gouvernement ont été sur-calibrés dès la loi de finances.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La dépense et les emplois ont été partiellement maîtrisés dans les établissements qui ont bénéficié d’un régime assoupli au titre du Grenelle de l’Environnement. Si les principes généraux de mise en réserve des crédits et de baisse de fonctionnement ont été globalement appliqués aux opérateurs, la dépense globale de ces établissements n’a pas baissé, grâce à divers mécanismes compensateurs  : augmentation de la subvention allouée (par exemple à Météo-France pour un parc de radars) accroissement des emplois (à l’agence nationale de déchets radioactifs, ANDRA, et à l’agence de l’environnement et de la maîtrise de l’énergie ADEME9), ou augmentation de la fiscalité affectée (comme la taxe hydraulique pour Voies navigables de France et la taxe générale sur les activités polluantes pour ADEME).
 
@@ -261,7 +250,6 @@ La mission Écologie, développement et aménagement durables a connu de nombreu
 [^9]: 9 Avec 116 ETP sur trois ans à l’ANDRA pour la réalisation du projet d’entreposage et de stockage en couche géologique profonde de déchets radioactifs et avec 25 ETP sur trois ans à l’ADEME. 10 Rapport public de 2009.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 15 -->
 
 Enfin le périmètre ministériel a été modifié postérieurement à la publication du projet de loi de finances : la réorganisation gouvernementale du 14 novembre 2010 a eu pour effet de confier le pilotage du programme 207-Sécurité et circulation routières au ministre de l’intérieur et de mettre les programmes 174-Énergie, climat et après-mines, 181-Prévention des risques en co-pilotage du ministre en charge de l’écologie et du ministre de l’industrie. Ces trois programmes restent toutefois inscrits au sein de la mission.
 
@@ -274,7 +262,6 @@ Les crédits du programme 113-Urbanisme, paysages, eau et biodiversité sont sta
 Quelques dotations ont été accrues pour prendre en compte l’évolution de certains dispositifs. Ainsi, les crédits du programme 159-Information géographique et cartographique ont augmenté de 11,25 % (81,94 M€) pour permettre l’adaptation du modèle économique de l’Institut géographique national à une directive européenne ; il en est de même pour les crédits du programme 170-Météorologie (+4,75 % soit 198,28 M€) en vue du renouvellement du parc de radars de Météo-France. Enfin, la montée en charge des plans de prévention des risques technologiques et des plans de prévention des risques naturels, en loi de finances initiale suscite une croissance des autorisations d’engagement de 12,40 % au sein du programme 181-Prévention des risques. En revanche les crédits de paiement n’ont progressé pour cette dernière action que de 0,20 %, engendrant des restes à payer pour les prochaines années.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La loi de finances 2011 s’inscrit dans les tendances lourdes qui affectent le programme 203-Infrastructures et services de transport : sont reconduits le concours à Réseau ferré de France (2,49 Md€) et la subvention pour charge de service public à Voie navigable de France (58,60 M€). L’État a reconduit en 2011 la subvention d’équilibre (974 M€) à l’AFIFT et l’a complétée en gestion de 400 M€. Le mode fluvial a bénéficié d’une subvention de régénération du réseau au sein du budget de l’AFITF. La seule économie proposée au sein du programme 203-Infrastructures et services de transport a porté sur les crédits pour travaux d’entretien du réseau routier (-126,35 M€ en AE et -91,47 M€ en CP) mais des arbitrages au cours de la gestion ont annulé une partie de cette économie.
 
@@ -287,7 +274,6 @@ La programmation budgétaire ne  prend pas en compte l’ensemble des engagement
 Le caractère transparent de cet opérateur a déjà été souligné par la Cour et la pratique montre depuis plusieurs années que l’État doit lui verser une subvention d‘équilibre. En 2011, celui-ci l’aura ainsi subventionnée à hauteur de 1,37 Md€ après 1,25 Md€ en 2010. Parallèlement, l’AFIFT transfère en cours d’exercice à l’Etat par voie de fonds de concours les crédits relatifs aux opérations routières. Quand bien même ces fonds de concours font l’objet d’une mention et d’une estimation dans les annexes au projet de loi de finances, ils ne sont pas votés par le Parlement.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 17 -->
 
 En 2011, à l’initiative du contrôleur budgétaire et financier, des autorisations d’engagement conséquentes (3,41 Md€) ont été rattachées en cours d’année au budget de l’État par voie de fonds de concours, pour le dispositif de l’écotaxe poids lourd.
 
@@ -308,7 +294,6 @@ Enfin, les annulations en cours de gestion ont atteint 313,16 M€ en AE et 283,
 [^11]: 11 Le programme finance cependant une vingtaine d’établissements publics.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 5 - Un important programme support mis sous tension
 
@@ -321,7 +306,6 @@ Ainsi, le programme 113-Urbanisme, paysages, eau et biodiversité bien que centr
 Si les marges de manœuvre du programme support sont importantes en matière de plafond d’emplois, elles ne le sont pas en revanche pour la masse salariale et les crédits de fonctionnement. La programmation 2011 a été calibrée au plus juste pour les crédits de personnel et même sous-calibrée pour les crédits de fonctionnement du fait d’une surestimation des crédits à transférer aux services déconcentrés communs dans le cadre de la réforme de l’administration territoriale de l’État.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 19 -->
 
 ### C - LES DEPENSES DE L’EXERCICE
 
@@ -342,7 +326,6 @@ Fin 2011, le montant des AE affectées mais non engagées totalise 1,92 Md€ do
 [^12]: 12 Tous programmes confondus, y compris le programme interministériel 207-Délégation circulation et sécurité routières.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### 2 - L’évolution des dépenses par rapport à 2010
 
@@ -361,7 +344,6 @@ L’analyse pluriannuelle porte sur les trois dernières années en raison de l�
 [^13]: 13 Programmes 319, 320, 321.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 21 -->
 
 ## II - LE PILOTAGE DES MOYENS ALLOUÉS À
 
@@ -380,7 +362,6 @@ Par exception, la subvention d’équilibre allouée à l’AFITF a été exempt
 En cours de gestion, des gels supplémentaires ont porté sur 75,57 M€ de crédits. Ils n’ont pesé que sur quelques programmes : 31,64 M€ au titre de l’action en faveur de l’emploi mise en œuvre par la loi de finances rectificatives du 29 juillet 2011, 23,9 M€ sur des crédits reportés et des fonds de concours 2010 rattachés en 2011 visant à sécuriser le remboursement de la rémunération des ouvriers des parcs, et
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 20 M€ en vue de l’annulation de crédits par le décret d’avance du 30 novembre 2011.
 
@@ -403,7 +384,6 @@ Les reports d’autorisations d’engagement de 2010 sur 2011 sont relativement 
 Les reports de crédits de fonds de concours sont également conséquents: 12,34 % en AE et 18,07 % en CP (respectivement
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 23 -->
 
 268,58 M€ et 312,74 M€) du total des crédits rattachés en 2010 issus de fonds de concours.
 
@@ -422,7 +402,6 @@ Seuls les programmes 181-Prévention des risques et 217-Conduite et pilotage des
 Sur le programme 181, la fongibilité a permis de rembourser les salaires de personnels mis à disposition auprès de l’Autorité de sûreté nucléaire par le Commissariat à l’énergie atomique, l’Institut de radioprotection et de sûreté nucléaire, l’Assistance publique – Hôpitaux de Paris et l’Agence nationale pour la gestion des déchets radioactifs. Ces salaires sont budgétés sur le titre 2 (dépenses de personnel) mais exécutés en titre 3 (dépenses de fonctionnement). Le montant de la dotation correspondante est de 10,72 M€ et 8 M€ ont été utilisés en fongibilité. La LOLF prévoit que la présentation des crédits par titre est indicative. Cependant, comme la Cour l’avait déjà constaté les années précédentes, dès lors que ces mises à disposition seront remboursées en titre 3, la sincérité de la programmation voudrait que les crédits soient placés sur ce titre dès la programmation budgétaire.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Sur le programme 217, 6,07 M€ ont été mobilisés au titre de la fongibilité en fin d’exercice afin d’assurer certaines dépenses de fonctionnement. La gestion tendue des crédits sur ce programme nécessité la mise en place d’un plan de régulation des dépenses en cours d’exercice et l’annulation ou le report de certaines dépenses initialement prévues.
 
@@ -437,7 +416,6 @@ Concernant la globalisation, utilisée par les responsables de programmes dans l
 La gestion budgétaire des infrastructures de transport par l’intermédiaire de l’AFITF appelle des observations quant à la sincérité et l’universalité budgétaire de la programmation et la soutenabilité des engagements pris. Le contrat de partenariat pour la perception de l’écotaxe poids lourds (cf. annexe), mis en œuvre via l’AFITF, illustre une nouvelle fois l’éloignement des principes de la LOLF.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 25 -->
 
 En cours d’exercice 2011, à la demande du contrôleur budgétaire et comptable ministériel, il a été décidé de rattacher au budget de l’État une dépense de 3,41 Md€ initialement prévue au budget de l’AFITF, le partenariat sous-jacent étant un contrat qui engage les finances de l’État in fine. Alors même qu’ils seront exécutés sur le budget de l’État, les crédits de cette seule opération, qui représentent plus du tiers de la mission, n’ont donc pas été votés en loi de finances. Ils n’apparaissent pas dans les documents budgétaires, car ils devaient initialement être engagés et payés directement par l’AFITF. Ce mouvement de crédits met en exergue l’opacité d’un double mode de gestion budgétaire des infrastructures de transport (programme 203 et AFITF). L’information délivrée dans les annexes budgétaires ne permet pas d’identifier l’ensemble des dépenses dans ce domaine et la loi de finances 2011 ne retrace que certaines charges budgétaires, en contradiction avec l’article 6 de la LOLF14.
 
@@ -446,7 +424,6 @@ L’engagement de la dépense a été partiellement déconnecté du fait génér
 [^14]: 14 Principe d’universalité budgétaire : « Le budget décrit, pour une année, l’ensemble des recettes et des dépenses budgétaires de l’État ». 15 Circulaire budgétaire du 14 septembre 2005. 16 La loi organique n°2001-692 précise en son article 8 : « Pour une opération d'investissement, l'autorisation d'engagement couvre un ensemble cohérent et de nature à être mis en service ou exécuté sans adjonction. L’autorisation d ‘engagement afférente aux opérations menées en partenariat pour lesquelles l’Etat confie à un tiers une mission globale relative au financement d’investissements ainsi qu’à leur réalisation, leur maintenance, leur exploitation ou leur gestion couvre, dès l’année où le contrat est conclu, la totalité de l’engagement juridique ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### B - LA GESTION DES EMPLOIS
 
@@ -469,7 +446,6 @@ Le schéma d’emplois était bâti sur une hypothèse de départs à la retrait
 Le nombre de départs à la retraite a été inférieur à la prévision et s’est établi à 1 765 ETP. Le solde du schéma d’emplois étant maintenu et même légèrement accru, le taux de non remplacement est donc supérieur à celui prévu en loi de finances et atteint 75 % en 2011. Des suppressions d’emplois supérieures à l’objectif avaient également été constatées en 2010 (381 ETP) et 2008 (1 020 ETP), en revanche leur nombre avait été inférieur de 468 ETP à la prévision de 2009.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 27 -->
 
 Ainsi, le ministère au cours des quatre dernières années a supprimé 1 371 emplois de plus que la stricte application de la règle du non remplacement d’un agent sur deux partant à la retraite ne l’exige et seulement 75 de plus que l’objectif voté au cours des lois de finances successives. Cette différence témoigne des marges d’adaptation du ministère qui a pu dépasser les objectifs de suppression au cours des quatre années précédentes (5 041 contre 4 966) en dépit d’un nombre de départs en retraite réalisé inférieur de 973 aux prévisions.
 
@@ -486,7 +462,6 @@ Ce calcul ne tient toutefois pas compte de mesures accordées ponctuellement à 
 En 2009 et 2010, cette enveloppe intégrait en outre la prime de restructuration versée aux agents touchés par les réorganisations, un complément forfaitaire de 250 € versée aux agents du ministère concernés par la réorganisation, contrairement aux dispositions du décret 2008-366 du 17 avril 2008, lequel prévoit explicitement que les agents doivent être mutés ou déplacés.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### C - GESTION BUDGETAIRE ET DEMARCHE DE
 
@@ -509,7 +484,6 @@ L’indicateur « collecte sélective et recyclage des déchets ménagers » est
 L’indicateur « mise en œuvre de la stratégie nationale de développement durable » est issu de l’objectif « mobiliser les pouvoirs publics et la société civile en faveur du développement durable ». Il suit le développement des projets territoriaux de développement durable (PTDD), mesure centrale de la stratégie de développement durable. Les projets doivent suivre une procédure de reconnaissance pour être acceptés au regard des critères des agendas 21. La loi du 12 juillet 2010 portant engagement national pour l’environnement mentionne l’agenda 21 comme instrument possible de contractualisation avec les territoires sur la base des contrats « État-région ». Un premier sous indicateur mesure le taux d’acceptation des PTDD au regard des critères des agendas 21. Un deuxième sous indicateur mesure le nombre total de PTDD et d’agendas 21 locaux reconnus. Ce sous indicateur en valeur absolue a été introduit pour la première fois en 2011.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 29 -->
 
 Comme l’a observé précédemment la Cour, ces indicateurs, s’ils sont cohérents avec l’ensemble du dispositif des diverses lois et politiques liées au Grenelle, ont une faible couverture financière : ainsi, le volume des crédits directement concernés par l’indicateur 217.1.1 est de 2,6 M€, correspondant à l’enveloppe de crédits délégués aux services déconcentrés (DREAL) pour le soutien aux projets territoriaux de développement durable.
 
@@ -530,7 +504,6 @@ En effet, lorsqu’un indicateur est supprimé, il est presque toujours remplac�
 L’indicateur « nombre total pondéré de contrôles des installations classées sur effectifs de l’inspection (en ETPT) » n’a pas atteint sa cible en 2011 (25,2) avec un résultat prévisionnel de 24,7, comme en 2010 et 2009 (24,2 au lieu de 25,2, et 25,2 au lieu de 26). L’augmentation prévue du nombre des inspecteurs des installations classées ne s’est pas réalisée. En outre, l’impact de la réorganisation des services déconcentrés et les nouvelles missions de l’inspection avaient été sous estimés. L’indicateur reste inférieur à la cible mais s’améliore.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 L’indicateur « taux de recyclage des déchets d’emballages ménagers »  reste inférieur à la cible mais augmente régulièrement. La loi Grenelle 1 fixe un objectif de 75 % en 2012.
 
@@ -549,7 +522,6 @@ Le programme 217-Conduite et pilotage des politiques de l’écologie, de l’é
 L’Agence nationale pour la garantie des droits des mineurs distribue diverses prestations aux retraités des mines (pensions de retraites anticipées, logement, chauffage, etc.). L’enjeu de l’efficience du dispositif est important car les effectifs d’ayants droits diminuant de 4 à 5 % par an, le coût de la distribution des prestations (via notamment l’indicateur « coût de gestion/coût des prestations ») doit être maitrisé.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 31 -->
 
 Le ministère souligne fortement la distinction, voire la séparation stricte entre l’analyse de la performance et la construction budgétaire. Il évoque la tenue distincte de conférences de budgétisation et de performance (mars et mai).
 
@@ -572,7 +544,6 @@ Les exercices 2009, 2010 et 2011 se caractérisent par une relative stabilité d
 La loi de programmation des finances publiques pour les années 2009 à 2012 prévoyait pour la mission Écologie, développement et aménagement durables un plafond de CP de 9,92 Md€ en 2009 et 10,17 Md€ en 2010. La loi de programmation suivante a budgétisé 9,51 Md€ à périmètre courant pour 2011 (9,76 Md€ à périmètre constant). Le montant des crédits ouverts est toujours supérieur, notamment en AE, en raison d’importants reports affectant le programme relatif aux transports. L’écart moyen entre les crédits votés en loi de finances initiale et les crédits ouverts est de 3,14 Md€ en AE et de 1,56 Md€ en CP17 (+20,6 % en 2011).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les dépenses constatées en 2011 (9,35 Md€ en CP) sont supérieures au plafond de 9,17 Md€ prévu par le triennal 2009-2011 mais respectent le plafond du triennal 2011-2013 en raison d’une baisse des crédits des programmes relatif à l’énergie et aux transports en dépit de la subvention supplémentaire de 400 M€ allouée à l’AFITF. Par contre, en 2011, les fonds de concours rattachés ont été plus importants que prévu (+293 M€18).
 
@@ -589,7 +560,6 @@ La loi du 28 décembre 2010 de programmation des finances publiques pour les ann
 [^17]: 17 Annexe « Ecart avec l’exécution du budget triennal 2009-2011 ». 18 1,95 Md€ attendus en LFI 2011 et 2,25 Md€ exécutés (données d’exécution 2011). 19 Le plan de relance a apporté 940 M€ en AE et 519 M€ en CP à la mission, RAP 2009.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 33 -->
 
 a) Hausse mécanique des dépenses du CAS pensions et rigidité à la
 
@@ -612,7 +582,6 @@ c) L’insoutenabilité financière de l’AFITF accentuée par le doublement de
 Le risque budgétaire majeur découle des engagements de l’AFITF pris depuis 2005. L’AFITF étant un organisme sans autonomie financière réelle ses obligations sont assumées, in fine, par l’État.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Fin 2011, les restes à payer de l’AFITF s’élèvent à 14,17 Md€, correspondant à des engagements de 27,65 Md€ couverts par des CP à hauteur de 13,48 Md€ sur la période 2005-2011. Ils ont doublé entre 2010 et 2011.
 
@@ -655,7 +624,6 @@ Les ressources dont dispose l’AFITF (redevance domaniale, taxe d’aménagemen
 La croissance des engagements de l’agence et la faiblesse de ses recettes font peser un risque sur le budget de l’État.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 35 -->
 
 #### 3 - Appréciation sur l’usage des documents pluriannuels
 
@@ -676,7 +644,6 @@ En 2011, leur réduction est sensible. Les 41 dépenses fiscales principales s�
 En revanche, la dépense croît entre 2010 et 2011 (+73 M€) pour les 40 autres dépenses fiscales de manière significative pour quatre d’entre elles (+63 M€), et trois nouvelles dépenses fiscales ont été votées en 2011, pour 10 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Une dépense fiscale a atteint en 2010 sa fin d’incidence budgétaire, deux autres en 2011 pour un montant total estimé de 7 M€. Quatre dépenses fiscales (52 M€ au total en 2011) l’atteindront en 2012.
 
@@ -693,7 +660,6 @@ Le ministère explique la médiocrité de ces estimations par la multiplicité d
 [^20]: 20 Somme des valeurs absolues des écarts sur les 14 mesures
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 37 -->
 
 Pour 2012, le montant de la prévision 2011 de 8 des 11 dépenses fiscales les plus importantes a été reconduit faute de données disponibles, pour un montant total de 691 M€ (sur 2,2  Md€ représentés par les 11 dépenses fiscales les plus importantes, dont 1,4 Md€ pour le CIDD). Hors CIDD, cela représente 87% du montant des autres dépenses fiscales.
 
@@ -706,7 +672,6 @@ Les dépenses fiscales principales du programme 203-Infrastructures et services 
 Sur les autres programmes de la mission, les dépenses fiscales sont majoritairement de nature incitative, afin d’encourager certains comportements. L’incitation s’adresse directement à la population ciblée, à une exception près. Les dépenses fiscales du programme 174 visent pour l’essentiel l’objectif n°1 (« maîtriser l’énergie en réduisant la consommation et en développant l’usage des énergies renouvelables »), par une réduction de la consommation ou en orientant vers l’utilisation d’énergies renouvelables. L’exonération de taxe intérieure de consommation sur le gaz naturel des ménages et des réseaux de chaleur poursuit cependant un objectif ambigu au regard des objectifs du 21 TICPE : taxe intérieure de consommation sur les produits énergétiques.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 programme : en soutenant les prix à la consommation du gaz naturel pour les ménages, cette dépense va dans le sens d’un développement de la consommation d’une énergie fossile, en contradiction avec l’objectif n°1 susmentionné22. L’objectif initial de la mesure, qui vaut toujours, était d’éviter une augmentation du cout de l’énergie pour les ménages lors de la création de la TICGN23 en 1986.
 
@@ -723,7 +688,6 @@ Les dépenses fiscales de la mission, avec un montant total de 2,86 Md€ en 201
 Les crédits d’intervention votés représentent en 2011 la moitié des crédits totaux de la mission, avec près de 5 Md€ d’autorisations d’engagement. Ils sont concentrés sur les programmes 203-Infrastructures de transport (91% des crédits du programme), 174-Énergie, climat et après-mines (92 % des crédits du programme), et dans une moindre mesure sur les programmes 113-Urbanisme, paysages, 22 Le comité d’évaluation des niches fiscales estime que le gaz présente certains avantages (moins d’émissions polluantes que d’autres énergies fossiles, transport sans nuisances, complémentaire des énergies renouvelables et de l’électricité) qui justifient de qualifier comme positif l’effet sur l’environnement de cette mesure. 23 Taxe intérieure de consommation sur le gaz naturel.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 39 -->
 
 eau et biodiversité, 181-Prévention des risques et 205-Sécurité et affaires maritimes.
 
@@ -744,7 +708,6 @@ Le concours à RFF pour la gestion de l’infrastructure porte sur la redevance 
 Une part importante du programme sur les transports concerne des opérations d’entretien, d’aménagement ou de construction d’infrastructures routières, de transports collectifs et ferroviaires, portuaires ou aéroportuaires. Les crédits issus de l’AFITF y contribuent.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les bénéficiaires en sont les gestionnaires des infrastructures. La marge de manœuvre sur ces dépenses s’avère relativement faible pour le gestionnaire de programme :
 
@@ -769,7 +732,6 @@ La subvention à la Compagnie générale maritime et financière compense des su
 Deux autres dispositifs sociaux, la subvention à l’Établissement national des invalides de la Marine (pour exonération de charges sociales), et les versements à l’ACOSS et à Pôle emploi (exonérations de charges sociales et patronales pour les armements maritimes à passagers) augmentent de 6,46 M€ sur la période 2007-2011, corrélés au nombre d’armements maritimes fortement dépendant des aléas économiques du secteur.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 41 -->
 
 Le dispositif dit « non-marin » (remboursement des charges sociales des navigants non affiliés à l’ENIM) s’éteint progressivement, passant de 4,67 M€ en 2007 à 1 M€ en 2011 et disparaîtra complètement en 2012.
 
@@ -786,7 +748,6 @@ L’évolution des dépenses d’intervention est particulière puisqu’elle in
 Les crédits pour ces derniers ont été peu utilisés : 36,98 M€ d’AE et 6,53 M€ de CP sur respectivement 91,30 M€ et 21,30 M€ inscrits. Les crédits de délaissement et d’expropriation (procédures longues) n’ont pu être engagés dans leur totalité. Des mesures de réduction des risques à la source, dont les entreprises sont bénéficiaires, leur ont parfois été préférées lorsqu’elles s’avéraient moins coûteuses.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 f) Programme 174-Energie, climat et après-mines
 
@@ -807,7 +768,6 @@ La programmation triennale des crédits de titre 6 est encadrée par deux contra
 − les priorités du Grenelle de l’environnement, dont les crédits ont été préservés ; 24 Agence nationale pour la garantie des droits des mineurs (ANGDDM), Caisse autonome nationale de Sécurité sociale dans les mines (CANSSM), Caisse nationale des industries électriques et gazières (CNIEG), Mines de potasse d’Alsace (MDPA) et Fonds d’industrialisation des bassins miniers (FIBM)
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 43 -->
 
 − la montée en puissance des plans de prévention des risques technologiques, qui représentent sur 2011-2013 100, 140, puis 200 M€ en autorisations d’engagement. A terme, la nouvelle écotaxe « poids lourds » confortera les ressources de l’AFITF et l’évolution des péages de RFF (orientation des tarifs sur les coûts d’infrastructure) autorisera un moindre concours de l’État. Cependant, ces dispositifs demanderont du temps pour rendre pleinement leurs effets et la dépense devra être maintenue dans l’intervalle. Sur le programme 113, quelques marges de manœuvre réduites sont apparues suite au transfert de certaines dépenses vers les opérateurs.
 
@@ -824,7 +784,6 @@ Cependant, il n’existe que peu de perspectives de réduction ou de redéploiem
 − La subvention à l’AFITF (24 % des crédits du titre 6 en 2011) stabilisée en principe sur 2011-2013 au niveau de  974 M€ par an a été revue à la hausse pour 2012 (1,12 Md€). La perception de l’écotaxe poids lourd à partir de 2013 devrait mettre fin à cette subvention à terme mais son maintien sera nécessaire jusqu’en 201425 pour équilibrer le budget pluriannuel de l’AFITF, en dépit d’une prévision de recettes de taxe poids lourd sur 2012-2014 chiffrée à 2,87 Md€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 − La subvention à RFF (40 % des crédits d’intervention en 2011) ne diminuera que si les objectifs du contrat de performance État-RFF sont atteints, grâce à la stabilisation du coût de l’infrastructure et à la croissance des recettes commerciales. − La montée en charge des plans de préventions des risques technologiques obère les possibilités de réduction de la dépense.
 
@@ -843,7 +802,6 @@ La mission compte trente-huit opérateurs principaux26 en 2011 sur 584 opérateu
 [^25]: 25 Décision interministérielle du 1er octobre 2010 sur le budget pluriannuel de l’AFITF. 26 ADEME - Agence de l'environnement et de la maîtrise de l'énergie, AFITF - Agence de financement des infrastructures de transport de France, Agence des aires marines protégées, six Agences de l'eau, ANDRA - Agence nationale pour la gestion des déchets radioactifs, ANGDM - Agence nationale pour la garantie des droits des mineurs, CEDRE - Centre de documentation, de recherche et d'expérimentation sur les pollutions accidentelles des eaux, CELRL - Conservatoire de l'espace littoral et des rivages lacustres, CITEPA - Centre interprofessionnel technique d'études de la pollution atmosphérique, ENPC - École nationale des Ponts et Chaussées, ENSM - École nationale supérieure maritime, ENTPE - École nationale des travaux publics de l'État, EPSF - Établissement public de sécurité ferroviaire, Établissement public du Marais poitevin, GEODERIS - Groupement d'Intérêt Public INERIS/BRGM, GIP ATEN - Atelier technique des espaces naturels, IGN - Institut géographique national, INERIS - Institut national de l'environnement industriel et des risques, Météo-France, ONCFS - Office national de la chasse et de la faune sauvage, ONEMA - Office national de l'eau et des milieux aquatiques, dix Parcs nationaux, Réserves naturelles de France, VNF - Voies navigables de France.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 45 -->
 
 a) Un effectif assez stable
 
@@ -862,7 +820,6 @@ Les subventions, toutes catégories confondues29, aux opérateurs ont été mult
 [^27]: 27 Le ministère du développement durable créé en 2007 englobe les anciens ministères de l’écologie et de l’équipement. Cela a conduit à d’importants changements de périmètre limitant les comparaisons possibles. Ainsi le périmètre du programme 113, qui compte un nombre important d’opérateurs, n’est stabilisé que depuis 2009. 28 Neuf établissements réalisent les opérations immobilières et foncières pour l’aménagement ultérieur des terrains. Ils sont financés par une taxe affectée (taxe spéciale d’équipement) et par des subventions. 29 Charges de service public (catégorie 32, titre 3), dotations en fonds propres (catégorie 72) et transferts ou crédits d’intervention en direction de tiers, bénéficiaires finaux (titre 6), selon la circulaire du Budget n°1BLF-09-3023 du 22 mai 2009.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les charges de service public, soit le tiers30 des subventions versées aux opérateurs, ont crû de 30 % en quatre ans avec une hausse significative en 2009 due à l’apparition de la subvention d’équilibre à l’AFITF. Ce concours budgétaire prend le relais de la dotation initiale de quatre milliards d’euros, prélevée sur le produit des cessions en 2006 des parts de l’État dans les sociétés publiques concessionnaires d’autoroutes.
 
@@ -881,7 +838,6 @@ Le suivi financier des recettes et des dépenses des opérateurs, en particulier
 [^30]: 30 Sans la subvention de l’AFITF, créée en 2009, qui avoisine un milliard d’euros. 31 Agence de financement des infrastructures de transports de France (AFITF), six agences de l’eau, ADEME, dix parcs nationaux ou agence des parcs, conservatoire de l’espace littoral et des rivages lacustres, Office national de la chasse et de la faune sauvage, Institut géographique national, Météo France, Institut national de l'environnement industriel et des risques et Voies navigables de France.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 47 -->
 
 c) Une part croissante des emplois chez les opérateurs par rapport au
 
@@ -900,7 +856,6 @@ Les crédits des opérateurs devaient être mis en réserve au taux réduit de 0
 [^32]: 32 Le plafond d’emploi du nouvel établissement du Marais poitevin est pris sur celui de la mission. 33 Cette part est un maximum car le plafond ministériel s’exprime en ETPT tandis que le plafond opérateurs est exprimé en ETP. 34 Une tolérance a été accordée pour leur requalification, à la marge, en emplois sous plafond du fait de l’élargissement du critère (neuf emplois concernés à l’ADÈME).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Au total, la mise en réserve des dotations aux opérateurs a été allégée de 0,53 M€ Cette réserve représente plus de 14 M€, soit 1,55 % des subventions pour charges de service public des opérateurs de la mission. Les crédits gelés ont été pour la plupart annulés en cours de gestion, même si quelques opérateurs ont bénéficié de moyens complémentaires en cours d’année (ADEME pour la remise en état de sites pollués, Météo-France pour son parc radars).
 
@@ -917,7 +872,6 @@ L’effort global demandé aux opérateurs a donc été atténué en raison du G
 [^35]: 35 Lettre du Premier ministre au ministre de l’écologie du 7 juillet 2010. 36 Avec un coût moyen d’un emploi au ministère, faute de moyennes chez les opérateurs ;
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 49 -->
 
 Les emplois hors plafond rémunérés par les opérateurs de la mission ont évolué en quatre ans de 672 à 841 en trois ans, soit une progression de 10 % par an.
 
@@ -940,7 +894,6 @@ D’autres opérateurs ne sont pas concernés par les indicateurs de la mission,
 [^37]: 37 Recours au droit de véto du ministère du Budget pour lever l’opposition de l’Agence Adour-Garonne. 38 « Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports » et « Développer la part des modes alternatifs à la route dans les déplacements des personnes et le transport des marchandises ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le lien entre objectifs, indicateurs et opérateurs est donc variable : étroit pour les opérateurs quasi-superposables à des programmes (IGN) mais très ténu dans le cas de l’AFITF.
 
@@ -959,7 +912,6 @@ Le ministère a rendu compte des suites données aux 17 recommandations antérie
 Enfin, l’une des recommandations considérée comme « faite » n’a connue qu’une réalisation très partielle. La Cour demandait que la programmation de l’AFITF soit inscrite de façon explicite dans le PAP, notamment le total de ses restes à payer depuis sa création. Or, seuls figurent dans le volet « opérateur » du PAP 2012 les autorisations d’engagement du budget primitif de 2011 qui s’élèvent à 6,4 Md€. Les restes à payer, en augmentation croissante depuis 2005, qui s’élèvent à 14,17 Md€ ne figurent dans aucun document budgétaire.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 51 -->
 
 ### B - RECAPITULATIF DES RECOMMANDATIONS
 
@@ -978,12 +930,10 @@ l’AFITF pour le compte de l’État ;
 jacentes, du stock d’engagements restant à honorer et des restes à payer correspondants. Les engagements pris par le conseil d’administration de l’AFITF, donnant lieu à paiements sur le budget de l’AFITF et sur le budget de l’État doivent être mieux explicités dans les documents de programmation budgétaire ; 9. Rechercher une simplification du dispositif d’ensemble des indicateurs de programme pour la performance, qui restent nombreux. Par ailleurs la Cour recommande de :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 \10. Réduire les dépenses d’intervention discrétionnaires comme demandé par la loi de programmation 2011-2014 ; 11. Retracer dans les documents budgétaires les dérogations accordées aux opérateurs relatives aux règles générales de maîtrise de la dépense publique, notamment en termes d’emplois et de fonctionnement.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 53 -->
 
 ## V - ANNEXE
 
@@ -1002,7 +952,6 @@ Engagements pluriannuels de l’AFITF : le conseil d’administration de l’AFI
 [^39]: 39 Décret n°2004-1317 du 26 novembre 2004, modifié par les décrets n°2006-894 du 18 juillet 2006 et n°2009-1370 du 10 novembre 2009
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les flux financiers croisés en 2011: En 2011, l’État a versé, outre la subvention d’équilibre inscrite dans le projet de loi de finances (974 M€), 400 M€ supplémentaires au titre du produit de la remise en concession de l’A63. De l’AFITF, ont été rattachés au budget général par voie de fonds de concours, 4,89 Md€ d’autorisations d’engagement et 1,98 Md€ de crédits de paiement. Parmi ces fonds de concours, 3,41 Md€ étaient liés au contrat de partenariat.
 
@@ -1031,7 +980,6 @@ Objet du contrat de partenariat : l’écotaxe poids lourds est l’une des mesu
 [^40]: 40 Article 153 de la loi n°2008-1425 de finances pour 2009.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE DEVELOPPEMENT ET AMENAGEMENT 55 -->
 
 La conclusion du contrat confiant à un prestataire extérieur le dispositif de perception de la taxe et sa signature relèvent du ministre chargé des transports41 : il  a été signé le 20 octobre 2011 sous la forme d’un partenariat public-privé avec une filiale de la société Autostrade per l’Italia SpA. Le contrat comprend le financement, la conception, la réalisation, l’exploitation, l’entretien et la maintenance du dispositif de perception et de contrôle de la taxe (équipements embarqués et équipements de contrôle), ainsi que la perception de la taxe et son reversement à l’Etat. Il a été conclu pour une durée totale de 13 ans et 3 mois, dont 21 mois de déploiement du dispositif. Il est prévu que la taxe soit perçue à partir de juin 2013.
 

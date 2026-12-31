@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -95,7 +94,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -106,7 +104,6 @@ Le compte retrace :
 - en recettes : les remboursements d’avances correspondant au produit de la taxe instituée à l’article 1011 bis du code général des impôts, déduction faite des frais d’assiette et de recouvrement et du montant des intérêts sur les avances.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -137,7 +134,6 @@ Le compte retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -149,7 +145,6 @@ Le compte retrace :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -170,7 +165,6 @@ Le compte retrace :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -184,7 +178,6 @@ Le compte retrace :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -204,7 +197,6 @@ Le compte retrace :
 # PROGRAMME 871
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 15 -->
 
 ### PROGRAMME 871
 
@@ -219,7 +211,6 @@ AVANCES AU TITRE DU PAIEMENT DE L’AIDE À L’ACQUISITION DE VÉHICULES PROPRE
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -252,7 +243,6 @@ En 2011, sur 2,17 millions de véhicules immatriculés, 31,9 % émettent moins d
 ### INDICATEUR 1.2 Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres CRÉDITS DU PROGRAMME Programme n° 871 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -287,7 +277,6 @@ En 2011, sur 2,17 millions de véhicules immatriculés, 31,9 % émettent moins d
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -314,7 +303,6 @@ En 2011, sur 2,17 millions de véhicules immatriculés, 31,9 % émettent moins d
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres CRÉDITS DU PROGRAMME Programme n° 871 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -336,7 +324,6 @@ En 2011, sur 2,17 millions de véhicules immatriculés, 31,9 % émettent moins d
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -358,7 +345,6 @@ En 2011, sur 2,17 millions de véhicules immatriculés, 31,9 % émettent moins d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 871 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -372,7 +358,6 @@ En 2011, sur 2,17 millions de véhicules immatriculés, 31,9 % émettent moins d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -383,7 +368,6 @@ Le programme 871 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 871 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -428,7 +412,6 @@ La création du dispositif de bonus-malus à la fin 2007, a permis de réduire s
 En 2011, sur 2,17 millions de véhicules immatriculés, près de 32 % émettent moins de 110 g CO2/km (et sont donc potentiellement bénéficiaires du bonus) alors qu’un peu plus de 11 % de véhicules émettent plus de 150 g CO2/km (et sont donc passibles du malus). La moyenne des émissions de véhicules neufs immatriculés en 2011 atteint à la fin de l’année 127 g CO2/km.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 La part des véhicules bénéficiant d’un bonus s’élève à 31,9 % sur l’ensemble de l’année 2011. Sur la base de tranches différentes, en 2010 la part des immatriculations bénéficiant du bonus s’élevait à 49,9 %.
 
@@ -451,7 +434,6 @@ Sans qu’il soit possible simplement de mesurer chacune de ces composantes, on 
 Le marché des véhicules hybrides (carboné+électricité) voit ses immatriculations progresser de façon très marquée (+ 56 %), mais demeure modeste avec 7 230 véhicules immatriculés en 2011. Ce marché avait progressé régulièrement pour atteindre près de 1 000 véhicules par mois en début 2010 date à laquelle Toyota a procédé à des rappels massifs de sécurité (aux USA notamment, mais également en Europe). Depuis le marché avait fondu, puis redémarré lentement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -472,7 +454,6 @@ Le marché des véhicules hybrides (carboné+électricité) voit ses immatricula
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -593,7 +574,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^393]: 393 895 465 393 895 465 0
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -639,7 +619,6 @@ Ces dépenses constituent des erreurs d’imputation qui auraient normalement du
 On constate que la part de marché des modèles de véhicules peu émetteurs de CO2 continue de progresser : les émissions moyennes des immatriculations neuves en France passent ainsi de 149 gCO2/km en 2007 à 140 gCO2/km en 2008, 133 gCO2/km sur l'année 2009, 130 gCO2/km en 2010 et 127 gCO2/km en 2011, alors que la diminution sur base historique avant la mise en place du bonus-malus était de l'ordre de 1 à 2 gCO2/km/an.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les dépenses liées au paiement d’une aide à l’acquisition d’un véhicule peu polluant ont représenté un peu moins de 400 M€ en 2011, soit 8,9 % de plus que les crédits ouverts en LFI.
 
@@ -650,7 +629,6 @@ Du fait de l’insuffisance des crédits initialement prévus, 35 M€ de crédi
 # PROGRAMME 872
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 31 -->
 
 ### PROGRAMME 872
 
@@ -665,7 +643,6 @@ AVANCES AU TITRE DU PAIEMENT DE LA MAJORATION DE L’AIDE À L’ACQUISITION DE 
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -702,7 +679,6 @@ La fin de la prime à la casse entraîne la réactivation du « superbonus » à
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction CRÉDITS DU PROGRAMME simultanée d’un véhicule de plus de quinze ans Programme n° 872 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -735,7 +711,6 @@ La fin de la prime à la casse entraîne la réactivation du « superbonus » à
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -764,7 +739,6 @@ La fin de la prime à la casse entraîne la réactivation du « superbonus » à
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction CRÉDITS DU PROGRAMME simultanée d’un véhicule de plus de quinze ans Programme n° 872 35 -->
 
 <!-- tableau id=p035-t236 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -782,7 +756,6 @@ La fin de la prime à la casse entraîne la réactivation du « superbonus » à
 (*) y.c. FDC et ADP
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -797,7 +770,6 @@ La fin de la prime à la casse entraîne la réactivation du « superbonus » à
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction RAPPEL DE LA PRÉSENTATION DU PROGRAMME simultanée d’un véhicule de plus de quinze ans Programme n° 872 37 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -811,7 +783,6 @@ La fin de la prime à la casse entraîne la réactivation du « superbonus » à
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -822,7 +793,6 @@ Le programme 872 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction OBJECTIFS ET INDICATEURS DE PERFORMANCE simultanée d’un véhicule de plus de quinze ans Programme n° 872 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -849,7 +819,6 @@ Source des données : MEDDTL/CGDD/Observatoire statistique des transports, notam
 En 2011, le nombre de véhicules bénéficiaires du « superbonus » s’est avéré inférieur à la prévision initiale. Ce dispositif avait été gelé provisoirement en 2009 et 2010, au bénéfice du dispositif de « prime à la casse » mis en place dans le cadre du plan de relance de l’économie. Cette insuffisance de retour d’expérience sur le « superbonus » a rendu particulièrement délicat l’exercice de prévision.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -870,7 +839,6 @@ En 2011, le nombre de véhicules bénéficiaires du « superbonus » s’est av�
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction JUSTIFICATION AU PREMIER EURO simultanée d’un véhicule de plus de quinze ans Programme n° 872 41 -->
 
 <!-- tableau id=p041-t170 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -906,7 +874,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 

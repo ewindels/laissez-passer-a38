@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -152,7 +151,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## ACTION EXTÉRIEURE DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -185,7 +183,6 @@ L’action du ministère de l’Europe et des Affaires étrangères (MEAE) au se
 Trois programmes budgétaires concourent à l’accomplissement de ces objectifs au sein de la mission « Action extérieure de l’État », à hauteur de 2,93 milliards d’euros en crédits de paiement.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Action extérieure de l'État Mission 9 -->
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE (105)
 
@@ -216,7 +213,6 @@ Parmi les évolutions notables du prochain budget figurent :
 Enfin, les efforts de rationalisation entrepris dans le cadre de l’initiative « Action publique 2022 » et de la réforme des réseaux de l’État à l’étranger seront appelés à se poursuivre, dans le cadre d’une gestion dynamique tenant compte des imprévus et de l’évolution possible des priorités et des besoins.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### FRANÇAIS A L'ÉTRANGER ET AFFAIRES CONSULAIRES (151)
 
@@ -243,7 +239,6 @@ Cette politique se décline selon les principaux axes stratégiques suivants :
 - Le développement de l’enseignement francophone, en participant notamment au développement du réseau des établissements français à l’étranger et sa sécurisation, et poursuivant une double vocation au service des communautés françaises expatriées et prônant l’excellence pour tous ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Action extérieure de l'État Mission 11 -->
 
 - La promotion de la francophonie et de la langue française, afin de renforcer son attractivité et son usage, y compris au sein des enceintes internationales ;
 
@@ -280,7 +275,6 @@ Les actions financées par ce programme sont mises en œuvre par l’administrat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### OBJECTIF 2 : Développer l'attractivité de la France (P185)
 
@@ -296,7 +290,6 @@ Les actions financées par ce programme sont mises en œuvre par l’administrat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -337,7 +330,6 @@ Les actions financées par ce programme sont mises en œuvre par l’administrat
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -367,7 +359,6 @@ Les actions financées par ce programme sont mises en œuvre par l’administrat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 15 -->
 
 <!-- tableau id=p015-t138 pages=15 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -395,7 +386,6 @@ Les actions financées par ce programme sont mises en œuvre par l’administrat
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -427,7 +417,6 @@ Les actions financées par ce programme sont mises en œuvre par l’administrat
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 17 -->
 
 <!-- tableau id=p017-t138 pages=17 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -467,7 +456,6 @@ Les actions financées par ce programme sont mises en œuvre par l’administrat
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -500,7 +488,6 @@ Les moyens du programme 105 visent à la mise en œuvre de ces objectifs diploma
 - L'objectif n° 2 « Promouvoir le multilatéralisme et agir pour un Europe souveraine, unie, démocratique » se traduit par le financement de quatre-vingt-trois organisations internationales et européennes ainsi que d'autres instruments Internationaux auxquels la France est partie ( 717,7 M€). Cela exprime notre volonté d'être un acteur de premier plan en faveur du multilatéralisme et de participer de manière active au traitement des questions globales (sécurité, environnement, commerce, énergie). Les opérations de maintien de la paix représentent 40,9 % des crédits comptabilisés pour la réalisation de cet objectif.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde PRÉSENTATION STRATÉGIQUE Programme n° 105 21 -->
 
 - L'objectif n° 3 « Assurer un service diplomatique efficient et de qualité » veille à assurer le fonctionnement du réseau diplomatique (254,5 M€), indispensable pour relayer et mettre en œuvre les décisions prises par les plus hautes autorités de l'État. Ce réseau évolue constamment pour s'adapter à un monde en pleine transformation et répondre à des défis toujours plus nombreux. Dans le cadre de la réforme des réseaux de l'État à l'étranger, l'essentiel des crédits de fonctionnement et de déplacement actuellement gérés par les autres administrations à l'étranger, les implantations immobilières de bureau ou résidentielles relevant précédemment des autres ministères présents à l’étranger ainsi que 411 ETP correspondant à des fonctions supports ont été transférés au ministère, essentiellement sur le programme 105.
 
@@ -537,7 +524,6 @@ Les dépenses de fonctionnement des directions dédiées à la conduite d'ensemb
 ### INDICATEUR 3.5 Efficience de la fonction achat
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -568,7 +554,6 @@ Le MEAE poursuivra en 2021 son action relative au traitement des crises, notamme
 - Région des Grands Lacs : dialogue politique et coopération avec la République démocratique du Congo (RDC), qui prendra en 2021 la présidence de l’Union Africaine (UA), et reste confrontée à de nombreux défis dont l’épidémie d’Ebola récemment classée par l’OMS comme urgence de santé internationale ; poursuite de la relance de la relation avec le Rwanda ;possible relance de notre coopération au Burundi à la faveur du renouvellement politique permis par les élections de mai 2020 ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 23 -->
 
 - Poursuite de la stabilisation et de la reconstruction de la République centrafricaine (RCA), avec une vigilance accrue sur l’activité de la Russie et ses conséquences pour l’action des partenaires internationaux ; recherche d’une sortie de crise au Cameroun , en particulier dans les régions du Nord-Ouest et du Sud-Ouest (NOSO) ;
 
@@ -607,7 +592,6 @@ Le MEAE poursuivra en 2021 son action relative au traitement des crises, notamme
 - Conférence en soutien de la souveraineté de l’Irak.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 #### Europe centrale et orientale :
 
@@ -656,7 +640,6 @@ Le MEAE poursuivra en 2021 son action relative au traitement des crises, notamme
 Le MEAE est largement engagé dans les questions stratégiques et de sécurité, notamment à travers notre positionnement au sein de l’Alliance atlantique, notre participation à l’Europe de la défense, l'accompagnement politico-diplomatique de nos opérations militaires extérieures, la lutte contre la prolifération des armes de destruction massive, la maîtrise des armements, la sécurité des activités dans l’espace, la lutte contre le terrorisme et la criminalité organisée, la lutte contre les drogues et les conduites addictives. En 2021, cet engagement se poursuivra notamment autour des actions suivantes :
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 25 -->
 
 Portées par la Direction des Affaires Stratégiques, de Sécurité et du Désarment (ASD)
 
@@ -675,7 +658,6 @@ La DCSD met en œuvre la coopération structurelle de sécurité et de défense 
 L’année 2021 sera le premier exercice annuel postérieur à la pandémie de covid-19.  Le budget 2021 devra constituer dans ce contexte le levier permettant d’adapter notre coopération de sécurité, de défense et de protection civile  aux défis auxquels nos partenaires doivent faire face. L’épidémie a démontré que notre sécurité dépend du succès de nos partenaires à endiguer ces risques, notamment sanitaires. L’action de la  DCSD dans les domaines de la sécurité intérieure, de la défense mais aussi de la protection civile, constitue à cet égard l’un des instruments majeurs d’intervention, durables et fiables de la protection des intérêts français.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 - Pandémie de covid-19
 
@@ -706,7 +688,6 @@ La protection des biens publics mondiaux et des forêts tropicales est une prior
 Dans le cadre des feuilles de route française et européenne visant à accompagner les candidatures d’adhésion à l’UE de nouveaux États des Balkans, la DCSD prévoit la mise en place progressive d’une école régionale de cybersécurité dans cette sous-région, dont le déploiement pourrait débuter fin 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 27 -->
 
 - Action de l’État en mer et sécurité maritime en Océan indien :
 
@@ -746,7 +727,6 @@ Ainsi déterminée, la prévision 2021 actualisée de l’indicateur de la polit
 En 2021, apparaît un nouveau sous-indicateur évaluant le taux de réalisation des objectifs de coopération de sécurité et de défense. La cible que se fixe la DCSD pour l’année 2021 est de 90%. Les objectifs de coopération de sécurité et de défense pour l’année 2021, correspondant notamment aux six priorités mentionnées ci-dessus. Au-delà, cet indicateur rendra compte des priorités et objectifs fixés par le prochain plan d’action stratégique de la direction de la coopération de sécurité et de défense.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.2 – Veiller à la sécurité des Français à l'étranger
 
@@ -789,7 +769,6 @@ Introduit lors du PAP 2020, il a été évalué a posteriori sur 2019. Lors des 
 Il n’y a pas eu en 2020 de crise ayant donné au CDCS l’occasion ou l’opportunité d’effectuer une mesure pertinente de cet indicateur. A l’issue du temps fort de la crise liée à la pandémie de covid19 qu’a représenté pour le CDCS l’opération massive de retour en France de 370 000 Français de passage et vulnérables depuis l’étranger, tous les compatriotes signalés – souvent par eux-mêmes d’ailleurs pour des raisons sanitaires – ont été localisés, pris en charge et/ou rapatriés. Cela donne une mesure (sans enjeu) de 100%.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 29 -->
 
 La cible demeure d’approcher le plus possible du taux de 100 % et le Centre de crise et de soutien se fixe pour objectif en 2021 d’améliorer sa performance et de dépasser les 95 %.
 
@@ -822,7 +801,6 @@ Les principales négociations suivies par le MEAE dans les enceintes internation
 - Conférence Pékin+25 (promotion de l’égalité entre hommes et femmes) : la participation de la France à haut niveau permettra de relancer la dynamique autour des droits des femmes et du Forum Génération Égalité après la pandémie de covid-19. Face aux États conservateurs de plus en plus décomplexés dans leurs stratégies de remise en cause des droits des femmes, le leadership international de la France sur ce sujet est reconnu et attendu par tous nos partenaires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 #### AXE 2 : LES PRINCIPALES RÉFORMES APPORTÉES AU FONCTIONNEMENT ET A L’ARCHITECTURE DES ORGANISATIONS INTERNATIONALES
 
@@ -845,7 +823,6 @@ L’Union européenne (UE) constitue notre premier cercle d’influence et une p
 - Négociations sur le cadre financier pluriannuel (CFP) post-2020 et le fonds de relance dans le contexte de l’épidémie de covid-19 : la proposition de la Commission pour le prochain CFP, présentée en mai 2018, a fait l’objet d’un accord entre chefs d’État ou de gouvernement au Conseil européen des 17-21 juillet. L’accord porte à la fois sur le CFP 2021-2027, dont le volume s’élèvera à 1074 Md€ en engagements et sur un fonds de relance en réponse à la crise sanitaire d’une durée de trois ans (2021-2023) qui prendra la forme d’un emprunt commun des 27 États membres, lancé par la Commission, d’un montant total de 750 Md€ (dont 390 Mds€ de subventions). Cet emprunt sera rendu possible par une hausse des plafonds de la Décision sur les ressources propres, qui devra être révisée et faire l’objet d’une ratification par les 27 États membres. Les priorités de la France dans le compromis final sont satisfaites : le montant de la politique agricole commune augmente par rapport à la période 2021-2027, nos intérêts dans la politique de cohésion (« régions en transition » et régions ultra-périphériques et pays et territoires d’Outre-mer) sont préservés, les montants dédiés à la jeunesse et à l’innovation seront par ailleurs en nette augmentation et un budget sera pour la première fois consacré à la défense. Sur le plan de relance, les deux priorités défendues par la France ont été également satisfaites (conserver un niveau élevé de dotations budgétaires et voir les fonds affectées aux régions et pays les plus touchés par la crise). Sur le volet des ressources, les rabais sont reconduits mais de nouvelles ressources propres vont être lancées : création d’une ressource assise sur le stock de plastique non recyclé et invitation de la Commission à présenter rapidement des propositions instituant un Mécanisme d’ajustement carbone aux frontières et une taxe sur le numérique.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 31 -->
 
 - Volet externe
 
@@ -856,7 +833,6 @@ L’Union européenne (UE) constitue notre premier cercle d’influence et une p
 - . Action extérieure au Sahel : la France a été particulièrement engagée au Sahel en 2020, en s’imposant comme force de proposition et en jouant un rôle moteur pour mobiliser l’engagement européen et international dans la région (de l’action contre le terrorisme jusqu’au développement). En janvier 2020, suite au Sommet de Pau et à la demande des Sahéliens, la France a annoncé la mise en place la Coalition pour le Sahel, officiellement lancée le 28 avril dernier lors de la VTC UE-G5 Sahel. La Coalition pour le Sahel a tenu sa première réunion ministérielle en format plénier le 12 juin dernier, avec 60 participants dont 45 ministres et secrétaires d’État, confirmant le succès de la démarche d’internationalisation de l’initiative prise au Sommet de Pau. Une deuxième réunion ministérielle de la Coalition se tiendra en novembre. L’année 2021 sera marquée par la poursuite de cette dynamique d’internationalisation et d’européanisation de l’action de la Coalition, qui se matérialisera entre autres par le déménagement du Secrétariat de la Coalition pour le Sahel à Bruxelles après le Sommet de la Coalition prévu début 2021 dans l’un des États du G5 Sahel. En 2021, il s’agira de poursuivre et consolider la coordination des actions militaires, de renforcement des capacités militaires, de renforcement des capacités des forces de sécurité intérieures et de développement sur le terrain. Il s’agira également de continuer à promouvoir les résultats concrets obtenus sur le terrain pour maintenir et renforcer le niveau d’engagement de nos partenaires. La nouvelle stratégie de l’Union européenne pour le Sahel qui devrait être adoptée à l’automne 2020 sera le cadre privilégié de l’action de l’UE et de ses États membres dans la région en 2021.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 - Volet bilatéral
 
@@ -900,7 +876,6 @@ Sous-indicateur 2.1.1.
 Pour la première fois depuis cinq ans, en juillet 2020 l’Assemblée générale des Nations-Unies a approuvé une hausse, à périmètre constant, du budget des opérations de maintien.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 33 -->
 
 Pour 2021, il est envisagé un retour à la baisse du budget des OMP. Une hypothèse qui repose à la fois sur un «  effet d’assiette » (fermeture programmée de la MINUAD et absence de création d’une nouvelle OMP), et sur un effet barème.
 
@@ -942,7 +917,6 @@ Si la crise sanitaire a eu pour conséquence de considérablement réduire le no
 Sur le volet bilatéral, l’activité est restée très soutenue y compris durant la crise sanitaire et le confinement. Les sous-directions bilatérales ont également dû faire face à une très importante activité de parangonnage durant la crise (mesures sanitaires, contrôle aux frontières etc..) en liaison avec nos postes et la Task Force Coronavirus. L’année 2021 restera dense en matière de préparation de dossiers bilatéraux, alors que nous entrons dans la phase active de la préparation de la PFUE 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.3 – Promouvoir les objectifs environnementaux à l'international
 
@@ -991,7 +965,6 @@ Les spécificités du ministère, notamment sa forte présence à l’étranger,
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 35 -->
 
 Précisions méthodologiques
 
@@ -1031,7 +1004,6 @@ Précisions méthodologiques
 Source des données : direction des ressources humaines, direction des systèmes d’information, direction des affaires financières.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Mode de calcul :
 
@@ -1082,7 +1054,6 @@ Précisions méthodologiques
 Source des données : direction de l’immobilier et de la logistique, direction des ressources humaines, direction des affaires financières.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 37 -->
 
 Mode de calcul :
 
@@ -1131,7 +1102,6 @@ L'augmentation des crédits liés à l'activité de l'entretien lourd va permett
 L'indicateur,  Ratio entretien lourd /     SUB , qui est destiné à mesurer par m² de SUB les dépenses immobilisées de gros entretien - rénovation (GER) augmente donc de façon significative , passant de 14,25 en 2020 à 31,27 en 2021, ce qui correspond à la moyenne des efforts d'entretien du parc immobilier par l'état propriétaire.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Concernant l’entretien lourd en France, il est majoritairement employé à financer le marché multi techniques (maintenance de l’ensemble des sites), ainsi que des opérations de travaux (rénovation de sanitaires sur le site du QO, rénovation du système d’eau chaude sanitaire au quai d’Orsay, remise à niveau des ascenseurs,..).
 
@@ -1181,7 +1151,6 @@ En ce qui concerne les projets immobiliers, la date d’initialisation d’un pr
 En 2020, le MEAE participe à deux grands projets informatiques parmi les 50 projets sensibles de l’État identifiés par la direction interministérielle des systèmes d’information et de communication (DINSIC). Les projets transverses, portés par plusieurs ministères, ne sont plus inclus dans le calcul de cet indicateur depuis 2018.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 39 -->
 
 <!-- tableau id=p039-t133 pages=39 -->
 | Projets DINSIC | Initialisation | Coût prévisionnel TTC (en M€) | Coût révisé TTC (en M€) | Durée prévisionnelle (en année) | Durée révisée (en année) |
@@ -1217,7 +1186,6 @@ Le projet CROCUS, successeur de «Corège», concerne le déploiement d’un nou
 A compter du RAP 2019, seules les opérations financées sur les crédits du programme 105 sont prises en compte pour le calcul de cet indicateur.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Concernant l’étranger , les dépassements en coût et en délai des opérations en phase « travaux » sont généralement induits par une modification en cours de projet du cahier des charges ou par des décalages de calendrier.
 
@@ -1264,7 +1232,6 @@ Gains relatifs aux actions d’achats = montants de référence sur la durée de
 Gains ramenés sur une base annuelle.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 41 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1277,7 +1244,6 @@ Concernant la prévision 2021, la cible est équivalente au réalisé 2019, et c
 - L’incertitude non mesurable à ce jour, des effets de la crise sanitaire sur les projets d’achat à venir notamment dans le cas de de report ou d’annulation
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1312,7 +1278,6 @@ Concernant la prévision 2021, la cible est équivalente au réalisé 2019, et c
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 43 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1345,7 +1310,6 @@ Concernant la prévision 2021, la cible est équivalente au réalisé 2019, et c
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p044-t226 pages=44 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1367,7 +1331,6 @@ Concernant la prévision 2021, la cible est équivalente au réalisé 2019, et c
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1411,7 +1374,6 @@ Enfin, il couvre des dépenses d’investissement notamment en matière de syst�
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p046-t256 pages=46 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1460,7 +1422,6 @@ Le transfert sortant concerne la prise en charge financière de la déléguée d
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 47 -->
 
 1 - L’évolution du plafond d’emplois du ministère de l’Europe et des affaires étrangères pour l’année 2021 découle de :
 
@@ -1507,7 +1468,6 @@ Le schéma d’emplois traduit un objectif de stabilité des effectifs. Il perme
 Au total, en 2021, le plafond d’autorisation d’emplois connaîtra donc une légère hausse  de 39  ETPT, du fait de l’effet report du schéma d’emplois 2020 et de l’impact des transferts. Il s’établira à 13 563 ETPT.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p048-t178 pages=48 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1551,7 +1511,6 @@ Au niveau ministériel, le remplacement des partants est assuré dans la limite 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 49 -->
 
 N.B. : les personnels relevant des catégories G3 « CDD et volontaires internationaux » et G4 « militaires » pouvant être affectés soit en administration centrale, soit à l’étranger, il n’est pas possible de les ventiler, en prévision, selon cet axe. Ils sont donc inscrits par défaut dans la rubrique « Autres ».
 
@@ -1602,7 +1561,6 @@ Action 6 : SOUTIEN
 - Directions dont l’action soutient et prolonge l’action diplomatique : Protocole, direction des archives, direction de la communication et de la presse.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Action 7 : RÉSEAU DIPLOMATIQUE
 
@@ -1643,7 +1601,6 @@ Le montant de la contribution employeur au CAS pensions s’élève à 168,1 M�
 Le montant prévu au titre du versement de l'allocation d'aide au retour à l'emploi (ARE) s'élève à 3,36 M€ pour l'ensemble des programmes du MEAE pour un nombre prévisionnel de bénéficiaires de 400. Le montant prévu sur le programme 105 est de 0,6 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 51 -->
 
 <!-- tableau id=p051-t141 pages=51 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1695,7 +1652,6 @@ Le GVT positif du programme 105 est évalué à 4,4 M€ (soit 0,77 % de la ma
 Enfin, la ligne « Autres » de la rubrique "Autres variations des dépenses de personnel" intègre principalement les crédits nécessaires à la couverture de l’extension en année pleine de l’effet change prix sur les indemnités de résidence à l’étranger (connu en juillet 2020) ainsi qu’une estimation de l’effet prix pour 2021 sur les rémunérations des
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ADL et les indemnités de résidence à l’étranger. La ligne « Autres variations des dépenses de personnel » intègre également les prévisions d'économies relatives à la suppression progressive de l'IE-CSG (en application du décret n°2015-492 du 29 avril 2015) pour un montant marginal de -0,4 M€.
 
@@ -1734,7 +1690,6 @@ Pour la catégorie G4, les coûts d’entrée sont en augmentation et supérieur
 Pour la catégorie d’emplois G5 des agents de droit local (non soumis au CAS pensions), il convient de préciser que les régimes sur lesquels reposent les charges patronales hors CAS évoluent sensiblement selon les législations et organismes locaux. Enfin, les coûts d'entrée sont en moyenne supérieurs aux coûts des sortants en raison du recrutement d'agents de droit local sur des postes davantage qualifiés et à la transformation de postes de G2 en postes G5.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 53 -->
 
 <!-- tableau id=p053-t174 pages=53 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1768,7 +1723,6 @@ Pour 2021, outre le protocole PPCR au profit des agents titulaires, la revaloris
 - des mesures réglementaires de revalorisation annuelle pour les agents CDD et CDI, des mesures d’ajustement de la cartographie des indemnités des agents titulaires et CDI, et des mesures de revalorisation de la rémunération des nouveaux agents contractuels des filières spécialisées.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p054-t136 pages=54 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1799,12 +1753,10 @@ Les associations suivantes bénéficient de subventions, dont le montant en 2021
 La dotation « prévention / secours » concerne les frais médicaux (analyses, consultations) liés aux visites de départ en poste et le fonctionnement du service de la médecine de prévention. Elle inclut aussi la prise en charge d’éventuels frais médicaux exceptionnels d’agents de droit local (ADL), ainsi que les frais médicaux de ces agents dans 15 pays dans lesquels le système de couverture santé est défaillant.  Cette dernière catégorie de dépenses à destination des ADL a connu ces dernières années une forte augmentation qui pourrait se poursuivre en 2021 du fait de la situation sanitaire mondiale.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 55 -->
 
 Les autres types de dépenses concernent notamment les fêtes de Noël de Paris et de Nantes pour les enfants d’agents jusqu'à 12 ans révolus, le paiement des consultants spécialisés (psychologue, notaire, avocat...) mis à disposition des agents par le service social à Paris et à Nantes et l’adhésion du ministère au Centre inter-entreprise de l'expatriation (CINDEX) et à l’International Dual Career Network (ICDN), organismes permettant aux conjoints d’agents de bénéficier de certains avantages lorsqu’ils suivent leur conjoint en poste à l’étranger.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1848,7 +1800,6 @@ L'outil de comptabilité à l'étranger « Crocus », successeur de « Corège �
 En raison de la crise sanitaire et du confinement, le développement de Crocus a été interrompu pendant un peu plus de deux mois. La reprise s'est faite progressivement. L'objectif de déploiement d'une version complète au 1er janvier 2021 ne pourra pas être tenu en raison du retard pris durant le confinement ; par conséquent ce déploiement est décalé d'un an. Une nouvelle version de l’application sera déployée fin 2020, fournissant les fonctionnalités nécessaires pour que les postes situés dans la zone euro puissent utiliser l’application dès janvier 2021 (13 pays concernés).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 57 -->
 
 ### GAINS DU PROJET
 
@@ -1892,7 +1843,6 @@ Le projet « Saphir » (système d’archivage pour l’histoire, l’informatio
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p058-t130 pages=58 -->
 - **Titre** : Évolution du coût et de la durée
@@ -1914,7 +1864,6 @@ Le projet s'inscrit dans le « cadre stratégique commun de modernisation des ar
 Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont difficilement chiffrables étant donné qu'il est question d'une valeur non destructive ; le projet ne permet pas d'engendrer des gains, mais de se prémunir d'une perte.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 59 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1955,7 +1904,6 @@ Les engagements non couverts au 31 décembre 2020 sont estimés à 114 M€ et c
 - des restes à payer sur divers engagements non soldés en fin de gestion à l'administration centrale ou à l'étranger.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2007,7 +1955,6 @@ Les dépenses hors titre 2 de l'action n°1 "Coordination de l'action diplomatiq
 La dotation de l'enveloppe  visites en France de chefs d’État et de gouvernement est destinée à couvrir les dépenses liées aux visites d'État, officielles, ou de travail des chefs d'État et de gouvernement étrangers en France. Les visites d’État (5% de l'activité), au format le plus important, se caractérisent par un pavoisement spécifique de certains édifices publics et d’artères de la ville de Paris et peuvent s’accompagner de déplacements en région. Le coût global d’une visite d’État est en moyenne de 0,14 M€. Les visites de travail représentent environ 70% de l’ensemble des visites (environ soixante-dix par an), les visites officielles environ 15% (une quinzaine de visites) et les autres visites 15% (une quinzaine de visites).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 61 -->
 
 La dotation relative à l'accueil des personnalités concerne les frais occasionnés par l'ouverture des pavillons ou des salons d'honneur dans les aéroports de Paris et de Strasbourg ainsi que la délivrance de badges d’accès aux personnels des ambassades étrangères en France.
 
@@ -2041,7 +1988,6 @@ La dotation conférences intermédiaires permet de couvrir les frais liés à de
 Les déplacements ministériels couvrent les frais de transport et d’hébergement des délégations ministérielles. Le nombre de missions et de missionnaires varie en fonction de l’activité politique du ministère et du contexte international.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits de fonctionnement de l'hôtel du ministre correspondent aux dépenses liées à l’activité quotidienne du cabinet du ministre et des cabinets du ministre délégué chargé du commerce extérieur et de l’attractivité, du secrétaire d’État chargé du tourisme, des Français de l’étranger et de la francophonie ainsi que du secrétaire d’État chargé des affaires européennes. Ces dépenses contribuent à la mise en œuvre de la politique étrangère et à la promotion de notre diplomatie auprès d’interlocuteurs étrangers et français, à l’occasion d’événements internationaux lorsqu’ils sont organisés au sein de l’hôtel du ministre et/ou du château de la Celle Saint Cloud. Les dépenses à l'extérieur de l'hôtel du ministre regroupent le financement des événements internationaux lorsque ceux-ci sont organisés sur le territoire national, hors des emprises citées supra.
 
@@ -2075,7 +2021,6 @@ Les autres actions de communication sont destinées à informer et faire compren
 - le site internet France Diplomatie disponible en six langues (français, anglais, allemand, espagnol, arabe et russe), qui attire 1,6 million de visiteurs par mois, et les 270 sites des postes ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 63 -->
 
 - le compte Twitter de France Diplomatie, qui compte 1,1 million d'abonnés en langue française auxquels il faut ajouter 500 000 abonnés dans les autres langues, et les 163 comptes Twitter des postes qui rassemblent également 1,1 million d'abonnés ;
 
@@ -2121,7 +2066,6 @@ Les crédits du centre de crise et de soutien (CDCS) devraient être utilisés c
 Les dépenses hors titre 2 de l'action n° 2 "Action européenne" s'élèvent à 45,66 M€. L'action regroupe les dépenses réalisées au titre des contributions européennes (44,95 M€) et les activités hors contributions (0,71 M€).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p064-t150 pages=64 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2179,7 +2123,6 @@ Le ministère adopte une position vigilante visant à contenir la hausse structu
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 65 -->
 
 ### ACTION 36,4 %
 
@@ -2211,7 +2154,6 @@ Le niveau des contributions françaises est fonction de la quote-part applicable
 En outre, il convient de noter que d’autres ministères sont responsables du versement de certaines autres contributions obligatoires de la France à des organisations internationales dont l'activité et les enjeux sont circonscrits à leur domaine de compétence sectoriel, sans impact plus large sur le système international et les relations internationales.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Au sein du ministère, plusieurs directions, thématiques ou géographiques, sont chargées de suivre l’action des organisations internationales rattachées au programme, d’y définir les positions françaises et d’effectuer, en lien avec la direction des affaires financières, le suivi des contributions internationales correspondantes. Le ministère s’appuie par ailleurs sur le réseau des représentations permanentes de la France. Il entretient des relations étroites avec le Parlement et la société civile en vue de prendre en compte leurs préoccupations et propositions et d’expliquer et valoriser les positions de la France dans les négociations internationales.
 
@@ -2269,7 +2211,6 @@ Toutes les contributions payables en devises ont été valorisées en euros aux 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 67 -->
 
 En juillet 2020, l’Assemblée générale a, pour la première fois depuis 2014, approuvé un budget pour les OMP en légère hausse à périmètre constant (6,58 Mds $ pour le biennium 2020-2021 contre 6,52 Mds $ pour le précédent) afin de faire face aux imprévus liés à l'épidémie de covid-19. Néanmoins, cette hausse globale du budget des OMP ne s’est pas traduite par une augmentation sur le programme 105 en raison d’un taux de budgétisation euro-dollar favorable.
 
@@ -2309,7 +2250,6 @@ Par ailleurs, il convient de souligner que si la Mission des Nations unies pour 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les contributions internationales en euros sont en hausse par rapport à la LFI pour 2020, ce qui permettra d’accentuer l’effort français de 17M€ dans les domaines suivants:
 
@@ -2352,7 +2292,6 @@ Les contributions internationales en euros sont en hausse par rapport à la LFI 
 Les contributions internationales en devises enregistrent une baisse de 6,6M€ par rapport à la LFI 2020, principalement grâce au renforcement de l'euro vis-à-vis du dollar.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 69 -->
 
 ### ACTION 5,7 %
 
@@ -2390,7 +2329,6 @@ Depuis 2018 et la prolongation par le MEAE du plan d'action gouvernemental contr
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p070-t120 pages=70 -->
 |  | AE=CP |
@@ -2427,7 +2365,6 @@ Les objectifs poursuivis par les différents projets de la DCSD relèvent notamm
 Les actions consacrées à la formation de l'encadrement (défense et sécurité) des partenaires sont évaluées à 22,48 M€.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 71 -->
 
 La formation recouvre en priorité les modes d'actions suivants :
 
@@ -2462,7 +2399,6 @@ Les actions consacrées à l’ingénierie de sécurité et de défense sont év
 L'expertise conceptuelle, technique et logistique met les savoir-faire français à la disposition du pays ou de l'organisation bénéficiaire dans tous les domaines ayant trait à la (re)structuration des forces armées et de sécurité par l'intermédiaire d'audits, d'évaluations et d'appui à la mise en œuvre dans une grande variété de disciplines : organisation des armées, directions ou services (finances, ressources humaines, administration), expertise technique spécifique sur une capacité ou un équipement, santé, commandement, etc.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Ces actions se décomposent de la manière suivante :
 
@@ -2485,7 +2421,6 @@ Ces actions se décomposent de la manière suivante :
 - l’acheminement des matériels et équipements (0,7 M€) concerne le transport par voie terrestre, maritime ou aérienne vers les pays bénéficiaires des matériels et équipements achetés par la DCSD.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 73 -->
 
 ### ACTION 13,4 %
 
@@ -2539,7 +2474,6 @@ Les crédits dédiés aux frais de mission des services sont directement liés �
 Les incertitudes liées à la crise sanitaire ne permettent pas de prévoir une diminution des frais de missions des services en France dans la mesure où, même dans l'hypothèse d'une diminution du nombre de missions, le coût des déplacements est en augmentation.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En outre, le ministère compensera les émissions de CO2 générées par les déplacements aériens de ses agents, conformément aux engagements de l'État pour des services publics éco-responsables (circulaire du Premier ministre du 25 février 2020). Le périmètre de cette compensation tient compte des impératifs de mobilité des agents. Une augmentation de 0,25M€ est prévue à ce titre et permettra de financer des projets de lutte contre les émissions de gaz à effet de serre.
 
@@ -2574,7 +2508,6 @@ L'enveloppe de la formation professionnelle et des concours augmente de 0,33M€
 Le plafond de la prise en charge des frais de scolarité d’une quarantaine d’apprentis par an a été relevé de 80 000€ afin de faire face à la hausse des frais de scolarité des apprentis. Ce montant passe de 3 000 € à 5 000 € par an et par apprenti.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 75 -->
 
 Le déploiement au sein des postes du nouveau logiciel de gestion comptable Crocus est en cours. Il a néanmoins été retardé : seuls 14 pays vont basculer à compter du 1er janvier 2021, contre une prévision initiale de la moitié des postes. Dans ces conditions, une centaine d'agents vont être formés en 2020 au lieu des 360 prévus initialement. Pour faire face aux frais de formations et déplacements des agents et des formateurs, et afin de développer une base école informatique, une enveloppe de 0,25M€ a été prévue en 2021, en complément des 0,25M€ prévus lors de la programmation pluriannuelle en 2018, une enveloppe de 0,5M€ a été prévue en 2021, en complément des 0,5M€ prévus lors de la programmation pluriannuelle en 2018. »
 
@@ -2601,7 +2534,6 @@ Les crédits de l'enveloppe action sociale sont détaillés dans la partie relat
 L'enveloppe divers est consacrée aux dépenses relatives aux frais de justice et contentieux, au remboursement de mises à disposition, à l'impression du magazine « Correspondances » et de l'annuaire diplomatique ainsi qu'aux contributions au fonds pour l’insertion des personnes handicapées dans la fonction publique et celles dues au titre du dispositif des nominations équilibrées. Par ailleurs, des dépenses liées aux aménagements de postes de travail en faveur des agents en situation de handicap (outils numériques et logiciels dédiés, matériels spécifiques et prestations pour compenser les conséquences du handicap) ainsi que des actions de sensibilisation et de communication autour du handicap en milieu professionnel sont également prises en charges sur cette ligne et permettent au ministère de poursuivre sa politique volontariste dans ce domaine.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits pour l'accompagnement des volontaires internationaux, des agents contractuels et experts seront consacrés au marché de protection sociale des volontaires internationaux, et en particulier les cotisations mensuelles de cette catégorie d’agents (82,95 € par agent). Sont également prévues diverses dépenses d'expertises, des licences correspondant à un logiciel d’e-recrutement ainsi que les dépenses d’accompagnement des agents contractuels en fin de mission (formation, aide au retour à l’emploi y compris les frais de gestion dans le cadre d'une convention conclue avec Pôle emploi).
 
@@ -2640,7 +2572,6 @@ Les solutions d’impression recouvrent la location des copieurs multifonctions 
 Les crédits de la rubrique télécommunications individuelles sont dévolus aux solutions de téléphonie fixe et mobile ainsi qu’à l’audiovisuel (projection et visioconférence) mis à disposition des utilisateurs individuels et des services en administration centrale et dans les postes diplomatiques, soit sous la forme matérielle (téléphones fixes et portables, vidéoprojecteurs, câblage), soit d’abonnement ou de facturation individuelle ou collective. Elle comprend l’intégralité des coûts des solutions de mobilité hybrides (voix-données).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 77 -->
 
 La modernisation de l’infrastructure Visio interne au ministère se poursuit, mais la crise liée au covid-19 a démontré la nécessité de prévoir également une interconnexion de celle-ci avec des dispositifs extérieurs.
 
@@ -2669,7 +2600,6 @@ Les crédits du domaine des moyens généraux sont consacrés aux applications d
 Enfin, concernant le domaine de la gestion du système d’information, les crédits permettront la modernisation des différents composants de la filière de développement de l'infrastructure logicielle Hornet, la maintenance des référentiels transversaux et celle des différents annuaires et messagerie.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Services mutualisés
 
@@ -2706,7 +2636,6 @@ Le loyer et les charges locatives associés au bâtiment des archives diplomatiq
 L'activité entretien lourd France est dédiée au marché multi-technique pour la maintenance préventive des sites franciliens et nantais. Elle a fait l'objet d'une important remise à niveau en 2018 compte tenu de la vétusté des infrastructures constatée sur plusieurs sites franciliens et nantais et du transfert sur le programme budgétaire (préalablement sur le programme 723). L'enveloppe passera de 7.5 M€ à 9 M€ en 2021 et permettra notamment de financer des opérations sur les sites nantais qui présentent d’importants besoins.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 79 -->
 
 <!-- tableau id=p079-t133 pages=79 -->
 - **Titre** : 5) Sécurité en France
@@ -2739,7 +2668,6 @@ Le respect de la réglementation sur les normes incendie induit notamment la pr�
 Les dépenses hors titre 2 de l'action n° 7 "Réseau diplomatique" regroupent les moyens des postes diplomatiques et consulaires et se décomposent en crédits de fonctionnement (188,27 M€ en AE et   189,17 M€ en CP) et en dépenses d'investissement (102,39 M€ en AE et 65,39 M€ en CP). Il s'agit des dépenses de fonctionnement et d'investissement réalisées par les ambassades (fonctionnement courant, frais de représentation, véhicules, etc.) ainsi que les dépenses liées à l'immobilier à l'étranger telles que l'entretien et la maintenance, les locations ou encore l'entretien lourd ou la sécurisation des emprises. Cette action comprend également les indemnités de changement de résidence qui sont liées aux voyages réalisés par les agents en application de leur statut (mutations, congés, indemnisation).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p080-t150 pages=80 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2783,7 +2711,6 @@ Dans le cadre de la préparation de leur budget 2021, les postes diplomatiques e
 Les crédits de fonctionnement courant représentent environ 50% de ce budget et regroupent des dépenses très diverses (contrats de prestations de services : nettoyage, entretien des espaces verts, location, entretien des matériels techniques et de reprographie, frais postaux et de valise diplomatique, frais de tournées, achats de fournitures, de mobilier et de petit matériel, entretien et assurance du parc automobile, taxes et impôts, etc.). Les dépenses contractuelles sont tendanciellement inflationnistes : les révisions tarifaires ne sont pas maîtrisables dès lors qu’elles sont liées aux politiques salariales locales et à l’inflation dans les différents pays. Le ministère fixe l'objectif d'une remise en concurrence régulière, tous les trois ou quatre ans, afin de réduire les prix ou d'améliorer les prestations, ainsi que d'une coordination avec les opérateurs.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 81 -->
 
 Les frais postaux et de valise diplomatique ont vocation à diminuer en raison de la dématérialisation des envois (par exemple, les comptabilités des postes seront à l'avenir transmises via l'application Crocus en cours de déploiement).
 
@@ -2815,7 +2742,6 @@ Une provision est établie pour les contentieux et transactions sur contrats d'a
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La dotation consacrée à l'entretien et à la maintenance à l'étranger ,  augmentée de 0,76M€ par rapport à 2020, permettra de procéder aux interventions de petit entretien rendues indispensables par le vieillissement et la dégradation accélérés de certains bâtiments, notamment en raison de conditions climatiques parfois rigoureuses. Les dépenses d'entretien immobilier qui concernent l'isolation et l'éclairage permettent à terme de poursuivre les efforts de maîtrise des consommations énergétiques.
 
@@ -2834,7 +2760,6 @@ Au-delà de la nécessité de pouvoir engager de nouvelles opérations, une sens
 Les locations immobilières à l'étranger représentent 431 contrats de location associés à leurs cautions, charges connexes et taxes. Le paiement de 30 de ces baux est directement effectué depuis l’administration centrale. La plupart des engagements juridiques sont annuels, exception faite de la zone euro où la création de baux pluriannuels est une obligation imposée depuis plusieurs années. Néanmoins, la transition des pays situés en zone euro et de la Moldavie vers le logiciel de gestion Crocus nécessite la fermeture de ces baux pluriannuels. A ce jour, il en reste 9 dont 6 vont être fermés temporairement en fin d’année 2020. La fermeture de ces baux pluriannuels, qui contenaient une réserve d’AE en prévision de paiements 2021, implique un besoin accru d’AE en 2021. Ces dépenses locatives à l’étranger sont soumises à une forte variabilité (évolution du périmètre tout au long de l’année à la suite des situations locales et des décisions de la Commission interministérielle chargée d'émettre un avis sur les opérations immobilières de l'État à l'étranger) et sont très sensibles aux fluctuations du taux de change des devises (73% des baux sont libellés en devises – 59 monnaies différentes - dont 84 baux représentant environ 9M€ sont payés en dollars américains).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 83 -->
 
 ### 3) Indemnités de changement de résidence
 
@@ -2870,7 +2795,6 @@ Les dépenses d’investissement en sécurité passive sont liées à l’obliga
 La mise en œuvre du plan de sécurisation de nos implantations à l'étranger, par financement depuis le CAS 723, arrivera bientôt à son terme. L'augmentation de l'enveloppe consacrée à la sécurité passive en 2021 vise à doter le MEAE des moyens nécessaires à l'entretien de ces nouvelles installations. Ces crédits consacrés aux investissements lourds de sécurité permettront une réduction des effectifs de sécurité (policiers et gendarmes expatriés, recrutés locaux) mais aussi de procéder à la sécurisation des sites classés en zone non prioritaire.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’enveloppe des véhicules blindés est dédiée au renouvellement et au renforcement du parc automobile entrepris depuis 2016. Elle couvre également la maintenance de ces véhicules (environ 20 000€/véhicule/an) ; dans le cadre de la réforme des réseaux de l’État à l’étranger, 21 véhicules ont été transférés au MEAE, sans attribution de crédits supplémentaires.
 
@@ -2889,7 +2813,6 @@ L'enveloppe consacrée aux frais de déménagement des gendarmes est basée sur 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2914,7 +2837,6 @@ La diffusion, la promotion et l’enseignement français et en français sont au
 Notre action en faveur de la langue française s'articule avec celle engagée dans le domaine de l'éducation, pour lequel la France a renforcé son action (versement de 200 M€ au partenariat mondial pour l'éducation (PME) sur le triennium 2018/2020porté par la mission « Aide publique au développement »). Le réseau de coopération et d’action culturelle met en œuvre une politique active de soutien à la langue française dans les systèmes éducatifs locaux avec des objectifs qualitatifs accrus. La formation initiale et continue des enseignants constitue par ailleurs un axe majeur de nos actions. Le ministère continuera ainsi à soutenir en 2021 la Fédération internationale des professeurs de français (FIPF), qui regroupe 80 000 membres bénévoles représentant 200 associations d’enseignants dans plus de 120 pays.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Diplomatie culturelle et d'influence Programme n° 185 87 -->
 
 Dans le cadre de cette stratégie globale, le développement du réseau des établissements d’enseignement français à l’étranger et de l’enseignement bilingue francophone dans les systèmes éducatifs étrangers est l'une des priorités de notre action. Le Président de la République a assigné un objectif de doublement des effectifs d’élèves scolarisés dans les établissements d’enseignement français à l’étranger d’ici 2030. Le ministère de l’Europe et des affaires étrangères (MEAE) a travaillé, en 2019, en collaboration avec le ministère de l’éducation nationale, de la jeunesse et des sports (MENJS) à l’élaboration d’un plan de développement de l’enseignement français à l’étranger rendu public le 3 octobre 2019 et qui continuera à être mis en œuvre en 2021. Il vise à attirer de nouveaux publics, à mobiliser de nouveaux partenaires et à garantir la présence d’enseignants qualifiés dans les établissements.
 
@@ -2933,7 +2855,6 @@ Dans la compétition mondiale pour attirer un nombre croissant d’étudiants (2
 La compétition mondiale pour l’influence implique aussi de se donner les moyens de faire venir en France ceux qui ne le peuvent pas ou qui choisiraient une autre destination, à travers les allocations de bourses. Le MEAE vise principalement l’excellence (les taux de réussite des boursiers avoisinent les 100 %), et fait de cet outil un élément de l’aide au développement. A ce titre, le ministère cherchera à en maximiser l’effet de levier (recherche de cofinancements) pour accroître ses moyens face aux principaux concurrents de la France mobilisant d’importantes enveloppes budgétaires en matière de bourses universitaires (deux fois plus élevés en Allemagne, en hausse en Chine, en Turquie, en Russie, en Arabie saoudite, etc.).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Dans une perspective d’accompagnement de l’internationalisation de nos établissements et laboratoires de recherche, le MEAE est impliqué dans la création d’universités franco-étrangères, avec une forte orientation en direction des pays d’Afrique qui sont nos proches partenaires et à la démographie étudiante dynamique. Il s’agit à la fois d’assurer la « projection » de nos établissements, dans une volonté d’influence, mais aussi d’accompagner l’enseignement supérieur africain dans son développement. Dans un contexte de forte compétition au niveau mondial, le MEAE est impliqué dans le soutien à une série d’universités françaises ou franco-étrangères de poids, et plus largement de centaines de filières francophones et de milliers de partenariats donnant lieu à la délivrance d’un double diplôme, y compris dans des zones qui sont de façon moins traditionnelle des zones d’influence française (Caucase, Asie Centrale). Enfin, l’action des ambassades porte aussi sur l’animation des réseaux d’alumni.
 
@@ -2950,7 +2871,6 @@ La demande croissante d’expertise culturelle adressée à la France – en par
 Dans un contexte marqué par une concurrence internationale accrue sur ce marché de l’expertise culturelle, le ministère ainsi que le ministère de la culture, avec les opérateurs concernés (Expertise France, AFD, Institut Français, Business France, Atout France), ont mis en place un comité conjoint de l’expertise culturelle, qui s’est réuni en décembre 2019. Une mobilisation forte des chefs de poste est attendue sur le sujet.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Diplomatie culturelle et d'influence Programme n° 185 89 -->
 
 Les crédits du programme permettent également à notre réseau de coopération et d’action culturelle de fonctionner, au quotidien, pour répondre aux priorités stratégiques voulues par nos autorités. Les personnels expatriés dans les services de coopération et d'action culturelle (SCAC) et les instituts français locaux, dont le financement repose en partie sur les crédits du programme 185, sont pleinement mobilisés pour mettre en œuvre ces priorités.
 
@@ -2971,7 +2891,6 @@ Le Gouvernement, les régions, les administrations et l’ensemble des opérateu
 Enfin, l’ensemble des services mobilisés poursuivent leurs efforts en matière de soutien aux dossiers de diplomatie économique, contrats et filières avec des outils existants ou nouveaux : mécanisme de suivi interministériel des grands contrats, future plateforme interministérielle de suivi des dossiers prioritaires, travail réalisé par les cinq Fédérateurs des secteurs prioritaires à l’export (agricole et agroalimentaire, énergies renouvelables, industries créatives et culturelles, santé, ville durable) en lien avec le CNI International.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### (ii) Maintenir et amplifier les excellents chiffres de l’attractivité économique du territoire
 
@@ -2990,7 +2909,6 @@ Cette approche doit être déclinée dans plusieurs domaines, dont les principau
 [2] Les enquêtes d'opinion ont montré un bouleversement sans précédent de l'image de la France auprès des décideurs étrangers depuis l’été 2017. En janvier 2020, l’enquête menée par Kantar montrait que près de neuf cadres dirigeants sur dix estimaient que la France était une destination attractive pour les investissements étrangers. La capacité à relever les défis de la crise sera déterminante pour maintenir la confiance retrouvée des investisseurs étrangers
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Diplomatie culturelle et d'influence Programme n° 185 91 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3019,7 +2937,6 @@ Cette approche doit être déclinée dans plusieurs domaines, dont les principau
 ### INDICATEUR 4.1 Autofinancement et partenariats
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3058,7 +2975,6 @@ Le MEAE s'emploie à permettre au réseau de passer la crise sanitaire et d’é
 Le réseau d'enseignement français à l'étranger joue un rôle essentiel pour notre diplomatie d'influence. Le plan de développement de l'enseignement français à l'étranger, présenté en octobre 2019, doit permettre d'atteindre l'objectif d'un doublement du nombre d'élèves scolarisés dans le réseau homologué d'ici 2030, fixé par le Président de la République.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 93 -->
 
 ### INDICATEUR 1.1 – Présence de la culture et des idées françaises à l'étranger
 
@@ -3105,7 +3021,6 @@ S’agissant d’un nouvel indicateur, la prévision actualisée pour 2020 tient
 Dès 2021, un travail sur les outils et les solutions numériques devrait inciter les postes à développer des formats innovants de projets et programmes culturels mêlant présentiel et virtuel permettant ainsi d’atteindre la cible d’un projet sur 5 au format virtuel ou hybride pour 2023 sur l’ensemble des postes.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### Sous-indicateur 2 : « Part du volume des crédits consacrés aux projets culturels incluant une action spécifique en direction des professionnels des secteurs culturels »
 
@@ -3142,7 +3057,6 @@ Ce sous-indicateur fait référence au total des inscriptions annuelles (et non 
 Périmètre : Établissements à autonomie financière pluridisciplinaires (EAF) et alliances françaises conventionnées (AF) dans le pays disposant d'un service de coopération et d'action culturelle (hors poste de présence diplomatique).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 95 -->
 
 Sous-indicateur 2 : « Nombre d'heures/élèves de cours de langue des établissements du réseau culturel et de coopération et du réseau des alliances françaises »
 
@@ -3181,7 +3095,6 @@ Les certifications, diplômes et tests de français conçus et gérés administr
 Produits « haut de gamme » répondant aux standards internationaux de l’enseignement des langues, les certifications de langue française permettent de renforcer l’attractivité des centres de langue des Instituts français et des Alliances françaises et participent ainsi à l’amélioration de leurs résultats en terme d’autofinancement.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Les certifications et diplômes de langue française contribuent à la promotion de l’expertise française en matière d’enseignement et d’apprentissage du français et à la valorisation des cursus d’apprentissage du français, les rendant ainsi plus attractifs.
 
@@ -3218,7 +3131,6 @@ Sources des données : MEAE/direction générale de la mondialisation, de la cu
 Le sous-indicateur fait référence au taux de croissance du nombre d'élèves étrangers inscrits dans un établissement homologué par l'éducation nationale, faisant partie du réseau piloté par l'AEFE.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 97 -->
 
 Périmètre  : Les établissements homologués du réseau AEFE.
 
@@ -3269,7 +3181,6 @@ A la lecture de ces données, et en l'absence de visibilité sur les effets à p
 Concernant les élèves français, les familles françaises sont, davantage que les familles étrangères, désireuses de scolariser leurs enfants dans le système français. Cela peut s'expliquer notamment par la barrière de la langue locale, parfois par la faiblesse des systèmes éducatifs locaux ou par le souci de garantir une continuité scolaire dans le système français avec un retour en France à court ou moyen terme).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Cependant la contraction de l'activité économique a conduit de nombreuses entreprises françaises à réduire leur présence à l'étranger. Cet état de fait explique que les données provisoires de rentrée témoignent d'une baisse marquée (-4,8 %) du nombre d'élèves français.
 
@@ -3298,7 +3209,6 @@ La prévision 2020 du nombre d'élèves inscrits dans des filières LabelFrancEd
 La formation des enseignants de français dans les systèmes éducatifs locaux est un objectif prioritaire de notre coopération éducative. Menée par les postes diplomatiques dans le cadre de la coopération bilatérale, elle s'inscrit dans une logique de partenariats avec les autorités éducatives locales et de réponses à leurs besoins. Dans ce cadre, elle relève du programme budgétaire 185.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 99 -->
 
 En 2020, la crise sanitaire a fortement impacté ce volet d'actions pour deux raisons majeures et rend difficile d'évaluer les besoins comme les capacités des postes à y répondre pour 2021.
 
@@ -3329,7 +3239,6 @@ Pour le volet recherche, le nombre de projets de coopération scientifique soute
 Sur le volet touristique, la crise sanitaire liée à la covid-19 a profondément affecté le secteur, rendant caduques les projections initialement réalisées. Les restrictions à la circulation des personnes et la fermeture des frontières ont conduit à une réorientation des actions de promotion de la destination France vers un public de proximité, français et européen (en l'occurrence belge, néerlandais et allemand).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Sur le plan des investissements étrangers, la France poursuit sa dynamique positive, puisqu'elle a connu une année record en 2019 avec 1 468 nouvelles décisions d’investissements étrangers, qui ont permis la création ou le maintien de 39 542 emplois. Elle se positionne au premier rang des pays d'accueil en Europe selon le baromètre annuel établi par le cabinet EY, devançant pour la première fois le Royaume-Uni et l'Allemagne.
 
@@ -3370,7 +3279,6 @@ Périmètre : Ce nouvel indicateur ne prend en compte que les bourses pour lesqu
 S’agissant d'un nouvel indicateur pour lequel les premières données complètes sont attendues en janvier 2021, les données dans le tableau présentent le nombre de mois bourses à l'exclusion de toutes les bourses de couverture sociale. Le nouveau système de suivi mis en place dans le cadre de cet indicateur permettra dès l'année prochaine de mesurer également le nombre de BCS adossées à un cofinancement.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 101 -->
 
 Sous-indicateur 4 : « Taux de réussite des Boursiers du Gouvernement Français »
 
@@ -3403,7 +3311,6 @@ Pour rappel, afin de pallier l'effet d'éviction attendu par l'augmentation des 
 - la simplification de la délivrance des visas pour études et des titres de séjour ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 - le renforcement de l'offre de formation en français langue étrangère (apprentissage du français pour étrangers) et en anglais ;
 
@@ -3442,7 +3349,6 @@ En raison de la pandémie, une baisse du nombre de mensualités, de l'ordre de -
 Le plan « Bienvenue en France » pour les bourses du gouvernement français vise un triplement du nombre de bourses incluant les bourses attribuées par les établissements d'enseignement supérieur. L'indicateur, et donc la cible, ne prend toutefois en compte que les bourses qui dépendent du ministère de l'Europe et des affaires étrangères et qui incluent le financement d'une allocation de vie soit de la France soit d'un cofinanceur.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 103 -->
 
 ### Sous-indicateur 4 : « Taux de réussite des Boursiers du Gouvernement Français »
 
@@ -3473,7 +3379,6 @@ Pour les pays hors Europe, un projet avec la France peut être un moyen de s’i
 Compte tenu de la crise sanitaire restreignant les mobilités en 2020, certains projets devant s’achever cette année pourraient être prolongés en 2021.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR mission 2.2 – Attractivité touristique de la France
 
@@ -3529,7 +3434,6 @@ Comme pour le nombre de touristes étrangers, les données sur les recettes issu
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 105 -->
 
 Précisions méthodologiques
 
@@ -3567,7 +3471,6 @@ Le MEAE en lien avec le ministère de l'économie, des finances et de la relance
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -3612,7 +3515,6 @@ Ces changements comprennent notamment les modification de réglementations local
 Les ambitions de notre pays dans le domaine de la diplomatie culturelle et d'influence nécessitent d’adapter nos modes d’intervention aux nouveaux enjeux de la mondialisation. Pour renforcer l’efficience dans la gestion des crédits et optimiser les leviers d'action, il convient notamment de dynamiser les ressources externes, aussi bien par la capacité de développement et de diversification des ressources des établissements à autonomie financières (EAF), et notamment la mise en place d’activités de cours, l’organisation de sessions d’examens (DELF/DALF/TCF), que par la mobilisation du mécénat des partenaires dans tous les domaines de compétences du réseau, le lancement de modules de formation professionnelle, et la location des espaces.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 107 -->
 
 La poursuite de la modernisation du réseau des établissements culturels devrait permettre un maintien des performances.
 
@@ -3646,7 +3548,6 @@ Sources des données : services de coopération et d'action culturelle des poste
 Périmètre :  ensemble des postes du réseau de coopération et d'action culturelle
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Les participations externes sont des contributions en numéraire ou en nature apportées par les partenaires pour financer une opération (projets culturels, de recherche, programmes de bourses, etc.) pour laquelle l’action du poste a été déterminante. Il ne s’agit pas d’opérations tracées en comptabilité. Les participations externes des partenaires, en numéraire ou en nature (mise à disposition des salles, prêts du matériel, billets d’avion, etc.) sont directement destinées aux prestataires ou bénéficiaires finaux. Le mécénat ou les participations versées dans les comptes des établissements culturels pluridisciplinaires ne sont pas comptés en participations externes mais en ressources propres. Pour qu’il y ait participation externe, trois éléments sont nécessaires : une opération, un poste du réseau de coopération et d’action culturelle du MEAE (SCAC, EAF ou alliance française conventionnée), un ou plusieurs partenaires externes. Une opération est retenue en participation externe lorsqu’elle remplit au moins une des deux conditions suivantes : le poste est à l’initiative ou le poste joue un rôle déterminant.
 
@@ -3699,7 +3600,6 @@ La cible (2021-2023) fixée à 72 %, soit le niveau prévisionnel initial du PAP
 Cet indicateur était en hausse régulière depuis trois ans atteignant 180 M€ en 2019 mais la pandémie de la covid-19 l'a très fortement impacté, au cours du premier semestre 2020 et continue à avoir des conséquences négatives sur l'ensemble du réseau de coopération et d'action culturelle et, en particulier, sur les activités liées aux projets et aux programmes de bourses avec partenariats externes.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 109 -->
 
 La prévision actualisée pour 2020 est donc en baisse de -30 %.
 
@@ -3724,7 +3624,6 @@ Lors du dernier Conseil Interministériel du Tourisme (CIT) du 14 mai 2020, le P
 L’année 2021 sera une année de relance sur les marchés internationaux. L’opérateur renforcera ses actions de partenariats avec pour objectif de retrouver un rapport de 1 à 2 entre fonds publics et recettes issues des partenariats à terme.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3761,7 +3660,6 @@ L’année 2021 sera une année de relance sur les marchés internationaux. L’
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 111 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3796,7 +3694,6 @@ L’année 2021 sera une année de relance sur les marchés internationaux. L’
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p112-t226 pages=112 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3817,7 +3714,6 @@ L’année 2021 sera une année de relance sur les marchés internationaux. L’
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 113 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3849,7 +3745,6 @@ A l’été 2020, ce réseau se compose de 131 services de coopération et d’a
 Au sein du réseau, 1 918 agents exercent leurs missions sous plafond d’emplois du MEAE (dont 669 sur le programme 185 et 1249 sur le programme 209) , auxquels s’ajoutent 3 411 agents de droit local (hors vacations) sous plafond législatif dédié au sein des EAF. Le plafond en 2021 devrait être stabilisé, ce qui ne contredit pas, toutefois, la mise en œuvre de réformes destinées à moderniser ces outils de coopération et à rationaliser nos implantations. Les différentes structures (SCAC, instituts français locaux, bureaux spécialisés, antennes) ont été fusionnées en 2013 en un dispositif unique qui maintient pleinement les instituts français locaux dans le périmètre des ambassades dont ils constituent un service à part entière, sous l’autorité de l’ambassadeur et du conseiller de coopération et d’action culturelle. Ces instituts génèrent des recettes propres (158,9 M€ en 2019, en augmentation de 3 % par rapport à 2018) et des cofinancements importants (175 M€ en 2018, en progression de 8 % par rapport à 2017 ; en attente des données pour 2019).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le réseau des alliances françaises, structures de droit local dont le statut est associatif, constitue un autre levier d'action au service de la politique d'influence française. Ces structures concentrent souvent leur action sur les cours de français, mais mettent également en œuvre dans certains cas des activités dans le domaine culturel, notamment en l'absence d'EAF dans le pays concerné : elles relaient alors les missions culturelles et linguistiques des ambassades. Au 1er janvier 2020, 832 alliances françaises sont présentes dans 131 pays. 386 d'entre elles sont conventionnées avec les ambassades françaises de leur pays de résidence et bénéficient à ce titre d'un soutien financier et/ou humain du ministère. En effet, le MEAE a développé une politique de signature de conventions-cadres de coopération entre les alliances françaises locales et les SCAC, permettant à ces derniers de confier au partenaire la gestion de l’action culturelle et/ou pédagogique du poste.
 
@@ -3862,7 +3757,6 @@ Au-delà du réseau des SCAC, EAF et Alliances locales, d’autres acteurs tels 
 Le réseau culturel français est complété et soutenu par les dispositifs gérés et les actions mises en œuvre par les opérateurs, dont la DGM assure la tutelle. Ainsi la subvention pour charges de service public octroyée à l'AEFE permet-elle d'assurer le suivi et l’animation du réseau des établissements d’enseignement français à l’étranger, et celle versée à Campus France donne la garantie d'une mise en œuvre selon des standards homogènes de la gestion des bourses et des mobilités, ce qui contribue d’une part à la rationalisation de la dépense, et d’autre part à la garantie d’une approche commune de la politique des bourses, en lien avec la stratégie définie par la sous-direction de l’enseignement supérieur et de la recherche (cf. partie «Bourses» ci-dessous). L’Institut français de Paris offre quant à lui son expertise culturelle et en langue française aux postes, pour les accompagner dans la mise en œuvre de leurs projets, en cohérence avec une feuille de route globale définie par le ministère. Dans le secteur du tourisme enfin,
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 115 -->
 
 Atout France œuvre au développement de l’attractivité touristique du territoire dans le respect des orientations et priorités, notamment géographiques, définies en administration centrale.
 
@@ -3881,7 +3775,6 @@ Certains programmes de bourses empruntent cependant d’autres canaux, en mobili
 Enfin, plusieurs programmes de bourses emblématiques sont pilotés directement depuis l’administration centrale, tels que le programme Make Our Planet Great Again (MOPGA), ou encore le programme Eiffel.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -3929,7 +3822,6 @@ Les transferts en T2 concernent :
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 117 -->
 
 Nota : les commentaires sur l’évolution des emplois et les hypothèses d’entrées et de sorties ainsi que l’évolution de la rémunération pour l’ensemble des programmes du périmètre ministériel sont détaillés dans la justification au premier euro du programme 105.
 
@@ -3983,7 +3875,6 @@ A titre indicatif, sur le périmètre ministériel, la consommation de la catég
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Ces 791 ETPT sont regroupés au sein de l’action 6 et rassemblent les personnels affectés dans les services suivants  :
 
@@ -4008,7 +3899,6 @@ b. des personnels de recrutement local, pour une grande part en charge de la ges
 -de l’expertise technique résiduelle mise à la disposition des institutions des pays partenaires (l’essentiel ayant été transféré aux opérateurs).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 119 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -4074,7 +3964,6 @@ Le montant prévu au titre du versement de l'allocation d'aide au retour à l'em
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le socle de prévision d’exécution 2020 hors CAS Pensions du programme 185 tient compte du débasage de dépenses au profil atypique, dont la garantie individuelle du pouvoir d’achat (décret n°2008-539) et le compte épargne-temps. De plus, la ligne « autres » (-0,04 M€) correspond au débasage de la prime exceptionnelle Covid (décret n° 2020-570 du 14 mai 2020) versée uniquement en 2020.
 
@@ -4102,7 +3991,6 @@ Enfin, la ligne « Autres » de la rubrique "Autres variations des dépenses d
 Les coûts d’entrée et de sortie ci-dessus sont calculés sur l’ensemble du périmètre ministériel. Les remarques ci-dessous qui ont également une portée de caractère général peuvent s'appliquer à l'ensemble des programmes des deux missions du périmètre ministériel.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 121 -->
 
 Les coûts globaux correspondent aux coûts moyens 2019 communiqués dans le rapport annuel de performance 2019 majorés pour tenir compte du GVT positif, de l'évolution des effets de change et de prix sur la rémunération des personnels expatriés et de la norme de progression de la rémunération des agents de droit local.
 
@@ -4142,7 +4030,6 @@ Pour la catégorie d’emplois G5 des agents de droit local (non soumis au CAS p
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les données relatives aux mesures catégorielles figurent dans la justification au premier euro du programme 105 pour l'ensemble des programmes au périmètre ministériel.
 
@@ -4151,7 +4038,6 @@ Les données relatives aux mesures catégorielles figurent dans la justification
 Le budget de l'action sociale relevant du programme 105, les dépenses (hors titre 2) de l'action sociale sont retracées plus haut dans la partie des éléments transversaux relatifs à ce programme.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 123 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4187,7 +4073,6 @@ Totaux 647 017 263 258 794 0 0
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4237,7 +4122,6 @@ Ces crédits sont utilisés pour des publications et des manifestations nouvelle
 Évaluation (185 092 €)
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 125 -->
 
 Ces crédits sont dédiés aux évaluations inscrites dans le programme d’évaluations stratégiques. La loi du 7 juillet 2014 d'orientation et de programmation relative à la politique de développement et de solidarité internationale prévoit dans son annexe l’approbation de ce programme par l’observatoire de la politique de développement et de solidarité, composé de parlementaires et de représentants du CNDSI (Conseil national de développement et de solidarité internationale). Le montant moyen d’une évaluation se situe entre 80 000 € et 100 000 €. Le budget est en baisse en raison d’une prise en charge des évaluations relatives à l’aide publique au développement, plus nombreuses en 2021, transférée sur le programme 209.
 
@@ -4270,7 +4154,6 @@ Ces dotations concernent l’ensemble des EAF pluridisciplinaires: celles concer
 Ces dotations dépendent des prévisions de recettes et du niveau de dépenses courantes, dont une grande partie est constituée par la masse salariale des agents de droit local ou les coûts immobiliers locatifs, quand l’État n’est pas propriétaire des locaux. Les EAF font face à des hausses de coût liées à la prise en compte du rattrapage coût-vie et aux mesures de revalorisation des cadres salariaux résultant de décisions externes – au total, environ 1 M€ attendus en 2021. Ces dotations prennent en compte l'inflation-monde qui représente un coût de 2,3 M€ en 2021. Le niveau des dotations en 2021 intègre toutefois une économie de 2 M€ permise par la poursuite des efforts de rationalisation du réseau culturel dans le cadre du programme Action publique 2022.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le réseau de coopération et d’action culturelle est impacté par la crise de la Covid 19 en raison de l’érosion des publics, de la baisse des activités génératrices de revenus (cours de langues, organisation des examens et certifications, inscriptions étudiantes sur la plateforme études en France) comme du mécénat, et de la part prépondérante des mobilités dans les activités du réseau. La situation est toutefois très contrastée selon les zones géographiques.
 
@@ -4311,7 +4194,6 @@ La diffusion, la promotion et l’enseignement du français sont au cœur des pr
 Nos actions de coopération éducative permettent d’accompagner les systèmes éducatifs locaux dans l’élaboration et la mise en œuvre de politiques éducatives en faveur d’un enseignement du français et en français attractif et facteur d’intégration socio-professionnelle de la jeunesse: une démarche partenariale est systématiquement adoptée avec les institutions locales. Dans ce cadre, les transferts et échanges d’expertise lors de missions de professionnels dans les pays partenaires, ou encore les voyages d’études en France pour des responsables éducatifs étrangers sont les outils privilégiés de cette coopération.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 127 -->
 
 La formation, qu'elle soit linguistique, lorsqu'elle vise à renforcer les compétences en langue française, ou pédagogique, lorsqu'elle cible les équipes pédagogiques (enseignants, formateurs, conseillers pédagogiques, inspecteurs de l’éducation), est une composante essentielle pour améliorer la qualité des enseignements. Si les formations peuvent être dispensées sur place, notamment dans les centres de langues des instituts français ou des alliances françaises locales partenaires, des bourses pour des stages courts en France peuvent également être attribuées aux formateurs, enseignants ou futurs enseignants locaux.
 
@@ -4334,7 +4216,6 @@ La maîtrise du français facilite également, en France et à l’international
 Objectif transversal de l’ensemble de notre stratégie en faveur du français, le renforcement des usages du numérique au service du rayonnement de la langue, et plus globalement de l’influence française dans le domaine des Edtechs, constitue une priorité. À ce titre, la plateforme France Éducation développée par le MEAE et le MENJS est disponible depuis le 3 octobre 2019. Près de 50 000 utilisateurs ont déjà été recensés sur la plateforme. Afin d’accroître son rayonnement hors de nos frontières, la plateforme sera traduite en russe et en chinois dans les prochaines semaines, et permettra à ses utilisateurs – apprenants et enseignants – d’accéder facilement à l’ensemble des outils et ressources francophones dédiés à l’enseignement et à l’apprentissage de la langue française.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action 1: «Langue française et diversité linguistique» (23 693 386 €)
 
@@ -4369,7 +4250,6 @@ Les SCAC versent des subventions aux alliances françaises, qui sont des institu
 Outre ce soutien aux activités des alliances, et conformément à l’engagement présidentiel, la création de nouvelles alliances labellisées sera à nouveau soutenue en 2021. Ce soutien sera réparti en fonction de la soutenabilité économique et du potentiel de développement des projets, ainsi que de leur opportunité en termes d’influence.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 129 -->
 
 Enfin, un soutien spécifiquement dédié à la sécurisation des alliances est prévu, comme chaque année depuis 2017. Ces crédits seront dédiés au financement de travaux de sécurisation ponctuels liés à l’évolution du contexte sécuritaire et aux ouvertures ou déménagements d’établissements.
 
@@ -4396,7 +4276,6 @@ Le premier pilier relève de la diplomatie d’influence, qui participe traditio
 Le soutien à la mobilité artistique et l’organisation d’évènements culturels porteurs de sens politique et d’expression plurielle sont un des moyens privilégiés de diffusion du modèle français. L’organisation des saisons croisées – avec déjà plus de soixante pays – est un outil d’influence particulièrement reconnu, qui permet également de valoriser notre expertise culturelle. Centrées à l’origine exclusivement sur les arts et la culture, elles s’ouvrent aujourd’hui à l’éducation, à l’enseignement supérieur, à la recherche, au sport, à l’économie, au tourisme et à la gastronomie. Le calendrier de la saison Africa 2020, souhaitée par le Président de la République afin de mettre en valeur le partenariat renouvelé avec le continent, a été décalé de quelques mois en raison de la crise sanitaire: la saison se déroulera de décembre 2020 à juillet 2021 sur tout le territoire français. Malgré ce report, plus de 90 % de la programmation a pu être conservé et le mécénat est préservé. La saison nous invitera à « regarder et comprendre le monde d’un point de vue africain ».
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La diplomatie des idées et du savoir et le rayonnement intellectuel sont, en matière de diplomatie d’influence, une autre priorité du MEAE. Pour peser sur les débats qui traversent les sociétés civiles, le ministère assure, notamment grâce aux dispositifs déployés par l’IF Paris, la promotion de la scène intellectuelle française par l’organisation de colloques, de débats d’idées, de la Nuit des idées ou encore de La nuit de la philosophie. Ce rayonnement est également assuré par d’autres canaux, notamment celui de la politique du livre : la promotion des auteurs, des éditeurs, et le soutien à la traduction permettent aussi la diffusion de la pensée française à l’étranger. Le réseau des SCAC organise par exemple des tournées littéraires d’auteurs français, favorisant les rencontres entre écrivains français, écrivains étrangers et les lecteurs.
 
@@ -4411,7 +4290,6 @@ Les plans d’actions établis pour une durée de 2 ans s’articulent autour de
 Enfin, la demande croissante d’expertise culturelle que rencontre la France constitue un domaine nouveau pour sa stratégie d’influence. Des discussions avec le ministère de la culture ont permis d’acter le 15 janvier 2019 la mise en place d’un comité conjoint de pilotage de l’expertise culturelle qui a permis de définir les méthodes de travail et d’en informer le réseau diplomatique et culturel. Une deuxième réunion du comité en décembre 2019 a permis de faire un tour d’horizon des projets en cours.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 131 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -4438,7 +4316,6 @@ Les bourses de stages (formations dans le domaine du théâtre, de la danse, de 
 Les échanges comprennent à la fois des missions d’experts intervenant dans des pays étrangers et des invitations dans le cadre de l’organisation de conférences et de festivals. Les missions d’experts correspondent à la venue de conférenciers dans le cadre de débats d’idées à l’étranger, de professionnels du secteur audiovisuel et à la participation de professionnels français à certains festivals prescripteurs. Les invitations permettent quant à elles à des artistes ou des professionnels de la culture étrangers de participer à des résidences, formations, séminaires ou festivals en France. Les échanges d’expertise constituent un outil majeur de notre politique de coopération mais aussi de promotion des ICC françaises.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Transferts aux autres collectivités
 
@@ -4472,7 +4349,6 @@ Par ailleurs, la crise sanitaire a montré la nécessité pour le réseau cultur
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 133 -->
 
 <!-- tableau id=p133-t150 pages=133 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4518,7 +4394,6 @@ Dotations pour opérations aux EAF (ODD) (305 915 €)
 Ces dotations permettent la mise en place d’actions locales et régionales dans les domaines de la préservation de l’environnement (eau, climat, biodiversité), de la recherche médicale liée au VIH, aux maladies tropicales etc. Elles sont utilisées pour favoriser la diffusion d’informations (à travers des expositions, la création de supports de communication, etc.) et participer à la formation d’un public spécialisé (cours, séminaires, etc.) sur des sujets relatifs à l’environnement, le climat, la santé, etc.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 12,3 %
 
@@ -4558,7 +4433,6 @@ a/ Le plan « Bienvenue en France »
 La nouvelle stratégie d’attractivité universitaire intitulée « Bienvenue en France/ Choose France » présentée par le Premier ministre le 19 novembre 2018 fixe l’objectif d’un demi-million d’étudiants étrangers accueillis en France d’ici 2027 et comprend un volet sur le développement de l’enseignement supérieur français à l’étranger. Elle dépendra pour l’essentiel de la capacité des établissements d’enseignement supérieur, y compris hors grandes écoles, à accueillir davantage d’étudiants. En lien étroit avec le ministère de l’enseignement supérieur, de la recherche et de l’innovation, et leur opérateur commun Campus France, le MEAE met en œuvre cette stratégie qui comporte plusieurs axes dont la mise en place de frais de scolarité différenciés pour les étudiants extra-communautaires en lien avec la qualité de l’accueil des étudiants étrangers qui a fait l’objet d’une campagne d’explication et de communication. Il s’attache à diversifier les pays d’origine de ces étudiants et à soutenir la projection de l’enseignement supérieur français à l’étranger, tout particulièrement en Afrique, afin de diplômer davantage d’étudiants y compris dans leur pays d’origine ou de résidence.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 135 -->
 
 Le Premier ministre a annoncé l'objectif d'un triplement des bourses octroyées. En matière de mobilités entrantes, un instrument majeur de notre stratégie d’excellence – comme d’ailleurs de celle de nos concurrents – est le soutien direct aux meilleurs étudiants internationaux par l’octroi de bourses d’études et de stages, essentiellement aux niveaux master et doctorat, ainsi que d’exonérations de droits d’inscriptions pour les étudiants potentiellement concernés par leur hausse: 14 000 exonérations de droits d’inscription différenciés sont gérées par les ambassades, pour le biennium 2019/2020–2020/2021. Tout comme les bourses, ces exonérations sont attribuées sur des critères d’excellence et dans la continuité de l’enseignement français à l’étranger au niveau secondaire pour les élèves des classes moyennes. Dans les pays les moins développés, les bourses entrent aussi dans l’aide au développement. En outre, le MEAE entend réserver des moyens pour refinancer le Programme Elysée en faveur des étudiants syriens.
 
@@ -4571,7 +4445,6 @@ b/ Développer de nouvelles formes de coopération dans une optique d’influenc
 L’attractivité de notre enseignement se joue aussi de façon croissante en dehors de notre territoire. Les établissements d’enseignement supérieur ont développé, avec l’appui des services de coopération des ambassades, des centaines de filières francophones et de double-diplômes dans nos pays partenaires. La projection de l’enseignement supérieur français à l’étranger, sous forme de nouvelles universités franco-étrangères ou de formations délocalisées, s’inscrit dans un objectif d’influence et de visibilité et doit permettre aussi de faire face à la massification de l’enseignement supérieur dans les pays du Sud, singulièrement en Afrique et là où les études en France peuvent être trop onéreuses. Des universités France-pays tiers, ou francophones soutenues par la France, existent déjà de longue date dans plusieurs régions du monde (par exemple l’université Galatasaray à Istanbul, Sorbonne Université à Abu Dhabi ou encore l’Université des sciences et technologies de Hanoï). Elles bénéficient du soutien et des moyens du MEAE ainsi que des établissements et organismes de recherche français. L’appui des postes diplomatiques aux négociations bilatérales et aux échanges à niveaux politique et technique a permis l’inauguration du Hub Franco-Ivoirien comprenant désormais une centaine de formations, et la poursuite de la mise en place du campus franco-sénégalais de Dakar et de l’Université franco-tunisienne pour l’Afrique et la Méditerranée à Tunis, la restructuration de l’Université française d’Égypte. Ces établissements participent à la fois de la diffusion de l’excellence des formations françaises, en direction des futures élites, du renforcement de l’employabilité et de la structuration de l’enseignement supérieur local, tout en étant un vecteur d’influence. L’articulation des outils relevant du programme 185 avec les actions menées dans le cadre du programme 209, et notamment les programmes soutenus par le biais du fonds de solidarité pour les projets innovants (FSPi), est essentielle, le MEAE assurant le soutien à l’amorçage des coopérations. L’AFD, qui intervient déjà en appui à Dakar et Tunis, prendra le relais en Afrique sur une série de grands projets universitaires, l’expertise technique demeurant au sein des services de coopération des ambassades. Dans les circonstances exceptionnelles de la rentrée 2020, des tiers lieux d’apprentissage, baptisés espaces « France Enseignement Numérique », pilotés par les ambassades permettront dans une dizaine de pays de proposer un dispositif de continuité pédagogique aux étudiants étrangers qui ne pourraient accéder au territoire français dès le 1er semestre. Ce dispositif fera l’objet d’une évaluation avant d’être éventuellement étendu.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### 2° Insérer la recherche dans les réseaux internationaux de pointe et préparer la réponse aux défis globaux y compris dans le domaine de la santé
 
@@ -4584,7 +4457,6 @@ b/ Parmi les secteurs faisant l’objet d’un soutien ancien et important du ME
 c/ Le climat, l’environnement, la santé, entrent pleinement dans les priorités de la diplomatie scientifique française. La recherche française en matière océanographique ou polaire et la présence des scientifiques français dans les principales enceintes scientifiques compétentes, sont un moyen clé pour permettre à la France d’influer sur les décisions multilatérales dans ces domaines. De la même manière, la coopération avec les pays d’Afrique dans la mise en œuvre des objectifs de développement durable s’appuie sur notre coopération scientifique, grâce aussi à nos implantations de recherche telles celles de l’IRD (Institut de recherche pour le développement), du CIRAD ou encore de l’ANRS, qui ne bénéficient toutefois pas de financements directs du MEAE. Ce ministère a refinancé à travers l’opérateur Campus France le programme de bourses «Make Our Planet Great Again» qui a concrétisé l’appel du Président de la République pour mobiliser les scientifiques mondiaux contre les changements environnementaux (dérèglements climatiques, biodiversité, etc.) et a ouvert un volet spécifique dans l’Indopacifique. Le programme 185 est donc mobilisé pour favoriser la mobilité d’étudiants (masterants, doctorants, post-doctorants) et de chercheurs (courts séjours) en lien avec toute thématique scientifique d’intérêt pour la France, là aussi en articulation avec le programme 209.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 137 -->
 
 d/ Afin de soutenir la mobilité des meilleurs chercheurs vers la France, dans un contexte de baisse d’attractivité de nos laboratoires et alors que les ressources humaines dans ce secteur reposent pour moitié sur les chercheurs étrangers, une réflexion sera engagée sur la revalorisation des bourses doctorales du MEAE pour répondre à l’objectif de sécurisation du statut des boursiers doctorants et permettre la délivrance d’un passeport talent.
 
@@ -4617,7 +4489,6 @@ Ces crédits financent les bourses du gouvernement français (BGF) et la partici
 Environ les deux tiers des BGF sont mises en œuvre par les postes diplomatiques sur la base du ciblage des meilleurs étudiants, notamment aux niveaux du master et du doctorat. Les budgets les plus importants sont consacrés aux pays du Maghreb, à la Russie, à l’Inde, et aux pays francophones d’Afrique subsaharienne dans une optique également d’aide au développement. Toutefois, l’effet des récurrences conjuguée à l’érosion des crédits sur le long terme ne permet pas de réorienter suffisamment fortement notre politique de bourses vers les émergents d’Asie ou d’Amérique latine. L’octroi d’une bourse permet notamment d’exonérer de plein droit les bénéficiaires des frais de scolarité dans l’établissement d’enseignement supérieur.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Outre les crédits mis en œuvre par le réseau de coopération et d’action culturelle, cette ligne recouvre des programmes suivis au niveau du MEAE en centrale. Ainsi, plusieurs programmes de bourses phares destinés à un public d’excellence continueront d'être soutenus par le Département en 2021 :
 
@@ -4648,7 +4519,6 @@ Il s’agit principalement des missions d’experts français (dans une discipli
 Cette politique d’échanges d’expertise revêt une grande importance pour certaines thématiques stratégiques tels que l’intelligence artificielle, la santé, l’agriculture et la durabilité des systèmes alimentaires, l’environnement et la lutte contre le changement climatique, où la recherche est une clé d’entrée pour la France. Pour ce dernier sujet, cela se traduit par exemple par des participations à des forums et programmes ayant trait aux questions polaires ou océaniques.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 139 -->
 
 Programmes d’échanges scientifiques (PHC et assimilés) (5 530 564 €)
 
@@ -4673,7 +4543,6 @@ Ces crédits sont destinés à renforcer l’attractivité universitaire de la F
 Cette dotation permet également de mobiliser des financements dans le cadre de partenariats locaux et d’échanges scientifiques. Ces crédits sont utilisés par les services de l’administration centrale, les SCAC et les services scientifiques et technologiques (SST) sous forme de subventions versées à des acteurs dans le domaine de la coopération scientifique tel que le centre franco-indien pour la promotion de la recherche avancée (CEFIPRA) en Inde (1,6 M€ en 2020).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 58,2 %
 
@@ -4724,7 +4593,6 @@ Une présentation complète de l’opérateur est réalisée dans le volet Opér
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 141 -->
 
 ### ACTION 4,3 %
 
@@ -4758,7 +4626,6 @@ La présentation et le budget d’Atout France sont présentés en détail dans 
 En sus de la SCSP d’Atout France, le programme bénéficie d’autres crédits d’intervention à hauteur de 2,17 M€. Ces crédits permettront notamment de financer une partie de la participation française à l’exposition universelle de Dubai, décalée en octobre 2021, mais également l’organisation du Paris Food Forum, prévu initialement en 2020 et reporté   à juin 2021.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -4793,7 +4660,6 @@ Institut Français : la SCSP est stabilisée à son niveau de 2020
 Campus France : la SCSP est maintenue au niveau de la LFI 2020. Le montant des transferts concerne uniquement les crédits transférés à Campus France au titre des bourses et des échanges d'expertises et ne comptabilisent donc pas les bourses et échanges d’expertises mis en œuvre par d’autres canaux.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 143 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -4842,7 +4708,6 @@ Quant au hors plafond, ce dernier connaît une progression de +11 ETPT en prévi
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -4879,7 +4744,6 @@ Ces chiffres intègrent les nouvelles homologations d’établissement (premièr
 Pour ce qui concerne les élèves étrangers (67 % des effectifs scolarisés dans le réseau), les premières remontées font état d'une légère croissance de leur nombre (+1,7 %) au moment où la part des élèves français régressent (-4,8 %). Cette légère croissance s'explique par l'intégration de nouveaux établissements homologués et très certainement par l'afflux d'élèves précédemment scolarisés dans des écoles internationales plus onéreuses (ex  : écoles anglo-saxonnes).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 145 -->
 
 La contraction de l'activité économique a conduit de nombreuses entreprises françaises à réduire leur présence à l'étranger. Cet état de fait explique que les données provisoires de rentrée témoignent d'une baisse marquée (-4,8  %) du nombre d'élèves français.
 
@@ -4916,7 +4780,6 @@ La crise sanitaire a également des conséquences économiques et financières p
 De nombreuses familles ont vu leur situation et leurs perspectives économiques se dégrader, ce qui provoque un risuqe de difficultés de paiement (moindre recouvrement des frais de scolarité) voire un risque de désinscription d’élèves.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2021 -->
 
 Les établissements scolaires qui doivent continuer à payer des charges fixes (essentiellement de personnel), pourraient donc faire face, à des degrés variables selon les géographies et le profil spécifique de chacun d'entre eux, à une réduction plus ou moins importante de leurs recettes propres et redoutent par ailleurs une baisse probable du nombre d’inscriptions à la rentrée prochaine.
 
@@ -4943,7 +4806,6 @@ Une lettre de mission ainsi qu’une lettre d’objectif sont par ailleurs remis
 Le Président de la République a fixé à l’enseignement français à l’étranger un objectif ambitieux, dans le cadre du plan pour la langue française et le plurilinguisme : doubler le nombre d’élèves scolarisés en français à l’étranger d’ici 2030. L’AEFE, « colonne vertébrale » de ce dispositif unique au monde, doit s’adapter et être réformée pour être en mesure d’atteindre ces objectifs à moyens budgétaires constants.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 147 -->
 
 Le plan de développement de l’enseignement français à l’étranger, présenté le 3 octobre 2019, décline un ensemble de mesures pour atteindre cet objectif. Il s’articule autour de quatre axes majeurs :
 
@@ -4991,7 +4853,6 @@ La différence entre le montant total des subventions de l’État votées en LF
 - la subvention destinée au lycée franco-australien de Canberra (+0,7 M€).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2021 -->
 
 Les crédits relatifs aux bourses d'aide à la scolarité et aux bourses excellence major ont été comptabilisés au titre des « Autres subventions » dans le BI 2020 voté par le conseil d'administration de l'AEFE (104,6 M€). Elles sont ici retraitées en transfert dans le BI présenté au PAP.
 
@@ -5034,7 +4895,6 @@ Atout France, opérateur national pour le développement touristique de la Franc
 S'appuyant sur un réseau de 32 bureaux répartis dans 29 pays et développant une collaboration étroite avec les ambassades sur près de 70 destinations, l’agence dispose d’une connaissance pointue des marchés, des acteurs et des clientèles touristiques internationales et déploie une active stratégie de promotion visant à accroître l'attractivité touristique de la France.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 149 -->
 
 Si en 2019, la France confirmait son rang de première destination touristique mondiale avec 90 millions de visiteurs accueillis, soit une croissance de 4 % par rapport à 2018, la crise du covid-19 en 2020 a marqué un arrêt brutal de l'activité touristique en France.
 
@@ -5069,7 +4929,6 @@ Les missions et objectifs assignés à Atout France s'inscrivent dans un contrat
 En 2021, Atout France aura à poursuivre et adapter cette action de promotion, à développer les outils de veille et d'analyse des marchés et tendances touristiques et à contribuer à la modernisation de l'offre touristique française, notamment par la mobilisation du dispositif France Tourisme Ingénierie dont la dotation sera renforcée.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p150-t150 pages=150 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -5099,7 +4958,6 @@ L'écart entre le montant des transferts (0€) en LFI 2020 et le budget initial
 Il n’est également pas encore possible de déterminer le montant des crédits qui seront reversés à l’opérateur en 2021 dans la mesure où les recettes de droits de visa 2020 ne seront connues qu’en début d’année 2021. Ces recettes sont toutefois attendues en baisse sensible, compte tenu du ralentissement de l'activité visas consécutif à la crise sanitaire.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 151 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5138,7 +4996,6 @@ Conformément à l’article 6 de la loi n° 2010-873 du 27 juillet 2010 relativ
 Outre un conseil d’administration qui comprend 29 membres, la gouvernance de l’opérateur Campus France se compose d'un conseil d’orientation qui compte 19 membres, notamment des représentants des étudiants, des conférences d’établissements d’enseignement supérieur et des collectivités territoriales. Ses membres se réunissent chaque année en vue d’émettre des recommandations au conseil d’administration sur les questions relatives aux conditions d'accueil et de séjour des étudiants et des chercheurs étrangers en France.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2021 -->
 
 Les établissements d’enseignement supérieur français participent au « Forum Campus France », inscrit dans le décret constitutif de l’opérateur, lancé officiellement le 18 décembre 2012, qui se subdivise en commissions thématiques qui se réunissent régulièrement et qui font des propositions au conseil d’administration.
 
@@ -5188,7 +5045,6 @@ La rédaction et le début de la mise en œuvre du nouveau contrat d’objectifs
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 153 -->
 
 Depuis la LFI 2016, les montants indiqués pour le P185 concernent uniquement les transferts destinés à Campus France et ne comptabilisent donc pas les bourses et échanges d’expertise mis en œuvre par d’autres canaux (bourses Excellence major gérées par l’AEFE, bourses mises en œuvre localement par les postes, etc.).
 
@@ -5215,7 +5071,6 @@ Les financements qui apparaissent en transferts (titre 6) dans les programmes 18
 Le plafond d’emploi de Campus France est maintenu au même niveau que 2020, soit 229 ETPT sous plafond et 25 ETPT hors plafond.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2021 -->
 
 ### INSTITUT FRANÇAIS
 
@@ -5240,7 +5095,6 @@ Le dispositif transversal des « Saisons » s'inscrit dans une logique d'attra
 Par décret du 9 août 2017, M. Pierre BUHLER a été nommé président du conseil d’administration de l’Institut français. Par arrêté du 29 juillet 2020, M. Erol OK, Directeur général délégué, a été nommé président par intérim de l’Institut français
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 155 -->
 
 Le pilotage stratégique de l’opérateur s’appuie sur plusieurs instruments dont le principal est le contrat d’objectifs et de moyens (COM) qui précise les orientations stratégiques et les objectifs opérationnels fixés par l’État à l’établissement, ainsi que les modalités de suivi et d’évaluation des actions menées. Le contrat d’objectifs et de moyens 2017-2019, adopté le 9 mai 2017, se structure autour de quatre objectifs : (i) développer l’influence et l’attractivité de la France par sa culture et sa langue ; (ii) animer le dialogue et favoriser les échanges avec les cultures étrangères en   France, en Europe et dans le monde ; (iii) renforcer la mission d’appui au réseau à l’étranger ; (iv) consolider les capacités de pilotage de l’Institut français. Un contrat d'objectifs de performance couvrant la période 2020-2022 est en cours de finalisation, incluant l'impact de la crise sanitaire actuelle.
 
@@ -5275,7 +5129,6 @@ Dans un paysage culturel national et international fragilisé par la crise écon
 Après la « Saison Afrique », lui succédera à partir d'octobre 2021 la saison de la France au Japon dont l'objectif est de donner une nouvelle impulsion à la relation bilatérale avec ce partenaire majeur de notre diplomatie en Asie.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p156-t178 pages=156 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -5325,7 +5178,6 @@ Quant au hors plafond, ce dernier connaît une progression de +11 ETPT en prévi
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5348,7 +5200,6 @@ Depuis de nombreuses années et de façon renouvelée dans le cadre d’ « Act
 L'exigence de qualité du service rendu est une priorité, ce dont témoigne le déploiement du référentiel Marianne dans l'ensemble du réseau consulaire depuis janvier 2017 ainsi que la réalisation d’une enquête de satisfaction de grande ampleur désormais réalisée chaque année. Les indicateurs de performance associés à un infocentre statistique (OSCAR) permettent un suivi et un pilotage le plus efficace possible de l’activité consulaire.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2021 Français à l'étranger et affaires consulaires PRÉSENTATION STRATÉGIQUE Programme n° 151 159 -->
 
 Le réseau consulaire français se caractérise par un éventail de services proposés particulièrement étendus, notamment en regard de ce que proposent nos principaux partenaires européens. Le champ de services offerts n’a pas vocation à rester inchangé (la suppression du notariat consulaire en est un exemple concret récent). Pour autant, le ministère de l’Europe et des affaires étrangères s’attache à ce que l’évolution de son réseau consulaire ne l’empêche pas de fournir les services essentiels qui sont sa raison d’être. Une attention toute particulière est portée à l’exercice de la protection consulaire, pour répondre aux situations d’urgence, exceptionnelles ou de danger auxquelles peuvent être confrontés des Français résidant ou de passage à l’étranger ; et notamment, tout en restant prudents sur notre champ d’action qui s’exerce sur le territoire d’États souverains et dans un environnement juridique qui par définition n’est pas le nôtre, les Françaises et les Français victimes de violences.
 
@@ -5365,7 +5216,6 @@ Le réseau consulaire français se caractérise par un éventail de services pro
 ### INDICATEUR 2.1 Dématérialisation des services consulaires
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5411,7 +5261,6 @@ Direction des Français de l’étranger et de l'administration consulaire (DFAE
 (2) et (3) : idem que pour les sous-indicateurs (1) et (4), mais la mesure du nombre de documents délivrés (établissements ou exploitations d’actes d’état civil) est effectuée au SCEC, ainsi que le décompte des ETPT dédiés à ces activités.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 161 -->
 
 L’indicateur 1.1 permet la mesure d’une productivité moyenne mensuelle.
 
@@ -5442,7 +5291,6 @@ Concernant la partie "exploitation", le travail à distance imposé durant le co
 Après une importante baisse de la demande de visas en raison des restrictions de déplacements internationaux, la cible 2021 prévoit une reprise progressive de délivrance avec une stabilisation en 2023.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR mission 1.2 – Délais de traitement des documents administratifs et des demandes de titres
 
@@ -5497,7 +5345,6 @@ Les délais de délivrance des passeports et des CNIS, calculés entre la date d
 En outre, en raison des confinements, certains usagers ont pu être empêchés de retirer leur passeport et/ou CNIS auprès du poste consulaire. En ce sens, le délai de remise de titres de voyage a été exceptionnellement prorogé au-delà du délai légal de 3 mois.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 163 -->
 
 La normalisation du trafic aérien ainsi que la reprise d'activité permettront de revenir en 2021 aux délais de 2019.
 
@@ -5545,7 +5392,6 @@ Sous-indicateur 1 : Nombre de demandes d’actes d’état-civil dématérialis�
 Sous-indicateur 2 : Nombre de Français inscrits au Registre en ligne dans l'année / Nombre de Français inscrits au Registre dans l'année.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5554,7 +5400,6 @@ Le taux de dématérialisation des demandes d’actes d’état civil est très 
 En raison de la crise sanitaire, les Français de l'étranger ont été invités à privilégier la dématérialisation de certaines démarches administratives afin que les postes consulaires puissent, en retour, se concentrer sur les services indispensables à la gestion de crise. Ainsi, des formalités telles que l'inscription au registre des Français établis hors de France ont surtout été réalisées par voie dématérialisée sur le site service-public.fr. Cette cible devrait continuer à augmenter dans les années à venir.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 165 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5583,7 +5428,6 @@ En raison de la crise sanitaire, les Français de l'étranger ont été invités
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5610,7 +5454,6 @@ En raison de la crise sanitaire, les Français de l'étranger ont été invités
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 167 -->
 
 <!-- tableau id=p167-t226 pages=167 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5630,7 +5473,6 @@ En raison de la crise sanitaire, les Français de l'étranger ont été invités
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5672,7 +5514,6 @@ En raison de la crise sanitaire, les Français de l'étranger ont été invités
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 169 -->
 
 Les transferts en T2 concernent :
 
@@ -5711,7 +5552,6 @@ Nota : les commentaires sur l’évolution des emplois et les hypothèses d’en
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5754,7 +5594,6 @@ Les principales fonctions d'état-major de la DFAE sont les suivantes : orientat
 a. Sécurité des Français établis ou de passage à l'étranger : les services consulaires sont chargés de toutes les questions relatives à la protection et la sécurité des personnes sur le terrain en liaison avec l’action du Centre de crise et de soutien.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 171 -->
 
 b. Fourniture de services administratifs aux Français de l’étranger : plus de 1 800 000 personnes sont inscrites au registre mondial des Français établis hors de France, sur deux à deux millions et demi de Français résidant à l’étranger. Chaque année, plus de 230 000 passeports et de 80 000 cartes nationales d’identité, et plus de 2 millions de documents d'état civil sont établis ou délivrés. Les consulats assurent également l’inscription sur les listes électorales, l'organisation des élections, ainsi que le recensement des jeunes.
 
@@ -5793,7 +5632,6 @@ L’indicateur de gestion des ressources humaines de la mission est affiché en 
 Le montant de la contribution employeur au CAS pensions s’élève à 168,1 M€ pour l’ensemble des programmes du périmètre ministériel, dont 140,7 M€ au titre des personnels civils et de l'allocation temporaire d'invalidité (ATI) et 27,4 M€ au titre des personnels militaires. S’agissant du programme 151, la contribution totale est de 28,4 M€ (exclusivement pour les pensions civiles et ATI).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Conformément au décret n° 2018-693 du 2 août 2018 modifiant le décret n° 2015-1819 du 30 décembre 2015 portant attribution de produits au budget du ministère des affaires étrangères, la part des recettes générées par les droits de visas (ADP) affectée au ministère de l'Europe et des affaires étrangères est fixée à 3 % des recettes des droits de visas de l’année n-1, dont 25 % sont reversés sur le P151 pour le financement du recrutement des vacataires dans les services des visas. Dès lors, il n’est pas encore possible de déterminer le montant des crédits qui seront reversés dans la mesure où les recettes de droits de visas 2020 ne seront connues qu’en début d’année 2021. Ces recettes sont toutefois attendues en baisse sensible, compte tenu du ralentissement de l'activité visas consécutif à la crise sanitaire.
 
@@ -5841,7 +5679,6 @@ Les mesures de périmètres et de transfert pour 2021 se décomposent de la mani
 - le transfert de crédits correspondant à la rémunération d’un agent de droit local, au titre de la fermeture (en 2020) de l’ONACVG de Tunis, pour un montant de 13 548 € hors CAS pensions;
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 173 -->
 
 - le transfert de crédits correspondant au rattachement au programme 151 d’un ETPT transféré au programme 105 en 2020, au titre de la fermeture de l’ONACVG, pour un montant de 52 870 € hors CAS pensions.
 
@@ -5881,7 +5718,6 @@ S'agissant de la catégorie G3, qui regroupe des personnels affectés en adminis
 Pour la catégorie d’emplois G5 des agents de droit local (non soumis au CAS pensions), il convient de préciser que les régimes sur lesquels reposent les charges patronales hors CAS évoluent sensiblement selon les législations et organismes locaux. Enfin, les coûts d'entrée sont en moyenne supérieurs aux coûts des sortants en raison du recrutement d'agents de droit local sur des postes davantage qualifiés et à la transformation de postes de G2 en postes G5.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p174-t161 pages=174 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5909,7 +5745,6 @@ Les données relatives aux mesures catégorielles figurent dans la justification
 Le budget de l'action sociale relevant du programme 105, les dépenses (hors titre 2) de l'action sociale sont retracées plus haut dans la partie des éléments transversaux relatifs à ce programme.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 175 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5947,7 +5782,6 @@ Totaux 136 471 896 310 000 0 0
 Les engagements non couverts par des paiements au 31 décembre 2020 devraient s'établir à 611 000 €.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Ce montant correspond principalement aux dépenses suivantes :
 
@@ -5964,7 +5798,6 @@ Ce montant correspond principalement aux dépenses suivantes :
 - vote par internet (301 000 €) : engagements pluriannuels (report des élections consulaires et nouveau marché pour l'élection législative de 2022).
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 177 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6001,7 +5834,6 @@ Les crédits inscrits au PLF 2021 augmentent légèrement par rapport à la LFI 
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p178-t136 pages=178 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -6043,7 +5875,6 @@ Les crédits inscrits au PLF 2021 augmentent légèrement par rapport à la LFI 
 2) Fonctionnement (180 000 €) : l’Assemblée des Français de l’étranger organise deux sessions annuelles à Paris pour les conseillers à l’AFE (élus parmi les 442 conseillers des Français de l’étranger - anciennement dénommés « conseillers consulaires »). Le budget de fonctionnement a été revu à la hausse (+20 000 €) car, outre la nécessaire couverture des frais d’organisation des sessions de l’Assemblée à Paris, des dépenses nouvelles sont prévues en 2021. Les nouvelles dispositions de la loi dite Lecornu (art. 111 notamment) – adoptée le 27 décembre 2019 et qui entrera en vigueur à compter du prochain renouvellement général des conseils consulaires (en mai 2021) – et les engagements pris par le secrétaire d’État auprès du ministre de l’Europe et des affaires étrangères impliquent notamment la mise en place de formations pour les conseillers des Français de l’étranger ainsi que la création d’une messagerie dédiée. Le coût global de ces deux mesures est difficile à évaluer à ce stade, mais entraînera très probablement une augmentation des dépenses de fonctionnement. Le budget de fonctionnement sert également à héberger le site internet de l’AFE et à y faire des actualisations. Enfin, une partie de ce budget est mis à la disposition des conseillers à l’AFE afin de leur permettre de financer une étude sur un sujet de leur choix.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 179 -->
 
 3) Indemnités des conseillers des Français de l’étranger (1 900 000 €) : les conseillers des Français de l’étranger reçoivent deux indemnités semestrielles fixées par le décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires. Les textes prévoient également un remboursement en cas de dépassement des frais de déplacement dans l’exercice du mandat de conseiller consulaire, ainsi qu’une allocation d’assurance annuelle.
 
@@ -6070,7 +5901,6 @@ L’ordonnance n° 2019-724 du 10 juillet 2019 ouvre la voie à l’expérimenta
 Une première étape de dématérialisation de la délivrance d’extraits et copies d’actes à l’usager dont la mise en œuvre est prévue en janvier 2021 aura un impact significatif sur les dépenses du SCEC. Les dépenses liées à l’impression, à l’affranchissement et à l’expédition des courriers représentent actuellement près de 85 % des dépenses du service central d’état civil. Avec la dématérialisation de la délivrance des actes cette chaîne de dépenses sera directement impactée avec des économies estimées à 80 % des montants actuels.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Expertise juridique locale pour mieux lutter contre la fraude à l’état civil : 35 000 €
 
@@ -6097,7 +5927,6 @@ Cette consolidation du dispositif permettra notamment d’accompagner les besoin
 Le programme 151 s’efforce de prendre en charge l’entretien courant et la réhabilitation des cimetières civils français à l’étranger lorsque les autorités locales et / ou les familles des défunts sont défaillantes.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 181 -->
 
 L’Algérie continue à être le poste le plus demandeur pour des raisons historiques évidentes et ce tout particulièrement avec la fin du plan d’action de regroupement des cimetières. Pour mémoire, sur les 115 200 € accordés en 2020, 70 % ont été dédiés à l’Algérie et 30 % ont dû être répartis dans le reste du réseau.
 
@@ -6126,7 +5955,6 @@ Les travaux engagés au sein du système d’information électoral du MEAE pour
 L’application CIRCE2 dédiée au suivi des Français détenus à l'étranger actuellement en phase de test devra être homologuée puis déployée vers les postes.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 S'agissant du recouvrement des créances alimentaires à l'étranger, le MEAE déploiera l'application I-support, née de l’ambition de développer un système complet de gestion et de communication sécurisée pour le recouvrement transfrontière des obligations alimentaires en application de la Convention de la Haye de 2007 sur le recouvrement des aliments et du Règlement européen de 2009 sur les obligations alimentaires.
 
@@ -6165,7 +5993,6 @@ Les prestations nécessaires à la création et au fonctionnement du centre sont
 Suite à la suspension du vote par internet lors de l’élection législative de 2017 et au report des élections consulaires de mai 2020 en raison de la crise sanitaire mondiale, l’année 2021 sera une année de défis.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 183 -->
 
 La plateforme de vote par internet développée pour les élections consulaires par la société prestataire dans le cadre du marché conclu avec le ministère en 2016 est prête sur les plans technique, opérationnel et ergonomique. Les travaux de conception et de développement ont duré 16 mois. Elle a été testée en grandeur nature auprès de 12  000 électeurs en juillet puis en novembre 2019. Les résultats de ces tests, les audits réalisés aux différentes phases d’élaboration et l’analyse de risques selon les préconisations de l’agence nationale de la sécurité des systèmes d'information (ANSSI) ont permis d’aboutir en janvier 2020 à l’homologation de cette plateforme de vote.
 
@@ -6196,7 +6023,6 @@ A la différence des élections nationales et de l’élection des représentant
 Conformément à la réglementation, l’envoi de la propagande pour ces élections est entièrement dématérialisé : elle sera mise à la disposition des électeurs sur le site internet des postes. De même, les courriers de convocation leur seront envoyés par courrier électronique, et aux seuls électeurs ne disposant pas d’une adresse mail, par voie postale. En administration centrale il conviendra de couvrir l’envoi par la valise diplomatique des enveloppes de scrutin, détenues en nombre insuffisant dans les postes à l’étranger, lorsqu’il n’aura pas pu être effectué au cours du dernier trimestre 2020, en l’absence de reprise suffisante des transports aériens. Il en sera de même d’un complément d’urnes et d’isoloirs le cas échéant.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Des opérations de communication seront mises en œuvre dès le début de l’année 2021, pour informer les Français sur le rôle des élus consulaires, la date limite d’inscription sur les listes électorales et celle du scrutin (presse, réseaux sociaux, etc.), mais également pour inciter les électeurs à mettre à jour leurs données personnelles (numéro de téléphone portable, adresse mail) en vue de leur permettre de voter par internet.
 
@@ -6228,7 +6054,6 @@ Enfin, une première campagne de communication devra être organisée pendant le
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 185 -->
 
 ### Adoption internationale - subventions : 350 000 €
 
@@ -6261,7 +6086,6 @@ Les projets sont de deux natures :
 - soit mis en œuvre dans les pays d’origine au travers d’ONG solidement implantées localement, qui opèrent dans le champ de l’enfance privée de famille. Ces projets sont proposés à la demande de la MAI, par les postes diplomatiques et consulaires dans les pays ciblés. La MAI procède aux arbitrages pour leur sélection.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Aide aux personnes : 16 200 000 €
 
@@ -6296,7 +6120,6 @@ Le financement de ce dispositif (qui concernait 2 036 adhérents fin 2019, chiff
 La CFE a réformé sa tarification en 2019 (basée sur l'âge et non plus sur les revenus) tout en maintenant la catégorie aidée : la cotisation forfaitaire trimestrielle s’élève désormais à 201 €.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 187 -->
 
 ### Organismes d’aide en France : 10 000 €
 
@@ -6335,7 +6158,6 @@ La prise en charge porte uniquement sur la partie résiduelle de la dette hospit
 La dotation de 200 000 € permettra le versement de subventions aux centres médico-sociaux situés dans des pays défavorisés sur le plan des structures sanitaires, en Afrique, dans l’Océan Indien et à Pékin. L’objectif de ces centres médico-sociaux est de renforcer la sécurité sanitaire de nos compatriotes résidant dans des pays où les structures locales ne permettent pas d’assurer les soins de la vie quotidienne et/ou la préparation d'évacuations sanitaires dans des conditions satisfaisantes.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Soutien au tissu associatif des Français de l'étranger (STAFE) : 2 000 000 €
 
@@ -6379,7 +6201,6 @@ Pour rappel, conformément au plan de soutien aux Français de l’étranger, 50
 Comme en 2020, 310 000 € sont prévus pour venir en aide aux boursiers de l'AEFE qui, du fait de leur handicap, ont besoin d'un accompagnateur (accompagnant(e) à la scolarité d'un élève en situation de handicap dans l'établissement ou ASESH) pour suivre leur scolarité dans de bonnes conditions. L'AEFE doit présenter un bilan de cette aide au terme de l'année scolaire 2020/2021.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 189 -->
 
 ### ACTION 14,9 %
 
@@ -6419,7 +6240,6 @@ Le Fonds Asile, Migration et Intégration (FAMI) contribue, hors titre 2 égalem
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -6452,7 +6272,6 @@ Le Fonds Asile, Migration et Intégration (FAMI) contribue, hors titre 2 égalem
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 191 -->
 
 <!-- tableau id=p191-t140 pages=191 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME

@@ -40,7 +40,6 @@ Les recommandations concernées par le suivi 2014 sont celles qui ont été form
 Ainsi, le suivi 2014 des recommandations a porté sur 1 924 recommandations.
 
 <!-- p. 2 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 # L’évolution de l’indicateur de suivi I -
 
@@ -65,7 +64,6 @@ L’indicateur est défini comme la part, dans les recommandations les plus sign
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 107 -->
 
 En raison de l’augmentation du nombre de publications de la Cour, le nombre de recommandations formulées et suivies a nettement progressé en 2014 (1 924 recommandations suivies en 2014 contre 1 671 en 2013 et 1 213 en 2012). En effet, les années 2012 et 2013 sont toutes les deux marquées par un niveau important de publications, avec un impact fort sur le nombre de recommandations à suivre en 2014. Par ailleurs, depuis 2012, la publication des référés et des recommandations en découlant est quasi systématique51.
 
@@ -86,7 +84,6 @@ Si les effets des interventions de la Cour sont généralement progressifs, le s
 [^51]: 51 41 référés en 2013
 
 <!-- p. 4 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Inversement, d’autres recommandations, nécessitant des réformes structurelles, sont plus longues à mettre en œuvre.
 
@@ -105,7 +102,6 @@ Parmi les recommandations totalement mises en œuvre du référé de février 20
 [^52]: 52 Cour des comptes, Rapport public annuel 2012, Tome 1, Tracfin et la lutte contre le blanchiment d’argent, p. 197-228. La Documentation française, février 2012, 1 079 p., disponible sur www.ccomptes.fr 53 Cour des comptes, Référé, La Garde républicaine, 7 mai 2013, 3 p., disponible sur www.ccomptes.fr
 
 <!-- p. 5 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 109 -->
 
 c) Le remboursement des sommes dues par les élèves et anciens élèves des écoles normales supérieures en cas de rupture de leur engagement
 
@@ -124,7 +120,6 @@ Dans le rapport public annuel 201355, la Cour avait recommandé de concentrer le
 [^54]: 54 Cour des comptes, Rapport public annuel, 2012, Tome 1. Où vont les écoles normales supérieures ?, p. 553-598. La Documentation française, février 2012, 1 079 p., disponible sur www.ccomptes.fr 55 Cour des comptes, Rapport public annuel 2013, Tome II. Les accidents du travail et maladies professionnelles : les faiblesses de la politique de préhension du régime général de sécurité sociale, p. 338-362. La Documentation française, février 2013, 605 p., disponible sur www.ccomptes.fr
 
 <!-- p. 6 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Cour, un programme de la convention d’objectifs et de gestion relative aux accidents du travail et maladies professionnelles (AT-MP) 2014-2017 prévoit de concentrer les efforts de prévention de la branche sur un nombre restreint de risques ou de secteurs d'activité (troubles musculo-squelettiques, chutes dans le BTP, exposition à certains cancérogènes, etc.) et de développer une méthode d'évaluation des actions pour en mesurer les résultats et leur impact, notamment sur la sinistralité. Cette dimension inclut un ciblage au niveau local des établissements les plus à risque et un ciblage au niveau national de certaines populations telles que les seniors, les nouveaux embauchés, les salariés des TPE et ceux exposés à l'amiante.
 
@@ -139,7 +134,6 @@ La Cour avait recommandé dans un référé de 201357 d’améliorer l’action 
 [^56]: 56 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, Chapitre IV : Le rôle de sages-femmes dans le système de soins, p.173-198. La Documentation française, septembre 2011, 579 p., disponible sur www.ccomptes.fr 57 Cour des comptes, Référé, Les terres agricoles et les conflits d’usage, 16 octobre 2013, 5 p., disponible sur www.comptes.fr
 
 <!-- p. 7 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 111 -->
 
 Or, cinq des six recommandations préconisées par ce référé ont d’ores et déjà été mises en œuvre. Ainsi, le projet de loi d’avenir pour l’agriculture, l’alimentation et la forêt adopté par le Sénat le 24 juillet 2014 prévoit l’élargissement de la mission de l’observatoire national de la consommation des espaces agricoles au suivi de la consommation des espaces naturels et forestiers. Par ailleurs, cet observatoire a remis au ministre de l’agriculture un rapport chiffré sur la consommation nationale d’espaces. Enfin, le rôle du niveau régional en matière d’aménagement des territoires a été renforcé par la loi du 27 janvier 2014 de modernisation de l’action publique territoriale le rendant chef de file dans l’aménagement et le développement durable du territoire.
 
@@ -156,7 +150,6 @@ Dans son rapport annuel 201258, la Cour avait examiné les suites données au ra
 [^58]: 58 Cour des comptes, Rapport public annuel 2012. Tome I, Le service de santé des armées, p.17-43. La Documentation française, février 2012, 1 079 p., disponible sur www.ccomptes.fr
 
 <!-- p. 8 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 b) Les achats de maintenance des armées
 
@@ -173,7 +166,6 @@ Dans plusieurs de ses publications successives, la Cour avait insisté sur la n�
 [^59]: 59 Cour des comptes, Rapport public annuel 2013, Tome I, Les achats de maintenance du ministère de la défense : un fort potentiel d’économies, p 9-35. La Documentation française, février 2013, 547 p., disponible sur www.ccomptes.fr
 
 <!-- p. 9 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 113 -->
 
 Le décret du 20 août 2014 relatif aux obligations de service et aux missions des personnels enseignants exerçant dans un établissement public d’enseignement du second degré prend en compte ces recommandations et prévoit, outre la mission d’enseignement, des missions directement liées au service d’enseignement (temps de préparation, activités de suivi, d’évaluation et d’aide à l’orientation des élèves, le travail en équipe pédagogique) et des missions complémentaires exercées par certains enseignants. Pour la première fois, les décrets de 1950 ont donc été révisés. Si cette avancée doit être saluée, elle peut également être considérée comme un premier pas pour la mise en œuvre des recommandations du rapport « Gérer les enseignants autrement ».
 
@@ -186,7 +178,6 @@ Ainsi, la recommandation demandant des enquêtes locales annuelles et l’actual
 [^60]: 60 Cour des comptes, Communication à la commission des finances de l’Assemblée nationale : L’orientation à la fin du collège : la diversité des destins scolaires selon les académies, septembre 2012, 243 p., disponible sur www.ccomptes.fr 61 Cour des comptes, Rapport public thématique : Gérer les enseignants autrement. La Documentation française, mai 2013, 211 p., disponible sur www.ccomptes.fr 62 Cour des comptes, Rapport d’évaluation au comité d’évaluation et de contrôle de l’Assemblée nationale : La politique publique d’hébergement des personnes sans domicile, novembre 2011, 505 p., disponible sur www.ccomptes.fr
 
 <!-- p. 10 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 En outre, la recommandation visant à ramener le délai de traitement des demandes d’asile à 9 mois est partiellement suivie d’effets puisque les délais ont été sensiblement réduits mais n’atteignent pas encore l’objectif.
 
@@ -201,7 +192,6 @@ La mise en œuvre des cinq recommandations émises en 201363 dans le chapitre du
 [^63]: 63 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, Chapitre XII : La permanence des soins, p. 335-363. La Documentation française, septembre 2013, 631 p., disponible sur www.ccomptes.fr
 
 <!-- p. 11 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 115 -->
 
 En dépit de ce résultat insatisfaisant, on note une prise de conscience sur plusieurs des questions que la Cour a soulevées. Le projet de loi de santé déposé au Parlement au mois d’octobre dernier contient en effet deux projets de mesures qui devraient permettre, si elles sont adoptées puis correctement mises en œuvre, d’apporter une suite aux remarques de la Cour sur l’obscurité, la rareté et la confusion de l’information apportée au public. La création d’un service public de l’information en santé devrait tout d’abord conduire à la mise en place d’une base de renseignements unique, gratuite et à jour sur les informations relatives à la permanence des soins, y compris les pharmacies de garde. La définition d’un numéro d’appel national pour joindre un médecin aux heures de fermeture des cabinets médicaux devrait ensuite mettre fin, à terme, à l’extrême complexité du système actuel dénoncée par la Cour, où existent des numéros d’appel différents dans presque tous les départements.
 
@@ -216,7 +206,6 @@ La Cour a l’intention de réaliser de nouveaux contrôles sur ce sujet prochai
 [^64]: 64 Cour des comptes, Rapport au Parlement, Les politiques de lutte contre le tabagisme, décembre 2012, disponible sur www.ccomptes.fr
 
 <!-- p. 12 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ### 3 - Les refus de mise en œuvre
 
@@ -237,7 +226,6 @@ La suppression de la chancellerie des universités de Paris, pour laquelle le so
 [^65]: 65 Cour des Comptes, Rapport public annuel 2014, Tome II. La chancellerie des universités de Paris : un établissent public à supprimer, p. 375-428, La Documentation française, février 2014, 428 p., disponible sur www.ccomptes.fr
 
 <!-- p. 13 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 117 -->
 
 b) Le référé relatif à la gestion des ouvriers de l’État au ministère de
 
@@ -260,7 +248,6 @@ Le suivi annuel permet à la Cour, lorsqu’une recommandation s’y prête, de 
 [^66]: 66 Cour des comptes, Référé, La gestion d’ouvriers de l’État au ministère de la Défense, 7 janvier 2014, 5 p., disponible sur www.ccomptes.fr
 
 <!-- p. 14 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Des exemples tirés de rapports récents illustrent les économies réalisables à la suite des recommandations de la Cour.
 
@@ -277,7 +264,6 @@ Des pistes d’économies potentielles, qu’il n’est pas encore possible de c
 [^67]: 67 Cour des comptes, Rapport public thématique, Sport pour tous et sport de haut niveau : pour une réorientation de l’action de l’État. La Documentation française janvier 2013, 230 p., disponible sur www.ccomptes.fr
 
 <!-- p. 15 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 119 -->
 
 ### 2 - Les recommandations relatives à l’assurance maladie formulées dans le cadre des rapports sur l'application des lois de financement de la sécurité sociale
 
@@ -292,7 +278,6 @@ Dans le domaine du médicament, un recours accru aux médicaments génériques, 
 En matière de dépenses d’analyses médicales, la Cour estime qu’une action faisant bénéficier l’assurance maladie de façon beaucoup plus déterminée les gains considérables de productivité du secteur, notamment par un regroupement accru des plateaux techniques, permettrait de dégager rapidement 500 M€ d’économies, portant pour moitié sur les dépenses de ville et pour l'autre moitié sur les dépenses de biologie hospitalière.
 
 <!-- p. 16 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Dans le domaine des dépenses de transports de patients à la charge de l’assurance maladie qui augmentent systématiquement à un rythme plus soutenu que les autres postes, une action plus ferme sur la prescription, notamment hospitalière, une redéfinition plus stricte de certaines modalités de prise en charge, un contingentement global de l’offre d’ambulances, de véhicules sanitaires et de taxis conventionnés plus rigoureux une lutte contre les abus et les fraudes plus décidés, une réorganisation du système de garde permettrait de réaliser au minimum 450 M€ par an d’économies.
 

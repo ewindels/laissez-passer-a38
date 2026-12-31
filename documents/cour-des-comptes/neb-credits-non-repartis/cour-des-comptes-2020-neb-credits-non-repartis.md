@@ -30,7 +30,6 @@ errata: []
 # 2020
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 3 -->
 
 ## Crédits non répartis
 
@@ -43,7 +42,6 @@ errata: []
 Source : Cour des comptes
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -66,7 +64,6 @@ Sur les 16 M€ ouverts en LFI, 6 M€ ont été annulés puis ouverts au profit
 [^1]: 1 Par décret pour les crédits de la dotation pour dépenses accidentelles ou imprévisibles, par arrêté du ministre chargé des finances pour la dotation pour mesures générales en matière de rémunérations. 2 Mission Défense, programme 212, mission Enseignement scolaire, programmes 230 et 214, mission Justice, programmes 107, 182 et 310, mission Solidarité, insertion et égalité des chances, programme 124.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 5 -->
 
 La quatrième loi de finances rectificative pour 2020 a annulé le 30 novembre 2020 le solde disponible de 10 M€ sur le programme 551, montant initialement destiné à financer le « forfait mobilités durables ». Le décret qui précise les conditions de sa mise en œuvre3 prévoit en effet un décalage d’un an entre la demande et son versement.
 
@@ -87,7 +84,6 @@ L’utilité de la dotation pour mesures générales en matière de rémunérati
 En 2018 et en 2019, la Cour a noté que la direction du Budget l’a utilisée, entre le vote du PLF et de la LFI pour l’année suivante, pour y placer des crédits de titre 3 jusqu’à connaître leur répartition exacte. En 2020, elle relève qu’une mesure est financée par la dotation alors qu’elle a 3 Décret 2020-543 du 9 mai 2020 relatif au versement du « forfait mobilités durables » dans la fonction publique de l'État.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 été décidée six mois avant le vote de la LFI, du fait de la détermination complexe de son périmètre d’application. En LFI pour 2021, la dotation accueille un montant inédit de crédits depuis la mise en place de la LOLF (198,5 M€), sans que celui-ci soit entièrement justifié par les documents budgétaires.
 
@@ -100,14 +96,12 @@ Dans un récent rapport public thématique concernant la gouvernance des finance
 [^4]: 4 Rapport public thématique « Les finances publiques : pour une réforme du cadre organique et de la gouvernance », Cour des comptes, novembre 2020.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 7 -->
 
 # RECOMMANDATION
 
 Pas de recommandation au titre de 2020.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -122,7 +116,6 @@ Introduction ...................................................................
 ###### 2.1 Programme n° 551................................................................ 27 2.2 Programme n° 552................................................................ 27
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 9 -->
 
 ## Introduction
 
@@ -139,7 +132,6 @@ Tel que précisé dans l’article 11 de la LOLF, les crédits ouverts sur ces d
 Simple et rapide, sans plafond autre que les crédits ouverts au sein des programmes de la mission, cette procédure sans consultation ni avis est également une exception aux règles générales de contrôle et de limitation posées par la LOLF, prévue dans ses articles 12 (virements et transferts) et 13 (décrets d’avance).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -167,7 +159,6 @@ Différentes dans leur objet comme dans leur finalité, les deux dotations const
 Avec 440 M€ en AE et 140 M€ en CP en loi de finances initiale (LFI), le montant des crédits de la mission Crédits non répartis pour l’année 2020 se maintient à un niveau similaire à ceux votés ces deux dernières années en LFI.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 11 -->
 
 ###### Graphique n° 2 : mission Crédits non répartis – crédits votés en LFI 2012-2020 (M€)
 
@@ -200,7 +191,6 @@ Source : Cour des comptes
 Pour la cinquième fois depuis la mise en place de la LOLF et la troisième fois depuis 2016, des crédits ont été ouverts par la LFI pour 2020 sur la dotation pour mesures générales en matière de rémunération.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : crédits ouverts en loi de finances initiale sur la dotation pour mesures générales en matière de rémunération, 2006 – 2020 (M€)
 
@@ -235,7 +225,6 @@ En LFI pour 2020, la dotation pour mesures générales en matière de rémunéra
 [^5]: 5 Revalorisation du barème de remboursement des frais de repas des agents publics en formation ou en mission de 15,25 € à 17,5 €. 6 Amendement N° II-15 du 15 novembre 2019. 7 Alignement indemnitaire des agents de catégorie A de la filière sociale de l’État et des collectivités territoriales sur celui des autres fonctionnaires de catégorie A.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 13 -->
 
 - du financement du « forfait mobilités durables », initialement prévu en 2019 mais reporté du fait de l’adoption tardive de la loi8, réévalué à hauteur de 10 M€9.
 
@@ -248,7 +237,6 @@ Le rapport sur le budget de l’État en 2017 soulignait la baisse, depuis sa mi
 [^8]: 8 Loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités. 9 Le montant initial prévu en LFI pour 2019 était de 9 M€ pour un plafond individuel de 200 € par an, soit 45 000 fonctionnaires concernés. Les crédits votés en LFI ont anticipé une montée en puissance progressive du dispositif au cours de l’année 2020.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : crédits ouverts en loi de finances initiale sur la dotation pour dépenses accidentelles et imprévisibles, 2006 – 2020 (M€)
 
@@ -299,7 +287,6 @@ AE votées en LFI AE réparties en exécution
 Source : Cour des comptes
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 15 -->
 
 En 2016 puis en 2017, la Cour avait recommandé de réduire le niveau des AE pour les prises à bail à un montant proche du maximum exécuté au cours des cinq derniers exercices, afin de responsabiliser les gestionnaires dans leur programmation immobilière. La direction du Budget a toujours souhaité garder sur ce point une marge prudentielle à hauteur de la dépense imprévue de 2011. De plus, en n’y consacrant que des AE, elle estime que cela n’affecte pas l’équilibre financier global du budget de l’État. En 2018, la Cour a pris acte de la position de la direction du Budget, tout en soulignant que les autorisations d’engagement non consommées de la DDAI doivent continuer à faire l’objet d’une annulation sans report en loi de règlement, comme c’est le cas jusqu’à présent, et qu’elle restera attentive à la réalité du caractère imprévisible des prises à bail qui font appel aux crédits de la DDAI.
 
@@ -312,7 +299,6 @@ L’exécution des crédits de la mission est présentée, pour les AE puis les 
 Source : Cour des comptes
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : exécution des crédits de la mission en 2020 (CP, M€)
 
@@ -327,7 +313,6 @@ Cette ouverture correspond au financement de la revalorisation du régime indemn
 La quatrième loi de finances rectificative pour 202011 a annulé le 30 novembre 2020 le solde de 10 007 092 € sur le programme 551, correspondant en loi de finances initiales au financement du « forfait mobilités durables », « en raison de moindres dépenses sur le régime indemnitaire »12. Le décret n° 2020-543 du 9 mai 2020 relatif au versement du « forfait mobilités durables » dans la fonction publique de l'État, s’il 10 Mission Défense, programme 212, mission Enseignement scolaire, programmes 230 et 214, mission Justice, programmes 107, 182 et 310, mission Solidarité, insertion et égalité des chances, programme 124. 11 Loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020. 12 Projet de quatrième loi de finances rectificative pour 2020.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 17 -->
 
 prévoit l’entrée en vigueur de ce dernier au 11 mai 2020, stipule en effet dans son article 5 que « le forfait mobilités durables est versé l'année suivant celle du dépôt de la déclaration […] ». Son article 10 précise également que « le montant du « forfait mobilités durables » et le nombre minimal de jour prévus à l'article 2 sont réduits de moitié au titre des déplacements réalisés au cours de l'année 2020 en application du présent décret ». Le coût, en 2021, du « forfait mobilités durables » pour 2020 sera donc inférieur de moitié à la prévision de celui en année pleine, jusqu’ici évalué à 10 M€, soit 5 M€.
 
@@ -346,7 +331,6 @@ En fin d’exercice, le programme 552 affiche un solde de 396 M€ en AE et 96 M
 [^13]: 13 Loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : évolution des crédits du programme 552 pour l’année 2020 (CP, M€)
 
@@ -367,7 +351,6 @@ En LFI pour 2021, les crédits à destination des fonds spéciaux s’élèvent 
 [^14]: 14 Note d’analyse de l’exécution budgétaire de la mission Crédits non répartis pour l’année 2019, Cour des comptes, avril 2020.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 19 -->
 
 ###### 1.2.2.3 Les ouvertures de crédits au profit de la mission « Plan d’urgence face à la crise sanitaire »
 
@@ -384,7 +367,6 @@ La prévision de dépenses liées à la crise sanitaire étant incertaine et la 
 [^15]: 15 Décret n° 2020-443 du 17 avril 2020 portant ouverture et annulation de crédits. 16 Ordonnance n° 2020-317 du 25 mars 2020 portant création d'un fonds de solidarité à destination des entreprises particulièrement touchées par les conséquences économiques, financières et sociales de la propagation de l'épidémie de covid-19 et des mesures prises pour limiter cette propagation. 17 15 M€ ont été virés du programme 156 vers le programme 357 par décret n° 2020-444 du 17 avril 2020. Par décret n° 2020-1016 du 7 août 2020, cette somme a été virée du programme 357 vers le programme 156.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le projet de loi de finances rectificative du 15 avril prévoyait l’ouverture de 2,5 Md€ au profit de la DDAI, mais 880 M€ (AE=CP) ont été transférés par amendement18 vers le programme Inclusion sociale et protection des personnes (304) de la mission Solidarité, insertion et égalité des chances, la dépense correspondante et son montant étant bien définis19.
 
@@ -399,7 +381,6 @@ Dans les faits, une enveloppe de 20 M€ issue de ces crédits a été consacré
 [^18]: 18 Amendement n° CF216 du 16 avril 2020. 19 Aides exceptionnelles de solidarité d’un montant de 150 euros pour les ménages bénéficiant du RSA ou de l’allocation de solidarité spécifique, et 100 euros supplémentaires par enfant. 20 Décret n° 2020-749 du 17 juin 2020, portant création d'un dispositif d'aide exceptionnelle pour les centres équestres et les poneys clubs recevant du public touchés par les mesures prises pour ralentir la propagation de l'épidémie de covid-19, arrêté du 19 juin 2020 relatif à l'aide exceptionnelle pour les centres équestres et les poneys clubs recevant du public touchés par les mesures prises pour ralentir la propagation de l'épidémie de covid-19. 21 Selon le bilan dressé par l’IFCE à fin 2020, 5490 structures établies sur le territoire métropolitain et ultra-marin ont bénéficié d’aides, pour un montant total de 13,5 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 21 -->
 
 Le solde de 264,2 M€ a complété une ouverture de crédits intervenue le 25 avril 2020, en deuxième loi de finances rectificative, d’un montant de 221,6 M€ (AE=CP)22 et un dégel de la réserve de précaution du programme 134 (14,1 M€ en AE et 15,7 M€ en CP), portant à 499,9 M€ en AE et 501,5 M€ en CP l’enveloppe de crédits disponibles pour l’achat de masques. Au 30 décembre 2020, 461,6 M€ en AE et 397,8 M€ en CP ont été consommés pour l’achat dès le printemps de 333 millions de masques textiles à usage non sanitaire (lavables 20 fois), le financement des frais accessoires de stockage ou liés à la logistique des masques, puis la conclusion à l’automne de nouveaux contrats pour l’acquisition de 102 millions de masques lavables 50 fois, afin de reconstituer les stocks de l’État et de faire face à l’obligation de port du masque pour les élèves scolarisés de plus de 6 ans.
 
@@ -416,7 +397,6 @@ Ainsi, 13 M€ ont été ouverts sur le programme Création (131) pour financer 
 Aux termes de la convention de délégation de gestion de crédits, les crédits non consommés ont donné lieu fin décembre 2020 à un rétablissement de crédits sur le programme 134. 22 L’article 9 de la loi ouvre au profit de la mission Économie 281,1 M€ en AE et CP, dont 59,5 M€ ont servi à financer soutien à l’investissement productif dans le domaine des masques sanitaires et les mesures de soutien aux zoos et cirques. 23 Décret n° 2020-1258 du 14 octobre 2020 portant ouverture et annulation de crédits.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 billetterie24 et 42 M€ au Fonds de secours entrepreneurs du spectacle vivant musical, variétés, entreprises de la filière phonographique25.
 
@@ -429,7 +409,6 @@ Le recours aux crédits de la DDAI est donc intervenu après la mobilisation de 
 [^24]: 24 Dispositif mis en place le 1er octobre pour soutenir initialement les représentations ayant lieu en jauge dégradée du fait des mesures de distanciation physique entre le 1er septembre et le 31 décembre 2020, depuis étendu de 6 mois pour accueillir les demandes relatives aux spectacles se déroulant jusqu’au 30 juin 2021. 25 Créé le 1er juillet 2020 par le Centre national de la musique (CNM) avec une dotation initiale de 15,5 M€. 26 Décret n° 2020-1699 du 23 décembre 2020 portant ouverture et annulation de crédits. 27 Sur une réserve de précaution en CP de 7,17 M€. 28 Dont 10 M€ au profit de l’ASTP. 29 Dont 30 M€ pour le CNC.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 23 -->
 
 ###### 1.2.2.6 Le soutien aux entreprises et associations essentielles à la vie sportive
 
@@ -448,7 +427,6 @@ La quatrième loi de finances rectificative pour 202032 a annulé le 30 novembre
 Comme précisé dans l’exposé des motifs du projet de quatrième loi de finances rectificative pour 2020, ces crédits ont été ouverts sur la mission Solidarité, insertion et égalité des chances (programme Inclusion 30 Dépôt le 4 novembre 2020. 31 Décret n° 2020-1571 du 11 décembre 2020 portant création d'une aide de l'État pour compenser les pertes de recettes du sport professionnel en raison des mesures prises pour faire face à l'épidémie de covid-19. 32 Loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 sociale et protection des personnes (304)) en vue du financement d’aides exceptionnelles de solidarité, annoncées par le Gouvernement le 14 octobre 202033.
 
@@ -469,7 +447,6 @@ La mission Crédits non répartis est dotée en LFI pour l’année 2021 des cr�
 [^33]: 33 Aide de 150 euros pour les foyers bénéficiaires du revenu de solidarité active (RSA), de l’allocation de solidarité spécifique (ASS) et de l’équivalent retraite, aide de 100 euros pour chaque enfant à charge pour les foyers percevant des aides personnelles au logement (APL), aide de 150 euros pour les jeunes de moins de 25 ans apprentis, étudiants salariés ou non étudiants qui perçoivent une aide personnelle au logement.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 25 -->
 
 ###### 1.4.1.1 Les crédits ouverts au sein du programme 551
 
@@ -482,7 +459,6 @@ En LFI pour 2021, la dotation pour mesures générales en matière de rémunéra
 - certaines des mesures annoncées dans le cadre du rendez-vous salarial de 2020 du 24 juillet dernier. Ni les éléments contenus dans l’annexe au projet de loi de finances pour 2021 concernant la mission Crédits non répartis ni ceux communiqués par la direction du budget ne permettent de dresser une liste exhaustive des mesures concernées. Aucune ventilation, même approximative, des crédits programmés n’est donc 34 Décret n° 2020-1299 du 24 octobre 2020 portant création d’une prime de fidélisation territoriale dans la fonction publique de l’État et arrêté du 24 octobre 2020 pris en application de l’article 3 du décret n° 2020-1299 du 24 octobre 2020 portant création d’une prime de fidélisation territoriale dans la fonction publique de l’État.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 disponible. L’une de ces mesures est la poursuite de la convergence indemnitaire, après celle de la filière sociale interministérielle en 2020 (cf. 1.2.1). Pour 2021, 57 M€ dont 7 M€ en faveur de la filière socio-éducative du ministère de la Justice35, sont prévus. D’autres concernent la revalorisation du capital décès, dont le décret d’application est paru le 17 février 202136, et l’attractivité, sans davantage de précision. A contrario, il est indiqué que la reconduction de la garantie individuelle du pouvoir d'achat (GIPA) au titre de 2020 et 2021, la finalisation de la mise en œuvre de PPCR en 2021, la revalorisation de l’indemnité compensatrice CSG et les mesures bas salaires voient leur financement intégré dans les budgets ministériels.
 
@@ -499,7 +475,6 @@ Cette réserve ayant été répartie entre les différentes missions du budget g
 [^35]: 35 Dont il n’est pas précisé pourquoi ces crédits n’ont pas directement abondé ceux de la mission Justice. 36 Décret n° 2021-176 du 17 février 2021 portant modification temporaire des modalités de calcul du capital décès servi aux ayants droit de l'agent public décédé.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CREDITS NON REPARTIS 27 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -524,7 +499,6 @@ L’année 2020 a été l’occasion pour la dotation pour dépenses accidentell
 [^37]: 37 Note d’analyse de l’exécution budgétaire de la mission Crédits non répartis pour l’année 2019, Cour des comptes, avril 2020. 38 L’article 7 créant la dotation n’interdit pas d’y placer des crédits autres que de titre 2 mais l’article 11, qui concerne la ventilation des crédits placés sur la dotation, précise que ces crédits ne peuvent majorer que des crédits de titre 2.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Alors que la gestion budgétaire de l’année 2021 sera elle aussi encore affectée par les conséquences de la crise sanitaire, la Cour constate que la LFI a fixé le montant des crédits de la DDAI au même niveau que dans les deux dernières LFI. Ainsi qu’elle le souligne dans son rapport sur le budget de l’État en 2020, la Cour regrette que la LFI pour 2021 n’ait pas dans ce contexte quelque peu rehaussé le niveau de la dotation par rapport à la période d’avant-crise.
 

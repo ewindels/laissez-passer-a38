@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Politique en faveur de la jeunesse
 
@@ -90,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## POLITIQUE EN FAVEUR DE LA JEUNESSE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique en faveur de la jeunesse DPT LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -143,10 +140,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Politique en faveur de la jeunesse LA POLITIQUE TRANSVERSALE DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -169,7 +164,6 @@ En quelques dizaines d’années, les conditions de passage de l’enfance à l�
 À partir de 2008, les conséquences de la crise économique et financière ont rendu plus aiguës les difficultés que rencontrent les jeunes dans la société française, aggravant leurs conditions d’accès à l’emploi, déjà dégradées. Les jeunes âgés de 18 à 29 ans connaissent ainsi une précarisation caractérisée par un taux de pauvreté de 19,7 % en 2018 (contre 14,8 % pour la population générale). Pour mémoire, le seuil de pauvreté correspond à 60 % du niveau de vie médian de la population, soit 1 0463 € par mois en 2018. La crise sanitaire que traverse actuellement le pays risque de renforcer ces constats dans les prochaines années.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 11 -->
 
 Dans ce cadre, les aspirations et les revendications des jeunes concernent en priorité l’accès à un emploi stable, une information accessible sur leurs droits, des conditions de vie au moins aussi favorables que celles des générations précédentes, ainsi qu’une reconnaissance de leur valeur, de leurs capacités et de leur place de citoyens.
 
@@ -190,7 +184,6 @@ L’engagement est construit comme un parcours tout au long de la vie, fondé su
 Annoncé par le président de la République en 2018 et mis en place dans sa phase pilote en 2019, le Service national universel (SNU) est un projet éducatif d’émancipation et de responsabilisation des jeunes, visant à les impliquer pleinement dans la vie de la Nation et à nourrir le creuset républicain.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Il trouve sa place d’une part dans la complémentarité des parcours des jeunes et d’autre part dans la construction de l’autonomie et de la mobilité pour favoriser l’insertion sociale et professionnelle des jeunes, particulièrement ceux issus des milieux les plus fragiles. Dans le cadre d’une généralisation, il sera un appui fort de développement territorial particulièrement dans les secteurs ruraux et ceux de la politique de la ville.
 
@@ -217,7 +210,6 @@ Le décret n° 2017-1080 du 24 mai 2017 charge le ministre de l’Éducation nat
 De nombreux ministères agissent en direction des jeunes, mais chacun dans son seul champ de compétence. Pour mettre en œuvre la politique de l’État en direction des jeunes et la traduire par une action interministérielle transversale cohérente et lisible, la directrice de la jeunesse, de l’éducation populaire et de la vie associative assure également les fonctions de déléguée interministérielle à la jeunesse. En outre, la déléguée interministérielle à la jeunesse favorise les échanges entre l’État et les acteurs des politiques nationales et locales de jeunesse (collectivités locales, organisations de jeunes, associations de jeunesse et d’éducation populaire et partenaires sociaux).
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 13 -->
 
 Au niveau national, le Conseil d’orientation des politiques de jeunesse (COJ) a été installé officiellement le 26 janvier 2017 en tant qu’instance consultative placée auprès du Premier ministre. Ce conseil illustre le caractère transversal des politiques de jeunesse et instaure un dialogue permanent entre les différents acteurs concernés : État, collectivités territoriales, associations, jeunes eux-mêmes, organisations syndicales. Le COJ a trois missions principales : il peut être consulté sur les projets législatifs ou réglementaires en rapport avec la jeunesse et examiner toute question d’intérêt général en matière de politique de jeunesse, il peut adresser au Gouvernement des propositions afin d’améliorer la situation des jeunes et enfin, il doit adresser chaque année un rapport d’activité au Gouvernement. Il est doté de deux commissions thématiques chargées respectivement de l’éducation populaire et de l’insertion des jeunes qui peuvent s’appuyer sur des groupes de travail. A titre d’illustration, le COJ a travaillé en 2021 sur la mise en œuvre du plan « 1 jeune, 1 solution », à la suite de la lettre de mission du 9 octobre 2020, de la secrétaire d’État auprès du ministre de l’Éducation nationale et de la Jeunesse, chargée de la Jeunesse et de l’Engagement.
 
@@ -236,7 +228,6 @@ En 2020, 27 projets d’expérimentation ont été retenus et seront évalués p
 Par ailleurs, l’INJEP contribue à l’évaluation du programme national des Cités éducatives et du SNU.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Inscrit dans la loi de finances 2014, le programme d’investissements d’avenir « Projets innovants en faveur de la jeunesse » (programme 411), rattaché à la mission « sport, jeunesse et vie associative », a été doté de 54 millions d’euros. Ce programme, piloté par le secrétariat général pour l'investissement (SGPI), vise à favoriser, par des appels à projets, l’émergence de politiques de jeunesse intégrées et coordonnées, permettant de traiter les problématiques de jeunes de 13 à 30 ans de façon globale et cohérente à l’échelle d’un territoire.
 
@@ -273,7 +264,6 @@ Dans le cadre du dialogue UE–Jeunesse, onze objectifs pour la jeunesse ont ét
 - Qualité de l’emploi pour tous : garantir l’accessibilité du marché du travail pour tous les jeunes avec des débouchés menant à des emplois de qualité ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 15 -->
 
 - Éducation de qualité : Inclure et améliorer les différentes formes d’éducation qui préparent les jeunes aux défis du 21e siècle et d’une société en mutation ;
 
@@ -300,7 +290,6 @@ La politique en faveur de la jeunesse s’appuie sur de nombreux dispositifs et 
 La politique transversale en faveur de la jeunesse est évidemment liée aux autres politiques transversales comportant un volet « jeunesse », notamment les politiques concernant la ville, l’inclusion sociale, l’Outre-mer, la prévention de la délinquance, la sécurité routière, la culture, la santé et le sport.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Le présent document de politique transversale « Politique en faveur de la jeunesse » prend en compte une population allant de 3 à 30 ans (avec un cœur de cible de 6-25 ans), afin de n’exclure aucune tranche d’âge de ce travail de synthèse et d’agrégation. Les jeunes sont ainsi recensés dans leurs différentes catégorisations : enfant, élève, étudiant, mineur, apprenti, jeune majeur, jeune travailleur, jeune sous main de justice, jeune handicapé, etc. La limite basse, fixée à 3 ans, se réfère à l’âge de la première scolarisation et donc à la possibilité d’être inscrit en accueil collectif de mineurs. La limite haute de 30 ans correspond à celle retenue par un grand nombre de dispositifs européens.
 
@@ -343,7 +332,6 @@ Aujourd’hui, de nombreux jeunes rencontrent des obstacles pour s’informer su
 La politique de vie associative en matière d’engagement vise à la construction d’un parcours d’engagement et nécessite un travail de concertation associant pouvoirs publics, acteurs associatifs, partenaires sociaux. L’objectif est de faciliter une plus grande articulation entre les dispositifs et formes d’engagement existants par leur renforcement et promotion. La construction de ces parcours d’engagement doit articuler trois dimensions : celle de la vie scolaire, celle de la vie active, et enfin celle de l’acquisition des compétences tout au long de la vie. Le dialogue avec le périmètre originel de l’Éducation Nationale permet de favoriser cette articulation afin d’encourager l’émergence d’expériences d’engagement dès le plus jeune âge qui seront relayés par les dispositifs institutionnels (service national universel, service civique, réserve civique…).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 17 -->
 
 ## Développer le service civique
 
@@ -382,7 +370,6 @@ La gendarmerie et la police nationale participent aux 3 phases du SNU dans la fo
 La gendarmerie accueille les jeunes pour des missions d’intérêt général au sein des cadets de la gendarmerie. En 2021, la gendarmerie s’est préparée à accueillir 1200 cadets au titre du plan « 10 000 jeunes ». Ce dispositif permet de développer l’esprit civique au travers de projets encadrés par des gendarmes et gendarmes réservistes et en particulier au travers d’action de prévention sur la voie publique.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Depuis le mois de juillet 2021, les services de police métropolitains et ultramarins accueillent des volontaires pour des missions spécifiquement conçues dans les domaines de la prévention de la délinquance, de la sécurité routière et de la communication, sous l’égide d’un tuteur.
 
@@ -417,7 +404,6 @@ Tous les droits 2017, 2018, 2019 et 2020 de tous les publics éligibles ont ét�
 La création d'un « Engagement sécurité routière étudiant » (ESRé) par le comité interministériel de la sécurité routière (mesure 1 – CISR du 9 janvier 2018) vise à promouvoir l’engagement en direction des étudiants mais également à rapprocher la jeunesse française des institutions et de la compréhension des politiques de sécurité routière. Les jeunes ainsi formés dans le cadre de leur cursus étudiant à la sécurité routière peuvent poursuivre leur engagement en tant que qu’intervenant départemental de la sécurité routière, ce qui constitue l’une des réponses possibles au besoin de renouvellement et de rajeunissement des bénévoles. Les étudiants volontaires s’engagent à suivre une formation de
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 19 -->
 
 12 à 18 heures réparties au cours d’un semestre universitaire autour de 4 thèmes : l’accidentalité ; les politiques publiques en matière de sécurité routière ; les techniques d’animation de groupe ; les sujets de prévention touchant plus particulièrement les étudiants et relatifs à la sécurité routière notamment les facteurs comportementaux (la vitesse, l’alcool, les stupéfiants, la ceinture, etc.).
 
@@ -448,7 +434,6 @@ De plus, les mesures pour l’accès gratuit à une plateforme d’apprentissage
 Dans le cadre du séjour de cohésion, réalisé à l’occasion du service national universel (SNU) la délégation à la sécurité routière a élaboré un module intitulé : « Sur ma route » qui, est constitué de deux ateliers. Le premier intitulé « Modalités d’accès à mon permis de conduire » a pour objectif de présenter la procédure de demande de permis de conduire dématérialisée (Agence nationale des titres sécurisés - ANTS), les modalités de l’accès gratuit à une plateforme d’apprentissage du code de la route en e-learning et les modalités d’accès à une première présentation gratuite à l’examen du code de la route, dans le cadre du SNU. Les différents modes d’apprentissage de la conduite, ainsi que les aides au financement de l’apprentissage, notamment le dispositif du « permis à un euro par jour » sont également présentés à cette occasion. Le second atelier portant sur la thématique de « Sensibilisation aux risques ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Le service militaire volontaire (SMV), dispositif visant à délivrer un parcours d’insertion professionnelle à des jeunes volontaires exclus du marché de l’emploi, intègre la préparation et le passage du permis de conduire, outre une formation à caractère scolaire, civique et professionnelle. Les volontaires du SMV présentent un taux de réussite au permis de conduire de 70%.
 
@@ -477,7 +462,6 @@ L’appui aux dispositifs de volontariat à l’international permet au plus gra
 Par ailleurs, l’Office Franco-Allemand de la Jeunesse (OFAJ) et l’Office Franco-Québecois de la Jeunesse (OFQJ) proposent des mobilités élargies dans le cadre de programme de mobilités spécifiques. Les trois Fonds spéciaux des pays d’Europe de l’Est et du Sud-Est (PESE), des pays d’Europe centrale et orientale (PECO) et des pays du Maghreb, permettent à l’OFAJ de soutenir des mobilités trilatérales. L’OFQJ développe par ailleurs des programmes de service civique à l’international dans la zone des Amériques et des Caraïbes.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 21 -->
 
 ## Soutenir la mobilité européenne des jeunes en QPV
 
@@ -516,7 +500,6 @@ Le ministère des armées participe à la lutte contre le décrochage scolaire. 
 Les 95 campus des métiers regroupent des établissements d’enseignement secondaire et d’enseignement supérieur, de formation initiale ou continue. Ils sont construits autour d’un secteur d’activité correspondant à un enjeu économique national ou régional et soutenus par les collectivités locales et les entreprises. Une catégorie « campus d’excellence » a été introduite dans le cahier des charges pour l’obtention ou le renouvellement du label. Les 95 CMQ existants labellisés entre 2014 et 2018 peuvent demander le renouvellement du label CMQ ou demander le label catégorie Excellence.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Des partenariats se développent entre les Campus des métiers et des partenaires européens : 7 partenariats conclus avec l’Allemagne en 2018 et se poursuivent via des appels à projets Erasmus+ en 2019 et 2020 de 6M€.
 
@@ -555,7 +538,6 @@ La réforme du baccalauréat général et technologique vise à préparer la ré
 La relance d’une politique d’internat ambitieuse concourt à l’amélioration du fonctionnement de notre école sur l’ensemble du territoire. Les 307 internats labellisés « Internats d’excellence » à la rentrée 2021, qui ciblent prioritairement les élèves défavorisés par leur condition sociale ou familiale, sont répartis sur tout le territoire, avec au moins un internat d’excellence par département. Avec le soutien du plan France relance aux départements et régions, près de 1 500 places seront créées et plus de 3 000 places réhabilitées entre 2021 et 2022.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 23 -->
 
 La police nationale favorise la promotion de l’égalité des chances par le biais de l’école nationale supérieure de la police (ENSP) qui fut le premier établissement public et la première grande école du service public à disposer d’une classe préparatoire intégrée (CPI) au sein de son institution. Les CPI de l’ENSP sont aujourd’hui réparties sur les sites de Saint-Cyr-au-Mont-d’Or pour les commissaires et à Cannes-Ecluse pour les officiers de police.
 
@@ -584,7 +566,6 @@ Dans ce cadre, un travail a été mené en 2017 avec les services déconcentrés
 Le MENJS (secrétariat d’État à la jeunesse et à l’engagement) a ensuite impulsé dès l’automne 2020, une large réflexion sur l’information délivrée aux jeunes, aussi bien en matière d’orientation professionnelle et scolaire que de vie quotidienne (santé, culture, accès aux droits, mobilité, etc.). L’objectif vise à garantir une information nationale de qualité à tous les jeunes, présente de façon égale sur l’ensemble du territoire en travaillant la complémentarité numérique/physique et la cohérence entre les acteurs et entre les échelles territoriales. Dans le cadre de cette réflexion, deux enquêtes ont été conduites fin 2020. Les résultats de ces deux enquêtes ont permis de faire émerger une trentaine de mesures que la DJEPVA s’attache désormais à mettre en œuvre, en lien avec les DRAJES et le réseau IJ, dans l’objectif d’un service aux professionnels et aux jeunes encore amélioré.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 - Lutter contre le non recours aux droits et aux services auxquels les jeunes peuvent prétendre via le déploiement de la boussole des jeunes
 
@@ -621,7 +602,6 @@ Le plan a permis la création d’une nouvelle prestation d’accompagnement pou
 Pour accompagner la rentrée 2020 de l’apprentissage, le plan de relance a permis aux jeunes entrant en formation en CFA sans avoir signé de contrat d’apprentissage de commencer leur formation pendant 6 mois (au lieu de 3 mois dans le droit commun) en attendant de trouver un employeur. Près de 50 000 jeunes ont bénéficié de ce dispositif et un peu moins de la moitié ont pu signer un contrat d’apprentissage. Les autres ont été réorientés vers la voie scolaire, une formation du plan régional, un contrat de professionnalisation ou encore un accompagnement par le service public de l’emploi.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 25 -->
 
 Le plan « #1jeune1solution », destiné à lutter contre le chômage des jeunes a également permis le financement de 130 000 contrats dédiés aux jeunes en 2021 dans le secteur non-marchand (Parcours emploi compétences) et dans le secteur marchand (Contrats initiative emploi), soit 110 000 contrats supplémentaires, financés par la mission « Plan de relance ».
 
@@ -664,7 +644,6 @@ Ce dispositif a été généralisé en janvier 2017 et 200 000 jeunes précaires
 Enfin, des assouplissements du cahier des charges ont été rendus possibles avec le recours au distanciel, l’adaptation de la taille des cohortes, etc.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 La gendarmerie s’investit dans l’accès à l’emploi des jeunes en recrutant des volontaires dès l’âge de 17 ans sous contrat. Elle participe aussi au développement de l’apprentissage en accueillant des apprentis dans des domaines variés tels que la restauration, la maintenance, l’informatique, les ressources humaines et les métiers de l’art.
 
@@ -697,7 +676,6 @@ Le plan de transformation de l’apprentissage présenté par le Premier ministr
 ## La loi du 5 septembre 2018 a rendu effectives ces propositions, parfois même en les élargissant (notamment, la rémunération a augmenté pour l’ensemble des apprentis) et a procédé à une transformation en profondeur du
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 27 -->
 
 financement de l’apprentissage, permettant ainsi une libération de l’offre de formation, soutenue par une augmentation sans précédent du nombre de CFA, qui s’est traduite par l’atteinte d’un chiffre record de jeunes en apprentissage dans notre pays (525 600 nouveaux contrats conclus en 2020, soit 42 % de plus qu’en 2019 qui constituait déjà une année d’augmentation importante).
 
@@ -728,7 +706,6 @@ Dans ce cadre, la stratégie de prévention et de lutte contre la pauvreté a fa
 Il s’est d’abord agi d’acter dans le cadre des conventions État/département pour la lutte contre la pauvreté et l’accès à l’emploi un engagement partagé à lutter contre les sorties dites sans solutions des jeunes de l’ASE à 18 ans. Pour ce faire, un référentiel d’engagements autour de la préservation du lien avec des personnes ressources, l’accès à un logement stable, l’accès à des ressources financières et aux droits, la construction d’un parcours d’insertion professionnelle et l’accès à la couverture de soins a été élaboré pour déterminer le socle des attendus à assurer par le département pour ces jeunes. Ce référentiel s’inscrit dans la droite ligne des principes de la loi du 14 mars 2016 relative à la protection de l’enfant.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Concrètement, les départements se sont engagés dans une grande diversité d’actions pour répondre à ce référentiel : mise en œuvre d’entretien de préparation de la sortie de l’ASE à 17 ans, embauche et formation de personnels assurant la préparation et le suivi spécifique des jeunes majeurs qui sortent de l’ASE, actions spécifiques autour des publics mineurs non accompagnés (MNA), partenariats renforcés avec des associations d’anciens jeunes de l’ASE, avec les missions locales, ou avec des associations facilitant l’accès aux logements…
 
@@ -759,7 +736,6 @@ Le plan de prévention et de lutte contre la pauvreté présenté en septembre 2
  La poursuite de l’AP 100% inclusion permettant de repérer les jeunes en risque d’exclusion afin de les amener vers un parcours d’accompagnement et de formation (la première vague de sélection a fait émerger six lauréats, dont deux présentent un programme entièrement dédié aux jeunes en difficulté d'insertion), et financement complémentaire des points accueil et écoute jeunes (PAEJ) et associations de prévention spécialisées.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 29 -->
 
  Des expérimentations dans le cadre du PIC pour diversifier les opérateurs et les modalités d’utilisation de la Garantie jeunes. Travaux à conduire sur l'expérimentation d'assouplissements de parcours d'accompagnement des jeunes.
 
@@ -798,7 +774,6 @@ Le Plan d'éducation aux médias et à l'information (EMI) lancé en mars 2018 p
  Accompagnement par des jeunes en service civique des bibliothèques et médiathèques dans l’organisation d’activités d’éducation aux médias.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Un partenariat renforcé a été mis en place entre ministères de la Culture et de l’Éducation, passant par le renouvellement de la convention du ministère de la Culture et du CLEMI (centre pour l’éducation aux médias et à l’information, opérateur du MENJ) en 2018.
 
@@ -833,7 +808,6 @@ Les objectifs sont notamment :
  le développement du sport scolaire pour renforcer la passerelle entre le temps scolaire et les clubs, avec la création d'une licence interfédérale (sport scolaire/sport fédéral) pour faciliter l'accès à la pratique de nouveau licencié ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 31 -->
 
  la mise en place de formations partagées EN/Sport au niveau des personnels et des intervenants sportifs (scolaire, municipal, club) ;
 
@@ -872,7 +846,6 @@ Présenté en septembre 2017, ce plan quinquennal pour le logement d’abord et 
 - Développer l’offre de logement pour les jeunes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Par lettre du 11 juin 2021, la ministre déléguée au logement a confié au Conseil générale de l’environnement et du développement durable (CGEDD) une mission d’évaluation de « l’outil FJT » (Foyers de jeunes travailleurs). Il s’agit en particulier pour la mission :
 
@@ -909,7 +882,6 @@ La loi « orientation et réussite des étudiants » (ORE) a permis de simplifie
 La stratégie de prévention et de lutte contre la pauvreté des enfants et des jeunes comprend quatre engagements dont l’un vise à « rendre les droits sociaux plus accessibles, plus équitables et plus incitatifs à l’activité » (engagement n°4). L’une des mesures a été l’intégration de l’aide au paiement d’une complémentaire santé (ACS) à la couverture maladie universelle complémentaire (CMU-C), mesure générale mais bénéficiant également aux jeunes
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 33 -->
 
 - Améliorer la santé des jeunes par la mise en œuvre de la stratégie nationale de santé (SNS) 2018-2022 (définie par le décret n°2017-1866 du 29 décembre 2017) et le plan national de santé publique Priorité Prévention associé (validé lors du comité interministériel Santé du 26 mars 2018)
 
@@ -938,7 +910,6 @@ Quelques actions mises en place en direction des jeunes :
  Le renforcement des synergies de promotion des APS comme facteur de santé bien-être entre les fédérations scolaires et universitaires, les fédérations sportives dans les plans d’actions des conventions pluripartites (fédérations sportives, ministères concernés, fédérations scolaires et universitaires) ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
  Le déploiement des Maisons sport santé sur tout le territoire. Ces maisons sont ouvertes à les tous publics, les jeunes notamment, nécessitant une (re)mise à la pratique d'APS à des fins de bien-être et de santé. Elles ont également un rôle d'accompagnement (éducation) vers une autonomisation dans le rapport de chacun à la pratique d'APS à des fins de santé.
 
@@ -981,7 +952,6 @@ Outre les mesures déjà évoquées (relatives à la laïcité et des valeurs de
  mesure 17 : Encourager le contre discours républicain sur plusieurs registres (y compris humoristique, artistique et religieux) porté par différents intervenants (intellectuels, sportifs et militants internautes) auprès de publics divers, notamment les jeunes et les femmes.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 35 -->
 
 - « Prévenir les risques de violences, de harcèlement et de radicalisation par la médiation numérique » (expérimentation Promeneurs du net)
 
@@ -1016,7 +986,6 @@ La participation financière de l’État à la prise en charge des mineurs non 
 Un nouveau programme se déploiera progressivement à compter de 2022. Ce programme, développé par la direction de l’intégration et de l’accès à la nationalité française à la direction générale des étrangers en France, en lien avec la Direction de l’asile et la DIAIR a été appelé AGIR - accompagnement global et individualisé pour les réfugiés. Il se caractérise par la mise en place d’un binôme de référents sociaux (emploi/formation et accès aux droits/logement) pour une durée de 20 mois maximum, avec un ancrage départemental. Une première étape sera la réalisation d’un diagnostic pré-opérationnel préalable dans les 27 premiers départements intéressés, d’ici fin 2021, puis 15 autres départements s’inscriront dans cette démarche.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Mise en place depuis janvier 2018, la DIAIR a lancé différents dispositifs expérimentaux en direction des jeunes réfugiés :
 
@@ -1055,7 +1024,6 @@ L’État participe financièrement à l’installation et à la maintenance de 
 Après avoir mis en place le Volontariat territorial en entreprise (VTE), le Gouvernement a initié le Volontariat territorial en administration (VTA), pour aider les collectivités territoriales rurales à faire émerger leurs projets de développement. Pour cela, il finance un forfait de 15 000 euros pour l’embauche d’un jeune diplômé, pour une mission d’ingénierie de 12 à 18 mois. Ce dispositif a aussi vocation à donner l’opportunité à de jeunes diplômés de s’engager en faveur des territoires ruraux, voire de s’y installer plus durablement. 210 volontaires VTA ont déjà été recrutés par les collectivités ; 910 jeunes se sont déjà inscrits sur la plateforme de mise en relation créée par le Gouvernement, laquelle recense 430 offres de missions.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 37 -->
 
 ## RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -1110,7 +1078,6 @@ OBJECTIF DPT-2230 : Promouvoir la santé et la qualité de vie au cours du parco
 OBJECTIF DPT-2233 : Protéger les jeunes dans toutes leurs activités quotidiennes
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique en faveur de la jeunesse DPT PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR ENGAGEMENT ET LEUR MOBILITÉ PLF 2022 -->
 
 # AXE 1 : PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES, FAVORISER LEUR ENGAGEMENT ET LEUR MOBILITÉ
 
@@ -1131,7 +1098,6 @@ La phase 3 tend à renforcer et valoriser les dispositifs d’engagement existan
 Le service civique connaît une forte notoriété, il est identifié par plus de neuf Français sur dix (93  %), par plus de 9 jeunes âgés de 16 à 25 ans sur 10 (92 %). Plus d’un jeune sur deux ayant entendu parler du service civique, mais n’ayant jamais effectué de mission, se déclare être intéressé pour s’engager dans ce cadre (52  %)2 . Les anciens volontaires interrogés se déclarent très satisfaits de leur mission et indiquent que cette expérience de service civique a été pour eux l’occasion d’être plus autonomes et utiles socialement. 82 % des jeunes qui connaissent le service civique déclarent qu’ils pourraient recommander à une personne de réaliser une mission. Les anciens volontaires interrogés se déclarent très satisfaits de leur mission et indiquent que cette expérience de service civique a été pour eux l’occasion d’être plus autonomes et utiles socialement. Six mois après une mission de service civique, 35 % des anciens volontaires sont en emploi, 33% sont en études ou formation, 22 % en recherche d’emploi, 8 % inactifs et 2 % dans un autre type de volontariat. 44 % des volontaires estiment que le dispositif a eu une influence sur leur de souhait de s’engager3.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR Politique en faveur de la jeunesse ENGAGEMENT ET LEUR MOBILITÉ DPT 39 -->
 
 Ainsi en 2020 et malgré le contexte lié à la crise sanitaire, plus de 130 000 volontaires ont pu réaliser une mission au service de l’intérêt général dans le cadre du service civique. Dans le cadre du Plan « 1 jeune 1 solution » et des mesures inscrites dans le Plan de relance présenté le 3 septembre 2020, le nombre de missions de service civique doit s’accroître de 100 000 d’ici fin 2021, atteignant ainsi près de 245 000 missions.
 
@@ -1148,7 +1114,6 @@ Enfin, l’engagement est un vecteur incomparable d’acquisition de compétence
 L’impact de la mobilité internationale est également significatif sur le parcours des jeunes, comme le montrent nombre d’études, dont les évaluations des expérimentations menées dans le cadre du fonds d’expérimentation pour la jeunesse : renforcement des compétences linguistiques, autonomie, estime de soi, (re)mobilisation dans un parcours d’insertion sociale et ouverture interculturelle en sont les principaux bénéfices. La mobilité européenne et internationale, dans un cadre formel ou non-formel, reste un axe majeur de la politique jeunesse à travers un objectif d’augmentation du nombre de jeunes qui effectuent un séjour à l’étranger et de diversification de leurs profils, pour y inclure davantage de jeunes éloignés de la mobilité pour des raisons sociales, économiques ou géographiques. Plusieurs initiatives et outils concourent à renforcer ainsi qu’à rendre plus lisible l’offre de mobilité et à l’adapter aux besoins des jeunes. On peut citer le programme phare de soutien de la mobilité européenne Erasmus+ 2021/2027 qui s’élève à 26,2 milliards d'euros au niveau européen (contre 14,7 milliards d'euros pour la période 2014-2020) et le programme européen Corps européen de solidarité (CES), dispositif de mobilité européenne qui soutient les activités de solidarité et de volontariat, doté d'un budget spécifique de 1,009 milliard d'euros pour la période 2021-2027 au niveau européen, mais également les activités des Offices franco-allemand et franco-québécois pour la jeunesse, Offices dont la tutelle est exercée par la Direction de la jeunesse, de l’éducation populaire et de la vie associative, ou encore les programmes de solidarité internationale à l’instar des programmes « Ville Vie Vacances Solidarité internationale et  Jeunesse Solidarité internationale » du FONJEP (Fonds de coopération de la jeunesse et de l’éducation populaire). L’activité des comités régionaux de la mobilité internationale et des plateformes régionales qui regroupent les structures concernées au niveau local permet également la construction de diagnostics et de plans d’action partagés par un large panel d’acteurs au bénéfice de la mobilité des jeunes et des animateurs de jeunesse.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique en faveur de la jeunesse DPT PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR ENGAGEMENT ET LEUR MOBILITÉ PLF 2022 -->
 
 Autre instrument utile, le portail web « découvrir le monde » contribue à faire connaitre largement les programmes européens et internationaux.
 
@@ -1167,7 +1132,6 @@ En dépit des idées reçues, les jeunes ont une vie culturelle plus intense que
 [^3]: [3] Les volontaires en service civique : des parcours de formation et d’insertion variés – INJEP mars 2020
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR Politique en faveur de la jeunesse ENGAGEMENT ET LEUR MOBILITÉ DPT 41 -->
 
 ## OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -1190,7 +1154,6 @@ Les instances de représentation et d’expression, tels les délégués de clas
 Le service civique a pour ambition d’offrir à tous les jeunes l'opportunité de s'engager au service de l'intérêt général au sein notamment d'associations et de personnes morales de droit public, en France et à l’étranger. Le service civique a pour objectif de renforcer la cohésion nationale et développer l’engagement citoyen de la jeunesse dans un cadre assurant la mixité sociale. L'organisme d'accueil assure au jeune un tutorat, une réflexion sur son projet d'avenir et une formation civique et citoyenne. Le service civique, au cours de la période triennale 2021-2023, doit permettre annuellement à 245 000 jeunes de réaliser une mission d’intérêt général. Mais ces objectifs quantitatifs assignés à l’Agence du service civique doivent être atteints dans le respect des principes fondamentaux qui encadrent le service civique, en particulier les principes d’universalité et d’accessibilité. Pour rendre ce principe d’universalité du dispositif effectif, l’Agence développe une stratégie visant à ce que les programmes puissent se déployer sur l’ensemble du territoire national et mobilisent des jeunes les plus fragilisés dit « jeunes ayant moins d’opportunités ». L’indicateur 1.3 permet de mesurer la part des jeunes peu ou pas diplômés (niveau VI ou V) bénéficiant de ce dispositif au cours d’une année n.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique en faveur de la jeunesse DPT PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR ENGAGEMENT ET LEUR MOBILITÉ PLF 2022 -->
 
 ## INDICATEUR P163-2289-17116
 
@@ -1240,7 +1203,6 @@ La valorisation de l'indicateur pour 2021 est devenue sans objet compte tenu de 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR Politique en faveur de la jeunesse ENGAGEMENT ET LEUR MOBILITÉ DPT 43 -->
 
 Précisions méthodologiques
 
@@ -1305,7 +1267,6 @@ Les réalisations de 2020 correspondent à l'année scolaire 2020-2021.
 *LP : lycées professionnels.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique en faveur de la jeunesse DPT PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR ENGAGEMENT ET LEUR MOBILITÉ PLF 2022 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1344,7 +1305,6 @@ Sous-indicateur 1.1.1
 Source des données : les données sont issues de la base de données « Elisa » alimentée par l’Agence des services et de paiement (ASP)  sur la base des notifications (déclarations sur l’honneur) adressées par les organismes d’accueil.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR Politique en faveur de la jeunesse ENGAGEMENT ET LEUR MOBILITÉ DPT 45 -->
 
 Mode de calcul  : nombre de missions démarrant en année n, réalisées par des volontaires ne détenant aucun diplôme (niveau VI et V hors CAP BEP)/nombre de missions démarrant en année n.
 
@@ -1391,12 +1351,10 @@ L’indicateur 2.1 vise à mesurer la diversification des profils des jeunes bé
 L’agence Erasmus+ France Jeunesse & Sport - AEFJS, l’Office franco-allemand pour la Jeunesse – OFAJ et l’Office franco-québécois pour la Jeunesse – OFQJ, soutiennent les projets de mobilité de jeunes. Cette mobilité prend diverses formes : individuelle ou collective, dans le cadre d’un projet professionnel, d’un volontariat de courte ou longue durée ou d’un échange entre établissements scolaires ou associations de jeunesse, d’éducation populaire ou sportives.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique en faveur de la jeunesse DPT PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR ENGAGEMENT ET LEUR MOBILITÉ PLF 2022 -->
 
 Par JAMO on entend des jeunes peu ou pas diplômés, des jeunes issus des quartiers prioritaires ou de zones rurales enclavées ou encore des jeunes scolarisés en réseaux d’éducation prioritaire. La notion de jeunes ayant moins d’opportunités est tirée du droit communautaire, elle est appréciée par rapport à leurs pairs dans une situation réputée comparable. La définition en est donnée dans le guide du programme européen Erasmus+ Jeunesse : « les jeunes ayant moins d’opportunités sont ceux qui se trouvent dans une situation défavorisée par rapport à leurs pairs, parce qu’ils sont confrontés à une ou plusieurs situations ou obstacles ne leur permettant pas d’accéder de façon satisfaisante à l’éducation formelle et non formelle, à la mobilité transnationale et à la participation, la citoyenneté active, l’épanouissement personnel et l’intégration dans la société dans son ensemble ».
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR Politique en faveur de la jeunesse ENGAGEMENT ET LEUR MOBILITÉ DPT 47 -->
 
 ## INDICATEUR P163-2289-13365
 
@@ -1435,7 +1393,6 @@ Dans ce contexte, les cibles prévisionnelles pour 2021 ont été ramenées au n
 Le ministère de la Culture entend développer la fréquentation des lieux culturels subventionnés et notamment du public jeune. L’indicateur 3.1 mesure notamment la proportion du public scolaire au sein du public dans les domaines du spectacle vivant et des arts visuels. La proportion du public scolaire dans la fréquentation payante des lieux de spectacle vivant s’élève à 18,4 % en 2020. Dans le secteur des arts visuels, la part du public scolaire dans la fréquentation des lieux subventionnés est de 14 % en 2020. L’accueil du public scolaire constitue une part importante de l’effort des établissements de spectacle vivant et d’arts visuels pour agir sur le renouvellement du public et sur la sensibilisation des jeunes spectateurs et visiteurs. Le développement des politiques d’éducation artistique conduites en lien avec le ministère de l’Éducation nationale doit permettre d’élever progressivement la valeur de cet indicateur. Mais la part du public en sorties scolaires ne mesure qu'une partie des efforts des établissements de spectacle vivant et d’arts visuels dans le travail qu'ils conduisent en direction du jeune public, qui inclut l’accueil du jeune public hors temps scolaire ou les opérations d'éducation artistique en collaboration avec l'éducation nationale.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique en faveur de la jeunesse DPT PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR ENGAGEMENT ET LEUR MOBILITÉ PLF 2022 -->
 
 La direction générale de la création artistique (DGCA) veille par ailleurs à inscrire la politique en faveur de la jeunesse parmi les missions et projets d’établissement des réseaux et labels et des opérateurs placés sous sa tutelle et plus largement dans l’ensemble de ses dispositifs de soutien.
 
@@ -1452,7 +1409,6 @@ Les contributions du programme 361 à la réalisation de l’objectif « Favoris
 L’indicateur 2.1, donnant le ratio de comptes ouverts par la population éligible, permet le suivi de la priorité présidentielle de généralisation du pass Culture à tous les jeunes l’année de leurs 18 ans. La collecte de ces données se fait via l’application du pass Culture en lien avec la SAS pass Culture.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR Politique en faveur de la jeunesse ENGAGEMENT ET LEUR MOBILITÉ DPT 49 -->
 
 L’indicateur 2.2 mesure la part des enfants et des adolescents ayant bénéficié d’au moins une action d’éducation artistique et culturelle annuellement. La politique du ministère de la Culture en faveur de l'éducation artistique et culturelle (EAC) vise à renforcer la capacité d’intervention des structures artistiques et culturelles qu'il subventionne en matière d’action éducative et culturelle. Elle s'exerce dans le cadre d'un partenariat renforcé avec les collectivités territoriales. Il ne s’agit pas uniquement de la formation de futurs spectateurs ou amateurs d’art mais de la formation des enfants et des jeunes dans son acception la plus large, pendant comme en dehors du temps scolaire. Les résultats obtenus en termes d’éducation artistique et culturelle (EAC) ont pu être atteints et ne pourront être maintenus à l'avenir que grâce à un important travail de proximité (introduction d'un volet EAC dans les conventions avec les structures culturelles, travail de sensibilisation de ces structures) qui associe également les collectivités territoriales. Une grande majorité des actions menées en faveur de l’EAC sont réalisées en partenariat avec une ou plusieurs structures culturelles, qu'il s'agisse des musées (ateliers, visites scolaires, etc.), de théâtres, de scènes nationales, etc. L'enseignement de l'histoire des arts, notamment, désormais obligatoire à l'école primaire, au collège et au lycée, renforce le développement du partenariat entre établissements scolaires et structures culturelles. L’éducation artistique et culturelle trouve dans ce cadre désormais toute sa place à l’école. En dépit de la fermeture prolongée des lieux culturels et des confinements successifs, une majorité d’élèves a pu bénéficier en 2020-21 d’actions d’éducation artistique et culturelle (49% des collégiens et 73% des élèves du 1er degré). En effet, tant les équipes éducatives que les artistes intervenants et professionnels du secteur culturel se sont mobilisés pour adapter les projets aux conditions sanitaires et contraintes des protocoles, et les annulations complètes sont restées minoritaires, ce qui témoigne d’une dynamique extrêmement positive.
 
@@ -1481,7 +1437,6 @@ Le rapport relatif au bilan de l’expérimentation du pass Culture - publié au
 Par ailleurs, la généralisation du pass Culture a l’ensemble du territoire à compter du 21 mai 2021 s’est traduite par une création de comptes supérieure aux projections établies. Ainsi au 21 juin, on comptait 350 000 nouveaux comptes créés depuis la généralisation. S’il a été observé à partir de cette date un tassement du nombre d’inscriptions par semaine, une nouvelle vague d’inscriptions est attendue avec le lancement de campagnes de communications ciblées durant l’été 2021.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique en faveur de la jeunesse DPT PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR ENGAGEMENT ET LEUR MOBILITÉ PLF 2022 -->
 
 Cette tendance optimiste doit toutefois être tempérée à double titre. Il est en effet d’une part encore difficile de mobiliser certains jeunes dont il a été démontré qu’ils accédaient moins facilement à l’information concernant le pass Culture (jeunes issus des quartiers de la politique de la ville, jeunes sortis du système scolaire, etc.). D’autre part, les effets de la situation sanitaire continuent à se faire sentir avec une partie de l’offre disponible plus difficilement accessible.
 
@@ -1534,7 +1489,6 @@ N1 = Nombre cumulé de visiteurs en sortie scolaire (classes accompagnées) dans
 N2 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts plastiques subventionnés de l’année civile n.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR Politique en faveur de la jeunesse ENGAGEMENT ET LEUR MOBILITÉ DPT 51 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1567,7 +1521,6 @@ Précisions méthodologiques
 Cet indicateur présente une forte sensibilité car il permet le suivi de la mise en œuvre de la priorité présidentielle «  100 % EAC à l’école » à échéance 2022, fixant pour objectif que 100% des enfants bénéficient d’une action EAC en temps scolaire.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique en faveur de la jeunesse DPT PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR ENGAGEMENT ET LEUR MOBILITÉ PLF 2022 -->
 
 Il est donc essentiel que tant l’indicateur que son mode de calcul soient le plus fiable et le plus pertinent possible. Le mode de calcul de cet indicateur s'appuie désormais sur les données de l'application Adage (système d'information du ministère de l'Éducation nationale, de la jeunesse et des Sports), qui recense les actions d'EAC dans les établissements scolaires. Mis en place pour la première fois en 2021, ce recensement ne sera pas immédiatement exhaustif, et nécessitera un traitement statistique des données sur un échantillon représentatif. Il faut rappeler que l’indicateur 2.2 reste très perturbé par la crise sanitaire et ses conséquences sur l’organisation du temps scolaire eu égard aux protocoles mis en place.
 
@@ -1618,7 +1571,6 @@ L’indicateur résulte donc :
 Source des données  : Arpège (logiciel ministériel), OPUS
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR Politique en faveur de la jeunesse ENGAGEMENT ET LEUR MOBILITÉ DPT 53 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1667,7 +1619,6 @@ I2 = somme des visites payantes et gratuites (collections permanentes, expositio
 Le ministère entend consolider le niveau de fréquentation de ses institutions patrimoniales et architecturales observé au cours des dernières années (plus de 40 millions de visites et un niveau record de plus de 46 millions en 2018) en améliorant constamment les conditions d’accueil et la qualité de la visite. Néanmoins, la crise sanitaire affectera durablement le niveau de fréquentation de ces institutions, nécessitant une révision à la baisse des prévisions 2020 et 2021 et de la cible. L’évaluation de l’impact de la crise sanitaire est en cours. La cible 2021 pourra de nouveau être ajustée en conséquence et au regard des résultats 2020. Le ministère attache également une attention toute particulière à la diversification des publics. Ainsi, il vise, d’une part, à renforcer la part de fréquentation des moins de 18 ans dans la fréquentation totale des lieux culturels avec une cible de réalisation supérieure ou égale à 16% en 2020, et, d’autre part, à maintenir à plus de 10% la fréquentation des 18-25  ans, résidents de l’Union européenne, dans les collections permanentes des institutions patrimoniales et architecturales grâce aux mesures de gratuité en faveur de ce public et grâce aux actions de communication et de programmation ciblées des établissements à destination des jeunes publics, dans le cadre de la politique globale du ministère en faveur de l’éducation artistique et culturelle.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique en faveur de la jeunesse DPT PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR ENGAGEMENT ET LEUR MOBILITÉ PLF 2022 -->
 
 ## OBJECTIF DPT-2234
 
@@ -1703,7 +1654,6 @@ Les chiffres indiqués regroupent les licences au sens strict pour l’ensemble 
 Le calcul de l’indicateur du taux de licences dans les quartiers prioritaires de la politique de la ville (QPV), ainsi que celui du taux de licences dans les zones de revitalisation rurales (ZRR), s’appuient sur les fichiers détaillés de licences transmis par les fédérations sportives agréées par le ministère chargé des sports. Le traitement consiste en une affectation du code commune à l’adresse de chaque licence et à la géolocalisation des adresses pour déterminer les licences dans les quartiers prioritaires. Cette géolocalisation est faite en collaboration avec l’INSEE. Le temps de traitement des fichiers, à la fois par le ministère délégué aux sports et par l’INSEE, induisait deux ans de décalage avec les autres indicateurs. Ce décalage a été ramené à un an. La population dans les QPV utilisée pour le calcul de l’indicateur est celle de 2013, celle dans les ZRR est de 2019. Le nombre de licences dans les QPV et ZRR des fédérations n’ayant pas fourni de fichiers détaillés a été estimé à partir des données de l’année précédente, ou de l’ensemble des autres fédérations. Le taux de licences dans les QPV est estimé en 2020 comme en 2019 sur le champ France entière hors Mayotte.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES FAVORISER LEUR Politique en faveur de la jeunesse ENGAGEMENT ET LEUR MOBILITÉ DPT 55 -->
 
 Le décompte du nombre de clubs sportifs garantissant l’accueil de personnes en situation de handicap est effectué à partir du nouveau site internet « HandiGuide » (http://www.handiguide.sports.gouv.fr) rénové en 2019/2020. Il permet, d’une part, à ces personnes de trouver un club d’accueil et, d’autre part, aux structures sportives de faire connaître leurs activités. L’inscription d’une structure sportive sur le site Internet fait l’objet, préalablement à sa publication, d’une validation par le service départemental à la jeunesse, à l’engagement et aux sports (SDJES) compétent. Cet outil permet de distinguer d’une part le nombre de structures – notamment des clubs - déclarant être en capacité d’accueillir des jeunes en situation de handicap, et d’autre part ceux accueillant réellement des personnes en situation de handicap. Sa rénovation conduit à un engagement plus qualitatif des structures qui explique l’écart des chiffres présentés pour 2019 et 2020.
 
@@ -1720,7 +1670,6 @@ En raison des travaux de rénovation du HandiGuide et des impacts de la crise é
 Le nombre de clubs garantissant l’accueil de personnes en affection de longue durée est identifié à 6 122 pour 2021. Cette identification résulte d'une consolidation, effectuée sur la base des données transmises par les DRAJES et prenant appui sur la nouvelle base méthodologique harmonisée pour le recueil de cet indicateur fin 2019 conformément aux objectifs de la Stratégie nationale sport santé 2019 – 2024. Toutefois, la campagne de sensibilisation continue auprès des fédérations sportives prévue en 2019/2020 a dû être à nouveau reportée pour la saison 2021/2022 en raison des incidences de la crise sanitaire et devrait permettre d’affiner le recueil des données et de faire progresser sensiblement l’indicateur en 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 # AXE 2 : DONNER LA PRIORITÉ À L'ÉDUCATION, À L'ORIENTATION ET À LA FORMATION
 
@@ -1747,7 +1696,6 @@ La réforme du Baccalauréat a transformé le lycée d’enseignement général 
 - Un grand oral d’une durée de 20 minutes préparé tout au long du cycle terminal.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 57 -->
 
 Ce nouveau Bac, également rénové dans la voie technologique, a pour ambition de mieux préparer les élèves aux études supérieures et permettra de tenir compte du travail accompli par les lycéens, dans la durée.
 
@@ -1772,7 +1720,6 @@ Une politique d’accompagnement volontariste des élèves est ainsi mise en œu
 Les Régions, en matière d'orientation, voient leur domaine d'intervention élargi. Les Régions deviennent responsables de l’organisation des actions d’information sur les métiers et les formations en direction des élèves et de leurs familles, des apprentis et des étudiants. Pour ce faire, elles bénéficient notamment du concours des Délégations Régionales de l'Office National d'Information (DRONISEP) pour l'élaboration de la documentation de portée régionale relative aux enseignements et aux professions et des services de l'État pour la diffusion de cette information et sa mise à disposition des établissements de l'enseignement scolaire et supérieur. Elles conservent la coordination du Service Public Régional de l’Orientation (SPRO), mais ne coordonnent plus la mise en place du Conseil en Evolution Professionnelle (CEP) et ne désignent plus d’opérateurs régionaux pour assurer ce CEP : depuis le 1er janvier 2020, le CEP est délivré par des opérateurs régionaux financés et sélectionnés par France compétences, sur la base d’un appel d’offres national, en plus des opérateurs nationaux désignés par la loi (Pôle Emploi, Cap Emploi, Missions locales, APEC).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Afin de préciser les compétences respectives de l'État et des Régions dans l'exercice de leurs missions en matière d'orientation et d'information, et ainsi permettre une meilleure cohérence de leurs interventions, le ministre de l'Éducation nationale et de la Jeunesse, la ministre de l'Enseignement supérieur, de la Recherche et de l'Innovation, et le président de Régions de France ont signé le Cadre national de référence relatif à la mise en œuvre des compétences de l'État et des Régions en matière d'information et d'orientation pour les publics scolaire, étudiant et apprenti, le 28 mai 2019.
 
@@ -1799,7 +1746,6 @@ Cette politique publique, intitulée « 1 jeune 1 mentor », est construite en p
 L’acquisition des savoirs fondamentaux – lire, écrire, compter, respecter autrui – lors des premières années de la scolarité obligatoire pose les bases de la réussite scolaire. Or, les enquêtes nationales et internationales montrent qu’en France près d'un élève sur cinq connaît des difficultés scolaires importantes à l'entrée au collège et que les écarts entre les meilleurs élèves et ceux qui rencontrent des difficultés sont plus élevés que dans des pays comparables.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 59 -->
 
 Pour réduire l’impact des inégalités socio-économiques sur les résultats scolaires des élèves, un ensemble important de mesures renforce la priorité donnée à l’école primaire. Le dédoublement des classes de CP et CE1 dans les réseaux d'éducation prioritaire, engagé dès la rentrée 2017 dans les classes de CP en REP+, est pleinement déployé depuis la rentrée 2019 et bénéficie à environ 300 000 élèves. Le dédoublement des classes de grande section (GS) de maternelle en éducation prioritaire et la limitation à 24 élèves des effectifs des classes de GS, CP et CE1 hors éducation prioritaire, engagés depuis la rentrée 2020, sont déployés de façon progressive jusqu’en 2022. Depuis la rentrée 2019, l'âge de l'instruction obligatoire est avancé à trois ans, pour que les acquisitions langagières que permet l'école maternelle contribuent à une plus grande égalité des chances.
 
@@ -1812,7 +1758,6 @@ L’objectif de réduire le retard à l’entrée au collège (indicateur 5.1) s
 L’amélioration de l’inclusion scolaire des élèves en situation de handicap (indicateur 5.3), au nombre de  200 400 élèves dans le premier degré (dont 181 000 dans le public) à la rentrée 2020, est notamment mesurée par la capacité de l’éducation nationale à répondre aux besoins spécifiques de scolarisation notifiés par les Commissions des droits et de l’autonomie des personnes handicapées (CDAPH), au sein des Maisons départementales des personnes handicapées (MDPH), en particulier pour les affectations dans un dispositif de scolarisation qui assure une prise en compte plus personnalisée des besoins de chacun de ces élèves (ULIS école - unité localisée pour l’inclusion scolaire). Près d’un tiers des élèves en situation de handicap scolarisés bénéficient d'un dispositif « ULIS école ». La scolarisation au sein de l’école, en classe ou dans un dispositif à temps plein ou partiel, permet aussi aux autres élèves d’acquérir un regard positif sur la différence. La rénovation en profondeur du dispositif d'accompagnement des élèves en situation de handicap, depuis la rentrée 2019, s’inscrit dans le cadre des dispositions de la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance, et notamment la création de pôles inclusifs d’accompagnement localisés (PIAL), qui ont pour objet de coordonner les moyens d’accompagnement humain au sein des écoles et des établissements scolaires et de constituer des pôles ressources à destination de la communauté éducative. Depuis la rentrée 2021, ces PIAL couvrent l’ensemble du territoire. Un service public de l’école inclusive, dans chaque direction des services départementaux de l’éducation nationale (DSDEN), ainsi qu’une cellule d’écoute permettent d’apporter toute réponse utile aux questions des parents.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 ## INDICATEUR P140-305-2404
 
@@ -1858,7 +1803,6 @@ Compte tenu de l’évolution particulièrement favorable observée en REP+, la 
 En ce qui concerne les autres sous-indicateurs, les prévisions initiales pour 2021 sont confirmées (4,5  % au « total », 7 % « en REP » et 4 % « hors REP+/REP »), les prévisions pour 2022 étant pour leur part fixées respectivement à 4 %, 6 % et 3,5 %.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 61 -->
 
 ## INDICATEUR P139-359-2632
 
@@ -1910,7 +1854,6 @@ La prévision 2022 est, ainsi, définie à 3 % rejoignant ainsi la cible 2023.
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1949,7 +1892,6 @@ Les chiffres montrent une progression régulière de l’inclusion scolaire des 
 Depuis la rentrée 2019, un service public de l’école inclusive est mis en place dans tous les départements. Dans ce cadre, une cellule d’écoute permet d’apporter toute réponse utile aux questions des parents et responsables légaux d’enfants en situation de handicap. A la rentrée 2021, les Pôles inclusifs d’accompagnement personnalisé (PIAL) sont généralisés sur l’ensemble du territoire : ils permettent aux accompagnants d’être sur place, disponibles immédiatement pour les élèves nécessitant un accompagnement, et ainsi de contribuer au développement de leur autonomie,
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 63 -->
 
 Entre 2019 et 2020, le « taux de couverture des notifications d'affectation en ULIS écoles » passe de 86,7 % à 86,8 %. La faiblesse de cette hausse s’explique par plusieurs facteurs : la proportion d’élèves en situation de handicap parmi les élèves du premier degré continue à augmenter (2,9 % en 2018, 3,1 % en 2019 et 3,2 % en 2020), tout comme le nombre des notifications d’affectation des élèves en situation de handicap en « ULIS écoles » (52 378 en 2018, 53 380 en 2019 et 53 948 en 2020), ces notifications étant d’ailleurs prononcées tout au long de l’année scolaire par la commission des droits et de l’autonomie des personnes handicapées (CDAPH), alors que l’ouverture des dispositifs collectifs ne peut être décidée que dans le cadre de la carte scolaire et pour une mise en œuvre effective à la rentrée scolaire suivante. Par ailleurs, malgré la création d’« ULIS écoles » supplémentaires à chaque rentrée scolaire (92 en 2021),  les besoins ne sont pas couverts, dans un contexte où nombre d’élèves bénéficiant d’une affectation en établissement médico-social, mais ne pouvant y être accueillis faute de places disponibles, sont placés en ULIS, ce qui conduit à scolariser en classe ordinaire des élèves en situation de handicap bénéficiant d’une notification d’affectation en ULIS.
 
@@ -1976,7 +1918,6 @@ Dans ce contexte, la prévision initiale pour 2021 a été actualisée à la bai
 L'enseignement du second degré doit permettre à chaque élève de développer l'ensemble de ses potentialités, d'atteindre l'excellence tout au long de son parcours de formation et d'acquérir les prérequis nécessaires à la réussite de ses études et à son insertion professionnelle. La proportion de bacheliers dans une génération a fortement progressé, de 65 % en 2010 à 80 % en 2019 et 83 % en 2021 (données provisoires). Cependant, les évaluations nationales et les enquêtes internationales montrent qu’en France, les performances des élèves en compréhension de l'écrit, en mathématiques et en sciences, sont insuffisantes et très inégales entre les meilleurs élèves et ceux qui rencontrent des difficultés. Améliorer les résultats en veillant à faire progresser tous les élèves, en particulier ceux qui rencontrent des difficultés dans leurs apprentissages et sont souvent issus d’un milieu socio-économique défavorisé, constitue un enjeu majeur d’élévation générale du niveau des élèves, associé à davantage de justice sociale.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Afin que tous les élèves puissent maîtriser les savoirs fondamentaux, le déploiement au collège d’un enseignement explicite, structuré et progressif s’appuie, depuis la rentrée 2018, sur des programmes de français, de mathématiques et d’enseignement moral et civique clarifiés et ajustés, et, depuis la rentrée 2019, sur des repères annuels de progression dans ces disciplines, et des attendus de fin d’année en français et en mathématiques. La pratique quotidienne de la lecture doit se poursuivre jusqu'au cycle 4 (cycle des approfondissements correspondant aux classes de 5e, 4e et 3e) pour tous les élèves, en ménageant des temps collectifs de lecture personnelle à partir d'ouvrages librement choisis.
 
@@ -1993,7 +1934,6 @@ L’évolution des taux d’accès au diplôme préparé, par les élèves ou ap
 Deux indicateurs de la mission de l’enseignement scolaire mesurent en outre la performance globale de l’objectif « conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants ». D’une part, la proportion d'une classe d'âge accédant au baccalauréat atteint 83  % en 2021. D’autre part, la proportion des jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et ne poursuivant ni études ni formation a baissé entre 2013 (9,8 %) et 2020 (8 %). La lutte contre le décrochage scolaire reste une priorité. Le maintien en formation est encouragé en permettant aux candidats qui échouent à l’examen du baccalauréat de rester scolarisés dans leur établissement d’origine et, depuis la session 2018, de conserver le bénéfice de leurs notes en cas de changement de série ou de spécialité. Le droit au retour en formation initiale conduit en outre à proposer des solutions diversifiées aux jeunes souhaitant reprendre des études. Depuis la rentrée 2020, cet accompagnement s’inscrit dans le cadre de la mise en œuvre de l’obligation de formation des jeunes de 16 à 18 ans, prévue par la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance et le décret n° 2020-978 du 5 août 2020.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 65 -->
 
 Enfin l’amélioration de l’inclusion scolaire des élèves en situation de handicap (indicateur 6.7) est notamment appréciée par la capacité de l’institution à répondre aux besoins spécifiques de scolarisation notifiés par les Commissions des droits et de l’autonomie des personnes handicapées (CDAPH), au sein des Maisons départementales des personnes handicapées (MDPH), en particulier pour les affectations en unités localisées pour l’inclusion scolaire (ULIS collège ou ULIS lycée). Ces unités, qui sont parties intégrantes de l’établissement, permettent une scolarisation à temps partiel en classe ordinaire. La création de nouvelles ULIS se poursuit dans le second degré. Les parcours scolaires des élèves en situation de handicap s'allongent et se diversifient, ce qui conduit à une hausse croissante des effectifs scolarisés dans le second degré.
 
@@ -2014,7 +1954,6 @@ Instauré dans le cadre du plan de cohésion sociale et de la loi n° 2005-32 du
 Porté par la Politique de la ville (programme 147) en lien étroit avec l’Éducation nationale), le PRE permet de réaliser, grâce à des interventions inscrites dans la durée et donnant une place prépondérante aux parcours individuels, un accompagnement des enfants et jeunes, notamment en matière de prévention du décrochage scolaire (travail sur la confiance en soi, la motivation...) de santé, de culture et de sport, afin de favoriser la réussite scolaire et éducative de ceux-ci.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Enfin, lancé en 2018 à partir d’initiatives de terrain, le programme expérimental des Cités éducatives vise à intensifier les prises en charges éducatives des enfants et des jeunes, de 0 à 25 ans, avant, pendant, autour et après le cadre scolaire. Elles consistent en une grande alliance des acteurs éducatifs dans les QPV : parents, services de l’État, des collectivités territoriales, associations, habitants.
 
@@ -2052,7 +1991,6 @@ Afin de mettre en cohérence les évaluations triennales avec la mise en œuvre 
 À cette occasion, l’évaluation standardisée en fin de CE1, de CM2, et de 3e, réalisée tous les trois ans (comme pour PISA), a été remplacée par une évaluation standardisée à la fin de chaque cycle, et donc en fin de CE2 (pour le cycle 2, dit cycle des apprentissages fondamentaux), de 6e (pour le cycle 3, dit cycle de consolidation), et de 3e (pour le cycle 4, dit cycle des approfondissements), sur un rythme toujours triennal.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 67 -->
 
 Bien qu’il n’y ait pas de correspondance stricte entre les sous indicateurs concernant le contenu, l’évaluation de fin de cycle 4 est réalisée au même niveau, en fin de 3e. Elle est limitée au domaine 1 et porte sur deux composantes : « Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit » et « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques ».
 
@@ -2095,7 +2033,6 @@ La prochaine évaluation standardisée de fin de cycle 4 aura lieu en 2022 ; ses
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -2132,7 +2069,6 @@ Le taux d’accès à un bac général ou technologique des élèves de 2nde GT 
 S’agissant du taux d’accès au CAP des élèves inscrits en première année de CAP par la voie scolaire, la conjonction d'une réalisation 2020 en net progrès par rapport à 2019 (81,4 % versus 72,9 %) et du renforcement de la lutte contre le décrochage scolaire, auquel les élèves de la voie professionnelle sont plus exposés que ceux des voies générale et technologique, ainsi que la possibilité d’ajuster la durée du CAP (en l’allongeant ou en la raccourcissant d’un an, en fonction des situations individuelles des élèves), plaident pour l'actualisation de la prévision 2021 à hauteur de 77 % (au lieu de 75 % initialement envisagés), c'est-à-dire au niveau de la cible qui avait été fixée pour 2023. L'indisponibilité du taux d'accès par la voie de l'apprentissage incite par contre à maintenir la prévision initiale pour 2021 (64 %) et à envisager, avec une prévision de 65 % pour 2022, une trajectoire rectiligne jusqu'à la cible 2023 (66 %).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 69 -->
 
 Le taux d’accès des élèves de 1ère année de BTS au diplôme par la voie scolaire a nettement augmenté entre 2019 (71 %) et 2020 (77,6 %). La prévision initiale pour 2021 a donc été revue à la hausse et fixée au niveau de la cible prévue pour 2023 (76 %), qui est donc atteinte en avance de phase. L'absence de données de réalisation 2020 concernant ce taux d'accès décliné pour les apprentis conduit à ne pas modifier la trajectoire initialement envisagée (prévision 2021 : 72 % et cible 2023 : 74 %).
 
@@ -2174,7 +2110,6 @@ La dernière évaluation ayant eu lieu en 2019, la prochaine est programmée en 
 Compte tenu des résultats de la précédente évaluation, la prévision pour 2022 est fixée à 95 % pour la composante « Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit » et à 86 % pour la composante « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Ces prévisions réalistes mais ambitieuses se fondent sur les apports des actions qui ont, ou vont, être déployées ainsi que sur les priorités définies qui vont structurer l’année scolaire 2021-2022. En effet, la priorité donnée à la lecture, la volonté de renforcer le redressement du niveau en mathématiques des élèves et d’intensifier la maîtrise des compétences numériques via notamment l’organisation des parcours « Pix de rentrée » - qui consiste à identifier le niveau et les besoins en matière de compétences numériques de tous les élèves de tous les niveaux d’enseignement du cycle 4 - ou par la certification des compétences numériques qui sera obligatoire pour les tous les élèves des classes de troisième, devraient avoir une traduction à la faveur des prochaines évaluations.
 
@@ -2222,7 +2157,6 @@ b : (Nombre d’admis au DNB dans les établissements REP) / (nombre de présen
 c : (Nombre d’admis au DNB dans les établissements hors EP) / (nombre de présents à l’examen dans les établissements hors EP) x 100.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 71 -->
 
 *REP+ et REP : réseaux de l’éducation prioritaire renforcés / réseaux de l’éducation prioritaire.
 
@@ -2258,7 +2192,6 @@ Une partie de cette évolution est probablement due à la modification de la nat
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -2295,7 +2228,6 @@ La prévision pour 2021 de ce taux de couverture est donc ramenée à 89 %, ave
 Le "pourcentage de postes spécialisés en ULIS occupés par des enseignants spécialisés ou en cours de spécialisation" ayant diminué entre 2019 et 2020 pour s'établir à 79,3 %, la prévision de ce taux pour 2021 a été actualisée à 84 % (versus une prévision initiale de 87 %). Toutefois, l'ouverture récente de la possibilité de délivrer le certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive (CAPPEI) par la voie de la  validation des acquis de l'expérience professionnelle (décret n°2020-1634 du 21 décembre 2020 modifiant le décret n°2017-169 du 10 février 2017) conduit à anticiper une augmentation sensible du nombre de postes pourvus par des enseignants disposant de cette certification et documente l'atteinte de la cible fixée pour 2023 (92  %). La prévision pour 2022 du pourcentage de postes spécialisés en ULIS occupés par des enseignants spécialités ou en cours de spécialisation est donc de 88 %.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 73 -->
 
 ## INDICATEUR P139-11761-375
 
@@ -2337,7 +2269,6 @@ Le taux déjà important de prise en charge des élèves en ULIS école et en UL
 Pour le premier degré, on observe, entre 2019 et 2020, une hausse de 1,4 point du «  Taux de couverture des notifications d’affectation en ULIS » (86 % en 2020 contre 84,6 % en 2019). Le taux de couverture, dans le second degré diminue quant à lui de 1,4 point entre 2019 et 2020 (82,4 % en 2020 contre 83,8 % en 2019). Ces réalisations attestent de taux de couverture élevés et comparables aux taux de couverture constatés pour l’enseignement public tant pour le premier degré (86,7 % en 2019 et 86,8 % en 2020) que pour le second degré (83,3 % en 2019 et 82,2 % en 2020).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Concernant le taux de couverture pour le premier degré, la réalisation 2020 est conforme à la prévision actualisée au PAP 2021. S’agissant du taux de couverture pour le second degré, la réalisation 2020 est inférieure de 2,6 points à la prévision actualisée qui avait été faite.
 
@@ -2367,7 +2298,6 @@ Précisions méthodologiques
 Sources des données : réussite au brevet des collèges : DEPP – ministère de l’éducation nationale ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 75 -->
 
 Synthèse des données  : ANCT – ONPV
 
@@ -2409,7 +2339,6 @@ Un des objectifs de la loi Refondation pour l’école est de réduire à moins 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -2450,7 +2379,6 @@ Le socle commun de connaissances, de compétences et de culture est composé de 
 Ces écarts importants confirment le besoin, particulièrement en REP+, de poursuivre le renforcement de l'apprentissage des fondamentaux, grâce au dédoublement des classes de grande section de maternelle, de CP et de CE1 en éducation prioritaire et au plafonnement progressif des effectifs de ces classes à 24 élèves sur l'ensemble du territoire, ainsi qu’aux évaluations  repères de début de CP, de mi-CP et de début de CE1. Ces apprentissages sont consolidés tout au long des cycles 2 et 3 par une pratique quotidienne de la lecture et des mathématiques, par des heures d’accompagnement pour résorber les difficultés de lecture et de compréhension de l’écrit (activités pédagogiques complémentaires dans le 1er degré et heures d’accompagnement personnalisé pour les élèves de 6ème), et par des stages de réussite au cours des vacances d'automne, de printemps et d’été. Ces stages, destinés aux élèves en difficulté, étaient déjà proposés en fin de CM2 avant l’entrée en 6ème.   Ils ont été élargis à l’ensemble des niveaux depuis la rentrée 2020.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 77 -->
 
 La deuxième réalisation de l'évaluation de fin de 6ème a eu lieu en 2021. Les prévisions 2021 actualisées sont inchangées par rapport aux prévisions initiales. Elles sont volontaristes et traduisent l’ambition d’élévation générale du niveau des élèves en fin de cycle 3, mais aussi et surtout la réduction des écarts entre les élèves scolarisés en éducation prioritaire et ceux scolarisés hors éducation prioritaire. Les élèves qui sont entrés en 6ème à la rentrée 2020 ont en effet bénéficié lors de leur cycle 3 (débuté à la rentrée 2018 en CM1) des mesures destinées à renforcer la maîtrise des fondamentaux à travers un enseignement explicite et progressif, en français et en mathématiques. La formation des enseignants, à travers les mesures du Plan français destinées aux professeurs des écoles et celles du Plan mathématiques, qui s’adressent aux enseignants des premier et second degrés, donne des points d’appui pour l’identification des gestes professionnels les plus efficaces dans la classe. Un diagnostic précis des acquis des élèves est posé dès leur arrivée au collège grâce aux évaluations nationales de 6ème. Des parcours de soutien peuvent dès lors être mis en place pour les élèves éprouvant des difficultés, notamment en termes de lecture. L’amplification du dispositif « Devoirs faits » est également de nature à accompagner les élèves vers la maîtrise des fondamentaux exigibles en fin de cycle 3, qui constituent l’objet des évaluations dont l’indicateur 1.1 rend compte.
 
@@ -2480,7 +2408,6 @@ L’évaluation standardisée actuelle de chaque niveau scolaire (CE1, CM2, troi
 La taille de l’échantillon permet de rendre les intervalles de confiance négligeables.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2517,7 +2444,6 @@ La prévision 2022 et la cible 2023 sont quant à elles sans objet.
 L'enseignement scolaire et l'enseignement supérieur portent conjointement l'objectif de conduire au moins 50 % d'une classe d'âge à un diplôme de l'enseignement supérieur, sur la base du principe de continuité « bac-3 / bac+3 ».La réforme du baccalauréat général et technologique, engagée à la rentrée 2019 en vue d’un examen  rénové à la session 2021, permet aux lycéens d’affiner progressivement leurs choix d’orientation à partir de la classe de première, parmi un ensemble de spécialités, notamment pour améliorer leur réussite dans l’enseignement supérieur. La nouvelle organisation des enseignements, s’appuie en effet sur une offre de formation enrichie, qui propose aux élèves un choix de parcours diversifiés leur permettant d’approfondir les enseignements qu’ils apprécient. Le portail « Horizons 21 » leur permet également d’évaluer la cohérence entre le choix de spécialités envisagé et les métiers ou domaines d’activité visés. La refonte du baccalauréat repose sur un examen qui valorise le travail régulier des élèves en classes de première et de terminale avec un contrôle continu comptant pour 40 % de la note finale. Enfin, savoir s’exprimer dans un français correct est essentiel pour réussir ses études. Parce que l’aisance à l’oral peut constituer un marqueur social, le lycée a renforcé dès la rentrée 2019 l’acquisition de cette compétence par tous les élèves de première, puis à la rentrée 2020 pour les élèves de terminale. Cette compétence est attestée par un oral terminal au baccalauréat depuis la session 2021.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 79 -->
 
 La transformation de la voie professionnelle permet également aux lycéens professionnels qui souhaitent poursuivre leurs études, principalement en sections de techniciens supérieurs, de mieux s’y préparer en classe de terminale, par le choix d’un module spécifique.
 
@@ -2534,7 +2460,6 @@ La politique d’orientation des lycéens vers l’enseignement supérieur est e
 Dans la société de la connaissance, l’élévation du niveau de qualification de la population constitue un enjeu majeur et primordial pour la croissance économique et la consolidation de l’emploi. C’est ce qui a conduit le législateur à fixer en 2005 l’objectif de porter à 50 % d’une classe d’âge le taux de titulaires d’un diplôme de l’enseignement supérieur mais aussi à intégrer formation initiale et formation continue dans un objectif de formation tout au long de la vie définissant l’une des missions de l’enseignement supérieur. C’est l’efficacité globale de notre système d’enseignement supérieur dans toutes ses filières de formation initiale, ainsi que sa capacité à accueillir et à faire réussir les jeunes qui s’y engagent, qui sont ainsi mesurées. Cet objectif, réaffirmé par la loi du 22 juillet 2013, est consolidé par l’impulsion nouvelle de la loi « orientation et réussite des étudiants » (ORE) du 8 mars 2018 dont le cœur est la réussite en premier cycle des études supérieures.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Les principales mesures devant contribuer à la réalisation de cet objectif s’articulent autour du principe de continuité entre l’enseignement scolaire et l’enseignement supérieur (« bac-3/bac+3 »). Par l’approfondissement des politiques d’orientation, et notamment de la semaine de l’orientation et la nomination d’un 2ème professeur principal en classe de terminale, les lycéens bénéficieront d’une meilleure connaissance des filières proposées dans l’enseignement supérieur. Les politiques d’orientation seront renforcées par le lien conventionnel qui doit désormais rapprocher tous les lycées portant des formations supérieures et les établissements publics à caractère scientifique, culturel et professionnel (EPSCP). La continuité pédagogique entre les deux niveaux d’enseignement doit également être renforcée, dans toutes les filières. De même, des capacités d’accueil réservées pour les bacheliers technologiques et professionnels, respectivement en bachelors universitaires de technologie (BUT) et filière Sciences, Technologie et Santé (STS), doivent permettre un accueil plus large de ces publics dans ces formations où ils réussissent le mieux, alors qu’ils sont peu armés face au format de la licence universitaire.  D’ailleurs, la mise en place du BUT à la rentrée 2021 impose aux IUT un taux d’accueil de ces bacheliers technologiques à hauteur de 50 % des capacités d’accueil. La construction de l’espace européen de l’enseignement supérieur se fonde sur la définition de cursus (licence, master et doctorat) à chacun desquels correspond une action du programme, sur la qualité au sein des formations et sur la capitalisation progressive et transférable des acquis de la formation. L’amélioration de l’orientation et du taux de réussite des étudiants dans les différentes filières du premier cycle de l’enseignement supérieur constitue un enjeu majeur au regard du nombre de sorties sans diplôme du supérieur.
 
@@ -2581,7 +2506,6 @@ Biais possibles  :
 Il s’agit des bacheliers inscrits dans un établissement d’enseignement supérieur l'année suivant l’obtention du baccalauréat. Un même étudiant pouvant s’inscrire dans plusieurs filières, les taux d’accès élémentaires par filière ne sont pas additifs.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 81 -->
 
 Les « doubles inscriptions CPGE – université » concernent les bacheliers généraux et constituent la majorité des doubles inscriptions.
 
@@ -2654,7 +2578,6 @@ SI SIFA – les apprentis + SI OCEAN – examens et concours
 Les différents sous-indicateurs relatifs à la "poursuite d'études des nouveaux bacheliers" pour l'année 2020 ne sont pas directement comparables à ceux de 2019 dans la mesure où un changement méthodologique consistant à ne plus prendre en compte parmi les "poursuivants" les étudiants ayant obtenu le baccalauréat dans un COM ou à l'étranger est intervenu.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Le "taux de poursuite des nouveaux bacheliers dans l'enseignement supérieur" a diminué entre 2019 et 2020 (-3,2 points pour s'établir à 74,8 %). La diminution du taux de poursuite s'explique par le fait que, bien que le nombre de "poursuivants" ait augmenté de 4,3 % entre ces deux années, cette progression a été moins marquée que celle du nombre de bacheliers, qui a progressé de 8,2 % dans le même temps. L'évolution du "taux de poursuite des bacheliers technologiques vers un DUT" (-0,6 point, 11,6 %) et du "taux de poursuite des bacheliers professionnels vers un BTS" (-2,4 points, 31,4 %) est reliée au même phénomène.
 
@@ -2687,7 +2610,6 @@ Rapport entre, au numérateur, le nombre de sortants de formation initiale ayant
 Les données sont tirées de l’enquête Emploi en continue de l’INSEE auprès des ménages. Cette enquête est trimestrielle mais l'échantillon de sortants ayant interrompu leurs études dans l’enseignement supérieur étant de faible dimension, il est nécessaire de regrouper trois années d’observation afin d’obtenir suffisamment d’individus.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 83 -->
 
 De plus, les "sortants de formation initiale" sont les jeunes qui déclarent avoir interrompu pour la première fois leurs études l'année précédant celle de l'enquête. En conséquence, les sortants de l’année n sont détectés dans l’enquête de l’année n+1.
 
@@ -2732,7 +2654,6 @@ L’indicateur 1.1 « Pourcentage d’une classe d’âge obtenant un diplôme d
 La répartition par âge des DEUST, DUT, BTS et licence, ainsi que pour des diplômés d’école d’ingénieur est connue et la tranche d'âge de 17 à 33 ans est retenue. La répartition par âge pour les autres diplômes n'est pas connue et des répartitions théoriques sont appliquées
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 Limites et biais connus :
 
@@ -2780,7 +2701,6 @@ Concernant la réussite au DUT en deux ans, données administratives recueillies
 Concernant le taux de réussite en licence en trois ans ou quatre ans, données administratives recueillies via le Système d’information sur le suivi de l’Étudiant (SISE) – Sous direction des systèmes d’information et des études statistiques – SD – SIES.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION Politique en faveur de la jeunesse DPT 85 -->
 
 Pour la réussite en Master en deux ans, données administratives recueillies via le Système d’information sur le suivi de l’étudiant (SISE) - MESRI – Sous direction des systèmes d’information et des études statistiques – SD – SIES.
 
@@ -2823,7 +2743,6 @@ Les effets des mesures volontaristes prises depuis 2017 par le gouvernement en m
 - améliorer encore la réussite des étudiants inscrits dans les formations courtes, bien adaptées en particulier aux bacheliers professionnels pour qui la loi ORE a posé le principe de quota renforçant les dispositions de la loi sur l’enseignement supérieur et la recherche du 22 juillet 2013 ayant instauré un accès prioritaire à ces filières. L’indicateur « taux d’obtention du BTS en 2 ou 3 ans » concernant la mesure de la réussite en BTS a été revu pour analyser cette réussite en cohorte et s’aligner sur les autres mesures de la réussite étudiante en DUT, licence ou master. La cible 2023 à 65 % de taux d’obtention traduit la volonté d’une efficience renforcée et d’une augmentation très forte du taux de réussite des bacheliers professionnels favorisée par les évolutions des programmes pédagogiques de ces formations à la suite de la dernière réforme du lycée et des évolutions pédagogiques au sein de ces formations permettant de mieux accompagner ces candidats ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique en faveur de la jeunesse DPT DONNER LA PRIORITÉ À L'ÉDUCATION À L'ORIENTATION ET À LA FORMATION PLF 2022 -->
 
 - améliorer la réussite en premier cycle universitaire, au regard des dispositifs mis en œuvre par la loi ORE du 8 mars 2018, grâce à la réforme de la licence traduite par la mise en place des contrats de réussite pédagogique, des directeurs d’études et plus largement la volonté de flexibiliser les parcours au sein du cycle licence, notamment en s’appuyant sur des innovations pédagogiques ;
 
@@ -2834,7 +2753,6 @@ Au niveau du master, confirmant l’évolution tendancielle observée sur les an
 Quant au doctorat, il s’agit de traduire l’ambition d’une amélioration des délais de soutenance des étudiants en doctorat et au regard de la tendance calculée sur les années précédentes.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE Politique en faveur de la jeunesse DPT 87 -->
 
 # AXE 3 : FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE
 
@@ -2855,7 +2773,6 @@ Des efforts considérables sont également menés en faveur de l’apprentissage
 D’autres appels à projets du PIC, tel « 100 % Inclusion », ont été lancés notamment pour financer de nouveaux parcours de formation et d’accompagnement dans l’emploi durable.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique en faveur de la jeunesse DPT FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE PLF 2022 -->
 
 Le système éducatif secondaire, tant l’enseignement scolaire que l’enseignement technique agricole, investit aussi dans l’appareil de formation en alternance et développe des relations avec le monde de l’entreprise. L’enseignement supérieur adapte ses formations en prenant en compte les évolutions du marché du travail et les taux d’insertion des jeunes diplômés.
 
@@ -2878,7 +2795,6 @@ Les mesures de ce plan se déclinent selon trois grands axes :
 - Le premier axe, « faciliter l’entrée des jeunes dans la vie professionnelle », comprend notamment des mesures en direction des entreprises telles qu’une compensation de charges de 4 000 €, une aide exceptionnelle de 5 000 € pour recruter un alternant mineur ou de 8 000 € pour recruter un alternant de plus de 18 ans (ayant signé un contrat d’apprentissage ou de professionnalisation entre le 1er juillet 2020 et le 28 février 2021). 100 000 missions supplémentaires de service civique sont également créées en 2020 et 2021 afin de permettre aux jeunes d’acquérir une première expérience en s’engageant pour la société. Et la création de 2000 emplois supplémentaires pour les jeunes dans les associations a été permise via le renforcement des moyens du FONJEP (fonds de coopération de la jeunesse et de l’éducation populaire) ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE Politique en faveur de la jeunesse DPT 89 -->
 
 - Le deuxième axe, « orienter et former 200 000 jeunes vers les secteurs et métiers d’avenir », propose par exemple une revalorisation de la rémunération des stagiaires de la formation professionnelle (200 € par mois pour les mineurs et 500 € pour les 18-25 ans), le doublement du nombre d’élèves bénéficiaires des cordées de la réussite et des parcours d’excellence, le renforcement de prêts-études garantis par l’État (majoration de l’enveloppe de 16 millions d’euros, soit un quintuplement du montant, pour 58 000 étudiants bénéficiaires), etc.
 
@@ -2905,7 +2821,6 @@ Une nouvelle génération de « campus des métiers et des qualifications » ren
 Par ailleurs, le développement des formations par la voie de l’apprentissage permet aux lycées professionnels de sécuriser le parcours de chaque élève, en facilitant, au sein d’un même établissement, le passage d’un statut d’apprenti à un statut scolaire, notamment en cas de rupture du contrat d’apprentissage.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique en faveur de la jeunesse DPT FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE PLF 2022 -->
 
 Favoriser l’obtention d’un diplôme et l’insertion professionnelle des jeunes constitue donc un objectif majeur pour le système éducatif. Ainsi, pour faciliter la mise en place de parcours de formation adaptés :
 
@@ -2941,7 +2856,6 @@ Cet objectif porte également sur l’exercice des missions d’insertion scolai
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE Politique en faveur de la jeunesse DPT 91 -->
 
 ## INDICATEUR P143-404-405
 
@@ -3009,7 +2923,6 @@ La "prévision actualisée 2021" correspond à la session d’examen de juin 202
 Contrairement à la session d’examen 2020 où le diplôme a été délivré uniquement sur la base du contrôle continu, les épreuves terminales écrites et orales ont pu se tenir en 2021. Ce contexte explique un taux de réussite aux examens inférieur à celui tout à fait exceptionnel de 2020. Néanmoins, les candidats de la session d’examen 2021 ont bénéficié d’un certain nombre d’aménagements par rapport aux sessions qui se sont déroulées avant la crise sanitaire.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique en faveur de la jeunesse DPT FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE PLF 2022 -->
 
 Pour déconstruire les stéréotypes, l’enseignement technique agricole développe de nombreuses actions en faveur de l’égalité des chances entre les femmes et les hommes, et de la sensibilisation des apprenants et des enseignants à l’approche liée au genre. Un taux de réussite aux examens plus important des femmes peut être observé ces dernières années alors qu’elles bénéficient d’un taux d’insertion professionnelle inférieur aux hommes. Un travail d’analyse et de recherche va être engagé par la DGER sur la question du genre et de la mixité des filières. Les actions menées doivent progressivement permettre de réduire l’écart de réussite entre les genres.
 
@@ -3034,7 +2947,6 @@ Un impact négatif de la crise sanitaire sur l’insertion professionnelle des �
 L’insertion professionnelle est également au cœur des enjeux de l’enseignement supérieur. L’efficacité de notre appareil de formation supérieur doit s’apprécier de ce point de vue : certaines formations débouchent prioritairement sur l’insertion professionnelle immédiate (BTS, licences professionnelles) tandis que d’autres ouvrent à la fois à la poursuite d’études et à l’entrée sur le marché de l’emploi (BUT, licences générales, masters). La mission d’insertion professionnelle appelle le développement de l’orientation et de l’information des étudiants sur les débouchés associés à chaque formation, la participation des acteurs du monde professionnel à la conception, au fonctionnement et à l’évaluation des cursus. Elle suppose aussi le développement des stages grâce à l’activité des bureaux d’aide à l’insertion professionnelle (BAIP) et la constitution d’observatoires permettant de mesurer les taux d’insertion à chaque niveau et dans chaque filière. L’arrêté fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master indique l’importance d’une expérience en milieu professionnel et en particulier les stages comme modalité particulière d’acquisition de connaissances et de compétences nécessaires au sein de ces formations. La loi du 10 juillet 2014 tendant au développement, à l’encadrement des stages et à l’amélioration du statut des stagiaires précise les modalités d’intégration des périodes de formation et des stages en milieu professionnel dans un cursus pédagogique. La définition de référentiels de compétences pour chacune des mentions de licence témoigne du souci d’établir le lien entre le monde académique et le monde professionnel. D’une manière générale, la professionnalisation du premier cycle de l’enseignement supérieur est inscrite dans les priorités politiques et a donné lieu à une concertation large voulue et clôturée par la ministre chargée de l’enseignement supérieur. C’est à partir de ces travaux que l’arrêté relatif à la licence professionnelle a été revu et publié le 6 décembre 2019 : les établissements accrédités pourront mettre en place une licence professionnelle en 180 ECTS, ouverte donc dès le bac ; quant au DUT, il sera transformé en licence professionnelle-bachelor universitaire de technologie, permettant ainsi une ouverture et une professionnalisation aux bacheliers attirés par la pédagogie universitaire propre aux IUT. Le nouveau cadre de la licence professionnelle est en place pour la rentrée 2021. La rapidité des évolutions scientifiques et technologiques, la fréquence des mutations professionnelles, les nécessités de l’adaptation à l’emploi et les enjeux de la promotion sociale conduisent désormais à concevoir la formation tout au long de la vie (FTLV) dans un continuum intégrant formation initiale et formation continue. La loi « liberté pour choisir son avenir professionnel » du 5 septembre 2018 a apporté à cet égard des outils importants autour de la définition d’une certification professionnelle et la définition des blocs de compétences constitutifs de toute certification. L’approche « FTLV » a renouvelé les problématiques de la formation continue.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE Politique en faveur de la jeunesse DPT 93 -->
 
 La formation diplômante correspond au savoir-faire traditionnel des établissements d’enseignement supérieur et constitue l’un de leurs avantages comparatifs sur le marché de la formation. Cette activité de diplomation en formation continue, classique pour ces derniers, a été enrichie par le législateur qui, en 2002, leur a confié la compétence de validation des acquis de l’expérience (VAE).
 
@@ -3057,7 +2969,6 @@ De plus en plus d’établissements ont institué des observatoires de l’inser
 Depuis 2015 (Assises de la jeune création), le ministère a en outre conduit quatre appels à projets auprès des écoles de l’ESC pour favoriser la professionnalisation et la création d’activités des étudiants et jeunes diplômés au sein des écoles et/ou dans leur environnement : incubateurs, ateliers de fabrication, espaces de co-travail, etc. Ce dispositif, qui a bénéficié d’un budget total cumulé de 2,1 M€, fait actuellement l’objet d’une évaluation afin de mesurer précisément les résultats des projets soutenus.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique en faveur de la jeunesse DPT FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE PLF 2022 -->
 
 Le ministère de la Culture a par ailleurs lancé une expérimentation concernant la mise en place de l’apprentissage, une voie d’accès au diplôme encore très peu présente au sein de son offre de formation.
 
@@ -3106,7 +3017,6 @@ Pour les diplômés de DUT, licence professionnelle et master, l’enquête a é
 Pour les titulaires du doctorat, l’enquête, biennale, IPDOC est réalisée de décembre 2017 à avril 2018 auprès des 14 400 docteurs diplômés d’une école doctorale en 2014. La collecte est effectuée auprès de tous les établissements du supérieur co-accrédités pour une ou plusieurs écoles doctorales. Ils sont interrogés sur leur situation professionnelle au 1er décembre de l’année n, soit trois ans après l’obtention de leur doctorat. . Les données pour l’enquête 2019 sont actuellement en cours de collecte. L’enquête interroge les docteurs diplômés d’une école doctorale en 2016 sur leur situation professionnelle au 1er décembre 2019, soit trois ans après l’obtention de leur doctorat.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE Politique en faveur de la jeunesse DPT 95 -->
 
 Limites et biais connus :
 
@@ -3131,7 +3041,6 @@ Le cadre national des nomenclatures des formations donne une lisibilité renforc
 En s’appuyant sur le supplément au diplôme dont le rôle est réaffirmé et sur la mise en place progressive de la description en blocs de compétences, les employeurs disposeront des informations nécessaires pour analyser les compétences d’un candidat. A cet égard, la description des acquis des formations en blocs de compétences se généralise et permet de mieux informer les employeurs. Conformément aux dispositions des lois sur la formation professionnelle du 5 mars 2014 puis du 5 septembre 2018, le ministère chargé de l’enseignement supérieur pour les diplômes nationaux et les établissements pour les diplômes propres sont incités à établir les fiches des formations présentant notamment les compétences acquises et certifiées des diplômés en vue d’une inscription au répertoire national des certifications professionnelles (RNCP) voire au répertoire spécifique des certifications et habilitations (CSCH) tenus par la Commission de la certification professionnelle (CNCP) au sein de France compétences. S’ajoutent à cela le développement de l’alternance dans l’enseignement supérieur et la mise en place d’un comité stratégique éducation économie pour associer le monde professionnel aux stratégies de formations.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique en faveur de la jeunesse DPT FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE PLF 2022 -->
 
 ## INDICATEUR P142-702-702
 
@@ -3187,7 +3096,6 @@ Mode de calcul : Le ratio concerne les jeunes ingénieurs et managers diplômés
 Jusqu’en 2019 le taux d’emploi des jeunes ingénieurs formés en France et tout particulièrement dans les écoles du programme s'approchait du plein-emploi. La crise sanitaire  a fortement perturbé l’accès au premier emploi à partir de l’automne 2020 (enquête 2021 de la conférence des grandes écoles), avec une baisse de 10 points du taux d’insertion pour l’ensemble des écoles d’ingénieurs. Ce ralentissement devrait se poursuivre au moins jusqu'en 2022. En revanche, la politique de relance et les besoins exprimés par les entreprises et les administrations en ingénieurs, notamment dans des domaines sous tension comme le numérique ou l’énergétique, devraient permettre d'observer un redressement de l'indicateur dans les années à venir.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE Politique en faveur de la jeunesse DPT 97 -->
 
 ## INDICATEUR P361-154-154
 
@@ -3237,7 +3145,6 @@ Le taux d’insertion professionnelle des diplômés du spectacle vivant et du c
 Les résultats de la 14ème édition de l’enquête DESC sur les diplômés de l’année 2018 ne seront disponibles que fin janvier 2022. La justification des prévisions et de la cible de l’indicateur 1.1 sera donc mise à jour en conséquence, dès publication de ces résultats. Il faut toutefois noter que cet indicateur reste très perturbé par la crise sanitaire, dont il est à prévoir que les effets sur l’insertion professionnelle des diplômés se mesureront encore à moyen-terme, en 2022 et plus.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique en faveur de la jeunesse DPT FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE PLF 2022 -->
 
 ## OBJECTIF DPT-2585
 
@@ -3271,7 +3178,6 @@ L’année 2020 s’est donc caractérisée par une augmentation sans précéden
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE Politique en faveur de la jeunesse DPT 99 -->
 
 Précisions méthodologiques
 
@@ -3323,7 +3229,6 @@ Numérateur : nombre de nouveaux contrats d’apprentissage enregistrés sur l�
 Dénominateur : nombre total de nouveaux contrats d’apprentissage enregistrés sur l’année civile.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique en faveur de la jeunesse DPT FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE PLF 2022 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3348,7 +3253,6 @@ En matière d’insertion des jeunes dans l’emploi, l’année 2021 s’inscri
 Plusieurs programmes du plan d'investissement dans les compétences renforcent l’efficacité des démarches d’amélioration et de territorialisation en faveur de l’accès des jeunes à l’emploi. Ainsi, les actions prévues pour le repérage des jeunes les plus en difficulté engagées en 2019 se poursuivent en 2021 et en 2022 avec une 2nde vague d’appels à projets dotés de 40M€. En complément de la dimension territoriale de cet appel à projets, un volet national vise à « aller vers » les publics dits « invisibles » à travers des « maraudes » dans l’espace numérique, afin de prendre en compte la présence plus importante des jeunes dans l’espace numérique, amplifiée par la crise. Le plan finance également des parcours supplémentaires au sein du réseau des écoles de la 2ème chance (E2C) ou de l’Établissement pour l'insertion dans l'emploi (EPIDE).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE Politique en faveur de la jeunesse 101 DPT -->
 
 Un ensemble de mesures d’ampleur à destination des jeunes a été mis en œuvre dans le cadre du plan #1jeune1solution pour faire face aux crises sanitaire et économique traversées depuis mars 2020. Le plan renforce plusieurs dispositifs mis en œuvre grâce aux crédits portés dans le programme 102. Ainsi, à la suite de la création des aides exceptionnelles à l’alternance, lancées au 1er juillet 2020 et à l’embauche des jeunes de moins de 26 ans, mise en œuvre entre le 1er août 2020 et le 31 mai 2021, des moyens supplémentaires ont été alloués aux missions locales pour le renforcement en 2021 des entrées en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) et en Garantie jeunes. A ce titre, les modalités d’attribution de l’allocation PACEA ont évolué depuis le 1er janvier 2021 afin d’une part d’élargir le nombre de jeunes pouvant en bénéficier et d’autre part de doubler le plafond annuel de l’allocation. Les conditions d’entrée en Garantie jeunes ainsi que les modalités du parcours ont également évolué au 1er semestre 2021.
 
@@ -3380,7 +3284,6 @@ En 2021, plus de 35 000 parcours à destination des jeunes ont été ciblés pou
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique en faveur de la jeunesse DPT FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE PLF 2022 -->
 
 ## INDICATEUR P102-903-14814
 
@@ -3428,7 +3331,6 @@ Les deux indicateurs présentés dans le cadre du projet annuel de performance f
 S’agissant de la définition des prévisions et de cibles, à la suite à la crise sanitaire et dans un contexte de possible rebond économique au 2nd semestre 2021 et en 2022, afin de prendre en compte ces effets peu anticipables en matière d’opportunité d’emploi pour les jeunes, les cibles prévisionnelles de sorties vers l'emploi et l’alternance des jeunes ayant bénéficié de la Garantie jeunes et du PACEA sont maintenues respectivement à 39,5% et 43%, pour 2021 et 2022.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE Politique en faveur de la jeunesse 103 DPT -->
 
 ## INDICATEUR P102-903-2341
 
@@ -3449,7 +3351,6 @@ S’agissant de la définition des prévisions et de cibles, à la suite à la c
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique en faveur de la jeunesse DPT LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE PLF 2022 -->
 
 # AXE 4 : LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE
 
@@ -3472,7 +3373,6 @@ Le programme « Corps européen de solidarité » est le dispositif de mobilité
 L’une des cibles de ces deux programmes sont les jeunes ayant moins d’opportunités.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE Politique en faveur de la jeunesse 105 DPT -->
 
 Par ailleurs, l’Office franco-allemand pour la Jeunesse pérennise sa stratégie intitulée « Diversité et Participation » qui vise à diversifier le public de bénéficiaires en portant la part à au moins 20 % des jeunes ayant moins d’opportunités soutenus dans leur projet de mobilité.
 
@@ -3499,7 +3399,6 @@ Par ailleurs, le déploiement du Service national universel devrait permettre de
 Enfin, une politique publique en faveur du mentorat est en cours de construction et doit permettre aux jeunes, et notamment ceux en situation de fragilité, d’être accompagnés dans leur parcours vers l’autonomie (cf. axe 2).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique en faveur de la jeunesse DPT LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE PLF 2022 -->
 
 ## OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -3524,7 +3423,6 @@ L’intense mobilisation des académies, des établissements scolaires et des é
 A la fin de l’année scolaire 2020-2021, 623 Cordées étaient recensées, contre 423 pour l’année 2019-2020. Près de 700 établissements d’enseignement supérieur sont désormais engagés dans le dispositif.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE Politique en faveur de la jeunesse 107 DPT -->
 
 Par ailleurs, les actions mises en œuvre pour favoriser l’ouverture sociale des formations longues - formations universitaires ou de grandes écoles, mais surtout CPGE et grandes écoles - s’appuient sur le tutorat pour favoriser l’accompagnement des lycéens issus de milieux modestes vers l’enseignement supérieur.
 
@@ -3555,7 +3453,6 @@ Deux remarques pour conclure sur ce volet :
 \2. s’agissant des ENS comme de l’École polytechnique, le statut des élèves fonctionnaires stagiaires et des mili-taires constitue une incertitude sur le cadre législatif ou constitutionnel applicable. C’est pourquoi le gouverne-ment a demandé un avis au Conseil d’État non seulement sur le cadre juridique applicable mais aussi sur les mesures envisagées sur les concours des ENS.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Politique en faveur de la jeunesse DPT LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE PLF 2022 -->
 
 En conclusion, soulignons que les mesures évoquées ci-dessous s’inscrivent pleinement dans le cadre fixé par le Président de la République dans son discours des Mureaux d’octobre 2020 se référant à la promesse républicaine : « nous aimons la République quand elle tient ses promesses d’émancipation. »
 
@@ -3592,7 +3489,6 @@ Aussi, pour accompagner les transformations que constituent la réforme du lycé
 Respectivement mis en place en 2008 et en 2016 par les ministères chargés de l’enseignement supérieur, de la politique de la ville et de l’éducation nationale, ces deux dispositifs ont fusionné en 2020 par souci de simplification et pour garantir le continuum du collège au lycée, et jusqu’à l’accès à l’enseignement supérieur. Une instruction commune des ministères chargés de l’enseignement supérieur et de l’éducation nationale et de l’Agence nationale pour la cohésion des territoires (ANCT) a été envoyée aux recteurs et aux préfets en juillet 2020 pour détailler les objectifs et les modalités de mise en œuvre de ce nouveau dispositif.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE Politique en faveur de la jeunesse 109 DPT -->
 
 Les cordées de la réussite reposent sur un partenariat entre d’une part des établissements d’enseignement supérieur (universités/IUT, grandes écoles, lycées comportant des CPGE ou des STS) et, d’autre part, des lycées et collèges. Elles visent à aider les élèves, en particulier ceux issus de milieu modeste, en les accompagnant dans leur parcours d’orientation. Il s’agit en particulier d’élever leur ambition scolaire en levant les barrières, notamment psychologiques et culturelles, en leur donnant une vision de la diversité de l’offre d’enseignement supérieur et en développant leur motivation pour la poursuite d’études.
 
@@ -3623,7 +3519,6 @@ Afin de valoriser le parcours de ces élèves qui participent au dispositif Cord
 Les aides directes permettent également de réduire la proportion d’étudiants dont les chances de réussite sont restreintes par la nécessité de travailler concurremment à leur formation dans des conditions défavorables.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Politique en faveur de la jeunesse DPT LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE PLF 2022 -->
 
 ## INDICATEUR P231-613-611
 
@@ -3662,7 +3557,6 @@ La loi ORE a également encouragé la mobilité étudiante concernant les licenc
 ## Programme 182 : Protection judiciaire de la jeunesse
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE Politique en faveur de la jeunesse 111 DPT -->
 
 La DPJJ a toujours intégré au cœur même de ses priorités l’insertion scolaire et professionnelle des jeunes qui lui sont confiés en tant qu’objectif inhérent à l’action éducative. Ainsi, l’accompagnement proposé aux jeunes faisant l’objet d’une mesure judiciaire par les services de la PJJ vise prioritairement la réinsertion scolaire et professionnelle de ces jeunes et leur inscription dans les dispositifs de droit commun à même de garantir leur insertion sociale.
 
@@ -3691,17 +3585,14 @@ L’indicateur 13.1 permet de mesurer l’atteinte de l’objectif par le taux d
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Politique en faveur de la jeunesse DPT LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE PLF 2022 -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE Politique en faveur de la jeunesse 111 DPT -->
 
 [^1]: [1] Note du 24 février 2016 relative à l’action de la Protection judiciaire de la jeunesse dans les parcours d’insertion scolaire et professionnelle des jeunes confiés
 
 [^2]: [2] La note d’orientation du 30 septembre 2014 indique que la continuité du parcours des jeunes confiés est au cœur de l’action de la DPJJ
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Politique en faveur de la jeunesse DPT LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -3728,7 +3619,6 @@ Pour renforcer la performance de ces dispositifs, elle conforte le caractère op
 Enfin, conservant sa compétence pour préparer les jeunes les plus éloignés des dispositifs de droit commun à leur insertion notamment dans les unités éducatives d’activité de jour (UEAJ), la PJJ veille à la construction de passerelles et à l’articulation de son intervention avec l’ensemble des acteurs tels que ceux du service public régional de l’orientation et des politiques publiques afférentes, afin de rendre opérationnelle l’inscription dans les dispositifs de droit commun. Les publics sous main de justice font l’objet d’une attention renforcée dans les politiques interministérielles d’inclusion sociale, en particulier celles tournées vers la jeunesse. Ils sont notamment priorisés aux côtés d’autres publics fragiles dans les dispositifs d’accompagnement social et d’accès au droit commun. Les jeunes sous protection judiciaire cumulent en effet de nombreuses difficultés familiales et sociales. Leur profil est également marqué par des ruptures scolaires, un manque de qualification et souvent l’absence d’un projet professionnel défini. L’accompagnement proposé dans un cadre pénal vise prioritairement la réinsertion scolaire et professionnelle de ces jeunes et leur inscription dans les dispositifs de droit commun à même de garantir de manière pérenne leur insertion sociale (santé, accès aux droits, accès au logement).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE Politique en faveur de la jeunesse 113 DPT -->
 
 À cet effet, le développement des partenariats est un des facteurs de réussite des actions conduites. Ainsi, en déclinaison des préconisations et chantiers interministériels en faveur des jeunes, plusieurs textes signés par les ministres de l’éducation nationale et de la justice témoignent d’une volonté de rapprochement interinstitutionnel.
 
@@ -3745,7 +3635,6 @@ Elle a également été impliquée dans le déploiement de l’expérimentation 
 Dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, le Président de la République a annoncé sa volonté de mettre en place une obligation de formation jusqu’à 18 ans, dans le prolongement de l’obligation d’instruction jusqu’à 16 ans. Cette obligation de formation a été inscrite dans la loi pour une école de la confiance adoptée le 4 juillet 2019. La DPJJ a souhaité participer et a été associée aux travaux interministériels pilotés par la délégation interministérielle à la prévention et à la lutte contre la pauvreté en lien avec le ministère de l’éducation nationale et le ministère du travail, de l’emploi et de l’insertion, pour porter au mieux les enjeux du public sous protection judiciaire et mineurs détenus de 16 à 18 ans dans le cadre de la mise en œuvre de cette nouvelle obligation (Contribution au décret de mise en œuvre, à l’instruction interministérielle et aux outils de déploiement ainsi qu’aux instances de gouvernance mises en place pour suivre la mise en œuvre). L’association de la DPJJ et de ses services déconcentrés à l’accompagnement de la mise en œuvre de l’obligation de formation doit se poursuivre à travers notamment la participation de l’ensemble des échelons aux instances de gouvernance et de manière plus opérationnelle par la participation des professionnels aux plates-formes de suivi et d’appui aux décrocheurs (PSAD).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Politique en faveur de la jeunesse DPT LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE PLF 2022 -->
 
 Afin de mieux structurer l’offre d’accueil de jour de la PJJ en articulation étroite avec les partenaires locaux, la DPJJ conduit actuellement une mission sur le sujet confiée à un directeur interrégional avec l’appui de l’inspection générale de la justice. Les conclusions attendues en fin d’année 2021 permettront d’affiner la stratégie et l’allocation des ressources dans ce domaine pour les années à venir.
 
@@ -3776,7 +3665,6 @@ L’ambition du Plan d’investissement dans les compétences se traduit par deu
 Sur la période 2019-2022, les pactes régionaux vont permettre d’amplifier l’accès de ces publics à des parcours de formation vers l’emploi durable et d’expérimenter des modalités innovantes pour ce faire. En 2019, ce sont ainsi près de 290.000 formations supplémentaires qui ont été financées au travers des Pactes.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE Politique en faveur de la jeunesse 115 DPT -->
 
 Afin d’amplifier cet effort, en 2021, le Plan #1jeune1solution a prévu un effort complémentaire de 100.000 formations qualifiantes complémentaires sur les métiers d’avenir à destination des jeunes, portées dans le cadre des Pactes régionaux d’investissement dans les compétences.
 
@@ -3811,7 +3699,6 @@ Source externe : LADOM
 LADOM réalise des enquêtes auprès des bénéficiaires des mesures de formation professionnelle en mobilité et le suivi est informatisé. L’indicateur est calculé uniquement pour les bénéficiaires dont les situations sont connues. Le pourcentage de réponses aux enquêtes sur le devenir des bénéficiaires des mesures (nombre des dossiers renseignés) a donc une conséquence directe sur le calcul de l’indicateur.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Politique en faveur de la jeunesse DPT LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE PLF 2022 -->
 
 Mode de calcul
 
@@ -3854,7 +3741,6 @@ En raison de la crise sanitaire et des conséquences économiques qu’elle enge
 Les projection 2023 devraient être en légère hausse, compte tenu des effets attendus du plan de relance, et notamment les mesures envisagées en matière de formation par alternance des demandeurs d’emploi de longue durée.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE Politique en faveur de la jeunesse 117 DPT -->
 
 ## INDICATEUR P138-541-541
 
@@ -3912,7 +3798,6 @@ Malgré les incertitudes qui pèsent encore sur les économies ultramarines, il 
 Enfin, le sous-indicateur 2.1.2 « Taux d'insertion des volontaires féminines du SMA » permet de mieux mesurer l'impact du SMA dans le cadre de la politique de promotion de l'égalité hommes-femmes. Le SMA s'est fixé, comme objectif global de féminisation des effectifs des volontaires, une cible de 30 %. Cette cible a été atteinte en 2020.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Politique en faveur de la jeunesse DPT AMÉLIORER LES CONDITIONS DE VIE PLF 2022 -->
 
 # AXE 5 : AMÉLIORER LES CONDITIONS DE VIE
 
@@ -3933,7 +3818,6 @@ Les politiques de santé en faveur des jeunes tendent à la prévention des cond
 Le plan national de santé publique qui met en œuvre l’axe 1 de la stratégie nationale de santé 2018-2022, mettant en évidence la nécessité d’investir dans la promotion de la santé et dans la prévention, dispose d’un volet spécifique avec des objectifs prévus pour tenir compte des besoins particuliers des enfants, adolescents et jeunes.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE Politique en faveur de la jeunesse 119 DPT -->
 
 La crise sanitaire a peut-être moins affecté les jeunes sur le plan physique, les jeunes étant moins touchés par la maladie. Néanmoins, la crise a révélé et a été le déclencheur de difficultés psychiques chez les jeunes, auxquelles le Gouvernement a tenté de répondre, notamment par l’intermédiaire de la création d’un « chèque psy » pour permettre aux étudiants qui le souhaitent et souffrant de mal-être psychique de pouvoir consulter un professionnel (psychologue, psychiatre) et suivre des soins. Un renfort de 80 psychologues et 60 assistants sociaux a été prévu dans les universités jusqu’à la fin 2021.
 
@@ -3962,7 +3846,6 @@ Enfin, la réforme de la protection universelle maladie (PUMa)8  a permis la si
 [^9]: [9] Loi n2018-166 relative à l’orientation et la réussite des étudiants du 8 mars 2018.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Politique en faveur de la jeunesse DPT AMÉLIORER LES CONDITIONS DE VIE PLF 2022 -->
 
 ## OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -3985,7 +3868,6 @@ Pour veiller à la santé des élèves et à leur bien-être, l’institution sc
 Les actions de prévention, mises en œuvre de la première socialisation à l’entrée au CP, doivent s’intégrer dans un « parcours santé-accueil-éducation », inscrit dans le plan national de santé publique. La mise en œuvre de ce parcours requiert le développement de la coordination entre les équipes éducatives, les personnels de santé scolaire, de la protection maternelle et infantile (PMI) et les professionnels de santé (secteur libéral et hospitalier). La loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance (article 13 modifiant l’article L. 541-1 du code de l’éducation) dispose qu’une visite est organisée à l’école pour tous les enfants âgés de trois ans à quatre ans, effectuée par les professionnels de santé du service départemental de la PMI, les professionnels de santé de l’éducation nationale y contribuant, si nécessaire, afin que tous les élèves en bénéficient. Au cours de la 6e année, une visite médicale permettant en particulier un dépistage des troubles spécifiques du langage et des apprentissages est organisée selon des modalités fixées par un arrêté du 20 août 2015, paru au JORF du 29 août, qui modifie l’arrêté du 3 novembre 2015. L’indicateur 15.1 mesure la « proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6e année », car l’identification rapide par un médecin des troubles de la santé susceptibles d’entraver la scolarité de l’élève dans les classes élémentaires apparaît particulièrement nécessaire en éducation prioritaire. Les familles sont aussitôt informées des constatations médicales dont il est nécessaire qu’elles aient connaissance pour la préservation de la santé de leurs enfants.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE Politique en faveur de la jeunesse 121 DPT -->
 
 La santé est un enjeu clé de l'amélioration des conditions de vie des étudiants. Le ministère de l’enseignement supérieur, de la recherche et de l’innovation a pour objectif d’assurer un meilleur suivi sanitaire de la population étudiante, de renforcer l’accès aux soins pour tous les étudiants, de consolider ses partenariats avec les acteurs de la prévention, et de la santé, les associations étudiantes et de prévention afin de répondre aux besoins de santé des étudiants et à leur évolution. La contribution à l'orientation des étudiants dans le parcours de soins coordonnés, l’impulsion et la coordination des programmes de prévention et de promotion de la santé et l’objectif de transformation des services de santé universitaires en centre de santé contribuent également à l’égal accès de tous à la santé.
 
@@ -4004,7 +3886,6 @@ Pour faire face à l’augmentation de la demande d’accompagnement en santé m
 Enfin, certains publics sont identifiés comme étant prioritaires, dont les étudiants en situation de handicap, les étudiants nécessitant un accompagnement spécifique en raison des risques durant leur cursus, les étudiants primo-arrivants hors UE dans le cadre du suivi sanitaire préventif transféré aux établissements d’enseignement supérieur, et les étudiants éloignés de leur famille ou en difficulté (absents, « décrocheurs ») qui font l’objet d’une attention particulière.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Politique en faveur de la jeunesse DPT AMÉLIORER LES CONDITIONS DE VIE PLF 2022 -->
 
 ## INDICATEUR P231-619-10349
 
@@ -4051,7 +3932,6 @@ En effet, les SSU sont intervenus durant la période de confinement sur des nouv
 Les SSU ont donc été des acteurs majeurs de la gestion de la crise sanitaire auprès des étudiants notamment sur le champ de la santé mentale avec la mise en œuvre du dispositif « santé psy étudiant », les services ont orienté les étudiants vers le dispositif et les universités ont conventionné 1 700 psychologues permettant aux étudiants de bénéficier de trois consultations renouvelables chez un psychologue.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE Politique en faveur de la jeunesse 123 DPT -->
 
 ## INDICATEUR P230-349-348
 
@@ -4093,7 +3973,6 @@ Les prévisions de 2021 sont fixées à 50 %, un niveau inférieur aux réalisa
 La gouvernance de la politique éducative sociale et de santé, à tous les échelons du système éducatif, les missions et les moyens des personnels de santé alloués aux académies, le travail partagé à construire avec les personnels de la protection maternelle et infantile et les professionnels de santé (secteur libéral et hospitalier), dans le cadre de la mise en place du parcours « santé-accueil-éducation », contribuent à améliorer le repérage et la prise en charge précoces des troubles et maladies de l’enfant.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Politique en faveur de la jeunesse DPT AMÉLIORER LES CONDITIONS DE VIE PLF 2022 -->
 
 ## OBJECTIF DPT-2233
 
@@ -4122,7 +4001,6 @@ L’évolution du nombre de contrôles et d’évaluations effectués par les se
 L’objectif 16.4 vise à développer le dispositif national d’alerte sur les situations de danger ou de risque de danger (SNATED) auxquelles peuvent être exposés les enfants. Ce dispositif vise également à conseiller et orienter les professionnels et toute personne confrontée à de telles situations.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE Politique en faveur de la jeunesse 125 DPT -->
 
 ## INDICATEUR P304-2255-2253
 
@@ -4180,7 +4058,6 @@ Pour les collèges : moyenne pondérée du nombre d’élèves absents, à part
 Les deux autres sous-indicateurs sont calculés de façon analogue pour les lycées d’enseignement général et technologique et les lycées professionnels.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Politique en faveur de la jeunesse DPT AMÉLIORER LES CONDITIONS DE VIE PLF 2022 -->
 
 Il s’agit de moyennes dont le niveau et l’évolution doivent être interprétés en tenant compte du fait que les établissements sont très inégalement touchés par l’absentéisme.
 
@@ -4223,7 +4100,6 @@ Mode de calcul :
 L’enquête SIVIS (système d’information et de vigilance sur la sécurité scolaire) est réalisée auprès de chefs d'établissements d’un échantillon de 1 330 établissements publics et privés. Cet échantillon est représentatif du second degré. Le champ de l’enquête inclut l’enseignement privé sous contrat depuis la rentrée 2012 et le taux de réponse de ces établissements permet d'intégrer leurs données dans les résultats depuis 2018 (année 2017-2018).
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE Politique en faveur de la jeunesse 127 DPT -->
 
 Les critères d’appréciation pour l’enregistrement d’un acte donné dans l’application web, notamment pour les violences entre élèves, limitées aux actes les plus graves, sont précisément définis au regard des circonstances et des conséquences de l’acte (motivation à caractère discriminatoire, situation de harcèlement, etc.). Ils permettent de limiter la part de subjectivité des responsables d’établissement, qui ne peut être totalement écartée. Par l’atteinte grave qu’ils représentent pour l’institution scolaire, tous les incidents impliquant un personnel de l’établissement sont retenus.
 
@@ -4248,7 +4124,6 @@ Les équipes d’établissement qui s’engagent dans une démarche globale d’
 Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la gestion des situations de crise, en appui aux établissements concernés, principalement ceux qui concentrent une part importante des actes de violence grave et dans lesquels sont affectés 500 assistants de prévention et de sécurité (APS). Les chefs d’établissement sont formés à la prévention et à la gestion des crises. Ils peuvent s'appuyer, depuis la rentrée 2019, sur une équipe dédiée dans chaque département (DSDEN), mise en place dans le cadre du plan de lutte contre les violences scolaires.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Politique en faveur de la jeunesse DPT AMÉLIORER LES CONDITIONS DE VIE PLF 2022 -->
 
 ## INDICATEUR P163-2300-14664
 
@@ -4283,7 +4158,6 @@ En PAP 2021, il était prévu de renforcer les contrôles effectués sur les acc
 Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %). La mobilisation de l’ensemble des fonctionnaires des services déconcentrés chargés de la jeunesse devra permettre d'accomplir cette action essentielle. Par ailleurs, ces contrôles sont priorisés de manière à ce qu’ils portent sur les organisations les plus à risques.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 129 DPT -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -4606,10 +4480,8 @@ Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 139 DPT -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -4654,7 +4526,6 @@ S’agissant du programme 163, plusieurs séries de mesures, concourant à cet o
 - l’accès des jeunes à l’information.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## Développer le service civique
 
@@ -4685,7 +4556,6 @@ Annoncé par le président de la République le 1er mars 2020 dans la continuit�
 Tous les ans, plusieurs centaines de milliers d’enfants partent en accueils collectifs de mineurs (ACM) avec hébergement, en centre de vacances, en colonies de vacances, en centres de loisirs ou en accueils de scoutisme.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 141 DPT -->
 
 Le MENJS porte une action de soutien au secteur des colonies de vacances en lien avec ses principaux acteurs afin d’enrayer son déclin et d’accompagner son évolution. Ainsi, alors que les séjours connaissaient une baisse de fréquentation depuis une dizaine d’années, le nombre de départs de mineurs s’est stabilisé depuis 2018-2019. En 2020, en dépit de la crise sanitaire, les accueils collectifs de mineurs (ACM) ont permis à près de 700 000 enfants (hors scoutisme) et d’adolescents d’être pris en charge dans 24 500 séjours avec hébergement ; 1,7 millions de places sont ouvertes dans 31 000 accueils de loisirs sans hébergement (données 2019 -2020 INJEP-MEDES).
 
@@ -4706,7 +4576,6 @@ Le traité d’Aix-la-Chapelle du 22 janvier 2019 entre la France et l’Allemag
 L’accès des jeunes à l’information, dans tous les domaines, est une condition indispensable de leur accès à cette autonomie en matière d’emploi, mais aussi de logement, de santé, de culture et de de loisirs. Trop souvent encore, les jeunes se heurtent à des difficultés liées à la grande complexité et au foisonnement des offres dans chacun de ces domaines. Le non-recours aux dispositifs dont ils pourraient bénéficier les touche particulièrement. Pour résorber ces difficultés, le MENJS a entrepris de repositionner le réseau Information Jeunesse. Fort de 1 300 points d’accueil répartis sur l’ensemble du territoire et capable de délivrer une information à la fois généraliste et précise, ce réseau constitue un outil très important à conforter. Le programme assurera le financement de ce réseau à hauteur de 6,8 M€ en 2022.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Parallèlement le MENJS a entrepris de développer un outil numérique, la « boussole des Jeunes », qui permettra aux jeunes, de manière simple, intuitive et précise de trouver le service le plus proche ou l’information indispensable à la poursuite de leur parcours. Cet outil est conçu comme une plate-forme numérique au mode de fonctionnement simple et intuitif. Elle est aujourd’hui opérationnelle sur 25 territoires recouvrant au total plus de 1000 communes accueillant près d’un million de jeunes. Par ailleurs, 20 nouveaux territoires se sont engagés à déployer la Boussole à leur tour d’ici les prochains mois.
 
@@ -4752,7 +4621,6 @@ Ce programme apportait par conséquent, un soutien logistique et humain importan
 Les effectifs de l’administration centrale correspondent à la situation au 31/12/2020, mais pour les services déconcentrés, les données utilisées correspondent à la situation au 31/12/19, issue de la dernière enquête d’activité connue et retraitée du schéma d’emplois réalisé dans les services du ministère. Ces données ont été converties en crédits de Titre 2 au regard des coûts moyens par ETPT en administration centrale et en services déconcentrés issus du RAP 2020.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 143 DPT -->
 
 En 2021, le programme 124 ne consacre plus aucun moyen à cette politique suite à leur transfert au ministère de l’éducation nationale, de la jeunesse et des sports.
 
@@ -4780,7 +4648,6 @@ En éducation prioritaire, le dédoublement des classes de CP et de CE1 (moins d
 L’âge de l’instruction obligatoire est avancé à trois ans depuis la rentrée 2019, pour que les acquisitions   langagières que permet l’école maternelle contribuent à une plus grande égalité des chances. École de l’épanouissement et du langage, l’école maternelle (cycle des apprentissages premiers, cycle 1) prépare les élèves au cycle des apprentissages fondamentaux (cycle 2, CP-CE1-CE2).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Un enseignement explicite, structuré et progressif aide les élèves à surmonter leurs difficultés. Pour soutenir l’évolution des pratiques pédagogiques, des ajustements aux programmes de français, de mathématiques et d’enseignement moral et civique sont entrés en vigueur à la rentrée 2018, accompagnés, à la rentrée 2019, par des repères annuels de progression dans ces enseignements, et des attendus de fin d’année en français et en mathématiques. Tout en préservant la cohérence des cycles, est ainsi précisé ce qui doit être acquis à la fin de chaque année scolaire, du CP à la classe de 3e. Les évaluations en français et en mathématiques que les élèves de CP et de CE1 passent en début d'année scolaire, dans le cadre d'un protocole national, et le bilan intermédiaire à mi-parcours du CP, permettent aux professeurs de mettre en place les outils pédagogiques les plus adaptés aux besoins de chacun de leurs élèves. Des guides de référence sont mis à leur disposition. Par ailleurs, chaque professeur bénéficie, sur un cycle de 6 années scolaires, d’un travail approfondi en français et en mathématiques, qui allie apport didactique, pédagogique et observation pratique au sein de la classe.
 
@@ -4812,7 +4679,6 @@ En 2020-2021, l’enseignement scolaire public du premier degré a scolarisé 5 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 145 DPT -->
 
 Dans le second degré, l’ambition du ministère de l’éducation nationale, de la jeunesse et des sports est de permettre à chaque élève de développer l’ensemble de ses potentialités, d’atteindre l’excellence tout au long de son parcours de formation et d’acquérir les prérequis nécessaires à la réussite de ses études et à son insertion professionnelle. Cette ambition d’élévation générale du niveau des élèves, associée à davantage de justice sociale, se traduit dans les trois objectifs de ce programme. L’objectif 1 vise à « conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l'obtention des diplômes correspondants », l’objectif 2 à « favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire », l’objectif 3 à « promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués ».
 
@@ -4829,7 +4695,6 @@ L’accompagnement à l’orientation est renforcé dans le cadre d’heures dé
 La réforme du lycée général et technologique, entrée en vigueur à la rentrée 2019 en classes de seconde et de première, puis à la rentrée 2020 en classes de terminale, a conduit au nouvel examen du baccalauréat à la session 2021, avec quelques aménagements encore liés à la crise sanitaire. La nouvelle organisation des enseignements permet aux élèves de bénéficier d’enseignements communs, qui renforcent une culture commune, humaniste et scientifique, notamment en classe de seconde, et d’effectuer un choix de spécialités adaptées à leur projet dans l’enseignement supérieur, en affinant ce choix entre les classes de première et de terminale. Dans ces classes, des professeurs référents peuvent suivre individuellement 12 à 18 élèves dans leurs apprentissages et la construction de leur projet.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le nouveau baccalauréat général ou technologique repose désormais sur un contrôle continu (40 % de la note finale) et des épreuves terminales (60 % de la note finale) organisées en classes de première (épreuve anticipée de français) et de terminale (deux spécialités, philosophie, grand oral).
 
@@ -4868,7 +4733,6 @@ En 2020-2021, l’’enseignement scolaire public du second degré a scolarisé 
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 147 DPT -->
 
 Le programme « Enseignement privé du premier et du second degrés » (139) regroupe les moyens accordés aux établissements privés sous contrat, qui couvrent la rémunération des enseignants et les dépenses de fonctionnement des classes sous contrat ; en contrepartie, ces établissements mettent en place les structures pédagogiques et les programmes d’enseignement existant dans l’enseignement public.
 
@@ -4897,7 +4761,6 @@ La mise en œuvre du programme, placé sous la responsabilité de la directrice 
 - Les familles : versement éventuel d’une contribution (article R442-48 du code de l’éducation) pour couvrir les frais afférents à l’enseignement religieux, à l’exercice du culte et à l’équipement des bâtiments scolaires et administratifs affectés aux classes sous contrat ;
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - Les associations : en tant que propriétaires des locaux, elles en assurent la construction, les réparations et l’équipement.
 
@@ -4925,7 +4788,6 @@ La lutte contre les inégalités sociales et territoriales se traduit aussi par 
 Le programme 230 « Vie de l’élève » rend compte des actions et moyens qui contribuent, en complément des enseignements, d’une part, à « faire respecter l’école, améliorer le climat scolaire et favoriser l’apprentissage de la responsabilité et de la citoyenneté » (1er objectif de performance) et, d’autre part, à « promouvoir la santé des élèves et à améliorer leur qualité de vie » (2nd objectif du programme). La prévention de l’absentéisme et des actes de violences graves constitue un enjeu de premier ordre dans les établissements les plus concernés par ces phénomènes ; la promotion de la démocratie scolaire et de l’engagement des élèves permet en outre de renforcer la cohésion entre élèves et avec les équipes éducatives.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 149 DPT -->
 
 L’amélioration du climat scolaire dans les écoles et les établissements reste une priorité pour favoriser le bien-être des élèves et des adultes, améliorer les résultats scolaires, diminuer les problèmes de violence, de harcèlement, de discipline et de « décrochage » scolaire. Dès l’école maternelle, le respect de soi et des autres, le dialogue et la capacité à débattre, qui s’acquièrent chaque jour, en classe, dans le cadre des enseignements, permettent de comprendre et de vivre, à l’échelle de l’école, les principes et les valeurs de la République. L’exigence de respect des personnes, des lois, du règlement intérieur de l’établissement et des règles de la Charte de la laïcité à l’école est renforcée par la prévention des discriminations, en particulier à caractère sexiste, LGBTphobe ou raciste, qui sous-tend l’ensemble de la politique éducative de promotion de l’égalité des droits. Un guide sur l’idée républicaine, assorti de ressources pédagogiques, est mis à la disposition des établissements, en complément du vademecum sur la laïcité, régulièrement mis à jour.
 
@@ -4940,7 +4802,6 @@ La professionnalisation du métier d’accompagnant d’élèves en situation de
 L’augmentation importante, en termes de création d’emplois d’AESH, des moyens dédiés à l’aide humaine, individuelle ou mutualisée, et à l’accompagnement collectif dans les unités localisées pour l’insertion scolaire (ULIS), accompagne ces évolutions majeures pour soutenir l’ambition de l’école inclusive, qui scolarise plus de 400 000 élèves en situation de handicap dans l’enseignement public et privé sous contrat à la rentrée 2021.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p150-t152 pages=150 -->
 - **Titre** : P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
@@ -4974,7 +4835,6 @@ Une délégation régionale académique à la jeunesse, à l’engagement et aux
 La délégation régionale académique à la jeunesse, à l’engagement et aux sports (DRAJES) assure l'animation et la coordination des politiques publiques du sport, de la jeunesse, de la vie associative, de l’engagement civique et de l'éducation populaire, ainsi que, dans ce champ de compétence, des politiques relatives à l'égalité et à la citoyenneté et au développement de l'emploi, en liaison, si besoin, avec la direction régionale de l’économie, de l’emploi, du travail et des  solidarités (DREETS).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 151 DPT -->
 
 Elle coordonne dans ce cadre l’action des services départementaux à la jeunesse, à l’engagement et aux sports. A cet effet, elle est notamment chargée du secrétariat des instances régionales de concertation ou de pilotage dans les domaines des sports, de la jeunesse, de l'éducation populaire, de l’engagement civique et de la vie associative.
 
@@ -5019,7 +4879,6 @@ Les crédits de soutien (comprenant le titre 2 et le hors titre 2) sont représe
 L'action 11 a été créée au 1er janvier 2021.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p152-t152 pages=152 -->
 - **Titre** : P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
@@ -5065,7 +4924,6 @@ La loi du 8 mars 2018 dite loi ORE se fixe le double objectif d’améliorer la 
 - des crédits d’investissement immobilier, pédagogique et numérique pour financer des projets contribuant également à la réussite du plan étudiant.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 153 DPT -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -5096,7 +4954,6 @@ L’ensemble des opérateurs de l’État rattachés au programme 150 et les ét
 Les chiffres du tableau correspondent à l'intégralité des crédits (T2 et HT2) des actions 1 à 4 du programme 150, retenus pour le DPT jeunesse.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p154-t152 pages=154 -->
 - **Titre** : P231 VIE ÉTUDIANTE
@@ -5133,7 +4990,6 @@ Par ailleurs, le programme finance des dispositifs d’aides indirectes liées 
 Le programme est également doté de crédits destinés aux services de médecine préventive et aux services d’activités physiques et sportives dans les universités.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 155 DPT -->
 
 Dans le but d’accompagner chaque étudiant vers la réussite un plan global comprenant trois aspects : l’orientation, l’accès à l’enseignement supérieur et l’organisation du premier cycle et les conditions de vie et d’études a été présenté en octobre 2017.
 
@@ -5154,7 +5010,6 @@ En termes de qualité de vie étudiante, il faut également souligner l’import
 En réponse à l’accroissement de la précarité étudiante, renforcée par la crise sanitaire, le Gouvernement a en effet multiplié, depuis début 2020, les dispositifs de soutien financier destinés à préserver le pouvoir d’achat des étudiants en agissant sur ses principaux postes de dépenses tels que le logement (gel de l’indexation des loyers en résidence universitaire), la restauration (repas dans un restaurant universitaire à 1 € et chèques alimentaires), l’équipement numérique, l’hygiène (protections périodiques), en compensant ses pertes de revenus (aide pour perte d’emploi ou de stage, révision des revenus pris en compte dans l’examen du droit à bourse), et en accordant des aides exceptionnelles (pour l’ensemble des boursiers), ou d’urgence à certains étudiants confrontés à des difficultés financières graves (aide ponctuelle d’urgence accordée par les CROUS).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La création d'emplois étudiants supplémentaires pour des missions de tutorats et de 1600 référents étudiants dans les cités universitaires CROUS de France a contribué à lutter contre l’isolement des étudiants. Ces emplois renforcent le soutien et la solidarité par les pairs dans cette période exceptionnelle et favorisent le lien social. Les tuteurs étudiants ont différentes missions et ils peuvent contribuer à identifier les étudiants en difficultés, en risque ou en cours de décrochage, et les orienter vers les services adaptés et les personnes compétentes en cas de besoins spécifiques. Cette mesure a permis par ces emplois d’accompagner massivement tous les étudiants, tout en leur permettant de disposer d’un emploi étudiant adapté à la réussite académique.
 
@@ -5181,7 +5036,6 @@ Permettre la réussite de tous les étudiants, quelle que soit la situation éco
 Le CNOUS et les CROUS sont les principaux opérateurs de ce programme intervenant tant sur le champ des aides sociales, du logement, de la restauration que de l’action culturelle et du soutien à l’engagement étudiant.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 157 DPT -->
 
 ## PRÉCISIONS CONCERNANT LE MODE DE CALCUL ET D'ÉVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
 
@@ -5217,7 +5071,6 @@ Pour faciliter la réussite scolaire, l’enseignement agricole s’appuie sur d
 - l’organisation modulaire des formations et l’espace d’initiative pédagogique laissé aux établissements permettent de réaliser des enseignements pluridisciplinaires adaptés à leur territoire ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - des mesures d’accompagnement, de tutorat, et des stages passerelles, pour améliorer le soutien et la prise en compte du projet de l’élève sont mises en place.
 
@@ -5242,7 +5095,6 @@ L’enseignement agricole se caractérise par des taux élevés en matière d’
 - au niveau national, des conventions de coopération avec les branches professionnelles incluent un volet « insertion, orientation, attractivité des métiers ».
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 159 DPT -->
 
 L’ensemble de ces mesures est suivi par un réseau de correspondants en région et en établissements, spécifiquement chargés des questions d’insertion et d'égalité des chances.
 
@@ -5277,7 +5129,6 @@ L’enseignement supérieur long agronomique, vétérinaire et de paysage est co
 Des réformes structurantes des formations ont été conduites par le ministère chargé de l’agriculture, avec notamment la modernisation de la formation vétérinaire, adaptée aux nouveaux métiers et aux enjeux de sécurité sanitaire, de développement rural et de compétitivité européenne ainsi que la mise en place d'un recrutement post-bac dès la rentrée 2021.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par ailleurs, le règlement général du BTSA a été revu entièrement en 2020 pour autoriser une extension progressive du rythme semestriel, avancée majeure pour l’enseignement agricole. À partir de la rentrée scolaire 2022, les établissements volontaires pourront offrir une formation en quatre semestres avec la délivrance progressive de crédits européens (ECTS) et un rythme d’évaluation par capacité proche de celui des partiels de fin de semestre qui est d’usage dans l’enseignement supérieur. Des actions de communication et d’information sont conduites auprès des jeunes et des familles pour accroître la lisibilité et l’attractivité de l’offre de formation et l'information sur les différentes voies de concours.
 
@@ -5294,7 +5145,6 @@ En outre, les établissements entretiennent en permanence des liens étroits ave
 S'agissant de la vie étudiante, le dispositif de reconnaissance de l'engagement des étudiants dans la vie associative, sociale ou professionnelle prévoit que les établissements d'enseignement supérieur peuvent valider, au titre de la formation suivie par l'étudiant et sur sa demande, les compétences, connaissances et aptitudes acquises dans l'exercice d'un certain nombre d'activités (activité bénévole dans une association, professionnelle, militaire dans la réserve opérationnelle, engagement de sapeur-pompier volontaire, de service civique ou volontariat dans les armées).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 161 DPT -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -5334,7 +5184,6 @@ Le programme 192 est placé sous la responsabilité du Directeur général des e
 L’effectif d’élèves, toutes formations confondues, est de 15 883 en année scolaire 2020 – 2021 (GMT : 14 411, GENES : 1 101, ENSCI : 371).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Toutes les écoles de ce programme ont en commun la diversité de leurs activités, tant de formation que de recherche, au service du développement des entreprises, dans le cadre d’une ouverture et de partenariats internationaux sans cesse renforcés. Le monde de l’entreprise est étroitement associé aux écoles,  pour orienter l’évolution de l’enseignement et de la recherche, participer aux enseignements et développer l’accueil des élèves en apprentissage, qui concerne désormais 26 % des ingénieurs et managers diplômés du Groupe Mines-Télécom.
 
@@ -5369,7 +5218,6 @@ Sur le plan de la formation et du développement de l’innovation et de l’ent
 Le programme 102 a pour objectif de favoriser l’accès ou le retour à l’emploi des demandeurs d’emploi, en particulier ceux d’entre eux qui en sont les plus éloignés, chômeurs de longue durée, jeunes sans qualification, travailleurs handicapés, et tous ceux qui rencontrent des difficultés spécifiques d’accès ou de maintien sur le marché du travail.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 163 DPT -->
 
 La crise sanitaire et ses conséquences sur la situation économique ont particulièrement fragilisé les personnes les plus éloignées de l’emploi. Si la situation économique s’améliore désormais progressivement, la politique de l’emploi doit maintenir en 2022 ses efforts pour le retour à l’activité des personnes les plus fragilisées sur le marché du travail ainsi qu’en direction des territoires les plus en difficulté. Dans cette perspective la stratégie nationale de prévention et de lutte contre la pauvreté, ainsi que de la transformation de la politique de l’emploi des travailleurs handicapés s’avèrent d’autant plus pertinentes en cette période de sortie de crise pour lutter contre les phénomènes de décrochage et d’exclusion.
 
@@ -5390,7 +5238,6 @@ La mise en place du plan #1jeune1solution annoncé en juillet 2020 a permis de d
 Le renouvellement du cadre conventionnel de l’intervention de la plupart des acteurs du SPE, en particulier Pôle emploi, les missions locales et le réseau des Cap emploi, a permis d’inscrire cette impulsion nouvelle dans les objectifs pluriannuels de chacun de ces réseaux pour la période 2019-2022 et de leur fixer les orientations majeures en termes de politiques publiques pour cette période. Le nouveau cadre de performance 2019-2022 des missions locales a ainsi pour objectif de faciliter le dialogue entre les acteurs, en tenant compte des particularités socioéconomiques territoriales.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La convention quinquapartite entre l’État, Pôle emploi, Chéops, l’Agefiph et le Fiphfp, signée le 4 septembre 2020 et s’achevant au plus tard le 31 octobre 2023, porte les orientations, fixe les objectifs, précise les engagements et moyens associés s’agissant de l’accompagnement vers l’emploi des personnes en situation de handicap et de l’appui aux employeurs publics et privés dans leurs recrutements et dans l’insertion dans l’emploi des nouveaux salariés et agents publics. Depuis 2021, une nouvelle gouvernance a été mise en œuvre avec un pilotage des Cap emploi par les résultats, Pôle emploi étant en charge des dialogues budgétaires et de performance. Par ailleurs, dans le cadre du rapprochement des réseaux Pôle Emploi et Cap Emploi et de la construction d’une nouvelle offre de service à destination des demandeurs d’emploi en situation de handicap et à destination des employeurs, des travaux importants ont été réalisés en 2021 en vue de sécuriser le cadre juridique relatif aux systèmes d’information.
 
@@ -5405,7 +5252,6 @@ Il est également prévu en 2022 de soutenir la mobilisation du réseau des miss
 Le programme 102 continuera également, comme les années précédentes, à porter les allocations de solidarité versées par Pôle emploi. En lien avec son action en faveur des demandeurs d’emploi via le soutien dans leur recherche d’emploi, la construction de leurs projets professionnels ou encore l’acquisition de nouvelles compétences de manière à favoriser leur retour durable à l’emploi, le financement des allocations de solidarité permet d’accompagner les demandeurs d’emplois dans ces différentes démarches. Ces allocations sont notamment l’allocation de solidarité spécifique (ASS), versée aux allocataires de l'allocation d'aide au retour à l'emploi (ARE) arrivés en fin de droits et sous réserve du respect de certaines conditions (durée d'activité salariée, ressources, etc.), ainsi que le dispositif d’indemnisation des intermittents du spectacle qui comprend, en 2022, l’allocation de professionnalisation et de solidarité (APS) et l’allocation de fin de droits (AFD). L’APS est attribuée dans les mêmes conditions que l’allocation d’assurance chômage, mais avec la possibilité d’assimilation supplémentaire d’heures de formation ou de maladie dans le décompte des heures d’activité ouvrant droit à l’allocation. En 2022, une dépense exceptionnellement importante est attendue sur le dispositif de l’APS, en lien avec la fin de l’année blanche pour les intermittents. Environ 9 000 bénéficiaires sont attendus en 2022, parmi les intermittents qui ne parviendront pas à réunir les conditions d’activité pour bénéficier de l’allocation d’aide au retour à l’emploi.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 165 DPT -->
 
 ## Amélioration et territorialisation des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
 
@@ -5428,7 +5274,6 @@ En contribuant à l’accès à l’emploi des personnes les plus vulnérables, 
 Si cette stratégie de croissance a été ralentie par les périodes de confinement liées à l’épidémie de Covid-19 et les effets économiques de la crise sanitaire, des mesures ont été prises pour permettre de conserver la trajectoire de création de 100 000 parcours en insertion d’ici 2022. Il s’agit en particulier du Plan de relance pour l’inclusion, soutenu par les crédits du Fonds de développement de l’inclusion (FDI) et stimulant les investissements et le développement du secteur malgré la crise, au service du maintien et de la création d’emplois.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La loi du 14 décembre 2020 relative au renforcement de l'inclusion dans l'emploi par l'activité économique et à l'expérimentation « territoire zéro chômeur de longue durée » contribue également à mobiliser la capacité de croissance des différentes catégories de structures de l’insertion par l’activité économique. La publication des décrets d’application de la loi le 31 août 2021 a constitué une étape majeure dans la mise en œuvre du Pacte d’ambition avec l’entrée en vigueur de la réforme du parcours d’insertion par l’activité économique, le développement de la plateforme de l’inclusion, la création d’un CDI inclusion ouvert aux personnes de plus de 57 ans ou encore l’expérimentation d’un contrat « passerelle » avec l’entreprise, visant à favoriser les sorties de parcours positives des personnes en Atelier et chantier d’insertion (ACI) et en Entreprise d’insertion (EI).
 
@@ -5451,7 +5296,6 @@ Ces innovations peuvent favoriser des évolutions majeures d’une réponse acco
 En parallèle de la réforme des entreprises adaptées, les transformations de la politique d’emploi des travailleurs handicapés (obligation de l’emploi des travailleurs handicapés, offre de services aux bénéficiaires et aux entreprises, etc.) se déploient progressivement avec l’objectif de développer toutes les opportunités de mises en emploi en faveur des personnes en situation de handicap.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 167 DPT -->
 
 L’État et l’Association de gestion du fonds pour l'insertion des personnes handicapées (Agefiph) ont signé le 19 juillet 2021 une nouvelle convention d’objectifs 2021-2024 pour développer l’emploi des personnes en situation de handicap, autour de quatre axes :
 
@@ -5476,7 +5320,6 @@ En matière d’insertion des jeunes dans l’emploi, l’année 2022 s’inscri
 - dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, une obligation de formation pour les jeunes de 16 à 18 ans a été instaurée en septembre 2020. Cette mesure prévoit que tous les jeunes de cette tranche d’âge puissent se trouver soit dans un parcours de formation (scolaire ou en apprentissage), soit en emploi, en service civique, en parcours d’accompagnement ou d’insertion sociale et professionnelle. Les missions locales participent à la mise en œuvre de cette obligation de formation et assurent le contrôle de son respect par les mineurs. Un montant de 20 M€ est prévu à ce titre au sein de la dotation globalisée des missions locales. Il est également prévu en 2022, dans la continuité des exercices précédents, une augmentation de l’allocation PACEA, destinée à soutenir l’amplification des solutions d’accompagnement de tous les jeunes notamment par la levée de certains freins périphériques (mobilité, santé, etc…), en cohérence avec la stratégie nationale de prévention et de lutte contre la pauvreté. L’allocation peut en effet être versée aux jeunes s’engageant dans un PACEA, en fonction de l’appréciation au cas par cas de leurs besoins et objectifs, dans une logique d’individualisation maximale des parcours en Missions locales.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## PRÉCISIONS CONCERNANT LE MODE DE CALCUL ET D'ÉVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
 
@@ -5516,7 +5359,6 @@ Dans le cadre de la sortie de crise progressive anticipée en 2022, la priorité
 - Accompagner les territoires impactés par des mutations économiques En articulation avec les instruments de maintien en emploi, l’obligation de revitalisation des territoires permet, le cas échéant, d’accompagner les restructurations d’entreprises, de renforcer le reclassement des salariés et de recréer de l’emploi localement. Le ministère du Travail, de l’Emploi et de l’Insertion a rappelé que l’obligation législative de revitalisation des territoires restait applicable y compris dans le contexte de sortie de crise sanitaire, hors situations exceptionnelles appréciées au cas par cas. Le cadre juridique de la revitalisation est en effet suffisamment souple pour pouvoir s’adapter à la situation des entreprises les plus touchées par l’évolution de l’activité. Il permet en outre de financer un large éventail d’actions, notamment par anticipation, dans un objectif non seulement de recréation mais aussi de maintien des emplois. Les fortes attentes sur ce dispositif justifient un pilotage renforcé aux niveaux local et national, permettant un meilleur suivi à la fois quantitatif (nombre de conventions en cours, montants engagés, nombre d’emplois recréés, …) et qualitatif (typologie des actions financées).
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 169 DPT -->
 
 - Anticiper et accompagner les conséquences des mutations économiques sur l’emploi Les dispositifs d‘appui aux mutations économiques inscrits dans le programme 103 permettent d’accompagner les démarches des branches professionnelles et des entreprises pour répondre à leurs besoins en matière d’emplois/compétences, à court et à moyen termes, compte tenu notamment des enjeux liés à la transition numérique et écologique. Dans le cadre du Plan d’investissement dans les compétences (PIC), les engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux ont ainsi été renforcés depuis 2018.
 
@@ -5533,7 +5375,6 @@ Annoncé en 2017 et lancé au cours de l’année 2018, le plan d’investisseme
 Après une année 2020 marquée par les conséquences de la crise sanitaire, générant des entrées moindres en formation des demandeurs d’emploi sur le 1er semestre, partiellement rattrapé au second semestre, le PIC a maintenu un objectif ambitieux d’entrées en formation en 2021 pour entretenir l’employabilité des chômeurs au moment du retour de la croissance. Il a été renforcé sur son volet jeune, dans le cadre du Plan #1jeune1solution, avec notamment le financement de 100 000 formations qualifiantes ou pré-qualifiantes supplémentaires sur des métiers stratégiques et d’avenir à destination de jeunes pas ou peu qualifiés ou disposant déjà d’un bac mais en situation d’échec dans l’enseignement supérieur. A fin août 2021, les entrées en formation des demandeurs d’emploi sont en hausse de plus de 80% en comparaison des résultats observés à la même époque en 2020.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les objectifs pour 2022 sont en cours de finalisation avec l’ensemble des Régions. Les priorités suivantes devraient être maintenues :
 
@@ -5562,7 +5403,6 @@ La formation professionnelle par la voie de l’alternance est un outil reconnu 
 Les années 2019 et 2020 ont vu le nombre de contrats d’apprentissage conclus dans notre pays augmenter, atteignant en 2020 des niveaux record malgré les conditions économiques dégradées par la crise sanitaire. Cette performance, que l’année 2021 devrait réitérer, est le signe de l’efficacité de la réforme opérée par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, qui a renforcé l’attractivité de l’alternance en simplifiant les démarches administratives associées, tant pour l’ouverture d’un centre de formation, la création d’une nouvelle certification, que pour la conclusion d’un contrat. La loi a également permis de sécuriser le financement de la formation, par un système novateur de prise en charge de la formation par les opérateurs de compétences, selon les coûts fixés par les branches professionnelles pour chaque certification, permettant ainsi de faire de l’alternance, et en particulier de l’apprentissage, un véritable outil stratégique de formation pour leurs besoins.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 171 DPT -->
 
 La stratégie de développement de l’apprentissage s’est également appuyée sur la création d’une aide unique aux employeurs d’apprentis de moins de 250 salariés, pour des formations allant jusqu’au niveau baccalauréat, ainsi que sur la mise en œuvre, sur l’ensemble du territoire, des Prépa-apprentissage, véritables sas d’accompagnement individualisés vers l’alternance.
 
@@ -5601,7 +5441,6 @@ Pour les dispositifs qui ne sont intégralement dirigés vers le public spécifi
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p172-t328 pages=172 -->
 - **Titre** : P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
@@ -5630,7 +5469,6 @@ Les données relatives aux ETPT dédiés aux politiques en faveur de la jeunesse
 Les prévisions pour 2020 et 2021 tiennent compte des schémas d’emplois.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 173 DPT -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -5670,7 +5508,6 @@ L’action 11 du programme 304 « Prime d’activité et autres dispositifs » c
 La prime d’activité est ouverte aux jeunes actifs dès 18 ans dans les mêmes conditions que l’ensemble des bénéficiaires : aucune condition spécifique de quotité de travail ou de revenus des parents n’est applicable. Par dérogation, la prime d’activité est également ouverte aux élèves, étudiants, stagiaires et apprentis sous réserve d’avoir des revenus d’activité supérieurs à 0,78 Smic au cours des trois mois précédant la demande.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En 2016, l’ouverture aux jeunes marque un changement important par rapport au RSA activité dont l’accès en tant qu’allocataire ou conjoint était essentiellement réservé aux jeunes parents. Comme en a fait état le rapport d’évaluation de la mise en œuvre de la prime d’activité (réalisé en application de l’article 61 de la loi n°2015-994 du 17 août 2015 relative au dialogue social et à l’emploi), en 2016, l’objectif d’ouverture aux jeunes était atteint puisque 486 000 jeunes âgés de 18 à 24 ans étaient alors responsables de dossier ou conjoints de responsables de dossier. Ils représentaient 15,5% des adultes couverts par la prime d’activité;
 
@@ -5693,7 +5530,6 @@ Par ailleurs, la Stratégie nationale de prévention et de protection de l’enf
 La majorité de ces actions repose sur la mise en place de contrats locaux tripartites préfet-ARS-départements portant sur la prévention et la protection de l’enfance qui ont été signés en octobre 2020 avec les 30 premiers conseils départementaux. Cette démarche va concerner 40 nouveaux départements en 2021 puis 30 en 2022.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 175 DPT -->
 
 Des crédits d’intervention sont également mobilisés pour venir en appui aux associations nationales intervenant dans le domaine de l’enfance et de la jeunesse : aide au départ en vacances, maintien des liens entre enfants et parents lorsqu’un des parents est détenu, lutte contre la maltraitance, information sur la contraception et prévention des grossesses adolescentes, maintien du lien entre parents et enfants après la séparation du couple parental, prévention des dangers liées aux technologies d'information et de communication, etc.
 
@@ -5734,7 +5570,6 @@ Le dispositif est aujourd’hui mis en œuvre dans 13 départements, dont deux o
 Une attention particulière est portée aux jeunes les plus vulnérables accompagnés par les services de l’aide sociale à l’enfance (ASE). Cet engagement se traduit par une mobilisation renforcée de l’État en matière d’insertion professionnelle et un engagement contractualisé avec les départements pour les 18-21 ans pour empêcher que des jeunes ne se retrouvent sans solution d’accompagnement à la sortie de l’ASE.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Il s’agit d’accompagner ces jeunes vers l’autonomie en mobilisant les dispositifs relevant des conseils départementaux et en leur rendant accessible les dispositifs de droit commun. L’objectif, qui constitue une mesure socle des conventions signées avec les conseils départementaux, est de parvenir à ce que 100 % des jeunes devenus majeurs bénéficient d’une des actions du référentiel.
 
@@ -5765,7 +5600,6 @@ L’objectif visé est d’atteindre le départ en formation de 200 000 professi
 En complément, afin de favoriser l’accès des familles les plus fragiles aux modes d’accueil grâce à des solutions adaptées à leurs besoins, un appel à manifestation d’intérêt a été initié au printemps par l’État, en coopération avec la CNAF. Au total, 21 projets ont été retenus dans 15 territoires marqués par des critères de fragilité sociale (32  % de taux de pauvreté moyen) et de faiblesse de l’offre d’accueil de la petite enfance. Les projets lauréats proposent des solutions innovantes et permettront d’identifier de bonnes pratiques à des fins d’essaimage dans d’autres territoires (lieux d’accueil itinérants pour mieux couvrir des territoires isolés, des lieux d’accueil ponctuels dans des équipements publics implantés au cœur de quartiers prioritaires, démarches alliant accueil des enfants et soutien à la parentalité, accueils adaptés à des besoins immédiats dans le cadre d’un projet d’insertion, que ce soit en crèche ou en accueil individuel, actions « d’aller-vers », etc.)
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 177 DPT -->
 
 ## PARTENAIRES PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -5815,7 +5649,6 @@ Action 19 : action créée en 2019 ; les crédits contribuent au financent de me
 Le programme 137 Égalité entre les femmes et les hommes vise à impulser et coordonner les actions en faveur ≪ ≫ de l’égalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale, la promotion des droits, ainsi que la prévention et la lutte contre les violences sexistes et sexuelles. La politique de l’égalité entre les femmes et les hommes s’inscrit ainsi dans une démarche interministérielle et partenariale qui permet, sur l’ensemble des champs d’intervention du programme, de mobiliser des financements des acteurs concernés (nationaux, territoriaux et communautaires).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Pour l’année 2021, les moyens du programme ont été fortement augmentés : + 11,3 M€ par rapport à la LFI 2020, soit un budget de 41,5 M€ en CP. Cette hausse a permis un renforcement significatif des moyens attribués à :
 
@@ -5854,7 +5687,6 @@ En outre, des informations portant sur la santé sexuelle et l’éducation à l
 Agréés par le Préfet, les EVARS doivent proposer obligatoirement l’intégralité des missions fixées par le décret du 7 mars 2018 (informations sur les droits liés à la personne en matière de santé sexuelle et de sexualité, entretiens préalables à l’interruption volontaire de grossesse, éducation à la vie affective, relationnelle et sexuelle dans une approche globale, neutre et bienveillante, promotion de l’Égalité entre les filles et les garçons et entre les femmes et les hommes, etc.). La réforme de 2018 permet également de renforcer la visibilité de ces structures au nombre de 148. Cette réforme se concrétise par un rééquilibrage des crédits entre régions fondé sur des critères objectifs liés aux activités et formalise les engagements via des conventions de financement pluriannuelles avec la plupart des structures porteuses d’EICCF-EVARS agréées.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 179 DPT -->
 
 Cette péréquation est lissée sur dix ans afin que les régions puissent développer des stratégies territoriales ne mettant pas en difficulté les associations. Elle clarifie le régime des subventions attribuées au regard des besoins au niveau local et permet de renforcer le maillage EICCF-EVARS sur le territoire dans l’optique d’une amélioration pérenne du service rendu aux usagers.
 
@@ -5879,7 +5711,6 @@ En outre, le guide « Comportements sexistes et violences sexuelles » a été m
 Par ailleurs, en application de la loi du 13 avril 2016 visant à renforcer la lutte contre le système prostitutionnel et à accompagner les personnes prostituées, une information est délivrée dans les établissements du secondaire sur les réalités de la prostitution et les dangers de la marchandisation du corps. Plus globalement, les associations partenaires et subventionnées par le programme 137 mettent en œuvre des actions de prévention notamment en direction des jeunes visant à prévenir le risque prostitutionnel, tant en ce qui concerne l’entrée dans la pratique prostitutionnelle que le recours à la prostitution. Pour exemple, le Mouvement du Nid a réalisé trois vidéos sur l’enrôlement des jeunes vers la prostitution via les outils numériques et sur la pornographie, qui servent de support à ses interventions dans les établissements scolaires. De plus, en raison de l’augmentation des annonces de prostitution de la part de jeunes gens sur internet, les associations nationales, comme le Mouvement du Nid et l’Amicale du Nid développer des actions de maraudes virtuelles sur les sites de petites annonces et les réseaux sociaux.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Sur la question des unions forcées qui concerne principalement des jeunes filles, l’association Voix de femmes, seule association nationale traitant du sujet, assure l’accueil et l’écoute via une permanence téléphonique sur une ligne dédiée « SOS mariage forcé » en lien avec le numéro de référence 3919, la tenue d’une permanence d’accueil pour des entretiens physiques et l’accompagnement dans les démarches sociales et/ou administratives et enfin le soutien à la mise en œuvre d’une protection relevant du droit commun.
 
@@ -5900,7 +5731,6 @@ Par ailleurs, en 2021, un module de formation en ligne (MOOC) destiné à lutter
 Enfin, les EICCF-EVARS (Cf. supra) interviennent régulièrement dans les établissements scolaires afin d’accompagner les équipes pédagogiques dans la mise en œuvre de l’éducation à la sexualité, dans le cadre de la circulaire du 12 septembre 2018 précisant les obligations de la loi de 2001 dans ce domaine. En outre, le réseau déconcentré des droits des femmes est parfois partie prenante des comités d’éducation à la santé et à la citoyenneté où les lignes directrices des actions de ce champ sont discutées. Ces actions, mises en œuvre sur l’ensemble du territoire national, bénéficient aux résidentes et résidents des quartiers de la politique de la ville, particulièrement les jeunes scolarisés.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 181 DPT -->
 
 ## Le Grenelle de lutte contre les violences conjugales
 
@@ -5925,7 +5755,6 @@ Depuis trois ans, le SDFE a activement contribué au travail mené par les équi
 En fonction des besoins, des structures associatives œuvrant dans le champ de l’égalité sont associées aux projets visant à diffuser la culture de l’égalité, sensibiliser jeunes et encadrants et prévenir les violences faites aux jeunes filles dans le cadre du SNU.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## Actions en faveur de l’égalité professionnelle et de l’autonomie économique des femmes et des filles
 
@@ -5960,7 +5789,6 @@ Le pilotage du programme est assuré au niveau national par la direction génér
 Les déclinaisons locales du programme sont réalisées par les directrices et directeurs régionaux et leurs équipes placées auprès des secrétariats généraux aux affaires régionales (SGAR) et les déléguées et délégués départementaux aux droits des femmes et à l’égalité au sein des directions départementales interministérielles, directions départementales de la cohésion sociale et de la protection des populations (DDCSPP) ou directions départementales de la cohésion sociale (DDCS).
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 183 DPT -->
 
 Ce pilotage permet de renforcer les partenariats engagés avec tous les acteurs nationaux, territoriaux et communautaires et de favoriser la convergence des actions, ce, en lien avec les associations œuvrant dans ce champ.
 
@@ -5988,7 +5816,6 @@ La politique d’hébergement et d’accès au logement des personnes sans abri 
 - assurer une orientation efficace des personnes sans domicile et prévenir les ruptures de prise en charge, dans une logique de continuité de parcours, en s’appuyant sur les dispositifs de veille sociale (Services intégrés d’accueil et d’orientation – qui est notamment l’opérateur départemental du 115 –, équipes mobiles et accueils de jour).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -6023,7 +5850,6 @@ L’ensemble des actions du programme 177 bénéficie aux jeunes en difficulté,
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 185 DPT -->
 
 L’objectif global du programme Handicap et dépendance , piloté par la direction générale de la cohésion sociale, ≪ ≫ est de permettre aux personnes handicapées et aux personnes âgées en perte d’autonomie de choisir librement leur mode de vie en leur facilitant l’accès au droit commun et en leur offrant des dispositifs adaptes à leurs besoins évalues de façon individualisée. Cette politique répond aux principes affirmés par la loi du 11 février 2005 pour l’Egalite des droits et des chances, la participation et la citoyenneté des personnes handicapées et repose sur deux piliers répondant aux deux facteurs caractérisant le handicap :
 
@@ -6050,7 +5876,6 @@ L’action 13 assure aussi l’accompagnement de l’ensemble des actions du pro
 - des centres régionaux d’études, d’actions et d’information en faveur des personnes en situation de vulnérabilité (CREAI, crédits complétés par des crédits de la Caisse nationale de solidarité pour l'autonomie). Crées en 1964, ces structures, dont un cahier des charges, annexé à l’instruction n°DGCS/3C/CNSA/2015/138 du 24 avril 2015 relative aux financements des CREAI en 2015, a actualisé les missions et les modalités de fonctionnement, sont reconnues dans leur rôle régional d'observation sociale, d'évaluation et d'étude car ils possèdent une technicité et une connaissance fine du secteur social et médico-social. Ils sont sollicités fréquemment par l'ensemble des acteurs (Services de l'État, associations et institutions) en appui notamment à des projets de modernisation. Le financement des CREAI est assuré par les ARS depuis 2011. En 2021 un quatorzième CREAI sera créé en Guyane. Le PLF 2022 prévoit à cet effet une dotation de 50 000€ qui permettra à ce nouvel établissement de fonctionner et de réaliser ses missions dans cette région.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - d’un dispositif national d’information sur la surdité ouvert fin 2013, doté d’un site web et assurant une permanence téléphonique et par « chat », Il permet à chaque personne, aux familles d’enfants sourds, ou personnes devenues sourdes, de pouvoir disposer d’informations homogènes, neutres et actualisées sur l’ensemble du territoire (mode de communication, appareillage, interlocuteurs de proximité, etc.).
 
@@ -6084,7 +5909,6 @@ Outre les concours financiers qu’il apporte, l’État s’assure de l’effic
 Le programme 109, dont le pilotage est assuré par le directeur général de l’aménagement, du logement et de la nature (DGALN), participe à la politique interministérielle en faveur de la jeunesse à travers l’action n°01 et, dans une moindre mesure, au travers de l'action n°02.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 187 DPT -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -6117,7 +5941,6 @@ Ce dispositif bénéficie d’un développement particulier auprès des publics 
 Dans le cadre de l’action n° 02 « Information relative au logement et accompagnement des publics en difficulté », le ministère chargé du logement soutient deux associations qui œuvrent en faveur de l’insertion des jeunes par le logement. Afin de permettre aux jeunes d’accéder à un logement autonome, mais également de s’y maintenir durablement, les réseaux associatifs comme l’union nationale des comités locaux pour le logement autonome des jeunes (UNCLLAJ) et l’union nationale pour l’habitat des jeunes (UNHAJ) ont mis en œuvre des actions pour mobiliser des logements.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ces actions s’appuient sur la mobilisation de logements existants adaptés aux besoins des jeunes et intègrent une gestion locative sociale et un accompagnement social des jeunes.
 
@@ -6154,7 +5977,6 @@ Le programme 147 vise principalement, au travers des nouveaux contrats de ville 
 - à favoriser la pleine intégration des quartiers dans leur unité urbaine.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 189 DPT -->
 
 Ces contrats reposent sur trois piliers et trois axes transversaux :
 
@@ -6187,7 +6009,6 @@ En 2020, en réaction à la situation sanitaire, les Ministres de la ville et de
 Pour développer la mobilité européenne des jeunes, l’ANCT anime un appel à projets mené en partenariat avec l’agence nationale des chèques-vacances (ANCV) intitulé « Soutien à la mobilité et à la citoyenneté européenne des jeunes âgés de 16 à 25 ans résidant dans les QPV ».
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ainsi, les porteurs de projets ont la possibilité de réaliser des séjours sur toute l’année (périodes scolaires et extrascolaires) et de mener des projets collectifs ou autonomes d’une durée comprise entre 4 à 14 jours.
 
@@ -6228,7 +6049,6 @@ Le programme de réussite éducative (PRE), via des parcours éducatifs individu
 - un soutien éducatif et périscolaire ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 191 DPT -->
 
 - une ouverture culturelle, sportive et de loisirs ;
 
@@ -6267,7 +6087,6 @@ En septembre 2016, un dispositif complémentaire, le parcours d’excellence, a 
 L’instruction du 21 juillet 2020 a fusionné les cordées de la réussite et les parcours d’excellence, afin d’assurer un continuum d’accompagnement de la classe de 4eme au lycée et jusqu’à l’enseignement supérieur, avec un objectif de doublement du nombre d’élèves accompagnés à la rentrée 2020.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Pour l’année scolaire et universitaire 2020-2021, le soutien financier du programme 147 pour ces dispositifs d’accès à la réussite et aux études supérieures s’est élevé à 6 M€. 423 cordées sont déployées sur le territoire national correspondant à 80 000 bénéficiaires, dont 12 000 collégiens et 48 000 lycéens en QPV.
 
@@ -6302,7 +6121,6 @@ Les écoles de la deuxième chance (E2C) sont des structures partenariales de st
 - l’alternance, au cœur du dispositif ;
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 193 DPT -->
 
 - un accompagnement individualisé et permanent des élèves ;
 
@@ -6335,7 +6153,6 @@ La Grande École du Numérique (GEN), est constituée en Groupement d’Intérê
 L’objet de la GEN est de « répondre, sur le territoire national, aux besoins d’emploi dans le secteur du numérique et de favoriser l’insertion sociale et professionnelle des personnes éloignées de l’emploi et de la formation, en particulier des jeunes, des femmes et des publics issus des quartiers prioritaires de la politique de la ville ». Ainsi, le label « Grande École du Numérique » soutient le développement de formations au numérique intensives, accélérées et innovantes, qui accueillent tout type de publics, sans condition de diplôme.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Trois appels à projets, lancés en 2015, 2016 et 2018, et financés dans le cadre des Programmes d’Investissements d’Avenir 1 et 2, puis du Plan d’Investissement dans les Compétences, ont permis la labellisation d’environ 750 formations. Les résultats sont probants : parmi les apprenants ayant achevé une formation en 2019, on observe 74% de sorties positives trois mois après la fin de leur formation (CDI, CDD, contrat de pro / d’apprentissage, création). 45% d’entre eux avaient moins de 26 ans.
 
@@ -6375,7 +6192,6 @@ Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction 
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 195 DPT -->
 
 Les territoires d’outre-mer sont caractérisés par la jeunesse de leur population, en particulier la Guyane et à Mayotte, avec respectivement plus de 50 % et de 60 % de la population âgée de moins de 25 ans.
 
@@ -6415,7 +6231,6 @@ L’action n°2 apporte son soutien à l’amélioration des conditions de vie d
 Celles-ci sont dotées d’une enveloppe pluriannuelle de 137,4 M€ sur la durée des contrats (2019-2022 pour les CCT et 2017-2021 pour le CDEV de Nouvelle-Calédonie).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 21,2 M€ d’AE et 13,8 M€ de CP ont été consommés au titre de 2020. Les principales opérations financées concernent :
 
@@ -6457,7 +6272,6 @@ Le dispositif d’aide a évolué en 2021 suite à une réflexion initiée par l
 L’amélioration des conditions de vie passe également par le fonds d’échanges à but éducatif culturel et sportif (FEBECS). Ce fonds bénéficie à des associations (fédérations sportives, associations culturelles et socio-éducatives) et finance les déplacements de jeunes de moins de 30 ans (scolaires, sportifs et artistes) des DROM, de Saint-Pierre-et-Miquelon, de Polynésie Française, de Nouvelle-Calédonie et des îles Wallis-et-Futuna, hors de leur territoire de résidence (hexagone ou environnement régional des territoires) dans le cadre d’une compétition, de manifestations ou d’échanges éducatifs, culturels et sportifs.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 197 DPT -->
 
 Au 31 décembre 2020, le bilan de la consommation sur cette activité s’est établi à 1,1 M€ en AE et 0,9 M€ en CP, soit un recul de 45% en AE et de 56% en CP par rapport aux montants inscrits en LFI (2 M€) sur cette ligne budgétaire. Comme toutes les actions de la continuité territoriale, le FEBECS a été directement impacté par la crise sanitaire, les confinements et la fermeture des espaces aériens.
 
@@ -6500,7 +6314,6 @@ L'action 2 « Aménagement du territoire » :  l'enveloppe affectée aux opé
 L’action 4 « Sanitaire, social, culture, jeunesse et sports » : les crédits ouverts en LFI 2021 ne permettent pas de distinguer la part attribuée à la jeunesse. Par ailleurs, les arbitrages sont toujours en cours concernant l'allocation des subventions. Dès lors la mention ND, pour non disponible a été renseignée.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L'action 8 « Fonds exceptionnel d'investissement » : la nature des investissements relevant du FEI ne pouvant être distingués en LFI, la consommation provisoire au 30 juin a été indiquée.
 
@@ -6543,7 +6356,6 @@ Ces dispositifs visent à accroître les compétences afin de faciliter l’incl
 L’accès à l’emploi des jeunes est ainsi facilité par des actions de formation qualifiantes et certifiantes non disponibles pour la plupart d’entre elles, ou saturées, dans les collectivités d’origine. Les jeunes ultramarins qui souhaitent y accéder pour améliorer leur « employabilité » doivent séjourner dans l’hexagone, dans l’Union européenne ou à l’étranger.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 199 DPT -->
 
 Conformément aux dispositions de la loi pour le développement économique des outre-mer du 27 mai 2009 (LODEOM), le passeport pour la mobilité et la formation professionnelle (PMFP) - volet formation - prend en charge les dépenses de formation (frais pédagogiques), une aide à l’installation, un complément éventuel de rémunération ainsi qu’un accompagnement à l’emploi et un suivi individualisé effectué par les agents de LADOM. Cette action qui est un vecteur important du développement économique et social des collectivités et départements d’outre-mer, porte sur une politique stratégique dans la mesure où la proportion des jeunes actifs de 15-29 ans sans diplôme est 2 fois plus élevée outre-mer que dans l’hexagone. Pour 2020, le nombre de prescriptions financées par LADOM s’est élevé à 1 364 mesures. Le montant des crédits consommés en 2020 dans le cadre de ce dispositif s’est élevé à 4,2 M€ en AE et 6,5 M€ en CP. Cette consommation exceptionnellement modeste s’explique par les restrictions en matière de déplacement suite à la pandémie de COVID 19. 23,9 M€ en AE et 18,6 M€ en CP ont été ouverts en LFI 2020.
 
@@ -6568,7 +6380,6 @@ Son financement est assuré en partie par une subvention du ministère des outre
 Enfin, parmi les dispositifs en faveur de l’inclusion professionnelle des jeunes ultramarins financés sur le P138, il convient de signaler l'action du service militaire adapté (SMA) implanté dans les départements et régions d’outre-mer, en Nouvelle-Calédonie et en Polynésie française.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le SMA est un dispositif militaire d’insertion socioprofessionnelle au profit des jeunes femmes (30%) et hommes de 18 à 25 ans éloignés de l’emploi et résidant dans les outre-mer. Sa mission prioritaire vise à développer l’employabilité de près de 6 000 jeunes volontaires par an en leur faisant acquérir des compétences professionnelles et sociales tout en leur offrant un accompagnement socio-éducatif complet, sous le régime de l’internat. Ainsi, le SMA assure la délicate adéquation entre l’accomplissement personnel des jeunes volontaires et les besoins des entreprises d’outre-mer et de l’Hexagone.
 
@@ -6599,7 +6410,6 @@ Cette action comprend également des crédits de fonctionnement (subvention pour
 Enfin, l'action n° 2 finance des dispositifs locaux de soutien à l'emploi pour des jeunes en difficulté comme les jeunes stagiaires du développement ou les chantiers de développement local en Polynésie française, en Nouvelle-Calédonie et à Wallis-et-Futuna, les Bourses des Iles et le programme MBA (Master of business Administration) de Nouvelle-Calédonie ainsi que le programme Cadres de Wallis-et-Futuna, de Nouvelle-Calédonie et de Mayotte.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 201 DPT -->
 
 <!-- tableau id=p201-t152 pages=201 -->
 - **Titre** : P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
@@ -6638,7 +6448,6 @@ La plupart des programmes thématiques intègrent des objectifs et des orientati
 L’état de santé des enfants et des jeunes est globalement satisfaisant mais il existe des inégalités sociales et/ou territoriales d’accès à la prévention et aux soins persistantes. Dans ce contexte, le ministère chargé de la santé soutient des actions d’associations nationales et autres structures ressources pour la santé de jeunes particulièrement vulnérables : jeunes migrants en situation de précarité, de prostitution, de traite des êtres humains, jeunes retenus et placés sous-main de justice, jeunes en insertion.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ces actions s’inscrivent notamment dans le cadre des conventions cadre signées en 2016 avec les ministères chargés de l’Éducation nationale et de l’Enseignement supérieur, et en 2017 avec les ministères chargés de l’Agriculture et de la Justice. Dans le cadre de cette dernière convention, le Ministère des solidarités et de la santé finance pour partie la réalisation d’une enquête visant à dresser un état des lieux exhaustif de la santé des jeunes suivis par la Protection judiciaire de la jeunesse, une première depuis 2004.
 
@@ -6671,7 +6480,6 @@ En 2020, selon le dernier baromètre de Santé publique France, le pourcentage d
 La prévalence du tabagisme quotidien reste malgré tout trop élevée. Encore 53% des lycéens déclarent avoir déjà fumé une cigarette au cours de leur vie et 17.5% fument de manière quotidienne en 2018. Une part importante des jeunes déclarent à 17 ans être exposés à la fumée de tabac, 24% à la maison et 63% devant leur établissement scolaire. Par ailleurs, malgré l’interdiction de vendre aux mineurs, les adolescents n’ont aucune difficulté à acheter leurs cigarettes chez un buraliste, 94,5% des fumeurs quotidiens le faisant régulièrement. La très grande majorité de ceux qui en ont acheté déclarent n’avoir en outre jamais eu besoin de justifier de leur âge (68,4%).
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 203 DPT -->
 
 Deux études en 2018 ont apporté des informations sur la perception des cigarettes depuis l’introduction du paquet neutre au 1er janvier 2017 :
 
@@ -6692,7 +6500,6 @@ En complémentarité avec les actions de marketing social pilotées par Santé p
 Deux dispositifs ont poursuivi leur déploiement : le programme TABADO, implanté dans les lycées professionnels, les centres de formations des apprentis, et notamment en 2020 dans les régions outre-mer ; le programme Déclic Stop Tabac d’aide à l’arrêt du tabac en milieu rural.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Il est aussi prévu d’intensifier, grâce au FLCA, les actions pour mieux prévenir et repérer la consommation du tabac pendant la grossesse et pour protéger les jeunes enfants, en soutenant et renforçant par exemple l’engagement des conseils départementaux dans le champ de la prévention des conduites addictives par le financement de projets portés par les services départementaux de Protection Maternelle et Infantile (PMI) et les services de l’Aide Sociale à l’Enfance (ASE).
 
@@ -6725,7 +6532,6 @@ La consommation d’alcool constitue la deuxième cause de mortalité prématur�
 En France, le niveau de consommation d’alcool est l’un des plus importants de l’OCDE : 11,7 litres d’alcool pur par an et par personne contre 9,1 litres en moyenne dans les pays de l’OCDE. Les chiffres de la consommation d’alcool par les plus jeunes sont préoccupants.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 205 DPT -->
 
 En 2018, 60% des collégiens ont expérimenté l’alcool et 9.3% l’ivresse, la prévalence augmentant au cours des années collèges. L’alcool reste le produit consommé le plus précocement.
 
@@ -6752,7 +6558,6 @@ Le rapport d’expertise Inserm sur la réduction des dommages associés à la c
 Le cannabis est la troisième substance psychoactive la plus consommée par les jeunes après le tabac et l’alcool. En 2018, l’expérimentation du cannabis était de 6.7% chez les collégiens. Chez les lycéens, l’expérimentation et l’usage régulier du cannabis étaient respectivement de 33.1% et 6.2%. Tous ces niveaux sont en baisse par rapport à 2014. Chez les jeunes de 17 ans, l’expérimentation (usage au moins une fois dans la vie) comme l’usage régulier (10 usages et plus dans le mois) sont en baisse en 2017 par rapport à 2014. En 2017, 39.1% des jeunes de 17 ans avaient expérimenté le cannabis vs 47.8% en 2014 et 7.2% déclaraient un usage régulier versus 9.2% en 2014.  Toutefois sur la même période, la part de l’usage problématique a progressé parmi les usagers actuels de cannabis à 17 ans, passant de 22 à 25% : on estime à 60 000 le nombre de jeunes de 17 ans en risque d’usage problématique de cannabis. Dans cette tranche d’âge, la consommation d’autres produits psychoactifs illicites reste en revanche marginale. Il s’agit le plus souvent d’expérimentations sans lendemain.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Usages d'alcool, de tabac et de cannabis chez les adolescents du secondaire en 2018. Tendances n° 132, OFDT, Juin 2019. https://www.ofdt.fr/BDD/publications/docs/eftxssz6.pdf
 
@@ -6765,7 +6570,6 @@ Face à ces phénomènes, il convient de privilégier une approche globale metta
 Toutefois, suite à une recrudescence de cas d’intoxications liées à l’usage détourné de protoxyde d’azote, dont certains à l’origine de complications neurologiques, les pouvoirs publics ont diffusé en novembre 2019 un message d’alerte et d’information aux ARS en vue de renforcer la prévention, le diagnostic et la prise en charge thérapeutique, le signalement des cas et la diffusion de messages de vigilance aux usagers, et plusieurs alertes en direction du grand public (deux communiqués de presse novembre 2019 et juillet 2020, campagnes sur les réseaux sociaux lancées en juillet 2020 et août 2020).
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 207 DPT -->
 
 Une loi a été promulguée le 1er juin 2021 tendant à prévenir les usages dangereux du protoxyde d'azote. Elle interdit la vente et l’offre gratuite de protoxyde d’azote aux mineurs y compris en ligne, la vente ou l’offre aux majeurs dans les débits de boisson et de tabac, et interdit également la vente et la distribution de tout produit destiné à faciliter l’extraction du protoxyde d’azote afin d’en obtenir des effets psychoactifs.
 
@@ -6790,7 +6594,6 @@ En complément des subventions de l’État, et en réponse directe aux effets d
 Le réseau des consultations « jeunes consommateurs » (CJC) permet d’informer et d’orienter les jeunes consommateurs de drogues licites et illicites ainsi que leurs parents ou leurs proches. Les CJC sont rattachées aux centres de soins, d’accompagnement et de prévention en addictologie - CSAPA - et sont financées sur des crédits de l’assurance-maladie. 260 structures médico-sociales du champ addictologique gèrent une activité de CJC (financement Ondam médico-social spécifique).
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’objectif de ces consultations est d’accueillir des jeunes consommateurs et/ou leur entourage. Le principe est de faire le point, d’informer et éventuellement de proposer une aide, avant que la consommation ne devienne problématique.
 
@@ -6825,7 +6628,6 @@ La crise sanitaire de la COVID 19 a montré la vulnérabilité spécifique des e
 Les études montrent que la plupart des troubles psychiques apparaissent pendant la période de l’adolescence ou au début de la vie d’adulte (<24 ans). De plus, la Haute autorité de santé (HAS) (dans Recommandations de bonne pratique « Manifestations dépressives à l’adolescence : repérage, diagnostic et prise en charge en soins de premier recours ») estime que 8 % des adolescents entre 12 et 18 ans souffriraient de dépression. Selon l’observatoire national du suicide (rapport 2017), près de 3 % des jeunes de 17 ans ont déclaré avoir déjà tenté de mettre fin à leurs jours. Autre constat inquiétant : un adolescent sur dix dit avoir pensé au moins une fois au suicide au cours des douze derniers mois. Le suicide est en effet « la deuxième cause de mortalité chez les 15-24 ans » et « représente 16  % des décès de cette tranche d’âge en 2014 ».
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 209 DPT -->
 
 Le ministère en charge de la Santé s’est engagé dans l’élaboration d’une stratégie globale de santé mentale, avec un pilotage national par un comité stratégique de la santé mentale et de la psychiatrie installé en juin 2018. Ce comité s’appuie sur les orientations du plan national de santé publique « Priorité prévention, rester en forme tout au long de sa vie » et sur la feuille de route «  santé mentale et psychiatrie » qui cible notamment des actions en direction des jeunes.
 
@@ -6848,7 +6650,6 @@ En mai 2021, 1275 jeunes étaient inclus dans le dispositif. Cette expérimentat
 La stratégie nationale de prévention du suicide a été définie dans la feuille de route santé mentale et psychiatrie de 2018 (action 6), et a fait l’objet d’une instruction aux ARS en 2020 (Instruction N° DGS/SP4/2019/190 du 10 septembre 2019 relative à la stratégie multimodale de prévention du suicide). Cette stratégie est basée sur des actions innovantes, complémentaires et reconnues efficaces et probantes par la littérature scientifique. Il s’agit du maintien du contact avec les suicidants (VigilanS), de la prévention de la contagion suicidaire, de la formation du public et des professionnels à la prévention du suicide, de l’information du public et de la création d’un numéro national de prévention du suicide.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ces actions, concertées avec l’ensemble des acteurs, visent à une réduction à moyen terme du nombre de décès par suicide, et sont centrées sur les personnes les plus à risque suicidaire, avec une attention particulière sur le public jeune.
 
@@ -6879,7 +6680,6 @@ La mise en œuvre de l'éducation à la sexualité doit permettre :
 - d'apporter aux élèves des informations objectives et des connaissances scientifiques adaptées à leur âge et leur faire acquérir des compétences dans les relations à eux-mêmes et aux autres ;
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 211 DPT -->
 
 - d'informer et/ou d'associer les parents d'élèves ;
 
@@ -6914,7 +6714,6 @@ Dans ce cadre, la promotion de la santé sexuelle est une des thématiques reten
 La lutte contre les cancers de l’enfant et de l’adolescent, priorité engagée dès le plan cancer 3 (2014-2019), constitue également un des axes importants de stratégie décennale de lutte contre le cancer. La stratégie décennale 2021-2030 est porteuse d’une ambition forte, celle de faire le choix de la prévention, levier majeur de réduction de la mortalité et de la morbidité évitables. Les programmes de dépistages organisés des cancers sont des programmes nationaux des politiques de prévention des cancers dont celui du col de l’utérus. Promouvoir la vaccination HPV ciblant les enfants de
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 11 ans est une des mesures de cette stratégie (action I.6.1). Cette stratégie prévoit aussi d’adapter les prises en charge des enfants, adolescents et jeunes adultes afin d’améliorer encore la qualité et la sécurité des soins et l’accès aux innovations, mais aussi l’accompagnement global des enfants et de leurs familles, pendant et après la maladie.
 
@@ -6945,7 +6744,6 @@ La nutrition, qui comprend l’alimentation et l’activité physique est un dé
 Diverses études montrent chez les enfants une stabilisation du surpoids (obésité incluse) à 17 % depuis la moitié des années 2000. 3,9 % des enfants sont obèses.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 213 DPT -->
 
 Cependant les inégalités demeurent très prononcées, la prévalence du surpoids et de l’obésité étant 2,5 à 4 fois plus fréquente chez les enfants d’ouvriers que de cadres. Des études récentes nous apprennent, que seuls 28 % des garçons et 18 % des filles pratiquent une activité physique conforme aux recommandations de l’OMS. Concernant la sédentarité, en moyenne entre 2006 et 2015, le temps quotidien passé devant un écran a augmenté de près de 30 min chez les enfants de 6-10 ans, d’1h15 chez les enfants de 11-14 ans et de près de 2h chez les 15-17 ans. Pour y répondre, une politique de santé en faveur des enfants et jeunes a été mise en place.
 
@@ -6972,7 +6770,6 @@ La SNSS porte une action en direction des enfants et des jeunes, il s’agit de 
 Il s’agit également de promouvoir des activités physiques et sportives auprès des enfants, des jeunes et des étudiants dans tous les temps éducatifs : à partir de la rentrée 2019, dans le cadre du Plan AISANCE AQUATIQUE « J’apprends à nager dès 4 ans », des expérimentations permettront d’amplifier et d’optimiser l’apprentissage de la natation et ce dès le plus jeune âge. A partir de 2019, des expérimentations permettront de déployer, sur quelques territoires, des « Classes confiance sport » articulant les cours le matin avec la pratique d’APS en après-midi.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Une autre action est de favoriser le développement du « savoir rouler » pour l’entrée en 6ème, dès la rentrée 2018 en s’appuyant sur les actions existantes dans le cadre de l’attestation de première éducation à la route (APER) et les actions relatives au vélo dans le sport scolaire.
 
@@ -6999,7 +6796,6 @@ Sur le volet « santé », les Agences régionales de santé sont largement mobi
 Santé publique France projette une nouvelle étude KANNARI II afin de poursuivre la surveillance de l'imprégnation des populations à la chlordécone, mais aussi à d’autres contaminants de l’environnement sur la période de 2021 à 2024. Ses autres objectifs sont la description de l’état de santé et du recours aux soins des personnes, ainsi que l’évaluation de l’impact potentiel des actions entreprises en vue de limiter voire de réduire l’exposition des personnes à la chlordécone. L’élaboration du protocole d’étude devrait être finalisée début 2021. Le déploiement de la phase de terrain est prévu après une étude pilote (en 2021). L’intérêt de l’étude est aussi de tester l’efficacité des messages relatifs aux recommandations de consommation mais surtout de croiser les données d’imprégnation avec les données de santé. Le rapport final est prévu en 2025.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 215 DPT -->
 
 L’Anses va travailler en 2020 et 2021 sur une étude en Guadeloupe et en Martinique (clorExpo) qui vise à obtenir une photographie plus précise du niveau d’exposition alimentaire de la population au chlordécone, en lien avec les dernières connaissances sur les risques d’exposition à ce contaminant chimique. Pour mieux prendre en compte les habitudes locales d’approvisionnement, de préparation et de cuisson des aliments, l'agence réalisera pendant l’été 2021 une enquête scientifique auprès des habitants. Les informations produites contribueront à permettre de limiter l’exposition de la population, sans renoncer aux produits ou aux modes de production et de distribution locaux.
 
@@ -7028,7 +6824,6 @@ Afin de sensibiliser les jeunes à la santé environnement, trois dispositifs se
 - Le Service Sanitaire des Etudiants en Santé (SSES) : le service sanitaire s’adresse à tous les étudiants en santé avec pour but de les familiariser aux enjeux de prévention en santé. Les étudiants en médecine, pharmacie, odontologie, maïeutique, masso-kinésithérapie et soins infirmiers reçoivent une formation obligatoire pour acquérir des compétences à mener des actions de prévention et de promotion de la santé. A l’issue de cette formation, les étudiants mènent, partout sur le territoire, des interventions de prévention.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le thème de la santé environnement sera intégré dans chacun de ces dispositifs grâce au concours des ministères de l’éducation nationale et de l’enseignement supérieur qui les pilotent.
 
@@ -7055,7 +6850,6 @@ En 2021, la DGS prévoit un budget de 55 000 euros pour décliner ce programme.
 Le saturnisme désigne l’intoxication par le plomb. Les études de biosurveillance itératives s’inscrivent dans une tendance à la baisse de l’imprégnation saturnine. Pour autant, la réduction des expositions au plomb doit se poursuivre. Les effets du plomb sont délétères chez les enfants (effets neurologiques, retard de développement, perte de points de quotient intellectuel) même à de faibles niveaux d’imprégnation. Les cas de saturnisme infantile font l’objet d’une déclaration obligatoire et déclenchent une procédure d’urgence visant à supprimer l’exposition au plomb de l’enfant concerné.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 217 DPT -->
 
 Suivant les recommandations du HCSP, un arrêté en date du 8 juin 2015 a abaissé de 100 à 50 microgrammes par litre la concentration en plomb dans le sang (plombémie) définissant le saturnisme chez l’enfant. Le nouveau seuil de 50 μg/L est applicable depuis le 17 juin 2015.
 
@@ -7094,7 +6888,6 @@ La stratégie décennale de lutte contre les cancers est définie suivant 4 axes
 Pour l’élaboration et la mise en œuvre des politiques de santé en faveur de la jeunesse, la direction générale de la santé travaille également en collaboration avec la Caisse nationale de solidarité pour l’autonomie (CNSA), la Caisse nationale d’assurance maladie (CNAM), la Haute autorité de santé (HAS), la direction générale de l’offre de soins (DGOS), la Direction générale de la cohésion sociale (DGCS), la Direction de la recherche, des études, de l'évaluation et des statistiques (DREES), ainsi que les ministères partenaires du programme, représentés par leurs directions d’administration centrale : éducation nationale, jeunesse, outre-mer, justice, enseignement supérieur/recherche, travail, agriculture et Intérieur.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p218-t152 pages=218 -->
 - **Titre** : P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
@@ -7122,7 +6915,6 @@ La loi n°938-219 du 30 octobre 2018, dite loi EGAlim, contient plusieurs mesure
 L’une des conditions de réussite de l’application de la loi réside dans la gouvernance locale de la politique de l’alimentation, afin d’être en capacité d’informer, d’animer et de coordonner cette action aux plus près des territoires. Les acteurs de la restauration collective participeront désormais aux comités régionaux de l’alimentation (CRALIM), dont la composition a été fixée par le décret n°2019-313 du 12 avril 2019 et qui, sous la présidence du préfet de région, permettent une mobilisation de tous les acteurs concernés par l’alimentation sur le territoire. Le développement des projets alimentaires territoriaux (PAT), permettant une approche transversale des différents enjeux de la politique de l’alimentation à un échelon local (depuis la production jusqu‘à la consommation, y compris l’éducation à l’alimentation de la jeunesse) est également un levier ciblé par le PNA.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 219 DPT -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -7159,7 +6951,6 @@ Le programme Sport contribue à la politique en faveur de la jeunesse essentiell
 Le ministère chargé des sports encourage la mise en place de plans d’actions concertées du développement du sport pour tous avec les collectivités locales et le mouvement sportif après une analyse de la demande et de l’offre sportive. L’accent est mis sur les territoires carencés et les jeunes les plus éloignés de la pratique, notamment ceux issus de milieux défavorisés au plan économique ou en situation de handicap.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Un objectif partagé par l’ensemble des acteurs du sport et contribuant à l’héritage des Jeux olympiques et paralympiques (JOP) de 2024 consiste à proposer aux jeunes une continuité d’offre éducative dans les différents temps (scolaire, périscolaire, extrascolaire) est via les dispositifs :
 
@@ -7188,7 +6979,6 @@ Ce dispositif a pour objectif d’accompagner vers un emploi d’éducateur spor
 Le partenariat avec les différentes administrations compétentes, la mobilisation des réseaux associatifs, l’implication des services de l’État chargés des politiques relatives à la jeunesse et aux sports, des CREPS, Écoles et instituts sous tutelle du ministère chargé des sports, et des conseillers techniques sportifs permettent le déploiement de ce dispositif qui a mobilisé 3,5 M€ en 2020 (dont 2,6 M€ sur le P219 et 0,9 M€ sur le P163). Au 31 décembre 2020, 1 689 jeunes sont entrés dans le dispositif sur l’année 2020 (pour un objectif initial de 1 000) répartis en 2/3 de parcours « sport » et 1/3 de parcours « animation ». A cette même date, près de 4 000 jeunes sont en cours d’accompagnement sur le territoire national. 37 % résident en QPV, 44 % en ZRR, et 18 % ont des difficultés socio-professionnelles. C’est l’articulation de SESAME avec d’autres dispositifs de droit commun (Garantie Jeunes, PEC…) qui permet ainsi de proposer aux jeunes bénéficiaires des parcours adaptés tout en respectant les budgets engagés.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 221 DPT -->
 
 En 2021, 9,5 M€ ont été affectés au dispositif SESAME (6 M€ sur le P364 relance ; 2,6 M€ sur le P219 et 0,9 M€ sur le P163), avec un objectif de 3 000 nouveaux entrants sur l’année.
 
@@ -7213,7 +7003,6 @@ Outre ces dépenses budgétaires, il convient de signaler celles du GIP Agence n
 A compter de 2020, l'Agence nationale du sport (ANS) reprend le soutien financier aux fédérations sportives, dont les fédérations sportives scolaires et universitaires, au plan national. Ce soutien a représenté en 2020 un montant de 2 287 333 €, répartis comme suit :
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les crédits de l'Agence nationale du Sport au plan territorial, attribués à des actions menées en faveur des jeunes (mineurs, collégiens et élèves du primaire) représentaient en 2020, 32,29 M€ (dont 3,36 M€ pour les seules fédérations scolaires et universitaires), soit 25,7 % de ses crédits d'intervention déconcentrés (hors Corse, Polynésie Française et Wallis et Futuna). La répartition 2020 est la suivante :
 
@@ -7246,7 +7035,6 @@ La stratégie du programme 361 s’articule autour de cinq grandes priorités :
 - promouvoir, auprès du public le plus large, la recherche culturelle ainsi que la culture scientifique et technique, en s’appuyant notamment sur l’Établissement public du palais de la Découverte et de la Cité des sciences et de l’industrie (EPPDCSI) « Universcience », opérateur référent en la matière.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 223 DPT -->
 
 Ces priorités sont mises en œuvre au plus près des publics et des territoires et en lien avec les collectivités territoriales. Ce processus de déconcentration permet ainsi l’amélioration du service rendu à l’usager et un déploiement plus efficace et plus visible des politiques culturelles.
 
@@ -7267,7 +7055,6 @@ Il s’attache également à transmettre une culture de l’égalité entre les 
 Au titre de l'action 2 « soutien à la démocratisation et à l’éducation artistique et culturelle» le ministère de la Culture met en place des actions à hauteur de 381,2 M€ en AE et 369,4 M€ en CP en 2022, permettant la participation de tous les enfants et les jeunes, dès la petite enfance, à la vie artistique et culturelle, quels que soient leurs lieux et temps de vie et leur situation. Pour ce faire, le ministère de la Culture développe notamment des dispositifs d’éveil et d’éducation artistique et culturelle dans tous les champs disciplinaires de la création, en lien avec toutes les formes de patrimoine. Il déploie également la généralisation du « Pass Culture » à tous les jeunes de 18 ans et développe, en lien étroit avec le ministère de l’Éducation nationale, de la Jeunesse et des Sports, le « Pass Ado », accessible dès la classe de quatrième.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## L’action 4 « Recherche culturelle et culture scientifique et technique » du programme 361 porte notamment les crédits d’Universcience (102,1 M€ en AE=CP en 2022).
 
@@ -7310,7 +7097,6 @@ Le souci de travailler de façon transversale sur tous les temps de la vie des e
 Depuis la signature conjointe avec le ministère des Solidarités et de la Santé du protocole en faveur de l’éveil artistique et culturel des jeunes enfants, le ministère de la Culture poursuit sa mobilisation dans la mise en œuvre de cette politique et poursuit les contractualisations entre les DRAC et les Caisses d’allocation familiales (CAF) sur le territoire.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 225 DPT -->
 
 Les DRAC contribuent également à la formation des professionnels de la petite enfance à l’éveil artistique et culturel des jeunes enfants dans le cadre de la mise en œuvre de la stratégie de lutte contre la pauvreté.
 
@@ -7344,7 +7130,6 @@ Périmètre action 2 : la totalité des crédits dédiés à l'EAC uniquement (y
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le programme 131 « Création » vise à assurer la diversité et le renouvellement de la création, ainsi que sa diffusion et son partage auprès des publics les plus larges. Il s’agit là d’un enjeu de démocratisation culturelle, car la richesse de la création et la capacité du public à y participer et à y accéder constituent l’une des clés de la cohésion de la société et, en son sein, de l’épanouissement de chaque citoyen. La politique en faveur de la jeunesse et notamment du public d’âge scolaire a été consacrée par la loi du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine (LCAP) et constitue un axe fort de l’action publique culturelle.
 
@@ -7377,7 +7162,6 @@ Action n°02- Soutien à la création, à la production et à la diffusion des a
 - les structures de création et de diffusion réparties sur l’ensemble du territoire, financées en partenariat avec les collectivités territoriales.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 227 DPT -->
 
 ## PRÉCISIONS CONCERNANT LE MODE DE CALCUL ET D'ÉVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
 
@@ -7410,7 +7194,6 @@ Concernant les jeunes publics, la socialisation passe tout d’abord par la fami
 Outre le renforcement des dispositifs d’accueil de toutes les catégories de scolaires, les établissements patrimoniaux s’intéressent de plus en plus aux familles pour lesquelles ils ont conçu une offre spécifique propre à générer de la co-éducation. La réflexion actuelle vise à la fois à renforcer et démultiplier les dispositifs, et à penser le continuum des temps de l’enfance via des dispositifs-passerelles.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le ministère de la Culture poursuit ainsi une politique active en faveur des jeunes, qui, outre la mesure de gratuité à l’égard des moins de 26 ans, s’appuie notamment sur 7 axes majeurs :
 
@@ -7431,7 +7214,6 @@ Parallèlement, la DGPA est engagée aux côtés de la DILCRA (Délégation inte
 - un encouragement au développement d’actions éducatives et culturelles, en collaboration avec l’Éducation nationale. À ce titre, les établissements publics relevant de la DGPA ont apporté leur contribution en termes d’accueil des publics scolaires, de programmes de sensibilisation des élèves aux patrimoines permettant une approche pluridisciplinaire, de création de ressources pédagogiques en ligne à forte portée nationale et de formation des enseignants. Entre autres exemples, dans le domaine des musées, l’opération d’éducation artistique et culturelle adossée à La Nuit Européenne des musées, « La classe, l’œuvre ! » (projet pédagogique construit autour de l’étude d’œuvres d’art) a favorisé la posture du « passeur de culture » de l’élève en direction de son entourage adulte. Lors de l’année scolaire 2019-2020, on recense la participation de 16 100 élèves, 362 musées et 805 classes. Toutefois, compte-tenu de la crise sanitaire, pour cette édition 2020, et la fermeture des lieux patrimoniaux, ce sont finalement 118 musées qui ont pu participer en proposant une restitution en ligne. De même, compte-tenu de la fermeture des classes, seuls 144 établissements scolaires, soit 150 classes et environ 2 250 élèves, ont pu participer. Conscients des effets bénéfiques de ce type de posture, les ministères en charge de la culture et de l’éducation ont décidé d’investir dans la mise en place d’un outil en ligne (co-construit avec Canopé, opérateur du MEN) qui facilite désormais le développement de l’opération et le partage des bonnes pratiques entre pairs. L’opération « Levez les yeux ! » initiée en 2019 par le ministère de la Culture et le ministère de l’Éducation nationale, de la Jeunesse et des Sports, invite les enseignants à amener leurs élèves hors de la classe, à la rencontre des sites patrimoniaux lors d’une journée spécifiquement dédiée aux scolaires, la veille des Journées européennes du patrimoine et des Journées nationales de l’architecture. « Levez les yeux ! » prend appui sur le dispositif « Les Enfants du patrimoine » conduit depuis plusieurs années par la Fédération nationale des Conseils d’architecture, d’urbanisme et de l’environnement (FNCAUE). Malgré le contexte sanitaire, l’opération a pu se poursuivre en 2020 et a trouvé pleinement sa place dans le thème « Patrimoine et éducation : apprendre pour la vie ! » de l’édition 2020 des Journées européennes du patrimoine avec 680 actions dans le cadre des Enfants du patrimoine) ;
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 229 DPT -->
 
 - un encouragement au développement de dispositifs de médiation à destination des familles dans les établissements patrimoniaux, on pourra citer l’initiative « Patrimoine et Insertion » avec REMPART, touchant des jeunes en missions locales. Afin d’encourager la visite des patrimoines des familles éloignées de la culture, un projet d’action culturelle d’incitation et de médiation pour la visite familiale des lieux patrimoniaux est à l’étude avec différents partenaires (CAF, Comités d’entreprise, Centres sociaux, Foyers ruraux, etc.). Un ouvrage sur la visite en famille des patrimoines et ses outils de médiations a été publié en juin 2016 à la Documentation française par la DGPA (sous la direction du département de la politique des publics). Afin d’encourager la visite en famille, un protocole interministériel d'accord pour favoriser l'éveil artistique et culturel pour les 0-3 ans est mis en œuvre depuis 2018 ainsi que la rédaction d’un rapport Une stratégie nationale pour la Santé Culturelle - promouvoir et pérenniser l’éveil culturel et artistique de l’enfant de la naissance à 3 ans dans le lien à son parent, qui permettra de donner des éléments aux établissements patrimoniaux dans cette réflexion.
 
@@ -7454,7 +7236,6 @@ Les services participant à la mise en œuvre du programme sont :
 Le périmètre retenu est le Titre 6 - dépenses d'intervention. Pour obtenir l'évaluation des crédits consacrés à la politique transversale en faveur de la jeunesse, le ratio de 33 % est appliqué aux dépenses totales constatées sur le Titre 6 : il correspond à la part de la population jeune, basé sur les dernières estimations INSEE de la population au 1er janvier 2021 (22 316 385 jeunes agés de 3 à 30 ans sur un total de 67 407 241 habitants - France).
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p230-t152 pages=230 -->
 - **Titre** : P334 LIVRE ET INDUSTRIES CULTURELLES
@@ -7493,7 +7274,6 @@ Les services participant à la mise en œuvre du programme sont :
 - les opérateurs (CNL, Bibliothèque nationale de France (BNF), Bibliothèque publique d’information (Bpi)
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 231 DPT -->
 
 ## PRÉCISIONS CONCERNANT LE MODE DE CALCUL ET D'ÉVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
 
@@ -7527,7 +7307,6 @@ La DPJJ se donne pour ambition de garantir la continuité du parcours éducatif 
 [^3]: [3] Note d’orientation du 30 septembre 2014 complétée par les notes la déclinant.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## PARTENAIRES PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -7556,7 +7335,6 @@ Au titre de la déclinaison du plan national de lutte contre la radicalisation v
 Cette mission est composée d’un réseau de 74 référents laïcité citoyenneté (RLC) présents sur l’ensemble du territoire. En mars 2017, un plan d’actions gouvernemental a été annoncé, organisant la prise en charge des mineurs de retour de zone irako-syrienne dans des conditions respectueuses du droit et compatibles avec les impératifs de sécurité nationale. Le 23 février 2018, une nouvelle instruction du premier ministre est parue concernant la prise en charge de ces mineurs. Ces textes s’articulent notamment autour de la déclinaison de la loi du 28 février 2017 relative à la sécurité publique, qui prévoyait une expérimentation de 3 ans autorisant des prises en charge conjointes par les services de l’aide sociale à l’enfance (ASE) et de la PJJ. Cette possibilité de recours à une double mesure a été définitivement pérennisée par l’article 241 de la loi du 28 décembre 2019 de finances pour 2020, publiée au JO du 29 décembre 2019 et entrée en vigueur au 30 décembre 2019. L’ensemble du dispositif est évalué par un comité interministériel de suivi copiloté par les ministères de la justice (DPJJ), des solidarités et de la santé (SG) et de l’intérieur (SG-CIPDR), qui se réunit tous les 4 mois.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 233 DPT -->
 
 Dans le champ de la santé, la DPJJ développe, depuis 2013, la démarche « PJJ promotrice de santé ». Les 5 axes de la promotion de la santé définis par l’organisation mondiale de la santé dans la charte d’Ottawa de 1986 structurent cette démarche. Il s’agit de développer un environnement positif pour la santé et le bien-être du jeune durant la mesure judiciaire et de renforcer l’accès aux droits, aux soins et à la prévention, la promotion de la santé étant un outil contribuant efficacement à la réussite des projets éducatifs et d’insertion. Depuis 2017, la DPJJ a, avec la direction générale de la santé (DGS), une convention cadre de partenariat en santé publique permettant de renforcer les liens avec les agences régionales de santé dans les territoires. La prise en compte des publics suivis par la PJJ est également intégrée dans le plan national « Priorité Prévention » publié par la DGS en 2018. Enfin, dans le champ de la prévention des addictions, le plan de mobilisation 2018-2022 de la Mission interministérielle de lutte contre les conduites addictives accorde une attention particulière aux mineurs relevant de l’aide sociale à l’enfance et de la PJJ par le renforcement de l’ « empowerment  » des jeunes et de leurs familles.
 
@@ -7586,7 +7364,6 @@ La totalité des crédits du programme 182 (titre 2 et hors titre 2) sont pris e
 Le programme 207 « Sécurité et Éducation routières » vise à lutter contre l’insécurité routière afin de réduire le nombre de personnes tuées et blessées sur les routes de France. Il retrace les actions et les moyens mis en œuvre par le ministère de l’intérieur en matière de sécurité routière (observation et analyse des causes de l’insécurité  routière, communication, actions locales et éducation routière). Le programme 207 est un outil privilégié à la disposition des pouvoirs publics pour mener à bien une politique de pédagogie à destination de tous les usagers de la route.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -7613,7 +7390,6 @@ L’alcool au volant demeure un problème pour les jeunes conducteurs, puisque 2
 En 2018, le Cerema a conduit une étude sur l’accidentalité des jeunes de 18 à 29 ans et leur mobilité sur la période 2010 – 2016. Cette étude confirme que les jeunes sont surreprésentés dans les accidents corporels de la circulation au regard des distances qu’ils parcourent. Ils représentent 40 % des victimes de 18 à 64 ans tués ou blessés sur la route, alors qu’ils ne constituent que 24 % de cette tranche de population et 24 % des km parcourus par cette même tranche. Ils conduisent deux fois plus souvent que leurs aînés sans permis, ou avec un permis non valide et sans assurance. Ils ont plus souvent que les 30 64 ans emprunté le véhicule qu’ils conduisent, et ce véhicule est moins puissant. Les passagers portent moins souvent leur ceinture de sécurité que les 30-64 ans. Il en est de même pour le port du casque, qu’ils soient conducteurs ou passagers de deux-roues motorisés. Leurs accidents interviennent principalement aux heures de pointe en semaine mais sont également surreprésentés les nuits de week-end. Par rapport aux distances parcourues, les bicyclettes, cyclomoteurs et motocyclettes sont surreprésentées dans les accidents impliquant un conducteur de 18-29 ans. Les piétons de 18-29 ans effectuent plus souvent que les 30-64 ans un trajet à vocation festive qu’ils empruntent pour la première fois.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 235 DPT -->
 
 Le programme 207 concourt à deux des objectifs de la politique transversale « jeunesse » :
 
@@ -7644,7 +7420,6 @@ a)   Le « permis à un euro par jour »
 Le « permis à un euro par jour », mis en œuvre par l’État depuis le 3 octobre 2005, permet aux jeunes de 15 à 25 ans révolus de lisser le coût de la formation au permis de conduire à raison d'un euro par jour, sur une durée maximale de
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 40 mois au moyen d'un prêt à taux zéro (selon quatre tranches de prêts existantes : 600, 800, 1 000 ou 1 200 €) délivré par un établissement de crédit ou une société de financement dont les intérêts sont pris en charge par l’État. Depuis 2016, en cas d’échec à l’épreuve pratique, le jeune peut souscrire un prêt supplémentaire de 300  € pour financer une formation complémentaire en vue de l’obtention de la même catégorie de permis. Dès lors, le montant total du prêt peut désormais atteindre 1 500 €.
 
@@ -7677,7 +7452,6 @@ Pour l’exercice 2021, le montant des crédits du programme 207 inscrit en LFI 
 Par ailleurs, certaines campagnes de communication sont financées par le programme 751 « structures et dispositifs de sécurité routière » à hauteur de 600 000 € en 2021.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 237 DPT -->
 
 <!-- tableau id=p237-t152 pages=237 -->
 - **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
@@ -7720,7 +7494,6 @@ Concernant les jeunes, la politique publique de lutte contre les drogues et les 
 - Le repérage des conduites addictives des jeunes dans toutes les situations de leur vie quotidienne : en milieu scolaire, universitaire ou professionnel, mais également dans le cadre de leurs activités de loisirs, qu’elles soient sportives ou festives ;
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - Une attention spécifique portée aux jeunes les plus vulnérables (jeunes relevant de l’aide sociale à l’enfance ou de la protection judiciaire de la jeunesse, jeunes décrocheurs, jeunes en errance) ;
 
@@ -7761,7 +7534,6 @@ Ces données sont établies à partir des bilans d'activités territoriaux dont 
 La dotation globale versée aux territoires (près de 8,5 millions d'euros) est demeurée stable sur le triennal.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 239 DPT -->
 
 <!-- tableau id=p239-t164 pages=239 -->
 - **Titre** : P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT, MÉMOIRE ET LIENS AVEC LA NATION
@@ -7802,7 +7574,6 @@ Les volontaires sont engagés dans des formations professionnelles pré-qualifia
 L’armée de terre, la marine nationale et l’armée de l’air et de l’espace contribuent à la mission du SMV, donnant ainsi une dimension interarmées à cette structure.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par ailleurs, la JDC concourt également à la montée en puissance des différentes formes d’engagement et notamment du service civique : en 2020, 45 505 jeunes (dont 3 321 outre-mer) ont manifesté un intérêt pour ce dispositif, soit 7,5% des jeunes présents (contre 6,9% en 2019 et 8% en 2018).
 
@@ -7837,7 +7608,6 @@ Les montants spécifiquement dépensés pour la jeunesse dans le cadre de l'acti
 - la subvention versée à l'ONAC-VG pour l'organisation d'actions pédagogiques (dont le concours national de la résistance et de la déportation) ;
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 241 DPT -->
 
 - les subventions versées aux établissements de l'enseignement secondaire pour l'organisation d'actions pédagogiques (CICP) ;
 
@@ -7906,12 +7676,10 @@ Les montants dédiés à la politique jeunesse en LFI 2021 sont supérieurs aux 
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le programme 212 « Soutien de la politique de la défense » regroupe les fonctions de direction et de soutien mutualisées au profit du ministère des Armées et a pour objectif de garantir le plus efficacement possible et au meilleur coût l'ensemble des fonctions indispensables au soutien de la politique de défense.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 243 DPT -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -7956,7 +7724,6 @@ Le montant de la compensation s'est élevée à 114 536 € en 2020 pour les tr
 - musée National de la Marine : le nombre d'entrée des enseignants à titre gratuit s'élève à 2 540 soit une recette de 19 610 €, pour un prix moyen du billet d'entrée à 7,5 € tout site confondu ;
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - musée de l'Air et de l'Espace : le nombre d'entrée des enseignants à titre gratuit s'élève à 1 865 soit une recette de 29 840 €, pour un prix moyen du billet d'entrée à 16 €.
 
@@ -7994,7 +7761,6 @@ La gendarmerie nationale a pour mission principale d’assurer la paix et la sé
 Les 72 Maisons de Protection des Familles (MPF), auxquelles s’ajoutent la création prévue de deux nouvelles MPF en 2021 luttent, en métropole et outre-mer, contre le basculement des mineurs dans la délinquance. Elles tentent également de prévenir la récidive. Ces unités identifient notamment les mineurs les plus vulnérables et développent des liens privilégiés avec les services de l’État concernés (éducation nationale, protection judiciaire de la jeunesse, etc.). Dans le milieu scolaire, la gendarmerie met en œuvre le dispositif SAGES (SAnctuarisation Globale de l’Espace Scolaire) en partenariat avec les élus locaux et les responsables d'établissements scolaires. Ce dispositif définit notamment une manœuvre globale de sécurisation des emprises, de leurs abords et prévient ainsi la commission d’infractions. Au sein des établissements, des actions de prévention ciblées sont conduites par les 2 300 correspondants territoriaux de prévention de la délinquance (CTP) et les MPF. Ces sensibilisations portent sur différents thèmes : le harcèlement, le racisme, l’antisémitisme, les risques liés au numérique, etc. Des interventions sur les risques liés à la toxicomanie sont également réalisées par les 204 formateurs relais antidrogues (FRAD) dont 141 servent en MPF. Malgré la période de confinement peu propice aux interventions en milieu scolaire, en 2020, les militaires de la gendarmerie nationale ont sensibilisé 309 206 jeunes en matière de prévention des violences et 127 115 adolescents aux risques liés à la toxicomanie. 6 676 élèves ont également été rencontrés dans les « points écoute gendarmerie ». Ces points constituent, au sein des établissements scolaires, des lieux d'échange privilégiés avec les gendarmes.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 245 DPT -->
 
 La gendarmerie lutte également contre la pédopornographie et toutes les formes d'atteintes aux mineurs commises via Internet. Au-delà des méthodes spécifiques d'investigations (cyber patrouilles), 72 529 élèves de CM2 ont été informés sur les dangers du web à travers le programme « Permis Internet ».
 
@@ -8023,7 +7789,6 @@ En cas d’échec, les candidats également GAV peuvent décider de se représen
 - En outre-mer, plus précisément à MAYOTTE, une classe préparatoire aux concours administratifs (CPCA) a été créée en mai 2021. Il s’agit de préparer des jeunes mahorais (18 à 26 ans) aux concours d’entrée en gendarmerie (SOG, CSTAGN). Adossée à l’expertise et aux infrastructures du régiment du service militaire adapté (RSMA) local, cette structure est encadrée par des militaires du COMGEND, actifs et réservistes.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - La gendarmerie participe aussi à l'effort national relatif au développement de l'apprentissage. Elle accueille 289 apprentis au 31/12/2020 dans les domaines de la restauration, de la maintenance, de l'informatique, des ressources humaines et des métiers de l'art.
 
@@ -8058,7 +7823,6 @@ Pour identifier les ETP en cohérence avec la politique transversale de la jeune
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 247 DPT -->
 
 La police nationale s’investit en faveur de la jeunesse et à plusieurs égards.
 
@@ -8087,7 +7851,6 @@ A la fin du 1er semestre 2021, 886 policiers-adjoints ont été recrutés et for
 Le parcours de cadet de la République, créé en 2004 par le ministère de l’intérieur en partenariat avec le ministère de l’éducation nationale, aide les jeunes à acquérir la formation initiale de policier-adjoint et à préparer le second concours spécifique de gardien de la paix, davantage axé sur la motivation et l’expérience professionnelle, et pour lequel le baccalauréat n’est pas exigé. 370 cadets ont été recrutés et formés en 2020. Pour 2021, 10 cadets ont été incorporés en février et il est prévu d’incorporer 430 cadets le 1er septembre 2021, soit 440 cadets en 2021.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### Les classes préparatoires intégrées ou CPI
 
@@ -8129,7 +7892,6 @@ Les effectifs valorisés correspondent principalement :
 La Direction des Français a l’étranger et de l’administration consulaire (DFAE – mission de l’aide à la scolarité et de l’action sociale) du ministère de l’Europe et des Affaires étrangères a, depuis 2007, la responsabilité de gérer l’enveloppe destinée à financer l’aide à la scolarité octroyée aux élèves français scolarisés à l’étranger dans les établissements scolaires du réseau de l’Agence pour l’enseignement français à l’étranger (AEFE). Cette aide repose sur l’article L452-2 du Code de l’éducation.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 249 DPT -->
 
 ## Un dispositif qui favorise l’accès des enfants français aux établissements du réseau AEFE
 
@@ -8166,7 +7928,6 @@ L’appui au volontariat constitue pour le ministère de l’Europe et des Affai
 Le MEAE ne finance pas directement les missions des volontaires mais soutient financièrement plusieurs dispositifs de volontariat. Dans le cadre du programme 209 « Solidarité à l’égard des pays en développement », les différents dispositifs d’appui du MEAE permettent aux associations de mobiliser annuellement près de 2 300 jeunes de moins de 30 ans.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En 2020, les mobilités internationales ont toutefois été fortement affectées par la pandémie de Covid-19.
 
@@ -8195,7 +7956,6 @@ Pour 2021, les crédits ont augmenté à l’aune de l’augmentation des budget
 - Le FONJEP (Fonds de coopération de la jeunesse et de l'éducation populaire) assure pour le compte du MEAE la gestion technique et administrative des dispositifs d’appui au volontariat : volontariat de solidarité internationale, programmes Jeunesse Solidarité Internationale et Ville Vie Vacances Solidarité Internationale et Initiative en faveur de la solidarité internationale.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 251 DPT -->
 
 ## PRÉCISIONS CONCERNANT LE MODE DE CALCUL ET D'ÉVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
 
@@ -8237,7 +7997,6 @@ Le programme 185 « Diplomatie culturelle et d’influence » relève de la miss
 De surcroît, le MEAE contribue également à la politique transversale de la jeunesse dans le cadre du soutien des activités de mobilité jeunesse de l’Office franco-allemand de la jeunesse (OFAJ) pour un montant total de 234 900 €.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’OFAJ est soutenu dans le cadre de deux programmes distincts d’échanges de jeunes, sur des questions de renforcement de la société civile, de sensibilisation aux questions européennes et de formation professionnelle :
 
@@ -8260,7 +8019,6 @@ En 2021, une subvention de 3,4 M€ a été allouée à cette université sur l
 Créée en 1948 par un accord culturel bilatéral, avec pour mission de faciliter les échanges universitaires entre les deux pays, la Commission franco-américaine (CFA) Fulbright finance chaque année environ 110 Français en mobilité vers les États-Unis, outre la mobilité d’environ 70 Américains vers la France. Les lauréats sont principalement des étudiants en master, des doctorants, des chercheurs ainsi que des assistants de langue, des enseignants ou encore des dirigeants d’ONG. La subvention française s’inscrit dans le cadre d’un engagement politique à l’égard de la CFA, qui est co-financée chaque année par le département d’État américain à hauteur de 1,3 million de dollars. La contribution française s’élève à 1 million de dollars (420 000 € pour le MEAE ; avec des participations du MESRI et des régions Grand-Est, Hauts de France, Nouvelle-Aquitaine). Les actions de la CFA sont par ailleurs cohérentes avec notre politique d’influence et d’attractivité, dans le cadre notamment de la Transatlantic Friendship and Mobility Initiative (TFMI), adoptée en 2014 avec pour objectif de doubler et diversifier les flux de mobilité franco-américains d’ici 2025.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 253 DPT -->
 
 ## Action 5 - Agence pour l’enseignement français à l’étranger
 
@@ -8299,7 +8057,6 @@ Les crédits du programme 185 correspondent aux actions de promotion de la langu
 - Action 5 : part de la subvention correspondant à la part des établissements en gestion directe.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p254-t152 pages=254 -->
 - **Titre** : P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
@@ -8342,7 +8099,6 @@ En exécution 2020, 2 775 647 € ont été consacrés à cette politique. En L
 SNCF
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 255 DPT -->
 
 ## PRÉCISIONS CONCERNANT LE MODE DE CALCUL ET D'ÉVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
 
@@ -8383,7 +8139,6 @@ Dans cette optique, le programme 751 a financé différentes actions : campagne
 Le montant des crédits ainsi consacrés à la protection et à la sécurité des jeunes s’élève en 2020 à 0,72  M€ pour les actions de communication. Il devrait se stabiliser à ce montant en 2021.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 

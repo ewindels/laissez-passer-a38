@@ -196,7 +196,6 @@ S’agissant de la performance, la maquette des objectifs et indicateurs a fait 
 Malgré le recours à la dette et aux débudgétisations pour limiter la dérive des dépenses, l’ouverture massive et répétée de crédits supplémentaires en LFR écarte la mission de sa trajectoire pluriannuelle et interroge sur sa soutenabilité budgétaire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### Les recommandations de la Cour
 
@@ -211,12 +210,10 @@ La recommandation de la Cour appelant à la budgétisation de la dette de l'Etat
 Recommandation n° 1 : Améliorer la qualité et la sincérité de la programmation du programme 183. Recommandation n° 2 : Procéder prioritairement à l’évaluation des dépenses fiscales dont la valeur ajoutée, au regard des objectifs poursuivis, ou la cohérence avec les autres outils de politiques de santé, n’apparaît pas manifeste : le taux de TVA réduit applicable aux prestations des établissements thermaux, l’exonération de la rémunération de permanence de soins des médecins et la déduction forfaitaire des recettes déclarées par les médecins conventionnels.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SANTÉ 9 -->
 
 Recommandation n° 3 : Proscrire tout désengagement budgétaire de l’Etat ayant une incidence sur sa fonction de pilotage des politiques de santé publiques et, en tout état de cause, compenser tout transfert de charges à l’assurance maladie.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## TABLE DES MATIÈRES
 
@@ -248,7 +245,6 @@ Recommandation n° 3 : Proscrire tout désengagement budgétaire de l’Etat aya
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SANTÉ 11 -->
 
 <!-- sommaire -->
       - 2.3.1.1 Les dépenses du programme 183 sont quasi-exclusivement des dépenses de guichet — p. 35
@@ -274,7 +270,6 @@ Recommandation n° 3 : Proscrire tout désengagement budgétaire de l’Etat aya
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -293,7 +288,6 @@ Le programme 183 « Protection maladie » (686 M€ en PLF 2015), sous la respon
 [^1]: 1 L’UO correspondante, confiée à la DAJ, dépend des deux BOP (DGOS et DGS).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SANTÉ 13 -->
 
 - le Fonds d’indemnisation des victimes de l’amiante (action 03) est chargé d’assurer la réparation des préjudices subis par les victimes de l’amiante. Outre la dotation budgétaire de l’Etat, les ressources du fond sont constituées majoritairement par la contribution de la branche AT-MP. Le PLF 2015 prévoyait une participation de l’Etat à son budget de 10 M€ (après deux années de participation nulle en 2013 et 2014, compte tenu du niveau important de réserves du fonds égal à 47 M€ fin 2012).
 
@@ -302,7 +296,6 @@ Les crédits retracés par ces deux programmes ne sont toutefois pas représenta
 L’autre caractéristique essentielle de la mission Santé réside dans le fait qu’elle ne comporte que des crédits relevant des titres 3 (dépenses de fonctionnement et subventions pour charges de service public) et 6 (dépenses d’intervention), à l’exclusion des titres 5 (dépenses d’investissement) et 2 : les crédits de rémunération des personnels concourant aux actions de la mission figurent en effet dans le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission Solidarité, insertion et égalité des chances.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ## 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -337,7 +330,6 @@ L’exécution des crédits du programme 204 a également été marquée par :
 -l’ouverture de deux fonds de concours pour un montant total de 9,6 M€ en AE / CP, le premier, d’un montant de 9 M€, correspondant à la contribution volontaire des banques SFIL et DEXIA à la sécurisation des emprunts structurés contractés par certains centres hospitaliers, et le second, d’un montant de 0,6 M€, à un legs au bénéfice du centre hospitalier de Lamballe ; - l’ouverture de 30 000 € de crédits supplémentaires par la LFR du 29 décembre 2015, prélevée sur la réserve parlementaire ;
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SANTÉ 15 -->
 
 -des transferts et reports de crédits d’un montant respectifs de 1 152 450 € et 10 000 €.
 
@@ -369,7 +361,6 @@ L’exécution 2015 présente des similitudes avec l’exécution 2014 :
 Les crédits consommés sur le programme 183 ont connu une augmentation de 1,8% entre 2014 et 2015.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### 1.2 Des transferts importants et des hypothèses de budgétisation inégalement sincères
 
@@ -405,7 +396,6 @@ L’évolution des crédits du programme 204 entre l’exécution 2014 et 2015 e
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SANTÉ 17 -->
 
 Deux des transferts n’ont pas d’impact sur le périmètre du budget général :
 
@@ -428,7 +418,6 @@ Selon les réponses du ministère aux questionnaires parlementaires, ces transfe
 [^2]: 2 Les CIDDIST étaient avant 2015 financés par la dotation générale de décentralisation des départements (DGD) et, pour deux d’entre eux, par un surcroît de fiscalité affectée. Le transfert à l’assurance maladie entraîne la baisse à due concurrence de la DGD et, pour les deux départements concernés, un prélèvement sur fiscalité, retracé dans les crédits de la mission santé.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les transferts de charges mis en œuvre au cours de l’exercice apparaissent critiquables à plusieurs égards.
 
@@ -455,7 +444,6 @@ La lettre de cadrage, adressée par le Premier ministre le 7 mai dernier, préco
 La programmation initiale du programme « Prévention, sécurité sanitaire et offre de soins », met en œuvre ces recommandations, dans la mesure où le montant de crédits demandés en PLF, égal à 516 979 758 M€, intègre :
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SANTÉ 19 -->
 
 -des montants des subventions pour charges de service public en baisse de -4,4% ; - des effectifs des opérateurs en diminution de 2,1% en 2015.
 
@@ -472,7 +460,6 @@ La qualité et la sincérité de la programmation du programme 183 apparaissent 
 [^3]: 3 Ces dépenses, qui consistent en remboursements de factures, résultent de l'application de dispositions législatives regroupées dans le Code de 1'action sociale et des familles.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Il relève aussi de forts risques d'insoutenabilité budgétaire de la programmation proposée, au regard de « de la dynamique de la dépense observée ces dernières années et des données fournies lors de la conférence technique 11 février 2015 et de la réunion préparatoire à l’avis au programme du 16 février 2015 (716,8 M€  en AE-CP) », soit « un besoin de financement supérieur de 137,96 M€ à la programmation présentée »,  et du fait que « ces prévisions ne prennent pas en compte la dette de l'Etat envers  l'ACOSS », égale à 38,4 M€ au 31/12/2014, ajoutant que « l’ensemble de ces besoins de financement ne pourraient être couverts par la levée totale de la réserve de précaution ». S’il reconnait que « ces précisions ne prennent pas en compte la réduction des dépenses d’AME de droit commun attendue » de la réforme du droit d’asile alors en discussion au Parlement, il souligne que son incidence financière reste dans tous les cas difficile à déterminer.
 
@@ -487,7 +474,6 @@ Il convient néanmoins de souligner quelques progrès par rapport aux exercices 
 - la sous-budgétisation apparaît de moindre ampleur que les exercices précédents, au regard des montants débloqués ultérieurement en LFR.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SANTÉ 21 -->
 
 <!-- tableau id=p021-t196 pages=21 -->
 - **Titre** : Tableau n° 5 : Montants de CP ouverts pour le programme 183 par les LFR (en M€)
@@ -512,7 +498,6 @@ L’opération mise en œuvre au cours de l’exercice 2015 pour apurer la dette
 [^4]: 4 Le montant des crédits programmés atteignait 12 788 000 € en AE / CP et les dernières prévisions d’exécution 20 984 291 €, soit un besoin de financement supplémentaire de 8 196 291 €. 5 L’avis du CBCM soulignait qu’il était d’ores et déjà envisagé, au stade de la programmation, une majoration de la dotation versée à l’agence, soit un besoin complémentaire de 2,23 M€ par rapport aux crédits disponibles, nécessitant un redéploiement entre OP. Par ailleurs, la dette de l’Agence atteignait près de 22 M€ au titre de l’exécution 2014.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### La dette de l’agence de santé de Wallis-et-Futuna
 
@@ -529,7 +514,6 @@ Si l’apurement de la dette accumulée par l’agence de Wallis-et-Futuna, que 
 [^6]: 6 Les crédits de fonctionnement de l’agence ont été transférés depuis le 1er janvier 2013 du programme 123 « Conditions de vie Outre-mer » au programme 204 (les crédits d’investissement restant portés par le programme 123). 7 Cour des Comptes, La santé dans les outre-mer, rapport public thématique, juin 2014
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SANTÉ 23 -->
 
 ### 1.3 Une gestion infra-annuelle des crédits que la dynamique de l’AME place sous une contrainte forte
 
@@ -550,7 +534,6 @@ Dans le cas du programme 204, le taux de 8% a été appliqué à l’ensemble de
 [^8]: 8 Cette dérogation a été accordée compte tenu des « très sérieuses difficultés financières que rencontre cet établissement » et de « la structure de son budget qui comporte environ 50% de dépenses de personnel ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t180 pages=24 -->
 - **Titre** : Tableau n° 6 :   Réserve de précaution initiale du programme 204
@@ -588,7 +571,6 @@ Source DFAS
 [^9]: 9 Etablissement dont 1'équilibre financier a été jugé plus solide.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SANTÉ 25 -->
 
 ###### Programme 183
 
@@ -630,7 +612,6 @@ M€, correspondant pour l’essentiel au montant versé par les banques SFIL et
 - une ouverture de crédits de 0,03 M€ par la loi de finances rectificative du 29 décembre 2015, au titre de la réserve parlementaire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t180 pages=26 -->
 - **Titre** : Tableau n° 9 : Mouvements de crédits du programme 204
@@ -677,7 +658,6 @@ Au sens strict, la fongibilité asymétrique ne s’applique pas à la mission S
 Néanmoins des mouvements de gestion internes et des redéploiements ont pu être opérés entre unités de budgétisation du programme 204, pour faire face à des dépenses supplémentaires telles que :
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SANTÉ 27 -->
 
 - les frais de justice et contentieux à hauteur de 957 676 € ;
 
@@ -700,7 +680,6 @@ Le taux de consommation de l’AME de droit commun est dépourvu de significatio
 [^10]: 10 Exemples donnés par la DFAS : « 600 000 € versés à l’ANSM pour contribuer d’une part au déploiement du système d’informations financier permettant la mise en œuvre du budget 2016 en mode GBCP et d’autre part au renforcement de la sécurité des systèmes d’informations ; contribution de 1,6 M€ en subvention à l’ANSES pour la mise en œuvre du réseau national « Biotox-Eaux » composé de 10 laboratoires, sous astreinte de fonctionnement, spécialisés dans la détection des agents de la menace terroriste dans l’eau ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### 1.3.3 Une exécution 2015 qui s’écarte de la trajectoire prévue dans la programmation pluriannuelle
 
@@ -724,7 +703,6 @@ Cependant, les crédits ouverts en LFR ont permis, en 2015 comme en 2014, une co
 [^11]: 11 En « format 2015 »
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SANTÉ 29 -->
 
 <!-- tableau id=p029-t180 pages=29 -->
 - **Titre** : Tableau n° 12 :  Réalisation
@@ -739,7 +717,6 @@ Cependant, les crédits ouverts en LFR ont permis, en 2015 comme en 2014, une co
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ## 2 Les grandes composantes de la dépense
 
@@ -778,7 +755,6 @@ La mission porte en 2015 les crédits affectés à neuf opérateurs, soit deux o
 [^12]: 12 Selon les schémas de déversement analytique du PAP 2015, le programme 124 contribue à hauteur de 80,4 M€ au programme 204 et 1,4 M€ au programme 183, donc à hauteur de 69,893 M€ à la mission Santé.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SANTÉ 31 -->
 
 - le GIP Addictions drogues alcool info services (ADALIS) - l’Agence nationale de la sécurité du médicament et des produits de santé (ANSM) - l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSèS) ;
 
@@ -803,7 +779,6 @@ Il est prévu, dans le cadre du PLF 2016, une importante refonte du périmètre 
 Les moyens en personnels de la mission Santé étant - comme ceux des ARS - imputés sur le programme 124, la seule gestion des emplois qui concerne la mission est, indirectement, celle des emplois des opérateurs.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### Tableau n° 14 : Evolution des emplois sous plafond des opérateurs13
 
@@ -832,7 +807,6 @@ Par ailleurs, quatre agences ont pu bénéficier d’une augmentation des effect
 [^13]: 13 Les emplois de l’ANSES relèvent du programme 206.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SANTÉ 33 -->
 
 <!-- tableau id=p033-t178 pages=33 -->
 - **Titre** : Tableau n° 15 : Évolution des emplois hors plafond des opérateurs
@@ -891,7 +865,6 @@ Le calcul de la réserve de précaution applique la répartition définie par la
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Outre la réserve de précaution, certains opérateurs ont vu le montant de leur SCSP nette diminué d’un surgel. Ce surgel a été réparti par opérateurs en fonction de leurs priorités stratégique et du niveau de leurs fonds de roulement.
 
@@ -920,7 +893,6 @@ Les actions juridiques et contentieuses (8 561 319 €) représentent près de 5
 [^14]: 14 Au titre de la mise en œuvre du réseau national « Biotox-Eaux » composé de 10 laboratoires, sous astreinte de fonctionnement, spécialisés dans la détection des agents de la menace terroriste dans l’eau 15 Au titre de sa contribution au déploiement du système d’information financier et au renforcement de la sécurité de ses systèmes d’information.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SANTÉ 35 -->
 
 ### 2.3 Des dépenses d’intervention qui constituent l’essentiel des dépenses de la mission
 
@@ -957,7 +929,6 @@ La croissance de la dépense entre l’exécution 2014 et 2015 (+18%) résulte d
 L’évolution de la dépense d’AME de droit commun résulte en premier lieu de la croissance des effectifs de bénéficiaires et de consommants, retracée dans le tableau ci-après, qui sous-tend la dynamique de la dépense tendancielle.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t192 pages=36 -->
 - **Titre** : Tableau n° 20 :  évolution du nombre de bénéficiaires et de consommants d’AME de droit commun
@@ -984,7 +955,6 @@ La programmation de l’AME de droit commun reposait également sur l’hypothè
 Les chiffres d’exécution du programme 183 ne reflètent pas la réalité de la dépense AME, contrainte chaque année par le plafond des crédits disponibles ; la sous-budgétisation de l’action AME entraîne ainsi la constitution, au terme de chaque exercice depuis 2011, d’une dette de vis-à-vis de la CNAMTS.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SANTÉ 37 -->
 
 Si la dette accumulée au titre des exercices précédents a fait l’objet d’un apurement par affectation à la CNAMTS d’une fraction de TVA, l’exécution de l’exercice 2015 a donné lieu à la reconstitution d’une dette de 12,5 M€.
 
@@ -1009,7 +979,6 @@ Les dépenses d’intervention du programme ont nettement diminué entre 2014 et
 [^16]: 16 88,5 M€ pris en charge par l’assurance maladie en 2015.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t177 pages=38 -->
 - **Titre** : Tableau n° 22 : Evolution des dépenses d’intervention du programme
@@ -1059,7 +1028,6 @@ Les 26 ARS ne sont pas des opérateurs de la mission Santé17. Elles bénéficie
 [^17]: 17 Elles ne sont pas opérateurs du programme 204 mais du programme 124 qui leur verse leurs subventions pour charges de services publics.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SANTÉ 39 -->
 
 L’arrêté du 8 décembre 2015 a fixé le total versé aux ARS via le FIR au titre de la prévention à 114 296 897 €. De surcroît, 9 M€ de crédits ouverts via un fonds de concours ont été versés aux ARS au titre de l’accompagnement des établissements publics de santé dans la sécurisation de leurs prêts structurés.
 
@@ -1083,7 +1051,6 @@ Les autres subventions du programme 204 sont principalement destinées à un ré
 [^18]: 18 Environ 150 associations.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le programme 204 subventionne également quelques quasi-opérateurs : l’ONIAM (5,2 M€), et l’ASIP (1,8 M€), quelques établissement hospitaliers (pour leurs activités de recherche)...
 
@@ -1098,7 +1065,6 @@ S’agissant de l’évaluation de leur efficience et de leur efficacité prévu
 [^19]: 19 Voir tableau ci-après.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SANTÉ 41 -->
 
 <!-- tableau id=p041-t198 pages=41 -->
 - **Titre** : Tableau n° 25 :  Evolution des dépenses fiscales de la mission Santé
@@ -1126,7 +1092,6 @@ S’agissant de l’évaluation de leur efficience et de leur efficacité prévu
 L’évaluation des dépenses fiscales demeure une nécessité. L’effort pourrait porter prioritairement sur les dépenses fiscales dont la justification n’apparaît pas manifeste (taux de TVA réduit pour les prestations de soins des établissements thermaux), qui relèvent de politiques publiques dont la rationalisation apparaît nécessaire ou dont l’adéquation des résultats aux objectifs reste à démontrer (déduction forfaitaire des recettes déclarées par les médecins conventionnels, exonération de la rémunération de la permanence des soins des médecins).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ## 3 Régularité, soutenabilité et performance budgétaires
 
@@ -1155,7 +1120,6 @@ La règle de l’unité qui exige que le budget de l’Etat soit retracé dans u
 La qualité et la sincérité de la budgétisation initiale du programme 183 apparaissent limitées. La programmation de la dépense d’AME de droit commun semble avoir été établie sur la base de mesures d’économies insuffisamment chiffrées.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SANTÉ 43 -->
 
 Comme souligné précédemment, la sous-budgétisation du programme est néanmoins moins marquée que les exercices précédents, au regard de l’évolution des montants de crédits supplémentaires autorisés par la LFR.
 
@@ -1178,7 +1142,6 @@ L’hypothèse de dépense tendancielle, prévue à 760 M€, soit une augmentat
 [^20]: 20 Montant de 700 M€ prévu dans le PLF 2016, diminué de 4 M€ en exécution à la suite de l’adoption d’un amendement diminuant la dotation globale du programme de 5,5 M€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - si l’on formule l’hypothèse que les économies résultant de la baisse du coefficient et de la fin de charge des médicaments à faible SMR atteindront près de 10 M € (soit le montant prévu pour les premières et un montant identique à celui de 2014 pour les secondes), les effets attendus de la réforme du droit d’asile, qui ne font non plus l’objet d’aucun chiffrage, devraient avoisiner 54 M€. Or, la réalisation d’économies à ce titre apparaît tout aussi incertaine qu’en 2015, comme l’a souligné le rapport spécial de l’Assemblée nationale sur le PLF 2016.
 
@@ -1199,7 +1162,6 @@ Les objectifs fixés au programme 204, à la différence de ceux du programme 18
 Ces objectifs sont déclinés en indicateurs, qui souvent, concernent directement l’un des opérateurs du programme. Ces indicateurs peinent néanmoins à refléter les actions du seul responsable de programme, s’agissant de politiques publiques nécessitant une mise en œuvre partenariale par de nombreux acteurs Le nombre d’indicateurs a également été resserré (de 14 à 9), et deux nouveaux indicateurs ont été introduits ou réintroduits, l’un relatif à la prévalence du tabagisme quotidien chez les jeunes (indicateur 1.4),  l’autre au délai de traitement des signalements de risques sanitaires (indicateur 2.2).
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SANTÉ 45 -->
 
 <!-- tableau id=p045-t280 pages=45 -->
 - **Titre** : Tableau n° 26 :  Programme 204 - Objectifs, indicateurs, cibles et résultats
@@ -1223,7 +1185,6 @@ Ces objectifs sont déclinés en indicateurs, qui souvent, concernent directemen
 Les objectifs et indicateurs du programme 183 visent à mesurer l’efficacité des dispositifs et la qualité de service associée ainsi que la nature des contrôles réalisés au titre de la lutte contre la fraude. Ils n’ont pas fait l’objet de modifications substantielles pour l’exercice 2015.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t192 pages=46 -->
 - **Titre** : Tableau n° 27 : Programme 183 - Objectifs, indicateurs, cibles et résultats
@@ -1245,7 +1206,6 @@ Les objectifs et indicateurs du programme 183 visent à mesurer l’efficacité 
 Les constats établis par la NEB 2014 quant à l’utilité limitée, en termes d’efficience, de la maquette de performance restent d’actualité. Les résultats des indicateurs ne sont guère utilisés à des fins d’orientation de l’allocation des ressources, comme l’a souligné le ministère dans sa réponse aux questionnaires : « dans les faits, les liens entre « exercice de performance » et « exercice budgétaire » est assez ténu car la démarche de performance n’est pas intégrée aux négociations budgétaires. En effet, la démarche de performance a peu d’impact sur la répartition des crédits et sur le fonctionnement des administrations. Et de fait sur la répartition des crédits qui obligent des choix difficiles en matière de politique de santé ».
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SANTÉ 47 -->
 
 De même, les trois indicateurs retenus comme « les plus représentatifs de la mission »21, demeurent associés à des montants de crédits limités au regard de l’ensemble des dépenses de la mission. Les dépenses associées aux sous-actions VIH/IST/hépatites, cancer et addictions ne totalisent en 2015 que 64,6 M€22, soit près de 12% des dépenses du programme 204 et 5% de celles de la mission.
 
@@ -1262,12 +1222,10 @@ La réduction du nombre d’indicateurs a été poursuivie : cinq indicateurs (r
 [^21]: 21 Proportion de découvertes de séropositivité diagnostiquées à un stade SIDA, taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans, consommation annuelle d’alcool par habitant de plus de 15 ans. 22 Ces chiffres ne tiennent compte ni des sommes consacrées à l’alcool par ADALIS ni des autres dépenses engagées par l’INPES ou les ARS sur ces sujets.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Certaines des évolutions de la maquette de performance mises en œuvre dans le cadre des programmations 2015 et 2016 constituent un progrès : resserrement du nombre d’objectifs et d’indicateurs, mise en cohérence des indicateurs retenus dans les documents de programmation du PLF (PAP) et du PLFSS (PQE), rétablissement de l’indicateur relatif au tabagisme... Si cette maquette demeure insatisfaisante, en tant qu’elle associe à la fois des indicateurs très larges, tels que l’état de santé perçu de la population, qui ne paraissent liés que de façon très ténue à l’action des administrations et opérateurs rattachés à la mission, et des indicateurs beaucoup plus ciblés, qui peinent à rendre compte des enjeux globaux de la mission. il convient de  reconnaître, à la décharge des ministères concernés, que l’identification d’indicateurs pertinents, qui permettraient une appréhension globale des politiques menées dans le cadre de la mission, tout en reflétant les actions mises en œuvre par les responsables de programme, reste une gageure, s’agissant d’une politique dont la mise en œuvre est éclatée entre de nombreux acteurs et dont l’essentiel des moyens reste à la main de l’assurance maladie.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SANTÉ 49 -->
 
 ## 4 Les recommandations de la Cour
 
@@ -1282,7 +1240,6 @@ Appréciation : L’affectation à la CNAMTS d’une fraction de TVA par la LFR 
 Réponse : A l'occasion du PLF 2016, ont été mis en cohérence les indicateurs du  PAP avec ceux prévus par le projet de loi de modernisation du système de santé mais aussi avec les indicateurs relevant des contrats d’objectifs et de performance (COP) des opérateurs et des contrats pluriannuels d’objectifs et de moyens (CPOM) des Agences régionales de santé. Ces travaux ont permis de mettre en avant les indicateurs efficients en lien également avec ceux du programme qualité et efficience du Projet de Loi de Finances de la Sécurité Sociale (PLFSS), de proposer de nouveaux indicateurs en phase avec les objectifs de la mission et de supprimer les indicateurs peu pertinents tout en maintenant les deux objectifs clairement définis à savoir : « Améliorer l’état de santé de la population et réduire les inégalités territoriales et sociales de santé » et « Prévenir et maîtriser les risques sanitaires ». Enfin, pour 2016, la maquette intègre également un indicateur « Etat de santé perçue » au niveau de la mission en lien avec la présentation stratégique de la mission, laquelle présente les enjeux pluriannuels et les grandes politiques publiques financés.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Appréciation : La maquette de performance du programme 204 n’a été que toilettée en 2015, avant de faire l’objet d’une refonte de plus grande ampleur dans le cadre du PLF 2016, qui tient compte des orientations fixées par la loi de modernisation de notre système de santé. Si la mise en cohérence des indicateurs entre PAP du PLF et PQE du PLFSS est bienvenue, l’objectif d’une « articulation plus claire et transparente des financements par crédits budgétaires et par l’assurance maladie » ne paraît qu’insuffisamment pris en compte dans la nouvelle maquette de performance. Recommandation n° 3 : Procéder à la revue des dépenses fiscales de la mission Santé afin de pouvoir évaluer leur pertinence, mais aussi proposer leur suppression, leur diminution, leur meilleur ciblage, voire leur réaffectation.
 
@@ -1291,7 +1248,6 @@ Réponse : Lors de la conférence fiscale préparatoire au PLF 2016, il est appa
 Appréciation : Les dépenses fiscales de la mission, qui représentent plus de 3 Mds € en 2015, n’ont fait l’objet d’aucune évaluation en 2015. La suppression des dispositions relatives à l'exonération de plus-values réalisées à l'occasion de la reconversion des débits de boisson, qui représentaient un montant de 2 M€ en 2015, apparaît très marginale au regard du montant total des dépenses fiscales de la mission.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION SANTÉ 51 -->
 
 ### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2015
 

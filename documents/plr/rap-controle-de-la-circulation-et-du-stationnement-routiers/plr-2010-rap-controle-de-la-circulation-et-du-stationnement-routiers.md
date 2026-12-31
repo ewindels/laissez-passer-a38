@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -95,7 +94,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Contrôle et sanction automatisés des infractions au code de la route PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -106,7 +104,6 @@ Ce compte d’affectation spéciale retrace principalement :
 - en dépenses : les coûts relatifs à la conception, à l’entretien, à la maintenance, à l’exploitation et au développement de systèmes automatiques de contrôle et sanction, y compris les frais d’impression, de personnalisation, de routage et d’expédition des lettres relatives à l’information des contrevenants sur les points dont ils disposent sur leur permis de conduire et des lettres relatives à la restitution de points y afférents, ainsi que les dépenses d’investissement au titre de la modernisation du fichier national du permis de conduire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle et sanction automatisés des infractions au code de la route Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -139,7 +136,6 @@ Ce compte d’affectation spéciale retrace principalement :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 Contrôle et sanction automatisés des infractions au code de la route PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -153,7 +149,6 @@ Ce compte d’affectation spéciale retrace principalement :
 Le montant des recettes prévu a été versé en totalité au compte « Contrôle et sanction automatisés des infractions au code de la route », soit 212,05 M€. L’intégralité de ce montant était disponible dès juillet 2010.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle et sanction automatisés des infractions au code de la route Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -177,7 +172,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 Contrôle et sanction automatisés des infractions au code de la route PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -193,7 +187,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle et sanction automatisés des infractions au code de la route Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -213,7 +206,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 751
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Programme n° 751 Radars 15 -->
 
 ### PROGRAMME 751
 
@@ -230,7 +222,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -255,7 +246,6 @@ Le déploiement depuis 2002 des dispositifs de contrôle automatisé a permis l�
 [^1]: 1 Chiffres provisoires de l’Observatoire national interministériel de la sécurité routière (ONISR).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 751 Radars 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -270,7 +260,6 @@ Le déploiement depuis 2002 des dispositifs de contrôle automatisé a permis l�
 ### INDICATEUR 1.4 Disponibilité des radars
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Radars Programme n° 751 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -313,7 +302,6 @@ Le déploiement depuis 2002 des dispositifs de contrôle automatisé a permis l�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 751 Radars 19 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -348,7 +336,6 @@ Le déploiement depuis 2002 des dispositifs de contrôle automatisé a permis l�
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Radars Programme n° 751 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -368,7 +355,6 @@ Le déploiement depuis 2002 des dispositifs de contrôle automatisé a permis l�
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 751 Radars 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -403,7 +389,6 @@ Le déploiement depuis 2002 des dispositifs de contrôle automatisé a permis l�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Radars Programme n° 751 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -427,7 +412,6 @@ Action n°02 (41,82%)
 Action n°03 (2,11%)
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 751 Radars 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -468,7 +452,6 @@ ACTION n° 02 : Centre National de Traitement
 ACTION n° 03 : Soutien au programme
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -514,7 +497,6 @@ Commentaires techniques
 Source des données : ONISR. Mode de calcul : Voir supra le sous Indicateur 1.1.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 25 -->
 
 ### INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des radars
 
@@ -557,7 +539,6 @@ Depuis le début de l’année 2002, la vitesse moyenne des véhicules de touris
 *Les valeurs de vitesse moyenne sont données par un indicateur synthétique qui tient compte d’une certaine répartition du trafic entre les différents types de réseaux tant urbains (voies d’entrée/sortie, centres-villes, traversées de petites agglomérations) que ruraux (autoroutes de liaison, de dégagement, routes nationales et départementales), de jour comme de nuit et en situation de circulation non contrainte. La répartition retenue est celle de l’année 1998, année de création de l’indicateur, afin de préserver la comparabilité des indices sur une longue période. Par conséquent, cet indice synthétique, dit « vitesse moyenne », ne reflète plus une moyenne « réelle » des vitesses libres pratiquées sur le réseau actuel : c’est une vitesse libre moyenne « à distribution des trafics égale », qui permet de mettre en évidence l’évolution pure de la vitesse en s’affranchissant des effets de transferts de trafic inter-réseaux.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Évolution de la vitesse moyenne des VL (indicateur synthétique tous réseaux confondus)
 
@@ -618,7 +599,6 @@ A LIAISON A Dégagement RN 2x2 voies (110 km/h) RN 2 ou 3 voies (90km/ h) Dépar
 NB : Le programme de relevé des vitesses ayant été interrompu au cours du dernier quadrimestre 2008, les valeurs se rapportant à cette période ne sont pas renseignées dans les séries chronologiques présentées ci-dessus.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 27 -->
 
 ### Indicateur 1.2 Évolution des excès de vitesse de plus 30 km/h, de plus de 40 km/h et de plus de 50 km/h.
 
@@ -663,7 +643,6 @@ Cet indicateur mesure le nombre d’avis de contravention envoyés aux contreven
 Depuis sa mise en place, cet indicateur a progressé régulièrement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Pourcentage d'avis de contravention envoyés par rapport au nombre
 
@@ -708,7 +687,6 @@ La disponibilité des radars par type de dispositifs a été la suivante :
 - pour les dispositifs de contrôle de franchissement de feux-rouges : 93 %.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -739,7 +717,6 @@ A partir de l’année 2009, le programme « Radars » comporte trois actions au
 - des reventilations entre les différents titres du programme, qui consistent principalement à réduire les dépenses de titre 3 en faveur des dépenses de titre 5 (en AE : -0,64 M€ de titre 3 et +0,64 M€ de titre 5 ; en CP -0,16 M€ de titre 3 et +0,16 M€ de titre 5). Il a par conséquent été décidé, sans modifier les données comptables, de présenter la justification au premier euro du programme en fonction des données de suivi effectuées par le responsable de programme, en tenant compte de ces retraitements. Ce suivi est facilité par le fait que 99 % du programme est imputé à son niveau.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p030-t159 pages=30 -->
 - **Titre** : Le tableau suivant indique dans le détail les modifications prises en compte dans l’analyse des dépenses et la justification au premier euro.
@@ -764,7 +741,6 @@ A partir de l’année 2009, le programme « Radars » comporte trois actions au
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 31 -->
 
 <!-- tableau id=p031-t180 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -821,7 +797,6 @@ Sur ces 129 M€, 68 M€ de crédits devraient être consommés à la fin de l�
 - 1 M€ pour l’action 3. Ainsi, la prévision de crédits non consommés fin 2011 devrait atteindre 61 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -871,7 +846,6 @@ Radars mobiles : 7,92 M€ en AE et 7,65 M€ en CP Les dépenses relatives au m
 - 0,97 M€ en AE et 0,00 M€ en CP ont été consacrés à la réinstallation d’une centaine de radars mobiles dans des nouveaux véhicules, suite à la réforme des véhicules.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 33 -->
 
 Véhicules : 1,18 M€ en AE et 0,42 M€ en CP Les dépenses relatives au remplacement des véhicules de police ainsi qu’à la gestion de la flotte de véhicules se sont décomposées de la manière suivante :
 
@@ -914,7 +888,6 @@ Dispositifs de contrôle du respect des feux rouges : 7,04 M€ en AE et 8,29 M�
 NB : la modification d’imputation comptable intervenue en cours de gestion 2010 fait apparaître un coût moyen en CP plus important qu’en AE. Néanmoins, un décalage inverse apparaît sur les dépenses en titre 5.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### 2.2 Autres faits marquants de gestion
 
@@ -963,7 +936,6 @@ Lancement des nouveaux dispositifs de contrôle  : 2,41 M€ en AE et 1,25 M€ 
 - 2,31 M€ en AE et 1,15 M€ en CP ont été consacrés au lancement des nouveaux radars fixes discriminants.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 35 -->
 
 #### 3.3 Assistance à maîtrise d’ouvrage
 
@@ -1019,7 +991,6 @@ Radars fixes : 20,44 M€ en AE et 9,40 M€ en CP Ces crédits, soit 20,44 M€
 Radars fixes discriminants : 1,27 M€ en AE Ces crédits ont permis de commander 14 radars fixes discriminants.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Radars mobiles : 2,18 M€ en CP Ces crédits ont permis de payer 38 radars mobiles y compris les véhicules dédiés ayant fait l’objet d’un engagement antérieur à l’année 2010.
 
@@ -1056,7 +1027,6 @@ L’écart important entre les AE et les CP s’explique principalement par la n
 Cette présentation distingue les coûts rattachés au maintien en condition opérationnelle des dispositifs de contrôle, ceux rattachés au déploiement des nouveaux dispositifs de contrôle et ceux rattachés au pilotage global de ces deux prestations.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 37 -->
 
 Ces dépenses sont étroitement liées au programme de déploiement des dispositifs et notamment au nombre moyen de dispositifs en service (pour le maintien en condition opérationnelle) et au nombre de dispositifs qui étaient déployés en 2010. Le tableau ci-dessous détaille ces données (nombre moyen de dispositifs sur l’année, nombre de dispositifs installés dans l’année, …) par type de dispositif.
 
@@ -1115,7 +1085,6 @@ Elles se répartissent comme suit :
 [^2]: 2 Le nombre de dispositifs de contrôle pris en compte dans l’engagement des dépenses du maintien en condition opérationnel [(2 857 : tableau 1-A) est légèrement inférieur au nombre pondéré de dispositifs installés en 2010 (2 902 : tableau 1-B). En effet, le fait générateur de la prise en charge de la maintenance n’est pas la pose physique du dispositif, mais sa mise en service, ce qui explique le décalage entre les données précédentes. En ce qui concerne les paiements (2 773 dispositifs), ces derniers sont inférieurs aux engagements (2 857 dispositifs). En effet, pour les engagements, la période considérée s’étale de mars 2010 à février 2011, alors que les paiements s’échelonnent de novembre 2009 à octobre 2010 3 Pour calculer les coûts unitaires du maintien en condition opérationnelle, il convient d’ajouter les dépenses engagées sur le titre 3 et le titre 5. Par exemple, pour la maintenance préventive et curative des radars fixes, le calcul s’obtient de la manière suivante : - en T3 : 15,18 M€ ; - en T5 : 0,30 M€ ; - soit un coût total de 15,78 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p038-t131 pages=38 -->
 - **Titre** : Tableau 1-B
@@ -1179,7 +1148,6 @@ Pour le déploiement, les plus importants écarts s’expliquent par :
 [^4]: 4 Le nombre de dispositifs de contrôle pris en compte dans l’engagement des dépenses du maintien en condition opérationnel [(2 857 : tableau 1-A) est légèrement inférieur au nombre pondéré de dispositifs installés en 2010 (2 902 : tableau 2-B). En effet, le fait générateur de la prise en charge de la maintenance n’est pas la pose physique du dispositif, mais sa mise en service, ce qui explique le décalage entre les données précédentes. En ce qui concerne les paiements (2 773 dispositifs), ces derniers sont inférieurs aux engagements (2 857 dispositifs. En effet, pour les engagements, la période considérée s’étale de mars 2010 à février 2011, alors que les paiements s’échelonnent de novembre 2009 à octobre 2010 5 Pour calculer les coûts unitaires d’un dispositif de contrôle, il convient d’ajouter les dépenses engagées sur le titre 3 et le titre 5. Par exemple, pour les radars fixes, le calcul s’obtient de la manière suivante : - en T3 : 5,45 M€ ; - en T5 : 20,44 M€ ; - soit un coût total de 25,89 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 39 -->
 
 <!-- tableau id=p039-t132 pages=39 -->
 - **Titre** : Tableau 2-B
@@ -1228,7 +1196,6 @@ Ces crédits correspondent aux dépenses relatives aux dépenses indivisibles de
 [^6]: 6 Pour les feux rouges, l’unité de commande est le mois (montant fixe quel que soit le nombre de dispositifs installés). Pour les autres dispositifs, l’unité de commande est le dispositif de contrôle. 7 Pour calculer les coûts unitaires du pilotage, il convient d’ajouter les dépenses engagées sur le titre 3 et le titre 5. Par exemple, pour le pilotage des radars fixes, le calcul s’obtient de la manière suivante : - en T3 : 6,73 M€ ; - en T5 : 0,00 M€ ; - soit un coût total de 6,73 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p040-t131 pages=40 -->
 - **Titre** : Tableau 3-B
@@ -1285,7 +1252,6 @@ Ainsi, il apparaît que la consommation des crédits relatifs au maintien en con
 [^8]: 8 Pour les feux rouges, l’unité de commande est le mois (montant fixe quel que soit le nombre de dispositifs installés). Pour les autres dispositifs, l’unité de commande est le dispositif de contrôle.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 41 -->
 
 <!-- tableau id=p041-t147 pages=41 -->
 - **Titre** : ACTION n° 02 : Centre National de Traitement
@@ -1323,7 +1289,6 @@ Télécommunications : 6,91 M€ en AE et 7,30 M€ en CP Ces dépenses regroupe
 Minos (Système informatique d'application des décisions de justice) : 2,77 M€ en AE et 2,52 M€ en CP L’application Minos assure le traitement automatisé des procédures et des décisions de justice au sein des tribunaux de police et des juridictions de proximité, elle participe donc activement au traitement des contentieux issus du contrôle automatisé.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les dépenses relatives à l'exploitation de Minos se sont décomposées de la manière suivante :
 
@@ -1394,7 +1359,6 @@ Minos (Système informatique d'application des décisions de justice) : 1,16 M�
 - autres adaptations : 0,08 M€ en CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 43 -->
 
 WinOMP (Système informatique d'application de gestion des décisions de l'officier du ministère public) : 1,07 M€ en AE et 0,99 M€ en CP Les dépenses relatives au développement de WinOMP se décomposent de la manière suivante :
 
@@ -1451,7 +1415,6 @@ En 2010, le nombre d'AFM émises a été de l’ordre de 1,51 million, soit prè
 - affranchissement : 5,66 M€ en AE (1,83 million d’envois prévus à 3,09 €) et 4,67 M€ en CP (1,51 million d’envois réalisés à 3,09 €).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### 3.4 Les dépenses liées aux envois des lettres de rappel (LRA)
 
@@ -1512,7 +1475,6 @@ En 2010, il a été traité l'envoi de 1,6 million d'ACO dont 0,07 million relat
 - affranchissement : 0,78 M€ en AE (1,648 million d’envois prévus à 0,475 €) et 0,76 M€ en CP (1,6 million d'envois réalisés à 0,475 €).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 45 -->
 
 En 2010, près de 130.000 courriers ont été reçus par le CNT. La majorité de ces courriers est relative à la déclaration, à la suite de l’envoi d’un premier avis de contravention, d’un conducteur différent de celui indiqué sur le certificat d'immatriculation. Les dépenses relatives à ce traitement se sont chiffrées à 0,41 M€ en AE et 0,34 M€ en CP et se décomposent ainsi :
 
@@ -1556,7 +1518,6 @@ Ce désengagement correspond dans sa quasi-totalité à des engagements devenus 
 Comme indiqué précédemment, des imputations erronées en termes d’actions ou de titres comptables ont été retracées en 2010 ; c’est la raison pour laquelle le véritable montant des dépenses d’investissement sur l’action 2 est de 16,47 M€ en AE et 23,81 M€ en CP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### 1. Dépenses liées à l'exploitation du Centre national de traitement (CNT) de Rennes : 24,46 M€ en AE et 22,58 M€ en CP
 
@@ -1599,7 +1560,6 @@ L'exploitation du CNT prend en compte l'ensemble des dépenses relatives au bon 
 Il convient aussi d’y ajouter les dépenses nécessaires au fonctionnement du centre d’appels et à la prise en charge de l’assistance à maitrise d’ouvrage.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 47 -->
 
 Les dépenses relatives à cette exploitation se décomposent de la manière suivante :
 
@@ -1664,7 +1624,6 @@ La gestion des engagements globaux entraîne une baisse au niveau comptable, en 
 La comparaison entre le PAP 2010, après amendement, et le RAP 2010 n’est intéressante qu’au niveau des AE. En effet une partie des CP consommées en 2010 correspondent à des engagements antérieurs déjà couverts par des CP et n’ayant donc pas été intégrées dans la JPE du PAP 2010.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 En 2010, le montant prévisionnel des AE dédiées au traitement automatisé des infractions était de 79,28 M€ et se décomposait de la manière suivante :
 
@@ -1720,7 +1679,6 @@ L’augmentation des dépenses d’éditique et d’affranchissement de l’ordr
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 49 -->
 
 Comme indiqué précédemment, des erreurs d’imputations en termes d’actions ou de titres comptables ont été retracées en 2010. C’est la raison pour laquelle la véritable dépense sur le titre 3 de l’action 3 est de 3,72 M€ en AE et 5,62 M€ en CP. Ces derniers chiffres font donc l’objet de la justification au premier euro.
 
@@ -1773,7 +1731,6 @@ CP ;
 # PROGRAMME 752
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 Fichier national du permis de conduire Programme n° 752 51 -->
 
 ### PROGRAMME 752
 
@@ -1790,7 +1747,6 @@ CP ;
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1815,7 +1771,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 ### INDICATEUR 1.1 Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1850,7 +1805,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1877,7 +1831,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 55 -->
 
 <!-- tableau id=p055-t236 pages=55 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1897,7 +1850,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 (*) y.c. FDC et ADP
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1930,7 +1882,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 57 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1944,7 +1895,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Fichier national du permis de conduire Programme n° 752 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1961,7 +1911,6 @@ Le responsable du programme s’appuie, pour l’exercice de sa fonction, sur le
 ACTION n° 01 : Fichier national du permis de conduire
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 752 Fichier national du permis de conduire 59 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2008,7 +1957,6 @@ L’architecture de l’application devra répondre à l’ensemble des exigence
 FAETON s’intègrera dans une logique de simplification des démarches et d’« e-administration », en recourant à la dématérialisation par l’interconnexion des applications informatiques dans la mise en œuvre des processus administratifs, et aux télé-procédures pour les usagers.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Fichier national du permis de conduire Programme n° 752 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Pour mener à bien le projet FAETON, le ministre de l’intérieur a décidé de confier la maîtrise d’ouvrage du projet à la Mission des titres sécurisés (MTS) au sein du secrétariat général et la maîtrise d’œuvre à l’Agence nationale des titres sécurisés (ANTS), établissement public placé sous son autorité.
 
@@ -2033,7 +1981,6 @@ Le calendrier de conception et de réalisation du projet FAETON a été défini 
 Les deux premières étapes ont été franchies dans le respect du calendrier général. L’appel à la concurrence en vue de l’attribution du marché de réalisation a été lancé et les candidats ont déposé leur offre fin février 2011. Le choix du titulaire et la notification du marché s’effectueront au cours du deuxième trimestre 2011.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 61 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2054,7 +2001,6 @@ Les deux premières étapes ont été franchies dans le respect du calendrier g�
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p062-t180 pages=62 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2091,7 +2037,6 @@ Les deux premières étapes ont été franchies dans le respect du calendrier g�
 Le solde des engagements non couverts par des paiements au 31/12/2010 (5,7 M€), correspond à des AE engagées au titre du projet FAETON.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 63 -->
 
 ### JUSTIFICATION PAR ACTION
 

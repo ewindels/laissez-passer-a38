@@ -84,7 +84,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - B - Les dépenses fiscales en faveur du cinéma et de l’audiovisuel — p. 50
@@ -119,7 +118,6 @@ Si le coût des dépenses fiscales relatives à la presse et aux médias diminue
 Les produits des taxes affectées au Centre national du cinéma et de l’image animée et au CNM ont également progressé de façon significative en 2023, atteignant 824 M€ contre 754 M€ en 2022 (soit +9 %). Cette tendance devrait être accentuée par la création, en loi de finances pour 2024, d’une nouvelle contribution fiscale des plateformes de streaming, affectée au CMN et destinée à consolider ses ressources financières.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Enfin, le plan d’investissement France 2030 poursuit en 2023 son déploiement. Le caractère éclaté de sa gouvernance ne facilite cependant pas le suivi des crédits engagés et consommés, le ministère de la culture et ses opérateurs n’étant pas en charge du versement des subventions.
 
@@ -152,7 +150,6 @@ Aux 725,65 M€ de crédits budgétaires consommés en 2023, s’ajoutent 15 dé
 Le montant consommé des crédits de relance (8 M€) est quant à lui en net recul par rapport à l’exercice 2022.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Mission Médias, livre et industries culturelles
 
@@ -232,7 +229,6 @@ La construction de la programmation initiale de l’exercice 2023 ne s’est pas
 Pour le programme 334, il est à noter que 0,88 M€ en AE=CP ont été transférés au titre des mesures catégorielles depuis le titre 2 du programme 224 Soutien aux politiques du ministère de la Culture en faveur des agents de la Bibliothèque nationale de France (BnF) et du Centre national du livre (CNL). À l’inverse, 0,08 M€ en AE=CP sont transférés du programme 334 vers le programme 224 au titre de la prise en charge de deux emplois du CNL sur le titre 2 de ce programme. Ce mouvement se traduit en parallèle par le transfert de 2 ETPT vers le programme 224 (cf. chapitre I-III-B infra).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### B - Les hypothèses de budgétisation
 
@@ -257,7 +253,6 @@ Parmi les aides au pluralisme, l’aide aux publications nationales d’informat
 L’année 2023 constitue également la première année de mise en œuvre de l’aide à l’exemplaire pour les titres de presse postés ou portés créée par le décret n°2023-132 du 24 février 20231. La dotation de cette nouvelle aide a été sensiblement revalorisée en LFI 2023 (+18,5 M€) par rapport à l’exercice précédent pour anticiper la montée en charge de la réforme (cf. chapitre II-I-A infra).
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 Par ailleurs, en raison de l’extinction définitive de l’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, les 0,15 M€ en AE = CP mobilisés pour doter cette aide jusqu’en 2022 n’ont plus été intégrés à la budgétisation 2023.
 
@@ -278,7 +273,6 @@ L’enveloppe budgétaire du programme est relativement rigide compte tenu du po
 [^1]: 1 Décret n° 2023-132 du 24 février 2023 instituant une aide à l'exemplaire pour les titres de presse postés ou portés. 2 Dans le cadre de ce protocole, il a été convenu avec les coopérateurs de Presstalis que l’aide à la distribution de la presse quotidienne nationale serait portée de 18 à 27 M€ jusqu’en 2021 (puis prolongée en 2022, 2023 et 2024), par redéploiement de crédits issus du FSDP habituellement consommés par les éditeurs membres des coopératives actionnaires de Presstalis, en contrepartie de l’engagement de ces éditeurs à ne pas bénéficier du fonds pendant cette même période.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 - Les subventions pour charge de service public du CNL et du CMN ont également été rebasées à hauteur de près de 1 M€ pour chacune ; des enveloppes destinées à compenser les effets de l’inflation sur leurs budgets ont également prévues pour la Bpi (+0,24 M€) et le CNL (+0,15 M€).
 
@@ -299,7 +293,6 @@ Enfin, le calibrage des enveloppes du programme est également tributaire, en in
 Chaque année, les projets annuels de performances présentent des échéanciers de paiement au titre de la « justification au premier euro » (JPE) pour deux types de dépenses :
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 - Sur le programme 180, les dépenses d’intervention inscrites dans le cadre de dispositifs d’aide à la presse pluriannuels.
 
@@ -328,7 +321,6 @@ Il est à noter que la moitié de l’enveloppe de CP reportés de 2022 sur 2023
 [^3]: 3 Arrêté du 24 février 2023 portant report de crédits – JO du 2 mars 2023.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Sur le programme 334 – Livre et industries culturelles, 5,03 M€ en AE et 5,3 M€ en CP ont été reportés de 2022 sur 2023. Ces reports de crédits budgétaires sur 2023 ont été demandés principalement pour :
 
@@ -357,7 +349,6 @@ En ce qui concerne le programme 334, le dégel de crédits n’a été que parti
 Le solde des crédits gelés sur le programme 334 (3,03 M€ en AE et 3,83 M€ en CP) a été annulé par la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023. Les mouvements en gestion
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 ###### Graphique n° 3 : de la LFI à l’exécution (CP, en M€)
 
@@ -380,7 +371,6 @@ Pour le programme 334, le solde des mouvements en gestion se traduit par une dim
 [^4]: 4 Décret n°2023-511 du 27 juin 2023 portant transfert de crédits. 5 Loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023. 6 Décret n°2023-510 du 27 juin 2023 portant virement crédits.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - + 0,83 M€ en AE et CP, depuis le programme 224 (titre 2), destiné au financement des crédits catégoriels de la BnF et du CNL7 ;
 
@@ -414,7 +404,6 @@ Pour le programme 334 – Livre et industries culturelles, les mouvements interv
 [^7]: 7 Décret n°2023-1060 du 20 novembre 2023 portant virement crédits. 8 Idem.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 <!-- tableau id=p019-t114 pages=19 -->
 | CP | P180 | P334 | Total mission |
@@ -439,7 +428,6 @@ Pour le programme 334 – Livre et industries culturelles, les mouvements interv
 Source : Cour des comptes d’après données DGMIC
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : LFI et exécution 2019-2023 (AE, M€)
 
@@ -454,7 +442,6 @@ Source : Cour des comptes d’après données DGMIC
 Après un exercice 2022 qui se singularisait par une proportion équivalente de dépenses d’intervention et de fonctionnement sous l’effet conjugué du reflux des dépenses d’intervention déployées en réponse à la crise sanitaire, et du poids croissant des subventions de fonctionnement versées aux opérateurs, l’exercice 2023 marque le retour d’une prépondérance des dépenses d’intervention, en particulier sur le programme 180. Les dépenses d’investissement et d’opérations financières restent marginales, dans l’attente de la montée en puissance de plusieurs projets immobiliers.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 <!-- tableau id=p021-t170 pages=21 -->
 - **Titre** : Tableau n° 3 : répartition des crédits de la mission par titre
@@ -480,7 +467,6 @@ La mission Médias, livre et industries culturelles ne comporte pas de crédits 
 Le personnel des opérateurs de la mission est rémunéré soit sur des crédits de titre 3 (personnel de la BnF, du CNC, de la Cinémathèque, du CNM et une partie des personnels de la
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Bpi et du CNL), soit sur des crédits de titre 2 inscrits au programme 224 de la mission Culture (une partie des personnels de la Bpi et du CNL).
 
@@ -527,7 +513,6 @@ La LFI 2024 prévoit un plafond d’emplois de la mission à 3129 ETPT, soit une
 En 2023, la part des crédits d’intervention (titre 6) dans le total des crédits de la mission a très sensiblement augmenté, passant de 46,3 à 56,3% des crédits de paiement. Cette hausse concerne exclusivement le programme 180, dont les crédits d’interventions augmentent de près de 100 M€ en crédits de paiement sur un an, passant de 268,3 à 367,8 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 <!-- tableau id=p023-t175 pages=23 -->
 - **Titre** : Tableau n° 4 : dépenses d’intervention (CP – M€)
@@ -558,7 +543,6 @@ En 2023, les aides à la diffusion ont été consommées à hauteur de 118,1 M�
 Les aides au pluralisme ont été consommées à hauteur de 23 M€ (contre 26,9 en 2022, soit -15%). L’aide aux publications nationales d’information politique et générale à faibles ressources publicitaires (PFRP) a vu sa dotation initiale 2023 augmenter de 1,2 M€, passant de 13,155 M€ à 14,36 M€, afin de financer en base l’éligibilité du quotidien L’Opinion, tout en maintenant au niveau des années antérieurs les montants d’aide apportés aux autres principales publications bénéficiaires. Dans l’ensemble, les dotations prévues pour les aides au pluralisme ont été consommées en totalité, à l’exception de l’aide au pluralisme des titres de presse ultramarins pour laquelle un report sur 2024 est demandé à hauteur de 0,6 M€ (sur une enveloppe totale de 2 M€ pour ce dispositif).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les aides à la modernisation ont été consommées au total à hauteur de 74,7 M€ en CP, soit 23,2 M€ de plus qu’en 2022 (51,5 M€). Cet écart important résulte de l’imputation sur cette ligne budgétaire de l’aide exceptionnelle aux éditeurs de presse, consommée à hauteur de 29,95 M€. À périmètre constant, le niveau d’exécution des aides à la modernisation apparaît à l’inverse en recul sensible par rapport à 2022, à 44,7 M€ (soit -6,8 M€ par rapport au montant exécuté en 2022, et -9,6% par rapport à la dotation LFI 2023). En effet, à l’exception de l’aide à la modernisation de la distribution de la presse quotidienne nationale, consommée en intégralité à hauteur de 27,55 M€, les trois autres dispositifs d’aide à la modernisation ont été exécutés à des montants inférieurs à 2022 et à leur dotation initiale en LFI 2023 :
 
@@ -573,7 +557,6 @@ Au global, les montants arbitrés en CP pour ces dispositifs en LFI devraient da
 Enfin, les crédits d’intervention relatifs au soutien aux médias de proximité ont été dans l’ensemble exécutés conformément aux enveloppes programmées en LFI. Ainsi, la dotation du fonds de soutien à l’expression radiophonique locale (FSER) dont le niveau a été relevé de plus de 4 M€ en trois ans (2021-2023) afin de faire face à l’augmentation constante du nombre de radios éligibles, a été consommée en totalité en 2023 (34,6 M€). Le dispositif de soutien aux auteurs de podcasts et de création radiophonique, expérimenté depuis 2021 et qui avait fait l’objet d’une mesure nouvelle en 2023 (1,2 M€), a été consommé à hauteur de 0,5 M€ en CP, le solde de l’enveloppe étant sollicité en report sur 2024. À l’issue de cette troisième et dernière année d’expérimentation, un bilan sera réalisé en 2024 pour évaluer l’efficacité de cette aide. Dans l’attente des résultats de cette évaluation, le dispositif n’est pas doté en crédits dans le cadre de la LFI 2024.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 ###### 2 - Les dépenses d’intervention du P 334 – Livre et industries culturelles
 
@@ -596,7 +579,6 @@ Les dépenses de fonctionnement relevant du programme 334 – Livre et industrie
 [^9]: 9 0,28 M€ en 2019, 0,61 M€ en 2020 et 0,39 M€ en 2021, 0,51 M€ en 2022. 10 126 994 € prévus en LFI 2023, pour une exécution à hauteur de 59 550 € en AE et 12 790 € en CP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### E - Les dépenses d’investissement et d’opérations financières.
 
@@ -630,7 +612,6 @@ La Bpi avait également obtenu en LFI 2022 des crédits nécessaires à son relo
 [^11]: 11 À compter de l’exercice 2023, la SCI (cat. 53) prend la suite de la dotation en fonds propres (DFP - cat. 72) et devient le vecteur de financement de l’investissement des opérateurs par l’Etat. 12 Avenant n° 3 approuvé au CA de l’OPPIC du 10 novembre 2020. 13 16,2 M€ (État), 0,7 M€ (CNAC-GP), 2,4 M€ (Bpi) 14 A cette fin, une enveloppe supplémentaire de 3,45 M€ en AE et 2,3 M€ en CP a été ouverte en LFI 2022. 15 Fin 2022, la subvention dédiée au relogement provisoire de l’établissement, initialement imputée en investissement, a été réimputée en fonctionnement, afin de prendre en compte son objet, destiné à financer des dépenses de fonctionnement (bail de relogement, loyers, charges et taxes).
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 ###### 2 - La construction d’un centre de conservation des collections de la BnF à Amiens.
 
@@ -661,7 +642,6 @@ Au global, le financement de l’opération n’est donc pas bouclé à ce jour.
 [^16]: 16 La maîtrise d’ouvrage déléguée devait initialement être portée par la Région qui s’est finalement retirée. En contrepartie, elle s’est engagée à verser à la BnF une subvention forfaitaire de 4,1 M€, venant en sus de sa contribution initiale de 33,6 M€ à la réalisation de l’équipement. 17 Le schéma directeur immobilier prévoit la libération de 8 sites actuellement occupés par la BnF, dont 3 situés dans le 1er arrondissement de Paris.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Une enveloppe de 30 M€ d’AE a été ouverte en 2021 sur le programme 334. Une dotation de CP à hauteur de 4 M€ a été versée en 2022 et en 2023. La couverture en CP est programmée selon le rythme suivant : 4 M€ en 2024, 4 M€ en 2025, 4 M€ en 2026 et 4 M€ en 2027, et 6 M€ après 2027.
 
@@ -704,7 +684,6 @@ Une convention de mandat de maitrise d’ouvrage du 26 juillet 2023 confie à l�
 [^18]: 18 Enveloppe financée sur crédits de fonctionnement.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ###### 4 - La création d’un portail national de l’édition accessible
 
@@ -733,7 +712,6 @@ En 2023, 3,56 M€ en AE et 1,25 M€ en CP ont été versés à la BnF dont 3,0
 La mission Médias, Livre et Industries culturelles compte six opérateurs, qui peuvent être classés en trois catégories en fonction de leur mode de financement : crédits budgétaires (BnF, Bpi et CNL), taxes affectées (CNC, Cinémathèque française, cette dernière étant subventionnée par le CNC) et, depuis 2020, le CNM, financé à la fois par des taxes affectées, des crédits budgétaires et des contributions des organismes de gestion collective de la filière.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La LFI 2023 prévoyait la mobilisation de 298,3 M€, soit 10,94 M€19 supplémentaires par rapport à la LFI 2022 au bénéfice des opérateurs du programme 334 – Livre et industries culturelles financés en tout ou partie sur crédits budgétaires.
 
@@ -766,7 +744,6 @@ Enfin, la compensation de l’impact de la hausse du point d’indice intervenue
 [^19]: 19 Dont + 0,8 M€ sous l’effet d’un changement de périmètre (cf. chapitre I-I-A supra). 20 Pour mémoire, les dépenses supplémentaires de masse salariale liées à la revalorisation du point d’indice des agents titulaires à compter du 1er juillet 2022 (3,84 M€ en année pleine pour l’ensemble des opérateurs du programme 334 dont 3,49 M€ pour la seule BnF) ont été ouverts par la LFR2 de décembre 2022 et ont fait l’objet d’un report sur 2023. 21 Pour 2023, en dépit de leur caractère pérenne, les dépenses supplémentaires liées à la revalorisation du point d’indice n’avaient pas été soclées dans la LFI 2023. Pour 2024, il n’est en revanche pas prévu de compensation en pour l’impact des
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 <!-- tableau id=p031-t138 pages=31 -->
 - **Titre** : Tableau n° 9 : financement des opérateurs
@@ -827,7 +804,6 @@ Sur le programme 180 – Presse et médias, l’estimation des restes à payer a
 mesures salariales annoncées par le ministre de la transformation et de la fonction publique en juin 2023, conformément à un arbitrage interministériel.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 programme, évalué à 45,3 M€, ce qui témoigne d’un important travail d’apurement en fin de gestion 2023. Ces restes à payer relèvent pour l’essentiel du fonds stratégique pour le développement de la presse (26 M€) compte tenu de son rythme de décaissement, et dans une moindre mesure du fonds de soutien à l’émergence et à l’innovation dans la presse (5 M€).
 
@@ -874,7 +850,6 @@ Au global, ces restes à payer sont sans conséquence pour la soutenabilité à 
 Sur les 14,3 M€ de crédits de paiement non consommés pour la mission en 2023, 12,28 M€ étaient demandés en report sur 2024, et 11,5 M€ ont été finalement obtenus.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 ###### Graphique n° 11 : évolution des reports (en M€)
 
@@ -945,7 +920,6 @@ Si dans le rapport de l’année précédente23, les aides à la presse étaient
 [^22]: 22 Arrêté du 13 mars 2024 portant report de crédits. 23 Rapport sur l’impact environnemental du budget de l’État, octobre 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Seules les aides à la diffusion conservent une cotation « défavorable » dans la mesure où elles représentent des aides directes, attribuées sans conditionnalités écologiques particulières portant sur les flottes de véhicules utilisés, à l’acheminement des exemplaires papier des titres de presse au domicile des abonnés, par voie postale ou par portage.
 
@@ -968,7 +942,6 @@ Elle prévoyait ainsi l’instauration d’une grille tarifaire unique et la cr�
 Compte tenu de l’encadrement des tarifs postaux et des difficultés économiques touchant les réseaux de portage, la bascule vers le portage est, à l’issue de la première année de mise en œuvre, moins importante que celle initialement prévue. En effet, les réseaux de portage font face à des difficultés de recrutement importantes, tant en porteurs salariés qu’en vendeurs-colporteurs de presse indépendants, du fait des caractéristiques de ces emplois (temps partiel, horaires contraignants tôt le matin, rémunération au SMIC ou proche du SMIC) et, notamment, de la concurrence des employeurs du secteur de la livraison de colis. De surcroît, l’augmentation des coûts de l’énergie – des carburants en particulier – et la revalorisation du SMIC pèsent sur les charges des réseaux de portage. Ces charges sont difficilement compensées par une augmentation des tarifs des réseaux du fait l’importance du signal-prix dans la concurrence entre réseaux de portage et La Poste. L’inertie inhérente à la contractualisation entre éditeurs et réseaux de portage explique également la faible bascule vers le portage en 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Au final, les versements réalisés en faveur de La Poste dans le cadre de l’aide à l’exemplaire pour les titres de presse postés, à hauteur de 73,8 M€, ont dépassé de 1,6 M€ le montant inscrit en LFI 2023 en raison d’un recours à ce dispositif supérieur aux prévisions, dans un contexte où la transition du transport de la presse du postal vers le portage n’atteint pas encore les volumes attendus.
 
@@ -1033,7 +1006,6 @@ Ainsi, selon les dernières prévisions issues du quatrième budget rectificatif
 [^24]: 24 Décret n° 2023-331 du 3 mai 2023 instituant une aide exceptionnelle visant à compenser la hausse de certains coûts de production des publications imprimées des entreprises éditrices de presse particulièrement affectées par les conséquences économiques et financières de la guerre en Ukraine.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 - 1,7 M€ en AE et CP au titre du fonds d'indemnisation et de garantie des tournages d'œuvres cinématographiques et audiovisuelles.
 
@@ -1079,7 +1051,6 @@ Une demande de reports sur 2024 à hauteur de 26,4 M€ a été sollicitée afin
 Au global, à l’issue de trois années de mise en œuvre, le taux de consommation des crédits du plan de relance s’établit à 84 %, soit une légère hausse par rapport au niveau observé à la fin 2022. En retenant l’hypothèse que les crédits reportés de 2023 sur 2024 seront intégralement consommés, ce taux pourrait atteindre 89 %.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : crédits budgétaires et mesures de relance pour la mission (CP, M€)
 
@@ -1122,7 +1093,6 @@ En effet, le schéma initial de financement du CNM a été fragilisé par une d�
 [^25]: 25 Le CNC indique avoir déployé les aides financées via le plan de relance dès 2020, pour un total de 43,1 M€, avant même d’avoir reçu les dotations « relance » du ministère qui lui ont été notifiées en avril et août 2021, grâce aux provisions constituées au titre des soutiens automatiques. Le montant des aides attribuées s’élève à 67,7 M€ en 2021 et 5,7 M€ en 2022.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 De surcroît, alors que leurs poids économiques sont comparables, il existe depuis l’origine de la création du CNM un déséquilibre entre les acteurs du spectacle vivant, qui contribuent directement au financement du CNM grâce à la taxe sur la billetterie, et ceux de la musique enregistrée, qui ne contribuent pas (ou indirectement et faiblement, à travers leurs OGC). Ce déséquilibre se traduit dans la répartition des aides sélectives, dont seulement 15% sont fléchées vers la musique enregistrée.
 
@@ -1218,7 +1188,6 @@ La mission Médias, livre et industries culturelles compte quinze27 dépenses fi
 [^27]: 27 Depuis la loi de finances pour 2023, le crédit d’impôt en faveur l’édition d’œuvres musicales (CIEM), créé par l’article 82 de la loi n°2021-1900 du 30 décembre 2021 de finances pour 2022 et géré par le CNM, est rattaché à la mission « Médias, livre et industries culturelles ». 28 Par souci de cohérence entre l’ensemble des NEB, les montants de cette partie sont issus des Voies et moyens du PLF 2024, sauf mention contraire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : dépenses fiscales et budgétaires de la mission (M€)
 
@@ -1332,7 +1301,6 @@ Pour ce qui concerne les aides à la presse, le taux de TVA à 2,10 %30 applicab
 [^29]: 29 Ce taux réduit de TVA sur les abonnements souscrits pour recevoir des abonnements de télévision a été classé parmi les dépenses fiscales rattachées au programme 180 par la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. 30 1,05 % dans les départements de la Guadeloupe, de la Martinique, et de la Réunion, la TVA n’existant pas en Guyane.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 60 M€ en 2023 et 202431. Il s’agit de la principale aide à la presse avec celle relative au transport postal, bénéficiant à 1460 entreprises en 2022.
 
@@ -1377,7 +1345,6 @@ Enfin, en 2020, en réponse à la crise sanitaire, ont été institués :
 [^36]: 36 Article 114 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021. 37 Art 200 f bis) du CGI « Les donateurs peuvent affecter leurs dons au financement d'une entreprise de presse ou d'un service de presse en ligne en particulier, à condition qu'il n'existe aucun lien économique et financier, direct ou indirect, entre le donateur et le bénéficiaire. » 38 Dépense fiscale n° 110267, en application du décret n° 2021-560 du 7 mai 2021. 39 Art. 21 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 La Cour persiste à souligner la grande complexité des dépenses fiscales actuellement en vigueur pour le secteur de la presse, leur faible lisibilité pour les citoyens, la difficulté à apprécier leur impact, et même leur coût. La Cour réitère par conséquent la recommandation suivante :
 
@@ -1434,7 +1401,6 @@ S’y ajoute la réduction d’impôt sur le revenu relative aux sociétés de f
 [^42]: 42 Ou crédit d’impôt pour dépenses de production d’œuvres cinématographiques engagées par des entreprises de production exécutives. 43 Selon le CNC, en 2023, 24 pays ont des taux plus favorables que les taux français, contre 21 en 2021. 44 Créé par l’art. 49 de la loi de finances rectificative pour 2020 du 30 juillet 2020 et codifié à l’article 200 sexies A du code général des impôts. Pour cette dépense fiscale, l’agrément n’est pas délivré par le CNC.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le ministère de la culture indique que les crédits d’impôt ont soutenu la résilience des secteurs cinématographique et audiovisuel face à la crise sanitaire. De son côté, le CNC estime que ces crédits d’impôt, depuis la réforme des taux applicable au 1er janvier 2016, atteignent les deux objectifs qui leur avaient été assignés - relocaliser les tournages (sur l’ensemble du territoire) et consolider la production cinématographique et audiovisuelle – et souligne le dynamisme de la production audiovisuelle et internationale porté, notamment, par les nouvelles obligations d’investissement des plateformes dans la production française.
 
@@ -1494,7 +1460,6 @@ Le CNM bénéficie du produit de la taxe sur les spectacles de variétés49, ant
 [^47]: 47 Décret n° 2022-1424 du 10 novembre 2022. 48 La Cinémathèque française reçoit une subvention du CNC (19,2 M€ en 2021 hors subventions exceptionnelles, 19,4 M€ en 2022). 49 Article 76 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 30 décembre 2003).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t138 pages=54 -->
 - **Titre** : Tableau n° 16 :  recettes fiscales du CNM (M€)
@@ -1554,7 +1519,6 @@ Le produit collecté de la fraction éditeur de la taxe sur les services de tél
 [^51]: 51 La fréquentation des salles de cinéma, qui s’est établie à 180,76 millions d’entrées à la fin de l’année 2023 (en hausse de 18,9 % par rapport à 2022), reste encore inférieure d’environ 10 % par rapport à la moyenne des années 2017-2019.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Le produit attendu de la TSV, en forte hausse en 2023 (174 M€, soit + 47 M€ par rapport à 2022), s’explique par la régularisation de la situation d’un important réseau social diffuseur de vidéos pour les années 2020 à 2023 au titre de la diffusion de contenus vidéos générateurs de recettes publicitaires. En neutralisant l’impact de cette régularisation exceptionnelle, la TSV perçue par le CNC en 2023 dans son périmètre « rythme de croisière » devrait s’élever à 136,9 M€, en progression de 9,9 M€ par rapport à 2022, alimentée par l’ancrage durable des plateformes de vidéo à la demande par abonnement dans les pratiques culturelles des Français. Pour l’année 2024, le CNC anticipe un produit de la TSV stabilisé au niveau de 2023 (est. 139,5 M€).
 
@@ -1595,7 +1559,6 @@ Au total, 603,3 M€ de crédits ont été ouverts (AE) entre 2021 et 2023, soit
 [^54]: 54 En 2023, un appel à projets « Alternatives vertes 2 » a été lancé, doté de 25 M€ et opéré par la Banque des Territoires (groupe Caisse des Dépôts).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ### IV - L’évolution de la dépense totale sur moyenne période
 
@@ -1708,7 +1671,6 @@ De même, au sein de la mission Culture, les actions en faveur du livre et de la
 [^55]: 55 Il est à noter que le taux de TVA réduit à 5,5 % sur les livres n’est pas classé comme une dépense fiscale, et n’est donc pas chiffré par l’administration fiscale dans le tome 2 des Evaluations des Voies et Moyens, ni rattaché à un programme.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : dépenses contribuant à la mission en 2023
 
@@ -1743,7 +1705,6 @@ Sur ce point, le ministère indique souhaiter attendre l’approbation, d’ici 
 La Cour restera attentive aux évolutions de la maquette des PAP et RAP sur ces deux points.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t069 pages=62 -->
 |  |
@@ -1756,7 +1717,6 @@ La Cour restera attentive aux évolutions de la maquette des PAP et RAP sur ces 
 ## Annexes
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1828,7 +1788,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t178 pages=66 -->
 - **Titre** : Annexe n° 3 :  consommation détaillée des crédits du volet culture du plan d’investissement France 2030 (M€)
@@ -1871,7 +1830,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- p. 69 -->
 
@@ -1904,7 +1862,6 @@ En outre, le CNC soutient des actions qui s’adressent notamment à la tranche 
 - -La mise en œuvre depuis 2021 d’ateliers de sensibilisation à l’écriture scénaristique et du défi Ecris ta série ! qui s’adressent, hors temps scolaire, aux jeunes de 15 à 18 ans, et sur le temps scolaire, aux classes de 4ème et 3ème. 7 400 jeunes en bénéficient chaque année :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 5 000 pour le défi Ecris ta série ! (123 établissements participants) et 2 400 pour les ateliers d'écriture scénaristique, répartis sur 86 départements.
 

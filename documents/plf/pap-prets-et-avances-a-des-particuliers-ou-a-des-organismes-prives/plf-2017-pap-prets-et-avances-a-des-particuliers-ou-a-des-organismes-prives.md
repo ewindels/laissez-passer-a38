@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -87,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -96,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLF 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -131,7 +128,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 - aux « Prêts à la filière automobile » (ligne de recette n° 07 et programme n° 863 qui retracent le versement et le remboursement des prêts aux constructeurs automobiles ainsi que des prêts pour le soutien à l’innovation du secteur automobile).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -155,7 +151,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2017 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -173,7 +168,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -194,7 +188,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -212,7 +205,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l'État
 
@@ -229,7 +221,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts et avances pour le logement des agents de l'État Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -238,7 +229,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 Le programme « Prêts et avances pour le logement des agents de l’État » permet le financement d’avances accordées pour favoriser la prise en location d’un logement à l’étranger par les agents de l’État (action 04).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -265,7 +255,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -290,7 +279,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -303,7 +291,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -317,7 +304,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 19 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -376,7 +362,6 @@ Totaux 450 000
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -419,7 +404,6 @@ Les montants versés aux bénéficiaires varient fortement en fonction de la sit
 Compte tenu de la diminution du nombre de dossiers constatée en 2015, la programmation des crédits pour l’exercice 2017 s’élève à 450 000 €.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -437,7 +421,6 @@ Compte tenu de la diminution du nombre de dossiers constatée en 2015, la progra
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -458,7 +441,6 @@ Les prêts remboursables sont rémunérés. Ils permettent d’assurer un effet 
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -499,7 +481,6 @@ Mode de calcul : l’indicateur retenu est la moyenne pondérée des effets de l
 Dans un contexte économique dégradé, mais où des financements bancaires significatifs avaient pu être mobilisés, les prêts du Fonds pour le développement économique et social octroyés en 2012 et en 2013 ont généré un effet de levier qui permettait à un euro public investi de mobiliser respectivement 4,5 et 4,2 euros privés. En 2014 et en 2015, l’effet de levier sur capitaux privés a été respectivement de 3 et de 1,4, chaque année du fait de deux prêts importants à effet de levier limité. La réalisation de prêts de montant important, avec un effet de levier limité, s’inscrit notamment dans le cadre du « Plan de résistance économique » décidé par le Gouvernement en novembre 2013 pour 18 mois.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 En 2016, sur la base du seul prêt réalisé à date, la prévision d’effet de levier est de 2,9, un montant encore susceptible d’évoluer. L’objectif pour l’année 2017 est de voir l’effet de levier des prêts accordés atteindre un objectif de 5, ce qui permettrait de revenir à la situation existant en 2012 et 2013.
 
@@ -530,7 +511,6 @@ Ainsi, en 2015, l’indicateur redescend à 50 %, ce qui s’explique par le fai
 Enfin, s’agissant de 2017, la cible de 33 % s’explique par des événements de crédit (procédures collectives ou restructurations de dette) sur 4 des 6 prêts consentis en 2014. Les deux prêts les plus importants en montant continuent toutefois de s’amortir courant 2016.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -557,7 +537,6 @@ Enfin, s’agissant de 2017, la cible de 33 % s’explique par des événements 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -582,7 +561,6 @@ Enfin, s’agissant de 2017, la cible de 33 % s’explique par des événements 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -595,7 +573,6 @@ Enfin, s’agissant de 2017, la cible de 33 % s’explique par des événements 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -609,7 +586,6 @@ Enfin, s’agissant de 2017, la cible de 33 % s’explique par des événements 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -674,7 +650,6 @@ A ce stade, les prêts du FDES en 2016 devraient tous être décaissés dans l�
 Par ailleurs, au 31 décembre 2015, le montant des engagements sur années antérieures n’ayant pas fait l’objet de paiements était estimé à 3,3 M€. Ces 3,3 M€ feront l’objet de retrait d’engagement au cours de l’année 2016.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -714,7 +689,6 @@ L’État met en œuvre un dispositif d’aide au développement économique et 
 La médiation entre l'entreprise et ses partenaires est la forme privilégiée de l’action de l'État. Cependant, dans certains cas, l'octroi d'un financement public, par le moyen d'un prêt pour le développement économique et social, permet de trouver une solution globale de financement assurant la pérennité de l'entreprise. Le prêt n'est alors utilisé que pour finaliser un protocole d'accord avec les partenaires privés de l'entreprise et comme moyen de susciter un effet de levier sur des financements privés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 31 -->
 
 Le prêt du FDES est rémunéré à un taux égal ou supérieur à celui du marché. Ce taux ne peut être inférieur au taux de référence publié par la Commission européenne. Il s'agit d'exclure tout effet de substitution par rapport aux financements bancaires et de répondre à une problématique qui n'est pas celle du coût du crédit mais de l'accès au crédit. Les conditions du prêt ne doivent pas exposer l'État à des risques supérieurs à ceux supportés par les autres apporteurs de financements privés. Ce cadre d’intervention a été réaffirmé par la circulaire du 9 janvier 2015 relative aux modalités d’accueil et de traitement des dossiers des entreprises confrontées à des problèmes de financement. En gestion, un budget opérationnel de programme unique correspond à cette action.
 
@@ -725,7 +699,6 @@ Dans une situation où la confiance des tiers a été altérée, les prêts du F
 Afin de gérer au mieux la sortie de la crise économique, l’État souhaite maintenir son outil d’accompagnement de la restructuration financière et commerciale d’entreprises en difficultés. En effet, si le niveau de consommation des crédits n’est pas nécessairement élevé, une capacité d’intervention substantielle reste nécessaire. Le CIRI a en effet eu l’occasion de mettre en place dans l’urgence des prêts du FDES d’un montant unitaire très élevé (jusqu’à près de 50 M€). Une dotation budgétaire de 100 M€ est ainsi prévue pour 2017.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 863 -->
 
 # Prêts à la filière automobile
 
@@ -742,7 +715,6 @@ Afin de gérer au mieux la sortie de la crise économique, l’État souhaite ma
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à la filière automobile Programme n° 863 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -755,7 +727,6 @@ Après le remboursement de l’intégralité des prêts aux constructeurs automo
 En 2013, il a été décidé de mettre en place un « Fonds de soutien à la filière automobile », destiné à accompagner les entreprises de la filière souhaitant investir pour améliorer leur compétitivité. 15 M€ ont été alloués à ce Fonds et sont mis en œuvre sous forme de prêts aux conditions du marché. Ce fonds était alimenté jusqu’en 2015 par des reports annuels de crédits budgétaires non consommés. Pour améliorer la lisibilité budgétaire, à compter de 2016 aucun report de crédits ne sera réalisé ; une dotation budgétaire annuelle de 5 M€ a été ouverte en 2016. Il est proposé d’ouvrir une dotation identique en 2017.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts à la filière automobile Programme n° 863 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -782,7 +753,6 @@ En 2013, il a été décidé de mettre en place un « Fonds de soutien à la fil
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -807,7 +777,6 @@ En 2013, il a été décidé de mettre en place un « Fonds de soutien à la fil
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts à la filière automobile Programme n° 863 37 -->
 
 <!-- tableau id=p037-t237 pages=37 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -820,7 +789,6 @@ En 2013, il a été décidé de mettre en place un « Fonds de soutien à la fil
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -835,7 +803,6 @@ En 2013, il a été décidé de mettre en place un « Fonds de soutien à la fil
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Prêts à la filière automobile Programme n° 863 39 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -896,7 +863,6 @@ Totaux 5 000 000
 Le montant des engagements sur années antérieures au 31 décembre 2015 ont été soldés lors de la gestion 2015. A ce stade, il n’existe plus de droits de tirage engagés qui n’aient pas été exercés. S’agissant des prêts consacrés au fonds de soutien à la filière automobile (action n°3), les demandes de tirage interviennent généralement rapidement après l’engagement. Un glissement de CP d’une année sur l’autre reste néanmoins possible en fonction des dates de conventionnement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 

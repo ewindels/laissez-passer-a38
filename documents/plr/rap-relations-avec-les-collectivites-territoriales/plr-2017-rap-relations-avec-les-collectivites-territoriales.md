@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Relations avec les collectivités territoriales
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -146,7 +143,6 @@ Le second objectif de la mission porte sur la péréquation des ressources des c
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Relations avec les collectivités territoriales Mission 9 -->
 
 ### OBJECTIF MRC.2 : Assurer la péréquation des ressources entre collectivités
 
@@ -171,7 +167,6 @@ Le second objectif de la mission porte sur la péréquation des ressources des c
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -195,7 +190,6 @@ Le second objectif de la mission porte sur la péréquation des ressources des c
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 Relations avec les collectivités territoriales RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -231,7 +225,6 @@ Le second objectif de la mission porte sur la péréquation des ressources des c
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -262,7 +255,6 @@ Le second objectif de la mission porte sur la péréquation des ressources des c
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 Relations avec les collectivités territoriales ANALYSE DES COÛTS Mission 13 -->
 
 ## ANALYSE DES COÛTS
 
@@ -283,7 +275,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du RAP de la mission «Relations avec les collectivités territoriales » se caractérisent par leur stabilité par rapport à celles retenues au titre du PLF et de la LFI 2017.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Relations avec les collectivités territoriales Mission ANALYSE DES COÛTS PLR 2017 -->
 
 De manière générale sur l’ensemble de la mission, les écarts observés entre les crédits complets prévus en LFI et les dépenses complètes reflètent l’évolution des ressources budgétaires disponibles (mises en réserve effectuées, mouvements de crédits – décret d’avance, lois de finances rectificatives) ayant affecté les dotations des programmes en cours d’année.
 
@@ -296,7 +287,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 De manière générale sur l’ensemble de la mission, les écarts observés entre les crédits complets prévus en LFI et les dépenses complètes reflètent l’évolution des ressources budgétaires disponibles (mises en réserve effectuées, mouvements de crédits – décret d’avance, lois de finances rectificatives) ayant affecté les dotations des programmes en cours d’année.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 Relations avec les collectivités territoriales ANALYSE DES COÛTS Mission 15 -->
 
 <!-- tableau id=p015-t163 pages=15 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -331,7 +321,6 @@ De manière générale sur l’ensemble de la mission, les écarts observés ent
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Relations avec les collectivités territoriales Mission ANALYSE DES COÛTS PLR 2017 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -359,7 +348,6 @@ Pour le programme 119, la différence de 22,5 M€ entre les coûts directs et l
 Au titre du programme 122, le différentiel entre les coûts directs et les dépenses directes s’élève à 0,8 M€. Il trouve son origine à titre principal, dans une régularisation comptable portant sur une opération de transfert direct aux départements (1 M€).
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 119 -->
 
 # Concours financiers aux collectivités territoriales et à leurs groupements
 
@@ -375,7 +363,6 @@ Au titre du programme 122, le différentiel entre les coûts directs et les dép
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -396,7 +383,6 @@ Pour les opérations financées via la dotation d'équipement des territoires ru
 Dans la mesure où la péréquation verticale s’opère par financement sur les PSR, et la péréquation horizontale sur les recettes des collectivités, le présent programme ne comprend pas d’indicateur afférent à cet objectif stratégique. L’annexe jointe au présent rapport annuel de performances permet néanmoins d’illustrer l’efficacité de l’effort de péréquation poursuivi par l’État, qui passe à la fois par le développement de la péréquation verticale au sein de la DGF et par le développement des fonds de péréquation horizontale.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements RAPPORT ANNUEL DE PERFORMANCES Programme n° 119 19 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -407,7 +393,6 @@ Dans la mesure où la péréquation verticale s’opère par financement sur les
 ### INDICATEUR 1.2 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -446,7 +431,6 @@ Source des données : Préfectures.
 Explications sur la construction de l’indicateur : l’indicateur représente le délai moyen écoulé entre la date d’attribution de la subvention et la clôture correspondant au versement du solde du paiement, pour les opérations soldées durant l'année au titre de la DETR ainsi que des ex-DGE des communes et DDR. Les articles R.2334-28 et R.2334-29 du code général des collectivités territoriales prévoient que le bénéficiaire d’une subvention dispose d’un délai de deux ans, à compter de la notification de la subvention, afin de commencer l’opération (pour des opérations pouvant être réalisées à brève échéance, le préfet peut cependant fixer un délai inférieur) ; pour l'achèvement de l'opération, le délai est de quatre ans à compter de la déclaration de commencement des travaux (exceptionnellement, ce délai peut être prorogé de deux par décision du préfet). L’objectif de limiter la durée des opérations à deux ans nécessite donc un effort important des services préfectoraux pour contenir la réalisation des opérations dans ce délai.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 21 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -463,7 +447,6 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 Une réflexion est en cours pour rénover, à compter du projet de loi de finances 2019, les indicateurs de performance du programme et les adapter à une diversification des dispositifs de soutien à l’investissement du bloc communal (pérennisation en loi de finances 2018 de la DSIL créée en 2016).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -496,7 +479,6 @@ Une réflexion est en cours pour rénover, à compter du projet de loi de financ
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 23 -->
 
 <!-- tableau id=p023-t256 pages=23 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -525,7 +507,6 @@ Une réflexion est en cours pour rénover, à compter du projet de loi de financ
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -572,7 +553,6 @@ Une réflexion est en cours pour rénover, à compter du projet de loi de financ
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 25 -->
 
 <!-- tableau id=p025-t237 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -593,7 +573,6 @@ Une réflexion est en cours pour rénover, à compter du projet de loi de financ
 (*) y.c. FDC et ADP
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -634,7 +613,6 @@ Une réflexion est en cours pour rénover, à compter du projet de loi de financ
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 27 -->
 
 <!-- tableau id=p027-t138 pages=27 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -645,7 +623,6 @@ Une réflexion est en cours pour rénover, à compter du projet de loi de financ
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -668,7 +645,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -717,7 +693,6 @@ L'adoption de plusieurs amendements gouvernementaux a conduit à majorer de 487,
 1) L'amendement n° II-570 a abondé les crédits du programme de 54 M€ en AE et 14 M€ en CP. Il s'agissait d'abord de doter la dotation communale d’insularité, nouveau dispositif créé au cours de la discussion parlementaire par l’article 145 de la loi de finances pour 2017, de 4 M€ en AE = CP. Cette dotation vise à prendre en compte, pour les « îles-communes » métropolitaines, les charges induites par l’insularité.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 L'amendement est ensuite venu augmenter les crédits de la dotation politique de la ville(DPV) de 50 M€ en AE et 10 M€ en CP, afin d'accompagner l'évolution des modalités de répartition de cette dotation à la suite de la discussion parlementaire de la loi de finances 2017. En effet, la DPV voit notamment son nombre de bénéficiaires augmenter en 2017.
 
@@ -748,7 +723,6 @@ L’article 141 de la LFI 2017 a mis en place une dotation de soutien à l’inv
 Sur les 570 M€ votés sur l'action n° 1 du programme 119 (- 10 M€ par rapport aux 580 M€ au moment du PLF, conformément au paragraphe ci-dessus), 130 M€ correspondaient aux crédits destinés au financement des projets du pacte État-métropoles, dont la gestion a été confiée au programme 112 du CGET via une convention de délégation de gestion. Un BOP n° 3 a été créé au début de l’exercice 2017. Il contenait une unique action (l’action n° 7) sur laquelle ont été imputés, en AE et en CP, les crédits du pacte État-métropoles : 130 M€ en AE et 18,3 M€ en CP.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 Les 440 M€ restants ont été alloués, comme en 2016, au financement des « grandes priorités thématiques d’investissement » définies par la loi, sur l'action n° 1. La ligne budgétaire créée en 2016 a donc été maintenue en 2017. En revanche, l’enveloppe destinée au financement des centres-bourgs n’a pas été reconduite en 2017. La ligne budgétaire correspondante n’a pas été supprimée de la nomenclature, mais elle n’a été abondée qu’en CP au cours de l’exercice 2017, afin de financer les engagements notifiés en 2016. La DSIL a été pérennisée et codifiée par la loi de finances pour 2018 (article 157) ; son architecture a été simplifiée et sa gestion relève du programme 119. Le BOP n° 3a donc été supprimé à compter de 2018, et l’unique action qu’il comprenait ramenée sur le BOP n° 1, dans l'action n° 1.
 
@@ -779,7 +753,6 @@ Ces crédits ont été complétés, à la suite de l’arrêté du 28 mars 2017,
 - 55 000 € au titre de la dotation d’équipement des territoires ruraux (DETR) correspondant à des crédits restés sans emploi, à tort, à la suite d'une erreur comptable sur le département du Val-de-Marne.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Deux séries d’annulation intervenues au cours de l’exercice 2017 ont touché le programme 119.
 
@@ -830,7 +803,6 @@ La justification par action effectuée ci-après retrace précisément la réali
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 33 -->
 
 La réserve initiale s’est élevée en 2017 à 321,4 M€ en AE et à 254,5 M€ en CP, correspondant comme en 2016 à 8 % des crédits inscrits en loi de finances initiale et ayant été imputés sur certaines DGD, en fonction de leur calendrier de délégation, et la DGE des départements. En cours de gestion, la mise en réserve initiale a été majorée de 16,7 M€ en AE et 77,8 M€ en CP dans le cadre des gels complémentaires opérés d'abord en mars 2017 sur les reports de 2016 (16,7 M€ en AE et 13,8 M€ en CP) puis en avril 2017 (64 M€ en CP uniquement, portés sur la DSIL).
 
@@ -851,7 +823,6 @@ Les mouvements de fongibilité interne au cours de 2017 sont intervenus de la fa
 - ·En CP, la DSIL a contribué à hauteur de 15,8 M€ aux mouvements de fongibilité interne en fin de gestion afin de répondre à des demandes de délégation pour la DETR et la DPV, qui ne disposaient plus de crédits disponibles sur leur ligne suite aux annulations de juillet 2017. Le solde résiduel en CP sur les IRPM et la DTS (0,6 M€) a également permis de financer la DGE et la DPV. La DETR a donc bénéficié en fin de gestion d’un mouvement de fongibilité interne de +14,1 M€ de CP ; pour la DPV, il s’agit de +2,3 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p034-t161 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -887,7 +858,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 +reports 2016 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -898,7 +868,6 @@ L’ensemble des autres sous-actions du programme 119 font l’objet d’une dé
 La DPV (créée par la LFI 2009) et la DSIL (créée par la LFI 2016) sont également exécutées en AE et en CP de façon différenciée selon le rythme des projets subventionnés. Pour les ex-DGE des communes et DDR, la DETR, la DPV et la DSIL, la ventilation de la consommation des CP 2017 selon le millésime d’AE ainsi que la détermination des besoins de CP en 2018 destinés à solder les AE engagées en 2017 ou antérieurement ont été actualisées à partir des bilans transmis par les préfectures via l'outil Orip2 (Outil de Remontée d’Information des Préfectures) et ont été contrôlées par le responsable de BOP. Les engagements non couverts par des paiements au 31 décembre 2017 s'élèvent à 3,521 Mds€. L'augmentation par rapport au même chiffre du 31 décembre 2016 (+1 Md€) s'explique, d'une part, par l'augmentation ces dernières années des crédits ouverts et engagés au titre de la DPV (de 100 M€ en 2014-2016 à 150 M€ en 2017) et de la DETR (de 815 M€ en 2015-2016 à 966 M€ en 2017) et, d'autre part, par le renouvellement en 2017 de la DSIL, au titre de laquelle 546 M€ ont été engagés cette année mais seulement 160 M€ de CP consommés. Les estimations des CP 2018 sur engagements non couverts au 31 décembre 2017 sont aussi influencées par ces récentes augmentations d'AE concernant les dotations d'investissement pluriannuelles du programme 119.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -939,7 +908,6 @@ Au titre de l’action n° 1 « Soutien aux projets des communes et groupements 
 Au cours de l’exercice 2017, l'arrêté du 28 mars 2017 a attribué un report de 2,96 M€ d'AE de 2016 (DPV et DETR), d'abord gelé puis mis à disposition en deux temps. Les crédits de l'action n° 1 ont également été minorés à hauteur de 45,4 M€ en AE et 207,4 M€ en CP à la suite du décret d'avance n° 2017-1182 du 20 juillet 2017, puis de 48 M€ de CP annulés dans le cadre du décret d'avance n° 2017-1639 du 30 novembre 2017. Par ailleurs, le décret de transfert n° 2017-1563 du 14 novembre 2017, entre les programmes 119 et 122 de la mission « RCT », est venu apporter 8,5 M€ d'AE à l'action n° 1 (afin de compenser des clôtures erronées d'engagements juridiques de 2015 au niveau local au titre de la DETR et la DPV), et retirer 8,3 M€ de CP de la DSIL afin de financer les calamités publiques.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 37 -->
 
 En outre, des mouvements de fongibilité interne touchant l'action n° 1 ont eu lieu durant l'exercice 2017 ; ils sont présentés dans la partie transversale dédiée dans le présent rapport.
 
@@ -974,7 +942,6 @@ Sur les crédits de la DETR, 30 M€ d’AE et 110 M€ de CP ont fait l’objet
 617,8 M€ de CP ont été consommés en 2017, soit 26,6 M€ de plus qu’en 2016, traduisant ainsi la hausse des engagements depuis 2015.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Dotation politique de la ville (DPV, anciennement dotation de développement urbain - DDU)
 
@@ -1007,7 +974,6 @@ En CP, les annulations de juillet ont concerné la DPV à hauteur de 7,4 M€. A
 En AE, 20 M€ ont été annulés en juillet dans le cadre du décret d’avance n° 2017-1182 et une fongibilité de 2,1 M€ a été opérée en fin de gestion afin d’alimenter la part principale grâce aux AE inutilisées de la part « métropoles » de l'action n° 7. Concernant la réalisation 2017, 10,5 M€ d'AE ont été localement imputés par erreur sur l'action n° 1 alors qu'ils concernaient l'action n° 7. Au 31 décembre 2017, 423,2 M€ d’AE ont été engagés au titre des grandes priorités (hors minorations d'engagements antérieurs non ré-engagées pour 1 M€).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 39 -->
 
 En CP, 304,3 M€ ont été ouverts et affectés aux parts de la DSIL hébergées sur l'action n° 1. 90 M€ ont été annulés en juillet puis 48 M€ en novembre, après dégel des 64 M€ gelés de façon complémentaire en avril. Par ailleurs, 8,3 M€ de CP ont été transférés par le décret n° 2017-1563 du 14 novembre 2017 vers le programme 122 afin de mandater des crédits concernant les calamités publiques de 2016. Enfin, ces deux parts de la DSIL ont contribué à hauteur de 5,5 M€ aux mouvements de fongibilité interne en fin de gestion afin de répondre à des demandes de délégation de CP pour la DETR et la DPV. Les CP disponibles ont donc été réduits de moitié par rapport aux ouvertures de la LFI 2017, à 152,5 M€ pour les deux parts sur l'action n° 1. En cours de gestion 2017, 1,4 M€ de CP ont été localement imputés par erreur sur l'action n° 1 alors qu'ils concernaient l'action n° 7. Le montant des CP consommés au 31 décembre 2017 s’est élevé à 152,1 M€. L’exécution 2017 des CP de la DSIL a quasiment quadruplé par rapport à la première année 2016 (42,4 M€).
 
@@ -1051,7 +1017,6 @@ L’action n° 2 regroupe les crédits de la DGD versée au bloc communal. Elle 
 - au concours particulier pour le financement du transfert de compétences prévu à l’article L. 631-7-1 du CCH.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Le montant total des crédits ouverts en loi de finances initiale pour 2017 au titre de l’action 2 s’élève à 130,3 M€ en AE comme en CP, auxquels se sont ajoutés 33 345 € d’AE et de CP restés anormalement sans emploi en 2016 et reportés sur 2017. La consommation 2017 s’est élevée à presque 100 % des crédits.
 
@@ -1084,7 +1049,6 @@ Le montant des crédits de la DGD ouvert en loi de finances pour 2017 au titre d
 Le montant des crédits de DGD ouverts en loi de finances pour 2017 au titre du financement de ce transfert de compétences s’élève à 0,5 M€ en AE et en CP. La consommation des crédits s’est élevée pour l’année 2017 à 0,5 M€ en AE et en CP, soit la totalité des crédits disponibles.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 41 -->
 
 <!-- tableau id=p041-t176 pages=41 -->
 - **Titre** : ACTION N° 03 Soutien aux projets des départements et des régions
@@ -1132,7 +1096,6 @@ Au total, 210,1 M€ d’AE et 209,9 M€ de CP ont été consommés au titre de
 - 46,1 M€ en AE et en CP ont été versés aux départements au titre de la fraction principale de la dotation pour 2017.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Concernant la fraction principale de la DGE, les 210,1 M€ de crédits consommés en 2017 n’ont pu financer que le rattrapage des besoins exprimés par les départements au titre de 2016 (2 e, 3e et 4e trimestre 2016, pour 109,2 M€ au total) ainsi que le 1er trimestre 2017 (21,8 M€). Sur le 2e trimestre 2017, seulement une avance a pu être versée (24,8 M€ pour des besoins totaux de 28,7 M€). En effet, les annulations de 2016 avaient principalement porté sur la DGE. Ces contraintes se sont reportées sur l’exercice 2017.
 
@@ -1172,7 +1135,6 @@ Le montant total des crédits inscrits sur cette action en loi de finances 2017 
 - 0,3 M€ en AE et en CP ouverts en LFR du 28 décembre 2017.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 43 -->
 
 Au total, 265,8 M€ en AE et CP ont ainsi été ouverts en 2017 sur l’action n° 4 du programme 119. Ces crédits ont été répartis entre les lignes de cette action de la façon suivante :
 
@@ -1220,7 +1182,6 @@ L’action n° 5 regroupe les crédits affectés :
 - à la DGD attribuée au Syndicat des transports d’Île-de-France (STIF) en application de la loi du 13 août 2004.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Au total, 993,7 M€ en AE et CP ont été inscrits en loi de finances pour 2017. Ils ont été abondés par des crédits ouverts après la fin de gestion 2016 et reportés en 2017, à hauteur de 13,4 M€ en AE et en CP (13,4 M€ au titre du décret n° 2016-1784 du 19 décembre 2016 et 0,02 M€ d’AE et de CP ouverts en loi de finances rectificative pour 2016 sur cette action). En gestion 2017, 4,5 M€ ont été transférés par le décret n° 2017-680 du 28 avril 2017 et 0,2 M€ ont été ouverts par la loi de finances rectificative pour 2017.
 
@@ -1257,7 +1218,6 @@ Le montant des crédits ouverts en 2017 au titre de la DGD Corse s’élève à 
 La totalité des crédits ouverts au titre de la DGD Corse a été consommée en 2017.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 45 -->
 
 ### DGD STIF
 
@@ -1299,7 +1259,6 @@ Au total, les crédits ouverts en 2017 sur l’action n° 6 du programme 119 se 
 Sur les 87,9 M€ ouverts en AE et CP en loi de finances pour 2017 au titre du concours particulier relatif à l’organisation et au financement des transports urbains, la totalité a été consommée en fin d’année en AE et en CP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### DGD – Concours particulier en faveur des ports maritimes
 
@@ -1338,7 +1297,6 @@ Le montant total des crédits ouverts en loi de finances initiale pour 2017 au t
 La totalité des crédits disponibles en 2017 a été consommée, soit 2,2 M€ en AE et en CP. Seuls les 0,07 M€ d'AE et de CP ouverts tardivement en LFR 2017 restent sans emploi à la fin de l'exercice et sont demandés en report sur 2018.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 47 -->
 
 <!-- tableau id=p047-t162 pages=47 -->
 - **Titre** : ACTION N° 07 Soutien à l'investissement - Part métropoles
@@ -1374,7 +1332,6 @@ Dans le cadre des quinze pacte métropolitains signés durant l'année, la conso
 En 2018, les CP de la DSIL générés par les pactes État-métropoles de 2017 sont gérés par la DGCL au sein de l'action n° 1, comme le reste des crédits de la DSIL.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 122 -->
 
 # Concours spécifiques et administration
 
@@ -1390,7 +1347,6 @@ En 2018, les CP de la DSIL générés par les pactes État-métropoles de 2017 s
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours spécifiques et administration Programme n° 122 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1416,7 +1372,6 @@ Le programme 122 « concours spécifiques et administration » est doté d’un 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Concours spécifiques et administration Programme n° 122 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1443,7 +1398,6 @@ Mode de calcul : cet indicateur est calculé par les services de la DGCL, à par
 Les deux dispositifs qui permettaient l’indemnisation des collectivités touchées par des événements climatiques ont été regroupés en LFI 2016 pour devenir la dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques » qui fait partie du BOP 1 du programme 122. Cette réforme a permis un raccourcissement sensible des délais entre 2015 et 2016 (passage de 10,26 à 7,03 mois) En 2017 la prévision cible était de 6 mois et la réalisation de 10,5 mois. Cet allongement de délais est dû à la transmission tardive du rapport d’expertise relatif à l’indemnisation des dommages causés par la crue de la Seine et des intempéries de mai et juin 2016. En effet, 650 collectivités dans 29 départements étaient concernées par cet événement. L’évaluation des dommages a nécessité plusieurs mois.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1486,7 +1440,6 @@ Les deux dispositifs qui permettaient l’indemnisation des collectivités touch
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Concours spécifiques et administration Programme n° 122 53 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1525,7 +1478,6 @@ Les deux dispositifs qui permettaient l’indemnisation des collectivités touch
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p054-t237 pages=54 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1560,7 +1512,6 @@ Les deux dispositifs qui permettaient l’indemnisation des collectivités touch
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Concours spécifiques et administration Programme n° 122 55 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1601,7 +1552,6 @@ Les deux dispositifs qui permettaient l’indemnisation des collectivités touch
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p056-t138 pages=56 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -1629,7 +1579,6 @@ Les deux dispositifs qui permettaient l’indemnisation des collectivités touch
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 57 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1672,7 +1621,6 @@ Les crédits des subventions pour travaux divers d’intérêt local ont été a
 La suppression du BOP FIPD a été effectuée sur le programme 122. La gestion des crédits du FIPD relève en 2017 du programme 216 de la mission AGTE.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1717,7 +1665,6 @@ En AE, les principaux mouvements de fongibilité concernent la « dotation de so
 En CP, les principaux mouvements de fongibilité concernent également la « dotation de solidarité ». 440 000 € de cette sous-action ont permis de financer la sous-action « communes en difficulté financière », 248 000 € vers la sous-action « FSCT » et 13 897€ vers la sous-action « regroupement communal ». 2 596 614 € en provenance du BOP SIC, 27 500 € en retour de la sous-action « communes en difficulté financière » et 5 556 en provenance des dotations outre-mer ont permis de faire face aux demandes les plus urgentes concernant la « dotation de solidarité ». 21 000 € en provenance du BOP ADC vers le BOP SEC pour le règlement de la convention MOT.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 59 -->
 
 <!-- tableau id=p059-t161 pages=59 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1753,7 +1700,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 +reports 2016 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1768,7 +1714,6 @@ S’agissant de la consommation des CP se rapportant à des AE engagées en 2017
 - le montant de CP correspondant aux AE consommées en 2017 pour la dotation TDIL, estimé à partir d’échéanciers de paiement propres à cette dotation.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1828,7 +1773,6 @@ La consommation effective des crédits s’est élevée à 314 991 325 € en AE
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### SUBVENTIONS AUX COMMUNES EN DIFFICULTÉ
 
@@ -1869,7 +1813,6 @@ En 2017, les 42 579 400 € de crédits ouverts en AE sur la ligne « Dotation d
 27 598 073 € ont été délégués aux préfectures et 26 748 843 € ont été engagés au niveau local.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 63 -->
 
 #### En CP
 
@@ -1922,7 +1865,6 @@ Le montant des CP disponibles en  2017 s’élève à 81 351 328 € et se déco
 - 300 000 € de virement vers le programme 161.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p064-t162 pages=64 -->
 - **Titre** : ACTION N° 02 Administration des relations avec les collectivités territoriales
@@ -1957,7 +1899,6 @@ Les crédits gelés sur l’action 2 ont fait l’objet d’un dégel total.
 Les crédits ouverts pour 2017 pour les frais de fonctionnement se sont élevés à 415 348 € en AE et à 549 135 € en CP et tiennent compte d’une attribution de produits pour le CFL d’un montant de 81 145 € en AE et en CP et de 27 500 € d’attribution de produits pour l’OFGPL, de mouvements de fongibilité de -21 000 € en AE et en CP au bénéfice de la mission opérationnelle transfrontalière (MOT), +27 500 € pour l’OFGPL et +1 458 € en provenance de la dotation.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 65 -->
 
 La consommation s’est élevée en 2017 à 555 280 € en AE et à 549 135 € en CP qui correspondent aux éléments suivants :
 
@@ -2000,7 +1941,6 @@ Elles comprennent notamment :
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p066-t181 pages=66 -->
 - **Titre** : ACTION N° 04 Dotations Outre-Mer
@@ -2028,7 +1968,6 @@ Ces crédits ont été délégués en AE et CP, engagés et consommés en quasi-
 La totalité des crédits ouverts sur cette action en 2017 ont été consommés en AE et CP. Cette action comprend la DGF Nouvelle-Calédonie (consommation de 82,748 M€ en AE et CP), la DGC Nouvelle-Calédonie (consommation de 51,13 M€ en AE et CP), la DGC Polynésie Française (consommation de 1,002 M€ en AE et CP), et la DGC de Saint-Martin (consommation de 4,433 M€ en AE et CP).
 
 <!-- p. 67 -->
-<!-- entete-page: ANNEXE 1 -->
 
 # Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -2037,7 +1976,6 @@ La totalité des crédits ouverts sur cette action en 2017 ont été consommés 
 ### OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2017 -->
 
 ## BILAN STRATÉGIQUE
 
@@ -2048,7 +1986,6 @@ En 2017, les concours financiers de l’État (hors crédits DGCL) se sont élev
 La loi organique relative aux lois de finances ne prévoit pas l’obligation de fixer aux prélèvements sur recettes au profit des collectivités territoriale des objectifs et des indicateurs dans des conditions identiques à celles qui s’appliquent aux crédits budgétaires. Pour autant, au vu des montants en jeu, sont joints aux projets et aux rapports annuels de performances de la mission « Relations avec les collectivités territoriales » (RCT) les objectifs et indicateurs associés aux prélèvements sur recettes.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2017 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 69 -->
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
@@ -2088,7 +2025,6 @@ Source des données : Cet indicateur est renseigné annuellement par la DGCL.
 Mode de calcul : Les dates indiquées correspondent à la date de mise en ligne du montant des dotations sur le site collectivites-locales.gouv.fr
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2121,7 +2057,6 @@ La péréquation verticale concerne également la DGF des établissements public
 Les dispositifs de péréquation horizontale communaux visent à réduire les écarts de richesse entre les collectivités du bloc communal en prélevant une partie des ressources des communes et des EPCI les mieux dotés pour les reverser aux collectivités moins favorisées. Ce mécanisme, dont le coût pour l’État est nul, contribue à l’objectif de péréquation en répartissant de manière plus équitable les ressources au sein du bloc communal. Au fonds de solidarité des communes de la région Île-de-France (FSRIF), doté de 310 M€ en 2017 et destiné à réduire les inégalités entre les collectivités de la région Île-de-France, est venu s’ajouter depuis 2012 un dispositif à l’échelle nationale, le fonds national de péréquation des ressources intercommunales et communales (FPIC), dont l’objectif de ressources était fixé à 1 Md€ en 2017.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2017 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 71 -->
 
 ### La péréquation entre les départements
 
@@ -2176,7 +2111,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2017 -->
 
 Précisions méthodologiques
 
@@ -2197,7 +2131,6 @@ Au niveau départemental, la péréquation horizontale correspond au rapport ent
 Au niveau régional, le montant du fonds s’était établi à 87 € en 2016, contre 92 M€ en 2017, ce qui explique la légère progression de cet indicateur en 2017.
 
 <!-- p. 73 -->
-<!-- entete-page: ANNEXE 2 -->
 
 # Concours financiers de l'État aux collectivités territoriales
 
@@ -2206,7 +2139,6 @@ Au niveau régional, le montant du fonds s’était établi à 87 € en 2016, c
 ### CONCOURS FINANCIERS DE L'ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Concours financiers de l'État aux collectivités territoriales Annexe 2 PLR 2017 -->
 
 Avertissement
 
@@ -2258,4 +2190,3 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2017 Concours financiers de l'État aux collectivités territoriales Annexe 2 75 -->

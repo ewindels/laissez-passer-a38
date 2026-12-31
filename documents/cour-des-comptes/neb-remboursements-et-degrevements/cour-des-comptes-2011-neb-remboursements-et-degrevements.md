@@ -68,7 +68,6 @@ MISSION REMBOURSEMENTS ET DEGREVEMENTS 3
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 7 -->
 
 # Synthèse
 
@@ -89,7 +88,6 @@ Les dépenses peuvent relever de trois groupes distincts: celles qui sont liées
 [^1]: 1 Crédits de paiement hors fonds de concours, en exécution 2 Les remboursements et dégrèvements d’impôts locaux ont représenté 13,4 % des dépenses totales de la mission en 2011, contre 18,0 % en 2010. 3 Les remboursements et dégrèvements d’impôts d’Etat relevaient, en 2011, pour 13,6 % de politiques publiques, et pour 8,5 % de la gestion de l’impôt.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### 3 - Une prévision des dépenses difficile
 
@@ -104,7 +102,6 @@ En 2011, les dépenses exécutées ont été inférieures de 1,5 Md€ aux créd
 Une loi de finances rectificative (LFR II) a corrigé le classement des dépenses liées au régime du bénéfice mondial consolidé à hauteur de 740 M€, sans opérer un clair partage de ces dépenses entre l’action liée à la mécanique de l’impôt et celle liée à la politique publique correspondant à ce régime.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 9 -->
 
 La nomenclature détaillée d’exécution et les données comptables associées ne permettent pas d’inventorier les dépenses d’ordre comptabilisées sur les deux programmes. Elles ne permettent donc pas d’examiner la comptabilisation des dépenses et des recettes correspondantes dans le budget général et dans les comptes spéciaux disposant de recettes fiscales, tels les comptes de concours financier « Avances à l’audiovisuel public » et « Avances aux collectivités territoriales ».
 
@@ -119,7 +116,6 @@ L'administration a marqué un accord de principe sur la refonte de la nomenclatu
 Deux nouvelles recommandations sont formulées sur l’exercice 2011. La première vise à l’amélioration de l’information. Elle concerne les opérations « pour ordre », qui sont enregistrées en comptabilité budgétaire bien qu’elles ne se traduisent par aucun encaissement ni décaissement. La compréhension des dépenses de la mission et de ses relations avec d’autres comptes serait facilitée par une information détaillée sur les dépenses pour ordre qu’elle supporte, ainsi que sur les recettes pour ordre qui en sont les contreparties. L’autre recommandation concerne le traitement des nouveaux impôts locaux qui ont remplacé la taxe professionnelle.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### Appréciation de la Cour sur la gestion de la mission en 2011
 
@@ -138,7 +134,6 @@ Au regard des critères de régularité
 Sans relever d’irrégularités au regard des principes relatifs à la prévision et à la gestion des crédits conformément à leur spécialité, l’examen de l’exercice révèle des difficultés techniques d’imputation a priori et de partage des dépenses entre les différentes actions et sous actions. D’une part, la nomenclature des dépenses des deux programmes est insuffisamment détaillée. D’autre part, l’exercice 2011 a confirmé l’existence d’incertitudes de classement a priori entre des dépenses résultant de la mécanique de l’impôt et celles résultant des politiques publiques, au sein du programme des dépenses liées aux impôts d’Etat.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 11 -->
 
 Ces difficultés ont conduit à des corrections et réajustements techniques en LFR pour des montants significatifs en volume en 2010 et en 2011, et en part relative de l’action « Politiques publiques » des impôts d’Etat en 2011 (cas des BMC).
 
@@ -163,7 +158,6 @@ Des progrès restent à accomplir en matière d’analyse de l’efficacité de 
 \5. Mettre en évidence à des niveaux appropriés, au sein des actions, dans la nomenclature d’exécution des deux programmes revue à l’occasion de la bascule Chorus en 2012, les dégrèvements concourant à des politiques publiques bien identifiées.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 \6. Rendre compte dans le RAP de la mission, pour chaque dépense fiscale d’un coût total prévisionnel (part imputée et part restituée) de plus de 500 M€, de la part restituée, qui figure en dépenses de la mission, et de la fraction de cette part restituée se rapportant à des exercices antérieurs.
 
@@ -196,7 +190,6 @@ Les raisons pour lesquelles l’Etat peut être amené à restituer des sommes a
 [^4]: 4 Crédits de paiement hors fonds de concours, en exécution
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La catégorie « gestion de l’impôt » rassemble également les situations dans lesquelles l’Etat peut renoncer à recouvrer certaines créances :
 
@@ -217,7 +210,6 @@ En conséquence, les prévisions sont particulièrement délicates à réaliser,
 Même si les écarts entre la prévision et les dépenses exécutées ont un impact direct sur le solde budgétaire de l’Etat, l’analyse des écarts à la prévision est plus pertinente sur les recettes nettes d’impôts que sur les seuls remboursements et dégrèvements.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 15 -->
 
 ## I - LA PROGRAMMATION ET L’EXECUTION
 
@@ -248,7 +240,6 @@ Par rapport à l’exercice 2010, la réduction des dépenses provient essentiel
 [^5]: 5 Loi n° 2011-900 du 29 juillet 2011 (LFR I), Loi n° 2011-1117 du 19 septembre 2011 (LFR II), Loi n° 2011-1416 du 2 novembre 2011 (LFR III), Loi n° 2011-1978 du 28 décembre 2011 (LFR IV)
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### B - LA PROGRAMMATION DES CREDITS
 
@@ -289,7 +280,6 @@ a) Des ajustements aux dépenses observées
 L’augmentation attendue de l’IS dû en 2011 sur les bénéfices de l’année 2010 par rapport à l’IS dû en 2010 sur les revenus de l’année 2009 a conduit à anticiper une baisse des restitutions d’IS en 2011. La diminution des restitutions s’est confirmée en cours d’année et a conduit, dans le cadre de la LFR II, à réviser la cible de la sous-action en fonction des dépenses observées.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 17 -->
 
 Dès le début de l’année 2011, les remboursements de crédits de TVA se sont caractérisés par leur dynamisme. La prévision a donc été révisée deux fois à la hausse, en LFR II et en LFR IV. La révision à la hausse des remboursements s’est faite simultanément à celle des recettes brutes de TVA, la recette nette progressant également.
 
@@ -308,7 +298,6 @@ S’agissant des crédits d’impôt sur les sociétés (action Politiques publi
 [^6]: 6 La LFRI, avant cet amendement, prévoyait déjà l’obligation d’auto-liquidation sur l’ISF pour le droit à restitution acquis au 1er janvier 2012.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le montant de 740 M€ est, à lui seul, supérieur à l’évaluation de la dépense fiscale pour l’année 2011 qui figure dans le PLF 2011 (461 M€) ou dans le PLF 2012 (201 M€). Les dépenses enregistrées dans l’action « politiques publiques » du programme 200 correspondent en réalité à l’ensemble des restitutions d’IS consécutives à l’application du régime BMC, que ces restitutions relèvent de la mécanique de l’impôt ou des politiques publiques. Le chiffrage du gain procuré par le bénéfice du régime du BMC n’est pas identifié en exécution budgétaire8. Le régime du bénéfice mondial consolidé, qui était l’objet de nombreuses critiques en raison de son principe même et de son coût alors qu’il ne concerne que quatre entreprises, a été supprimé par la deuxième loi de finances rectificative pour 2011, en date du 19 septembre 2011, dont l’article 3 limite l’application du BMC aux exercices clos avant le 6 septembre 2011.
 
@@ -317,7 +306,6 @@ Par ailleurs, la fin du contentieux sur les achats de viande 9 a conduit, en cou
 [^7]: 7 Le régime du bénéfice mondial consolidé permet d’intégrer, dans le calcul du bénéfice, les pertes réalisées par des filiales étrangères. C’est un dispositif dérogatoire du droit commun, dont le bénéfice est subordonné à l'obtention d'un agrément accordé par la Direction de la Législation Fiscale. Il s’apparente donc à une politique publique. Ce dispositif a été supprimé pour les exercices clos à compter du 6 septembre 2011. 8 Dans les annexes « Evaluation des voies et moyens - Dépenses fiscales » au PLF, le coût du bénéfice mondial consolidé est évalué par « reconstitution de base taxable à partir de données déclaratives fiscales ». 9 La taxe sur les achats de viande a fait l’objet d’une procédure contentieuse portant sur la procédure suivie par l’Administration en 2004 pour retirer les dégrèvements qu’elle avait initialement accordés à tort. La procédure suivie n'était pas la même selon que le dégrèvement, annoncé à la société, avait été ou non comptabilisé. Par un arrêt du 16 mars 2011, le Conseil d’État a invalidé cette procédure s’agissant du retrait des dégrèvements annoncés mais non encore exécutés à la date du retrait (C.E. 16 mars 2011, n° 333860, 9ème et 10ème s.-s., S.A.S. Somadis c. / Ministre). En conséquence, la défense des litiges pendants devant les juridictions ne peut plus être poursuivie pour tous les dossiers où est en cause un dégrèvement non exécuté retiré selon cette procédure.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 19 -->
 
 #### 2 - Le programme 201 - impôts locaux
 
@@ -354,7 +342,6 @@ en compte des IFER, connaissance des acomptes de CVAE) ;
 Les dégrèvements de taxe d’habitation et les admissions en non-valeur ont été revus à la baisse en LFR III, de 60 M€ chacun, en fonction des dépenses observées.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### C - LES DEPENSES DE L’EXERCICE
 
@@ -393,7 +380,6 @@ Sur l’action 12, le principal écart concerne les crédits d’impôt sur l’
 En particulier, les remboursements de crédits d’impôt en faveur de la recherche se sont élevés à 1 421 M€ en 2011, dont 1 160 M€ en faveur des petites et moyennes entreprises. Au total, la dépense fiscale (imputation + restitution) relative au crédit d’impôt en faveur de la recherche s’élève à 2 853 M€ en 2011 alors qu’elle était prévue à 2 275 M€ dans le tome II de l’évaluation des voies et moyens du PLF pour 2012. Le coût du crédit d’impôt recherche (CIR) devrait d’ailleurs continuer à croître au cours des prochaines années. Les mesures prises dans le cadre du plan de relance, et prolongées jusqu’en 2010, ont permis aux entreprises de solder leurs créances de CIR. A partir de 2011, seules les PME peuvent bénéficier du remboursement intégral de leurs créances, les non-PME revenant dans le droit commun de l’imputation sur l’impôt ou du remboursement après trois ans. Les entreprises non PME sont ainsi en cours de reconstitution de stocks de créances, qui en régime de croisière, donneront lieu chaque année à des remboursements sur quatre millésimes différents. Le surcroît dans l’augmentation de la dépense fiscale pourrait être de l’ordre de deux milliards d’euros par an, à l’horizon de 2013 ou 2014, en l’état actuel des analyses de la Cour10.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 21 -->
 
 En sens inverse, les restitutions d’IS aux entreprises relevant du régime du bénéfice mondial consolidé (environ 750 M€) ont été légèrement inférieures à la prévision (900 M€).
 
@@ -406,7 +392,6 @@ L’action 13 concentre l’essentiel des écarts à la prévision, une sous-ex�
 [^10]: 10 La note d’exécution budgétaire relative à la mission interministérielle Recherche et enseignement supérieur présente des développements détaillés sur les perspectives d’évolution du coût du crédit impôt recherche.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les écarts sur les autres lignes s’expliquent davantage par des opérations exceptionnelles et des difficultés de prévision de certaines dépenses.
 
@@ -417,7 +402,6 @@ Quant à la ligne « Autres », les dépenses sont inférieures de 250 M€ à l
 [^11]: 11 taxe intérieure sur la consommation de gaz naturel
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 23 -->
 
 <!-- tableau id=p023-t198 pages=23 -->
 - **Titre** : 2 -  Le programme 201
@@ -436,7 +420,6 @@ L’écart le plus important concerne la première action, taxe professionnelle 
 Ces écarts importants s’expliquent par la nouveauté des dégrèvements issus de la réforme de la taxe professionnelle, qui sont enregistrés dans le programme 201 pour la première fois cette année, ce qui s’est traduit par des difficultés de prévision et de comptabilisation. Ainsi, s’agissant de l’écrêtement des pertes, il est possible qu’une partie des sommes aient été enregistrées dans la sous-action « autres dégrèvements », dont l'exécution est de 870 M€ pour une prévision à 410 M€, sans que l’on puisse le vérifier. Il n’est donc pas possible à ce stade de connaître exactement le montant comptabilisé au titre de l’écrêtement des pertes en 2011, ni si un effet report important doit être anticipé pour 2012. Si une erreur d’imputation s’est effectivement produite, cela signifie que les services gestionnaires des crédits ne maîtrisent pas suffisamment bien la nouvelle nomenclature budgétaire consécutive à la réforme de la taxe professionnelle. Il convient d’y remédier le plus rapidement possible, afin de s’assurer d’une correcte comptabilisation de l’écrêtement en 2012. Cela ne peut que conforter la Cour dans sa demande d’une nomenclature claire et détaillée, tant pour les besoins de la gestion en cours d’exercice que pour l’analyse des réalisations a posteriori.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En ce qui concerne les taxes foncières et la taxe d’habitation, les dépenses sont supérieures à la prévision, respectivement de 33 M€ et 86 M€, ce dépassement concernant essentiellement des recours contentieux et des remises gracieuses.
 
@@ -465,7 +448,6 @@ Sur la période 2007-2011, les mesures du plan de relance ont contribué à une 
 La nouvelle nomenclature du programme 200, en vigueur depuis 2010, a permis de regrouper les dépenses dans trois actions aux logiques distinctes : mécanique de l’impôt, politiques publiques, gestion de l’impôt. Néanmoins, au sein des actions, les informations sont relativement agrégées. En particulier, les différents crédits d’impôt d’IR ou d’IS ne sont pas distingués, hormis la PPE. La Cour a déjà recommandé que la ventilation des dépenses au sein de l’action « politiques publiques » soit affinée pour identifier de manière plus détaillée les conséquences de chacune des politiques publiques. L’administration a engagé une refonte des nomenclatures qui, lorsqu’elle sera mise en œuvre, devrait permettre d’identifier plus finement les dégrèvements concourant à des politiques publiques.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 25 -->
 
 Par ailleurs, la Cour avait également recommandé que des informations complémentaires soient publiées, par exemple dans les RAP. Il s’agissait d’une part de présenter la part restituée des dépenses fiscales les plus importantes et la fraction se rapportant à des exercices antérieurs, et d’autre part de détailler les créances admises en non valeur par impôt et par année de prise en charge. Ces informations sont disponibles, et mériteraient de figurer dans les RAP.
 
@@ -478,7 +460,6 @@ Il s’agit par exemple des situations dans lesquelles l’Etat renonce à recou
 D’autres écritures pour ordre sont enregistrées, relatives aux relations entre le programme 201 et le compte de concours financiers Avances aux collectivités territoriales, précisément le programme 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes. L’Etat recouvre les impôts locaux et garantit aux collectivités locales l’intégralité du montant qu’elles ont voté. Si l’Etat accorde à un contribuable un dégrèvement sur un impôt local, il doit en supporter le coût. Deux cas se présentent : si le contribuable a payé l’intégralité de son impôt, l’Etat verse au contribuable le montant du dégrèvement (il y a décaissement) ; si le contribuable a versé un montant d’impôt diminué du dégrèvement, alors l’Etat complète le versement du contribuable par un transfert, du programme 201 vers le programme 833, égal au montant du dégrèvement. Dans ce dernier cas, le budget général et le compte d’avances aux collectivités locales ayant une trésorerie commune, le transfert se fait sans décaissement : il y a dans ce cas une dépense et une recette pour ordre. Puisque l’Etat garantit aux collectivités locales l’intégralité du montant de l’impôt qu’elles ont voté, il lui revient également de supporter le risque de non-recouvrement des impôts locaux : l’admission en non valeur d’une créance d’impôt local se traduit par une dépense pour l’Etat, enregistrée sur le programme 201, dont la contrepartie est une recette du compte d’avances aux collectivités locales.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Actuellement, les systèmes d’information comptable ne permettent pas d’identifier les opérations pour ordre. Cette information serait pourtant utile, afin de mesurer l’importance de ces opérations, et de s’assurer de leur cohérence, notamment entre le programme 201 et le compte d’avances aux collectivités territoriales.
 
@@ -497,7 +478,6 @@ Présenter les dépenses d’intervention de l’Etat hors R et D liés à la m�
 Par ailleurs, la Cour avait également recommandé que les dépenses de remboursements et dégrèvements, pour celles qui sont relatives à la mécanique de l’impôt, soient déduites des dépenses d’intervention (titre 6) dans la présentation des dépenses ventilées par nature dans les documents annexés aux lois de finances. Les dépenses liées à la mécanique de l’impôt sont des restitutions automatiques aux contribuables, elles sont donc d’une nature très différente de celle des dépenses d’intervention classiques. Les dépenses d’intervention de l’Etat (titre 6) ont un montant global d’environ 150 Md€. Les remboursements d’excédents d’IS et de crédits de TVA dépassent 50 Md€, soit plus du tiers des dépenses de titre 6, ce qui accroît artificiellement l’ampleur des dépenses d’intervention de l’Etat. La Cour maintient donc cette recommandation d’identifier et de présenter des dépenses d’intervention nettes des dépenses liées à la mécanique de l’impôt.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 27 -->
 
 Présenter les recettes fiscales nettes des seuls remboursements et dégrèvements d’impôts d’Etat
 
@@ -520,7 +500,6 @@ croissance des dépenses « 0 valeur » ou « 0 volume »12, le même solde du b
 [^12]: 12 Par exemple, « Projet de loi de finances 2012 - Les chiffres clés », ministère de l’économie des finances et de l’industrie, ministère du budget, des comptes publics et de la réforme de l’Etat
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 S’agissant des impôts d’Etat, la déduction des remboursements et dégrèvements des recettes paraît justifiée puisqu’elle consiste à diminuer les recettes brutes d’impôts d’Etat des dégrèvements opérés sur ces mêmes impôts.
 
@@ -535,7 +514,6 @@ La Cour maintient donc sa recommandation : la présentation des recettes nettes 
 L’année 2011 est la première année d’application de la réforme de la taxe professionnelle au programme 201. Cela se traduit par l’apparition de dégrèvements sur les nouveaux impôts. Cela fait également apparaître une opération d’une nature nouvelle, les restitutions de CVAE. Ces restitutions, qui se produisent lorsque les acomptes versés sont supérieurs à l’impôt dû, sont comparables aux remboursements et dégrèvements de la catégorie « mécanique de l’impôt » du programme 200. Le traitement de ces restitutions dans l’exécution 2011 soulève deux questions.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 29 -->
 
 Les sommes relatives à ces restitutions ont été classées parmi les dépenses de titre 7, c’est-à-dire des dépenses d’opérations financières. Ce classement ne semble pas adapté. Les opérations financières recouvrent les prêts et avances, les dotations en fonds propres, les dépenses de participations financières. Les restitutions de CVAE ne relèvent d’aucune de ces catégories. Les restitutions de CVAE auraient dû être classées de façon homogène avec les autres remboursements et dégrèvements comparables.
 
@@ -546,7 +524,6 @@ Le mode d’enregistrement utilisé en 2011 a deux conséquences contraires. Le 
 En consolidant le budget général et le comptes d’avances aux collectivités locales, les montants de recettes et de dépenses s’équilibrent. Mais pris séparément, le budget général et le compte d’avances sont déséquilibrés par les écritures.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t191 pages=30 -->
 - **Titre** : Enregistrements de la CVAE (hors dégrèvements)
@@ -575,7 +552,6 @@ L’indicateur 1.1 « : Taux de demandes de remboursement de crédit TVA non imp
 L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours » traduit un allongement du délai de remboursement des crédits de TVA. Cet allongement est sans doute à relier à l’augmentation de 12 % du nombre de demandes de remboursement.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 31 -->
 
 Les deux derniers indicateurs, relatifs au taux de réclamations contentieuses traitées dans le délai d’un mois, pour l’impôt sur le revenu et la contribution à l’audiovisuel public d’une part, pour la taxe d’habitation d’autre part, sont en progression en 2011 et supérieurs à leurs cibles. L’administration traite donc de plus en plus rapidement les demandes contentieuses. Il faut néanmoins veiller, comme pour la TVA, à ne pas dégrader la qualité du traitement au seul bénéfice de la rapidité.
 
@@ -598,7 +574,6 @@ Les deux derniers indicateurs, relatifs au taux de réclamations contentieuses t
 Tous les indicateurs concernent la qualité du service rendu au contribuable. La Cour considère que l’analyse de l’efficacité de la gestion des remboursements et dégrèvements doit être intégrée à la mesure de la performance associée au programme 156.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ## III - LES RECOMMANDATIONS DE LA COUR
 
@@ -621,7 +596,6 @@ La recommandation visant à ne pas déduire les remboursements d’impôts locau
 En ce qui concerne la mention dans le RAP de la part restituée des dépenses fiscales d’un coût total prévisionnel (part imputée et part restituée) de plus de 500 M€, l’administration ne la juge pas souhaitable, les développements qui figurent dans le RAP étant nécessairement succincts. Par ailleurs, l’administration juge plus intéressant de publier les dépenses dans leur totalité et non pas leurs seules parts restituées. La Cour souhaite que les informations disponibles sur la ventilation des principales dépenses fiscales entre part restituée et part imputée soient publiées.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 33 -->
 
 ### B - RECAPITULATIF DES RECOMMANDATIONS
 
@@ -644,7 +618,6 @@ Recommandation n°5 : Mettre en évidence à des niveaux appropriés, au sein de
 Recommandation n°6 : Rendre compte dans le RAP de la mission, pour chaque dépense fiscale d’un coût total prévisionnel (part imputée et part restituée) de plus de 500 M€, de la part restituée, qui figure en dépenses de la mission, et de la fraction de cette part restituée se rapportant à des exercices  antérieurs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Nouvelles recommandations
 

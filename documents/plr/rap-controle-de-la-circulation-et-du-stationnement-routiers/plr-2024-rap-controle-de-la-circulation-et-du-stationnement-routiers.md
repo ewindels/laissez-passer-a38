@@ -154,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Contrôle de la circulation et du stationnement routiers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -173,7 +172,6 @@ Loi n° 2019-1317 du 28 décembre 2018 de finances pour 2019, article 89. Loi n�
 Loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021, article 2 ; Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, article 135.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -194,7 +192,6 @@ Après avoir été généralisée dans les services de l’État, la verbalisati
 Au total, 12,6 millions d’ACO initiaux ont été envoyés en 2024 (forces de sécurité intérieure, collectivités territoriales et autres services), chiffre stable par rapport à 2023.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 L’application PVe permet également la verbalisation non seulement de contraventions, mais également de certains délits routiers (conduite sans assurance, conduite sans permis, conduite avec permis non adapté). Cette application permet également la verbalisation de 11 autres délits non routiers et notamment du délit forfaitisé d’usage illicite de stupéfiants ainsi que les délits forfaitisés de la LOPMI.
 
@@ -205,7 +202,6 @@ Dans le cadre de la réforme de la décentralisation et de la dépénalisation d
 Les recettes engendrées contribuent à l’amélioration de la prévention à travers le financement par les collectivités territoriales, sur le programme 754 « contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières », d’opérations destinées à rendre plus sûrs la circulation et les transports en commun. Enfin le CAS contribue au désendettement de l’État, une partie du produit des amendes étant reversée au budget général (programme 755).
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Équilibre du compte et recettes
 
@@ -238,7 +234,6 @@ Les recettes engendrées contribuent à l’amélioration de la prévention à t
 Le solde comptable du compte s’établit au 31/12/2024 à 1 190 M€, soit +59 M€ par rapport au solde au 31/12/2023. Le solde budgétaire positif de 59 M€ en 2024 résulte de recettes (1 877 M€) supérieures aux dépenses (1 818 M€).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECETTES CONSTATEES ET JUSTIFICATION DES ECARTS
 
@@ -258,7 +253,6 @@ Le solde comptable du compte s’établit au 31/12/2024 à 1 190 M€, soit +59 
 Les recettes constatées en 2024 s’élèvent à 1 877 M€, soit +217 M€ par rapport à prévision de la LFI 2024. Cette hausse est la conséquence de la dynamique constatée sur les amendes forfaitaires majorées et les amendes hors radars.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -301,7 +295,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -333,7 +326,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -382,7 +374,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 751 : Structures et dispositifs de sécurité routière
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -421,7 +412,6 @@ Les résultats définitifs pour l’année 2024 seront publiés fin mai 2025.
 Au 31 décembre 2024, le parc des radars est composé de 4 753 équipements de terrain. La composition du parc évolue vers davantage de radars déplaçables ou mobiles que de radars fixes. Les radars tourelles sont désormais majoritaires et le nombre de radars fixes continue de décroître (641 radars fixes fin 2024 contre 2 180 fin 2015).
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 Le taux de disponibilité des équipements de contrôle automatisé des vitesses s’est établi à 85,82 % en moyenne en 2024, soit 4,77 points de moins qu’en 2023.
 
@@ -442,7 +432,6 @@ Le code de la route prévoit l’envoi de différents types de courriers destin�
 ##### INDICATEUR 1.3 : Disponibilité des radars
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -483,7 +472,6 @@ Deux vagues d’enquêtes par an (de 4 mois chacune) permettent la rédaction d�
 En 2023, la moyenne des vitesses pratiquées de jour par les véhicules de tourisme a baissé sur l’ensemble des réseaux, à l’exception des autoroutes de liaison, des routes à 2x2 voies et des entrées et sorties d’agglomération moyenne pour lesquelles les vitesses augmentent par rapport à 2022. Comme chaque année, il n’est pas possible de fournir des données provisoires concernant l’année 2024, les résultats d’une seule vague n’étant pas considérés comme représentatifs de l’année du fait de la saisonnalité des déplacements. Les résultats définitifs de l’année 2024 devraient être publiés au 3e trimestre 2025.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 #### INDICATEUR
 
@@ -521,7 +509,6 @@ La valeur de ce sous-indicateur correspond au rapport entre :
 - au dénominateur : nombre de dossiers d’infraction pour des infractions relevées au cours de l’année considérée par les dispositifs de contrôle automatisé des vitesses impliquant un véhicule immatriculé dans l’un des pays partenaires, auquel s’ajoute une estimation des plaques étrangères de pays partenaires parmi les plaques non reconnues et auquel on retire les dossiers d’infraction de non infraction, les dossiers d’infraction ré- immatriculés CACIR, les dossiers d’infraction avec règle de non-conformité validée et les dossiers d’infraction avec recatégorisation poids lourds – véhicules légers pour les véhicules reconnus avec une plaque étrangère de pays partenaires et estimés avec une plaque étrangère de pays partenaires parmi les plaques non reconnues.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les pays partenaires sont ceux échangeant les données d’immatriculation avec la France au titre des infractions routières. On dénombre 20 pays partenaires en 2023 : la Belgique, la Suisse, le Luxembourg, l’Allemagne, les Pays-Bas, l’Espagne, la Pologne, la Roumanie, l’Italie, l’Autriche, la Hongrie, la Slovaquie, la République tchèque, le Portugal, la Lituanie, la Lettonie, l’Estonie, l’Irlande, la Suède et le Danemark. Le Royaume-Uni n’est plus partenaire depuis janvier 2021.
 
@@ -560,14 +547,12 @@ Source des données : Délégation à la sécurité routière (DSR).
 Mode de calcul : il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain en état de fonctionnement et le nombre d’équipements de terrain mis en service. Ce ratio est calculé tous les jours de l’année et fait l’objet d’une moyenne arithmétique. L’objectif est de maintenir ce taux de disponibilité à 93 %, eu égard à la nécessité d’obtenir un juste équilibre entre le taux de disponibilité et les coûts de maintenance pour atteindre ce résultat.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ##### ANALYSE DES RESULTATS
 
 Contrairement à ce qui était attendu, la moyenne du taux de disponibilité en 2024 est de 85,52 %, en baisse de 4,77 points par rapport à 2023 (90,59 %). Cette forte baisse est essentiellement due à la forte hausse du vandalisme sur les radars vitesse. Le taux de disponibilité mensuel en 2024 est passé de 89,40 % en janvier 2024 à 79,88 % en décembre 2024.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -614,7 +599,6 @@ Contrairement à ce qui était attendu, la moyenne du taux de disponibilité en 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -676,7 +660,6 @@ Contrairement à ce qui était attendu, la moyenne du taux de disponibilité en 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -698,7 +681,6 @@ Contrairement à ce qui était attendu, la moyenne du taux de disponibilité en 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ## Justification au premier euro
 
@@ -743,7 +725,6 @@ Le programme 751 n’a fait l’objet d’aucun amendement à l’occasion de l�
 Un seul mouvement budgétaire a modifié l’enveloppe ouverte sur le programme 751, il s’agit de l’arrêté de reports du 14 mars 2024 qui a ouvert 82 381 € en AE et 3 153 556 en CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -790,7 +771,6 @@ Le dépassement s’explique principalement par deux facteurs :
 D’une part, le programme a été lancé en pleine période de pandémie COVID, ce qui a considérablement retardé la période de lancement du projet, et exigé une organisation complexe, sur plusieurs plateaux en lieu et place d’un lieu unique et des rotations de personnel. Il est extrêmement difficile de lancer un nouveau projet dans ces conditions et le programme a pris du retard dès le début du fait ce facteur.
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 D’autre part, le périmètre fonctionnel n’a cessé d’évoluer et de nouveaux développements, non prévus au démarrage du projet, se sont ajoutés :
 
@@ -811,7 +791,6 @@ D’autre part, le périmètre fonctionnel n’a cessé d’évoluer et de nouve
 Ces points ont été partagés et validés avec la la DINUM dans le cadre des instances de suivi du programme et sur « Panorama des grands projets numériques de l’État » https ://www.numerique.gouv.fr/publications/panorama-grands-projets-si/ Sans ces évolutions, il aurait été impossible d’absorber le choc démographique du « pic de naissances de l’an 2000 ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p030-t171 pages=30 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -847,7 +826,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les engagements non couverts par des paiements fin 2024 sont essentiellement des restes à payer relevant de l’action 01 « Dispositifs de contrôle ». En effet, les travaux de déploiement et de maintenance des radars s’effectuent sur plusieurs mois. Il est fréquent que la fin des prestations et le paiement interviennent au cours des années suivant celle de la commande. De plus, des commandes ont été passées en fin d’année 2024 afin d’assurer une couverture des premiers mois de l’année 2025 de manière à éviter toute rupture d’activité.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -894,7 +872,6 @@ Au 31 décembre 2024, 4 753 appareils étaient déployés :
 - 71 dispositifs de contrôle de franchissement de passage à niveau, comme en 2023 ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 - 396 radars autonomes (ou radars chantiers), soit une baisse de 48 équipements par rapport à 2023 ;
 
@@ -951,7 +928,6 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -988,7 +964,6 @@ Le poste « déploiement de nouveaux dispositifs » permet le financement :
 - des équipements associés aux dispositifs de contrôle (glissières de sécurité, panneaux, etc.) ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 - des travaux de génie civil et du raccordement aux différents réseaux.
 
@@ -1044,7 +1019,6 @@ Ces dépenses correspondent aux dépenses transverses relatives à la fois au d�
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1087,7 +1061,6 @@ L’Agence nationale de traitement automatisé des infractions (ANTAI) est un op
 Le programme 751 a versé à l’Agence 89,5 M€ conformément à la LFI 2024 (74,5 M€ en dépenses de fonctionnement et 15 M€ en dépenses d’investissement).
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 <!-- tableau id=p037-t157 pages=37 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1122,7 +1095,6 @@ DÉPENSES D’INVESTISSEMENT
 L’action 02 participe également au financement du programme d’investissements de l’ANTAI nécessaire à la sécurisation et à la modernisation de la chaîne de traitement des avis de contravention générés par le contrôle automatisé et au développement de nouveaux projets. Une subvention pour charges d’investissement de 15 M€ a été versée à l’ANTAI à ce titre par le programme 751.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p038-t167 pages=38 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Soutien au programme
@@ -1170,7 +1142,6 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation et de l
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1209,7 +1180,6 @@ Après correction, le montant des dépenses d’intervention exécutées sur l�
 - le projet SPAP-CONINT ayant pour objectif de mieux connaître les infractionnistes participant aux stages de permis à points afin de mieux intervenir : 235 252 € en AE et 94 101 € en CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 D’autre part, ces dépenses concernent également des actions relevant des mesures CISR 2023 sur les Outre-mer. Plusieurs études retenues dans le cadre de l’appel à projets d’études et de recherches de la DSR s’inscrivent dans ce cadre :
 
@@ -1248,7 +1218,6 @@ D’autre part, ces dépenses concernent également des actions relevant des mes
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 <!-- tableau id=p041-t157 pages=41 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1286,7 +1255,6 @@ Les dépenses d’investissement se sont élevées à 20,44 M€ en AE et 21,96 
 La réalisation du programme de modernisation des systèmes d’information de l’éducation routière et du permis de conduire (SI ERPC) s’est poursuivie en 2024, avec la passation d’un nouveau marché d’évolution pour trois années puis une année supplémentaire.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Le programme a été prolongé sur ses deux axes principaux, celui de la gestion de la formation et des examens, et celui de la gestion des droits à conduire.
 
@@ -1303,7 +1271,6 @@ Les développements de nouvelles fonctionnalités se sont poursuivis durant tout
 Enfin, l’application MesPointsPermis a été dotée de nombreuses informations attendues par les usagers, telles que le décompte des retraits de points, la date prévisionnelle de récupération des points et l’accès à son relevé d’information intégral (RII).
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1340,7 +1307,6 @@ Les crédits alloués aux autres opérateurs correspondent dans leur très grand
 # PROGRAMME 753 : Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1363,7 +1329,6 @@ Fin 2024, plus de 4 800 communes utilisaient ainsi une solution de verbalisation
 Par ailleurs, l’arrêté du 18 décembre 2023 modifiant l’arrêté du 20 mai 2009 portant création d’un traitement automatisé dénommé « Application de Gestion Centrale » (AGC) a permis l’extension de la solution de verbalisation électronique à d’autres agents verbalisateurs que les forces de sécurité intérieure et les polices municipales. Ainsi, de nombreux organismes au sein desquels certains agents sont autorisés, par le truchement de dispositions législatives et règlementaires, à constater par procès-verbal des infractions pour lesquelles l’action publique est éteinte par le paiement d’une amende forfaitaire sont devenus éligibles à la solution de verbalisation électronique et prennent progressivement l’attache de l’ANTAI. À titre d’illustration, l’ANTAI a d’ores et déjà conventionné avec le Ministère de l’agriculture et de la souveraineté alimentaire, l’Office Français de la Biodiversité (OFB), l’Office National des Forêts (ONF), les fédérations départementales des chasseurs, huit parcs nationaux, la société de Transport du Grand Longwy (TGL), la société de transport de Brest, la société d’économie mixte d’aménagement et de gestion du marché d’intérêt national de la région parisienne (SEMMARIS), l’Union Sociale de l’Habitat (USH) et le Conservatoire de l’Espace Littoral et des Rivages Lacustres (CELRL).
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 En sus, le processus de conventionnement s’avère en cours pour dix entités parmi lesquelles SNCF Gares & Connexions, Kéolis Bassin de Thau, l’Institut Français du Cheval et de l’Équitation (IFCE), la Fédération Nationale de Pêche, 4 conseils départementaux et les Agences Régionales de Santé (ARS).
 
@@ -1372,7 +1337,6 @@ Au total, 12,6 millions d’ACO initiaux PVe ont été envoyés en 2024 (forces 
 Au 1er janvier 2018, la décentralisation et la dépénalisation du stationnement payant sont entrées en vigueur en application de l’article 63 de la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM). Cette réforme donne aux collectivités la pleine compétence en matière de réglementation du stationnement payant et implique la suppression du procès-verbal (PV) à 17 euros en cas de non-respect des règles de paiement du stationnement. Le stationnement payant sur voirie est dépénalisé et l’usager qui ne règle pas son stationnement doit désormais s’acquitter d’une redevance pour occupation du domaine public appelée « forfait de post-stationnement » ou FPS. Dans le cadre de cette réforme, l’ANTAI a développé un nouveau système d’information et mis en place un conventionnement avec les collectivités qui se sont engagées dans la décentralisation du stationnement payant. Au 31 décembre 2024, 642 collectivités ont passé une convention avec l’ANTAI et près de 99 % de ces collectivités ont choisi de recourir à la prestation de l’ANTAI pour l’édition et l’envoi des avis de paiement de FPS, dont 29 collectivités qui ont mis en place le FPS minoré avec l’ANTAI. À ce titre, l’Agence a envoyé 16,3 millions d’avis de paiement en 2024, en hausse de +19,7 % par rapport à 2023. Cette augmentation s’explique par une activité soutenue due en particulier à la mise en place du tarif minoré par douze nouvelles collectivités en 2024 mais aussi à l’intégration des deux-roues motorisés dans le dispositif dans certaines communes importantes, notamment à Paris depuis septembre 2022 ainsi qu’à une augmentation du recours aux véhicules équipés d’un système LAPI (lecteur automatique de plaque d’immatriculation) par les collectivités. Les 1 % de collectivités restantes ont décidé d’assurer elles-mêmes ou par l’intermédiaire d’un prestataire privé la notification des avis de paiement de FPS. L’ANTAI intervient alors pour émettre les titres exécutoires et traiter les FPS majorés.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1381,7 +1345,6 @@ Au 1er janvier 2018, la décentralisation et la dépénalisation du stationnemen
 ##### INDICATEUR 1.1 : Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’Etat en avis de contravention
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1422,14 +1385,12 @@ Cet indicateur comprend également les infractions n’impliquant pas de véhicu
 En 2024 les services de l’État ont relevé près de 5,1 millions d’infractions (DIF), un nombre stable par rapport à 2023 (5,1 millions), générant un peu moins de 4,8 millions d’avis de contravention (ACO) initiaux, soit une très légère hausse de 0,4 % par rapport à 2023. Les infractions liées au Covid-19 anciennement comprises dans le groupe « Infractions diverses » ne sont plus verbalisées depuis le 30 juillet 2022.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Le ratio ACO/DIF 2024 pour les services de l’État (98,2 %) est supérieur à l’objectif de 96 %. Ce ratio est également supérieur de 0,5 point au ratio de 2023. (97,7 %)
 
 Depuis fin 2017, les outils de verbalisation ont été remplacés progressivement par des équipements plus performants dans le cadre du projet de mobilité NEO (nouvel équipement opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi-applicatifs intègrent le logiciel PVe en lieu et place des anciens PDA et favorisent l’exécution du service en tout temps et en tout lieu, en offrant plus de mobilité aux agents et davantage de proximité avec les citoyens. Fin décembre 2024, l’Agence comptait, pour les agents des forces de l’ordre nationales (police et gendarmerie) 111 674 terminaux NEO opérationnels et utilisant l’application PVe (ayant adressé au moins un message d’infraction en 2024).
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ## Présentation des crédits
 
@@ -1475,7 +1436,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p052-t164 pages=52 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -1504,7 +1464,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 ## Justification au premier euro
 
@@ -1539,7 +1498,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 La dotation prévue dans le projet de loi de finances initiale pour 2024 (26,2 M€) n’a pas été modifiée au cours du débat parlementaire.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1575,12 +1533,10 @@ La dotation prévue dans le projet de loi de finances initiale pour 2024 (26,2 M
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 La dépense correspond au versement d’une subvention pour charges de service public à l’Agence nationale de traitement automatisé des infractions, opérateur de l’État. Elle s’exécute en AE = CP. Le programme ne présente donc pas de restes à payer en fin d’année.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1624,14 +1580,12 @@ Ces crédits ont permis à l’ANTAI de financer l’ensemble des dépenses de f
 Le détail de ces dépenses est présenté dans la partie « Opérateurs » du présent document (cf. infra).
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
 1 M€ ont été consommés en subvention pour charges d’investissement afin de financer les investissements.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1678,7 +1632,6 @@ Le détail de ces dépenses est présenté dans la partie « Opérateurs » du p
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 <!-- tableau id=p059-t113 pages=59 -->
 |  | Prévision ETP | Réalisation ETP |
@@ -1695,7 +1648,6 @@ De plus, 1 ETPT supplémentaire hors plafond d’emplois a été autorisé au bu
 Au 31 décembre 2024, l’exécution du plafond d’emplois législatif de l’ANTAI s’établit à 54,5 ETPT et celle des emplois hors plafond à 13,2 ETPT. En 2024, le schéma d’emplois réalisé a permis de recruter le renfort qui n’avait pu l’être dès 2022 et 2023 pour engager les travaux préparatoires à la production des nouvelles amendes forfaitaires délictuelles, ainsi que les effectifs supplémentaires prévus en LFI 2024.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Opérateurs
 
@@ -1726,7 +1678,6 @@ L’Agence a continué d’être fortement mobilisée, avec ses partenaires, pou
 En termes de volumétrie, le niveau global de l’activité de l’année 2024 sur les quatre chaînes de traitement est quasi équivalent à celui de l’année 2023.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 S’agissant du contrôle automatisé, environ 14,1 millions d’avis de contravention (ACO) ont été envoyés pour une prévision initiale de 17,7 millions. Cela représente une forte baisse de -15,8 % par rapport à 2023 en raison de l’arrêt de certains radars au cours du second semestre 2024.
 
@@ -1749,7 +1700,6 @@ Conformément aux règles applicables aux opérateurs de l’État en matière d
 S’agissant du schéma pluriannuel de stratégie immobilière (SPSI) de l’Agence, il a été validé par le conseil d’administration du 13 mars 2020. Les grandes orientations de ce SPSI portent sur le maintien des services de direction et de pilotage à Paris intra-muros, la refonte des conditions d’occupation du CNT et le renforcement de la politique environnementale. Les nouvelles orientations stratégiques du prochain SPSI devraient être présentées courant 2025 au conseil d’administration de l’Agence.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p062-t165 pages=62 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -1781,7 +1731,6 @@ S’agissant du schéma pluriannuel de stratégie immobilière (SPSI) de l’Age
 - 4 M€ au titre des financements de la LOM (1 M€ du programme 203 et 3 M€ du programme 349).
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -1827,7 +1776,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p064-t151 pages=64 -->
 - **Titre** : TRESORERIE
@@ -1881,7 +1829,6 @@ Au 31/12/2024, le niveau de la trésorerie est stable (61,1 M€), mais reste pl
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 65 -->
 
 <!-- tableau id=p065-t151 pages=65 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -1945,7 +1892,6 @@ Au 31/12/2024, le niveau de la trésorerie est stable (61,1 M€), mais reste pl
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### AUTORISATIONS BUDGETAIRES
 
@@ -1982,7 +1928,6 @@ Les dépenses 2024, qui s’élèvent à un total de 148,4 M€ en CP, se répar
 - Les dépenses d’éditique (69,1 M€ en CP), qui constituent le poste principal de l’ANTAI, recouvrent les prestations d’éditique, d’affranchissement, de traitement du retour courrier et d’identification des plaques liées à la production des avis de contravention. Ce poste de dépense est très dépendant de l’évolution du nombre d’avis de contravention traités.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 - Les dépenses d’exploitation informatique (57,8 M€ en CP) représentent le deuxième poste de l’Agence et rassemblent l’ensemble des prestations informatiques liées aux différentes applications gérées par l’agence : les systèmes d’information Cœur, Partenaires, Parcours numérique et Paiement.
 
@@ -2014,7 +1959,6 @@ Les dépenses 2024, qui s’élèvent à un total de 148,4 M€ en CP, se répar
 # PROGRAMME 754 : Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2025,7 +1969,6 @@ Directrice générale des collectivités locales
 Responsable du programme n° 754 : Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2046,14 +1989,12 @@ Les produits destinés aux conseils départementaux, aux communes de plus de 10 
 Les dernières données disponibles à cet égard concernent l’exercice 2022, au titre duquel plus de 6 500 opérations ont été financées par des communes et groupements de moins de 10 000 habitants. Celles-ci concernent notamment l’installation de radars pédagogiques (près de 300 opérations), l’aménagement de carrefours (320 opérations), les travaux d’aménagement en zone scolaire (420 opérations), les opérations d’installation et de développement de signaux (825 opérations), 450 opérations d’aménagement de parcs de stationnement ou encore l’aménagement de cheminement piétonniers (1 000 opérations). 54 % de ces opérations correspondent à des travaux divers commandés par les exigences de la sécurité routière (travaux d’aménagement de routes départementales ou de voirie communale, implantation de ralentisseurs, création de pistes cyclables protégées, etc.).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observatoire des finances et de la gestion publique locales (OFGL), publié au mois de juillet 2024 ne permet pas de savoir combien les communes de 10 000 habitants ou plus ont consacré en 2023 dans l’investissement relatif aux voiries et aux routes. Toutefois, ce rapport précise que les communes de 3 500 habitants ou plus ont consacré en 2023 près de 2 478 M€ dans l’investissement relatif aux voiries et aux routes. A l’instar de l’AFIT France, ces collectivités ont donc investi dans l’amélioration et la sécurisation du réseau routier largement plus que les recettes perçues au titre de la police de la circulation.
 
 Il s’agit de multiples opérations de sécurisation quotidienne décidées au niveau local, d’ampleur financière parfois modeste. Les niveaux communaux et départementaux sont les plus à même de déterminer les besoins les plus prégnants en raison de leur connaissance des réseaux acquise en tant que gestionnaire de voirie.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
 ## Présentation des crédits
 
@@ -2101,7 +2042,6 @@ Il s’agit de multiples opérations de sécurisation quotidienne décidées au 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p074-t164 pages=74 -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -2141,7 +2081,6 @@ Il s’agit de multiples opérations de sécurisation quotidienne décidées au 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 75 -->
 
 <!-- tableau id=p075-t136 pages=75 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2152,7 +2091,6 @@ Il s’agit de multiples opérations de sécurisation quotidienne décidées au 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -2191,7 +2129,6 @@ La particularité du programme 754 réside dans le fait que le produit des amend
 D’une part, les sommes mises en répartition au titre des amendes de police et versées annuellement aux collectivités locales correspondent au produit effectivement recouvré au cours de chaque exercice. Aussi, un crédit d’un montant prévisionnel est-il inscrit en loi de finances initiale, calculé à partir d’une estimation du produit des amendes à recouvrer. Un premier ajustement est effectué en loi de finances rectificative ou de fin de gestion de l’année n, le cas échéant. Un ajustement définitif est réalisé dans la loi de règlement.
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 77 -->
 
 D’autre part, plusieurs répartitions sont effectuées au cours d’un même exercice :
 
@@ -2204,7 +2141,6 @@ Les crédits non utilisés en 2024 s’élèvent à 450 794 404 € en AE et 452
 Cependant, le montant des crédits demandés en report pour être versés aux communes et groupements au titre de la répartition des amendes de police qui aura lieu au deuxième trimestre 2025, ne s’élève qu’à 445 300 056 € en AE et 447 147 844 € en CP. En effet, ils doivent être minorés de 5 494 348 € de recettes prévues en 2023 mais finalement non constatées.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -2240,12 +2176,10 @@ Cependant, le montant des crédits demandés en report pour être versés aux co
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 79 -->
 
 Au 31 décembre 2024, 1 847 787,79 € de CP à payer pour des AE engagés en 2024.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -2275,7 +2209,6 @@ Par ailleurs, en application de l’article L. 2334-25 du CGCT, un décret en Co
 - Pour la circulation routière : a) étude et mise en œuvre de plans de circulation ; b) création de parcs de stationnement ; c) installation et développement de signaux lumineux et de la signalisation horizontale ; d) aménagement de carrefours; e) différenciation du trafic; f) travaux commandés par les exigences de la sécurité routière; g) Études et mise en œuvre d’expérimentations de zones d’actions prioritaires pour l’air prévues à l’article L. 228-3 du code de l’environnement ; h) Réalisation, aménagement, rénovation et sécurisation d’itinéraires cyclables ou piétons.
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 81 -->
 
 Selon les dispositions de l’article 1er du décret 2009-115 du 30 janvier 2009, les crédits reversés aux départements, aux métropoles, aux régions d’outre-mer et à plusieurs collectivités territoriales uniques peuvent être utilisés au financement des investissements suivants : a) Aménagements et équipements améliorant la sécurité des usagers et l’accès aux réseaux de transport en commun, y compris la création, l’amélioration ou l’aménagement de points d’arrêt pour les usagers b) Aménagements de sécurisation des infrastructures et de leurs équipements, aménagement de carrefours, différenciation du trafic ;
 
@@ -2309,7 +2242,6 @@ le P754 (contribution à l’équipement des collectivités pour l’améliorati
 # PROGRAMME 755 : Désendettement de l'État
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2332,7 +2264,6 @@ La LFI 2024 a ouvert 627 M€ sur le programme 755. Afin de tenir compte des con
 En fin de gestion, les recettes encaissées et affectées au programme 755 en 2024 s’élèvent à 729 M€. Les décaissements depuis le même programme (c’est-à-dire le versement au budget général sur la base des recettes constatées à fin novembre) s’élèvent à 715 M€, respectant ainsi le plafond fixé en LFG pour 2024. Le reliquat de +14 M€ abonde le solde budgétaire du CAS.
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 85 -->
 
 ## Présentation des crédits
 
@@ -2380,7 +2311,6 @@ En fin de gestion, les recettes encaissées et affectées au programme 755 en 20
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p086-t164 pages=86 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -2419,7 +2349,6 @@ En fin de gestion, les recettes encaissées et affectées au programme 755 en 20
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 87 -->
 
 <!-- tableau id=p087-t136 pages=87 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2430,7 +2359,6 @@ En fin de gestion, les recettes encaissées et affectées au programme 755 en 20
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -2469,7 +2397,6 @@ Afin de tirer les conséquences de l’ajustement à la hausse de la prévision 
 Les recettes réellement encaissées et affectées au programme 755 en 2024 s’élèvent à 729 M€. Les décaissements depuis le même programme (c’est-à-dire le versement au budget général sur la base des recettes constatées à fin novembre) s’élèvent à 715 M€, respectant ainsi le plafond fixé en LFG pour 2024. Le reliquat de +14 M€ abonde le solde budgétaire du CAS.
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 89 -->
 
 ### Dépenses pluriannuelles
 
@@ -2505,7 +2432,6 @@ Les recettes réellement encaissées et affectées au programme 755 en 2024 s’
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 

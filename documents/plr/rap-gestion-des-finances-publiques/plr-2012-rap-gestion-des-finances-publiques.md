@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -120,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion des finances publiques et des ressources humaines
 
@@ -134,7 +132,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -151,7 +148,6 @@ La qualité de service, et notamment la simplification permanente des différent
 En 2012, les comptes de l’État ont été certifiés par la Cour des comptes qui a maintenu ses réserves. Toutefois de 13 en 2006, ce nombre de réserves aura quasiment diminué de moitié depuis. Ces résultats qui reflètent la qualité des comptes de l’État constituent un atout dans un contexte de demande croissante sur la sincérité et la transparence des comptes publics de la part des citoyens, de la représentation nationale comme des observateurs extérieurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Gestion des finances publiques et des ressources humaines 9 -->
 
 L’année 2012 a également été marquée par le franchissement d’une étape importante de la réforme comptable de l’État avec la bascule au 1er janvier de sa comptabilité générale au sein de CHORUS, son nouveau système d’information financière et des travaux d’ampleur réalisés en particulier en matière de reprise des données et de formation. Cette mise en œuvre permet une meilleure application de la loi organique relative aux lois de finances : comptabilité générale en droits constatés, imbrication plus importante des trois comptabilités, traçabilité et auditabilité renforcée. En matière de politique immobilière de l’État, d’importants travaux de fiabilisation de l’inventaire immobilier ont été réalisés dans Chorus en 2012 afin de renforcer la bonne connaissance du parc immobilier de l’État. La dynamisation de la politique immobilière de l’État a conduit également à établir un programme de cessions à partir des biens identifiés comme devenus inutiles ou inadaptés aux besoins de l’État. Enfin, le nombre de conventions d’utilisation pour les immeubles domaniaux proposées à la signature continue de progresser dans le respect des objectifs fixés. 3) Améliorer la qualité des services rendus aux usagers et aux partenaires de l'État et des collectivités locales
 
@@ -166,7 +162,6 @@ Dans un contexte économique difficile, les délais de paiement des dépenses pu
 Dès le début de l’été 2012, signe d’une volonté de changement, le Premier ministre a demandé aux inspections générales des finances, de l’administration et des affaires sociales de lui remettre un rapport sur le bilan de la révision générale des politiques publiques (RGPP) et les conditions de réussite d’une nouvelle politique de réforme de l’État. Parallèlement, le 1er août 2012, il a demandé à chaque membre du Gouvernement d’identifier les missions qui devaient rester de la responsabilité de la puissance publique et celles dont le transfert aux collectivités territoriales serait pertinent, en vue du projet de loi sur la décentralisation. Il a également souhaité voir émerger des propositions pour renforcer la déconcentration et développer la modernisation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 Le séminaire gouvernemental du 1er octobre 2012 a été l’occasion de définir la feuille de route concernant la modernisation de l’action publique. Le Gouvernement s’est ainsi fixé une nouvelle ambition pour une action publique plus cohérente et plus efficace, inscrite dans un cadre respectueux de la trajectoire de redressement des finances publiques. Dans un contexte économique difficile, le Gouvernement a souhaité fixer de nouveaux objectifs et un changement radical de méthode, articulés autour de quatre principes : inscrire la modernisation dans la durée ; partir des besoins des citoyens et des usagers ; restaurer la responsabilité des acteurs de l’action publique ; rétablir la confiance entre l’État et les agents publics et redonner toute sa place à la concertation. Le 18 décembre 2012, au cours de la première réunion du comité interministériel de modernisation de l’action publique (CIMAP), le Gouvernement a décidé 50 mesures de modernisation et identifié 5 axes de travail :
 
@@ -183,7 +178,6 @@ Le séminaire gouvernemental du 1er octobre 2012 a été l’occasion de défini
 La mise en place de la direction générale des Finances publiques (DGFiP), issue de la fusion des réseaux de l’ex-direction générale des Impôts (DGI) et de l’ex-direction générale de la Comptabilité publique (DGCP), est aujourd’hui achevée. Cette réforme a permis d’offrir aux contribuables un guichet fiscal unifié, d’enrichir le service rendu aux élus locaux, de renforcer l’efficacité de l’État et d’améliorer les perspectives professionnelles des agents au sein de cet ensemble élargi. En 2012, la création des directions régionales ou départementales des finances publiques (DRFiP ou DDFiP) a été complétée avec la mise en place des directions locales des finances publiques dans les collectivités d’outre-mer et de la DRFiP de Mayotte, instituées par arrêtés du 14 février 2012. Au niveau infra-départemental, les guichets fiscaux uniques ont été mis en place parallèlement dans les structures opérationnelles. Dans les villes où préexistaient centres des impôts et trésoreries, des services des impôts des particuliers (SIP) ont été créés en réunissant les compétences fiscales des deux anciennes structures (plus de 700 SIP en 2012). Ce mouvement complétait la création d’un accueil fiscal de proximité mis en place, sur tout le territoire, dans les trésoreries rurales de proximité et de 104 pôles de recouvrement spécialisé (PRS) qui assurent les missions de recouvrement complexe ou à fort enjeu, à la fois pour les particuliers et les professionnels. Par ailleurs, une offre de services enrichie est déclinée auprès des collectivités locales, dans le cadre du comité local fiscal et financier des élus locaux. D’ores et déjà, ceux-ci reçoivent depuis 2009, une information plus précoce sur les bases d’imposition aux impôts locaux.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Gestion des finances publiques et des ressources humaines 11 -->
 
 #### 2. Les réformes destinés à faciliter le lien avec les usagers
 
@@ -218,7 +212,6 @@ Le chantier de dématérialisation des échanges avec les collectivités locales
 3 867 organismes publics locaux ont adhéré au dispositif de titres payables sur internet (TIPI). Afin d’accompagner et d’amplifier ce déploiement en offrant une palette de moyens de paiement élargie, la DGFiP a ouvert un site internet qui permet aux usagers de payer en ligne leurs redevances et produits locaux. Les résultats sont d’ores et déjà probants : forte croissance du nombre de transactions et des montants encaissés (près de 25 % par mois).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 #### 3. La rationalisation des fonctions supports de l’État
 
@@ -241,7 +234,6 @@ Une autre novation administrative d’ampleur en matière de fonctions support e
 Les achats de l’État et des établissements publics constituent un des leviers d’amélioration de la gestion des finances publiques ainsi qu’un outil majeur de notre politique économique, sociale et environnementale. Avec la création en 2009 du service des achats de l’État (SAE) et la désignation de responsables ministériels des achats (RMA) dans chaque ministère, une démarche de transformation des achats publics a été lancée. Cette démarche s’est traduite d'ores et déjà par l’identification d’économies significatives et mesurables et la réalisation de certaines d’entre elles. Des initiatives de soutien aux PME et d’achats responsables ont permis d’illustrer le rôle important des achats dans la mise en œuvre de ces politiques publiques. Afin de maintenir la capacité d'initiative de l’État et des opérateurs dans le cadre défini par la trajectoire des finances publiques, le mouvement de professionnalisation engagé depuis quelques années sera amplifié, afin de disposer d’une fonction achat efficace, disposant d’un appui hiérarchique fort, impliquée dans les projets stratégiques et fondée sur l’adhésion.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Gestion des finances publiques et des ressources humaines 13 -->
 
 Ceci comporte plusieurs aspects :
 
@@ -274,7 +266,6 @@ Cette réforme consiste à mettre en place une véritable politique immobilière
 La modernisation de la fonction financière de l’État, via le progiciel CHORUS, se poursuit. Le déploiement de cette application, partagée par tous les acteurs de la chaîne financière publique, s’est achevé lors de la 6e et dernière vague de déploiement qui a concerné 20 000 nouveaux utilisateurs. Il intègre la nécessité de repenser l’organisation des fonctions financières, en vue d’optimiser le portage du nouveau système. L’enjeu est à la fois qualitatif (du fait de l’implication de Chorus sur la qualité des comptes), et économique, en favorisant les mutualisations dans les ministères et les services déconcentrés, en particulier avec la création de centres de services partagés mutualisant l’exécution des décisions financières prises par les responsables de programme, de budget opérationnel de programme ou d’unité opérationnelle. Depuis janvier 2012, le système d’information CHORUS permet de tenir la comptabilité de l’État et de répondre aux exigences de la LOLF.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 #### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -322,7 +313,6 @@ La modernisation de la fonction financière de l’État, via le progiciel CHORU
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Gestion des finances publiques et des ressources humaines 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -376,12 +366,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Gestion des finances publiques et des ressources humaines 17 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -469,10 +457,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Gestion des finances publiques et des ressources humaines 19 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -568,10 +554,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 156 -->
 
 # Gestion fiscale et financière de l’État et du secteur public local
 
@@ -590,7 +574,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -611,21 +594,18 @@ Les principales fonctions du programme sont de réaliser l’assiette, le recouv
 - La qualité de service, et notamment la simplification permanente des différentes modalités déclaratives offertes aux usagers, a permis, malgré un contexte économique difficile, de soutenir le développement du civisme fiscal. Ainsi, la proportion des particuliers ayant respecté leurs obligations déclaratives en matière d'impôt sur le revenu s’inscrit pleinement dans la tendance haussière observée depuis 2007, en s’affichant en 2012 à 98,42 %, au-delà de la cible fixée (≥ 98 %). L’accomplissement volontaire des obligations fiscales par les contribuables particuliers se traduit également dans le taux de paiement des impôts des particuliers, lequel continue de s’afficher au-delà de l’objectif fixé (98,64 % en 2012 pour un objectif de 98,5 %). Du côté des entreprises, le taux de paiement des impôts des professionnels se maintient à un haut niveau (98,38 % contre 98,36 % en 2011), tandis que le taux d'usagers professionnels respectant leurs obligations déclaratives progresse (95,75 % contre 95,57 % en 2011) pour s’établir à un niveau satisfaisant au regard tant du contexte économique dans lequel il s’inscrit que de l’objectif fixé (95,75 %).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local RAPPORT ANNUEL DE PERFORMANCES Programme n° 156 23 -->
 
 - La facilitation de l'impôt se maintient à un haut niveau en 2012, comme en témoignent les résultats issus du déploiement du référentiel Marianne à la DGFiP (l’indicateur 3.1 “ Respect du référentiel Marianne ” s’établit à 85,2 %, pour un objectif initial de 70 %). L’administration électronique continue de progresser et, avec elle, l’amélioration de la qualité de service offerte aux usagers. En 2012, plus de 12,8 millions de déclarations des revenus ont été déposées en ligne (pour un objectif de 12,5 millions). Les usagers ont, par ailleurs, été 2 millions à opter pour ne plus recevoir l’exemplaire papier de leur déclaration des revenus et le passage direct de la déclaration en ligne au paiement en ligne a progressé de 30 % par rapport à 2011. L’offre de service a encore été élargie en 2012, d’une part, avec la possibilité de déclarer par smartphone pour les usagers qui n’ont aucune modification ou complément à apporter à leur déclaration des revenus et, d’autre part, avec l’ouverture d’un nouveau service de télécorrection qui permet aux télédéclarants de déposer une déclaration en ligne rectificative de fin juillet à fin novembre sans avoir à joindre de pièces justificatives. En matière de moyens de paiement dématérialisés, la politique de l’offre et les campagnes de promotion menées en 2012 ont également porté leurs fruits : le nombre total de télépaiements progresse de 25 % par rapport à 2011. Pour les particuliers, le taux de paiement dématérialisé des impôts des particuliers s’élève de près de deux points à 56,86 % (pour un objectif de 54 %). Pour les professionnels, l’année 2012 a été marquée par la poursuite de la généralisation de l’obligation de télédéclarer et télépayer. Ainsi, depuis le 1er octobre 2012, toutes les entreprises soumises à l’impôt sur les sociétés, quel que soit leur chiffre d’affaires, doivent télédéclarer et télérégler la TVA. Elles sont également tenues de transmettre sous forme dématérialisée leurs demandes de remboursement de crédit de TVA et de télépayer l’impôt sur les sociétés (IS) et la taxe sur les salaires (TS). Ce contexte favorable trouve naturellement sa traduction dans les résultats à fin 2012 : près de 1,9 million d'entreprises adhérentes aux téléprocédures TVA (contre 1,3 million à fin 2011), et 89,42 % de la TVA, de l’IS et de la TS recouvrés par télérèglement (contre 84,90 % à fin 2011) pour un objectif de 78 %. Par ailleurs, les deux procédures de délivrance d’attestations en ligne via le compte fiscal des professionnels (attestations de régularité fiscale et de résidence fiscale) ont également rencontré un vif succès en 2012 en ce qu’elles permettent de simplifier et d’accélérer les démarches administratives des usagers.
 
 - La lutte contre la fraude est une priorité stratégique tant en raison de son impact sur les finances publiques que pour des raisons d’équité sociale, la fraude portant atteinte à la solidarité nationale et aux conditions de la concurrence entre les opérateurs économiques. L’année 2012 a constitué une étape essentielle dans la démarche globale de renforcement de la lutte contre la fraude et l’optimisation en matière fiscale. Ainsi, au plan international, la France a poursuivi son action à l’encontre des paradis fiscaux en mettant en œuvre de façon volontariste l’assistance administrative avec les pays ayant récemment conclu des accords d’échange de renseignements permettant, notamment, l’accès aux informations bancaires (38 conventions d’assistance administrative étaient signées au 31 décembre 2012 dont 35 entrées en vigueur). En 2012, l'utilisation de ces nouveaux accords s'est traduite par l'envoi de 777 demandes de renseignements. L’expérience issue de cette démarche permet à la France de participer activement au travail de revue par les pairs de l’OCDE visant à évaluer au niveau international l’application effective, par ces États, des engagements pris. En parallèle, les mesures législatives de lutte contre la fraude fiscale adoptées dans la loi de finances rectificative du 29 décembre 2012 permettent de lutter plus efficacement contre l’évasion et la fraude fiscales via des comptes bancaires à l’étranger non déclarés : les nouvelles mesures permettent d’accéder aux relevés bancaires de contribuables ayant omis de déclarer des comptes à l’étranger et d’inciter ces derniers à révéler l’origine des fonds. A défaut, les sommes concernées seront taxées selon le régime des donations (taux de 60 %). La prescription est allongée à dix ans pour les impôts patrimoniaux dans ces situations. La lutte contre la fraude à la TVA s’est par ailleurs intensifiée par la montée en puissance du dispositif EUROFISC, réseau communautaire d’échange d’informations multilatéral et décentralisé.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 Au plan national, la DGFiP a poursuivi en 2012 sa contribution à l’action de l’État contre l’économie souterraine et la délinquance organisée. Ainsi, elle a procédé au renforcement de ses effectifs positionnés au sein des groupes d’intervention régionaux. Ces structures interministérielles sont dirigées opérationnellement par des fonctionnaires du ministère de l’intérieur et regroupent en leur sein des agents des douanes et 39 agents de la DGFiP aux côtés des agents et officiers de police judiciaire. En outre, le Premier ministre a annoncé, le 22 octobre 2012, le renforcement des moyens du GIR de Corse dans le cadre du plan de lutte contre la criminalité en Corse. La procédure judiciaire d’enquête fiscale, créée en 2010 pour lutter contre les fraudes fiscales complexes et dont les résultats sont très positifs (139 plaintes déposées pour des enjeux financiers de plusieurs centaines de millions d’euros, 20 M€ de saisies pénales réalisées), a vu son champ de compétence élargi à l’ensemble des manœuvres visant à égarer l’administration, et notamment les fausses domiciliations à l’étranger. La dynamique de coopération entre les services fiscaux et douaniers d’enquêtes et de contrôles, déjà ancienne et relancée par la signature le 3 mars 2011 du protocole national par les deux directeurs généraux, s’est  également poursuivie en 2012 :  un accès croisé à certaines bases de données informatiques a été mis en place afin de permettre aux agents de chaque administration d’accéder depuis leur poste de travail aux informations détenues par l’autre. Enfin, les mesures législatives adoptées dans la loi de finances rectificative du 29 décembre 2012 précitée permettent, d’une part le renforcement de la lutte contre les activités occultes et les circuits économiques frauduleux (le champ de la procédure de flagrance fiscale, qui sécurise le recouvrement en cas de fraude grave, est étendu, et les biens immobiliers sont désormais concernés), d’autre part l’adaptation du contrôle fiscal à la dématérialisation de l’économie (à compter du 1er janvier 2014, en cas de vérification de comptabilité, obligation sera faite aux entreprises qui tiennent leur comptabilité sous forme dématérialisée de la présenter sous cette forme). L’action conduite par la DGFiP durant l’année 2012 témoigne de cette détermination. En particulier, le pourcentage des contrôles réprimant les fraudes les plus caractérisées s'élève à 31,4 % (pour un objectif de 29 %) et démontre l’appropriation forte par tous les acteurs concernés au sein de la DGFiP, des services de recherche à ceux de contrôle, de la connaissance des schémas et pratiques frauduleuses. Le recouvrement des créances qui caractérise les efforts faits par les acteurs du contrôle et du recouvrement, en liaison étroite, pour donner une traduction concrète aux redressements fiscaux, atteint voire dépasse les niveaux attendus. Pour sa part, le taux de paiement des amendes se replie à 78,73 % en 2012, un niveau toutefois supérieur à la prévision actualisée réalisée à mi-2012 pour prendre en compte à la fois le contexte économique toujours difficile et les contraintes juridiques qui ont continué d’impacter l’efficacité des poursuites. Deuxième axe : assurer, pour les citoyens, la transparence des comptes publics et rendre les services au meilleur coût Trois objectifs (n° 5, 6 et 10) déclinent cet axe. Sur les cinq indicateurs de performance, trois sont atteints, un ne l’est pas – le taux annuel d’évolution de la mise en œuvre de la politique immobilière pour ce qui concerne le respect du délai d’un mois pour la réponse aux demandes d’évaluations réglementaires (sous-indicateur 10.1.3) – et un demeure provisoire au moment de la rédaction.
 
 - En 2012, les comptes de l’État ont de nouveau obtenu la certification de la Cour des comptes. Le nombre de réserves formulées par la Cour à cette occasion s’est maintenu à sept (contre treize lors de la première certification des comptes réalisée en 2007). Ces résultats témoignent de l’action déjà accomplie dans la durée par la DGFiP. Ils sont aussi une reconnaissance de la qualité des comptes de l’État et un atout dans un contexte de demande croissante sur la sincérité et la transparence des comptes publics de la part des citoyens, de la représentation nationale comme des observateurs extérieurs. Le nouvel indicateur “ Indice de qualité des comptes de l’État ” traduit pour sa part la réactivité des services de la DGFiP pour procéder aux adaptations et corrections nécessaires dans le cadre du dispositif de contrôle interne propre au réseau des finances publiques. Le résultat obtenu en 2012 (98,16 %) se révèle sensiblement plus favorable que celui attendu (92 %), grâce à un effort soutenu de l’ensemble des acteurs de la qualité comptable. L’année 2012 aura également été marquée par le franchissement d’une étape importante de la réforme comptable de l’État avec la bascule au 1er janvier de sa comptabilité générale au sein de CHORUS, son nouveau système d’information financière, et des travaux d’ampleur pour la DGFiP, en particulier en matière de reprise des données et de formation. Cette mobilisation accrue des acteurs de la qualité comptable trouve également sa traduction au niveau des comptes locaux : l'indice agrégé de suivi qualitatif des comptes locaux s’établit en 2012 à 119 (pour un objectif de 116).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local RAPPORT ANNUEL DE PERFORMANCES Programme n° 156 25 -->
 
 - En matière de politique immobilière de l’État, le taux de proposition à la signature des conventions d’utilisation pour les immeubles domaniaux continue de progresser (83 % au 31-12-12 pour un objectif de 65 %). En 2013, le service France Domaine de la DGFiP poursuivra son action afin de garantir la signature effective de ces conventions d’ici la fin de l’année, terme fixé par le décret n° 2011-1612 du 22 novembre 2011. Une bonne gestion du patrimoine immobilier repose aussi sur une meilleure connaissance du parc. C’est dans cette dynamique que s’inscrivent les importants travaux menés en 2012 visant à rendre plus fiable l’inventaire immobilier dans l’application CHORUS et les fréquences plus rapprochées fixées dans l’évaluation périodique des biens. La dynamisation de la politique immobilière de l’État conduit également celui-ci à établir un programme de cession de biens devenus inutiles ou inadaptés à ses besoins. Ces opérations, réalisées avec publicité et mise en concurrence, ont débouché en 2012 sur un montant des produits de cessions de 515 millions d’euros.
 
@@ -640,7 +620,6 @@ DGFiP et ses partenaires (associations nationales d’élus locaux et Cour des c
 - La qualité du service rendu aux agents publics en matière de pension demeure d’un haut niveau en termes de célérité de traitement des dossiers de pensions adressés tardivement au Service des retraites de l’État de la DGFiP : le pourcentage de dossiers de départs en retraite urgents concédés, liquidés et mis en paiement dans un délai de deux mois s’établit à 96,1 % (pour un objectif de 95 %).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -699,7 +678,6 @@ DGFiP et ses partenaires (associations nationales d’élus locaux et Cour des c
 #### INDICATEUR 10.1 Taux annuel d’évolution de la mise en oeuvre de la politique immobilière
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -744,7 +722,6 @@ Source des données : DGFiP Mode de calcul : L’indicateur représente la moyen
 La mise en place, sur l’ensemble du territoire, du guichet fiscal unifié (mesurée par l’indicateur 1.1) est accomplie. Désormais, avec les services des impôts des particuliers (SIP) et l'accueil fiscal de proximité, les usagers particuliers peuvent effectuer toutes leurs démarches fiscales en un lieu unique, tant pour le calcul que pour le paiement de l'impôt.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 La volonté de la DGFiP d’offrir à ses partenaires des services plus rapides et de meilleure qualité grâce aux synergies nées de la fusion en matière de fiscalité directe locale s'illustre, depuis le début de la fusion, au travers de l'indicateur « Amélioration des services rendus aux collectivités territoriales » (indicateur 1.2), qui correspond à la moyenne de deux taux :
 
@@ -774,7 +751,6 @@ Source des données : DGFiP - Sous indicateur : “Taux d'usagers particuliers r
 - Sous indicateur : “Taux d’usagers professionnels respectant leurs obligations déclaratives” Mode de calcul : Exprimé en taux, il mesure le civisme déclaratif en matière de TVA et de déclarations de résultats des professionnels. Il se calcule selon la formule suivante : [(Part d’usagers professionnels s’acquittant dans le délai légal de leurs obligations déclaratives en matière de TVA) + (Taux de non-retardataires des déclarations de résultat annuel des entreprises)] /2, avec, pour les composantes :
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 29 -->
 
 1) part d’usagers professionnels s’acquittant dans le délai légal de leurs obligations déclaratives en matière de TVA :
 
@@ -799,7 +775,6 @@ Favoriser le civisme fiscal (déclaratif et de paiement) par l’accomplissement
 - le niveau de recouvrement en retrait sur les cotes d'impôt sur le revenu (y compris les prélèvements sociaux) émises suite à contrôle fiscal externe. Pour enrayer cette baisse, les directions locales de la DGFiP ont à leur disposition un tableau de bord mensuel du contrôle leur permettant d’assurer un suivi plus précis des cotes de contrôle fiscal des particuliers et ainsi un meilleur pilotage du recouvrement de ces créances dont l'impact est déterminant sur le niveau de réalisation de l’indicateur. Dans la sphère des professionnels, le civisme déclaratif (sous-indicateur 2.1.3) atteint 95,75 % en 2012 (contre 95,57 % en 2011), soit l’objectif fixé pour cette même année (95,75 %). Les deux composantes de cet indicateur –relatives au respect des obligations déclaratives, respectivement en matière de TVA et de résultats annuels des entreprises – s’améliorent. Ainsi, le civisme déclaratif des professionnels en matière de TVA a poursuivi sa progression (91,95 % en 2012 contre 91,68 % en 2011). De même, le civisme déclaratif des professionnels en matière de résultats annuels des entreprises augmente légèrement pour s'établir à 99,56 % (contre 99,46 % en 2011). Ces progrès sont liés à l’accompagnement des entreprises par les services des impôts des entreprises et aux offres de téléprocédures qui facilitent les démarches déclaratives. Malgré un contexte économique difficile, le niveau de l’indicateur témoigne de l’efficacité de l’action du réseau de la DGFiP dans la surveillance des obligations déclaratives des entreprises. En 2012, le montant des paiements à l’échéance encaissé par le réseau comptable de la DGFiP en charge des impôts des professionnels a continué d’augmenter : il s’est élevé à 331,8 Md€ contre 317,0 Md€, soit une hausse de 4,7 %. La progression continue des paiements dématérialisés, grâce notamment à l’abaissement du seuil de recours obligatoire aux téléprocédures en matière de taxe sur la valeur ajoutée, d’impôt sur les sociétés et de taxe sur les salaires, intervenu successivement aux mois d’octobre 2011 et 2012, participe de cette situation favorable. Le taux de paiement des impôts des professionnels (sous-indicateur 2.1.4) atteint 98,38 % (contre 98,36 % en 2011), au-delà de la prévision pour 2012 (≥98 %). OBJECTIF n° 3 : Faciliter l’impôt
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### INDICATEUR 3.1 : Respect du référentiel Marianne
 
@@ -844,14 +819,12 @@ Source des données : DGFiP - Part des recettes de TVA, d’IS et de TS acquitt�
 - Taux de paiement dématérialisé des impôts des particuliers (IR-TH-TF)
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 31 -->
 
 Mode de calcul : Exprimé en taux, ce sous-indicateur rapporte, pour les impôts des particuliers (IR, TH, TF), le nombre de contrats de prélèvement mensuel ou à la date d’échéance et de paiements en ligne (numérateur), au nombre de contribuables imposés sur l’année N-1 (dénominateur). Remarque : dans le PAP 2013, la prévision 2013 a été ramenée à 55 %. ANALYSE DES RÉSULTATS
 
 Les résultats obtenus en 2012 au regard de l’objectif général de facilitation de l’impôt pour l’usager permettent de dresser un bilan positif. En 2012, seconde année de déploiement du référentiel Marianne, l'implication des structures ayant une mission fiscale à la DGFiP a permis, en dépit d’un certain tassement observé par rapport à l’année 2011, de dépasser amplement les objectifs de qualité de service de ce référentiel. Comme détaillé supra (indicateur 3.1), chacun des quatre engagements afférents à la rapidité de traitement des demandes des usagers mesuré en 2012 enregistre un résultat situé au-dessus de la prévision rehaussée à la mi 2012. La part des recettes de taxe à la valeur ajoutée (TVA), d’impôt sur les sociétés (IS) et de taxe sur les salaires (TS) acquittées par télérèglement (sous-indicateur 3.2.1) progresse encore de plusieurs points en 2012 pour s’établir à 89,42 % au 31/12/2012, soit très au-delà de la prévision (78 %). Cette forte progression est la conséquence directe des abaissements du seuil de recours obligatoire aux téléprocédures, en particulier pour le télérèglement de la TVA, de l’IS et de la TS. En effet, au 1er octobre 2011, ce seuil de recours obligatoire a été abaissé à 230 000 € de chiffre d'affaires hors taxes pour l'ensemble des entreprises. Depuis le 1er octobre 2012, toutes les entreprises redevables de l'IS, quel que soit leur chiffre d'affaires, sont soumises à cette obligation. Le seuil de 230 000 € a, en revanche, été conservé pour toutes les autres entreprises, de manière transitoire jusqu'au prochain abaissement de seuil prévu le 1er octobre 2013. Plus de 12,8 millions de déclarations des revenus (sous-indicateur 3.2.2) ont été déposées en ligne en 2012 (pour un objectif de 12,5 millions). Ce très bon résultat permet à la déclaration en ligne de progresser encore de 5,5 % par rapport à 2011. Aujourd’hui, près d’un foyer fiscal sur trois est télédéclarant. Cette progression trouve son origine dans les campagnes de promotion conduites au niveau national et local, ainsi que dans les améliorations fonctionnelles constamment apportées au dispositif. En 2012, en sus des nombreux avantages traditionnels de la télédéclaration, la saisie des éléments déclarés en ligne a encore été facilitée et les éléments relatifs à la prestation d'accueil du jeune enfant (PAJE employeur) ont été préaffichés pour les télédéclarants. Un nouveau service de déclaration par smartphone a par ailleurs été ouvert aux télédéclarants qui n’ont pas de modification ou de complément à apporter à leur déclaration de revenus. Le taux de progression de la déclaration en ligne est élevé et le taux de fidélité des télédéclarants n’a jamais été aussi fort (88 %). Néanmoins, la progression de la déclaration en ligne se tasse, sachant que les populations les plus en situation de fragilité économique et les moins équipées demeurent sous-représentées parmi les télédéclarants. Dès lors, maintenir des niveaux de progression aussi élevés à l’avenir constitue un véritable défi pour la DGFiP. Le taux de paiement dématérialisé des impôts des particuliers (sous-indicateur 3.2.3) poursuit également sa progression. Il se situe désormais à 56,86 %, soit une hausse de près de deux points par rapport à 2011 qui concerne aussi bien l’impôt sur le revenu que les impôts locaux des particuliers. Près d’un million de paiements en ligne supplémentaires ont été enregistrés en 2012 par rapport à 2011. Plus de huit contribuables sur dix paient leur impôt sur le revenu grâce à un moyen de paiement dématérialisé et l’offre continue d’être étoffée avec le paiement par smartphone ouvert en 2012. Ces résultats, qu’il s’agisse du paiement ou de la déclaration en ligne, sont d’autant plus encourageants qu’aucun dispositif contraignant de grande ampleur n’existe pour les particuliers. En ces domaines, les progrès enregistrés reposent pour l’essentiel sur les campagnes de promotion et les qualités fonctionnelles de l’offre. Reste que, en dépit des améliorations constamment apportées, le paiement dématérialisé des impôts locaux demeure en retrait par rapport au paiement dématérialisé de l’impôt sur le revenu en raison de la relative faiblesse du montant moyen d’impôt et de l’absence d’acomptes provisionnels pour la taxe d’habitation et les taxes foncières.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### OBJECTIF n° 4 : Assurer la lutte contre la fraude fiscale et le recouvrement offensif des impôts et des amendes
 
@@ -887,7 +860,6 @@ Source des données : DGFiP - Taux brut de recouvrement DGFIP en droits et péna
 - Taux net de recouvrement DGFIP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2 Mode de calcul : Exprimé en taux, cet indicateur comprend, au dénominateur, le total des créances nettes issues du contrôle fiscal externe (CFE), au titre d’une année et, au numérateur, les droits et les pénalités encaissées sur lesdites créances, total arrêté au 31 décembre de la deuxième année suivant celle de la prise en charge. Il exclut les créances de CFE sur lesquelles les comptables ne peuvent pas agir (créances en procédures collectives et contestées avec sursis de paiement) et les créances relatives aux impôts directs locaux, et mesure donc l’action offensive des comptables sur les créances pour lesquelles ils disposent de leviers d’action. Il est un indicateur de l’efficacité de l’action en recouvrement forcé.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 33 -->
 
 #### INDICATEUR 4.3 : Taux de paiement des amendes
 
@@ -906,7 +878,6 @@ Source des données : DGFiP Mode de calcul : Exprimé en taux, cet indicateur co
 La mise en œuvre de cet objectif repose sur la détection et la sanction effective des comportements les plus frauduleux, concernant notamment les contribuables qui s’affranchissent délibérément du respect de leurs obligations fiscales, tout en veillant à recouvrer les créances rétablies au profit du Trésor. La lutte contre la fraude constitue une priorité du gouvernement en raison de son impact sur les finances publiques et pour des raisons d’équité sociale, la fraude portant atteinte à la solidarité nationale. Dans le cadre d’une stratégie visant à repositionner l’administration sur tous les segments de la fraude, une série d’actions est engagée. Le recours à une approche transversale implique le renforcement des coopérations opérationnelles avec les partenaires de la DGFiP (douanes, organismes sociaux, inspection du travail) afin de coordonner les dimensions fiscale, douanière et sociale. Par ailleurs, la DGFiP conduit une action déterminée contre la fraude fiscale sophistiquée, réalisée en particulier via des paradis fiscaux, ou encore au moyen de procédés de falsification, notamment avec l’action de la brigade nationale de répression de la délinquance fiscale dotée de prérogatives de police judiciaire. Le haut niveau du pourcentage des contrôles réprimant les fraudes les plus caractérisées (indicateur 4.1 : résultat 2012 = 31,4 %), au-delà de l’objectif fixé (29 %), démontre l’appropriation forte par tous les acteurs concernés au sein de la DGFiP, des services de recherche à ceux de contrôle, de cette priorité. Le recouvrement des créances qui caractérise les efforts faits par les acteurs du contrôle et du recouvrement, en liaison étroite, pour donner une traduction concrète aux redressements fiscaux, atteint voire dépasse les niveaux attendus : en 2012, dans un contexte d’augmentation sensible de la part des créances sur lesquelles les comptables ne peuvent agir, le taux de recouvrement en droits et pénalités sur les créances de l’année 2010 s’affiche en brut à 43,0 % pour une prévision de 43 % (sous-indicateur 4.2.1), et en net à 63,0 % pour une prévision de 61 % (sous-indicateur 4.2.2). Le taux de paiement des amendes (indicateur 4.3) s’établit à 78,73 % au 31 décembre 2012, au-delà de la prévision actualisée réalisée à mi-2012 (78 %) pour prendre en compte à la fois le contexte économique toujours difficile et les contraintes juridiques qui ont continué d’impacter l’efficacité des poursuites. En effet, si l’impact de l’application du solde bancaire insaisissable en matière d’oppositions bancaires n’a pas été immédiat, son effet en a été sensible cette année encore sur l’efficacité des oppositions administratives. Pour pallier ces difficultés, les comptables de la DGFiP ont maintenu un niveau très élevé de poursuites. Par ailleurs, le caractère très étoffé de l’offre de service en matière de moyens de paiement a permis de développer de manière significative les paiements dématérialisés pour les amendes forfaitaires issues du contrôle automatisé et des procès-verbaux électroniques. Ainsi, pour la première fois cette année, les usagers ont davantage utilisé le paiement dématérialisé que le chèque.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### OBJECTIF n° 5 : Maîtriser les coûts de gestion de la DGFiP
 
@@ -945,7 +916,6 @@ Commentaires techniques
 Source des données : DGFiP Mode de calcul : L’indicateur traduit l’évolution annuelle de la productivité de la DGFiP. Il rapporte des éléments de charge des services de la DGFiP aux effectifs mobilisés sur ces métiers. La productivité est mesurée à partir de 12 ratios élémentaires correspondant aux missions de la DGFiP (exemples : le nombre d’articles d’impôt sur le revenu ou de dossiers professionnels gérés par agent, le nombre d’amendes par agent, le nombre de titres de recettes et de mandats du secteur local par agent...).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 35 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -976,7 +946,6 @@ Source des données : DGFiP Mode de calcul : Les données résultent des contrô
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Commentaires techniques
 
@@ -996,7 +965,6 @@ Depuis 2006, première année de certification des comptes de l’État, la qual
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 37 -->
 
 Commentaires techniques
 
@@ -1009,7 +977,6 @@ Source des données : DGFiP
 Dans un contexte économique difficile, dans lequel le maintien d’un haut niveau de performance dans les délais de paiement des dépenses publiques revêt une importance accrue, les indicateurs permettant de mesurer ces délais dépassent les objectifs assignés. En matière de paiement des dépenses de l’État, le sous-indicateur “ Taux de visa à 15 jours par les comptables des dépenses de l'État ”, inscrit au PAP depuis 2011, permet d’apprécier l'activité propre du comptable au sein de la chaîne de la dépense. Dans un contexte opérationnel marqué par une exécution de la dépense de l’État intégralement réalisée dans le progiciel CHORUS et mieux maîtrisée sur les plans organisationnel et technique par les acteurs des nouvelles organisations financières, la mobilisation des comptables alliée à la consolidation des services facturiers ont permis l’obtention en 2012 d'un excellent résultat (99,16 %), en forte progression par rapport à 2011 (96,41 %). Les très bons résultats obtenus également en termes de délais de paiement des dépenses du secteur local (5,7 jours) situent la performance de la DGFiP à un niveau nettement plus favorable que celui résultant du plafond institué par les textes réglementaires (10 jours pour les collectivités territoriales et 15 jours pour les établissements publics de santé). Cette situation avantageuse résulte des efforts poursuivis par la DGFiP dans le cadre d’une pluralité d’actions : la généralisation de l’application HELIOS, l’automatisation des chaînes de traitement des dépenses, l’approfondissement de la réingénierie des procédures de contrôles des dépenses publiques avant paiement, le développement du protocole d’échange standard nécessaire à la dématérialisation des pièces comptables et justificatives (PES V2) ou encore le suivi des tableaux de bord via l’infocentre décisionnel facilitant le pilotage des chaînes d'exécution de la dépense (DELPHES). La réduction du délai de paiement nécessite un partenariat étroit entre l’ordonnateur et le comptable. Les voies de progrès actuellement explorées dans le cadre des conventions de partenariat conclues entre les ordonnateurs et les comptables concernent les procédures de la dépense (notamment le contrôle hiérarchisé de la dépense et le contrôle allégé en partenariat) et la promotion des moyens modernes de paiement de la dépense locale (promotion de la carte d’achat, du prélèvement automatique…) et des régies d’avances, qui permettent le paiement immédiat d’une dépense publique dès le service fait, sans attendre son mandatement par l’ordonnateur. Enfin, l’ordonnateur et le comptable ont la possibilité de déterminer contractuellement un “ délai de règlement conventionnel ” fixant de façon réaliste le délai imparti à chacun pour exécuter sa mission.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### OBJECTIF n° 8 : Renforcer la qualité du service rendu au secteur public local
 
@@ -1044,7 +1011,6 @@ Source des données : DGFiP Mode de calcul : L’indicateur est calculé par l'a
 La dématérialisation des principaux flux relatifs à la chaîne financière et comptable du secteur public local (titres de recette, mandats de dépense et pièces justificatives) s’appuie depuis 2005 sur une dynamique partenariale se traduisant par la signature de conventions entre les collectivités, les comptables et les chambres régionales des comptes et dont l’efficacité est  mesurée par le taux de couverture de la dématérialisation dans le secteur public local (indicateur 8.1). Au 31 décembre 2012, l’indicateur s’affiche à 62,6 % et dépasse l’objectif fixé (55 %). Près de 2 958 conventions signées à ce jour sont prises en compte dans son calcul, dont 1 413 concernent le domaine  « paye », 842 le domaine « recettes » et 885 le domaine « dépense ».
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 39 -->
 
 Au total, le taux de couverture du domaine « paye » avoisine les 97 % du potentiel et les taux relatifs aux domaines « titres et pièces justificatives de recette » et « mandats et pièces justificatives de dépense » confirment leur progression grâce notamment à la dématérialisation de pièces comptables (titres et mandats) et de pièces justificatives (délibérations et arrêtés, pièces de passation et d’exécution des marchés publics et états de versements des interventions sociales). Au-delà de l’indicateur qui ne cible que les collectivités les plus importantes, l’intérêt pour la dématérialisation a progressé de manière significative en 2012. A ce jour, 11 500 conventions ont été signées dans le secteur public local, dont plus de 8 500 par des collectivités de taille plus modeste que celles retenues dans l’indicateur. Une forte proportion des conventions signées (8 500 accords) concerne la dématérialisation de la paye qui constitue le plus souvent le premier pas vers la dématérialisation. L'arrêté du 3 août 2011 relatif à la dématérialisation des opérations en comptabilité publique fixe au 1er janvier 2015 la date limite de passage à l’utilisation par l’ordonnateur du protocole d'échange standard d'HELIOS (PES V2) pour la transmission dématérialisée au comptable des titres de recettes, des mandats de dépenses et des bordereaux les récapitulant. La mise à disposition d’outils nécessaires à la dématérialisation (XéMéLios - le guichet XML d'HELIOS -, le portail de la gestion publique et l’outil de signature électronique) ouvre la voie pour un déploiement à plus grande échelle. Les réalisations des prochains exercices (cumul des réalisations déjà menées et nouveaux déploiements) seront suivies par un nouvel indicateur, inscrit au PAP 2013, qui repose sur le nombre de pages dématérialisées et couvre l'ensemble des collectivités et établissements publics locaux. En matière de recouvrement des recettes des collectivités locales, le résultat obtenu en 2012 (indicateur 8.2) se maintient à un niveau élevé (98,2 %), sensiblement au-delà de l’objectif fixé (95 %). L’année 2012 a vu la mise en œuvre effective du dispositif d’harmonisation des procédures de recouvrement au titre duquel l’adaptation de l’outil HELIOS a été bien intégrée par les utilisateurs. Par ailleurs, le chantier de la dématérialisation des échanges avec les huissiers de justice a été lancé pour la phase comminatoire. Enfin, l’ouverture des applications fiscales SYNCOFI (Synthèse du Compte Fiscal des particuliers) et ADELIE (compte fiscal des professionnels) a facilité la recherche du renseignement nécessaire à l’amélioration des procédures de recouvrement pour les comptables chargés du recouvrement des produits locaux. OBJECTIF n° 9 : Optimiser, par l’accélération des délais de traitement, la qualité du service rendu aux agents publics en matière de pension
 
@@ -1063,7 +1029,6 @@ Commentaires techniques
 Source des données : DGFiP (service des retraites de l’État et centres de gestion des retraites). Mode de calcul : L'indicateur porte sur les dossiers qui doivent être traités dans un délai ne dépassant pas 2 mois. Il mesure le délai global s'écoulant de la réception du dossier en provenance du ministère employeur à la mise en paiement par le centre de gestion des retraites.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1086,14 +1051,12 @@ Commentaires techniques
 Source des données : DGFiP 1) Taux de proposition à la signature des conventions d’utilisation de l’État Mode de calcul : Afin que ce sous-indicateur soit en phase avec le périmètre d’action de France Domaine et pour que ses services se l’approprient entièrement, la mesure porte sur les conventions prêtes, soumises à la signature. Le numérateur est constitué du nombre de conventions d’utilisation de l’État proposées à la signature par le service France Domaine de la DGFiP entre le 1er janvier 2011 et le 31 décembre de l’année du PLF. Pour l’année 2011, ce nombre a été réévalué à 17 450 (il était de 15 972 dans le RAP 2011). Cette évolution est essentiellement liée à des ajouts a posteriori, dans les tableaux de suivi départementaux, de conventions initiées en 2011. Au 31/12/2012, le nombre de conventions envoyées depuis le 1er janvier 2011 s’établit à 45 177. Le dénominateur est constitué du nombre de conventions d’utilisation de l’État à proposer par le service France Domaine de la DGFiP sur la période 2011-2013. Ce nombre a été défini à partir d'un volume total de 60 000 conventions à proposer, correspondant à une estimation des surfaces de l’Etat ayant fait l’objet des anciennes procédures de l’affectation et de la remise en dotation sur le territoire national. De ce volume devant être retranché celui réalisé en 2009 et 2010 (estimé à 5 304 au 31/12/2012, après la régularisation a posteriori de conventions initiées avant 2011), le dénominateur est ramené à 54 696 (60 000-5 304). Le recalcul du résultat 2011 s'opère donc ainsi : (17 450 / 54 696) x 100 = 32,0 % (pour un objectif de 21 %). Le calcul de résultat 2012 s'opère ainsi : (45 177 / 54 696) x 100 = 83,0 % (pour un objectif de 65 %). S’agissant de l’évaluation du stock à passer sous convention d’utilisation, France Domaine avait initié, en 2011, un travail de fiabilisation des types de contrats sous Chorus pour les biens correspondant au périmètre d’application des conventions (à savoir les immeubles ayant fait l’objet d’une affectation ou d’une remise en dotation). Cet exercice devrait s’achever courant 2013 et permettre, en particulier, de confirmer ou d’infirmer la cible nationale de 60 000 et d’affiner la répartition départementale et régionale de ce stock. * : l’indicateur est calculé sur la période 2011-2013 (cf. modalités de calcul explicitées ci-dessus). 2) Taux annuel d’augmentation du nombre d’immeubles contrôlés par l’État (dans Chorus) évalués sur place Mode de calcul : Ce sous-indicateur indique l’évolution en pourcentage du nombre de biens évalués sur place en année N comparativement au nombre de biens évalués sur place en année N-1. Remarque : à compter de 2013, ce sous-indicateur est remplacé par la « Part du parc immobilier contrôlé par l'État évaluée sur place ». 3) Taux de respect du délai d’un mois pour la réponse aux demandes d’évaluations réglementaires Mode de calcul : Ce sous-indicateur adopte pour périmètre les dossiers réglementaires hors délais négociés ou non contraints. Exprimé en taux, il rapporte le nombre de dossiers réglementaires traités au cours de l’année N en 1 mois au nombre total de dossiers réglementaires traités au cours de cette même année N.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 41 -->
 
 #### ANALYSE DES RÉSULTATS
 
 L’État met en place une véritable politique immobilière, pilotée par France Domaine, service de la DGFiP, afin de disposer d’un patrimoine adapté à ses missions, d’offrir un cadre de travail de qualité à ses agents et d’en réduire le coût au bénéfice de l'ensemble des contribuables. Dans le souci de garantir la bonne gestion du patrimoine de l’État, France Domaine est chargé de la mise en place à horizon fin 2013 de 60 000 conventions d'utilisation d'immeubles appartenant à l'État, principal élément de la nouvelle relation entre le bailleur et les administrations occupantes. En la matière, le haut niveau d’implication des services de la DGFiP en termes de suivi, d'information et de formation permet de stimuler l’élaboration des conventions avec les administrations concernées. Ainsi, le taux de proposition à la signature des conventions d’utilisation (sous-indicateur 10.1.1) qui mesure l'avancée de ce chantier dépasse sensiblement l'objectif assigné (83 % au 31-12-12 pour un objectif de 65 %) et augure d'une perspective encourageante pour l'année 2013 au terme de laquelle 100 % du stock devront avoir été traités. Afin de garantir la signature effective de ces conventions, France Domaine poursuivra en 2013 de nombreuses actions, parmi lesquelles : la mise en œuvre de conventions types ou de circulaires d’application pour les situations de blocage “ national ” identifiées (biens culturels, biens à l’étranger, phares et balises,…), l’élaboration centralisée de conventions d’utilisation “ prêtes à signer ” pour certains occupants (VNF, ONF, DGAC,…), l’assistance à la levée des blocages locaux ou encore la communication régulière auprès des ministères sur l’avancement des travaux. L’évaluation réalisée sur place au titre de la comptabilité patrimoniale constitue une mission essentielle de l’État, confiée au service France Domaine. Elle permet la valorisation en valeur de marché du patrimoine immobilier non spécifique contrôlé par l’État à son bilan et participe ainsi à la qualité des comptes de l’État. A l’issue de ses travaux de certification des comptes de l’État 2011, la Cour des comptes a recommandé qu’une évaluation sur place soit réalisée de manière régulière pour chacun des biens, mais plus fréquemment pour les plus importants d’entre eux. La programmation faite au titre de la comptabilité patrimoniale 2012 a tenu compte de ces recommandations et la DGFiP a fixé de nouvelles règles, nécessaires pour assurer la qualité des comptes de l’État, qui accroissent le niveau d’exigence attendue en matière d’évaluations à réaliser sur place. En outre, depuis 2012, la programmation des évaluations s’inscrit dans un cadre pluriannuel afin d’assurer l’exécution des opérations selon la fréquence requise. En conséquence, le nombre d’évaluations réalisées sur place s’est de nouveau accru en 2012 de manière très significative, comme en témoigne le taux annuel d’augmentation du nombre d’immeubles contrôlés par l’État évalués sur place (sous-indicateur 10.1.2 : résultat 2012  = +150 %). France Domaine réalise des évaluations au bénéfice de l’État, des collectivités territoriales ou d’autres services qui doivent nécessairement le consulter avant de réaliser leurs opérations immobilières. Ces évaluations n’entraînent tous leurs effets juridiques que lorsqu’elles sont rendues dans le délai d’un mois. La mesure nationale du respect de ce délai réglementaire (sous-indicateur 10.1.3), appréciée sur l'ensemble de l'année 2012, se situe en retrait de l'objectif (93,50 %). Cette situation résulte notamment d’un renouvellement des effectifs, qui implique, pour les nouveaux évaluateurs, et malgré la formation spécifique dont ils bénéficient, une montée en charge progressive en raison de la forte technicité requise. Le mouvement de baisse continue sur les trois premiers trimestres de l'année 2012 s’est néanmoins renversé sur les derniers mois où une amélioration sensible est enregistrée.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1132,7 +1095,6 @@ L’État met en place une véritable politique immobilière, pilotée par Franc
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 43 -->
 
 <!-- tableau id=p043-t254 pages=43 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -1167,7 +1129,6 @@ L’État met en place une véritable politique immobilière, pilotée par Franc
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1203,7 +1164,6 @@ L’État met en place une véritable politique immobilière, pilotée par Franc
 Consommations sur le titre 4 : 29
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 45 -->
 
 <!-- tableau id=p045-t254 pages=45 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -1237,7 +1197,6 @@ Consommations sur le titre 4 : 29
 Consommations sur le titre 4 : 29
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1261,7 +1220,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 47 -->
 
 <!-- tableau id=p047-t236 pages=47 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1304,7 +1262,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1351,7 +1308,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : OUVERTURE PAR VOIE DE FONDS DE CONCOURS
@@ -1402,7 +1358,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1431,7 +1386,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 51 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1482,7 +1436,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 En 2012, les mouvements réglementaires et lois de finances rectificatives (LFR) qui ont porté sur le T2 du programme 156 sont :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - le décret n° 2012-1333 du 30 novembre 2012 portant ouverture et annulation de crédits à titre d’avance, qui a permis l’ouverture de 5,7 M€ de ressources supplémentaires ;
 
@@ -1535,7 +1488,6 @@ OPHLM et des OPAC par un comptable direct de la DGFiP : 1 981 852 € ;
 Le montant des reports sur 2013 (arrêté du 23 mars 2013) au titre des fonds de concours et attributions de produits ouverts tardivement et non consommés en fin de gestion 2012 s’est élevé à 4 796 540 € au titre des rattachements 2012 et à 1 226 638 € au titre de rattachements 2011 sur l'ADP n°277 qui avaient fait l'objet d'un report typé ADP/FDC de 2011 sur 2012.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 53 -->
 
 #### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -1572,7 +1524,6 @@ Précisions méthodologiques
 L’écart entre la dépense de titre 2 liée au PEA et la dépense totale de titre 2 correspond aux versements au titre des capitaux décès, de l’allocation pour perte d’emplois, des congés de longue durée et cotisations y afférentes. En LFI 2012, le plafond d’emplois du programme s’élevait à 116 251 équivalents temps plein travaillé (ETPT). Au terme de la gestion, la consommation moyenne annuelle s’établit à 114 299 ETPT, dont 1,2 % d’agents de catégorie A+, 26,3 % de catégorie A, 38,2 % de catégorie B et 34,3 % de catégorie C. (Source : restitution tirée de l’outil de décompte des emplois ajustée des correctifs techniques)
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Le taux de consommation se situe donc à 98,3 % du plafond LFI. L’écart en emplois entre la réalisation et la LFI 2012 (après transferts en gestion), de -1955 ETPT, s’explique notamment par le niveau de vacances déjà constaté en RAP 2011, soit 1662 ETPT, qui s’est dégradé en gestion 2012 en raison de moindres recrutements externes, d’un recours limité aux auxiliaires saisonniers et du non renouvellement ou des fins de contrats d’agents contractuels.
 
@@ -1624,7 +1575,6 @@ La structure des emplois du programme se caractérise en gestion par une prédom
 Toutes catégories confondues, 5 648 départs sont intervenus en 2012 (hors transferts) dont 3 418 au titre des départs en retraite (pour 6 666 départs dont 3 700 départs en retraite prévus en PAP 2012), soit 1 966 ETPT. Les dates moyennes de sorties sont estimées au mois de mai pour les agents de catégorie A+, au mois de juin pour les agents de catégorie A, B et C.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 55 -->
 
 Le nombre de départs constatés en 2012 est inférieur aux prévisions de départ indiquées dans le PAP 2012 pour diverses raisons :
 
@@ -1665,7 +1615,6 @@ Les différences entre la prévision et la réalisation s’expliquent par les m
 Les emplois inscrits sur la ligne autres correspondent aux personnels en fonction dans les départements comptables ministériels (DCM) ainsi que les stagiaires des écoles, conformément aux indications de la circulaire n°DF-1BE-12-3228 de la direction du budget du 16 janvier 2013. Lors de l’établissement du PAP 2012, seuls les personnels en fonction dans les DCM étaient comptabilisés dans cette rubrique.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p056-t135 pages=56 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1722,7 +1671,6 @@ La consommation des emplois du programme pour 2012, soit 114 299 ETPT, se ventil
 Les unités de gestionnaires sont exprimées en ETP : l'équivalent temps plein prend en compte la quotité de travail mais pas la durée de la période d'emploi sur l'année, ni la sur-rémunération éventuelle liée au temps partiel. Les effectifs gérés sont exprimés en effectifs physiques.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 57 -->
 
 ##### Descriptifs des grandes catégories d'effectifs de gestionnaires :
 
@@ -1755,7 +1703,6 @@ Le périmètre retenu intègre :
 [^3]: 3 Tribunal des conflits, 25 mars 1996
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p058-t137 pages=58 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1799,7 +1746,6 @@ DGFIP a connu une baisse des départs en retraite, ceux-ci sont intervenus plut�
 - enfin, les dépenses catégorielles sont restées dans l’enveloppe du programme prévue en PAP (55,7 M€).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 59 -->
 
 <!-- tableau id=p059-t135 pages=59 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1842,7 +1788,6 @@ L’enveloppe prévue en LFI 2012 au titre des mesures bas salaires de 0,3 M€ 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Au regard de l’enveloppe prévue en LFI 2012, les principales mesures catégorielles mises en œuvre en gestion 2012 représentent un montant total de 55 668 913 € (hors CAS et y compris l’extension en année pleine des mesures lancées en 2011), soit un strict respect de l’enveloppe prévue en LFI.
 
@@ -1866,7 +1811,6 @@ Un glissement vieillesse technicité (GVT) négatif de -26 889 953 € représen
 L’évolution de la consommation entre 2011 et 2012, de 3,48 %, s’explique d’abord par l’augmentation du taux de cotisation (soit une hausse mécanique de 98,6 M€). Le solde est lié aux cotisations portant sur les facteurs d’évolution de la masse salariale récapitulés dans le tableau détaillant l’exécution 2012. Par ailleurs, l’écart avec le montant provisionné en LFI 2012 au titre du CAS, de -26 M€, s’explique principalement par la reconduction en base en PLF 2012 des marges de CAS apparues en 2011, par une diminution des recrutements en gestion 2012, un GVT positif plus faible que prévu et l’impact du délai de carence.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 61 -->
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %) a été de 155,3 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) a été de 14,7 M€.
 
@@ -1901,7 +1845,6 @@ Il permettra la gestion des données individuelles et administratives des agents
 À la suite des recommandations des audits de modernisation RH menés à l'automne 2006, le Secrétariat général a lancé, d'un commun accord avec les directions, une étude de convergence avec l'optique d'une application unique pour les directions des ministères financiers (DGFiP, DGDDI, SG, DGCCRF, INSEE). Le Ministère des Affaires étrangères a rejoint ces travaux en 2007. Le progiciel HR Access a été choisi. La DGFiP assure les maîtrises d'ouvrage et d’œuvre déléguées du projet pour le compte des autres directions et du MAE sous le pilotage stratégique du Secrétariat général des ministères financiers. Les rôles des différents acteurs et leurs contributions sont définis dans une convention de service triennale complétée d'une annexe financière. La convention actuelle couvre la période 2012-2014. SIRHIUS est interfacé avec de nombreuses applications directionnelles qui doivent s’adapter à son arrivée.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 La réalisation d’une première version a démarré à l’été 2010. Elle se partage en 5 lots, dont la livraison est échelonnée de début 2012 à mi-2014. Le 1er lot de la 1ère version (SIRHIUS v1.1) a été déployé en mars 2012, permettant le démarrage du pilote INSEE.
 
@@ -1920,7 +1863,6 @@ En terme de services à destination des usagers, la réalisation du nouveau serv
 S’agissant de la modernisation des outils à destination des agents, il convient de noter que la refonte de l’application de gestion de la fiscalité des particuliers (ILIAD) s’est engagée avec un premier test du Service des impôts des particuliers (SIP) zéro papier pour la campagne d’impôt sur le revenu de 2012. Elle visera à une dématérialisation complète du dossier des usagers particuliers au sein du SIP et à la suppression de la saisie par les agents des déclarations d’impôts sur le revenu transmises en papier. Les retraitements métier seront effectués par les agents dans une nouvelle application de gestion de l’impôt sur les revenus accessible depuis le portail métier qui constituera une première étape du remplacement de l’application de gestion historique ILIAD. En parallèle, des études sur les modalités de remplacement des autres fonctionnalités portées par ILIAD (relance sur l’impôt sur les revenus, lien impôt sur les revenus – taxe d’habitation, gestion du contentieux) amorcées en 2011 se sont poursuivies en 2012. Après la généralisation du nouveau service de gestion de la population des professionnels et des régimes fiscaux GESPRO en 2010, la refonte des applications d’assiette de la fiscalité professionnelle a été lancée en 2011 et s’est poursuivie en 2012. Elle permettra une unification du poste de l’agent par la reprise progressive des processus métiers encore portés par les applications de gestion existantes, tels que la relance des revenus professionnels dans BDRP ou la relance TVA dans MEDOC. Les travaux sur le nouvel outil d’aide au contrôle fiscal SIRIUS PRO (infocentre de recoupement et de restitution des données des professionnels) se sont poursuivis pour permettre un déploiement national en septembre 2012. Il a été notamment enrichi d’un outil d’investigation de données. La réalisation du projet RSP Forcé, recentré dans une première version sur le recouvrement forcé des impôts sur rôle et autoliquidés (remplacement des applications RAR, MIRIAM et SIRIUS REC) s’est poursuivie notamment avec les phases de conception applicative et de recette. La mise en production est imminente. En outre, les travaux engagés sur MEDOC en feront l’unique outil de tenue de la comptabilité, permettant ainsi le remplacement de DDR3. Enfin, l’étude sur le recouvrement spontané et amiable encore porté par les applications existantes REC/MEN et MEDOC engagée en 2011 s’est poursuivie. La première étape pourrait permettre la gestion des contrats de prélèvement, intégrant la prise en charge de l'acquisition et de la gestion des mandats SEPA conformément à la nouvelle réglementation. Il en va de même pour la réalisation d’un nouveau moteur de recherche des particuliers et des professionnels MIRA s’appuyant sur les référentiels et utilisant le nouvel identifiant des personnes. Enfin, la réalisation du module topographique administratif du Référentiel des Structures Uniques de la DGFiP (TOPAD 2 - ARTEMIS) est financée par le programme COPERNIC.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 63 -->
 
 #### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1944,7 +1886,6 @@ Pour la DGFiP, le nombre de postes en 2012 est de 137 000 (rapporté à un effec
 Le ratio d'efficience bureautique 2012 pour la DGFiP est en baisse par rapport à celui de l'année 2011 (534 € contre 647 €) du fait de la baisse importante du numérateur qui passe de 83,9 M€ à 59 M€. Cette forte baisse s'explique essentiellement par une baisse notable des achats de postes (unités centrales fixes et portables) dans le réseau compte tenu des priorisations budgétaires du réseau qui ont conduit cette année à un taux de renouvellement très bas des postes de travail. Il convient d'ajouter que la baisse notable du nombre de postes informatiques provient d'un changement des modalités de recensement et d'outil de gestion. En effet, le chiffre de 137 000 postes en 2012 recouvre uniquement les postes de travail qui sont effectivement utilisés. Il ne comprend donc ni les postes achetés mais non encore utilisés, ni les postes de travail non utilisés en attente de remise au domaine.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2065,7 +2006,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^160]: 160 417 607
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 65 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2086,7 +2026,6 @@ Le montant des engagements non couverts par des paiements au 31 décembre 2012 s
 En tout état de cause, les engagements non couverts par des paiements à la fin de la gestion 2012 connaissent une diminution de 142 M€ par rapport à leur niveau estimé lors de l’élaboration du PAP 2012 (504 M€). Cet effort de maîtrise des restes à payer sera poursuivi en gestion 2013.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2127,7 +2066,6 @@ Les emplois affectés à l’action n°01 “ Fiscalité des grandes entreprises
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 67 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2173,7 +2111,6 @@ La direction des grandes entreprises (DGE) assure la gestion des dossiers des en
 Le coût direct de gestion d’un dossier par la DGE est le rapport entre les coûts directs des services de la DGE, exerçant des activités d’assiette, de recouvrement, de contrôle et de contentieux, et le nombre de dossiers gérés par la DGE en 2012. Les coûts directs correspondent aux dépenses de personnel (hors contribution au CAS pensions), aux dépenses de fonctionnement et aux dépenses d’équipement. Entre 2011 et 2012, le coût de gestion d’un dossier DGE a diminué de plus de 5 %, traduisant ainsi les gains de productivité enregistrés par la DGE.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p068-t160 pages=68 -->
 - **Titre** : ACTION n° 02 : Fiscalité des PME
@@ -2220,7 +2157,6 @@ La progression de l’utilisation des téléprocédures, l’élargissement de l
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 69 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2249,7 +2185,6 @@ d) les dépenses informatiques du titre 3 se sont élevées à 7,69 M€ en AE e
 - le compte fiscal des professionnels ADELIE est également financé sur cette action. Le 14 novembre 2012, la millionième entreprise a adhéré à la consultation du compte fiscal des professionnels. Cet événement intervient en fin de campagne d’adhésions induite par l’obligation faite à toutes les entreprises redevables de l’impôt sur les sociétés (IS) d’utiliser les téléprocédures depuis le 1er octobre 2012. Ces crédits ont enfin permis le maintien en conditions opérationnelles des applications MEDOC, REBECA et BDRP :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - MEDOC est l’application qui assure le recouvrement des impôts professionnels comme la TVA, l’IS de l’ensemble des entreprises (personnes morales, commerçants, artisans ou professions libérales) soit 4,2 millions d’entreprises ;
 
@@ -2288,7 +2223,6 @@ Les dépenses d’investissement sur l’action n°02 se sont élevées en 2012 
 Les rattachements constatés sur le fonds de concours 07-1-2-711 “ participation des collectivités publiques à la construction, l’aménagement ou la rénovation de bâtiments administratifs - investissements ” se sont élevés à 73 855€. Ils sont inférieurs aux prévisions réalisées en PLF 2012 (150 000€) au titre des certificats d’économie d’énergie versés par EDF.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 71 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -2335,7 +2269,6 @@ Le coût direct de gestion d’un dossier d’une PME établit le rapport entre 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p072-t176 pages=72 -->
 - **Titre** : EFFECTIFS
@@ -2374,7 +2307,6 @@ Les emplois affectés à l’action n°03 “ Fiscalité des particuliers et fis
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 73 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2408,7 +2340,6 @@ Sur cette action, ont également été imputés divers frais de justice liés à
 d) les dépenses de la direction impôts service (DIS) se sont élevées à 0,69 M€ en AE et en CP et s’avèrent donc très proches des prévisions de la LFI (0,70 M€ en AE et en CP). Elles concernent notamment les locations (0,17 M€ en CP), l’informatique (0,08 M€ en CP), les frais de déplacement (0,05 M€ en CP), et les frais liés à l’entretien des locaux (0,05 M€ en CP) ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 e) les dépenses des centres prélèvement services (CPS) sur l’action n° 03 : 0,18 M€ en AE et 0,17 M€ en CP pour une prévision de 1,10 M€ en AE et en CP. L’exécution de ces structures sur cette action est toutefois artificiellement minorée dans la mesure où les CPS ont imputé une partie de leurs dépenses sur la sous-action 09-02. Ainsi, 0,56 M€ en AE et 0,37 M€ en CP ont été imputés sur l’action « soutien », portant l’exécution totale des CPS à 0,73 M€ en AE et 0,53 M€ en CP. Il est précisé, par ailleurs, que ces montants correspondent à ceux uniquement disponibles sur l’axe libre CHORUS dédié, devant permettre le suivi particulier de l’exécution de ces structures. Celui-ci, utilisé pour la première fois en 2012, n’a pas toujours été correctement renseigné.
 
@@ -2449,7 +2380,6 @@ Les rattachements constatés sur le fonds de concours 07-1-2-711 « participatio
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 75 -->
 
 <!-- tableau id=p075-t135 pages=75 -->
 - **Titre** : Flux d’activité de la Direction impôts service (DIS) :
@@ -2505,7 +2435,6 @@ L’action n°05 « Gestion financière de l’État hors fiscalité » comprend
 - les directions des services informatiques (DISI) et les services centraux contribuant à la mise en œuvre de cette action.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Cette action enregistre une augmentation apparente par rapport au PAP 2012. Les données relatives aux effectifs sont en effet issues de l’enquête mentionnée à l’action 01. Dans ce cadre, l’activité comptable des postes non centralisateurs (trésoreries, SIP….), auparavant reventilée sur les autres métiers de ces services (« fiscalité des particuliers », «amendes »…) n’est plus répartie, permettant ainsi une valorisation complète de l’activité comptable.
 
@@ -2548,7 +2477,6 @@ a) les dépenses informatiques de centrale se sont élevées à 6,20 M€ en AE 
 b) les frais d’huissiers de justice (5,34 M€ en AE et 5,33 M€ en CP pour une prévision de 7,40 M€ en AE et en CP). L’écart constaté de -2 M€ en AE et en CP résulte de la poursuite de l’optimisation de l’activité des huissiers du Trésor ainsi que de l’impact de la rationalisation des dépenses d’huissiers de justice consécutivement aux renégociations locales. Sur cette action, ont également été imputés divers frais de justice liés à l’activité des huissiers, tels que des frais d’actes et de procédure ou des intérêts moratoires pour un montant total de 0,01 M€ en AE et en CP ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 77 -->
 
 c) les dépenses d’affranchissement (4,32 M€ en AE et 4,31 M€ en CP pour une prévision de 6,5 M€ en AE et en CP). L’écart constaté de -2,18 M€ en AE et -2,19 M€ en CP s’explique notamment par la rationalisation des envois de plis en matière de courrier industriel ;
 
@@ -2574,7 +2502,6 @@ Le montant des recettes sur fonds de concours et attributions de produits était
 Les dépenses au titre de l’informatique de centrale s’élèvent à 1,15 M€ en AE et 0,60 M€ en CP, alors que 0,39 M€ en AE et 0,45 M€ en CP avaient été budgétés. Il s’agit principalement d’achats de matériels destinés aux centres d’encaissements dont les dépenses en CP sont conformes aux prévisions. Les dépenses d’investissement de la DNID se sont élevées à 0,04 M€ en AE et en CP. Aucun crédit d’investissement n’avait été budgété en 2012 pour cette direction spécialisée.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -2634,7 +2561,6 @@ Le coût direct du contrôle et du paiement d’une dépense de l’État après
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 79 -->
 
 <!-- tableau id=p079-t176 pages=79 -->
 - **Titre** : EFFECTIFS
@@ -2687,7 +2613,6 @@ a) les dépenses de fonctionnement du service de retraites de l’État (SRE) qu
 La différence (+3,01 M€ en AE et +6,42 M€ en CP) par rapport à la prévision (4,61 M€ en AE et 4,53 M€ en CP) s’explique notamment par le financement, non prévu en PAP 2012 et ayant donné lieu à un dégel partiel de la réserve de précaution du programme 156, à hauteur de 5,8 M€ en AE et de 7,3 M€ en CP, au titre de la réforme de la gestion des retraites. Ce dernier correspond au financement de marchés d’assistance à maîtrise d’ouvrage (AMOA) d’animation interministérielle autour du compte individuel de retraite (CIR), dans le but de permettre l’enrichissement des comptes individuels de retraite des fonctionnaires des administrations et établissements publics employeurs et le développement de l’application Neptune (qui assurera le paiement des pensions de l’État et des émoluments assimilés) ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 b) l’affranchissement informatique (2,98 M€ en AE et en CP pour une prévision de 3,70 M€ en AE et en CP) sur lequel une baisse de -0,72 M€ en AE et en CP est constatée ;
 
@@ -2727,7 +2652,6 @@ Les flux d’activité caractéristiques de l’action n°06 « Gestion des pens
 - 1 326 000 autres émoluments.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 81 -->
 
 <!-- tableau id=p081-t147 pages=81 -->
 - **Titre** : ACTION n° 07 : Gestion financière du secteur public local hors fiscalité
@@ -2781,7 +2705,6 @@ Paris (DSFP AP-HP) ;
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les dépenses de fonctionnement réalisées en 2012 d’un montant de 37,84 M€ en AE et 35,72 M€ en CP sont supérieures à la LFI (31,20 M€ en AE et 32, 86 M€ en CP) de +6,64 M€ en AE et +2,86 M€ en CP. Cette différence globale entre prévision et exécution résulte de divers écarts sur plusieurs postes de dépenses :
 
@@ -2804,7 +2727,6 @@ f) 0,55 M€ en AE et 0,79 M€ en CP correspondent à diverses imputations erro
 Le montant des recettes sur fonds de concours et attributions de produits s’est élevé à 2 521 664 € alors qu’il était estimé à 3 300 000 € en PLF 2012. L’écart (-0,78 €) s’explique principalement par la diminution des rattachements opérés sur l’attribution de produits n° 07-2-2-382 concernant les recettes provenant de la rémunération pour services rendus au titre de la gestion comptable des OPHLM et des OPAC par un comptable direct du Trésor (1 981 852 € en AE et en CP rattachés au lieu des 2 400 000 € attendus).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 83 -->
 
 En effet, l’ordonnance n° 2007-137 du 1er février 2007, prise en vertu de l’article 49 de la loi n° 2006-872 du 13 juillet 2006 portant engagement national pour le logement, a refondu le statut des offices publics de l’habitat (OPH) qui sont les seuls établissements publics du secteur local ayant le droit d’opter entre la comptabilité publique et la comptabilité de commerce. Ainsi, au 1er janvier 2012, 8 OPH supplémentaires ont fait le choix de passer en comptabilité de commerce (152 offices gérés en 2012 en comptabilité publique contre 160 en 2011) et ont cessé, en conséquence, de verser cette contribution à la DGFiP. Les produits de la rémunération pour services rendus au titre de la mise en place d’une procédure spécifique de débit d’office pour le recouvrement des prêts accordés aux collectivités et établissements publics locaux par des organismes bancaires, d’une part, et de la diffusion d’informations par voie télématique et serveur local auprès d’usagers extérieurs à l’administration, d’autre part, (attribution n° 07-2-2-383) se sont élevés à 539 813 € (prévision 900 000 €). L’écart (-0,36 M€) entre la réalisation et la prévision établie sur la moyenne des exécutions sur les cinq dernières années résulte d’une difficulté à estimer précisément le produit de ces prestations réalisées par les directions, variable selon les années.
 
@@ -2844,7 +2766,6 @@ Les dépenses d’investissement réalisées sur cette action en 2012 se sont é
 Le coût moyen du contrôle et du paiement d’une dépense du secteur public local représente le rapport entre les coûts directs (personnel, fonctionnement et équipement) des services de la DGFiP en charge de la gestion de la dépense du secteur public local, calculés hors contribution au CAS pensions, et le nombre de paiements effectués.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p084-t147 pages=84 -->
 - **Titre** : ACTION n° 08 : Gestion des fonds déposés
@@ -2898,7 +2819,6 @@ L’exécution est inférieure à la prévision (-79 ETPT).
 Les dépenses de fonctionnement réalisées en 2012 d’un montant de 0,50 M€ en AE et en CP sont inférieures à la LFI (1,23 M€ en AE et 1,27 M€ en CP) de -0,73 M€ en AE et -0,77 M€ en CP. Les dépenses liées à l’affranchissement informatique (0,50 M€ en AE et en CP) sont inférieures à la prévision (0,90 M€), en raison notamment de la rationalisation des envois de plis ; Enfin, alors que 0,33 M€ en AE et 0,37 M€ avaient été budgétés sur cette action au titre des dépenses informatiques liées à l’adaptation des applications de gestion des fonds déposés et des moyens de paiement à la norme européenne SEPA, aucune dépense n’a été enregistrée.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 85 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -2957,7 +2877,6 @@ L’action n°09 comprend :
 [^14]: 14 577
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2988,7 +2907,6 @@ Les dépenses de fonctionnement de cette sous-action se sont élevées en 2012 �
 - enfin, à la diminution importante, en cours de gestion, du budget de la DGFiP, qui a conduit les gestionnaires à privilégier leurs engagements en matière de dépenses de fonctionnement courant au détriment des dépenses d’investissement.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 87 -->
 
 Les dépenses de fonctionnement de cette sous-action incluent une dépense au titre des loyers budgétaires pour un montant de 241 819 147 € (en AE = CP), soit 1,05 M€ de moins que les prévisions du PAP 2012 sur cette action.
 
@@ -3052,7 +2970,6 @@ c) moyens de fonctionnement (107,42 M€) :
 - abonnements, livres et documentation (3,55 % soit 3,83 M€).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 d) la catégorie “ divers ” (31,02 M€) : Cette rubrique comprend notamment la contribution de la DGFiP au fonds inter-fonction publique en faveur des personnes handicapées (4,72 M€) ainsi que des dépenses de fonctionnement réalisées dans le cadre des opérations d’action sociale. Il s’agit au titre des dépenses inéluctables :
 
@@ -3091,7 +3008,6 @@ Le montant des recettes sur fonds de concours et attributions de produits était
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 89 -->
 
 #### SOUS-ACTION « SOUTIEN COPERNIC »
 
@@ -3125,7 +3041,6 @@ Les dépenses d’investissement de cette sous-action se sont élevées en 2012 
 - les achats de matériels classés dans la catégorie des dépenses d’investissement compte tenu de leur valeur ou leur destination, pour un montant total de 0,44 M€ alors que la prévision en PAP 2012 était estimée à 106,77 M€. Outre le poids des contraintes budgétaires qui ont pesé sur les directions, cet écart important trouve également son origine dans la difficulté pour la DGFiP d’estimer la part immobilisable de ses dépenses de fonctionnement. En tout état de cause, une étude globale de la sous-action 09-02, tous titres confondus, permet de constater une baisse importante (-60,5 M€) entre la prévision en LFI (1 115,66 M€ en CP) et l’exécution (1 055,16 M€ en CP). Cette différence s’explique par une meilleure ventilation de certaines dépenses sur les actions « métiers » (actions n°01 à 08) telles que l’affranchissement (liée à la création des DiSI) et surtout par la diminution en cours de gestion des ressources de la DGFiP et notamment celles des directions locales.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p090-t150 pages=90 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3145,7 +3060,6 @@ Dans le cadre de sa participation à l’activité d’organisations internation
 A la marge, diverses imputations erronées ont été réalisées sur le titre 6 par certaines directions locales pour un montant total de 0,02 M€, alors que les dépenses relevaient du titre 3.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 91 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3222,7 +3136,6 @@ P309 Entretien des bâtiments de l’Etat
 [^09]: 09 - Soutien
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p092-t157 pages=92 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3270,7 +3183,6 @@ L’action n°9 « Soutien » du programme 156 « Gestion fiscale et financière
 - d’une part, les crédits correspondant à des fonctions transversales qui participent indirectement à la mise en œuvre de l’ensemble des actions. Il s’agit des fonctions d’état-major et de pilotage des services, des fonctions d’audit et de contrôle interne, de gestion des ressources humaines, de gestion des moyens et de la logistique. Elle inclut également les crédits des personnels qui ne peuvent être rattachés directement à des fonctions métier (stagiaires des écoles, agents à disposition d’autres programmes, etc.) ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 93 -->
 
 - d’autre part, les crédits indivis de titres 3 et 5 de la DGFiP, qu’il s’agisse de dépenses liées aux locaux, au fonctionnement des services, aux frais de justice ou aux dépenses informatiques. Les possibilités d’affectation directe de ces crédits sur une seule action de politique étant par construction limitées, ils représentent une part importante des moyens mutualisés du programme. La DGFiP s’est attachée à identifier toutes les dépenses pouvant être imputées directement sur les actions de politique (affranchissement informatique, dépenses informatiques, dépenses des structures spécialisées, remises diverses…). Les dépenses de la sous-action 09-02 « Soutien, autre que Copernic » sont déversées sur les différentes actions selon des clés différenciées en fonction de la nature de la dépense. Les dépenses de personnel de l’action 09-02 sont ventilées de la manière suivante :
 
@@ -3312,7 +3224,6 @@ Les ventilations internes ont été effectuées selon les mêmes modalités que 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 ANALYSE DES COÛTS PLR 2012 -->
 
 Modalités de déversement
 
@@ -3343,7 +3254,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2012 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 95 -->
 
 <!-- tableau id=p095-t113 pages=95 -->
 |  |  |
@@ -3381,7 +3291,6 @@ Le programme concentre en son sein la majorité des coûts nécessaires à sa mi
 L’amélioration continue de l’indicateur traduit l’efficience croissante du recouvrement de l’impôt.
 
 <!-- p. 97 -->
-<!-- entete-page: PROGRAMME 221 -->
 
 # Stratégie des finances publiques et modernisation de l’État
 
@@ -3400,7 +3309,6 @@ L’amélioration continue de l’indicateur traduit l’efficience croissante d
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Stratégie des finances publiques et modernisation de l’État Programme n° 221 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3427,7 +3335,6 @@ Les évolutions statuaires ont contribué à continuer de simplifier l'architect
 [^4]: 4 Les crédits de titre 2 et hors titre 2 de la DIMAP, initialement porté au sein de l’action 04 du programme 221, ont transférés en LFI 2013 au sein du programme 129 « coordination du travail gouvernemental ».
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État RAPPORT ANNUEL DE PERFORMANCES Programme n° 221 99 -->
 
 La mise en place par la ministre chargée de la fonction publique de l'agenda social 2012-2013 de la fonction publique a permis de poursuivre et de consolider certains de ces chantiers ou d'ouvrir de nouvelles perspectives portant sur le dialogue social, l'exemplarité des employeurs publics et les parcours professionnels, les carrières et les rémunérations. La réalisation de la bascule de la comptabilité dans Chorus a été achevée avec la réussite technique des opérations de clôture 2012 et la stabilisation des processus de fonctionnement permanent du système d’information. C’est dans ce contexte que la première convention de service Chorus a été signée avec le ministère de l’Écologie, du Développement Durable et de l’Énergie et le ministère de l’Équipement, des Transports et du Logement, le 21 décembre 2012. La réalisation de projets connexes au SI Chorus s’est concrétisée, notamment sur les sujets de la dématérialisation des factures et du déploiement du module de gestion des déplacements temporaires. La livraison en décembre 2012 du système d’information paye (SI-Paye) a marqué l’achèvement de la construction initiale du nouveau système d’information paye et l’entrée en phase de recette contractuelle (VABF), de la conception détaillée de l’offre SIRH finalisée par l’opérateur national de paye (ONP) et de la conception détaillée de l’outil de gestion des référentiels (OGR). La réalisation des formations de formateurs à la gestion administrative et à la paye conçues par l’ONP, avec les outils pédagogiques (kit pédagogique finalisé en novembre 2012) et l’environnement de formation s’est concrétisée par une première session de formation en décembre 2012. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3452,7 +3359,6 @@ La mise en place par la ministre chargée de la fonction publique de l'agenda so
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Stratégie des finances publiques et modernisation de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3495,7 +3401,6 @@ Source des données : enquête réalisée par la DGME auprès de ses réseaux de
 Mode de calcul : total des réponses « oui » et « plutôt oui » à la question « Estimez-vous que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions ? »
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie des finances publiques et modernisation de l’État 101 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3528,7 +3433,6 @@ Sous-indicateur 3 : Le sous-indicateur « Taux de satisfaction du Parlement » e
 [^5]: 5 Disponible sur le site internet de la documentation française (Bilan de la RGPP et conditions de réussite d'une nouvelle politique de réforme de l'Etat)
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Stratégie des finances publiques et modernisation de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3553,7 +3457,6 @@ Mode de calcul : Afin de garantir l’objectivité des résultats, le calcul de 
 - la satisfaction par rapport aux prestations de l’AIFE, - la performance de l’AIFE, - la nécessité des prestations de l’AIFE pour les personnes interrogées, - l’utilité des prestations de l’AIFE pour les personnes interrogées.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie des finances publiques et modernisation de l’État 103 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3599,7 +3502,6 @@ Mode de calcul : le taux d’avancement du projet est déterminé par la réalis
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Stratégie des finances publiques et modernisation de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3633,7 +3535,6 @@ Par convention, le coût initial est le coût total prévisionnel achevé déter
 Les coûts pris en compte concernent le titre 5, le cas échéant le titre 3, ainsi que le titre 2 pendant toute la durée du projet. Les études effectuées préalablement au lancement du projet sont réputées avoir permis d’affiner le délai et le périmètre des coûts à prendre en compte et donc permettre au maître d’ouvrage d’engager le projet sur des bases clarifiées. Les dépenses engagées après la fin du projet sont à exclure du périmètre des coûts.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie des finances publiques et modernisation de l’État 105 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3650,7 +3551,6 @@ L’ONP a en charge la construction de quatre systèmes d’information (SI-Paye
 - la construction du système d’information décisionnel (SID) dont le marché pourrait être notifié au cours de l’exercice 2013 permettra à l’État d’avoir une visibilité cohérente, à un niveau fin, des emplois, des effectifs et de la masse salariale tout en en facilitant leur pilotage. La poursuite de la construction du SI-Paye a fait apparaitre un glissement calendaire et budgétaire par rapport aux prévisions initiales, qui reste toutefois maîtrisé. La durée de la conception détaillée a été allongée dans le but d’obtenir une conception détaillée complète et d’une qualité optimale. Ce délai supplémentaire reste sans effet sur la date d’achèvement des déploiements. Les opérations de vérification d’aptitude au bon fonctionnement (VABF) de l’outil qui a été livré le 6 décembre 2012 ont débuté et se poursuivront tout au long de l’année 2013, parallèlement à la mise en œuvre de son déploiement au sein du premier ministère pilote. La réalisation des phases de conception générale et de conception détaillée a fait apparaitre des écarts par rapport aux besoins initialement exprimés par l’administration. Afin de résorber ces écarts, plusieurs avenants au marché initial ont été notifiés. Le calendrier et l’enveloppe budgétaire des outils OSIRH et OGR sont respectés. Les premières versions de ces deux systèmes d’information ont été livrées respectivement le 7 et le 18 décembre 2012 pour une mise en production au cours du premier semestre 2013.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Stratégie des finances publiques et modernisation de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### OBJECTIF n° 7 : Réguler les jeux en ligne
 
@@ -3690,7 +3590,6 @@ Sous-indicateur 2 : Il permet d’évaluer la capacité de l’ARJEL à instruir
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie des finances publiques et modernisation de l’État 107 -->
 
 Commentaires techniques
 
@@ -3701,7 +3600,6 @@ Mode de calcul : L'ARJEL doit rendre un avis préalable à la signature des cont
 En 2012, deux nouveaux agréments ont été délivrés et 17 ont été abrogés, confirmant ainsi la tendance à la concentration du marché initiée en 2011. Par ailleurs, il convient de noter que deux agréments ont été étendus à une offre de paris sportifs à cotes fixes, alors qu’ils étaient auparavant restreints à une offre de pari mutuel. Sur quatre dossiers traités au total en 2012, ces deux demandes d’élargissement d’agrément expliquent le délai d’instruction exceptionnellement réduit à 1,7 mois. Le nombre d’opérateurs agréés s’élève ainsi à 22 en 2012, possédant 33 agréments au total, dans les secteurs des paris sportifs (9 agréments), des paris hippiques (8 agréments) et du poker (16 agréments). S’agissant du contrôle sur des opérateurs agréés, trois dossiers ont été transmis en 2012 à la Commission des sanctions. La durée moyenne des procédures se stabilise en 2012 à 2,3 mois. S’agissant des demandes d’avis portant sur les contrats de commercialisation du droit d’organiser des paris sur une compétition ou manifestation sportives, 21 ont été traitées en 2012 dans un délai moyen de 10,38 jours. Ce délai, inférieur au délai de 15 jours fixé par le législateur, marque une stabilisation par rapport aux exercices 2010 et 2011.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3732,7 +3630,6 @@ En 2012, deux nouveaux agréments ont été délivrés et 17 ont été abrogés,
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 221 Stratégie des finances publiques et modernisation de l’État 109 -->
 
 <!-- tableau id=p109-t254 pages=109 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -3759,7 +3656,6 @@ En 2012, deux nouveaux agréments ont été délivrés et 17 ont été abrogés,
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3806,7 +3702,6 @@ En 2012, deux nouveaux agréments ont été délivrés et 17 ont été abrogés,
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 221 Stratégie des finances publiques et modernisation de l’État 111 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3827,7 +3722,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p112-t236 pages=112 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3856,7 +3750,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 221 Stratégie des finances publiques et modernisation de l’État 113 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3907,7 +3800,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p114-t162 pages=114 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -3918,7 +3810,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 115 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3961,7 +3852,6 @@ Premier ministre le 24 août 2011 ;
 - 7 740 000 € en AE et 2 240 000 € en CP au titre du transfert des moyens de fonctionnement du réseau interministériel dénommé SIGMA (« service d’interconnexion du Gouvernement, des ministères et des administrations »), géré par la direction générale de la modernisation de l’État (DGME) dépendant du ministère du budget, des comptes publics et de la réforme de l’État, à la direction interministérielle des systèmes d'information et de communication (DISIC) dépendant du secrétariat général du Gouvernement.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4002,7 +3892,6 @@ La réserve de précaution initiale en 2012 en hors titre 2 s’élève à 10 06
 - l’annulation par le décret n° 2012-1333 du 30 novembre 2012 portant ouverture et annulation de crédits à titre d’avance des crédits de la réserve à hauteur de 8 600 000 € en AE et 11 500 000 € en CP. En définitive, les crédits mis en réserve ont été annulés à hauteur de 15 156 309 € en AE (69 %) et 18 056 309 € en CP (75 %). Le solde a été en partie restitué au programme et consommé 5 110 000 € en AE (23 %) et 110 000 € en CP (moins de 1 %). S’agissant de la fongibilité asymétrique, elle n’a pas été mise en œuvre par le programme 221.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 117 -->
 
 <!-- tableau id=p117-t143 pages=117 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -4048,7 +3937,6 @@ En LFI 2012, la prévision de consommation d’emplois du programme s’élevait
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p118-t149 pages=118 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4109,7 +3997,6 @@ Les dates moyennes d’entrées sont estimées au mois de juin pour les agents t
 Le solde entrées/sorties s’établit donc à +41 ETP en 2012 soit +29 ETPT hors transferts. Il traduit l’extension en année pleine des suppressions d’emplois intervenues en 2011 (-4 ETPT) ainsi que la mise en œuvre du schéma d’emploi de 2012 (+33 ETPT).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 119 -->
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4166,7 +4053,6 @@ comporte 144 ETPT qui correspondent à 14,40 % de l’ensemble des ETPT du progr
 - l’action n° 08 (« Régulation des jeux en ligne ») comporte 55 ETPT qui correspondent à 5,50 % de l’ensemble des ETPT du programme.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p120-t137 pages=120 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4219,7 +4105,6 @@ L’écart à la LFI 2012 (76,4 M€ exécutés pour 82 M€ soit une sous-exéc
 (*) y compris charges sociales hors CAS Pensions. A l’issue de la gestion, les coûts moyens des agents sont de 94 150 € pour un agent de catégorie A+, 65 659 € pour un agent de catégorie A, 44 930 € pour un agent de catégorie B, et 33 624 € pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations comprises, mais hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales. L’écart constaté sur le coût d’entrée en catégorie A par rapport aux prévisions provient de recrutements sur des profils moins qualifiés qu’auparavant compte tenu de l’évolution des projets menés par les directions. Pour le reste, les écarts s’expliquent pour partie par les effectifs limités considérés ; c’est notamment le cas pour la catégorie C, pour lesquelles un écart important est enregistré en coût de sortie (+30 %).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 121 -->
 
 #### MESURES GÉNÉRALES
 
@@ -4259,7 +4144,6 @@ Un glissement vieillesse technicité (GVT) négatif de -371 874 € représente 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %) a été de 2 392 051 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) a été de 221 569 M€.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p122-t150 pages=122 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -4297,7 +4181,6 @@ Chorus est le système d’information financière, budgétaire et comptable de 
 Les coûts présentés dans le tableau font référence à des marchés notifiés et à des marchés inscrits dans la programmation budgétaire pluriannuelle de l’AIFE. La différence entre le montant des AE et des CP 2006-2015 s’explique par un solde à payer en 2016 sur des engagements 2015 et antérieurs.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 123 -->
 
 Le coût budgétaire prévisionnel du SI Chorus de 2006 à 2015 est estimé à 943 M€ en AE et 899 M€ en CP. Il intègre les dépenses d’investissement, de maintenance, de personnel et de fonctionnement de l’AIFE. Ce coût budgétaire contribue à la composante « coût » du retour sur investissement (RSI) de l’étude MAREVA, évalué à 997 M€ en CP par l’intégration des éléments complémentaires suivants :
 
@@ -4321,7 +4204,6 @@ Pour rappel, ce scénario est présenté dans le schéma suivant :
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Un groupe de travail, placé sous l’égide de l’AIFE et réunissant la direction du budget, la DGFiP, la DGME et le secrétariat général des ministères économique et financier, a mené entre juillet et décembre 2009 l’actualisation du RSI, en se concentrant sur les axes « Rentabilité » et « Risques ». Les axes « Internalités » et « Externalités » du projet ont également été mis à jour.
 
@@ -4411,7 +4293,6 @@ Internalités spécifiques du ministère (optionnel)
 Le projet Chorus répond à une obligation impérieuse de mettre en œuvre la LOLF avec une infrastructure technique adaptée. Outre la dimension réglementaire et technique, la mise en place d’un système d’information intégré doit conduire à une évolution sensible des organisations en administration centrale et dans les services déconcentrés. En effet, les enjeux de la LOLF et la construction de Chorus nécessitent à tous les niveaux de la sphère étatique une réorganisation de la fonction financière de l’État permettant d’améliorer l’efficience de l’action publique. Le projet Chorus est ainsi porteur de gains de productivité liés à l’outil et à la refonte des organisations. Il doit aussi permettre de réaliser des économies induites par la mise en œuvre de meilleures pratiques en matière de procédures budgétaires et comptables.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 125 -->
 
 Évaluation des internalités – Sphère publique : Maintien de la note A Les principales internalités identifiées portent sur :
 
@@ -4424,7 +4305,6 @@ Le projet Chorus répond à une obligation impérieuse de mettre en œuvre la LO
 - la valorisation et la motivation des agents (évolution des fonctions des agents, du contenu de leur travail). Par ailleurs, la possibilité d’intégrer et de traiter via Chorus des factures sous format dématérialisé sera source de gain de temps pour l’État et les fournisseurs et devrait permettre une diminution des intérêts moratoires en réduisant mécaniquement le temps moyen de traitement des factures. Évaluation des externalités pour les entités privées (entreprises et établissements) : Maintien de la note B Les principales externalités identifiées portent sur les gains qualitatifs externes (gain en image, réduction des délais de paiement pour les fournisseurs, accès simplifié et économies liées à l’envoi de factures dématérialisées). Elles ne sont pas encore mesurables de manière significative, après deux années seulement de fonctionnement en environnement Chorus totalement déployé. Évaluation de la maîtrise du risque : Passage de la note D à la note A Du fait de la fin du déploiement de Chorus en 2012, par la mise en œuvre réussie des fonctions comptables, le risque pesant sur le projet a été réévalué. La stabilisation des processus liés à l’externalisation de la maintenance achève par ailleurs l’entrée en fonctionnement permanent. La note est donc passée de D à A. Évaluation de la rentabilité – Sphère étatique : Maintien de la note A Le scénario retenu initialement fixait le coût total de Chorus à 1 110,4 M€, la valeur actuelle nette (VAN) du projet à 866 M€ et le gain annuel récurrent était estimé à 465 M€. Au printemps 2013, le coût total du projet Chorus pour la sphère publique est estimé à 997 M€, la valeur actualisée nette du projet à 727 M€ et le gain annuel récurrent à 427 M€. La diminution, à ce stade, du coût global de Chorus, s’explique par la baisse des coûts récurrents qui vient plus que compenser la réévaluation des coûts d’investissement. La diminution de la VAN et du gain récurrent annuel s’explique par des décalages de coûts et de gains liés à l’évolution de la trajectoire de Chorus. La moitié des investissements ont été réalisés au 2ème semestre 2009 alors que dans le scénario 4 de l’IGF, les investissements devaient être réalisés pour moitié au 1er semestre 2008. L’évolution mesurée de la VAN par rapport à celle présentée au PAP 2013 s’explique par ailleurs par la légère hausse du coût global (de 989 M€ à 997 M€ sur 10 ans, soit +0,6 %). La rentabilité a été évaluée sur 2006-2015, soit dix années correspondant à la durée habituelle d’évaluation des projets dans le cadre d’études de RSI. Cette durée n’a pas été modifiée.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### PROJET ONP
 
@@ -4479,7 +4359,6 @@ La réussite du projet et les perspectives de retour sur investissement reposent
 Les présentations aux gestionnaires du contenu des nouveaux métiers ont pu montrer la pertinence de ces évolutions et l’enrichissement des activités des gestionnaires dont elles sont porteuses. Il existe cependant des risques de rejet inhérents à la mise en service de toute nouvelle application informatique et à une transformation en profondeur des pratiques professionnelles.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 127 -->
 
 <!-- tableau id=p127-t170 pages=127 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4515,7 +4394,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -4528,7 +4406,6 @@ Chorus ;
 - 34,8 M€ (soit 27 % des engagements non couverts par des paiements au 31/12/2011) sont liés aux projets portés par l’ONP. Le solde des engagements non couverts à fin 2012 soit 21,1 M€ (16 %) correspond à des dépenses engagées en fin d’année dont la livraison est prévue en début d’année suivante.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 129 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4574,7 +4451,6 @@ Ces consommations recouvrent d'une part, à hauteur de 0,8 M€ en AE et à 0,67
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Ces dépenses d’investissement correspondent aux coûts d’achat et de maintenance de logiciels d’infocentre utilisés sur les systèmes d’information de la direction du budget permettant à l’ensemble de ses agents de disposer d’un outil d’informatique décisionnelle concourant à l’amélioration de la qualité de leur travaux. ACTION n° 04 : Modernisation de l’Etat
 
@@ -4609,7 +4485,6 @@ A la suite du décret du 30 octobre 2012 portant création du secrétariat gén�
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 131 -->
 
 Le désengagement effectué sur des bons de commande antérieurs à 2012 a entraîné à tort une diminution de la consommation d’AE à hauteur de 765 468 €. La consommation d’AE après correction s’établit donc à 31 194 857 €.
 
@@ -4642,7 +4517,6 @@ Le service « Innovation et service aux usagers » élabore la stratégie d’am
 - analyser leur faisabilité et élaborer les pistes d’amélioration en relation avec les ministères ou opérateurs concernés.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 En 2012, plusieurs projets d’envergure ont ainsi été menés :
 
@@ -4687,14 +4561,12 @@ Les projets d’amélioration de la performance opérationnelle des processus po
 - l’accompagnement des DIRECCTE (direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l’emploi) dans la simplification des processus support. d) la formation des chefs de projet et acteurs du changement (1,3 M€ AE / 0,8 M€ CP) dans le cadre de l’École de la modernisation de l’État. L’année 2012 a vu la poursuite des actions de formation à destination des cadres de l’État, des chefs de projet et des agents impliqués dans des projets d’amélioration de la performance opérationnelle.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 133 -->
 
 #### 3. Projets
 
 Le service Projets – « Pilotage des chantiers interministériels structurants » met en œuvre des projets interministériels à fort enjeux pour les usagers de l’administration (qualité de l’accueil et de la relation de service, simplifications administratives tournées vers toutes les catégories d’usagers, développement des services en ligne…). En 2012, l’ensemble des activités du service a mobilisé des crédits de titre 3 mais aussi des crédits de titre 5. Les dépenses de fonctionnement correspondent à : a) des projets de simplification administrative (2,5 M€ AE et 1,5 M€ CP). Les actions de simplification se sont inscrites dans une approche par « événements de vie prioritaires ». Cette démarche au profit de toutes les catégories d’usagers (particuliers, associations, collectivités locales, entreprises) mobilise plusieurs leviers de simplification : la dématérialisation des démarches administratives, la réorganisation des processus, avec notamment la suppression des justificatifs inutiles, les modifications législatives ou réglementaires et l’amélioration de l’information administrative. Les actions menées en 2012 ont ainsi consisté à accompagner les administrations concernées dans le développement de portails d’information et de services (portail fournisseurs, portail du particulier employeur, portail relatif aux entreprises, par exemple). Elles ont également permis de lancer courant 2012 les premiers travaux relatifs au projet « dites le nous une fois » qui est l’un des chantiers prioritaires du CIMAP (Comité interministériel de la modernisation de l’action publique) du 18 décembre 2012. Enfin, elles ont également permis de conduire, en appui aux administrations concernées, des actions d’accompagnement dans des domaines régaliens ou sociaux (par exemple, la simplification du processus de reconnaissance de catastrophes naturelles et l’aide à la mise en place de dispositifs de suivi des demandes en ligne pour les personnes handicapées par les maisons départementales du handicap). En raison du calendrier électoral, une réorientation des actions du service Projets a entraîné un décalage temporel des commandes à l’origine de l’écart constaté entre les crédits de paiements budgétés dans le PAP 2012 et consommés en 2012. b) l’amélioration de la qualité de l’accueil et la poursuite du déploiement du référentiel Marianne (0,6 M€ en AE et en CP) : les projets menés ont concerné la consolidation du déploiement du référentiel Marianne dans les services de l’État, avec en particulier la formation de chefs de projet territoriaux et la réalisation du baromètre national de l’accueil dans les services à forts enjeux d’accueil du public. En outre, la fin d’année a été marquée par le démarrage de l’accompagnement des services de l’État et d’organismes sociaux dans la mise en œuvre du programme « 100 % contacts efficaces » afin d’assurer la qualité et la cohérence des canaux d’information pour les usagers. Ces actions ont consisté à initier l’élaboration d’un guide de bonnes pratiques mais ont également permis de démarrer l’appui auprès des agents concernés dans deux organismes sociaux. c) le déploiement et le maintien en condition opérationnelle des guichets uniques d’accès aux démarches administratives en ligne « mon.service-public.fr », « Votre Compte Pro. » et « Votre Compte Asso» (6,0 M€ en AE et 5,0 M€ en CP). Ces crédits ont permis de financer l’hébergement, la maintenance et la gestion applicative de Mon Service Public, Votre Compte Pro et Votre Compte Asso (sites de démarches en ligne respectivement pour les particuliers, les entreprises et les associations) et de l’usine à dématérialiser Ma Démarche En Ligne (MDEL) dispositif de fabrication de démarches en ligne. En 2012, la fréquentation quotidienne du site est de 45 000 visites par jour et le nombre de comptes ouverts a atteint plus de 5 millions à la fin de l’année 2012. De nouvelles collectivités ont souhaité offrir en 2012 à leurs habitants les démarches en ligne proposées par Mon Service Public comme par exemple les télé-services d’inscription sur les listes électorales et de recensement citoyen obligatoire. Plus de 3 500 communes sont raccordées à ces télé-services. d) l'hébergement et la maintenance d’applications de leur incubation à leur gestion (3,3 M€ en AE/4,1 M€ en CP), telles que le gestionnaire de formulaires « CERFA » et son site de publication (30 millions de téléchargement par an), les démarches en ligne (1 millions de démarches totalement dématérialisées). e) les travaux de maintenance du projet de plateforme d’échanges et de confiance PEC (0,7 M€ en AE/1,8 M€ en CP), qui permettent de mettre en œuvre des échanges électroniques sécurisés entre les usagers et l’administration, mais aussi entre administrations (notamment supervision et traçabilité des échanges, dématérialisation des pièces à valeur authentique, utilisation des certificats électroniques, développement de la logique d'accusé de réception).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### 4. Actions transversales
 
@@ -4714,7 +4586,6 @@ Comme évoqué précédemment, le service Projets mobilise des ressources en tit
 a) le développement du guichet unique d’accès à « mon.service-public.fr » et le développement de nouveaux services en ligne du programme « Ma démarche en ligne » (1,3 M€ en AE et 2,9 M€ en CP) qui constitue une véritable fabrique de nouvelles démarches administratives sur Internet, dans une logique industrielle (conception homogène, développement en courts délais, coûts maîtrisés). Il s’agit d’une composante essentielle de la stratégie de développement d’une administration numérique « orientée usagers ». En pratique, il s’agit d’offrir à l’usager la possibilité d’accomplir en ligne la plupart de ses démarches administratives, organisées non pas selon une logique « administrative », mais en fonction des principaux évènements de vie auxquels il est confronté. Le transfert de l’hébergement de « mon.service-public.fr » vers la DILA (Direction de l’information légale et administrative) prévu en 2013 permettra de relancer des projets notamment la fabrication de démarches en ligne et le développement de nouvelles fonctionnalités b) les travaux de développement engagés sur le projet de plateforme d’échanges et de confiance (0,6 M€ en AE et en CP), qui permettront, à terme, de mettre en œuvre des échanges électroniques sécurisés entre les usagers et l’administration, mais aussi entre administrations (notamment supervision et traçabilité des échanges, dématérialisation des pièces à valeur authentique, utilisation des certificats électroniques, développement de la logique d'accusé de réception) ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 135 -->
 
 c) le développement des autres applications gérés par la DGME (0,1 M€ en AE et 0,1 M€ en CP), telles que « Gestionnaire de suivi » ou « Serveur de formulaires ».
 
@@ -4750,7 +4621,6 @@ Les subventions accordées par la DGME ont contribué en 2012 à la mise en plac
 Cette action supporte 154 ETPT affectés au service à compétence nationale « Agence pour l’informatique financière de l’État » (AIFE) et 10 ETPT affectés au Conseil de normalisation des comptes publics.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4800,7 +4670,6 @@ La consommation du Conseil de normalisation des comptes publics (CNoCP) s’est 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 137 -->
 
 #### SOUS-ACTION « SYSTÈME D’INFORMATION FINANCIÈRE DE L’ÉTAT »
 
@@ -4836,7 +4705,6 @@ Le SI Chorus est porteur d’un ensemble d’innovations basées sur la dématé
 Le tableau suivant synthétise les données budgétaires du projet Chorus (le réalisé 2006-2012 d’une part, les prévisions d’autorisations d’engagements 2013-2015 et leur traduction en crédits de paiement 2013-2015 d’autre part) sur le programme 221 :
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p138-t125 pages=138 -->
 | Consommations et prévisions de consommations du projet Chorus en M€ | + | Réalisé fin 2011 * | 2012 (réalisé) | 2013 | 2014 | 2015 | Total prévisionnel |
@@ -4862,7 +4730,6 @@ Le tableau suivant synthétise les données budgétaires du projet Chorus (le r�
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 139 -->
 
 <!-- tableau id=p139-t160 pages=139 -->
 - **Titre** : EFFECTIFS
@@ -4906,7 +4773,6 @@ La ventilation retenue par l’ONP dans les prévisions LFI permet de distinguer
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les dépenses d’investissement se sont élevées en 2012 à 47,52 M€ en AE et 72,58 M€ en CP selon la ventilation retenue en LFI (cf. supra) par l’ONP se décomposent de la façon suivante :
 
@@ -4942,7 +4808,6 @@ Le programme développé l’ONP a pour finalités la modernisation de la foncti
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 141 -->
 
 <!-- tableau id=p141-t160 pages=141 -->
 - **Titre** : EFFECTIFS
@@ -4992,7 +4857,6 @@ Cette action supporte 144 ETPT affectés à la direction générale de l’admin
 Cette action supporte 54,9 ETPT affectés à l’Autorité de régulation des jeux en ligne (ARJEL) et 0,1 ETPT affecté à l’Observatoire des jeux (OdJ).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5034,7 +4898,6 @@ Afin d'assurer le contrôle technique des opérateurs agréés, l'ARJEL a acquis
 Il s'agit d'une régulation technique effectuée dans le cadre des travaux de nettoyage des engagements juridiques basculés d’ACCORD à CHORUS en 2010.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État ANALYSE DES COÛTS Programme n° 221 143 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5124,7 +4987,6 @@ financière
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Stratégie des finances publiques et modernisation de l’État Programme n° 221 ANALYSE DES COÛTS PLR 2012 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -5162,7 +5024,6 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2012 Stratégie des finances publiques et modernisation de l’État ANALYSE DES COÛTS Programme n° 221 145 -->
 
 <!-- tableau id=p145-t113 pages=145 -->
 |  |  |
@@ -5200,7 +5061,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Stratégie des finances publiques et modernisation de l’État Programme n° 221 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p146-t113 pages=146 -->
 |  |  |
@@ -5216,7 +5076,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 Les charges comptabilisées en coûts directs sont issues des restitutions de Chorus du service comptable de l’Etat (CAP manuelles). Elles englobent les charges décaissées relatives aux achats, aux prestations, aux charges de personnel et aux transferts ainsi que les charges non décaissées en fin d’exercice desquelles sont déduites les reprises sur provisions et dépréciations. Les charges et coûts directs cumulés de ce programme diminuent nettement (-20 %) entre 2011 et 2012. Cette diminution est constatée dans une proportion proche (-22 %) pour les dépenses avant prise en compte des opérations d’inventaire, dont les variations en valeur sont relativement limitées. Elle résulte d’une évolution contrastée par nature d’opérations : -33 % pour les charges de fonctionnement hors personnel, stricte stabilité pour les charges de personnel et +5 % pour les charges d’intervention. Ces dernières ne représentent toutefois qu’un montant de 95 milliers d’euros en 2012. Il convient de noter que les charges de fonctionnement hors personnel, soit 124 M€ en 2012, représentent 60 % des dépenses de l’exercice. Les mêmes règles de déversement ont été utilisées pour les dépenses complètes (LFI 2012 et exécution 2012) et le calcul en coûts complets. La diminution constatée dans les coûts complets du programme entre l’exécution 2011 et l’exécution 2012 (-62 M€) s’explique essentiellement par la diminution des dépenses directes du programme. La part des coûts de soutien (en provenance du programme 218) déversés sur le programme est stable : elle représente près de 14 % des coûts complets du programme après ventilation, contre 15 % en 2011.
 
 <!-- p. 147 -->
-<!-- entete-page: PROGRAMME 218 -->
 
 # Conduite et pilotage des politiques économique et financière
 
@@ -5235,7 +5094,6 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 <!-- /sommaire -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques économique et financière Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5254,7 +5112,6 @@ Le programme « Conduite et pilotage des politiques économique et financière �
 - l’axe 1 vise à renforcer la cohérence et la convergence des politiques menées par les programmes des ministères, tout particulièrement dans trois domaines à enjeux forts que sont l’amélioration de l’information des publics, la gestion des ressources humaines et la maîtrise du coût des fonctions support, - l’axe 2 consiste à améliorer la qualité des services rendus, aussi bien vers les publics externes que vers les publics internes aux ministères, - l’axe 3 a pour but d’accroître les résultats, tant au niveau économique que social et environnemental, des activités de gestion des moyens. Structurés autour de ces trois axes, les objectifs du programme permettent de prendre en compte toutes les dimensions de la performance. Le premier objectif du programme s’inscrit dans l’axe 1. Recouvrant l’action n°03 « Promotion des politiques économique et financière », il vise à améliorer l’information des publics. Mis en œuvre par le service de la communication du secrétariat général, il comporte un indicateur mesurant le « taux de reconnaissance des projets ou actions ministériels par le grand public ». Le deuxième objectif « Améliorer la qualité des prestations de conseil et d’audit » porté par les actions n°02 « Expertise, audit, évaluation et contrôle » et n°04 « Contribution au respect du droit et à la sécurité juridique », traduit le souci de développer les démarches qualité dans les structures d’expertise et de contrôle rattachées au programme. Ainsi, le CGEFi a finalisé en 2012 ses démarches visant à obtenir la certification IFACI (Institut Français de l’Audit et du Contrôle Internes) pour sa fonction « audit ». Les efforts engagés, grâce à une forte mobilisation interne, lui ont permis d’être la deuxième entité d’audit ministériel certifiée IFACI, après le service d’audit de l’Etat-major des armées. Ceci témoigne de la qualité et de l’indépendance des travaux réalisés par le CGEFi.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière RAPPORT ANNUEL DE PERFORMANCES Programme n° 218 149 -->
 
 De son côté, la direction des affaires juridiques (DAJ) a obtenu en mai 2012 la certification ISO 9001 pour les activités de l’Agent judiciaire de l’Etat (AJE). Fruit de vingt mois de travail consacrés à réexaminer les missions de l’AJE, à analyser ses modes opératoires pour les rendre les plus efficaces possibles, à interroger les ministères bénéficiaires sur leurs attentes, la politique qualité mise en place s’appuie sur une vingtaine de procédures rédigées, des guides d’action, un dispositif d’écoute et de traitement des observations des ministères, une méthode rigoureuse et objective de suivi des prestations des avocats de l’AJE. La DAJ a, par ailleurs, poursuivi sa politique de contractualisation, en signant deux nouvelles conventions de service, avec le service France Domaine et la direction générale des douanes et des droits indirects. Au total, 15 conventions de service lient la DAJ avec ses clients et partenaires, autres directions ou structures ministérielles. Le troisième objectif du programme, à relier à l’action n°01 « Etat-major, médiation et politiques transversales » et à l’axe 1, illustre l’importance attachée à la dynamisation des ressources humaines dans les services et directions accueillant majoritairement des agents relevant de la gestion du secrétariat général. Elle se traduit :
 
@@ -5265,7 +5122,6 @@ De son côté, la direction des affaires juridiques (DAJ) a obtenu en mai 2012 l
 - par une amplification de l’effort de recrutement et d’insertion des personnes handicapées, en lien avec les autres actions développées en faveur de la diversité (recrutement par la voie du PACTE, mise en œuvre des classes préparatoires intégrées). L’indicateur « part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987 » affiche un résultat en légère augmentation pour 2012 et progresse régulièrement vers la cible des 6 %. Le quatrième objectif « Améliorer les conditions d’emploi, de travail et de vie des agents et de leur famille par la mise en œuvre de prestations d’action sociale adaptées », porté par l’action n°01 « Etat major, médiation et politiques transversales » du programme, s’inscrit dans les axes 1 et 3. Il permet d’assurer à l’ensemble des agents un environnement de travail adapté et à favoriser une bonne articulation entre vie professionnelle et personnelle. Il est composé d’un indicateur représentant les trois secteurs principaux de l’action sociale : la restauration collective, l’aide au logement et les prestations « vacances enfants ». Les trois indicateurs atteignent les cibles fixées pour 2012, et témoignent d’une adaptation permanente des prestations d’action sociale. Le souci d’efficience de la gestion est traduit par le cinquième objectif de maîtrise du coût des fonctions support. Cet objectif d’optimisation des fonctions soutien des ministères économiques et financiers et du ministère de la réforme de l’Etat, de la décentralisation et de la fonction publique renvoie aux gains d’efficacité que permet notamment la rationalisation des processus d’achat et de gestion des ressources. Les résultats 2012 des indicateurs liés à cet objectif, montrent les efforts réalisés en termes d’efficience bureautique et de gestion immobilière. Les gains relatifs aux actions achat enregistrent un décalage sur l’année 2013 dû aux délais de mise en œuvre de certains projets complexes. Enfin, la mise en place de nouveaux processus de gestion des ressources humaines nécessite encore une optimisation avant de déboucher sur de réels gains d’efficacité.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage des politiques économique et financière Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5300,7 +5156,6 @@ De son côté, la direction des affaires juridiques (DAJ) a obtenu en mai 2012 l
 #### INDICATEUR 5.4 Efficience de la gestion immobilière
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 151 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5329,7 +5184,6 @@ En 2012, les deux vagues d’enquête ont été réalisées en juillet et en dé
 La finalité de la communication conduite à partir des crédits de ce programme est d’accroître la connaissance et la compréhension par le plus grand nombre des mesures entrant dans le périmètre d’action des ministères économiques et financiers et pour lesquelles il existe un lien entre taux de reconnaissance et taux d’adhésion. Un indicateur est extrait de l’observatoire externe, réalisé auprès du grand public, et permet d’apprécier le taux de reconnaissance des projets ou actions ministériels auprès du grand public. La cible pour cet indicateur traduit l’objectif d’avoir un niveau d’information moyen sur les projets ou actions ministériels ayant fait l’objet d’une promotion par le service de la communication égal à 2 personnes interrogées sur 3. Le résultat de l’indicateur rattaché à cet objectif atteint 56 % en 2012. Il est inférieur de 10 points à la prévision 2012 et de 6 points à la réalisation 2011. Ce résultat s’interprète comme une moyenne des taux de reconnaissance mesurés sur plusieurs actions, les très bons résultats obtenus sur des dispositifs très bien identifiés par le grand public étant atténués par des résultats plus modestes sur des dispositifs nouveaux dont la reconnaissance n’est pas toujours installée à un niveau élevé dès la première évaluation. Pour 2012, les actions qui ont été prises en compte dans l’indicateur sont, pour le premier semestre : la télédéclaration des revenus, l’exonération des charges patronales pour les entreprises qui embauchent des jeunes en alternance, les mesures relatives à l’auto-entreprenariat, la promotion du secteur de l’industrie et la notoriété du portail economie.gouv.fr auprès du grand public. Pour le second semestre, les actions prises en compte sont la réduction des déficits publics, la réduction des dépenses de l’État, la promotion du secteur de l’économie sociale et solidaire et les mesures prises en faveur de la filière automobile française dans le cadre du « Plan automobile ».
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Deux facteurs importants expliquent que la cible fixée pour cet indicateur n’aie pas été atteinte en 2012. Le premier est d’ordre conjoncturel et lié au contexte électoral de l’année 2012. Au premier semestre en particulier, la période de réserve sur la communication gouvernementale n’a pas permis la mise en œuvre de campagnes de communication grand public de grande ampleur susceptibles d’avoir l’impact suffisant pour permettre d’atteindre l’objectif fixé d’une notoriété grand public qui soit égale ou supérieure à deux personnes interrogées sur trois. Le second est d’ordre environnemental et budgétaire : la notoriété mesurée auprès de la cible du grand public dépend pour une part importante des moyens mis en œuvre, dont ceux liés aux investissements publicitaires affectés à la promotion de ces actions; et donc du budget alloué au service de la communication du secrétariat général, des directions des ministères économique et financier supportant certaines actions de communication ou encore du service d’information du gouvernement (SIG), au service de cinq ministères. OBJECTIF n° 2 : Améliorer la qualité des prestations de conseil et d’audit
 
@@ -5352,7 +5206,6 @@ Commentaires techniques
 Cet objectif, rattaché à plusieurs actions du programme, traduit la priorité accordée à l’écoute des attentes des commanditaires et au suivi de l’impact des prestations mises en œuvre, tout particulièrement en matière de contrôle, d’audit et d’expertise juridique. Compte tenu de la diversité de ces prestations et de l’hétérogénéité de leurs destinataires, un indicateur composé de trois sous-indicateurs mesurant le taux de satisfaction des commanditaires pour chacun des trois types de prestations est associé à cet objectif.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 153 -->
 
 Le premier sous-indicateur mesure la satisfaction des commanditaires sur toutes les missions de l’inspection générale des finances (IGF), à l’exception des missions d’inspection et d’audit interne, des missions internes et des missions d’assistance qui n’engagent pas la signature de l’IGF, les commanditaires étant les demandeurs de la mission et les destinataires du rapport. En 2012, la cible de 92 % n’a pas été atteinte. Le décalage de -2 points par rapport à la prévision est le fait de changements de fonctions de commanditaires intervenus après les élections et du non-suivi de certaines missions après cette échéance. Le deuxième sous-indicateur mesure la satisfaction des directions partenaires du contrôle général économique et financier (CGEFI), relative à l’activité des missions de contrôle et aux travaux de la mission d’inspection des chambres de commerce et d’industrie et des chambres de métiers et de l’artisanat. Le taux de satisfaction des directions partenaires du CGEFi est de 90 % en 2012. Ce taux reste à un niveau élevé de satisfaction même s’il affiche un retrait par rapport à 2011 et à la prévision qui avait été faite dans le PAP 2012 (91,5 %). Ce moindre résultat est en partie imputable à la sensibilité de l’indicateur, l’attribution du niveau de satisfaction « plutôt satisfait » ayant parfois été préféré à celui de « satisfait » pour un même niveau de satisfaction. Le troisième sous-indicateur mesure la satisfaction des structures clientes sur les consultations juridiques. Il est porté par la direction des affaires juridiques (DAJ). Le résultat 2012 marque un progrès par rapport à celui de 2011, année de mise en œuvre d’un nouveau mode de calcul plus exigeant que le précédent, et justifiant la révision de la cible à 85 % pour 2012 dans le PAP 2013. Cette performance marque la poursuite de l’augmentation de la qualité de l’activité consultative de la DAJ, le respect de l’échéance client étant passé, quant à lui, de 84 % à 89 %. OBJECTIF n° 3 : Mettre en oeuvre une gestion personnalisée des ressources humaines
 
@@ -5393,7 +5246,6 @@ Source des données : Secrétariat général et directions concernées au sein d
 - au dénominateur : effectif total des agents de catégorie C (titulaires et contractuels) en fonction au 31 décembre de l’année. * résultat provisoire
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### INDICATEUR 3.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
@@ -5414,7 +5266,6 @@ Source des données : Secrétariat général - CRIPH et directions concernées a
 Dans un contexte marqué par de nombreuses réformes, il s'agit de développer une gestion plus qualitative des ressources humaines. Cette approche est porteuse de plus de transparence et de responsabilisation pour les services comme pour les agents. Elle vise à donner à chaque agent les moyens d’adapter ses compétences à l’évolution de ses fonctions, d’exprimer ses aspirations professionnelles et d’avoir une meilleure visibilité sur ses perspectives d’évolution professionnelle. L’entretien annuel d’évaluation est un élément important de cette approche plus qualitative de la gestion des ressources humaines. Avec 81,9 % des entretiens d’évaluation et des entretiens professionnels réalisés au premier trimestre 2012, l’indicateur 3.1 affiche une forte progression par rapport à 2011 (64,3 % des entretiens avaient été réalisés dans les délais). Ce résultat, beaucoup plus favorable que la cible révisée mi-2012, est principalement dû au fait que la direction générale des finances publiques ne disposait pas alors des remontées suffisantes de la part de ses services déconcentrés pour pouvoir certifier l’atteinte de l’objectif pour 2012. Ce résultat positif doit être consolidé en 2013. Par ailleurs, dans un contexte de forte évolution des métiers, la formation doit permettre à chaque agent de s’adapter à l’évolution de ses fonctions et à l’organisation du service, de se préparer à un nouvel emploi, d’accroître ses compétences ou d’en acquérir de nouvelles pour faciliter son évolution professionnelle. L’indicateur 3.2 concerne la formation continue des agents de catégorie C, qui représentaient, au 1er janvier 2012, 32 % des effectifs titulaires des ministères économiques et financiers. Comme en 2011, le taux de réalisation provisoire de l’indicateur 3.2 enregistre une augmentation notable pour l’année 2012 (+5,4 points), au-delà de l’objectif fixé de 65 %. Enfin, les ministères économique et financier poursuivent depuis plusieurs années une politique volontariste en faveur de l’insertion des travailleurs handicapés. Depuis 2007, l’indicateur 3.3 a constamment progressé grâce à des actions dynamiques de recrutement. Ainsi, depuis 2009, le recrutement des personnes handicapées représente chaque année près de 10 % de l’ensemble des recrutements externes. En raison des délais nécessaires pour collecter l’ensemble des données concourant à l’élaboration du taux d’emploi légal de travailleurs handicapés, notamment pour les directions à réseau, les résultats de l’année 2012 sont provisoires, l’ensemble des informations n’étant pas disponible dans les délais prescrits pour la rédaction des documents budgétaires.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 155 -->
 
 #### OBJECTIF n° 4 : Améliorer les conditions d’emploi, de travail et de vie des agents et de leurs familles par la mise en oeuvre de prestations d’action sociale adaptées.
 
@@ -5449,7 +5300,6 @@ Source des données : Elles sont respectivement issues du secrétariat général
 S’agissant du premier sous-indicateur, la cible fixée en matière d'accès à la restauration collective a été dépassé, puisque 76,7 % des agents des ministères économique et financier avaient accès à ce type de restauration à fin 2012, soit 0,5 points de plus que la prévision actualisée. Au cours de l'année 2012, tout a été mis en œuvre, avec l'appui au plan local des délégations départementales de l'action sociale, pour favoriser l'accès des agents à une structure de restauration collective et pour accompagner les réorganisations des services implantés sur le territoire. Le développement d'une politique de conventionnement avec des structures de restauration publiques ou privées, notamment dans des départements dépourvus de restaurants financiers ou inter-administratifs, a fortement contribué à la progression du taux d'accès à la restauration collective. Les modalités de traitement des demandes d’aides à la première installation (API), objet du second sous-indicateur, font l’objet d’un suivi attentif de la part de l’ensemble des acteurs concernés. Le public visé par ce dispositif est en effet principalement constitué de primo-arrivants sur lesquels les efforts en matière de logement sont prioritairement portés. La rationalisation des procédures et des circuits, déjà engagée au cours des exercices précédents, a été poursuivie en 2012. Des formations et actions de sensibilisation à l’attention des agents chargés de l’instruction des aides à la première installation dans les délégations départementales de l’action sociale, point d’entrée des dossiers, ont par ailleurs été reconduites, avec pour objectif la recherche d’une meilleure qualité dans la constitution des dossiers transmis à l’association. La mise sous conditions de ressources des prestations a en effet contribué à rendre l'examen des dossiers plus complexe et plus long. Grâce à ces différentes actions, la cible actualisée pour 2012 (85 %) a été dépassée. Au final, ce sont près de 87 % des API qui ont été traitées en moins de 15 jours. Il convient dès lors de conforter ce bon résultat et de consolider les bonnes pratiques mises en œuvre pour l'instruction des dossiers. Enfin, la cible fixée pour le troisième sous-indicateur, relatif aux familles bénéficiaires des prestations « vacances enfants » dont le quotient familial fiscal mensuel est inférieur ou égal à 1 000 euros constants base 2006, a été dépassée en 2012. Le résultat s'établit à 52,8 % pour une cible d'au moins 50 %. L’objectif social de l’indicateur est rempli, le nombre de familles avec un quotient familial fiscal mensuel inférieur à 1 000 euros ayant bénéficié des prestations « vacances enfant » a augmenté par rapport à 2011. La référence aux euros constants base 2006 permet de suivre l’évolution de l’indicateur à partir d’un seuil de revenus actualisé. OBJECTIF n° 5 : Maîtriser le coût des fonctions support
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### INDICATEUR 5.1 : Gains relatifs aux actions achat interministérielles animées par le SAE
 
@@ -5494,7 +5344,6 @@ dans les domaines suivants : gestion administrative, formation, suivi des condit
 - au dénominateur : le nombre d’agents gérés (unité de compte : effectifs physiques), c’est à dire les effectifs compris dans le plafond d'autorisation d’emplois des ministères économique et financier. * Les prévisions d’effectifs 2012 et 2013 ont été établies en ETPT à partir des plafonds d’emploi autorisés présentés dans les documents budgétaires. Les effectifs pris en compte pour le calcul de l’indicateur (réalisations 2010, 2011 et 2012) sont exprimés en effectifs physiques pour les effectifs gérés et en ETP pour les effectifs gérants, ce qui explique l’écart constaté. ** résultat provisoire
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 157 -->
 
 #### INDICATEUR 5.3 : Ratio d’efficience bureautique
 
@@ -5543,7 +5392,6 @@ indicateur transversal
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Commentaires techniques
 
@@ -5552,7 +5400,6 @@ Source des données : Secrétariat général Mode de calcul : Les chiffres menti
 L’objectif « maîtriser le coût des fonctions support » répond à la volonté d’optimiser les résultats, au niveau économique, social et environnemental, des activités de gestion des moyens. Les leviers d’action contribuant à la réalisation de cet objectif reposent sur quatre axes principaux : la globalisation et la standardisation des achats, la professionnalisation des fonctions support (notamment de la fonction ressources humaines), l’efficience en matière bureautique et l’efficience de la gestion immobilière. Jusqu’en 2011, l’indicateur mesurant les gains réalisés par la globalisation et la standardisation des achats concernait le seul périmètre des ministères économique et financier. Dans le cadre du PAP 2012, l’indicateur a été élargi à l’activité interministérielle du service des achats de l’État (SAE) : conception et construction d’accords-cadres, de marchés ou de conventions interministérielles, préparation et suivi du déploiement d’actions de progrès et de bonnes pratiques. Ces actions directement impulsées et pilotées par les acheteurs du SAE sont ensuite déployées par les ministères. Elles contribuent ainsi pour environ le tiers, soit 110 millions d’euros, à l’objectif interministériel de gain (au total 330 millions d’euros sur 12 mois, soit 1 milliard d’euros en trois ans). Les deux tiers restants sont des actions achat identifiées et conduites directement au sein des ministères. En 2012, les acheteurs du SAE ont réalisé des projets d’achats interministériels associant l'ensemble des ministères et l'union des groupements d'achat public (UGAP). Ces projets d’achats représentent un gain achat global de 76 M€. Ils couvrent principalement les domaines de l’immobilier, de l’informatique et des fournitures générales. Il s'agit par exemple de l'intervention d'économistes de la construction sur les opérations immobilières importantes, de la mutualisation en régions des travaux d'entretien ou encore de la mutualisation interministérielle du matériel de téléphonie fixe. L’indicateur n’atteint pas la cible fixée pour 2012. Plusieurs gros projets notamment informatiques, pour un montant de gains prévu d’environ 30 M€, n'arriveront en effet à leur terme qu'en 2013 ; ils se sont avérés plus complexes que prévu dans leur mise en œuvre. Après une légère progression en 2011, le ratio d’efficience de la gestion des ressources humaines se stabiliserait en 2012, au regard des données provisoires sur les effectifs « gérants » et « gérés » : la moindre diminution des effectifs « gérants » (-0,4 %) par rapport à celle des effectifs « gérés » (-2 %) tient en grande partie à la mise en place de nouveaux outils et processus ainsi qu’aux réformes de structures de gestion des ressources humaines engagées depuis plusieurs années. En effet, comme pour toute application informatique, le déploiement progressif du nouveau SIRH des ministères économiques et financiers implique une phase d’appropriation par les utilisateurs avant une optimisation de sa mise en œuvre permettant des gains d’efficacité à moyen terme. En outre, l’installation des centres de services RH nécessite un accompagnement fort dans le temps, compte tenu de l’ampleur des changements que génère cette nouvelle organisation. Enfin, la préparation du raccordement à l’ONP représente aujourd’hui une charge de travail importante pour les services RH des ministères. Si l’allègement des fonctions de gestion administrative doit permettre un redéploiement de personnels sur des fonctions à valeur ajoutée, la mise en œuvre des réformes d’organisation et le développement d’une gestion plus qualitative conduisent à limiter les gains globaux au niveau de la fonction RH. Ainsi, la mise en place de dispositifs d’accompagnement de la mobilité et l’élaboration de nouveaux outils de professionnalisation de la fonction RH mobilisent actuellement des moyens importants au sein des structures en charge du pilotage de la fonction RH.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 159 -->
 
 L’indicateur 5.3 « ratio d’efficience bureautique » enregistre quant à lui une réalisation inférieure à la prévision de 100€ environ par poste (-12,5 %) compte tenu d’une baisse sensible des moyens affectés à la bureautique, plus importante que la baisse du nombre de postes informatiques. Cette évolution résulte des efforts budgétaires importants réalisés entre 2011 et 2012 sur les dépenses informatiques, à travers notamment :
 
@@ -5565,7 +5412,6 @@ L’indicateur 5.3 « ratio d’efficience bureautique » enregistre quant à lu
 - une baisse des effectifs supports (-7,2 %). L’indicateur 5.4 « Efficience de la gestion immobilière » a pour périmètre l’administration centrale des ministères économique et financier. Pour l’année 2012, les surfaces et les effectifs prennent en compte les modifications de périmètre suivantes intervenues sur le parc immobilier : abandon des sites locatifs parisiens Tour Gamma en février, Bervil et Diderot en juin, Beautreillis en juillet et deux niveaux de Bercy International en mars et décembre ; installation dans un nouvel immeuble domanial à Ivry-sur-Seine entre avril et novembre. Les chiffres relatifs à la surface utile brute (SUB) tiennent compte par ailleurs de la sortie du périmètre des ministères économiques et financiers de la direction générale de l’emploi et de la formation professionnelle, qui représentait une surface de 8 571 m² en 2010. Le ratio SUB / SHON (76 % en 2008, 79 % en 2012) évolue peu car lié à la qualité intrinsèque des bâtiments. Il a toutefois pu être significativement amélioré depuis 2008 du fait de l’abandon d’immeubles parisiens anciens au profit d’immeubles de bureaux récents et fonctionnels. Le ratio SUN / poste de travail passe de 14,1 m²/poste en 2011 à 13,6 m2/poste en 2012 du fait de l’ouverture de l’immeuble d’Ivry et, en contrepartie, de l’abandon d’immeubles en location situés à Paris. L’administration centrale des ministères économique et financier s’inscrit ainsi dans l’objectif cible de 12 m2 SUN en moyenne par poste de travail (cf. circulaire du 16 janvier 2009 relative à la politique immobilière de l’État) en poursuivant sa politique de densification, notamment sur le site de Bercy. Le ratio entretien courant diminue d’environ 21 % par rapport à l’exécution 2011. Cette évolution s’explique notamment par le transfert d’une partie des dépenses du programme 218 vers le programme 309 « Entretien des bâtiments de l’Etat ». Le montant de l’entretien lourd est en partie corrélé à l’enveloppe de crédits allouée sur le programme 309 à l’administration centrale des ministères économique et financier. Ainsi, la forte augmentation entre 2010 et 2012 du ratio entretien lourd s’explique par la diminution des surfaces mais également par l’augmentation de l’enveloppe de l’entretien lourd provenant du programme 309.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage des politiques économique et financière Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5616,7 +5462,6 @@ L’indicateur 5.3 « ratio d’efficience bureautique » enregistre quant à lu
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 Conduite et pilotage des politiques économique et financière 161 -->
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5659,7 +5504,6 @@ L’indicateur 5.3 « ratio d’efficience bureautique » enregistre quant à lu
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et pilotage des politiques économique et financière Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5680,7 +5524,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 Conduite et pilotage des politiques économique et financière 163 -->
 
 <!-- tableau id=p163-t236 pages=163 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5712,7 +5555,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et pilotage des politiques économique et financière Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p164-t237 pages=164 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5725,7 +5567,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 Conduite et pilotage des politiques économique et financière 165 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5768,7 +5609,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et pilotage des politiques économique et financière Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p166-t137 pages=166 -->
 - **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5821,7 +5661,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 Conduite et pilotage des politiques économique et financière 167 -->
 
 <!-- tableau id=p167-t137 pages=167 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5832,7 +5671,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5879,7 +5717,6 @@ Les mouvements réglementaires affectant les crédits du programme 218 en 2012 o
 - ouverture de 51,68 M€ en AE et 6,44 M€ en CP correspondant, d’une part, au transfert en provenance de l’Autorité de sureté nucléaire (ASN), à hauteur de 51,38 M€ en AE et 6,14 M€ en CP (décret n°2012-1112), et, d’autre part, aux prestations sociales collectives pour les agents de l’ex-DARQSI affectés au MEDDTL, pour 0,3 M€ en AE et CP (décret n°2012-1327).
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 169 -->
 
 - annulation de 0,71 M€ en AE et CP (titre 2) au titre du régime indemnitaire des ingénieurs du corps fusionné des ingénieurs des Mines, au profit des programmes 144 (0,29 M€), 129 (0,2 M€) et 216 pour 0,22 M€ (décret n°2012-1316). Décrets de virement :
 
@@ -5921,7 +5758,6 @@ Les rattachements de crédits réalisés sont supérieurs aux montants prévus p
 - de rattachements non prévus en loi de finances initiale : contribution de la Commission européenne au financement de programmes de surveillance communautaire, pour 0,2 M€.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -5980,7 +5816,6 @@ La structure des emplois du programme se caractérise par une prédominance des 
 - la recatégorisation des emplois de chef de mission en catégorie A.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 171 -->
 
 <!-- tableau id=p171-t137 pages=171 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -6037,7 +5872,6 @@ Pour rappel, le PAP 2012 prévoyait 542 entrées dont 212 par voie de concours o
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les différences entre la prévision et la réalisation s’expliquent notamment par l’évolution du nombre de cabinets ministériels rattachés aux ministères économique et financier (passage de 6 à 9 cabinets supportés par le programme).
 
@@ -6089,7 +5923,6 @@ La consommation des emplois du programme pour 2012, soit 4 943 ETPT, se ventile 
 - l’action n° 05 « Prestations d’appui et support » comporte 2 174 ETPT qui correspondent à 44 % de l’ensemble des ETPT du programme.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 173 -->
 
 <!-- tableau id=p173-t137 pages=173 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -6134,7 +5967,6 @@ Une fois l’exécution N-1 du programme 218 retraitée des changements de péri
 (*) y compris charges sociales hors CAS Pensions. A l’issue de la gestion, les coûts moyens des agents du programme sont de 121 997 € pour un agent de catégorie A+, 64 212 € pour un agent de catégorie A, 46 071 € pour un agent de catégorie B, et 41 494 € pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contribution employeur au compte d’affectation spéciale « Pensions » et hors prestations sociales. Il n’y a pas d’évolution notable des coûts moyens « entrée-sortie » au regard des prévisions établies en PAP ; les principaux écarts proviennent de la recatégorisation des flux d’emplois des « vacataires », comme les autres emplois contractuels, qui explique la baisse des coûts pour la catégorie C.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### MESURES GÉNÉRALES
 
@@ -6175,7 +6007,6 @@ Un glissement vieillesse technicité (GVT) négatif de -0,2 M€ représente l�
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 175 -->
 
 L’évolution de la consommation entre 2011 et 2012, de +2 %, s’explique principalement par l’augmentation du taux de cotisation, le solde étant lié aux cotisations portant sur les facteurs d’évolution de la masse salariale récapitulés dans le tableau détaillant l’exécution 2012. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %) a été de 8,94 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) a été de 0,83 M€.
 
@@ -6220,7 +6051,6 @@ Le tableau présente les crédits consommés en 2012, par grandes prestations ou
 Les « effectifs concernés » sont exprimés en personnes physiques, et non en ETP, chaque agent bénéficiant des prestations d’action sociale sans considération de sa quotité de temps de travail. Ils reprennent les données relatives aux agents titulaires et non titulaires présentées dans le bilan social ministériel et le rapport d'activité interne pour 2011.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 La politique menée en matière de restauration demeure un axe majeur. Les dépenses regroupent essentiellement la subvention de fonctionnement versée à l’AGRAF (Association pour la gestion des restaurants des administrations financières) et les dépenses relatives aux titres restaurants. Sur l’exercice considéré, 6,52 millions de titres restaurants ont été délivrés contre 6,73 millions en 2011. Cette diminution est à relier à la progression du taux d’accès à une structure de restauration collective (76,2 % des personnels « finances » en 2012). Les prestations « Familles, vacances » concernent les personnels actifs et les retraités. Sur le logement, lequel constitue une politique prioritaire des ministères économiques et financiers, le nombre indiqué concerne les bénéficiaires des prestations gérées par l’ALPAF, « Association pour le Logement des Personnels des Administrations Financières ». Enfin, en ce qui concerne la protection sociale complémentaire, celle-ci a vocation à s’appliquer aux actifs et aux retraités. La rubrique « Autres » concerne le financement des actions décidées localement dans le cadre du budget d'initiative local, de la petite enfance et de l'animation générale du réseau des délégations.
 
@@ -6266,7 +6096,6 @@ L’action sociale interministérielle concerne les prestations dites « à rég
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 177 -->
 
 Repère 6 : effectif physique logé dans l’ensemble du parc concerné, y compris prestataires, hors agents techniques des services généraux.
 
@@ -6290,7 +6119,6 @@ Repère 12 : les travaux structurants sont ceux qui ont pour objet de changer ra
 Conformément aux principes retenus pour l’établissement de cet indicateur figurant dans les différents programmes, le nombre de postes de travail indiqué correspond aux postes des agents rattachés au seul programme 218, et non à l’ensemble des postes de l’administration centrale gérés par la sous-direction de l’informatique du service de l’environnement professionnel du secrétariat général des ministères économique et financier. Le résultat du ratio bureautique s'inscrit dans le respect de la cible ministérielle à 1,1 poste bureautique par agent. Ce résultat a pu être obtenu grâce à une meilleure gestion centralisée des stocks attribués à chaque service du programme.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -6411,7 +6239,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^214]: 214 302 454
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 179 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -6428,7 +6255,6 @@ L’écart entre la prévision du PAP 2012 (382,8 M€) et le montant constaté 
 - les marchés pluriannuels engagés dans le domaine de l’informatique ; Enfin, des retraits d’engagements juridiques (hors tranche fonctionnelle – TF – et sur TF) ont été réalisés en 2012 à hauteur de 18,5 M€.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -6468,7 +6294,6 @@ L’action n° 01 « État-major, médiation et politiques transversales » regr
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 181 -->
 
 1) Dépenses relatives aux politiques ministérielles d’action sociale, de santé et de sécurité au travail : 158,34 M€ en AE et 154,15 M€ en CP. Les dépenses relatives aux politiques ministérielles d’action sociale et de santé et sécurité au travail se sont élevées à 158,34 M€ en AE, ramenés à 157,41 après retraits sur engagements juridiques (EJ), et à 154,28 M€ en CP, pour une prévision LFI de 176,38 M€ en AE et en CP. L'analyse des écarts entre les montants globaux inscrits en LFI et les crédits réellement consommés, soit 18,04 M€ en AE et 22,10 M€ en CP, doit prendre en compte les éléments significatifs suivants :
 
@@ -6487,12 +6312,10 @@ L’action n° 01 « État-major, médiation et politiques transversales » regr
 Au sein de la dotation globale « action sociale et santé-sécurité au travail », les dépenses relatives à la mise en œuvre de l’action sociale ministérielle se sont élevées à 141,84 M€ en AE et 138,13 M€ en CP, pour une prévision en LFI de 152,13 M€ en AE et CP soit un écart de 10,29 M€ en AE et de 14 M€ en CP. Ces dépenses concernent les principales politiques ministérielles définies dans le cadre des instances de dialogue social nationales et départementales (CNAS et CDAS) : La restauration Elle reste un axe majeur, notamment en ce qui concerne la restauration collective, qu’elle soit ministérielle, interministérielle ou de conventionnement avec des structures collectives ou privées. Sur l’exercice considéré, 64,57 M€ en AE et 62,34 M€ en CP ont été consacrés à la politique ministérielle de restauration pour une prévision de 63,28 M€ en AE et CP, soit un écart de 1,29 M€ en AE et de 0,94 M€ en CP. Les dépenses de restauration effectuées en centrale regroupent la subvention de fonctionnement versée à l’AGRAF (Association pour la gestion des restaurants des administrations financières) pour 10,32 M€ en AE et CP, et les dépenses relatives aux titres restaurants pour 32,16 M€ en AE et CP. Sur ce dernier exercice 6,52 millions de titres restaurants ont été délivrés contre 6,73 millions en 2011. Les dépenses de restauration effectuées par les structures déconcentrées de l'action sociale ont représenté 21,72 M€ en AE et 19,51 M€ en CP. Elles sont constituées de la subvention interministérielle repas (financée sur crédits ministériels), mais surtout des subventions de restauration versées dans le cadre de conventions avec des associations et des prestataires de restauration collective, ainsi que des dépenses d’acquisition de matériels et de mobiliers de restauration au profit des structures de restauration locales. L’écart en CP s'explique par la diminution substantielle du volume des titres restaurants alloués aux agents en 2011 en raison tant de l'évolution globale des effectifs que de la progression du taux d’accès à une structure de restauration collective. L’évolution de ce taux constitue l’un des indicateurs retenus au titre de la performance. En 2011 environ 9,85 millions de repas ont été servis dont presque 2,5 millions de repas dans les structures AGRAF d'Ile de France. A ce stade, les chiffres définitifs de 2012 ne sont pas encore connus. D'autre part, 0,37 M€ en AE et 0,35 M€ en CP ont été dépensés dans le cadre de petits travaux et d'achat de mobilier pour les restaurants.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Le logement 23,01 M€ en AE et 22,11 M€ en CP ont été consacrés aux actions en faveur du logement (réservations de logements, aides et prêts) pour une prévision de 26,61 M€ en AE et CP. 21,93 M€ ont été alloués à la subvention versée à l’association ALPAF (Association pour le logement du personnel des administrations financières), opérateur du ministère en la matière. Cette subvention a notamment permis de réserver 108 logements sur l'exercice 2012 portant le parc total de logements à 10 781 dont 9 250 en Île-de-France et 1 531 en province au 31/12/2012. Il convient toutefois de souligner une diminution des opportunités de réservations dans les zones prioritairement ciblées. Pour autant, le parc de logements continue à croître régulièrement chaque année, l'objectif ministériel étant de parvenir à un niveau de 10 000 logements réservés en Ile de France au 31/12/2014. La subvention a également permis le financement des prestations d'aide au logement pour un montant de plus de 7 M€ dont 5,5 M€ consacrés au dispositif d'aide à la première installation (API) destinée aux primo arrivants. Plus de 4 300 bénéficiaires ont bénéficié de ces aides, dont 3 700 pour l'API. Le niveau d'activité enregistre une baisse par rapport à 2011. D'autre part, 1,01 M€ en AE et 0,16 M€ en CP ont été dépensés dans le cadre d'un marché pluriannuel de gestion domanial de logements sociaux. Enfin, 0,07 M€ en AE et 0,02 M€ en CP ont été destinés à financer des opérations d'audits techniques en matière de logement. Les vacances enfants et familles Les dépenses consacrées au tourisme social ont représenté en 2012, 27,08 M€ en AE et 27,16 M€ en CP, pour une prévision LFI de 28,22 M€ en AE et CP. La subvention versée à l’association EPAF (Éducation Plein Air Finances), opérateur en charge du tourisme social des ministères économiques et financiers s'est élevée à 26,96 M€ en AE/CP. La subvention allouée en 2012 a permis d’accueillir 13 136 enfants, dont 290 porteurs de handicaps ou de troubles de la santé et de proposer des séjours de vacances familles pour 33 832 bénéficiaires (pour mémoire les données d'activité 2011 s'établissaient respectivement à 13 224 et 34 645). L'année 2012 a ainsi été marquée par une stabilisation globale de l'activité notamment sur le secteur vacances enfants qui avait enregistré une décroissance importante au cours des derniers exercices ; la légère baisse enregistrée sur le secteur vacances familles correspond principalement à la fermeture de certaines résidences pour travaux au cours de l'exercice. D'autre part, 0,12 M€ en AE et 0,20 M€ en CP ont été dépensés dans le cadre de petits travaux sur les structures des centres de vacances de l'EPAF. La protection sociale complémentaire Dans le cadre du dispositif de protection sociale complémentaire défini par le décret n°2007-1373 du 19 septembre 2007, un appel d’offre a permis de désigner la mutuelle référente pour les ministères économiques et financiers. Conformément aux dispositions de la convention signée entre les ministères économiques et financiers et la mutuelle générale de l’économie, des finances et de l’industrie (MGEFI), le versement de la participation de l’État employeur, au titre de la compensation des transferts de solidarité, s’effectue en deux temps : un acompte en année n et le solde en n+1. En 2012, ont été versés à la MGEFI 11,16 M€ en AE et CP, décomposés en 9,25 M€ en AE et CP au titre de l'acompte pour 2012 sur la base de 50 % de l'estimation des transferts 2012 soit 18,5 M€, et en 1,91 M€ en AE et CP au titre de la régularisation de l'exercice 2010 non effectuée en 2011 et du solde de l'exercice 2011. Par ailleurs, 0,01 M€ en AE et 0,04 M€ en CP ont été dépensés dans le cadre du marché de l'actuaire en matière de protection sociale complémentaire (PSC). Les associations socioculturelles 6,86 M€ en AE et CP de subventions ont été alloués en 2012 aux associations socioculturelles. La prévision était de 5,97 M€ en AE et CP. La différence constatée s'explique par la prise en charge en 2012 et pour la première fois en année pleine pour l'ensemble des associations, coopérative comprise, de la masse salariale des personnels détachés.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 183 -->
 
 La petite enfance 2,49 M€ en AE et 2,03 M€ en CP ont été consacrés à la petite enfance pour une prévision de 2,6 M€ en AE et CP. Ces dépenses, destinées aux réservations de places en crèches, ont permis de porter, fin 2012, le nombre total de berceaux à 487. Le budget d’initiative locale (BIL) 4,78 M€ en AE et 4,49 M€ en CP ont été consacrés aux actions de solidarité et de lien social décidées par les conseils départementaux d’action sociale, pour une prévision de 4,75 M€ en AE et CP. Ces actions sont destinées aux actifs et à leurs enfants ainsi qu’aux retraités. L’organisation de la prestation d’arbre de Noël représente 60 % des dépenses réalisées dans le cadre de ce budget. Enfin, un montant de 1,88 M€ en AE et 1,94 M€ en CP a été consacré à l’animation et au fonctionnement des réseaux d’action sociale (notamment délégués départementaux d’action sociale, assistants de délégation, assistants de service social) pour une prévision de 1,7 M€ en AE et CP.
 
@@ -6505,7 +6328,6 @@ Les dépenses relatives à la politique ministérielle de santé et sécurité a
 - les études nécessaires ainsi que les actions de communication et d’animation interministérielles pour évaluer, piloter ou conduire les actions d’achat susceptibles de générer des économies ainsi que l’action du responsable ministériel achat finances et les cotisations professionnelles nécessaires. (0,8 M€ en AE et 0,4 M€ en CP) 3) Dépenses diverses : 1,11 M€ en AE et 1,04 M€ en CP Ces dépenses représentent principalement des remboursements d’agents mis à disposition de structures rattachées à l’action par des organismes extérieurs à l’administration. Elles se sont élevées à 1,11 M€ en AE et 1,04 M€ en CP sur l’action n°01. Des dépenses relevant de l’action n°5 « Prestations d’appui et de support » ont été imputées à tort sur l’action n°1 à hauteur de 0,027 M€ en AE et 0,071 M€ en CP.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p184-t150 pages=184 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -6548,7 +6370,6 @@ Pour 2012, les dépenses d'investissement relatives aux politiques d’action so
 Une partie des dépenses initialement budgétées sur l’action n°5 a été exécutée sur l’action n°01 à hauteur de 9,05 M€ en AE et 7,95 M€ en CP (cf. JPE action n°5).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 185 -->
 
 <!-- tableau id=p185-t149 pages=185 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -6596,7 +6417,6 @@ Ces dépenses, budgétisées initialement à 0,77 M€ en AE et en CP, ont été
 En outre, 0,16 M€ en AE et 0,22 M€ en CP pour le fonctionnement propre à l’Inspection générale des finances ont été imputés par erreur sur l’action n°02 et non sur l’action n°05 (cf. JPE action n°05).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p186-t150 pages=186 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6643,7 +6463,6 @@ Les dépenses de communication s’établissent, en 2012, à 6,62 M€ en AE, ra
 La consommation est supérieure à la prévision établie en PAP 2012, le budget de la communication ayant bénéficié d’un abondement exceptionnel début 2012 correspondant à deux remboursements, d’une part, de 1 M€ par l’Union des caisses nationales de sécurité sociales (UCANSS) au titre de la campagne de lutte contre les fraudes fiscales et sociales réalisée par le Sircom en 2012 et, d’autre part, de 0,9 M€ au titre d’une participation du FSE à une campagne de publicité sur l’utilisation des fonds structurels européens. Cependant, les crédits ouverts en 2012 n’ont pas été consommés en totalité en raison d’une moindre activité due à la période de réserve électorale du 1er semestre 2012 et au lancement au cours du 2e semestre seulement de nouvelles opérations de communication par les nouveaux cabinets ministériels.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 187 -->
 
 En 2012, les principales actions de communication ont été les suivantes : 1 - Les campagnes de publicité : 1,5 M€ en AE et 1,6 M€ en CP
 
@@ -6682,7 +6501,6 @@ Les recettes sur le fonds de concours « Recettes provenant de la rémunération
 Dépenses de communication 0,017 M€ de dépenses de communication en AE et CP ont été imputées à tort sur le titre 5.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p188-t147 pages=188 -->
 - **Titre** : ACTION n° 04 : Contribution au respect du droit et à la sécurité juridique
@@ -6724,7 +6542,6 @@ L’exécution des dépenses de fonctionnement s’élève à 1,27 M€ en AE ra
 - du paiement d’experts juridiques auxquels la Direction des affaires juridiques (DAJ) a recours, dans le cadre de sa mission de conseil. Ces chiffres intègrent les crédits de paiement consacrés au marché, passé en 2008 pour une durée de six ans, pour le recrutement d’avocats. La passation de ce marché avait donné lieu à l’engagement d’AE à hauteur de 18 M€ en 2008. L’explication des écarts entre prévision LFI et consommation en 2012 tient à deux facteurs : un volume important de rétablissements de crédits et le tassement de certaines dépenses. Les rétablissements de crédits sont issus des remboursements à l’Etat de la part de France Télécom et La Poste dans le contentieux de masse relatif au reclassement des personnels fonctionnaires de ces opérateurs. L’Etat récupère jusqu’à la moitié des sommes qu’il a avancées depuis 2011 au titre de ces condamnations. Pour 2012, le montant de ces rétablissements de crédits s’élève à 1,99 M€.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 189 -->
 
 La baisse des dépenses en 2012 a deux causes essentielles :
 
@@ -6760,7 +6577,6 @@ L’action « Prestations d’appui et de support » regroupe l’ensemble des e
 - à la formation des agents.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6801,7 +6617,6 @@ La prévision initiale avait été estimée à 1,89 M€ en AE=CP. En 2012, les 
 La ventilation des dépenses au sein de ce poste s’est modifiée au regard de l’exécution 2011. Les achats de matériels bureautiques (UC, portables, ultraportables, écrans et accessoires) représentent désormais 83 % de la consommation de l’activité achat de matériel et logiciel (contre 55 % en 2011). La dépense en achat de matériel s’élève à 1,89 M€ en AE et 1,70 M€ en CP pour 2012. L’arrêt du support de Windows XP par Microsoft début 2014 et la nécessité de migrer l’intégralité du parc informatique de l’administration centrale a conduit la sous-direction de l’informatique à anticiper l’achat de postes de travail en fin d’année 2012. Les achats de stock par anticipation du passage à Windows 7 ont représenté 0,3 M€ en AE (0€ en CP puisque les livraisons ont lieu en 2013). L’attractivité des ultraportables par rapport aux portables participe aussi à la hausse des dépenses de matériels, leur coût étant plus élevé. Le volume des achats d’ultraportables a ainsi doublé en comparaison avec l’année précédente.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 191 -->
 
 Les dépenses en matière de téléphonie s’élèvent à 0,15 M€ en AE et en CP, en augmentation par rapport à l’année 2011. Le redéploiement des copieurs résultant de la mise en place de l’actuel marché des solutions d’impression et la poursuite de la politique de rationalisation des coûts d’impression maintiennent la tendance à la baisse des dépenses d’achats de consommables. Ces derniers ont été une nouvelle fois réduits de 46 %. Les dépenses d’achats de consommables s’établissent à 0,12 M€ en AE et CP. Sont également comptabilisées sur ce poste les dépenses en matière de gestion des ressources humaines, d’activités support, de communication et gouvernance.  La consommation globale sur ces 4 activités s’élève à 0,58 M€ en AE et en CP pour une prévision de 0,35 M€ en AE et en CP. La principale dépense concerne la fourniture de prestations de support sur le contrat Microsoft Premier pour un montant de 0,38 M€ en AE et CP. L’essentiel de cette dépense est forfaitaire et reconduit annuellement.
 
@@ -6818,7 +6633,6 @@ La consommation sur les activités « réseau » et « téléphonie » s’élè
 L’exploitation des serveurs présente une exécution de 1,47 M€ en AE et 0,82 M€ en CP. La dépense prévisionnelle avait été établie à 0,96 M€ en AE et 0,97 M€ en CP.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 L’essentiel de la dépense pour un montant de 1,41 M€ en AE et 0,55 M€ en CP concerne la prestation forfaitaire du marché d’assistance à l’exploitation des serveurs. L’écart en AE par rapport à la prévision s’explique par l’augmentation du nombre de serveurs maintenus.
 
@@ -6835,7 +6649,6 @@ Avec une consommation de 2,58 M€ en AE et 2,82 M€ en CP, les dépenses audio
 Les dépenses relatives aux développements des projets s’élèvent à 5,79 M€ en AE et 6,60 M€ en CP (soit 6,94 M€ en AE et 7,44 M€ en CP tous titres confondus). Le développement des projets a été une nouvelle fois pleinement impacté par le contexte budgétaire contraint et la baisse importante des crédits votés en LFI. Certains projets ont du être reportés à 2013. La prévision initiale en titre 3 portait sur 6,59 M€ et 5,99 M€ respectivement en AE et CP. Les projets informatiques financièrement les plus importants ont été REMPART et MARHS. REMPART a pour finalité la mise place d’un plan de secours informatique afin d’assurer la continuité ou la reprise des activités en cas de sinistre (inondation, incendie…). Depuis 2010, ce projet transverse constitue le projet financièrement le plus important avec une dépense qui s’élève 2,87 M€ en AE et 2,19 M€ en CP tous titres confondus selon la ventilation suivante : 1,97 M€ en AE et 1,89 M€ en CP sur le titre 3 et 0,9 M€ en AE et 0,3 M€ en CP sur le titre 5. Une translation s’est effectuée du titre 3 vers le titre 5. L’exécution totale tous titres confondus, est conforme à la prévision globale de 2,9 M€ en AE et présente un écart de +0,59 M€ par rapport à l’estimation initiale de 1,6 M€ en CP. Le rythme des paiements a été plus rapide que prévu.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 193 -->
 
 Le projet MaRHs avait pour objectif le développement d’un système d’information RH d’administration centrale. L’application développée a permis le remplacement de l’ensemble des applications de gestion du personnel (carrière, gestion de la paye, congé etc..). L’exécution sur ce projet s’élève à 1,07 M€ en AE et 0,8 M€ en CP tous titres confondus. L’essentiel de la dépense s’effectue en dépenses de fonctionnement avec une consommation de 0,98 M€ et 0,75 M€ respectivement en AE CP sur le titre 3. La dépense avait été initialement budgétée à 1,8 M€ en AE et CP. Un léger glissement calendaire explique cet écart. Depuis 2010, le programme 218 contribue également au projet SIRHIUS qui vise à assurer la convergence ministérielle des systèmes d’information des ressources humaines, projet piloté par le secrétariat général au niveau de l’AMOA stratégique mais mis en œuvre budgétairement sur le programme 156. Le montant de la contribution financière du programme 218 s’est élevé en 2012 à 1,32 M€ en AE et CP. 2) Dépenses de fonctionnement liées à l’immobilier des services centraux : 207,52 M€ en AE et 184,53 M€ en CP
 
@@ -6846,7 +6659,6 @@ L’écart entre prévision et réalisation de 48,47 M€ en AE et de 9,98 M€ 
 Comme indiqué ci-dessus, le dépassement des AE s’explique par l’engagement en 2012, pour le compte de l’ASN, du bail de Montrouge. Ce dépassement s’explique également par l’engagement en fin de gestion de 16,30 M€ au titre de la régularisation des AE de l’implantation locative du bâtiment Blanqui à Montreuil. Cette régularisation a été rendue possible par une moindre consommation d’AE et par l’abandon en 2012 de nouvelles implantations locatives (Bervil, Diderot 1 et 2 et une partie de Bercy International). L’écart constaté sur les CP s’explique notamment par le paiement par anticipation du 1er trimestre du bail de l’ASN sur son implantation actuelle Place Bourgoin. b) les taxes liées aux implantations immobilières (1,41 en AE et en CP) ont représenté par rapport à la prévision une dépense supplémentaire de +0,61 M€ en AE et CP. Ce dépassement s’explique par l’augmentation des taxes liées aux implantations domaniales. c) les dépenses d’achats de matériel technique (éclairage, divers matériel de plomberie et d’électricité, etc.) (1,35 M€ en AE et 1,41 M€ en CP) sont très légèrement supérieures à la prévision (+0,15 M€ en AE et + 1,01 M€ en CP)  et s’expliquent par le remplacement plus important des pièces vétustes sur des installations vieillissantes. d) pour les marchés de maintenance (8,67 M€ en AE et 8,45 M€ en CP après prise en compte de rétablissements de crédits d’un montant de 2,60 M€ en AE et CP et d’un ajustement de 0,07 M€ en AE), la dépense à la charge du programme 218 est inférieure à la prévision de -1,33 M€ en AE et supérieure de 0,45 M€ en CP. Hors rétablissement de crédits, le dépassement en AE s’explique notamment par l’imputation sur les crédits 2012, de marchés notifiés dès l’engagement pour 2 années fermes. e) les dépenses de fluides (12,91 M€ en AE et 11,86 M€ en CP) (eau, électricité, gaz et chauffage etc.) sont supérieures à la prévision de 3,91 M€ en AE et de 2,86 M€ en CP. Le dépassement s’explique par le renchérissement des prix de l’énergie et par la prise en compte du coût du nouveau bâtiment d’Ivry (0,23 M€ en AE et CP). f) l’exécution des loyers budgétaires (102,89 M€ en AE et en CP) des immeubles occupés par les services de l’administration centrale est inférieure à la prévision (- 3,33 M€ en AE et CP) Cette sous-consommation s’explique, par le paiement du loyer d’Ivry à compter du 1er juillet 2012 pour un montant de 3,73 M€ alors que la prévision avait été établie sur la base du montant annuel soit 8 M€.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 g) les dépenses relatives aux opérations de travaux qui ne font pas l’objet d’une immobilisation ont représenté une dépense de 4,55 M€ d’AE et de 4,67 M€ de CP supérieure à la LFI de +4,16 M€ en AE et de + 4,27 M€ en CP. Elles comprennent notamment divers travaux réalisés dans le cadre des restructurations des espaces des services d’administration centrale et des abandons des implantations locatives. Les dépenses de mobilier, déménagement, mobilier, décoration, gestion patrimoine artistique se sont élevées à 3,25 M€ en AE et à 3,24 M€ en CP. L’écart par rapport à la prévision de 0,35 M€ en AE et de 1,25 M€ en CP résulte principalement des opérations de déménagement et d’acquisition de mobilier dans le cadre des restructurations.
 
@@ -6875,7 +6687,6 @@ La consommation 2012 s’élève à 25,25 M€ en AE et 27,51 M€ en CP. Par ra
 - les prestations d’études, d’audits et d’assistance : 0,35 M€ en AE et 0,38 M€ en CP soit 0,11 M€ et +0,15 M€ par rapport à une prévision de 0,24 M€ en AE et CP ;
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 195 -->
 
 - des dépenses spécifiques telles que la location de salles pour les concours, des frais de publications, les prestations proposées par la Cellule de recrutement et d’insertion des personnes handicapées (CRIPH), le remboursement de personnels mis à disposition : 1,09 M€ en AE et 1,56 M€ en CP. Les écarts sont respectivement de -0,50 M€ et +0,26 M€ par rapport à une prévision de 1,59 M€ en AE et 1,19 M€ en CP. c) Les dépenses de fonctionnement et des frais liés aux locaux (multi services) : 7,44 M€ en AE et 4,82 M€ en CP
 
@@ -6918,7 +6729,6 @@ Les dépenses de fonctionnement du service commun des laboratoires ont concerné
 - nettoyage (+0,04 M€ en AE et +0,03 M€ en CP).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les écarts ainsi constatés demeurent compatibles à l’augmentation de l’activité des laboratoires constatée, en nombre d’analyses, à 5 %. Ces écarts sont compensés par une augmentation substantielle des fonds de concours par rapport à la prévision (+0,30 M€ en AE et CP).
 
@@ -6946,7 +6756,6 @@ L’action n°05 a bénéficié de 2,27 M€ en AE et CP correspondant à plusie
 1) Dépenses d’investissement liées à l’informatique, la téléphonie et l’audiovisuel des services centraux : 1,38 M€ en AE et 1,24 M€ en CP. Les dépenses d’investissement pour l’informatique s’élève à 1,38 M€ en AE ramenées à 1,27 après retraits d’engagement et à 1,24 M€ en CP. Les dépenses d’investissement se répartissent pour l’essentiel entre les achats de logiciels et les dépenses d’investissement sur projets. La consommation avait été estimée globalement à 0,72 M€ en AE et 0,63 M€ en CP.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 197 -->
 
 L’exécution fait état d’une dépense qui s’élève à 1,38 M€ en AE et 1,24 M€ en CP et se décompose comme suit :
 
@@ -6968,7 +6777,6 @@ Les dépenses d’investissement se sont élevées à 1,26 M€ en AE et 1,30 M�
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### 1) Dépenses d’intervention du Haut fonctionnaire de défense et de sécurité (HFDS) : 17,56 M€ en AE et 11,13 M€ en CP
 
@@ -7001,7 +6809,6 @@ Ces dépenses recouvrent :
 Un total de dépenses de 0,03 M€ en AE et 0,04 M€ en CP a été imputé par erreur sur les dépenses d’immobilier. Ces dépenses correspondent à de l’action n°01 « État-major, médiation et politiques transversales » (cf. JPE action n°1).
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière ANALYSE DES COÛTS Programme n° 218 199 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7014,7 +6821,6 @@ Note explicative L’analyse des coûts présente les dépenses et les coûts co
 - les résultats de l’analyse des écarts constatés en dépenses et en coûts complets par action et programme, pour lesquels il convient de signaler le caractère provisoire des données de base (données d’exécution budgétaires et comptables), arrêtées, sans préjudice pour leur valeur significative, au 4 mars 2013. Enfin, bénéficiant d’une synergie des comptabilités budgétaire et générale, l’analyse des coûts du RAP complète l’éclairage porté sur les choix opérés en matière de délégation de responsabilité de gestion (découpage MPA) et leur cohérence au regard des moyens dévolus à chacune des actions de politique publique. À ce titre, elle participe à l’évaluation de l’efficience de la gestion publique et contribue pleinement à la démarche de performance.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et pilotage des politiques économique et financière Programme n° 218 ANALYSE DES COÛTS PLR 2012 -->
 
 #### SCHÉMA DE DÉVERSEMENT ANALYTIQUE DU PROGRAMME
 
@@ -7139,7 +6945,6 @@ AMÉNAGEMENT DURABLES
 P181 Prévention des risques
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière ANALYSE DES COÛTS Programme n° 218 201 -->
 
 <!-- tableau id=p201-t168 pages=201 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -7185,7 +6990,6 @@ Les actions du programme portent les fonctions de soutien mutualisées des minis
 - des dépenses inscrites à l’action 05 correspondant aux fonctions d’appui et de support assurées par le secrétariat général des ministères économique et financier et le service commun des laboratoires. Les dépenses de l’action 01 « État-major, médiation et politiques transversales » correspondant à la politique ministérielle d’action sociale, de santé et sécurité au travail, sont ventilées à l’aide de la clé « équivalent temps plein travaillé » (ETPT).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et pilotage des politiques économique et financière Programme n° 218 ANALYSE DES COÛTS PLR 2012 -->
 
 La ventilation des dépenses de l’action 03 « Promotion des politiques économique et financière » s’opère à l’aide d’une clé établie à partir de dépenses directes ventilées selon le référentiel d’activité du service de la communication, et de dépenses indirectes réparties sur la base des équivalents temps plein travaillé (ETPT). Le déversement des dépenses de l’action 05 « Prestations d’appui et de support » est réalisé de la manière suivante : 1) Pour les fonctions soutien des services centraux :
 
@@ -7231,7 +7035,6 @@ L’analyse des résultats de la ventilation interne montre une légère augment
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière ANALYSE DES COÛTS Programme n° 218 203 -->
 
 <!-- tableau id=p203-t126 pages=203 -->
 |  |  |  |
@@ -7279,7 +7082,6 @@ Au regard des dépenses du programme, ce sont 497,8 M€ qui sont ventilés en e
 - aux subventions versées dans le cadre de conventions à des organismes extérieurs ;
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et pilotage des politiques économique et financière Programme n° 218 ANALYSE DES COÛTS PLR 2012 -->
 
 - aux dépenses relatives aux fonctions soutien exécutées dans le cadre de conventions n’ayant pas donné lieu aux rétablissements de crédits attendus ;
 
@@ -7328,14 +7130,12 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage des politiques économique et financière ANALYSE DES COÛTS Programme n° 218 205 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
 Les charges comptabilisées en coûts directs sont intégralement issues des restitutions de l’outil Chorus opérées par le service comptable de l’Etat (CAP manuelles). Elles englobent les charges décaissées relatives aux achats, aux prestations, aux charges de personnel et aux transferts ainsi que les charges non décaissées en fin d’exercice desquelles sont déduites les reprises sur provisions et dépréciations. Les charges et coûts directs cumulés de ce programme diminuent de près de 8 % entre 2011 et 2012. Cette diminution est constatée dans une proportion proche (-7 %) pour les dépenses avant prise en compte des opérations d’inventaire, dont les variations en valeur sont relativement limitées. Elle résulte d’une évolution contrastée par nature d’opérations : -9 % pour les charges de fonctionnement hors personnel, -3 % pour les charges de personnel et -46 % pour les charges d’intervention. Ces dernières ne représentent toutefois qu’un montant de l’ordre de 12 M€ en 2012. Les règles de déversement utilisées pour les dépenses complètes (LFI 2012 et exécution 2012) ont été appliquées au calcul des coûts complets. Les déversements externes sont en diminution de 13 %, principalement en raison de la baisse des déversements vers les autres programmes. Au final, les coûts complets du programme, après ventilation, s’élèvent à 868 M€, en diminution de 1 % par rapport à l’exécution 2011. Au regard des coûts du programme, ce sont 507 M€ qui sont ventilés en externe vers les programmes de politique publique des ministères économique et financier et du ministère du Travail, soit 58 % de l’exécution 2012. Les coûts restant au programme sont les mêmes que les dépenses et sont donc explicités plus haut.
 
 <!-- p. 207 -->
-<!-- entete-page: PROGRAMME 302 -->
 
 # Facilitation et sécurisation des échanges
 
@@ -7354,7 +7154,6 @@ Les charges comptabilisées en coûts directs sont intégralement issues des res
 <!-- /sommaire -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Facilitation et sécurisation des échanges Programme n° 302 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7389,7 +7188,6 @@ La DGDDI est consciente que face à des organisations criminelles toujours plus 
 #### structures inter-administrations permettant des échanges rapides et efficaces de renseignements opérationnels entre
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 302 Facilitation et sécurisation des échanges 209 -->
 
 services de l’État, comme les centres de coopération policière et douanière (CCPD) et les groupes d’intérêt régionaux (GIR), et des accords avec les transporteurs sur l’accès aux données relatives aux passagers aériens ou aux marchandises transportées (expérimentation Air Cargo Advance Screening avec l’opérateur de fret express FEDEX sur son hub de Roissy Charles-de-Gaulle) ;
 
@@ -7430,7 +7228,6 @@ Enfin, dans les domaines du tabac et de la viticulture, la douane exerce parall�
 #### INDICATEUR 5.1 Taux d’intervention sur les recettes douanières
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7469,7 +7266,6 @@ Ces indicateurs sont disponibles trimestriellement et annuellement, au niveau ce
 Cet indicateur correspond au nombre de contentieux particulièrement significatifs, c'est-à-dire ceux qui conduisent à saisir les plus grandes quantités de marchandises frauduleuses et à porter un préjudice financier important aux organisations de fraude. Il concerne exclusivement les constatations réalisées dans les secteurs suivants : trafic de stupéfiants, de cigarettes, d’armes, de contrefaçons, de déclarations de capitaux, protection du patrimoine naturel et des espèces menacées, lorsque ces constatations sont supérieures à un certain seuil. Le résultat de l’indicateur pour 2012 est de 8 559 contentieux à enjeu de lutte contre la fraude. Cela constitue le deuxième meilleur résultat depuis la création de l’indicateur en 2006. Il illustre la forte mobilisation des services douaniers pour lutter contre la grande fraude, qui réalisent en moyenne chaque jour plus de 23 contentieux à enjeu. La part des contentieux à enjeu dans l’ensemble des constatations réalisées dans le périmètre de l’indicateur est de 22 % en 2012, alors qu’elle était de 20 % en 2011. Cette progression de deux points témoigne de l’action des services douaniers sur la grande fraude et de la qualité de leur sélection des marchandises, des passagers et des véhicules à contrôler.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 302 Facilitation et sécurisation des échanges 211 -->
 
 La ventilation des résultats de l’indicateur entre les principaux secteurs de fraude est identique en 2012 à celle de l’année passée : les contrefaçons représentent toujours une part prépondérante (41 % comme en 2011) des contentieux à enjeux, les stupéfiants 30 % (comme en 2011) et les tabacs et cigarettes de contrebande 24 %, contre 23 % en 2011.
 
@@ -7490,7 +7286,6 @@ En 2012, la proportion des saisies réalisées sur des ensembles routiers diminu
 - l’achat de tabacs par des particuliers qui pratiquent le tourisme fiscal dans les États membres voisins de la France au-delà des quantités autorisées. La DGDDI demeure donc mobilisée pour porter des coups importants aux réseaux de trafiquants et à l’économie souterraine. Cette action est essentielle en matière de régulation et de sécurisation du dispositif d’approvisionnement et de distribution du tabac en France. Afin de rendre compte de son action de manière plus lisible, tant vis-à-vis du Parlement que du grand public, la présentation des résultats en valeur des tabacs et cigarettes saisis sera remplacée par une présentation en quantités de tabacs et cigarettes saisies. Cela ne donnera pas lieu à une rupture statistique dans les résultats depuis l’année 2009 car les RAP du programme 302 mentionnent systématiquement ce résultat en quantités.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### Indicateur relatif aux contrefaçons
 
@@ -7531,7 +7326,6 @@ Source des données : système d’information de la DGDDI
 Mode de calcul : l'indicateur rend compte de l'efficacité de la DGDDI dans l'accompagnement des entreprises du commerce extérieur en supprimant le recours aux documents papier et en organisant par là même l'interopérabilité des données avec les bases européennes. Le périmètre de l'indicateur porte sur le nombre de documents d'accompagnement dématérialisés d'une déclaration en douane, ajoutés aux déclarations de douane elles-mêmes. Il est précisé que les documents pour lesquels la DGDDI ne peut pas avoir d’action de dématérialisation (ex : factures produites par les sociétés) ne sont pas pris en compte dans l’indicateur. Ce dernier est disponible annuellement et nationalement.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 302 Facilitation et sécurisation des échanges 213 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -7544,7 +7338,6 @@ Le délai moyen d’immobilisation des marchandises (indicateur 2.1) est le temp
 - les agents vérificateurs, lorsqu’ils réalisent un contrôle, peuvent se prononcer plus rapidement sur la conformité ou non de la marchandise grâce à des décisions administratives préalables comme le renseignement tarifaire contraignant (8 677 RTC délivrés en 2012) et à des outils tels que des guides pratiques définissant les conduites à tenir. Le rythme de baisse du délai d’immobilisation des marchandises au cours de ces dernières années s’est avéré supérieur à celui escompté. L’indice global de dématérialisation (indicateur 2.2) mesure les progrès du projet de « douane sans papier » pour les procédures d’importation et d’exportation. Les formalités douanières se traduisent par 28 millions de formulaires déposés à l’occasion des opérations d’importation et d’exportation, dont 8 millions de déclarations en douane et 20 millions de documents annexés à ces déclarations. Le téléservice DELTA ayant permis la dématérialisation de la quasi-totalité des déclarations en douane, la DGDDI ambitionne désormais de parvenir à la dématérialisation d’une part croissante des documents d’accompagnement exigés par d’autres administrations à l’appui de la déclaration en douane. L’objectif pour la DGDDI est de constituer et de piloter un guichet unique national qui coordonne l’action d’une vingtaine d’administrations intervenant lors des opérations de dédouanement et permet, lors du franchissement des frontières, que les contrôles de validité et d’applicabilité du certificat soient réalisés automatiquement et instantanément, évitant ainsi une mise sous contrôle de la déclaration en douane et la réalisation d’une vérification manuelle des documents. Le taux de dématérialisation des procédures de dédouanement a atteint 84 % en 2012, contre 80 % en 2011. Cette progression de quatre points est plus importante que celle attendue. En effet, au-delà de la progression prévue liée à la dématérialisation du document T2LF (destiné à attester le statut communautaire d’une marchandise) est venue s’ajouter la conséquence d’une simplification de procédure qui a conduit à renoncer à la présentation systématique lors de chaque importation du document justifiant du droit à bénéficier de régimes douaniers économiques (le perfectionnement actif et la destination particulière). Toutefois, le plan de dématérialisation des années à venir portera sur des documents moins fréquemment présentés, tels que les licences de biens culturels et les permis CITES. La prévision de progression de 1 point par an du résultat du sous-indicateur est confirmée.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### OBJECTIF n° 3 : Renforcer la présence des agents sur le terrain
 
@@ -7585,7 +7378,6 @@ Mode de calcul : Sur la base du recensement de l'ensemble des contrôles de navi
 Le taux de disponibilité des unités de surveillance (indicateur 3.1) mesure le temps que les agents des brigades des douanes consacrent à des activités opérationnelles, c’est-à-dire autres que les tâches de gestion, l’entretien des matériels, la formation professionnelle et les absences autres que les congés annuels. Ce taux atteint 80,8 % en 2012, un niveau historiquement élevé. Cette tendance s’explique par l’absence d’événement particulier de nature à dégrader ce taux, comme cela avait été le cas en 2011 avec la nécessité de former l’ensemble des agents à la nouvelle procédure de retenue douanière liée à la réforme de la garde à vue. L’instauration d’un jour de carence lors des arrêts de l’activité professionnelle pour cause de maladie a également pu avoir un effet sur l’indicateur. Il est souligné que le résultat de cet indicateur, qui existe depuis 2004 et figure au programme 302 depuis 2006, a connu une forte progression au cours de la période, passant de 64,7 % en 2004, à 73,6 % en 2007, 79 % en 2010 et 80,8 % en 2012. Il témoigne de l’optimisation de la gestion des ressources humaines en consacrant la plus grande part du temps travaillé à des actions opérationnelles, grâce à un allégement des tâches de gestion et la programmation des interventions dans une logique de pilotage par objectifs plus systématique.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 302 Facilitation et sécurisation des échanges 215 -->
 
 L’indice de contrôle en mer des navires pour 24 heures en mer (indicateur 3.2) s’établit à 7,7 soit un niveau équivalent à celui de 2011. Ce résultat confirme la baisse du nombre de navires contrôlés par rapport à l'année 2010. En effet, la stratégie d'emploi des moyens navals a considérablement évolué pour tenir compte des enjeux et des menaces identifiées en matière de trafics illicites. La douane est ainsi amenée à projeter certains de ses moyens navals au-delà de ses eaux territoriales, pour se porter au-devant de la fraude en zone hauturière (zone contiguë, zone économique exclusive, haute mer) et améliorer la qualité de son action. Elle déploie davantage ses moyens navals et aéronavals en haute mer, parfois dans des secteurs éloignés. Il s’agit de développer le renseignement, l’observation, l’identification de cibles, afin de se concentrer sur les fraudes les plus importantes. De plus, les contrôles ont été sensiblement réorientés vers la marine de commerce, qui implique une logistique renforcée et des temps de contrôle conséquents. Cette stratégie devrait conduire au cours des années à venir à une stabilité de l’indice de contrôle en mer des navires pour 24 heures en mer. Comme annoncé dans le PAP 2013, il est envisagé de supprimer cet indicateur et de le remplacer par un taux de disponibilité des moyens navals (vedettes et patrouilleurs garde-côtes) et aéronavals (avions de surveillance maritime) que la DGDDI met au service des préfets maritimes dans le cadre de l’action de l’État en mer. OBJECTIF n° 4 : Mieux cibler les contrôles douaniers, à partir d’un dispositif d’évaluation du risque
 
@@ -7623,7 +7415,6 @@ Source des données : système d’information de la DGDDI
 Mode de calcul : L’indicateur est un ratio entre d'une part le nombre de dossiers contentieux ayant donné lieu à infliction de pénalités réalisés sur des déclarations en douane mises sous contrôle et, d'autre part, le nombre total de déclarations en douane mises sous contrôle. Le nombre de dossiers contentieux ayant donné lieu à infliction de pénalités provient de manière automatisée de l'application nationale de gestion du contentieux douanier. Le nombre de déclarations en douane mises sous contrôle provient de manière automatisée des applications de dédouanement DELTA C et DELTA D. Le calcul du ratio est automatisé. L’indicateur est disponible trimestriellement et annuellement, au niveau central et déconcentré.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -7644,7 +7435,6 @@ Le montant moyen des droits redressés par enquête connaît une nouvelle progre
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 302 Facilitation et sécurisation des échanges 217 -->
 
 Commentaires techniques
 
@@ -7663,7 +7453,6 @@ L’indicateur est disponible annuellement et nationalement.
 Le taux d’intervention sur les recettes douanières correspond au coût de collecte (assiette, contrôle et recouvrement) de l’impôt ou d’un droit, rapporté aux recettes perçues par l’administration. La DGDDI a en charge la gestion, le contrôle et le recouvrement de cinq blocs de fiscalité (droits de douane et taxes à l’importation, fiscalité des transports, fiscalité énergétique, fiscalité environnementale, contributions indirectes). Elle ambitionne de réaliser ses tâches à moindre coût et dans un souci constant d’efficacité et de performance. Le taux d’intervention sur les recettes douanières s’établit ainsi à 0,47 % en 2012 pour une cible de 0,50 % (le résultat de 2011 était de 0,49 %). Ce résultat est issu de la poursuite des trois leviers identifiés : dématérialisation des déclarations, simplifications réglementaires et réingénierie des processus. Le développement de l’offre de télédéclarations et de télérèglement permet la diminution des tâches de gestion, notamment les plus répétitives. Cette évolution se fait au bénéfice de tâches à forte valeur ajoutée, comme le contrôle, qui est par ailleurs de plus en plus ciblé et programmé afin de rechercher, constater et poursuivre les fraudes fiscales les plus graves, celles où le contribuable, en se soustrayant à l’impôt, porte atteinte au civisme fiscal et rompt l’égalité entre les citoyens. Les travaux internes à la DGDDI relatifs à l’efficience des services douaniers, menés sur l’activité des brigades de surveillance et sur l’activité de dédouanement, ont été élargis en 2012 à la matière fiscale. Ils ont notamment validé la pertinence des expérimentations de centralisation de la gestion de certaines taxes qui ont été menées au sein de certaines directions régionales. Ainsi, les expériences de constitution de pôles régionaux spécialisés en fiscalité énergétique à Lyon, Tours et Port de Bouc ont favorisé la professionnalisation des agents, se traduisant par une plus grande maîtrise des réglementations, des méthodes de contrôle dans les raffineries et les entrepôts fiscaux de stockage, et des consignes de sécurité inhérentes à toute intervention dans un établissement pétrolier. Il en résulte une amélioration de la qualité du service rendu à l’usager, qui dispose d’un point d’entrée unique et d’interlocuteurs spécialisés, mais aussi une meilleure orientation des contrôles en fonction des enjeux fiscaux. Enfin, l’audit de la Cour des Comptes sur la mission fiscale de la DGDDI, en cours de réalisation, offrira un éclairage complémentaire sur les enjeux de la centralisation et de la rationalisation des processus fiscaux et contribuera à affiner la feuille de route pour les années à venir.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7694,7 +7483,6 @@ Le taux d’intervention sur les recettes douanières correspond au coût de col
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 302 Facilitation et sécurisation des échanges 219 -->
 
 <!-- tableau id=p219-t254 pages=219 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -7721,7 +7509,6 @@ Le taux d’intervention sur les recettes douanières correspond au coût de col
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7768,7 +7555,6 @@ Le taux d’intervention sur les recettes douanières correspond au coût de col
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 302 Facilitation et sécurisation des échanges 221 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -7790,7 +7576,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p222-t236 pages=222 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7830,7 +7615,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 302 Facilitation et sécurisation des échanges 223 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7881,7 +7665,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p224-t230 pages=224 -->
 - **Titre** : OUVERTURE PAR VOIE D’ATTRIBUTION DE PRODUITS
@@ -7919,7 +7702,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 225 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7966,7 +7748,6 @@ Les mouvements réglementaires affectant les crédits du programme 302 durant l�
 - annulation de 183 271 euros en CP (titre 5) correspondant au transfert au programme 176 « Police nationale » au titre de la participation au financement du pont sur l’Oyapock en Guyane ;
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - nnulation de 8 690 904 euros en CP (titre 5) correspondant au transfert au programme 146 « Equipement des forces » au titre de l’achat d’un avion Beechcraft 350 Air King. Décret de virement :
 
@@ -8009,7 +7790,6 @@ Les dotations du programme 302 pour l’année 2012 ont fait l’objet de mises 
 - un déblocage partiel a été réalisé en fin de gestion des crédits mis en réserve au titre de la dotation hors titre 2 à hauteur de 4,8 M€ afin de permettre leur annulation dans le cadre d’un décret d’avances ouvrant concomitamment 6,9 M€ de crédits de titre 2 afin de garantir la couverture des dépenses de personnel en fin de gestion (décret n° 2012-1333 du 30 novembre 2012) ;
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 227 -->
 
 - un dégel de 1,05 M€ (en AE=CP) au titre de l’insertion des personnes handicapées.
 
@@ -8050,7 +7830,6 @@ En LFI 2012, le plafond d’emplois du programme s’élevait à 17 063 équival
 - des corrections techniques, correspondant pour l’essentiel à redistribuer les effectifs entre catégories, les promotions intercatégorielles n’étant pas identifiées dans le tableau de variation des effectifs. La structure des emplois connaît une évolution sensible, marquée notamment par une diminution de la part de ces deux catégories dans la consommation totale des emplois (75,85 %) par rapport à la répartition constatée en 2011 (77,37 %). Les écarts s'expliquent hors effets des transferts et corrections techniques, par la mise en œuvre de mesures de repyramidage des emplois ainsi que par l'impact des suppressions d'emploi.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p228-t137 pages=228 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -8098,7 +7877,6 @@ Toutes catégories confondues, 864 départs sont intervenus en 2012 (hors transf
 - les autres départs sont inférieurs à la prévision.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 229 -->
 
 #### LES ENTREES REALISEES EN 2012
 
@@ -8133,7 +7911,6 @@ Les différences entre la prévision et la réalisation s’expliquent principal
 Les effectifs repris dans la rubrique « Administration centrale » comprennent le personnel des services centraux de l’administration des douanes. Les services régionaux correspondent aux BOP territoriaux de la douane. Les services à l'étranger regroupent les attachés douaniers, les attachés douaniers adjoints, les contractuels de droits locaux et les volontaires internationaux. Enfin, la rubrique « Autres » réunit les services à compétence nationale de la DGDDI (Centre informatique douanier, Direction nationale des recherches et des enquêtes douanières, Direction nationale du recrutement et de la formation professionnelle, Direction nationale des statistiques et du commerce extérieur), ainsi que le Service national de douane judiciaire.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p230-t135 pages=230 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -8190,7 +7967,6 @@ Cet indicateur intègre l’ensemble des personnels affectés à la gestion des 
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA)
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 231 -->
 
 <!-- tableau id=p231-t137 pages=231 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -8249,7 +8025,6 @@ Les éléments figurant la rubrique « Autres » agrègent notamment les éléme
 (*) y compris charges sociales hors CAS Pensions. A l’issue de la gestion, les coûts moyens des agents du programme sont de 118 415 € pour un agent de catégorie A+, 58 642 € pour un agent de catégorie A, 42 754 € pour un agent de catégorie B, et 36 573 € pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 La hausse des coûts par rapport aux hypothèses sous-jacentes retenues en PLF (117 810 € pour un agent de catégorie A+, 55 023 € pour un agent de catégorie A, 38 413 € pour un agent de catégorie B, et 30 913 € pour un agent de catégorie C), résulte d’un changement dans la valorisation des coûts des agents de la DGDDI. En effet, l’ancienne valorisation reposait sur l’exploitation de données issues de l’outil de mesure et d’évaluation de la rémunération de cinq BOP considérés jusqu’alors comme représentatifs de la population douanière ; désormais, l’ensemble des données de paie des agents de la DGDDI est utilisé afin de déterminer les coûts aboutissant à une réévaluation de ceux-ci. Les coûts moyens d’entrée-sortie sont, pour les mêmes raisons, en hausse par rapport aux prévisions LFI, toutes catégories confondues.
 
@@ -8296,7 +8071,6 @@ Les principales mesures catégorielles mises en œuvre en 2012 représentent un 
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 233 -->
 
 Le montant de la cotisation employeur à la caisse nationale d’allocations familiales a été de 21,03 M€.
 
@@ -8341,7 +8115,6 @@ Le grand chantier dans le domaine des ressources humaines concerne le remplaceme
 - la reprise des données de SIGRID et autres sources de données actuelles - la construction du connecteur à SIRHIUS
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 En 2012, une première vague de reprise de données a été effectuée avec succès : 13 000 dossiers ont pu être basculés fin 2012 dans SIRHIUS.
 
@@ -8366,7 +8139,6 @@ Taxe Poids Lourds (TPL) La mise en œuvre de la TPL est prévue pour 2013. 2012 
 - la prise en recette de la taxe - la dématérialisation et génération automatique des procès verbaux issus du contrôle automatique, ainsi que le traitement comptable des transactions en résultant EMCS - Gamm@ Depuis janvier 2011, tous les opérateurs nationaux utilisent le DAE (Document administratif électronique) à l'expédition et l'introduction des mouvements de produits en suspension de droits d'accises, via la téléprocédure GAMM@v2.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 235 -->
 
 En 2012, GAMM@ a été adapté à la phase 3 d'EMCS au plan communautaire. Une phase de collaboration administrative pour les contrôles SIPA/DVMI (système d’information pour les accises/demande de vérification des mouvements intra communautaires) a été effectuée en avril, utilisant la base nationale des contrôles BANACO. Nouveau CASIER VITICOLE INFORMATISE (NCVI)
 
@@ -8387,7 +8159,6 @@ Le système d’information de lutte contre la fraude évolue afin d'automatiser
 - faciliter les opérations de reprise lors des situations de défaillance ou de crise et standardiser les opérations de maintenance. Pour sa part, le programme DCI (Disponibilité et Continuité Informatique) part du constat que les téléprocédures peuvent subir des interruptions non planifiées, liées à des risques majeurs (par exemple incendie ou destruction du site d'exploitation) à probabilité faible mais ne permettant pas de garantir une bonne continuité de service. Les téléprocédures douanières sont hébergées et exploitées au CID (centre informatique douanier). Dans un premier temps de la mise en œuvre de ce programme DCI, le deuxième centre d'exploitation de la douane, la DNSCE (direction nationale des statistiques du commerce extérieur), doit constituer le futur site de secours, en cas de problème affectant durablement les téléprocédures sensibles exploitées au CID. c) développement du système d’information décisionnel douanier : le système d'information de la douane est globalement urbanisé au plan métier et technique avec des référentiels métiers partagés. Il y est accédé au travers de portails métier au moyen d'une authentification forte et sécurisée. Le développement envisagé vise à mettre en place un système d’aide à la décision et au pilotage à partir des données enregistrées dans le système d’information.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 d) participation de la douane au développement d’un SIRH ministériel : à la suite des recommandations des audits de modernisation des ressources humaines (RH) menés à l’automne 2006, le programme interministériel SIRHIUS a été lancé avec pour objectif de faire converger, au sein d'un outil unique, la gestion des ressources humaines. La démarche de coordination des SIRH (systèmes d'information des ressources humaines) directionnels vise à la définition et à la mise en œuvre d’un cadre de cohérence ministériel ainsi qu’à la réalisation de SIRH directionnels qui déclineront le cadre commun, tout en permettant de prendre en compte les spécificités de chaque direction. e) développement de la téléphonie sur internet. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -8425,7 +8196,6 @@ et 2012 (987). Cette baisse traduit l'accompagnement au plan immobilier des opé
 - le ratio surfaces SUN/Effectifs est sensiblement équivalent à celui de l'année 2011, les surfaces occupées et les effectifs connaissant des évolutions comparables.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 237 -->
 
 <!-- tableau id=p237-t154 pages=237 -->
 - **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
@@ -8487,12 +8257,10 @@ Le tableau suivant ci-dessous a pour objet de compléter la présentation des cr
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Titre 3 : les dépenses de fonctionnement 2012 du programme 302 sont en baisse de 2,8 % par rapport à l’exécution 2011. Cette diminution concerne l’ensemble des dépenses de fonctionnement, montrant l’implication du programme 302 dans l’objectif de réduction des dépenses fixé par le Premier ministre. Le poste « mobilier de bureau » progresse fortement (+199 %) du fait de l’acquisition pour 1,1 M€ de mobilier devant équiper les nouveaux locaux de la direction nationale du renseignement et des enquêtes douanières (DNRED) et du service national de douane judiciaire (SNDJ) à Ivry-sur-Seine. Titre 5 : les dépenses retracées, progressent, en raison de l’importance des opérations en cours, dans le domaine aéronaval au titre du plan de renouvellement partiel du parc aérien douanier. Les investissements informatiques sont aussi en progression du fait de la poursuite de projets d’importance dans ce domaine.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 239 -->
 
 <!-- tableau id=p239-t170 pages=239 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -8528,7 +8296,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -8543,7 +8310,6 @@ Les engagements non couverts par des paiements au 31/12/2012 (48,5 M€) corresp
 - 3,9 M€ au titre des investissements informatiques. Le solde (soit 23 M€) correspond à des marchés afférents à des dépenses de fonctionnement de toute nature (informatique, bureautique, moyens de fonctionnement de la surveillance, baux pluriannuels…).
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 241 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -8589,7 +8355,6 @@ Outre les crédits de rémunération afférents à ces effectifs, cette action p
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les crédits de fonctionnement utilisés dans le cadre de l’action n° 01 couvrent :
 
@@ -8621,7 +8386,6 @@ Les dépenses immobilières liées aux services rattachés à l’action n°01 o
 - d’assurer l’amélioration et le renouvellement du parc automobile pour un montant de 1,97 M€ en AE et de 1,33 M€ en CP, montant éloigné de celui prévu en LFI (5 M€), redéployé au profit des dépenses de fonctionnement. Comme en 2011, les opérations de renouvellement du parc automobile de l’action n°01 ont pris en compte la nécessité de développer de nouvelles techniques de contrôles pour faire face à la disparition progressive des dispositifs qui ralentissent et/ou canalisent les flux (développement des flux libres, principalement sur autoroutes) et qui imposent un renforcement des équipes motocyclistes et une mobilité accrue des services ainsi que l’objectif de respecter les consignes gouvernementales visant à tendre vers un parc plus récent et moins polluant. Une partie des achats automobiles s’exécute sur l’action 6 soutien des services opérationnels, pour un montant de 1,12 M€ en AE et 1,5 M€ en CP.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 243 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -8659,7 +8423,6 @@ La « journée d’enquête » constitue l’unité de temps consacré aux contr
 Outre les crédits de rémunération afférents à ces effectifs, cette action porte également les crédits de fonctionnement, d’investissement et d’intervention justifiés ci-dessous
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8708,7 +8471,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 03 couv
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 245 -->
 
 Les crédits d’investissement repris à l’action n° 03 ont été consacrés : 1) Au plan de renouvellement d’une partie du parc aérien de la douane (six appareils sur la période 2009-2013) pour un montant de 6,97 M€ en AE et 15,69 M€ en CP (montants prévus : 4,15 M€ en AE et 17,60 M€ en CP). Dotés de systèmes de mission intégrés (radars, senseurs optroniques infrarouges et scanner), les futurs aéronefs (avion bimoteur Beechcraft King Air 350 ER) permettront d’améliorer de manière significative l’efficacité de la flotte douanière par des performances aéronautiques accrues et la capacité de mener simultanément plusieurs missions. Les futurs appareils devront permettre :
 
@@ -8739,7 +8501,6 @@ Sur la période 2009-2012, ce sont donc 81,47 M€ en AE et 56,45 M€ en CP qui
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### Coût moyen d'une heure opérationnelle de contrôle contraint : 37,4 € (40 € en 2011)
 
@@ -8785,7 +8546,6 @@ Outre les crédits de rémunération afférents à ces effectifs, cette action p
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 247 -->
 
 Les crédits de fonctionnement utilisés dans le cadre de l’action n° 04 couvrent :
 
@@ -8820,7 +8580,6 @@ Ces crédits d’investissement ont visé principalement : 1) à hauteur de 1,99
 - de moderniser ces dernières en ayant recours aux technologies de l’information et de la communication tout en garantissant la protection de l’espace communautaire. La déclinaison nationale du programme communautaire de douane électronique « e-Customs » comporte plusieurs impacts majeurs sur les téléprocédures de dédouanement DELT@, à commencer par la prise en compte de l'amendement sûreté (à l'exportation ECS [« Export Control System »], à l'importation ICS [« Import Control System »]), dans le Nouveau Système de Transit Informatisé (NSTI), avant l’intégration à venir de ce dernier dans DELT@. A l'échéance du programme 2013, la DGDDI devra également décliner dans les téléprocédures DELT@ l'intégration de la chaîne de dédouanement à l'import (AIS, « Automated Import System ») et à l'export (AES, « Automated Export System »), permettant aux opérateurs de dédouaner, en conformité avec le nouveau code des douanes communautaires, à partir d'un pays de l'Union, une marchandise entrant (ou sortant) et destinée à être utilisée dans un quelconque pays de l’Union européenne. Enfin, parallèlement à ces évolutions, la douane doit mener à bien, avec les départements ministériels concernés et en lien avec des plateformes de confiance tierces, l'objectif du guichet unique (« National single window ») contenu dans l'ambition communautaire « e-Customs ». 2) à hauteur de 0,1 M€ en AE et de 0,14 M€ en CP, à la poursuite des projets immobiliers relatifs à des locaux abritant des services relevant de l'action N°04 (Angers, Nancy, Arras et Le Havre).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p248-t145 pages=248 -->
 - **Titre** : COÛTS SYNTHÉTIQUES
@@ -8862,7 +8621,6 @@ Le traitement d’une déclaration concerne l’ensemble des opérations liées 
 Outre les crédits de rémunération afférents à ces effectifs, cette action porte également les crédits de fonctionnement, d’investissement et d’intervention justifiés ci-dessous.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 249 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8915,7 +8673,6 @@ Les dépenses d’investissement de l’action n° 05 ont permis la poursuite po
 - de simplifier et sécuriser les échanges entre les opérateurs.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 La traçabilité des mouvements intracommunautaires de produits soumis à accises est assurée de manière plus simple, depuis l'émission des documents jusqu'à leur apurement à l'aide d'un accusé de réception électronique émis par le destinataire. GAMM@ couvre aussi le suivi informatisé et totalement dématérialisé des titres de mouvements utilisés dans la circulation nationale. L'établissement et surtout la conservation (dématérialisée) des documents sont simplifiés pour les opérateurs, tandis que le suivi des mouvements et leur ciblage sont facilités pour les services douaniers ainsi que pour quelques 30 à 35 000 opérateurs. Fondée sur une directive européenne (2008/118), adoptée en présidence française, cette dématérialisation des documents d'accompagnement utilisés dans le cadre des échanges intracommunautaires de produits soumis à accises en suspension de droits s’est déployée en deux phases successives : 1- Au 1er avril 2010 : apurement électronique obligatoire de tout document administratif électronique (DAE) reçu en provenance d'un autre État membre. 2- Depuis le 1er janvier 2011 : émission obligatoire d'un DAE pour toute circulation de produits soumis à accises en suspension de droits à destination d'un autre État membre.
 
@@ -8940,7 +8697,6 @@ La traçabilité des mouvements intracommunautaires de produits soumis à accise
 1) le dispositif du secours financier : 15,41 M€ en AE et 14,72 M€ en CP pour une prévision de 14 M€ en CP (consommation CP 2011 : 15,81 M€) Le dispositif des « parts de redevance des débits de tabac » a été créé en 1810. Conçu originellement comme un dispositif d’aide par l’octroi d’un débit de tabac, le système des parts a ensuite évolué pour devenir à partir de 1967 un régime de secours en numéraire consenti sans contrepartie aux ayants droits d’un fonctionnaire décédé dont les moyens d’existence sont insuffisants. Avec la publication du décret n°2006-875, une refonte complète du dispositif est intervenue en 2006, visant la suppression définitive des procédures administratives permettant l’octroi de nouvelles aides. Le dispositif est fermé à tout nouveau bénéficiaire et ne consiste donc plus qu’à reconduire ou supprimer les secours déjà consentis, en fonction de l’évolution des ressources des intéressés, préfigurant à terme l’extinction du dispositif. Le nombre de bénéficiaires du dispositif s’élève à 10 063 à la fin de l’année 2012.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 251 -->
 
 2) les versements effectués au profit des débitants de tabac, pour 255,5 M€ pour une prévision de 290 M€ dans le PAP 2012 (280,48 M€ dépensés en 2011) qui sont constitués par : a) les aides prévues par le troisième contrat d'avenir pour les buralistes : des dépenses 2012 à hauteur de 87,9 M€ en 2012 (115,75 M€ dépensés en 2011), correspondant à :
 
@@ -8967,7 +8723,6 @@ La baisse du coût de la remise compensatoire s'explique par l'évolution favora
 Ce complément correspond au remboursement du droit de licence prélevé sur la part de chiffre d'affaires tabac qui est exonérée (soit les 157 650 premiers euros). Il est payé mensuellement. Tous les débitants en bénéficient. Il est plafonné à 2 900€ par débit et par an. Cette dépense évolue en fonction du nombre de buralistes et du chiffre d'affaires réalisé. Le montant versé à ce titre en 2012 est resté stable, la baisse du nombre de buralistes étant compensée par la hausse du chiffre d'affaires.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - les subventions visant à la sécurisation des débits de tabac, pour 11,5 M€ en 2012 (9,85 M€ versés en 2011 et
 
@@ -9016,7 +8771,6 @@ La cotisation des gérants de débits de tabac est de 0,16 % du chiffre d'affair
 Outre les crédits de rémunération afférents à ces effectifs, cette action porte également les crédits de fonctionnement, d’investissement et d’intervention justifiés ci-dessous.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 253 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -9050,7 +8804,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 06 couv
 L’écart important entre la prévision et l’exécution tient au fait que les données de prévision ont été établies sur les seuls crédits inscrits en loi de finances initiale. L’exécution intègre les fonds de concours, les crédits reportés de l’année précédente et les redéploiements en cours de gestion Les crédits repris au titre du plateau technique de base comportent un montant de loyers budgétaires égal à 7,02 M€ (AE=CP) au titre des immeubles occupés par les services chargés du soutien ou par plusieurs services relevant d’actions différentes. Remarque : les services bénéficiant de l’utilisation d’un immeuble domanial doivent acquitter un loyer budgétaire en contrepartie. Ce loyer vise à refléter pour l’État le coût de l’immobilisation financière correspondant à la mise à disposition de ces immeubles pour les services concernés, hors dépenses d’entretien. En sensibilisant les occupants du parc domanial de l’État au coût de leur occupation, la mise en place des loyers budgétaires vise à créer, sur la durée, les conditions financières d’une gestion plus rationnelle de l’ensemble du patrimoine immobilier de l’État dans le cadre, posé par la LOLF, d’une autonomie et d’une responsabilité accrue des gestionnaires. Le dispositif des loyers budgétaires représente en exécution 2012, pour le programme « Facilitation et sécurisation des échanges », un montant global de dépenses, toutes actions confondues, de 17,69 M€. Ce montant est inférieur au montant prévu dans le PAP 2012 (18,24 M€) en raison d'un réexamen de la situation de certaines implantations immobilières au regard des loyers budgétaires et des modifications du parc domanial occupé.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les crédits relatifs aux locaux, exposés ci-dessus mais également au titre des actions n°01 à 07, concernent un parc immobilier représentant 516 363 m² de surface SHON répartis sur 987 immeubles, dont 407 domaniaux (41 % des immeubles) et 580 locatifs (59 % des immeubles).
 
@@ -9091,7 +8844,6 @@ Toulouse pour un montant de 0,39 M€ en AE et 1,93 M€ en CP (0,51 M€ en CP 
 - pour le solde (0,28 M€ en AE et 0,16 M€ en CP), diverses opérations d’entretien du parc immobilier occupé par les services douaniers.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 255 -->
 
 La principale opération immobilière prévue dans le PAP 2012, soit la rénovation d'un bâtiment domanial de la direction de Roissy, abritant plusieurs types de services, pour un montant de 3 M€ (AE=CP) n'a pas été exécutée en 2012. En effet, des travaux urgents ont du être décidés retardant ainsi la progression des études préalables. Ainsi, le désamiantage du 2e étage a été programmé et sera réalisé en 2013. Cette opération, cofinancée par le CHSCT 93 (comité d’hygiène de sécurité et des conditions de travail), permettra l'installation d'agents dans l'attente de travaux d'envergure. 2) Dépenses informatiques : 6,36 M€ en AE et 6,06 M€ en CP :
 
@@ -9114,7 +8866,6 @@ e) développement du réseau d’information et de la téléphonie sur internet 
 f) développement d’autres projets informatiques et achat de matériel d’informatique de bureautique et de télématique : pour un montant de 1,37 M€ en AE et 1,46 M€ en CP.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 3) Renouvellement du parc automobile utilisé par les services concourant à cette action pour un montant de 1,15 M€ en AE et 1,55 M€ en CP. Les véhicules pouvant être utilisés par plusieurs services sont repris dans l’action n°06.
 
@@ -9144,7 +8895,6 @@ Les consommations de crédits de titre 6 de l’action n°06 représentent :
 - la subvention versée à l’établissement public national administratif « la Masse des douanes » pour un montant de 1 M€ en AE=CP L’établissement public national administratif (EPA) la Masse des douanes, institué par le décret n° 97-1181 du 24 décembre 1997, a pour objet de pourvoir au logement des agents des douanes en activité dans les localités où les nécessités de service l'exigent et où les logements font défaut ou sont d'un prix trop élevé. Le parc immobilier de l'EPA Masse des douanes se compose au 31 décembre 2012 de 3 380 logements, dont 2 359 logements domaniaux et 1021 logements locatifs pris en réservation auprès de bailleurs sociaux. Entre 2004 et 2012, le nombre de logements gérés par l'établissement a diminué de 17,06 %. L'EPA Masse des douanes est administré par un conseil d'administration, qui détermine la politique générale de l'établissement, et dirigé par un directeur, nommé pour trois ans. La directrice générale des douanes est présidente du conseil d'administration de l'EPA. Le réseau de la Masse des douanes est constitué d'un service central, ordonnateur principal, chargé du pilotage de l'activité des ordonnateurs secondaires implantés en région, par ailleurs désignés présidents des commissions régionales de la Masse (CRM), ainsi que d'une agence comptable centralisée située à proximité de la DGDDI. Le budget annuel de l’EPA Masse des douanes (dépenses et recettes) s’établit à environ 20 M€. En 2012, l'établissement a bénéficié du versement d’une subvention annuelle de 1 004 000€, correspondant à 6,72 % de ses recettes d’exploitation. (NB : cette subvention a été doublée pour les exercices 2011, 2012 et 2013 dans le cadre de l’accompagnement du resserrement du réseau comptable de l'établissement). L’EPA finance une partie de ses opérations de programmation immobilière grâce à une capacité d’autofinancement annuelle d’environ 3 M€ (2,65 M€ en 2012). L’établissement, en contrepartie d’une rationalisation de son parc immobilier visant à la restitution des résidences sous-occupées, bénéficie par ailleurs d’un retour du produit des ventes d’immeubles remis à France Domaine. Ce retour sur cessions conditionne la réalisation de la politique de rénovation menée à cinq ans, nécessaire à la remise en état et à l’entretien du parc domanial, dont la gestion et la responsabilité incombent à l’EPA Masse des douanes.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 257 -->
 
 Le budget de l'EPA est approuvé en conseil d'administration après validation du service du contrôle budgétaire et comptable ministériel (CBCM). L'établissement fait également l'objet de contrôles réguliers de la Cour des comptes, de la Recette générale des finances de Paris et de l'inspection des services de la DGDDI avec laquelle une convention de contrôle est mise en œuvre. La commission d'audit et de vérification des comptes (CAVC), présidée par le chef de l'inspection des services de la DGDDI, est ainsi chargée de veiller à la régularité des opérations de gestion et de comptabilité, et d'assurer l'audit interne des procédures des services ordonnateurs et comptables. La CAVC rend annuellement un rapport pour proposer au Conseil d'administration d'approuver les comptes de l'établissement public. Conformément aux prescriptions des corps de contrôle auditant l'activité de l'EPA, ce dernier est doté d'une cellule de contrôle de gestion et répond à l'obligation de mise en œuvre d'un contrôle interne formalisé. L'EPA Masse des douanes a signé avec la DGDDI deux conventions qui définissent les modalités de mise à disposition, d'une part, des personnels nécessaires à l'exercice de ses missions et, d'autre part, des biens immobiliers et mobiliers lui permettant d'assurer son fonctionnement. Au 31 décembre 2012, 68,75 ETP sont mis à disposition de la Masse des douanes pour un coût annuel de 4,18 M€ en titre 2, répartis entre le réseau ordonnateur (3,18 M€ pour 50,75 ETP) et le réseau comptable (1 M€ pour 18 ETP). Dans le cadre des mesures prescrites par le conseil de modernisation des politiques publiques réuni en juin 2010, l'EPA Masse a procédé à la rationalisation du maillage de son réseau ordonnateur. C'est ainsi que suite à un premier resserrement du réseau ordonnateurs secondaires de l'établissement effectué en 2007, la réforme s'est poursuivie en 2012 avec la réduction du nombre de commissions régionales de la Masse de 27 à 16 au 1er janvier 2013 (transfert de gestion au service centralisateur assuré avant le 31 décembre 2012). Cette réorganisation doit s'achever dans le courant du premier semestre 2013 avec la mise en place effective de la fusion comptable des unités régionales (fusion de la gestion et de la comptabilité). COÛTS SYNTHÉTIQUES
 
@@ -9160,7 +8910,6 @@ Coût d’une journée de formation :
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p258-t160 pages=258 -->
 - **Titre** : EFFECTIFS
@@ -9202,7 +8951,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 07 couv
 - des dépenses relatives aux missions opérationnelles (c'est-à-dire, les dépenses liées aux frais de déplacement, le parc automobile, les frais de téléphonie et frais postaux, les matériels, fournitures et prestations spécifiques ainsi que les dépenses informatiques) pour un montant de 2,26 M€ en AE et 2,20 M€ en CP. Les dépenses retracées au titre du plateau technique de base comportent un montant de loyers budgétaires égal à 0,86 M€ (AE=CP).
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 259 -->
 
 <!-- tableau id=p259-t150 pages=259 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -9226,7 +8974,6 @@ Ces crédits d’investissement de l’action 7 ont permis la poursuite des dév
 INTERCOM est aujourd'hui le connecteur unifié de la comptabilité des recettes douanières permettant de recevoir l'ensemble des écritures comptables émises par la totalité des télé-services d'assiette de taxes et droits traités par la douane, au travers du système de gestion des garanties (TRIGO), et de tenir la comptabilité auxiliaire de recette opérateurs qui se déverse dans le système comptable de l'État (depuis 2012 dans CHORUS).
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Facilitation et sécurisation des échanges Programme n° 302 ANALYSE DES COÛTS PLR 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9309,7 +9056,6 @@ sanitaires, sociales, du sport, de la jeunesse et de la vie associative
 [^07]: 07 - Perception des droits et taxes
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2012 Facilitation et sécurisation des échanges ANALYSE DES COÛTS Programme n° 302 261 -->
 
 <!-- tableau id=p261-t194 pages=261 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -9355,7 +9101,6 @@ L’action 06 « Soutien des services opérationnels » du programme comprend de
 - à des dépenses de fonctionnement ou d’investissement imputées sur cette fonction à défaut de pouvoir être directement rattachées à une fonction opérationnelle.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Facilitation et sécurisation des échanges Programme n° 302 ANALYSE DES COÛTS PLR 2012 -->
 
 La répartition des dépenses de l’action 06 « Soutien des services opérationnels » du programme sur chacune des actions opérationnelles concernées s’effectue, en l’état, au prorata des effectifs participant à sa mise en œuvre, soit :
 
@@ -9402,7 +9147,6 @@ Modalités de déversement
 - Dépenses en provenance du programme 218 « Conduite et pilotage des politiques économique et financière » : Le programme 218 assure le soutien des programmes de politique publique ministériels. Les dépenses des actions 01 « État-major, médiation et politiques transversales », 03 « Promotion des politiques économique et financière » et 05 « Prestations d’appui et de support » de ce programme sont ventilées dans les différents programmes des ministères économiques et financiers. Les modalités de ventilation de ces dépenses sont explicitées dans le rapport annuel de performances du programme 218. Les dépenses ainsi ventilées sur le programme 302 « Facilitation et sécurisation des échanges » sont réparties sur chaque action (hors action de soutien) au prorata de leurs ETP respectifs.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2012 Facilitation et sécurisation des échanges ANALYSE DES COÛTS Programme n° 302 263 -->
 
 - Dépenses en provenance du programme 309 « Entretien des bâtiments de l’État » : Le programme 302 bénéficie d’un déversement de la part du programme 309, à due concurrence des crédits qui lui sont dédiés et qui sont ventilés au sein de chaque action du programme au prorata des ETP.
 
@@ -9433,7 +9177,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Facilitation et sécurisation des échanges Programme n° 302 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p264-t113 pages=264 -->
 |  |  |
@@ -9452,7 +9195,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 Les charges comptabilisées en coûts directs sont intégralement issues des restitutions de l’outil Chorus produites par le service comptable de l’Etat. Elles englobent les charges décaissées relatives aux achats, aux prestations, aux charges de personnel et aux transferts ainsi que les charges non décaissées en fin d’exercice desquelles sont déduites les reprises sur provisions et dépréciations. Les charges et les coûts directs de ce programme apparaissent stables entre 2011 et 2012, avec une très légère augmentation en 2012 (+0,6 % de variation globale). Toutefois, cette petite hausse résulte d’une évolution contrastée des dépenses avant prise en compte des opérations d’inventaire : -3 % pour les charges de fonctionnement hors personnel, +1 % pour les charges de personnel et -10 % pour les charges d’intervention. Il convient de noter que les charges de personnel, soit 1 110 M€ en 2012, représentent 70 % des dépenses de l’exercice. S’agissant des opérations d’inventaire, il convient également de comparer une dotation nette aux provisions pour risques et charges en 2012 de 5,4 M€ contre une reprise nette de 28,8 M€ en 2011. Pour mémoire, en 2011, une reprise sans objet avait notamment été comptabilisée pour 35,4 M€ au titre des droits sur les tabacs. Les mêmes règles de déversement ont été utilisées pour les dépenses complètes (LFI 2012 et exécution 2012) et le calcul en coûts complets. Les déversements externes représentent 3,6 % des coûts du programme après ventilation, en légère diminution par rapport à l’exécution 2011 (3,9 %). En 2012, les coûts en provenance des programmes de soutien 218 et 309 représentent 3,1 % des coûts complets du programme après ventilation : leur part est en légère diminution par rapport à l’exécution 2011 (3,3 %).
 
 <!-- p. 265 -->
-<!-- entete-page: PROGRAMME 309 -->
 
 # Entretien des bâtiments de l’État
 
@@ -9471,7 +9213,6 @@ Les charges comptabilisées en coûts directs sont intégralement issues des res
 <!-- /sommaire -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Entretien des bâtiments de l’État Programme n° 309 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -9484,7 +9225,6 @@ Les charges comptabilisées en coûts directs sont intégralement issues des res
 Depuis 2009, le programme « Entretien des bâtiments de l’État » regroupe, sur un programme unique, des crédits ayant vocation à financer l’entretien dit « lourd », c’est-à-dire à la charge du propriétaire, des immeubles de l’Etat. Ces crédits, auparavant dispersés sur les budgets des administrations occupantes, doivent permettre d’assurer l’entretien des immeubles composés majoritairement de bureaux et occupés par des services de l’Etat. Ce programme fournit également le moyen de mieux identifier la répartition des responsabilités entre les différents intervenants concernés par l’entretien des bâtiments de l’État. A ce titre, il matérialise une étape supplémentaire dans la mise en place de l’État propriétaire, dont France Domaine décline la stratégie patrimoniale. Aux côtés des autres outils mis en place dans le cadre de la nouvelle politique immobilière de l’État (loyers budgétaires, conventions d’utilisation, professionnalisation du service France Domaine, programme de cession, schémas pluriannuels de stratégie immobilière, etc.…), le programme permet à France Domaine d’appréhender les problématiques de maintenance du parc immobilier. La mise en place de ce programme a permis de développer la maintenance préventive, source d’économies sur le long terme. Elle garantit également la réalisation des contrôles réglementaires et contribue à la mise en œuvre du Grenelle de l’environnement par la réalisation d’opérations visant à réduire la consommation d’énergie des bâtiments et leurs émissions de gaz à effet de serre. Enfin, ce programme participe à la mise en accessibilité des bâtiments de l’Etat recevant du public. Afin de disposer d’une décomposition plus fine des opérations en exécution, France Domaine enrichit l’identification des composantes élémentaires en matière d’entretien lourd en s’appuyant sur cinq actions (Contrôles réglementaires - Audits, expertises, diagnostics - Maintenance préventive - Maintenance corrective - Travaux lourds / Mise en conformité et remise en état). Depuis 2010, conformément aux termes de la circulaire du 16 janvier 2009, une part des crédits est régionalisée à disposition des préfets de région. Ces derniers sont chargés d’établir une programmation régionale pluriannuelle. Ils sont assistés dans cette tâche par les représentants locaux du ministère de l’économie et des finances et du ministère de l’écologie, au sein de cellules régionales de suivi de l’immobilier de l’Etat (CRSIE) et en liaison avec les ministères occupants. Par ailleurs, l’année 2012 a permis d’étendre aux BOP régionaux le principe des réunions biannuelles de dialogue de gestion entre responsable de programme et responsables de BOP. Jusqu’en 2012, le périmètre des administrations placées sous la gestion des préfets correspondait essentiellement à celui des services engagés dans la Réforme de l’Administration Territoriale de l’Etat (RéATE). Cela représente, en 2012, 38 % des crédits (autorisations d’engagement) mis à disposition des BOP. A partir de 2013, le périmètre déconcentré s’étendra aux services du ministère de l’économie et des finances (direction générale des Finances Publiques et direction générale des Douanes et Droits Indirects) et de la justice. Ainsi deux tiers des crédits du programme seront alors gérés par les préfets de région. A l’exception du ministère de la défense et des juridictions administratives et financières, l’ensemble du parc déconcentré sera alors intégré au plan régional pluriannuel d’entretien du propriétaire établi par les préfets de région, les BOP ministériels n’étant plus dotés que des crédits nécessaires à l’entretien de leur parc d’administration centrale.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 309 Entretien des bâtiments de l’État 267 -->
 
 L’année 2012 s’est aussi caractérisée par des annulations de crédits ayant réduit de 29 % la ressource LFI du programme. Ces annulations sont intervenues en deux temps, d’abord en février pour 27,8 M€ puis en juillet pour 31,5 M€. Par ailleurs, la réserve, constituée par le responsable de programme en début d’année, à hauteur de 10 % de la ressource, a permis d’atténuer l’effort demandé aux responsables de BOP dans le cadre des annulations de crédits intervenues en cours d’année. Elle a également permis d’attribuer aux BOP les plus diligents et présentant les meilleurs taux de consommation des crédits complémentaires leur permettant de retenir des opérations nouvelles. Le taux d’engagement du programme, qui atteint 70 % de la ressource en autorisation d’engagement (AE), est conforme à la moyenne des exercices précédents et à la cible fixée en début de gestion. On constate en effet, qu’annuellement 30 % de la ressource en AE n’est qu’affectée et ne donne lieu à engagement qu’en années suivantes compte tenu essentiellement de la nature pluriannuelle des opérations d’investissement hébergées sur le programme. Ainsi le volume d’AE affectées non engagées sur le programme n’a pas augmenté et s’est même réduit de 32 % en 2012 compte tenu des annulations de crédits. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9501,7 +9241,6 @@ L’année 2012 s’est aussi caractérisée par des annulations de crédits aya
 #### INDICATEUR 3.1 Pourcentage des bâtiments de bureaux de l’Etat ayant fait l’objet d’un audit énergétique
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Entretien des bâtiments de l’État Programme n° 309 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9536,7 +9275,6 @@ La cible 2012 n’a pas été réévaluée (« prévision mi 2012 ») car cet in
 L’intérêt de la maintenance préventive réside dans la volonté de diminuer le coût global de l’entretien, en anticipant la dégradation des installations et des équipements, qui coûteraient plus cher à remettre en état par le biais de la maintenance corrective ou de travaux lourds. La nouvelle charte de gestion du programme, diffusée en fin d’année 2011, définit et distingue précisément les notions de préventif, correctif et de contrôle réglementaire. Elle insiste sur la priorité qui doit être donnée aux opérations préventives dans le cadre d’un entretien pérenne et durable du parc immobilier de l’État. Cet indicateur est donc au cœur du dialogue de gestion entre responsable de programme et responsables de BOP. En 2012, le responsable de programme a même conditionné en partie la délégation de crédits au taux de préventif programmé. La moyenne des résultats constatés sur les BOP régionaux s’élève à 40%. Sur les BOP ministériels, ce taux atteint 61%. Le taux national s’établit à 54% et dépasse largement la cible fixée. A partir de 2013, le mode de calcul de cet indicateur sera modifié afin, d’une part, de ne plus exclure les travaux lourds et les audits et, d’autre part, de fixer une cible indépendante de la ressource disponible
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 309 Entretien des bâtiments de l’État 269 -->
 
 #### OBJECTIF n° 2 : Sécuriser le parc immobilier par la réalisation des contrôles règlementaires
 
@@ -9567,7 +9305,6 @@ La cible 2012 n’a pas été réévaluée (« prévision mi 2012 ») car cet in
 La réalisation des contrôles réglementaires est une obligation partagée du propriétaire et du locataire. Ils sont la garantie, émanant généralement d’un organisme indépendant et agréé, que les installations et bâtiments ne présentent pas de dangers imminents pour les occupants, les visiteurs et pour l’environnement. Ils participent donc directement à la sécurisation du parc qui est un des objectifs de l’entretien immobilier. Le périmètre des contrôles est large et concerne, pour les principaux domaines, le réseau électrique, la protection incendie, les installations de froid, les appareils de levage et élévateurs, les portes et portails, la qualité de l’air, de l’eau, ainsi que le bruit et l’amiante. Ces contrôles réglementaires relevant directement des actions de maintenance préventive, l’indicateur a pour objet de s’assurer de leur réalisation sur le parc cible du programme. Toutefois, dans un premier temps, seuls sont retenus les contrôles réglementaires relatifs à la sécurité incendie. L’évaluation de l’indicateur est réalisée à partir d’une enquête auprès des RBOP qui permet, sur leur périmètre respectif, de connaître le taux du parc en conformité avec la réglementation en termes de réalisation des contrôles réglementaires relatifs à la sécurité incendie. L’information des RBOP permet de distinguer les contrôles réalisés sur le programme 309 de ceux faits à partir d’autres programmes du budget général. Le périmètre retenu pour les surfaces à contrôler est celui des immeubles domaniaux constitués majoritairement de bureaux et occupés par des services de l’État, qui peut être assimilé à celui des immeubles soumis à loyer budgétaire. A noter que, sur ce parc, le nombre de contrôles à réaliser peut varier d’un immeuble à l’autre selon sa typologie (ERP, IGH,…). La réalisation des contrôles réglementaires est également une priorité dans le cadre du dialogue de gestion puisque la part des crédits consacrés à la réalisation des contrôles réglementaires intervient dans les critères dont peut dépendre la mise à disposition de crédits sur les BOP.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Entretien des bâtiments de l’État Programme n° 309 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Les résultats de l’enquête effectuée en 2013, complétés, pour les informations manquantes, par ceux du RAP 2011, portent sur un périmètre de surface  « à contrôler » de 4 millions de m2 (3 millions de m2 lors du RAP 2011). Il en ressort que, sur ce périmètre, l’indicateur atteint 56 % pour les BOP régionaux et 80 % pour les BOP ministériels pour un avancement global de 59 %. Ce dernier est donc en recul par rapport à 2011 (70 %) et légèrement inférieur à la cible fixée (60 %). A noter par ailleurs le même constat que dans le RAP 2011 : plus de la moitié des contrôles est encore financée sur d’autres programmes budgétaires que le programme 309. Ce résultat en 2012 peut s’expliquer par un certain défaut de fiabilité dans la collecte de cet indicateur qui a pu conduire à surévaluer l’avancement 2011.
 
@@ -9604,7 +9341,6 @@ Cela s’explique en grande partie par l’ouverture, en 2009, de 50 M€ de cr�
 Pour opérer une centralisation « automatique » des résultats d’audits, le Service France Domaine de la DGFiP a développé un outil de collecte des données d’audits « OCAPI » début 2011. Il permet au Service France Domaine de mesurer plus précisément les efforts d’audits effectués par les administrations et de mieux connaître leur patrimoine. Les données saisies à ce jour dans l’outil OCAPI font apparaître un taux de réalisation des audits de à 48 % (source MEDDE). D'après le rapport de synthèse des audits réalisé par le ministère de l’écologie, il ressort que 8,7 millions de m² SUB ont été audités. L’écart avec les données recensés ici s’explique d’une part par l’absence de réponse de certains RBOP et d’autre part par la réalisation d’audits enregistrés dans « OCAPI » sur des immeubles autres que ceux soumis à loyer budgétaire.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 309 Entretien des bâtiments de l’État 271 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9655,7 +9391,6 @@ Pour opérer une centralisation « automatique » des résultats d’audits, le 
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Entretien des bâtiments de l’État Programme n° 309 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9682,7 +9417,6 @@ Pour opérer une centralisation « automatique » des résultats d’audits, le 
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 309 Entretien des bâtiments de l’État 273 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -9703,7 +9437,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Entretien des bâtiments de l’État Programme n° 309 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p274-t236 pages=274 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9738,7 +9471,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 309 Entretien des bâtiments de l’État 275 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -9779,7 +9511,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Entretien des bâtiments de l’État Programme n° 309 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p276-t137 pages=276 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -9798,7 +9529,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 277 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9851,7 +9581,6 @@ La ressource LFI du programme 309 (206 244 866 € en AE et 206 557 786 € en C
 - à la baisse compte tenu d’un transfert de crédits vers les programmes 333 « Moyens mutualisés des administrations déconcentrées » et 176 « Police nationale » en vue de la réalisation d’un contrat de performance énergétique en région Rhône-Alpes (495 160 €).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 En 2012, des crédits du programme 309 ont été mis en réserve au titre du « Fonds Etat exemplaire » pour un montant de 956 776 € en AE et en CP. En juillet 2012, un gel supplémentaire en gestion a été décidé pour un montant total de 1,5 Md€ dont 31 042 013 € sur le programme 309 en AE et en CP. Ils ont été annulés, par le décret d’avance du 30 novembre 2012. 2012
 
@@ -9918,7 +9647,6 @@ Le solde d’AE non utilisées (2 % non engagées et non affectées) correspond 
 Le graphique ci-dessous permet de visualiser le rythme d’engagement des AE. Il est meilleur en 2012 que lors des exercices précédents compte tenu de la levée d’un certain nombre d’éléments structurels ayant retardé le lancement des opérations de 2009 à 2011 (création du programme en 2009, dotation exceptionnelle accordée dans le cadre du plan de relance en 2009 et 2010, régionalisation tardive en 2010, bascule sous Chorus en 2011,…).
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 279 -->
 
 Engagement des AE / Ressource
 
@@ -9963,7 +9691,6 @@ Ainsi, le volume des restes à payer est globalement constant d’année en ann�
 Toutefois, compte tenu notamment d’une annulation de crédits en 2011 plus importante en CP qu’en AE, la ressource cumulée en AE dépasse, au 31/12/2012, de 116 M€ la ressource cumulée en CP. Ainsi la ressource de CP se rapprochant des besoins réels, le taux de consommation de l’enveloppe de CP 2012 progresse à 91 %
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Le graphique suivant présente la consommation en AE en distinguant l’exécution sur les BOP ministériels et celle sur les BOP régionaux.
 
@@ -10032,7 +9759,6 @@ M€
 Nota : ce graphique n’intègre pas les ajustements d’enveloppe en cours d’année (annulations, reports, modification des opérations fléchées par les préfets,…)
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 281 -->
 
 ##### Consommation par compte budgétaire (titres)
 
@@ -10099,7 +9825,6 @@ AE engagées AE affectées non engagées AE non utilisées % Engagées S’agiss
 [^20]: 20 000 000
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Utilisation de la ressource d'AE 2012 par BOP régional
 
@@ -10232,7 +9957,6 @@ La consommation s’analyse également sous l’angle de la destination des cré
 L’exécution par action permet de rendre compte des natures d’opérations hébergées sur le programme 309. Elle permet notamment de suivre la part des opérations de maintenance préventive et de contrôles réglementaires, sachant que le programme 309 a pour objectifs de favoriser ce type d’opérations porteuses d’économies à long terme pour les premières et garantes de la sécurité des biens et des personnes pour les secondes.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 283 -->
 
 Le graphique suivant synthétise la répartition par action de l’engagement des AE en 2012, en distinguant celle des BOP ministériels de celle des BOP régionaux :
 
@@ -10273,7 +9997,6 @@ La dépense en contrôles réglementaires est proportionnellement plus important
 Enfin, on observe, dans le graphique ci-dessous, une évolution globalement positive, de 2009 à 2012, de la réalisation des contrôles réglementaires et des opérations de maintenance préventive, en contrepartie d’une diminution de la réalisation des audits, qui ont été réalisés à ce jour, et d’un léger recul des opérations de travaux lourds.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### Engagement des AE par nature de dépense de 2009 à 2012
 
@@ -10325,7 +10048,6 @@ Chaque RBOP établit un plan pluriannuel d’entretien du propriétaire (PPEP). 
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 285 -->
 
 <!-- tableau id=p285-t139 pages=285 -->
 - **Titre** : Enfin, les dix opérations les plus importantes conduites en 2012 sont les suivantes :
@@ -10367,7 +10089,6 @@ totale
 Autre Soumis à loyer budgétaire Non soumis à loyer budgétaire Mis à disposition (non propriété de l'Etat) Information non disponible
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Programmation 2012 par nature de l'immeuble et par BOP régional
 
@@ -10480,7 +10201,6 @@ Enfin, le graphique suivant présente la comparaison, par ministère, entre :
 - le volume du parc soumis à loyer, périmètre cible du programme 309 – bâtons rouge.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 287 -->
 
 #### Répartition par ministère - 2012
 
@@ -10567,7 +10287,6 @@ DDI
 On constate que si le ministère de l’intérieur, le ministère de l’écologie et le ministère de l’éducation nationale ont bénéficié d’un volume de crédits proportionnellement plus important par rapport à leur parc soumis à loyer budgétaire, cela s’explique en partie par le « fléchage » d’opérations résiduel en 2012.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -10688,7 +10407,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^13]: 13 453 381
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 289 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -10745,7 +10463,6 @@ Ministère Régions FD
 [^5]: 5 000 000 €
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -10800,7 +10517,6 @@ Ministère Régions FD
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 291 -->
 
 <!-- tableau id=p291-t150 pages=291 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -10854,7 +10570,6 @@ Ministère Régions FD
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p292-t150 pages=292 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -10901,7 +10616,6 @@ Ministère Régions FD
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 309 Entretien des bâtiments de l’État 293 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -11184,7 +10898,6 @@ P309
 ### Schéma des déversements 1/3
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Entretien des bâtiments de l’État Programme n° 309 ANALYSE DES COÛTS PLR 2012 -->
 
 SERVICES DU PREMIER MINISTRE
 
@@ -11715,7 +11428,6 @@ P166 JUSTICE JUDICIAIRE
 #### Schéma des déversements 2/3
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 309 Entretien des bâtiments de l’État 295 -->
 
 OUTRE MER
 
@@ -11980,7 +11692,6 @@ P152 Gendarmerie nationale
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Entretien des bâtiments de l’État Programme n° 309 ANALYSE DES COÛTS PLR 2012 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -12013,7 +11724,6 @@ La répartition par ministère et par programme a été déterminée, dans le PA
 On constate que les montants constatés des flux de déversement se situent très majoritairement dans l’ordre de grandeur du pourcentage prévu lors du PAP 2012. Le graphique ci-dessous permet d’effectuer une comparaison, par ministère, entre les données du PAP et celles du RAP 2012.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 309 Entretien des bâtiments de l’État 297 -->
 
 90 000 000
 
@@ -12118,7 +11828,6 @@ Si globalement l’écart entre PAP et RAP est de −8 %, on constate des variat
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Entretien des bâtiments de l’État Programme n° 309 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p298-t113 pages=298 -->
 |  |  |  |
@@ -12164,7 +11873,6 @@ Si globalement l’écart entre PAP et RAP est de −8 %, on constate des variat
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 309 Entretien des bâtiments de l’État 299 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -12232,14 +11940,12 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Entretien des bâtiments de l’État Programme n° 309 ANALYSE DES COÛTS PLR 2012 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
 Les coûts directs du programme diminuent de 2,5 % environ entre 2011 et 2012. Toutefois, cette baisse résulte d’une évolution contrastée des dépenses avant prise en compte des opérations d’inventaire : +2,4 % pour les charges de fonctionnement hors personnel et -55 % pour les charges d’intervention. Ces dernières ne représentent toutefois qu’un montant de l’ordre de 4 millions d’euros en 2012 alors que les charges de fonctionnement hors personnel, soit 79 M€ en 2012, représentent 95 % des dépenses de l’exercice. S’agissant des opérations d’inventaire, il convient également de tenir compte d’une variation de +1,6 M€, soit +34 %, des charges à payer entre 2011 et 2012.
 
 <!-- p. 301 -->
-<!-- entete-page: PROGRAMME 148 -->
 
 # Fonction publique
 
@@ -12261,7 +11967,6 @@ Les coûts directs du programme diminuent de 2,5 % environ entre 2011 et 2012. T
 <!-- /sommaire -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Fonction publique Programme n° 148 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -12292,7 +11997,6 @@ Dans le sillage de ces grands chantiers, le pilotage de la politique d’ensembl
 - consolidation, dans le cadre notamment des orientations en matière de modernisation de l’action publique (MAP), du réseau des plates-formes régionales d’appui interministériel à la GRH, véritables leviers d’actions et de mise en œuvre sur le terrain des orientations fixées en la matière ;
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 148 Fonction publique 303 -->
 
 - poursuite de la recherche d’une plus grande homogénéité des règles et d’une plus importante convergence des modes de gestion, qu’il s’agisse des instruments de la politique salariale (mise en œuvre par les ministères du dispositif du nouvel espace statutaire concernant la catégorie B, extension aux catégories C de la création d’un échelon spécial, création d’un grade d’accès fonctionnel (Graf) pour les personnels de catégorie A) ou de la simplification de l’architecture statutaire (poursuite de la politique de fusion des corps) ;
 
@@ -12311,7 +12015,6 @@ Enfin, conformément à l’objectif d’amélioration des politiques sociales p
 L’ensemble de ces instruments constitue plus que jamais les leviers d’un accompagnement réussi de la réforme et de la modernisation de la gestion des ressources humaines.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Fonction publique Programme n° 148 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12338,7 +12041,6 @@ INDICATEUR 3.1 Pourcentage des restaurants inter administratifs dont l’environ
 #### INDICATEUR 3.3 Taux de pénétration des prestations CESU garde d’enfant
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 305 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12396,7 +12098,6 @@ A compter de 2011, la population cible de l’indicateur est élargie pour tenir
 L’assiette est évaluée à 24 000 agents de catégorie A et à 46 000 agents de catégorie B pour la filière administrative, à 42 000 agents pour la filière technique et à 5 000 agents pour la filière sociale.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### INDICATEUR 1.3 : Nombre de corps de fonctionnaires relevant de l’Etat ou des établissements publics administratifs concernés par des mesures de fusion ou de mise en extinction ou par un alignement sur des dispositions statutaires communes
 
@@ -12421,7 +12122,6 @@ Sources des données : Bureau des statuts particuliers et des filières métiers
 - Développement de la rémunération à la performance La rémunération à la performance, appliquée dans un premier temps aux personnels d’encadrement intermédiaire et supérieur de la filière administrative, a été étendue à l’ensemble des agents de catégorie A de la filière administrative Ainsi, au 31 décembre 2012, tous les corps des attachés d’administration bénéficient de la prime de fonctions et de résultats (PFR). Son également concernés les inspecteurs de l’action sanitaire et sociale, les inspecteurs de la jeunesse et des sports, les officiers de protection de l’Office français de protection des réfugiés et apatrides les emplois de secrétaire général d’académie, de directeur de l’académie de Paris, de directeur académique et directeur académique adjoint des services de l’éducation nationale et de directeur du service inter académique des examens et concours des académies de Créteil, Paris et Versailles. La part des agents de catégorie A de la filière administrative bénéficiant d’une procédure de rémunération à la performance n’atteint cependant pas 100 %.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 307 -->
 
 En ce qui concerne les agents de catégorie B, la PFR a été étendue en 2012 aux seuls secrétaires de protection de l’Office français des réfugiés et apatrides. Enfin, aucun déploiement n’a pu être réalisé sur les agents de catégorie C de la filière administrative, ni sur les filières techniques et sociale. Plus généralement, aucune nouvelle extension de la PFR n’est programmée depuis mai 2012, une sortie progressive du dispositif étant même envisagée, comme l’a annoncé la ministre de la fonction publique le 7 février 2013, lors de la réunion de bilan avec les organisations syndicales consacrée aux parcours professionnels, aux carrières et aux rémunérations. Le dispositif va donc sensiblement être modifié, l’indicateur 1-2 mesurant la progression de ce mode de rémunération sous cette forme n’étant plus pertinent.
 
@@ -12451,7 +12151,6 @@ En ce qui concerne l’ENA, la méthode d’élaboration de l’indicateur a év
 Sources des données : ENA/IRA.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### INDICATEUR 2.2 : Nombre de stagiaires ayant bénéficié d’une action de formation continue délivrée dans le cadre de l’offre ministérielle
 
@@ -12484,7 +12183,6 @@ Il en résulte une diminution de 9,72 % du nombre d’élèves en ETPT qui se tr
 La réalisation (plus de 31 000 stagiaires) dépasse la prévision 2012 actualisée dès le PAP 2013 (27 500 stagiaires) et s’explique, d’une part, par le plein développement des démarches de mutualisation dans le cadre de la modernisation de l’Etat mise en œuvre par les plates formes RH, avec l’offre réciproque et anticipée des stages (ORAS) et l’offre commune transverse (OCT) et, d’autre part, par le pilotage renforcé de la DGAFP. Ces éléments ont ainsi conduit à l’optimisation du remplissage des stages et à la multiplication des offres de places de formation proposées en interministériel.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 309 -->
 
 #### OBJECTIF n° 3 : Optimiser la réponse aux besoins des agents en matière d’action sociale
 
@@ -12545,7 +12243,6 @@ Sources des données : rapports annuels de gestion établis par les prestataires
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Commentaires techniques
 
@@ -12578,7 +12275,6 @@ La population cible a été réactualisée mi-2012 à l’occasion de la rédact
 La dynamique des prestations CESU – garde d’enfant reflète pleinement la performance de la politique conduite en matière d’action sociale interministérielle, qui consiste à concevoir et mettre en œuvre des prestations en adéquation avec les besoins des agents et leur permettant une meilleure articulation entre vie professionnelle et vie familiale.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 148 Fonction publique 311 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12617,7 +12313,6 @@ La dynamique des prestations CESU – garde d’enfant reflète pleinement la pe
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Fonction publique Programme n° 148 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -12648,7 +12343,6 @@ La dynamique des prestations CESU – garde d’enfant reflète pleinement la pe
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 148 Fonction publique 313 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -12665,7 +12359,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Fonction publique Programme n° 148 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p314-t236 pages=314 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -12704,7 +12397,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 148 Fonction publique 315 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -12751,7 +12443,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Fonction publique Programme n° 148 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p316-t137 pages=316 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -12770,7 +12461,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 317 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -12819,7 +12509,6 @@ Reports de crédits hors titre 2  pour 9 678 750 € en AE et 4 096 993 € en C
 Transferts de 4 331 000 € en AE et CP (décrets des 16 mars et 3 décembre 2012) en provenance du programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur », destinés à financer les prestations d’action sociale interministérielle dont les personnels des établissements d’enseignement supérieur passés à l’autonomie continuent à bénéficier.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -12861,7 +12550,6 @@ L’enveloppe de crédits de personnel correspond à la rémunération de dépen
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 319 -->
 
 <!-- tableau id=p319-t150 pages=319 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -12878,7 +12566,6 @@ L’enveloppe de crédits de personnel correspond à la rémunération de dépen
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -12999,7 +12686,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^4]: 4 360 259
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 321 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -13020,7 +12706,6 @@ AE sur la base de l'évaluation annuelle des bons de commandes) pour les marché
 - 0,2 M€ pour des opérations de formation. Les 4,4 M€ restant à couvrir après 2013 se rapportent aux opérations de réservations de crèches et de logement, respectivement pour 2,3 M€ et 2,1 M€.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -13059,7 +12744,6 @@ La réalisation a été à hauteur des crédits ouverts en LFI diminués des cr�
 La réalisation a été à hauteur des crédits ouverts en LFI diminués des crédits mis en réserve d’une part et augmentés d’un complément de subvention destiné à renforcer l’action des écoles en matière de formation continue.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 323 -->
 
 #### LES AUTRES DEPENSES DE FONCTIONNEMENT
 
@@ -13092,7 +12776,6 @@ Ces crédits ont permis de financer :
 - l’organisation de journées d'études et de séminaires dans le domaine de la gestion des ressources humaines et la participation à des colloques et salons pour 0,1 M€ en AE et CP (prévision LFI : 0,2 M€ en AE et CP). NB : 0,1 M€ en AE et CP ont été imputés à tort en dépenses de fonctionnement sur cette action. Ils relèvent de dépenses d’investissement sur l’action n°02 « Action sociale interministérielle » concernant la rénovation de restaurants inter-administratifs.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p324-t150 pages=324 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -13141,7 +12824,6 @@ Les allocations pour la diversité ont pour objet d’aider les candidats de con
 NB : la consommation au titre de ce dispositif inclut 0,2 M€ en AE et en CP, imputés à tort en crédits d’intervention sur l’action n° 02 « Action sociale interministérielle ».
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 325 -->
 
 <!-- tableau id=p325-t147 pages=325 -->
 - **Titre** : ACTION n° 02 : Action sociale interministérielle
@@ -13178,7 +12860,6 @@ La dépense globale est légèrement supérieure à la prévision LFI mais reste
 Les crédits consacrés au « CESU - garde d’enfant 0/3 ans » se sont élevés à 31,1 M€ en AE et 33,6 M€ en CP dont 1,9 M€ de dépenses au titre de charges à payer 2011, plus de 96 % environ correspondant à la valeur d’émission. Ils ont concernés un nombre d’ouvertures de droits de 104 500, comparable quasiment à celui de 2011 (103 500), pour une dépense en CP identique hors charges à payer.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Le dispositif « CESU - garde d’enfant 3/6 ans » a quant a lui généré une dépense de 25,9 M€ en AE et 24,7 M€ en CP (dont 95 % environ de valeur d’émission). L’exécution 2012 en CP est en léger retrait par rapport à 2011, pour un nombre total d’ouvertures de droits équivalent (84 600, contre 84 100 en 2011).
 
@@ -13205,7 +12886,6 @@ Prévue au PLF en dépenses de fonctionnement, la réalisation a été exécuté
 Prévision LFI 2012 : 5,2 M€ en AE et 7,4 M€ en CP Réalisé : 3,6 M€ en AE et 7,5 M€ en CP a) Aide à l’installation des personnels de l’État Prévision LFI 2012 : 5,2 M€ en AE et en CP Réalisé : 4,9 M€ en AE et en CP L’enveloppe consacrée à ce dispositif a permis d’accorder le bénéfice de la prestation à plus de 5 654 agents pour un montant moyen d’aide de 705€ par bénéficiaire. La dépense est conforme à la prévision LFI.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 327 -->
 
 #### b) Les réservations de logements sociaux Prévision LFI 2012 : 2,2 M€ en CP Réalisé : 0,1 M€ en AE et 2,6 M€ en CP
 
@@ -13238,7 +12918,6 @@ NB : 2 M€ en AE et 1,7 M€ en CP ont été imputés à tort en dépenses de f
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### RESTAURATION
 
@@ -13273,7 +12952,6 @@ Les crédits d’investissement correspondent au financement des travaux de remi
 Participation de l’État au financement de la Caisse nationale de solidarité pour l’autonomie (CNSA) Prévision LFI 2012 = Réalisé : 2,1 M€ en AE et en CP Le montant de la participation annuelle de l’État au financement de la caisse nationale de solidarité pour l’autonomie (CNSA) est revalorisé chaque année par arrêté du ministre chargé de la sécurité sociale, conformément à l’évolution prévisionnelle des prix à la consommation hors tabac, prévue dans le rapport économique et financier annexé à la loi de finances pour l’année considérée (article L. 14-10-4 du Code de l’action sociale et des familles). Le montant de la participation de l’État pour 2012 a été fixé à 2,1 M€ en AE et en CP.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 329 -->
 
 #### Aide au maintien à domicile Réalisé : 10 M€ en AE et en CP
 
@@ -13286,7 +12964,6 @@ Inscrite au PLF 2012 en dépenses de fonctionnement pour 10 M€, la dépense re
 L’ensemble des crédits destinés aux opérations de rénovation des restaurants inter-administratifs avait été prévu au PAP 2012 en crédits d’investissements. Cependant, ces dépenses relevant de la participation de l’État au financement des opérations de rénovation sous maîtrise d’ouvrage des collectivités territoriales ont pris la forme de transferts. Les participations ont été versées à des collectivités territoriales situées dans les régions Bretagne, Île-de-France, Basse Normandie et PACA.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Fonction publique Programme n° 148 OPÉRATEURS PLR 2012 -->
 
 ## OPÉRATEURS
 
@@ -13329,7 +13006,6 @@ La subvention pour charges de service public de l’ENA a représenté 34,04 M�
 (*) Source : plafond voté en LFI 2011 ou le cas échéant en LFR pour la prévision et RAP 2011 pour la réalisation Les 13 ETP inscrits en corrections techniques correspondent en réalité à de la vacance de postes.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2012 OPÉRATEURS Programme n° 148 Fonction publique 331 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -13362,7 +13038,6 @@ Conformément à la circulaire du 26 mars 2010 relative au pilotage stratégique
 Le montant de la subvention pour charges de service public versée au titre de 2012 s’établit à 34 M€, soit le montant prévu en LFI 2012, hors mise en réserve. Le montant de la subvention de l’État inscrit au budget prévisionnel 2012 du compte de résultat (34 348 k€) est celui notifié à l’opérateur, soit le montant prévu avant le vote définitif de la LFI et hors réserve ; ce montant intègre une diminution de la subvention destinée à l’opérateur intervenue par amendement au PLF 2012, d’un montant de 466 k€. La différence avec le montant figurant dans le tableau de financement de l’État (34 277 k€) correspond à l’effet d’un second amendement au PLF 2012, qui a fait l’objet d’une décision modificative du budget de l’opérateur en mars 2012. Pour la réalisation, l’écart entre les crédits inscrits au tableau de financement de l’Etat et les subventions de l’Etat du compte de résultat s’explique par le fait qu'une partie des subventions versées à l'opérateur sont traitées dans Chorus via des rétablissements de crédits qui viennent alors minorer le montant réellement exécuté.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Fonction publique Programme n° 148 OPÉRATEURS PLR 2012 -->
 
 #### COMPTE FINANCIER 2012 DE L’OPÉRATEUR
 
@@ -13401,7 +13076,6 @@ Le montant de la subvention pour charges de service public versée au titre de 2
 - d’une subvention supplémentaire d’autres ministères pour un montant de 75 K€. Les autres subventions proviennent de la Ville de Paris (94 %) et, pour le solde, de collectivités et organismes divers. Les ressources « propres » (en augmentation de 37 % par rapport à la prévision) sont constituées par le produit des actions menées par l’ENA au titre de la formation professionnelle continue, des actions européennes et internationales et par la valorisation du patrimoine matériel et immatériel de l’école. Par rapport au budget initial, qui prévoyait un déficit de 859 K€, un excédent de 197 K€ a été constaté ; il correspond notamment aux effets conjugués de la réduction des dépenses de personnel, d’une plus grande maîtrise des dépenses de fonctionnement et de l’augmentation des ressources propres de l’établissement.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2012 OPÉRATEURS Programme n° 148 Fonction publique 333 -->
 
 #### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -13445,7 +13119,6 @@ L’écart entre la ventilation des comptes financiers et la ventilation par des
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Fonction publique Programme n° 148 OPÉRATEURS PLR 2012 -->
 
 L’écart entre le plafond d’emplois et l’exécution provient de diverses causes :
 
@@ -13477,7 +13150,6 @@ Les IRA se sont enfin investis dans la mise en place du dispositif de contrôle 
 Le montant des crédits alloués aux instituts régionaux d’administration (IRA) au titre des subventions pour charges de service public s’élève à 39,4 M€ en réalisation 2012. L’écart au montant inscrit en LFI (39,2 M€) s’explique par un complément de subvention qui a pu être versé par redéploiement au programme afin de renforcer l’action de l’opérateur en terme de formation continue interministérielle. En exécution, l’écart de 1 514 K€ entre la subvention pour charges de service public figurant dans le tableau de financement de l’Etat (39 397 K€) et celle inscrite dans le compte financier (40 911 K€) provient de l’inscription en recettes 2012 de 1 388 K€ issus du financement par la Caisse des dépôts et consignations, de 726 K€ issus des ministères pour les attachés recrutés et formés pour leur compte par la voie des IRA et d’un complément de subvention pour charges de service public de 600 K€ notifié fin 2011.
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2012 OPÉRATEURS Programme n° 148 Fonction publique 335 -->
 
 Le montant de la subvention de l’État inscrit au budget prévisionnel 2012 du compte de résultat (41 335 k€) est celui notifié à l’opérateur avant un second amendement intervenu lors du vote de la  LFI, ramenant les crédits à 39 606 k€. A ces 39 606 k€ s’ajoutent par ailleurs 1 729 k€ inscrits en produits constatés d’avance sur 2011 et inscrits au budget 2012.
 
@@ -13516,7 +13188,6 @@ Le montant de la subvention de l’État inscrit au budget prévisionnel 2012 du
 (1) cf. commentaires ci-après Nota bene : les comptes financiers des établissements seront examinés lors des prochaines séances des conseils d’administration Les charges et recettes des cinq instituts régionaux d’administration (IRA) constatées sur l’exécution 2012 sont très proches des prévisions figurant aux budgets initiaux 2012. Le bénéfice résultant de l’exécution 2012 (576 K€) représente seulement 1,4 % des dépenses totales des établissements. Les charges de personnel (rémunération des élèves attachés en formation et des personnels permanents en particulier) constituent 86,14 % des dépenses totales, les seules charges de pensions civiles représentant à elles seules le quart des charges des instituts. Les dépenses de fonctionnement (y compris dotations aux amortissements) s’élèvent à 5 831 K€ et correspondent à 13,86 % des charges totales. Les subventions pour charges de service public allouées par l’Etat représentent 92,7 % des recettes des IRA. Elles incluent 1 388 K€ issus du financement par la Caisse des dépôts et consignations et 726 K€ issus des ministères pour les attachés recrutés et formés pour leur compte par la voie des IRA. Les « autres subventions » (57 K€) proviennent de l’Agence nationale pour la cohésion sociale et l’égalité des chances (Acsé) au titre des classes préparatoires intégrées (CPI).
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Fonction publique Programme n° 148 OPÉRATEURS PLR 2012 -->
 
 Le bénéfice constaté en exécution (576 K€) tient, d’une part, aux efforts de maîtrise des dépenses de fonctionnement et, d’autre part, à l’augmentation des ressources propres, principalement issues de l’activité de formation continue, en progression de 584 K€ par rapport à la prévision 2012. Le niveau des investissements réalisés est inférieur à la prévision 2012, une part des projets envisagés ayant été reporté sur l’exercice 2013.
 
@@ -13554,7 +13225,6 @@ Le poids de la rémunération des élèves-attachés en formation explique la pa
 - personnels : 119 ETP (conforme à la prévision) - élèves : 658 ETP (pour une prévision de 750 ETP) L’écart avec la prévision 2012 de 869 ETP et l’exécution définitive de 777 ETP, soit -92 ETP, s’explique par le nombre d’élèves effectivement recrutés et formés au sein des IRA au titre des promotions 2011-2012 et 2012-2013. En effet, la cible prévisionnelle concernant les ETP d’élèves a été fixée en LFI sur la base de 750 ETP d’élèves, soit le niveau moyen constaté des demandes de recrutements IRA présentées par les ministères employeurs lors des précédents exercices ; la prise en compte dans leur intégralité de ces demandes de recrutements est cependant subordonnée à des demandes et à des financements complémentaires de la part de ces employeurs (les crédits LFI dédiés aux IRA étant calibrés sur la base de 640 élèves), qui se sont avérés moins importants que prévus.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 148 Fonction publique 337 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -13611,7 +13281,6 @@ l’Etat
 l’Etat
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Fonction publique Programme n° 148 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p338-t194 pages=338 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -13656,7 +13325,6 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 148 Fonction publique 339 -->
 
 Modalités de déversement
 
@@ -13693,7 +13361,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Fonction publique Programme n° 148 ANALYSE DES COÛTS PLR 2012 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 

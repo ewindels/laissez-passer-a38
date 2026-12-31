@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # PROJET DE LOI DE FINANCES POUR 2022
 
@@ -154,7 +153,6 @@ errata: []
 # Exposé général des motifs
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 #### Orientations générales et équilibre budgétaire du projet de loi de finances pour 2022
 
@@ -179,7 +177,6 @@ La mise en œuvre du plan France Relance a été très rapide : d’ores et dé
 Ce déploiement à un rythme très soutenu se poursuivra en 2022 : le projet de loi de finances pour 2022 prévoit ainsi l’ouverture, sur la mission « Plan de relance », de 12,9 M€ de crédits de paiement destinés à couvrir une part des engagements déjà réalisés en 2021. Il prévoit également, sur cette même mission, l’ouverture de 1,2 Md€ d’autorisations d’engagement supplémentaires, destinées à intensifier l’action du plan en matière d’emploi et de formation professionnelle, d’infrastructures de transports, de dépenses d’investissement et de modernisation ou encore de recherche. Ces ouvertures d’autorisations d’engagement additionnelles sur le budget général sont compensées, au sein de l’enveloppe de 100 Md€ de France Relance, par une révision à la baisse du besoin prévisionnel au titre du dispositif de garantie de l’État apportée aux prêts participatifs, ainsi que par une moindre mobilisation des dispositifs de prêt du Plan climat mis en œuvre par Bpifrance dans un contexte d’une meilleure tenue de la trésorerie et des fonds propres des entreprises, et de prolongation des prêts garantis par l’État (PGE). Par ces opérations, l’enveloppe de 100 Md€ de France relance est tenue, et elle fait l’objet de redéploiements en son sein pour s’ajuster en temps réel aux besoins.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 9 -->
 
 Par ailleurs, la rapidité de déploiement de France Relance permettra de respecter le calendrier de mise en œuvre associé au plan national de relance et de résilience (PNRR), approuvé au niveau européen le 13 juillet dernier. À ce titre, un premier versement à la France a d’ores et déjà été effectué au titre du préfinancement de son plan par le biais de la facilité pour la reprise et la résilience, à hauteur de 5,1 Md€ (sur près de 40 Md€ attendus par la France). L’effectivité du déploiement du plan France Relance, de la mise en œuvre des réformes présentées dans le cadre du PNRR et de l’atteinte des cibles et jalons sur lesquels la France s’est engagée sera primordiale pour l’obtention des prochaines tranches de financement, dont 7,4 Md€ sont attendus en 2022.
 
@@ -200,7 +197,6 @@ Après le niveau inédit de 9,1 % du PIB en 2020, le déficit public se réduir
 En 2022, à la faveur de la poursuite du rebond de l’économie et de l’extinction des mesures de soutien, le déficit public serait quasiment réduit de moitié. Il atteindrait 4,8 % du PIB en 2022.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 ###### b. Une évolution de la dépense publique hors crédits d’impôt qui se normalise
 
@@ -209,7 +205,6 @@ Après avoir atteint 60,8 % du PIB en 2020, la dépense publique baisserait tr�
 La dépense publique hors crédits d’impôt augmenterait en effet de +3,4 % en volume en 2021, principalement du fait du maintien des mesures de soutien d’urgence, de la montée en charge du plan de relance et de la forte reprise de l’investissement local. En 2022, la dépense publique diminuerait de -3,5 % en volume sous l’effet de l’extinction progressive des mesures d’urgence ; cette baisse significative serait partiellement compensée par les mesures de rémunération liées au Ségur de la santé et aux autres mesures de revalorisation du pouvoir d’achat (enseignants, catégories C de la fonction publique). Hors mesures d’urgence et de relance, le taux de croissance de la dépense publique en volume atteindrait +2,1 % en 2021 après +1,2 % en 2020, et il ralentirait à +0,8 % en 2022.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 11 -->
 
 ###### c. Un ratio de dette publique en baisse et en amélioration par rapport aux prévisions du programme de stabilité
 
@@ -220,7 +215,6 @@ En 2022, le ratio d’endettement baisserait de plus d’un point et demi pour a
 La trajectoire du ratio de dette serait plus favorable que celle anticipée au moment du Programme de Stabilité 2021-2027, en raison d’une reprise économique plus vigoureuse que prévu et d’un solde public moins dégradé qu’attendu pendant les années de crise.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 ###### 3. Les dépenses et recettes budgétaires de l’État traduisent ces orientations
 
@@ -241,7 +235,6 @@ Ainsi, les principaux facteurs d’amélioration du solde résident dans la quas
 Après une forte hausse en 2021 (+4,5 Md€), les prélèvements sur recettes entameraient également un léger recul en 2022 (-0,5 Md€).
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 13 -->
 
 Par ailleurs, le solde des comptes spéciaux s’améliorerait de +3,8 Md€, contrecoup de la consommation des reports 2020 ainsi que des mesures prises en 2021 au service du financement des prises de participation de l’État ou de l’octroi d’avances à des organismes publics autant que privés fragilisés par la crise. Ce solde s’établirait à 0,3  Md€, signe là aussi d’une normalisation progressive.
 
@@ -260,7 +253,6 @@ L’évolution des dépenses de l’État du projet de loi de finances 2022 (PLF
 Les dépenses pilotables de l’État s’élèvent ainsi en PLF pour 2022 à 302,1 Md€ en format constant 2021, soit une hausse par rapport à la LFI pour 2021 de +11,8 Md€ avec les appels en garantie et de +10,9 Md€ hors appels en garanties. Ces moyens supplémentaires visent à financer les priorités du Gouvernement depuis le début du quinquennat, en matière de réarmement de l’État régalien, d’éducation, de recherche, de transition écologique et de solidarité. Les crédits liés aux appels en garantie portés par le programme 114 augmentent de 0,8  Md€ par rapport à la LFI pour 2021, en lien avec les dispositifs de garanties déployés face à la crise, notamment les prêts garantis par l’État (2,7 Md€ prévus en 2022) et le Fonds pan-européen de garantie (0,5 Md€ prévus en 2022).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 L’objectif de dépenses totales de l’État (ODETE), pour sa part, est prévu en 2022 à un niveau de 494,8  Md€ (format constant), soit une baisse de -0,3 Md€ par rapport à la LFI pour 2021 et de -19,6 Md€ par rapport à la première loi de finances rectificative pour 2021 (LFR1 2021). Cette évolution reflète une normalisation progressive du niveau de dépenses de l’État, après le pic connu en 2020 et 2021, sous le double effet des missions « Plan d’urgence face à la crise sanitaire » créée en 2020 et « Plan de relance » créée en 2021.
 
@@ -285,7 +277,6 @@ Les recettes fiscales nettes sont, par rapport à la prévision de la LFR 1, ré
 - Une hausse des recettes des impositions du patrimoine avec des droits de donations et de successions supérieurs de +1,1 Md€ à la LFR 1, au regard du dynamisme des prix immobiliers et des donations élevées observées au premier semestre 2021 ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 15 -->
 
 - Une hausse des recettes du prélèvement de solidarité de +0,9 Md€ en raison notamment des remontées comptables très dynamiques sur les dividendes et les plus-values immobilières.
 
@@ -308,7 +299,6 @@ Par rapport à la LFR 1, l’écart s’explique principalement par le moindre v
 En 2022, les recettes non fiscales s’établiraient à 18,9 Md€, soit une baisse de -3,3 Md€ par rapport à 2021. Le financement par l’Union européenne du plan de relance est estimée sur l’année 2022 à 7,4  Md€, soit une hausse de +2,3 Md€ par rapport à 2021. Les recettes non fiscales sont cependant révisées à la baisse, en lien avec de moindres dividendes en particulier ceux versés par la Banque de France, ainsi que des primes des prêts garantis de l’État.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 ###### d. Le solde des comptes spéciaux
 
@@ -327,7 +317,6 @@ En 2022, le solde des comptes spéciaux s’établirait à +0,3 Md€, soit une
 Sur l’ensemble du quinquennat, les mesures proposées par le Gouvernement et adoptées par le Parlement conduisent à une baisse inédite des prélèvements obligatoires des Français, qui atteindra plus de 50 Md€ en 2022. Elle est répartie de manière égale entre les ménages et les entreprises.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 17 -->
 
 Depuis 2017 et à horizon 2022, les principales mesures fiscales nouvelles concernant les ménages impliquent une réduction des prélèvements obligatoires de 26 Md€ sur le quinquennat. Les ménages ont notamment bénéficié de la suppression de la taxe d’habitation sur les résidences principales pour un montant de 15,7 Md€ (18,5 Md€ d’ici 2023, lorsque la suppression sera complète), de l’allègement du bas de barème de l’impôt sur le revenu (-5,4 Md€), et de la défiscalisation et de l’exonération de cotisations sociales des heures supplémentaires (-3,6 Md€). Enfin, le transfert des cotisations salariales vers la CSG représente pour l’ensemble des ménages une baisse de -1,2  Md€ de prélèvements obligatoires (y compris annulation de la hausse de la CSG initialement prévue pour les retraités modestes) : pour les seuls salariés du privé, cette mesure, qui avait pour objectif de répartir plus équitablement le financement de la protection sociale, représente un gain de pouvoir d’achats de 7 Md€. Ces mesures de pouvoir d’achat, combinées à la revalorisation de certaines prestations sociales liées à l’activité, comme la prime d’activité, ont permis une hausse sans précédent du pouvoir d’achat des actifs. En particulier, au niveau du SMIC, un travailleur célibataire gagne avec ces mesures 170 euros de plus par mois qu’avant 2017, soit l’équivalent de 1,7 mois de plus de salaire sur un an.
 
@@ -346,7 +335,6 @@ En 2022, le taux de prélèvements obligatoires s’établirait ainsi au niveau 
 Le Gouvernement poursuit également sa politique de soutien aux travailleurs indépendants. Le PLF 2022 comprend ainsi les mesures fiscales du plan en faveur des travailleurs indépendants. Les délais d’option et de renonciation pour le régime réel d’imposition des entreprises individuelles sont allongés, pour mieux accompagner l’évolution de leur activité. La transmission d’entreprises est facilitée grâce à l’aménagement de diverses mesures d’exonération des plus-values de cession d’entreprises ou de titres de sociétés détenus par les chefs d’entreprise. Pour réduire le coût de la reprise d’entreprises et encourager le maintien de l’activité, les entreprises seront autorisées à déduire de leur résultat imposable les amortissements comptables des fonds commerciaux acquis en 2022 et 2023. Enfin, pour faciliter l’accès à la formation, le montant du crédit d’impôt en faveur de la formation des chefs d’entreprise sera doublé pour les microentreprises.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 ###### 2. Le financement des priorités du Gouvernement
 
@@ -367,7 +355,6 @@ Le Gouvernement continue son engagement en faveur de l’éducation. En 2022, la
 Le réinvestissement dans l’enseignement supérieur et la recherche sera poursuivi, dans le respect de la loi de programmation de la recherche pour les années 2021 à 2030 (LPR) de décembre 2020. Elle implique une augmentation progressive du budget dédié à la recherche, avec une hausse de 0,5 Md€ en 2022 après une première marche de 0,4 Md€ en 2021, pour un investissement cumulé de 25 Md€ entre 2021 et 2030. Pour l’enseignement supérieur, l’amélioration de la réussite étudiante sur le quinquennat passe notamment par la réforme des études de santé et la hausse de la démographie étudiante, via des créations de places dans les filières en tension et un meilleur ciblage des moyens alloués aux établissements. Comme prévues par le protocole parcours professionnels, carrières et rémunérations (PPCR) et la LPR, des revalorisations salariales sont prévues au bénéfice des personnels des établissements du supérieur. Par ailleurs, le Gouvernement conduit une politique ambitieuse de soutien à l’innovation, via, outre la LPR, le déploiement des programmes d’investissement d’avenir.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 19 -->
 
 Les étudiants bénéficieront également de la nouvelle revalorisation des bourses sur critères sociaux (BCS) à la rentrée 2021, dont le coût atteindra 2,4 Md€ en 2022 (+ 15 % sur le quinquennat). Plusieurs dispositifs mis en œuvre pendant la crise sanitaire sont également prolongés à la rentrée 2021, notamment le maintien du ticket de restaurant universitaire à 1 € pour les boursiers, les emplois d’assistants sociaux et de référents cités universitaires et la lutte contre la précarité menstruelle.
 
@@ -386,7 +373,6 @@ Le Gouvernement a affirmé sa volonté de faire de la lutte contre l’érosion 
 Dans le secteur des transports, le quinquennat a également été marqué par d’importantes réformes. La loi pour un nouveau pacte ferroviaire de juin 2018 a permis l’ouverture à la concurrence de ce secteur, une révision de la gouvernance de la SNCF et la reprise de sa dette par l’État (à hauteur de 10 Md€ dans ce projet de loi de finances, après la reprise de 25 Md€ en 2020).  La loi d’orientation des mobilités votée en 2019 fixe une programmation des investissements ambitieuse, sincère et soutenable. Elle prévoit une hausse substantielle des moyens consacrés par l’État à la régénération des réseaux, au soutien à certains opérateurs ou à la réalisation de projets d’infrastructures  : 13,87 Md€ sur la période 2019-2023, soit une augmentation de 40 % par rapport aux 9,8 Md€ exécutés sur 2014-2018. A cette trajectoire s’ajoutent le Canal Seine-Nord Europe et les investissements portés par la société du Grand Paris. Enfin l’État a concrétisé son engagement en faveur des mobilités vertes à travers le soutien aux autorités organisatrices de mobilité dans le cadre de la crise sanitaire et le plan de relance (plus de 7 Md€).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 ###### d. Mettre en œuvre activement le plan de relance
 
@@ -411,7 +397,6 @@ Le PLF pour 2022 prolonge la mobilisation massive de l’État en faveur des ter
 Le PLF 2022 poursuit par ailleurs le soutien exceptionnel du Gouvernement à l’investissement local . Les collectivités territoriales bénéficient ainsi de 276 M€ de CP supplémentaires en 2022 pour couvrir les engagements pris au titre de la dotation de soutien à l’investissement local (DSIL) exceptionnelle. En parallèle, environ 500 M€ de dotations exceptionnelles de soutien à l’investissement local (300 M€ au titre de la DSIL et 100 M€ pour la dotation rénovation thermique et la dotation régionale d’investissement) devraient être décaissés en 2022 au titre du plan de relance. Le PLF 2022 prévoit également un nouvel abondement exceptionnel de la DSIL à hauteur de 350  M€ d’AE qui pourront être contractualisés dans les contrats de relance et de transition écologique, suite à l’annonce par le Président de la République d’une mobilisation des reliquats des fonds européens.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 21 -->
 
 Les réformes fiscales ambitieuses entreprises pendant le quinquennat ont toutes été compensées entièrement aux collectivités via des recettes pérennes et dynamiques. La suppression de la taxe d’habitation (TH) entre 2020 et 2023 redonnera à terme 23 Md€ de pouvoir d’achat aux contribuables locaux. Cette réforme fiscale a été compensée entièrement aux collectivités via des recettes pérennes et dynamiques : les communes perçoivent désormais la part départementale de la taxe foncière sur les propriétés bâties (TFPB). Une part de TVA transférée aux départements et aux établissements publics de coopération intercommunale (EPCI) compense à l’euro près et de façon dynamique la perte respective de la TFPB pour les départements et de la TH pour les EPCI.
 
@@ -434,7 +419,6 @@ Le début du quinquennat a été mise en œuvre une réforme structurelle des co
 Avec la crise, afin de soutenir à court terme l’emploi des jeunes arrivant sur le marché du travail dans un contexte économique exceptionnel et dégradé, le gouvernement a remobilisé les contrats aidés en faveur des jeunes, avec notamment 80 000 PEC et 50 000 contrats aidés dans le secteur marchand en 2021, tout en maintenant les volets formation et accompagnement des contrats aidés issus de la réforme, afin de favoriser une insertion durable dans l’emploi.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 La LFI pour 2021 a par ailleurs engagé la révision de certains contrats d'achat d'électricité photovoltaïque signés avant le moratoire de 2010. Le tarif d’achat de l’électricité produite par les installations d’une puissance crête de plus de 250 kilowatts utilisant l’énergie radiative du soleil est réduit pour les contrats conclus en application des arrêtés du 10 juillet 2006, du 12 janvier 2010 et du 31 août 2010 à un niveau et à compter d’une date fixés de telle sorte que la rémunération totale des capitaux immobilisés n’excède pas une rémunération raisonnable des capitaux, en tenant compte des risques inhérents à son exploitation.
 
@@ -463,7 +447,6 @@ Les dépenses de personnel du budget général de l’État s’élèvent à 137
 - L’impact des mesures catégorielles en 2022 (0,8 Md€), incluant notamment la poursuite de la revalorisation des personnels de l’Éducation nationale ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 23 -->
 
 - Le solde du glissement vieillesse-technicité (GVT), correspondant à l’effet mécanique des progressions de carrière sur la masse salariale (+0,5 Md€). L’impact du GVT ne progresse que très faiblement (+0,05 Md€) par rapport à la LFI 2021 (+0,45 Md€).
 
@@ -492,7 +475,6 @@ Enfin, le rôle du Haut conseil des finances publiques (HCFP) est renforcé : il
 La proposition de loi organique relative aux lois de financement de la sécurité sociale vise pour sa part à renforcer le pilotage unifié des finances publiques et à clarifier le rôle de chaque texte en rapprochant le cycle de discussion des lois de financement de la sécurité sociale et des lois de finances, par le biais de l’alignement de la date de dépôt du PLFSS sur celle du PLF, de la création d’une loi d’approbation des comptes de la sécurité sociale et de la création d’un monopole des LFSS sur les mesures pérennes d’exonération, de réduction ou d’abattement d’assiette des cotisations ou contributions sociales. La proposition de loi crée également un compteur retraçant les écarts des dépenses des régimes obligatoires de base à  la chronique contenue dans la loi de programmation des finances publiques sur la période, sur le modèle du dispositif introduit dans le rapport économique, social et financier.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 Les propositions de loi ont été discutées et adoptées en première lecture à l’Assemblée nationale à la fin du mois de juillet. Il est prévu un examen en première lecture au Sénat à la fin du mois de septembre.
 
@@ -523,7 +505,6 @@ En 2022, les paramètres retenus en 2021 seront reconduits avec un taux de mise 
 Cela permettra de constituer, dès le début de la gestion 2022, une réserve de précaution d’environ 5,4 Md€ sur le budget général en crédits de paiement dont 4,7 Md€ portant sur les crédits hors titre 2 et 0,7 Md€ portant sur les dépenses de personnel, permettant de faire face aux imprévus de gestion.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 25 -->
 
 Par ailleurs, les modalités ayant présidé à l’examen de la loi de règlement depuis 2018, avec l’organisation d’un temps d’évaluation des politiques publiques et de débat sur la situation des finances publiques, seront reconduites et pérennisées en 2022 : conformément à l’engagement du Gouvernement, le dépôt du projet de loi de règlement sera une nouvelle fois avancé pour répondre pleinement aux besoins du Parlement. Ce projet de loi sera déposé en avril 2022 pour permettre au Parlement un temps d’évaluation approfondie, avant le débat d’orientation des finances publiques.
 
@@ -548,7 +529,6 @@ Le PLF 2022 s’accompagne, dans la continuité du PLF 21, d’une cotation int�
 Les observations de la représentation nationale et de la société civile à la suite de la publication du premier budget vert ont été prises en compte pour préparer l’édition 2022, qui intègre notamment l’approfondissement de la cotation de certaines dépenses, la différenciation clarifiée entre dépenses effectivement neutres et dépenses non cotées, ou encore l’ajout d’un volet performance regroupant une sélection d’indicateurs de performance rattachés à des dépenses ayant un impact environnemental.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 ##### Annexe : Application de la charte de budgétisation de la loi de programmation des finances publiques pour 2018-2022 au projet de loi de finances pour 2022
 
@@ -567,7 +547,6 @@ Une mesure de périmètre de -192 M€ vient diminuer les crédits du programme
 Une mesure de périmètre de -1,8 M€ est enregistrée sur le programme 157 « Handicap et dépendance » de la mission « Solidarité, insertion et égalité des chances », au titre du transfert vers la branche Autonomie (CNSA) des crédits destinés au financement de la « plateforme 360 » d’orientation téléphonique permettant de diriger les personnes handicapées isolées ou sans solutions vers des communautés d’acteurs territoriaux spécialisés, dans une logique de mise en cohérence de la politique publique sur ce dispositif déjà confié en gestion à la CNSA dès 2021  ; ce transfert de dépense s’accompagne d’un transfert d’autant de ressources via la fraction de TVA.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 27 -->
 
 Une mesure de périmètre de +0,7 M€ est prévue sur le programme 148 « Fonction publique » de la mission « Transformation et fonction publiques », l’État finançant le déploiement du forum pour la publication des postes vacants « Place de l'emploi public » dans la fonction publique hospitalière, tout en recevant une ressource supplémentaire depuis la Sécu via un transfert de taxe sur la valeur ajoutée (TVA).
 
@@ -594,7 +573,6 @@ Une mesure de périmètre de -4,3 M€ sur le prélèvement sur recettes au pro
 Une mesure de périmètre de -27 M€ sur le fonds de mobilisation départementale pour l'insertion (FMDI) inclus dans les prélèvements sur recettes pour les collectivités territoriales (PSR-CT) est enregistrée, dans le cadre du schéma de compensation de la recentralisation des dépenses pour le revenu de solidarité active (RSA) en Seine-Saint-Denis sur le programme 304 « Inclusion sociale et protection des personnes » de la mission « Solidarité, insertion et égalité des chances ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 <!-- tableau id=p028-t136 pages=28-30 -->
 - **Titre** : Typologie des changements de périmètre depuis 2018
@@ -621,10 +599,8 @@ Une mesure de périmètre de -27 M€ sur le fonds de mobilisation département
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 31 -->
 
 <!-- tableau id=p031-t169 pages=31 -->
 - **Titre** : Évaluation des Recettes du budget général
@@ -662,7 +638,6 @@ Une mesure de périmètre de -27 M€ sur le fonds de mobilisation département
 # Articles du projet de loi et exposé des motifs par article
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### PROJET DE LOI
 
@@ -679,7 +654,6 @@ Décrète :
 Le présent projet de loi, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l’économie, des finances et de la relance et par le ministre délégué auprès du ministre de l’économie, des finances et de la relance, chargé des comptes publics, qui sont chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 35 -->
 
 ###### Article liminaire : Prévisions de solde structurel et de solde effectif de l’ensemble des administrations publiques de l’année 2022, prévisions d’exécution 2021 et exécution 2020
 
@@ -716,7 +690,6 @@ Pour 2022, l’amélioration du solde s’établit à 0,5 pt de PIB depuis le Pr
 - L’amélioration des perspectives d’activité sur la base d’une croissance de +4 % après +6 % (contre +4 % après +5 % alors), ainsi qu’un environnement de prix plus dynamique et la réévaluation à la hausse du PIB 2020 intervenue fin mai conduisent à une amélioration du solde de 1,2 pt de PIB. S’agissant des dépenses, des perspectives d’inflation 2021 et 2022 en nette hausse depuis le PSTAB conduisent à des dépenses de prestations et à une charge de la dette plus élevée pour un effet solde de -0,1 pt de PIB.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 - Le reste de la révision tient pour l’essentiel aux mesures nouvelles intégrées depuis le PSTAB pour -0,6 pt de PIB sur le solde, dont la moitié au titre de l’Ondam – volets Ségur et Ondam de crise inclus – le reste résultant de l’ajustement à la hausse du rythme d’exécution de la relance ainsi que des mesures sur les dépenses des ministères (renforcement des moyens régaliens des ministères de l’intérieur et de la justice, hébergement d’urgence, ministère de l’éducation nationale, etc.).
 
@@ -736,7 +709,6 @@ S'il est probable que la crise aura un impact sur la croissance potentielle, la 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 37 -->
 
 ## PREMIÈRE PARTIE : CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 
@@ -763,7 +735,6 @@ S'il est probable que la crise aura un impact sur la croissance potentielle, la 
 Cet article autorise la perception des impôts et produits existants pendant l’année 2022 et fixe les conditions de l’entrée en vigueur des dispositions de la présente loi qui ne comportent pas de date d’entrée en vigueur particulière.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 #### B – Mesures fiscales
 
@@ -831,7 +802,6 @@ Cet article autorise la perception des impôts et produits existants pendant l�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 39 -->
 
 (19) » ;
 
@@ -867,7 +837,6 @@ Cet article autorise la perception des impôts et produits existants pendant l�
 (22) » ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (23) 3° Le tableau du second alinéa du c est ainsi rédigé :
 
@@ -911,7 +880,6 @@ Le présent article prévoit également, pour les revenus perçus ou réalisés 
 Ces dispositions permettront de neutraliser les effets de l’inflation sur le niveau d’imposition des ménages.
 
 <!-- p. 41 -->
-<!-- entete-page: Article 3 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 41 -->
 
 ###### Sécurisation du champ des prestations de services éligibles au crédit d'impôt en faveur des services à la personne
 
@@ -944,7 +912,6 @@ Le présent article rétablit par conséquent, dès l’imposition des revenus d
 À titre d’exemples, l'accompagnement des enfants sur le parcours entre l’école et le domicile ou sur le lieu d’une activité périscolaire continuera d’être éligible au crédit d’impôt, dès lors qu’il est lié à la garde d'enfant à domicile  ; il en ira de même des livraisons de repas ou de courses au domicile d’une personne âgée, handicapée ou atteinte de pathologies chroniques dès lors qu’elles sont comprises dans un ensemble de services souscrit par le contribuable incluant des activités effectuées à sa résidence, comme l’entretien de la maison ou l’assistance dans les actes de la vie quotidienne.
 
 <!-- p. 43 -->
-<!-- entete-page: Article 4 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 43 -->
 
 ###### Allongement des délais d'option pour les régimes d'imposition à l'impôt sur le revenu des entrepreneurs individuels
 
@@ -977,14 +944,12 @@ Afin de simplifier et de mieux accompagner l’évolution de l’activité des e
 En l’état actuel du droit, le délai d’option pour un régime réel dont disposent les contribuables relevant de la catégorie des bénéfices industriels et commerciaux (BIC) et les délais de renonciation à l’option pour un régime réel pour les contribuables relevant des catégories des BIC, bénéfices non commerciaux (BNC) ou bénéfices agricoles (BA) coïncident. Cette option ou ces renonciations doivent être formulées avant le 1er février de l’année au titre de laquelle elles sont exercées, ce qui ne permet pas toujours aux entrepreneurs concernés d’être pleinement informés des résultats de l’année précédente à la date à laquelle ils doivent opter.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 Le présent article propose donc d’allonger le délai d’option pour le régime ou de renonciation à cette option. Les contribuables pourront donc opter ou renoncer à cette option dans le délai de dépôt de la déclaration afférente à la période d’imposition précédant celle au titre de laquelle l’option ou la renonciation s’applique. Ainsi, les délais actuels seront allongés de plusieurs mois afin que les contribuables puissent effectuer le choix entre les différents régimes en étant pleinement informés des résultats de l’exercice précédent. Conformément aux annonces faites par le Président de la République le 16 septembre 2021, cette mesure constitue l’un des volets du plan en faveur des travailleurs indépendants.
 
 Les dispositions du présent article s’appliqueront aux options ou renonciations formulées à compter du 1er janvier 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: Article 5 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 45 -->
 
 ###### Aménagement des dispositifs d'exonération des plus-values de cession d'entreprises ou de cession de titres détenus par les chefs d'entreprise et renforcement du crédit d'impôt pour la formation des chefs d'entreprise
 
@@ -1027,7 +992,6 @@ Les dispositions du présent article s’appliqueront aux options ou renonciatio
 (19) C. – A l’article 244 quater M :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (20) 1° Après le I, il est inséré un I bis ainsi rédigé :
 
@@ -1060,7 +1024,6 @@ Le présent article constitue l’un des volets du plan en faveur des travailleu
 Le bénéfice de l’exonération est exclu lorsque la cession d’un fonds de commerce donné en location -gérance au moment de la cession est effectuée au profit d’un tiers. Or la fragilité de la situation financière du locataire -gérant peut empêcher la reprise de l’entreprise dans des conditions favorables et conduire le cédant à différer la cession ou à y renoncer. Ces situations, plus fréquentes dans le contexte actuel lié aux conséquences de la pandémie de Covid -19, nuisent à la reprise et donc à la poursuite de l’activité des entreprises concernées.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 47 -->
 
 Par conséquent, le présent article propose d’élargir les conditions d’application des deux dispositifs en autorisant la cession d’une activité mise en location-gérance à toute autre personne que le locataire-gérant, dans le cas où ce dernier ne reprendrait pas l’activité, sous réserve que la transmission du fonds soit assortie de la cession de l’intégralité des éléments concourant à l’exploitation de l’activité qui a fait l’objet du contrat de location-gérance.
 
@@ -1081,7 +1044,6 @@ Le bénéfice de ce dispositif est également subordonné au départ à la retra
 - Enfin, pour faciliter l’accès des travailleurs indépendants à la formation, le présent article propose de doubler le montant du crédit d’impôt en faveur de la formation des dirigeants prévu à l’article 244 quater M du CGI pour les entreprises de moins de dix salariés. Cette mesure permettra de faciliter l’accès des dirigeants de petites entreprises à l’offre de formation professionnelle.
 
 <!-- p. 48 -->
-<!-- entete-page: Article 6 : 48 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Faculté temporaire d'amortissement fiscal des fonds commerciaux
 
@@ -1110,7 +1072,6 @@ Ce dispositif temporaire permettra, dans le contexte de sortie de la crise liée
 Le présent article tire par ailleurs les conséquences de l’ouverture temporaire de la possibilité de déduire fiscalement les amortissements comptables de certains fonds commerciaux sur les modalités de comptabilisation des dotations aux provisions pour dépréciation constatées au titre de ces mêmes fonds. La mesure prévoit ainsi les conditions dans lesquelles s’articulent les provisions pour dépréciation et les amortissements constatés au titre d’un même fonds commercial, de façon à éviter au plan fiscal une double déduction.
 
 <!-- p. 49 -->
-<!-- entete-page: Article 7 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 49 -->
 
 ###### Mise en conformité avec le droit européen des retenues à la source applicables aux sociétés non résidentes
 
@@ -1145,7 +1106,6 @@ Le présent article tire par ailleurs les conséquences de l’ouverture tempora
 (15) II. – Au D du I de l’article 84 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, après les mots : « dernier alinéa », sont insérés les mots : « du 1° ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (16) III. – Le I s’applique aux retenues à la source dont le fait générateur intervient à compter du 1er janvier 2022.
 
@@ -1166,7 +1126,6 @@ Par ailleurs, le présent article aménage les modalités de mise en œuvre du d
 Enfin, le présent article apporte une précision d’ordre rédactionnel en précisant le taux applicable en matière de  RAS prévu par l’article 187 du CGI, à compter du 1er janvier 2022. Ce taux sera aligné sur le taux normal de l’impôt sur les sociétés, soit 25 %.
 
 <!-- p. 51 -->
-<!-- entete-page: Article 8 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 51 -->
 
 Aménagement du dispositif de déduction exceptionnelle en faveur des équipements permettant aux navires et bateaux de transport de passagers ou de marchandises d'utiliser des énergies permettant de réduire les émissions de gaz à effet de serre ou la pollution atmosphérique
 
@@ -1203,7 +1162,6 @@ Aménagement du dispositif de déduction exceptionnelle en faveur des équipemen
 (16) a) A la première phrase, les mots : « mentionnés au 2° du même I » sont remplacés par les mots : « mentionnés au premier alinéa du 2° du même I » ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (17) b) Après la première phrase, il est inséré une phrase ainsi rédigée :
 
@@ -1232,7 +1190,6 @@ En outre, le présent article clarifie les modalités d’application du disposi
 Enfin, le présent article procède à diverses corrections d’ordre rédactionnel afin de clarifier et de simplifier les modalités d’application du dispositif, notamment pour les entreprises du transport fluvial.
 
 <!-- p. 53 -->
-<!-- entete-page: Article 9 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 53 -->
 
 ###### Simplification et mise en conformité avec le droit de l'Union européenne des règles de la TVA
 
@@ -1283,7 +1240,6 @@ Enfin, le présent article procède à diverses corrections d’ordre rédaction
 (23) « e) Les organismes créés par l’Union européenne auxquels s’applique le protocole n° 7 annexé au traité sur le fonctionnement de l’Union européenne relatif aux privilèges et immunités de l’Union européenne, dans les limites et conditions fixées par ce protocole et les accords relatifs à sa mise en œuvre ou par les accords de siège et dans la mesure où cela n’engendre pas de distorsions de concurrence ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (24) « 3° Les livraisons de biens et les prestations de services destinées à des organismes internationaux autres que ceux mentionnés au 2° du I du présent article, reconnus comme tels par les autorités publiques françaises ou de l’État d’accueil, membre de l’Union européenne, ainsi qu’à des membres de ces organismes, dans les limites et conditions fixées par les conventions internationales instituant ces organismes ou par les accords de siège ;
 
@@ -1332,7 +1288,6 @@ Enfin, le présent article procède à diverses corrections d’ordre rédaction
 (46) i) Le début du premier alinéa est ainsi rédigé : « 1° Les denrées alimentaires destinées à la consommation humaine, les produits normalement destinés à être utilisés dans la préparation de ces denrées et les produits normalement utilisés pour compléter ou remplacer ces denrées à l’exception des… » (le reste sans changement) » ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 55 -->
 
 (47) ii) Après le d, il est inséré un e ainsi rédigé :
 
@@ -1387,7 +1342,6 @@ Enfin, le présent article procède à diverses corrections d’ordre rédaction
 (72) « 3° Elle dispose d’une solvabilité financière en relation avec ses obligations de représentant ou d’une garantie financière à hauteur d’un quart des sommes nées de ces obligations, qui résulte d'un engagement de caution pris par une société de caution mutuelle, un organisme de garantie collective, une compagnie d'assurance, une banque ou un établissement financier habilité à donner caution. Toutefois, lorsque ces sommes ne peuvent être déterminées pour une personne représentée, elle dispose, pour les obligations associées à cette personne, d’une garantie financière égale à un niveau fixé par arrêté du ministre chargé du budget.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (73) « B. – Le service des impôts retire l’accréditation du représentant lorsqu’il cesse de remplir les conditions mentionnées au A du présent IV ou lorsqu’il ne respecte pas les obligations déclaratives et de paiement des taxes qui lui incombent pour le compte des personnes qu’il représente ou pour son compte propre.
 
@@ -1436,7 +1390,6 @@ Enfin, le présent article procède à diverses corrections d’ordre rédaction
 (95) C. – Pour les accréditations délivrées avant le 1er janvier 2022, le 3° du A du IV de l’article 289 A du code général des impôts est applicable à compter du 1er janvier 2024.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 57 -->
 
 (96) D. – Les 14°, 15° et 22° du I et le II s’appliquent aux opérations pour lesquelles la déclaration ou l’état récapitulatif est exigé au titre d’une période engagée postérieurement au 1er janvier 2022.
 
@@ -1465,7 +1418,6 @@ En troisième lieu, il procède à diverses mises en conformité avec le droit d
 - il apporte une précision quant aux modalités de détermination de la base d’imposition à la TVA des opérations fournies en contrepartie de la remise de bons à usages multiples en l’absence d’information sur cette contrepartie ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 - il avance la date de l’exigibilité de la TVA sur les livraisons de biens à la date du versement des acomptes. Cela permettra aux entreprises de déduire plus tôt la TVA sur leurs achats et d’éviter d’avoir à supporter une charge de trésorerie et les conduira, en cohérence, à acquitter la TVA plus tôt sur leurs ventes. Afin de permettre une mise en œuvre de ces évolutions dans de bonnes conditions, notamment sur le plan informatique, un délai d’entrée en vigueur de douze mois est ménagé.
 
@@ -1478,7 +1430,6 @@ En dernier lieu, l’article procède à divers ajustements permettant de préci
 - la rédaction du périmètre du taux réduit de 2,1 % sur les produits sanguins est ajustée afin de mettre à jour des dispositions devenues obsolètes en raison, d’une part, de l’exonération de TVA dont doivent bénéficier le sang humain et ses produits dérivés et, d’autre part, des modifications introduites dans les dispositions du code de la santé publique auxquelles renvoie le CGI.
 
 <!-- p. 59 -->
-<!-- entete-page: Article 10 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 59 -->
 
 ###### Suppression de dépenses fiscales inefficientes
 
@@ -1545,7 +1496,6 @@ En dernier lieu, l’article procède à divers ajustements permettant de préci
 (31) II. – Le 10° du II de l’article L. 136-7 du code de la sécurité sociale est abrogé.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (32) III. – Au 1° de l’article L. 3324-1 du code du travail, les références : « , 44 septies, 44 octies » sont supprimées.
 
@@ -1590,7 +1540,6 @@ Conformément aux dispositions de la loi de programmation des finances publiques
 - l’exonération d’impôt sur le revenu des lots d'obligations et primes de remboursement attachées à des emprunts négociables émis avant le 1er janvier 1992 ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 61 -->
 
 - l’exonération d’impôt sur le revenu des intérêts des sommes inscrites sur un compte épargne d'assurance pour la forêt (CEAF) ouverts jusqu'au 31 décembre 2013 ;
 
@@ -1609,7 +1558,6 @@ Il est également proposé la suppression de trois exonérations d’impôts loc
 - l’exonération temporaire de cotisation sur la valeur ajoutée des entreprises (CVAE) pour les entreprises bénéficiant de l'exonération d’impôt sur les sociétés pour reprise d'une entreprise ou d’un établissement industriel en difficulté.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 #### II – RESSOURCES AFFECTÉES
 
@@ -1654,7 +1602,6 @@ Il est également proposé la suppression de trois exonérations d’impôts loc
 (18) III. – Pour chacune des dotations minorées en application du XVIII et du XIX du 8 de l’article 77 et des 1.5 et 1.6 de l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, le montant de la minoration est réparti entre les collectivités ou établissements bénéficiaires de la dotation au prorata des recettes réelles de fonctionnement de leur budget principal telles que constatées dans les comptes de gestion afférents à l’exercice 2020. Si, pour l’une de ces collectivités ou l’un de ces établissements, la minoration de l’une de ces dotations excède le montant perçu en 2020, la différence est répartie entre les autres collectivités ou établissements selon les mêmes modalités. Pour la minoration de la dotation mentionnée au deuxième alinéa du I de l’article 1648 A du code général des impôts, les collectivités bénéficiaires au sens de la première phrase du présent alinéa s’entendent des départements.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 63 -->
 
 (19) Les recettes réelles de fonctionnement correspondent aux opérations budgétaires comptabilisées dans les comptes de classe 7, à l’exception des opérations d’ordre budgétaires, et excluent en totalité les atténuations de produits et les produits des cessions d’immobilisations.
 
@@ -1679,7 +1626,6 @@ Les concours financiers plafonnés progressent au total de + 310,5 M€ par rap
 - la création d’une dotation de compensation de la baisse du dispositif de compensation péréquée (DCP) au profit des départements (+ 52 M€) ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 - l’instauration d’un fonds d’urgence au profit des collectivités territoriales sinistrées par la tempête Alex dans les Alpes-Maritimes doté de 150 M€ au total, dont 31 M€ seront consommés en 2022 et la majoration de 18,5 M€ de la dotation de solidarité destinée aux collectivités frappées par des catastrophes naturelles afin d’accompagner les collectivités des Alpes-Maritimes dans leur effort de reconstruction ;
 
@@ -1692,7 +1638,6 @@ Au titre du gage en 2022, les parts régionales de la dotation de compensation d
 Le III du présent dispositif précise les modalités de minoration des variables d’ajustement pour 2022. Dans un souci d’équité, comme en 2020 et en 2021, la minoration des variables d’ajustement est effectuée au prorata des recettes réelles de fonctionnement de leurs bénéficiaires.
 
 <!-- p. 65 -->
-<!-- entete-page: Article 12 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 65 -->
 
 ###### Expérimentation de la recentralisation du revenu de solidarité active
 
@@ -1737,7 +1682,6 @@ Le III du présent dispositif précise les modalités de minoration des variable
 (20) « L’instruction administrative de la demande est effectuée à titre gratuit par les organismes mentionnés à l’article L. 262-16. Peuvent également procéder à cette instruction, dans des conditions définies par convention, les services du département, le centre communal ou intercommunal d’action sociale du lieu de résidence du demandeur, des associations ou des organismes à but non lucratif. »
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (21) b) Au début du second alinéa, les mots : « Le décret mentionné au premier alinéa » sont remplacés par les mots : « Un décret ».
 
@@ -1790,7 +1734,6 @@ Le III du présent dispositif précise les modalités de minoration des variable
 (45) « L’organisme payeur informe le président du conseil départemental des décisions relatives à la suspension, à la reprise des versements ainsi que, le cas échéant, aux régularisations relatives à la période de suspension. Il précise le nom de l’allocataire concerné et le motif de la suspension ou de la reprise de l‘allocation » ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 67 -->
 
 (46) e) Le dernier alinéa est ainsi rédigé :
 
@@ -1833,7 +1776,6 @@ Le III du présent dispositif précise les modalités de minoration des variable
 (65) Les modalités d’examen du recours sont définies par décret en Conseil d’État. Le bénéficiaire du revenu de solidarité active est informé, par tout moyen, des modalités de réclamation et de recours décrites aux deux précédents alinéas.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (66) 21° Par dérogation à l’article L. 262-52, la fausse déclaration ou l'omission délibérée de déclaration ayant abouti au versement indu du revenu de solidarité active est passible d'une pénalité prononcée et recouvrée dans les conditions et les limites définies, en matière de prestations familiales, aux sixième, septième, neuvième et dixième alinéas du I du présent article et à la seconde phrase du onzième alinéa du I et au II de l'article L. 114-17 du code de la sécurité sociale. La décision est prise par directeur de l’organisme mentionné à l’article L. 262-16 après avis de l’instance prévue à l’article L.114-17 du code de la sécurité sociale.
 
@@ -1862,7 +1804,6 @@ Le III du présent dispositif précise les modalités de minoration des variable
 (78) Si la reprise mentionnée à l’alinéa précédent ne suffit pas à couvrir le reste à financer au profit de l’État, il est procédé chaque année à une reprise du produit de la taxe sur la valeur ajoutée perçu par les départements conformément au A du V de l’article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. Le montant de cette reprise est égal à la différence entre le montant du droit à compensation défini au second alinéa du VI et la somme des ressources reprises au titre de l’année 2022 en application du premier et du second alinéa du présent VII.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 69 -->
 
 (79) VIII. - La loi n° 2003-1200 du 18 décembre 2003 portant décentralisation en matière de revenu minimum d'insertion et créant un revenu minimum d'activité est ainsi modifiée :
 
@@ -1903,7 +1844,6 @@ En réponse à la difficulté de financement du revenu de solidarité active (RS
 Les départements délibéreront pour candidater à l’expérimentation dès le dépôt du projet de loi de finances 2022 à l’Assemblé nationale et jusqu’au 15 janvier 2022 au plus tard. Un décret en Conseil d’État fixera les critères d’éligibilité à l’expérimentation et un décret simple arrêtera la liste des candidats retenus.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 Le présent article a ainsi pour objet, d’une part, de prévoir le financement par des recettes pour l’État des dépenses relatives au RSA et, d’autre part, d’en confier, par délégation, la gestion aux caisses des allocations familiales des départements expérimentateurs.
 
@@ -1924,7 +1864,6 @@ Le présent article a pour objet de déroger aux dispositions du code de l’act
 Le présent article vise enfin à définir des dispositions transitoires pour la mise en œuvre de l’expérimentation de la recentralisation du RSA. Il prévoit notamment une coupure franche dans la gestion des indus et des contentieux au 1er janvier 2022.
 
 <!-- p. 71 -->
-<!-- entete-page: Article 13 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 71 -->
 
 ###### Évaluation des prélèvements opérés sur les recettes de l'État au profit des collectivités territoriales
 
@@ -1972,7 +1911,6 @@ Le présent article vise enfin à définir des dispositions transitoires pour la
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ##### Exposé des motifs
 
@@ -1991,7 +1929,6 @@ Parallèlement, conformément aux engagements du Gouvernement depuis le début d
 Par ailleurs, l’expérimentation de la recentralisation du revenu de solidarité active (RSA) en Seine-Saint-Denis, dont les modalités de compensation sont prévues dans ce PLF, entraîne la récupération, par l’État, de la part du fonds de mobilisation départemental pour l’insertion (FMDI) dévolue à ce département ce qui explique la baisse de ce PSR en 2022 à hauteur de -26,7 M€.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 73 -->
 
 #### B – Impositions et autres ressources affectées à des tiers
 
@@ -2054,7 +1991,6 @@ Par ailleurs, l’expérimentation de la recentralisation du revenu de solidarit
 (28) 27° A la soixante-cinquième ligne, colonne C, le montant : « 75 000 » est remplacé par le montant : « 76 000 » ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (29) 28° A la soixante-sixième ligne, colonne C, le montant : « 16 000 » est remplacé par le montant : « 28 000 ».
 
@@ -2077,7 +2013,6 @@ Conformément aux orientations de la loi de programmation des finances publiques
 Le présent projet d’article met en œuvre ces orientations par la modulation du montant du plafond des taxes affectées aux opérateurs : en diminuant, d’une part, de 195,8 M€ la somme des plafonds des taxes affectées, dont 106,0 M€ dans le cadre de la suppression de plafonnement en lien avec des changements de financement des anciens affectataires, et en augmentant, d’autre part, la somme des plafonds de près de 150,9 M€ afin d’accompagner l’évolution des missions des agences concernées ou de tirer les conséquences d’une modification de leurs modalités de financement.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 75 -->
 
 #### C – Dispositions relatives aux budgets annexes et aux comptes spéciaux
 
@@ -2094,7 +2029,6 @@ Le 3° du I de l’article 34 de la même loi organique prévoit que « la loi d
 En conséquence, l’objet de cet article est de confirmer pour 2022 les affectations résultant des lois de finances antérieures, sous réserve des dispositions de la présente loi.
 
 <!-- p. 76 -->
-<!-- entete-page: Article 16 : 76 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Actualisation et reconduction du dispositif de garantie des ressources de l’audiovisuel public (compte de concours financiers « Avances à l'audiovisuel public ») et stabilisation du tarif de la contribution à l’audiovisuel public (CAP)
 
@@ -2115,7 +2049,6 @@ Il ajuste à ce titre le montant des ressources affectées à l’audiovisuel pu
 Compte tenu de cet effort, il est proposé, comme l’année précédente, de ne pas indexer en 2022 les tarifs de la CAP sur l’inflation.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 77 -->
 
 #### D. - Autres dispositions
 
@@ -2146,7 +2079,6 @@ En troisième et dernier lieu, l’article prévoit, en son II, une affectation 
 Au total, les recettes de TVA affectées à la sécurité sociale représentent 53,7 Md€ en 2022.
 
 <!-- p. 78 -->
-<!-- entete-page: Article 18 : 78 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Évaluation du prélèvement opéré sur les recettes de l'État au titre de la participation de la France au budget de l'Union européenne (PSR-UE)
 
@@ -2167,7 +2099,6 @@ Le PSR-UE est évalué en fonction des prévisions de recettes et de dépenses d
 S’agissant des dépenses, l’estimation est fondée sur les crédits de paiement inscrits dans le projet de budget 2022 présenté par la Commission le 8 juin 2021, rehaussés du montant prévu au titre de la réserve d’ajustement au Brexit, conformément à l’accord trouvé sur ce texte entre le Conseil et le Parlement européen le 17 juin 2021. S’agissant des recettes, les montants des ressources assises sur la TVA, le revenu national brut et les déchets plastiques non recyclés, reposent sur les données prévisionnelles de la Commission européenne issues du comité consultatif des ressources propres de mai 2021. Les différents mécanismes de corrections, qu’il s’agisse de ceux introduits pour la ressource plastique ou des corrections forfaitaires sur les contributions de l’Autriche, de l’Allemagne, du Danemark, des Pays-Bas et de la Suède, sont intégrés à l’estimation. Celle-ci intègre enfin l’hypothèse que le Royaume-Uni s’acquittera de ses obligations financières, ainsi que le prévoit l’accord de retrait entré en vigueur le 31 janvier 2020.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 79 -->
 
 ### TITRE II : DISPOSITIONS RELATIVES À L’ÉQUILIBRE DES RESSOURCES ET DES CHARGES
 
@@ -2210,7 +2141,6 @@ S’agissant des dépenses, l’estimation est fondée sur les crédits de paiem
 * Les montants figurant dans le présent tableau sont arrondis au million d'euros le plus proche ; il résulte de l'application de ce principe que le montant arrondi des totaux et sous-totaux peut ne pas être égal à la somme des montants arrondis entrant dans son calcul.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (2) II. - Pour 2022 :
 
@@ -2259,7 +2189,6 @@ S’agissant des dépenses, l’estimation est fondée sur les crédits de paiem
 (13) Il y a constatation de tels surplus si, pour l’année 2022, le produit des impositions de toute nature établies au profit de l’État net des remboursements et dégrèvements d’impôts, révisé dans la dernière loi de finances rectificative de l’année 2022 ou, à défaut, dans le projet de loi de finances pour 2023, est, à législation constante, supérieur à l’évaluation figurant dans l’état A mentionné au I du présent article.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 81 -->
 
 ##### Exposé des motifs
 
@@ -2288,7 +2217,6 @@ Le III de l’article fixe le plafond autorisé des emplois pour 2022, exprimé 
 Le IV de l’article précise, enfin, les modalités d’utilisation des éventuels surplus de recettes constatés par rapport aux évaluations de la présente loi de finances, en prévoyant l’affectation par principe de ces surplus à la réduction du déficit budgétaire.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ## SECONDE PARTIE : MOYENS DES POLITIQUES PUBLIQUES ET DISPOSITIONS SPÉCIALES
 
@@ -2309,7 +2237,6 @@ Les tableaux de comparaison, par mission et programme, des crédits ouverts en 2
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la discussion des crédits du budget général donne lieu à un vote par mission ; les votes portent à la fois sur les autorisations d’engagement et sur les crédits de paiement.
 
 <!-- p. 83 -->
-<!-- entete-page: Article 21 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 83 -->
 
 ###### Crédits des budgets annexes
 
@@ -2322,7 +2249,6 @@ Les demandes de crédits sont établies dans le cadre du projet annuel de perfor
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des budgets annexes sont votés par budget annexe.
 
 <!-- p. 84 -->
-<!-- entete-page: Article 22 : 84 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
@@ -2337,7 +2263,6 @@ Les demandes de crédits sont établies dans le cadre du projet annuel de perfor
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des comptes spéciaux sont votés par compte spécial.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 85 -->
 
 #### II – AUTORISATIONS DE DÉCOUVERT
 
@@ -2354,7 +2279,6 @@ Les autorisations de découvert au titre des comptes de commerce et des comptes 
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les découverts sont votés par compte spécial.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ### TITRE II : AUTORISATIONS BUDGÉTAIRES POUR 2022 – PLAFONDS DES AUTORISATIONS D'EMPLOIS
 
@@ -2396,7 +2320,6 @@ Les plafonds des autorisations d’emplois sont établis dans les projets annuel
 Pour 2022, le schéma d’emplois de l’État (solde global des créations et des suppressions d’emplois) s’élève à +767 ETP.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 87 -->
 
 Il résulte notamment :
 
@@ -2419,7 +2342,6 @@ Au total, les plafonds annuels d’autorisation d’emplois augmentent de +4 557
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les plafonds des autorisations d’emplois font l’objet d’un vote unique.
 
 <!-- p. 88 -->
-<!-- entete-page: Article 25 : 88 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Plafonds des emplois des opérateurs de l'État
 
@@ -2517,7 +2439,6 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ##### Exposé des motifs
 
@@ -2538,7 +2459,6 @@ Cette évolution intègre :
 - l’effet en année pleine des créations d’emplois intervenues en 2021 (-78 ETPT).
 
 <!-- p. 91 -->
-<!-- entete-page: Article 26 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 91 -->
 
 ###### Plafonds des emplois des établissements à autonomie financière
 
@@ -2562,7 +2482,6 @@ Le présent article fixe, pour 2022 le plafond des autorisations d’emplois des
 Les EAF sont des établissements et organismes de diffusion culturelle ou de recherche situés à l'étranger et dépendant du ministère de l’Europe et des affaires étrangères. Ils ne disposent pas de la personnalité morale mais perçoivent des recettes propres (cours de langues, certifications de français, droits de participation aux activités culturelles, mécénat, etc.) ainsi que, pour la part restante de leurs ressources, des dotations publiques. Comme en 2021 ce plafond s’applique aux seuls agents de droit local recrutés à durée indéterminée. Le plafond d’emplois des EAF en 2022 est maintenu au niveau de 2021.
 
 <!-- p. 92 -->
-<!-- entete-page: Article 27 : 92 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Plafonds des emplois des autorités publiques indépendantes
 
@@ -2598,7 +2517,6 @@ Le présent article fixe, pour 2022, des plafonds couvrant l’ensemble des empl
 - l'Autorité de régulation des transports : + 1 ETPT au titre des nouvelles missions découlant de la transposition de la directive 2019/520 concernant l'interopérabilité des systèmes de télépéage routier et facilitant l'échange transfrontière d'informations relatives au défaut de paiement des redevances routières dans l'Union ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 93 -->
 
 - l'Autorité des marchés financiers : + 15 ETPT dans le cadre de l’extension des missions de l’autorité dans les domaines de la finance durable et de la finance digitale et de l’élargissement du périmètre des entités à superviser, lié notamment au Brexit, au renforcement des exigences européennes de supervision et aux besoins accrus d’accompagnement d’épargnants plus actifs sur les marchés financiers ;
 
@@ -2609,7 +2527,6 @@ Le présent article fixe, pour 2022, des plafonds couvrant l’ensemble des empl
 Les plafonds des autres entités sont stables par rapport à 2021. En particulier, le plafond d’autorisations d’emplois de l’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM), qui sera instituée le 1er janvier 2022, en réunissant le Conseil supérieur de l’audiovisuel (CSA) et la Haute Autorité pour la diffusion des œuvres et la protection des droits sur Internet (HADOPI) est fixé à 355 ETPT, soit la somme des plafonds de ces entités en 2021.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ### TITRE III : REPORTS DE CRÉDITS DE 2021 SUR 2022
 
@@ -2645,14 +2562,12 @@ Le présent article fixe la liste des programmes bénéficiant d’une telle exc
 - « Vie politique, cultuelle et associative » de la mission « Administration générale et territoriale de l’État », au titre notamment des dépenses dans le cadre des élections départementales et régionales et du référendum en Nouvelle-Calédonie, qui interviendront en remboursement de dépenses engagées par les candidats en 2021 ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 95 -->
 
 - « Présidence française du Conseil de l’Union européenne en 2022 » de la mission « Direction de l’action du Gouvernement », au titre de projets à mener en 2022 dans le cadre de la Présidence française du Conseil de l’Union européenne ;
 
 - « Stratégies économiques » de la mission « Économie » compte tenu du décalage dans le lancement des contrats à impact, dont les paiements sont soumis à l’atteinte effective des objectifs fixés et n’interviendront qu’en 2022.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ### TITRE IV : DISPOSITIONS PERMANENTES
 
@@ -2701,7 +2616,6 @@ Le présent article fixe la liste des programmes bénéficiant d’une telle exc
 (19) II. – Les dispositions du I entrent en vigueur le 1er janvier 2023 et s'appliquent aux produits pour lesquels la taxe mentionnée à l'article 265 du code des douanes devient exigible à compter de cette même date.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 97 -->
 
 ##### Exposé des motifs
 
@@ -2716,7 +2630,6 @@ Par ailleurs, dans le prolongement de la prise en compte de l’hydrogène utili
 - s’agissant de l’hydrogène utilisé comme produit intermédiaire dans la chaîne de production, il est précisé qu’il ouvre droit, en tant que tel, à l’avantage fiscal et qu’il est également compté double. L’hydrogène d’origine renouvelable et les produits intermédiaires qui en sont issus, comme le méthanol ou l’éther éthyle tertiobutyle (ETBE), seront ainsi systématiquement favorisés par rapport aux produits d’origine fossile alors que tel n’est pas toujours le cas. En effet, certains biocarburants sont aujourd’hui, en application du droit européen, réputés 100 % renouvelables alors mêmes qu’il est recouru, pour leur production, à des produits d’origine fossile et ils sont donc traités favorablement au titre de la TIRUERT.
 
 <!-- p. 98 -->
-<!-- entete-page: Article 30 : 98 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Suppression de taxes à faible rendement
 
@@ -2741,7 +2654,6 @@ Le présent article poursuit l’effort de rationalisation du droit fiscal opér
 Cet article simplifie le droit fiscal, allège la pression fiscale et réduit les coûts de recouvrement en procédant à la réduction du nombre de prélèvements frappant les particuliers et les entreprises.
 
 <!-- p. 99 -->
-<!-- entete-page: Article 31 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 99 -->
 
 ###### Transposition de la décision (UE) 2021-991 du 7 juin 2021 relative au régime de l'octroi de mer
 
@@ -2784,7 +2696,6 @@ La loi du 2 juillet 2004 relative à l’octroi de mer est ainsi modifiée su
 En outre, la décision mentionnée ci-dessus prévoyant un rapport d’évaluation du régime de taxation différenciée, ainsi que, pour la première fois, une liste d’éléments à fournir dans ce document, le présent article précise les obligations des collectivités concernées afin que l’État puisse présenter à l’Union européenne ce rapport dans les meilleures conditions.
 
 <!-- p. 101 -->
-<!-- entete-page: Article 32 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 101 -->
 
 ###### Création d'une taxe affectée à l'Autorité des relations sociales des plateformes d'emploi
 
@@ -2829,7 +2740,6 @@ DE FOURNIR CERTAINES PRESTATIONS DE TRANSPORT
 (19) « En cas de cessation d’activité du redevable, le montant dû au titre de l’année de cessation d’activité est établi immédiatement. La taxe est déclarée, acquittée et, le cas échéant, régularisée selon les modalités prévues pour la taxe sur la valeur ajoutée dont il est redevable ou, à défaut, dans les soixante jours suivant la cessation d’activité.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (20) « II. – La taxe est recouvrée et contrôlée selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que les taxes sur le chiffre d’affaires. Les réclamations sont présentées, instruites et jugées selon les règles applicables à ces mêmes taxes.
 
@@ -2860,12 +2770,10 @@ La taxe s’appliquera à l’ensemble des services de mise en relation proposé
 Son taux sera fixé par arrêté ministériel de manière à couvrir les coûts supportés par l’ARPE, estimés entre 1,5 M€ et 2 M€ par an. Sa base imposable sera déterminée comme étant la différence entre les sommes encaissées par les opérateurs de plateforme et celles qu’ils restituent aux personnes mises en relation, ce qui permettra d’appréhender l’ensemble des modèles économiques (commission à l’achat, commission à la vente, abonnements, prix forfaitaire, achat-revente, systèmes mixtes, etc.).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 103 -->
 
 Afin d’assurer le financement de l’ARPE dès 2022, sur la base des revenus 2021 des opérateurs de plateforme, une procédure de recueil d’informations auprès de ces derniers est prévue début 2022. Ces informations permettront de déterminer le taux applicable avant les échéances déclaratives intervenant la même année.
 
 <!-- p. 104 -->
-<!-- entete-page: Article 33 : 104 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Habilitation à poursuivre la recodification par ordonnance des impositions sur les biens et services
 
@@ -2894,14 +2802,12 @@ En effet, le III de l’article 184 de la loi n° 2019-1479 du 28 décembr
 Le Conseil d’État a ainsi été saisi d’un projet d’ordonnance qui sera adopté d’ici la fin de l’année  2021 pour une entrée en vigueur au 1er janvier 2022. Le projet concerne les dispositions relatives aux principales impositions sectorielles en nombre et en rendement (accises sur les énergies, les alcools et les tabacs, taxes sur le secteur des transports et sur les produits de l’industrie et de l’artisanat).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 105 -->
 
 Ces dispositions ont vocation à être complétées par une seconde étape permettant de recodifier les dispositions relatives à la taxe sur la valeur ajoutée et celles relatives aux autres impositions sectorielles (alimentation-agriculture-pêche, environnement, numérique-communication-culture, paris et jeux de hasard, santé, finance).
 
 Afin de conduire cette seconde étape, le présent amendement renouvelle pour 24 mois, l’habilitation résultant de l’article 184 de la loi de finances pour 2020 et l’étend à l’ensemble des impositions sur les biens et services. Elle permet également de prendre toute mesure complémentaire à celles déjà prises pour assurer la finalisation de l’unification du recouvrement des impositions prévue par le même article 184 et d’assurer le transfert depuis les codes fiscaux vers les codes sectoriels des dispositions non fiscales qu’ils comportent.
 
 <!-- p. 106 -->
-<!-- entete-page: Article 34 : 106 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Mesures relatives au recouvrement forcé des créances publiques et au transfert du stock des créances impayées de la direction générale des douanes et droits indirects à la direction générale des finances publiques
 
@@ -2948,7 +2854,6 @@ Afin de conduire cette seconde étape, le présent amendement renouvelle pour 2
 (21) a) Le 1 de l’article 379 est ainsi rédigé :
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 107 -->
 
 (22) « 1. Pour le recouvrement des impositions de toutes natures et taxes assimilées, confiscations, amendes et restitutions prévues au présent code, les comptables publics bénéficient du privilège du Trésor prévu à l'article  1920 du code général des impôts. Ce privilège s’exerce après le privilège des frais de justice et autres frais privilégiés et le privilège du bailleur prévu à l’article 2332 du code civil dans la limite de six mois de loyer. » ;
 
@@ -2991,7 +2896,6 @@ Afin de conduire cette seconde étape, le présent amendement renouvelle pour 2
 (41) 6° Au second alinéa de l’article L. 511 12 du code de l’énergie, les mots : « des articles 1920 et 1923 » sont remplacés par les mots : « de l’article 1920 » ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (42) 7° Au troisième alinéa du III de l’article L. 524-8 du code du patrimoine, les mots : « au 1 de l'article 1929 » sont remplacés par les mots : « à l’article 1920 » ;
 
@@ -3038,7 +2942,6 @@ Afin de conduire cette seconde étape, le présent amendement renouvelle pour 2
 (63) « La mise à disposition de l’avis de saisie administrative à tiers détenteur auprès du tiers déclarant agissant pour le compte du tiers saisi tenu à la déclaration mentionnée au I de l’article L. 133-5-3 du code de la sécurité sociale vaut notification auprès de ce dernier. » ;
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 109 -->
 
 (64) e) Le cinquième alinéa est complété par les mots : « , ou par l’organisme désigné par décret lorsque le tiers saisi est tenu à la déclaration mentionnée au I de l’article L. 133-5-3 du code de la sécurité sociale » ;
 
@@ -3087,7 +2990,6 @@ Afin de conduire cette seconde étape, le présent amendement renouvelle pour 2
 (86) 1° Pour recouvrer les créances authentifiées par un titre exécutoire, le cas échéant en poursuivant les actions en recouvrement préalablement engagées par les comptables publics de la direction générale des douanes et droits indirects ;
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (87) 2° Pour émettre un titre exécutoire et recouvrer les créances dont le fait générateur est antérieur aux dates mentionnées au dernier alinéa du A et non authentifiées, à la date du transfert visé au premier alinéa du même A, par un titre exécutoire émis par la direction générale des douanes et droits indirects.
 
@@ -3132,14 +3034,12 @@ Le présent article comprend quatre mesures nouvelles d’harmonisation juridiqu
 - la mise en place, dans le cadre du surendettement des particuliers, d’un traitement uniforme des dettes sociales et des dettes fiscales dans un contexte de lutte contre tout type de fraude. Il s’agit d'aligner les conditions d’effacement, de remise et de rééchelonnement des dettes fiscales avec celles prévues pour les dettes sociales, lorsque ces dettes sont d’origine frauduleuse ou sanctionnent des inobservations graves et répétées aux obligations fiscales, ou des comportements gravement fautifs.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 111 -->
 
 Ces dispositions s’inscrivent dans la continuité des travaux de simplification et de rationalisation de l’action publique engagés dans le cadre de l’unification du recouvrement social et fiscal. Ces travaux ont notamment permis la mise en place de la saisie administrative à tiers détenteurs (SATD) depuis le 1er janvier 2019 et l’adoption, à l’article 160 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, des quatre mesures suivantes : l’extension de la mise en demeure de payer à toutes les créances publiques, la création d’une règle unifiée d’imputation d’un paiement partiel d’une créance publique, la simplification des délais de prescription de l’action en recouvrement forcé et l’extension de compétences des huissiers des finances publiques et des commissaires aux ventes de la direction nationale d’interventions domaniales.
 
 Le présent article a également pour objet le transfert, des services de la direction générale des douanes et droits indirects (DGDDI) vers les services de la direction générale des finances publiques  (DGFiP) des créances afférentes aux impositions transférées mais non soldées au jour du transfert, dénommées « restes à recouvrer ». Cette démarche s’inscrit dans la perspective d'un recouvrement fiscal unifié, dans un objectif de simplification et d’amélioration du service rendu à l’usager, avec la mise en place d’un interlocuteur fiscal unique. Elle fait suite au processus mis en œuvre depuis 2019 et qui se poursuivra jusqu’en 2024, conformément à l’article 184 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, de transfert à la DGFiP du recouvrement des taxes et droits perçus par la DGDDI. Cette mesure ne porte pas sur les droits de douane et les amendes.
 
 <!-- p. 112 -->
-<!-- entete-page: Article 35 : 112 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Garantie par l’État d’un emprunt de la Collectivité de Polynésie française octroyé par l’Agence française de développement
 
@@ -3156,7 +3056,6 @@ Dans le cadre de l’article R. 515-12 du code monétaire et financier, le prés
 Cela retranscrit l’engagement du Président de la République pris lors de la visite officielle en juillet 2021 de soutenir le gouvernement de Polynésie française dans le cadre de la mise en œuvre de son plan de relance de 655  M€. Des négociations sont toutefois encore en cours avec des partenaires privés pour assurer le financement de la collectivité en partenariat avec l’AFD. Si celles-ci aboutissent, un cofinancement serait alors mis en place, diminuant alors d’autant le besoin de la garantie de l’État.
 
 <!-- p. 113 -->
-<!-- entete-page: Article 36 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 113 -->
 
 ###### Garantie de l’État à la Banque de France sur un prêt au Fonds monétaire international
 
@@ -3175,7 +3074,6 @@ L’octroi de la présente garantie s’inscrit dans le cadre de l’allocation 
 En autorisant la garantie de l’État, le présent article vise à permettre la mobilisation du prêt de la Banque de France en faveur de cette action.
 
 <!-- p. 114 -->
-<!-- entete-page: Article 37 : 114 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Modification de la garantie de l’État octroyée à la Caisse Centrale de Réassurance pour couvrir le risque nucléaire
 
@@ -3200,7 +3098,6 @@ Dans ces conditions, l’intervention de l’État est nécessaire pour pallier 
 Le présent article vise ainsi à modifier le régime de la garantie octroyée par l’État à la Caisse centrale de réasssurance (CCR) pour la couverture des risques nucléaires. La garantie de l’État pourrait être octroyée à la CCR pour couvrir ces risques dans la limite du plafond déjà existant de 700 M€ pour un accident sur une installation nucléaire ou un transport international de matière nucléaire et de 80 M€ pour un transport en France. Les opérateurs privés devront conserver à leur charge au moins 40 % du risque pour que la garantie de l’État puisse être octroyée.
 
 <!-- p. 115 -->
-<!-- entete-page: Article 38 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 115 -->
 
 ###### Relèvement du plafond de la garantie UNEDIC
 
@@ -3215,7 +3112,6 @@ Le présent article autorise ainsi le ministre chargé de l’économie à accor
 Le niveau du plafond a été fixé en tenant compte des prévisions économiques et des besoins de remboursement de titres obligataires de l’Unédic arrivant à échéance en 2022.
 
 <!-- p. 116 -->
-<!-- entete-page: Article 39 : 116 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Modification de la garantie de l’État au Comité d'organisation des jeux olympiques et paralympiques
 
@@ -3258,7 +3154,6 @@ A ce stade, le dispositif en vigueur tel qu’il ressort de l’article 81 de la
 Les deux premiers éléments du dispositif de garantie sont actuellement plafonnés, ensemble, à hauteur de 1 200 M€.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 117 -->
 
 La garantie des emprunts bancaires visant à assurer la trésorerie temporaire du COJO est, quant à elle, plafonnée à hauteur de 93 M€ pour des montants unitaires empruntés inférieurs à 50 M€.
 
@@ -3267,7 +3162,6 @@ L’État français s’est par ailleurs engagé auprès des présidents du CIO 
 Le dispositif de garantie actuel doit par ailleurs être ajusté. Le remboursement des revenus issus du programme international de marketing du CIO est retiré du périmètre de la garantie de l’État dans la mesure où la garantie de ce remboursement avait été accordée de façon extensive sur l’ensemble des apports provenant du CIO, mais qu’il a été ensuite confirmé par ce dernier que seules les avances au titre des droits de diffusion audiovisuelle pouvaient faire l’objet d’une demande remboursement ; par conséquent, le plafond est abaissé de 1 200  M€ à 800 M€, ce qui correspond au plafond des seuls droits de diffusion télévisuelle.
 
 <!-- p. 118 -->
-<!-- entete-page: Article 40 : 118 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Reprise par l’État de la dette de SNCF Réseau
 
@@ -3290,7 +3184,6 @@ Enfin, l’État honorera chaque année les échéances en principal et intérê
 \1. Décret n° 2017-443 du 30 mars 2017 relatif aux règles de financement des investissements de SNCF Réseau tel que modifié par le décret n° 2019-1582 du 31 décembre 2019
 
 <!-- p. 119 -->
-<!-- entete-page: Article 41 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 119 -->
 
 ###### Habilitation à modifier par ordonnance le régime de responsabilité des gestionnaires publics
 
@@ -3323,7 +3216,6 @@ Enfin, l’État honorera chaque année les échéances en principal et intérê
 (14) III. – Un projet de loi de ratification est déposé devant le Parlement dans un délai de six mois à compter de la publication de l’ordonnance prévue au I.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ##### Exposé des motifs
 
@@ -3348,7 +3240,6 @@ En lieu et place de la Cour de discipline budgétaire et financière compétente
 De nouvelles règles procédurales garantiront les droits des justiciables à un procès équitable dans un délai raisonnable ainsi qu’une simplification des procédures d’instruction et de jugement. L’ordonnance déterminera la liste des autorités ou personnes habilitées à déférer à la Cour des comptes les faits susceptibles de constituer des infractions.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 121 -->
 
 La juridiction pourra être amenée à prononcer des amendes pécuniaires à l’encontre des justiciables, amendes dont le montant, calculé en fonction de la rémunération de l’agent, sera plafonné à 6 mois de rémunération. Elle pourra aussi prononcer une peine complémentaire d’interdiction d’exercer les fonctions de comptable ou d’avoir la qualité d’ordonnateur pour une durée déterminée.
 
@@ -3363,7 +3254,6 @@ Des dispositions traiteront de l’application du nouveau régime de responsabil
 Compte tenu des changements importants induits par cette ordonnance pour les juridictions financières et l’administration, des dispositions transitoires assureront une bonne administration de la justice et la garantie des droits des justiciables.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 #### II – AUTRES MESURES
 
@@ -3392,7 +3282,6 @@ Le présent article a donc pour objet de porter la valeur du point de PMI à 15,
 Le présent article prévoit également qu'un décret en Conseil d'État fixe les nouvelles modalités d’indexation de la valeur du point de pension sur l’évolution de l’ITB-GI. Ce décret définira le principe d’une date annuelle unique pour la prise d’effet de l’actualisation de la valeur du point.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 123 -->
 
 Le coût de la mesure de revalorisation est estimé, au sein du programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation », à 32,8 M€ répartis entre les PMI et la retraite du combattant, à hauteur respective de 18,8 M€ et 14,04 M€.
 
@@ -3405,7 +3294,6 @@ sécurité sociale (PLFSS) pour 2022
 [^1]: [1] Décalage constaté sur les années 2018, 2019, 2020 et estimé sur l'année 2021, sur la base de l'annexe au projet de loi de financement de la
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 #### Solidarité, insertion et égalité des chances
 
@@ -3426,7 +3314,6 @@ Le présent article a donc pour objet d’instaurer un nouveau dispositif dans l
 Cet article reprend le dispositif de l’article 3 de la proposition de loi portant diverses mesures de justice sociale adoptée par l’Assemblée nationale en deuxième lecture le 17 juin 2021, afin de permettre son entrée en vigueur dès le 1er janvier 2022, comme s’y est engagée la secrétaire d’État aux personnes handicapées au cours des débats sur cette proposition de loi.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 125 -->
 
 #### Justice
 
@@ -3447,7 +3334,6 @@ Pour mémoire l’enveloppe budgétaire disponible pour revaloriser le budget de
 S’inscrivant dans la perspective de la poursuite de la mise en œuvre des propositions du rapport de la mission Perben, le présent article a pour objectif de revaloriser une nouvelle fois l’UV, faisant ainsi passer son montant de 34 € HT à 36 € HT à compter du 1er janvier 2022.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 #### Relations avec les collectivités territoriales
 
@@ -3492,7 +3378,6 @@ S’inscrivant dans la perspective de la poursuite de la mise en œuvre des prop
 (19) « Ces collectivités bénéficient d’une quote-part égale pour chacune d’elles au produit du montant total de la dotation par le rapport, majoré de 10 %, entre la population de chacune de ces collectivités et la population nationale, sans que l’enveloppe ainsi calculée ne puisse être inférieure à 95 % du montant attribué l’année précédente.»
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 127 -->
 
 ##### Exposé des motifs
 
@@ -3505,7 +3390,6 @@ D’un montant de 48,7 M€, cette fraction de la DSID souffre d’un ciblage p
 Il est ainsi proposé d’harmoniser et de simplifier la gestion de la dotation en confiant son attribution au représentant de l’État dans la région et en conservant un mode unique d’attribution, sur appel à projets, de manière à soutenir efficacement les projets d’investissement au niveau local. Afin d’accompagner la réforme, les modalités de calcul actuelles de la DSID sont préservées et donnent lieu à la constitution d’enveloppes régionales.
 
 <!-- p. 128 -->
-<!-- entete-page: Article 46 : 128 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Réforme des modalités d’attribution de la dotation de soutien aux communes pour la protection de la biodiversité
 
@@ -3544,7 +3428,6 @@ Le comité interministériel aux ruralités de novembre 2020 a prévu le renforc
 Cette dotation participe du verdissement des concours financiers de l’État aux collectivités  territoriales et s’inscrit dans la  continuité de l’Agenda rural et des travaux sur la prise en compte des aménités rurales dans l’action publique qui en ont découlé, ainsi que dans le cadre de la stratégie nationale pour les aires protégées.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 129 -->
 
 Afin d’en élargir l’objet à la valorisation des aménités rurales, le présent article réforme la dotation de soutien aux communes pour la protection de la biodiversité, qui devient une dotation de soutien aux communes pour la protection de la biodiversité et pour la valorisation des aménités rurales, et étend la liste des communes qui en sont bénéficiaires.
 
@@ -3557,7 +3440,6 @@ Cette dotation bénéficiait jusqu’à présent, sous certaines conditions, aux
 \3. procède à d’autres ajustements d’une portée limitée : il substitue le potentiel financier au potentiel fiscal dans la répartition, de manière à mieux refléter la richesse mobilisable par les communes, et prévoit une augmentation progressive sur trois ans du montant subventionné pour les communes devenant éligibles à la dotation du fait d’une adhésion à une charte d’un parc national ou d’un PNR, afin de lisser dans le temps les effets de cette adhésion sur l’enveloppe attribuée et d’en renforcer la prévisibilité.
 
 <!-- p. 130 -->
-<!-- entete-page: Article 47 : 130 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 ###### Répartition de la dotation globale de fonctionnement (DGF)
 
@@ -3604,7 +3486,6 @@ Cette dotation bénéficiait jusqu’à présent, sous certaines conditions, aux
 (21) a) A la première phrase, l’année : « 2021 » est remplacée par l’année : « 2022 » et l’année : « 2020 » est remplacée par l’année : « 2021 » ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 131 -->
 
 (22) b) A la deuxième phrase, les deux occurrences de l’année : « 2021 » sont remplacées par l’année : « 2022 » ;
 
@@ -3653,7 +3534,6 @@ Cette dotation bénéficiait jusqu’à présent, sous certaines conditions, aux
 (44) e) Au 6°, au début de la première phrase, après le mot : « perçu » sont insérés les mots : « par la commune » :
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (45) f) Au dernier alinéa :
 
@@ -3696,7 +3576,6 @@ Cette dotation bénéficiait jusqu’à présent, sous certaines conditions, aux
 (64) C. – Les articles L. 2334-6 et L. 2551-1 sont abrogés.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 133 -->
 
 (65) D. – L’article L. 2336-2, dans sa rédaction issue de l’article 252 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, est ainsi modifié :
 
@@ -3751,7 +3630,6 @@ Cette dotation bénéficiait jusqu’à présent, sous certaines conditions, aux
 (90) b) Les mots : « à l’article L. 2334-6 » sont remplacés par les mots : « au 1° de l’article L. 2334-5 ».
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 (91) E. – L’article L. 2512-28, dans sa rédaction issue de l’article 252 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, est ainsi modifié :
 
@@ -3806,7 +3684,6 @@ Cette dotation bénéficiait jusqu’à présent, sous certaines conditions, aux
 (116) « 1° Les montants perçus ou supportés par les établissements publics territoriaux et la Ville de Paris sont pris en compte pour l’application du 3° ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 135 -->
 
 (117) « 2° Les produits perçus par les établissements publics territoriaux sont pris en compte pour le calcul du rapport mentionné à la deuxième phrase du dernier alinéa. »
 
@@ -3847,7 +3724,6 @@ Le présent article propose plusieurs évolutions des modalités de répartition
 \3. L’article poursuit la réforme du calcul des indicateurs financiers utilisés dans la répartition des dotations et fonds de péréquation engagée dans l’article 252 de la loi de finances pour 2021. Cette réforme vise en premier lieu à tirer les conséquences de la réforme du panier de ressources des collectivités  territoriales prévue à l’article 16 de la loi de finances pour 2020 mais également de la réforme des modalités d’évaluation des locaux industriels prévue à l’article 8 de la loi de finances pour 2021. Ces évolutions, issues des travaux menés par le Comité des finances locales (CFL), visent à tenir compte du nouveau panier de ressources des collectivités (notamment l’attribution de la part départementale de taxe foncière aux communes ; la perception par les EPCI et les départements d’une fraction de taxe sur la valeur ajoutée – TVA – et la création d’un prélèvement sur recettes compensant les pertes de recettes liées à la réforme de l’assiette des locaux industriels) et ainsi retranscrire le plus fidèlement possible le niveau de ressources des collectivités. Le présent article tend ainsi à procéder à plusieurs corrections rédactionnelles aux modifications des indicateurs apportées par la loi de finances pour 2021.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 Il modifie le calcul du potentiel financier de la Ville de Paris afin, notamment, de refléter le pouvoir de taux que celle-ci conserve sur la taxe foncière sur les propriétés bâties (TFPB), à la différence des autres départements. Le potentiel financier de la Ville de Paris, dans son versant communal, est également modifié pour supprimer l’exception consistant à minorer ce potentiel financier du montant de la participation obligatoire de la commune de Paris aux dépenses d’aide et de santé du département de Paris constaté dans le compte administratif de 2007. En effet, cette minoration n’est plus justifiée depuis la création de la Ville de Paris, collectivité à statut particulier. Conformément à la délibération adoptée par le Comité des finances locales (CFL), l’article intègre également plusieurs impositions communales au calcul du potentiel financier des communes, ainsi que du potentiel financier agrégé utilisé pour la répartition du fonds de péréquation des ressources intercommunales et communales (FPIC), afin de renforcer la capacité de ces indicateurs à refléter une image fidèle de la richesse relative des collectivités concernées.
 
@@ -3858,7 +3734,6 @@ Il étend enfin le champ d’application de la fraction de correction intégrée
 \4. L’article propose enfin un ajustement de la répartition du fonds national de péréquation des droits de mutation à titre onéreux perçus par les départements (FNP DMTO), rendu nécessaire par l’évolution du panier de recettes des départements à l’issue de la réforme de la fiscalité locale. La répartition du FNP DMTO fait en effet intervenir le taux de taxe foncière sur les propriétés bâties (TFPB) départemental de l’année précédente. À compter de 2022, ce critère ne pourra plus être utilisé, les départements ne percevant plus de TFPB depuis 2021. Il est proposé de conserver le taux de TFPB adopté en 2020, de manière transitoire en 2022, le temps de trouver, en concertation, une solution plus pérenne en lien avec le CFL et les départements.
 
 <!-- p. 137 -->
-<!-- entete-page: Article 48 : PLF 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 137 -->
 
 ###### Compensation des effets de la baisse des impôts de production sur le dispositif de compensation péréquée
 
@@ -3875,7 +3750,6 @@ Créé par l’article 42 de la loi de finances pour 2014 et codifié à l’art
 Le montant du DCP en année N correspond aux frais de gestion collectés sur le montant N-1 de la TFPB. Ainsi, au regard de la baisse des impôts de production décidée par le Gouvernement en 2021, le DCP devrait connaître une baisse en 2022.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2022 -->
 
 Fait à Paris, le 22 septembre 2021.
 
@@ -3896,7 +3770,6 @@ Olivier DUSSOPT
 # États législatifs annexés
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2022 -->
 
 #### ÉTAT A (Article 19 du Projet de loi) Voies et moyens
 
@@ -4093,10 +3966,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2022 -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 145 -->
 
 <!-- tableau id=p145-t192 pages=145 -->
 - **Titre** : Récapitulation des recettes du budget général
@@ -4131,7 +4002,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2022 -->
 
 <!-- tableau id=p146-t192 pages=146 -->
 - **Titre** : BUDGETS ANNEXES
@@ -4179,7 +4049,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 147 -->
 
 <!-- tableau id=p147-t192 pages=147-150 -->
 - **Titre** : COMPTES D'AFFECTATION SPÉCIALE
@@ -4292,10 +4161,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2022 -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 151 -->
 
 <!-- tableau id=p151-t192 pages=151-152 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -4357,10 +4224,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2022 -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 153 -->
 
 #### ÉTAT B (Article 20 du projet de loi) Répartition, par mission et programme, des crédits du budget général
 
@@ -4603,10 +4468,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2022 -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 159 -->
 
 #### ÉTAT C (Article 21 du projet de loi) Répartition, par mission et programme, des crédits des budgets annexes
 
@@ -4629,7 +4492,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2022 -->
 
 #### ÉTAT D (Article 22 du projet de loi) Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
@@ -4670,7 +4532,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 161 -->
 
 <!-- tableau id=p161-t192 pages=161-162 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -4718,10 +4579,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2022 -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 163 -->
 
 #### ÉTAT E (Article 23 du projet de loi) Répartition des autorisations de découvert
 
@@ -4763,7 +4622,6 @@ Olivier DUSSOPT
 # Informations annexes
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- tableau id=p166-t184 pages=166-167 -->
 - **Titre** : Présentation des recettes et dépenses budgétaires pour 2022 en une section de fonctionnement et une section d'investissement
@@ -4803,10 +4661,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 167 -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 #### Tableaux d’évolution des dépenses et observations générales
 
@@ -4996,7 +4852,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 173 -->
 
 <!-- tableau id=p173-t470 pages=173 -->
 - **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2022 à ceux votés pour 2021 (hors fonds de concours)
@@ -5024,7 +4879,6 @@ Olivier DUSSOPT
 ###### Missions ministérielles
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- tableau id=p174-t117 pages=174-176 -->
 - **Unité** : (en euros)
@@ -5119,10 +4973,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 177 -->
 
 <!-- tableau id=p177-t131 pages=177-178 -->
 - **Unité** : (en euros)
@@ -5185,7 +5037,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- tableau id=p178-t610 pages=178 -->
 |  |  |  |  |  |
@@ -5205,7 +5056,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 179 -->
 
 <!-- tableau id=p179-t117 pages=179-181 -->
 - **Unité** : (en euros)
@@ -5290,10 +5140,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 181 -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- tableau id=p182-t143 pages=182 -->
 - **Unité** : (en euros)
@@ -5310,7 +5158,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 183 -->
 
 <!-- tableau id=p183-t139 pages=183 -->
 - **Unité** : (en euros)
@@ -5364,7 +5211,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- tableau id=p184-t117 pages=184 -->
 - **Unité** : (en euros)
@@ -5410,7 +5256,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 185 -->
 
 <!-- tableau id=p185-t117 pages=185 -->
 - **Unité** : (en euros)
@@ -5434,7 +5279,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- tableau id=p186-t139 pages=186 -->
 - **Unité** : (en euros)
@@ -5509,7 +5353,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 187 -->
 
 <!-- tableau id=p187-t663 pages=187-190 -->
 - **Titre** : Missions ministérielles
@@ -5615,10 +5458,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 191 -->
 
 <!-- tableau id=p191-t139 pages=191 -->
 - **Unité** : (en euros)
@@ -5668,7 +5509,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- tableau id=p192-t130 pages=192 -->
 - **Unité** : (en euros)
@@ -5707,7 +5547,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 193 -->
 
 <!-- tableau id=p193-t205 pages=193 -->
 - **Titre** : 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2022 à ceux votés pour 2021 (budget général ; hors fonds de concours)
@@ -5743,7 +5582,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- tableau id=p194-t148 pages=194-195 -->
 - **Titre** : 4. Tableau d’évolution des plafonds d’emplois
@@ -5825,10 +5663,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 195 -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- tableau id=p196-t162 pages=196 -->
 - **Titre** : 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2022 à celles de 2021
@@ -5876,7 +5712,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 197 -->
 
 <!-- tableau id=p197-t117 pages=197-198 -->
 - **Unité** : (en euros)
@@ -5951,10 +5786,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 199 -->
 
 <!-- tableau id=p199-t194 pages=199-202 -->
 - **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2022 par programme du budget général
@@ -6112,10 +5945,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 203 -->
 
 #### Tableaux de synthèse des comptes spéciaux
 

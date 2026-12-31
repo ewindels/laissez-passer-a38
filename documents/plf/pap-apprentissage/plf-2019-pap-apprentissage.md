@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -83,7 +82,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement national du développement et de la modernisation de l'apprentissage
 
@@ -92,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT NATIONAL DU DÉVELOPPEMENT ET DE LA MODERNISATION DE L'APPRENTISSAGE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement national du développement et de la modernisation de l'apprentissage Mission PRÉSENTATION DU COMPTE PLF 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -123,7 +120,6 @@ La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir p
 Ainsi, 2019 constitue la dernière année de versement aux régions de la ressource régionale pour l’apprentissage.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Financement national du développement et de la modernisation de ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES l'apprentissage Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -143,7 +139,6 @@ Ainsi, 2019 constitue la dernière année de versement aux régions de la ressou
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement national du développement et de la modernisation de l'apprentissage Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2019 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -160,7 +155,6 @@ Les recettes du compte d’affectation spéciale sont constituées de la fractio
 La prévision de recettes du CAS FNDMA pour 2019 a été établie sur le fondement des recettes de taxe d’apprentissage prévues en 2018 et d’une hypothèse de progression de la masse salariale de 3,5 % sur cette même année.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Financement national du développement et de la modernisation de RÉCAPITULATION DES CRÉDITS l'apprentissage Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -176,7 +170,6 @@ La prévision de recettes du CAS FNDMA pour 2019 a été établie sur le fondeme
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement national du développement et de la modernisation de l'apprentissage Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -190,7 +183,6 @@ La prévision de recettes du CAS FNDMA pour 2019 a été établie sur le fondeme
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 787 -->
 
 # Répartition régionale de la ressource consacrée au développement de l'apprentissage
 
@@ -207,7 +199,6 @@ La prévision de recettes du CAS FNDMA pour 2019 a été établie sur le fondeme
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -224,7 +215,6 @@ A ce titre, les modalités de financement de l’apprentissage seront profondém
 L’article L6241-2 du code du travail prévoit le versement d’une part fixe de 1 544,09 M€ aux régions selon une clef de répartition définie ci-dessous. Le programme 787, pour 1 384,54 M€ en 2019, et le complément à la fraction régionale à l’apprentissage permettent d’assurer le versement de cette part fixe aux régions afin d’assurer le financement et le développement de l’apprentissage.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Répartition régionale de la ressource consacrée au développement de PROJET ANNUEL DE PERFORMANCES Programme n° 787 l'apprentissage 15 -->
 
 <!-- tableau id=p015-t150 pages=15 -->
 - **Titre** : Répartition des parts régionales en pourcentages :
@@ -252,7 +242,6 @@ L’article L6241-2 du code du travail prévoit le versement d’une part fixe d
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -277,7 +266,6 @@ L’article L6241-2 du code du travail prévoit le versement d’une part fixe d
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Répartition régionale de la ressource consacrée au développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 l'apprentissage 17 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -300,7 +288,6 @@ L’article L6241-2 du code du travail prévoit le versement d’une part fixe d
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -313,7 +300,6 @@ L’article L6241-2 du code du travail prévoit le versement d’une part fixe d
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -327,7 +313,6 @@ L’article L6241-2 du code du travail prévoit le versement d’une part fixe d
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -360,7 +345,6 @@ L’article L6241-2 du code du travail prévoit le versement d’une part fixe d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -382,7 +366,6 @@ Pour 2019, la fraction de taxe intérieure sur la consommation des produits éne
 La répartition régionale de ce montant est la suivante :
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p022-t156 pages=22 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -395,7 +378,6 @@ La répartition régionale de ce montant est la suivante :
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 790 -->
 
 # Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage
 
@@ -413,7 +395,6 @@ La répartition régionale de ce montant est la suivante :
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -438,7 +419,6 @@ formation d'apprentis et les sections d'apprentissage dans la région ;
 ### INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 Correction financière des disparités régionales de taxe d'apprentissage et OBJECTIFS ET INDICATEURS DE PERFORMANCE incitations au développement de l'apprentissage Programme n° 790 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -486,7 +466,6 @@ Numérateur : Nombre des entrées en contrats d’apprentissage enregistrées su
 Dénominateur : Nombre des entrées en contrats d’apprentissage enregistrées sur l’année N-1..
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -495,7 +474,6 @@ La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel 
 Ces nouvelles modalités de financement seront effectives à compter du 1er janvier 2020 et l’exercice 2019 est la dernière année d’exécution du CAS. De ce fait, la fixation d’une cible pour 2020 n’est pas opportune. Une cible quantitative d’entrées en apprentissage pour l’année 2020 pourra être calculée pour le prochain exercice en prenant en compte l’application des nouvelles dispositions législatives.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 Correction financière des disparités régionales de taxe d'apprentissage et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES incitations au développement de l'apprentissage Programme n° 790 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -520,7 +498,6 @@ Ces nouvelles modalités de financement seront effectives à compter du 1er janv
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -543,7 +520,6 @@ Ces nouvelles modalités de financement seront effectives à compter du 1er janv
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Correction financière des disparités régionales de taxe d'apprentissage et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES incitations au développement de l'apprentissage Programme n° 790 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -556,7 +532,6 @@ Ces nouvelles modalités de financement seront effectives à compter du 1er janv
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -570,7 +545,6 @@ Ces nouvelles modalités de financement seront effectives à compter du 1er janv
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 31 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -603,7 +577,6 @@ Ces nouvelles modalités de financement seront effectives à compter du 1er janv
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 

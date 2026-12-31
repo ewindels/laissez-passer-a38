@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -63,7 +62,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -74,7 +72,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -105,7 +102,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 RÉCAPITULATION DES CRÉDITS Mission Pouvoirs publics 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -140,7 +136,6 @@ Récapitulation des crédits 8
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 Les dispositions de l'article 115 de la loi de finances pour 2002 prévoient que la Présidence de la République produit un document budgétaire destiné à l'information du Parlement. PRÉSENTATION BUDGÉTAIRE
 
@@ -184,7 +179,6 @@ Dès la mi-mai 2012, des décisions ont été prises pour diminuer les dépenses
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 ### CHARGES
 
@@ -233,7 +227,6 @@ Le budget assigné aux cadeaux diplomatiques a été orienté à la baisse dès 
 La ligne « honoraires divers » est très substantiellement réduite par suite de la suppression de la dotation consacrée aux conseils, études et sondages (1,3 millions en 2012).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 Les dépenses d’affranchissement fléchiront grâce à des mesures de meilleure appropriation des procédures. Les correspondances dirigées vers les préfectures seront transférées désormais par messagerie électronique plutôt que par voie postale.
 
@@ -276,7 +269,6 @@ Elles sont ramenées au niveau de l’exécution de l’année 2011. Leur modici
 Les charges exceptionnelles diminuent de 8,57 % par rapport aux prévisions de l’exercice 2012.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 ### ÉQUIPEMENTS ET TRAVAUX
 
@@ -301,7 +293,6 @@ Les prévisions pour ces produits sont globalement stables.
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 Les Questeurs de l’Assemblée nationale et du Sénat, réunis le 24 juillet 2012 en commission commune, sous la présidence de M. Christian Babusiaux, président de chambre à la Cour des comptes, ont arrêté les crédits nécessaires au fonctionnement des assemblées parlementaires et des chaînes parlementaires à inscrire dans le projet de loi de finances pour 2013, respectivement à :
 
@@ -318,7 +309,6 @@ Les crédits des assemblées parlementaires sont répartis au sein de la mission
 - dotation « La Chaîne parlementaire », comportant elle-même deux actions (LCP-AN et Public Sénat). La Commission a disposé des comptes des deux assemblées parlementaires portant sur l’exercice 2011 qui font état des dépenses réalisées et permettent d’éclairer utilement l’examen de leur projet de budget. La régularité des écritures comptables fait l’objet d’un examen par une entité agissant de manière indépendante. Les deux assemblées ont reconduit pour l’exercice 2011, le Conseil supérieur de l’Ordre des experts comptables, assisté de deux cabinets privés. Au terme de cet examen, aucune anomalie significative n’a été relevée. Les deux assemblées ont décidé de reconduire leurs demandes de crédits aux mêmes montants en euros courants que ceux obtenus pour l’année précédente, et de consolider ainsi l’économie de 3 % réalisée sur le budget 2012. Elles ont également choisi d’effectuer des prélèvements sur leurs disponibilités pour financer une partie de leurs dépenses, notamment celles relatives aux investissements. Le budget de chacune des assemblées ne comprend pas, en ressources, les prévisions de produits financiers résultant du placement de la trésorerie et des disponibilités qu’ils contribuent à abonder. Enfin, les dotations destinées aux deux chaînes télévisuelles affichent une baisse de 3,14 % pour La Chaîne parlementaire – Assemblée nationale et une stabilité en euros courants pour Public Sénat. Il est rappelé qu’en application de l’article 2 de la loi du 30 décembre 1999 portant création de La Chaîne parlementaire, « chaque société de programme conclut annuellement avec l’assemblée dont elle relève une convention précisant les modalités d’exécution de sa mission, ainsi que le montant de la participation financière dont elle est dotée par cette assemblée ». Dans les faits, les crédits destinés aux chaînes font aujourd’hui l’objet, en loi de finances, d’une dotation distincte des dotations affectées à chaque assemblée. Les dotations demandées au titre des chaînes sont cependant bien versées par l’État à chacune des assemblées. Leur reversement aux chaînes est ensuite inscrit en charges dans les comptes des assemblées.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -358,7 +348,6 @@ Le projet de budget de l’Assemblée nationale pour 2013 présente une baisse d
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 <!-- tableau id=p020-t113 pages=20 -->
 |  | Budget 2011 | Exécuté 2011 | Taux d’exécution | Budget 2012 | Budget 2013 | Variations 2013 / 2012 › en valeur absolue | Variations 2013 / 2012 › en % |
@@ -396,7 +385,6 @@ Parmi les autres charges, les crédits pour frais de voyages et déplacements au
 Les charges de représentation de l’Assemblée nationale, évaluées à 5 553 800 €, progressent (+18,82 %) en raison, à titre principal, de la reprise d’une activité parlementaire normale et également d’une dépense exceptionnelle liée au déplacement en janvier 2013 des députés français à Berlin afin de célébrer le 50e anniversaire du traité de l’Élysée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 21 -->
 
 Les autres charges parlementaires, soit 5 705 000 € (-11,18 %), comprennent pour l’essentiel les frais de communications téléphoniques des députés et les dépenses d’équipement informatique des députés en circonscription. Les charges de personnel
 
@@ -423,7 +411,6 @@ Les impôts, taxes et versements assimilés, évalués à 3 791 000 €, progres
 La dotation pour charges exceptionnelles et imprévues est ramenée à 430 000 € (-24,43 %).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 ### SECTION D’INVESTISSEMENT
 
@@ -458,7 +445,6 @@ Sur l’ensemble des budgets 2012 et 2013, le prélèvement opéré se monterait
 En conclusion, la dotation demandée à l’État pour 2013 est stable par rapport à 2012, à 517 890 000 €. La diminution prévue des dépenses entre 2012 et 2013 (-10 997 034 €) se traduit par une diminution du niveau du prélèvement sur les disponibilités (-10 760 929 €).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 23 -->
 
 ## SÉNAT
 
@@ -481,7 +467,6 @@ Les charges nettes de la section de fonctionnement ressortent à 317 673 640 €
 La section d’investissement totalise quant à elle 6 375 000 €, soit une hausse de 73,80 % par rapport à l’année précédente. Les comparaisons avec 2011 (8 636 074 €) et avec 2012 (3 668 000 €) ne sont cependant pas pleinement pertinentes compte tenu des annulations d’opérations exceptionnelles déjà mentionnées qui ont eu un impact de 9 500 000 € en 2011 et 15 000 000 € en 2012).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 <!-- tableau id=p024-t152 pages=24 -->
 - **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
@@ -521,7 +506,6 @@ Avec 322 071 040 € contre 324 408 440 € en 2012, les charges brutes diminuen
 Avec le gel en euros courants des indemnités parlementaires, de l’indemnité de résidence et des indemnités de fonction, les crédits affectés globalement au versement des indemnités des sénateurs diminuent légèrement de 0,03 % pour s’établir à 30 986 300 €. Les indemnités de fonction des questeurs ont été réduites de 20 % et celles des autres autorités du Sénat de 3 %. Les indemnités de fonction du président du Sénat et des questeurs avaient été déjà réduites respectivement de 30 % et 20 % en 2009. Toutefois, compte tenu de l’augmentation du nombre de bénéficiaires, à la suite de la création d’un groupe politique, d’une commission permanente et d’une délégation, les crédits des indemnités particulières de fonction (membres du bureau, présidents de commission, etc.) progressent de 3,29 %.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 Les crédits du compte 642 relatif aux rémunérations du personnel titulaire et stagiaire poursuivent la baisse constatée en 2012. Ils diminuent de 3,25 % et passent de 102 753 500 € en 2012 à 99 413 100 € en 2013. Le Budget exécuté de 2011 a fait apparaître une dépense effective de 102 054 932 € sur ce compte, pour une prévision de 100 206 300 €.
 
@@ -554,7 +538,6 @@ Les dépenses de rapatriement du personnel sont budgétées pour 200 000 €, en
 Enfin, les rémunérations d’intermédiaires et honoraires connaissent une nouvelle hausse importante, +49,72 %, (ils avaient doublé entre 2010 et 2011) pour atteindre 2 705 000 €. Cette augmentation forte s’explique principalement par la relance des études d’aménagement de deux immeubles annexes du Sénat.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 A l’inverse, les achats de matériel et équipements, y compris les travaux d’impression, sont en baisse de 8,97 %, à 2 054 000 €, et les locations de 4,16 %, à 2 289 000 €.
 
@@ -585,7 +568,6 @@ Avec un total de 9 991 400 €, les dépenses de rémunération et les charges d
 Les produits divers de gestion courante sont d’un faible montant, soit 135 000 €, et en baisse apparente de 34,15 % par rapport au budget de 2012. En neutralisant la partie de cette baisse qui ne correspond qu’à un simple transfert d’imputation au profit de la direction de la communication du Sénat, les recettes attendues au titre des redevances versées par les concessionnaires du jardin ont été budgétées à un niveau stable.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 <!-- tableau id=p027-t131 pages=27 -->
 - **Titre** : Le tableau suivant résume les différentes évolutions prévues :
@@ -627,7 +609,6 @@ La gestion du musée du Luxembourg a été confiée en 2010 à la Réunion des m
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -652,7 +633,6 @@ La dotation du Sénat ne couvre pas intégralement les besoins d’exploitation 
 Le budget d’investissement devrait pour sa part couvrir différents besoins de renouvellement des matériels techniques, de développement numérique de la chaîne et de réaménagement des fréquences de la TNT.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 29 -->
 
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
@@ -678,7 +658,6 @@ Le budget d’investissement devrait pour sa part couvrir différents besoins de
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 La dotation budgétaire à prévoir dans le projet de loi de finances initiale pour 2013 s’élève à 10,888 M€, en diminution de 1 % par rapport au budget de 2012 (10,998 M€). Elle comprend deux parties :
 
@@ -714,7 +693,6 @@ Les dépenses de travaux correspondent à la poursuite du chantier de rénovatio
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 <!-- tableau id=p034-t150 pages=34 -->
 - **Titre** : Prévisions budgétaires pour l’année 2013 : frais de fonctionnement et frais de justice
@@ -772,7 +750,6 @@ Quant aux charges locatives, la somme de 24 225 € représente :
 Durant l’exécution des deux précédents baux (de 1994 à 2012), le bailleur prenait en charges ces deux taxes. La somme de 2 000 € représente le remboursement au bailleur du contrat d’entretien de l’ascenseur.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 35 -->
 
 ### INDEMNITÉS DES MAGISTRATS
 
@@ -815,7 +792,6 @@ La location de robes d’audience est nécessaire uniquement pour les parlementa
 Les juges parlementaires peuvent prétendre à une indemnité (décret n° 96-692 du 9 mai 1996).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 ### Des frais de justice pour 10 000 €
 

@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Solidarité, insertion et égalité des chances
 
@@ -45,7 +44,6 @@ errata: []
 ###### 6,1 % du budget général hors R&D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 29
 
@@ -56,7 +54,6 @@ Principaux opérateurs :
 - Agence française de l’adoption (AFA)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 5 -->
 
 ## Synthèse
 
@@ -75,7 +72,6 @@ La mission se caractérise par l’importance et le dynamisme de ses dépenses d
 L’autre singularité de la mission réside dans le coût et le poids relatif des dépenses fiscales principales. En 2016, elles représentent 13,7 Md€, soit 85 % des CP exécutés, et quatre d’entre elles ont un coût supérieur à 1 Md€. Le montant des dépenses fiscales de la mission a augmenté de 20 % depuis 2008.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Les principales observations
 
@@ -98,7 +94,6 @@ En l’absence d’une démarche globale d’évaluation et de maîtrise des dé
 [^1]: 1 Le montant total des dépenses relatives aux politiques de solidarité est difficile à établir. Les seuls chiffres globaux disponibles sont relatifs aux prestations sociales versées, qui peuvent être estimées à 77 Md€ en 2014, dont 38 Md€ pour l’État et les collectivités locales, 13 Md€ pour les administrations sociales, et 26 Md€ pour le secteur privés (mutuelles notamment). Cf. introduction de la présente note.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 7 -->
 
 - L’allocation adultes handicapés (9,1 Md€ en exécution 2016) : le nombre de bénéficiaires continue de progresser à un rythme moyen de +2,7 % par an (+19% entre 2010 et 2016). Le montant moyen de l’aide par bénéficiaire, qui avait augmenté de façon importante suite au plan de revalorisation de 25 % sur la période 2008-2012, continue à progresser (+16 % entre 2010 et 2016) ;
 
@@ -117,7 +112,6 @@ Les dépenses relatives à la prime d’activité et à la fin du financement du
 Pour 2017, l’AAH et la prime d’activité peuvent d’ores et déjà être identifiées comme des facteurs de risque importants. Pour la première, la budgétisation 2017 (9,05 Md€) est identique à l’exécution 2016, alors que les dépenses progressent à un rythme annuel compris entre 300 et 600 M€ depuis 2010. Pour la seconde, le budgétisation 2017 (4,34 Md€) est inférieure de 150 à 350 M€ aux estimations de dépense 2016 en année pleine, montants auxquels s’ajoutera une dynamique encore inconnue pour un dispositif aussi récent.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Divers sujets d’exécution, dont une irrégularité au regard de la LOLF
 
@@ -140,7 +134,6 @@ Aucune des trois recommandations de la Cour n’a été mise en œuvre :
 La sous-budgétisation de l’allocation aux adultes handicapés est récurrente et a atteint 446 M€ en 2016, son plus haut niveau depuis 2008, en dépit des prévisions de dépenses disponibles au moment de la LFI.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 9 -->
 
 \2. Établir et transmettre au Parlement le rapport annuel prescrit par l’article L.262-24 du code de l’action sociale et de la famille faisant état de l’équilibre du Fonds national des solidarités actives (FNSA).
 
@@ -163,7 +156,6 @@ Compte tenu des observations réalisées au titre de la gestion 2016, ainsi que 
 \4. Inscrire dès la LFI, sur le seul programme 124, l’ensemble des crédits de fonctionnement et de personnel du SGMAS et des directions d’administration centrale qui lui sont rattachées et, à terme, envisager la fusion des programmes 124 et 155 (recommandation nouvelle).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -186,7 +178,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015... 90 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ......................................................................... 92
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 11 -->
 
 ## Introduction
 
@@ -203,7 +194,6 @@ Ce montant de prestations connaît une dynamique importante depuis plusieurs ann
 [^2]: 2 Le cadrage est très contraint par exemple pour le revenu de solidarité active (RSA), moins pour la prestation compensatrice du handicap (PCH) ou les actions menées dans le cadre de l’aide sociale à l’enfance, dont le contenu et les montants alloués varient selon les départements.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les prestations sociales
 
@@ -224,7 +214,6 @@ Les prestations sociales versées dans le champ de la solidarité constituent un
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 13 -->
 
 Dans ce cadre général, la mission Solidarité retrace les masses budgétaires en jeu dans le budget de l’État relatives à ces différentes politiques. Les crédits budgétaires, de 19,1 Md€ en 2016, sont constitués de dépenses d’intervention à 92 % : il s’agit de dépenses rigides ou de dépenses « de guichet » qui sont versées lorsque le bénéficiaire répond à des conditions définies par des textes (allocation adultes handicapés ou prime d’activité par exemple). À celles-ci s’ajoutent d’importantes masses de dépenses fiscales : elles représentent 13,9 Md€ en 2015, soit 85 % des crédits budgétaires, selon les annexes à la loi de finances3.
 
@@ -249,7 +238,6 @@ La mission Solidarité connaît une augmentation structurelle de son niveau de d
 [^3]: 3 Ce montant présente des limites importantes de fiabilité – voir la partie 2.7.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 L’augmentation perdure entre 2015 et 2016, le montant des crédits budgétaires exécutés atteignant 19,1 Md€ (+17,2% par rapport à 2015, dont 1,6 points à périmètre constant, le reste étant dû à des mesures de périmètre), et celui des dépenses totales 32,7 Md€ (+8,2%).
 
@@ -268,7 +256,6 @@ Le programme 124 constitue le programme support de la mission Solidarité, et é
 [^4]: 4 Sur l’articulation des dépenses fiscales avec les crédits budgétaires, voir partie 2.7.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 15 -->
 
 Les dotations budgétaires de la mission sont de très inégale importance : le programme 157 est prépondérant, et représente à lui seul près des deux tiers des dépenses en 2016.
 
@@ -299,7 +286,6 @@ En définitive, le niveau de dépense de la mission et son évolution sont déte
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
@@ -332,7 +318,6 @@ Cet écart peut être décomposé de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 17 -->
 
 ###### Graphique n° 1 : Budgétisation initiale 2016 de la mission Solidarité (CP, en M€)
 
@@ -345,7 +330,6 @@ La mission a connu d’importants changements de périmètre en LFI 2016. Le mon
 - 2 104 M€ au titre de la mise en place de la prime d’activité (programme 304) : ce nouveau dispositif vise à soutenir l’activité et le pouvoir d’achat des travailleurs, notamment des plus jeunes. Il se substitue à deux dispositifs, simultanément supprimés : le RSA activité, porté par le programme 304 (2 018 M€ en 2015), et la prime pour l’emploi (PPE), dépense fiscale rattachée à la mission Travail et emploi, dont le montant 2015 (2 104 M€) correspond à celui de la mesure de périmètre5 ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - 390 M€ concernant la protection juridique des majeurs (programme
 
@@ -364,7 +348,6 @@ D’importants changements de périmètre sont à nouveau prévus pour 2017 :
 [^5]: 5 Du point de vue des dépenses fiscales, la suppression de la PPE n’a pas été comptabilisée de façon symétrique comme une mesure de périmètre : elle a été traitée, indument, comme une économie. Cf. sur ce point la note d’analyse de l’exécution budgétaire 2016 relative aux dépenses fiscales.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 19 -->
 
 - Mesure de périmètre entrante de 1,3 M€ (programme 124), pour la poursuite de la régularisation des mises à disposition à la DGOS.
 
@@ -393,7 +376,6 @@ La Cour a recensé une dépense nouvelle principale et une économie :
 La programmation initiale de la mission est réalisée intégralement en AE=CP, à l’exception du fonctionnement des services et des affaires immobilières portés par le programme 124. Sur ces deux actions, les CP sont supérieurs aux AE pour un total de 10,3 M€, compte-tenu essentiellement des calendriers d’engagement et de décaissement des baux de location immobilière.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### 1.2 La gestion des crédits
 
@@ -421,7 +403,6 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### 1.2.1 Les mises en réserve
 
@@ -452,7 +433,6 @@ La mise en réserve de précaution a été constituée conformément aux disposi
 [^6]: 6 Les réserves s’élevaient à 1,19 Md€ en AE/CP en gestion 2015.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 23 -->
 
 - Les crédits destinés aux maisons départementales des personnes handicapées (MDPH), dont le gel a été déporté sur la ligne relative à l’allocation aux adultes handicapés ;
 
@@ -479,7 +459,6 @@ Les reports d’AE et CP de 2015 et 2016 sont plus faibles que ceux de 2014 sur 
 [^7]: 7 Bien que la réserve ne soit pas affectée aux dispositifs, ce « redéploiement » peut sembler artificiel compte tenu de la sous-budgétisation constatée de la prime d’activité (cf. partie 2.3.1). Il a permis de n’afficher qu’un seul motif d’ouverture en LFR, sur ce dernier dispositif.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 1.2.2.2 Des rattachements de fonds de concours et d’attribution de produits très limités
 
@@ -504,7 +483,6 @@ Tous les programmes sont concernés mais elles portent principalement sur le pro
 De plus, 50 M€ ont été annulés sur le programme 304 sur le dispositif d’aide à la réinsertion familiale et sociale des anciens migrants (ARFS), qui n’a pas atteint pour sa première année de mise en œuvre son rythme initialement prévu.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 25 -->
 
 ##### 1.2.3 Les transferts et virements en gestion
 
@@ -521,7 +499,6 @@ Deux arrêtés de répartition de novembre (+0,2 M€ en AE/CP du programme 551-
 [^8]: 8 Ce dernier transfert est la contraction d’un transfert entrant de +2,5 M€ en provenance du programme 182- Protection judiciaire de la jeunesse de la mission Justice pour le financement du dispositif pour les mineurs isolés étrangers, et d’un transfert sortant de -0,24 M€ des crédits relatifs à l’économie sociale et solidaire, ne relevant plus du programme 304, vers le programme 134 –Développement des entreprises et tourisme de la mission Économie. 9 Décret n° 2016-352 du 24 mars 2016
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Deux mouvements de fongibilité ont été réalisés au cours de la gestion 2016 :
 
@@ -544,7 +521,6 @@ L’écart entre crédits initiaux et exécution s’explique par les facteurs s
 - Des économies constatées, pour 179 M€, correspondant notamment aux annulations en décret d’avance (116 M€).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 27 -->
 
 ###### Graphique n° 3 : Facteurs explicatifs de l’exécution (en M€)
 
@@ -559,7 +535,6 @@ Le tableau ci-dessous montre qu’à périmètre courant, le total des CP consom
 À périmètre constant, en retraitant les programmes 304 et 214 en 2015 et en excluant les fonds de concours et attribution de produits en 2015 et 2016 sur l’ensemble des programmes, l’augmentation des crédits consommés est de 307 M€ (+1,6 %).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t194 pages=28 -->
 - **Titre** : Tableau n° 7 :  Comparaison exécution 2016/exécution 2015 (CP, M€)
@@ -594,7 +569,6 @@ Compte tenu des changements de périmètre intervenus depuis lors, la norme LPFP
 [^10]: 10 Pour le périmètre, le programme 304 a été revu en exécution 2015 en raison des importants changements de périmètre intervenus sur celui-ci : ajout des dépenses effectuées par la sécurité sociale au titre de la protection juridique des majeurs (+379,5 M€) et des dépenses fiscales liées à la prime pour l’emploi (dernière estimation 2016 figurant au PAP 2017 du programme 102- Accès et retour à l’emploi de la mission Travail et emploi soit 2 129 M€). Il n’a pas été tenu compte de la création de l’ARFS pour laquelle aucune dépense n’a eu lieu en 2016. En exécution 2015, 3,2 M€ ont été ajoutés sur le programme 124 afin de tenir compte de la mesure de périmètre intervenue en 2016 (agents contractuels mis à disposition de la DGOS).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 29 -->
 
 <!-- tableau id=p029-t194 pages=29 -->
 - **Titre** : Tableau n° 9 :  Comparaison LPFP – LFI 2016
@@ -636,7 +610,6 @@ Ce dérapage se compose de 446 M€ de sous-budgétisation de l’AAH, de 380 M�
 [^11]: 11 Il s’agit des économies de constatation au format LPFP, c’est-à-dire les économies de constatation en exécution vues plus haut (179 M€), recalculées au périmètre LPFP (-42 M€), auxquelles sont ajoutées les économies prévues en LFI par rapport à la norme LPFP (140 M€).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Économies au sens de la LPFP
 
@@ -649,7 +622,6 @@ Source : Cour des comptes
 En raison de la structure même des dépenses de la mission, constituées à plus de 92 % de crédits d’intervention, les reports sont peu importants au regard des dépenses de l’année 2016 (0,05% des CP consommés) et concentrés sur le programme 124. Le tableau ci-dessous précise les montants des charges à payer constatées au 31 décembre pour les années 2015 et 2016. Celles-ci atteignent près de 2 Md€ à fin 2016.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 31 -->
 
 <!-- tableau id=p031-t206 pages=31 -->
 - **Titre** : Tableau n° 11 :  Charges à payer des programmes de la mission Solidarité (en €, au 31 décembre 2016)
@@ -688,7 +660,6 @@ Le choix de ce calendrier de décaissement a donc conduit à minorer les dépens
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Selon le CBCM, le total des restes à payer à fin 2016 s’élève à 190,9 M€ soit une diminution de 11 % par rapport à 2015. 97,2 % de ces restes à payer 2016 sont rattachés au programme 124. Sur les autres programmes, les restes à payer sont résiduels en raison de la structure des dépenses, qui sont constituées quasi-exclusivement de dépenses d’intervention.
 
@@ -707,7 +678,6 @@ Aujourd’hui, ni le ministère ni la direction du budget, ne sont en mesure d�
 Quant au programme 157, la principale incertitude concerne la sous-budgétisation récurrente de l’allocation aux adultes handicapés (AAH). En effet, depuis 2008, les crédits inscrits en LFI sont systématiquement inférieurs aux dépenses constatés. Chaque année, cet écart est comblé en gestion par une ouverture de crédits en LFR. Celle-ci a atteint son maximum en 2016 avec une ouverture de 424 M€, du même ordre de grandeur que la sous-budgétisation de 446 M€ prévue en LFI. Le montant prévu en LFI 2017 est de 9 052 M€, soit le niveau de la dépense 2016 : compte tenu de la dynamique du nombre de bénéficiaires et de la revalorisation annuelle de l’allocation, de nouveaux dépassements sont à prévoir.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -737,7 +707,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 35 -->
 
 La consommation du plafond d’emplois en 2015 s’élève à 10 326 ETPT pour un plafond d’emploi autorisé, après transfert en gestion de 34 emplois de délégués du préfet dans les quartiers prioritaires de la politique de la ville (décret 2015-1596), à 10 339 ETPT, soit un solde positif de + 13 ETPT.
 
@@ -765,7 +734,6 @@ En 2016, le schéma d’emplois prévu s’établit à -150 ETP. Il est le résu
 [^12]: 12 Entre le PLF 2016 et la LFI 2016, les ETPT ont été augmentés de 23 afin de permettre au ministère des affaires sociales de recruter directement 22 agents de la fonction publique hospitalière en poste à la Direction générale de l’offre de soins (DGOS) dont le contrat se termine en 2016. 13 Il faut ajouter à ces délégués du préfet le transfert de 2 ETPT en provenance de la mission Économie afin de renforcer les moyens dédiés au CEPS (Comité économique des produits de santé) et un transfert sortant vers les services du 1er ministre au titre de la contribution du ministère aux plates-formes régionales des achats de l’État.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le niveau de réalisation du schéma d’emploi se situe 23 ETP au-dessus du mandat de LFI. Ce dépassement a été opéré avec l’accord du ministère chargé des finances, à hauteur de 21 ETP, pour la constitution des cabinets de la ministre de la famille, de l’enfance et des droits des femmes et de la secrétaire d’État chargée de la ville suite au remaniement ministériel de février 2016.
 
@@ -798,7 +766,6 @@ Le tableau ci-dessous récapitule les crédits de titre II inscrits en loi de fi
 Les dépenses relatives au personnel au titre de l’année 2016 s’élèvent à 723,6 M€ dont 201,2 M€ au titre du CAS Pensions et 522,4 M€ hors CAS Pensions (en 2015 ces dépenses atteignaient 725 M€ dont 520 M€ au titre des crédits hors CAS Pensions et 205 M€ au titre des crédits relatifs au CAS Pensions). Globalement, les dépenses du titre II ont diminué de 0,2 % entre 2015 et 2016.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 37 -->
 
 Les éléments relatifs à la décomposition de l’évolution de la masse salariale pour 2016 transmis par le ministère des affaires sociales sont détaillés dans le tableau ci-dessous :
 
@@ -832,7 +799,6 @@ Les éléments relatifs à la décomposition de l’évolution de la masse salar
 L’évolution de la consommation des crédits de titre II hors CAS Pensions constatée entre 2015 et 2016 s’explique notamment par l’impact du schéma d’emploi, l’écart de GVT solde, l’augmentation de la valeur du point de la fonction publique (+ 0,6 % au 1er juillet 2016) et à la mise en place de la nouvelle indemnité spéciale versées aux conseillers techniques et sportifs (2,65 M€ sur la ligne « autres » de « autres variations des dépenses de personnel »).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Aucun mouvement entre les crédits du CAS Pensions et les crédits hors CAS Pensions n’a eu lieu en gestion 2016.
 
@@ -861,7 +827,6 @@ L’écart de plus de 10 M€ en CP entre les crédits inscrits en LFI et les d�
 a) Un transfert entrant de 25 M€ d’AE et 37,3 M€ de CP en provenance du programme 155 – Conception, gestion et évaluation des politiques de l’emploi et du travail de la mission Emploi et travail – soit près de 27 % des CP inscrits en LFI hors titre II sur le programme 155 (et près de 20 % des AE). Ainsi, depuis fin 2013, la réorganisation des administrations centrales support des ministères chargés du travail, de la santé et des affaires sociales14 a eu pour conséquence la mutualisation des moyens qui se traduit, en gestion, depuis 2014, par le transfert du programme 155 vers le programme 124 de crédits finançant des moyens logistiques de l’administration centrale et de la partie mutualisée des dépenses informatiques. Ce transfert vise à couvrir l’ensemble des dépenses de fonctionnement courant, des dépenses immobilières, dépenses de bureautique, d’infrastructures informatiques et projets et maintenance applicative destinés aux directions support d’administration centrale des trois ministères du champ social.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 39 -->
 
 La mutualisation des moyens pourrait être renforcée par la fusion des programmes 124 et 155, ou au minimum de leurs crédits de fonctionnement. En effet, le cloisonnement des crédits (notamment les frais de justice, contentieux, formation, action sociale, mises à disposition…) ne facilite pas la gestion et n’est pas cohérente avec la décision de créer un secrétariat général unique des ministères chargés des affaires sociales. On peut par ailleurs noter que le programme 124 regroupe les crédits support de la mission Santé – qui ne comporte donc aucun programme support. Cette solution a été refusée jusqu’à présent par le cabinet du ministère chargé du travail.
 
@@ -870,7 +835,6 @@ b) Un transfert sortant de 5,8 M€ en AE/CP à destination du programme 333 –
 [^14]: 14 La Direction de l’administration générale et de la modernisation des services (DAGEMO) a été remplacée par trois directions spécialisées : la direction des finances, des achats et des services (DFAS), la direction des ressources humaines (DRH) et la direction des systèmes d’information (DSI). 15 Compte-tenu des spécificités régionales, seules 8 directions régionales et départementales ont été constituées en 2016 à côté de 5 directions régionales de la jeunesse, du sport et de la vie associative en métropole et 5 directions de la jeunesse, des sports et de la cohésion sociale en outre-mer.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les dépenses de fonctionnement sont passées de 193 M€ en 2015 à 179,2 M€ en 2016, soit une baisse de 13,8 M€ (7,2%).
 
@@ -898,7 +862,6 @@ Pour interpréter ces chiffres en termes d’économies, il est nécessaire de l
 [^16]: 16 Les crédits de l’action 13 ont été transférés au programme 304 et au programme 204 de la mission Santé en 2015.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 41 -->
 
 ### 2.3 Les dépenses d’intervention
 
@@ -932,7 +895,6 @@ Les dépenses d’intervention du programme 304 progressent fortement : elles pa
 [^17]: 17 Les dépenses d’intervention des programmes 137 et 124 ne représentent que 32,6 M€ en 2016. Elles financent essentiellement, d’une part un réseau d’associations locales et nationales, partenaire du ministère chargé du droit des femmes, et des associations favorisant l’égalité professionnelle entre les hommes et les femmes et, d’autre part, des contributions volontaires à des organismes internationaux, une subvention de 2,5 M€ à Expertise France et des partenariats pour la réalisation d’études et de recherches.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t206 pages=42 -->
 - **Titre** : Tableau n° 19 :  Les principales dépenses d’intervention de la mission Solidarité (CP, en M€)
@@ -959,7 +921,6 @@ Plusieurs réformes importantes sont intervenues en 2016 sur le champ des dépen
 [^18]: 18 Y compris les 10 M€ de fonds de concours en provenance de la CNSA
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 43 -->
 
 ##### 2.3.1 La lutte contre la pauvreté : la dynamique de la prime d’activité et les autres dispositifs
 
@@ -978,7 +939,6 @@ a) Le dispositif est monté en charge plus rapidement que dans les hypothèses r
 [^19]: 19 Cf. l’étude d’impact de la loi de modernisation du dialogue social selon laquelle la PPE et le RSA n’ont pas atteint leurs objectifs. 20 La CNAF a enregistré une dépense comptable de 4,58 Md€ sur 12 mois, qui ne tient pas compte des indus et rappels qui interviennent a posteriori.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - Contrairement au RSA-activité, le dispositif est ouvert à tous les travailleurs dès 18 ans ;
 
@@ -1007,7 +967,6 @@ La couverture du montant des dépenses non prévues a nécessité l’ouverture 
 [^21]: 21 La note mensuelle du 20/01/2017 relative à la montée en charge de la prime d’activité au 30 décembre 2016 sur le champ CAF France entière, hors MSA, précise que 4 millions de foyers sont éligibles à la prime d’activité, ce qui représente 5,6 millions d’actifs et 11 millions de personnes au total y compris les enfants. 22 L’ouverture en collectif porte uniquement sur la prime d’activité. Cela correspond toutefois à un effet d’affichage – cf. sur ce point la partie 1.2.1.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 45 -->
 
 La dépense 2017 est estimée à 4,34 Md€. La direction du budget estime cependant qu’il est difficile, pour l’instant, d’anticiper les dépenses futures de la prime d’activité. La prise en compte de plusieurs exercices serait nécessaire selon elle.
 
@@ -1024,7 +983,6 @@ Le Fonds national des solidarités actives (FNSA), structure dépourvue de la pe
 Ses recettes sont composées d’une subvention d’équilibre versée par l’État, et du produit de la taxe sur la contribution exceptionnelle.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t194 pages=46 -->
 - **Titre** : Tableau n° 20 :  Compte de résultat du FNSA
@@ -1064,7 +1022,6 @@ Dans le PLF 2016, les dépenses et les recettes prévues pour le FNSA s’éleva
 Le montant de la subvention inscrit en LFI s’est donc avéré insuffisant pour couvrir les dépenses 2016. Il a été procédé à un dégel partiel de la réserve de précaution de la prime d’activité qui a été redéployée vers le FNSA à hauteur de 205 M€, d’où un montant total de subvention versé au FNSA de 631 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 47 -->
 
 Ce montant est sans commune mesure avec celui de l’exercice 2015 quand le FNSA assurait le versement du RSA-activité aux organismes de sécurité sociale (dépenses de 2 726 Md€ en 2015). La création de la prime d’activité ne justifiant plus l’existence d’un fonds ad hoc, le FNSA est supprimé à partir de 2017 (article 152 de la LFI 2017). Le financement de ses activités résiduelles (primes de Noël, RSA-jeunes) est assuré depuis le 1er janvier 2017 directement par le budget de l’État, qui reprend à sa charge l’ensemble des droits et obligations du fonds (notamment la dette de 98 M€ vis-à-vis des organismes de sécurité sociale).
 
@@ -1085,7 +1042,6 @@ L’année 2016 a été marquée par les difficultés rencontrées au titre de l
 [^23]: 23 Le fonds d’aide aux plus démunis (FEAD) a mis 499 M€ à disposition de la France pour la période 2014-2020 pour financer l’achat, le stockage et le transport de denrées alimentaires.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 En mars 2016, la Commission européenne a diligenté un audit sur la gestion du FEAD par FAM qui a mis en lumière des dysfonctionnements suffisamment importants pour qu’elle envisage de ne pas répondre aux futurs appels de fonds, si aucune mesure correctrice suffisante n’est prise d’ici là25. Les appels de fonds sont donc suspendus pour les campagnes en cours, qui concernent les années 2014 à 2016. Selon la DGCS, le calendrier des mesures correctives à déployer laisse à penser que la reprise des versements pourrait avoir lieu en 2017.
 
@@ -1102,7 +1058,6 @@ Aucune dépense n’a été effectuée au titre de cette aide en 2016 sur le bud
 [^24]: 24 Cette convention cadre est complétée en annexe 2 par une convention financière annuelle conclue entre la DGCS et FranceAgriMer. 25 Dans un courrier adressé au Représentant permanent, la direction générale chargée des affaires sociales et de l’inclusion de la Commission européenne indique qu’elle « [se] verrait dans l’obligation […] d’interrompre les délais de paiement pour toutes les déclarations présentées dans le cadre du programme opérationnel, si [la France] ne prend pas les mesures nécessaires ».
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 49 -->
 
 En raison de la faible demande constatée en 2016, la dotation de l’ARFS a été ramenée à 10 M€ en LFI 2017.
 
@@ -1123,7 +1078,6 @@ Les résultats 2016 ne doivent cependant pas masquer la forte dynamique de ces d
 [^26]: 26 Ces constats viennent prolonger ceux réalisés dans le cadre de la communication de la Cour des comptes à la Commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale : « La protection juridique des majeurs,
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t206 pages=50 -->
 - **Titre** : Tableau n° 22 :  Évolution du nombre de mesures et de la dépense relative à la protection juridique des majeurs
@@ -1149,7 +1103,6 @@ En LFI 2016, 14,0 M€ ont été prévus à ce titre sur le programme 304. Le di
 une réforme ambitieuse, une mise en œuvre défaillante » (septembre 2016). La Cour y constatait notamment que « le coût global du dispositif n’est pas maîtrisé ». 27 Fin 2014, le Gouvernement a confié au Fonds national de financement de la protection de l’enfance (FNFPE) le versement des crédits aux départements via l’Agence de services et de paiement. 28 Le décret 2016-840 précise que le remboursement des dépenses engagées par les départements est forfaitaire, soit 250 € par jour et par jeune dans la limite de cinq jours. Il étend ces dispositions aux DOM.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 51 -->
 
 ministère de la justice. Les dépenses constatées se sont élevées à 16,5 M€ en 2016, contre 9,5 M€ en 2015.
 
@@ -1180,7 +1133,6 @@ Cette participation de l’État justifie deux indicateurs de performance relati
 or, il est en moyenne de 4,4 mois pour les adultes en 2012, 2013 et 2014 (dernière année connue). Pour les enfants, ce délai est de 3,1 mois en 2012 et de 3,2 mois en 2013 et 2014 – chiffres moyens qui ne renseignent pas, au demeurant, sur le respect du délai légal d’instruction des dossiers individuels ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 - La qualité de décision des CDAPH : les différences d’attribution de l’AAH d’un département à l’autre sont supérieures à la cible, que ce soit pour les premières attribution ou pour le renouvellement de l’AAH.
 
@@ -1197,7 +1149,6 @@ Les dépenses d’AAH connaissent une très forte dynamique. Leur montant total 
 [^29]: 29 L’AAH peut être attribuée sur le fondement de deux articles du code de la Sécurité sociale : le L.821-1, pour les personnes présentant un taux d’incapacité permanente d’au moins 80 %, et le L.821-2 pour les personnes présentant un taux d’incapacité compris entre 50 et 79 % et une restriction substantielle et durable d’accès à l’emploi. Selon qu’elle est fondée sur ce premier ou second article, l’AAH versée est désignée sous les termes respectifs d’« AAH 1 » et d’« AAH 2 ».
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 53 -->
 
 <!-- tableau id=p053-t194 pages=53 -->
 - **Titre** : Tableau n° 24 :  Évolution de l’AAH et de ses déterminants
@@ -1227,7 +1178,6 @@ b) Concernant le nombre de bénéficiaires, plusieurs facteurs sous-tendent l’
 - les interactions entre minimas sociaux, et notamment un basculement des bénéficiaires du RSA vers l’AAH : dans ses réponses à la Cour, la DGCS souligne qu’elle « a pu constater dans certains territoires une porosité entre l’AAH et le RSA et un rebond des dépenses d’AAH 2 qui pourraient s’expliquer par certaines pratiques d’attributions départementales dans un contexte de baisse de la dotation de l’État allouée aux collectivités territoriales » ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 - des pratiques d’attribution différentes selon les CDAPH, où l’État, par ailleurs financeur exclusif de la prestation, est représenté minoritairement. Ce phénomène est souligné par la DGCS et par la direction du budget.
 
@@ -1252,7 +1202,6 @@ Les résultats de performance du programme 157 – Handicap et dépendance indiq
 Les initiatives prises par l’État dans le but de mieux maîtriser l’évolution de la prestation sont, de fait insuffisantes. Le pilotage de l’AAH lancé par la DGCS en 2010, qui a abouti à la constitution d’un réseau de référents AAH et à des rencontres annuelles de nombreux acteurs publics concernés par l’AAH (DGEFP, CNAF, CCMSA, CNSA notamment) donne des résultats peu satisfaisants. De nouvelles initiatives, du même ordre, sont prévues en 2017 : élaboration d’un guide pratique AAH afin d’harmoniser les pratiques, programme de formation de l’ensemble des acteurs intervenant dans l’attribution de l’AAH pour assurer une meilleure allocation de la prestation.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 55 -->
 
 Il est contraire à toute logique élémentaire de bonne utilisation des deniers publics que la personne publique financeur, ici l’État, ne prenne part que de façon minoritaire à la décision d’attribution.
 
@@ -1279,7 +1228,6 @@ Elle provient d’abord des hypothèses retenues pour la construction du PLF, co
 Par ailleurs, une économie de 142 M€ était attendue de deux réformes du dispositif : l’alignement des modalités de prise en compte des capitaux dans la base ressources avec celles valables pour le RSA (94 M€) et l’harmonisation du plafond de calcul de l’AAH pour les couples avec le plafond de calcul du RSA (48 M€). L’abandon de ces réformes pendant la discussion parlementaire du PLF a été faite sans révision à due concurrence des crédits prévus au budget.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Pour 2017, le montant prévu en LFI est de 9 052 M€, soit le niveau observé pour l’exécution 2016. Compte tenu de la dynamique du nombre de bénéficiaires30 et de la revalorisation annuelle, un nouveau dépassement est donc à prévoir.
 
@@ -1308,7 +1256,6 @@ Le coût total de l’ASI a diminué de 251,3 M€ en 2010 à 248,7 M€ en 2015
 [^30]: 30 Selon la DREES, fin 2018, le nombre d’allocataires serait compris entre 1 120 600 et 1 136 200.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 57 -->
 
 Cette évolution est ralentie par le recul de l’âge légal de départ à la retraite, et donc du basculement éventuel vers l’ASPA ;
 
@@ -1339,7 +1286,6 @@ Depuis 2008, les crédits ouverts en LFI ont systématiquement couvert les dépe
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### 2.3.3.3 L’incitation à l’activité professionnelle
 
@@ -1366,7 +1312,6 @@ En 2016, le montant prévu en LFI, de 1 477,2 M€, a été ramené à 1 469,3 M
 - une progression moyenne de la dotation à la place de 0,5 %, se décomposant en 0,57 % s’agissant de la masse salariale (qui représente 71% de la dotation globale) et de 0,2 % s’agissant de l’effet prix sur les autres facteurs (qui représentent 29 % de la dotation globale).
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 59 -->
 
 Le coût moyen par place, pour l’État, passe ainsi de 12 266 € en 2015 à 12 323 € en 2016.
 
@@ -1396,7 +1341,6 @@ Les personnes handicapées travaillant en ESAT bénéficient d’une rémunérat
 La part servie par les ESAT à partir de la valeur ajoutée de production est relativement stable (10,78 % en 2016), de même que le nombre de places en établissement. Le montant de l’aide au poste, en exécution, progresse donc essentiellement depuis plusieurs années du fait de la revalorisation du SMIC et des cotisations patronales. En revanche, une baisse est constatée entre 2015 et 2016 (-12,2 M€, soit -1 %) : cette évolution est en cours d’expertise par la DGCS, qui estime à ce stade qu’il s’agit d’un retard de paiement (qui viendrait donc augmenter les charges à payer) et non d’un ralentissement du dispositif.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Au total, la rémunération garantie, part État comprise, est en moyenne de 60,95 % du SMIC en 2015.
 
@@ -1425,7 +1369,6 @@ Le budget des ARS, d’un montant de 1,2 Md€ en 2015, est composé de trois ty
 - Les charges de personnel sont constantes sur 2013-2015 et ne perdent que 1 % entre 2015 et 2016, malgré un schéma d’emploi prévoyant une réduction supérieure ou égale à 100 ETP chaque année (voir ci-dessous) ;
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 61 -->
 
 - les charges de fonctionnement augmentent de 6 % entre 2013 et 2015, puis diminuent de 10 % entre 2015 et 2016 ;
 
@@ -1447,7 +1390,6 @@ Le budget des ARS, d’un montant de 1,2 Md€ en 2015, est composé de trois ty
 [^31]: 31 Institué par la loi de financement de la sécurité sociale de 2012, le FIR a été doté en 2016 de 3,2 Md€, financés à 94 % par l’Assurance maladie et à 6 % par l’État et la Caisse nationale de solidarité pour l’autonomie. La gestion du FIR sous forme de budget annexe à compter de 2016 a été décidé par la LFSS pour 2015 (article 56).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### L’impact budgétaire de la réforme territoriale sur le réseau des ARS
 
@@ -1470,7 +1412,6 @@ La subvention pour charge de service public versée aux ARS par la mission Solid
 [^32]: 32 Circulaire relative à la gestion budgétaire et comptable publique des organismes et des opérateurs de l’État pour 2016 : taux de 8 % pour les dépenses HT2 et de 0,5 % pour les dépenses de personnel. Les parts respectives des enveloppes de personnel et de
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 63 -->
 
 <!-- tableau id=p063-t245 pages=63 -->
 - **Titre** : Tableau n° 33 :  Subvention pour charge de service public aux ARS (en k€)
@@ -1489,7 +1430,6 @@ Si l’on exclut les ressources fléchées sur les interventions, le fonds de ro
 fonctionnement hors charges calculées et hors dispositifs d’intervention se basent sur le budget initial 2015 des ARS.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t206 pages=64 -->
 - **Titre** : Tableau n° 34 : Fonds de roulement des ARS hors budget annexe FIR au 31/12/2016 (comptes financiers 2016)
@@ -1508,7 +1448,6 @@ En 2016, les ARS emploient 8 410 ETPT sous plafond, soit un chiffre du même ord
 De 2013 à 2015, le schéma d’emploi des ARS prévoit la suppression de plus de 100 ETP par an. Un schéma d’emploi de -100 ETP est également appliqué pour l’exercice 2016, troisième diminution la plus forte parmi l’ensemble des missions du budget de l’État, après les missions « Écologie, développement et mobilité durables » (-386 ETP) et « Agriculture, alimentation, forêt et affaires rurales » (-309 ETP).
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 65 -->
 
 <!-- tableau id=p065-t194 pages=65 -->
 - **Titre** : Tableau n° 35 :  Plafond d’emploi et schéma d’emploi des ARS
@@ -1534,7 +1473,6 @@ La subvention pour charges de service public versée à l’AFA en 2016 s’éta
 Avec 27 ETPT sous plafond en 2016, l’agence ne sature pas son plafond d’emplois (31 ETPT), tout comme l’année dernière.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Tableau n° 36 : Subvention (en k€) et plafond d’emploi (ETPT)
 
@@ -1573,7 +1511,6 @@ Ces six projets portent sur la gestion des données numériques dans le champ so
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 67 -->
 
 ### 2.7 Les dépenses fiscales
 
@@ -1600,7 +1537,6 @@ Les mesures législatives spécifiquement adoptées dans le champ de la mission 
 [^33]: 33 Ce montant présente des limites importantes de fiabilité : la Cour a, à de nombreuses reprises, souligné les lacunes relatives au recensement des dépenses fiscales dans les annexes à la loi de finances, et leur éclatement dans les comptes nationaux. Cf. partie 2.7.2.2.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 - l’adoption par amendement à la LFI 2016 d’une sortie en sifflet de l’exonération de taxe d’habitation et de taxe foncière en faveur de certains foyers de condition modeste (n°050101 et n°070101), et la prorogation de ces exonérations pour d’autres contribuables. Ce dispositif, entré en vigueur en 2015, a pour effet de minorer les économies qui auraient été constatées à droit constant, pour un montant de 145 M€ en 2015, 215 M€ en 2016 et indéterminé les années suivantes.
 
@@ -1628,7 +1564,6 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### 2.7.1.3 Des facteurs d’évolution non analysés
 

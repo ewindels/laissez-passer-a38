@@ -28,7 +28,6 @@ errata: []
 # Note d’analyse de l’exécution budgétaire
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ### Avant-propos
 
@@ -37,7 +36,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 3 -->
 
 ### Mission Travail et emploi
 
@@ -54,7 +52,6 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 Source : Cour des comptes d’après données budgétaires
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 5 -->
 
 ### Synthèse
 
@@ -77,7 +74,6 @@ L’exécution 2021 de la mission s’élève ainsi à 20 196 M€ en AE et 17 6
 Hors relance, la mission est en sur-exécution des crédits de paiement de 2 956 M€ par rapport à la LFI, notamment du fait de la subvention exceptionnelle de 2 Md€ à France compétences, introduite en deuxième loi de finances rectificative et, plus habituellement, sous l’effet du fonds de concours lié au plan d’investissement dans les compétences. Le financement de cette subvention a été imputé au programme 103, alors qu’en LFI 2021 une première subvention de 750 M€ avait été financée par le programme 364, au titre de la relance. Au regard des crédits disponibles, la mission est en revanche en sous-exécution de 1 653 M€ (- 9 %), principalement du fait du programme 103, en raison, comme l’année précédente, d’une sous-exécution du PIC (- 1 152 M€).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 En tenant compte des crédits du plan de relance, la sur-exécution des crédits de paiement est portée à 4 138 M€ par rapport à la LFI, du fait des transferts de 439 M€ sur le programme 102 et de 743 M€ sur le programme 103, destinés à financer des contrats aidés et des allocations à destination des jeunes, ainsi qu’à abonder le PIC et le Fonds national pour l’emploi (FNE-Formation). Les crédits de relance sont en sous-exécution de 203 M€ au regard des crédits disponibles à ce titre sur les programmes 102 et 103 (- 14 %) du fait de la sous-consommation des crédits alloués au FNE-Formation et aux contrats aidés.
 
@@ -92,7 +88,6 @@ La multiplication des dispositifs mis en place dans le cadre du plan de relance 
 Du point de vue de la mission Travail et emploi, le choix fait de transférer une partie des crédits du programme 364 sur les programmes 102 et 103 est le bon : il permet une unité de gestion, tout en garantissant la lisibilité et la traçabilité du plan de relance, des règles d’imputation spécifiques étant fixées aux différents dispositifs. Les transferts n’ont eu lieu que pour les mesures pour lesquelles ils étaient indispensables, afin de ne pas obérer la capacité de réallocations au sein du programme 364. Ainsi, une partie des crédits relatifs à l’emploi et à la formation professionnelle sont restés au sein de la mission Plan de relance et gérés en délégation par la DGEFP.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 7 -->
 
 L’existence de plusieurs supports budgétaires, avec des règles d’imputation parfois complexes et faisant le plus souvent l’objet d’un suivi extracomptable, a conduit à des erreurs d’imputations budgétaires dans le système d’information Chorus dans une proportion sans rapport avec les exercices précédents, sachant que c’était déjà un point de faiblesse de la mission rencontré avec le PIC.
 
@@ -103,7 +98,6 @@ La sous-exécution de 1 152 M€ sur le PIC est liée comme les années précéd
 Les dépenses fiscales représentent un coût estimé à 9 783 M€, soit l’équivalent des deux tiers des dépenses budgétaires. Le coût estimé a peu évolué en 2020 (+ 0,6 %), la légère baisse de la principale dépense fiscale – le crédit d’impôt au titre de l’emploi d’un salarié à domicile – étant compensée par quelques hausses (dont celle des exonérations de l’impôt sur le revenu des heures supplémentaires). Leur efficacité n’est toujours pas évaluée par les responsables de programme concernés.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Recommandations
 
@@ -126,7 +120,6 @@ Les dépenses fiscales représentent un coût estimé à 9 783 M€, soit l’é
 \9. Présenter dans les documents budgétaires, de manière consolidée et par dispositif, le niveau d’exécution cumulé et prévisionnel des dotations du plan d’investissement dans les compétences et leurs modalités de financement (crédits budgétaires de la mission Travail et emploi, virements de crédits entre les programmes au sein de la mission, fonds de concours rattachés, financements européens, etc.). (recommandation maintenue). (DGEFP, DB)
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 9 -->
 
 ### Sommaire
 
@@ -153,7 +146,6 @@ Les dépenses fiscales représentent un coût estimé à 9 783 M€, soit l’é
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 11 -->
 
 ### Introduction
 
@@ -178,7 +170,6 @@ Treize dépenses fiscales sont rattachées à ce programme pour un coût total e
 Le délégué général à l’emploi et à la formation professionnelle (DGEFP) est le responsable des programmes 102 et 103, qui représentent 95 % des crédits de la mission.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le programme 111 - Amélioration de la qualité de l’emploi et des relations de travail (149,15 M€ en AE et 88,7 M€ en CP) vise à améliorer les conditions d’emploi et de travail, à travers plusieurs champs : la santé et la prévention des risques professionnels, la qualité et l’effectivité du droit, ainsi que le dialogue social et la démocratie sociale.
 
@@ -199,7 +190,6 @@ Le montant total des crédits ouverts sur la mission Travail et emploi en 2021 a
 - des transferts de 1 923 M€ en AE et de 1 277 M€ en CP issus en grande partie du programme 364 dans le cadre du plan de relance.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 13 -->
 
 ## Chapitre I. Analyse de l’exécution budgétaire
 
@@ -218,7 +208,6 @@ Dans son avis rendu le 5 février 2021, le contrôleur budgétaire et comptable 
 - les enveloppes de crédits affectées aux compensations d’exonérations de charges sociales : forte probabilité de dépassement des enveloppes ouvertes en LFI faute de capacités d’expertise suffisantes pour réduire ces incertitudes récurrentes ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 - l'Afpa : prévision de dépenses de 250 M€ alors que les montants pris en compte dans la programmation (crédits LFI minorés de la réserve de 1,5 M€) sont très inférieurs (108 M€). Alors que la majeure partie des dépenses liées à la mise en œuvre du plan de sauvegarde de l’emploi ont été réalisées, ce ressaut de 142 M€ s'explique par les difficultés persistantes de trésorerie de l'établissement public ;
 
@@ -233,7 +222,6 @@ La LFI 2021 prévoit une hausse de 558 M€ en CP par rapport à la LFI 2020, du
 Dans le détail, l’évolution des crédits ouverts d’une année sur l’autre s’explique par des mesures de périmètre et de transfert (- 89 M€), l’évolution tendancielle de la dépense (307 M€), des mesures nouvelles (341 M€ net des économies).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 15 -->
 
 <!-- tableau id=p015-t203 pages=15 -->
 - **Titre** : Tableau n° 1 : La programmation initiale des crédits (CP en M€)
@@ -278,7 +266,6 @@ Les mesures de périmètre et de transfert s’élèvent à 1,7 M€ (- 89,3 M�
 - Un transfert entrant vers le programme 103 pour un montant de 5,06 M€ en AE et de 2,53 M€ en CP dans le cadre du rapatriement des crédits du PIC transférés en 2020 en base sur le programme des interventions territoriales de l’État (PITE) en Guyane.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - Un transfert entrant vers le programme 155 depuis le programme 181 Prévention des risques (mission Écologie, développement et mobilité durables) d’un montant de 0,1 M€ en AE et CP, à destination de l’Intefp, au titre du financement de la formation des inspecteurs du travail dans les carrières.
 
@@ -299,7 +286,6 @@ L’évolution tendancielle de la dépense entre la LFI 2020 et la LFI 2021 est 
 - + 327 M€ au titre du déploiement du PIC ;
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 17 -->
 
 - + 8 M€ au titre des contrats aidés (CIE, PEC, emplois d’avenir), l’extinction des emplois d’avenir compensant une croissance de la dépense de PEC, l’objectif de stabilité des entrées en PEC étant contrebalancé par la réévaluation des hypothèses de dépenses associées sur la base du réalisé et l’accroissement de la part des PEC en faveur des résidents des quartiers prioritaires de la politique de la ville (QPV) et des zones de revitalisation rurale (ZRR) dont les montants de prise en charge sont majorés ;
 
@@ -314,7 +300,6 @@ Pour le programme 111, l’évolution entre la LFI 2020 et la LFI 2021 (- 10,3 M
 [^1]: 1 Travail emploi pouvoir d’achat : dispositif de déduction forfaitaire des cotisations sociales patronales au titre des rémunérations relatives aux heures supplémentaires (1,5 € par heure supplémentaire) réservé, depuis le 1er septembre 2012, aux employeurs dont l'effectif est inférieur à 20 salariés.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 3. Des mesures nouvelles nombreuses dans le cadre de la mise en œuvre de la stratégie nationale de prévention et de lutte contre la pauvreté et le relais d’aides liées à la crise sanitaire
 
@@ -333,7 +318,6 @@ Il y a une seule mesure d’économie, à travers la diminution de la subvention
 [^2]: 2 Décret n° 2020-1789 du 30 décembre 2020 instituant une aide financière à titre exceptionnel à destination des jeunes diplômés en recherche d'emploi anciennement boursiers de l'enseignement supérieur. 3 Pour mémoire, le parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea) est le cadre contractuel de l’accompagnement des jeunes par les missions locales. Il est constitué de phases d’accompagnement successives qui peuvent s’enchaîner pour une durée maximale de 24 mois consécutifs (dont la Garantie jeunes constitue une modalité particulière). En 2021, il s’agirait surtout de renforcer la capacité à proposer des solutions d’accompagnement de tous les jeunes, notamment par la levée de certains freins périphériques (mobilité, santé, etc.), en cohérence avec la stratégie nationale de prévention et de lutte contre la pauvreté.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 19 -->
 
 ###### B. Le respect des règles de budgétisation en AE et en CP
 
@@ -350,7 +334,6 @@ Dans le cadre des mesures d’urgence, de nouveaux dispositifs à engagement plu
 ##### Recommandation n° 1. (DGEFP et DB) Étendre la gestion pluriannuelle différenciée en autorisations d’engagement (AE) et en crédits de paiement (CP) à l’ensemble des dispositifs pérennes engendrant des engagements juridiques au-delà de l’année civile. (recommandation nouvelle)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### II. La gestion des crédits et sa régularité
 
@@ -365,7 +348,6 @@ Les dépenses supplémentaires sur le programme 103 (5 711 M€ en AE et 3 968 M
 Par ailleurs, sans lien avec la crise sanitaire, le programme 103 a dû faire face - comme depuis 2016 - à la couverture des besoins récurrents de trésorerie de l’Agence nationale pour la formation professionnelle des adultes (Afpa), qui a conduit à verser 104 M€ en AE et en CP de subventions exceptionnelles en complément de la subvention de 110 M€ en AE et en CP pour charges de service public ; les subventions complémentaires versées à l’Afpa ont été couvertes par une ouverture de crédits en LFR 2 (117 M€ en AE et en CP).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 21 -->
 
 La récurrence de ces subventions, au montant élevé, dément leur caractère exceptionnel (50 M€ en 2016, 70 M€ en 2017, 141 M€ en 2018, 135 M€ en 2019, 212 M€ en 2020). La nécessité de trouver une solution pérenne pour cet opérateur est à nouveau rappelée4.
 
@@ -378,7 +360,6 @@ Les crédits de paiement finalement exécutés s’établissent à 17 681 M€ e
 [^4]: 4 Cf. Cour des comptes, Rapport public annuel, février 2019.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t203 pages=22 -->
 - **Titre** : Tableau n° 2 : De la LFI à l’exécution (en M€)
@@ -404,7 +385,6 @@ Les crédits de paiement finalement exécutés s’établissent à 17 681 M€ e
 administrations.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 23 -->
 
 ###### Graphique n° 2 : De la LFI à l’exécution (CP, en M€)
 
@@ -419,7 +399,6 @@ Les crédits reportés de l’exercice 2020 à l’exercice 2021 s’élèvent �
 Sur le programme 102, les reports sont beaucoup plus élevés qu’en 2020. Ils s’élèvent à 328,5 M€ en AE (contre 65 M€ en 2020) et à 175,0 M€ en CP (contre 20 M€ en 2020), soit 2,8 % du montant total du programme en LFI 2020. Ils correspondent pour partie aux crédits ouverts en LFR 4 dans le cadre de l’acte II de la stratégie nationale de prévention et de lutte contre la pauvreté (pour mémoire, ouverture de 330 M€ en AE et 176,5 M€ en CP diminuée de 14 M€ en AE et de 17 M€ en CP en LFR), maintenus gelés en 2020, justement en vue d’être reportés sur la gestion 2021. Ainsi, le fonds de développement de l’inclusion (FDI) a été financé par report de ces crédits, à hauteur de 162,5 M€ en AE et 84,8 M€ en CP. Des reports ont également eu lieu sur les lignes relatives aux expérimentations réalisées dans le cadre du service public de l’insertion et de l’emploi (45 M€ en AE et 30 M€ en CP) et aux parcours emploi compétences (pour 120 M€ en AE et 59 M€ en CP).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Sur le programme 103, les reports (281 M€ en AE et 747 M€ en CP) sont également en hausse par rapport à 2020 (108 M€ en AE et 355 M€ en CP). Pour l’essentiel, ils proviennent du fonds de concours de France compétences – dont les crédits disponibles en fin de gestion sont reportés automatiquement – et ont servi à financer des dotations du PIC (266 M€ en AE et 683 M€ en CP). D’autres reports ont financé des restes à payer du FNE-Formation et de l’engagement de développement de l’emploi et des compétences (Edec) (12 M€ en AE et 60 M€ en CP).
 
@@ -438,7 +417,6 @@ Sur le programme 155, les reports d’un montant de 10 M€ en AE et 25 M€ en 
 - un fonds de concours hors titre 2 (0,3 M€ en AE et en CP) relatif au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP). Ces crédits sont destinés à être délégués en gestion aux directions (régionales) de l’économie, de l’emploi, du travail et des solidarités (D(r)eets) à titre de remboursement d’une partie des dépenses engagées en faveur de l’insertion et du maintien dans l’emploi des personnes en situation de handicap dans ces services ;
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 25 -->
 
 - un fonds de concours hors titre 2 (0,3 M€ en AE et 1,6 M€ en CP) relatif au fonds de concours regroupant la contribution des partenaires sociaux au PIC ; ces crédits ont été délégués à la DNUM, à la Dares et à la délégation à l’information et à la communication (Dicom) ;
 
@@ -457,7 +435,6 @@ En outre, un versement d’un fonds de concours sur le programme 102 de 50 M€ 
 [^5]: 5 En complément d’une subvention de 750 M€ de la mission Plan de relance votée en LFI. 6 Cf. article L.6131-2 du code du travail.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 3. Des transferts de grande ampleur dans le cadre de la mise en œuvre du plan de relance
 
@@ -476,7 +453,6 @@ Dans le détail, les transferts sortants et entrants se décomposent ainsi :
 [^7]: 7 Le choix de transférer certains crédits mais d’en maintenir d’autres dans le programme 364 (dont la gestion est déléguée) est abordé en partie 1.4.1. 8 Certains dispositifs nécessitant de bénéficier de l’intégralité des AE dès le début de l’année (notamment les mesures figurant dans les conventions financières des PRIC ou encore les crédits relatifs aux missions locales).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 27 -->
 
 - un transfert sortant du programme 103 vers le programme 364 :
 
@@ -507,7 +483,6 @@ o les entrées en formation de jeunes dans le cadre du PIC ; o les emplois franc
 [^9]: 9 Seules les dépenses liées à l’aide exceptionnelle (AECA) constituant un surcoût par rapport à l’aide unique aux employeurs d’apprentis (AUEA) devaient originellement être financées sur le programme 364. La partie socle – et les crédits correspondant au financement des années n+1 et suivantes – restaient financés par le programme 103. Devant la complexité de la reconstitution par l’ASP, organisme payeur, du coût de l’AUEA pour chaque paiement effectué au titre de l’AECA, la DGEFP et la DB ont décidé d’imputer la totalité des paiements AECA sur le programme 364.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - un transfert entrant du programme 363 vers le programme 103 : 31 M€ en AE et 15,5 M€ en CP destinés au financement de l’accompagnement public d’une réforme industrielle du réseau des imprimeries ;
 
@@ -530,7 +505,6 @@ La réserve de précaution n’a pas été modifiée avant la LFR de fin de gest
 [^10]: 10 Décret n° 2021-1461 du 8 novembre 2021 relatif à l'organisation et au fonctionnement de l'Autorité des relations sociales des plateformes d'emploi (Arpe) 11 En conformité avec la circulaire budgétaire DF-1BE-20-3927 du 10 novembre 2020. 12 La réserve de précaution affectée à la subvention pour charges de service public (SCSP) de Pôle emploi a été calculée conformément à la circulaire 2B2O-21-3231 du 28 juillet 2020 relative à la gestion budgétaire et comptable publique des organismes et opérateurs de l'État pour 2021. Le montant de cette réserve pondérée s’est établi à hauteur de 21 M€ soit un niveau de crédits disponibles après réserve de 1,13 Md€.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 29 -->
 
 ###### Graphique n° 3 : Utilisation de la réserve de précaution
 
@@ -578,7 +552,6 @@ Sur le programme 103, la majeure partie des crédits mis en réserve (266 M€ e
 S’agissant du programme 111, la majorité des AE et CP mis en réserve (4,6 M€ d’AE et 2,2 M€ de CP) a été annulée en LFR, sauf 1 M€ d’AE et de CP qui a été conservé pour être reporté sur l’exercice 2022 pour prévenir l’éventualité d’une difficulté dans la mise en place et la perception de la taxe affectée qui doit financer le fonctionnement de l’Autorité des relations sociales des plateformes d’emploi et la réalisation des premières élections professionnelles des chauffeurs de VTC et livreurs des plateformes par cet établissement à partir de 2022.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Sur le programme 155 (hors titre 2), la réserve de précaution initiale est calculée sur la base de 4 % des crédits ouverts en LFI, puis ajustée de la pondération de la réserve des opérateurs rattachés au programme 155 (Intefp et Céreq). Elle est fixée à 2,75 M€ en AE et 2,52 M€ en CP.
 
@@ -605,7 +578,6 @@ La première loi de finances rectificative a annulé 97,5 M€, sur les programm
 Pour la quatrième année consécutive, aucun décret d’avance n’a été pris au cours de l’exercice budgétaire 2021 concernant la mission Travail et emploi.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 31 -->
 
 Le décret n° 2021-1509 du 19 novembre 2021, présenté ci-dessus, a opéré des transferts très limités pour faciliter l’atterrissage de la gestion des mesures de relance, transférant 40 M€ d’AE13 vers le programme 364 et 258 M€ de CP vers les programmes 102 et 103 (à comparer aux crédits ouverts par le décret de janvier 2021 de plus de 2 Md€ d’AE et de 1 Md€ de CP).
 
@@ -628,7 +600,6 @@ La deuxième loi de finances rectificative a ouvert 3 359 M€ en AE et 2 141 M�
 [^13]: 13 Il s’agit du montant net de transferts d’AE entre les programmes. Le point notable est l’annulation de 416 M€ d’AE sur le programme 103 correspondant à l’aide unique aux employeurs d’apprentis. En effet, en programmation initiale, il était prévu d’engager des AE sur l’AUEA à concurrence du différentiel de coût entre celle-ci et l’aide exceptionnelle, mais cette procédure a été abandonnée en raison de sa complexité.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - annulation de 4,6 M€ en AE et 7,3 M€ en CP sur le programme 111 correspondant aux crédits non consommés de la réserve (4,6 M€ en AE et 3,2 M€ en CP), ainsi qu’à une moindre dépense de formation continue des conseillers prud’hommes, l’année 2021 ayant permis la régularisation du trop-versé aux organismes de formation en 2020 (4,1 M€ en CP) ;
 
@@ -649,7 +620,6 @@ Les crédits consommés sur le programme 102 s’établissent à 6 967 M€ en A
 -une sur-exécution de 148 M€ en AE (+ 2,2 %) et 144 M€ en CP (+ 2,1 %) par rapport à la LFI ;
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 33 -->
 
 -une sous-exécution de 820 M€ (- 11 %) et 219 M€ (- 3 %) par rapport aux crédits ouverts (ce qui correspond à la sous-exécution de la gestion 2020).
 
@@ -670,7 +640,6 @@ Hors relance, par rapport à la LFI, on constate donc systématiquement des sous
 - une sous-exécution de 28 M€ en CP sur les contrats aidés (CIE, PEC) : les redéploiements entre les deux supports ont permis de limiter la moindre appétence du secteur non marchand pour ces contrats, dans un contexte de réouverture de très nombreux postes après des années de diminution ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - une sous-exécution de 132 M€ en CP sur les dispositifs d’insertion par l’activité économique : cette sous-exécution se comprend au regard des objectifs particulièrement volontaristes fixés en LFI dans le cadre de la mise en œuvre de la stratégie de prévention et de lutte contre la pauvreté (+ 186 M€ de crédits ouverts en 2021, y compris les reports entrants, au regard des ouvertures de 2020, au même périmètre), s’agissant d’aides aux postes dont la création suppose des investissements durables par les structures d’IAE et une conjoncture favorable ; les crédits alloués à l’expérimentation « territoires zéro chômeur de longue durée » font également l’objet d’une sous-exécution ;
 
@@ -687,7 +656,6 @@ Les dépenses exécutées sur le programme 103 s’établissent à 12 411 M€ e
 Ce taux d’exécution en AE et en CP s’explique de la façon suivante :
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 35 -->
 
 - une surbudgétisation de 446 M€ en AE et de 1 338 M€ en CP sur les actions de formation, principalement due à la sous-exécution récurrente du PIC (416 M€ en AE et 1 152 M€ en CP), qui aurait pu être réduite en modifiant par voie réglementaire le montant de la dotation versée par France compétences au fonds de concours ;
 
@@ -712,7 +680,6 @@ La direction générale du travail considère que l’exécution du programme 11
 - le décalage des élections syndicales dans les TPE de fin 2020 à la fin du
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 1er trimestre 2021, financé par une autorisation de reports dérogatoire à la règle des 3 %, à hauteur de 7 M€ en AE et 9 M€ en CP et un redéploiement de crédits en 2021 à hauteur de 1 M€ ;
 
@@ -729,7 +696,6 @@ Le graphique ci-dessous présente l’évolution des crédits exécutés en AE e
 Le montant budgétaire de la mission, constituée en 2021 de 76 % de crédits d’intervention, est fortement lié aux décisions politiques concernant la politique de l’emploi, de la formation professionnelle et de l’apprentissage qui connaissent une dynamique expansionniste ces deux dernières années, dans le contexte général de la crise sanitaire et de la relance.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 37 -->
 
 Ainsi, les autorisations d’engagement, après avoir diminué en 2018 (extinction progressive des dispositifs du plan d’urgence pour l’emploi à partir de mi-2017, recentrage des contrats aidés sur les parcours emplois compétences, retrait de 2 Md€ de restes à payer en 2018), augmentent fortement depuis 2019 sous l’effet de la montée en charge du plan d’investissement dans les compétences (PIC), sauf en 2020 sous l’effet d’un retrait cette année-là de 2,4 Md€ de restes à payer qui engendre une baisse en trompe l’œil. La hausse des autorisations d’engagement se poursuit de manière très dynamique en 2021, du fait de la relance (transferts du programme 364 de 1,9 Md€ d’AE ; reports de 2020 à hauteur de 0,6 Md€) mais aussi du besoin de financement de France compétences et d’autres dépenses associées à la loi de finances rectificative (3,4 Md€ d’AE), alors que les REJB ont été divisés par trois (de 2,4 Md€ en 2020 à 0,8 Md€ en 2021)14.
 
@@ -738,7 +704,6 @@ L’évolution des crédits de paiement suit celle des AE avec un décalage : il
 [^14]: 14 Cette évolution ne traduit pas un abandon du travail d’inventaire mis en œuvre pour effectuer les retraits. Les REJB concernent en 2021 majoritairement les contrats aidés (notamment, les emplois d’avenir), ainsi que des dispositifs éteints (notamment le dispositif Nacre et le plan « 500 000 formations supplémentaires ») et des recyclages d’AE concernant le PIC.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Exécution des crédits en AE et en CP de 2017 à 2021 (en Md€)
 
@@ -747,7 +712,6 @@ Source : Cour des comptes d’après données budgétaires
 ###### Graphique n° 5 : Crédits votés en LFI et exécutés de 2017 à 2021 (AE, en Md€)
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 39 -->
 
 Source : Cour des comptes d’après données budgétaires
 
@@ -762,7 +726,6 @@ Source : Cour des comptes d’après données budgétaires
 Différentes mesures de soutien à l’emploi ont été créées ou renforcées dans le cadre du plan de relance15. Les crédits correspondants, portés par le programme 364 Cohésion de la mission Plan de relance16, sont gérés selon deux modalités. Outre le transfert décrit plus haut, la grande majorité des actions est gérée dans le cadre d’une délégation de gestion du ministère de l’économie, des finances et de la relance vers le ministère du travail, de l’emploi et de l’insertion, notamment la DGEFP. Ces actions ont fait l’objet d’une ouverture de crédits (8,9 Md€ en AE et 15 L’essentiel des mesures de soutien à l’emploi du plan de relance (suivi par France relance) sont financées par transfert de la mission Plan de relance, mais une petite partie le sont par le biais de la mission Travail et emploi en autofinancement (voir § 1.5). 16 Pour de plus amples développements, se référer à la note d’analyse de la Cour des comptes sur l’exécution budgétaire des crédits de la mission Plan de relance en 2021.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 en CP) sur le BOP 0364-MTEI. L’analyse détaillée de la délégation de gestion figure dans la note d’exécution budgétaire relative à la mission Plan de relance. Il est permis de s’interroger sur certains choix d’inscription d’imputation entre la mission Travail et emploi et la mission Plan de relance. Ainsi, des aides relatives à l’obligation de formation des 16-18 ans relèvent du programme 364 avec délégation de gestion à la DGEFP, alors que les missions locales reçoivent déjà des financements à ce titre au sein du programme 102 ; de même, le financement du Cléa numérique correspond à des financements qui existaient au sein du programme 103 dans le cadre du PIC. En revanche, l’allocation associée à l’accompagnement intensif des jeunes (AIJ) par Pôle emploi n’est pas financée par le plan de relance, alors qu’elle avait fait partie du plan ♯1 jeune1 solution en 2020.
 
@@ -777,7 +740,6 @@ Pour les cas où les transferts ont été avalisés, les raisons en sont les sui
 - les mesures étaient similaires à des dispositifs déjà existants, en fixant simplement des objectifs d’effectifs supplémentaires et étaient fortement imbriquées avec la partie socle à la fois budgétairement et en gestion, les règles d’imputation entre relance et hors relance impliquant un calcul sur une facture globale (Garantie jeunes, Pacea) ;
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 41 -->
 
 - les dispositifs avaient déjà été lancés en 2020 et les AE engagées sur ces programmes, dont dépendaient également des restes à payer (FNE-Formation, PEC et CIE jeunes, IAE Jeunes) ; réciproquement, des lignes créées en LFR 4, au sein des programmes 102 et 103, dans le cadre de la mise en œuvre du plan ♯ 1 jeune, 1 solution, ont été supprimées dès lors qu’aucun crédit n’avait été décaissé en 2020 (par exemple, Cap’jeunes)17 ; certains crédits relevaient de la gestion territoriale des Dreets (FNE-Formation, par exemple) et auraient donc impliqué l’ouverture de BOP territoriaux sur ce programme. En outre, une procédure de fongibilité territoriale des crédits en faveur des jeunes du plan de relance18 a été mise en place à la fin de l’année 2020 et maintenue en 2021, avec des résultats limités. Pour qu’elle soit effective, la présence de la majeure partie des crédits sur le même programme – en l’occurrence le programme 102 – était nécessaire ; pour les formations du plan de relance mises en place dans le cadre des PRIC (ainsi que la compensation de la revalorisation de la rémunération des stagiaires de la formation professionnelle), ont aussi joué leur durée (versements jusqu’en 2024) et la volonté de ne pas multiplier les flux financiers vis-à-vis des régions.
 
@@ -790,7 +752,6 @@ Le fléchage des crédits dans et hors plan de relance a deux modalités possibl
 -pour les dispositifs strictement identiques, qu’ils fassent partie du plan de relance ou non (Garantie Jeunes, Pacea et financement des missions locales), une quote-part fondée sur la part du plan de 17 S’agissant des aides exceptionnelles aux contrats d’apprentissage et de professionnalisation (plus de 4 Md€ décaissés en 2021), si elles ont été lancées dès 2020 sur la mission Travail et emploi, elles ont été gérées en AE égales aux CP pour ne pas engager d’AE supplémentaires sur la mission Travail et emploi, en vue de leur transfert sur la mission Plan de relance. Vu l’ampleur des montants concernés, il pouvait être effectivement intéressant de conserver des marges de manœuvre au sein du programme 364. 18 Sur l’ensemble des dépenses pilotables (aides aux postes IAE jeunes, Garantie jeunes, Pacea, PEC jeunes, financement des missions locales associés), mais avec des plafonds de fongibilité à respecter.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 relance dans la notification initiale a été calculée et s’appliquait à tous les engagements et paiements réalisés19 ; - pour les mesures spécifiques à un volume d’aides, un public (par exemple, jeunes âgés de moins de 26 ans) ou à une date, un suivi financier ad hoc – souvent extracomptable – était demandé aux opérateurs à partir de cette règle d’identification.
 
@@ -807,7 +768,6 @@ La DGEFP suit désormais sur les programmes 102, 103 et 364, autour de 150 ligne
 [^19]: 19 Exemples de l’allocation Pacea : 81,94 % imputés sur le socle et 18,06 % sur la relance ; allocation Garantie jeunes : 82,78 % imputés sur le socle et 17,22 % sur la relance. 20 Ce nombre a été arrêté en fonction des jeunes de moins de 26 ans présents dans les cohortes suivies en 2020 ; ils correspondent à une part de dépenses pérennes. 21 D’après le CBCM, en fin de gestion, le nombre de dossiers de dépenses était supérieur de 70 % par rapport à la même période en 2020.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 43 -->
 
 La nécessité de suivre finement ces dépenses, avec des enjeux parfois déterminants comme dans le cas du plan de relance, n’est pas en cause, mais il convient d’en tenir compte dans l’affectation des ressources et dans les choix d’organisation afin de ne pas complexifier la mise en œuvre, accroissant la surcharge des services.
 
@@ -826,7 +786,6 @@ Les principales erreurs signalées par la DGEFP concernent les imputations dans 
 - CIE : 43 M€ d’AE « relance » imputés en hors relance ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - PEC : 66 M€ d’AE « hors relance » imputés à tort22 entraînant une sur-exécution de 17,5 M€ et l’impossibilité d’engager la dernière facture à l’ASP conduisant à son non-paiement (58,6 M€) ;
 
@@ -849,7 +808,6 @@ Corse, en Guyane non imputés sur le fonds de concours.
 [^22]: 22 À la suite de la tentative de correction d’une erreur d’imputation des CP sur les PEC concernés (66 M€ de CP « hors relance » imputés sur le plan de relance).
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 45 -->
 
 ##### Recommandation n° 2. (DGEFP, CBCM, DB) Corriger les erreurs d’imputation dans le système d’information Chorus, au plus vite et au moins dans l’année et rechercher les moyens, y compris techniques, d’éviter ces erreurs pour appuyer les gestionnaires notamment dans les services déconcentrés. (nouvelle recommandation)
 
@@ -876,7 +834,6 @@ La direction générale du travail a demandé le report de 2,7 M€, corresponda
 Ces reports sont minorés du fait du versement par anticipation de plusieurs subventions afin de permettre aux opérateurs d’être en mesure de faire face à des décaissements rapides pour couvrir en début d’année 2022 des actions de politique de l’emploi au titre de l’année 2022 (à hauteur de près de 760 M€) :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 - Le chèque inflation (paiement de 250 M€ à Pôle emploi et de 27 M€ à l’ASP) : ces versements ont été effectués au mois de décembre afin que les opérateurs disposent des fonds nécessaires au versement des aides, prévues à partir du mois de janvier ;
 
@@ -895,7 +852,6 @@ Des travaux techniques sur le rythme de décaissements des aides sont actuelleme
 [^23]: 23 Ce point est analysé dans les points d’attention des programmes et, surtout, dans la NEB dédiée à la mission « plan de relance », s’agissant du programme 364.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 47 -->
 
 <!-- tableau id=p047-t218 pages=47 -->
 - **Titre** : Tableau n° 3 : Évolution de la trésorerie disponible de l’ASP au 31 décembre pour les politiques du travail et de l’emploi (en M€)
@@ -920,7 +876,6 @@ Le montant des charges à payer24 des programmes 102 et 103, est en très forte 
 - 179 M€ pour le programme 102 dont 1,5 M€ correspondant à une facture transmise par l’ASP au titre des aides au poste dans les entreprises adaptées non honorée, 0,2 M€ au titre de délégation de 24 Seules les charges à payer automatiques et automatisées sont comptabilisées. Les charges dites « manuelles » concernent des charges dont le service fait n’est pas constaté et correspondent aux dispositifs d’intervention gérés par des tiers, pour lesquels des avances ont pu être réalisées fin 2021 et qui ne donneront donc pas lieu à paiement en 2022.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 gestion et 177,3 M€ sur les BOP des Dreets (à destination des missions locales) ;
 
@@ -949,7 +904,6 @@ Si le montant des charges à payer a quadruplé par rapport à 2020, il demeure 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 49 -->
 
 ###### C. La soutenabilité à moyen terme
 
@@ -982,7 +936,6 @@ M€ ;
 Les AE ouvertes non consommées en 2021 et donc susceptibles d’être reportées en 2022 s’établissent à 874 M€ :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 - 179 M€ sur le programme 102, dont 54 M€ de crédits labellisés relance et 124 M€ du socle, au titre de lignes très diverses (IAE, contrats aidés, SPIE, chèque inflation)25 ;
 
@@ -1011,7 +964,6 @@ La crise a également engendré des dépenses supplémentaires, d’une ampleur 
 [^25]: 25 Pour mémoire, 641 M€ d’AE ouvertes en 2021 ont fait l’objet d’un retrait. 26 La crise a conduit à permettre la prise en charge des coûts de la formation à distance, sur une base inférieure d’un tiers du coût du dispositif en présentiel, du fait de la suppression des frais de déplacement et de séjour des stagiaires, engendrant économies en 2021 et trop-perçu en 2020.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 51 -->
 
 - la subvention exceptionnelle à France compétences de 2 Md€ au titre de la perte de recettes liées à la crise, correspondant également au renforcement du besoin de financement de l’établissement du fait de la croissance de l’apprentissage, nourrie par les aides exceptionnelles27 ;
 
@@ -1032,7 +984,6 @@ Le suivi du plan de relance intègre également 259 M€ de dépenses autofinanc
 Au sein de la mission Travail et emploi, aucun crédit budgétaire n’est considéré comme ayant un impact sur l’environnement et parmi les dépenses fiscales (8,7 Md€), seule l’exonération partielle de la prise en 27 Ce besoin de financement est également alimenté dans une moindre mesure par le développement du recours au compte personnel de formation (CPF).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 charge par l'employeur, une collectivité territoriale ou Pôle emploi, des frais de transport entre le domicile et le lieu de travail (160 M€) a été cotée comme favorable sur les axes climat et pollutions. Cette dépense fiscale, à travers la prise en charge d’une partie des titres d’abonnements souscrits par les salariés, incite en effet à utiliser les transports en commun dont l’impact environnemental est plus faible que le transport individuel. En prévoyant également la prise en charge de tout ou partie des frais de carburant et des frais exposés pour l’alimentation de véhicules électriques, hybrides rechargeables ou hydrogène engagés par les salariés, cette dépense fiscale participe également à encourager l’utilisation de véhicules individuels moins polluants.
 
@@ -1043,7 +994,6 @@ Une analyse plus exhaustive pourrait être effectuée en considérant notamment 
 - l’abondement par l’État du compte personnel de formation au titre des formations débouchant sur les métiers « stratégiques », dont les métiers de la transition écologique : 25 M€ en AE et en CP en 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 53 -->
 
 ## Chapitre II. Points d’attention par programme
 
@@ -1056,7 +1006,6 @@ Source : Cour des comptes d’après données budgétaires
 [^28]: 28 Une subvention de 750 M€ figure également sur le programme 364, en LFI 2021.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les crédits de titre 6 exécutés en 2021 sur la mission Travail et emploi s’élèvent à 13 393 M€ en CP (12 176 M€ en CP en 2020), soit 76 % des dépenses totales exécutées au titre de l’exercice.
 
@@ -1097,7 +1046,6 @@ Source : Cour des comptes d’après données DGEFP
 [^1]: 1 112
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 55 -->
 
 ###### 1. Les allocations spécifiques en baisse dans le contexte de prolongation des droits à l’indemnisation du chômage
 
@@ -1120,7 +1068,6 @@ Conformément à l’annonce faite par le Premier ministre, la LFR 2 a créé un
 L’ouverture de crédits à hauteur de 319 M€ s’est traduite par une minoration du montant des crédits annulés sur le programme. 277 M€ ont été effectivement consommés, par un paiement de 250 M€ à Pôle emploi et de 27 M€ à l’ASP au mois de décembre, l’aide ayant vocation à être décaissée à partir du mois de janvier.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### 3. Les contrats aidés : le retour temporaire à un niveau élevé dans le secteur marchand
 
@@ -1135,7 +1082,6 @@ En conséquence, après application de la réserve de précaution, dans le cadre
 En démultipliant le volume de contrats, la programmation en a également changé les cibles : davantage de jeunes et de personnes résidant en QPV et ZRR.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 57 -->
 
 ###### Mesures de soutien concernant les contrats aidés
 
@@ -1156,7 +1102,6 @@ Les caractéristiques des contrats ont été marquées, pour les dispositifs sp�
 [^29]: 29 Données 2021 arrêtées au 15 janvier 2022.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La saisonnalité 2021 des contrats, proche de celle observée en 2020, présente un rythme de prescription beaucoup plus dynamique au second semestre, y compris pour les PEC jeunes. Ainsi, 40,6 % des PEC ont été prescrits au premier semestre (avec un niveau très stable d’un mois à l’autre), contre 59,4 % au second. À rebours, la prescription des CIE jeunes a été presque continûment dynamique, y compris au premier semestre, même si in fine la majorité des contrats ont également été prescrits au second semestre (67 %).
 
@@ -1191,7 +1136,6 @@ Source : Cour des comptes, d’après données Dares, Poem (mars 2022).
 Le dynamisme des CIE (secteur marchand) peut s’expliquer par la reprise économique, malgré les restrictions d’activité de certains secteurs habituellement recruteurs (hôtellerie, restauration, tourisme). Le moindre rythme de prescription du secteur non-marchand (associations, collectivités locales) est attribué à un manque de confiance en l’avenir, ainsi qu’à des périodes d’arrêt d’activité (culture, loisirs, notamment). En conséquence, dans un contexte d’objectifs ambitieux, les types d’employeurs ont été diversifiés.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 59 -->
 
 L’exécution 2021 des CIE s’élève à 436,31 M€ en AE et 150,54 M€ en CP, ce qui a permis de financer 73 759 CIE Jeunes ainsi que le coût du stock des contrats 2020 toujours en cours en 2021. Cette sur-exécution a été financée par la fongibilité avec l’enveloppe de PEC jeunes mais aussi grâce à la fongibilité des PEC « tous publics » vers les CIE « tous publics » ainsi que dans le cadre d’expérimentations dans les Hauts-de-France et en Occitanie (2 513 CIE).
 
@@ -1204,7 +1148,6 @@ Ces nouveaux objectifs ont deux effets majeurs sur les profils des bénéficiair
 - Une diversification, avec une hausse majeure des jeunes (+ 11,5 points) et beaucoup plus limitée pour les résidents de QPV
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 (+ 0,5 point), ce qui laisse penser qu’il existe un effet de déport des résidents de QPV du contrat de droit commun sur les contrats spécifiques ;
 
@@ -1221,7 +1164,6 @@ En outre, 66 M€ sont consacrés à d’autres mesures d’insertion par l’ac
 [^30]: 30 Il visait à consolider des entreprises en difficulté en 2020 mais aussi à accompagner le changement d’échelle des SIAE (dispositif « rebond »), dans le cadre d’un appel à projets. Dans le cadre de leurs déclarations aux services déconcentrés, les SIAE lauréates prévoient le recrutement de 36 625 ETP au titre des projets FDI 2020 et 2021, dont 19 892 ont été recensés en 2021.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 61 -->
 
 ###### L’expérimentation des « territoires zéro chômeur de longue durée »
 
@@ -1238,7 +1180,6 @@ Le faible taux d’exécution des crédits de cette expérimentation est une car
 Avant le schéma de fin de gestion, ce sont donc 1 310 M€ qui ont été ouverts en totalité en faveur de l’IAE en 2021, par la LFI, les reports entrants et les transferts du plan de relance.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Contrairement aux années 2019 et 2020, la mise en réserve a porté également sur des crédits finançant l’IAE, à l’instar des autres dispositifs du programme.
 
@@ -1253,7 +1194,6 @@ Le nombre d’ETP conventionnés en 2021 s’élève à 94 645, pour une prévis
 [^31]: 31 Périmètre : aides au poste en associations intermédiaires, chantiers et entreprises d’insertion, y compris entreprises de travail temporaire.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 63 -->
 
 <!-- tableau id=p063-t215 pages=63 -->
 - **Titre** : Tableau n° 6 :  Évolution entre 2016 et 2021 des dispositifs d’insertion par l’activité économique
@@ -1285,7 +1225,6 @@ Le nombre d’ETP conventionnés en 2021 s’élève à 94 645, pour une prévis
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### La bonification des heures effectuées par les travailleurs en IAE dans les secteurs en tension
 
@@ -1310,7 +1249,6 @@ Les crédits ouverts en LFI 2021 s’établissaient à 430 M€ en AE et en CP (
 Le début d’année 2021 s’est inscrit dans la continuité de la fin d’année précédente, marquée par les effets de la crise sanitaire et ses impacts sur l’activité économique, avec moins de 24 000 ETP mensuels. 32 En 2020, le versement avait été incomplet, une première tranche de 25 M€ avait encore été versée à l’ASP.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 65 -->
 
 Une reprise progressive de l’activité a pu être mesurée au printemps aux alentours de 25 000 ETP mensuels (tous contrats confondus), encore en-deçà des résultats 2019 (plus de 25 000 ETP) et n’en présentant pas la même régularité, avec une baisse des contrats à l’automne 2021.
 
@@ -1329,7 +1267,6 @@ Les dispositifs expérimentaux connaissent des sous-exécutions très inégales 
 L’enveloppe totale du fonds d’accompagnement à la transformation des entreprises adaptées (Fatea) 2021, initialement de 12,7 M€, a été relevée à 20,8 M€ à la fin de l’année 2021. L’instruction des dossiers de l’appel à projets annuel ayant été finalisée fin décembre 2021, le bilan n’est pas connu.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### 6. Les mesures en faveur de l’emploi des jeunes
 
@@ -1342,7 +1279,6 @@ Le PLF 2021 prévoyait le financement de 100 000 entrées en Garantie jeunes (co
 En 2021, le nombre d’entrées en Garantie jeunes a atteint 170 750 entrées au 31 décembre 2021, soit une hausse significative de 71 % par rapport au volume socle, bien que l’objectif de 200 000 n’ait pu être atteint. En terme qualitatif, la part des jeunes non qualifiés a un peu baissé (69,8 % vs 72,5 % en 2020), mais plus d’un tiers des jeunes sont issus des quartiers prioritaires de la politique de la ville ou en zone de revitalisation rurale. 33 Il correspond à un cofinancement par le Fonds social européen (FSE) au titre de l’initiative pour l’emploi des jeunes (IEJ) de l’allocation Garantie jeunes. 34 Faisant ainsi jouer à la Garantie jeunes un rôle de solvabilisation des jeunes concernés qui n’est pas son but premier, le dispositif visant plutôt à remobiliser, par un accompagnement intensif, les jeunes vers l’emploi et/ou la formation.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 67 -->
 
 L’exécution s’élève à 669 M€ pour les volets allocation (dans et hors PIC) et l’accompagnement, sans tenir compte du financement aux missions locales, dont 83 M€ au titre du plan de relance. Hors relance, les lignes correspondantes sont en sous-exécution de 34 M€, soit de 6 %.
 
@@ -1365,7 +1301,6 @@ L’exécution de l’AIJ a été difficile à piloter. La LFI prévoyait un vol
 [^35]: 35 Plafonnée depuis le 1er janvier 2021 à six fois le montant mensuel de l’allocation, mais désormais ouverte aux jeunes ayant perçu des revenus dans la limite mensuelle de 300 €. 36 47 500 jeunes devaient en bénéficier pour un financement en LFI de 2,2 M€, abondé de 0,3 M€ en LFR2 et exécuté à 2,5 M€.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 60 000 jeunes accompagnés qui ont perçu une allocation, pour un montant exécuté de 26,6 M€ (avec un coût unitaire plus élevé qu’initialement budgété). Plusieurs facteurs expliquent ce volume beaucoup plus limité : le déficit de visibilité de cette aide nouvelle, le délai pour l’appropriation du dispositif par les équipes de Pôle emploi, la saisonnalité des mesures jeunes (centrées sur la rentrée), le public de Pôle emploi dont les jeunes perçoivent une allocation de retour à l’emploi excluant le recours à une allocation ponctuelle. Anticipant une sous-exécution importante, près de 55 M€ ont été annulés en LFR 2, tandis qu’à compter de septembre, le rythme de prescription a plus que doublé, entraînant finalement une surconsommation au regard des crédits disponibles (de 9 M€).
 
@@ -1374,7 +1309,6 @@ Concernant l’aide aux jeunes diplômés anciens boursiers, un montant de 50 M�
 Enfin, l’enveloppe de financement des missions locales (fonctionnement) s’est élevée à 351 M€ (dont 100 M€ au titre de la relance, transférés du programme 364). L’exécution 2021 est de 345 M€, une sous-consommation de 15 M€ hors relance étant compensée par une sur-exécution de l’enveloppe relance de 9 M€.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 69 -->
 
 <!-- tableau id=p069-t214 pages=69 -->
 - **Titre** : Tableau n° 7 :  Évolution des financements de l’État alloués aux missions locales entre 2016 et 2021
@@ -1402,7 +1336,6 @@ Enfin, l’enveloppe de financement des missions locales (fonctionnement) s’es
 Sur l’ensemble des dispositifs du programme 102 gérés par l’ASP, la trésorerie de l’opérateur au 31 décembre 2021 reste élevée à 410 M€ (environ 6,5 % des crédits de paiement du programme 102 consommés en 2021), mais en nette amélioration par rapport au niveau de 2020 (704 M€). Ceci s’explique notamment par le transfert au programme 364 de la gestion des aides exceptionnelles aux contrats de professionnalisation (introduite par LFR en 2020). Les lignes des fonds de soutien (FDI et Fatea) demeurent très élevées.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t206 pages=70 -->
 - **Titre** : Tableau n° 8 :  Trésorerie de l’ASP au 31 décembre 2021 sur les dispositifs financés par le programme 102
@@ -1436,7 +1369,6 @@ Sur l’ensemble des dispositifs du programme 102 gérés par l’ASP, la tréso
 Les dépenses de fonctionnement sur le programme 102 s’établissent en 2021 à 1 264 M€ (CP) dont 1 129,2 M€ pour la subvention pour charges de service public (SCSP) de Pôle emploi, 61,2 M€ pour la SCSP de l’Épide,
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 71 -->
 
 73,8 M€ de frais de gestion pour l’ASP et 4,7 M€ de dépenses en faveur des maisons de l’emploi.
 
@@ -1461,7 +1393,6 @@ Enfin, trois points sont à souligner :
 - concernant le taux de retour à l’emploi durable (tous publics) : les indicateurs ne sont pas complétés, comme en 2020. La convention tripartite État-Unédic-Pôle emploi 2019-2022 prévoit la construction d’un nouvel indicateur du nombre de retours à l’emploi durable, sur la base des informations nouvellement rendues disponibles par la mise en place de la déclaration sociale nominative. Cet indicateur sera mis en production en 2022 ; 37 Pour mémoire, les cibles de cet indicateur sont exprimées à conjoncture économique constante pour capter l’action réelle de Pôle emploi.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 - concernant le taux de satisfaction des demandeurs d’emploi et des entreprises à l’égard du suivi et des services : ils sont fixés au même niveau qu’en 2020, légèrement au-dessus de ceux de 2019.
 
@@ -1502,7 +1433,6 @@ La majeure partie des crédits (47 % contre 51 % en 2020) concerne les compensat
 [^3]: 3 619; 47%
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 73 -->
 
 ###### 1. Compensations des exonérations de cotisations sociales en faveur de l’emploi
 
@@ -1515,7 +1445,6 @@ La sous-exécution sur les autres lignes, comprise entre 4 % et 6 % a permis que
 [^38]: 38 L'aide à la création ou à la reprise d'une entreprise (Acre) consiste en une exonération partielle de charges sociales pendant la première année d’activité (totale sur les revenus jusqu’à 30 852 € et dégressive lorsque les revenus sont compris entre 30 852 € et 41 136 €) ; elle peut donner droit à un accompagnement (dispositif du nouvel accompagnement pour la création ou la reprise d'entreprise – Nacre) dans le cadre d'une aide au montage, à la structuration financière et au démarrage de votre activité.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t218 pages=74 -->
 - **Titre** : Tableau n° 9 :  Écart entre prévision et exécution des crédits compensant des exonération de cotisations sociales – hors alternance (CP, en M€)
@@ -1547,7 +1476,6 @@ Les crédits consommés au titre des emplois francs se sont élevés à 293 M€
 Introduit par l’article 175 de la loi de finances pour 2018 sous la forme d’une expérimentation courant du 1er avril 2018 au 31 décembre
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 75 -->
 
 2019 sur 194 quartiers prioritaires de la politique de la ville (QPV), le dispositif consiste à verser une prime à toute entreprise ou association, quel que soit l’endroit où elle est située sur le territoire national, embauchant en contrat à durée indéterminée (aide de 5 000 € par an sur trois ans maximum) ou en contrat déterminée de plus de six mois (aide de 2 500 € par an sur deux ans maximum) un demandeur d’emploi résidant dans l’un des QPV couverts par l’expérimentation.
 
@@ -1562,7 +1490,6 @@ Dans le cadre du plan de relance, afin de favoriser le recrutement de jeunes iss
 5 016 demandes ont été acceptées sur la période 2020-2021, et le taux de jeunes de moins de 26 ans dans les embauches en emplois francs s’est maintenu. La bonification emplois francs + – financée par un transfert du programme 36439 – semble donc avoir atteint son objectif de maintenir un avantage spécifique pour les embauches de jeunes résidant en QPV.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### B. Les autres dépenses
 
@@ -1589,7 +1516,6 @@ Elles concernent principalement :
 [^39]: 39 Le montant exécuté sur le P103 est d’ailleurs supérieur à la trajectoire initiale du plan de relance (10,3 M€ en AE et 5,1 M€ en CP, au lieu de, respectivement, de 8,1 M€ et 3,7 M€).
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 77 -->
 
 - La formation des conseillers prud’homaux (8,1 M€ en AE, 3,9 M€ en CP), en sous-exécution significative pour les motifs indiqués en partie 1, le contexte sanitaire ayant limité la mise en œuvre des formations, passées en distanciel, pour une action à la mise en œuvre structurellement lente ;
 
@@ -1610,7 +1536,6 @@ Elles sont principalement constituées des subventions pour charges de service p
 [^40]: 40 L’Arpe a vocation à être financée par une taxe affectée prélevée sur les plateformes d’emploi. La première collecte aura lieu en 2022. Dans l’attente du recouvrement, elle a perçu une SCSP financée à parts égales par la direction générale du travail (0,75 M€ redéployés du programme 111) et la direction générale des infrastructures, des transports et des mobilités (par transfert du programme 262).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### C. Les indicateurs du programme 111
 
@@ -1623,7 +1548,6 @@ La direction générale du travail avait néanmoins insisté sur la nécessité,
 S’agissant du niveau donné aux différents indicateurs, le seul point à relever est la fixation à 65 % de la part du temps de travail effectivement consacrée par les agents de l’Anact au plan santé au travail, en recul par rapport à 2020 (70 %), alors qu’un nouveau plan a été finalisé fin 2021. Cette évolution est conjoncturelle, les priorités de l’opérateur ayant été rééquilibrées pour lui permettre de conduire des actions spécifiques favorisant la reprise du travail dans les PME en sortie de crise sanitaire.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 79 -->
 
 #### IV. Programme 155
 
@@ -1663,7 +1587,6 @@ La LFI 2021 prévoyait une diminution du plafond d’emplois de 795 ETPT par rap
 - la poursuite de l’effort de maitrise des effectifs de l’État sur le quinquennat qui se traduit par une réduction de 210 ETPT se décomposant en 72 ETPT correspondant à l’extension en année pleine du schéma d’emplois 2020 sur 2021 et en 138 ETPT découlant du schéma d’emplois 2021 sur 2021 ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 - le solde des transferts d’emplois de - 585 ETPT, dont 8 ETPT entrants.
 
@@ -1688,7 +1611,6 @@ CP), au titre de la mise en œuvre de la réforme de l’organisation territoria
 Outre la contribution de 15,4 M€ du fonds de concours (dont 14,5 M€ en provenance du Fonds social européen), le programme 155 a bénéficié de reports de 2,3 M€ en AE et de 10,4 M€ en CP liés à divers crédits de fonds de concours et à des crédits non consommés en 2020.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 81 -->
 
 En 2021, les crédits hors titre 2 du programme 155 ont été abondés par plusieurs virements entrants intervenus à partir d’autres programmes de la mission Travail et emploi pour 12,7 M€ en AE et 7,1 M€ en CP :
 
@@ -1711,7 +1633,6 @@ Le programme 155 a également fait l’objet des mesures de transfert en gestion
 Les dépenses de fonctionnement exécutées sur le programme 155 se sont élevées à 95 M€ en AE et 86 M€ en CP (contre 82 M€ en AE et 74 M€ en CP en 2020).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ## Chapitre III. Moyens consacrés par l’état aux politiques de l’emploi, de la formation professionnelle et de l’apprentissage
 
@@ -1734,7 +1655,6 @@ Les moyens des administrations publiques alloués à la politique de l’emploi 
 - le budget de l’État : les moyens sont principalement portés par la mission Travail et emploi et par les dépenses fiscales qui lui sont rattachées (évaluées à 9 783 M€ en 2021). En 2021, la mission a bénéficié d’un fonds de concours de 43 M€ de l’Union européenne pour le financement de la Garantie jeunes et d’un fonds de concours de 50 M€ de l’Agefiph pour le financement des entreprises adaptées. S’y ajoutent en 2021, les crédits du programme 356 de la mission Plan d’urgence face à la crise sanitaire finançant l’activité partielle de crise (à hauteur des deux tiers), ainsi que l’aide aux permittents et une partie de ceux du programme 364 Plan de relance.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 83 -->
 
 La politique de l’emploi et de l’indemnisation du chômage (hors politique générale d’allègement de charges sociales) est principalement constituée :
 
@@ -1747,7 +1667,6 @@ La politique de l’emploi et de l’indemnisation du chômage (hors politique g
 - Les moyens alloués aux missions locales pour l’accompagnement des jeunes ont été renforcés à l’occasion de la généralisation de la Garantie jeunes en 2017, puis du plan ♯1jeune1solution à partir de 2020 ; les moyens affectés au financement des allocations versées par l’agence de services et de paiement aux jeunes ont également augmenté. L’objectif, réaffirmé dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, était d’atteindre 100 000 entrées en Garantie jeunes, objectif porté à 200 000 jeunes en 2020. Depuis 2019, les moyens alloués par l’État pour le fonctionnement et l’accompagnement de la Garantie jeunes sont globalisés. Ces moyens sont financés par les crédits budgétaires du programme d’investissement dans les compétences (PIC) et par des crédits européens de l’initiative pour l’emploi des jeunes rattachés par voie de fonds de concours (uniquement pour le volet allocation de la Garantie jeunes). La Garantie jeunes a laissé sa place au contrat d’engagement jeune depuis le 1er mars 2022 ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 - Les structures d’accompagnement bénéficient également de financements des collectivités territoriales pour leur fonctionnement ou au titre de projets spécifiques ;
 
@@ -1768,7 +1687,6 @@ La politique de l’emploi et de l’indemnisation du chômage (hors politique g
 Concernant la politique de l’emploi, la crise sanitaire a conduit à la création du dispositif exceptionnel d’activité partielle pour soutenir les entreprises et les salariés face à la baisse d’activité due à la crise sanitaire. Cofinancé à deux tiers par l’État et à un tiers par l’Unédic, les dépenses se sont élevées à 17,8 Md€ pour l’État et à 8,6 Md€ pour l’Unédic en 2020 et à 4,8 M€ et 2,4 M€ en 2021. Les dépenses d’activité partielle de longue durée ont représenté une dépense de 1,1 Md€, dont 0,7 Md€ pour le programme 364 en 2021.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 85 -->
 
 ###### B. Formation professionnelle
 
@@ -1789,7 +1707,6 @@ Si la majorité des dépenses de formation professionnelle est prise en charge p
 - aux crédits des conventions de formation et d’adaptation du Fonds national pour l’emploi (FNE-Formation) bénéficiant aux salariés à l’emploi fragilisé ou placés en activité partielle ou en activité partielle de longue durée. Il est prévu de mobiliser 1 Md€ pour la période 2020-2021 ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 - aux subventions pour charge de service public (SCSP) versées à l’agence nationale pour la formation professionnelle des adultes (Afpa) et à Centre Inffo ;
 
@@ -1812,7 +1729,6 @@ Au 1er janvier 2021, la politique de l’apprentissage repose sur (cf. schéma e
 - l’affectation d’une part de la contribution unique à la formation professionnelle et à l’alternance (qui comprend la plus grande part du produit de la taxe d’apprentissage) aux centres de formation des apprentis (CFA), via les opérateurs de compétences. Ce financement est destiné à financer les frais de formation et des frais annexes relatifs à l’hébergement, à la restauration et à l’équipement. Il est assis sur la définition de niveaux de prise en charge par formation, par les branches professionnelles, les CFA percevant les financements correspondants pour chaque contrat signé.
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 87 -->
 
 France compétences transfère également aux régions des dotations visant à soutenir l’investissement dans les CFA et permettre un complément de financement du fonctionnement des CFA, au titre du développement économique et de l’aménagement du territoire.
 
@@ -1829,7 +1745,6 @@ Le nombre de dépenses fiscales rattachées à la mission Travail et emploi est 
 - + 30 M€ pour l’exonération des services rendus aux personnes physiques par les associations agréées.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : Dépenses fiscales et budgétaires de la mission (en Md€)
 
@@ -1840,7 +1755,6 @@ Source : Cour des comptes d’après données budgétaires
 Source : Cour des comptes d’après données budgétaires
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 89 -->
 
 Dans la note d’exécution budgétaire 2019 comme dans la suivante, la Cour avait recommandé de clarifier les objectifs poursuivis par les dépenses fiscales rattachées à la mission et de les assortir d’indicateurs de performance, et d’évaluer l’efficacité des dépenses fiscales en faveur des services à la personne. Ces travaux n’ont pas été mis en œuvre en 2021.
 
@@ -1865,7 +1779,6 @@ Les dépenses fiscales concernent majoritairement le secteur des services à la 
 Jusqu’en 2017, l’objectif indiqué pour ces différents dispositifs était de « développer les emplois de service à la personne ». Toutefois, les documents budgétaires ne fournissent aucune indication quant au nombre d’emplois concernés, ni a fortiori quant à la performance du dispositif en termes de sauvegarde ou de création d’emplois. Les autres objectifs éventuellement poursuivis par le dispositif (faciliter la garde des jeunes enfants, répondre aux besoins des personnes vulnérables, etc.) – et qui pourraient justifier un rattachement au moins subsidiaire à d’autres programmes – ne sont pas davantage évalués.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 S’y ajoutent plusieurs dispositifs en faveur du développement de l’alternance et de la formation professionnelle :
 
@@ -1888,7 +1801,6 @@ Les principales dépenses fiscales portent sur :
 - l’exonération d’IR au titre de la participation des employeurs au financement des titres restaurant (420 M€) dont le montant n’a pas évolué depuis trois ans, alors même que dans le cadre de la crise sanitaire, le plafond journalier d’utilisation des tickets restaurant a été doublé (mesure valable de juin 2020 à 28 février 2022) ;
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 91 -->
 
 - le crédit d'impôt au titre des cotisations versées aux organisations syndicales représentatives de salaries et aux associations professionnelles nationales de militaires (145 M€) ;
 
@@ -1903,7 +1815,6 @@ Le plafond d’emplois des opérateurs est stable sur la période 2016-2017. Il 
 [^41]: 41 Dans l’hypothèse, en l’absence de données, d’une exécution au plafond pour l’Intefp et l’Anact (soit respectivement 90 et 68 ETPT).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : Plafond d’emplois et exécution (en ETPT)
 
@@ -1944,7 +1855,6 @@ La subvention pour charges de service public a été fixée à 1 150 M€ dans l
 [^42]: 42 69 M€ n’ont pas été perçus mais reportés sur l’année suivante.
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 93 -->
 
 Hors subvention pour charges de service public, l’augmentation des crédits budgétaires perçus par Pôle emploi est significative ; elle est notamment due aux dispositifs qu’il met en œuvre (PIC depuis 2018 et plan de réduction des tensions de recrutement en 2021).
 
@@ -1959,7 +1869,6 @@ En 2021, le plafond d’emploi de l’établissement a été porté à 49 428 ET
 - des autorisations de recrutement accordées dès septembre 2020 à Pôle emploi à hauteur de 2 150 ETP (1500 EPT pour faire face à la hausse des demandeurs d’emploi anticipée qui ne s’est pas complètement matérialisée en 2021 et 650 ETP au titre du renforcement de l’accompagnement intensif de jeunes (AIJ) proposé par Pôle emploi43) ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 - la prise en compte dans le plafond de 233 ETPT correspondant aux conseillers pour le contrat de sécurisation professionnelle (CSP) financés dorénavant par Pôle emploi. Ce plafond d’emplois a été abaissé en LFR 2, de 650 ETPT, afin de tenir compte du transfert du financement de l’AIJ sur des crédits européens dans le cadre du plan React-EU. Les 650 ETPT de l’AIJ ont été basculés en ETPT hors plafond.
 
@@ -1970,7 +1879,6 @@ Pour 2022, la trajectoire financière de la SCSP de Pôle emploi sur la mission 
 [^43]: 43 Une clause de revoyure prévoyait la possibilité d’ouvrir 650 ETPT supplémentaires en fonction du rythme de prescription de l’AIJ.
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 95 -->
 
 ###### Tableau n° 11 : Demandeurs d’emploi inscrits en fin de mois à Pôle emploi (catégories A,B et C de France métropolitaine)
 
@@ -1999,7 +1907,6 @@ Source : Pôle emploi - STMT, données brutes
 Des moyens humains importants ont été attribués à Pôle emploi pour faire face à l’augmentation du nombre de demandeurs d’emploi comme pour mettre en œuvre des dispositifs d’accompagnement renforcé vers les jeunes. Compte tenu du bouleversement du contexte d’intervention de Pôle emploi et de l’importance des moyens alloués, il apparaît nécessaire de définir un indicateur de suivi permettant d’analyser les moyens consacrés par Pôle emploi à l’accompagnement des demandeurs d’emploi : effectif de conseillers en ETPT consacré à l’accompagnement des demandeurs d’emploi par type d’accompagnement ; taille moyenne des portefeuilles par ETP de conseiller par type d’accompagnement.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ##### Recommandation n° 7. (DGEFP, Pôle emploi) Définir un indicateur de suivi permettant d’analyser les moyens consacrés par Pôle emploi à l’accompagnement des demandeurs d’emploi. (recommandation maintenue)
 
@@ -2014,7 +1921,6 @@ Le plafond d’emplois 2021 de l’Épide était fixé à 1 090 ETPT, au même n
 [^44]: 44 Dans son rapport de mai 2021, la Cour identifie les facteurs suivants : une rémunération ou un type de contrat peu attractif compte tenu des postes proposés, l’absence de gestion décentralisée etc.
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 97 -->
 
 Le taux d’occupation est en légère hausse par rapport à 2020 (à 68 %), mais en deçà des résultats des années antérieures (à près des trois quarts) et de l’objectif de 90 %.
 
@@ -2045,7 +1951,6 @@ Une subvention exceptionnelle de 2 Md€ a été versée dans le cadre de la LFR
 La subvention de LFR 2 est présentée comme visant à compenser les pertes de recettes de l’établissement liées à la crise, en raison de la contraction de la masse salariale du secteur privé sur laquelle sont directement assises les recettes de France compétences. Pour les années 2020 à 2023, la perte de ressources liées aux effets économiques de la crise sanitaire est estimée à 2 Md€.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Pour autant, les administrations concernées reconnaissent que ces deux dotations supplémentaires, intégralement consommées dès 2021, ont été attribuées à l’opérateur dans le but de pouvoir lui assurer une trésorerie suffisante pour pouvoir couvrir ses dépenses, notamment la dynamique de l’apprentissage et du compte personnel de formation, et assurer le versement de la dotation, rattachée par voie de fonds de concours à la mission Travail et emploi, qui contribue au financement de la formation des demandeurs d’emploi (1,6 Md€ pour le plan d’investissement dans les compétences). Malgré les 2,750 Md€ de subventions exceptionnelles perçues en 2021 de l’État, l’opérateur pourrait, selon les prévisions de mars 2022, afficher un déficit de 3,2 Md€ au titre de 2021.
 
@@ -2064,7 +1969,6 @@ L’Afpa est un acteur essentiel de la mise en œuvre du PIC au niveau national,
 L’Afpa a également répondu à des appels d’offre dans le cadre de la contractualisation des Pactes avec les régions.
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 99 -->
 
 En 2021, le montant total des subventions versées par la DGEFP à l’Afpa est de 214,3 M€ dont 106,5 M€ pour couvrir ses besoins de trésorerie.
 
@@ -2095,7 +1999,6 @@ Le conseil d’administration de l’Afpa a également approuvé fin avril 2021 
 Le contrat dresse un état des lieux de la situation financière de l’Afpa et des difficultés financières rencontrées, et liste les objectifs stratégiques de l’agence. La trajectoire financière inscrite dans le COP prévoit un redressement de son excédent brut d’exploitation (EBE) et de sa capacité d’autofinancement. L’Afpa a enregistré en 2021 son EBE le plus élevé depuis la mise en œuvre du plan de transformation à - 29 M€.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 L’atteinte de l’équilibre – sa cible d’atterrissage – a été compromise par la lenteur du démarrage du dispositif de la Promo 16-18, et surtout par l’effet des hausses des coûts de l’énergie au second semestre 2021.
 
@@ -2128,7 +2031,6 @@ Selon un arbitrage rendu lors du 4ème comité interministériel de la transform
 L’Intefp est l’opérateur chargé de la formation initiale et continue des agents de la mission Travail et emploi. Le montant de la SCSP versée, conforme à l’ouverture de crédits du LFI, s’est élevée à 14 M€. Le plafond d’emplois pour l’année 2021 (90) a été respecté (86).
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 101 -->
 
 ###### G. Le Centre d’études et de recherches sur les qualifications (Céreq)
 
@@ -2149,7 +2051,6 @@ Le projet de regroupement de l’Anact et des Aract, inscrit dans les dispositio
 L’Ansès est rattachée à titre principal au programme 206 - Sécurité et qualité sanitaire de l’alimentation de la mission Agriculture, alimentation, forêt et affaires rurales. Elle bénéficie au titre du programme 111 d’une SCSP de 8,2 M€ en 2021, stable par rapport à 2020. Comme pour l’Anact, L’écart de 0,1 M€ avec le montant de la LFI correspond à la réserve de précaution dont la levée n’a pas été demandée.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 #### IV. Les programmes d’investissements d’avenir
 
@@ -2178,7 +2079,6 @@ La LFI 2014 a créé quatorze programmes spécifiques au PIA 2, dont le programm
 Cette enveloppe a été ramenée à 116 M€ après redéploiement.
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 103 -->
 
 Le programme a été dimensionné pour soutenir une vingtaine de projets sélectionnés par appel à projets. Ceux-ci doivent favoriser les synergies entre actions pédagogiques et gestion des ressources humaines, pour permettre aux entreprises (grands groupes et TPE-PME) d’anticiper les évolutions économiques, ainsi qu’aux salariés d’être acteurs de leur évolution professionnelle.
 
@@ -2197,7 +2097,6 @@ La gestion budgétaire des crédits du PIC soulève plusieurs difficultés :
 - le caractère irrégulier (ce que conteste la direction du budget) du fonds de concours par lequel sont rattachés les crédits versés par France compétences pour la formation des demandeurs d’emploi, dans la mesure où ceux-ci proviennent directement de la répartition d’une contribution obligatoire versée par les entreprises en vertu du code du travail et où son principe est prévu par le code du travail et son montant arrêté par un décret en Conseil d’État ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 - l’absence de budgétisation initiale des crédits rattachés par la voie de ce fonds de concours malgré le caractère certain de ce rattachement, ainsi que de leur montant annuel d’ici 202245 ;
 
@@ -2214,7 +2113,6 @@ Les crédits mobilisés sur le programme 102 sont principalement concentrés sur
 [^45]: 45 Cf. décret n°2018-1331 du 28 décembre 2018 relatif à l’organisation et au financement de France compétences.
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 105 -->
 
 Les crédits budgétaires du PIC exécutés en 2021 sur le programme 102 s’établissent à 784 M€ en AE (632 M€ en 2020) et 707 M€ (634 M€ en 2020) :
 
@@ -2249,7 +2147,6 @@ Le PIC se déploie à travers plusieurs dispositifs.
 [^46]: 46 Le dernier en date est le plan « 500 000 formations » lancé en 2016 et prolongé en 2017 à hauteur de 180 000 formations supplémentaires
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 a. Les pactes régionaux d’investissement dans les compétences
 
@@ -2266,7 +2163,6 @@ Toutes les régions métropolitaines se sont engagées dans la démarche, à l�
 1 179 M€ ont été versés en 2021, après 1 028 M€ en 2020 et 597 M€ en 2019 (au titre des avances). Quatre régions (Hauts-de-France, Auvergne-Rhône-Alpes, Provence-Alpes-Côte d’Azur et Grand Est) concentrent près de la moitié des crédits PRIC en 2021. L’Île-de-France n’est que la cinquième région en termes de montants exécutés en 2021 (92 M€), mais elle représente à elle seule 28,5 % (441 M€) des restes à mandater. L’Île-de-France est la seule région (avec la Martinique) dont le taux d’engagement des crédits (35 %) est inférieur à 50 %. Les deux régions où le pilotage des PRIC est confié à Pôle emploi sont celles qui affichent le plus fort taux d’engagement des crédits : 96 % en Auvergne-Rhône-Alpes et 90 % en Provence-Alpes-Côte d’Azur pour une moyenne de 64 %.
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 107 -->
 
 <!-- tableau id=p107-t216 pages=107 -->
 - **Titre** : Tableau n° 12 :  Pactes régionaux d’investissement dans les compétences (PRIC 2019-2022)
@@ -2310,7 +2206,6 @@ Toutes les régions métropolitaines se sont engagées dans la démarche, à l�
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Sont lancées ou intensifiées des actions nationales orientées dans l’accompagnement vers l’emploi de publics fragiles et le soutien aux enjeux de transformation des métiers, le cas échéant sous la forme d’appels à projets : programme préparations opérationnelles à l’emploi collectives (POEC), conventionnement avec les branches professionnelles pour identifier les besoins en compétences, repérage et mobilisation des invisibles pour prévenir l’éloignement durable de certains jeunes du marché de l’emploi, etc.
 
@@ -2339,7 +2234,6 @@ L’indicateur « Taux de sortie positive vers l’emploi et l’autonomie des j
 - « la part des personnes en recherche d’emploi peu ou faiblement qualifiées (sans diplôme ou titulaire d’un diplôme de niveau IV et inférieur) bénéficiaires d’au moins une action de formation professionnelle », décomposé en quatre sous-indicateurs en fonction de fourchettes d’âge (moyenne, moins de 26 ans, entre 26 et 45 ans, plus de 45 ans).
 
 <!-- p. 109 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 109 -->
 
 Un troisième indicateur « taux de formations certifiantes » a été ajouté dans le PAP 2020. Les indicateurs sont tous renseignés à titre prévisionnel pour les années 2019 et 2020 et pourvus de valeurs-cibles pour 2021.
 
@@ -2348,7 +2242,6 @@ Un troisième indicateur « taux de formations certifiantes » a été ajouté d
 Le schéma suivant présente les moyens consacrés par l’État aux politiques publiques dans le champ emploi et formation professionnelle, en complément des crédits budgétaires de la mission Travail et emploi, y compris les crédits de soutien et de relance liés à la crise sanitaire (programmes 356 de la mission Plan d’urgence face à la crise sanitaire et 364 de la mission Plan de relance).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : Les moyens de la politique publique en faveur de l’emploi et de la formation (crédits exécutés en 2021)
 
@@ -2361,12 +2254,10 @@ On constate plusieurs effets de périmètre budgétaire au cours des dernières 
 - pour les dépenses fiscales, la forte diminution observée en 2016 est liée à l’extinction de la prime pour l’emploi en faveur des contribuables modestes déclarant des revenus d’activité, qui a été remplacée par la prime d’activité à compter du 1er janvier 2016. La forte augmentation des dépenses fiscales depuis 2017 (+ 38 % entre 2017 et 2021) est liée à la généralisation du crédit d’impôt au titre de l’emploi d’un salarié à domicile et à la création d’une nouvelle dépense fiscale en 2019 dans le cadre de la loi du 24 décembre 2018 portant mesures d’urgence économiques et sociales ; depuis 2019, le volume de dépenses fiscales est stabilisé et croît de 1 % par an ;
 
 <!-- p. 111 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 111 -->
 
 - pour les dépenses budgétaires, la forte augmentation constatée en 2017 (+ 20 %) traduit l’impact du plan d’urgence pour l’emploi (+ 1,3 Md€) et la budgétisation de nouvelles compensations d’exonération de cotisations sociales au titre des aides à domicile (+ 1,5 Md€). La hausse de l’année 2020 est due à la mise en œuvre des mesures de soutien à l’emploi, notamment à l’emploi des jeunes, en réponse à la crise sanitaire. L’année 2021 est marquée par une nouvelle augmentation très significative des dépenses, dont l’essentiel doit être non pérenne, notamment en raison des mesures du plan de relance (+ 1,2 Md€ sur la mission Travail et emploi et 11 Md€ sur la mission Plan de relance). Le montant de la subvention allouée à France compétences (2,750 Md€, dont 2 Md€ sur la mission Travail et emploi) modifie complètement la part des crédits alloués aux opérateurs. Toutefois, même en neutralisant les dépenses ponctuelles, les crédits budgétaires de la mission Travail et emploi sont en hausse (+ 0,3 Md€) au regard de la situation en 2019, dernière année non affectée par la crise sanitaire.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : Dépense budgétaire de la mission Travail et emploi, extrabudgétaire et fiscale 2016-2021 (hors taxes affectées) (en Md€)
 
@@ -2400,7 +2291,6 @@ Dépenses budgétaires Dépenses fiscales Dépenses extrabudgétaires
 Source : Cour des comptes d’après données budgétaires
 
 <!-- p. 113 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 113 -->
 
 # ANNEXES
 
@@ -2417,7 +2307,6 @@ Annexe n° 5 : Schéma de financement de l’apprentissage en 2021
 Annexe n° 6 : Les dépenses fiscales de la mission Travail et emploi de 2010 à 2021
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ###### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques du travail et de l’emploi
 
@@ -2450,7 +2339,6 @@ Les fins de carrière: un risque de précarité pour les séniors exclus du marc
 L’Agence nationale pour l’amélioration des conditions de travail (Anact) et les relations avec le réseau des Aract, référé à la ministre du travail, mai 2019.
 
 <!-- p. 115 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 115 -->
 
 Le bilan du transfert aux régions de la gestion des fonds européens structurels et d’investissement, communication à la commission des finances de l’Assemblée nationale, mai 2019.
 
@@ -2798,7 +2686,6 @@ Le présent schéma ne tient pas compte :
 130 COUR DES COMPTES
 
 <!-- p. 131 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 131 -->
 
 <!-- tableau id=p131-t233 pages=131-132 -->
 - **Titre** : Annexe n° 6 : Les dépenses fiscales de la mission Travail et emploi de 2010 à 2021
@@ -2853,4 +2740,3 @@ Le présent schéma ne tient pas compte :
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->

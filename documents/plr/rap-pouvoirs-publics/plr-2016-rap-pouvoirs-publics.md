@@ -28,7 +28,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -77,7 +76,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -88,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics PLR 2016 -->
 
 Mission RÉCAPITULATION DES CRÉDITS
 
@@ -122,7 +119,6 @@ Mission RÉCAPITULATION DES CRÉDITS
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2016 -->
 
 La présente annexe explicative est jointe au projet de loi de règlement conformément aux termes de l'article 115-II de la loi de finances pour 2002.
 
@@ -154,7 +150,6 @@ Cette progression des dépenses tient exclusivement aux dépenses de déplacemen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 11 -->
 
 Ce résultat d’exécution supérieur à la dotation de 100 M€ accordée en loi de finances est financé sur les ressources propres. Les recettes 2016 (hors reprise sur provisions et quote-part de subvention d’investissement virée au résultat) s’élèvent, en effet, à 101,9 M€ (101,8 M€ en 2015). Les charges et les produits 2016 sont retracés dans le tableau ci-dessous. Pour une meilleure information du Parlement, ce tableau identifie les charges et produits calculés qui correspondent à des écritures comptables. Apparaissent donc dans ce document, en lecture directe, les éléments d’analyse budgétaire (dépenses et recettes) et de comptabilité générale (dotations aux amortissements et provisions, reprise sur provisions).
 
@@ -198,7 +193,6 @@ Ce résultat d’exécution supérieur à la dotation de 100 M€ accordée en l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2016 -->
 
 ### DESCRIPTION DES CHARGES
 
@@ -236,7 +230,6 @@ Depuis 2012, les frais de personnels ont baissé de 3.5 % (de 67,516 M€ en ex�
 Les prévisions décrites en LFI 2016 tablaient sur une stabilisation des dépenses de déplacement à hauteur de 14,3 M€, sous réserve des aléas tenant à l’agenda politique et diplomatique du Chef de l’État. Les dépenses de déplacement liées à l’activité du Président de la République représentent en 2016 17,6 M€, soit une progression de 3,8 M€ par rapport à 2015 alors que le nombre total de déplacements (142) est comparable à celui de 2015 (138). Cette progression concerne les déplacements en France (+ 34 %) ainsi que ceux liés à l’activité diplomatique (+ 30 %). La progression du coût des avions ETEC (+ 23 %) provient, pour une grande part, d’un recours accru aux avions A330 et 7X en raison de l’éloignement des destinations et, pour une part moindre, estimée à 300 k€, à la hausse du barème de facturation du ministère de la défense.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 <!-- tableau id=p013-t140 pages=13 -->
 | DEPLACEMENTS – RESULTAT D’EXECUTION | 2012 | 2013 | 2014 | 2015 | 2016 | Evolution 2016/2015 % | Evolution 2016/2015 € |
@@ -256,7 +249,6 @@ S’agissant des déplacements en France, leur nombre est certes plus important 
 - en Afrique, le 2e sommet régional sur la sécurité le 16 mai 2016 au Nigeria, la COP 22 au Maroc le 15 novembre 2016 et à Madagascar, le XVIe sommet de la francophonie le 26 novembre 2016. Nonobstant l’augmentation de ces dépenses liées à l’agenda politique international de l’année 2016, la gestion des dépenses de déplacements s’est appuyée sur la stricte observation des dispositions mises en œuvre pour encadrer le format des délégations, le niveau des prestations ou encore les classes de transport.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2016 -->
 
 ### CHARGES DE FONCTIONNEMENT COURANT (14,12 M€ CONTRE 14,06 M€ EN 2015)
 
@@ -280,7 +272,6 @@ En 2016, les dépenses (14,12 M€) sont légèrement inférieures à la prévis
 [^1]: 1 : dont 190 088 € imputés au compte 64 dans le compte de résultat et 810 502 € imputés au compte 621 dans le cadre du marché
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 À souligner pour les dépenses d’approvisionnement, la notification d’un marché portant sur l'ensemble des denrées alimentaires au tout début de l'année 2016 ou encore un marché fleurs au printemps 2016. Les prestations extérieures continuent de fléchir (-5,69 %) grâce à l’effet conjugué « marchés publics et meilleure définition des besoins » : il s’agit des prestations de maintenance (-81 k€), d’assurances (-37 k€) ainsi que des dépenses de location mobilière lors des prestations événementielles (-152 k€). Quant aux autres prestations extérieures (frais postaux et de télécommunications, formation professionnelle …) auxquelles sont rattachés les personnels extras ainsi que les heures supplémentaires, elles ont augmenté en raison de choix stratégiques :
 
@@ -327,7 +318,6 @@ Les dépenses d’investissement, d’un montant de 4,73 M€ dépassent les pr�
 - le renforcement des équipements de sécurité (106 k€).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2016 -->
 
 2-   les projets ciblés suivants, pour lesquels les crédits ont été exécutés à hauteur de 3,37 M€ en 2016 se répartissent ainsi :
 
@@ -360,7 +350,6 @@ Ce poste de dépenses, d’un montant total de 6 673 396 €, regroupe :
 Les charges comptabilisées en 2016 correspondent principalement aux valeurs résiduelles comptables des véhicules vendus au domaine.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 17 -->
 
 ### DESCRIPTION DES PRODUITS
 
@@ -395,7 +384,6 @@ Le résultat réalisé en 2016 par la présidence de la République s’élève 
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2016 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -411,7 +399,6 @@ L’utilisation de la dotation de l’Assemblée et les résultats de son exécu
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 21 -->
 
 ## SÉNAT
 
@@ -429,7 +416,6 @@ L’utilisation de la dotation du Sénat et les résultats de son exécution bud
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2016 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -450,7 +436,6 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2016 -->
 
 ### SITUATION D’ENSEMBLE
 
@@ -503,7 +488,6 @@ Les dépenses sont inférieures à la dotation (-1,99 %) du fait de la baisse de
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 25 -->
 
 Lors de l’élaboration du budget, il a été prévu de financer une partie des travaux de rénovation et de restauration du bâtiment par le fonds de roulement. Ceci explique que le montant des dépenses soit supérieur à la dotation (+53,19 %). Cette année a vu principalement la restauration des bureaux du 2 e étage et la fin des travaux du local mis à disposition du CMN.
 
@@ -549,7 +533,6 @@ Le solde budgétaire de 2016 est déficitaire de -748 345,16 € du fait, pour l
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2016 -->
 
 ### PRÉSENTATION DU COMPTE RENDU BUDGÉTAIRE DE LA COUR DE JUSTICE DE LA RÉPUBLIQUE
 
@@ -606,7 +589,6 @@ Cette somme représente :
 La Cour de justice de la République ne disposant pas de salle d’audience, le président du tribunal de grande instance de Paris avait mis à disposition la première chambre du TGI durant 7 jours.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 29 -->
 
 ### Conclusion
 

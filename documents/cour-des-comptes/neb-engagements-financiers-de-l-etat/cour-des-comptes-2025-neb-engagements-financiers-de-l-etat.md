@@ -86,7 +86,6 @@ La prévision initiale du programme 117, qui était de 54,21 Md€ en LFI 2025, 
 Le programme 369 – Amortissement de la dette de l'État liée à la covid 19 avait été doté de 165,0 Md€ en autorisations d’engagement par la loi de finances pour 2022. En 2023 et 2024, il a seulement été doté de crédits de paiement, à hauteur de respectivement 6,59 Md€ et 6,47 Md€. Cette dotation correspondait à la part de financement budgétaire affectée au remboursement de la fraction de dette identifiée comme due à la covid 19. Le dispositif, qui ne modifiait pas la trajectoire de remboursement de la dette publique, nuisait à la lisibilité budgétaire de la mission en décorrélant de manière radicale les autorisations d’engagement et les crédits de paiement et en induisant ainsi des restes à payer considérables. Enfin, l’inscription avait pour effet de dégrader le solde budgétaire et entretenait la confusion, signalée dès la création du programme par la Cour, entre opérations budgétaires et opérations de financement en infraction avec les règles fixées par la LOLF. La suppression de ce programme en LFI 2025, bienvenue, a conduit à l’annulation des autorisations d’engagement non couvertes, soit 150,05 Md€.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Un programme 355 rattaché à la mission en LFI 2024
 
@@ -143,7 +142,6 @@ Le septième programme intitulé 338 – Augmentation en capital de la Banque eu
 [^1]: 1 Hors le programme 369 - Amortissement de la dette de l’État liée à la Covid19 qui a été supprimé par la loi de finances 2025.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : répartition des CP en LFI entre programmes de la mission (en %)
 
@@ -196,7 +194,6 @@ Programme 355 – Charge de la dette de SNCF Réseau reprise par l’État
 Source : Cour des comptes
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : les dépenses de la mission par titre – exécution 2025 (CP, en %)
 
@@ -223,7 +220,6 @@ D’autres mouvements en gestion ont transféré 11,9 M€ en AE et 11,5 M€ en
 La loi de finances de fin de gestion (LFG) a annulé 2,88 Md€ en AE et en CP sur le programme 117 – Charge de la dette et trésorerie de l’État qui vient abonder le compte de commerce 903 – Gestion de la dette. Elle a par ailleurs ouvert 425 M€ en AE et en CP sur le programme 114 – Appels en garanties de l’État. Elle a enfin annulé 31 M€ en AE et en CP sur le programme 145 – Épargne et 2 M€ en AE et en CP sur le programme 355 – Charge de la dette de SNCF Réseau reprise par l’État.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En tenant compte des variations infra-annuelles, la mission a bénéficié de 53,68 Md€ de CP ouverts au titre de 2025, dont 96 % (51,33 Md€) sont destinés au programme 117, 3 % au programme 114 (1,41 Md€) et 1 % au programme 355 (690 M€). Les autres programmes ont bénéficié de crédits inférieurs à 200 M€.
 
@@ -282,7 +278,6 @@ Après avoir régulièrement baissé jusqu’en 2020, les dépenses de la missio
 [^2]: 2 La budgétisation de l’amortissement de la dette covid en dépense de fonctionnement était liée au circuit financier mis en place, qui voit transiter la dépense de l’État par la Caisse de la dette publique (CDP), alors que, par nature et par destination, il s’agissait d’une dépense de trésorerie ; ce faisant, elle faussait la lecture par titre du budget de l’État. Pour l’exécution de 2025, la loi de finances initiale pour 2025 a supprimé le programme 369.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t136 pages=16 -->
 - **Titre** : Tableau n° 2 : exécution par programme 2020-2025 (CP en M€)
@@ -325,7 +320,6 @@ Source : Cour des comptes à partir des données CHORUS
 Enfin, les dépenses fiscales, dont le périmètre a peu évolué en 2025, oscillaient depuis 2015 entre 5,5 et 5,7 Md€ chaque année, pour progresser jusqu’à 7,4 Md€ en 2024 (montant définitif en PLF 2026) et 7,5 Md€ en 2025 (estimation révisée en PLF 2026).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : dépenses budgétaires et fiscales - 2015-2025 (en Md€)
 
@@ -383,7 +377,6 @@ L’essentiel des crédits budgétaires et des dépenses fiscales de la mission 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La cotation favorable de 0,06 Md€ de crédits budgétaires du programme 145 dans le PLF 2023 a été remplacée par une cotation neutre dans le PLF 2024, car les travaux de réparation et d’amélioration de la performance énergétique des logements anciens, que la modulation des primes des plans et comptes épargne-logement en fonction du diagnostic énergétique du logement a pour but de soutenir, restent marginaux à l’heure actuelle. L’ensemble des crédits budgétaires est donc coté neutres, à hauteur de 1,29 Md€.
 
@@ -437,7 +430,6 @@ En 2025, Bpifrance Assurance Export a publié pour la première fois l’emprein
 [^5]: 5 Comme Renault, Air France doit participer aux efforts environnementaux, en baissant ses émissions de CO2, en incorporant des bio-carburants et en mobilisant les acteurs de la filière. 6 Le bonus environnemental vise à accompagner les projets durables au sens de la taxonomie européenne grâce à la maximisation du financement garanti pour le dispositif d’assurance-crédit et la baisse des exigences de part française pour les prêts du Trésor.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Pour calculer son empreinte carbone, Bpifrance Assurance Export s’appuie sur des bases de données externes, fournissant les facteurs d'émissions, qui permettent d’estimer les émissions des projets pris en garantie par Bpifrance Assurance Export. Cela permet ensuite de calculer l’intensité carbone du portefeuille (en tCO2/M€) et l’empreinte carbone (en tCO2) des activités financées. Actuellement, seul le produit d’assurance-crédit civil fait l’objet du calcul de l’empreinte carbone. En effet, l’assurance-crédit représente 97 % de l’encours total de garanties de Bpifrance Assurance Export à fin-2023 et 90 % du flux en 2023.
 
@@ -468,7 +460,6 @@ Pour mémoire, la charge d’intérêt est principalement constituée des intér
 [^7]: 7 Le compte de commerce 903 est aussi complété par un abondement à hauteur de 687 M€ provenant du programme 355 consacré à la reprise de la dette SNCF. 8 Ces évolutions correspondent à la poursuite du cycle d’assouplissement monétaire de la Banque centrale européenne (BCE) entamé en 2024. La BCE a abaissé son principal taux de refinancement de 100 points de base en 2025, passant de 3,15 % à 2,15 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t149 pages=24 -->
 - **Titre** : Tableau n° 6 : évolution de la dépense brute de la charge de la dette de l’Etat entre 2024 et 2025 (en Md€)
@@ -504,7 +495,6 @@ L’encours total sur lequel portent les garanties de l’État, qui inclut celu
 [^9]: 9 Données provisoires en attente de l’arrêté définitif des comptes certifiés par la Cour.
 
 <!-- p. 25 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 25 -->
 
 <!-- tableau id=p025-t149 pages=25 -->
 - **Titre** : Tableau n° 7 : encours des engagements hors bilan de l’État relatifs aux garanties (en Md€)
@@ -549,7 +539,6 @@ Les garanties des PGE et PGE « Résilience » ont été appelées à hauteur de
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Le prêt garanti par l’État (PGE) dit « classique »
 
@@ -570,7 +559,6 @@ Pour l’exercice budgétaire 2025, la dépense du programme 114 est de 1,34 Md�
 [^10]: 10 La garantie de l’État couvre un pourcentage du montant des capital, intérêts et accessoires restant dus de la créance jusqu’à la d'échéance de son terme, sauf à ce qu’elle soit appelée avant, lors d’un événement de crédit, en fonction de la taille de l’entreprise (nombre d’emplois et chiffre d’affaires). 11 Hausse du prix de certaines matières premières, ruptures de chaînes d’approvisionnement, suspension de paiements en provenance de la Russie ou d’Ukraine ou perte de débouchés commerciaux, etc. 12 Les dépenses de fonctionnement (71,3 M€) correspondent aux appels de garantie passés pour l’action n° 4. Les rémunérations de la gestion des fonds, restent marginales. Pour ces garanties, la rémunération de Bpifrance est portée au programme 134 – Développement des entreprises et régulation.
 
 <!-- p. 27 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 27 -->
 
 Pour l’action n°3, l’écart entre la LFI (685 M€) et l’exécution (1,12 Md€) est de 438 M€. En particulier, la prévision des appels en garantie des PGE et PGER sous-jacente à la LFI (571 M€) a été inférieure à l’exécution (1,12 Md€).
 
@@ -591,7 +579,6 @@ Les modalités de projection des appels en garantie de l’État sur les PGE
 Pour les prévisions pour 2025, la direction générale du Trésor a actualisé ses méthodes de calcul par rapport à 2024. Pour la budgétisation initiale en LFI, elle a calculé la dotation sur la base du capital restant dû garanti au 31 décembre 2024, pour une quotité garantie estimée à 80 % et un taux net de sinistralité estimé par la Banque de France à 3,1 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Toutefois, la Banque de France a opéré courant 2025 un changement méthodologique validé
 
@@ -610,7 +597,6 @@ Au 31 décembre 2025, le coût net prévisionnel s’élève donc à 3,76 Md€ 
 [^13]: 13 Ces hypothèses maximalistes en termes de maturité des PGE et de choix par les entreprises d’un différé de deux ans, ont conduit initialement à estimer des taux de défaut autour de 5 %.
 
 <!-- p. 29 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 29 -->
 
 <!-- tableau id=p029-t136 pages=29 -->
 - **Titre** : Tableau n° 10 : appels en garantie pour les PGE et PGER fin 2025 (en M€)
@@ -644,7 +630,6 @@ Le taux de défaut s’élève à 12,1 % fin 2025 (contre 11,7 % en 2024) en rap
 [^14]: 14 La déchéance du terme est une mesure qui peut être prise par une banque ou par un organisme de crédit si un emprunteur ne paie pas ses mensualités à bonne date. 15 La sauvegarde (ordinaire ou accélérée) est une procédure préventive qui doit permettre de traiter les difficultés insurmontables d'une entreprise avant qu'elle soit en état de cessation de paiement. Elle a pour but, par la mise en place d'un plan de sauvegarde, de permettre à l'entreprise de continuer son activité (au besoin en procédant à sa réorganisation), de maintenir l'emploi et de payer ses dettes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t149 pages=30 -->
 - **Titre** : Tableau n° 11 : répartition en nombre et en montant des dossiers de prêt garanti par l’État octroyés par taille d’entreprise – 31 décembre 2025
@@ -672,7 +657,6 @@ rencontrant des difficultés
 Les entreprises les plus fragiles peuvent en outre bénéficier, dans le cadre de l’accord de place de janvier 2022, d’un différé supplémentaire de deux à quatre ans en cas de risque de restructuration de dette qu’elles peuvent demander jusqu’au 31 décembre 2026, ce qui peut décaler plus encore dans le temps le nombre des appels en garantie.
 
 <!-- p. 31 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 31 -->
 
 c) Un coût net pour l’État à préciser
 
@@ -709,7 +693,6 @@ Les recettes perçues par l’État sur les exercices 2022 à 2025 se composent 
 [^16]: 16 Des développements informatiques sont nécessaires à Bpifrance pour assurer la traçabilité de ces recouvrements.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 d) Pour le reste du programme, des appels en garantie inférieurs aux prévisions
 
@@ -726,7 +709,6 @@ Concernant les autres garanties que les PGE dans l’action 3 « financement des
 [^17]: 17 Au moins 65 % des financements sont réservés aux PME.
 
 <!-- p. 33 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 33 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
 - **Titre** : Tableau n° 14 : garanties émises par l’État en réponse à la crise de la covid 19 (en M€)
@@ -750,7 +732,6 @@ Concernant les autres garanties que les PGE dans l’action 3 « financement des
 [^18]: 18 Correspond à l’encours de la garantie en capital. 19 Source : fiche maquette Bpi, données actualisées au 30/06/2025. 20 Correspond au montant total des prêts accordés au 30/06/2025. 21 Source : fiche maquette Bpi, données actualisées au 30/06/2025. 22 30 % de l’encours du principal des créances acquises par les fonds. 23 La quote-part de la France au fonds (19,28 %) est appliquée pour obtenir le montant pour la France. 24 Soutien temporaire à l'atténuation des risques de chômage en situation d'urgence. 25 La quote-part de la France dans le revenu national brut total de l'UE, tel qu'inscrit dans le budget de l'Union européenne pour 2020, soit 17,63 %. 26 En prenant en considération la quote-part de la France. 27 Correspond à l’encours de la garantie en capital.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t114 pages=34 -->
 | Dispositifs | Maximal garanti | Nominal18 sur lequel portent les garanties en 2025 les garanties en 2025 | Nominal Fin 2024 | Nominal Fin 2023 | Appels et dépenses budgétaires en 2025 budgétaires en 2025 |
@@ -773,7 +754,6 @@ Concernant les autres garanties que les PGE dans l’action 3 « financement des
 [^28]: 28 Source : fiche maquette Bpi, données actualisées au 30/06/2025. 29 Correspond au montant total des prêts accordés au 30/06/2025. 30 Source : fiche maquette Bpi, données actualisées au 30/06/2025. 31 30 % de l’encours du principal des créances acquises par les fonds. 32 La quote-part de la France au fonds (19,28 %) est appliquée pour obtenir le montant pour la France. 33 Soutien temporaire à l'atténuation des risques de chômage en situation d'urgence. 34 La quote-part de la France dans le revenu national brut total de l'UE, tel qu'inscrit dans le budget de l'Union européenne pour 2020, soit 17,63 %. 35 En prenant en considération la quote-part de la France.
 
 <!-- p. 35 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 35 -->
 
 ###### 2 - Les garanties antérieures à la crise sanitaire, des montants moins élevés
 
@@ -807,7 +787,6 @@ Parmi l’ensemble de ces dispositifs, un recentrage de l’assurance-prospectio
 [^36]: 36 Société de gestion des financements et de la garantie de l’accession sociale à la propriété. 37 Société nationale des poudres et explosifs.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### III - Le programme n° 344 - Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
@@ -834,7 +813,6 @@ Le montant initial d’autorisations d’engagement de 2,99 Md€ a été abaiss
 [^38]: 38 Étendues à leurs groupements, établissements publics locaux et services départementaux d’incendie et de secours. 39 Cour des comptes, « La sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques », février 2018, page 93 et suivantes. 40 Initialement doté de 50 M€ d’AE en LFI pour 2014 puis de 1,4 Md€ d’AE supplémentaires en LFI pour 2015, le fonds a été porté à 2,99 Md€ d’AE par la loi de finances rectificative pour 2015.
 
 <!-- p. 37 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 37 -->
 
 Fin 2025, le fonds est engagé à hauteur de 2,51 Md€, 25 M€ ayant été consommés depuis 2022. Le montant des engagements budgétaires non couverts par des crédits de paiement en cours d’année (estimés à 833 M€ pour le PLF 2025, ils sont de 688 M€ au 31 décembre 2025) s’écarte du montant des restes à payer déduits des conventions signées41 (cf. tableau suivant). Il demeure toutefois insuffisant pour motiver une reprise partielle du fonds engagé.
 
@@ -863,7 +841,6 @@ Le programme 145 – Épargne a pour objectif de contribuer à la mobilisation d
 [^41]: 41 Le montant des restes à payer et par conséquence, la consommation des CP, évolue soit du fait d’une « désensibilisation » des prêts (passage du dispositif d’aide dérogatoire au dispositif d’aide de droit commun à la suite de refinancements de prêts), soit en raison de l’attribution d’aides à la gestion de l’encours (pouvant être sollicitées jusqu’en 2028) et d’aides complémentaires à la suite de la régularisation d’éventuels impayés. 42 Pour des raisons techniques, une opération neutre de rattachement et d’annulation d’AE et de CP issus de fonds de concours est réalisée pour Dexia et la SFIL chaque année à hauteur de 11,5 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 PEL et CEL : rappels de fonctionnement
 
@@ -894,7 +871,6 @@ La dépense budgétaire a baissé de 2010 à 2022, avant d’augmenter de nouvea
 [^43]: 43 2,25 % pour les PEL ouverts à partir du 1er janvier 2024, 2 % en 2023 (ce taux s'applique également aux PEL ouverts entre février 2015 et janvier 2016), 1 % pour les PEL ouverts entre le 1er août 2016 et le 31 décembre 2022 et 1,5 % pour les PEL ouverts entre février et juillet 2016. 44 1,3 Md€ en 2010. Ce taux a évolué à 2,95 % au 1er janvier 2025.
 
 <!-- p. 39 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 39 -->
 
 La baisse des taux observable depuis le milieu des années 2010 a pu pousser les épargnants à conserver ces produits ayant gardé des taux de rendement positifs et relativement élevés par rapport aux autres produits d’épargne. La suppression de la prime d’État par la loi de finances pour 2018 ne pouvait qu’avoir un effet budgétaire très limité, voire quasi-nul, durant les quatre premières années suivant son entrée en vigueur, soit jusqu’en 2023, compte tenu des conditions temporelles nécessaires pour être éligible pour les PEL et CEL (et de la prépondérance du produit PEL).
 
@@ -911,7 +887,6 @@ Ce programme ne se distingue pas dans son fonctionnement de celui du programme 1
 [^45]: 45 Dans la NEB 2024, la Cour signalait la nécessité d’ouvrir des crédits supplémentaires dans le projet de loi de règlement pour 2024 afin de couvrir le dépassement de l’enveloppe de 1,13 M€. Cette somme était prévue dans le projet, qui n’a pas été adopté.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ### VI - Deux programmes à l’exécution budgétaire nulle en 2025
 
@@ -932,7 +907,6 @@ Le programme 338 – Augmentation de capital de la BEI n’a fait l’objet d’
 La dernière augmentation de capital de la BEI a eu lieu en 2013. La dernière modification de son capital a eu lieu le 1er mars 2020 à la suite de la montée au capital de la Pologne et de la Roumanie. Cette modification s’était traduite par une légère hausse du capital total de la BEI et une évolution minime des quotes-parts de chacun des 27 États actionnaires. La quote-part de la France – premier actionnaire de la Banque aux côtés de l’Allemagne et de l’Italie – a alors été fixée à 18,78 %. Elle correspond à un capital souscrit pour la France de 46,72 Md€ dont 4,17 Md€ de capital libéré et 42,56 Md€ de capital appelable.
 
 <!-- p. 41 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 41 -->
 
 La BEI estime que sa soutenabilité à moyen terme est assurée et lui permet de préserver sa notation de crédit AAA.
 
@@ -953,7 +927,6 @@ Il associe deux indicateurs de performance. Le premier porte sur le rapport entr
 [^46]: 46 Les programmes 336 et 338 ne portent pas d’indicateurs de performance. 47 Objectif 1 : Couvrir le programme d'émission dans les meilleures conditions d'efficience et de sécurité ; Objectif 2 : Optimiser la gestion de la trésorerie en fonction des conditions de marché ; Objectif 3 : Améliorer l'information préalable par les correspondants du Trésor de leurs opérations ; Objectif 4 : Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance. 48 Le RAP précise : « Cet indicateur n’est pas significatif (mention n.s.) lorsque le nombre de journées où une cible a pu être définie est faible. »
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Aucune modification de la maquette de performance n’est intervenue sur le programme 145 – Épargne depuis 2022, année de la mise en place d’un sous-indicateur unique mesurant le « volume de prêts du fonds d'épargne destiné au logement social et à la politique de la ville » et se substituant à deux sous-indicateurs (« montant de l'exonération d'impôt sur le revenu et de prélèvements sociaux du livret A et du LDDS » et « montant de l’avantage de taux consenti au secteur du logement social et de la politique de la ville par le fonds d’épargne »).
 
@@ -995,7 +968,6 @@ Plus de trente dépenses fiscales sont rattachées à titre principal au program
 [^51]: 51 Tenant compte de la reconduction du dernier coût connu pour les dépenses non-chiffrables.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les dépenses fiscales liées à l’épargne salariale ont plus que doublé depuis 2015. Elles représentent près de la moitié des dépenses fiscales rattachées au programme 145 en 2025.
 
@@ -1018,7 +990,6 @@ Concernant la catégorie « Autres », la création par l’article 3 de la loi 
 Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB ......................................................................... 46 Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024 ... 47 Annexe n° 3 : présentation des différentes actions du programme 114 ...................................... 48 Annexe n° 4 : garanties accordées en 2025 ................................................................................. 50
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1060,7 +1031,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : présentation des différentes actions du programme 114
 

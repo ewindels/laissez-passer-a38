@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -215,7 +214,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # : Culture
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Culture Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -256,7 +254,6 @@ Le programme 224 « Soutien aux politiques culturelles » porte la politique i
 - d’accompagner la démarche de transformation du ministère par un soutien accru à la transformation numérique (+4 M€) et au travers de la revalorisation de ses agents (+11 M€). Ces améliorations, enjeux d’équité et d’attractivité, concerneront notamment les architectes urbanistes de l’État et les conservateurs du patrimoine, les enseignants chercheurs des écoles nationales supérieures d’architecture et la rémunération des contractuels.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Culture Mission 11 -->
 
 La trajectoire retenue pour 2023-2027 répond à un objectif de stabilisation des emplois, avec la création de cinq postes supplémentaires, dont deux temporaires au titre des Jeux Olympiques et Paralympiques. Le plafond d’emploi directement rémunéré par le ministère s’élève à 9 109 ETPT et 19 969 ETPT sur le périmètre des opérateurs.
 
@@ -298,7 +295,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Culture Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -353,7 +349,6 @@ N1 = Nombre cumulé de visiteurs en sortie scolaire (classes accompagnées) dans
 N2 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts plastiques subventionnés de l’année civile n.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Culture Mission 13 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -380,7 +375,6 @@ L’accueil du public scolaire constitue une part importante de l’effort des �
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Culture Mission Présentation stratégique de la mission PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -411,7 +405,6 @@ I2 = somme des visites payantes et gratuites (collections permanentes, expositio
 Il convient de noter que l’essentiel de la fréquentation est concentré sur un nombre réduit d’institutions et de sites  : en 2021, 4 musées réalisaient près de 70 % de la fréquentation totale des musées nationaux relevant du programme « Patrimoines » et 6 monuments nationaux réalisaient, pour leur part, plus de 50 % de la fréquentation totale des monuments nationaux. Par ailleurs, cet indicateur est particulièrement sensible à la conjoncture nationale et internationale. En 2020, en raison de la pandémie de COVID-19, la fréquentation des institutions patrimoniales a connu une chute historique avec une baisse de plus de 70 % par rapport à l’année 2019 avec deux périodes de fermeture totale de tous les établissements (mi-mars à juin-juillet, novembre et décembre) et de très fortes restrictions des conditions d’accueil des publics. En 2021, la fréquentation physique des institutions patrimoniales a été possible uniquement à partir du 19 mai tout en respectant un protocole sanitaire strict. En 2022, après deux ans de pandémie et de restrictions liées à la crise sanitaire, on constate une nette reprise de la fréquentation à compter du printemps. Compte tenu de la fréquentation observée au dernier trimestre 2021 et durant les premiers mois de l’année 2022, les cibles ont été revues à la hausse (-30 % en 2022 ; -15 % en 2023 avant un retour à des niveaux proches de 2019 en 2024 et 2025). Une incertitude sur les conditions de la sortie de crise demeure car les paramètres sont multiples  : éventuelle reprise de l’épidémie, vigueur du tourisme international, évolution structurelle des pratiques.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Culture Mission 15 -->
 
 ##### OBJECTIF 3 : Améliorer l'insertion professionnelle des diplômés de l'enseignement supérieur (P361)
 
@@ -441,7 +434,6 @@ Il convient de noter que l’essentiel de la fréquentation est concentré sur u
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Culture Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -493,7 +485,6 @@ Il convient de noter que l’essentiel de la fréquentation est concentré sur u
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Culture Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -578,10 +569,8 @@ Il convient de noter que l’essentiel de la fréquentation est concentré sur u
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Culture Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Culture Mission 19 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -629,7 +618,6 @@ Il convient de noter que l’essentiel de la fréquentation est concentré sur u
 ##### MINISTRE CONCERNÉE : RIMA ABDUL-MALAK, MINISTRE DE LA CULTURE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Patrimoines Programme n° 175 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -670,7 +658,6 @@ L’accompagnement des acteurs du patrimoine et le déploiement de ces moyens po
 - conduire des programmes de restauration sur le territoire avec le renforcement du fonds incitatif et partenarial à destination des communes à faibles ressources, la poursuite de la restauration de la cathédrale de Nantes à la suite de l’incendie survenu en 2020 ; le lancement des études et travaux de restauration du grand cloître de l’ancienne abbaye de Clairvaux ; la contribution de l’État au projet de revalorisation du château de Gaillon porté par l’agglomération Seine-Eure ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 175 Patrimoines 23 -->
 
 - valoriser les savoir-faire patrimoniaux et architecturaux français, sur le plan national, dans le cadre d’opérations destinées à développer l’attractivité des métiers du patrimoine et à les mettre en valeur, mais aussi sur le plan international en s’appuyant sur la convention signée en mai 2017 par le ministère de la Culture et Expertise France, qui offre un nouveau cadre opérationnel à la mobilisation et à la promotion de l’expertise patrimoniale française, garantir la qualité des compétences architecturales et les valoriser internationalement dans un partenariat avec le ministère de l’Europe et des Affaires étrangères ;
 
@@ -705,7 +692,6 @@ L’année 2023 permettra de poursuivre les paiements des opérations engagées 
 - la rénovation des écoles nationales supérieures d’architecture (moyens prévus sur le programme 361).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 Présentation stratégique PLF 2023 -->
 
 ##### Contribuer au projet d’éducation artistique et culturelle et à la qualité de l’accueil des publics
 
@@ -740,7 +726,6 @@ Dans ce cadre, le ministère de la Culture se donne notamment pour objectifs :
 - d’améliorer la connaissance et les modalités d’adaptation de l’architecture de moins de 100 ans et de permettre de nouveau le dépôt et l’exploitation des fonds d’archives des agences d’architecture dans des locaux aménagés à cet effet à la Cité de l’Architecture et du Patrimoine.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 175 Patrimoines 25 -->
 
 L’objectif de transmission du patrimoine aux générations futures s’appuie sur l’élaboration de programmes pluriannuels d’entretien et de restauration du patrimoine de l’État et sur la participation technique et financière de l’État aux travaux sur les monuments historiques appartenant aux collectivités territoriales et aux propriétaires privés. Dans ce cadre, l’élaboration de stratégies pluriannuelles régionales d’intervention en matière de monuments historiques sera poursuivie.
 
@@ -765,7 +750,6 @@ Le ministère de la Culture a le souci d’accompagner les collectivités territ
 Dans le domaine muséal, le ministère de la Culture apporte son expertise technique et scientifique aux collectivités territoriales dans le cadre des projets soutenus en investissement. Les équipements de réserves améliorant la conservation des collections sont un des axes prioritaires de cette politique. Il soutient aussi les efforts des collectivités territoriales en participant au financement de l’acquisition d’œuvres importantes pour les collections de leurs musées de France, soit par des aides directes, comme la participation du Fonds du patrimoine, soit indirectes par le recours au dispositif fiscal dédié à l’acquisition des trésors nationaux et des œuvres reconnues d’intérêt patrimonial majeur.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Patrimoines Programme n° 175 Présentation stratégique PLF 2023 -->
 
 Dans le domaine des archives, le ministère apporte son expertise technique et scientifique aux collectivités territoriales dans le cadre des projets de construction ou de rénovation des bâtiments d’archives, avec un accent fort mis sur les enjeux de développement durable visant à favoriser l’inertie thermique ; mais également dans le soutien à la mise en place de l’archivage numérique dans les départements (dispositif ANET), ou enfin dans les projets de conservation, numérisation et EAC ainsi que d’acquisition d’archives privées.
 
@@ -792,7 +776,6 @@ Outre la direction générale des patrimoines et de l’architecture dont la mis
 - les réseaux associatifs qui constituent un relais important pour porter la politique de qualité architecturale dans tous les territoires : le réseau des CAUE, présents dans chaque département, et des maisons de l’architecture, dans chaque région, créés par la loi de 1977, dont les missions sont la sensibilisation à la qualité architecturale auprès du grand public et l’accompagnement des collectivités dans leurs projets de territoire ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 175 Patrimoines 27 -->
 
 - la mission interministérielle pour la qualité des constructions publiques (MIQCP), créée par décret en 1978, placée sous la tutelle du ministère en charge de l’architecture, en lien notamment avec les ministères en charge du logement, de la construction, de l’aménagement et de la transition écologique ;
 
@@ -823,7 +806,6 @@ Outre la direction générale des patrimoines et de l’architecture dont la mis
 ##### INDICATEUR 3.2 : Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Patrimoines Programme n° 175 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -862,7 +844,6 @@ Suite logique de la protection, la conservation – qui consiste à garantir l�
 L’indicateur 1.1 « Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques » reflète la part des travaux d’entretien réalisés sur les monuments historiques par rapport aux travaux de restauration. Il intègre les efforts fournis en la matière par le Centre des monuments nationaux (CMN) pour l’ensemble des monuments dont il a la charge. Pour tenir compte de l’exécution constatée ces dernières années, la cible de l’indicateur 1.1 est relevée à 18 % à partir de 2023. Elle est supérieure au seuil minimum préconisé par le rapport de la mission d’audit de modernisation d’avril 2006 sur « la modernisation et la rationalisation de la maîtrise d’ouvrage et de la maîtrise d’œuvre sur les monuments historiques » (15 %).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 175 Patrimoines 29 -->
 
 #### INDICATEUR
 
@@ -902,7 +883,6 @@ En matière d’archéologie préventive, deux principes guident les activités 
 L’indicateur 1.2 relatif à l’archéologie préventive permet de suivre les résultats de cette politique. Les cibles 2023 et suivantes s’établissent à entre 6 et 8 % pour le premier sous-indicateur, et à entre 1,5 et 2 % pour le second sous-indicateur.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Patrimoines Programme n° 175 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -953,7 +933,6 @@ La diffusion et la transmission du savoir relatif aux œuvres patrimoniales cons
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 175 Patrimoines 31 -->
 
 Unité 2020 2021 2022 (Cible PAP
 
@@ -998,7 +977,6 @@ En matière de fréquentation, le ministère vise à développer la fréquentati
 Le premier sous-indicateur retenu mesure la fréquentation physique des institutions patrimoniales. Il convient de noter que l’essentiel de la fréquentation est concentré sur un nombre réduit d’institutions et de sites : en 2021, 4 musées réalisaient près de 70 % de la fréquentation totale des musées nationaux relevant du programme « Patrimoines » et 6 monuments nationaux réalisaient, pour leur part, plus de 50 % de la fréquentation totale des monuments nationaux. Par ailleurs, cet indicateur est particulièrement sensible à la conjoncture nationale et internationale. En 2020, en raison de la pandémie de COVID-19, la fréquentation des institutions patrimoniales a connu une chute historique avec une baisse de plus de 70 % par rapport à l’année 2019 avec deux périodes de fermeture totale de tous les établissements (mi-mars à juin-juillet, novembre et décembre) et de très fortes restrictions des conditions d’accueil des publics. En 2021, la fréquentation physique des institutions patrimoniales a été possible uniquement à partir du 19 mai tout en respectant un protocole sanitaire strict. En 2022, après deux ans de pandémie et de restrictions liées à la crise sanitaire, on constate une nette reprise de la fréquentation à compter du printemps. Compte tenu de la fréquentation observée au dernier trimestre 2021 et durant les premiers mois de l’année 2022, les cibles ont été revues à la hausse (-30 % en 2022 ; -15 % en 2023 avant un retour à des niveaux proches de 2019 en 2024 et 2025). Une incertitude sur les conditions de la sortie de crise demeure car les paramètres sont multiples  : éventuelle reprise de l’épidémie, vigueur du tourisme international, évolution structurelle des pratiques.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Patrimoines Programme n° 175 Objectifs et indicateurs de performance PLF 2023 -->
 
 Si ce premier sous-indicateur mesure la fréquentation en valeur absolue, il convient également de l’analyser en valeur relative grâce à deux sous-indicateurs permettant de mesurer les pratiques culturelles des jeunes générations et l’impact des politiques de diversification qui leur sont destinées : mesures de gratuité, développement d’actions éducatives adaptées, dispensées par des professionnels de la médiation, développement d’outils d’information à destination des enseignants, etc. Le deuxième sous-indicateur mesure ainsi la part des moins de 18  ans dans la fréquentation totale et le troisième la part des 18-25 ans résidents de l’Union européenne dans la fréquentation totale.
 
@@ -1054,7 +1032,6 @@ Le ministère de la Culture s’engage à accroître l’accessibilité du patri
 Parallèlement à la fréquentation physique des sites et des collections, le ministère est particulièrement attentif au développement de l’accès du plus grand nombre au patrimoine, au travers des sites Internet et des différentes bases de données patrimoniales. Concernant le patrimoine archivistique en particulier, le ministère développe la mise en ligne des documents d’archives numérisés, tant pour les services d’archives nationales que pour les services d’archives départementales (soit 104 services au total).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 175 Patrimoines 33 -->
 
 #### INDICATEUR
 
@@ -1105,7 +1082,6 @@ Le ministère de la Culture réaffirme sa volonté d’élargir les sources d’
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Patrimoines Programme n° 175 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -1174,7 +1150,6 @@ N2 = produits calculés (précisés dans l’encart CAF)
 N3 = autres ressources
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 175 Patrimoines 35 -->
 
 N4 = total produits
 
@@ -1191,7 +1166,6 @@ Le ministère s’engage également à encourager le développement du taux de r
 Les leviers d’action pour y parvenir sont la politique tarifaire dans le respect de l’objectif essentiel de démocratisation de l’accès à la culture, une promotion active des actions culturelles entreprises, la recherche de mécénat, le développement de la fréquentation (voir ci-dessus) et des activités connexes (concessions, location d’espaces, éditions, diffusions, travail approfondi sur la protection des marques et définition d’éléments de négociation pour le droit et la tarification d’utilisation de celles-ci, etc.). Le contexte progressif de sortie de crise conduit à prévoir des cibles 2023, 2024 et 2025 en légère croissance.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Patrimoines Programme n° 175 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1240,7 +1214,6 @@ Les leviers d’action pour y parvenir sont la politique tarifaire dans le respe
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 175 Patrimoines 37 -->
 
 <!-- tableau id=p037-t226 pages=37 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1267,7 +1240,6 @@ Les leviers d’action pour y parvenir sont la politique tarifaire dans le respe
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Patrimoines Programme n° 175 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p038-t222 pages=38 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -1302,7 +1274,6 @@ Les leviers d’action pour y parvenir sont la politique tarifaire dans le respe
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 175 Patrimoines 39 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1340,10 +1311,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Patrimoines Programme n° 175 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 41 -->
 
 ## Justification au premier euro
 
@@ -1383,7 +1352,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p042-t136 pages=42 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1421,7 +1389,6 @@ Les transferts du programme 175 « Patrimoines » sont des transferts entrants
 - 1 ETPT est transféré du programme 175 « Patrimoines » (hors titre 2) vers le programme 361 « Transmission des savoirs et démocratisation de la Culture » (hors titre 2) correspondant à un support de poste pour le recrutement d’un responsable de la pédagogie numérique à l’école du Louvre.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 43 -->
 
 ### Dépenses pluriannuelles
 
@@ -1470,7 +1437,6 @@ Les coûts du PPP se répartissent comme suit :
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p044-t288 pages=44 -->
 - **Titre** : Génération CPER 2021-2027
@@ -1510,7 +1476,6 @@ Du fait du contexte sanitaire en 2020, un certain retard a été pris dans la va
 Les listes d’opérations restent à être confirmées pour la grande majorité des régions. Toutefois, on peut citer les opérations suivantes déjà engagées au titre de ce CPER 2021-2027 : la restauration des remparts de Langres en
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 45 -->
 
 Grand-Est, de la cathédrale Notre-Dame et Saint-Véran de Cavaillon ainsi que la restauration de l’ancienne cathédrale Notre dame de Nazareth à Orange en Provence-Alpes-Côte-d’Azur.
 
@@ -1546,7 +1511,6 @@ Grand-Est, de la cathédrale Notre-Dame et Saint-Véran de Cavaillon ainsi que l
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1586,7 +1550,6 @@ Les directions régionales des affaires culturelles (DRAC) et les directions des
 Les DRAC mettent également en œuvre les travaux de conservation et de mise en valeur des grands monuments appartenant à l’État affectés au ministère de la Culture tels que les 87 cathédrales ou les abbayes de Fontevraud et de
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 47 -->
 
 Clairvaux. Le plan sécurité « cathédrales », mis en place en novembre 2019 et conforté depuis, permet de renforcer les interventions et travaux conduits en matière de sécurisation de ces monuments.
 
@@ -1624,7 +1587,6 @@ Cette mission d’ouverture à un large public est partagée par le Centre des m
 NB. A partir du 1er janvier 2023, les « dépenses d’investissement » comprennent les subventions pour charges d’investissement (catégorie 53), anciennement inscrites dans les « dépenses d’opérations financières » (catégorie 72 dotations en fonds propres).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 Les crédits de l’action 1 progressent de 41.1 M€ en AE et de 33,9 M€ en CP par rapport à la LFI 2022 dont +18,01 M€ en AE/CP dans le contexte de hausse des prix, en particulier des tensions sur les prix de l’énergie et les coûts de la construction.
 
@@ -1680,7 +1642,6 @@ L’action « Monuments historiques et patrimoine monumental » se divise en d
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 49 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1715,7 +1676,6 @@ De plus, l’OPPIC assure grâce à une enveloppe de 5,50 M€ en AE=CP la cons
 Les dépenses de clos et couvert en faveur des Pieux Établissements à Rome, sous maîtrise d’ouvrage du ministère de l’Europe et des Affaires étrangères, sont comprises dans les crédits d’investissement à hauteur de 0,35 M€ en AE=CP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 4,00 M€ en AE, pilotés par l’administration centrale mais destinés aux monuments en région, sont prévus pour couvrir des opérations urgentes en cas de sinistre important intervenant en cours de gestion sur les monuments appartenant à l’État.
 
@@ -1760,7 +1720,6 @@ Ces crédits sont constitués de crédits centraux et s’élèvent à 7,32 M�
 Les crédits versés au Centre des monuments nationaux (CMN) contribuent à financer les opérations de restauration sur les monuments nationaux. Il est prévu un complément de dotation de 3,08 M€ ainsi qu’une mesure de compensation de la hausse des prix de 1 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 51 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1803,7 +1762,6 @@ Les dépenses d’investissement s’élèvent à 51,51 M€ en AE et 46,14 M�
 - 5 M€ en CP pour le Centre des monuments nationaux au titre du financement du projet de rénovation du château de Villers-Cotterêts. S’inscrivant dans le plan d’ensemble pour la promotion de la langue française et de la francophonie présenté par le président de la République le 20 mars 2018, le château de Villers-Cotterêts a vocation à devenir un laboratoire de la francophonie. Le projet vise à faire de Villers-Cotterêts, propriété de l’État et classé pour l’essentiel au titre des MH, un site patrimonial attractif, rayonnant sur le territoire local, national et international, ainsi qu’un laboratoire vivant de rencontres et d’expression pour tous les francophones et non-francophones ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 - 16,6 M€ en AE et 19,6 M€ en CP destinés au Château et domaine national de Versailles pour le financement de son schéma directeur d’investissement avec la poursuite de la deuxième phase de travaux, notamment la rénovation des réseaux, le traitement climatique du corps central sud et nord et la rénovation du château d’eau ;
 
@@ -1851,7 +1809,6 @@ Par rapport à la LFI 2022, la dotation du CMN évolue de +4  M€ pour assurer
 +208 164 € en AE=CP du programme 224 « Soutien aux politiques du ministère de la Culture » (titre 2) vers le programme 175 « Patrimoines » (hors titre 2), au titre au titre du plan de rattrapage indemnitaire pour les agents titulaires au CMN (+86 230 €) et à Versailles (+121 934 €).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 53 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1891,7 +1848,6 @@ C’est dans ce cadre qu’ont été engagées ou poursuivies plusieurs actions 
 - L’approche contextualisée de l’architecture, particulièrement en Outremer, pour une meilleure prise en compte des pratiques, des cultures et de l’environnement géographique.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 La consolidation des liens avec les ministères en charge de l’urbanisme, de la nature, du logement, de la transition écologique, de l’économie, des affaires européennes et étrangères sont à consolider et à pérenniser.
 
@@ -1918,7 +1874,6 @@ Le ministère de la Culture promeut également l’architecture à l’internati
 Plusieurs actions sont menées afin de consolider une véritable culture architecturale et urbaine  de rayonnement national et international : l’organisation des journées nationales de l’architecture (JNA), du grand prix national d’architecture, de la session des Albums des jeunes architectes et paysagistes (AJAP), la mise en œuvre du label « Architecture contemporaine remarquable » (portant sur les édifices, aménagements ou ouvrages d’art de moins de 100 ans pour en favoriser l’évolution qualitative), la déclinaison des actions du projet national d’éducation artistique et culturelle. Les actions d’étude et de valorisation des formes architecturales récentes (comme les grands ensembles ou les lotissements) permettent d’ouvrir des partenariats dans le cadre de la politique de cohésion territoriale ou de renouvellement urbain avec des opérateurs tels que l’Agence nationale de cohésion des territoires (ANCT), l’Agence nationale de rénovation urbaine (ANRU) ou la fédération des parcs naturels régionaux. Les enjeux sont particulièrement importants pour les constructions édifiées entre 1950 et 1980, qui ont été conduites dans un cadre de très grand renouvellement des formes et des techniques architecturales mais qui présentent aujourd’hui de besoins d’adaptation et de remise à niveau importants. L’architecture a toute sa place pour proposer des solutions de qualité permettant de les transmettre aux générations futurs en recréant une architecture de qualité respectant l’esprit de celle d’origine. Persuader de la pertinence de cette approche, l’année 2023 permettra de convaincre par l’exemple en passant par la collecte et la valorisation de projets intéressants.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 55 -->
 
 La Cité de l’architecture et du patrimoine (CAPA) est l’établissement public référent dans le domaine de la valorisation de l’architecture. Les CAUE, les maisons de l’architecture et le réseau VPAH complètent ses actions au plus près des usagers.
 
@@ -1945,7 +1900,6 @@ La traduction sur les territoires de la politique de l’architecture comme solu
 Le plan national « Action cœur de ville », lancé le 17 avril 2018, est destiné à accompagner 222 collectivités territoriales dans le cadre d’une convention sur 5 ans afin de définir leur projet de territoire et de mettre en œuvre les actions qui en résultent. Le plan, dont l’objectif est de revitaliser les centres des villes moyennes, est prolongé jusqu’en
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 2026 et doit favoriser notamment la réhabilitation et la requalification de l’habitat ancien, le renforcement du tissu commercial et économique, l’amélioration de la qualité et du cadre vie. Les services du ministère de la Culture sont des partenaires permettant la mise en œuvre de ce plan national. Parmi les 222 territoires, 120 sont dotés d’un site patrimonial remarquable, 33 ont engagé une procédure pour se doter d’un SPR, environ 90 villes sont concernées par la protection au titre des abords des monuments historiques. Le ministère de la Culture - son administration centrale, ses services déconcentrés, les Écoles nationales supérieures d’architecture, la Cité de l’architecture et du patrimoine ainsi que ses réseaux professionnels – sont pleinement mobilisés pour accompagner ces territoires, notamment dans leurs projets patrimoniaux et architecturaux, de commerces et d’équipements culturels, par le « forum des solutions » qui valorise des opérations réalisées accueilli à la CAPA et le programme « réinventer les cœurs de ville ».
 
@@ -1973,7 +1927,6 @@ NB. A partir du 1er janvier 2023, les « dépenses d’investissement » compr
 Les crédits de l’action 2 progressent de +0.61 M€ par rapport à la LFI 2022 dans le contexte de hausse des prix, en particulier des tensions sur les prix de l’énergie et les coûts de la construction.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 57 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2012,7 +1965,6 @@ Cette politique s’attache également à renforcer les réseaux régionaux de p
 Les « sites patrimoniaux remarquables » (SPR), qui remplacent et intègrent les anciens secteurs sauvegardés, les zones de protection du patrimoine architectural, urbain et paysager et les aires de mise en valeur de l’architecture et du patrimoine, sont destinés à préserver des sites urbains ou ruraux remarquables dans près de 900 communes en France et participent à leur revitalisation. Dans ces SPR, les plans de sauvegarde et de mise en valeur (PSMV) ou les plans de valorisation de l’architecture et du patrimoine (PVAP) sont élaborés dans le cadre d’un partenariat étroit entre l’État et les collectivités territoriales. Par ailleurs, le ministère de la Culture poursuit son soutien aux collectivités pour la revitalisation des centres anciens dans le cadre des plans nationaux « action cœur de ville » et « petites villes de demain ». Les crédits prévus pour les études et travaux en espaces protégés (sites patrimoniaux remarquables, abords, patrimoine mondial) représentent ainsi un montant de 8,90 M€ en AE=CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 Les crédits d’intervention de l’État sont également complétés par la mise en œuvre du dispositif fiscal dit «  Malraux » qui octroie une réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés notamment dans les « sites patrimoniaux remarquables » (SPR) créés par la loi relative à la liberté de la création, à l’architecture et au patrimoine (loi LCAP) ou dans des quartiers d’habitat ancien dégradé faisant l’objet d’une convention avec l’ANRU.
 
@@ -2054,7 +2006,6 @@ Dans le cadre de la mise en œuvre du deuxième récolement décennal (2016-2025
 - la conservation préventive, inscrite dans une logique de développement durable, qui suppose des actions sur l’environnement des œuvres selon une approche globale (conditions physiques de conservation, formation des personnels et procédures notamment).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 59 -->
 
 En ce qui concerne plus spécifiquement le post-récolement, opération tout aussi importante que le récolement lui-même, il représente l’occasion de mettre en conformité les documents administratifs et l’immatriculation des collections dans la perspective du récolement suivant, de procéder au marquage des objets si nécessaire, de mettre à niveau les outils documentaires servant à identifier les collections (incluant la recherche de provenance ou de statut des biens insuffisamment documentés) et de tirer les conséquences scientifiques du récolement sur les collections.
 
@@ -2087,7 +2038,6 @@ La politique territoriale des musées vise à irriguer les régions de projets c
 - la poursuite des transferts de propriété des dépôts de l’État d’avant 1910 ce qui participe à la consolidation des collections des musées de France territoriaux, tout en simplifiant ainsi la gestion pour l’État des biens éligibles, puisque cette opération met définitivement un terme à leur statut de dépôt.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p060-t177 pages=60 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2140,7 +2090,6 @@ Les crédits de l’action 3 progressent de 18,95 M€ en AE et de 29,89 M€ 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 61 -->
 
 - 0,04 M€ en AE=CP sont prévus par ailleurs au titre des dépenses liées à l’attribution du label « Maison des Illustres » destinées à valoriser les maisons historiques qui conservent et transmettent la mémoire de femmes et d’hommes qui y ont vécu et qui se sont illustrés dans l’histoire politique, sociale et culturelle de la France. Ces crédits sont déconcentrés depuis 2020.
 
@@ -2183,7 +2132,6 @@ Les établissements suivants bénéficient de mesures nouvelles pour 2023 : le 
 +154 263 € en AE=CP et 3 ETPT du programme 224 « Soutien aux politiques du ministère de la culture » (titre 2) vers le programme 175 « Patrimoines » (hors titre 2) dans le cadre de l’affectation de trois agents contractuels au Musée d’Orsay.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 +173 664 € en AE=CP du programme 224 « Soutien aux politiques du ministère de la culture » (titre 2) vers le programme 175 « Patrimoines » (hors titre 2) pour le musée Picasso.
 
@@ -2227,7 +2175,6 @@ Les investissements des services à compétence nationale représentent 11,09 M
 - à hauteur de 5,18 M€ en AE et 4,18 M€ en CP au financement des opérations de travaux de mise aux normes de sûreté et de sécurité, d’accessibilité aux personnes en situation de handicap, de développement de l’offre muséale et d’amélioration des conditions d’accueil du public et de conservation des œuvres. Des crédits sont également prévus pour l’investissement courant réalisé sur ces sites. Ces crédits financent notamment la poursuite du schéma directeur du musée de Saint-Germain-en-Laye et de Compiègne, les plans pluriannuels de travaux de Malmaison et du musée national de la préhistoire des Eyzies, ainsi que les agendas d’accessibilité programmée des SCN.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 63 -->
 
 ##### Par ailleurs, une contribution du ministère de la Culture est prévue en faveur de deux nouveaux projets en 2023 :
 
@@ -2270,7 +2217,6 @@ Les dépenses d’intervention s’élèvent à 35,58 M€ en AE=CP.
 23  M€ en AE=CP sont consacrés au financement des musées territoriaux pour assurer les suites d’opérations et le lancement de nouveaux projets d’investissement notamment dans le cadre de la nouvelle génération des CPER  2021-2027 dont l’objectif est d’assurer un rééquilibrage territorial, de renforcer la conservation et la mise en valeur des collections exceptionnelles des musées de France en région et de renforcer l’attractivité et le développement des territoires.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 ##### Transferts aux autres collectivités (12,42 M€ en AE=CP) :
 
@@ -2316,7 +2262,6 @@ Afin d’y répondre, le ministère de la Culture pilote et assure le financemen
 Le ministère soutient les archives territoriales en mettant à disposition des services départementaux d’archives des personnels scientifiques (directeurs et adjoints), en accordant des subventions aux collectivités territoriales, notamment pour la construction de bâtiments d’archives, le développement de plateformes d’archivage numérique, des actions de restauration et de numérisation ou encore, ponctuellement, l’acquisition d’archives privées, et en apportant son expertise scientifique, technique et juridique sur le traitement des archives, leur conservation et leur accès.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 65 -->
 
 Son action s’inscrit dans un cadre commun stratégique de modernisation des archives élaboré par les membres du comité interministériel aux archives de France (CIAF), réunissant notamment les trois administrations des archives (Culture, Armées, Affaires étrangères) ainsi que la direction interministérielle du numérique, institué par décret du 12 avril 2012 et présidé par le directeur général des patrimoines et de l’architecture en tant que délégué interministériel aux archives de France. Les comptes rendus de ses réunions sont désormais publiés sur le site des services du Premier ministre : https ://www.gouvernement.fr/cadre-strategique-commun-de-modernisation-des-archives-3042.
 
@@ -2331,7 +2276,6 @@ Le cadre élaboré pour la période 2020-2024 identifie les priorités suivante
 - le renforcement de l’accompagnement des agents et de l’animation des réseaux, en acculturant l’ensemble des agents à l’archivage à l’ère électronique. A ce propos une nouvelle offre de webinaires à destination des professionnels des archives sur une large échelle, a été définie en 2020 et 2021, ainsi que la mise à disposition d’espaces professionnels pour des communautés numériques. La nouvelle offre 2022 porte notamment sur les modalités d’accès à des typologies complexes ainsi que la présentation des grands projets portant sur les archives des services de l’État (niveau central et niveau déconcentré).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p066-t177 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2380,7 +2324,6 @@ Ces dépenses comprennent notamment les dépenses de conditionnement des archive
 Ces crédits permettent également de poursuivre la mise en œuvre du projet de portail internet France Archives, site en lien avec les outils européens existants et permettant d’homogénéiser et d’agréger l’ensemble des données françaises actuellement réparties entre les trois services à compétence nationale d’archives (AN, ANMT, ANOM), 100  sites départementaux et 700 sites municipaux.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 67 -->
 
 <!-- tableau id=p067-t152 pages=67 -->
 - **Titre** : Les crédits destinés aux charges de fonctionnement courant des AN, ANMT, ANOM et du CNMN sont répartis comme suit :
@@ -2433,7 +2376,6 @@ Ces crédits sont majoritairement des crédits de fonctionnement consacrés à d
 7,0 M€ en AE=CP sont destinés aux services d’archives départementales (AD) et municipales (AM) afin d’aider à la construction ou à la rénovation des bâtiments notamment dans le cadre de la nouvelle génération des CPER  2021-2027.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,9 %)
 
@@ -2467,7 +2409,6 @@ Pour remplir ces objectifs, l’État s’est doté d’un ensemble de moyens d�
 Afin de conforter l’attractivité des musées de France sur le territoire, le ministère de la Culture favorise également les politiques d’acquisition des collectivités territoriales, par des actions de veille et d’expertise technique, ainsi que par un soutien financier apporté aux projets les plus significatifs. Ce soutien passe, dans toutes les régions, par les Fonds régionaux d’acquisition pour les musées (FRAM), abondés conjointement par l’État et les Régions. Les projets d’acquisition les plus remarquables peuvent quant à eux bénéficier du soutien du Fonds du patrimoine.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 69 -->
 
 <!-- tableau id=p069-t190 pages=69 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2512,7 +2453,6 @@ Les crédits centraux et comprennent :
 - le fonds du patrimoine qui bénéficie à tous les domaines d’intervention du programme (patrimoine, architecture, musées, archives). Il est réservé aux acquisitions d’œuvres qui ont une grande importance patrimoniale, en particulier les œuvres qualifiées de trésor national et les œuvres dites d’intérêt patrimonial majeur, notamment lorsque ces dernières sont destinées à intégrer les collections des musées des collectivités territoriales.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p070-t128 pages=70 -->
 - **Titre** : Récapitulatif des dépenses d’investissement (en M€) – Crédits centraux AE = CP
@@ -2573,7 +2513,6 @@ Les crédits déconcentrés dédiés aux acquisitions s’élèvent à 1,75 M�
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 71 -->
 
 #### ACTION (14,2 %)
 
@@ -2611,7 +2550,6 @@ Le titre II du livre V du code du patrimoine organise l’archéologie préventi
 - La fouille préventive permet, par des études, des travaux de terrain et de laboratoire, de recueillir les données archéologiques présentes sur le site, d’en faire l’analyse, d’en assurer la compréhension et à présenter l’ensemble des résultats dans un rapport.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 L’ensemble des informations collectées qui identifie, localise et décrit les données archéologiques contribuent à l’enrichissement permanent de la carte archéologique nationale et à la définition de stratégies territoriales de recherche et de conservation.
 
@@ -2654,7 +2592,6 @@ NB. A partir du 1er janvier 2023, les « dépenses d’investissement » compr
 Les crédits de l’action 9 progressent de 12,3 M€ en CP par rapport à la LFI 2022. Ces montants tiennent compte du contexte de hausse des prix, en particulier des tensions sur les prix de l’énergie et les coûts de la construction (2,66 M€).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 73 -->
 
 Les crédits de l’action 9 « Patrimoine archéologique » se répartissent en deux rubriques :
 
@@ -2702,7 +2639,6 @@ Ces crédits sont destinés à financer les opérations d’archéologie préven
 Une subvention pour charges d’investissement est allouée à l’INRAP pour un montant de 1,60 M€ en AE=CP. Elle a pour vocation de couvrir les dépenses d’investissement nécessaires à la réalisation des diagnostics.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 ##### B) AUTRES CRÉDITS DÉDIÉS À L’ARCHÉOLOGIE ET AU PATRIMOINE ARCHÉOLOGIQUE :
 
@@ -2735,7 +2671,6 @@ Les dépenses d’intervention en investissement s’élèvent à 13,92 M€ en
 Les crédits d’intervention centraux sont constitués de 0,60 M€ en AE=CP et sont destinés à soutenir des opérations de promotion et de diffusion du patrimoine archéologique (aides à l’édition).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 75 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2822,7 +2757,6 @@ Les crédits d’intervention centraux sont constitués de 0,60 M€ en AE=CP
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 Le montant 2023 des subventions pour charges de service public comprend
 
@@ -2831,7 +2765,6 @@ Le montant 2023 des subventions pour charges de service public comprend
 - 1,29 M€ en AE et CP de crédits budgétés au titre de la réforme de la protection sociale complémentaire au sein de la fonction publique qui seront répartis en gestion entre les opérateurs en fonction des besoins effectifs au regard des textes réglementaires d’application de cette réforme.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 77 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2864,7 +2797,6 @@ Le montant 2023 des subventions pour charges de service public comprend
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p078-t140 pages=78 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2885,7 +2817,6 @@ Le montant 2023 des subventions pour charges de service public comprend
 En PLF 2023, le plafond d’emplois est en hausse de 2 EPT par rapport à la LFI 2022 et s’établit à 9 924 ETPT.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 79 -->
 
 ## Opérateurs
 
@@ -2922,7 +2853,6 @@ La démarche du projet scientifique et culturel d’établissement (PSCE) lancé
 Une convention a été signée avec la Direction générale des patrimoines et de l’architecture définissant les missions, les activités et le fonctionnement du Centre d’archives. Son comité scientifique a pu être reconstitué.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 ##### Perspectives 2023
 
@@ -2957,7 +2887,6 @@ En PLF 2023, la subvention pour charges de service public versée par le program
 Le niveau de la subvention pour charges d’investissement est en reconduction par rapport au montant de la dotation en fonds propres en 2022 (810 k€ en AE=CP).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 81 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2996,7 +2925,6 @@ Enfin, il peut acquérir pour le compte de l’État des objets mobiliers et ass
 Le décret n° 2021-739 du 9 juin 2021 relatif à la durée du mandat du président du CMN a réformé les règles statutaires relatives aux durées des mandats du président du CMN définies à l’article R.141-10 du code du patrimoine. Le décret harmonise ces durées avec celles prévues par les statuts de la plupart des grands établissements publics patrimoniaux sous tutelle du ministère de la Culture, en substituant à la règle d’un mandat de trois ans renouvelable deux fois par périodes de trois ans celle d’un mandat de cinq ans renouvelable deux fois par périodes de trois ans. Ce même décret fixe à cinq ans le troisième mandat du président actuel qui s’achèvera le 30 juin 2023.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 Une lettre de mission en date du 22 mars 2022, signée par la ministre de la Culture, est venue confirmer les objectifs prioritaires qui guideront l’action de Philippe Bélaval dans ses fonctions de président du CMN pour cette dernière partie de son mandat. Elle tient compte des recommandations de la Cour des comptes qui figurent dans les observations définitives rendues par celle-ci à la suite de son contrôle des exercices 2010 à 2019 du CMN.
 
@@ -3029,7 +2957,6 @@ Le CMN poursuivra également, pour une ouverture prévue en mai 2023, les travau
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 83 -->
 
 En PLF 2023, la subvention pour charges de service public versée par le programme 175 « Patrimoines » augmente de 5 311 k€ par rapport à la LFI 2022 et est portée à 41 966 k€. Son augmentation est liée :
 
@@ -3077,7 +3004,6 @@ En PLF 2023, le plafond des emplois rémunérés par l’opérateur reste stable
 Le Centre National d’Art et de Culture - Georges Pompidou (CNAC-GP) est un établissement public à vocation pluridisciplinaire. Il réunit, dans un lieu unique, le musée national d’art moderne (MNAM), qui assure des missions de conservation, protection, étude et valorisation des collections nationales et présente une programmation diversifiée d’expositions temporaires d’art moderne et contemporain ; la bibliothèque Kandinsky, centre de documentation et de recherche axé sur les arts visuels des XXe et XXIe siècles ; des salles de cinéma et de spectacle vivant ; ainsi qu’un institut de recherche.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 Deux établissements publics et une association lui sont par ailleurs associés : la Bibliothèque publique d’information (BPI), située dans le même bâtiment et présentée comme opérateur du programme 334 («  Livre et industries culturelles »), le Centre Pompidou Metz, et l’Institut de recherche et de coordination acoustique/musique (IRCAM).
 
@@ -3104,7 +3030,6 @@ Le Centre Pompidou appuiera sa politique de reconquête des publics sur une prog
 Faisant suite à l’avis de la commission ministérielle des projets immobiliers (CMPI) du 21 janvier 2021, le Centre poursuit sa réflexion sur les travaux à mener dans le cadre du schéma directeur visant notamment la mise en sécurité du site. Sur proposition de Laurent LE BON, validée par une RIM du 15 octobre 2021, les travaux du schéma directeur du CNAC débuteront, en site fermé, après les Jeux olympiques et paralympiques de Paris 2024 afin de permettre au Centre Pompidou d’occuper pleinement sa place dans la programmation culturelle qui accompagnera cet événement. L’année 2023 permettra de finaliser le contour précis du schéma directeur, d’en stabiliser le plan de financement et de poursuivre la mise en œuvre des mesures préalables à la fermeture du Centre.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 85 -->
 
 Le Centre a lancé en 2021 une procédure de marché de partenariat pour la réalisation, à Massy, du nouveau pôle d’accueil de ses réserves, actuellement hébergées dans des locaux pris à bail situés boulevard Ney, dans le nord de Paris, dont la saturation était imminente. La phase de dialogue compétitif se poursuit actuellement. Si les conditions de sa signature sont réunies, le contrat devrait être finalisé en fin d’année 2022 ou début 2023 avec un lancement des travaux en 2023. L’objectif est celui d’un achèvement des nouvelles réserves et d’une ouverture au public au printemps 2026. La « Fabrique de l’art » accueillera, au sein d’un bâtiment de 25 000 m², des réserves visitables du musée national d’art moderne et du musée national Picasso-Paris ainsi qu’un espace culturel de 2 500 m².
 
@@ -3146,7 +3071,6 @@ La subvention pour charges d’investissement augmente de 1 000 k€ par rappo
 En PLF 2023, le plafond des emplois rémunérés par l’opérateur reste stable et s’établit à 1 074 ETPT.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR EPMQB - Etablissement public du musée du quai Branly
 
@@ -3179,7 +3103,6 @@ Les conséquences de la crise sanitaire sur la fréquentation du musée du quai 
 Pour rappel, l’établissement a accueilli 1,1 millions de visiteurs en 2019, 438 804 visiteurs en 2020 (soit une diminution d’environ 60 % par rapport à 2019) et 615 795 visiteurs en 2021 (soit une diminution de 44 % par rapport à 2019). L’évolution de la fréquentation a tout de même été prometteuse en 2021 (environ +40 % entre 2020 et 2021) alors que le musée a été fermé durant 4,5 mois et ce, du fait du succès des expositions Les Olmèques et Ultime Combat. Sur les six premiers mois de l’année, la fréquentation présente une baisse moyenne de -20 % par rapport à 2019.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 87 -->
 
 Le musée du Quai Branly a présenté au conseil d’administration du 9 juin 2022, sa programmation culturelle pour la saison 2022-2023. Dans les trois espaces d’expositions temporaires du musée (galerie Jardin, galerie Marc Ladreit de Lacharrière et mezzanine Est), 12 expositions sont prévues, couvrant des thématiques artistiques et scientifiques ainsi que des zones géographiques et culturelles très diverses. Parallèlement, un programme de spectacle vivant est proposé au théâtre Claude Lévi-Strauss et des manifestations scientifiques sont prévues, notamment en lien avec les expositions temporaires présentées.
 
@@ -3213,7 +3136,6 @@ Enfin, dans la continuité de la restitution à la République du Bénin fin 202
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 En PLF 2023, la subvention pour charges de service public versée par le programme 175 « Patrimoines » augmente de 1 000 k€ par rapport à la LFI 2022 au titre du soutien apporté par l’État dans le contexte de hausse des prix et en particulier des tensions sur ceux de l’énergie. Elle est ainsi portée à 23 659 k€.
 
@@ -3251,7 +3173,6 @@ L’établissement public est placé sous la tutelle conjointe du ministère cha
 L’établissement est dirigé par un directeur général, M. Thomas VELTER, nommé par décret du Président de la République en date du 9 mars 2020. Il exerce également, et durant les mêmes périodes que son mandat de directeur général, les fonctions d’administrateur de l’abbaye du Mont-Saint-Michel.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 89 -->
 
 Sa lettre de mission a été signée par les ministres de la Culture et de la Transition écologique et solidaire le 2 décembre 2021.
 
@@ -3280,7 +3201,6 @@ L’année 2023 sera consacrée à la poursuite de l’installation, prévue fin
 En 2023, l’État continuera de contribuer au financement de l’EPIC du Mont-Saint-Michel à hauteur de 3,175 M€ dont 1,5 M€ provenant du ministère de la Transition écologique et solidaire et 1,675 M€ provenant du ministère de la Culture via une subvention versée directement par le Centre des monuments nationaux (CMN) à l’établissement. Le financement de l’établissement est complété par une contribution des collectivités territoriales fixée à hauteur de 1,5 M€ au total.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3319,7 +3239,6 @@ L’établissement est placé sous la tutelle conjointe du ministère de l’Éd
 Son bâtiment est partiellement classé au titre des monuments historiques par arrêté du 30 décembre 1987 (en tant qu’unique vestige monumental de l’exposition coloniale de 1931, édifié par Albert Laprade). Une partie importante des objets mobiliers sont inscrits à l’inventaire supplémentaire des monuments historiques par arrêté du 26 mai 1987.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 91 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3352,7 +3271,6 @@ Parallèlement à la riche programmation « grand public », le Palais propose
 L’établissement poursuivra également la mise en œuvre sa politique relative à la recherche, présentée au conseil d’administration du 7 juillet 2022. Elle s’appuie sur un ensemble de partenaires nationaux et internationaux pour développer ses activités, en s’adressant aux chercheurs mais aussi aux étudiants. Les activités proposées se composent de programmes scientifiques, de manifestations régulières et d’actions de diffusion.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 Enfin, l’EPPPD poursuivra, en concertation avec ses tutelles, l’élaboration de son plan pluriannuel d’investissement permettant la mise en œuvre des opérations de restauration et de mise aux normes du bâtiment.
 
@@ -3402,7 +3320,6 @@ La subvention pour charges d’investissement versée par le programme 175 augme
 En PLF 2023, le plafond des emplois rémunérés par l’opérateur augmente de 1  ETPT (76 ETPT) par rapport à la LFI 2022.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 93 -->
 
 #### OPÉRATEUR
 
@@ -3435,7 +3352,6 @@ Parallèlement à la réalisation de ce chantier majeur dans des délais très c
 L’année 2023 devrait également voir la poursuite d’actions de valorisation des compétences et des savoir-faire mobilisés pour le chantier (site internet, expositions, ouverture de la Maison du chantier des métiers prévue en mars 2023). L’objectif est à la fois d’informer le grand public et les donateurs de l’avancée du chantier et de promouvoir une politique de formation avec les entreprises intervenant sur le site.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 Enfin, la cathédrale et ses environs fédérant de nombreux acteurs (clergé affectataire, Centre des monuments nationaux, préfecture de région-DRAC, ville de Paris, association de riverains), il revient à l’EP-RNDP de renforcer, en liaison avec le ministère de la culture, la concertation avec ces différents partenaires pour assurer le succès des projets qu’il développe.
 
@@ -3474,7 +3390,6 @@ Au total, à fin 2021, l’établissement s’est vu verser 120,9 M€ au titre
 En PLF 2023, le plafond des emplois rémunérés par l’opérateur (39 ETPT) est en reconduction par rapport à 2022.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 95 -->
 
 #### OPÉRATEUR EPV - Etablissement public du musée et du domaine national de Versailles
 
@@ -3511,7 +3426,6 @@ Comme de nombreux établissements culturels, l’EPV, qui accueille un grand nom
 L’établissement poursuivra en 2023 le développement de sa politique d’éducation artistique et culturelle, incluant notamment l’offre « Un lundi à Versailles », dispositif d’ouverture aux publics prioritaires (scolaires, publics éloignés de la culture, publics en situation de handicap) le jour de fermeture hebdomadaire de l’établissement.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 À la suite de la réouverture au public, au printemps 2019, des appartements de la Reine (corps central sud du château) après trois ans de travaux, l’EPV poursuivra en 2023 les travaux de la deuxième phase du schéma directeur avec le chantier de rénovation technique des appartements donnant sur la cour de Marbre (appartements du Dauphin notamment).
 
@@ -3542,7 +3456,6 @@ En PLF 2023, la subvention pour charges de service public versée par le program
 La subvention pour charges d’investissement augmente de 1 596 k€ en AE=CP par rapport au montant de la dotation en fonds propres en 2022, au titre du soutien apporté par l’État dans le contexte de hausse des coûts de construction. Elle est ainsi portée à 16 596 k€ en AE et 19 596 k€ en CP.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 97 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3582,7 +3495,6 @@ Une première mouture du nouveau projet scientifique et culturel de l’EPCF a �
 Un schéma directeur de rénovation a été approuvé en 2013 (phase 1) et 2020 (phase 2).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 ##### Perspectives 2023
 
@@ -3617,7 +3529,6 @@ En PLF 2023, la subvention pour charges de service public versée par le program
 La subvention pour charges d’investissement diminue de 33 877 k€ en autorisation d’engagement par rapport au montant de la dotation en fonds propres en 2022 compte tenu de l’effet combiné de l’inscription de l’ensemble des autorisations d’engagement nécessaires à la réalisation de la deuxième phase du schéma directeur en 2022 (-35 149 k€) et du soutien apporté par l’État dans le contexte de hausse des coûts de construction (+1 271 k€). Les crédits de paiement augmentent de 1 271 k€ afin de tenir compte de la hausse de la subvention pour charges d’investissement précitée. La subvention pour charges d’investissement est ainsi portée à en 2 872 k€ en AE et à 12 274 k€ en CP.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 99 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3656,7 +3567,6 @@ Nommé en tant que président exécutif à la suite de l’évolution statutaire
 L’établissement dispose d’un contrat d’objectifs et de performance couvrant la période 2019-2022 approuvé en conseil d’administration du 27 novembre 2019.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 L’établissement est doté d’un plan d’action achats et a présenté, au conseil d’administration du 27 novembre 2019, une programmation quadriennale pour la période 2020-2023.
 
@@ -3706,7 +3616,6 @@ Les enjeux de l’année 2023 seront les suivants :
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 101 -->
 
 En PLF 2023, la subvention pour charges de service public versée par le programme 175 « Patrimoines » augmente de 4 786 k€ par rapport à la LFI 2022 et est portée à 90 786 k€. Son augmentation est liée :
 
@@ -3746,7 +3655,6 @@ Créé par le décret n° 2013-157 du 21 février 2013 et inauguré le 7 juin 2
 Le MuCEM a pour mission de conserver et de présenter au public, en les situant dans leur perspective historique et anthropologique, des biens culturels représentatifs des arts et civilisations de l’Europe et de la Méditerranée. Ainsi, il contribue, par tous moyens scientifiques et culturels, à l’étude et à la connaissance de ces civilisations et sociétés ainsi qu’à l’exploration des liens qui unissent l’Europe et la Méditerranée. Enfin, il participe à l’enrichissement et à la diffusion de la réflexion sur les questions touchant aux civilisations et sociétés de l’Europe et de la Méditerranée. Il inscrit ses activités dans une double perspective de coopération internationale et de développement territorial.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 Il constitue un grand département au sens de l’article R422-1 du code du patrimoine, consacré au patrimoine ethnologique et des sociétés de l’Europe et de la Méditerranée.
 
@@ -3779,7 +3687,6 @@ Trois exposition seront présentées au Fort Saint-Jean : Ghada Amer, du 2 déc
 Une exposition sera présentée au CCR, L’artisanat textile du bassin méditerranéen, du 16 décembre 2022 au 12 mai 2023 en partenariat avec l’École nationale supérieure des Arts Décoratifs (ENSAD).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 103 -->
 
 Parallèlement une riche programmation culturelle est en cours d’élaboration, en lien avec les expositions présentées, et organisée par saison.
 
@@ -3826,7 +3733,6 @@ La subvention pour charges d’investissement (381 k€ en AE=CP) est en recond
 (1) LFI et LFR le cas échéant
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 En PLF 2023, le plafond des emplois rémunérés par l’opérateur augmente de 1 ETPT par rapport à la LFI 2022 pour s’établir à 81 ETPT, dont 61 ETPT sous-plafond.
 
@@ -3857,7 +3763,6 @@ L’établissement a adopté en 2021 une stratégie de responsabilité sociétal
 En matière de ressources humaines, depuis le 1er janvier 2020, l’établissement s’est vu transférer la quasi-totalité des personnels titulaires auparavant rémunérés par le ministère (titre 2) dans le cadre de la déconcentration des actes de gestion. Ce transfert, qui a concerné 454 ETPT, s’est accompagné d’une hausse de la subvention pour charges de service public à due concurrence.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 105 -->
 
 ##### Perspectives 2023
 
@@ -3890,7 +3795,6 @@ En PLF 2023, la subvention pour charges de service public versée par le program
 Une subvention pour charges d’investissement est créée en PLF 2023, à hauteur de 1 500 k€ en AE=CP, pour soutenir l’établissement dans la réalisation de ses investissements sur les bâtiments classés au titre des monuments historiques qui lui sont confiés.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3933,7 +3837,6 @@ Un projet stratégique, précisant les grandes orientations des musées et de la
 L’association a entrepris l’élaboration d’un plan pluriannuel d’investissement et d’un schéma pluriannuel de stratégie immobilière. Un contrat d’objectifs et de performance sera également élaboré.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 107 -->
 
 ##### Perspectives 2023
 
@@ -3979,7 +3882,6 @@ La subvention pour charges d’investissement (1 155 k€ en AE=CP) est en rec
 (1) LFI et LFR le cas échéant
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 Les emplois rémunérés par l’opérateur (263 ETPT) sont en reconduction en PLF 2023.
 
@@ -4012,7 +3914,6 @@ La présentation de la programmation 2022-2023 s’inscrit dans le cadre du reto
 Le Louvre poursuivra les travaux préalables à la création du département des Arts de Byzance et des chrétientés d’Orient pour lequel une mission de préfiguration est en cours.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 109 -->
 
 Le Louvre poursuivra la rénovation du palais sur le plan technique (mise aux normes de sécurité des équipements, etc.), ainsi que les travaux d’entretien du jardin des Tuileries. Le Hall Napoléon fera l’objet de travaux à partir de la fin du mois de janvier 2023 jusqu’au début de l’automne 2024.
 
@@ -4060,7 +3961,6 @@ La subvention pour charges d’investissement augmente de 2 000 k€ par rappo
 En PLF 2023, le nombre d’emplois sous-plafond rémunérés par l’opérateur est en reconduction (1 984 ETPT) par rapport à 2022.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR Musée Guimet
 
@@ -4107,7 +4007,6 @@ Le musée continuera à renforcer son rôle de tête de réseau en tant que Gran
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 111 -->
 
 En PLF 2023, la subvention pour charges de service public versée par le programme 175 « Patrimoines » augmente de 698 k€ par rapport à la LFI 2022 et est portée à 4 401 k€. Son augmentation est liée :
 
@@ -4150,7 +4049,6 @@ Créé par le décret n° 2017-133 du 3 février 2017, l’établissement publi
 Nommée par arrêté du 29 mars 2017, Marie-Cécile FOREST, directrice de l’établissement, a été reconduite dans ses fonctions par arrêté du 25 mars 2020 pour un deuxième mandat de trois ans. Sa lettre de mission a été signée le 23 juillet 2020 par la ministre de la culture.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 L’établissement dispose pour son pilotage :
 
@@ -4203,7 +4101,6 @@ La subvention pour charges d’investissement (50 k€ en AE=CP) est en recondu
 (1) LFI et LFR le cas échéant
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 113 -->
 
 En PLF 2023, le plafond des emplois rémunérés par l’opérateur reste stable par rapport à la LFI 2022. Le plafond des emplois rémunérés par l’État (31 ETPT) est en reconduction par rapport à la LFI 2022.
 
@@ -4232,7 +4129,6 @@ La fréquentation du musée Picasso, fortement touchée par les conséquences de
 Pour autant, la programmation culturelle envisagée pour 2023 est riche et interroge la figure de Picasso à l’aune des questionnements du XXIe siècle. A l’hôtel Salé en 2023, le musée présentera la première exposition consacrée à l’œuvre de Faith Ringgold en France ainsi que deux cartes blanches et deux hommages de créateurs contemporains  : Paul Smith et Sophie Calle. A noter également deux autres expositions « Gertrude Stein et Picasso. L’invention du langage » qui reviendra sur l’amitié entre les deux artistes et « Picasso. 2023 Dessins » qui présentera plus de 2000 dessins et gravures de l’artiste.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 L’établissement poursuivra par ailleurs la coordination, initiée en 2022, de la Célébration Picasso 1973-2023, marquant le cinquantième anniversaire de la disparition de l’artiste espagnol.
 
@@ -4265,7 +4161,6 @@ En PLF 2023, la subvention pour charges de service public versée par le program
 La subvention pour charges d’investissement augmente de 76 k€ par rapport au montant de la dotation en fonds propres en 2022, au titre du soutien apporté par l’État dans le contexte de hausse des coûts de la construction. Elle est ainsi portée à 363 k€ en AE=CP en PLF 2023.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 115 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4312,7 +4207,6 @@ Instauré dans sa forme juridique actuelle par le décret n° 2011-52 du 13 jan
 - de conserver, protéger, aménager, restaurer et mettre en valeur l’ensemble immobilier dénommé « Grand Palais » et d’animer, de promouvoir et d’exploiter ses espaces.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Patrimoines Programme n° 175 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -4356,7 +4250,6 @@ L’établissement poursuivra en 2023 sa politique de maîtrise des dépenses et
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 175 Patrimoines 117 -->
 
 En PLF 2023, la subvention pour charges de service public versée par le programme 175 « Patrimoines » augmente de 900 k€ par rapport à la LFI 2022 au titre du soutien apporté par l’État dans le contexte de hausse des prix et en particulier des tensions sur ceux de l’énergie. Elle est ainsi portée à 22 539 k€.
 
@@ -4395,7 +4288,6 @@ Le plafond des emplois rémunérés par l’État (18 ETPT) est en reconduction
 ##### MINISTRE CONCERNÉE : RIMA ABDUL-MALAK, MINISTRE DE LA CULTURE
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Création Programme n° 131 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4434,7 +4326,6 @@ En 2023, le Ministère poursuit et renforce son soutien à l’emploi artistique
 En soutien à l’emploi artistique, 7 M€ de mesures nouvelles sont attribuées en 2023 au Fonds national pour l’emploi pérenne dans le spectacle (Fonpeps), portant ainsi l’enveloppe prévisionnelle à plus de 30  M€. Ces moyens complémentaires permettront d’accompagner la montée en puissance du nouveau dispositif réformé fin 2019 et mobilisé de manière exceptionnelle durant la crise sanitaire, et ainsi de favoriser les embauches à durée indéterminée et l’allongement des contrats des artistes et techniciens du spectacle vivant.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 131 Création 121 -->
 
 Les mesures nouvelles nécessaires pour la mise en œuvre du plan artistes-auteurs à hauteur de +1,7  M€ permettent de porter l’enveloppe totale qui leur est dédiée à 3,7 M€ au budget 2023, afin de concrétiser plusieurs engagements pris par la ministre de la Culture et annoncés le 11 mars 2021, notamment :
 
@@ -4465,7 +4356,6 @@ Le chantier de rénovation des façades du Centre national de la danse (Cnd) à 
 Dans le domaine des arts visuels, le chantier emblématique de relocalisation du Centre national des arts plastiques (CNAP) a débuté en 2019 avec des études de maîtrise d’œuvre et s’est poursuivi par des premiers travaux de curage et de consolidation des fondations du site de Pantin. A terme, le site devrait regrouper en un lieu unique le siège de l’établissement ainsi que les réserves abritant les 100 000 œuvres de la collection, tout en offrant des possibilités de mutualisation plus large des réserves du ministère, notamment pour celles du Mobilier national.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Création Programme n° 131 Présentation stratégique PLF 2023 -->
 
 L’État accompagnera également des projets d’investissements structurants en régions, notamment dans le cadre de la nouvelle génération 2021-2027 des contrats de plan État-Région (CPER), en cours de négociation avec les collectivités territoriales.
 
@@ -4506,7 +4396,6 @@ Dans le cadre de la lutte contre les VHSS, le ministère a ainsi instauré en 20
 ##### INDICATEUR 4.2 : Intensité de représentation et de diffusion des spectacles
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 131 Création 123 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4547,7 +4436,6 @@ Cet indicateur permet de mesurer l’effort des établissements de production af
 Bien que la situation sanitaire permette d’ouvrir les lieux de spectacle, on constate que le public n’a pas complètement repris ses habitudes de sorties. En plus d’une fréquentation fragile, c’est désormais la crise économique qui fragilise le secteur culturel avec, d’une part, une inflation qui limite le pouvoir d’achat de la population et, d’autre part, des structures qui peinent à recruter des personnels qualifiés pour assurer une programmation normale. Ces éléments pourraient conduire les établissements à ajuster leur programmation en proposant davantage de «  répertoire », plus facile à mettre en œuvre et moins risqué budgétairement. La cible 2023 progresse donc d’un seul point par rapport à la cible 2022 et est fixée à plus de 45 % de créations dans la programmation pour maintenir l’effort en faveur du soutien aux créations.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Création Programme n° 131 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 2 – Donner des bases économiques et professionnelles solides à la création
 
@@ -4597,7 +4485,6 @@ Engagés dans une dynamique de décroissance, les établissements ont connu une 
 Par ailleurs, les structures sont encouragées à développer la part de l’autofinancement au sein de leurs recettes, notamment en recherchant de nouveaux mécènes afin d’améliorer leur taux de ressources propres. Cependant, certains établissements connaissent des difficultés à mobiliser de nouvelles ressources et ce pour plusieurs raisons  : la nécessité de ne pas pratiquer de trop fortes hausses de tarifs pour continuer de satisfaire aux objectifs de démocratisation culturelle, une mobilisation moins aisée du mécénat dans le secteur de la création, un plafonnement de la fréquentation et, enfin, des difficultés croissantes à lever des recettes de coproductions extérieures du fait des contraintes pesant sur les budgets artistiques des structures de production et de diffusion.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 131 Création 125 -->
 
 La cible 2022 supérieure à 35 % qui avait été fixée dans le PAP 2022 n’a pas été modifiée. La cible 2023 (44 % dans le PAP 2022) est en revanche ajustée à la baisse (à 39 %) pour 2023 afin de rendre compte des difficultés présentées ci-dessus, avant d’amorcer une amélioration de la part de ressources propres à plus long terme.
 
@@ -4641,7 +4528,6 @@ Le niveau d’exécution 2021 de cet indicateur a augmenté de près de 5 points
 Dans le secteur des arts visuels, les acquisitions des FRAC sont cofinancées par l’État et les régions sur proposition de comités techniques d’achat indépendants. Pour ce qui concerne les acquisitions du FNAC et la commande publique nationale, l’État a la maîtrise de ces dispositifs par le biais des objectifs qu’il fixe chaque année au Cnap.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Création Programme n° 131 Objectifs et indicateurs de performance PLF 2023 -->
 
 Sans l’effet des dispositifs d’aides mis en place en 2021 et 2022, le résultat 2023 devrait sans doute être un peu moins important, avec une cible fixée à 9 %.
 
@@ -4694,7 +4580,6 @@ N2 =nombre total de places vendues au siège des lieux de spectacles subventionn
 Les chiffres de fréquentation des structures subventionnées en région sont le fruit d’estimations.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 131 Création 127 -->
 
 5e ligne : N1/N2 en % où :
 
@@ -4717,7 +4602,6 @@ L’accueil du public scolaire constitue une part importante de l’effort des �
 La France est aujourd’hui bien équipée en lieux de diffusion. En partenariat avec les collectivités territoriales, l’État doit veiller à ce que le public bénéficie d’une offre de spectacles diversifiée, sur l’ensemble du territoire, fidèle à la vitalité de la création, dans un contexte de concentration accrue de l’offre et des opérateurs culturels. Les indicateurs retenus permettent d’évaluer l’irrigation territoriale des institutions subventionnées ainsi que le niveau de diffusion et de représentation des œuvres produites dans le secteur du spectacle vivant.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Création Programme n° 131 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -4763,7 +4647,6 @@ Cet indicateur devrait connaître une légère hausse pour les années 2022 et 2
 Le second sous-indicateur mesure et évalue la capacité des FRAC à remplir deux de leurs missions principales, à savoir : donner à voir l’art contemporain et en faire la pédagogie sur l’ensemble du territoire national et à l’étranger. Cet équilibre respecte à la fois le souci de circulation des œuvres et le nécessaire maintien d’un travail local, notamment au regard des collectivités territoriales lorsqu’elles cofinancent ces établissements. La réalisation 2021 ayant connu une importante baisse (de 81 % à 68 %), le niveau attendu pour 2022 est revu à la baisse pour atteindre 70 % au lieu des 80 % prévus en PAP 2022. Il en est de même pour la cible 2023 fixant un taux supérieur à 75 %. Le développement de galeries d’exposition au sein des nouveaux locaux des FRAC de seconde génération pourrait à l’avenir augmenter la proportion des manifestations hors les murs, grâce à une meilleure visibilité et valorisation de leur action ainsi qu’à un renforcement de leurs équipes.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 131 Création 129 -->
 
 #### INDICATEUR
 
@@ -4802,7 +4685,6 @@ Cette hypothèse doit néanmoins s’apprécier au regard des stratégies des di
 La cible 2022 est fixée à 2,8 représentations par spectacle, jusqu’à prévoir une cible de 3,5  représentations par spectacle à l’horizon 2025.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Création Programme n° 131 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4839,7 +4721,6 @@ La cible 2022 est fixée à 2,8 représentations par spectacle, jusqu’à prév
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 131 Création 131 -->
 
 <!-- tableau id=p131-t226 pages=131 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -4866,7 +4747,6 @@ La cible 2022 est fixée à 2,8 représentations par spectacle, jusqu’à prév
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Création Programme n° 131 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p132-t222 pages=132 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -4900,7 +4780,6 @@ La cible 2022 est fixée à 2,8 représentations par spectacle, jusqu’à prév
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 131 Création 133 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4938,10 +4817,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Création Programme n° 131 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 131 Création 135 -->
 
 <!-- tableau id=p135-t179 pages=135 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -4957,7 +4834,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -4999,7 +4875,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Le solde des transferts concernant le programme 131 « Création » s’élève à +20 355 864 € en AE et en CP et 338 ETPT, et concerne la délégation de gestion à l’établissement public du Mobilier national.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 137 -->
 
 ### Dépenses pluriannuelles
 
@@ -5041,7 +4916,6 @@ Sur l’action 01  : 5,52 M€ en CP doivent permettre de financer les projets
 Sur l’action 02  : 0,89 M€ en CP sont destinés à la construction ou à la réhabilitation d’équipements dédiés à l’art contemporain et notamment des Fonds régional d’art contemporain (FRAC) et de leurs réserves. Ces crédits d’investissements aideront à la poursuite de la réhabilitation de la Halle aux Blés à Clermont-Ferrand qui accueillera le FRAC Auvergne-Rhône-Alpes, ainsi que l’aménagement du FRAC de Limoges en Nouvelle-Aquitaine.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 Certains projets de CPER 2015-2020 n’ont pas pu être réalisés dans le délai imparti et se réaliseront dans le cadre du CPER 2021-2027. Ceci explique que le montant contractualisé du CPER 2015-2020 ne sera pas atteint en AE et CP. Il s’agit notamment du Centre dramatique national (CDN) de Dijon en région Bourgogne-France-Comté, du projet de la SN du Volcan au Havre en région Normandie, de la réhabilitation du Théâtre de la Garonne à Toulouse en Occitanie.
 
@@ -5075,7 +4949,6 @@ Le montant du CCT 2019-2022 a été actualisé et s’élève à 0,58 M€. D�
 Sur l’action 01  : 0,09 M€ en CP sont prévus pour la restauration des salles de spectacles de la Martinique.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 139 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -5109,7 +4982,6 @@ Sur l’action 01  : 0,09 M€ en CP sont prévus pour la restauration des sal
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -5139,7 +5011,6 @@ En termes de diffusion, le maillage du territoire par des réseaux de référenc
 Le ministère intervient également dans le champ du spectacle vivant par l’adaptation du cadre législatif et réglementaire national, le cas échéant en application de normes européennes ou internationales : règles de la propriété littéraire et artistique, transposition de la directive européenne sur l’harmonisation de certains aspects du droit d’auteur et des droits voisins dans la société de l’information, transposition de la directive dite « services », etc.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 141 -->
 
 <!-- tableau id=p141-t156 pages=141 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5168,7 +5039,6 @@ Les dépenses de fonctionnement s’élèvent à 265,87 M€ en AE et en CP et 
 A périmètre constant, les dotations des opérateurs du programme sont en hausse de 7,02  M€ en AE et en CP par rapport à 2022. Ce montant tient compte notamment du contexte de hausse des prix, en particulier des tensions sur les prix de l’énergie et les coûts de la construction.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -5197,7 +5067,6 @@ Le Théâtre national de la danse de Chaillot s’inscrit depuis 2011 dans un sc
 La première tranche « zone Gémier » a été réalisée entre 2014 et 2017. La deuxième tranche dite « projet Vilar » sera réalisée sous maîtrise d’ouvrage directe de l’établissement de 2022 à 2025. Ce projet prévoit la rénovation complète de la salle Jean Vilar et plus largement des espaces inclus dans le périmètre de cette zone restructurée pour la dernière fois en 1975.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 143 -->
 
 Il s’agit tout à la fois d’améliorer le confort des spectateurs, des équipes techniques et artistiques, de mettre en conformité réglementaire l’ensemble des installations et des équipements, et d’améliorer la performance énergétique du bâtiment, l’ensemble étant interdépendant et articulé dans une cohérence globale de projet.
 
@@ -5234,7 +5103,6 @@ Relèvent, par exemple, de cette catégorie de dépenses :
 - sur les crédits déconcentrés : la quasi-totalité des centres dramatiques nationaux, le festival des Francofolies de La Rochelle ou certains orchestres en région.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 ##### Transferts aux collectivités territoriales : 66,24 M€ en AE et 58,17 M€ en CP
 
@@ -5251,7 +5119,6 @@ Au-delà des seuls crédits d’intervention, un certain nombre de mesures fisca
 En application des deux circulaires du Premier ministre du 5 juin et du 12 juin 2019 l’une relative à la transformation des administrations centrales et aux nouvelles méthodes de travail, et l’autre à la mise en œuvre de la réforme de l’organisation territoriale de l’État, qui poursuivent l’une et l’autre le processus de déconcentration, 1,47  M€ en AE et en CP sont transférés au PLF 2023 des crédits centraux vers les crédits déconcentrés de l’action 1. Ces crédits qui, en administration centrale, finançaient principalement des aides aux équipes, des subventions à des festivals et des subventions à des orgues non protégés seront désormais programmés et gérés par les DRAC.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 145 -->
 
 ##### 1) Crédits centraux – intervention – fonctionnement : 77,66 M€ en AE et en CP
 
@@ -5282,7 +5149,6 @@ Ces crédits portent également la subvention versée à l’association pour le
 Par ailleurs, l’Office national de diffusion artistique (ONDA) est soutenu à hauteur de 3,8  M€ au titre de sa mission de diffusion des œuvres théâtrales, musicales et chorégraphiques sur le territoire national et de médiateur entre professionnels français et étrangers dans le cadre européen.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 ##### Recherche, ressource et valorisation du patrimoine du spectacle vivant (13,50 M€ en AE et en CP)
 
@@ -5313,7 +5179,6 @@ Le fonds de sécurisation des sites et des événements culturels est transfér�
 Les prévisions de dépenses d’intervention sur crédits centraux dédiées aux opérations d’investissement se répartissent de la façon suivante :
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 147 -->
 
 Des subventions sont prévues par convention annuelle avec les festivals d’Avignon et d’Aix-en-Provence pour l’entretien et le renouvellement des équipements techniques à hauteur de 0,23 M€.
 
@@ -5330,14 +5195,12 @@ Le fonds de sécurisation des sites et des événements culturels à hauteur de 
 Les crédits déconcentrés d’intervention en fonctionnement sont consacrés au soutien apporté par l’État, en partenariat avec les collectivités territoriales, aux activités artistiques et culturelles mises en œuvre par les structures labellisées ou conventionnées, les autres lieux de création et de diffusion du spectacle vivant, les festivals, les résidences et les équipes artistiques indépendantes sur l’ensemble du territoire.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 Les crédits d’intervention déconcentrés en fonctionnement de l’action 1 se répartissent comme suit :
 
 Des moyens complémentaires à hauteur de 18,48  M€ en AE et en CP viendront d’une part consolider l es budgets artistiques et d’autre part, financer la phase 2 du programme « Mondes Nouveaux », lancé sur le plan de relance en 2021.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 149 -->
 
 ##### Les labels de création et de diffusion du spectacle vivant
 
@@ -5368,7 +5231,6 @@ Le chantier de refonte du dispositif des aides déconcentrées au spectacle viva
 L’État apporte son soutien à des festivals structurants, de renommée nationale ou internationale, qui participent au développement des territoires en faveur des publics résidents ou touristiques.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 Afin de pallier les conséquences de la crise sanitaire, l’État a déployé un fonds exceptionnel pour les festivals en 2020 (10 M€) et en 2021 (30 M€ dont 20 M€ délégués au CNM). Ces crédits ont contribué à accompagner les festivals, toute esthétique confondue sur l’ensemble du territoire. Parallèlement, l’organisation des États généraux des festivals a permis d’établir une cartographie nationale des festivals, outil d’observation nécessaire à la définition et mise en œuvre des politiques culturelles, et de rédiger deux textes cadres, les principes d’engagement de l’État en faveur des festivals et la Charte de développement durable pour les festivals.
 
@@ -5407,7 +5269,6 @@ Ces crédits permettront également de régler une partie des CP concernant les 
 Quelques opérations, inscrites initialement au CPER 2015-2020 et n’ayant pas été réalisées, sont réinscrites dans ce nouveau CPER, comme la réhabilitation du CDCN le Dancing à Dijon en Bourgogne Franche-Comté, le projet de salle à la scène nationale Le Volcan au Havre en Normandie.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 151 -->
 
 ##### b) Opérations inscrites au CCT 2019-2022 : 0,1 M€ en CP
 
@@ -5443,7 +5304,6 @@ En matière de soutien aux créateurs, la politique du ministère de la Culture 
 Aux côtés de la procédure de « commande publique » ou de soutien à la commande artistique d’œuvres d’art, le dispositif dit du « 1 % artistique » constitue un instrument essentiel du développement de projets artistiques dans les lieux publics. Le ministère veille ainsi au respect de l’obligation réglementaire du 1 % artistique par les maîtres d’ouvrages publics qui y sont soumis, à la promotion du dispositif, et en assure l’observation sur le plan national. Il accompagne aussi les initiatives privées qui rendent possible la présence des œuvres dans l’espace public (1 immeuble, 1 œuvre).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 Afin de favoriser la diffusion de la création sur tout le territoire, le ministère concourt avec les collectivités territoriales au développement et à la diversité des lieux de présentation, d’acquisition et de production d’œuvres plastiques contemporaines en soutenant en région 56 centres d’art contemporain, 22 fonds régionaux d’arts contemporain (FRAC), des résidences, des ateliers de fabrique artistique (AFA), des lieux de production, etc. La politique de labellisation inscrite dans la loi relative à la liberté de la création, à l’architecture et au patrimoine permet de renforcer la structuration de ces réseaux qui favorisent l’accès du plus large public aux œuvres présentant les formes actuelles des arts visuels.
 
@@ -5475,7 +5335,6 @@ Le soutien aux entreprises de la création (métiers d’art, arts appliqués, d
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 153 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -5494,7 +5353,6 @@ Concernant le CNAP, la subvention correspond d’une part au budget d’acquisit
 Les dépenses d’investissement spécifique s’élèvent à 12,45  M€ en AE et 25,8  M€ en CP. Ces crédits sont destinés au financement des projets suivants
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 ###### Cité de la céramique de Sèvres et Limoges : bâtiment Magot (réserves pour les moules en plâtre de la manufacture)
 
@@ -5533,7 +5391,6 @@ Les transferts aux entreprises portent sur les crédits centraux relatifs à la 
 Les transferts aux collectivités territoriales concernent uniquement la participation des DRAC au financement des travaux sur des ouvrages pilotés par les collectivités territoriales, dans le cadre par exemple de la commande publique ou des opérations immobilières des FRAC et des centres d’art contemporain.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 155 -->
 
 ###### Transferts aux autres collectivités : 43,77 M€ en AE et 40,9 M€ en CP
 
@@ -5554,7 +5411,6 @@ Ils sont également destinés aux salons et aux manifestations portés notamment
 Ces crédits contribuent également à développer les liens avec le monde de l’entreprise. À ce titre, 0,13  M€ sont consacrés à la reconduction du dispositif « Résidence en entreprise » et à la promotion du programme « 1 immeuble, 1 œuvre » par lequel des promoteurs immobiliers signataires de la charte éponyme s’engagent à commander ou acquérir une œuvre d’art auprès d’un artiste pour tout programme d’immeuble à construire ou à rénover.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 Ces crédits permettent aussi la valorisation des actions en faveur de la présence de l’art dans l’espace public comme les journées du 1 % artistique dans les écoles et les établissements d’enseignement supérieur.
 
@@ -5597,7 +5453,6 @@ Ces crédits comprennent la subvention d’investissement destinée au Palais de
 - pour le projet « Nouveaux espaces – Palais augmenté » : afin de maintenir son attractivité, il convient de « réinventer » certains espaces tout en préservant l’identité de la rénovation réalisée par les architectes Lacaton et Vassal en 2012.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 157 -->
 
 Enfin une enveloppe de 0,75 M€ en AE et en CP est destinée à soutenir les besoins d’équipement ou de travaux les plus urgents des lieux subventionnés en administration centrale. Il s’agit principalement de la cité internationale des arts et du Jeu de Paume.
 
@@ -5616,7 +5471,6 @@ Les actions de soutien aux artistes et à la diffusion des arts plastiques s’a
 Le label « centre d’art contemporain d’intérêt national » (CACIN) prévu dans la loi du 7 juillet 2016 relative à la liberté de création, à l’architecture et au patrimoine (LCAP), existe depuis le 1er juillet 2017. Les centres d’art dits « conventionnés » constitués en réseau national de référence, peuvent faire une demande auprès de l’État afin d’obtenir ce label.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 L’expérimentation est la principale caractéristique des centres d’art, qu’il s’agisse de leurs activités de soutien à la création et à la diffusion ou de leur manière de travailler avec le public. En soutenant la production d’œuvres, l’émergence et la connaissance de nouvelles pratiques artistiques, ils sont des acteurs essentiels de la promotion de la carrière des artistes et de la sensibilisation des publics à la création contemporaine. Dans l’exercice de l’ensemble de leurs missions et dans la continuité de leur projet artistique et culturel, il est demandé aux centres d’art de tendre vers un rayonnement territorial, national et international, en particulier en développant leur implication dans des partenariats et la mise en œuvre d’actions en réseau tant en France qu’à l’étranger. La plupart des artistes ayant une bonne visibilité à un niveau national ou international, et qui sont reconnus par les collectionneurs privés, ont été et sont accompagnés par les centres d’art, à un moment où leur carrière nécessite l’intervention publique. À ce titre, les centres d’art français sont internationalement reconnus et contribuent au rayonnement artistique et culturel de la France, offrant aux artistes des débouchés sur le marché national et international. La participation de l’État s’inscrit dans un financement croisé conventionnel avec les collectivités territoriales, et dépend du volume d’activité du centre d’art et des moyens qui sont apportés par les collectivités.
 
@@ -5647,7 +5501,6 @@ Afin d’améliorer les conditions d’exercice des FRAC et leur attractivité, 
 0,89 M€ en CP sont destinés à la construction ou à la réhabilitation d’équipements dédiés à l’art contemporain et notamment des FRAC et de leurs réserves. Ces crédits d’investissements permettront de poursuivre la réhabilitation de la Halle aux Blés à Clermont-Ferrand qui accueillera le FRAC Auvergne Rhône-Alpes, ainsi que l’aménagement du FRAC arthothèque situé à Limoges en Nouvelle Aquitaine.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 159 -->
 
 ###### Dans le cadre du CPER 2021-2027 :
 
@@ -5685,7 +5538,6 @@ Le ministère de la Culture mène une action en faveur de l’emploi dans le sec
 - Le fonds national pour l’emploi pérenne dans le spectacle (FONPEPS) destiné aux entreprises du spectacle vivant et enregistré et aux artistes et techniciens qu’elles emploient. Les aides, primes et subventions portées par ce fonds ont vocation à agir directement sur la création d’emplois pérennes en soutenant financièrement les entreprises et salariés dans ce processus. Il s’agit soit de mesures d’aides générales, comme l’aide à l’embauche d’un CDI, soit de mesures d’aides visant spécifiquement des secteurs fragiles, comme l’aide à l’emploi du plateau artistique de spectacles vivants diffusés dans des salles de petite jauge, soit de mesures d’aides d’accompagnement à l’emploi, comme l’aide à la garde d’enfants pour les artistes et techniciens du spectacle.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 - Le fonds de professionnalisation et de solidarité est un dispositif de soutien professionnel mis en place par l’État le 1er avril 2007.
 
@@ -5714,7 +5566,6 @@ Le taux de la contribution diffuseurs qui était restée supérieure pour le seu
 Enfin, les aides aux organisations professionnelles d’employeurs et syndicales de salariés contribuent à la structuration professionnelle du secteur notamment par leur participation aux instances de dialogue social (Conseil national des professions du spectacle) et par le rôle de conseil juridique, économique, social et culturel qu’elles jouent auprès de leurs adhérents.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 161 -->
 
 <!-- tableau id=p161-t156 pages=161 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5752,7 +5603,6 @@ L’emploi des artistes comprend celui des artistes et des techniciens intermitt
 L’aide à la garde de jeunes enfants pour les artistes et les techniciens intermittents du spectacle (AGEDATI) correspond à la mesure 5 du FONPEPS et gérée par Audiens.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 ##### b) Accord EDEC : 0,16 M€ en AE et en CP
 
@@ -5799,7 +5649,6 @@ Il s’articule autour de trois axes principaux :
 - donner aux artistes-auteurs les moyens d’être mieux représentés et mieux associés aux réflexions et négociations qui les concernent.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 163 -->
 
 Au titre des principales mesures retenues dans le cadre de ce plan figure la recomposition du conseil d’administration du futur organisme unique de gestion de la sécurité sociale grâce l’enquête de représentativité menée au premier semestre 2021 (mesure n° 5).
 
@@ -5834,7 +5683,6 @@ Il s’agit d’une véritable amélioration du versement de l’aide pour l’e
 Les crédits demandés correspondent au montant de la compensation estimée en 2023.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5908,7 +5756,6 @@ Les crédits demandés correspondent au montant de la compensation estimée en 2
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 165 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -5936,7 +5783,6 @@ Les crédits demandés correspondent au montant de la compensation estimée en 2
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Création Programme n° 131 Justification au premier euro PLF 2023 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -5957,7 +5803,6 @@ Les crédits demandés correspondent au montant de la compensation estimée en 2
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 167 -->
 
 ## Opérateurs
 
@@ -5990,7 +5835,6 @@ L’Académie poursuivra le développement de son nouveau programme pédagogique
 Enfin, l’année 2023 devrait permettre de lancer le chantier de restauration de la galerie du Bosco et de ses espaces et de mener à bien le projet de modernisation énergétique de la Villa. L’effort consenti depuis 2021 pour l’entretien courant des espaces patrimoniaux, des jardins et la restauration des collections sera également maintenu.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p168-t150 pages=168 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6040,7 +5884,6 @@ Les subventions pour charges d’investissement sont quant à elles reconduites 
 Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur sont reconduits à hauteur de 47 ETPT.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 169 -->
 
 #### OPÉRATEUR Chaillot – Théâtre national de la Danse
 
@@ -6081,7 +5924,6 @@ Afin de poursuivre les travaux de rénovation de son bâtiment, le théâtre a n
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 Le montant de la subvention pour charges de service public s’élève à 14 080 k€ hors mise en réserve, soit une évolution de +450 k€ par rapport à la LFI 2022. Il s’agira d’accompagner le projet du nouveau directeur, dans un contexte de hausse des prix, en particulier de tensions sur les prix de l’énergie.
 
@@ -6121,7 +5963,6 @@ Béatrice Salmon a été nommée directrice de l’établissement par arrêté d
 Un quatrième contrat d’objectifs et de performance a été adopté par le conseil d’administration le 28 juin 2019. Il décline les nouvelles orientations du centre, fixées par le décret statutaire du 23 avril 2015. La période couverte (2019-2022) en fait néanmoins un contrat de transition, qui vise à l’installation de l’ensemble des bureaux et réserves d’œuvres de l’établissement sur le futur site de Pantin.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 171 -->
 
 La révision du Règlement intérieur de la commission d’acquisition et de commande, conduite en 2021, met en place un outil à l’attention des commissions consultatives qui précise l’ensemble des dispositifs de soutien du Cnap en intégrant les dernières évolutions votées. Il complète le règlement intérieur des commissions de soutien et marque la volonté d’harmoniser et simplifier les dispositifs de soutien (aux artistes, aux galeries d’art, à la photographie documentaire contemporaine).
 
@@ -6158,7 +5999,6 @@ Le montant de la subvention pour charges de service public s’élève à 8 464
 La subvention pour charges d’investissement est quant à elle reconduite à hauteur de 2 550 k€ hors mise en réserve.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -6202,7 +6042,6 @@ Catherine Tsekenis a pris ses fonctions de directrice générale en juillet 2019
 L’action du CN D s’inscrit dans le contrat d’objectifs et de performance conclu pour la période 2022-2024 et approuvé lors du conseil d’administration du 26 novembre 2021.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 173 -->
 
 ##### Perspectives 2023
 
@@ -6235,7 +6074,6 @@ Le montant de la subvention pour charges de service public s’élève à 9 500
 La subvention pour charges d’investissement est quant à elle reconduite à hauteur de 430 k€ hors mise en réserve.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -6277,7 +6115,6 @@ Un premier contrat d’objectifs et de performance devrait aboutir en 2023.
 Après une année 2022 marquée par le 400e anniversaire de la naissance de Molière, la saison artistique 2022/2023 du théâtre renoue avec une programmation plus éclectique, offrant une place tant aux œuvres classiques (Médée d’Euripide, Le Roi Lear de Shakespeare, La Cerisaie de Tchekhov, La vie de Galilée de Brecht ou encore La puce à l’oreille de Feydeau) qu’aux courants contemporains du théâtre (Mémoire de Fille d’après Annie Ernaux, Fragments Norén mis en scène par Amélie Wendling).
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 175 -->
 
 Avec 12 créations, 13 reprises sur les différents plateaux de la Comédie-Française et huit spectacles en tournée, cette saison offre un équilibre entre des pièces présentées par des grands maîtres du théâtre (Thomas Ostermeier, Ivo van Hove) et du cinéma (Christophe Honoré, Arnaud Desplechin), et celles présentées par de jeunes metteurs en scène invités (Amine Adjina, Émilie Prévosteau). Une attention particulière est également portée à la place des femmes artistes avec 11 metteuses en scène (Julie Deliquet, Lilo Baur, Amélie Wendling, Lisaboa Houbrechts, Johanna Boyé, Géraldine Martineau ou encore Françoise Gillard).
 
@@ -6306,7 +6143,6 @@ Le montant de la subvention pour charges de service public s’élève à 25 95
 La subvention pour charges d’investissement s’établit quant à elle à 556 k€. L’augmentation de +200 k€ vise à ajuster le niveau de financement aux besoins réels de l’établissement, notamment dans le contexte de tension sur les prix de la construction.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -6354,7 +6190,6 @@ Le quatrième contrat de performance de l’ensemble a été signé le 3 juin 20
 La saison à venir marquera enfin un retour à un niveau d’activité similaire à l’avant-crise, avec la mise en œuvre de 60 concerts en diffusion. Les programmes se caractériseront par leur diversité, tant en termes de répertoire que de créateurs. L’EIC progressera notamment dans son objectif de parité puisque le nombre de pièces écrites par des femmes augmentera de +20 %.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 177 -->
 
 L’ensemble continuera d’assurer sa présence en milieu scolaire : une nouvelle résidence artistique et pédagogique de deux années verra le jour dans une école parisienne pour permettre à des élèves de bénéficier d’un contact hebdomadaire avec la musique et des professionnels du spectacle vivant (musiciens, compositeurs, chorégraphes, etc.). Cette action s’inscrit dans le cadre des olympiades culturelles mises en place en parallèle des Jeux Olympiques et Paralympiques 2024.
 
@@ -6396,7 +6231,6 @@ Le montant de la subvention pour charges de service public s’élève à 4 070
 Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur sont reconduits à hauteur de 46 ETPT.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR EPCCSL - Etablissement public Cité de la céramique - Sèvres et Limoges
 
@@ -6419,7 +6253,6 @@ La stratégie de développement national et international de la Cité de la Cér
 En 2023, en matière d’investissement, les études relatives aux réserves de la manufacture et au musée national de céramique de Sèvres et les préconisations de l’audit de production de la manufacture, débuté en 2022, seront poursuivies. Deux marchés de réparation et rénovation des outils de production mécanisés de la Manufacture seront mis en œuvre. Enfin, les chantiers des collections des deux musées nationaux se poursuivront dans l’optique de travaux d’amélioration.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 179 -->
 
 <!-- tableau id=p179-t150 pages=179 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6468,7 +6301,6 @@ Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur sont recon
 Les emplois rémunérés par l’État s’établissent quant à eux à 194 ETPT, soit une progression de +4 ETPT correspondant au transfert d’agents en charge du récolement des dépôts d’œuvres d’art.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR EPCMPP - Etablissement public de la Cité de la musique - Philharmonie de Paris
 
@@ -6495,7 +6327,6 @@ Le musée de la Musique présentera une exposition « Musicanimale » qui mont
 Démos, dispositif d’éducation musicale et orchestrale à vocation sociale, s’inscrira dans une nouvelle phase de son développement en accompagnant les collectivités territoriales dans le développement des compétences nécessaires. L’ambition est d’impliquer 6 000 jeunes sur l’ensemble du territoire national à partir de 2022. Par ailleurs La Philharmonie des enfants, espace de 1 000 m² ouvert fin 2021 et dédié aux enfants de quatre à dix ans, leur permettra d’appréhender les clés d’écoute de la musique et des sons et contribuera à leur éveil artistique.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 181 -->
 
 <!-- tableau id=p181-t150 pages=181 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6541,7 +6372,6 @@ Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur s’établ
 L’établissement public du parc et de la grande halle de la Villette (EPPGHV) a pour mission d’animer, d’exploiter et de promouvoir l’ensemble culturel du parc de la Villette (décret modifié du n° 93-96 du 25 janvier 1993). Établissement public national à caractère industriel et commercial, l’EPPGHV développe des activités artistiques dans tous les domaines de la création, culturelles, éducatives et sociales, ouvertes sur la ville. Il développe, en cohérence avec son action artistique, une activité commerciale en accueillant des événements à vocation éducative, culturelle et de loisirs.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 Il gère et exploite un parc de 55 hectares, en relation avec les autres institutions publiques et privées qui y sont implantées. Il endosse à cet effet le rôle de « syndicat de copropriété » avec la prise en charge de dépenses associées qui sont refacturées à chaque exploitant du parc. Il assure également le rôle de « propriétaire » en réalisant les réparations lourdes des infrastructures et des réseaux. Par ailleurs, l’établissement gère des contrats de concession dont il assure la négociation et le suivi (Cabaret sauvage et Zénith notamment).
 
@@ -6578,7 +6408,6 @@ Concernant les Micro-Folies, la sécurisation des moyens nécessaires à la stru
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 183 -->
 
 Le montant de la subvention pour charges de service public s’élève à 21 698 k€ hors mise en réserve, soit une progression de +450 k€ par rapport à la LFI 2022. Ce montant tient compte du contexte de hausse des prix, en particulier des tensions sur les prix de l’énergie.
 
@@ -6624,7 +6453,6 @@ Il a notamment pour mission de :
 - Mettre en œuvre toute action permettant la mise en valeur de son patrimoine, notamment par une politique de médiation, d’exposition, de prêt, d’édition de mobilier et d’ouvrages.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -6659,7 +6487,6 @@ D’un point de vue bâtimentaire, il est à noter qu’un nouveau schéma direc
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 185 -->
 
 Au PLF 2023, la subvention pour charges de service public de l’établissement s’établit à 28  456 k€ hors mise en réserve. Ce montant rend compte :
 
@@ -6710,7 +6537,6 @@ Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur s’établ
 Pour l’accomplissement de ces missions, le Théâtre national de l’Opéra-Comique assure la gestion artistique et financière de la salle Favart. Il poursuit une politique de collaboration avec les autres structures lyriques et musicales en France ou à l’étranger et présente également des spectacles en tournées.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -6745,7 +6571,6 @@ En 2023, l’Opéra-Comique finalisera la refonte de la grille de rémunération
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 187 -->
 
 Le montant de la subvention pour charges de service public s’élève à 12 910 k€ hors mise en réserve, soit une progression de +500 k€ par rapport à la LFI 2022. Ce montant vise à consolider les marges artistiques de l’établissement dans un contexte de hausse des prix, en particulier de tensions sur les prix de l’énergie.
 
@@ -6787,7 +6612,6 @@ Pour assurer ses missions, l’ONP dispose de deux salles, le Palais Garnier et 
 Par ailleurs, au titre de sa mission de formation et d’enseignement, l’ONP contribue à la formation, au perfectionnement et à la professionnalisation des artistes lyriques, des chefs de chant, ainsi que de jeunes chorégraphes et metteurs en scène d’opéras. Il assure l’excellence de la formation des danseurs du ballet par le biais de son école de danse située à Nanterre.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -6828,7 +6652,6 @@ Le montant de la subvention pour charges de service public s’élève à 101 1
 La subvention pour charges d’investissement est quant à elle reconduite à hauteur de 5 000 k€ hors mise en réserve.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 189 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -6870,7 +6693,6 @@ Pour 2023, la Colline prévoit une programmation artistique riche et ambitieuse 
 Treize spectacles dont trois productions déléguées, six coproductions, trois accueils et une coréalisation en partenariat avec le Théâtre national de Chaillot, seront présentés au cours de l’année 2023. Cette programmation donne une place significative aux femmes artistes (Yasmina Reza, Pauline Bureau, Isabelle Lafon, Gisèle Vienne, Emma Dante…), place qui traduit la poursuite de la politique volontariste du théâtre en faveur de l’égalité femmes / hommes.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 Avec 266 représentations et une jauge offerte de 117 390 sièges (contre 116 435 sièges en 2020), le volume d’activité en 2023 retrouvera ainsi son niveau d’avant la crise sanitaire. Dans un contexte de relative désaffection du public à l’endroit notamment du théâtre, la Colline envisage prudemment une fréquentation payante pour 2023 de 67,60  %, illustrant par la même les inquiétudes de l’ensemble du secteur.
 
@@ -6916,7 +6738,6 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 (1) LFI et LFR le cas échéant
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 191 -->
 
 Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur sont reconduits à hauteur de 95 ETPT.
 
@@ -6947,7 +6768,6 @@ Néanmoins, cette programmation artistique reste marquée par les conséquences 
 En matière d’éducation artistique et culturelle, l’Odéon entend poursuivre ses deux programmes phares que sont Fabrik’Odéon et Adolescence et Territoire(s).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 Enfin, l’Odéon porte un vaste plan pluriannuel d’investissements (hors Cité du théâtre) avec la poursuite des travaux d’accessibilité, le remplacement des fenêtres de l’Odéon, la remise aux normes énergétiques des ateliers Berthier, ainsi que la poursuite des investissements scéno-techniques à Berthier, pour un coût évalué à 2,7  M€ en 2023 et 2,1 M€ en 2024.
 
@@ -6989,7 +6809,6 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur sont reconduits à hauteur de 131 ETPT.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 193 -->
 
 #### OPÉRATEUR TNS - Théâtre national de Strasbourg
 
@@ -7018,7 +6837,6 @@ L’activité de tournées devrait rester marginale en 2023, avec seulement 15 r
 L’indisponibilité des salles Gignoux et Koltès à partir de mi-avril et jusqu’à fin juillet 2023 en raison de travaux (isolation des combles du site Marseillaise, isolation de la cage de scène de la salle Koltès, isolation des murs et du toit de la salle Gignoux, végétalisation du toit de la salle Gignoux) conduit à une concentration de la programmation au début du premier trimestre 2023.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Création Programme n° 131 Opérateurs PLF 2023 -->
 
 Le TNS sera amené à poursuivre la mise en œuvre de son projet de réhabilitation des locaux de l’ancien Palais de la Diète, qui doit permettre au TNS de répondre à la fois à la problématique du manque d’espace pour l’école, mais également de conforter et déployer de nouvelles activités, en lien avec des partenaires publics et privés.
 
@@ -7068,7 +6886,6 @@ Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur s’établ
 ##### MINISTRE CONCERNÉE : RIMA ABDUL-MALAK, MINISTRE DE LA CULTURE
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Transmission des savoirs et démocratisation de la culture Programme n° 361 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7109,7 +6926,6 @@ L’un des enjeux majeurs pour 2023 concerne le pass Culture, qui depuis janvier
 - améliorer l’attractivité de l’enseignement supérieur Culture, son inscription dans le paysage de l’enseignement supérieur français et international et assurer l’insertion professionnelle des diplômés ;
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Présentation stratégique Programme n° 361 197 -->
 
 - promouvoir et développer la politique linguistique de l’État par la valorisation du français, des langues et du plurilinguisme ;
 
@@ -7146,7 +6962,6 @@ La participation de tous les français à la vie culturelle est un objectif prio
 Les dispositifs orientés vers les personnes en situation spécifique et nécessitant un accompagnement particulier s’appuient sur les établissements publics, les structures culturelles, le monde associatif, les réseaux d’éducation populaire et l’interministériel à travers les dispositifs dédiés (notamment Culture/Politique de la ville  ; Culture/Ruralité ; Culture/Tourisme). Suite à la crise sanitaire, un effort particulier sera déployé sur l’élargissement de la politique culture santé et médico-social en faveur des personnes âgées.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Transmission des savoirs et démocratisation de la culture Programme n° 361 Présentation stratégique PLF 2023 -->
 
 En ce qui concerne l’EAC, le ministère de la Culture renforcera son soutien aux pratiques artistiques et culturelles dans leur diversité (musique, théâtre, architecture, patrimoine, médias et numérique, etc.) et intensifiera la présence artistique dans les établissements scolaires et les lieux d’accueil des jeunes. Il prend en compte les jeunes en situation spécifique (handicap, décrochage scolaire, protection judiciaire de la jeunesse, etc.).
 
@@ -7177,7 +6992,6 @@ Dans ce cadre, la délégation générale à la langue française et aux langues
 Ces orientations seront mises en œuvre au plus près des territoires, en associant le plus grand nombre de partenaires, publics et privés, dans un dialogue avec les collectivités locales et les élus.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Présentation stratégique Programme n° 361 199 -->
 
 Cette politique est indissociable d’une action de valorisation des langues de France, de nature à contribuer à leur développement, à leur transmission et à leur vitalité culturelle et artistique.
 
@@ -7204,7 +7018,6 @@ Concernant la recherche culturelle, en 2023 le ministère s’attachera à :
 - encourager les acteurs de la recherche culturelle à participer au Programme européen de recherche et d’innovation « Horizon Europe » et soutenir le projet d’infrastructure E-RIHS (European Research Infrastructure for Heritage Sciences) en vue de la création juridique de l’infrastructure attendue en 2023, ainsi que l’Initiative de programmation conjointe de recherche « Patrimoine culturel et changement global : un nouveau défi pour l’Europe ».
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Transmission des savoirs et démocratisation de la culture Programme n° 361 Présentation stratégique PLF 2023 -->
 
 Enfin, concernant la diffusion de la culture scientifique et technique, le ministère s’attachera en 2023 :
 
@@ -7239,7 +7052,6 @@ Enfin, concernant la diffusion de la culture scientifique et technique, le minis
 ##### INDICATEUR 4.1 : Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Objectifs et indicateurs de performance Programme n° 361 201 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7277,7 +7089,6 @@ Le taux d’insertion est calculé sur la base des entrants sur le marché du tr
 [^87]: 87 % des diplômés sont en activité professionnelle 3 ans après leur entrée sur le marché du travail, la plupart dans le champ de leur diplôme (55 %). 10 % sont en recherche d’emploi, 2 % sont dans une autre situation. Cette répartition diffère cependant selon la filière.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Transmission des savoirs et démocratisation de la culture Programme n° 361 Objectifs et indicateurs de performance PLF 2023 -->
 
 91 % des diplômés de l’architecture et du patrimoine sont en emploi 3 ans après leur sortie, et la plupart estiment exercer leur activité dans le champ de leur diplôme (58 %).
 
@@ -7316,7 +7127,6 @@ La politique du ministère en faveur de l'éducation artistique et culturelle (E
 Les actions d'EAC soutenues par le ministère bénéficient à un nombre croissant de jeunes, dépassant ainsi les objectifs fixés. Ces résultats satisfaisants sont notamment permis grâce au renforcement de pratiques et d'actions partenariales qui peuvent prendre la forme de résidences d'artistes assorties de projets communs avec les étudiants, de jumelages, de conventions locales d'éducation artistique (CLEA), de contrats éducatifs locaux, des parcours, etc. Le ministère s’attache à promouvoir une politique éducative et culturelle globale et partagée.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Objectifs et indicateurs de performance Programme n° 361 203 -->
 
 #### INDICATEUR
 
@@ -7360,7 +7170,6 @@ Cet indicateur présente une forte sensibilité car il permet le suivi de la mis
 Il est donc essentiel que l’indicateur et son mode de calcul soient le plus fiable et le plus pertinent possible. Le mode de calcul de cet indicateur s’appuie désormais sur les données de l’application Adage (système d’information du ministère de l’Éducation nationale, de la jeunesse et des Sports), qui recense les actions d’EAC dans les établissements scolaires. Mis en place pour la première fois en 2021, ce recensement ne sera pas immédiatement exhaustif et nécessitera un traitement statistique des données sur un échantillon représentatif. Il faut rappeler que l’indicateur 2.3 reste très perturbé par la crise sanitaire et ses conséquences sur l’organisation du temps scolaire eu égard aux protocoles mis en place.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Transmission des savoirs et démocratisation de la culture Programme n° 361 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7411,7 +7220,6 @@ Comme précisé dans le RAP 2021, la réalisation 2021 est inférieure à la pr�
 Une nécessaire prise en compte des conséquences de la crise sanitaire a conduit à une révision de la projection des cibles sur les années 2022 et 2023 pour permettre une évolution progressive jusqu’à l’objectif de 30  % en 2024 et 2025. Les cibles sur les années à venir seront revues en fonction du réalisé 2022 qui correspond à une période de reprise de l’activité culturelle.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Objectifs et indicateurs de performance Programme n° 361 205 -->
 
 #### OBJECTIF
 
@@ -7456,7 +7264,6 @@ La crise sanitaire a eu en 2020 et 2021 un impact marqué sur la fréquentation 
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Transmission des savoirs et démocratisation de la culture Programme n° 361 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -7503,7 +7310,6 @@ Les subventions liées aux investissements sont exclues du périmètre de calcul
 En cohérence avec les prévisions retenues en matière d’activité et de fréquentation, les années 2022 à 2025 devraient permettre de reconstituer des niveaux de ressources propres conformes aux étiages d’avant-crise (taux de ressources propres s’élevant à 22,7 % en 2019). Parmi les sous-jacents structurants de cette trajectoire figurent notamment la fermeture de la Cité des enfants pour travaux en 2024, et la réouverture du Palais de la découverte au public en 2025.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Transmission des savoirs et démocratisation de la culture Programme n° 361 207 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7544,7 +7350,6 @@ En cohérence avec les prévisions retenues en matière d’activité et de fré
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Transmission des savoirs et démocratisation de la culture Programme n° 361 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p208-t226 pages=208 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -7571,7 +7376,6 @@ En cohérence avec les prévisions retenues en matière d’activité et de fré
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Transmission des savoirs et démocratisation de la culture Programme n° 361 209 -->
 
 <!-- tableau id=p209-t222 pages=209 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -7606,7 +7410,6 @@ En cohérence avec les prévisions retenues en matière d’activité et de fré
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -7641,7 +7444,6 @@ En cohérence avec les prévisions retenues en matière d’activité et de fré
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 211 -->
 
 <!-- tableau id=p211-t136 pages=211 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -7673,7 +7475,6 @@ Le solde des transferts sortants du programme concerne :
 425 872 € en AE et en CP sont transférés vers le programme 224 « soutien aux politiques du ministère de la Culture » au titre de la titularisation de 16 agents des écoles nationales supérieures d’architecture.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -7712,7 +7513,6 @@ Le solde des transferts sortants du programme concerne :
 En 2023, plusieurs opérations initiées au titre de la génération de contrats de plan État-région 2015-2020 se poursuivront. Dans le cadre des CPER 2021-2027, la participation du programme 361 s’élève à 67,5  M€ sur sept ans. En 2023, 11,61 M€ en AE et 8,77 M€ en CP permettront de financer les opérations inscrites, dédiées pour la grande majorité à des projets de rénovation et de construction d’équipements pour les écoles d’arts territoriales.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 213 -->
 
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -7729,7 +7529,6 @@ En 2023, plusieurs opérations initiées au titre de la génération de contrats
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -7763,7 +7562,6 @@ En 2023, plusieurs opérations initiées au titre de la génération de contrats
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 215 -->
 
 ### Justification par action
 
@@ -7811,7 +7609,6 @@ Le ministère de la Culture soutient par conséquent les démarches visant à :
 - Mettre en place au sein des écoles les outils de professionnalisation et de dispositifs d’accompagnement nécessaires à la création de nouvelles activités (formations, projets artistiques et culturels, fab labs, incubateurs, séminaires professionnels…). Lancé en 2015 à la suite des Assises de la jeune création, le dispositif CulturePro a bénéficié en 2022 d’une enveloppe de 2,2 M€. Depuis 2015, 340 projets visant à accompagner l’insertion professionnelle des jeunes artistes diplômés ont pu être financés grâce à ce dispositif ;
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 - Veiller au resserrement des liens entre création, innovation et entreprises, en soutenant la professionnalisation des jeunes créateurs à la fin de leurs études afin de faciliter leur insertion professionnelle. A cet égard, un renforcement du dialogue a été amorcé avec l’ensemble des communautés composant l’Enseignement supérieur et recherche culture ESRC à travers notamment le Conseil national de l’enseignement supérieur et de la recherche artistiques et culturelles (CNESERAC) ;
 
@@ -7844,7 +7641,6 @@ Plusieurs mesures sont mises en œuvre :
 - La poursuite des efforts engagés pour l’amélioration de la santé et du bien-être étudiant en incitant les établissements à élaborer des actions d’amélioration de l’accès aux soins et à la prévention en matière de santé (prise en charge des dépassements d’honoraires, mise en place d’interventions sur des thématiques de promotion de la santé au sein des écoles, facilitation de l’accès des étudiant à l’offre SSU, etc.).
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 217 -->
 
 <!-- tableau id=p217-t156 pages=217 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7876,7 +7672,6 @@ En 2023, l’action 1 du programme 361 bénéficie de 36 M€ en AE et 32 M€
 4- Soutenir le réseau des établissements territoriaux d’enseignement supérieur, en particulier dans le cadre des CPER, en participant au financement des projets d’investissement (+1,3 M€).
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 ##### I - Dispositifs de soutien aux étudiants, insertion professionnelle et vie étudiante
 
@@ -7911,7 +7706,6 @@ La répartition et le cadrage de ces aides font l’objet d’une refonte (en co
 ##### 2-1 – soutien à l’insertion professionnelle et à la vie étudiante : 9,12 M€ en AE/CP
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 219 -->
 
 9,12 M€ en AE et en CP sont consacrés au soutien à l’insertion professionnelle et à la vie étudiante.
 
@@ -7938,7 +7732,6 @@ En application de la résolution du CNESERAC encourageant l’adhésion des éco
 ##### 1-1 - Arts plastiques
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 ##### Catégorie 32 - Dépenses de fonctionnement : 36,31 M€ en AE et en CP
 
@@ -7991,7 +7784,6 @@ Une mesure nouvelle de 1,40 M€ viendra compenser les conséquences de la haus
 La justification au premier euro des crédits de ces opérateurs est détaillée dans la partie opérateurs du PAP.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 221 -->
 
 ##### Catégorie 53 – Dotations en fonds propres : 2,66 M€ en AE et en CP
 
@@ -8038,7 +7830,6 @@ Sont imputées en catégorie 53 les dotations en fonds propres des opérateurs s
 Ces dotations permettent de financer les besoins en investissement courant des établissements.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 ##### 3 –Financement des investissements structurants de l’ESC
 
@@ -8067,7 +7858,6 @@ Le site est inscrit à l’inventaire des Monuments Historiques. Les 5 bâtiment
 Une démarche de schéma directeur a été confiée à l’OPPIC entre 2016 et 2017. Elle a permis de définir la nature des travaux de rénovation nécessaires sur le plan bâtimentaire, réglementaire ainsi que les évolutions attendues en matière d’usage. Le montant global des travaux du schéma directeur a été évalué en première approche à 18 M€ TDC, soit trois phases de 6 M€ tous les 5 ans. Sur la phase actuelle, 6 M€ ont déjà été engagés et 1,14 M€ de CP ont d’ores et déjà été versés.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 223 -->
 
 ##### 3.2 - Écoles du patrimoine
 
@@ -8096,7 +7886,6 @@ En octobre 2021, 5 M€ d’AE ont été versées sur le P361 afin de compléte
 Suite de la décision du Conseil d’État contraignant à démolir le bâtiment Lenoir sur le site des Malaquais, une opération de réaménagement et d’optimisation des espaces du bâtiment Perret a été mise en place afin de relocaliser les fonctions supports et les salles de classe (informatique et numérique) de l’école. Cette opération en deux phases est financée par le Plan de relance (P363) à hauteur de 5,6 M€ : démolition du bâtiment Lenoir (1,1 M€), relocalisation des laboratoires sur le site Ardennes (1,6 M€) et réaménagement du bâtiment Perret (6 M€). Deux options importantes pour le confort des usagers impliquent un financement à hauteur de 1 M€ sur le P361 : la mise en place de façades vitrées devant les alcôves permettant l’isolation des postes de travail (0,2 M€ TDC) et la mise en place des stores motorisés en façade permettant un confort d’été (0,8 M€ TDC)
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 ##### 3.3 - Transversal
 
@@ -8123,7 +7912,6 @@ L’ensemble des établissements forme des artistes plasticiens, graphistes, des
 12,50 M€ en AE et en CP sont principalement destinés aux formations aux métiers d’interprètes et d’enseignants dans les domaines de la musique et de la danse, du théâtre et du cirque. Il s’agit des établissements d’enseignement supérieur en musique, en danse et en théâtre habilités par le ministère de la Culture à délivrer le diplôme national supérieur professionnel (DNSP) de musicien, de comédien, d’artistes de cirque, de danseur et/ou le diplôme d’État (DE), de professeur de musique ainsi qu’à préparer au diplôme d’État de professeur de danse. Les écoles du spectacle vivant ne délivrent pas de diplôme conférant grade, mais le diplôme national supérieur d’artiste interprète est systématiquement délivré conjointement avec un diplôme universitaire. À noter toutefois que les conservatoires nationaux de musique et de danse de Paris et de Lyon, s’ils délivrent un diplôme associé à une licence universitaire (préparée en partenariat avec Sorbonne Université pour Paris, et avec l’Université Lumière pour Lyon), proposent au deuxième cycle un diplôme conférant à ses titulaires le grade de master.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 225 -->
 
 Sur le territoire, sont habilités à délivrer des diplômes nationaux :
 
@@ -8163,7 +7951,6 @@ Les conseils régionaux, départementaux et, parfois, les communes et leurs grou
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p226-t156 pages=226 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8192,7 +7979,6 @@ Les crédits de l’action 2 du programme 361 s’élèvent en 2023 à 385,67 M
 En PLF 2023, 4,5 M€ en AE et 14,5 M€ en CP de mesures nouvelles ont été actées sur l’action 2 du programme 361. Cette augmentation des crédits à hauteur de 3,8 % permettra de renforcer les dispositifs d’éducation et d’accès à la vie artistique et culturelle.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 227 -->
 
 ###### I. Éducation artistique et culturelle des enfants et des jeunes : 104,24 M€ en AE et 104,40 M€ en CP
 
@@ -8225,7 +8011,6 @@ Ainsi sur tous les temps de vie de l’enfant, le ministère, en administration 
 La politique d’éducation artistique et culturelle menée par le ministère de la Culture a pour objectif d’atteindre la généralisation de l’éducation artistique et culturelle pour tous les enfants et les jeunes, sur tous leurs temps de vie et quelle que soit leur situation. Le temps scolaire étant structurant dans la vie des enfants et des jeunes, il est donc nécessaire pour le ministère de consolider le travail entrepris, en favorisant une évolution des pratiques pédagogiques et éducatives, intégrant des partenariats solides entre enseignants, artistes et acteurs culturels, mais aussi en veillant à une meilleure articulation des arts et de la culture avec l’ensemble du parcours de l’élève et de ses apprentissages, notamment à travers l’apport des pratiques collectives qu’elles soient musicales, théâtrales, chorégraphiques… Ainsi, « La rentrée en musique » et le « Plan choral » favorisent les pratiques vocales collectives. Le dispositif « Orchestre à l’école » permet aux élèves d’expérimenter une pratique orchestrale. Le ministère de la Culture est également partenaire des enseignements artistiques de la spécialité « Arts » dispensés au lycée en danse, théâtre, arts du cirque, arts de la rue et cinéma. Il développe par ailleurs en partenariat avec le CNC le dispositif École au cinéma et Collège au cinéma qui sera étendu en 2023 aux maternelles.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 - Pratiques artistiques et culturelles hors temps scolaire : 14,12 M€
 
@@ -8260,7 +8045,6 @@ Dans un contexte de pandémie marqué par une circulation accrue de fausses info
 Le plan d’éducation aux médias et à l’information (EMI) sera poursuivi en 2023. Ce plan doté de 3  M€ vise en priorité les enfants et les jeunes. Il se traduira notamment par le renforcement du soutien aux acteurs de l’éducation aux médias et à l’information : professionnels de l’information, bibliothèques, acteurs éducatifs et de l’éducation populaire tant au niveau national qu’au niveau territorial (développement d’outils éducatifs, résidences de journalistes, mise en œuvre d’actions de formation auprès des éducateurs).
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 229 -->
 
 - En termes de formation des acteurs de l’éducation artistique et culturelle : 7 M€
 
@@ -8299,7 +8083,6 @@ Il s’agira, en 2023, de :
 Afin de sensibiliser les jeunes le plus tôt possible avec le pass Culture et de construire un véritable parcours d’éducation artistique et culturelle, le pass Culture est entré dans une nouvelle étape avec un accès différencié offert aux moins de 18 ans en partenariat avec le MENJS depuis janvier 2022.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 A partir de la 4e, tous les élèves bénéficient, dans un cadre collectif et sous la responsabilité de leurs enseignants, de sorties ou d’activités culturelles. Pour cela, un montant de 25 € sera ouvert pour chaque élève en classes de 4e et de 3e, de 30 € en 1re et 2e année de CAP ainsi qu’en seconde et de 20 € en classes de première et terminale.
 
@@ -8326,7 +8109,6 @@ Dans ce cadre, le ministère de la Culture collabore avec le Ministère de la Tr
 - l’introduction d’une dimension culturelle dans les contrats de relance et de transition écologique (CRTE) ;
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 231 -->
 
 - la contribution aux programmes Action Cœur de ville et Petites Villes de Demain et aux mesures culture de l’Agenda rural en faveur de la revitalisation des villes petites et moyennes en déprise et des zones rurales.
 
@@ -8359,7 +8141,6 @@ Afin de valoriser et soutenir le dynamisme culturel des territoires, fortement i
 La première édition s’est déroulée de janvier 2022 à décembre 2022 dans la ville de Villeurbanne , lauréate de la première édition parmi 29 candidatures. Le soutien du ministère de la Culture à la collectivité lauréate s’élève à 0,25 M€ et des crédits sont également délégués à la Réunion des musées nationaux – Grand Paris (RMN-GP), coordinateur du dispositif.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 L’appel à candidatures pour la désignation de la deuxième Capitale française de la culture, labellisée pour l’année 2024, a été lancé le 3 février 2022, et a recueilli 6 candidatures. Le lauréat sera désigné courant le mois de décembre 2022.
 
@@ -8386,7 +8167,6 @@ Un fond d’innovation territoriale de 3,5 M€, mis en place en 2022, est reco
 Il s’agit de soutenir les projets les plus innovants mais aussi les mieux inscrits dans leur territoire, engagés dans une dynamique de participation des citoyens à la vie culturelle en lien notamment avec les collectivités locales et l’ensemble du tissu associatif. L’ensemble des acteurs culturels sont concernés.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 233 -->
 
 ##### - Solidarité et éducation populaire
 
@@ -8415,7 +8195,6 @@ Dans le domaine de la justice, sont financés, notamment, les programmes d’act
 Dans le domaine du handicap, les crédits déconcentrés sont versés à des associations œuvrant pour l’accès à l’offre culturelle et pour la pratique artistique pour les personnes en situation de handicap, qu’il soit visuel, auditif, moteur et/ou mental. Sont ainsi financés des outils visant à faciliter le déplacement des personnes à mobilité réduite dans les musées, des expositions accessibles au public malvoyant, l’audiodescription, ou la mise à disposition de tablettes pour les malentendants pour le spectacle vivant, des ateliers de créations et d’initiations à l’art dramatique pour un public sourd ou malentendant.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 - Dans le domaine de la santé et du médico-social : 2,69 M€
 
@@ -8454,7 +8233,6 @@ La rapidité des évolutions et innovations engendrées par la transition numér
 Le ministère de la Culture s’attachera également à resserrer les liens entre les acteurs culturels et l’écosystème de l’innovation numérique, acteurs de la recherche et développement comme des entreprises de l’économie numérique.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 235 -->
 
 - En termes d’accompagnement des acteurs culturels : 2,12 M€
 
@@ -8498,7 +8276,6 @@ S’agissant de la langue française, les actions portées par la DGLFLF visent 
 - enrichir et développer la langue française : le dispositif interministériel d’enrichissement de la langue française permet de disposer de termes français pour désigner les réalités scientifiques et techniques contemporaines. Ce faisant, il contribue à faire du français une langue moderne et influente dans tous les champs du savoir ;
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 - renforcer la maîtrise de la langue française : les pratiques culturelles et artistiques, ainsi que le contact avec les œuvres, constituent un levier d’action efficace pour l’appropriation du français. En retour, une langue maîtrisée facilite la participation à la vie culturelle. Aussi, le ministère de la Culture fait du développement des dispositifs liant l’action culturelle à la maîtrise du français l’une de ses priorités ;
 
@@ -8545,7 +8322,6 @@ L’action 03 est exclusivement constituée de crédits d’intervention dont 2,
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 237 -->
 
 Les moyens alloués à la politique linguistique contribuent à faire du français :
 
@@ -8593,7 +8369,6 @@ Les crédits de l’action 4 du programme 361 s’élèvent en 2023 à 116,69 M
 - 10,34 M€ en AE et 9,76 M€ en CP en faveur de la recherche culturelle (II).
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 ##### 1. Universcience : 106,37 M€ en AE et en CP
 
@@ -8622,7 +8397,6 @@ Par ailleurs, le programme 361 verse une dotation en fonds propres destinée not
 Le détail de l’activité et de la situation financière de l’établissement est présenté dans le volet « Opérateurs » du projet annuel de performance.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 239 -->
 
 ###### 1. La recherche culturelle : 10,33 M€ en AE et 9,76 M€ en CP
 
@@ -8639,7 +8413,6 @@ Les recherches financées par cette action sont menées dans des services centra
 La recherche architecturale, urbaine et paysagère se caractérise par un développement significatif des coopérations avec les autres composantes de la recherche publique liée à l’aménagement de l’espace. Dans les écoles nationales supérieures d’architecture (ENSA), les unités de recherche habilitées et soutenues sont mobilisées dans les secteurs disciplinaires des sciences de l’homme et de la société, des sciences de l’ingénieur et des sciences et techniques de l’information et de la communication. L’objectif de ces unités de recherche est de se renforcer structurellement, de promouvoir leurs relations avec le tissu universitaire et, dans le cadre de la réforme LMD, d’intensifier leurs productions doctorales.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 ##### Dépenses de fonctionnement (autres que celles de personnel) : 1,85 M€ en AE et 1,29 M€ en CP
 
@@ -8658,7 +8431,6 @@ Le LRMH, soit en tant qu’institution, soit par le biais de ses chercheurs, est
 Créé en 1998 par regroupement du laboratoire de recherche des musées de France (LRMF) et des services de restauration des musées de France, le C2RMF est un SCN du ministère de la Culture implanté sur deux sites  : le palais du Louvre (laboratoires et ateliers de restauration) et la petite écurie du Roi à Versailles (ateliers de restauration). Il a pour mission de mettre en œuvre, en liaison avec les conservateurs responsables des collections, la politique du service des musées de France de la direction générale des patrimoines et de l’architecture en matière de recherche, de conservation préventive et de restauration des collections des musées de France. Il constitue et conserve une documentation sur les matériaux, les techniques et la restauration des œuvres des musées. Le C2RMF, en sa qualité de service technique compétent en matière de restauration, participe à la mise en œuvre du contrôle technique et scientifique de l’État. Il est également financé par le programme 175 « Patrimoines » de la mission Culture.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 241 -->
 
 ###### Crédits de fonctionnement gérés par la Direction générale des patrimoines : 0,2 M€ en AE et en CP
 
@@ -8693,7 +8465,6 @@ Ces crédits comprennent :
 - d’autre part, une subvention de 0,21 M€ en AE et en CP au centre interrégional de conservation et de restauration du patrimoine (CICRP). Le CICRP assure des missions de service public contribuant à la connaissance, la préservation et la restauration de biens culturels. Il intervient dans les domaines de la conservation préventive, de la conservation curative et de la restauration du patrimoine culturel relevant du domaine public ou du domaine privé protégé au titre des monuments historiques. Ses missions s’exercent notamment sous forme de conseil et d’assistance scientifique et technique auprès des responsables de collections publiques et des collectivités locales. Il est géré par un groupement d’intérêt public à caractère culturel constitué de l’État (ministère de la Culture), de la Ville de Marseille, du Conseil régional de Provence-Alpes-Côte-D’azur et du Conseil départemental des Bouches-du-Rhône. Créé par décision d’un comité interministériel d’aménagement du territoire, il est implanté sur 7 500 m² des anciennes Manufactures des tabacs de Marseille et fêtera ses 10 ans en 2022, année de prorogation de la convention constitutive 2022-2027.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 ##### 1. La recherche en faveur de la création artistique
 
@@ -8720,7 +8491,6 @@ Ces crédits se répartissent comme suit :
 - de projets de recherche en théâtre, cirque, marionnette, arts de la rue, conte, mime et arts du geste portés par des artistes ;
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 243 -->
 
 - de la valorisation et de la diffusion de la recherche en art (soutien à l’organisation de journées de restitutions de projets de recherche-création au Studio-théâtre de Vitry, soutien à la manifestation célébrant les 10 ans du doctorat SACRe, etc.).
 
@@ -8741,7 +8511,6 @@ Les recherches menées grâce au financement de cette action transversale contri
 Ces crédits correspondent aux crédits de fonctionnement gérés par la Délégation générale à la transmission, aux territoires et à la démocratie au titre du soutien à la diffusion et la valorisation des résultats de la recherche culturelle par le biais de colloques, publications papier et en ligne comme la revue Culture et Recherche (deux numéros par an) et des actions de documentation. Le ministère de la Culture continuera de mettre en œuvre des actions d’évaluation et de valorisation de la recherche et de l’enseignement culturels.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 Il s’agira à ce titre :
 
@@ -8776,7 +8545,6 @@ Il s’agit de crédits d’intervention en grande partie réservés aux program
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 245 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8850,7 +8618,6 @@ Il s’agit de crédits d’intervention en grande partie réservés aux program
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
 Les subventions pour charge de service public des opérateurs sont complétées par des crédits, budgétés en catégorie 32 (SCSP) qui recouvrent :
 
@@ -8861,7 +8628,6 @@ Les subventions pour charge de service public des opérateurs sont complétées 
 - Le montant 2023 des subventions pour charge de service public comprend 550 k€ en AE et CP de crédits budgétés au titre de la réforme de la protection sociale complémentaire au sein de la fonction publique qui seront répartis en gestion entre les opérateurs en fonction des besoins effectifs au regard des textes réglementaires d’application de cette réforme.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 247 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -8905,7 +8671,6 @@ Les subventions pour charge de service public des opérateurs sont complétées 
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -8936,7 +8701,6 @@ L’année 2023 verra la mise en œuvre effective du projet d’établissement d
 En matière pédagogique, le CNAC confortera l’organisation des trois années du cursus de 1er cycle aboutissant à la délivrance du diplôme national supérieur professionnel d’artiste de cirque (DNSP-AC). L’année 2023 sera également marquée par le lancement de la procédure de renouvellement de l’accréditation de l’établissement à délivrer le DNSP-AC. Dans ce cadre, toutes les équipes du CNAC seront mobilisées pour réaliser le dossier d’auto-évaluation de la formation.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 249 -->
 
 Le CNAC renforcera ses dispositifs d’insertion professionnelle et poursuivra la mise en œuvre du dispositif d’insertion « Jeune cirque national » dont l’État lui a confié le déploiement.
 
@@ -8980,7 +8744,6 @@ La subvention pour charges d’investissement s’établit quant à elle à 99 
 Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur sont reconduits à hauteur de 37 ETPT.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR CNSAD - Conservatoire national supérieur d'art dramatique
 
@@ -9009,7 +8772,6 @@ Dans le contexte de sortie de la crise sanitaire, le CNSAD-PSL renforcera ses ac
 Le CNSAD-PSL sera par ailleurs confronté à des enjeux immobiliers importants. Il conduira à court terme des opérations de rénovation et de mise en sécurité de son bâtiment actuel et poursuivra, dans le cadre du projet de la Cité du Théâtre, le suivi et l’adaptation du projet immobilier qui permettra de répondre aux besoins d’espaces complémentaires liés au développement de son activité pédagogique.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 251 -->
 
 <!-- tableau id=p251-t150 pages=251 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9052,7 +8814,6 @@ La subvention pour charges d’investissement s’établit quant à elle à 128�
 Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur sont reconduits à hauteur de 41  ETPT. Il en va de même des emplois rémunérés par le ministère qui s’établissent à 18 ETPT.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR CNSMD Lyon - Conservatoire national supérieur de musique et de danse de Lyon
 
@@ -9079,7 +8840,6 @@ Dans le contexte de sortie de la crise sanitaire, le CNSMDL aura par ailleurs po
 S’agissant des études chorégraphiques, conformément à la lettre de mission du directeur, l’établissement œuvre actuellement à étendre l’enseignement de la danse à l’ensemble du dispositif LMD. A ce titre, le CNSMDL travaillera sur la mise en œuvre d’un projet de master international pour la danse à l’instar de la musique.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 253 -->
 
 L’établissement poursuivra le développement de partenariats au sein des réseaux internationaux et de recherche artistique. Après la signature d’une convention de partenariat avec le Conservatoire national supérieur de musique et de danse de Paris en 2020, le CNSMDL renforcera ses liens avec l’ANESCAS, l’association des pôles d’enseignement supérieur du spectacle vivant, dans l’objectif de revoir l’articulation des différents niveaux de formation au plan national.
 
@@ -9121,7 +8881,6 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur sont reconduits à hauteur de 206 ETPT.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR CNSMD Paris - Conservatoire national supérieur de musique et de danse de Paris
 
@@ -9152,7 +8911,6 @@ Dans le contexte de sortie de la crise sanitaire, le CNSMDP poursuivra le dével
 Le CNSMDP amplifiera par ailleurs son action pour prévenir et lutter contre les violences et le harcèlement sexistes et sexuels avec la création d’une cellule de traitement des signalements des actes de violence, de discrimination, de harcèlement moral ou sexuel et des agissements sexistes.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 255 -->
 
 Après avoir conduit un important chantier de rénovation des façades en pierre qui s’est achevé en 2022, le CNSMDP poursuivra enfin son ambitieux plan pluriannuel d’investissements avec la rénovation des espaces intérieurs du bâtiment (espaces pédagogiques et salle de concert Rémy Pflimlin).
 
@@ -9197,7 +8955,6 @@ La subvention pour charges d’investissement s’établit quant à elle à 1 7
 Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur sont reconduits à hauteur de 349 ETPT. Il en va de même des emplois rémunérés par l’État qui s’établissent à 93 ETPT.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR Ecole du Louvre
 
@@ -9228,7 +8985,6 @@ L’École est accessible aux publics à mobilité réduite, son agenda d’acce
 La crise sanitaire a eu un impact important pour l’École du Louvre et ses conséquences pourraient encore se prolonger en 2023. L’établissement a toutefois su, depuis 2020, adapter ses méthodes de fonctionnement pédagogiques afin d’assurer la continuité des enseignements à destination des élèves.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 257 -->
 
 L’école poursuivra, en 2023, son objectif de maximisation de la réussite des élèves, restée constante voire en amélioration pour la première année de premier cycle. Elle devra aussi, cette année encore, poursuivre l’accompagnement des élèves tant sur le plan universitaire, que professionnel et parfois même personnel, dans un objectif d’accroissement du taux d’insertion professionnelle.
 
@@ -9257,7 +9013,6 @@ En PLF 2023, la subvention pour charges de service public versée par le program
 La subvention pour charges d’investissement (245 k€ en AE=CP) est en reconduction par rapport à 2022.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9282,7 +9037,6 @@ La subvention pour charges d’investissement (245 k€ en AE=CP) est en recond
 Le plafond des emplois rémunérés par l’opérateur s’établit à 32 ETPT en PLF 2023, soit une hausse de 1 ETPT sous l’effet de transferts par rapport au PLF 2022.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 259 -->
 
 #### OPÉRATEUR Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
@@ -9311,7 +9065,6 @@ Elles participent activement aux politiques de site par leur participation à de
 Les écoles d’architecture sont également des acteurs scientifiques et économiques des territoires dans la mise en œuvre de la stratégie nationale pour l’architecture (SNA) et de la stratégie nationale pour le patrimoine en favorisant les rapprochements entre formation-recherche-métiers, en adaptant leur formation pour relever les défis sociétaux et en apportant leur expertise aux Collectivités territoriales.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -9342,7 +9095,6 @@ S’agissant de la politique immobilière, les principaux projets en cours hors 
 Le lancement d’un plan d’action pluriannuel en faveur du bien-être et de la santé des étudiants des ENSAP (2022-2027) a été annoncé par la ministre de la Culture le 10 mars 2022. Ce plan de 10 orientations a pour objectif de « garantir aux étudiants un environnement et un cadre d’études respectueux de leurs droits et favorable à leur bien-être et à leur réussite ». Sur les mesures nouvelles 2022, des crédits ont été délégués aux ENSA pour soutenir leurs actions de communication en matière de santé et la mise en place de formations pour les étudiants élus des instances.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 261 -->
 
 <!-- tableau id=p261-t150 pages=261 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9395,7 +9147,6 @@ La subvention pour charges d’investissement augmente de 1 M€ en PLF 2023 po
 (1) LFI et LFR le cas échéant
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 En PLF 2023, le plafond des emplois rémunérés par les ENSA (791 ETPT) est en diminution de 17 ETPT par rapport à la LFI 2022.
 
@@ -9436,7 +9187,6 @@ L’École nationale supérieure d’art de Paris-Cergy (ENSAPC) est dirigée pa
 Depuis le 1er septembre 2014, la direction de l’École nationale supérieure d’art de Dijon est assurée par Sophie Claudel, qui a débuté un troisième mandat le 21 septembre 2020. Sa présidente est Sophie Béjean, depuis le 23 octobre 2019.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 263 -->
 
 L’École nationale supérieure d’art de Limoges-Aubusson est dirigée par Françoise Seince depuis le 1 er septembre 2021. La gouvernance du conseil d’administration s’inscrit dans une grande stabilité, puisque Michel Menu, président depuis le 29 mars 2010, a été renouvelé dans ses fonctions le 30 août 2019.
 
@@ -9491,7 +9241,6 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 (1) LFI et LFR le cas échéant
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur progressent de +1 ETPT correspondant au transfert d’un agent depuis le titre 2. Le plafond des emplois rémunérés par le ministère s’établit de fait à 265 ETPT.
 
@@ -9520,7 +9269,6 @@ Une attention marquée à la diversité sera par ailleurs proposée. Dans le cad
 En matière de développement international, l’ENSAD participera avec le Cube et le Forum des images à l’organisation de l’International Symposium on Électronic Art 2023 (ISEA) qui se tiendra à Paris. ISEA 2023 réunira 2000 créateurs, experts, chercheurs et innovateurs, et plus de 100 000 spectateurs attendus sur la programmation artistique. En lien avec les acteurs de 60 pays participants, il donnera une forte visibilité internationale à l’écosystème français, et sensibilisera le grand public aux nouvelles formes de création numérique.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 265 -->
 
 Côté recherche, le conseil d’administration de l’ENSAD a voté, lors de sa séance du 8 mars 2022, l’adhésion de l’établissement à l’Université PSL en tant qu’établissement composante. Cette adhésion permettra à l’école de bénéficier d’un certain nombre d’avantages, en matière notamment de recherche, à travers le programme SACRe (délivrance du diplôme de doctorat, financements de contrats doctoraux et de projets de recherche structurants), de formation (Programmes Gradués, semaines PSL, Mode et Matière) et de vie étudiante. Ce statut permettra également à l’établissement de participer à l’instance stratégique de PSL qu’est le Directoire, de piloter et d’émarger aux nouveaux programmes et nouvelles actions engagés.
 
@@ -9565,7 +9313,6 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 (1) LFI et LFR le cas échéant
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur sont reconduits à hauteur de 152 ETPT. Il en va de même des emplois rémunérés par le ministère qui s’établissent à 65 ETPT.
 
@@ -9592,7 +9339,6 @@ Le règlement des études a été modifié mi-2022 afin de mettre en place pour 
 L’ENSBA a par ailleurs intégré le consortium PSL pour répondre au PIA4 Compétences et Métiers d’Avenir.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 267 -->
 
 <!-- tableau id=p267-t150 pages=267 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9641,7 +9387,6 @@ Au PLF 2023, les emplois sous plafond rémunérés par l’opérateur sont recon
 L’École nationale supérieure de création industrielle (ENSCI) est un établissement public industriel et commercial en vertu du décret n° 2013-291 du 5 avril 2013. Cet établissement d’enseignement supérieur a pour mission d’assurer, à l’occasion d’activités de production, la formation et la recherche en création et design industriel et textile et de dispenser, en liaison avec les milieux professionnels, une formation initiale et continue dans les domaines de la conception de produits et services. Il apporte à ses élèves des savoir-faire et des connaissances scientifiques, techniques, culturelles, humaines et sociales. Il délivre des diplômes qui lui sont propres et peut être autorisé à délivrer des diplômes nationaux de l’enseignement supérieur.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 Il contribue à la promotion et à la diffusion de la création et du design dans l’économie nationale et, en particulier, dans les entreprises. Il fait à ce titre l’objet d’une tutelle partagée avec la Direction générale des entreprises.
 
@@ -9679,7 +9424,6 @@ La première phase du schéma directeur de l’ENSCI s’est achevée fin 2022 g
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 269 -->
 
 Le montant de la subvention pour charges de service public s’élève à 4 204 k€ hors mise en réserve, soit une progression de +180 k€ par rapport à la LFI 2022. Ce montant tient compte du contexte de hausse des prix, en particulier des tensions sur les prix de l’énergie.
 
@@ -9719,7 +9463,6 @@ Les différentes formations proposées à l’École concernent chaque année pl
 L’École est depuis l’année 2012 sous la double tutelle du Centre national du Cinéma et de l’image animée et du Ministère chargé de la culture et depuis 2013 sous la co-tutelle du Ministère chargé de l’enseignement supérieur et de la recherche.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 Le conseil d’administration est placé sous la présidence de Michel Hazanavicius depuis le 24 juillet 2019 ; son mandat de 3 ans a été renouvelé à compter du 24 juillet 2022.
 
@@ -9762,7 +9505,6 @@ L’ENSMIS ne perçoit pas de subvention pour charges de service public.
 Ses subventions de fonctionnement et d’investissement sont versées par le Centre national du cinéma et de l’image animée (CNC).
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 271 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9798,7 +9540,6 @@ L’institut concourt à la formation initiale et continue des personnes exerça
 Enfin l’Institut développe et organise des actions de coopération avec des organismes étrangers, utiles à la réalisation de ses missions, notamment avec des organismes de recherche ou d’enseignement supérieur français ou étrangers.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -9837,7 +9578,6 @@ Il poursuivra son partenariat avec la fondation Culture & Diversité, dans le ca
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 273 -->
 
 En PLF 2023, la subvention pour charges de service public versée par le programme 361 « Transmission des savoirs et démocratisation de la culture » augmente de 319 k€ en AE=CP par rapport à la LFI 2022. Portée à 7 633 k€, elle intègre :
 
@@ -9879,7 +9619,6 @@ Universcience est issu du rapprochement de deux établissements :
 - le Palais de la découverte (EPSCP placé sous la tutelle du ministère chargé de la Recherche) dont la mission principale était de participer à la formation culturelle dans le domaine des sciences fondamentales.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLF 2023 -->
 
 L’établissement, qui accueillait avant-crise sanitaire près de 3 millions de visiteurs par an, est le plus grand établissement national en matière de culture scientifique, technique et industrielle (CSTI). Il a pour mission de rendre accessible à tous la culture scientifique, technique et industrielle. Conçue en étroite collaboration avec les chercheurs, enrichie par la médiation humaine, l’offre culturelle déployée par Universcience à Paris, sur chacun de ses deux sites, mais aussi en région et à l’international, ainsi que sur internet, s’adresse à tous les publics.
 
@@ -9908,7 +9647,6 @@ Les études préalables du projet de rénovation de la bibliothèque des science
 L’instruction amont du projet de rénovation de la Cité des sciences et de l’industrie sera par ailleurs approfondie avec la conduite d’une étude socio-économique, conformément aux conclusions de la commission ministérielle des projets immobiliers réunie par le ministère de la Culture en avril 2022.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 275 -->
 
 <!-- tableau id=p275-t150 pages=275 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9956,7 +9694,6 @@ Le plafond des emplois rémunérés par l’opérateur s’établit à 1034 ETP
 ##### MINISTRE CONCERNÉE : RIMA ABDUL-MALAK, MINISTRE DE LA CULTURE
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien aux politiques du ministère de la culture Programme n° 224 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -9981,7 +9718,6 @@ Afin de porter l’ambition renouvelée du ministère en matière d’action eur
 Ces mesures nouvelles permettront de pérenniser la politique de soutien et d’accueil des artistes, journalistes et professionnels de la culture contraints de fuir leur pays que le ministère mène depuis quelques années et qu’il a fortement structurée pour faire face aux crises afghanes puis ukrainiennes. Elles permettront d’accompagner la projection internationale de ses opérateurs afin de leur donner la capacité à promouvoir leur savoir-faire à l’étranger et de favoriser la structuration de leurs partenariats, en particulier sur des zones stratégiques comme l’Asie, l’Afrique ou le Proche et Moyen-Orient.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Présentation stratégique Programme n° 224 279 -->
 
 Après un premier cycle de financement (2017-2022) de l’Alliance, le Gouvernement a confirmé le renouvellement de la participation de la France dans ce mécanisme dont elle a été à l’initiative. Un nouveau cycle de financement a été ouvert sur la période 2023-2027, avec une contribution du ministère de la Culture de 9 M$ sur trois ans. En effet, en trois ans, ALIPH est devenu un outil de financement central pour les projets du ministère et de ses opérateurs pour la sauvegarde du patrimoine mondial, que ce soit en Irak, en Afghanistan, au Mali et récemment en Ukraine.
 
@@ -9998,7 +9734,6 @@ En matière d’écoresponsabilité, les réponses quantitatives et qualitatives
 En 2023, toutes ces politiques sectorielles vont continuer à bénéficier de l’important soutien lié à la mise en œuvre de la stratégie d’accélération du PIA4 dans le secteur des Industries créatives et culturelles, qui comporte un axe dédié à l’exemplarité environnementale (Axe V). Enfin, le ministère accompagne la mobilisation de la société civile en participant à la Semaine Européenne du Développement Durable, en produisant des expositions et des courts-métrages de sensibilisation sur les thématiques liant culture et développement durable.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien aux politiques du ministère de la culture Programme n° 224 Présentation stratégique PLF 2023 -->
 
 ##### POLITIQUE D’ÉGALITÉ ET DE DIVERSITÉ
 
@@ -10021,7 +9756,6 @@ En 2023, des moyens nouveaux (+4 M€) seront alloués sur deux objectifs strat
 En matière immobilière, le schéma pluriannuel de stratégie immobilière (SPSI) d’administration centrale du ministère a été validé en mars 2016 par le secrétaire d’État au budget, à la suite de l’avis favorable du Conseil de l’immobilier de l’État. Lancée en phase opérationnelle à l’été 2016, l’opération dénommée « projet Camus » consiste à réunir l’ensemble des services d’administration centrale sur trois sites au lieu de sept actuellement, et à offrir aux agents un nouveau cadre de travail plus en phase avec les nouvelles modalités d’organisation du travail et leurs aspirations, tout en permettant de valoriser le patrimoine immobilier exceptionnel du ministère.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Présentation stratégique Programme n° 224 281 -->
 
 Le coût de l’opération, estimé initialement à 36,6 M€, a été réévalué à 43,5 M€ après la reprise du DCE des travaux du Quadrilatère des archives, la modification du taux retenu par l’OPPIC pour l’actualisation des prix, ainsi que l’intégration des coûts afférents aux travaux d’aménagement du site de Valois et des frais d’accompagnement du projet (AMO). Ce montant a été actualisé en conférence immobilière avec la direction de l’immobilier de l’état à 55,43 M€ pour y intégrer des provisions pour risque suite aux aléas plomb découvert sur le chantier du Quadrilatère, des travaux induits en matière d’exploitation et de maintenance aux Bons-Enfants pour préparer les déménagements de 2023 et une provision de financement de la soulte de remise en état du site de Beaubourg.
 
@@ -10040,7 +9774,6 @@ Le renforcement de la fonction achats se poursuivra en 2023. Un accent particuli
 En matière de politique de ressources humaines, le projet de loi de finances pour 2023 permet un accroissement de la rémunération d’activité de 4,9 %, hors prise en compte de l’impact de la revalorisation du point d’indice, pour s’établir à 518 M€. Cette augmentation vise à continuer la modernisation du ministère, et à combler l’écart de rémunération entre les agents rémunérés par le ministère de la Culture et la moyenne interministérielle, objectivé par la mise en place de l’indemnité de fonctions, de sujétions et d’expertise (IFSE), via la poursuite et l’amplification du plan de rattrapage indemnitaire engagé en 2018.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien aux politiques du ministère de la culture Programme n° 224 Présentation stratégique PLF 2023 -->
 
 Les mesures qui découleront de ce plan respecteront les orientations globales du Gouvernement telles que fixées dans la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique : favoriser la mobilité, individualiser d’avantage les rémunérations, prendre en cours la spécificité des emplois et des parcours de carrières. Elles seront principalement ciblées sur les personnels relevant de l’enseignement supérieur culture et du secteur patrimonial, domaines prioritaires du présent budget.
 
@@ -10059,7 +9792,6 @@ A noter que le transfert de gestion des agents rémunérés sur titre 2 vers les
 ##### INDICATEUR 1.3 : Indicateur transversal d'efficience de la fonction achats
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien aux politiques du ministère de la culture Programme n° 224 283 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -10102,7 +9834,6 @@ NB : Avant 2016, les données relatives aux effectifs gérés étaient précis�
 A ce stade de la procédure alors qu’on observe jusqu’alors une stabilisation de l’indicateur 1.1, il est vraisemblable qu’il soit amené à évoluer au regard de l’évolution de l’inflation sur certaines dépenses.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien aux politiques du ministère de la culture Programme n° 224 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR transversal *
 
@@ -10165,7 +9896,6 @@ Les gains recensés dans le plan d’action permettent de distinguer :
 - les actions de progrès : il s’agit de projets achats visant à optimiser l’usage d’un marché ou à encourager des comportements (par exemple : diminuer nos consommations d’énergie par des comportements plus responsables, éviter les gaspillages, définit une nouvelle politique du voyage…). La logique de calcul consiste à comparer la situation avant le projet avec celle qui sera constatée une fois le projet mené à son terme. La formule est la suivante : Gain achat = situation de référence – situation améliorée.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien aux politiques du ministère de la culture Programme n° 224 285 -->
 
 La performance économique des achats est recueillie dans l’outil interministériel APPACH.
 
@@ -10176,7 +9906,6 @@ Source des données  : DAE et mission achats du ministère.
 Pas d’objectif fixé par la DAE connu à jour.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien aux politiques du ministère de la culture Programme n° 224 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -10209,7 +9938,6 @@ Pas d’objectif fixé par la DAE connu à jour.
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Soutien aux politiques du ministère de la culture Programme n° 224 287 -->
 
 <!-- tableau id=p287-t226 pages=287 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -10239,7 +9967,6 @@ Pas d’objectif fixé par la DAE connu à jour.
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien aux politiques du ministère de la culture Programme n° 224 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p288-t222 pages=288 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -10275,7 +10002,6 @@ Pas d’objectif fixé par la DAE connu à jour.
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 289 -->
 
 ## Justification au premier euro
 
@@ -10323,7 +10049,6 @@ Pas d’objectif fixé par la DAE connu à jour.
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p290-t279 pages=290 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -10361,7 +10086,6 @@ Les transferts sortants (T2 et hors T2) du programme atteignent un total de -22�
 - 20 355 865 € en AE et en CP sont transférés au programme 131 « Création » de la mission « Culture » au titre de la délégation de gestion de l’établissement public du Mobilier National – Manufactures nationales des Gobelins, de Beauvais et de la Savonnerie – Ateliers-conservatoires d’Alençon et du Puy-en-Velay.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 291 -->
 
 - 22 539 € en AE et en CP transférés au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques », au titre de l’adhésion des établissements publics du Mobilier National et de Versailles au dispositif d’action sociale interministérielle.
 
@@ -10401,7 +10125,6 @@ Les transferts sortants (T2 et hors T2) du programme atteignent un total de -22�
 La totalité des emplois et crédits de titre 2 du ministère est regroupée sur le seul programme 224 «  Soutien aux politiques du ministère de la culture » et sur la seule action 07 « Fonctions de soutien du ministère ».
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
 Le plafond d’emploi du ministère s’établit pour 2023 à 9 109 ETPT, en recul de 325 ETPT par rapport au plafond d’emplois autorisé en loi de finance initiale pour 2022. Cette variation résulte des opérations suivantes :
 
@@ -10455,7 +10178,6 @@ Les prévisions de départs en retraite pour 2023 sont calculées en prenant en 
 Les prévisions d’entrées sont en reconduction par rapport à la loi de finances initiale 2022. Le nombre de primo-recrutements est estimé pour 2023 à 373 ETP, correspondant à 50 % du volume des entrées prévues.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 293 -->
 
 ##### Hypothèses des mois moyens
 
@@ -10501,7 +10223,6 @@ Du point de vue des sorties, celles-ci sont prévues en moyenne début du mois d
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p294-t161 pages=294 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -10582,7 +10303,6 @@ Le taux de cotisation employeur au titre des pensions de retraite des personnels
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 295 -->
 
 La ligne « Socle exécution 2022 retraitée » qui correspond au socle des dépenses de personnel de l’année 2023 est chiffrée à 485 196 730 €. Il s’agit du montant de la prévision d’exécution de l’année 2022 (493 956 560 €) retraitée ensuite :
 
@@ -10605,7 +10325,6 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » reprend 
 Les autres variations de dépenses de personnel comprennent les mesures issues des rendez-vous salariaux et le surcoût généré par les titularisations des enseignants des ENSA.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p296-t136 pages=296 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -10648,7 +10367,6 @@ Le financement des mesures catégorielles en faveur des agents du ministère de 
 Les dépenses hors-titre 2 de l’action sociale sont détaillées dans la justification au premier euro du programme 224 hors-titre 2.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 297 -->
 
 ### Dépenses pluriannuelles
 
@@ -10684,7 +10402,6 @@ Totaux 99 146 610 19 083 380 6 960 157 5 144 464
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -10708,7 +10425,6 @@ L’action européenne et internationale du ministère de la Culture comprend qu
 - Accueillir les professionnels de la culture et les artistes étrangers en France. Avec l’objectif de constituer des réseaux durables et de nouvelles coopérations structurantes, gage du rayonnement culturel de la France, le ministère soutient des programmes d’accueil de professionnels de la culture et d’artistes étrangers. S’agissant de l’accueil des professionnels étrangers, le programme « Courants du monde » prévoit trois types de dispositifs d’accueil : les « Itinéraires culture », séminaires d’une dizaine de jours accueillant une quinzaine de professionnels étrangers sur une thématique culturelle qui les conduit à rencontrer des acteurs de l’administration centrale et des services déconcentrés du ministère de la Culture ainsi que des opérateurs culturels nationaux et locaux ; les « Résidences Culture » qui permettent à des professionnels étrangers d’être immergés au sein d’un opérateur culturel, et les « Séjours culture » qui proposent un accueil autour d’un projet professionnel nécessitant notamment des mises en réseau. Par ailleurs, des programmes de résidence pour les artistes sont proposés comme le programme « Odyssée » en liaison avec les centres culturels de rencontres. D’autres lieux de résidence existent comme la Cité internationale des arts de Paris.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 299 -->
 
 - Valoriser l’expertise et le savoir-faire français, à la fois par la participation à des réseaux de professionnels susceptibles d’accroître l’influence et le rayonnement de la culture française dans le monde grâce à des organisations internationales telles que le Conseil international des monuments et des sites (ICOMOS), et par une offre d’accompagnement, de conseil et de formation des partenaires étrangers au service de projets de développement culturel. La Mission expertise culturelle internationale mise en place en 2018 au sein du ministère a en effet permis de mieux répondre à la demande grandissante de porteurs de projets étrangers, désireux de bénéficier de l’expertise culturelle française. Peuvent être mentionnés les récents projets de mise en valeur du Palais impérial du Jubilé à Addis-Abeba, en Éthiopie, et le programme d’appui au développement du tourisme culturel durable en Tunisie. Les séminaires Malraux proposés par le ministère de la Culture aux pays demandeurs d’expertise dans les différents champs de la culture s’inscrivent dans cette démarche de faire rayonner nos savoir-faire et notre expertise. Ils se matérialisent par l’envoi d’experts sur les thématiques culturelles les plus diverses.
 
@@ -10737,7 +10453,6 @@ Alors que les crises internationales se succèdent, entraînant des vagues de r�
 Le ministère entend s’appuyer davantage sur son réseau d’opérateurs sous tutelle et/ou labellisés mais également de ses services déconcentrés pour déployer ses priorités européennes et internationales. Il s’agit d’accompagner la projection internationale des opérateurs, en particulier ceux de petite taille, de leur donner la capacité à promouvoir leur savoir-faire à l’étranger et de favoriser la structuration de leurs partenariats, en particulier sur des zones stratégiques comme l’Asie, l’Afrique ou le Proche et Moyen-Orient. Un soutien sera également apporté aux DRAC pour leurs projets de coopérations transfrontalières avec les grands pays européens et aux DAC d’Outre-mer pour engager une dynamique de coopération régionale, notamment dans la zone Indopacifique.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
 Sur ces nouvelles bases, en 2023, la feuille de route de l’action européenne et internationale s’articule autour de trois axes :
 
@@ -10760,7 +10475,6 @@ L’action culturelle extérieure de la France est incarnée, pour ce qui relèv
 Les actions portent notamment sur le soutien à des projets favorisant les mutualisations entre pays d’une même zone et sur l’animation, la formation et l’information du réseau des opérateurs (Relais Culture Europe 435  k€, agence Érasmus+ France 50 k€) et établissements soutenus par le ministère afin d’appuyer leurs actions en réseau (Cité internationale des arts 150 k€, action internationale de l’Office national de la création artistique 230 k€).
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 301 -->
 
 Enfin, après un premier cycle de financement (2017-2022) de l’Alliance, le Gouvernement a confirmé le renouvellement de la participation de la France dans ce mécanisme dont elle a été à l’initiative. Un nouveau cycle de financement a été ouvert sur la période 2023-2027, avec une contribution du ministère de la Culture de 9 M$ sur trois ans. La contribution française à l’Alliance internationale pour la protection du patrimoine dans les zones en conflit (ALIPH) fera l’objet d’un traitement en gestion en loi de finances rectificative en 2023 et 2024 à hauteur de 3 M$ par an au taux de change en vigueur à date, avec un effet levier attendu important.
 
@@ -10804,7 +10518,6 @@ Hors titre 2, les crédits de l’action 7 sont en progression de 4,5 M€ en A
 Les dépenses de fonctionnement de l’action 7 sont principalement des crédits centraux car les moyens de fonctionnement des DRAC et des DAC (sauf crédits formations métiers et crédits liés aux spécificités des services) sont depuis 2017, pour les DRAC et la DAC Martinique, et depuis 2020 pour les autres DAC, gérés sur le BOP interministériel 354 « Administration territoriale de l’État ».
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
 Cette action regroupe l’ensemble des moyens financiers consacrés aux fonctions de soutien de l’administration centrale et des services déconcentrés, hors périmètre transféré au ministère de l’intérieur « Administration territoriale de l’État ».
 
@@ -10833,7 +10546,6 @@ Ces crédits sont destinés aux dépenses de logistique et de documentation tell
 Ces crédits permettent de financer également les dépenses relatives aux affaires juridiques  : frais de justice et intérêts moratoires, frais d’honoraires des avocats et des experts, règlements à l’amiable de litiges dans lesquels la responsabilité civile de l’État est engagée. Par ailleurs, ces crédits financent les dépenses de sténotypie et d’études d’usage nécessaires au fonctionnement de la commission copie privée prévue à l’article L. 311-5 du code de la propriété intellectuelle.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 303 -->
 
 La baisse des dépenses traduit en partie la sortie de crise COVID et le retour à un fonctionnement plus classique nonobstant un fort développement du télétravail et donc une moindre présence des agents sur site. Cependant, la forte hausse du coût de l’énergie en 2022 et 2023 contrebalancera très certainement la baisse apparente des dépenses.
 
@@ -10866,7 +10578,6 @@ Cette dotation permet d’exploiter et moderniser le système d’information du
 Cette dotation inclue par ailleurs les moyens dédiés à la mise en œuvre de la feuille de route ministérielle pour favoriser la circulation, la valorisation et la réutilisation des données et des contenus culturels. Ces crédits incluent notamment le programme national de numérisation et de valorisation des contenus (PNV) en cours de généralisation et qui s’opère sous la forme de crédits décentralisés dans les directions régionales des affaires culturelles (DRAC) à hauteur de 200 000 € en AE et CP par DRAC et par an, soit un total de 2,4 M€ en AE/CP.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
 En 2023, les crédits de fonctionnement sur le numérique augmentent de 4 M€ en AE et CP. Leur niveau permet de maintenir en condition opérationnelle le système d’information existant, tout en poursuivant l’accélération de la modernisation numérique grâce aux investissements réalisés depuis 2021, ainsi que préalablement en 2020 par des ouvertures de crédits exceptionnelles liés à la crise sanitaire et consacrés à la modernisation de l’environnement numérique de travail des agents et à la refonte du système d’information du ministère pour faire face aux enjeux de simplification, dématérialisation et mise en accessibilité numérique.
 
@@ -10893,7 +10604,6 @@ Outre la production de connaissances utiles aux décideurs publics, ces opérati
 Parallèlement à ces travaux d’études et de recherche, le département des études, de la prospective, des statistiques et de la documentation pilote plusieurs dispositifs de suivi : un dispositif annuel d’observation des lieux et sites patrimoniaux qui compile des données relatives à la fréquentation de 1200 musées collectés via une enquête annuelle, un dispositif mensuel de suivi de la fréquentation d’un échantillon restreint d’établissements patrimoniaux, un système d’information ad hoc (SIBIL) initié à la mi 2018 et conçu pour l’observation du spectacle vivant. En complément, il commandite régulièrement des enquêtes auprès de prestataires externes, certaines menées sur un rythme annuel (l’enquête « à l’écoute des visiteurs » par exemple), d’autres menées ponctuellement (enquêtes récentes sur les pratiques culturelles des Français dans le contexte de la crise sanitaire par exemple).
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 305 -->
 
 ##### 1.2. Crédits déconcentrés : 1,18 M€ en AE/CP
 
@@ -10928,7 +10638,6 @@ Ces crédits correspondent au plan de rénovation du parc des logements de fonct
 Cette provision en dépenses d’investissement peut être affectée à certains travaux de rénovation ou de relocalisation des DRAC et de certains services territoriaux de l’architecture et du patrimoine qui ne sont pas pris en charge par le programme 723 « Contribution aux dépenses immobilières ».
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -10960,7 +10669,6 @@ Cette provision en dépenses d’investissement peut être affectée à certains
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 307 -->
 
 <!-- tableau id=p307-t140 pages=307 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -10979,7 +10687,6 @@ Cette provision en dépenses d’investissement peut être affectée à certains
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien aux politiques du ministère de la culture Programme n° 224 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -11012,7 +10719,6 @@ L’année 2022 verra la conclusion d’un nouveau COP pour la période 2023-202
 Dans la continuité du premier schéma pluriannuel de stratégie immobilière (SPSI) de l’opérateur, le SPSI 2018-2021, approuvé par son conseil d’administration du 26 juin 2018, privilégie une implantation dans un site domanial de l’État.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Opérateurs Programme n° 224 309 -->
 
 L’OPPIC a entamé en 2021 les premières démarches visant à cette relocalisation à l’issue de son bail actuel le 31 octobre 2024. La Commission nationale de l’immobilier public (CNIP) du 7 juillet 2021 a ainsi labellisé le projet d’installation de l’OPPIC sur une partie du site actuel d’Agro Paris Tech situé 19, avenue du Maine à Paris. Compte tenu des travaux à effectuer, l’OPPIC pourrait s’installer dans ses futurs locaux au 1 er semestre 2026. Le concours d’architecture a été lancé au printemps et 4 équipes ont été invitées à remettre un projet. Ceux-ci ont été reçus fin juillet et le jury se réunira le 30 septembre pour choisir le projet lauréat.
 
@@ -11043,7 +10749,6 @@ L’OPPIC est fortement engagé dans la mise en œuvre du plan de relance gouver
 En PLF 2023, la subvention pour charges de service public est en reconduction par rapport à 2022.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien aux politiques du ministère de la culture Programme n° 224 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

@@ -66,7 +66,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - Chapitre III Dans quelle mesure le RSA permet-il de sortir de la pauvreté ? — p. 75
@@ -131,7 +130,6 @@ Comme pour les contrôles et les enquêtes, les évaluations peuvent être réal
 Trois principes fondamentaux gouvernent l’organisation et l’activité de la Cour, ainsi que des chambres régionales et territoriales des comptes, tant dans l’exécution de leurs contrôles et enquêtes que dans l’élaboration des rapports publics : l’indépendance, la contradiction et la collégialité.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 L’indépendance institutionnelle des juridictions financières et
 
@@ -168,7 +166,6 @@ Enfin, ces travaux ont été complétés par une analyse des droits connexes ré
 En raison du contexte sanitaire, les éléments de comparaisons internationales ont donné lieu à un travail spécifique de revue documentaire européenne.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Le projet de rapport a été préparé puis délibéré le 11 octobre 2021
 
@@ -193,7 +190,6 @@ Le RSA constitue aujourd’hui le principal instrument de lutte contre la pauvre
 Compte tenu de la hausse tendancielle du nombre de bénéficiaires depuis la création du RMI, qui s’est poursuivie après 2009 avec le RSA, ainsi que des risques accrus de précarité liés à la crise de la covid 19, une nouvelle évaluation était devenue indispensable. Elle doit aider à déterminer dans quelle mesure le RSA répond à ses objectifs et comment ses résultats pourraient être améliorés1. Dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté de septembre 2018, le gouvernement a par ailleurs annoncé plusieurs réformes susceptibles de faire évoluer le dispositif dans les mois et les années qui viennent : la présente évaluation entend contribuer à ces réformes.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le RSA fait partie des dispositifs dits « d’activation » des dépenses sociales institués dans de nombreux pays de l’OCDE à partir de la fin des années 1990. Alors que les allocations destinées à procurer un minimum de ressources aux personnes en difficulté laissaient craindre des comportements de renoncement au travail (les « trappes à inactivité »), il s’agissait pour les promoteurs du RSA de faire en sorte que « le travail paye » en toute circonstance. L’ambition de la loi de 2008 était donc que le RSA, tout en garantissant un niveau minimal de ressources et un accompagnement personnalisé comme le RMI, préserve davantage les incitations à l’activité professionnelle. Cette préoccupation s’est traduite dans les trois objectifs assignés au dispositif : « assurer à ses bénéficiaires des moyens convenables d’existence afin de lutter contre la pauvreté, encourager l’exercice ou le retour à une activité professionnelle et aider à l’insertion sociale des bénéficiaires ».
 
@@ -234,7 +230,6 @@ La gestion et le financement du RSA sont confiés aux départements, chefs de fi
 [^2]: 2 Un échantillon de neuf départements a été constitué, afin de rendre compte des différences de situations entre territoires : Allier, Aude, Bas-Rhin, Gironde, Ille-et-Vilaine, Pas-de-Calais, Seine-Saint-Denis, Martinique et La Réunion. 3 Ont notamment été utilisées, parfois pour la première fois, les données de gestion des CAF et des MSA, de Pôle emploi et des départements.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Cette dispersion des rôles pose des difficultés. Elle soulève un problème de compréhension pour les bénéficiaires du RSA, confrontés à une juxtaposition peu lisible de plusieurs guichets. Pour les acteurs eux-mêmes, la coordination est complexe, ce qui aboutit à de réels dysfonctionnements. Le manque d’harmonisation des systèmes d’information en est un exemple caractérisé qui compromet gravement la capacité de piloter et de suivre les parcours des bénéficiaires et de s’assurer qu’ils répondent à leurs besoins.
 
@@ -271,7 +266,6 @@ Outre la condition de nationalité, qui exige des non-européens qu’ils possè
 Dans le cadre de la présente évaluation, les juridictions financières estiment n’avoir pas réuni suffisamment d’éléments probants pour arrêter une position assurée sur l’extension du RSA aux jeunes de moins de 25 ans. Une telle extension relève d’un débat et d’une décision politiques tant elle mobilise des questions de valeurs. Il peut être estimé qu’au-delà des jeunes déjà éligibles à la « Garantie jeunes », le nombre supplémentaire d’allocataires potentiels serait compris entre 1,7 et 2,4 millions en cas d’ouverture du RSA aux 18-24 ans.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le public ciblé est insuffisamment atteint
 
@@ -310,7 +304,6 @@ Le RSA est ainsi le dispositif qui, au sein de l’ensemble du système socio-fi
 [^6]: 6 Le seuil de pauvreté fait l’objet d’une définition statistique normalisée au niveau européen. Il correspond à 60 % du revenu médian, soit, en France, 1 063 € par mois pour une personne seule en 2018, dernière année pour laquelle l’Insee l’a publié. 7 La « pauvreté en conditions de vie » est, avec le seuil de pauvreté, le deuxième indicateur statistique le plus souvent utilisé. Il constitue un indicateur de privation en intégrant les personnes privées de huit items sur une liste de 27 items liés à l’insuffisance de ressources.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les bénéficiaires du RSA peuvent également prétendre à un ensemble d’aides connexes, mises en place par les collectivités territoriales. Généralement non prises en compte dans les études car mal recensées, ces aides participent pourtant à la réduction de la pauvreté : l’étude Équinoxe effectuée par une équipe de l’université Gustave Eiffel en partenariat avec les juridictions financières, dont les résultats sont publiés parallèlement à la présente évaluation, met en lumière que sur un échantillon de 20 communes, ces aides représentent entre 6,5 % et 12,7 % de l’ensemble des ressources des ménages ne disposant pas de revenus d’activité.
 
@@ -347,7 +340,6 @@ Par ailleurs, l’étude Équinoxe précitée montre que dans un échantillon de
 Même si une certaine prudence doit s’attacher à l’analyse de ces résultats, qui ne portent que sur les barèmes des prestations et n’intègrent pas certains coûts attachés à la reprise d’emploi (garde des enfants, transports, etc.), le RSA a rempli l’objectif qui lui était fixé, sauf dans certaines configurations résiduelles concernant notamment les jeunes étudiants et apprentis, la bi-activité des couples ou certaines aides locales. La capacité des bénéficiaires à évaluer correctement et à anticiper les gains attachés à la reprise d’emploi demeure toutefois un enjeu, les organismes d’accompagnement éprouvant parfois eux-mêmes des difficultés à évaluer les effets combinés d’un salaire, de la prime d’activité et du devenir des aides sociales après la reprise d’un emploi.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’accès à l’emploi reste difficile pour les bénéficiaires du RSA
 
@@ -382,7 +374,6 @@ des dysfonctionnements majeurs
 Première étape des parcours individuels, l’orientation vers un organisme d’accompagnement n’est pas réalisée pour 18 % des allocataires – proportion qui se maintient à 12 % pour les allocataires de plus de cinq années d’ancienneté. Le délai d’orientation est quant à lui très éloigné de l’objectif fixé par la loi (deux mois) ainsi que par la stratégie nationale de lutte contre la pauvreté présentée en 2018 (un mois) : il atteint 95 jours en moyenne.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La qualité de l’orientation est plus difficile à apprécier, mais des incohérences notables apparaissent tant à l’échelle nationale que départementale. Les parts respectives de l’accompagnement professionnel, réalisé par Pôle emploi, ou de l’accompagnement social réalisé par le Département et ses délégataires, varient dans des proportions considérables d’un territoire à l’autre, sans qu’il soit possible d’expliquer cette hétérogénéité par la réalité économique et sociale des départements ou par les difficultés spécifiques des bénéficiaires. En 2019, si en moyenne 41 % des personnes bénéficiaires du RSA sont orientées vers Pôle emploi, cette proportion varie de 0 % en Corrèze et 4 % dans la Marne et dans le Var, à 65 % dans l’Allier et 71 % à La Réunion.
 
@@ -419,7 +410,6 @@ Les premières étapes du parcours sont plus structurées chez Pôle emploi que 
 Les résultats sont plus mitigés concernant le contenu réel de l’accompagnement, comme permet de l’observer le système d’information très développé de Pôle emploi. Malgré leurs difficultés particulières, les bénéficiaires du RSA bénéficient peu de la différenciation des moyens mis en place par l’opérateur : ils sont presque 70 % dans les types d’accompagnement les moins intensifs (contre 77 % pour la moyenne des demandeurs d’emploi), tandis que les prestations et formations sont rares, même en accompagnement dit « renforcé », avec 0,6 prestation par an en moyenne. Paradoxalement, au sein d’un même type d’accompagnement, les bénéficiaires du RSA ont moins d’entretiens avec leur conseiller référent que les autres demandeurs d’emploi (-17 % à -24 %). Les droits et devoirs attachés au RSA ne sont pas suivis, à la différence du contrôle de la recherche d’emploi lié à l’assurance chômage.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Seul l’accompagnement « global », mis en place en partenariat avec les départements, permet réellement de densifier l’accompagnement et d’avoir un impact positif sur le retour à l’emploi. Avec une capacité limitée (69 000 personnes fin 2019), il ne bénéficie cependant qu’à 4 % des allocataires du RSA avant sa montée en puissance au cours de l’année 2021.
 
@@ -470,7 +460,6 @@ Au vu de ces constats, les juridictions financières formulent dix-sept recomman
 \2. Achever le chantier de la simplification et de l’harmonisation des règlementations relatives au RSA et aux autres prestations de solidarité, s’agissant notamment des revenus pris en compte dans le calcul des droits.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 \3. Expérimenter l’automatisation de l’information d’éligibilité probable à l’allocation, afin d’en mesurer l’impact sur le non-recours et la qualité de service, et d’identifier les conditions préalables d’une éventuelle généralisation.
 
@@ -537,7 +526,6 @@ Mis en place par la loi du 1er décembre 2008, le RSA s’est substitué au reve
 À partir de la fin des années 1990, de nombreux pays de l’OCDE, confrontés aux mêmes enjeux, ont commencé à mettre en place des politiques dites d’activation des dépenses sociales, afin que « le travail paye » en toute circonstance. En France, après la mise en place d’un premier dispositif de crédit d’impôt (prime pour l’emploi ou PPE en 2001), c’est dans cette logique que la réforme du RSA a été décidée. Il s’agissait que ce nouveau dispositif, tout en offrant un niveau minimal de ressources comme le RMI, préserve les incitations vers l’activité professionnelle et élimine les « trappes à inactivité ». La nouveauté du RSA a ainsi consisté à ce qu’en cas de reprise d’activité professionnelle, le bénéficiaire du RSA voie son allocation diminuer non plus du total de ses revenus du travail, mais seulement d’une partie. La fraction de l’allocation maintenue malgré la reprise d’emploi constituait le RSA-Activité, qui venait s’ajouter au RSA dit « socle ». Ce mécanisme permettait également d’augmenter les revenus d’activité les plus modestes et de combattre les phénomènes de pauvreté au travail.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 L’accompagnement dont bénéficiaient les allocataires du RMI a lui aussi été transformé avec le RSA, suivant une logique dite des « droits et devoirs ». En contrepartie de l’aide monétaire et de l’accompagnement qu’il reçoit, le bénéficiaire doit lui-même s’engager dans une démarche d’insertion. Cette double dimension se concrétise par la signature d’un « contrat » récapitulant les engagements réciproques du bénéficiaire et de son organisme d’accompagnement.
 
@@ -574,7 +562,6 @@ Force est de constater que ces limites n’ont pas été réellement dépassées
 [^8]: 8 Cour des comptes, Du RMI au RSA : la difficile organisation de l’insertion, Constats et bonnes pratiques, 2011 9 Cour des comptes, « Le RSA « activité » : une prestation peu sollicitée, un impact restreint », in : Rapport public annuel 2013. 10 Cour des comptes. Les minima sociaux, référé du 21 septembre 2015. 11 Comité national d’évaluation du RSA, Rapport final, 2011.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le périmètre de la présente évaluation et les questions évaluatives
 
@@ -617,7 +604,6 @@ Comme l’exige l’approche évaluative, un travail d’exploitation de nombreu
 [^12]: 12 Ce choix ne signifie évidemment pas que seul le RSA-socle sera pris en compte dans la suite de l’évaluation. Il s’agira au contraire de suivre le public bénéficiaire du RSA dans l’ensemble des dispositifs dont il peut bénéficier : RSA seul, RSA et prime d’activité, cumul avec des allocations logement, éventuellement avec des aides connexes des collectivités locales, etc.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Deux études ont enfin été diligentées pour compléter ce volet quantitatif : la première porte sur les aides connexes, et a été réalisée en partenariat avec l’université Gustave Eiffel ; la seconde a pris la forme d’une enquête auprès d’un échantillon représentatif d’allocataires et d’anciens allocataires du RSA et a été réalisée par l’institut de sondage BVA.
 
@@ -644,7 +630,6 @@ Issu de la fusion du revenu minimum d’insertion (RMI), de l’allocation pour 
 Le revenu de solidarité active, minimum social « de droit commun », se présente sous la forme d’un soutien monétaire non spécialisé ouvert aux personnes âgées de 25 ans au moins et n’ayant pas encore liquidé leurs droits à la retraite. Les foyers bénéficiaires perçoivent une aide calculée en fonction de leurs revenus et de leur situation familiale de telle sorte que leurs ressources mensuelles atteignent un montant forfaitaire garanti.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Depuis 1er avril 2021, ce montant forfaitaire mensuel s’élève à 565,34 € pour une personne seule et sans revenu d’activité. Il peut être majoré, temporairement et sans condition d’âge, pour un parent isolé assumant la charge d’un ou plusieurs enfants – dont l’un a moins de trois ans – ou pour une femme enceinte isolée. Il est communément appelé RSA « majoré ». Le montant réellement versé est fréquemment minoré par un forfait logement (jusqu’à 67,84 € pour une personne seule) déduit du montant garanti pour les personnes qui perçoivent par ailleurs une aide au logement ou qui sont hébergées à titre gratuit. À cette allocation mensuelle peuvent s’ajouter une prime d’activité pour les allocataires exerçant une activité rémunérée, une prime dite « de Noël », les allocations logements et les prestations familiales de droit commun, ainsi que diverses aides locales relevant de « droits connexes ».
 
@@ -683,7 +668,6 @@ Pour les bénéficiaires proches de l’emploi mais présentant des freins à l�
 Depuis 2014, Pôle emploi et les départements proposent enfin un double accompagnement, dit « global », réalisé conjointement par un référent de Pôle Emploi et un référent social du département. Cet accompagnement comprend des actions relevant à la fois de l’accès à l’emploi et d’un appui social.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Au-delà de cette typologie et des dénominations, les différents types
 
@@ -728,7 +712,6 @@ Dans le cas du RUA, les travaux préparatoires considérables qui ont été men�
 [^15]: 15 Voir les rapports du National Audit Office.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ## II - Une décentralisation imparfaite au profit des départements
 
@@ -767,7 +750,6 @@ Or, les outils actuels trouvent très vite leurs limites. À titre d’exemple, 
 [^17]: 17 Article L. 115-2 du code de l’action sociale et des familles. 18 Pour un récapitulatif du parcours du bénéficiaire, voir Annexe n° 3 : le parcours du bénéficiaire. 19 Voir Annexe n° 4 : éléments de comparaison au sein de l’Union Européenne.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 De manière générale, les outils dont disposent les départements et les autres acteurs ne permettent pas un suivi précis des bénéficiaires ni une bonne coordination des actions menées. Le rôle de chef de file des départements aurait dû leur permettre d’imposer l’harmonisation des données et les échanges entre systèmes d’information, ce qui, dix ans après la création du RSA, est loin d’être le cas.
 
@@ -814,7 +796,6 @@ Parmi les autres usages terminologiques, les travailleurs sociaux et les associa
 [^20]: 20 Pour la Cnaf et son réseau, le terme d’allocataire renvoie à l’ensemble des assurés sociaux inscrits à la CAF, qu’ils touchent ou non le RSA (il peut s’agir d’allocations logement, allocations familiales, etc.). Concernant le RSA, il est alors fait référence aux « foyers bénéficiaires » pour désigner le nombre d’allocations versées (donc d’allocataires) et aux « adultes bénéficiaires » pour faire référence aux bénéficiaires. Ainsi, un foyer bénéficiaire peut compter deux adultes bénéficiaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Après une augmentation ininterrompue des effectifs depuis la création du RSA, conséquence de la crise économique de 2008, le nombre d’allocataires a légèrement diminué à partir de 2016 pour se stabiliser en 2019. Suite à la crise sanitaire, il a atteint jusqu’à 2,1 millions d’allocataires au 30 novembre 2020 (+ 8 % en glissement annuel), avant d’afficher une légère décroissance depuis (2 millions au 31 mars 2021 selon des données provisoires de la Drees).
 
@@ -866,7 +847,6 @@ La dépense d’allocation a progressé de plus de 39 % entre 2009 et 2019, s’
 [^21]: 21 Le revenu de solidarité outre-mer est un dispositif ouvert, en outre-mer seulement, aux bénéficiaires du RSA de plus de 55 ans qui s’engagent à se retirer du marché du travail. Ils peuvent alors percevoir, jusqu’à l’âge légal de la retraite, une allocation d’un montant sensiblement égal à celui du RSA. Le RSO est proche, en pratique, d’un RSA soustrait à la logique des « droits et devoirs ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La progression de la dépense entre 2009 et 2015 est d’abord liée à celle du nombre d’allocataires23. Si ce dernier a ensuite connu une relative stabilité entre 2015 et 2020, la dépense a poursuivi sa hausse sous l’effet de la revalorisation de 10 % sur cinq ans décidée dans le cadre du plan pluriannuel contre la pauvreté et pour l’inclusion sociale de 2013.
 
@@ -922,7 +902,6 @@ Ainsi, le fonds d’appui aux politiques d’insertion (FAPI) a financé des act
 [^27]: 27 Ce fonds a fusionné avec le FAPI en 2020.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 L’État finance ou cofinance également des dispositifs réservés aux personnes les plus éloignées de l’emploi (CUI-CAE, CUI-CIE, emplois d’avenir, emplois francs et insertion par l’activité économique) pour un montant de 1,42 Md€ en 2019. Près d’un tiers de ces crédits bénéficie à des allocataires du RSA.
 
@@ -963,7 +942,6 @@ Un premier mécanisme de financement complémentaire a donc été mis en place d
 [^29]: 29 D’après l’Insee, la consommation intérieure de produis pétroliers est passée de 86,6 millions de tonnes en 2003 à 72,9 millions de tonnes en 2019.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Au total, ces recettes ont progressé d’un peu moins de 20 % entre 2009 et 2019. Le produit lié à la part de TICPE transférée a quant à lui progressé de 10 % sur cette période, essentiellement entre 2009 et 2013 du fait exclusif de l’augmentation de la part transférée aux départements, et non du fait d’un meilleur rendement de la taxe elle-même puisque la consommation de produits pétroliers a décru.
 
@@ -1007,7 +985,6 @@ Pour autant, l’impact global de l’effet ciseau est difficile à établir. L�
 [^30]: 30 La notion de « reste à charge » est liée à l’histoire des allocations individuelles de solidarité et aux difficultés qui résultent des mécanismes de financement mis en place dans le cadre de leur décentralisation. Elle désigne la part de ces allocations qui ne sont pas financées par ces mécanismes spécifiques et qui est, de fait, financée par les départements sur leurs autres ressources propres. Après avoir intégré la part de TICPE transférée (2004) et le FMDI (2006), le « reste à charge RSA » a fait l’objet d’une première définition législative par l’article 131 de la loi de finances rectificative pour 2016 pour y intégrer les divers mécanismes mis en place à partir de 2014. Comme cela a déjà été indiqué, cette première définition a été ajustée a posteriori par l’article 196 de la loi de finances pour 2020 afin d’y intégrer, contre l’avis des départements, les ressources tirées du relèvement des taux maximum d’imposition pesant sur les droits de mutation à titre onéreux (DMTO). Aujourd’hui, la notion de « reste à charge » n’est donc pas consensuelle entre État et départements, et son niveau dépend du périmètre des ressources prises en compte. 31 Ce point a été largement mis en évidence dans le rapport sur les finances publiques locales de 2017 de la Cour des comptes, qui souligne la forte augmentation de la part des dépenses d’AIS sous la pression du RSA (+44 % entre 2010 et 2016, contre +25 % pour l’ensemble des dépense sociales).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 La première, entre 2010 et 2011, montre que la crise de 2008 a commencé à produire ses effets sur la dépense de RSA mais que l’épargne brute des départements s’est maintenue et a même continué à progresser, notamment grâce à la dynamique des DMTO. À partir de 2011, la courbe de l’épargne brute des départements s’infléchit nettement, épousant celle de leurs recettes, tandis que l’évolution du reste à charge RSA continue sa progression. Enfin, la situation s’améliore à partir de l’année 2016 : l’épargne brute se redresse, du fait d’un coup d’arrêt marqué de la dynamique d’évolution des dépenses de fonctionnement.
 
@@ -1038,7 +1015,6 @@ Comme par effet de miroir, la Seine-Saint-Denis et La Réunion affichent un nive
 Source : Juridictions financières
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Ces analyses convergentes laissent penser que le poids croissant des dépenses de RSA mal compensées contribuent à la dégradation de la situation financière des départements les plus affectés.
 
@@ -1071,7 +1047,6 @@ La mise en œuvre du service public de l’insertion et de l’emploi (SPIE), ex
 La forte augmentation du nombre de bénéficiaires du RSA, +45 % entre 2008 et 2015, a contribué à fragiliser ce cadre institutionnel, mais également le financement du dispositif. Celui-ci résulte en effet d’un empilement de mécanismes qui, à partir de 2006, ont complété la TIPP devenue TICPE, recette fiscale partiellement transférée aux départements qui s’est avérée nettement insuffisante pour assurer un niveau de couverture des dépenses satisfaisant. L’effet de ciseau se lit dans les dynamiques différenciées des recettes et des dépenses, respectivement +20 % et +69 % depuis 2009, et par la progression de l’écart entre les deux, multiplié par plus de quatre et demi en dix ans pour atteindre 4,1 Md€ en 2019.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Le maintien pendant près de vingt ans d’une clé de financement aussi manifestement inadaptée qu’insuffisante doit être regretté tant il a pu contribuer, dans certains départements au moins, à la dégradation des moyens affectés à l’accompagnement. Le dispositif de recentralisation à la carte inscrit dans le projet de loi dit « 3DS » constitue une issue possible aux situations départementales les plus critiques, mais il n’apportera pas de solution soutenable et satisfaisante pour les autres. De surcroît, il affaiblit le principe « financeur = décideur » qui était au cœur de la décentralisation du RMI, avec à la clé le risque de réduire la portée pratique de la logique des droits et devoirs.
 
@@ -1094,7 +1069,6 @@ En l’absence de mesure précise récente et avec une estimation consensuelle d
 En ce qui concerne l’accompagnement, l’appréciation de la couverture des bénéficiaires potentiels est davantage soumise à des précautions méthodologiques et peut être évaluée à 40 % seulement de la population visée si l’on considère les personnes bénéficiant effectivement d’un accompagnement contractualisé.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ## I - Le public ciblé par le RSA
 
@@ -1133,7 +1107,6 @@ Les moins de 25 ans ne sont éligibles au RSA que sous condition de parentalité
 [^32]: 32 Les règles fixées par le code civil sont plus générales puisqu’elles invoquent un devoir d’entretien des enfants « qui ne cesse de plein droit ni lorsque l’autorité parentale ou son exercice est retiré, ni lorsque l’enfant est majeur » (article 371-2) et, en sens inverse, imposent une « obligation alimentaire » des descendants vis-à-vis des ascendants (article 205).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t210 pages=62 -->
 - **Titre** : Tableau n° 4 : nombre d’allocataires du RSA de moins de 25 ans au 31 décembre de l’année
@@ -1188,7 +1161,6 @@ Pour les 16-24 ans en recherche d’emploi, la « Garantie jeune » permet d’o
 Ces dispositifs, présents ou à venir, ciblent ainsi la population des 18-24 ans qui n’est pas éligible au RSA. Ils sont tous conditionnels, au sens où ils impliquent pour le bénéficiaire de suivre une formation ou un parcours d’insertion. Dans le cadre de la présente évaluation, qui ne porte pas sur les dispositifs évoqués, les juridictions financières estiment ne pas être en mesure d’arrêter une position et de formuler une recommandation touchant à l’extension du RSA aux jeunes de moins de 25 ans. Une telle hypothèse renvoie en réalité à un débat politique tant elle touche à des valeurs et à certains choix de société fondamentaux.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ## II - Une atteinte partielle des publics ciblés
 
@@ -1227,7 +1199,6 @@ Par ailleurs, interrogés sur les améliorations à apporter au dispositif du RS
 La lutte contre les fraudes au RSA est principalement opérée par les CAF et les caisses MSA par délégation du Département, conformément aux dispositions du CASF. Les situations diffèrent encore d’un département à l’autre malgré la mise en place progressive de conventions standardisées par la Cnaf et la CCMSA.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Au sein du réseau des CAF, les fraudes au RSA représentaient 46 % des fraudes détectées pour l’ensemble des prestations versées et 60 % de la masse financière correspondante (323,7 M€) en 201933. Le détail de la typologie des fraudes détectées ne permet pas d’isoler celles concernant spécifiquement le RSA mais, dans l’ensemble des fraudes détectées en 2019, 70 % sont des omissions ou des erreurs de déclarations sur les revenus et l’isolement.
 
@@ -1268,7 +1239,6 @@ Chaque année, la Drees effectue une enquête auprès des départements pour ét
 [^35]: 35 Comme pour les aides au logement, les allocataires disposeraient cependant d’une faculté de correction des données erronées déclarées par leurs employeurs.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Un taux de contractualisation effective de la population-cible peut alors être calculé en additionnant ces différents taux et en les pondérant selon les effectifs qu’ils concernent. Cette méthode débouche sur un taux moyen de contractualisation de 40,2 % avec l’ensemble des personnes visées par le RSA ; il serait de 57 % en neutralisant l’impact du non-recours.
 
@@ -1314,7 +1284,6 @@ En dehors des limitations dues aux défauts des indicateurs de pilotage et des s
 Chaque année la Drees établit un panorama des minima sociaux et de leurs bénéficiaires, qui en retrace les principales caractéristiques sociodémographiques.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t212 pages=70 -->
 - **Titre** : Tableau n° 7 : caractéristiques des allocataires du RSA au 31 décembre 2019
@@ -1380,7 +1349,6 @@ Ces profils-types permettent d’identifier des difficultés spécifiques à cer
 Les juridictions financières ont fait procéder à une enquête auprès de bénéficiaires et anciens bénéficiaires du RSA. Celle-ci a notamment permis, en donnant la parole aux bénéficiaires du dispositif plutôt qu’à ses acteurs, d’obtenir des éclairages nouveaux, comme sur les difficultés d’insertion et de retour à l’activité.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : difficultés quotidiennes déclarées par les bénéficiaires du RSA (sondage téléphonique, mars 2021)
 
@@ -1409,7 +1377,6 @@ L’étude des profils-types distingués ici révèle par ailleurs que les bén�
 Selon une estimation réalisée par les juridictions financières avec la méthode de régression logistique, à partir de deux années passées dans le dispositif du RSA, les probabilités d’en sortir sont divisées par deux par rapport à ceux qui y restent moins d’un an. Elles sont divisées par quatre à partir de six ans et par plus de six à partir de 10 ans.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -1444,7 +1411,6 @@ Plusieurs indicateurs normalisés ont été définis par Eurostat au début des 
 [^38]: 38 Insee Première, n°1875, octobre 2021.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 - Le taux de pauvreté « en conditions de vie » ou de « privation matérielle »
 
@@ -1477,7 +1443,6 @@ Ce taux a légèrement augmenté entre 2011 et 2015, point le plus haut à 66,2 
 Cette situation résulte directement des montants garantis par l’allocation et des différentes aides auxquelles ses bénéficiaires peuvent prétendre, qui, même cumulés, restent inférieurs au seuil de pauvreté monétaire à 60 %. Le montant du RSA forfaitaire pour une personne seule et sans enfant était en effet de 559,74 € par mois au 1er avril 2019 (492,57 € si une aide au logement était versée par ailleurs), le seuil de pauvreté monétaire étant situé à 1 102 € cette année-là. Elle reflète l’orientation explicite qui a présidé à la création du RSA selon laquelle c’est l’exercice d’une activité rémunérée qui doit durablement sortir les personnes de la pauvreté, et non la seule solidarité nationale, qui joue ici un rôle de filet protecteur mais pas de quasi-salaire (à la différence par exemple de l’AAH, dont le montant, beaucoup plus proche du SMIC que ne l’est le RSA, est réputé compenser la difficulté d’accès à l’emploi des personnes en situation de handicap).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Ces niveaux sont très comparables à ceux observés dans la plupart des pays équivalents à la France, seul le Danemark disposant d’un dispositif plus généreux40.
 
@@ -1521,7 +1486,6 @@ Source : Juridictions financières d’après ERFS 2018
 Le taux de pauvreté à 60 % du revenu médian des bénéficiaires du RSA, s’il est en moyenne de 66 % (contre 14,8 % pour la population générale), varie fortement en fonction du poids de l’allocation dans les revenus : de 39,6 % des allocataires pour lesquels le RSA représentent moins de 10 % des revenus, à près de 100 % pour ceux dont les revenus sont composés à plus de 50 % de l’allocation RSA. Tous les allocataires pour lesquels le RSA constitue plus de la moitié des revenus disposent donc de revenus inférieurs au seuil de pauvreté monétaire.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t204 pages=80 -->
 - **Titre** : Tableau n° 10 : taux et intensité de la pauvreté, en fonction de la part de RSA dans les revenus (2018)
@@ -1603,7 +1567,6 @@ L’insuffisance des ressources et les conditions de logement particulièrement 
 Les femmes bénéficiaires du RSA sont davantage pauvres en condition de vie. En effet, plus de 60 % des bénéficiaires du RSA pauvres sont des femmes, alors qu’elles représentent 56 % des bénéficiaires.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 #### C - L’intensité de la pauvreté des bénéficiaires du RSA est aggravée par la durée du séjour dans le dispositif
 
@@ -1656,7 +1619,6 @@ L’analyse spécifique menée sur certains profils types permet de mettre en é
 Champ : France métropolitaine, individus vivant dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n'est pas étudiante. Source : Juridictions financières d’après ERFS 2018
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 En revanche, les profils pour lesquels la pauvreté est la plus intense ne sont pas les plus fréquemment touchés. Il s’agit plutôt des étrangers, des personnes ayant un niveau de diplôme plus faible ou résidant en zone rurale et des plus de 60 ans.
 
@@ -1718,7 +1680,6 @@ Ces analyses sont confirmées par l’examen du taux de pauvreté à 40 % du rev
 L’intensité de la pauvreté est toujours inférieure pour les bénéficiaires du RSA par rapport à celle des ménages pauvres de la population en générale, de manière très significative, et ce quelle que soit la part de RSA dans les revenus.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 <!-- tableau id=p086-t210 pages=86 -->
 - **Titre** : Tableau n° 16 : taux et intensité de la pauvreté à 50 % et à 40 %, en fonction de la part de RSA dans les revenus (2018)
@@ -1763,7 +1724,6 @@ Ces modélisations reposent toutefois sur des hypothèses de valorisation de dis
 [^42]: 42 L’échelle d’équivalence désigne les majorations appliquées aux différentes prestations sociales selon les configurations familiales. Elle s’exprime en général par un taux (20, 25, 30, 50 ou 100 %) appliqué à l’allocation de base dans le cas d’un conjoint et / ou d’un enfant à charge. Le seuil de pauvreté monétaire fait lui aussi l’objet d’une échelle d’équivalence conventionnelle au terme de laquelle toute personne à charge de plus de 14 ans compte pour 50 % du seuil de base, et chaque enfant de moins de 14 ans pour 30 %.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ## III - La reprise d’activité reste le moyen privilégié pour sortir de la pauvreté
 
@@ -1812,7 +1772,6 @@ Source : France Stratégie, Dispositifs universels de soutien au revenu des mén
 Le retour à l’emploi permet désormais dans plusieurs configurations familiales de franchir le seuil de pauvreté, avec une personne payée au SMIC, même à temps incomplet, au sein du foyer. Cette évolution est très nette pour les personnes seules et les parents isolés avec un ou plusieurs enfants. Les couples avec ou sans enfants se situent quant à eux entre 90 % et 100 % du seuil avec un emploi à mi-temps.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -1843,7 +1802,6 @@ Une première interrogation concerne la suppression des trappes à inactivité :
 La deuxième interrogation est celle de l’efficacité du dispositif dans son ensemble : les bénéficiaires du RSA accèdent-ils à l’activité professionnelle, dans quelles conditions et au bout de combien de temps ? de façon durable ? avec quelles difficultés ?
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ## I - Les incitations monétaires à l’emploi sont désormais assurées dans la plupart des situations
 
@@ -1880,7 +1838,6 @@ En Espagne, le cumul est possible avec le « revenu minimum vital » (462 € po
 [^45]: 45 Cnaf (Collombet et al.), Les Minima sociaux au sein de l’Union européenne, 2020.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Les effets de cette « activation » du minimum social sur les comportements des ménages ont donné lieu à plusieurs études, menées sous l’égide du comité national d’évaluation créé en même temps que le RSA. Limitées dans leur champ compte tenu de la difficulté de l’exercice46, elles ont exploité la rupture créée par la mise en place du dispositif pour mettre en lumière ses effets, de manière prudente mais globalement positive :
 
@@ -1915,7 +1872,6 @@ Le rôle clé du RSA dans cette évolution est confirmé par Bargain, Carcillo, 
 [^50]: 50 Cusset Pierre-Yves, Maigne Gautier, Vermersch Gaston, Protection contre la pauvreté et gains monétaires au travail depuis vingt ans. France Stratégie, la note d’analyse n°83, décembre 2019. 51 Bargain Olivier, Carcillo Stéphane, Lehmann Étienne et L’Horty Yannick, Mieux lutter contre la pauvreté par des aides monétaires, Les notes du conseil d’analyse économique, n° 41, avril 2017.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Concernant l’augmentation des durées de travail pour les personnes en emploi, Sicsic (2018)52 montre lui aussi que les taux de prélèvement ont fortement baissé pour les bas salaires entre 1998 et 2014. Selon l’auteur, cette diminution « s’explique surtout par la mise en place de mécanismes d’incitation à l’emploi, et en particulier de la PPE en 2001 et du RSA activité en 2009 ».
 
@@ -1952,7 +1908,6 @@ Pour qu’une reprise d’emploi apporte un gain monétaire à celui qui l’occ
 [^53]: 53 Anne Denis et L’Horty Yannick. Transferts sociaux locaux et retour à l’emploi. In: Économie et Statistique, n° 357-358, 2002. pp. 49-71.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : revenu net en fonction du revenu brut pour un couple avec deux enfants (2001)
 
@@ -1985,7 +1940,6 @@ Ces évolutions touchent individuellement chacune des villes étudiées, mais un
 [^55]: 55 Anne Denis et L’Horty Yannick. Droits connexes et aides sociales locales : un nouvel état des lieux. Rapport final, mai 2021. 55 p.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : revenu disponible par type de ménage à Paris (2020)
 
@@ -2024,7 +1978,6 @@ L’importance de la lisibilité sur les comportements est également soulignée
 [^56]: 56 Avec les hypothèses de l’étude, plusieurs de ces trappes se superposent avec le point de sortie du RSA. La trappe la plus importante concerne le cas d’un parent isolé avec un enfant de moins de 3 ans : la trappe se situe entre 780 et 1 480 € de salaire mensuel (plafond du RSA : 967 € mensuels), et nécessite pour être franchie l’équivalent d’un surcroît de 20 heures de travail hebdomadaire au SMIC. Sont également concernés les couples sans enfant (équivalent à 10 h de travail), avec un enfant (8 h) et avec deux enfants (18 h). 57 Gomel Bernard, Méda Dominique, Le RSA, innovation ou réforme technocratique ? La Découverte, Revue Française de Socio-Économie, 2014/1, n° 13, pages 129 à 149.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Ces constats conduisent à recommander d’intensifier avec une priorité particulière les mesures et dispositifs destinés à informer par avance les bénéficiaires, avec la plus grande précision possible, des conséquences financières – presque toujours positives – de l’accès à l’emploi, même pour de faibles quotités de temps de travail. Les investigations menées dans les territoires dans le cadre de la présente évaluation montrent que les conseillers en charge de l’accompagnement des personnes sont rarement en capacité de les renseigner sur ce plan et que les simulateurs mis à disposition épousent rarement avec assez de précision la situation concrète des personnes pour garantir la prévisibilité des conséquences de l’activité.
 
@@ -2059,7 +2012,6 @@ Les emplois occupés par les bénéficiaires du RSA sont par ailleurs relativeme
 [^59]: 59 Il s’agit d’une approximation car, en toute rigueur, il peut exister un décalage entre le trimestre de droits et le trimestre de référence.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Au total, l’emploi reste une situation minoritaire parmi les bénéficiaires du RSA, qui dépassent rapidement les plafonds d’éligibilité à l’allocation quand ils y accèdent. Les situations de cumul entre RSA et emploi sont donc difficiles à interpréter et relèvent presque toujours de situations précaires. Elles peuvent être vues de façon positive comme un indicateur de proximité entre certains bénéficiaires du RSA et l’emploi. Mais elles peuvent aussi être le symptôme plus négatif de situations précaires qui perdurent (emploi de courte durée, faibles rémunérations) et justifient le maintien de la qualité d’allocataire.
 
@@ -2102,7 +2054,6 @@ Phénomène moins significatif, la sortie du RSA sans emploi est concomitante d�
 [^60]: 60 Cour des comptes. L’allocation aux adultes handicapés. Rapport public thématique, novembre 2019.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ##### 4 - Des sorties en emploi qui restent peu fréquentes
 
@@ -2151,7 +2102,6 @@ Le fait d’être bénéficiaire du RSA n’est en revanche pas significativemen
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 #### B - Les bénéficiaires du RSA accèdent à des emplois plus courts et plus précaires
 
@@ -2188,7 +2138,6 @@ Au total, ces phénomènes permettent d’apporter un nouvel éclairage sur le p
 L’instabilité des emplois auxquels les bénéficiaires du RSA peuvent accéder en sortant du dispositif est-elle plus ou moins importante que celle rencontrée par les autres actifs accédant à l’emploi ? Les données détaillées ci-dessus ne sont pas disponibles sur une population témoin, ni sur la population générale. En revanche, il est possible d’apporter un élément de réponse à partir de l’étude des types de contrats.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Quand ils reprennent une activité professionnelle, les anciens bénéficiaires du RSA occupent en majorité des emplois temporaires. 59 % des anciens bénéficiaires du RSA ont ainsi été en CDD au moins une fois pendant les cinq années de suivi, 40 % en emploi temporaire, occasionnel ou à l’acte et 23 % en contrat aidé. Les CDI ont concerné, au total, moins de 30 % des types de contrats recensés.
 
@@ -2229,7 +2178,6 @@ Alors que l’accès à l’emploi était l’un des enjeux majeurs de la transf
 - Dans les axes d’optimisation souhaités : l’amélioration de l’accès à l’emploi n’est citée que par 15 % des bénéficiaires et anciens bénéficiaires, derrière l’amélioration du suivi et de l’accompagnement (35 %) et celle de l’aide financière (17 %).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -2276,7 +2224,6 @@ D’un point de vue évaluatif, ce dernier objectif soulève donc une double que
 Les développements du présent chapitre sont largement consacrés à la première question, dans la mesure où les données disponibles, bien que lacunaires, montrent que l’accompagnement dispensé est globalement faible : faiblesse vis-à-vis du respect des normes légales (obligation et délai de désignation d’un organisme d’accompagnement, obligation et délai de signature du contrat d’insertion), faiblesse également du point de vue de l’intensité et de la portée des prestations proposées, sauf dans certains types de parcours qui ne concernent qu’un nombre limité de bénéficiaires.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 L’appréciation de l’efficacité de l’accompagnement est donc abordée avec cette limite, à laquelle s’ajoute celle de la disponibilité des données. L’efficacité finale, c’est-à-dire les effets de l’accompagnement sur l’insertion des personnes, ne pourra être évoquée qu’avec prudence. En revanche, le critère de la cohérence de l’accompagnement par rapport aux besoins des personnes, qui constitue une condition nécessaire à l’efficacité, pourra apporter un éclairage supplémentaire.
 
@@ -2305,7 +2252,6 @@ Dans l’Allier par exemple, sont d’abord traitées trois catégories particul
 Dans tous les départements ayant adopté ce mode d’organisation, les délais d’orientation sont importants. Ils atteignent près de quatre mois dans l’Aude, le Bas-Rhin, la Martinique et à La Réunion. La réalisation des entretiens implique en effet la convocation de la personne, et ce délai est souvent allongé par un fort taux d’absentéisme, comme il a été constaté dans le Bas-Rhin (avec un taux d’absentéisme estimé à 47 %) ou à La Réunion (35 %). Afin d’améliorer l’efficacité du processus, certains départements ont fait le choix de le confier à des structures spécialisées, comme dans l’Aude ou dans le Pas-de-Calais, où l’absentéisme a chuté de 50 % à 23 % selon le Département.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Deux départements sur les neuf de l’échantillon ont fait le choix d’un système appuyé sur une procédure par algorithme, afin de mieux maîtriser les délais.
 
@@ -2350,7 +2296,6 @@ Les départements qui mettent en œuvre une procédure automatisée d’orientat
 Au-delà des facteurs déjà évoqués, au premier rang desquels l’importance des flux de nouveaux allocataires dans certains départements, plusieurs autres difficultés contribuent à expliquer les résultats observés.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 La première est le rythme, en général mensuel, de transmission des flux d’informations en provenance de la CAF et de la MSA. Une transmission plus régulière des données permettrait d’assurer une prise en charge plus rapide puisqu’aujourd’hui, il peut s’écouler jusqu’à 31 jours entre l’ouverture de droit et sa notification au Département pour enclencher le processus d’orientation.
 
@@ -2391,7 +2336,6 @@ Source : Juridictions financières
 L’importance respective de l’accompagnement professionnel et de l’accompagnement social varie ainsi dans des proportions considérables d’un département à l’autre. Au niveau national, selon la Drees, la proportion de bénéficiaires du RSA orientés vers Pôle emploi, de 41 % en moyenne, varie de 0 % en Corrèze, 4 % dans la Marne et dans le Var, à 65 % dans l’Allier et 71 % à La Réunion.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ##### 2 - La question de l’adéquation avec les besoins des personnes
 
@@ -2424,7 +2368,6 @@ Or dans les faits, malgré les incohérences relevées dans les orientations ini
 La faiblesse des réorientations se vérifie au niveau territorial. En Seine-Saint-Denis par exemple, entre 2014 et 2019, Pôle emploi a soumis au département une moyenne de 320 demandes de réorientation par an concernant les bénéficiaires du RSA dont il assurait l’accompagnement, ce qui ne représente que 2,3 % du flux annuel de bénéficiaires orientés vers lui. Pour la ville de Strasbourg, les bénéficiaires suivis par Pôle emploi représentent 40 % des bénéficiaires RSA de la ville mais seulement 2,5 % des réorientations.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Le faible nombre de réorientations constitue donc un dysfonctionnement qui cloisonne l’accompagnement et qui conduit au maintien de personnes dans des parcours d’accompagnement inadaptés.
 
@@ -2465,7 +2408,6 @@ L’analyse du contenu même des contrats met en évidence un défaut de substan
 [^65]: 65 Données établies sur les cinq départements de l’échantillon pour lesquels les informations sont disponibles.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 <!-- tableau id=p126-t210 pages=126 -->
 - **Titre** : Tableau n° 24 : caractéristiques d’un échantillon de contrats dans neuf départements
@@ -2510,7 +2452,6 @@ Il n’existe pas de statistique nationale sur le non-respect des droits et devo
 Le système de sanction étant par ailleurs – et logiquement – très graduel, les droits et devoirs voient leur portée considérablement amoindrie par la faiblesse des contrats.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Aussi n’est-il pas surprenant que, d’après l’enquête par sondage diligentée dans le cadre de la présente évaluation, 12 % des bénéficiaires et 32 % des anciens bénéficiaires ayant signé un contrat le jugent inadapté à leurs besoins, tandis que 19 % des bénéficiaires et 41 % des anciens bénéficiaires estiment qu’il ne constitue pas véritablement un engagement.
 
@@ -2549,7 +2490,6 @@ Les seuls chiffres globaux disponibles sont ceux issus du sondage mené auprès 
 Les rares études réalisées par les départements mettent également en lumière ce faible nombre d’entretiens. Dans le Pas-de-Calais, celui-ci est estimé entre deux et cinq par an en moyenne. À la Réunion, il est de 1,7 pour les bénéficiaires du RSA suivis par les conseillers en insertion, et d’un seul pour ceux accompagnés par des travailleurs sociaux du Département. Dans le Bas-Rhin, la ville de Strasbourg estime que 40 % des bénéficiaires du RSA qu’elle suit sont reçus lors de 3,6 entretiens par an en moyenne.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 En Gironde, le Département a effectué l’analyse d’un échantillon de dossiers de bénéficiaires du RSA suivis par ses services en 2019, qui a montré qu’en moyenne, deux entretiens sont programmés dans l’année pour chaque bénéficiaire, avec un absentéisme aux rendez-vous de 30% en moyenne, conduisant à un nombre d’entretiens effectivement réalisé de 1,4. 44 % des bénéficiaires du RSA ont un rendez-vous par an, 35 % ont deux rendez-vous par an et 10,5 % aucun rendez-vous.
 
@@ -2582,7 +2522,6 @@ Malgré ce décalage, les décisions de réorientation ne représentent chaque a
 Cette situation a pour conséquence une forme de rigidité des parcours. Selon le sondage réalisé pour la présente évaluation, seulement 12 % des bénéficiaires indiquent avoir changé de type de parcours d’accompagnement depuis leur entrée dans le dispositif, proportion qui reste stable avec l’ancienneté (15 % après deux ans et 18 % après 10 ans).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Certains effets pervers de l’organisation des acteurs peuvent contribuer à expliquer le manque de réorientations observées localement. En Seine-Saint-Denis, un certain nombre de conseillers d’insertion ont signalé leur dilemme face aux profils de bénéficiaires les plus proches de l’emploi et leur hésitation à les réorienter vers Pôle Emploi. En effet, une réorientation systématique conduirait mécaniquement à augmenter la proportion d’allocataires au profil plus difficile à ramener vers l’emploi. La prise en charge de ces publics est plus difficile, et demande à la fois plus d’énergie, un suivi plus attentif et davantage de temps. Or le financement des délégataires du Département intègre une dimension de performance, puisqu’une partie de l’enveloppe allouée dépend des résultats en matière de retour à l’emploi. La tentation existe donc de limiter les propositions de réorientation pour ce type de public et à l’inverse, de proposer plus systématiquement des réorientations vers le service social départemental pour les publics souffrant de freins périphériques à l’emploi. Ce problème souligne la difficulté de faire cohabiter trois parcours d’accompagnement, la frontière entre accompagnement professionnel et accompagnement socio-professionnel n’étant pas toujours évidente.
 
@@ -2609,7 +2548,6 @@ La mise en œuvre de parcours d’accompagnement sécurisés, la nécessaire ré
 Le CASF prévoit que l’accompagnement professionnel des bénéficiaires du RSA est réalisé par Pôle emploi et les autres organismes du service public de l’emploi. Fin 2019, Pôle emploi est ainsi le premier organisme d’accompagnement des bénéficiaires du RSA au niveau national, dont il accueille 41 % des effectifs.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Au sein de Pôle emploi, les bénéficiaires du RSA sont considérés comme tous les autres demandeurs d’emploi. L’accompagnement qui leur est proposé n’est pas propre à leur statut, mais personnalisé en fonction de leurs besoins individuels : distance à l’emploi, degré d’autonomie, projet professionnel, etc.
 
@@ -2646,7 +2584,6 @@ Afin de mieux différencier l’accompagnement en fonction des situations indivi
 [^67]: 67 Ces difficultés sont appelées « freins périphériques à l’emploi ». Pôle emploi en distingue sept familles principales : se loger, se soigner, se déplacer, difficultés financières, contraintes familiales, insertion communication, difficultés administratives.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 <!-- tableau id=p136-t210 pages=136 -->
 - **Titre** : Tableau n° 25 : nombre moyen de demandeurs d’emploi suivis par conseiller de Pôle emploi (2019)
@@ -2698,7 +2635,6 @@ La désignation du référent unique, conseiller de Pôle emploi qui est chargé
 Le premier entretien avec le conseiller référent intervient en revanche dans des délais plus importants. En moyenne, ce premier rendez-vous a lieu 65 jours après l’entretien de diagnostic (chiffre observé en février 2020, proche de la moyenne des demandeurs d’emploi qui est de 62 jours). En ajoutant les délais vus précédemment, nécessaires à la tenue de l’entretien de diagnostic, ce sont donc 86 jours, soit près de trois mois, qui s’écoulent entre l’inscription chez Pôle emploi et le premier rendez-vous avec le référent. Au sein de l’échantillon de départements étudiés, ce délai total est minimal dans le Bas-Rhin avec 75 jours, tandis qu’il atteint 97 jours à La Réunion et même 132 jours, soit près de quatre mois et demi, à la Martinique.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 Si l’on ajoute à ces délais internes à Pôle emploi les 95 jours qui avaient été auparavant nécessaires, selon la Drees, à l’orientation des bénéficiaires vers l’opérateur, six mois en moyenne s’écoulent entre l’ouverture des droits au RSA et le premier entretien avec le conseiller référent.
 
@@ -2742,7 +2678,6 @@ Dans ce panorama d’ensemble, seul le « global » est nettement à part et té
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 Enfin, troisième élément important : au plan territorial, le nombre d’actions dont bénéficient les bénéficiaires du RSA est nettement plus faible dans les départements qui sont pourtant les plus pauvres de l’échantillon étudié – et qui sont donc a priori ceux dont la population a les besoins les plus importants. Dans l’Aude, en Seine-Saint-Denis ou en Martinique, les actions dispensées aux bénéficiaires du RSA sont de 30 % à 50 % moins nombreuses qu’en moyenne nationale. Cet écart défavorable atteint 50 % à 70 % à La Réunion (sauf pour les mises en contact), département le plus pauvre de l’échantillon et l’un des plus pauvres de France.
 
@@ -2777,7 +2712,6 @@ Ces « stocks » sont au demeurant renforcés par les défauts du système d’o
 [^69]: 69 Le phénomène de « sélection inverse » constaté pour l’ancienneté au chômage s’observe aussi en ce qui concerne les niveaux de formation, pour l’accès à l’accompagnement « global ». À l’échelle nationale, parmi les bénéficiaires du RSA en « renforcé », 17 % ont un niveau de formation inférieur ou égal à la classe de 4e (niveau VI) ; en « global », ils ne sont plus que 13 %. À l’inverse, les niveaux V (CAP, BEP, classes de 2nde et 1ère) sont plus nombreux en « global » (45 %) qu’en « renforcé » (40 %).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 ##### 2 - Ancienneté au chômage et contenu de l’accompagnement
 
@@ -2815,7 +2749,6 @@ Interrogé à deux reprises par écrit, dans le cadre de la présente évaluatio
 Les indicateurs présentés plus haut concernant les actions d’accompagnement montrent à cet égard un niveau d’actions réalisées très faible : en moyenne 0,5 action par an et par bénéficiaire du RSA. Soit ce chiffre reflète une bonne exécution des PPAE mais alors il implique que ceux-ci sont pratiquement vides ; soit les actions prévues au PPAE, plus nombreuses, sont rarement exécutées mais sans réelle conséquence : ces deux explications sont également préoccupantes.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ###### Les effets de la conditionnalité du crédit universel britannique
 
@@ -2871,7 +2804,6 @@ Deuxième constat : la situation des bénéficiaires du RSA est en moyenne moins
 [^72]: 72 En 2020, on observe une dégradation des résultats dans le contexte particulier de la crise économique engendrée par la situation sanitaire. Cette dégradation affecte davantage les bénéficiaires du RSA : les taux d’accès à l’emploi baissent de 1,3 point entre 2019 et 2020 pour les bénéficiaires du RSA, contre 0,8 point pour les autres demandeurs d’emploi.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Enfin, troisième constat : il existe, pour les bénéficiaires du RSA, un phénomène d’inversion des résultats entre types d’accompagnement qui n’est pas observé pour les autres demandeurs d’emploi. L’accès à l’emploi est meilleur en « global », qu’en « renforcé », lui-même meilleur qu’en « guidé », même si ces écarts restent très faibles (et s’annulent en 2020).
 
@@ -2916,7 +2848,6 @@ L’évaluation réalisée par les juridictions financières s’est heurtée à
 L’éclatement de l’information est la première difficulté. Compte tenu de la multitude d’intervenants, les informations relatives aux bénéficiaires du RSA et à leurs parcours sont dispersées entre des systèmes d’information qui communiquent encore trop peu : systèmes d’information des CAF et des MSA, de Pôle emploi, des organismes d’accompagnement, des départements. Ces derniers sont eux-mêmes en difficulté pour accéder à l’ensemble des données de suivi des bénéficiaires du RSA dont ils ont pourtant la responsabilité.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 Des lacunes importantes et des problèmes de fiabilité sont également à déplorer. Dans les neuf départements étudiés, les juridictions financières ont constaté que des informations de base relatives à l’accompagnement étaient souvent absentes : occurrence des rendez-vous de suivi et assiduité, actions prescrites et réalisées, niveau de qualification des personnes, etc.
 
@@ -2959,7 +2890,6 @@ Doit-on déduire de la persistance de ces manques, plus de dix ans après la mis
 Ce n’est pas la conclusion à laquelle arrivent les juridictions financières. En 2008, le législateur a fait le choix d’un modèle dont la mise en œuvre demeure incomplète, alors que les rares cas où la logique du RSA a été réellement appliquée (avec l’accompagnement global par exemple) suggèrent qu’il peut être efficace. Trois priorités se dégagent plus particulièrement.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Conforter les départements dans leurs responsabilités et réformer
 
@@ -2996,7 +2926,6 @@ Les parcours doivent être mieux adaptés à l’évolution des besoins des pers
 Des mesures complémentaires doivent également être prises afin que ces évolutions soient non seulement possibles, mais aussi convenablement pilotées : échanges des données entre systèmes d’information, mise en place d’un suivi statistique des parcours individuels, coordination des partenaires sous l’égide du Département chef de file de l’action sociale, et mise en place d’un financement durable du RSA.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 Dans un contexte de chômage persistant et alors que les difficultés économiques consécutives à la crise de la covid 19 confrontent un grand nombre de personnes au risque de la précarité, il est impératif que le RSA remplisse pleinement ses objectifs et qu’il soit plus efficace dans la lutte contre la pauvreté, l’accès à l’emploi et l’insertion sociale.
 
@@ -3009,7 +2938,6 @@ Si en particulier les acteurs échouent à diminuer le non-recours et à donner 
 AAH ............. Allocation aux adultes handicapés ASPA ........... Allocation de solidarité aux personnes âgées ASS .............. Allocation de solidarité spécifique BRSA ........... Bénéficiaire(s) du revenu de solidarité active CAF .............. Caisse d’allocations familiales CAS .............. Centre d’analyses stratégiques CASF ............ Code de l’action sociale et des familles CCAS ........... Centre communal d’action sociale CCMSA ........ Caisse centrale de la mutualité sociale agricole CER .............. Contrat d’engagement réciproque CGCT ........... Code général des collectivités territoriales CMSA .......... Caisse de mutualité sociale agricole CNAF ........... Caisse nationale des allocations familiales COG ............. Convention d’objectifs et de gestion CPOG ........... Contrat pluriannuel d’objectif et de gestion CREDOC ..... Centre de recherche pour l’étude et l’observation des conditions de vie DARES ........ Direction de l'animation de la recherche, des études et des statistiques DGCL ........... Direction générale des collectivités locales DGCS ........... Direction générale de la cohésion sociale DGEFP ......... Délégation générale à l’emploi et à la formation professionnelle DGF .............. Dotation globale de fonctionnement DIPLP .......... Délégation interministérielle à la prévention et à la lutte contre la pauvreté des enfants et des jeunes DMTO .......... Droits de mutation à titre onéreux DPAE ........... Déclaration préalable à l’embauche DREES ......... Direction de la recherche, des études, de l’évaluation et des statistiques DSP .............. Données socio-professionnelles DTR .............. Déclaration trimestrielle de ressources EP ................. Équipe pluridisciplinaire
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 ENIACRAMS .. Échantillon national interrégimes d’allocataires de compléments de revenus d’activité et de minima sociaux ETP .............. Équivalent temps plein annuel FEDER  ........ Fonds européen de développement régional FMDI  ........... Fonds de mobilisation départementale pour l'insertion FSD .............. Fonds de solidarité départementale FSE ............... Fonds social européen FSL ............... Fonds de solidarité logement HCIEEE ....... Haut-commissariat à l'inclusion dans l'emploi et à l'engagement des entreprises IAE  .............. Insertion professionnelle par l’activité INSEE .......... Institut national de la statistique et des études économiques OARSA ........ Orientation et accompagnement des bénéficiaires du RSA PEC .............. Parcours emploi compétences PDI ............... Programme départemental d’insertion PPAE ............ Projet personnalisé d’accès à l’emploi QPV .............. Quartiers prioritaires de la politique de la ville RMI .............. Revenu minimum d’insertion RSA .............. Revenu de solidarité active RUA  ............ Revenu universel d’activité SPIE ............. Service public de l’insertion et de l’emploi TICPE .......... Taxe intérieure de consommation sur les produits énergétiques TIPP ............. Taxe intérieure sur les produits pétroliers
 
@@ -3027,7 +2955,6 @@ ENIACRAMS .. Échantillon national interrégimes d’allocataires de complément
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 <!-- tableau id=p158-t200 pages=158 -->
 - **Titre** : Annexe n° 1 : récapitulatif des acteurs du RSA
@@ -3069,7 +2996,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 <!-- p. 159 -->
 
@@ -3101,7 +3027,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 <!-- tableau id=p162-t208 pages=162 -->
 - **Titre** : Annexe n° 3 : le parcours du bénéficiaire
@@ -3181,7 +3106,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ### Annexe n° 5 : composition du comité d’accompagnement
 
@@ -3247,7 +3171,6 @@ Eiffel et directeur de TEPP-CNRS ;
 <!-- /sommaire -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 <!-- tableau id=p168-t204 pages=168 -->
 - **Titre** : Destinataires n’ayant pas d’observation
@@ -3296,7 +3219,6 @@ La Cour relève la nécessité d’améliorer le taux de couverture de la presta
 La Cour souligne les difficultés rencontrées par les usagers pour s’assurer de leurs droits et se projeter dans une reprise d’emploi. Au-delà des simulateurs proposés par les CAF ou caisses de MSA, et du portail national des droits sociaux (PNDS), de nouveaux outils sont en cours de déploiement, comme le simulateur « la boussole », développé dans le cadre du plan « #1jeune1solution », ou encore le simulateur ESTIME, développé par Pôle Emploi, qui permet de projeter sur six mois l’évolution des ressources en cas de reprise d’activité et qui sera bientôt disponible pour les allocataires du RSA. En outre, en complément de ces chantiers menés avec les caisses de sécurité sociale, des travaux visant à identifier les freins de certains publics pour améliorer le taux de couverture du RSA viennent d’être lancés. En premier lieu, dans le cadre de la feuille de route de prévention du mal-être et d’accompagnement des agriculteurs en difficultés du ministère de l’agriculture et de l’alimentation, un groupe de travail permettra d’identifier les freins rencontrés par les agriculteurs dans le recours aux minima sociaux. En second lieu, une étude quantitative et qualitative sur le non-recours des travailleurs indépendants au RSA et à la prime d’activité débutera en fin d’année 2021.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 La Cour recommande d’accélérer l’automatisation de la déclaration trimestrielle, et d’engager une expérimentation d’automatisation de l’information d’éligibilité probable à l’allocation. À cet égard, le Gouvernement a entrepris une réforme d’ampleur sur la modernisation de la délivrance de la prime d’activité et du RSA. Cette réforme vise précisément à simplifier, accélérer et sécuriser le versement de l’allocation par l’automatisation de la collecte des données relatives aux ressources des allocataires, en s’appuyant sur le dispositif de ressources mensuelles (DRM). Ce projet doit permettre, à moyen terme, d’acquérir automatiquement des données récentes, contemporaines lorsque cela est possible, sur la situation des allocataires, afin de calculer plus précisément et plus justement les montants des prestations à verser, tout en limitant le montant des indus résultant d’erreurs déclaratives. J’attire néanmoins votre attention sur le fait que, au vu du fonctionnement actuel du RSA, et notamment en raison de la complexité de sa base ressources et de sa familialisation, l’automatisation de la proposition d’ouverture des droits n’est pas envisageable à court terme. Sa mise en œuvre nécessitera des travaux d’expertise technique importants et ne pourra être envisagée qu’après la mise en œuvre de l’automatisation de la collecte des ressources via le DRM.
 
@@ -3319,7 +3241,6 @@ La Cour souligne le défaut de partage d’informations entre les acteurs et l�
 La Cour souligne par ailleurs l’importance des difficultés rencontrées par les allocataires du RSA pour accéder effectivement à l’emploi et relève que plusieurs configurations défavorables au retour à l’emploi demeurent. Face à constat, que je partage, une réflexion doit être engagée pour supprimer ces dernières. Pour faciliter l’accès à l’emploi, des expérimentations de dispositifs d’insertion pour les personnes les plus éloignées de l’emploi se développent. Parmi celles-ci, les programmes Convergence ou HOPE (Hébergement Orientation Parcours vers l’Emploi), les dispositifs TAPAJ (travail alternatif payé à la journée), SEVE Emploi ou encore Reliance pour les familles monoparentales sont pensés comme des « sas » permettant de remobiliser les personnes les plus éloignées de l’emploi afin de les aiguiller progressivement vers des modalités d’accompagnement plus classiques telles que l’insertion par l’activité économique.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 La Cour relève spécifiquement l’engagement de Pôle emploi au service des bénéficiaires du RSA. De fait, la structuration de l’offre de services de l’opérateur permet une contractualisation et un démarrage plus rapide de l’accompagnement. Elle reconnaît également l’impact positif de l’accompagnement global sur les trajectoires de retours à l’emploi, impact positif qui motive les efforts de l’État pour soutenir Pôle emploi et les conseils départementaux dans la montée en charge de ce dispositif dans les prochaines années et permettre la mobilisation des fonds REACT UE à cette fin.
 
@@ -3348,7 +3269,6 @@ Cette attention est actuellement redoublée alors que cette population pourrait 
 Par ailleurs, le plan d’action prévoit que pour les demandeurs d’emploi de très longue durée (inscrits à Pôle emploi depuis plus de 24 mois), Pôle emploi propose un « parcours de remobilisation » plus intensif organisé sur la base d’un diagnostic individuel pour définir, selon les besoins de la personne, un programme d’actions individualisé, accompagné et planifié qui combine des ateliers collectifs et un accompagnement personnalisé. Une mise en situation en entreprise pourra être proposée. Un accompagnement spécifique aux problèmes de santé sera également proposé lorsqu’ils entravent la reprise d’activité. Un accompagnement psychosocial (par des professionnels de santé) et professionnel (par un conseiller en insertion) pourra être enclenché pendant six mois avec un suivi approfondi, via le financement sur les fonds européens du programme REACT d’une nouvelle prestation dédiée aux demandeurs d’emploi de très longue durée confrontés à des difficultés de santé.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 Cette mobilisation va dans le sens de la recommandation de la Cour des comptes en faveur d’une inscription systématique dans un parcours de formation ou d’emploi au plus tard deux ans après l’entrée dans le dispositif, en mobilisant au besoin toutes les formes d’emplois aidés, tout en tenant compte de la situation individuelle de chaque bénéficiaire du RSA.
 
@@ -3379,7 +3299,6 @@ Plus précisément, la Cour recommande de réformer le système de financement d
 Cette proposition de réforme se place en contradiction avec les règles du droit à la compensation (i), et ne tient pas suffisamment compte du soutien financier dynamique qu’apporte l’État aux départements depuis leur prise de compétence, (ii) ainsi que des perspectives d’évolution de la gestion de cette compétence qu’offre l’expérimentation de la recentralisation du RSA (iii).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 i) La compensation des transferts de compétence obéit à des règles juridiques précises que l’État a toujours respectées et qui ont désormais valeur constitutionnelle
 
@@ -3416,7 +3335,6 @@ L’État transfère chaque année aux départements 5,961 Mds d’euros de TICP
 Cette fraction est complétée depuis 2006 par le versement aux départements du fonds de mobilisation départementale pour l’insertion (FMDI) (466 M€ en 2021). Ce prélèvement sur les recettes de l’État vient soutenir les départements dans le financement du RSA. Une part de 40 % du fonds est attribuée au titre de la compensation du RSA en fonction des restes charge des départements. La deuxième et troisième part du fonds, de 30 % chacune, sont attribuées respectivement à la péréquation et à l’insertion.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 Par ailleurs, la réforme des revalorisations exceptionnelles du RSA entreprise dans le cadre du Pacte de confiance et de responsabilité a été entièrement compensée par la mise en place de compensations dynamiques : le dispositif de compensation péréquée (DCP), qui a significativement progressé depuis 2014 à raison de 190 millions d’euros pour atteindre un montant de 1,03 Md€ en 2021, la possibilité accordée aux conseils départementaux de relever le taux plafonds des droits de mutation à titre onéreux de 3,8% à 4,5% et la création du fonds de solidarité en faveur des départements (FSD), devenu depuis 2020 la 3ème enveloppe du fonds national de péréquation des DMTO.  La croissance du produit des DMTO, constatée depuis plusieurs années, et qui devrait atteindre un niveau record en 2021, traduit la dynamique de ces ressources de compensation. L’article 196 de la loi de finances pour 2020 a par ailleurs confirmé le caractère compensatoire de ces ressources.
 
@@ -3457,7 +3375,6 @@ Je relève avec satisfaction que la Cour :
 Dans la continuité de mon courrier du 13 septembre 2021, je souhaite cependant vous faire part d’un certain nombre de réserves qui jusqu’à présent n’ont pas été prises en compte par la Cour, concernant les points exposés ci-après :
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 Les réserves formulées par la Cour à l’encontre de l’offre de services de Pôle emploi à l’attention des BRSA méritent d’être nuancées
 
@@ -3494,7 +3411,6 @@ BRSA dans la DEFM était de 37%, 38% et 37%, alors que leur part était respecti
 Contrairement à l’affirmation de la Cour, la répartition des conseillers Pôle emploi tient compte de la typologie des publics et de leurs difficultés. Les moyens mobilisés par Pôle emploi est déterminé selon un modèle d’affectation des ressources qui tient compte du nombre de demandeurs d’emploi en fin de mois (DEFM) sur chaque territoire et intègre une bonification pour les zones situées dans les quartiers prioritaires de la ville. Pour l’ensemble de ces raisons, je réfute l’affirmation selon laquelle les BRSA bénéficieraient de moins d’actions d’accompagnement que la moyenne des demandeurs d’emploi et qu’il existerait « une sélection inverse », selon laquelle l’accompagnement intensif profiterait à des personnes « employables ».
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 \3. S’agissant du suivi des droits et de devoirs dans le cadre du Projet Personnalisé d’Accès à l’Emploi (PPAE)
 
@@ -3521,7 +3437,6 @@ Le parcours des demandeurs d’emploi, les conseillers conduisent également ré
 La Cour recommande par ailleurs de « tirer parti d’une plus grande différenciation des modalités d’accompagnement pour intensifier le contenu du contrat et des actions prescrites en direction des personnes les plus en difficulté », (recommandation 6).  Outre le fait qu’une différenciation existe déjà, la mise en œuvre de cette orientation se ferait, à effectifs constants, au détriment d’autres demandeurs d’emploi, alors que rien ne démontre que les autres demandeurs d’emploi qui sont dans ces modalités d’accompagnement auraient moins besoin de cet accompagnement. Certes, l’ancienneté et l’éloignement sont en moyenne plus forts chez les BRSA, mais un certain nombre d’entre eux sont plutôt proches de l’emploi, ce qui ne justifie pas de les accompagner aussi intensément. Accompagner de manière intensive (« renforcé », « global ») tous les BRSA actuellement placés dans les modalités « suivi » ou « guidé », sans dégrader l’intensité d’accompagnement des autres demandeurs d’emploi, nécessiterait le recrutement de l’ordre de 3 600 conseillers supplémentaires. La conséquence des constats de la Cour est la même s’agissant des prestations aux demandeurs d’emploi : il est difficilement envisageable d’en mobiliser davantage sans impact budgétaire important. Je regrette que la Cour ne tire pas cette conclusion logique de constats sur le trop grand nombre de demandeurs d’emploi par portefeuille ou sur la nécessité de prescrire davantage de prestations aux demandeurs d’emploi.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Concernant le rappel de la Cour sur la nécessité de « réexaminer le diagnostic et l’orientation des personnes entre organismes d’accompagnement à chaque échéance de contrat (CER et PPAE), afin de mieux répondre aux besoins » (recommandation 7), je ne peux que la partager. En effet, concernant le processus d’orientation des BRSA vers Pôle emploi (auquel nous ne sommes pas toujours associés), source de difficultés et dysfonctionnements dans certains territoires, la mise en place progressive du Service Public de l’Insertion et de l’Emploi (SPIE) permet de créer les conditions d’un partenariat rapproché avec les Conseils départementaux, et plus globalement avec l’ensemble des acteurs de l’insertion et d’y répondre. De nombreuses initiatives locales sont développées dans ce cadre pour proposer des critères d’orientation et des modalités de diagnostic et un pilotage des parcours d’insertion plus partagé (la refonte de l’algorithme d’orientation des BRSA avec le Conseil Départemental de Seine-Saint-Denis ; le renforcement des échanges d’informations avec la Collectivité Européenne d’Alsace ; les travaux en cours avec la Collectivité Territoriale de la Martinique sur les circuits d’orientation et de réorientation dans l’objectif d’optimisation des délais et réflexion sur le modèle d’orientation à la Réunion dans le cadre de l’expérimentation sur le SPIE ; la mise en place de l’orientation par un algorithme confiée à la CAF à la Réunion).
 
@@ -3560,7 +3475,6 @@ Sur ce point, je veux souligner que la Région a largement ouvert ses dispositif
 Enfin, je souhaite porter à la connaissance de la Cour le « Revenu jeunes actifs » qui a été lancé par la Région début 2021. Ce dispositif permet aux jeunes de moins de 18 à 25 ans de bénéficier d'une formation qualifiante dans l'un des secteurs impactés par les tensions de recrutements et d'un revenu de 670 euros mensuels pendant la durée de leur formation. À mes yeux, ce dispositif constitue l'une des meilleures façons de sortir nos jeunes les plus précaires de la pauvreté et de les insérer durablement sur le marché du travail et, a fortiori, dans la société.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PRÉSIDENT DU CONSEIL DÉPARTEMENTAL DE L’ALLIER
 
@@ -3605,7 +3519,6 @@ Dans les éléments de contexte mis en avant dans le rapport, la Cour énonce le
 - La question financière largement abordée dans le rapport, a en effet influé très fortement sur l’action des départements. Le principe décideur-financeur, placé au cœur de la décentralisation, est en effet le principe qui demeure dans le cadre de la mise en œuvre du RSA. Cela implique, comme le rapport le souligne lui-même, de permettre aux départements d’exercer leur pleine compétence, en leur donnant les moyens financiers nécessaires. Or, le système de compensation des dépenses d’allocation RSA au profit des départements laisse un reste à charge qui s’est accru d’année en année, asphyxiant les départements et pesant fortement sur les capacités à investir dans cette politique. C’est donc dans ce premier contexte que l’action départementale se doit d’être examinée.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 - La loi confie par ailleurs la mise en œuvre du RSA aux départements.
 
@@ -3638,7 +3551,6 @@ La crise sanitaire a mis en lumière la fragilité de tout à chacun. Elle appel
 Réinterroger le dispositif est en effet aujourd’hui une nécessité. Le RSA est bien souvent le dernier filet de sécurité des personnes lorsqu’elles ne perçoivent plus d’allocation chômage, lorsqu’elles atteignent 25 ans et n’ont pas de formation à valoriser sur le marché du travail, lorsque fraichement diplômées, elles recherchent un premier emploi, lorsqu’elles créent une activité pas encore viable, lorsque la maladie, une séparation, un deuil leur fait perdre tout revenu.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 Le renforcement de l’accompagnement en amont pour éviter une bascule dans le RSA des demandeurs d’emploi, des jeunes suivis en mission locale, des personnes créant leur activité ainsi que des personnes porteuses de handicap doit aussi constituer un axe d’amélioration.
 
@@ -3677,7 +3589,6 @@ A La Réunion, plus de 700/0 des bénéficiaires du RSA déclarent une expérien
 Il serait vain et même contreproductif d'orienter les bénéficiaires du RSA vers la voie de l'accompagnement social quand les leviers de l'accès à l'emploi (formation, contrats aidés marchands et non marchands) sont essentiellement maîtrisés par Pole Emploi et quand, le plus souvent, l'accès au logement est aussi intimement lié au retour à l'activité.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 Reste que pour les bénéficiaires du RSA les plus éloignés de l'emploi, il est essentiel de renforcer l'accompagnement, notamment dans le cadre d'une approche globale prenant en compte tous les freins à la reprise d'une activité, de même que tous les leviers susceptibles d'être activés. C'est bien la voie sur laquelle nous sommes engagés.
 
@@ -3716,7 +3627,6 @@ Plusieurs Départements comme le Pas-de-Calais se sont investis dans une logique
 C’est également avec une ambition au service de la qualité que le déploiement du Service Public de l’Insertion et de l’Emploi s’effectue actuellement avec la mobilisation d’un consortium d’acteurs et un engagement vers une coordination efficace des intervenants, une complémentarité et une mutualisation des offres d’accompagnement au service d’un parcours sans couture, de son entrée jusqu’à sa sortie.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 Dans ce cadre, face au constat de chronicisation d’une partie du public, le Département, en étroite collaboration avec la Caisse d’Allocations Familiales et Pôle Emploi, mène une recherche action sur les échecs de parcours, de manière à en comprendre les raisons et aboutir à une adaptation de l’offre d’insertion, en se basant notamment sur un mode d’accompagner autrement par des méthodes novatrices faisant naître ou renaître la confiance en soi tout en s’attachant à lever progressivement les freins à l’insertion par un panel de réponses renouvelées. Les réflexions en cours conduisent également à modéliser les étapes clefs du parcours pour définir l’offre de service disponible et mobilisable des différents acteurs, de manière à permettre au bénéficiaire de progresser dans son parcours.
 
@@ -3739,7 +3649,6 @@ En premier lieu, le rapport de synthèse de votre évaluation de politique publi
 Plus généralement, la Cour semble manifestement faire prévaloir l'objectif « d'activation » des dépenses sociales, qui a présidé à la mise en place du RSA, sur celui, préexistant et encore premier, de lutte contre la pauvreté. Il est regrettable que cette conception de l'activation des dépenses, qui sous-tend de longs développements du rapport, ne soit étayé par aucun résultat probant. La revue de littérature proposée dans votre rapport rappelle pourtant l'état des connaissances en la matière : la plupart des évaluations jusqu'alors réalisées quant à l'impact de la transformation du RMI en RSA sur le retour de l'emploi ne montrent aucun effet positif notable ou, lorsqu'elles détectent un effet ponctuel, en reconnaissent le caractère remarquablement faible et ciblé. A la lecture du rapport de la Cour, on ne peut donc que s'interroger sur l'intérêt réel de la recommandation visant à « supprimer les dernières configurations de désincitation à l'activité », dès lors que ce raisonnement n'a pas, à ce jour, fait la preuve de son efficacité.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 Je tiens également à attirer l'attention de la Cour sur un aspect essentiel du parcours d'un allocataire du RSA sur lequel l'analyse me semble lacunaire : le délai d'obtention du RSA. En effet, du fait du calcul de cette allocation sur les revenus cumulés des trois derniers mois, il s'écoule parfois un délai important entre la perte de ressources et l'ouverture des droits. Ce délai est une source d'inefficacité directe en matière de lutte contre la pauvreté comme en matière de retour à l'emploi, tant il est difficile de se lancer dans une recherche active d'emploi sans avoir l'assurance de pouvoir subvenir à ses besoins vitaux. Si les délais entre l'ouverture des droits et la mise en œuvre d'un réel accompagnement dans le retour à l'emploi sont essentiels, ils ne sauraient résumer la nécessaire analyse sur l'efficacité administrative du dispositif d'accompagnement, qui commence dès la naissance du besoin chez les usagers.
 
@@ -3760,7 +3669,6 @@ Cet accord a, pour la Seine-Saint-Denis, un intérêt principal : celui de resta
 Enfin, votre rapport souligne à juste titre l'importance d'une bonne coordination des acteurs à l'échelon local. Au moment où un véritable saut quantitatif et qualitatif est opéré par notre collectivité, je m'y attelle au travers d'un nouveau pacte territorial d'insertion co-élaboré avec l'ensemble des maillons de la chaine de l'insertion et de l'emploi, sous le pilotage réaffirmé du département et en collaboration étroite avec l'État déconcentré. En ce sens, l'état des lieux large que la Cour dresse du rôle et des moyens des différentes parties prenantes du RSA en Seine-Saint-Denis (CAF et Pôle emploi inclus) atteste une nouvelle fois de la sousdotation de ce département en agent(e)s et services publics. Face à l'ampleur des besoins, l'ensemble de nos services publics sont soumis à une pression insoluble, ne trouvant d'exutoire que dans l'allongement des délais de réponse, la priorisation à l'excès ou la baisse de l'intensité de l'accompagnement pour celles et ceux qui en ont le plus besoin. Je regrette que la Cour n'ait pas intégré les régions dans ce panorama. Leur rôle en matière de formation des publics prioritaires est pourtant majeur, et son absence en matière de formation des allocataires du RSA – comme c'est le cas en Seine-Saint-Denis – constitue un triple gâchis : d'opportunités de qualification pour les habitants, de possibilité de trouver les compétences recherchées pour les entreprises des secteurs en tension et de deniers publics eu égard au nombre considérable de places de formations non pourvues.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 La recentralisation du financement du RSA a permis à la Seine-Saint-Denis de s'engager dans une démarche ambitieuse pour permettre à ses habitant.e.s un retour à l'emploi. Cette ambition ne doit pas faire oublier que le RSA reste encore un dispositif d'un montant insuffisant pour vivre dignement, contrairement aux objectifs fixés par la loi de 2008. Ce n'est qu'en tenant ensemble ces deux fragments de la réalité que nous pourrons construire des politiques publiques à la hauteur des enjeux de nos territoires, des crises contemporaines et des attentes de nos habitantes.
 
@@ -3801,7 +3709,6 @@ S'agissant de la sécurisation : la dématérialisation de la demande offre de n
 La dématérialisation du traitement du RSA intègre par ailleurs une meilleure sécurisation de la saisie. Des contrôles sont prévus dans la télé-procédure afin de limiter les erreurs de saisie de la part des allocataires. Ils représentent une avancée en termes de sécurisation, ces erreurs de complétude ne pouvant être détectées sur les demandes de RSA papier.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 Les demandes faites en ligne permettent une liquidation automatique des droits ce qui sécurise la demande et limite les erreurs de saisies éventuelles par un gestionnaire en Caf.
 
@@ -3838,7 +3745,6 @@ Les retours d'expérience ont permis de confirmer que ce dispositif pouvait cons
 Cela a aussi montré que les ressources issues du DRM n'étaient pas systématiquement stables sur une période infra annuelle, le DRM étant alimenté par des flux – DSN et Pasrau – répondant à une logique annuelle d'assiette de l'impôt sur le revenu.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 Des erreurs ou modifications peuvent survenir. En général corrigées avant la fin de l'année civile, elles peuvent avoir un effet non souhaité si des données ont un usage infra-annuel. Des travaux, pilotés par les tutelles, sont en cours à ce sujet.
 
@@ -3879,7 +3785,6 @@ Recommandation 15 : Mettre en place une instance départementale réunissant les
 En complément du rôle de chef de file des départements en matière de politique d'insertion, les Caf ont une certaine légitimité à participer à telle instance. Les Caf contribuent sous différentes formes à l'insertion des bénéficiaires de RSA à la fois sous le volet accompagnement sous réserve d'une délégation du CD mais aussi au travers des échanges de données, et également via les dispositifs mis en œuvre sur certains territoires participant à l'inscription dans un parcours offrant la continuité la plus immédiate de l'ouverture des droits.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 Ce partage doit pouvoir contribuer collectivement à mesurer de manière plus fine la pertinence des dispositifs et outils déployés pour proposer aux bénéficiaires un parcours adapté à leur profil et dresser un diagnostic partagé sur lequel pouvoir s'appuyer pour identifier les besoins d'ajustement.
 
@@ -3932,7 +3837,6 @@ Dans le cadre de l’évaluation du revenu de solidarité active (RSA) engagée 
 recours systématique aux allocations de solidarité, dont le RSA, alors qu’elles sont financées à crédit. L’effort de solidarité nationale pèse toujours plus sur les Départements : le relèvement régulier du montant du RSA est décidé par l’État ; il est annoncé à grand renfort de communication. Or, ce sont les Départements qui doivent en assumer la charge financière principale. De plus, les conséquences économiques et sociales associées à la crise sanitaire risquent à moyen et long termes d’accroître encore davantage le poids de l’allocation, aux dépens des crédits consacrés aux politiques d’insertion et donc, potentiellement, de la sortie durable des bénéficiaires du dispositif.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 - Le système actuel peine à venir en aide aux personnes en situation de vulnérabilité et ce, en dépit des moyens colossaux déployés : cela concerne les allocataires du RSA et souvent leurs ayants droits, mais aussi nombre de jeunes adultes, de personnes en situation de handicap et de séniors aux faibles ressources. En misant trop sur le versement d’allocations de pauvreté et non sur l’accompagnement, on maintient souvent les personnes dans une situation d’assistanat alors que l’enjeu crucial est de les aider à se sortir de la précarité.
 
@@ -3967,7 +3871,6 @@ de lisibilité et l’insuffisance des ressources associées au financement du R
 L’article 12 du projet de loi de finances (PLF) pour 2022 propose aux Départements et aux collectivités exerçant la compétence d’expérimenter le transfert à l’Etat de l’instruction administrative, de la décision d’attribution et du financement du RSA. Cette expérimentation est présentée comme devant permettre le renforcement des politiques d’insertion des collectivités qui s’engageraient dans cette voie. Le Département de la Seine - Saint - Denis procèdera à cette expérimentation dès 2022.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 Si l’ADF n’a pas été associée aux discussions techniques bilatérales, elle sollicite cependant la résolution de deux difficultés présentées par le dispositif.
 
@@ -4014,7 +3917,6 @@ J’ai bien reçu le 16 novembre 2021 le rapport d’évaluation de politique pu
 Je tiens tout d’abord à souligner que les remarques effectuées dans mon courrier du 4 juin 2021, s’agissant du relevé d’observations provisoires concernant le département d’Ille-et-Vilaine, ont été prises en compte dans sa version définitive.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 ###### Sur le projet de synthèse des cahiers départementaux
 
@@ -4057,7 +3959,6 @@ En effet, pour les Gens du voyage, suivis ou non par l’ADEPT en Seine Saint-De
 [^76]: 76 Texte adopté par le conseil d’administration de la FNASAT (Fédération Nationale des Associations Solidaires d’Actions avec les Tsiganes et les Gens du voyage) du 22 janvier 2020
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 Nous avons remarqué sur cette question des conditions d’habitat, que l’item logement retenu dans l’analyse du taux de sortie du RSA en Seine Saint-Denis notamment, distingue logement autonome dans l’habitat collectif, logement autonome dans l’habitat individuel et logement temporaire ou d’urgence. Outre que cet item n’est renseigné que pour 34% des bénéficiaires (cf. tableau N°31), l’habitat caravane n’est pas retenu sauf à ce qu’il soit englobé à tort sous le terme « logement temporaire ». Ce mode d’habitat n’est également pas explicitement prévu dans le formulaire CERFA de demande de RSA, il peut certes faire l’objet d’une mention manuscrite, mais en tout état de cause cela contribue à la méconnaissance de ce public et de ses conditions de vie. On précisera que la seule mention « caravane » ne suffirait par ailleurs pas à appréhender la condition de logement, de très nombreux voyageurs étant en effet contraints à l’errance par déficit majeur de solutions adaptées, telles que celles prévues par la loi n°2000-614 du 5 juillet 2000 relative à l’accueil et l’habitat des Gens du voyage.
 

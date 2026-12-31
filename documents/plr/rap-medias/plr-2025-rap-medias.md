@@ -125,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Médias, livre et industries culturelles
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -148,7 +147,6 @@ Les objectifs de la mission concernant la presse sont dans la continuité de ceu
 Présentes également sur tout le territoire, au plus près des populations, les radios associatives constituent, depuis la libéralisation des ondes au début des années quatre-vingt, un acteur essentiel du paysage médiatique français, qui là encore contribue de à l’expression du pluralisme et à la cohésion sociale. Le fonds de soutien à l’expression radiophonique locale (FSER) a vu ses moyens reconduits en 2025. La dotation du dispositif a ainsi été portée à 35,3 M€ en LFI 2025. S’agissant du livre et de la lecture, la politique de l’État a pour objectif fondamental de soutenir le développement et la diversité de la création littéraire et de promouvoir la diffusion la plus large possible du livre et des pratiques de lecture. La régulation de l’économie du livre et les interventions en faveur du secteur ont ainsi pour ambition, dans un environnement évolutif, de préserver la diversité et la qualité de la création en maintenant les équilibres vertueux qui prévalent entre les différents acteurs de la filière, une attention renforcée étant portée au réseau des librairies indépendantes. Le développement de la lecture sur tout le territoire et en faveur de tous les publics, en particulier dans les territoires insuffisamment couverts, est également l’une des priorités du ministère de la Culture, de même que l’adaptation de la Bibliothèque nationale de France (BnF) à un environnement en mutation, et la valorisation du patrimoine des bibliothèques territoriales, qui constituent des enjeux de long terme. Enfin, l’accompagnement des projets de développement numérique, portés aussi bien par les acteurs de la création (éditeurs) et de la diffusion (libraires) que par les institutions patrimoniales, reste un des axes forts de la politique ministérielle en faveur du livre et de ses usages. Les politiques en faveur des industries culturelles visent quant à elles à promouvoir la diversité et le renouvellement de la création dans un contexte toujours fortement marqué par la mutation numérique et le transfert de la valeur.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 Dans le secteur de la musique enregistrée, l’année 2025 a été marquée par l’entrée en vigueur du nouveau schéma d’intervention du Centre national de la musique (CNM), pour adapter ses dispositifs de soutien aux besoins de la filière musicale, et la conduite de travaux de refonte de la gouvernance de l’établissement dans le but de réaffirmer le rôle d’instrument de politique publique de l’établissement mais aussi de préciser le rôle des professionnels. Introduite en loi de finances initiale pour 2024, la création d’une nouvelle ressource affectée au CNM, assise sur la contribution des services de diffusion de musique en ligne payant et gratuit (Spotify, Deezer, Apple Music, Amazon Music), a permis de rééquilibrer le schéma de financement de l’établissement entre les contributions du secteur de la musique enregistrée et du spectacle vivant.
 
@@ -163,7 +161,6 @@ Dans un contexte de crise pérenne du marché des médias, l’État poursuit so
 Les aides à la diffusion des titres aux abonnés ont fait l’objet en 2023 d’une réforme majeure répondant à un enjeu démocratique d’accès à la presse sur l’ensemble du territoire, dans un contexte d’attrition des volumes de presse postés. La réforme, formalisée par le protocole d’accord signé le 14 février 2022 entre l’État, La Poste, l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) et les représentants du secteur de la presse, a prévu la création de l’aide à l’exemplaire pour les titres de presse postés ou portés, en lieu et place du système précédent reposant sur des tarifs postaux privilégiés pour la presse d’information politique générale (IPG) et une aide au portage. L’atteinte de l’objectif de rééquilibrage entre la diffusion portée et la diffusion postée, dont le maintien est indispensable dans les zones peu denses, a été limité par l’inflation importante survenue postérieurement au protocole d’accord.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans le cadre du Plan culture et ruralité, les évolutions successives apportées en 2024 puis 2025 à l’aide à la modernisation des diffuseurs de presse ont permis d’augmenter l’intensité et le montant du soutien apporté aux projets de modernisation des espaces de vente des marchands de presse, en particulier en zone rurale. Cette aide vise à renforcer leur attractivité et, partant, à soutenir la distribution de la presse, notamment d’information politique et générale, au numéro. Pour les bibliothèques, l’année 2025 a vu se poursuivre la progression de leur fréquentation, qui est globalement supérieure de 13 % à ce qu’elle était avant la crise sanitaire. Pour accompagner ce retour vers les médiathèques, le ministère de la Culture s’est employé à leur donner davantage de notoriété, grâce au lancement en 2024 d’une manifestation nationale dédiée aux bibliothèques « Biblis en folie », et en les incitant à exposer leur offre culturelle sur le pass Culture.
 
@@ -176,7 +173,6 @@ Par ailleurs, une action très volontariste concerne l’accès à la lecture de
 Le chantier de la formation des professionnels des bibliothèques territoriales se poursuit sur la base d’une feuille de route conçue en 2021 avec les partenaires (associations d’élus, associations professionnelles, organismes de formation). L’année 2025 a été consacrée à l’approfondissement de travaux antérieurs, avec une édition révisée du Référentiel national des compétences en bibliothèques territoriales, et à la poursuite des travaux du Conseil supérieur de la fonction publique territoriale pour moderniser les statuts des cadres d’emploi culturels de la fonction publique territoriale (notamment des bibliothèques). La Bibliothèque nationale de France (BnF) a connu un nouveau record de fréquentation en 2025, avec plus de 1,9 million de visites (dont 1,3 million d’entrées en salles de lecture). Ce succès tient notamment à l’engouement pour la nouvelle salle de lecture du site Richelieu. L’avant-projet détaillé du futur centre de conservation à Amiens a été validé en septembre 2025 ; le calendrier prévisionnel est tenu, avec pour perspective une ouverture en 2029. Après six de mois de fermeture pour déménagement, la Bibliothèque publique d’information a réouvert le 25 août 2025 sur son site provisoire de l’immeuble Lumière, qu’elle occupera jusqu’en 2030 dans le quartier de Bercy, et sa fréquentation sur les derniers mois 2025 montre son succès auprès des étudiants.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 Enfin, le projet de Maison du dessin de presse a franchi des étapes déterminantes en 2025 : signature d’un bail emphytéotique administratif avec la Ville de Paris, confirmation du soutien de la région Île-de-France au projet, puis lancement des premiers travaux en fin d’année ; son ouverture au public est prévue à l’automne 2027.
 
@@ -203,7 +199,6 @@ Concernant les études sur le secteur du livre, plusieurs travaux ont été cond
 En 2025 est entré en vigueur le nouveau schéma d’intervention du CNM issu de ces travaux, après quoi l’opérateur a mené un chantier de refonte de sa gouvernance, conformément aux recommandations de la Cour des comptes, dans le but de réaffirmer le rôle d’instrument de politique publique de l’établissement mais aussi de préciser le rôle des professionnels. Ces travaux, menés en concertation avec les professionnels de la filière, ont abouti à la présentation à l’adresse de la ministre de la Culture de scénarios d’évolution de la gouvernance en fin d’année 2025. La mise en œuvre de la nouvelle gouvernance de l’établissement pourra être finalisée en 2026.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIFS ET INDICATEURS DE LA MISSION
 
@@ -239,7 +234,6 @@ Le premier sous-indicateur mesure l’évolution de la diffusion de la presse d�
 Le second sous-indicateur quantifie l’évolution du nombre de visites des sites d’actualité ou d’information généraliste. La lecture de la presse en ligne est comptabilisée sur les sites web fixes (ordinateurs) et mobiles (téléphones portables) ainsi que les applications pour mobiles et tablettes. Ces dernières années, une progression croissante de la fréquentation des services de presse en ligne était observée avec une très forte hausse en 2020, liée au contexte sanitaire. Seule l’année 2021 a connu une diminution du total de visites des sites d’actualité et d’information généraliste (-8,2 %). La fréquentation était repartie à la hausse les années suivantes (+6,1 % en 2022, +2,3 % en 2023), et en particulier en 2024, avec 28 milliards de visites (+15,6 %), soutenue par une actualité exceptionnelle liée aux jeux olympiques et à l’actualité politique. En léger tassement par rapport à 2024 (-2,4 %), la consultation des sites d’actualité ou d’information généraliste se consolide en 2025 (en progression de 12,8 % par rapport à 2023).
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ##### OBJECTIF 2 : Favoriser l'accès du public aux bibliothèques et le développement de la lecture (P334)
 
@@ -280,7 +274,6 @@ De manière générale, la fréquentation des bibliothèques dans le monde obéi
 Les données 2025 démontrent la progression de la fréquentation continue des bibliothèques. A la suite de l’année 2024, l’année 2025 confirme le dépassement de la fréquentation antérieure à la crise sanitaire. Cette appréciation globale cache néanmoins des situations différentes selon les bibliothèques : les espaces de lecture ouverts au grand public connaissent des évolutions très dynamiques, alors que les espaces dédiés à la recherche et à l’étude peinent encore à retrouver leur public d’avant la crise sanitaire. La progression des ressources numériques mises à disposition des chercheurs, soit nativement, soit après numérisation, pourrait expliquer le moindre besoin pour ces publics de venir consulter en bibliothèque. On notera, de ce point de vue, que la bibliothèque numérique Gallica pilotée par la BnF a atteint un record historique de près de 22 millions de visites en 2025.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 S’agissant de la Bibliothèque nationale de France (BnF), plus de 1 900 000 personnes ont été accueillies en 2025 sur l’ensemble de ses sites (salles de lecture, musée, expositions, manifestations). La BnF enregistre ainsi un nouveau record de fréquentation physique avec une hausse des visites de plus de 14 % entre 2024 et 2025.
 
@@ -289,7 +282,6 @@ S’agissant de la Bibliothèque publique d’information (Bpi), l’année 2025
 Les estimations concernant les bibliothèques municipales confirment la progression continue de la fréquentation depuis 2021, avec 13,8 millions de fréquentants estimés pour 2025. On est donc à un niveau supérieur de 14 % à la fréquentation d’avant crise sanitaire (comptabilisée à 12,05 millions). A ce nombre de fréquentants correspond une fréquentation supérieure à 100 millions de visites dans ces bibliothèques.
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -323,7 +315,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -351,7 +342,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -393,7 +383,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 180 : Presse et médias
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -422,7 +411,6 @@ Dans un contexte de crise pérenne du marché des médias, l’État a poursuivi
 Pour demeurer pertinent et efficient, le système des aides à la presse continue d’évoluer. Les dernières années ont ainsi été marquées par l’adaptation des aides existantes afin de les rendre plus efficientes et d’en faire de réels leviers d’impulsion du développement de la presse et de diversification de l’offre éditoriale.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 Les aides à la diffusion ont été réformées pour pérenniser l’accès de l’ensemble des citoyens à l’information, partout sur le territoire.
 
@@ -457,7 +445,6 @@ De plus, l’aide à la modernisation des diffuseurs de presse a été majorée 
 ##### INDICATEUR 4.1 : Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -497,7 +484,6 @@ Sources des données : AFP.
 Concernant le sous-indicateur 1.1.1 retraité des effets de change, le chiffre d’affaires vidéo poursuit sa progression (+1,5 % par rapport à 2024) à un rythme plus mesuré que celui observé en 2023 (+4,9 %) et en retrait par rapport à la cible établie à 5,2 %. Cette croissance mesurée s’explique par le fait que les clients mondiaux les plus importants sont désormais abonnés et que la croissance doit se poursuivre par l’acquisition de nouveaux clients de moindre taille. Dans un contexte économique mondial dégradé pour le secteur des médias, la concurrence entre les agences s’accroît et pèse sur le chiffre d’affaires vidéo. Il est toutefois attendu un retour à une croissance plus soutenue du produit de l’activité vidéo de l’AFP en 2026 (+6 %).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 À taux de change similaires, le chiffre d’affaires du groupe hors France et hors Europe (1.1.2) diminue de 6,3 % par rapport à 2024 (aux taux de change moyens de 2025). Les performances sont diverses selon les régions mais globalement très affectées par le contexte géopolitique dégradé qui a participé à l’attrition globale du chiffre d’affaires de l’AFP. A l’exception de l’Afrique (+5 %), toutes les régions ont connu une baisse de leur chiffre d’affaires en 2025. L’Amérique du Nord, en particulier, enregistre une baisse importante de son chiffre d’affaires en 2025 (-12,5 %) qui pourrait se poursuivre en 2026 à un rythme plus modéré (-2,1 %) : à la suite de l’arrivée au pouvoir de l’administration Trump, plusieurs contrats ont été dénoncés unilatéralement. Le chiffre d’affaires du Moyen-Orient, après une baisse de -1,8 % en 2025, poursuivrait son érosion en 2026 (-1,2 %). Seules l’Amérique Latine et l’Asie, après avoir enregistré des baisses significatives de leur chiffre d’affaires en 2025 (respectivement -6,1 % et -5 %), devraient renouer avec la croissance (respectivement +0,2 % et +1,2 %).
 
@@ -526,7 +512,6 @@ Source des données : AFP.
 Concernant l’indicateur 1.2, compte-tenu des pertes de chiffres d’affaires anticipées, l’AFP a rapidement mis en place des mesures d’économies visant à contenir la croissance naturelle des charges d’exploitation. Des efforts de gestion ont ainsi permis à l’agence de limiter la croissance de ses charges à 1,1 % en 2025, conformément à la cible établie (+1,2 %). Ces mesures ont permis à l’agence de préserver l’équilibre de ses comptes en 2025. Des mesures d’économies complémentaires devraient permettre à l’AFP de contenir de nouveau l’augmentation des charges d’exploitation en 2026, à hauteur de +0,2 %.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 #### OBJECTIF 2 – Veiller au maintien du pluralisme de la presse
 
@@ -562,7 +547,6 @@ Le premier indicateur (2.1.1) mesure l’évolution de la diffusion de la presse
 Ces dernières années, une progression croissante de la fréquentation des services de presse en ligne était observée, avec une très forte hausse en 2020, liée au contexte sanitaire. Seule l’année 2021 a connu une diminution du total de visites des sites d’actualité et d’information généraliste (-8,2 %). La fréquentation était repartie à la hausse les années suivantes (+6,1 % en 2022, +2,3 % en 2023), et en particulier en 2024, avec 28 milliards de visites (+15,6 %), soutenue par une actualité exceptionnelle liée aux jeux olympiques et à l’actualité politique. En léger tassement par rapport à 2024 (-2,4 %), la consultation des sites d’actualité ou d’information généraliste se consolide en 2025 (en progression de 12,8 % par rapport à 2023).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Améliorer le ciblage et l'efficacité des dispositifs d'aide
 
@@ -607,7 +591,6 @@ L’effet de levier de l’aide à l’investissement du fonds stratégique pour
 Source des données : DGMIC
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -636,7 +619,6 @@ Les bourses d’émergence du Fonds de soutien à l’émergence et à l’innov
 Le troisième indicateur (3.3) mesure la part que représentent les aides attribuées aux titres d’information politique et générale au sein des aides à la presse écrite. Les aides directes sont, conformément à leur ambition, bien plus ciblées sur la presse d’information politique et générale que les aides indirectes. En 2025, 99 % des aides directes ont profité aux titres d’information politique et générale (IPG). La cible est donc atteinte, avec une proportion restant globalement stable sur les dernières années. Le différentiel provient quasi-exclusivement des bénéficiaires du fonds stratégique pour le développement de la presse (FSDP), l’un des seuls dispositifs d’aide ouvert à des titres non-IPG.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
@@ -673,14 +655,12 @@ Part des radios bénéficiant d’une subvention sélective (indicateur de suivi
 Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l’aide (plus de 759 en 2025) à développer leurs ressources propres pour les rendre moins dépendantes des subventions publiques attribuées par le FSER.
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 L’indicateur retenu rend compte des efforts effectués par les radios pour diversifier leurs ressources propres, entendues ici comme l’ensemble des ressources autres que celles provenant du FSER. Symétriquement, il permet de prendre la mesure de l’importance de l’aide versée aux radios associatives.
 
 Depuis de nombreuses années, la part moyenne des ressources propres des radios associatives est stable autour de 60 % : les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques autres que celles provenant du FSER.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -731,7 +711,6 @@ Depuis de nombreuses années, la part moyenne des ressources propres des radios 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -795,7 +774,6 @@ Depuis de nombreuses années, la part moyenne des ressources propres des radios 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -826,7 +804,6 @@ Depuis de nombreuses années, la part moyenne des ressources propres des radios 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -858,7 +835,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t150 pages=34 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -893,7 +869,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 ## Justification au premier euro
 
@@ -942,7 +917,6 @@ Durant l’adoption du PLF 2025 au Parlement, trois amendements présentés par 
 - un amendement dit « FSER » visant à rehausser de 10 000 000 € les crédits dédiés au dispositif du FSER, qui faisait l’objet d’une baisse de 10,3 M€ dans le PLF initialement déposé au Parlement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 Les amendements déposés au PLF ont donc conduit à augmenter les crédits du programme 180 de +3 443 564 € en AE et de +3 500 772 € en CP.
 
@@ -962,7 +936,6 @@ La réserve de précaution du programme 180 s’est établie à 20 358 158 € e
 Par suite, la loi de finances n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025 a annulé des crédits du programme 180 à hauteur de 3 106 109 € en AE et 3 052 048 € en CP, annulation également imputée sur la réserve de précaution du programme. La réserve de précaution résiduelle s’est donc établie à 7 100 001 € en AE et en CP. Elle a été pour partie dégelée à hauteur de 2 100 001 € en AE et en CP pour financer l’aide bonifiée pour les radios associatives locales situées en zone rurale, créée en fin d’année 2024. Les 5 000 000 € restants en AE et en CP ont vocation à être reportés en gestion 2026 afin de financer la mise en œuvre de la réforme dite « Soriano » de la distribution de la presse.
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 ### Dépenses pluriannuelles
 
@@ -998,7 +971,6 @@ Par suite, la loi de finances n° 2025-1173 du 8 décembre 2025 de finances de f
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 Le fonds stratégique pour le développement de la presse (FSDP) finance des projets d’investissement dont la réalisation s’étale sur plusieurs années pour la plupart d’entre eux. Le paiement de la subvention intervient, par tranche, sur présentation des factures acquittées, conformément aux règles relatives aux subventions de l’État pour des projets d’investissement. Les paiements s’échelonnent donc généralement sur plusieurs années, en fonction du rythme d’investissement des entreprises. Les CP demandés pour la période postérieure à 2025, sur les engagements non couverts au 31/12/2025, correspondent donc aux CP prévisionnels nécessaires aux versements aux éditeurs des subventions après réalisation des projets aidés, sur le fondement d’un échéancier estimatif de paiements. Dans le cadre du fonds de soutien à l’émergence et à l’innovation dans la presse (FSEIP), les versements sont effectués en deux fois (bourses d’émergence, programmes d’incubation) ou trois fois (programmes de recherche et développement). Le versement du solde des subventions s’effectue après remise d’un rapport d’étape par les bénéficiaires, les paiements s’échelonnant donc sur plusieurs années. Enfin, un décalage temporaire de quelques mois existe entre l’attribution des aides à la modernisation des diffuseurs de presse avant l’exécution des travaux et leur versement une fois ceux-ci réalisés.
 
@@ -1021,7 +993,6 @@ Le montant estimé des CP 2026 sur engagements non couverts par des paiements au
 L’estimation du montant des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 peut être ramenée de 33,6 M€ à 16,1 M€, après décote de 17,5 M€ au titre des engagements antérieurs à clôturer sans versement intégral du montant initialement prévu (les subventions versées au titre du FSDP et du FSEIP sont engagées sur la base d’un montant prévisionnel d’investissements à réaliser par les bénéficiaires, mais sont soldées sur la base des montants réellement investis, dans la limite du montant attribué, pouvant alors générer une décote entre AE et CP lorsque ces investissements ont été inférieurs aux prévisions).
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 ### Justification par action
 
@@ -1053,7 +1024,6 @@ Le cadre de relations entre l’État et l’Agence France-Presse (AFP), défini
 Le montant versé correspond au coût de la prestation achetée par l’État à l’Agence, soit la fourniture en continu de fils d’information pour l’ensemble de l’administration centrale de l’État (tous ministères confondus) et de ses services déconcentrés. L’identification des besoins de l’État a fait l’objet d’un travail dans chaque ministère, service par service. La tarification appliquée à ces besoins est identique à celle appliquée par l’Agence à ses autres clients mais un rabais commercial a été obtenu compte tenu de l’importance du contrat pour l’Agence. Le contrat d’abonnement a été prorogée par tacite reconduction pour une période de 5 ans à compter du 1er janvier 2024. Le montant de la dotation a été intégralement versé en 2025.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 DÉPENSES D’INTERVENTION
 
@@ -1095,7 +1065,6 @@ Un montant de 11 179 806 € en CP a été alloué en cours de gestion sur l’a
 Par ailleurs, plusieurs engagements juridiques obsolètes ont été clôturés en cours d’année 2025, donnant lieu à des REJB d’un montant de 5 025 719 € en CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 Ces mesures étant des dispositifs de soutien à l’investissement dont le paiement est conditionné à l’avancée des projets soutenus, les restes à payer à la fin de l’année 2025 s’élèvent encore à 6 606 048 € en CP et seront honorés sur les exercices budgétaires 2026 et suivants.
 
@@ -1135,7 +1104,6 @@ DÉPENSES D’INTERVENTION Aides à la diffusion
 - Sous-action n° 1 : aide à l’exemplaire pour les titres de presse postés En 2025, 65 492 234 € en AE et en CP ont été versés à La Poste, hors frais de gestion, au titre de l’aide à l’exemplaire pour les titres de presse postés au bénéfice de 379 publications, soit le montant prévu en LFI pour ce dispositif. La consommation totale, frais de gestion inclus, s’établit donc à 65 553 974 € en AE et en CP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 - Sous-action n° 5 : aide à l’exemplaire pour les titres de presse portés En 2025, le montant total versé aux 161 publications bénéficiaires s’établit à 33 700 000 € en AE et en CP, soit le montant LFI prévu pour ce dispositif.
 
@@ -1173,7 +1141,6 @@ L’aide au pluralisme de la presse périodique régionale et locale (PPR) est u
 - Sous-action n° 18 : aide au pluralisme des titres ultra-marins
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 L’aide au pluralisme des titres ultra-marins est un dispositif du programme 180 « Presse et médias » créé en 2021 et doté en LFI 2025 de 2 000 000 € en AE et en CP, comme en 2024. Ces crédits ont été consommés dans leur intégralité, pour 10 publications bénéficiaires.
 
@@ -1198,7 +1165,6 @@ L’aide à la modernisation des diffuseurs de presse est dotée en LFI 2025 de 
 - Sous-action n° 16 : fonds stratégique pour le développement de la presse Le fonds stratégique pour le développement de la presse (FSDP) soutient, par des aides directes à l’investissement, une grande variété de projets d’entreprises de presse : les projets accroissant leur productivité par un effort de modernisation industrielle, les projets de développement numérique, les projets relatifs à la transition écologique du secteur et les projets assurant le rayonnement de la presse française dans les pays francophones.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 La dotation du fonds stratégique a été fixée en LFI 2025 à 25 460 500 € en AE et 24 477 588 € en CP. Les crédits initialement mis en réserve sur ce dispositif, soit 15 519 940 € en AE et 15 465 879 € en CP, ont été partiellement annulés en cours de gestion à hauteur de 8 419 939 € en AE et 8 365 878 € en CP. La réserve de précaution résiduelle de 7 100 001 € en AE et en CP a été, d’une part, dégelée à hauteur de 2 100 001 € pour financer la nouvelle subvention bonifiée pour les radios locales établies en zones rurales et en outre-mer (cf. l’action 6 ci-après), et sera d’autre part, reportée en 2026 à hauteur de 5 000 000 € afin de mettre en œuvre la réforme dite « Soriano » sur la distribution de la presse.
 
@@ -1219,7 +1185,6 @@ Mis à part les 19 092 € en AE et en CP de dépenses de fonctionnement évoqu�
 En 2025, sur 51 dossiers examinés, 23 dossiers ont été attribués, dont 17 au titre des bourses d’émergence, 3 pour les programmes de recherche et développement ainsi que pour les programmes d’incubation (en 2024, sur 67 projets examinés, 23 avaient été attribués).
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t167 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Soutien aux médias de proximité
@@ -1249,7 +1214,6 @@ Il soutient les médias qui contribuent à la vigueur du débat démocratique lo
 Depuis 2025 et le décret modificatif n° 2024-993 du 6 novembre 2024, la gestion du fonds a été entièrement déconcentrée. Le décret n° 2025-287 du 27 mars 2025 a accompagné cette déconcentration en refondant les critères d’éligibilité afin de faciliter le travail d’instruction des DRAC. En 2025, 147 médias ont été soutenus (contre 150 en 2024).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t167 pages=46 -->
 - **Titre** : ACTION 06 – Soutien à l'expression radiophonique locale
@@ -1277,7 +1241,6 @@ Les crédits initialement inscrits dans la loi de finances pour 2025 pour l’ac
 Au total, après redéploiements internes de crédits, notamment un dégel de 2 100 001 € en AE et en CP de la réserve de précaution du programme 180 au profit du FSER, les crédits disponibles pour l’année 2025 pour l’action 6 du programme 180 se sont élevés à 37 414 320 € en AE et 37 444 320 € en CP et ont été consommés à hauteur de 37 411 312 € en AE et 37 397 868 € en CP. Depuis sa création, en 1982, le FSER a permis le développement puis la consolidation d’un secteur associatif radiophonique unique en Europe par son ampleur et sa diversité. Laïques ou confessionnelles, scolaires ou universitaires, liées à une collectivité locale ou d’expression alternative, communautaires ou spécialisées, les radios associatives non commerciales de catégorie A (classification établie par le CSA qui correspond aux radios éligibles au FSER) répondent, par leur programmation et leur action concrète, au rôle de média de proximité que le législateur a souhaité leur confier dès la libéralisation des fréquences radiophoniques. Leur diversité est garante de l’expression du pluralisme à l’échelle d’une région, d’un département ou même de quelques communes. Présentes sur l’ensemble du territoire national, métropolitain et ultramarin, elles remplissent un rôle social primordial. L’aide aux radios associatives, prévue à l’article 80 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, est attribuée par le ministre de la Culture et versée dans le cadre du FSER. Cette aide publique est attribuée aux radios locales associatives accomplissant une mission de communication sociale de proximité, lorsque leurs ressources publicitaires sont inférieures à 20 % de leur chiffre d’affaires total. Chaque année, plus de 750 radios associatives bénéficient de l’aide du FSER, dans une proportion croissante en fonction du nombre de radios autorisées à émettre par l’ARCOM (764 bénéficiaires en 2025).
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 L’origine des recettes des radios est variable :
 
@@ -1314,7 +1277,6 @@ Les subventions attribuées par le FSER au titre de l’année 2025 comprennent 
 Par ailleurs, 100 000 € en AE et en CP ont également été versés à l’association « Ensemble pour le DAB + » afin d’accroître la communication autour du DAB +.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t167 pages=48 -->
 - **Titre** : ACTION 07 – Compagnie internationale de radio et télévision (CIRT)
@@ -1347,7 +1309,6 @@ Les charges prévisionnelles de la CIRT correspondent essentiellement à l’ens
 # PROGRAMME 334 : Livre et industries culturelles
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1378,7 +1339,6 @@ Dans ces différents domaines, l’intervention publique vise à favoriser tout 
 ##### Pour les bibliothèques, l’année 2025 a vu la poursuite de la progression de la fréquentation entamée en 2021 et qui dépasse de près de 13 % le niveau d’avant la crise sanitaire. Le ministère de la culture a contribué à redonner plus
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 de visibilité aux bibliothèques, en organisant à partir de 2024 « Biblis en folie », manifestation nationale dédiée aux bibliothèques.
 
@@ -1397,7 +1357,6 @@ Dans le domaine du soutien aux industries culturelles et créatives, l’année 
 Le ministère de la Culture a par ailleurs conforté son soutien à l’entrepreneuriat culturel, avec pour objectif de favoriser non seulement la professionnalisation et la structuration des entreprises existantes, mais également la formation et l’insertion professionnelle des jeunes (étudiants ou jeunes diplômés) désireux d’entreprendre dans ces secteurs. Ainsi, le Forum Entreprendre dans la Culture organisé par la DGMIC a fêté ses onze ans, en accueillant près de 2 800 visiteurs et 400 intervenants autour de 137 tables rondes et ateliers, confirmant ainsi son rôle clef dans la professionnalisation des acteurs culturels.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1414,7 +1373,6 @@ Le ministère de la Culture a par ailleurs conforté son soutien à l’entrepre
 ##### INDICATEUR 2.2 : Part de marché des librairies indépendantes
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1453,7 +1411,6 @@ Sources des données :
 2e ligne : compteur d’entrées et de sorties du Centre national d’art et de culture Georges Pompidou et compteur de la Bpi Lumière depuis le 25 août 2025.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 3e ligne : Rapports annuels des bibliothèques municipales retraités par le Service du livre et de la lecture.
 
@@ -1484,7 +1441,6 @@ Commentaires techniques
 Le périmètre du 1er sous-indicateur a été modifié dans le cadre du PAP 2015. Il retrace désormais le nombre de monographies présentes à 100 % dans la bibliothèque numérique Gallica et dans Gallica intra muros au 31 décembre de chaque année. S’il exclut les monographies simplement référencées dans Gallica sans accès direct et complet au texte (documents des éditeurs et documents moissonnés des bibliothèques partenaires), il tient compte de la diversification des modes d’enrichissement de l’offre documentaire accessible à 100 % (production interne de la BnF sur fonds propres, programme de numérisation des indisponibles, programmes partenariaux conduits par la filiale BnF-Partenariats). De même, le mode de comptage des monographies a été affiné avec la mise en place du nouveau moteur de recherche de Gallica : désormais les œuvres publiées en plusieurs volumes sont décomptées pour une seule monographie et non plus pour autant de volumes.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 Sources des données : système d’information de la BnF
 
@@ -1518,7 +1474,6 @@ Sources des données :
 1re ligne : dossiers d’attribution des aides aux auteurs et traducteurs et bilan des aides (CNL)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 2e ligne : Électre Data Services. La classification Dewey, utilisée par la base bibliographique Électre, qui recense tous les ouvrages commercialisés en France, permet de cerner finement les secteurs considérés comme relevant de la vente lente : art et bibliophilie, littérature classique, littérature étrangère, littérature scientifique et technique, philosophie, sciences humaines et sociales, poésie et théâtre.
 
@@ -1553,7 +1508,6 @@ Sources des données : Enquête Kantar réalisée auprès d’un échantillon re
 Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies indépendantes (hors vente en ligne) a fortement progressé en 2024, atteignant 23 % des sommes dépensées par les Français (+3 points), d’après les données d’un panel de consommateurs. Plusieurs facteurs peuvent expliquer cette dynamique positive, en particulier l’instauration d’une concurrence plus équitable vis-à-vis de la vente en ligne depuis l’entrée en vigueur de la tarification minimale des frais de livraison en octobre 2023, la poursuite du programme « Jeunes en librairie » et du pass Culture, ainsi que des aides des services déconcentrés du ministère de la culture et du CNL.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1592,7 +1546,6 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1647,7 +1600,6 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -1679,7 +1631,6 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1712,10 +1663,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 ## Justification au premier euro
 
@@ -1758,7 +1707,6 @@ Durant l’adoption du PLF 2025 au Parlement, deux amendements présentés par l
 Les amendements déposés au PLF ont donc conduit à diminuer les crédits du programme 334 de -3 349 979 € en AE et de -7 157 187 € en CP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t151 pages=64 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -1776,7 +1724,6 @@ La réserve de précaution du programme 334 s’est établie à 11 022 593 € e
 Au début de la gestion 2025, le budget de l’État a fait l’objet d’une mesure d’annulation de crédits par décret n° 2025-374 du 25 avril 2025 portant annulation de crédits. Le programme 334 a été ciblé par ces mesures d’annulation de crédits à hauteur du montant de crédits mis en réserve, la réserve de précaution a donc été entièrement annulée en cours de gestion.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ### Dépenses pluriannuelles
 
@@ -1823,7 +1770,6 @@ Sur les quinze jalons prévus, treize ont été atteints, soit 90 % des objectif
 Le portail DELIA (dépôt légal de l’image animée) commun au CNC et à la BnF est désormais en production, avec 500 dépôts et 180 vidéos au 31/12/2024. La chaîne de dépôt légal du son dématérialisé (DLSD) est en production, et Gallica a adopté les collections audiovisuelles. La chaîne ADDN (Acquisitions et dons de documents numériques) est désormais intégrée dans le processus de production. Le nouveau portail Son, vidéo, multimédia (documents acquis, sous droits) a été déployé dans les salles tous publics du site François Mitterrand, après avoir été mis en service en salle ovale, à la réouverture du site Richelieu. Une expérimentation du dépôt légal des jeux vidéo a été menée. L’infrastructure du SA est maintenant prise en charge par la direction des systèmes d’information (DSI).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 \2. Le Dépôt Légal Numérique (DLN)
 
@@ -1834,7 +1780,6 @@ La chaîne DLSD a gagné en puissance grâce à la collaboration avec des parten
 La robotique SA a été décommissionnée (source d’économie importante). Une partie des documents audiovisuels numérisés et nativement numériques conservés dans le SA, représentant 38 %, a été versée dans SPAR (Système de Préservation et d’Archivage Réparti, magasin numérique de préservation de la BnF). Les marchés de numérisation des documents audiovisuels sont désormais prêts à être transférés vers SPAR. Les applications de service public ont été adaptées.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t171 pages=67 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1868,7 +1813,6 @@ La robotique SA a été décommissionnée (source d’économie importante). Une
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 Le montant des engagements non couverts par des paiements au 31/12/2024, soit 46 219 158 €, se décompose comme suit :
 
@@ -1919,7 +1863,6 @@ Le montant des engagements non couverts par des paiements au 31/12/2025, soit 52
 - 21 948 € au titre de divers restes à payer pour les industries culturelles.
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 ### Justification par action
 
@@ -1959,7 +1902,6 @@ Dépenses de fonctionnement courant (11 438 771 € en AE et 11 771 484 € en C
 Le droit de prêt en bibliothèque constitue l’un des principaux dispositifs de l’action en faveur de l’économie du livre. La loi du 18 juin 2003 relative à la rémunération au titre du prêt en bibliothèque et renforçant la protection sociale des auteurs a mis en place une rémunération des auteurs et des éditeurs pour le prêt de leurs livres en bibliothèque. Cette rémunération est financée par l’État, sur la base d’un forfait par lecteur inscrit, et par les bibliothèques de prêt, sous la forme d’un versement de 6 % du prix des livres achetés par ces dernières. Ce dispositif permet également le financement d’un régime de retraite complémentaire au profit des écrivains et traducteurs, ainsi qu’aux illustrateurs de livres depuis le 1er janvier 2010 (art. 45 de la loi du 12 mai 2009). Les dépenses de fonctionnement exécutées en 2025 correspondent par ailleurs aux dépenses liées :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 - au financement de l’opération Biblis en folie (-7 229 € en AE de REJB et 124 569 € en CP au titre de l’édition 2024) ;
 
@@ -2008,7 +1950,6 @@ Par ailleurs, des crédits de fonctionnement ont été versés à la BnF (cf. in
 Les crédits dédiés à la subvention pour charges de service public attribuée à la Bibliothèque publique d’information (Bpi) sont intégrés à la sous-action 3 « Développement de la lecture et des collections » de l’action 1 du programme. L’écart entre la subvention effectivement versée (7,54 M€ en AE et en CP) et le montant inscrit en LFI (7,66 M€ en AE et CP) s’explique par l’annulation des crédits placés en réserve de précaution sur cet opérateur.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 Les crédits dédiés à la subvention pour charges de service public attribuée au Centre national du livre (CNL) sont intégrés à la sous-action 4 « Édition, librairies et professions du livre » de l’action 1 du programme. L’écart entre la subvention effectivement versée (24,24 M€) et le montant inscrit en LFI (26,57 M€ en AE et CP) s’explique par l’annulation des crédits placés en réserve de précaution sur cet opérateur ainsi que des redéploiements de crédits effectués en cours de gestion.
 
@@ -2044,7 +1985,6 @@ Dans le cadre de la convention d’études préalables relative au projet de cr�
 La convention de mandat de maîtrise d’ouvrage relative aux études et travaux de réhabilitation en vue de la création de la Maison du dessin de presse du 26 juillet 2023 confie à l’OPPIC le soin de réaliser les études et travaux de réhabilitation du site pour la création de la Maison du dessin de presse. Un avenant n° 1 à la convention de mandat de maîtrise d’ouvrage a été adopté en 2025, ayant pour objet de décomposer la tranche optionnelle relative à la réalisation des travaux bâtimentaires en deux tranches optionnelles : une tranche optionnelle 1 relative à la réalisation des travaux bâtimentaires, et une tranche optionnelle 2 relative à la réalisation des travaux scénographiques ; cet avenant a été signé le 6 novembre 2025. L’enveloppe financière de l’opération reste fixée à
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 15,6 M€ TTC TDC dont 1,69 M€ pour la tranche ferme, 11,91 M€ pour la tranche optionnelle 1 et 2 M€ pour la tranche optionnelle 2.
 
@@ -2083,7 +2023,6 @@ Les crédits centraux alloués aux bibliothèques municipales ou intercommunales
 Ces crédits sont consacrés à la mise en œuvre de programmes ministériels et au soutien d’associations de dimension nationale, ayant vocation à favoriser la diffusion de l’offre et des pratiques de lecture publique, en particulier à travers la professionnalisation et l’animation du réseau des bibliothèques. Le montant des subventions attribuées varie entre 5 000 € et 75 000 €. Parmi les principales actions ainsi financées en 2025, peuvent être citées :
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 - l’amélioration de la connaissance des professionnels de la lecture publique en matière d’offre de documentaires audiovisuels mais aussi, plus globalement, la contribution à l’élargissement de l’audience du film documentaire en bibliothèques et à un meilleur signalement des fonds audiovisuels des bibliothèques de lecture publique ;
 
@@ -2120,7 +2059,6 @@ L’exécution 2025 a permis de faire face aux différents besoins identifiés d
 - le Syndicat de la librairie française (SLF) qui regroupe aujourd’hui près de 700 librairies de toutes tailles, généralistes ou spécialisées, dont la vente de livres au détail constitue l’activité principale. Au cœur de ses missions figure la défense de la loi du 10 août 1981 relative au prix du livre qui a permis au marché du livre de se développer grâce à des réseaux de diffusion à la fois denses et variés. La multiplicité des canaux de diffusion permet de garantir la diversité de la création éditoriale en favorisant son accès auprès d’un large public sur l’ensemble du territoire. Le SLF a bénéficié en 2025 d’une subvention de 215 000 € pour mettre en œuvre un programme d’actions visant notamment à accompagner la modernisation et le développement ainsi que la promotion et le renforcement du travail qualitatif de la librairie indépendante.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 - Les autres subventions allouées au secteur de l’édition, des librairies et des professions du livre ont bénéficié principalement au projet FILEAS (150 000 €), à la promotion des actions en faveur des auteurs (150 000 €), à 4 structures soutenues à hauteur de 37 500 € au total (centre de promotion du livre jeunesse, Cité internationale de la bande dessinée, Lettres verticales, Villa Gillet), à EDRLab (100 000 €), à la Société civile des éditeurs de langue française (80 000 €), à l’École de la librairie (50 000 €), à la Charte des auteurs et illustrateurs jeunesse (45 000 €), à l’association de médiation des auteurs et des éditeurs de livres (AMAEL) (30 000 €), au syndicat national des auteurs et compositeurs (20 000 €) et à l’association RELIEF (15 000 €).
 
@@ -2143,7 +2081,6 @@ Le projet de création du portail national de l’édition accessible et adapté
 A ce titre, 480 000 € en AE et 1 250 000 € en CP ont été versés à la BnF en 2025, dont 770 000 € en CP en investissement, et 480 000 € en AE = CP en fonctionnement. Le plan national de numérisation de la presse ancienne a été lancé en 2024. En 2024, 4 394 250 € en AE et en CP ont été versés à la BnF dont 2 600 000 € en investissement et 1 794 250 € en fonctionnement. La BnF a initié la mise en œuvre du plan de numérisation de la presse ancienne, en s’appuyant sur son marché de numérisation existant, par l’acquisition d’équipements techniques et de développements informatiques préalables. Ce plan a fait l’objet d’une baisse de crédits importante en 2025, de sorte que seulement 531 150 € en AE et en CP de crédits d’investissement ont été versés à la BnF en 2025.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 Conformément à la recommandation formulée par la Cour dans le cadre de la note d’exécution budgétaire 2019, les crédits dédiés au livre et à lecture dans les différents programmes sont récapitulés dans les tableaux ci-dessous :
 
@@ -2186,7 +2123,6 @@ Conformément à la recommandation formulée par la Cour dans le cadre de la not
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t167 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Industries culturelles
@@ -2225,7 +2161,6 @@ Le plan en faveur des industries culturelles et créatives (ICC) s’est vu allo
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT (26 218 174 € en AE et 26 296 473 € en CP) Dépenses de fonctionnement courant (202 787 € en AE et 281 086 € en CP)
 
@@ -2280,14 +2215,12 @@ Les crédits d’intervention exécutés en 2025 pour le soutien à l’entrepre
 Les crédits d’intervention exécutés en 2025 en faveur de l’entrepreneuriat culturel correspondent au soutien à l’organisation de 5 déclinaisons régionales du forum Entreprendre dans la culture.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 SOUS-ACTION 05 : CENTRE NATIONAL DE LA MUSIQUE Crédits centraux (3 205 925 € en AE et CP)
 
 Outre le versement de la subvention pour charges de service public imputée sur les dépenses de fonctionnement, le CNM a reçu deux versements complémentaires. Le premier de 5 925 € en AE et CP au titre du financement de la prolongation de la mission de création d’un réseau national de disquaires indépendants confiée par le ministère à l’établissement en 2024, et le second de 3 200 000 € en AE et en CP afin d’opérer une compensation partielle du coût lié à l’organisation de la « France Music Week », coût assumé par le CNM.
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2335,7 +2268,6 @@ Outre le versement de la subvention pour charges de service public imputée sur 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 Le versement de 52 559 € au CNC correspond au financement de la protection sociale complémentaire des agents du CNC.
 
@@ -2390,7 +2322,6 @@ Le versement de 40 000 € en faveur de l’École nationale supérieure des sci
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t157 pages=81 -->
 - **Titre** : FISCALITE AFFECTEE AUX OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -2407,7 +2338,6 @@ Le versement de 40 000 € en faveur de l’École nationale supérieure des sci
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2422,7 +2352,6 @@ Dans le cadre du contrat d’objectifs et de performance (COP) 2022/2026, trois 
 Berceau historique de la BnF, le site Richelieu a bénéficié d’un projet de rénovation totale achevé en 2022, avec une ambition de modernité et d’ouverture plus large au public. En complément des salles de lecture Recherche, le public accède désormais à la salle Ovale, joyau architectural entièrement restauré, à la fois salle de lecture et lieu de visite et de découverte, en accès libre et gratuit. Le nouveau musée de la BnF dévoile près de 900 œuvres représentatives de la richesse des fonds de la Bibliothèque. Les très bons niveaux de fréquentation du site Richelieu continuent de démontrer la pertinence de ce projet (près de 699 000 lecteurs et visiteurs en 2025, ce qui représente une progression de près de 3 % par rapport à 2024). Plus généralement, en 2025, l’ensemble des sites de la BnF a accueilli plus de 1 900 000 visites (salles de lecture, musée, expositions, manifestations : +14 % par rapport à 2024). La BnF enregistre ainsi un nouveau record historique de fréquentation, avec près de 250 000 visites de plus que l’année précédente. Par ailleurs, 2025 a été marquée par une très bonne dynamique des usages distants, avec 48 millions de visites sur les sites de la BnF, Gallica et Retronews, dont 26 millions pour les seuls Gallica et Retronews. La mise en œuvre progressive de la collecte de documents nativement numériques permettra la continuité du dépôt légal, mission première de la BnF et socle historique de l’enrichissement des collections patrimoniales nationales. Après plusieurs années d’expérimentation, la loi n° 2021-1901 du 30 décembre 2021 « visant à améliorer l’économie du livre et à renforcer l’équité entre ses acteurs » est venue renforcer le cadre juridique de son action. Elle instaure en effet le dépôt légal des documents numériques. Dans l’attente de la publication du décret d’application, prévue pour la fin de l’année 2026, la BnF continue de procéder, sur la base de conventions, à des expérimentations avec des déposants volontaires (pour le livre numérique, la presse et la musique). L’année 2025 a par ailleurs été mise à profit par le ministère de la Culture et la BnF pour réaliser une large concertation avec les organisations professionnelles de différents secteurs concernés par le futur décret (presse, livre, son, multimédia et partitions). La construction d’ici à 2029 à Amiens d’un nouveau centre de conservation incluant la création d’un conservatoire national de la presse constitue le troisième grand projet du COP. A ce stade, le calendrier prévisionnel du projet est tenu. Après passage en Commission ministérielle des projets immobiliers (CMPI), la BnF et l’OPPIC ont, avec l’aval des tutelles, validé la phase d’avant-projet définitif (APD) fin octobre 2025 et notifié le marché d’intralogistique le 24 novembre 2025. L’année 2025 a également été consacrée à la rédaction du dossier de permis de construire et du dossier ICPE (« Installations classées pour la protection de l’environnement »). Dans le cadre de ce projet, la BnF a engagé un travail important sur les collections, notamment de presse. Les préoccupations de sauvegarde de ces documents fragiles nécessitent leur numérisation rapide et leur conservation au sein du futur pôle de conservation. La presse est également au cœur de la relation de la BnF avec ses publics (actions de valorisation, d’éducation artistique et culturelle et d’éducation aux médias, adaptation des outils numériques de recherche et de fouille des articles).
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2476,7 +2405,6 @@ La cartographie des risques et le plan d’actions en matière de contrôle inte
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. La subvention pour charges de service public (SCSP), fixée en LFI pour 2025 à 214,5 M€, a connu une hausse en LFI 2025 par rapport à la LFI 2024 (+2,9 M€) :
 
@@ -2503,7 +2431,6 @@ Les crédits de fonctionnement versés en 2025 sur le P334 intègrent par ailleu
 - 7 k€ en AE=CP du programme 361 du ministère de la Culture au titre d’une bourse de recherche sur les femmes de théâtre.
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -2549,7 +2476,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t151 pages=86 -->
 - **Titre** : TRESORERIE
@@ -2603,7 +2529,6 @@ La trésorerie s’établit à 70,33 M€, en forte progression (+17,7 M€) par
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t151 pages=87 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -2663,7 +2588,6 @@ La trésorerie s’établit à 70,33 M€, en forte progression (+17,7 M€) par
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses de personnel exécutées en 2025 s’élèvent à 166,13 M€, soit 99,5 % des prévisions de dépenses. Les dépenses de personnel augmentent de 3 M€ par rapport à 2024 en raison de causes exogènes à l’établissement (hausse des cotisations patronales, réforme de la protection sociale complémentaire, augmentation du coût des abonnements collectifs) et de facteurs plus structurels (hausse du GVT, hausse du CIA…).
 
@@ -2693,7 +2617,6 @@ Les dépenses de fonctionnement apparaissent en baisse par rapport au BI 25 (-2,
 L’année 2025 a été dominée par le déménagement temporaire de la Bpi du Centre Pompidou vers le bâtiment Lumière (12e arrdt de Paris), opération structurante qui a profondément reconfiguré l’organisation et les modalités d’action de l’établissement.
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 Le relogement a donc constitué un chantier prioritaire de l’établissement, conjuguant transfert de 7,76 km² de collections, réimplantation complète des fonds et continuité du service public. La désélection de 17 % des collections a été rendue nécessaire par la capacité d’accueil du bâtiment Lumière, inférieure à celle des espaces précédents de la Bpi ; elle a permis d’actualiser l’offre documentaire et d’améliorer sa lisibilité dans les nouveaux espaces. Cette recomposition a soutenu une ambition renouvelée en matière d’accueil, d’accessibilité et de qualité des parcours usagers, malgré une fréquentation temporairement affectée. Parallèlement, la programmation culturelle a été maintenue à un niveau élevé, grâce à un redéploiement des formats et des partenariats, notamment autour des festivals Effractions, Press Start et Cinéma du réel. La transformation a également été numérique, avec l’enrichissement des ressources en ligne, le lancement d’une application mobile et le développement de nouveaux formats éditoriaux. Ces évolutions ont été accompagnées par une politique active de ressources humaines, centrée sur la formation des agents et des 40 cadres de la Bpi, l’accompagnement au changement et la cohésion des équipes.
 
@@ -2708,7 +2631,6 @@ L’année 2025 a aussi marqué une étape de renouvellement important de l’é
 L’établissement dispose à présent d’une occasion majeure de formaliser sa trajectoire, avec la perspective d’élaboration d’un contrat d’objectifs et de performance, puis d’un projet scientifique, culturel, éducatif et social, en lien avec le projet Pompidou 2030. La mise en place de ces cadres stratégiques clarifiera les priorités, renforcera la coordination entre services et améliorera la visibilité à moyen et long terme. Elle favorisera également l’alignement avec les tutelles et la cohérence des actions à l’ensemble des niveaux de l’organisation.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t165 pages=90 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2745,7 +2667,6 @@ Par ailleurs, le ministère de la culture a accompagné la Bpi dans le cadre de 
 Enfin, 19 k€ en CP ont été versés depuis le P224 pour des dépenses au titre du financement des référentiels de la culture et de la découvrabilité des contenus.
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -2800,7 +2721,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur les 25,6 M€ de trésorerie constatée, 23,9 M€ sont fléchés sur les projets immobiliers de la Bpi (projet de rénovation de la bibliothèque et financement des loyers du lieu provisoire).
 
@@ -2867,7 +2787,6 @@ Sur les 25,6 M€ de trésorerie constatée, 23,9 M€ sont fléchés sur les pr
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 <!-- tableau id=p093-t298 pages=93 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2909,7 +2828,6 @@ Sur les 25,6 M€ de trésorerie constatée, 23,9 M€ sont fléchés sur les pr
 Les dépenses de personnel s’élèvent à 2,76 M€ en AE = CP. Le taux de consommation apparaît en légère diminution par rapport au CF 2024 du fait principalement de l’arrêt de recrutement des agents de rangement, d’accueil et de bulletinage en raison de l’opération de relogement.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses de fonctionnement, soit 4,6 M€ en AE et 8,9 M€ en CP, sont en hausse respective de 0,27 M€ en AE et +4,74 M€ en CP par rapport au CF 24. Les taux de consommation sont également en hausse, à 91 % en AE et 96 % en CP. Cette augmentation s’explique par les premiers décaissements du bail sur le site Lumière.
 
@@ -2941,7 +2859,6 @@ L’enveloppe d’investissement (1,5 M€ en AE et 2,8 M€ en CP) est exécut�
 Les premières années d’existence du Centre national de la musique (CNM), créé le 1er janvier 2020, ont été marquées par une extrême mobilisation pour secourir l’ensemble des structures de la filière musicale, massivement frappées par la crise sanitaire. En parallèle de cette mobilisation, l’établissement a poursuivi sa structuration administrative, en mettant en œuvre la fusion des cinq entités d’intérêt général dont il est né : Centre national de la chanson, des variétés et du jazz (CNV), Bureau Export de la musique française (Burex), Fonds pour la Création Musicale (FCM), Club action des labels et des disquaires indépendants français (CALIF), Centre d’information et de ressources pour les musiques actuelles (IRMA). En 2025 est entré en vigueur le nouveau règlement général des aides du CNM, adopté fin 2024 au terme d’une année de chantier concerté avec la filière de refonte de ses dispositifs d’intervention, et dont une première évaluation sera établie en 2026.
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 L’année 2025 se caractérise par la première année du mandat de Jean-Baptiste Gourdin, nommé président du CNM par un décret en date du 5 février 2025, à compter du 10 février 2025, et de Bérénice Ravache en tant que directrice générale déléguée à compter du 20 février 2025. Ils succèdent respectivement à Jean-Philippe Thiellay et Romain Laleix qui assuraient la direction de l’établissement depuis sa création. Sous l’impulsion du nouveau président du CNM a été lancé un chantier de refonte de la gouvernance de l’établissement, dans la continuité des recommandations de la Cour des comptes, lequel devrait aboutir en 2026. L’année 2025 a également été marquée par la première édition de la France Music Week, née de la volonté du président de la République d’accueillir en France un événement de portée internationale, avec pour ambition de replacer la France sur la carte de la musique mondiale et valoriser la création musicale française, dont l’organisation a été confiée par la ministre de la Culture au CNM. Gouvernance et pilotage stratégique
 
@@ -2972,7 +2889,6 @@ S’agissant du COP 2024-2028, de nouveaux indicateurs relatifs au soutien finan
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -2991,7 +2907,6 @@ Le CNM a par ailleurs bénéficié :
 - d’un transfert de 600 k€ du programme 185 du ministère en charge des affaires étrangères, au titre de son soutien pour les années 2025 et 2026.
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -3045,7 +2960,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 La trésorerie est en baisse compte tenu des décaissements attendus sur le Plan lieux, dont les recettes ont été encaissées en 2023 tandis que d’importants décaissements ont eu lieu en 2025 (12,7 M€ en AE et 9,5 M€ en CP).
 
@@ -3116,7 +3030,6 @@ La trésorerie est en baisse compte tenu des décaissements attendus sur le Plan
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 <!-- tableau id=p099-t342 pages=99 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3158,7 +3071,6 @@ La trésorerie est en baisse compte tenu des décaissements attendus sur le Plan
 L’augmentation des dépenses de fonctionnement est liée à la prise en charge par le CNM des dépenses liées à l’organisation de la France Music Week (4,8 M€). En neutralisant les dépenses de cette opération exceptionnelle, les dépenses de fonctionnement du CNM s’élèvent en 2025 à 7,4 M€, en économie de 1,2 M€ par rapport au prévisionnel initial de 8,6 M€.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 Le solde budgétaire, prévu en déficit au budget initial pour 2025, s’améliore en fin de gestion 2025 pour atteindre 1,78 M€, soit +7 M€ par rapport au budget rectificatif n° 3 pour 2025. Cet écart s’explique notamment par le dépassement de l’exécution des recettes de +5,8 M€ par rapport à la prévision du BR3, lié au fort dynamisme de la fiscalité affectée. Ce solde budgétaire excédentaire constitue toutefois un résultat artificiel compte tenu du reversement au budget général de l’État de la part écrêtée des recettes de la taxe sur la billetterie des spectacles vivants musicaux et de variétés (5,74 M€) au titre de 2024, ce décaissement n’étant pas enregistré en comptabilité budgétaire du fait qu’il n’a pas consommé de crédits de paiement budgétaires. En neutralisant ces 5,74 M€, le solde budgétaire ajusté est déficitaire à hauteur de -3,94 M€.
 
@@ -3192,7 +3104,6 @@ Le CNL a renouvelé son appui pour une plus grande sobriété énergétique de l
 L’établissement a également organisé de grands événements littéraires (Partir en livre, Nuits de la lecture, Quart d’heure de lecture national), proposé une programmation culturelle (tables rondes, conférences, masterclasses), mis en lumière la diversité créative et éditoriale avec le podcast Son livre et publié deux études (6e édition du baromètre Les Français et la lecture, Les adaptations cinématographiques et audiovisuelles de livres). L’établissement a poursuivi ses actions de sensibilisation au plaisir de lire et d’inclusion sociale par la lecture.
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3223,7 +3134,6 @@ Le contrat d’objectifs et de performance 2022/2026 a été approuvé par le co
 Les recettes du CNL proviennent en majorité de la subvention pour charges de service public (SCSP) dont le montant inscrit en LFI 2025 s’est élevé à 26,6 M€ (24,63 M€ nets de gel, dont les crédits placés en réserve ont été annulés en cours de gestion par le décret n° 2025-374 du 25 avril 2025 portant annulation de crédits, et diminués de 0,7 M€ au titre de la contribution de l’établissement à la maîtrise des dépenses publiques en début de gestion) ainsi que d’une subvention pour charges d’investissement (SCI) de 82 k€ (77,66 k€ net de gel). En LFI 2025, la SCSP a baissé de 2,24 M€ par rapport à la LFI 2024 (28,81 M€) en raison de la contribution de l’établissement à la maîtrise des dépenses publiques.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 Le CNL a par ailleurs reçu 1,1 M€ de crédits du programme 361, dont :
 
@@ -3246,7 +3156,6 @@ Par rapport au BI 2025, la SCSP évolue à la baisse du fait de plusieurs mouvem
 Le prélèvement de trésorerie apparaît en augmentation par rapport aux prévisions initiales (3,43 M€ contre 2,50 M€ au BI 2025)
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -3294,7 +3203,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 A fin 2025, les niveaux respectifs du fonds de roulement et de la trésorerie s’élèvent à 20,2 M€ (contre 18,6 M€ au BI 2025) et à 20,4 M€ (contre 20 M€ au BI 2025).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t151 pages=104 -->
 - **Titre** : TRESORERIE
@@ -3366,7 +3274,6 @@ A fin 2025, les niveaux respectifs du fonds de roulement et de la trésorerie s�
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 <!-- tableau id=p105-t320 pages=105 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3408,7 +3315,6 @@ A fin 2025, les niveaux respectifs du fonds de roulement et de la trésorerie s�
 Les dépenses de fonctionnement s’élèvent à 3,98 M€ en AE et 4,23 M€ en CP à fin 2025. La baisse par rapport au BI 25 (-0,414 M€ en AE et -0,234 M€ en CP) s’explique principalement par des économies réalisées en matière de communication, du report de certaines opérations de maintenance, immobilières et logistiques.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses d’investissement s’élèvent à 0,12 M€ en AE et 0,68 M€ en CP à fin 2025. Les écarts par rapport au BI 25 avec une baisse notamment en CP (-0,05 M€) sont résiduels.
 
@@ -3442,7 +3348,6 @@ Se rajoutent 3 ETPT hors plafond, correspondant à l’emploi d’apprentis, qui
 Après une année 2024 caractérisée par de nombreux succès en salles de cinéma, et notamment trois films français totalisant 25 millions d’entrées, l’année 2025 est marquée par un recul sensible de la fréquentation, avec environ 157 millions d’entrées enregistrées dans les établissements cinématographiques. La France conserve toutefois une fréquentation supérieure à celles des autres pays européens et la part de marché des films français (37,7 %) demeure conforme à l’objectif de politique publique porté par le Centre (38 %).
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 La moindre fréquentation des salles en 2025 a entraîné une baisse des recettes de la taxe sur les entrées en salles de cinéma (TSA), compensée par la croissance du marché de la vidéo à la demande, qui a dynamisé les recettes des taxes sur la vidéo (TSV). La diversité des taxes affectées constitue ainsi un amortisseur économique face aux fluctuations conjoncturelles ou aux mutations structurelles que peuvent connaître les secteurs cinématographique et audiovisuel. Ce modèle démontre ainsi une nouvelle année sa pleine efficacité pour garantir le financement de la politique de soutien portée par le Centre. En 2025, le CNC a poursuivi l’adaptation de ses aides aux enjeux économiques des filières du cinéma, de l’audiovisuel et de l’image animée. Il a approfondi plusieurs orientations fortes, au nombre desquelles :
 
@@ -3481,7 +3386,6 @@ Par décret du 5 février 2025, Gaëtan BRUEL a été nommé président du Centr
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -3517,7 +3421,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t141 pages=109 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3562,7 +3465,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p110-t130 pages=110 -->
 - **Unité** : (en milliers d'euros)
@@ -3615,7 +3517,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 <!-- tableau id=p111-t164 pages=111 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3670,7 +3571,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. Le schéma d’emploi est de -1 ETP.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Cinémathèque française
 
@@ -3695,7 +3595,6 @@ L’Assemblée générale extraordinaire réunie le 13 octobre 2025 a approuvé 
 Enfin, les objectifs définis par le contrat d’objectifs et de performance pour la période 2023-2025 sont en cours de mise en œuvre. Un avenant pour l’année 2026 a été d’ores et déjà signé laissant le temps d’établir un nouveau COP pour la période 2027-2031. Le plan pluriannuel d’investissement (PPI) dans sa version complète, intégrant l’ensemble des projets valorisés, a été présenté aux deux tutelles.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 ##### Financement de l’État
 
@@ -3719,7 +3618,6 @@ La subvention principale de la Cinémathèque de 20,8 M€ en 2025 est versée p
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -3759,7 +3657,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 <!-- tableau id=p115-t151 pages=115 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR

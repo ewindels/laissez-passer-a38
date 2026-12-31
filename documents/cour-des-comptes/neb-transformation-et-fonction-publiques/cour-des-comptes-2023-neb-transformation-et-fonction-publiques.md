@@ -91,7 +91,6 @@ Cette dynamique est liée à la pérennisation de certains fonds ou programmes, 
 [^1]: 1 Le programme 348 relève des ministères économiques et financiers (MEF), le programme 368, bien que sous la responsabilité du secrétariat général des MEF, relève du ministère de la transformation et de la fonction publiques.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Un taux d’exécution en AE en hausse mais une budgétisation initiale encore volontariste
 
@@ -146,7 +145,6 @@ Le programme 349 – Transformation publique7, créé en 2018 et placé depuis 2
 [^2]: 2 La mission a été nommée de 2018 à 2020 Action et transformation publiques. 3 La mission Action et transformation publiques comportait jusqu’en 2020 des crédits non soumis à la régulation budgétaire et bénéficiant d’une exonération de mise en réserve, en raison de la labellisation de l’intégralité des crédits par le GPI. 4 La DIE est une des directions de la direction générale des finances publiques. 5 Son intitulé évolue de « rénovation des cités administratives » à « performance et résilience du parc immobilier de l'État et de ses opérateurs ». 6 L’instruction n° 07-035-D8 du 19 janvier 2007 de la direction générale de la comptabilité publique définit la notion de cité administrative comme « un ensemble immobilier où sont logés au moins trois services administratifs, cette condition devant s’apprécier au regard de départements ministériels différents. » 7 Depuis le 1er janvier 2022, le programme Transformation de l’action publique est renommé Transformation publique. 8 La responsabilité du programme 349 « Fonds pour la transformation de l’action publique » a d’abord été dévolue à la Direction du Budget avant d’être transférée début 2021 à la Direction Interministérielle de la Transformation Publique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le programme 352 – Innovation et transformation numériques est placé sous la responsabilité de la directrice interministérielle du numérique (DINUM). Initialement support budgétaire du fonds pour l’accélération du financement des start-up d’État (FAST), ce programme agrège désormais deux actions : la première action continue de porter le FAST – tant en cofinancement qu’en financement direct de start-ups d’État par la DINUM – tandis que la seconde action cofinance, depuis 2021, le recrutement de profils rares dans le domaine de l’innovation numérique. Ce programme porte des moyens budgétaires limités, de l’ordre de 10 M€ par an, depuis sa création.
 
@@ -228,7 +226,6 @@ Les crédits ouverts sur la mission, dans la LFI pour 2023, s’élevaient à 81
 - au sein du programme 349, la pérennisation du FTAP, qui se voit en outre doté d’une nouvelle enveloppe de 120 M€ en 2023, avec une capacité d’engagement portée à 330 M€ en AE sur trois ans.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - au sein du programme 349, la création de deux nouvelles actions (Conseillers numériques France Service et Renouveau démocratique, qui se voient respectivement accorder 44 M€ et 0,1 M€).
 
@@ -285,7 +282,6 @@ Les simulations effectuées par la DIE établissent un montant total de 70 M€ 
 La DGAFP reconnait que les dépenses d’investissement en matière immobilière (RIA) ou de systèmes d’information (CISIRH) portées par le programme sont très touchées par l’inflation mais n’a pas effectué de simulation d’impact. Les dépenses de RIA étant liées à celles du programme 348, la prise en compte de l’évolution de l’indice BT01 pour calculer la programmation initiale aurait été utile.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La DITP indique ne pas avoir pris de mesures particulières en 2023 concernant l’inflation, y compris dans la conduite des projets mais l’inflation du coût global d’un projet constitue un facteur de risque potentiel identifié dans le cadre de la revue des projets réalisée par les directeurs d’investissement. Le FTAP ne prévoit pas d’ajustement de l’enveloppe allouée aux projet cofinancés. L’effet de l’inflation sur les projets FTAP est à supporter sur la part de financement sur fonds propre par les porteurs de projet. En cas de défaillance du cofinancement sur fonds propres, il peut être décidé de mettre un terme au cofinancement du projet sur le FTAP.
 
@@ -328,7 +324,6 @@ Source : Chorus, traitement Cour des comptes
 L’augmentation des montants de CP consommés entre 2022 et 2023 (+262,8 M€) est principalement le fait du programme 348 (+189 M€) et résulte des décaissements intervenus sur les principaux marchés globaux de performance attachés aux travaux de rénovation des cités administratives.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution des dépenses exécutées en M€
 
@@ -438,7 +433,6 @@ LFI (CP) Crédits disponibles (CP) Crédits exécutés (CP)
 Source : Chorus, traitement Cour des comptes
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Entre 2022 et 2023, les dépenses d’investissement ont considérablement augmenté sur l’ensemble de la mission (+162 M€), situation principalement imputable à la consommation des CP sur le programme 348 (234 M€), en raison des décaissements liés à l’exécution des programmes de travaux de rénovation des cités administratives.
 
@@ -502,7 +496,6 @@ Les crédits du programmes 368 sont considérés comme neutres, de même que ceu
 [^13]: 13 rapport sur l’impact environnemental du budget de l’état – octobre 2023
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Une formation des agents de l’État à la transition écologique en deux phases
 
@@ -545,7 +538,6 @@ La plateforme Trackdéchets (gérer la traçabilité des déchets en toute sécu
 [^16]: 16 Ces 6 projets et leurs porteurs sont : Forêt 4.0 (ONF), Contrôles automatisés des véhicules polluants (DGITM), Lidar Haute Densité (IGN), Observatoire de l’artificialisation des sols (DGALN), Trackdéchets (DGPR), Cube État (Ministère de la Transition écologique et de la Cohésion des territoires). 17 Les mesures favorisées dans le dossier de candidature sont notamment une politique d’achat écoresponsable, la réduction de la consommation d’énergie dans les bâtiments publics ainsi que l’économie circulaire et la maîtrise de l’empreinte carbone du numérique. Les candidats doivent préciser dans le dossier de candidature les actions, outils et mesures mobilisées pour assurer le respect de ces engagements aux différentes étapes de la vie du projet, soit lors de la conception, de la réalisation et de la gestion pérenne une fois le projet achevé. 18 La technologie Lidar Haute Densité permet de décrire le territoire en trois dimensions (sol, végétation et sursol artificiel) pour décupler la connaissance du territoire au service des politiques publiques. 19 Projet porté par l’observatoire de l’artificialisation des sols.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Le Challenge CUBE État (financement accordé en 2023), porté par le CEREMA (MTECT) et appuyé par la Direction de l’immobilier de l’Etat, vise à 10% d’économie d’énergie en moyenne dans les bâtiments de l’État et se fonde sur les expériences du Challenge Usage Bâtiment Efficace (CUBE), auquel quelques dizaines de bâtiments de l’État ont déjà participé20.  Le montant de cofinancement est de 12,3 M€.
 
@@ -611,7 +603,6 @@ Avec 302,3 M€ d’AE et 312,6 M€ de CP disponibles en 202321, le programme a
 [^22]: 22 S’agissant des RIA, la conjonction des retards dans l’exécution des travaux, des pénuries de matériaux de construction ainsi que de la hausse du coût des matériaux, entraînera vraisemblablement des surcoûts en matière de travaux en 2023 et 2024. Les principaux écarts portent sur les activités suivantes :
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B. Une budgétisation initiale de l’action sociale interministérielle qui doit être améliorée
 
@@ -663,7 +654,6 @@ Le dispositif d’aide à l’installation des personnels de l’État (AIP) est
 [^23]: 23 L’issue de l’enquête de satisfaction menée en 2023 auprès d’un échantillon représentatif de 10 000 bénéficiaires du titre CESU-garde d’enfants 0-6 ans, le taux de satisfaction (CESU garde d’enfants 0-6 ans) a atteint un niveau très satisfaisant de 96 % en 2023 (contre 95 % l’année dernière).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Versée sous la forme de chèques emploi-service universels préfinancés, cette prestation est
 
@@ -720,7 +710,6 @@ L’exercice 2023 est marquée par la poursuite du chantier d’harmonisation de
 [^24]: 24 Le plafond d’emplois autorisé en LFI est de 454 ETPT (197 agents, 155 élèves et 102 stagiaires des cycles préparatoires).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### D. Une attractivité limitée des classes « Prépa Talents »
 
@@ -767,7 +756,6 @@ La LFI 2023 a rouvert 15,9 M€ correspondant aux autorisations d’engagement a
 [^27]: 27 Il convient d’ajouter 81 000€ pour la participation d’un ministère au dispositif Résilience II 28 Incluant reports de crédits, crédits ouverts en LFR et décrets de transfert. 29 Incluant crédits ouverts en LFI, reports de crédits, crédits ouverts en LFR et décrets de transfert.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : trajectoires d’ouverture et de consommation des AE depuis le lancement du programme 348
 
@@ -804,7 +792,6 @@ La Cour recommande donc que, dans ce contexte d’inflation des coûts, la DIE s
 Le programme 349 se décline en quatre actions, la première consacrée au Fonds pour la transformation de l’action publique, la deuxième finançant l’accompagnement du changement de l’action publique concernant les crédits de fonctionnement, hors titre 2, de la direction interministérielle de la transformation publique (DITP), la troisième pour financer les
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Conseillers numériques France Services32 (dotée en LFI de 44 M€ en AE et en CP), et la quatrième pour soutenir le Renouveau démocratique (dotée de 0,1 M€ en AE et en CP).
 
@@ -855,7 +842,6 @@ Les méthodes et outils innovants pour évaluer l’impact des projets, créés 
 La création en juillet 2020 du ministère de la transformation et de la fonction publiques regroupant l’ensemble des services de l’État sur ces thématiques invite à ce qu’un effort similaire de regroupement soit engagé sur la maquette budgétaire. Une première étape a déjà été engagée avec l’adjonction du programme 148 - Fonction publique à la mission renommée Transformation et fonction publiques.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Un mouvement inverse serait à réaliser pour fusionner les crédits du programme 352 - Innovation et transformation numériques et du programme 129 - Coordination du travail gouvernemental porté par le secrétariat général du gouvernement. En effet, le programme 129 est le programme support de la DINUM ; il portait jusqu’en 2019 la plupart des dépenses, désormais mises en œuvre par le programme 35233. Ainsi que la Cour le rappelait en 2021 et 2022, « la valeur ajoutée du portage de ces crédits par un programme spécifique et distinct du programme 129 semble donc limitée »34.
 
@@ -894,7 +880,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -926,7 +911,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- p. 47 -->
 

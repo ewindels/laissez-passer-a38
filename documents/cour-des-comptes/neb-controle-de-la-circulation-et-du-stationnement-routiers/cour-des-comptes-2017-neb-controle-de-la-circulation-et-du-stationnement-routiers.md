@@ -32,7 +32,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Compte d’affectation spéciale
 
@@ -49,14 +48,12 @@ errata: []
 ###### Programme 755 – Désendettement de l’État (Ministère de l’économie et des finances – Direction du budget)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 3 -->
 
 ## Synthèse
 
 #### Les principales données du CAS
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 5 -->
 
 #### Les principales observations
 
@@ -77,7 +74,6 @@ Les difficultés de la programmation budgétaire (estimation des recettes, déca
 Par ailleurs, conformément à la recommandation n°2 de la Cour sur la gestion 2016, les conséquences sur le CAS de l’entrée en vigueur au 1er janvier 2018 de la loi MAPTAM, qui conduit à dépénaliser et décentraliser la gestion du stationnement payant, ont été anticipées.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Enfin si les indicateurs de performance reflètent correctement l’activité de verbalisation et son traitement jusqu’à l’émission des avis de contravention, ils ne permettent pas d’évaluer globalement la chaine de traitement jusqu’au paiement de l’amende, ce qui ne permet pas de faire un lien direct entre les dépenses et les recettes du CAS.
 
@@ -102,7 +98,6 @@ Concernant le programme 751, le décalage entre AE et CP est supérieur en 2017 
 2- Anticiper les effets de la décentralisation et de la dépénalisation du stationnement payant au 1er janvier 2018 sur le programme 754. Évaluer l’efficacité des dépenses portées par ce programme au regard des objectifs stratégiques de la mission à laquelle elles se rattachent.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 7 -->
 
 La loi de finances rectificatives 2016 (article 78) a précisé les modalités de compensation des pertes de recettes des collectivités territoriales au titre de la décentralisation du stationnement payant qui entrera en vigueur au 1er janvier 2018. Des simulations ont été effectuées par la DGCL permettant d’anticiper concrètement les mécanismes de compensation, notamment en Ile-de-France.
 
@@ -117,7 +112,6 @@ Cette recommandation n’a pas été suivie. Si le programme 752 a été intégr
 Compte tenu d’évolutions plus importantes attendues dans les prochaines années sur le CAS, liées notamment à la mise en œuvre de la loi de dépénalisation et de décentralisation du stationnement payant, la stabilité à court terme de l’architecture du CAS a été privilégiée.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 4-Prévoir dès que possible une réorganisation en profondeur du CAS dont le fonctionnement actuel ne répond pas au principe de spécialité défini à l’article 21 de la LOLF [2012]1
 
@@ -138,7 +132,6 @@ Au titre de la gestion 2017, quatre recommandations sont effectuées :
 [^1]: 1 L’analyse budgétaire 2016 du compte d’affectation spéciale avait conduit la Cour à renouveler cette recommandation, déjà formulée depuis plusieurs années. Elle avait été incluse dans le référé effectué en 2016 par le premier président et continue donc de faire l’objet d’un suivi bien qu’elle n’ait pas été reprise strictement en ces termes en 2017.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 9 -->
 
 ## Sommaire
 
@@ -161,7 +154,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 42 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 43
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -176,7 +168,6 @@ Ce compte d’affectation spéciale connaitra en 2018 et surtout en 2019 des mod
 [^2]: 2 Loi n°2005-1719 du 30 décembre 2005 3 Loi du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 11 -->
 
 Cette réforme dont l’impact a été préparé en 2016 et 2017 n’a cependant pas d’incidence sur la gestion du CAS en 2017.
 
@@ -195,7 +186,6 @@ En 2017, l’architecture du CAS a été modifiée par la suppression du program
 - le programme 755 Désendettement de l’État, dont le responsable est le sous-directeur de la 5ème sous-direction à la direction du budget (DB).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # 1. LES RESULTATS DE L’EXERCICE
 
@@ -276,7 +266,6 @@ et crédits P 753 170 M€
 [^53]: 53 % 47 %
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 13 -->
 
 ### 1.2 Le solde
 
@@ -307,7 +296,6 @@ Tableau Cour des comptes – Données DB
 Ce solde s’explique comme les autres années, par le décalage dans le programme P-754 entre les recettes définies en LFI, et les dépenses qui reposent sur les recettes réelles de l’année N-1 (et non les recettes prévisionnelles de l’année N), sauf pour une part marginale de 64 M€, attribuée par le comité des finances locales aux départements et aux métropoles en novembre de l’année N. La majorité des recettes est répartie dès le mois de février de l’année N, à une date où seule les données des recettes de l’année N-1 sont connues.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Ce décalage a été généré dès la création du CAS en 2011, puisque le versement a été effectué en 2011 à partir du prélèvement sur recettes (PSR) « amendes » et non pas à partir des crédits ouverts sur le programme 754.
 
@@ -330,7 +318,6 @@ La majorité des autres recettes (AF issues des modes de verbalisation autres qu
 [^4]: 4 Rapport annexé au PLF 2018 conformément à l’article 160 de la LFI 2017 : « Rapport précisant l’utilisation par l’AFIFT et par les collectivités locales des recettes qui leur sont versées par le compte d’affectation spéciale « Contrôle de la circulation et du stationnement routier » ».
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 15 -->
 
 ##### 1.3.2 Hypothèses budgétaires : une sous-estimation des recettes pour la seconde année consécutive
 
@@ -347,7 +334,6 @@ Les recettes des AF issues de la verbalisation par radar sont calculées par la 
 Ces taux sont pour partie minorés. En effet, le taux de paiement a été évalué à 79 % en 2017 pour les infractions de véhicules immatriculés en France et à 46 % pour les infractions de véhicules immatriculés à l’étranger. Il est pourtant de 78 % depuis deux ans pour l’ensemble des infractions relevées.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par ailleurs, le taux de transformation des messages d’infraction en avis de contravention a été évalué à 63 %. Son point le plus bas (69 % en 2016) était pourtant considéré comme une exception et a été redressé à 75 % en 2017.
 
@@ -360,7 +346,6 @@ Les recettes alimentant la section 2 sont calculées sur la base du constat des 
 Au total pour la section 2, l’exécution 2017 s’élève à 1 153,7 M€, affichant une hausse de 13 % des recettes d’amendes forfaitaires hors contrôle automatisé et de 4 % des recettes d’amendes forfaitaires majorées par rapport à l’exécution 2016.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 17 -->
 
 ##### 1.3.3 Recettes exécutées : une augmentation de 9 % du total des recettes issues des amendes et de 7 % des recettes du CAS
 
@@ -399,7 +384,6 @@ Les recettes du programme 7515 se sont élevées à 249 M€ en LFI 2017 en prog
 [^5]: 5 L’intégration du programme 752 en 2017 est pris en compte sur l’ensemble de la période.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - par l’augmentation des crédits pour l’action 4 du programme (ancien programme 752) qui concerne le fichier national du permis de conduire ; elle s’explique par la nécessité de maintenir et faire évoluer le système national du permis de conduire (SNPC) à la suite de l’abandon du projet FAETON.
 
@@ -424,7 +408,6 @@ Ils se sont élevés à 743,7 M€ en 2017, en hausse de 7 % par rapport à 2016
 Les crédits répartis en 2017 par le comité des finances locales en vue de financer des opérations destinées à améliorer les transports en commun et la circulation6, sont cependant les crédits de l’année 2016, hormis 64 M€ affectés en novembre 2017.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 19 -->
 
 ###### 1.3.3.4 Programme P755
 
@@ -445,7 +428,6 @@ Les programmes 755 et 754 fonctionnent comme des supports de reversement budgét
 [^6]: 6 Conformément à l’article L.2334-24 du code général des collectivités territoriales (CGCT).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Tableau n° 3 : Évolution des dépenses en LFI (en M€)
 
@@ -479,7 +461,6 @@ L’action 1 « Dispositifs de contrôle », représente 51,2 % des dépenses du
 [^7]: 7 L’effet de l’intégration du programme 752 dans le programme 751 a été neutralisé
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 21 -->
 
 - l’augmentation induite des dépenses de maintien en condition opérationnelles : 65 M€
 
@@ -498,7 +479,6 @@ L’action 4 « Fichier national du permis de conduire » (11,2 % du programme) 
 Les dépenses prévisionnelles du programme 753 ont fait l’objet d’une simple reconduction (26,2 M€) des crédits 2016, aucune évaluation précise de l’ensemble des dépenses n’ayant été effectuée. Le programme 751 absorbe de fait une partie des dépenses (entretien du bâtiment de Rennes, frais d’éditique…) nécessaires à la mise en œuvre du programme 753. Selon les données transmises par la délégation à la sécurité routière, les dépenses liées au PVe peuvent être estimées à 31,2 M€ :
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - 18,6 M€ correspondent aux dépenses directes imputables au PVe : éditique (impression, mise sous pli, affranchissement), équipements (fonds de concours Néo et marchés PVe et paiement immédiat) et centre d'appel ;
 
@@ -529,7 +509,6 @@ En l’état, l’affectation des recettes et des dépenses du programme 753 ne 
 Compte tenu de la programmation budgétaire des différents programmes, l’analyse de l’adéquation entre les dépenses prévisionnelles, les dépenses réelles et les crédits disponibles est surtout pertinente pour le programme 751.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 23 -->
 
 ###### 1.4.2.1 Programme 751 : Des dépenses en CP inférieures aux prévisions et aux crédits disponibles, des reports importants
 
@@ -548,7 +527,6 @@ En AE les crédits engagés correspondent aux prévisions (écart de 2 % par rap
 On observe une augmentation du décalage entre les crédits consommés en AE et CP, par rapport à la gestion 2016. Ce point avait l’objet d’une recommandation de la Cour au titre de la gestion 2015 où il s’élevait à 101,5M. En 2016 la Cour appelait à poursuivre la réduction du décalage entre AE et CP, qui avait été limité à 13,4 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En 2017 ce décalage s’élève à 23,68 M€. Dans un contexte de modification importante du parc des radars, la programmation des crédits en AE=CP, retenue pour le programme depuis la création du CAS ne semble pas adaptée. Si l’article 49 de la loi de finances de 2006 créant le CAS ne distingue pas entre les crédits en AE et CP, rien ne s’oppose à une programmation différente en AE et CP, plus respectueuse de la réalité de la programmation des opérations conformément à l’article 12 de la LOLF.
 
@@ -569,7 +547,6 @@ Les restes à payer du fichier national du permis de conduire concernent essenti
 Le programme 754 porte des dépenses de titre 6 (dépenses d’intervention). Les crédits figurant sur ce programme proviennent des recettes de la section 2, selon le processus décrit supra. Ces dépenses sont effectuées chaque année selon le niveau des recettes encaissées au titre de l’année précédente. Les sommes affectées au programme 754 sont attribuées, dans leur totalité et conformément aux modalités fixées par la loi, aux communes et aux groupements de communes, selon le nombre d’amendes dressées sur le territoire de chaque collectivité concernée au cours de l’exercice N-2 (hormis pour les communes de moins de 10 000 habitants qui reçoivent les crédits sur projet accepté par le conseil départemental), et aux départements en fonction de la longueur de leur voirie
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 25 -->
 
 En 2017, les dépenses se sont élevées à 670 310 751 € en AE et à 669 552 455 € en CP, en augmentation de 5,2 % et 5 % par rapport à 2016 (637,28 M€ en AE et 637,59 M€ en CP), en cohérence avec la hausse des recettes des amendes entre 2015 et 2016. Elles sont effectuées chaque année au cours de deux répartitions
 
@@ -595,7 +572,6 @@ Source DGCL.
 La différence de 758 296 € entre les AE et les CP consommés en 2017 résulte des crédits restants à consommer au 31 décembre 2017 pour un montant de 758 296 € en CP : 718 753 € en CP n’ont pas été consommés par la préfecture de Seine-et-Marne au titre des amendes radars 2017 et 39 543 € n’ont pas été consommés par la préfecture de la Guadeloupe au titre de la répartition 2016 pour les communes de moins de 10 000 habitants
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 (39 543 €). Les AE ayant été engagées tardivement au mois de décembre, les DRFIP n’ont pas pu traiter intégralement les CP au 31 décembre 2017.
 
@@ -631,7 +607,6 @@ La perte de recettes sur l’État a été anticipée par une modification de l�
 La loi de finances rectificatives 2016 (article 78) a précisé les modalités de compensation des pertes de recettes des collectivités territoriales au titre de la décentralisation du stationnement payant qui entrera en vigueur au 1er janvier 2018. (Voir partie « Suivi des recommandations »). Il convient de souligner que les conséquences sur le CAS seront progressives, les recettes distribuées aux collectivités locales en 2018 étant fondées sur les recettes 2017. 2018 doit donc être analysée comme une année de transition dans laquelle les collectivités locales percevront les recettes du forfait post stationnement (FPS) et les recettes 2017 issues des amendes de circulation et de stationnement.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 27 -->
 
 Concernant l’ANTAI, la loi MAPTAM offre aux communes la possibilité d’assurer une gestion directe du forfait post stationnement ou de passer par l’ANTAI pour faire envoyer au domicile du redevable le forfait post stationnement. Dès lors que la phase de recouvrement forcé est enclenchée au bout des trois mois de délai accordés pour le paiement spontané, le traitement des impayés revient exclusivement à l’État, et en ce cas, l’ANTAI est en charge de l’émission du titre exécutoire pour l’ensemble des communes.
 
@@ -646,7 +621,6 @@ Au total, malgré une augmentation des dépenses prévisionnelles 2018 de l’AN
 Comme en 2016, les crédits disponibles en 2017 sont supérieurs aux dépenses et aux crédits votés en LFI. Les perspectives ouvertes par l’achèvement de l’application du plan gouvernemental de décembre 2015, dont de nouvelles mesures seront appliquées en 2018 (achèvement de l’implantation des radars, développement des radars leurre, externalisation des radars embarqués), laissent présager une augmentation des recettes, d’autant que de nouvelles mesures (limitation à 80 km/heure sur certaines portions de routes départementales) se profilent. Par ailleurs, la disponibilité des radars est conforme aux prévisions depuis plusieurs années et des progrès sont effectués dans les relations avec les pays étrangers, ce qui augmente le taux de transformation des avis d’infraction en avis de contravention et in fine le taux de paiement. Enfin les difficultés rencontrées en 2016 pour assurer dans de bonnes conditions la transformation des avis d’infraction radar en avis de contravention (69 % de transformation en 2016) ont été résolues en 2017 (taux de transformation supérieur à 75 %)8.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Dans ce contexte, les perspectives de recettes issues des amendes de sécurité routière sont en augmentation prévisionnelle sur 2018 (927,8 M€ en LFI 2018 pour les AF radar contre 844 M€ en LFI 2017).
 
@@ -665,7 +639,6 @@ Le taux de paiement au stade de l’AFM12 pour le contrôle automatisé s’él�
 [^8]: 8 Analyse développée dans le rapport public annuel de la Cour des comptes 2018, tome 2, chapitre IV « La gestion des amendes de circulation : une dématérialisation achevée, des insuffisances à surmonter ». 9 Les données figurant dans les paragraphes ci-dessous sont actualisées par rapport à celles figurant dans le rapport public annuel de la Cour des Comptes 2018 précité. 10 Incluant la France et les pays étrangers partenaires ou non. 11 Incluant la France et les pays étrangers partenaires ou non. 12 Incluant le France et les pays étrangers partenaires ou non.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 29 -->
 
 Le taux global de paiement des amendes calculé dans le programme 15613 est en diminution (79,35 % en 2014, 76,88 % en 2015, 75,34 % en 2016, prévision de 76 % en 2017 dans le PLF 2018 ) sans qu’aucune perspective d’amélioration soit prévue à court terme, la cible étant de 76 % en 2020.
 
@@ -676,7 +649,6 @@ La soutenabilité du CAS pourrait devenir plus aléatoire si la politique de sé
 [^13]: 13 Programme « gestion fiscale et financière de l’État et du secteur public ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 # 2. LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -707,7 +679,6 @@ Le budget de l’ANTAI est essentiellement abondé par les subventions des progr
 En 2017, les subventions versées à l’ANTAI se sont élevées à 108,2 M€ (82 M€ sur le programme 751 et 26,2 M€ sur le programme 753), en baisse de 10,7 M€ par rapport en 2016. Ce montant représente 11,7 % de la dépense totale constatée en 2017 pour les programmes 751, 753 et 754 et 42,6 % de la dépense des seuls programmes 751 et 753.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 31 -->
 
 Les subventions versées à l’opérateur s’élevaient à 118,9 M€ (92,7 M€ via le programme 751 et 26,2 M€ via le programme 753) en 2016, soit 13,2 % des dépenses des programme 751,753 et 754.
 
@@ -722,7 +693,6 @@ Le décret de création de l’ANTAI a été modifié par le décret n° 2017-11
 Ce contexte d’évolution du décret sur les missions de l’ANTAI a été l’objet d’échanges fournis entre l’ANTAI et sa tutelle, le décret de 2017 apparaissant comme un compromis entre une extension des missions de l’ANTAI à l’automatisation des process des infractions bien au-delà de la seule sécurité routière et une spécialisation de l’Agence sur la seule sécurité routière, qui aurait pu intégrer d’autres dimensions de cette politique (traitement statistique).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le délégué à la sécurité routière a exercé en 2017 comme en 2016 une tutelle rigoureuse de l’agence. Un nouveau contrat d’objectif et de performance a été signé pour les années 2016-2019. Une lettre d’objectif annuel est désormais envoyée au directeur de l’ANTAI (lettre du 23 juin 2017 pour l’année 2017) et des réunions régulières sont organisées entre le DSR et l’ANTAI.
 
@@ -748,7 +718,6 @@ Entre 2015 et 2017, les dépenses de l’Agence, malgré une augmentation de l�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 33 -->
 
 Les dépenses de fonctionnement et d’intervention (94,3 M€ en CP) constituent le premier poste de dépenses correspondant pour l’essentiel aux dépenses d’éditique, d’exploitation informatique et de support (gestion du centre national de traitement -CNT et dépenses courantes de l’agence). Elles intègrent par ailleurs les remboursements de personnels mis à disposition ou affectés (programmes 176 et 152) qui sont en nette diminution compte tenu de leur transfert progressif en titre 2. La diminution des dépenses est également expliquée par la diminution des coûts de traitement des avis de contravention (de 4,69 € en 2012, de 3,02 € en 2016 et de 2,77 € en 2017).
 
@@ -763,7 +732,6 @@ En rupture avec la tendance à la stabilisation des dépenses observées entre 2
 L’ANTAI a connu une augmentation de ses effectifs au cours des dernières années correspondant d’une part au renforcement du pilotage des marchés de l’agence pour faire face à l’allotissement du marché CNT4 et d’autre part à l’augmentation de ses missions.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t232 pages=34 -->
 - **Titre** : Tableau n° 10 : Évolution du plafond et du schéma d’emplois
@@ -793,7 +761,6 @@ L’évolution de la masse salariale de plus de 13 % (de 2,79 M€ en 2016 à 3,
 L’ANTAI bénéficie également de 4 agents mis à disposition contre remboursement ne figurant pas au plafond d’emplois de l’agence et portées par d’autres programmes : - un officier de gendarmerie remboursé au programme 152 « Gendarmerie nationale » ; cet emploi correspond aux travaux de correspondance entre les PVe et NEO gend ; - trois inspecteurs des finances publiques remboursés au programme 156 - Gestion fiscale et financière de l'État et du secteur public local au titre du projet Rocade. Il convient de souligner que la récente décision de mise en attente du projet dans la perspective d’une redéfinition de son périmètre appelle une décision rapide sur l’affectation de ces personnes. Alors que leur affectation tardive et a eu pour conséquence de retarder l’engagement du projet, leur maintien à l’agence ne saurait perdurer sans décision confirmant l’attribution d’un projet de rénovation du logiciel de recouvrement des amendes à l’ANTAI.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 35 -->
 
 # 3. LA QUALITE DE LA GESTION
 
@@ -810,7 +777,6 @@ Cependant, en application de l’article 160 de la LFI pour 2017, un rapport a �
 S’agissant de l’AFIFT, ce rapport mentionne la part du produit des amendes radars (environ 400 M€) dans le total des recettes de l’agence (plus de 2 Md€ en 2016). Il indique que « l’agence contribue de façon significative à la lutte contre l’insécurité routière par les investissements qu’elle finance, bien au-delà des recettes issues du CAS ». À l’appui, le rapport fournit la liste des investissements de développement et de modernisation du réseau routier, financés en 2016 par l’AFIFT pour un montant total de 780 M€. Il n’isole pas la part des investissements visant spécifiquement la lutte contre l’insécurité routière et financés par le produit des amendes radars, estimant que toute dépense d’infrastructure contribue à la diminution de l’insécurité routière. Aucune classification ni aucune étude d’impact ne permet cependant d’évaluer la contribution effective des différents travaux cités à la politique de sécurité routière.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En ce qui concerne les recettes du CAS affectées aux collectivités locales par l’intermédiaire du programme 75414, le rapport fournit la répartition du produit des amendes entre les départements. Sur l’utilisation qui en est faite par les collectivités au regard des dispositions prévues par les textes15, qui n’ont pas toutes un lien direct avec la lutte contre l’insécurité routière, le rapport fournit une répartition par nature d’opération, établie à partir de la synthèse des décision d’attribution de crédits des conseils départementaux. Cette étude se limite donc aux communes de moins de 10 000 habitants.
 
@@ -827,7 +793,6 @@ Enfin la gestion de certains programme présente des difficultés :
 [^14]: 14 Pour les communes et EPCI de plus de 10 000 habitants, les délégations de crédits sont effectuées directement en fonction du nombre de contraventions émises sur leur territoire ; pour les communes et EPCI de moins de 10 000 habitants, le conseil départemental arrête la liste des bénéficiaires en fonction du coût et de l’urgence des travaux présentés, sur la base d’une enveloppe de crédits transmises par la préfecture. 15 Les dotations versées aux collectivités territoriales à partir du programme 754 doivent être utilisées, en vertu du CGCT (article R.2334-12) pour financer des opérations concernant la circulation routière au sens large (étude et mise en œuvre plans de circulation, création de parcs de stationnement, installation et développement de signaux lumineux et de la signalisation horizontale, aménagement de carrefours, etc.) mais aussi les transports en commun
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 37 -->
 
 - le fait de dissocier les programmes 207 - Sécurité et éducation routière, inclus dans la mission Sécurités et les programmes 751 et 753, trois programmes sous la responsabilité du délégué à la sécurité routière, mérite également réflexion. En effet, la répartition de certaines dépenses entre les programmes 207 et 751 relève autant de la disponibilité des crédits que d’une logique d’affectation par nature, compte tenu de l’objet des programmes. Ainsi le CBCM16 recommandait un rattachement au programme 751 des dépenses prévisionnelles de communication de fin d’année assumées par le programme 207 en 2017, en raison de marges de manœuvre supérieures en fin d’année du programme 751. Cette constatation n’a pas été contestée par la DSR et des corrections ont été apportées dans l’affectation de ces dépenses en LFI 2018.
 
@@ -840,7 +805,6 @@ L’ensemble des données utilisées pour ce paragraphe pour l’année 2017 son
 [^16]: 16 Avis du 25 janvier 2017 sur la programmation initiale des crédits du programme 207 « Sécurité et éducation routière » 17 Document de politique transversale et rapport annexé au PLF sur l’utilisation par l’AFIFT et par les collectivités territoriales des recettes qui leur sont versées au titre du CAS qui devrait alors être revu en conséquence.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### 3.2.1 Des indicateurs globalement adaptés pour évaluer la chaîne de traitement de la verbalisation à l’envoi de l’avis de contravention
 
@@ -863,7 +827,6 @@ Concernant les retrait et réaffectation de points, l’analyse en 2017 est comp
 [^18]: 18 L’ONISR (observatoire national interministériel de la sécurité routière) fait réaliser des mesures de vitesse sur un panel de 215 points situés sur les différents réseaux routiers (autoroutes, routes hors agglomérations, voies urbaines). Ces mesures sont indépendantes de celles réalisées par les forces de l’ordre, en particulier celles réalisées par les dispositifs de contrôle automatisé. 19 Les lettres d’information sont éditées et adressées aux titulaires du permis de conduire par l’Imprimerie nationale, pour le compte du ministère de l’intérieur
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 39 -->
 
 Entre 2016 et 2017, le nombre de lettres de restitution de points a également augmenté (+ 16,5 %).
 
@@ -880,7 +843,6 @@ La pertinence du rapport ACO/MIF pour évaluer la qualité de la chaine de trait
 (délégation à la sécurité routière), afin d’informer le conducteur d’un retrait ou d’une restitution sur le capital de points de son permis de conduire. Elles sont comptabilisées sur la base des lettres effectivement expédiées par l’Imprimerie nationale. 20 Il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain en état de fonctionnement et le nombre d’équipements de terrain mis en service. Ce ratio est calculé tous les jours de l’année et fait l’objet d’une moyenne arithmétique. 21 Pour les seuls véhicules français.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Cette cible est cependant faible par rapport à la cible et à la réalité de transformation des infractions émises par PVe (96 %). Les raisons en sont connues : difficulté de lecture des plaques d’immatriculation, capacité technique des radars, etc.
 
@@ -899,12 +861,10 @@ Aucun indicateur ne permet d’évaluer l’ensemble de la chaîne de la verbali
 - l’ANTAI a pris différentes mesures depuis 2015 pour faciliter les paiements directs avant majoration (diversification des modes de paiement, centrale d’appel…). Aucun indicateur de performance dans le CAS ne permet d’évaluer l’efficience de cette action. Un indicateur serait d’autant plus intéressant que les résultats 2017de paiement direct sont décevants (cf. supra « Soutenabilité budgétaire »).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 41 -->
 
 -enfin le DSR souligne que la responsabilité du paiement incombe à la DGFIP. Les recettes du CAS résultant effectivement des encaissements de la DGFIP, un indicateur co-construit avec la DGFIP aurait toute sa pertinence. Il permettrait d’alimenter une réflexion et si nécessaire des études conjointes permettant d’expliquer les différences importantes entre les taux de paiement selon le type de verbalisation.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ## 4. LES RECOMMANDATIONS DE LA COUR
 
@@ -929,7 +889,6 @@ La loi de finances rectificatives 2016 (article 78) a précisé les modalités d
 Par ailleurs, conformément à l’article 160 de la LFI pour 2017, un rapport a été présenté par le Gouvernement, en annexe générale au projet de loi de finances pour 2018, sur l'utilisation par l'Agence de financement des infrastructures de transport de France (AFIFT) et par les collectivités territoriales, du produit des recettes qui leur est versé par le compte d'affectation.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION CONTRÔLE DE LA CIRCULATION DU STATIONNEMENT ROUTIERS 43 -->
 
 Ce rapport, qui constitue un premier élément de réponse à la recommandation, nécessite certaines améliorations. Il fait l’objet d’une recommandation spécifique au titre de la gestion 2017
 
@@ -952,7 +911,6 @@ Au titre de la gestion 2017, quatre recommandations sont effectuées :
 2- Définir une programmation différente en AE et en CP sur le programme 751
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 3- - Sans préjudice d’une réorganisation en profondeur ultérieure du CAS, supprimer son partage formel en deux sections et poursuivre la réduction du nombre de ses programmes, source de complexité sans justification.
 

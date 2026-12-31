@@ -30,7 +30,6 @@ errata: []
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ### Les dépenses fiscales
 
@@ -81,7 +80,6 @@ CICE
 Source : annexes Voies et moyens (tome II) des PLF 2015 et 2016
 
 <!-- p. 3 -->
-<!-- entete-page: LES DÉPENSES FISCALES 3 -->
 
 ### Synthèse
 
@@ -102,7 +100,6 @@ En conséquence de la montée en charge du CICE plus rapide que prévu, le monta
 Le dépassement des plafonds ne s’est toutefois traduit par aucune mesure d’ajustement.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Le plafond de dépenses fiscales apparaît par ailleurs critiquable dans sa définition (il est calculé selon les méthodes du PLF 2013, ce qui oblige à corriger les changements de méthode sur plusieurs années) et dans sa mise en œuvre (il n’est pas corrigé des changements de périmètre contrairement aux plafonds des normes qui s’appliquent aux crédits budgétaires). La Cour formule une nouvelle recommandation invitant à établir, à l’image de celle qui s’applique aux dépenses budgétaires sous norme, une charte de budgétisation pour les dépenses fiscales et les crédits d’impôt.
 
@@ -119,7 +116,6 @@ La Cour a formulé trois recommandations au titre de l’année 2014.
 La première invitait l’administration à procéder à l’évaluation exhaustive des dépenses fiscales au cours des cinq années de la loi de programmation 2015-2019. L’administration n’y est pas favorable au motif que les dépenses fiscales sont désormais incluses dans le champ des revues de dépenses. La Cour reconduit néanmoins sa recommandation, estimant que le dispositif d’évaluation des dépenses fiscales est insuffisant.
 
 <!-- p. 5 -->
-<!-- entete-page: LES DÉPENSES FISCALES 5 -->
 
 La deuxième recommandation portait sur le classement des dépenses fiscales en fonction des objectifs du programme auquel elles se rattachent. L’administration s’y oppose, en faisant valoir qu’un tel classement n’est pas toujours possible. Elle mentionne le cas du CICE, dont les objectifs dépassent ceux du programme 134 auquel il se rattache. La Cour reconduit néanmoins sa recommandation, considérant que le classement des dépenses fiscales en fonction des objectifs des programmes doit contribuer à la réflexion d’ensemble sur les crédits budgétaires et les dépenses fiscales qui contribuent à une même politique publique.
 
@@ -136,7 +132,6 @@ Recommandation n° 2 : sauf exception dûment justifiée, compléter les documen
 Recommandation n° 3 : à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, formaliser des règles précises de définition et de modification du périmètre des dépenses fiscales et des crédits d’impôts soumis au plafond de la LPFP (« charte d’évaluation des dépenses fiscales et des crédits d’impôts») (recommandation nouvelle).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Sommaire
 
@@ -159,7 +154,6 @@ Recommandation n° 3 : à l’image de la charte de budgétisation qui s’appli
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LES DÉPENSES FISCALES 7 -->
 
 ### Introduction
 
@@ -172,7 +166,6 @@ L’exécution des dépenses fiscales en 2015 est analysée dans cette note à p
 [^1]: 1 À l’exception de celles qui ne sont pas chiffrables ou dont le coût est inférieur à 0,5 M€. 2 Elles le seront pour la troisième et dernière fois dans le PLF 2017.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 <!-- tableau id=p008-t192 pages=8 -->
 - **Titre** : Tableau n° 1 : Évaluation du coût des dépenses fiscales pour l’année 2015 (Md€)
@@ -191,7 +184,6 @@ Le PLF 2015 évaluait le coût total des dépenses fiscales en 2015 à 81,93 Md�
 Le montant total des autres dépenses est presque inchangé (-0,08 Md€). Cette stabilité du coût des dépenses fiscales hors CICE est la résultante de deux révisions contraires : l’évolution spontanée des dépenses fiscales est révisée dans le sens d’une légère baisse (-0,53 Md€), mais cette dernière est compensée par l’intervention de mesures nouvelles (+0,38 Md€) et l’effet des changements de méthode d’évaluation (+0,07 Md€).
 
 <!-- p. 9 -->
-<!-- entete-page: LES DÉPENSES FISCALES 9 -->
 
 ###### Graphique n° 1 : Décomposition de la révision du coût des dépenses fiscales en 2015 (Md€)
 
@@ -212,7 +204,6 @@ Le coût du CICE en 20153 a été révisé à la hausse de 2,5 Md€, passant de
 [^3]: 3 Il s’agit du coût total du CICE, qu’il soit imputé par les contribuables sur leur impôt (impôt sur le revenu ou impôt sur les sociétés) ou qu’il leur soit restitué (les PME peuvent obtenir le remboursement immédiat de la fraction de la créance qui dépasse leur impôt). Le CICE se traduit dans le budget de l’État soit par de moindres recettes fiscales brutes soit par des dépenses rattachées à la mission Remboursements et dégrèvements (voir la note d’analyse de l’exécution budgétaire de cette mission). 4 Depuis le 4 février 2015, le Bulletin officiel des finances publiques précise explicitement cette possibilité pour le CICE : « En matière d'impôt sur les sociétés, les créances qui n'ont pas pu être imputées en totalité sur le solde de l'impôt peuvent s'imputer sur les acomptes d'impôt sur les sociétés dû au titre de l'exercice suivant. » (BOI-BIC-RICI-10-150-30-10-20150204).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - la montée en charge du CICE a été plus rapide que prévu ; les évaluations du coût budgétaire du CICE5 reposent sur plusieurs paramètres difficiles à anticiper : le montant de la créance totale, le taux de recours par les entreprises et le rythme des demandes de remboursement ; selon les analyses du comité de suivi du CICE6, l’accélération constatée résulte de plusieurs effets : l’accroissement des montants déclarés par les entreprises, l’accélération du rythme de déclaration par les entreprises et une cadence plus soutenue du traitement des déclarations par les services de l’administration fiscale7.
 
@@ -234,7 +225,6 @@ L’accélération de la montée en charge du CICE constatée en 2015 ne conduit
 [^5]: 5 Un retour sur l’historique des évaluations du CICE figure dans la note d’analyse de l’exécution budgétaire de la mission Économie. 6 France Stratégie, Comité de suivi du crédit d'impôt pour la compétitivité et l'emploi, Rapport de septembre 2015. 7 En 2014, au contraire, l’entrée en vigueur du CICE avait été moins rapide que prévu, son coût s’élevant à 6,5 Md€, sensiblement en-dessous de la prévision de 10 Md€ de la LFI pour 2014.
 
 <!-- p. 11 -->
-<!-- entete-page: LES DÉPENSES FISCALES 11 -->
 
 #### 1.2 Hors CICE, une révision à la baisse des dépenses fiscales
 
@@ -258,7 +248,6 @@ La révision de -0,5 Md€ de l’évolution spontanée des dépenses fiscales d
 [^8]: 8 Une révision d’ampleur équivalente (-536 M€) est opérée sur le montant des dépenses fiscales en 2014.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### La fiabilité des méthodes de chiffrage
 
@@ -311,7 +300,6 @@ L’examen des dix plus importantes corrections à la baisse illustre les princi
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La plus importante révision à la baisse concerne une mesure de taux réduit de TVA. Le coût de la dépense fiscale n° 730223 « Taux de 5,5 % pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés » est revu à la baisse de 650 M€. Cette forte révision s’explique par une grande incertitude sur l’assiette de cette mesure, qui a été révisée de 12 Md€ à 7,7 Md€9. Cette révision a pour contrepartie une correction inverse de la mesure n° 730213 « Taux de 10 % pour les travaux d'amélioration, de transformation, d'aménagement et d'entretien, autres que ceux [d’amélioration de la qualité énergétique], portant sur des logements achevés depuis plus de deux ans » dont l’assiette est révisée à la hausse et le coût augmenté de 340 M€10. Les deux mesures résultent de la scission en 2014 d’une même mesure dont elles se partagent l’assiette11 ; c’est ce partage qui avait été difficile à réaliser a priori. La méthode de chiffrage a été améliorée dans le PLF 201612. Le solde des deux révisions est une baisse de 310 M€ du coût des deux mesures.
 
@@ -322,7 +310,6 @@ Sur l’ensemble des taux réduits de TVA, le coût total en 2015 est révisé �
 9 L’assiette 2015 de la dépense fiscale est estimée sur la base des projections d’assiette du crédit d’impôt en faveur de la transition énergétique (CITE) auxquelles sont ajoutés le coût en main d’œuvre ainsi que le coût des travaux induits qui sont également éligibles au taux réduit de TVA de 5,5 % sans être éligible au CITE. Sur la base d’une assiette ainsi estimée à 7,7 Md€ au lieu des 12 Md€ initiaux (cf. estimation 2014), le coût de la dépense fiscale est revu à 1 120 M€ au lieu de 1 770 M€. 10 730213 : l’assiette 2015 est estimée en retranchant du chiffre d’affaires déclaré aux taux réduit de TVA de 5,5 % et de 7 %, l’assiette de la dépense fiscale n°730223 précédemment estimée. Sur cette base, l’assiette 2015 est estimée à 40,5 Md€ - 7,7 Md€ soit 32,8 Md€ au lieu des 29,4 Md€ précédemment estimés en PLF 2015. 11 Voir la note d’analyse de l’exécution budgétaire de la mission Égalité des territoires et logement. 12 Les dépenses bénéficiant du taux réduit de 5,5 % sont désormais estimées en fonction du montant prévisionnel des dépenses déclarées en impôt sur le revenu au titre du crédit d’impôt en faveur de la transition énergétiques (CITE). Les travaux de rénovation éligibles au CITE sont en effet éligibles au taux réduit de 5,5 %, qui s’applique également aux dépenses de main-d’œuvre et aux travaux induits indissociables des travaux de rénovation.
 
 <!-- p. 15 -->
-<!-- entete-page: LES DÉPENSES FISCALES 15 -->
 
 Le récent rapport du Conseil des prélèvements obligatoires (CPO)
 
@@ -333,7 +320,6 @@ Selon le rapport du CPO, le rendement de la TVA pourrait être augmenté par la 
 Certaines révisions sont liées au fait que le coût en 2015 de certaines mesures était considéré comme non chiffrable au moment de l’élaboration du PLF 2015 : dans ce cas, par convention, l’évaluation pour l’année 2014 (si elle est disponible) est reprise pour l’année 2015 dans le calcul du coût total des dépenses fiscales. Le chiffrage réalisé pour le PLF 2016, à partir des premières informations sur le coût effectif en 2015, peut s’écarter sensiblement du coût évalué pour 2014. Ainsi, la mesure n° 150515 relative à l’impôt sur le revenu « Abattements fixe et majoré pour durée de détention applicables aux cessions de titres ou droits par les dirigeants de PME partant à la retraite » voit le chiffrage de son coût en 2015 abaissé de 180 M€ (la mesure était considérée comme non chiffrable dans le PLF 2015, par convention le montant retenu était égal à celui de l’année 2014, 350 M€ ; le chiffrage réalisé en 2015 pour le PLF 2016 n’est finalement que de 170 M€). Pour la même raison, la mesure relative à l’impôt sur les sociétés n° 320139 « Taxation au taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets » voit son chiffrage pour 2015 révisé de -150 M€ (de 400 M€ dans le PLF 2015 à 250 M€ dans le PLF 2016). Dans le cas de la mesure relative à l’impôt sur le revenu n° 170103 « Déduction spécifique à l'investissement au bénéfice des exploitants agricoles », le coût n’était chiffrable ni pour 2014 ni pour 2015 lors de l’élaboration du PLF 2015 : le chiffrage pour 2013 était retenu (260 M€). Dans le PLF 2016, le chiffrage pour 2014 est disponible (150 M€) et est conservé pour 2015. 13 Conseil des prélèvements obligatoires, « La taxe sur la valeur ajoutée », décembre 2015, et notamment le rapport particulier n° 6 « La taxe sur la valeur ajoutée et les finances publiques ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Même pour certaines mesures dont le coût en 2015 était considéré comme chiffrable lors du PLF 2015, la révision du PLF 2016 est liée à des corrections apportées aux montants pour l’année 2014 qui ne sont connus qu’avec retard. C’est le cas pour les deux mesures suivantes, dont les coûts en 2014 et en 2015 sont revus dans des proportions voisines :
 
@@ -354,7 +340,6 @@ Enfin, il convient de signaler que le crédit d’impôt recherche, qui peut fai
 [^14]: 14 Voir la note d’analyse de la mission interministérielle Recherche et enseignement supérieur (MIRES). 15 En 2014, les créances acquises au titre de 2010 qui n’ont pas pu être imputées sur l’impôt peuvent faire l’objet d’une demande de remboursement. Au 31/12/13, les créances acquises au titre de l’année 2010 s’élevaient à 2,30 Md€. La prévision du PLF 2015 retenait une consommation de 2,22 Md€, soit la quasi-totalité de la créance. En exécution, la consommation s’est limitée à 1,93 Md€.
 
 <!-- p. 17 -->
-<!-- entete-page: LES DÉPENSES FISCALES 17 -->
 
 ###### 1.2.2 Les dix plus fortes révisions à la hausse
 
@@ -371,7 +356,6 @@ La mesure n° 070101 d’exonération de taxe d’habitation en faveur des perso
 [^16]: 16 Le bénéfice du crédit d’impôt de 1 600 € par apprenti est limité à la première année du cycle de formation et aux seuls apprentis préparant un diplôme d’un niveau inférieur ou égal à bac + 2. Voir la note d’analyse de la mission Travail et emploi. 17 L’article 28 de la loi de finances rectificative du 8 août 2014 a maintenu en 2014 cette exonération pour les personnes qui en avaient bénéficié en 2013.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le coût de la réduction de l’impôt de solidarité sur la fortune au titre des investissements au capital des PME (ISF-PME18) est révisé à la hausse de 152 M€ en 2015 (et de 60 M€ en 2014).19
 
@@ -419,7 +403,6 @@ Les autres corrections (parmi les dix plus fortes révisions à la hausse) prolo
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: LES DÉPENSES FISCALES 21 -->
 
 ###### Les dépenses fiscales relatives à la taxe sur les transactions financières
 
@@ -438,7 +421,6 @@ L’évaluation du PLF 2016, identique pour les années 2014 et 2015, est de 535
 [^20]: 20 Voir la note d’analyse de l’exécution budgétaire de la mission Économie.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 1.3 Des mesures nouvelles décidées après le PLF 2015 ont augmenté le coût des dépenses fiscales
 
@@ -459,7 +441,6 @@ Dans le PLF 2016, le coût des dépenses fiscales en 2015 (84,36 Md€) apparaî
 Au-delà des deux effets à l’origine de l’accélération de la montée en charge du CICE en 2015 (cf. supra, la possibilité d’imputer les créances sur les acomptes d’impôt et l’accélération des demandes de remboursement et de leur traitement), la progression du coût du CICE entre 2014 et 2015 résulte également de l’augmentation de son taux, qui était de 4 % sur les salaires de l’année 2013 et qui est passé à 6 % à partir de 2014.
 
 <!-- p. 23 -->
-<!-- entete-page: LES DÉPENSES FISCALES 23 -->
 
 ###### Graphique n° 2 : Évaluation des dépenses fiscales en 2014 et 2015 dans le PLF 2016 (Md€)
 
@@ -508,7 +489,6 @@ Hors CICE, les dépenses sont stables entre 2014 et 2015. D’après les évalua
 [^21]: 21 Les dépenses fiscales relatives à la taxe sur les transactions financières (TTF) sont réintégrées pour le même montant en 2014 et 2015 et ne contribuent donc pas à l’augmentation des dépenses entre 2014 et 2015. 22 Le coût est passé de 0,62 Md€ en 2014 à 0,90 Md€ en 2015, et devrait atteindre 1,40 Md€ en 2016. Voir la note d’analyse de la mission Écologie, développement et mobilité durables
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - l’abattement de 10 % sur le montant des retraites pour l’impôt sur le revenu (+0,14 Md€).
 
@@ -531,7 +511,6 @@ Si le chiffrage des dépenses fiscales en 2015 est révisé à la hausse de 2,4 
 [^23]: 23 Sur l’ensemble des dépenses fiscales en matière de logement, voir la note d’analyse de la mission Égalité des territoires et logement.
 
 <!-- p. 25 -->
-<!-- entete-page: LES DÉPENSES FISCALES 25 -->
 
 ## 2 Des dispositifs de maîtrise sans impact réel
 
@@ -554,7 +533,6 @@ Le II du même article 19 institue pour la première fois un plafond pour les cr
 Les dépenses fiscales se définissent comme « des dispositions législatives ou réglementaires dont la mise en œuvre entraîne pour l’État une perte de recettes et donc, pour les contribuables, un allégement de leur charge fiscale par rapport à ce qui serait résulté de l’application de la norme, c’est-à-dire des principes généraux du droit fiscal français ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les crédits d’impôt constituent une catégorie particulière de
 
@@ -573,7 +551,6 @@ La LPFP 2014-2019 (article 19) a conservé le principe d’un plafond pour les d
 [^24]: 24 Le rapport annexé à la LPFP allait au-delà de la stabilisation : il y était en effet indiqué que « le Gouvernement proposera au Parlement, dans le cadre du projet de loi de finances et du projet de loi de financement de la sécurité sociale pour 2011, un ensemble de mesures ambitieuses, qui vise à réduire de plus de 10 Md€ en moyenne, sur 2011 et 2012, le coût global des dépenses fiscales et des niches sociales. »
 
 <!-- p. 27 -->
-<!-- entete-page: LES DÉPENSES FISCALES 27 -->
 
 <!-- tableau id=p027-t192 pages=27 -->
 - **Titre** : Tableau n° 6 : Plafonds pour les dépenses fiscales dans la LPFP 2014- 2019 (Md€)
@@ -598,7 +575,6 @@ Si le plafond des dépenses fiscales est défini selon les méthodes du PLF 2013
 [^25]: 25 On peut s’interroger sur le choix qui sera opéré pour la prochaine loi de programmation des finances publiques : en restera-t-on, au nom de la continuité, à des évaluations selon les méthodes du PLF 2013, avec pour conséquence de devoir corriger les changements de méthodes intervenus au cours des cinq ou six années ultérieures ? 26 L’exposé des motifs de l’article 1er des PLF, qui présente les montants à méthodes constantes, ne donne aucune explication sur les changements de méthodes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 \2015. Son périmètre inclut également le CICE, après un amendement adopté à l’Assemblée nationale. La valeur de ce plafond retenue pour 2015 correspondait à l’évaluation du coût des crédits d’impôt en 2015.
 
@@ -625,7 +601,6 @@ Le plafond des crédits d’impôt (24,7 Md€) est, quant à lui, dépassé de 
 Ces deux écarts s’expliquent par la réévaluation du coût du CICE, dont le montant estimé par le PLF 2016 dépasse de 2,5 Md€ celui du PLF précédent.
 
 <!-- p. 29 -->
-<!-- entete-page: LES DÉPENSES FISCALES 29 -->
 
 <!-- tableau id=p029-t192 pages=29 -->
 - **Titre** : Tableau n° 8 : Plafond des dépenses fiscales et des crédits d’impôt de l’année 2015 (Md€)
@@ -651,7 +626,6 @@ Un ajustement symétrique aurait dû être opéré sur le plafond des dépenses 
 [^27]: 27 Conjointement avec le RSA-activité.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La Cour recommande qu’à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, des règles précises de définition et de modification du périmètre des dépenses fiscales et des crédits d’impôt soumis au plafond de la LPFP (« charte d’évaluation des dépenses fiscales et des crédits d’impôt ») soient établies.
 
@@ -674,7 +648,6 @@ Dans le cadre de la préparation des conférences fiscales, la DLF adresse à ch
 Le ministère retourne le dossier complété en proposant une liste des mesures envisagées, classées par ordre de priorité décroissant. Afin de faciliter l’analyse partagée de ces mesures, les ministères sont également invités à renseigner une fiche d’évaluation simplifiée pour chaque proposition.
 
 <!-- p. 31 -->
-<!-- entete-page: LES DÉPENSES FISCALES 31 -->
 
 Participent à la conférence fiscale des représentants du ministère, de
 
@@ -697,7 +670,6 @@ Le bilan réalisé par la DLF signale que des projets d’évaluation de dépens
 [^28]: 28 Suppression du bénéfice de la réduction d’impôt afférent aux investissements locatifs et à la réhabilitation de logements situés dans les DOM (dépense fiscale n°110210) pour certains travaux de rénovation effectués sur des immeubles vieux de plus de 20 ans ; suppression de l’exonération des plus-values réalisées à l’occasion de la reconversion des débits de boissons (dépense fiscale n°230506 supprimée en LFR 2015). 29 Crédit d’impôt en faveur de la transition énergétique (dépense fiscale n°110222). 30 Dépense fiscale n°320136 relative au crédit d’impôt afférent aux investissements dans le logement social en outre-mer aux travaux de rénovation et de réhabilitation dans le parc locatif social ; dépense fiscale n°230409 aux groupements de SCOP (extension adoptée en LFI 2016). 31 Voir la note d’analyse de l’exécution budgétaire correspondante.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La modestie du bilan dressé par la DLF est confirmée par les constats que la Cour elle-même a dressés à l’occasion de ses analyses de l’exécution budgétaire 2015 par mission.
 
@@ -712,7 +684,6 @@ Par ailleurs, en termes de nombre des dépenses fiscales, que les conférences f
 [^32]: 32 Voir la note d’analyse de la mission Solidarité, insertion et égalité des chances. 33 Dans sa note d’analyse de l’exécution budgétaire de la mission Culture, la Cour fait un constat identique : le ministère de la culture et de la communication s’estime dans l’impossibilité d’effectuer la contradiction des chiffrages réalisés par le ministère des finances. 34 Cinq des dix dépenses fiscales supplémentaires sont relatives à la taxe sur les transactions financières.
 
 <!-- p. 33 -->
-<!-- entete-page: LES DÉPENSES FISCALES 33 -->
 
 <!-- tableau id=p033-t180 pages=33 -->
 - **Titre** : Tableau n° 9 : Évolution du nombre des dépenses fiscales
@@ -732,7 +703,6 @@ Si les conférences fiscales constituent en principe une initiative favorable à
 [^35]: 35 Le PLF 2016 présente les chiffrages des dépenses fiscales en 2014, 2015 et 2016, et recense 449 dépenses fiscales ayant un impact budgétaire au moins l’une de ces trois années. Parmi ces 449 dépenses fiscales, seules 430 ont un impact budgétaire en 2016, les 19 autres n’étant plus en vigueur et ayant eu leur dernier impact en 2014 ou 2015. 36 IGF, « Pour des aides simples et efficaces au service de la compétitivité », juin 2013. 37 Voir la note d’analyse de la mission Agriculture.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### 2.3 La persistance des problèmes d’articulation avec les politiques publiques
 
@@ -753,7 +723,6 @@ Comme la Cour l’avait souligné dans sa note d’analyse des dépenses fiscale
 [^38]: 38 Il s’agit des remboursements ou des taux réduits de TICPE pour des véhicules utilisant de l’essence ou du gazole, au profit des taxis (23 M€), des véhicules du secteur du BTP et des transports en commun par voie routière (60 M€). 39 Cour des comptes, « Les soutiens à la filière forêt-bois », enquête demandée par la commission des finances du Sénat, novembre 2014.
 
 <!-- p. 35 -->
-<!-- entete-page: LES DÉPENSES FISCALES 35 -->
 
 En pratique, en 2015, aucune revue de dépense n’a concerné les dépenses fiscales. Le PLF 2016 prévoit une revue de dépenses susceptible de concerner des dépenses fiscales, portant sur les zones franches d’activité outre-mer40.
 
@@ -768,7 +737,6 @@ Les dispositifs de maîtrise des dépenses fiscales apparaissent peu opérants :
 [^40]: 40 Voir la note d’analyse de l’exécution budgétaire de la mission Outre-mer. 41 Cour des comptes, Référé, La dépense fiscale ISF-PME. 26 novembre 2015, 9 p., disponible sur www.ccomptes.fr. 42 Il s’agissait du crédit d’impôt pour le développement durable.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ## 3 Les recommandations de la Cour
 
@@ -787,7 +755,6 @@ La DLF considère que « l’application généralisée de cette recommandation 
 La DLF prend l’exemple du CICE qui est rattaché au programme 134 - Développement des entreprises et du tourisme de la mission Économie. Elle souligne que l’objectif spécifiquement associé au CICE, « Améliorer la compétitivité des entreprises », est de portée beaucoup plus étendue que les quatre objectifs qui se rattachent au programme : renforcer l’efficacité des aides aux entreprises (Bpifrance) ; améliorer l’efficacité du soutien public à l’internationalisation des entreprises (Business France) ; assurer le fonctionnement loyal et sécurisé des marchés (DGCCRF) ; promouvoir l’offre touristique de qualité et le tourisme social (ANCV).
 
 <!-- p. 37 -->
-<!-- entete-page: LES DÉPENSES FISCALES 37 -->
 
 Le cas du CICE est très particulier. Cette dépense fiscale, dont le coût avoisinera 20 Md€ au terme de sa montée en charge, répond à des objectifs multiples et, avant tout, consiste en une baisse des charges sociales portée par l’impôt sur les sociétés.
 
@@ -808,7 +775,6 @@ Recommandation n° 2 : sauf exception dûment justifiée, compléter les documen
 Recommandation n° 3 : à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, formaliser des règles précises de définition et de modification du périmètre des dépenses fiscales et des crédits d’impôts soumis au plafond de la LPFP (« charte d’évaluation des dépenses fiscales et des crédits d’impôts») (recommandation nouvelle).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t187 pages=38 -->
 - **Titre** : Annexe n° 1 :  Mesures nouvelles depuis le PLF 2015
@@ -828,7 +794,6 @@ Recommandation n° 3 : à l’image de la charte de budgétisation qui s’appli
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: LES DÉPENSES FISCALES 39 -->
 
 <!-- tableau id=p039-t187 pages=39 -->
 - **Titre** : Annexe n° 2 : Changements de méthode

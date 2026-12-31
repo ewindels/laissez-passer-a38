@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pensions
 
@@ -102,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PENSIONS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission PRÉSENTATION DU COMPTE PLR 2014 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -145,7 +142,6 @@ La première section retrace principalement :
 La troisième section retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -173,7 +169,6 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -258,7 +253,6 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 ### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 1
 
@@ -273,7 +267,6 @@ Ces lignes correspondent à la cotisation salariale (ou retenue pour pension) ve
 En exécution, ces recettes de retenues pour pensions sont supérieures de 9 M€ (soit +0,2 %) à la LFI. Cet écart s’explique principalement par des surcotisations salariales du temps partiel et des cessations progressives d’activité des agents propres de l’État et agents détachés dans une administration hors de l’État plus importantes que prévues (+17 M€). Par ailleurs, la contraction de l’assiette de cotisation des agents propres de l’État est compensée par une assiette de cotisation plus importante que prévue pour les établissements publics (19 M€ contre 21 M€).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 13 -->
 
 #### Contributions employeur des ministères et des budgets annexes au titre des personnels civils (lignes 21+22+27+34) :
 
@@ -318,7 +311,6 @@ Les recettes encaissées sont en ligne avec les montants inscrits en LFI (-0,1 %
 Le montant des contributions imputées sur cette ligne de recettes est supérieur de 4 M€ aux prévisions de la LFI (+2,5 %).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 #### Retenues pour pensions des personnels militaires (lignes 41+42+43+44+45+47) :
 
@@ -359,7 +351,6 @@ De manière structurelle, seuls les premiers travaux de la commission de compens
 Les transferts de compensation n’occasionnent aucune recette au titre des militaires, comme prévu en LFI.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 15 -->
 
 #### Recettes diverses (lignes 67+68+69) :
 
@@ -386,7 +377,6 @@ Cette contribution au programme « Ouvriers des établissements industriels de l
 - la contribution de Nexter au titre de la neutralisation d’une mesure salariale (1,5 M€) : ce versement fait suite à une augmentation de la rémunération (+ 3,55 %) des ouvriers de l’État sous décret (OSD) de l’entreprise, accordée sur le fondement d’un accord sur le temps de travail signé en 2008 par Nexter et les organisations représentatives du personnel. En pratique cette augmentation salariale, prise en charge par Nexter, se retrouve dans la prime de rendement des ouvriers sous décret. Mais cette augmentation crée également à long terme un déséquilibre de 7,7 M€ pour le FSPOEIE. Pour cette raison, le ministre du Budget a accepté la demande de Nexter en contrepartie du paiement par Nexter de cette somme au profit du FSPOEIE. Le versement par Nexter se fait par remboursements forfaitaires annuels étalés sur 5 ans (exercices 2010 à 2014) ;
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 - le versement au titre des rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) (58 M€) : le ministère de la Défense verse les provisions nécessaires au paiement de ses allocataires, dont il assure l’ordonnancement des arrérages à payer. Ces versements permettent d’effectuer le paiement des rentes RATOCEM, ainsi que les frais de gestion administrative facturés à ce fonds par la Caisse des dépôts et consignations, qui en assure la gestion ;
 
@@ -419,7 +409,6 @@ La quasi-totalité de cet écart provient des lignes de recettes 81, 82, 87, 88 
 Les recettes inscrites sur les lignes 81, 87 et 91 correspondent à des versements inscrits en dépenses du programme du budget général n° 169 « Reconnaissance et réparation en faveur du monde combattant » de la mission « Anciens combattants, mémoire et liens avec la Nation ». Les recettes inscrites sur les lignes 82 et 88 ne proviennent pas de versements du budget général. Il s’agit d’indus de pensions correspondant à des recettes « internes » du programme 743. Les lignes 81 et 82 correspondent à la sous-action 1 de l’action 1 (retraite du combattant), les lignes 87 et 88 correspondent à l’action 2 (pensions militaires d’invalidité et des victimes de guerre) et la ligne 91 correspond à l'action 4 (allocations de reconnaissance aux anciens supplétifs) du programme n° 743.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 17 -->
 
 En exécution, le montant de ces recettes est inférieur de 17,645 M€ par rapport au montant inscrit en LFI 2014 mais parallèlement, le montant des dépenses est inférieur de 55,577 M€ par rapport à la prévision LFI. Le solde est donc positif.
 
@@ -456,7 +445,6 @@ Les recettes inscrites sur la ligne 94 correspondent à des versements inscrits 
 En exécution, le montant des recettes est inférieur de 0,107 M€ par rapport à la prévision LFI.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -485,7 +473,6 @@ En exécution, le montant des recettes est inférieur de 0,107 M€ par rapport 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Pensions Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -515,7 +502,6 @@ En exécution, le montant des recettes est inférieur de 0,107 M€ par rapport 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -539,7 +525,6 @@ En exécution, le montant des recettes est inférieur de 0,107 M€ par rapport 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 741 -->
 
 # Pensions civiles et militaires de retraite et allocations temporaires d'invalidité
 
@@ -557,7 +542,6 @@ En exécution, le montant des recettes est inférieur de 0,107 M€ par rapport 
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -591,7 +575,6 @@ Les dépenses de pensions (pensions civiles et militaires de retraite et allocat
 Les dépenses de compensations démographiques entre régimes de base de la sécurité sociale et celles liées au transfert entre l’État et la CNRACL au titre de l’article 108 de la loi du 13 août 2004 sont en légère sur-exécution par rapport à la LFI (+13 M€). L’écart provient des mises à jour intervenues postérieurement aux réunions intermédiaires de la commission de compensation dont seuls les premiers travaux sont connus au moment du projet annuel de performances. Les dépenses d’affiliations rétroactives sont supérieures à celles votées en LFI (+16 M€) en raison des dépenses d’affiliation rétroactive des militaires à l’Ircantec plus importantes que prévues.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Pensions civiles et militaires de retraite et allocations temporaires RAPPORT ANNUEL DE PERFORMANCES Programme n° 741 d'invalidité 23 -->
 
 ### Recettes de l’exercice
 
@@ -624,7 +607,6 @@ Le SRE joue notamment le rôle d’opérateur de retraite pour ce qui relève de
 Le calcul des retraites à partir des données des comptes individuels de retraite (CIR), pour l’ensemble des fonctionnaires de l’État est prévu pour fin 2015. Les migrations sont déjà planifiées pour les deux derniers employeurs que sont le ministère de la Défense et le ministère de l’Intérieur. Des contrôles qualité partenariaux ont été mis en place avec l’ensemble des ministères afin que les données soient fiables et les processus de mise à jour sécurisés. Le ministère de l’Éducation nationale a basculé dans ce mode dès début 2015, pour traiter les pensions postérieures aux départs de la « rentrée scolaire » de septembre/octobre 2014.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 Il existe actuellement deux groupes d’employeurs. Les employeurs du groupe 1 ont transféré au SRE la réception de la demande de pension du fonctionnaire et l’accompagnement de l’usager pendant cette phase de départ. Certains employeurs ont aussi transféré le conseil sur les éléments de choix du moment du départ. Les employeurs du groupe 2 complètent les éléments du CIR en vue du départ en retraite, et assurent la relation usagers à ce sujet ; par exemple ils conservent la responsabilité des simulations préparatoires et préalables au dépôt de la demande de retraite. Ils clôturent ensuite le compte pour signaler au SRE que les travaux de contrôle, liquidation et concession peuvent être engagés.
 
@@ -647,7 +629,6 @@ Parallèlement à la mise en œuvre de la réforme de gestion des pensions, l’
 ### INDICATEUR 2.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -678,7 +659,6 @@ Les effectifs bruts et coûts moyens salariaux des agents du service des retrait
 En périmètre complet, les coûts de gestion de l’année 2014 se révèlent inférieurs de -0,33 % aux coûts de l’année 2013, et de -3,13 % à ceux de la prévision établie pour 2014 dans le cadre du PAP 2015.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 2 Optimiser la prévision de dépenses et recettes des pensions
 
@@ -713,7 +693,6 @@ Par ailleurs, les décès ont été légèrement plus nombreux que prévus en 20
 Les dépenses de pensions civiles sont légèrement inférieures à la prévision réalisée en LFI (-42 M€). Le changement d’hypothèses de revalorisation depuis la LFI explique une révision à la baisse de 102 M€ des prévisions de dépenses de 2014. Le calcul de la revalorisation des pensions en 2014 a conduit, compte tenu des nouvelles hypothèses d’inflation à ne pas revaloriser les pensions hors invalidité au 1er octobre 2014, contre une hypothèse de revalorisation de 0,9 % en LFI pour 2014. Par ailleurs, la revalorisation des pensions d’invalidité, maintenue au 1 er avril, s'est élevée à 0,6 % contre 0,9 % prévue lors de la LFI.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 27 -->
 
 Des entrées en paiement de pensions civiles supérieures à la prévision pour 2013 et 2014 expliquent un surcroît de dépenses de pensions de +90 M€ par rapport à la LFI et atténuent ainsi l’effet lié à la non-revalorisation des pensions. D’une part, l’observation des départs à fin décembre 2013 révèle une sous-estimation des départs en retraite lors de la LFI pour 2014 (avec 55 887 départs observés contre une prévision de 54 500 départs). Cet effet joue en base sur la prévision 2014 et explique une sous-estimation des dépenses en LFI pour 29 M€. D’autre part, le nombre de départs en retraite pour 2014 constaté en fin d’année s’élève à 54 300, soit 1 800 départs supplémentaires par rapport à ce qui était prévu par la LFI 2014. Cet écart, conduisant à une augmentation des dépenses estimée à 61 M€, tient à la fois à des reports de départ à la retraite plus modérés qu’anticipés, ainsi qu’à des départs observés de parents de trois enfants plus élevés que prévus (1 500 départs contre 900 en LFI pour 2014).
 
@@ -761,7 +740,6 @@ Source des données : DGFiP – service des retraites de l'État, base de flux a
 Source des données : DGFiP – service des retraites de l'État, base de flux annuels.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### - Âge moyen à la date de radiation des cadres
 
@@ -808,7 +786,6 @@ En 2014 toutes populations confondues, l’âge moyen de départ des femmes (61 
 L’âge moyen de radiation des cadres des militaires augmente de six mois en 2014. Cette progression, quasiment identique à celle de 2013, s’explique par une progression de l’âge de départ des officiers (+ quatre mois) et des non officiers (+ cinq mois) ainsi que par une part plus importante d’officiers, dont l’âge de départ est plus tardif, dans le flux de départs en retraite de 2014 (part des officiers : 18,2% en 2014 contre 16,3% en 2013). En 2012, la quasi-stabilité de l’âge moyen de radiation par rapport à 2011 correspondait à une modeste régression de l’âge de départ des officiers (-deux mois) et à une très légère progression de celui des non officiers (moins d’un mois).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 29 -->
 
 A contrario, la stabilité de l’âge moyen de radiation en 2011 résultait d’une poursuite de la progression pour les officiers (+ neuf mois) et d’une anticipation des départs des non officiers (- deux mois) avec un effet de composition différent.
 
@@ -857,7 +834,6 @@ La durée moyenne retenue de services et bonifications des militaires progresse 
 [^1]: 1 Nombre de trimestres nécessaires pour obtenir une pension à taux plein dans le régime de retraite de l’assuré.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### - Parts des agents concernés par la décote et la surcote
 
@@ -872,7 +848,6 @@ En 2014, la proportion du flux de nouveaux retraités civils bénéficiaires de 
 En 2014, la part des agents concernés par la décote est de 14 %, contre 16 % en 2013. La part des hommes et des femmes concernés est identique. Elle a diminué de 2 % pour les hommes et de 1 % pour les femmes, par rapport à l’année précédente. En 2014, 7 700 pensions sont des pensions avec décote. Ce nombre était de 8 800 en 2013, 7 500 en 2012 et 12 000 en 2011. La perte mensuelle moyenne de pension est de l’ordre de 138 € pour les retraités concernés. L’économie globale induite par la décote, hors effet des reports de départ, est estimée à 13 M€ en 2014 comme en 2013. Cette économie était de 9 M€ en 2012.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -915,7 +890,6 @@ En 2014, la part des agents concernés par la décote est de 14 %, contre 16 % e
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -950,7 +924,6 @@ En 2014, la part des agents concernés par la décote est de 14 %, contre 16 % e
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -973,7 +946,6 @@ En 2014, la part des agents concernés par la décote est de 14 %, contre 16 % e
 (*) y.c. FDC et ADP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -994,7 +966,6 @@ En 2014, la part des agents concernés par la décote est de 14 %, contre 16 % e
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1037,7 +1008,6 @@ Par arrêté en date du 27 mars 2014 (NOR : BUDB1405164A), le programme 741 a b�
 Le montant des reports est identique en autorisations d’engagement et crédits de paiement et s’élève à 706 418 769 € (dont titre 2 : 705 918 769 €).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p036-t160 pages=36 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -1063,7 +1033,6 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 37 -->
 
 <!-- tableau id=p037-t161 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1098,7 +1067,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1138,7 +1106,6 @@ Les différentes contributions à l’évolution des dépenses entre 2013 et 201
 L’impact du changement d’hypothèses de revalorisation depuis la LFI, hors réforme des retraites de 2010, est estimé à -99 M€. Le calcul de la revalorisation des pensions en 2014 a en effet conduit, compte tenu des révisions des prévisions d’inflation, à ne pas revaloriser les pensions hors invalidité au 1 er octobre 2014 (contre une hypothèse de revalorisation de 0,9 % en LFI pour 2014). La revalorisation des pensions d’invalidité maintenue au 1 er avril a quant à elle été de 0,6 % contre 0,9 % prévue dans le cadre de la LFI. À l’inverse, les entrées en paiement des pensions civiles ont été supérieures à la prévision de la LFI, tant pour l’année 2013 (avec 55 887 départs constatés contre une prévision de 54 500 départs) que pour l’année 2014 (54 306 sont entrées en paiement au cours de l’année 2014, soit 1 834 départs supplémentaires par rapport à la prévision de la LFI). Cet écart sur les départs à la retraite s’explique principalement par un impact de la mesure d’âge moins élevé qu’anticipé. Les départs anticipés pour carrières longues se sont avérés un peu plus importants que prévus : 7 320 personnes sont partis pour carrières longues en 2014, contre 6 287 en 2013. De même, les départs de parents de trois enfants, qu’ils soient anticipés ou après l’ouverture des droits, ont été légèrement plus élevés que prévus : 1 457 pensionnés en 2014 contre 881 en LFI. La suppression du traitement continué induit, conformément à la prévision, une dépense de pension supplémentaire de +59 M€ mais une économie plus importante en dépense de rémunérations. Au total, l’écart à la prévision de l’impact des réformes des retraites de 2010, qui joue à hauteur de +140 M€, vient contrebalancer à la fois l’effet de la revalorisation des pensions ainsi que l’écart sur les entrées en paiement hors effet réforme (extension année pleine des liquidants 2013 et flux de nouveau retraités 2014). Les rappels au titre de l’année 2014 ont été moins élevés que prévus, contribuant à la sous-exécution de dépenses à hauteur de -14 M€. Cet effet est quasiment compensé par l’impact des dépenses non reconduites relatives aux rappels de 2013 (+12 M€). Les décès des civils ont été en phase avec la prévision et n’ont donc pas eu d’impact significatif sur l’exécution, tant en 2013 (+7 M€) qu’en 2014 (-3 M€).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 39 -->
 
 Les dépenses de compensations démographiques pour le personnel civil (530 M€) sont supérieures de 11 M€ par rapport au montant inscrit en LFI. L’écart provient des mises à jour intervenues postérieurement aux réunions intermédiaires de la commission de compensation dont seuls les premiers travaux sont connus lors de la préparation de la loi de finances. Les montants définitifs ont été fixés par l’arrêté du 20 décembre 2013, NOR : BUDS1330882A.
 
@@ -1171,7 +1138,6 @@ Les dépenses exécutées sur ce titre correspondent d’une part aux intérêts
 La dépense de 3 500 € exécutée sur ce titre correspond à la saisie d’un compte budgétaire erroné.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p040-t175 pages=40 -->
 - **Titre** : ACTION N° 02 Militaires relevant du code des pensions civiles et militaires de retraite
@@ -1207,7 +1173,6 @@ La sous-exécution des dépenses tient pour l’essentiel à des départs à la 
 Les dépenses de compensation démographiques pour le personnel militaire (98 M€) sont inférieures de 25 M€ par rapport au montant inscrit en LFI. Comme pour les civils, l’écart provient des mises à jour intervenues postérieurement aux réunions intermédiaires de la commission de compensation dont seuls les premiers travaux sont connus lors de la préparation de la loi de finances. Le montant définitif des acomptes (83 M€, soit -40 M€ par rapport à la LFI) a été fixé par l’arrêté du 20 décembre 2013 (NOR : BUDS1330882A). Par ailleurs, la régularisation s’est élevée à 15 M€ conformément à l’arrêté du 16 décembre 2014 (NOR : FCPS1426723A).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 41 -->
 
 Les dépenses relatives aux affiliations rétroactives (AFR) pour le personnel militaire (302 M€) sont en sur-exécution de 22 M€ par rapport à la LFI. Le montant du versement forfaitaire annuel au régime général de l’assurance vieillesse (CNAVTS) au titre des affiliations rétroactives des militaires est en ligne avec les prévisions retenues en LFI 2014, soit 243 M€. En revanche, concernant l’affiliation rétroactive des militaires à l’Ircantec (régime complémentaire), le montant global des dépenses payées est supérieur de 22 M€ par rapport à la prévision LFI (59 M€ contre une prévision de 37 M€), en raison notamment d’un rattrapage des dossiers en stock au ministère de la défense.
 
@@ -1249,7 +1214,6 @@ Les dépenses exécutées sur ce titre correspondent à des erreurs de saisie au
 La prévision des dépenses d’allocations temporaires d’invalidité pour 2014 est en phase avec le montant voté en LFI. L’écart est de 0,8 M€ à la baisse soit -0,5 % par rapport à la LFI.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1264,7 +1228,6 @@ La prévision des dépenses d’allocations temporaires d’invalidité pour 201
 Les dépenses comptabilisées sur ce titre correspondent à deux paiements d’intérêts moratoires accordés à titre gracieux. La LFI pour 2014 ne prévoyait pas de dépense sur ce titre car aucune contestation n’avait été formulée jusqu’à présent.
 
 <!-- p. 43 -->
-<!-- entete-page: PROGRAMME 742 -->
 
 # Ouvriers des établissements industriels de l'État
 
@@ -1282,7 +1245,6 @@ Les dépenses comptabilisées sur ce titre correspondent à deux paiements d’i
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Ouvriers des établissements industriels de l'État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1315,7 +1277,6 @@ Les cotisations ont toutefois été en hausse de +4 M€ en 2014 par rapport à 
 En revanche, les recettes des compensations démographiques ont été revues à la baisse de 1,3 M€ par rapport à la prévision. De même, les recettes issues des « autres financements » avaient été surestimées de +2,9 M€ dans le PAP 2014 en raison, principalement, des transferts de cotisations vieillesse de la Sécurité sociale et de l’IRCANTEC, suite à la validation des services auxiliaires des agents affiliés au fonds, qui ont été moins importants que prévus.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 Ouvriers des établissements industriels de l'État RAPPORT ANNUEL DE PERFORMANCES Programme n° 742 45 -->
 
 La section 2 du CAS Pensions, qui correspond au périmètre du programme n° 742, présente donc un résultat négatif de -44 M€ au titre de l’exercice 2014.
 
@@ -1340,7 +1301,6 @@ La performance du programme met en évidence globalement une amélioration des i
 ### INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l'État: écart entre la prévision et l'exécution
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1391,7 +1351,6 @@ La maîtrise de cette dépense, sur la durée, est recherchée. Cette dépense e
 L’indicateur est établi en droit constaté.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1440,7 +1399,6 @@ Source des données : Caisse des dépôts et consignations (CDC)
 Cet indicateur rapporte les cotisations versées par les employeurs (trésoreries générales et établissements autonomes) au titre de l’année N aux cotisations déclarées (valeur au 28/02/N). Le taux de recouvrement des cotisations à 100 % signifie une adéquation globale entre les montants versés et déclarés par les employeurs. Il peut exister en revanche des écarts par employeur.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1475,7 +1433,6 @@ L’indicateur vise à comparer le montant réel des prestations constatées en 
 Le montant des prestations servies en 2014 s’élève à 1 842,8 M€, soit 0,34 % de plus que la prévision établie dans le cadre du PAP 2014. Cet écart s’explique principalement par un effectif de pensionnés plus important que prévu : 103 487 pensionnés au 31 décembre 2014 contre une prévision à 103 284. De plus, le montant moyen de la pension mensuelle 2014 a été légèrement supérieur, de 1 €, à celui qui avait été retenu dans la prévision, ce qui a conduit à accroître l’écart dû à l’effectif.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 49 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1522,7 +1479,6 @@ Le montant des prestations servies en 2014 s’élève à 1 842,8 M€, soit 0,3
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1561,7 +1517,6 @@ Le montant des prestations servies en 2014 s’élève à 1 842,8 M€, soit 0,3
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 51 -->
 
 <!-- tableau id=p051-t237 pages=51 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1582,7 +1537,6 @@ Le montant des prestations servies en 2014 s’élève à 1 842,8 M€, soit 0,3
 (*) y.c. FDC et ADP
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1603,7 +1557,6 @@ Le montant des prestations servies en 2014 s’élève à 1 842,8 M€, soit 0,3
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1649,7 +1602,6 @@ Le montant des prestations servies en 2014 s’élève à 1 842,8 M€, soit 0,3
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p054-t138 pages=54 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1666,7 +1618,6 @@ Le montant des prestations servies en 2014 s’élève à 1 842,8 M€, soit 0,3
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 55 -->
 
 <!-- tableau id=p055-t161 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1701,7 +1652,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1736,7 +1686,6 @@ L’exécution est supérieure à la LFI notamment en raison de la hausse des ef
 Le titre 2 de cette action regroupe les prestations diverses et les allocations supplémentaires au titre de la vieillesse et de l’invalidité, tels que les transferts de cotisations réalisés avec le régime général d’assurance vieillesse (CNAVTS) et le régime complémentaire des agents non titulaires des collectivités publiques (IRCANTEC), au titre des titulaires sans droit. L’exécuté 2014 comptabilise des dépenses inférieures de 1,2 M€ à la LFI en raison, notamment, d’un écart sur les transferts de cotisations au régime général de la Sécurité et à l'Ircantec pour les ouvriers de l’État qui, ayant quitté le régime spécial sans droit à pension, doivent être rétablis dans leurs droits auprès de ces deux régimes.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 57 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1781,7 +1730,6 @@ Les crédits consommés au titre de cette action correspondent aux dépenses dé
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p058-t126 pages=58 -->
 - **Titre** : TITRE 2
@@ -1802,7 +1750,6 @@ Les crédits consommés au titre de cette action correspondent aux dépenses dé
 Les crédits consommés correspondent aux frais de gestion engagés par la CDC au titre du régime des rentes accidents du travail des ouvriers civils des établissements militaires.
 
 <!-- p. 59 -->
-<!-- entete-page: PROGRAMME 743 -->
 
 # Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
@@ -1818,7 +1765,6 @@ Les crédits consommés correspondent aux frais de gestion engagés par la CDC a
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1837,7 +1783,6 @@ Le programme n° 743 est un « programme-miroir » : à chacune de ses actions c
 Le service des retraites de l’État (SRE), service à compétence nationale de la direction générale des finances publiques (DGFiP), liquide et concède les pensions relevant du code des pensions militaires d’invalidité et des victimes de la guerre et les « pensions d’Alsace-Lorraine » et gère les dernières rentes « accident du travail » de l’ORTF. Il assure également l'animation des centres de gestion des retraites de la DGFiP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 Pensions militaires d'invalidité et des victimes de guerre et autres pensions RAPPORT ANNUEL DE PERFORMANCES Programme n° 743 61 -->
 
 Ce programme fait également intervenir d’autres gestionnaires et comptables :
 
@@ -1852,7 +1797,6 @@ Ce programme fait également intervenir d’autres gestionnaires et comptables :
 En 2014, les dépenses du programme ont été inférieures de 56,8 M€ à la LFI, ce qui a amené un ajustement des recettes de -17,2 M€ en fin d’année.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1885,7 +1829,6 @@ En 2014, les dépenses du programme ont été inférieures de 56,8 M€ à la LF
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 63 -->
 
 <!-- tableau id=p063-t256 pages=63 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -1914,7 +1857,6 @@ En 2014, les dépenses du programme ont été inférieures de 56,8 M€ à la LF
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1965,7 +1907,6 @@ En 2014, les dépenses du programme ont été inférieures de 56,8 M€ à la LF
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 65 -->
 
 <!-- tableau id=p065-t237 pages=65 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1987,7 +1928,6 @@ En 2014, les dépenses du programme ont été inférieures de 56,8 M€ à la LF
 (*) y.c. FDC et ADP
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2008,7 +1948,6 @@ En 2014, les dépenses du programme ont été inférieures de 56,8 M€ à la LF
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 67 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2055,7 +1994,6 @@ En 2014, les dépenses du programme ont été inférieures de 56,8 M€ à la LF
 Par arrêté en date du 27 mars 2014 (NOR : BUDB1405164A), le programme 743 a bénéficié de reports de crédits disponibles en fin d’année 2013 conformément aux dispositions du II de l’article 21 de la LOLF, applicables aux comptes d’affectation spéciale : « Les autorisations d’engagement et les crédits de paiement disponibles en fin d’année sont reportés sur l’année suivante dans les conditions prévues aux II et IV de l’article 15, pour un montant qui ne peut excéder le solde du compte ».
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Contrairement aux programmes du budget général de l’État et aux budgets annexes, les reports de crédits de paiement disponibles du CAS Pensions ne sont pas soumis à la limitation des 3% de la loi de finance initiale.
 
@@ -2084,7 +2022,6 @@ Le montant des reports s’élève à 20 799 998 euros en autorisations d’enga
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 69 -->
 
 <!-- tableau id=p069-t161 pages=69 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2120,14 +2057,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’écart entre la consommation d'AE et de CP 2014 concerne les dépenses d’allocations de reconnaissance des anciens supplétifs portées à l’action 04. Il s’agit d'AE engagées non suivies de consommation de CP : 531 € au titre de 2013 et 14 813 € au titre de 2014.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2172,7 +2107,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2220,7 +2154,6 @@ Les crédits ouverts en titre 2 en 2014 ont été suffisants pour couvrir les d�
 La justification des crédits consommés pour cette action est présentée dans le RAP du programme n°216 : « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 73 -->
 
 <!-- tableau id=p073-t162 pages=73 -->
 - **Titre** : ACTION N° 04 Allocations de reconnaissance des anciens supplétifs
@@ -2257,7 +2190,6 @@ Les dépenses 2014 ont été supérieures de 1,3 % à la LFI. La justification d
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2305,7 +2237,6 @@ La justification des crédits consommés relatifs à la présente action est dé
 Ces dépenses correspondent aux frais de gestion du régime. Prévues en titre 6 en loi de finances initiale, elles ont été correctement imputées en titre 3 lors de la réintégration, conformément à l’objet de la dépense.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 75 -->
 
 <!-- tableau id=p075-t150 pages=75 -->
 - **Titre** : DÉPENSES D’INTERVENTION

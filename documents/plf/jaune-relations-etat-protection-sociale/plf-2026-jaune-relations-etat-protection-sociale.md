@@ -29,7 +29,6 @@ errata: []
 # 2026
 
 <!-- p. 3 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 ## Sommaire
 
@@ -62,7 +61,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 # Introduction
 
@@ -85,7 +83,6 @@ Le champ de la protection sociale doit être distingué des administrations de s
 [^4]: 4 Définition Comptes de la protection sociale, Edition 2017, Direction de la Recherche, des Études, de l’Évaluation et des Statistiques.
 
 <!-- p. 5 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 Schéma 1 : Acteurs institutionnels au sens des comptes nationaux assumant des opérations de protection sociale
 
@@ -104,7 +101,6 @@ Ils présentent les dépenses, les recettes et le solde financier des comptes de
 [^5]: 5 Les régimes obligatoires de base de sécurité sociale correspondent aux régimes listés, en vertu de l’article L.O 111-4 du code de la sécurité sociale, dans le document triennal de présentation des régimes obligatoires de base annexé au projet de loi de financement de la sécurité sociale.
 
 <!-- p. 6 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 Schéma 2 : Illustration des différences de champs entre comptes de la protection sociale, comptes des administrations de sécurité sociale et comptes de la sécurité sociale
 
@@ -127,12 +123,10 @@ Le document comporte trois parties :
 -La deuxième retrace la part des dépenses de protection sociale dans le budget de l’État avec une ventilation par mission ;
 
 <!-- p. 7 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 -La troisième rappelle les obligations de l’État à l’égard de la sécurité sociale, les replace dans une perspective historique et précise la situation des relations État - sécurité sociale au 31 décembre 2024.
 
 <!-- p. 8 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 # 1. Typologie des relations financières entre l’État et la protection sociale
 
@@ -168,7 +162,6 @@ Hors garanties financières apportées par l’État, les flux financiers entre 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 Schéma 3 : Typologie des relations financières entre l’État et la protection sociale en PLF 2026
 
@@ -183,7 +176,6 @@ Le montant des dépenses de titre 2 du budget général de l’État en PLF 2026
 -S’agissant du risque maladie maternité, le régime spécial dont relèvent les personnels titulaires de l’État ne donne lieu à cotisation à la caisse nationale d’assurance maladie (CNAM) qu’au titre des prestations en nature, car l’État est son propre assureur pour les prestations en espèces, en particulier les arrêts de travail et l’invalidité. Il s’agit de différences de champ importantes par rapport aux employeurs de droit commun. Pour ses personnels non titulaires, l’État cotise, en revanche, à la fois au titre des prestations en nature et en espèces de l’assurance maladie-maternité-invalidité-décès, selon les conditions de droit commun ;
 
 <!-- p. 10 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 -S’agissant du risque vieillesse, le budget général de l’État retrace les cotisations salariales et les contributions employeur au compte d’affectation spéciale « Pensions » pour les pensions de ses personnels titulaires (fonctionnaires civils et militaires). Le budget de l’État porte en outre, depuis 2005, les cotisations au titre du régime de Retraite additionnelle de la fonction publique (RAFP). Enfin, l’État cotise au régime général pour la retraite des personnels non titulaires et à Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (IRCANTEC) au titre de leur régime complémentaire. Tableau 2 : Protection sociale des fonctionnaires et agents publics
 
@@ -211,7 +203,6 @@ IRCANTEC = Institution de retraite complémentaire des agents non titulaires de 
 - Des mesures catégorielles éventuelles. Le tableau ci-après présente de façon synthétique les charges budgétaires de l’État concernant la protection sociale de ses personnels civils, militaires et ouvriers, qu’ils soient titulaires ou non titulaires d’un grade de la fonction publique de l’État. Comme le ministère en charge du budget s’y était engagé vis-à-vis du Parlement et de la Cour des comptes, la mise en œuvre du nouveau plan de comptes de l’État permet depuis 2016 d’avoir une décomposition plus précise par nature de dépense. À noter que pour les titulaires, l’assiette de cotisation se limite le plus souvent au seul traitement indiciaire.
 
 <!-- p. 11 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 <!-- tableau id=p011-t108 pages=11 -->
 - **Titre** : Tableau 3 : Cotisations sociales de l’État employeur (en M€)
@@ -254,7 +245,6 @@ IRCANTEC = Institution de retraite complémentaire des agents non titulaires de 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 ### Précisions concernant l’affiliation au régime général des COSP de la justice
 
@@ -273,7 +263,6 @@ En application des articles L. 827-1 et suivants du code général de la fonctio
 Suite à la crise sanitaire, les années 2020 à 2022 avaient été marquées par la création de nouvelles exonérations ciblées (compensées sur crédits budgétaires) au bénéfice des populations et secteurs économiques (y compris les travailleurs indépendants) les plus affectés par les conséquences économiques de l’épidémie de Covid-19 via l’ancienne mission « Plan d’urgence face à la crise sanitaire », puis dans le cadre du plan de relance. A partir de 2023, une partie de ces dispositifs hérités de la crise sanitaire a été mise en extinction. Les années 2023 à 2024 avaient marqué un progressif retour à la normale du nombre et de la diversité des dispositifs actifs d’exonérations de cotisations et de contributions sociales. L’année 2025 a vu leur stabilisation, autour de dispositifs au plus long cours.
 
 <!-- p. 13 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 Ces exonérations sont très largement compensées à la sécurité sociale et aux organismes du champ hors-ROBSS, selon deux modalités principales.
 
@@ -296,7 +285,6 @@ De 1994 à 2006, le financement des premières moutures d’allègements génér
 À partir de 2006, les modalités de compensation par le budget de l’État ont progressivement évolué et les exonérations ou réductions de cotisations ont principalement été compensées via des recettes affectées à la sécurité sociale, principalement de la taxe sur la valeur ajoutée (TVA). De manière plus systématique, la loi de financement de la sécurité sociale (LFSS) pour 2011 a mis fin, pour les allègements généraux de cotisations, à la compensation intégrale au profit de l’affectation, en contrepartie, des recettes fiscales d’un montant équivalent à la sécurité sociale (compensation « pour solde de tout compte »). Cela signifie qu’il n’existe plus – en principe – de mécanisme de régularisation en N+1 du montant de TVA affectée, de manière à ce que le montant de TVA affecté corresponde strictement au coût effectif de la perte de recettes résultant des allègements généraux de cotisations patronales sur les bas salaires.
 
 <!-- p. 14 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 Si, depuis 2011, les allègements généraux sont compensés « pour solde de tout compte » par affectation de TVA, la majorité des exonérations ciblées6 de cotisations et contributions sociales sont, elles, désormais, compensées par crédits budgétaires conformément au principe de compensation intégrale.
 
@@ -311,7 +299,6 @@ Au total, les crédits budgétaires prévus en compensation des exonérations ci
 [^6]: 6 Le détail de ces exonérations est présenté en annexe 4 du PLFSS.
 
 <!-- p. 15 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 <!-- tableau id=p015-t105 pages=15 -->
 - **Titre** : Tableau 4 : Compensation d’exonérations ciblées (en M€) - par ciblage
@@ -352,7 +339,6 @@ Au total, les crédits budgétaires prévus en compensation des exonérations ci
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 <!-- tableau id=p016-t092 pages=16 -->
 - **Titre** : Tableau 4 bis : Compensation d’exonérations ciblées (en M€) - par mission budgétaire
@@ -399,21 +385,18 @@ Au total, les crédits budgétaires prévus en compensation des exonérations ci
 R24 H24 T24 R25 H25 T25 R26 H26 T26 * Exécuté 2024, y compris opérations de régularisation et d'apurement de dettes et créances ** Montant des crédits LFI 2025  (avant application de la réserve de précaution, avant mouvements, ouvertures et annulations en gestion) *** Budgétisation 2026 fondée sur la prévision ACOSS de juin 2025, sous réserve de modification de répartition après actualisation des prévisions
 
 <!-- p. 17 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 Les exonérations ciblées sont principalement compensées aujourd’hui sur les crédits de la mission Travail et emploi, les missions Outre-mer et Agriculture, alimentation, forêts et affaires rurales complétant pour l’essentiel le panorama. En volume, hors déduction forfaitaire sur les heures supplémentaires et complémentaires, la plus grande part correspond à des mesures ciblées sur un secteur économique, devant les mesures ciblées sur un public spécifique et celles à zonage géographique.
 
 Schéma 4 : Typologie des compensations de l’État au titre des compensations d’exonérations ciblées en PLF 2026 par mission et par ciblage
 
 <!-- p. 18 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 Schéma 5 : Évolution du mode de compensation des exonérations ciblées aux régimes de protection sociale depuis 2014 ( M€)
 
 Précision méthodologique : Le périmètre retenu ici est celui des compensations aux régimes obligatoires de base de sécurité sociale (ROBSS) ainsi qu’aux régimes complémentaires protection sociale (UNEDIC et régimes obligatoires de retraites complémentaires).
 
 <!-- p. 19 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 # iii. L’État finance des prestations de protection sociale
 
@@ -452,7 +435,6 @@ Précision méthodologique : Le périmètre retenu ici est celui des compensatio
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 Note de lecture : Les données peuvent diverger avec les annexes du PLFSS. En effet, dans l’annexe, sont présentés les versements aux ménages des principales prestations tandis que le présent document regroupe les crédits budgétaires couvrant le coût de l’ensemble des prestations entrant dans le champ de la protection sociale. Par exemple, pour les aides au logement, le présent document regroupe la contribution du programme 109 du ministère chargé du logement au FNAL, mais non les autres recettes affectées au FNAL (jusqu’à leur rebudgétisation en PLF 2025) qui concourent également au financement des aides au logement.
 
@@ -471,7 +453,6 @@ Depuis 2025, le nouveau schéma de financement prévu au 3° de l’article L. 1
 - Sur le programme 198 : de la SNCF, de la RATP, des chemins de fer d’Afrique du Nord et franco-éthiopiens, des agents des chemins de fer secondaires d’intérêt général, des chemins de fer d’intérêt local et des tramways. NB : le montant "exécuté 2024" du tableau ci-après correspond donc, pour les lignes afférentes, à l’ancien schéma de financement de ces régimes, soit une subvention directe de l’État.
 
 <!-- p. 21 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 <!-- tableau id=p021-t103 pages=21 -->
 - **Titre** : Tableau 6 : Subventions de l’État aux régimes de sécurité sociale (en M€)
@@ -522,7 +503,6 @@ Total des subventions directes et indirectes à certains régimes de sécurité 
 Note de lecture : Le total peut diverger avec l’annexe 3 du PLFSS du fait des périmètres retenus. Le présent document regroupe les crédits budgétaires pour l’ensemble des régimes de sécurité sociale.
 
 <!-- p. 22 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 # v. Les organismes de sécurité sociale perçoivent le produit d’impôts et taxes
 
@@ -545,7 +525,6 @@ Les prévisions de recettes pour 2026 s’appuient sur une légère hausse du pr
 ### Le tableau en annexe 1 rappelle les principaux fondements juridiques de l’attribution et de la répartition des impôts et taxes entre organismes de protection sociale ainsi que leurs attributaires.
 
 <!-- p. 23 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 <!-- tableau id=p023-t106 pages=23 -->
 - **Titre** : Tableau 7 : Récapitulatif des impôts et taxes affectés aux organismes de sécurité sociale ( M€)
@@ -598,7 +577,6 @@ Différentes garanties ont été accordées en lois de finances dans le secteur 
 Il faut toutefois noter que la plupart des engagements n’entraînent a priori pas de dépenses budgétaires. 21 M€ de crédits (en autorisations d’engagement = crédits de paiement) sont proposés en PLF 2026 pour couvrir les appels en garantie au titre des prêts du Fonds de garantie de l’accession sociale à la propriété (FGAS).
 
 <!-- p. 24 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 <!-- tableau id=p024-t104 pages=24 -->
 - **Titre** : Tableau 8 : Garanties financières apportées par l’État aux régimes de protection sociale
@@ -612,7 +590,6 @@ Il faut toutefois noter que la plupart des engagements n’entraînent a priori 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 # 2. Les dépenses de protection sociale dans le budget de l’État
 
@@ -646,7 +623,6 @@ La part des recettes reversées à la Sécurité sociale au titre du Ségur inve
 Total 2 474                    1 328                    1 528
 
 <!-- p. 26 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 ## ii. Mission « Travail et emploi »
 
@@ -681,7 +657,6 @@ Total 7 039                6 932                6 698
 [^8]: 8 Notamment allocation de solidarité spécifique (ASS), allocation équivalent retraite (AER), allocation de professionnalisation et de solidarité (APS) et allocation de fin de droits (AFD).
 
 <!-- p. 27 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 ## iii. Mission « Solidarité, insertion et égalité des chances »
 
@@ -714,7 +689,6 @@ La LFI pour 2023 avait quant à elle modifié les modalités de compensation de 
 Suite au constat de la complexité persistante du dispositif, et dans un souci d’articulation avec le projet de fusion des composantes des allègements généraux en une réduction générale dégressive unique une nouvelle refonte et simplification du dispositif est prévue en PLFSS 2026.
 
 <!-- p. 28 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 <!-- tableau id=p028-t106 pages=28 -->
 - **Titre** : Tableau 12 : Crédits de la mission Outre-Mer dédiés au financement de la protection sociale (en M€)
@@ -752,7 +726,6 @@ Comme depuis 2023, sa compensation est exclusivement assurée par des crédits b
 vi. Mission « Cohésion des territoires » Les aides personnelles au logement, qui constituent le principal poste budgétaire de la politique du logement, sont ciblées sur les ménages aux ressources les plus modestes. Elles ont pour objet de réduire le reste à charge des dépenses de logement, notamment des ménages locataires. Ces prestations devraient s’élever en 2024 à 16,1 Md€ au total. Versées par les Caisses d’allocations familiales (CAF) et les caisses de mutualité sociale agricole, elles sont financées par l’État via le Fonds national d’aide au logement (FNAL), la branche famille ne participant plus au financement de ces dépenses depuis 2016. Depuis 2025, les crédits de l’État représentent pour la première fois 100 % des financements du FNAL, suite à la rebudgétisation des ressources fiscales qui lui étaient précédemment affectées en propre.
 
 <!-- p. 29 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 Tableau 14 : Crédits de la mission Cohésion des territoires dédiés au financement de la protection sociale (en M€)
 
@@ -773,7 +746,6 @@ Programme / Dispositif Exécuté
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 ## vii. Mission « Régimes sociaux et de retraite »
 
@@ -790,7 +762,6 @@ Pour rappel, la fermeture des principaux régimes spéciaux de retraite par la l
 [^9]: 9 Le décret n° 2010-1009 du 30 août 2010 portant organisation administrative et financière de l’Établissement national des invalides de la marine ne prévoit pas d’obligation d’équilibrer la branche vieillesse de l’ENIM par une subvention de l’État. L’article 13 du décret indique que les recettes de l’établissement comprennent notamment « les subventions et concours de l’État ». Le décret du 27 novembre 1946 portant organisation de la sécurité sociale dans les mines ne prévoit pas non plus d’obligation explicite d’équilibrer la branche vieillesse de la CANSSM par une subvention de l’État. L’article 99 du décret indique que les ressources du régime sont constituées notamment « d’une subvention du budget de l’État » parmi un ensemble d’autres ressources où figurent également les produits de compensation démographique, les produits de cession du patrimoine immobilier du régime des mines et même « tous produits et contributions prévus par des dispositions législatives ou réglementaires.
 
 <!-- p. 31 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 <!-- tableau id=p031-t104 pages=31 -->
 - **Titre** : Tableau 15 : Crédits de la mission Régimes sociaux et de retraite dédiés au financement de la protection sociale (en M€)
@@ -817,7 +788,6 @@ Pour rappel, la fermeture des principaux régimes spéciaux de retraite par la l
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 ## viii. Autres missions participant au financement de la protection sociale
 
@@ -868,7 +838,6 @@ Pour rappel, la fermeture des principaux régimes spéciaux de retraite par la l
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 # 3. Équilibre financier des relations entre l’État et la sécurité sociale
 
@@ -883,7 +852,6 @@ Depuis la loi de financement de la sécurité sociale pour 2011, la perte de rec
 [^10]: 10 La compensation des pertes de recettes pour la sécurité sociale résultant de la transformation du CICE en réduction de cotisations maladie et le renforcement des allègements généraux, prévus dans la LFI 2018 pour 2019, s’est également faite selon ce principe.
 
 <!-- p. 34 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 ## ii. Présentation de l’état des sommes restant dues par l’État aux régimes obligatoires de base
 
@@ -902,7 +870,6 @@ L’article 3 de la loi organique du 14 mars 2022 a modifié l’article LO 111-
 [^12]: 12 Annexe 3 : Equilibre des finances sociales : recettes, dépenses, soldes et relations financières avec les autres administrations publiques des régimes de base de sécurité sociale.
 
 <!-- p. 35 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 iii. Historique de l’évolution du solde présenté à l’état semestriel Schéma 6 : Évolution des sommes restant dues par l’État aux régimes obligatoires de base au 31 décembre des exercices 2006 à 2024
 
@@ -917,7 +884,6 @@ Depuis 2007, un mouvement d’équilibrage des relations entre l’État et la s
 -D’une résorption des créances constatées précédemment sur les missions « Solidarité, inclusion et égalité des chances » (+0,1 Md€) et « Cohésion des territoires » (+0,2 Md€)
 
 <!-- p. 36 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 <!-- tableau id=p036-t073 pages=36-40 -->
 - **Titre** : Tableau 17 : État des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2024
@@ -1064,12 +1030,10 @@ Depuis 2007, un mouvement d’équilibrage des relations entre l’État et la s
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 Note de lecture : Un montant positif correspond à une dette de l’État vis-à-vis des organismes de sécurité sociale, un montant négatif à une créance.
 
 <!-- p. 41 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 ## iv. Rénovation des relations financières entre l’État et la sécurité sociale
 
@@ -1082,7 +1046,6 @@ En parallèle, et afin d’inciter à la maîtrise des exonérations et à la r�
 L’article 21 de la LPFP avait enfin prévu que la somme des exonérations, abattements et réductions de taux s’appliquant aux cotisations et contributions de sécurité sociale ne puisse excéder 14 % de la somme des recettes du champ des régimes obligatoires de base de sécurité sociale, du fonds de solidarité vieillesse et des exonérations de cotisations sociales non compensées par crédit budgétaire. Ce mécanisme s’est vu reconduit dans le cadre de la loi de programmation des finances publiques pour les années 2023 à 2027 (II de l’article 21 de la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027).
 
 <!-- p. 42 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 # Annexes
 
@@ -1135,4 +1098,3 @@ L’article 21 de la LPFP avait enfin prévu que la somme des exonérations, aba
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -155,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sport, jeunesse et vie associative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sport, jeunesse et vie associative Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -202,7 +200,6 @@ La politique sportive développée au sein du programme « Sport » s’est or
 Le sport vient ainsi au renfort d’autres politiques publiques, notamment en matière d’action éducative, de santé, d’intégration des personnes en situation de handicap, d’essor des marchés économiques ou encore de rayonnement international à l’occasion de l’organisation de grands événements sportifs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Sport, jeunesse et vie associative Mission 9 -->
 
 Concernant le programme 350 « Jeux Olympiques et Paralympiques 2024 », l’année 2021 a été caractérisée par la poursuite de la trajectoire prévue pour la SOLIDEO et sa montée en puissance à l’approche des JOP, ainsi que par le décaissement de la première tranche de crédits de paiement pour le financement du déménagement du laboratoire d’analyses antidopage à l’université d’Orsay. Les crédits du programme ont également permis l’indemnisation du Consortium Stade de France pour les pertes d’exploitation liées à des travaux nécessaires à l’accueil des JOP.
 
@@ -233,7 +230,6 @@ Cet objectif se déploie en premier lieu au travers deux dispositifs phares dest
 S’agissant de la vie associative, l’ambition est, tout d'abord, de sceller un pacte de confiance entre les associations, les pouvoirs publics et les entreprises au travers d’un soutien à l’évolution des modèles socio-économiques associatifs, d’un corpus juridique et fiscal adapté et de mesures de simplification régulières. Il s’agit aussi de développer une société de l’engagement bénévole et volontaire à tous les âges, mais aussi philanthropique, vecteur d’alliances territoriales.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sport, jeunesse et vie associative Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### COMPTABILITÉ ANALYTIQUE
 
@@ -277,7 +273,6 @@ Sur le périmètre jeunesse et sport, un travail est envisagé sur les détermin
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Sport, jeunesse et vie associative Mission 11 -->
 
 ##### OBJECTIF 3 : Favoriser l'engagement et la mobilité de tous les jeunes (P163)
 
@@ -294,7 +289,6 @@ Sur le périmètre jeunesse et sport, un travail est envisagé sur les détermin
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport, jeunesse et vie associative Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -333,7 +327,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Sport, jeunesse et vie associative Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -371,7 +364,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sport, jeunesse et vie associative Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -433,7 +425,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 219 : Sport
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sport Programme n° 219 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -470,7 +461,6 @@ En 2021, les enjeux auxquels ont dû répondre les services déconcentrés ont �
 - un allègement des missions de formation et de certification dans les domaines du sport, de l'animation jeunesse, préalablement à leur transfert aux ministères en charge de l'Éducation nationale et de l'enseignement supérieur.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 219 Sport 17 -->
 
 Les Délégations régionales académiques à la jeunesse, à l’engagement et aux sports (DRAJES) et les Services départementaux à la jeunesse, à l’engagement et aux sports (SDJES) ont été mis en place le 1er janvier 2021. Ces services, sous l’autorité des recteurs de régions académiques de l’Éducation nationale, sont le relais de la mise en œuvre de la politique publique du sport sur nos territoires, au plus près des citoyens et usagers.
 
@@ -491,7 +481,6 @@ Le projet Sport Data Hub (SDH) a également été engagé et s’attache à prop
 En complément de cette action nationale, l’analyse des moyens nécessaires au transfert de la compétence du sport de haut niveau des directions régionales vers les CREPS (ou organismes publics équivalents) permet depuis 2021 l’installation des équipes territoriales d’experts, œuvrant en lien avec l’ANS (responsables régionaux à la haute performance et conseillers haut niveau et haute performance), dédiées au suivi et l’accompagnement des sportifs de haut niveau et des structures fédérales qui les accueillent.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport Programme n° 219 Bilan stratégique PLR 2021 -->
 
 En lien avec l’ANS, l’Institut national du sport, de l’expertise et de la performance (INSEP) a poursuivi son travail d’accompagnement des 600 sportifs de haut niveau, répartis dans 20 Pôles France de ce campus de l’excellence sportive. L’INSEP s’est également attaché à animer le Grand INSEP, réseau de centres œuvrant pour le sport de haut niveau sur l’ensemble du territoire. Il a enfin apporté son concours central aux initiatives en matière de recherche scientifique, médicale, technologique appliquée aux activités physiques et sportives et à la performance.
 
@@ -512,7 +501,6 @@ La nécessité de faire entrer l’activité physique et sportive dans le quotid
 La structuration de la politique en faveur des personnes en situation de handicap se déploie progressivement : intégration des para-disciplines dans les programmes officiels d’EPS (Cécifoot par exemple) dans les programmes officiels d’EPS, afin de favoriser la pratique sportive des 400 000 jeunes en situation de handicap à l’école et de sensibiliser tous les élèves, y compris ceux scolarisés en IME, ITEP, etc. ; ouverture du Pass’Sport aux jeunes bénéficiaires de l’AEEH et de l’AAH ; inscription en 2022 du sport dans les missions des établissements sociaux et médico-sociaux (loi du 2 mars 2022 visant à démocratiser le sport) ; renforcement de la lisibilité de l’offre avec le « Handiguide » qui recense les activités et structures accessibles aux personnes handicapées à proximité de leur lieu de résidence ; taux réduit de TVA (5,5 %) pour les matériels sportifs pour les PSH ; développement de la médiatisation du parasport pour changer le regard sur le handicap et susciter l’envie de pratiquer (« Jouons ensemble ») ; réalisation d’un guide à destination des élus aux sports en 2022 par le Comité Paralympique et Sportif Français, l’ANDES et le ministère des sports, pour les accompagner dans le développement du parasport.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 219 Sport 19 -->
 
 ##### Une pratique féminine qui demeure insuffisante
 
@@ -537,7 +525,6 @@ La politique sport-santé est devenue un enjeu de société majeur. La stratégi
 - une communication régulière grand public ou ciblée sur les bienfaits du sport (campagne de communication nationale à l’été 2021 « c’est trop bon de faire du sport », outils d’information du public et des professionnels : femmes (APS et maternité), personnes âgées (Vie-eux et alors ?), jeunes (en cours d’élaboration), employeurs/salariés (Guide APS en milieu professionnel – Norme AFNOR Spec – Elaboration d’une plateforme de mise en relation demandeurs – offreurs avec l’Agence nationale des sports), professionnels de santé (guide santé au travail)…) ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sport Programme n° 219 Bilan stratégique PLR 2021 -->
 
 - un maillage territorial qui participe à l’accompagnement des Français vers une activité physique à finalité de santé. Reconnues par la loi, les 436 maisons sport-santé ont accompagné, en 2021, 340 000 personnes en prévention primaire et 25 000 personnes en prévention secondaire et tertiaire. Par ailleurs, les synergies entre les acteurs sur les territoires (CPTS, URPS…) autour des maisons sport-santé et des parcours sport-santé de proximité sont en train d’être renforcées ;
 
@@ -572,7 +559,6 @@ Les exigences d’éthique et d’intégrité au niveau national et internationa
 D’une manière générale, les lignes directrices AFNOR SPEC S50-020 ont ainsi été publiées en juin 2021 en vue de mettre à disposition de l’ensemble des organisations sportives et autres acteurs du sport des solutions opérationnelles pour favoriser leur engagement volontaire en la matière et en attester la réalité.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 219 Sport 21 -->
 
 S’agissant de la manipulation des compétitions sportives, le ministère chargé des sports, dans le cadre de la plateforme nationale de lutte contre la manipulation des compétitions sportives, a développé en 2020, en partenariat avec l’ARJEL, le CNOSF, la FDJ et l’Association nationale des ligues professionnelles, un système de recueil d’alerte, intitulé « SIGNALE ! ». Ce système a été lancé en début d’année 2021 pour être pleinement opérationnel pour les Jeux Olympiques et Paralympiques de 2024. Il permettra de remonter toute information potentiellement liée à la manipulation de compétitions sportives. Des travaux ont été menés afin d’élargir le dispositif de cette plateforme à toutes les formes d’atteintes à l’intégrité du sport avec pour objectif de répartir les différents signalements reçus via une plateforme unique vers les différents acteurs compétents.
 
@@ -593,7 +579,6 @@ En décembre 2021, et dans le cadre de la mise en œuvre de la loi n° 2016-564 
 ##### https://www.sports.gouv.fr/IMG/pdf/vademecum_referents_supporters_football.pdf https://www.sports.gouv.fr/IMG/pdf/vademecum_referents_supporters_rugby.pdf
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sport Programme n° 219 Bilan stratégique PLR 2021 -->
 
 2e axe : Accompagner, de manière pérenne, solide et cohérente, les réseaux du ministère (notamment les établissements du réseau grand INSEP) dans la mise en œuvre et le déploiement sur le terrain de la politique publique relative à l'Éthique et l'intégrité dans le champ du sport. À ce titre, le ministère délégué aux sports a conventionné en 2021 avec 19 structures spécialisées dans les actions de sensibilisation autour de ces problématiques pour un montant total de 500 000 € pour accompagner les établissements dans leurs actions de sensibilisation sur le terrain.
 
@@ -624,7 +609,6 @@ C'est un projet interministériel qui vise à structurer et à développer l'éc
 L'année 2021, a permis de contribuer à l'élaboration, l'adoption et la mise en œuvre des mesures de soutien et de relance économique, permettant à l'ensemble des acteurs publics et privés de l'économie du sport de faire face à cette situation sans précédent, qu'il s'agisse de la prise en compte des besoins spécifiques du secteur sportif dans le cadre des mesures de droit commun (fonds national de solidarité, exonération de cotisations et contributions patronales, prise en charge par l'État des indemnités de chômage partiel, crédit d'impôt pour les bailleurs, aide visant à compenser les coûts fixes non couverts) ou de l'établissement d'aides sectorielles (compensation partielle des pertes d'exploitation, substitution d'avoirs au remboursement des prestations non assurées, relèvement des plafonds auxquels sont soumis les collectivités territoriales en matière de subvention et d'achat de prestations aux clubs professionnels, soutien spécifique aux centres équestres, aide en faveur des exploitants des remontées mécaniques, aide en faveur des acteurs qui encadrent des activités sportives en zones de montagne particulièrement affectés par l'interdiction d'accès du public aux remontées mécaniques).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 219 Sport 23 -->
 
 Ces travaux ont également nécessité une vigilance particulière et un travail d'accompagnement quant à la compatibilité de ces mesures avec l'encadrement temporaire posé par la Commission européenne, ils ont même requis une notification spécifique pour validation, comme ce fut le cas pour la compensation partielle des pertes d'exploitation (billetterie et restauration associée) subies par les organisateurs de compétitions sportives du fait des restrictions d'accès (jauges ou huis clos) du public aux enceintes. Cette vigilance et ces travaux ont été rendus indispensables dans le cadre européen pour faciliter une réponse adaptée des États membres aux effets de la crise sur l'activité économique.
 
@@ -645,7 +629,6 @@ Parallèlement à ces enjeux strictement économiques, la Filière Sport continu
 ##### [1] https://www.Éducation.gouv.fr/bo/21/Hebdo22/SPOV2114921J.htm
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sport Programme n° 219 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -678,7 +661,6 @@ Parallèlement à ces enjeux strictement économiques, la Filière Sport continu
 ##### INDICATEUR 5.1 : Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 219 Sport 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -720,7 +702,6 @@ Les chiffres indiqués regroupent dorénavant uniquement les licences stricto se
 Le calcul de l’indicateur du taux de licences dans les quartiers prioritaires de la politique de la ville (QPV), ainsi que celui du taux de licences dans les zones de revitalisation rurales (ZRR), s’appuient sur les fichiers détaillés de licences transmis par les fédérations sportives agréées par le ministère chargé des sports. Le traitement consiste en une affectation du code commune à l’adresse de chaque licence et à la géolocalisation des adresses pour déterminer les licences dans les quartiers prioritaires. Cette géolocalisation est faite en collaboration avec l’INSEE. Le temps de traitement des fichiers, à la fois par le ministère chargé des sports et par l’INSEE, induit deux ans de décalage avec les autres indicateurs. La population dans les QPV utilisée pour le calcul de l’indicateur est celle de 2018, celle dans les ZRR est de 2019. Le nombre de licences dans les QPV et dans les ZRR des fédérations n’ayant pas fourni de fichiers détaillés a été estimé à partir de l’ensemble des autres fédérations. Le taux de licences dans les QPV et dans les ZRR est calculé sur l’ensemble du champ, à savoir la France entière hors Mayotte.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 Objectifs et indicateurs de performance PLR 2021 -->
 
 Handicap
 
@@ -763,7 +744,6 @@ Source des données : Base de données OSIRIS (2021) hors financements Corse, W
 - Sous-indicateur 1.2.4 : Statistique OSIRIS « aide à l’emploi » / « emploi avant 2021 » / « emploi 1 jeune 1 solution » dans la rubrique « Sous-types de financement » (les différentes aides à l’apprentissage ne sont pas comptabilisées dans cette statistique). La prévision 2021 correspond à la part de l’enveloppe votée au CA du 14/12/2020 au sein de laquelle on a réservé 2 M€ pour l’apprentissage, en attendant l’éventuelle reconduction du plan gouvernemental lié à l’apprentissage (56,7 M€ emploi sur PT globale de 163,7M€, soit 34,5 %).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 219 Sport 27 -->
 
 - Sous-indicateur 1.2.5 : Statistique OSIRIS – objectif opérationnel « Promotion du sport santé » qui comprend les items « actions sport sur ordonnance », « plans régionaux sport santé bien-être », « préservation santé par le sport », « action partenariale avec les ARS », « opération Sentez-Vous sport » ainsi que les items relatifs au sport santé dans les PSF.
 
@@ -798,7 +778,6 @@ ALD
 Le nombre de clubs garantissant l’accueil de personnes en affection de longue durée a été estimé à 6273 en 2021.   Ce volume consolidé sur la base des données transmises par les DR(D)JSCS était largement inférieur à celui consolidé suite aux retours des fédérations sportives. La construction d’une base méthodologique harmonisée pour le recueil de cet indicateur permet, depuis 2020, de rapprocher les volumétries exprimées par les deux inventaires. La mise en place de critères nationaux tels que prévus par la Stratégie nationale sport santé et la sensibilisation continue auprès des fédérations sportives comme des services territoriaux de l’État (DRAJES – SDJES et ARS) a permis de poursuivre les travaux d’harmonisation en 2021. La densification des efforts menés par ailleurs pour accentuer le recours à l’APA permet de maintenir, au sortir de la phase aigüe de crise COVID, et considérant l’accroissement de la demande, la cible de 9 000 structures pour 2023. La réalisation 2021 est supérieure aux prévisions grâce au déploiement des MSS.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 Objectifs et indicateurs de performance PLR 2021 -->
 
 S’agissant de l’indicateur 1.2, les objectifs et indicateurs de performance fixés à l’Agence font l’objet d’une convention d'objectifs et de moyens entre l’État et l’Agence nationale du Sport prévue par la loi du 1er aout 2019. L'Agence nationale du Sport doit mener, conformément à ses statuts, une action résolue de correction des inégalités d’accès à la pratique sportive. Les territoires où l’offre de pratiques est limitée (quartiers prioritaires de la politique de la ville et zones de revitalisation rurale particulièrement) et où les populations sont les plus éloignées du sport (public féminin, personnes en situation de handicap, public socialement défavorisé, jeunes, etc.) représentent le plus fort potentiel de développement du sport.
 
@@ -842,7 +821,6 @@ Les données financières des fédérations agréées bénéficiant d’un souti
 La réalisation 2021 porte donc sur le même périmètre que celle de 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 219 Sport 29 -->
 
 #### INDICATEUR
 
@@ -888,7 +866,6 @@ La décomposition de la réalisation 2020-2021 sur la base des comptes financier
 Le ministère délégué chargé des sports anticipe un risque d’augmentation, pour la saison 2021-2022, à 12 fédérations identifiées comme pouvant être en situation financière fragile ou dégradée contre 8 l’année précédente.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### Indicateur 2.2 :
 
@@ -935,7 +912,6 @@ Le mode de calcul est basé sur la méthode universelle du tableau des médaille
 Le renseignement de ce sous-indicateur n’est réactualisé que tous les deux ans, à l’occasion des Jeux paralympiques d’hiver ou d’été, soit à la fin de chaque année paire, sauf en 2021 compte tenu du report des JOP de Tokyo.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 219 Sport 31 -->
 
 Sous-indicateur 3.1.3 :
 
@@ -1000,7 +976,6 @@ Le nombre de médailles obtenues est tributaire du nombre de compétitions de r�
 Pour information, plus de 200 pays intègrent ce classement en ayant obtenu au moins une médaille.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sport Programme n° 219 Objectifs et indicateurs de performance PLR 2021 -->
 
 Résultats des championnats du Monde 2021 (été et hiver) - sports olympiques
 
@@ -1058,7 +1033,6 @@ L’objectif est de réduire sensiblement la proportion d’anciens sportifs de 
 Cette année, le ministère a filtré le fichier transmis aux fédérations pour ne garder que les catégories Elite, Senior et reconversion, ainsi sur les 3 499 SHN sortants de listes seuls 409 concernent l’enquête. Les fédérations ont ainsi pu se concentrer sur les SHN prioritaires à suivre ce qui explique en partie, la diminution importante du nombre de situations inconnues pour atteindre 2,4 %. Ce chiffre, nettement en baisse, s’explique, en partie, par la volonté de nombreux sportifs de haut niveau, après de longues années dédiées à la pratique sportive intensive, de tourner la page et de s’engager dans leur « seconde vie ». Cette absence de réponse ne signifie nullement que les SHN sont en situation de recherche d’emploi. Cet indicateur a été calculé en ne prenant pas en compte les deux fédérations qui n’ont pas répondu à l’enquête, au-delà de ce taux de réponse partiel, les fédérations démontrent une forte implication dans la gestion des situations individuelles des sportifs pendant toute la durée de la conduite de leur double projet.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 219 Sport 33 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1099,7 +1073,6 @@ Le recensement du nombre de sportif(ive)s de haut niveau, de sportif(ive)s des c
 Enfin, il est important de noter que 2 biais ne peuvent pas être évacués : le premier biais porte sur les sportifs mettant un terme à leur carrière en cours de saison et sur lesquels la fédération n’a aucun levier (cela peut représenter entre 1 et 15 personnes par an et par fédération). Le second biais est lié au nombre de sportifs qui sont inscrits en cours d’année au titre de l’additif du 1er avril 2021 (représente une centaine de sportifs par an toutes fédérations confondues).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -1137,7 +1110,6 @@ Sur le plan quantitatif, 2021 a marqué une montée en puissance avec un objecti
 Le PRC 2021 a pris en compte la nécessaire coordination entre l’Agence et les autres organisations antidopage au premier rang desquelles l’agence de contrôle internationale (ITA) en ce qui concerne la surveillance des sportifs français qualifiés ou qualifiables pour les Jeux Olympiques. L’Agence s’est pleinement intégrée dans le dispositif international et a honoré les recommandations de l’ITA en collaboration avec les organisations antidopage partenaires (fédérations internationales et organisations nationales antidopage), dans une double optique d’efficacité opérationnelle et d’optimisation des ressources.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 219 Sport 35 -->
 
 Enfin, le PRC a pris en compte le programme de surveillance des sportifs qui ne sont pas du niveau national, mais qui nécessitent une attention active eu égard à leur très bon niveau sportif et au risque lié à la discipline.
 
@@ -1182,7 +1154,6 @@ Un peu plus de 9 000 diplômes de niveau IV du champ sport (BPJEPS « sport �
 En 2021, parmi les titulaires d’un BPJEPS « sport » en emploi, 66,2 % ont leur poste principal en relation directe avec le diplôme obtenu, soit une baisse de 5 points par rapport à 2020, et une deuxième année consécutive de baisse après une baisse de 2,8 points en 2020 par rapport à 2019[1]. La part des diplômés en emploi est de 81,1 % (+4,5 points par rapport à 2020 après -3,1 points par rapport à 2019)[2]. En 2020 la dégradation de ces indicateurs apparaissait naturellement comme une conséquence de la « crise Covid », en 2021 l’évolution contrastée de ces indicateurs suggère un contexte de reprise économique avec toutefois une contraction du marché de l’emploi dans le domaine du sport, et une baisse relative des poursuites d’études.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 Objectifs et indicateurs de performance PLR 2021 -->
 
 S'agissant de la proportion de diplômés du champ animation, un peu plus de 3 000 diplômes de niveau IV du ministère champ animation (BPJEPS « animation ») ont été délivrés pendant la période de référence. Entre janvier et début mars 2022, près de 1 700 de leurs titulaires ont renseigné l’enquête soit un taux de réponse (pour les régions concernées par l’enquête) de 56,2 %, en baisse de 6 points et demi par rapport au dernier RAP. En 2021, 82,3 % des titulaires d’un BPJEPS « animation » sont en emploi (+1,5 point) et 76,9 % d’entre eux ont leur poste principal en relation directe avec le diplôme obtenu (-4 points). Les titulaires d’un BPJEPS « Animateur » sont généralement moins touchés par les évolutions conjoncturelles, occupant souvent des emplois publics.
 
@@ -1191,7 +1162,6 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 3 
 [2] Même remarque.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 219 Sport 37 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1238,7 +1208,6 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 3 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1306,7 +1275,6 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 3 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 219 Sport 39 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1329,7 +1297,6 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 3 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p040-t136 pages=40 -->
 - **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
@@ -1378,7 +1345,6 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 3 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 219 Sport 41 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1410,10 +1376,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 43 -->
 
 ## Justification au premier euro
 
@@ -1460,7 +1424,6 @@ Le PLF 2021 s’établissait à 436 500 7515 € en AE et à 435 605 276 �
 - la taxation interministérielle d’un montant de 2 956 309 € en AE et CP, intégralement imputée sur les crédits dédiés au dispositif d’exonération des cotisations sociales des arbitres et juges sportifs (action 2, catégorie 62).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1495,7 +1458,6 @@ Plusieurs mouvements réglementaires et lois de finances rectificatives sont int
 - L'arrêté du 29 janvier 2021 portant report de crédits a abondé les crédits du programme à hauteur de 107 000 000 € en AE=CP correspondant à la ressource nécessaire à la mise en place du dispositif de compensation de billetterie dans les équipements sportifs.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 45 -->
 
 ##### Titre 2 :
 
@@ -1527,7 +1489,6 @@ Le montant de cette réserve initiale a été :
 - annulé en LFR de fin d’année, sur le titre 2 HCAS, pour 0,42 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1567,7 +1528,6 @@ L’impact du schéma d'emplois pour 2021 est égal à -38,58 ETPT. Il tient co
 Le schéma d’emplois en 2021 a été réalisé à hauteur de -41 ETP, contre -38 ETP fixé en LFI. En ce qui concerne les flux « sortants » et « entrants », l’année 2021 aura été marquée par un nombre de « sortants » plus élevé que prévu initialement dans le PAP 2021. Ceci est essentiellement dû à la fin de mission d’entraîneurs nationaux mobilisés pour les Jeux olympiques et paralympiques (JOP) de Tokyo, qui se sont déroulés en août et septembre 2021, et au recrutement de CTS dans les CREPS sur des postes de responsables ou de conseillers « haute performance » dans le cadre de la réforme de l’OTE. Ces départs ont permis de répondre favorablement, en fin d’année 2021, aux besoins de recrutement d’entraîneurs nationaux dans la perspective des JOP de Paris 2024.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 47 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1616,7 +1576,6 @@ Néanmoins, sur la base de l’existant, on observe un renforcement de l’actio
 La baisse des ETPT dédiés à l’action 2 « développement du sport de haut niveau » traduit la volonté d'optimiser les moyens de l’État sur ce point et non un quelconque désengagement. A titre d’exemple, le recrutement des entraîneurs nationaux dans les disciplines olympiques des sports d’été a été ciblé vers des experts avérés et reconnus sur la scène internationale.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p048-t161 pages=48 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1682,7 +1641,6 @@ Ce surcoût a été pris en charge en 2021 grâce à la dépense non réalisé
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 49 -->
 
 Les mesures de transfert et de périmètre (-0,47 M€) correspondent au transfert en LFI des 10 ETPT vers l’agence nationale du sport (ANS) et au transfert entrant d’1 ETPT en provenance du P214.
 
@@ -1709,7 +1667,6 @@ Par ailleurs, les départs en retraite ne représentent que 26% des sorties. Les
 Les dépenses d'action sociale sont comptabilisées sur le programme 214 - «Soutien de la politique de l'Éducation nationale» de la mission « enseignement scolaire ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 ### Dépenses pluriannuelles
 
@@ -1755,7 +1712,6 @@ Les opérations qui concernent les CREPS de Pays-de-la-Loire (5,5 M€) et de V
 Les engagements de l’Agence nationale du sport au titre du CCT se poursuivent. L’Agence a déjà honoré ses engagements dans certains territoires ultramarins (Saint-Martin, Wallis et Futuna, Guadeloupe et Guyane).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 51 -->
 
 En complément, il est à noter que pour la Nouvelle-Calédonie, dans le cadre d’un avenant à son contrat de développement, l’Agence nationale du sport s’engage à financer des projets d’équipements sportifs pour 250 000€ en 2022.
 
@@ -1793,7 +1749,6 @@ Le tableau ci-dessus présente un bilan de l’opération en termes de durée de
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 Deux avenants au contrat de partenariat ont été mis en œuvre au cours de l’année 2021 :
 
@@ -1804,7 +1759,6 @@ Deux avenants au contrat de partenariat ont été mis en œuvre au cours de l’
 Ces avenants représentent un surcoût supplémentaire de 518 000 € au titre de l’année 2021 dont 420 000 € de mesures pérennes.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 53 -->
 
 <!-- tableau id=p053-t164 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1838,7 +1792,6 @@ Ces avenants représentent un surcoût supplémentaire de 518 000 € au titre
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2021 (130,6 M€) provient des échéanciers prévisionnels des dispositifs suivants :
 
@@ -1851,7 +1804,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2021 (13
 - le solde, soit 9,24 M€, au titre du soutien aux grands événements sportifs internationaux – GESI, la convention relative à l’exécution des travaux d’accessibilité du Stade de France (Ad’AP) conclue avec le Consortium Stade de France (CSDF) sur la période 2017-2022 et diverses dépenses d’intervention et de fonctionnement à programmation pluriannuelle (contrats, conventions, marchés – principalement marchés d’études et de prestations intellectuelles), réalisées en administration centrale ou en services déconcentrés.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 55 -->
 
 ### Justification par action
 
@@ -1895,7 +1847,6 @@ La consommation finale sur cette action est nettement plus élevée que les cré
 Il s’agit de dépenses de fonctionnement pour la réalisation d’actions engagées en faveur du sport pour tous, notamment des marchés de services et de prestations intellectuelles : handiguide, marché de communication relatif à la campagne de reprise du sport, incluant le PassSport et les frais de fonctionnement du dispositif (3,3  M€), marché relatif aux cartes professionnelles d’éducateur sportif, licences pour le dispositif SESAME, accompagnement des fédérations en difficulté, etc.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (6,11 M€ en AE et 6,12 M€ en CP)
 
@@ -1936,7 +1887,6 @@ Les crédits consommés concernent :
 - la mise en œuvre d’actions de relations intergouvernementales, avec le Conseil de l’Europe, notamment au titre de l’accord partiel élargi sur le sport, pour 0,16 M€ en AE et en CP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 57 -->
 
 ##### Participation de l’État au développement maitrisé des sports de nature et au recensement des équipements sportifs : 0,13M€ en AE = CP (contre 0,46 M€ en AE = CP en LFI)
 
@@ -1971,7 +1921,6 @@ Les bénéficiaires éligibles sont visés à l’article 1, II, du décret n°2
 \4. les organisateurs de manifestations sportives qui ont fait l’objet d’une délégation de pouvoir par la fédération délégataire.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 La quasi-totalité des dépenses pour ce dispositif relève de l’action 2 infra.
 
@@ -2019,7 +1968,6 @@ La consommation finale sur cette action est nettement plus élevée que les cré
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 59 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -2044,7 +1992,6 @@ La subvention attribuée à l’Institut national du sport, de l’expertise et 
 Par ailleurs, pour les Écoles nationales (ENSM et ENVSN) et l’Institut français du cheval et de l’équitation (IFCE), les subventions accordées en 2021 se sont élevées à 1,23 M€ en AE=CP, et concernent essentiellement l’accompagnement des sportifs de haut niveau et des sportifs classés en liste ministérielle « Espoir » pour la réalisation de leur double projet, sportif et scolaire, au sein de ces établissements (en particulier à travers le déploiement des projets de performance fédéraux qui ont succédé aux parcours de l’Excellence sportive).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 Enfin, l’ANS a reçu une dotation de 3,04 M€ en AE=CP au titre de ses frais de structure (même montant que celui attribué dans l’action 1).
 
@@ -2093,7 +2040,6 @@ Ce dispositif, instauré par la loi n° 2015-1541 du 27 novembre 2015 visant à 
 Ce dispositif est comptabilisé en transfert aux ménages ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 61 -->
 
 - le déploiement des projets de performance fédéraux (PPF) hors établissements, dans le cadre des budgets opérationnels de programme (BOP) régionaux, à hauteur de 0,008 M€ en AE = CP (non prévu en LFI).
 
@@ -2138,7 +2084,6 @@ L'écart (+0,2 M€ en AE et +0,29 M€ en CP) avec les prévisions en LFI s'e
 1,5 M€ en AE et 1,6 M€ en CP ont été consommés pour des travaux immobiliers de rénovation de l’École nationale supérieure maritime (ENSM), de l’École  nationale de la voile et du sport nautique (ENVSN), de l’Institut français du cheval et de l’équitation (IFCE) et de l’INSEP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 L'écart avec les prévisions en LFI s'explique par des travaux non prévus à l’INSEP afin d’installer des équipements audio/vidéo dans les salles de gymnastique artistique et de boxe.
 
@@ -2183,7 +2128,6 @@ Les dépenses de fonctionnement courant ont essentiellement concerné :
 - le financement par les services déconcentrés (BOP régionaux) de prestations dans les domaines de la santé, du suivi médical des sportifs, de la lutte contre les incivilités dans le sport, pour 0,16 M€ en AE et 0,17 M€ en CP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 63 -->
 
 La volonté ministérielle de porter plus fortement les dispositifs relatifs à l’aisance aquatique et savoir rouler à vélo a généré des surcoûts de communication non budgétés en LFI.
 
@@ -2222,7 +2166,6 @@ L’essentiel de ces crédits a permis de soutenir plusieurs associations interv
 Enfin, a été financée, à hauteur de 0,16 M€ en AE=CP, une plate-forme permettant la diffusion de toutes les innovations de la filière sport (non prévu en LFI).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p064-t161 pages=64 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Promotion des métiers du sport
@@ -2266,7 +2209,6 @@ Au niveau déconcentré, ces dépenses ont permis d'animer les dispositifs régi
 Tant au niveau central que déconcentré, ces dépenses de fonctionnement courant sont liées à la mise en œuvre des actions de formation et de promotion des métiers du sport : frais d’organisation de regroupements et groupes de travail notamment investis dans la rénovation des formations, accompagnement des groupements d'employeurs du secteur sport, achat de documentation, études, achat de prestations pour l’édition de guides, etc.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 65 -->
 
 ##### Certification : 0,4 M€ en AE = CP
 
@@ -2309,7 +2251,6 @@ Le solde, soit 1,97 M€ en AE et 1,98 M€ en CP, a été consommé en servic
 La sous-exécution sur le dispositif SESAME (-0,8 M€ / LFI) s'explique par le besoin constaté dans les services déconcentrés et par l’apport de crédits Relance, suffisants pour couvrir la dépense totale.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2359,7 +2300,6 @@ S'agissant des opérateurs relevant d'autres programmes ministériels et financ�
 - ASC : programme ERASMUS.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 219 Sport 67 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2416,7 +2356,6 @@ L'exécution 2021 est de 534 ETPT sous plafond, soit -21 ETPT par rapport à la 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sport Programme n° 219 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p068-t152 pages=68 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -2431,7 +2370,6 @@ L'exécution 2021 est de 534 ETPT sous plafond, soit -21 ETPT par rapport à la 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 219 Sport 69 -->
 
 ## Opérateurs
 
@@ -2466,7 +2404,6 @@ En  2021, l'agence nationale du sport a reçu des crédits des trois programmes
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sport Programme n° 219 Opérateurs PLR 2021 -->
 
 Réserve et Frais d’assiette et de recouvrement déduits, l’Agence nationale du sport a ainsi perçu en 2021 :
 
@@ -2506,7 +2443,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 219 Sport 71 -->
 
 <!-- tableau id=p071-t141 pages=71 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2555,7 +2491,6 @@ Les dépenses d’intervention enregistrent un taux d’exécution de 94 % qui,
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sport Programme n° 219 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p072-t130 pages=72 -->
 - **Unité** : (en milliers d'euros)
@@ -2617,7 +2552,6 @@ Les dépenses d’intervention enregistrent un taux d’exécution de 94 % qui,
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 219 Sport 73 -->
 
 <!-- tableau id=p073-t127 pages=73 -->
 - **Unité** : (en milliers d'euros)
@@ -2671,7 +2605,6 @@ L’exécution 2021 est de 56,67 ETPT.
 L’exécution des emplois se trouve ainsi légèrement en retrait de la prévision. Cet écart s’explique principalement par un différé de recrutements sur l’exercice.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sport Programme n° 219 Opérateurs PLR 2021 -->
 
 #### OPÉRATEUR Écoles nationales des sports
 
@@ -2711,7 +2644,6 @@ En dépit des difficultés générées par les restrictions sanitaires et les an
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 219 Sport 75 -->
 
 En 2021, les subventions pour charge de service public versées aux deux écoles par le programme 219 s'élèvent au total à 11,67 M€ (contre 11,94 M€ prévus en LFI 2021).
 
@@ -2750,7 +2682,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sport Programme n° 219 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p076-t141 pages=76 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2790,7 +2721,6 @@ Les crédits de transfert dans le tableau « Financement apporté à l’opéra
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 219 Sport 77 -->
 
 <!-- tableau id=p077-t130 pages=77 -->
 - **Unité** : (en milliers d'euros)
@@ -2848,7 +2778,6 @@ Les crédits de transfert dans le tableau « Financement apporté à l’opéra
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sport Programme n° 219 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p078-t127 pages=78 -->
 - **Unité** : (en milliers d'euros)
@@ -2894,7 +2823,6 @@ La différence constatée par rapport à la prévision 2021, soit 194 ETPT, s’
 La légère sous-exécution de l’ENVSN s’explique par des postes vacants non encore pourvus à ce stade.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 219 Sport 79 -->
 
 #### OPÉRATEUR INSEP - Institut national du sport, de l'expertise et de la performance
 
@@ -2937,7 +2865,6 @@ L'INSEP a également bénéficié d'une subvention exceptionnelle pour charges d
 L’écart entre le montant de SCSP du tableau ci-dessus (22 341 K€) et celui des autorisations budgétaires (22 041 K€) se justifie par une recette dédiée au financement du CESH (centre d’expertise sport handicap) d’un montant de 295 960 € non comptabilisée comme une SCSP par l’établissement.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sport Programme n° 219 Opérateurs PLR 2021 -->
 
 Le montant de 1 M€ versé depuis le budget de l’État en dotation en fonds propres a été comptabilisé dans les comptes de l’établissement en subvention.
 
@@ -2987,7 +2914,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 Un versement de 1 M€ était prévu en dotation en fonds propre (titre 7). Le versement a été effectué en titre 3. Le montant n'est donc pas indiqué dans ce tableau.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 219 Sport 81 -->
 
 <!-- tableau id=p081-t141 pages=81 -->
 - **Titre** : TRÉSORERIE
@@ -3043,7 +2969,6 @@ Pour l’exercice 2021, la diminution de fonds de roulement s'élève à 5,9 M�
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sport Programme n° 219 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p082-t141 pages=82 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3103,7 +3028,6 @@ Pour l’exercice 2021, la diminution de fonds de roulement s'élève à 5,9 M�
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 219 Sport 83 -->
 
 <!-- tableau id=p083-t127 pages=83 -->
 - **Unité** : (en milliers d'euros)
@@ -3149,7 +3073,6 @@ Le plafond d’emplois LFI 2021 a été exécuté à hauteur de 277 ETPT, soit u
 Les 5 ETPT sous exécutés se justifient par un décalage lié au processus de recrutement.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sport Programme n° 219 Opérateurs PLR 2021 -->
 
 #### OPÉRATEUR MNS - Musée national du sport
 
@@ -3179,7 +3102,6 @@ La subvention pour charges de service public versée au MNS à partir du program
 Une subvention de 0,48 M€, en provenance du plan de relance (programme 363) a permis de financer la mise à niveau du système numérique. Ce montant, ainsi que les 0,23 M€ de transfert (correspondant à une subvention de numérisation de la BNF) a été imputé dans les autres subventions dans le compte financier ci-dessous.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 219 Sport 85 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -3238,7 +3160,6 @@ Le résultat du Musée national du sport pour l’exercice 2021 affiche une pert
 Cette évolution est principalement liée à une augmentation significative des charges de fonctionnement (+9,8  % soit 0,36 M€ par rapport à 2020) qui a été légèrement compensée, en recettes, par l’augmentation de la subvention pour charges de service public (+87 000 €) et des autres subventions (+33 000 €).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Sport Programme n° 219 Opérateurs PLR 2021 -->
 
 La variation du fonds de roulement du Musée national du sport est obtenue en retranchant les montants exécutés en investissements de la CAF. Elle est négative sur l’exercice 2021 (-0,93 M€).
 
@@ -3301,7 +3222,6 @@ La variation du fonds de roulement du Musée national du sport est obtenue en re
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 219 Sport 87 -->
 
 <!-- tableau id=p087-t141 pages=87 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3362,7 +3282,6 @@ Un prélèvement sur la trésorerie d’un montant quasi équivalent a donc ét�
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Sport Programme n° 219 Opérateurs PLR 2021 -->
 
 La réalisation du plafond d'emplois pour 2021 s'élève à 21,79 ETPT. Trois recrutements sont intervenus au 4e trimestre : un chargé de mission JOP 2024, un archiviste et un contrat court chargé de la mise à jour de l’inventaire physique des biens du musée.
 
@@ -3373,7 +3292,6 @@ La réalisation du plafond d'emplois pour 2021 s'élève à 21,79 ETPT. Trois re
 # PROGRAMME 163 : Jeunesse et vie associative
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3404,7 +3322,6 @@ A côté de cet accompagnement des employeurs, le ministère soutient toutes les
 L’appui du secteur associatif se traduit également par un cadre juridique et fiscal adapté (mesures de simplification régulières – lois n°2021-874 du 1er juillet 2021 en faveur de l'engagement associatif et n°2021-875 du 1er juillet 2021 visant à améliorer la trésorerie des associations ou d’encadrement de l’activité – loi n°2021-1109 du 24 août 2021 confortant le respect des principes de la République et mesures fiscales – loi n°2020-1721 du 29 décembre 2020 de finances pour 2021) et des mesures de simplification grâce aux développement des services numériques vie associative. La France est dotée de dispositifs fiscaux parmi les plus favorables au monde quant à l’incitation aux dons en faveur des associations d’intérêt général. Les dépenses fiscales rattachées aux politiques publiques portées par le programme 163 « Jeunesse et vie associative » sont ainsi estimées à plus de 2 Mds€.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Jeunesse et vie associative Programme n° 163 91 -->
 
 Créée en 2010, l’engagement de service civique mobilise chaque année un nombre de jeunes de plus en plus important : 6 000 volontaires étaient mobilisés en 2010 contre environ 145 000 en 2021. Le service civique a ainsi vocation à faire émerger une génération de citoyens souhaitant consacrer du temps au service de la collectivité à travers une expérience reconnue et valorisée dans leur parcours. Le dispositif est un succès auprès des jeunes engagés et des bénéficiaires. En 2021, 91 % des jeunes se sont déclarés satisfaits de leur mission – 96 % recommanderaient le Service Civique à leur entourage.
 
@@ -3429,7 +3346,6 @@ L’information jeunesse constitue l’un des piliers des politiques menées en 
 En 2021, dans le cadre plus large de la priorité gouvernementale en faveur de l’égalité des chances, le Président de la République a annoncé le 1er mars 2021 le lancement d’une politique publique en faveur du mentorat pour les jeunes, intitulée « 1 jeune 1 mentor » et dotée de 27 M€ pour 2021. Son objectif est, là encore, de favoriser l’autonomie et le développement de la personne accompagnée La cible fixée était de permettre à 100 000 jeunes de bénéficier d’une action de mentorat en 2021. Avant ce plan, environ 25 000 jeunes par an étaient accompagnés par des associations de mentorat en France.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Jeunesse et vie associative Programme n° 163 Bilan stratégique PLR 2021 -->
 
 La mobilité européenne et internationale a également été identifiée comme un outil pertinent de prise d'autonomie, d'acquisition de compétences sociales et professionnelles, d’engagement et de citoyenneté des jeunes et des adultes tout au long de la vie. Elle permet de renforcer significativement l’attractivité des territoires, la qualification des porteurs de projets et la structuration de réseaux associatifs, collectivités territoriales et établissements publics. La DJEPVA contribue principalement à cette politique via les programmes portés par ses trois opérateurs : l’Agence du Service Civique Erasmus +Jeunesse&Sports, l’Office franco-allemand pour la Jeunesse et l’Office franco-québécois pour la Jeunesse. Les jeunes les plus éloignés de la mobilité et de manière générale les jeunes issus de milieux défavorisés sont des publics prioritaires pour l’ensemble des opérateurs impliqués dans cette politique.
 
@@ -3454,7 +3370,6 @@ Enfin, dans tous les domaines d’intervention évoqués précédemment, la ques
 ##### INDICATEUR 3.1 : Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Jeunesse et vie associative Programme n° 163 93 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3503,7 +3418,6 @@ Mode de calcul : nombre de missions démarrant en année n et issus des QPV / no
 Les Quartiers Prioritaires de la Ville (QPV) sont définis par la loi du 21 février 2014 de programmation pour la Ville et pour la cohésion urbaine.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -3548,7 +3462,6 @@ Indicateur 1.1 Part des jeunes considérés comme éloignés parmi les jeunes en
 L'indicateur 1.1 a été redéfini en PAP 2019, et les sous-indicateurs le détaillant, sont en partie alignés sur les indicateurs de suivi du contrat d'objectifs et de performance (COP) 2018-2020 conclu avec l'Agence du Service Civique. Ce contrat a été prorogé pour l’année 2021.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Jeunesse et vie associative Programme n° 163 95 -->
 
 Sous-indicateur 1.1.1 Part des jeunes en mission de Service Civique au cours d'une année n étant sortis du ≪ système scolaire sans aucun diplôme ≫
 
@@ -3583,7 +3496,6 @@ Indicateur 1.2 Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeu
 Les obstacles rencontrés par les JAMO en matière de mobilité peuvent être très divers : sociaux, économiques (moyens de subsistance réduits, dépendance par rapport aux dispositifs d’allocations sociales, etc.), éducatifs ou sanitaires.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 Objectifs et indicateurs de performance PLR 2021 -->
 
 L’indicateur montre pour 2021, une baisse par rapport à 2020 liée à la crise sanitaire : le gel des mobilités internationales, quasi complète pour certains pays, appelle à relativiser les résultats obtenus. En effet, la baisse importante du nombre de bénéficiaires en valeur absolue en 2021 et le nombre important de mobilités virtuelles ont pu modifier la participation des JAMO.
 
@@ -3624,7 +3536,6 @@ Sous indicateur 2.1.1  :
 ·dénominateur : nombre total des associations bénéficiant de subvention attribuée par l’intermédiaire du FONJEP.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Jeunesse et vie associative Programme n° 163 97 -->
 
 Sous indicateur 2.1.2  :
 
@@ -3659,7 +3570,6 @@ Le rôle des directions départementales de l’Éducation nationale dans l’in
 On constate une réalisation à hauteur de 49 %, soit  quatre points au-dessous de l'objectif actualisé pour 2021 (53 %), qui s’explique par une volonté d’accompagner également les associations têtes de réseau régionales dans le contexte de la crise sanitaire qui fragilise ces structures et appelle un soutien particulier.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### Concernant le sous-indicateur 2.1.3 : Proportion d’associations non employeurs ou faiblement employeurs parmi celles ayant bénéficié d’une subvention au titre du fonds pour le développement de la vie associative (FDVA) dans le cadre du soutien au fonctionnement et aux innovations des associations.
 
@@ -3702,7 +3612,6 @@ Cette situation ne résulte pas d'une baisse du nombre de contrôles (2 013) qui
 En 2021, le gouvernement a souhaité développer le dispositif « colos apprenantes », destiné à proposer une offre de séjours incluant des temps de renforcement des apprentissages à destination des enfants et des jeunes les plus impactés par la crise de la Covid-19. Le succès de ce dispositif, avec plus de 84  000 enfants ayant pu partir en colonies de vacances associé à une stabilité des effectifs de contrôle dans les services, explique le résultat obtenu pour cet indicateur.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Jeunesse et vie associative Programme n° 163 99 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3749,7 +3658,6 @@ En 2021, le gouvernement a souhaité développer le dispositif « colos apprena
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3811,7 +3719,6 @@ En 2021, le gouvernement a souhaité développer le dispositif « colos apprena
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Jeunesse et vie associative Programme n° 163 101 -->
 
 <!-- tableau id=p101-t364 pages=101 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3836,7 +3743,6 @@ En 2021, le gouvernement a souhaité développer le dispositif « colos apprena
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Jeunesse et vie associative Programme n° 163 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p102-t136 pages=102 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -3882,7 +3788,6 @@ En 2021, le gouvernement a souhaité développer le dispositif « colos apprena
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Jeunesse et vie associative Programme n° 163 103 -->
 
 <!-- tableau id=p103-t136 pages=103 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -3902,7 +3807,6 @@ En 2021, le gouvernement a souhaité développer le dispositif « colos apprena
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3919,7 +3823,6 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Jeunesse et vie associative Programme n° 163 105 -->
 
 <!-- tableau id=p105-t149 pages=105-106 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
@@ -3942,7 +3845,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p106-t474 pages=106 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -3955,7 +3857,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 107 -->
 
 ## Justification au premier euro
 
@@ -3996,7 +3897,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 Le PLF 2021 s’établissait à 699 729 340 € en AE et en CP. L’amendement n° II-1242, adopté le 14 décembre 2020 en seconde lecture, est venu minorer la dotation du programme de 6 500 000 € en AE et en CP dans le cadre d’une taxation interministérielle, et a porté le montant ouvert en LFI à 693 229 340 € en AE et en CP.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4033,7 +3933,6 @@ Le fonds de concours 1-2-00477 « Contributions aux missions d’observation et
 Dans le cadre de sa mission de diffusion et de valorisation, l’Institut national de la jeunesse et de l’Éducation populaire (INJEP) a en charge la gestion des ventes de ses publications, services donnant lieu à rémunération en application du décret n° 2016-1127 du 11 août 2016 relatif à la rémunération des services rendus par l'Institut national de la jeunesse et de l'Éducation populaire. L’attribution de produits 2–2-00482 « Produits de la vente des publications de l’INJEP » a été abondé de 41 € en AE et en CP en 2021. Il n’y a pas eu de consommation de crédit sur cette attribution de produit en 2021.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 109 -->
 
 <!-- tableau id=p109-t164 pages=109 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4080,7 +3979,6 @@ En fin de gestion, la réserve de précaution constituée sur le hors titre 2 a 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 Le plafond d’emplois du programme 163 a été fixé à 373 ETPT pour 2021.
 
@@ -4134,7 +4032,6 @@ Le nombre de jeunes en SNU en 2021 était de 14 653. Le nombre de personnes rém
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 111 -->
 
 La répartition des emplois présentée ci-dessus s'appuie sur leur destination :
 
@@ -4170,7 +4067,6 @@ La totalité des emplois réalisés sur le programme 163 est destinée à la mis
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p112-t149 pages=112 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4195,7 +4091,6 @@ Les personnels encadrants du Service national universel sont recrutés au moyen 
 L’État a mandaté par décret n° 2021-723 du 7 juin 2021 l’Agence de Services et de Paiement afin d’effectuer, pour le compte et au nom de l’État, la gestion de la rémunération des personnels recrutés sous contrats d’engagement éducatif et destinés à encadrer les jeunes à l’occasion du séjour de cohésion : 11 033 062 € ont été versés à cette fin à l’ASP. La dépense payée par l’ASP comprend notamment des cotisations sociales qui n’avaient pas été prévues en budgétisation.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 113 -->
 
 <!-- tableau id=p113-t164 pages=113 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4229,7 +4124,6 @@ L’État a mandaté par décret n° 2021-723 du 7 juin 2021 l’Agence de Servi
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2021 (17 332 625 € en CP hors fonds de concours) provient des opérations suivantes :
 
@@ -4242,7 +4136,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2021 (17
 - 183 336 € au titre de conventions ou de marchés d’études engagés par l’INJEP non réceptionnées.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 115 -->
 
 ### Justification par action
 
@@ -4272,7 +4165,6 @@ L’écart constaté entre la LFI (y compris prévision de fonds de concours) et
 - Une consommation supérieure aux prévisions sur le Fonds de développement de la vie associative (+4,3 M€ en AE et en CP), l’animation de la vie associative locale (+3,3 M€ en AE et en CP) et les subventions destinées aux fédérations nationales et régionales (+0,7 M€ en AE et en CP).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p116-t172 pages=116 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4306,7 +4198,6 @@ L’écart entre les montants inscrits en LFI et la réalisation est de +4,3 M�
 En 2021, près de 2 000 associations ont été financées au titre de la formation des bénévoles pour l'organisation de près de 21 000 journées de formation au bénéfice de 239 000 bénévoles, élus ou responsables d’activité, qui pourront eux-mêmes relayer leurs savoirs auprès d’autres bénévoles.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 117 -->
 
 Le montant exécuté au titre du FDVA « Formation des bénévoles » est en hausse de 16 % par rapport à 2020 (+1,1 M€).
 
@@ -4337,7 +4228,6 @@ Dans la limite d’un plafond de 720 € cumulables au titre du compte d’enga
 Ce droit s’ajoute aux droits à formation acquis au titre de l’activité professionnelle. Les droits peuvent donc être utilisés en complément des droits CPF pour compléter le financement d’une formation en lien avec le parcours professionnel (dont le permis de conduire). Ces droits peuvent aussi être utilisés seuls, pour les bénévoles et volontaires, afin de financer des formations destinées à faciliter l’exercice de leur engagement. Le choix de la date de mobilisation de ses droits, comme de leur objet, appartient au bénéficiaire dans l’esprit de la portabilité des droits du CPA.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 Le 14 janvier 2021, tous les droits acquis par tous les bénéficiaires du CEC au titre 2017, 2018, 2019 et 2020 ont été affichés sur « Mon compte formation », permettant leur mobilisation immédiate pour suivre toute formation du choix du bénéficiaire. Au 30 septembre 2021, le nombre de dossiers validés par les usagers était de 3  192 depuis le lancement du CEC, dont 131 dossiers financés uniquement avec des droits CEC et 3 061 dossiers financés avec des droits CEC en complément d’autres droits (CPF, reste à charge, abondement…).
 
@@ -4368,7 +4258,6 @@ Dès lors, l'écart à la LFI 2021 (doublement des moyens dédiés) peut s'expli
 ##### Fonctionnement de la vie associative : 62 469 € en AE et 63 229 € en CP
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 119 -->
 
 <!-- tableau id=p119-t161 pages=119 -->
 - **Titre** : ACTION 02 – Actions en faveur de la jeunesse et de l'Éducation populaire
@@ -4400,7 +4289,6 @@ Le ministère attribue également, via ses directions régionales, des subventio
 Au-delà de l'annulation de la réserve de précaution, l’écart constaté entre la LFI et l’exécution pour l’action 2 (+64,4  M€ en AE et +53,6 M€ en CP) s’explique notamment par la mise en œuvre des politiques de mentorat (+23,1 M€ en AE et 12,4 M€ en CP) et de loisirs éducatifs (+43,4 M€ en AE=CP).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p120-t172 pages=120 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4435,7 +4323,6 @@ En 2021, plus de 84 000 enfants ont pu, grâce à ce dispositif, partir en colo
 En 2021, 42 M€ ont été consacrés au financement de Colos apprenantes et Plan mercredi. Ces crédits ont été redéployés au sein du programme depuis le service civique et le compte d’engagement citoyen.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 121 -->
 
 Par ailleurs, pour aider les organisateurs de séjours à maintenir et relancer leur activité, le secrétariat d’État à la jeunesse a mis en place fin 2020 un fonds d’urgence, doté de 15 M€, à destination spécifiquement des organisateurs de séjours pour enfants et jeunes, et plus particulièrement ceux qui gèrent un lieu d’accueil de groupes. Une partie de la gestion, et notamment le paiement des subventions aux structures associatives a été confié au FONJEP. Une première partie du fonds a été consommée dès 2020. Au regard de la persistance de la crise et de l’absence de relance d’activité début 2021, il a décidé de poursuivre. En 2021, ce Fonds a été ouvert aux organisateurs privés non associatifs.
 
@@ -4458,7 +4345,6 @@ L’écart entre prévision et réalisation s’explique par le transfert vers l
 Dans le cadre plus large de la priorité gouvernementale en faveur de l’égalité des chances, le Président de la République a annoncé le 1er mars 2021 le lancement d’une politique publique en faveur du mentorat pour les jeunes, intitulé « 1 jeune 1 mentor » et dotée de 27 millions d’euros pour 2021. L’objectif fixé est de permettre à 100 000 jeunes de bénéficier d’une action de mentorat en 2021. Avant ce plan, environ 25 000 jeunes par an étaient accompagnés par des associations de mentorat en France. Le mentorat doit être entendu comme une relation interpersonnelle d’accompagnement et de soutien basée sur l’apprentissage mutuel. Son objectif est de favoriser l’autonomie et le développement de la personne accompagnée en établissant des objectifs qui évoluent et s’adaptent en fonction des besoins spécifiques. Le binôme mentor-mentoré agit au sein d’une structure professionnelle encadrante (formation, suivi, évaluation…). Le mentorat est un des piliers d’une société de l’engagement : le mentor n’est pas rétribué : il agit bénévolement ou dans le cadre d'un engagement d'intérêt général.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 Deux appels à projets (AAP) ont été publiés en 2021, permettant d’une part le passage à l’échelle d’acteurs associatifs déjà engagés dans des activités de mentorat, mais également d’autre part, et de manière plus résiduelle, à certaines structures « novices » en la matière de proposer des programmes :  54 structures en ont été lauréates. Les jeunes en situation de fragilité ont été principalement ciblés.
 
@@ -4491,7 +4377,6 @@ Plus de 6 millions de bénévoles s’engagent dans près de 100 000 association
 L’aide financière apportée aux structures régionales s’est élevée à 4,7 M€ en 2021 en hausse de 16 % par rapport à 2020.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 123 -->
 
 En 2021, une réflexion sur l’information délivrée aux jeunes, aussi bien en matière d’orientation professionnelle et scolaire que de vie quotidienne (santé, culture, accès aux droits, mobilité, etc.) a été menée. Les résultats de cette réflexion ont permis de faire émerger des pistes de mesures pour faire évoluer le réseau IJ. Dans ce cadre, afin de permettre à plus de jeunes de bénéficier de l’accès aux conseillers Information Jeunesse (IJ), une expérimentation visant à la création de nouveaux « Points relais jeunes » a été amorcée dans deux régions (Pays-de-la-Loire et Hauts-de-France).
 
@@ -4528,7 +4413,6 @@ La sous-exécution comparativement aux crédits LFI est de 0,4 M€.
 Les crédits engagés ont été destinés au financement de la campagne de communication dans le cadre de l’appel à projet « Jeunes et Nature ».
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p124-t161 pages=124 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Développement du service civique
@@ -4554,7 +4438,6 @@ La crise sanitaire liée à l’épidémie de Covid-19 n’a pas entaché la vol
 En 2021, les activités de l’ASC ont à nouveau été marquées par les impacts de la crise sanitaire qui n’ont pas permis d’atteindre l'objectif initial de recrutement fixé à 245 000 jeunes en service civique dans l'année. Néanmoins, l’année a été marquée par des niveaux d’agréments et de recrutements sans précédent avec 145 500 jeunes engagés dans une mission de service civique en 2021.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 125 -->
 
 <!-- tableau id=p125-t152 pages=125 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4592,7 +4475,6 @@ Les redéploiements ont été effectués vers les politiques de colos apprenante
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 Le Service national Universel (SNU) a été conçu comme un projet d’émancipation de la jeunesse, complémentaire de l’instruction obligatoire. Il s’adresse aux jeunes âgés de 15 à 16 ans.
 
@@ -4644,7 +4526,6 @@ La préfiguration a concerné, en 2019, 13 départements et près de 2 000 jeune
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 127 -->
 
 Les crédits inscrits sur le programme 163 permettent la rémunération des encadrants ainsi que la prise en charge du transport, de l’hébergement et des tenues. Ils sont également utilisés pour financer les différentes activités proposées aux jeunes pendant leur séjour de cohésion. Enfin, ils permettent également d’assurer les actions de communication ainsi que la mise en place de systèmes d'informations nécessaires à la gestion des séjours et des missions d'intérêt général. Le développement de ces outils est aujourd'hui assuré par la Startup d'État "Engagement civique".
 
@@ -4677,7 +4558,6 @@ L’État a mandaté par décret n° 2021-723 du 7 juin 2021 l’Agence de Servi
 Compte tenu d’un nombre de volontaires inférieur à la cible, le nombre d’encadrants à recruter a été revu à la baisse. Cependant, des surcoûts ont été générés, d’une part, par la volonté de renforcer l’encadrement des jeunes dans le contexte de la crise sanitaire et, d’autre part, par l'obligation d’appliquer à l’État le régime de droit commun pour le calcul des cotisations des personnels (et non celui d’un régime d’assiette forfaitaire prévu pour les CEE).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 La rémunération des personnels de l’administration centrale ayant été prise en charge sur le programme 214 «  Soutien de la politique de l’Éducation nationale », les montants inscrits en LFI à cette fin sont restés disponibles en fin de gestion (1,6 M€ dont 0,6 M€ de Cas Pension).
 
@@ -4706,7 +4586,6 @@ S’ajoutent aux éléments décrits ci-dessus le coût de la formation des inte
 Enfin, le montant des dépenses de communication, de systèmes d’information et d’évaluation confiée à l’INJEP est également pris en compte pour un montant de 2,7 M€ en 2021.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeunesse et vie associative Programme n° 163 129 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4742,7 +4621,6 @@ En conséquence, 97 M€ de recettes ont été annulées sur le programme 163, 
 Par ailleurs, 395 812 € d’AE et 374 870 € de CP (dont 392 812 € d’AE et 371 870 € de CP de transfert) ont été exécutés en 2021, pour l'essentiel au bénéfice d'établissements publics de recherche et d’Universités avec lesquelles l’Institut de la jeunesse et de l’Éducation populaire (INJEP) a conclu différentes conventions d’études.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2021 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4786,7 +4664,6 @@ A la fin de l’année 2021, la consommation du plafond d'emploi est de 111,5 ET
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Jeunesse et vie associative Opérateurs Programme n° 163 131 -->
 
 ## Opérateurs
 
@@ -4811,7 +4688,6 @@ Là encore, la poursuite des effets de la crise sanitaire, sur la première part
 Sur l’ensemble de l’année, la durée moyenne des contrats s’est établie à 7,8 mois, contre 7,3 mois en 2020.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Jeunesse et vie associative Programme n° 163 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p132-t149 pages=132 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4846,7 +4722,6 @@ Enfin, l’Agence nationale de la cohésion des territoires (ANCT) contribue au 
 La différence entre les 180 K€ provenant du programme 219 et de l'ANCT et le montant indiqué dans les autorisations budgétaires (373 K€) réside dans des annulations de réglement comptabilisés comme des recettes dans les comptes de l'agence.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Jeunesse et vie associative Opérateurs Programme n° 163 133 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -4894,7 +4769,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Le montant des charges (en CP) s’établit dans le compte financier 2021 à 515,9 M€ contre 799,4 M€ initialement prévus au budget initial (BI) 2021. Cette sous-exécution s’explique pour l’essentiel, sous l'effet de la crise sanitaire, par la révision à la baisse des versements des indemnités aux jeunes en mission de service civique (dépenses d'intervention) à hauteur de 273 M€. En effet, au regard des données disponibles à date et non stabilisées, le nombre de jeunes ayant réalisé une mission de Service Civique en 2021 devrait se situer autour de 145 500 volontaires au titre de l’exercice alors que l'objectif retenu lors du vote du budget initial était de 245 000. Dans ce contexte de moindre montée en charge, les dépenses de fonctionnement sont également en baisse de 27 % et de personnel de 14 % par rapport au budget initial.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Jeunesse et vie associative Programme n° 163 Opérateurs PLR 2021 -->
 
 Les ajustements sur les recettes issues notamment de la SCSP ont été d’une ampleur moindre. Les produits s’établissent  à 764,8 M€ pour 884,1 M€ au BI 2021, soit un taux d’exécution de 87 %. Le maintien des ressources budgétaires de l’ASC à un niveau élevé traduit la volonté affichée de poursuivre en 2022 la dynamique de progression du Service Civique et de réaffirmer l’ambition portée par l’Agence.
 
@@ -4931,7 +4805,6 @@ Les subventions européennes financent l'activité de l'Agence Erasmus+JS intég
 Les contributions des membres. Il s'agit pour l'essentiel de la contribution de l'État aux actions de développement du service civique mises en oeuvre par ses services déconcentrés et de la mise à disposition de locaux. L'association France Volontaires participe également au financement du GIP au titre de ses actions à l'international.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Jeunesse et vie associative Opérateurs Programme n° 163 135 -->
 
 <!-- tableau id=p135-t141 pages=135 -->
 - **Titre** : TRÉSORERIE
@@ -4991,7 +4864,6 @@ A la clôture de l’exercice, l’excédent budgétaire de 260,5 M€ a permis
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Jeunesse et vie associative Programme n° 163 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p136-t141 pages=136 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -5047,7 +4919,6 @@ A la clôture de l’exercice, l’excédent budgétaire de 260,5 M€ a permis
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Jeunesse et vie associative Opérateurs Programme n° 163 137 -->
 
 <!-- tableau id=p137-t127 pages=137 -->
 - **Unité** : (en milliers d'euros)
@@ -5103,7 +4974,6 @@ A la fin de l’année 2021, la consommation du plafond d'emploi est de 111,5 ET
 # PROGRAMME 350 : Jeux olympiques et paralympiques 2024
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Jeux olympiques et paralympiques 2024 Programme n° 350 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -5144,7 +5014,6 @@ En 2021, le COJO a précisé et affiné son modèle de livraison des Jeux. Les �
 Enfin, cette année 2021 a vu l’État engager la totalité des crédits dévolus à l’Agence française de lutte contre le dopage (AFLD) pour assurer les travaux relatifs au déménagement du laboratoire d’analyses antidopage dans le cadre de l’accueil des JOP 2024 (12,8 M€ en AE), et verser une première tranche de crédits de paiement (5,14 M€). Le consortium Stade de France a également été indemnisé de pertes d’exploitation liées à des travaux nécessaires pour les JOP, à hauteur de 3,52 M€.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Jeux olympiques et paralympiques 2024 Bilan stratégique Programme n° 350 141 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -5153,7 +5022,6 @@ Enfin, cette année 2021 a vu l’État engager la totalité des crédits dévol
 ##### INDICATEUR 1.1 : Taux d'opérations ayant atteint un jalon essentiel dans le processus de livraison des ouvrages olympiques
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Jeux olympiques et paralympiques 2024 Programme n° 350 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5193,7 +5061,6 @@ Ces chiffres ne traduisent toutefois aucun risque sur la capacité de l’établ
 Les procédures de passation de marché ont également avancé chez les autres maîtres d’ouvrage, et les chantiers concernant 24 ouvrages ont été engagés à la fin de l’année 2021.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Jeux olympiques et paralympiques 2024 Programme n° 350 143 -->
 
 Malgré un mois de suspension, au printemps 2020, la reprise progressive des travaux permettra de tenir le calendrier de livraison des ouvrages.
 
@@ -5204,7 +5071,6 @@ La construction du village des athlètes est devenue, dès la fin de l’année 
 Concernant le cluster des médias, le juge des référés avait ordonné, en avril dernier, la suspension des travaux sur le secteur de l’Aire des vents suite à un double recours contre l’estimation des Domaines au sujet de la vente des terrains et de l’arrêté d’autorisation environnementale. Le rejet de ces recours par la Cour administrative d’appel de Paris, le 8 juillet 2021, a permis la reprise des travaux dès la mi-juillet.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Jeux olympiques et paralympiques 2024 Programme n° 350 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -5251,7 +5117,6 @@ Concernant le cluster des médias, le juge des référés avait ordonné, en avr
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Jeux olympiques et paralympiques 2024 Programme n° 350 145 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5307,7 +5172,6 @@ Concernant le cluster des médias, le juge des référés avait ordonné, en avr
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Jeux olympiques et paralympiques 2024 Programme n° 350 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5329,7 +5193,6 @@ Concernant le cluster des médias, le juge des référés avait ordonné, en avr
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 147 -->
 
 ## Justification au premier euro
 
@@ -5378,7 +5241,6 @@ Une nouvelle action (n°5) a été créée en LFI 2021 : "Autres dépenses liée
 L'exécution réalisée sur cette nouvelle action est précisée en JPE.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -5400,7 +5262,6 @@ Une réserve de précaution d’un montant de 14 004 923 € en AE et 9 180�
 Les crédits initialement mis en réserve ont été dégelés le 18 novembre 2021, suite aux arbitrages du schéma de fin de gestion, afin d’abonder la subvention à la Société de livraison des ouvrages olympiques (SOLIDEO), la subvention à l’Agence française de lutte contre le dopage (AFLD), et pour compléter les crédits nécessaires à la prise en charge des pertes d’exploitation du Stade de France, engendrées par les travaux dans le cadre des Jeux olympiques.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 149 -->
 
 <!-- tableau id=p149-t164 pages=149 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5434,12 +5295,10 @@ Les crédits initialement mis en réserve ont été dégelés le 18 novembre 20
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLR 2021 -->
 
 Les restes à payer (différence entre les AE engagées et les CP consommés) s’établissent à un montant identique à celui inscrit dans le PAP 2022, soit 494,85 M€ au 31/12/21.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 151 -->
 
 ### Justification par action
 
@@ -5477,7 +5336,6 @@ Les restes à payer (différence entre les AE engagées et les CP consommés) s�
 - approbation d’un nouveau tableau financier en euros courants après prise en compte des coûts d’actualisation sur les années 2018 à 2021, et des principes de répartition de ces coûts entre co-financeurs ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLR 2021 -->
 
 - lancement des travaux de construction de l’Arena Porte de la Chapelle et du centre aquatique de Saint-Denis, lancement des travaux de rénovation du palais des sports de Coubertin, aménagement de la colline d’Élancourt (site retenu pour deux disciplines de cyclisme, le VTT et le BMX) ;
 
@@ -5516,7 +5374,6 @@ Dans la programmation pluriannuelle, hormis l'État mentionné ci-dessus, les b�
 Au total, les crédits accordés à l'établissement ont donc été destinés, pour 216,94 M€ en CP, aux ouvrages olympiques, et pour 10 M€ en AE=CP, au fonctionnement de l'établissement.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 153 -->
 
 <!-- tableau id=p153-t161 pages=153 -->
 - **Titre** : ACTION 02 – Comité d'organisation des jeux olympiques et paralympiques
@@ -5558,7 +5415,6 @@ Les principales décisions qui y ont été prises et les événements marquants 
 Aucune dépense n’a été réalisée en 2021 en faveur du COJO.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p154-t178 pages=154 -->
 - **Titre** : ACTION 04 – Héritage des jeux olympiques et paralympiques
@@ -5597,7 +5453,6 @@ En 2020, 1,7 M€ d’AE étaient prévues au titre de ce déménagement. Suite
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 155 -->
 
 <!-- tableau id=p155-t183 pages=155 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5622,7 +5477,6 @@ Par rapport aux crédits inscrits en LFI, ce montant a été actualisé au 15 no
 Au total, la dépense sur cette action s’est élevée à 3,52 M€. L’écart avec le montant prévu en LFI (3,34 M€), soit 0,18 M€, s’explique par un redéploiement en provenance de l’action 01 « SOLIDEO ».
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5663,7 +5517,6 @@ Enfin, le tableau ci-dessus n'intègre pas les financements imputés en catégo
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 157 -->
 
 Progressant au rythme de l’activité de la SOLIDEO et du planning des travaux relatifs aux ouvrages olympiques, le plafond d’ETPT de l’établissement a régulièrement augmenté pour passer de 70 ETPT en 2019, à 90 ETPT en 2020, à 104 ETPT en 2021. La Loi de finances rectificative du 1er décembre 2021 a rehaussé à 128 ETPT le plafond d'emploi autorisé de la SOLIDEO, soit un taux d'exécution du volume d' ETPT sous plafond de 83%.
 
@@ -5690,7 +5543,6 @@ Au 31 décembre 2021, le plafond d’emplois législatif a atteint 107,03 ETPT e
 L'atterrissage au 31/12/2021 des effectifs sous plafond  est de 120 ETP (pour un total de 134 ETP rémunérés par l'opérateur). Le schéma d'emplois exécuté 2021 est de 25 ETP pour une autorisation à 39 ETP.   L’écart résulte essentiellement des délais de recrutements qui se sont avérés plus longs que prévus, dans un marché de l’aménagement et de l’immobilier en forte tension.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Jeux olympiques et paralympiques 2024 Programme n° 350 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -5727,7 +5579,6 @@ La subvention pour charges de service public 2021, principalement consacrée à 
 Les transferts, qui constituent l'essentiel des ressources de la SOLIDEO, correspondent aux dépenses d'intervention de cet établissement, dont l'objet principal est de financer les maîtres d'ouvrage responsables de la construction, de la rénovation et de la reconfiguration après les Jeux des équipements nécessaires à l'organisation des JOP 2024. Le montant total est de 634,6 M€ d’AE et de 192,53 M€ de CP.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Jeux olympiques et paralympiques 2024 Opérateurs Programme n° 350 159 -->
 
 Il est à noter que le tableau ci-dessus n'intègre pas les financements imputés en catégorie 51 ( 24,41 M€ en CP). Ces financements concernent des dépenses d'investissement relatives aux infrastructures liées aux Jeux olympiques, et propriétés de l'État, telles que l'échangeur de l'A86 et les murs anti-bruit sur la zone de Saint-Denis ainsi que des aménagements de voies relevant de l'État.
 
@@ -5785,7 +5636,6 @@ Les principaux constats de l’exercice 2021 sont :
 - un résultat excédentaire de 11,8 M€.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Jeux olympiques et paralympiques 2024 Programme n° 350 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p160-t162 pages=160 -->
 - **Titre** : TRÉSORERIE
@@ -5840,7 +5690,6 @@ Le plafond d’emplois a atteint, au 31 décembre 2021, 120 ETP en exécution co
 Les 107 ETPT sous plafond se répartissent entre 88 salariés sous CDI, 13 agents de l’État en détachement, 4 agents des collectivités territoriales en détachement et 2 salariés sous CDD.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Jeux olympiques et paralympiques 2024 Opérateurs Programme n° 350 161 -->
 
 La loi de finances rectificative du 1er décembre 2021 a rehaussé à 128 le nombre d’ETPT de la SOLIDEO sous plafond législatif contre une autorisation initiale de 104 ETPT. Le taux d’exécution est donc de 83 %.
 

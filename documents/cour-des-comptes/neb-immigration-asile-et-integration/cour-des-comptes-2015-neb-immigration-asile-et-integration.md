@@ -30,7 +30,6 @@ errata: []
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Immigration, asile et intégration
 
@@ -69,7 +68,6 @@ Passage de la LFI à l'exécution budgétaire (en Md€ de CP) :
 0,65
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 3 -->
 
 Les dépenses de la mission par nature (en % des CP) :
 
@@ -102,7 +100,6 @@ dépenses fiscales :
 0,00 0,00
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ### Synthèse
 
@@ -123,7 +120,6 @@ En application de la loi n° 2015-925 du 29 juillet 2015 relative à la réforme
 [^1]: 1 Référé du Premier président au Premier ministre n° S 2015 0977 1, en date du 30 juillet 2015 sur l’accueil et l’hébergement des demandeurs d’asile.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 5 -->
 
 ##### Appréciation d’ensemble
 
@@ -138,7 +134,6 @@ La LFI pour 2015 a été construite sur la base d’une hypothèse de progressio
 [^2]: 2 Ce phénomène a emporté un certain nombre de conséquences au cours des années récentes : les demandeurs attendent longtemps la décision d’admission ou de rejet, les centres d’accueil pour demandeurs d’asile (CADA) sont engorgés, le coût de l’hébergement d’urgence (HU) reste très élevé. Enfin, les montants cumulés de l’ATA ont eu tendance à augmenter (voir NEB des exercices précédents). 3 L’augmentation a été de + 19,9 % en 2008 par rapport à 2007 soit 42 599 demandes ; + 11,9 % en 2009 par rapport à 2008 soit 47 686 demandes ; + 10,6 % en 2010 par rapport à 2009 soit 52 762 demandes ; + 8,7 % en 2011 par rapport à 2010 soit 57 337 demandes ; + 7,2% en 2012 par rapport à 2011 soit 61 468 demandes ; + 8% en 2013 par rapport à 2012, soit 66 385 demandes.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Malgré cette situation,, le renforcement des moyens en personnelet les efforts de productivité réalisés par l’OFPRA et la CNDA ont permis de faire diminuer le stock global de dossiers en attente de traitement, qui est passé de 48 818 à la fin 2014 à 46 399 à la fin du premier semestre 2015. Le renforcement des effectifs de l’OFPRA s’est fait en deux temps : 49 emplois d’officier de protection ouverts en LFI 2015, puis 20 ETP de plus en juin 2015 dans le cadre du plan « Répondre à la crise des migrants : respecter les droits, faire respecter le droit ». La CNDA a bénéficié de 9 ETP supplémentaires. De fait, le délai moyen de traitement des dossiers a sensiblement diminué (cf. infra).
 
@@ -149,7 +144,6 @@ En ce qui concerne l’hébergement des demandeurs d’asile, malgré les effort
 Ont par ailleurs dû être ouvertes, à partir d’octobre 2015, des structures d’hébergement dénommées « centres d’accueil et d’orientation » (CAO) financées sur les crédits du BOP 177 (qui ne sont par définition pas retracés dans la présente NEB). Dans ce contexte, les moyens alloués pour le fonctionnement du dispositif d’hébergement d’urgence des demandeurs d’asile (HUDA) - soit le financement d’environ 22 000 places - qui vient compléter celui des CADA, ont permis de couvrir les besoins les plus prégnants d’hébergement des familles et des personnes vulnérables.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 7 -->
 
 ###### Régularité
 
@@ -162,7 +156,6 @@ Ainsi, le fait que les montants consommés sur la ligne ATA et ADA soient infér
 Un premier volet décisif de la performance tient à la réduction des délais de traitement des demandes d’asile. En 2015, d’après les chiffres fournis par la DGEF, l’OFPRA a pris un total de 61 903 décisions hors mineurs accompagnants, soit une augmentation de 18,9 % du nombre de décisions par rapport à 2014. L’OFPRA a pris 14 060 décisions d’accord contre 8 763 en 2014. En 2015, la CNDA a rendu 35 162 décisions, soit une baisse de 8,2 % du nombre de décisions par rapport à 2014. Au total, le nombre de décisions d’accord d’un statut de protection (réfugié et protection subsidiaire) prises par l’OFPRA et la CNDA s’établit en 2015 à 19 447, en hausse de 33,3% par rapport au total des décisions positives de 2014.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 S’agissant du délai moyen de traitement, il est passé de 203,5 jours à l’OFPRA en 2014 à 225,5 jours à la fin du troisième trimestre 2015.  A la CNDA, le délai est passé de 243,5 jours en 2014 à 215,5 jours à la fin du troisième trimestre 2015.
 
@@ -181,7 +174,6 @@ Cette augmentation du flux s’est traduite, sur le plan budgétaire, par une cr
 En ce qui concerne les dépenses ATA, en 2015, 46 586 étrangers ont bénéficié de l’ATA contre 46 911 en 2014.. La diminution du stock 4 Décret n°2015-1329 du 21 octobre 2015 relatif à l’allocation pour demandeur d’asile. 5 Décret n° 2015- 1330 du 21 octobre 2015 complétant les missions de l’Agence de services et de paiement.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 9 -->
 
 de demandes d’asile en cours d’instruction constatée pendant la première partie de l’année, qui a résulté des efforts de productivité de l’OFPRA et de la CNDA, avait permis de limiter la croissance du nombre d’allocataires et ainsi de contenir la progression des dépenses, malgré la forte hausse de la demande d’asile.
 
@@ -196,7 +188,6 @@ Le financement de l’hébergement d’urgence a également augmenté de 20,6 M�
 En définitive, un écart important entre l’exécution budgétaire, les crédits ouverts en loi de finances initiale et ceux qui étaient nécessaires pour couvrir l’ensemble des besoins de financements et éponger les dettes auprès de Pôle emploi, est demeuré en 2015. Cette situation s’explique à
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t145 pages=10 -->
 |  |
@@ -220,7 +211,6 @@ Quatre recommandations avaient été formulées au titre de la gestion de 2014.
 La Cour réitère deux de ses recommandations de l’année passée en les adaptant au contexte particulier de l’exercice 2015, marqué par une insincérité accrue des dotations initiales prévues pour le financement de l’asileet reformule une autre recommandation compte tenu du montant très important des impayés vis-à-vis de Pôle emploi en matière de remboursement de la prestation ATA, qui nécessite désormais de prévoir un échéancier de remboursement particulier.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 11 -->
 
 -Recommandation n° 1 : Mettre fin à la programmation insincère des dotations du programme 303 en inscrivant en loi de finances des crédits correspondant aux besoins réels de financement du droit d’asile, qui tiennent compte à la fois du stock de dossiers et de l’évolution vraisemblable de la demande d’’asile ;
 
@@ -233,7 +223,6 @@ La Cour réitère deux de ses recommandations de l’année passée en les adapt
 *             *
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ### Sommaire
 
@@ -260,7 +249,6 @@ La Cour réitère deux de ses recommandations de l’année passée en les adapt
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 13 -->
 
 ### Introduction
 
@@ -275,7 +263,6 @@ La soutenabilité budgétaire de la mission au titre de l’exercice 2015 a ét�
 [^6]: 6 Lors de la conférence de répartition des crédits du 18 juillet 2014, qui fut suivie d’une RIM le 24 juillet, une mesure de périmètre a été décidée avec le transfert de la subvention pour charges de service public du centre national de l’histoire et de l’immigration (CNHI) du programme 104 vers le programme 224 – transmission des savoirs et démocratisation de la culture, du ministère de la culture. Le CNHI n’est donc plus considéré comme opérateur de la mission immigration, asile et intégration. 7 La DAAEN est, avec la direction de l’immigration et la direction de l’asile, l’une des trois directions/services métiers de la DGEF.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ## 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -296,7 +283,6 @@ Cette ouverture de crédits, de faible ampleur, s’est avérée très en-deçà
 Au total, pour couvrir tous les besoins de financement liés à l’ATA et à l’ADA, tout en procédant aux impayés de l’ATA auprès de Pôle emploi, il aurait fallu budgéter  263 M€ puisque 81 M€ ont été effectivement consommés en 2015 et qu’au 31 décembre, il restait 182 M€ de factures impayées à Pôle emploi.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 15 -->
 
 Dans le référé au Premier ministre en date du 30 juillet 20158, la Cour a relevé la problématique de la sous-budgétisation quasiment structurelle du programme 303 qui en affecte la sincérité, même si au cours des derniers exercices, jusqu’en 2014, ce programme avait bénéficié d’un traitement exceptionnel, le faisant échapper aux contraintes de la politique de maîtrise générale de la dépense publique.
 
@@ -335,7 +321,6 @@ Les tableaux ci-après retracent, en exécution, de manière détaillée les dif
 [^8]: 8 Référé du Premier président au Premier ministre n° S 2015 0977 1, en date du 30 juillet 2015 sur l’accueil et l’hébergement des demandeurs d’asile.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t206 pages=16 -->
 - **Titre** : Tableau n° 2 : Programmation et exécution des crédits en 2015 – Crédits de paiement
@@ -363,7 +348,6 @@ L’action 01 « Circulation des étrangers et politique des visas » présente 
 L’action 02 « Garantie de l’exercice du droit d’asile » est en légère sous-exécution. Cela peut sembler paradoxal car c’est sur cette action que s’impute en principe le remboursement des factures à Pôle emploi. Aucune facture n’a été réglée en 2015 et pour autant, des crédits (certes de montant faible) restent non consommés en fin d’exercice sur cette action.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 17 -->
 
 L’action 03 « Lutte contre l’immigration irrégulière » est en sur-exécution. Cet écart se décompose principalement comme suit : + 7,45 M€ en AE/CP au titre des de la prise en charge sanitaire des personnes en CRA ; + 10,45 M€ en AE et 10,8 M€ en CP au titre des dépenses d’éloignement ; + 0,6 M€ en AE – 0,46 M€ en CP s’agissant des dépenses de fonctionnement hôtelier des CRA ; – 1,95 M€ en AE et – 3,25 M€ en CP au titre des investissements et de l’entretien immobilier des CRA.
 
@@ -384,7 +368,6 @@ L’action 14 « Accès à la nationalité » s’inscrit en très faible sous-e
 La légère sous-exécution globale du programme 104 (98 % en Ae et CP par rapport aux crédits disponibles au 31 décembre 2015) s’explique à la fois  par le transfert de crédits dans le cadre de la  taxation  interministérielle « mineurs isolés étrangers » et par un rattachement tardif des crédits de fonds européens.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 1.2 La programmation des crédits
 
@@ -420,7 +403,6 @@ Source : Dépafi et DGEF, février 2016
 Le montant total des crédits inscrits en LFI 2015 pour la mission excède de 8,5 M€ en AE et 14,8 M€ en CP celui de l’annuité 2015 de la loi de programmation des finances publiques (LPFP) 2013-2015.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 19 -->
 
 ###### 1.2.1.1 S’agissant du programme 104
 
@@ -439,7 +421,6 @@ Par rapport à la LPFP, les crédits d’investissement des CRA augmentent de 7,
 Les crédits informatiques augmentent de 4,3 M€ en AE et de 2,8 M€ en CP. En effet, un effort d’investissement important est réalisé pour moderniser le système d’information des étrangers en France (SIEF).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### 1.3 La gestion infra-annuelle des crédits
 
@@ -464,7 +445,6 @@ Les reports de crédits, fonds de concours et autres motifs de report, se sont �
 Ce programme a bénéficié de deux mesures de levée de mise en réserve. 9 M€ ont été rendus disponibles par décision du 27 août 2015 afin de mettre en œuvre le plan  « Répondre au défi des migrations : respecter les droits – faire respecter le droit ». Ces crédits ont bénéficié principalement à l’hébergement d’urgence et à l’éloignement.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 21 -->
 
 La mise en réserve a été complètement levée le 23 novembre 2015. Ces crédits ont permis de financer des dépenses liées à la situation à Calais (8 M€) et à l’éloignement (4 M€).
 
@@ -487,7 +467,6 @@ Aucun crédit n’a été exempté de la mise en réserve. Mais certaines dépen
 [^9]: 9 Décret n°2015-639 du 9 juin 2015 portant annulation de crédits.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 In fine, la ressource disponible s’est élevée à 60,62 M€ en AE et 61,45 M€ en CP. Ces crédits ont également permis le financement de la mise en œuvre du plan déjà mentionné et notamment le financement de la création de places de centres provisoires d’hébergement (CPH).
 
@@ -502,7 +481,6 @@ Ce programme n’a pas connu de surgel et il a également connu une levée total
 [^10]: 10 Décret n°2015-1161 du 17 septembre 2015 portant transfert de crédits.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 23 -->
 
 ## 2 Les grandes composantes de la dépense
 
@@ -532,7 +510,6 @@ Depuis la LFI 2015 (art. 55), les plafonds d’emplois des opérateurs sont fix�
 En hausse de 55 ETPT par rapport à la LFI 2014, le plafond d’emplois de l’OFPRA inscrit au PLF 2015 s’établissait à 525 ETPT. Par ailleurs, sur les 20 ETPT supplémentaires prévus au titre du plan « Répondre au défi des migrations : respecter les droits – faire respecter le droit » pour 2016, 5 ont été recrutés dès 2015 par anticipation des mesures prévues par le plan, compte tenu de l’urgence qui s’est attachée à la réduction des délais de traitement de la demande d’asile. Ainsi, fin 2015, le plafond d’emplois en ETPT de l’opérateur s’établissait à 530.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 2.1.4 L’OFII
 
@@ -561,7 +538,6 @@ Comme le montre le tableau des dépenses de fonctionnement (catégorie 31) depui
 En 2015, les crédits de la sous-direction des visas prévus à hauteur de 1,42 M€ ont été exécutés à 1,02 M€ en AE et en CP. Cette différence est due à la difficulté de prévoir une dépense qui est assurée directement par le ministère des affaires étrangères. Les dépenses de fonctionnement des centres de rétention administrative prévues à 28,4 M€ ont été exécutées à 25,7 M€ en AE et 25,1 M€ en CP.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 25 -->
 
 Par nature, les dépenses relatives à l’éloignement sont difficiles à prévoir. Les crédits programmés ont été insuffisants et les besoins supplémentaires en crédits ont fait l’objet d’un transfert interne à partir de la ligne des dépenses de fonctionnement des centres de rétention administrative. Prévues à 25, 5 M euros en AE/CP, celles-ci ont été exécutées à 26,1 M euros en AE et 25 M euros en CP.
 
@@ -588,7 +564,6 @@ Le tableau qui suit récapitule les montants des subventions pour charges de ser
 Le montant de SCSP inscrit au PAP 2015 pour l’OFII était de 10,4 M€. Le montant effectivement versé à cet opérateur a été de 4,43 M€. Cet écart résulte :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 -d’une mise en réserve de crédits portant sur la SCSP de l’OFII à hauteur de  0,73 M€ ; - d’une annulation de crédits de 5,7 M€ en gestion 2015 ; - d’une taxation interministérielle de 3,5 M€ en gestion 2015 (décret de virement au titre des mineurs isolés) ; - d’un abondement de 1, 92 M€ au titre du plan « Répondre au défi des migrations : respecter les droits – faire respecter le droit » ; - d’un abondement de 1,97 M€ au titre de l’accueil anticipé de 1 000 réfugiés relocalisés.
 
@@ -607,7 +582,6 @@ Certes, les montants consommés sont en baisse optiquement, mais cela ne signifi
 Les dépenses dites discrétionnaires sont également en baisse entre 2012 et 2015, passant de 54 M€ à 44,6 M€. Ces dépenses comprennent des actions et aides en faveur des étrangers, dont les actions d’intégration en faveur des étrangers (18,9 M€) en situation régulière, les foyers des travailleurs migrants (8,7 M€) et les aides et secours aux réfugiés (4 M€) qui sont financées sur le programme 104.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 27 -->
 
 En revanche, les dépenses dites réglementées relatives aux CADA ont augmenté de 194 M€ en 2012 à 222,6 M€ en 2015, conséquence logique de la décision d’augmenter le nombre de places et de faire des CADA le système principal d’hébergement des demandeurs d’asile.
 
@@ -647,7 +621,6 @@ Les bénéficiaires de dépenses d’intervention sont principalement des associ
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Source : Dépafi et DGEF, février 2016
 
@@ -673,7 +646,6 @@ Le niveau d’exécution des dépenses réglementées est conforme aux dotations
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 29 -->
 
 Seul le programme 303 présente des dépenses d’investissement. En 2015, ces dépenses exécutées sont en hausse en AE mais en baisse en CP. Elles s’élèvent à 1,04 M€ en AE et 9, 91 M€ en CP en 2015 contre 0,70 M€ en AE et 17,21 M€ en CP de dépenses exécutées en 2014.
 
@@ -690,7 +662,6 @@ Une partie des projets peut être cofinancée par des crédits du Fonds europée
 Les données fournies par la DGEF relatives à ces fonds de concours restent générales. Il serait utile à la Cour de disposer de davantage d’informations à ce sujet.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### 2.5 Le financement des opérateurs
 
@@ -711,7 +682,6 @@ S’agissant de l’OFII, la SCSP représente une faible part de ses financement
 Le tableau ci-dessous rappelle, par taxe, le montant inscrit au budget initial pour 2015 :
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 31 -->
 
 <!-- tableau id=p031-t206 pages=31 -->
 - **Titre** : Tableau n° 9 : Détail des taxes affectées alimentant le budget de l’OFII dans le budget initial de l’opérateur
@@ -743,7 +713,6 @@ Le contrat d’objectifs et de performance de l’OFII couvre la période 2014-2
 Afin de recevoir les demandeurs d’asile, les agents de l’OFII ont été regroupés avec les agents des services de l’asile des préfectures au sein de 34 guichets uniques en métropole. Environ 80 auditeurs asile sont ainsi chargés, pour tout demandeur d’asile après l’enregistrement de sa demande par la préfecture, de conduire l’entretien de vulnérabilité, d’ouvrir ses droits à l’ADA et de l’orienter vers un hébergement au titre de l’asile ou un organisme chargé du au suivi. 31 guichets uniques sont situés en préfectures et trois sont en direction territoriale de l’OFII (Bobigny, Créteil, Limoges).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Dans son référé précité, adressé au Premier ministre le 30 juillet 2015, la Cour avait noté qu’en raison de l’insuffisance de la péréquation nationale et régionale pour l’hébergement des demandeurs d’asile, la loi sur la réforme de l’asile prévoyait un schéma national de l’hébergement des demandeurs d’asile ayant pour finalité leur orientation directive. Les demandeurs d’asile doivent  être, en effet, orientés de façon contraignante vers les places disponibles. La Cour sera attentive à la manière dont ce schéma sera mis en œuvre.
 
@@ -756,7 +725,6 @@ D’un point de vue budgétaire, les crédits servant à payer l’ADA provienne
 Il n’y a pas de dépenses fiscales attachées à cette mission.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 33 -->
 
 ## 3 Régularité, soutenabilité et performance budgétaires
 
@@ -775,7 +743,6 @@ Or cette économie ne peut intervenir que si l’amélioration est rapide, mais 
 De son côté, le CBCM a été amené à donner un avis défavorable12 au programme 303. Il a, à juste titre, noté que pour le programme 104, la programmation respectait les ressources disponibles et son avis a été favorable. Les dépenses sont prévues à hauteur des ressources évaluées. La programmation était sensiblement plus élevée que le niveau d’exécution 2014 en raison principalement du rétablissement de la subvention à l’OFII non versée en 2014. 11 Lettre au DGEF en, date du 29 janvier 2015. 12 Courrier au DGEF en date du 12 mars 2015.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Pour le programme 303 en revanche, la programmation n’est pas apparue soutenable au CBCM car elle supposait une mobilisation de la réserve de précaution (ce qui ne peut jamais être tenu pour certain en début d’exercice) ainsi qu’une ouverture nette de crédits (qui ne peut bien évidemment pas être considérée comme acquise d’avance par un responsable de programme).
 
@@ -792,7 +759,6 @@ N’ont été réglées en 2015 à Pôle emploi, et en toute fin d’exercice, g
 Le problème de cette dette, loin d’être réglé en 2015 comme le recommandait la Cour dans la NAEB de l’année passée, a pris des proportions plus inquiétantes cette année et nécessitera de trouver une solution tripartite entre le ministère des finances, le ministère de l’intérieur et Pôle emploi.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 35 -->
 
 Au total, le montant des impayés à Pôle emploi au 31 décembre 2015 s’est élevé à plus de 182 M€. La situation s’est donc beaucoup dégradée en 2015 par rapport aux exercices antérieurs puisqu’au 31 décembre 2014, ce montant atteignait 58,6 M€, et qu’au 31 décembre 2013, il était de 41,6 M€. En deux ans (de 2013 à 2015), le montant des impayés a ainsi été multiplié par 4,5. C’est la première fois, en 2015, que le montant des impayés dépasse celui budgété en LFI pour la ligne ATA. De fait, les impayés constatés au 31 décembre 2015 pour cette dépense représentent en exécution presque le double du montant des crédits initialement inscrits et consommés. Cette situation pose le triple problème de la régularité, de la soutenabilité et de la sincérité.
 
@@ -818,7 +784,6 @@ L’augmentation de 84,3% de la demande d’asile entre 2007 et 2015, de 84,3%, 
 ###### L’exercice 2015 s’est caractérisé par une aggravation de l’écart entre les crédits budgétés (93 M€) et ceux qui auraient été nécessaires pour couvrir l’ensemble des besoins de financement, notamment sur la ligne ATA/ADA (263 M€).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le tableau ci-dessous retrace les dépenses d’hébergement et de prise en charge financière des demandeurs depuis 2011 (en M€). Il convient de noter que l’ATA a cessé d’être versée aux demandeurs d’asile à compter du 1er novembre 2015. Le montant inscrit dans le tableau intègre également un paiement de plus de 30 M€ au titre de l’ADA.
 
@@ -849,7 +814,6 @@ Les crédits alloués à l’ATA (93,2 M€ pour une exécution 2015 de 81 M€)
 Les équipes de la DGEF arguent du fait qu’il avait été tenu compte, lors de l’élaboration du PLF 2015, des effets induits par l’accroissement du nombre de places en CADA (+4000 en 2013 et 2014) ainsi que de la réduction des délais de traitement des demandes d’asile qui devrait se poursuivre en 2015, sous l’effet conjugué des moyens supplémentaires alloués à l’OFPRA, pour réduire le stock des demandes d’asile et de la mise en œuvre de la réforme du droit d’asile dont l’un des buts est de réduire les délais de traitement.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 37 -->
 
 Du fait de l’augmentation du nombre de nouvelles demandes d’asile surtout depuis septembre 2015, les crédits prévus pour l’ATA et l’ADA, qui auraient sans doute été insuffisants en « temps normal », se sont avérés totalement inadaptés aux besoins réels de financement.
 
@@ -876,7 +840,6 @@ De nombreux « rebasages » sont intervenus entre 2011 et 2014. En revanche, en 
 La nette insuffisance des crédits en LFI sur la ligne ATA/ADA, renforcée par la mobilisation d’une partie de ces crédits, en gestion, à d’autres fins, dans le cadre des décisions prises lors de diverses réunions interministérielles, a conduit à ce qu’une ouverture de
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### crédits complémentaires intervienne en fin de gestion par la voie d’une loi de finances rectificatives, ce qui a contribué à limiter, très faiblement et insuffisamment, la dette auprès de Pôle emploi.
 
@@ -897,7 +860,6 @@ Le délai moyen de traitement des dossiers OFPRA s’établissait à 203 jours e
 En 2014, pour la première fois depuis 2008, le nombre de dossiers en instance avait baissé de 1 100. Cette réduction du stock avait eu un effet mécanique sur le délai de traitement des demandes (puisque par définition plus il y a de dossiers du stock anciens, plus ils contribuent à dégrader, au moins optiquement, l’indicateur de durée de traitement des dossiers).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 39 -->
 
 Au total, en 2014, l’OFPRA a rendu près de 69 200 décisions (si l’on prend en considération toutes les  décisions13), en augmentation de 11,5 % par rapport à 2013. Lors de l’exercice 2014, 8 738 décisions d’accord ont été prises contre 5 978 en 2013. En 2014, la CNDA a rendu 37 345 décisions, soit une hausse de 1,5 % du nombre de décisions par rapport à 2013. Au total, le nombre de décisions d’accord d’un statut de protection (réfugié ou protection subsidiaire) prises par l’OFPRA et la CNDA s’établissait en 2014 à 14 564, en hausse de 27,4 % par rapport au total des décisions positives de 2013.
 
@@ -912,7 +874,6 @@ En 2015, d’après les chiffres fournis par la DGEF, l’OFPRA a pris un total 
 [^13]: 13 L’Office a pris un total de 52 004 décisions hors mineurs accompagnants, soit une augmentation de 10,7 % du nombre de décisions par rapport à 2013.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 S’agissant du délai moyen de traitement, il est passé de 203,5 jours à l’OFPRA en 2014 à 225,5 jours à la fin du troisième trimestre 2015.  Pour ce qui concerne la CNDA, le délai est passé de 243,5 jours en 2014 à 215,5 jours à la fin du troisième trimestre 2015.
 
@@ -929,7 +890,6 @@ L’ADA est versée aux demandeurs d’asile placés en procédure accélérée 
 Le fait de confier la gestion de l’allocation à l’OFII, opérateur intervenant déjà en matière d’asile, vise à assurer un meilleur suivi du public des allocataires, et ainsi de mieux lutter contre les versements indus. L’allocation est versée mensuellement, à terme échu, de la même manière que l’ATA. Elle est servie dès que l’ensemble des conditions énumérées ci-dessus sont remplies et jusqu’au terme du mois qui suit la notification de la décision définitive, tout comme l’ATA.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 41 -->
 
 ## 4 Les recommandations de la Cour
 
@@ -954,7 +914,6 @@ La troisième recommandation est en cours de mise en œuvre.
 Le transfert à l’OFII de la gestion de (l’ADA), prévu par la loi du 29 juillet 2015 réformant le droit de l’asile doit permettre, notamment de réduire le montant des versements indus. L’OFII, opérateur de l’asile, a en effet une meilleure connaissance personnelle des allocataires que Pôle emploi. L’OFII a par ailleurs engagé un chantier important, en concertation avec la DGEF, pour améliorer le processus de versement de l’allocation.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Limiteront notamment le versement d’indus :
 
@@ -977,7 +936,6 @@ La Cour formule trois  recommandations :
 -Recommandation n° 1 : Mettre fin à la programmation insincère des dotations du programme 303 en inscrivant en loi de finances des crédits correspondant aux besoins réels de financement du droit d’asile, qui tiennent compte à la fois du stock de dossiers et de l’évolution vraisemblable de la demande d’asile ;
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 43 -->
 
 -Recommandation n°2 : Apurer l’ensemble des impayés des prestations ATA vis-à-vis de Pôle emploi dans les meilleurs délais ;
 

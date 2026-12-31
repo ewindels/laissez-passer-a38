@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -87,7 +86,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Contrôle et sanction automatisés des infractions au code de la route Mission 7 -->
 
 #### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -104,7 +102,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 - en dépenses : les coûts relatifs à la conception, à l’entretien, à la maintenance, à l’exploitation et au développement de systèmes automatiques de contrôle et sanction, y compris les frais d’impression, de personnalisation, de routage et d’expédition des lettres relatives à l’information des contrevenants sur les points dont ils disposent sur leur permis de conduire et des lettres relatives à la restitution de points y afférents, ainsi que les dépenses d’investissement au titre de la modernisation du fichier national du permis de conduire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle et sanction automatisés des infractions au code de la route Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2010 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -124,7 +121,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 Contrôle et sanction automatisés des infractions au code de la route ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 #### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -139,7 +135,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 Le produit des amendes résultant des infractions au code de la route, perçu par la voie des systèmes automatisés de contrôle, est affecté en priorité et dans la limite de 212,05 M€ au compte d’affection spéciale « Contrôle et sanction automatisés des infractions au code de la route », pour le financement des dépenses des deux programmes inscrits au compte, « Radars » et « Fichier national du permis de conduire ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle et sanction automatisés des infractions au code de la route Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -157,7 +152,6 @@ Le produit des amendes résultant des infractions au code de la route, perçu pa
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 Contrôle et sanction automatisés des infractions au code de la route RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -176,7 +170,6 @@ Le produit des amendes résultant des infractions au code de la route, perçu pa
 # PROGRAMME 751
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2010 Programme n° 751 Radars 13 -->
 
 #### PROGRAMME 751
 
@@ -193,7 +186,6 @@ Le produit des amendes résultant des infractions au code de la route, perçu pa
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -214,7 +206,6 @@ C’est donc dans le cadre de la lutte contre l’insécurité routière qu’il
 - L’augmentation du parc des dispositifs de contrôle Le renforcement du dispositif de contrôle et de verbalisation aura pour objet d'augmenter la probabilité d'être contrôlé et donc de favoriser le respect du code de la route conformément à la volonté du Gouvernement.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 751 Radars 15 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -229,7 +220,6 @@ C’est donc dans le cadre de la lutte contre l’insécurité routière qu’il
 #### INDICATEUR 1.4 Disponibilité des radars
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -258,7 +248,6 @@ C’est donc dans le cadre de la lutte contre l’insécurité routière qu’il
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 751 Radars 17 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -285,7 +274,6 @@ C’est donc dans le cadre de la lutte contre l’insécurité routière qu’il
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -301,7 +289,6 @@ C’est donc dans le cadre de la lutte contre l’insécurité routière qu’il
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 751 Radars 19 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -325,7 +312,6 @@ Action n°02 (40,45%)
 Action n°03 (3,16%)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Radars Programme n° 751 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -358,7 +344,6 @@ ACTION n° 02 : Centre National de Traitement
 ACTION n° 03 : Soutien au programme
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 751 Radars 21 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -389,7 +374,6 @@ L'action « Centre national de traitement » a pour finalité de retracer l'ense
 L'action « Soutien au programme » a pour finalité de retracer l'ensemble des dépenses d'études, de communication et de fonctionnement courant relatif au programme de contrôle automatisé.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -416,7 +400,6 @@ Précisions méthodologiques
 Depuis plusieurs années, l’Observatoire national interministériel de sécurité routière (ONISR) fait réaliser des mesures de vitesse sur les différents réseaux routiers (autoroutes, routes nationales, routes départementales, voies urbaines). Ces données représentent environ 200 000 observations par an réalisées à partir de 362 points d’observation. Elles font l’objet de publications régulières, notamment tous les quatre mois sur le site internet de l’observatoire (« L’observatoire des vitesses ») ainsi que dans le cadre du bilan annuel de l’ONISR. Elles permettent un éclairage sur les vitesses moyennes pratiquées par les différentes catégories d’usagers, sur les différents réseaux routiers français urbains et de rase campagne, de jour comme de nuit, ainsi que sur les dépassements de la vitesse maximale autorisée. Les mesures de vitesse exploitées pour ce bilan sont issues de sondages effectués pour le compte de l’observatoire par des enquêteurs d’une société d’études spécialisée. Ces relevés sont totalement indépendants de ceux pratiqués par les forces de l’ordre et en particulier des relevés effectués par les dispositifs de contrôle automatisé. Sur les routes nationales et départementales et en agglomérations, les relevés de vitesse sont réalisés à l’aide de cinémomètres (radars MESTA 208) placés dans le coffre des véhicules banalisés des enquêteurs stationnant sur le bord de la chaussée. Sur les autoroutes, les mesures sont réalisées en positionnant le cinémomètre sous la rambarde d’un pont surplombant l’autoroute. Si tous les automobilistes respectaient les limitations de vitesse, la vitesse moyenne serait inférieure à 77 km/h. Source des données : ONISR
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 23 -->
 
 Evolution des vitesses moyennes pratiquées de jour par les véhicules de tourisme
 
@@ -499,7 +482,6 @@ Evolution des vitesses moyennes et du nombre de tués à 30 jours depuis 1998
 Nombre de tués à 30 jours Vitesse moyenne des VL de jour
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 #### INDICATEUR 1.2 : Évolution des excès de vitesse de plus de 30 km/h et de plus de 40 km/h
 
@@ -541,7 +523,6 @@ Dépassements > 30 km/h
 Dépassements > 40 km/h
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 25 -->
 
 #### INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des radars
 
@@ -572,7 +553,6 @@ Précisions méthodologiques
 Il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain fixes et mobiles en état de fonctionnement et le nombre d’équipements de terrains mis en service. Ce ratio est calculé tous les jours de l’année et fait l’objet d’une moyenne arithmétique. Cet indicateur a été mis en place à compter du PAP 2008. L’objectif est de maintenir ce taux de disponibilité pour les radars vitesse en l’état actuel des choses, eu égard à la nécessité de maintenir également un juste équilibre entre taux de disponibilité et coûts de maintenance pour obtenir ce résultat. Source des données : DPICA Remarque : Le taux de disponibilité des radars est très supérieur aux autres pays européens (par exemple, 92 % en France contre 40 % en Espagne), ce qui entraîne des coûts de maintenance très élevés. Il sera recherché, dans l’avenir, une meilleure efficience entre le taux de disponibilité et le coût de maintenance attendu.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -588,7 +568,6 @@ Il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain fi
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 27 -->
 
 <!-- tableau id=p027-t173 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -611,7 +590,6 @@ Il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain fi
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -647,7 +625,6 @@ Dispositifs fixes de contrôle des vitesses : 35,72 M€ en AE=CP :
 - 0,22 M€, dont 0,10 M€ concerne les dispositifs installés en 2010, est consacré au traitement du vandalisme. Dispositifs de contrôle aux passages à niveaux : L’implantation des dispositifs de contrôle aux passages à niveaux étant prévue à la fin du dernier trimestre 2010, le coût de la maintenance de ces dispositifs en 2010 sera donc très faible.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 29 -->
 
 #### 2. Déploiement des nouveaux dispositifs de contrôle : 4,85 M€ en AE=CP
 
@@ -670,7 +647,6 @@ Dispositifs de contrôle du respect des feux rouges : 4,87 M€ en AE=CP : La mi
 Ces crédits correspondent aux dépenses d’investissement, en termes comptables, liées au maintien en condition opérationnelle des dispositifs de contrôle à la suite d’actes de vandalisme. Ces dépenses regroupent l’achat de pièces détachées dont le prix unitaire nécessite leur inscription à l’inventaire du ministère. Dispositifs fixes de contrôle des vitesses : 2,95 M€ en AE=CP : 2,95 M€, dont 0,28 M€ concernant les dispositifs installés en 2010, sont consacrés au traitement du vandalisme (vitres brisées, tags, destruction partielle ou totale du radar, etc.) de l'ensemble des radars fixes. Dispositifs mobiles de contrôle des vitesses : 1,22 M€ en AE=CP : 1,22 M€, concernant dans l’intégralité des dispositifs installés avant 2010, est consacré au remplacement des véhicules dédiés au contrôle automatisé utilisés par les forces de l’ordre mis à la réforme par ces dernières.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Dispositifs de contrôle du respect des feux rouges : 0,06 M€ en AE=CP : 0,06 M€, dont 0,03 M€ concernant les dispositifs installés en 2010, est consacré au traitement du vandalisme des dispositifs de contrôle du respect des feux rouges.
 
@@ -691,7 +667,6 @@ Une présentation des coûts synthétiques des dépenses liées aux dispositifs 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 31 -->
 
 #### 1. Maintien en condition opérationnelle des dispositifs de contrôle : 57,15 M€ en AE=CP
 
@@ -739,7 +714,6 @@ Le coût d'installation d'un dispositif de contrôle du respect des feux rouges 
 Le coût d'installation d'un dispositif de passages à niveaux comprend le génie civil et le dispositif physique de contrôle. Ces dispositifs seront installés sur les passages à niveau déclarés à risque par Réseau Ferré de France et ne faisant pas l’objet de travaux dans un délai rapproché (pas d’installations prévues sur des sites susceptibles d’être modifiés à court terme).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 \3. Pilotage du déploiement et du maintien en condition opérationnelle : 4,87 M€ en AE=CP Dispositifs de contrôle du respect des feux rouges : 4,87 M€ en AE=CP La mise en place des dispositifs de contrôle du respect des feux rouges nécessite un pilotage des différents industriels. Ce pilotage comprend aussi bien la partie déploiement que la partie maintenance. Pour cette dernière, elle consiste également à l’installation de personnels des entreprises au sein du Centre National de Traitement de Rennes afin de mettre en place une télé-maintenance des dispositifs de contrôle. ACTION n° 02 : Centre National de Traitement
 
@@ -767,7 +741,6 @@ Le coût d'installation d'un dispositif de passages à niveaux comprend le géni
 - aide aux utilisateurs dans le cadre des adaptations apportées à Minos (élaboration d’une notice d'utilisation et mise en place d’une assistance téléphonique) : 0,57 M€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 33 -->
 
 WinA (Système informatique d'application de gestion des amendes forfaitaires) : 0,54 M€ : L’application WinA assure la gestion des amendes forfaitaires. Le 0,54 M€ est uniquement consacré à l'aide fournie aux utilisateurs à la suite des adaptations apportées à WinA (élaboration d’une notice d'utilisation et mise en place d’une assistance téléphonique). WinOMP (Système informatique d'application de gestion des décisions de l'officier du ministère public) : 3,03 M€ : L’application WinOMP assure la gestion des décisions prises par l’officier du ministère public, notamment dans le cadre du contrôle automatisé. Les dépenses relatives à l'exploitation de WinOMP se décomposent de la manière suivante :
 
@@ -796,7 +769,6 @@ WinA (Système informatique d'application de gestion des amendes forfaitaires) :
 Exploitation générale du CNT : 0,16 M€ : Une enveloppe de 0,16 M€ est prévue pour financer les études d’impact liées aux évolutions des applications dédiées à la chaîne du contrôle automatisé.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Minos : 3,80 M€ : Les dépenses relatives au développement de l’application Minos se décomposent de la manière suivante :
 
@@ -835,7 +807,6 @@ En 2010, les besoins nécessaires à l'expérimentation, en matière de fonction
 - aides apportées aux utilisateurs (élaboration d’une notice d'utilisation et mise en place d’une assistance téléphonique) : 0,50 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 35 -->
 
 <!-- tableau id=p035-t180 pages=35 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -851,7 +822,6 @@ En 2010, les besoins nécessaires à l'expérimentation, en matière de fonction
 Exploitation générale du CNT : 22,58 M€ : Une enveloppe de 22,58 M€ est prévue pour l'hébergement du CNT à Rennes et l'exploitation des applications dédiées au contrôle automatisé. Minos (Système informatique d'application des décisions de justice) : 1,12 M€ : Le 1,12 M€ est consacré à l'exploitation de l'application Minos V-2 et de ses extensions sur Nantes et Grigny hébergée par le ministère de la justice et des libertés. WinA (Système informatique d'application de gestion des amendes forfaitaires) : 0,44 M€ : Une enveloppe de 0,44 M€ est prévue pour l'hébergement et l'exploitation de l'application WinA. WinOMP : 0,36 M€ : Le 0,36 M€ est uniquement consacré à l’exploitation, à l’hébergement et à la maintenance de l’application Infocentre-WinOMP 2.  Dépenses liées au développement du CNT : 2,95 M€ M€ en AE=CP Développement des applications dédiées au CNT : 1,20 M€ : Une enveloppe de 1,20 M€ est prévue pour financer la maintenance évolutive et adaptive, non identifiée lors du lancement du marché CNT2, des applications dédiées à la chaîne du contrôle automatisé (vidéocodage, lecture automatique des plaques, etc.). Minos : 0,50 M€ : Une enveloppe de 0,50 M€ est prévue pour financer la maintenance évolutive et adaptive, non identifiée lors du lancement du marché CNT2, de l'application Minos. WinOMP : 0,50 M€ : Une enveloppe de 0,50 M€ est prévue pour financer la maintenance évolutive et adaptive, non identifiée lors du lancement du marché CNT2, de l’application WinOMP. Télépaiement des amendes : 0,35 M€ : La mise en place de moyens de télépaiement adaptés est un des éléments favorisant le paiement rapide des contraventions. Ces moyens continueront à être développés dans l’avenir avec la mise en place de terminaux de paiement chez les buralistes ou au sein des trésoreries. Une enveloppe de 0,35 M€ est prévue pour financer la maintenance évolutive et adaptive, non identifiée lors du lancement du marché CNT2, de cette application.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ICAM : 0,40 M€ : Une enveloppe de 0,40 M€ est prévue pour financer la maintenance évolutive et adaptive, non identifiée lors du lancement du marché CNT2, de l'infocentre ICAM hébergé par le ministère du budget, des comptes publics, de la fonction publique et de la réforme de l’État. 3.  Dépenses liées à l'expérimentation du PVe: 1,76 M€ en AE=CP
 
@@ -892,7 +862,6 @@ Les dépenses relatives à ce développement se décomposent de la manière suiv
 Les dépenses d'éditique et d'affranchissement de la chaîne du contrôle automatisé recouvrent les dépenses d’édition, de publipostage et de routage de l’ensemble des avis de contravention ainsi que des amendes forfaitaires majorées issues du contrôle automatisé. Elles recouvrent aussi les dépenses liées au traitement du courrier reçu au CNT ainsi qu’à la recherche d’adresse dans le fichier CHARADE de la Poste.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 37 -->
 
 Ces dépenses se décomposent de la manière suivante :
 
@@ -938,7 +907,6 @@ L’une des composantes essentielles de la politique de développement des dispo
 # PROGRAMME 752
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 Fichier national du permis de conduire Programme n° 752 39 -->
 
 #### PROGRAMME 752
 
@@ -955,7 +923,6 @@ L’une des composantes essentielles de la politique de développement des dispo
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -980,7 +947,6 @@ Par ailleurs, elle sera conçue pour simplifier les démarches des administrés 
 #### INDICATEUR 1.1 Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1005,7 +971,6 @@ Par ailleurs, elle sera conçue pour simplifier les démarches des administrés 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1028,7 +993,6 @@ Par ailleurs, elle sera conçue pour simplifier les démarches des administrés 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 43 -->
 
 <!-- tableau id=p043-t237 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1041,7 +1005,6 @@ Par ailleurs, elle sera conçue pour simplifier les démarches des administrés 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1055,7 +1018,6 @@ Par ailleurs, elle sera conçue pour simplifier les démarches des administrés 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 752 Fichier national du permis de conduire 45 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1074,7 +1036,6 @@ Le responsable du programme s’appuie, pour l’exercice de sa fonction, sur le
 ACTION n° 01 : Fichier national du permis de conduire
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -1105,7 +1066,6 @@ Ces contributions recueillies à partir de l’automne 2008 servent de fondement
 La nouvelle application devrait être opérationnelle à partir de 2012.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 752 Fichier national du permis de conduire 47 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1128,7 +1088,6 @@ L’indicateur permet de mesurer l’avancement à la fois de la modernisation d
 Modalités de calcul : engagements juridiques de l’année, rapportés au coût total du projet.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1142,7 +1101,6 @@ Modalités de calcul : engagements juridiques de l’année, rapportés au coût
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 49 -->
 
 <!-- tableau id=p049-t173 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1165,7 +1123,6 @@ Modalités de calcul : engagements juridiques de l’année, rapportés au coût
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 

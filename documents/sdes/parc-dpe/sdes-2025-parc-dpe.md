@@ -47,7 +47,6 @@ Sur les 37,4 millions de logements de l’ensemble du parc (résidences principa
 Une simulation de l’impact de la modification du facteur de conversion en énergie primaire de l’électricité (encadré 2), qui sera mise en place au 1er janvier 2026, conclut à une baisse du nombre de passoires énergétiques au sein du parc de résidences principales d’environ 700 000 logements supplémentaires. Si la réforme était déjà mise en œuvre, le nombre de passoires énergétiques parmi les résidences principales serait ainsi de 3,2 millions au 1er janvier 2025 (10,4 % du parc de résidences principales).
 
 <!-- p. 2 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025 -->
 
 ## 3,9 MILLIONS DE RÉSIDENCES PRINCIPALES SONT DES PASSOIRES ÉNERGÉTIQUES*
 
@@ -142,7 +141,6 @@ Tous les logements Résidences principales Résidences secondaires Logements vac
 Note : passoires = logements classés F ou G ; statut d’occupation au 1er janvier 2022. Champ : ensemble des logements au 1er janvier 2025, France métropolitaine. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2024-mars 2025. Calculs SDES
 
 <!-- p. 3 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025 -->
 
 Au total, sur les 37,4 millions de logements de l’ensemble du parc (résidences principales, résidences secondaires, logements vacants), le nombre de passoires énergétiques au 1er  janvier 2025 est estimé à environ 5,4 millions (14,4 % du parc) contre 5,8 millions (15,6 %) en 2024, soit une baisse d’environ 7,5 %.
 
@@ -211,7 +209,6 @@ Bois et réseau de chaleur
 Champ : ensemble des résidences principales au 1er janvier 2025, France métropolitaine. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2024-mars 2025. Calculs SDES
 
 <!-- p. 4 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025 -->
 
 ### Encadré 1 – ÉVOLUTION DES PASSOIRES ÉNERGÉTIQUES ENTRE LE 1ER JANVIER 2023 ET LE 1ER JANVIER 2025
 
@@ -243,7 +240,6 @@ Au-delà de la modification des seuils d’étiquettes des petites surfaces, l�
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025 -->
 
 La révision à la baisse, de 2,3 à 1,9, du coefficient de conversion en énergie primaire de l’électricité, dont la mise en œuvre sera effective au 1er janvier 2026, conduirait à une baisse du nombre de passoires énergétiques d’environ 700 000 logements au sein des résidences principales, le taux de passoires énergétiques au 1er janvier 2025 passant alors à 10,4 % - (encadré 2).
 
@@ -304,7 +300,6 @@ G F E
 Champ : résidences principales au 1er janvier 2025, France métropolitaine. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2024-mars 2025. Calculs SDES
 
 <!-- p. 6 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025 -->
 
 ### Encadré 2 – IMPACT DE LA RÉVISION DU CŒFFICIENT DE CONVERSION DE L'ÉLECTRICITÉ
 

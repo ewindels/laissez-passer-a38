@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -95,7 +94,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -106,7 +104,6 @@ Le compte retrace :
 - en recettes : les remboursements d’avances correspondant au produit de la taxe instituée à l’article 1011 bis du code général des impôts, déduction faite des frais d’assiette et de recouvrement et du montant des intérêts sur les avances.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -139,7 +136,6 @@ Le compte retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -155,7 +151,6 @@ L’écart observé entre la prévision et la réalisation des recettes du malus
 La prime à la casse s’applique en effet à l’achat de véhicules dont les émissions de CO2 sont inférieures à 160 grammes par kilomètre. Les véhicules soumis aux « malus » sont donc exclus du dispositif de prime à la casse introduit par le plan de relance de l’économie. L’effet particulièrement incitatif de la prime à la casse doublé d’un barème de malus déjà dissuasif a conduit à faire chuter le volume des ventes de véhicules dont les émissions sont supérieures à 160 gCO2 par kilomètre : alors que la prévision de la part des véhicules soumis au malus dans les ventes totales était de 17 %, la réalisation s’est établie à 8,8 %. En conséquence, le niveau des recettes du malus s’est situé en deçà du niveau initialement attendu. Cet écart ne pouvait pas être anticipé au moment de l’élaboration du PLF 2010.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -178,7 +173,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -192,7 +186,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -210,7 +203,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 871
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 15 -->
 
 ### PROGRAMME 871
 
@@ -224,7 +216,6 @@ AVANCES AU TITRE DU PAIEMENT DE L’AIDE À L’ACQUISITION DE VÉHICULES PROPRE
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -261,7 +252,6 @@ En 2009, ces effets ont été accentués par la mise en place de la prime à la 
 Dans un contexte économique difficile, ces dispositifs ont également permis à la France d’augmenter en 2009 les ventes de véhicules neufs de 9,6 % par rapport à 2008.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres RAPPORT ANNUEL DE PERFORMANCES Programme n° 871 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -272,7 +262,6 @@ Dans un contexte économique difficile, ces dispositifs ont également permis à
 ### INDICATEUR 1.2 Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -307,7 +296,6 @@ Dans un contexte économique difficile, ces dispositifs ont également permis à
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres CRÉDITS DU PROGRAMME Programme n° 871 19 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -334,7 +322,6 @@ Dans un contexte économique difficile, ces dispositifs ont également permis à
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -352,7 +339,6 @@ Dans un contexte économique difficile, ces dispositifs ont également permis à
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres CRÉDITS DU PROGRAMME Programme n° 871 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -373,7 +359,6 @@ Dans un contexte économique difficile, ces dispositifs ont également permis à
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -387,7 +372,6 @@ Dans un contexte économique difficile, ces dispositifs ont également permis à
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 871 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -402,7 +386,6 @@ Le dispositif d’aide à l’acquisition des véhicules propres comporte trois 
 ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -449,7 +432,6 @@ Le dispositif du bonus-malus a été instauré en loi de finances rectificative 
 On constate que le dispositif a été fortement incitatif et permis une augmentation de 25,5 % entre 2007 et 2009 de la part des véhicules dont les émissions sont inférieures à 130 gCO2/km.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -470,7 +452,6 @@ On constate que le dispositif a été fortement incitatif et permis une augmenta
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p026-t184 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -510,7 +491,6 @@ On constate que le dispositif a été fortement incitatif et permis une augmenta
 En 2008, la totalité des AE prévues en LFI 2008 avait été engagée alors que ces AE auraient dû être engagées au fur et à mesure du versement des CP. Les engagements non couverts par des CP représentaient 27,5 M€. En 2009, un retrait d’AE du même montant a donc été opéré ce qui justifie un niveau d’engagement constaté en 2009 inférieur aux AE ouvertes en 2009.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -550,7 +530,6 @@ Le niveau d’AE exécutées est inférieur  aux CP du fait des retraits d’eng
 # PROGRAMME 872
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 29 -->
 
 ### PROGRAMME 872
 
@@ -564,7 +543,6 @@ AVANCES AU TITRE DU PAIEMENT DE LA MAJORATION DE L’AIDE À L’ACQUISITION DE 
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -597,7 +575,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 En 2009, dans le cadre du plan de relance, le gouvernement a mis en place une prime à la casse de 1000 € versée pour le remplacement d’un véhicule de plus de 10 ans par l’achat d’un véhicule émettant moins de 160 g CO2 par kilomètre. Cette aide ne peut pas être cumulée avec le superbonus, c’est pourquoi aucun superbonus n’a été versé en 2009 au titre d’achats effectués en 2009. Les seuls superbonus versés correspondent à des achats de véhicules en 2008 dont la demande d’aide au titre du superbonus n’est intervenue qu’en 2009.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction RAPPORT ANNUEL DE PERFORMANCES simultanée d’un véhicule de plus de quinze ans Programme n° 872 31 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -606,7 +583,6 @@ En 2009, dans le cadre du plan de relance, le gouvernement a mis en place une pr
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -639,7 +615,6 @@ En 2009, dans le cadre du plan de relance, le gouvernement a mis en place une pr
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction CRÉDITS DU PROGRAMME simultanée d’un véhicule de plus de quinze ans Programme n° 872 33 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -666,7 +641,6 @@ En 2009, dans le cadre du plan de relance, le gouvernement a mis en place une pr
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p034-t236 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -684,7 +658,6 @@ En 2009, dans le cadre du plan de relance, le gouvernement a mis en place une pr
 (*) y.c. FDC et ADP
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction RAPPEL DE LA PRÉSENTATION DU PROGRAMME simultanée d’un véhicule de plus de quinze ans Programme n° 872 35 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -698,7 +671,6 @@ En 2009, dans le cadre du plan de relance, le gouvernement a mis en place une pr
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -713,7 +685,6 @@ Le dispositif d’aide à l’acquisition des véhicules propres comporte trois 
 ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction OBJECTIFS ET INDICATEURS DE PERFORMANCE simultanée d’un véhicule de plus de quinze ans Programme n° 872 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -736,7 +707,6 @@ Source des données : Agence de services et de paiement (ASP). ANALYSE DES RÉSU
 En 2009, les seuls « superbonus » versés correspondent à des achats de l’année 2008 dont les demandes de paiement n’ont été formulées qu’en 2009. Concernant les achats de véhicules en 2009, le non cumul de la prime à la casse du plan de relance avec le superbonus ne permet pas le versement de superbonus. Cela explique la forte baisse du niveau de l’indicateur.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -757,7 +727,6 @@ En 2009, les seuls « superbonus » versés correspondent à des achats de l’a
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction JUSTIFICATION AU PREMIER EURO simultanée d’un véhicule de plus de quinze ans Programme n° 872 39 -->
 
 <!-- tableau id=p039-t184 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -797,7 +766,6 @@ En 2009, les seuls « superbonus » versés correspondent à des achats de l’a
 En 2008, la totalité des AE prévues en LFI 2008 avait été engagée alors que ces AE auraient dû être engagées au fur et à mesure du versement des CP. Les engagements non couverts par des CP représentaient 16,1 M€. En 2009, un retrait d’AE du même montant a donc été opéré ce qui justifie un niveau d’engagement négatif constaté en 2009.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 

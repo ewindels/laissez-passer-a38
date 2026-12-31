@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -290,7 +289,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Recherche et enseignement supérieur
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -311,7 +309,6 @@ Votée à l’issue d’une longue concertation, la loi du 24 décembre 2020 de
 Cet effort inédit de réinvestissement dans la recherche, couplé à une simplification des démarches de financement pour les porteurs de projet, se traduit notamment par l’affirmation du rôle majeur de l’Agence nationale de la recherche (ANR) en matière de financement des projets dans le paysage institutionnel de la recherche. En 2021, l’ANR bénéficie ainsi d’une augmentation historique de son budget d’intervention, porté de 780 M€ en 2020 à 1 146 M€ en autorisations d’engagement. Cette augmentation de moyens a entraîné dès la première année une augmentation notable du taux de succès aux appels à projets, qui atteint 23 % en 2021 à comparer aux 17 % de 2020. Dans le même temps, le taux de préciput a fortement augmenté, passant de 19 % en 2020 à 25 % en 2021. Le renforcement de la recherche partenariale entre les acteurs de la recherche publique et le secteur privé est également à noter.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 11 -->
 
 L’entrée en vigueur de la LPR s’accompagne enfin de revalorisations indemnitaires substantielles pour les personnels de recherche, en particulier en début de carrière avec l’indemnité différentielle garantissant que les jeunes chercheurs soient au minimum payés à hauteur de 2 SMIC. Si le déploiement des mesures de revalorisation salariale se fait de manière progressive et concertée, on peut souligner le doublement dès 2021 de la prime de recherche et d’enseignement supérieur (PRES).
 
@@ -338,7 +335,6 @@ Les acteurs de la mission ont bénéficié d’un apport notable de crédits iss
 Face au risque que les entreprises se désengagent de la recherche et développement et donc freinent les recrutements R&D, cette mesure permet de préserver l’emploi et les compétences dans ce secteur si essentiel pour la compétitivité de l’économie française et son avenir.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 - Renforcement de l'ANR (accélération de la LPR) : 286 M€ de CP en 2021
 
@@ -371,7 +367,6 @@ PariSanté Campus est un ambitieux programme de recherche et d’innovation en s
 En outre, le P362 assure le financement de nombreux projets de rénovation immobilière au sein de l’enseignement supérieur et de la recherche (ESR) avec près de 1,3 Md€ destinés à l’ESR en 2021-2022. Les bâtiments de l’enseignement supérieur et des organismes de recherche bénéficient largement des crédits du plan de relance. Une enveloppe de 1,3 Md€ d’AE a ainsi été ouverte en totalité dès 2021 pour lancer les opérations. Sur les trois programmes, ce sont plus de 600 projets qui ont été financés, dont 594 pour le seul champ des établissements d’enseignement supérieurs pour un montant de 1,05 Md€ d’AE et de 192 M€ de CP en 2021. Les projets retenus se caractérisent à la fois par un ancrage territorial fort et des objectifs ambitieux de rénovation énergétique. Le parc immobilier du réseau des œuvres universitaires et scolaires est notamment concerné.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 13 -->
 
 L’année 2021 est également marquée par le lancement des programmes d’investissements d’avenir de quatrième génération, dits PIA4.
 
@@ -404,7 +399,6 @@ En matière d’immobilier, au-delà des rénovations financées par le plan de 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -455,7 +449,6 @@ Pour les diplômés de master, l’enquête a été réalisée à partir de déc
 Pour les titulaires du doctorat, l’enquête IPDOC est réalisée de décembre 2017 à avril 2018 auprès des 14 400 docteurs diplômés d’une école doctorale en 2014. La collecte est effectuée auprès de tous les établissements du supérieur co-accrédités pour une ou plusieurs écoles doctorales. Ils sont interrogés sur leur situation professionnelle au 1er décembre de l’année n, soit trois ans après l’obtention de leur doctorat. Le réalisé 2017 sera disponible en juin 2019.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 15 -->
 
 ##### Indicateur 1.2 : Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale (P150)
 
@@ -489,7 +482,6 @@ Mode de calcul : la part de publications scientifiques de la France est le ratio
 Source des données : Base OST, Web of Science, calculs OST-HCERES (Observatoire des sciences et techniques - Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### Indicateur 2.2 : Performance de la production scientifique française mesurée par la part dans le décile des publications les plus citées au monde (Top 10 %) des corpus thématiques définis par les 6 clusters du pilier 2 du programme-cadre européen HorizonEurope
 
@@ -530,7 +522,6 @@ Cet indicateur se mesure par la part dans le décile des publications les plus c
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 17 -->
 
 <!-- tableau id=p017-t114 pages=17 -->
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -567,7 +558,6 @@ Ce calcul est en compte fractionnaire, c'est-à-dire en tenant compte du nombre 
 Sources des données : Base OST, Web of Science, calculs OST-HCERES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -596,7 +586,6 @@ L’articulation entre les stratégies française et européenne en matière de 
 Entre 2002 et 2021, l'érosion de la part française au niveau international a été continue et régulière, quelles que soient les périodes de référence. Cette érosion est liée en premier lieu au développement des politiques de recherche dans les pays émergents, en particulier la Chine, en deuxième lieu à la progression des pays en voie de rattrapage (Espagne, Portugal, Pologne, etc.) et en dernier lieu aux évolutions constatées dans des pays ayant réalisé dans les périodes post-crise d'importantes réformes structurelles des actions publiques tous domaines d'intervention confondus. Ces politiques fortement volontaristes ont pu s’appuyer sur des recommandations des objectifs de Lisbonne en Europe au début des années 2000, de même que sur l’expérience de pays membres de l’OCDE pour lesquels les politiques actives d’investissement durable dans l’effort de recherche et d’innovation ont permis des sorties de crise plus rapides, toutes choses étant égales par ailleurs. Ces phénomènes de rattrapage au niveau international se sont accélérés sur la fin de période, tant d’un point de vue qualitatif que quantitatif. Ainsi la Chine est-elle devenue en 2018 le premier producteur mondial de publications scientifiques, devant les États-Unis. Depuis 2019, la France se classe en 10 e position derrière l’Italie et la Corée du Sud, en part mondiale de publications scientifiques. Par rapport aux prévisions initiales, les tendances baissières se confirment dans un monde où le nombre global de chercheurs et de publications ne fait qu'augmenter. L’année 2021, comme l’année 2020, a été marquée par la crise sanitaire de la Covid-19 et les mesures de restrictions d’activité qui en ont découlé, différenciées selon les pays et dont l’impact sur la production scientifique est aujourd’hui difficilement mesurable.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 19 -->
 
 Pour la production scientifique dans son ensemble, les indicateurs MRA 2.1 et MRA 2.2 montrent que l’effort de la communauté scientifique française a eu pour effet de contenir la tendance observée depuis le début des années 2000 d’une baisse notable de la part mondiale et européenne des publications scientifiques françaises. La défense de la place de la production scientifique française s’explique par l’impulsion, donnée au niveau national, à un soutien des travaux des équipes de recherche françaises (grands projets, plans nationaux, programmes prioritaires de recherche, etc.) ainsi qu’à l’échelle européenne par la participation aux projets soutenus par l’Union européenne (programmes-cadres), tandis que l’émergence de la puissance scientifique de pays jusque-là peu présents sur ces scènes se confirme sous l’effet de l’accélération de leurs efforts.
 
@@ -632,7 +621,6 @@ Sont pris en compte dans ce calcul les opérateurs français [AD1] du secteur d
 Taux de participation : participations des bénéficiaires et tierces parties du secteur de l’enseignement supérieur et du secteur de la recherche dans les projets sélectionnés et financés par le PCRI (anciennement PCRD). Le taux de participation est calculé en divisant le nombre de bénéficiaires et tierces parties de ces deux secteurs qui participent aux projets sélectionnés par le nombre total d’entités bénéficiaires ou tierces parties de tous pays participant à ces projets. Le décompte est fait sur les projets sélectionnés des appels à propositions clos lors de l’année considérée.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Taux de coordination : nombre de projets sélectionnés et financés par le PCRI (anciennement PCRD) coordonnés par un bénéficiaire français relevant de ces deux secteurs. Le taux de coordination est calculé en divisant le nombre de projets retenus coordonnés par un bénéficiaire relevant de ces deux secteurs par le nombre total de projets retenus. Le décompte est fait sur les projets sélectionnés des appels à propositions clos lors de l’année considérée.
 
@@ -651,7 +639,6 @@ Par ailleurs, la France se caractérise par une participation industrielle lég�
 Les résultats constatés depuis 2019 concernant les taux de participation et de coordination des opérateurs de la MIRES dans le cadre des projets européens d’Horizon 2020, sont – jusqu’en 2020 - en ligne avec les prévisions, dans un contexte où l’évolution du programme-cadre en faveur de projets multi-acteurs positionnés plus en aval de la chaîne de l’innovation présente des défis pour la participation française. Les réalisations inférieures pour l’année 2021, tant sur le taux de participation que sur la part de financement attribuée aux équipes françaises, s’expliquent en grande partie par le périmètre très restreint concerné (dernier appel à projet d’Horizon 2020 sur les enjeux du pacte vert européen, limité à quelques thématiques, très en aval et avec un niveau de compétition très élevé conduisant à taux de succès moyen en Euros de 6,4 %).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 21 -->
 
 Un plan d'action national d'amélioration de la participation française aux dispositifs européens de financement de la recherche et de l’innovation (PAPFE), approuvé en 2018 après consultation interministérielle conduite par le Secrétariat général aux affaires européennes (SGAE), a été bâti sur la base de recommandations d’un rapport très détaillé, avec trois annexes, réalisé par l’IGF, l’IGAENR et le CGE et rendu en février 2016. Ce rapport faisait état d’une érosion de la participation française aux PCRI mise en œuvre par la Commission européenne (CE). Si le taux de succès français au PCRI reste parmi les meilleurs de l’UE, les taux de participation et de coordination sont insuffisants, avec un impact négatif sur le retour financier pour la France.
 
@@ -683,7 +670,6 @@ Sous-indicateur « Part de la dépense intérieure de R&D (DIRD) dans le produit
 Sous-indicateur « Part des dépenses intérieures de R&D des entreprises (DIRDE) dans la dépense intérieure de R&D (DIRD) » : rapport dépenses intérieures de R&D des entreprises (DIRDE) sur dépenses intérieures de R&D totale – secteur des entreprises et secteur des administrations – (DIRDE/DIRD).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Source des données :
 
@@ -704,7 +690,6 @@ La part des dépenses intérieures de R&D des entreprises (DIRDE) dans la dépen
 Là encore, la loi de programmation de la recherche et le plan France 2030 devraient contribuer à changer la donne dans les années à venir et leur impact sera pris en compte pour les prévisions qui seront affichées dans le cadre du prochain projet annuel de performance (PAP).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Recherche et enseignement supérieur Mission 23 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -768,10 +753,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recherche et enseignement supérieur Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Recherche et enseignement supérieur Mission 25 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -891,10 +874,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Recherche et enseignement supérieur Mission 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recherche et enseignement supérieur Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -996,7 +977,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Recherche et enseignement supérieur Mission 29 -->
 
 <!-- p. 31 -->
 
@@ -1005,7 +985,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 150 : Formations supérieures et recherche universitaire
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Formations supérieures et recherche universitaire Programme n° 150 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1034,7 +1013,6 @@ Plusieurs mesures ont également été engagées pour mieux prendre en compte la
 La réforme des études de santé s’est parallèlement poursuivie, avec un financement supplémentaire de 20,5  M€. Après la transformation de la PACES en parcours d’accès spécifique santé (PASS) et licences avec option accès santé (LAS) en 2020, la réforme du 2e cycle a pris son essor. Le numérus clausus a été supprimé et plus de 2 200 places supplémentaires ont été ouvertes au concours d’entrée en 2e année de médecine, maïeutique, odontologie et pharmacie. Les enseignements et modalités d’évaluation évoluent par ailleurs pour mieux valoriser les mises en situations pratiques.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Bilan stratégique Programme n° 150 33 -->
 
 L’effort en faveur de l’enseignement privé a enfin été renforcé avec une augmentation de 9  M€ du montant total des subventions allouées aux établissements d’enseignement supérieur privé d’intérêt général (ESPIG).
 
@@ -1057,7 +1035,6 @@ L’autonomie des établissements est confortée. Les établissements expérimen
 Les modalités du dialogue avec ces établissements ont enfin été approfondies. Des travaux ont été lancés pour établir, en 2022, des contrats pluriannuels plus resserrés, comportant un volet territorial. Une partie des crédits de la LPR et du plan de relance a été allouée dans le cadre du dialogue stratégique et de gestion (DSG) annuel, destiné à mieux tenir compte de la situation particulière de chaque établissement. Des réflexions ont été engagées pour rénover substantiellement le DSG en 2022 et, à terme, mieux l’articuler avec les contrats des établissements. Les modalités d’allocation aux établissements ESPIG ont également été révisées pour une meilleure prise en compte de la performance.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Formations supérieures et recherche universitaire Programme n° 150 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1106,7 +1083,6 @@ Les modalités du dialogue avec ces établissements ont enfin été approfondies
 ##### INDICATEUR 6.3 : Qualité de la gestion immobilière
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 35 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1151,7 +1127,6 @@ La répartition par âge des DUT, BTS et licence est connue mais la répartition
 Le passage au LMD induit une suppression progressive des DEUG, ce qui conduit à une rupture de série à partir de 2012. Les DEUG intermédiaires validant une L2 ne sont désormais plus pris en compte : avec la mise en œuvre désormais achevée du LMD, leur consistance en tant que diplôme du supérieur n’est plus avérée et leur prise en compte dans les systèmes d’information très hétérogène d’un établissement à l’autre, rendait l’indicateur fragile. Depuis 2012, la méthodologie a été revue en conséquence. La nouvelle série présente comme l’ancienne un profil en croissance, mais la valeur absolue de l’indicateur est plus faible.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le résultat dépend étroitement de la pyramide des âges pour la tranche 17-33 ans, la révision de la série vient de la prise en compte des pyramides des âges publiées par l’Insee.
 
@@ -1206,7 +1181,6 @@ Pour les diplômes de BTS, les données du dispositif Inserjeunes (cf. supra «�
 *Jusqu’en 2019 inclus, la source de l’indicateur était les enquêtes d’insertion IVA et IPA. Le passage au dispositif Inserjeunes à partir de 2020 implique une rupture de série importante, de l’ordre d’environ 10 points de pourcentage à la baisse. Cette rupture est liée à plusieurs changements méthodologiques : mode de collecte et de calcul (passage d’enquêtes déclaratives à des exploitations de fichiers administratifs), date d’observation (janvier au lieu de février), champ de l’emploi différent (emploi salarié uniquement contre ensemble de l’emploi précédemment).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 37 -->
 
 Pour les diplômés de DUT, licence professionnelle et master, la valeur n de l’indicateur porte sur les diplômés de l’année universitaire n-3/n-2. Ils sont interrogés sur leur situation professionnelle au 1er décembre de l’année n, soit 30 mois après l’obtention de leur diplôme. L’enquête a été réalisée à partir de décembre 2020 auprès de 100 000 jeunes ayant obtenu en 2018 un diplôme de master, de licence professionnelle ou de DUT.  La collecte a été effectuée par les universités dans le cadre d’une charte dont les dispositions visent à garantir la comparabilité des résultats entre les établissements.
 
@@ -1249,7 +1223,6 @@ Ces sous-indicateurs sont sensibles à la conjoncture économique. Les jeunes di
 La crise sanitaire ayant eu des répercussions directes sur le marché du travail, l’insertion professionnelle des diplômés d’université (master hors enseignement, licence professionnelle et DUT) a ralenti en 2020 et cette légère baisse pourrait se poursuivre en 2021.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -1300,7 +1273,6 @@ On peut souligner l’attentisme en 2019 après la promulgation de la loi libert
 Dans la société de la connaissance marquée par un contexte de concurrence internationale de plus en plus forte, l’élévation du niveau de qualification de la population constitue un enjeu majeur et la clé de la croissance économique et de la consolidation de l’emploi. C’est ce qui a conduit le législateur à fixer en 2005, puis à le réaffirmer dans la loi du 22 juillet 2013 relative à l'enseignement supérieur et à la recherche, l’objectif de porter à 50  % d’une classe d’âge le taux de titulaires d’un diplôme de l’enseignement supérieur (indicateur 1.1).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 39 -->
 
 Cette politique s'inscrit dans le cadre communautaire stratégique et de coopération « Éducation et formation 2020 ». Quatre objectifs communs au niveau de l'Union européenne ont été établis pour relever les défis des systèmes d'éducation et de formation à partir de 2020 : faire de l'apprentissage tout au long de la vie et de la mobilité une réalité, améliorer la qualité et l'efficacité de l'éducation et de la formation, favoriser l'équité, la cohésion sociale et la citoyenneté active et encourager la créativité et l'innovation, y compris l'esprit d'entreprise, à tous les niveaux de l'éducation et de la formation. Dans ce contexte, les objectifs de référence suivants de l'Union européenne ont été fixés en matière d’éducation :
 
@@ -1323,7 +1295,6 @@ L’insertion professionnelle des titulaires d’un master reste à un niveau é
 Le pourcentage de titulaires d’un diplôme de master en poursuite d’études poursuit sa diminution (36 % en 2020 contre 40 % en 2014), ce qui témoigne d’un marché de l’emploi mieux orienté. Cette formation étant professionnelle (y compris vers les métiers de la recherche), la majorité des titulaires d’un master choisit de rejoindre directement le monde du travail. Pour autant, la recherche étant une composante du diplôme, il est aussi cohérent qu’une partie des titulaires d’un master souhaite poursuivre leurs études en troisième cycle.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 Concernant le doctorat, la loi du 22 juillet 2013 relative à l'enseignement supérieur et à la recherche tend notamment à renforcer l’objectif d’insertion professionnelle quel que soit le contexte d’insertion (recherche privée/publique, enseignement, métiers en dehors des secteurs recherche-enseignement). Les compétences transversales acquises dans le cadre du doctorat sont précisées par l'arrêté du 27 juillet 2018. Depuis l’automne 2018, le doctorat est par ailleurs inscrit au registre national de certifications professionnelles (RNCP).
 
@@ -1354,7 +1325,6 @@ Source des données :
 MEN – Direction de l'évaluation, de la prospective et de la performance – DEPP
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 41 -->
 
 Mode de calcul :
 
@@ -1414,7 +1384,6 @@ Concernant la réussite au DUT en deux ans, données administratives recueillies
 Concernant le taux de réussite en licence en trois et quatre ans, données administratives recueillies via le Système d’information sur le suivi de l’Étudiant (SISE) – Sous-direction des systèmes d’information et des études statistiques – SD – SIES.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 Pour la réussite en master en deux ans, données administratives recueillies via le Système d’information sur le suivi de l’étudiant (SISE) - MESRI – Sous-direction des systèmes d’information et des études statistiques – SD – SIES.
 
@@ -1455,7 +1424,6 @@ Limites et biais connus :
 - Concernant le sous-indicateur relatif au taux de réussite en doctorat, la mesure propose une vision partielle de la réussite en doctorat puisqu’elle ne porte que sur les thèses soutenues et donc sur les doctorants ayant abouti sur le parcours en doctorat. Le sous-indicateur ne permet pas de statuer sur la réussite globale de l’ensemble des inscrits en doctorat puisque ne sont pas comptabilisés les doctorants n’ayant pas soutenu pour diverses raisons, qui ne sont d’ailleurs pas toujours significatives d’un échec dans le parcours de formation et peuvent relever par exemple d’une insertion professionnelle anticipée.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 43 -->
 
 #### INDICATEUR
 
@@ -1500,7 +1468,6 @@ La loi n°2018-166 du 8 mars 2018 relative à l’orientation et à la réussi
 Le déploiement de Parcoursup marque ainsi le passage d’une logique de gestion des flux à une démarche d’accompagnement des futurs étudiants dans le choix de la poursuite d’études la plus adaptée à leur profil et à leur projet. En effet, la nouvelle application ne constitue pas seulement un outil d’affectation dans les formations post-baccalauréat, mais vise à permettre à chacun d’intégrer la formation dans laquelle il a le plus de chances de réussite, au regard des attendus affichés par les responsables de ces formations et du regard porté par l’équipe pédagogique de la classe de terminale sur le parcours antérieur de l’élève et sur son projet de poursuite d’études. La mise en place de dispositifs d’accompagnement à l’université et la diversification des parcours prévue par l’arrêté du 30 juillet 2018 relatif au diplôme national de licence complètent ce dispositif, qui articule orientation et formation.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 La réforme fixée par le cadre national des formations (CNF, arrêté modifié le 7 août 2018 fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master), prévue par la loi n°2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche, place  les étudiants des cursus de licence générale et professionnelle au cœur des dispositifs de formation au moyen de quatre leviers : une meilleure information préalable à l’entrée en formation et une orientation s’appuyant sur des étapes clés de formation depuis le baccalauréat jusqu’au diplôme de premier cycle, la réorganisation des parcours de formation favorisant une progressivité des apprentissages, la rénovation de la pédagogie, ainsi que  la préparation à l'insertion professionnelle, dans le cadre, notamment, du contrat pédagogique pour la réussite étudiante.
 
@@ -1513,7 +1480,6 @@ Les taux de réussite en DUT (sous-indicateur 2.2.2), bien qu’en progression s
 Concernant la réussite en licence (sous-indicateur 2.2.3), la part des licences obtenues en trois ou quatre ans après une première inscription en L1 dans le total des licenciés s’est stabilisée en 2020 à 42,3 %, après avoir augmenté significativement en 2019 (42,2 % contre 39,6 % en 2017) confirmant une tendance haussière depuis 2012. Le renforcement de la politique d’orientation active, ainsi que la mise en place de moyens spécifiques en faveur des dispositifs d’encadrement pédagogique, de suivi plus personnalisé des étudiants (contrat de réussite pédagogique, directeurs des études) et des préparations aux réorientations dans des filières mieux adaptées devraient consolider encore cette tendance. La nouvelle organisation de la licence fondée sur le principe d’une spécialisation progressive, mais aussi sur la personnalisation des parcours (arrêté du 30 juillet 2018), devrait renforcer la réussite en donnant le temps à l'étudiant de préciser son projet professionnel et en facilitant les réorientations sans redoublement. Enfin, les conventions liant les lycées accueillant des sections de l’enseignement supérieur et les universités, introduites par l’article L. 612-3 du code de l’éducation, contribuent à la constitution de passerelles entre les différents parcours de formation disponibles dans une même académie.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 45 -->
 
 Par ailleurs, la réussite au niveau master (sous-indicateur 2.2.4) a connu une nouvelle augmentation (60,8 % en 2020, 58,2 % en 2019, 54,4 % en 2018). Cela est dû, en particulier, à la réforme du cycle master, qui garantit notamment à tout étudiant engagé dans le cursus d’accéder en master 2 sans repasser par un processus sélectif. Cette réforme, introduite à la rentrée 2017, confirme le master comme diplôme de deuxième cycle de l’enseignement supérieur, en cohérence avec l’architecture européenne des diplômes.
 
@@ -1549,7 +1515,6 @@ Les trois premiers sous-indicateurs relatifs à la « part de publications des 
 La reconnaissance scientifique (quatrième sous-indicateur) est exprimée par l’impact normalisé par domaine (IND) à deux ans des publications des opérateurs du programme. Cet indice pour une année n est défini par le nombre moyen de citations des publications des opérateurs du programme de l’année « n », normalisé par la moyenne des citations des publications mondiales de ce domaine. La valeur de l'indicateur pour une discipline (ou toutes disciplines) est obtenue comme une moyenne pondérée des valeurs pour chacun des domaines de recherche qui composent la discipline ou toutes disciplines. Lorsque l’indice est supérieur (respectivement inférieur) à 1, les publications des opérateurs du programme ont un impact supérieur (respectivement inférieur) à l’impact moyen des publications du monde.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 L’indicateur est calculé à partir de la moyenne triennale glissante du nombre de publications et de citations : la valeur en année n est la moyenne des nombres de publications et de citations constatés en n, n-1 et n-2.
 
@@ -1588,7 +1553,6 @@ Au niveau mondial, la légère érosion observée à partir de 2017 se poursuit 
 Le caractère compétitif du contexte et les efforts faits par d’autres États expliquent ces évolutions. Certains pays auparavant moins présents continuent de voir leur part de publications augmenter en nombre et en qualité, du fait  de leur participation accrue aux programmes internationaux et particulièrement européens.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 47 -->
 
 S'agissant de la reconnaissance scientifique des opérateurs du programme (quatrième sous-indicateur), l'analyse à deux ans est biaisée par le fait que la dynamique des publications est relativement lente, en particulier dans le secteur des sciences humaines et sociales (SHS) pour lequel l’indice de citation est également peu significatif de la production scientifique réelle et de son impact (notamment dans l’espace scientifique francophone). Le fléchissement observé depuis 2016 se poursuit en 2021.
 
@@ -1633,7 +1597,6 @@ Il est obtenu par le rapport entre :
 Les délais de collecte et de traitement par le service statistique national compétent font que la valeur de l’année n n’est disponible qu’en juillet n+2 et en analyse au RAP n+2.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 Il n'y a pas de données disponibles pour 2021 car les enquêtes portant sur ce millésime seront lancées en novembre 2022.
 
@@ -1692,7 +1655,6 @@ Les ressources contractuelles des équipes liées par des conventions conclues a
 Il est vraisemblable que les actions liées aux investissements d’avenir (IA) de façon générale, la mise en place des sociétés d'accélération du transfert de technologies (SATT) ou encore des Instituts Carnot en 2016, ont contribué au développement et à la consolidation de la culture de valorisation de la recherche au travers des relations avec les entreprises.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 49 -->
 
 #### OBJECTIF 5 – Renforcer l'ouverture européenne et internationale des établissements
 
@@ -1755,7 +1717,6 @@ Il est donc centré sur les flux de recrutement et non les stocks : il s’agit
 Limites et biais connus :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le périmètre de la population des professeurs d’université inclut la population des anciens maîtres de conférences. Si l’on exclut cette population, la part des enseignants-chercheurs de nationalité étrangère recrutés représente 20,7 % de l’ensemble des enseignants-chercheurs néo-recrutés en 2021.
 
@@ -1809,7 +1770,6 @@ L’arrêté ministériel du 6 janvier 2005 a permis d’assouplir sensiblement 
 Les co-publications internationales sont considérées comme des indicateurs fiables des collaborations scientifiques internationales. Les co-publications sont mesurées ici en compte de présence : le fait de co-signer suppose l’existence d’une relation entre laboratoires co-signataires indépendamment du nombre total de co-signataires. Toutefois, ce mode de décompte interdit d’additionner ou de soustraire différentes valeurs de l’indicateur (création de doubles comptes) et il produit des indicateurs plus susceptibles de fluctuations non significatives. A ce titre, il convient également de souligner la spécificité française. Alors que dans les autres pays de l’Union européenne et du monde, la recherche se fait essentiellement au sein des universités, en France, la recherche s’effectue dans les laboratoires conjoints des universités et des organismes de recherche.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 51 -->
 
 Pour l’année universitaire 2019/2020, on a recensé 1 167 premières inscriptions en doctorat pour une thèse en cotutelle internationale.
 
@@ -1855,7 +1815,6 @@ Certains établissements du programme 150 peuvent être impliqués dans un proje
 Commentaire :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le titre de l'indicateur « Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne » est modifié en « Présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne ». L’ancien titre pouvait porter à confusion car le « Taux de présence » recouvre une notion d'indicateur en tant que telle, qui est différente de celles que recouvrent les sous-indicateurs «  Taux de participation » et « Taux de coordination ».
 
@@ -1884,7 +1843,6 @@ Le programme « Horizon Europe » a pris sa suite en 2021, avec un retard dans l
 Si la performance française au programme-cadre de recherche et d’innovation (PCRI), entre le 7 e PCRI et le programme Horizon 2020 présente une stabilité en part relative, elle s’inscrit en hausse en montants absolus, traduisant ainsi une mobilisation accrue des communautés de R&I françaises. En effet, sur l’ensemble du programme Horizon 2020, les équipes nationales ont obtenu en moyenne 1,06 milliard € par an, à comparer aux 724 millions € par an captés dans le 7ème PCRI, soit une hausse de 46 %. Néanmoins, en termes relatifs, avec 11 % des financements obtenus, la France se situe en troisième position des pays bénéficiaires au programme Horizon 2020 derrière l’Allemagne (14,7 %) et la Grande-Bretagne (11,5 %). Certains pays, en particulier l’Espagne (quatrième bénéficiaire), connaissent une amélioration constante de leur performance depuis quinze ans. Le référendum sur la sortie du Royaume-Uni de l’Union européenne a entraîné une baisse de la participation du Royaume-Uni, bien que les conditions de participation des entités britanniques soient demeurées inchangées jusqu’à la fin du programme Horizon 2020. Cette baisse a affecté diversement la participation des autres États.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 53 -->
 
 Le retour français, insuffisant au regard de la place de la France dans la dépense intérieure européenne de R&D, n’est pas dû à l’insuffisance de qualité des projets déposés, mais à un nombre de dépôts proportionnellement plus faible que les meilleurs européens. En effet, le taux de succès (financement obtenu / financement demandé) des équipes françaises (15,9 %) est très supérieur à la moyenne (13,1 %).
 
@@ -1905,7 +1863,6 @@ Par ailleurs, l’augmentation de la coordination de projets collaboratifs const
 - un trophée des Étoiles de l’Europe qui récompense des chercheurs et leur équipes ayant achevé avec succès la coordination d’un projet collaboratif européen ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 - l’identification de bonnes pratiques dans la gestion des ressources humaines, en particulier la prise en compte de l’engagement européen dans le recrutement et la carrière des enseignants chercheurs ;
 
@@ -1949,7 +1906,6 @@ Le passage à la nouvelle nomenclature de mentions de master à partir de 2015 s
 En 2020, de nouveaux établissements publics expérimentaux se substituent à des universités et ComUE, et intègrent pour certains des établissements-composantes et leurs étudiants inscrits non pris en compte les années précédentes.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 55 -->
 
 #### INDICATEUR
 
@@ -2004,7 +1960,6 @@ Source des données :
 - Pour le second sous-indicateur, MESRI / DGESIP -DGRI /SD-SIES.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 Mode de calcul :
 
@@ -2043,7 +1998,6 @@ Après une forte baisse en 2020, la part des mentions à faible effectif en lice
 Concernant les licences (sous indicateur 6.1.1), la part des mentions enregistrant moins de 50 étudiants s’établit à 27 % (+0.9 point), et, bien qu’en légère hausse, s’inscrit dans la dynamique baissière au regard de la moyenne mobile des 5 dernières années, qui se situe autour de 29 %. En effet, après un cadrage fort de la nomenclature des mentions de licences en 2014, laquelle comprenait dans un premier temps 45 mentions de licences reconnues au niveau national, les dialogues contractuels conduits avec les établissements ont fait apparaître des besoins de plus en plus prégnants de créations de mentions spécifiques répondant aux besoins locaux des acteurs socio-économiques et donc à la stratégie de formation des établissements en lien avec son environnement. Ces mentions spécifiques, au nombre de 49 en 2021, ont donc dépassé le total des mentions nationales, mais répondent aux besoins de qualifications du 1 er cycle de l’enseignement supérieur.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 57 -->
 
 Sur le niveau master, la part des mentions enregistrant moins de 30 étudiants (sous indicateur 6.1.2) s’établit à 41,3 %, en augmentation de 3,2 points par rapport à 2020, mais inférieure à la prévision inscrite au PAP 2021 (49  %). Cette part des mentions de masters à faible effectif n’a fait qu’accroître depuis 2014 (sauf en 2020), 2014 étant l’année de la refonte de la nomenclature des mentions de masters, qui s’est concrétisée par la disparition des spécialités de master au profit des parcours types de formation. Il faut cependant tempérer cette légère augmentation en signalant que bon nombre de parcours ou de mentions comprennent des mutualisations d’UE communes, limitant de fait l’augmentation des volumes d’enseignement à la charge des établissements. Enfin, les établissements ont fortement développé sur le niveau master leur offre de formation en alternance, répondant ainsi à une demande croissante de cette modalité de formation de la part des étudiants et des employeurs. Le nombre de contrats d’apprentissage a plus que doublé entre 2015 et 2020. La charge de travail induite par l’accompagnement et le suivi pédagogique des étudiants, plus lourd en alternance, impose une limitation du nombre d’étudiants dans les formations (autour de 25 en général), faisant par voie de conséquence entrer ces formations dans le groupe des formations considérées comme des formations à faible effectif.
 
@@ -2066,7 +2020,6 @@ Les chiffres 2020 ont connu une progression inférieure à celle qui aurait pu �
 Concernant le sous indicateur 6.3.1, l’outil de collecte RT ESR, déployé depuis 2016, permet de déterminer le taux d’occupation des amphithéâtres et salles banalisées en vue d’une meilleure optimisation de leur utilisation et d’un taux d’occupation plus abouti.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2021 -->
 
 La DGESIP a lancé un travail de fiabilisation des données en mai 2021 et décembre 2021, ce qui a permis d’obtenir des chiffres plus précis.
 
@@ -2077,7 +2030,6 @@ Le pourcentage de sites secondaires dont le nombre d'étudiants est inférieur �
 Si chaque établissement détermine librement son offre territoriale de formation dans le cadre d’accréditations accordées par l’État, qui ne comportent pas la mention du site d’enseignement, les établissements sont incités par le ministère, notamment dans le cadre du dialogue contractuel, à la rationalisation de leurs implantations. À cet égard, les cahiers des charges des CPER 2015-2020 ont mis en avant les enjeux de mutualisation des équipements collectifs et de soutenabilité budgétaire de la stratégie patrimoniale, invitant les structures de coordination territoriale à porter des schémas directeurs immobiliers au niveau des sites. Dans le même sens, la mise en place du contrat de site à l’échelle académique voire inter-académique avec l’association à terme des collectivités territoriales doit conduire à mieux réguler cette situation grâce à la définition d’une stratégie de site partagée entre l’ensemble des acteurs.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Formations supérieures et recherche universitaire Programme n° 150 59 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2144,7 +2096,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Formations supérieures et recherche universitaire Programme n° 150 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2176,7 +2127,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Formations supérieures et recherche universitaire Programme n° 150 61 -->
 
 <!-- tableau id=p061-t136 pages=61 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -2236,7 +2186,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Formations supérieures et recherche universitaire Programme n° 150 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p062-t328 pages=62 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2268,7 +2217,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Formations supérieures et recherche universitaire Programme n° 150 63 -->
 
 <!-- tableau id=p063-t136 pages=63 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -2322,7 +2270,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Formations supérieures et recherche universitaire Programme n° 150 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p064-t164 pages=64 -->
 - **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
@@ -2370,7 +2317,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Formations supérieures et recherche universitaire Programme n° 150 65 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2400,7 +2346,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2449,7 +2394,6 @@ La fongibilité asymétrique technique de 94,84 M€ réalisée en 2021 a été
 Il est rappelé que ces mouvements de fongibilité asymétrique technique sur le programme 150 sont classiques et traduisent un décalage calendaire entre l'effectivité du passage de la paie d'un établissement sur le hors titre 2 et sa prise en compte en loi de finances. Si la consommation du titre 2 baisse fortement en 2021 par rapport à 2020, cela ne correspond pas à une baisse de la consommation des établissements mais à une simple bascule entre titres.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 67 -->
 
 <!-- tableau id=p067-t164 pages=67 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -2484,7 +2428,6 @@ Les décrets n° 2021-831 du 28 juin 2021 et n° 2021-1509 du 19 novembre 2021 o
 - 2,26 M€ de crédits en AE et CP reçus sur le P150 HT2 depuis le titre 2 du programme 214 « Soutien de la politique de l’éducation nationale » destinés au financement du rendez-vous salarial en faveur de l’attractivité de la médecine du travail (mesures catégorielles).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 ###### Virements entrants (+3 M€ en AE et CP)
 
@@ -2515,7 +2458,6 @@ Les décrets n° 2021-831 du 28 juin 2021 et n° 2021-1509 du 19 novembre 2021 o
 - 0,21 M€ de crédits hors titre 2 en AE et CP vers le programme 214 « Soutien de la politique de l’éducation nationale » destinés au financement du transfert de la subvention pour charges de service public (SCSP) des chancelleries de Versailles et de Lyon suite à leur dissolution.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 69 -->
 
 ##### Arrêté de répartition du 3 novembre 2021 (financement du rendez-vous salarial 2020)
 
@@ -2562,7 +2504,6 @@ Le montant des fonds de concours et attributions de produits rattaché en 2021 s
 - fonds 1-2-00609 (contribution exceptionnelle de tiers à la rénovation de l’immobilier de l’enseignement supérieur) : 0,27 M€ en AE et en CP.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 - aux attributions de produits du HCERES pour 0,43 M€ en AE et CP.
 
@@ -2612,7 +2553,6 @@ Les crédits mis en réserve n'ont pas été consommés.
 Le solde de la réserve de précaution, soit 18,87 M€ en AE et 23,58 M€ en CP, a été annulé par la loi de finances rectificative n°2021-1549 du 1er décembre 2021.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 71 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -2662,7 +2602,6 @@ La consommation 2021 s'établit à 5.502 ETPT légèrement sous ce plafond retra
 Le solde des transferts d'emplois de titre 2 inscrits au PLF 2021 s'établit à -213 ETPT et -14,80 M€ en AE et CP, dont 11 M€ de HCAS. S’y ajoute un transfert sortant de crédits sans emploi à hauteur de -0,35  M€ pour l’indemnitaire des DRRT.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 Les transferts d’emplois et de crédits se décomposent en :
 
@@ -2711,7 +2650,6 @@ NB: s'agissant de mouvements internes au programme P150,  les passages aux RCE 
 Du point de vue du titre 2, les trois passages aux RCE effectués en 2021 réduisent la ressource disponible de -1 243 ETPT et 90,84 M€, dont -59,47 M€ de HCAS. Ce retraitement figure en "corrections techniques " dans le tableau ci-dessus.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 73 -->
 
 <!-- tableau id=p073-t177 pages=73 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -2763,7 +2701,6 @@ Ce résultat se décompose en :
 Précision : la rubrique « Autres » regroupe des entités rattachées à l’administration centrale du MESRI n’ayant pas la qualité d’opérateurs de l’État, comme le Haut-conseil de l’évaluation de la recherche et de l’enseignement supérieur (HCERES), le bureau des longitudes, l’académie de médecine et l’Institut de France.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p074-t136 pages=74 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2819,7 +2756,6 @@ Les crédits de titre 2 apparaissent en baisse par rapport à 2020 (-53  M€ H
 A périmètre identique, l'exécution a augmenté d'environ +8 M€ HCAS  en 2021, en raison notamment du schéma d'emplois positif, des mesures catégorielles (notamment PPCR-RIFSEEP et LPR), des mesures du rendez-vous salarial de 2020 et du glissement vieillesse-technicité (GVT).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 75 -->
 
 Pour rappel (cf. supra), les changements de périmètre sont principalement:
 
@@ -2869,7 +2805,6 @@ Le socle d’exécution 2020 retraitée (i.e. l'exécution 2020 au format 2021) 
 Les retraitements correspondent principalement à la prise en compte des passages aux RCE et des dissolutions d'établissements en 2021. La ligne « impact des mesures de transfert et de périmètre 2021/2020 », d'un montant de - 61,20 M€ HCAS correspond notamment au transfert des crédits du T2 vers le HT2 en raison des passages aux RCE de l’École des chartes, de l'ÉNI de Saint-Étienne et de l'INSA de Lyon ainsi qu'au transfert au P214 des crédits de masse salariale des chancelleries dissoutes.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 La ligne « mesures catégorielles » correspond à l’ensemble des mesures statutaires et indemnitaires qui ont affecté le T2, au cours de l’année, avec notamment la revalorisation des enseignants chercheurs pour un montant de 2 M€, le PPCR – IFSE pour un montant de 0,9 M€.
 
@@ -2919,7 +2854,6 @@ En conséquence, seul le coût moyen figure dans le tableau ci-dessus.
 La mesure de convergence indemnitaire des services déconcentrés en Île-de-France figure dans les "autres variations" plutôt qu'en "mesures catégorielles".
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 77 -->
 
 ### Dépenses pluriannuelles
 
@@ -2970,7 +2904,6 @@ Le taux d’exécution du volet enseignement supérieur de cette génération de
 Pour le programme 150, le montant total des AE mises à disposition entre 2015 et 2020 pour cette génération de CPER est de 834,46 M€. Les CP mis en place entre 2015 et 2021 pour couvrir ces AE représentent un montant total de 529,57 M€ (dont 110,23 M€ consommés en 2021), soit un taux de couverture en CP des AE ouvertes de 63,5 %.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 Ces montants sont hors fonds de concours.
 
@@ -3011,7 +2944,6 @@ Les contrats de convergence et de transformation des collectivités d’Outre-me
 L’opération campus prometteur Paris-Est s’est traduite par la signature d’un contrat de partenariat par l’université Paris-Est-Marne-la-Vallée (UPEMV) le 25 juillet 2016 avec la société Univallée (groupement Demathieu et Bard immobilier / FIDEPPP2 / Demathieu et Bard groupe / IDEX énergie) pour une durée de 28 ans (36 mois de travaux et
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 79 -->
 
 25 ans d'exploitation). Le projet permet la rénovation thermique (mise à niveau des installations techniques, isolation des façades) du bâtiment Copernic de 25 000 m² sur le site de la cité Descartes et à moindre mesure à des aménagements fonctionnels. Une AE de 55,42 M€ a été ouverte en 2016 sur le programme 150 pour financer le coût de l’investissement de 43,3 M€ HT et du dédit.
 
@@ -3049,7 +2981,6 @@ La mise à disposition des locaux a été échelonnée entre 2018 et 2019. Le ve
 En 2021, la participation du MESRI au financement du PPP a représenté un montant de 1,47 M€ en CP pour la part investissement et un montant de 1,26 M€ en AE et CP dont 0,35 M€ au titre du fonctionnement et 0,91 M€ pour les frais financiers.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p080-t150 pages=80 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
@@ -3090,7 +3021,6 @@ Le projet a permis d’achever l’implantation de l’université dans la ZAC P
 Les redevances sont financées par crédits budgétaires depuis la livraison du premier bâtiment, intervenue en novembre 2011, du second bâtiment en mai 2012 et des deux derniers en septembre 2012.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 81 -->
 
 En 2021, la participation du MESRI au financement du PPP a représenté un montant de 4,23 M€ en CP pour la part investissement et un montant de 7,14 M€ en AE et CP dont 2,48 M€ au titre du fonctionnement et 4,66 M€ pour les frais financiers.
 
@@ -3131,7 +3061,6 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 Le contrat de partenariat « Laboratoire Magmas et Volcans - LMV » fait partie de l’Opération Campus Prometteur de Clermont-Ferrand. Il a été signé le 13 septembre 2013 avec le groupement GCC pour une durée d’exploitation de 25 ans.
 
@@ -3169,7 +3098,6 @@ La mise à disposition des locaux, effectuée de façon échelonnée à partir d
 En 2021, la participation du MESRI au financement du PPP a représenté un montant de 1,83 M€ en CP pour la part investissement et un montant de 1,66 M€ en AE et CP dont 0,85 M€ au titre du fonctionnement et 0,81 M€ pour les frais financiers.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 83 -->
 
 <!-- tableau id=p083-t150 pages=83 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
@@ -3212,7 +3140,6 @@ Le contrat de partenariat de Sorbonne université est un « PPP historique ».
 Le projet de reconstruction du site Sorbonne-Clignancourt situé rue Francis de Croisset dans le 18 e arrondissement de Paris a permis de porter les conditions d’enseignement de ce site au meilleur standard de qualité. Il a consisté en la démolition des bâtiments existants et la construction en deux phases d’un nouveau bâtiment de 21 000 m² qui abrite 8 amphithéâtres (dont un de 500 places), une bibliothèque de 4 500 m², un ensemble sportif de 1 500 m², un important pôle de musicologie et une cafétéria.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 Le coût d’investissement (hors crédits CPER de 12 M€) s’est élevé à 61,31 M€ dont 3,2 M€ pour la dépollution des sols et 4,4 M€ de premier équipement.
 
@@ -3254,7 +3181,6 @@ En 2021, la participation du ministère chargé de l'enseignement supérieur sur
 - 22,37 M€ en CP pour couvrir des loyers "investissement" (dotations en titre 7) ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 85 -->
 
 - 30,04 M€ en AE et CP au titre des frais financiers et fonctionnement (dotations en titre 3).
 
@@ -3284,7 +3210,6 @@ L’opération a été réalisée en plusieurs phases de travaux avec des mises 
 En 2021, la participation du MESRI au financement du PPP a représenté un montant de 6,17 M€ en CP pour la part investissement et un montant de 6,51 M€ en AE et CP dont 0,87 M€ au titre du fonctionnement et 5,64 M€ pour les frais financiers.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p086-t150 pages=86 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
@@ -3327,7 +3252,6 @@ Le contrat de partenariat du campus numérique de l’université européenne de
 Le projet UEB C@mpus a permis la mise en commun, entre tous les établissements publics d’enseignement supérieur bretons, de ressources destinées à l’enseignement et à la recherche au moyen d’un ensemble d’équipements numériques installés pour partie sur des sites existants et pour partie dans quatre nouveaux bâtiments construits dans le cadre du contrat de partenariat.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 87 -->
 
 L’État a financé sur le programme 150 uniquement le volet immobilier du contrat pour un montant d’investissement de 36,06 M€. L’AE de 41,06 M€ ouverte en 2013 correspond à ce montant augmenté du dédit de 5 M€. Le MESRI a couvert par ailleurs les frais de procédure et d’ingénierie pour un montant total de 2,14 M€.
 
@@ -3359,7 +3283,6 @@ La mise à disposition de locaux, intervenue entre mai et juin 2015, a impliqué
 En 2021, la participation du MESRI au financement du PPP a représenté un montant de 0,69 M€ en CP pour la part investissement et un montant de 0,94 M€ en AE et CP dont 0,09 M€ au titre du fonctionnement et 0,85 M€ pour les frais financiers.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p088-t164 pages=88 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3395,7 +3318,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le montant des restes à payer au 31/12/2021 est fixé à 999,7 M€.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 89 -->
 
 Ces restes à payer proviennent essentiellement de l’exécution de l’action 14 « immobilier » (pour 997,1 M€) qui se décomposent comme suit :
 
@@ -3414,7 +3336,6 @@ S’agissant de l’EPAURIF, il n’y plus de restes à payer à la suite d’un
 Le solde des restes à payer se répartit sur les autres actions.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -3454,7 +3375,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Les crédits versés au titre des subventions pour charges de service public pour l’action 01 «  Formation initiale et continue du baccalauréat à la licence » s’élèvent à 3 586,4 M€ en autorisations d’engagement et en crédits de paiement, soit +226,2 M€ par rapport à l’exécution 2020.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 91 -->
 
 Ils comprennent notamment les moyens alloués aux établissements d’enseignement supérieur au titre :
 
@@ -3503,7 +3423,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - crédits d’accompagnement (2,9 M€) pour la mise en œuvre de loi ORE (1,8 M€), pour le financement du volet 2 du dialogue stratégique et de gestion (0,2 M€) et pour des soutiens financiers exceptionnels du MESRI aux opérateurs (0,9 M€).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 En 2021, les moyens du plan de relance se sont ajoutés aux moyens budgétaires du programme pour financer la création de places supplémentaires dans les filières en tension et dans les formations paramédicales (48 M€) ainsi que les dispositifs de transformation pédagogique et numérique des enseignements (hybridation) (30,9 M€).
 
@@ -3547,7 +3466,6 @@ DEPENSE D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 93 -->
 
 DEPENSES DE FONCTIONNEMENT COURANT
 
@@ -3596,7 +3514,6 @@ Ces crédits récurrents ont été ventilés par grande catégorie d’opérateu
 - 21,5 M€ (17,7 %) financent notamment le fonctionnement « des autres opérateurs d’enseignement supérieur et de recherche » dont 6,7 M€ pour les écoles normales supérieures (ENS), 6,6 M€ pour les instituts d’études politiques (IEP) et la fondation nationale des sciences politiques (FNSP), 3,9 M€ pour le conservatoire national des arts et métiers (CNAM) et 1,8 M€ pour l’institut national des langues et civilisations orientales (INALCO). Les 2,5 M€ restants participent au financement du fonctionnement des opérateurs suivants : Collège de France, École des hautes études en sciences sociales (EHESS), Muséum national d’histoire naturelle (MNHN), École nationale des arts et techniques du théâtre (ENSATT), École nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), École pratique des hautes études (EPHE), institut d’administration des entreprises de Paris (IAE) et Paris-Dauphine ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 - 0,5 M€ (0,4 %) ont été octroyés aux opérateurs de soutien à l'enseignement supérieur et à la recherche.
 
@@ -3643,7 +3560,6 @@ DEPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 95 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3684,7 +3600,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 0,8 M€ (2,5 %) pour le financement des communautés d’universités et d’établissements (ComUE).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 DEPENSES D’INTERVENTION
 
@@ -3728,7 +3643,6 @@ DEPENSE D’INVESTISSEMENT
 0,06 M€ en AE et CP ont été imputés par erreur par un rectorat sur l’action 04 en lieu et place de l’action 14.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 97 -->
 
 TRANSFERTS AUX AUTRES COLLECTIVITES
 
@@ -3761,7 +3675,6 @@ Les crédits exécutés en 2021 (90,1 M€ soit +8,4 M€ par rapport à 2020)
 - 14,6 M€ au bénéfice de 4 associations (FORMIRIS, ADAAE, ISLRF et Campus FSJU, ex NEHER) qui assurent la formation des enseignants et la mise en place des masters destinés aux métiers de l’enseignement. En application de l’article L. 914-1 du code de l’éducation, la formation des enseignants de l’enseignement privé est ainsi financée par l’État aux mêmes niveaux et dans les mêmes limites que celle des enseignants de l’enseignement public, dans le cadre de conventions passées avec les organismes de formation. Ces conventions ont été signées en 2014, le montant de la subvention étant fixé chaque année par voie d’avenant assorti d’une annexe financière. Dans ce cadre, sont pris en compte, au titre de la formation initiale, les effectifs étudiants inscrits dans les masters destinés aux métiers de l’enseignement. La subvention accordée à l’association FORMIRIS tient compte également de la rémunération des tuteurs et des stagiaires bénéficiant d’un contrat ou d’un agrément provisoire.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 L’année 2021 a été marquée par un nouveau modèle de répartition visant à objectiver les subventions aux EESPIG avec une part fixe, principale, et une part complémentaire, variable. La part fixe, selon un critère quantitatif, est fondée sur l’évolution des effectifs étudiants, d’une année à l’autre. La part variable est établie sur des critères qualitatifs, correspondant aux priorités nationales de l’enseignement supérieur, telles que l’encadrement du corps enseignant, la recherche, la politique sociale et la participation de l’établissement à la politique de sites.
 
@@ -3800,7 +3713,6 @@ DEPENSES DE FONCTIONNEMENT COURANT
 0,004 M€ en CP et 0,012 M€ en AE ont été engagés et payés en frais de représentations.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 99 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3835,7 +3747,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 5 M€ au titre du soutien au réseau documentaire : un certain nombre d’établissements ont bénéficié d’une aide directe du ministère pour les soutenir sur des opérations ponctuelles autour de la valorisation des collections scientifiques des collections de recherche. Les aides de ce type (ponctuelles ou pluriannuelles) ont vocation à être prises en charge par le GIS CollEx-Persée, qui est désormais mis en place et doit devenir l’opérateur pour soutenir les politiques de développement et de valorisation des collections d’excellence, intéressant l’ensemble de la communauté de la recherche, pour mieux répondre aux enjeux en favorisant la mutualisation. C’est dans ce cadre que seront portés les soutiens au signalement des collections, les soutiens au développement des collections d’excellence (les anciens CADIST, centres d’acquisition et de diffusion de l’information scientifique et technique), le soutien au développement de services aux chercheurs, ainsi que les plans de conservation partagés des collections de périodiques et leur valorisation ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 - 0,8 M€ au titre du développement des collections numériques : dans ce cadre, l’agence bibliographique de l’enseignement supérieur (ABES) bénéficie de ces crédits pour porter différents groupements de commande qui contribuent à la montée en charge de la constitution de collections numériques ;
 
@@ -3850,7 +3761,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 0,3 M€ au titre de la réécriture du système d’information statistique sur l’activité des bibliothèques universitaires, comprenant les développements, l’exploitation, l’hébergement et l’assistance au maître d’ouvrage.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 101 -->
 
 DEPENSES D’INTERVENTION
 
@@ -3896,7 +3806,6 @@ DEPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3953,7 +3862,6 @@ Les crédits de masse salariale, de fonctionnement récurrent et d’accompagnem
 - Des crédits de masse salariale (0,3 M€) pour le financement des moyens humains du MNHN.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 103 -->
 
 - L'établissement public du musée du quai Branly Jacques Chirac (EPMQBJC) : 22,2 M€
 
@@ -3986,7 +3894,6 @@ DEPENSES D’OPERATIONS FINANCIERES
 Une dotation en fonds propres de 0,26 M€ a été versé l’établissement public du musée du quai Branly - Jacques Chirac (EPMQBJC) au titre des acquisitions 2021.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p104-t161 pages=104 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 14 – Immobilier
@@ -4040,7 +3947,6 @@ Une dotation en fonds propres de 0,26 M€ a été versé l’établissement pu
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 105 -->
 
 Le tableau ci-dessous présente les crédits hors titre 2 de l'action 14, retraité des éventuelles erreurs d'imputation constatées.
 
@@ -4069,7 +3975,6 @@ CPER - CONTRATS DE PLAN ETAT-REGION 2015-2020 et CONTRATS DE PLAN-REGION 2021-2
 L’exécution des contrats État-Régions est détaillée dans la partie consacrée aux éléments transversaux - «  grands projets transversaux et crédits contractualisés ».
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 Pour l’exercice 2021, le montant d’AE engagées (sur AE affectées non engagées et AE nouvelles) au titre des CPER et contrats de convergence et de transformation des DROM s’élève à 106,90 M€. Le total des CP consommés au titre de ces contrats, y compris les fonds de concours rattachés en 2021 ou reportés, est de 128,05 M€.
 
@@ -4102,7 +4007,6 @@ Des montants de 0,04 M€ en AE et 0,1 M€ en CP consommés en crédits d’i
 Les crédits alloués pour les constructions hors CPER (hors PPP, campus budgétaires et CHUNGP) ont été consommés à hauteur de 27,95 M€ en AE et 23,23 M€ en CP comme suit :
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 107 -->
 
 - sur le titre 3 : 2,62 M€ en AE et 2,82 M€ en CP, correspondant essentiellement :
 
@@ -4139,7 +4043,6 @@ En 2021, la consommation au titre du CHUNGP s’élève à 31,32 M€ en AE et 
 - 29,62 M€ en AE et 32,86 M€ en CP de crédits d’investissement au titre des acquisitions foncières ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 - 3,33 M€ en CP en dotations en fonds propres pour les études menées par le porteur de l’opération, l’université de Paris.
 
@@ -4190,7 +4093,6 @@ Ces crédits ont été versés en subvention pour charges de service public à l
 - Crédits d’accompagnement : 15,57 M€ en AE et en CP qui se décomposent comme suit :
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 109 -->
 
 - 14,91 M€ en AE et CP, versés en subventions pour charge de service public, qui correspondent à la participation que le MESRI a versée afin d’accompagner des établissements publics d’enseignement supérieur qui ont recours à des locations de locaux pour pallier des surfaces insuffisantes ou pour reloger provisoirement des activités lors de travaux de réhabilitation lourde. Parmi les établissements soutenus à ce titre, on peut citer, les universités Paris 1 et Paris 2, l’UPEC, l’UT Paris-Dauphine, l’ENS Louis Lumière, l’EPHE et l’EHESS ;
 
@@ -4223,7 +4125,6 @@ Par ailleurs, un retrait d’engagement a été effectué à hauteur de 4,03 M�
 MISE EN SÉCURITÉ DES ÉTABLISSEMENTS D’ENSEIGNEMENT SUPÉRIEUR : 24,23 M€ en AE et en CP
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 Depuis 2019, l’enveloppe destinée à la mise en sécurité permet d’accompagner les établissements dans le financement de travaux de mise en sécurité réglementaire et de sécurisation des locaux. L’enveloppe allouée en 2021 d’un montant total de 24,23 M€ a permis d’accompagner 99 établissements dans le financement de leurs besoins urgents de mise en sécurité et de sûreté, recensés dans le cadre d’un recensement réalisé mi 2020 par le MESRI pour la période 2021-2022.
 
@@ -4255,7 +4156,6 @@ Ces dotations ont été versées en 2021 en subventions pour charges de service 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 111 -->
 
 <!-- tableau id=p111-t152 pages=111 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4309,7 +4209,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Les crédits versés au titre des subventions pour charges de service public de l’action 15 «  Pilotage et support du programme » s’élèvent à 1 422,8 M€ en autorisations d'engagement et en crédits de paiement.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 Ils comprennent notamment les moyens alloués aux établissements d’enseignement supérieur au titre de la montée en puissance de loi de programmation de la recherche (mesures RH : 5,7 M€) et des mesures sociales liées à la crise sanitaire : dispositif de tutorat (2,35 M€), accompagnement psychologique des étudiants (3,94 M€), tests COVID (9,7 M€).
 
@@ -4346,7 +4245,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 1,5 M€ (0,9 %) contribuent au fonctionnement de Campus France ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 113 -->
 
 - 0,5 M€ (0,3 %) participent au fonctionnement des communautés d'universités et d'établissements dont 0,2 M€ à la ComUE Paris Lumières, 0,2 M€ à la ComUE de Toulouse et 0,1 M€ à la ComUE de Lyon.
 
@@ -4395,7 +4293,6 @@ DEPENSES D’INVESTISSEMENT
 0,13 M€ en CP ont été consommés par le service à compétence nationale Parcoursup, notamment pour la fourniture d’infrastructures informatiques.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 DEPENSE D'INTERVENTION
 
@@ -4429,7 +4326,6 @@ DEPENSES D’OPERATIONS FINANCIERES
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 115 -->
 
 <!-- tableau id=p115-t152 pages=115 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4478,7 +4374,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 0,2 M€ pour les communautés d’universités et d’établissements.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 ##### - crédits de fonctionnement (149,5 M€) répartis comme suit :
 
@@ -4507,7 +4402,6 @@ DEPENSES D’INTERVENTION
 0,5 M€ ont été versés au titre de la participation financière du ministère de l’enseignement supérieur, de la recherche et de l’innovation à l’École supérieure de physique et chimie industrielles (ESPCI) de la ville de Paris.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 117 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4583,7 +4477,6 @@ DEPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p118-t609 pages=118-119 -->
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiements |
@@ -4627,7 +4520,6 @@ DEPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 119 -->
 
 Les données figurant dans le premier tableau ci-dessus, "Récapitulation des crédits alloués aux opérateurs de l’État» proviennent du système d'information financier de l’État, Chorus, après regroupement automatisé des données individuelles de chaque établissement par catégorie d’opérateur en utilisant le numéro SIREN.
 
@@ -4636,7 +4528,6 @@ Les éléments d’exécution figurant dans le second tableau ci-dessus provienn
 Les écarts constatés entre ces deux tableaux résultent notamment de cette automatisation qui peut conduire à ne pas prendre en compte les différents changements de périmètre opérés sur chaque catégorie d’opérateurs du programme 150 (fusion d’établissements expérimentaux, avec le cas échéant des établissements composants conservant leur personnalité morale…).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 ##### 1- Présentation des données d’exécution 2021 des crédits alloués aux opérateurs de l’État par le programme 150 :
 
@@ -4685,7 +4576,6 @@ Les données des comptes financiers 2021 des opérateurs du programme 150 qui fi
 Par ailleurs, des écarts peuvent apparaître entre le montant total des dotations de l’État présenté dans les tableaux de financement de l’État et le montant des dotations inscrit au compte de résultat des établissements. Ces écarts peuvent résulter des procédures et des méthodes qui sont retenues par les établissements pour l’enregistrement de certaines opérations dans leur comptabilité (rattachement définitif aux exercices comptables de certains produits et charges). Ils s’expliquent également par une origine différenciée des sources d’information avec, d’une part, les montants de SCSP, de dotations en fonds propres et de transferts des tableaux de financement de l’État qui proviennent de données automatiquement intégrées dans l’outil TANGO à partir d’extractions de Chorus, d’autre part, le montant des subventions de l’État inscrit au compte de résultat des établissements qui est fourni par l’enquête PAP / RAP.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 121 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4732,7 +4622,6 @@ Pour l’année 2021, 187 240 ETPT ont été rémunérés par les opérateurs :
 La réalisation totale des emplois sous plafond État atteint 156 965 ETPT en 2021, correspondant à une sous-consommation de 9 164 ETPT contre 10 270 en 2020. Cette sous-consommation concerne majoritairement la catégorie d’opérateur universités et assimilés (9 126 ETPT).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2021 -->
 
 Plusieurs facteurs cumulatifs peuvent expliquer la sous-consommation du plafond d’emplois par les universités. De façon structurelle, un taux de vacance frictionnel des emplois est constaté. Si le taux de vacance est faible à l’échelle de chaque établissement pris isolément, le cumul de ces vacances frictionnelles pour l’ensemble des opérateurs du programme 150 est significatif.
 
@@ -4773,7 +4662,6 @@ Le solde des transferts T2/T3 (1 243) correspond aux opérations relatives à :
 - l'intégration de l'École nationale d'ingénieurs de Saint-Étienne au sein de l'École centrale de Lyon au 1er janvier 2021 (+ 115 ETPT).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 123 -->
 
 <!-- tableau id=p123-t152 pages=123 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -4790,7 +4678,6 @@ Le solde des transferts T2/T3 (1 243) correspond aux opérations relatives à :
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -4883,10 +4770,8 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 125 -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 Précisions méthodologiques relatives au tableau des établissements RCE :
 
@@ -5080,7 +4965,6 @@ Il s'agit du total des plafonds d'emplois notifiés aux établissements RCE à l
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 Les données présentées dans le tableau ci-dessus sont issues d’une extraction du système d'information financière Chorus regroupant de manière automatisée les données relatives à chaque catégorie d’opérateurs en corrigeant les erreurs de regroupement.
 
@@ -5098,7 +4982,6 @@ Sur la base du suivi interne de la direction générale de l’enseignement sup�
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 131 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -5150,7 +5033,6 @@ Au cours de l’année 2021, la catégorie Universités et assimilés présente�
 Les produits de fonctionnement s’établissent à 15 151 M€ (+ 2,5 % par rapport au budget initial 2021). Les principaux écarts constatés au regard des prévisions portent sur une augmentation de la SCSP (+ 644,3 M€) et une diminution des autres subventions (- 365,4 M€). L'augmentation de la SCSP est liée, pour l'essentiel, à la notification des crédits de la LPR et du plan de relance postérieurement à l'adoption des budgets initiaux.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 Le total des charges de fonctionnement s’établit à 14 750 M€. Le taux d’exécution est de 99,7 % au regard des budgets initiaux 2021, principalement porté par les dépenses de personnel 11 311 M€ (représentant 77 % des charges).
 
@@ -5190,7 +5072,6 @@ Le total des emplois (dépenses d’investissement) s’établit à 2 354 M€
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 133 -->
 
 <!-- tableau id=p133-t130 pages=133 -->
 - **Unité** : (en milliers d'euros)
@@ -5261,7 +5142,6 @@ Le total des emplois (dépenses d’investissement) s’établit à 2 354 M€
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p134-t446 pages=134 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5301,7 +5181,6 @@ Le total des emplois (dépenses d’investissement) s’établit à 2 354 M€
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 135 -->
 
 Le solde budgétaire des universités et assimilés est excédentaire de 309,8 M€. Les recettes s’élèvent à 14 909 M€, composées de 13 970 M€ de recettes globalisées (soit 93,7 % des recettes totales) et de 939 M€ de recettes fléchées (6,3 % des recettes), soit des recettes qui doivent faire l’objet d’une justification de l’utilisation des fonds (notamment pour les conventions ou contrats de recherche). La SCSP représente la recette majoritaire avec 11  455 M€ (soit 77 % des recettes). Les recettes propres (fléchées et non fléchées) représentent 1 515 M€ soit 10,2 %.
 
@@ -5340,7 +5219,6 @@ La hausse des consommations d’emplois hors plafond (+ 2 229 ETPT) s’explique
 En 2021, la catégorie "Écoles et formations d'ingénieurs" a regroupé 33 établissements, dont 26 ayant accédé aux responsabilités et compétences élargies (RCE).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 ##### Précisions sur les données d'exécution 2021
 
@@ -5385,7 +5263,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 137 -->
 
 <!-- tableau id=p137-t149 pages=137-138 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5467,14 +5344,12 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 Les données dans le tableau ci-dessus sont issues d’une extraction du système d'information financière Chorus, qui regroupe de manière automatisée les données relatives à chaque catégorie d’opérateurs, en corrigeant les erreurs de regroupement.
 
 Sur la base du suivi interne de la direction générale de l’enseignement supérieur et de la recherche (DGESIP), les crédits versés par le P150 pour l’exercice 2021 s’élèvent pour la catégorie Écoles et formation d’ingénieurs à 806,7  M€ en AE et en CP.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 139 -->
 
 <!-- tableau id=p139-t114 pages=139 -->
 - **Titre** : Réalisation 2021
@@ -5531,7 +5406,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 Au titre de l’année 2021, la catégorie des Écoles d’ingénieurs affiche un résultat positif de 49,3  M€, une capacité d’autofinancement de 91,7 M€ et un apport au fonds de roulement de 36,6 M€.
 
@@ -5577,7 +5451,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 150 M�
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 141 -->
 
 <!-- tableau id=p141-t130 pages=141 -->
 - **Unité** : (en milliers d'euros)
@@ -5648,7 +5521,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 150 M�
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p142-t494 pages=142 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5688,7 +5560,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 150 M�
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 143 -->
 
 Le solde budgétaire pour les Écoles et formations d’ingénieurs est excédentaire de 51,3 M€.
 
@@ -5723,7 +5594,6 @@ Cette augmentation s’explique par la somme des opérations budgétaires (solde
 L’augmentation des consommations sous plafond État (+ 1 025 ETPT) et hors plafond (+ 341 ETPT) dans la catégorie des « Écoles et formations d’ingénieurs » découle principalement de l’accession aux responsabilités et compétences élargies de l'INSA de Lyon au 1er janvier 2021, d’une part et d’autre part, de l'intégration de l’École nationale d'ingénieurs de Saint-Étienne au sein de l'École Centrale de Lyon au 1er janvier 2021.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 #### OPÉRATEUR Autres opérateurs d'enseignement supérieur et de recherche
 
@@ -5759,7 +5629,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 145 -->
 
 <!-- tableau id=p145-t149 pages=145-147 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5891,12 +5760,10 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 147 -->
 
 Les données dans le tableau ci-dessus sont issues d’une extraction du système d'information financière Chorus, qui regroupe de manière automatisée les données relatives à chaque catégorie d’opérateurs, en corrigeant les erreurs de regroupement.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 Sur la base du suivi interne de la direction générale de l’enseignement supérieur et de la recherche (DGESIP), les crédits versés par le P150 pour l’exercice 2021 s’élèvent pour la catégorie Autres opérateurs d’enseignement supérieur et de recherche à 870,7 M€ en AE et en CP, se répartissant de la manière suivante :
 
@@ -5936,7 +5803,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 149 -->
 
 <!-- tableau id=p149-t141 pages=149 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -5977,7 +5843,6 @@ Le total des dépenses d’investissement (total des emplois) s’établit à 16
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p150-t144 pages=150 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6068,7 +5933,6 @@ Le total des dépenses d’investissement (total des emplois) s’établit à 16
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 151 -->
 
 <!-- tableau id=p151-t705 pages=151-152 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6090,7 +5954,6 @@ Le total des dépenses d’investissement (total des emplois) s’établit à 16
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p152-t250 pages=152 -->
 - **Unité** : (en milliers d'euros)
@@ -6139,7 +6002,6 @@ Le tableau de l’équilibre financier présente un abondement de trésorerie de
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 153 -->
 
 L’augmentation des consommations sous plafond État (+ 186 ETPT) et hors plafond (+ 123 ETPT) dans la catégorie des « Autres opérateurs d’enseignement supérieur et de recherche) découle principalement de l’accession aux responsabilités et compétences élargies de l'École nationale des Chartes (125 ETPT) au 1er janvier 2021.
 
@@ -6201,7 +6063,6 @@ Concernant les subventions notifiées aux établissements, il convient de se ré
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 Les données dans le tableau ci-dessus sont issues d’une extraction du système d'information financière Chorus, qui regroupe de manière automatisée les données relatives à chaque catégorie d’opérateurs, en corrigeant les erreurs de regroupement.
 
@@ -6217,7 +6078,6 @@ Sur la base du suivi interne de la direction générale de l’enseignement sup�
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 155 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -6269,7 +6129,6 @@ Les produits de fonctionnement s’établissent à 397,4 M€. Le taux d’exé
 Le total des charges de fonctionnement s’établit à 384,4 M€. Le taux d’exécution s’élève à 77 % par rapport au budget initial. Ce pourcentage s’explique par la diminution du fonctionnement autre que les charges de personnel (-114,8 M€).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 Le total des ressources permettant de financer les investissements s’élève à 42 M€, soit une augmentation de 104 % par rapport au budget initial.
 
@@ -6323,7 +6182,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 31 M�
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 157 -->
 
 <!-- tableau id=p157-t141 pages=157 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6387,7 +6245,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 31 M�
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 Le solde budgétaire pour les autres opérateurs d’enseignement supérieur et de recherche (AOESR) est excédentaire de 87,4 M€.
 
@@ -6420,7 +6277,6 @@ Le tableau de l’équilibre financier présente un abondement de la trésorerie
 Les consommations d’emplois sont restées stables en 2021 concernant la catégorie des opérateurs de soutien à l’enseignement supérieur et la recherche.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 159 -->
 
 #### OPÉRATEUR EPAURIF - Établissement public d'aménagement universitaire de la région Île-de-France
 
@@ -6467,7 +6323,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p160-t164 pages=160 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6512,7 +6367,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 161 -->
 
 <!-- tableau id=p161-t130 pages=161 -->
 - **Unité** : (en milliers d'euros)
@@ -6576,7 +6430,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p162-t127 pages=162 -->
 - **Unité** : (en milliers d'euros)
@@ -6626,7 +6479,6 @@ En 2021, il existe 9 ComUE : Normandie Université, Université de Bourgogne Fra
 Les données d'exécution budgétaire et financière pour l'année 2021, qui sont présentées dans le volet « opérateurs » du RAP 2021, sont provisoires car les établissements n'avaient pour la plupart pas encore approuvé leur compte financier 2021 au moment de l'enquête déclarative PAP-RAP. Les échéances du vote des comptes financiers et de certification des comptes dans les établissements ayant accédé aux RCE sont en effet plus tardives que la production du RAP. Par conséquent, l'analyse de ces données doit être réalisée avec prudence.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 163 -->
 
 Concernant les subventions notifiées aux établissements RCE, il convient de se référer en priorité au tableau infra (qui n'inclut toutefois pas les subventions versées aux établissements non RCE) ainsi qu'au tableau "Financement de l'État".
 
@@ -6696,7 +6548,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 Les données dans le tableau ci-dessus sont issues d’une extraction du système d'information financière Chorus, qui regroupe de manière automatisée les données relatives à chaque catégorie d’opérateurs, en corrigeant les erreurs de regroupement.
 
@@ -6712,7 +6563,6 @@ Sur la base du suivi interne de la direction générale de l’enseignement sup�
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 165 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -6766,7 +6616,6 @@ Le total des charges de fonctionnement s’établit à 111,5 M€, soit un taux
 Le total des ressources permettant de financer les investissements s’élève à 51,5 M€.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 Le total des emplois, comprenant les dépenses d’investissement s’établissent à 76,7 M€.
 
@@ -6822,7 +6671,6 @@ Le total des emplois, comprenant les dépenses d’investissement s’établisse
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 167 -->
 
 <!-- tableau id=p167-t141 pages=167 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6871,7 +6719,6 @@ Le total des emplois, comprenant les dépenses d’investissement s’établisse
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p168-t162 pages=168 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6933,7 +6780,6 @@ Le solde budgétaire de la catégorie ComUE est déficitaire de 56 M€. Un pr�
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2021 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 169 -->
 
 La consommation d’emplois sous plafond pour la catégorie des « communautés d’universités et d’établissements » s'établit à -227 ETPT. En raison d'erreurs d’imputation dans l’application OREMS pour la ComUE de Toulouse, la consommation du plafond d'emplois État était cependant majorée de 122 ETPT en 2020 et la consommation hors plafond minorée d'autant. En retraitant cette erreur, l'augmentation des consommations d'emplois sous plafond s'élève donc à 349 ETPT en 2021.
 
@@ -6944,7 +6790,6 @@ La consommation d’emplois sous plafond pour la catégorie des « communauté
 # PROGRAMME 231 : Vie étudiante
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Vie étudiante Programme n° 231 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6975,7 +6820,6 @@ Les plafonds d’attribution des aides spécifiques ont augmenté depuis le mois
 Le 10 mars 2021, la ministre de l’enseignement supérieur, de la recherche et de l’innovation a annoncé la prolongation du gel des loyers dans les résidences CROUS jusqu’à la fin de l’année universitaire 2021-2022.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 231 Vie étudiante 173 -->
 
 Par ailleurs, pour lutter contre la précarité menstruelle, en février 2021, l’annonce a été faite de l’installation de 1  500 distributeurs de protections périodiques gratuites partir de la rentrée 2021 dans les résidences universitaires des CROUS et dans certains espaces de restauration universitaire. L’objectif a été ajusté à 963 distributeurs.
 
@@ -7000,7 +6844,6 @@ Pendant la période de la crise sanitaire, la CVEC a été particulièrement mob
 Le versement de la CVEC a en outre permis l’organisation ou l’accès à moindre coût voire gratuitement à des évènements sportifs et culturels. Elle a également permis l’augmentation de l’amplitude horaire des bibliothèques.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Vie étudiante Programme n° 231 Bilan stratégique PLR 2021 -->
 
 ##### L’optimisation des usages de la CVEC pour contribuer à améliorer les conditions de vie étudiante des étudiants
 
@@ -7033,7 +6876,6 @@ Ainsi, si l’activité des services a légèrement fléchi en 2021, elle est re
 En 2021, le MESRI, et le ministère des solidarités et de la santé ont fait le choix de rattacher le Centre National d’Appui à la qualité de vie des étudiants en santé à la DGESIP (département de la qualité de la vie étudiante) en co-pilotage avec la DGOS.  Son fonctionnement repose sur la gestion d’une plateforme d’écoute téléphonique.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 231 Vie étudiante 175 -->
 
 ##### Le soutien à la création et à la rénovation de logements destinés aux étudiants
 
@@ -7062,7 +6904,6 @@ Les Rencontres nationales sur l’action culturelle et artistique ont été main
 Pour rendre le dispositif plus lisible, une cartographie des établissements proposant le statut d’étudiant artiste a été réalisée. Elle est disponible sur le site Etudiant.gouv.fr.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie étudiante Programme n° 231 Bilan stratégique PLR 2021 -->
 
 Par ailleurs, le ministère chargé de l’enseignement supérieur participe au développement de l’éducation artistique et culturelle au sein du Haut conseil à l’éducation artistique et culturelle et plus globalement à un certain nombre d’actions portées par le ministère de la Culture (Nuit de la Lecture, valorisation des œuvres du 1  % artistique dans le cadre des JACES, etc.).
 
@@ -7089,7 +6930,6 @@ Ce bilan positif de la procédure 2021 a été partagé avec la commission Éduc
 L’attribution de délégations annuelles de crédits spécifiques pour la mise en place d’aides directes a permis de soutenir l’accompagnement des étudiants en situation de handicap: 87,7 % d’entre eux bénéficient aujourd’hui d'un plan d’accompagnement formalisé pour le suivi des études défini et mis en œuvre par le dispositif handicap de l’établissement et près de 95,3 % bénéficient d’un aménagement des modalités de passation des examens.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 231 Vie étudiante 177 -->
 
 L’accompagnement du MESRI et l’engagement des établissements ont permis de faire progresser l’adoption de schémas directeurs handicap (SDH) dans les universités : en juillet 2021, 81  % (54) des universités ont adopté un SDH alors qu’elles étaient 70 % en 2018.
 
@@ -7114,7 +6954,6 @@ Afin de renforcer le principe d’un examen des dossiers fondé sur les caracté
 Pour l'année 2019-2020, le taux de passage des néo-bacheliers en 2 e année de licence est de 53,8 % contre 41 % pour 2016-2017. Cette hausse est, – hors impact de la crise sanitaire sur les modalités d’évaluation–, directement liée à la loi ORE avec un changement de structure de la population en 1ère année de licence et le bénéfice des accompagnements pédagogiques à l'égard des entrants à l'université.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie étudiante Programme n° 231 Bilan stratégique PLR 2021 -->
 
 La mise en place d’un pourcentage minimal d'élèves boursiers fixé par le recteur pour l'accès aux formations en tension, est un véritable outil destiné à renforcer la démocratisation de l’accès à l‘enseignement supérieur, dans un contexte marqué par de fortes inégalités, souvent préexistantes à l’entrée dans l’enseignement supérieur. En 2021, on estime à plus de 13 000 le nombre de boursiers pour lesquels le système des taux boursiers a été décisif Progressivement, la proportion de boursiers candidats augmente et se rapproche du pourcentage de boursiers parmi les lycéens (plus grande confiance des candidats boursiers). Pour la session 2021, 91,4 % des lycéens boursiers ont reçu une proposition d’admission d’une formation supérieure, soit 145 230 candidats. La part des lycéens boursiers qui ont reçu une proposition d’admission se stabilise ainsi au niveau atteint en 2020, soit plus de neuf sur 10. L’application des taux boursiers permet d’augmenter le nombre de lycéens admis dans l’enseignement supérieur et de garantir ainsi une diversité sociale dans l’ensemble des formations disponibles, y compris les plus sélectives telles que Sciences Po Paris et les écoles nationales vétérinaires, deux formations d’excellence qui ont intégré Parcoursup en 2021.
 
@@ -7143,7 +6982,6 @@ La mise en place d’un pourcentage minimal d'élèves boursiers fixé par le re
 ##### INDICATEUR 3.1 : Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 179 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7200,7 +7038,6 @@ Source des données  : sous-direction des systèmes d’information et des étu
 Mode de calcul : Nombre d'étudiants dont le parent référent, déclaré par l’étudiant, appartient aux catégories socio-professionnelles « employés » ou « ouvriers » suivant le cursus de formation rapporté au nombre total d'étudiants suivant le cursus de formation, sur le champ des universités et établissements assimilés.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2021 -->
 
 Les étudiants pour lesquels les catégories socioprofessionnelles ne sont pas renseignées ne sont pas pris en compte (11  % en 2020-2021, 9 % en cursus licence, 15 % en cursus master et 17 % en cursus doctorat).
 
@@ -7261,7 +7098,6 @@ Mode de calcul  : le calcul s’effectue sur la France métropolitaine et les d
 ##### Indicateur 1-1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 181 -->
 
 Les données affichées sont provisoires. Cet indicateur est établi à partir de l’enquête emploi de l’INSEE qui recalcule chaque mois de juin de nouvelles pondérations afin de les caler sur les résultats définitifs du recensement de la population alors disponible. Compte tenu du mode de recensement, l'enquête emploi 2017 n’a été définitive qu'en juin 2021 par exemple. Les révisions ont cependant toujours été négligeables pour le calcul de cet indicateur.
 
@@ -7282,7 +7118,6 @@ La politique engagée par le MESRI avec le lancement du Plan Étudiants dès la 
 Les différentes mesures déployées depuis 2018 contribuent à soutenir davantage les élèves dans leur réflexion sur leur projet professionnel et personnel en inscrivant celle-ci dans un temps plus long au lycée grâce notamment à la désignation de deux professeurs principaux pour assurer un accompagnement individuel de chacun, à l’instauration de semaines de l’orientation au lycée et à l’examen approfondi du projet d’orientation des élèves par le conseil de classe. Par ailleurs, pour soutenir leur ambition et les accompagner vers un choix éclairé de poursuite d’études et vers la réussite, la refonte de la procédure de préinscription et la mise en place de l’outil Parcoursup permet de leur fournir les informations relatives aux caractéristiques des formations, aux attendus pour réussir dans la filière choisie, aux critères d’examen des vœux et aux différentes données statistiques sur la réussite et l’insertion professionnelle des diplômés. Mais cette évolution de la procédure a également permis de supprimer la sélection par le tirage au sort – dont les effets sur les parcours universitaires ont été analysées par l’INSEE (étude Admission Post Bac publiée en janvier 2021 : les lycéens refusés au tirage au sort pour leur premier choix ont un parcours universitaire plus difficile) et la hiérarchisation des vœux qui conduisait à des stratégies et entretenait l’autocensure des élèves. Elle a fait prévaloir la motivation du projet de poursuite d’études et le principe du choix en fonction des propositions d’admission reçues.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2021 -->
 
 La dynamique de la loi ORE a favorisé l’extension du périmètre des formations présentes sur Parcoursup de manière à offrir un choix toujours plus large de formations aux élèves et un accès simplifié : plus de 6000 formations supplémentaires ont été ajoutées à la plateforme entre 2018 et 2021.
 
@@ -7297,7 +7132,6 @@ L’ensemble de ces dispositions couplées à la mise en place du contrat de ré
 Afin de développer la mobilité étudiante, entravée par des obstacles financiers mais également par les règles d’accès à l’enseignement supérieur, la loi ORE a introduit la fixation de taux de mobilité inter-académique pour permettre aux candidats de postuler dans toutes les formations du territoire. Ces taux sont fixés par le recteur sous la forme d’un pourcentage maximal de bacheliers hors académie retenus candidatant à une formation de l’académie lorsque le nombre de candidatures excède les capacités d’accueil.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 183 -->
 
 Malgré le contexte sanitaire rencontré en 2020, la mobilité géographique des étudiants s’est fortement accrue et a continué de progresser en 2021. 213 349 candidats ont accepté une proposition d’admission en dehors de leur académie de résidence, soit 9 600 candidats supplémentaires par rapport à 2020 et une progression de 4,7  %. Parmi eux, la part des lycéens ayant confirmé au moins un vœu hors de l’académie de résidence Parcoursup a également progressé et atteint 74 % en 2021, soit 5 points de plus qu’en 2020.
 
@@ -7322,7 +7156,6 @@ Le taux de boursiers sur critères sociaux dans l’enseignement supérieur a qu
 Les enfants de cadres et professions intellectuelles supérieures représentent, à la rentrée 2020, plus de la moitié des étudiants en classes préparatoires (52,1 %), tandis que les enfants d’ouvriers y représentent 7,2 % et les enfants dont les parents relèvent des professions intermédiaires 12,5 %.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2021 -->
 
 Un ensemble de mesures conduisant à l’amélioration de cet indicateur a été mis en place. Le ministère chargé de l'enseignement supérieur a demandé aux recteurs d’académie de mobiliser l'ensemble des équipes pédagogiques pour que les lycéens d’origine modeste, dès lors qu’ils en ont les capacités, soient encouragés à émettre des vœux pour une poursuite d’étude ambitieuse. Plus largement, la loi Orientation et Réussite des Étudiants (ORE) a introduit l’obligation de l’intégration par les recteurs d’académie de pourcentages minimaux de bénéficiaires d’une bourse nationale de lycée, dans toutes les formations. Ces pourcentages tiennent compte de la part des candidats boursiers parmi les candidats ayant confirmé un vœu pour la formation considérée.
 
@@ -7341,7 +7174,6 @@ A court terme, plus de 800 Cordées de la réussite (contre environ 400 en 2019)
 Par ailleurs, l’accès aux écoles d’ingénieurs et de commerce s’est fortement diversifié depuis plusieurs années: environ la moitié des étudiants de ces écoles n’a pas été recrutée à l’issue d’une CPGE, car de nombreuses passerelles ont été développées pour accueillir les étudiants d’IUT, de licence ou directement après le baccalauréat. Par conséquent l’attractivité des CPGE tend à légèrement diminuer pour l’ensemble des candidats. En moyenne, la liste de vœux confirmés sur Parcoursup 2021, pour les bacheliers et tous bacs confondus, se compose à 6,7 % de vœux en CPGE, soit une très légère baisse par rapport à 2020 (7 %). La hiérarchie des filières de formation dans les listes de vœux n’a pas été modifiée par l’élargissement des formations ouvertes sur Parcoursup. Les vœux en licence composent toujours près de la moitié des listes pour les lycéens généraux, ceux en BUT, remplaçant les DUT a un peu diminué (9,1 % en 2021 contre 11 % en 2020) mais se maintient à un niveau élevé et la part des vœux en CPGE s’est globalement maintenue (10,8 % en 2021 contre 11 % ceux en 2020
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 185 -->
 
 Par ailleurs, la politique conduite par le ministère vise à renforcer la poursuite d’études des bacheliers boursiers vers l’ensemble des formations sélectives et non sélectives publiques. Cette politique s’est traduite par une répartition des élèves boursiers sur l’ensemble des formations, et pas uniquement sur les formations de CPGE. Toutes formations confondues, la part des lycéens boursiers qui ont reçu une proposition d’admission se stabilise au niveau atteint en 2020, soit plus de neuf sur 10 (91,4 %). Pour mémoire, entre 2018 et 2020, la part des bacheliers boursiers admis dans l’enseignement supérieur a augmenté en passant de 20 % à 25 %.
 
@@ -7387,7 +7219,6 @@ Source de données :    CNOUS/CROUS, le calendrier des enquêtes restauration et
 Mode de calcul  : Comme annoncé au PAP 2021, cet indicateur est désormais remplacé par un autre fondé sur une enquête annuelle menée par le réseau des œuvres universitaires et scolaires, d’après la base IZLY pour la restauration et la base HEBERG pour le logement. Elle est conduite en début d’année N+1 au titre de l’année N. Ce changement induit une rupture de série entre les prévisions et cible 2020 et les réalisations. Par ailleurs, la note est désormais sur 10 et plus sur 5. La réalisation de l’indicateur présenté jusqu’au PAP 2020 n’a donc pas été suivie en 2020.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -7443,7 +7274,6 @@ Les comparaisons entre résultats 2020 et 2021 sont établis sur la base de la n
 S’agissant de la répartition de la couverture des besoins en logement, le nombre de places pour 100 étudiants boursiers passe de 23,2 pour l’année 2020 à 23,4 pour 2021, soit une hausse de 0,2 points, signalant une meilleure capacité d’accueil du réseau des Crous, en lien avec les ouvertures dans le cadre du plan 60 000 notamment.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 187 -->
 
 L’année universitaire 2021-2022 est marquée par une baisse sensible du nombre d’étudiants boursiers (-3  %), Dès lors, et compte-tenu de la progression du nombre de places, une légère hausse est constatée. La baisse du nombre d’étudiants boursiers du MESRI étant supérieure aux estimations au titre de l’année 2021, la réalisation est donc supérieure à l’estimation initiale présentée en PAP 2021, la baisse anticipée initialement de 0,8 points entre 2020 et 2021 ayant consisté en réalité en une hausse de ce ratio de 0,2 points.
 
@@ -7472,7 +7302,6 @@ Si la crise sanitaire a eu un impact majeur sur l’activité et les équilibres
 La rentrée universitaire de septembre s’est ensuite déroulée dans des conditions inédites  : arrivée décalée des étudiants, notamment des étudiants internationaux, développement de l’enseignement à distance entraînant une moindre présence sur les campus et conséquences opérationnelles du respect des consignes sanitaires (capacité d’accueil réduite des structures de restauration).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le reconfinement, à compter du 31 octobre 2020, a entraîné à nouveau l’interruption de l’accueil en présentiel de la grande majorité des étudiants dans les établissements d’enseignement supérieur et de la restauration assise, générant de nouvelles pertes d’exploitation pour le réseau, même si la vente à emporter a été déployée et développée partout où cela était possible.
 
@@ -7499,7 +7328,6 @@ Il en résulte un taux de couverture de 25,6 % en 2020, qui se dégrade de 0,9 
 Pour information, les dotations aux amortissements et provisions réalisées (qui sont neutralisées dans la nouvelle méthode appliquée) sont en hausse, avec un solde net des dotations et provisions de l’ordre de 12 M€.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 189 -->
 
 #### OBJECTIF 3 – Développer le suivi de la santé des étudiants
 
@@ -7548,7 +7376,6 @@ L’indicateur traduit l’impact de la crise et la forte demande des étudiants
 C’est uniquement dans le cadre d’un parcours de suivi de l’étudiant que les consultations apparaissent dans l’indicateur.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2021 -->
 
 Les résultats de l’année 2021 sont encore impactés par la pandémie qui représente une part de l’accompagnement en santé des étudiants particulièrement avec l’organisation de test, de contact tracing et de vaccination.
 
@@ -7557,7 +7384,6 @@ Ils montrent une évolution de l’offre d’accompagnement des étudiants dans 
 La fermeture des universités a conduit les services à assurer la continuité de leurs missions en proposant notamment des téléconsultations et des lignes d’écoute actives. Une évolution remarquable consiste en la proportion de l’activité en santé mentale au regard de l’activité totale. Celle-ci continue d’être importante et confirme son augmentation par rapport à la période qui précède la pandémie. Les services ont développé une véritable stratégie de santé mentale avec les ARS et dans le cadre des plans territoriaux de santé mentale. La formation de secouristes en santé mentale a été renforcée et l’objectif de 30 universités engagées dans la formation de secouristes en santé mentale fixé aux assises de la santé mentale est quasiment atteint.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 231 Vie étudiante 191 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7604,7 +7430,6 @@ La fermeture des universités a conduit les services à assurer la continuité d
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Vie étudiante Programme n° 231 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7643,7 +7468,6 @@ La fermeture des universités a conduit les services à assurer la continuité d
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 231 Vie étudiante 193 -->
 
 <!-- tableau id=p193-t222 pages=193 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7680,7 +7504,6 @@ La fermeture des universités a conduit les services à assurer la continuité d
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Vie étudiante Programme n° 231 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7724,7 +7547,6 @@ La fermeture des universités a conduit les services à assurer la continuité d
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 231 Vie étudiante 195 -->
 
 <!-- tableau id=p195-t136 pages=195 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -7773,7 +7595,6 @@ La fermeture des universités a conduit les services à assurer la continuité d
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Vie étudiante Programme n° 231 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7802,7 +7623,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 231 Vie étudiante 197 -->
 
 <!-- tableau id=p197-t177 pages=197 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -7816,7 +7636,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Vie étudiante Programme n° 231 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -7867,7 +7686,6 @@ Un autre arrêté portant report de crédits daté du 26 janvier 2021 concerne d
 Un dernier arrêté portant report de crédits en date du 15 février 2021 a ouvert des crédits d’un montant de 1,18 M€ en
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 231 Vie étudiante 199 -->
 
 AE et 13,74 M€ en CP au titre de crédits CPER demeurés disponibles, de crédits de bourses qui n’ont pu donner lieu à des versements en 2020 ainsi que d’attributions de produits rattachées tardivement au programme en 2020.
 
@@ -7911,7 +7729,6 @@ La réserve de précaution a fait l’objet, au 18 novembre 2021, d’un dégel 
 Il a permis d’assurer le paiement d’une partie des bourses sur critères sociaux et des aides au mérite pour le dernier quadrimestre 2021, d’une partie de l’indemnité inflation de 100 € pour les étudiants boursiers non-salariés et l’accompagnement du réseau pour son action pendant la crise sanitaire.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Vie étudiante Programme n° 231 Justification au premier euro PLR 2021 -->
 
 ### Dépenses pluriannuelles
 
@@ -7950,7 +7767,6 @@ A ce stade des négociations des CPER 2021-2027, le montant à contractualiser s
 Une programmation anticipée a été mise en œuvre pour les projets de logement étudiant pour lesquels des études avaient déjà été réalisées et/ou qui étaient cofinancés dans le cadre du volet du plan de relance sur la rénovation énergétique des bâtiments de l’État et des établissements d’enseignement supérieur et de recherche (programme 362). Ainsi, une enveloppe d’AE de 10,47 M€ a été mise à disposition et le montant des CP consommés est de 0,32 M€.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 231 Vie étudiante 201 -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -7969,7 +7785,6 @@ Dans le cadre des contrats de convergence et de transformation des territoires d
 Pour des raisons techniques, les crédits, initialement programmés pour 2021, n’ont pu être engagés sur cet exercice.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Vie étudiante Programme n° 231 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p202-t164 pages=202 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8003,12 +7818,10 @@ Pour des raisons techniques, les crédits, initialement programmés pour 2021, n
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 231 Vie étudiante 203 -->
 
 Depuis 2008, seuls les contrats de projet État région sont inscrits pour des montants pour lesquels les autorisations d’engagement (AE) diffèrent des crédits de paiement (CP), selon un échéancier prévisionnel étalé sur trois années : les AE sont couvertes pour 25 % par des CP de l’année n, pour 50 % par des CP n+1 et pour le solde par des CP n+2.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Vie étudiante Programme n° 231 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -8050,7 +7863,6 @@ Les dépenses de fonctionnement autres que celles de personnel correspondent à 
 La restitution de 103 k€ en AE dans le cadre du marché relatif à la création du numéro d’appel pour les aides spécifiques d’urgence, ouvert début janvier 2020 minore cette consommation.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 231 Vie étudiante 205 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -8095,7 +7907,6 @@ La dépense induite par les bourses sur critères sociaux se décompose ainsi :
 - 864,55 M€ pour la période août-décembre 2021 correspondant au versement de 4 mensualités de bourses.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Vie étudiante Programme n° 231 Justification au premier euro PLR 2021 -->
 
 Pour le premier semestre 2021 l’effectif d’étudiants bénéficiant d’une aide est de 756 357 boursiers dont 4  689 boursiers dans les COM.
 
@@ -8176,7 +7987,6 @@ Les taux annuels des bourses et allocations annuelles ayant été revalorisés �
 - échelon 7 ……………… 5 736 €
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 231 Vie étudiante 207 -->
 
 ##### Les aides au mérite : 43,68 M€
 
@@ -8217,7 +8027,6 @@ Les aides spécifiques, dont la gestion est confiée aux CROUS, permettent de fi
 L’aide à la mobilité Parcoursup est une aide d'accompagnement à l'entrée dans l'enseignement supérieur pour accompagner le bachelier, bénéficiaire d'une bourse nationale de lycée, qui, dans le cadre de la procédure nationale de préinscription dans une formation d'enseignement supérieur « Parcoursup », a accepté une proposition d'admission (OUI ou OUI-SI) pour un vœu confirmé hors de leur académie de résidence. Depuis 2020, l'aide peut également être accordée, après examen de leur situation par la commission régionale d’accès à l’enseignement supérieur, aux bacheliers bénéficiant d'une bourse nationale de lycée s’engageant dans une mobilité et acceptant une proposition d'admission dans un établissement situé dans leur académie de résidence.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Vie étudiante Programme n° 231 Justification au premier euro PLR 2021 -->
 
 Pour la rentrée 2021-2022 l’aide à la mobilité Parcoursup a été attribuée à 18 282 bénéficiaires pour une dépense par les CROUS de 9,14 M€.
 
@@ -8254,7 +8063,6 @@ Il est à noter que le plafond maximum du prêt étudiant garantie par l’État
 Une attestation de niveau en anglais est rendue obligatoire pour les étudiants inscrits dans un cursus à dimension internationale et conduisant à un diplôme national. Cette attestation donnera un niveau internationalement reconnu.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 231 Vie étudiante 209 -->
 
 Un montant de 20 k€ a été engagé en 2021 au titre du marché relatif à la certification en langue anglaise, un faible nombre de tests ayant été mis en place en raison de la rupture du marché. Il a en effet été décidé que les certifications seraient réalisées sur la base de marchés conclus directement par les établissements d’enseignement.
 
@@ -8289,7 +8097,6 @@ La contribution de l'action 02 au volet « Cohésion » du plan France Relance
 En 2021, au total, 22 millions de repas à 1 € ont été servis.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Vie étudiante Programme n° 231 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p210-t152 pages=210 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8333,7 +8140,6 @@ Les crédits prévus en CP en LFI au titre des opérations du CPER s’élevaien
 Le montant de l’exécution au titre des CPER (CPER 2015-2020 et contrat de convergence et de transformation de la Réunion), y compris les fonds de concours, s’élève au total à 10,80 M€ en AE et 11,88 M€ en CP.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 231 Vie étudiante 211 -->
 
 Cette consommation des crédits se répartit entre les différentes catégories de l’action 02 comme suit:
 
@@ -8379,7 +8185,6 @@ La moindre consommation des crédits, à hauteur de 1,01 M€ en AE et 0,59 M�
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Vie étudiante Programme n° 231 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p212-t152 pages=212 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -8428,7 +8233,6 @@ Le montant global de la consommation des crédits relatifs aux rentes et cotisat
 Le montant des crédits prévus en « Dépenses de fonctionnement autres que celles de personnel » pour les cordées de la réussite a été augmenté de 0,5 M€ à 1,5 M€ à la suite d’un mouvement de gestion de 1 M€ en provenance de l’action 01.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 231 Vie étudiante 213 -->
 
 A ce montant s’ajoutent 2 M€ en AE et 1 M€ en CP dans le cadre du plan de relance, délégués au programme 231 par décret de transfert à partir du programme 364.
 
@@ -8477,7 +8281,6 @@ La consommation des crédits pour les associations étudiantes (4,13 M€) se d
 - subventions attribuées par le ministère pour la participation au fonctionnement des organisations étudiantes représentatives (0,60 M€).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Vie étudiante Programme n° 231 Justification au premier euro PLR 2021 -->
 
 - conventions pluriannuelles d’objectifs signées entre le ministère et sept associations (2,11 M€) : Article 1 (projet INSPIRE),
 
@@ -8511,7 +8314,6 @@ Des crédits à hauteur de 1,23 M€ en AE et CP ont été consommés dans cett
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 231 Vie étudiante 215 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -8536,7 +8338,6 @@ Les crédits inscrits sont destinés à l’investissement du CNOUS en titre 7.
 L'écart constaté entre la prévision LFI et la consommation de -0,28 M€ correspond à la réserve de précaution (0,24 M€) ainsi qu’un transfert du titre 7 vers le titre 3 (0,04 M€) en AE et CP.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Vie étudiante Programme n° 231 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8607,7 +8408,6 @@ L'écart constaté entre la prévision LFI et la consommation de -0,28 M€ cor
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 231 Vie étudiante 217 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -8627,7 +8427,6 @@ L'écart constaté entre la prévision LFI et la consommation de -0,28 M€ cor
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Vie étudiante Programme n° 231 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p218-t136 pages=218 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -8655,7 +8454,6 @@ L'écart constaté entre la prévision LFI et la consommation de -0,28 M€ cor
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 231 Vie étudiante 219 -->
 
 ## Opérateurs
 
@@ -8686,7 +8484,6 @@ L’exercice 2021 s’est déroulé sous un protocole sanitaire strict en matiè
 - A partir de la rentrée 2021, d’un effet « report » de la restauration dite « diversifiée » vers le repas à tarif social, en particulier le repas à un euro pour les boursiers.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Vie étudiante Programme n° 231 Opérateurs PLR 2021 -->
 
 En 2021, les mesures prises en faveur des étudiants ont notamment porté sur :
 
@@ -8766,12 +8563,10 @@ Enfin, l’année 2021 a également été marquée par la mise en œuvre des inv
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 231 Vie étudiante 221 -->
 
 NB : les données financières relatives à l’exécution 2021 figurant ci-dessous dont issues de l’agrégation des comptes financiers 2021 du Cnous et des 26 Crous, qui constituent le réseau des œuvres universitaires et scolaires.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Vie étudiante Programme n° 231 Opérateurs PLR 2021 -->
 
 Le montant total de subvention pour charge de service public perçue par le réseau s’élève à 419 020 831 € correspond à deux versements de subvention pour charge de service public, celui versé par le programme 231-«  vie étudiante » à l’opérateur à hauteur de 418 959 644 € et celui versé par le programme 150-« Formations supérieures et recherche universitaire » à hauteur de 61 187 €.
 
@@ -8823,7 +8618,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 231 Vie étudiante 223 -->
 
 <!-- tableau id=p223-t141 pages=223 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8867,7 +8661,6 @@ Par rapport au montant notifié initialement, 383,7 M€, nets de réserve, les
 - Notification de 0,2 M€ afin de financer un plan de communication en faveur des élections étudiantes
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Vie étudiante Programme n° 231 Opérateurs PLR 2021 -->
 
 ##### 1.2. Dotation en fonds propres : 85 M€ en AE et en CP
 
@@ -8916,7 +8709,6 @@ Ces produits s’élèvent à 787,4 M€ pour 832,8 M€ de ressources propres
 Ces autres produits sont pour l’essentiel composés des ressources propres du réseau pour 623,6 M€, dont principalement l’hébergement (524,2 M€) et la restauration (99,4 M€), mais aussi d’opérations pour ordre à hauteur de 127,4 M€.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 231 Vie étudiante 225 -->
 
 Les opérations pour ordre sont constituées des produits de cession d’actifs (c/756), de la quote-part reprise au résultat des financements rattachés à des d’actifs (c/7813 et des reprises sur amortissements et provisions (c/7815 hors 7813). Elles se décomposent entre les quotes-parts reprises au résultat des financements rattachés à des actifs, pour 24,7 M€ et en reprise sur provisions pour 102,6 M€.
 
@@ -8943,7 +8735,6 @@ Hébergement
 Le taux de couverture de l'hébergement s’élève à 102,5 %, en progression par rapport au taux affiché en 2020 de 93,5 % (à iso périmètre, un changement de méthode étant intervenu depuis – cf. fiche indicateur 2.3). Cette progression résulte d’un niveau d’occupation proche de celui de 2019, sans départ important des étudiants en cours d’année universitaire, comme cela avait été le cas en 2020, lors du premier confinement de mars.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Vie étudiante Programme n° 231 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p226-t144 pages=226 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9004,7 +8795,6 @@ Le taux de couverture de l'hébergement s’élève à 102,5 %, en progression 
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 231 Vie étudiante 227 -->
 
 <!-- tableau id=p227-t141 pages=227 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9056,7 +8846,6 @@ Le montant des investissements réalisés est de 182,7 M€, contre 292 M€ p
 Enfin, le fonds de roulement comptable total du réseau s’établit à 336 M€ (303 M€ à la fin de l’exercice 2020), mais ce montant n’est pas intégralement mobilisable. Les deux tiers de ce montant sont constitués de crédits déjà engagés et non libre d’emploi tels que les financements déjà perçus d’opérations d’investissement, la quote-part allouée aux Crous de crédits de la contribution de vie étudiante et de campus, encaissés mais non encore utilisés, de crédits perçus au titre des aides en cours de redistribution au profit des étudiants ou encore de créances douteuses.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Vie étudiante Programme n° 231 Opérateurs PLR 2021 -->
 
 ##### Le tableau d’équilibre financier
 
@@ -9100,7 +8889,6 @@ Au global, le réseau reste marqué par la vacance sous son plafond d’emploi (
 # PROGRAMME 172 : Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -9133,7 +8921,6 @@ La LPR porte des mesures fortes, tant en matière de valorisation des carrières
 Le premier objectif pour la recherche française reste celui de l’excellence scientifique, dans un contexte international de plus en plus concurrentiel. Cette excellence se mesure essentiellement par le nombre, et surtout la qualité, des publications scientifiques, ainsi que par les prix internationaux et le taux de réussite aux appels à projets européens et internationaux.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Bilan stratégique Programme n° 172 231 -->
 
 Dans le cadre de l’Union européenne, sur l’ensemble de la durée du programme-cadre de recherche et d’innovation « Horizon 2020 » (2014-2020), la France est le troisième État membre bénéficiaire en montant de subventions, avec au total 7,443 milliards d’euros ( Md€), derrière l’Allemagne (1er rang avec 9,851 Md€) et le Royaume-Uni (2e avec 7,782 Md€). L’Espagne et l’Italie se placent respectivement aux quatrième et cinquième rangs, avec des montants de subventions de respectivement 6,322 et 5,583 Md€. En 2021, en dépit des contraintes liées à la crise sanitaire de la Covid-19, le MESRI a poursuivi la mise en œuvre de son plan de soutien au renforcement de la participation française aux programmes européens de recherche et d’innovation, structuré en trois axes : l’incitation des chercheurs du public et du privé à participer, l’accompagnement jusqu’à la réalisation des projets et enfin l’établissement d’une stratégie d’influence sur la préparation des textes européens.
 
@@ -9166,7 +8953,6 @@ Au niveau national, l’effort pour soutenir les recherches afférentes aux prio
 Le programme 172 a également comme objectif fondamental l’amélioration de la valorisation de la recherche publique et de sa contribution à l’innovation dans les entreprises, qu’il s’agisse d’accroître la valorisation et le transfert des résultats des laboratoires publics vers les partenaires économiques ou de favoriser directement la recherche et l’innovation au sein des entreprises. Cette volonté de contribuer à la compétitivité des entreprises et à la croissance est également le fil conducteur du programme d'investissements d’avenir (PIA) dont bénéficient les opérateurs du programme.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Bilan stratégique PLR 2021 -->
 
 Au plan international, la montée en puissance de la recherche dans les grands pays émergents scientifiquement comme la Chine ou le rattrapage scientifique de certains pays européens rendent plus difficiles, pour la France comme pour les autres puissances scientifiques analogues, le maintien de leur part relative dans les revues internationales de référence. La reconnaissance scientifique des travaux de nos chercheurs, mesurée par les citations à deux ans de leurs publications, et l’amélioration de notre position par rapport aux autres pays européens industrialisés comparables (Allemagne, Royaume-Uni) restent cependant des objectifs prioritaires.
 
@@ -9199,7 +8985,6 @@ Dans ce contexte de vive concurrence scientifique internationale et d’importan
 ##### INDICATEUR 4.2 : Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 233 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -9251,7 +9036,6 @@ Sous-indicateur « Reconnaissance scientifique »
 Ce sous-indicateur est une mesure de l’impact scientifique des publications des chercheurs des opérateurs de recherche du programme. En effet, les citations des publications issues de ces opérateurs faites par d'autres publications sont considérées comme une indication fiable de l’impact des publications des chercheurs de ces opérateurs sur les travaux des chercheurs à l’échelle internationale. Ce sous-indicateur permet de compléter la mesure de la production (cf. indicateur précédent) afin de ne pas induire un éventuel comportement « productiviste » de la part des chercheurs, au détriment de la qualité de leurs publications.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2021 -->
 
 Deux ans est un laps de temps très court pour mesurer l'impact scientifique d'une publication, notamment dans certaines disciplines. Ce délai permet d’avoir un indicateur pour une année relativement récente, ce qui favorise le suivi de la performance budgétaire. Toutefois, la mesure de l’impact complet d’une publication scientifique mérite un délai plus long.
 
@@ -9330,7 +9114,6 @@ Base OST, Web of Science, calculs OST (Hcérès)
 S’agissant de l'espace mondial, on observe depuis plusieurs années la montée en puissance d’acteurs très dynamiques (Chine, Inde, Corée du Sud, etc.). La Chine est ainsi depuis 2018 le premier producteur mondial de publications scientifiques, devant les États-Unis. Cette concurrence exerce une pression sur tous les opérateurs de recherche des grands pays de tradition scientifique (États-Unis, Allemagne, Royaume-Uni, Japon, etc.) dont la part de publications est, comme celle de la France, en constante diminution depuis plusieurs années. La France se positionne toutefois moins bien que ses grands partenaires scientifiques, si l’on compare la production scientifique réalisée entre
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 235 -->
 
 2012 et 2020. En part mondiale de publications scientifiques, elle se classe ainsi en 2020 en 10e position. Seul le Japon présente une baisse de sa part mondiale de publications scientifiques comparable à celle de la France.
 
@@ -9351,7 +9134,6 @@ Part européenne
 Sur la période 2012-2020, la dégradation de la situation française apparaît parmi les plus marquées au niveau européen. La construction de l’Espace européen de la recherche et son articulation avec le programme-cadre « Horizon 2020 » ont permis un rattrapage scientifique important de certains de ses États membres, favorisant la construction d’infrastructures et la co-signature de publications de travaux de recherche menés conjointement. Ces évolutions, touchant en partie des pays d’Europe de l’Est (particulièrement la Pologne) dont les productions scientifiques sont cependant quantitativement nettement moindres que celles de la France, induisent une image de moindre dynamique de la production française, et ce malgré la progression du nombre absolu de publications françaises. Ce rattrapage scientifique de certains États membres favorisé par la collaboration européenne joue également pleinement pour les pays du Sud de l’Europe, à commencer par l’Italie et l’Espagne. Compte-tenu des différences de dynamiques, la part mondiale des publications scientifiques de l’Italie a ainsi dépassé en 2017 celle de la France.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2021 -->
 
 <!-- tableau id=p236-t132 pages=236 -->
 - **Titre** : Part européenne de certains pays et évolution
@@ -9434,7 +9216,6 @@ Monde
 L'influence scientifique internationale à deux ans des publications des opérateurs du programme confirme l’érosion observée ces dernières années, en retrait par rapport à l’objectif d’amélioration de la reconnaissance internationale de la qualité de la production scientifique française. La cible en matière de reconnaissance internationale scientifique apparaît dès lors trop ambitieuse dans un contexte où les pays émergents voient le nombre et la qualité de leurs publications scientifiques augmenter dans de fortes proportions : par exemple, l’indice d’impact de la Chine, qui était de 0,6 en 2003, est de 1,11 en 2020. Entre 2003 et 2020, l'indice d'impact de la Chine a ainsi augmenté de 85  % et celui de l'Inde de 50 %. D’autres pays voient également progresser, de façon régulière, leur impact sur cette période comme l’Iran (+100 %), Singapour (+63 % atteignant en 2020 la valeur de 1,6). Dans ce contexte, la reconnaissance internationale scientifique des opérateurs du programme 172 s’avère difficile à maintenir au même niveau et justifie une action forte à travers la programmation pluriannuelle prévue par la LPR.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 237 -->
 
 Pour 2021, la cible fixée était ambitieuse dans un contexte international où les pays émergents voient le nombre ainsi que la qualité de leurs publications scientifiques croître sensiblement et dans la mesure où nous ne connaissons pas encore l’impact des restrictions sanitaires sur les activités des laboratoires. Les prévisions d’indicateurs d’impact qualitatif demeurent à ce stade fortement incertaines en raisons des évènements conjoncturels traversés en 2020 et 2021.
 
@@ -9474,7 +9255,6 @@ L’ensemble des formes de propriété intellectuelle est ici pris en compte en 
 Les ressources des contrats prises en compte sont celles en provenance du tiers, à l’exclusion de toute subvention publique obtenue sur justification dudit contrat de recherche conclu avec l’entreprise, même si ladite subvention publique transite par le tiers industriel. Toutes les formes juridiques d’entreprises sont prises en compte, y compris les entreprises dont l’État est actionnaire majoritaire  ; les contrats passés avec des organisations fédérant des entreprises sont aussi pris en compte dès lors qu’elles agissent pour le compte de leurs mandants et que ce sont ces derniers qui sont les bénéficiaires réels des résultats de la recherche.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2021 -->
 
 L’évolution de ce sous-indicateur permet ainsi de qualifier globalement l’efficacité du lien entre sphère économique et recherche publique, par la capacité de la recherche publique à mobiliser des ressources privées pour son financement.
 
@@ -9525,7 +9305,6 @@ Sources des données : L’impact du crédit d’impôt recherche, Avis de la Co
 Mulkay B. et Mairesse J. (2018), Nouveaux résultats sur l’impact du Crédit d’Impôt Recherche, étude pour le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation, septembre.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 239 -->
 
 L’impact du crédit d’impôt recherche, Avis de la Commission nationale d’évaluation des politiques d’innovation, juin 2021 (https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs-2021-rapport-cnepi-cir-juin.pdf) qui repose sur les deux études suivantes :
 
@@ -9564,7 +9343,6 @@ Malgré les variations inhérentes à l’activité de transfert de technologies
 Le renforcement de ces dispositifs, via notamment les financements dédiés aux SATT (appel à projets «  accélération financé par le PIA3) et au programme maturation – pré-maturation de France 2030, ainsi que la mise en œuvre opérationnelle de la nouvelle législation concernant le mandataire unique en matière de brevet, permettent d’envisager un maintien de cet indicateur dans les années à venir malgré la crise.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le deuxième sous-indicateur de l’indicateur 2.1 complète le suivi de l’impact des politiques publiques en matière de valorisation en mesurant financièrement l’intensité de la recherche contractuelle entre les organismes et les entreprises. Cette recherche contractuelle, essentiellement portée par deux établissements (CEA et CNRS), croît en 2021 par rapport à 2020. Cette hausse peut s’expliquer à la fois par un phénomène de rattrapage, après une année 2020 fortement marquée par les restrictions liées à la crise sanitaire, mais aussi par un renforcement des actions des établissements. Les établissements ont en très grande majorité atteint voire dépassé leurs performances des années précédant la crise sanitaire.
 
@@ -9598,7 +9376,6 @@ Mode de calcul
 Sous indicateur « Taux de participation » : on observe ici les participations des bénéficiaires et tierces parties français opérateurs du programme, dans les projets sélectionnés et financés par le PCRI (anciennement PCRD). Le taux de participation est calculé en divisant le nombre de bénéficiaires et tierces parties opérateurs du programme qui participent aux projets sélectionnés par le nombre total d’entités bénéficiaires et tierces parties de tous pays participant à ces projets. Le décompte est fait sur les projets sélectionnés des appels à propositions clos lors de l’année considérée, y compris les actions Marie Curie, les bourses du Conseil européen de la recherche et l’instrument PME. Ce dernier rencontre un fort engouement auprès des PME européennes. Cet instrument mono bénéficiaire introduit un biais.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 241 -->
 
 Sous indicateur « Taux de coordination » : on observe ici le nombre de projets sélectionnés et financés par le PCRI (anciennement PCRD) coordonnés par l’un des bénéficiaires, opérateurs du programme. Le taux de coordination est calculé en divisant le nombre de projets retenus coordonnés par l’un des bénéficiaires, opérateurs du programme par le nombre total de projets retenus. Le décompte est fait sur les projets sélectionnés des appels à propositions clos lors de l’année considérée, y compris les actions Marie Curie et les bourses du Conseil européen de la recherche. Le périmètre des programmes a été élargi à ces dernières dans un souci d’exhaustivité et de transparence.  Le taux de coordination est calculé sur les projets «multi-bénéficiaires » qui sont les projets à plusieurs participants, qu’ils soient bénéficiaires ou tierces parties.
 
@@ -9648,7 +9425,6 @@ Mode de calcul :
 Sous indicateur « Part de financement du PCRD attribuée à l'ensemble des équipes françaises » : on observe ici le montant total de financement communautaire reçu par les bénéficiaires français dans les projets sélectionnés et financés par le PCRD. La part de financement pour la France est calculée en divisant le financement reçu par tous les bénéficiaires français (et pas seulement ceux qui sont affiliés aux opérateurs du programme) par le montant total de financement reçu par tous les pays participant à ces projets. Le décompte est fait sur les projets sélectionnés des appels à propositions clos lors de l’année considérée.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2021 -->
 
 Sous indicateur « Part des entreprises françaises dans le PCRD »
 
@@ -9687,7 +9463,6 @@ L'espace européen de la recherche (EER) regroupe des politiques communautaires 
 Si la performance française au PCRI entre le 7e PCRI et le programme Horizon 2020 présente une stabilité en part relative, elle s’inscrit en hausse en montants absolus, traduisant ainsi une mobilisation accrue des communautés de R&I françaises. En effet, sur l’ensemble du programme Horizon 2020, les équipes nationales ont obtenu en moyenne 1,06 milliard d’euros par an, à comparer aux 724 millions d’euros par an captés dans le 7ème PCRI, soit une hausse de 46 %. Néanmoins, en termes relatifs, avec 11 % des financements obtenus, la France se situe en troisième position des pays bénéficiaires au programme Horizon 2020 derrière l’Allemagne (14,7 %) et la Grande-Bretagne (11,5 %). Certains pays, en particulier l’Espagne (quatrième bénéficiaire), connaissent une amélioration constante de leur performance depuis quinze ans. Il convient de noter que le référendum sur la sortie du Royaume-Uni de l’Union européenne a entraîné une baisse de la participation du Royaume-Uni, bien que les conditions de participation des entités britanniques soient demeurées inchangées jusqu’à la fin du programme Horizon 2020. Cette baisse a impacté diversement la participation des autres États.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 243 -->
 
 Le retour français, insuffisant au regard de la place de la France dans la dépense intérieure européenne de R&D, n’est pas dû à l’insuffisance de qualité des projets déposés, mais à un nombre de dépôts proportionnellement plus faible que les meilleurs européens. En effet, le taux de succès (financement obtenu / financement demandé) des équipes françaises (15,9 %) est très supérieur à la moyenne (13,1 %).
 
@@ -9702,7 +9477,6 @@ Placé sous pilotage de la DGRI du MESRI, le PAPFE est un plan d’action ambiti
 Dans le cadre du PAPFE, le MESRI a réformé son dispositif national de soutien au PCRI pour Horizon Europe afin d’amplifier et d’accompagner les efforts des opérateurs de l’ESRI français pour améliorer leur participation. Par ailleurs, s’agissant de la coordination des projets par les acteurs français, plusieurs actions complémentaires sont menées pour inciter les acteurs à se positionner comme coordinateur : un appel à projet dédié à l’ANR (MRSEI) qui finance les coûts de montage en coordination de projets collaboratifs européens, un dispositif de soutien pour les entités privées opéré par Bpifrance (Diag’PTI) qui finance une partie des coûts de consultance associés au montage de dossiers en coordination de projets collaboratifs européens et un trophée des Étoiles de l’Europe qui récompense des chercheurs et leur équipe ayant achevé avec succès la coordination d’un projet collaboratif européen.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 4 – Développer le rayonnement international de la recherche française
 
@@ -9759,7 +9533,6 @@ Cet indicateur permet de mesurer la part des publications des opérateurs du pro
 La liste des pays retenus est la liste des bénéficiaires de l’aide publique au développement (APD) définie par le Comité de l’aide au développement de l’OCDE (CAD).
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 245 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -9772,7 +9545,6 @@ Malgré l’impact de la crise sanitaire, le taux de chercheurs étrangers dans 
 L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du programme. La hausse prévue en 2021 confirme une tendance générale positive depuis 2014. Cette tendance traduit l’effort des opérateurs pour orienter leurs activités vers des travaux impliquant davantage les partenaires des pays du Sud, pour développer des programmes inter-établissements, soutenir des équipes des pays du Sud, prendre en compte la logique du carré de la connaissance formation-recherche-innovation-société civile et structurer leurs actions par des dispositifs de partenariat stabilisés dans la durée.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -9813,7 +9585,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Présentation des crédits et des dépenses fiscales Programme n° 172 247 -->
 
 <!-- tableau id=p247-t164 pages=247 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -9850,7 +9621,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9886,7 +9656,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Présentation des crédits et des dépenses fiscales Programme n° 172 249 -->
 
 <!-- tableau id=p249-t164 pages=249 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -9920,7 +9689,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p250-t222 pages=250 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9958,7 +9726,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Présentation des crédits et des dépenses fiscales Programme n° 172 251 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -10010,7 +9777,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p252-t164 pages=252 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -10050,7 +9816,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Présentation des crédits et des dépenses fiscales Programme n° 172 253 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -10078,7 +9843,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -10121,7 +9885,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 255 -->
 
 <!-- tableau id=p255-t164 pages=255 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -10164,7 +9927,6 @@ Le décret n° 2021-830 du 28 juin 2021 a procédé aux virements de -3,00 M€
 - -1,87 M€ en AE et CP en provenance du programme 172 à destination du programme 150 « Formations supérieures et recherche universitaire » destiné au financement de congés pour recherches ou conversions thématiques (CRCT) pour des enseignants-chercheurs relevant des sciences humaines et sociales ;
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 - -0,35 M€ en AE et CP en provenance du programme 172 à destination du programme 150 « Formations supérieures et recherche universitaire » destiné au financement de créations de lauréats supplémentaires de l'institut universitaires de France (IUF).
 
@@ -10204,7 +9966,6 @@ Des attributions de produit pour divers prestations (Prestations 2-2-00492 AE = 
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 257 -->
 
 ##### Mise en réserve initiale
 
@@ -10229,7 +9990,6 @@ Deux dégels sont intervenus en cours de gestion pour un montant total de 44,0 
 Au total, environ un tiers de la réserve a été dégelé (44,0 M€), le solde (90,8 M€ en AE et 84,7 M€ en CP) a été annulé par les lois de finances rectifictaives (LFR) du 19 juillet 2021 (-24.9 M€) et du 01 décembre 2021 (-66 M€ en AE et -59.9 M€ en CP).
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 ### Dépenses pluriannuelles
 
@@ -10267,7 +10027,6 @@ Au total, environ un tiers de la réserve a été dégelé (44,0 M€), le so
 Les tableaux ci-dessus présentent les crédits CPER portés par l’action 1 (y compris collectivités d’outre-mer pour 2  M€ et contrat de plan interrégional État-régions – CPIER - Vallée de la Seine pour 3 M€, impliquant la région Normandie et l’Île-de-France qui émargent sur cette ligne de crédits). La contribution au CPER apportée par les opérateurs du programme y figure également.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 259 -->
 
 ##### Les projets des CPER 2015-2020
 
@@ -10282,7 +10041,6 @@ Au titre du CPER 2021-2027, le montant contractualisé s’établit à 250,47  
 Sur l’action 1, 37,07 M€ d’AE ont été engagés et 33,86 M€ de CP ont été payés à ce titre.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p260-t164 pages=260 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -10316,14 +10074,12 @@ Sur l’action 1, 37,07 M€ d’AE ont été engagés et 33,86 M€ de CP ont
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 261 -->
 
 Sur le programme 172, les restes à payer fin 2021 concernent principalement les versements à destination de l’Agence nationale de la recherche (ANR), mais également des CPER et sur divers marchés pluriannuels (soutien logistique et immobilier, actions de communication et études).
 
 Concernant l’évaluation des CP à ouvrir en 2022 et au-delà pour la couverture d’AE engagées à fin 2021, le calcul s’appuie sur les décaissements prévus et estimés pour l'ANR et les dispositifs susmentionnés.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -10365,7 +10121,6 @@ L’observatoire, intégré au Haut conseil de l’évaluation de la recherche e
 En 2021, l’OST du HCERES a bénéficié de 0,78 M€ en AE et 0,65 M€ en CP ; pour la seconde année, les activités du HCERES ont été ralenties du fait de la Covid-19.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 263 -->
 
 ###### Académie des technologies
 
@@ -10412,7 +10167,6 @@ L’action de la fondation s’exerce principalement par la mise à disposition 
 En 2021, 2,84 M€ en AE et en CP ont été versés à l’établissement en soutien à son activité et à son fonctionnement.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 ###### Actions communes d’animation : 132,08 M€ en AE et 131,10 M€ en CP
 
@@ -10473,7 +10227,6 @@ S’ajoute également un montant de 2,8 M€ destiné aux CIFRE plan IA qui rel
 - aux activités de l’INSU (Institut national des sciences de l’Univers du CNRS) pour le système d’observation et d’expérimentation pour la recherche en environnement (SOERE) et aux recherches sur le devenir des pesticides dans l’environnement aux Antilles : 1,35 M€ ;
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 265 -->
 
 - à la poursuite des opérations de mise en place d’un réseau de surveillance volcanique et sismologique de Mayotte : 0,78 M€ ;
 
@@ -10540,7 +10293,6 @@ A titre exceptionnel, ont été financés :
 - 0,5 M€ pour l’IRD au titre de la contribution aux travaux de rénovation énergétique d’un bâtiment de la délégation régionale Occitanie sur le site de Montpellier.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 ##### SOUS-ACTION N° 4, SUPPORT DU PROGRAMME : 15,24 M€ EN AE ET 14,43 M€ EN CP
 
@@ -10567,7 +10319,6 @@ Les grands sujets de politique publique valorisés cette année, qui ont induit 
 Il convient aussi de mentionner la finalisation des grands chantiers numériques du ministère avec la mise en production et la publication de tous les sites internet de l’éco-système digital du ministère, entièrement redésignés et migrés vers une nouvelle solution technique d’administration. Sont donc désormais en ligne les nouvelles versions des trois grands sites institutionnels : enseignementsup-recherche.gouv.fr, etudiant.gouv.fr, horizon-europe.gouv.fr ; ainsi que nos deux sites événementiels : fetedelascience.fr, et jaces.fr (consacré aux journées des arts et de la culture dans l’enseignement supérieur).
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 267 -->
 
 ###### Délégués régionaux académiques à la recherche et à l’innovation (DRARI)
 
@@ -10618,7 +10369,6 @@ Les opérations financées au titre de l’animation scientifique concernent qua
 Les crédits d’intervention concernant le transfert de technologie s’inscrivent dans la génération de contrats de projets État-région (CPER) 2015-2020, ainsi qu’au 2021-2027.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 Les dépenses couvertes sont principalement des dépenses de fonctionnement et d’investissement dans le cadre de la mission de service public (conseil, diagnostic) effectuée par les structures de diffusion technologique, qu’il s’agisse des Centres de ressources technologiques (CRT), des cellules de diffusion technologique, des plates-formes technologiques ou d’autres formes d’organisation permettant de favoriser le transfert entre la recherche publique et les PME.
 
@@ -10653,7 +10403,6 @@ Le budget exécuté en 2021 s’élève à 65,74 M€ en AE et 63,50 M€ en C
 Ce budget comprend les paiements des conventions et les frais de gestion de décembre 2020 à novembre 2021. Les frais de gestion de gestion de l’ANRT regroupent les salaires, les frais généraux, les frais d’animation et de formation, et ont représenté 3,86 % du montant total des conventions. Il comprend également des Cifre IA, dont 200 Cifre IA ont été financées par le plan IA à hauteur de 2,8 M€.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 269 -->
 
 Par ailleurs, pour la dernière année, une cohorte de 50 Cifre plan IA a été payée dans le cadre du conventionnement entre l’ANRT et l’ANR ; cette cohorte a pris fin en décembre 2021, toutes les Cifre IA relevant depuis 2020 de la convention de mandat avec l’ANRT.
 
@@ -10715,7 +10464,6 @@ Création et diffusion d’une Médaille anniversaire en partenariat avec la Mon
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p270-t391 pages=270 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Agence nationale de la recherche
@@ -10747,7 +10495,6 @@ L'exécution est conforme à la LFI, à la mise en réserve près.
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 271 -->
 
 ##### DEPENSES DE FONCTIONNEMENT
 
@@ -10793,7 +10540,6 @@ Les crédits versés aux opérateurs en 2021 au titre des dépenses de fonction
 - CEA : 22,82 M€.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p272-t178 pages=272 -->
 - **Titre** : ACTION 12 – Diffusion, valorisation et transfert des connaissances et des technologies
@@ -10843,7 +10589,6 @@ Le détail par opérateur est le suivant :
 - IRD : 29,80 M€.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 273 -->
 
 <!-- tableau id=p273-t161 pages=273 -->
 - **Titre** : ACTION 13 – Grandes infrastructures de recherche
@@ -10900,7 +10645,6 @@ Le détail par opérateur est le suivant :
 - GIP RENATER : 8,90 M€.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 L’écart à la LFI s'explique par :
 
@@ -10943,7 +10687,6 @@ L’écart à la LFI s'explique par :
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 275 -->
 
 Précision méthodologique : Les colonnes "Total des dépenses exécutées par opérateurs pour les IR" intègrent la précision méthodologique inscrite pour la première fois en commentaire du RAP 2014 : " Le tableau rend compte des dépenses supportées par les opérateurs du programme au titre des très grandes infrastructures de recherche dont ils ont la charge ; celles-ci peuvent ne pas correspondre à la part de leur subvention pour charges de service public imputée sur l'action 13." Le présent recensement des dépenses inclut donc les charges complémentaires supportées par l'établissement au titre des infrastructures considérées qui peuvent être financées sur subvention d'État ou sur ressources propres.
 
@@ -10962,7 +10705,6 @@ Les crédits finalement versés directement au GENCI s’élèvent à 12,11 M�
 - une exécution en T3 (au lieu de T6), au titre de la prise en charge par le CEA des coûts d’exploitation du supercalculateur Joliot-Curie hébergé au Très grand centre de calcul (TGCC) du CEA.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p276-t180 pages=276 -->
 - **Titre** : ACTION 14 – Moyens généraux et d'appui à la recherche
@@ -11016,7 +10758,6 @@ Les crédits versés aux opérateurs en 2021 au titre des dépenses de fonction
 - IPEV : 0,92 M€ ;
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 277 -->
 
 - INRAE : 199,97 M€ ;
 
@@ -11066,7 +10807,6 @@ On relève notamment l'exécution depuis l'action 01d'une partie (1,85 M€) de
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 ##### DEPENSES DE FONCTIONNEMENT
 
@@ -11116,7 +10856,6 @@ Les crédits finalement versés au titre de cette action s'élèvent à 970,12 
 L'exécution est conforme à la LFI, après prise en compte de la mise en réserve et de quelques ajustements d'imputation entre actions du programme sans incidence pour les opérateurs.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 279 -->
 
 <!-- tableau id=p279-t152 pages=279 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11164,7 +10903,6 @@ Les crédits finalement versés au titre de cette action s'élèvent à 777,78 
 L'exécution est conforme à la LFI, après prise en compte de la mise en réserve (25 M€). En particulier, les contributions aux organismes internationaux sont globalement conformes aux prévisions. Les différents aléas se sont neutralisés.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p280-t175 pages=280 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11223,7 +10961,6 @@ IR* :
 Pour mémoire, les crédits de ESRF, ESS, E-XFEL, FAIR et ILL ont été versés sous forme de subventions fléchées au CNRS et au CEA. Ceux de  EGO-Virgo sont versés uniquement au CNRS.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 281 -->
 
 <!-- tableau id=p281-t161 pages=281 -->
 - **Titre** : ACTION 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement
@@ -11273,7 +11010,6 @@ Les crédits versés aux opérateurs en 2021 au titre des dépenses de fonctionn
 - IPEV : 7,82 M€.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES D'INTERVENTION
 
@@ -11321,7 +11057,6 @@ L'exécution est conforme à la LFI, après prise en compte de la mise en réser
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 283 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -11344,7 +11079,6 @@ Les crédits versés aux opérateurs en 2021 au titre des dépenses de fonctionn
 Les crédits versés au CEPREMAP en 2021 s’élèvent à 1,17 M€ en AE et en CP.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -11447,7 +11181,6 @@ Les crédits versés au CEPREMAP en 2021 s’élèvent à 1,17 M€ en AE et en
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 Le tableau ci-dessous récapitule les crédits de SCSP versés par chaque action du P172 à chacun des opérateurs du P172.
 
@@ -11488,7 +11221,6 @@ NB 1: les versements en provenance de l'action 1 financent des dispositifs parti
 Le tableau ci-dessous récapitule les versements effectués en fin de gestion, par dégel) pour financer les prolongations de doctorants, post-doctorants et ATER rendues nécessaires par les effets du confinement sanitaire de 2020. (pour rappel, l'institut Pasteur, qui n'est pas un opérateur du P172, a reçu également un versement à ce titre d'un montant de 0,47 M€)
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 287 -->
 
 <!-- tableau id=p287-t142 pages=287 -->
 - **Titre** : Crédits catégorie 32 (SCSP)
@@ -11537,7 +11269,6 @@ Le tableau ci-dessous récapitule les crédits en titre 6 (dépenses d’interve
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2021 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -11603,7 +11334,6 @@ L'exécution 2021 est de 63 102 ETPT (y compris CEA/DAM -direction des applicati
 Sur le périmètre des opérateurs du P172, hors CEA/DAM et hors mesures de périmètre, la variation de la consommation en ETPT  est de +206 ETPT (contre une prévision de +315).
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 289 -->
 
 Ce résultat s'obtient en appliquant les retraitements suivants:
 
@@ -11652,7 +11382,6 @@ Le schéma d’emploi exécuté estimé à +199 ETP (égale à la variation de l
 Cette augmentation de l'emploi est principalement le résultat de la montée en charge de la LPR. L'objectif de +315 ETPT devrait être rattrapé au cours de l'exécution 2022.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -11691,7 +11420,6 @@ Un travail inter académique intense à l’échelle internationale a concerné 
 Afin de redonner de l’attrait aux métiers de la technologie et à ses filières de formation, une série de mesures concrètes et réalistes a été proposée pour valoriser l’enseignement technologique au Collège, sur la base du programme actuel.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 291 -->
 
 L’Académie a également pris l’initiative de mettre en avant des femmes inspirantes ayant à cœur d’encourager les jeunes à embrasser une carrière technologique et de faire bénéficier l'Académie de leurs visions et expériences. Ainsi, depuis l’automne, une galerie de portraits « Femmes de Tech » a été mis en ligne sur le site web de l’Académie et est régulièrement mis à jour.
 
@@ -11711,7 +11439,6 @@ L’ensemble de ces thèmes a été en partie nourri par la programmation de sé
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -11765,7 +11492,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 293 -->
 
 <!-- tableau id=p293-t144 pages=293 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11824,7 +11550,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p294-t141 pages=294 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11879,7 +11604,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 295 -->
 
 #### OPÉRATEUR ANR - Agence nationale de la recherche
 
@@ -11914,7 +11638,6 @@ Le nouveau contrat d’objectifs et de performances (COP) engageant l’Agence n
 Le COP 2021-2025 s’inscrit dans le contexte de la loi du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l'enseignement supérieur (LPR)
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 pour les années 2021-2030, qui vient conforter les missions de l’ANR et renforcer de façon significative ses moyens, confirmant ainsi son rôle majeur dans le domaine du financement de la recherche sur projets en France «  pour contribuer à accroître l’apport de la recherche à l’ensemble des politiques publiques portées par l’État et les collectivités territoriales », comme le précise le rapport annexé de la loi.
 
@@ -11965,7 +11688,6 @@ Les 6 axes du COP 2021-2025 sont :
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 297 -->
 
 La subvention versée par le P172 à l'ANR augmente en application de la LPR.
 
@@ -12000,7 +11722,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p298-t141 pages=298 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12067,7 +11788,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 299 -->
 
 <!-- tableau id=p299-t175 pages=299 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -12129,7 +11849,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 Le solde budgétaire de l'ANR pour 2021 s'élève à 206,5 M€.
 
@@ -12162,7 +11881,6 @@ La consommation d'emplois sous plafond est en augmentation (283 ETPT réalisé e
 Pour mémoire, le plafond a été ajusté en conséquence en LFI 2022.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 301 -->
 
 #### OPÉRATEUR BRGM - Bureau de recherches géologiques et minières
 
@@ -12238,14 +11956,12 @@ Depuis 2018, le BRGM a mis en place un nouveau schéma de gouvernance matriciel 
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 Programmes 172 : Pour rappel, le BRGM a bénéficié en 2020  d'un complément de subvention exceptionnel (+0.8 M€) pour compenser les difficultés financières découlant de la crise sanitaire. Hormis ce complément exceptionnel, la subvention versée en 2021 (49,6 M€) est en augmentation  en application de la LPR. Cette subvention 2021 inclut notamment des mesures nouvelles en faveur de l'attractivité salariale, des doctorants, des moyens aux laboratoires.
 
 Programmes 113 et 159 : Le BRGM signe des conventions émargeant sur ces programmes : la production réalisée en 2021 s’élève ainsi à 1 186 k€ (P113) et 302 k€ (P159).
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 303 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -12301,7 +12017,6 @@ Les ressources augmentent de + 8,73 M€ en 2021 par rapport à 2020 (soit + 
 - Les ressources après-mine s’établissent à 34,23 M€, soit une augmentation de 6,14 M€ par rapport à 2020 (+ 21,9 %).
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 Le niveau des subventions pour charge de service public (SCSP) hors après-mine reste globalement stable (+ 0,4 %). Les recettes de SCSP progressent de 0,53 M€ sur le programme 181 qui passe de 3,83 M€ inscrits au budget initial à 4,36 M€ en réalisé et de 0.32 M€ sur le programme 172 qui passe de 49,26 M€ au budget initial à 49,58 M€ en réalisé 2021 (+ 0,30 M€ Revosima, + 0,03 M€ pour prolongation des contrats doctoraux).
 
@@ -12332,7 +12047,6 @@ Les dotations aux provisions en fonctionnement s’élèvent à 8,9 M€ en 202
 Les produits financiers s’élèvent à 8,88 M€ en 2021 et sont essentiellement constitués de 1,5 M€ de dividendes versés par une filiale (SAGEOS) et 7 M€ de reprises sur provisions constituées antérieurement parmi lesquelles la reprise de la provision constituée sur les titres ERAMET détenus par BRGM EPIC pour 0,4 M€ et la reprise partielle de la provision constituée sur le prêt accordé à une filiale (BRGM SA) pour 6,6 M€. Les charges financières (0,21 M€) sont constituées presque exclusivement de dotations aux provisions (0,20 M€).
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 305 -->
 
 L’année 2021 permet de générer 6,87 M€ de capacité d’autofinancement (CAF), contre 10,46 M€ en 2020.
 
@@ -12382,7 +12096,6 @@ La trésorerie s’élève ainsi à 49,46 M€ fin 2021 (contre 38,27 M€ fin
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p306-t136 pages=306 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12423,7 +12136,6 @@ GANIL. Spiral2 est entré en service fin 2021. Le CEA vise à l’exploitation d
 ORPHEE est à présent dans une phase d’opérations de mise à l’arrêt définitif après 40 ans d’exploitation.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 307 -->
 
 ICOS est un réseau européen d’observation de la composition de l’atmosphère réunissant 14 pays européens dans un ERIC. Le LSCE (CEA, CNRS, UVSQ) coordonne le centre thématique atmosphère d’ICOS qui certifie les outils d’observation équipant les stations. Une nouvelle méthode d’estimation des flux de CO2 aux échelles régionales, combinant les mesures de CO2 et de radon, a été développée et déployée en 2021 sur les sites ICOS.
 
@@ -12458,7 +12170,6 @@ Le CEA a continué ses actions pour la lutte contre la pandémie de Covid-19, en
 Avec le projet PASREL (PAris-Saclay foRmation rEcherche & hôpitaL), le CEA développe un écosystème de recherche et d’innovation adossé au futur hôpital de Paris-Saclay. Il vient de franchir une étape importante avec l’obtention d’un financement CPER (33 M€ annoncés) pour le bâtiment.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 Dans le domaine de l’imagerie médicale, le CEA a obtenu les premières images avec l’IRM Iseult à 11,7  T à NeuroSpin (jalon COP), qui couronnent une vingtaine d’années de R&D pour mettre au point une IRM corps entier unique au monde
 
@@ -12491,7 +12202,6 @@ Dans le domaine des technologies CMOS, le CEA a poursuivi, en 2021, ses objectif
 Les efforts du CEA dans le cadre du programme d’investissement pour de nouveaux équipements de salle blanche se sont poursuivis en 2021 sur la ligne 300 mm (nœud 28-22 nm avec une projection jusqu’au 14 nm et 10 nm) conjointement avec le développement de briques technologiques. Un soin particulier a également été apporté à la jouvence des équipements de la plateforme 200 mm nécessaires notamment à la réalisation des programmes de recherche dans les domaines des microcomposants.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 309 -->
 
 Dans le domaine des micro-écrans, le CEA a poursuivi en 2021 ses travaux au profit du développement de la start-up Alédia, avec de plus le soutien du nouveau programme Displed de l’IRT Nanoelec démarré en 2021. Un des résultats technologiques majeurs obtenu cette année est la première co-intégration et la démonstration d’électroluminescence de nano-LEDs couleur native GaN, réalisée sur des tranches 200 mm épitaxiées par Alédia.
 
@@ -12520,7 +12230,6 @@ Le CEA se mobilise sur de grandes questions de physique, en intégrant science e
 Dans le domaine de l’interaction rayonnement-matière, les chercheurs étudient les mécanismes fondamentaux et les propriétés remarquables de la matière, souvent associées à des états magnétiques particuliers. Ils étudient l’interaction laser-matière et la dynamique ultra-rapide de la matière excitée (plateforme ATTOLAB). Pour la première fois, des orbitales moléculaires du diazote ont été caractérisées à partir de mesures interférométriques au moyen d’impulsions XUV attoseconde qui ouvrent de nouvelles perspectives pour la tomographie d’orbitales moléculaires ou la dynamique réactionnelle. Par ailleurs, des premières mesures de diffraction neutronique ont été réalisées sur la source IPHI-neutrons avec l’instrument DIOGENE.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 Dans le domaine de la physique des noyaux et des particules, les chercheurs étudient les propriétés des noyaux radioactifs et les interactions nucléaires. Des premières expériences sélectionnées par le comité scientifique international de Spiral2 seront réalisées en 2022. Auprès des grandes expériences du Cern, les physiciens testent les limites du modèle standard de la physique des particules. En vue du démarrage du LHC au Cern (run  3), les équipes du CEA ont participé, en 2021, à l’installation et aux tests des nouveaux détecteurs des expériences Atlas et Alice.
 
@@ -12543,7 +12252,6 @@ La stratégie du CEA en termes d’économie circulaire du carbone s’inscrit d
 Le CEA a déposé trois projets au challenge européen Horizon Prize pour la démonstration de production de carburant solaire (jalon COP). A Cadarache, le Bâtiment Cité des énergies a été livré et les équipes sont installées. Dans la perspective de substitution du platine dans les piles à combustible, des catalyseurs ont été synthétisés (plusieurs dizaines de grammes) en une seule étape à partir de nanotubes de carbone, de précurseurs azotés et d’un sel de fer. La formulation d’une encre et l’usage de techniques d’impression ont permis de réaliser de grandes surfaces de cathodes et de caractériser leurs performances.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 311 -->
 
 ##### Action 18 – Recherches scientifiques et technologiques dans le domaine des sciences de l'environnement
 
@@ -12604,7 +12312,6 @@ Des premières analyses géochimiques permettant d'identifier les contaminations
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 ###### Programme 172 (titre 3) :
 
@@ -12635,7 +12342,6 @@ La subvention destinée au financement des charges nucléaires de long terme des
 37,76 M€ ont été versés en 2021 dans le cadre du plan de relance : 30 M€ pour les projets d'extension des plateformes Tamaris et Plinius et 7,76 M€ pour les projets patrimoniaux de rénovation thermique des bâtiments.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 313 -->
 
 <!-- tableau id=p313-t114 pages=313 -->
 | Programmes CEA civil | Montant (€) | Hors FD |
@@ -12682,7 +12388,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 [^1]: [1] Appui logistique à l’événement européen sur les technologies industrielles du futur
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p314-t141 pages=314 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12749,7 +12454,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 315 -->
 
 <!-- tableau id=p315-t164 pages=315 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12796,7 +12500,6 @@ Lors du nouveau sommet Afrique-France à Montpellier, le Cirad a signé le 8 oct
 En matière de biodiversité, le Cirad a participé au Congrès mondial de la nature en tant que membre de l’Union internationale pour la conservation de la nature (UICN), coorganisant de multiples événements. Parmi ceux-ci, les thèmes de la biodiversité cultivée pour une agriculture durable et résiliente, la gestion des aires protégées ou encore une seule santé ont été mis à l’honneur.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 Un accord sur le télétravail a été signé avec les partenaires sociaux, véritable outil de modernisation de nos façons de travailler, il offre une meilleure qualité de vie au travail.
 
@@ -12845,7 +12548,6 @@ La crise du Covid-19 a impacté le pilotage et la gestion de projets en 2021 com
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 317 -->
 
 La subvention versée en 2021 par le P172 et en titre 3 au CIRAD (131 M€) augmente en application de la LPR. Ces mesures nouvelles concernent notamment les revalorisations salariales, les moyens aux laboratoires, et les doctorants.
 
@@ -12878,7 +12580,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p318-t141 pages=318 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12927,7 +12628,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 319 -->
 
 #### OPÉRATEUR CNRS - Centre national de la recherche scientifique
 
@@ -12968,7 +12668,6 @@ Comme en 2020, l’année 2021 a été marquée par la crise sanitaire qui a for
 Suite à la validation du Plan Données de la Recherche du CNRS fin 2020, une direction fonctionnelle, la DDOR, Direction des Données Ouvertes de la Recherche a été créée fin 2020. Sa mise en œuvre est effective depuis mars
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 2021 et ses champs d’actions sont les Données de la Recherche, mais aussi les Publications, l’Évaluation individuelle, et les Pratiques de la recherche. Un plan d’actions de la DDOR a été construit dans ce sens pour les trois prochaines années.
 
@@ -13009,7 +12708,6 @@ Outre la SCSP et cette dotation, le volet « recettes » comptabilise 985,990�
 - les produits issus de l’activité de recherche et des prestations de service, pour 48,068 M€ (1,3 % des recettes totales) : 30,232 M€ de ventes de produits et prestations de services correspondant à des expertises, analyses ou actions de formation, 17,835 M€ de redevances pour brevets et licences,
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 321 -->
 
 - les autres subventions ou produits divers, pour 117,178 M€ (3,1 % des recettes totales) : 63,427 M€ de produits de gestion courante, 25,253 M€ de subventions diverses, 23,922 M€ de produits financiers et exceptionnels, 0,498 M€ de dons et legs non affectés et 4,079 M€ d’opérations financières.
 
@@ -13068,7 +12766,6 @@ Quelques exemples d’actions 2021 en matière immobilière :
 - Rénovation du bâtiment TPR2 – Marseille (dépenses budgétaires : 21,043 M€ d’AE et 1,684 M€ de CP) : ce projet de 26 M€, soutenu par le Plan Campus pour 11,7 M€ et France Relance dans le cadre de l’amélioration énergétique des bâtiments pour 12,2 M€, consiste à poursuivre la rénovation de cet immeuble de grande hauteur situé sur le campus de Luminy avec une recherche d’amélioration énergétique de l’ouvrage. Les travaux prévoient le traitement des façades, la mise en conformité de la sécurité incendie, la restructuration et le réaménagement des laboratoires de physique théorique, biologie et mathématique pour offrir des conditions répondant aux meilleurs standards. Après les multiples étapes du dialogue compétitif, le marché de conception-réalisation a été notifié en mars 2021. Les travaux débutés en décembre 2021 devraient se poursuivre jusqu’au deuxième semestre 2023.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 - Installation d’un poste de livraison de 225 kV / 60 MVA – Grenoble (dépenses budgétaires : 4,156 M€ d’AE et 0,575 M€ de CP) : la construction de cet ouvrage technique soutenue par le FEDER à hauteur de 2,286 M€ permettra au Laboratoire National des Champs Magnétiques Intenses (LNCMI) de Grenoble de disposer d’une infrastructure dédiée à la génération et l’étude des champs magnétiques intenses pour des recherches dans le domaine de la physique fondamentale et appliquée. Lancé à l’été 2020, le marché de conception-réalisation a été notifié en juillet 2021 pour une prévision d’achèvement au second semestre 2023.
 
@@ -13181,12 +12878,10 @@ Quelques exemples d’actions 2021 en matière immobilière :
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 La subvention versée par le P172 au CNRS en titre 3 augment de +90 M€ en application de la LPR. Ces mesures nouvelles concernent notamment les revalorisations salariales, les moyens aux laboratoires, les doctorants.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 325 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -13241,7 +12936,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p326-t144 pages=326 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -13303,7 +12997,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 327 -->
 
 <!-- tableau id=p327-t127 pages=327 -->
 - **Unité** : (en milliers d'euros)
@@ -13351,7 +13044,6 @@ Pour 2021, les priorités stratégiques de GENOPOLE se déclinent selon quatre �
 - Axe 1 : Catalyser l’excellence scientifique de Genopole comme acteur majeur de la génomique et des biotechnologies, notamment sur les axes relatifs aux bio-industries (thérapies cellulaires et géniques), à la génomique numérique, et aux biotechnologies appliquées à la santé (humaine, animale et végétale) et à l’environnement (agro/foodTech, énergie) ;
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 - Axe 2 : Capitaliser sur l’excellence scientifique du pôle et asseoir son développement économique et son attractivité, y compris au niveau international ;
 
@@ -13380,7 +13072,6 @@ L’année 2021 a également été consacrée à la poursuite des projets relati
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 329 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -13436,7 +13127,6 @@ La participation financière des membres du GIP (dont l’État) est conforme au
 Les dépenses totales de fonctionnement s’élèvent à 13,359 M€ et sont inférieures au montant prévisionnel du budget initial d’un montant de 14,487 M€.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 La sous-consommation constatée au compte financier est majoritairement directement liée à la crise sanitaire 2020-2021.
 
@@ -13492,7 +13182,6 @@ Le niveau de la trésorerie du compte financier 2021, au regard du budget initia
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 331 -->
 
 <!-- tableau id=p331-t186 pages=331 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13540,7 +13229,6 @@ L’année 2021, impactée comme l’année 2020 par la crise sanitaire liée au
 - Une programmation de la Flotte ambitieuse pour 2021
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 - L’accompagnement des dossiers scientifiques et technologiques à fort impact (démarrage du programme cadre européen Horizon Europe dont une forte contribution à la définition de la « Mission Starfish », PPR Océan et Climat, implication dans plusieurs projets PEPR ou ExcellenceS du PIA4…)
 
@@ -13594,7 +13282,6 @@ L’année 2021, impactée comme l’année 2020 par la crise sanitaire liée au
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 333 -->
 
 La subvention versée en 2021 par le P172 et en titre 3 (176 M€) est en augmentation (+1,5 M€) en application de la LPR. Cette subvention inclut notamment des mesures nouvelles en faveur de l'attractivité salariale, des doctorants, des moyens aux laboratoires.
 
@@ -13627,7 +13314,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p334-t141 pages=334 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13672,7 +13358,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 335 -->
 
 <!-- tableau id=p335-t130 pages=335 -->
 - **Unité** : (en milliers d'euros)
@@ -13736,7 +13421,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p336-t127 pages=336 -->
 - **Unité** : (en milliers d'euros)
@@ -13784,7 +13468,6 @@ Le conseil d’administration a voté le Plan stratégique 2020-2024 (délibéra
 Complétant, cette dimension institutionnelle, l’établissement s’est doté d’une dimension certificative et normative en tant qu’organisme de formation. En effet, depuis, le 23 juillet 2020, L’IHEST est devenu organisme certificateur de la compétence « utiliser la démarche scientifique dans la prise de décision », certification octroyée par France Compétences. A ce titre, cette formation est éligible au Compte personnel de formation (CPF). Parallèlement, l’IHEST a poursuivi la démarche qualité engagée en 2017 et a obtenu le certificat Qualiopi-Cofrac le 14 décembre 2020, après l’audit du Bureau Veritas. Les prestations de l’institut ont ainsi été évaluées et jugées conformes aux caractéristiques énoncées dans le référentiel de certification et au programme de certification en vigueur. Ce label est obtenu pour quatre ans.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 337 -->
 
 ##### Le budget 2021
 
@@ -13816,7 +13499,6 @@ Un départ a été enregistré : 1 agent (fondée de pouvoir de l’agent compta
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -13870,7 +13552,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 339 -->
 
 <!-- tableau id=p339-t144 pages=339 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13929,7 +13610,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p340-t141 pages=340 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13986,7 +13666,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 341 -->
 
 #### OPÉRATEUR INED - Institut national d'études démographiques
 
@@ -14007,7 +13686,6 @@ Entretenant une relation privilégiée avec les organismes nationaux et internat
 Le développement de ses partenariats, européens et internationaux, se concrétise par l’intégration d’experts étrangers au sein de ses instances (conseil scientifique, commission d’évaluation) et un recrutement plus international de ses chercheurs. Le réseau d’accueil doctoral qui s’est mis en place dans le cadre du laboratoire d’excellence iPOPs « Individus, POPulations, sociétés » est aussi une marque de l’internationalisation et de cette politique d’ouverture de l’Ined. L’INED est également co-porteur avec l’université Paris 1 Panthéon-Sorbonne de l’école des hautes études démographiques (HED). Cette école universitaire de recherche (EUR) figure parmi les 29 lauréats du volet du programme d’investissements d’avenir dédié. Elle est soutenue par 6 universités, 8 écoles doctorales et 10 unités de recherche. L’Ined est également l’organisme de recherche partenaire de l’EUR « Sciences sociales du genre et de la sexualité » de l’École des hautes études en sciences sociales (EHESS), confirmant la position de référent de ces deux établissements partenaires sur le plan national et international sur les questions de genre et de sexualité.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 Sur le plan national, l’INED est membre de l’Idex Université de Paris et de l’alliance Sorbonne-Paris-Cité.
 
@@ -14045,7 +13723,6 @@ En 2021, le projet Observatoire français des parcours de vie (LifeObs) dont l�
 La subvention versée par le P172 à l'INED en titre 3 augmente en application de la LPR. Ces mesures nouvelles concernent notamment les revalorisations salariales, les moyens aux laboratoires, et les doctorants.
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 343 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -14100,7 +13777,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p344-t144 pages=344 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -14162,7 +13838,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 345 -->
 
 <!-- tableau id=p345-t127 pages=345 -->
 - **Unité** : (en milliers d'euros)
@@ -14211,7 +13886,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Parmi les tous premiers leaders internationaux en sciences agricoles, alimentaires et en sciences du végétal et de l’animal et au 4ème rang mondial en écologie et environnement, INRAE se caractérise par un solide ancrage territorial, favorisant les transferts vers le monde économique et le développement territorial. Avec 75 % de ses effectifs implantés en province sur plus de 110 sites, rattachés à 18 centres de recherche, l'institut est présent dans la quasi-totalité des régions françaises, y compris en Outre-mer.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 Organisées en 8 méta-programmes, 14 départements scientifiques et 268 unités de recherche, de service et expérimentales, les équipes d’INRAE sont impliquées dans des projets de recherche sur des enjeux européens ou internationaux tels que la sécurité alimentaire, l’adaptation de l’agriculture aux changements climatiques, la biodiversité et la gestion adaptative des ressources dans les territoires. L’institut s’appuie sur un dispositif d’infrastructures de recherche et d’unités expérimentales unique en Europe.
 
@@ -14246,7 +13920,6 @@ L’ensemble de ces ambitions est décliné au sein des contrats d’objectifs e
 Le nouveau contrat d’objectifs, de moyens et de performance (COMP) 2022-2026 a été approuvé lors du conseil d’administration de décembre 2021 et signé le 1er mars 2022.
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 347 -->
 
 ##### Faits marquants 2021
 
@@ -14333,12 +14006,10 @@ L’année 2021 a également été marquée par la crise sanitaire de la Covid-1
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 La subvention versée par le P172 à l'INRAE en titre 3 augmente de +17 M€ en application de la LPR. Ces mesures nouvelles concernent notamment les revalorisations salariales, les moyens aux laboratoires, et les doctorants.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 349 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -14393,7 +14064,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p350-t177 pages=350 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -14455,7 +14125,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 351 -->
 
 <!-- tableau id=p351-t140 pages=351 -->
 - **Unité** : (en milliers d'euros)
@@ -14508,7 +14177,6 @@ Par décret du Président de la République en date du 27 juin 2018, M. Bruno SP
 Ce COP est la réaffirmation d’Inria en tant qu’outil de la politique publique, au service de la souveraineté et de l’autonomie stratégique numérique de la Nation. L’ambition stratégique d’Inria est d’accélérer la construction d’un leadership scientifique, technologique et industriel, dans et par le numérique, de la France, dans une dynamique européenne. C’est donc le critère d’impact qui guide les choix stratégiques et leur mise en œuvre.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 Sur la base de l’évaluation du HCERES, qui a souligné en 2018 « l’excellence de la recherche de l’institut ainsi que l’efficacité de son organisation », la stratégie du COP, établie avec les tutelles et en partenariat avec d’autres opérateurs publics de l’ESR, repose sur 4 priorités : maintenir l’excellence scientifique, renforcer l’impact économique de l’institut, construire une organisation efficace et sereine, et renforcer l’apport d’Inria aux politiques publiques (au premier rang desquelles les politiques de sites universitaires).
 
@@ -14560,7 +14228,6 @@ Enfin, il est à noter qu’Inria a structuré son engagement en regard des stra
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 353 -->
 
 La subvention versée par le P172 à l'INRIA en titre 3 augmente de +11  M€ en application notamment de la LPR. Ces mesures nouvelles concernent notamment les revalorisations salariales, les moyens aux laboratoires, et les doctorants.
 
@@ -14591,7 +14258,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p354-t164 pages=354 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14646,7 +14312,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 355 -->
 
 <!-- tableau id=p355-t143 pages=355 -->
 - **Unité** : (en milliers d'euros)
@@ -14700,7 +14365,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p356-t136 pages=356 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -14745,7 +14409,6 @@ Après une année 2020 marquée par la crise sanitaire et la prédominance essen
 L’année 2021 a donc vu l’aboutissement des échanges entre l’Institut et ses tutelles pour finaliser son nouveau Contrat d’objectifs, de moyens et de performance, voté le 28 janvier 2022 lors d’un conseil d’administration exceptionnel et signé en présence des deux ministres de tutelle le 4 février 2022. Une première enveloppe a été allouée en 2021 (3  M€ en début d’année et 6 M€ complémentaires en fin d’année) pour initier des actions inscrites au contrat qui visent à renforcer les capacités de pilotage scientifique de l’Institut. On peut ici notamment citer la mise en place du premier Programme de Coordination Thématique « Interaging » qui vient donner une portée internationale au Programme
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 357 -->
 
 Scientifique Transversal (PST) « Agemed 2.0 », le renouvellement du PST « Microbiote 2 », le financement de fonds d’amorçage en santé publique et en santé mentale ainsi que l’accompagnement de la création du GIS et Centre C3R (Remplacement, Réduction, Raffinement).
 
@@ -14809,7 +14472,6 @@ L’excellence scientifique des chercheurs de l’Inserm s’est également trad
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 La subvention versée par le P172 à l'INSERM en titre 3 augmente de +44 M€ en 2021 en application de la LPR mais aussi des divers dispositifs créés pour lutter contre la crise sanitaire.
 
@@ -14820,7 +14482,6 @@ Les dispositifs pour lutter contre la crise sanitaire sont principalement CAPNET
 (pour mémoire, en 2020, le INSERM avait également reçu 11 M€ au titre du plan d'urgence Covid-19 et 2 M€ pour l'ANRS-MIE).
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 359 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -14877,7 +14538,6 @@ Avec un bénéfice de 133,9 M€, la capacité d’autofinancement s’établit
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 Des recettes arrivées tardivement augmentent la trésorerie et financeront des projets reportés en 2022.
 
@@ -14941,7 +14601,6 @@ Des recettes arrivées tardivement augmentent la trésorerie et financeront des 
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 361 -->
 
 <!-- tableau id=p361-t140 pages=361 -->
 - **Unité** : (en milliers d'euros)
@@ -14981,7 +14640,6 @@ Le compte financier 2021 affiche un solde budgétaire excédentaire à 182 M€
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 #### OPÉRATEUR IPEV - Institut polaire français Paul-Emile Victor
 
@@ -15018,7 +14676,6 @@ En parallèle, à l’initiative conjointe du directeur de l’IPEV et du Préfe
 (1) Le 9e membre initial, les Expéditions Polaires Françaises (EPF) ont démissionné du conseil d’administration en décembre 2020 du fait de la dissolution de l’association.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 363 -->
 
 <!-- tableau id=p363-t188 pages=363 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15063,7 +14720,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p364-t141 pages=364 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15110,7 +14766,6 @@ Le compte de résultat fait apparaître 18 815 K€ de charges et 18 131 K€ de
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 365 -->
 
 <!-- tableau id=p365-t130 pages=365 -->
 - **Unité** : (en milliers d'euros)
@@ -15174,7 +14829,6 @@ Le compte de résultat fait apparaître 18 815 K€ de charges et 18 131 K€ de
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p366-t127 pages=366 -->
 - **Unité** : (en milliers d'euros)
@@ -15227,7 +14881,6 @@ Pour conduire son action, l’IRD est structuré en trois pôles : Science, Dé
 Sur les sites universitaires métropolitains, l’Institut s’est investi dans la dynamique de structuration régionale portée les Programmes d’investissements d’avenir (PIA), le Plan France Relance tant à l’échelle des établissements qu’à celle des structures de recherche et formation. Il est ainsi lauréat de la 2e vague des mesures de préservation de l’emploi
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 367 -->
 
 R&D financées dans le cadre de France Relance. L’IRD a conclu en 2021 plusieurs accords-cadres avec des établissements de l’ESRI : IFREMER, CIRAD, Aix-Marseille Université et Université Côte d’Azur (UCA).
 
@@ -15274,7 +14927,6 @@ L’IRD a signé avec l’AMUE (Agence de mutualisation universités et établis
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 La subvention versée par le P172 à l'IRD en titre 3 augmente de +3 M€ en application de la LPR. Ces mesures nouvelles concernent notamment les revalorisations salariales, les moyens aux laboratoires, et les doctorants.
 
@@ -15322,7 +14974,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2021 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 369 -->
 
 <!-- tableau id=p369-t141 pages=369 -->
 - **Titre** : TRÉSORERIE
@@ -15374,7 +15025,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p370-t141 pages=370 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15440,7 +15090,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 # PROGRAMME 193 : Recherche spatiale
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Recherche spatiale Programme n° 193 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -15459,7 +15108,6 @@ Alors que le CNES a fêté ses 60 ans d’existence en 2021, l’année a été 
 En 2021, Arianespace a réalisé 15 lancements (5 de plus qu’en 2020) dont sept depuis Kourou et ajouté 22 satellites à son carnet de commande. Parmi les lancements de l’année 2021, il faut noter le retour en vol de Vega avec, à son bord, le premier satellite d’observation de la terre à très haute résolution de la constellation Pléiades Neo, le record de performance (plus de 10 tonnes en orbite) réalisé par Ariane 5 lors du lancement des satellites de télécommunication commercial SES 17 et militaire SYRACUSE 4A (lancement au cours duquel le système de sauvegarde Kassav 1 a été qualifié) ou encore l’excellente précision d’injection qui a permis un gain significatif de durée de vie pour le télescope spatial James Webb lancé en décembre 2021 par Ariane 5 depuis Kourou. 2021 a également été marquée par plusieurs accords majeurs sur les lanceurs signés avec nos partenaires allemands, italiens et l’ensemble des États membres de l’ESA (résolution du 13 août 2021) visant à affirmer la préférence européenne pour les lancements de satellites, ouvrir la compétition intra-européenne sur le marché des microlanceurs et surtout sécuriser l’exploitation d’Ariane 6 et Vega C. Le lancement inaugural de ces deux nouveaux lanceurs est prévu en 2022. Le pas de tir ELA 4 qui a été réalisé sous maîtrise d’œuvre CNES pour accueillir Ariane 6 a été inauguré en septembre 2021. Enfin, la rénovation du pas de tir Diamant pour accueillir des microlanceurs au CSG a débuté.
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Recherche spatiale Programme n° 193 373 -->
 
 Les activités de lancement réalisées par Arianespace mais aussi la maîtrise des satellites par des opérateurs français sont soumis à la loi sur les opérations spatiales (LOS). En 2021, le CNES en lien avec ses tutelles a contribué à faire évoluer cette loi, pour, dans un premier temps, garantir la protection des intérêts de la défense nationale. Modifiés dans le cadre d’une ordonnance prise sur le fondement de la Loi de programmation de la recherche, les textes ont été publiés début 2022 pour une mise en application à partir du 1er janvier 2023. Dans le même temps, les services techniques du CNES ont entamé un processus de mise à jour de la réglementation technique.
 
@@ -15474,7 +15122,6 @@ L’année 2021 a également été marquée par le deuxième vol de Thomas Pesqu
 Enfin, en 2021, le CNES a multiplié les initiatives pour soutenir l’innovation et les acteurs émergents en lançant l’initiative SpaceFounders, 1er accélérateur spatial franco-allemand qui compte cinq startups françaises sur les 10 de sa première promotion ou encore l’incubateur Tech the Moon qui accompagne depuis fin 2021 cinq entrepreneurs qui proposent des projets liés aux enjeux d’une présence humaine durable sur la Lune. Le support aux sociétés émergentes et au secteur des applications a aussi été renforcé avec la montée en puissance de « ConnectbyCNES » qui fédère maintenant une offre complète de soutien et d’accompagnement destinée aux entreprises et acteurs institutionnels qui souhaitent utiliser des technologies ou solutions spatiales. Enfin, en 2021, le fond CosmiCapital entièrement dédié au NewSpace a réalisé son premier closing de 38 M€.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Recherche spatiale Programme n° 193 Bilan stratégique PLR 2021 -->
 
 Remarque : Les prévisions 2023 présentées dans le reste du rapport ont été établies avant la crise ukrainienne et les sanctions envers la Russie qui impactent fortement la filière spatiale (arrêt des lancements Soyouz depuis Kourou, reports de missions comme Exomars, fournisseurs d’équipements satellitaires – ex. moteurs électriques - alternatifs à identifier...). Il conviendra donc d’analyser ces cibles avec prudence.
 
@@ -15505,7 +15152,6 @@ Remarque : Les prévisions 2023 présentées dans le reste du rapport ont été
 ##### INDICATEUR 5.1 : Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 375 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -15547,7 +15193,6 @@ Tous les indicateurs sont calculés en compte fractionnaire, c'est-à-dire en te
 Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, on adopte l’usage habituel en bibliométrie de calcul de l’indicateur en moyenne triennale glissante : la valeur indiquée en année n est alors la moyenne des valeurs constatées en n, n-1 et n-2.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLR 2021 -->
 
 Limites et biais connus  : calculé sur un périmètre relativement étroit, comportant un nombre limité de publications et à partir d’un corpus reposant sur l’identification de missions spatiales, l’indicateur apparaît assez instable. Les évolutions d’une année à l’autre doivent donc être interprétées avec prudence. De même l’établissement de cibles est un exercice délicat.
 
@@ -15586,7 +15231,6 @@ La production scientifique française constatée par l’OST (Observatoire des S
 La bonne tenue de ces indicateurs liés à la production scientifique se concrétise au travers des publications   réalisées au titre des résultats de missions comme Perseverance équipée de l’instrument français Supercam, comme GAIA, qui détient à présent le record de publications annuelles pour une mission spatiale (devant le Hubble Space Telescope) suite à la sortie du 3ème catalogue d’étoiles eDR3, ou comme INSIGHT, dont les différents articles parus dans la revue Science concernant la structure de Mars couvrent la quasi-totalité de ses objectifs scientifiques grâce aux sismomètres SEIS. Soulignons également qu’avec encore plus de 100 publications de rang A chaque année, l’extension de l’exploitation au CNES d’une mission comme SMOS a été décidée en 2021. Le travail de fond sur la mise à disposition des données spatiales avec les pôles de données au sein de Data Terra, les lancements récents de missions comme
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 377 -->
 
 CHEOPS, Solar Orbiter, Sentinel 6 MF ou du retour d’échantillon de la mission HAYABUSA2 avec les analyses de l’instrument Micromega, devraient permettre de consolider la position enviable de la production scientifique française.
 
@@ -15605,7 +15249,6 @@ En 2021, Airbus Defence & Space et Thales Alenia Space conservent une position d
 Les évolutions pressenties sur les marchés des lanceurs et des télécommunications nécessitent ainsi de poursuivre et de renforcer la politique de soutien de l’État déjà engagée, à l’image de ce qui a été mis en œuvre dans le cadre du Plan de Relance spatial.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Garantir à la France et à l'Europe un accès à l'espace libre, compétitif et fiable
 
@@ -15658,7 +15301,6 @@ Limites et biais connus : les lancements des Vega et Soyouz étant pris en compt
 Malgré la pression commerciale exercée, en particulier par l’acteur américain SpaceX, Arianespace a réussi à capter en 2021 deux des six nouveaux contrats de lancement en orbite géostationnaire du marché commercial ouvert (deux contrats 2021, non comptabilisés ici, étaient des avenants pour le transfert de charges utiles déjà contractualisées, d’Ariane 5 vers Ariane 6).
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 379 -->
 
 Sur les quinze lancements réalisés par Arianespace en 2021, sept lancements ont été opérés depuis le centre spatial guyanais de Kourou (CSG), à savoir : trois Ariane 5, trois Vega et un Soyouz. Huit lancements Soyouz ont été réalisés de Russie (principalement pour des satellites Oneweb).
 
@@ -15697,7 +15339,6 @@ Coûts : prévision du coût à achèvement estimé à mi-2020 de l’ensemble 
 Le calcul du sous-indicateur normalise les écarts (moyenne des écarts en pourcentage au lieu de l’écart moyen en euros) afin d’éviter que les gros projets n’écrasent les autres et pour introduire une liste actualisée de projets.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLR 2021 -->
 
 Délais : écart constaté entre prévisions et réalisations d’événements clefs de projets. On calcule la moyenne des écarts (en nombres de mois) entre les prévisions (dites « dates prévues »), effectuées lors de la décision du projet pour la survenue d’événements majeurs (liés aux projets), et les «  dates constatées » de réalisation (ou de nouvelle prévision) de ces mêmes événements.
 
@@ -15732,7 +15373,6 @@ Indicateur de performance des projets en exploitation
 La conduite des opérations en vol et les retours d’expérience des différentes missions en 2021 ont montré encore une fois l’excellent comportement de celles-ci d’un point de vue technique au niveau des matériels. Ce fut par exemple le cas de l’instrument SEIS de la mission INSIGHT mais aussi de SUPERCAM après l’atterrissage du Rover américain Persévérance sur Mars et des découvertes qu’ils permettent. Les décisions d’extension de missions comme SMOS ou SARAL au-delà de leur durée de vie nominale en attestent également, tout comme celle du nanosatellite ANGELS pour 2 années de plus avec des opérations de tests en vol des logiciels durant l’année écoulée, qui vont permettre de rendre plus robuste la mise en œuvre de la future constellation de collecte de données KINEIS.
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 381 -->
 
 La disponibilité des missions opérationnelles reste un motif de grande satisfaction exprimée par leurs utilisateurs tels qu’EUMETSAT ou encore l’EMA et la DGA pour la Défense française. On peut ainsi noter que le satellite CSO-2 est passé en exploitation début 2021 aux côté de CSO-1 pour répondre aux besoins du ministère des Armées ou encore que le satellite JASON3 opéré au CNES a permis l’étalonnage de Sentinel 6A dans le cadre de Copernicus. L’arrêt de la station de Kerguelen a pu être géré sans perturber la disponibilité des missions opérationnelles et progressivement le réseau multi-missions va être complété par des stations plus petites pour assurer la montée en puissance du trafic opéré. En tant que ‘Emergency Call Officer’ en 2021, le CNES a assuré 4 fois l’activation de la charte internationale ‘Espace et Catastrophes majeures’. Il continue également de jouer un rôle reconnu et apprécié dans le service en opérations « Search & Rescue » du programme Cospas/Sarsat, sur ses moyens propres en assurant la fourniture de ce service Galileo par délégation de la Commission européenne.
 
@@ -15768,7 +15408,6 @@ Le second sous-indicateur s’applique aux instruments embarqués : radars, sys
 Comme les années passées, la progression de cet indicateur continue de refléter l’évolution du marché des télécommunications, avec plus particulièrement la concrétisation de différentes constellations (indicateur hors nanosatellites et hors Galileo, dont les satellites opérationnels ne sont pas réalisés jusqu’à présent par l’industrie française, contrairement au segment sol). Après la prise en compte de constellations comme Globalstar au début de la décennie, puis les déploiements de celles d’Iridium-Next et d’O3B également développées par Thalès Alenia Space qui sont achevés et dont les premiers satellites lancés continuent d’être retirés du service opérationnel, l’indicateur mis à jour pour 2021 prend en compte le redémarrage massif de lancements de satellites de la méga-constellation ONEWEB conçue par Airbus Defence & Space (ADS), suite à sa reprise par un consortium indo-britannique (groupe Bharti associé au gouvernement britannique) rejoint depuis au capital par la société Eutelsat. Ce sont ainsi presque 300 satellites ONEWEB qui ont été lancés en 2021, permettant d’avoir plus de la moitié de la flotte de cette constellation en orbite. Les générations suivantes arrivent avec de nouveaux concepts portés par l’industrie française pour les projets commercialement ouverts (réflexions préliminaires d’une nouvelle génération Oneweb du côté Airbus Defence & Space (ADS) et sélection de Thales Alenia Space pour le développement de la constellation Lightspeed de TELESAT).
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLR 2021 -->
 
 Pour autant, chacun de ces satellites de constellation LEO ne peut pas être comparé en termes de capacité de gestion de communications en volume, d’activité industrielle ni de coût avec un satellite géostationnaire classique (compté numériquement au même niveau dans cet indicateur). Ces deux segments de marché restent très différents et encore complémentaires en termes d’usages, avec des concepts faisant que les caractères globaux pertinents d’un point de vue applicatif autant qu’industriel sont atteints avec un grand nombre de ‘petits’ satellites pour les constellations LEO ou quelques satellites géostationnaires surpuissants.
 
@@ -15785,7 +15424,6 @@ Même si ces systèmes dépassent souvent très largement leur durée de vie nom
 A quelques exceptions près, la demande institutionnelle reste encore le principal moteur du marché d’observation en Europe. Dans le domaine civil, cela se matérialise en particulier au travers du programme de météorologie d’EUMETSAT (programmes MTG et METOP-SG en fin de développement) et du programme COPERNICUS de l’Union européenne dont les commandes de nouvelle génération de « sentinels » ont été attribuées en 2020 (les missions CHIME, LSTM, CRISTAL, CO2M impliquant l’industrie française…). La Défense Nationale a par ailleurs initié les activités d’avant-projet de programmes de nouvelle génération comme IRIS (ROIM) et CELESTE (ROEM).   Pour sa part, le CNES a consolidé des programmes actuellement en développement comme SWOT, MICROCARB ou MERLIN (soutenu par les investissements d’avenir) ainsi que TRISHNA, tout en se projetant sur l’amélioration de l’usage des données d’observation de la Terre (AI4GEO, pôle de données Gaia Data avec le soutien du PIA…). Hors Pleiades Neo, les programmes commerciaux en réflexion en observation de la Terre sont encore le plus souvent à base de nanosatellites ou cubesats. Enfin, dans leur ensemble, les nouveaux projets de commandes institutionnelles à l’export ont été encore reportés du fait de l’impact économique de la crise sanitaire de la Covid-19 qui s’est poursuivie en 2021.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 383 -->
 
 #### OBJECTIF 5 – Parfaire l'intégration européenne de la recherche spatiale française
 
@@ -15824,12 +15462,10 @@ Le premier sous-indicateur traduit la stratégie spatiale nationale, consistant 
 Pour la même raison que celle exposée ci-dessus, la réalisation du second sous-indicateur à 18  % s’infléchit légèrement par rapport à 2020. La fin du remboursement de la dette susmentionnée ne doit pas faire oublier la montée en puissance de l’Union européenne et d’autres États européens (Allemagne, Italie et Royaume-Uni) en termes de budgets spatiaux et de contributions à l’ESA comme le Conseil au niveau ministériel CMIN19 / SPACE19+ de Séville l’a montré. Cette évolution traduit un plus grand partage européen d’une activité spatiale devenue plus mature.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLR 2021 -->
 
 Concernant le troisième sous-indicateur, la France a été le premier pays bénéficiaire du programme H2020 Espace, devant l’Allemagne, l’Italie et l’Espagne sur l’ensemble de la période 2014-2020 avec un taux de retour d’environ 20  %. Depuis début 2021, le programme cadre de recherche H2020 a été remplacé par le programme Horizon Europe, dans lequel il n’y a plus de volet Espace dédié (le spatial s’intégrant dans le cluster Industrie, Numérique et Espace).   Les appels à propositions (AAP) 2021 et 2022 ont été ouverts par la Commission européenne en même temps le 28 octobre 2021. Les dossiers sont attendus pour le 16 février 2022 et les résultats seront annoncés mi-2022. Pour cette raison, il n’est pas possible de définir de valeur de ce 3ème sous-indicateur en 2021.
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Recherche spatiale Programme n° 193 385 -->
 
 ## Présentation des crédits
 
@@ -15862,7 +15498,6 @@ Concernant le troisième sous-indicateur, la France a été le premier pays bén
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Recherche spatiale Programme n° 193 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p386-t164 pages=386 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -15891,7 +15526,6 @@ Concernant le troisième sous-indicateur, la France a été le premier pays bén
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Recherche spatiale Programme n° 193 387 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -15942,7 +15576,6 @@ Concernant le troisième sous-indicateur, la France a été le premier pays bén
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Recherche spatiale Programme n° 193 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p388-t152 pages=388 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -15980,7 +15613,6 @@ Concernant le troisième sous-indicateur, la France a été le premier pays bén
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche spatiale Programme n° 193 389 -->
 
 ## Justification au premier euro
 
@@ -16029,7 +15661,6 @@ Le montant inscrit au projet de loi de finances (PLF) 2021 du programme 193 « R
 Aucun amendement parlementaire n’est venu modifier les montants inscrits sur le programme 193 au PLF. Le montant inscrit en loi de finances initiales (LFI) 2021 est donc identique à celui du PLF.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -16071,7 +15702,6 @@ Le calcul de la réserve de précaution s’est opéré en deux étapes :
 - une minoration de la réserve est appliquée en ramenant le taux de mise en réserve à 0,5 % sur la part de la subvention (SCSP) du CNES correspondant à la masse salariale, soit -3,10 M€ en AE et en CP.
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche spatiale Programme n° 193 391 -->
 
 <!-- tableau id=p391-t118 pages=391 -->
 |  | AE | CP |
@@ -16091,7 +15721,6 @@ Deux modifications introduites par loi n° 2021-1549 du 1er décembre 2021 de f
 - l’annulation des crédits mis en réserve du CNES et d’EUMETSAT, soit 19,33 M€ en AE et en CP.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p392-t164 pages=392 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -16125,7 +15754,6 @@ Deux modifications introduites par loi n° 2021-1549 du 1er décembre 2021 de f
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche spatiale Programme n° 193 393 -->
 
 ### Justification par action
 
@@ -16165,7 +15793,6 @@ Le montant des crédits votés en LFI était de 59,00 M€ en AE et CP sur l�
 Les crédits finalement versés s’élèvent à 57,01 M€, après application de la réserve de précaution correspondant à l'action et conformément aux disponibilités de crédits résultant de la loi n° 2021-1549 de finances rectificative pour 2021 du 1er décembre 2021.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -16213,7 +15840,6 @@ CNES.
 Les crédits finalement versés sur cette action s’élèvent à 142,05 M€, après application de la réserve de précaution correspondant à l'action et conformément aux disponibilités de crédits résultant de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021.
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche spatiale Programme n° 193 395 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -16255,7 +15881,6 @@ Les crédits finalement versés en 2021 au titre de l'action n° 03 s’élèv
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -16291,7 +15916,6 @@ Le montant des crédits votés en LFI 2021 sur l’action n° 04 du programme 1
 Les crédits finalement versés en 2021 au titre de l'action n° 04 s’élèvent à 602,86 M€ en AE et en CP, dont 118,86 M€ positionnés sur la catégorie 32 et 484 M€ sur la catégorie 64.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche spatiale Programme n° 193 397 -->
 
 <!-- tableau id=p397-t152 pages=397 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16341,7 +15965,6 @@ Cette action concerne :
 - les activités de recherche concernant les technologies génériques qui doivent permettre d’améliorer les performances des satellites en termes de fiabilité, de puissance disponible, de masse embarquée, de contrôle d’altitude et d’orbite, de stockage et de transmission de données ou de capacités de calcul, sans oublier les performances des charges utiles.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2021 -->
 
 Hormis la station spatiale internationale, qui est un programme international auquel la France contribue principalement au travers de l’ESA, les travaux sont menés essentiellement dans un cadre national.
 
@@ -16378,7 +16001,6 @@ La contribution française à l’ESA a été budgétée à hauteur de 1 075,32�
 Sur l’action n° 05, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 140,00 M€ en AE et CP. Le montant des crédits versés est identique à celui de la programmation de la loi de finances initiale.
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche spatiale Programme n° 193 399 -->
 
 <!-- tableau id=p399-t161 pages=399 -->
 - **Titre** : ACTION 06 – Moyens généraux et d'appui à la recherche
@@ -16424,7 +16046,6 @@ La contribution française à l’ESA a été budgétée à hauteur de 1 075,32�
 Sur l’action n° 06, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 41,32  M€ en AE et CP. Le montant des crédits versés est identique à celui de la programmation de la loi de finances initiale.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p400-t161 pages=400 -->
 - **Titre** : ACTION 07 – Développement des satellites de météorologie
@@ -16470,7 +16091,6 @@ La contribution française appelée par EUMETSAT a été couverte par un transf
 Après versement de la contribution du P193 à EUMETSAT (64,40 M€) et annulation de la réserve de précaution (2,76 M€) conformément à la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021, il restait 1,85 M€ de crédits disponibles non consommés sur l'action à la fin de l'année 2021, qui ont fait l'objet d'une demande de report sur 2022 sur cette même action.
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche spatiale Programme n° 193 401 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -16510,7 +16130,6 @@ Après application de la réserve (16,57 M€), les crédits disponibles sont d
 L’exécution en 2021 s’est élevée à hauteur des crédits disponibles (474,99 M€) en raison de l’annulation de la totalité des crédits mis en réserve portant sur le CNES dans le cadre de la loi n° 2021-1549 du 1er décembre  2021 de finances rectificative pour 2021.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2021 -->
 
 - Transfert du CNES à l’ESA en 2021
 
@@ -16556,7 +16175,6 @@ Suite au dégel de la réserve de précaution portant sur l'ESA dans le cadre de
 Le schéma d’emplois exécuté en 2021 est de -1.
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2021 Opérateurs Recherche spatiale Programme n° 193 403 -->
 
 ## Opérateurs
 
@@ -16589,7 +16207,6 @@ Le CNES opère aussi le volet Espace du programme d’Investissements d’avenir
 Suite au transfert d’attribution en matière de politique spatiale qui a eu lieu à l’été 2020, un partage des responsabilités entre la Direction Générale de la Recherche et de l’Innovation (DGRI) et Direction Générale des Entreprises (DGE), privilégiant la coordination permanente, les compétences respectives et la complémentarité, a donc été agréé. Jusqu’à fin 2021, le MESRI a été responsable de l’exécution budgétaire du programme P193 «  Recherche Spatiale ». L’entière responsabilité comptable du P193 a été transférée au MEFR à compter du 1er janvier 2022. Le MESRI reste néanmoins associé aux conférences budgétaires organisées sur ce programme puisqu’il s’inscrit dans la Loi de Programmation de la Recherche (LPR). Au-delà de ces changements au niveau des tutelles, la présidence du CNES a aussi été renouvelée en 2021 avec la nomination de Philippe Baptiste qui, dès son arrivée, s’est appuyé sur les conclusions d’une mission d’inspection menée à l’été 2021, pour finaliser le contrat d’objectifs et de performance 2022 – 2025 de l’établissement et a proposé une nouvelle organisation interne qui a été mise en place en janvier 2022.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Recherche spatiale Programme n° 193 Opérateurs PLR 2021 -->
 
 Alors que le CNES a fêté ses 60 ans d’existence en 2021, l’année a été marquée par la poursuite de la crise sanitaire COVID, source de difficultés pour les activités industrielles et les projets conduits en coopération internationale. Afin de soutenir la filière, le CNES a été désigné comme opérateur unique du volet spatial de France Relance doté de 365 M€ via le programme 363 « Compétitivité ». En seulement quelques mois, le CNES a engagé l’ensemble des crédits ouverts en 2021 en signant près de 150 contrats avec une centaine d’entreprises, dont 80 % de startups et PME. Ce soutien se poursuivra, en 2022 et au-delà, au travers de France 2030 puisque le spatial a été identifié comme l’un des dix domaines prioritaires de ce plan d’investissement. En 2021, le CNES a également poursuivi et renforcé les actions de soutien mises en place dès le début de la pandémie comme l’Observatoire du Spatial, qui assure une veille à l’international et un dialogue régulier avec les acteurs de l’écosystème (industriel, laboratoires, pôles de compétitivité) afin de mettre en place des mesures d’accompagnement spécifiques en fonction des difficultés rencontrées.
 
@@ -16602,7 +16219,6 @@ Pour la filière des télécommunications, l’industrie française a encore une
 Dans le domaine de l’observation de la Terre, les essais d’environnements du satellite SWOT ont débuté fin 2021 après l’assemblage réussi de la charge utile d’altimétrie sur la plateforme par Thales Alenia Space. L’observatoire spatial du climat (SCO) s’est encore renforcé et élargi à de nouveaux signataires et bénéficiaires avec désormais un portefeuille de plus de 40 projets dont 36 émanant de la France (parfois en coopération internationale) sur toutes les thématiques de l’adaptation au changement climatique. On peut également souligner qu’en 2021, le CNRS a attribué la médaille d'argent à la chercheuse Cathy Clerbaux, directrice de recherche CNRS au LATMOS pour ses travaux sur l’instrument IASI (Interféromètre atmosphérique de sondage dans l’infrarouge) développé par le CNES en coopération avec EUMETSAT.
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2021 Opérateurs Recherche spatiale Programme n° 193 405 -->
 
 Au niveau européen, le nouveau schéma de gouvernance du règlement des programmes spatiaux de l’Union Européenne a été signé le 22 juin 2021 entre la Commission Européenne, l’ESA et l’agence des programmes spatiaux de l’Union européenne (EUSPA) nouvellement créée. L’EUSPA a notamment réalisé pour la première fois les opérations initiales de mise en orbite des deux derniers satellites Galileo lancés en décembre 2021 par Soyouz depuis Kourou. Ces satellites permettront à la constellation de disposer de 24 satellites opérationnels au premier semestre 2022. L’autre programme phare de l’UE, Copernicus, a continué de fournir, au travers de ses six services, des données clés en lien avec l’environnement. L’ESA a proposé en juin 2021 un scénario pour l’évolution du programme Copernicus, intégrant le développement de six nouvelles missions et la préparation du remplacement des missions déjà lancées afin d’assurer la continuité améliorée des services Copernicus. Des solutions ont été trouvées pour financer ce scenario malgré l’impact du Brexit. Enfin, au niveau européen, le déploiement du programme Horizon Europe, qui succède à H2020 pour la période 2021-2027, a commencé avec la publication des premiers appels à projets au 4ème trimestre 2021. La préparation de la prochaine conférence ministérielle de l’ESA qui aura lieu à Paris en novembre 2022 a également commencé avec la mise en place, comme cela avait été le cas en 2019, de groupes de travail animés par le CNES dans le cadre du comité de concertation État-industrie sur l’Espace (COSPACE).
 
@@ -16648,10 +16264,8 @@ Enfin, en 2021, le CNES multiplié les initiatives pour soutenir l’innovation 
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Recherche spatiale Programme n° 193 Opérateurs PLR 2021 -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2021 Opérateurs Recherche spatiale Programme n° 193 407 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -16706,7 +16320,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Recherche spatiale Programme n° 193 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p408-t144 pages=408 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16777,7 +16390,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2021 Opérateurs Recherche spatiale Programme n° 193 409 -->
 
 <!-- tableau id=p409-t273 pages=409 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16833,7 +16445,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Recherche spatiale Programme n° 193 Opérateurs PLR 2021 -->
 
 (1) La réalisation reprend la présentation du RAP 2020.
 
@@ -16846,7 +16457,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 # PROGRAMME 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -16875,7 +16485,6 @@ Par ailleurs, IFPEN a poursuivi ses actions en matière de formation et de souti
 Le Commissariat à l'énergie atomique et aux énergies alternatives (CEA) se positionne comme un accélérateur de la transition énergétique en prônant une approche intégrée du système énergétique s'appuyant à la fois sur les modes de production (énergie nucléaire et énergies renouvelables) et leurs interactions au sein du réseau (stockage, pilotage, conversion). Il développe des briques technologiques du système énergétique, en concentrant ses efforts sur des composants clés pour les besoins nationaux et européens, à court et moyen terme, tout en explorant certaines pistes de plus long terme. Les principales réalisations 2021 du CEA sont les suivantes :
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Bilan stratégique mobilité durables Programme n° 190 413 -->
 
 - dans le domaine photovoltaïque, le CEA a poursuivi ses travaux de conception et fabrication d’un module hétérojonction de forte puissance et travaille au développement de la technologie tandem pérovskite-Silicium à hétérojonction ;
 
@@ -16900,7 +16509,6 @@ Dans le domaine des risques, le programme porte les crédits de l’Institut nat
 À l’écoute des besoins issus des politiques publiques, tout comme des besoins de la société et des industriels, la recherche de l’INERIS se développe en étroite synergie avec ses activités d’appui et d’expertise. Ses équipes mènent des travaux de recherche appliquée au service de l’évaluation et de la maîtrise des risques technologiques. Ils concernent la compréhension, la simulation, voire l’anticipation des phénomènes dangereux et de l’impact environnemental et sanitaire des polluants chimiques et le développement d’outils et de méthodes pour maîtriser les risques qu’ils induisent, prévenir leur déclenchement et protéger l’environnement, les personnes et les biens. L’activité de recherche de l’INERIS s’appuie sur des moyens expérimentaux uniques (laboratoires, essais en grand ou in situ), de la modélisation et des expertises de terrain.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Bilan stratégique PLR 2021 -->
 
 En 2020, l’INERIS avait été évalué comme organisme de recherche par le Hceres et avait redéfini ses priorités d’actions dans le cadre de l’élaboration de son nouveau contrat d’objectifs et de performances (COP) 2021-2025. Un plan d’action en réponse aux recommandations du HCERES a été élaboré 2021. Il comprend notamment une réflexion sur sa stratégie partenariale en France comme à l’international, sur sa gouvernance scientifique externe, sur son positionnement sur des sujets émergents. Le COP identifie un certain nombre de verrous et de jalons scientifiques qui seront les priorités de recherche de l’institut pour les années à venir. Ils répondent aux enjeux posés au sein des trois thématiques structurantes du COP :
 
@@ -16927,7 +16535,6 @@ Enfin et conformément aux engagements pris en matière de politique RSE, l’IR
 Dans les domaines des transports, de la construction, de l’aménagement et des réseaux , le programme finance deux établissements ayant des activités de recherche : l’université Gustave Eiffel (établissement public expérimental créée le 1er janvier 2020 à partir de l’ancien Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR)). L’université Gustave Eiffel (UGE) reprend les missions de l’IFSTTAR et d'autres établissements qui ont intégré le périmètre de cet établissement public expérimental : l’ancienne université Paris-Est Marne-la-Vallée, l’École d’Architecture de la Ville et des Territoires et trois écoles d’ingénieurs : ESIEE Paris, l’EIVP et l’ENSG (école dépendant de l’Institut national de l’information géographique et forestière).
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Bilan stratégique mobilité durables Programme n° 190 415 -->
 
 L'UGE conduit notamment des travaux de recherche finalisée et d’expertise dans les domaines des transports, des infrastructures, des risques naturels et de la ville pour améliorer les conditions de vie et favoriser un développement durable de nos sociétés.
 
@@ -16958,7 +16565,6 @@ En 2021, le CSTB a poursuivi son implication dans des projets de recherche et d�
 De même, l’accélérateur de start-up du CSTB – le CSTB’Lab – a accueilli une dizaine de nouvelles sociétés sélectionnées par un jury. Elles sont accompagnées au plan scientifique et technique par le CSTB, a minima durant un an, pour consolider leurs projets, développer de nouvelles fonctionnalités et services et augmenter la valeur ajoutée de leur offre. Ces start-ups s’ajoutent aux 53 entreprises innovantes ayant déjà bénéficié de l’appui du CSTB’Lab.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Bilan stratégique PLR 2021 -->
 
 Le CSTB participe toujours à l’Institut Efficacity, dédié à la transition énergétique des villes, qui réunit vingt-huit partenaires, industriels et chercheurs.
 
@@ -16975,7 +16581,6 @@ La feuille de route que l’État a définie en concertation avec les industriel
 Les choix de soutien des projets des industriels sont basés sur leur contribution à cet objectif prioritaire de transition écologique accélérée du transport aérien, et sur leur cohérence technique et temporelle avec le lancement, d’ici la fin de la décennie, de nouveaux programmes d’aéronefs de toutes tailles, à la fois décarbonés et compétitifs. La Direction générale de l'aviation civile (DGAC) prend également en compte la maturité technique et financière du contenu proposé et s’assure par ailleurs de la bonne inclusivité des partenariats de R&D, c’est-à-dire de l’association aux travaux des acteurs pertinents, notamment des PME-ETI de la filière.
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Bilan stratégique mobilité durables Programme n° 190 417 -->
 
 La quasi-totalité du soutien est consacré à des subventions à la recherche, car à ce stade, les industriels n’ont exprimé que très peu de demandes de soutien pour des développements technologiques, au moyen d’avances récupérables.
 
@@ -17010,7 +16615,6 @@ Par ailleurs, la poursuite des efforts de recueil des propositions des PME-ETI d
 ##### INDICATEUR 5.1 : Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté)
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -17076,7 +16680,6 @@ Limites et biais connus  :
 - Toutes les citations n'ont pas la même valeur ;
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 419 -->
 
 - Deux ans est un laps de temps très court pour mesurer l'utilité scientifique d'une publication. Seule une partie des citations est décomptée et l'indice d'impact est, en ce sens, une mesure indirecte de l'utilité scientifique des publications, utile notamment pour comparer entre eux des acteurs comparables et observer l'évolution de leurs performances au cours du temps ;
 
@@ -17128,7 +16731,6 @@ Numérateur : Produits totaux des contrats de recherche européens détenus par 
 Pour 2021, le nombre de publications du CSTB est au-dessus de la cible. Entre 2015 et 2018 la capacité du CSTB avait été réduite à la suite d’une refonte de son modèle économique. Cette réorientation imposait aux chercheurs CSTB de valoriser davantage leurs résultats de recherche par la production d’expertises au service du secteur de la construction. Dans les premières années, cette reconversion s’est faite au détriment de la production de littérature scientifique. Un équilibre a été retrouvé avec une croissance depuis 2018 et une cible dépassée en 2021.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLR 2021 -->
 
 ###### IFP Energies nouvelles (IFPEN)
 
@@ -17172,7 +16774,6 @@ Pour le CSTB, l’année 2021 se traduit par une augmentation du ratio, les cont
 Malgré le retard du démarrage du programme-cadre Horizon Europe ayant rendu difficiles les premiers montages de projets pendant la période estivale, IFPEN poursuit son ambition concernant l’augmentation de sa participation aux appels à projets européens, en se positionnant sur de nouvelles thématiques et en saisissant de nouvelles opportunités pour sa recherche fondamentale (dépôt de projets de réseaux de doctorants MSCA-DN).
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 421 -->
 
 Au total, 28 propositions ont été soumises en 2021, dont 26 dans le cadre du programme Horizon Europe et 2 dans le cadre d’Eranet. Parmi ces 28 propositions, quatre ont été acceptées à ce jour sur les thématiques de la mobilité zéro émission, des batteries ou encore de la dynamique du carbone dans les sols calcaires.
 
@@ -17205,7 +16806,6 @@ Dans les deux cas, la courbe des recettes encaissées sur projets européens est
 L’Université dispose d'un portefeuille de 27 projets européens actifs financièrement pour atteindre les objectifs prévus.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF
 
@@ -17252,7 +16852,6 @@ Sources des données : IFPEN
 Mode de calcul : Montant du financement des industriels dans le domaine des NTE divisé par la dotation budgétaire et les prestations réalisées dans ce domaine.
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 423 -->
 
 #### INDICATEUR
 
@@ -17297,7 +16896,6 @@ L'IRSN vise à déployer en matière de recherche une stratégie partenariale en
 Globalement, la dynamique des recettes du périmètre ex-IFSTTAR s’est améliorée par le cumul de plusieurs phénomènes favorables. Tout d’abord, les agents ont pu mettre en application dès le début d’année 2021 les formations reçues tardivement en 2020 (après le confinement total de mars à août 2020 lié au Covid-19) sur l’outil de gestion financière et comptable de l’Université, ce qui a permis de disposer une plage de facturation sur 10 mois. Dans un second temps, les procédures de facturation se sont simplifiées avec l’agence comptable, ce qui a considérablement limité les blocages administratifs internes. Dans la foulée, la facturation électronique via CHORUS Pro est devenue opérationnelle, ce qui a aussi facilité les délais de versement de nos partenaires publics. Enfin, on a constaté une forte mobilisation de nos clients pour payer les échéances en retard sur 2020 et d’assumer avec enthousiasme les engagements 2021, sachant les conditions fiscales du crédit impôt recherche (CIR) seront moins favorables dès 2022.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLR 2021 -->
 
 ###### Sous-indicateurs 2.1.3 concernant le CEA dans le nucléaire
 
@@ -17340,7 +16938,6 @@ Mode de calcul :
 L’indicateur 3.1 mesure l’écart entre les prévisions de coûts des grands projets d’investissement du CEA validés par le comité des engagements et l’actualisation de leurs coûts. On ne retient ici que les projets relevant du programme 190.
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 425 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -17388,7 +16985,6 @@ Mode de calcul :
 Le nombre de brevets déposés par le CEA dans le domaine des NTE en 2021 (212) est inférieur à celui de 2020 (236) et supérieur à la cible du PAP (200), il se trouve être très voisin du chiffre de 2019 illustrant un certain caractère cyclique lié à la démarche de R&D. Les principales thématiques contribuant à cet effort de valorisation sont, cette année, le stockage de l’énergie avec notamment les batteries, l’énergie solaire, l’efficacité énergétique (échangeurs thermiques, bâtiment…) et le vecteur hydrogène. Hors fluctuations liées aux cycles de la recherche, le nombre de brevets déposés par le CEA dans ce domaine apparaît comme stabilisé au-dessus de 200 dépôts de brevets par an.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### Sous-indicateurs 4.1.2
 
@@ -17429,14 +17025,12 @@ Commentaires techniques
 La mesure de satisfaction est établie à l'issue des réunions des comités de suivi bilatéraux auprès des directions ministérielles et de l’ASN, qui sollicitent l'expertise de l'IRSN. Même si l’un de ces commanditaires n’a pas pu être auditionné, le volume de livrables concernés (4) n ‘est pas assez substantiel pour faire varier le résultat constaté (qui confirme le bon niveau de satisfaction qu’apporte l’IRSN à ses cocontractants).
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 427 -->
 
 ##### ANALYSE DES RÉSULTATS
 
 Le résultat pour 2021 s’inscrit dans la continuité des exercices précédents marquant l’ambition de l’Institut, réaffirmée dans son contrat d’objectifs, d’apporter aux autorités et aux pouvoirs publics un appui technique faisant preuve de qualité, de réactivité et de pertinence en support à l’exercice de leurs missions.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -17513,7 +17107,6 @@ Le résultat pour 2021 s’inscrit dans la continuité des exercices précédent
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 190 429 -->
 
 <!-- tableau id=p429-t437 pages=429-430 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -17586,10 +17179,8 @@ Le résultat pour 2021 s’inscrit dans la continuité des exercices précédent
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 190 431 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -17635,7 +17226,6 @@ Le résultat pour 2021 s’inscrit dans la continuité des exercices précédent
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p432-t396 pages=432-433 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -17679,10 +17269,8 @@ Le résultat pour 2021 s’inscrit dans la continuité des exercices précédent
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 190 433 -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p434-t222 pages=434 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -17718,7 +17306,6 @@ Le résultat pour 2021 s’inscrit dans la continuité des exercices précédent
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 190 435 -->
 
 <!-- tableau id=p435-t136 pages=435 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -17759,7 +17346,6 @@ Le résultat pour 2021 s’inscrit dans la continuité des exercices précédent
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -17840,7 +17426,6 @@ Le résultat pour 2021 s’inscrit dans la continuité des exercices précédent
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 437 -->
 
 <!-- tableau id=p437-t522 pages=437 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -17865,7 +17450,6 @@ Le programme a connu les mouvement réglementaires et législatifs suivants :
 - une série de trois décrets de transfert entrants depuis la mission Relance au bénéfice de la recherche aéronautique, pour un total de 744 000 000 € en AE et de 232 960 000 € en CP ;
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 - la loi de finances rectificatives n° 2021-953 du 19 juillet 2021 a accordé 37 343 314 € en AE et en CP au programme au bénéfice de la recherche aéronautique ;
 
@@ -17883,7 +17467,6 @@ Le programme a connu les mouvement réglementaires et législatifs suivants :
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 439 -->
 
 <!-- tableau id=p439-t164 pages=439 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -17917,12 +17500,10 @@ Le programme a connu les mouvement réglementaires et législatifs suivants :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 Le ressaut sensible en restes-à-payer au 31/12/2021 s’explique pour l’essentiel par l’impact du plan de relance mis en place dès la LFR3 avec 1,003 Md € d’AE et 339,806 M € de CP. L'écart entre les AE et les CP induit plus de restes-à-payer que les années précédentes.
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 441 -->
 
 ### Justification par action
 
@@ -17964,7 +17545,6 @@ En 2021 l’INERIS a reçu une subvention de 6,3 M€ au titre du programme 190
 La recherche est une composante essentielle pour le développement de l’expertise que l’Institut met à disposition des pouvoirs publics et des entreprises dans le domaine de la prévention et de la maîtrise des risques industriels et environnementaux. L’institut vise l’excellence dans sa recherche et a défini ses priorités dans son contrat d’objectifs et de performance (COP). La recherche représente environ 20 % de l’activité.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 L’année 2021 fut marquée par un taux élevé de succès sur les appels à propositions de recherche (APR) des agences nationales. Ainsi 4 projets sur les 6 proposés par l’INERIS ont été retenus par l’ANR au titre de l’APR SIOMRI1. L’INERIS est traditionnellement mobilisé sur les APR publiés par l’ADEME (AQACIA sur la qualité de l’air, IMPACT sur l’effet des polluants et GESIPOL sur les sols pollués) et l’Anses (Environnement & Santé). En 2021, 13 projets sur la vingtaine de propositions soumises (65 %) par ou avec l’INERIS ont été acceptés. Côté Europe, l’INERIS a été associé au dépôt d’une dizaine de projets Horizon2020 Green Deal dont deux ont été retenus. Au total, 5 projets impliquant l’INERIS ont été sélectionnés sur guichets européens.
 
@@ -17991,7 +17571,6 @@ Dans le domaine de la recherche en sûreté nucléaire, l’IRSN a poursuivi en 
 Concernant le projet PERFROI, l’année 2021 a été marquée par la réalisation des deux premières campagnes d’essais du programme COAL destiné à l’étude de la refroidissabilité de crayons de combustible déformés en situation de fonctionnement en réacteur consécutivement à un accident de perte d’eau dans le circuit primaire. Il s’agit en particulier de s’assurer que le refroidissement en configuration de crayons déformés (cœur du réacteur partiellement bouché) reste suffisant en regard du risque de fusion. La dernière campagne d’essai aura lieu au début de l’année 2022, ces différentes campagnes ont été réalisées en lien avec le STERN Lab au Canada.
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 443 -->
 
 Concernant le projet DENOPI l’année 2021 a été marquée par la fin de réalisation et la qualification de l’installation MIDI (maquette à l’échelle 1/6 d’une piscine d’entreposage réelle) destinée à l’étude, en situation accidentelle, des phénomènes de convection naturelle et de vaporisation générés par le combustible nucléaire entreposé dans une piscine. Les campagnes d’essais dans l’installation MIDI, établies en collaboration avec EDF, l’US NRC et BelV, ont démarré au second semestre 2021 et s’achèveront au premier semestre 2022. L’année 2021 a également été marquée par la réalisation et l’achèvement du programme d’essai dans l’installation ASPIC destinée à l’étude des possibilités de refroidissement par aspersion d’un combustible en piscine dénoyé consécutivement à une perte d’eau ; le programme d’essai a été établi en collaboration avec EDF et l’US NRC.
 
@@ -18010,7 +17589,6 @@ AMORAD a conduit à des avancées en matière de prédiction de la dispersion de
 Dans le domaine des aléas naturels, l’IRSN a poursuivi en 2021 les actions de caractérisation du système de failles sur lequel s’est produit le séisme du Teil en novembre 2019, complétées par une comparaison entre les mouvements de sol enregistrés et ceux résultant des modèles. Parallèlement, l’IRSN a élaboré un modèle 3D des formations géologiques du bassin sédimentaire situées sous le site nucléaire du Tricastin à partir du bruit de fond sismique mesuré dans le cadre du projet DARE financé par l’ANR ; ce modèle 3D vise à permettre de prédire les effets sites particuliers et notamment les phénomènes d’amplification du mouvement sismique. Concernant les aléas hydro-météorologiques, les travaux menés ont principalement porté sur l’évaluation statistique des événements extrêmes, tels que vents et surcôtes marines. Concernant les risques d’inondation fluviale, l’IRSN a engagé des travaux en vue de produire des cartes d’inondation probabilisées.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 Dans le domaine de la recherche sur les effets sur l’homme des rayonnements ionisants, l’IRSN a poursuivi en 2021 les actions visant à développer des outils de prédiction des dommages induits à l’ADN par les rayonnements ionisants et du devenir cellulaire en fonction du type de rayonnement. Dans le domaine du développement de traitements innovants pour faire face aux effets indésirables des expositions aux moyennes et fortes doses (irradiation ou contamination), l’IRSN a finalisé en 2021 a première phase (étude in vitro) du projet NaPeauLi, financé par l’ANSES, dont l’objectif  est  la mise au point d’un protocole expérimental capable d’évaluer l’efficacité de traitement décontaminant suite à l’exposition de la peau à des nanoparticules stables d’argent et de titane (utilisés en autres dans les crèmes solaires). Parallèlement, l’IRSN a poursuivi les études menées dans le cadre du projet PRIODAC, projet financé dans le cadre du PIA "recherches en matière de sûreté nucléaire et radioprotection" (RSNR) qui vise à étudier les modalités d’administration d’iodure de potassium stable en situation d’accident nucléaire et notamment à développer des schémas posologiques adaptés aux populations sensibles. Toujours dans le domaine des contremesures médicales et s’agissant du traitement des effets secondaires des radiothérapies, l’IRSN a plus particulièrement orienté ses travaux sur l’étude du bénéfice thérapeutique des cellules stromales mésenchymateuses et des biomatériaux, notamment dans le cadre du projet OPENN financé par l’ANR pour le traitement de l’inflammation post irradiation du colon). Parallèlement, l’Institut a poursuivi, dans le cadre du projet RESCUE, initié en 2020 pour une durée de 3 ans et financé par l’ANR « ASTRID Maturation », les travaux engagés pour démontrer l’efficacité sur l’homme d’un nouveau produit de thérapie cellulaire (cellules souches pluripotentes induites reprogrammées issues de cellules humaines adultes différenciées, iPSC) pour le traitement du syndrome aigu d’irradiation.
 
@@ -18031,7 +17609,6 @@ L’appui aux pouvoirs publics couvre des activités relevant du domaine de l’
 Par ailleurs, dans le cadre d’un projet spécifique de modernisation de ses outils soutenu, par le Fond de Transformation de l’Action publique et mené en lien avec la Direction générale du travail, l’IRSN a poursuivi en 2021 le développement de la nouvelle plateforme SISERI d’enregistrement et de traitement des données de surveillance de l’exposition des travailleurs aux rayonnements ionisants, la livraison de l’outil finalisé étant prévu pour la fin de l’année 2022. En fin d’année 2021, les premières fonctionnalités de la nouvelle application ont été mises à dispositions des futurs utilisateurs (Employeurs, Organismes accrédités, Exploitants) dans le cadre d’une phase de test afin de recueillir leur avis et d’identifier d’éventuels points à améliorer.
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 445 -->
 
 ##### 3) Appui à l’Autorité de sûreté nucléaire (40.8 M€)
 
@@ -18058,7 +17635,6 @@ Enfin, l’IRSN a participé aux réunions plénières du CODIRPA, ainsi qu’au
 L’IRSN fourni un appui technique au DSND (au Délégué à la sûreté nucléaire et à la radioprotection pour les installations et activités intéressant la défense) pour l’évaluation de la sûreté des systèmes nucléaires militaires et des installations nucléaires de base secrètes (INBS), de la conception au démantèlement des installations, intégrant de fait des projets de défense majeurs pour l’État. S’agissant de la propulsion navale, l’IRSN a notamment présenté en 2021 les conclusions de son analyse du retour d’expérience de l’exploitation des chaufferies nucléaires de la propulsion navale pour la période 2017-2019. L’IRSN est également intervenu dans le cadre de la mise en service opérationnel du Suffren, premier sous-marin nucléaire d’attaque du programme Barracuda dont les essais en mer ont commencé en 2021. Il et a également évalué les travaux d’adaptation des installations des bases navales de Brest et de Toulon qui participent au soutien à terre de ces sous-marins. S’agissant des laboratoires et usines intéressant la Défense, l’IRSN a été impliqué en 2021 dans l’évaluation de la sûreté des programmes –au long cours - de reconfiguration et de construction d’installations sur le site CEA de Valduc mises en œuvre pour la dissuasion nucléaire française.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 Pour la réalisation de ses missions de concours et d’appui techniques au bénéfice du Haut Fonctionnaire de défense et de sécurité du MTE pour la sécurité des installations nucléaires, la protection et le contrôle des matières nucléaires et de leurs transports, l’IRSN a poursuivi en 2021 la rénovation et la mise en conformité des réseaux informatiques du pôle Défense de l’IRSN (projet RENOV), dont la mise en production définitive est prévue en 2022. Concernant la sécurité des sites nucléaires, l’IRSN a réalisé en 2021 les instructions techniques approfondies des études de malveillance des sites CEA de Cadarache, de Fontenay-aux-Roses, de Marcoule et de Saclay, avec la remise fin 2021 d’un premier avis sur la sécurité du site de Fontenay-aux-Roses. Afin d’assoir techniquement les instructions techniques des études de malveillance, l’IRSN développe des outils spécifiques permettant de procéder à une estimation rapide de l’endommagement de structures suite à une agression malveillante. Dans ce cadre, l’IRSN a procédé en 2021 à une actualisation de sa plateforme DOPEX dédiée à ces travaux. L’IRSN a également procédé en 2021 à des tests visant à identifier des vulnérabilités potentielles des systèmes de contrôle-commande des réacteurs nucléaires face à différents scénarios de cyberattaque (plateforme HYDRA). Concernant la réglementation, l’IRSN a participé tout au long de l’année 2021 aux groupes de travail thématiques et comités de pilotage destinés à la mise en place des arrêtés d’application liés à la révision du décret relatif à l’application de la réglementation sur la protection et le contrôle des matières nucléaires, de leurs installations et de leur transport (réglementation PCMNIT). Enfin, l’IRSN a organisé en 2021 un exercice de sécurité nucléaire (exercice national EPEES) qui, pour la première fois, se déroulait conjointement sur deux installations nucléaires différentes (EDF et Orano Tricastin).
 
@@ -18078,7 +17654,6 @@ Dans le domaine de la non-prolifération des armes chimiques, l’IRSN a partici
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 447 -->
 
 L’action 12 « Recherche dans le domaine des transports, de la construction et de l'aménagement » correspond au soutien financier de l’État aux activités de recherche appliquée de deux organismes de recherche :
 
@@ -18123,7 +17698,6 @@ Les échanges avec les tutelles ont été marqués en 2021 par l’établissemen
 En 2021, les relations en Europe se sont consolidées avec l’Italie par la signature officielle de deux laboratoires internationaux Associés (LIA) avec l’université de Bologne et avec Politechnico di Milano. Sur le plan international, des MoU (mémorandum d’entente) ont été signés avec l’université du Québec à Montréal, l’Instituto Tecnológico y de
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 Estudios Superiores de Monterrey au Mexique, l’Universidad Ricardo Palma au Pérou, l’université Ain Shams en Égypte, la Algiers Business School en Algérie, l’ONU Habitat Tunisie. Un point marquant de cette année a été également la signature de l’alliance PIONEER avec 5 universités partenaires en Europe : Instituto Universitário de Lisboa (Portugal), Laurea-Ammattikorkeakoulu (Finlande), National Technical University of Athens (Grèce), Technische Hochschule Köln (Allemagne), Zilinská Univerzita v Ziline (Slovaquie).
 
@@ -18144,7 +17718,6 @@ Comme ces dernières années, la dotation a été utilisée très majoritairemen
 Il convient de noter que la diminution sur la période 2015-2019 de la subvention accordée au CSTB par le programme 190 a amené l’établissement à réorienter ses activités de recherche vers un financement par les acteurs socioéconomiques. Cela a constitué à la fois une force pour le transfert vers les acteurs socio-économiques et un facteur de risque quant à la capacité du CSTB à renouveler ses compétences et à développer ses connaissances à moyen terme sur les champs majeurs des politiques publiques.
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 449 -->
 
 <!-- tableau id=p449-t161 pages=449 -->
 - **Titre** : ACTION 13 – Recherche partenariale dans le développement et l'aménagement durable
@@ -18188,7 +17761,6 @@ Les consommations négatives affichées au tableau correspondent à des retraits
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 #### SOUS-ACTION
 
@@ -18203,7 +17775,6 @@ Comme chaque année, l’Anses a lancé fin 2020 le millésime 2021 de ses appel
 À ce titre, 33 nouveaux projets ont été retenus dans le cadre des appels à projets 2021 du PNR EST, dont 9 sur la thématique santé-environnement au titre du programme 190.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 451 -->
 
 <!-- tableau id=p451-t161 pages=451 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 14 – Recherche et développement dans le domaine de l'aéronautique civile
@@ -18248,7 +17819,6 @@ Cette consommation a été réalisée à partir :
 - des crédits transférés en 2021 depuis le programme 362 « Écologie » de la mission « Plan de relance » vers le programme 190, à hauteur de 744,0 M€ en AE et 233,0 M€ en CP.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p452-t152 pages=452 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -18293,7 +17863,6 @@ Au niveau programmatique, ces soutiens ont bénéficié à un ensemble de projet
 - l’hybridation électrique de la propulsion : les projets soutenus en 2021 portent notamment sur l’optimisation des architectures hydrides électriques au niveau avion/système propulsif, l’électrification du système de roulage de l’avion, l’amélioration des performances des systèmes de batteries et de piles à combustibles pour les futurs aéronefs hybrides, ainsi que l’amélioration de la compétitivité des composants clés (moteurs électriques, électronique de puissance) des chaînes électriques de ces aéronefs ;
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 453 -->
 
 - le futur moteur ultra efficace : les projets soutenus en 2021 portent principalement sur la chambre de combustion qui, contrairement à la soufflante, devra être beaucoup plus compacte tout en assurant la parfaite opérabilité du moteur dans toutes les conditions de vol et en résistant à des températures plus élevées ;
 
@@ -18328,7 +17897,6 @@ Trois nouvelles avances récupérables ont été attribuées pour un total de 16
 Les crédits de paiement (12,6 M€) ont été consommés pour couvrir une partie des engagements de l'année ainsi que des engagements antérieurs à 2021.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p454-t198 pages=454 -->
 - **Titre** : ACTION 15 – Charges nucléaires de long terme des installations du CEA
@@ -18372,7 +17940,6 @@ Les projets A&D peuvent se classer en cinq grandes catégories :
 A ces cinq catégories, il convient d’ajouter l’exploitation des installations de service.
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 455 -->
 
 Les dépenses réalisées en 2021 au titre de l’action 15 « Charges nucléaires de long terme », pour lesquelles sont versées 740 M€ par le P190, sont de 666,3 M€.
 
@@ -18415,7 +17982,6 @@ Elles se répartissent de la façon suivante :
 Ainsi une augmentation des dépenses a été constatée (+49,2 M€), qui s’explique par la forte sous-exécution constatée en 2020 du fait de la crise sanitaire : les dépenses du fonds dédié se sont élevées à 666,3  M€ en 2021 ; conduisant à une sous-exécution de 77,3 M€ par rapport aux ressources prévues sur l’exercice (743,5 M€ correspondant à un montant de 740 M€ de subvention diminué du report de gestion de 2020 de -5,2 M€ et augmenté de la recette exceptionnelle EDF au titre de la régularisation des coûts d’entreposage de certains combustibles dans ISAI de 8,8 M€). Une partie de cette sous-exécution budgétaire permettra de couvrir la contribution du fonds dédié au financement de l’installation CIRCE sur le centre de Cadarache.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p456-t239 pages=456 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 16 – Recherche dans le domaine de l'énergie nucléaire
@@ -18448,7 +18014,6 @@ Les activités de recherche du CEA dans le domaine du nucléaire civil visent à
 Dans le cadre de la construction de nouvelles installations nucléaires, le financement d'actifs dédiés pour ces installations est assuré par l'action 16 du programme 190, tandis que le financement des opérations de démantèlement et d'assainissement des installations arrêtées, ou en exploitation avant le 31 décembre 2009, relève de l’action 15. Les activités de R&D du nucléaire civil couvrent les domaines suivants : réacteur Jules-Horowitz ; nucléaire actuel ; nucléaire de demain ; socle commun qui comprend les installations, les travaux de simulation et les études technico-économiques. Les domaines nucléaires actuel et de demain comprennent des activités portant sur les réacteurs et sur le cycle du combustible.
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 457 -->
 
 Par rapport aux exercices précédents et à la prévision en LFI, le CEA a dû réarticuler les dépenses affectées aux actions 16 et 17 en diminuant les dépenses liées à l’action 16 pour redéployer les moyens sur l’action 17 (cf. action 17).
 
@@ -18473,7 +18038,6 @@ Dans le cadre des études d’accidents graves, les études se sont poursuivies 
 Les activités de R&D du CEA en soutien d’EDF ont concerné la construction du dossier de sûreté des VD4 900, basé sur une stratégie de rétention du corium hors cuve avec, en particulier, la démonstration de l’absence de percement du radier. Le développement des codes PROCOR (propriétés du corium), THEMA (étalement du corium) et TOLBIAC-ICB (interaction corium béton) s’est poursuivi. La dernière version de TOLBIAC-ICB livrée à EDF intègre deux nouveaux modèles simulant la pénétration de l’eau dans les fissures de la croute supérieure du corium et l’avancée du front de solidification du corium par l’eau.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 Le CEA en partenariat avec Orano et l’Andra a réalisé, en 2018, les premiers essais sur un prototype d’un nouveau procédé, appelé « PIVIC », couplant l’incinération et la vitrification de déchets issus de la fabrication du combustible MOX, en éliminant la matière organique (interdite dans le stockage de déchets radioactifs) et en répartissant les déchets en deux couches (l'une en verre, l'autre en métal) pour le stockage dans Cigéo. En 2021, la cadence de traitement a été améliorée grâce à une optimisation du pilotage de la fusion.
 
@@ -18500,7 +18064,6 @@ Début 2021, la restructuration du projet Nuward® en accord avec l’État, a c
 Le CEA dispose d’installations et d’outils expérimentaux (réacteurs, laboratoires chauds, plateformes technologiques) lui permettant d’appuyer ses programmes de recherche sur des expérimentations. Elles sont essentielles pour, d’une part, acquérir des connaissances afin d’améliorer les modèles et leurs capacités prédictives et d’autre part, valider ou infirmer, par une expérimentation ciblée, les résultats prédictifs issus de travaux théoriques pour définir un domaine de qualification des codes de simulation numérique. L’objectif est de proposer la simulation complète et prédictive des réacteurs et usines du cycle, en situation normale ou accidentelle. Des études technico-économiques qui contribuent à éclairer sur les visions possibles du futur énergétique complètent ces travaux.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 459 -->
 
 Le CEA exploite des réacteurs de recherche pour le besoin de ses missions, comme le réacteur Cabri dédié aux essais de sûreté pour les besoins de l’IRSN. Le CEA mène également des activités de R&D sur l’instrumentation nucléaire pour l’expérimentation en réacteur. Pour étudier le comportement sous irradiation des combustibles nucléaires et des matériaux, en conditions normales et en situations accidentelles, il est nécessaire de les caractériser dans des laboratoires chauds (Atalante, LECA-STAR et LECI), dotés d’équipements dédiés, qui constituent un atout différenciant du CEA. Des études complémentaires sont réalisées sur des installations non nucléaires.
 
@@ -18534,7 +18097,6 @@ Le CEA héberge un centre d’alerte (CENALT), à Bruyères-le-Châtel, qui surv
 L’action 17 Recherche dans le domaine des nouvelles technologies de l’énergie est suivie par la direction générale de l’énergie et du climat (DGEC). Elle retrace les crédits du programme concourant à la couverture des actions de recherche menées par le CEA et par l’IFPEN pour les nouvelles technologies de l’énergie.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p460-t175 pages=460 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -18571,7 +18133,6 @@ Le CEA a également renforcé son positionnement sur le recyclage des panneaux P
 Le CEA contribue au développement de technologies de stockage d’énergie pour le transport, la mobilité et le stationnaire, afin d’augmenter la densité d’énergie embarquée. Ces travaux s’appuient sur la chimie des matériaux, la modélisation multi-physique et multi-échelle, la réalisation des composants et leur intégration dans des systèmes fonctionnels. Ils visent à faire émerger des technologies de rupture, permettant d’aller au-delà des performances des dispositifs actuels, en répondant aux enjeux de réduction ou de substitution de métaux critiques ou nocifs pour l’environnement et la santé.
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 461 -->
 
 Dans le domaine des batteries lithium-ion, les efforts du CEA portent sur le haut niveau de fiabilité et de sûreté, et les batteries gélifiées ou tout solide. Dans le cadre de la stratégie de reconquête industrielle et des projets de construction de gigafactory en Europe, le CEA travaille en étroite collaboration avec Saft sur des batteries Li-ion de 3e génération plus sûres et durables.
 
@@ -18604,7 +18165,6 @@ Les actions d’IFPEN dans le domaine des nouvelles technologies de l’énergie
 Les crédits alloués pour 2021, soit 120,2 M€, ont participé au financement des activités suivantes :
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 ##### Recherche et innovation dans le domaine du Climat, de l’Environnement et de l’Économie circulaire
 
@@ -18635,7 +18195,6 @@ Concernant la production de biogazole et biokérosène pour les transports routi
 Les travaux d’IFPEN visent à proposer des solutions technologiques dans les domaines de l’éolien offshore et de l’énergie des vagues et de la houle. Dans le cadre du partenariat avec Leosphere, IFPEN a finalisé en 2021 la mise en œuvre industrielle de la solution logicielle embarquée WiSE WindField, qui reconstitue le champ de vent incident à partir des données d’un Lidar placé sur une éolienne. Le projet de développement d’un jumeau numérique d’une ferme d’éoliennes a débouché quant à lui sur la mise au point d’un nouvel outil, Wind Avatar , à la suite de tests sur  données réelles définis avec les partenaires Engie Green et Engie Digital. Par ailleurs, dans le domaine du contrôle des systèmes houlomoteurs, une étude pour la société Carnegie Clean Energy a été lancée.
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 463 -->
 
 ###### Systèmes de stockage et gestion de l’énergie
 
@@ -18660,7 +18219,6 @@ IFPEN a mis à disposition de ses partenaires sur la plateforme mobicloud.ifpen.
 Des innovations concernant les systèmes de combustion et le contrôle de la boucle d’air ont été explorées, notamment dans le cadre du projet européen Phoenice. Démarré en 2021 et coordonné par IFPEN, ce projet a pour objectif d’améliorer le rendement et les émissions d’un véhicule hybride rechargeable. Par ailleurs, les travaux visant la mise au point d’une motorisation à hydrogène se sont poursuivis.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 ##### Recherche fondamentale transverse
 
@@ -18675,7 +18233,6 @@ Cette activité est assurée par IFP School, école de l’innovation énergéti
 IFPEN mène une politique de soutien aux PME et start-up dans les domaines de la mobilité, de l’énergie et des éco-industries, avec l’objectif d’accélérer les projets d’innovation et de codévelopper de nouveaux produits et services. Ce soutien prend différentes formes : collaboration en matière de recherche et d’innovation, mise à disposition de compétences et de moyens techniques, aide à la valorisation industrielle, appui financier. IFPEN compte une dizaine de partenaires parmi les incubateurs et accélérateurs ayant une dimension nationale. En 2021, IFPEN a signé une nouvelle convention partenariale avec Bpifrance afin de soutenir la création et le développement de start-up technologiques. Grâce au développement des moyens de prospection digitale, plus de 450 entreprises ont pu être rencontrées et le nombre de contrats signés a plus que doublé par rapport aux années précédentes. Par ailleurs, dans le cadre de son dispositif d’essaimage, IFPEN a soutenu en 2021 la création par un salarié de la société TecHKare™ qui propose des solutions d’aide au déplacement de charges lourdes en milieu hospitalier.
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 465 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -18725,7 +18282,6 @@ IFPEN mène une politique de soutien aux PME et start-up dans les domaines de la
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2021 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -18760,7 +18316,6 @@ Cette sous-réalisation des effectifs est donc une particularité de la période
 En ce qui concerne l’IRSN, le niveau des effectifs sous plafond, de 1 627 ETPT (-13 ETPT par rapport au plafond des autorisations d’emplois, -21 ETPT par rapport à l’exécution 2020) est le résultat d’un gel des embauches début 2021, décidé à la suite d’une position trop élevée atteinte fin 2020 (baisse rapide du turnover lors de la crise COVID), et des départs à la retraite dans le cadre du plan de renouvellement et de transmission des compétences. Le niveau des effectifs hors plafond (-7 par rapport aux autorisations d’emplois) est notamment lié à une limitation des activités de prestations à l’international, dont la reprise est progressive après la crise COVID.
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 467 -->
 
 <!-- tableau id=p467-t136 pages=467 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -18795,7 +18350,6 @@ Concernant l’IRSN, le niveau des autorisations d’emplois a baissé de -5 ETP
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -18822,7 +18376,6 @@ Partie intégrante d’IFPEN, IFP School, son école d’ingénieurs, propose à
 IFPEN contribue à la création de richesse et d’emplois en soutenant la compétitivité des acteurs industriels et en favorisant le développement économique des filières liées aux secteurs de la mobilité, de l’énergie et des éco-industries. La mise sur le marché de ses innovations se fait au travers de partenariats étroits avec des industriels et via les filiales de son groupe. Par ailleurs, IFPEN accompagne le développement de start-up et PME dans le cadre d'accords de collaboration leur permettant de bénéficier de son savoir-faire technique et juridique.
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 469 -->
 
 <!-- tableau id=p469-t149 pages=469 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -18872,7 +18425,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p470-t141 pages=470 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18919,7 +18471,6 @@ En clôture 2021, le montant total des charges est de 284 M€ et celui des pro
 La forte baisse des redevances entre 2020 et 2021 impacte défavorablement la trésorerie de fin d’exercice.
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 471 -->
 
 <!-- tableau id=p471-t141 pages=471 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -18978,7 +18529,6 @@ L’effectif hors plafond d’IFPEN est lui aussi en baisse pour la seconde ann�
 - de la diminution des CDD autofinancés en lien direct avec un environnement économique très dégradé par le contexte sanitaire.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2021 -->
 
 Cette sous-réalisation des effectifs est donc une particularité de la période 2020-2021 fortement liée à la crise sanitaire et de ce fait non pérenne.
 
@@ -19027,7 +18577,6 @@ Par ailleurs, l’importance de la disponibilité opérationnelle du réacteur C
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 473 -->
 
 La subvention pour charge de service public allouée à l’IRSN au titre du Programme 190 s’élève à 167,2  M€ en 2021, en augmentation de +0,7 M€ par rapport à 2020. Cette évolution intègre notamment la compensation de la baisse de la taxe affectée évoquée ci-après (+1,2 M€).
 
@@ -19042,7 +18591,6 @@ Trois projets sont financés dans le cadre du fonds pour la transformation de l�
 Enfin la subvention de 0,1 M€ issue du programme 206 a pour objet le financement d’essais Inter-laboratoires d’aptitude, l’optimisation des méthodes d’analyse et la participation à leur normalisation.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -19100,7 +18648,6 @@ Le niveau des charges de l’exercice augmente de 10,8 M€ entre le BI et l’
 - L’enveloppe de personnel, prévue à hauteur de 151,2 M€, s’élève à 146,5 M€, soit un écart de -4,7 M€ qui s’explique notamment par un retraitement du budget à opérer (-7,3 M€ d’impôts et taxes sur rémunération à reclasser en fonctionnement), et par une augmentation de +2,3 M€ des dépenses liées au plan de transmission et de renouvellement des compétences. Initialement prévu pour 1,4 M€ en 2021, les dépenses sont exécutées à hauteur de 3,7 M€ (recalage des échéances 2021-2024, et intégration des impacts CP/CET et mutuelles retraites dans le périmètre).
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 475 -->
 
 - Le montant des charges décaissables de l’enveloppe de fonctionnement, budgété à 109,7 M€, est réalisé à hauteur de 112,1 M€, soit un écart de +2,4 M€. L’écart s’explique principalement par le retraitement évoqué ci-dessus (+7,3 M€), et par une sous-exécution de -4,9 M€, correspondant à une baisse équivalente des recettes (cf produits).
 
@@ -19148,7 +18695,6 @@ L’ensemble fait varier le fonds de roulement de +10 M€, contre la prévisio
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2021 -->
 
 La trésorerie s’améliore de 1,1 M€ par rapport à fin 2020, et de 15,2 M€ par rapport au budget initial. L’écart par rapport au budget initial s’explique par une augmentation de 13,4 M€ du fonds de roulement par rapport au niveau prévu en BI 2021 (dont +11,5 M€ liés à l’exécution 2021 cf ci-dessus et +1,9 M€ liés à l’exécution 2020), et une baisse de -1,8 M€ du BFR.
 
@@ -19227,7 +18773,6 @@ La trésorerie s’améliore de 1,1 M€ par rapport à fin 2020, et de 15,2 M
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2021 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 477 -->
 
 <!-- tableau id=p477-t420 pages=477 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19267,7 +18812,6 @@ La trésorerie s’améliore de 1,1 M€ par rapport à fin 2020, et de 15,2 M
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p478-t161 pages=478 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -19295,7 +18839,6 @@ La réalisation de 1 725 ETPT est en retrait de -20 ETPT par rapport au niveau d
 # PROGRAMME 192 : Recherche et enseignement supérieur en matière économique et industrielle
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -19324,7 +18867,6 @@ Au-delà de ces actions de soutien à l’innovation, le programme a porté les 
 S’agissant des dépenses fiscales, un travail important de rationalisation a été effectué sur le programme 192 ces dernières années. En PLF 2022, le programme 192 ne compte plus que quatre dépenses fiscales actives, contre neuf en 2019.
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Bilan stratégique Programme n° 192 481 -->
 
 Le Crédit d’impôt innovation (CII), mesure fiscale réservée aux PME, est la principale dépense fiscale rattachée au programme 192 contribuant à l’objectif 2 : « Favoriser l’innovation par les entreprises ». Les entreprises bénéficiaires peuvent bénéficier d’un crédit d’impôt de 20 % des dépenses nécessaires à la conception et/ou à la réalisation de prototypes ou d’installations pilotes d’un produit nouveau. L’assiette est plafonnée à 400  000 euros par an et par entreprise. Le coût du CII est évalué à 233 M€ en 20212 .
 
@@ -19361,7 +18903,6 @@ Enfin, par le biais de la subvention pour charges de service public versée au L
 [^3]: 3 Notamment QUANTIN et al., Plan d’évaluation des aides à la RDI (régime cadre aide d’État n° 40391), octobre 2020.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -19408,7 +18949,6 @@ Sources des données : consolidation des informations apportées par les établi
 Mode de calcul : Publications scientifiques de rang "A" annuelles, rapportées au nombre de chercheurs compté en ETP (NB : un enseignant chercheur est compté comme 0,5 ETP recherche).
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Objectifs et indicateurs de performance Programme n° 192 483 -->
 
 #### INDICATEUR
 
@@ -19459,7 +18999,6 @@ L'objectif 1 est associé à l’action Organismes de formation supérieure et d
 L’activité de recherche des écoles placées sous tutelle du ministère de l’économie et des finances est largement orientée vers les préoccupations des entreprises, auxquelles elles entendent répondre par une démarche scientifique de haut niveau, se traduisant notamment par la production de résultats donnant lieu à des publications de premier rang international. Ce modèle de recherche partenariale vise à développer dans les laboratoires des écoles des actions de recherche menées en étroite collaboration avec les entreprises dans un souci de transfert technologique, et permet ainsi d'allier la production de connaissances académiques et leur valorisation industrielle.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le financement de la recherche est ainsi assuré à quasi parité :
 
@@ -19490,7 +19029,6 @@ Après des baisses progressives du coût unitaire de formation, liées à une au
 Le taux d’emploi à 6 mois pour les ingénieurs, managers, diplômés des master et mastères spécialisés des écoles du programme 192 a subi une érosion prévisible (les données correspondent aux promotions sorties à l’été 2020). Cette baisse traduit très probablement un retard des embauches et non une baisse absolue. Ce ralentissement a été constaté sur toutes les formations du même type. Il faut noter que le taux de recrutement des diplômés des écoles du programme à 18 mois, concernant donc une période pré-covid, est excellent (96 %).
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Objectifs et indicateurs de performance Programme n° 192 485 -->
 
 #### OBJECTIF 2 – Favoriser l'innovation par les entreprises
 
@@ -19539,7 +19077,6 @@ Pour rappel, les données nécessaires au calcul de cet indicateur, à savoir la
 Pour l’année 2019, le résultat définitif (+64 %) est légèrement inférieur au résultat provisoire (+65 %) et il reste comparable aux effets obtenus pour les années précédentes. Pour l’année 2020 le résultat provisoire obtenu avec les premières données d’emploi est élevé (+107 %) et laisse penser que le dispositif a bien permis de compenser les premiers effets de la crise sanitaire sur l’emploi des jeunes entreprises innovantes. Toutefois le résultat reste à confirmer avec l’utilisation de données d’emploi plus précises et il peut aussi en partie refléter un effet générationnel propre aux entreprises créées en 2016 (la génération d’entreprises étudiée pour calculer l’indicateur 2020).
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -19582,7 +19119,6 @@ Pour l’année 2019, le résultat définitif (+64 %) est légèrement inférie
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Présentation des crédits et des dépenses fiscales Programme n° 192 487 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -19617,7 +19153,6 @@ Pour l’année 2019, le résultat définitif (+64 %) est légèrement inférie
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p488-t222 pages=488 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -19655,7 +19190,6 @@ Pour l’année 2019, le résultat définitif (+64 %) est légèrement inférie
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Présentation des crédits et des dépenses fiscales Programme n° 192 489 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -19709,7 +19243,6 @@ Pour l’année 2019, le résultat définitif (+64 %) est légèrement inférie
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p490-t242 pages=490 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -19720,7 +19253,6 @@ Pour l’année 2019, le résultat définitif (+64 %) est légèrement inférie
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Présentation des crédits et des dépenses fiscales Programme n° 192 491 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -19755,10 +19287,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 493 -->
 
 ## Justification au premier euro
 
@@ -19803,7 +19333,6 @@ Aucun amendement parlementaire n’ayant modifié ces montants lors de l’exame
 En PLF 2021, le financement des aides à l’innovation de Bpifrance a été rattaché au 4 e programme d’investissements d’avenir, permettant ainsi de centraliser l’ensemble des crédits dédiés à l’innovation sur un seul et même support budgétaire.
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -19852,7 +19381,6 @@ Les fonds de concours sur le programme en 2021 ont été destinés uniquement au
 Ils ont tous été versés sur le fonds de concours rattaché au programme 192, qui porte le numéro 1-2-00339, intitulé depuis 2018 « Financement des plans Nano 2017 et Nano 2022 par le PIA et le fonds pour l’innovation et l’industrie (EPIC BPI) ».
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 495 -->
 
 <!-- tableau id=p495-t136 pages=495 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -19870,7 +19398,6 @@ Un dégel de 4,8 M€ en AE et CP est intervenu par LFR n° 2021-953 du 19 juil
 .
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2021 -->
 
 ### Dépenses pluriannuelles
 
@@ -19886,7 +19413,6 @@ Un dégel de 4,8 M€ en AE et CP est intervenu par LFR n° 2021-953 du 19 juil
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 497 -->
 
 <!-- tableau id=p497-t164 pages=497 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -19920,7 +19446,6 @@ Un dégel de 4,8 M€ en AE et CP est intervenu par LFR n° 2021-953 du 19 juil
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2021 -->
 
 Les engagements sur années antérieures non couverts par des paiements au 31/12/2021 s’élèvent à 347 224 956 €, soit une forte baisse de 50,6 % par rapport aux engagements non couverts par des paiements au 31/12/2020, qui s’élevaient à 702 545 213 €.
 
@@ -19939,7 +19464,6 @@ Il est à noter que sur la consommation nette d’AE 2021 (674 155 036 € en
 Le solde des crédits non consommés au 31/12/2021 s’élève à 5,1 M€ en AE et 75,1 M€ en CP.
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 499 -->
 
 ### Justification par action
 
@@ -19983,7 +19507,6 @@ L’action n° 1 représente 3 871 ETPT rémunérés par les établissements (18
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2021 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -20008,7 +19531,6 @@ S’agissant du GENES, les dépenses destinées aux bourses sociales des élève
 Enfin, une subvention de 200 000 € a été versée au GIP "Grande école du numérique" (GEN). La GEN a été prorogée pour une durée de 3 ans le 12 novembre 2019, soit jusque fin 2022. Ce GIP a pour objectif de répondre aux besoins d’emplois dans le secteur du numérique et de favoriser l’insertion sociale et professionnelle des personnes éloignées de l’emploi et de la formation, en particulier des jeunes, des femmes et des publics issus des quartiers prioritaires de la politique de la ville. Pour le fonctionnement du GIP, les crédits sont fournis par trois ministères, le ministère chargé de l’emploi, le ministère chargé de l’éducation et de la jeunesse et le ministère de l’économie, des finances et de la relance.
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 501 -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -20032,7 +19554,6 @@ Les dépenses fiscales rattachées au programme 192 qui contribuent principaleme
 - La réduction d'impôt au titre de la souscription de parts de fonds communs de placement dans l'innovation (FCPI). Le coût de la mesure est évalué à 49 M€ pour 2021 (dépense fiscale n° 110 218, donnée prévisionnelle).
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p502-t152 pages=502 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -20076,7 +19597,6 @@ Il est à noter qu’il s’agissait des derniers restes à payer sur le program
 Ces crédits sont versés au laboratoire national de métrologie et d’essais (LNE) et redistribués au réseau national de la métrologie selon une répartition proposée par le comité de la métrologie et validée annuellement par le conseil d’administration du LNE.
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 503 -->
 
 En 2021, ces dotations ont concerné les 10 laboratoires du réseau (dont le LNE, le CEA, le CNAM et l’Observatoire de Paris - les quatre bénéficiaires les plus importants). Ils ont permis de faire avancer les travaux engagés sur des sujets clés en santé et environnement, comme la métrologie à l'interface environnement-santé-hormonologie, la caractérisation physico-chimique des nanomatériaux sous forme d'aérosols ou de nanoparticules dans des produits de consommation, la qualification des capteurs dans le domaine de la qualité de l’eau ou encore les études de produit dose-surface pour la radiothérapie avec une application aux protocoles de traitements stéréotaxiques. En appui à l’industrie, les crédits ont permis de finaliser les projets sur les mesures de cylindricité, de pression dynamique, le développement de références pour les mesures calorimétriques à hautes températures et d’achever la construction de nouveaux bancs en diffusivité thermique des matériaux jusqu’à 3000 K. Dans le domaine de la métrologie scientifique, les crédits ont permis notamment l’avancement du projet de condensateur Thompson-Lampard qui, avec la nouvelle définition de l’ampère donnée en 2018, permettra de faire des étalonnages directs de capacités électriques.
 
@@ -20104,7 +19624,6 @@ L’écart entre la LFI 2021 (18,5 M€ en AE et 100 M€ en CP) et l’exécu
 - arrêté du 29 janvier 2021 reportant, de 2020 vers 2021, 3 250 214 € en AE et 14 814 316 € en CP au titre de Nano 2022, ainsi que 6 442 417 € en CP pour Nano 2017 sur le fonds de concours n° 1-2-00339 « Financement des plans Nano 2017 et Nano 2022 par le PIA et le fonds pour l’innovation et l’industrie (EPIC BPI) » ;
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2021 -->
 
 - arrêté du 23 février 2021 reportant, de la gestion 2020 vers la gestion 2021, 25 269 920 € en AE au titre du plan Nano 2022, et 5 400 645 € en CP, dont 5 M€ au titre du plan batteries et 400 K€ au titre des dispositifs en extinction du FCE ;
 
@@ -20131,7 +19650,6 @@ Pour déterminer la consommation effective, il convient d’effectuer les retrai
 - pour le dispositif « régime d’appui aux PME pour l’innovation duale » (RAPID) : + 118 328 492 € (dont 114 880 754 € ont fait l'objet d'un recyclage et d'un transfert sortant vers le programme 144, intervenu à l'occasion du décret n° 2021-831 du 28 juin 2021 portant transfert de crédits).
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 505 -->
 
 <!-- tableau id=p505-t152 pages=505 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -20167,7 +19685,6 @@ L’action 3 porte les dépenses des dispositifs suivants :
 - L'appel à projets « régime d’appui aux PME pour l’innovation duale – RAPID » a conduit à la consommation de -118,3 M€ en consommation nette Chorus d’AE (retraits sur engagements des années antérieures), correspondant à une consommation effective nulle, et à une consommation de 1,8 M€ en CP. Ce dispositif spécifiquement consacré au financement des projets de recherche industrielle ou de développement expérimental à fort potentiel technologique sur les marchés militaire et civil était mis en œuvre par la délégation générale pour l’armement (DGA) et la DGE, qui co-instruisaient les projets proposés jusqu’à 2020.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2021 -->
 
 En 2021, le dispositif RAPID a été rattaché en totalité au ministère des armées, ce qui s’est traduit dans le décret n° 2021-831 du 28 juin 2021 portant transfert de crédits par un transfert programme 192 au programme 144 « environnement et prospective de la défense » de 114,9 M€ d’AE à recycler au titre de ce dispositif. Quelques restes à payer sont restés à la DGE, en accord avec le ministère des armées, et ont donné lieu au versement de 1,8  M€ de CP en 2021.
 
@@ -20180,7 +19697,6 @@ Plus précisément, il s’agissait, du point de vue de la ressource, de 5 M€
 \1. « Automotive Cells Company », co-entreprise créée par PSA et Saft, filiale de Total.
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 507 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -20227,7 +19743,6 @@ Plus précisément, il s’agissait, du point de vue de la ressource, de 5 M€
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2021 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -20284,7 +19799,6 @@ Cette surexécution relève entièrement du GENES (-7 ETP au lieu de – 3) et s
 <!-- /tableau -->
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 509 -->
 
 ## Opérateurs
 
@@ -20307,7 +19821,6 @@ Le CREST est un centre de recherche pluridisciplinaire, structuré autour de 4 p
 Dans le domaine de l’économie, les études scientométriques placent le CREST entre le 3ème et le 5ème rang en France, selon les critères retenus. Le CREST développe des partenariats académiques avec d’autres institutions académiques, parfois avec des soutiens d'entreprises. Le GENES, par l'intermédiaire du CREST, assure, en outre, le pilotage du LABEX ECODEC en partenariat avec HEC et l’École polytechnique. Le projet d’organisation de la recherche fusionnant les équipes du CREST et du centre d’économie de l'École polytechnique, sous la forme d'une unité mixte de recherche (CNRS-X-GENES), a vu le jour au 1er janvier 2015, sous le nom d’UMR 9194, qui a depuis repris le nom CREST. Cette structure a pour ambition de mener une activité de recherche généraliste en sciences économiques.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2021 -->
 
 ##### Formation continue
 
@@ -20346,7 +19859,6 @@ L’ENSAE est membre du l’établissement expérimental « Institut Polytechni
 [^1]: [1] « massive open online course » en anglais = formation en ligne ouverte à tous
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 511 -->
 
 Les crédits apportés par le P 150 du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI) ont été utilisés pour prolonger les contrats de 3 doctorants.
 
@@ -20398,7 +19910,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2021 -->
 
 Dans les produits du compte de résultat, la ligne "subventions pour charges de service public" se décompose en :
 
@@ -20448,7 +19959,6 @@ Sur les recettes, l’année 2021 a été marquée par une mise en réserve plus
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 513 -->
 
 <!-- tableau id=p513-t130 pages=513 -->
 - **Unité** : (en milliers d'euros)
@@ -20514,7 +20024,6 @@ Sur les recettes, l’année 2021 a été marquée par une mise en réserve plus
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p514-t140 pages=514 -->
 - **Unité** : (en milliers d'euros)
@@ -20562,7 +20071,6 @@ Sur les recettes, l’année 2021 a été marquée par une mise en réserve plus
 L’Institut Mines-Télécom possède une filiale, le GIE Eurécom, implanté à Sophia Antipolis, qui regroupe différents partenaires académiques principalement européens (Politecnico de Turin, Université technologique de Munich, etc.) et des entreprises (Orange, STMicroelectronics, SAP, BMW, etc..).
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 515 -->
 
 L’Institut Mines-Télécom est membre de l’Institut Polytechnique de Paris, créé le 31 mai 2019,composé de cinq écoles (École polytechnique, École nationale supérieure des techniques avancées, École nationale de la statistique et de l'administration économique, Télécom Paris et Télécom SudParis). Cet établissement expérimental est placé sous la tutelle conjointe du ministère chargé de l'économie et du ministère de la défense ; il est rattaché au programme 144.
 
@@ -20585,7 +20093,6 @@ Les écoles sont par ailleurs pionnières dans le développement de la formation
 L’ouverture sociale constitue un axe important grâce à la variété des formations proposées : En 2021, 32 % des étudiants sont boursiers sur critères sociaux et chaque école participe activement aux actions de promotion des études scientifiques et, en particulier, auprès de populations qui pourraient s’en croire exclues. Le développement des formations par apprentissage constitue également un levier important contribuant à une plus grande mixité des publics accueillis. Enfin, les écoles proposent une offre de formation continue à destination des salariés d’entreprises, avec des formations diplômantes ou qualifiantes, des dispositifs d'enseignement à distance et de validation des acquis de l’expérience. Elles sont très impliquées dans le développement de MOOCS ("Massive Open Online Course", formations en ligne ouvertes à tous), diffusés par des plates-formes d’audience internationale comme FUN, Coursera ou EDX et sont des membres actifs du GIP France Université Numérique. Leur offre de MOOCS est d’une cinquantaine environ en 2021.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2021 -->
 
 ##### Recherche et innovation
 
@@ -20608,7 +20115,6 @@ Les écoles proposent un dispositif complet, comprenant la sensibilisation de to
 Des contrats d’objectifs et de performance ont été signés pour la période 2018-2022 avec l’institut Mines Télécom et Mines Paris. Ils comportent des objectifs ambitieux d’augmentation du nombre d’élèves en formation (+ 20  %), de renforcement des thématiques phares et de ressources contractuelles en recherche, d’augmentation du nombre de plateformes technologiques accessibles aux entreprises, notamment aux PME, et de soutien à la création d’entreprises. Ces objectifs sont à ce jour globalement atteints en dépit de la crise sanitaire, Les écoles ont démontré dans ce contexte leur grande grande capacité de réactivité pour adapter leur organisation et leurs formations.
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 517 -->
 
 <!-- tableau id=p517-t149 pages=517-518 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -20670,7 +20176,6 @@ Des contrats d’objectifs et de performance ont été signés pour la période 
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -20699,7 +20204,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 519 -->
 
 <!-- tableau id=p519-t141 pages=519 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20748,7 +20252,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p520-t130 pages=520 -->
 - **Unité** : (en milliers d'euros)
@@ -20812,7 +20315,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 521 -->
 
 <!-- tableau id=p521-t127 pages=521 -->
 - **Unité** : (en milliers d'euros)
@@ -20863,7 +20365,6 @@ Le Laboratoire national de métrologie et d’essais (LNE) est un établissement
 Le contrat d’objectifs a été renouvelé pour la période 2021-2024. Les quatre grands axes portent, dans la continuité du contrat précédent, sur le maintien du réseau national de la métrologie française aux premiers rangs mondiaux, le développement des référentiels et des méthodes d’essais et des référentiels de certification, le déploiement d’actions spécifiques de soutien aux politiques publiques en matière de de réglementation, de normalisation et de surveillance du marché et l’amélioration du pilotage et de la performance de l’établissement. Il comporte en outre un objectif spécifique relatif au développement des capacités d’essais réglementaires du LNE sur les différentes catégories de masques et autres dispositifs médicaux, afin d’être en mesure de répondre aux appels d’offres éventuels sur ces produits, ou à une demande des pouvoirs publics dans une situation d’urgence.
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2021 -->
 
 La rationalisation des achats se poursuit : suivi strict des engagements, mutualisation des achats et professionnalisation de la fonction achat. Le développement des réunions en distanciel, initié dans le cadre de la crise sanitaire, s’est poursuivi en 2021, permettant de réaliser des économies durables sur ces dépenses de fonctionnement.
 
@@ -20896,7 +20397,6 @@ Le schéma prévisionnel de stratégie immobilière (SPSI) du LNE pour la pério
 L’écart entre la LFI et la réalisation provient de la réserve de précaution (970 307 €).
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2021 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 523 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -20948,7 +20448,6 @@ La subvention de l’État ressort à un niveau inférieur à celui présenté e
 La forte augmentation du fonds de roulement résulte d’importants financements de l’actif par l’État, non prévus au budget initial (Plan de relance), alors que l’essentiel des investissements correspondants sera réalisé en 2022, et d’une capacité d’autofinancement (CAF) plus élevée que prévu grâce au résultat exceptionnel (3,1 M€) enregistré en 2021.
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p524-t201 pages=524 -->
 - **Titre** : TRÉSORERIE
@@ -20989,7 +20488,6 @@ Cet écart s’explique par des difficultés de recrutement rencontrées par l�
 # PROGRAMME 191 : Recherche duale (civile et militaire)
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Recherche duale (civile et militaire) Programme n° 191 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -21030,7 +20528,6 @@ Concernant le CEA en 2021, les recherches ont porté sur la cybersécurité, les
 ##### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- p. 527 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Recherche duale (civile et militaire) Programme n° 191 527 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -21067,7 +20564,6 @@ L’indicateur mesurant la qualité et l’orientation des programmes de recherc
 Pour l’année 2021, les crédits de recherche duale du programme 191 ont été pris en charge par le plan France Relance (P363) qui porte un projet ambitieux pour le domaine spatial et la recherche duale.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Recherche duale (civile et militaire) Programme n° 191 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -21112,7 +20608,6 @@ Pour l’année 2021, les crédits de recherche duale du programme 191 ont été
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Recherche duale (civile et militaire) Programme n° 191 529 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -21151,7 +20646,6 @@ Pour l’année 2021, les crédits de recherche duale du programme 191 ont été
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Recherche duale (civile et militaire) Programme n° 191 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p530-t222 pages=530 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -21169,7 +20663,6 @@ Pour l’année 2021, les crédits de recherche duale du programme 191 ont été
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 531 -->
 
 ## Justification au premier euro
 
@@ -21211,7 +20704,6 @@ L’ensemble des tableaux ci-dessous présentent les montants prévus et consomm
 <!-- /tableau -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p532-t158 pages=532 -->
 - **Titre** : ECHEANCIERS DES PAIEMENTS (EN M€)
@@ -21243,7 +20735,6 @@ L’ensemble des tableaux ci-dessous présentent les montants prévus et consomm
 Ces crédits de la recherche duale, pris en charge par le plan de relance de l'économie, n’ont pas donné lieu à une mise en réserve.
 
 <!-- p. 533 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 533 -->
 
 <!-- tableau id=p533-t164 pages=533 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -21277,7 +20768,6 @@ Ces crédits de la recherche duale, pris en charge par le plan de relance de l'�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -21324,7 +20814,6 @@ Pour le volet NRBC-E :
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 535 -->
 
 ##### SYNTHESE ACTION 01
 
@@ -21352,7 +20841,6 @@ Pour le volet NRBC-E :
 L'ensemble des actions relevant du P191 ont été financées au titre du Plan de relance de l'économie.
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p536-t178 pages=536 -->
 - **Titre** : ACTION 02 – Recherche duale en sciences et techniques de l'information et de la communication
@@ -21402,7 +20890,6 @@ Les principaux thèmes du domaine de la photonique sont :
 - les recherches en photonique fondamentale ont porté sur les sources de photons uniques, les détecteurs supraconducteurs de photons uniques et les sources à semi-conducteurs pour l’émission UV.
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 537 -->
 
 <!-- tableau id=p537-t114 pages=537 -->
 | Niveau | Description | AE › LFI au titre du plan de relance de l’économie | AE › Utilisation au titre du plan de relance de l’économie | AE › Ecart Utilisation / LFI | CP › LFI au titre du plan de relance de l’économie | CP › Utilisation au titre du plan de relance de l’économie | CP › Ecart Utilisation / LFI |
@@ -21437,7 +20924,6 @@ Les principaux thèmes du domaine de la photonique sont :
 L'ensemble des actions relevant du P191 ont été financées au titre du Plan de relance de l'économie.
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p538-t161 pages=538 -->
 - **Titre** : ACTION 03 – Recherche duale dans le domaine aérospatial
@@ -21469,7 +20955,6 @@ En 2021, la participation de l’État dans le cadre de cette action a permis no
 - CO3D (Constellation Optique en 3D) : il s’agit d’une constellation de mini-satellites optiques répondant aux besoins d’une mission de modèle numérique de terrain et modèle de 3D mondial (pour des besoins civils et militaires). Ces deux objectifs reposent sur un même concept de petit satellite à coût récurrent compétitif et sur une architecture système conçue pour un déploiement incrémental permettant d’enrichir progressivement la capacité vis-à-vis des deux besoins de mission exprimés. L’année 2021 a été marquée par le franchissement avec succès de quatre revues (instrument, sol, satellite et système) ;
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 539 -->
 
 - YODA (des Yeux en Orbite pour un Démonstrateur Agile) : les objectifs du projet sont de réaliser une démonstration technique d’une capacité de surveillance de type guetteur en orbite géostationnaire et de démontrer le concept d’emploi associé au futur Centre opérationnel des opérations spatiales. Les travaux de la phase A, analyse du besoin et faisabilité du projet, se sont clôturés en 2021 ;
 
@@ -21498,7 +20983,6 @@ Par ailleurs, un grand nombre d’études de R&T dans le domaine des systèmes o
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p540-t136 pages=540 -->
 - **Titre** : ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
@@ -21537,7 +21021,6 @@ Dans le domaine de l’énergie solaire photovoltaïque, le CEA est actif sur tr
 Pour le volet NRBC-E, les faits marquants dans le domaine chimique sont les suivants : en juin 2021 a eu lieu le transfert industriel de la technologie de mousse de décontamination CONFOAM. Cette mousse présente de bonnes performances et un impact logistique amélioré.
 
 <!-- p. 541 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 541 -->
 
 Dans les domaines de la décontamination et de la protection, un photocatalyseur pour améliorer la destruction d’ypérite a été mis au point et des matériaux pouvant complémenter les charbons actifs dans les systèmes de filtration ont été développés.
 
@@ -21582,7 +21065,6 @@ L'ensemble des actions relevant du P191 ont été financées au titre du Plan de
 # PROGRAMME 142 : Enseignement supérieur et recherche agricoles
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Enseignement supérieur et recherche agricoles Programme n° 142 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -21609,7 +21091,6 @@ La priorité est donnée à la réussite des élèves et étudiants, à leur ins
 L’année 2021 a été marquée par le contexte de crise sanitaire liée à la crise sanitaire de la Covid-19 qui a conduit l’ensemble des établissements à s’adapter pour assurer la continuité pédagogique des enseignements. Le programme 142 a soutenu les établissements dans cette période difficile en participant au financement de la mise à niveau en urgence d'outils numériques. Afin de soutenir les étudiants impactés par la crise sanitaire, une indemnité inflation de 100 € a par ailleurs été versée à l'ensemble des boursiers, automatiquement et sans démarche de leur part.
 
 <!-- p. 545 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Bilan stratégique Programme n° 142 545 -->
 
 Malgré le contexte de crise sanitaire, la coopération européenne et internationale demeure une priorité. Le programme d’aide à la mobilité internationale pour les étudiants de l’enseignement supérieur agricole a continué à soutenir la mobilité, particulièrement dans sa dimension professionnalisante. Par ailleurs, les dispositifs spécifiques Brafagri et Arfagri, programmes de coopération bilatérale entre la France et respectivement, le Brésil et l’Argentine, contribuent au maintien de relations de coopération durables entre les établissements supérieurs concernés. La poursuite en 2021 des échanges en distanciel dans le cadre de ces programmes, qui s’effectuent surtout avec des pays européens (près de 60 %), et plus largement dans celui des actions inter-établissements au titre de la coopération européenne et internationale, permettra de relancer la dynamique de mobilité des personnels et étudiants lorsque les contraintes liées au contexte sanitaire seront levées.
 
@@ -21636,7 +21117,6 @@ L’ensemble de ces efforts se traduit, encore une fois en 2021, par des indicat
 ##### INDICATEUR 3.1 : Nombre d’opérations collectives portées par INRAE mobilisant une expertise scientifique en appui aux politiques publiques par an
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Enseignement supérieur et recherche agricoles Programme n° 142 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -21680,7 +21160,6 @@ En 2021, le taux d’insertion des diplômés de l’enseignement supérieur agr
 L’impact de la crise sanitaire sur l’insertion professionnelle des diplômés est moins fort que pressenti. En effet, la crise a peu impacté l’insertion professionnelle des jeunes diplômés qui s’insèrent dans des métiers restés très actifs durant cette période, y compris le paysage car les entreprises ont été beaucoup sollicitées pour l’entretien et l’aménagement des parcs et jardins. Toutefois, les conditions d’emploi des diplômés sortis de l’école l’année précédant la crise sanitaire Covid-19 sont un peu moins favorables que celles qu’a connues la promotion précédente. Ainsi, les taux d’insertion des diplômés sont en très léger recul mais demeurent à des niveaux élevés, reflétant ainsi l’attractivité des diplômes délivrés.
 
 <!-- p. 547 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement supérieur et recherche agricoles Programme n° 142 547 -->
 
 Outre la qualité reconnue des formations, de tels résultats s’expliquent par la politique développée par les écoles, consistant à donner une place importante aux stages en entreprises et à l’organisation de sessions de préparation à l’emploi en dernière année.
 
@@ -21719,7 +21198,6 @@ La DGER a travaillé ces derniers mois à développer des successeurs aux CUFE �
 Pour mémoire, l'indicateur s’établissait à 13 774€ en 2020 pour les cursus de référence, en baisse par rapport à l'année précédente. Cette évolution s'explique par l’augmentation importante des effectifs (+5,6 %) qui est supérieure à l’augmentation des subventions pour charges de service public des établissements du fait d’un soutien exceptionnel dans le contexte de crise lié à la Covid-19 et celui lié à la masse salariale (glissement vieillesse-technicité).
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Enseignement supérieur et recherche agricoles Programme n° 142 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF
 
@@ -21757,7 +21235,6 @@ S'agissant du second sous-indicateur sur les dispositifs pérennes en appui aux 
 Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diversité des actions d’appui aux politiques publiques conduites dans les unités de recherche d’INRAE mais seulement de celles directement coordonnées par la direction générale d’INRAE et ayant une dimension collective. Il ne rend pas compte non plus de l'appréciation des pouvoirs publics commanditaires sur l'adéquation de l'appui apporté par rapport aux besoins.
 
 <!-- p. 549 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement supérieur et recherche agricoles Programme n° 142 549 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -21796,7 +21273,6 @@ Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diver
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Enseignement supérieur et recherche agricoles Programme n° 142 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -21827,7 +21303,6 @@ Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diver
 <!-- /tableau -->
 
 <!-- p. 551 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement supérieur et recherche agricoles Programme n° 142 551 -->
 
 <!-- tableau id=p551-t222 pages=551 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -21866,7 +21341,6 @@ Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diver
 <!-- /tableau -->
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Enseignement supérieur et recherche agricoles Programme n° 142 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p552-t136 pages=552 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -21906,7 +21380,6 @@ Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diver
 <!-- /tableau -->
 
 <!-- p. 553 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement supérieur et recherche agricoles Programme n° 142 553 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -21943,7 +21416,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -21986,7 +21458,6 @@ En gestion, les crédits de titre 2 ont fait l'objet des mouvements suivants :
 - décret n° 2021-831 du 28 juin 2021 portant transfert de crédits à hauteur de + 781 030 € en provenance du programme 150, destinés au financement de la mesure « convergence indemnitaire » dans le cadre de la loi de programmation de la recherche ;
 
 <!-- p. 555 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 555 -->
 
 - décret n° 2021-1508 du 19 novembre 2021 portant virement de crédits à hauteur de + 126 223 €, se décomposant comme suit :
 
@@ -22036,7 +21507,6 @@ Une partie de la réserve de précaution des crédits hors titre 2 a fait l'obj
 <!-- /tableau -->
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p556-t152 pages=556 -->
 - **Unité** : (en ETPT)
@@ -22084,7 +21554,6 @@ Les entrées sont supérieures aux prévisions (365 entrées effectives contre 2
 Les primo-recrutements comprennent les seules entrées par concours.
 
 <!-- p. 557 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 557 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -22135,7 +21604,6 @@ L'action 02 comprend les chefs de projet et les doctorants en «  Formation com
 <!-- /tableau -->
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2021 -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -22199,7 +21667,6 @@ Les allocations de retour à l'emploi ont concerné 125 agents pour un montant d
 <!-- /tableau -->
 
 <!-- p. 559 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 559 -->
 
 En 2021, le montant total des dépenses de personnel (hors CAS Pensions) est de 153,3  M€, soit une augmentation de + 3,0 % par rapport à l'exécution 2020 retraitée.
 
@@ -22233,7 +21700,6 @@ Le glissement vieillesse-technicité (GVT) solde sur les dépenses de masse sala
 <!-- /tableau -->
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2021 -->
 
 En 2021, les mesures catégorielles représentent pour le programme 142 une dépense de 0,962 M€. Elles correspondent :
 
@@ -22246,7 +21712,6 @@ D'une part à des orientations ministérielles communes pour l'ensemble des prog
 D'autre part, à l'application de la loi de programmation pour la recherche, qui se traduit par une revalorisation de la prime d'enseignement supérieur (PES) et de la prime de recherche et d'enseignement supérieur (PRES).
 
 <!-- p. 561 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 561 -->
 
 ### Dépenses pluriannuelles
 
@@ -22263,7 +21728,6 @@ D'autre part, à l'application de la loi de programmation pour la recherche, qui
 <!-- /tableau -->
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p562-t164 pages=562 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -22297,12 +21761,10 @@ D'autre part, à l'application de la loi de programmation pour la recherche, qui
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 563 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 563 -->
 
 Le montant de 6 390 316 € d'AE non couverts par des CP au 31 décembre 2021 correspond, pour l'essentiel à la gestion pluriannuelle des investissements de mise en sécurité et d'accessibilité ainsi que de mise à niveau des outils numériques pour assurer la continuité pédagogique.
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -22350,7 +21812,6 @@ Cela inclut 1 229 575 € de retrait d’engagements sur années antérieures
 Après retraitement des REJB, la consommation effective des AE s'élève à 39 388 701 € pour l'exercice 2021.
 
 <!-- p. 565 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 565 -->
 
 ##### Frais de gestion Bourses sur critères sociaux : 346 451 € en AE et en CP
 
@@ -22397,7 +21858,6 @@ Les bourses sur critères sociaux ont été gérées de l'année universitaire 2
 Le ministère chargé de l'agriculture, tout comme celui en charge de l'enseignement supérieur et de la recherche, effectue une compensation aux établissements des exonérations de frais d'inscription découlant de l'attribution de bourses sur critères sociaux.
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2021 -->
 
 Le nombre de bénéficiaires des bourses sur critères sociaux et des aides d’urgence, pour l'année universitaire 2020/2021, s'élève à 3522 étudiants. Pour l'année 2021/2022, les prévisions des différents CROUS tablent sur un effectif boursier de 3 700 étudiants. 45 % d'entre eux seraient à l'échelon 0bis (exonération de frais d'inscription, de sécurité sociale et versement de 1 032 € de bourse) et plus de 20 % toucheraient plus de 3 900 € (échelons 4 à 7).
 
@@ -22438,7 +21898,6 @@ La consommation effective des AE, après retraitement des REJB, s'élève à 14�
 Ces crédits ont principalement permis d’engager des travaux de mise en sécurité (sécurisation des campus, réhabilitation de bâtiments, électricité, alarmes incendie), de mise aux normes sanitaires (réseaux d’assainissement notamment), d’accessibilité dans les établissements ou d’infrastructure numérique afin d’assurer la continuité des enseignements.
 
 <!-- p. 567 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 567 -->
 
 ##### Investissements des établissements d’enseignement supérieur publics CPER : 4 065 295 € en AE et 4 427 365 € en CP
 
@@ -22486,7 +21945,6 @@ Par ailleurs, 88 560 000 € d’AE ont été reportés de 2020 sur 2021 pour l
 <!-- /tableau -->
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -22525,7 +21983,6 @@ La dotation versée en 2021 a permis :
 Des éléments complémentaires figurent dans la partie « Opérateurs » (ACTA/ACTIA) de ce rapport annuel de performance.
 
 <!-- p. 569 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 569 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -22563,7 +22020,6 @@ Pour ce qui concerne l'INRAE, le ministère de l'Agriculture et de l’Alimentat
 S'agissant du financement des Associations de coordination technique agricole et des industries agroalimentaires, afin de stimuler l’innovation, en application de la loi n°2006-11 du 5 janvier 2006 d’orientation agricole, le ministère chargé de l’Agriculture met en œuvre une procédure de qualification des instituts et centres techniques qui s’impliquent de manière pérenne dans des démarches collaboratives, en synergie avec des établissements de recherche ou d’enseignement agricole. Ces crédits ont permis de financer, entre autres, des différents dispositifs en lien avec la qualification des instituts techniques que sont les unités mixtes technologiques (UMT) relevant du réseau ACTA et du réseau ACTIA et les réseaux mixtes technologiques (RMT) relevant du réseau ACTIA et la réalisation des missions d’intérêt général assignées aux instituts techniques agro-industriels (ITAI).
 
 <!-- p. 570 -->
-<!-- entete-page: 570 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2021 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -22612,7 +22068,6 @@ S'agissant du financement des Associations de coordination technique agricole et
 <!-- /tableau -->
 
 <!-- p. 571 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 571 -->
 
 ## Opérateurs
 
@@ -22631,7 +22086,6 @@ Les deux associations bénéficient chacune d'un nouveau contrat d'objectif pour
 Le ministère souhaite rationaliser les réseaux existants, renforcer l’excellence de la recherche effectuée dans les instituts et centres techniques et développer leurs liens avec la recherche et la formation. À cet effet, en application de la loi n°2006-11 du 5 janvier 2006 d’orientation agricole, le ministère a élaboré une procédure de qualification des instituts et centres techniques (la qualification de l’ACTA et de l’ACTIA, renouvelée en 2018 pour une période de 5 ans est en cours de renouvellement) et promeut de nouvelles formes de partenariat avec les organismes de recherche et d’enseignement supérieur (unités mixtes technologiques et réseaux mixtes technologiques).
 
 <!-- p. 572 -->
-<!-- entete-page: 572 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p572-t149 pages=572 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -22668,7 +22122,6 @@ L'exécution des crédits en AE et en CP est conforme à la prévision de la LFI
 Pour ce qui concerne les crédits provenant du programme 776 du CASDAR, ils ont permis à ACTA d'accomplir sa mission, en tant que tête de réseau, de coordination des travaux conduits sur certaines thématiques prioritaires d'intérêt commun (actions thématiques transversales, actions des instituts techniques agricoles, etc.)
 
 <!-- p. 573 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 573 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -22713,7 +22166,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 574 -->
-<!-- entete-page: 574 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p574-t161 pages=574 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -22747,7 +22199,6 @@ Ils constituent une catégorie particulière d’établissements publics créés
 Les cinq établissements issus de regroupements d’écoles ont pris la forme d’établissements publics à caractère scientifique, culturel et professionnel (EPSCP). Ces établissements sont constitués sous la forme de «  grand établissement », au sens de l’article L.717-1 du code de l’éducation. Leurs règles d’organisation et de fonctionnement sont fixées par un décret en Conseil d’État.
 
 <!-- p. 575 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 575 -->
 
 Les établissements d’enseignement supérieur agricole publics, énumérés à l’article D.812-1 du code rural et de la pêche maritime, se répartissent comme suit :
 
@@ -22844,7 +22295,6 @@ Les établissements publics d’enseignement supérieur sont principalement fina
 <!-- /tableau -->
 
 <!-- p. 577 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 577 -->
 
 S'agissant des crédits provenant du programme 206, ils correspondent, pour l'essentiel, aux subventions versées à l’École nationale vétérinaire de Toulouse (ENVT) au titre de la mise en œuvre de stages de tutorat d'étudiants des écoles nationales vétérinaires, afin d'assurer le maintien de la profession vétérinaire en milieu rural et pour diverses prestations (plan « Ecoantibio 2 », évaluation économique des mesures de contrôle de la tuberculose bovine, etc.).
 
@@ -22877,7 +22327,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 578 -->
-<!-- entete-page: 578 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p578-t141 pages=578 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22930,7 +22379,6 @@ Elles intègrent le portage budgétaire par AgroParisTech du financement de son 
 <!-- /tableau -->
 
 <!-- p. 579 -->
-<!-- entete-page: PLR 2021 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 579 -->
 
 <!-- tableau id=p579-t130 pages=579 -->
 - **Unité** : (en milliers d'euros)
@@ -22988,7 +22436,6 @@ Elles intègrent le portage budgétaire par AgroParisTech du financement de son 
 <!-- /tableau -->
 
 <!-- p. 580 -->
-<!-- entete-page: 580 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p580-t127 pages=580 -->
 - **Unité** : (en milliers d'euros)

@@ -30,7 +30,6 @@ errata: []
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Travail et emploi
 
@@ -75,7 +74,6 @@ Montants en exécution hors PIA (en Md€) :
 AE CP
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 3 -->
 
 ###### Les dépenses de la mission par nature (en % des CP) :
 
@@ -132,7 +130,6 @@ opérateurs exécutés
 [^9]: 9 750 9 663
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ### Synthèse
 
@@ -153,7 +150,6 @@ Les dépenses ont augmenté par rapport à 2014, malgré la non-reconduction du 
 L’analyse de l’ensemble des transferts de TICPE opérés dans le champ de la formation professionnelle et de l’apprentissage depuis 2014 soulève un problème de cohérence dans les modalités de recours à ce financement, ainsi qu’une interrogation sur l’appréciation du respect de la norme de dépenses.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 5 -->
 
 <!-- tableau id=p005-t145 pages=5 -->
 |  |
@@ -175,7 +171,6 @@ En matière de performance, la refonte de nombre d’indicateurs, en lien avec l
 L’accroissement du nombre de contrats aidés a eu pour conséquence une augmentation significative des restes à payer. Ceux-ci sont le reflet mécanique du caractère pluriannuel des engagements juridiques contractés, mais invitent à la vigilance pour l’avenir, compte tenu de la rigidification croissante des dépenses d’intervention discrétionnaires qu’elle induit. Au regard des montants budgétaires atteints, il importe d’éviter tout emballement de la dépense budgétaire sur
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- tableau id=p006-t145 pages=6 -->
 |  |
@@ -203,7 +198,6 @@ Cette recommandation n’a pas été mise en œuvre.
 Cette recommandation n’a pas été mise en œuvre.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 7 -->
 
 5) Présenter de manière précise la distinction entre dépenses obligatoires, inéluctables et autres, définies à l’article 95 du décret GBCP du 7 novembre 2012 (recommandation maintenue).
 
@@ -226,12 +220,10 @@ La Cour formule les recommandations suivantes au titre de la gestion 2015 :
 6) Evaluer régulièrement les dépenses fiscales attachées à la mission et supprimer celles dont l’efficacité et l’efficience apparaissent insuffisantes (recommandation modifiée, responsables de programme, direction de la législation fiscale et direction du budget).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 7) Justifier dans le projet annuel de performance les impacts attendus sur l’emploi des enveloppes de contrats aidés de toute nature (recommandation nouvelle, DGEFP).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 9 -->
 
 ### Sommaire
 
@@ -261,7 +253,6 @@ La Cour formule les recommandations suivantes au titre de la gestion 2015 :
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### Introduction
 
@@ -276,7 +267,6 @@ La mission Travail et emploi comprend quatre programmes, pour un total de crédi
 [^1]: 1 Le financement de l’apprentissage est présenté dans son ensemble dans la note d’analyse de l’exécution budgétaire du compte d’affectation spéciale « Financement national du développement et de la modernisation de l’apprentissage » (CAS FNDMA) pour l’exercice 2015.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 11 -->
 
 - le programme 111 "Amélioration de la qualité de l'emploi et des relations du travail" (133,56 M€ en AE et 81,64 M€ en CP) vise à améliorer la qualité des conditions d’emploi et de travail des salariés, à travers plusieurs champs : la santé et la prévention des risques professionnels, la qualité et l’effectivité du droit, notamment à travers l’action d’information et de contrôle de l’inspection du travail, et le renforcement du dialogue social et de la démocratie sociale. Le responsable du programme est le Directeur général du travail.
 
@@ -287,7 +277,6 @@ Le programme 102 porte 70 % des crédits de la mission, loin devant le programme
 Les dépenses d’intervention représentent 78,6 % des crédits et celles de fonctionnement 15,9 %, le reste étant constitué de dépenses de personnel.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -320,7 +309,6 @@ L’exercice 2015 est marqué par une très forte tension sur l’exécution bud
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 13 -->
 
 ###### 1.1.1 Des dépenses en forte hausse en exécution
 
@@ -346,7 +334,6 @@ Les dépenses exécutées sont en forte hausse par rapport à la programmation i
 A périmètre constant, l’exécution en CP s’établit à 11,48 Md€ pour une prévision en LFI à 10,66 Md€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### 1.1.2 Les crédités délégués aux DIRECCTE représentent une faible part des crédits de la mission
 
@@ -365,7 +352,6 @@ Le contexte budgétaire contraint, les possibilités de fongibilité entre ligne
 Au sein de chacun des programmes 102 et 103 gérés par la DGEFP, les DIRECCTE bénéficient d’une fongibilité entre agrégats de dépenses, la priorité étant donnée au financement des restes à payer (notamment sur les marchés attachés à des compétences transférées aux régions au 1er janvier 2015 comme sur celui des compétences clés). Les crédits affectés à la garantie jeunes, sont cependant laissés à l’écart des possibilités de fongibilité pour assurer le bon déroulement de la généralisation du dispositif. La fongibilité se fait essentiellement au bénéfice des mesures en faveur des jeunes sur le programme 102 (notamment en faveur des missions locales et des dispositifs qu’elles gèrent) et des partenariats territoriaux en faveur de l’emploi sur le programme 103.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 15 -->
 
 Sur certaines lignes budgétaires à consommation incertaine, les crédits n’ont été que partiellement délégués en début d’année ; des délégations complémentaires ont pu être effectuées en cours d’année en fonction de besoins justifiés. 10 M€ de crédits délégués aux DIRRECTE sur le programme 103 ont été annulés par le décret d’avance d’avril 2015, réduisant les marges de manœuvre des services déconcentrés.
 
@@ -386,7 +372,6 @@ Deux mesures de budgétisation du financement de dispositifs existants ont forte
 [^2]: 2 Le caractère obligatoire des dépenses financées par la sous-action « conseil du salarié » conduit dans la pratique à ne permettre les mouvements de fongibilité à partir de cette sous-action qu’en fin d’année. 3 La budgétisation de la compensation de l’exonération TEPA s’inscrit dans le cadre de la mise en œuvre du Pacte de responsabilité et de solidarité. 4 Le coût du financement des exonérations a diminué depuis 2013 selon les estimations de l’ACOSS et de la CCMSA : 554 M€ en 2013, 494 M€ en 2014, 490 M€ en 2015.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 le produit du prélèvement de solidarité sur les revenus du patrimoine et les produits de placement a été transféré vers la Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) et 15 % du produit de la contribution exceptionnelle de solidarité ont été transférés vers le Fonds national des solidarités actives (FNSA). Ces deux modifications de périmètre ont bien été prises en compte pour l’appréciation du respect de la norme de dépenses. Ce n’est en revanche pas le cas pour les dispositions suivantes qui jouent en sens contraire :
 
@@ -399,7 +384,6 @@ le produit du prélèvement de solidarité sur les revenus du patrimoine et les 
 [^5]: 5 Cf. note d’analyse de l’exécution budgétaire des crédits du compte d’affectation spéciale « Financement national du développement et de la modernisation de l’apprentissage » pour l’exercice 2014.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 17 -->
 
 - La LFR d’août 2014 a fixé la répartition du produit de la taxe d’apprentissage entre les régions (51 %), les centres de formation d’apprentis (26 %) et les autres établissements d’enseignement professionnel et technologique (23 %). Le PLFR prévoyait initialement une répartition différente : 56 % pour les régions et 21 % pour les CFA. La volonté de renforcer les moyens dont disposent les CFA sans réduire les ressources régionales a conduit à imaginer un transfert de TICPE équivalant à 5 points de taxe d’apprentissage (montant fixé à 146 M€) et indexé, comme cette dernière sur l’évolution de la masse salariale. Le procédé a donc consisté à faire évoluer un prélèvement sur le produit de la TICPE comme s’il s’agissait d’une augmentation de la taxe d’apprentissage, sans que celle-ci pèse sur les entreprises, ou comme s’il s’agissait de faire évoluer une dotation budgétaire et non de transférer la fraction du produit d’une taxe. Ce transfert de TICPE n’a pas davantage été pris en compte pour l’appréciation du respect de la norme globale de dépenses par l’Etat.
 
@@ -410,7 +394,6 @@ le produit du prélèvement de solidarité sur les revenus du patrimoine et les 
 Cette débudgétisation n’a pas été prise en compte pour l’appréciation du respect par l’Etat de la norme globale de dépenses : cette dernière n’a en effet pas été abaissée du montant du transfert de TICPE.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Cela avait d’ailleurs déjà été le cas en 2014 lors de la substitution de 900 M€ de fiscalité transférée à la part de la DGD non consacrée au financement des primes d’apprentissage. Les régions avaient alors reçu en transfert :
 
@@ -433,7 +416,6 @@ Les contributions nouvelles mises à la charge de l’AGEFIPH et du FIPHFP ne se
 [^6]: 6 Association de gestion du fonds pour l’insertion professionnelle des personnes handicapées. 7 Fonds pour l’insertion des personnes handicapées dans la Fonction publique.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 19 -->
 
 <!-- tableau id=p019-t233 pages=19 -->
 - **Titre** : Tableau n° 3 :  Situation financière de l’AGEFIPH et du FIPHFP
@@ -459,7 +441,6 @@ Les contributions nouvelles mises à la charge de l’AGEFIPH et du FIPHFP ne se
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Pour l’avenir, l’ajustement des dépenses d’intervention à la baisse tendancielle du produit des contributions perçues auprès des employeurs est cependant à anticiper.
 
@@ -478,7 +459,6 @@ L’annonce fin 2014 de la création d’une nouvelle allocation en faveur des d
 [^8]: 8 Cette réforme a harmonisé les modalités de financement de l’ensemble des structures d’insertion par l’activité économique. 9 La programmation d’une enveloppe complémentaire de contrats aidés en cours d’année ne fait pas apparaître le transfert entre lignes budgétaires au sein du même programme qui a permis de financer les aides au poste en « débasant » 100 000 CAE.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 21 -->
 
 ###### 1.3.1.2 Les mesures nouvelles décidées en cours d’année
 
@@ -505,7 +485,6 @@ Les délais de montée en puissance de ces dispositifs, ainsi que les modalités
 [^10]: 10 Il s’agit d’un contrat unique d’insertion à destination du secteur marchand (CIE) dont l’aide versée à l’employeur est majorée : 45 % du SMIC au lieu de 30,7 %. 11 Mise en œuvre à compter du 1er juillet 2014, la réforme du financement des ateliers et chantiers d’insertion n’a pas été prise en compte dans le PLF pour 2015. Celui-ci prévoyait la programmation de 445 000 contrats aidés (de tous types). La transformation de 100 000 contrats aidés en aides au poste ne permettait plus de maintenir le niveau de la demande d’emploi en fin de mois (DEFM) à son niveau antérieur et a motivé la programmation d’une enveloppe complémentaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 1.3.1.3 Les transferts en gestion au profit d’autres programmes budgétaires
 
@@ -530,7 +509,6 @@ Le PLF est construit sur le fondement des hypothèses économiques et des estima
 [^12]: 12 en AE = CP, alors que la programmation initiale était en AE ≠ CP.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 23 -->
 
 Ainsi, en novembre 2014 comme en novembre 2015, il était déjà certain que :
 
@@ -553,7 +531,6 @@ Or, au fur et à mesure de l’envolée du coût de la mesure (entre 2012 et 201
 [^13]: 13 Le projet de fusion du RSA « socle » et de l’ASS n’a pas été mis en œuvre au 1er janvier 2015. Il était prévu que les bénéficiaires en cours continuent de percevoir l’ASS, tandis que les nouveaux entrants potentiels se seraient vus appliquer le nouveau dispositif.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t245 pages=24 -->
 - **Titre** : Tableau n° 4 :  Contributions prévisionnelles au financement de la R2F
@@ -584,7 +561,6 @@ En 2015, le coût réel a été finalement moindre qu’anticipé, mais l’Etat
 Sauf en 2013, année au cours de laquelle le FPSPP a pris à sa charge 68 % du coût total, les prévisions inscrites dans le PLF pour la contribution de l’Etat sont inférieures de 15 à 30 M€ à la dépense réelle à la charge de l’Etat. Depuis la création de la R2F en 2011, l’Etat a financé 44,7 % du coût cumulé de la mesure (320 M€ pour un coût total de 717 M€).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 25 -->
 
 ###### 1.4.1.3 Une économie structurelle non réalisée
 
@@ -607,7 +583,6 @@ Sur l’ensemble des crédits de la mission Travail et emploi, les crédits mis 
 [^14]: 14 En revanche, la compensation d’exonération de charges sociales aux organismes sociaux qui se fait à partir des échéanciers produits par ces derniers n’entre pas dans le champ de la gestion différenciée, bien que les contrats eux-mêmes courent sur une durée pluri-annuel. 15 Le cumul de l’allocation et d’un autre revenu est plafonné selon un mécanisme rendant l’allocation dégressive en fonction du montant du revenu avec lequel elle est cumulée.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Si les crédits mis en réserve sur le programme 103 ont représenté 7,99 % des crédits ouverts en LFI en AE et en CP, le traitement particulier réservé à Pôle emploi a abaissé ce taux à 6,57 % en AE et 6,52 % en CP pour le programme 102.
 
@@ -630,7 +605,6 @@ Au regard des mesures nouvelles décidées en cours d’année, la réserve de p
 Les tensions sur l’exécution budgétaire, sensibles dès le 1er semestre 2015, n’ont pas fait obstacle à l’annulation de certains crédits en cours d’année :
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 27 -->
 
 Des annulations de crédits sont intervenues tout au long de l’année en ce qui concerne la mission Travail et emploi :
 
@@ -661,7 +635,6 @@ D’une part, 183,8 M€ sont annulés en CP uniquement sur le programme 103 :
 - 93 M€ devenus sans objet en raison de la réforme du régime social des micro-entreprises, - 23,7 M€ au titre de l’aide au recrutement des apprentis (dont la consommation est bien inférieure aux prévisions),
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - 25,2 M€ au titre de la compensation des exonérations de cotisations patronales prévues par la loi TEPA.
 
@@ -692,7 +665,6 @@ Le périmètre est stable depuis 2013, à l’exception de deux nouveaux fonds d
 [^16]: 16 En outre, le programme 103 a fait l’objet d’attributions de produits – de faibles montants – issus, d’une part, des contributions patronales au financement des allocations temporaires dégressives (ATD) et, d’autre part, des contributions des bénéficiaires et des entreprises au financement d’allocations spéciales du Fonds national de l’emploi (AS-FNE) font l’objet d’une attribution de produit au programme 103.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 29 -->
 
 <!-- tableau id=p029-t206 pages=29 -->
 - **Titre** : Tableau n° 6 :  Fonds de concours rattachés à la mission Travail et emploi en 2015
@@ -726,7 +698,6 @@ En LFI 2015 (comme en LFI 2016) et contrairement à 2014, rien n’a été inscr
 La DGEFP explique cela par le fait que l’avance attendue au titre de l’IEJ pour le cofinancement de la garantie jeunes n’était pas connue au moment de l’élaboration du PLF 2015. De même pour le FEM, les délais d’examen par la
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Commission européenne des dossiers de demandes de subventions ne permettent pas d’élaborer de prévision pour le PLF. Pour le FEM qui bénéficie aux entreprises et non à l’Etat (sauf quand l’Etat consent des avances aux entreprises), il serait plus logique que les fonds européens transitent par un compte de tiers plutôt que par un compte d’affectation spéciale, comme le recommande le CBCM.
 
@@ -751,7 +722,6 @@ L’inscription d’une partie des crédits rattachés par voie de fonds de conc
 Au-delà des difficultés récurrentes soulevées par le rattachement tardif des crédits en provenance du FIPHFP, on peut noter les problèmes rencontrés dans la gestion des crédits européens et le dénouement du différend entre l’Etat et l’Unédic qui a permis de commencer à apurer la dette de l’organisme au titre de l’exercice 2014.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 31 -->
 
 ###### L’activité partielle
 
@@ -782,7 +752,6 @@ La suppression programmée de ce fonds de concours et le versement direct de la 
 [^17]: 17 Dans l’attente du versement de l’Unédic, l’Etat a fait l’avance de la totalité des montants à l’ASP pour l’année 2014. Le versement au fonds de concours permet le remboursement de l’avance consentie par l’Etat.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t194 pages=32 -->
 - **Titre** : Tableau n° 9 :  Financement de l’activité partielle18 (en M€)
@@ -809,7 +778,6 @@ Le fonds de concours le plus important est rattaché au programme 155 et porte s
 [^18]: 18 Pour mémoire, la contribution de l’Unédic est fixée à 2,90 € par heure indemnisée chômée, tandis que la contribution de l’Etat est fixée à 4,84 € pour les entreprises de 250 salariés au plus et à 4,33 € pour les entreprises de plus de 250 salariés.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 33 -->
 
 La principale difficulté de gestion de ces crédits réside dans le décalage entre la mise à disposition des crédits et le démarrage des actions à conduire, les prestations d’appui aux services n’étant pas toujours prévisibles et planifiables. Les procédures de programmation des crédits européens allongent en outre les délais nécessaires à la préparation d’un marché.
 
@@ -836,7 +804,6 @@ Il ressort globalement que le suivi des fonds de concours pourrait être réalis
 ###### Une amélioration du suivi des fonds de concours serait souhaitable en général et une attention particulière devrait être portée à l’extinction – dès que possible - du fonds de concours relatif à l’activité partielle sur le fondement d’un état précis des sommes restant dues par l’Unédic.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### 1.5.4 Des reports structurellement liés aux fonds de concours
 
@@ -859,7 +826,6 @@ Outre les mesures décidées en cours d’année ou non prévues en LFI (cf. inf
 - 16 M€ sur les aides au poste attribuées aux entreprises adaptées, - 18 M€ sur le volet accompagnement et - 20 M€ sur le volet allocation de la garantie jeunes en raison d’un déploiement moins rapide que prévu en 2015 et du phénomène de dégressivité de l’allocation combinée à des revenus d’activité.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 35 -->
 
 Or en  2015, le programme 103 ne dégage plus de marges de manœuvre aussi importantes qu’en 2013 et 2014 : les effets du recalcul de la compensation des exonérations de cotisations sociales sur les contrats d’apprentissage sont éteints et la marge est plus faible sur les contrats de génération (210 M€ en AE et 45 M€ en CP), la LFI pour 2015 ayant revu les ambitions à la baisse. Quelques autres sous-exécutions notables peuvent être relevées, mais elles sont peu nombreuses :
 
@@ -878,7 +844,6 @@ Sur le programme 111, deux lignes budgétaires ont été marquées par une sous-
 - Le retard pris sur le projet de mesure de la représentativité des organisations syndicales dans les TPE à la suite de l’échec de la négociation interprofessionnelle sur la modernisation du dialogue social : les crédits non consommés en 2015 (7,9 M€ en AE et 6,4 M€ en CP) devraient être reportés sur 2016. Pour mémoire, l’abandon du système électif des conseillers prud’homaux (dont le coût était estimé à 106 M€ sur un cycle de 5 ans) au profit d’un mode de désignation plus économe (6 M€ au total) a permis de dégager des économies structurelles importantes sur le programme 111, qui ont financé la réforme de la représentativité patronale et le financement des organisations syndicales et patronales prévus par la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale (55 M€ sur 5 ans) et contribuent à l’effort de réduction des dépenses publiques (gain net de 45 M€ sur 5 ans).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Sur le programme 155, la cible de dépenses fixée par la direction du budget a été respectée (108,9 M€ en AE et 116,2 M€ en CP), notamment au prix de l’annulation de la réserve de précaution du programme et d’un report sur 2016 de crédits rattachés au fonds de concours « Fonds social européen – Assistance technique » (8,1 M€ en AE et 14.2 M€ en CP).
 
@@ -893,7 +858,6 @@ Le décret d’avance de fin de gestion a procédé à une ouverture de crédits
 [^19]: 19 Ces ouvertures de crédits correspondent à la somme des dépassements constatés sur les lignes « contrats aidés », « emplois d’avenir » et « chantiers d’insertion », dans la mesure où la LFI n’avait pas matérialisé le débasage de 100 000 contrats aidés du secteur non-marchand pour financer les chantiers d’insertion sous forme d’aides au poste, comme le prévoit la réforme intervenue au 1er juillet 2014.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 37 -->
 
 - la mise en place au 1er juillet 2015 de la prime transitoire de solidarité :
 
@@ -916,7 +880,6 @@ Sur le programme 155, la DARES a réduit en décembre 2015 le montant de la cont
 [^20]: 20 Pôle emploi verse notamment les aides au titre des contrats de génération, l’ASP celles attachées aux divers contrats aidés et le Fonds de solidarité finance le versement par Pôle emploi de plusieurs aides, dont l’allocation de solidarité spécifique.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ## 2 Les grandes composantes de la dépense
 
@@ -943,7 +906,6 @@ La mission Travail et emploi est caractérisée par des effectifs bien plus nomb
 Tandis que les effectifs de l’Etat dans le domaine de l’emploi et de la formation professionnelle continuent à décroître, ceux des opérateurs sont en augmentation, dans le respect du plafond d’emploi, qui demeure globalement stable. Le plafond d’emplois de Pôle emploi, qui avait été relevé en 2012 et en 2013, est resté stable en 2015, comme en 2014.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 39 -->
 
 La LPFP pour les années 2014 à 2019 prévoit une stabilisation des emplois de l’Etat et de ses opérateurs jusqu’en 2017.
 
@@ -974,7 +936,6 @@ Cette situation s’explique principalement par :
 La réserve de précaution constituée en début d’année sur les crédits de titre 2 représentait le gel de 49 ETP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La situation des services centraux (11,7 % des ETPT) et des services déconcentrés (87,4 % des ETPT) est contrastée au regard du respect du plafond d’emplois :
 
@@ -1014,7 +975,6 @@ Sur la période 2013-2015, le plafond d’emplois prévoyait une diminution de 3
 Sur ces trois années, les gains en effectifs ont résulté :
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 41 -->
 
 - en administration centrale : de la mutualisation de la gestion des fonctions support de trois ministères - « Travail, emploi, formation professionnelle et dialogue social », « Sports, jeunesse, éducation populaire et vie associative » et « Affaires sociales et santé » - au sein du secrétariat général des ministères chargés des affaires sociales ;
 
@@ -1051,7 +1011,6 @@ La mission Travail et emploi a respecté l’enveloppe de crédits votés en LFI
 Les crédits affectés au CAS Pensions ont augmenté en 2015 sous l’effet de la titularisation d’agents contractuels lauréats des concours d’intégration organisés en 2013 et 2014.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 2.1.2.2 L’effet du GVT et des mesures catégorielles sur l’évolution de la masse salariale.
 
@@ -1072,7 +1031,6 @@ Compte tenu des fortes contraintes budgétaires pesant sur les crédits du titre
 Au final, la réduction des effectifs a permis une économie de 6,1 M€ en 2014 et de 6,9 M€ en 2015. Le coût des mesures catégorielles a fortement diminué passant de 4,5 M€ en 2014 à 1,8 M€, conformément aux crédits votés en LFI.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 43 -->
 
 <!-- tableau id=p043-t194 pages=43 -->
 - **Titre** : Tableau n° 15 :  Décomposition de la masse salariale en 2015 (en M€)
@@ -1104,7 +1062,6 @@ Si des crédits sont votés en propre en LFI pour le programme 155, une partie d
 Les dépenses de fonctionnement hors personnel (catégorie 31) sont en augmentation, tant à périmètre courant qu’à périmètre constant :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t194 pages=44 -->
 - **Titre** : Tableau n° 16 :  Evolution des dépenses de fonctionnement hors personnel
@@ -1139,7 +1096,6 @@ Le tableau ci-dessus fait apparaître en 2015 une diminution de 4,7 M€ à pér
 Les dépenses relatives aux systèmes d’information portées par le programme 155 (hors transfert vers le programme 124) sont en diminution :
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 45 -->
 
 <!-- tableau id=p045-t194 pages=45 -->
 - **Titre** : Tableau n° 18 :  Evolution des dépenses informatiques depuis 2012
@@ -1171,7 +1127,6 @@ Au regard des enjeux financiers et sociaux attachés aux dispositifs financés p
 Les moyens identifiés rattachés à la démarche d’évaluation au sein des crédits de la mission Travail et emploi sont en augmentation, modeste, depuis plusieurs années sous l’effet de la multiplication des dispositifs publics et des obligations imposées par les cofinancements européens :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t206 pages=46 -->
 - **Titre** : Tableau n° 19 :  Dépenses dédiées à l’évaluation des dispositifs mis en œuvre dans le champ du travail et de l’emploi
@@ -1198,7 +1153,6 @@ L’ASP réalise pour le compte du ministère chargé de l’emploi des enquête
 [^21]: 21 La DGEFP ne souhaite en effet pas consacrer de moyens trop importants aux enquêtes portant sur les « sortants » de dispositifs aidés, dans la mesure où celles-ci ne sont pas exhaustives et où leurs résultats sont connus, selon elle, trop tardivement pour infléchir l’action publique. Au regard de la grande continuité des dispositifs de contrats aidés dans le temps, la Cour estime cependant qu’il serait possible de tirer utilement parti d’enquêtes moins fréquentes, mais plus fouillées, notamment sur le processus d’orientation vers les contrats aidés et les trajectoires d’insertion professionnelle à moyen terme.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 47 -->
 
 #### 2.3 Les dépenses d’intervention
 
@@ -1227,7 +1181,6 @@ Les développements suivants portent sur l’analyse des principales masses fina
 En 2015, les dépenses d’intervention ont progressé de 19,5 % (+ 1,576 Md€) ; l’augmentation est due pour moitié à un écart aux crédits votés en LFI (+ 771 M€).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t194 pages=48 -->
 - **Titre** : Tableau n° 21 :  Evolution des dépenses d’intervention par type de dépenses
@@ -1248,7 +1201,6 @@ Les dépenses discrétionnaires se sont accrues de plus de 845 M€ par rapport 
 L’augmentation des dépenses de guichet en exécution est proportionnellement tout aussi importante (+ 730 M€, soit + 19,7 %), en raison de la budgétisation de la compensation des exonérations TEPA et de la majoration de la subvention d’équilibre au Fonds de solidarité principalement, mais elle a été mieux anticipée au stade de la LFI (tout au moins en volume global).
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 49 -->
 
 <!-- tableau id=p049-t192 pages=49 -->
 - **Titre** : Tableau n° 22 :  Dépenses d’intervention exécutées en 2015
@@ -1292,7 +1244,6 @@ L’augmentation des dépenses de guichet en exécution est proportionnellement 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### 2.3.2 Le programme 102
 
@@ -1317,7 +1268,6 @@ Au total, 464 628 contrats aidés de toute nature ont été conclus en 2015.
 [^22]: 22 Cf. infra le développement sur le fonds de solidarité
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 51 -->
 
 <!-- tableau id=p051-t206 pages=51 -->
 - **Titre** : Tableau n° 23 :  Programmation des contrats aidés et emplois d’avenir23 en métropole et dans les DOM
@@ -1341,7 +1291,6 @@ Le tableau ci-dessous présente les principaux paramètres déterminant le coût
 [^23]: 23 S’y ajoutent 6 060 CAE-DOM, appelés à évoluer vers les CIE de droit commun (11,7 M€ en AE et en CP). 24Les 10 000 emplois d’avenir professeur prévus dans les établissements d’enseignement ne sont pas compris dans les circulaires semestrielles de programmation adressées par le ministre chargé de l’emploi aux préfets.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t206 pages=52-53 -->
 - **Titre** : Tableau n° 24 : Evolution et caractéristiques des contrats et emplois aidés prévus et réalisés de 2012 à 2015
@@ -1397,15 +1346,12 @@ Le tableau ci-dessous présente les principaux paramètres déterminant le coût
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 53 -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 [^25]: 25 Pour les CUI, il s’agit des données de l’ASP intégrées dans le système d’information décisionnel de la DGEFP 26 Pour les CUI, le taux de personnes non qualifiées est calculé en tenant compte des niveaux VI et V bis. Pour les emplois d’avenir, le taux de personnes non qualifiées est calculé en tenant compte de l’indicateur jeunes sans diplôme (source : Parcours 3/ I-milo) 27 Pour les Emplois d’avenir, il s’agit des données de l’ASP intégrées dans le système d’information décisionnel de la DGEFP sauf pour les taux de personnes non qualifiées qui proviennent du système d’information des missions locales ( Parcours 3 et I-milo).
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 53 -->
 
 Comme le montre le tableau ci-dessus, les paramètres constatés sont différents de ceux pris pour hypothèse pour la prévision de dépenses : ainsi les taux de prise en charge moyens sont plus élevés et, pour les CAE, la durée hebdomadaire est également plus élevée. En revanche, la durée moyenne des contrats est en générale inférieure aux prévisions, sauf pour les emplois d’avenir du secteur marchand dont la durée moyenne a fortement progressé et dépasse largement celle des contrats du secteur non-marchand, l’aide étant conditionnée à un recrutement prioritairement en CDI.
 
@@ -1414,7 +1360,6 @@ Comme le montre le tableau ci-dessus, les paramètres constatés sont différent
 Le contrat de génération n’est pas un contrat aidé à proprement parler - juridiquement il prend la forme d’un CDI et non d’un contrat unique d’insertion – mais il bénéficie d’aides à l’employeur le faisant entrer dans les mesures permettant de favoriser l’accès des jeunes à un emploi stable. Financé par les crédits du programme 103, le dispositif n’a jamais atteint le rythme de montée en puissance prévu par les projets de loi de finances successifs, malgré l’assouplissement introduit par la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Au vu du flux constaté en 2013 et 2014, les ambitions ont été revues à la
 
@@ -1463,7 +1408,6 @@ Le tableau ci-dessous met en évidence la progression des crédits alloués aux 
 [^28]: 28 Sur l’analyse de la Cour, cf. rapport public annuel publié en février 2016.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 55 -->
 
 <!-- tableau id=p055-t206 pages=55 -->
 - **Titre** : Tableau n° 25 : Evolution des crédits alloués aux principaux acteurs du service public de l’emploi
@@ -1497,7 +1441,6 @@ Après avoir vu ses moyens de fonctionnement progresser pour financer le relève
 [^29]: 29 La sous-exécution constatée en 2014 s’explique par la montée en puissance du contrat de génération très en-deçà des attentes. Les frais de gestion facturés par Pôle emploi s’élèvent à 0,47 % du montant des aides gérées. 30 A ces crédits s’ajoutent les crédits finançant les actions de parrainage (4 M€) et l’allocation CIVIS (40 M€ prévus en LFI pour 2015, en baisse pour tenir compte de la montée en puissance de la garantie jeunes).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Le recentrage de la contribution de l’Etat au financement des maisons de l’emploi
 
@@ -1516,7 +1459,6 @@ Depuis plusieurs années, les moyens de fonctionnement sont attribués par les D
 [^31]: 31 42 967 jeunes sont entrés dans le dispositif entre son lancement en octobre 2013 et fin 2015.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 57 -->
 
 La nécessité de sécuriser le financement des missions locales a limité
 
@@ -1539,7 +1481,6 @@ Ces modalités fragilisent les structures de petite taille et celles qui ne parv
 [^32]: 32 4 vagues de déploiement ont eu lieu : 41 missions locales en octobre 2013, 58 missions locales en janvier 2015, 75 missions locales en avril 2015 et 99 missions locales en septembre 2015. Fin 2015, 60 % des missions locales ont mis en œuvre la garantie jeunes pour une généralisation prévue à horizon 2017. 33 La qualité du parcours se mesure à une sortie positive ou à la mise en œuvre de situations professionnelles pendant la garantie jeunes. 34 Ceci n’obligerait en rien à modifier l’implantation des lieux d’accueil et de permanence.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Un bilan sera tiré par la DGEFP fin 2016 lorsque les services de l’Etat auront procédé au contrôle du service fait pour apprécier les difficultés éventuellement soulevées par ces modalités de financement.
 
@@ -1558,7 +1499,6 @@ Le programme 102 finance des actions en faveur de l’insertion professionnelle 
 [^35]: 35 Le FPSPP a financé 15 M€ au titre de la dernière année de mise en œuvre de l’ANI jeunes du 7 avril 2011 dans les missions locales au bénéfice des jeunes décrocheurs.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 59 -->
 
 <!-- tableau id=p059-t206 pages=59 -->
 - **Titre** : Tableau n° 26 :  Concours financiers aux entreprises adaptées financés par les crédits de la mission Travail et emploi
@@ -1579,7 +1519,6 @@ Le montant des aides au poste a tendance à augmenter sur les dernières années
 Les aides au poste ne sont pas modulées. L’effectif de référence est notifié aux DIRECCTE en début d’année, puis les unités territoriales déterminent un effectif de référence pour l’attribution des aides à chaque entreprise. Des redéploiements entre régions sont organisés pour optimiser le financement des aides aux postes.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t206 pages=60 -->
 - **Titre** : Tableau n° 27 :  Nombre de personnes bénéficiant des aides au poste en entreprise adaptée
@@ -1607,7 +1546,6 @@ Enfin 1 M€ sont consacrés chaque année au financement d’aides individuelle
 [^36]: 36 Données correspondant au nombre d’aides au poste versées en moyenne par an
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 61 -->
 
 ###### Les structures d’insertion par l’activité économique
 
@@ -1636,7 +1574,6 @@ Les aides au poste sont composées :
 La modulation peut représenter jusqu’à 10 % du montant fixe. Elle est attribuée par les DIRECCTE à chaque structure au regard des résultats obtenus par les autres structures de la même catégorie dans la région. La DGEFP estime que la pondération accordée au critère relatif aux caractéristiques des publics accueillis  et l’obligation d’obtenir un agrément de Pôle emploi pour accueillir un demandeur d’emploi en SIAE garantit que la modulation des aides ne risque pas d’écarter les publics les plus éloignés de l’emploi du bénéfice d’un accompagnement en SIAE. Les DIRECCTE procèdent également à des contrôles par sondage avant paiement de la part modulée. Le Conseil national de l’IAE doit formuler des recommandations sur la mise en œuvre de la modulation à partir des premiers retours d’expérience.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Outre l’impact de cette prise en compte après le vote de la LFI (+ 534 M€ en AE et en CP), il faut noter une surconsommation des crédits alloués aux entreprises d’insertion (EI) et aux entreprises de travail temporaire d’insertion (ETTI) à hauteur de 26,5 M€ en AE et en CP permise notamment par la fongibilité de l’enveloppe.
 
@@ -1658,7 +1595,6 @@ Depuis 2012 et hors réforme du financement, les montants alloués aux SIAE sont
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 63 -->
 
 Compte tenu de la diversité des profils de demandeurs d’emploi, les taux d’insertion dans l’emploi des personnes accueillies dans les structures d’insertion par l’activité économique sont variables d’un type de structure à l’autre :
 
@@ -1694,7 +1630,6 @@ Les développements suivants portent sur les principales mesures financées par 
 [^37]: 37 Le contrat de génération, financé par des crédits rattachés au programme 103, est évoqué avec l’ensemble des autres emplois bénéficiant d’une aide, dans le cadre de l’analyse de l’exécution des crédits du programme 102.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### 2.3.3.1 Les aides en faveur des contrats en alternance
 
@@ -1723,7 +1658,6 @@ Les exercices 2014 et 2015 ont été marqués à la fois par la réforme des ind
 [^38]: 38 La rémunération croît avec l’âge de l’apprenti. 39 Données DARES 40 Données DARES. 41 Données DARES issues des remontées rapides réalisées auprès des OPCA pour le réalisé et données PAP pour le prévisionnel (données arrêtées à novembre pour l’année 2015) 42 Seul le taux de personnes sans aucun diplôme est affiché 43 L’économie d’ensemble de la réforme du financement de l’apprentissage est présentée dans la note d’analyse de l’exécution budgétaire des crédits du compte d’affectation spéciale « Financement national du développement et de la modernisation de l’apprentissage ».
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 65 -->
 
 ###### La compensation des exonérations de cotisations sociales aux organismes sociaux
 
@@ -1746,7 +1680,6 @@ L’exécution 2015 dépasse la prévision initiale en raison de l’apurement d
 En complément des exonérations de charges, l’Etat compense aux régions le coût du versement de primes aux employeurs. Anciennement dénommées indemnités compensatrices forfaitaires (ICF), ces primes ont été profondément réformées à compter du 1er janvier 2014 :
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Rappel de la réforme des primes à l’apprentissage
 
@@ -1771,7 +1704,6 @@ Au regard du schéma de financement en vigueur en 2013, la compensation aux rég
 [^44]: 44 Sur l’analyse des différents transferts de TICPE en matière de formation professionnelle et d’apprentissage, cf. supra.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 67 -->
 
 A la suite du constat d’une baisse importante des entrées en apprentissage à la rentrée scolaire 2013 (baisse poursuivie à la rentrée 2014) et après la réforme des indemnités compensatrices forfaitaires (ICF), des mesures supplémentaires de soutien à l’apprentissage ont été prises par l’Etat en 2014 et 2015 et financées par les crédits du programme 10345 :
 
@@ -1788,7 +1720,6 @@ Ces mesures se conjuguent avec d’autres décidées antérieurement dans le cad
 [^45]: 45 Bien que la compétence en matière d’aides à l’apprentissage relève des régions.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### Les dépenses fiscales relatives à l’apprentissage
 
@@ -1813,7 +1744,6 @@ Elles sont en forte baisse sur les dernières années en raison :
 -de la mise en œuvre en 2014 du pacte de confiance et de responsabilité établi le 16 juillet 2013 entre l’Etat et les collectivités territoriales : - des transferts de compétences au 1er janvier 2015 prévus par la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 69 -->
 
 <!-- tableau id=p069-t194 pages=69 -->
 - **Titre** : Tableau n° 32 :  Dépenses de formation professionnelle continue stricto sensu
@@ -1853,7 +1783,6 @@ Les principales dépenses sont les suivantes :
 Chaque année, le nombre de nouveaux stagiaires bénéficiant de la rémunération de fin de formation (R2F)  – comme auparavant de l’AFDEF qu’elle a remplacée - oscille entre 34 000 et 37 000 demandeurs d’emploi. Le coût global pour 2015 est en repli de près de 20 M€ par rapport à 2014, mais demeure très 46 Il s’agit du GIP Europe Education France Formation (ex Socrates et Leonardo).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 élevé (près de 200 M€) et la part à la charge de l’Etat reste stable (près de 100 M€).
 
@@ -1874,7 +1803,6 @@ En revanche, le programme 103 ne porte pas de contributions spécifiques de l’
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 71 -->
 
 ###### La suppression complète de la dotation générale de décentralisation en 2015
 
@@ -1897,7 +1825,6 @@ Un amendement au PLF 2014 a cependant rétabli une dotation aux régions de 264 
 En 2015, le PLF prévoyait une dotation de 23,50 M€ pour le même objet, mais le financement des primes d’apprentissage attachées aux contrats conclus avant le 1er janvier 2014 a finalement été assuré par la TICPE comme pour les primes conclues postérieurement (cf. LFR de décembre 2015). Le montant global de TICPE affecté au financement des primes à l’apprentissage s’est élevé en 2015 à 280 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t206 pages=72 -->
 - **Titre** : Tableau n° 34 : L’extinction de la dotation générale de décentralisation en matière de formation professionnelle
@@ -1931,7 +1858,6 @@ Le programme de services d’activités de service public compense notamment les
 [^47]: 47 En 2013, le montant précédemment affecté au financement des primes d’apprentissage (801 M€) a été scindé en deux : 550 M€ ont été conservés au sein de la DGD, sur le programme 103, pour compenser le coût réel des primes à l’apprentissage. Le solde (250 M€) avait été rattaché en dépenses au CAS FNDMA (programme 787).
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 73 -->
 
 L’AFPA bénéficie également chaque année d’autres financements de la part de l’Etat :
 
@@ -1944,7 +1870,6 @@ L’AFPA bénéficie également chaque année d’autres financements de la part
 Au titre de la mission Travail et emploi, l’AFPA a reçu les fonds suivants depuis 2010 :
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t206 pages=74 -->
 - **Titre** : Tableau n° 35 : Crédits consommés sur le budget de la mission Travail et emploi en faveur de l’AFPA depuis 2010
@@ -1971,7 +1896,6 @@ Enfin, comme en 2013 et en 2014, dans le cadre du plan de refondation de l’AFP
 [^48]: 48 Cf. Note d’analyse de l’exécution budgétaire – exercice 2013 – compte d’affectation spéciale « Participations financières de l’Etat ».
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 75 -->
 
 La Cour constate qu’au printemps 2016, l’AFPA est loin d’avoir résolu ses graves difficultés financières. Celles-ci n’ont, jusqu’à présent, eu que peu d’incidences financières sur les crédits de la mission Travail et emploi.
 
@@ -1990,7 +1914,6 @@ Dans l’intervalle, un nouvel accord a été trouvé avec les partenaires banca
 Le bouleversement du contexte qu’a introduit l’annonce du plan « 500 000 formations supplémentaires » pour les demandeurs d’emploi, sur lequel l’AFPA souhaite se positionner rend la situation plus complexe encore concernant l’évolution des effectifs de la structure et ses perspectives d’avenir particulièrement incertaines.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 La Cour exprime de fortes préoccupations sur la situation et l’évolution de l’AFPA et sur les risques que celles-ci sont susceptibles de faire courir aux budgets à venir de la mission Travail et emploi. Elle considère que la redéfinition du modèle économique de l’AFPA est indispensable pour assurer le redressement structurel de sa situation financière, ce que ne sauraient assurer ni le seul changement de statut juridique, ni une succession de plans conjoncturels en faveur de la formation professionnelle des demandeurs d’emploi.
 
@@ -2013,7 +1936,6 @@ Envisagée comme une mesure alternative au licenciement, l’activité partielle
 [^49]: 49 Cf. loi du 14 juin 2013 relative à la sécurisation de l’emploi.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 77 -->
 
 - L’industrie manufacturière concentre toujours la part la plus importante des heures autorisées à être chômées, mais la part de la construction et des services est en augmentation, ce qui témoigne de la diversification des bénéficiaires du dispositif.
 
@@ -2042,7 +1964,6 @@ Le décret du 28 janvier 2015 pris en application de la loi du 5 mars 2014 relat
 Le fonds, qui est géré par une association, est pour l’essentiel alimenté par une cotisation des employeurs égale à 0,016 % de la masse salariale et par une subvention de l’Etat. La convention conclue par l’Etat et l’association de gestion du fonds paritaire (AGPN) prévoit le versement d’une subvention égale à 32,6 M€ par an sur la période 2015-2017. Elle a donc conduit à ouvrir 97,8 M€ en AE à ce titre sur le programme 111 en 2015 et 32,6 M€ en CP.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 L’association, responsable du contrôle des organisations bénéficiaires des fonds, détermine elle-même la liste des pièces justificatives nécessaires à l’engagement des dépenses.
 
@@ -2072,7 +1993,6 @@ Les dépenses d’investissement représentent chaque année une très faible pa
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 79 -->
 
 Ces dépenses sont portées par les programmes 111 et 155 :
 
@@ -2087,7 +2007,6 @@ La majorité des crédits de la mission Travail et emploi est consommée par l�
 Les trois principaux opérateurs rattachés à la mission sont Pôle emploi, le Fonds de solidarité et l’Agence de services et de paiement.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t206 pages=80 -->
 - **Titre** : Tableau n° 37 : Opérateurs bénéficiaires de crédits de la mission Travail et emploi (LFI 2015)
@@ -2117,7 +2036,6 @@ Certains autres acteurs interviennent également de manière très active dans l
 - par la gestion de taxes affectées en faveur de l’emploi des personnes handicapées : AGEFIPH et FIPHFP,
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 81 -->
 
 - par le rôle joué au sein du service public de l’emploi : missions locales et maisons de l’emploi, - par les missions assurées pour le compte de l’Etat dans le domaine de la formation professionnelle, en matière d’ingénierie des titres et de certification : AFPA.
 
@@ -2146,7 +2064,6 @@ Le plafond d’emplois des opérateurs est en légère diminution en 2015 (-13 E
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Certains opérateurs ont vu leur effectif autorisé augmenter pour faire face à de nouvelles compétences (ANSeS) ou à une extension de leurs capacités d’accueil (EPIDe par exemple).
 
@@ -2176,7 +2093,6 @@ Le financement des opérateurs rattachés à la mission Travail et emploi a prog
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 83 -->
 
 Les subventions pour charges de service public versées aux deux opérateurs rattachés au programme 111 baissent de 2 % par an sur la période 2015-2017.
 
@@ -2207,7 +2123,6 @@ En 2015, les dépenses d’intervention de Pôle emploi ont continué à augment
 - En 2014, la mise en œuvre du plan « 100 000 formations prioritaires », dont le coût avait été estimé à 100 M€ avait été cofinancé par une augmentation des subventions de l’Etat (dégel des 30 M€ de crédits mis en réserve sur la contribution pour charges de service public et une subvention de 20 M€) et par un autofinancement de Pôle emploi (50 M€).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 - En 2015, un abondement exceptionnel à hauteur de 100 heures pour l’utilisation du nouveau compte personnel de formation par 60 000 demandeurs d’emploi a conduit à un abondement du budget de Pôle emploi de 78 M€. Un plan complémentaire de 40 000 formations prioritaires ciblé sur les métiers en tension dans les TPE et PME a été annoncé dans le cadre du plan « Tout pour l’emploi dans les PME » en juin 2015. Il a été financé par une contribution du FPSPP (31,7 M€), des OPCA et de Pôle emploi (35 M€) et s’est traduit par une augmentation des dépenses d’intervention de l’opérateur de 66,7 M€.
 
@@ -2222,7 +2137,6 @@ Pour assurer la stabilité des crédits notifiés à Pôle emploi, la subvention
 Les crédits de la mission Travail et emploi financent les allocations du régime de solidarité versées par Pôle emploi aux demandeurs d’emploi, soit directement (AER, ATS, PTS), soit via le Fonds de solidarité (ASS). Mais le ministère chargé de l’emploi n’était, jusqu’en 2015, pas le seul à financer des prestations versées par Pôle emploi. En effet, l’opérateur versait, pour le compte du ministère chargé de l’intérieur, l’allocation temporaire d’attente (ATA) aux demandeurs d’asile. Depuis le 1er novembre 2015, cette allocation est versée par l’OFII.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 85 -->
 
 Cependant l’exercice 2015 n’a pas été l’occasion d’apurer les dettes de
 
@@ -2255,7 +2169,6 @@ Dans une insertion publiée dans son rapport annuel de février 2016, la Cour de
 [^50]: 50 Les prestations de solidarité créées au cours des dernières années ne sont pas financées par le Fonds de solidarité, mais directement sur les crédits du programme 102.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 <!-- tableau id=p086-t206 pages=86 -->
 - **Titre** : Tableau n° 42 :  Evolution des modalités de financement du Fonds de solidarité depuis 2012
@@ -2291,7 +2204,6 @@ A défaut de suppression du Fonds lui-même51 ou de réforme de la principale al
 [^51]: 51 L’établissement public emploie 15 personnes qui pourraient être aisément redéployés au sein de l’administration centrale.
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 87 -->
 
 Compte tenu d’une exécution supérieure aux prévisions initiales, la réserve de précaution (135,59 M€) a été levée en fin d’exercice.
 
@@ -2323,7 +2235,6 @@ Depuis plusieurs années, la fragilité du CEE a conduit à recommander la dispa
 C’est finalement un rapprochement avec le Conseil national des arts et métiers (CNAM) qui devrait déboucher courant 2016 avec la constitution d’un pôle travail et emploi autour d’une unité mixte de recherche. La dissolution du
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 CEE et la reprise de ses activités par le CNAM devrait se traduire par un transfert de la subvention pour charges de service public versée par le ministère chargé de l’emploi au ministère chargé de la recherche.
 
@@ -2357,7 +2268,6 @@ En revanche, les dépenses de fonctionnement sont en baisse, à périmètre cons
 [^52]: 52 + 2 afin de prendre en compte deux emplois non comptabilisés précédemment et – 1 au titre d’une diminution nette du plafond d’emplois.
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 89 -->
 
 La subvention versée au titre du Fonds d’amélioration des conditions de travail, qui géré par l’ANACT, est en augmentation, passant de 1,8 M€ pour 2014 à 2 M€ en 2015.
 
@@ -2380,7 +2290,6 @@ L’accroissement du nombre d’élèves et de stagiaires en formation auquel a 
 Le plafond d’emplois du CEREQ a été fixé à 115 ETP en 2015 (pour une exécution à 104 en 2014). La subvention versée est stable en 2015 par rapport à 2014 à 1,07 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 #### 2.6 Les dépenses fiscales
 
@@ -2405,7 +2314,6 @@ Le plafond d’emplois du CEREQ a été fixé à 115 ETP en 2015 (pour une exéc
 La moitié des 25 dépenses fiscales rattachées à la mission ont un coût supérieur ou égal à 100 M€ :
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 91 -->
 
 <!-- tableau id=p091-t206 pages=91 -->
 - **Titre** : Tableau n° 47 :  Coût des principales dépenses fiscales rattachées à la mission Travail et emploi en 2015
@@ -2432,7 +2340,6 @@ La moitié des 25 dépenses fiscales rattachées à la mission ont un coût sup�
 En 2015, la dépense prévisionnelle au titre du crédit d’impôt en faveur de l’apprentissage, qui bénéficie aux employeurs d’apprentis, continue à baisser sous l’effet de la réforme intervenue au 1er janvier 2014 : désormais le bénéfice du crédit d’impôt de 1 600 € par apprenti est limité à la première année du cycle de formation et aux seuls apprentis préparant un diplôme d’un niveau inférieur ou égal à bac + 2.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Le coût de la prime pour l’emploi a par ailleurs continué à baisser en 2015, en raison de la diminution du nombre de ménages bénéficiaires. Le dispositif est supprimé avec la création au 1er janvier 2016 de la prime d’activité.
 
@@ -2453,7 +2360,6 @@ Au printemps 2015 :
 [^53]: 53 Dont la moitié est due à l’application de taux réduits de TVA aux cantines scolaires et universitaires.
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 93 -->
 
 - la réduction d’impôt pour les tuteurs de chômeurs qui créent ou reprennent une entreprise (moins de 1 M€), - la déduction forfaitaire pour frais professionnels des demandeurs d’emploi de longue durée, dont le score attribué par le comité d’évaluation est égal à 0.
 
@@ -2476,7 +2382,6 @@ Plusieurs conclusions ressortent de la revue des dépenses :
 [^54]: 54 Il s’agit d’un coût brut : en cas de suppression de ces dispositifs, une partie du coût serait reporté sur la réduction générale de cotisations sur les bas salaires. 55 L’avantage différentiel n’a pas pu être calculé de manière exhaustive, ni pour l’ensemble des dispositifs.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 - La mission a conçu une nouvelle méthode d’analyse transversale pour apprécier la pertinence des dispositifs, qu’elle souhaite voir utilisée pour programmer de nouveaux travaux d’évaluation des niches sociales.
 
@@ -2487,7 +2392,6 @@ Plusieurs conclusions ressortent de la revue des dépenses :
 Le PLFSS et le PLF pour 2016 tiraient les conclusions de ce rapport en proposant de supprimer certaines niches dont le coût est compensé à la Sécurité sociale par des crédits du programme 103 (bassins d’emploi à redynamiser, zones de revitalisation rurale, zones de restructuration de la défense). Ces propositions n’ont pas été adoptées par le Parlement.
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 95 -->
 
 ## 3 Régularité, soutenabilité et performance budgétaires
 
@@ -2518,7 +2422,6 @@ Sur le programme 111, les restes à payer ont fortement progressé en 2015 pour 
 Au 31 décembre 2015, les restes à payer sur le programme 155 s’élèvent à 30,53 M€. Il s’agit principalement de sommes à régler sur les projets informatiques (10,2 M€56), que le CBCM suit particulièrement, les frais de fonctionnement des DIRECCTE (8,4 M€) et l’assistance technique du FSE (5,1 M€) ; les restes à payer entrant dans le périmètre de la mutualisation de la gestion ont été transférés au programme 124. Une part importante des restes à payer au titre de l’assistance technique du FSE sera annulée en 2016 avec le transfert du solde en compte de tiers.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ###### 3.2.2 Les autorisations d’engagement affectées et non engagées
 
@@ -2541,7 +2444,6 @@ L’évaluation de la performance des outils de la politique de l’emploi s’e
 [^56]: 56 concernant le chantier pluriannuel d’évolution du système d’information des missions locales par exemple (passage de Parcours 3 à i-milo en 2015).
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 97 -->
 
 La DGEFP utilise de ce fait davantage des outils de pilotage et de tableaux de bord permettant de suivre à rythme mensuel, voire hebdomadaire, les principaux dispositifs : contrats aidés, emplois d’avenir, contrats de génération, garantie jeunes, IAE et, depuis 2015, aides au poste dans les entreprises adaptées. L’activité partielle et les nouveaux dispositifs créés en 2015, tels que le compte personnel de formation, l’aide TPE-jeunes apprentis ou l’aide TPE-première embauche ont également donné lieu à l’élaboration d’outils de suivi.
 
@@ -2560,7 +2462,6 @@ Quatre indicateurs associés au programme 102 ont été supprimés pour éviter 
 Concernant le programme 103, un nouvel indicateur relatif à la satisfaction des entreprises bénéficiaires d’un accord EDEC (engagement pour le développement de l’emploi et des compétences) a été ajouté en remplacement de deux indicateurs jugés peu utiles au pilotage. La décentralisation aux régions de nouvelles compétences a conduit à supprimer les indicateurs relatifs au taux d’accès à l’emploi ou à une formation qualifiante à l’issue d’une formation aux compétences clés et à l’accès à la VAE. Enfin, un sous-indicateur a été ajouté pour mesurer l’évolution de la part des apprentis préparant un diplôme de niveau IV et V.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Quatre indicateurs associés au programme 111 ont également été supprimés et un nouvel indicateur introduit en cohérence avec l’orientation donnée en matière de lutte contre le risque d’exposition à l’amiante.
 
@@ -2577,7 +2478,6 @@ Si l’afflux de demandeurs d’emploi n’a pas empêché une amélioration des
 Mais il faut mettre en regard de ces résultats, non seulement la progression de l’activité, mais aussi les moyens supplémentaires alloués par l’Etat, notamment le renfort de 4 000 agents, qui sont exceptionnels au regard des efforts demandés aux autres opérateurs de l’Etat. »
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 99 -->
 
 La nouvelle convention tripartite 2015-2018, à laquelle sont associés 14 indicateurs (18 dans la précédente), met l’accent sur l’approfondissement de la personnalisation des services et de l’accompagnement renforcé, ainsi que sur les services numériques et les services aux entreprises.
 
@@ -2602,7 +2502,6 @@ Outre les bénéfices pour les jeunes eux-mêmes, la DGEFP souligne l’intérê
 Si le PAP mentionne tous les paramètres servant de base au calcul du coût d’une enveloppe de contrats aidés pour un nombre donné de nouveaux contrats et si les indicateurs de performance incluent des taux d’insertion dans l’emploi six mois après la sortie d’un contrat aidé, l’effet sur le chômage et l’emploi des mesures proposées n’y est jamais présenté.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Pourtant la programmation des contrats aidés, en LFI et en cours d’année est principalement pilotée par l’effet anticipé sur le chômage et l’emploi.
 
@@ -2634,7 +2533,6 @@ Selon la DARES, les réalisations 2015 auraient finalement permis d’embaucher 
 [^57]: 57 L’effet sur le chômage est plus réduit, car les emplois créés ne bénéficient pas tous à des demandeurs d’emploi et la création d’emplois aidés attire sur le marché du travail des personnes qui s’en étaient retirées.
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 101 -->
 
 Au final, l’impact de l’écart d’une année à l’autre apparaît peu visible pour les citoyens en dépit des coûts engagés.
 
@@ -2655,7 +2553,6 @@ Des indicateurs transversaux et interministériels sont associés aux deux premi
 [^58]: 58 Les contrats aidés comme les emplois d’avenir sont des contrats uniques d’insertion dont le coût en exonérations de cotisations sociales n’est pas compensé à la Sécurité sociale. 59 En 2015,ils ont représenté 31 058 contrats dans le secteur non marchand (11 % du total) et 5 223 contrats dans le secteur marchand (6 % du total). La part des contrats cofinancés par les conseils départementaux a diminué avec la réforme du financement des structures de l’IAE.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ## 4 Les recommandations de la Cour
 
@@ -2680,7 +2577,6 @@ L’annexe relative aux voies et moyens ne fait que fournir une estimation chiff
 Au regard de la démarche retenue pour l’évaluation en 2015 des exonérations ciblées, la recommandation n’est pas reconduite.
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 103 -->
 
 3) Distinguer au sein du PAP les éléments d’éclairage  (fortement dépendants de la conjoncture) et les indicateurs de performance des politiques et des opérateurs financés et en tirer des conséquences budgétaires (recommandation modifiée).
 
@@ -2701,7 +2597,6 @@ Cette recommandation est maintenue pour 2015.
 Selon la direction du budget, la distinction entre dépenses obligatoires, inéluctables et autres est un outil de gestion utilisé dans le document de répartition initiale des crédits et des emplois. Le PAP contient une distinction entre dépenses T2 et hors T2 qui lui semble suffisante. Si les dépenses obligatoires (« dépenses pour lesquelles le service fait a été certifié au cours de l'exercice précédent et dont le paiement n'est pas intervenu ») peuvent représenter une information utile aux parlementaires à ses yeux, les dépenses inéluctables (« les restes à payer à échoir au cours de l'exercice, les dépenses afférentes au personnel en fonction, les dépenses liées à la mise en œuvre des lois, règlements et accords internationaux, ainsi que les dépenses strictement nécessaires à la continuité de l'activité des services ») correspondent à une définition qui, selon elle, « peut-être trop large pour éclairer utilement les parlementaires ».
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 La DGEFP a indiqué que des travaux avaient été engagés avec le CBCM pour affiner l’approche qui se heurte à certaines difficultés techniques.
 

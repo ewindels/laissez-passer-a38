@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022
 
@@ -118,7 +117,6 @@ errata: []
 # INTRODUCTION GÉNÉRALE
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir INTRODUCTION GÉNÉRALE 7 -->
 
 ## Méthodologie de présentation
 
@@ -155,14 +153,12 @@ Des encadrés dédiés à des points spécifiques viennent illustrer ou approfon
 [^1]: 1 Rapport désormais mentionné au 17° de l’article 179 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA PLF 2022 -->
 
 # PREMIÈRE PARTIE
 
 ## Présentation générale du PIA
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA 9 -->
 
 Depuis sa création, le Programme d’investissements d’avenir (PIA) est un programme d’exception pour accompagner la transformation de notre pays au bénéfice des générations futures, grâce aux moyens déployés depuis plus de 10 ans dans le cadre des trois PIA, pilotés par le Secrétariat général pour l'investissement (SGPI). Depuis début 2021, une quatrième génération d’investissements d’avenir (PIA 4) a vu le jour (cf. 3.2). Initialement pensé pour renouveler le soutien aux filières et aux emplois de demain à la lumière des recommandations du rapport d’évaluation du premier programme d’investissements d’avenir par le Comité de surveillance des investissements d’avenir2, la crise sanitaire, devenue économique et sociale, a révélé des failles que le PIA 4, alors en pleine conception, a pu intégrer dans sa philosophie et dans sa logique d’intervention.
 
@@ -191,7 +187,6 @@ En outre, parmi les critères appréciés lors de la sélection, les projets doi
 [^2]: 2 Tels que détaillés dans le rapport d'évaluation du Comité de surveillance des investissements d'avenir présidé par Patricia Barbizet « Le programme d'investissements d'avenir, un outil à préserver, une ambition à refonder. », remis au Premier Ministre en novembre 2019. 3 Le volume cible de 20 Md€ du PIA 4 est atteint par 3 Md€ d’intérêts de dotations non consommables (issus des DNC déjà ouvertes en enveloppe mais qui sont prolongées en exécution jusqu’en 2025) – cf. 2ème partie.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA PLF 2022 -->
 
 Enfin, les processus de sélection et de suivi des projets sont régulièrement revus, afin d’optimiser leur efficacité, notamment en termes de délais.
 
@@ -218,7 +213,6 @@ Il convient de distinguer deux étapes dans la mise en œuvre budgétaire et fin
 [^4]: 4 Il est également complété par 2 sources de financement supplémentaires : les intérêts des dotations non consommables (iDNC) des PIA 1 et 2 et les revenus du Fonds pour l’innovation et l’industrie (FII) décrits en partie 2.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA 11 -->
 
 ### 1. Les dépenses de l’État vers les opérateurs sont suivies dans le cadre de la procédure budgétaire annuelle :
 
@@ -257,7 +251,6 @@ Cette réactivité s’est tout d’abord traduite par la mise en place de mesur
 - Le versement de près de 250 M€ d’aides à l’innovation a été accéléré. Déjà attribuées dans le cadre du PIA mais pas encore perçues par leurs bénéficiaires, les aides à l’innovation du PIA, comme celles des concours d’innovation, ont vu leur versement accéléré automatiquement. Les opérateurs (Bpifrance et l’ADEME) ont pu dès lors verser par anticipation les tranches non encore distribuées pour les dossiers déjà validés, jusqu’à 80% de l’aide totale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA PLF 2022 -->
 
 - 160 M€ ont été consacrés au financement des bridges entre deux levées de fonds pour les start-ups (cf. encadré 6 – « French Tech bridge »). Ce dispositif s’est adressé aux start-ups qui étaient en cours de levée de fonds ou s’apprêtaient à en réaliser une dans les prochains mois. Du fait de la contraction du capital-risque en période de crise, elles se sont retrouvées dans l’incapacité de le faire.
 
@@ -284,7 +277,6 @@ En outre, un AAP intitulé « Hybridation des formations de l’enseignement sup
 -En complément, 100 M€ en soutien à l'innovation des filières industrielles sous forme d'aides aux projets de recherche et développement structurants pour la compétitivité (PSPC) afin accélérer des innovations collaboratives de rupture associant PME, grands groupes et laboratoires au service d’objectifs industriels prometteurs dans toutes les filières.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA 13 -->
 
 Enfin, le PIA a également contribué aux plans de relance sectoriels menés. Un effort massif de relance des filières stratégiques a été entrepris alors que l’industrie française connaissait un coup d’arrêt sans précédent :
 
@@ -327,7 +319,6 @@ Doté de 20 Md€ au total, il est composé de deux volets :
 [^5]: 5 Recommandation du comité de surveillance
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA PLF 2022 -->
 
 - Un second volet, dit « structurel », a pour objectif de garantir un financement pérenne et prévisible aux écosystèmes d’enseignement supérieur, de recherche et d’innovation mis en place par les précédents PIA, pour faire de la France le terreau le plus fertile en Europe pour les chercheurs et les entrepreneurs. Ce volet est doté de 7,5 Md€ sur cinq ans.
 
@@ -362,7 +353,6 @@ La méthode d'élaboration de ces stratégies d'accélération repose sur les pr
 -une consultation large des écosystèmes concernés (entreprises et filières, communautés de recherche, collectivités territoriales, experts, société civile, etc.).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA 15 -->
 
 - Après la validation de chaque stratégie d’accélération, un coordinateur dédié est nommé afin d’assurer le déploiement de la stratégie d’accélération. Ce dernier supervisera l’ensemble des actions, outils et instruments financiers constituant la stratégie d’accélération. Le coordinateur veille à la mise en œuvre de la stratégie par l’ensemble des ministères concernés et exerce un suivi de l’ensemble des actions. Il reporte au comité exécutif du Conseil interministériel de l’innovation. Il supervise la stratégie en lien étroit avec les ministères compétents, réunis au sein de la task-force qui l’accompagne dans sa tâche.
 
@@ -389,7 +379,6 @@ L’architecture budgétaire suit cette double logique d’intervention et d’a
 La répartition des enveloppes par action et par opérateur au 30 juin 2021 figure dans le tableau infra.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA PLF 2022 -->
 
 <!-- tableau id=p016-t113 pages=16 -->
 | PIA 4 en M€ › Mission "Investissements d'avenir" | Enveloppes au 30 juin 2021 par opérateur › Ademe | Enveloppes au 30 juin 2021 par opérateur › ANR | Enveloppes au 30 juin 2021 par opérateur › BPI | Enveloppes au 30 juin 2021 par opérateur › CDC | Enveloppes au 30 juin 2021 par opérateur › Total |
@@ -436,7 +425,6 @@ L’instrument phare, la Facilité de relance et de résilience (FRR), constitue
 ### 6 https://www.gouvernement.fr/les-evaluations-du-pia-par-action
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA 17 -->
 
 45% en subventions et 55 % en prêts). Elle permettra de rembourser aux États membres une partie des crédits nationaux qu’ils auront engagés, à partir du 1er février 2020 et jusqu’au 31 août 2026, dans leurs plans de relance nationaux. La part des subventions maximale attribuée à la France est estimée à 40 Md€. Le règlement relatif à la Facilité de relance et de résilience (FRR) a été adopté par le Parlement européen et le Conseil le 12 février 2021.
 
@@ -465,14 +453,12 @@ Le PNRR français a reçu une évaluation positive de la part de la Commission e
 [^7]: 7 Les remboursements viendront abonder le budget général de l’Etat et seront ensuite comptabilisés en qualité de recettes non fiscales (RNF). Compte tenu du principe de non affectation sur le budget général, le niveau des crédits du PIA 4 restera donc indépendant du niveau des recettes perçues.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
 # DEUXIEME PARTIE
 
 ## BILAN GLOBAL DE LA MISE EN ŒUVRE DU PIA
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 19 -->
 
 ## 1. Le suivi budgétaire des actions du Programme d’investissements d’avenir
 
@@ -535,7 +521,6 @@ Subventions Avances remboursables Prêts Fonds propres Dotations non consommable
 [^8]: 8 La fin anticipée en 2018 du Fonds pour l’ambition numérique (FAN) à hauteur de 0,3 Md€ ainsi que le transfert des projets de rénovation du Grand Palais et de Villers Cotterêts à hauteur de 0,2 M€ expliquent la réduction de l’enveloppe globale du PIA de 57 Md€ à 56,5 Md€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
 <!-- tableau id=p020-t135 pages=20 -->
 - **Titre** : TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
@@ -593,7 +578,6 @@ Subventions Avances remboursables Prêts Fonds propres Dotations non consommable
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 21 -->
 
 <!-- tableau id=p021-t135 pages=21 -->
 - **Titre** : TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
@@ -637,7 +621,6 @@ Subventions Avances remboursables Prêts Fonds propres Dotations non consommable
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
 <!-- tableau id=p022-t124 pages=22 -->
 - **Titre** : TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
@@ -691,7 +674,6 @@ y compris intérêts transitoires redéployés en 2012 et 2016
 L’annexe 2 présente la répartition par mission et programme budgétaire des actions des PIA 1 et 2.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 23 -->
 
 ### TABLEAU 4 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 3 EN M€
 
@@ -746,7 +728,6 @@ Les enveloppes du PIA 3 n’ont évolué qu’à la marge et n’ont pas connu d
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
 ### 1.2. Retour sur l’exécution de 2018 à 2021
 
@@ -783,7 +764,6 @@ Depuis 2019, les crédits des redéploiements issus des PIA 1&2 en AE = CP vers 
 En 2019, en plus des redéploiements listés infra, 200 M€ en AE sur le volet fonds propres de l’action « Accompagnement et transformation des filières » (fonds SPI) ont fait l’objet d’un retrait d’engagement en fin d’année 2019 puis ont été annulés le cadre de la loi de règlement pour neutraliser l’ouverture de 200 M€ en AE sous forme de prêts en LFI 2020 sur un nouveau programme 876 au sein du compte de concours financier (CCF) « Prêts et avances à des particuliers ou à des organismes privés ». Ces crédits ont ainsi rendu possible l’octroi d’un prêt d’un montant total de 200 M€ à la société Soitec pour réaliser des investissements nécessaires aux activités de recherche et développement et de déploiement industriel prévues dans le cadre du plan « Nano 2022 » (rattaché à l’action « Accélération du développement des écosystèmes d’innovation performants » - volet « Technologies numériques) du PIA 3. Pour des raisons de suivi et de cohérence, la gestion et le suivi de ce CCF sont confiés au SGPI.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 25 -->
 
 <!-- tableau id=p025-t113 pages=25 -->
 | Redéploiements 2019 › Ressource › PIA | Redéploiements 2019 › Ressource › Actions | Redéploiements 2019 › Ressource › Opérateur | Redéploiements 2019 › Ressource › Programme | Redéploiements 2019 › Destination › PIA | Redéploiements 2019 › Destination › Actions | Redéploiements 2019 › Destination › Opérateur | Redéploiements 2019 › Destination › Programme | Redéploiements 2019 › en M€ › Subventions | Redéploiements 2019 › en M€ › Avances remboursables | Redéploiements 2019 › en M€ › Fonds propres |
@@ -827,7 +807,6 @@ En 2019, en plus des redéploiements listés infra, 200 M€ en AE sur le volet 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
 ##### 1.2.2. Redéploiements effectués en 2021
 
@@ -855,7 +834,6 @@ Deux autres redéploiements ont également été réalisés en dehors du cadre d
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 27 -->
 
 ## 2. État d’avancement général du Programme d’investissements d’avenir (PIA)
 
@@ -866,7 +844,6 @@ Dans le cadre de l’article 8 de la LFR de 2010, un reporting financier est adr
 [^9]: 9 Soutien à l’enseignement et à la recherche ; Valoriser la recherche ; Moderniser les entreprises
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
 ### 2.2. Effet de levier
 
@@ -883,7 +860,6 @@ Les sources du cofinancement se composent notamment de :
 La répartition exhaustive par action et par catégorie figure dans le tableau ci-dessous.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 29 -->
 
 <!-- tableau id=p029-t113 pages=29 -->
 | En M€ | Etat (hors PIA) | Opérateur | Privé | Public | Total |
@@ -971,7 +947,6 @@ La répartition exhaustive par action et par catégorie figure dans le tableau c
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
 ### 2.3. Les retours financiers
 
@@ -1006,7 +981,6 @@ Les retours attendus relatifs aux prêts se décomposent en deux parties : (a) l
 [^10]: 10 Pour précision : les opérateurs assurent un suivi individualisé de chaque projet financé par le PIA et effectuent, chaque année, les diligences nécessaires pour procéder au recouvrement des sommes qui sont dues à l’État
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 31 -->
 
 <!-- tableau id=p031-t113 pages=31 -->
 | Nature | Actions en M€ | Opérateur | ROI Réalisé › 2011-2020 | ROI prévisionnel › 2021 | ROI prévisionnel › 2022 | ROI prévisionnel › 2023 | ROI prévisionnel › 2024 | ROI prévisionnel › à partir de 2025 | TOTAL |
@@ -1047,7 +1021,6 @@ Par ailleurs, les retours liés à l’action « Recherche aéronautique » sont
 Enfin, les retours des actions considérés comme non significatifs (inférieurs à 500 K€ au total sur la période) ne sont pas présentés par souci de lisibilité.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
 <!-- tableau id=p032-t113 pages=32 -->
 | Volet Aides d'Etat (remboursement AR + intérêts / redevances / autres recettes) En M€ › Actions | Opérateur | ROI Réalisé › 2011-2020 | ROI prévisionnel › 2021 | ROI prévisionnel › 2022 | ROI prévisionnel › 2023-2025 | ROI prévisionnel › 2026-2028 | ROI prévisionnel › >2028 | TOTAL |
@@ -1081,7 +1054,6 @@ Par prudence, il n’est pas proposé de prévisions au-delà de 2021 dans la me
 Il convient de préciser que ces interventions, bien que non prévisibles en matière de retours, sont systématiquement réalisées en respectant le principe d’investissement avisé. Elles commencent à devenir significatives au regard des retours constatés en 2020 et des prévisions attendues pour 2021.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 33 -->
 
 <!-- tableau id=p033-t132 pages=33 -->
 | Dividendes et produits assimilés (cessions, liquidation) – en M€ › Actions | Opérateur | ROI Réalisé | ROI Réalisé › 2011-2020 | ROI prévisionnel › 2021 |
@@ -1124,7 +1096,6 @@ En comptabilité, une provision est un passif dont l'échéance ou le montant n'
 Ainsi, les provisions traduisent les hypothèses de sinistralité retenues par l’ADEME et la CDC. Il n’y a pas de provisions pour les prêts Bpifrance, le risque de défaut de paiement étant le cas échéant couvert par la mise en place d’un fonds de garantie.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
 <!-- tableau id=p034-t114 pages=34 -->
 | Opérateur | Date | Provisions (en M€) |
@@ -1173,7 +1144,6 @@ Bpifrance et l’ONERA11 bénéficient également de frais de gestion, plafonné
 1111 L’ASP a également facturé des frais de gestion jusqu’à l’extinction de l’action en 2017.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 35 -->
 
 Après dix ans de mise en œuvre du PIA, dans la continuité des conclusions du rapport d’évaluation du PIA 1 et le lancement du PIA 4, le SGPI a souhaité lancer une étude portant sur l’adéquation des moyens déployés par les opérateurs et facturés au PIA (« frais de gestion ») d’une part et les besoins liés à la mise en œuvre des actions du PIA et des projets financés d’autre part. Elle été réalisée à l’automne 2020 sur le périmètre de 4 opérateurs : ADEME, ANR, Bpifrance, CDC, en les associant à la démarche. Elle a abouti à une volonté commune de passer à une mode de facturation au forfait défini a priori de sorte à simplifier et homogénéiser les pratiques actuelles. Cette forfaitarisation a été définie selon une approche fondée sur la définition d’un processus standard de gestion du PIA, les niveaux de complexité des procédures lancées et la définition du coût unitaire pour chaque étape et dans globalité. Au regard des enjeux liés au lancement du PIA 4, il s’est avéré nécessaire de compléter la mission par une deuxième étape ayant pour objectif la stabilisation des données quantitatives pour l’élaboration des abaques financières et l’élaboration en lien avec les opérateurs des montants des forfaits. Cette deuxième phase de la mission, actuellement en cours, permettra d’achever le nouveau cadre juridique du PIA 4 et se traduira par une convention financière par opérateur encadrant les coûts de mise en œuvre des actions, déterminés selon ce référentiel refondu et forfaitaire.
 
@@ -1206,7 +1176,6 @@ b. les instances exécutives (Comité exécutif, s’agissant du volet dirigé, 
 - garantit, enfin, le pilotage effectif du programme selon le critère environnemental par la mise en place d’un suivi spécifique et un indicateur dédié.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
 <!-- tableau id=p036-t114 pages=36 -->
 | Une nouvelle méthodologie de suivi de la contribution au développement durable est ainsi en pleine construction | Une nouvelle méthodologie de suivi de la contribution au développement durable est ainsi en pleine construction | Une nouvelle méthodologie de suivi de la contribution au développement durable est ainsi en pleine construction | Une nouvelle méthodologie de suivi de la contribution au développement durable est ainsi en pleine construction | Une nouvelle méthodologie de suivi de la contribution au développement durable est ainsi en pleine construction | Une nouvelle méthodologie de suivi de la contribution au développement durable est ainsi en pleine construction | Une nouvelle méthodologie de suivi de la contribution au développement durable est ainsi en pleine construction | Une nouvelle méthodologie de suivi de la contribution au développement durable est ainsi en pleine construction |
@@ -1241,14 +1210,12 @@ b. les instances exécutives (Comité exécutif, s’agissant du volet dirigé, 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 # TROISIEME PARTIE
 
 ## MISE EN ŒUVRE DES PRIORITES STRATÉGIQUES DU PIA
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 39 -->
 
 À des fins de lisibilité, il a été choisi de détailler la mise en œuvre des actions des trois PIA depuis l’amont (enseignement supérieur et recherche) vers l’aval (modernisation des entreprises) de la chaîne de valeur, comme le prévoit la structure du PIA 3 ainsi que le bilan opérationnel présenté chaque trimestre au Parlement via le reporting financier. Cette convention de présentation traduit la logique du continuum de financement du PIA sur toute la chaîne de création de valeur, de l’idéation à la commercialisation puis l’export. L’évolution des enveloppes des actions par mission budgétaire et par programme budgétaire est retracée en annexe 2.
 
@@ -1290,7 +1257,6 @@ Cette première section distingue les actions relevant de l’enseignement scola
 Ces deux actions (internats d’excellence et de la réussite) visent le financement d’investissements pour la « création, extension et revitalisation d’internats d’excellence » permettant l’ouverture de 12 000 places en internats d’excellence d’ici à 2025 et de 650 places dans le cadre du PIA 2 destinées, dans une proportion significative, à des élèves boursiers issus des quartiers prioritaires de la politique de la ville et des territoires d’Outre-mer. Elle a été confiée à partir de 2011 à l'Agence nationale pour la rénovation urbaine (ANRU) avec la mission d'en maîtriser les coûts et d'y impliquer les collectivités territoriales pour en valider la localisation et pour participer à leur financement. Les projets d'internats encouragés dans le cadre des « Internats de la réussite » (PIA 2) s'appuient sur l'existence d'une équipe et d'un projet pédagogique répondant aux exigences de la charte établie par le ministère chargé de l'Éducation nationale (MEN). L’opérateur s’assure de la cohérence de la localisation et de la qualité du projet de construction.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 Les deux programmes sont à présent régis par une seule convention du 13 février 2017, qui se substitue à la convention initiale du 20 octobre 2010 et ses 3 avenants.
 
@@ -1343,7 +1309,6 @@ L’action INEE comporte six volets aux objectifs suivants :
 \1. Ressources pédagogiques numériques : mettre en place des banques de ressources pédagogiques numériques au niveau national, pour les élèves et enseignants ; soutenir des projets conçus à partir de contenus mis à leur disposition par les grands établissements publics partenaires d’Éduthèque (« SINE ») ; mettre en place un partenariat d’innovation axé sur l’intelligence artificielle (« P2IA ») ; lancer de nouvelle consultation pour des solutions numériques éducatives innovantes (fondamentaux cycle 2 et seconde).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 41 -->
 
 \2. Développement de l’environnement d’accès aux ressources : permettre aux usagers d’accéder aux ressources dans un cadre de confiance (« GAR », plate-forme sécurisée pour l’accès aux ressources), et aux enseignants de produire et mutualiser leurs productions.
 
@@ -1374,7 +1339,6 @@ Pour « la solution numérique seconde », l’objectif est de disposer entre au
 Le « GAR », Gestionnaire d’Accès aux Ressources, est un dispositif technique et contractuel qui permet d’assurer la protection des données à caractère personnel des élèves et de leurs enseignants pour l’utilisation des ressources pédagogiques, tout en garantissant une connexion unique.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 Au 30 juin 2020, 6 800 établissements rattachés à 35 projets ENT étaient connectés au GAR, ce qui représente environ 5 millions d’utilisateurs bénéficiant d’un accès sécurisé à leurs ressources numériques (plus de 8 000 ressources). Le déploiement des écoles a commencé à la rentrée scolaire 2020 avec quelques académies pilotes (carte, liste des EPLE et éditeurs GAR disponible sur gar.education.fr). Les BRNE et les partenaires Éduthèque en font partie. Il faut noter une forte disponibilité du GAR à 100% depuis le 1er jour de la crise sanitaire, une forte croissance des abonnements d’éditeurs de ressources dans le GAR pour diffuser massivement les ressources engendrant plus de 10 millions d'affectations de ressources numériques réalisées depuis la fermeture des écoles dont 1 million sur une seule et même journée, une croissance des accès aux ressources numériques de plus de 35% dès le 1er jour de fermeture des classes.
 
@@ -1403,7 +1367,6 @@ Ce fonds continuera à se déployer pour atteindre une vingtaine de participatio
 Dans le cadre de l’AAP E-fran, 22 projets ont été sélectionnés par un jury d’experts : ils se déploient depuis fin 2016, pour 4 ans, grâce à la mobilisation des financements PIA à hauteur de 20 M€ et des cofinancements des partenaires, pour plus de 20 M€ également. En 2019-2020, 1 235 écoles et établissements ont été engagés dans les expérimentations (soit plus de 3% de plus qu’en 2018-2019), 8 186 enseignants impliqués (soit près d’un quart de fois plus) et 44 162 élèves mobilisés (13% de plus qu’en 2018-2019). En raison de la crise sanitaire en 2020, les expérimentations ont donc été ralenties mais se sont poursuivies, voire ont été menées à leur terme. Ces livrables vont être améliorées à la suite des observations et retours du terrain qui auront lieu sur toute l’année 2021.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 43 -->
 
 (iii) Perspectives
 
@@ -1440,7 +1403,6 @@ Les audits et auditions de fin de projets se poursuivront pour les 4 projets tou
 L’action « Projets innovants en faveur de la jeunesse », mise en œuvre par l’ANRU depuis 2015, a pour objectif de favoriser l’émergence de politiques de jeunesse globales et intégrées, qui permettent de traiter les problématiques des jeunes de façon globale et cohérente à l’échelle d’un territoire, en évitant l’écueil d’une juxtaposition d’initiatives sectorielles non harmonisées.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 (ii) État d'avancement de l’action
 
@@ -1481,7 +1443,6 @@ Tous les projets seront soldés d’ici 2022.
 À titre liminaire, le tableau infra récapitule les aspects financiers de deux programmes du PIA 3 (hors frais de gestion) au 30 juin 2021 des actions de cette partie. Les aspects financiers relatifs aux IDEFI sont détaillés dans la partie dédiée.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 45 -->
 
 <!-- tableau id=p045-t131 pages=45 -->
 - **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
@@ -1522,7 +1483,6 @@ Les formations (initiale et continue) ont accueilli 138 457 étudiants entrants.
 Concernant les IDEFI-N, les douze lauréats retenus en décembre 2015 ont conclu une convention sur décisions du Premier ministre. Alors que les projets devaient initialement se terminer en 2019, la pandémie a amené à une demande générale de prolongation. Un seul projet a pu être finalisé en 2019, 8 projets ont été menés à bout en 2020. L’année 2020 se caractérise, à l’instar de 2019, par une production importante (création et mise en ligne de MOCC, nombres d’apprenants). Au cours de l’année 2020, le nombre d’apprenants atteignait 141 655 en formation initiale et 52 119 en formation continue.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 (iii) Perspectives
 
@@ -1565,7 +1525,6 @@ Deux vagues d’appels à projets ont été lancées en 2017 et 2018 (clôturée
 Un appel à projets intitulé "Hybridation des formations de l’enseignement supérieur" à hauteur de 30 M€ a été lancé en juin 2020 et s'est clôturé début juillet. Il s'inscrit en réponse aux difficultés occasionnées par la prolongation des mesures sanitaires liées à la lutte contre la COVID 19 et ce, afin de développer de nouveaux modes d'enseignement à la fois en présentiel et en distanciel. Cet investissement a ainsi pour objectif de conduire à une transformation profonde et de long terme de l’ensemble des pratiques pédagogiques dans l’enseignement supérieur. 15 lauréats ont été sélectionnés pour un montant total d'aide de 21,7 M€. La rapidité d’exécution de cet appel à projets a été essentielle pour déployer les premiers projets dès la rentrée universitaire 2020.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 47 -->
 
 (iii) Perspectives
 
@@ -1598,7 +1557,6 @@ La période de candidature de cet AAP a pris fin le 19 mars 2019 : 81 dossiers o
 Les indicateurs infra ne peuvent porter actuellement que sur les 29 EUR de vague 1, qui ont fait une rentrée en 2018–2019.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 <!-- tableau id=p048-t113 pages=48 -->
 | Indicateur | Valeur agrégée sur 2018-2020 |
@@ -1648,7 +1606,6 @@ Cette action vise à financer des innovations dans le domaine éducatif, princip
 [^12]: 12 Les projets de rénovation du château de Villers-Cotterêts et du Grand Palais ont fait l’objet d’un transfert à hauteur de 190 M€ vers la mission « Culture » en 2020 et en 2021
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 49 -->
 
 \2. La formation initiale et continue des enseignants et de la recherche pour l'éducation : par la création d'un nombre limité de pôles de formation d'excellence chargés de développer une formation des professeurs fondée sur les acquis de la recherche et les meilleures pratiques, de proposer une formation personnalisée, en adéquation avec les parcours et les besoins des professeurs. L’AAP dédié, doté de 30 M€, avait été lancé fin décembre 2018. Sur un total de 13 candidatures reçues, 3 projets lauréats bénéficieront d'un montant s’élevant à 29,25 M€. Il s’agit du projet PEGASE (porté par l’université de Grenoble, du projet « Inclusion, un Défi, un Territoire » (porté par l’université de Picardie Jules Verne) et enfin du projet AMPIRIC porté par Aix-Marseille université.
 
@@ -1679,7 +1636,6 @@ Les résultats du GIP TAP sont les suivants :
 - Tout le matériel a été acheté et livré. Les distributions aux bénéficiaires sont en cours de finalisation.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 - Mise en place du dispositif parents-ressources avec une quinzaine de parents d’élèves accompagnée de manière spécifique par le GIP TAP pour devenir des parents ressources qui aideront les parents en difficulté avec le numérique.
 
@@ -1722,7 +1678,6 @@ Les aspects financiers généraux (hors frais de gestion) de ces actions sont r�
 Les actions « Initiative d’excellence » (IDEX) des PIA 1 et 2 et « Initiatives Science – Innovation – Territoires – Économie » (I-SITE) à compter du PIA 2, confiées à l’Agence nationale de la recherche (ANR), ont pour objectif de soutenir :
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 51 -->
 
 - d’une part, des IdEx qui sont des universités de recherche de rang mondial, disposant d’une puissance et d’un impact scientifique de premier plan dans de larges champs de la connaissance ;
 
@@ -1747,7 +1702,6 @@ A ce jour, six Initiatives du PIA 1 ont été confirmées par le jury à l’iss
 - Nombre de start-ups créées dans l’année : 100
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 - Nombre de Brevets déposés dans l’année : 223 (iii) Perspectives
 
@@ -1783,7 +1737,6 @@ L’action LABEX, opérée par l’ANR, a pour objectif de doter de moyens signi
 [^13]: 13 l’IdEx Université de Paris et des sept I-SITE : Université de Montpellier, Université de Clermont Ferrand, Université de Lille, Université de Cergy, Université Gustave Eiffel, Université de Pau et Université de Nantes
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 53 -->
 
 171 projets ont été sélectionnés en 2010/2011. Depuis leur sélection il y a neuf ans, les 171 LABEX ont développé une activité de recherche novatrice. Les moyens qui leur ont été alloués leur ont permis de financer de nombreuses thèses de doctorat (plus de 4 000 depuis 2011), d'attirer des chercheurs et enseignants-chercheurs de renommée internationale et de construire une politique intégrée de recherche, de formation et de valorisation de haut niveau. En 2015, un premier point d’étape sur l’avancée des LABEX a permis de confirmer la réussite de l’action.
 
@@ -1814,7 +1767,6 @@ Les projets d’Instituts Convergences réunissent trois conditions. La premièr
 [^14]: 14 42 Labex sont dans une des quatre Idex confirmées et n’ont donc pas été évalués dans ce cadre, 15 LABEX sont liés aux écoles universitaires de recherche (EUR) financés dans le PIA 3.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 <!-- tableau id=p054-t131 pages=54 -->
 - **Titre** : Liste des « Instituts Convergences »
@@ -1851,7 +1803,6 @@ L’action « Développement scientifique et technologique du plateau de Saclay 
 Pour l’Opération Campus Paris, depuis le 12 octobre 2016 et la signature de la convention de versement de la dotation non consommable au bénéfice de la chancellerie des universités de Paris, cet établissement est pleinement responsable : de la planification des opérations, de leur conventionnement et du versement des crédits aux établissements maîtres d’ouvrage, ainsi que de la conclusion de contrats de prêts avec la Banque européenne d’investissement et la Caisse des dépôts et consignations. Elle concerne 16 opérations prioritaires. Fin 2020, plusieurs opérations étaient achevées à la Cité internationale universitaire de Paris, et livrées sur le site du 54, Boulevard Raspail, le Centre technique du livre de l’enseignement supérieur (CTLES) à Bussy-Saint-Georges (77), le learning center de l’université Paris 2 Panthéon Assas, la Faculté de Médecine (site Necker) de l'Université Paris Descartes, l’Ilot Champollion pour Sorbonne Université ainsi que les bâtiments 1 et 2 de la
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 55 -->
 
 Caserne Lourcine au futur usage de l'Université Paris 1 Panthéon-Sorbonne. Une opération prioritaire a été livrée en 2020 : l’Institut des civilisations du Collège de France. Le projet Saclay concerne environ 550 000 m² d’enseignement supérieur et de recherche répartis sur deux Zones d’Aménagement Concertées (ZAC du Quartier de l’École Polytechnique et ZAC du Moulon) pilotées par l’EPAPS sur 569 ha. Les projets concernés sont notamment :
 
@@ -1882,7 +1833,6 @@ Il est prévu à cet effet que le PIA 3 intervienne en fonds propres (inscrits a
 Cette action a notamment vocation à soutenir un nombre limité de projets de grande ampleur, qui permettent d’explorer de nouveaux modes d’intervention, de gestion, de diversifier de façon significative les ressources des établissements et de contribuer ainsi à financer leur développement dans la durée. Elle peut également concerner des projets de taille plus réduite, mais présentant un caractère innovant et centrés sur des activités à forte valeur ajoutée.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 (ii) État d’avancement
 
@@ -1913,7 +1863,6 @@ Elle apporte également un soutien à l’initiative européenne « Universités
 Les projets sélectionnés dans le cadre des 2 AAP mentionnés sont en cours de mis en œuvre.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 57 -->
 
 ### 1.3. Soutien à la recherche
 
@@ -1949,7 +1898,6 @@ Dans le cadre du PIA 3, l’AMI, doté de 224 M€, avait été publié en déce
 28 de ces projets ESR/EquipEx+ se retrouvent associés aux projets Equipex du PIA 1 et seront financés à partir des reliquats constatés. L’enveloppe du PIA 3 est entièrement consommée. La ventilation par bénéficiaire a dès lors pu être précisée et détaillée par décision du Premier ministre. La phase de contractualisation avec les lauréats est à présent en cours.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 (iii) Perspectives
 
@@ -1992,7 +1940,6 @@ Dans le cadre du programme national pour l’intelligence artificielle (IA) anno
 [^15]: 15 L’avenant n°3 à la convention Etat/ANR de l’action Equipex du 15 janvier 2018
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 59 -->
 
 - Paris – « PRAIRIE » avec pour applications privilégiées la santé, les transports et l’environnement.
 
@@ -2025,7 +1972,6 @@ Ces 4 instituts 3IA sont labellisés pour une période initiale de quatre ans, a
 En partenariat avec les collectivités territoriales locales, le 3IA Côte d’Azur bénéficie d’une dotation PIA de 16 M€. Il a contribué à la création d’une maison de l’intelligence artificielle (https://maison-intelligence-artificielle.com/). Ce lieu sert tout d’abord de lieu de médiation scientifique sur tous les sujets de l’IA, en accueillant du public, en proposant à la fois des conférences par des experts sur les impacts sociétaux potentiels de l’IA (par exemple sur l’emploi, la santé, le bien-vieillir, etc), et des ateliers d’expérimentation de ce qu’est l’IA (dans un esprit similaire à celui de La Villette ou du Palais de la découverte à Paris). Il sert également d’accueil temporaire de quelques start-up locales dans leur phase d’accélération sur le modèle d’une résidence d’artiste, et permet ainsi une rencontre facilitée entre le grand public, des start-ups en IA qui peuvent présenter leurs réalisations et expliquer leur projet, et des chercheuses et chercheurs du 3IA. En effet, la troisième fonction de la maison de l’intelligence artificielle est d’offrir des plateformes expérimentales pour la recherche avec par exemple l’installation d’un circuit miniature d’expérimentation pour les voitures autonomes (projet réalisé en lien avec Washington University, de l’état du Washington aux États Unis), ou encore un super calculateur pour soutenir des projets de recherche et d’ingénierie en IA des étudiants de l’Université en lien avec le territoire. Ce projet qui est une première en France a vocation à essaimer et un projet de création de plusieurs maisons de l’intelligence artificielle en réseau au sein de la région est en réflexion.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 ## 2. Valoriser la recherche
 
@@ -2058,7 +2004,6 @@ Enfin, un volet consacré à un « Plan innovation outre-mer » (PIOM), doté de
 Les SATT sont des sociétés par actions simplifiées (SAS) créées par l’État et des établissements de recherche publique suite à un appel à projet lancé par l’ANR en 2010 dans le cadre du PIA. Dans une démarche « technology push », les 13 sociétés d’accélération du transfert des technologies (SATT) en activité et leur financement à hauteur de 824 M€ sont déterminants pour regrouper les équipes de valorisation des sites universitaires et mettre fin au morcellement des structures. 160 établissements de recherche publique ont ainsi confié la valorisation de leurs résultats de recherche à l’une des 13 SATT, apportant une simplification majeure pour les chercheurs et pour les entreprises.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 61 -->
 
 Ainsi, elles apportent leurs compétences et leurs moyens importants dans le processus de maturation et le transfert de technologies en assurant la liaison entre la recherche académique et les marchés économiques
 
@@ -2091,7 +2036,6 @@ Le comité de pilotage et le SGPI ont proposé le 03 mars 2020 de poursuivre le 
 [^16]: 16 Extinction de la SATT Grand Centre au printemps 2019
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 En 2020, les SATT ont continué d’avoir un impact significatif :
 
@@ -2132,7 +2076,6 @@ Les indicateurs de réalisation suivants mesurent le flux de l’année 2020 par
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 63 -->
 
 <!-- tableau id=p063-t208 pages=63 -->
 | Indicateur | Valeur mesurée au 31/12/2019 | Valeur mesurée au 31/12/20 |
@@ -2165,7 +2108,6 @@ Ils proposent des services de valorisation sur une thématique donnée (énergie
 Les CVT présentent des résultats nuancés et peu satisfaisants. Le financement s’effectue dorénavant par versement annuel dont la poursuite est conditionnée par un bilan effectué par l’ANR et après avis du COPIL et du SGPI. Pour mémoire, en 2018, il a été décidé de mettre fin au CVT Valorisation Sud. Le projet CVstène est également clos. Les CVT Athena et AVIESAN ont été mis en extinction en 2021. La date de clôture du CVT Ancre a été fixée le 30 septembre 2021 pour lui permettre de terminer une étude en cours.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 Compte tenu de l’évaluation du CVT Allenvi menée en 2019, une troisième période de financement a été accordé au projet en deux versements, un premier en 2020 et une deuxième au regard d’un point d’étape qui aura lieu en septembre 2021.
 
@@ -2218,7 +2160,6 @@ L’action est décomposée en trois actions spécifiques :
 En 2010, le bilan des Instituts Carnot et l’étude d’impact du dispositif ont permis d’identifier des pistes de progrès conduisant à lancer en mars 2011 deux appels à projets sur les actions spécifiques « PME » et « International ». Sur les 4 projets sélectionnés dans ce cadre, les 3 projets « PME » sont arrivés à terme courant 2017 et sont clôturés. Le projet GLOBALCARE à vocation internationale, prolongé d’un an, a été évalué début 2018 et a été clôturé.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 65 -->
 
 ### 2. Structuration de l’offre en réponse aux besoins des filières économiques
 
@@ -2255,7 +2196,6 @@ La labellisation « Institut Carnot » des laboratoires de recherche par le mini
 Les neuf « Tremplins » ont été évalués à mi-parcours en 2018 par le comité Carnot. Il n’y a pas eu d’évaluation de fin de parcours spécifique pour les instituts bénéficiant du dispositif. Leur évaluation a été faite dans le cadre de l’appel à candidature et de renouvellement du label Carnot qui s’est déroulé à l’automne 2019 et dont les résultats ont été annoncés début 2020, les 7 tremplins devenus Carnot sont : Agrifood Transition, Clim’Adapt (anciennement Cerema Effi-Science), Cognition, Imagine, Innovation Chimie Carnot, IPGG Microfluidique, MECD.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 ##### 2.1.3. France Brevets (i) Présentation générale
 
@@ -2294,7 +2234,6 @@ En 2020, l’État a demandé à France Brevets de faire des propositions de ré
 L’objectif des 8 IRT, créés dans le PIA 1 et pilotés par l’ANR, est, en s’inspirant des meilleures pratiques internationales, de constituer un nombre restreint de campus d’innovation technologique de dimension mondiale. Ils regroupent des établissements de formation, des laboratoires de recherche appliquée publics et privés, des moyens de prototypage et de démonstration industrielle et des acteurs industriels sur un même site. L’action du PIA 1, d’une durée initiale de 10 ans, est prolongée jusqu’à mi 2025.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 67 -->
 
 <!-- tableau id=p067-t131 pages=67 -->
 - **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
@@ -2340,7 +2279,6 @@ L'année 2021 débute la nouvelle période contractuelle et la transition vers l
 - Le programme "Confiance AI" porté par l'IRT SystemX, verra ses projets cofinancés par l'ANR et la BPI, opérateurs qui se sont rapprochés dès fin 2020 pour coordonner leur suivi.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 - Le programme "XG Souveraine" présenté par l'IRT B-com, qui a fait l'objet d'une décision de complément de financement sous forme de PIA, pour un premier montant de 5 M€ qui sera apporté en fonds propres et qui devra être contractualisé en 2021.
 
@@ -2382,7 +2320,6 @@ Il existe aujourd’hui les 7 structures ITE en activité.
 [^17]: 17 Les ITE étaient initialement désignés par l’acronyme IEED, soit « Instituts d’excellence en énergies décarbonées ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 69 -->
 
 <!-- tableau id=p069-t149 pages=69 -->
 | ITE en activité | Région | Thématique |
@@ -2407,7 +2344,6 @@ En comparant les ratios 2020/2019 des indicateurs collectés aux ratios 2019/201
 - Le volet international est aussi impacté par la crise, moins de chercheurs internationaux accueillis, de collaborations transfrontalières et de projets européens.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 <!-- tableau id=p070-t114 pages=70 -->
 | Indicateur (EFFICACITY, FEM (SAS), INEF4, INES 2S, IPVF, SUPERGRID et VEDECOM) | Valeur mesurée à fin 2019 | Valeur mesurée à fin 2020 | Ratios progression 2020/19 | Ratios progression 2019/18 |
@@ -2455,7 +2391,6 @@ Cette action, opérée par l’ANR depuis 2010, se prolonge dans le cadre du PIA
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 71 -->
 
 (ii) État d'avancement
 
@@ -2492,7 +2427,6 @@ Les années à venir seront consacrées au suivi des IHUA sur la base des rappor
 La French Tech a poursuivi en 2020 sa forte dynamique de croissance, et ce, malgré la crise sanitaire : 5,4 Md€ levés en 2020 par les start-ups françaises, soit +7 % de plus par rapport à 2019 (Baromètre EY). Dans ce contexte, le PIA poursuit son action pour faire de notre pays un leader dans la création et la croissance des start-ups via les programmes présentés infra.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 L’action « French Tech » (initialement « quartiers numériques ») vise à renforcer la dynamique des écosystèmes de start-ups. Les enjeux de cette action sont ainsi d’accroître l’attractivité et la visibilité de la France dans ce domaine et de créer un environnement d’excellence reconnu à l’international, afin d’accompagner les start-ups du numérique à fort potentiel pour en faire des champions mondiaux, à même de créer de la valeur et des emplois en France.
 
@@ -2515,7 +2449,6 @@ Une thématique « diversité », rebaptisée « tremplin » est également intr
 Une deuxième édition, lancée à l'été 2021, vise à ouvrir le programme à plus de candidats (500 places en phase « prépa » contre 150 en 2020), à mieux les accompagner (canevas de formation plus homogène) et à être plus sélectif pour la phase d’incubation. Elle se traduit par un premier appel à manifestation d'intérêt (AMI) ouvert jusqu'au 31 août pour la phase dite "prépa" afin d'identifier des structures d’accompagnement dans chacune des capitales French Tech, qui pourront accueillir les entrepreneurs. Ces structures accueilleront 10 à 25 lauréats, et seront financées à hauteur de 2000€ HT par personne accueillie. A l’issue de cette phase d’octobre à décembre 2021, s’ouvriront les sélections pour une phase « incubation » à compter de février 2022. L'objectif est d'accompagner 300 projets.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 73 -->
 
 Ce volet French Tech correspond à la fois à de la valorisation de la recherche (programme 422) et de la modernisation des entreprises (programme 423). De ce fait, un renvoi est effectué dans la parte 3.1.1.4 du présent document.
 
@@ -2548,7 +2481,6 @@ Cette section recouvre un très grand nombre d’actions dans différents secteu
 L’action « démonstrateurs de la transition écologique et énergétique » couvre les actions du PIA 1 et 2 « Démonstrateurs énergies renouvelables et chimie verte », « Tri et valorisation des déchets, dépollution, écoconception de produits » et « Réseaux électriques intelligents ». Elles ont été fusionnées par la convention du 15 décembre 2014 entre l’État et l’ADEME puis reprises et prolongées dans le PIA 3 par la convention du 29 décembre 2017 modifiée par son avenant n°1 du 11 juillet 2019 relative à l’action « Démonstrateurs et territoires d’innovation de grande ambition » à hauteur de 700 M€ supplémentaires, dont 400 M€ en fonds propres.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 Elle finance des projets de démonstration de solutions et technologies innovantes dans le domaine de la transition écologique et énergétique : énergies renouvelables, réseaux intelligents et stockage de l’énergie, efficacité énergétique (bâtiment, industrie, agriculture), économie circulaire, écosystèmes et biodiversité. Les démonstrateurs ont vocation à démontrer, en conditions réelles d'utilisation, les technologies et leur usage permettant d'économiser de l'énergie ou des ressources naturelles et de réduire les émissions de CO2 à pouvoir énergétique équivalent et leur usage. L'objectif est de permettre que ces technologies aboutissent à des produits commercialisables offrant des prix de l'énergie compétitifs. Les solutions proposées doivent apporter une plus-value environnementale étayée, répondre à la demande d’un marché (le niveau de maturité doit permettre une commercialisation ou industrialisation à l’issue du projet), être réplicables rendant ainsi possible leur diffusion dans des contextes similaires. La présente section couvre également le « fonds écotechnologies » du PIA 1 et le fonds « first of a kind » (FOAK) du PIA 3 qui vise à accompagner, de façon minoritaire, des infrastructures de production d'énergie et plus largement de décarbonation de l'économie qui présentent une innovation technologique ou organisationnelle non encore commercialisée.
 
@@ -2588,7 +2520,6 @@ Trois AAP « flash » se sont déroulés en 2020 et ont donné lieu aux résulta
 - « Démonstrateurs de solutions pour le développement de la compétitivité de la filière méthanisation » : en instruction.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 75 -->
 
 Pour l'ensemble des AAP cités supra, 15 projets sont encore en cours d'instruction et pourraient donner lieu à un engagement au titre du PIA. 2 projets ont par ailleurs été financés en 2020 au titre du plan de soutien à la filière automobile à hauteur de 16 M€.
 
@@ -2621,7 +2552,6 @@ A ce jour, 8 projets sont en instruction active.
 Plus particulièrement, sur les sujets ADEME Investissement, plusieurs projets sont actuellement en instruction active. En parallèle, les actions de promotion de l’outil (prises de contact, participation en tant que speaker à des conférences/webinaires) vont continuer afin d’installer cet outil de financement en fonds propres dans l’écosystème des projets innovants de la transition écologique. S’agissant du volet « aides d’État », de nombreuses procédures sont encore en instruction et une activité de suivi des projets perdurera sur cette action. Tous les futurs AAP seront lancés dans le cadre du PIA 4.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 ### Encadré n°7 : le projet IBIS
 
@@ -2656,7 +2586,6 @@ Au 30 juin 2021, 94 M€ ont été engagés sur ce volet (contre 30 M€ au T2 2
 - au financement de 10 projets décidés dans le cadre du plan de soutien à la filière automobile, en réponse à la crise sanitaire, pour un montant de 58 M€.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 77 -->
 
 (iii) Perspectives
 
@@ -2701,7 +2630,6 @@ Les années 2021 et 2022 verront la poursuite des actions de réalisation engag�
 Le programme « ASTRID » a pour objectif de permettre à la France d’accéder plus rapidement à la technologie du nucléaire de 4e génération qui couvre l’ensemble des systèmes nucléaires répondant aux objectifs suivants : poursuite des progrès en compétitivité et en sûreté atteints sur les réacteurs à eau de génération III, forte économie des ressources en uranium, minimisation de la production de déchets radioactifs, plus grande résistance à la prolifération nucléaire.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 Depuis 2010, le PIA 1 y a contribué in fine à hauteur de 607 M€. 51 M€ étaient initialement prévus dans le cadre du PIA 3 au titre de l’action « Nucléaire de demain ». Suite à l’abandon du projet décidé en 2019, ces fonds sont intégralement redirigés vers l’achèvement du projet RJH (cf. action RJH).
 
@@ -2730,7 +2658,6 @@ La mise en place du processus d’évaluation ex-post a été enclenchée sur l�
 À ce jour, 7 des 21 projets financés ont été clôturés. Les autres projets de l’action RSNR sont poursuivis tels que prévu avec quelques prolongements dus à des aléas technologiques. Plusieurs extensions temporelles supplémentaires ont été accordées en raison des conséquences de l’arrêt des activités durant le confinement sanitaire. L’action devrait se terminer courant 2024.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 79 -->
 
 #### 2.1.9.4. Recherche en matière de traitement et de stockage des déchets
 
@@ -2783,7 +2710,6 @@ Le cluster de Crolles - Grenoble, associant notamment le site de STMicroelectron
 Le PIA 3 prolonge le financement du plan « Nano 2017 » pour la période 2018-2020 d’un montant de 98,317 M€ à la suite de la publication de l’avenant n° 1 du 28 décembre 2017 à la convention du 22 décembre 2014 entre l’État et la CDC relative à l'action « Nano 2017 ». Au 30 juin 2020, le plan « Nano 2017 » était entièrement soldé au titre du PIA 2 comme de son enveloppe prévue dans le PIA 3.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 Il participe également au financement du plan « Nano 2022 » à hauteur de 368 M€ sous forme de subventions et 200 M€ sous forme de prêts dans le cadre du volet « Technologies numériques » de l’action « Accélération du développement des écosystèmes d’innovation performants ». Ces modifications ont été formalisées dans la convention portant avenant n°2 du 31 décembre 2019 entre l’État et la CDC relative à ce volet. Pour 2022, 237 M€ seront versés au plan « Nano 2022 ».
 
@@ -2827,7 +2753,6 @@ Enfin, 50 M€ supplémentaires sont prévus dans le volet « Territoires d’in
 Dans le cadre de l’AMI lancé en 2015, l’action VDS accompagne 19 quartiers NPNRU. Elle vise la très haute performance énergétique et l’innovation environnementale, avec l’objectif d’améliorer le reste pour vivre des habitants et de retourner l’image dégradé des quartiers. Tous les lauréats ont bénéficié d’une phase d’études et d’ingénierie afin d’atterrir sur un plan d’actions opérationnel. A ce jour, tous les projets sont entrés en phase opérationnelle.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 81 -->
 
 Liste des lauréats :
 
@@ -2872,7 +2797,6 @@ L’appel à projets « Les Quartiers Fertiles » va se poursuivre en 2021 et 20
 Compte-tenu de son avancement, cette action n’a pas fait l’objet à ce jour d’une évaluation ex post, les projets n’étant pas achevés (phase opérationnelle en cours), qu’il s’agisse de l’AMI VDS 2015 ou de l’appel à projets « Les Quartiers Fertiles ».
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 ###### 2.1.11.2. Ville de demain (VDD)
 
@@ -2905,7 +2829,6 @@ Pour la fréquentation des transports en commun sur le territoire, les ÉcoCité
 - La création du Fonds « Ville de Demain », dont la gestion a été confiée à Bpifrance, est un fonds d’amorçage pour les start-ups de la ville durable, créé fin 2015 dédié au financement des PME. Doté de 50 M€, Bpifrance Investissement a reçu environ 735 projets d’investissement à ce jour. Au 30 juin 2021, 9 projets d’investissement ont été finalisés pour un montant de 26,2 M€. La période d’investissement du Fonds Ville de Demain sera clôturée le 28 octobre 2021.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 83 -->
 
 - le PIA « Ville de demain » a accompagné l’appel à projets « Inventons la Métropole du Grand Paris » organisé par L’État, la Métropole du Grand Paris et la Société du Grand Paris. Ainsi, 100 M€ ont été fléchés sous la forme de prises de participation dans les sociétés de projets à constituer en vue de la réalisation des projets en 2017. Parmi les 23 lauréats concernés de l’AAP VDD, les projets avancent plus lentement que prévu initialement, du fait notamment des négociations foncières à finaliser ou des mises au point programmatiques et techniques à mener. A ce jour, aucun projet n’a été engagé et certains sont d’ores et déjà abandonnés. La phase d’engagement a été prolongée jusqu’en 2023.
 
@@ -2920,7 +2843,6 @@ Le volet « Territoires d’innovation » (TI), doté de 505,3 M€ (205,3 M€ 
 L’originalité du programme réside dans la volonté d’inciter les acteurs des territoires à se mobiliser, coopérer autour d’une thématique commune hors de leurs cadres d’intervention classiques. Pour les partenaires, il s’agit de mettre en commun leurs actions, moyens et ressources respectifs afin de tester la mise en œuvre d‘innovations et de projets ayant un fort effet transformant. En septembre 2019, le Premier ministre a annoncé les 24 lauréats de l’appel à projets. De nombreuses thématiques ont été mises à l’honneur parmi lesquelles l’agriculture et la transition alimentaire ou encore la santé et la mobilité. Les projets récompensés, co-construits avec les acteurs locaux, de Dunkerque à la Vallée de la Drôme en passant par la Nouvelle-Calédonie, attestent du dynamisme de nos territoires qui, en s’alliant, innovent pour emmener notre modèle sociétal vers plus de durabilité et de résilience.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 ### CARTE DES 24 LAUREATS SUR LE TERRITOIRE
 
@@ -2933,7 +2855,6 @@ Par ailleurs, un soutien en fonds propres est également prévu dans cette actio
 Enfin, en lien avec l’Agence nationale pour la rénovation urbaine, 15 territoires sont accompagnés pour mettre en œuvre le volet « quartiers » de « Territoires d’innovation » (« ANRU + ») (CF. action « ville durable et solidaire »). Ce volet accompagne le déploiement de l’innovation et des pratiques d’excellence dans certains quartiers prioritaires de la politique de la ville en renouvellement urbain. A ce stade plus de 26 M€ sur une enveloppe de 50 M€ ont été engagés et sont en cours de contractualisation avec les porteurs.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 85 -->
 
 ### Encadré n°8 : « Incubateur de microferme au quartier Bois du Château » - Lorient (56) « ANRU + »
 
@@ -2980,7 +2901,6 @@ Santé et biotechnologies
 Le tableau infra présente l’objectif de l’action, le nombre de projets financés dans le cadre des 6 sous-actions (2 vagues pour chacune, à l’exception de « cohortes »), et l’état de la mise en œuvre.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 <!-- tableau id=p086-t114 pages=86 -->
 | Sous-action | Objectifs | Nombre de projets | Statut |
@@ -3026,7 +2946,6 @@ Une analyse d’impact des équipements de recherche et infrastructures national
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 87 -->
 
 (i) Présentation générale
 
@@ -3060,7 +2979,6 @@ Les projets des vagues 1 et 3 ont fait l’objet d’un suivi annuel classique a
 L'appel à candidatures de la vague 5 s'est clôturée en juillet 2021, les projets seront instruits tout au long du second semestre 2021.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 ### Encadré n°9 : Fonds accélération biotech santé (FABS)
 
@@ -3077,7 +2995,6 @@ Elles visent :
 Un quatrième avenant à la convention IHU a permis à l’ANR de confier les 340 M€ de fonds propres à la CDC. Cette dernière s’appuie sur sa filiale BPI pour la gestion des fonds. FABS est opérationnel depuis juillet 2016.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 89 -->
 
 ## 3. Moderniser les entreprises
 
@@ -3121,7 +3038,6 @@ Cette action, confiée à la Caisse des dépôts, avait pour ambition de faire d
 Sur la durée du programme (2011-2015), 164 projets actifs ont été contractualisés qui se répartissent entre 82 projets de formations et 83 projets d’hébergement. 40 d’entre eux concernent un seul site et sont qualifiés de pôle de référence. Au 30 juin 2021, plus de 108 projets ont été livrés (contre 39 mi-2019) et 56 sont en cours de finalisation. Le rythme de versement aux bénéficiaires poursuit une progression en ligne avec l’avancement opérationnel des projets, 87 % de l’enveloppe ayant été consommée au 30 juin 2021.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 <!-- tableau id=p090-t114 pages=90 -->
 | Indicateur | + | Valeur cible au 30 juin 2020 | Mode de calcul |
@@ -3165,7 +3081,6 @@ L’accélération de la mise en œuvre des dossiers et leur achèvement seront 
 L’évaluation de l’action devrait être planifiée pour fin 2021.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 91 -->
 
 #### 3.1.1.3. Ingénierie de formation (i) Présentation générale
 
@@ -3212,7 +3127,6 @@ Cette première action, dont l’EPIC Bpifrance est à la fois opérateur et bé
 Cette deuxième action, gérée par OSEO (Bpifrance Financement), est entièrement décaissée depuis juin 2011 (cf. Rapport relatif à la mise en œuvre et au suivi des investissements d’avenir annexé au PLF 2014, p. 111). Les échéances de remboursement du prêt sont prévues en 2 tranches : 500 M€ en décembre 2020 et 500 M€ en avril 2021. La convention expirait initialement en 2020 a donc été prolongée d’une année pour permettre de clôturer cette action.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 #### 3.1.2.2. États généraux de l’industrie – prêts verts (PIA 1 et 2)
 
@@ -3249,7 +3163,6 @@ Afin d’encourager les investissements des PME et des ETI dans des projets d’
 Le prêt robotique s’exerce nécessairement avec co-financement privé (1 pour 1).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 93 -->
 
 La totalité de l’enveloppe de prêts est à présent distribuée au 30 juin 2020. Initialement, le prêt « Industrie du futur » du PIA 3 devait prendre le relais du prêt robotisation. Néanmoins, cette enveloppe a entièrement été redéployée à la fin de l’année 2018 afin de financer le plan Nano 2022.
 
@@ -3290,7 +3203,6 @@ Il conviendra de suivre la mise en œuvre en 2021 des prêts accordés au titre 
 Les crédits du volet « Industrie du futur » de l’action correspondante du PIA 3, initialement doté de 200 M€, ont intégralement été redéployés en faveur du plan "Nano 2022" du programme 422 dans le cadre de la loi de finances rectificative pour 2018 (confer section 1.2).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 ### 3.2. Soutenir l’offre
 
@@ -3325,7 +3237,6 @@ Le volet subventions de l’action est doté de 130 M€ au 30 juin 2020 au bén
 Le Fonds PSIM s'adresse aux entreprises lauréates de l’action CMI dans l’une des 8 ambitions suivantes : Stockage d’énergie, Collecte, tri et recyclage, Valorisation des ressources marines, Développement de produits alimentaires à base de protéines végétales, Médecine individualisée, Silver economy, Big Data et Sécurité collective. A l’issue du premier AMI, 12 entreprises ont été qualifiées et l’équipe de gestion instruit les dossiers au fur et à mesure. Au 30 juin 2021, le fonds a été engagé et décaissé à hauteur de 81 M€. Il a permis à ces 10 entreprises de lever plus de 242 M€ soit un effet de levier secteur privé de près de 3 fois. Une première cession a été réalisée en 2019, elle a dégagé un résultat positif (multiple de 1,2 et un TRI de 12,8%). Le second AMI du Fonds a été clôturé en mai 2020 et 12 entreprises ont été qualifiées. Le Concours d'innovation du PIA 3 vise à favoriser l'émergence accélérée d'entreprises leaders sur leur domaine et pouvant prétendre à une envergure mondiale. A terme, cette action permet de générer activités et emplois. L’expérience du Concours mondial d’innovation (complété par l’appel à projets Initiative PME, le Concours d’innovation numérique et les Initiatives innovantes dans l'agriculture et l'agroalimentaire) a montré tout l’intérêt d’un accompagnement dans la durée des start-ups et PME. Cette approche ici est pérennisée et étendue à d’autres secteurs. L’enveloppe consacrée pour le PIA 3 s’élevait à 388 M€ après redéploiements : 287 M€ pour le volet géré par Bpifrance et 101 M€ pour le volet géré par l’ADEME. L’action est encadrée par la convention du 7 avril 2017 entre l’État et Bpifrance et par la convention du 4 mai 2017 entre l’État et l'ADEME. Le volet opéré par Bpifrance est en partie ouvert à la territorialisation, en cofinancement à parité avec les Régions.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 95 -->
 
 ### a) volet national
 
@@ -3351,7 +3262,6 @@ Contribution PIA : 403 K€
 -Le projet SMART-DETECT porté par SmartCatch (lauréat vague 6 thématique Santé - santé mentale et diagnostics rapides et nomades). Il développe des dispositifs médicaux micro/nanotechnologiques s’apparentant à des outils de métrologie en oncologie. Son objectif est de mettre à disposition des centres de recherche clinique et des centres hospitaliers, des instruments de capture performants permettant d’utiliser les cellules tumorales circulantes comme marqueurs diagnostiques et pronostiques en routine clinique. SmartCatch souhaite apporter une innovation au positionnement radicalement nouveau : une technologie de détection des cellules tumorales circulantes au chevet du patient. Le produit au cœur de ce projet sera développé pour être portable et adaptable à la routine clinique, permettant la capture fiable de cellules cancéreuses à partir de plus grands volumes de sang. SmartCatch souhaite ainsi démocratiser la biopsie liquide de cellules tumorales circulantes afin d’améliorer la prise en charge des patients atteints de cancer.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 Contribution PIA : 900 K€
 
@@ -3395,7 +3305,6 @@ Il est à noter que les bénéficiaires du programme ont souligné l’apport du
 La période d’engagement du programme a été clôturée le 31 décembre 2016. L’échéance de remboursement du prêt est fixée au 31 décembre 2029. Il convient de noter que les 3 projets ont demandé des reports des tranches de remboursement en raison de la crise sanitaire.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 97 -->
 
 #### 3.2.1.3. Partenariats régionaux d'innovation (PRI) et Fonds d'innovation sociale (FISO)
 
@@ -3434,7 +3343,6 @@ L'action « Industrie du futur » est encadrée par la convention du 29 décembr
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 #### 3.2.2.1. Projets structurants pour la compétitivité (PSPC) et Soutien à l’innovation collaborative (i) Présentation générale
 
@@ -3465,7 +3373,6 @@ Le programme a été évalué en 2018 sur les AAP lancés sur la période 2011-2
 - deux vagues spécifiques en collaboration avec les régions (PSPC-Régions n°2) ont été mises en œuvre. Pour mémoire, ce dispositif vise des projets collaboratifs d'assiette inférieure à 4 M€, ayant vocation à être cofinancés par des collectivités territoriales. Pour la première vague, 76 projets avaient été déposés, 35 projets ont reçu un avis favorable de cofinancement régional. Ces projets ont été décidés en février 2020, représentant 22 M€ d’aides pour le PIA. Pour la deuxième vague, 31 projets ont été sélectionnés en février 2021 parmi les 86 projets, pour un montant total d'aide au titre du PIA de 20 M€.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 99 -->
 
 Au total, depuis 2012, 193 projets ont été décidés dans le cadre de l’action PSPC au bénéfice de 914 entreprises et établissements publics divers. Tous PIA confondus, au 31/12/2020, 25 projets PSPC ont été soldés dont 8 en 2020. 9 projets ont été arrêtés de manière anticipée.
 
@@ -3506,7 +3413,6 @@ La mise en œuvre des projets récemment sélectionnés se poursuivra en 2021 et
 À titre liminaire, le tableau infra récapitule tous les aspects financiers (hors frais de gestion) au 30 juin 2021 des actions de cette partie.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 <!-- tableau id=p100-t131 pages=100 -->
 - **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion
@@ -3551,7 +3457,6 @@ Enfin, un projet de plateforme de développement technologique, dédiée au dép
 L’action « Véhicules du futur » des PIA 1 et 2, opérée par l’ADEME, vise à accélérer l'innovation et le déploiement de technologies et usages de mobilité terrestre et maritime sobres. Il contribue au développement de systèmes de transports et de véhicules plus efficaces dont l’impact sur l’environnement sera réduit. Le programme prend en compte l’évolution de la demande et des comportements susceptibles d’intervenir dans les vingt prochaines années. Il s’agit de soutenir des projets innovants de démonstrateurs de recherche associant acteurs publics et privés et mutualisant les moyens et des projets d’expérimentations, faisant ainsi le lien entre la recherche amont et la pré-industrialisation. L’action est dotée de 934,4 M€ au 30 juin 2021.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 101 -->
 
 Une action du PIA 3 finance également l’innovation dans le domaine des transports à hauteur de 125 M€ : le volet « transports et mobilité durable » de l’action « Accélération du développement des écosystèmes d’innovation performants ». [cf. partie 2.2.1.3]
 
@@ -3584,7 +3489,6 @@ L’action « Espace et Satellites », opérée par le CNES, bénéficie au titr
 Depuis fin 2019, l’enveloppe dédiée s’élève à présent à 609,5 M€ à la suite d’un redéploiement de 48 M€ effectué dans le cadre de la loi de finances rectificative pour 2019. Un avenant n°1 du 31 décembre 2019 à la convention du 18 juin 2014 entre l'État et le Centre national d'études spatiales (CNES) a permis d’introduire un 4ème volet relatif au développement et à la démonstration de technologies spatiales.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 (ii) État d'avancement
 
@@ -3617,7 +3521,6 @@ Parmi les éléments nouveaux, avec l’adoption de l’avenant n°1, la nouvell
 Les prochaines années seront consacrées l’achèvement des projets en cours et la mise en œuvre des nouveaux projets décidés en 2020 présentés ci-dessus.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 103 -->
 
 #### 3.2.3.4. Numérique : « Fonds national pour la société numérique » (FSN) et « Développement des réseaux à très haut début » (THD)
 
@@ -3663,7 +3566,6 @@ S’agissant des réseaux d’initiative publiques (RIP) portés par les collect
 [^18]: 18 Convention du 17 décembre 2014 entre l’Etat et BPI-Groupe relative au programme d’investissements d’avenir (actions: « Développement de l’économie numérique », «Soutien aux usages, services et contenus numériques innovants, volet « Subventions et avances remboursables», «Usages et technologies du numérique»). 19 Convention du 28 décembre 2016 modifiée entre l’Etat et la Caisse des dépôts et consignations relative à la gestion des fonds du programme d’investissements d’avenir (action « Développement de l’économie numérique ») et du plan « France très haut débit ».
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 1 400 000 en 2019. A cette date, l’Arcep estimait en conséquence le taux de couverture en fibre optique des zones d’initiative publique, les moins denses et les plus rurales du pays, à 23%. A titre complémentaire à l’appui aux RIP, l’appel à projets « Cohésion numérique des territoires » (CNT) a été lancé le 12 septembre 2018 pour un montant plafond de près de 100 M€20, dans le but de permettre l’équipement en solution d’accès Internet sans fil (satellite, 4G fixe, BLR, etc.) des foyers qui pourraient ne pas bénéficier fin 2020 de bon haut débit filaire. L’appel à projets « Cohésion numérique des territoires » comptabilise 17 opérateurs labellisés qui proposent 239 offres sur tout le territoire français.
 
@@ -3682,7 +3584,6 @@ L’action vise à favoriser le développement des usages, services et contenus 
 [^20]: 20 Il est à noter qu’en 2018, 0,8M € ont été mobilisés sur le dispositif cohésion numérique du territoire en vue d’opérations de communication lié à ce dispositif.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 105 -->
 
 Un second AMI (« Culture, patrimoine et numérique »), doté d’une enveloppe de 100 M€, a pour objectif d’accompagner des projets ambitieux visant à valoriser la culture et le patrimoine par des innovations permises par le numérique. Cet AMI vise à faire bénéficier les acteurs de la culture des opportunités de nouveaux marchés offertes par les nouvelles technologies de l’information et de se positionner sur les nouveaux usages très sollicités par les jeunes publics (cf exemple dans l’encadré ci-dessous). Cet AMI a trouvé son marché puisqu’au 30 juin 2021, 197 projets étaient en vivier, 36 projets avaient été déposés et 13 engagés pour un montant de 23,2 M€ (Baluze, NoMad Music, FlyView Paris, Arte Education, FXP, Philharmonie des enfants, Ircam amplify, En.Live, Grand Palais immersif, Sensory Odyssey, Gleeph, Musicampus, Lachouette Radio). Enfin, en avril 2020, le nouveau fonds pour financer l’octroi par l’IFCIC de prêts participatifs aux entreprises des secteurs culturels et créatifs et destinés aux projets innovants (Fonds ICC / Tech&Touch), créateurs de valeur future, relevant du ministère de la Culture a été créé. La stratégie du fonds est complémentaire de l’appel à la manifestation d’intérêt « Culture, patrimoine et numérique ». La taille du fonds est de 125 M€. Le montant de chaque investissement direct ou indirect est généralement compris entre 300 K€ et 10 M€. La période d’investissement est de 5 ans, prorogeable une fois pour une durée d’un an sous réserve de l’accord préalable du comité consultatif. Au 30 juin 2021, depuis sa création, le fonds a reçu 101 dossiers et a réalisé 7 investissements directs et 1 investissement fonds de fonds, représentant un montant total investi de 12 M€. Pour mémoire, il avait été mis fin de manière anticipée au fonds Ambition numérique (FAN) doté de 300 M€ à la fin de l’année 2018.
 
@@ -3715,7 +3616,6 @@ Le pacte d’actionnaires a été signé le 19 mars 2020 entre les cinq co‐act
 FranceAgrimer est l’opérateur de l’action « Projets agricoles et agroalimentaires d’avenir » (P3A) dotée de 120 M€ sous forme de subventions. Les objectifs de l’action P3A, définis fin 2014 sont : l’optimisation des coûts et l’amélioration de la compétitivité, le développement de nouveaux produits, la maîtrise de la qualité et de la traçabilité des aliments ainsi que de la santé animale et végétale, l’amélioration de la santé et la sécurité au travail, le progrès génétique et la réduction des intrants. Cette action a été déclinée entre 2015 et 2017 en 4 appels à projets :
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 - l’AAP « Reconquête de la Compétitivité des outils d’Abattage et de Découpe » (RCAD) s’adresse à des projets de grande envergure de R&D et d’investissements, pour améliorer la compétitivité, développer des innovations technologiques dans les processus de production et de nouveaux produits ;
 
@@ -3751,7 +3651,6 @@ Au 30 juin 2021, sur les 107 projets sélectionnés (hors serres), 24 sont toujo
 Les objectifs du P3A pour 2020 et 2021 concernent essentiellement le suivi des projets en cours et l’évaluation de l’action.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 107 -->
 
 Dans le cadre du volet structurel – aides aux entreprises innovantes du PIA 4, l’expertise de FranceAgriMer pourra être sollicitée pour évaluer la qualité des projets déposés dans les domaines agricoles et agroalimentaires.
 
@@ -3802,7 +3701,6 @@ La gouvernance de l’action est placée sous l’autorité du SGPI. Elle s’ap
 - la direction interministérielle de la transformation publique (DITP) assure le secrétariat du comité de pilotage.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 Le programme poursuit trois objectifs complémentaires : le développement des démarches de simplification engagées dans le cadre de la modernisation de l’action public, la rationalisation et mutualisation des infrastructures informatiques au service de la transition numérique de l’État et l’expérimentation de technologies et de services innovants susceptibles d’accélérer la modernisation de l’État.
 
@@ -3846,7 +3744,6 @@ La convention entre l’État et l’ASP est à présent terminée. La conventio
 L’état financier de l’ensemble des fonds propres figure dans le tableau récapitulatif ci-dessous (hors frais de gestion au 30 juin 2021).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 109 -->
 
 <!-- tableau id=p109-t114 pages=109 -->
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
@@ -3896,7 +3793,6 @@ Le fonds successeur du FFMC2 est le « Fonds de fonds « Multicap Croissance n°
 Le FFMC2 est maintenant totalement engagé et a terminé sa période d’investissement lors de la création du fonds successeur, le MC3, le 6 juillet 2018. Il a engagé la totalité de sa capacité en 4 ans sur 18 projets de fonds, font 17 souscrits à 522 M€. Ils ont levé plus de 4 Md€, et ont investi 900 M€ dans 130 start-ups.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 Au 31 décembre 2020, le MC3 a souscrit 275 M€ dans 9 fonds, ces derniers ont investi 742 M€ dans près de 47 sociétés (contre 186 M€ dans 17 sociétés fin 2019). Par ailleurs, le Comité d’Investissement a donné des accords pour 405 M€ dans 13 projets depuis la création du Fonds.
 
@@ -3937,7 +3833,6 @@ Cette action est à présent dans une phase de gestion des retours financiers (r
 Une évaluation ex-post de l’action a permis d’établir différents constats : le PIA a permis d’augmenter les capacités d’intervention en matière de financement de l’ESS. Au niveau régional les partenaires financiers régionaux ont pu octroyer de plus gros financements aux entreprises (ticket moyen PIA ESS 36 k€ qui double l’intervention du partenaire régional), alors qu’au niveau national, le PIA a eu une capacité d’intervention sur des très gros montants supérieurs à 1M€ (ticket moyen 500 k€, avec un maximum à 7 M€).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 111 -->
 
 Les instruments financiers du PIA ESS (contrat d’apport associatif et prêt participatif) ont répondu à des besoins réels des entreprises de l’ESS, notamment sur la constitution de fonds propres et en finançant du besoin en fonds de roulement (BFR) liés aux projets de développement. Cependant, au regard de la typologie des bénéficiaires, le PIA ESS a davantage touché des entreprises déjà sensibilisées à ce type de financement.
 
@@ -3977,7 +3872,6 @@ Le Fonds « France industries I S.L.P. » est aujourd’hui totalement déployé
 L’action « Fonds à l’internationalisation des PME » était dotée initialement de 200 M€ en crédits de fonctionnement ; ces derniers transitent par le compte d’affectation spéciale « Participations financières de l’État ». Pour la mise en œuvre de cette action, il avait été créé le Fonds pour la croissance par l’internationalisation, encadré par la convention du 29 novembre 2017 entre l’État et la Caisse des dépôts et consignations, destiné à accompagner les prises de position stratégiques des PME et ETI françaises à l’étranger, qui souhaitent passer par des acquisitions ciblées permettant soit d’acquérir une technologie spécifique, soit étendre une aire commerciale. Pour cela, une première tranche de 100 M€ avait été souscrite en 2018 et les CP versés à l'opérateur. Néanmoins, le fonds n’ayant pas trouvé son marché, il y sera mis fin de façon anticipée pour la part déjà souscrite ; les 100 M€ non encore souscrits ont été redéployés en 2020.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 #### 3.2.4.9. Grands défis
 
@@ -4013,7 +3907,6 @@ Cette action, dotée d’une enveloppe de 320 M€ sous forme d’avances rembou
 Ce dispositif s'adresse aux PME et ETI (entreprise ou groupe de moins de 5 000 personnes), ayant un projet d’investissement et de création d’emplois. Les entreprises en difficultés sont exclues du dispositif.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 113 -->
 
 Trois types de projets sont visés : les investissements capacitaires et structurants, le lancement de nouvelles activités manufacturières et le retournement durable d’entreprises stratégiques à potentiel.
 
@@ -4054,7 +3947,6 @@ L’opérateur de cette action, dotée de 27 M€, est la CDC. Elle a permis de 
 La partie subventionnelle de l’action est dotée de 703,8 M€ (605 M€ en subventions et 98,8 M€ en avances remboursables) au 30 juin 2021. Après redéploiements effectués à l’été 2021, l’action a bénéficié d’un abondement de 77 M€, soit une enveloppe à date de 780,8 M€ (148,8 M€ en AR et 632 M€ en subventions) Encadrée par la convention du 7 avril 2017 modifiée entre l’État et l'EPIC Bpifrance, cette partie subventionnelle vise à structurer et moderniser des filières économiques (au sens regroupement horizontal et/ou vertical d’entreprises œuvrant dans un même secteur d’activité).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
 (ii) État d’avancement
 
@@ -4065,14 +3957,12 @@ Sa doctrine d’action comporte désormais trois volets :
 - un volet relatif au « développement de capacités industrielles de production » a été introduit par avenant n°2 du 3 août du 2020 à la convention. Ce volet permettra de financer le « Plan Batteries » ayant pour objectif de développer et industrialiser de nouvelles générations de cellules et de modules de batteries dédiées aux véhicules électriques à hauteur de 335 M€ en subventions. Il permet aussi de financer des infrastructures d’essai et de développement ou de la fabrication de produits pour faire face à la crise de la covid-19, et particulièrement la fabrication de médicaments ou de leurs principes actifs impliqués dans la prise en charge des patients covid-19. Au total sur 2020 et 2021, 17 projets ont été financés pour 165 M€ dans le cadre de cette action. Depuis février 2021, les projets sont décidés dans le cadre du volet dirigé du PIA 4 (actions 3 et 4 du programme 424).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 115 -->
 
 ## Annexe
 
 ### Annexe 1 : Schéma simplifié des circuits financiers des PIA 3 et 4
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2022 -->
 
 ### Annexe 2: Évolution des enveloppes des actions par mission et programme budgétaire
 
@@ -4081,7 +3971,6 @@ Sa doctrine d’action comporte désormais trois volets :
 ### Mission « Enseignement scolaire »
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 117 -->
 
 ### Mission « Travail et Emploi »
 
@@ -4096,12 +3985,10 @@ Sa doctrine d’action comporte désormais trois volets :
 ### Mission « Agriculture »
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2022 -->
 
 ### Mission « Ecologie, développement et mobilité durables »
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 119 -->
 
 <!-- tableau id=p119-t160 pages=119 -->
 - **Titre** : Mission « Économie »
@@ -4147,7 +4034,6 @@ Sa doctrine d’action comporte désormais trois volets :
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2022 -->
 
 ### Annexe 3 : Liste des conventions du PIA 3 et 4 entre l’État et les opérateurs
 
@@ -4204,7 +4090,6 @@ PIA 3 • 29 décembre 2017, État/CDC, Accélération du développement des éc
 - 20 décembre 2018, l'État/Bpifrance, Intégration des SATT, incubateurs et accélérateurs, avenant n° 1 du 9 décembre 2019 ; avenant n° 2 du 21 juin 2021
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 121 -->
 
 - 3 avril 2019 (convention portant avenant n°2 à la convention du 13 octobre 2010 modifiée), État/ Bpifrance, « Renforcement des pôles de compétitivité » / volet « Projets de recherche et développement structurants des pôles de compétitivité » (PSPC)
 
@@ -4262,13 +4147,11 @@ o
 o
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2022 -->
 
 ## Glossaire
 
 AAP : Appel à projets ADEME : Agence de l’environnement et de la maîtrise de l’énergie AE : Autorisation d’engagement AMI : Appel à manifestation d’intérêt ANAH : Agence nationale de l'habitat ANDRA : Agence nationale pour la gestion des déchets radioactifs) ANR : Agence nationale de la recherche ANRU : Agence nationale pour la rénovation urbaine ARI : Aide à la ré-industrialisation ASP : Agence de services et de paiement ATF : Accompagnement et transformation des filières C2i : Conseil interministériel de l’innovation CDC : Caisse des dépôts et consignations CGDD : Commissaire général au développement durable CEA : Commissariat à l’énergie atomique CGI : Commissariat général à l’investissement CIE : Culture de l’innovation et de l’entreprenariat CMI : Concours mondial d’innovation CNES : Centre national d'études spatiales CNRS : Centre national de la recherche scientifique COMEX : Comité exécutif des investissements d’avenir CP : Crédit de paiement CSTI : Culture scientifique et technique industrielle CSIA : Comité de surveillance des investissements d’avenir CVT : Consortium de Valorisation thématique DNC : Dotations non consommables DGA : Direction générale de l’armement DGAC : Direction générale de l’aviation civile DGE : Direction générale des entreprises DGRI : Direction générale pour la recherche et l’innovation DITP : Direction interministérielle de la transformation publique EQUIPEX : Équipements d’excellence ESR : Équipements structurants pour la recherche ESS : Économie sociale et solidaire ETI : Entreprise de taille intermédiaire ETP : Équivalent temps plein EUR : Écoles universitaires de recherche FABS : Fonds d’accélération Biotech Santé FAM : France Agrimer FEI : Fonds européen d’investissement FFR : Fonds de fonds de retournement FII : Fonds pour l’innovation et l’industrie FIS : Filières industrielles stratégiques FISO : Fonds d'innovation sociale FNA : Fonds national d’amorçage FNV : Fonds national de valorisation FOAK : First of a kind FRPME : fonds dit de renforcement des PME FRR : Facilité pour la reprise et la résilience FSN : Fonds national pour la société numérique FST : French Tech Souveraineté FTA : French Tech Accélération FTS : French Tech Seed GPI : Grand plan d’investissement GUR : Grandes universités de recherche IA : Intelligence artificielle IDEFI : Initiatives d’excellence en formations innovantes IDEX : Initiatives d’excellence
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 123 -->
 
 IEED : Institut d’excellence en énergies décarbonées (ITE : Instituts pour la transition écologique) IFPAI : Ingénierie de formations professionnelles d'offres d'accompagnement innovantes IHU : Institut hospitalo-universitaire INBS : Infrastructures nationales en biologie et santé INEE : Innovation numérique pour l’excellence éducative INRA : Institut national de la recherche agronomique IRT : Instituts de recherche technologique ISITE : Initiatives Science – Innovation – Territoires – Économie JORF : Journal officiel de la République française LABEX : Laboratoires d’excellence LFI : Loi de finances initiale LFR : Loi de finances rectificative MC2 : Multicap croissance MC3 : Multicap croissance n°2 MEN : Ministère de l’Éducation Nationale MESRI: Ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation MOOC : massive open online course – solutions numériques pour l’orientation des études supérieures MOPGA : Make our planet great again MTES : Ministère de la transition écologique et solidaire NCU : Nouveaux cursus à l’université OAT TEC 10 : Obligations assimilables du Trésor Taux de l’échéance constante à 10 ans ONERA : Office national d'études et de recherches aérospatiales ( OSEO : devenu Bpifrance P3A : Projets agricoles et agroalimentaires d’avenir PCA : Prêts croissance automobile PFMI : Plates-formes mutualisées d’innovation PFPE : Partenariats pour l’emploi et la formation PI : Propriété intellectuelle PIA : Programme d’Investissements d’Avenir PIAVE : Projets industriels d’avenir PIPC : Prêts à l’industrialisation des projets issus des pôles de compétitivité PIOM : Plan innovation Outre-mer PME : Petites et moyennes entreprises PMFI : Plates-formes mutualisées d’innovation PNRR : Plan national de relance et de résilience PNTHD : Plan national très haut débit PPR : Programmes prioritaires de recherche PRI : Partenariats régionaux d'innovation PSIM : Programme de soutien à l’innovation majeure PSPC : Projets structurants pour la compétitivité PTI : Projets territoriaux pour la transition énergétique R&D : Recherche et développement RJH : Réacteur « Jules Horowitz » ROI : retours sur investissement SAS : Société par actions simplifiée SATT : Sociétés d’accélération du transfert de technologies SGPI : Secrétariat général pour l’investissement SPI : Sociétés de projets industriels SUR : Sociétés universitaires de recherche TIGA : Territoires d’innovation de grande ambition TIP : Territoires d’innovation pédagogique TMD : Transport et mobilité durables VDD : Ville de demain VDS : Ville durable et solidaire VTF : Véhicules du futur

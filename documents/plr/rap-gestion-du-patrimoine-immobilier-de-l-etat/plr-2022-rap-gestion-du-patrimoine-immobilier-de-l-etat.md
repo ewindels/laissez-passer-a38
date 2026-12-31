@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -113,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion du patrimoine immobilier de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission Présentation du compte PLR 2022 -->
 
 ## Présentation du compte
 
@@ -162,7 +160,6 @@ Le compte retrace :
 - le produit des redevances domaniales ou des loyers perçus par l’État, provenant des concessions ou autorisations de toute nature de la compétence du représentant du ministre chargé du budget dans le département, des concessions de logement dont l’État est propriétaire ou locataire et des locations d’immeubles de son domaine privé, ainsi que les redevances et les loyers du domaine public et privé dont le ministre des armées est le gestionnaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Gestion du patrimoine immobilier de l'État Présentation du compte Mission 9 -->
 
 2° en dépenses :
 
@@ -177,7 +174,6 @@ Le compte retrace :
 - jusqu’au 31 décembre 2025, des dépenses d’investissement ou d’entretien du propriétaire réalisées par l’État sur les infrastructures opérationnelles de la défense nationale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -216,7 +212,6 @@ Pour permettre un pilotage durable du parc immobilier de l’État, la politique
 Le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État », qui a vocation à financer des opérations concourant à une gestion performante du parc immobilier de l’État, constitue l’un des leviers à disposition des ministères et des préfectures de région pour financer des opérations immobilières dont l’un des objectifs principaux était en 2022 de tendre vers un ratio plafond de surface utile brute (SUB) de 18 à 20  m²/poste de travail (selon les tensions du marché immobilier).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Gestion du patrimoine immobilier de l'État Mission 11 -->
 
 L’effort observé depuis plusieurs années doit cependant être maintenu et approfondi en s’appuyant notamment sur les opérations structurantes : les nouveaux projets immobiliers, ainsi que les prises à bail, doivent s’inscrire en deçà de ce ratio, particulièrement dans les zones considérées comme tendues.
 
@@ -261,7 +256,6 @@ Les informations relatives aux surfaces utiles brutes (SUB) et au nombre de post
 Le périmètre d’étude concerne plus précisément les bâtiments situés en France (France métropolitaine et d’outre-mer) dans lesquels la SUN représente plus de 50 % de la SUB du bâtiment (immeubles majoritairement de bureaux). Le périmètre retenu prend en compte l’occupation des surfaces par les services de l’État (hors opérateurs) en propriété ou en location.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -270,7 +264,6 @@ Le résultat de l’indicateur 1.1 « Rendement d’occupation des surfaces : 
 L’amélioration du ratio m² de SUB / poste de travail est obtenue notamment par la réduction des surfaces occupées et leur réagencement qui est l’un des enjeux stratégiques de la politique immobilière de l’État. Plusieurs leviers d’action ont été définis pour réduire les coûts d’occupation dont l’optimisation des m² (suppression des m² vides/non occupés ou des m² sous-densifiés), la gestion des emprises (regroupement géographique des implantations) et la gestion des sites (multi-occupations). Pour autant, le ratio peut dans certains cas augmenter mécaniquement en cas de réduction des effectifs, et ne s’oriente à la baisse qu’à l’occasion des restructurations de service, c’est-à-dire sur une proportion plutôt modeste de l’ensemble du patrimoine à usage de bureaux. Dans ces conditions, la compensation à la baisse en totalité ou en partie des hausses mécaniques dues à l’attrition des effectifs pour certaines administrations est déjà une cible ambitieuse.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 ## Équilibre du compte et recettes
 
@@ -303,7 +296,6 @@ Les recettes se sont établies à 298 M€. Pour 2022, la prévision de recette
 Le solde du CAS, de 691,1 M€ au 1er janvier 2022, s’est finalement établi à 641,1 M€ au 31 décembre. La variation de trésorerie s’est donc élevée à -50 M€ en 2022.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission Équilibre du compte et recettes PLR 2022 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -344,7 +336,6 @@ Le montant des recettes de cessions effectivement comptabilisées en 2022 sur le
 Les biens cédés situés en Île-de-France représentent près de 10 % des biens cédés en 2022 et 23 % du montant total des produits de cession en 2022.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Gestion du patrimoine immobilier de l'État Mission 15 -->
 
 Le bilan d’application, arrêté au 31 décembre 2022, de la loi du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social fait état de 139 fonciers domaniaux cédés (1 en 2013, 12 en 2014, 21 en 2015, 34 en 2016, 21 en 2017, 18 en 2018, 13 en 2019, 6 en 2020 et 10 en 2021, 3 en 2022). Ces emprises permettront la réalisation de près de 13 000 logements, dont plus de 9 000 sociaux.
 
@@ -371,7 +362,6 @@ Les versements du budget général au CAS ont également permis de recueillir le
 Enfin, 1,6 M€ sont rattachés au CAS au titre des fonds de concours et concernent principalement l’utilisation de l’accord-cadre de la DRFiP de Paris pour des missions d’assistance et de conseil en vue de l’acquisition de biens immobiliers, de la cession d’actifs domaniaux, de la location d’immeubles et du renouvellement de baux pour le compte de l’État en région Île-de-France par différents établissements publics.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l'État Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -404,7 +394,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Gestion du patrimoine immobilier de l'État Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -426,7 +415,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion du patrimoine immobilier de l'État Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -464,7 +452,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 721 : Contribution des cessions immobilières au désendettement de l'État
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -481,7 +468,6 @@ Aucune programmation de crédits n’a été envisagée pour 2022 et aucune cont
 Aucun indicateur de performance n’a été retenu pour ce programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Contribution des cessions immobilières au désendettement de l'État Présentation des crédits et des dépenses fiscales Programme n° 721 21 -->
 
 ## Présentation des crédits
 
@@ -514,7 +500,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -535,7 +520,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Contribution des cessions immobilières au désendettement de l'État Justification au premier euro Programme n° 721 23 -->
 
 ## Justification au premier euro
 
@@ -558,7 +542,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p024-t164 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -592,7 +575,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Contribution des cessions immobilières au désendettement de l'État Justification au premier euro Programme n° 721 25 -->
 
 ##### Estimation des restes à payer au 31/12/2022
 
@@ -603,7 +585,6 @@ Le montant des engagements non couverts par des paiements au 31/12/2022 est éga
 Il n’y a donc pas de CP nécessaires pour 2023 et après 2023.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -623,7 +604,6 @@ Il n’y a donc pas de CP nécessaires pour 2023 et après 2023.
 # PROGRAMME 723 : Opérations immobilières et entretien des bâtiments de l'État
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -652,7 +632,6 @@ Le responsable de programme recherche une sélectivité accrue dans ses choix. I
 La charte de gestion du CAS « Gestion du patrimoine immobilier de l’État » recense les règles de gestion et le rôle de chaque intervenant dans un souci de clarté et de lisibilité. Une équipe dédiée de la direction de l’immobilier de l’État est en contact régulier avec les responsables de BOP dans une logique interministérielle de dialogue de gestion et dans le cadre de la procédure budgétaire classique.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Opérations immobilières et entretien des bâtiments de l'État Bilan stratégique Programme n° 723 29 -->
 
 Les principales opérations immobilières financées en 2022 sur le CAS sont les suivantes :
 
@@ -669,7 +648,6 @@ Les principales opérations immobilières financées en 2022 sur le CAS sont les
 ##### INDICATEUR 1.1 : Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -712,14 +690,12 @@ Toutefois, le responsable de programme est d’ores et déjà en mesure d’abor
 - la cession, la valorisation et le réemploi des bureaux remis depuis plus de trois ans s’avèrent de plus complexes et malaisés. Cette tendance est d’autant plus prégnante pour l’État, dont les biens les plus liquides ont été cédés ces dernières années. En tout état de cause, l’État fait le choix de ne pas céder des biens emblématiques à forte valeur financière dès lors que ses intérêts financiers ne sont pas sauvegardés, dans l’attente d’un retour à un marché des bureaux plus favorable.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Opérations immobilières et entretien des bâtiments de l'État Objectifs et indicateurs de performance Programme n° 723 31 -->
 
 En outre, l’exégèse de cet indicateur comporte un écueil : une évolution favorable de son dénominateur le dégrade. Son interprétation doit donc se faire en prenant systématiquement en compte les valeurs absolues et pas seulement relative du numérateur et du dénominateur de manière à confronter le ratio avec l’évolution générale de la dynamique impulsée par la DIE. Ainsi, alors que les bureaux remis au Domaine (dénominateur de l’indicateur) avaient une valeur de 221,6 M€ au 31 décembre 2020, ils représentent 169,4 M€ au 31 décembre 2021 et désormais 159,1 M€ au 31 décembre 2022.
 
 En dernier lieu, la direction de l’immobilier de l’État, à partir de ces éléments, développe progressivement une politique destinée à traiter les biens de tous types remis au Domaine, qui s’avèrent invendables ou insusceptibles d’être loués aux prix du marché. Il s’agit à la fois d’étudier de quelle manière ils peuvent être remployés pour d’autres politiques publiques tout en évitant de devenir une charge coûteuse pour les finances publiques.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -766,7 +742,6 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Opérations immobilières et entretien des bâtiments de l'État Présentation des crédits et des dépenses fiscales Programme n° 723 33 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -805,7 +780,6 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p034-t222 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -842,7 +816,6 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Opérations immobilières et entretien des bâtiments de l'État Présentation des crédits et des dépenses fiscales Programme n° 723 35 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -881,7 +854,6 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p036-t164 pages=36 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -910,7 +882,6 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 37 -->
 
 ## Justification au premier euro
 
@@ -947,7 +918,6 @@ La hausse du niveau d’engagement en 2022 par rapport à 2021 s’explique d’
 La baisse du niveau de consommation des CP observée en 2020 et en 2021, se poursuit en 2022, tant au niveau des BOP ministériels que des BOP régionaux puisque la consommation des CP en 2022 s’établit à 242,5  M€ pour les BOP ministériels (contre 318,6 M€ en 2021) et 105,6 M€ pour les BOP régionaux (contre 108,3 M€ en 2021). Elle est en partie le résultat de la crise sanitaire qui pèse depuis 2020 sur l’exécution des projets immobiliers. Certaines opérations ont été interrompues pendant la période du premier confinement ce qui a eu pour effet de décaler le calendrier de mise en œuvre des projets et des travaux. Il s’agit également de la conséquence logique du ralentissement des engagements sur les exercices précédents.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2022 -->
 
 La répartition par BOP des crédits mis à disposition par le responsable de programme en 2022, ou reportées de 2021 sur 2022 s’agissant des autorisations d’engagement affectées non engagées avant 2022, ainsi que des dépenses du programme 723 s’établit comme suit :
 
@@ -995,7 +965,6 @@ La répartition par BOP des crédits mis à disposition par le responsable de pr
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 39 -->
 
 Les crédits consommés représentent 77 % des autorisations d’engagement disponibles aux BOP et 91 % des crédits de paiement à disposition sur les BOP et UO.
 
@@ -1014,7 +983,6 @@ Les crédits consommés représentent 77 % des autorisations d’engagement dis
 Les rattachements de fonds de concours pour un montant total de 1,6 M€ concernent principalement l’utilisation de l’accord-cadre de la DRFiP de Paris pour des missions d’assistance et de conseil en vue de l’acquisition de biens immobiliers, de la cession d’actifs domaniaux, de la location d’immeubles et du renouvellement de baux pour le compte de l’État en région Île-de-France par différents établissements publics et opérateurs de l’État..
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p040-t164 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1048,7 +1016,6 @@ Les rattachements de fonds de concours pour un montant total de 1,6 M€ concer
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 41 -->
 
 Les restes à payer au 31 décembre 2021 s’élevaient au total pour le programme 723 «  Opérations immobilières et entretien des bâtiments de l’État » à 300,4 M€.
 
@@ -1067,7 +1034,6 @@ Sur la même période, quatre BOP centraux (ministère des armées, ministère d
 Il est estimé que 160 M€ de CP seront nécessaires en 2023 pour couvrir les engagements non couverts au 31/12/2022. Mathématiquement, l’estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 s’élève à 229,6 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1105,7 +1071,6 @@ Par rapport à la consommation 2021, elle s’établit à un niveau supérieur e
 En revanche, le niveau de consommation en CP est en baisse par rapport à 2021. En 2021, la forte consommation des CP sur cette action s’expliquait par la mobilisation de 25 M€ pour l’achat d’une parcelle par le ministère de l’enseignement supérieur et de la recherche dans le cadre du projet de CHU Grand Paris Nord et par un haut niveau de consommation des CP du ministère des armées. Or, le ministère des armées n’a consommé en 2022 que 61,9 M€ de CP au titre des projets immobiliers contre 92,2 M€ en 2021.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 43 -->
 
 <!-- tableau id=p043-t172 pages=43 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1146,7 +1111,6 @@ Elles concernent principalement :
 - des dépenses de prestations intellectuelles (études, assistance à la maîtrise d’ouvrage, etc.), de frais divers (publication, etc.) relatives à des opérations lorsqu’elles ne peuvent être rattachées à des acquisitions, constructions ou travaux structurants.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2022 -->
 
 Les dépenses d’opérations financières constatées en titre 7 (3,5 M€ en AE et 0,6 M€ en CP) représentent plus marginalement 2 % en AE et 0,4 % en CP des dépenses de l’action 11. Elles ont concerné des dotations en fonds propres au profit d’opérateurs et de manière plus exceptionnelle des avances au titre d’opérations réalisées à l’étranger.
 
@@ -1175,7 +1139,6 @@ Sur l’action 12, le programme a comptabilisé au total en dépenses 15 734 9
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 45 -->
 
 <!-- tableau id=p045-t152 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1209,7 +1172,6 @@ Les dépenses d’investissement représentent seulement 8,1 % des dépenses de
 La consommation sur cette action est ainsi en hausse par rapport à la LFI 2022. De plus, le niveau de consommation tant en AE qu’en CP est quasi-identique à l’année précédente.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p046-t152 pages=46 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1251,7 +1213,6 @@ Les dépenses d’opérations financières constatées en titre 6 plus particuli
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 47 -->
 
 Comme en 2021, les dépenses de gros entretien renouvellement (GER) sur l’action 14 sont nettement supérieures tant en AE qu’en CP à la prévision initiale en LFI puisque les écarts entre l’exécution et la prévision en LFI  sont de +119,6 % en AE et de +45,9 % en CP.
 
@@ -1279,7 +1240,6 @@ Cet objectif est rempli puisqu’au 31/12/2022, la consommation au titre de l’
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p048-t152 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1316,7 +1276,6 @@ Les exemples suivants illustrent la typologie de travaux envisagés :
 - suppression de 2 chaudières gaz et installation d’une pompe à chaleur air eau, modernisation de la distribution (chauffage) et de la production d’eau chaude sanitaire pour le ministère de la Culture dans les Yvelines (78) à 0,86 €/kWh d’énergie fossile économisé par an.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 49 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1388,7 +1347,6 @@ Les exemples suivants illustrent la typologie de travaux envisagés :
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2022 -->
 
 Les BOP ministériels du programme 723 ont procédé en 2022 à des versements au profit de différents établissements publics et opérateurs de l’État.
 

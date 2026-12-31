@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -102,7 +101,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Avances à l’audiovisuel public Mission 7 -->
 
 ### COMPTE DE CONCOURS FINANCIERS
 
@@ -139,7 +137,6 @@ Objet : Le ministre chargé du budget est l'ordonnateur principal de ce compte, 
 Le financement du passage à la télévision tout numérique, qui avait été intégré en 2009 aux dépenses de la mission au travers d’un nouveau programme 846 : « Passage à la télévision tout numérique », sera désormais retracé au sein du programme 313 de la mission « Médias » du budget général.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l’audiovisuel public Mission PLF 2010 -->
 
 Par ailleurs, certains organismes de l’audiovisuel public continueront de bénéficier d’un financement mixte en 2010 :
 
@@ -148,7 +145,6 @@ Par ailleurs, certains organismes de l’audiovisuel public continueront de bén
 - le groupe France Télévisions recevra également, outre la dotation inscrite sur le programme 841 du compte de concours financiers « Avances à l’audiovisuel public », une dotation du budget général inscrite sur le programme 313 : « Contribution au financement de l’audiovisuel » de la mission Médias.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Avances à l’audiovisuel public 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -174,7 +170,6 @@ Par ailleurs, certains organismes de l’audiovisuel public continueront de bén
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l’audiovisuel public Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2010 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -198,7 +193,6 @@ Au total, les ressources allouées par cette mission aux organismes de l’audio
 Par ailleurs, pour 2010, l’audiovisuel extérieur bénéficiera d’une dotation budgétaire de 199,1 M€ inscrite sur le programme 115 : « Action audiovisuelle extérieure » de la mission « Médias » et France Télévisions bénéficiera d’une dotation budgétaire de 457,9 M€ accordée dans le cadre de la réforme de la télévision publique et inscrite sur le programme 313 : « Contribution au financement de l’audiovisuel » de la mission « Médias ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 RÉCAPITULATION DES CRÉDITS Mission Avances à l’audiovisuel public 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -222,7 +216,6 @@ Par ailleurs, pour 2010, l’audiovisuel extérieur bénéficiera d’une dotati
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l’audiovisuel public Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -248,7 +241,6 @@ Par ailleurs, pour 2010, l’audiovisuel extérieur bénéficiera d’une dotati
 # PROGRAMME 841
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 France Télévisions Programme n° 841 15 -->
 
 ### PROGRAMME 841
 
@@ -265,7 +257,6 @@ Par ailleurs, pour 2010, l’audiovisuel extérieur bénéficiera d’une dotati
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -304,7 +295,6 @@ Le plan d’affaires 2009-2012, qui se substituera au volet financier du COM 200
 En 2010, il est prévu que l’État verse à France Télévisions une dotation, issue du présent programme, correspondant, comme pour 2009, à l’engagement pris dans le COM 2007-2010 (dotation abattue toutefois du montant d’une subvention que France Télévisions versait auparavant à TV5 Monde et qui est désormais directement versée par l’État à l’Audiovisuel Extérieur de la France) soit 2092,23 M€ TTC (2049,20 M€ HT) et verse en sus une dotation spécifique, s’élevant à 457,9 M€, pour compléter le financement des missions de service public du fait des pertes de recettes commerciales occasionnées par la disparition partielle de la publicité sur les chaînes de France Télévisions à compter de 2009 ; cette dotation est versée au travers du programme 313 : « Contribution au financement de l’audiovisuel » de la mission « Médias » du budget général.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 841 France Télévisions 17 -->
 
 Trois objectifs ont été retenus pour analyser la performance du programme « France Télévisions » :
 
@@ -337,7 +327,6 @@ Trois objectifs ont été retenus pour analyser la performance du programme « F
 ### INDICATEUR 3.2 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -362,7 +351,6 @@ Trois objectifs ont été retenus pour analyser la performance du programme « F
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 841 France Télévisions 19 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -385,7 +373,6 @@ Trois objectifs ont été retenus pour analyser la performance du programme « F
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -398,7 +385,6 @@ Trois objectifs ont été retenus pour analyser la performance du programme « F
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 841 France Télévisions 21 -->
 
 ### DÉPENSES FISCALES1
 
@@ -435,7 +421,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -449,7 +434,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 841 France Télévisions 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -478,7 +462,6 @@ Le cahier des charges précise en outre que France Télévisions édite, directe
 ACTION n° 01 : France Télévisions
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -511,7 +494,6 @@ La nouvelle organisation visera notamment à renforcer la performance de qualit�
 Le passage à l’entreprise commune consécutif à la loi du 5 mars 2009 précitée marque le début d’une double réforme pour les ressources humaines, qui consiste à accompagner les salariés vers la nouvelle organisation et à négocier un nouveau statut social pour France Télévisions SA. En effet, la société vise à refondre son système de rémunération et sa classification des emplois, en cohérence avec les niveaux de responsabilités et les compétences des collaborateurs et en prenant en compte l’évolution des métiers, ainsi qu’à harmoniser les règles relatives au temps et à l’organisation du travail dans le cadre de la société commune.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 841 France Télévisions 25 -->
 
 Par ailleurs, la mise en cause des conventions collectives de l’audiovisuel public suite au refus de France Télévisions d’adhérer à l’Association des Employeurs du Secteur Public de l’Audiovisuel (AESPA) et la dissolution de cette dernière fait de la refondation d’un socle social d’entreprise un enjeu important de l’année 2010 pour France Télévisions. La société dispose ainsi d’une période de 12 mois assortis de 3 mois de préavis, soit jusqu’au 7 juin 2010, pour conclure un nouvel accord. Dans cette négociation sociale qui s’engage, France Télévisions vise notamment à harmoniser sa gestion des ressources humaines.
 
@@ -520,7 +502,6 @@ Par ailleurs, la mise en cause des conventions collectives de l’audiovisuel pu
 L’entreprise commune doit s’accompagner de la mise en place d’une gouvernance efficace, s’inspirant des meilleures pratiques en vigueur. Un règlement intérieur du conseil d’administration a d’ores et déjà été adopté.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -549,7 +530,6 @@ Les chaînes de télévision peuvent être freinées dans leurs efforts de progr
 L’indicateur permet de vérifier que France Télévisions prend en compte les attentes des téléspectateurs en s’adressant au public le plus large, dans le respect d’une programmation de qualité axée notamment sur la création française et européenne. Dans un contexte d’augmentation continue de la concurrence, l’objectif est de vérifier qu’une proportion significative de la population est amenée à regarder les chaînes du groupe public chaque semaine. Le COM 2007-2010 fixait l’objectif à >75%. Du fait de la tendance observée ces dernières années face à la forte poussée des chaînes de la TNT, France Télévisions prévoit de ne pas remplir cet objectif pour 2010. A l’horizon 2012, qui est celui du passage au tout numérique, un objectif de l’ordre de 70 % apparaît vraisemblable. Le passage au tout numérique devra ensuite permettre d’apprécier les audiences de France Télévisions dans un univers relativement stabilisé.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 27 -->
 
 L’évolution de cet indicateur peut s’analyser au regard de deux indicateurs de contexte apportant une information complémentaire :
 
@@ -580,7 +560,6 @@ Dans l’univers du « média global », l’audience de France Télévisions et
 Les sites Internet du groupe proposent ainsi de l’information, des jeux ou des programmes en vidéo à la demande (VOD). L’objectif assigné au groupe est de se développer sur ce nouveau support en augmentant son attractivité auprès des internautes, mesurée grâce au taux de pénétration de ses sites Internet. L’avenant au COM en cours de rédaction prévoit, outre le lancement des WebTV régionales, de mettre les nouveaux supports au service des contenus, ce qui se concrétisera par une offre large de nouveaux services et de contenus spécifiques à l’image de Culturebox et du portail d’information en ligne, et, à l’extinction totale de la diffusion analogique, par un service gratuit de télévision de rattrapage.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique
 
@@ -647,7 +626,6 @@ Précisions méthodologiques : Pour France 2 et France 3, la part d’audience d
 Sources des données : Médiamétrie.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 29 -->
 
 <!-- tableau id=p029-t153 pages=29 -->
 - **Titre** : Indicateur de contexte 1-2-2 : Structure de l’audience du groupe France Télévisions
@@ -698,7 +676,6 @@ La ressource publique affectée à France Télévisions doit être prioritaireme
 L’indicateur retenu pour mesurer la réalisation de cet objectif est défini par la part des dépenses de programmes dans les dépenses totales. L’objectif du COM 2007-2010 était que ce ratio atteigne ou dépasse 86%. Cet objectif est bien maintenu, à terme. Le fléchissement du ratio prévu pour 2010 n’est pas dû à une réduction de l’effort sur les programmes, mais à la croissance conjointe des coûts techniques liés aux nouveaux médias et à la participation de France Télévisions au GIP « France Télé Numérique ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 2.1 : Part des dépenses de programmes dans les dépenses totales
 
@@ -731,7 +708,6 @@ La suppression de la publicité sur les services nationaux de France Télévisio
 Depuis le PAP 2009, un indicateur de contexte, le montant des ressources propres hors publicité, vient compléter l’indicateur des ressources propres pour mettre l’accent sur l’optimisation des ressources propres hors publicité :
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 31 -->
 
 - Ressources propres hors publicité : Dans le cadre de la suppression de la publicité sur France Télévisions, il est important de disposer de repères s'agissant spécifiquement des autres ressources propres de l'entreprise, qui ont vocation à perdurer ou à se développer.
 
@@ -784,7 +760,6 @@ Précisions méthodologiques : en cohérence avec l’indicateur 3-2, les ressou
 Sources des données : France Télévisions.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -798,7 +773,6 @@ Sources des données : France Télévisions.
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 33 -->
 
 <!-- tableau id=p033-t173 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -821,7 +795,6 @@ Sources des données : France Télévisions.
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -861,7 +834,6 @@ Les ressources de la société (dotation publique et ressources propres) seront 
 - la poursuite d’une politique active d’innovation sur l’ensemble des chaînes, en particulier en direction des publics jeunes. Le groupe renforcera en outre l’attractivité des tranches régionales (information et programmes) ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 35 -->
 
 - la poursuite de l’investissement de France Télévisions en faveur de la création audiovisuelle française et européenne pour accentuer encore davantage la différenciation de son offre par rapport aux chaînes privées. Ainsi, France Télévisions respectera en 2010 le niveau d’investissement prévu au COM 2007-2010, soit 384,9 M€ ;
 
@@ -880,7 +852,6 @@ Les ressources de la société (dotation publique et ressources propres) seront 
 Le budget 2010 tel que prévu par le plan d’affaires se décompose donc comme suit (avec pour mémoire le réalisé 2007, le réalisé 2008, le budget 2009 et, dans l’attente d’une reprévision 2009 qui sera réalisée à l’automne, le plan d’affaires pour 2009) :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p036-t149 pages=36 -->
 | Compte de résultat de France Télévisions En millions € › Dotation publique dont ressource issue de la contribution à l'audiovisuel public dont ressource issue du budget général Publicité et parrainage Recettes diverses Subventions et produits divers Chiffres d'affaires Total des versements de commissions Recettes nettes disponibles | Réalisé 2007 › 1 879,5 1 879,5 788,5 8,3 1,8 2 678,0 306,0 2 372,0 | Réalisé 2008 › 1 945,3 1 945,3 591,3 8,4 1,7 2 546,7 283,3 2 263,3 | Budget 2009 › 2 438,0 1 997,2 440,7 260,0 5,1 1,1 2 704,2 303,7 2 400,5 | Plan d'aff. 2009 (1) › 2447,2 (2) 1 997,2 450,0 260,0 6,2 2 713,4 304,2 2 409,2 | Plan d'aff. 2010 › 2 507,1 2 049,2 457,9 229,4 9,0 2 745,5 304,5 2 441,0 | Budget 2009 / Réalisé 2008 › Écart › 492,7 51,9 -331,3 -3,3 157,5 20,4 137,1 | Budget 2009 / Réalisé 2008 › Évol. › 25,3% 2,7% -56,0% -39,3% 6,2% 7,2% 6,1% | Plan d'affaires 2010 / Budget 2009 › Écart › 69,1 52,0 17,1 -30,6 3,9 41,3 0,8 40,5 | Plan d'affaires 2010 / Budget 2009 › Évol. › 2,8% 2,6% 3,9% -11,8% 76,6% 1,5% 0,3% 1,7% | Plan d'affaires 2010 / Plan d'affaires 2009 › Écart › 59,9 52,0 7,9 -30,6 2,8 32,1 0,3 31,8 | Plan d'affaires 2010 / Plan d'affaires 2009 › Évol. › 2,4% 2,6% 1,8% -11,8% 45,2% 1,2% 0,1% 1,3% |
@@ -903,7 +874,6 @@ Le budget 2010 tel que prévu par le plan d’affaires se décompose donc comme 
 # PROGRAMME 842
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 Programme n° 842 ARTE France 39 -->
 
 ### PROGRAMME 842
 
@@ -920,7 +890,6 @@ Le budget 2010 tel que prévu par le plan d’affaires se décompose donc comme 
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -963,7 +932,6 @@ Dans le cadre de la politique volontariste de développement des nouvelles techn
 L’amélioration et la modernisation de la gestion d’ARTE France impliquent notamment le développement d’une politique de ressources humaines réactive – qui passe par le renforcement de la mobilité interne, la mobilisation des salariés et une limitation du recours aux CDD et à l’intermittence (sachant qu’il est déjà faible aujourd’hui), l’optimisation de la gestion – via la recherche de nouveaux gains de productivité, l’enrichissement des relations avec le pôle allemand, l’amélioration de la communication au sein du comité de gérance, et enfin l’amélioration des systèmes d’information et des fonctions supports.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 842 ARTE France 41 -->
 
 En contrepartie de ces engagements, le COM prévoit une dotation en progression de 3,4% par an en moyenne annuelle sur la période 2007-2011, et plus particulièrement de 2,8% entre 2009 et 2010. Cependant, les évolutions intervenues depuis la signature du COM de la chaîne ont modifié les équilibres financiers prévus par celui-ci :
 
@@ -995,7 +963,6 @@ Dans ce cadre, et afin de permettre à ARTE France de faire face à ces surcoût
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1020,7 +987,6 @@ Dans ce cadre, et afin de permettre à ARTE France de faire face à ces surcoût
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 43 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1043,7 +1009,6 @@ Dans ce cadre, et afin de permettre à ARTE France de faire face à ces surcoût
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p044-t237 pages=44 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1056,7 +1021,6 @@ Dans ce cadre, et afin de permettre à ARTE France de faire face à ces surcoût
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 842 ARTE France 45 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1070,7 +1034,6 @@ Dans ce cadre, et afin de permettre à ARTE France de faire face à ces surcoût
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1079,7 +1042,6 @@ Le programme 842 a pour objet le financement de la société ARTE France, défin
 ACTION n° 01 : ARTE France
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 842 ARTE France 47 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1098,7 +1060,6 @@ Depuis la signature du contrat d’objectifs et de moyens (COM) 2007-2011 le 15 
 - S’agissant du passage de la diffusion analogique à la diffusion numérique, ARTE France contribue au financement du groupement d’intérêt public « France Télé Numérique ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1117,7 +1078,6 @@ Le public affirme dans les enquêtes sa préférence pour une proportion importa
 - Part des programmes de création européenne dans les programmes de création diffusés : Les chaînes de télévision peuvent être freinées dans leurs efforts de programmation d’œuvres françaises et européennes par des contraintes de rentabilité, s’agissant notamment de la fiction française qui pâtit de coûts de rediffusion non compétitifs. Au contraire, le financement public de la télévision publique doit lui permettre d’être particulièrement volontariste sur le pourcentage de diffusion de programmes français et européens.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 49 -->
 
 ### - Audience :
 
@@ -1152,7 +1112,6 @@ Taux de croissance des investissements dans la création française et européen
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques : part des ressources (hors prélèvement sur le fonds de roulement) investies dans la production d’œuvres cinématographiques françaises et européennes. Sources des données : ARTE France et COM 2007-2011. Indicateur de contexte 1-1-2 : Part des investissements dans la création consacrés à l’écriture et au développement :
 
@@ -1197,7 +1156,6 @@ Pourcentage des téléspectateurs de 15 ans et plus ayant regardé la chaîne pe
 Précisions méthodologiques : cet indicateur mesure le poids des 25-49 ans dans l’audience d’ARTE en France rapporté à leur poids dans l’audience globale de la télévision (les 25-49 ans représentent en 2008 37,5% de l’audience des 15 ans et plus pour l’ensemble de la télévision). Une valeur inférieure à 100 % traduit donc une sous représentation des 25-49 ans. Compte tenu des objectifs fixés à ARTE, dans le COM 2007-2011, d’élargir son public vers les jeunes, on devrait observer une augmentation de la valeur de l’indicateur. Sources des données : ARTE France et Médiamétrie.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 51 -->
 
 ### INDICATEUR 1.3 : Part des programmes adaptés au public sourd et malentendant, hors publicité et habillage antenne
 
@@ -1230,7 +1188,6 @@ Précisions méthodologiques
 Les dépenses de programmes sont comparées au total des dépenses hors coûts de diffusion et hors contribution à ARTE GEIE. En effet, le budget du GEIE (financé a parité par ARTE France et ARTE Deutschland) intègre aussi le financement de programmes. La méthodologie du calcul de cet indicateur, présent dans les PAP 2007 et 2008, a été légèrement modifiée lors du PAP 2009 : les coûts de diffusion ne sont plus intégrés dans le total des dépenses. Le chiffre présenté pour la réalisation 2007 a été retraitée pour correspondre à la nouvelle méthodologie retenue. Il est donc différent du chiffre présenté dans le RAP 2007 et dans le PAP 2008. La cible 2011 a également été recalculée pour tenir compte de ce changement de méthodologie. Son calcul est effectué à partir des trajectoires financières prévues dans le COM, et ne tient donc pas compte des surcoûts de diffusion que la chaîne anticipe d’ores et déjà pour 2011. En revanche, cette cible prend en considération la nécessité pour ARTE France d’utiliser une partie de la redevance pour reconstituer son fonds de roulement, conformément au COM 2007-2011. Sources des données : ARTE France.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### OBJECTIF n° 3 : Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
@@ -1253,7 +1210,6 @@ Précisions méthodologiques
 Somme du budget permanent et du budget renfort et remplacement rapportée aux dépenses totales. Cet indicateur permet de ne pas comptabiliser les suppléments de cachet versés aux ayants droit lors des rediffusions de programmes. L’indicateur retenu dans le COM 2007-2011 d’ARTE France correspond à la part des charges de personnel dans les ressources totales, et non dans les dépenses totales. Cependant, les deux indicateurs sont très proches car les dépenses totales sont sensiblement égales aux ressources totales. La cible 2011 est donc celle retenue dans le COM. Sources des données : ARTE France et COM 2007-2011.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1267,7 +1223,6 @@ Somme du budget permanent et du budget renfort et remplacement rapportée aux d�
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p054-t173 pages=54 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1290,7 +1245,6 @@ Somme du budget permanent et du budget renfort et remplacement rapportée aux d�
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1328,7 +1282,6 @@ Avec cette dotation, ARTE France devra en 2010 mettre en œuvre les priorités s
 - continuer à développer l’offre Web d’ARTE, après le succès d’ARTE + 7, et le lancement réussi d’ARTE Live Web, de nouvelles formes de programmes adaptées à Internet seront lancées sur l’exercice 2010 (fictions interactives, web documentaires, …).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Au total, les charges d’ARTE France devraient augmenter de 3,3%, soit 7,6 M€, dont l’essentiel sera affecté aux coûts de programmes d’une part, et aux coûts de diffusion d’autre part.
 
@@ -1376,7 +1329,6 @@ Le budget 2010 présenté ci-dessous est modifié par rapport aux lignes financi
 # PROGRAMME 843
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2010 Programme n° 843 Radio France 59 -->
 
 ### PROGRAMME 843
 
@@ -1393,7 +1345,6 @@ Le budget 2010 présenté ci-dessous est modifié par rapport aux lignes financi
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1434,7 +1385,6 @@ S’agissant de la gestion, Radio France doit notamment :
 - consolider ses ressources propres, dans un souci de valorisation optimale de l’espace public qu’elle utilise (radiophonique ou physique), dans un périmètre publicitaire stabilisé ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 843 Radio France 61 -->
 
 - maîtriser ses charges, afin d’offrir à la collectivité un meilleur rapport service/coût, fondé sur la recherche de redéploiements et les gains de productivité, liés notamment à la numérisation ;
 
@@ -1481,7 +1431,6 @@ Trois objectifs ont été retenus pour analyser la performance du programme « R
 ### INDICATEUR 3.2 Part des ressources propres dans les ressources totales
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1506,7 +1455,6 @@ Trois objectifs ont été retenus pour analyser la performance du programme « R
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 63 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1529,7 +1477,6 @@ Trois objectifs ont été retenus pour analyser la performance du programme « R
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p064-t237 pages=64 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1542,7 +1489,6 @@ Trois objectifs ont été retenus pour analyser la performance du programme « R
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 65 -->
 
 ### DÉPENSES FISCALES3
 
@@ -1567,7 +1513,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1581,7 +1526,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 843 Radio France 67 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1600,7 +1544,6 @@ Enfin, Radio France est un acteur culturel de premier plan, du fait de la progra
 ACTION n° 01 : Radio France
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1615,7 +1558,6 @@ Depuis la signature du COM 2006-2009, l’activité de Radio France a été marq
 - l’Association des Employeurs du Secteur Public de l’Audiovisuel (AESPA) a été dissoute le 9 avril 2009. En effet, la loi du 5 mars 2009 a transformé France Télévisions en entreprise unique absorbant entre autres France 2, France 3 et Réseau France Outre-mer (RFO) qui adhéraient à l’AESPA. Interrogée par l’AESPA, France Télévisions a décidé de ne pas y adhérer alors que France 2, France 3 et RFO représentaient les deux tiers des effectifs couverts par l’association et l’ensemble des personnels de télévision. L’objet de l’AESPA étant devenu sans fondement, sa dissolution a été décidée, dissolution mettant en cause du même coup la Convention Collective de la Communication et de la Production Audiovisuelle (CCCPA) et l’avenant audiovisuel de la Convention Collective Nationale de Travail des Journalistes. Ainsi, Radio France, qui adhérait à l’AESPA, est amenée à renégocier des accords collectifs ; la négociation doit aboutir au plus tard à l’automne 2010.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 69 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1650,7 +1592,6 @@ Cet indicateur de performance permet de s’assurer du respect des objectifs éd
 - pour Le Mouv’, qui a une vocation de découverte et de promotion de nouveaux talents, plus particulièrement francophones, l’indicateur porte sur la part de diffusion des nouveaux talents francophones par rapport à l’ensemble des diffusions chantées.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Les cibles des indicateurs par chaîne sur le contenu musical de leur programmation traduisent le respect par Radio France des prescriptions inscrites dans son cahier des missions et des charges en matière de soutien à la chanson française et de promotion des jeunes talents, dans un contexte de faible renouvellement des titres diffusés sur les stations privées privilégiant les hits internationaux. Les objectifs pour 2010 reprennent ceux du COM 2006-2009, excepté pour FIP, qui voit son objectif sensiblement revu à la hausse étant donné les bonnes performances des dernières années.
 
@@ -1702,7 +1643,6 @@ Précisions méthodologiques : part de l’audience de France Inter et de France
 Précisions méthodologiques : audience cumulée structure respectivement des 13-34 ans (respectivement des 35-49 ans) de Radio France sur audience cumulée structure des 13-34 ans (respectivement 35-49 ans) du total radio x 100. Cet indicateur, appelé indice d’attractivité, permet de rendre compte de l’évolution de la structure de l’audience de Radio France par rapport à la structure de l’audience globale de la radio. Il mesure en effet le poids des 13-34 ans et des 35-49 ans dans l’audience de Radio France rapporté à leur poids dans l’audience globale de la radio. Une valeur inférieure à 100 traduit donc une sous représentation des 13-34 ans et des 35-49 ans. Sources des données : Médiamétrie étude 126 000 radio et rapports d’exécution du COM 2006-2009.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 71 -->
 
 ### INDICATEUR 1.2 : Diversité de la programmation musicale sur les antennes de Radio France
 
@@ -1736,7 +1676,6 @@ Cet indicateur, fondé sur le fait que la totalité de la production est effectu
 Cet indicateur a pour objet de suivre la priorité accordée par Radio France aux dépenses de programmes. Le COM 2006-2009 l’a retenu comme indicateur de suivi, sans fixation de cible. La fixation de cible opérationnelle chiffrée attendra la refonte des outils de comptabilité analytique de Radio France, inscrite dans le COM 2006-2009, et qui sera effective en 2010 seulement. Il peut néanmoins être prévu que ce ratio soit, sur la durée, stable ou en augmentation (sachant qu’il a augmenté en 2008).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 2.1 : Volume d’heures produites et diffusées, rapporté au total des effectifs permanents
 
@@ -1779,7 +1718,6 @@ Un indicateur permet de suivre l’atteinte de cet objectif :
 Les frais de personnel constituent le principal poste de charges pour Radio France, sa production étant intégralement interne. Le COM 2006-2009 permettait, en raison d’un glissement des charges de personnel légèrement supérieur à celui des autres charges, une augmentation de ce ratio par rapport à la réalisation 2006, tout en fixant un plafond à 58%. Dans l’attente de la trajectoire financière définie par le futur COM, une prévision de dépassement du plafond est à ce stade prévue en 2009 et en 2010. Elle repose au demeurant, dans une mesure non négligeable, sur une évolution maîtrisée des achats extérieurs, qui dégrade mécaniquement l’indicateur.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 73 -->
 
 Radio France a également pour objectif d’accroître le niveau de ses ressources propres. S’agissant des ressources publicitaires et de parrainage, la régie poursuivra son objectif d’optimisation des tarifs et des espaces. S’agissant des autres recettes (produits dérivés), leur progression n’est souhaitable que si elle génère des ressources nettes et n’affecte pas la réalisation des objectifs éditoriaux et d’image des antennes. Un indicateur permet de mesurer la performance dans ce domaine :
 
@@ -1824,7 +1762,6 @@ Les ressources propres, constituées des ressources publicitaires et de parraina
 Sources des données : Radio France, COM 2006-2009 et rapports d’exécution du COM 2006-2009, rapports de gestion pour les données 2007 et 2008.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1838,7 +1775,6 @@ Sources des données : Radio France, COM 2006-2009 et rapports d’exécution du
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 75 -->
 
 <!-- tableau id=p075-t173 pages=75 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1861,7 +1797,6 @@ Sources des données : Radio France, COM 2006-2009 et rapports d’exécution du
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1901,7 +1836,6 @@ Sources des données : Radio France, COM 2006-2009 et rapports d’exécution du
 - la renégociation d’un accord d’entreprise qui fait suite à la dissolution de l’Association des Employeurs du Secteur Public de l’Audiovisuel (AESPA), signataire des conventions collectives actuellement en vigueur. Cette négociation doit aboutir au plus tard à l’automne 2010. Elle permettra en particulier de prendre en compte les évolutions profondes intervenues dans la réalité des métiers et de l’organisation du travail, et de redéfinir les métiers et fonctions de la façon la plus ouverte possible compte tenu de la rapidité des changements intervenant dans l’univers des médias et du traitement de l’information ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 77 -->
 
 - la négociation du contrat d’objectifs et de moyens pour les années 2010 à 2014, le précédent arrivant à échéance à fin 2009. Ce nouveau COM formalisera les axes stratégiques d’évolution de la société et leur accompagnement par l’État dans une période de mutation importante pour la radio, avec notamment la poursuite du chantier de réhabilitation de la Maison de Radio France, la montée en puissance de la diffusion numérique dans une phase de maintien ou de décroissance lente de l’analogique et le développement du multimédia.
 
@@ -1926,7 +1860,6 @@ D’ici à la signature de ce contrat avec l’État, Radio France poursuivra se
 - la hausse du résultat opérationnel qui en résulte (+1,3 M€) permet de compenser la baisse du résultat financier liée à la fois aux décaissements attendus dans le cadre de la deuxième année de mise en œuvre des travaux de réhabilitation et à la baisse sensible intervenue sur les taux d’intérêt depuis la fin 2008.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p078-t152 pages=78 -->
 - **Titre** : Le budget 2010 devrait donc se composer comme suit (avec pour mémoire le budget 2009 et le réalisé 2008) :
@@ -1967,7 +1900,6 @@ S’agissant du financement de l’investissement nécessaire à la réhabilitat
 # PROGRAMME 844
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2010 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 81 -->
 
 ### PROGRAMME 844
 
@@ -1983,7 +1915,6 @@ S’agissant du financement de l’investissement nécessaire à la réhabilitat
 <!-- /sommaire -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2014,7 +1945,6 @@ Cette augmentation des ressources publiques, nécessaire au financement de ces a
 Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur de la France, France 24, RFI et TV5 Monde sont décrits, comme en 2009, au sein du programme 115 « Action audiovisuelle extérieure » de la mission « Médias ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 844 Contribution au financement de l’action audiovisuelle extérieure 83 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2041,7 +1971,6 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2064,7 +1993,6 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 844 Contribution au financement de l’action audiovisuelle extérieure 85 -->
 
 <!-- tableau id=p085-t237 pages=85 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2077,7 +2005,6 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2091,7 +2018,6 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2010 Contribution au financement de l’action audiovisuelle extérieure PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 844 87 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2112,7 +2038,6 @@ La société anonyme holding Audiovisuel Extérieur de la France a été créée
 Radio France Internationale est chargée de contribuer à la diffusion de la culture française, par la conception et la programmation d’émissions de radio en français ou en langue étrangère destinées aux auditoires étrangers ainsi qu’aux Français résidant à l’étranger. Cette société assure une mission d’information relative à l’actualité française, francophone, européenne et internationale. La radio diffuse essentiellement de l’information, des magasines d’actualité et des programmes musicaux.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### TV5 Monde
 
@@ -2129,7 +2054,6 @@ Plus particulièrement, TV5 Monde cherche à atteindre la plus grande audience, 
 ACTION n° 01 : Contribution au financement d’action audiovisuelle extérieure
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2010 Contribution au financement de l’action audiovisuelle extérieure PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 844 89 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2164,7 +2088,6 @@ Présente dans le trio de tête des plus grands réseaux mondiaux de télévisio
 En termes d’audience, la dernière synthèse effectuée par TV5 Monde indique une audience cumulée hebdomadaire mondiale de 54 millions de téléspectateurs.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2178,7 +2101,6 @@ En termes d’audience, la dernière synthèse effectuée par TV5 Monde indique 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2010 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 91 -->
 
 <!-- tableau id=p091-t173 pages=91 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2201,7 +2123,6 @@ En termes d’audience, la dernière synthèse effectuée par TV5 Monde indique 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2237,7 +2158,6 @@ En outre, les missions et objectifs pour 2010 décrits ci-dessous s’inscrivent
 Le tableau ci-contre présente, à titre indicatif, le compte de résultat prévisionnel consolidé du groupe AEF pour l’année 2010. Cette présentation prend en compte 100% des sociétés RFI, France 24 et TV5 Monde. La répartition des charges par nature et/ou destination pourra faire l’objet d’ajustements dans le cadre de la procédure d’élaboration du budget 2010.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2010 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 93 -->
 
 <!-- tableau id=p093-t158 pages=93 -->
 | Montants en millions d'euros hors taxes (HT) | 2008 réalisé | 2009 budget | 2010 budget prévisionnel |
@@ -2278,7 +2198,6 @@ Le tableau ci-contre présente, à titre indicatif, le compte de résultat prév
 (*) Hors coûts induits par les éventuels départs de RFI et MCD dans le cadre du plan de modernisation en cours. (**) Le budget d’AEF acté lors du conseil d’administration du 9 juillet 2009 intègre une dotation de ressources publiques complémentaire de 4 M€ par rapport au montant voté en loi de finances initiale 2009, dotation qui devra intervenir en gestion 2009.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Ce budget, en équilibre, repose sur une hypothèse d’augmentation forte des ressources propres (+26 %) ainsi que des ressources publiques (+4,2 %). En ce qui concerne les charges d’exploitation, en hausse de 3,6 % par rapport au budget 2009, les frais de diffusion et de distribution connaissent la progression la plus importante (+21,2 %). Le budget prévisionnel 2010 présenté repose sur les ratios suivants :
 
@@ -2324,7 +2243,6 @@ Le financement accordé à France 24 pour 2010 devrait permettre à la société
 - développer les synergies avec les autres filiales de l’Audiovisuel Extérieur de la France. Ainsi, des économies d’échelle sont prévues par la renégociation de contrats d’achats de fonctionnement au niveau groupe. En matière de contenus, des émissions communes, un pôle arabophone entre France 24 et Monte Carlo Doualiya, une mise en commun des correspondants à l’étranger, ainsi qu’une harmonisation des sites Internet des différentes antennes sont envisagés. Enfin, AEF poursuivra la mise en œuvre d’opérations communes entre les différents médias, à l’instar de ce qui a déjà été fait sur des opérations exceptionnelles du type élections américaines et européennes ou sur les festivals ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2010 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 95 -->
 
 ### - augmenter les ressources propres.
 
@@ -2357,7 +2275,6 @@ TV5 Monde devrait poursuivre en 2010 la mise en œuvre des trois axes de son pla
 # PROGRAMME 845
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2010 Institut national de l’audiovisuel Programme n° 845 97 -->
 
 ### PROGRAMME 845
 
@@ -2374,7 +2291,6 @@ TV5 Monde devrait poursuivre en 2010 la mise en œuvre des trois axes de son pla
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Institut national de l’audiovisuel Programme n° 845 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2393,7 +2309,6 @@ Comme en dispose l’article 49 de la loi n° 86-1067 du 30 septembre 1986 relat
 - Améliorer l’efficacité et la qualité de la gestion : Enfin, le troisième objectif qui consistait à accroître l’efficacité et la qualité de la gestion de l’INA sera naturellement maintenu. Il passe par la poursuite de la modernisation de l’organisation interne grâce à la mise en place et l’amélioration de procédures de suivi et de maîtrise des charges et à la rationalisation, notamment, des structures financières et comptables de l’Institut.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 845 Institut national de l’audiovisuel 99 -->
 
 Par ailleurs, dans le cadre des négociations pour le COM 2010-2014, le principal axe d’évolution proposé par l’établissement public consiste à développer une politique ambitieuse en matière d’enseignement et de recherche. Cette activité, prévue par le cahier des missions et des charges de l’Institut, s’est développée ces dernières années, notamment par l’habilitation donnée à l’INA, depuis 2007, de dispenser des enseignements et diplômes d’enseignement supérieur. De plus, la mise en cause des conventions collectives de l’audiovisuel public suite à la dissolution de l’Association des Employeurs du Secteur Public de l’Audiovisuel (AESPA) fait de la refondation d’un socle social d’entreprise un enjeu important de l’année 2010 pour l’INA. La société dispose depuis le 9 avril 2009, date de dissolution de l’AESPA, d’un délai de 15 mois (12 mois et 3 mois de préavis) pour renégocier ses accords collectifs. Le périmètre de négociation porte sur l’ensemble des champs couverts par la Convention Collective de la Communication et de la Production Audiovisuelle (CCCPA), de ses annexes et protocoles annexés ainsi que sur l’avenant audiovisuel de la Convention Collective Nationale de Travail des Journalistes et plus globalement sur l’ensemble des protocoles d’accord signés par l’AESPA. Afin d’assurer la cohérence d’ensemble des accords sociaux de l’INA, la négociation pourra également s’étendre aux champs couverts par les précédents accords d’entreprise dénoncés par l’INA avant de lancer la nouvelle négociation. Afin de poursuivre son action en matière de préservation et de valorisation des archives audiovisuelles et dans l’attente de la finalisation des négociations en cours sur son prochain COM pour la période 2010-2014, les crédits alloués à l’INA en PLF 2010 sont en augmentation de 1,2 % soit 1M€, par rapport à la loi de finances initiale (LFI) pour 2009. Deux objectifs ont été retenus pour analyser la performance du programme « Institut national de l’audiovisuel » :
 
@@ -2418,7 +2333,6 @@ Par ailleurs, dans le cadre des négociations pour le COM 2010-2014, le principa
 ### INDICATEUR 2.3 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2443,7 +2357,6 @@ Par ailleurs, dans le cadre des négociations pour le COM 2010-2014, le principa
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 845 Institut national de l’audiovisuel 101 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2466,7 +2379,6 @@ Par ailleurs, dans le cadre des négociations pour le COM 2010-2014, le principa
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p102-t237 pages=102 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2479,7 +2391,6 @@ Par ailleurs, dans le cadre des négociations pour le COM 2010-2014, le principa
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 845 Institut national de l’audiovisuel 103 -->
 
 ### DÉPENSES FISCALES5
 
@@ -2504,7 +2415,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2518,7 +2428,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 845 Institut national de l’audiovisuel 105 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2551,7 +2460,6 @@ Le programme 845 pilote l’action de l’État en matière de conservation, de 
 ACTION n° 01 : Institut national de l’audiovisuel
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2570,7 +2478,6 @@ Cependant, l’INA n’a pas atteint le niveau initialement prévu sur deux indi
 - le taux d’occupation du centre de documentation de l’Inathèque à la BNF reste également au même niveau depuis 2006. Les raisons avancées par l’INA sont la modification des habitudes de recherche et la modification des cursus universitaires en licence, maîtrise, doctorat qui réduirait le nombre d’étudiants en master de recherche. Afin de mieux valoriser son fonds, l’INA propose trois chantiers prioritaires : une campagne de communication adaptée, la recherche de nouveaux prescripteurs de recherche et le développement de partenariats avec l’université. Son adhésion en janvier 2009 au pôle de recherche et d’enseignement supérieur (PRES) Paris-Est témoigne de cette démarche partenariale.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 845 Institut national de l’audiovisuel 107 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2619,7 +2526,6 @@ Sources des données : INA, COM 2005-2009 et rapport d’exécution du COM 2005-
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l’audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques
 
@@ -2660,7 +2566,6 @@ L’objectif est de limiter le poids des frais généraux. Pour 2010, le ratio e
 Cet indicateur doit permettre de vérifier que l’intensification et la diversification des activités de l’INA s’accompagnent bien d’une maîtrise de l’équilibre entre ressources propres et ressources publiques.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 845 Institut national de l’audiovisuel 109 -->
 
 ### INDICATEUR 2.1 : Frais de personnels rapportés aux dépenses totales
 
@@ -2711,7 +2616,6 @@ Recettes commerciales rapportées aux recettes totales (produits d’exploitatio
 Sources des données : INA, COM 2005-2009 et rapport d’exécution du COM 2005-2009.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2725,7 +2629,6 @@ Sources des données : INA, COM 2005-2009 et rapport d’exécution du COM 2005-
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 111 -->
 
 <!-- tableau id=p111-t173 pages=111 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2748,7 +2651,6 @@ Sources des données : INA, COM 2005-2009 et rapport d’exécution du COM 2005-
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2780,7 +2682,6 @@ La dotation publique allouée à l’INA s’élève en PLF 2010 à 87,21 millio
 - le développement des activités d’enseignement et de recherche : les activités de recherche de l’INA s’inscrivent aujourd’hui dans un contexte de réseaux et de connaissances à l’échelle mondiale. L’INA continue de mener des projets ou conventions en partenariat avec d’autres centres de recherche, des universités ou entreprises nationales ou internationales, afin de renforcer la visibilité et la reconnaissance des activités de recherche de l’institut. Par ailleurs, dans le cadre du pôle de recherche et d’enseignement supérieur (PRES) Paris Est, l’INA développera son offre de formation initiale. La direction de l’enseignement et de la recherche sera à cette occasion renforcée et réorganisée.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 113 -->
 
 <!-- tableau id=p113-t154 pages=113 -->
 - **Titre** : Le compte de résultat prévisionnel pour 2010 est le suivant :
@@ -2817,6 +2718,5 @@ La dotation publique allouée à l’INA s’élève en PLF 2010 à 87,21 millio
 Le budget 2010 présenté à ce stade par l’INA est équilibré. Les charges d’exploitation, en augmentation de 2,9 % par rapport au budget 2009, progressent , essentiellement du fait du lancement des projets « Dépôt Légal du Web » et « École Supérieure de l’Audiovisuel et du Numérique ».
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Le lancement de ces deux projets majeurs, associé aux projets déjà en cours tels que le Plan de Sauvegarde et de Numérisation (PSN) ou le passage à la Haute Définition, nécessite un maintien de l’effort sur le plan d’investissement à hauteur de 20 M€. Le PSN sera financé par la redevance audiovisuelle, à hauteur 5,8 M€ en 2010 et autofinancé dans une plus faible part, ce qui devrait situer le montant de l’investissement entre 7,9 M€ et 11 M€ selon le périmètre du PSN déterminé dans le cadre des négociations en cours sur COM 2010-2014. Enfin, les effectifs de l’Institut progressent légèrement, entraînant une augmentation des charges de personnel de 2,1 %, afin d’accompagner, par de nouvelles compétences, les nouveaux projets.

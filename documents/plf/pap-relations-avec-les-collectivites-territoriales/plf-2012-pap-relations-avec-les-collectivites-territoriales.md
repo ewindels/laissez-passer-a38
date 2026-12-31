@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -95,7 +94,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Relations avec les collectivités territoriales Mission 7 -->
 
 ### MISSION
 
@@ -106,7 +104,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 11
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -119,7 +116,6 @@ Récapitulation des crédits 11
 La mission « Relations avec les collectivités territoriales » se compose de quatre programmes qui portent respectivement sur les crédits de concours financiers aux communes et groupements de communes (programme 119), aux départements (programme 120), aux régions (programme 121) et sur certains concours spécifiques (programme 122). L’effort financier de l’État en faveur des collectivités territoriales constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. L’État poursuit, à travers cet effort, trois objectifs principaux : celui de compenser les charges transférées dans le cadre de la décentralisation ou les pertes de produit fiscal induites par des réformes des impôts locaux, celui d’accompagner l’investissement, notamment en milieu rural, et celui, enfin, de renforcer la péréquation, dans le cadre d’une intercommunalité plus intégrée et de dotations de péréquation plus efficaces. Ces mécanismes de péréquation, qui constituent une priorité du Gouvernement, sont gérés par les services de l’Etat. Les dispositifs habituels de la péréquation dite « verticale », versés par des prélèvements sur les recettes de l’Etat, connaissent une progression de la dotation de solidarité urbaine (DSU) et de la dotation de solidarité rurale (DSR) d’au moins +4,6%. Ils sont désormais complétés par des dispositifs de prélèvement des ressources des collectivités les plus favorisées afin d’assurer une redistribution en faveur des collectivités disposant des ressources les plus faibles pour faire face à leurs charges. Cette péréquation dite « horizontale » connaît un essor sans précédent et est une priorité du Gouvernement. Ainsi, après la création d’un fonds de péréquation des droits de mutation des départements en 2011 (440 M€ redistribués), le PLF 2012 prévoit la mise en œuvre effective d’un fonds national de péréquation des recettes fiscales intercommunales et communales qui contribuera à l’équité entre les territoires (voir annexe 1). Pour les dotations établies en compensation des compétences transférées comme, par exemple, les différentes composantes de la dotation générale de décentralisation, l’État ne saurait se fixer d’autre objectif que de respecter les engagements que lui imposent les textes constitutionnels et législatifs. Les crédits d’investissement répondent en revanche à une logique de projet et d’effet de levier. L’objectif est alors de soutenir durablement les projets d’équipement des collectivités territoriales. Enfin, l’État assume une mission d’aide aux collectivités confrontées à des circonstances exceptionnelles. Ces aides, liées le plus souvent à la mise en œuvre de la solidarité nationale, sont susceptibles de bénéficier à tous les niveaux de collectivités ; elles sont donc rattachées à un programme transversal (programme 122 « Concours spécifiques et administration »).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Relations avec les collectivités territoriales 9 -->
 
 ### ÉVOLUTION DES CRÉDITS POUR 2012
 
@@ -161,7 +157,6 @@ Le choix des indicateurs principaux de la mission « Relations avec les collecti
 « Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35% », qui permet de vérifier l’effet levier de l’accompagnement financier de l’État sur les projets d’investissement des communes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ### OBJECTIF : Assurer la péréquation des ressources entre collectivités
 
@@ -196,7 +191,6 @@ Le choix des indicateurs principaux de la mission « Relations avec les collecti
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 RÉCAPITULATION DES CRÉDITS Mission Relations avec les collectivités territoriales 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -221,7 +215,6 @@ Le choix des indicateurs principaux de la mission « Relations avec les collecti
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -250,7 +243,6 @@ Le choix des indicateurs principaux de la mission « Relations avec les collecti
 # PROGRAMME 119
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 Concours financiers aux communes et groupements de communes Programme n° 119 15 -->
 
 ### PROGRAMME 119
 
@@ -267,7 +259,6 @@ Le choix des indicateurs principaux de la mission « Relations avec les collecti
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Concours financiers aux communes et groupements de communes Programme n° 119 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -292,7 +283,6 @@ La mesure du délai séparant la décision d’attribution de subvention de la f
 ### INDICATEUR 1.2 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 Concours financiers aux communes et groupements de communes 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -319,7 +309,6 @@ La mesure du délai séparant la décision d’attribution de subvention de la f
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux communes et groupements de communes Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -344,7 +333,6 @@ La mesure du délai séparant la décision d’attribution de subvention de la f
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 Concours financiers aux communes et groupements de communes 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -357,7 +345,6 @@ La mesure du délai séparant la décision d’attribution de subvention de la f
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux communes et groupements de communes Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### DÉPENSES FISCALES1
 
@@ -382,7 +369,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 Concours financiers aux communes et groupements de communes PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 119 21 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -403,7 +389,6 @@ Action n° 01 (84,03 %)
 Action n° 02 (15,97 %)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux communes et groupements de communes Programme n° 119 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -414,7 +399,6 @@ ACTION n° 01 : Soutien aux projets des communes et groupements de communes
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 Concours financiers aux communes et groupements de communes PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 119 23 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -447,14 +431,12 @@ Cette action comprend, d’une part, une partie des dotations destinées à comp
 - le concours particulier de la DGD relatif aux « services communaux d’hygiène et de santé » réparti entre les communes qui assurent le financement des bureaux municipaux d’hygiène ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux communes et groupements de communes Programme n° 119 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 - le concours particulier « pavé de Paris » ;
 
 - le concours particulier relatif aux transferts des monuments historiques. Finalité : compensation des charges résultant d’un transfert, d’une création ou d’une extension de compétences. Il convient de noter que les crédits du concours particulier de la DGD relatif aux « autorités organisatrices des transports urbains » sont depuis 2007 inscrits au programme 122 (Concours spécifiques et administration). Il en va de même des crédits visant à financer les bibliothèques municipales et les bibliothèques départementales de prêt, qui figurent sur le programme 122 de la mission « Relations avec les collectivités territoriales ». Ils étaient inscrits précédemment sur le programme « Transmission des savoirs et démocratisation de la culture » du ministère de la culture et de la communication et étaient transférés en cours d’année sur le budget du ministère en charge des collectivités territoriales. Cette procédure n’a pas été maintenue dans un but de simplification de la présentation des crédits de l’État.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 Concours financiers aux communes et groupements de communes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -488,7 +470,6 @@ Précisions méthodologiques
 Sources des données : Préfectures. Explications sur la construction de l’indicateur : Les relevés réalisés auprès de chaque préfecture permettent de connaître les montants des projets subventionnés et les montants des subventions accordées. Cet indicateur est renseigné annuellement. Ces données sont connues avec un décalage de 2 ans par rapport au projet de loi de finances. Les informations du premier sous-indicateur sont établies à partir d’une comptabilisation du nombre de dossiers se situant dans une fourchette de taux de subvention compris entre 25% et 35%. L’objectif fixé est adressé aux préfectures. Les résultats des réalisations 2009 et 2010 correspondent au pourcentage de projets qui ont été subventionnés au titre de la DGE des communes et de la DDR et dont le taux se situe entre 25 et 35%. L’agrégation de ces données rend ainsi possible la comparaison des résultats du sous-indicateur sur les 3 dernières années malgré sa modification à partir de 2011. Le deuxième sous indicateur correspond au rapport du montant total des investissements réalisés sur leur nombre.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux communes et groupements de communes Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 1.2 : Délai séparant la décision de subvention de la fin de réalisation du projet
 
@@ -507,7 +488,6 @@ Précisions méthodologiques
 Sources des données : Préfectures. Explications sur la construction de l’indicateur : L’indicateur représente le délai moyen écoulé entre l’année d’attribution de la subvention et l’année de clôture correspondant au versement du solde du paiement. Les articles R.2334-28 et R.2334-29 du code général des collectivités territoriales prévoient que le bénéficiaire d’une subvention dispose d’un délai de deux ans pour commencer l’opération à compter de la notification de la subvention pour des opérations pouvant être réalisées à brève échéance (le préfet peut cependant fixer un délai inférieur) et d’un délai de quatre ans à compter de la déclaration de commencement des travaux pour réaliser l’opération. L’objectif de limiter la durée des opérations à trois ans nécessite un effort important des services préfectoraux pour contenir la réalisation des opérations dans ce délai.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -549,7 +529,6 @@ Depuis le 1er janvier 2008, l’ensemble des effectifs et des crédits de titre 
 Dans le cadre d’un avenant au CPER des Pays de la Loire consacré spécifiquement à l’Ile d’Yeu, 900 000 € sont prévus sur la période 2007-2013, initialement portés par la Dotation globale d’équipement (DGE) des communes puis, à compter de 2011, par la Dotation d’équipement des territoires ruraux (DETR). 600 000 € ont été engagés fin 2010 dans le cadre de la réalisation d’un regroupement scolaire sur la commune. 480 000 € en crédits de paiement ont été versés en 2010 et le solde (120 000 €) a été versé en 2011.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p028-t173 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -589,12 +568,10 @@ Dans le cadre d’un avenant au CPER des Pays de la Loire consacré spécifiquem
 - d’autre part des crédits de la DETR ainsi que de la DDU, ces crédits étant concernés par l’échéancier.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 La DETR correspond à des subventions attribuées aux communes et à leurs groupements sur la base des projets qu’ils présentent. Ces dispositifs sont exécutés en AE différentes de CP, les CP étant mandatés au fur et à mesure de l’avancée des projets sur le terrain. L’échéancier de couverture des AE en CP ici exposé repose sur une reconduction de celui effectivement mis en œuvre en gestion 2010 et 2011, en cohérence avec l’objectif de promotion du développement local retracé dans le présent PAP. La DDU, dotation créée en 2009, est également en partie exécutée en AE différentes de CP, selon la nature des projets subventionnés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -628,7 +605,6 @@ L’article 179 de la loi de finances initiale (LFI) pour 2011 a organisé la fu
 - Critères d’éligibilité des bénéficiaires La DETR vise à subventionner les dépenses d’équipement des communes et groupements de communes situés essentiellement en milieu rural. Les critères retenus sont fondés sur la population et la richesse fiscale des communes et EPCI, déjà en vigueur dans l’un ou l’autre des deux dispositifs fusionnés. La première année de mise en œuvre de la DETR en 2011 posant certaines difficultés du fait de soudaines pertes d’éligibilité de communes et d’EPCI suite à l’évolution des critères, une modification a minima du régime initial d’éligibilité a été nécessaire et ce pour une période transitoire.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 L’article 32 de la loi de finances rectificative pour 2011 a ainsi élargi, pour la fin de l’année 2011 et pour l’année 2012, l’éligibilité à la DETR aux communes et EPCI éligibles en 2010 à la DGE des communes ou à la DDR et perdant cette éligibilité en 2011 au titre de la DETR. Il a également introduit une modification pérenne des règles d’éligibilité des EPCI à la dotation en prévoyant que tous les EPCI peuvent présenter des projets au titre de la DETR, à l’exception des plus grands d’entre eux, dont le caractère rural n’est pas avéré.
 
@@ -656,7 +632,6 @@ La prévision pour 2008 a été strictement reconduite depuis 2009, compte tenu 
 Les crédits prévus pour 2012 s’élèvent ainsi à 500 000 euros en AE et en CP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### DOTATION FORFAITAIRE TITRES SÉCURISÉS
 
@@ -698,7 +673,6 @@ Conformément à l’article 75 de la loi de programmation pour le développemen
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 33 -->
 
 L’action n°02 regroupe l’allocation de DGD attribuée aux communes et à leurs groupements afin d’assurer la compensation financière des charges qui leur sont transférées. Cinq cas distincts ouvrent droit à une compensation financière :
 
@@ -737,7 +711,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux communes et à le
 # PROGRAMME 120
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 Concours financiers aux départements Programme n° 120 35 -->
 
 ### PROGRAMME 120
 
@@ -753,7 +726,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux communes et à le
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux départements Programme n° 120 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -766,7 +738,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux communes et à le
 L’État, au moyen de son effort financier en faveur des collectivités territoriales, poursuit trois objectifs principaux : compenser les charges transférées dans le cadre de la décentralisation ou les pertes de produit fiscal induites par des réformes des impôts locaux (1), accompagner l’investissement, notamment, en milieu rural, dans une logique de projet et d’effet de levier (2) et enfin renforcer la péréquation (3). 1 - Les crédits affectés aux collectivités territoriales dans le cadre de transferts de compétences ou de compensation de charges nouvelles obéissent à des règles de calcul et d’évolution strictement définies par les textes. C’est en particulier le cas des dotations versées en compensation de compétences transférées comme la DGD. Pour cette dotation, l’État ne saurait se fixer d’autre objectif que celui de respecter les engagements que lui imposent les textes constitutionnels et législatifs. 2 - La dotation globale d’équipement (DGE) des départements est destinée à soutenir la réalisation de travaux d’aménagement foncier et d’équipement rural. Les marges de manœuvre laissées par la loi au responsable de programme en matière de DGE des départements sont toutefois limitées. En effet, une fois que le taux de concours national, sur la base duquel les dotations sont évaluées, est calculé (19,24 % en 2011), la DGE des départements est versée « à la demande » aux conseils généraux en fonction de critères d’éligibilité strictement définis par la loi. 3 - Le renforcement de la péréquation emprunte pour l’essentiel le canal de la dotation globale de fonctionnement (DGF) financée par un prélèvement sur recettes et non par des crédits budgétaires. Le présent programme ne comprend donc pas d’indicateur afférent à cet objectif stratégique. L’annexe jointe au présent projet annuel de performances permet néanmoins d’illustrer l’efficacité de l’effort de péréquation poursuivi par l’État dans le cadre de la gestion de la DGF.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 120 Concours financiers aux départements 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -793,7 +764,6 @@ L’État, au moyen de son effort financier en faveur des collectivités territo
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux départements Programme n° 120 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -818,7 +788,6 @@ L’État, au moyen de son effort financier en faveur des collectivités territo
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 120 Concours financiers aux départements 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -831,7 +800,6 @@ L’État, au moyen de son effort financier en faveur des collectivités territo
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux départements Programme n° 120 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -852,7 +820,6 @@ Action n° 01 (45,70 %)
 Action n° 02 (54,30 %)
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 120 Concours financiers aux départements 41 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -875,7 +842,6 @@ ACTION n° 01 : Aides à l’équipement des départements
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours financiers aux départements Programme n° 120 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -894,7 +860,6 @@ Activités concernées : investissements réalisés ou subventionnés par les d�
 Cette action reprend une partie des dotations destinées à compenser les charges globales de fonctionnement des départements résultant d’un transfert, d’une création ou d’une extension de compétences. Conformément au principe de libre administration, c’est une dotation libre d’emploi. Si la quasi-totalité des crédits affectés aux départements pour la compensation financière des transferts de compétences ont été versés dans la DGF des départements en 2004, 5 % de la DGD dite « générale » restent versés en crédits budgétaires en vue de procéder aux ajustements de gestion nécessaires. Activités concernées : opérations de la section « fonctionnement » du budget des départements. Finalité : compenser les charges globales de fonctionnement des départements résultant d’un transfert, d’une création ou d’une extension de compétences.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -915,7 +880,6 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 Depuis le 1er janvier 2008, l’ensemble des effectifs et des crédits du titre 2 nécessaires pour la gestion de la mission « Relations avec les collectivités territoriales » sont regroupés sur l’action n°04 du programme « Conduite et pilotage des politiques de l’intérieur » (programme 216) de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p044-t173 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -951,7 +915,6 @@ Depuis le 1er janvier 2008, l’ensemble des effectifs et des crédits du titre 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoins de crédits de paiement au-delà de l’exercice ; de même, les crédits de la DGE des départements sont répartis en AE = CP et consommés sur l’année. La différence de 2 005 799 € entre les AE et les CP disponibles en 2011 provient d’un report des crédits de DGE des départements votés en LFI 2010 qui n’étaient pas en AE = CP (224 455 968 € en AE et 222 242 831 € en CP). A partir de 2011, ce décalage entre AE et CP a été supprimé.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1000,7 +963,6 @@ Dans le cadre du PLF 2012, le montant de la DGE s’établit ainsi à 224 455 96
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 L’action n°02 regroupe l’allocation de DGD attribuée aux départements afin d’assurer la compensation financière des charges qui leur sont transférées. La DGD a été créée en 1983 en vue d’assurer de façon globale le financement de l'ensemble des compétences transférées. Elle est le solde entre, d’une part, les charges transférées et, d’autre part, les impôts d’État et les ressources du fonds de compensation de la fiscalité transférée. Il s’agit d’une dotation globale, libre d’emploi. Cette règle connaît quelques exceptions qui se traduisent par l’existence de concours particuliers au sein de la DGD. Cinq cas distincts ouvrent droit à une compensation financière :
 
@@ -1019,7 +981,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux départements afi
 # PROGRAMME 121
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 Concours financiers aux régions Programme n° 121 49 -->
 
 ### PROGRAMME 121
 
@@ -1035,7 +996,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux départements afi
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours financiers aux régions Programme n° 121 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1048,7 +1008,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux départements afi
 Parallèlement à l’effort effectué en vue de garantir leur autonomie financière et d’assurer le financement des nouveaux transferts de compétences, autant que possible par l’affectation de ressources fiscales, l’effort financier de l’État en faveur des régions constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. Une grande partie des crédits affectés aux régions obéit à des règles de calcul et de répartition qui constituent pour elles autant de garanties. C’est en particulier le cas des différentes dotations établies pour la compensation des compétences transférées, à savoir la dotation générale de décentralisation. Pour ces dotations, l’État ne saurait se fixer d’autre objectif que de respecter les engagements que lui imposent les textes constitutionnels et législatifs.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 121 Concours financiers aux régions 51 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1073,7 +1032,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours financiers aux régions Programme n° 121 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1096,7 +1054,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 121 Concours financiers aux régions 53 -->
 
 <!-- tableau id=p053-t237 pages=53 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1109,7 +1066,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Concours financiers aux régions Programme n° 121 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1123,7 +1079,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 121 Concours financiers aux régions 55 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1132,7 +1087,6 @@ Le ministère de l’intérieur, de l’outre-mer, des collectivités territoria
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Concours financiers aux régions Programme n° 121 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1141,7 +1095,6 @@ ACTION n° 02 : Dotation générale de décentralisation
 Cette action regroupe une partie des dotations destinées à compenser les charges globales de fonctionnement des régions résultant d’un transfert, d’une création ou d’une extension de compétences. Conformément au principe de libre administration, elle constitue une dotation libre d’emploi. Si la quasi-totalité des crédits affectés aux régions pour la compensation financière des transferts de compétences ont été versés dans la DGF des régions en 2004, 5 % de la DGD « générale » restent versés en crédits budgétaires en vue de procéder aux ajustements de gestion nécessaires. Pour les régions d’Outre-mer, la DGD constitue le vecteur financier exclusif de la compensation des transferts de compétences opérés par la loi du 13 août 2004 et ce en raison de l’absence de régionalisation de l’assiette de TIPP sur leur territoire. L’ensemble de ces crédits concourt plus généralement à l’objectif de prévisibilité et de stabilité des budgets locaux. Activités concernées : opérations de la section « fonctionnement » des budgets régionaux. Finalité : compenser les charges globales de fonctionnement des régions résultant d’un transfert, d’une création ou d’une extension de compétences.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 57 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1161,7 +1114,6 @@ Cette action regroupe une partie des dotations destinées à compenser les charg
 Depuis 2008, l’ensemble des effectifs et des crédits du titre 2 nécessaires pour la gestion de la mission « Relations avec les collectivités territoriales » sont regroupés sur l’action n°4 du programme « Conduite et pilotage des politiques de l’intérieur » (programme 216) de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p058-t173 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1197,7 +1149,6 @@ Depuis 2008, l’ensemble des effectifs et des crédits du titre 2 nécessaires 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoin de crédits de paiement au-delà de l’exercice.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1233,7 +1184,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux régions et visan
 - les pertes de produit fiscal résultant, le cas échéant, de la modification, postérieurement à la date de transfert des impôts aux collectivités territoriales concernées et du fait de l’État, de l’assiette ou des taux de ces impôts. Dans le cadre de la réforme des concours financiers initiée en 2004, la DGD des régions a fait l’objet d’un transfert financier conséquent vers la DGF : 95 % des crédits de la DGD 2003 ont été intégrés dans la DGF 2004 (la DGF des régions étant créée à cette occasion), les 5% restant permettent, d’une part, de compenser de nouveaux transferts (lycées à sections binationales ou internationales, les monuments historiques, etc.) et d’autre part, de procéder à des ajustements comme, par exemple, pour les services régionaux de voyageurs (SRV).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 La DGD inclut notamment :
 
@@ -1250,7 +1200,6 @@ La DGD inclut notamment :
 # PROGRAMME 122
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 Concours spécifiques et administration Programme n° 122 63 -->
 
 ### PROGRAMME 122
 
@@ -1270,7 +1219,6 @@ La DGD inclut notamment :
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Concours spécifiques et administration Programme n° 122 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1291,7 +1239,6 @@ Au-delà des dotations versées de manière récurrente, l’État assume une mi
 ### INDICATEUR 2.1 Réponses aux pouvoirs publics (Parlement, Cour des comptes, préfectures…)
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 122 Concours spécifiques et administration 65 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1322,7 +1269,6 @@ Au-delà des dotations versées de manière récurrente, l’État assume une mi
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1351,7 +1297,6 @@ Au-delà des dotations versées de manière récurrente, l’État assume une mi
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 122 Concours spécifiques et administration 67 -->
 
 <!-- tableau id=p067-t237 pages=67 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1370,7 +1315,6 @@ Au-delà des dotations versées de manière récurrente, l’État assume une mi
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1397,7 +1341,6 @@ Action n° 03 (62,22 %)
 Action n° 04 (31,06 %)
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 122 Concours spécifiques et administration 69 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1412,7 +1355,6 @@ ACTION n° 03 : Dotation générale de décentralisation
 ACTION n° 04 : Dotations Outre-Mer
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1445,7 +1387,6 @@ Compétente pour l’ensemble des questions de nature économique et financière
 Organisée autour de quatre bureaux, elle élabore les règles juridiques relatives au fonctionnement et aux compétences des institutions locales. A ce titre, elle assure notamment le secrétariat du Conseil national des opérations funéraires (CNOF). Particulièrement investie dans la mise en œuvre de l’intercommunalité, la sous-direction CIL anime le réseau des préfectures sur le contrôle de légalité, notamment dans le cadre du pôle interrégional de Lyon travaillant sous son autorité. Le projet de dématérialisation du contrôle de légalité se développe sous son contrôle. La sous-direction est par ailleurs investie dans le champ interministériel dès lors que les collectivités territoriales se trouvent concernées. Il en va de même pour le champ communautaire. Enfin, elle intervient dans les domaines de la coopération transfrontalière et de la coopération décentralisée.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 122 Concours spécifiques et administration 71 -->
 
 Elle comprend :
 
@@ -1486,7 +1427,6 @@ Organisé autour du cabinet du directeur général, ce pôle regroupe les foncti
 - la garantie d’une gestion des dotations adaptée aux contraintes des collectivités territoriales. Activités concernées : activité normative, activité d’information, activité de gestion et de répartition des dotations. Objectif recherché : il s’agit de maximiser l’exactitude du montant des dotations notifiées aux collectivités territoriales, d’améliorer l’information à destination des collectivités territoriales et des citoyens ainsi que la qualité du travail normatif.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### ACTION n° 03 Dotation générale de décentralisation
 
@@ -1517,7 +1457,6 @@ Cette action comporte des dotations au profit des collectivités territoriales d
 - la dotation de construction d’équipements des établissements scolaires à Mayotte.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 122 Concours spécifiques et administration 73 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1542,7 +1481,6 @@ Source des données : Direction générale des collectivités territoriales (DGC
 La qualité du droit passe également par son accessibilité et sa visibilité. Cette préoccupation anime la DGCL. Elle s'attache à rendre accessibles à la fois les instruments juridiques et financiers utiles aux gestionnaires des collectivités territoriales mais aussi les données en sa possession sur la décentralisation, l'intercommunalité et la démocratie locale. Cette information se manifeste par de nombreux échanges écrits ou téléphoniques entre la DGCL et un certain nombre de représentants institutionnels (Parlement, Cour des Comptes, autres ministères, préfectures, sous-préfectures…) et par l’anticipation de ces besoins d'information. A cet égard, la politique de publication de la DGCL est désormais relayée par une utilisation croissante de ses sites Internet et intranet.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Concours spécifiques et administration Programme n° 122 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 L’ambition de la DGCL est d'améliorer le nombre et les taux de réponse aux saisines de ces interlocuteurs. La DGCL poursuit également l'objectif d'accroître le volume des mises en ligne dont l'intérêt sera révélé par le nombre de visites de ses sites Internet et Intranet. Ce second objectif n’est plus retracé, à compter de 2011, dans le projet annuel de performances mais demeure un objectif de gestion interne à la DGCL.
 
@@ -1562,7 +1500,6 @@ Précisions méthodologiques
 Sources des données : mode de collecte des données de base à partir du système automatisé ELISE. Ce système recense les questions posées et le nombre de réponses traitées dans l’année par la DGCL administration centrale et le Pôle interrégional d’appui au contrôle de légalité de Lyon (PIACL). Il ne comprend pas les réponses aux questions écrites des parlementaires. L’indicateur retrace, parmi l’ensemble des réponses produites aux pouvoirs publics par la DGCL au cours de l’année, celles qui sont intervenues dans un délai, soit de un mois, soit de trois mois.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 75 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1606,7 +1543,6 @@ Depuis le 1er janvier 2008, l’ensemble des effectifs et des crédits de titre 
 L’article 141 de la loi du 30 décembre 2005 portant loi de finances pour 2006 a réformé les concours particuliers de la dotation générale de décentralisation (DGD) relatifs aux bibliothèques municipales et aux bibliothèques départementales de prêt. Cet article prévoit ainsi la création d’un concours particulier unique doté depuis 2008 de 80,42 millions d’euros et destiné au financement des investissements en faveur des bibliothèques municipales et départementales de prêt. Le montant de ce concours particulier est reconduit depuis 2009 en raison de l’absence d’indexation de la DGD prévue par les lois de finances successives intervenues depuis lors. L’architecture de ce concours particulier prévue par le décret n° 2006-1247 du 11 octobre 2006, dont certaines dispositions réglementaires ont été récemment améliorées par le décret n°2010-767 du 7 juillet 2010, reste constituée de deux fractions :
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 -une première fraction dédiée aux projets de petite et moyenne importance (la gestion de cette première part sera déconcentrée au niveau régional) ;
 
@@ -1615,7 +1551,6 @@ L’article 141 de la loi du 30 décembre 2005 portant loi de finances pour 2006
 C’est dans le cadre de cette seconde fraction que s’inscrit le financement de certains projets de construction de bibliothèques figurant dans les contrats de plan État-Région 2007-2013 (CPER). Ont notamment été retenus à ce titre les projets présentés par la ville de Bordeaux et la communauté d’agglomération de Pau. Ces projets ont bénéficié d’une participation financière de l’État s’élevant au total à 3,6M€ en 2008, à 2M€ en 2009 et à 2,5 M€ en 2010 (uniquement la communauté d’agglomération de Pau). Ainsi, en 2011, le financement de ces projets devrait se poursuivre et de nouvelles opérations devraient démarrer. L’enveloppe affectée au financement des projets éligibles à la seconde fraction au titre de l'exercice 2012 est estimée à ce stade à 12,063 millions d’euros. Ce montant sera précisé au cours de l’année 2012 par arrêté conjoint du ministre en charge de l’intérieur et du ministre de la culture. Par ailleurs, dans le cadre de la révision à mi-parcours des CPER prévue en 2010, il a été proposé que le montant des engagements financiers relevant de la mission Relations avec les collectivités territoriales (59,6 M€ à ce stade sur 2007-2013) soit ajusté, le cas échéant, au regard du nombre et du montant réel des opérations conduites par les collectivités et éligibles à ce concours actuellement.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 77 -->
 
 <!-- tableau id=p077-t173 pages=77 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1655,7 +1590,6 @@ C’est dans le cadre de cette seconde fraction que s’inscrit le financement d
 - d’autre part, des subventions exceptionnelles et des crédits de la DGCL, qui appellent fonctionnellement une couverture pluriannuelle des engagements en CP.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Cette couverture pluriannuelle porte, pour une part significative, sur les subventions pour travaux divers d’intérêt local et les indemnisations suite à la survenance de calamités publiques. Les CP ouverts au titre d’une année sont déterminés par un échéancier pluriannuel, en fonction des besoins estimés, qui pourra évoluer selon le rythme d’avancée des projets conduits par les collectivités territoriales. Les résultats du présent échéancier sont ainsi structurellement modifiés a posteriori du PLF, en fonction :
 
@@ -1666,7 +1600,6 @@ Cette couverture pluriannuelle porte, pour une part significative, sur les subve
 Les cases (1), (2) et (3) comprennent donc les crédits ouverts à ce titre au cours des années antérieures alors que les cases (4) à (7) relatives à l’exercice 2012 indiquent des montants de crédits hors réserve parlementaire et procédure de solidarité nationale. Enfin, les montants portés dans les cases relatives aux exercices ultérieurs à 2012 correspondent aux crédits hors réserve parlementaire.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 79 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1702,7 +1635,6 @@ Des subventions exceptionnelles de fonctionnement peuvent être accordées par l
 En 2010, 700 005 € en autorisations d’engagement et en crédits de paiement ont été versés au titre de cette subvention. L’année 2010 a été marquée par la prise en compte sur ce programme de 0,5 M€ en AE-CP, attribué aux communes connaissant des difficultés financières à la suite de la tempête Klaus de 2009. Le montant des crédits nécessaires pour 2012 est estimé à 2 700 000 € en autorisations d’engagement et en crédits de paiement. Ce montant intègre la participation de l’État à la lutte contre la pollution provoquée par les algues vertes (700 000 €). Cette participation vise à faciliter la collecte des algues échouées. Versée sous forme d’aides exceptionnelles, elle est destinée aux communes littorales de Bretagne.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### Subventions pour travaux divers d’intérêt local (19 M€ en AE et 12 M€ en CP)
 
@@ -1744,7 +1676,6 @@ Les crédits de titre 3 de l’action « Administration des relations avec les c
 - le programme de publications de la direction générale des collectivités locales : 115 500 €. 1. Le budget prévisionnel de fonctionnement interne de la direction générale des collectivités locales hors pôle interrégional d’appui au contrôle de légalité de Lyon s’élève, pour 2012, à 330 000 €. Ces crédits couvrent les dépenses de fournitures de bureau, de maintenances diverses, de reprographie, d’affranchissement, de télécommunications, de missions et de documentation. Les dépenses de loyer, d’entretien, de nettoyage, d’énergie sont, quant à elles, mutualisées sur le programme « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 81 -->
 
 Par ailleurs, les crédits de fonctionnement alloués au pôle de Lyon se montent à 220 000 €. Ces crédits couvrent les dépenses de fournitures de bureau, de maintenances diverses, de reprographie, d’affranchissement, de télécommunications, de missions et de documentation ainsi que celles de loyer (65% du montant global), d’entretien, de nettoyage, d’énergie. 2. Le département des études et des statistiques locales de la DGCL produit chaque année un certain nombre d’études. En particulier, seront effectuées pour le compte de la DGCL en 2012 :
 
@@ -1785,7 +1716,6 @@ Le cadre juridique de ce programme a été finalisé (article 139 de la loi rela
 - la version 1.9 qui portera sur l'ergonomie de l'application refondue de manière systématique à partir de la base de données et donc des modalités statistiques, sur la possibilité d'implémenter des paramétrages locaux ainsi que sur une recherche par mots clefs (mise sous format OCER) ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - la V2, portera, à l'instar d'ACTES dit Budgétaire, sur la conversion au format PDF de certains actes d'urbanisme et de commande publique.
 
@@ -1813,7 +1743,6 @@ Le projet « Colbert départemental » vise à assurer une plus grande fiabilit�
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 83 -->
 
 L’action « Dotation générale de décentralisation » du programme « Concours spécifiques et administration », créée en loi de finances pour 2007, regroupe les crédits de la dotation générale de décentralisation (DGD) attribués, dans le cadre de concours particuliers, indistinctement aux communes, départements, régions ou groupements de collectivités territoriales. DGD - Le concours particulier en faveur des autorités compétentes pour l’organisation des transports urbains (87,8 M€ en AE = CP)
 
@@ -1824,7 +1753,6 @@ Inscrits jusqu’en 2006 sur le programme 120 (« concours financiers aux dépar
 Depuis 2008, sont inscrits sur l’action n°03 du programme 122 les crédits visant à financer le transfert des 150 aérodromes civils appartenant à l’État vers toute collectivité territoriale ou groupement de collectivités territoriales, en application de l’article 28 de la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales. Ces crédits sont inscrits sur ce programme puisqu’ils peuvent être versés indifféremment à des collectivités et groupements de collectivités territoriales bénéficiaires du transfert d’un aérodrome. Ces crédits, qui ont été versés à titre provisionnel en 2007 aux collectivités ou groupements de collectivités territoriales bénéficiaires du transfert d’un aérodrome directement par le ministère en charge de l’aviation civile, sont inscrits à compter de 2008 sur la mission RCT pour un montant s’élevant alors à 2,4M€ en AE et CP. Ce montant correspond au montant de la compensation financière due par l’État au titre de ces dépenses d’investissement et de fonctionnement, fixé de façon définitive par arrêté en date du 2 mai 2007, à 578 009 € pour les aérodromes transférés en 2006 (valeur 2005) et à 1 735 931 € pour les aérodromes transférés en 2007 (valeur 2006), le montant de la compensation étant indexé ensuite chaque année comme la DGF. Entre 2009 et 2011, le montant des crédits de ce concours a été majoré chaque année du montant de la compensation des charges, en particulier celles de personnels, résultant du transfert des services au 1er janvier 2008 (en 2009, à hauteur de 0,152 M€, en 2010, à hauteur de 1,04 M€ et en 2011, à hauteur de 0,321 M€). Le processus de transfert de ces services étant achevé, le montant des crédits de ce concours ne devrait plus être majoré. DGD – Le concours particulier de la DGD pour les bibliothèques municipales et départementales de prêt (80,4 M€ en AE = CP)
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Depuis 1997, les crédits de ce concours particulier étaient inscrits au budget du ministère de la culture et de la communication. La gestion de ces crédits était en revanche assurée par le ministère de l’intérieur, de l’Outre-mer et des collectivités territoriales, ces crédits étant transférés en cours d’année. Or, dans le cadre de la LOLF, la procédure du décret de transfert doit rester exceptionnelle et ne peut être renouvelée chaque année. Les crédits de ce concours particulier, pour un montant total de 78 780 694 € en 2007, ont donc été inscrits directement sur le programme 122 de la mission « Relations avec les collectivités territoriales » à compter de 2007. Ces crédits regroupent les crédits du concours particulier de la DGD pour les bibliothèques municipales et départementales de prêt, réformé en 2006, en application de l’article 141 de la loi n°2005-1719 du 30 décembre 2005 portant loi de finances pour 2006. Cet article prévoit la création d’un concours particulier unique regroupant dans une seule enveloppe toutes les aides à l’investissement destinées aux bibliothèques municipales et départementales de prêt. Le PLF 2012 reconduit la non-indexation de la DGD pour 2012. Concours pour le financement du transfert du domaine public fluvial (0,03 M€ en AE=CP)
 
@@ -1850,7 +1778,6 @@ En outre, le PLF 2012 prévoit de créer sur l'action n°03 un nouveau concours 
 L’action « Dotations Outre-mer » du programme « Concours spécifiques et administration », créée par la loi de finances pour 2009, regroupe les crédits de la dotation globale de fonctionnement versée par l’État aux provinces de
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 85 -->
 
 Nouvelle-Calédonie ainsi que les crédits destinés à compenser les charges de Mayotte, de la Nouvelle-Calédonie et de la Polynésie française qui résultent d’un transfert de compétences. Dotation globale de fonctionnement des provinces de Nouvelle-Calédonie (82 675 054 € AE = CP)
 
@@ -1867,7 +1794,6 @@ Cette DGC, inscrite sur le programme 122, a été dotée au 1er janvier 2010 à 
 En application de l’article L.2564-67 du code général des collectivités territoriales, une dotation spéciale de construction et d’équipement des établissements scolaires de Mayotte est mise en place pour la période 2003-2013. Cette dotation, ouverte en 2003 à hauteur de 3 500 00 €, a bénéficié au PLF 2011 d’une majoration à hauteur de 5 M€ en raison de l’insuffisance des recettes fiscales dont disposent les communes mahoraise et de la croissance très forte de la population scolaire élémentaire et préélémentaire de Mayotte. Depuis 2011, cette dotation évolue comme le taux de progression du nombre d’élèves constaté entre l’antépénultième et la pénultième année précédant l'année de son versement. Le taux retenu en 2012 pour la construction du PLF s’établit à +4,78 %.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Concours spécifiques et administration Programme n° 122 ANALYSE DES COÛTS PLF 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1941,7 +1867,6 @@ Dotation Outre-Mer
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2012 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 87 -->
 
 ### OBSERVATIONS
 
@@ -1968,21 +1893,18 @@ a) cinq déversements « externes » provenant du programme 216 « Conduite et p
 Le programme n’est à l’origine d’aucun déversement de crédits vers d’autres programmes. Le montant total des crédits du programme « Concours spécifiques et administration », après déversements, s’établit à 345 M€.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2012 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 89 -->
 
 ### ANNEXE 1
 
 ### OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE
 
 Parallèlement à l’effort effectué par l’État en vue de garantir l’autonomie financière des collectivités locales et le financement des nouveaux transferts de compétences à ces mêmes collectivités (par l’affectation notamment de ressources fiscales), l’effort consacré par l’État aux collectivités territoriales sous forme de prélèvements sur recettes (PSR) constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. L’effort financier de l'État, hors fiscalité transférée, s'élève en PLF pour 2012 à 70,15 milliards d'euros (ce montant ne prend pas en compte le produit des amendes de police et les subventions des ministères en dehors de la mission RCT), dont la majeure partie est gérée par le ministère de l'intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration. Les prélèvements sur recettes au profit des collectivités locales constituent plus de 70% de ces dotations (49,77 Mds € hors fonds de compensation pour la TVA (FCTVA) en PLF pour 2012). La loi organique relative aux lois de finances (LOLF) n’impose pas de leur fixer des objectifs et indicateurs dans des conditions identiques à celles qui s’appliquent aux crédits budgétaires. Pour autant, au vu des montants en jeu, sont joints aux projets annuels de performances de la mission « Relations avec les collectivités territoriales », les objectifs et indicateurs associés aux prélèvements sur recettes. La présentation de l’annexe 1 a été modifiée dans le PAP 2012 pour donner une lecture plus synthétique et lisible des transferts de l’État en faveur de toutes les catégories de collectivités territoriales et également pour tenir compte des réformes menées actuellement par l’État, qu’il s’agisse de la mise en œuvre de la péréquation horizontale des ressources entre les collectivités ou de l’achèvement de la carte de l’intercommunalité. Ainsi, une première partie, consacrée à l’ensemble des concours financiers aux communes et groupements de communes, aux départements et aux régions, regroupe dorénavant trois objectifs : « Garantir une gestion des dotations adaptées aux contraintes des collectivités locales », « Assurer la péréquation des ressources entre les collectivités » et « Renforcer et achever la couverture du territoire par l’intercommunalité ». La deuxième partie est consacrée spécifiquement au Fonds de solidarité en faveur des collectivités territoriales touchées par des catastrophes naturelles. Cette partie reste inchangée. Tout comme les crédits budgétaires de la mission « Relations avec les collectivités territoriales », les dotations versées en prélèvement sur recettes connaissent un gel de leurs montants, hors mesures de compensation de la réforme de la taxe professionnelle et hors (FCTVA). Ce gel résulte du souhait d’associer les collectivités territoriales à l’effort de maîtrise des finances publiques. Sa mise en œuvre s’accompagne d’un moratoire sur les normes qui s’appliquent aux collectivités territoriales et d’un renforcement de la péréquation, notamment en faveur des communes. Ainsi, le PLF 2012 prévoit la poursuite du développement des dotations de péréquation (péréquation verticale). Au sein de la dotation globale de fonctionnement (DGF), il est prévu que la dotation de solidarité urbaine et de cohésion sociale (DSU) progresse d’au moins 60 M€ (environ +4,6%) et la dotation de solidarité rurale (DSR) d’au moins 39 M€ (progression symétrique de +4,6%). En outre, les dotations de péréquation au sein de la DGF des départements et des régions font l’objet d’ajustements dans le PLF 2012 pour tenir compte des nouvelles recettes fiscales de ces collectivités. Par ailleurs, la péréquation assise sur les ressources des collectivités territoriales (péréquation horizontale) connaît un essor sans précédent. Ainsi, après la création d’un fonds de péréquation des droits de mutation des départements en 2011 (440 M€ redistribués), le PLF 2012 prévoit la mise en œuvre effective du fonds national de péréquation des recettes fiscales intercommunales et communales. Dès 2012, ce dispositif redistribuera une masse financière équivalente à 250 M€. Il montera ensuite en charge pendant 4 ans, avec un objectif de redistribution à terme de 2 % des ressources fiscales de la strate communale. Il contribuera ainsi au renforcement de l’équité entre les territoires.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2012 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 91 -->
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
@@ -2028,7 +1950,6 @@ La valeur concernant la cible 2013 a été ajustée par rapport au PAP 2011.
 Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2012 -->
 
 ### OBJECTIF n° 2 : Assurer la péréquation des ressources entre collectivités
 
@@ -2063,7 +1984,6 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 - pour le sous-indicateur relatif à la péréquation verticale régionale, sont comptabilisés au numérateur le montant des dotations de péréquation et au dénominateur le montant total de la DGF notifiée aux régions. Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2012 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 93 -->
 
 ### INDICATEUR 2.2 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
@@ -2091,7 +2011,6 @@ Parallèlement à ce premier objectif, il s’agit également de veiller à ce q
 - Le rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI. Les groupements à FPU constituent la forme la plus intégrée de groupements. En effet, à la mutualisation des dépenses s’ajoute une mutualisation de la fiscalité professionnelle, qui constitue la principale ressource des communes. Cette mutualisation est le signe d’une solidarité renforcée et se traduit par la disparition de la concurrence fiscale entre communes au titre de la fiscalité professionnelle. L’indicateur proposé vise à mesurer le rôle incitatif des mécanismes et règles de répartition de la dotation globale de fonctionnement des EPCI sur l’intégration des groupements.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2012 -->
 
 ### INDICATEUR 3.1 : Proportion de la population et des communes couvertes par l’intercommunalité
 
@@ -2133,7 +2052,6 @@ Précisions méthodologiques Le coefficient d’intégration fiscale (CIF) perme
 Précisions méthodologiques Sont comptabilisées au numérateur la population totale des groupements à FPU et au dénominateur la population totale vivant en intercommunalité. Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2012 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 95 -->
 
 ## CONCOURS SPÉCIFIQUES : LE FONDS DE SOLIDARITÉ EN FAVEUR DES COLLECTIVITÉS TERRITORIALES TOUCHÉES PAR DES CATASTROPHES NATURELLES
 
@@ -2156,14 +2074,12 @@ Précisions méthodologiques
 Sources des données : cet indicateur est renseigné annuellement par la DGCL. Explications sur la construction de l’indicateur : rapport du nombre de mois pour le traitement de l’ensemble des demandes ayant abouti à un arrêté de subvention dans l’année sur le nombre de demandes ayant abouti à un arrêté de subvention dans l’année.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2012 Concours financiers de l’État aux collectivités territoriales Annexe 2 97 -->
 
 ### Annexe 2
 
 ### CONCOURS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Concours financiers de l’État aux collectivités territoriales Annexe 2 PLF 2012 -->
 
 ### CONCOURS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
@@ -2217,4 +2133,3 @@ La loi de finances initiale pour 2011 est présentée au format 2012, tenant ain
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2012 Concours financiers de l’État aux collectivités territoriales Annexe 2 99 -->

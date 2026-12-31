@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission Outre-mer
 
@@ -43,14 +42,12 @@ Mission Outre-mer - exécution 2019 (CP, en M€)
 Source : Cour des comptes, d’après Chorus
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION OUTRE-MER 3 -->
 
 Schéma n° 1 : Mission Outre-mer - exécution 2019 (CP, en M€)
 
 Source : Cour des comptes. * Chiffrage 2019 (LFI) issu du document de politique transversale 2020 ; ** Chiffrage 2019 issu du Tome II Voies & Moyens annexé au PLF 2020.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION OUTRE-MER 5 -->
 
 # Synthèse
 
@@ -65,7 +62,6 @@ Malgré l’intitulé de la mission, les crédits exécutés de la mission Outre
 En outre, 89 % des dépenses budgétaires de la mission Outre-mer sont des dépenses d’intervention et 62 % d’entre elles des dépenses de guichet, c’est-à-dire des dépenses dont la maîtrise dépend des modifications législatives ou réglementaires qui régissent le niveau et les conditions d’ouverture des droits aux prestations, échappant au pilotage du responsable de ces programmes.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### 2019 : un exercice exempt d’aléas majeurs mais sujet à réformes.
 
@@ -84,7 +80,6 @@ Comme en 2018, la gestion 2019 de la mission Outre-mer se caractérise par une i
 - 175,8 M€ en AE et - 169 M€ en CP par rapport aux crédits votés en loi de finances initiale (LFI), - 120,1 M€ en AE et - 48,2 M€ en CP par rapport aux crédits disponibles en fin de gestion, hors surgel de 60 M€ de CP sur le programme 123.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION OUTRE-MER 7 -->
 
 Contrairement à 2018, cette sous-exécution a été prise en compte dès le premier semestre par le responsable de programme et la direction du budget, ce qui a permis d’en tirer les conséquences en loi de finances rectificative (- 151 M€ en AE et - 176 M€ en CP). Le niveau de consommation de crédits est néanmoins resté mal maîtrisé jusqu’aux derniers jours de l’exécution 2019.
 
@@ -97,7 +92,6 @@ Alors que le programme 138 s’exécute au périmètre central, le programme 123
 La sous-exécution du programme 123 s’élève à 100 M€ par rapport aux crédits disponibles soit 11 % des crédits. Cette sous-consommation est de 149 M€ si on la compare à l’intégralité des crédits ouverts (y compris reports et mise en réserve initiale).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le programme 123 finance des investissements majeurs pour l’aménagement et le développement du territoire. Les engagements étant réalisés et payés sur plusieurs années, les restes à payer sont par conséquent structurellement élevés et se distinguent par leur ancienneté, la connaissance approximative de leur contenu par le RPROG et leur niveau, qui représente plus du double des crédits de paiement, soit 1,7 Md€.
 
@@ -112,7 +106,6 @@ En outre, le ministère de l’action et des comptes publics et le ministère de
 Parmi les axes d’action, le déploiement de la démarche de contrôle interne au sein du ministère des outre-mer et la mise en place d’un plan d’actions de maîtrise des risques comptables et financiers sont déterminants.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION OUTRE-MER 9 -->
 
 # RECOMMANDATIONS
 
@@ -127,7 +120,6 @@ Projet de recommandation n° 2 (DGOM, CBCM, DB) : Mettre en œuvre les recommand
 Projet de recommandation n° 4 (DLF, DGOM, DB, DG Trésor) : Fiabiliser le chiffrage des principales dépenses fiscales et établir un programme pluriannuel d’évaluation. (Recommandation réitérée, nouvelle rédaction).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Sommaire
 
@@ -153,7 +145,6 @@ Projet de recommandation n° 4 (DLF, DGOM, DB, DG Trésor) : Fiabiliser le chiff
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION OUTRE-MER 11 -->
 
 <!-- sommaire -->
   - 2.2Un programme 138 très dépendant du dispositif d’exonérations de charges patronales : l’enjeu de la fiabilisation — p. 54
@@ -172,7 +163,6 @@ Projet de recommandation n° 4 (DLF, DGOM, DB, DG Trésor) : Fiabiliser le chiff
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION OUTRE-MER 13 -->
 
 # Introduction
 
@@ -187,7 +177,6 @@ LFI et exécution 2015-2019 en AE (Md€)
 Source : Cour des comptes, d’après Chorus
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 LFI et exécution 2015-2019 en CP (Md€)
 
@@ -200,7 +189,6 @@ Exécution 2015-2019 (Md€)
 Source : Cour des comptes, d’après Chorus
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION OUTRE-MER 15 -->
 
 1 UNE PROGRAMMATION SOUS CONTRAINTES, UNE EXÉCUTION DIFFICILEMENT MAÎTRISEE
 
@@ -215,7 +203,6 @@ Source : Cour des comptes, d’après LFI 2018 et 2019
 [^1]: 1 2,1 Md€ de CP exécutés, pour 2,3 Md€ de CP disponibles, soit 8 % de sous-consommation (17,5 % de sous-consommation du P123).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La programmation initiale traduit la poursuite de politiques initiées en 2017 et 2018 et les conséquences budgétaires des mesures issues des Assises des outre-mer et des plans en faveur de Mayotte et de la Guyane.
 
@@ -232,7 +219,6 @@ Les effets de la suppression du CICE sont annulés par la compensation budgétai
 Le dispositif Lodéom est également réformé en renforçant le niveau des exonérations sur les plus bas salaires, dont le coût diminue en tenant compte de la réforme concomitante du CICE. Des amendements au projet de loi de finances pour 2019 (amendements du gouvernement n°II-642 pour 65 M€, n°II-742 pour 15 M€ et II-12 pour 15 M€) abondent de 95 M€ le financement de la réforme des exonérations de charges patronales applicables aux outre-mer. L’Acoss évaluait le coût de cette réforme à 130 M€, les 35 M€ restants étant financés sur les crédits constants de la mission.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION OUTRE-MER 17 -->
 
 Enfin, il est créé au programme 138 – Emploi outre-mer une action 4 – « Financement de l’économie » destinée à toutes les mesures d’aides aux entreprises, exceptées les compensations d’exonérations de charges, maintenues à l’action 1 – « Soutien aux entreprises ». Au dépôt du projet de loi de finances (PLF), les crédits de cette action 4, d’un montant de 56 M€, émanaient d’une part de crédits de mesures transférées depuis l’action 1 (6 M€) – par exemple l’aide au fret – et, d’autre part, de crédits nouveaux « gagés » par la suppression des deux dépenses fiscales. En LFI, l’action 4 est finalement dotée de 23 M€, en raison de redéploiements de crédits, notamment au profit de l’action 1.
 
@@ -247,7 +233,6 @@ Outre le P138 et la réforme des exonérations de charges patronales, cette ress
 [^2]: 2 Cette TVA non perçue récupérable se composait d’une dépense fiscale continuellement estimée à 100 M€ pour la TVA non perçue sur les produits d’investissement concernés, mais également d’un crédit de TVA d’un montant équivalent reçue par les vendeurs de ces produits.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - le fonds exceptionnel d’investissement (FEI) est augmenté de 70 M€ en AE et 29 M€ en CP ;
 - les contrats de convergence et de transformation (CCT) – qui reprennent les engagements des contrats de plan État-région, des contrats de développement et des contrats de projets –sont dotés d’une enveloppe supplémentaire de 23 M€ en AE et 7 M€ en CP ;
@@ -262,7 +247,6 @@ Les crédits votés en LFI 2019 sont en forte augmentation par rapport à ceux d
 La sous-exécution des crédits 2019 reste cependant inférieure à celle, massive, de 2018. Par ailleurs, la consommation des crédits en fin d’année est particulièrement atypique et a contredit les dernières prévisions du ministère.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION OUTRE-MER 19 -->
 
 Dans sa réponse au relevé d’observations provisoires, la DGOM indique qu’elle prévoit de mettre en place la charte de gestion recommandée par la Cour entre le RPROG et les RBOP dans les meilleurs délais possibles. Elle cite plusieurs mesures ayant d’ores-et-déjà permis de renforcer le pilotage budgétaire : méthode de prévision et production d’états mensuels, renforcement des dialogues de gestion avec les territoires, redéploiements.
 
@@ -275,7 +259,6 @@ Cette augmentation est due à trois mesures de périmètre (Cf. 1.1) : la budgé
 La gestion 2019 de la mission Outre-mer se caractérise, comme en 2018, par une importante sous-exécution des crédits disponibles. À l’inverse de 2018, la réalité de cette sous-exécution a été prise en compte au niveau central par la DGOM. Les premiers dialogues de gestion avec la direction du budget montraient que les services déconcentrés estimaient possible la consommation intégrale des crédits. Néanmoins, le niveau de consommation des crédits est resté mal maîtrisé jusqu’aux derniers jours de l’exécution.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t197 pages=20 -->
 - **Titre** : Évolution des crédits en gestion 2019
@@ -315,7 +298,6 @@ Fin novembre 2019, la DGOM anticipait encore une sous-exécution de l’ordre de
 [^4]: 4 D’après la DGOM, ces 63 M€ couvrent les rétablissements de crédits aux ministères participants aux opérations de secours suite au passage des cyclones Irma et Maria (fonds de solidarité de l’Union européenne) pour 10,6 M€, le 3ème instrument financier en Polynésie française pour 8,7 M€, l'accord de méthode avec la Collectivité territoriale de Guyane pour 5 M€, la convention AFD pour 17,5 M€, des opérations du fonds exceptionnel d’investissement pour 8 M€, la ligne budgétaire unique pour 5,6 M€, des projets inscrits dans les contrats de convergence et de transformation.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION OUTRE-MER 21 -->
 
 Ces incertitudes sur le programme 123 sont d’autant moins justifiées que, contrairement à 2018, la gestion 2019 n’a pas connu d’évènements majeurs (climatiques, sociaux, contentieux) qui auraient pu en perturber l’exécution. En ce qui concerne le P138, la mise en œuvre de la réforme des exonérations de cotisations patronales a conduit à des prévisions incertaines et fluctuantes tout au long de l'année 2019 qui ne seront fiabilisées que courant 2020. En tout état de cause, la consommation finale a été inférieure aux crédits ouverts en LFI, ce qui a permis l’annulation de 98 M€ de CP HT2 en LFR.
 
@@ -339,7 +321,6 @@ La gestion 2019 a conduit à une sous-exécution importante des crédits de la m
 En ce qui concerne le programme 123 (Cf. 2.1), la sous-exécution observée s’élève à près de 100 M€ en AE et 15 M€ en CP par rapport aux crédits disponibles. Cette sous-consommation est de près de 149 M€ en AE et CP si on la compare à l’intégralité des crédits ouverts (hors les annulations en LFR). Selon la direction du budget, ces sous-exécutions peuvent être spécifiques aux territoires (rareté du foncier, climat, évolutions démographiques…), mais être aussi liées aux difficultés financières des collectivités locales maîtresses d’ouvrage, avec pour conséquences des délais de paiements dégradés, un manque d’équipement, ou un défaut d’ingénierie dans les collectivités locales.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En ce qui concerne le programme 138 (Cf. 2.2), la sous-exécution observée s’élève à près de 23 M€ en AE et 33 M€ en CP par rapport aux crédits disponibles. Cette sous-consommation est de 122 M€ en AE et près de 135 M€ en CP si on la compare à l’intégralité des crédits ouverts (hors les annulations en LFR). Les crédits de la LFI correspondaient quasiment à la prévision de la compensation à la sécurité sociale des exonérations de cotisations patronales spécifiques outre-mer. Le vote de la LFR pour 2019 a tiré les conséquences de cette prévision qui est apparue plus faible qu’anticipée initialement.
 
@@ -348,7 +329,6 @@ Par ailleurs, la DGOM a été alertée dès le premier semestre par la direction
 Enfin, le ministère de l’action et des comptes publics et le ministère des outre-mer ont confié début 2020 une mission conjointe à l’inspection générale de l’administration (IGA) et au contrôle général économique et financier (CGefi) afin d’identifier, à l’échelle de chaque territoire, les déterminants de la sous-exécution.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION OUTRE-MER 23 -->
 
 ### 1.2.2 Des mouvements intervenus par voie législative et réglementaire limités
 
@@ -377,7 +357,6 @@ En effet, la direction du budget a estimé qu’en application du § 1.c de la c
 S’agissant du programme 138, le CBCM a estimé que les dépenses obligatoires de la mission, à savoir les exonérations de charges sociales inscrites dans le Drice, ne pouvaient faire l’objet du niveau de gel règlementaire. Dans ces conditions, il a souhaité mettre en œuvre le principe de solidarité entre les programmes de la mission Outre-mer en basculant une partie de cette réserve sur le programme 123. Ce mouvement était prévu dans le document de répartition actualisé des crédits et des emplois (Drace) visé par le CBCM le 14 février 2019. Ainsi, un surgel de 25 M€ en AE et en CP a été mis en œuvre sur le programme 123 avec en parallèle, un dégel du même montant sur le programme 138. À cela s’est ajouté, le 22 novembre 2019, un surgel de 150 M€ en CP sur le programme 123, bien que la DGOM se soit rendu compte que le rythme d’exécution des CP s’était fortement accéléré sur les deux derniers mois de l’exercice. Dès le 3 décembre, les demandes de paiement acquittées, facturées et préenregistrées dépassaient les crédits disponibles. Dans ces conditions, et compte tenu des prévisions de paiement supplémentaires, rendues possibles par le versement du fonds de solidarité de l’Union européenne (FSUE) pour le passage des cyclones Irma et Maria, le RPROG a formulé le 12 décembre une demande de dégel partiel à hauteur de 40 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La direction du budget a décidé de dégeler 90 M€ de crédits. En fin d’exercice, 88,3 M€ ont été mandatés : le reliquat non utilisé sur ces crédits dégelés était ainsi de 1,7 M€. Les crédits dégelés ont permis de réduire le montant des restes à charge, sur l’ensemble des dépenses du programme, réalisées par les BOP.
 
@@ -390,7 +369,6 @@ En effet, les crédits gelés ont fait l’objet des annulations en LFR 2019 sur
 Le montant des reports de 2018 sur 2019, essentiellement des fonds de concours, s'élevait pour la mission Outre-mer à 84,4 M€ en AE et 103,5 M€ en CP. En application du III de l’article 15 de la LOLF, les AE et CP rattachés par voie de fonds de concours non consommés sont reportables de droit. Les CP ouverts par rattachement de fonds de concours ne sont pas soumis à la règle de plafonnement des reports à 3 % des crédits initiaux. En outre, ils ne sont pas pris en compte dans le calcul de la limite de 3 % des crédits inscrits sur le programme à partir duquel le report est calculé.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION OUTRE-MER 25 -->
 
 Concernant le programme 123, les reports s’élevaient à 60,14 M€ en AE et 74,04 M€ en CP alors qu’ils n’étaient que de 20,8 M€ en AE et 1,6 M€ en CP en 2018.
 
@@ -401,7 +379,6 @@ Les reports effectués au titre des crédits généraux prenaient en compte les 
 [^5]: 5 Le montant de CP pour 2018 du programme 123 était de 733 407 002 €, ce qui conduit à un plafond de 22 002 210 €, quasiment saturé par le seul report du produit de cession des Sidom.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Détail des reports de 2018 sur 2019 du
 
@@ -451,7 +428,6 @@ Pour le programme 138, les reports s’élevaient à 24,13 M€ en AE et 29,40 M
 Les reports étaient principalement le fait du report du fonds de concours du FSE au profit des actions du service militaire adapté (SMA), à hauteur de 13,7 M€ en AE et 28,5 M€ en CP.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION OUTRE-MER 27 -->
 
 <!-- tableau id=p027-t197 pages=27 -->
 - **Titre** : Détail des transferts du programme 123
@@ -476,7 +452,6 @@ Les reports étaient principalement le fait du report du fonds de concours du FS
 Concernant les transferts de crédits – un seul mouvement entrant et cinq mouvements sortants, ils ont été portés par le programme 123 et ont représenté un montant net total de - 10,4 M€ en AE et - 9,6 M€ en CP. Les différents transferts montrent la forte interministérialité des sujets touchant les outre-mer.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 De la LFI à l’exécution (CP, en M€)
 
@@ -485,7 +460,6 @@ Source : Cour des comptes, d’après Chorus
 ### Projet de recommandation n° 1. (DGOM, CBCM) : Élaborer et appliquer une charte de gestion entre le RPROG et les RBOP pour conduire le pilotage budgétaire aujourd’hui défaillant.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION OUTRE-MER 29 -->
 
 ## 1.3 La rigidité des composantes de la dépense explique leur faible évolution
 
@@ -502,7 +476,6 @@ titre (CP, en M€)
 Source : Cour des comptes, d'après Chorus et RAP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### 1.3.1 Une mission composée principalement de dépenses d’intervention soumises à de fortes contraintes
 
@@ -519,7 +492,6 @@ Source : Cour des comptes, d’après Chorus
 Les dépenses les plus rigides, dites de « guichet », correspondent à des dispositifs dont la maîtrise dépend des modifications législatives ou réglementaires qui régissent le niveau et les conditions d’ouverture des droits aux prestations. Elles représentent 62 % des dépenses d’intervention en AE et 66 % en CP, et près de 57 % (AE) et 59 % (CP) des dépenses totales de la mission Outre-mer. Il s’agit d’une part des compensations d’exonérations de charges sociales inscrites au programme 138 et, d’autre part, du fonds de continuité territoriale (programme 123). Les compensations d’exonérations enregistrent une augmentation de 19,4 % en CP par rapport à l’exercice 2018 (Cf. 2.2.1).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION OUTRE-MER 31 -->
 
 L’augmentation des dépenses de guichet conduit à des arbitrages relatifs aux autres dépenses d’intervention que constituent les dépenses réglementées (dotations aux collectivités, subventions d’équilibre, dessertes) et discrétionnaires (ligne budgétaire unique, politique contractuelle, actions sanitaires, sociales, éducatives, culturelles et sportives, secours d’urgence et actions de sécurité civile, FEI, AFD, aide au fret, aides aux entreprises, à l’emploi et à la formation). Pourtant, certaines de ces dépenses présentent également un caractère relativement rigide, à l’instar de la contractualisation avec les collectivités, ou sont la conséquence de décisions visant à répondre aux crises : fonds de secours, dotation au secteur scolaire en Guyane et à Mayotte.
 
@@ -534,7 +506,6 @@ Hors opérateur (Cf. 3.2.2), le plafond d’emploi fixé pour la mission Outre-m
 [^6]: 6 Le SMA est un dispositif militaire d’insertion socioprofessionnelle destiné aux jeunes volontaires de 18 à 25 ans les plus éloignés de l’emploi. Les unités du SMA accueillent, forment et accompagnent des volontaires dans un cadre militaire structurant centré sur
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le SMA a connu une montée en puissance significative depuis 2009, avec la mise en œuvre du plan SMA 6 000 qui visait à recruter 6 000 volontaires. L’objectif de SMA 6 000 a été atteint en 2017 avec la mise en formation de 6 010 bénéficiaires du dispositif.
 
@@ -563,7 +534,6 @@ En 2019, le résultat obtenu est inférieur à la cible fixée (- 213 bénéfici
 l’acquisition de compétences sociales et professionnelles, avec pour mission prioritaire l’amélioration de l’employabilité des jeunes d’outre-mer.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION OUTRE-MER 33 -->
 
 Sous-consommation croissante par rapport au
 
@@ -608,7 +578,6 @@ S’agissant de la population des cadres, sur un plafond d’emplois autorisé �
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### 1.3.3 Les dépenses de la mission sur les autres titres restent marginales
 
@@ -636,7 +605,6 @@ Principales dépenses de fonctionnement en sur-
 [^7]: 7 Dans le cadre de la contradiction, la DGOM a précisé qu’il s’agissait plus précisément de fonds de concours au profit des activités d’insertion mises en œuvre par le SMA, de la recapitalisation de la société immobilière de Guyane, du paiement du contentieux SARA), du remboursement au profit des autres ministères des dépenses de secours mises en œuvre après le passage des cyclones Irma et Maria.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION OUTRE-MER 35 -->
 
 Source : Cour des comptes, d'après DGOM et Chorus
 
@@ -659,7 +627,6 @@ Un changement d’orientation stratégique de Ladom, consistant à privilégier 
 [^8]: 8 Cour des comptes, Référé, La situation et les perspectives de l'Agence de l'outre-mer pour la mobilité (Ladom) – la nécessité d’un rapprochement avec Pôle Emploi. 9 janvier 2019, 5 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Une dépense de 12 M€ en AE non prévue au titre 7 a parallèlement été réalisée sur l’action 1 – « Logement » du programme 123. Il s’agit de l’imputation de la subvention allouée à l’établissement public foncier et d’aménagement de Mayotte. Initialement imputée au titre 3 (dépenses de fonctionnement), elle a été reconsidérée comme une dotation en capital. Il convient de noter que cette dépense en AE non prévue au titre 7 a été réalisée tardivement et n’a pas pu faire l’objet d’une dépense en AE = CP du fait de l’action du contrôleur budgétaire régional.
 
@@ -688,7 +655,6 @@ Si les charges à payer (dépenses engagées ayant donné lieu à service fait e
 [^9]: 9 67,5 M€ en 2015, 44,2 M€ en 2016, 26,30 M€ en 2017, 25,7 M€ en 2018 et 15,0 M€ en 2019.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION OUTRE-MER 37 -->
 
 Source : Cour des comptes, d’après DGOM
 
@@ -703,7 +669,6 @@ La DGOM considère que les crédits consommés en AE à hauteur de 87,75 M€ so
 [^10]: 10 Rapport du CBCM des ministères de l’intérieur et des outre-mer sur le mode de pilotage de la DGOM et l’établissement de ses prévisions budgétaires, 3 décembre 2019. Les recommandations de ce rapport figurent en annexe n°3 de la présente note d’analyse de l’exécution budgétaire de la mission Outre-mer.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’évolution des restes à payer par territoire montre par ailleurs des niveaux et des évolutions contrastées.
 
@@ -739,7 +704,6 @@ Les services du CBCM, en lien avec la direction du budget, ont analysé de mani�
 [^11]: 11 Cf. Synthèse des recommandations du rapport du CBCM sur le mode de pilotage de la DGOM et l’établissement de ses prévisions budgétaires, en annexe de ce document.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION OUTRE-MER 39 -->
 
 -Recommandation n°15 : Au vu de l'enjeu que représentent les restes à payer pour le programme, assurer une rédaction des projets de convention permettant de définir précisément les critères d'extinction d'un reste à payer avant solde, et encadrer très précisément les modalités de paiement des projets de convention afin de déterminer le plus précisément possible l'échéancier de paiement et les dates limites de paiement. - Recommandation n°16 : Au vu du niveau exceptionnel des restes à payer du programme au 31 décembre 2018, mener une action particulière de nettoyage des restes à payer à partir d'une analyse individuelle de chaque engagement juridique pour lequel il existe un reste à payer.
 
@@ -756,7 +720,6 @@ Si le déploiement de la démarche de contrôle interne au sein du ministère de
 [^12]: 12 Instruction du 17 avril 2019 à l’attention des préfectures pour la mise en œuvre des retraits d’engagements d’années antérieures, conformément à la circulaire de la direction du budget en date du 17 janvier 2019.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ### Projet de recommandation n° 2. [DGOM, CBCM, DB] : Mettre en œuvre les recommandations du rapport du CBCM sur le mode de pilotage de la DGOM et l’établissement de ses prévisions budgétaires et mettre fin à la pratique des « minorations techniques » des AE lors des échanges avec les autres administrations.
 
@@ -773,7 +736,6 @@ Dans son rapport sur la situation et les perspectives des finances publiques13 (
 [^13]: 13 Cour des comptes, Rapport sur la situation et les perspectives des finances publiques. Juin 2019, 147 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION OUTRE-MER 41 -->
 
 En raison de la publication tardive des décrets d'application14, du temps nécessaire pour les agents économiques pour s’approprier la réforme, et pour les employeurs pour mettre à jour les logiciels de paie, l'Acoss a insisté, dans le cadre du groupe de suivi interministériel, sur les incertitudes entourant ses prévisions trimestrielles, notamment sur le niveau des régularisations attendu.
 
@@ -790,7 +752,6 @@ En 2018, la résolution du contentieux SARA/EDF – qui s’était soldée par l
 [^14]: 14 Décret n°2019-199 du 15 mars 2019 relatif à l’exonération de cotisations sociales applicables aux employeurs implantés en outre-mer et circulaire interministérielle n° DSS/5B/DGOM/2019/123 du 22 mai 2019.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Convention de délégation de gestion consacrée au contentieux
 
@@ -809,7 +770,6 @@ Aucun contentieux n’est venu perturber la gestion 2019, mais un nouveau versem
 [^15]: 15 Les discussions interministérielles avaient ralenti la mise en œuvre de la condamnation et conduit à un niveau d’intérêts moratoires dus au titre des outre-mer jamais atteint, soit 12 % des dépenses 2018 d’intérêts moratoires de l’État (4,4 M€).
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION OUTRE-MER 43 -->
 
 Des contentieux pendants demeurent toutefois des facteurs de risque pour 2020.
 
@@ -826,7 +786,6 @@ Enfin, le contentieux relatif au refus opposé par le préfet de la Martinique a
 [^17]: 17 Arrêt de la Cour administrative d’appel de Bordeaux rendu le 20 décembre 2018.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 # 2 DES MODALITÉS DE PILOTAGE DES PROGRAMMES DIFFÉRENTES, UNE MÊME DIFFICULTÉ D’EXÉCUTION
 
@@ -858,7 +817,6 @@ Le programme 123 est ainsi composé d’un BOP central et de 10 BOP locaux, le B
 La quasi-totalité (99,4 %) du programme 138, qui porte notamment le dispositif de compensation des exonérations de cotisations aux entreprises, est exécuté par les BOP centraux.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION OUTRE-MER 45 -->
 
 Cartographie budgétaire des BOP du programme
 
@@ -889,7 +847,6 @@ Le programme 123 finance des investissements majeurs pour l’aménagement et le
 [^18]: 18 À titre de comparaison, la mission Cohésion des territoires comptabilise 2,55 Md€ de restes à payer pour 17,58 Md€ de CP dépensés en 2019.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Restes à payer du programme 123
 
@@ -904,7 +861,6 @@ CP consommés par action
 Source : Cour des comptes, d'après extraction Chorus
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION OUTRE-MER 47 -->
 
 ##### Action 1 – « Logement »
 
@@ -936,7 +892,6 @@ Si l’action 1 se compose quasi-exclusivement de dépenses de transferts, celle
 Plusieurs déterminants des retards de consommation ont été identifiés. Des « plateformes d’ingénierie » ont été mises en place à Mayotte et en Guyane afin d’accompagner les collectivités locales présentant des insuffisances en matière d’ingénierie. Le PLF 2020 prévoit par ailleurs d’ouvrir 7 M€ sur le P123 en vue de renforcer les moyens d’ingénierie à disposition des directions de l'environnement, de l'aménagement et du logement.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Parmi les déterminants figure également la maturité des projets. L’action 1 – « Logement » portait à elle-seule, en début d’exercice, 47 % des restes à payer du programme. L’accumulation des restes à payer sur ce dispositif (758 M€) ainsi que leur ancienneté (23 % sont antérieures à 2014) et le niveau des retraits d’engagements (18 % en moyenne) montrent qu’une quantité importante de projets est lancée de façon précipitée.
 
@@ -957,7 +912,6 @@ Les contrats de convergence sont mis en place pour une durée de quatre ans. Ils
 [^19]: 19 Parmi les autres dispositifs financés figurent le fonds mahorais de développement économique, social et culturel, le plan séisme Antilles, le plan national de lutte contre les sargasses, des actions en faveurs du tourisme, du développement économique et de l’environnement.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION OUTRE-MER 49 -->
 
 correspondant à des dépenses obligatoires découlant de la réglementation nationale ;
 
@@ -976,7 +930,6 @@ Les transferts aux collectivités locales enregistrent notamment un écart de 58
 [^20]: 20 Guadeloupe, Mayotte, La Réunion, Guyane, Martinique, Saint-Pierre-et-Miquelon, Wallis-et-Futuna. Trois CCT n’étaient pas signés au 31 décembre 2019 : Saint-Martin, la Nouvelle-Calédonie et la Polynésie française.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t204 pages=50 -->
 - **Titre** : P123 - Exécution de l’action 2
@@ -1003,7 +956,6 @@ L’action 3 vise à faciliter les déplacements des populations d’outre-mer, 
 Cette action vise à améliorer la cohésion sociale et favoriser l’égalité des chances outre-mer. L’exécution 2019 (26,28 M€ en AE, 25,61 M€ en CP) montre une augmentation des crédits aussi bien par rapport à l’exécution 2018 (+ 29 % AE, + 31 % CP) que par rapport à la LFI 2019 (+ 0,5 % AE, mais + 8,5 % CP) au bénéfice des actions sanitaires et sociales.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION OUTRE-MER 51 -->
 
 ##### Action 6 – « Collectivités territoriales »
 
@@ -1022,7 +974,6 @@ Dans le cadre du plan d’urgence, l’État consentait à la collectivité terr
 [^21]: 21 Cour des comptes, Référé, La mise en œuvre des clauses financières du plan d’urgence Guyane. 1er juillet 2019, 7 p., disponible sur www.ccomptes.fr
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t146 pages=52 -->
 |  |
@@ -1051,7 +1002,6 @@ Si l’écart entre prévision initiale et réalisation est moindre qu’en 2018
 [^22]: 22 Cour des comptes, Les finances publiques locales. Octobre 2017, 510 p., disponible sur www.ccomptes.fr
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION OUTRE-MER 53 -->
 
 Source : Cour des comptes, d'après Chorus
 
@@ -1078,7 +1028,6 @@ Le FEI connaît ainsi en 2019 une exécution en progression de 42 M€ en AE et 
 [^23]: 23 14,2 M€ au total financés pour moitié par le ministère des outre-mer et pour moitié par le ministère de l’éducation nationale et de la jeunesse, conformément à la décision du comité interministériel pour la reconstruction de Saint-Barthélemy et de Saint-Martin du 13 mars 2018.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Source : Cour des comptes, d'après Chorus
 
@@ -1097,7 +1046,6 @@ Comme indiqué en partie 1.1.2, le programme 138 a fait l’objet d’une import
 Le programme 138 – Emploi outre-mer se compose de quatre actions inégales dans leur ampleur.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION OUTRE-MER 55 -->
 
 Exécution du programme 138 - Répartition des CP
 
@@ -1124,7 +1072,6 @@ La sous-exécution de 115 M€ – dont les conséquences ont été tirées lors
 [^24]: 24 Cour des comptes, Rapport sur la situation et les perspectives des finances publiques. Juin 2019, 147 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t197 pages=56 -->
 - **Titre** : P138 - Exécution de l’action 1
@@ -1147,7 +1094,6 @@ Si, dans le cadre du groupe de suivi interministériel sur les exonérations, le
 [^25]: 25 L’Acoss indique en outre qu’un tableau de bord des exonérations présentant les montants déclarés et le nombre d’établissements bénéficiaires, sera enrichi au fur et à mesure par les effectifs exonérés recalculés à partir des données individuelles de la déclaration sociale nominative, sera transmis aux responsables de programme à partir du deuxième trimestre 2020.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION OUTRE-MER 57 -->
 
 Dans sa réponse aux observations de la Cour, l’Acoss insiste sur la complexité (« niveau de raffinement législatif et réglementaire »), dès sa conception, du dispositif d’exonération outre-mer et sur l’absence d’expertise de la DGOM pour l’accompagner dans les spécificités de la conjoncture économique outre-mer.
 
@@ -1173,7 +1119,6 @@ Indicateurs de performance liés au soutien aux
 [^26]: 26 La DGOM évalue l’impact du PLFSS 2020 à environ 36 M€.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Projet de recommandation n° 3. [DGOM, DB, DSS, Acoss] : Stabiliser les impacts budgétaires dépendant des tiers publics en budgétant limitativement la prévision du coût des exonérations de cotisations patronales transmise par l’Acoss.
 
@@ -1192,7 +1137,6 @@ En exécution, en l’absence de suivi précis, le montant des dépenses sur fon
 [^27]: 27 Cour des comptes, Le budget de l’État en 2018. Mai 2019, 262 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION OUTRE-MER 59 -->
 
 ##### Action 3 – « Pilotage des politiques outre-mer »
 
@@ -1209,7 +1153,6 @@ Créée en 2019, l’action 4 (23 M€ de CP en LFI) porte les mesures spécifiq
 [^29]: 29 Conformément à la convention de gestion passée entre le ministère des outre-mer et le ministère de l’intérieur, les dépenses d’infrastructures, de réseaux de communication et informatiques et les dépenses immobilières sont portées par les crédits du ministère de l’intérieur.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Dispositifs portés par l’action 4 – « Financement de l’économie »
 
@@ -1230,7 +1173,6 @@ créée en 2019
 Malgré un très faible taux d’exécution de l’action 4 en cours d’année (0 % en AE et 2 % en CP au 30 avril 2019) ayant conduit la DGOM à modifier la répartition entre lignes avec un mouvement de l’action 4 vers l’action 3, l’action 4 – « Financement de l’économie » termine l’exercice avec un taux de sur-exécution de 178,8 % en AE et 159,8 % en CP. Cette surconsommation s’explique en partie par le fait que la sous-exécution des dépenses d’exonérations de charges a permis le versement en anticipation du volet 2020 du prêt de développement outre-mer à hauteur de 10 M€.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION OUTRE-MER 61 -->
 
 3 FRAGMENTATION BUDGÉTAIRE ET ANALYSE DES MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES CONDUITES OUTRE-MER
 
@@ -1245,7 +1187,6 @@ Une dépense fiscale rattachée à la mission Outre-mer est concernée : le cré
 L’analyse de l’exécution 2019 de la mission Outre-mer se fonde sur les données du tome II Voies et Moyens annexé au PLF.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ### 3.1.1 Le montant des dépenses fiscales est évalué à plus du double de celui des dépenses budgétaires
 
@@ -1262,7 +1203,6 @@ Dépenses budgétaires et fiscales par programme
 L’augmentation de 25 % des crédits budgétaires entre la LFI 2018 et la LFI 2019 s’explique par une suppression de dépenses fiscales. Pourtant, le niveau des dépenses fiscales continue de progresser et constitue encore en 2019 bien plus du double des crédits budgétaires consommés. En d’autres termes, les tentatives de rationalisation des dépenses fiscales affichées par le RPROG restent relatives et ne sont pas visibles au regard de l’ensemble des dispositifs.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION OUTRE-MER 63 -->
 
 Sur les 30 dépenses fiscales concernant 2019 recensées pour la mission Outre-mer dans l’annexe II Voies et moyens du dernier PLF consacrée aux dépenses fiscales30, onze ont été créées avant l’an 2000 et onze n’ont fait l’objet d’aucune modification depuis huit ans au moins. Treize d’entre elles ont une date de fin d’incidence budgétaire pouvant courir jusqu’à 2032. Dix-sept dépenses n’ont aucun bornage dans le temps et seront reconduites automatiquement tant que le législateur ne les examinera pas.
 
@@ -1285,7 +1225,6 @@ Sur les 30 dépenses fiscales concernant 2019 recensées pour la mission Outre-m
 [^30]: 30 32 dépenses fiscales recensées dont la dépense supprimée au 01/01/2019 (dépense fiscale 710104) et une dépense imputée par erreur sur la mission (dépense fiscale 060105).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Sept dépenses ont un montant estimé à plus de 100 M€ en 2019, dont deux à plus de 1 500 M€. Ces sept dépenses représentent 91 % du montant total des dépenses fiscales de la mission.
 
@@ -1302,7 +1241,6 @@ Les entreprises exerçant une activité́ imposable en Guadeloupe, en Martinique
 Une étude conduite en 2014 sous l’égide de la DGOM, avait cependant conclu au facteur non déterminant de la TVA NPR dont les effets étaient concentrés sur des entreprises de grande et de moyenne taille, dont la décision d’investissement n’aurait pas été remise en cause en cas d’absence du dispositif. Il était en outre apparu impossible de chiffrer le coût global du dispositif. Les documents budgétaires indiquent d’ailleurs une dépense de 100 M€ par an, chaque année depuis 2010, que ce soit en prévision ou en réalisation, avec une faible fiabilité estimée de l’ordre de grandeur31.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION OUTRE-MER 65 -->
 
 Lors de la conférence du budget triennal 2012-2014 organisée en mai 2014, la direction de la législation fiscale avait proposé de réfléchir à l’opportunité de supprimer la TVA NPR. Il aura fallu quatre années pour que cette proposition soit suivie d’effet, le montant incertain de cette dépense étant finalement rebudgétisé afin de mettre en œuvre de nouveaux moyens d’intervention en faveur des entreprises.
 
@@ -1323,7 +1261,6 @@ Les avantages fiscaux des ZRR et ZFU ont été supprimés au 1er janvier 2019 po
 [^31]: 31 La direction de la législation fiscale précise qu’« il s’agit d’un chiffrage conventionnel en ordre de grandeur compte tenu de de la (faible) qualité des données disponibles sur les déclarations de TVA ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Outre la modification de nombreux paramètres ou dispositifs fiscaux, la loi de finances pour 2019 acte également :
 
@@ -1342,7 +1279,6 @@ Ainsi, sur les 30 dépenses fiscales recensées pour 2019, douze sont considér�
 [^32]: 32 Deux autres des dépenses fiscales reclassées (170308 et 710106) sont supprimées à compter de 2020, suite au constat de l’absence de données permettant de mesurer leur impact.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION OUTRE-MER 67 -->
 
 La DLF justifie l’absence de chiffrage de dépenses fiscales33, pour moitié par l’absence de données, pour l’autre moitié par le caractère erratique qui la conduit à renoncer à un chiffrage pour l’année 2019. Selon cette administration, « loin de limiter la transparence, le caractère non chiffrable d’une prévision résulte au contraire du souci nécessaire de la qualité de l’information transmise ». La Cour relève une nouvelle fois que la DLF se satisfait, pour ces dépenses fiscales, de l’absence d’information au détriment de sa mission d’explication et de présentation du contenu desdites dépenses.
 
@@ -1359,7 +1295,6 @@ Il faut donc attendre deux ans pour connaître le plus précisément possible la
 [^33]: 33 Six pour la prévision 2019 et dix pour la prévision 2020.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Écarts entre prévisions et réalisations de dépenses
 
@@ -1406,7 +1341,6 @@ Aucune évaluation n’a été menée en 2019. Une seule est prévue en 2020, re
 [^34]: 34 En réponse à la Cour, la DLF rappelle que plusieurs éléments sont susceptibles d’évolutions : « le périmètre de la mission », « la définition-même de chaque dépense fiscale », « les méthodes de chiffrage, ou la quantité et la qualité des données disponibles permettant le chiffrage », « l’amélioration-même de la qualité du chiffrage ».
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION OUTRE-MER 69 -->
 
 Dans la note relative à l’exécution budgétaire 2018, la Cour avait par ailleurs attiré l’attention sur la nécessité de mettre en place des indicateurs permettant d’évaluer chaque année le nombre de bénéficiaires et le chiffrage de la non-recette des dépenses fiscales créées en 2018 pour huit ans, afin d’anticiper l’évaluation à mi-parcours des mesures concernées. Ce travail n’a pas été amorcé. En revanche, la dépense fiscale signalée dans la NEB 2018 par la Cour comme n’ayant jamais été utilisée depuis 2010 (dépense fiscale 050107, abattement en faveur des immeubles antisismiques des départements d'outre-mer) a fait l’objet d’une discussion en conférence fiscale 2020, reportant à plus tard la décision36.
 
@@ -1423,7 +1357,6 @@ logement par la Cour des comptes
 [^36]: 36 Interrogée sur ce point par la Cour, la DGOM avait indiqué qu’il existait des dispositifs plus avantageux répondant au même objectif que la dépense fiscale : dépenses fiscales 110256 et 110210, abattement de taxe foncière pour les bailleurs sociaux, notamment en quartiers prioritaires.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 - de 2002 à 2009, soit donc avant l’introduction en 2010 d’un dispositif de dépense fiscale outre-mer, la dépense budgétaire (LBU) s’est élevée à 860 M€ pour 32 650 logements construits, soit 26 340 € par logement en moyenne ce qui signifie qu’1 M€ de financements publics a permis de financer 38 logements ;
 
@@ -1436,7 +1369,6 @@ En réponse à la Cour, la direction du budget a indiqué que « l’estimation 
 Au regard de leur volume important, il est nécessaire que le ministère des outre-mer apporte les éléments d’évaluation probants qui justifieraient le maintien de dépenses aussi coûteuses qu’inefficaces pour les finances publiques.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION OUTRE-MER 71 -->
 
 Projet de recommandation n° 4. [DLF, DGOM, DB, DG Trésor :] Fiabiliser le chiffrage des principales dépenses fiscales et établir un programme pluriannuel d’évaluation.
 
@@ -1455,7 +1387,6 @@ Début 2019, dans un référé sur la situation et les perspectives de Ladom38, 
 [^38]: 38 Cour des comptes, Référé, La situation et les perspectives de l'Agence de l'outre-mer pour la mobilité (Ladom) – la nécessité d’un rapprochement avec Pôle Emploi. 9 janvier 2019, 5 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ### 3.2.1 Le financement de l’opérateur : la diminution des financements a peu d’impact sur le niveau d’exécution
 
@@ -1484,7 +1415,6 @@ La LFI 2019 a porté la subvention permettant de couvrir indistinctement des dé
 Cette légère diminution de la programmation initiale s’inscrit dans le cadre de l’effort de rationalisation des dépenses publiques de l’État et de ses opérateurs. Comme les trois exercices précédents, cette enveloppe a été consommée à 98 %.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION OUTRE-MER 73 -->
 
 ##### 3.2.1.2 Crédits d’intervention
 
@@ -1503,7 +1433,6 @@ Un changement d’orientation stratégique opéré par Ladom – privilégier la
 [^39]: 39 Les dépenses de guichet sont des dépenses dont le paiement intervient automatiquement dès lors que les bénéficiaires potentiels répondent aux critères d’éligibilité requis par la réglementation en vigueur, Cf. 1.3.1.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ### 3.2.1 Les effectifs de l’opérateur Ladom : des ressources humaines sous tension alors même que l’audit des RH et des processus métiers n’a pas été réalisé
 
@@ -1520,7 +1449,6 @@ Enfin, comme en 2018, aucune mise à disposition de personnel en dehors du péri
 [^40]: 40 La loi n° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique a confié de nouvelles missions à Ladom en complétant notamment le dispositif d'aide à la continuité territoriale ou en élargissant la continuité funéraire.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION OUTRE-MER 75 -->
 
 D’autres enjeux de gestion et de management des ressources humaines restent prégnants. Le taux de rotation des personnels affectés à l’agence de l'outre-mer pour la mobilité reste à un niveau très élevé, 25 % en 2019 après avoir atteint un taux de 20 % en 2018, et 24,5 % en 2017. Un tel niveau constitue un frein supplémentaire à la performance RH de cet établissement public.
 
@@ -1531,7 +1459,6 @@ Une mission d’évaluation concernant la politique des ressources humaines et l
 Au regard des sérieuses réserves émises lors de la certification 2018 par les commissaires aux comptes, l’amélioration de la chaîne comptable et budgétaire constituait en 2019 l’enjeu principal de l’opérateur.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Répartition des objectifs fixés au directeur général
 
@@ -1546,7 +1473,6 @@ Par ailleurs, à la suite du contrôle mené par la Cour sur Ladom en 2018, l’
 Ladom a présenté lors du conseil d’administration du 4 décembre 2019 les évolutions organisationnelles qui seront mises en place en 2020 afin de mieux maîtriser cette chaîne budgétaire et comptable : mise en place d’un service facturier unique de traitement et de paiement des factures, création d’un service du budget et du contrôle de gestion, mise en œuvre d’un dispositif de contrôle interne. Un plan d’action associé à la cartographie des risques de la chaîne budgétaire et comptable sera présenté lors du conseil d’administration du 26 juin 2020.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION OUTRE-MER 77 -->
 
 Dans ce contexte de nécessaire sécurisation d’un opérateur fragile, le contrat d’objectifs et de performance pour les années 2019-2021 est toujours en cours de définition, dans l’attente notamment des décisions qui pourraient découler du groupe de travail parlementaire institué au sujet de la continuité territoriale. Un projet présenté en conseil d’administration le 12 juin 2019 serait en attente de propositions complémentaires de l’ensemble des parties intéressées.
 
@@ -1557,7 +1483,6 @@ Dans ce contexte de nécessaire sécurisation d’un opérateur fragile, le cont
 En considérant la période 2012 à 2019, le constat est celui d’une évolution croissante continue depuis 2017 des dépenses budgétaires et fiscales. En effet, les crédits budgétaires de la mission étaient stables, s’établissant à 2 Md€ jusqu’en 2018, alors que les dépenses fiscales en faveur des outre-mer représentaient le double (4 Md€), puis ont crû depuis 2017.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Dépenses budgétaires et fiscales 2012-2019 (Md€)
 
@@ -1570,7 +1495,6 @@ En 2019, tirant les conclusions des Assises des outre-mer, la mission voit ses c
 Malgré son intitulé, la mission Outre-mer ne représente en 2019 qu’une part très relative de la politique de l’État outre-mer (11,2 % des CP) telle que recensée dans le document de politique transversale (DPT).
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION OUTRE-MER 79 -->
 
 Schéma n° 2 : Analyse de la fragmentation budgétaire
 
@@ -1587,7 +1511,6 @@ En premier lieu le DPT a plus que doublé entre 2010 et 2019 pour atteindre prè
 Par ailleurs, le travail d’élaboration nécessite une coordination interministérielle que le ministère des outre-mer, chef de file, peine à mettre en œuvre. Ainsi en 2019, à la date où le DPT 2020 aurait dû être transmis à la direction du budget, plus d’une vingtaine de contributions faisaient défaut. Ce retard se justifie en partie en raison des derniers arbitrages sur les orientations et les crédits contenus dans les différents projets annuels de performance concernés. Par ailleurs, quelques opérateurs n’ont pas contribué au recensement de l’effort financier outre-mer et le DPT 2020 ne recense pas les contributions des opérateurs en 2018 alors que les précédentes versions des DPT le faisaient.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Le ministère des outre-mer reconnaît que l’envoi tardif des contributions a un impact majeur sur la qualité de la production du document.
 
@@ -1602,7 +1525,6 @@ En ce qui concerne les dépenses fiscales, le DPT ne recense aucune des dépense
 Enfin, il semble nécessaire de rappeler, comme le précise le ministère des outre-mer, que les crédits inscrits dans le DPT ne traduisent pas le « coût des outre-mer », mais la mise en œuvre budgétaire des politiques publiques conduites par l’État dans les outre-mer. Ces données agrégées n’ont pas pour objectif de permettre une comparaison avec la métropole, aucune autre partie du territoire national n'ayant d’ailleurs une comptabilité des dépenses de l’État réalisées sur son territoire. Par analogie, la comparaison entre les différents territoires outre-mer est sujette à de nombreux biais et risques méthodologiques.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION OUTRE-MER 81 -->
 
 ### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1660,7 +1582,6 @@ Guyane, référé du 1er juillet 2019, https://www.ccomptes.fr/fr/publications/l
 ** recommandations faisant partie du référé n°2017-2207 du 19 juillet 2017
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION OUTRE-MER 85 -->
 
 ### Annexe n° 3 : Rapport du CBCM sur le mode de pilotage de la DGOM et l’établissement de ses prévisions budgétaires - Synthèse des recommandations (décembre 2019)
 
@@ -1677,7 +1598,6 @@ Recommandation n°5 : Étudier la faisabilité d'une simplification de la cartog
 Recommandation n°6 : Mettre en œuvre un dispositif de contrôle interne pour s'assurer que la soutenabilité du P123 ne soit pas détournée au niveau local pour mettre en œuvre des dispositifs portés par d'autres programmes budgétaires.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Recommandation n°7 : Comme le propose la DGOM, réformer le pilotage des crédits destinés au logement pour n'inclure dans la programmation que des projets « matures ».
 
@@ -1696,7 +1616,6 @@ Recommandation n°13 : Concentrer au 1er trimestre les décisions de lancement d
 Recommandation n°14 : Au vu de l'enjeu que représentent les restes à payer pour le programme, mettre en place une action de contrôle interne dédiée visant à s'assurer chaque année de la réalité de ces restes à payer et de l'exactitude de l'échéancier de décaissement.
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION OUTRE-MER 87 -->
 
 Recommandation n°15 : Au vu de l'enjeu que représentent les restes à payer pour le programme, assurer une rédaction des projets de convention permettant de définir précisément les critères d'extinction d'un reste à payer avant solde, et encadrer très précisément les modalités de paiement des projets de convention afin de déterminer le plus précisément possible l'échéancier de paiement et les dates limites de paiement.
 
@@ -1707,7 +1626,6 @@ Recommandation n°17 : Identifier les risques budgétaires au sein de la mission
 Recommandation n°18 : Au vu du décret d'attribution de la ministre des Outre-mer, et notamment de son autorité sur le secrétariat général du ministère de l'intérieur, envisager la possibilité de bénéficier de davantage d'expertise et de services du secrétariat général du ministère de l'intérieur en matière de contrôle interne financier, d'achats ou de programmation immobilière.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 <!-- tableau id=p088-t206 pages=88 -->
 - **Titre** : Annexe n° 4 : Table des sigles
@@ -1740,7 +1658,6 @@ Recommandation n°18 : Au vu du décret d'attribution de la ministre des Outre-m
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION OUTRE-MER 89 -->
 
 LFSS Loi de financement de la Sécurité sociale
 

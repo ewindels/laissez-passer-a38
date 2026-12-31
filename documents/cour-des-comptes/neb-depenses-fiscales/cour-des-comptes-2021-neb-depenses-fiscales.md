@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ### Infographies
 
@@ -49,7 +48,6 @@ errata: []
 Source : PLF pour 2021 et 2022 et DLF, retraitement Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: LES DEPENSES FISCALES 3 -->
 
 ### Synthèse
 
@@ -72,7 +70,6 @@ Le dépassement continu du plafond (indicatif) de dépenses fiscales avant 2018 
 Par ailleurs, l’organisation de conférences fiscales devait également permettre de concourir à l’objectif  : la discussion conjointe des crédits budgétaires et des dépenses fiscales devait assurer une cohérence entre ces deux leviers d’intervention publique et, dans un souci de rationalisation, conduire à la suppression d’un certain nombre de dispositifs.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Les résultats des conférences fiscales en 2021 sont à nouveau décevants.
 
@@ -85,7 +82,6 @@ Le pilotage des dépenses fiscales est lacunaire et souffre d’un défaut d’a
 La mise en œuvre de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques sera l’occasion d’améliorer la transparence et l’information relatives aux dépenses fiscales par la création d’un état nouveau pour chaque mission. L’article 25 de cette loi prévoit notamment l’élaboration d’un programme annuel d’évaluation des dépenses fiscales, qui doit figurer dans le Tome II de l’annexe d’évaluation des Voies et Moyens du PLF. La Cour recommande d’inscrire ce programme annuel dans un cadre pluriannuel fixé par la prochaine loi de programmation des finances publiques.
 
 <!-- p. 5 -->
-<!-- entete-page: LES DEPENSES FISCALES 5 -->
 
 ## Recommandation
 
@@ -102,7 +98,6 @@ La Cour formule trois recommandations au titre de l’année 2021 :
 \3. Élaborer un programme d’évaluation des dépenses fiscales à mettre en œuvre au cours de la prochaine loi de programmation des finances publiques, en vue d’en réduire le nombre et leur impact sur les recettes publiques  (recommandation reformulée).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ### Sommaire
 
@@ -135,12 +130,10 @@ La Cour formule trois recommandations au titre de l’année 2021 :
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LES DEPENSES FISCALES 7 -->
 
 II - Récapitulatif des recommandations formulées au titre de la gestion 2021 ...............................................................................................................55
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -155,7 +148,6 @@ Les 471 dispositions fiscales dérogatoires recensées dans l’annexe au PLF po
 [^1]: 1 À l’exception de celles jugées non chiffrables. 2 Elles le seront pour la troisième et dernière fois dans le PLF pour 2023.
 
 <!-- p. 9 -->
-<!-- entete-page: LES DEPENSES FISCALES 9 -->
 
 # En 2021 une deuxième année
 
@@ -176,7 +168,6 @@ Le coût estimé des dépenses fiscales s’établit à 3,7 % du PIB en 2021, le
 [^3]: 3 Chiffrage PLF pour 2021 déflaté par l’indice des prix à la consommation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t243 pages=10 -->
 - **Titre** : Tableau n° 1 :  Coût des dépenses fiscales depuis 2013
@@ -203,7 +194,6 @@ Le CICE a fait l’objet d’évaluations régulières, dont la dernière a ét�
 [^4]: 4 Article 86 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018
 
 <!-- p. 11 -->
-<!-- entete-page: LES DEPENSES FISCALES 11 -->
 
 En comptabilité nationale5, le coût du CICE, concernant à la fois l’impôt sur le revenu et l’impôt sur les sociétés, continue à diminuer et est estimé à 1,1 Md€ pour 2021. Il devrait atteindre 1,0 Md€ en 20226.
 
@@ -233,7 +223,6 @@ Après une relative stabilité en 2014 et 2015, la hausse du coût des dépenses
 [^5]: 5 Le CICE est enregistré en comptabilité nationale dès la naissance de la créance déclarée par les entreprises, mais n'est pris en compte par la comptabilité budgétaire que lors de la consommation effective de cette créance, qui peut être réalisée sur plusieurs années et pèse donc toujours sur le solde budgétaire. 6 Source : DGFiP – bureau GF3C.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Hors CICE, les dépenses fiscales ont progressé de 11,4 Md€ depuis 20147, soit 15,8 % en valeur nominale sur la période.
 
@@ -265,7 +254,6 @@ Dans le détail : le coût de 98 dépenses fiscales a diminué entre 2020 et 202
 [^7]: 7 Cette variation ne tient pas compte des absences de chiffrage ou des éventuels effets de périmètre. 8 Les chiffres mentionnés ci-dessous ne tiennent pas compte des absences de chiffrage ou des éventuels effets de périmètre.
 
 <!-- p. 13 -->
-<!-- entete-page: LES DEPENSES FISCALES 13 -->
 
 - l’abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites (n° 120401) a vu son coût baisser de 373 M€, en lien avec la réforme du barème de l’impôt sur le revenu, mais également pour des raisons techniques liées à la prévision (absence de certaines données utiles aux simulations) ;
 
@@ -290,7 +278,6 @@ Dans le détail : le coût de 98 dépenses fiscales a diminué entre 2020 et 202
 - le coût de l’application aux départements d’Outre-Mer de la taxe spéciale de consommation à la place de la taxe intérieure de consommation sur les produits énergétiques (n° 800401) a augmenté de 225 M€, en raison de la reprise de l’activité économique.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ### II - En PLF pour 2022, une révision à la hausse pour l’année 2021 de 4,4 Md€ du montant prévisionnel des dépenses fiscales
 
@@ -315,7 +302,6 @@ Pour l’année 2019, le chiffrage du coût définitif en PLF pour n + 2 a augme
 En revanche, pour l’année 2020, le chiffrage du coût définitif en PLF pour n + 2 du coût des dépenses fiscales a augmenté de 3,6 Md€ comparé à l’estimation n +1, soit une estimation finale de 2,7 Md€ supérieure au chiffrage du PLF pour 2020. La révision du coût des dépenses fiscales pour 2020 dans le PLF pour 2022 à hauteur de + 3,6 Md€ s’explique par des changements de méthode, à hauteur de 1,7 Md€, par des écarts de prévision, à hauteur de + 1,7 Md€9, et par des mesures nouvelles, à hauteur de + 0,2 Md€10.
 
 <!-- p. 15 -->
-<!-- entete-page: LES DEPENSES FISCALES 15 -->
 
 <!-- tableau id=p015-t245 pages=15 -->
 - **Titre** : Tableau n° 4 : Le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2018, 2019, 2020, 2021 et 2022
@@ -339,7 +325,6 @@ En PLF pour 2022, 43 dépenses fiscales concernent la TVA, dont 39 ont un coût 
 [^9]: 9 L’écart de prévision résulte de la révision à la hausse du coût de certaines dépenses fiscales (+0,9 Md€ au titre du crédit d’impôt recherche, +0,4 Md€ au titre de l’exonération d’IS en faveur des SIIC et de leurs filiales, +0,2 Md€ au titre de la réduction d’impôt sur les bénéfices pour les dons faits par des entreprises) non entièrement compensées par la révision à la baisse du coût de certaines dépenses fiscales (-0,3 Md€ au titre du taux de TVA de 10 % dans le secteur du logement locatif social, -0,2 Md€ au titre du tarif réduit de TICPE sur le gazole utilisé comme carburant par les véhicules routiers de transport de marchandises d’au moins 7,5 tonnes). 10 Exonération d’impôt sur les bénéfices des aides versées par le fonds de solidarité ou dégrèvement exceptionnel de CFE au titre de 2020 pour les entreprises relevant de secteurs particulièrement touchés par la crise sanitaire. 11 Il s’agit des dépenses fiscales n°730227 (taux de 5,5 % dans le secteur social et médico-social) et n°730228 (Taux de 5,5 % applicable aux importations d’œuvres d’art, d’objets de collection, y compris en provenance d’autre État-membre de l’Union européenne et pour les livraisons d’œuvres d’art effectuées par leur auteur ou ses ayants droits – taux de 10 % applicable aux livraisons d’œuvres d’art effectuées à titre occasionnel par les personnes qui les ont utilisées pour les besoins de leurs exploitations et chez qui elles ont ouvert droit à déduction de la TVA) 12 Il s’agit des dépenses fiscales n°710101 (exonération de transports maritimes de personnes et de marchandises en Guadeloupe, en Martinique et à La Réunion) et
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Hors dynamisme spontané des dépenses fiscales, les mesures nouvelles adoptées par voie d’amendement lors de l’examen du PLF pour 2021 augmentent leur coût de + 0,256 Md€. Par ailleurs, les amendements au projet de loi de finances rectificative pour 2021 majorent ces estimations de + 0,508 Md€, portant le total des ajustements par amendements à + 0,764 Md€ pour l’année 2021.
 
@@ -354,7 +339,6 @@ Pour 2021, la révision à la hausse de 4,4 Md€ du coût global des dépenses 
 n°710108 (exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes effectuant une croisière)
 
 <!-- p. 17 -->
-<!-- entete-page: LES DEPENSES FISCALES 17 -->
 
 - des mesures nouvelles adoptées depuis 2020, à hauteur de + 3,3 Md€ : notamment, l’exonération d’impôt sur les bénéfices des aides versées par le fonds de solidarité (+ 2,5 Md€) et le report de la suppression du tarif réduit de TICPE sur le gazole non routier au 1er janvier 2023 (+ 0,6 Md€).
 
@@ -387,7 +371,6 @@ Md€.
 - 0,002 Md€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - Les changements de méthode opérés dans le tome II du Voies et moyens annexé au PLF pour 2022 ont engendré un coût de 1,7 Md€ (cf. tableau en annexe n°1). L’écart dû aux changements de méthode résulte du travail annuel de la DLF qui examine la pertinence et la fiabilité des méthodes utilisées afin d’améliorer la qualité et l’exhaustivité des chiffrages. C’est également le travail qu’elle mène lorsque le chiffrage de certaines dépenses fiscales lui est transféré au sein de la DGFiP. C’est à ce titre que certaines améliorations ont été apportées au chiffrage des dépenses fiscales relatives à des taux réduits de TVA dans le sens d’une amélioration de l’exhaustivité du périmètre à retenir13; disponibilité de nouvelles données déclaratives fiscales permettant de chiffrer pour la première fois certaines dépenses fiscales (taxation à l’IS au taux de 10% des revenus issus de certains actifs de propriété industrielle à hauteur de 0,8 Md€ par exemple).
 
@@ -404,7 +387,6 @@ En conséquence, 18 dépenses fiscales ont été revues à la baisse pour un mon
 [^13]: 13 Les dépenses concernées sont les n° 710103, et730222. 14 Pour mémoire, les impacts définitifs de la crise sanitaire sur le total des dépenses fiscales pour l’année 2021 ne seront connus qu’une fois que l’ensemble des données déclaratives et comptables liées à l’exercice 2021 seront remontées à la DGFiP dans le courant de l’année 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: LES DEPENSES FISCALES 19 -->
 
 ##### C - Un seul facteur de révision à la baisse avec l’évolution spontanée des dépenses fiscales
 
@@ -421,7 +403,6 @@ L’estimation du coût de 111 dépenses fiscales a été revue à la hausse en 
 -À l’inverse, l’estimation du coût de 81 dispositifs a été revue à la baisse en raison d’évolutions spontanées, pour un total de 4,448 Md€. Les principales révisions concernent : - l’exonération de la taxe d’habitation en faveur des personnes âgées, handicapées ou de condition modeste (n° 70101) dont l’évaluation du coût pour 2021 a été revue à la baisse de 1,944 Md€ pour conduire à son extinction ; - le crédit d’impôt en faveur de la compétitivité et de l’emploi (n° 210324) avec un coût estimé en PLF pour 2021 à 8,027 Md€ revu en PLF pour 2022 à 7,035 Md€, soit une baisse de 0,992 Md€ ; - le taux de 10 % de TVA dans le secteur du logement social pour les opérations qui ne sont pas éligibles au taux réduit de 5,5 % (n° 730210) estimée en PLF pour 2021 à 1,190 Md€ et en PLF pour 2022 à 0,885 Md€, soit une baisse de 0,305 Md€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La fiabilité des méthodes de chiffrage est par ailleurs limitée comme les développements précédents l’ont montré et comme l’illustre ci-après le point 2.1.2.
 
@@ -447,7 +428,6 @@ Le coût des dépenses fiscales est particulièrement concentré : les 15 premie
 [^15]: 15 Sont considérées comme n’ayant pas d’impact budgétaire les dépenses fiscales dont le coût est nul (notées « 0 ») ou n’ayant pas d’incidence (notées « - »).
 
 <!-- p. 21 -->
-<!-- entete-page: LES DEPENSES FISCALES 21 -->
 
 <!-- tableau id=p021-t185 pages=21 -->
 - **Titre** : Tableau n° 6 : Les 15 principales dépenses fiscales en 2021 (M€)
@@ -482,7 +462,6 @@ Le coût des dépenses fiscales est particulièrement concentré : les 15 premie
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En 2021, 27 dépenses fiscales16 sur les 471 recensées étaient d’un montant supérieur ou égal à 1 Md€ (ce chiffre était de 26 en 2020 et en 2019). Le coût global de ces mesures est chiffré à 61,8 Md€ en 2021 dans le PLF pour 2022.
 
@@ -541,7 +520,6 @@ La mission Économie compte 68 dispositifs. Leur montant prévisionnel pour 2021
 [^16]: 16 Les 15 principaux dispositifs sont recensés dans le tableau n°6. Les douze dispositifs suivant en montant sont recensés en annexe 3. 17 A l’inverse, certaines missions ne comportent aucune mesure. D’autres un nombre réduit, au coût faible. Ainsi, la seule dépense fiscale de la mission Aide publique au développement est celle du programme 110, qui prévoit un prélèvement libératoire à taux réduit sur les produits de placement à revenus fixes abandonnés dans le cadre d'un mécanisme d'épargne solidaire (n° 140308). Elle est estimée à moins de 0,5 M€ en 2021 (montant stable depuis 2013).
 
 <!-- p. 23 -->
-<!-- entete-page: LES DEPENSES FISCALES 23 -->
 
 Certaines missions comptent peu de dépenses fiscales, mais leur coût est très concentré sur quelques dispositifs. Ainsi, la mission Recherche et enseignement supérieur ne compte que 10 dépenses fiscales, mais leur coût est estimé à 7,4 Md€ pour 2021, du fait de l’importance du crédit impôt recherche (CIR) rattaché au programme budgétaire 172-Recherches scientifiques et technologiques pluridisciplinaires. Ce dispositif, chiffré à 6,5 Md€, représente à lui seul près de 89 % du montant total des dépenses fiscales affectées à titre principal à la mission et environ 91 % des dépenses budgétaires du programme 172.
 
@@ -550,7 +528,6 @@ Certaines missions comptent peu de dépenses fiscales, mais leur coût est très
 Plusieurs missions connaissent sur longue période une augmentation continue. Ainsi, pour la mission Sport, jeunesse et vie associative, le coût total des dépenses fiscales s’élevait à 1,30 Md€ en 2009 et est estimé à 3,4 Md€ en 2021, soit une hausse de 158 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t198 pages=24 -->
 - **Titre** : Tableau n° 7 : Coût total par mission dont le montant des dépenses fiscales est supérieur à 1 Md€ en 2021 (PLF pour 2022)
@@ -578,7 +555,6 @@ Plusieurs missions connaissent sur longue période une augmentation continue. Ai
 Trois impositions concentrent l’essentiel des mesures. Dans le PLF pour 2022, les dispositifs associés à la TVA, à l’IR et à l’IS représentent 87,4 % du montant de l’ensemble des dépenses fiscales pour 2021, tandis que les dépenses associées à tous les autres impôts (TICPE, impôts locaux et autres) représentent pour leur part moins de 13 % du total. L’IR et l’IS concentrent à eux seuls 67,6 % du montant de l’ensemble des dépenses fiscales.
 
 <!-- p. 25 -->
-<!-- entete-page: LES DEPENSES FISCALES 25 -->
 
 ###### Graphique n° 4 : Dépenses par impôt en 2021 (Md€)
 
@@ -632,7 +608,6 @@ Par ailleurs, la multiplication des dépenses fiscales sur ces impôts pose des 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### C - De nombreuses dépenses fiscales d’un faible coût et hétérogènes
 
@@ -653,7 +628,6 @@ Ainsi, lorsque que la mesure fiscale dérogatoire n’a entraîné aucun coût b
 En témoigne l’exemple de deux dépenses fiscales du programme 145 Épargne qui sont évaluées à moins de 0,5 M€ depuis plus de dix ans et que l’administration18 n’envisage pas de supprimer ou de déclasser pour des raisons d’affichage. De même, l’exonération des revenus patrimoniaux des établissements publics scientifiques pour leurs revenus fonciers agricoles et mobiliers (n ° 300201), rattachée au programme 142 Enseignement supérieur et recherches agricoles et créée en 1948, est indiquée comme étant « non chiffrable » et le nombre de ses bénéficiaires est « inconnu », depuis l’instauration du Tome II Voies et moyens.
 
 <!-- p. 27 -->
-<!-- entete-page: LES DEPENSES FISCALES 27 -->
 
 La Cour recommande en conséquence de profiter des conférences fiscales pour étudier la possibilité de supprimer la soixantaine de dépenses fiscales dont le coût est très faible ou nul.
 
@@ -662,7 +636,6 @@ Recommandation n°1 : Dans le cadre des conférences fiscales, étudier systéma
 [^18]: 18 La Direction générale du Trésor n’envisage pas leur suppression au motif que l’exonération des plus-values réalisées à l'occasion de la cession ou du rachat de parts de fonds communs de placement à risques sous certaines conditions (DF n° 150706) « permet de renforcer la compétitivité des fonds de capital investissement » et l’application d'un abattement d'assiette proportionnel de 20 % aux contrats d'assurance-vie en unités de compte dénommés "vie-génération" dont les actifs sont investis en partie dans le logement social ou intermédiaire, l'économie sociale et solidaire, le capital-risque ou dans des entreprises de taille intermédiaire (DF n° 580103) « contribuerait à l'objectif de mobilisation d'une épargne privée vers certains investissements ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 # Des dépenses fiscales qui ne sont pas
 
@@ -683,7 +656,6 @@ Les dépenses fiscales souffrent d’un défaut de pilotage et d’appropriation
 La LPFP pour 2014-2019 prévoyait un double plafonnement indicatif, en montants, du coût total des dépenses fiscales et des crédits d’impôt19. Au cours des trois exercices couverts, il a été systématiquement dépassé, sans qu’aucune mesure correctrice n’ait été adoptée.
 
 <!-- p. 29 -->
-<!-- entete-page: LES DEPENSES FISCALES 29 -->
 
 La LPFP 2018-2022 rompt avec cette logique : son article 20 fixe aussi un plafond annuel, mais exprimé en pourcentage, défini comme le rapport entre le coût annuel des dépenses fiscales et la somme des recettes fiscales du budget général nettes des remboursements et dégrèvements et des dépenses fiscales. Ce rapport ne peut excéder 28 % pour les années 2018 et 2019, 27 % pour 2020, 26 % pour 2021 et 25 % pour 2022.
 
@@ -710,7 +682,6 @@ Cet indicateur est quasi inopérant pour un pilotage des dépenses fiscales. En 
 [^19]: 19 Article 19 : I. Le montant annuel des dépenses fiscales ne peut excéder 80,6 milliards d'euros en 2015, 81,8 milliards d'euros en 2016 et 86 milliards d'euros en 2017. En vue de l'appréciation du respect de cette orientation pluriannuelle, le calcul de la variation de ce montant d'une année sur l'autre comprend exclusivement l'incidence de la croissance spontanée et des créations, modifications et suppressions des dépenses mentionnées au premier alinéa du présent I. 20 Chiffrage définitif en PLF 2022. 21 Pour rappel, en valeur absolue, le montant annuel des dépenses fiscales prévu en LPFP 2014-2019 ne pouvait excéder 80,6 Md€ en 2015, 81,8 Md€ en 2016 et 86 Md€ en 2017. Les montants des dépenses fiscales ont été, dans le cadre de l’actuelle LPFP, bien supérieurs : 99 Md€ en 2018, 99,9 Md€ en 2019, 92,7 Md€ en 2020 et 90,3 Md€ en 2021, la baisse étant principalement due à l’extinction du CICE.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### B - Des efforts pour améliorer la fiabilité du chiffrage des dépenses fiscales
 
@@ -731,7 +702,6 @@ Le chiffrage des dépenses fiscales se heurte de plus à des enjeux d’assiette
 La DLF détermine la qualité du chiffrage au moyen de l’indicateur de fiabilité portant pour chaque dépense fiscale sur la première année chiffrée. Ainsi, la fiabilité de l’estimation est précisée depuis le PLF pour 2006. Cette indication de fiabilité permet de traduire de manière graduée les limites méthodologiques rencontrées lors du chiffrage, liée notamment à la nature et la qualité des données disponibles.
 
 <!-- p. 31 -->
-<!-- entete-page: LES DEPENSES FISCALES 31 -->
 
 Malgré ces précisions méthodologiques, le caractère approximatif du chiffrage des dépenses fiscales nuit à la qualité de l’information délivrée22. En outre, le coût total des dépenses fiscales recensé dans les annexes des projets de loi de finances ne tient pas compte des dispositifs qui, notés « epsilon », ne sont pas supposés excéder 0,5 M€ par an - pour un coût pour les finances publiques non déterminé. Le PLF pour 2022 en identifie 49 pour 2020 (chiffres définitifs après que le PLF pour 2021 en avait identifié 52 pour 2020), 49 pour 2021 et 51 pour 2022.
 
@@ -744,7 +714,6 @@ Source : Cour des comptes d’après PLF Tome II, Voies et moyens depuis 2011 NB
 [^22]: 22 Dans son rapport d’août 2019 sur les méthodes de chiffrage des dépenses fiscales, l’IGF note que « peu maîtrisées dans leur dynamisme, les dépenses fiscales font, dans tous les pays, l’objet d’un chiffrage individuel et agrégé de moins bonne qualité que les dépenses budgétaires, et reposent sur des techniques d’estimation plus ou moins sophistiquées. Ainsi le chiffrage individuel est-il généralement restreint à la mesure du coût fiscal immédiat de la mesure, indépendamment des ajustements comportementaux des bénéficiaires ou des interactions entre dispositifs. Le chiffrage agrégé est quant à lui délicat à déterminer, compte tenu des effets de substitution entre dispositifs, ce qui conduit certains pays, comme les États-Unis, à ne pas présenter de coût agrégé des dépenses fiscales. S'ajoute à cela l’hétérogénéité des données utilisées en appui des exercices de chiffrage, qui peut en moduler la fiabilité selon qu’il s'agit de données fiscales, professionnelles, associatives ou encore d'enquêtes statistiques ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les modifications des systèmes applicatifs ou les suppressions de formulaire peuvent avoir des conséquences sur la qualité du chiffrage de certaines dépenses fiscales. Ainsi, pour 2019, un changement d’application informatique de la DGFiP concernant les dépenses fiscales relatives aux droits d’enregistrement et de timbre, n’a plus permis, pour ces dix dépenses fiscales, d’indiquer le fondement juridique et donc d’obtenir les données afférentes. Depuis, la DGFiP a démarré en 2021 un projet d'informatisation des déclarations, « e-Enregistrement » qui vise à déployer une offre de services en ligne de l’enregistrement à destination des particuliers, des notaires et des entreprises. Ainsi l'offre de déclarations des dons manuels sans donation antérieure est disponible sur le site impots.gouv.fr depuis le 30 juin 2021 pour les dons non payants et depuis le 14 octobre 2021 pour les dons payants23. Le déploiement des briques de cette plateforme est progressif et se poursuivra jusqu’en 2024. Ce nouvel instrument permettra ainsi d’obtenir à nouveau une bonne qualité de chiffrage de ces dépenses fiscales.
 
@@ -757,7 +726,6 @@ Il reste un nombre important de dépenses fiscales non chiffrées parfois en l�
 [^23]: 23 https://www.impots.gouv.fr/portail/node/14217 24 Ainsi pour la DLF, le caractère non chiffrable d’une dépense pour une prévision n’implique pas la faiblesse ou la nullité du montant de celle-ci, l’administration reprend, lorsqu’il existe, le dernier montant chiffré pour établir sa prévision.
 
 <!-- p. 33 -->
-<!-- entete-page: LES DEPENSES FISCALES 33 -->
 
 Recommandation n° 2 : À défaut d’autres sources d’information permettant de la chiffrer, prévoir une obligation déclarative pour chaque dépense fiscale nouvelle concernant l’impôt sur le revenu et l’impôt sur les sociétés (recommandation réitérée).
 
@@ -808,7 +776,6 @@ Source : PLF pour 2022, retraitement Cour des comptes. Données en exécution 20
 Les dépenses fiscales dont le coût est le plus élevé ne sont pas systématiquement les mieux connues. À titre d’exemple, le nombre de bénéficiaires de l’exonération de l’impôt sur le revenu des rémunérations versées à raison des heures supplémentaires et complémentaires (n° 120146) n’est pas renseigné, alors que son coût atteint 2,1 Md€ en 2021. Il en est de même pour le taux de TVA de 10 % pour la restauration commerciale (n° 730221), qui représente plus de 3,2 Md€ en 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Outre les 53 dépenses fiscales ne comptant aucun bénéficiaire, un nombre significatif de dispositifs ne concernent qu’un nombre très réduit de bénéficiaires pour un coût très faible, ce qui pose la question de la pertinence de la mesure. Par exemple, l’exonération de cotisation foncière des entreprises en faveur des établissements existants ou créés dans les ZFU créées en 1996) n’a bénéficié qu’à 18 entreprises en 2021, pour un coût inférieur à 0,5 M€. De même, la réduction d'impôt sur le revenu à raison des intérêts perçus au titre du différé de paiement accordé à des exploitants agricoles (n° 110239), dont le coût est également inférieur à 0,5 M€, n’a bénéficié qu’à 10 ménages.
 
@@ -821,7 +788,6 @@ Ainsi, lorsque que la dépense fiscale ne concerne aucun bénéficiaire, voire u
 Onze conférences fiscales se sont tenues en 2021 (soit deux de moins qu’en 2020 et le même nombre qu’en 2019), réunissant notamment la direction générale du trésor, la direction de la législation fiscale, la direction du budget et les représentants des ministères de l’agriculture et de l’alimentation, de la mer, de la transition écologique, des outre-mer, de l'intérieur, de l'économie, des finances et de la relance, de la culture, des sports, de l'agriculture et de l'alimentation, du travail, de l’emploi et de l’insertion, de l’éducation et de la jeunesse et de l’enseignement supérieur, de la recherche et de l’innovation. Les ministères de l'Europe et des affaires étrangères, de la justice et de la solidarité et de la santé n'ayant aucune nouvelle mesure fiscale en préparation lors de l'appel de texte, les conférences fiscales avec ces ministères ne se sont pas tenues.
 
 <!-- p. 35 -->
-<!-- entete-page: LES DEPENSES FISCALES 35 -->
 
 ###### Les conférences fiscales
 
@@ -846,7 +812,6 @@ Les cycles de conférences budgétaires et fiscales ont fait l’objet d’une p
 En 2021, afin d’enrichir la réflexion sur les dépenses fiscales, la direction du budget et la direction générale du Trésor ont ainsi été sollicitées début avril par la DLF sur une large sélection de dépenses fiscales, afin de faciliter d’éventuelles propositions de suppression. Les deux directions précitées ont également été informées de la sélection des dispositifs proposés à la suppression par la DLF et les ministères concernés. Enfin, après analyse par la DLF, certaines propositions émanant de ces directions ont également été examinées pendant la tenue des conférences fiscales. Une attention particulière a été portée sur les dépenses fiscales qui pourraient être transformées en dépenses budgétaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Par ailleurs, les conférences de performance25 ont été l’occasion, cette année, d’analyser les éléments de diagnostic produits par les ministères porteurs de programme et le résultat des évaluations récentes de dépenses fiscales, de définir les besoins en la matière et, le cas échéant, de fixer des objectifs plus précis et des indicateurs enrichis.
 
@@ -865,7 +830,6 @@ L’article 10 du PLF pour 2022, visant à simplifier la législation fiscale, p
 [^25]: 25 Conformément à l’article 7 de la LOLF, le dialogue de performance vise à déterminer, pour chaque programme, « des objectifs précis, définis en fonction de finalités d'intérêt général, ainsi que des résultats attendus et faisant l'objet d'une évaluation ».
 
 <!-- p. 37 -->
-<!-- entete-page: LES DEPENSES FISCALES 37 -->
 
 -l’exonération d’impôt sur le revenu des intérêts des sommes inscrites sur un compte épargne d'assurance pour la forêt (CEAF) ouverts jusqu'au 31 décembre 2013 ; - l’exonération d’impôt sur le revenu ou d’impôt sur les sociétés, plafonnée à 61 000 € de bénéfice, pour les entreprises qui exercent une activité en zones franches urbaines (ZFU) ; - l’exonération, sur agrément, des bénéfices réinvestis dans l'entreprise pour les sociétés de recherche et d'exploitation minière dans les départements d'outre-mer ; - l’exonération d’impôt sur les sociétés des bénéfices réalisés, au cours des 24 mois suivant leur création, par les sociétés créées entre le 1er juillet 2007 et le 31 décembre 2021 pour reprendre une entreprise ou des établissements industriels en difficulté. - Cette suppression, et celles des exonérations d’impôts locaux associées, découle de l’évaluation conduite par l’inspection générale des finances conformément à l’article 144 de la loi de finances pour 2021, qui conclut à l’inefficacité de ce dispositif. - Au titre de la LFI pour 2021, deux dépenses fiscales ont été supprimées (conformément à l’article 17 du PLF pour 2021) : - l'exonération d'impôt sur le revenu et de cotisations ou contributions sociales des sommes perçues par les lauréats du concours "French Tech Ticket" (dépense fiscale n° 190211, article 66 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021) ; - l'exonération de taxe intérieure de consommation pour les huiles végétales pures utilisées comme carburant agricole ou pour l'avitaillement des navires de pêche professionnelle (dépense fiscale n° 800111, article 66 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021).
 
@@ -876,7 +840,6 @@ Malgré les efforts de concertation entre les différentes directions du minist�
 Au-delà du sujet de la tenue des conférences fiscales, la question des évaluations et de leur suivi doit être approfondie :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 - les évaluations réalisées sont peu nombreuses et ne permettent pas, à de rares exceptions près, de nourrir utilement des discussions entre ministres ;
 
@@ -897,7 +860,6 @@ Or, les travaux d’évaluation des dépenses fiscales constituent l'un des prem
 Sur la base des recommandations du rapport de l’IGF, remis en juin 2019, un programme d’évaluation a été élaboré fin 2019, portant sur la période 2020 - 2023.
 
 <!-- p. 39 -->
-<!-- entete-page: LES DEPENSES FISCALES 39 -->
 
 ###### 1 - Une révision à la baisse de l’objectif d’évaluation dans les LPFP successives
 
@@ -912,7 +874,6 @@ Des LPFP successives, il résulte clairement que l’exigence législative d’�
 [^26]: 26 L’article 34 de la LPFP prévoit que chaque année, le Gouvernement transmet au Parlement, avant le dépôt du projet de loi de finances de l'année, la liste des huit dépenses fiscales les plus coûteuses parmi celles relatives à l'impôt sur le revenu et qui ne sont pas communes avec celles relatives à l'impôt sur les sociétés. Cette liste précise, pour chacune de ces dépenses, la distribution par décile de revenu du nombre de contribuables concernés pour les trois années précédentes. Cette liste est rendue publique dans un format permettant sa réutilisation.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### 2 - Des évaluations prévues qui ne sont que très partiellement réalisées
 
@@ -931,7 +892,6 @@ En outre, l’article 29 de la loi de finances pour 2020 prévoyait expressémen
 [^27]: 27 Production d’œuvres cinématographiques ou audiovisuelles, dépenses dans la création de jeux vidéos, dépenses de production exécutive en France d'œuvres cinématographiques. 28 Article 244 quater F du code général des impôts
 
 <!-- p. 41 -->
-<!-- entete-page: LES DEPENSES FISCALES 41 -->
 
 Par ailleurs, aux termes de l’article 29 de la loi de finances pour 2020, un rapport évaluant l'efficience des exonérations des impatriés, en indiquant notamment l'impact de ces dispositifs en termes d'attractivité du territoire français dans le contexte du Brexit, doit être remis avant le 30 septembre 2022.
 
@@ -948,14 +908,12 @@ D’autres contrôles, portant dans certains cas sur des dépenses fiscales à f
 [^29]: 29 Développement de l’offre de logement locatif intermédiaire par les investisseurs institutionnels, IDG et CGDD, avril 2021. 30 Dépense fiscale n° 200302 31 Un premier avis de synthèse avait été publié en mars 2019 par la CNEPI, sur la réforme du CIR de 2008. Cet avis conclut que cette réforme a atteint sa première cible : la croissance des dépenses de recherche et de développement de ses bénéficiaires dans une période pourtant marquée par la crise économique et la poursuite du mouvement de désindustrialisation de l’économie française. Toutefois, la CNEPI relève que ces
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 - s’agissant de la mission Solidarité, insertion et égalité des chances, outre le rapport sur le crédit d’impôt famille, une mission conjointe de l’IGF et l’IGAS a effectué au premier semestre 2021 une revue des dépenses socio-fiscales consacrées à la politique familiale, portant notamment sur le crédit d’impôt pour frais de garde des enfants âgés de moins de 6 ans (n° 110203) et la demi-part supplémentaire accordée aux contribuables vivant seuls et ayant eu à titre exclusif, en vivant seuls, la charge d’enfants pendant au moins 5 ans (n° 110102) ;
 
 études ne tiennent pas compte des effets indirects du CIR (effets de diffusion du savoir et autres interactions macroéconomiques, y compris en termes de recettes fiscales induites). 32 Dans sa note, « Évaluation de la réforme du Crédit d’Impôt Recherche de 2008 », la DG Trésor conclut que la réforme du CIR de 2008 aurait permis d’accroître l’activité de 0,5 point de PIB et de créer 30 000 emplois. À long terme, la réforme permettrait de rehausser l’activité de 0,8 point de PIB et de créer 60 000 emplois. Les effets sont toutefois longs à se matérialiser. 33 Le CIR est de 30% jusqu’à 100 M€ de dépenses de recherches puis de 5% au-delà. D’autres pays de l’OCDE ont instauré des plafonds à des niveaux nettement plus faibles (4 M€ en Allemagne par exemple).
 
 <!-- p. 43 -->
-<!-- entete-page: LES DEPENSES FISCALES 43 -->
 
 La revue des dépenses socio-fiscales en faveur de la politique familiale
 
@@ -974,7 +932,6 @@ A plus court terme, la mission a également identifié un certain nombre d’év
 [^34]: 34 Article 19 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - s’agissant de la mission Économie, l’IGF a remis en juillet 2021 un rapport d’évaluation de l’exonération d’impôt sur les sociétés des bénéfices réalisés, au cours des 24 mois suivant leur création, par les sociétés créées entre le 1er juillet 2007 et le 31 décembre 2021 pour reprendre une entreprise ou des établissements industriels en difficulté (n° 300111), dont le coût est estimé à 5 M€ en 2021. Le rapport préconise la suppression de ce dispositif, considéré comme complexe pour les repreneurs, très peu employé, très concentré sur certains secteurs et sur certaines régions et inadapté aux besoins des entreprises en difficulté. En outre, la mission n’a pas pu déterminer l’efficacité et l’efficience de la dépense fiscale, mais a relevé un fort risque d’effet d’aubaine. Le projet de loi de finances pour 2022 a donc proposé la suppression du dispositif, ainsi que des exonérations de taxe foncière sur les propriétés bâties, de cotisation foncière des entreprises et de cotisation sur la valeur ajoutée des entreprises qui y sont attachées.
 
@@ -991,7 +948,6 @@ En dépit des évaluations réalisées en 2021, de nombreuses dépenses fiscales
 - le taux réduit de TVA de 10 % pour la restauration commerciale (consommation sur place et vente à emporter en vue d'une consommation immédiate – n° 730221), dont le coût est estimé à 3 244 M€ en 2021 ;
 
 <!-- p. 45 -->
-<!-- entete-page: LES DEPENSES FISCALES 45 -->
 
 - le tarif réduit (remboursement) pour le gazole, le fioul lourd et les gaz de pétrole liquéfiés utilisés pour les travaux agricoles et forestiers (n° 800229), qui représente 1 420 M€ en 2021 ;
 
@@ -1008,7 +964,6 @@ Les dépenses fiscales en faveur de la Corse (mesures n° 730306, taux particuli
 Si deux tiers des dépenses fiscales évaluées en 2011 avaient obtenu des résultats insuffisants (soit un score de 0 ou 1), moins de 27 % de ces mesures ont disparu en 2019. Ainsi, si les dépenses fiscales inefficaces ou peu efficaces représentaient 40 Md€ en 2011, leur total s’élevait encore à 35 Md€ en 2019, pour 169 dispositifs. Des dépenses fiscales en faveur des 35 Cour des comptes, NEB 2018, mission Cohésion des territoires entreprises évaluées à « zéro » en 2011 n’ont en effet jamais fait l’objet d’une évaluation par les ministères responsables. C’est par exemple le cas de la mesure n° 800222 (TICPE : Tarif réduit de taxe intérieure de consommation pour le gazole utilisé comme carburant des véhicules de transport public collectif de voyageurs) dont le coût est évalué à 197 M€ en 2021, et qui était décrit par la Cour comme un dispositif à revoir36.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Par ailleurs, si la loi de finances pour 2020 prévoyait le bornage dans le temps d’un certain nombre de dépenses fiscales, cette démarche n’a pas été reconduite lors des exercices suivants.
 
@@ -1025,7 +980,6 @@ Aucun texte ne prévoit explicitement de classer les dépenses fiscales en fonct
 [^36]: 36 Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, septembre 2016.
 
 <!-- p. 47 -->
-<!-- entete-page: LES DEPENSES FISCALES 47 -->
 
 La Cour relève ainsi depuis plusieurs années que la cohérence entre les dépenses fiscales et les objectifs des programmes auxquels elles se rattachent n’est pas toujours assurée.
 
@@ -1040,14 +994,12 @@ De même, les exonérations des droits d'enregistrement pour les actes portant c
 [^37]: 37 Assurer la qualité de l'analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Des constats similaires se retrouvent dans la mission Écologie, développement et mobilité durables. Cette dernière recense 69 dépenses fiscales en 2021, relatives essentiellement à l’énergie, au climat, aux transports mais également au logement ou à la préservation des ressources naturelles. Or, faute de vision d’ensemble quant à leur impact, une part significative de ces dispositifs s’avère inefficace voire génère des effets contraires aux objectifs de la mission.
 
 fiscales, assurer l'efficacité du réseau international de la Direction générale du Trésor, assurer un traitement efficace du surendettement.
 
 <!-- p. 49 -->
-<!-- entete-page: LES DEPENSES FISCALES 49 -->
 
 Les dépenses fiscales défavorables à l’environnement
 
@@ -1064,7 +1016,6 @@ L’empilement des dépenses fiscales relatives au développement durable et à 
 [^38]: 38 Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, septembre 2016. 39 IGF-CGEDD, Green Budgeting : proposition de méthode pour une budgétisation environnementale, septembre 2019. 40 Conseil des prélèvements obligatoires, La fiscalité environnementale au service de l’urgence climatique, septembre 2019.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Par ailleurs, pour plus de la moitié des missions, le Tome II de l’annexe Voies et moyens indique qu’aucune dépense fiscale n’est rattachée à un indicateur de performance41. C’est notamment le cas pour plusieurs missions comportant pourtant un nombre élevé de dépenses fiscales, comme la mission Économie.
 
@@ -1077,7 +1028,6 @@ Par ailleurs, un certain nombre de dépenses fiscales relèvent de politiques pl
 [^41]: 41 La DLF signale toutefois qu’un indicateur de performance a été créé en PLF pour 2022 sur le Programme 176 (Police, gendarmerie, sécurité routière) pour participer à l’évaluation de l’efficacité de la dépense fiscale n° 120145 "Exonération de l’impôt sur le revenu de l’indemnité journalière d’absence temporaire versée aux personnels des compagnies républicaines de sécurité et aux gendarmes mobiles".
 
 <!-- p. 51 -->
-<!-- entete-page: LES DEPENSES FISCALES 51 -->
 
 Ces décalages traduisent l’absence d’intégration des mesures fiscales dans une politique globale et cohérente. Les analyses conduites par ailleurs par la Cour ont pu remettre en cause l’efficacité même de certaines dépenses fiscales, au regard des objectifs poursuivis.
 
@@ -1090,7 +1040,6 @@ Malgré l’accent mis sur l’évaluation dans le PLF pour 2020, la mise en œu
 Les nouvelles mesures introduites par la loi organique du 28 décembre 2021 réformant la LOLF, et en particulier, le renforcement des informations relatives aux dépenses fiscales dans la documentation budgétaire, en créant un état nouveau pour chaque mission (montant exécuté, nombre de bénéficiaires, écart entre la prévision et l’exécution pour chaque mission, liste des évaluations envisagées pour l’année) devraient conduire à une meilleure appropriation de ces mesures et donc à une consolidation de leur pilotage, permettant par là-même un renforcement de l’information du Parlement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 # Les recommandations de la Cour
 
@@ -1109,7 +1058,6 @@ En outre, la DLF souligne que la recommandation ne porte désormais plus que sur
 Toutefois, la Cour estime que la recommandation est insuffisamment mise en œuvre. En effet, le tome II du Voies et Moyens annexé au PLF pour 2022 dénombre encore 59 dispositifs ne concernant aucun bénéficiaire et 46 dépenses fiscales sans incidence budgétaire en 2022. Les résultats des conférences fiscales en matière de suppression de dispositifs sont en outre très limités. Elle réitère dès lors sa recommandation.
 
 <!-- p. 53 -->
-<!-- entete-page: LES DEPENSES FISCALES 53 -->
 
 Recommandation n° 2 : à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, formaliser des règles précises de définition et de modification du périmètre des dépenses fiscales soumises au plafond de la LPFP (recommandation maintenue).
 
@@ -1126,7 +1074,6 @@ Recommandation n° 3 : à défaut d’autres sources d’information permettant 
 La recommandation n° 3, introduite pour la première fois en 2019, prévoit d’assortir chaque création de dépense fiscale d’une obligation déclarative permettant ensuite leur chiffrage comme leur évaluation. La Cour a par ailleurs reformulé cette nécessité lors de la publication du référé relatif à la fiscalité des associations du 8 décembre 2020 en proposant de rétablir l’annexe à la déclaration de revenus détaillant la liste des associations bénéficiaires de dons ainsi que des montants accordés. En effet, pour améliorer l’évaluation, le suivi et le contrôle des dépenses fiscales, l’administration doit pouvoir disposer de données permettant la connaissance de ces dispositifs. Dans un souci d’efficacité, il a été proposé de limiter le champ de cette recommandation dans un premier temps aux nouvelles dépenses fiscales créées par le Gouvernement concernant l’impôt sur le revenu et l’impôt sur les sociétés (qui représentaient 69 % du montant des dépenses fiscales pour l’année 2019).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 La DLF considère que l’administration met déjà en œuvre tous les moyens dont elle dispose afin de procéder à un chiffrage du coût des dépenses fiscales. Elle rappelle que les données actuellement à disposition de l’administration fiscale ne permettent pas toujours de procéder au chiffrage des dispositifs. Cela nécessite alors de faire appel aux autres administrations concernées pour reconstituer les coûts à partir de données autres que fiscales, lorsque ces dernières sont disponibles et suffisamment fiables. Dans certains cas toutefois, aucune donnée disponible ne permet de procéder à une estimation ou à une simulation du coût de la dépense ; le coût de cette dernière est alors indiqué comme « non chiffrable ».
 
@@ -1143,7 +1090,6 @@ La recommandation n° 4, introduite en 2014 et reformulée depuis, invitait l’
 La DLF indique, comme lors des exercices précédents, que l’évaluation de l’efficacité et de l’efficience des dépenses fiscales relève avant tout de la responsabilité du ministère responsable de programme. Les seules données fiscales dont dispose, le cas échéant, la DLF, ne sont en effet pas suffisantes pour apprécier si les objectifs de politique publique poursuivis sont atteints.
 
 <!-- p. 55 -->
-<!-- entete-page: LES DEPENSES FISCALES 55 -->
 
 Elle partage toutefois le constat de la Cour concernant le manque d’éléments disponibles pour évaluer la contribution des dépenses fiscales aux objectifs de politique publiques poursuivis et souscrit à la recommandation de la Cour sur la nécessité de poursuivre la mise en œuvre du programme initié en 2020.
 
@@ -1160,7 +1106,6 @@ La Cour constate ainsi que sa recommandation n’a pas été mise en œuvre. Ell
 Au titre de l’exercice 2021, la Cour maintient trois de ses recommandations, dont deux en les reformulant.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 La Cour formule ainsi trois recommandations au titre de l’année 2021 :
 
@@ -1171,7 +1116,6 @@ La Cour formule ainsi trois recommandations au titre de l’année 2021 :
 \3. Élaborer un programme d’évaluation des dépenses fiscales à mettre en œuvre au cours de la prochaine loi de programmation des finances publiques, en vue d’en réduire le nombre et leur impact sur les recettes publiques  (recommandation reformulée).
 
 <!-- p. 57 -->
-<!-- entete-page: LES DEPENSES FISCALES 57 -->
 
 <!-- tableau id=p057-t213 pages=57 -->
 - **Titre** : Annexe n° 1 : Chiffrage des changements de méthode PLF 2022 (coût 2021)
@@ -1190,7 +1134,6 @@ La Cour formule ainsi trois recommandations au titre de l’année 2021 :
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t164 pages=58 -->
 | DFI | Impôt | Libellé de la mesure › 423-1 et suivants du code de l'action sociale et des familles › Déduction spécifique sur les revenus des logements loués sous | Coût 2021 › PLF 2021 | Coût 2021 › PLF 2022 | Coût 2021 › Ecart | Coût 2021 › Changements de méthode |
@@ -1209,7 +1152,6 @@ La Cour formule ainsi trois recommandations au titre de l’année 2021 :
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: LES DEPENSES FISCALES 59 -->
 
 <!-- tableau id=p059-t167 pages=59 -->
 | DFI | Impôt › Impôt sur le revenu | Libellé de la mesure › Déduction exceptionnelle de 40% en faveur des entreprises | Coût 2021 › PLF 2021 | Coût 2021 › PLF 2022 | Coût 2021 › Ecart | Coût 2021 › Changements de méthode |
@@ -1228,7 +1170,6 @@ La Cour formule ainsi trois recommandations au titre de l’année 2021 :
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t164 pages=60 -->
 | DFI | Impôt › Impôt sur le revenu | Libellé de la mesure › Déduction exceptionnelle en faveur de l’investissement des petites et moyennes entreprises (PME) de | Coût 2021 › PLF 2021 | Coût 2021 › PLF 2022 | Coût 2021 › Ecart | Coût 2021 › Changements de méthode |
@@ -1243,7 +1184,6 @@ La Cour formule ainsi trois recommandations au titre de l’année 2021 :
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: LES DEPENSES FISCALES 61 -->
 
 <!-- tableau id=p061-t167 pages=61 -->
 | DFI | Impôt › Autres | Libellé de la mesure › Réduction des émissions de CO2, ou de la puissance administrative, prises en compte dans le barème du | Coût 2021 › PLF 2021 | Coût 2021 › PLF 2022 | Coût 2021 › Ecart | Coût 2021 › Changements de méthode |
@@ -1255,7 +1195,6 @@ La Cour formule ainsi trois recommandations au titre de l’année 2021 :
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 #### Annexe n° 2 : Des taux réduits de TVA, non considérés comme des dépenses fiscales
 
@@ -1280,7 +1219,6 @@ La Cour formule ainsi trois recommandations au titre de l’année 2021 :
 [^42]: 42 Selon la méthodologie suivante : modèle de TVA de la direction générale du trésor, assis sur des données de comptabilité nationale 2019, vieillies et recalées en budgétaire après transfert aux administrations de sécurité sociale (ASSO) et aux administrations publiques locales (APUL)
 
 <!-- p. 63 -->
-<!-- entete-page: LES DEPENSES FISCALES 63 -->
 
 <!-- tableau id=p063-t166 pages=63 -->
 |  |
@@ -1300,14 +1238,12 @@ Pour mémoire, en PLF 2021, le périmètre de deux dépenses fiscales relatives 
 - n° 730214 anciennement relative aux taux de 10 % pour les services d'aide à la personne fournis à titre exclusif, ou à titre non exclusif pour celles qui bénéficient d'une dérogation à la condition d'activité exclusive selon l'article L. 7232-1-2 du code du travail, par des associations, des entreprises ou des organismes déclarés en application de l'article L. 7232-1-1 du même code, et dont la liste est fixée par décret et de 5,5 % pour les prestations de services exclusivement liées aux gestes essentiels de la vie quotidienne des personnes handicapées et des personnes âgées dépendantes qui sont dans l'incapacité de les accomplir, fournies par des associations, des entreprises ou des organismes déclarés en application de l'article L.7232-1-1 du même code, dont la liste est fixée par décret, à titre exclusif, ou à titre non exclusif pour celles qui bénéficient d'une dérogation à la condition d’activité exclusive selon l'article L.7232-1-2 du même code.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 L’examen du caractère incitatif de ces deux dispositifs, lequel constitue le critère dégagé par le Conseil des prélèvements obligatoires pour considérer ou non ces mesures comme des dépenses fiscales, a conduit la DLF à modifier leurs périmètres.
 
 Pour ces deux dépenses fiscales, seule la partie relative au taux de TVA de 10 % a été conservée. En effet, selon la DLF, le taux de 5,5 % ne correspond pas à une dépense fiscale car il n'est pas incitatif et a pour seul objet d'abaisser le coût de services de première nécessité
 
 <!-- p. 65 -->
-<!-- entete-page: LES DEPENSES FISCALES 65 -->
 
 <!-- tableau id=p065-t230 pages=65-66 -->
 - **Titre** : Annexe n° 3 : Dépenses fiscales supérieures à 1 Md€ non répertoriées parmi les 15 principales dépenses fiscales
@@ -1338,10 +1274,8 @@ Pour ces deux dépenses fiscales, seule la partie relative au taux de TVA de 10 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- p. 67 -->
-<!-- entete-page: LES DEPENSES FISCALES 67 -->
 
 <!-- tableau id=p067-t230 pages=67-68 -->
 - **Titre** : Annexe n° 4 : Extrait du programme d’évaluation des dépenses fiscales (2020-2023) présenté lors de l’examen du PLF 2020
@@ -1387,10 +1321,8 @@ Pour ces deux dépenses fiscales, seule la partie relative au taux de TVA de 10 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- p. 69 -->
-<!-- entete-page: LES DEPENSES FISCALES 69 -->
 
 <!-- tableau id=p069-t166 pages=69 -->
 | 2023 | Dépenses fiscales actuellement bornées dans le temps | Dépenses fiscales actuellement bornées dans le temps |
@@ -1403,7 +1335,6 @@ Pour ces deux dépenses fiscales, seule la partie relative au taux de TVA de 10 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t227 pages=70-72 -->
 - **Titre** : Annexe n° 5 :  Comparaison de l’estimation de l’impact COVID sur les dépenses 2021 (PLF 2021 et PLF 2022)
@@ -1468,4 +1399,3 @@ Pour ces deux dépenses fiscales, seule la partie relative au taux de TVA de 10 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -98,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État
 
@@ -107,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### GESTION ET VALORISATION DES RESSOURCES TIRÉES DE L’UTILISATION DU SPECTRE HERTZIEN, DES SYSTÈMES ET DES INFRASTRUCTURES DE TÉLÉCOMMUNICATIONS DE L’ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -132,7 +129,6 @@ c)  Les dépenses d’investissement et de fonctionnement destinées à l’acqu
 d)  Les versements au profit du budget général pour un montant qui ne peut être inférieur à 15 % du produit visé au §a du 1°. Ces versements ne s’appliquent pas au produit des redevances acquittées par les opérateurs privés pour l’utilisation des bandes de fréquences libérées par le ministère de la défense jusqu’au 31 décembre 2014 et par le ministère de l’intérieur jusqu’au 31 décembre 2018.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de ÉQUILIBRE DU COMPTE ET RECETTES télécommunications de l’État Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -152,7 +148,6 @@ d)  Les versements au profit du budget général pour un montant qui ne peut êt
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -170,7 +165,6 @@ d)  Les versements au profit du budget général pour un montant qui ne peut êt
 Aucune recette n’était attendue en 2013 dès lors qu’aucune commercialisation des fréquences attribuées n’était prévue durant l’année 2012. Certains opérateurs ayant néanmoins lancé des services « 4G » en toute fin d’année 2012, de faibles recettes ont finalement été enregistrées.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de RÉCAPITULATION DES CRÉDITS télécommunications de l’État Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -197,7 +191,6 @@ Aucune recette n’était attendue en 2013 dès lors qu’aucune commercialisati
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -220,7 +213,6 @@ Aucune recette n’était attendue en 2013 dès lors qu’aucune commercialisati
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de RÉCAPITULATION DES CRÉDITS télécommunications de l’État Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -236,7 +228,6 @@ Aucune recette n’était attendue en 2013 dès lors qu’aucune commercialisati
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 761 -->
 
 # Désendettement de l’État
 
@@ -256,7 +247,6 @@ Aucune recette n’était attendue en 2013 dès lors qu’aucune commercialisati
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Désendettement de l’État Programme n° 761 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -269,7 +259,6 @@ Aucune recette n’était attendue en 2013 dès lors qu’aucune commercialisati
 La politique de dynamisation de la gestion du patrimoine immatériel de l’État mise en œuvre par le Gouvernement doit permettre de valoriser au mieux les fréquences libérées par les ministères affectataires et notamment que, sous certaines conditions, une fraction du produit généré par les redevances acquittées par les opérateurs privés concoure au désendettement de l’État. Le responsable du programme est le sous-directeur du budget en charge des communications électroniques. En 2013, aucune dépense n’a été réalisée sur ce programme.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 761 Désendettement de l’État 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -302,7 +291,6 @@ La politique de dynamisation de la gestion du patrimoine immatériel de l’Éta
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Désendettement de l’État Programme n° 761 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -327,7 +315,6 @@ La politique de dynamisation de la gestion du patrimoine immatériel de l’Éta
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 761 Désendettement de l’État 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -342,7 +329,6 @@ La politique de dynamisation de la gestion du patrimoine immatériel de l’Éta
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 762 -->
 
 # Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense)
 
@@ -359,7 +345,6 @@ La politique de dynamisation de la gestion du patrimoine immatériel de l’Éta
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -376,7 +361,6 @@ Ce programme a pour objet la réalisation du plan d'acquisition, d'adaptation et
 Le délégué général pour l’armement est responsable du programme. La direction générale de l'armement (DGA) est responsable du budget opérationnel de programme relevant du ministère de la défense.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 762 défense) 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -415,7 +399,6 @@ Le délégué général pour l’armement est responsable du programme. La direc
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -446,7 +429,6 @@ Le délégué général pour l’armement est responsable du programme. La direc
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 762 défense) 25 -->
 
 <!-- tableau id=p025-t236 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -466,7 +448,6 @@ Le délégué général pour l’armement est responsable du programme. La direc
 (*) y.c. FDC et ADP
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR 2013 -->
 
 <!-- tableau id=p026-t053 pages=26 -->
 | Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la | Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la |
@@ -494,7 +475,6 @@ Le délégué général pour l’armement est responsable du programme. La direc
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la JUSTIFICATION AU PREMIER EURO Programme n° 762 défense) 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -521,7 +501,6 @@ Le délégué général pour l’armement est responsable du programme. La direc
 Les reports de crédits, inscrits dans l’arrêté du 28 mars 2013, se sont élevés à 8,193 M€ en autorisations d’engagement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -642,14 +621,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^705]: 705 321 254 710 214 564 -4 893 310
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la JUSTIFICATION AU PREMIER EURO Programme n° 762 défense) 29 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le reste à payer négatif correspond aux avances non récupérées au 31/12/2013 et non comptabilisées dans Chorus.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -677,7 +654,6 @@ L’ensemble des autorisations d’engagement et de crédits de paiements consom
 Les ressources disponibles du CAS Fréquences (report des ressources 2011 et 2012) ont été utilisées en quasi-totalité (reliquat de 129 K€ sur le CAS). L’écart sur les engagements est lié au fait que la LFI a été préparée selon l’hypothèse AE=CP alors qu’en réalité des paiements 2013, faits sur des engagements notifiés en 2012, n’ont pas consommé d’AE en 2013.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la JUSTIFICATION AU PREMIER EURO Programme n° 762 défense) 31 -->
 
 <!-- tableau id=p031-t150 pages=31 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -724,7 +700,6 @@ Conformément aux hypothèses de construction budgétaire, les restes à payer n
 Les ressources disponibles du CAS Fréquences (report des ressources 2011 et 2012) ont été utilisées en quasi-totalité (reliquat de 129 K€ sur le CAS).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Optimisation de l’usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p032-t150 pages=32 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -744,7 +719,6 @@ Les ressources disponibles du CAS Fréquences (report des ressources 2011 et 201
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 763 -->
 
 # Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l’intérieur
 
@@ -764,7 +738,6 @@ Les ressources disponibles du CAS Fréquences (report des ressources 2011 et 201
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l’intérieur Programme n° 763 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -777,7 +750,6 @@ Les ressources disponibles du CAS Fréquences (report des ressources 2011 et 201
 Dans le cadre de l’optimisation de la gestion de ses réseaux de communication, le ministère de l’intérieur a souhaité, d’une part, libérer une partie des bandes de fréquences qu’il utilise actuellement et les valoriser auprès d’opérateurs privés ou publics et, d’autre part, mettre à disposition de ces opérateurs une partie du réseau physique existant, notamment par la location de capacités d’accès aux points hauts de diffusion, tout en préservant ses besoins opérationnels. Les recettes ainsi produites devaient permettre de financer les dépenses de fonctionnement et d’investissement destinées à l’acquisition et à la maintenance d’infrastructures, de réseaux, d’applications, de matériels et d’équipements d’information et de communication des différents services du ministère de l’intérieur. Lors de la création du programme 763 « Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l’intérieur », il était prévu qu’une mission conjointe IGA-IGF et CGEIET examine les possibilités de valorisation et leur chiffrage. Sur la base des conclusions que cette dernière a rendues en décembre 2012, le ministère de l’intérieur a pu constater qu’aucune ressource ne pouvait être escomptée en 2013. Par conséquent, aucune dépense n’a été effectuée sur ce programme.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 Optimisation de l’usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 763 de l’intérieur 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 

@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: — 1 — -->
 
 # N° 2197
 
@@ -45,7 +44,6 @@ Député
 Voir les numéros : 1962
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages AVANT-PROPOS ........................................................................................................ — p. 5
@@ -58,7 +56,6 @@ Voir les numéros : 1962
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # AVANT-PROPOS
 
@@ -77,7 +74,6 @@ Fack et Guillaume Chapelle, missionnés par l’ancienne ministre du logement Va
 [^5]: 5 autres villes régulées, note n°276, juin 2025.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 L’étude de l’institut PriceHubble (1) montre également que la hausse des loyers a été plus contenue dans les villes où l’encadrement des loyers a été mis en place par rapport aux villes comparables où aucun encadrement n’a été institué (hausse de moins de 10 % des loyers entre 2021 et 2024 dans les communes soumises à l’encadrement des loyers, contre des hausses de 15 % à Marseille, 17 % à Rennes, 19 % à Angers et Strasbourg ou encore 20 % à Brest). L’étude de Clameur (2), association qui regroupe des professionnels de l’immobilier pour la plupart opposés à l’encadrement des loyers et qui a notamment la mission de récolter des informations pour les observatoires des loyers, tendrait à montrer, à l’inverse, un effet modéré de l’encadrement des loyers sur la hausse de ceux-ci.
 
@@ -94,7 +90,6 @@ Un consensus transpartisan existe aujourd’hui pour pérenniser le dispositif. 
 M. Inaki Echaniz et Mme Annaïg Le Meur, 24 septembre 2025. Communication disponible à l’adresse suivante : https://www.assemblee-nationale.fr/dyn/17/organes/commissions-permanentes/affaires-economiques/missions-de-la-commission/mi-flash-evaluation-encadrement-loyers
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # prise de position claire de l’Association des maires de France et des présidents d’intercommunalité (AMF) (1) en soutien à la pérennisation du dispositif.
 
@@ -111,14 +106,12 @@ Cette pérennisation ne signifie évidemment pas que le dispositif doive être r
 - au regard de la pression locative, les locataires hésitent à faire valoir leurs droits concernant le montant des loyers, de peur que leur propriétaire ne leur donne congé. Il est aujourd’hui très difficile pour un locataire de prouver le caractère (1) https://x.com/l_amf/status/1993978308527075680?s=46&t=Mtl7P4PDMMYYwOahaZYULA.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 frauduleux du congé, notamment en cas de congé pour vente. La proposition de loi propose donc d’inverser la charge de la preuve devant le juge et d’interdire le congé en cas de procédure de contestation du montant du loyer engagée par le locataire plusieurs mois avant la fin du bail.
 
 D’autres mesures avancées, notamment par des associations de défense des locataires (Fondation pour le logement, Alda, Bail, CLCV), auraient pu avoir leur place dans la présente proposition de loi : baisse du plafond de loyer majoré, plafonds abaissés pour les logements classés F ou G, suppression du complément de loyer pour les plus petites surfaces, renforcement du pouvoir de sanction du préfet, interdiction du complément de loyer en l’absence de diagnostic technique, obligation, pour les mandataires, de remplir un rôle de conseil,  etc. D’autres mesures en faveur des propriétaires pourraient aussi être envisagées. Les débats permettront d’enrichir et de compléter cette proposition ; mais il convient d’abord d’aboutir : le temps presse !
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 # COMMENTAIRE DES ARTICLES
 
@@ -157,7 +150,6 @@ L’expérimentation d’un encadrement des loyers a été validée par le Conse
 (1)  Conseil d’État, 10 mai 2022, n° 449603, considérants n° 7 et 8 de sauvegarde des droits de l'homme et des libertés fondamentales et de l’article 1er de son premier protocole additionnel.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 L’encadrement des loyers s’applique aujourd’hui dans les communes et collectivités suivantes : Paris, Lille (incluant Hellemmes et Lomme), ensemble des communes de Seine-Saint-Denis incluses dans les périmètres des établissements publics Plaine commune et Est ensemble, métropole de Lyon et Villeurbanne, métropole de Montpellier, métropole de Bordeaux, métropole de Grenoble et vingt-quatre communes de la communauté d’agglomération du Pays basque (dont Bayonne, Biarritz, Bidard, Hendaye, Saint-Jean-de-Luz, etc.)
 
@@ -178,7 +170,6 @@ Sans pérennisation par la loi, le dispositif prendra fin en novembre 2026. À c
 (1) Article 17-1 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986. (2) Article 17-2 de la même loi.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 vacant à un nouveau locataire ou lors du renouvellement du bail en zone tendue (1). À cet égard, il convient de rappeler que le respect de l’encadrement des loyers ne doit aujourd’hui être respecté qu’au moment de la signature du bail (et non durant toute la durée du bail), la révision annuelle du loyer pouvant donc conduire à ce que le loyer effectif dépasse le plafond majoré (2).
 
@@ -197,7 +188,6 @@ Un système combinant une condition préalable (application de la taxe sur les l
 (1) Article 18 de la même loi. (2) Cour d'appel de Paris, RG n°22/17429, 6 mars 2025.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 - un faible taux de logements commencés rapportés aux logements existants sur les cinq dernières années, à partir les données extraites de la base Sit@del2 et des données du recensement de la population par l’Insee.
 
@@ -230,7 +220,6 @@ Si ces quatre conditions sont vérifiées, un décret peut alors préciser le p�
 2020-41 du 22 janvier 2020 fixant le périmètre du territoire de la commune de Lille, le Décret n° 2019-315 du 12 avril 2019 fixant le périmètre du territoire de la Ville de Paris, le décret n° 2021-688 du 28 mai 2021 fixant le périmètre du territoire de l’EPT Est ensemble, le décret n° 2021-1145 du 2 septembre 2021 fixant le
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 B.  LA DÉTERMINATION DES LOYERS DE RÉFÉRENCE
 
@@ -249,7 +238,6 @@ périmètre du territoire de la métropole de Bordeaux, le décret n° 2021-1143
 présente un écart-type important. La moyenne est préférée lorsque les grandeurs mesurées sont réparties de manière plus uniforme. Une valeur extrême aurait un effet important sur la moyenne des loyers, alors que la médiane y sera moins sensible et sera donc plus représentative de la réalité des prix.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Le calcul des loyers de référence par les observatoires des loyers : une méthode robuste mais des obligations de transmission de données qui ne sont pas toujours
 
@@ -266,7 +254,6 @@ Des recommandations méthodologiques établies par un comité scientifique plac�
 Les arrêtés fixant les loyers de référence ont ainsi été confirmés dans la quasi-totalité des cas par la justice administrative, même si des difficultés particulières existent pour Paris. À date, seul l’arrêté préfectoral (1) fixant les loyers de référence pour la période du 1er juillet 2020 au 30 juin dans la ville de Paris a été définitivement annulé (2) mais pour vice de forme : la composition du conseil d’administration de l’observatoire des loyers de l’agglomération parisienne (Olap) ne respectait pas les règles prévues par l’article 16 de la loi de 1989 et l’article 2 du décret du 5 novembre 2014. En outre, la question de la validité de la détermination des secteurs géographiques à Paris par l’arrêté du préfet de Paris le 28 mai 2019 reste ouverte, à la suite de l’arrêt du Conseil d’État du 18 novembre 2024 (3). Inversement, les recours en vue de l’annulation des arrêtés fixant les loyers de référence à Lille (arrêté du 30 janvier 2020), à Paris en 2021 (arrêté du 4 juin 2021) et dans les communes relevant de l’établissement public territorial Plaine commune (arrêté du 1er avril 2021) ont tous été définitivement rejetés.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 Les représentants des propriétaires regrettent que certains loyers de logements conventionnés (convention Anah ou PLS du parc locatif privé) soient inclus dans les données à partir desquelles les loyers de référence sont calculés. Si votre rapporteur admet que la question puisse se poser, il rappelle néanmoins que ces logements sont peu nombreux et que de nombreux loyers ne respectant pas le plafonnement des loyers ainsi que les compléments de loyers sont aussi pris en compte au titre de ces données.
 
@@ -287,7 +274,6 @@ Le complément de loyer, qui s’ajoute à un loyer de base nécessairement inf�
 (1) Arrêté n°IDF-2020-06-03-001 du 3 juin 2020. (2) Cour administrative d’appel de Paris, 8ème chambre, 02 octobre 2023, 22PA04136, (3) Conseil d’État, 18 novembre 2024, n° 489856. (4) Décision DC n° 2014-691 du 20 mars 2014, considérant 26. (5) Article 13 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d'achat.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 - des fenêtres laissant anormalement passer l’air (hors grille de ventilation) ;
 
@@ -322,7 +308,6 @@ L’analyse de la jurisprudence montre ainsi que plusieurs éléments ne permett
 (1) Tribunal judiciaire de Paris, 19 novembre 2024, n° 24/05125. (2) Tribunal judiciaire de Paris, 8 janvier 2024, n° 23/06308. (3) Tribunal judiciaire de Paris - 25 avril 2024, n° 24/00918. (4) Cour d'appel de Paris, 25 mai 2023 n° 17/04761.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 sur un monument historique emblématique), une terrasse ou un jardin privatif, des meubles ou aménagements luxueux au regard de logements équivalents (1). Une actualisation précise de la jurisprudence à partir des jugements prononcés, mais également de la doctrine des CDC, serait utile pour les locataires comme pour les propriétaires et permettrait d’éviter les abus.
 
@@ -349,7 +334,6 @@ Par ailleurs et en vue du renouvellement du contrat, le locataire peut entamer, 
 1989 modifiée tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986 et article 4 de l’arrêté du 10 janvier 2017 relatif à l'information des consommateurs par les professionnels intervenant dans une transaction immobilière.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 commission départementale de conciliation peut être saisie et, à défaut d’accord, le juge.
 
@@ -370,7 +354,6 @@ La commission départementale de conciliation (CDC), qui réunit paritairement d
 Par ailleurs, le préfet peut également mettre en demeure un propriétaire de mettre le contrat de bail en conformité, lorsque le loyer inscrit dans le bail est supérieur au loyer plafond majoré, et de restituer le trop-perçu. En l’absence d’action de la part du propriétaire, il peut prononcer une amende ne pouvant excéder 5 000 euros pour une personne physique et 15 000 euros pour une personne morale. Cette amende administrative ne prive pas le locataire de la possibilité d’engager une action en diminution de loyer devant le juge et d’obtenir réparation du préjudice subi. Dans les faits, très peu d’amendes sont prononcées (20 amendes infligées à Paris entre le 1er janvier 2019 et le 31 décembre 2022 par le préfet, 13 entre le 1er janvier 2023 et 28 février 2025 par la maire, après délégation du pouvoir de sanction à la commune), le préfet ne sanctionnant que les cas d’abus les plus manifestes et en l’absence de solution trouvée par la CDC. La procédure de saisine du préfet est cependant dissuasive et permet, le plus souvent, d’accélérer la régularisation de baux illégaux et le règlement des conflits au bénéfice des locataires comme des propriétaires.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Il est à noter que le préfet n’est pas compétent en matière de complément de loyer : par exemple, il ne peut pas exiger d’un propriétaire de revenir sur un complément de loyer, même manifestement abusif (dans le cas d’un DPE classé F ou G).
 
@@ -391,7 +374,6 @@ A.  UNE PÉRENNISATION ET UNE SIMPLIFICATION DU DISPOSITIF
 La proposition de loi propose d’ouvrir le dispositif à l’ensemble des territoires en zone tendue, en supprimant l’étape du décret.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 En effet, le système de « double filtre » – c’est-à-dire la condition préalable de se situer dans une commune où s’applique la TLV, puis la vérification des quatre critères supplémentaires avant la publication du décret fixant le périmètre d’application de l’expérimentation – paraît lourd et redondant et il n’a eu pour seul effet que de repousser la mise en œuvre du dispositif. Dans les zones tendues où un déséquilibre entre l’offre et la demande est observé, les deux premiers critères (loyer médian élevé et écart significatif entre les loyers du parc social et ceux du parc privé) sont nécessairement vérifiés. Dans les faits, à l’exception de la ville de Grenoble, l’encadrement des loyers s’applique à l’échelle de la totalité des communes concernées et les recours contre les décrets ont tous été rejetés. Ainsi, la suppression du décret ministériel permettrait de gagner du temps et s’inscrirait plus largement dans un mouvement de décentralisation de la politique du logement appelé de ses vœux par de nombreux acteurs dont l’actuel Premier ministre : les élus locaux, lorsque le territoire présente des caractères objectifs de tension, sont les mieux placés pour savoir si l’encadrement des loyers doit s’appliquer (ou non) sur tout ou partie du territoire, sans qu’un contrôle a priori des services de l’État ait à interférer. D’ailleurs, et il faut le saluer, les périmètres fixés par décret n’ont jamais été différents de ceux souhaités par les collectivités candidates.
 
@@ -404,7 +386,6 @@ L’article 1 de la proposition de loi maintient ainsi le rôle de « chef de fi
 # Il conviendrait également d’envisager, comme cela a été prévu dans la loi n° 2024-1039 du 19 novembre 2024 visant à renforcer les outils de
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 régulation des meublés de tourisme à l'échelle locale, d’autoriser les communes, qui ne sont pas classées en zone tendue mais qui connaissent également un déséquilibre entre l’offre et la demande de logements risquant de conduire à une hausse des loyers, de mettre en œuvre le dispositif.
 
@@ -425,7 +406,6 @@ L’article 1 prévoit également une rationalisation des délais de contestatio
 - il réduit à un an au maximum après la fin du bail (« résiliation » dans la proposition de loi) la possibilité de contester le montant du loyer (qu’il s’agisse du loyer de base ou du complément de loyer), alors que l’application du principe de prescription triennal (conformément à l’article 7-1 de la loi de 1989) prévoit pour le locataire un délai de trois ans à compter de la signature du bail (son renouvellement ou sa reconduction) pour contester le montant du loyer au regard de l’encadrement. (1) Cette mesure de rééquilibrage en faveur des propriétaires doit permettre d’éviter les « réveils tardifs » de locataires, longtemps après avoir quitté le logement. Une articulation avec le principe de prescription triennale pourrait aussi être envisagée.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 B.  ÉVITER LES CONTOURNEMENTS DU DISPOSITIF
 
@@ -438,7 +418,6 @@ Au regard des incertitudes qui entourent le complément de loyer et son montant,
 - pour mieux objectiver le montant du complément de loyer, l’article propose de valoriser des surfaces annexes considérées comme des surfaces utiles du local d’habitation, mais non prises en compte au titre des surfaces habitables – par exemple, la surface au sol de mezzanines ou de pièces sous combles disposant d’une hauteur sous plafond inférieure à 1,80 mètre (2) – et les dépendances du local d’habitation (terrasse, jardin, véranda, cave, etc.) à partir d’un « coefficient correcteur ». Compris entre 0 et 1 et s’appliquant au loyer de référence, un décret définissant la valeur des différents coefficients selon la nature des surfaces annexes, ce coefficient permettrait de donner une base objective au complément de loyer lorsque celui-ci est justifié par ces surfaces (1) Dans le cas d’un logement nu, le locataire peut contester le loyer durant la durée du bail (son renouvellement étant concomitant de la date de prescription triennale). Dans le cas d’un logement meublé, le délai de prescription triennale est rouvert tous les ans à la date anniversaire du contrat de location. (2) Il ne s’agirait pas, en revanche, pour votre rapporteur, de valoriser les surfaces non utiles occupées par les murs, les cloisons, marches et cages d’escaliers, gaines, embrasures de portes et de fenêtres (article R. 156-1 du code de la construction et de l’habitation).
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 annexes, étant rappelé que toute surface annexe ne peut pas donner lieu à un complément de loyer (exemple des balcons filants à Paris ou des caves (1)).
 
@@ -459,7 +438,6 @@ L’article 1 de la présente proposition de loi prévoit ainsi que, dans les ba
 (1) Tribunal de justice de Paris, RG n°24/02431, 6 juin 2024. (2) Aux termes du neuvième alinéa du I de l’article 140 de la loi Elan, « Les logements appartenant à ou gérés par des organismes d'habitations à loyer modéré mentionnés à l'article L. 411-2 du code de construction et de l’habitation ou appartenant à ou gérés par des sociétés d'économie mixte agréées en application de l’article L. 481-1 du même code, et faisant l’objet d’une convention mentionnée à l’article L. 351-2 dudit code sont exclus de cette expérimentation. ».
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 # b. Le coliving : une voie d’entrée à un contournement des loyers
 
@@ -482,7 +460,6 @@ LES RÉGIMES JURIDIQUES EXISTANTS POUVANT ÊTRE RAPPROCHÉS DE L’ACTIVITÉ DE
 (1) https://www.senat.fr/leg/ppl25-117.html.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 <!-- tableau id=p025-t071 pages=25 -->
 |  | contrats entre les locataires et le bailleur, à l'exception de la location consentie exclusivement à des époux ou à des partenaires liés par un pacte civil de solidarité au moment de la conclusion initiale du contrat. | nature à l'ensemble des occupants. | stage et des personnes titulaires d'un contrat de professionnalisation ou d'apprentissage | non et des locaux communs affectés à la vie collective |  |
@@ -497,7 +474,6 @@ LES RÉGIMES JURIDIQUES EXISTANTS POUVANT ÊTRE RAPPROCHÉS DE L’ACTIVITÉ DE
 Même si, lorsque l’occupation du logement répond à la définition de la résidence principale de l’article 2 de la loi de 1989 (entendue comme le logement occupé au moins huit mois par an), le bail qui s’impose est celui dont les prescriptions relèvent de cette même loi, l’activité de coliving réussit à échapper à l’encadrement des loyers de différentes manières :
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 - l’article 140 de la loi Élan a écarté de l’application de l’encadrement des loyers les locations de logements situés dans des résidences services gérées par un mandataire unique selon un mode d’organisation adapté aux nécessités des résidents et qui fournit à la clientèle les prestations para-hôtelières suivantes (au moins trois prestations parmi les quatre suivantes : petit-déjeuner, nettoyage régulier des locaux, fourniture de linge de maison et réception) aux personnes qui y résident (1) . Certaines résidences de coliving utiliseraient ainsi ce statut pour bénéficier de cette exemption ;
 
@@ -510,7 +486,6 @@ Dans ce contexte, la présente proposition de loi vise à inclure les coliving, 
 (1) Cf. c du 4° de l’article 261 D du code général des impôts. (2) La terminologie de services « individualisables » et « non individualisables » est ici reprise de celle existante pour les résidences-services, encadrés par les articles L. 631-13 et suivants du code de la construction et de l’habitation. Le décret n° 2016-1737 du 14 décembre 2016 précise les trois catégories de services spécifiques non individualisables pouvant bénéficier aux occupants des résidences-services : accueil personnalisé et permanent, accès aux espaces partagés, mise à disposition d’un personnel spécifique pour assurer la sécurité et la surveillance. (3) Institut Paris Région, L’essor du coliving pour les jeunes franciliens : idéal communautaire ou symptôme de la crise du logement ?, janvier 2025. Https://www.institutparisregion.fr/nos-travaux/publications/lessor-du-coliving-pour-les-jeunes-franciliens-ideal-communautaire-ou-symptome-de-la-crise-du-logement/
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 III.  LA POSITION DE LA COMMISSION
 
@@ -529,7 +504,6 @@ Outre les amendements rédactionnels ou de clarification du dispositif (CE59, CE
 (1) Ulrich, Minimum saptial housing requirements for Human Flourishing, 2024
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 - le CE31 de Mme Danielle Simonnet supprime l’exception au principe d’encadrement des loyers pour les logements situés dans des résidences services gérées par un mandataire unique selon un mode d’organisation adapté aux nécessités des résidents et qui fournit à la clientèle les prestations para-hôtelières. L’adoption de cet amendement constitue l’un des outils pour mieux lutter contre le contournement de l’encadrement du loyer par le développement du coliving ;
 
@@ -555,7 +529,6 @@ I.  LE CONGÉ DE FIN DE BAIL : UN DROIT ENCADRÉ
 La loi de 1989 encadre les conditions dans lesquelles un bailleur peut délivrer congé à son locataire en lui notifiant son intention de mettre fin à la relation contractuelle et ne pas renouveler (ou reconduire tacitement) le contrat de bail existant. Ce congé ne peut intervenir qu’en fin de bail, avec un délai de préavis qui diffère selon que le logement est loué nu (six mois) ou meublé (trois mois).
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 \1.  Les trois motifs de congé
 
@@ -574,7 +547,6 @@ Pendant longtemps, il a été très difficile au locataire de contester le cong�
 (1) Cour de cassation - Troisième chambre civile, 11 janvier 2024, n° 22-16.730. (2) Cour d’appel de Bordeaux, 6 janvier 2025, n° 22/05642. (3)  Cour d’appel de Paris, 6ème chambre, section C., 14 novembre 2000, n° 1998/21903.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 L’article 15 de la loi Alur a tenté de renforcer les droits des locataires, en prévoyant une inversion de la charge de la preuve :
 
@@ -593,7 +565,6 @@ Malgré les évolutions de la loi Alur et le renversement de la charge de la pre
 (1) Cf. Tribunal judiciaire de Paris, 16 juillet 2024, RG n°24/08679 : « Il appartient au bailleur d’apporter des justifications au soutien de son congé pour reprise, alors qu’auparavant il appartenait au locataire de rapporter la preuve d’une fraude manifeste ». (2) CA Versailles, 21 avril 2024, n° 21/05512
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Les éléments permettant de prouver l’intention frauduleuse du bailleur en cas de
 
@@ -624,7 +595,6 @@ Selon l’Adil75 entre 19 % et 33 % des congés ne respecteraient pas les condit
 (1) CA Versailles, 17 septembre 2024, n°23/04830. (2) CA Lyon, 2 juillet 2019, n° 18/00639. (3) CA Paris, 7 octobre 2010, n° 08/10494. (4) Cour de Cassation, Troisième chambre civile, 16 janvier 2002, n° 00-11824. (5) CA Poitiers, 18 mars 2025, n° 23/00300). (6) Observatoire du Logement de l’ADIL de Paris – Novembre 2022, p. 4.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 l’approche des Jeux olympiques de Paris en 2024 (1), dont plus de la moitié était motivée par la vente du bien. Cette augmentation a d’ailleurs conduit à la mise en place d’une ligne téléphonique. Comme le constate l’Adil à cette occasion, « même si un congé respecte les conditions de forme et a priori les conditions de fond, il peut s’avérer être frauduleux, faute de l’existence d’une instance en charge de vérifier la régularité du congé après le départ du locataire. »
 
@@ -649,7 +619,6 @@ Cette nouvelle disposition permettra de responsabiliser les propriétaires peu s
 Étude disponible sur le lien suivant : (2024-Etude-conge-Adil-75.pdf)
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 <!-- tableau id=p033-t099 pages=33 -->
 - **Titre** : Article 3 Gage financier
@@ -667,7 +636,6 @@ La commission a adopté l’article 3 avec une modification, issue de l’amende
 * *     *
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 # EXAMEN EN COMMISSION
 
@@ -686,7 +654,6 @@ La question de l’encadrement des loyers est loin de concerner seulement les vi
 Les contempteurs de l’encadrement des loyers jugent parfois que le dispositif n’aurait pas véritablement permis de limiter la hausse des loyers, tout en estimant qu’il constitue une atteinte disproportionnée aux droits de propriété. Étrange paradoxe !
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 En réalité, les données dont nous disposons montrent que la hausse des loyers a été plus forte dans les communes tendues où l’encadrement des loyers ne s’applique pas. Entre 2021 et 2024, les loyers ont augmenté de moins de 10 % en moyenne dans les zones soumises à encadrement des loyers, mais de 17 % à Rennes, de 19 % à Angers et Strasbourg, de 20 % à Brest. Le dispositif d’encadrement des loyers est équilibré ; il ne gèle pas les loyers mais régule leur progression dans les zones tendues. Il s’articule avec d’autres dispositifs déjà existants qui constituent une forme d’encadrement des loyers, notamment le plafonnement à l’indice de référence des loyers (IRL) de la revalorisation annuelle des loyers au cours du bail, lors de son renouvellement ou à la remise en location d’un logement.
 
@@ -701,7 +668,6 @@ J’ai tenu à reprendre la méthode que j’avais adoptée lors des débats de 
 Pérenniser le dispositif d’encadrement des loyers doit aussi être l’occasion de l’améliorer. La présente proposition de loi propose trois évolutions principales.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 La procédure de candidature est aujourd’hui trop lourde et ne constitue pas une étape utile. La suppression du décret fixant le périmètre de l’encadrement des loyers et l’ouverture des dispositifs à l’ensemble des établissements publics de coopération intercommunale (EPCI) et communes présentant un déséquilibre entre l’offre et la demande de logements qui le souhaitent, sur le territoire qu’ils délimitent eux-mêmes, serait une mesure de simplification. Cette proposition de loi vise clairement à décentraliser la politique du logement : oui, les élus locaux sont les mieux placés pour savoir si leur territoire a besoin d’un encadrement des loyers. Cela pourrait d’ailleurs constituer un vrai débat lors des élections municipales.
 
@@ -718,7 +684,6 @@ En troisième lieu, l’article 1er vise à mieux lutter contre le contournement
 L’article 2 de cette proposition de loi vise à mieux lutter contre les congés abusifs, à cause desquels de nombreux locataires, pourtant de bonne foi, rechignent à faire valoir leurs droits. La loi du 24 mars 2014 pour l’accès au logement et un urbanisme rénové (Alur) avait entamé un renversement de la charge de la preuve : jusque-là, il revenait au locataire de prouver au juge que le congé était frauduleux et le motif fallacieux, ce qui était quasiment impossible. Pour autant, le renversement de la charge de la preuve est en vérité incomplet. Dans le cadre de la délivrance d’un congé pour vente, notamment, le bailleur n’a pas par définition à justifier du caractère réel et sérieux d’un tel congé. Il faut donc que le locataire prouve que le congé était fallacieux, même si la loi Alur a prévu que le juge puisse vérifier d’office la réalité du motif du congé. Je proposerai ainsi de réécrire l’article 2, afin de donner le droit au locataire de demander au propriétaire, plusieurs mois après avoir quitté le logement, des éléments prouvant la réalité du motif : le propriétaire a-t-il réellement vendu ou cherché à vendre le logement ? A-t-il réellement repris le logement pour se loger lui-même ou pour loger un proche ?
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Le débat autour de la mise en œuvre du dispositif et de ses paramètres est légitime, mais j’espère que nous pourrons tous nous retrouver pour éviter une hausse incontrôlée des loyers dans des communes présentant un déséquilibre entre l’offre et la demande de logement. Nous devons tout faire pour permettre à nos concitoyens de se loger de manière digne, durable et abordable.
 
@@ -731,7 +696,6 @@ Et maintenant, vous proposez encore plus de bureaucratie avec l’encadrement de
 Pour généraliser l’encadrement des loyers, il faudrait créer dans chaque ville un observatoire des loyers avec des fonctionnaires, des tableaux, des contrôles, autrement dit encore une usine à gaz administrative financée par les contribuables. Évidemment, cela signifie aussi une explosion des contentieux – entre propriétaires et locataires, entre communes et préfets, entre l’État et les collectivités. Bref, vous allez judiciariser le logement comme jamais.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Les conséquences, vous les connaissez, parce que votre politique est appliquée depuis dix ans et que son bilan est tragique. La rentabilité locative s’est effondrée, les investisseurs ont quitté le marché, et dans les zones tendues, l’offre locative s’est écroulée – une baisse de 60 % à 75 % en seulement quelques années. Voilà la réalité : vous avez détruit l’offre, et vous prétendez maintenant sauver le logement en généralisant l’une de vos mesures les plus inefficaces.
 
@@ -750,7 +714,6 @@ Les études que vous mettez en avant n’ont rendu publics ni leur base de donn�
 Enfin, une majorité écrasante des propriétaires respectent l’encadrement des loyers, et même le soutiennent.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 Mme Annaïg Le Meur (EPR). Je serai franche : lorsque j’ai commencé à travailler sur ce sujet, je n’avais pas d’avis tranché. La Bretagne n’étant pas concernée par ce dispositif, je m’interrogeais même sur sa pertinence, d’autant que l’expression « encadrement des loyers » peut laisser penser à une intervention lourde sur le marché. Or, ce n’est pas de cela qu’il s’agit : le mécanisme vise avant tout un alignement des loyers sur les réalités du marché pour éviter les dérives spéculatives tout en préservant son dynamisme. Il est d’ailleurs significatif que cette expression n’apparaisse pas dans le titre de la proposition de loi.
 
@@ -765,7 +728,6 @@ Ce texte ne contraint pas le marché. Il propose une régulation mesurée, fond�
 M. Inaki Echaniz, rapporteur. Merci. L’un des points d’accroche de ceux qui veulent critiquer l’encadrement des loyers et répandre des fake news, c’est malheureusement le nom même du dispositif. Celui-ci n’a pas vocation à faire diminuer les loyers, mais plutôt à les contenir pour qu’ils restent abordables, en s’appuyant sur des loyers de référence qui prennent en compte le loyer pratiqué sur le territoire concerné. Les propriétaires s’y retrouvent donc : ce n’est en rien une mesure confiscatoire, ou d’extrême gauche ; c’est une mesure d’équilibre qui fait consensus dans de nombreux territoires.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 Mme Sandrine Nosbé (LFI-NFP). La crise du logement concerne plus d’un sixième de la population ; 3,5 % des ménages détiennent la moitié des logements mis en location et les 25 % les plus modestes consacrent deux fois plus de leurs revenus au logement que les 25 % les plus aisés. Les loyers, eux, augmentent de manière ininterrompue depuis quarante ans ; aujourd’hui, les 10 % les plus modestes consacrent plus de 42 % de leurs revenus au logement, tandis que les 10 % les plus aisés y consacrent 10,8 %. Le logement est devenu une rente et une source de profits toujours plus élevés alors que les ménages en ont besoin pour vivre. L’encadrement des loyers est une véritable mesure de justice sociale pour les locataires, qui sont ainsi protégés face à un marché locatif devenu trop déséquilibré C’est sûrement la raison pour laquelle le Rassemblement national s’y oppose !
 
@@ -778,7 +740,6 @@ Le principal problème de votre proposition de loi se trouve dans ce qu’elle n
 M. Inaki Echaniz, rapporteur. Je vous rejoins sur le fait que la question du logement devrait être au cœur de tous nos débats : c’est, beaucoup l’oublient, le premier poste de dépense des ménages ; les loyers n’ont cessé d’augmenter et les salaires n’ont pas suivi.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 S’agissant du texte lui-même, nous aurions pu être maximalistes, mais j’ai voulu anticiper la fin brutale du dispositif en 2026, et donc proposer des mesures qui peuvent être votées d’ici à un an. Ce n’est pas une proposition de loi au rabais ! Si nous prenons davantage de responsabilités dans les années à venir, nous aurons tout loisir de proposer des mesures qui permettent aux locataires de se loger de façon digne, durable et abordable, et aux propriétaires d’investir.
 
@@ -797,7 +758,6 @@ Cette proposition de loi suit la voie du pragmatisme, de l’efficacité et de l
 M. Inaki Echaniz, rapporteur. J’approuve en tout point votre intervention. Marseille est un cas d’école, en effet, du dédale administratif qu’il faut parcourir pour mettre en place l’encadrement des loyers. La communauté d’agglomération Pays basque a attendu trois ans la signature du ministre du logement, alors que tous les acteurs étaient d’accord ! Il faut décentraliser et redonner la main aux communes ou aux EPCI.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 Mme Christelle Minard (DR). Il semble prématuré de pérenniser le dispositif d’encadrement des loyers en l’absence d’évaluation complète et sérieuse de son efficacité. L’article 140 de la loi Elan est pourtant très clair : le Gouvernement doit remettre au Parlement un rapport d’évaluation exhaustif de cette expérimentation. Ce rapport sera bientôt transmis ; nous estimons qu’il serait plus sage et plus responsable d’attendre ses conclusions avant d’engager toute évolution législative.
 
@@ -810,7 +770,6 @@ Ce que nous devons viser, c’est une politique ambitieuse de construction, de r
 M. Inaki Echaniz, rapporteur. Tout risque de s’arrêter dès le mois de novembre prochain ! Certes, il y aura un rapport du Gouvernement, mais il y en a eu un du Parlement : nous pouvons, je crois, nous fier à nos propres travaux. Ce que nous proposons ici, c’est d’entamer un parcours législatif – dont vous connaissez comme moi les écueils possibles. Si nous attendons le mois de mai et le rapport du
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Gouvernement, nous n’aurons plus que trois mois pour mener à son terme l’ensemble du travail, et vous savez bien combien de textes se sont perdus dans la navette. Travailler dans l’urgence, comme pour les titres-restaurant, ne constitue pas une bonne méthode.
 
@@ -831,7 +790,6 @@ Il y a urgence, cela a été dit. Là où l’encadrement des loyers est appliqu
 Nous serons cependant vigilants sur plusieurs points. Les recours sont complexes et n’aboutissent pas toujours, même lorsque le locataire est dans son bon droit. Il existe aussi des moyens de contourner le dispositif, et les contrôles sont insuffisants. Les compléments de loyers sont souvent des leurres – ce point a été soulevé au cours des auditions, notamment par l’association Bail – Brigade associative interlocataires. Il faudra donc veiller à la bonne application de la mesure.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 L’encadrement des loyers doit être pérennisé et étendu, afin qu’il continue de protéger des millions de locataires. Le groupe Écologiste et social votera évidemment en faveur du texte.
 
@@ -852,7 +810,6 @@ Je ne remettrai pas en cause la qualité de la mission flash que vous avez mené
 En outre, alors que lors de la création d’un PLH (programme local de l’habitat), les EPCI doivent notifier l’État de leur projet, afin qu’il leur transmette des éléments d’évaluation et des objectifs, vous ne prévoyez pas de procédure similaire lors de la création d’un observatoire local de l’habitat. Nous n’avons pas pu déposer d’amendements pour instaurer une telle procédure, pour des raisons techniques. Nous les déposerons en séance publique.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 Par ailleurs, l’encadrement des loyers a obligé certains propriétaires à réviser leur modèle économique. Ils ont dû sortir leur logement du parc des résidences principales et choisir des locations de court terme, parce que le montant du loyer plafond ne leur permettait plus de rembourser leur emprunt immobilier – alors qu’ils demandaient 24 euros de loyer par mètre carré de surface habitable, le montant du loyer plafond qui leur était imposé était fixé à 12 euros ou 18 euros, par exemple.
 
@@ -871,7 +828,6 @@ Je rappelle que le loyer de référence est fixé en prenant en compte la moyenn
 M. David Taupiac (LIOT). Nous traversons une crise profonde du logement. Partout sur le territoire, dans les métropoles comme les villes moyennes, la demande excède largement l’offre. Le parc locatif privé se contracte, en particulier dans les zones les plus tendues et les ménages, notamment les plus jeunes, les plus modestes et les classes moyennes, peinent toujours davantage à accéder à un logement abordable.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 Face à cette réalité, l’encadrement des loyers est devenu un outil de régulation important. Il a permis dans certaines villes de contenir le doublement des loyers, mais son bilan reste difficile à établir, car de multiples facteurs interfèrent. La hausse des taux, la raréfaction du foncier, la hausse des coûts de construction et le développement des locations touristiques alimentent les tensions du secteur.
 
@@ -890,7 +846,6 @@ Pour être efficace et durable, toute régulation doit donc être stable et lisi
 M. Inaki Echaniz, rapporteur. Avec ce texte, nous voulons une vraie loi de décentralisation – je sais que celle-ci est chère à votre groupe –, qui accordera de nouvelles responsabilités aux élus locaux et leur permettra de faire appliquer plus rapidement leurs décisions.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 Comme je l’ai indiqué à M. Jolivet, si certaines communes ont renoncé à encadrer les loyers, c’est à cause du dédale administratif et de l’attente interminable avant que la démarche puisse aboutir.
 
@@ -911,7 +866,6 @@ Je déposerai plusieurs amendements afin de mieux encadrer le dispositif. L’ag
 M. Inaki Echaniz, rapporteur. Effectivement, il faut rendre la procédure plus lisible, plus claire. Le contrôle de son application revient en grande partie à l’État ; se pose ici, comme sur le texte précédent, la question des moyens qu’il y consacre.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 Oui, plutôt que de pointer de doigt la baisse de l’offre locative, il faut réfléchir aux réponses pour la relancer. Cela passe par la production et la rénovation de logements, notamment sociaux. Il faut redonner aux bailleurs sociaux les moyens de produire des logements abordables, qui permettent de loger la France telle qu’elle est. Je sais que vous êtes à nos côtés pour apporter des réponses légitimes et durables.
 
@@ -934,7 +888,6 @@ Toutefois, l’adoption de votre amendement conduirait notamment à effacer du t
 Mme Danielle Simonnet (EcoS). Je retire mon amendement au profit du vôtre. Il importe que toutes les communes qui le souhaitent puissent encadrer les loyers, selon des dispositions simplifiées.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 L’amendement est retiré.
 
@@ -957,7 +910,6 @@ M. Inaki Echaniz, rapporteur. Cet amendement vise à étendre la faculté d’en
 Mme Annaïg Le Meur (EPR). Nous avons déjà procédé à un élargissement géographique similaire pour la régulation des logements de courte durée. De fait, l’encadrement des loyers entraîne parfois un phénomène de déport sur les communes alentour, qui place leur marché locatif sous tension. Il faut donc permettre à ces dernières d’encadrer elles aussi les loyers.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 Notre objectif n’est pas forcément que toutes les communes encadrent les loyers. Nous restons donc vigilants. À titre personnel, j’émets un avis favorable.
 
@@ -984,7 +936,6 @@ Ainsi, la prise en compte des loyers conventionnés permet de rééquilibrer un 
 J’aurais pu être favorable à votre amendement si nous avions pu également exclure du calcul du loyer de référence les loyers frauduleux et les compléments de loyer. Puisque ce n’est pas le cas, avis défavorable.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Mme Annaïg Le Meur (EPR). Lors de la rédaction du rapport de la mission flash, nous nous sommes opposés sur ce point. Nous avons la possibilité de régler une partie du problème – c’est-à-dire la baisse artificielle du loyer de référence liée à la prise en compte des loyers conventionnés. Faisons-le. Quant au problème lié à la prise en compte des loyers frauduleux, la solution est à la main des collectivités. Elles doivent procéder à davantage de contrôle et infliger des amendes.
 
@@ -1013,7 +964,6 @@ Amendement CE67 de M. Inaki Echaniz
 M. Inaki Echaniz, rapporteur. L’amendement prévoit un rapport sur l’application du présent texte cinq ans après sa promulgation. Ceux qui ont insisté sur l’importance de l’évaluation apprécieront.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 La commission adopte l’amendement.
 
@@ -1040,7 +990,6 @@ M. Boris Tavernier (EcoS). Dans une agglomération, le niveau médian des loyers
 M. Inaki Echaniz, rapporteur. Cet amendement vise à encadrer plus strictement les loyers dans les quartiers où ils sont le plus élevés. Cependant, l’agglomération peut couvrir un vaste territoire où les niveaux de loyer sont très divers. Par ailleurs, les habitants des quartiers populaires où la tension est réelle, mais où les loyers sont moins élevés, seraient désavantagés par rapport à ceux des quartiers riches. Néanmoins, je partage en grande partie votre intention. Sagesse.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 M. François Jolivet (HOR). Le dispositif d’encadrement des loyers a pour inconvénient d’ignorer la qualité du service rendu par le logement. Ainsi, le niveau de loyer sera identique pour un logement classé A et un logement classé E. Quant au propriétaire qui réaliserait des travaux pour faire passer un logement de la catégorie D à B, il ne pourrait pas forcément, si l’on en croit les décisions de justice, appliquer une majoration ou un complément de loyer. S’il faut moderniser le texte, c’est bien sur ce point.
 
@@ -1061,7 +1010,6 @@ Ensuite, dans le cas du coliving, l’encadrement des loyers peut être respect�
 Votre amendement soulève donc un véritable problème, mais il ne permettra pas, hélas, d’améliorer la vie des locataires. En revanche, votre amendement CE31, que nous examinerons ultérieurement, a une portée législative directe et réelle, de sorte qu’il permettrait de commencer à s’attaquer au problème du coliving. Je vous propose donc de retirer cet amendement au profit du CE31 ; sinon, avis défavorable.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 L’amendement est retiré.
 
@@ -1080,7 +1028,6 @@ M. Inaki Echaniz, rapporteur. Sur ce point, le texte s’inspire des conclusions
 Mme Annaïg Le Meur (EPR). Maintenir le délai de prescription de trois ans, ce serait suspendre une épée de Damoclès au-dessus de la tête du propriétaire pendant une durée excessive, compte tenu de la mobilité des locataires. Un délai d’un an nous paraît plus raisonnable et équilibré.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 Mme Danielle Simonnet (EcoS). N’oublions pas que l’on parle d’un propriétaire délinquant, puisqu’il ne respecte pas la loi ! Or, la moindre des choses, pour le législateur que nous sommes, c’est d’accepter que les délinquants soient sanctionnés. Je ne vois donc pas pourquoi on réduirait le délai de prescription de trois ans.
 
@@ -1109,7 +1056,6 @@ M. Inaki Echaniz, rapporteur. Des propriétaires de bonne foi peuvent ignorer le
 M. Boris Tavernier (EcoS). Les habitants de passoires thermiques étant déjà contraints de dépenser davantage pour se chauffer, leur imposer un loyer majoré constitue une double peine. Afin d’inciter les propriétaires à rénover leurs logements, nous proposons que le loyer ne puisse pas être supérieur au loyer médian pour les logements classés F au titre du DPE (diagnostic de performance énergétique) et au loyer de référence minoré pour les logements classés G, qui sont considérés comme indécents et dangereux pour la santé de leurs occupants.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 M. Inaki Echaniz, rapporteur. Au 1er janvier 2025, le parc locatif privé comptait 1,1 million de passoires thermiques, c’est-à-dire des biens classés F et G.
 
@@ -1136,7 +1082,6 @@ Amendements CE39 de Mme Anaïs Belouassa-Cherifi et CE46 de M. Boris Tavernier (
 Mme Sandrine Nosbé (LFI-NFP). L’amendement CE39, qui est de repli, vise à encadrer plus strictement les conditions d’application du complément de loyer, afin de garantir qu’il demeure une exception limitée aux logements présentant réellement des caractéristiques exceptionnelles.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 Le flou juridique qui entoure la notion de « caractéristiques de localisation ou de confort déterminantes » est systématiquement exploité pour justifier des compléments de loyer indus. Aussi la jurisprudence a-t-elle progressivement précisé les contours de ce dispositif, qui doit reposer sur des caractéristiques « propres et objectives », excédant « largement » celles de logements comparables. Nous proposons donc d’ajouter les adjectifs « propres et objectives » à la définition actuelle.
 
@@ -1159,7 +1104,6 @@ La commission rejette l’amendement CE39.
 Elle adopte l’amendement CE46.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 Amendement CE71 de M. Inaki Echaniz
 
@@ -1190,7 +1134,6 @@ Il faut être aveugle et sourd pour croire que le complément de loyer ne pose p
 La commission rejette l’amendement.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Amendements CE40 de Mme Sandrine Nosbé et CE52 de Mme Annaïg Le Meur (discussion commune)
 
@@ -1215,7 +1158,6 @@ M. Frédéric Falcon (RN). Nous ne sommes pas libéraux, madame Nosbé : nous es
 La gestion de pénurie, c’est-à-dire la politique menée depuis une dizaine d’années, ne fonctionne pas. Avec davantage de réglementations et de contraintes, vous obtiendrez le résultat inverse à celui que vous escomptez. C’est presque une loi scientifique, mais vous refusez de l’entendre.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 Nous nous abstiendrons sur l’amendement de Mme Le Meur, qui procurerait une légère amélioration, et nous nous opposerons à celui de Mme Nosbé.
 
@@ -1244,7 +1186,6 @@ Suivant l’avis du rapporteur, la commission adopte l’amendement.
 Suivant l’avis du rapporteur, la commission rejette l’amendement CE54 de M. Frédéric-Pierre Vos.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 Amendement CE12 de M. Frédéric Falcon
 
@@ -1273,7 +1214,6 @@ Amendement CE50 de M. Boris Tavernier
 M. Boris Tavernier (EcoS). Cet amendement vise à rendre automatique – et non plus optionnelle – la mise en demeure, par le préfet, d’un bailleur dont il constate qu’il ne respecte pas les règles relatives à l’encadrement des loyers ou au complément de loyer. De cette manière, un bailleur pourra être mis en demeure de ne plus percevoir ce complément et de rembourser le trop-perçu à son locataire. S’agissant des compléments de loyer justifiés par la localisation du logement ou par des critères de confort, l’appréciation serait laissée au juge judiciaire.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 M. Inaki Echaniz, rapporteur. Sauf exception, en droit français, l’autorité administrative n’est jamais contrainte de prononcer une amende. Dans les faits, en cas d’abus manifeste, le préfet met en demeure le propriétaire et quand ce dernier ne formule pas d’observations, l’amende est prononcée. Dans la plupart des cas, le trop-perçu est remboursé avant que la sanction ne soit prise.
 
@@ -1300,7 +1240,6 @@ M. François Jolivet (HOR). Est-ce que le droit à l’erreur, consacré par la 
 M. Inaki Echaniz, rapporteur. L’amende n’est prononcée que si la procédure à l’amiable a échoué. Dans la majeure partie des cas, les propriétaires remboursent le trop-perçu au titre de cette procédure et réévaluent le montant du loyer. Moins de trente amendes ont été prononcées à Paris depuis l’entrée en vigueur de l’expérimentation. Seuls les rares propriétaires qui refusent la conciliation sont sanctionnés.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 M. Frédéric Falcon (RN). Veuillez rester poli, monsieur le rapporteur. Ce n’est pas grave d’avoir des désaccords idéologiques ; nous sommes là pour débattre. En revanche, vos petites accusations en dessous de la ceinture ne sont pas au niveau. Aujourd’hui, vous êtes une petite personne.
 
@@ -1325,7 +1264,6 @@ L’amendement CE51 est retiré.
 La commission rejette l’amendement CE35.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 Elle adopte l’amendement rédactionnel CE76 de M. Inaki Echaniz, rapporteur.
 
@@ -1350,7 +1288,6 @@ M. Inaki Echaniz, rapporteur. Une telle mesure aurait pour effet de bord de gele
 Mme Danielle Simonnet (EcoS). Je soutiens cet amendement sur le fond, mais l’enjeu est de faire adopter la proposition de loi le plus tôt possible car, d’ici à un an, il n’y aura plus d’encadrement des loyers du tout. Nous ne pourrons gagner sur l’encadrement et le gel des loyers à la fois, raison pour laquelle mon groupe ne votera pas cet amendement.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 La commission rejette l’amendement.
 
@@ -1375,7 +1312,6 @@ M. Inaki Echaniz, rapporteur. Si la majorité des professionnels de l’immobili
 Nous inspirant de ce qui a été fait pour la déclaration des meublés de tourisme, Annaïg Le Meur et moi-même avions d’ailleurs recommandé, dans le cadre de notre mission flash sur l’évaluation de l’expérimentation de l’encadrement des loyers, d’aboutir à un téléservice permettant aux professionnels de l’immobilier de saisir facilement les données.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 Mme Annaïg Le Meur (EPR). Vous proposez de doubler les amendes, alors qu’elles ne sont que très rarement prononcées. Dans l’attente de la création d’une plateforme de saisie des données, qui sera effectivement utile, je préfère ne pas voter cet amendement.
 
@@ -1396,7 +1332,6 @@ La commission adopte l’ensemble de la proposition de loi modifiée.
 * *     *
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 # LISTE DES PERSONNES AUDITIONNÉES
 
@@ -1443,7 +1378,6 @@ M. Matthieu Groussin, conseiller « Habitat, énergie et PCAET »
 Mme Montaine Blonsard, responsable des relations avec le Parlement
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 M. Patrick Ameco, adjoint au Maire de Marseille
 

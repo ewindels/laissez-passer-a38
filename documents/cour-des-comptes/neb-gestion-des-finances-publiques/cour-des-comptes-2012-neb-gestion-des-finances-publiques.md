@@ -104,7 +104,6 @@ errata: []
 ## Programme 309 – Entretien des bâtiments de l’Etat
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 3 -->
 
 #### SOMMAIRE
 
@@ -131,7 +130,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -158,7 +156,6 @@ En termes institutionnels, si les quatre premiers programmes recouvrent l’acti
 -pour le programme 218, qui regroupe des services principalement de soutien : le SGM, les cabinets ministériels (dont le nombre est passé de 6 à 9 en 2012), l’institut de la gestion publique et du développement économique (IGPDE), le service du haut fonctionnaire de défense et de sécurité (HFDS), le service du traitement du renseignement et de l’action contre les circuits financiers clandestins (TRACFIN), le service des achats de l’Etat (SAE), l’inspection générale des finances (IGF), le contrôle général économique et financier (CEGEFI), la direction des affaires juridiques (DAJ) ;
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 5 -->
 
 -pour le programme 221, qui regroupe les dépenses de directions et services d’état-major : la direction du budget (DB), la direction générale de la modernisation de l’Etat (DGME), l’agence pour l’information financière de l’Etat (AIFE), le conseil de normalisation des comptes publics (CNOCP), l’opérateur national de paye (ONP), une partie de l’activité de la direction générale de l’administration et de la fonction publique (DGAFP), l’autorité de régulation des jeux en ligne (ARJEL).
 
@@ -181,7 +178,6 @@ Les dépenses de personnel y sont très majoritaires, le titre 2 représentant 7
 [^1]: 1 Selon le périmètre des rapports d’activité pour 2011 des ministères du Budget et de l’Economie : 146 162 agents dont 122 537 DGFIP et 17 666 DGDDI (Budget) ; 13 785 agents (Economie).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 - une sous-exécution du titre 2 hors CAS Pensions pour les autres programmes (- 4,05 % pour le programme 218, - 6,86 % pour le programme 221) ;
 
@@ -200,7 +196,6 @@ Les dépenses de personnel y sont très majoritaires, le titre 2 représentant 7
 \5. Les indicateurs de performance, qui ont été améliorés dans leur pertinence et leur mode de calcul sur l’entretien des bâtiments de l’Etat, doivent encore s’améliorer à la DGFIP (coût de gestion de l’impôt ; lutte contre la fraude fiscale), à la DGDDI (pertinence de l’affichage du délai en douane) et à la DGAFP (formation).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 7 -->
 
 ##### Appréciation d’ensemble sur l’exécution 2012
 
@@ -219,7 +214,6 @@ Des investissements porteurs de performance et de gains d’effectifs sont annul
 Enfin, plusieurs indicateurs de performance doivent être revus, notamment sur la fraude fiscale et le coût de gestion de l’impôt.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### __________________ RECOMMANDATIONS _________________
 
@@ -240,7 +234,6 @@ Elle renouvelle trois de ses précédentes recommandations :
 -Recommandation n°6 : prévoir, pour le programme 309, un budget comportant des autorisations d’engagement et des crédits de paiement de montants différents (c’est-à-dire en AE≠CP).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 9 -->
 
 <!-- tableau id=p009-t055 pages=9 -->
 - **Titre** : Mission Gestion des finances publiques et des ressources humaines – Tableau de synthèse par programme
@@ -267,7 +260,6 @@ Elle se compose de six programmes qui peuvent être classés en trois catégorie
 -deux programmes correspondant à l’activité fiscale, comptable et douanière de l’Etat (programme 156 - Gestion fiscale et financière de l’Etat et du secteur public local – 8,4 Md€ de CP en LFI 2012) (programme 302 Facilitation et sécurisation des échanges – 1,6 Md€), placés sous la responsabilité du DGFIP et du DGDDI ; - deux programmes transversaux des ministères financiers et des chantiers des systèmes d’information financière de l’Etat, Chorus et le SI paye (Opérateur national de paye), dont le responsable est le secrétariat général des ministères financiers (SGM) : le programme 218 - Conduite et pilotage des politiques économique et financière (881 M€) – dont l’intitulé ne correspond pas au contenu réel d’un programme principalement de soutien – et le programme 221 - Stratégie des finances publiques et modernisation de l’Etat (278 M€), incluant notamment la direction du budget et la direction générale de la modernisation de l’Etat (jusqu’en 2012) ; le regroupement de ces deux programmes, désormais pilotés par le même responsable, pourrait être étudié ou, à tout le moins, leurs frontières clarifiées ; deux programmes interministériels : l’un correspond au rôle de l’Etat propriétaire, incarné par le service France Domaine de la DGFIP, dans l’entretien des bâtiments de l’Etat (programme 309 - Entretien des bâtiments de l’Etat – 206 M€) ; l’autre à son rôle en matière de ressources humaines, avec l’action de la direction générale de l’administration et de la fonction publique (DGAFP : programme 148 - Fonction publique). Ce programme ne portant qu’une partie très limitée de l’action sociale et de 2 La mission Economie, qui regroupe notamment les moyens de la direction générale du Trésor, représente des dépenses budgétaires huit fois moins importantes que la mission Gestion des finances publiques et des ressources humaines.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 11 -->
 
 formation de l’Etat, son intitulé est en décalage avec son périmètre budgétaire.
 
@@ -310,7 +302,6 @@ En 2012, l’exécution des dépenses de la mission GFPRH est restée, contraire
 Globalement, en 2012, la mission a été contributrice nette à l’équilibre des différentes LFR et du décret d’avance.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 13 -->
 
 ### A - En 2012, une consommation des crédits contenue dans l’enveloppe budgétaire initiale et en baisse par rapport à 2011
 
@@ -362,7 +353,6 @@ L’écart entre la prévision et la réalisation sur le titre 2 est en diminuti
 [^5]: 5 Données LFI 2012.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 15 -->
 
 #### 1 - Une sous-évaluation du titre 2 hors contribution au CAS Pensions
 
@@ -388,7 +378,6 @@ La sous-évaluation des effets des mesures générales, notamment de la garantie
 [^6]: 6 Le socle d’exécution (n-1) correspond à la prévision d’exécution en (n-1) de la masse salariale hors CAS Pensions. Cette prévision est faite dans le PLF (n) et sert à calculer la masse salariale prévisionnelle de l’année (n), compte tenu des effets de périmètre, des mesures nouvelles et des mesures non reconductibles. 7 Ecart entre la prévision du socle d’exécution (n-1) en PLF (n) et l’exécution du titre 2 hors CAS Pensions en (n-1).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 En outre, un important écart par rapport à la prévision concerne les mesures dites « autres «  (rachats de jours sur le compte épargne temps plus importants que prévus, moindres économies au titre des retenues pour services non faits, versements plus élevés d’indemnités de départ volontaire, etc.).
 
@@ -415,7 +404,6 @@ Principaux écarts entre prévision et exécution du titre 2 hors CAS Pensions �
 Pour la DGDDI, le dépassement sur les dépenses de titre 2 hors CAS Pensions s’accroît (0,89 % en 2010, 1,09 % en 2011, 1,66 % en 2012). L’impasse budgétaire s’explique principalement par un GVT solde sensiblement supérieur à la prévision de 9 M€ et par une sous-évaluation du socle d’exécution 2011 (+4,2 M€). En budgétisation, les avancements de grade et de corps, auparavant pris en compte dans le schéma d’emplois, ont été omis dans le calcul du GVT positif à l’occasion d’un changement du mode de comptabilisation. De ce fait, le GVT positif a été sous-évalué de 4,1 M€ par rapport à la prévision ; de surcroît, le coût des avancements d’échelon, estimé en LFI à 6,8 M€, s’est élevé à 8,3 M€. Les dépassements du programme 302 ne sont donc que partiellement imputables à la sous-estimation récurrente du socle d’exécution, qui représente un effet de 4,2 M€ en 2012 et que la DGDDI invoque comme un défaut originel du budget triennal 2011-2013. Celle-ci était nettement plus prononcée en 2011. De même, la DGDDI fait état du débasage en 2012 des gains attendus de la journée de carence (1,2 M€ prévus en début 8 La LFI 2012 s’est établie à 4 945,3 M€ pour le programme 156 et à 785,4 M€ pour le programme 302, compte tenu de l’amendement relatif au jour de carence (- 7,7 M€ pour la DGFIP et – 1,2 M€ pour la DGDDI).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 17 -->
 
 d’année) plus importants que les économies effectivement réalisées (0,6 M€). Or, cela ne peut expliquer qu’à hauteur de 0,6 M€ l’écart entre la prévision et l’exécution du titre 2 hors CAS Pensions (11,8 M€), soit 5,4 % du total.
 
@@ -446,7 +434,6 @@ Comme l’indique le tableau infra, en 2011, sur l’ensemble de la mission, le 
 Cette surévaluation du nombre de départs à la retraite a été identifiée pour la DGFIP en début d’année 2012, notamment par le CBCM qui constatait des tendances baissières sur les autres programmes rattachés au ministère de l’économie et des finances. Elle s’explique en partie par une budgétisation délibérément optimiste afin de respecter le schéma d’emplois sous-jacent au budget triennal 2011-2013, lui-même élaboré avant la réforme des retraites issue de 2010. Cela pose une difficulté au regard de la sincérité du PLF, dont les hypothèses de départs en retraite (3 700 ETP) se sont finalement révélées supérieures de 282 ETP à l’exécution. Une amélioration des prévisions de départ à la retraite du programme 156 suppose une exploitation accrue des données du système d’information des ressources humaines (SIRH).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La DGDDI avait projeté, pour sa part, 600 départs puis 650 en tout début de gestion. L’exécution n’a été que de 512. Des mesures correctrices ont été prises en août 2012, la direction renonçant à l’abondement de 37 emplois approuvé par le ministre en avril.
 
@@ -472,7 +459,6 @@ Les incertitudes se sont révélées plus fortes encore sur  la prévision des s
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 19 -->
 
 #### 3 - Une budgétisation sur le programme 309 peu satisfaisante
 
@@ -489,7 +475,6 @@ La programmation en AE = CP qui a été jusqu’à présent appliquée au progra
 En résumé, et selon l’avis du CBCM, la qualité de la programmation initiale a progressé malgré les lacunes persistantes évoquées précédemment : sur les 17 avis rendus sur la PBI 2012, celui-ci n’a émis qu’un avis défavorable sur le programme 302. Les prévisions de consommation du titre 2 dépassaient le montant de la prévision budgétaire initiale de 9,6 M€ « malgré la prise en compte d’une ouverture de crédits supplémentaires de 10,7 M€ obtenue en budgétisation ». Dès le début de l’année, la levée de la réserve de précaution était jugée insuffisante pour couvrir le dépassement de crédit. S’agissant des dépenses hors titre 2, la prévision de gestion excédait la PBI de 15,1 M€ en AE et 23,3 M€ en CP. Ces prévisions rendaient inéluctable la levée de la réserve de précaution pour une large partie en hors titre 2.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Pour le programme 156, les tensions sur le titre 2 avaient bien été identifiées dès le début de l’année, de même que la nécessité de la levée de la réserve de précaution pour y faire face, mais n’ont pas remis en cause l’avis favorable du CBCM.
 
@@ -521,7 +506,6 @@ Le solde des crédits gelés au sein de la mission (soit 65 %) a servi soit à a
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 21 -->
 
 #### 2 - Des annulations réglementaires et législatives sur le « hors titre 2 »
 
@@ -558,15 +542,12 @@ Deux abondements de crédits sont intervenus en décret d’avance sur le titre 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 21 -->
 
 [^9]: 9 L’écart entre les AE et les CP tient à un décret de transfert de 51,38 M€ en AE entre les programmes 181 et 218, ce dernier pilotant notamment le relogement des services centraux de l’Autorité de Sûreté Nucléaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Source : secrétariat général des ministères économique et financier.
 
@@ -579,7 +560,6 @@ En 2012, comme l’an dernier, les marges de manœuvre sur le titre 2 ont dispar
 [^10]: 10 Résultant d’un déficit hors CAS Pensions de 10 M€ en 2011 et du rebasage du socle 2011 en LFI 2012 à hauteur de 4,4 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 23 -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -622,7 +602,6 @@ La DGFIP et la DGDDI apportent la plus forte contribution à la sous-exécution 
 [^11]: 11 Equivalent temps plein travaillé.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 2 - Une réduction des emplois inférieure aux objectifs
 
@@ -651,7 +630,6 @@ Enfin, pour le programme 156, la DGFIP a tenu ses objectifs de suppressions d’
 [^12]: 12 - 2 438 suppressions prévues contre -2 439 suppressions réalisées.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 25 -->
 
 #### 3 - Une masse salariale en légère augmentation malgré la baisse des effectifs
 
@@ -674,7 +652,6 @@ la mission
 La mission a pu respecter dans son ensemble l’enveloppe initiale de titre 2, malgré un dépassement de 35,35 M€ sur les dépenses hors CAS Pensions (22,35 M€ pour le programme 156 et 13 M€ pour le programme 302), grâce à la surévaluation de la contribution au CAS Pensions et aux possibilités de redéploiement offertes par les programmes 221 et 218, sous-exécutés. La surévaluation de la contribution au CAS Pensions, principalement constatée sur le programme 156, a permis à la DGFIP de limiter les ouvertures de crédits infra-annuelles, l’abondement intervenu en décret d’avance s’étant finalement révélé inutile.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t200 pages=26 -->
 - **Titre** : L’ « auto-assurance » entre programmes et avec le CAS Pensions
@@ -709,7 +686,6 @@ d) Un infléchissement du rythme de progression du titre 2
 La masse salariale de la mission s’élève à 8 681 M€ en 2012, soit une augmentation de 40 M€ par rapport à l’exécution 2011 et 172 M€ par rapport à l’exécution 2010, malgré la réduction des effectifs.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 27 -->
 
 Cette dynamique s’explique par la progression de la contribution au CAS Pensions (+ 78 M€ en 2012 par rapport à 2011 et + 198 M€ par rapport à 2010). Les effets « inflationnistes » sur la dépense de la contribution au CAS Pensions étaient renforcés jusqu’en 2011 par l’augmentation du titre 2 hors CAS Pensions, en lien avec les mesures catégorielles prises dans le cadre des réformes de la DGDDI (réforme du dédouanement, resserrement du maillage territorial) et de la DGFIP (fusion de la DGI et de la DGCP). Le coût moyen (hors contribution au CAS Pensions) d’un ETPT s’élève ainsi à plus de 44 000 € en 2012 comme en 2011, soit 5,7 % de plus que la moyenne constatée pour le budget général13.
 
@@ -750,15 +726,12 @@ La masse salariale progresse de 0,47 % par rapport à 2011 pour l’ensemble de 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 27 -->
 
 [^13]: 13 41 728 € en 2011.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Source: RAP et secrétariat général des ministères économique et financier
 
@@ -790,7 +763,6 @@ Le taux de retour par agent reste globalement élevé dans les deux directions �
 Les dépenses de fonctionnement de la mission, hors subventions pour charges de service public, s’élèvent à  2 176 M€ en 2012 à périmètre constant. L’objectif assigné par la loi de programmation pour les finances publiques (LPFP) 2011-2014 (- 10 % sur 2011-2013) n’est pas encore atteint mais la décrue des dépenses de fonctionnement a été amorcée. La diminution s’élève à - 5,1 % en exécution 2012 par rapport à la LFI 2010, qui sert de référence.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 29 -->
 
 <!-- tableau id=p029-t244 pages=29 -->
 - **Titre** : Suivi de l’objectif – 10 % par rapport à la LFI 2010
@@ -810,7 +782,6 @@ Les dépenses de fonctionnement courant ont été les premières concernées par
 Ces choix contraints sur les dépenses de fonctionnement courant, qui contrastent avec les facilitées accordées aux buralistes (15,1 M€ dépensés en 2012 à leur profit par anticipation sur l’année 2013, voir développements infra) ne doivent pas se faire au détriment de la qualité des missions. Les dépenses de fonctionnement courant sont appelées à subir de nouvelles réductions en 2013, ce qui pèsera sur les performances et la productivité à venir, à organisation administrative constante, alors même que le taux de retour catégoriel, le coût salarial et immobilier par agent restent plus élevés au sein de la mission que dans d’autres administrations.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### C - Des marges de manœuvre sur les dépenses d’intervention
 
@@ -850,15 +821,12 @@ La principale autre dépense d’intervention de la mission correspond au financ
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 31 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 [^14]: 14 Elle couvre, dans le cadre d’une convention signée avec l’Etat, la rémunération des opérateurs de communications électroniques pour les investissements et la maintenance engagés en matière de sécurité des correspondances des autorités habilitées et d’interception autorisée des correspondances (article D 98-7, IV a et b du code des postes et télécommunications électroniques).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 31 -->
 
 Source: secrétariat général des ministères économique et financier.
 
@@ -890,7 +858,6 @@ Les dépenses d’investissement de la mission sont régulièrement sous-exécut
 [^15]: 15 Cf. Cour des comptes, Rapport public annuel 2013, tome I – pages 583 et suiv.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t189 pages=32 -->
 - **Titre** : La sous-consommation du titre 5 de la mission
@@ -918,7 +885,6 @@ En outre, la sous-exécution du titre 5 tient à des reports d’investissement 
 [^16]: 16 Ce projet, estimé à 911,5 M€ sur une période de dix ans selon le PAP 2013, a enregistré des retards significatifs sur la période récente liés, notamment, aux incertitudes sur la définition des besoins de RSP, future application dédiée au recouvrement des impôts.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 33 -->
 
 #### 2 - Des dépenses d’entretien immobilier dont l’exécution s’améliore
 
@@ -937,7 +903,6 @@ Le rapport entre les finalités de ces dépenses et l’objet de la mission pose
 [^17]: 17 10 M€ en 2012. 18 40 M€ en 2012.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### F - Six opérateurs dont l’action est concentrée sur la formation interministérielle
 
@@ -960,7 +925,6 @@ Les IRA ont réduit entre 2010 et 2012 leurs effectifs permanents de 3 ETP, soit
 [^19]: 19 Données de la LFI 2012. 20 LFI 2012.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 35 -->
 
 S’agissant de l’ENA, l’exécution 2012 affiche une diminution de 8,1 ETP par rapport à l’exécution 2010, soit une diminution annuelle moyenne de 2 %.
 
@@ -989,7 +953,6 @@ Les subventions aux IRA et à l’ENA se sont élevées à 73,43 M€ en 2012, s
 [^21]: 21 La formation initiale et continue des fonctionnaires de l’Etat imputée sur le programme 148 correspond à des actions interministérielles pilotées par la DGAFP, qui s’ajoutent aux formations ministérielles, imputées sur les programmes correspondants.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ## III - Une dépense irrégulièrement anticipée en 2012 en faveur des buralistes, des indicateurs de fraude à mieux valoriser
 
@@ -1010,7 +973,6 @@ Comme les années passées, il n’existe pas, dans la plupart des cas, de corr�
 Au surplus, les résultats des indicateurs d’une année n ne sont connus qu’au printemps de l’année n+1, alors que le budget de l’année n+1 est élaboré dans le courant de l’année n. De la sorte, les résultats de la performance de l’année n ne peuvent influencer que le budget de l’année n+2.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 37 -->
 
 Les résultats des indicateurs de performance, à défaut de pouvoir être exploités au moment de la programmation budgétaire, ont parfois servi d’éclairage au pilotage infra-annuel de la dépense.
 
@@ -1031,7 +993,6 @@ Au niveau de la mission, quatre indicateurs étaient mis en avant en 2012. Il s�
 [^22]: 22 Cf. La gestion et le contrôle de la TVA (rapport au titre de l’article 58-2 de la LOLF, Assemblée nationale – février 2012) pages 64 et 76.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 -du délai moyen d’immobilisation des marchandises dédouanées dans la journée : cet indicateur de résultats, qui illustre l’activité historique de la Douane, ne reflète pourtant qu’une faible partie de son activité23 ;
 
@@ -1046,7 +1007,6 @@ La part des agents bénéficiant d’une procédure de rémunération à la perf
 Pour la DGDDI, le délai moyen d’immobilisation des marchandises dédouanées dans la journée s’élève à 4 mn 46 s25 en 2012 23 L’action n°4 relative au dédouanement ne représente que 15 % des crédits de la DGDDI inscrits en PLF 2012 alors que l’action n°5 relative aux missions fiscales représente 26 % du total, et l’action n°1 relative à la lutte contre la fraude 27 %. 24 La catégorie A est sortie du suivi de l’indicateur car la rémunération à la performance devait être généralisée sur 2012 (notamment mise en place de la prime de fonction et de rendement). 25 Donnée communiquée par la DGDDI en février 2012.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 39 -->
 
 pour un objectif de 6 mn 35 s. Il est en constante diminution d’année en année et affiche une baisse de 38 % sur 2010-2012. Ces bons résultats montrent que l’objectif initial en matière de rapidité du dédouanement est atteint et plaident en faveur d’une réflexion approfondie sur la définition d’indicateurs plus en lien avec les priorités d’avenir de la DGDDI, notamment en matière de lutte contre la fraude.
 
@@ -1067,7 +1027,6 @@ Sur l’ensemble de la mission, les montants ouverts en LFI 2012 ont été rédu
 [^26]: 26 Voir l’enquête sur La gestion et le contrôle de la TVA demandée par la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée Nationale dans le cadre de l’article 58-2 de la LOLF, février 2012.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En exécution, les plafonds fixés par le budget triennal 2011-2013 (11,59 Md€) ont été respectés (11,52 Md€ consommés).
 
@@ -1096,7 +1055,6 @@ Les autorisations d’engagement affectées non engagées au 31 décembre 2012, 
 La rigidité de la dépense sur la mission GFPRH est principalement imputable à l’importance des crédits de masse salariale (plus de trois quarts des crédits). Pour autant, la mission est contributrice nette à l’équilibre des finances publiques, notamment sous l’effet d’un taux de contribution au non remplacement des départs à la retraite régulièrement supérieur à l’objectif de 50 %. Le non-remplacement a été de 72 % en 2010, de 64 % en 2011 et de 67 % en 2012. Les dépenses d’intervention sont relativement circonscrites, mais pourraient être réduites s’agissant des aides aux buralistes (cf. développements supra).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 41 -->
 
 ## IV - Les recommandations de la Cour
 

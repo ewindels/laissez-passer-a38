@@ -40,7 +40,6 @@ errata:
 ##### Avril 2025
 
 <!-- p. 3 -->
-<!-- entete-page: 3 -->
 
 ## Sommaire
 
@@ -82,7 +81,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 -->
 
 <!-- sommaire -->
   - COUR DES COMPTES A - L’impact des annulations de crédits — p. 67
@@ -103,7 +101,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: 5 -->
 
 COUR DES COMPTES
 
@@ -126,7 +123,6 @@ La mission se caractérise par le poids prépondérant des dépenses de masse sa
 Les 1 075 249 ETPT de la mission inscrit en loi de finance initiale (LFI) représentent 54,1 % du total du plafond d’emplois autorisés pour le budget général et les budgets annexes de l’État. Le principal enjeu de gestion de la mission est donc le pilotage de la masse salariale et la gestion des ressources humaines dans un contexte complexe alliant une baisse tendancielle
 
 <!-- p. 6 -->
-<!-- entete-page: 6 -->
 
 COUR DES COMPTES
 
@@ -163,7 +159,6 @@ Le MEN a décidé d’anticiper le passage de tous les AESH sur le titre 2, init
 Depuis 2010, le MEN bénéficie également de crédits dans le cadre des plans dits « sectoriels » (les quatre programmes d’investissements d’avenir et le plan de relance). Au service de projets éducatifs innovants et en faveur du développement du numérique, ces plans
 
 <!-- p. 8 -->
-<!-- entete-page: 8 -->
 
 COUR DES COMPTES
 
@@ -206,7 +201,6 @@ Programme  143 – Enseignement technique agricole
 Source : Chorus
 
 <!-- p. 11 -->
-<!-- entete-page: 11 -->
 
 COUR DES COMPTES
 
@@ -227,7 +221,6 @@ COUR DES COMPTES
 \7. Indiquer, au niveau de la présentation stratégique de la mission, la dépense publique par élève aux différents niveaux de formation, et distinguer enseignements public, privé sous contrat et technique agricole (recommandation reformulée) (MEN).
 
 <!-- p. 13 -->
-<!-- entete-page: 13 -->
 
 COUR DES COMPTES
 
@@ -259,7 +252,6 @@ Le tableau ci-dessous offre une vue synthétique des moyens alloués à la missi
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 -->
 
 COUR DES COMPTES
 
@@ -304,7 +296,6 @@ Le détail de la LFI figure en Annexe n° 3 :. Source : loi de finances initiale
 La loi de finances pour 2024 a été adoptée après que le gouvernement a engagé sa responsabilité en application de l’article 49-3 de la Constitution. Plusieurs amendements modifiant le projet de loi de finances ont été adoptés pour un montant total de 168,3 M€. Les crédits du programme 230 ont été majorés afin de développer les brigades anti-harcèlement (+ 30 M€), de revaloriser les personnels de santé scolaire (+ 22 M€) et de financer les nouvelles mesures éducatives en faveur de la politique de la ville (+ 80 M€)4.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### B - Les hypothèses budgétaires
 
@@ -329,7 +320,6 @@ Note : L’évolution tendancielle inclut entre autres le glissement vieillesse 
 [^4]: 4 Le détail des amendements figure en Annexe n° 3.
 
 <!-- p. 17 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 17 -->
 
 #### C - Les annulations de crédits à hauteur de 692 M€
 
@@ -348,7 +338,6 @@ La prévision d’exécution a été revue à la hausse de 231,6 M€ sur le tit
 [^5]: 5 Le DPGECP doit être déposé avant le 15 février. 6 Selon le ministère, ces mesures concernaient entre autres la revalorisation de la prime de fidélisation en Seine Saint-Denis et l’attribution de 5 points d’indice supplémentaires au 1er janvier 2024. 7 Une sous-consommation de 287,8 M€ était attendue sur le CAS Pensions après dégel de la réserve de précaution. La prévision de dépense faisait apparaître un besoin de financement sur l’ensemble des programmes à l’exception du programme 141 qui affichait une sous-consommation de 41 M€ sur le titre 2 hors CAS Pensions.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 En CRG2, la prévision de dépense s’est encore accrue de 76,1 M€ en raison principalement de la révision du coût de la garantie individuelle de pouvoir d’achat8 (GIPA) (+ 61 M€). Le dépassement prévisionnel sur le titre 2 hors CAS pensions était estimée en octobre à 849 M€. Le ministère envisageait à ce stade le dégel de la réserve de précaution (402,6 M€), ainsi que l’utilisation des crédits non consommés sur le CAS Pensions (255,6 M€ d’économies attendues). Comme le souligne le CBCM dans son avis, « si la fongibilité des crédits du CAS Pensions au profit du hors CAS Pensions n’est en principe pas pratiquée, elle paraît toutefois difficilement évitable » et permettrait de limiter l’ouverture nette de crédits en loi de fin de gestion à 190,9 M€.
 
@@ -359,7 +348,6 @@ Les projections de dépenses des programmes 140, 141 et 230 présentées par le 
 [^8]: 8 L’indemnité de garantie individuelle du pouvoir d’achat a pour but de compenser la perte de pouvoir d'achat d’un agent dont la rémunération a peu augmenté au cours des quatre dernières années. 9 L’amendement AN n° II-1863 a abondé le hors titre 2 du programme 230 de 30 M€. 10 Les 24 M€ de crédits maintenus sur le hors titre 2 devaient également permettre de financer le virement à destination du P214 destiné à rétablir partiellement les crédits gagés pour la médecine scolaire par l’amendement II-810. Comme le rappelle le CBCM dans ses notes, ce basculement n’avait pas l’assentiment de la direction du Budget. 11 Le besoin en autorisation d’engagement s’expliquait par la nécessité de signer avant la fin de l’année le bail de l’opération de regroupement immobilier de plusieurs services de l’administration centrale à Gentilly. Cette
 
 <!-- p. 19 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 19 -->
 
 ###### 2 - Le programme 143 – Enseignement technique agricole
 
@@ -374,7 +362,6 @@ La programmation budgétaire du programme 143 anticipe chaque année depuis 2006
 opération nécessitait 201,5 M€ alors que seuls 31,1 M€ avaient été prévus en LFI. Le besoin de crédits de paiement s’expliquait quant à lui principalement par un besoin de financement au titre des systèmes d’information et des grands projets informatiques (+ 12,5 M€). 12 Le visa du DPGECP par la CBCM est intervenu tardivement le 28 mars 2024 suite au refus de visa de la première version du document qui affichait un dépassement de crédits. 13 Ces établissements, définis à l’article L. 813-9 du Code rural et de la pêche maritime, privilégient une pratique pédagogique basée sur l’alternance entre enseignement en établissement et insertion en milieu professionnel sous statut scolaire. Les maisons familiales rurales en font notamment partie. 14 Malgré des annulations de crédits, les deux exercices précédents s’étaient soldés par une sous-consommation de crédits (- 12,3 M€ en 2022 et - 21 M€ en 2023). 15 Le déficit estimé à près de 20 M€ en CRG1 a pu être réduit par l’apport de nouvelles ressources et la réduction de prévisions de dépenses, en particulier l’allocation des élèves en stage de la voie professionnelle revue à la baisse (- 12,6 M€) et l’annulation des dépenses relatives au permis de conduire (- 3,5 M€).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 d'heures d'enseignement ou de documentation dispensées par certains personnels16 des établissements privés du temps plein17. Dans son avis sur le caractère soutenable de la programmation pour 2024, le CBCM appelle à la budgétisation de ces crédits en hors titre 2. La Cour aussi ne peut que s’interroger sur la nécessité de maintenir ce mouvement récurrent, alors que son montant peut être estimé de façon fiable et porté en hors titre 2 dès la programmation.
 
@@ -389,7 +376,6 @@ Cette sous-execution se poursuit en 2024. Le MEN a confirmé tardivement les don
 [^16]: 16 Personnels enseignants et documentalistes à temps incomplet (moins de 9 heures par semaine), salariés de droit privé recrutés directement par les chefs d’établissement dans la limite de 15 % de la dotation globale horaire allouée par l’État (part structurelle), et remplacements de courte durée (part conjoncturelle), les remplacements correspondant aux dispositifs nationaux étant financés prioritairement sous forme d’heures supplémentaires effectives (article R. 813-17 du Code rural et de la pêche maritime). Ce mouvement de fongibilité technique est soumis à l’avis du CBCM. 17 Ces établissements, définis à l’article L. 813-8 du Code rural et de la pêche maritime, privilégient une pratique pédagogique basée sur l’enseignement en établissement. 18 Il convient de noter que ces crédits ne rendent pas compte de l’intégralité de l’effort au titre de la formation des personnels. Ils ne recouvrent pas les dépenses indirectes liées aux décharges des formateurs et aux absences des enseignants formés. Inclure ces coûts nécessiterait d’agréger des données de gestion RH avec des données budgétaires gérées au niveau déconcentré. Le MEN n’est pas en mesure d’effectuer ce calcul. 19 En 2023 aussi, le MEN n’avait pas été en mesure de fournir les chiffres d’exécution de cette enveloppe. Les données alors extraites de Chorus par la Cour ont été confirmées par celles publiées dans le RAP 2023.
 
 <!-- p. 21 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 21 -->
 
 ###### Graphique n° 2 : prévision et consommation des dépenses de personnel (T2)
 
@@ -425,7 +411,6 @@ Paradoxalement, cette sous-exécution chronique s’accompagne d’une hausse co
 Le ministère justifie la sous-exécution de cette enveloppe par la baisse des effectifs de stagiaires en formation initiale, les abandons de lauréats en cours de formation et par le fait que les stagiaires à temps plein (titulaires d’un master MEEF ou disposant d’une expérience antérieure suffisante) sont rémunérés sur d’autres actions. Malgré ces effets bien identifiés, la programmation budgétaire des crédits de formation initiale est toujours établie à partir du nombre de postes ouverts au concours. En outre, cette prévision ne s’effectue pas par action, mais par facteurs d’évolution de la masse salariale, ensuite ventilés par action. Cette méthode de prévision explique notamment la hausse de l’enveloppe en LFI 2024, par l’effet mécanique des mesures de revalorisation intervenues en 202320. Elle éclaire surtout la sous-exécution chronique de ces crédits, puisque les hypothèses retenues en programmation ne tiennent pas compte des effets baissiers majeurs que le ministère a pourtant clairement identifiés.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En 2023, la majeure partie l’enveloppe consacrée à la formation avait servi de réserve budgétaire, consommée sur d’autres postes de dépenses. Elle avait notamment permis le déploiement des mesures salariales interministérielles intervenues en cours d’année : malgré cette dépense non programmée de 853 M€, l’exercice s’était soldé par une sous-consommation globale du titre 2 de 454 M€21. En 2024, une telle réserve budgétaire effective a notamment pu permettre de clore l’exercice par une annulation nette de crédits de personnel (à périmètre constant, hors passage anticipé de l’ensemble des AESH sous plafond d’emplois), malgré les annulations de crédits et le besoin de financement initial (cf. supra).
 
@@ -438,7 +423,6 @@ La Cour ne peut donc qu’appeler à nouveau à la suppression de cette réserve
 [^20]: 20 Pour la formation continue, la hausse de l’enveloppe est imputable à la montée en charge de différents plans nationaux de formation. 21 Cour des comptes, Analyse de l’exécution budgétaire 2023 – mission interministérielle « Enseignement scolaire », avril 2024. 22 Amendement du Sénat n° II-20 au PLF 2024. 23 Sénat, compte-rendu intégral des débats – séance du 2 décembre 2024. 24 Ibid. 25 Amendement du Sénat n° II-18 au PLF 2025. 26 Les crédits HT2 font déjà l’objet d’une telle distinction, bien que de manière opaque pour le P140.
 
 <!-- p. 23 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 23 -->
 
 Au regard de l’importance de la formation initiale et continue des enseignants dans la conduite de la politique d’enseignement scolaire en termes d’évolution des pratiques pédagogiques et de réussite de tous les élèves, tel qu’énoncé à plusieurs reprises dans la présentation stratégique de la mission, la Cour formule deux recommandations.
 
@@ -459,7 +443,6 @@ Les crédits des personnels de santé scolaire sont répartis entre plusieurs pr
 [^27]: 27 Cour des comptes, Devenir enseignant : la formation initiale et le recrutement des enseignants des premiers et seconds degrés, Rapport public thématique, février 2023 et La Formation continue des enseignants de l’enseignement public, Référé adressé à M. le Ministre de l’éducation nationale et de la jeunesse, juillet 2023. 28 « Une mission comprend un ensemble de programmes concourant à une politique publique définie », art. 7 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Cette distinction est historique : beaucoup de psychologues du premier degré étaient des personnels en reconversion professionnelle, recrutés au sein des corps enseignants. Mais aujourd’hui, les psychologues du premier comme du second degrés sont recrutés parmi les titulaires d’un master de psychologie, et sont regroupés dans un corps unique, celui des PsyEN.
 
@@ -476,7 +459,6 @@ Les crédits ouverts en LFI ont été abondés en gestion de 1,03 Md€ en AE et
 [^29]: 29 Cour des comptes, Les médecins et les personnels de santé scolaire, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, avril 2020. 30 Définies à l’article 3 du décret n° 2017-120 du 1er février 2017 portant dispositions statutaires relatives aux psychologues de l'éducation nationale.
 
 <!-- p. 25 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 25 -->
 
 <!-- tableau id=p025-t109 pages=25 -->
 - **Titre** : Tableau n° 4 :  des crédits initiaux aux crédits consommés, en M€
@@ -526,7 +508,6 @@ Le montant total des reports de crédits s’élève à 394,13 M€ en AE et 160
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 1 - Les reports d’AE
 
@@ -555,7 +536,6 @@ Quatre décrets de transfert de crédits ont été pris en cours de gestion pour
 [^31]: 31 Le détail des reports de crédits figure en Annexe n° 4 :. 32 Décrets portant transfert de crédits n° 2024-062 et n° 2024-064 du 26 juin 2024 ; n° 2024-1060 du 23 novembre 2024 et n 2024-1077 du 28 novembre 2024.
 
 <!-- p. 27 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 27 -->
 
 - le financement des petits déjeuners à l'école dans le cadre de la stratégie nationale de lutte contre la pauvreté a été abondé de 23,1 M€ sur les crédits HT2 du programme 230 en provenance du programme 304 – Inclusion sociale et protection des personnes de la mission Solidarité, insertion et égalité des chances ;
 
@@ -590,7 +570,6 @@ Les crédits de fonds de concours ouverts en gestion se sont élevés à 35,2 M�
 Enfin, de nombreux arrêtés portant ouverture de crédits d’attributions de produits sont venus abonder les programmes de la mission pour un montant total de 3,1 M€ en AE et CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### 5 - La répartition de crédits pour mesures générales
 
@@ -611,7 +590,6 @@ D’autres mouvements sont intervenus pour un montant de 2,7 M€, notamment au 
 [^33]: 33 Cet article permet d’abonder un programme à partir des crédits de la mission Crédits non répartis. 34 Le remboursement aux collectivités est financé à partir des crédits correspondant aux retenues opérées au titre du service non fait sur le salaire des enseignants grévistes dont 6,7 M€ pour le P140 et 517 € pour le P139.
 
 <!-- p. 29 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 29 -->
 
 <!-- tableau id=p029-t110 pages=29 -->
 - **Titre** : Tableau n° 7 :  mouvements de fongibilité asymétrique, en M€
@@ -655,7 +633,6 @@ Au titre de l’année 2024, la mise en réserve initiale des crédits (566,3 M�
 [^35]: 35 Cf. Chapitre I III -C -1 -.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - un taux de 0,5 % a été appliqué aux crédits de titre 2 et aux dotations assimilables à des dépenses de personnel36 ;
 
@@ -674,7 +651,6 @@ La réserve de précaution initiale appliquée au programme 143 s’est élevée
 [^36]: 36 La part « personnel » du forfait d’externat (programme 139) ; la rémunération des AED, des AESH, des contrats aidés, des MI-SE de la Polynésie française, des personnels techniques territoriaux de Mayotte (programme 230) ; la part consacrée à la rémunération des personnels dans la subvention pour charges de service public versée aux opérateurs de l’État (programme 214) ; la gratification des stagiaires MEEF (programmes 139, 140, 141 et 230). 37 Un taux de 0,5 % a été appliqué à l’ensemble des crédits alloués aux établissements du rythme approprié et à 35,93 % des crédits alloués aux établissements du temps plein. Le taux pondéré appliqué aux établissements du temps plein s’établit ainsi à 3,7 %.
 
 <!-- p. 31 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 31 -->
 
 La loi de finances de fin de gestion a annulé 17,35 M€ en AE et 17,40 M€ en CP sur les 19,86 M€ en AE et 19,73 M€ en CP gelés du HT2, le solde (2,51 M€ en AE et 2,34 M€ en CP) ayant été libéré en fin de gestion. Les crédits gelés sur le titre 2 avaient été annulés dès février.
 
@@ -693,7 +669,6 @@ En titre 2, les programmes 139 (+ 33 M€), 214 (+ 33,5 M€) et surtout 230 (+ 
 [^38]: 38 Ce blocage prévu par la lettre plafond du 3 août 2023 devait s’appliquer en cas de baisse d’effectifs. Ces crédits ont été libérés à la demande du ministère en décembre afin de verser une aide d’urgence de 2,4 M€ à l’EPN de Mayotte suite au passage du cyclone Chido. 39 Le ministère a décidé de transférer sur le titre 2 l’intégralité du contingent des 18 578 ETP d’AESH encore rémunérés sur le HT2 au plus tard le 1er décembre 2024, soit 8 485 ETPT sur l’exercice 2024, alors que la LFI n’avait prévu que le basculement de 4 192 ETPT en T2 à la rentrée 2024, le solde devant être réalisé au 1er janvier 2025.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Sur le hors titre 2, des crédits mis en réserve ont été annulés pour un montant de 274,3 M€ en AE et de 297,7 M€ en CP.
 
@@ -722,7 +697,6 @@ Le détail de l’exécution figure en Annexe 8. Source : Chorus
 La consommation des crédits ouverts est en hausse compte tenu des annulations de crédits intervenues en début et fin de gestion. Les crédits de rémunération ont été quasiment intégralement consommés. Le hors titre 2 affiche un taux de consommation de 94,0 % en AE et de 99,0 % en CP, contre respectivement 93,5 % et 97,4 % en 2023. Au final, le volume des crédits ouverts non consommés s’élève à 401,7 M€ en AE et 70,9 M€ en CP, dont 13,3 M€ en dépenses de personnel.
 
 <!-- p. 33 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 33 -->
 
 ###### Graphique n° 4 : les facteurs d’évolution de la dépense, CP en Md€
 
@@ -741,7 +715,6 @@ En 2024, le plafond d’emplois global de la mission a donc de nouveau progress�
 Concernant les programmes d’enseignement, on remarque une légère tendance à la baisse du plafond d’emplois 2024 par rapport à l’année 2023 (- 0,4 % pour le P140, - 0,2 % pour le P141 et - 0,4 % pour le P139), ce qui est à mettre en rapport avec la baisse prévisionnelle des effectifs d’élèves, de l’ordre de 1 % dans le premier degré et de 0,2 % dans le second degré à la rentrée 202440.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t145 pages=34 -->
 - **Titre** : Tableau n° 10 :  plafond d’emplois 2024 par programme, en ETPT
@@ -771,7 +744,6 @@ En 2024, l’exécution est de nouveau marquée par une sous-réalisation du pla
 [^40]: 40 DEPP : notes d’information n°24.08 et 24.09, mars 2024. Dans le second degré, la DEPP estime une baisse de l’ordre de 9 800 élèves en 2025, puis de 30 900 en 2026 et 36 800 élèves en 2027. Dans le premier degré, elle estime une baisse de 86 100 élèves en 2025, de 75 600 élèves en 2026 et de 64 100 élèves en 2027.
 
 <!-- p. 35 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 35 -->
 
 La sous-consommation du plafond d’emplois de la mission est essentiellement portée par le MEN qui affiche une sous-réalisation de 5 513 ETPT par rapport à la LFI (contre une sous-consommation de 18 409 ETPT en 2023). En 2024, c’est le programme 214 – Soutien à la politique de l’éducation nationale qui connait le taux d’exécution le plus bas (93,7 %). Comme chaque année, le plafond d’emplois des enseignants a été surestimé : le P139 affiche un taux de consommation de 98,3 %, le P140 de 99,4 % et le P141 de 99,7 %.
 
@@ -799,7 +771,6 @@ En 2024, et pour la deuxième année consécutive, le niveau des emplois réelle
 Le programme 143 – Enseignement agricole présente une sous-réalisation du plafond d’emplois, à hauteur de 98,9 %, ce qui n’était pas le cas en 2023. L’écart de 177 ETPT par rapport à la prévision en LFI s’explique principalement par une difficulté accrue à recruter des enseignants contractuels, mais aussi des médecins scolaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### 2 - Le schéma d’emplois
 
@@ -830,7 +801,6 @@ Au MASA, le programme 143 a réalisé un schéma d’emplois de + 6 ETP pour un 
 [^41]: 41 Pour son pilotage, le ministère de l’éducation nationale a adopté un rythme calé essentiellement sur l’année scolaire, les départs et les arrivées intervenant majoritairement au mois de septembre. De ce fait, l’évolution de la consommation du plafond d’emplois d’une année donnée N résulte aux deux-tiers de la réalisation du schéma d’emplois N-1 et pour le tiers restant de la réalisation du schéma d’emplois à la rentrée de septembre de l’année en cours.
 
 <!-- p. 37 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 37 -->
 
 <!-- tableau id=p037-t105 pages=37 -->
 - **Titre** : Tableau n° 13 :  exécution du schéma d’emplois du MEN par programme, en ETP
@@ -872,7 +842,6 @@ Concernant les enseignants (titulaires et contractuels), les cibles résultant d
 - 521 ETP autorisés pour - 401 ETP constatés fin 2024, soit un écart de - 120 ETP. Dans le premier degré public, le volume cible n’a été atteint qu’au deux tiers : sur les - 631 ETP ciblés, - 944 ETP étaient comptabilisés en fin d’année. Dans le second degré public, le schéma d’emploi a été largement dépassé : 365 ETP étaient constatés, soit un écart de 516 ETP par rapport à l’autorisation. Le rattrapage de la sous exécution du schéma d’emploi 2022 se poursuit progressivement, notamment grâce à une anticipation plus forte de la préparation de rentrée, consistant à recruter dès l’été des contractuels et à les former en amont.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En 2024, au MEN, le volume total des départs définitifs et temporaires dans l’enseignement public est de de 20 444 ETP, dont 9 335 dans le premier degré et 11 111 dans le second degré (contre 11 093 dans le premier degré et 11 917 dans le second degré en 2023).
 
@@ -891,7 +860,6 @@ Pour l’enseignement public, dans le premier degré, 7 244 ETP d’enseignants 
 En 2024, le montant des crédits de titre 2 consommés sur le périmètre de la mission a été de 80,461 Md€, soit un taux d’exécution de 99,6 % au regard des crédits ouverts en LFI.
 
 <!-- p. 39 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 39 -->
 
 <!-- tableau id=p039-t109 pages=39 -->
 - **Titre** : Tableau n° 15 :  prévision et consommation des crédits T2, en M€
@@ -935,7 +903,6 @@ L’évolution de la masse salariale est supérieure à celle des emplois consom
 [^42]: 42 Les mesures de périmètre (bascule des AESH et AED sur le titre 2), participent à cette augmentation à hauteur de 0,88 Md€, et ne suffisent donc pas à expliquer son accélération.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t123 pages=40 -->
 - **Titre** : Tableau n° 17 :  évolution des emplois et de la masse salariale hors CAS Pensions en exécution
@@ -988,7 +955,6 @@ Des mesures de transfert des AESH et AED du HT2 vers le T2
 Les mesures de périmètre du MEN comprennent la bascule de l’ensemble des effectifs AESH sur le T2 pour 783,6 M€, et celle des AED lors de leur passage en CDI, pour 94,2 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 41 -->
 
 Comme détaillé au point C -1 -, la bascule des AESH a été entièrement finalisée en 2024, plus rapidement que prévu, ce qui a entrainé un dépassement de 156,6 M€ de l’enveloppe retenue en LFI. Le passage en T2 des AED aussi a été plus important qu’attendu, donnant lieu à une surconsommation de 48,2 M€ des crédits ouverts en LFI. Ces deux dépassements ont été régularisés par un mouvement en loi de finances de fin de gestion (cf. point II -D -).
 
@@ -1009,7 +975,6 @@ La conférence salariale tenue le 12 juin 2023 a abouti, entre autres, au relèv
 [^43]: 43 Ces reports de catégoriel ne font pas l’objet d’un texte réglementaire car leur financement est effectué sous enveloppe, leur exécution étant prévue dans le socle d’exécution 2023 retenu pour la construction du PLF.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 (+ 44,2 M€, impasse identifiée dès le début de la gestion 2024) et la hausse des effectifs concernés par le relèvement du point d’indice (+ 16,6 M€).
 
@@ -1034,7 +999,6 @@ La dépense en heures supplémentaires44 du MEN s’est élevée à 1 537,36 M�
 [^44]: 44 Pour mémoire, les « heures supplémentaires année » (HSA) sont récurrentes et intégrées dans l’emploi du temps des enseignants du second degré, qui peuvent s’en voir imposer jusqu’à deux par semaine ; les « heures supplémentaires effectives » (HSE) sont ponctuelles, utilisées dans l’ensemble de l’éducation nationale notamment à fins de remplacements ; les « heures d’interrogation » (HI) ne sont dispensées qu’en CPGE.
 
 <!-- p. 43 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 43 -->
 
 <!-- tableau id=p043-t105 pages=43 -->
 - **Titre** : Tableau n° 19 :  les heures supplémentaires au MEN
@@ -1073,7 +1037,6 @@ Après une forte progression de la dépense (+ 11,8 % entre 2020 et 2023), on co
 [^45]: 45 Coordination d’activité sportive ou artistique, référent numérique ou auprès des élèves handicapés, coordination de pôles inclusifs d'accompagnement localisés, mise en place des contrats locaux d’accompagnement, des territoires éducatifs ruraux, du « Pass Culture » ou des « Cordées de la réussite », par exemple. 46 La rétribution des enseignants totalement déchargés, référents aux usages du numérique ou référents à la scolarisation des élèves en situation de handicap, a été augmentée de 50 % dans le premier degré.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Un CAS Pensions toujours en forte sous-exécution
 
@@ -1102,15 +1065,12 @@ Le ministère de l’éducation nationale a décidé d’anticiper le passage de
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 45 -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 [^47]: 47 Pour mémoire, l’ETPT est l’unité de décompte dans laquelle sont exprimés à la fois les plafonds d’emplois et les consommations de ces plafonds. Ce décompte est proportionnel à l’activité des agents, mesurée par leur quotité de temps de travail et par leur période d’activité sur l’année.
 
 <!-- p. 45 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 45 -->
 
 Source : MEN
 
@@ -1127,7 +1087,6 @@ Concernant le MEN, 2 869 AED sont passés du HT2 vers le plafond d’emplois en 
 [^48]: 48 Ces AESH en CDI ont continué à être rémunérés sur les crédits d’intervention au premier semestre 2024. Alors que la bascule sur le titre 2 était prévue en PLF au 1er janvier 2024, le décret n° 2023-1405 du 29 décembre 2023 a reporté la date de fin de la période transitoire de prise en charge de la rémunération sur le titre 6 des AESH recrutés par contrat à durée indéterminée du 31 décembre 2023 au 30 juin 2024. 49 Le décret n° 2022-1140 du 9 août 2022 permet, en effet, désormais aux AED ayant atteint six ans d’ancienneté en contrat à durée déterminée (CDD) de prétendre à un CDI.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 94,2 M€ (passage des AED en CDI sur le titre 2) et par diverses mesures générales et catégorielles s’appliquant à ces personnels50.
 
@@ -1161,7 +1120,6 @@ En exécution, les dépenses de fonctionnement s’élèvent à 1 007,6 M€ en 
 [^50]: 50 Revalorisation du point d’indice, mesure bas de grille, augmentation de 5 points d’indice, extension du bénéfice des primes REP/REP+ en 2023 et prime dégressive de pouvoir d’achat.
 
 <!-- p. 47 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 47 -->
 
 <!-- tableau id=p047-t109 pages=47 -->
 - **Titre** : Tableau n° 23 :  les dépenses de fonctionnement, CP en M€
@@ -1193,7 +1151,6 @@ Les dépenses du programme 214 – Soutien de la politique de l’éducation nat
 [^51]: 51 Cette mesure a été financée par le MEN par redéploiement de crédits.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les dépenses de fonctionnement du programme 143 – Enseignement technique agricole augmentent de 1,9 M€. Cette hausse s’explique principalement par la modernisation des systèmes d’information (2,8 M€, + 1,1 M€). Les autres postes de dépense concernent l’organisation et la gestion des examens (5,2 M€), les actions d'appui à l'enseignement agricole (1,5 M€) et les frais liés à l’inspection de l’enseignement agricole (1,1 M€).
 
@@ -1222,7 +1179,6 @@ Les crédits des bourses sur critères sociaux s’élèvent à 828,8 M€ dont 
 [^52]: 52 Cette nouvelle gratification instaurée par le décret n° 2023-765 du 11 août 2023 est attribuée aux élèves concernés au titre des périodes de formation en milieu professionnel (PFMP) qu’ils ont effectuées. Le montant par semaine de cette allocation varie selon le niveau de formation. Pour cela, une enveloppe de 466,7 M€ a été ouverte à cet effet en LFI 2024 dont 323 M€ sur le programme 141, 77 M€ sur le programme 139 et 66,7 M€ sur le programme 143.
 
 <!-- p. 49 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 49 -->
 
 La nouvelle allocation au bénéfice des lycéens professionnels attribuée aux élèves au titre des périodes de formation en milieu professionnel entraîne une dépense de 393,2 M€ dont 321 M€ sur le programme 141 et de 72,2 M€ sur le programme 139.
 
@@ -1245,7 +1201,6 @@ Les dépenses discrétionnaires du MEN s’élèvent à 2 310,1 M€, soit une b
 [^53]: 53 Les transferts aux communes au titre du droit d’accueil des élèves ont été instaurés par la loi n° 2008-790 du 20 août 2008 pour compenser l’absence d’enseignants grévistes. 54 La hausse des dépenses de guichet du programme 143 est de 17,8 M€ (+ 4 %) si l’on neutralise cet effet de périmètre.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 La part collective du Pass Culture
 
@@ -1264,7 +1219,6 @@ Les dépenses discrétionnaires de l’enseignement technique agricole s’élè
 [^55]: 55 Le dispositif est composé de deux part : une part individuelle (20 € et 30 € par an et par élève de la seconde à la terminale) prise en charge par le budget du ministère chargé de la culture et une part dite collective (20 € et 30 € par an et par élève de la sixième à la terminale) et destinée à financer des activités de l’éducation artistique et culturelle effectuées en groupes et encadrées par des professeurs. Seule la part collective est prise en charge par le budget du MEN et imputée sur les crédits du programme 230. 56 Cour des comptes, L’éducation artistique et culturelle au bénéfice des élèves de l’enseignement scolaire, rapport public thématique, février 2025. 57 Op. cit. p. 108. 58 Dont 10,4 M€ sont alloués aux communes et établissements de coopération intercommunale, et 3 M€ sont destinés aux établissements publics locaux d’enseignement (EPLE).
 
 <!-- p. 51 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 51 -->
 
 ###### 3 - Les dépenses d’investissement en léger recul
 
@@ -1293,7 +1247,6 @@ Plusieurs projets immobiliers importants sont se sont poursuivis en 2024. Le reg
 [^59]: 59 La dépense de titre 5 sur le programme 140 est marginale : 99 000 € en AE et CP. 60 Trois opérations ont été livrées en 2024 : le pôle aéronautique de Pamandzi, l’extension du collège de M’Tsangamouji et la cuisine satellite de ce même collège. 61 Le coût total de l’opération est de 133,6 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les dépenses d’informatique constituent le second poste de dépenses d’investissement avec un total de 45,5 M€ en AE et 49,5 M€ en CP. On constate, comme chaque année, une consommation de CP supérieure aux crédits prévus en LFI (+ 2,4 M€). Cet écart résulte de la budgétisation en titre 3 (fonctionnement) des dépenses informatiques, incluant les grands projets informatiques62, et de leur exécution en partie sur le titre 5 (investissement). Cette pratique récurrente rend difficile le suivi de l’exécution des crédits ouverts en LFI. Il serait nécessaire de procéder à une répartition budgétaire plus cohérente.
 
@@ -1316,7 +1269,6 @@ Trois actions sont rattachées à la MIES dans le cadre des PIA 1 et PIA 2, regr
 [^62]: 62 Il s’agit notamment des projets Clyc@des pour la gestion des examens et concours, Ope@ra le nouveau SI paie des EPLE, Op@le le nouveau SI de gestion financière des EPLE et la nouvelle trajectoire SIERH consistant à moderniser le SIRH du ministère.
 
 <!-- p. 53 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 53 -->
 
 La construction d’internats, financée dans le cadre de l’action « Internats d’excellence et égalité des chances » (PIA 1, programme 324) puis de l’action « Internats de la réussite » (PIA 2, programme 408). L’action du PIA 1 a reçu une dotation globale de 409 M€, majoritairement géré par l’agence nationale pour la rénovation urbaine (ANRU), et l’action du PIA 2 est aujourd’hui dotée de 14 M€, 124 M€ sur les 138 M€ de l’enveloppe initiale ayant été redéployés pour financer le plan numérique. Sur les 409 M€ de dotation totale, 334 M€ avaient été décaissés au 30 juin 2024 (hors frais de gestion), soit 81 %. Comme en 2023, l’exécution a peu progressé au cours de l’année 2024 (+ 15 M€). Le nombre de projet réceptionnés (59 internats et 8 563 places créées au total) n’a pas évolué depuis deux ans.
 
@@ -1341,7 +1293,6 @@ Les dispositifs concernés par des appels à projets du PIA 4 auxquels les servi
 - les « Territoires numériques éducatifs » (TNE), dotés de 172 M€ au titre du PIA 4 en complément des crédits issus du PIA 3 (27,3 M€). L’ambition des TNE consiste à actionner l’ensemble des leviers de l’éducation au et par le numérique, avec la mise à disposition d’équipements, d’un accompagnement, de formations adaptées et de ressources pédagogiques. Ce sont les académies, les collectivités territoriales et les opérateurs (Réseau
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Canopé, GIP la Trousse à projets, GIP PIX) qui bénéficient des crédits octroyés par la Banque des Territoires.
 
@@ -1362,7 +1313,6 @@ Création et réhabilitation des internats d’excellence (HT2, P364). Doté d�
 [^63]: 63 L’utilisation de ces subventions européennes, obtenues au titre de la facilité pour la reprise et la résilience (FRR, instrument principal du plan de relance européen), est évaluée par la Commission européenne. Pour les crédits concourant à la MIES, aucune évaluation n’était prévue en 2024. 64 Le « socle numérique commun » aux écoles doit être constitué : d’un équipement numérique fixe et mobile (dans l’école, dans la classe et pour les équipes de direction) ; d’un réseau informatique (deux points d’accès a minima) ; d’un accès à internet (équipement adaptable pédagogiquement, connecté et sécurisé).
 
 <!-- p. 55 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 55 -->
 
 Cordées de la réussite (T2, P364). Cette enveloppe a été pérennisée sur le P141.
 
@@ -1379,7 +1329,6 @@ Cette accélération est principalement portée par les dépenses de titre 2 hor
 [^65]: 65 Cour des comptes, Privilégier l'approche territoriale et l'autonomie dans la gestion des dépenses d'éducation, note thématique, juillet 2023.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : évolution des dépenses de la MIES de 2013 à 2024, en Md€
 
@@ -1405,7 +1354,6 @@ En gardant le rythme d’accélération observé depuis 2021, le cap symbolique 
 La détermination de cette trajectoire s’appuie principalement sur des hypothèses de démographie scolaire et sur l’impact des différentes revalorisations intervenues en 2023. D’autres déterminants, comme l’impact du contexte inflationniste sur la garantie individuelle de pouvoir d’achat (GIPA) ou la mise en place des gratifications de stages pour les élèves de la voie professionnelle, ont été intégrés dans la prévision pluriannuelle. Les mesures non financées en LFI 2024 (dont l’évolution du régime de versement de la prime d’exercice en Seine-Saint-Denis) ont été prises en compte lors de l’actualisation de la trajectoire en PLF 2025.
 
 <!-- p. 57 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 57 -->
 
 Cette trajectoire est établie sans prendre en compte les crédits du CAS Pensions. Or ces crédits jouent un rôle important dans la dynamique de la dépense en permettant des ajustements en fin d’exercice. Ainsi pour le MEN, en 2024, 360 M€ non consommés du CAS sont venus abonder des crédits hors CAS, pour permettre la liquidation de la paie de décembre et le financement du passage intégral des AESH sous le titre 2. Cette sous-consommation récurrente du CAS (au MEN comme au MASA) tient à deux facteurs : une programmation mécanique de ces crédits (suivant le taux de contribution) et le poids croissant des contractuels, qui ne relèvent pas du CAS Pensions66.
 
@@ -1418,7 +1366,6 @@ La MIES contribue à hauteur de 42 % à l’ensemble des pensions civiles de l�
 [^66]: 66 Les agents contractuels de l’État relèvent pour leur retraite de base du régime général de la sécurité sociale, et de l’institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec) pour leur retraite complémentaire. Les enseignants de l’enseignement privé sous contrat relèvent aussi de la sécurité sociale pour le régime de base, et de l’Agirc-Arrco pour leur complémentaire. 67 Regroupées sous l’action 1 du programme 741 – Pensions civiles et militaires de retraite et allocations temporaires d’invalidité. 68 Rapport sur les pensions de retraite de la fonction publique, jaune budgétaire annexé au PLF 2025.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ### VI - L’incidence des dépenses budgétaires sur l’environnement
 
@@ -1433,7 +1380,6 @@ En outre, les dépenses ayant le plus fort impact environnemental (dont le trans
 [^69]: 69 Cour des comptes, L’allongement de la vie professionnelle des agents dans une fonction publique d'État vieillissante, observations définitives, novembre 2024. 70 Cour des comptes, Analyse de l’exécution budgétaire 2023 – CAS « Pensions », avril 2024. 71 Rapport sur l’impact environnemental du budget de l’État, annexé au PLF 2024. 72 Cour des comptes, La prise en compte de l’environnement dans le budget et les comptes de l’État, rapport particulier, juillet 2023.
 
 <!-- p. 59 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 59 -->
 
 Enfin, la cotation neutre de la totalité du P143 ne permet pas de refléter le rôle important de l’enseignement technique agricole dans les transitions écologique et environnementale.
 
@@ -1454,14 +1400,12 @@ La Cour formule les recommandations suivantes :
 [^73]: 73 Secrétariat général à la planification écologique, Présentation des travaux de planification écologique au conseil national de la transition écologique, 22 mai 2023. 74 Par exemple, le plan « rénovation énergétique des écoles – tous mobilisés », annoncé en mai 2023, visant à rénover 40 000 écoles d’ici 2034 est financé par des transferts aux collectivités, cotés favorablement, mais relève de la mission budgétaire Écologie, développement et mobilité durables. 75 Cour des comptes, La construction, la rénovation et l’entretien des collèges, in Rapport public annuel 2023, mars 2023. 76 Rapport sur l’impact environnemental du budget de l’État, annexé au PLF 2024, p. 8. Voir aussi les « points d’attention spécifiques » soulevés dans la circulaire de la direction du Budget 1BLF-23-3462 relative aux conférences de budgétisation pour les années 2024-2027. 77 Par exemple, les programmes budgétaires 150 – Formations supérieures et recherche universitaire et 731 – Opérations en capital intéressant les participations financières de l'État ont des indicateurs à portée environnementale qui pourraient être transposés dans le programme de performance de la MIES.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 \5. placer dès 2026 tous les AESH du MASA sous plafond d’emplois (recommandation reformulée) (MASA) ;
 
 \6. placer dès 2026 tous les assistants d’éducation (AED) du MEN et du MASA sous plafond d’emplois (recommandation reformulée) (MEN, MASA).
 
 <!-- p. 61 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 61 -->
 
 Les politiques publiques
 
@@ -1486,7 +1430,6 @@ Quant au dispositif de performance des programmes, il s’est simplifié et a ga
 [^78]: 78 Défini comme la proposition de bacheliers dans une génération fictive, composée de personnes qui auraient à chaque âge les taux de candidature et de réussite observés l’année considérée. Cet indicateur diffère du taux de réussite au bac, qui ne considère que les candidats aux épreuves. 79 DEPP, note d’information n° 25-05, Résultats définitifs de la session 2024 du baccalauréat, février 2025. 80 Ces deux sous-indicateurs ne sont plus présentés en PAP 2025.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### 2 - Des évolutions à la marge dans le projet annuel de performance 2024
 
@@ -1507,7 +1450,6 @@ Le premier indicateur du P143 présente le taux de réussite aux examens, lorsqu
 [^81]: 81 Dans le PAP 2024 un élève est considéré comme « performant » s’il appartient à l’un des meilleurs groupes définis par la DEPP. Dans le PAP 2023, une condition de seuil en score était requise en plus de cette appartenance. 82 Le tableau présentant les résultats de l’indicateur de mission 1.2 semble souffrir d’un report indu du PAP 2023 : les résultats présentés comme étant ceux de 2021 sont en fait ceux de 2020. 83 Circulaire de la Première ministre n° 6392/SG du 8 février 2023. 84 Circulaire 1BLF-23-3468 relative à l'élaboration des PAP annexés au PLF 2024.
 
 <!-- p. 63 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 63 -->
 
 Le deuxième indicateur du P143 indique les taux d’insertion professionnelle à 7 et 33 mois, suivant le diplôme obtenu et le genre. Il correspond à l’indicateur « Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé », commun aux programmes 141 et 139. Si ces indicateurs sont semblables, les méthodologies qu’ils emploient sont très différentes. L’indicateur du P143 se base sur une enquête exhaustive quand celui des programmes du MEN utilise le dispositif « InserJeunes »85. Le MASA a indiqué avoir changé son indicateur dans le PAP 2025 pour utiliser lui aussi le dispositif « InserJeunes ». Si cette harmonisation est méritoire, il serait souhaitable que les indicateurs des programmes 141 et 139 s’inspirent aussi de celui du P143, en prévoyant une déclinaison par genre, une analyse à plus long terme (18 mois après la sortie de formation) et en distinguant enseignement public et privé sous contrat. Cela permettrait de comparer sur des temps longs l’efficacité de l’insertion professionnelle des différentes voies d’enseignement. Le ministère indique que la faisabilité d’une telle analyse est actuellement à l’étude.
 
@@ -1528,7 +1470,6 @@ Il conviendrait donc de poursuivre l’intégration de sous-indicateurs par genr
 [^85]: 85 Développé par la DEPP et la DARES, cette application croise les fichiers de suivi des scolarités et les déclarations sociales nominatives pour déterminer le taux d’emploi suivant la formation suivie. 86 « Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation », « Poursuite d'études des nouveaux bacheliers » et « Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé ». 87 Circulaire de la direction du Budget DF-2POP-23-3002 relative à la préparation des volets « performance » des projets annuels de performances (PAP) du projet de loi de finances (PLF) pour 2024. 88 Les nouveaux indicateurs d’atteinte du socle commun du PAP 2025 présentent une déclinaison par genre.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Un manque de représentativité des données utilisées
 
@@ -1547,7 +1488,6 @@ Le MEN considère en outre que cette réintroduction n’est pas pertinente car 
 [^89]: 89 Cour des comptes, La santé des enfants, une politique à refonder pour réduire les inégalités sociales et territoriales de santé, communication à la commission des affaires sociales de l’Assemblée nationale, décembre 2021. 90 DEPP, RERS 2024 : 10.05 Les dépenses par élève et par étudiant
 
 <!-- p. 65 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 65 -->
 
 #### B - Un dispositif résultant toujours trop d’une logique de moyens et non de résultats
 
@@ -1568,7 +1508,6 @@ L’indicateur du P214 « Efficacité et efficience du remplacement des personne
 [^91]: 91 La dépense globale, ou « dépense intérieure d’éducation » est évaluée chaque année par la DEPP à partir du compte de l'éducation, compte satellite de la comptabilité nationale. 92 Annexé à la circulaire de la direction du Budget DF-2POP-23-3002 relative à la préparation des volets « performance » des projets annuels de performances (PAP) du projet de loi de finances (PLF) pour 2024. 93 Définis par le Guide de la performance comme traduisant « la disponibilité, l’affectation ou la consommation de moyens humains, matériels ou financiers pour une activité et [décrivant] le volume ou le coût des moyens utilisés dans le processus de production du service ». 94 Assemblée nationale, rapport d’information n° 2161 sur la mise en œuvre de la LOLF, mars 2005. 95 Guide de la performance», annexé à la circulaire DF-2POP-23-3002 relative à la préparation des volets « performance » des projets annuels de performances (PAP) du projet de loi de finances (PLF) pour 2024.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 L’incidence environnementale de la mission
 
@@ -1587,7 +1526,6 @@ La décorrélation qui existe entre le dispositif de performance et le pilotage 
 [^96]: 96 Voir la section 1.7. 97 Proposition de loi organique relative aux lois de finances n° 2540 – Exposé des motifs, juillet 2000.
 
 <!-- p. 67 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 67 -->
 
 ### VIII - Les points d’attention spécifiques
 
@@ -1608,7 +1546,6 @@ Au total, le ministère n’a donc réalisé que 282 M€ d’économies, pilot�
 [^98]: 98 Voir notamment les notes d’information n° 24-47, n° 24-48 et n° 24-49, produites par la DEPP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### 2 - Les conséquences sur les autres dépenses
 
@@ -1633,7 +1570,6 @@ Enfin, depuis la rentrée 2024, des pôles d’appui à la scolarité (PAS) sont
 L’année 2024 a été marquée par la publication des résultats de l’enquête Timss menée en 2023 auprès d’un échantillon représentatif d’élèves en classe de quatrième. Il en ressort une stagnation du niveau en mathématiques et en sciences depuis 2019, toujours largement sous les niveaux moyens de l’OCDE comme de l’Union Européenne99. Cette stagnation s’accompagne d’un accroissement des écarts entre les élèves les moins performants et les ceux les plus performants. Face à ce constat renouvelé, le ministère a déployé en 2024 des moyens supplémentaires, humains comme financiers, notamment au collège.
 
 <!-- p. 69 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 69 -->
 
 Dans le cadre du « choc des savoirs »100, des groupes de besoins ont été mis en place dans les enseignements de mathématiques et de français pour les classes de sixième et de cinquième. Dans l’enseignement public, les besoins en emplois étaient estimés à 2 330 ETP. Le report du schéma d’emploi sous-exécuté de 2023 comportait ainsi 1 000 ETP consacrés à ces groupes de besoins. En plus de ces emplois créés, des redéploiements ont été opérés à partir des heures de soutien de français et de mathématiques en sixième (effectuées notamment dans le cadre du Pacte enseignant). Dans l’enseignement privé sous contrat, les résultats aux évaluations nationales à l’entrée en sixième n’attestaient pas d’un besoin nécessitant un abondement financier de la part de l’État. Les groupes de besoin ont donc été mis en place par la seule mobilisation des moyens dégagés au titre de la 26ème heure d’enseignement.
 
@@ -1648,7 +1584,6 @@ La LFI a abondé le FIP de 25 M€, qui se sont ajoutés aux 85,2 M€ en AE et 
 [^99]: 99 Voir les notes d’information n° 24-48 et n° 24-49, produites par la DEPP. 100 Qui ne porte pas uniquement sur le collège. Ainsi, un projet de labellisation et d’acquisition de manuels scolaires de lecture et de mathématiques pour les classes de CP et de CE1 était envisagée à la rentrée scolaire 2024, et avait fait l’objet d’un abondement budgétaire de 33 M€. Ce projet a été différé et ces crédits ont été annulés. 101 Le FIP peut financer toute dépense s’inscrivant dans le cadre d’un projet pédagogique cohérent. Dès lors qu’ils y contribuent de manière directe, le FIP peut également financer des achats de mobilier scolaire, des aménagements des locaux existants, ou la prise en charge d’intervenants extérieurs. En moyenne, un projet mis en œuvre dans le premier degré est financé à hauteur de 14 480 €, et un projet dans le second degré, à hauteur de 19 721 €.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Bien que l’innovation pédagogique soit un marqueur fort de l’enseignement agricole103, le MASA n’est pas associé au volet pédagogique du CNR.
 
@@ -1667,7 +1602,6 @@ En 2024, 10 270 postes de professeurs des écoles étaient ouverts aux différen
 [^106]: 106 European Commission, Teachers in Europe: Careers, Development and Well-being, 2021. 107 Sessions complémentaires incluses. 108 Source : Les données statistiques des concours de recrutement de professeurs des écoles de la session 2024, site du MEN. Sont comptabilisés y compris les admis au concours interne exceptionnel de recrutement de professeurs des écoles, voie de fidélisation des contractuels au bénéfice des académies de Créteil, Versailles et Guyane, ainsi que les admis au concours externe supplémentaire de professeurs des écoles.
 
 <!-- p. 71 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 71 -->
 
 Comme en 2023, les quatre académies les moins attractives – Créteil, Versailles, la Guyane et Mayotte – n’ont pas réussi à pourvoir l’ensemble des postes qu’elles avaient ouverts, malgré l’organisation de sessions supplémentaires et de concours internes exceptionnels propres à ces académies. L’organisation d’une session supplémentaire en juin est mise en œuvre depuis 2015 pour l’académie de Créteil et depuis 2018 pour l’académie de Versailles (à l’exception de 2021). Cette session vise à améliorer la situation dans ces deux académies en élargissant le vivier traditionnel en attirant des candidats non-reçus issus d’autres académies. Elle est également destinée à susciter de nouvelles candidatures qui ne se sont pas manifestées lors de la phase traditionnelle d’inscription des candidats, d’octobre à décembre, pour des concours ayant lieu entre mars et avril. 500 postes ont ainsi été ouverts pour une session supplémentaire en juin à Créteil (220 postes ont été pourvus) et 200 à Versailles (tous pourvus). En outre, 370 postes ont été ouverts pour des concours internes exceptionnels dans les académies de Créteil (200 postes), de Guyane (50 postes) et de Versailles (120 postes) en application du décret n° 2022-1687 du 27 décembre 2022 ; 183 lauréats ont été admis.
 
@@ -1682,7 +1616,6 @@ Par ailleurs, les départs volontaires d’enseignants, hors départs à la retr
 [^109]: 109 Sur 1 435 postes dans l’académie de Créteil, 1 036 candidats sont admissibles et 866 candidats sont admis soit 569 postes non pourvus. Sur 1 446 postes dans l’académie de Versailles, 951 candidats sont admissibles et 805 candidats sont admis soit 641 postes non pourvus. 110 https://www.devenirenseignant.gouv.fr/les-donnees-statistiques-des-concours-de-recrutement-de-professeurs-des-ecoles-de-la-session-2024-1391 111 France stratégie, Rapport Travailler dans la fonction publique : le défi de l’attractivité, décembre 2024
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 7 % en 2014. Depuis 2020, cette tendance s’est intensifiée, avec l’introduction, en plus de la démission, d’un dispositif de rupture conventionnelle, ayant entraîné 400 départs supplémentaires en 2022, 805 en 2023 et 757 en 2024. Ces départs volontaires concernent particulièrement les enseignants qui viennent d’obtenir le concours (notamment en cas d’affectation géographique non désirée) ou qui exercent depuis moins de cinq ans. Ce rapport observe que la fonction publique dans son ensemble peine à fidéliser ses nouveaux fonctionnaires. Les départs volontaires y ont progressé de 47 % entre 2014 et 2022. France Stratégie estime que cette crise d’attractivité de la fonction publique devrait se prolonger dans les années à venir.
 
@@ -1697,7 +1630,6 @@ En outre, l’IGF et l’IGÉSR ont conduit une revue des dépenses liées aux p
 [^112]: 112 Cour des comptes, Renforcer la qualité de la dépense publique : 9 notes thématiques, juillet 2023. 113 Cour des comptes, Privilégier l'approche territoriale et l'autonomie dans la gestion des dépenses d'éducation, note thématique, juillet 2023. 114 IGF et IGÉSR, Revue de dépenses : Les dispositifs en faveur de la jeunesse, avril 2024.
 
 <!-- p. 73 -->
-<!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 73 -->
 
 Si la trajectoire budgétaire prévue par la LPFP 2023-2027 ne présente pas d’économies structurelles (cf. Chapitre I V -), le MEN a cependant proposé dans le PLF 2025 de supprimer 4 000 postes d’enseignants pour s’adapter à la baisse des effectifs scolaires. Le ministère estime que les pistes d’économies envisagées par le rapport des inspections auraient un impact significatif au plan social et ne pourraient être mises en œuvre sans arbitrage politique.
 
@@ -1742,7 +1674,6 @@ Les dépenses fiscales de la MIES sont estimées pour 2024 à 1 160 M€ (1,3 % 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 La réduction d’impôt pour frais de scolarité dans l’enseignement secondaire, seule dépense fiscale rattachée à titre principal à la mission, est estimée à 222 M€ pour 2024116.
 
@@ -1757,7 +1688,6 @@ Ces dépenses restent insuffisamment ciblées et évaluées. Le ministère admet
 [^116]: 116 Réduction d'impôt forfaitaire accordée au titre des frais de scolarité pour chaque enfant à charge, à hauteur de 61 € par collégien, 153 € par lycéen et 183 € pour un étudiant inscrit dans l'enseignement supérieur. Selon la DGFiP, le montant moyen accordé par foyer fiscal bénéficiaire était de 186 € en 2019. 117 Cette dépense fiscale est reliée à titre principal au programme 103 – Accompagnement des mutations économiques et développement de l’emploi de la mission Travail et emploi. 118 Exonération d’impôt sur le revenu des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieure ou leurs congés scolaires ou universitaires. Cette dépense fiscale est reliée à titre principal au programme 231 – Vie étudiante de la mission Recherche et enseignement supérieur. 119 Cette dépense fiscale est reliée à titre principal au programme 111 – Amélioration de la qualité de l’emploi et des relations de travail de la mission Travail et emploi. 120 L’article 38 de la loi n° 2019-1479 de finances pour 2020 a introduit un taux de TVA de 10 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations et un taux de 5,5 % pour la fourniture de repas par des prestataires dans les établissements publics ou privés d'enseignement du 1er et 2nd degré, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines scolaires et universitaires à l’exclusion des boissons alcooliques. L’exonération des indemnités de stage en entreprise versées aux élèves et étudiants a été supprimée à compter du 1er septembre 2015.
 
 <!-- p. 77 -->
-<!-- entete-page: LES MOYENS CONSACRES PAR L’ETAT A LA POLITIQUE DE L’ENSEIGNEMENT SCOLAIRE -->
 
 77
 
@@ -1776,7 +1706,6 @@ Cinq opérateurs sont rattachés au programme 214 – Soutien de la politique de
 [^121]: 121 « Ces dépenses fiscales sont peu efficaces et présentent un caractère redondant avec d’autres dispositifs. Elles se cumulent avec les majorations de quotient familial attribuées aux enfants à charge ou rattachés lorsqu’il s’agit d’enfants majeurs âgés de moins de 25 ans poursuivant leurs études (…) la majoration des allocations familiales pour enfant de plus de 14 ans, l’allocation de rentrée scolaire et les bourses sur critères sociaux » (PLF pour 2014). 122 Cette dépense fiscale est rattachée au programme 103 – Accompagnement des mutations économiques et développement de l’emploi de la mission Travail et emploi. Elle participe indirectement à la dépense d’éducation. 123 Le Céreq est également placé sous la tutelle du ministère chargé de l’emploi.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Tous les opérateurs ont le statut d’établissement public administratif (EPA) et sont soumis aux dispositions des titres I et III du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP). Ils disposent d’un contrat d’objectifs et de performance (COP) élaboré en concertation avec la tutelle. Bien qu’adossé à une trajectoire financière pluriannuelle suivi en comité des tutelles, il ne constitue pas pour autant un contrat d’objectifs et de moyens.
 
@@ -1793,7 +1722,6 @@ Le contrat d’objectifs et de performance du Céreq (2023-2026) est validé par
 [^124]: 124 Enseignants qui ne sont plus en état d’enseigner en face à face pédagogique.
 
 <!-- p. 79 -->
-<!-- entete-page: LES MOYENS CONSACRES PAR L’ETAT A LA POLITIQUE DE L’ENSEIGNEMENT SCOLAIRE -->
 
 79
 
@@ -1825,7 +1753,6 @@ Alors que le PLF prévoyait une hausse de 6,7 M€ de la SCSP des opérateurs af
 [^125]: 125 Le dispositif d'enquêtes « Génération » permet d'étudier l'accès à l'emploi des jeunes sortis du système éducatif la même année, quel que soit le niveau ou le domaine de formation atteint. 126 Outil de professionnalisation du français langue étrangère. 127 Tous les opérateurs ont subi cette baisse de SCSP. FEi n’a reçu aucune SCSP en 2024, comme cela s’était produit en 2020.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 #### C - Les emplois des opérateurs
 
@@ -1853,7 +1780,6 @@ Source : MEN
 [^128]: 128 Amendement n° AN II-4620. L’article 12 de la loi dispose que « le plafond des autorisations d’emplois des opérateurs de l’État prévu en loi de finances de l’année, spécialisé par mission, ne peut excéder de plus de 5 % en 2024, de 4 % en 2025 et 2026 et de 3 % en 2027 ».
 
 <!-- p. 81 -->
-<!-- entete-page: LES MOYENS CONSACRES PAR L’ETAT A LA POLITIQUE DE L’ENSEIGNEMENT SCOLAIRE -->
 
 81
 
@@ -1889,7 +1815,6 @@ Les principales opérations financées par fonds de concours concernent :
 [^129]: 129 Le programme Avenir(s) de l’ONISEP, le projet Académie Numérique du CNED et le projet Territoires Numériques Éducatifs de Réseau Canopé. 130 Les dépenses en titre 2 ne sont pas encore connues à ce stade.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ### IV - La persistance des fonds sans personnalité juridique
 
@@ -1914,7 +1839,6 @@ Ce schéma représente une estimation de l’effort de l’État en faveur de l�
 [^133]: 133 Cf. Chapitre I IV -B -1 -.
 
 <!-- p. 83 -->
-<!-- entete-page: LES MOYENS CONSACRES PAR L’ETAT A LA POLITIQUE DE L’ENSEIGNEMENT SCOLAIRE -->
 
 83
 
@@ -2044,14 +1968,12 @@ Un ensemble de crédits doit être ajouté à la dépense budgétaire de 86 522,
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: LISTE DES ABREVIATIONS 87 -->
 
 <!-- p. 89 -->
 
 ## Annexes
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 <!-- tableau id=p090-t132 pages=90 -->
 - **Titre** : Annexe n° 1 :  liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
@@ -2073,7 +1995,6 @@ Un ensemble de crédits doit être ajouté à la dépense budgétaire de 86 522,
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: ANNEXES -->
 
 91
 
@@ -2094,10 +2015,8 @@ Un ensemble de crédits doit être ajouté à la dépense budgétaire de 86 522,
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 <!-- p. 93 -->
-<!-- entete-page: ANNEXES -->
 
 93
 
@@ -2132,7 +2051,6 @@ Un ensemble de crédits doit être ajouté à la dépense budgétaire de 86 522,
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 <!-- tableau id=p094-t109 pages=94 -->
 - **Titre** : Tableau n° 31 :  les amendements au PLF 2024 adoptés par le Parlement, en M€
@@ -2162,7 +2080,6 @@ Un ensemble de crédits doit être ajouté à la dépense budgétaire de 86 522,
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: ANNEXES -->
 
 95
 
@@ -2220,7 +2137,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 -->
 
 COUR DES COMPTES
 
@@ -2272,7 +2188,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 -->
 
 COUR DES COMPTES
 
@@ -2328,7 +2243,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 -->
 
 COUR DES COMPTES
 
@@ -2381,7 +2295,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 -->
 
 COUR DES COMPTES
 
@@ -2457,7 +2370,6 @@ ANNEXES
 (a) : LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits, y compris les mouvements de fongibilité asymétrique (b) : dépenses totales, y compris fonds de concours, nettes des remboursements et dégrèvements Source : Cour des comptes d’après données RAP et Chorus
 
 <!-- p. 106 -->
-<!-- entete-page: 106 -->
 
 COUR DES COMPTES
 
@@ -2506,7 +2418,6 @@ Source : Cour des comptes d’après données ministères
 Source : Chorus
 
 <!-- p. 108 -->
-<!-- entete-page: 108 -->
 
 COUR DES COMPTES
 
@@ -2529,7 +2440,6 @@ ANNEXES
 Source : Chorus
 
 <!-- p. 110 -->
-<!-- entete-page: 110 -->
 
 COUR DES COMPTES
 
@@ -2595,7 +2505,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 -->
 
 COUR DES COMPTES
 
@@ -2663,7 +2572,6 @@ Ces crédits ont été complétés en cours d’année par 16,3 M€ de reports 
 - 2,4 M€ au titre de l’avancement accéléré des directeurs d’écoles ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 -->
 
 COUR DES COMPTES
 
@@ -2701,7 +2609,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 -->
 
 COUR DES COMPTES
 
@@ -2762,7 +2669,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 -->
 
 COUR DES COMPTES
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l'État
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLF 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -124,7 +121,6 @@ Conformément aux dispositions de l’article 48 de la loi de finances pour 2006
 1° en recettes : a) tout produit des cessions par l’État de titres, parts ou droits de sociétés qu’il détient directement ; b) les produits des cessions de titres, parts ou droits de sociétés détenus indirectement par l’État qui lui sont reversés ; c) les reversements de dotations en capital, produits de réduction de capital ou de liquidation ; d) les remboursements des avances d’actionnaires et créances assimilées ; e) les remboursements de créances résultant d’autres interventions financières de nature patrimoniale de l’État ; f) les versements du budget général.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DU COMPTE Participations financières de l'État Mission 9 -->
 
 2° en dépenses : a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de  l’État ; b) les dotations au Fonds de réserve pour les retraites ; c) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ; d) les achats et souscriptions de titres, parts ou droits de sociétés ; e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1° (recettes) ainsi qu’aux c) et au d) du 2° (dépenses).
 
@@ -143,7 +139,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2019 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -183,7 +178,6 @@ Dans le cadre du projet de loi relatif au Plan d’Action pour la Croissance et 
 La hausse substantielle de la prévision de recettes par rapport à l’année dernière (10 Mds€ contre 5,0 Mds€ en 2018) reflète les privatisations envisagées. Comme les années précédentes, il s’agit d’une prévision notionnelle qui ne saurait en aucun cas préjuger du choix et des montants des opérations telles qu’elles pourraient être décidées et mises en œuvre en 2019.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Participations financières de l'État Mission 11 -->
 
 Ligne n° 02 : Aucun reversement de produits résultant des cessions de titres, parts et droits de sociétés détenus indirectement par l’État n’est prévu pour 2019 à la date de l’élaboration du présent document.
 
@@ -204,7 +198,6 @@ Ligne n° 06 : Cette ligne couvre divers versements du budget général envisag�
 Les recettes du compte ne font pas l’objet d’une affectation entre les deux programmes (731 et 732) qui composent la mission.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -236,7 +229,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l'État
 
@@ -254,7 +246,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -287,7 +278,6 @@ Outre ces objectifs, l’APE assure un suivi renforcé des résultats et des per
 Du fait de son inscription dans un compte d’affectation spéciale, ce programme n’appréhende pas les moyens humains et de fonctionnement utilisés par l’APE, qui sont retracés dans le programme « Stratégie économique et fiscale » de la mission « Économie ». Par conséquent, ceux-ci ne sont pas placés directement en regard des objectifs fixés et des résultats obtenus. La présentation de ces moyens figure également dans le rapport annuel sur l’État actionnaire, produit par l’APE et annexé chaque année au projet de loi de finances.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Opérations en capital intéressant les participations financières de l'État PROJET ANNUEL DE PERFORMANCES Programme n° 731 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -306,7 +296,6 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 ### INDICATEUR 2.2 Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -345,7 +334,6 @@ Précisions méthodologiques
 À noter que la Rentabilité Opérationnelle des Capitaux Employés (ROCE), à compter de l’exercice 2016, porte uniquement sur les sociétés industrielles et commerciales, les 2 sociétés bancaires (La Poste et SFIL) ayant  été retirées du calcul.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 17 -->
 
 Par ailleurs, l’APE ayant mis à jour son système de combinaison en 2018 pour les comptes consolidés 2017, une modification de méthodologie a été effectuée concernant le calcul de la dette nette. La dette nette prend en compte, à compter de l’exercice 2017, les actifs liquides d’EDF en diminution de la dette soit, au titre de l’exercice 2017, 18,9 milliards d’euros (22,2 milliards au titre de l’exercice 2016). Dans l’hypothèse où un pro forma aurait été réalisé sur l’exercice 2016 (à savoir un retraitement des données 2016 à partir de la méthodologie suivie pour l’exercice 2017), la Rentabilité Opérationnelle des Capitaux Employés(ROCE) de l’exercice 2016 aurait été de 5,8%.
 
@@ -400,7 +388,6 @@ Les évolutions des 3 facteurs s’expliquent ainsi sur la période 2016-2017 pa
 -La baisse de l’EBITDA déjà détaillée au paragraphe précédent.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Ces données doivent cependant être mises en regard des investissements significatifs des entités du périmètre avec en particulier dans les réseaux ferrés (SNCF et RATP) et dans la maintenance, le renouvellement du nucléaire mais également les énergies renouvelables (EDF).
 
@@ -451,7 +438,6 @@ Parmi les valeurs ayant marqué les plus fortes hausses en 2017, il convient de 
 (*) Y compris acomptes sur dividendes (**) L’article 21 de la loi organique aux lois de finances prévoit que les opérations de nature patrimoniale liées à la gestion des participations financières de l'État, à l'exclusion de toute opération de gestion courante, sont, de droit, retracées sur un unique compte d'affectation spéciale (CAS PFE). Les dividendes versés en numéraire par les entreprises à participations publiques sont identifiés parmi les recettes non fiscales et portés en recettes du budget général.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 19 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -491,7 +477,6 @@ Cet indicateur reflète les conditions d’exécution des opérations de cession
 Il est fixé en valeur et en pourcentage en rapportant les produits de cessions effectifs à ceux qui résulteraient si les opérations avaient été effectuées au cours moyen constaté sur les 6 mois précédents et les 6 mois suivants la cession.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Pour 2016, il s'agit de la cession de titres Safran intervenue en novembre.
 
@@ -550,7 +535,6 @@ Il est égal à : Montant total des coûts / Montant total des recettes de cessi
 Les opérations qui rentrent dans la construction de l’indicateur sont : Pour 2016, il s'agit de la cession de titres Safran.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 21 -->
 
 Pour 2017, il s'agit de la cession des droits préférentiels de souscription EDF et des cessions de titres Renault et Engie (la cession de titres PSA n’étant pas assimilée à une opération de marché, celle-ci n’a pas été prise en compte dans le calcul de l’indicateur).
 
@@ -563,7 +547,6 @@ Source des données :   contrats d’études préalables aux placements et contr
 Concernant l’indicateur 2.2 et notamment de sa dépendance à la réalisation de certaines cessions au cours des années 2018 et 2019, aucune prévision ne peut être avancée pour l’année en cours et les années à venir année par année.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -596,7 +579,6 @@ Concernant l’indicateur 2.2 et notamment de sa dépendance à la réalisation 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 23 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -627,7 +609,6 @@ Concernant l’indicateur 2.2 et notamment de sa dépendance à la réalisation 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -642,7 +623,6 @@ Concernant l’indicateur 2.2 et notamment de sa dépendance à la réalisation 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -660,7 +640,6 @@ Concernant l’indicateur 2.2 et notamment de sa dépendance à la réalisation 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -693,7 +672,6 @@ Concernant l’indicateur 2.2 et notamment de sa dépendance à la réalisation 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -739,7 +717,6 @@ Certaines opérations retracées sur cette action pour 2019 sont d’ores et dé
 Parmi les quatre grands acteurs publics de l’investissement en fonds propres, figure aux côtés de l’Agence des Participations de l’État, de Bpifrance, et du groupe Caisse des Dépôts et Consignation (CDC), le Programme d’Investissement d’Avenir dont le 3e volet annoncé en juin 2016 représente 10 Mds€. 4 Mds€ seront dédiés aux investissements en fonds propres dont 350 M€ au titre de 2019. De par la nature patrimoniale des investissements, le CAS «Participations financières de L’État» intervient comme véhicule budgétaire pour le transfert des flux auprès des opérateurs - ADEME, CDC, Bpifrance - en charge des prises de participations au titre des actions « Sociétés universitaires et de recherche » (pour 50 M€),  «Démonstrateurs et Territoire d’innovation de grande ambition» (pour 100 M€) et « Accompagnement et transformation des filières» (pour 200 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### - Souscription au capital de la Société pour le Logement Intermédiaire (SLI)
 
@@ -772,7 +749,6 @@ Ce fonds a été constitué au sein de l’établissement public (EPIC) Bpifranc
 Le rendement annuel de ce fonds, qui sera de 250 M€ par an dès 2018, sera ainsi sanctuarisé pour garantir l’effort annuel de l’État en matière d’innovation.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 ### ACTION N° 03
 
@@ -814,7 +790,6 @@ L’État doit se comporter comme un investisseur avisé et espérer un retour f
 Les dotations aux fonds publics de capital risque sont une illustration de ce type d’investissement de nature patrimo - niale.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p030-t156 pages=30 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -856,7 +831,6 @@ Les opérations pouvant donner lieu à de tels frais ou commissions sont :
 - les achats ou souscriptions de titres, de parts ou droits de sociétés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 <!-- tableau id=p031-t156 pages=31 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -873,7 +847,6 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 Par ailleurs, cette action retrace le versement par l’État de la taxe sur les transactions financières, qui s’élève à 0,3 % du prix d’acquisition, conformément à l’article 235 ter ZD du code général des impôts (pour toute acquisition à titre oné-reux d’un titre de capital émis par une société dont le siège social est situé en France et dont la capitalisation boursière dépasse un milliard d’euros selon la liste publiée annuellement au Bulletin officiel des Finances publiques).
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l'État et d'établissements publics de l'État
 
@@ -891,7 +864,6 @@ Par ailleurs, cette action retrace le versement par l’État de la taxe sur les
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -912,7 +884,6 @@ Les cessions des participations permises par le projet de loi PACTE devront éga
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Désendettement de l'État et d'établissements publics de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -947,7 +918,6 @@ La dette est établie en données nettes, afin d’éliminer l’impact du déca
 Le volume de cessions prévu dans le cadre du PLF 2019 s’établit à 10 milliards d’euros. Le montant consacré au désendettement de l’État devrait être de 2 milliards d’euros, sous réserve des conditions de marché.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
@@ -968,7 +938,6 @@ Explications sur la construction de l’indicateur : l’indicateur mesure la pa
 En 2019, un volume de cessions d’environ 10 milliards d'euros est prévu dont 2 milliards d'euros doivent être consacrés au désendettement de l’État et 8 milliards d'euros consacrés au réinvestissement (notamment dans le Fonds pour l’Innovation et l’Industrie). La réalisation en 2019 de l'objectif de désendettement sera notamment liée aux conditions de marché.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -993,7 +962,6 @@ En 2019, un volume de cessions d’environ 10 milliards d'euros est prévu dont 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1016,7 +984,6 @@ En 2019, un volume de cessions d’environ 10 milliards d'euros est prévu dont 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1029,7 +996,6 @@ En 2019, un volume de cessions d’environ 10 milliards d'euros est prévu dont 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1043,7 +1009,6 @@ En 2019, un volume de cessions d’environ 10 milliards d'euros est prévu dont 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 41 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1102,7 +1067,6 @@ Totaux 2 000 000 000
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 

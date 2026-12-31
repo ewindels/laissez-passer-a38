@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -134,7 +133,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Régimes sociaux et de retraite
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -163,7 +161,6 @@ Dans ce contexte, à l'échelle de la mission l'exécution est très proche du n
 Enfin, les résultats des indicateurs de performance de la mission sont globalement conformes aux objectifs fixés par le projet annuel de performance (PAP) pour 2021. C'est notamment le cas pour les indicateurs de gestion des caisses. Les coûts des régimes sont désormais maîtrisés en raison notamment de la signature de conventions d'objectifs et de gestion à (COG) avec les quatre principales caisses. A ce titre, les COG de la CANSSM (2022-2024), de la RATP (2022-2026) et de l'Enim (2022-2026) ont été négociées en 2021 et renouvelées à compter de 2022. La COG de la SNCF est actuellement en cours de négociation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Régimes sociaux et de retraite Mission 9 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -188,7 +185,6 @@ Le coût unitaire moyen d’une primo-liquidation s’établit à 410 € en 20
 S’agissant d’un indicateur rapportant les moyens consacrés au processus de primo-liquidation, au nombre de ces dernières, il est directement corrélé au nombre de départs annuels et à l’ajustement des moyens afférents, par nature relativement incompressibles. Compte tenu de la démographie des régimes (nombre de primo-liquidations en baisse), une tendance légèrement haussière de cet indicateur est attendue à l’avenir.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -226,7 +222,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Régimes sociaux et de retraite Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -258,7 +253,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Régimes sociaux et de retraite Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -294,7 +288,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 198 : Régimes sociaux et de retraite des transports terrestres
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -331,7 +324,6 @@ L'obligation susmentionnée s’illustre également par la réforme de 2008 de p
 De même, la loi n° 2010-1330 du 9 novembre 2010 a été appliquée, par des décrets spécifiques, à ces mêmes régimes. La mesure d’augmentation de l’âge de départ prévue par cette réforme prend à ce titre effet à partir du 1er janvier 2017 afin de respecter le rythme de montée en charge prévu par la réforme de 2008.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Régimes sociaux et de retraite des transports terrestres Bilan stratégique Programme n° 198 15 -->
 
 Cette même loi de novembre 2010 a eu un effet immédiat sur les conducteurs routiers, salariés qui relèvent des régimes de retraite de droit commun, en particulier pour ce qui concerne le report progressif de l'âge légal de départ à la retraite de 60 à 62 ans (report accéléré par l'article 88 de loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité sociale). Ceci a conduit les partenaires sociaux à conclure l’accord du 30 mai 2011 portant adaptation des dispositions relatives aux congés de fin d’activité.
 
@@ -366,12 +358,10 @@ Les modalités d’équilibrage financier du régime spécial de la SNCF ont ét
 ##### INDICATEUR 3.3 : Taux de récupération des "indus"
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 17 -->
 
 #### OBJECTIF
 
@@ -416,7 +406,6 @@ Au 31 décembre 2021, le ratio entre le nombre de conducteurs embauchés par rap
 - La hausse par rapport à 2020 s’explique par la réduction des conséquences de la crise sanitaire sur le fonctionnement des entreprises du secteur et le retour à la normale dans la capacité d’analyse des dossiers par le gestionnaire.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLR 2021 -->
 
 Il faut noter que ces contreparties d’embauche ne constituent pas le but premier du dispositif du CFA mais plutôt une disposition d’accompagnement et qu’il est important de constater que la clause de difficulté économique, permettant aux entreprises de ne pas embaucher, a très peu été activée ces dernières années, ce qui est un indicateur de santé économique du secteur.
 
@@ -476,7 +465,6 @@ Mode de calcul : rapport entre les frais de personnel (coûts directs exprimés 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 19 -->
 
 Commentaires techniques
 
@@ -525,7 +513,6 @@ Taux de récupération : 95 %
 Le niveau de résultat de l’année 2021 (95 %) est supérieur aux taux de récupération constatés depuis le début de la COG ainsi qu’à la valeur prévisionnelle. Ces résultats sont en lien avec la mise en place de nouvelles organisation et méthodologie dans le recouvrement des créances.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 3 – Contribuer à l'équilibre du régime de retraite de la RATP, avec un objectif d'efficacité de gestion
 
@@ -585,7 +572,6 @@ Commentaires techniques
 Source des données  : CRPRATP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 21 -->
 
 Mode de calcul du taux de récupération des indus  : nombre d’indus récupérés / nombre d’indus générés
 
@@ -626,7 +612,6 @@ Il convient de rappeler la particularité de l’indicateur de la CRP RATP sur l
 En 2021, la baisse du taux tient à la majoration des indus de près de 30% par rapport à 2020, pour un montant de 228309 €, du fait de deux dossiers  représentant près de 41 % du montant total des indus, et dont le recouvrement est faible (respectivement de 1.66 % et 0.16 % par mois) compte tenu de leur particularité (contentieux en cours).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Régimes sociaux et de retraite des transports terrestres Programme n° 198 23 -->
 
 ## Présentation des crédits
 
@@ -669,7 +654,6 @@ En 2021, la baisse du taux tient à la majoration des indus de près de 30% par 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -719,7 +703,6 @@ En 2021, la baisse du taux tient à la majoration des indus de près de 30% par 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Régimes sociaux et de retraite des transports terrestres Programme n° 198 25 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -750,7 +733,6 @@ En 2021, la baisse du taux tient à la majoration des indus de près de 30% par 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -798,7 +780,6 @@ En 2021, la baisse du taux tient à la majoration des indus de près de 30% par 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 27 -->
 
 <!-- tableau id=p027-t164 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -832,7 +813,6 @@ En 2021, la baisse du taux tient à la majoration des indus de près de 30% par 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -878,7 +858,6 @@ Le montant de la dotation d’équilibre versée par l’État est calculé sur 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 29 -->
 
 L’exécution 2021 (3 252,4 M€) est inférieure à la prévision initiale (3 290,4 M€) de 38 M€.
 
@@ -909,7 +888,6 @@ En 2021, la Caisse a reçu 58,3 M€ au titre de la compensation démographique
 Par ailleurs, l’exécution 2021 tient compte d’un acompte au titre des compensations CNAV/AGIRC-ARRCO de 20,6 M€ contre un produit estimé à 31,2 M€ dans la prévision initiale. L’écart de 10,6 M€ est à rapprocher de l’évolution du produit de compensation démographique vieillesse.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p030-t161 pages=30 -->
 - **Titre** : ACTION 04 – Régime de retraite du personnel de la RATP
@@ -951,7 +929,6 @@ Les crédits inscrits sur cette action financent la dotation d’équilibre vers
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 31 -->
 
 Les écarts, n’ayant en l’occurrence pas eu de conséquence sur le montant de la subvention d’équilibre, sont principalement lié aux facteurs suivants :
 
@@ -996,7 +973,6 @@ Il convient de noter que le déficit technique de l’exercice 2021 (7,92M€) e
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLR 2021 -->
 
 En 2021, une moindre consommation de 8 178 446€ est constatée et s’explique principalement :
 
@@ -1011,7 +987,6 @@ En 2021, une moindre consommation de 8 178 446€ est constatée et s’expliqu
 # PROGRAMME 197 : Régimes de retraite et de sécurité sociale des marins
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1042,12 +1017,10 @@ L’Enim a disposé en 2021, en tant qu’établissement public, d’un subventi
 ##### INDICATEUR 1.3 : Taux de recouvrement « global »
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Régimes de retraite et de sécurité sociale des marins Objectifs et indicateurs de performance Programme n° 197 35 -->
 
 ## Objectifs et indicateurs de performance
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 1 – Optimiser le régime de protection sociale des marins
 
@@ -1103,7 +1076,6 @@ Mode de calcul : cet indicateur représente la totalité des coûts de soutien d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Régimes de retraite et de sécurité sociale des marins Objectifs et indicateurs de performance Programme n° 197 37 -->
 
 Commentaires techniques
 
@@ -1126,7 +1098,6 @@ Les deux premiers indicateurs de cet objectif sont donc déclinés autour de la 
 Le taux de recouvrement à 3 mois n’est plus suivi. L’échéance à 1 mois fait en revanche l’objet d’un suivi : cet indicateur, qui concerne la France métropolitaine uniquement, permet de mesurer l'évolution du niveau de paiement spontané des cotisations et charges sociales. Le taux de recouvrement atteint 80 %, en baisse notable par rapport à 2020. Cette baisse est liée au transfert du recouvrement des cotisations sociales à l’URSSAF au 01/01/2021, ce qui a entraîné l’émission de titres ENIM (T4 2020) et de titres URSSAF au 1er trimestre 2021. Cette situation s’est traduite par une augmentation des demandes de délais de paiement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -1159,7 +1130,6 @@ Le taux de recouvrement à 3 mois n’est plus suivi. L’échéance à 1 mois f
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Régimes de retraite et de sécurité sociale des marins Programme n° 197 39 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1202,7 +1172,6 @@ Le taux de recouvrement à 3 mois n’est plus suivi. L’échéance à 1 mois f
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1245,7 +1214,6 @@ Aucune modification de la maquette n'a été réalisée en 2021.
 Pas de décret sur l'exercice budgétaire 2021 portant virement de crédits en autorisations d'engagement et en crédits de paiement applicables au programme du budget général. Le total de la réserve de précaution a été dégelé sur le programme 197, soit 32 145 304 € en AE et en CP
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 41 -->
 
 <!-- tableau id=p041-t171 pages=41 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1261,7 +1229,6 @@ Pas de décret sur l'exercice budgétaire 2021 portant virement de crédits en a
 La mise en réserve initiale, de 3% sur les crédits ouverts du programme, s'est élevée à 32 145 304€. Elle a entièrement été mobilisée à la fin de l'année pour permettre le paiement des pensions de retraite.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p042-t164 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1295,7 +1262,6 @@ La mise en réserve initiale, de 3% sur les crédits ouverts du programme, s'est
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 43 -->
 
 ### Justification par action
 
@@ -1328,7 +1294,6 @@ En 2021, les versements de l’Enim ont concerné 106 327 pensions de retraite (
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLR 2021 -->
 
 - DÉPENSES DE FONCTIONNEMENT
 
@@ -1367,7 +1332,6 @@ En regard, comme en 2020, le résultat de la branche a été excédentaire de 25
 (2) : directes et réversions
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 45 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1418,7 +1382,6 @@ En regard, comme en 2020, le résultat de la branche a été excédentaire de 25
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLR 2021 -->
 
 La loi de finances initiale pour 2021 prévoyait 293 ETPT sous plafond. Le plafond d'emploi a été respecté puisque l'exécution présente une consommation de 278 ETPT.
 
@@ -1432,7 +1395,6 @@ La loi de finances initiale pour 2021 prévoyait 293 ETPT sous plafond. Le plafo
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Régimes de retraite et de sécurité sociale des marins Opérateurs Programme n° 197 47 -->
 
 ## Opérateurs
 
@@ -1467,7 +1429,6 @@ Les transferts en provenance de l’État concernent :
 - le programme 205 (sécurité et affaires maritimes), pour la compensation par l’État d’exonérations de cotisations sociales.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Opérateurs PLR 2021 -->
 
 En 2021, le programme 197 a versé à l’Enim 799 396 314 € (contre 812 994 873 € en 2020) au titre des pensions, et 10 173 849 € (10 195 065 € en 2020) au titre de la subvention pour charges de service public de l’établissement. Le programme 205 a compensé 43 415 791 € de contributions sociales patronales à l’Enim au titre de l’année 2021 et 36 010 703,77 € au titre de l’année 2020.
 
@@ -1500,7 +1461,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Régimes de retraite et de sécurité sociale des marins Opérateurs Programme n° 197 49 -->
 
 <!-- tableau id=p049-t141 pages=49 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -1547,7 +1507,6 @@ Le tableau ci-dessus retrace l'évolution de la trésorerie de l'Enim qui s'él�
 Il y a par  ailleurs une coquille concernant le niveau le niveau de trésorerie du compte financier 2020, qui ne s'élève pas à 81 480 000 €, mais à 98 496 903 €.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p050-t144 pages=50 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -1612,7 +1571,6 @@ Il y a par  ailleurs une coquille concernant le niveau le niveau de trésorerie
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Régimes de retraite et de sécurité sociale des marins Opérateurs Programme n° 197 51 -->
 
 <!-- tableau id=p051-t162 pages=51 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -1671,7 +1629,6 @@ L'écart de variation de trésorerie entre le tableau retraçant l'évolution de
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Opérateurs PLR 2021 -->
 
 Au 31 décembre 2021, les effectifs de l'Enim s'élèvent à 278 ETPT sous plafond, contre 288 ETPT sous plafond au 31 décembre 2020. Cette sous-exécution de 15 ETPT sous plafond sur l’exercice 2021 correspond pour la majeure partie à des retards dans les recrutements des postes vacants. Ces derniers qui devaient se conclure en 2021, auront finalement lieu en 2022.
 
@@ -1682,7 +1639,6 @@ Au 31 décembre 2021, les effectifs de l'Enim s'élèvent à 278 ETPT sous plafo
 # PROGRAMME 195 : Régimes de retraite des mines, de la SEITA et divers
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1717,12 +1673,10 @@ Afin de mesurer et comparer les progrès réalisés, la méthodologie de la plup
 ##### INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Régimes de retraite des mines, de la SEITA et divers Objectifs et indicateurs de performance Programme n° 195 55 -->
 
 ## Objectifs et indicateurs de performance
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 1 – Optimiser la gestion des régimes
 
@@ -1772,7 +1726,6 @@ Mode de calcul : Cet indicateur rapporte le montant de la rémunération de la C
 Ce ratio ne prend pas en compte les prestations légales versées par la Caisse des dépôts aux agents statutaires de la CANSSM, qui font l’objet d’une rémunération forfaitaire.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Régimes de retraite des mines, de la SEITA et divers Objectifs et indicateurs de performance Programme n° 195 57 -->
 
 #### INDICATEUR
 
@@ -1824,7 +1777,6 @@ Source des données  : Caisse des dépôts, APC
 Mode de calcul : Pour la Retraite des mines, les trop versés correspondent dans la majorité des cas, à des prestations servies postérieurement au décès du titulaire.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1843,7 +1795,6 @@ La mise en place de la Mutualisation des Contrôles d'Existence (MCE) en novembr
 Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2020 s’élève à 145 809 € provisionnés à hauteur de 69 685 € (la méthodologie adoptée par l’APC conduit à ne pas provisionner les créances de l’année). La provision est constituée selon la méthode suivante : créances N provisionnées à 0 %, créances N-1 provisionnées à 50 %, créances N-X et antérieures provisionnées à 100 %. Le recouvrement des indus s’effectue généralement de manière échelonnée par prélèvement sur les échéances de la pension de réversion. Les indus constatés en fin d’année N dégradent mécaniquement le taux de recouvrement de l’exercice N.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Régimes de retraite des mines, de la SEITA et divers Programme n° 195 59 -->
 
 ## Présentation des crédits
 
@@ -1894,7 +1845,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2020 s�
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1929,7 +1879,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2020 s�
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Régimes de retraite des mines, de la SEITA et divers Programme n° 195 61 -->
 
 <!-- tableau id=p061-t152 pages=61 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1967,7 +1916,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2020 s�
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2008,7 +1956,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2020 s�
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 63 -->
 
 <!-- tableau id=p063-t136 pages=63 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2022,7 +1969,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2020 s�
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p064-t164 pages=64 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2056,7 +2002,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2020 s�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 65 -->
 
 ### Justification par action
 
@@ -2093,7 +2038,6 @@ La subvention versée en 2021 à la CANSSM pour le financement du régime d'assu
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p066-t152 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2132,7 +2076,6 @@ La subvention de l'État en 2021 versée au régime de retraite des régies ferr
 Compte tenu du nombre d'affiliés en décroissance continue, la précision de la prévision (rapportée aux masses de pensions servies) est appelée à se dégrader à l'avenir.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 67 -->
 
 <!-- tableau id=p067-t165 pages=67 -->
 - **Titre** : ACTION 07 – Versements liés à la liquidation de l'ORTF

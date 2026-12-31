@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Aménagement du territoire
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AMÉNAGEMENT DU TERRITOIRE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aménagement du territoire DPT LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -132,10 +129,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -172,7 +167,6 @@ Chacun de ces programmes n’est pas entièrement consacré à la politique d’
 - impact important sur la structuration des territoires en termes d’occupation de l’espace, de localisation des activités économiques et des populations, de mobilité, de préservation des paysages et des milieux naturels.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 11 -->
 
 ### Les nouveaux enjeux nécessitent de basculer d’une politique d’aménagement à une politique d’égalité et de cohésion des territoires
 
@@ -193,7 +187,6 @@ En dernier lieu, loin d’être un cadre contraignant pour l’essor des territo
 ### Face à ces enjeux multiples, l’objectif poursuivi par le Gouvernement au cours de ce quinquennat aura été celui de la mise en cohérence des financements apportés par l’État avec les besoins spécifiques des territoires.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Cette ambition s’est notamment traduite par une refondation du cadre contractuel dans lequel s’inscrivent les relations entre l’État et les collectivités partenaires, autour de nouveaux contrats territoriaux pluriannuels et globaux différenciés pour correspondre aux besoins spécifiques de chaque territoire.
 
@@ -218,7 +211,6 @@ Parallèlement à ce cadre contractuel refondé, le Gouvernement s’est attach�
 - Les mesures en faveur de l’inclusion numérique pilotées par l’ANCT : plans « France Très Haut Débit » (100 % des Français équipés en Très Haut Débit d’ici 2022) et « New deal mobile » (garantir une couverture mobile à 100 % des Français d’ici 2022), programme « Nouveaux lieux, nouveaux liens » qui vise à proposer aux citoyens, partout sur le territoire, de nouvelles activités et de nouveaux services regroupés dans des tiers lieux (300 fabriques de territoires, têtes de réseau destinées à structurer la dynamique des tiers lieux dans les territoires, seront labellisées d’ici fin 2021).
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 13 -->
 
 ### La création d’une Agence nationale de la cohésion des territoires pour répondre aux enjeux de l’aménagement du territoire et mieux accompagner les collectivités
 
@@ -282,7 +274,6 @@ En outre, l’estimation du PIB par habitant a été effectuée sur la base des 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 <!-- tableau id=p014-t526 pages=14 -->
 | Périmètre régional antérieur |  |  |  |  |  |
@@ -331,7 +322,6 @@ En outre, l’estimation du PIB par habitant a été effectuée sur la base des 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 15 -->
 
 ### RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -366,7 +356,6 @@ OBJECTIF DPT-1083 : Promouvoir les projets de développement local
 OBJECTIF DPT-1085 : Limiter l'exposition aux risques technologiques et naturels majeurs
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aménagement du territoire DPT PROMOUVOIR UN DÉVELOPPEMENT COMPÉTITIF ET DURABLE DES TERRITOIRES PLF 2022 -->
 
 ## AXE 1 : PROMOUVOIR UN DÉVELOPPEMENT COMPÉTITIF ET DURABLE DES TERRITOIRES
 
@@ -411,7 +400,6 @@ L’indicateur est ciblé exclusivement sur deux zonages permettant des exonéra
 L’élaboration de zonages spécifiques constitue un amortisseur économique pour les zones prioritaires puisqu’ils y favorisent la création d’entreprises là où le tissu économique et social est particulièrement dégradé. Le classement en zone de revitalisation rurale (ZRR) permet aux entreprises de ces territoires de bénéficier d’avantages fiscaux conséquents, notamment lors de leur création. Les aides à finalité régionale (AFR), quant à elles, sont destinées aux grandes entreprises et PME et permettent de subventionner l’investissement productif ou la création d’emplois liés à l’investissement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN DÉVELOPPEMENT COMPÉTITIF ET DURABLE DES TERRITOIRES Aménagement du territoire DPT 17 -->
 
 L’année 2020 a été très particulière du fait du contexte sanitaire et de la crise économique actuelle. Les dynamiques du taux de création et son écart entre territoires aidés et moyenne nationale sont fonctions du cycle économique. En phase de croissance, la démographie des entreprises du commerce et des services est plus dynamique et avantage les territoires denses, ce qui est l’inverse en phase plus difficile du cycle économique. L’écart mesuré de créations d’entreprises s’est ainsi légèrement réduit en 2020, à -2,1, tout en restant défavorable aux territoires aidés du fait de la structure sectorielle de ces territoires (dynamisme du transport et de l’entreposage notamment). En 2021 et 2022, un rétablissement au moins partiel de l’activité économique est prévu.
 
@@ -456,7 +444,6 @@ Nombre de pages vues par les utilisateurs (hors robot et hors interne ministère
 Les prévisions pour 2021 s’appuient sur la prolongation des tendances de fréquentation du début de l’année 2021, de janvier à juillet.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aménagement du territoire DPT PROMOUVOIR UN DÉVELOPPEMENT COMPÉTITIF ET DURABLE DES TERRITOIRES PLF 2022 -->
 
 Pour établir une cible en 2023, une progression annuelle continue de 5 % par an a été retenue. Il convient de noter que la mise en œuvre du règlement général sur la protection des données (RGPD) est susceptible de faire baisser les audiences mesurées du fait du blocage des dispositifs de suivi.
 
@@ -493,7 +480,6 @@ En France, les superficies conduites en agriculture biologique continuent de pro
 En 2022, les prévisions sont revues à la baisse, la dynamique de conversion à l'agriculture bio reste soutenue, toutefois la part des surfaces conduites en agriculture biologique sera plus proche de 12,5 % en 2022 que des 15 % ciblés dans le programme Ambition bio à horizon 2022. L'entrée en vigueur du nouveau règlement 2022 européen en matière d'agriculture biologique pourrait temporairement perturber l'atteinte de ces résultats.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN DÉVELOPPEMENT COMPÉTITIF ET DURABLE DES TERRITOIRES Aménagement du territoire DPT 19 -->
 
 En 2023, la cible de l'indicateur définie dans le PAP 2021 est ramenée à 14% contre 18 % au regard des résultats des années antérieurs. 2023 sera la 1ère année de mise en œuvre de la nouvelle PAC  et du futur Programme Ambition bio. Le soutien à l'agriculture biologique restera une priorité avec comme objectif d'atteindre au moins 18 % de SAU bio d'ici 2027.
 
@@ -506,7 +492,6 @@ De multiples aides indirects tels que le Plan Ecophyto, le Programme national de
 Les différents programmes Ambition Bio s'appuient également sur l'ensemble des acteurs du secteur, qu'ils soient institutionnels (Ministères, INAO, Agence bio, INRAE, ITAB, établissements d'enseignement…) ou professionnels (interprofessions, syndicats, organismes de développement agricole…) qui contribuent, chacun à leur niveau, à la réalisation des actions.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aménagement du territoire DPT FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE PLF 2022 -->
 
 ## AXE 2 : FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE
 
@@ -538,7 +523,6 @@ Précisions méthodologiques
 Source des données :  Pour les deux sous-indicateurs, la source des données est le bilan statistique annuel des conventions de revitalisation réalisé à partir des données transmises par toutes les DI(R)ECCTE via le système d’information « Revitalisation ». Les données 2019 et 2020, qui étaient parcellaires en raison de la refonte du système d’information, sont en cours de consolidation.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE Aménagement du territoire DPT 21 -->
 
 Pour le 1 er    sous indicateur :
 
@@ -603,7 +587,6 @@ Source des données  : Arpège (logiciel ministériel), OPUS
 Une nécessaire prise en compte des conséquences de la crise sanitaire a conduit à une révision de la projection des cibles sur les années 2021 et 2022 pour permettre une évolution progressive jusqu’à l’objectif de 30% en 2023. L'objectif 2022 sera revu en fonction du réalisé 2021 qui correspond à une période de réouverture des lieux culturels.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aménagement du territoire DPT FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE PLF 2022 -->
 
 ### OBJECTIF DPT-2875
 
@@ -647,7 +630,6 @@ Le premier sous-indicateur relatif à l’accessibilité des espaces France Serv
 De plus, la qualité de service est un critère central dans la promesse qu’incarne France Services. La labellisation de chaque structure est ainsi conditionnée au respect de 30 critères obligatoires de qualité de service, prévus par la charte d’engagement France Services.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE Aménagement du territoire DPT 23 -->
 
 Ainsi, le deuxième sous-indicateur relatif à l’offre de services permet de mesurer le taux de démarches que les agents France Services sont en capacité de réaliser intégralement sans que l’usager n’ait à revenir dans un espace France Services ou à prendre un rendez-vous avec un opérateur.
 
@@ -693,7 +675,6 @@ Mode de calcul : part de crédits de la part territoriale consacré aux publics,
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aménagement du territoire DPT FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -748,7 +729,6 @@ Enfin, la baisse du taux en 2019 est uniquement due au nouveau mode de comptabil
 L'intégration des objectifs de réduction de la consommation d'espaces naturels, agricoles et forestiers et de lutte contre l'artificialisation des sols prévus par la loi climat et résilience pourra également entrainer une série d'élaboration et de révision de PLUI pour les prochaines années (après que les documents régionaux et les Scot aient intégré eux-mêmes ces objectifs).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE Aménagement du territoire DPT 25 -->
 
 ### OBJECTIF DPT-1079
 
@@ -795,7 +775,6 @@ Pour 2022, la cible est révisée à 2,7 compte tenu des réalisations favorable
 La cible 2023, figée par le triennal, sera révisée dans le cadre de la prochaine programmation.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aménagement du territoire DPT FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE PLF 2022 -->
 
 ### OBJECTIF DPT-1082
 
@@ -849,7 +828,6 @@ La valeur de l’indicateur correspond à la valeur médiane (3) des bénéfices
 La cible à horizon 2023 est fixée au niveau de celle de 2020 comme devant être supérieure à 1,5 € / € investi.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE Aménagement du territoire DPT 27 -->
 
 <!-- tableau id=p027-t140 pages=27 -->
 - **Titre** : La liste des opérations connues et concernées dont le montant est supérieur à 20M€ depuis 2019 est la suivante :
@@ -898,7 +876,6 @@ Dans le domaine portuaire, aucune opération n’est répertoriée en 2021 pour 
 La cible à horizon 2023 est maintenue à la valeur fixée pour la cible 2020 (>3 € / € investi).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aménagement du territoire DPT FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE PLF 2022 -->
 
 <!-- tableau id=p028-t138 pages=28 -->
 - **Titre** : La liste des opérations routières entrant dans le périmètre de cet indicateur de 2019 à 2022 est la suivante :
@@ -940,7 +917,6 @@ Suite à la mise en place du plan de relance consécutif à la crise sanitaire l
 Concernant les prévisions pour 2022, la programmation des CPER arrivant à son terme en fin d’année prochaine, aucune nouvelle opération entrant dans le périmètre de cet indicateur (plus de 20 millions d’euros) n’est à ce jour prévue en travaux au cours de l’année. La priorité sera donnée à la finalisation de celles déjà en cours.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE Aménagement du territoire DPT 29 -->
 
 ### OBJECTIF DPT-1083
 
@@ -971,7 +947,6 @@ Depuis 2018, la proportion de projets subventionnés par la DETR ayant bénéfic
 Dès lors, la fourchette de la cible de la DETR pour 2022 a été élargie afin de prendre en compte ces évolutions. La nouvelle fourchette prend en compte les projets financés par la DETR dont le taux de subvention est compris entre 20 % et 50 %, afin de permettre de mieux appréhender la proportion de projets  financés à de très faibles taux ou à des taux très élevés. L’analyse des années précédentes montre que les montants de subventions sont concentrés dans cette fourchette : en 2018, 84 % des projets étaient dans cette fourchette, en 2019, 85 % et en 2020, 86 %. La cible pour 2023 a été fixée à 85 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -1080,14 +1055,12 @@ Dès lors, la fourchette de la cible de la DETR pour 2022 a été élargie afin 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 33 -->
 
 ### AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
 P102 Accès et retour à l'emploi
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1120,7 +1093,6 @@ La France a connu depuis quarante ans de profonds changements sous l’effet de 
 Cet enjeu de cohésion est d’autant plus grand à l’heure où l’économie française, durement affectée par la crise sanitaire que traverse notre pays, est engagée dans une transformation profonde dans le cadre du plan France Relance. Pour éviter que ne s’accroissent les inégalités et favoriser la résilience des territoires, l’action de l’État aux côtés des collectivités territoriales, partenaires essentiels de la relance économique, est plus que jamais nécessaire
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 35 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1141,7 +1113,6 @@ Pour assurer un soutien en ingénierie des territoires ruraux, le Gouvernement a
 - Le programme « Territoires d’industrie » : ciblé sur 148 territoires, ce programme mobilise 1,3 Md€ sur cinq ans et répond à une double ambition : économique tout d'abord pour relancer l’industrie française, soutenir ses capacités d’innovation et de conquête de nouveaux marchés, mais également d’aménagement du territoire. En effet, soutenir les entreprises industrielles dans les territoires ruraux, périurbains, et les petites et moyennes villes, permet de renforcer leur attractivité (emploi, nouveaux habitants), et de favoriser le développement des services dans les territoires. Au sein de ce programme, le dispositif des « sites industriels clés en main », lancé en 2020, permet d’attirer de nouveaux investisseurs et de soutenir l’activité dans les territoires les plus fragiles. 78 sites pouvant accueillir des activités industrielles ont déjà été identifiés, pour lesquels les procédures administratives relatives à l’urbanisme, l’archéologie préventive et l’environnement ont été anticipées afin d’offrir à l’investisseur une disponibilité immédiate ou à très court terme.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - Le plan « Action Cœur de Ville » : ciblé sur 222 petites et moyennes villes, ce plan mobilise 5 Md€ sur 5 ans en provenance de l’État, la Banque des territoires, l’Agence nationale pour la rénovation urbaine et Action Logement, afin de réhabiliter des logements, réimplanter des commerces, rénover les espaces publics, et répondre aux enjeux d’attractivité du territoire.
 
@@ -1162,7 +1133,6 @@ Afin d’orienter ses programmes et son action, l’Agence met en œuvre des tra
 Enfin, au titre de la programmation des Fonds européens structurels et d’investissement (FESI), l’Agence apporte son concours au ministre chargé de l’aménagement du territoire, autorité de coordination interfonds et fonds européen de développement régional (FEDER). Elle s’appuie pour ce faire sur les programmes nationaux d’assistance technique interfonds, Europ’act et Urb’act, dont elle est autorité de gestion. Elle coordonne la mise en place des instruments essentiels à leur fonctionnement. Les conseils régionaux assurent la gestion en quasi-totalité des fonds européens, notamment du FEDER. Ils financent les investissements sur des projets mobilisateurs de croissance intelligente (innovation, PME, TIC), durable (énergies renouvelables, efficacité énergétique) et inclusive (emploi, formation, inclusion) dans les territoires afin d’atteindre les objectifs de la stratégie Europe 2020. Enfin, l’Agence coordonne dans sa dimension interministérielle l’accord partenarial 2021-2027, qui fixe les orientations stratégiques des fonds européens pour la France. À la suite de la crise sanitaire, elle coordonne également, en lien avec le secrétariat général aux affaires européennes, les propositions des autorités de gestion pour la déclinaison du plan de relance européen.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 37 -->
 
 ### 3- Inscrire le partenariat avec les collectivités dans la durée grâce à de nouveaux contrats territoriaux pluriannuels et globaux
 
@@ -1183,7 +1153,6 @@ Le Gouvernement a enfin proposé en 2021 aux collectivités infrarégionales un 
 Enfin, l’État poursuit son action en faveur des territoires concernés par le redéploiement des implantations territoriales des armées à travers les contrats de redynamisation de site de défense (CRSD) destinés à recréer un volume d’emplois et d’activité économique comparable à celui supprimé sur le territoire en cause. Cinq CRSD s’achèveront en 2022 (Polynésie française, Varennes-sur-Allier, Luxeuil-les-Bains, Creil et Drachenbronn) et un seul restera actif sur les années 2022 et suivantes : le nouveau CRSD de Châteaudun mis en place suite à la fermeture de l’ancienne base aérienne BA 279 en 2021.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par ailleurs, il est à noter que les moyens dédiés à l’aménagement du territoire sur le programme 112 ont augmenté de 29 M€ de CP entre 2017 et 2022. En effet, cette évolution s’explique notamment par la hausse des décaissements au titre des CPER des différentes générations antérieures.
 
@@ -1223,7 +1192,6 @@ Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opér
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 39 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1260,7 +1228,6 @@ Les actions 01, 02, et 04 du programme 147 contribuent à l’aménagement du te
 - L’action 02 « Revitalisation économique et emploi » par ses dépenses d’intervention participe à la compensation des exonérations de charges sociales en zones franches urbaines (ZFU). Ce dispositif a été conçu pour favoriser le développement économique, la mixité fonctionnelle et l’emploi dans les quartiers, grâce à un ensemble d’exonérations fiscales et sociales au bénéfice de certaines entreprises. Il a été remplacé par le dispositif « Zone franche urbaine-territoires entrepreneurs » (ZFU-TE) entré en vigueur à compter du 1er janvier 2015 et qui constitue un régime différent de celui des ZFU. Cette exonération d’impôt sur les bénéfices s’appuie sur une stratégie global de développement économique des quartiers prioritaires inscrite dans un contrat de ville ou au bénéfice de leurs habitants. Le régime ZFU-TE, de nature fiscale, ne comporte plus d’exonération de charges sociales, dès lors que celles-ci ont été absorbées par les dispositifs de droit commun issus du Pacte de responsabilité. Désormais, seules les entreprises des ZFU-TE entrées dans le dispositif avant le 1er janvier 2015 continuent à bénéficier des exonérations sociales, dans des conditions inchangées jusqu’au terme du dispositif.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Il est à noter également la participation du ministère chargé de la ville à travers l’établissement pour l’insertion dans l’emploi (EPIDE). Cet établissement contribue à l’insertion sociale et professionnelle de jeunes adultes volontaires, de 18 à 25 ans, sans qualification ni emploi et en voie de marginalisation. Une deuxième chance est ainsi offerte à des jeunes désireux de consacrer les efforts nécessaires à leur inclusion dans la vie sociale et le marché du travail.
 
@@ -1293,7 +1260,6 @@ Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction 
 Les préfets, représentants de l’État, sont également les délégués territoriaux de l’agence nationale pour la rénovation urbaine (ANRU).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 41 -->
 
 <!-- tableau id=p041-t152 pages=41 -->
 - **Titre** : P162 INTERVENTIONS TERRITORIALES DE L'ÉTAT
@@ -1335,7 +1301,6 @@ L’ensemble des crédits de cette action participent à la politique transversa
 Il s’agit, enfin, depuis 2020, de l’action « fonds interministériel pour la transformation de la Guyane » qui porte la majorité des mesures inscrites, au titre de la participation de l’État, dans le contrat de convergence et de transformation (CCT) de la Guyane signé, le 8 juillet 2019 avec le président de la collectivité en vue de réduire les écarts de développement avec l’Hexagone. Les 5 volets du contrat portent sur la cohésion des territoires, la mobilité multimodale, les territoires résilients, les territoires d’innovation et de rayonnement ainsi que la cohésion sociale et l’employabilité.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’ensemble des financements mis en œuvre par cette action concourent à la politique transversale par le développement des infrastructures de la région.
 
@@ -1377,7 +1342,6 @@ Le programme 135 participe à la politique interministérielle d’aménagement 
 - les interventions sur les territoires prioritaires (notamment les opérations d’intérêt national) ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 43 -->
 
 L’action 7 Urbanisme et aménagement du programme 135 recouvre ainsi l’intervention directe de l’État à travers ≪ ≫ les grandes opérations d’urbanisme en cours (ex-villes nouvelles de Sénart et Marne-la-Vallée,  Euroméditerranée, , Mantois-Seine-Aval), ainsi que les opérations d’intérêt national engagées plus récemment à Saint-Etienne, Orly-Rungis-Seine-Amont, Ecovallée Plaine du Var et Saclay.
 
@@ -1400,7 +1364,6 @@ Les préfets ont été invités à inscrire les financements de l’État et des
 L’action 7 du programme 135 comprend aussi une enveloppe de 132,5 M€ pour le soutien à l’intervention des établissements publics fonciers de l’État, des établissements publics fonciers et d’aménagement de la Guyane et de Mayotte et aux agences des cinquante pas géométriques en Guadeloupe et en Martinique ainsi qu’une enveloppe de 42,4 M€ pour les établissements publics fonciers locaux. Ces crédits ont vocation à compenser la part de la taxe spéciale d’équipement (TSE) antérieurement assise sur la taxe d’habitation en application des articles 1607 bis, 1607 ter, 1609 B, 1609 C, 1609 D et 1636 B octies du code général des impôts. Comme pour la taxe spéciale d’équipement, ces crédits permettront de financer les interventions de ces établissements, à savoir, essentiellement le portage foncier en amont des opérations d’aménagement, mais aussi, l’aménagement opérationnel dans les cas des deux EPFA et des agences des cinquante pas géométriques. Les EPF, qu’ils soient d’État ou locaux, interviennent en effet pour accompagner les collectivités locales dans leur action de mobilisation du foncier, notamment en faveur de la production de logements. Ils sont également mobilisés pour accompagner des opérations de recyclage des friches de toutes natures et dans la revitalisation des centres-villes, notamment dans le cadre des programmes nationaux « action cœur de ville » et « petites villes de demain », et participent ainsi activement à la lutte contre l’étalement urbain. Ces EPF d’État peuvent enfin se voir confier des opérations de requalification des copropriétés dégradées d’intérêt national (ORCOD) en application de la loi ALUR comme c’est le cas pour les 4 Orcod IN de « Grigny 2 », de Clichy-sous-Bois, du « Val Fourré » à Mantes la Jolie ou du « parc de la Noue » à Villepinte.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’action 7 participe également à l’accompagnement des schémas d’aménagement des collectivités. Ainsi, outre la Corse et les DOM qui disposent de schémas d’aménagement spécifiques, toutes les régions sont dotées d’un schéma régional d’aménagement et de développement durable et d'égalité des territoires (SRADDET), de l’outil qui leur manquait pour impulser et promouvoir les grands axes de l’aménagement du territoire en région. En structurant une vision coordonnée des différents enjeux de politiques publiques à l’échelle de la région, ce schéma constitue un cadre favorable à l’émergence et la réalisation de grands projets structurants. En outremer, les DOM sont dotés d’un SAR approuvé à l’exception de Mayotte et de La Martinique. A la demande du président du conseil départemental de Mayotte, l’État apporte un appui spécifique à l’élaboration du SAR qui devrait être approuvé en 2022.
 
@@ -1417,7 +1380,6 @@ L'écart entre l'exécution 2020, et les crédits en LFI 2021 et PLF 2022 est li
 Les compétences des agents de l’État, les méthodes, les outils d’accompagnement des projets, de connaissance des territoires, et d’animation des réseaux d’acteurs, développés grâce à la mobilisation des crédits du programme 135, ont été mis à profit du plan « France Relance » dès l’année 2020, pour la mise au point des propositions de mesures, et plus encore en 2021 pour leur mise en œuvre avec la définition de cadre normatif, l’organisation des appels à projets, instruction des dossiers des porteurs de projets (fonds friches), l’exploitation des données des systèmes d’information et le versement des aides.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 45 -->
 
 La DGALN pilote deux mesures pour accélérer la réalisation des opérations d’aménagement hors programme 135 :
 
@@ -1456,7 +1418,6 @@ Les services dont les activités sont retracées par les actions de ce programme
 Les crédits de l’action 01 du programme 119 permettent de soutenir la réalisation par les collectivités territoriales d’équipements structurants sur leur territoire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’action 01 du programme 119 soutient l’aménagement des territoires au moyen de la dotation d’équipement des territoires ruraux (DETR), issue de la fusion, en 2011, de la dotation générale d’équipement (DGE) des communes et de la dotation de développement rural (DDR). Cette dotation unique renforce l’effet de levier recherché dans l’accompagnement de l’État par le biais d’une enveloppe globale unique, d’un champ d’action plus large, et d’un suivi plus rigoureux des opérations par les services grâce à une gestion unifiée de l’ensemble des opérations subventionnées. Portée à 816 M€ en 2015 et 2016, cette dotation s’est élevé à 996 M€ en 2017 et à 1046 M€ en 2018, concomitamment à la suppression de la réserve parlementaire. Ce montant a été maintenu en loi de finances depuis lors. Les priorités à soutenir au titre de cette dotation sont déterminées localement par une commission composée d’élus locaux et de parlementaires.
 
@@ -1473,7 +1434,6 @@ En effet, la première fraction de la dotation – 77% de son montant – est at
 Le PLF pour 2022 prévoit de basculer la part péréquation dans la part projets, afin que l’intégralité de l’enveloppe soit attribuée sur appel à projets par le préfet de région dans le but d’améliorer le ciblage de la dotation et son effet de levier sur les investissements structurants. Les CP ouverts pour 2022 s’élèvent à 143,5 M€. Ils diminuent de 18,4 M€ par rapport à l’an dernier compte tenu de la fusion des deux parts de la dotation. De même que pour les autres dotations d’investissement du programme, le montant d’AE ouvertes est équivalent à celui des années précédentes et s’élève à 212 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 47 -->
 
 Enfin, le Gouvernement a, au mois d'octobre 2019, annoncé un plan d'action massif visant à améliorer l'attractivité du département de la Seine-Saint-Denis et à renforcer la qualité de vie de ses habitants, en partenariat avec les collectivités locales, Dans ce même objectif, l'action n°3 est abondée, à titre exceptionnel, de 20M€ d'AE qui seront attribués sous la forme d'une dotation pour soutenir des investissements portés par le conseil départemental de Seine-Saint-Denis en cohérence avec ce plan d'action. 10M€ d’AE et 10 M€de CP, ouverts à cet effet, seront versés au département en 2022. 10 M€ seront reportés en 2023,
 
@@ -1504,7 +1464,6 @@ Enfin, en raison de la crise sanitaire liée à la covid-19, le Gouvernement a p
 En raison de la crise sanitaire liée au Covid-19, la DSIL a été dotée de 950 M€ supplémentaires (action 09 – Dotation de soutien à l’investissement local exceptionnelle) afin d’accompagner un effort de relance rapide et massif des projets des communes et de leurs groupements. Ces crédits ont été ouverts par la troisième loi de finances rectificative pour 2020 et sont répartis selon les mêmes critères que ceux de l’enveloppe de la LFI 2020. Trois thématiques prioritaires ont été retenues : les projets relatifs à la transition écologique, ceux ayant trait à la résilience sanitaire et ceux visant à soutenir la préservation du patrimoine public historique et culturel. Les AE non consommées en 2020 ont été reportées et consommées en intégralité sur l’exercice 2021.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1544,7 +1503,6 @@ Le programme 138 participe à la politique interministérielle d’aménagement 
 - « Financement de l’économie » (action 4).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 49 -->
 
 Les trois actions s’intègrent à l’axe 1 : « Promouvoir un développement compétitif et durable des territoires ».
 
@@ -1583,7 +1541,6 @@ Le SMA est un dispositif militaire d’insertion socioprofessionnelle au profit 
 Cette formation globale, d’une durée moyenne de 10 mois, repose sur les règles de vie et de discipline militaires, renforcées par un accompagnement socio-éducatif permanent et un suivi individualisé de chaque volontaire. Dans ce domaine, la lutte pour sortir les jeunes de l’illettrisme (44 % d’illettrés en 2020) est une absolue priorité.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En 2020, malgré le contexte sanitaire, plus de 76% des 4 192 jeunes volontaires accueillis et formés par le service militaire adapté ont été insérés. 83% d’entre eux ont ainsi accédé à l’emploi, majoritairement durable et sur leur territoire, tandis que les autres ont poursuivi leur parcours de formation.
 
@@ -1618,7 +1575,6 @@ Les nouveaux dispositifs sont constitués de :
 Par ailleurs, une aide au fret spécifique aux entreprises situées dans les trois DOM de Guadeloupe, Mayotte et La Réunion, les deux collectivités uniques de Martinique et de Guyane, à Saint-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélémy et les îles de Wallis-et-Futuna permet de favoriser le développement économique ultramarin, d’améliorer la compétitivité dans ces territoires et de faire baisser in fine les prix à la consommation. Depuis le 1 er janvier 2018, conformément aux termes de l’article 71 de la loi n°2017-256 du 28 février 2017 relative à l’égalité réelle outre-mer, cette aide a été élargie aux échanges inter-DROM, aux pays tiers et s’applique désormais au transport de déchets.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 51 -->
 
 5,9 M€ en AE et 2,6 M€ en CP ont été consommées en 2020 sur ce dispositif. Les crédits ouverts en LFI représentent 7,8 M€ en AE et 6,5 M€ en CP.
 
@@ -1665,7 +1621,6 @@ La pénurie de foncier aménagé dans les départements d’outre-mer est un fre
 23 M€ en AE et 34,9 M€ en CP ont été consommés en 2020. 30 M€ en AE et 23,3 M€ en CP ont été inscrits en LFI 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### Action 2 : « Aménagement du territoire »
 
@@ -1710,7 +1665,6 @@ Le ministère a décidé de poursuivre son effort financier, en dotant cette act
 L’objet du dispositif porté par cette action est de favoriser les investissements des acteurs publics en réduisant les coûts des ressources empruntées et d’assurer une meilleure couverture des risques. Cette action est mise en œuvre par l’intermédiaire de l’Agence française pour le développement (AFD), dans le cadre de son intervention financière et technique d’accompagnement des collectivités ultramarines. Son appui se traduit par une bonification d’intérêt aux prêts accordés aux collectivités territoriales et aux personnes publiques.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 53 -->
 
 L’activité de l’AFD s’inscrit au travers des subventions pour l’assistance à maîtrise d’ouvrage et du co-financement du fonds régional « Initiative biodiversité pour le Pacifique » piloté par l’AFD.
 
@@ -1739,7 +1693,6 @@ Quatre dispositifs sont financés :
 - l’Agence française pour le développement.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p054-t184 pages=54 -->
 - **Titre** : P149 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
@@ -1778,7 +1731,6 @@ La politique de modernisation des exploitations agricoles, menée à travers l�
 L’action 24 « Gestion équilibrée et durable des territoires » vise à favoriser l’attractivité et la gestion équilibrée des territoires ruraux par le maintien de la population (notamment agricole), le développement de l’emploi, la diversification des activités (accompagnement de la filière cheval notamment), l’identification et la valorisation de pratiques innovantes via le réseau rural français et l'amélioration des pratiques agricoles respectueuses de l'environnement (mesures agro-environnementales).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 55 -->
 
 Concernant la gestion des forêts françaises, conduite dans le cadre de l'action 26, l’Office national des forêts (ONF) contribue à l’aménagement du territoire par sa gestion homogène des forêts domaniales et des collectivités et par ses actions en matière de prévention des risques naturels, préalable indispensable à toute politique de développement de l’espace à moyen et long termes. La restauration des terrains en montagne (RTM), notamment le boisement des versants pour éviter l'érosion, et la défense des forêts contre l’incendie (DFCI) sont également des volets forestiers de l'action 26 “Gestion durable de la forêt et développement de la filière bois”.
 
@@ -1829,7 +1781,6 @@ Les services participant à la mise en œuvre de la politique d'aménagement du 
 Ces actions sont également mises en œuvre par les principaux opérateurs du MAA (ASP, FAM, ODEADOM, ONF, CNPF).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p056-t172 pages=56 -->
 - **Titre** : P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
@@ -1859,7 +1810,6 @@ Les aéroports constituent un des maillons du transport aérien : ils mettent �
 Ainsi pour les LAT, il est prévu en 2021 que l’État finance l’engagement du contrat pluriannuel Brive-Paris (5,3 M€). Des CP sont par ailleurs prévus sur les contrats en cours avec par exemple la desserte de Saint Pierre et Miquelon (3,1 M€), la desserte de la Guyane (1,6 M€), Aurillac-Paris (3,1 M€), Rodez-Paris (1,4 M€) etc.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 57 -->
 
 L’État continue par ailleurs à soutenir l’accessibilité aérienne internationale de Strasbourg dans le cadre du contrat triennal « Strasbourg Capitale européenne » qui sera renouvelé en 2021 (12,8 M€ d’AE). Des paiements sont prévus à hauteur de 4,1 M€.
 
@@ -1892,7 +1842,6 @@ La réorganisation des services de l’État, notamment au niveau local, se trad
 Au-delà des missions régaliennes de l’État, qui constituent un levier indispensable pour répondre aux enjeux de préservation des ressources en eau et de la biodiversité (police de l’environnement, par exemple), et du respect des obligations européennes et internationales de la France (directives-cadre européennes, accords internationaux, coopérations transfrontalières), le programme 113 s’appuie sur des processus et des dispositifs partenariaux, non seulement avec les établissements publics de l’État et les collectivités locales, mais aussi avec les associations et les centres de recherche.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### CONTRIBUTION DU PROGRAMME À L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1923,7 +1872,6 @@ Sur le fondement de la loi pour la reconquête de la biodiversité, la nature et
 La politique en matière de publicité extérieure vise à améliorer la qualité du cadre de vie, à lutter contre les nuisances visuelles et à favoriser la mise en valeur du paysage et du patrimoine culturel, tout en garantissant le respect de la liberté d'expression et de la liberté du commerce et de l'industrie. Elle promeut et encourage les collectivités à élaborer des règlements locaux de publicité afin d’adapter aux spécificités et enjeux de leur territoire la réglementation nationale.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 59 -->
 
 #### Action 7 - Gestion des milieux et biodiversité
 
@@ -1954,7 +1902,6 @@ Les paysages du territoire ont été progressivement façonnés par la présence
 La loi de 2006 sur les parcs nationaux contribue en ce sens à renforcer l’association  des acteurs locaux du territoire à la gestion de ces espaces protégés. Bien que le cœur des parcs nationaux demeure régi par une réglementation forte sur les paysages, la faune et la flore encadrant les activités humaines, dans les aires d’adhésion, le projet de territoire est co-construit et inscrit dans une charte à laquelle adhèrent librement les communes, participant ainsi au développement du territoire. Les chartes définissent un projet commun, une vision partagée de la protection et de la valorisation du patrimoine naturel et culturel ainsi que des orientations en matière de développement durable pour le territoire.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les parcs nationaux s’inscrivent tout d’abord dans une politique nationale de protection de l’environnement et de valorisation des paysages. Dans ce contexte, ils sont partie prenante dans l’élaboration et enrichissement des documents d’urbanisme. A ce titre, les parcs nationaux interviennent en amont du processus d'élaboration des plans locaux d'urbanisme (PLU). Les conseils techniques, juridiques et les expertises sont réalisés en coordination avec les partenaires et les institutions compétents dans ces domaines : direction départementale des territoires (DDT), unité territoriale de l'architecture et du patrimoine (UDAP), conseil en architecture, urbanisme et environnement (CAUE), etc. Variables en quantité d'une année sur l'autre, ces actions sont le résultat d'un partenariat actif avec le territoire, selon la conjoncture et les cycles institutionnels. Au parc national des Écrins en 2020, 20 PLU (1 avis) ont fait l'objet d'un accompagnement.
 
@@ -1975,7 +1922,6 @@ Les acteurs économiques sont également accompagnés dans cette logique de dév
 L’action du Conservatoire du littoral (CELRL) permet la sauvegarde et la gestion durable de l’espace littoral et des milieux naturels associés, et favorise l'attractivité de ces territoires.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 61 -->
 
 Il acquiert, à un rythme annuel moyen de 2 500 à 3500 hectares, des espaces naturels littoraux soumis à des pressions importantes, dégradés ou menacés : au 31 décembre  2020, grâce à la signature de 435 actes , le domaine du Conservatoire atteint  210 339 hectares de surface globale protégée, soit  3 533 hectares supplémentaires par rapport à 2019, dont 2 633 hectares de parcelles en propriété dont 1 080 hectares sur le site de la Savane de Sarcelle en Guyane qui concluent près de 5 ans de négociations en milieux humides et 931 hectares de parcelles affectées (dont 927 hectares sur le site du Sillon de Talbert (côtes d’Armor)). 17,2 M€ ont été consacrés à l’intervention foncière (acquisitions et frais d’actes) en 2020.
 
@@ -2000,7 +1946,6 @@ Dans l'objectif de préserver et restaurer la biodiversité du Marais poitevin, 
 - le règlement d’eau sur les ouvrages structurants et les grands axes hydrauliques, instrument réglementaire (arrêté préfectoral) accompagné d’une convention de gestion opérationnelle pour établir des règles de gestion de l'eau sur la surface du marais, encadrant les niveaux d’eau par des fuseaux de gestion à respecter par les gestionnaires des ouvrages.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Fin 2020, 58 000 ha de marais sont engagés à des stades plus ou moins avancés dans la démarche de contrat de marais, ou dans des protocoles de gestion de l’eau, contre 46 200 fin 2019. Ces contrats offrent un cadre privilégié à l’amélioration des connaissances sur le fonctionnement hydraulique, à l’objectivation des enjeux et aux échanges collaboratifs entre acteurs de chaque sous bassin. L’établissement continue d’accompagner la mise en place des contrats de marais, par le biais de subventions versées sur ses fonds propres pour le financement de travaux spécifiques (rénovation d’ouvrages hydrauliques en majorité) avec 56 500 € engagés en 2020.
 
@@ -2019,7 +1964,6 @@ En complément de leurs compétences sur la police de l’environnement, les 180
 Les opérateurs du programme 113 jouent également un rôle incontournable en matière de connaissance et de suivi des milieux et des espèces permettant notamment d’éclairer la décision en matière de durabilité des aménagements. L’OFB assure ainsi une mission de coordination technique des systèmes d'information sur la biodiversité, l'eau, les milieux aquatiques, leurs usages et les services publics de distribution d'eau et d'assainissement au bénéfice du grand public comme des acteurs socioprofessionnels et des décideurs. En 2020, l’OFB a poursuivi son action dans le cadre de la conservation de plusieurs espèces protégées à forts enjeux (ours et loup notamment). Les actions de connaissance peuvent être dotées d’une composante opérationnelle. Ainsi, une gestion de crise a été conduite en
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 63 -->
 
 2020 pour lutter sur les régions frontalières contre la peste porcine africaine chez les sangliers issus d’un foyer en Belgique.
 
@@ -2040,7 +1984,6 @@ Le programme des agences répond également aux attentes des populations en cont
 Les agences sont aussi solidaires avec les territoires ultramarins, par une contribution d’environ 30 à 40 M€/an transitant par l’OFB dans le cadre du dispositif de « solidarité interbassins » (32 M€ engagés en 2020), et avec les pays en développement, notamment africains, grâce à des aides à la coopération décentralisée dans le cadre de la loi Oudin-Santini (16 M€ en 2020).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p064-t172 pages=64 -->
 - **Titre** : P181 PRÉVENTION DES RISQUES
@@ -2073,7 +2016,6 @@ Pour la prévention de ces risques, la contribution des actions 01 et 10 du pr
 Dans le cadre de l’action 11, l’État prend les mesures nécessaires pour que la sécurité des personnes et des biens et la protection de l’environnement soient assurées après l’exploitation minière, en particulier en cas de disparition de l’ancien exploitant minier. Le territoire français a été couvert par environ 5 000 concessions minières, très anciennes pour certaines, ce qui ne permet pas de disposer de toutes les informations nécessaires sur l’étendue précise des activités d’extraction. L’action de l’État consiste donc à identifier les sites à risques, les évaluer et les cartographier puis à mettre en œuvre des plans de prévention des risques miniers permettant un développement de l’urbanisme compatible avec l’existence d’anciennes exploitations minières et avec les risques afférents. Ainsi, l’ensemble des crédits budgétaires de l’action 11 du programme 181 contribue à la politique d’aménagement du territoire.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 65 -->
 
 Extrabudgétaires jusqu'en 2020, les crédits du Fonds de prévention des risques naturels majeurs (FPRNM) sont budgétisés depuis 2021 sur l'action 14 du programme 181 créée à cet effet. Cette action porte la plus grande part des crédits du programme destinés au financement de la politique de prévention des risques naturels et hydrauliques  : études et actions de prévention des inondations (actions inscrites dans un programme de prévention des inondations, stratégies locales de prévention des risques d’inondation, études et travaux de confortement des digues domaniales), mesures individuelles de réduction de la vulnérabilité et démarches de délocalisation de biens menacés ou sinistrés, études et actions de prévention des risques naturels terrestres (risques en montagne, cavités souterraines, mise aux normes sismiques des bâtiments publics dans le cadre du Plan Séismes Antilles).
 
@@ -2103,7 +2045,6 @@ L’information et l’alerte des populations face aux risques d’inondations, 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2145,7 +2086,6 @@ Le suivi de l’exécution de la convention liant l’association à l’État e
 Le programme 159 porte les crédits de fonctionnement du Commissariat général au développement durable (CGDD), pour élaborer et mettre en œuvre la transition écologique vers un développement durable au travers des politiques publiques et des actions des acteurs socio-économiques. Le CGDD délègue des crédits aux DREAL et DEAL afin que ces dernières puissent sélectionner les projets d’aménagement du territoire adaptés aux spécificités locales.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 67 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -2185,7 +2125,6 @@ Le programme 150 rassemble l’intégralité des moyens (crédits et emplois) co
 La politique publique financée sur ce programme a pour premiers objectifs de répondre aux besoins de qualification supérieure et d’améliorer la réussite des étudiants avec, à ce titre, deux enjeux majeurs : amener 50 % d’une classe d’âge à un diplôme de l’enseignement supérieur et renforcer les articulations entre les formations et l’insertion professionnelle.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par le financement de la recherche universitaire et en imbrication étroite avec les organismes de recherche, elle vise également à la constitution d’une recherche scientifique française de niveau international et à l’amélioration du transfert et de la valorisation de ses résultats.
 
@@ -2210,7 +2149,6 @@ Cette enveloppe a été modifiée à la suite de la clôture anticipée fin 2018
 Étant donné les ouvertures budgétaires depuis 2015, le taux d’exécution du CPER 2015-2020 en autorisations d’engagement fin 2020, à son terme, est de 91 % (834,66 M€ en AE mises en place sur le P150), ce qui constitue un effort exemplaire. Le taux de couverture fin 2021 en crédits de paiement des AE ouvertes depuis 2015 sera sur le programme 150 de l’ordre de 69 % (419,34 M€ de CP mis en place entre 2015 et 2020 auxquels s’ajoutent une enveloppe de 155,3 M€ pour 2021 y compris reports 2020.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 69 -->
 
 <!-- tableau id=p069-t140 pages=69 -->
 - **Titre** : Le tableau ci-dessous présente les crédits mobilisés de 2015 à 2020 au titre de l’exécution des CPER 2015-2020 :
@@ -2251,7 +2189,6 @@ En loi de finances 2021, les moyens prévus pour la première année d’exécut
 La mise en œuvre des CPER fait intervenir plusieurs services et peut concerner l’ensemble des opérateurs du programme. La direction générale de l’enseignement supérieur et de l’insertion professionnelle répartit les crédits par région sur la base d’une programmation annuelle prévisionnelle établie à l’échelon local de façon concertée entre les services de la préfecture, le ou les rectorats, les établissements et les collectivités territoriales. Les préfets de région assistés des recteurs de région académique arrêtent la programmation régionale, après consultation du comité de l’administration régionale. Les crédits CPER sont exécutés localement sur le programme 150 (BOP par région académique et UO par académie).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La maîtrise d’ouvrage des opérations CPER est assurée de droit par l’État (réalisée à l’échelon déconcentré par les services immobiliers des rectorats). Cette maîtrise d’ouvrage peut également être confiée par l’État (représenté par le préfet de région) aux établissements (art 762-2 du code de l’éducation) ou aux collectivités territoriales (art 211-7 du code de l’éducation).
 
@@ -2287,7 +2224,6 @@ A partir de 2019, les contrats de convergence et de transformation se sont subst
 Par ailleurs, une nouvelle génération de CPER est en cours de négociation pour la période 2021-2027 dont l’une des priorités du volet immobilier du MESRI est le développement d'une offre de logement social étudiant de qualité. L’enveloppe que le MESRI prévoit de contractualiser correspond à une reconduction de l’enveloppe du CPER 2015-2020 étendue à une septième année. Elle serait ainsi de l’ordre de 1 200 M€ sous réserve des arbitrages budgétaires (dont 90 % sur le programme 150 et 10 % sur le programme 231 au profit du logement étudiant). Des crédits sont inscrits en LFI 2021 au titre de la première année d’exécution des CPER 2021-2027 (16,6 M€ en AE et 4,4 M€ en CP).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 71 -->
 
 L’État a affiché dans les priorités du prochain CPER la question des « Campus durables » qui intègre :
 
@@ -2314,7 +2250,6 @@ La priorité nationale est confirmée dans la circulaire ministérielle de progr
 Le cautionnement constitue l’un des principaux obstacles à l’accès au logement pour un étudiant. Le dispositif VISALE permet aux jeunes de moins de 30 ans dont les parents ne peuvent se porter caution pour leur logement de bénéficier d’un cautionnement gratuit ouvert sans condition de ressources. La demande se fait directement en ligne sur www.visale.fr. Le dispositif connait un déploiement très dynamique depuis 2018. Les nouveaux contrats Visale mis en place pour les étudiants au 31 mai sont passés de 41 914 en 2018 à 90 558 en 2020.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -2356,7 +2291,6 @@ Deux types d’opérations contribuent à structurer le territoire et à dévelo
 - la réalisation d’opérations d’équipements scientifiques liés à des grands projets de recherche et à la structuration de nouvelles unités de recherche ; il s’agit par exemple du projet Sophia Biotechnologies (SABLE) en Provence Alpes Côte d’Azur, qui vise le développement des « biotechnologies rouges » liées à la santé et des « biotechnologies vertes et blanches » liées à l'agronomie et à l'environnement en relation avec le pôle TIC de Sophia Antipolis. Ce projet mettra en œuvre le premier bio-incubateur dans l’est de la région et permettra l’implantation d’équipes de recherche avec la mise en œuvre de plates-formes partenariales. Projet clé dans le développement de Sophia Antipolis, en lien étroit avec l’innovation et l’industrie, à la croisée de plusieurs DAS, et le projet de Datacenter Mutualisé en Ile-de-France, sous l’égide de l’IDRIS (Centrale-Supélec, ENS Cachan, CNRS, …) ouvrant sur l’interdisciplinaire, mais aussi des projets de plates-formes analytiques, de halles technologiques, de salles blanches, etc…
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 73 -->
 
 - le financement du transfert et de la diffusion des technologies vers les PME par l’intermédiaire des subventions accordées par les délégations régionales à la recherche et à la technologie aux structures en région. Le ministère procède à la labellisation des structures de transfert et de diffusion technologique par trois labels, soumis à une révision tous les trois ans : les centres de ressources technologiques (CRT) pour les structures prestataires, les cellules de diffusion technologique (CDT) pour les structures d’interface entre les entreprises et les centres de compétences et les plates-formes technologiques (PFT) pour la mise à disposition des plateaux techniques disponibles dans les lycées technologiques ou professionnels.
 
@@ -2391,7 +2325,6 @@ Le CPER permet ainsi le renforcement du dialogue et le portage d’une vision st
 Pour cette nouvelle programmation, une enveloppe de 244,5 millions d’euros est prévue, pour les 13 régions métropolitaines (soit une annuité de 37 M€ versus 34 M€ pour le CPER 2015-2020).  S’y ajoutent 3 M€ pour le CPIER Vallée de la Seine.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT A L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -2423,7 +2356,6 @@ Par ailleurs, les écoles des mines et des télécommunications contribuent acti
 La Direction générale des entreprises (DGE) a un rôle pilote dans l’élaboration et la mise en œuvre de la politique des pôles de compétitivité. Elle assure le secrétariat du comité de pilotage qui conduit la politique des pôles de compétitivité, suit leur développement, prépare et suit les appels à labélisation. Lors de la phase IV des pôles, lancée en 2019, le Premier ministre a labellisé 56 pôles de compétitivité pour la phase IV au titre de la 2019-2022. Depuis
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 75 -->
 
 2020, le financement et la gouvernance des pôles ont été dévolus aux régions (délégation des crédits de fonctionnement État issus du Programme 134).
 
@@ -2452,7 +2384,6 @@ L’enseignement agricole supérieur contribue également à cette politique gr�
 Le projet d’implantation des quatre sites franciliens d’AgroParistech et des laboratoires associés de l’INRAE sur le plateau de Saclay dans la perspective de création d’un campus d’excellence à visibilité internationale est une priorité stratégique pour l’aménagement du territoire. La fin des travaux est prévue pour décembre 2021 de manière à assurer la première rentrée sur site en septembre 2022.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le programme 142 contribue également aux Contrats de Projets État-Régions (CPER), notamment dans les domaines suivants :
 
@@ -2490,7 +2421,6 @@ L’enseignement et la formation agricoles constituent également une composante
 Ces établissements sont des acteurs du service public de proximité en milieu rural. Ils se caractérisent par leur ouverture sociale (un tiers des élèves et étudiants sont boursiers), leur taille humaine (192 élèves et étudiants en moyenne, et même 120 élèves et étudiants en moyenne pour les établissements privés du « rythme approprié ») et présentent également la particularité de posséder quasiment tous un internat (56% des élèves du second degré sont pensionnaires).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 77 -->
 
 La contribution à l’aménagement du territoire tient d’abord au maillage de cet enseignement, fondé sur son ancrage local. Avec des établissements principalement implantés en zone rurale et périurbaine, le deuxième réseau éducatif de France offre une réponse de formation diverse, de proximité, et surtout fortement liée aux besoins des territoires et aux secteurs porteurs d’emploi. Le maillage territorial, associé à la forte implication des secteurs professionnels et à la possibilité de dispenser des formations selon différentes voies (scolaire, apprentissage, et formation continue) facilite l’adaptation de l’offre de formation aux bassins d’emploi. Cette organisation permet notamment d’offrir des formations dans des établissements de proximité aux jeunes généralement les moins mobiles, c’est-à-dire ceux suivant des formations de niveau V et IV (CAP et baccalauréat professionnel agricole).
 
@@ -2507,7 +2437,6 @@ Plus généralement, l’ensemble des activités conduites par les établissemen
 Le montant des crédits dédiés à l’aménagement du territoire est estimé, en 2021, à 68,57 M€ (AE=CP).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L'AMÉNAGEMENT DU TERRITOIRE
 
@@ -2544,7 +2473,6 @@ De nombreux obstacles ont été rencontrés au cours des dernières années, do
 De nombreuses opérations sont en cours d’études ou de réalisation, dont notamment :  les extensions du lycée de Kahani et des collèges de Sada et M’Tsangamouji, la création de salles dans les collèges de Majicavo et de Koungou, les installations sportives des collèges de Labattoir et de Pamandzi, du LPO de la cité du Nord et des établissements de Kaweni, la cuisine satellite du collège de M’Tsamboro. Le programme des constructions concerne les lycées de Longoni (métiers du bâtiment), Mamoudzou sud, Chirongui, lycée du Nord, et les collèges de Bandraboua, Cavani, Petite Terre, Tsoundzou, Koungou 2, Vahibé, Oungoujou et Longoni.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 79 -->
 
 Dans le cadre de la transformation du vice-rectorat en rectorat de plein exercice en janvier 2020, la construction d’une extension sur le site du rectorat pour l’accueil des effectifs supplémentaires a été validée en conférence nationale de l’immobilier public (CNIP).
 
@@ -2585,7 +2513,6 @@ L’opération initiale, estimée à 9,7 M€, consistant à restructurer l’im
 Suite au passage de l’ouragan Irma fin 2017, les services de l’Education nationale de Saint-Martin  et de Saint-Barthélémy ont été relogés dans des locaux en location dans la perspective d’un relogement sur le site multi occupants à l’horizon 2024.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Pour la construction du collège 900 à Saint-Martin, 15 M€ d’AE (dont 7,5 M€ provenant d’un transfert du MOM) ont été mis à disposition de la collectivité conformément à la convention signée le 22 novembre 2019, tandis que les CP sont versés selon le rythme d’exécution des différentes phases de l’opération.
 
@@ -2633,7 +2560,6 @@ Les principales opérations d’investissement relevant des sports sont suivies 
 Le ministère de la Culture soutient à travers ce programme la création et la diffusion des œuvres et des artistes, dans les domaines du spectacle vivant et des arts visuels.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 81 -->
 
 Le Gouvernement a rappelé son attachement à un État déconcentré encore plus en lien avec les territoires. La Ministre a également affirmé sa volonté de remettre les artistes au cœur des politiques culturelles et de favoriser une meilleure diffusion et circulation des œuvres sur les territoires, notamment les plus fragilisés (ruralité, quartiers politique de la ville…) et en faveur de tous les publics, avec une attention particulière portée à la jeunesse. Les dispositifs soutenus par le programme 131, notamment les résidences, les festivals et la création indépendante, ainsi que le soutien aux labels de la création, aux scènes conventionnées et aux autres lieux de diffusion non labellisés, concourent à l’aménagement et au développement des territoires (à titre d’exemple, plus de 200 conventions pluriannuelles soutiennent des structures de la création dans des communes inscrites au programme Action cœur de ville, piloté par l’ANCT). Par ailleurs, la place importante des politiques contractuelles, notamment dans les contrats de plan État-région (CPER), ou les contrats de convergence et de transformation (CCT) en Outre-Mer, témoigne des partenariats que l’État conclut avec les collectivités, pour un aménagement concerté des territoires, dans le respect de leurs différenciations.
 
@@ -2658,7 +2584,6 @@ L’offre culturelle s’organise dans chaque région autour d’un réseau de l
 La loi LCAP a été suivie par la publication en 2017 de nouveaux textes réglementaires qui redéfinissent les missions et les charges des FRAC et des centres d’art conventionnés d’intérêt national (CACIN). Les missions de ces établissements s’exercent désormais dans une plus grande synergie au niveau territorial, national, voire international, avec les lieux émergents, les musées, les écoles supérieures d’art, les autres lieux culturels ou initiatives du secteur privé (coproductions d’œuvres ou d’expositions, coéditions).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La commande publique d’œuvres d’art veille par ailleurs à s’adresser aux publics qui ont difficilement accès aux lieux spécialisés de diffusion de l’art contemporain. Ce dispositif, porté par la direction générale de la création artistique (DGCA), en partenariat avec les directions régionales des affaires culturelles (DRAC) et les DAC (directions des affaires culturelles en Outre-Mer), le centre national des arts plastiques (CNAP) et les collectivités territoriales, permet l’enrichissement culturel du territoire urbain comme rural, et rencontre tout particulièrement les enjeux de la politique de la ville et de la rénovation urbaine.
 
@@ -2693,7 +2618,6 @@ Les services participant à la mise en œuvre du programme sont :
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 83 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2730,7 +2654,6 @@ En outre, la participation du programme 175 aux contrats de convergence et de tr
 Pour la génération (CPER 2015-2020), l’ensemble des contrats a été signé en septembre 2015 pour un montant initial de 100,2 M€. Des ajustements, intervenus à la suite des réunions interministérielles des 15 septembre et 9 novembre 2016, ont porté l’enveloppe contractualisée à un montant de 117 M€. En 2019, le transfert de l’action 7 – patrimoine linguistique sur le programme 224 « Transmission des savoirs et démocratisation de la culture », diminue l’enveloppe du P175 à due concurrence du montant de l’opération CPER transférée (1,5 M€). Le montant contractualisé pour le P175 s’élève donc à 115,5 M€.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Sont présentées ci-après des opérations parmi les plus significatives.
 
@@ -2757,7 +2680,6 @@ Les politiques portées par le ministère en faveur du patrimoine et de l'archit
 De manière plus globale, le ministère a le souci d’accompagner, notamment par le biais de ses unités départementales de l’architecture et du patrimoine (UDAP), les collectivités territoriales pour une planification urbaine de qualité prenant en compte l’architecture, les paysages, les patrimoines culturels existants, dans une démarche de développement durable du territoire. Ces services exercent une mission de conseil et de promotion d’une architecture et d’un urbanisme de qualité, auprès des collectivités territoriales, en prenant part notamment, à la définition des orientations et à l’élaboration des documents d’urbanisme, et des particuliers. Ils sont chargés de la délivrance d’avis sur les projets modifiant les espaces protégés, bâtis ou naturels.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 85 -->
 
 ### SUIVI DES CRÉDITS DU PLAN DE RELANCE
 
@@ -2802,7 +2724,6 @@ La stratégie du programme 361 s’articule autour de cinq grandes priorités :
 - promouvoir, auprès du public le plus large, la recherche culturelle ainsi que la culture scientifique et technique, en s’appuyant notamment sur l’Établissement public du palais de la Découverte et de la Cité des sciences et de l’industrie (EPPDCSI) « Universcience », opérateur référent en la matière.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ces priorités sont mises en œuvre au plus près des publics et des territoires et en lien avec les collectivités territoriales. Ce processus de déconcentration permet ainsi l’amélioration du service rendu à l’usager et un déploiement plus efficace et plus visible des politiques culturelles.
 
@@ -2827,7 +2748,6 @@ Le second volet de l’action 2 portant sur la « Démocratisation culturelle »
 Le ministère de la Culture est résolument engagé aux côtés de l’ensemble des acteurs concernés (structures culturelles, artistes, associations, collectivités territoriales, partenaires ministériels notamment) dans une politique volontariste d’irrigation des territoires, en apportant une attention particulière aux territoires prioritaires de la politique de la ville, aux territoires ruraux et aux territoires ultramarins.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 87 -->
 
 Il intervient, notamment par l’action des directions régionales des affaires culturelles (DRAC), avec un double objectif de favoriser l’accès aux pratiques artistiques et culturelles des habitants et de valoriser l’offre culturelle de ces territoires.
 
@@ -2860,7 +2780,6 @@ En ce qui concerne l’aménagement culturel des territoires ruraux, le ministè
 Le ministère de la Culture intervient en partenariat avec le ministère de l’Agriculture et de l’Alimentation dans le cadre d’une convention interministérielle cadre « Alimentation, Agri-culture » déclinée en conventions régionales DRAC/DRAAF centrées sur l’éducation artistique et culturelle dans les lycées agricoles et avec les collectivités territoriales au moyen des conventions de développement culturel territorial, des contrats territoires lecture, et des contrats locaux d’éducation artistique. En effet, ces contractualisations sont les outils privilégiés du développement de l'éducation artistique et culturelle et plus largement du développement culturel des territoires. 56 % des 324 conventions territoriales en faveur de l’EAC en cours sur l’ensemble du territoire couvrent des territoires ruraux.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par ailleurs, le ministère de la Culture contribue aux dispositifs et aux programmes en faveur des territoires en déprise pilotés par l’Agence nationale de la cohésion des territoires (ANCT) : programme Action Cœur de ville, Agenda rural et programme Petites Villes de demain.
 
@@ -2915,7 +2834,6 @@ Aussi, le ministère de la Culture mène, avec le ministère de l’Europe et de
 - Poursuivre la coopération européenne et internationale afin de promouvoir un tourisme culturel durable ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 89 -->
 
 - Soutenir l’innovation numérique qui impacte fortement le tourisme comme les établissements et les productions culturelles.
 
@@ -2942,7 +2860,6 @@ La réalisation des objectifs du programme s’appuie sur une coordination trans
 L’ensemble des services du ministère de la Culture est donc impliqué dans la mise en œuvre du programme, dont la coordination est assurée par la délégation générale à la transmission, aux territoires et à la démocratie culturelle.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p090-t152 pages=90 -->
 - **Titre** : P219 SPORT
@@ -2981,7 +2898,6 @@ Plus précisément, le ministère des sports assure la maîtrise d’ouvrage des
 Par ailleurs, le ministère chargé des sports a développé des outils visant à intervenir indirectement sur l’aménagement du territoire par l’accompagnement de projets de réduction des inégalités d’accès à la pratique sportive.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 91 -->
 
 Ainsi, la direction des sports vient d'engager une nouvelle étape de la refonte du système d’information du recensement des équipements sportifs, espaces et sites de pratique Data.ES, à travers un chantier d'audit, d'amélioration et d'optimisation des potentialités de cette plateforme. L'outil Data.ES est hébergé depuis septembre 2019 sur le site https://equipements.sports.gouv.fr/pages/accueil. Il apporte une photographie quantitative de plus de 320 000 équipements sportifs, espaces et sites de pratiques sur le territoire national, dont les caractéristiques principales sont décrites au moyen d’une cinquantaine de variables. Data.ES permet d’obtenir une cartographie des équipements, les caractéristiques techniques de chaque équipement, des portraits de territoire (jusqu’à l’échelon communal) et toutes les possibilités de requêtes sur les bases de données. Data.ES constitue un outil d’aide à l’établissement de projets d’intérêt général tels que la construction de nouveaux équipements ou la prise en compte du sport dans les problématiques d’aménagement durable et de vie des territoires.
 
@@ -2998,7 +2914,6 @@ Le maintien d’une compétence partagée en matière sportive nécessite le ren
 Dans les régions, le représentant de l'État est le délégué territorial de l'Agence nationale du Sport. Dans le cadre de ses missions, il veille au développement du sport pour toutes et tous dans les territoires les moins favorisés. Il peut mettre en œuvre les concours financiers territoriaux de l'agence et notamment ceux destinés à soutenir les inégalités sociales et territoriales en matière d'accès aux équipements sportifs.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En application de la loi du 1er août 2019 et du décret n° 2020-1280 du 20 octobre 2020, des conférences régionales du sport et des conférences des financeurs doivent être instituées dans chaque région, comprenant des représentants de l'État, des collectivités territoriales, des établissements publics de coopération intercommunale compétents en matière de sport, du ou des centres de ressources, d’expertise et de performance sportive (CREPS), du mouvement sportif et des autres personnes physiques et morales intéressées par le développement du sport, en particulier les organisations professionnelles représentatives des acteurs du monde économique. Les conférences régionales doivent développer à l’échelle de la région une vision prospective et stratégique du développement du sport, au travers principalement d’un projet sportif territorial (PST) d’une durée de 5 ans, élaboré à partir d’un diagnostic territorial préalable. Les conférences des financeurs du sport émettront des avis concertés sur le financement des projets d’investissement et de fonctionnement locaux soumis à leur examen notamment au vu de leur conformité au PST, projets pouvant être cofinancés par l’ANS dans le cadre de ses concours territorialisés.
 
@@ -3041,7 +2956,6 @@ Seule l’action 10 « Restructurations » du programme 212 comporte un volet re
 Créé par la loi n° 91-1322 du 30 décembre 1991 relative à la loi de finances pour 1992, le FRED est destiné à intervenir en priorité dans les zones touchées par les restructurations, en cours ou annoncées, liées en particulier à la réduction du format des Armées. Ses crédits sont soumis à des critères d’éligibilité fondés à la fois sur la situation géographique et la qualité des bénéficiaires potentiels. Ils revêtent la forme de subventions en faveur, principalement, de quatre catégories de bénéficiaires, qui remplissent les conditions d’éligibilité : les porteurs d’actions collectives, les PME-PMI, les commerçants et les artisans. Ces subventions sont versées essentiellement à travers des dispositifs spécifiques créés en lois de programmation militaire (LPM) 2008-2014 et 2014-2019, à savoir les contrats de redynamisation de sites de défense (CRSD) et les plans locaux de redynamisation (PLR) et, pour le reste, des dispositifs de droit commun, notamment les contrats de plan État-Région (CPER) dans leur volet territorial.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 93 -->
 
 Concernant le financement des CRSD et PLR, 213 M€ avaient été alloués au titre de la LPM 2009-2014 et 100 M€ au titre de la LPM 2015-2019 (CRSD uniquement) afin d’abonder le FRED en conséquence. Ces contrats, conclus et pilotés entre l’État et les acteurs locaux concernés, sous l’égide du ministère des Armées (délégation à l’accompagnement régional) et du ministère de la Cohésion des territoires et des Relations avec les collectivités territoriales (Agence nationale pour la cohésion des territoires – ANCT), qui en suivent la mise en place et l’exécution, notamment dans le cadre d’un comité technique interministériel dédié (CTI), ont permis la réalisation d’actions favorables au développement des territoires.
 
@@ -3062,7 +2976,6 @@ Plus spécialement, le ministère des Armées a engagé en 2020, principalement 
 Par ailleurs, un dispositif de cession à l’euro symbolique, prévu à l'article 39 de la loi de finances pour 2015, est applicable aux emprises devenues inutiles qui peuvent être cédées à des collectivités sur le territoire desquelles a lieu une opération majeure de restructuration de défense. L’article 228 de la loi de finances pour 2020 a apporté deux compléments au dispositif initial afin, d’une part, de permettre la prolongation du délai de présentation des demandes de cession par les collectivités et, d’autre part, pour apporter une précision sur les cessions concernant des logements, les précédentes dispositions étant trop restrictives (Décret n° 2020-72 du 30 janvier 2020 modifiant le décret n° 2015-1027 du 19 août 2015).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Enfin, afin de mieux assurer la cohérence des dispositifs de restructuration avec les autres mesures d’accompagnement économique de l’État, 0,31 M€ et 0,06 M€ sont également programmés en 2021 et 2022 au titre des CPER.
 
@@ -3087,7 +3000,6 @@ Malgré les difficultés engendrées par la crise sanitaire, la feuille de route
 Enfin, à travers notamment ses délégués régionaux, la DAR est pleinement investie dans le dispositif de mise en œuvre et de suivi du plan France relance pour contribuer à son application rapide et concrète. Elle a ainsi participé activement à l’instruction des dossiers répondant aux deux appels à projets « bâtiments publics » dans le cadre du volet écologie : dans cette optique, 700 projets environ seront réalisés par le ministère des Armées et ses établissements publics pour un montant total de 207,4 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 95 -->
 
 Les travaux préparatoires se sont déroulés sous l’égide des secrétariats généraux pour les affaires régionales (SGAR) et des missions régionales de la politique immobilière de l’État (MRPIE) ainsi que la Direction de l'Immobilier de l'État (DIE), rattachée à la Direction Générale des Finances Publiques (DGFiP). Au sein du ministère des Armées, les actions ont été conjointes entre la Direction des patrimoines, de la mémoire et des archives (DPMA), le Service d’infrastructure de la défense (SID) et la DAR, ce qui a permis de répondre de manière pertinente aux questions, dans des délais très brefs. Localement, les délégués régionaux de la DAR sont intervenus en régions pour coordonner les actions avec les instances locales et les représentants du ministère en région, les porteurs de projets, tout en assurant la diffusion des informations aux parties prenantes.
 
@@ -3123,7 +3035,6 @@ Les pôles de compétitivité regroupent, dans une démarche partenariale, entre
 48 pôles ont été labellisés en 2018 pour une durée de 4 ans sur la période 2019 à 2022, 8 pôles ont été labellisés pour un an sous condition de restructuration, puis ont vu leur label prolongé jusqu’à 2022 inclus, après avoir rempli les conditions. 56 pôles ont donc été labellisés au total pour la phase IV de la politique.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 A la suite de la décision du Gouvernement en 2019 de régionaliser la politique des pôles de compétitivité, les crédits de l’État pour le financement du fonctionnement des pôles de compétitivité, pour la période 2020-2022, sont délégués aux régions. Des conventions de transfert des crédits d’animation seront signées chaque année sur la période 2020-2022 entre l’État et chacune des régions pour ce faire.
 
@@ -3158,7 +3069,6 @@ La mise en place du plan #1jeune1solution annoncé en juillet 2020 a permis de d
 - renforcer la coordination des différents acteurs du SPE grâce à une meilleure articulation entre Pôle emploi, les missions locales et les Cap emploi. L’objectif sera à la fois de simplifier le fonctionnement du SPE pour les usagers, de favoriser les mutualisations et d’accélérer la mise en œuvre des transformations structurelles nécessaires à la lutte contre le chômage. L’année 2022 sera marquée par la généralisation du projet de rapprochement entre Pôle emploi et les Cap emploi à travers la mise en place d’un lieu d’accueil unique. Cette généralisation doit s’achever en mai 2022. Par ailleurs, l’action conjointe de Pôle emploi, des missions locales et de l’Association pour l'Emploi des Cadres (APEC) dans le cadre du plan jeunes a permis de structurer et de développer plus avant les coopérations qui seront formalisées dans les prochains accords-cadres nationaux. La poursuite du plan Objectif premier emploi par l’APEC au profit des jeunes diplômés à la rentrée de septembre 2021 permet de conforter l’engagement de l’APEC auprès de ce public, grâce notamment aux jeunes qui lui sont adressés par Pôle emploi ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 97 -->
 
 - poursuivre le déploiement du Service public de l’insertion et de l’emploi (SPIE) associant État, service public de l’emploi, collectivités territoriales, CAF/MSA, associations et entreprises et par lequel l’ensemble des professionnels de l’insertion coopèrent pour construire, avec les personnes en difficulté, des parcours les plus denses et efficaces possibles. Leur capacité renforcée à travailler ensemble prendra appui sur des solutions numériques et un accompagnement au développement de ces coopérations interprofessionnelles, pour déployer l’accompagnement « sans couture » ;
 
@@ -3175,7 +3085,6 @@ Les orientations et actions stratégiques de Pôle emploi définies par la conve
 Il est également prévu en 2022 de soutenir la mobilisation du réseau des missions locales dans l’accompagnement des jeunes, notamment en réponse à l’obligation de formation jusqu’à 18 ans, et la montée en puissance du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) et de la Garantie Jeunes et dans l’orientation des jeunes vers les parcours de formation qualifiants vers les métiers d’avenir, en intégrant lorsque c’est nécessaire une étape préalable de formation préqualifiante.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le programme 102 continuera également, comme les années précédentes, à porter les allocations de solidarité versées par Pôle emploi. En lien avec son action en faveur des demandeurs d’emploi via le soutien dans leur recherche d’emploi, la construction de leurs projets professionnels ou encore l’acquisition de nouvelles compétences de manière à favoriser leur retour durable à l’emploi, le financement des allocations de solidarité permet d’accompagner les demandeurs d’emplois dans ces différentes démarches. Ces allocations sont notamment l’allocation de solidarité spécifique (ASS), versée aux allocataires de l'allocation d'aide au retour à l'emploi (ARE) arrivés en fin de droits et sous réserve du respect de certaines conditions (durée d'activité salariée, ressources, etc.), ainsi que le dispositif d’indemnisation des intermittents du spectacle qui comprend, en 2022, l’allocation de professionnalisation et de solidarité (APS) et l’allocation de fin de droits (AFD). L’APS est attribuée dans les mêmes conditions que l’allocation d’assurance chômage, mais avec la possibilité d’assimilation supplémentaire d’heures de formation ou de maladie dans le décompte des heures d’activité ouvrant droit à l’allocation. En 2022, une dépense exceptionnellement importante est attendue sur le dispositif de l’APS, en lien avec la fin de l’année blanche pour les intermittents. Environ 9 000 bénéficiaires sont attendus en 2022, parmi les intermittents qui ne parviendront pas à réunir les conditions d’activité pour bénéficier de l’allocation d’aide au retour à l’emploi.
 
@@ -3194,7 +3103,6 @@ En réponse aux effets de la crise sanitaire, le plan « #1jeune1solution », 
 Les exigences qualitatives attachées aux contrats aidés (accompagnement, formation obligatoire pour les PEC) depuis la réforme de 2018 se poursuivront en 2022. La réforme qualitative des contrats aidés concerne aussi bien les PEC du secteur non-marchand que les CIE du secteur marchand déployés depuis 2021. Ainsi la prestation « Compétences PEC » se poursuivra en 2022 et s’appliquera systématiquement à toutes les entrées en contrats aidés. Cette prestation, lancée en 2019 dans une phase expérimentale et financée dans le cadre du Plan d'investissement dans les compétences (PIC), propose une valorisation des acquis de l’expérience permettant d’obtenir tout ou partie d’une certification professionnelle. Elle confirme ainsi les compétences acquises par le bénéficiaire en situation de travail avant ou pendant la durée d’exécution du contrat, et permet de ce fait de considérer le poste de travail occupé pendant le PEC comme lui-même générateur de compétences. Ces compétences peuvent faire l’objet d’une certification dans une démarche de validation des acquis de l’expérience (VAE), de reconnaissance des savoir-faire professionnels (RFSP) ou de certification Cléa socle.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 99 -->
 
 Insertion par l’activité économique
 
@@ -3221,7 +3129,6 @@ En complément, l’entreprise adaptée en milieu pénitentiaire vient enrichir 
 Ces innovations peuvent favoriser des évolutions majeures d’une réponse accompagnée de proximité au bénéfice des personnes en situation de handicap et des employeurs privés et publics en facilitant les transitions professionnelles. Elles permettent, tout en confortant la vocation économique et sociale des entreprises adaptées, de faire évoluer le modèle des EA vers un modèle plus inclusif.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En parallèle de la réforme des entreprises adaptées, les transformations de la politique d’emploi des travailleurs handicapés (obligation de l’emploi des travailleurs handicapés, offre de services aux bénéficiaires et aux entreprises, etc.) se déploient progressivement avec l’objectif de développer toutes les opportunités de mises en emploi en faveur des personnes en situation de handicap.
 
@@ -3248,7 +3155,6 @@ En matière d’insertion des jeunes dans l’emploi, l’année 2022 s’inscri
 - dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, une obligation de formation pour les jeunes de 16 à 18 ans a été instaurée en septembre 2020. Cette mesure prévoit que tous les jeunes de cette tranche d’âge puissent se trouver soit dans un parcours de formation (scolaire ou en apprentissage), soit en emploi, en service civique, en parcours d’accompagnement ou d’insertion sociale et professionnelle. Les missions locales participent à la mise en œuvre de cette obligation de formation et assurent le contrôle de son respect par les mineurs. Un montant de 20 M€ est prévu à ce titre au sein de la dotation globalisée des missions locales. Il est également prévu en 2022, dans la continuité des exercices précédents, une augmentation de l’allocation PACEA, destinée à soutenir l’amplification des solutions d’accompagnement de tous les jeunes notamment par la levée de certains freins périphériques (mobilité, santé, etc…), en cohérence avec la stratégie nationale de prévention et de lutte contre la pauvreté. L’allocation peut en effet être versée aux jeunes s’engageant dans un PACEA, en fonction de l’appréciation au cas par cas de leurs besoins et objectifs, dans une logique d’individualisation maximale des parcours en Missions locales.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire 101 DPT -->
 
 <!-- tableau id=p101-t152 pages=101 -->
 - **Titre** : P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
@@ -3284,7 +3190,6 @@ Dans le cadre de la sortie de crise progressive anticipée en 2022, la priorité
 - Accompagner les territoires impactés par des mutations économiques En articulation avec les instruments de maintien en emploi, l’obligation de revitalisation des territoires permet, le cas échéant, d’accompagner les restructurations d’entreprises, de renforcer le reclassement les salariés et de recréer de l’emploi localement. Le ministère du Travail, de l’Emploi et de l’Insertion a rappelé que l’obligation législative de revitalisation des territoires restait applicable y compris dans le contexte de sortie de crise sanitaire, hors situations exceptionnelles appréciées au cas par cas. Le cadre juridique de la revitalisation est en effet suffisamment souple pour pouvoir s’adapter à la situation des entreprises les plus touchées par l’évolution de l’activité. Il permet en outre de financer un large éventail d’actions, notamment par anticipation, dans un objectif non seulement de recréation mais aussi de maintien des emplois. Les fortes attentes sur ce dispositif justifient un pilotage renforcé aux niveaux local et national, permettant un meilleur suivi à la fois quantitatif (nombre de conventions en cours, montants engagés, nombre d’emplois recréés, …) et qualitatif (typologie des actions financées).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - Anticiper et accompagner les conséquences des mutations économiques sur l’emploi Les dispositifs d‘appui aux mutations économiques inscrits dans le programme 103 permettent d’accompagner les démarches des branches professionnelles et des entreprises pour répondre à leurs besoins en matière d’emplois/compétences, à court et à moyen termes, compte tenu notamment des enjeux liés à la transition numérique et écologique. Dans le cadre du Plan d’investissement dans les compétences (PIC), les engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux ont ainsi été renforcés depuis 2018.
 
@@ -3307,7 +3212,6 @@ Les objectifs pour 2022 sont en cours de finalisation avec l’ensemble des Rég
 - renforcer l’effort à destination des demandeurs d’emploi de longue durée, plus éloignés du marché du travail.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire 103 DPT -->
 
 ### Stimuler l’emploi et la productivité
 
@@ -3334,7 +3238,6 @@ Les années 2019 et 2020 ont vu le nombre de contrats d’apprentissage conclus 
 La stratégie de développement de l’apprentissage s’est également appuyée sur la création d’une aide unique aux employeurs d’apprentis de moins de 250 salariés, pour des formations allant jusqu’au niveau baccalauréat, ainsi que sur la mise en œuvre, sur l’ensemble du territoire, des Prépa-apprentissage, véritables sas d’accompagnement individualisés vers l’alternance.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Afin de ne pas grever les résultats obtenus en matière d’alternance, et de maintenir la forte dynamique constatée depuis 2018, le Gouvernement a rapidement réagi face à la crise sanitaire et économique qu’a traversé la France. C’est ainsi que plusieurs dispositifs ont été créés dans le cadre du Plan de relance permettant de maintenir l’attractivité de l’alternance :
 
@@ -3369,7 +3272,6 @@ Dans le cadre de la sortie de crise progressive anticipée en 2022, la priorité
 - Accompagner les territoires impactés par des mutations économiques En articulation avec les instruments de maintien en emploi, l’obligation de revitalisation des territoires permet, le cas échéant, d’accompagner les restructurations d’entreprises, de renforcer le reclassement les salariés et de recréer de l’emploi localement. Le ministère du Travail, de l’Emploi et de l’Insertion a rappelé que l’obligation législative de revitalisation des territoires restait applicable y compris dans le contexte de sortie de crise sanitaire, hors situations exceptionnelles appréciées au cas par cas. Le cadre juridique de la revitalisation est en effet suffisamment souple pour pouvoir s’adapter à la situation des entreprises les plus touchées par l’évolution de l’activité. Il permet en outre de financer un large éventail d’actions, notamment par anticipation, dans un objectif non seulement de recréation mais aussi de maintien des emplois. Les fortes attentes sur ce dispositif justifient un pilotage renforcé aux niveaux local et national, permettant un meilleur suivi à la fois quantitatif (nombre de conventions en cours, montants engagés, nombre d’emplois recréés, …) et qualitatif (typologie des actions financées).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire 105 DPT -->
 
 - Anticiper et accompagner les conséquences des mutations économiques sur l’emploi Les dispositifs d‘appui aux mutations économiques inscrits dans le programme 103 permettent d’accompagner les démarches des branches professionnelles et des entreprises pour répondre à leurs besoins en matière d’emplois/compétences, à court et à moyen termes, compte tenu notamment des enjeux liés à la transition numérique et écologique. Dans le cadre du Plan d’investissement dans les compétences (PIC), les engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux ont ainsi été renforcés depuis 2018.
 
@@ -3386,7 +3288,6 @@ Annoncé en 2017 et lancé au cours de l’année 2018, le plan d’investisseme
 Après une année 2020 marquée par les conséquences de la crise sanitaire, générant des entrées moindres en formation des demandeurs d’emploi sur le 1er semestre, partiellement rattrapé au second semestre, le PIC a maintenu un objectif ambitieux d’entrées en formation en 2021 pour entretenir l’employabilité des chômeurs au moment du retour de la croissance. Il a été renforcé sur son volet jeune, dans le cadre du Plan #1jeune1solution, avec notamment le financement de 100 000 formations qualifiantes ou pré-qualifiantes supplémentaires sur des métiers stratégiques et d’avenir à destination de jeunes pas ou peu qualifiés ou disposant déjà d’un bac mais en situation d’échec dans l’enseignement supérieur. A fin août 2021, les entrées en formation des demandeurs d’emploi sont en hausse de plus de 80% en comparaison des résultats observés à la même époque en 2020.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les objectifs pour 2022 sont en cours de finalisation avec l’ensemble des Régions. Les priorités suivantes devraient être maintenues :
 
@@ -3409,7 +3310,6 @@ La formation professionnelle par la voie de l’alternance est un outil reconnu 
 Les années 2019 et 2020 ont vu le nombre de contrats d’apprentissage conclus dans notre pays augmenter, atteignant en 2020 des niveaux record malgré les conditions économiques dégradées par la crise sanitaire. Cette performance, que l’année 2021 devrait réitérer, est le signe de l’efficacité de la réforme opérée par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, qui a renforcé l’attractivité de l’alternance en simplifiant les démarches administratives associées, tant pour l’ouverture d’un centre de formation, la création d’une nouvelle certification, que pour la conclusion d’un contrat. La loi a également permis de sécuriser le financement de la formation, par un système novateur de prise en charge de la formation par les opérateurs de compétences, selon les coûts fixés par les branches professionnelles pour chaque certification, permettant ainsi de faire de l’alternance, et en particulier de l’apprentissage, un véritable outil stratégique de formation pour leurs besoins.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire 107 DPT -->
 
 La stratégie de développement de l’apprentissage s’est également appuyée sur la création d’une aide unique aux employeurs d’apprentis de moins de 250 salariés, pour des formations allant jusqu’au niveau baccalauréat, ainsi que sur la mise en œuvre, sur l’ensemble du territoire, des Prépa-apprentissage, véritables sas d’accompagnement individualisés vers l’alternance.
 
@@ -3440,7 +3340,6 @@ aussi, des travaux ont été lancés par le gouvernement et France compétences,
 Le Plan France Très Haut Débit (PFTHD) vise à couvrir l’intégralité du territoire en très haut débit d’ici 2022 et à généraliser les déploiements des réseaux de fibre optique jusqu’à l’abonné (FttH) d’ici fin 2025 sur l’ensemble du territoire national. Pour atteindre ces objectifs, le PFTHD s’appuie prioritairement sur le déploiement de réseaux mutualisés de fibres optiques et mobilise un investissement partagé entre l’État (3,3 Md€), les collectivités territoriales et les opérateurs privés. Le guichet « réseaux d’initiative publique » (RIP) a ainsi pour objet de cofinancer les projets de déploiement d’infrastructures de réseaux à très haut débit des collectivités territoriales afin de favoriser le développement des nouvelles technologies et de l’économie numérique sur l’ensemble du territoire national.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Il s’appuie sur le Fonds national pour la société numérique (FSN), géré par la Caisse des dépôts et consignations (CDC) pour le compte de l’État. Ce dernier est d’une part, doté de 900 M€ du programme des investissements d’avenir, et d’autre part, des crédits ouverts sur le programme 343, qui apporte les ressources complémentaires nécessaires pour soutenir principalement les réseaux d’initiative publique des collectivités territoriales. Le PLF 2022 prévoit une ouverture de 600 M€ de CP auxquels s’ajoutent 22 M€ en AE et en CP issus d’une mesure de périmètre visant à la rebudgétisation d’une partie de la trésorerie résiduelle du FSN au 31 décembre 2021.
 
@@ -3463,7 +3362,6 @@ La politique d’aménagement numérique du territoire est mise en œuvre par pl
 - la Caisse des dépôts et consignation en tant que gestionnaire des crédits du FSN.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire 109 DPT -->
 
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
@@ -3503,10 +3401,8 @@ La politique d’aménagement numérique du territoire est mise en œuvre par pl
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire 111 DPT -->
 
 <!-- p. 113 -->
-<!-- entete-page: ANNEXES -->
 
 # Aménagement du territoire
 
@@ -3515,7 +3411,6 @@ La politique d’aménagement numérique du territoire est mise en œuvre par pl
 ### AMÉNAGEMENT DU TERRITOIRE
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Aménagement du territoire DPT ANNEXES PLF 2022 -->
 
 ### CONTRATS DE PLAN ÉTAT-RÉGION (2015-2020)
 
@@ -3566,7 +3461,6 @@ La présentation de l’exécution des CPER et CPIER 2015-2020 à fin 2020 doit 
 L’État a contractualisé (hors ANRU) 12,6 milliards d’euros dans les CPER et CPIER métropolitains 2015-2020. Le taux d’engagement des autorisations d’engagement (AE) à fin 2020 est de 77%, soit 9,8 milliards d’euros d’AE. Le taux de paiement des crédits de paiement (CP) est de 45%, soit 5,7 milliards d’euros de CP versés. Le taux de couverture des AE par des CP est de 58% à fin 2020.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 Aménagement du territoire ANNEXES 115 DPT -->
 
 CPER métropolitains et CPIER de fleuve et de massif 2015-2020, données d'exécution au 31 décembre 2020 et prévisonnelles pour 2021
 
@@ -3605,7 +3499,6 @@ CPER métropolitains et CPIER de fleuve et de massif 2015-2020, données d'exéc
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Aménagement du territoire DPT ANNEXES PLF 2022 -->
 
 CPER métropolitains et CPIER de fleuve et de massif 2015-2020, données d'exécution au 31 décembre 2020 et prévisonnelles pour 2021
 
@@ -3629,7 +3522,6 @@ CPER métropolitains et CPIER de fleuve et de massif 2015-2020, données d'exéc
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 Aménagement du territoire ANNEXES 117 DPT -->
 
 ### CONTRATS DE PLAN ÉTAT-RÉGION (2021-2027)
 
@@ -3652,7 +3544,6 @@ Le 23 octobre 2020, le Premier ministre a adressé les mandats de négociation a
 S’agissant du calendrier, excepté la Corse et la Normandie, l’ensemble des régions métropolitaines ont signé un accord de relance et un protocole d’accord CPER 2021-2027 avec l’État. La signature définitive des CPER et CPIER 2021-2027 interviendra d’ici la fin de l’année 2021 au plus tard, après la réalisation des différentes procédures consultatives qui incombent au contrat de plan : saisine de l’Autorité environnementale, consultation du public et du conseil économique, social et environnemental régional (CESER).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Aménagement du territoire DPT ANNEXES PLF 2022 -->
 
 ### CONTRATS DE RURALITÉ
 
@@ -3677,14 +3568,12 @@ Ces concours sont regroupés au sein du programme 119. En 2019, les contrats de 
 La 2e génération de contrats territoriaux infrarégionaux est en cours d'élaboration, en co-construction avec les associations d'élus.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 Aménagement du territoire ANNEXES 119 DPT -->
 
 ### CONTRATS DE RELANCE ET DE TRANSITION ÉCOLOGIQUE
 
 Pour accélérer la relance et accompagner les transitions écologique, démographique, numérique, économique dans les territoires, le Gouvernement a proposé aux collectivités territoriales un nouveau type de contrat : le contrat de relance et de transition écologique. Le CRTE, signé pour six ans, illustre la généralisation d’un nouveau mode de collaboration entre l’État et les collectivités territoriales. Il intègre les dispositifs d’accompagnement de l’État à destination des collectivités territoriales, considérablement renforcés par les crédits du plan de relance lors des deux premières années.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Aménagement du territoire DPT ANNEXES PLF 2022 -->
 
 ### VENTILATION DES FONDS EUROPÉENS
 
@@ -3804,7 +3693,6 @@ En France, environ 27 milliards d’euros sont alloués pour la période 2014-20
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Aménagement du territoire DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p122-t514 pages=122-123 -->
 - **Titre** : Engagement et paiement par région FEADER au 31 mars 2021
@@ -3849,7 +3737,6 @@ En France, environ 27 milliards d’euros sont alloués pour la période 2014-20
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 Aménagement du territoire ANNEXES 123 DPT -->
 
 [^1]: [1] Fonds européens de développement régional.
 
@@ -3864,7 +3751,6 @@ En France, environ 27 milliards d’euros sont alloués pour la période 2014-20
 [^6]: [6] Coopération territoriale européenne.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Aménagement du territoire DPT ANNEXES PLF 2022 -->
 
 ### PROGRAMMATION EUROPÉENNE 2021-2027
 
@@ -3881,6 +3767,5 @@ La dotation française pour le fonds de transition juste (FTJ) s’élève à 1,
 [^1]: [1] Coopération territoriale européenne.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 Aménagement du territoire ANNEXES 125 DPT -->
 
 Sources : Accord de partenariat du 8 août 2014

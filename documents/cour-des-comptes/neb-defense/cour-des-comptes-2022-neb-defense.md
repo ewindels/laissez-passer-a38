@@ -89,7 +89,6 @@ La dynamique de progression des autorisations d’engagement (AE) observée depu
 [^1]: 1 Loi n° 2018-607 du 13 juillet 2018 relative à la programmation militaire pour les années 2019 à 2025 et portant diverses dispositions intéressant la défense. 2 Écart de 0,1 Md€ avec la LPM s’expliquant par une mesure pérenne de périmètre liée aux loyers budgétaires depuis 2020, sans conséquence sur le niveau des ressources de la mission. 3 AE disponibles : soit les AE ouvertes en LFI, les reports, les virements et transferts et les AE issues des attributions de produits et des fonds de concours. 4 La majeure partie de l’écart s’explique par l’existence des AEANE. Le taux de consommation de la ressource ouverte en AE hors AEANE s’établit à 91 % (hors CAS Pensions).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’écart entre AE et CP observé au cours des dernières années se réduit mais persiste, si bien que l’on constate une nouvelle augmentation des restes à payer, qui atteignent au total 91 Md€ (contre 52 Md€ fin 2017). Ces engagements devront être financés dans la loi de programmation militaire 2024-2030. À fin 2022, ils représentent au total plus de 20 % de l’effort budgétaire annoncé par le président de la République (400 Md€). Si l’on prend en compte les autorisations d’engagement affectées non engagées (AEANE), qui progressent de nouveau pour atteindre 25,9 Md€, ce seraient même près de 30 % de ces ressources nouvelles qui pourraient être préemptées. Afin de maîtriser l’évolution de ces restes à payer à l’avenir, la Cour recommande que le rapport annexé à la LPM 2024-2030 prévoie une trajectoire d’autorisations d’engagement et de restes à payer, notamment pour le programme 146.
 
@@ -168,7 +167,6 @@ Les crédits de titre 2 prédominent et représentent 42 % des crédits de la mi
 [^6]: 6 Ces crédits relèvent toutefois en 2021 comme en 2022 d’un budget opérationnel de programme dont la direction générale de l’armement (DGA) est responsable. 7 Loi n° 2018-607 du 13 juillet 2018 relative à la programmation militaire pour les années 2019 à 2025 et portant diverses dispositions intéressant la défense. 8 La présente note d’analyse de l’exécution budgétaire a été délibérée avant la présentation de ce projet de loi.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’exécution des crédits de la mission Défense a été, en 2022, fortement affectée par les conséquences du conflit engagé en Ukraine le 24 février, à la fois directement (livraisons d’équipements à l’Ukraine, renforcement de la présence sur le flanc Est de l’OTAN, etc.) et indirectement, via la pression sur les prix qui en a résulté.
 
@@ -233,7 +231,6 @@ La hausse de la dotation de crédits de paiement entre la LFI 2021 et la LFI 202
 [^10]: 10 Cette année cependant, la mission Défense n’a pas respecté la limitation du report de charges inscrite au paragraphe 4.3 de l’annexe de la LPM - voir partie 1.4.2. 11 CAS Pensions inclus les crédits 2022 s’élèvent à 49,56 Md€. 12 44 Md€ prévus en 2023. 13 850 M€ hors titre 2 (HT2) et 250 M€ en T2. 14 Hors fonds de concours et attributions de produits.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 (5 % hors titre 2). La programmation de l’agrégat équipement15 est conforme à l’annexe de la LPM et s’élève à 23,7 Md€.
 
@@ -270,7 +267,6 @@ Les principaux objets financés dans le cadre de la LFI 2022 sont les suivants :
 [^15]: 15 Cet agrégat regroupe les opérations stratégiques suivies d’un astérisque, mentionnées dans le tableau n° 1.
 
 <!-- p. 15 -->
-<!-- entete-page: 15 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -291,7 +287,6 @@ Les programmes bénéficiaires de la hausse sont :
 [^16]: 16 Conformément aux priorités de la Revue stratégique de défense et de sécurité nationale (2017) actualisée en 2021. 17 Risques nucléaires, radiologiques, biologiques, chimiques. 18 Ce programme porte sur la fourniture à l’armée de terre de trois nouveaux types de véhicules blindés (Griffon, Jaguar et Serval), de chars Leclerc rénovés, du nouveau système d’information du combat scorpion (SICS) et d’un système de préparation opérationnelle.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### B - L’impact du contexte géopolitique et économique sur la programmation initiale
 
@@ -304,7 +299,6 @@ Conséquence de cette dotation exceptionnelle en AE du P 212, un premier dégel 
 [^19]: 19 La verticalisation des contrats de maintien en condition opérationnelle (MCO) consiste à confier la maîtrise d’œuvre d’ensemble du MCO d’équipements à un seul opérateur industriel, davantage responsabilisé ; à regrouper des contrats portant sur un même ensemble d’équipements, en y incluant les équipements améliorant leur disponibilité ; à allonger la durée des contrats, tout en définissant un engagement de disponibilité de la part de l’opérateur industriel. 20 Surcoût de TVA lié à l’externalisation de certains sites de restauration. 21 In Rapport annexé à la LPM, ministère des armées, p. 32. 22 Communiqué du conseil des ministres du 22 septembre 2021 : « Le budget du ministère des armées est conforme à la loi de programmation militaire, avec une augmentation de 1,7 Md€ permettant de poursuivre la modernisation de nos armées dans un contexte international incertain ». 23 Cf. partie 2.4.
 
 <!-- p. 17 -->
-<!-- entete-page: 17 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -336,7 +330,6 @@ Au global, les dépenses supplémentaires conséquences directes de la guerre en
 [^24]: 24 Cf. 2.3 pour le détail des financements. 25 Sur le programme 178, 30 M€ en AE et CP initialement destinés à financer les dépenses supplémentaires directes de la guerre en Ukraine ont été affectés à la couverture d’une part des surcoûts énergie du programme.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - programme 146 : 182,2 M€ d’AE et 57,5 M€ de CP, dont 110,5 M€ d’AE et 21,5 M€ de
 
@@ -359,7 +352,6 @@ Le besoin de financement complémentaire, après prise en compte des contributio
 [^26]: 26 Les opérations sur le flanc Est de l’OTAN à la suite de la guerre en Ukraine n’ont pas été considérées comme des OPEX. 27 Hors crédits de masse salariale inscrits en LFI au titre des MISSINT et nets des remboursements des organisations internationales.
 
 <!-- p. 19 -->
-<!-- entete-page: 19 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -378,7 +370,6 @@ Dans la NEB 2021, la Cour avait reconduit sa recommandation visant à inclure le
 En début d’année 2022, le ministère des armées a bénéficié d’importants reports d’AE (28,2 Md€). Les principaux programmes bénéficiaires ont été le programme 146 pour 23,6 Md€ correspondant à des programmes d’armement et le programme 178 pour 3,7 Md€ au titre des contrats de maintenance dits « verticalisés ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Expérimentation relative au renforcement de la fonction financière
 
@@ -399,7 +390,6 @@ Au cours de l’année 2022, les principaux décrets de virement et de transfert
 [^28]: 28 Protocole du 9 décembre 2021 relatif à la mise en œuvre, par le ministère des armées, d’une expérimentation relative au renforcement de la fonction financière ministérielle et à l’évolution de l’exercice du contrôle budgétaire, conclu entre le ministre chargé du budget et la ministre des armées. Il porte sur l’ensemble du périmètre budgétaire du ministère des armées, à l’exception des opérateurs. 29 Décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. 30 Hormis pour les actes relatifs aux membres des cabinets ministériels qui relèvent du SGA.
 
 <!-- p. 21 -->
-<!-- entete-page: 21 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -418,7 +408,6 @@ Sur l’année 2022, la mission Défense a été bénéficiaire en crédits de p
 [^31]: 31 Décret n° 2022-936 du 27 juin 2022. Ce décret a été complété par un second transfert du SGDSN de 4,2 M€. 32 Décret n° 2022-1512 du 2 décembre 2022. 33 Décret n° 2022-935 du 27 juin 2022. 34 Décret n° 2022-1517 du 5 décembre 2022.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t124 pages=22 -->
 - **Titre** : Tableau n° 3 : recettes non fiscales (RNF) de la mission Défense au 31 décembre 2022 (en M€)
@@ -444,7 +433,6 @@ Source : Cour des comptes d’après données Chorus
 L’exécution de la mission Défense s’élève à 51,7 Md€ de crédits de paiement, CAS Pensions inclus, soit un niveau bien supérieur aux crédits ouverts en LFI (+ 2,2 Md€). Certaines opérations stratégiques restent toutefois en deçà de la consommation prévue en LFI. C’est le cas pour l’OS programmes à effets majeurs à hauteur de 505 M€ liés au report de certaines livraisons, partiellement compensé par une augmentation de l’OS autres opérations
 
 <!-- p. 23 -->
-<!-- entete-page: 23 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -485,7 +473,6 @@ Source : Cour des comptes d’après données du ministère des armées
 Interrogé sur l’important décalage de consommation des AE, le ministère des armées précise que la majeure partie sera reportée en 2023, et souligne que cette facilité prise en gestion permet une négociation plus sereine des contrats avec les industriels, la fin d’année n’étant plus une date d’échéance butoir susceptible d’influer sur le rapport de force. Ce mécanisme de report s’observe chaque année, mais il a pris une ampleur très importante lors de la crise sanitaire, avec des décalages de la gestion 2020 à la gestion 2021, sans avoir retrouvé son niveau antérieur depuis. En 2022, le ministère, sachant qu’il peut bénéficier du report des AEANE, a sursis à l’engagement de certaines dépenses dans l’attente des arbitrages de la loi de programmation militaire 2024-2030. De plus, certains crédits en AE comme en CP ont été ouverts en intégrant dès l’ouverture leur report sur l’année 2023 (« fonds Ukraine » sur le P 146). Cette facilité de gestion contrevient à l’annualité budgétaire et son usage doit rester contenu.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : de la LFI à l’exécution (CP, en Md€)
 
@@ -500,7 +487,6 @@ Hors CAS Pensions, la sous-exécution par rapport aux crédits ouverts se répar
 [^35]: 35 Cf. 2.2.
 
 <!-- p. 25 -->
-<!-- entete-page: 25 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -515,7 +501,6 @@ Par ailleurs, le taux de consommation des AE disponibles s’élève à 65,84 % 
 Source : Cour des comptes d’après données Chorus
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t110 pages=26 -->
 - **Titre** : Tableau n° 4 : consommation des AE rapportée aux AE disponibles (en M€)
@@ -540,7 +525,6 @@ Source : Cour des comptes d’après données Chorus
 [^36]: 36 Les dépenses de l’OS dissuasion sont à l’inverse en baisse de 6 %.
 
 <!-- p. 27 -->
-<!-- entete-page: 27 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -584,7 +568,6 @@ En 2022, les crédits issus du P 362 (62,6 M€ en CP) ont permis la poursuite d
 [^37]: 37 Notamment travaux de remplacement d’une chaufferie à Mourmelon (pour 8 M€ CP), de rénovation thermique à Bourges (2,8 M€), de réhabilitation lourde de l’École de santé des armées à Bron (2,6 M€) et de rénovation énergétique à Guer (1,5 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 (9 M€) et à l’innovation et à la transformation numérique (2 M€). Les versements au CNES et au CEA se sont substitués aux crédits du programme 191 – Recherche duale, et, de manière plus générale, le ministère indique que certaines opérations ont constitué une opportunité permettant indirectement de dégager des crédits sur la mission Défense, et que les crédits relance ont permis une importante accélération des projets ministériels en termes de performance énergétique.
 
@@ -613,7 +596,6 @@ Les restes à payer de la mission Défense, soit la somme des engagements souscr
 [^38]: 38 Décret n° 2022-512 du 7 avril 2022. 39 Cf. 2.2.
 
 <!-- p. 29 -->
-<!-- entete-page: 29 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -640,7 +622,6 @@ Il est à noter que les AEANE du P 178 diminuent de 74 M€ (soit une baisse de 
 [^40]: 40 Cet indicateur est exprimé sur une LPM en nombre d’années de ressources futures nécessaires pour couvrir les besoins de paiements, permettant d’apprécier la soutenabilité de l’évolution des restes à payer. Ici la référence est la LPM 2019-2025, la trajectoire fera l’objet d’une modification avec la LPM suivante.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t124 pages=30 -->
 - **Titre** : Tableau n° 7 : trajectoire des restes à payer au 31 décembre du P 178 (actualisée 2022)
@@ -671,7 +652,6 @@ Le programme 146 reste pour autant le principal contributeur, ses restes à paye
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: 31 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -720,7 +700,6 @@ La question de la maîtrise du report de charges et de son retour à des proport
 [^41]: 41 La trajectoire est fixée à l’article 4.3 du rapport annexé à la LPM 2019-2025. 42 Les données sont susceptibles d’évoluer à la marge jusqu’à la validation de l’Agence pour l’informatique financière de l’État (AIFE).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 L’annulation d’une partie des crédits mis en réserve n’explique en tout état de cause qu’une part marginale des reports puisqu’elle ne représente que 149,6 M€ soit environ 30 % du dépassement du report de charges. De plus, 249 M€ des crédits de la réserve de précaution ont été dégelés sur le P 146 et ont financé des objets dont la réalisation était soumise à ce dégel – le taux de reports aurait été ramené à 12,7 % si ces crédits avaient été consacrés à payer les engagements déjà pris.
 
@@ -735,7 +714,6 @@ En revanche, des dépenses relevant du ministère des armées ont été intégr�
 [^43]: 43 La LPM 2019-2025 prévoyait une trajectoire de diminution des reports de charge de 16 % en 2019 à 10 % en 2025. 44 Rapport sur l’impact environnemental du budget de l’État, annexe au projet de loi de finances pour 2022, p. 11. 45 Entendues comme les consommations de biens et de services réalisées par les services de l’État. Le périmètre exclut notamment les dépenses relatives à l’immobilier et aux systèmes d’information.
 
 <!-- p. 33 -->
-<!-- entete-page: 33 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -759,7 +737,6 @@ En 2021, la part des dépenses cotées comme « favorable » augmente pour passe
 Sur la durée de la LPM 2019-2025, le ministère des armées prévoyait d’affecter 1 Md€ à la réduction de son empreinte environnementale en matière de lutte contre le changement climatique et de protection de l’environnement. À fin 2022, le ministère estime les crédits engagés en faveur de la transition écologique à 322 M€, et prévoit une dépense de 155 M€ pour 2023. Les crédits engagés concernent pour les trois quarts des actions de performance énergétique, notamment au titre de contrats de performance énergétique, qui s’inscrivent dans une stratégie ministérielle pour 2020-2023.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -786,7 +763,6 @@ Ce programme aux multiples facettes et intervenants représente 3,8 % des AE et 
 [^46]: 46 Cf. projet annuel de performances (PAP) 2022 de la mission Défense, p. 20.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : exécution du P 144 par OS, en M€ de CP
 
@@ -815,7 +791,6 @@ Les autorisations de produit et fonds de concours, estimés en LFI à 1,4 M€, 
 Les crédits ainsi rendus disponibles étaient supérieurs de 46 % en AE et de 3 % en CP à ceux ouverts en LFI.
 
 <!-- p. 37 -->
-<!-- entete-page: 37 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -832,7 +807,6 @@ Le programme n’a été, à l’échelle de la mission, que peu affecté par le
 [^47]: 47 Le projet Main Ground Combat System (MGCS) vise à développer et produire un système de combat qui succèdera au char Leclerc à partir du milieu des années 2030. 48 Cf. 3.2. 49 La DGRIS explique la hausse de la contribution française au budget de fonctionnement de l’AED par le départ du Royaume-Uni de l’Union européenne, faisant de la France le deuxième contributeur après l’Allemagne, ainsi que par l’augmentation du plan de charge de l’agence et la hausse de ses frais fixes.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 DRSD mais aussi d’abonder l’OS PPA pour s’approcher de l’objectif de 1 Md€ de CP sur les études amont. L’annulation du solde des crédits mis en réserve de précaution (25,8 M€) a été supportée par cette même OS, entrainant le report de plusieurs études en 2023.
 
@@ -847,7 +821,6 @@ Ce programme demeure le plus gros consommateur d’AE (31,4 %) et de CP (33,8 %)
 [^50]: 50 Cf. PAP 2022 de la mission Défense, p. 288.
 
 <!-- p. 39 -->
-<!-- entete-page: 39 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -876,7 +849,6 @@ En 2022, les PEM ont conduit à consommer des AE notamment pour le programme SCA
 [^51]: 51 Les reports en CP se sont élevés à 24 M€. 52 Cf. 1.2.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les CP sur les PEM ont quant à eux notamment porté sur les programmes SCORPION (779 M€ contre 1 Md€ prévus), Barracuda (687 M€), Rafale (409 M€) et FREMM – FREDA (frégates multi-missions - frégates de défense aérienne - 401 M€). Les livraisons ont porté à titre principal sur plus de 200 véhicules du programme SCORPION (en deçà de ce qui était prévu initialement), un avion Rafale et la seconde FREMM. Le deuxième SNA Barracuda qui devait être livré en 2022 est, début 2023, en passe de l’être et à cette même date le premier Bâtiment Ravitailleur de Force qui devait également être réceptionné en 2022 ne l’a pas encore été. Des munitions (missiles et torpilles) ont également été livrées au ministère, dans une proportion un peu moindre que ce qui était prévu. Enfin, trois satellites des programmes MUSIS, Syracuse IV et CERES ont été mis en service. Les retards ainsi enregistrés sur certains programmes sont, d’après la DGA, conformes à ce qui est habituellement observé et ne sont pas source d’inquiétude.
 
@@ -887,7 +859,6 @@ Par ailleurs, le programme a poursuivi les paiements au titre du plan de soutien
 [^53]: 53 Y compris programme Rafale F4. 54 Le programme CONTACT vise à doter les forces d’un réseau de radiocommunications tactiques haut débit, sécurisé et interopérable avec l’OTAN et de postes associés.
 
 <!-- p. 41 -->
-<!-- entete-page: 41 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -915,7 +886,6 @@ Comme chaque année, les autorisations d’engagement affectées et non engagée
 [^55]: 55 La livraison des nouveaux CAESAR est prévue pour 2024.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t212 pages=42 -->
 - **Titre** : Tableau n° 11 : principales tranches fonctionnelles sur PEM porteuses d’autorisations d’engagement affectées et non engagées (AEANE) et programme d’armement associé du P 146 au 31 décembre 2022
@@ -953,7 +923,6 @@ Le programme 178 - Préparation et emploi des forces (P 178) assure, sous la res
 L’année 2022 a particulièrement été marquée en gestion par la crise ukrainienne et le contexte économique en résultant ; le P 178 a de ce fait bénéficié de différentes mesures d’aides.
 
 <!-- p. 43 -->
-<!-- entete-page: 43 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -982,7 +951,6 @@ Si la programmation des crédits du programme 178 augmente de 4,46 % en CP entre
 [^56]: 56 Hors CAS Pensions. 57 25,8 M€ au P 144, 92,4 M€ au P 146 et 31,4 M€ au P 212 hors titre 2.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : exécution du P 178 par OS, en M€ de CP
 
@@ -1009,7 +977,6 @@ La LFI 2022 marquait un effort particulier par rapport à la LFI 2021 sur les op
 Malgré les crédits affectés en fin de gestion, l’équilibre entre opérations stratégiques n’a pas été bouleversé entre 2021 et 2022. L’entretien programmé du matériel reste, en 2022, le principal poste de dépenses du programme (opération stratégique « Entretien programmé des matériels » – OS EPM) et représente près de la moitié de ses dépenses (46 %). Cette opération stratégique correspond aux dépenses supportant les opérations de MCO, réalisées par des industriels ou en régie (Service industriel de l’aéronautique - SIAé) et contractualisées par les trois services de soutien (Service de soutien de la flotte - SSF, Structure intégrée du maintien en condition opérationnelle des matériels terrestres - SIMMT et Direction de la maintenance aéronautique - DMAé) ou par le Service interarmées des munitions (SIMu). Cette OS bénéficie de la plus forte progression dans sa consommation des crédits de paiement (+ 17 % par rapport à l’exécution 2021) suivie de près par l’opération stratégique « Activité opérationnelle » (AOP) qui regroupe les dépenses directement liées aux activités opérationnelles et à l’entraînement des forces. En 2022, cette OS représente 14 % des dépenses du programme et sa consommation de CP est en hausse de 16 % par rapport à 2021, marquant une accélération des activités
 
 <!-- p. 45 -->
-<!-- entete-page: 45 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1046,7 +1013,6 @@ En 2022, le niveau de consommation des AE (15,8 Md€) suit la trajectoire à la
 [^58]: 58 Renforcement de la posture dissuasive et défensive de l’OTAN.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Dans le même temps, les AE affectées non engagées (AEANE) poursuivent leur décrue (elles représentaient 746 M€ en 2020, 439 M€ en 2021 et 365,3 M€ en 2022) et la trajectoire des restes à payer commence à décroître, après une augmentation entre 2021 et 2022 (+ 3,3 Md€).
 
@@ -1065,7 +1031,6 @@ En autorisations d’engagement, un amendement relatif au financement d’un con
 [^59]: 59 MCO de la flotte A330 AUG pour 280 M€ ; MCO de la flotte Falcon AUG pour 104,3 M€ ; MCO du moteur des flottes d’hélicoptères (Gazelle et Puma hors NH90) pour 665 M€ ; MCO du NH90 (cellule de l’hélicoptère) pour 876 M€ ; MCO des frégates multi-missions (FREMM) pour 633 M€ ; et MCO des frégates hors-FREMM pour 270 M€. 60 Airbus A330 Multi Role Tanker Transport (MRTT). 61 Les missions ont été reprises en majorité par des organismes relevant du P 178 (plate-forme du Commissariat des armées et groupement de soutien de la base de défense d’Île-de-France). 62 En 2021 : 1 278 M€ en CP et 1 345 M€ en AE 63 Cf. supra – partie 1.
 
 <!-- p. 47 -->
-<!-- entete-page: 47 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1080,7 +1045,6 @@ Déjà rigidifiés par la conclusion du contrat de concession Ambition logement,
 [^64]: 64 51,6 M€ en 2021. 65 Le plan hébergement, lancé en 2019, prévoit un investissement de 1,2 Md€ sur la période 2019-2025 et la livraison de 25 700 places d’hébergement se répartissant en 7 600 nouvelles places et 18 100 places réhabilitées.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : exécution du P 212 hors T2 par OS, en M€ de CP
 
@@ -1121,7 +1085,6 @@ Les recettes en 2022 ont été moindres que prévu (265 M€ pour 272,3 M€ pro
 [^66]: 66 Instauration de l’indemnité de sujétions d’absence opérationnelle (ISAO) soit + 43 M€ par rapport à la dizaine d’indemnités remplacées ; de la prime de commandement et de responsabilité militaire et de la prime de performance qui remplace sept dispositifs indemnitaires (+ 27 M€ pour les deux primes). 67 Financement des garanties santé des agents par le versement d’un forfait mensuel de 15 € en application de la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique. 68 Congés maladie et autres arrêts d’activité.
 
 <!-- p. 49 -->
-<!-- entete-page: 49 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1142,7 +1105,6 @@ S’il est trop tôt pour tirer un bilan de la NPRM, la troisième marche devant
 [^69]: 69 Pour mémoire en 2021 plusieurs mesures avaient été mises en œuvre pour limiter la masse salariale (des décalages de recrutements, la moindre réalisation d’exercices et entraînements opérationnels, la moindre sollicitation de la réserve opérationnelle ; les moindres réalisations d’aides au départ ; l’ajournement de l’entrée en vigueur d’une mesure catégorielle ; la substitution de catégories d’agents à d’autres). 70 Revalorisation du point d’indice de la fonction publique de + 3,5 % au 1er juillet 2022 (+ 146,8 M€) ; revalorisation connexe de certaines prestations sociales (+ 3 M€).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### C - Les effectifs
 
@@ -1155,7 +1117,6 @@ Des rééquilibrages de cibles entre catégories d’emplois et gestionnaires (R
 [^71]: 71 Prime qui a pour objet de mieux valoriser l’exercice des responsabilités opérationnelles, humaines et administratives attachées aux emplois spécifiquement militaires. 72 La prime de performance rémunère l’expertise et les compétences techniques détenues par les corps d’officiers exerçant statutairement des fonctions de conception, de direction, de contrôle et d’expertise techniques, nécessaires à l’accomplissement des missions opérationnelles des forces armées. 73 Compte-rendu du CODIR T2 du 11 avril 2022.
 
 <!-- p. 51 -->
-<!-- entete-page: 51 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1168,7 +1129,6 @@ Source : ministère des armées
 Malgré un volume important de recrutements de 27 707 effectifs en 2022 (+ 7 % par rapport à 2021), soit le plus haut niveau de recrutement de la période 2017-2022, mobilisant entièrement les capacités de recrutement du ministère des armées, le niveau des sorties définitives n’a pas permis la réalisation du schéma d’emplois. L’augmentation du nombre de départs déjà observée en 2021 s’est accélérée en 2022 (hausse de 5 %), touchant particulièrement les sous-officiers et les personnels civils titulaires ou contractuels de catégorie A et B dans un environnement de concurrence du marché du travail avec le secteur privé. Ces départs ont affecté particulièrement cette année les employeurs DRH centrale, Air, Marine, DGA, SSA (service de santé des armées) dont certains disposaient historiquement de capacités plus importantes à recruter (DGA, Marine par exemple). Selon les données établies à fin décembre 2022, le schéma d’emplois est de - 1 018 ETPE, soit un écart de 2 228 ETPE par rapport à la cible fixée à + 1 210 ETPE.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t110 pages=52 -->
 - **Titre** : Tableau n° 14 : répartition par catégorie du schéma d’emplois
@@ -1197,7 +1157,6 @@ Il est à noter que le périmètre du plafond d’emplois ministériel inclut le
 [^74]: 74 Il est rappelé que les effectifs supplémentaires du SIAé sont rémunérés par des crédits issus de la mission Défense via les contrats obtenus par le SIAé auprès de son client principal (à hauteur de 90 %) qu’est la DMAé (direction de la maintenance aéronautique).
 
 <!-- p. 53 -->
-<!-- entete-page: 53 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1252,7 +1211,6 @@ Le retard accumulé sur la LPM 2019-2025 ne semble donc pouvoir être reporté t
 [^75]: 75 Un transfert de 6,5 ETPT en cours de gestion ayant ramené le plafond d’emplois à 271 366 ETPT.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Enfin, les tendances observées dans l’exécution des emplois en 2022 illustrent les difficultés de recrutement et de fidélisation dont la LPM 2024-2030 devra tenir compte.
 
@@ -1283,7 +1241,6 @@ La dépense fiscale n° 120144 consiste en l’« exonération des indemnités v
 [^76]: 76 23° bis de l’article 81 du code général des impôts : « [Sont affranchies de l’impôt] les indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l’intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015. » 77 Indemnités pour service en campagne – ISC, indemnités pour sujétion d’alerte opérationnelle – AOPER – et indemnité de sujétion d’absence du port base – ISAPB.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 L’ISAO est perçue par tout militaire (à l’exception des militaires de la gendarmerie nationale en service au ministère de l’intérieur) subissant de façon ininterrompue entre 23 heures et 5 heures une sujétion d’absence opérationnelle imposée en raison de sa participation à des engagements opérationnels, liés à la préparation ou à l’emploi des forces ou à un service de garde ou de permanence individuelle. En conséquence, l’ISAO est exonérée d’impôt sur le revenu non pas en totalité mais pour sa seule partie versée au titre de la participation du bénéficiaire aux opérations de défense de la souveraineté de la France et de préservation de l’intégrité de son territoire.
 
@@ -1296,7 +1253,6 @@ Depuis 2014, la Cour demande à ce que soient évaluées les dépenses fiscales 
 [^78]: 78 Il s’agit du coût total de la dépense fiscale, et non uniquement de celui résultant des exonérations accordées aux personnels relevant de la mission Défense.
 
 <!-- p. 57 -->
-<!-- entete-page: 57 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA DÉFENSE
 
@@ -1313,7 +1269,6 @@ Le secrétariat général pour l’administration du ministère des armées pré
 [^79]: 79 La Cour recommandait déjà dans son rapport public annuel de 2011 que les ministres chargés de l’économie et du budget reviennent sur cette exonération non justifiée et réintègrent les rémunérations des réservistes dans le droit fiscal commun. 80 Article 300 du bulletin officiel des impôts, BOI-RSA-CHAMP-10-30-10, relatif aux traitements publics. 81 Notamment réponse ministérielle Fruteau n° 98830 du 10 mai 2011 qui étend l’exonération aux militaires du rang.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ### II - Les opérateurs
 
@@ -1322,7 +1277,6 @@ Le périmètre des opérateurs rattachés à la mission Défense n’a pas évol
 Les dépenses exécutées de ces opérateurs sont, comme en 2020 et 2021, sur exécutées au regard de la LFI. Elles représentent 467 M€ en 2022 pour 458,6 M€ budgétés en LFI, soit une progression de 1,83 % (contre + 7,49 % en exécution 2020 par rapport à la LFI 2020 et + 3,91 % en exécution 2021 par rapport à la LFI 2021). Ce niveau de dépenses est supérieur de 1,72 % à celui exécuté fin 2021. Les subventions pour charges de service public sont en progression de 0,85 %, à 435,02 M€, et en surexécution de 1,33 % par rapport à la LFI. Les dotations en fonds propres sont quant à elles en progression de 13,82 % et en surexécution de 8,36 % par rapport à la LFI. S’ajoutent à ces financements d’autres versements de subventions pour charges de service public à des opérateurs ne relevant pas de la tutelle du ministère des armées : 153,3 M€ au profit CNES depuis le P 146, 8,1 M€ au profit du CEA et 4,2 M€ à celui de l’Institut de radioprotection et de sûreté nucléaire (IRSN) depuis le programme 212.
 
 <!-- p. 59 -->
-<!-- entete-page: 59 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA DÉFENSE
 
@@ -1389,7 +1343,6 @@ En programmation, la progression de la SCSP résulte pour les deux tiers de cell
 Par ailleurs, la progression de la SCSP versée par rapport aux crédits ouverts en LFI s’explique aussi par des compléments attribués en fin de gestion pour couvrir une partie des surcoûts liés à l’augmentation du point d’indice : les 6 opérateurs rattachés au programme 144 en ont bénéficié82, pour un montant total de 3 M€. Les autres opérateurs ont financé en 2022 cette augmentation par redéploiement ou prélèvement sur la trésorerie. Enfin, l’ONERA, qui a été dispensé de l’application de la réserve de précaution, a bénéficié d’un complément de SCSP de 1,06 M€ lié au coût des facteurs. Les crédits mis en réserve ont été dégelés pour l’ensemble des opérateurs des programmes 212 et 144.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 La progression des dotations en fonds propres (+ 9,83 M€ en programmation, + 4,25 M€ en exécution) provient notamment par la programmation de dotations en hausse pour le musée de l’armée (poursuite du projet d’extension du musée) et le musée de l’air et de l’espace (poursuite du projet de réhabilitation dit « Astréos »), ainsi que pour l’École Polytechnique (poursuite du programme pluriannuel d’investissement immobilier)83.
 
@@ -1402,7 +1355,6 @@ Enfin, les effectifs sous plafond de ces opérateurs ont, comme au cours des deu
 [^82]: 82 École polytechnique, IP Paris, ENSTA Bretagne, ENSTA Paris, ISAE, ONERA. 83 À l’inverse, cette dotation est en baisse pour le musée de la marine (les travaux du palais de Chaillot débutés en 2016 devraient aboutir à une ouverture au public en 2023), de même que pour l’ISAE. 84 École polytechnique, IPP, ENSTA Paris, ENSTA Bretagne, ISAE, ONERA, École de l’air et de l’espace, École navale. Celui de l’École de la marine a également été élaboré en 2022 et doit être présenté au conseil d’administration au premier trimestre 2023. 85 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l'enseignement supérieur. 86 L’école navale a bénéficié d’un transfert de 2 ETPT depuis le plafond d’emplois ministériel.
 
 <!-- p. 61 -->
-<!-- entete-page: 61 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA DÉFENSE
 
@@ -1443,7 +1395,6 @@ Depuis 2022, le P 146 porte en outre une partie des emplois sous plafond du Comm
 Les fonds sans personnalité juridique (FSPJ) sont des véhicules financiers gérés par des tiers et contrôlés par l’État ou d’autres personnes publiques. La typologie établie pour classer ces fonds en détermine plusieurs sortes, dont les fonds d’investissement et les fonds de gestion des régimes de retraite et de prévoyance.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Les six FSPJ rattachés à la mission Défense en 2022 entrent dans ces deux catégories. Le fonds de prévoyance de l’aéronautique, le fonds de prévoyance militaire et les rentes d’accident du travail des ouvriers civils des établissements militaires (RATOCEM) sont des fonds d’assurance et de prévoyance alimentés, pour les deux premiers, par les cotisations des militaires et des personnels civils qui y sont affiliés et, pour le troisième, par des dotations. Def’Fi (ex-Société de financement et d’investissement pour la réforme et le développement - SOFIRED PME défense), Definvest et le Fonds innovation défense (FID, ex-Definnov), sont, quant à eux, des fonds de garantie ou d’investissement alimentés par des dotations.
 
@@ -1458,7 +1409,6 @@ En 2022, 52,2 M€ ont été versés aux 7 311 attributaires (7 533 bénéficiai
 [^87]: 87 Soit le montant des dotations versées à Definvest et au Fonds innovation défense, ainsi que les montants versés par les trois fonds de prévoyance (pas de dotation au fond Def’fi en 2022). 88 Ces pourcentages de frais de gestion ont été calculés en rapportant les montants des frais de gestion aux montants versés par les fonds considérés.
 
 <!-- p. 63 -->
-<!-- entete-page: 63 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA DÉFENSE
 
@@ -1471,7 +1421,6 @@ Le Fonds innovation défense, créé en septembre 2020 et dont la gestion est é
 Enfin, la dotation de Def’Fi (ex-SOFIRED PME Défense) est destinée à financer le développement et la transmission de PME en phase de croissance pour soutenir l’emploi durable. Ce fonds géré par Bpifrance depuis 2014 propose des prêts participatifs de 0,03 M€ (et non plus de 0,1 M€, comme dans le cadre initial de la SOFIRED) à 1 M€ aux PME stratégiques, fournisseurs du ministère des armées ou situées dans les zones d’emploi éligibles à ce dispositif et affectées par les restructurations du secteur de la défense. Ces prêts sont conditionnés à l’existence d’un cofinancement équivalent de partenaires industriels, financiers ou bancaires. La dotation à ce fonds a été nulle en 2022, comme elle l’avait été en 2020 et 2021, après avoir atteint 1,5 M€ de crédits exécutés en 2019 et 3 M€ de crédits exécutés en 2018. Dans sa note relative à l’exécution budgétaire de la mission Défense pour 2021, la Cour avait posé la question du maintien de ce FSPJ alors inutilisé depuis deux ans, d’une information sur l’utilisation actuelle de la dotation initiale en capital (soit 45 M€, abondés ensuite par 13 M€ de crédits issus du programme 212) et en conséquence de sa réaffectation ou de sa disparition éventuelle. Le ministère des armées indique aujourd’hui que ce dispositif redevient attractif dans le contexte actuel caractérisé par une remontée du coût du crédit et de disparition des facilités mises à disposition des entreprises par les pouvoirs publics pour limiter les effets de la crise sanitaire. Il souligne également sa complémentarité avec le fonds Definvest qui permet un financement en capital. Au dernier trimestre 2022, contrairement aux années précédentes, des prêts ont été octroyés au profit de deux entreprises pour un montant total mobilisé de 0,75 M€, soit une utilisation demeurant à ce stade limitée au regard de la dotation totale du fonds. La question de son maintien ou de son redimensionnement pourra le cas échéant être reposée en fonction de l’activité qui sera observée au cours de l’année 2023, dans un contexte qui devrait rester inchangé.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Il serait nécessaire en outre que le ministère des armées précise dans le projet annuel de performances du programme 144 ces différents points, et qu’il présente sa stratégie de préservation des entreprises et technologies stratégiques de la BITD ainsi que les mécanismes d’articulation des fonds Def’Fi, Definvest et du FID permettant de la mettre en œuvre.
 
@@ -1484,7 +1433,6 @@ La LPM a fixé l’objectif de porter l’effort national de défense à 2 % à 
 [^89]: 89 Loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques
 
 <!-- p. 65 -->
-<!-- entete-page: 65 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA DÉFENSE
 
@@ -1540,7 +1488,6 @@ Source : Cour des comptes d’après rapports annuels de performance de la missi
 [^90]: 90 L’effort de défense est calculé par le ministère en rapportant la somme des crédits exécutés sur le périmètre LPM (mission Défense hors CAS Pensions), du montant du CAS Pensions, de la masse salariale des OPEX du programme 152 – Gendarmerie nationale et des recettes du CAS Immobilier au PIB.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -1553,7 +1500,6 @@ La Cour reformule la recommandation de 2021 comme suit :
 ## Annexes
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1584,7 +1530,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- p. 71 -->
 
@@ -1599,7 +1544,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 l’encadrement fixé par les lois de programmation des finances publiques, à partir des données transmises par le ministère de l’économie, et des finances et de la relance. Si la prorogation de la dépense fiscale n°120127 est justifiée, saisir le ministère de l’économie, des finances et de la relance pour procéder à la modification de l’article 81 du code général des impôts afin de lui assurer une base légale.
 

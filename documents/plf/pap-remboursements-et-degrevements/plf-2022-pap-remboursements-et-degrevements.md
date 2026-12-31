@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -118,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## REMBOURSEMENTS ET DÉGRÈVEMENTS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -147,7 +145,6 @@ La taxe d’habitation étant un impôt pour lequel le seul équivalent étrange
 En tout État de cause, ces indicateurs font souvent partie de batteries de critères visant à apprécier la performance des politiques publiques, un faisceau d’indicateurs quantitatifs et/ou qualitatifs permettant de mesurer l’atteinte des objectifs assignés en fonction des orientations stratégiques souhaitées.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Remboursements et dégrèvements Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -167,7 +164,6 @@ En tout État de cause, ces indicateurs font souvent partie de batteries de crit
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -187,7 +183,6 @@ En tout État de cause, ces indicateurs font souvent partie de batteries de crit
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Remboursements et dégrèvements Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -215,7 +210,6 @@ En tout État de cause, ces indicateurs font souvent partie de batteries de crit
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -254,7 +248,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 Au sein du programme, les dépenses sont distinguées selon qu’elles relèvent de la mécanique du recouvrement de l’impôt (action 11), de certaines politiques publiques (action 12) ou de la gestion de l’impôt (action 13).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION STRATÉGIQUE Programme n° 200 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -267,7 +260,6 @@ INDICATEUR 1.1 Part des demandes de remboursement de crédit de TVA et des resti
 INDICATEUR 1.3 Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -308,7 +300,6 @@ Globalement, le respect de cet indicateur de performance, dont la finalité est 
 Son niveau particulièrement élevé en 2020 témoigne des mesures d’accélération des remboursements mises en œuvre par la DGFiP dans le contexte de la crise sanitaire pour, notamment, garantir autant que possible la trésorerie des entreprises en difficulté durant cette période.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 17 -->
 
 À fin décembre 2020, le niveau national de l'indicateur relatif aux remboursements des seuls crédits de TVA s'élève à 92,7 % en situation cumulée, en progression par rapport à celui constaté à fin décembre 2019, soit 89,0  %. Le niveau atteint par cet indicateur témoigne de la maîtrise du processus de remboursements de crédits de TVA par les services de la DGFiP avec la préoccupation permanente de la maîtrise des risques (topage des demandes frauduleuses notamment).
 
@@ -345,7 +336,6 @@ En 2020, la priorité des services fiscaux s’est portée sur les remboursement
 En dépit de ce très léger accroissement du délai par rapport à 2019, l’ancienneté moyenne reste très proche de la cible. L’action concertée des services de contrôle et de gestion a donc permis le maintien à un niveau satisfaisant des délais de traitement des demandes déposées, permettant de concilier la sécurisation des demandes de remboursements de crédits de TVA et la restitution rapide aux entreprises de leurs créances.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Dans ce contexte, la cible de l’indicateur 1.2 des exercices 2021 à 2022 demeure raisonnablement fixée à 60 jours. Cette cible ambitieuse vise à inciter les services à revenir aux résultats antérieurs à 2017 sans dégrader les investigations nécessaires à la vérification des demandes de remboursement.
 
@@ -380,7 +370,6 @@ Avec un taux de 94,0 % à fin juin 2021, l’indicateur est en progression sur 
 Pour les années suivantes, il est proposé de stabiliser la cible à 94,6 %.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -422,7 +411,6 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 94,6 %.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p020-t136 pages=20 -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -460,7 +448,6 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 94,6 %.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 21 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -497,7 +484,6 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 94,6 %.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p022-t136 pages=22 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -532,7 +518,6 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 94,6 %.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 23 -->
 
 <!-- tableau id=p023-t226 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -549,7 +534,6 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 94,6 %.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -591,10 +575,8 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 94,6 %.
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -621,7 +603,6 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 94,6 %.
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -659,7 +640,6 @@ Une entreprise redevable de la TVA collecte la TVA qu'elle facture auprès de se
 Ce type d’opérations, bien que ne constituant pas un remboursement relatif à une dépense fiscale donnée, correspond à un mode de détermination de la contribution totale maximale pouvant être mise à la charge d’un contribuable. Les dépenses correspondantes sont désormais résiduelles.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Autres remboursements et dégrèvements liés à la mécanique de l’impôt
 
@@ -693,7 +673,6 @@ En 2021, la consommation de crédits de cette action atteindrait 14,8 Md€. Ce
 En 2022, le niveau des dépenses est attendu à hauteur de 12,5 Md€, en baisse sensible par rapport à 2021. Cette diminution résulte principalement d'une accélération du bénéfice fiscal en 2021, en rebond de la crise sanitaire (-14,0 % en 2020 contre 11,5 % en 2021) et du contre-coup de la moindre propension de cinquième acompte, entraînant de façon mécanique des remboursements moins importants en 2022. Dans une moindre mesure, les mesures nouvelles concernant les imputations de Crédits d’Impôts diminueraient encore le montant de cette sous-action.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 ### Sous-action
 
@@ -738,7 +717,6 @@ La sous-action est prévue à 0,2 Md€ pour 2021 et pour 2022.
 Depuis la création de la sous-action en 2013, la dépense qui y est comptabilisée évolue peu, autour de 0,2 Md€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Sous-action
 
@@ -778,7 +756,6 @@ La sous-action n°200-12-10 a été créée en 2020, de manière à comptabilise
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 ### Sous-action
 
@@ -819,7 +796,6 @@ Les dépenses de la sous-action s'établiraient à 13,0 Md€ en 2021, en lég�
 Le coût de la sous-action se stabiliserait en 2022 à 12,4 Md€, en l'absence de mesures nouvelles de portée significative sur les crédits d'impôt sur les sociétés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Sous-action
 
@@ -864,7 +840,6 @@ Le montant de cette subvention d’équilibre est prévu à 0,5 Md€ pour 2021 
 Cette sous action n’est pas active.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 33 -->
 
 ### Sous-action
 
@@ -899,7 +874,6 @@ L’article 20 de la loi de financement de la sécurité sociale pour 2020 a pr�
 L’expérimentation menée depuis fin 2020 et courant 2021 pour les particuliers employeurs du département du Nord et pour quelques particuliers à Paris permet de leur faire bénéficier immédiatement de l’avantage fiscal lorsque ces derniers déclarent leur salarié au CESU. L’expérimentation a ensuite été étendue à l’ensemble des particuliers utilisant le service CESU+ dans ces deux départements.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En janvier 2022, c’est l’ensemble des particuliers employeurs utilisant le service CESU+ qui pourra bénéficier de ce crédit d’impôt contemporain, puis en avril 2022 l’ensemble des clients de prestataires et mandataires de services à la personne.
 
@@ -937,7 +911,6 @@ Cette action retrace principalement les dégrèvements liés à la gestion des p
 - en sous-action 9, les dégrèvements contentieux occasionnés par la mise en œuvre du prélèvement à la source (sous-action créée en 2019).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 35 -->
 
 <!-- tableau id=p035-t150 pages=35 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -985,7 +958,6 @@ Elle concerne notamment les restitutions opérées en matière de retenues à la
 La sous-action est prévue à 2,7 Md€ pour 2021 et 3,9 Md€ pour 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La prévision 2021 tient notamment compte des dégrèvements relatifs aux contentieux de série, pour un montant total attendu d’environ 1,8 Md€. En 2022, le montant total des dégrèvements relatifs aux contentieux de série est anticipé à hauteur de 3,0 Md€. Ces montants concernent, pour une partie importante, les contentieux de séries OPCVM et précompte.
 
@@ -1036,7 +1008,6 @@ La mise en œuvre du prélèvement à la source y a ajouté :
 Le coût de cette sous-action est estimé à 0,8 Md€ pour 2021 et 2022.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 37 -->
 
 ### Sous-action
 
@@ -1091,7 +1062,6 @@ La dépense est prévue à 0,2 Md€ pour 2021 et 2022.
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1124,7 +1094,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 ### INDICATEUR 1.1 Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1163,7 +1132,6 @@ Le flux des réclamations TH est en légère hausse au premier semestre 2021 (+3
 Pour les années suivantes, il est proposé de stabiliser la cible à 95,5 %, dans le contexte susvisé de la diminution progressive du nombre de réclamations. Compte tenu de la suppression programmée de la TH sur les résidences principales en 2023, la cible proposée pour 2023 n’est pas modifiée à ce stade mais l’indicateur pourra s’avérer obsolète à l’avenir.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1202,7 +1170,6 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 95,5 %, d
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 43 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1239,7 +1206,6 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 95,5 %, d
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p044-t226 pages=44 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1253,7 +1219,6 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 95,5 %, d
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1276,7 +1241,6 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 95,5 %, d
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1307,7 +1271,6 @@ Pour les années suivantes, il est proposé de stabiliser la cible à 95,5 %, d
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1351,7 +1314,6 @@ La suppression à compter de 2021 de la part régionale de CVAE (50%) au titre d
 Figurent également dans cette action les dégrèvements en matière de taxe professionnelle ou de CET destinés à rectifier une erreur ou suite à une procédure contentieuse non directement liée à l’un des dispositifs énumérés ci-dessus.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les dégrèvements de CET et d’IFER (et plus accessoirement de l’ex-TP) correspondent à des transferts aux collectivités locales.
 
@@ -1390,7 +1352,6 @@ Le coût prévu pour 2021 de l’action 1, tenant compte de la mesure susmention
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 49 -->
 
 ### Sous-action
 
@@ -1427,7 +1388,6 @@ La dépense 2021 concerne le PVA (calculé au taux de 3 % puisque relatif aux i
 La dépense 2022 concerne quant à elle le PVA (calculé au taux de 2 % puisque relatif aux impositions dues au titre de 2021), le dégrèvement barémique, ainsi que les dégrèvements accordés à la suite de réclamations contentieuses ou de demandes gracieuses.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 27,0 %
 
@@ -1481,7 +1441,6 @@ Les crédits de cette action 02 sont estimés à 1,7 Md€ en 2020 et 2021 dans 
 En l’absence de nouvelles mesures législatives susceptibles d’avoir un impact significatif sur le niveau des dépenses de cette action, la prévision de la dépense 2020 est similaire à celle constatée en 2019 (1,7 Md€).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 51 -->
 
 L’essentiel des dégrèvements correspond aux rectifications d'impositions effectuées postérieurement aux émissions initiales.
 
@@ -1512,7 +1471,6 @@ Elle concerne pour l’essentiel des remboursements consécutifs à des réclama
 La dépense de l’action 02 s’est élevée à 1,9 Md€. Elle est prévue à 1,8 Md€, tant pour 2021 que pour 2022. Comme indiqué précédemment, les dégrèvements de TFPB des établissements industriels tiennent compte de la diminution des bases.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 11,2 %
 
@@ -1554,7 +1512,6 @@ La très nette augmentation de la dépense attendue en 2020 comparée à celle e
 Le plafonnement en fonction du revenu est quant à lui supprimé à compter de l’imposition 2020 et intégré au dégrèvement Macron au taux de 100% (exonération). A compter de 2021, le dégrèvement Macron devient une exonération et par voie de conséquence ne figure plus dans la sous action 3 relative aux dégrèvements accordés par disposition législative. Il a vocation à s‘étendre de manière progressive année après année aux 20% de la population qui n’en bénéficiaient pas jusqu’à maintenant. Cela se traduit par une baisse du coût du dégrèvement puisque la prévision pour 2021 s’établit à 0€ en raison du changement de nature du dispositif fiscal (exonération non recensée dans le P201). Le coût total de l’action 3 serait ainsi en 2021 de l’ordre de 0,8 Md€.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 53 -->
 
 <!-- tableau id=p053-t160 pages=53 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1594,7 +1551,6 @@ Elle est seulement prévue à 0,7 Md€ tant pour 2021 que pour 2022, concernant
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’action retrace les dépenses consécutives aux constats d’irrecouvrabilité des impôts locaux, liés à :
 
@@ -1633,7 +1589,6 @@ Le montant des ANV est prévu stable entre 2020 (0,5 Md €) et 2021 (0,5 Md €
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 55 -->
 
 ### Sous-action
 

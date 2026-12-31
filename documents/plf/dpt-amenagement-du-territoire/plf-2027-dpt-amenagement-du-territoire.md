@@ -119,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -146,7 +145,6 @@ L’État poursuit des ambitions d’aménagement, complémentaires de l’actio
 - assurer un développement harmonieux dans un souci de cohésion des territoires ;
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 9 -->
 
 - porter des projets que les collectivités locales ne sauraient développer seules ;
 
@@ -169,7 +167,6 @@ Qu’ils soient ruraux ou urbains, périurbains, de montagne ou sur le littoral,
 Dans ce contexte, la politique d’égalité et de cohésion des territoires, par son caractère transversal, revêt une importance stratégique, pour trois raisons principales. En premier lieu, l’État doit accompagner les acteurs les plus dynamiques pour développer leurs atouts et leurs complémentarités, pour améliorer leur organisation collective et pour renforcer leurs stratégies de développement économique et de recherche, afin d’ouvrir de nouvelles perspectives d’emploi et de bien-être au service des territoires et des populations. Il s’agit d’organiser le territoire de manière à capter, retenir et accumuler les facteurs de production, notamment les capacités d’innovation. Encourager les logiques de polarisation et les synergies aux différentes échelles territoriales est donc un premier point structurant. En deuxième lieu, dans la mesure où il ne peut y avoir d’attractivité et de dynamisme sans un équilibre et une solidarité des territoires, cette logique de valorisation des ressources et des initiatives locales des secteurs les plus dynamiques est aussi la première étape de l’action en faveur des territoires les plus fragiles. En effet, la croissance organisée de territoires plus attractifs a des effets d’entraînement sur les territoires périphériques – et souvent plus fragiles – grâce à la diffusion d’activités elles-mêmes porteuses d’opportunités de développement. Il est certain que le soutien à la compétitivité n’est pas exclusif, au nom de la solidarité nationale et de l’égalité des territoires, d’une politique active de cohésion économique et sociale au profit des territoires fragilisés. Celle-ci se traduit par la valorisation de leurs potentiels et le renforcement de leurs atouts. Elle s’attache aussi à soutenir, dans les quartiers urbains en difficulté, une stratégie de développement de l’activité économique et de l’emploi, portée par des acteurs locaux motivés et une vision d’ensemble des équilibres d’un bassin de vie. En dernier lieu, la transition écologique est une source d’innovation et de compétitivité économique. De ce fait la politique d’égalité des territoires joue un rôle de premier ordre en soutenant et en suscitant des projets répondant aux exigences du développement durable et de la planification écologique et énergétique, notamment en favorisant des modes de transport économes en énergie, en encourageant la conciliation des activités économiques et la préservation des milieux, et en promouvant des projets de développement local qui intègrent ces enjeux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### L’action du Gouvernement en faveur de la contractualisation territoriale : un outil rénové au service de la coordination de l’intervention publique
 
@@ -184,7 +181,6 @@ En complément, le Gouvernement a proposé en 2021 aux collectivités infrarégi
 Enfin, des pactes territoriaux conclus entre l’État et les collectivités locales ont pour objet de répondre aux difficultés socio-économiques structurelles (Engagement pour le renouveau du bassin minier, Pacte Ardennes, Plan particulier pour la Creuse…) ou aux défis conjoncturels (Contrat d’action publique pour la Bretagne…) de certains territoires. Ils visent à renforcer la mobilisation et la coordination des services de l’État, de ses opérateurs et des collectivités dans la mise en œuvre des politiques publiques au moyen d’actions transversales, innovantes ou expérimentales.
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 Parallèlement à ce cadre contractuel refondé, le Gouvernement s’est attaché à mettre en œuvre, en collaboration avec les acteurs dans les territoires, des programmes d’appui spécifiques autour de thématiques structurantes pour le développement local. Ces programmes constituent une véritable décentralisation de l’action publique s’appuyant sur les projets des collectivités et faisant confiance aux élus et acteurs locaux, avec un accompagnement déconcentré.
 
@@ -217,7 +213,6 @@ Grâce à cette réforme :
 - les territoires de montagne sont pris en compte dans leur spécificité. En outre, la loi de de finances pour 2025 permet de faire bénéficier aux communes « sortantes » du zonage ZRR, des effets des nouvelles zones FRR, et ce, afin d’assurer leur attractivité dans le temps.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Lors du comité interministériel aux ruralités (CIR) du 20 juin 2025 à Mirecourt, le Premier ministre a fait état du bilan positif du plan France ruralités et a réaffirmé l’engagement du Gouvernement en faveur des territoires ruraux à travers la poursuite de ce plan. Les mesures annoncées à cette occasion sont fondées autour de trois principes :
 
@@ -242,7 +237,6 @@ D’autres programmes conduits par l’ANCT concourent également au soutien de 
 - le programme « Territoires d’industrie » : initialement ciblé sur 149 territoires, ce programme répond à une double ambition : économique tout d’abord pour relancer l’industrie française, soutenir ses capacités d’innovation et de conquête de nouveaux marchés, mais également d’aménagement du territoire. Au total ce sont près de 950 M€ engagés afin de soutenir plus de 2 400 lauréats, représentant un investissement industriel de 8 Md€. Le Président de la République a annoncé en mai 2023 le renouvellement du programme jusqu’en 2027. Sur la phase 2023-2027, ce sont 183 Territoires d’industrie qui s’engagent en faveur de la réindustrialisation du pays.
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 - les mesures en faveur de l’inclusion numérique pilotées par l’ANCT : il s’agit des plans « France Très Haut Débit » (avec l’objectif de parvenir à une couverture nationale complète en fibre optique jusqu’à l’abonné d’ici à la fin de 2025) et « New deal mobile » (pour garantir une couverture mobile à 100 % des Français), ainsi que le programme « Nouveaux lieux, nouveaux liens » qui vise à proposer aux citoyens, partout sur le territoire, de nouvelles activités et de nouveaux services regroupés dans des tiers lieux, avec le lancement de la 10e vague du dispositif « Fabriques de Territoires », et l’ouverture d’une sélection de 16 projets de coopération territoriale portés par des Manufactures de proximité existantes.
 
@@ -267,7 +261,6 @@ OBJECTIF DPT-1077 : Accompagner les mutations économiques et renforcer la cohé
 OBJECTIF DPT-1083 : Promouvoir les projets de développement local
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 OBJECTIF DPT-1737 : Apporter une attention particulière à une répartition équilibrée des équipements sportifs sur
 
@@ -278,7 +271,6 @@ OBJECTIF DPT-2875 : Favoriser l'accès aux services publics OBJECTIF DPT-1079 : 
 OBJECTIF DPT-2748 : Promouvoir la planification , la connaissance et le développement des territoires
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -386,10 +378,8 @@ OBJECTIF DPT-2748 : Promouvoir la planification , la connaissance et le dévelop
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 19 -->
 
 #### PRESENTATION DES PRINCIPALES DEPENSES FISCALES PARTICIPANT A LA POLITIQUE TRANSVERSALE
 
@@ -426,14 +416,12 @@ OBJECTIF DPT-2748 : Promouvoir la planification , la connaissance et le dévelop
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 <!-- p. 23 -->
 
 # AXE 1 : Promouvoir un développement compétitif et durable des territoires
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -476,7 +464,6 @@ L’indicateur est ciblé exclusivement sur deux zonages permettant des exonéra
 L’élaboration de zonages spécifiques constitue un amortisseur économique pour les zones prioritaires puisqu’ils y favorisent la création d’entreprises là où le tissu économique et social est particulièrement dégradé. Le classement en zone France ruralités revitalisation rurale (FRR) permet aux entreprises de ces territoires de bénéficier d’avantages fiscaux conséquents, notamment lors de leur création. Les aides à finalité régionale (AFR), quant à elles, sont destinées aux grandes entreprises et PME et permettent de subventionner l’investissement productif ou la création d’emplois liés à l’investissement.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 ### OBJECTIF DPT-1071 Mobiliser les pouvoirs publics et la société civile en faveur du développement durable
 
@@ -515,7 +502,6 @@ Les prévisions pour 2023, 2024 et 2025 s’appuient sur une projection des tend
 Le site notre-environnement a été conçu à partir d’une analyse des attentes des utilisateurs. Son pilotage intègre un volet d’amélioration continu basé sur les conclusions d’enquêtes utilisateurs régulières. La première, menée en mars 2022 auprès de plus de 120 utilisateurs, a débouché sur une série d’évolutions à compter de septembre 2022.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### OBJECTIF DPT-1076 Développer et promouvoir la production agricole sous signes officiels de qualité
 
@@ -546,7 +532,6 @@ L’indicateur « part des superficies cultivées en agriculture biologique dans
 En 2022, la France connaît un ralentissement de la croissance des surfaces conduites selon le mode de production biologique. De manière structurelle, le secteur biologique français arrive dans une nouvelle étape de son développement après la croissance très soutenue des années 2015-2020. La production biologique a désormais dépassé le marché de niche et atteint un palier de croissance qui doit lui permettre de réaliser un changement d’échelle. En effet, les filières biologiques françaises ont accueilli ces dernières années de nombreux nouveaux agriculteurs, ce qui nécessite de consolider et pérenniser les partenariats amont-aval. En outre, 2021 et 2022 ont été des années de transition avant la nouvelle programmation PAC 2023-2027. Naturellement, ces années sont moins dynamiques en termes de transitions agricoles, les agriculteurs attendant de connaître les nouvelles modalités de soutien à l’agriculture biologique pour s’engager. L’année 2022 marque également l’entrée en vigueur du nouveau règlement européen en matière d’agriculture biologique. Le secteur biologique a ainsi dû se conformer aux nouvelles exigences nécessaires pour garantir la qualité des produits et la confiance des consommateurs. Ces évolutions ont entraîné des aménagements parfois conséquents pour les opérateurs, ce qui a pu temporairement infléchir la dynamique de conversion.
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 En 2023, la cible de l’indicateur reste ambitieuse à 13,1 % de la SAU totale, au regard de la dynamique observée en 2021 et 2022 en termes de croissance de la production et de la consommation biologiques en France et les interventions massives des pouvoirs publics pour relancer les filières BIO.
 
@@ -565,7 +550,6 @@ L’adoption du nouveau Programme Ambition Bio, élaboré en concertation avec l
 # AXE 2 : Favoriser un aménagement équilibré et solidaire du territoire
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -606,7 +590,6 @@ La définition des territoires prioritaires s’appuie sur :
 - L’administration s’attachera à vérifier la bonne mise en place et l’absence d’erreur manifeste de cette cartographie.
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 L’indicateur résulte donc :
 
@@ -652,7 +635,6 @@ Modalité de calcul :
 3.1.2 : Taux de réponse « Oui » à la question « la démarche a-t-elle été réalisée sans redirection vers un partenaire ? » renseignée par les conseillers France services dans le suivi d’activité France services (autres réponses : « Partiellement », « Non », vides)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -687,7 +669,6 @@ Source des données : Agence nationale du sport
 Mode de calcul : part de crédits de la part territoriale consacré aux publics, territoires et thématiques prioritaires, en %.
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -748,7 +729,6 @@ Dénominateur : population de la France.
 Les ordonnances du 17 juin 2020 visant à revoir la hiérarchie des normes et à moderniser le SCoT, sont entrées en vigueur en 2021. La modernisation des SCoT permise par la loi ELAN en 2018 a eu pour objectif d’adapter l’objet, le périmètre et le contenu du schéma de cohérence territoriale (SCoT) afin de tirer les conséquences de la création du SRADDET et du développement des plans locaux d’urbanisme à l’échelle intercommunale (PLUi). Est ainsi apparue la nécessité de réfléchir à des périmètres plus pertinents à l’échelle notamment du bassin d’emploi pour les SCoT et de faire évoluer le contenu et la structure du SCoT, afin d’accroître la cohérence entre les thématiques traitées et de rendre plus lisible le projet stratégique. Un renforcement du rôle du document dans la transition énergétique a également été proposé, par la possibilité donnée au SCoT de valoir plan climat-air-énergie territorial (PCAET). Enfin, l’ordonnance a ouvert la possibilité d’établir un programme d’actions, afin d’améliorer la mise en œuvre et le suivi du schéma, en lien avec les dispositifs contractuels existants sur leur territoire. Ce nouvel indicateur a été ajusté afin d’être le plus représentatif possible de la modernisation des SCoT en cours. Il tient ainsi compte non seulement des SCoT déjà approuvés selon le nouveau format, mais aussi des SCoT en cours de modernisation, intégrant également ceux pour lesquels un projet de périmètre a été publié. Le taux de révision des SCoT pour l’intégration des objectifs de la loi dite « climat et résilience » pourra ainsi également être mesurée, la prescription de la révision de ces SCoT entraînant en effet nécessairement leur modernisation. Cet indicateur a donc vocation à rapidement augmenter ces prochaines années, avec l’effet levier de cette loi.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ainsi, on constate qu’au 31 décembre 2022, seuls 3 Scot ont été approuvés selon la formule « modernisée », ce qui représente moins de 1 % des 381 Scot approuvés sur le territoire national. En revanche, 126 SCoT sont en cours de modernisation, dont 80, bien que prescrits avant le 1er avril 2021, ont opté pour la « formule du SCoT modernisé », ce qui représente un total de 27 % de Scot modernisés ou en cours de modernisation sur la totalité des SCoT en cours. A ce bilan s’ajoutent les 20 SCoT en projet dont un périmètre a été publié et qui seront donc élaborés sous le nouveau format de SCoT. Ce sont ainsi 149 SCoT qui sont modernisés ou en cours de modernisation, ce qui représente au total 31,6 % de SCoT modernisés ou en cours de modernisation, incluant les SCoT en projet avec un périmètre publié.
 
@@ -759,7 +739,6 @@ Après la prise de compétence par près de la moitié des EPCI en 2017, qui a p
 L’intégration des objectifs de réduction de la consommation d’espaces naturels, agricoles et forestiers et de lutte contre l’artificialisation des sols prévus par la loi « climat et résilience » entraînera une série d’élaboration et de révision de PLUI pour les prochaines années (après que les documents régionaux et les SCoT ont intégré eux-mêmes ces objectifs). A la suite de la réforme territoriale qui a favorisé les fusions d’EPCI, des méthodes particulières de comptabilisation des PLUi ont été mises en place, distinguant les PLUi sur tout le territoire de l’EPCI des PLUi dits « sectoriels » couvrant partiellement le territoire de l’EPCI, autorisés par dérogation au principe général selon lequel le périmètre d’un PLUi doit couvrir la totalité du territoire de l’EPCI, à la condition que ledit territoire soit par ailleurs couvert par un SCoT. Le développement des PLUi sectoriels a été favorisé depuis par l’abaissement à 50 communes, par la loi engagement et proximité du 27 décembre 2019, du seuil de dérogation introduit par la loi égalité et citoyenneté du 7 août 2017 pour les EPCI de plus de 100 communes. Fin 2022, la France comptait 387 PLUi opposables auxquels viennent s’ajouter 409 PLUi en cours d’élaboration, soit un total de 796 PLUi approuvés ou en cours, y compris les PLUi sectoriels, ce qui explique qu’il y a donc plus de procédures PLUi que d’EPCI compétents. Ces procédures concernaient, au 31 décembre 2022, 18 688 communes et près de 38 millions d’habitants, soit respectivement 53,4 % des communes et 55 % de la population.
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 ### OBJECTIF DPT-1079 Encourager la création et la sauvegarde d'emplois durables dans le secteur marchand
 
@@ -802,7 +781,6 @@ Si l’indicateur est < 0 : le taux de croissance de l’emploi salarié dans le
 L’écart entre le taux de croissance de l’emploi salarié des entreprises bénéficiant des exonérations de cotisations sociales et patronales spécifiques aux territoires d’outre-mer et celui des entreprises analogues en métropole reste positif en 2022, atteignant 1,9 %. La diminution de 0,6 % par rapport à 2021 se traduit principalement par une forte augmentation du taux de croissance de l’emploi salarié des entreprises analogues en métropole.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les nouvelles cibles tiennent compte des résultats de 2022 et l’objectif est rehaussé à 2,7 % de taux de croissance de 2024 à 2026.
 
@@ -836,7 +814,6 @@ En 2024, l’indicateur est étendu à la DSIL, la DPV et la DSID, avec une cibl
 # Présentation des crédits par programme
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P112 – Impulsion et coordination de la politique d'aménagement du territoire
 
@@ -866,7 +843,6 @@ Le partenariat contractuel stratégique avec les territoires se matérialise par
 Il existe également des contrats de plan interrégionaux État-Régions (CPIER) de fleuve et de massif. Signés à l’échelle du massif montagneux ou du bassin hydrographique, ils permettent d’assurer une cohérence de mise en œuvre des politiques publiques au-delà des frontières administratives régionales et de traiter des enjeux spécifiques à ces territoires.
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 Les contrats 2021-2027 ont été élaborés de manière ascendante conduisant à une différenciation territoriale en fonction des enjeux régionaux. Les projets se concentrent autour de six volets : mobilité multimodale ; enseignement supérieur, recherche ; transition écologique ; numérique ; innovation ; territoires.
 
@@ -885,7 +861,6 @@ De plus, l’aide « sur mesure » peut être complétée par des prestations na
 L’animation du réseau des 100 chefs de projet, placés sous l’autorité des préfets et dans le plafond des emplois du programme, est assurée par l’ANCT. Les chefs de projet ont pour rôle d’aider les élus locaux à transformer leurs idées et projets en réalité dans les communes de moins de 3 500 habitants. Le bilan à trois ans du plan interministériel France Ruralités a été présenté le 10 juin 2026 par le gouvernement, marquant une étape clé dans le suivi des mesures engagées depuis le Comité interministériel aux ruralités de juin 2025. Dix-huit mesures phares sont considérées comme achevées depuis le comité de 2025, et particulièrement l’accompagnement de plus de 3 000 communes rurales par Villages d’Avenir (5 600 projets au bénéfice de 2,7 millions d’habitants). La pertinence de ces postes conduit à prolonger au-delà du 31 décembre 2026. Par ailleurs, cette modalité d’action directe de l’État, plébiscitée, sera étendue à certaines actions relatives à l’ingénierie « Petites villes de demain » pour 50 chefs de projets en 2027.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Par ailleurs, l’ANCT anime des dispositifs nationaux d’intervention pris en charge sur la section générale du FNADT. Ils consistent à subventionner des actions d’ingénierie déployées au sein des collectivités. Ce vecteur concerne les dispositifs suivants :
 
@@ -914,7 +889,6 @@ France services est un label de l’État pouvant être octroyé aux structures 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 Le programme 147 « Politique de la ville » a pour but de réduire les écarts de développement au sein des villes. La politique de la ville est une politique interministérielle, contractuelle et territorialisée, qui vise à réduire les inégalités entre les 1 584 quartiers prioritaires (QPV) -1 362 en Hexagone et 222 en Outre-mer - et les autres territoires. Son objectif principal est d’améliorer les conditions de vie des près de 6 millions d’habitants résidant dans ces territoires. Les crédits dédiés à cette politique sont rassemblés dans le programme 147, qui cherche à agir comme un effet « levier » pour renforcer les politiques publiques et les financements de droit commun. Le programme 147 vise principalement, à travers le dispositif des contrats de ville :
 
@@ -937,7 +911,6 @@ L’action 02 « Revitalisation économique et emploi » par ses dépenses d’i
 L’accent est également mis sur l’insertion professionnelle des jeunes. Il est à noter également la participation du ministère chargé de la ville à travers l’établissement pour l’insertion dans l’emploi (EPIDE). Cet établissement contribue à l’insertion sociale et professionnelle de jeunes adultes volontaires, de moins de 25 ans, sans qualification ni emploi et en voie de marginalisation. Une deuxième chance est ainsi offerte à des jeunes désireux de consacrer les efforts nécessaires à leur inclusion dans la vie sociale et le marché du travail. En 2025, 4 190 jeunes ont été admis à l’EPIDE contre 4 193 en 2024. Ceci représente un taux d’occupation de 90 % avec une durée moyenne du parcours de 8,5 mois.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’action 04 « Rénovation urbaine et amélioration du cadre de vie » porte la contribution apportée par l’État au financement du nouveau programme national de renouvellement urbain (NPNRU), institué par la loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine, mis en œuvre par l’Agence nationale de rénovation urbaine (ANRU).
 
@@ -966,7 +939,6 @@ Le programme 162 – Interventions territoriales de l’État (PITE) est compos�
 En 2026, le PITE est un programme d’intervention dont quatre des actions contribuent à la politique transversale d’aménagement du territoire.
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 Cela concerne :
 
@@ -997,7 +969,6 @@ La maquette du second quinquennal vise à amplifier la participation de l’Éta
 L’ensemble des financements mis en œuvre par cette action concourent à la politique transversale par le développement des infrastructures de la région. En 2025, le financement de l’action était porté à la fois par des crédits budgétaires et par des crédits de l’Agence de financement des infrastructures de transport de France
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 (AFITF), de l’Organisme Français de la Biodiversité (OFB) et du Fonds européen de développement régional (FEDER), d’où des montants exécutés supérieurs à la LFI.
 
@@ -1020,7 +991,6 @@ Localement, le secrétariat général pour les affaires régionales (SGAR) est c
 A compter du PLF 2027, les actions ultramarines du programme 162 sont rattachées à la mission outre-mer, et les actions hexagonales sont rattachées au programme 112.
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 45 -->
 
 ### PROGRAMME P135 – Urbanisme, territoires et amélioration de l'habitat
 
@@ -1043,7 +1013,6 @@ A compter du PLF 2027, les actions ultramarines du programme 162 sont rattachée
 Le programme 135, à travers les actions 5 « Innovation, territorialisation et services numériques » et 7 « Urbanisme et aménagement », couvre plusieurs modalités de financement au profit de l’aménagement. L’action 5 contribue au déploiement par les collectivités et l’État de la dématérialisation des démarches relevant du domaine de l’urbanisme. Ainsi, la mise en œuvre de la plateforme PLAT’AU (plateforme des autorisations d’urbanisme), fondée sur un standard électronique de dossier de DAU (demande d’autorisation d’urbanisme), rend les échanges entre les logiciels des acteurs de l’instruction des DAU possibles et sécurisés. Elle est déjà utilisée pour plus de 90 % des DAU avec plus de 1.5M de dossiers en 2025.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La dématérialisation des autorisations préalables d’enseignes qui a été développé par analogie/optimisation des développement PLAT’AU pour les DAU entrera en vigueur.
 
@@ -1058,7 +1027,6 @@ Le support des DIA (déclarations d’intention d’aliéner) est en cours de d�
 L’action 7 porte notamment le financement d’interventions de l’État sur des territoires dont les enjeux le justifient. Il s’agit de soutenir l’intervention directe de l’État à travers les grandes opérations d’intérêt national (OIN) et par l’action d’établissements publics d’aménagement (EPA) ainsi que d’établissements publics fonciers et d’aménagement (EPFA) en Guyane et à Mayotte. Ces établissements agissent dans un cadre partenarial avec les collectivités locales permettant à l’État de conduire une stratégie partagée d’aménagement durable pour ces territoires.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 Dans ce cadre, l’État a prévu d’affecter en 2026 une enveloppe de 41,9 M€ AE et 40,6 M€ CP aux financements des opérations d’intérêt national. Ces crédits sont très majoritairement contractualisés dans le cadre des contrats de plan État-Région 2015-2020 et 2021-2027 (21,4 M€ AE et 19,2 M€ CP), ainsi que des conventions passées avec des collectivités territoriales pour la mise en œuvre des OIN (14,5 M€) ou pour un soutien ponctuel aux opérations, en particulier sur le plateau de Saclay ou aux OIN de Guyane et Mayotte en complément ponctuel de la Ligne budgétaire unique (à hauteur de 6 M€ en AE=CP, soit 3 M€ pour chacune des OIN).
 
@@ -1071,7 +1039,6 @@ L’action 7 participe à l’accompagnement de l’élaboration des schémas d�
 L’action 7 contribue enfin à l’ingénierie portée par les agences d’urbanisme et leur fédération nationale (FNAU). Partenaires privilégiés de l’État en tant qu’outils d’ingénierie partenariaux et pluridisciplinaires, elles contribuent à territorialiser les politiques publiques nationales relatives à l’urbanisme, le développement des territoires et l’aménagement durable. Outre un montant forfaitaire lié à leurs missions d’observation, les subventions accordées dans ce cadre sont calculées à partir du nombre d’habitants et du potentiel financier par habitant des communes adhérentes aux agences. Cette enveloppe s’élève 6,6 M€ en 2026 du fait de l’augmentation de la population couverte liée notamment à la création de nouvelles agences dont la 51e agence dans le Cotentin en 2025. L’action 7 contribue également à l’accompagnement des collectivités dans l’élaboration des documents de planification, qui à la suite de la publication de la loi Climat et Résilience, ont jusqu’à 7 ans pour s’adapter pour prendre en compte les enjeux de réduction de l’artificialisation des sols et l’atteinte des objectifs nationaux de sobriété foncière. Ils doivent parallèlement intégrer les enjeux liés au déploiement des énergies renouvelables, à la planification bas carbone, ainsi qu’à la stratégie nationale biodiversité. Afin d’accompagner les collectivités compétentes dans l’élaboration de PLU intercommunaux (PLUi) et de SCoT, l’État anime un réseau national dit « Planif Territoires », qui promeut une approche intégrée de la planification en vue d’élaborer des projets de territoire cohérents, en phase avec les ambitions portées au niveaux national et régionaux. L’État accompagne ainsi les communes ou les EPCI compétant et les informe du cadre législatif et réglementaire à respecter, ainsi que des règles et des enjeux particuliers du territoire concerné. Dans ce contexte, il peut être fait appel aux architectes-conseils de l’État et paysagistes-conseils de l’État, mandatés pour apporter un conseil extérieur et spécialisé sur des projets d’architecture, d’urbanisme, d’aménagement ou de construction importants ou complexes. Ces professionnels, exerçant par ailleurs à titre libéral, sont placés sous l’autorité des préfets (selon les cas, auprès des directeurs départementaux des territoires ou des directeurs régionaux de l’environnement, de l’aménagement et du logement) ou sous celle des directeurs d’administration centrale. Les avis qu’ils donnent sur les projets étudiés portent sur la prise en compte du paysage et le niveau de qualité architecturale de ces projets.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 SUIVI DES CRÉDITS DU PLAN DE RELANCE
 
@@ -1080,7 +1047,6 @@ Dans le cadre du plan de relance, une enveloppe de 750 M€, sur le P.362, a ét
 Cette enveloppe comprenait un premier volet favorisant la réalisation des opérations de recyclage foncier pour des projets d’aménagement urbain, de revitalisation des cœurs de villes ou de requalification de friches de toutes natures sous l’égide de la DGALN et des préfets de régions (681 M€) et un second volet sous la responsabilité de l’ADEME (69 M€) visant à soutenir la reconquête des friches industrielles ou minières polluées. Cette enveloppe a fait l’objet de trois appels à projets entre 2021 et 2022 qui ont conduit à l’accompagnement de plus de 1 300 projets lauréats pour près de 3 000 ha de friches à recycler. Ce dispositif s’adressait aux porteurs de projets publics ou privés développant des opérations d’aménagement (ou immobilières) portant sur le recyclage de friches dont les bilans économiques restent déficitaires après prise en compte de toutes les autres subventions publiques et mobilisation des autres leviers d’équilibre. Le fonds friches a été pérennisé dans le fonds d’accélération à la transition écologique des territoires, le « fonds vert » dès sa création en 2023 (programme 380). Le fonds friches est devenu la mesure « recyclage foncier » du fonds vert. Les principes de mobilisation du fonds sont toujours les mêmes, mais l’inscription a donné lieu à la possibilité de financer la renaturation partielle ou totale d’une friche. Sur 2023-2025, ce sont plus de 790 M€ engagés sur le fonds vert pour cette mesure, pour plus de 1 700 projets accompagnés.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 ### PROGRAMME P119 – Concours financiers aux collectivités territoriales et à leurs groupements
 
@@ -1110,7 +1076,6 @@ Les crédits de l’action 01 du programme 119 permettent de soutenir la réalis
 La dotation politique de la ville (DPV), anciennement nommée dotation de développement urbain (DDU), vise à répondre aux besoins spécifiques de villes dont la population est confrontée aux difficultés les plus importantes. Elle est dotée de 150 M€ depuis 2017. Elle a pour vocation de financer prioritairement des équipements et actions dans les domaines économique, social, éducatif ou culturel contribuant à réduire les inégalités dans l’accès aux services collectifs. L’enjeu est, en complémentarité des projets de rénovation urbaine et des actions partenariales initiés dans le cadre de la politique de la ville, de renforcer la mixité sociale en rendant ces collectivités plus attractives. La loi de finances initiale pour 2019 a apporté quelques modifications à la dotation afin de rendre son attribution plus prévisible pour les communes et donc de favoriser sa mobilisation en appui de programmes d’investissement à caractère pluriannuel. En PLF 2027, la DPV sera portée à 132 M€ en CP. Afin de soutenir l’investissement public local, la dotation de soutien à l’investissement local (DSIL) a été créée en 2016, pour un montant de 800 M€. Ce soutien s’est poursuivi en 2017 puisque cette dotation a été reconduite et portée à 816 M€, en deux enveloppes (grandes priorités d’investissement et contrats de ruralité). Cette dotation a été pérennisée en 2018, pour un montant de 615 M€, comportant un abondement exceptionnel dédié aux contrats de ruralité à hauteur de 45 M€. Elle a été maintenue à 570 M€ en 2019, 2020 et 2021. En 2022, l’enveloppe de DSIL a été augmentée, à titre exceptionnel, de 303 millions d’euros pour atteindre ainsi 873 M€ au total. Ces crédits nouveaux, issus de reliquats du fonds européen de développement régional (FEDER), sont destinés à financer les projets inscrits dans les contrats de relance et de transition écologique (CRTE) et en faveur des centralités. Dans le cadre du plan de relance, une DSIL dite « exceptionnelle » a par ailleurs été dotée de 950 M€ par la troisième loi de finances rectificative pour 2020 (cf. infra). Les ouvertures de CP de la DSIL ont été calibrées à 382,2 M€ CP pour l’exercice 2027.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Sont éligibles à la DSIL les opérations s’inscrivant dans les six grandes priorités d’investissement définies par le législateur et intégrées à l’article L. 2334-42 du code général des collectivités territoriales (rénovation thermique, transition énergétique, développement des énergies renouvelables, mise aux normes et sécurisation des équipements publics, développement d’infrastructures en faveur de la mobilité, développement d’infrastructures en faveur de la construction de logements, de développement du numérique et de la téléphonie mobile, de la réalisation d’hébergements et d’équipements publics rendus nécessaires par l’accroissement du nombre d’habitants) ainsi que celles visant au développement des territoires ruraux inscrites dans un contrat signé entre l’État et la collectivité éligible.
 
@@ -1123,7 +1088,6 @@ Le législateur est régulièrement intervenu afin de renforcer la capacité d�
 Parallèlement à ces derniers abondements, le Gouvernement a entrepris une révision d’ensemble des dispositions réglementaires relatives à la DGD Bibliothèques. Elle s’est notamment traduite par une simplification d’ampleur des règles d’instruction, de gestion ou de répartition du concours, aujourd’hui gérées pour l’essentiel par les échelons de proximité que sont les directions régionales des affaires culturelles (DRAC) et les préfectures de région. Depuis la réforme initiée en 2024, l’architecture de la DGD Bibliothèques, définie aux articles R.1614-75 et suivants du CGCT, est constituée de trois fractions :
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 - une première fraction dédiée au financement des dépenses d’investissement et de fonctionnement non-pérennes réalisées par les communes, les départements et leurs groupements situés en métropole ;
 
@@ -1148,7 +1112,6 @@ Les actions de ce programme sont mises en œuvre par les services de la DGCL. Le
 La gestion de la DETR est très largement déconcentrée afin d’adapter au mieux les attributions aux besoins exprimés localement. En effet, si la répartition des crédits et le suivi budgétaire global relèvent de la direction générale des collectivités locales, c’est le représentant de l’État assisté d’une commission unique d’élus qui fixe la liste des catégories d’opérations prioritaires et les taux de subvention minimum et maximum qui leur sont applicables, et procède chaque année à la répartition des crédits. La commission donne également son avis sur les projets les plus structurants, à savoir ceux dont la subvention envisagée au titre de la DETR est supérieure à 100 000 euros. Le travail d’instruction des dossiers et le paiement des subventions sont effectués par les préfectures. De même, la gestion de la DPV, de la DSIL et de la DSID est largement déconcentrée afin de répondre au mieux aux besoins locaux. Les dossiers présentés au titre de la seconde fraction de la DGD bibliothèques sont instruits dans un premier temps par les DRAC et transmis au ministère de la culture et de la communication. La liste des opérations à subventionner ainsi que les montants attribués sont fixés annuellement par un arrêté conjoint du ministre de la culture et de la communication et du ministre chargé des collectivités territoriales
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P138 – Emploi outre-mer
 
@@ -1175,7 +1138,6 @@ L’action 01 «  Soutien aux entreprises  » finance le dispositif d’exonéra
 Hormis à Saint-Pierre-et-Miquelon et Mayotte, qui bénéficient de mesures spécifiques, ce dispositif s’applique à toutes les entreprises de moins de 11 salariés et aux entreprises, quel que soit leur effectif, des secteurs d’activité classés prioritaires (BTP, transport aérien, maritime et fluvial pour les personnels assurant la desserte des DROM, de Saint-Martin et Saint-Barthélemy, industrie, restauration, presse, production audiovisuelle, énergies renouvelables, TIC, pêche, culture marine, aquaculture, agriculture, centres d’appel, tourisme, hôtellerie) ou encore relevant d’un secteur renforcé tel que défini par la loi du 27 mai 2009 pour le développement économique des outre-mer (LODEOM), c’est-à-dire comme étant à fort potentiel de développement (recherche et développement, technologies de l’information et de la communication, tourisme et activités s’y rapportant, environnement, agro-nutrition, énergies renouvelables).
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 En 2025, les versements effectivement réalisés en gestion auprès des différents régimes se sont établis à 1 800,90 M€ en AE=CP.
 
@@ -1200,7 +1162,6 @@ En 2025, le ministère des outre-mer a consommé 7,47 M€ en AE et 5,04 M€ en
 Afin de mener à bien les missions qui lui sont confiées, l’agence bénéficie d’une subvention pour charge de service public (SCSP) qui couvre 59 % des frais de structure (fonctionnement, investissement et personnel). Pour l’exercice 2025, cette subvention s’établit à 10,05 M€ en AE=CP.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’action 2 du programme 138 contribue également au financement de plusieurs dispositifs d’intervention locaux de soutien à l’emploi pour des jeunes en difficulté, tels que les jeunes stagiaires pour le développement (JSD) ou les chantiers de développement local (CDL) en Polynésie française, en Nouvelle-Calédonie et à Wallis-et-Futuna ainsi que les bourses des Îles en Nouvelle-Calédonie.
 
@@ -1227,7 +1188,6 @@ SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITO
 - Les préfectures et services déconcentrés de l’État dans les territoires d’outre-mer.
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 ### PROGRAMME P123 – Conditions de vie outre-mer
 
@@ -1266,7 +1226,6 @@ Au titre de la LFI 2026, les financements prévus pour les dispositifs visant à
 L’action 02 «  Aménagement du territoire  » du programme vise à accompagner les collectivités d’outre-mer dans leur action en faveur de l’aménagement et du développement durable et à contribuer à leur développement économique et social en aidant financièrement les projets d’investissements structurants portés par ces collectivités territoriales.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’ensemble des crédits de cette action concourt à la politique d’aménagement du territoire : ainsi, 241,99 M€ en AE et 160,45 M€ en CP ont été consommés en 2025.
 
@@ -1287,7 +1246,6 @@ Environ 26 % des crédits de l’action 6 sont ainsi valorisés dans le cadre de
 L’action 8 «  Fonds exceptionnel d’investissement  » a pour objet d’apporter une aide financière aux collectivités territoriales qui réalisent dans les départements et collectivités d’outre-mer des investissements portant sur des équipements publics collectifs, lorsque ces investissements participent de manière déterminante au développement économique, social, environnemental et énergétique local en complément des opérations arrêtées dans le cadre des contrats de projets et de développement.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 En 2025, près de 64 % des crédits consommés sur l’action 8 ont porté sur des opérations en lien avec la politique d’aménagement du territoire, soit 45,81 M€ en AE et 22,72 M€ en CP.
 
@@ -1323,7 +1281,6 @@ SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITO
 Le programme 149 « Compétitivité et durabilité de l’agriculture et de l’agroalimentaire » intervient en synergie avec le fonds européen agricole pour le développement rural (FEADER) afin de favoriser la compétitivité des exploitations et des entreprises confrontées à des marchés nationaux et internationaux instables et à la nécessité de s’adapter à des exigences environnementales croissantes, ainsi qu’à une demande soutenue en matière de sécurité et de qualité des produits.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1348,7 +1305,6 @@ La « Gestion équilibrée et durable des territoires », objet de l’action 24
 Ces crédits visent à soutenir la préservation et le développement de la biodiversité en lien avec les enjeux liés à l’aménagement du territoire, au travers notamment du Plan Haies (objectif de planter 50 000 km de haies d’ici 2030). Par ailleurs, cette action place les territoires au cœur de l’action d’atténuation des émissions carbone en agriculture, et propose une approche filières et intégrée, afin de conjuguer transition écologique et souveraineté alimentaire.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1388,7 +1344,6 @@ Le programme 203 (P203) « Infrastructures et services de transports » finance 
 La nomenclature du P203 a été révisée dans le cadre du projet de loi de finances pour 2027. La présentation de ce DPT 2027 reprend donc cette nouvelle nomenclature.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE Les projets d’infrastructures ferroviaires, fluviales, portuaires et routières du P203 sont essentiellement financés par l’Agence de financement des infrastructures de transport de France (AFITF) qui est opérateur du programme. Une partie importante des crédits de l’AFITF est versée sous forme de fonds de concours (FDC) au P203, notamment pour financer les contrats de plan État-Région (CPER), les contrats de plan interrégionaux État-Région (CPIER) et les contrats de convergence et de transformation (CCT), nommés « CPER » dans la suite de ce document, qui constituent le levier principal de la politique d’aménagement du territoire pour le P203.
 
@@ -1411,7 +1366,6 @@ L’action 52 « Transport aérien » du programme 203 (114,8 M€ d’AE et 62,
 Les infrastructures aéroportuaires constituent un des maillons du transport aérien. Elles mettent à disposition les infrastructures indispensables aux transporteurs aériens et exploitants d’aéronefs, ainsi qu’aux entreprises d’assistance en escales et aux passagers, et remplissent à ce titre une mission d’aménagement et d’accessibilité du territoire. L’État intervient également par des conventions pluriannuelles de délégation de service public (DSP) qui ont pour objectif de compenser le déficit d’exploitation de certaines liaisons aériennes d’aménagement du territoire (LAT). La charge de la compensation financière est partagée entre l’État et les collectivités locales. Ces conventions pluriannuelles permettent de désenclaver les collectivités territoriales concernées, pour lesquelles les autres modes de transport ne présentent pas une alternative suffisante.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 Ainsi pour les LAT, il est prévu en 2026 que l’État contribue au dispositif d’aide au passager sur les lignes de desserte intérieure de la Guyane (2,1 M€ de CP) et pour Saint-Pierre-et-Miquelon (4 M€ d’AE et 4,2 M€ de CP). Des AE sont prévus sur les lignes Rodez-Paris (4,1 M€), Le Puy-en-Velay-Paris (0,7 M€) et Castres-Paris (0,3 M€). L’État continue par ailleurs à soutenir (1,4 M€ d’AE prévues) l’accessibilité aérienne internationale de Strasbourg dans le cadre du contrat triennal « Strasbourg Capitale européenne ».
 
@@ -1447,7 +1401,6 @@ Le programme « Paysages, eau et biodiversité » a pour objectif de promouvoir 
 Contribution du programme à l’aménagement du territoire .
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La politique de l’eau et de la biodiversité entrera en 2026 dans une phase charnière, marquée à la fois par l’ouverture du quatrième cycle de la directive-cadre sur l’eau (2028-2033) et par l’élaboration du plan national Agir pour restaurer la nature en application du règlement européen pour la restauration de la nature (RRN). Les diagnostics récents font apparaître une dégradation préoccupante de l’état des milieux aquatiques et des écosystèmes, dans un contexte de pressions accrues liées au changement climatique. Si les efforts engagés depuis plusieurs décennies ont permis des progrès structurels, ils demeurent insuffisants au regard des enjeux et des coûts élevés de l’inaction. Dans un contexte budgétaire contraint, ces constats appellent un recentrage stratégique des priorités et une mobilisation renforcée et ciblée des moyens, en cohérence avec les obligations européennes.
 
@@ -1472,7 +1425,6 @@ La politique des sites vise à préserver des paysages remarquables et monuments
 Complémentaire à la politique de protection des sites classés, la démarche Grands sites qui concerne une soixantaine de sites classés a pour objectif de proposer des réponses opérationnelles aux pressions du tourisme en partenariat avec les collectivités concernées. Près de 40 millions de personnes visitent chaque année ces sites emblématiques qui couvrent 700 000 hectares répartis sur 47 départements. Parmi ces sites, 53 sont engagés dans une démarché Grand Site, parmi lesquels 24 bénéficient du label « Grand Site de France ». En 2026, le label a été attribué à deux Grands sites pour la première fois, trois labels ont été renouvelés et trois nouveaux projets Grand Site de France ont été adoptés. Enfin, depuis la ratification par la France en 1975 de la Convention du patrimoine mondial, 54 biens ont été inscrits sur la Liste du patrimoine mondial de l’UNESCO, plaçant la France au 4e rang mondial par le nombre de biens inscrits.
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 ##### 1. Action 7 - Gestion des milieux et biodiversité
 
@@ -1503,7 +1455,6 @@ OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE Les parcs nationaux
 Ces onze établissements publics représentent un outil contribuant à la conciliation entre les activités humaines et la protection des espaces naturels[2]. La loi du 14 avril 2006 a confirmé ces missions fondamentales et renforcé la place du lien avec les collectivités locales dans la gouvernance des parcs nationaux avec la co-construction d’un projet de territoire, par le biais d’une charte. La politique immobilière des parcs nationaux vise à maintenir et préserver la haute qualité architecturale du patrimoine bâti et les savoir-faire traditionnels locaux dans la zone cœur, tout en intégrant les besoins des habitants. Ainsi les parcs nationaux accompagnent les collectivités locales par une ingénierie technique et financière. Les parcs nationaux contribuent aux actions de développement durable en lien avec les communes du territoire et les acteurs socio-économiques : valorisation d’une agriculture durable et modernisation des équipements pastoraux, promotion des savoir-faire locaux et des activités traditionnelles, la régulation des activités touristiques.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le Conservatoire de l’espace littoral et des rivages lacustres (CELRL) a pour objectif de protéger à un rythme annuel moyen de 2 500 à 3 500 hectares supplémentaires, par acquisition ou affectation, des espaces naturels littoraux soumis à des pressions importantes, dégradés ou menacés.
 
@@ -1526,7 +1477,6 @@ L’EPMP joue également un rôle central dans la planification hydraulique du t
 Enfin, l’EPMP anime plusieurs démarches partenariales de connaissance et de préservation des milieux, notamment dans les domaines de la biodiversité, des pratiques agricoles et des prairies humides, et constitue un acteur majeur de concertation et de gouvernance territoriale au service de la résilience du Marais poitevin face aux effets du changement climatique.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 #### Les agences de l’eau
 
@@ -1537,7 +1487,6 @@ L’Office National des Forêts : à travers le contrat 2021-25 (en cours de ré
 [3] L’établissement est affectataire de 28 fortifications militaires et de 9 phares des « caps et îles », véritables marqueurs du paysage littoral, qui se trouvent à proximité ou sur des espaces naturels qu’il protège. Il protège également l’essentiel des sites bordant les plages du débarquement en Normandie. Ceux-ci constituent des espaces naturels de mémoire restaurés et valorisés pour l’accueil du public.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P181 – Prévention des risques
 
@@ -1561,7 +1510,6 @@ La particularité du programme réside dans sa transversalité qui vise notammen
 Ces crédits contribuent essentiellement à la prévention des inondations, dont les études et travaux de confortement des digues domaniales transférées et des actions contractualisées au titre de programmes d’actions de prévention des inondations (PAPI), ainsi qu’à la prévention des risques naturels terrestres (notamment des études et des travaux de confortement de cavités souterraines ou relatifs à des glissements de terrain).
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 Pour les régions d’outre-mer, la mobilisation des crédits de l’action 14 FPRNM est effectuée dans le cadre de l’exécution des contrats de convergence et de transformation 2024-2027. Ces crédits concernent essentiellement des actions de prévention des risques naturels, dont des études et travaux de prévention des inondations et des mouvements de terrain, dont des actions contractualisées au titre de programmes d’actions de prévention des inondations, et des actions de prévention du risque sismique aux Antilles (notamment sur les écoles et centres de secours). Dans le cadre de l’action 11, l’État prend les mesures nécessaires pour que la sécurité des personnes et des biens et la protection de l’environnement soient assurées après l’exploitation minière, en particulier en cas de disparition de l’ancien exploitant minier. Le territoire français a été couvert par environ 5 000 concessions minières, très anciennes pour certaines, ce qui ne permet pas de disposer de toutes les informations nécessaires sur l’étendue précise des activités d’extraction. L’action de l’État consiste donc à identifier les sites à risques, les évaluer et les cartographier puis à mettre en œuvre les mesures adéquates : plans de prévention des risques miniers permettant un développement de l’urbanisme compatible avec l’existence d’anciennes exploitations minières et avec les risques afférents, surveillance des anciens sites miniers et entretien des installations, traitement des dégâts miniers. Ainsi, l’ensemble des crédits budgétaires de l’action 11 du programme 181 contribue à la politique d’aménagement du territoire.
 
@@ -1576,7 +1524,6 @@ SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITO
 Le pilotage du programme est assuré par le directeur général de la prévention des risques. Les principaux acteurs qui interviennent dans le champ de la politique transversale d’aménagement du territoire sont les directions régionales (DREAL, DEAL et DRIEAT), les directions départementales (DDT, DDTM, DD(ETS)PP) et les préfectures. L’ADEME opérateur du programme 181 participe également à la mise en œuvre de cette politique transversale. Le BRGM, l’ONF et l’INRAE participent à l’acquisition des connaissances sur les risques naturels et les impacts du changement climatique sur ces risques pour définir des mesures d’adaptation à envisager, développer des outils et élaborer des guides. L’information et l’alerte des populations face aux risques d’inondations sont effectuées via le réseau des services de prévision des crues dépendant du Service Central Vigicrues. Ces services réactualisent la carte vigilance-crues deux fois par jour et réalisent les atlas des zones inondables. S’agissant de l’évaluation des risques présentés par les anciennes exploitations minières, l’action de l’État s’appuie sur GEODERIS, groupement d’intérêt public créé par le BRGM (Bureau des recherches géologiques et minières) et l’INERIS (Institut national de l’environnement industriel et des risques). La direction de prévention et de sécurité minière (DPSM), direction dédiée créée au sein du BRGM, assure de son côté le maintien des installations de surveillance et de sécurité et procède à des travaux de mise en sécurité
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P159 – Expertise, information géographique et météorologie
 
@@ -1602,7 +1549,6 @@ Le Cerema est l’établissement de référence dans les domaines de l’experti
 Ses dépenses concourant à l’aménagement du territoire sont majoritairement effectuées en région. Il intervient dans des thématiques cariées telles que la lutte contre la surchauffe urbaine ou l’adaptation au changement climatique. Il participe aux programmes territoriaux de l’ANCT tels que le programme Action Cœur de ville ou Avenir Montagne Ingénierie.
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 ### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
@@ -1634,7 +1580,6 @@ Le programme 150 participe à la politique d’aménagement du territoire essent
 L’enveloppe contractualisée par le MESRE au titre du volet enseignement supérieur des CPER 2015 - 2020 et les contrats spécifiques pour la Polynésie française et la Nouvelle-Calédonie était d’un montant de 1 024,39 M€ dont 925,44 M€ sur le programme 150 (opérations immobilières universitaires) et de 98,95 M€ sur le programme 231 (logement étudiant). Le taux d’exécution du CPER 2015-2020 en autorisations d’engagement (AE) à son échéance au 31 décembre 2020, est de 91 % (931,84 M€ d’AE mises à disposition dont 834,60 M€ sur le P150 et 97,24 M€ sur le P231), ce qui constitue un effort important de la part du MESRE.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les crédits de paiement (CP) mis à disposition entre 2015 et 2025 pour couvrir ces AE représentent sur le programme 150 un montant total de 788,74 M€ (dont une consommation en CP pour 2025 de 16,89 M€). Au regard du coût final des opérations engagées, la consommation en CP de 2025 permet de solder cette génération de CPER.
 
@@ -1666,7 +1611,6 @@ Les contrats de convergence et de transformation des collectivités d’Outre-me
 À la conclusion des CCT 2019-2023 (hors Guyane), le taux d’exécution en AE est de 99,3 % (26,08 M€ en AE mises à disposition entre 2019 et 2023 dont 24,30 M€ sur le programme 150 et 1,79 M€ sur le programme 231). Les CCT de la Guadeloupe, la Réunion et Mayotte sont exécutés à 100 % et celui de la Martinique à 97 %. Le montant des CP consommés sur le P150 pour cette génération de CCT (hors Mayotte) est de 15 M€ (dont 2,7 M€ en 2025). En 2026, une enveloppe 6,5 M€ de CP est prévue pour couvrir les AE engagées au titre des CCT 2019-2023 et non encore soldées
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 Par ailleurs, en 2022, les CCT ont été étendus à la Polynésie française et à la Nouvelle-Calédonie avec une enveloppe totale de 2,3 M€ dont 1,5 M€ engagés en 2022 pour la Polynésie française et 0,8 M€ en 2023 pour la Nouvelle-Calédonie. Les CP ont été soldés en 2025.
 
@@ -1687,7 +1631,6 @@ Le pilotage des opérations CPER est réalisée au niveau déconcentré par les 
 Sur les 455 opérations inscrites dans les CPER 2021-2027, 82 % sont réalisées avec une maîtrise d’ouvrage confiée par l’État (représenté par le préfet de région) à un établissement (art L762-2 du Code de l’éducation), 13 % avec une maîtrise d’ouvrage confiée à une collectivité territoriale (art L211-7 du Code de l’éducation) et 5 % par l’État (réalisée à l’échelon déconcentré par les services immobiliers des rectorats).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P231 – Vie étudiante
 
@@ -1718,7 +1661,6 @@ Sur le programme 231, au 31 décembre 2025, les crédits mis à disposition depu
 Le logement étudiant à vocation sociale est un enjeu majeur dans un contexte de rareté de l’offre, d’accroissement des effectifs étudiants et d’inflation générant une hausse des loyers. L’action de l’État est donc centrée sur la réhabilitation et la construction de nouveaux logements étudiants ainsi que la simplification de l’accès à la location.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 Sur le volet de la réhabilition/construction, le Gouvernement a engagé un nouveau plan pluriannuel en faveur du logement étudiant portant sur la construction et la mise en service de 45 000 nouvelles places en logements étudiants abordables sur 3 ans, du 1er janvier 2025 au 31 décembre 2027. Cet effort de construction est concentré prioritairement au sein des zones où le déséquilibre entre offre et demande de logements est le plus marqué. En outre, un second objectif de mise en service de 30 000 places en logements étudiants à vocation sociale sur la période 2028-2030. Ce plan s’inscrit dans la continuité du plan quinquennal « 60 000 » initié pour la période 2018 – 2022 et du plan « 35 000 » pour la période 2023 - 2027.
 
@@ -1747,7 +1689,6 @@ La programmation du logement étudiant social s’inscrit dans la programmation 
 Sur le volet de la simplification de l’accès à la location, constatant que le cautionnement constitue l’un des principaux obstacles à l’accès au logement pour un étudiant, le dispositif Visale, cautionnement gratuit qui permet à l’étudiant de ne plus fournir de garant physique ou moral et mis en place par Action Logement, qui est accessible à tous les jeunes entre 18 et 30 ans, continue d’être fortement utilisé par les étudiants. En 2025 192 443 nouveaux contrats étudiants ont été émis.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 De plus, Dossier Facile est un service permettant de constituer facilement un dossier de location. Ce service est très utilisé par les étudiants qui représentent 31 % des comptes validés en 2025.
 
@@ -1774,7 +1715,6 @@ Le réseau des œuvres universitaires est le principal opérateur de la mise en 
 Aussi, l’incitation faite aux universités de valoriser leur patrimoine et plus particulièrement pour les universités bénéficiant de la dévolution de leur patrimoine sont des orientations du MESR de nature à libérer les initiatives locales en permettant aux universités de jouer un rôle plus actif auprès des métropoles et de peser sur les orientations des documents d’urbanisme et les plans locaux de l’habitat. Les fonciers pourraient, par endroit, accueillir des opérations mixtes afin de diversifier l’usage des territoires des campus tout en répondant à l’objectif de meilleures conditions de logements des étudiants.
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 Enfin, le MESR finance la fédération nationale des agences d’urbanisme (FNAU) pour la création et l’animation des observatoires territoriaux du logement étudiant (OTLE)[2]. Ces observatoires doivent permettre d’associer l’ensemble des acteurs locaux concernés par le logement étudiant (collectivités, services de l’État, Crous, bailleurs sociaux, universités, écoles) afin de mieux connaître les besoins pour trouver des solutions adaptées et au plus proche des territoires.
 
@@ -1804,7 +1744,6 @@ Enfin, le MESR finance la fédération nationale des agences d’urbanisme (FNAU
 [^2]: [2] Le ministère en charge de la ville et du logement cofinance également la FNAU pour la réalisation des missions portant sur les OTLE.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le programme 172 constitue l’instrument majeur pour le pilotage du système français de recherche et d’innovation ainsi que pour la mise en œuvre des politiques nationales afférentes placées sous l’égide du ministère en charge de la recherche.
 
@@ -1849,7 +1788,6 @@ Fin 2026, le taux d’avancement prévisionnel en AE des crédits P 172 était d
 Ces actions sont initiées et suivies par les délégations régionales académiques à la recherche et à l’innovation.
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 Les projets sont notamment mis en œuvre par les établissements d’enseignement supérieur et aussi par des opérateurs publics comme le CNRS (Centre national de la recherche scientifique), l’INRAE (Institut national de recherche pour l’agriculture, l’alimentation et l’environnement), le CEA (Commissariat à l’énergie atomique et aux énergies alternatives), l’INSERM (Institut national de la santé et de la recherche médicale), INRIA (Institut national de recherche en informatique et en automatique).
 
@@ -1883,7 +1821,6 @@ Le Groupe Mines Télécom ne bénéficie d’aucune dotation au titre des progra
 SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les opérateurs sous tutelle du CGE participant à la politique d’aménagement du territoire sont l’Institut Mines Télécom et ses 8 écoles ainsi que l’école nationale supérieure des mines de Paris qui sont présents dans 7 régions (cf. ci-dessus).
 
@@ -1910,7 +1847,6 @@ CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 Le programme 142 « Enseignement supérieur et recherche agricoles » contribue à l’aménagement du territoire selon différentes modalités. Les établissements d’enseignement supérieur agricole participent activement aux dynamiques universitaires et de recherche locales et sont membres des communautés d’universités et établissements (COMUE) lorsqu’elles existent. Ils y apportent les dimensions agronomique, agro-alimentaire et vétérinaire. Ils sont naturellement des acteurs importants de l’élaboration des politiques de sites et des regroupements mis en place dans le cadre de la loi relative à l’enseignement supérieur et à la recherche du 22 juillet 2013. Les établissements travaillent également en étroite relation avec les entreprises. Dans ce cadre, ils mobilisent fortement l’outil que représentent les pôles de compétitivité. Parmi ceux, on peut citer « Agri sud-ouest innovation » (Nouvelle Aquitaine et Occitanie), « Valorial » (Bretagne, Pays-de-la-Loire et Normandie), « Vitagora » (Bourgogne-Franche-Comté et Île-de-France), « Céréales Vallée » (Auvergne-Rhône-Alpes), « Végépolys » (Pays de la Loire), et « Industries Agro-Ressources » (Hauts-de-France et Grand Est).
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 En complément de la recherche agricole, l’enseignement supérieur agricole contribue également à cette politique grâce aux collaborations entre les établissements et les instituts, les chambres d’agriculture et les différents opérateurs du ministère sur le territoire. A titre d’exemple, le pôle « Agri sud-ouest innovation » en Nouvelle Aquitaine et Occitanie a pour vocation de fédérer les acteurs des secteurs agricole, agroalimentaire et agro-industriel du Sud-Ouest avec une forte présence de l’Institut national de recherche pour l’agriculture (INRAE) et des établissements d’enseignement supérieur agricole (l’école nationale vétérinaire de Toulouse, deux écoles d’agronomie et une école de formation de professeurs de l’enseignement technique).
 
@@ -1935,7 +1871,6 @@ SUIVI DES CRÉDITS DU PLAN DE RELANCE
 Les 10 opérateurs relevant du programme 142 ont bénéficié de crédits du programme 362 « Plan France Relance » dans le but de réaliser des travaux immobiliers. Les crédits du programme 362 délégués aux établissements concernés se sont élevés à 15,5 M€ au total. L’École nationale supérieure des sciences agronomiques de Bordeaux-Aquitaine (dit Bordeaux Sciences Agro) ont notamment perçu 5,6 M€ et l’École nationale supérieure de formation de l’enseignement agricole (ENSFEA) 2,8 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1961,7 +1896,6 @@ Le programme 143 « Enseignement technique agricole » piloté par la direction 
 L’enseignement agricole est engagé de longue date dans la promotion des valeurs de la République, telles que prescrites dans les principes généraux de l’éducation, et s’attache à faire partager ses fondamentaux à tous les apprenants, dans leur diversité, en tout temps et en tout lieu. La spécificité de l’enseignement technique agricole, outre sa mission de formation initiale et continue, réside dans la mise en œuvre de quatre autres missions, inscrites dans la loi (Code rural et de la pêche maritime) : la participation à l’animation et au développement des territoires ; la contribution à l’insertion scolaire, sociale et professionnelle ; la contribution à l’innovation et à l’expérimentation agricole et alimentaire ; et la participation aux actions de coopération internationale. Ces cinq missions ont été complétées par une sixième, créée par la loi d’orientation agricole du 24 mars 2025, qui vise à assurer le développement des connaissances et des compétences en matière de transitions climatique et environnementale, enjeu fondamental auquel l’enseignement agricole contribue pleinement.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1972,7 +1906,6 @@ In fine, le montant total des crédits dédiés par le programme 143 « Enseigne
 Aucuns crédits de P143 sur le plan de relance.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -2010,7 +1943,6 @@ Concernant l’aménagement du territoire, elle regroupe notamment les moyens de
 - les crédits consacrés à la rémunération des personnels de l’administration centrale et des services déconcentrés chargés de ces missions.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE Action 08 : « Logistique, système d’information, immobilier »
 
@@ -2035,7 +1967,6 @@ L’annexe du rectorat Saint-Laurent-du-Maroni, initialement une Maison de l’�
 Le projet de Tartenson en Martinique vise à regrouper l’ensemble des services du rectorat, ainsi que Réseau Canopé et la DRONISEP, dans un bâtiment neuf permettant de rationaliser les implantations, améliorer les conditions de travail et renforcer la performance énergétique. D’un coût global estimé à 47,5 M€ TDC, il générera à terme près de
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 0,9 M€ d’économies annuelles de loyers. Les opérations préalables (désamiantage, démolition, études et programmation) ont été achevées en 2025.
 
@@ -2067,7 +1998,6 @@ Les dispositifs soutenus par le programme 131, notamment les résidences, les fe
 Le soutien au secteur de la création vise à une meilleure répartition de l’offre artistique sur l’ensemble des territoires, en métropole comme dans les territoires ultramarins. Il vise également à corriger les inégalités encore persistantes au niveau national ainsi que les déséquilibres au sein des régions elles-mêmes, souvent engendrés par la concentration des équipements et des équipes artistiques dans les métropoles, au détriment de leurs périphéries ou des territoires ruraux.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 Dès 2025, le plan Culture et ruralité a permis de renforcer l’irrigation territoriale avec des moyens supplémentaires accordés aux festivals en territoire rural.
 
@@ -2096,7 +2026,6 @@ Les services participant à la mise en œuvre du programme sont :
 - les opérateurs dont l’activité a un impact sur l’aménagement des territoires : le centre national des arts plastiques (CNAP), le théâtre national de Strasbourg (TNS), la Comédie-Française (tournées sur le territoire, mission d’éducation artistique et culturelle auprès des collèges et lycées), le théâtre national de l’Opéra-Comique (productions présentées en région), l’EPPGHV (développement du plan Micro-Folie), la Philharmonie de Paris (orchestres des jeunes Demos).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P175 – Patrimoines
 
@@ -2135,7 +2064,6 @@ Sur le plan territorial, le ministère de la Culture suit trois priorités :
 - Apporter une aide particulière aux zones défavorisées ;
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 - Continuer de renforcer le rayonnement des grands pôles touristiques de la France au patrimoine exceptionnel.
 
@@ -2156,7 +2084,6 @@ SUIVI DES CRÉDITS DU PLAN DE RELANCE
 Dans le cadre des crédits du plan de relance rattachés au programme 363, 60 M€ irriguent le territoire : 40 M€ pour la restauration des monuments historiques (MH) n’appartenant pas à l’État en partenariat avec les collectivités territoriales et les propriétaires privés de monuments historiques et 20 M€ pour la rénovation des équipements patrimoniaux des collectivités territoriales dans le domaine des musées, des archives et de l’archéologie. Cela concerne 54 opérations pour les MH n’appartenant pas à l’État et 18 au titre des équipements patrimoniaux. En 2026, à la suite de l’extinction du programme 363, les restes à payer ont été reportés sur le programme 175.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE Plusieurs services et opérateurs contribuent à l’aménagement du territoire :
 
@@ -2195,7 +2122,6 @@ Le programme n° 361 « Transmission des savoirs et démocratisation de la cultu
 Ces priorités sont mises en œuvre au plus près des publics et des territoires et en lien avec les collectivités territoriales. Ce processus de déconcentration permet ainsi l’amélioration du service rendu à l’usager et un deploiement plus efficace et plus visible des politiques culturelles.
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 ##### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -2210,7 +2136,6 @@ Le volet « Soutien à l’éducation artistique et culturelle  » demeure une p
 Le ministère de la Culture s’attache également à soutenir les pratiques artistiques et culturelles dans leur diversité (musique, théâtre, architecture, patrimoine, médias et numérique, etc.), dès la toute petite enfance, dans une logique de parcours et de complémentarité des temps de vie, encourageant les pratiques intergénérationnelles, qui nécessite de s’inscrire dans un projet de territoire, à l’échelle des bassins de vie. L’engagement des territoires dans cette logique est valorisé par le label 100 % EAC, co-porté par les ministères en charge de la Culture et de l’Éducation nationale. Ce label met ainsi en évidence la mobilisation conjointe des collectivités territoriales et des services de l’État pour offrir une éducation artistique et culturelle de qualité aux enfants et aux jeunes d’un territoire, ce qui peut constituer pour ce dernier un levier d’attractivité. Enfin, la généralisation progressive du pass Culture pour tous, en permettant d’accéder à une information géolocalisée sur l’offre culturelle de proximité, notamment dans les territoires ruraux, contribue à la vitalité culturelle de chaque territoire.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Par ailleurs, le ministère de la Culture est engagé, dans une démarche interministérielle, sur les enjeux de participation à la vie culturelle des personnes qui, ponctuellement ou durablement, en sont éloignées. Ainsi, aux côtés des ministères en charge de la Justice, de la Santé, du Handicap, de l’Éducation populaire et de la Solidarité, il construit des cadres d’actions nationales ambitieux (conventions ou protocoles interministériels) et, grâce à la mobilisation des DRAC et des services déconcentrés des ministères partenaires, favorise le développement de projets artistiques et culturels visant les populations les plus vulnérables sur l’ensemble du territoire, notamment dans les quartiers prioritaires de la politique de la ville et dans les zones rurales. La poursuite du déploiement du pass Culture s’inscrit pleinement dans cette priorité, en visant, notamment par le biais de partenariats avec les collectivités territoriales et des acteurs de l’éducation populaire et de la solidarité, une meilleure appropriation du dispositif par les jeunes qui en sont les moins spontanément familiers, notamment dans les quartiers de la politique de la ville ou dans les territoires ruraux. Une expérimentation sera par ailleurs conduite pour faire du pass Culture un levier pour un meilleur accès à l’offre culturelle de proximité pour tous dans les territoires ruraux.
 
@@ -2239,7 +2164,6 @@ L’enjeu est pour les DRAC/DAC/MAC/DCJS d’inscrire leur action dans une logiq
 - L’implantation de Micro-Folies en milieu rural (229 à ce jour) et notamment dans les Petites villes de demain (PVD) ;
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 - Enfin, par le soutien aux acteurs et structures culturels de proximité qui jouent un rôle majeur dans les territoires ruraux, notamment les parcs naturels régionaux, les fédérations d’éducation populaire et des pratiques en amateur et les tiers-lieux culturels.
 
@@ -2274,7 +2198,6 @@ Les actions du ministère de la culture en matière de tourisme culturel se déc
 Le ministère de la Culture et le ministère chargé du Tourisme collaborent depuis de nombreuses années afin de structurer et promouvoir la filière du tourisme culturel en France. Cette ambition commune s’est traduite par la signature d’une nouvelle convention 2025 - 2028 relative au tourisme culturel entre les deux ministères le 12 janvier 2026.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Cette nouvelle « feuille de route » porte une attention particulière à plusieurs enjeux :
 
@@ -2311,7 +2234,6 @@ L’ensemble des services du ministère de la Culture est donc impliqué dans la
 La finalité du programme 219 « Sport » est de contribuer, en partenariat avec les collectivités territoriales, le mouvement associatif et les partenaires privés, au développement des activités physiques et sportives dans des conditions de sécurité et d’encadrement permettant le respect de l’intégrité des personnes. La réduction des inégalités, notamment territoriales, l’accès à la pratique et l’implantation des équipements sportifs est au cœur de ces interventions.
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 Les crédits du programme 219 contribuant à l’aménagement du territoire recouvrent :
 
@@ -2340,7 +2262,6 @@ Le MSJVA a développé des outils visant à intervenir indirectement sur l’am�
 Le ministère met en œuvre une démarche de recensement des équipements sportifs et lieux de pratiques via l’administration du système d’information Data ES (0,4 M€ en AE et 0,2 M€ en CP exécuté en 2025 ; 1M € en AE et CP prévu en LFI 2026). Ce dernier répertorie plus de 330 000 équipements accessibles au public en France métropolitaine et dans les départements et collectivités d’outre-mer et met à disposition des collectivités et du grand public les données du recensement sur le site : https ://equipements.sports.gouv.fr/pages/accueil. L’outil répond à un besoin des acteurs nationaux et locaux de disposer d’une base de données complète et de qualité pour appuyer les politiques d’aménagement du territoire et de renforcement de la pratique sportive. Si l’exhaustivité de la base demeure un objectif à poursuivre, rendre cet outil plus intuitif et convivial pour les décideurs et les techniciens et davantage interopérable constitue un enjeu-clé. De même, l’intégration de données relatives aux différentes feuilles de route portées par le ministère (sport-santé, handicap, Plan national d’adaptation au changement climatique - PNACC Sport, etc.) constitue un cadre de réflexion d’ores et déjà exploré.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Enfin, le pôle ressources national « transition écologique et sports de nature » (PRNTESN) est une mission d’appui de la direction des sports hébergée au CREPS de la région Auvergne-Rhône-Alpes. Centre d’expertise et de conseil, son action vise à favoriser un développement maîtrisé des sports de nature au service du développement territorial par un croisement des besoins de la population, de l’offre de pratique, des potentialités du territoire et du respect des espaces naturels. Depuis 2025, son périmètre d’intervention s’est élargi aux enjeux de transition écologique du sport. En 2025, 0,8 M€ en AE et CP ont été dépensé à ce titre (0,7 M€ en LFI 2026).
 
@@ -2365,7 +2286,6 @@ Les conférences régionales du sport développent à l’échelle de la région
 Depuis 2022, 18 Projets Sportifs Territoriaux sont mis en œuvre (12 dans l’hexagone et 6 en outre-mer).
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 Dans la continuité de l’adoption des PST, les conférences des financeurs du sport se prononcent sur les projets à financer dans le cadre des priorités définies. Ces décisions peuvent alors aboutir à la conclusion de contrats pluriannuels d’orientation et de financement (CPOF). Depuis 2023 plus de 40 CPOF ont été signés et mis en œuvre.
 
@@ -2406,7 +2326,6 @@ Dans la continuité de l’adoption des PST, les conférences des financeurs du 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p096-t114 pages=96 -->
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" |  |  |  |  |  |  |
@@ -2436,7 +2355,6 @@ Les crédits du FRED sont exécutés sous forme de subventions. Celles-ci sont v
 - et, pour le reste, des dispositifs de droit commun, notamment les contrats de plan État-Région (CPER) dans leur volet territorial. L’État poursuit son action en faveur des territoires concernés par le redéploiement des implantations territoriales des armées à travers les CRSD destinés. Ces derniers visent à recréer un volume d’emplois et d’activité économique comparable à celui supprimé sur le territoire en cause.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 En 2025, les engagements du FRED se sont élevés à 0,1 M€ au profit du CRSD de Polynésie française, tandis que les paiements ont atteint 3,1 M€. Ces derniers ont notamment financé les CRSD de Polynésie française (1,2 M€), de Brétigny-sur-Orge (0,7 M€), de Châteaudun (0,6 M€), de Châlons-en-Champagne (0,3 M€), de Creil (0,2 M€) et de Chinon (0,1 M€).
 
@@ -2453,7 +2371,6 @@ SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITO
 La DTIE élabore et met en œuvre depuis le 1er avril 2022, la politique d’ensemble du ministère en matière d’aménagement du territoire, en particulier dans ses composantes immobilier, logement, prévention des risques et environnement.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
@@ -2479,7 +2396,6 @@ Les dispositifs d’appui aux mutations économiques permettent d’accompagner 
 Il a pour objectifs d’anticiper les conséquences des mutations économiques, sociales et démographiques sur les emplois et les compétences, notamment en adaptant les certifications et l’offre de formation à ces mutations. Un engagement de développement de l’emploi et des compétences peut être conclu au niveau national (le cas échéant décliné dans les territoires) ou directement au niveau territorial. Ces démarches contribuent à l’amélioration du dialogue social et permettent d’accompagner et d’outiller les TPE PME en matière de RH afin de professionnaliser leur gestion des ressource humaines, de lever certains freins au recrutement et de maintenir les salariés dans l’emploi.
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 ##### 1.2 Les emplois francs
 
@@ -2508,7 +2424,6 @@ Pour les entreprises implantées à compter du 1er janvier 2014, elle est accord
 Les zones de restructuration de la défense (ZRD) ont été instaurées afin d’accompagner les conséquences économiques de la réorganisation de la carte militaire, par le biais d’exonérations fiscales et sociales accordées aux entreprises qui s’installent et créent de l’activité dans ces zones en reconversion. L’avantage consiste en une exonération de cotisations patronales d’assurance maladie et vieillesse et d’allocations familiales. L’exonération est totale dans la limite de 1,4 SMIC. Au-delà, l’exonération est dégressive et devient nulle pour une rémunération égale ou supérieure à 2,4 SMIC. L’exonération est accordée pendant cinq ans à partir de la date d’implantation ou de création de l’entreprise dans la ZRD. Son montant fait l’objet d’une réduction d’un tiers la quatrième année et de deux tiers la cinquième année de son bénéfice.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 02 - Développement de l’emploi 2.1 La revitalisation des bassins d’emplois Introduite par la loi du 17 janvier 2002 de modernisation sociale, l’obligation de revitalisation des bassins d’emploi est un dispositif de soutien à l’emploi à destination des territoires affectés par des restructurations. L’obligation de revitalisation des bassins d’emploi consacre la responsabilité territoriale des entreprises in bonis de plus de 1 000 salariés dont les restructurations affectent de manière significative le ou les bassins d’emploi. Dans une logique réparatrice, ces entreprises sont tenues de financer des actions contribuant à la création d’activités, au développement des emplois et à l’atténuation des effets des licenciements collectifs ou ruptures conventionnelles collectives sur les autres entreprises dans les territoires concernés.
 
@@ -2529,7 +2444,6 @@ Instituée par la loi n° 96-987 du 14 novembre 1996, cette exonération a pour 
 Depuis loi n° 2017-1837 de finances pour 2008, l’exonération est totale pour les rémunérations jusqu’à 1,5 SMIC, puis dégressive et s’annule pour les rémunérations égales ou supérieures à 2,4 SMIC. Elle s’applique sur les cotisations patronales de sécurité sociale à l’exclusion des cotisations d’accidents du travail et maladies professionnelles (AT-MP).
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 En application de la loi de finances pour 2024, l’arrêté du 19 juin 2024 a précisé le classement de communes en zone France ruralités revitalisation (ZFRR). Ce zonage remplace les zones de revitalisation rurale (ZRR).
 
@@ -2555,7 +2469,6 @@ Initié en 2013, le plan France Très Haut Débit (PFTHD) est un programme qui m
 Depuis 2020, le Gouvernement a renforcé son engagement en matière de couverture territoriale en instaurant un nouvel objectif : la généralisation des déploiements des réseaux de fibre optique jusqu’à l’abonné (FttH) sur l’ensemble du territoire national d’ici la fin de l’année 2025. Grâce au soutien accordé aux projets des collectivités territoriales, le PFTHD joue un rôle essentiel dans l’amélioration de l’accès au très haut débit pour les résidences et les locaux professionnels éligibles.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le soutien de l’État au Plan France THD a évolué de cette manière :
 
@@ -2586,7 +2499,6 @@ Compte tenu du rythme de déploiement des projets, les décaissements de l’ann
 Par ailleurs, dans le cadre de l’appel à projets « création d’infrastructures de génie civil nécessaires aux raccordements finals », 150 M€ sont prévus en soutien aux réseaux d’initiative publique pour cofinancer les cas de raccordements dits « complexes » dans le domaine public. Treize projets de collectivités locales ont bénéficié d’une décision de versement validée par le Comité d’engagement « subventions - avances remboursables » (CESAR). Les dossiers sont en cours d’analyse par les services du PFTHD.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 Action 2 du P343 relative aux autres projets concourant à la mise en œuvre du Plan France Très haut débit : Le programme 343 finance depuis 2022 d’autres dispositifs que les réseaux d’initiative publique tels que les appels à projets « Cohésion numérique des territoires » (CNT), « Continuité territoriale numérique » (CTN), les audits techniques et organisationnels des projets de RIP et les frais de fonctionnement nécessaires à la gestion du PFTHD depuis le transfert de sa gestion administrative et financière à l’ANCT au 1er janvier 2023[1].
 
@@ -2603,7 +2515,6 @@ Le plan de relance contribue uniquement au déploiement de la fibre optique sur 
 La consommation globale s’élevait à 36,7 M€ de CP fin 2025. En 2026, seulement 5,7 M€ de CP seront décaissés pour couvrir les besoins du projet du syndicat mixte ouvert de la Manche Numérique au titre du deuxième volet de déploiement (desserte et raccordement). A date, les syndicats mixtes de la Manche, la Bretagne et la Dordogne ont effectué des demandes de versements auprès de l’ANCT au titre des années précédentes. L’Auvergne, dernier territoire concerné par le programme 364 est toujours en en cours de négociation sur le montant de subvention à conventionner.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le rythme de consommation des CP, estimé par l’ANCT, répond à certaines hypothèses de rythme de déploiement qui sont susceptibles d’évoluer.
 
@@ -2632,7 +2543,6 @@ Après l’attribution de l’organisation des Jeux Olympiques et Paralympiques 
 La SOLIDEO Alpes 2030 est financée presque exclusivement par des contributions publiques. Les investissements qu’elle porte constitueront un héritage structurant pour les territoires concernés. Les contributions publiques pour la construction des ouvrages olympiques proviennent de l’État, de la Région Auvergne-Rhône-Alpes, de la Région Provence-Alpes-Côte d’Azur et du bloc infrarégional (départements et communes accueillant des sites olympiques ou paralympiques). Leur montant total est encore en cours d’évaluation sur 2025-2030, suite au déplacement du pôle glace de Nice à Lyon décidé par le conseil d’administration du comité d’organisation des JOP de 2030, le 29 juin 2026.
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 ##### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -2665,7 +2575,6 @@ Le fonds d’accélération de la transition écologique dans les territoires ou
 Le programme a pour objectif d’accélérer la transition écologique dans les territoires, en apportant un complément de financements nécessaires à la mise en œuvre des projets portés par les collectivités. Dans le prolongement de l’application du Plan national d’adaptation au changement climatique (PNACC III), une attention particulière est portée sur les mesures de l’axe 2. Ainsi bien que les enveloppes financières soient fongibles entre les différentes mesures (hors mesure PCAET), une forte priorité était demandée en 2025 sur la mobilisation des crédits de prévention de l’axe 2 ainsi que ceux de la rénovation thermique des bâtiments public ou du recyclage foncier (fonds friches). En 2026, la fongibilité totale est retenue, avec maintien toutefois de la priorité à l’axe 2.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Une enveloppe de 837,49 M€ en AE et 1,07 Md€ en CP a été votée en LFI 2026 pour le programme 380. En 2026, le programme finance des nouveaux types de projets sur la mesures de Connaissance et restauration de la nature (dont le financement des Atlas communaux de la biodiversité) en axe 2 et les mesures consacrées aux mobilités durables de l’axe 3 (aménagement cyclables, covoiturage, AOM rurales) ont été regroupées en une seule activité (Mobilité durables en zones peu ou moyennement denses). On notera que des crédits spécifiques accompagnent plus particulièrement le déploiement du plan eau à Mayotte pour 30 M€ via un transfert de crédit sur le PITE dédié.
 
@@ -2692,7 +2601,6 @@ Les financements du programme identifiés comme directement contributeurs à la 
 - Territoires d’industrie en transition écologique : la mesure permet de soutenir des projets d’investissements industriels aux impacts positifs contribuant à soutenir l’émergence, le renforcement et la réindustrialisation de chaînes de valeur stratégiques pour la transition écologique en Territoires d’industrie (bioéconomie, économie circulaire, nouvelles mobilités, agroalimentaire durable, etc.).
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 - Transition écologique maritime : le Fonds vert constitue un levier de déploiement de la stratégie nationale pour la mer et le littoral, des documents stratégiques de façade et des documents stratégiques de bassin maritime en soutenant les investissements en faveur de la transition écologique des activités et des espaces maritimes et littoraux.
 
@@ -2717,7 +2625,6 @@ La gestion du Fonds vert est déconcentrée. Le pilotage national du programme e
 Les opérateurs qui interviennent au titre du Fonds vert sont l’ADEME, l’OFB et l’ANCT. Également, depuis le 1er janvier 2026, Voies navigables de France (VNF). Ceux-ci interviennent dans le cadre de la gestion de certaines mesures et dans l’assistance aux instructeurs et porteurs de projets.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P134 – Développement des entreprises et régulations
 
@@ -2748,7 +2655,6 @@ La cinquième phase (2023-2026) de la politique a été initiée en 2023 et comp
 A la suite de la décision du Gouvernement en 2019 de régionaliser la politique des pôles de compétitivité, les crédits de l’État pour le financement du fonctionnement des pôles de compétitivité, sont, depuis 2020, délégués aux
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 Régions, sur la base du financement historique des pôles par l’État. Des conventions de transfert des crédits d’animation ont été signées chaque année sur la période 2023-2026 entre l’État et chacune des Régions pour ce faire.
 
@@ -2781,7 +2687,6 @@ Le programme 386 « Forêt » est un nouveau programme prévu dans le PLF 2027 �
 Le programme 386 est constitué d’une action unique composé de 14 sous-actions. 9 de ses sous-actions financent des dispositifs portant des enjeux d’aménagement du territoire, ce qui représente un total de 187 M€ en AE et 195 M€ en CP pour le PLF 2027.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’Office national des forêts (ONF) contribue à l’aménagement du territoire à travers sa gestion des forêts domaniales et des collectivités, et sa valorisation des espaces naturels et de la ressource en bois. Les actions de l’ONF permettent en outre de prévenir les risques naturels, ce qui est indispensable à toute politique de développement de l’espace. La restauration des terrains en montagne (RTM), s’appuyant sur un parc de plus de 20 000 ouvrages de génie civil et biologique, ainsi que les actions de Défense des forêts contre les incendies (DFCI) participent également à cette politique transversale. L’action 1 œuvre également à la valorisation économique des ressources forestières et au maintien d’un tissu d’activités dans les territoires ruraux, forestiers et ultramarins. Ces interventions contribuent à la politique d’aménagement du territoire dans la mesure où les aides à la filière sont concentrées sur des territoires économiquement défavorisés, notamment certaines zones montagneuses.
 
@@ -2802,7 +2707,6 @@ Les services participant à la mise en œuvre de la politique d’aménagement d
 # Annexes
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Contribution de l'Agence nationale de la cohésion des territoires (ANCT) à l'aménagement du territoire
 
@@ -2833,7 +2737,6 @@ Parmi les programmes dédiés à la cohésion des territoires, peuvent être cit
 « Territoires d’industrie » : ciblé sur 183 territoires, ce programme répond à une double ambition économique et d’aménagement du territoire. Grâce à son fonctionnement partenarial innovant, impliquant Régions, intercommunalités, services de l’État, opérateurs et industriels, le programme a permis de construire des plans d’actions sur-mesure au sein des territoires et formaliser plus de 3820 projets. Le programme propose aux territoires labélisés une offre de services dédiée pour accompagner les Territoires d’industrie dans la mise en œuvre de leur action : le cofinancement d’un poste de chefs de projet avec les collectivités, le soutien en ingénierie et une enveloppe de financement dans le cadre du fonds vert pour soutenir des projets d’investissements productifs. La délégation aux Territoires d’industrie (co-porté ANCT-DGE) coordonne également la démarche des sites clés en main France depuis la fin de l’année 2023. Le lancement de la nouvelle phase 2023-2027 s’est accompagné d’une mise à jour complète de la carte des Territoires d’industrie. Un appel à candidatures, ouvert à tous les territoires, a ainsi été lancé entre juin et septembre 2023 permettant de retenir et labelliser in fine 183 Territoires d’industrie regroupant 632 établissements publics de coopération intercommunale (EPCI) en novembre 2023. La sélection des territoires a été réalisée en lien avec les services déconcentrés de l’État en analysant la cohérence des périmètres proposés, l’identification d’une gouvernance locale effective (portée par un binôme élu-industriel) et l’analyse des plans d’actions esquissés. Cette analyse avait pour objectif d’assurer autant que possible la dynamique de futurs territoires retenus reposant sur leur caractère opérationnel.
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 Ainsi que d’autres dispositifs que l’Agence pilote tels que le fonds de restructuration des locaux d’activité (FRLA) créé pour soutenir le tissu économique des territoires les plus fragiles, finance des actions locales de redynamisation des commerces de proximité, en prenant en charge jusqu’à 50 % des déficits d’opérations de restructuration immobilière nécessaires à l’installation de nouvelles activités. Doté de 60 M€ dans le cadre du Plan de Relance pour 2021 – 2022, il a été reconduit ensuite sur les crédits du Fonds vert, avec de nouvelles enveloppes de 23,5 M€ en 2023, de 20 M€ en 2024 et de 10,6 M€ en 2025..
 
@@ -2850,14 +2753,12 @@ Au 1er juillet 2026, l’Agence fait état de 2960 projets accompagnés depuis s
 S’agissant des catégories thématiques des projets, la majorité des accompagnements réalisés en 2025 concernent l’aménagement, l’urbanisme et l’habitat (229 projets), suivi de la catégorie développement économique (76 projets)
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 et culture, loisirs et tourisme (69 projets). Suivent ensuite les enjeux de mobilité, transports, infrastructures, numérique, santé, cohésion sociale, transition écologique et énergétiques.
 
 64 % des collectivités accompagnés sont des communes et 30 % des EPCI, parmi les communes accompagnés 72 % ont moins de 3500 habitants.
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 ## Contribution de l'Agence de l'environnement et de la maîtrise de l'énergie (ADEME) à l'aménagement du territoire
 
@@ -2888,7 +2789,6 @@ En 2026, l’Agence participe à l’instruction et à la contractualisation des
 - Déploiement, depuis 2025, à 5 régions, du dispositif PLANISOLS d’accompagnement technique et financier des démarches de planification territoriales engagées en faveur de la sobriété foncière ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Soutien à la montée en compétence des acteurs de l’aménagement durable via le MOOC ADEME – CNFPT « Villes et territoires durable » avec un parcours urbanisme durable, rafraîchissement urbain et Zéro Artificialisation Nette (ZAN).
 
@@ -2907,7 +2807,6 @@ En 2026, l’Agence participe à l’instruction et à la contractualisation des
 Une convention avec l’ANCT encadre la participation de l’ADEME au financement, à l’ingénierie et à la la gouvernance des principaux programmes nationaux d’appui aux territoires. Depuis leur lancement, l’ADEME a mobilisé près de 750 M€ au profit de territoires engagés dans Action Cœur de Ville et 665 M€ à destination des Petites Villes de Demain, principalement sur la chaleur renouvelable et sur l’ Économie circulaire et les déchets. La répartition régionale de ces financements est présentée dans les tableaux suivants :
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 ## Contribution de l'Agence nationale de l'habitat (ANAH) à l'aménagement du territoire
 
@@ -2930,7 +2829,6 @@ Le premier parcours dit « par gestes », cible les changements de mode de chauf
 - La résorption de l’habitat indigne et très dégradé : l’Anah mobilise différents moyens financiers et opérationnels en lien avec les collectivités locales pour favoriser le traitement incitatif ou coercitif.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ces deux axes d’intervention de l’Agence permettent de traiter des situations complexes, qui requièrent un degré d’expertise fort et nécessitent des moyens financiers élevés.
 
@@ -2951,7 +2849,6 @@ Mode de relations avec les collectivités Les collectivités pilotent la mise en
 Ce lien avec les collectivités s’incarne de manière plus directe dans le cadre des délégations des aides à la pierre (conventions passées pour six ans entre l’État et les collectivités délégataires) : 45 % des montants de subventions attribués dans le cadre des aides à la pierre de l’Anah sont délivrés directement par les collectivités délégataires (métropoles, EPCI et conseils départementaux). En 2025112 collectivités locales sont ainsi délégataires des aides de l’Anah, dont 83 dans le cadre d’une délégation pleine et entière (instruction des demandes, attribution et paiement des aides par les collectivités délégataires elles-mêmes), dite délégation de type 3.
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 119 -->
 
 Le pilotage du service public de rénovation de l’Habitat - France Rénov’
 
@@ -2962,7 +2859,6 @@ Depuis le 1er janvier 2024, les missions d’accompagnement sont par ailleurs é
 Chiffres clés et répartition régionale des aides en 2025 (Anah, édition 2025)
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 121 -->
 
 - En 2025, les aides de l’Anah ont permis de rénover 379 428 logements dont
 
@@ -2981,7 +2877,6 @@ Chiffres clés et répartition régionale des aides en 2025 (Anah, édition 2025
 Le programme Action Cœur de Ville (ACV) s’adresse en priorité à ces villes moyennes « pôles d’attractivité », hors du périmètre des métropoles, dans lesquelles une action de redynamisation du cœur de ville est nécessaire, soit pour éviter de dégrader la situation du centre-ville, soit pour corriger une situation de difficultés sur le plan de l’offre de logements, du commerce, de l’attractivité, des services, etc. (cas majoritaire). Le programme ACV concernait initialement 222 territoires, soit 234 villes ou binômes de villes sélectionnés le 26 mars 2018 par le Comité national de pilotage ACV sur proposition du ministre pour la période 2018 – 2022. Le programme ACV a été prolongé fin 2022 par le Gouvernement pour une nouvelle période 2023 – 2026 avec comme fil conducteur la sobriété foncière et l’adaptation au changement climatique. A noter qu’une dizaine de nouvelles villes a intégré le dispositif, portant ainsi à 244 le nombre de villes lauréates du programme ACV. La prolongation du programme ACV pour un troisième volet sur la période 2027-2033 a été annoncée par la ministre Françoise Gatel au 1er semestre 2026.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’Anah agit afin d’accompagner la transition écologique des territoires en soutenant les propriétaires du parc privé dans le financement des travaux d’amélioration de leur logement (rénovation énergétique, adaptation au handicap, lutte contre l’habitat indigne), et en soutenant les collectivités en matière d’ingénierie.
 
@@ -3024,7 +2919,6 @@ Dans ce cadre, l’Anah accompagne les collectivités territoriales en cofinanç
 Le plan France ruralités, annoncé le 15 juin 2023 et entré en vigueur en 2024, vise à répondre de manière adaptée aux besoins des territoires ruraux. Ce plan découle d’une démarche d’évaluation et de bilan lancée depuis juillet 2022 autour de l’Agenda rural. Dans le cadre de ce programme, l’Anah a mis en place en 2024 un nouveau dispositif pour lutter contre la vacance des logements en milieu rural. La prime de sortie de vacance, en vigueur depuis avril 2024, vise ainsi à inciter les propriétaires bailleurs à rénover et remettre sur le marché des logements inoccupés. Un dispositif qui représente un levier significatif pour répondre aux besoins de logement tout en limitant l’artificialisation des sols. Tout le droit commun de l’Anah est également à disposition des territoires ruraux et s’adapte facilement à ces territoires : ainsi les clauses-types d’OPAH-RU ont par exemple été mises à jour par le Conseil d’administration de l’Anah en décembre 2025 pour mieux expliciter la manière dont elles peuvent être saisies par des territoires ruraux, notamment sur les sujets de traitement de la vacance ou de l’habitat indigne. En 2025, 42 % des aides distribuées par l’Anah portaient sur des logements rénovés en bassin de vie rural.
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 123 -->
 
 ##### Chiffres clés (au 31 décembre 2025, depuis le lancement du programme en avril 2024)
 
@@ -3085,17 +2979,14 @@ Le plan France ruralités, annoncé le 15 juin 2023 et entré en vigueur en 2024
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Source infocentre Anah
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 125 -->
 
 ## Contribution de la banque des territoires (BDT) à l'aménagement du territoire
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Contribution du Centre d'études et d'expertise sur les risques, l'enrionnement, la mobilité et l'aménagement (CEREMA) à l'aménagement du territoire
 
@@ -3138,7 +3029,6 @@ Pour l’année 2025, le Cerema a programmé une dotation globale de 13 millions
 - Revitalisation commerciale et renforcement de l’attractivité des centralités urbaines et bassins de vie.
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 127 -->
 
 - Promotion de la « ville productive » par le maintien d’activités artisanales et industrielles en milieu urbain et l’intensification des usages fonciers.
 
@@ -3177,7 +3067,6 @@ Programme Villages d’Avenir Inscrit dans le plan France Ruralités 2023-2027 (
 Programme Action Cœur de Ville (ACV2)
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Sur la période 2024-2026, le Cerema a soutenu la transition écologique des villes moyennes sur 4 axes : adaptation au changement climatique, sobriété foncière (finalisation des démarches Territoires Pilotes de Sobriété Foncière), nature en ville et mobilités décarbonées. En 2025, le Cerema a finalisé le suivi de 53 territoires et lancé l’accompagnement de 36 nouvelles collectivités, tout en animant des webinaires de montée en compétences.
 
@@ -3227,7 +3116,6 @@ Total régional SCSP 2025 5 776
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 129 -->
 
 Pour 2026, la prévision issue de la programmation est de 14,7 M€ de SCSP, répartie entre 7 M€ pour le national et 7,8 M€ pour le régional,
 
@@ -3265,7 +3153,6 @@ Total régional SCSP 2026 prog 7 763
 Pour 2027, la programmation initiale n’a pas encore fait l’objet d’un cadrage quantitatif. Les programmes nationaux portés par l’ANCT seront soumis à l’évolution des orientations de l’État en matière d’aménagement du territoire. Par ailleurs des discussions sont en cours sur une plus forte territorialisation de l’expertise du Cerema, sur le modèle du déploiement des directeurs de projets Villages d’avenir.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Contrats de plan Etat-Régions (2015-2020)
 
@@ -3310,7 +3197,6 @@ La présentation de l’exécution des CPER et CPIER 2015-2020 à fin 2020 doit 
 - la prolongation des volets mobilité multimodale des CPER 2015-2020 jusqu’en 2022. Elle doit permettre de réaliser l’ensemble des opérations d’infrastructures de transports inscrites dans les CPER 2015-2020. Les avenants signés avec chaque conseil régional ont également permis d’actualiser le contenu du volet mobilité multimodale et d’intégrer les crédits du plan France relance afin d’accélérer la réalisation des projets.
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 131 -->
 
 L’État a contractualisé (hors ANRU) 13,7 milliards d’euros dans les CPER et CPIER métropolitains 2015-2020. Considérant le volet mobilité multimodale prolongé jusqu’au 31 décembre 2022, le taux d’engagement des autorisations d’engagement (AE) de cette génération de CPER à fin 2022 est de 93 %, soit près de 12,8 milliards d’euros d’AE.
 
@@ -3333,7 +3219,6 @@ CPER métropolitains et CPIER de fleuve et de massif 2015-2020, données d’ex�
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Contrat de plan Etat-Région (2021-2027)
 
@@ -3369,12 +3254,10 @@ Le tableau ci-dessous présente l’état d’engagement et de paiement des cré
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 133 -->
 
 Au titre du pilotage interministériel des CPER et des CPIER, la DGCL a déployé un outil de suivi et d’évaluation de ces contrats, dénommé « Contrats-Territoires ». Ouvert en juin 2023 aux services de l’État, et progressivement enrichi, il permet de partager entre acteurs des données sur l’aménagement du territoire et les investissements publics. Le tableau ci-dessus en est issu. Des fonctionnalités évaluatives et de suivi qualitatif des contrats ont été déployées à l’été 2025. Elles appuieront la démarche d’évaluation des CPER.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Contrats de relance et de transition écologique
 
@@ -3411,7 +3294,6 @@ o régional : SGAR, DREAL, SG COP…; o départemental : (préfectures, sous-pr�
 - La production de documents méthodologiques, de canevas indicatifs et de cartographies disponibles sur le site de l’ANCT : https ://anct.gouv.fr/programmes-dispositifs/contrats-pour-la-reussite-de-la-transition-ecologique/ressources - L’accompagnement en ingénierie :
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 135 -->
 
 o Pour l’élaboration des contrats : plus de 460 territoires sont accompagnés dans l’élaboration de leur CRTE soit par l’ANCT (384 prestations via le marché national d’ingénierie ou par subvention), 64 par le Cerema (64 interventions cofinancées par l’ANCT) ou par l’ADEME (110 contrats d’objectif territorial) ;
 
@@ -3420,12 +3302,10 @@ o Pour la mise en œuvre d’actions prévues dans le cadre des CRTE, en fonctio
 - La mise en place d’une base de données nationale commune pour le suivi des actions des CRTE.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Ventilation des fonds européens
 
 <!-- p. 137 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 137 -->
 
 ## Programmation européenne 2021-2027
 
@@ -3522,7 +3402,6 @@ L’accord de partenariat entre la Commission européenne et la France a été a
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 139 -->
 
 En millions d’euros
 

@@ -62,7 +62,6 @@ l’IGF
 ##### SEPTEMBRE 2026 –
 
 <!-- p. 5 -->
-<!-- entete-page: Rapport -->
 
 ### SYNTHÈSE
 
@@ -83,7 +82,6 @@ La mission a également étudié l’effet de plusieurs autres scénarios, d’u
 [^1]: 1 « Revue de dépenses sur les affections de longue durée », 2023, Igas-Igf
 
 <!-- p. 6 -->
-<!-- entete-page: Rapport -->
 
 La mission souligne que ces travaux de chiffrage du BS n’épuisent pas les options possibles et que de nombreux paramètres du bouclier sanitaire devront faire l’objet d’une étude plus précise, en particulier s’agissant du BS proportionnel au revenu. L’articulation de ce dernier avec les contrats collectifs pose notamment des questions juridiques et opérationnelles non résolues. Une des limites des chiffrages réalisés tient par ailleurs à la difficulté à estimer l’impact des scénarios sur le marché des organismes complémentaires, le montant des primes et sur le comportement des assurés. Enfin, l’ensemble de ces scénarios nécessiterait un délai de mise en place estimé à au moins trois ans.
 
@@ -133,7 +131,6 @@ Enfin, la mission a chiffré l’impact d’une suppression des avantages socio-
 3.1. Le coût des avantages fiscaux et sociaux applicables aux contrats santé collectif est mal connu .................................................................................................................................. 26 3.2. La « réinjection » des gains pour les finances publiques d’une suppression de tout ou partie de ces avantages pourrait rapporter entre 3 et 8 points de TSA . 29
 
 <!-- p. 9 -->
-<!-- entete-page: Rapport -->
 
 ### INTRODUCTION
 
@@ -156,7 +153,6 @@ Les membres de la mission sont Mme Émilie Fauchier-Magnan, inspectrice des affa
 Pour la réalisation des chiffrages, la mission a bénéficié du concours constant des équipes de la direction de la recherche, des études, de l’évaluation et des statistiques (Drees), en particulier M. Alexandre Fauchon et M. Odran Bonnet, qu’elle remercie.
 
 <!-- p. 10 -->
-<!-- entete-page: Rapport -->
 
 #### 1. Le « bouclier sanitaire »
 
@@ -181,7 +177,6 @@ L’analyse de la distribution des restes à charge révèle ainsi qu’une majo
 [^3]: 3 Source : rapport IGF-Igas relatif aux affections de longue durée.
 
 <!-- p. 11 -->
-<!-- entete-page: Rapport -->
 
 Graphique 1 : Distribution des restes à charge annuels après l’AMO pour les assurés en ALD et
 
@@ -216,7 +211,6 @@ Dans plusieurs pays étrangers (Allemagne, Belgique, Suède), le bouclier sanita
 [^4]: 4 Cf. notamment le rapport IGF-IGAS relatif aux affections de longue durée, 2024.
 
 <!-- p. 12 -->
-<!-- entete-page: Rapport -->
 
 Il se distingue du dispositif de franchise à la base (qui consiste à décaler l’intervention de la prise en charge par l’assurance à un seuil de dépenses cumulées)5 par le fait qu’en-deçà du plafond, l’assuré ne prend pas en charge ses dépenses au premier euro : les règles actuelles de prise en charge des dépenses par l’AMO restent en vigueur. Il n’a donc un effet direct sur le reste à charge AMO que pour les derniers déciles des assurés (en fonction du niveau du bouclier défini). Si le principe du bouclier sanitaire est simple, les scénarios d’application peuvent porter sur des dispositifs et des périmètres très variés :
 
@@ -247,7 +241,6 @@ Conséquence de la variété des scénarios possibles, les objectifs d’un bouc
 [^6]: 6 Un reste à charge est dit « catastrophique » lorsqu’il représente plus de 40 % de la « capacité à payer pour des soins et services de santé », cette capacité étant définie comme la consommation totale du ménage à laquelle on soustrait un montant permettant de définir les besoins essentiels.
 
 <!-- p. 13 -->
-<!-- entete-page: Rapport -->
 
 - quand il conduit à supprimer le dispositif ALD ou à simplifier le calcul des tickets modérateurs, il constitue une simplification des modalités de remboursement de l’AMO et des simplifications en gestion pour l’assurance maladie.
 
@@ -289,7 +282,6 @@ Le statut d’affection chronique est octroyé pour deux ans, puis renouvelable 
 [^7]: 7 Il s’agit de « l’intervention forfaitaire pour malades chroniques ». Les patients ont droit à cette aide forfaitaire au cours d’une année civile (1) si la part à la charge de l’assuré dans le coût des prestations de santé (i.e. le ticket modérateur) s’élevait à 450 € par an au cours de cette année civile et au cours de l'année civile précédente ; et (2) si le patient se trouve dans une situation de dépendance au cours de cette année civile (par exemple, le patient a séjourné dans un hôpital pendant une durée totale de 120 jours au moins au cours de l'année civile concernée et de l’année précédente, ou a été admis six fois au moins durant cette même période).
 
 <!-- p. 14 -->
-<!-- entete-page: Rapport -->
 
 Source : Mission, à partir du rapport IGF-IGAS relatif aux affections de longue durée.
 
@@ -310,7 +302,6 @@ Sur la période récente, deux nouvelles études ont conçu et chiffré des scé
 [^10]: 10 Annexe A2 du rapport Quatre scénarios polaires d’évolution de l’articulation entre Sécurité sociale et assurance maladie complémentaire, 2022.
 
 <!-- p. 15 -->
-<!-- entete-page: Rapport -->
 
 Le rapport IGF-IGAS de 2024 a étudié la mise en place d’un plafonnement annuel du RAC opposable applicable en ville et à l’hôpital, à l’exception des dépenses d’équipements des dispositifs du 100 % Santé (audioprothèse, dentaire, optique). Ce scénario simulait la suppression du régime ALD dans son ensemble. En revanche, elle n’a pas pu simuler de scénario créant un plafond modulé selon les revenus, du fait de la base de données utilisée. Elle n’a pas produit de statistiques sur les RAC après intervention de l’AMC et les montants des primes d’AMC.
 
@@ -340,7 +331,6 @@ La DG Trésor a étudié un scénario d’évolution structurelle du dispositif 
 [^11]: 11 Les chiffrages réalisés par la DG Trésor ne seront pas présentés dans cette annexe, ceux-ci ayant été menés avant la détection par la Drees d’une erreur dans les données mises à disposition pour établir les chiffrages sous-jacents à la revue de dépenses relative aux ALD. La correction de cette erreur conduit à réviser fortement à la hausse l’impact sur les finances publiques des différents scénarios analysés à l’époque.
 
 <!-- p. 16 -->
-<!-- entete-page: Rapport -->
 
 ###### 1.1.3. Les scénarios étudiés par la mission permettent d’actualiser certains travaux récents et surtout de modéliser un bouclier sanitaire fonction du revenu du ménage
 
@@ -378,7 +368,6 @@ Dans l’ensemble des chiffrages des scénarios, la complémentaire santé solid
 [^12]: 12 Bénéficiaires d’une ALD.
 
 <!-- p. 17 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p017-t071 pages=17 -->
 | Scé-nario |  | Montant du bouclier | TM |  | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › bALD12 dont le | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › bALD dont le RAC baisse | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › Non ALD dont le RAC baisse | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › Non ALD dont le | Gain pour |
@@ -401,7 +390,6 @@ Cependant, dans certaines configurations, les primes collectées par les OC peuv
 À titre d’exemple, si les dépenses de l’AMO augmentent sur des postes obligatoirement pris en charge par le CSR, mais ne baissent pas dans la même proportion sur des postes non obligatoirement pris en charge par ce contrat, le montant des primes collectées peut baisser (cf. tableau 3).
 
 <!-- p. 18 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p018-t089 pages=18 -->
 - **Titre** : Tableau 3 : Partage des dépenses entre AMO, OC et ménages
@@ -432,7 +420,6 @@ L’annexe I présente l’ensemble des hypothèses retenues pour le chiffrage d
 - dans chacun de ces scénarios, les pertes et gains par classe d’âge sont également similaires : les ménages dont la personne la plus âgée a entre 60 et 79 ans voient leur RAC AMO moyen augmenter d’une trentaine d’euros, tandis que les plus de 80 ans voient leur RAC baisser d’environ 90 € ; l’effet est très faible pour les autres classes d’âge ;
 
 <!-- p. 19 -->
-<!-- entete-page: Rapport -->
 
 - enfin, le scénario 3 a, par construction, un effet redistributif fort : le RAC AMO des ménages du premier décile baisserait en moyenne de 39 €, tandis que celui des ménages du dixième décile augmenterait de 64 € (cf. graphique 2 et graphique 3).
 
@@ -447,7 +434,6 @@ Le scénario 2, qui prévoit un plafond spécifique pour les personnes en ALD, c
 Source : INES-OMAR 2023 (DREES) ; Calculs : pôle Science des données de l’IGF.
 
 <!-- p. 20 -->
-<!-- entete-page: Rapport -->
 
 Graphique 4  : Synthèse des variations des RAC AMO après réforme, scénario 2
 
@@ -466,7 +452,6 @@ Avec cette méthode, les résultats des deux scénarios centraux (scénario 1 et
 - pour le scénario 1, la variation du montant des primes suit globalement la variation du RAC AMO par classe d’âge. Une très légère baisse est constatée pour tous les déciles de revenus. En revanche, la variation à la hausse du RAC AMO pour les bALD n’est pas répercutée sur les primes, les complémentaires ignorant, dans le modèle, la situation de santé de l’assuré (cf. graphique 5). La variation des RAC après intervention de l’AMC est faible pour toutes les catégories de population considérées (au maximum de 20 € annuels, pour les profils ALD, cf. annexe I, graphique 9) ;
 
 <!-- p. 21 -->
-<!-- entete-page: Rapport -->
 
 - pour le scénario 3, la variation du montant des primes présenterait globalement le même profil que celle du scénario 1, par classe d’âge et par statut ALD. En revanche, du fait de la mise en place d’un bouclier sanitaire, l’évolution du montant des primes serait fortement corrélée au revenu, avec une augmentation particulièrement forte pour le dernier décile (cf. graphique 6). Les variations des RAC AMC seraient, de la même manière que pour le scénario précédent, faibles (au maximum d’une quinzaine d’euros annuels, cf. annexe I, graphique 23).
 
@@ -481,7 +466,6 @@ Les effets des autres scénarios sur le montant des primes et des RAC AMC sont p
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 22 -->
-<!-- entete-page: Rapport -->
 
 ##### 1.2. Les travaux réalisés par la mission n’épuisent pas les options possibles et les caractéristiques et l’impact d’un bouclier sanitaire devront faire l’objet d’une instruction complémentaire
 
@@ -506,7 +490,6 @@ Source : Insee.
 [^13]: 13 En Allemagne ou en Suède.
 
 <!-- p. 23 -->
-<!-- entete-page: Rapport -->
 
 Ainsi, pourrait être utilisée la base fiscale (revenu fiscal de référence), qui présente l’avantage d’être sans doute la mieux connue des assurés, et qui est par ailleurs utilisée pour le calcul de plusieurs prestations (comme les prestations familiales). Alternativement, une base ressources plus exhaustive, davantage inspirée des minima sociaux (C2S, RSA) pourrait être utilisée. Le choix entre ces options n’est pas évident. Il peut paraître cohérent, s’agissant d’une politique de santé, de retenir une base ressources correspondant à une prestation de santé comme la C2S ; cette base ressources est également plus « contemporaine » que la base fiscale, qui porte sur les revenus N-2. D’un autre côté, le choix d’une base fiscale peut paraître plus lisible, car celle-ci est mieux connue de la population dans son ensemble.
 
@@ -524,7 +507,6 @@ Source : Mission, à partir des articles R. 861-2 et suivants du code de la séc
 Quoi qu’il en soit, la mise en place d’un bouclier sanitaire ne devrait pas conduire à créer une nouvelle base ressources, mais à s’appuyer sur l’une des bases existantes.
 
 <!-- p. 24 -->
-<!-- entete-page: Rapport -->
 
 Par ailleurs, le périmètre des dépenses incluses dans le bouclier sanitaire devra être déterminé. La question se pose notamment pour des dépenses aujourd’hui largement prises en charge par les OC, notamment les équipements relevant du 100 % Santé ou les dépassements d’honoraires. Dans le cadre de ses chiffrages, la mission a retenu l’exclusion des dépassements d’honoraires, des médicaments remboursés à 15 et à 30 %, les remboursements des cures thermales, et, pour les équipements du 100 % Santé, le strict périmètre de la base de remboursement de la Sécurité sociale, soit un montant inférieur aux dépenses obligatoirement prises en charge par les OC dans le cadre du contrat responsable. D’autres options ont été écartées. En particulier :
 
@@ -547,7 +529,6 @@ L’impact de la mise en œuvre d’un bouclier sanitaire sur le périmètre d�
 [^16]: 16 En particulier l’indice d’évolution des prix à la consommation hors tabac, défini à l’article L. 161-25 du code de la sécurité sociale, et sur lequel sont indexés les montants et le cas échéant les barèmes d’un grand nombre de prestations de sécurité sociale (pensions de base, prestations familiales notamment).
 
 <!-- p. 25 -->
-<!-- entete-page: Rapport -->
 
 Le modèle d’estimation des RAC après AMC employé par la mission comprend des fragilités, évoquées supra et détaillées dans l’annexe I, encadré 1. Ce modèle n’intègre donc pas d’éventuels changements plus structurels dans les comportements des complémentaires face à un nouveau dispositif, notamment en termes d’offre de garanties proposées, ni dans les comportements des assurés (cf. infra).
 
@@ -568,7 +549,6 @@ La tarification en fonction du revenu n’est pas une pratique entièrement nouv
 Cependant, le cadre juridique a considérablement évolué depuis 2007 s’agissant des contrats collectifs : l’ANI de 2013, entré en vigueur en 2016, rend obligatoire la souscription d’un contrat collectif par les salariés ainsi que sa prise en charge partielle par l’employeur. L’accord interministériel du 6 mars 2022 a, de même, rendu obligatoire la souscription à un contrat collectif pour les fonctionnaires de l’État, obligation en vigueur depuis le 1er janvier 2026. Dans ce cadre, c’est au niveau de l’employeur ou de la branche que le contenu et le prix du contrat sont négociés.
 
 <!-- p. 26 -->
-<!-- entete-page: Rapport -->
 
 Les effets de la mise en place d’un bouclier modulé selon le revenu modifieraient profondément les conditions de négociation des contrats collectifs : en effet, l’assureur aurait besoin de connaitre le niveau de revenu des salariés de la branche ou de l’entreprise pour tarifer ses prestations. Or, l’employeur ne connaît pas aujourd’hui l’intégralité des ressources du salarié et a fortiori de son foyer. On peut à cet égard souligner qu’une problématique similaire avait été soulevée pour la mise en place du prélèvement à la source de l’impôt sur le revenu : afin de préserver la confidentialité de leurs revenus vis-à-vis de l’employeur, les salariés peuvent ainsi choisir de se voir appliquer un taux par défaut sur la seule base du montant de leur salaire17. Si l’administration fiscale connaît l’intégralité des ressources du salarié et peut ainsi lui appliquer directement un solde à payer, il paraît en revanche beaucoup moins acceptable que les OC bénéficient d’un droit à disposer de l’ensemble des informations de revenu des salariés bénéficiaires d’un contrat collectif. Il existe donc une forte incertitude sur les modalités de mise en place de ce dispositif pour les contrats collectifs.
 
@@ -591,7 +571,6 @@ La création d’un nouveau référentiel dans le système d’information de la
 [^17]: 17 Article 204 H du code général des impôts, IV.
 
 <!-- p. 27 -->
-<!-- entete-page: Rapport -->
 
 Le plafond variable en fonction du revenu pose des difficultés supplémentaires, et notamment l’absence de peuplement du dispositif de ressources mensuelles (DRM), à date, avec l’ensemble des revenus (il manque notamment à ce jour les travailleurs indépendants et les conjoints collaborateurs), même si celui-ci s’enrichira dans les prochaines années. Il restera par ailleurs des revenus exclus, comme ceux issus du capital, ainsi que les pensions alimentaires, par exemple.
 
@@ -618,7 +597,6 @@ Quelle que soit l’option retenue, ce scénario pose la question des équilibre
 À l’inverse, ce transfert peut n’être pas compensé : il s’inscrit alors dans une trajectoire de limitation de la hausse des dépenses de l’AMO.
 
 <!-- p. 28 -->
-<!-- entete-page: Rapport -->
 
 Encadré 5 : La taxe de solidarité additionnelle (TSA)
 
@@ -645,7 +623,6 @@ En deuxième lieu, un décroisement accroîtrait la lisibilité du système pour
 [^19]: 19 À titre d’exemple, l’optique, qui représente un enjeu financier de 300 M€ pour l’AMO, n’est par construction pas un enjeu prioritaire pour la lutte contre la fraude à l’AMO.
 
 <!-- p. 29 -->
-<!-- entete-page: Rapport -->
 
 - une réforme allant vers un décroisement total des paniers de soins serait très difficilement acceptable par les professionnels de santé, qui souhaitent tous continuer à bénéficier d’une prise en charge AMO, même minoritaire ;
 
@@ -668,7 +645,6 @@ De nombreux systèmes de santé s’appuient sur une architecture combinant assu
 [^20]: 20 « Les réseaux de soins », Igas, 2017.
 
 <!-- p. 30 -->
-<!-- entete-page: Rapport -->
 
 Parmi les pays de l’OCDE, le Canada, l’Autriche, Israël, l’Italie ou les Pays-Bas présentent ainsi un modèle de santé où certains paniers de soins sont entièrement à la charge des assurances privées facultatives21.
 
@@ -708,7 +684,6 @@ Certains systèmes de santé excluent davantage de prestations du panier de soin
 [^23]: 23 Source : Commonwealth fund.
 
 <!-- p. 31 -->
-<!-- entete-page: Rapport -->
 
 Le calcul de ces différents scénarios a été réalisé sur la base des dépenses de santé reconstituées à partir de la base INES-OMAR de la Drees, hors du champ de la C2S, dans la mesure où les décroisements simulés ne concerneraient pas les bénéficiaires de cette prestation24. Le graphique ci-dessous résume le poids de l’AMO et de l’AMC dans seize postes de santé reconstitués à partir d’INES-OMAR.
 
@@ -727,7 +702,6 @@ Ce scénario se justifie par le fait que les OC sont, sur ces trois postes de so
 [^24]: 24 Les soins relevant du panier « décroisé » resteraient ainsi pris en charge à 100 %, sur le panier de soins de la C2S.
 
 <!-- p. 32 -->
-<!-- entete-page: Rapport -->
 
 Deux options peuvent être retenues :
 
@@ -766,7 +740,6 @@ Alternativement, il pourrait être décidé de ne transférer que les dépenses 
 Ces dépenses représentent 11 Md€ dans le modèle INES-OMAR pour l’AMO et l’AMC, dont 1,6 Md€ pris en charge par l’AMO, et 9,4 Md€ par l’AMC. Le décroisement reviendrait ainsi à transférer 1,6 Md€ vers les OC.
 
 <!-- p. 33 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p033-t101 pages=33 -->
 - **Titre** : Tableau 6  : Remboursements dans le cadre du scénario
@@ -798,7 +771,6 @@ Le décroisement simulé se traduirait ainsi par un transfert de 5,1 Md € vers
 [^25]: 25 La mission a également simulé un transfert vers l’AMC des dépenses de transports sanitaire uniquement pour les patients hors dispositif ALD estimées à 500 M €. Ce scénario reviendrait toutefois à créer un déséquilibre en défaveur de l’AMO et n’est ainsi pas détaillé dans cette note.
 
 <!-- p. 34 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p034-t101 pages=34 -->
 - **Titre** : Tableau 7  : Remboursements dans le cadre du scénario 2
@@ -837,7 +809,6 @@ Les primes d’assurance financées par les actifs (salariés et indépendants) 
 [^26]: 26 La part patronale n’est en revanche plus exclue de l’assiette de l’IR depuis la loi de finances pour 2015.
 
 <!-- p. 35 -->
-<!-- entete-page: Rapport -->
 
 On peut noter que cette dernière exemption est applicable à l’ensemble des contrats d’assurance souscrits au titre de la protection sociale complémentaire (PSC) en entreprise, c’est-à-dire aux contrats de prévoyance et aux contrats santé, et est conditionnée, en matière de contrats de santé, au fait que le contrat souscrit soit solidaire et responsable27.
 
@@ -871,7 +842,6 @@ Sur des données 2017, la Drees estimait ainsi que les aides aux contrats des in
 [^30]: 30 Source : Drees, Impact des assurances complémentaires santé et des aides socio-fiscales à leur souscription sur les inégalités de niveau de vie, 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: Rapport -->
 
 Graphique 8 : Distribution de l’ensemble des aides à la complémentaire santé par ménage et
 
@@ -900,7 +870,6 @@ Plus récemment, le rapport IGAS relatif à la protection sociale complémentair
 [^33]: 33 Ibidem.
 
 <!-- p. 37 -->
-<!-- entete-page: Rapport -->
 
 ##### 3.2. La « réinjection » des gains pour les finances publiques d’une suppression de tout ou partie de ces avantages pourrait rapporter entre 3 et 8 points de TSA
 
@@ -968,7 +937,6 @@ Adrien Charlet
 # Plafonnement du reste à charge
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe I 1 -->
 
 ### SOMMAIRE
 
@@ -1012,12 +980,10 @@ Adrien Charlet
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 2 Annexe I -->
 
 3.6. Ticket modérateur unique de 15 % et bouclier sanitaire de 2 000 € ..................... 52 3.6.1. Analyse par âge ..................................................................................................................... 52 3.6.2. Par niveau de vie ................................................................................................................... 53 3.6.3. Par statut ALD ........................................................................................................................ 54 3.6.4. Dispersion des RAC AMO après réforme..................................................................... 57 3.6.5. RAC AMC et primes ............................................................................................................... 58 3.7. Ticket modérateur unique de 25 % et bouclier sanitaire de 750 € ......................... 60 3.7.1. Analyse par âge ..................................................................................................................... 60 3.7.2. Par niveau de vie ................................................................................................................... 61 3.7.3. Par statut ALD ........................................................................................................................ 62 3.7.4. Dispersion des RAC AMO après réforme..................................................................... 65 3.7.5. RAC AMC et primes ............................................................................................................... 66 3.8. Ticket modérateur unique de 40 % et bouclier sanitaire de 460 € ......................... 68 3.8.1. Analyse par âge ..................................................................................................................... 68 3.8.2. Par niveau de vie ................................................................................................................... 69 3.8.3. Par statut ALD ........................................................................................................................ 70 3.8.4. Dispersion des RAC AMO après réforme..................................................................... 74 3.8.5. RAC AMC et primes ............................................................................................................... 74
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe I 1 -->
 
 #### 1. Hypothèses retenues dans le cadre des simulations
 
@@ -1052,7 +1018,6 @@ Dans le cas des patients en ALD qui ne sont pas reportés vers un autre motif d�
 [^1]: 1 Pour les actes dépassant un certain tarif, le ticket modérateur est remplacé par une participation forfaitaire de 32 €.
 
 <!-- p. 48 -->
-<!-- entete-page: 2 Annexe I -->
 
 - pour les passages aux urgences : acquittement du forfait urgence défini au niveau national, à taux plein ;
 
@@ -1081,7 +1046,6 @@ La mission rappelle que les dépenses de santé sont intrinsèquement liées à 
 [^5]: 5 https://drees.solidarites-sante.gouv.fr/sites/default/files/2024-09/DM18.pdf
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe I 3 -->
 
 Graphique 1 : Dépenses de santé totales en fonction de l’âge et du statut ALD
 
@@ -1118,7 +1082,6 @@ Le reste à charge après remboursements de l’assurance maladie obligatoire (R
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 4 Annexe I -->
 
 Il permet également de distinguer les RAC AMO en fonction de la présence ou non d’une ALD chez un individu. Chez les individus présentant au moins un remboursement pour motif d’ALD les RAC AMO observés correspondent principalement aux dépenses de santé sans lien avec l’ALD exonérante.
 
@@ -1151,7 +1114,6 @@ En ventilant les dépenses de ces grands consommants non bénéficiaires du rég
 [^6]: 6 https://drees.shinyapps.io/depenses_et_rac/
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe I 5 -->
 
 Graphique 3 : RAC AMO moyen par poste de soin en fonction du niveau de RAC AMO (non bénéficiaires ALD)
 
@@ -1172,7 +1134,6 @@ Au final, le modèle permet d’estimer la répartition des dépenses de santé 
 [^8]: 8 https://drees.solidarites-sante.gouv.fr/sites/default/files/2024-09/DM18.pdf, tableau 16
 
 <!-- p. 52 -->
-<!-- entete-page: Annexe I 6 -->
 
 <!-- tableau id=p052-t089 pages=52 -->
 - **Titre** : Tableau 2 : Répartition des dépenses de santé, Ines-Omar 2019 et 2023
@@ -1204,7 +1165,6 @@ Afin de comparer les situations pré et post réforme, la mission a simulé les 
 [^9]: 9 Dérembourser des soins pour maîtriser la dépense de santé : qui paie ? Les dossiers de la DREES n°135.
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe I 7 -->
 
 Concernant les recettes de la TSA l’hypothèse est faite qu’elles varient selon la formule suivante : 𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉 𝑇𝑇𝑇𝑇𝑇𝑇= 𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉 𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝∗13,27 % (13,27 % correspondant au taux de TSA appliqué aux contrats solidaires et responsables, qui représentent la très grande majorité des contrats de complémentaire santé).
 
@@ -1219,7 +1179,6 @@ L’INSEE retient la définition suivante : « Le niveau de vie est égal au rev
 Le niveau de vie est calculé à l’échelle du ménage, tous les individus du même ménage disposent ainsi du même niveau de vie. Dans le cadre des simulations mettant en place un bouclier sanitaire proportionnel au niveau de vie tous les individus d’un même ménage se voient ainsi affecter un bouclier individuel de même niveau.
 
 <!-- p. 54 -->
-<!-- entete-page: 8 Annexe I -->
 
 #### 3. Mise en place d’un bouclier sanitaire - synthèse des résultats
 
@@ -1251,7 +1210,6 @@ Les différents scénarios simulés conduisent à des répartitions des dépense
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe I 9 -->
 
 Les ménages peuvent voir leurs primes d’assurance varier substantiellement. Cette différence entre les primes moyennes acquittées constitue une différence majeure entre les scénarios, y compris lorsque la part des dépenses à la charge des ménages (RAC AMC) est stable.
 
@@ -1280,7 +1238,6 @@ Il faut en effet tenir compte de la structure de la consommation de soins et des
 Si dans le même temps ces hausses de remboursements AMO ne sont pas contrebalancées par des baisses équivalentes sur d’autres postes obligatoirement pris en charge par les contrats solidaires et responsables, alors les OC peuvent être amenés à devoir rembourser moins de dépenses de santé qu’avant réforme (entrainant alors une baisse des primes collectées).
 
 <!-- p. 56 -->
-<!-- entete-page: 10 Annexe I -->
 
 ##### 3.1. Bouclier sanitaire unique à isocoût pour l’AMO, sans plafond personnalisé pour les personnes en ALD (740 €)10
 
@@ -1307,7 +1264,6 @@ La mise en place du bouclier sanitaire entrainerait, à l’échelle agrégée, 
 [^10]: 10 5 M€ d’économies pour l’AMO
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe I 11 -->
 
 Graphique 5 : Répartition des gains et pertes par tranche d’âge (scénario à isocoût pour l’AMO, bouclier fixe)
 
@@ -1342,7 +1298,6 @@ Tableau 5 : Variation des RAC AMO après réforme par âge (scénario à isocoû
 Le bouclier sanitaire aurait pour effet d’augmenter les RAC AMO des personnes présentes dans les ménages les plus modestes (cf. graphique 6). Au sein des ménages les plus aisés, les RAC AMO diminueraient en moyenne. Cet effet peut s’expliquer par le fait que les foyers modestes comptent davantage de bénéficiaires ALD.
 
 <!-- p. 58 -->
-<!-- entete-page: Annexe I 12 -->
 
 Graphique 6 : Répartition des gains et pertes par dixièmes de niveau de vie (scénario à isocoût pour l’AMO, bouclier fixe)
 
@@ -1374,7 +1329,6 @@ Tableau 6 : Variation du RAC AMO après réforme par niveau de vie (scénario à
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe I 13 -->
 
 ###### 3.1.3. Analyse en fonction du statut ALD (bénéficiaire ou non)
 
@@ -1417,7 +1371,6 @@ Tableau 8 : 5 catégories de bénéficiaires ALD les plus négativement impacté
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: Annexe I 14 -->
 
 Graphique 7 : Nombre de bénéficiaires du régimes ALD qui verraient leur RAC AMO augmenter par tranche d’âge et dixième de niveau de vie (scénario à isocoût pour l’AMO, bouclier fixe)
 
@@ -1438,7 +1391,6 @@ Chez les consommateurs de soins qui ne bénéficient pas du régime ALD, les ind
 Le nombre d’individus gagnants en cas de réforme resterait toutefois modéré : 2,2 millions de consommants pour 1,5 Md€ de dépenses supplémentaires pour l’AMO, soit un gain moyen de 690 € par individu.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe I 15 -->
 
 <!-- tableau id=p061-t101 pages=61 -->
 - **Titre** : Tableau 9 : Variation du RAC AMO chez les individus ne bénéficiant pas du régime ALD en 2023 (scénario à isocoût pour l’AMO, bouclier fixe)
@@ -1485,7 +1437,6 @@ Tableau 10 : Dépenses et RAC AMO par poste de soin (scénario à isocoût pour 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 16 Annexe I -->
 
 ###### 3.1.5. RAC AMC et primes
 
@@ -1514,7 +1465,6 @@ Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IG
 [^11]: 11 A l’inverse des informations sur les RAC AMO ou RAC AMC qui sont individualisables dans INES-OMAR les informations sur les primes doivent être considérées à l’échelle du ménage.
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe I 17 -->
 
 <!-- tableau id=p063-t101 pages=63 -->
 - **Titre** : Tableau 12 : Variation des primes d’assurance par ménage (scénario à isocoût pour l’AMO, bouclier fixe)
@@ -1540,7 +1490,6 @@ fixe)
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 64 -->
-<!-- entete-page: 18 Annexe I -->
 
 ##### 3.2. Bouclier sanitaire à isocoût pour l’AMO, avec un plafond spécifique pour les bénéficiaires ALD (1 240 € hors ALD, 620 € ALD)12
 
@@ -1569,7 +1518,6 @@ La mise en place du bouclier sanitaire entrainerait des gains pour les individus
 [^12]: 12 Impact de 0€ pour l’AMO
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe I 19 -->
 
 Graphique 12 : Répartition des gains et pertes par tranche d’âge (scénario à isocoût pour l’AMO, plafond spécifique pour les bALD)
 
@@ -1602,7 +1550,6 @@ Tableau 13 : Variation du RAC AMO après réforme par âge (scénario à isocoû
 Le bouclier sanitaire aurait pour effet d’augmenter les RAC AMO des personnes appartenant aux ménages du premier, deuxième et quatrième dixième de niveau de vie. A contrario, les ménages des dixièmes cinq à huit verraient leurs RAC AMO diminuer (cf. graphique 13).
 
 <!-- p. 66 -->
-<!-- entete-page: Annexe I 20 -->
 
 Graphique 13 : Répartition des gains et pertes par dixièmes de niveau de vie (scénario à isocoût pour l’AMO, plafond spécifique pour les bALD)
 
@@ -1642,7 +1589,6 @@ Sur l’ensemble de la population ayant bénéficié du régime ALD (soit 13,5 m
 1,9 millions de consommants en ALD tireraient bénéfice de la mise en place d’un bouclier sanitaire, représentant une perte de 1,5 Md€ pour l’AMO, tandis que pour 3,6 millions de personnes la situation serait inchangée (cf. tableau 15).
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe I 21 -->
 
 <!-- tableau id=p067-t101 pages=67 -->
 - **Titre** : Tableau 15 : Variation du RAC AMO chez les individus bénéficiant du régime ALD en 2023 (scénario à isocoût pour l’AMO, plafond spécifique pour les bALD)
@@ -1683,7 +1629,6 @@ Cette réforme, d’une manière analogue à la première réforme simulée, gé
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF.
 
 <!-- p. 68 -->
-<!-- entete-page: Annexe I 22 -->
 
 Graphique 15 : Consommants ALD en fonction de leur âge et de leur statut après réforme (scénario à isocoût pour l’AMO, plafond spécifique pour les bALD)
 
@@ -1723,7 +1668,6 @@ Tableau 17 : RAC AMO cumulés par poste de dépense pour les bénéficiaires du 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe I 23 -->
 
 ###### 3.2.3.2. Cas de la population hors ALD
 
@@ -1780,7 +1724,6 @@ Dans la mesure où pour la majorité de la population, la réforme serait neutre
 [^13]: 13 Le bouclier à 1250€ étant très élevé, il ne s’appliquerait concrètement qu’aux personnes ayant les RAC les plus extrêmes, donc une très faible fraction de la population.
 
 <!-- p. 70 -->
-<!-- entete-page: 24 Annexe I -->
 
 La mise en place du bouclier sanitaire conduirait en particulier à faire baisser la dispersion des RAC AMO pour les dépenses hospitalières tandis que les RAC AMO seraient plus dispersés pour les dépenses de médicament, les prothèses auditives et les transports (cf. tableau 20).
 
@@ -1814,7 +1757,6 @@ Tableau 20 : Dépenses et RAC AMO par poste de soin (scénario à isocoût pour 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe I 25 -->
 
 ###### 3.2.5. RAC AMC et primes
 
@@ -1858,7 +1800,6 @@ Tableau 22 : Variation des primes d’assurance par ménage (scénario à isoco�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 26 Annexe I -->
 
 Les ménages au sein desquels au moins l’un des occupant est bénéficiaire du régime ALD seraient négativement impactés par la réforme, leurs primes d’assurances augmentant sensiblement14 (les ménages sans bénéficiaire ALD verraient, eux, leurs primes baisser, cf. graphique 17).
 
@@ -1879,7 +1820,6 @@ Une limite du modèle INES-OMAR vient du fait que le niveau de vie n’est pas d
 [^14]: 14 Ces résultats sont à prendre avec précaution : dans le modèle, le niveau du bouclier (qui révèle l’information sur la présence ou non d’une ALD dans ce scénario spécifique) est une variable utilisée pour déterminer le niveau des primes (cf. encadré 1). Or, les bALD présentent en moyenne des dépenses de santé et des RAC plus élevés que le reste de la population (cf. graphiques 1 et 2), ce qui conduirait les OC à leur imposer une tarification moins avantageuse. .Cette hypothèse, qui tient aux choix méthodologiques réalisés pour modéliser le montant des primes, représente une rupture par rapport au régime actuel dans lequel les OC ne sont pas autorisés à tarifer en fonction de l’état de santé, interdiction dont la modélisation n’a pu tenir compte. En vie réelle, dans ce schéma, il serait vraisemblablement décidé d’interdire aux OC d’appliquer une tarification en fonction du statut d’ALD ; les résultats présentés ici s’en trouveraient sensiblement affectés
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe I 27 -->
 
 <!-- tableau id=p073-t101 pages=73 -->
 - **Titre** : Tableau 23 : Dixièmes de niveau de vie et niveau du bouclier sanitaire (scénario à isocoût pour l’AMO, avec un bouclier proportionnel au revenu)
@@ -1917,7 +1857,6 @@ Ce scénario se distingue des scénarios 1 et 2 par son caractère par construct
 La mise en place d’un bouclier proportionnel au niveau de vie profiterait en premier lieu aux individus de moins de 50 ans ainsi qu’à ceux de plus de 80 ans. A contrario les individus âgés de 50 à79 ans verraient leurs RAC AMO augmenter suite à la mise en place du bouclier (cf. graphique 19).
 
 <!-- p. 74 -->
-<!-- entete-page: Annexe I 28 -->
 
 Graphique 19 : Répartition des gains et pertes par tranche d’âge (scénario à isocoût pour l’AMO, avec un bouclier proportionnel au revenu)
 
@@ -1950,7 +1889,6 @@ Tableau 24 : Variation du RAC AMO après réforme par âge (scénario à isocoû
 La mise en place du bouclier proportionnel au niveau de vie aurait mécaniquement pour effet de réduire les RAC AMO des individus les moins aisés. Ainsi, les individus appartenant aux ménages des dixièmes 1 à 5 verraient leurs RAC AMO diminuer, tandis que ceux situés au-delà du sixième dixième connaitraient une augmentation. En ce sens, et avant prise en compte de la prise en charge des OC, la réforme aurait un effet redistributif plus marqué que les scénarios 1 et 2 (cf. graphique 20).
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe I 29 -->
 
 Graphique 20 : Répartition des gains et pertes par niveau de vie (scénario à isocoût pour l’AMO, avec un bouclier proportionnel au revenu)
 
@@ -1988,7 +1926,6 @@ Au sein de la population ayant bénéficié du régime ALD 8,2 millions de perso
 1,6 millions de consommants tireraient bénéfice de la mise en place d’un bouclier proportionnel au niveau de vie tandis que pour 3,7 millions de personnes, la situation serait inchangée (cf. tableau 26).
 
 <!-- p. 76 -->
-<!-- entete-page: Annexe I 30 -->
 
 <!-- tableau id=p076-t101 pages=76 -->
 - **Titre** : Tableau 26 : Variation du RAC AMO chez les individus bénéficiant du régime ALD en 2023 (scénario à isocoût pour l’AMO, avec un bouclier proportionnel au revenu)
@@ -2013,7 +1950,6 @@ Graphique 21 : Consommants ALD en fonction de leur âge et de leur statut après
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF Graphique 22 : Nombre de bénéficiaires du régimes ALD qui verraient leur RAC AMO augmenter par tranche d’âge et dixième de niveau de vie (scénario à isocoût pour l’AMO, avec un bouclier proportionnel au revenu)
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe I 31 -->
 
 A l’échelle macroéconomique les RAC AMO des consommants ALD augmenteraient pour des postes tels que les médicaments (+ 83 %), les consultations de spécialistes (+ 21 %) et les soins infirmiers (+ 92 %). Les RAC AMO liés aux transports sanitaires augmenteraient de 170 %.
 
@@ -2051,7 +1987,6 @@ Tableau 27 : RAC AMO par poste de dépense pour les personnes en ALD (scénario 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 32 Annexe I -->
 
 ###### 3.3.1.2. Cas de la population hors ALD
 
@@ -2106,7 +2041,6 @@ Tableau 29 : RAC AMO par poste de dépense pour les personnes non ALD (scénario
 Le scénario d’un bouclier proportionnel au niveau de vie étant également neutre pour la majeure partie des individus l’écart interquartile pré et post réforme ne varie que légèrement sur la majorité des postes de soins.
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe I 33 -->
 
 La dispersion des RAC AMO augmenterait toutefois sensiblement pour les dépenses liées aux transports sanitaires et aux prothèses auditives. Elle diminuerait sur les dépenses hospitalières (cf. tableau 30).
 
@@ -2156,7 +2090,6 @@ Tableau 31 : RAC AMC pré et post réforme (scénario à isocoût pour l’AMO, 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 34 Annexe I -->
 
 Ce scénario visant, comme les scénarios 1 et 2, à assurer une dépense constante pour l’AMO les résultats des simulations sont proches de ceux obtenus dans les précédents scénarios : Les RAC AMC augmenteraient indifféremment du niveau de vie du ménage mais seraient croissants en fonction de l’âge (cf. graphique 23).
 
@@ -2188,7 +2121,6 @@ Les hausses de primes toucheraient principalement les ménages les plus aisés (
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe I 35 -->
 
 Graphique 24 : Variation des primes après réforme (scénario à isocoût pour l’AMO, avec un bouclier proportionnel au revenu)
 
@@ -2207,7 +2139,6 @@ Dans ce scénario le nombre d’individus gagnants serait par ailleurs très lim
 En moyenne toutes les tranches d’âge seraient négativement affectées, avec des pertes plus importantes au-delà de 60 ans. De la même façon les ménages seraient, en moyenne, tous négativement touchés indépendamment de leur niveau de vie (cf. graphique 25).
 
 <!-- p. 82 -->
-<!-- entete-page: Annexe I 36 -->
 
 Graphique 25 : Synthèse des variations des RAC AMO par individu après réforme (bouclier sanitaire unique fixé à 1300 €)
 
@@ -2242,7 +2173,6 @@ Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IG
 [^15]: 15 Comme évoqué supra, la coexistence d’une hausse moindre en termes de dépense agrégée et de pertes individuelles fortes pour cette classe d’âge s’explique par le fait que ces foyers sont moins nombreux que ceux des autres classes d’âge.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe I -->
 
 Graphique 26 : Répartition des pertes par tranche d’âge (bouclier sanitaire unique fixé à   1300 €)
 
@@ -2273,7 +2203,6 @@ Tableau 34 : Variation du RAC AMO après réforme par niveau de vie  (bouclier s
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 38 Annexe I -->
 
 <!-- tableau id=p084-t071 pages=84 -->
 | niveau de vie | 1er décile | Moyenne | Médiane | 9e décile |
@@ -2316,7 +2245,6 @@ Chez les bénéficiaires du régime ALD les personnes âgées seraient les plus 
 Ce scénario créerait très peu de gagnants, y compris chez les individus les plus âgés, et se différencie ainsi nettement des scénarios précédemment étudiés.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe I 39 -->
 
 Graphique 28 : Consommants ALD en fonction de leur âge et de leur statut après réforme (bouclier sanitaire unique fixé à 1300 €)
 
@@ -2348,7 +2276,6 @@ Tableau 36 : RAC AMO par poste de dépense pour les personnes en ALD  (bouclier 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 40 Annexe I -->
 
 <!-- tableau id=p086-t071 pages=86 -->
 |  | (M€) | (M€) |
@@ -2408,7 +2335,6 @@ Tableau 38 : RAC AMO par poste de soin pour les personnes non ALD  (bouclier san
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe I 41 -->
 
 <!-- tableau id=p087-t071 pages=87 -->
 |  | (M€) | (M€) |
@@ -2455,7 +2381,6 @@ Le scénario d’un bouclier de 1 300 € faisant peu de gagnants, les RAC AMO a
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 42 Annexe I -->
 
 ###### 3.4.5. RAC AMC et primes
 
@@ -2492,7 +2417,6 @@ Tableau 41 : Variation des primes d’assurance par ménage  (bouclier sanitaire
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe I 43 -->
 
 <!-- tableau id=p089-t071 pages=89 -->
 | la prime | sein du ménage | (€ par ménage) | par ménage) | (M€) |
@@ -2513,7 +2437,6 @@ Au total, le scénario conduirait à une répartition des dépenses éloignée d
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 90 -->
-<!-- entete-page: 44 Annexe I -->
 
 ##### 3.5. Bouclier sanitaire de 6 % du niveau de vie, sans plafond spécifique pour les bénéficiaires ALD (3,8 Md€ d’économies AMO)
 
@@ -2551,7 +2474,6 @@ du niveau de vie)
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe I 45 -->
 
 ###### 3.5.1. Analyse par âge
 
@@ -2590,7 +2512,6 @@ Tableau 43 : Variation du RAC AMO après réforme par âge  (bouclier sanitaire 
 La mise en place du bouclier proportionnel à 6 % du niveau de vie ne serait pas protectrice pour les individus les moins aisés. Ainsi, hormis les individus appartenant aux ménages du premier dixième, tous les consommants verraient leurs RAC AMO augmenter. En ce sens, et avant prise en compte de la réponse des OC, la réforme n’aurait pas d’effet redistributif (cf. graphique 34).
 
 <!-- p. 92 -->
-<!-- entete-page: Annexe I 46 -->
 
 Graphique 34 : Répartition des gains et pertes par niveau de vie (bouclier sanitaire à 6 % du niveau de vie)
 
@@ -2626,7 +2547,6 @@ Tableau 44 : Variation du RAC AMO après réforme par niveau de vie  (bouclier s
 Au sein de la population ayant bénéficié du régime ALD, 9,1 millions de personnes verraient leur RAC AMO augmenter en cas de mise en place d’un bouclier sanitaire. 0,6 million de consommants tireraient bénéfice de la mise en place du bouclier, tandis que pour 3,9 millions de personnes la situation serait inchangée (cf. tableau 45).
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe I 47 -->
 
 <!-- tableau id=p093-t101 pages=93 -->
 - **Titre** : Tableau 45 : Variation du RAC AMO chez les individus bénéficiant du régime ALD en 2023 (bouclier sanitaire à 6 % du niveau de vie)
@@ -2651,7 +2571,6 @@ Graphique 35 : Consommants ALD en fonction de leur âge et de leur statut après
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 94 -->
-<!-- entete-page: Annexe I 48 -->
 
 Graphique 36 : Nombre de bénéficiaires du régimes ALD qui verraient leur RAC AMO augmenter par tranche d’âge et dixième de niveau de vie (bouclier sanitaire à 6 % du niveau de vie)
 
@@ -2695,7 +2614,6 @@ Tableau 46 : RAC AMO par poste de dépense pour les personnes en ALD  (bouclier 
 Chez les consommateurs de soins qui ne bénéficient pas du régime ALD, les gains seraient en moyenne de 1 141 € pour les individus tirant profit de la réforme (0,7 million d’individus, contre 49,1 millions qui ne seraient pas impactés, cf. tableau 47). Ces gains pour les consommants non ALD génèreraient un surcout pour l’AMO de l’ordre de 0,8 Md€.
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe I 49 -->
 
 <!-- tableau id=p095-t101 pages=95 -->
 - **Titre** : Tableau 47 : Variation du RAC AMO chez les individus ne bénéficiant pas du régime ALD en 2023 (bouclier sanitaire à 6 % du niveau de vie)
@@ -2752,7 +2670,6 @@ Le scénario conduirait à une augmentation des écarts interquartile sur la maj
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 50 Annexe I -->
 
 <!-- tableau id=p096-t071 pages=96 -->
 | Poste | avant réforme (M€) | après réforme (M€) | interquartile avant réforme (€) | interquartile après réforme (€) | avant réforme (€) | après réforme (€) |
@@ -2795,7 +2712,6 @@ Les RAC AMC augmenteraient plus fortement pour les individus des ménages les mo
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe I -->
 
 Graphique 37 : Variation des RAC AMC après réforme (bouclier sanitaire à 6 % du niveau de vie)
 
@@ -2827,7 +2743,6 @@ Graphique 38 : Variation des primes après réforme
 Source :  INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 98 -->
-<!-- entete-page: 52 Annexe I -->
 
 Au total, le scénario conduirait à une répartition des dépenses plus éloignée du système actuel que les précédents : 80 % pris en charge par l’AMO (- 1,9 point), 15,1 % pris en charge par les AMC (+ 1,7 point) et 4,9 % à la charge des ménages (+ 0,1 point).
 
@@ -2856,7 +2771,6 @@ La population de plus de 60 ans serait mise à contribution dans ce scénario ta
 [^17]: 17 Scénario générant 42 M€ de moindres dépenses pour l’AMO.
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe I 53 -->
 
 Graphique 40 : Répartition des gains et pertes globaux (en Md€) par tranche d’âge (TM à 15 %, bouclier de 2000 €)
 
@@ -2887,7 +2801,6 @@ Source : DREES, INES-OMAR 2023 ; calculs : pôle Science des données de l’IGF
 La mise en place du TM unique à 15 % couplée à un bouclier à 2 000 € ne permettrait pas de diminuer les RAC AMO des individus les moins aisés. Un effet opposé se produirait même : les individus des ménages les moins aisés verraient leurs RAC AMO augmenter tandis que ceux des ménages les plus aisés seraient avantagés par la réforme (cf. graphique 41).
 
 <!-- p. 100 -->
-<!-- entete-page: Annexe I 54 -->
 
 Graphique 41 : Répartition des gains et pertes par niveau de vie (TM à 15 %, bouclier de 2000 €)
 
@@ -2923,7 +2836,6 @@ Tableau 53 : Variation du RAC AMO après réforme par niveau de vie (TM à 15 %,
 Au sein de la population ayant bénéficié du régime ALD, 8,6 millions de personnes verraient leur RAC AMO augmenter en cas de mise en place d’un bouclier sanitaire. 3,4 millions de consommants tireraient bénéfice de la mise en place du bouclier, tandis que pour 1,5 million de personnes la situation serait inchangée (cf. tableau 54).
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe I 55 -->
 
 <!-- tableau id=p101-t101 pages=101 -->
 - **Titre** : Tableau 54 : Variation du RAC AMO chez les individus bénéficiant du régime ALD en 2023 (TM à 15 %, bouclier de 2000 €)
@@ -2950,7 +2862,6 @@ Graphique 42 : Consommants ALD en fonction de leur âge et de leur statut après
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 102 -->
-<!-- entete-page: Annexe I 56 -->
 
 Graphique 43 : Nombre de bénéficiaires du régimes ALD qui verraient leur RAC AMO augmenter par tranche d’âge et dixième de niveau de vie (TM à 15 %, bouclier de 2000 €)
 
@@ -2992,7 +2903,6 @@ Tableau 55 : RAC AMO par poste de dépense pour les personnes en ALD (TM à 15 %
 Chez les consommateurs de soins qui ne bénéficient pas du régime ALD les gains seraient en moyenne de 132 € pour les individus tirant profit de la réforme (38,4 millions d’individus, contre 5,9 millions qui verraient leurs RAC AMO augmenter, cf. tableau 56). Ces gains pour les consommants non ALD génèreraient un surcout pour l’AMO de l’ordre de 5,1 Md€.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe I 57 -->
 
 <!-- tableau id=p103-t101 pages=103 -->
 - **Titre** : Tableau 56 : Variation du RAC AMO chez les individus ne bénéficiant pas du régime ALD en 2023 (TM à 15 %, bouclier de 2000 €)
@@ -3042,7 +2952,6 @@ Tableau 57 : RAC AMO par poste de dépense pour les personnes non ALD (TM à 15 
 Le scénario conduirait à une augmentation des écarts interquartile sur la majorité des postes de soin (cf. tableau 58), en particulier sur des postes parmi les plus importants : consultations de spécialistes, médicaments et dépenses hospitalières. L’écart interquartile augmenterait également de manière substantielle pour les transports sanitaires.
 
 <!-- p. 104 -->
-<!-- entete-page: Annexe I 58 -->
 
 <!-- tableau id=p104-t089 pages=104 -->
 - **Titre** : Tableau 58 : Dépenses et RAC AMO par poste de soin (TM à 15 %, bouclier de 2000 €)
@@ -3088,7 +2997,6 @@ Les RAC AMC augmenteraient plus fortement pour les individus des ménages les mo
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe I 59 -->
 
 Graphique 44 : Variation des RAC AMC après réforme (TM à 15 %, bouclier de 2000 €)
 
@@ -3116,7 +3024,6 @@ Graphique 45 : Variation des primes après réforme (TM à 15 %, bouclier de 200
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 106 -->
-<!-- entete-page: 60 Annexe I -->
 
 Au final, le scénario conduirait à une répartition des dépenses très proche du système actuel : 81,8 % pris en charge par l’AMO, 13,3 % pris en charge par les AMC et 4,8 % à la charge des ménages.
 
@@ -3143,7 +3050,6 @@ Les individus des tranches 60-69 ans et 70-79 ans seraient mis à contribution d
 [^17]: 17 Scénario générant 42 M€ de moindres dépenses pour l’AMO.
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe I 61 -->
 
 Graphique 47 : Répartition des gains et pertes par tranche d’âge (TM à 25 %, bouclier de 750 €)
 
@@ -3174,7 +3080,6 @@ Source : DREES, INES-OMAR 2023 ; calculs : pôle Science des données de l’IGF
 La mise en place du TM unique à 25 % couplée à un bouclier à 750 € ne permettrait pas de diminuer les RAC AMO des individus les moins aisés. Un effet opposé se produirait même : les individus des ménages les moins aisés verraient leurs RAC AMO augmenter tandis que ceux des ménages les plus aisés seraient avantagés par la réforme (cf. graphique 48).
 
 <!-- p. 108 -->
-<!-- entete-page: Annexe I 62 -->
 
 Graphique 48 : Répartition des gains et pertes par niveau de vie (TM à 25 %, bouclier de 750 €)
 
@@ -3210,7 +3115,6 @@ Tableau 62 : Variation du RAC AMO après réforme par niveau de vie (TM à 25 %,
 Au sein de la population ayant bénéficié du régime ALD 9,4 millions de personnes verraient leur RAC AMO augmenter en cas de mise en place d’un bouclier sanitaire. 2,6 millions de consommants tireraient bénéfice de la mise en place du bouclier tandis que pour 1,5 million de personnes la situation serait inchangée (cf. tableau 63).
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe I 63 -->
 
 <!-- tableau id=p109-t101 pages=109 -->
 - **Titre** : Tableau 63 : Variation du RAC AMO chez les individus bénéficiant du régime ALD en 2023 (TM à 25 %, bouclier de 750 €)
@@ -3237,7 +3141,6 @@ Graphique 49 : Consommants ALD en fonction de leur âge et de leur statut après
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 110 -->
-<!-- entete-page: Annexe I 64 -->
 
 Graphique 50 : Nombre de bénéficiaires du régimes ALD qui verraient leur RAC AMO augmenter par tranche d’âge et dixième de niveau de vie (TM à 25 %, bouclier de 750 €)
 
@@ -3279,7 +3182,6 @@ Tableau 64 : RAC AMO par poste de dépense pour les personnes en ALD (TM à 25 %
 Chez les consommateurs de soins qui ne bénéficient pas du régime ALD les gains seraient en moyenne de 95 € pour les individus tirant profit de la réforme (33,5 millions d’individus, contre 10,6 millions qui verraient leurs RAC AMO augmenter, cf. tableau 65). Ces gains pour les consommants non ALD génèreraient un surcout pour l’AMO de l’ordre de 3,2 Md€.
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe I 65 -->
 
 <!-- tableau id=p111-t101 pages=111 -->
 - **Titre** : Tableau 65 : Variation du RAC AMO chez les individus ne bénéficiant pas du régime ALD en 2023 (TM à 25 %, bouclier de 750 €)
@@ -3329,7 +3231,6 @@ Tableau 66 : RAC AMO par poste de dépense pour les personnes non ALD (TM à 25 
 Le scénario conduirait à une augmentation des écarts interquartile sur la majorité des postes de soin (cf. tableau 67).  En particulier sur des postes parmi les plus importants : consultations de spécialistes, dépenses hospitalières et transports. L’écart se réduirait sur un nombre restreint de postes de soin tels que les prothèses dentaires et dépenses en laboratoires.
 
 <!-- p. 112 -->
-<!-- entete-page: Annexe I 66 -->
 
 <!-- tableau id=p112-t089 pages=112 -->
 - **Titre** : Tableau 67 : Dépenses et RAC AMO par poste de soin (TM à 25 %, bouclier de 750 €)
@@ -3375,7 +3276,6 @@ Les RAC AMC augmenteraient plus fortement chez les individus des ménages les mo
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe I 67 -->
 
 Graphique 51 : Variation des RAC AMC après réforme (TM à 25 %, bouclier de 750 €)
 
@@ -3403,7 +3303,6 @@ Graphique 52 : Variation des primes après réforme (TM à 25 %, bouclier de 750
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 114 -->
-<!-- entete-page: 68 Annexe I -->
 
 Au final, le scénario conduirait à une répartition des dépenses très proche du système actuel : 81,9 % pris en charge par l’AMO, 13,2 % pris en charge par les AMC et 4,9 % à la charge des ménages.
 
@@ -3430,7 +3329,6 @@ Les individus de moins de 70 ans seraient mis à contribution dans ce scénario 
 [^18]: 18 Moindre dépense de 77 M€ pour l’AMO
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe I 69 -->
 
 Graphique 54 : Répartition des gains et pertes par tranche d’âge (TM à 40 %, bouclier à 460 €)
 
@@ -3461,7 +3359,6 @@ Source : DREES, INES-OMAR 2023 ; calculs : pôle Science des données de l’IGF
 La mise en place du TM unique à 40 % couplée à un bouclier à 460 € ne permettrait pas de diminuer les RAC AMO des individus les moins aisés. Un effet opposé se produirait : les 40 % de ménages les moins aisés verraient leurs RAC AMO augmenter tandis que ceux des ménages les plus aisés seraient avantagés par la réforme (cf. graphique 55).
 
 <!-- p. 116 -->
-<!-- entete-page: Annexe I 70 -->
 
 Graphique 55 : Répartition des gains et pertes par niveau de vie (TM à 40 %, bouclier à 460 €)
 
@@ -3497,7 +3394,6 @@ Tableau 71 : Variation du RAC AMO après réforme par niveau de vie (TM à 40 %,
 Au sein de la population ayant bénéficié du régime ALD 9 millions de personnes verraient leur RAC AMO augmenter en cas de mise en place d’un bouclier sanitaire. 3 millions de consommants tireraient bénéfice de la mise en place du bouclier tandis que pour 1,5 million de personnes la situation serait inchangée (cf. tableau 72).
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe I 71 -->
 
 <!-- tableau id=p117-t101 pages=117 -->
 - **Titre** : Tableau 72 : Variation du RAC AMO chez les individus bénéficiant du régime ALD en 2023 (TM à 40 %, bouclier à 460 €)
@@ -3522,7 +3418,6 @@ Graphique 56 : Consommants ALD en fonction de leur âge et de leur statut après
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 118 -->
-<!-- entete-page: Annexe I 72 -->
 
 Graphique 57 : Nombre de bénéficiaires du régimes ALD qui verraient leur RAC AMO augmenter par tranche d’âge et dixième de niveau de vie (TM à 40 %, bouclier à 460 €)
 
@@ -3560,7 +3455,6 @@ Tableau 73 : RAC AMO par poste de dépense pour les personnes en ALD (TM à 40 %
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe I 73 -->
 
 ###### 3.8.3.2. Cas de la population hors ALD
 
@@ -3614,7 +3508,6 @@ Tableau 75 : RAC AMO par poste de dépense pour les personnes non ALD (TM à 40 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 74 Annexe I -->
 
 ###### 3.8.4. Dispersion des RAC AMO après réforme
 
@@ -3662,7 +3555,6 @@ Le scénario conduirait à une augmentation des écarts interquartile sur la maj
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe I 75 -->
 
 Les RAC AMC augmenteraient plus fortement chez les individus les plus âgés, et les hausses les plus marquées concerneraient les plus de 80 ans (les consommants de moins de 30 ans seraient relativement peu touchés par la réforme, cf. graphique 58). Les RAC AMC évolueraient indépendamment du niveau de vie.
 
@@ -3688,7 +3580,6 @@ La diminution des primes toucherait tous les ménages indépendamment de leur ni
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
 <!-- p. 122 -->
-<!-- entete-page: Annexe I 76 -->
 
 Graphique 59 : Variation des primes après réforme (TM à 40 %, bouclier à 460 €)
 

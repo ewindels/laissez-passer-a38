@@ -61,7 +61,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 7 -->
 
 # Récapitulation des crédits
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -165,7 +163,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 # Présidence de la République
 
@@ -190,7 +187,6 @@ Les prévisions d’atterrissage budgétaire à fin 2024 tiennent compte des él
 En l’état de ces prévisions, les dépenses de fonctionnement atterrissent à 21 M€, soit une hausse de 2 M€ par rapport au budget initial (19 M€). L’équilibrage de ces dépenses de fonctionnement est réalisé d’une part, via des redéploiements internes à hauteur de 1,05 M€ depuis la dotation déplacements nationaux vers le fonctionnement afin d’absorber le niveau d’exécution élevé des activités Palais et d’autre part, via l’affectation de 1,26 M€ issus des intérêts financiers perçus au titre du 1er semestre 2024, permettant ainsi de couvrir les charges de fonctionnement sur le 2e semestre de la Maison Élysée (dont 240 k€ de loyer), le surcoût du contrat de concession de la géothermie (+250 k€), des nouveaux contrats de maintenance (300 k€) et le rattrapage des dépenses de fluides (+200 k€).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 La prévision d’atterrissage des dépenses d’investissement à hauteur de 9,3 M€ intègre la réalisation de l’ensemble des projets d’investissement prioritaires en 2024 et au titre du schéma directeur immobilier, tels que la mise en place de la géothermie et le raccordement CPCU, le projet Maison Élysée, la rénovation des bureaux et des logements. Toutefois, au titre du 2e semestre 2024, il conviendra de prioriser et d’arbitrer au fur et à mesure les travaux restant à réaliser, afin de tenir la dotation allouée. Concernant l’enveloppe « déplacements », malgré le contexte de crise en Nouvelle-Calédonie, la confirmation de déprogrammation de certains déplacements initialement envisagés au 2e semestre ou la réduction d’ambition de certains déplacements, permettent de dégager les marges de manœuvre nécessaires pour absorber la plus forte activité des évènements au Palais, qui impacte directement les dépenses de fonctionnement (transfert de 1,05 M€) et ramener ainsi la dotation à hauteur de 20 M€ contre 21 M€ au budget initial. Enfin les dépenses de personnel sont à ce stade stabilisées à hauteur de 75,83 M€ conformément à la dotation initiale.
 
@@ -209,12 +205,10 @@ Ainsi et conformément aux orientations fixées par le gouvernement à l’ensem
 Dans ce cadre, la demande de dotation 2025 s’élève à 125,66 M€, soit +2,5 % par rapport à la dotation 2024 (122,56 M€). _____________________________________________________________________________________________________
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ### Présentation du budget 2025
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ### LES DÉPENSES
 
@@ -237,7 +231,6 @@ Les agents de la présidence sont essentiellement des fonctionnaires, civils ou 
 Ces prévisions pour 2024 sont basées sur la maîtrise des effectifs et l’application rigoureuse de la politique salariale de la présidence de la République. La Présidence maintient son objectif de revue des effectifs afin d’assurer une meilleure adéquation des missions aux besoins et identifier les marges de manœuvre à même de compenser, si nécessaire, l’effet mécanique de la progression du GVT.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ### LES DÉPENSES DE FONCTIONNEMENT (20 000 988 € EN AE/CP)
 
@@ -266,7 +259,6 @@ Le travail réalisé, dans le cadre de la construction budgétaire 2024, pour re
 Concernant l’investissement, un travail fin d’analyse, de priorisation a permis d’établir une enveloppe d’investissement à hauteur de 8,9 M€, tout en maintenant la dotation exceptionnelle du schéma directeur immobilier à hauteur de 5,3 M€ pour 2025, conformément aux recommandations de la Cour des comptes.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 Cette enveloppe en légère baisse par rapport à 2024 traduit la fin des travaux de géothermie et ceux relatifs à la Maison Élysée tout en préservant un schéma directeur immobilier qui s’articule autour de trois axes majeurs, tels que le développement durable (subvention géothermie, végétalisation, bornes de recharges électrique), la qualité de vie au travail (aménagement et rénovation des locaux) et la mise aux normes des emprises.
 
@@ -291,7 +283,6 @@ Sans méconnaître les aléas liés au contexte national et international, les p
 Le montant de la dotation demandée pour le fonctionnement des services de la présidence de la République s’élève à 125 662 386 €.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 # Assemblées parlementaires
 
@@ -316,7 +307,6 @@ Les produits d’exploitation dans la nomenclature budgétaire des Assemblées s
 Les nomenclatures budgétaires (contenu des différentes lignes de compte) peuvent différer de celles utilisées dans la comptabilité budgétaire de l’État et ne pas être identiques entre les deux Assemblées. Les dépenses sont présentées principalement par nature (achats, personnel…) et non par destination (les actions qu’elles permettent de mettre en œuvre). Les chiffres des emplois correspondent à des effectifs physiques, les Assemblées ne suivant pas leurs effectifs en équivalents temps plein (ETP) ou en en équivalents temps plein travaillés (ETPT) contrairement aux programmes compris dans le budget de l’État.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 S’agissant des dotations destinées aux deux chaînes télévisuelles La Chaîne parlementaire-Assemblée nationale (LCP-AN) et Public Sénat, en application de l’article 45-2 de la loi du 30 septembre 1986 relative à la liberté de communication, « chaque société de programme conclut annuellement avec l’Assemblée dont elle relève une convention précisant les modalités d’exécution de sa mission, ainsi que le montant de la participation financière dont elle est dotée par cette Assemblée  ».
 
@@ -325,7 +315,6 @@ Dans les faits, les crédits destinés aux deux chaînes font aujourd’hui l’
 [^1]: [1] Les deux magistrats désignés sont Mme Audrey Chaffard, conseillère référendaire, et M. François-Emmanuel Lacassagne, auditeur.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ## Assemblée nationale
 
@@ -346,7 +335,6 @@ Les recettes budgétaires propres, par nature irrégulières[5], se sont élevé
 Le taux de consommation des crédits inscrits au budget initial s’est établi à 99,0 % (soit des dépenses finales inférieures de 5,8 M€ à la prévision). Le taux de consommation des crédits de fonctionnement a été de 99,3 % et celui des crédits d’investissements de 94 %, ce qui constitue des niveaux importants. Pour l’ensemble du budget, le niveau de consommation des crédits est stable par rapport à 2022 et à 2021 (99,2 % pour les deux années), plus élevé que ceux de 2019 (96,9 %) et de 2017 (98,5 %), et nettement supérieur aux taux observés depuis 2012. Pour financer le solde de ses dépenses budgétaires non couvertes par la dotation de l’État (571,0 M€) et ses ressources budgétaires propres, l’Assemblée nationale a effectué un prélèvement sur ses disponibilités[6] à hauteur de 19,6 M€, contre 39,3 M€ en 2022 (+19,7 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses de l’Assemblée nationale en budget initial et en exécution (2012-2023)
 
@@ -369,7 +357,6 @@ Ce budget est en hausse de 3,8 % pour 2024 par rapport au budget initial pour 20
 [^6]: [6] De fait, les comptes de l’Assemblée nationale sont in fine à l’équilibre, alors que ses dépenses budgétaires sont nettement supérieures à ses recettes budgétaires.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 Les recettes budgétaires propres sont attendues à 1,9 M€, stables par rapport au budget pour 2023. Il est par ailleurs rappelé que les ressources budgétaires propres effectivement constatées ont été supérieures à la prévision tant en 2023 (+1,3 M€) et en 2022 (+5 M€), qu’en 2021 (+0,6 M€) ou en 2020 (+2 M€). Après avoir été portée en 2023 au niveau des dépenses de fonctionnement, soit 571 M€ (+3,3 %), et indexée, pour les exercices suivants, sur le taux d’inflation, la dotation de l’État s’élève en 2024 à 607,6 M€. L’indexation sur le taux d’inflation prévisionnel pour 2024 (2,4 % dans le programme de stabilité de 2023), auquel s’ajoutent l’effet de la hausse du point d’indice sur les dépenses ainsi que certaines opérations immobilières, notamment la rénovation de la bibliothèque, ont en effet conduit à rehausser le montant de la dotation de 6,4 % par rapport à 2023 (+36,6 M€). Les ressources budgétaires de l’Assemblée nationale (dotation de l’État et ressources budgétaires propres) étant, en prévision, insuffisantes pour couvrir la totalité des dépenses budgétaires, puisque les dépenses d’investissement sont supérieures aux recettes budgétaires propres, un prélèvement sur les disponibilités serait nécessaire à hauteur de 12,7 M€ dans l’hypothèse où l’ensemble des crédits seraient consommés, soit un étiage en baisse par rapport aux prélèvements prévus dans les budgets pour 2023, 2022 et 2021 (respectivement 26,7 M€, 51,3 M€ et 42,9 M€). Il est toutefois précisé que les prélèvements finalement opérés ont systématiquement été inférieurs aux prévisions ces quatre dernières années (cf. tableau infra).
 
@@ -399,7 +386,6 @@ Seule une partie des dépenses supplémentaires induites par le renouvellement d
 [^8]: [8] Hausse de 1,9 % de l’indice INSEE BT01 entre janvier 2024 et janvier 2023.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 - 916 100 € en investissement (essentiellement dans le domaine informatique). Ces investissements constituent la dotation de base des députés, pour eux-mêmes et un collaborateur par député, qu’ils peuvent compléter via des acquisitions dont la prise en charge est financée par la dotation matérielle du député (DMD) ; un délai est laissé aux députés non réélus pour restituer à l’Assemblée nationale ou racheter leurs matériels informatiques, qui ne peuvent donc être proposés aux députés nouvellement élus, rendant nécessaire une reconstitution rapide du stock pour accueillir ces derniers ;
 
@@ -460,7 +446,6 @@ En retranchant un certain nombre d’économies ou de moindres dépenses pour la
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 Source : Assemblée nationale
 
@@ -477,7 +462,6 @@ Pour mémoire, alors qu’elle était habituellement revalorisée chaque année,
 [^9]: [9] Ce coût est substantiellement supérieur à celui observé à l’occasion de la fin de la XVe législature en 2022, dans la mesure où la dissolution du 9 juin 2024 a conduit à mettre un terme à l’ensemble des contrats de travail des collaborateurs de députés. En cas de renouvellement de l’Assemblée ne résultant pas d’une dissolution, il n’est pas mis fin aux contrats de travail liant les collaborateurs à des députés réélus. La demande d’une dotation complémentaire pour 2024
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 Les dépenses induites par le renouvellement de l’Assemblée intervenu à la suite de la dissolution du 9 juin dernier conduiraient à sensiblement dégrader le déficit prévisionnel de 2024 pour le porter de – 12,66 M€ à près de – 41,20 M€ en l’absence de dotation complémentaire. Cette option n’apparaissant pas compatible avec la préservation, à terme, du niveau prudentiel des réserves, notamment compte tenu du financement, par ces dernières, de l’opération de rénovation de l’accueil du public et de création d’espaces de médiation[10], le Collège des Questeures puis le Bureau ont décidé de demander à l’État une dotation complémentaire pour 2024 d’un montant de 28,54 M€, correspondant à l’estimation du coût net de la dissolution.
 
@@ -516,7 +500,6 @@ Le tableau ci-après indique les principaux postes du budget et leur évolution 
 [^10]: [10] Le coût total de cette opération, qui devrait s’achever en 2028, est estimé à 47 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t114 pages=23 -->
 |  | Réalisé › 2023 | Taux exécution | Budget › 2024 | Budget › 2025 | Var. budget 2025/2024 › En € | Var. budget 2025/2024 › En % |
@@ -540,7 +523,6 @@ Source : Commission commune des crédits de l’Assemblée nationale et du Séna
 Les dépenses de fonctionnement pour 2025 sont prévues en hausse de 2,6 % par rapport au budget pour 2024. Représentant 57,7 % du total, les charges parlementaires sont les principales dépenses de fonctionnement. Les charges de personnel, avec 33,0 %, sont l’autre grand poste de dépenses, le solde, soit 9,3 % du total, étant composé de dépenses de fonctionnement diverses.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ### Les charges parlementaires
 
@@ -567,7 +549,6 @@ Ainsi, en agrégeant la part « patronale » de cotisations employeur de l’Ass
 [^150]: 150 pour 2024. Onze groupes se sont constitués au début de la XVIIe législature. Leurs équipes sont en cours de reconstitution. 2- Les charges sociales liées aux pensions et aux prestations maladie dont bénéficient les députés, pour un montant de 79,4 M€, soit 22,8 % du total.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 Il s’agit des dépenses au titre de l’indemnité parlementaire de base, de l’indemnité de fonction, de l’indemnité de résidence, des prestations familiales et du supplément familial (cf. encadré infra). Ce poste est en légère augmentation par rapport au budget pour 2024 (+0,4 %). Cette hausse s’explique par la transposition des mesures issues des rencontres salariales de 2023 autres que la revalorisation du point d’indice ; il s’agit principalement de l’octroi de cinq points supplémentaires à l’ensemble des agents publics, s’appliquant également aux députés.
 
@@ -598,7 +579,6 @@ La hausse des charges de voyages et déplacements des députés et des collabora
 [^15]: [15] Dont le plafond individuel est passé, en 2020, de 15 500 € à 17 050 € (+10 %) pour les députés nouvellement élus et de 13 000 € à 14 300 € pour les autres députés. Il s’agit d’une enveloppe de crédits consommable sur les cinq ans de la législature, qui permet l’achat de matériel (ordinateurs,
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 téléphones portables, tablettes etc.), la création de sites internet, ainsi que les prestations associées (formations, hébergement, maintenance) pour les députés et leurs collaborateurs. Les charges de personnel
 
@@ -621,7 +601,6 @@ Le coût des personnels contractuels hors présidence, à hauteur de 29,5 M€ h
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 La principale dépense concernée est la contribution de l’Assemblée nationale à la Caisse de retraites des personnels, qui évolue sous l’effet de la hausse prévisionnelle des bénéficiaires des prestations de la Caisse (+24 personnes en 2025) et des effets de l’inflation sur le niveau des pensions, conduisant à une progression de 3,0 M€ des prestations vieillesse. Le taux du prélèvement sur les traitements en vigueur depuis le 1er janvier 2020 (10,85 % contre 10,31 % auparavant) étant reconduit en 2023, la progression du nombre de fonctionnaires cotisants conduirait à une hausse des recettes hors subvention (17,2 M€ en 2025 contre 17,0 M€ en 2024).
 
@@ -652,7 +631,6 @@ Les charges liées au recours à l’intérim et au remboursement des frais de m
 [^16]: [16] Cette sous-estimation serait de l’ordre de 6,5 M€ en retenant le coût moyen des agents par catégories (fonctionnaires et contractuels). Les autres dépenses de fonctionnement
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 Les subventions et versements assimilés s’accroîtront en 2025, atteignant 2,8 M€ contre 2,6 M€ en 2024, en raison essentiellement de la progression des dépenses de restauration relevant de l’Association pour la gestion des restaurants de l’Assemblée nationale (AGRAN) dans un contexte de hausse des prix alimentaires.
 
@@ -679,7 +657,6 @@ Les autres opérations, d’un montant global de 8,6 M€, visent principalement
 [^17]: [17] Ces dépenses regroupent les crédits relatifs aux annonces et insertions, à la communication événementielle, à la production et la diffusion des images télévisuelles, aux études et prestations multimédia, à la production de documents d’information et de communication ainsi qu’à la réalisation d’actions pédagogiques et d’information.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 - Des évolutions concernant le progiciel de gestion intégré SAP (1,0 M€) ;
 
@@ -715,7 +692,6 @@ Source : Commission commune des crédits – budget de l’Assemblée nationale 
 [^18]: [18] L’année 2022 est une année d’interlégislature, permettant la réalisation d’investissements plus important que les autres années ; en l’espèce les investissements informatiques s’établirent à 11,8 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 Outre la dotation de l’État, l’Assemblée nationale peut compter sur quelques recettes budgétaires propres. Ces dernières, toujours de faible montant, sont attendues à 2,1 M€ contre 1,9 M€ en 2024, soit une hausse de 0,2 M€ (+10,5 %). À noter toutefois que les réalisations peuvent largement dépasser les prévisions, comme ce fut le cas en 2023 (prévision à 1,9 M€ pour une exécution à 3,2 M€).
 
@@ -748,7 +724,6 @@ L’année 2024 a été marquée par la dissolution de l’Assemblée nationale,
 [^20]: [20] Voir l’annexe budgétaire « Pouvoirs publics » jointe au projet de loi de finances pour 2023.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 En application de l’article 16 bis de l’Instruction générale du Bureau de l’Assemblée nationale, un budget rectificatif a été adopté par le collège des Questeures le 24 juillet 2024. Il tire les conséquences des dépenses supplémentaires supportées et prévoit, à due concurrence du surcoût net engendré, une dotation complémentaire de l’État pour 2024 de 28,5 M€.
 
@@ -759,7 +734,6 @@ Les dépenses de l’Assemblée nationale devraient s’établir à 643,1 M€, 
 [^21]: [21] Cette opération est incluse dans la prévision globale mais fait l’objet d’un financement spécifique par les réserves de l’Assemblée nationale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ## Sénat
 
@@ -794,7 +768,6 @@ Les dépenses d’investissement s’inscrivent dans un cycle exceptionnel de tr
 Les principaux chantiers de 2023 ont concerné la restructuration des bâtiments des 26 et 36 rue de Vaugirard (5,22 M€), la fin de la rénovation et l’aménagement de la salle Clemenceau, de son foyer et de ses régies (3,38 M€), la restauration des façades et couvertures de l’Est du Palais du Luxembourg (2,67 M€) et celle d’une partie des grilles et murets du Jardin du Luxembourg (1,05 M€).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 ### Évolution des dépenses constatées du Sénat (ensemble des trois actions)
 
@@ -817,7 +790,6 @@ Source : Sénat, présentation Commission commune des crédits de l’Assemblée
 Pour financer le solde des dépenses non couvertes par la dotation de l’État, soit 12,02 M€, le Sénat a utilisé ses produits budgétaires, qui s’élèvent à 7,86 M€ (-0,41 M€ par rapport à 2022) et effectué un prélèvement sur disponibilités de 4,17 M€. Hors reversement de l’excédent des caisses de Sécurité sociale (1,65 M€ contre 1,94 M€ en 2022 et 0,92 M€ en 2021, les produits (6,21 M€) sont en ligne avec la prévision (6 M€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses du Sénat (ensemble des trois actions) en budget initial et en exécution
 
@@ -844,7 +816,6 @@ Cette hausse s’explique notamment par :
 Le Sénat doit en 2024[2] poursuivre ou achever des chantiers importants ; il en va notamment ainsi de la restructuration des immeubles des 26 et 36 rue de Vaugirard, qui nécessite une annuité de 7 M€, de la seconde phase de restauration des façades et couvertures des pavillons Est du Palais du Luxembourg, pour un montant estimé de 1,7 M€, de la restructuration du Petit Luxembourg Est et de la salle d’accueil du 15 ter rue de Vaugirard, à hauteur de 1,4 M€, et de la rénovation des grilles du jardin pour 1,3 M€. Les ressources comprennent la dotation de l’État, les produits attendus et un prélèvement sur disponibilités. La dotation de l’État, stable ou en baisse[3] de 2008 à 2021, a augmenté de 4,64 % en 2022 (+15 M€) et de 2,28 % en 2023 (+7,71 M€) dans le contexte d’une brusque reprise de l’inflation et de revalorisations successives de la valeur du point d’indice de la fonction publique. Pour 2024, la dotation a été augmentée de 2,07 %, principalement en raison d’une inflation prévisionnelle encore élevée (2,6 %[4]), de l’effet report de la dernière augmentation de la valeur du point[5] et de diverses mesures gouvernementales en faveur du pouvoir d’achat des agents publics.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 Dans ces conditions, la dotation de l’État couvre 94,98 % des dépenses prévisionnelles du budget réparti (contre 94,51 % en 2023 et 93,49 % en 2022). Les produits attendus s’élèvent à 6,45 M€ (contre 6 M€ en 2023 et 5,73 M€ en 2022). Le prélèvement sur les disponibilités du Sénat prévu serait en diminution (12,71 M€ inscrits en 2024, alors que 14,12 M€ étaient inscrits en 2023 ; en exécution, le prélèvement s’est élevé à 4,17 M€).
 
@@ -871,7 +842,6 @@ NB : les colonnes « Budget 2023 » et « Budget 2024 » correspondent au budget
 [^5]: [5] +1,5 % au 1er juillet 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses inscrites aux budgets 2024 et 2025 pour les trois actions[7]
 
@@ -890,7 +860,6 @@ Source : Sénat, présentation Commission commune des crédits de l’Assemblée
 [^7]: [7] Dans le cas de l’année 2024, certains montants figurant dans ce tableau sont légèrement différents de ceux mentionnés dans le tableau analogue figurant dans le rapport de la commission en vue du projet de loi de finances pour 2024. En effet, conformément à l’article 3 de son règlement budgétaire et comptable, le Sénat peut modifier la répartition des crédits entre comptes ou entre actions, sans que cela remette en cause le montant global du budget. 2. Les ressources
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ### Évolution du budget depuis 2012 (ensemble des trois actions)[10]
 
@@ -905,7 +874,6 @@ Les crédits alloués pour 2025 pour l’ensemble des trois actions regroupées 
 [^10]: [10] Dans le graphique, les budgets 2012 à 2024 sont les budgets répartis, le budget 2025 est le budget initial.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ### SENAT (ACTION N° 1)
 
@@ -928,7 +896,6 @@ Les deux principaux postes de la section de fonctionnement sont les dépenses li
 Outre les indemnités versées aux Sénateurs, ces dépenses au titre des 348 Sénateurs comprennent les charges de sécurité sociale et de retraite et les aides à l’exercice du mandat parlementaire. Le total des crédits liés au mandat parlementaire augmente de 0,44 %, cette évolution recouvrant des mouvements faiblement contrastés.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ### Dépenses liées au mandat parlementaire
 
@@ -949,7 +916,6 @@ Les principales dépenses sont la dotation versée à l’association pour la ge
 [^11]: [11] Pour mémoire, les régimes de retraites du Sénat, qui se caractérisent par un système mixte entre répartition et capitalisation, équilibrent leurs charges à court, moyen et long termes sans solliciter de subvention de la part de l’État. Les actifs financiers qui viennent en couverture des engagements de retraite et avantages similaires sont par nature distincts des disponibilités du Sénat.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ### Contribution à l’évolution des aides à l’exercice du mandat parlementaire
 
@@ -980,7 +946,6 @@ Le montant inscrit au titre de l’avance générale pour frais de mandat pour 2
 Le montant prévu pour l’avance spécifique informatique connaît une forte diminution : de 1,4 M€ selon les crédits répartis pour 2024, il est ramené à 0,78 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 La dépense en 2025 a été calculée en retenant l’hypothèse d’une consommation étale en 2024 et 2025 des droits ouverts en 2023 et non consommés en 2023 (1,5 M€), le montant ainsi obtenu étant légèrement majoré pour tenir compte d’éventuels nouveaux entrants.
 
@@ -1021,7 +986,6 @@ Dans le budget prévisionnel pour 2025, le total des comptes 61 et 62 atteint 40
 [^14]: [14] Réunion plénière de l’Assemblée parlementaire de la francophonie, célébration des 150 ans du Sénat républicain.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ### 1.1.3.3. Les charges exceptionnelles
 
@@ -1046,7 +1010,6 @@ Le Jardin du Luxembourg fait partie du domaine immobilier géré par le Sénat o
 [^15]: [15] Le programme de stabilité 2024-2027 présenté par le Gouvernement prévoit une inflation de 1,7 % en moyenne annuelle pour 2025.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ### Crédits et exécution du budget de l’action « Jardin du Luxembourg » 2023-2025
 
@@ -1069,7 +1032,6 @@ Pour 2025, le montant des produits attendus, 796 500 €, est stable par rapport
 Le budget relatif au Musée du Luxembourg est strictement identique à celui de 2024.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ### Crédits et exécution du budget de l’action « Musée du Luxembourg » 2023-2025
 
@@ -1092,7 +1054,6 @@ Compte tenu de l’inflation constatée en 2022 et 2023 et sur la base de l’in
 Le prélèvement prévisionnel sur les disponibilités du Sénat s’élèverait alors à 12,7 M€, comme dans le budget pour 2024.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ### LES PERSPECTIVES PLURIANNUELLES
 
@@ -1109,12 +1070,10 @@ Source : Sénat, présentation Commission commune des crédits de l’Assemblée
 Les prévisions de dépenses du Sénat augmentent en 2025 de 1,69 %, avec une hausse de 5,99 M€, soit 1,66 %, pour le fonctionnement, et de 0,32 M€, soit 2,57 %, pour l’investissement. Les produits budgétaires s’élèveraient à 6,75 M€ en 2025, en hausse de 4,65 % par rapport à l’année précédente. Afin de maintenir à un niveau inchangé par rapport à 2024 le prélèvement prévisionnel sur disponibilités destiné à assurer l’équilibre du budget du Sénat, la dotation de l’État augmentera de 1,7 %, ce qui la portera à 359,5 M€. Cette progression serait ainsi alignée sur celle des dépenses prévisionnelles du Sénat et sur l’inflation anticipée en 2025.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 Depuis 2017, le Sénat conduit des opérations d’investissement de grande ampleur, principalement destinées à la rénovation et à la modernisation de ses bâtiments et installations. Si les exercices 2024 et 2025 se caractérisent par une moindre dépense au regard des exercices précédents, le phasage des différentes opérations en cours ou dont le lancement s’imposera dès 2025 devrait à nouveau faire progresser fortement les dépenses d’investissement à partir de 2026. À cet égard, l’exercice 2025 peut être considéré comme un budget de transition. D’une part, la restructuration du 26-36 rue de Vaugirard arrivera à son terme, chantier majeur justifiant une dernière annuité de 2,8 M€ contre 7 M€ dans le budget réparti pour 2024. D’autre part, certaines opérations lancées dans la période récente monteront en puissance en 2025 (rénovation de la salle d’accueil du 15 rue de Vaugirard pour 2,9 M€, restauration des façades et des couvertures Est du Palais du Luxembourg pour 1,8 M€, refonte du système de vidéoprotection pour 0,7 M€), tandis que seront lancées plusieurs opérations de grande ampleur qui occasionneront en 2025 une dépense encore limitée (restauration des couvertures et charpentes du Petit Luxembourg Ouest pour 0,5 M€, remaniement et extension de la distribution d’eau glacée du Palais du Luxembourg pour 0,3 M€, amélioration des installations de chauffage, ventilation et climatisation du Palais pour 0,1 M€). Ces nouvelles opérations pèseront cependant fortement sur le budget du Sénat à compter de l’exercice 2026 et au moins jusqu’à la fin de la décennie.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 ## La Chaîne parlementaire
 
@@ -1139,7 +1098,6 @@ Public Sénat transmet chaque année au Conseil de Questure ses comptes annuels 
 Public Sénat transmet également au Président du Sénat ses comptes annuels et rapport de gestion arrêtés par le Conseil d’administration ainsi que les rapports de ses commissaires aux comptes, en vue de leur approbation par le Bureau du Sénat réuni en assemblée générale de l’actionnaire unique de la société Public Sénat.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 En ce qui concerne le budget pour 2025, la dotation à Public Sénat progresserait de 1,74 %, pour s’établir à 17 955 000 €, dont 17 425 000 € pour l’exploitation et 530 000 € pour l’investissement.
 
@@ -1174,7 +1132,6 @@ Source : Commission commune des crédits de l’Assemblée nationale et du Séna
 * Dotation versée le 1er juillet 2022, à la suite du renouvellement de l’Assemblée nationale
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 # Conseil constitutionnel
 
@@ -1206,7 +1163,6 @@ Depuis 2023, les dépenses du Conseil sont réparties selon les quatre « action
 Nota bene : les données présentées dans le présent tableau résultent de l’application d’une clé de répartition de référence entre les différentes actions. La sous répartition entre dépenses relatives aux rémunérations, au fonctionnement et à l’investissement a été opérée à ce stade sans qu’il ait pu être tenu compte de l’avancement effectif de tous les projets pluriannuels. Dans un cadre de fongibilité entre ces différentes actions, l’exécution pourra en différer puisqu’elle traduira la consommation réelle des crédits et prendra en compte, le cas échéant, des disponibilités restantes de l’année N-1.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 # Cour de justice de la République
 
@@ -1246,7 +1202,6 @@ La somme demandée est légèrement supérieure à celle allouée pour l’exerc
 La somme de 194 000 € est demandée pour l’exercice 2025, le nombre de fonctionnaires et de magistrats présents de façon permanente à la Cour a doublé, il est passé de 5 à 10 personnes depuis 2020.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 Le nouveau gardien, ancien membre de la gendarmerie nationale a pris ses fonctions le 15 janvier 2022. Le nettoyage qui était effectué par la précédente gardienne est à présent réalisé par une entreprise extérieure.
 

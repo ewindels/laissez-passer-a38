@@ -104,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Ville et logement 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -147,7 +146,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Ville et logement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -173,7 +171,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Ville et logement 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -204,7 +201,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Rénovation urbaine Programme n° 202 11 -->
 
 ## PROGRAMME 202
 
@@ -224,7 +220,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rénovation urbaine Programme n° 202 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -239,7 +234,6 @@ L’année 2006 est marquée par l’accélération de la montée en charge du p
 - renforcer l’accompagnement personnalisé des habitants (dans leur relogement et vers l’emploi), notamment en s’appuyant sur les clauses d’insertion ; le nouveau règlement de l’ANRU prévoit la prise en compte des capacités financières des ménages dans le relogement, avec tout l’accompagnement social nécessaire (déménagements, écoles,…) - renforcer la synergie entre projets de rénovation urbaine et contrats urbains de cohésion sociale.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 202 Rénovation urbaine 13 -->
 
 La phase d’élaboration des contrats urbains de cohésion sociale et la mise en place de l’Acsé ont été l’occasion de confirmer l’intérêt des partenaires nationaux et locaux pour le programme national de rénovation urbaine et pour son articulation avec les volets sociaux et économiques du développement urbain des quartiers sensibles. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -260,7 +254,6 @@ La phase d’élaboration des contrats urbains de cohésion sociale et la mise e
 - INDICATEUR 4.1 : coût moyen des opérations d’investissement financées dans le cadre du programme national de rénovation urbaine - INDICATEUR 4.2 : pourcentage de dépassement des délais et des coûts prévus pour tous les projets de construction, démolition, réhabilitation et résidentalisation achevés dans l’année
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rénovation urbaine Programme n° 202 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -303,7 +296,6 @@ La phase d’élaboration des contrats urbains de cohésion sociale et la mise e
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 202 Rénovation urbaine 15 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -328,7 +320,6 @@ La phase d’élaboration des contrats urbains de cohésion sociale et la mise e
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rénovation urbaine Programme n° 202 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -345,7 +336,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 202 Rénovation urbaine 17 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -362,7 +352,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rénovation urbaine Programme n° 202 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -391,7 +380,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 202 Rénovation urbaine 19 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -412,7 +400,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rénovation urbaine Programme n° 202 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -433,7 +420,6 @@ Action n°01 (69,97%)
 Action n°02 (30,03%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 202 Rénovation urbaine 21 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -444,7 +430,6 @@ La mission «Ville et logement» a pour objectif de réinsérer les zones urbain
 -l’action «logements participant à la rénovation urbaine» renvoie aux moyens mobilisés en faveur du logement dans les zones urbaines sensibles. Ils sont principalement destinés à la démolition, la construction et la réhabilitation de logements locatifs sociaux. Ils permettent de soutenir les projets initiés par les collectivités locales, en lien avec les organismes bailleurs ; - l’action «aménagement des quartiers participant à la rénovation urbaine» doit permettre la réalisation d’opérations d’aménagement urbain et de requalification des espaces de proximité, la création, la réhabilitation et la démolition d’équipements publics ou collectifs, la réorganisation des espaces propres à l’activité économique ou tout autre investissement concourant à la rénovation urbaine.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rénovation urbaine Programme n° 202 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -453,7 +438,6 @@ ACTION n° 01 : Logements participant à la rénovation urbaine
 ACTION n° 02 : Aménagement des quartiers participant à la rénovation urbaine
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 202 Rénovation urbaine 23 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -494,7 +478,6 @@ Commentaires techniques : Les résultats de l’enquête nationale logement 2006
 Commentaires techniques : Cet indicateur a été supprimé lors de l’élaboration du projet annuel de performance pour 2007 car il a été jugé difficile d’établir un lien direct entre son évolution et les performances du programme. En outre les délais de disponibilités des informations sont élevés ( les données les plus récentes portent aujourd’hui sur les revenus fiscaux perçus en 2002, les données sur les revenus perçus en 2004 ne seront disponibles qu’au second semestre 2007)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rénovation urbaine Programme n° 202 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -525,7 +508,6 @@ La réalisation 2005 marque un moindre niveau de satisfaction des habitants des 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 202 Rénovation urbaine 25 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -555,14 +537,12 @@ Commentaires techniques : Les réalisations 2004, 2005 et 2006 sont renseignées
 Commentaires techniques : Cet indicateur ne peut être renseigné en l’état en raison de l’indisponibilité des données nécessaires avant le développement complet du système d’information de l’ANRU, aussi des indicateurs alternatifs plus facilement mobilisables seront proposés dans le cadre du PAP 2008.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rénovation urbaine Programme n° 202 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
 Les premières informations disponibles sur la comparaison entre les dates programmées de démarrage des opérations et les dates de leur engagement effectif font apparaître que 40% des opérations dont le démarrage avait été programmé pour 2004 n’avaient pas fait l’objet d’un engagement au 31/12/2005 (sous la forme d’une décision attributive de subvention). Pour les opérations dont le démarrage a été programmé pour 2005, 48 % d’entre elles n’étaient effectivement pas engagées à fin 2006. Ces valeurs reflètent une accumulation des retards d’engagements entre les deux années dans un contexte de montée en charge rapide du nombre d’opérations programmées. Une évolution de même sens peut être lue à l’aide d’un indicateur relatif au niveau d’engagement des crédits programmés : fin 2005 le cumul des subventions engagées représentait 58,6% du cumul à la même date des subventions programmées, fin 2006 le même ratio se situait à 41,4%.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 202 Rénovation urbaine 27 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -604,12 +584,10 @@ Les premières informations disponibles sur la comparaison entre les dates progr
 La loi de finances pour 2006 (LFI 2006) a ouvert des crédits sur le programme 202 à hauteur de 305.000.000 € en autorisations d’engagement (AE) et 233.044.500 € en crédits de paiement (CP).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rénovation urbaine Programme n° 202 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Conformément à l’article 51 de la LOLF, les crédits du programme 202 ont fait l’objet d’une mise en réserve à hauteur de 5%, soit 15.252.225 € en AE et 11.652.225 € en CP. Ainsi 289.747.775 € en AE et 221.392.275 € en CP étaient utilisables initialement en gestion. Seules les AE ont fait l’objet d’une levée de gel avant la fin de gestion afin d’être notifiées à l’agence nationale de rénovation urbaine. Par contre, s’agissant des CP, la levée de gel n’est intervenue qu’à la clôture de la gestion. Deux mouvements externes ont abondé de manière significative les crédits ouverts par la LFI sur le programme 202. Il s’agit d’une part d’une ouverture de crédits de 85.716.382 € en CP dans le cadre de l’arrêté de report n°2006-365 du 27/03/2006 et d’autre part d’une ouverture de 60.000.000 € en AE dans le cadre de la loi de finances rectificative n°2006-1799 du 31/12/2006, portant ainsi les crédits utilisables à 365.044.500 € en AE et à 318.760.882 € en CP. Les tableaux affichent un montant total des engagements de 365.144.034 €. Il convient toutefois de préciser que ce montant est erroné car il prend en compte à tort, suite à une anomalie technique qui n’a pu être corrigée avant la clôture de la gestion, un montant d’engagement de 99.534 € qu’il convient de déduire. Ainsi la consommation s’établit au 31/12/2006 à 365.044.500 € en AE et à 216.887.460 € en CP, laissant ainsi des crédits sans emploi au 31/12/2006 à hauteur de 101.873.422 € en CP, soit un taux d’engagement de 100% et un taux de paiement de 68% par rapport aux crédits utilisables et 93,1% par rapport aux crédits ouverts en loi de finances 2006.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 202 Rénovation urbaine 29 -->
 
 <!-- tableau id=p029-t174 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -635,7 +613,6 @@ Conformément à l’article 51 de la LOLF, les crédits du programme 202 ont fa
 Le montant des restes à liquider sur les engagements antérieurs à 2006 s’élevaient au 1er janvier 2006 à 984.691.763€ dont 141.298.124 € au titre des grands projets de ville – opérations de renouvellement urbain, GPV ORU, (ex chapitre 67-10 article 30) et à 843.383.639 € au titre du programme national de rénovation urbaine (PNRU). Les paiements intervenus en 2006 s’élèvent à 44.676.858 € au titre des GPV-ORU et à 172.166.103 € pour le PNRU, soit 216.842.961 € au total. Les engagements 2006 s’élèvent à 365 M€ portant ainsi le montant des engagements devant être couverts par des crédits de paiement au cours des exercices ultérieurs à 1.133 M€, dont 96 M€ au titre des GPV-ORU et à 1.036 M€ au titre du PNRU.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rénovation urbaine Programme n° 202 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -663,7 +640,6 @@ Le montant des restes à liquider sur les engagements antérieurs à 2006 s’é
 Le montant ouvert par la loi de finances sur l’action 01 s’élève à 213.500.000 € en AE et à 133.000.000 € en CP. Toutefois au regard des crédits mis en réserve et des différents mouvements externes intervenus en cours de gestion, le montant des crédits utilisables en 2006 était de 255.500.000 € en AE et 190.516.272 € en CP, uniquement au titre du programme national de rénovation urbaine. La consommation s’établit à 255.500.000 € en AE soit un taux d’engagement de 100% et à 127.902.007 € en CP, soit un taux de paiement de 67,1% par rapport aux crédits disponibles et 96,2% par rapport aux crédits ouverts en loi de finances 2006. S’agissant du PNRU, la dépense a été exécutée à hauteur de 255.500.000 € en AE et 120.516.272 € en CP. S’agissant des GPV-ORU, on observe une consommation des CP à hauteur de 7.385.735 €. Toutefois, ces dépenses auraient dû être imputées sur l’action 02 – Aménagements des quartiers. Ainsi, s’agissant des AE, l’exécution a été conforme à la prévision. Les crédits de paiement sont versés à l’ANRU en fonction de ses besoins. L’agence a ainsi reçu en 2006 du budget de l’Etat un versement de 172,2 M€ dont 120,5 M€ au titre de l’action 01, complété par un versement de 100 M€ opéré par anticipation au titre des SACICAP (sociétés anonymes coopératives d’intérêt collectif pour l’accession à la propriété).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 202 Rénovation urbaine 31 -->
 
 <!-- tableau id=p031-t147 pages=31 -->
 - **Titre** : ACTION n° 02 : Aménagement des quartiers participant à la rénovation urbaine
@@ -689,7 +665,6 @@ Le montant ouvert par la loi de finances sur l’action 01 s’élève à 213.50
 Le montant ouvert par la loi de finances sur l’action 02 s’élève à 91.544.500 € en AE et à 100.044.500 € en CP. Toutefois au regard des crédits mis en réserve et des différents mouvements externes intervenus en cours de gestion, le montant des crédits utilisables en 2006 était de 109.544.500 € en AE, dont 109,5 M€ pour le PNRU et 44.500 € de crédits ouverts conformément au souhait des commissions des finances et 124.694.331 € en CP, dont 57 M€ au titre du programme national de rénovation urbaine, 43 M€ au titre des GPV-ORU et 44.500 € au titre des crédits ouverts à la demande des commissions des finances. Il est à noter que l’exécution entre les différentes catégories diffère de la prévision de manière importante ; ceci est dû au fait que la prévision au titre du PNRU prend en compte le bénéficiaire final alors qu’en exécution, la dépense est imputée à l’établissement public industriel et commercial qu’est l’ANRU (catégorie 62). Toutefois, l’équilibre général n’est pas remis en cause. La consommation s’établit à 109.544.500 € en AE soit un taux d’engagement de 100% et à 88.985.454 € en CP, soit un taux de paiement de 71,4%. S’agissant du PNRU, la dépense a été exécutée à hauteur de 91.500.000 € en AE et 51.649.831 € en CP. S’agissant des crédits ouverts à la demande des commissions des finances, les subventions accordées se sont élevées à 44.500 € en AE et en CP. S’agissant des GPV-ORU, on observe une consommation des CP à hauteur de 37.291.123 €. Ainsi, s’agissant des AE, l’exécution a été conforme à la prévision. Les crédits de paiement sont versés à l’ANRU en fonction de ses besoins. L’agence a ainsi reçu en 2006 du budget de l’Etat un versement de 172,2 M€ dont 51,7 M€ au titre de l’action 02, complété par un versement de 100 M€ opéré par anticipation au titre des SACICAP (sociétés anonymes coopératives d’intérêt collectif pour l’accession à la propriété).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rénovation urbaine Programme n° 202 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -705,7 +680,6 @@ Le montant ouvert par la loi de finances sur l’action 02 s’élève à 91.544
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 202 Rénovation urbaine 33 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -733,7 +707,6 @@ L'ANRU est un établissement public industriel et commercial (EPIC) (décret n°
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rénovation urbaine Programme n° 202 OPÉRATEURS PLR 2006 -->
 
 ## RESSOURCES DE L’OPÉRATEUR
 
@@ -786,7 +759,6 @@ La loi du 1er août 2003 précise que la contribution annuelle de l’Etat ne pe
 La loi de finances a ouvert 190 M€ au titre du PNRU. En outre, des crédits de report ont été ouverts à hauteur de 82.166.103 € portant ainsi le montant des CP utilisables à 272.166.103 €. En 2006, l’ANRU a bénéficié d’un versement du budget de l’Etat, programme 202 – Rénovation urbaine à hauteur de 172.166.103 €, complété par un versement de 100 M€ provenant des SACICAP (sociétés anonymes coopératives d’intérêt collectif pour l’accession à la propriété).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 202 Rénovation urbaine 35 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -867,7 +839,6 @@ D’EQUIPEMENT
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Rénovation urbaine Programme n° 202 ANALYSE DES COÛTS PLR 2006 -->
 
 ## DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -907,12 +878,10 @@ Le programme « Rénovation urbaine » bénéficie du soutien des programmes « 
 -les dépenses de fonctionnement courant de la Délégation interministérielle à la ville et du conseil national des villes à l’exception de celles destinées au programme d’études de l’Observatoire national des zones urbaines sensibles ; - les dépenses de fonctionnement des services déconcentrés destinées à des publications et des formations des acteurs locaux aux problématiques de la politique de la ville ; - les dépenses d’intervention gérées par les services déconcentrés à l’exception de celles destinées à l’évaluation des contrats urbains de cohésion sociale. Les personnels en poste à la délégation interministérielle à la Ville et les rémunérations associées sont inscrits sur l’action « Soutien » du programme « Développement et amélioration de l’offre de logement » et représentent 85,5 ETP en exécution budgétaire. Néanmoins, l’action « personnel relevant du programme Développement et amélioration de l’offre de logement de la mission « Ville et logement » » du programme « Aménagement, urbanisme et ingénierie publique » reçoit une partie du transfert en gestion du programme DAOL correspondant à la masse salariale des ETP d'administration centrale contribuant à la mise en oeuvre des politiques des programmes de la mission "Ville et logement". Pour le premier exercice du Rapport annuel de performance, il a été décidé de déverser directement vers les programmes « Equité sociale et territoriale et soutien », et « Rénovation urbaine », la part correspondant à l'activité des effectifs concourant à la mise en oeuvre de ces programmes. Ainsi, sur les 85,5 ETP, 10 ont été déversés sur le programme «Rénovation urbaine », les 75,5 restant sur le programme « Equité sociale et territoriale et soutien». Déversement relatif à la mission « Transports » Le ministère des transports, de l’équipement, du tourisme et de la mer assure pour partie la gestion de moyens mis à disposition des services œuvrant pour les politiques de la mission « Ville et logement » (gestion des agents, de l’immobilier, d’applications informatiques de gestion….). Le programme CPPE comprend donc des dépenses indivises (loyers, maintenance informatique….) en appui de la mise en œuvre de plusieurs programmes dont le programme «Rénovation urbaine». ANALYSE DES RÉSULTATS
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 202 Rénovation urbaine 37 -->
 
 L’écart total entre la prévision et l’exécution (–17,1 M€) s’explique d’une part par le montant des crédits restés sans emploi au 31 décembre 2006 (-101,8 M€), les crédits de paiement étant versés à l’ANRU en fonction des ses besoins, et d’autre part, par une ouverture de crédits par arrêté de report à hauteur de 85,7 M€. Par ailleurs, l’écart entre la dépense complète et la dépense directe du programme porte sur 6.6 M€ et s’explique principalement par la prise en compte des dépenses de soutien exécutées sur le programme « Equité sociale et territoriale et soutien».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Rénovation urbaine Programme n° 202 ANALYSE DES COÛTS PLR 2006 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -944,7 +913,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 -les charges à payer de personnel de l’exercice 2006 non ventilées par programme-action ont été réparties dans les coûts directs des actions principalement selon une clé statistique au prorata des ETP des actions des programmes dont le ministère de l’équipement à la charge ; - les charges à payer de l’exercice 2005 non ventilées par programme-action ont été réparties dans les coûts directs des actions selon une clé statistique au prorata du poids par sous-action de l’ensemble des charges à payer identifiées au bilan de clôture. Ces charges viennent en déduction des charges à payer 2006 (charges à payer 2006 directement fléchées sur la destination et auxquelles s’ajoutent les charges à payer de personnel ventilées statistiquement). Pour faciliter le premier exercice d’identification des coûts complets, les clés de déversement, tant en ce qui concerne les déversements internes que les déversements externes, sont identiques à celles retenues pour la partie dépenses complètes de l’analyse des coûts. Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être, au même titre que les dépenses, imputés directement sur les actions en fonction de leur destination, ou ventilés depuis l’action de soutien en utilisant les mêmes clés de répartition que les dépenses. La différence (35,9 M€) entre le coût complet (187,6 M€) et la dépense complète du programme « Rénovation urbaine» (223,5 M€) s‘explique essentiellement par la prise en compte des charges à rattacher à l’exercice (-29 M€) et des dotations aux provisions pour charges (-6,9 M€). Par ailleurs, l’écart entre coût direct et coût complet de la mise en œuvre du programme porte sur 6,5 M€ et s’explique principalement par la prise en compte des dépenses de soutien exécutées sur le programme « Equité sociale et territoriale ».
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 Équité sociale et territoriale et soutien Programme n° 147 41 -->
 
 ## PROGRAMME 147
 
@@ -965,7 +933,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Équité sociale et territoriale et soutien Programme n° 147 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -986,7 +953,6 @@ Dans le domaine de la politique de la ville, quatre événements principaux ont 
 - l’élaboration des contrats urbains de cohésion sociale (CUCS), afin d’élaborer un programme d’actions pour les quartiers prioritaires dont la nouvelle géographie est à l’occasion refondée et de fédérer les moyens de l’ensemble des partenaires locaux dans cinq champs prioritaires. Dans le domaine du développement économique et de l’accès à l’emploi, quinze nouvelles zones franches urbaines ont été délimitées par le décret du 19 décembre 2006, et l’extension de 31 anciennes zones saturées est préparé (décret à venir en mai 2007). Ces créations et ajustements de périmètres, en visant à enrichir le tissu commercial et artisanal des secteurs les plus fragiles, permettent de renforcer la mixité fonctionnelle et sociale des quartiers. La densité et la pérennité des entreprises qui y sont implantées témoignent de la vigueur du dynamisme économique impulsé. Par ailleurs, un effort a été porté sur les dispositifs visant à favoriser l’insertion professionnelle des publics les plus éloignés de l’emploi : Ecoles de la 2ème chance, Contrats d’insertion et de vie sociale… Le nombre des ateliers santé ville a augmenté de 45% en 2006, passant de 100 à 145, avec en perspective leur articulation avec les nouveaux groupements régionaux de santé publique, désormais principaux opérateurs des crédits de prévention en santé. Le programme de réussite éducative créé par la loi pour la cohésion sociale du 18 janvier 2005, a permis en 2006 la création de 11 internats supplémentaires, le développement du tutorat des universités et des grandes écoles, et l’augmentation du nombre d’équipes de réussite éducative : 375 projets existent à la fin de 2006, impliquant plus de 450 équipes pluridisciplinaires dans 400 communes. On observe donc une importante montée en puissance de ce dispositif, dont les impacts sur les résultats scolaires s’apprécieront dans les années à venir. En matière de développement de la citoyenneté et de prévention de la délinquance, une série de dispositifs innovants ont été développés en 2006, en partenariat avec les ministères de la Justice, de la Défense et de l’Intérieur : plus de 60 postes de travailleurs sociaux en commissariats ou services de gendarmerie, 9 centres d’accueil des victimes en urgence en milieu hospitalier, enfin les points d’accès au droit ont été multipliés, certains en milieu pénitentiaire. Enfin, s’agissant de la médiation sociale, le dispositif des adultes relais, intervenant dans les quartiers au plus près des besoins des habitants, a connu une hausse, accélérée sensiblement à la fin de l’année 2006. Les efforts de professionnalisation de ces acteurs se sont accru, parallèlement à la reconnaissance des métiers de la médiation sociale. Les préfets délégués à l’égalité des chances, nommés dans six départements en 2006, ont bénéficié d’une dotation complémentaire d’un montant total de 20,9 M€, augmentant ainsi de près de 70% leur dotation initiale. D’une façon générale, la dotation des différentes régions en crédits de fonctionnement en 2006 a été fortement augmentée par rapport à 2005, en raison de l’amendement voté au projet de loi de finances sur le programme 147. Dès lors, les instructions renforcées sur les thèmes principaux de la politique de la ville ont conduit à une consommation des crédits concentrée à 78% sur les quatre priorités du programme (hors exonération de charges sociales).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 147 Équité sociale et territoriale et soutien 43 -->
 
 Afin de rendre l’ensemble des moyens de la politique de la ville plus efficaces, l’environnement institutionnel pour la mise en œuvre des crédits du programme a largement évolué durant cette année. En effet, outre la mise en place de l’Acsé, l’année 2006 a été consacrée à la préparation et la négociation des nouveaux contrats urbains de cohésion sociale qui succèdent aux contrats de ville au début de l’année 2007. Cinq champs prioritaires d’intervention sont privilégiés : l’accès à l’emploi et le développement économique, l’habitat et l’amélioration du cadre de vie, la réussite éducative, la prévention de la délinquance et la citoyenneté, la santé. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1009,7 +975,6 @@ ZUS dans les unités urbaines dotées d’au moins une ZFU et celui constaté da
 - INDICATEUR 4.1 : part des crédits consacrés au financement des quatre priorités du programme (hors compensation des exonérations de charges sociales)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Équité sociale et territoriale et soutien Programme n° 147 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1054,7 +1019,6 @@ ZUS dans les unités urbaines dotées d’au moins une ZFU et celui constaté da
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 147 Équité sociale et territoriale et soutien 45 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1081,7 +1045,6 @@ ZUS dans les unités urbaines dotées d’au moins une ZFU et celui constaté da
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Équité sociale et territoriale et soutien Programme n° 147 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1099,7 +1062,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 147 Équité sociale et territoriale et soutien 47 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1117,7 +1079,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Équité sociale et territoriale et soutien Programme n° 147 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p048-t237 pages=48 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1154,7 +1115,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 147 Équité sociale et territoriale et soutien 49 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1203,7 +1163,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Équité sociale et territoriale et soutien Programme n° 147 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1225,7 +1184,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 147 Équité sociale et territoriale et soutien 51 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1249,7 +1207,6 @@ Action n°02 (52,07%)
 Action n°03 (5,59%)
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Équité sociale et territoriale et soutien Programme n° 147 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1264,7 +1221,6 @@ Conçues, à l’origine, comme des quartiers bénéficiant de toutes les foncti
 - parallèlement, ce programme doit permettre une mobilisation plus équitable et plus ciblée des politiques générales (emploi, santé, éducation, sécurité….) en faveur des zones urbaines sensibles et de leurs habitants. Les objectifs poursuivis à ce titre et les indicateurs y afférents relèvent du document de politique transversale dédié à la politique de la ville. La finalité est de réduire les écarts de développement entre les zones urbaines sensibles - ZUS - (notamment les secteurs les plus fragiles que sont les zones franches urbaines - ZFU - ) et leur environnement. Pour s’assurer de la pertinence de la géographie d’intervention du présent programme, il convient de veiller à l’adaptation de ce zonage aux évolutions économiques et sociales.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 147 Équité sociale et territoriale et soutien 53 -->
 
 Ce programme associe plusieurs ministères (intérieur, éducation nationale, justice, défense, emploi, cohésion sociale et logement, jeunesse et sports), le fonds d’action et de soutien pour l’intégration et la lutte contre les discriminations (FASILD), les collectivités locales et l’Union européenne. Le responsable du programme est le Délégué interministériel à la ville et au développement social urbain. Ce programme fait l’objet d’un budget opérationnel central et de budgets opérationnels de programme dont la responsabilité est confiée aux préfets de région. Il participe au document de politique transversale consacré à la politique de la ville. RÉCAPITULATION DES ACTIONS
 
@@ -1275,7 +1231,6 @@ ACTION n° 02 : Revitalisation économique et emploi
 ACTION n° 03 : Stratégie, ressources et évaluation
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Équité sociale et territoriale et soutien Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1309,7 +1264,6 @@ Commentaires techniques : La réalisation 2006 ne peut être renseignée. En eff
 Commentaires techniques : La réalisation 2006 ne peut être renseignée. En effet, les informations nécessaires à la mesure proviennent du répertoire SIRENE (Système Informatique pour le Répertoire des ENtreprises et des Etablissements), un système national d'identification des personnes physiques et morales et de leurs établissements, géré par l’Insee. Outil de connaissance du système productif, il rend compte de l'activité principale de chaque entreprise et établissement et gère également d'autres données économiques dont les principales sont les données de localisation, l'effectif salarié, la nature des mouvements qui affectent les unités (origine de la création par exemple) ainsi que leur historique. En résumé, il s’agit d’un fichier de référence servant de base pour toutes les investigations statistiques sur les entreprises, enquêtes ou exploitations de sources administratives. L’Insee ne transmet les fichiers correspondant à l’année précédente que dans le courant de l’été (juillet ou août).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Équité sociale et territoriale et soutien 55 -->
 
 <!-- tableau id=p055-t178 pages=55 -->
 - **Titre** : INDICATEUR 1.3 : écart entre le taux d’évolution annuelle du nombre de demandeurs d’emploi résidant dans les ZUS dans les unités urbaines dotées d’au moins une ZFU et celui constaté dans ces unités urbaines
@@ -1338,7 +1292,6 @@ Selon les dernières données disponibles, relatives à l’année 2005, la prog
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Équité sociale et territoriale et soutien Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p056-t113 pages=56 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -1364,7 +1317,6 @@ Le mouvement de réduction des retards scolaires de deux ans au niveau de la 6è
 Commentaires techniques : Cet indicateur a été supprimé lors de l’élaboration du projet annuel de performance pour 2007 en raison de l’absence de possibilités de le renseigner à court terme
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Équité sociale et territoriale et soutien 57 -->
 
 <!-- tableau id=p057-t178 pages=57 -->
 - **Titre** : INDICATEUR 3.2 : nombre de conflits de voisinage portés à la connaissance des bailleurs ou des services de police dans les quartiers où interviennent des "correspondants de nuit" (nombre moyen de conflits de voisinage par correspondant de nuit)
@@ -1400,7 +1352,6 @@ Commentaires techniques : Cet indicateur a été supprimé lors de l’élaborat
 La suppression de 3 indicateurs sur 4 lors de l’élaboration du PAP 2007 ne permet pas une véritable analyse de l’objectif dans son intégralité. Pour autant, s’agissant de la diffusion de l’information, le nombre d’abonnés à la Lettre d’information électronique a sensiblement augmenté avec 10.546 abonnés en 2006 contre 9.826 en 2005. La progression inférieure à la prévision, s’explique par un problème technique lié au blocage du module d’abonnement à plusieurs reprises. Un changement de prestataire doit intervenir en 2007. Cependant, avec un nombre de téléchargements en 2006 en très forte progression 1.558.000 en 2006 contre 1.000.000 en 2005, soit +55,8%, la cible 2008 (+80%) est d’ores et déjà atteinte et témoigne ainsi de la mise en œuvre d’une politique de communication ambitieuse à la fin de l’année 2006. En effet, la mise en place des contrats urbains de cohésion sociale ainsi que la création de l’agence nationale de cohésion sociale a nécessité la mise à disposition de nombreuses circulaires et autres guides méthodologiques afin d’accompagner tant les services déconcentrés de l’Etat que les partenaires institutionnels sur les changements majeurs intervenant en 2007.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Équité sociale et territoriale et soutien Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 4 : Optimiser l’utilisation des fonds dédiés au programme "équité sociale et territoriale" (du point de vue du contribuable)
 
@@ -1417,7 +1368,6 @@ La suppression de 3 indicateurs sur 4 lors de l’élaboration du PAP 2007 ne pe
 La réalisation est supérieure à la prévision. En effet, les crédits ouverts suite à l’amendement gouvernemental de 182 M€ en faveur de la politique de la ville, ont permis de renforcer les moyens alloués aux priorités du programme que sont la prévention de la délinquance, notamment avec la relance du dispositif adultes relais et le développement des mesures de justice de proximité, la réussite scolaire avec la montée en puissance du programme de réussite éducative, la santé avec la création de nouveaux ateliers santé ville.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 147 Équité sociale et territoriale et soutien 59 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1457,7 +1407,6 @@ La réalisation est supérieure à la prévision. En effet, les crédits ouverts
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Équité sociale et territoriale et soutien Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1470,12 +1419,10 @@ Le projet de loi de finances pour 2006 (PLF 2006) proposait des crédits sur le 
 - d’une annulation de 1.565.487 € en AE et en CP dans le cadre du décret d’avance n°2006-365 du 27/03/2006 pour le financement des mesures prises contre la grippe aviaire - d’une annulation de 15.300.000 € en AE et en CP dans le cadre du décret de virement n°2006-1516 du 04/12/2006 pour le financement de l’hébergement d’urgence - d’une annulation de 82 M€ en AE et de 22 M€ en CP dans le cadre de la loi de finances rectificative n°2006-1799 du 31/12/2006 ; 22 M€ en AE et en CP ont été annulés sur les crédits initialement mis en réserve et 60 M€ en AE sur les autorisations d’engagement sans emploi en fin de gestion pour abonder le programme national de rénovation urbaine. Par ailleurs des crédits ont été ouverts par arrêté de report (255.300 € en AE et en CP) et par rattachement de fonds de concours (24.900 € en AE et en CP). Le montant net des mouvements externes opérés en gestion s’établit ainsi à 98.585.287 € en AE et à –38.585.287 € en CP, portant les crédits utilisables à 669.400.693 € en AE et à 754.600.693 € en CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 147 Équité sociale et territoriale et soutien 61 -->
 
 En cours de gestion, d’importantes marges de manœuvre ont été dégagées, tant au plan central qu’au plan local ; elles ont principalement permis, grâce à la mise en œuvre de la fongibilité, en AE d’abonder le programme national de rénovation urbaine et en CP d’apurer les restes à charge du FIV investissement de manière significative. La consommation s’établit au 31/12/2006 à 631.044.391 € en AE et à 725.544.010 € en CP, laissant ainsi des crédits sans emploi au 31/12/2006 à hauteur de 38.356.302 € en AE et à 29.056.683 € en CP, soit un taux d’engagement de 94,3% et un taux de paiement de 96,2 % par rapport aux crédits utilisables.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Équité sociale et territoriale et soutien Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p062-t174 pages=62 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1502,7 +1449,6 @@ En cours de gestion, d’importantes marges de manœuvre ont été dégagées, t
 Les restes à payer au titre du FIV investissement (ex chapitre 67-10 article 10) s’élevait au 01/01/2006 à 234.750.313€. La LFI a ouvert à ce titre 40 M€, soit 17% des restes à liquider sur les opérations d’investissement engagées, principalement entre 2002 et 2005, et gérées par les services déconcentrés de l’Etat (préfectures ou directions départementales de l’équipement). A la veille de la négociation des contrats urbains de cohésion sociale, il apparaissait important de mobiliser des ressources complémentaires afin de répondre aux demandes de paiement des collectivités et de réduire de manière significative le montant de la dette exigible. Aussi, les marges de manœuvre dégagées en cours de gestion sur le programme, tant au plan central qu’au niveau local, ont été fongibilisées et affectées en priorité à l’apurement des restes à charge. Ainsi ce sont 76 M€ qui ont été consacrés à la résorption de la dette en sus des 40 M€ initialement alloués, soit 116.329.595 € au total qui ont permis de diminuer de près de moitié les restes à liquider sur les opérations engagées antérieurement à 2006.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 147 Équité sociale et territoriale et soutien 63 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1551,7 +1497,6 @@ Aucune dépense d’investissement ne devrait être imputée sur l’action 01. 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Équité sociale et territoriale et soutien Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Le montant ouvert par la loi de finances sur l’action 01 s’élève à 361.775.980 € en AE et à 381.665.980 € en CP. Toutefois au regard des crédits mis en réserve, des différents mouvements externes intervenus en cours de gestion et de la mise en œuvre de la fongibilité entre les unités de budgétisation, le montant des crédits utilisables en 2006 était de 320.272.805 € en AE et 389.162.805 € en CP. La consommation s’établit à 267.174.102 € en AE soit un taux d’engagement de 83,4% et à 352.422.550 € en CP soit un taux de paiement de 90,5%. Il est à noter que l’exécution entre les différentes catégories diffère de la prévision de manière importante ; ceci est dû à une hétérogénéité des principes d’imputation comptable entre les unités opérationnelles. Toutefois, l’équilibre général n’est pas remis en cause. En matière de prévention de la délinquance, les crédits ont été consacrés au financement de : Programme Ville Vie Vacances :
 
@@ -1564,7 +1509,6 @@ En matière de prévention de la délinquance, le CIV a également décidé de d
 Le montant prévu au PAP 2006 était de 43 M€ afin de financer les 2.867 conventions en cours au 1er janvier 2006, aucun renouvellement ni création n’étant autorisés. Toutefois, suite aux incidents dans les banlieues urbaines en novembre 2005, a été décidée une relance du dispositif (objectif de doublement, soit 6.000 postes) afin de favoriser la médiation sociale dans les territoires de la politique de la ville. Un abondement de cette ligne budgétaire à hauteur de 40 M€ a par conséquent été opéré suite à l’amendement gouvernemental portant ainsi le montant des crédits ouverts par la LFI à 83 M€. Néanmoins, compte tenu de la mise en réserve de 5%, le montant des crédits utilisables initialement est de 78,85 M€. Le montant des paiements réalisés au 31/12/2006 est de 48.238.733 €, soit un taux d’exécution de 61,2%. Ainsi des crédits ont été rendus disponibles à hauteur de 30,6 M€. S’agissant des crédits de paiement, cette marge de manœuvre a été redéployée au profit de la dette FIV en investissement à hauteur de 18 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 147 Équité sociale et territoriale et soutien 65 -->
 
 L’explication de cette sous consommation tient en deux éléments principaux. D’une part, la totalité des subventions relatives à la gestion 2006 n’ont pas été versées du fait du décalage dans le temps des demandes des associations qui parviennent parfois tardivement aux trésoreries générales. Le report des charges sur la gestion 2007 est estimé à environ 4 M€. D’autre part, la décision prise d’augmenter très nettement en 2006 le nombre d’adultes relais en place dans les quartiers n’a pas eu d’effet immédiat. En effet, en 2005, l’arrêt de ce dispositif avait été annoncée officiellement, dès lors il n’a pas été facile pour les services déconcentrés de convaincre les employeurs potentiels de la viabilité de la mesure. Ces derniers, collectivités ou associations, craignent de devoir assumer la charge des salaires à l’issue du dispositif. Ce n’est que progressivement, courant 2006, que la tendance a pu s’inverser, et les recrutements d’adultes relais reprendre, avec vigueur même sur le dernier trimestre. La période de négociation des futurs contrats urbains de cohésion sociale entre l’Etat et les villes a également joué dans un sens favorable, à cet égard. Le nombre de conventions s’établit au 31/12/2006 à 3.418 conventions actives, actant ainsi les renouvellement des conventions arrivées à échéance en 2006 et la création de 551 postes supplémentaires. La montée en charge du dispositif n’est devenue rapide qu’à la fin de 2006 et se poursuivra en 2007. S’agissant du volet « Prévention et développement social » des contrats de ville et contrats locaux de sécurité, les crédits alloués au financement des actions inscrites dans les contrats de ville en matière de prévention de la délinquance et de développement social ainsi que dans les contrats locaux de sécurité s’élèvent à 111.631.741 € et sont conformes à la prévision après l’abondement du FIV dont 40 M€ ont été réservés pour cette action. Ces crédits ont, d’une part permis d’augmenter d’environ 20% les subventions versées au titre de chaque contrat de ville et d’autre part ont été consacrés au financement d’actions de proximité notamment en faveur de la prévention de la délinquance et de l’intégration républicaine par la culture. En matière de développement social, les crédits ont également été consacrés au financement :
 
@@ -1575,7 +1519,6 @@ L’explication de cette sous consommation tient en deux éléments principaux. 
 - du programme de Réussite éducative, mis en place en 2005 dans le cadre du plan de cohésion sociale, qui vise à donner à chaque enfant en difficulté les chances de réussir son parcours éducatif à l’aide d’un suivi individualisé et favoriser un parcours d’excellence pour les jeunes issus des quartiers en difficulté et des réseaux d’éducation prioritaire. Les crédits ouverts par la LFI se sont élevés à 99 M€ en AE et en CP, dont 37 M€ suite à l’amendement gouvernemental, soit 94 M€ après mise en réserve. Le montant des paiements réalisés au 31/12/2006 est de 67.105.780 €, soit un taux d’exécution de 71,4%. Ainsi des crédits ont été rendus disponibles à hauteur de 27 M€. S’agissant des crédits de paiement, cette marge de manœuvre a été redéployée au profit des restes à payer du FIV en investissement (20 M€) S’agissant de la sous consommation relative aux projets et internats de réussite éducative (63 M€), l’explication tient en deux éléments principaux. D’une part, les nouveaux projets ou internats de réussite éducative mis en place ne sont financés qu’à partir du mois de septembre. D’autre part, la mise en œuvre du dispositif réussite éducative est complexe, et suppose une vraie réorientation des politiques menées dans le secteur éducatif jusqu’alors : la primauté donnée à l’individu sur le collectif et au parcours sur l’action nécessite un changement de mentalités et d’habitudes de travail, ainsi qu’une modification des postures professionnelles, liée notamment à la confidentialité des informations à partager. Les services de l’Etat, inspections académiques et préfectures, ont été vigilants sur ces exigences nouvelles du dispositif. L’embauche d’un coordonnateur, l’élaboration et la mise en place de l’équipe restreinte de suivi, le repérage des enfants qui nécessitent la mise en place de parcours individualisés demandent du temps. Enfin les structures porteuses ont été parfois longues à convaincre pour assumer le portage administratif et financier de ce nouveau dispositif. L’ensemble de ces éléments explique une montée en charge progressive des projets de réussite éducative en 2006. Toutefois, les équipes de réussite éducative ont poursuivi leur développement en s‘étendant à de nouveaux territoires. Fin 2006, 375 projets de réussite éducative ont été labellisées. Ils impliquent plus de 400 communes et représentent près de 450 équipes pluridisciplinaires de réussite éducative. Près de 80 000 enfants et adolescents bénéficient de cet accompagnement. S’agissant des internats de réussite éducative, 23 ont été labellisés en 2006. Ils offrent un cadre de travail satisfaisant et des conditions optimales d’encadrement et de soutien éducatif, psychologique et culturel à environ 300 enfants et adolescents des ZUS. En outre, des moyens ont été consacrés au partenariat réussite éducative à hauteur de 4.130.163 €. S’agissant du tutorat des universités et des grandes écoles : 40 projets ont été labellisés en 2006 (dont 30 projets portés par les grandes écoles, 6 par les universités et 4 par les classes préparatoires aux grandes écoles). Les montants alloués (806.750 €) ont été calculés sur la base d’un forfait de 1000€ par élève/an. Un cofinancement avec le ministère de l’éducation nationale a été mis en place pour le dispositif « 100.000 élèves, 100.000 tuteurs » à hauteur de 1 M€. Enfin, 32 associations ont été subventionnées au regard de leurs actions en matière de réussite éducative pour un montant total de 2.323.413 €, soit un montant moyen de subvention de 73.000 €.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Équité sociale et territoriale et soutien Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - des opérations d’aménagement des quartiers. S’agissant des autorisations d’engagement, ces opérations de faible ampleur ne relevant pas de la rénovation urbaine représentent environ 12 M€ de nouveaux engagements en 2006. S’agissant des crédits de paiement, ce sont 101 M€, soit 80% de l’apurement total, qui ont permis de solder les opérations antérieures engagées au titre du développement social dans les quartiers. ACTION n° 02 : Revitalisation économique et emploi
 
@@ -1610,7 +1553,6 @@ Aucune dépense de fonctionnement ne devrait être imputé sur l’action 02. Il
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 147 Équité sociale et territoriale et soutien 67 -->
 
 Le montant ouvert par la loi de Finances sur l’action 02 s’élève à 372.050.000 € en AE et à 377.360.000 € en CP. Toutefois au regard des crédits mis en réserve, des différents mouvements externes intervenus en cours de gestion et de la mise en œuvre de la fongibilité entre les unités de budgétisation, le montant des crédits utilisables en 2006 était de 313.983.667 € en AE et 339.872.742 € en CP. La consommation s’établit à 328.547.041 en AE soit un taux d’engagement de 104,6% et à 339.872.742 € en CP soit un taux de paiement de 102,5%. Le dépassement de la prévision s’explique par le fait que certaines catégories de crédits (FIV), lors de l’élaboration du budget sont ventilées dans les différentes actions en fonction de clés de répartition (issues de l’exécution 2005). L’exécution fait ainsi apparaître par action, sous réserve de l’exactitude des imputations comptables, un écart par rapport aux prévisions. Une actualisation des clés est par conséquent à envisager pour le PAP 2008. S’agissant du volet « Développement économique » des contrats de ville, les crédits alloués au financement des actions inscrites s’élèvent à 18.697.424 € et sont légèrement inférieurs à la prévision après l’abondement du FIV dont 10,1 M€ ont été réservés pour cette action, soit 20 M€ au total. Ces crédits ont été consacrés au financement d’actions de proximité en faveur de l’emploi et de l’insertion professionnelle. En matière de développement économique, les crédits ont également été consacrés au financement :
 
@@ -1627,7 +1569,6 @@ Le montant ouvert par la loi de Finances sur l’action 02 s’élève à 372.05
 - du service civil volontaire : créé par la loi pour l’égalité des chances du 31/03/2006, à la demande du président de la République, le service civil volontaire est un dispositif ouvert aux jeunes de 16 à 25 ans qui souhaite s’engager dans une mission en faveur de la collectivité et de l’intérêt général pour une période déterminée qui vise à développer le sens civique des jeunes et de faciliter leur insertion professionnelle. Les premiers agréments ayant été donnés aux structures accueillant ces jeunes en 2006, des crédits à hauteur de 10 M€ ont été versés à l’agence nationale de cohésion sociale et pour l’égalité des chances (Acsé) chargée du suivi de ce dispositif pour assurer les premiers financements. Non budgétisée initialement, cette dépense a pu être exécutée grâce au redéploiement de la marge de manœuvre dégagée sur les exonérations de charges sociales en ZFU.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Équité sociale et territoriale et soutien Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - de la compensation des exonérations de charges sociales en ZFU : le PLF pour 2006 prévoyait une dépense de 339 M€ à ce titre. L’amendement gouvernemental au PLF a ajouté 20M€ à ce montant initial. En effet, à la suite des évènements de novembre 2005, a été acté le principe de la création de 15 nouvelles zones franches et de l’extension d’une trentaine de zones existantes. Ces dernières, pour les plus anciennes remontant à 1997, n’étaient plus dans la capacité d’accueillir de nouvelles entreprises : leurs réserves foncières étant complètement épuisées. Les organismes chargés d’estimer le montant des exonérations nécessaires pour l’année à venir ont donc anticipé cette évolution de la réglementation. Après une mise en réserve de 5%, les crédits utilisables en gestion ont donc été de 341 M€ en AE et en CP. Au 31/12/2006, la consommation s’établit à 292.909.684 € en AE et en CP, soit 86% des crédits utilisables, dont :
 
@@ -1636,7 +1577,6 @@ Le montant ouvert par la loi de Finances sur l’action 02 s’élève à 372.05
 - des opérations d’aménagement des quartiers. S’agissant des autorisations d’engagement, ces opérations de faible ampleur ne relevant pas de la rénovation urbaine représentent environ 3 M€ de nouveaux engagements en 2006. S’agissant des crédits de paiement, ce sont 15 M€, soit 20% de l’apurement total, qui ont permis de solder les opérations antérieures engagées au titre du développement économique dans les quartiers.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 147 Équité sociale et territoriale et soutien 69 -->
 
 <!-- tableau id=p069-t147 pages=69 -->
 - **Titre** : ACTION n° 03 : Stratégie, ressources et évaluation
@@ -1674,7 +1614,6 @@ Le montant ouvert par la loi de finances sur l’action 03 – titre 3 s’élè
 Le montant ouvert par la loi de finances sur l’action 03 – titre 5 s’élève à 400.000 € en AE et en CP. Toutefois au regard des crédits mis en réserve, des différents mouvements externes intervenus en cours de gestion et de la mise en œuvre de la fongibilité entre les unités de budgétisation, le montant des crédits utilisables en 2006 était de 3.650.000 € en AE et 2.400.000 € en CP. La consommation s’établit à 3.297.589 € en AE soit un taux d’engagement de 90,3% et à 1.552.189 € en CP soit un taux de paiement de 64,7%.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Équité sociale et territoriale et soutien Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 S’agissant des acquisitions, le montant des investissements réalisés par la centrale en 2006 (97.589 € d’engagement et 52.189 € de paiement) sont largement inférieurs à la prévision (400.000 € en LFI) et consistent uniquement en l’acquisition d’un véhicule et le renouvellement de licences informatiques pour l’Observatoire nationale des zones urbaines sensibles (ONZUS). S’agissant des travaux, une subvention, non budgétisée lors de l’élaboration du PAP 2006, a été notifiée (3.250.000 €) à l’établissement de maîtrise d’ouvrage des travaux culturels (EMOC) au titre d’une participation aux travaux d’aménagement de la Cité nationale pour l’histoire de l’immigration (CNHI). Le paiement 2006 est intervenu à hauteur de 1.500.000 €, 500.000 € ayant été reportés sur 2007 du fait de la signature tardive de l’avenant à la convention.
 
@@ -1692,7 +1631,6 @@ S’agissant des acquisitions, le montant des investissements réalisés par la 
 Le montant ouvert par la loi de finances sur l’action 03 – titre 6 s’élève à 26.160.000 € en AE et en CP. Toutefois au regard des crédits mis en réserve, des différents mouvements externes intervenus en cours de gestion et de la mise en œuvre de la fongibilité entre les unités de budgétisation, le montant des crédits utilisables en 2006 était de 24.738.920€ en AE et en CP. La consommation s’établit à 25.305.561 € en AE soit un taux d’engagement de 102,3% et à 26.251.268 € en CP soit un taux de paiement de 106,1%. Le dépassement de la prévision s’explique par le fait que certaines catégories de crédits (FIV), lors de l’élaboration du budget sont ventilées dans les différentes actions en fonction de clés de répartition (issues de l’exécution 2005). L’exécution fait ainsi apparaître par action, sous réserve de l’exactitude des imputations comptables, un écart par rapport aux prévisions. Une actualisation des clés est par conséquent à envisager pour le PAP 2008. S’agissant du volet « Stratégie, Ressources, Evaluation » des contrats de ville, les crédits alloués au financement des équipes et directions de projets ainsi qu’aux postes de chargés de mission « prévention de la délinquance » s’élèvent à 15.456.501 € et semblent inférieurs à la prévision annoncée dans le PAP (19,4 M€). Toutefois, une hétérogénéité des principes d’imputation comptable entre les unités opérationnelles entre les actions expliquent très certainement cet écart. Des crédits ont également été consacrés au financement des centres de ressources régionaux dédiés à la politique de la ville à hauteur de 1.562.877 €. A raison d’une aide moyenne de l’Etat de 104.200 €, ce sont ainsi 15 projets subventionnés dans 13 régions. Il est à préciser que la justification au premier euro du PAP 2006 était erronée et que cette exécution est conforme aux prévisions qui auraient dues être affichées. Les contrats de ville (2000-2006) arrivant à échéance, des moyens ont été alloués afin de permettre un bilan de ces contrats ; ces bilans se sont souvent conjugués localement avec des diagnostics et réflexions stratégiques préparatoires aux des contrats urbains de cohésion sociale. Le montant total alloué, supérieur de 25% par rapport à la prévision, s’élève à 3.827.525 €, soit environ 15.000 € en moyenne par contrat de ville. Suite à l’amendement gouvernemental et après mise en réserve, les crédits destinés aux financements des associations « têtes de réseau » et aux postes Fonjep s’élèvent à 5,5 M€. Ainsi, d’une part, 78 associations ou fédérations nationales ont été subventionnées pour un montant total de 3.159.500 €, soit un montant moyen de subvention de 40.000 €. D’autre part, ce sont 280 postes Fonjep, dont, conformément aux mesures du CIV du 9 mars 2006 100 nouveaux ont été financés, pour une dépense totale de 1.818.240 €.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 Équité sociale et territoriale et soutien OPÉRATEURS Programme n° 147 71 -->
 
 # OPÉRATEURS
 
@@ -1712,7 +1650,6 @@ Le montant ouvert par la loi de finances sur l’action 03 – titre 6 s’élè
 Aucun opérateur n’a été financé en 2006 sur le programme 147. Il s’agit probablement d’une erreur d’imputation comptable qui n’a pu être corrigée avant la clôture de la gestion.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Équité sociale et territoriale et soutien Programme n° 147 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1783,7 +1720,6 @@ D’EQUIPEMENT
 D’EQUIPEMENT
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 Équité sociale et territoriale et soutien ANALYSE DES COÛTS Programme n° 147 73 -->
 
 <!-- tableau id=p073-t147 pages=73 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1825,7 +1761,6 @@ Les différentes fonctions de soutien au programme « Equité sociale et territo
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Équité sociale et territoriale et soutien Programme n° 147 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p074-t126 pages=74 -->
 |  |  |
@@ -1841,7 +1776,6 @@ S’agissant des déversements entre programmes, le programme « Equité sociale
 L’écart total entre la prévision et l’exécution (-67,8 M€) s’explique d’une part par le montant des crédits restés sans emploi au 31 décembre 2006 (29 M€), principalement sur les unités de budgétisation Adultes relais et Réussite éducative ; en effet, la montée en charge de ces dispositifs a été progressive et ne s’est accélérée qu’en fin de gestion. D’autre part, cet écart s’explique par le montant des crédits annulés en cours de gestion par voie de décrets et par la loi de finances rectificative (38,5 M€). Enfin, la mise en œuvre de la fongibilité, tant au plan central qu’au plan local, modifie, de manière significative par rapport à la prévision, le montant de la dépense exécutée sur chacune des actions «Prévention et développement social» et «Revitalisation économique et emploi». Par ailleurs, l’écart entre la dépense complète et la dépense directe du programme n’est pas significative dans la mesure où l’on observe une compensation des déversements opérés entre les différents programmes concourant à cette politique publique. En effet, le programme « Equité sociale et territoriale » contribue à la mise en œuvre du programme « Rénovation urbaine » à hauteur de 5,9 M€ mais bénéficie parallèlement des moyens inscrits sur les programmes « Aménagement, urbanisme et ingénierie publique » et « Conduite et pilotage des politiques d’équipement » à hauteur de 5,5 M€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 Équité sociale et territoriale et soutien ANALYSE DES COÛTS Programme n° 147 75 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1874,7 +1808,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 -les charges à payer de personnel de l’exercice 2006 non ventilées par programme-action ont été réparties dans les coûts directs des actions principalement selon une clé statistique au prorata des ETP des actions des programmes dont le ministère de l’équipement à la charge ; - les charges à payer de l’exercice 2005 non ventilées par programme-action ont été réparties dans les coûts directs des actions selon une clé statistique au prorata du poids par sous-action de l’ensemble des charges à payer identifiées au bilan de clôture. Ces charges viennent en déduction des charges à payer 2006 (charges à payer 2006 directement fléchées sur la destination et auxquelles s’ajoutent les charges à payer de personnel ventilées statistiquement). Pour faciliter le premier exercice d’identification des coûts complets, les clés de déversement, tant en ce qui concerne les déversements internes que les déversements externes, sont identiques à celles retenues pour la partie dépenses complètes de l’analyse des coûts. Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être, au même titre que les dépenses, imputés directement sur les actions en fonction de leur destination, ou ventilés depuis l’action de soutien en utilisant les mêmes clés de répartition que les dépenses. La différence (25M€) entre le coût complet (700,2 M€) et la dépense complète du programme « Equité sociale et territoriale et soutien» (725,2 M€) s‘explique par la prise en compte des charges à rattacher à l’exercice (-13 M€) et des dotations aux provisions pour charges (-11M€). Par ailleurs, l’écart entre coût direct et coût complet de la mise en œuvre du programme « Equité sociale et territoriale » n’est pas significatif dans la mesure où l’on observe une compensation des déversements opérés entre les différents programmes concourant à cette politique publique. En effet, le programme « Equité sociale et territoriale » contribue à la mise en œuvre du programme « Rénovation urbaine » à hauteur de 5,9 M€ mais bénéficie parallèlement des moyens inscrits sur les programmes « Aménagement, urbanisme et ingénierie publique » et « Conduite et pilotage des politiques d’équipement » à hauteur de 5,7 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 Aide à l’accès au logement Programme n° 109 79 -->
 
 ## PROGRAMME 109
 
@@ -1894,7 +1827,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Aide à l’accès au logement Programme n° 109 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1915,14 +1847,12 @@ Le programme « Aide à l’accès au logement » regroupe les aides dites à la
 - INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision d’expulsion - INDICATEUR 2.2 : pourcentage des ménages sortant des centres d’hébergement et de réinsertion sociale (CHRS) ayant accédé à un logement autonome
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 109 Aide à l’accès au logement 81 -->
 
 ## OBJECTIF 3 : Veiller à une bonne information du public dans le domaine du logement
 
 - INDICATEUR 3.1 : taux de satisfaction des usagers ayant consulté une association départementale pour l’information sur le logement (ADIL)
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Aide à l’accès au logement Programme n° 109 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1965,7 +1895,6 @@ Le programme « Aide à l’accès au logement » regroupe les aides dites à la
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 109 Aide à l’accès au logement 83 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1990,7 +1919,6 @@ Le programme « Aide à l’accès au logement » regroupe les aides dites à la
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Aide à l’accès au logement Programme n° 109 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2007,7 +1935,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 109 Aide à l’accès au logement 85 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2024,7 +1951,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Aide à l’accès au logement Programme n° 109 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p086-t237 pages=86 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2052,7 +1978,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 109 Aide à l’accès au logement 87 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2065,7 +1990,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Aide à l’accès au logement Programme n° 109 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -2093,7 +2017,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 109 Aide à l’accès au logement 89 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2114,7 +2037,6 @@ Action n°01 (99,85%)
 Action n°02 (0,15%)
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Aide à l’accès au logement Programme n° 109 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2127,7 +2049,6 @@ ACTION n° 01 : Aides personnelles
 ACTION n° 02 : Accompagnement des publics en difficulté
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 109 Aide à l’accès au logement 91 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2166,7 +2087,6 @@ Commentaires techniques : Indicateur non disponible en 2006 et abandonné dans l
 - des réserves de fond : la répartition du poids des crédits entre les différentes catégories de l’indicateur résulte de l’application d’un barème. Une modification de la répartition du poids des crédits entre les différentes catégories concernées dépend de décisions politiques dont le périmètre est plus large que celui dont le responsable de programme a la charge. Le renseignement de la cible ne pouvait être que la reconduction des chiffres calculés à partir du dernier échantillon des bénéficiaires disponible, ce qui ne présentait pas un grand intérêt.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Aide à l’accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 - des réserves sur la fiabilité technique résultant de la méthode de calcul : les données étant calculées à partir des échantillons de bénéficiaires fournis par la Caisse nationale des allocations familiales (CNAF) et la Caisse centrale de la mutualité sociale agricole (CCMSA), des risques existent en matière de fiabilité de la représentativité de chaque catégorie. L’échantillon risque, en effet, de sous représenter ou de sur représenter le poids des différentes catégories. C’est pour l’ensemble de ces raisons que cet indicateur est devenu un élément de contexte à partir du PAP 2007. Les valeurs 2006 dépendent de l’échantillon des bénéficiaires 2006 non disponibles à ce jour. Cet indicateur, même s’il n’a pas été abandonné principalement pour cette raison, comporte bien des difficultés de calcul. ANALYSE DES RÉSULTATS
 
@@ -2195,7 +2115,6 @@ Commentaires techniques : Les données relatives au réalisé 2006 seront dispon
 Commentaires techniques : La circulaire de la Direction générale de l’action sociale (DGAS) relative aux remontées statistiques (21/04/06) prévoit que les données doivent être transmises par les CHRS aux Directions départementales des affaires sanitaires et sociales (DDASS) pour le 30 avril de chaque année. Après validation par ces dernières, les remontées statistiques seront transmises avant le 30 juin à la DGAS qui les transmettra à son tour à la Direction générale de l’urbanisme, de l’habitat et de la construction (DGUHC). Les données afférentes à cet indicateur sont extraites des comptes administratifs des 750 CHRS qui doivent le produire (ainsi que leur rapport d'activité)  avant le 30 avril de l'année suivant celle à laquelle ils se rapportent, soit le 30 avril de l'année n+1 (Art. R.314-49, Code de l'action sociale et des familles). La validation de ces informations par les DDASS, puis leur transmission à la DGAS expliquent l'impossibilité dans laquelle se trouve la DGUHC d'obtenir ces valeurs plus tôt.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 109 Aide à l’accès au logement 93 -->
 
 ## OBJECTIF n° 3 : Veiller à une bonne information du public dans le domaine du logement (du point de vue de l’usager)
 
@@ -2212,7 +2131,6 @@ Commentaires techniques : L’indicateur « taux de satisfaction des usagers aya
 En ce qui concerne l’indicateur 3-1, l’enquête ayant été lancée à la fin de l’année 2005, les prévisions 2006 n’ont pas été renseignées. Il n’est donc pas possible de constater un écart entre la prévision et l’exécution. En effet, sauf à souhaiter atteindre un taux de satisfaction de 100%, les prévisions de l’année N+1 ne peuvent être établies qu’en référence aux résultats de l’année précédente. La réalisation 2006 (résultat de l’année 2005), soit 95,4 %, correspond à la moyenne des réponses fournies sur 12 questions portant sur la prise de rendez-vous et le respect des horaires, l’appréciation sur la consultation et l’intérêt porté au site internet. La réalisation de 95,4 % est tout à fait encourageante, dans la mesure où certaines questions posées ont pu faire baisser le taux. Par exemple, lorsqu’on demande à une personne si des informations complémentaires lui auraient été utiles et qu’elle répond par l’affirmative, cela signifie qu’elle aurait souhaité que le conseiller de l’ADIL aille au-delà des missions qui lui sont confiées (intervention dans un litige ou un contentieux, proposition d’une offre de logement, etc…). De même, la mesure de l’efficacité des explications données par une ADIL dépend également du niveau de compréhension des personnes sondées.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2254,7 +2172,6 @@ En ce qui concerne l’indicateur 3-1, l’enquête ayant été lancée à la fi
 La dotation inscrite en loi de finances initiale pour le programme « aide à l’accès au logement » était de 5 114 676 000 euros en AE=CP. Ces crédits ont fait, en début d’exercice, l’objet d’une mise en réserve de 5% (soit 255 733 800 euros) qui a été levée à l’automne. 225 090 euros en AE=CP ont été reportés de l’exercice 2005 sur celui de 2006. Le montant des crédits ouverts a donc atteint la somme de 5 114 901 090 euros d’AE=CP. Ont été consommés 5 114 811 020 euros. 90 070 euros étaient disponibles en fin d’exercice.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 95 -->
 
 <!-- tableau id=p095-t174 pages=95 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2280,7 +2197,6 @@ La dotation inscrite en loi de finances initiale pour le programme « aide à l�
 Compte tenu de leur nature, les dépenses imputées sur le présent programme sont inscrites et exécutées en AE=CP.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2329,7 +2245,6 @@ Pour l’année 2006, les charges du fonds national d’aide au logement (FNAL) 
 (* y compris compensation des exonérations pour les entreprises de 10 à 19 salariés)
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 97 -->
 
 <!-- tableau id=p097-t147 pages=97 -->
 - **Titre** : ACTION n° 02 : Accompagnement des publics en difficulté
@@ -2367,7 +2282,6 @@ Les subventions de fonctionnement versées par l’Etat à certaines fédératio
 - 1 361 430 euros en faveur de 30 associations totalement engagés et payés en 2006, - 305 000 euros en faveur du GIP habitat et insertion sociale créé dans le courant de l’année 2006, - au titre des crédits ouverts conformément au souhait des commissions des finances (26 000 euros), seuls deux dossiers ont été transmis au responsable de programme malgré de nombreuses relances. De ce fait, n’ont pu être effectivement consommés que 9 500 euros. Le montant des crédits disponibles en fin d’exercice s’élevait à 90 070 euros.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Aide à l’accès au logement Programme n° 109 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2404,7 +2318,6 @@ CONDUITE ET PILOTAGE DES POLITIQUES
 D’ÉQUIPEMENT
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 109 Aide à l’accès au logement 99 -->
 
 <!-- tableau id=p099-t147 pages=99 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2451,7 +2364,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Le programme « Aide à l’accès au logement » bénéficie, d’une part, d’un déversement en provenance de l’action « Soutien » du programme « Développement et amélioration de l’offre de logement » (mission Ville et logement) et d’autre part, d’un déversement en provenance du programme « Conduite et pilotage des politiques d’équipement » (mission Transports). Déversement en provenance du programme « développement et amélioration de l’offre de logement » Comme indiqué dans le chapitre du rapport annuel de performance du programme « développement et amélioration de l’offre de logement », le programme « aide à l’accès au logement » bénéficie du déversement d’une partie des dépenses consommées en 2006 au titre de l’action « soutien » du programme DAOL, au prorata des effectifs par action. Parmi les agents en poste à la direction générale de l’urbanisme, de l’habitat et de la construction, 30,5 ETPT ont participé à la mise en œuvre des actions « aides personnelles » et « accompagnement des publics en difficulté » du programme « aide à l’accès au logement ». A ce titre, près de 18% des dépenses de fonctionnement de DAOL sont déversés sur ce programme. Déversement en provenance du programme « Conduite et pilotage des politiques d’équipement » Le ministère des transports, de l’équipement, du tourisme et de la mer continue à assurer la gestion des moyens pour les politiques de la mission « Ville et logement ». C’est pourquoi le programme « Conduite et pilotage des politiques d’équipement » (CPPE) de la mission Transports déverse dans toutes les actions du programme les dépenses correspondant aux actions mutualisées menées par ce programme en appui des programmes sectoriels. Il s’agit notamment des dépenses indivises (fluides, loyers…), des dépenses liées à la gestion opérationnelle des ressources humaines et à la gestion financière et comptable, des dépenses de politique et de gestion de l’immobilier. Les règles de déversement des actions de soutien du programme « conduite et pilotage des politiques d’équipement » sont identiques à celles exposées dans le projet annuel de performance, mais une approche distinguant les dépenses d’administration centrale des dépenses des services déconcentrés a permis d’affiner les clés de répartition, modifiant ainsi l’équilibre des déversements opérés depuis le programme soutien.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 109 Aide à l’accès au logement 101 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2482,7 +2394,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 -certaines charges (litiges communautaires par exemple) ont été exclues de l’inventaire, compte tenu de l’impossibilité à ce stade de les rattacher au niveau programme/action ; - les charges à payer de personnel de l’exercice 2006 non ventilées par programme-action ont été réparties dans les coûts directs des actions principalement selon une clé statistique au prorata des ETP des actions des programmes dont le ministère de l’équipement à la charge; - les charges à payer de l’exercice 2005 non ventilées par programme-action ont été réparties dans les coûts directs des actions selon une clé statistique au prorata du poids par sous-action de l’ensemble des charges à payer identifiées au bilan de clôture. Ces charges viennent en déduction des charges à payer 2006 (charges à payer 2006 directement fléchées sur la destination et auxquelles s’ajoutent les charges à payer de personnel ventilées statistiquement). Les charges à payer à l’encontre des organismes sociaux n’ont pas non plus été prises en compte pour ce premier exercice. Pour faciliter le premier exercice d’identification des coûts complets, les clés de déversement, tant en ce qui concerne les déversements internes que les déversements externes, sont identiques à celles retenues pour la partie dépenses complètes de l’analyse des coûts des actions de soutien du programme « Conduite et pilotage des politiques d’équipement » et de l’action « soutien » du programme « développement et amélioration de l’offre de logement ». A ce titre, 17,68% des coûts complets de fonctionnement de DAOL sont déversés sur ce programme. Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être, au même titre que les dépenses, imputés directement sur les actions en fonction de leur destination, ou ventilés depuis l’action de soutien en utilisant les mêmes clés de répartition que les dépenses.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement Programme n° 135 105 -->
 
 ## PROGRAMME 135
 
@@ -2502,7 +2413,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Développement et amélioration de l’offre de logement Programme n° 135 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2517,7 +2427,6 @@ Dans le domaine du logement, l’année 2006 est marquée par l’adoption de la
 - le dynamisme de la construction : 562 000 logements ont été autorisés en 2006 et 421 000 mis en chantier, chiffres en croissance qui font suite aux progressions importantes enregistrées les deux années précédentes, - la réussite de la mise en œuvre de la deuxième année du plan de cohésion sociale au cours de laquelle 96.510 logements locatifs sociaux ont été financés, contribuant à une réduction progressive du grave déséquilibre entre offre et demande de logement, lié aux retards de construction accumulés depuis une dizaine d’années. L’inflexion des tendances haussières constatée en fin d’année 2006 tant en ce qui concerne le marché immobilier que les niveaux de loyers enregistre, par ailleurs, l’efficacité des politiques poursuivies. La part des demandeurs dont l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne reste trop élevée, notamment dans les zones les plus tendues, dans lesquelles la production de logements locatifs sociaux est la plus difficile compte tenu notamment de l’augmentation du coût du foncier. Toutefois, la création de nouveaux outils par la loi portant engagement national pour le logement doit faciliter, à l’avenir, la production de foncier. Par ailleurs, la réorientation des aides de l’ANAH sur ces zones permet d’y développer une offre de logements à loyers maîtrisés. La montée en puissance des dispositifs d’aide à l’accession sociale, qu’il s’agisse de la TVA à 5,5% dans les zones de rénovation urbaine, de la majoration du prêt à 0% du « Pass-foncier » ou de la « maison à 100 000€ », devrait également permettre de réamorcer des parcours résidentiels positifs et une plus grande fluidité du parc social. Le développement et l’amélioration de l’offre de logement sont directement concernés par les enjeux du développement durable. A ce titre, la mixité des villes et des quartiers constitue un axe important, sur lequel on enregistre cette année une évolution positive dans le rattrapage du déficit de logements sociaux dans les communes « article 55 » de la loi du 13 décembre 2000 (« solidarité et renouvellement urbains »), dans lesquelles ce déficit était le plus marqué. De même la lutte contre l’habitat indigne, si elle reste très en deçà des besoins, mobilise les partenaires concernés. Enfin, l'accessibilité aux personnes handicapées et la maîtrise de l'impact environnemental des bâtiments, et tout particulièrement la maîtrise de la consommation énergétique et la diminution des émissions de gaz à effet de serre, restent des sujets essentiels, notamment dans le parc existant. Trois lois importantes : la loi d’orientation et de programmation pour la ville et la rénovation urbaine, la loi de programmation pour la cohésion sociale et la loi portant engagement national pour le logement ont adapté la politique du logement au cours de ces dernières années pour mieux répondre aux difficultés que rencontrent nos concitoyens pour se loger dans de bonnes conditions. Adoptée le 5 mars 2007, la loi instituant le droit au logement opposable constitue un tournant essentiel puisqu’elle institue, pour l’Etat, une obligation de résultats. Les moyens complémentaires qu’elle comporte renforcent, dès 2007, les objectifs et les moyens du plan de cohésion sociale, notamment pour accroître la production des logements les plus sociaux et renforcer la mobilisation du parc locatif privé. De plus, la loi conforte le principe de mixité sociale en étendant le dispositif de « l’article 55 ». Le recours contentieux est ouvert aux demandeurs prioritaires de logement dès le 1er décembre 2008 et, à compter du 1er janvier 2012, à tous les demandeurs d’un logement social à l’expiration d’un délai anormalement long.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement RAPPORT ANNUEL DE PERFORMANCES Programme n° 135 107 -->
 
 Outre la mobilisation des moyens humains au sein des services de l’Etat, l’effectivité du droit au logement, et donc la limitation des recours contentieux, est étroitement liée à la pleine utilisation des moyens existants et notamment des moyens budgétaires regroupés dans ce programme. Notons enfin que l’utilisation des moyens budgétaires d’aides à la pierre est aujourd’hui une compétence partagée entre l’Etat et les collectivités territoriales. En effet, en application de la loi du 13 août 2004 relatives aux Libertés et Responsabilités Locales, l’Etat peut déléguer sa compétence dans l’attribution de ces aides aux établissements de coopération intercommunale (EPCI) et aux conseils généraux. A compter du 1er janvier 2007, de l’ordre de la moitié des crédits d’aide à la pierre est ainsi déléguée à une centaine de collectivités. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2548,7 +2457,6 @@ Outre la mobilisation des moyens humains au sein des services de l’Etat, l’e
 - INDICATEUR 6.1 : consommation énergétique globale des logements, corrigée des variations climatiques, dont consommation d’énergie pour le chauffage et consommation d’énergie pour l’eau chaude sanitaire - INDICATEUR 6.2 : consommation énergétique globale tous usages confondus (chauffage, eau chaude sanitaire et usages spécifiques), bâtiments d’habitation et tertiaires, corrigée des variations climatiques
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2597,7 +2505,6 @@ Outre la mobilisation des moyens humains au sein des services de l’Etat, l’e
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 109 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2628,7 +2535,6 @@ Outre la mobilisation des moyens humains au sein des services de l’Etat, l’e
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2648,7 +2554,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 111 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2668,7 +2573,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p112-t237 pages=112 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2709,7 +2613,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 113 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2761,7 +2664,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -2857,15 +2759,12 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 117 -->
 
 <!-- tableau id=p117-t131 pages=117 -->
 - **Titre** : DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
@@ -2880,7 +2779,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Développement et amélioration de l’offre de logement Programme n° 135 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2910,7 +2808,6 @@ Action n°04 (0,99%)
 Action n°05 (0,80%)
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 135 Développement et amélioration de l’offre de logement 119 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2923,7 +2820,6 @@ Le pilotage du programme est assuré, au niveau national, par le directeur gén�
 - la caisse de garantie du logement locatif social (CGLLS), établissement public administratif soumis à la réglementation applicable aux établissements de crédit, gère un fonds de garantie de prêts au logement social ; elle accorde des concours financiers aux organismes HLM pour prévenir leurs difficultés financières et pour les aider à assurer leur redressement ou leur réorganisation.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Développement et amélioration de l’offre de logement Programme n° 135 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -2938,7 +2834,6 @@ ACTION n° 04 : Réglementation de l’habitat, politique technique et qualité 
 ACTION n° 05 : Soutien
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 121 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2971,7 +2866,6 @@ Commentaires techniques : Les zones tendues, moyennement tendues et détendues a
 -zone A : seules trois régions interviennent notamment dans cette zone. Il s’agit de la région Île-de-France, la Provence-Alpes-Côte-D’azur et Rhône-Alpes ; - zone B : trois régions financent à plus de 80 % de leurs interventions dans cette zone. Sont ainsi concernées l’Alsace, le nord-Pas de Calais et la Corse ; - zone C : cinq régions financent à plus de 60 % de leurs interventions dans cette zone. Il s’agit de l’Auvergne, de la Bourgogne, du Limousin, de la Basse-Normandie et du Poitou-Charentes.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p122-t178 pages=122 -->
 - **Titre** : INDICATEUR 1.3 : pourcentage de logements privés à loyers maîtrisés aidés par l’agence nationale pour l’amélioration de l’habitat (ANAH) par rapport au nombre total de logements locatifs aidés par l’agence en zone tendue, moyennement tendue et détendue
@@ -2988,7 +2882,6 @@ Commentaires techniques : Les zones tendues, moyennement tendues et détendues a
 Concernant l’indicateur 1-1 : la réalisation 2006 est en deçà des prévisions du PAP 2007, en particulier pour la zone A. Le stock des demandeurs dont l'ancienneté est supérieure à 1,5 fois l'ancienneté moyenne dans le département apparaît stable d'une année à l'autre. Toutefois, la mise en oeuvre des dispositions des lois « Engagement national pour le logement » (ENL) et « Droit au logement opposable » (DALO) renforçant les mécanismes d'attribution, notamment au profit des demandeurs "en délai anormalement long", permet de maintenir l'objectif d'amélioration fixé à l'horizon 2009. Concernant l’indicateur 1-2 : par rapport aux prévisions 2006, des résultats d’amélioration étaient attendus sur les zones tendues et détendues. Mais en zone tendue, nous constatons, en réalité, une stagnation tandis qu’en zone détendue une augmentation au détriment de la zone moyennement tendue. Il apparaît une réelle difficulté à financer des logements locatifs sociaux (LLS) dans les zones tendues et moyennement tendues. Avec le Plan de cohésion sociale (PCS) qui impose des objectifs à respecter dans chaque département, cette difficulté a conduit à reporter les financements sur les zones détendues afin que le volume global des objectifs du PCS soit respecté. Concernant l’indicateur 1-3 : le dépassement des prévisions en zone tendue s'explique essentiellement par la  montée en puissance du PCS qui s'est accompagnée d'une forte mobilisation des services (DDE, ANAH) et de certaines collectivités territoriales mais aussi, de façon substantielle, par la réalisation d'opérations exceptionnelles liées à des institutionnels en Ile-de-France notamment.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 123 -->
 
 ## OBJECTIF n° 2 : Mieux répartir les logements sociaux au sein des agglomérations (du point de vue du citoyen)
 
@@ -3009,7 +2902,6 @@ Commentaires techniques : Le nombre de logements locatifs sociaux (LLS) financé
 Les chiffres issus du PAP 2006 fixaient, dans la continuité de l’évolution du financement, des taux de réalisation plausibles avec notamment des résultats attendus sur les tranches [0%-5%] et [5%-10%]. Or, il s’avère que l’année 2006 a dépassé les objectifs du PAP 2006 de manière significative. Le volume de LLS financés ou agréés a augmenté tous les ans depuis 2002. L’augmentation du nombre de LLS financés en 2003 a été de 14% par rapport à l’année précédente, en 2004 de 16%, en 2005 de 7 % et en 2006 de 23 %. Il faut noter que 2005 correspond à l’année de la mise en place du Plan de cohésion sociale (PCS). Le démarrage du PCS a été lent avec un impact de 7% d’augmentation sur le nombre de LLS financés par rapport à 2004. Il a été en revanche un élément majeur pour l’année 2006. Ainsi les communes appartenant : · aux tranches [0%-5%] et [5%-10%]  ont nettement progressé ; · aux tranches [10%-15%] et [15%-20%] voient la réalisation dépasser également les objectifs et au delà des 100%. Ainsi, les résultats des indicateurs sont encourageants et pleinement positifs. Même si les taux de réalisation sont élevés sur les tranches [10%-15%] et [15%-20%], il ne faut pas perdre de vue que l’objectif annuel, sur lequel le taux de réalisation est basé, est un objectif minimal. A ce jour, le déficit réel est de 401 968 LLS d’après l’inventaire au 01/01/2005.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 3 : Lutter contre le logement indigne (du point de vue du contribuable)
 
@@ -3036,7 +2928,6 @@ Si l'objectif est atteint au regard de la mesure choisie pour l'indicateur de pe
 Commentaires techniques : Indicateur non disponible en 2006 et abandonné dans le PAP 2007.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 125 -->
 
 Cet indicateur était issu de l’enquête nationale logement (ENL) de l’INSEE. A partir de 2006, une question relative à la qualité d’usage des logements pour les personnes âgées et handicapées a été ajoutée. Aussi, cet indicateur a été remplacé à compter du PAP 2007 par un autre indicateur qui mesure davantage les moyens mis en œuvre par l’Etat que l’impact des politiques publiques. Ce nouvel indicateur s’intitule, « Taux de logements aidés par l’ANAH en vue d’une adaptation aux besoins des personnes âgées ou handicapées ». Pour information, le taux de réalisation 2006 de ce nouvel indicateur est de 10% pour une cible arrêtée dans le PAP 2007 à 10%. OBJECTIF n° 5 : Développer l’accession sociale à la propriété (du point de vue du citoyen)
 
@@ -3063,7 +2954,6 @@ Commentaires techniques : La complexité de traitement des données en cause ne 
 En ce qui concerne l’indicateur 5-2, la prévision 2005 du PAP 2006 était de 63%. Or, le réalisé 2005 est de 62,4%. L'écart avec la valeur mesurée en 2005 n'est pas significatif et reste dans la marge d'erreur estimée. Le maintien de la part des primo-accédants en 2005 dans un marché immobilier subissant une très forte dynamique des prix illustre le succès de l’extension du prêt à 0% aux logements anciens dans la poursuite de flux importants d’accession sociale à la propriété de la part de ménages qui n’étaient pas propriétaires. S’agissant des résultats illustrés par l’indicateur 5-2, il convient de rappeler que les accédants à la propriété se partagent entre primo-accédants (qui n’étaient pas déjà propriétaires de leur résidence principale) et les autres accédants. La primo-accession est donc l’étape cruciale et difficile par laquelle les ménages atteignent le statut de propriétaire. Le prêt à 0% ayant pour vocation première de pallier les phénomènes d’éviction des primo-accédants du marché immobilier, cet indicateur mesure leur part parmi l’ensemble des accédants.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 6 : Promouvoir le développement durable dans le logement et, plus généralement, dans la construction (du point de vue du citoyen)
 
@@ -3092,7 +2982,6 @@ Commentaires techniques : La DGUHC disposera, en principe, des résultats 2006 s
 Il y a un décalage structurel sur la connaissance de l'information relative aux indicateurs de consommation énergétique 6-1 et 6-2. La DGUHC ne dispose que du réalisé 2004 pour le 6-1 (énergie logements seuls) et du réalisé 2005 pour le 6-2 (énergie logements et tertiaire). Par ailleurs, ces indicateurs ne peuvent qu'indiquer des tendances lourdes sur plusieurs années. Une analyse de l'évolution des consommations sur un pas de temps d'un an est impossible étant donné la trop forte incertitude sur les données. En effet, si une courbe de consommation devait être faite, elle prendrait une forme sinusoïdale non significative d'une année sur l'autre et dessinerait au contraire sur plusieurs années la tendance générale poursuivie.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 127 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3136,7 +3025,6 @@ Il y a un décalage structurel sur la connaissance de l'information relative aux
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p128-t168 pages=128 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -3178,12 +3066,10 @@ La dotation de la LFI sur le titre 2 de 148.164.200 € est transférée en cour
 La dotation inscrite en loi de finances initiale pour le programme « développement et amélioration de l’offre de logement » était, hors dépenses de personnel, de 1 046 783 395 euros en AE et de 1 061 668 395 euros en CP. 1 525 076 euros d’AE et 41 156 604 euros de CP ont fait l’objet d’un report de l’exercice 2005 sur celui de 2006. Ont été rattachés par voie de fonds de concours des crédits d’un montant de 54 770 euros en AE et en CP. Enfin, ont été annulés 1 868 150 euros d’AE et 42 326 815 euros de CP. Ces crédits avaient été mis en réserve à titre de précaution en début d’exercice. Le montant des crédits ouverts a donc atteint la somme de 1 046 495 091 euros d’AE et de 1 060 552 954 euros de CP.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 129 -->
 
 Ont été consommés 1 030 504 063 euros d’AE et 1 050 231 143 euros de CP. A noter que l’un des tableaux précédents ne rend compte, à cause d’un problème technique qui sera réparé en 2007, de l’engagement que de 963,92 M€. Doivent donc être considérés comme disponibles en fin d’exercice 15 991 028 euros d’AE et 10 321 811 euros de CP.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p130-t170 pages=130 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3214,7 +3100,6 @@ Ont été consommés 1 030 504 063 euros d’AE et 1 050 231 143 euros de CP. A 
 Comme indiqué au paragraphe précédent, ce tableau ne rend pas compte de l’intégralité des engagements réellement opérés en 2006 (1 030 504 063 euros). Le total des AE engagées ou affectées et non soldées au 31 décembre 2006 est donc estimé à 2 611,84 M€, contre 2 630,77 M€ au 31 décembre 2005. Le montant des restes à payer n’a donc globalement diminué que de 0,72% au cours de l’exercice. Les CP ouverts (1 060,55 M€) ont été mandatés à 99,03% (soit 1 050,23 M€). La nette amélioration du taux de consommation des CP par rapport aux exercices antérieurs (87,23% en 2004, 95,81% en 2005) révèle un pilotage plus efficace de la dépense par les responsables de budget opérationnel de programme qui bénéficient, pour la première fois cette année, des souplesses de gestion introduites par la réforme budgétaire (globalisation et fongibilité des crédits). Les crédits de paiement non consommés font l’objet d’un report sur l’exercice 2007 dans leur quasi intégralité (en l’occurrence 10 267 041 euros).
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 131 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -3253,7 +3138,6 @@ L’agence nationale de l’habitat (ANAH) a été chargée par l’Etat de vers
 Bien que non budgétées en loi de finances initiale, des dépenses ont été exécutées sur le titre 5 à hauteur de 275 176 €. Elles correspondent à l’engagement d’AE affectées, au cours des exercices antérieurs, au financement d’études qui n’ont pas, au contraire de ce qui était prévu, basculé en comptabilité 2006 sur du titre 3, au motif qu’elles avaient été typées « investissement » lors de leur engagement.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p132-t150 pages=132 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3293,7 +3177,6 @@ En 2006, deuxième année de mise en œuvre du plan de cohésion sociale, 96 510
 Pour le financement du logement locatif social (hors hébergement d’urgence auquel un développement particulier est consacré en fin de paragraphe), 459 M€ d’autorisations d’engagement (contre 476 M€ inscrits en LFI) ont pu effectivement être ouverts. 1,5 M€ d’AE ont été annulés. Le solde, mis en réserve en début d’exercice, a été redéployé pour permettre, notamment, une intervention plus massive en faveur de l’accueil des gens du voyage. Le montant des AE engagées s’élève à 453,18 M€ (soit 98,7% des AE ouvertes). Ont été mandatés 506 M€ de CP, contre 529 M€ inscrits en LFI. Le solde, initialement mis en réserve, a été, par la suite, en partie consacré au financement de la sous-action « gens du voyage » (5 M€). Les autres crédits ont été annulés. Le taux de consommation des CP disponibles a été de 99,16 % (soit 501,77 M€ ). Même si les objectifs n’ont pas été totalement atteints en 2006, le nombre de logements financés ou agréés est supérieur de 18,9% à celui enregistré en 2005 : 96 510 en 2006 contre 81 167 en 2005. Par ailleurs, ont été consacrés 13,2 M€ d’AE et 11,39 M€ de CP au financement de dispositifs d’hébergement d’urgence. Outre les mesures prises dans le cadre du plan de cohésion sociale, le Gouvernement a décidé en octobre 2005 de consacrer une enveloppe de 50 M€ à la mise aux normes de sécurité des centres d’hébergement d’urgence (CHU), des centres d’accueil des demandeurs d’asile (CADA), des centres d’hébergement et de réinsertion sociale (CHRS), des foyers de travailleurs migrants (FTM) et des hôtels meublés sociaux. La mise en sécurité des CHU a été financée par le présent programme. L’ANAH a instruit les dossiers et accordé les subventions concernant les dossiers relatifs aux CHRS, CADA et aux hôtels sociaux. Afin de faciliter l’instruction des dossiers de travaux de mise aux normes des FTM comportant une partie CHRS et/ou CADA, le ministre chargé du logement a demandé à l’ANAH d’assurer en totalité l’instruction de ces dossiers et leur financement. Le FASILD a enfin financé les mesures de sécurisation dans les FTM classiques ainsi que dans ceux comportant une partie dédiée à un CHU. En 2006, cette enveloppe a été utilisée à hauteur de 7,5 M€ pour la mise aux normes de sécurité des CHU (2,5 M€ ayant déjà été consacrés au financement de ce type de travaux fin 2005) et 12 M€ ont été affectés à la mise aux normes de sécurité des FTM. Le solde de cette enveloppe sera consommé en totalité d’ici à fin 2007 par l’ANAH. Les objectifs affichés par le Gouvernement en octobre 2005 auront donc été remplis. Amélioration du parc privé - subvention d’investissement à l’ANAH (transferts aux ménages – catégorie 61) Au titre des dépenses d’intervention de l’ANAH, la dotation inscrite en LFI était de 480 M€ d’AE et de 385 M€ de CP. Dans le cadre du financement du plan gouvernemental en faveur de l’hébergement d’urgence, 7 M€ (AE=CP) ont été transférés au FASILD et 5 M€ (AE=CP) ont été délégués aux services déconcentrés. 1,5 M€ d’AE ont été consacrés au financement du logement locatif social, en application des règles de fongibilité entre les dotations « parc public » et « parc privé » des collectivités, délégataires de compétence. 24,3 M€ d’AE initialement mis en réserve à titre de précaution ont été remis à la disposition du responsable de programme à des fins techniques (cf. développement consacré au PTZ). 6,2 M€ d’AE ont été redéployés et 19 M€ de CP ont été annulés. Enfin, en plus des 436 M€ d’AE(*) et 354 M€ de CP mis à sa disposition par le responsable de programme, l’ANAH a pu mobiliser :
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 133 -->
 
 -9 M€ d’AE non consommées, en 2005, par les collectivités délégataires ; - le produit de la taxe sur les logements vacants (25 M€ en AE et 19,7 M€ en CP) ; - 12 M€ qui lui avaient été initialement attribués pour financer les dépenses liées aux travaux de mise en sécurité dans les centres d’hébergement d’urgence ; - 28,3 M€ d’AE ouvertes et engagées au titre des exercices antérieurs et redevenues disponibles, en raison soit du renoncement de propriétaires à effectuer leurs travaux, soit d’un écart entre le montant engagé et le montant de la subvention réellement payée. (* à noter que les montants indiqués dans le tableau récapitulatif de début de chapitre ne rendent compte que de l’engagement de 368,22 M€ d’AE pour un simple problème technique qui sera régularisé en 2007). L’objectif de production de logements à loyer maîtrisé a pu être dépassé grâce à une mobilisation de l’ensemble des acteurs et à l’accroissement des résultats pour chaque produit : logements à loyer intermédiaire, logements à loyer conventionné et à loyer conventionné « très social ». Le coût unitaire moyen constaté est relativement bas, compte tenu du nombre des opérations réalisées par des institutionnels pour lesquelles le montant des aides est limité. Les coûts unitaires sont en hausse pour les autres propriétaires du fait de l’augmentation générale des coûts des travaux et de la part en progression des logements à loyer conventionné pour lesquels les taux de subvention sont plus élevés.
 
@@ -3305,7 +3188,6 @@ Pour le financement du logement locatif social (hors hébergement d’urgence au
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 La remise sur le marché de logements vacants est inférieure aux prévisions malgré des interventions de terrain pour convaincre les propriétaires bailleurs privés ; les logements potentiellement disponibles sont en majorité dans un état dégradé ou dans des situations juridiques complexes (succession, indivision ...). Bien que la prévision d'amélioration des logements appartenant à des propriétaires impécunieux ne soit pas atteinte, les résultats sont en augmentation par rapport à ceux de 2005. La priorité donnée aux objectifs concernant directement le plan de cohésion sociale a conduit de nombreuses commissions (locales) d’amélioration de l’habitat à ne pas retenir un certain nombre de dossiers de propriétaires occupants (malgré des critères de ressources bas). Le coût unitaire de ces opérations augmente avec le coût général des travaux, et compte tenu de la dégradation de certains logements. Les résultats de la lutte contre l'habitat indigne sont en légère progression par rapport à ceux de 2005 mais sont inférieurs aux prévisions initiales, en particulier pour les propriétaires occupants, pour lesquels la concrétisation de plans de financement demeure très contrainte malgré des aides majorées par l'ANAH. Les résultats concernant le traitement de copropriétés dégradées (enregistrés dans la même rubrique bien que ces logements ne relèvent pas systématiquement de situation d'indignité) sont en progression par rapport à 2005. Des coûts unitaires inférieurs pour le traitement de ces copropriétés expliquent le niveau relativement bas du coût unitaire global moyen. L'activité concernant l'adaptation des logements au handicap est également en progression et les résultats sont proches des prévisions. Enfin, la forte augmentation des aides accordées dans le cadre des objectifs de développement durable illustre l'actualité de ces enjeux. Les besoins de paiement de l'ANAH, calculés au regard des aides accordées de 2002 à 2005 aux propriétaires bailleurs et aux propriétaires occupants ainsi qu'au regard des engagements prévisionnels pour 2006, ont été estimés à 410 M€, couverts par le produit de la TLV pour 25 M€ et par une dotation de l’Etat d’un montant de 385 M€. A l’issue des ajustements opérés au cours de l’exercice sur le budget de l’Etat, la subvention versée à l’ANAH en crédits de paiement a été de 354 M€. Les paiements effectués par l’ANAH en matière d’intervention, en 2006, ont atteint la somme de 333,9 M€, dont :
 
@@ -3335,7 +3217,6 @@ La remise sur le marché de logements vacants est inférieure aux prévisions ma
 La dotation inscrite en LFI était de 30 M€ en AE et de 20 M€ en CP. Cette sous-action a bénéficié de mouvements en gestion et de l’affectation de 10 M€ en AE et de 5 M€ en CP mis en réserve à titre de précaution en début d’exercice.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 135 -->
 
 Le montant des crédits ouverts a atteint la somme de 43 M€ en AE et de 33,5 M€ de CP. Le taux d’engagement des AE est de 98,8% (42,46 M€) et celui des CP de 99,1% (33,28 M€). La dotation initiale devait permettre, à l’initiative des collectivités territoriales, la création d'environ 2 400 places nouvelles et 15 aires de grand passage, la mise aux normes d'hygiène et de sécurité d’environ 440 places existantes et le financement de 35 terrains dits familiaux, destinés à faciliter la sédentarisation des gens du voyage. Le tableau suivant permet de comparer les objectifs poursuivis et les résultats obtenus :
 
@@ -3375,7 +3256,6 @@ Initialement budgétées sur le titre 6 à hauteur de 2 M€ en AE=CP, les dépe
 -153 412 euros au titre des frais de gestion liés à la sécurisation des prêts PAS ; - 2 273 751 euros au titre des frais de gestion du prêt à 0% ; - 1 390 457 euros au titre des frais de gestion du nouveau fonds de garantie de l’accession sociale à la propriété.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 En ce qui concerne les autorisations d’engagement, le tableau précédent fait apparaître une surconsommation de l’ordre de 2,4 M€ qui résulte de la réimputation comptable sur le titre 3 des dépenses opérées de janvier à octobre sous la forme de subventions.
 
@@ -3398,7 +3278,6 @@ Le dispositif de garantie a évolué début 2006, l’Etat ayant repris, à son 
 La consommation « négative » de 2 393 199 euros d’AE est le résultat de la « réimputation » des dépenses liées au financement des frais de gestion versés à la SGFGAS, initialement exécutées sous la forme de transfert et finalement imputées sur un compte de titre 3 (cf. description de cette opération donnée ci-dessus).
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 137 -->
 
 ## Appel à projets « accession très sociale en zone urbaine sensible » (transferts aux ménages – catégorie 61 , transferts aux entreprises – catégorie 62, et transferts aux collectivités territoriales – catégorie 63)
 
@@ -3437,7 +3316,6 @@ Ces crédits ont permis à l’Etat de financer :
 Bien que non budgétées en loi de finances initiale, des dépenses ont été exécutées sur le titre 5 à hauteur de 7 513 €. Elles correspondent à l’engagement d’AE affectées, au cours des exercices antérieurs, au financement d’études qui n’ont pas, au contraire de ce qui était prévu, basculé en comptabilité 2006 sur du titre 3, au motif qu’elles avaient été typées « investissement » lors de leur engagement.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p138-t163 pages=138 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3471,7 +3349,6 @@ Le montant des crédits inscrits en LFI au titre de la lutte contre l’insalubr
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 139 -->
 
 La principale différence observée entre prévision et exécution concerne la réalisation des travaux d’office et, notamment, ceux liés au traitement du risque plomb. Si le nombre global de travaux d’office est conforme aux objectifs, le montant des crédits engagés pour cet usage s’avère inférieur de plus de 2 M€ au regard de la prévision initiale. Le coût moyen des travaux est inférieur de 50% à celui prévu lors de l’élaboration du PLF. En matière d’insalubrité, le nombre de travaux d’office demeure encore marginal en raison :
 
@@ -3505,7 +3382,6 @@ Plusieurs commentaires peuvent être faits au regard des écarts constatés entr
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3552,7 +3428,6 @@ Bien que non budgétées en loi de finances initiale, des dépenses ont été ex
 La dotation inscrite en LFI était de 6,5 M€ en AE et de 5,9 M€ en CP. Ont été mis en réserve puis annulés 0,36 M€ d’AE et 0,29 M€ de CP. Enfin, ce poste a bénéficié de divers mouvements en gestion d’un montant total de 1,53 M€ en AE. Le montant des crédits ouverts a atteint ainsi la somme de 7,67 M€ en AE et de 5,61 M€ en CP. 0,85 M€ d’AE et
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 141 -->
 
 2,21 M€ ont permis le financement de dépenses de l’Etat pour son propre compte (cf. supra - dépenses de fonctionnement). En dépenses d’intervention, ont été consommés, sur la dotation votée en 2006, 6,02 M€ d’AE et de 2,90 M€ de CP. Ces crédits (AE) ont permis de financer :
 
@@ -3585,7 +3460,6 @@ La dotation inscrite en LFI était de 6,5 M€ en AE et de 5,9 M€ en CP. Ont �
 Les effets de la « bascule » des opérations non soldées fin 2005 pour le montant des restes à payer (décrits dans la partie relative à l’action 4) conjugués au retrait d’AE dû à la clôture d’opérations ne permettent pas de rendre compte du montant des AE réellement engagées en 2006. Le détail de cette consommation effective est donc donné dans le texte qui suit.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## Etudes
 
@@ -3602,7 +3476,6 @@ Le programme a pris en charge, sur ses crédits reportés, les frais de fonction
 La dotation inscrite en LFI était de 750 000 euros en AE=CP. Ont été mis en réserve puis annulés 28 419 euros en CP et 15 000 euros de crédits reportés ont été mis à la disposition de la Miilos. Le montant des crédits ouverts a atteint ainsi la somme de 736 581 euros en AE=CP. Les autorisations d’engagement ont été consommées à hauteur de 649 000 euros (soit 88,1% des AE disponibles). 226 473 euros de CP sont restés sans emploi. Les principaux postes de dépenses sont les frais de déplacement (43,7%), la formation (12,7%), les équipements informatiques (12,1%), les abonnements et la documentation technique et juridique (4,6%), les dépenses de fonctionnement courant (4,8%) et, enfin, les études (3,6%). Un commentaire particulier doit être fait sur les dépenses réalisées au titre des frais de déplacement. Le pourcentage indiqué ci-dessus correspond aux seules liquidations comptables effectuées sur l’exercice. Le total des états de frais de mission et des commandes passées auprès du voyagiste s’élève à 59% de la dotation, soit un chiffre comparable aux gestions antérieures. Depuis la mise en place de la LOLF, la Miilos ne peut pas payer directement le voyagiste (dépense désormais imputée sur le programme « conduite et pilotage des politiques de l’équipement ») et les commandes passées donnent lieu à un rétablissement de crédits a posteriori. Par ailleurs, la Miilos a à sa disposition 120 agents issus des ministères en charge du logement et des finances, dont les ¾ relèvent des catégories A de la fonction publique. Elle réalise environ 185 inspections par an, dont 170 concernent des offices d’HLM et des sociétés d’économie mixte (environ 1/5 des organismes est ainsi contrôlé chaque année). Le délai médian entre ouverture des contrôles et diffusion du rapport s’est établi à un peu plus de 8 mois en 2006.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 143 -->
 
 ## DÉPENSES D’INFORMATIQUE
 
@@ -3626,7 +3499,6 @@ La dotation inscrite en LFI était de 1,52 M€ en AE et de 1,2 M€ en CP. En c
 Bien que non budgétées en loi de finances initiale, des dépenses ont été exécutées sur le titre 5 à hauteur de 1,05 M€. Elles correspondent à l’engagement d’AE affectées, au cours des exercices antérieurs, au financement d’études qui n’ont pas, au contraire de ce qui était prévu, basculé en comptabilité 2006 sur du titre 3, au motif qu’elles avaient été typées « investissement » lors de leur engagement.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p144-t150 pages=144 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3642,7 +3514,6 @@ Bien que non budgétées en loi de finances initiale, des dépenses ont été ex
 Une partie des dépenses liées aux études (2,14 M€ d’AE et 2,43 M€ de CP), initialement budgétée sur du titre 3, a été exécutée sous la forme de subventions pour permettre la mise en œuvre d’un programme d’études interpartenarial, essentiellement au niveau local.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 145 -->
 
 # OPÉRATEURS
 
@@ -3658,7 +3529,6 @@ Une partie des dépenses liées aux études (2,14 M€ d’AE et 2,43 M€ de CP
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLR 2006 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3680,7 +3550,6 @@ L’Agence nationale de l’habitat a pour mission de promouvoir et faciliter l�
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 147 -->
 
 ## RESSOURCES DE L’OPÉRATEUR
 
@@ -3724,7 +3593,6 @@ Ne sont pas comptabilisés les moyens des directions départementales de l’éq
 En 2006, 133 400 logements ont été réhabilités avec les aides de l’ANAH : 53 700 logements par les propriétaires occupants, 19 300 logements par les syndicats de copropriétaires et 60 400 par les propriétaires bailleurs. Parmi ces 60 400 logements, 38 600 ont fait l’objet d’un loyer maîtrisé (PCS) après travaux (dont 13 570 en loyer conventionné et 25 030 en loyer intermédiaire) auxquels il faut ajouter 499 logements dits « loi de 1948 ». Plus de 10 000 logements ont été remis sur le marché.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLR 2006 -->
 
 ## CAISSE DE GARANTIE DU LOGEMENT LOCATIF SOCIAL
 
@@ -3768,7 +3636,6 @@ La CGLLS est investie de missions suivantes :
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 149 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -3781,7 +3648,6 @@ La CGLLS est investie de missions suivantes :
 En 2006, 91 garanties ont été apportées aux opérations de certains bailleurs sociaux pour un montant total de 105,85 M€ (contre 87,5 M€ en 2005 et 75,6 M€ en 2004).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Développement et amélioration de l’offre de logement Programme n° 135 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3852,7 +3718,6 @@ D’ÉQUIPEMENT
 D’ÉQUIPEMENT
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement ANALYSE DES COÛTS Programme n° 135 151 -->
 
 <!-- tableau id=p151-t147 pages=151 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3898,7 +3763,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Développement et amélioration de l’offre de logement Programme n° 135 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p152-t113 pages=152 -->
 |  |  |
@@ -3921,7 +3785,6 @@ Font l’objet de déversement au titre de l’analyse des coûts les dépenses 
 -près de 82% de ces dépenses doivent faire l’objet d’un déversement interne au programme « développement et amélioration de l’offre de logement » ; - le solde (soit environ 18% des dépenses) est déversé sur le programme « aide à l’accès au logement ». Un traitement particulier a été réservé aux dépenses de fonctionnement de la mission interministérielle d’inspection du logement social (Miilos). Ces dépenses (510 108 €) sont déversées en totalité sur l’action « réglementation de l’habitat, politique technique et qualité de la construction » puisque l’ensemble du personnel de la Mission relève de cette action. Traitement particulier entre programmes du transfert en gestion concernant les ETP de la mission « Ville et logement » Lors du projet annuel de performance, l’action soutien ventilée depuis le programme DAOL indiquait un déversement vers les programmes de la mission « Ville et logement » au titre des ETP de l’administration centrale contribuant aux programmes de cette mission (« Rénovation urbaine » et « Equité sociale et territoriale et soutien »). En exécution, le traitement retenu en analyse des coûts est différent : la partie du transfert en gestion abondant en gestion le programme CPPE est réintégrée sur le programme DAOL, tandis que la partie ayant abondé le programme « Aménagement, urbanisme et ingénierie publique » , pour des facilités de présentation, est directement fléchée vers les programmes « Rénovation urbaine » et « Equité sociale et territoriale et soutien »  de la mission « Ville et logement » pour la part des ETP contribuant à la mise en œuvre de ces programmes. Les règles de déversement des actions du programme « conduite et pilotage des politiques d’équipement » (CPPE) sont identiques à celles exposées dans le projet annuel de performance, mais une approche distinguant les dépenses d’administration centrale des dépenses des services déconcentrés a permis d’affiner les clés de répartition, modifiant ainsi l’équilibre des déversements opérés depuis le programme soutien.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2006 Développement et amélioration de l’offre de logement ANALYSE DES COÛTS Programme n° 135 153 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3955,6 +3818,5 @@ L’identification des coûts complets par action a été réalisée sur la base
 -certaines charges (litiges communautaires par exemple) ont été exclues de l’inventaire, compte tenu de l’impossibilité à ce stade de les rattacher au niveau programme/action ; - les charges à payer de personnel de l’exercice 2006 non ventilées par programme-action ont été réparties dans les coûts directs des actions principalement selon une clé statistique au prorata des ETP des actions des programmes dont le ministère de l’équipement à la charge ;
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Développement et amélioration de l’offre de logement Programme n° 135 ANALYSE DES COÛTS PLR 2006 -->
 
 -les charges à payer de l’exercice 2005 non ventilées par programme-action ont été réparties dans les coûts directs des actions selon une clé statistique au prorata du poids par sous-action de l’ensemble des charges à payer identifiées au bilan de clôture. Ces charges viennent en déduction des charges à payer 2006 (charges à payer 2006 directement fléchées sur la destination et auxquelles s’ajoutent les charges à payer de personnel ventilées statistiquement). Pour faciliter le premier exercice d’identification des coûts complets, les clés de déversement, tant en ce qui concerne les déversements internes que les déversements externes, sont identiques à celles retenues pour la partie dépenses complètes de l’analyse des coûts. Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être, au même titre que les dépenses, imputés directement sur les actions en fonction de leur destination, ou ventilés depuis l’action de soutien en utilisant les mêmes clés de répartition que les dépenses.

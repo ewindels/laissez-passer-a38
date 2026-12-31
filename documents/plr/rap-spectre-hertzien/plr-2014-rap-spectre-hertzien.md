@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### GESTION ET VALORISATION DES RESSOURCES TIRÉES DE L’UTILISATION DU SPECTRE HERTZIEN, DES SYSTÈMES ET DES INFRASTRUCTURES DE TÉLÉCOMMUNICATIONS DE L’ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État Mission PRÉSENTATION DU COMPTE PLR 2014 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -132,7 +129,6 @@ c) Les dépenses d’investissement et de fonctionnement destinées à l’acqui
 d) Les versements au profit du budget général pour un montant qui ne peut être inférieur à 15 % du produit visé au a du 1°. Ces versements ne s’appliquent pas au produit des redevances acquittées par les opérateurs privés pour l’utilisation des bandes de fréquences libérées par le ministère de la défense jusqu’au 31 décembre 2014 et par le ministère de l’intérieur jusqu’au 31 décembre 2018.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 hertzien, des systèmes et des infrastructures de télécommunications de Gestion et valorisation des ressources tirées de l’utilisation du spectre ÉQUILIBRE DU COMPTE ET RECETTES Mission l’État 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -152,7 +148,6 @@ d) Les versements au profit du budget général pour un montant qui ne peut êtr
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -168,7 +163,6 @@ d) Les versements au profit du budget général pour un montant qui ne peut êtr
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 hertzien, des systèmes et des infrastructures de télécommunications de Gestion et valorisation des ressources tirées de l’utilisation du spectre RÉCAPITULATION DES CRÉDITS Mission l’État 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -194,7 +188,6 @@ d) Les versements au profit du budget général pour un montant qui ne peut êtr
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -217,7 +210,6 @@ d) Les versements au profit du budget général pour un montant qui ne peut êtr
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 hertzien, des systèmes et des infrastructures de télécommunications de Gestion et valorisation des ressources tirées de l’utilisation du spectre RÉCAPITULATION DES CRÉDITS Mission l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -233,7 +225,6 @@ d) Les versements au profit du budget général pour un montant qui ne peut êtr
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 761 -->
 
 # Désendettement de l'État
 
@@ -246,7 +237,6 @@ d) Les versements au profit du budget général pour un montant qui ne peut êtr
 Bilan stratégique du rapport annuel de performances 16
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Désendettement de l'État Programme n° 761 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -255,7 +245,6 @@ Alexandre GROSSE Sous-directeur, Direction du budget Responsable du programme n�
 La politique de dynamisation de la gestion du patrimoine immatériel de l’État mise en œuvre par le Gouvernement doit permettre de valoriser au mieux les fréquences libérées par les ministères affectataires et notamment que, sous certaines conditions, une fraction du produit généré par les redevances acquittées par les opérateurs privés concoure au désendettement de l’État. Le responsable du programme est le sous-directeur du budget en charge des communications électroniques. En 2014, aucune dépense n’a été réalisée sur ce programme.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Désendettement de l'État Programme n° 761 17 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -280,7 +269,6 @@ La politique de dynamisation de la gestion du patrimoine immatériel de l’Éta
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 762 -->
 
 # Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense)
 
@@ -297,7 +285,6 @@ La politique de dynamisation de la gestion du patrimoine immatériel de l’Éta
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -312,7 +299,6 @@ Ce programme a pour objet la réalisation du plan d'acquisition, d'adaptation et
 Le délégué général pour l’armement est responsable du programme. La direction générale de l'armement (DGA) est responsable du budget opérationnel de programme relevant du ministère de la défense.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Optimisation de l'usage du spectre hertzien et interception et traitement des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES émissions électromagnétiques (ministère de la défense) Programme n° 762 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -349,7 +335,6 @@ Le délégué général pour l’armement est responsable du programme. La direc
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -380,7 +365,6 @@ Le délégué général pour l’armement est responsable du programme. La direc
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Optimisation de l'usage du spectre hertzien et interception et traitement des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES émissions électromagnétiques (ministère de la défense) Programme n° 762 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -400,7 +384,6 @@ Le délégué général pour l’armement est responsable du programme. La direc
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -429,7 +412,6 @@ Le délégué général pour l’armement est responsable du programme. La direc
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) JUSTIFICATION AU PREMIER EURO Programme n° 762 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -471,7 +453,6 @@ Les reports de crédits s’élèvent à 5,1 M€ en AE et 0,1 M€ en CP (arrê
 L’arrêté du 25 novembre 2014 porte ouverture de crédits d’un montant de 4,8 M€ en AE et en CP (rattachement de recettes supplémentaires).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p026-t161 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -507,14 +488,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) JUSTIFICATION AU PREMIER EURO Programme n° 762 27 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant des engagements non couverts par des paiements au 31/12/2014 est nul. Le montant négatif inscrit dans le reste à payer correspond à des avances restant à récupérer.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -556,7 +535,6 @@ Les autorisations d’engagement et les crédits de paiements consommés en 2014
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) JUSTIFICATION AU PREMIER EURO Programme n° 762 29 -->
 
 <!-- tableau id=p029-t162 pages=29 -->
 - **Titre** : ACTION N° 02 Interception et traitement des émissions électromagnétiques
@@ -584,7 +562,6 @@ Les autorisations d’engagement et les crédits de paiements consommés en 2014
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 763 -->
 
 # Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur
 
@@ -599,7 +576,6 @@ Bilan stratégique du rapport annuel de performances 32
 Présentation des crédits et des dépenses fiscales 33
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur Programme n° 763 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -612,7 +588,6 @@ Parallèlement à la création de ce programme, une mission d’inspection conjo
 À moyen terme, les recettes auront vocation à financer les dépenses de fonctionnement et d’investissement destinées à l’acquisition et à la maintenance d’infrastructures, de réseaux, d’applications, de matériels et d’équipements d’information et de communication de ses différents services.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Optimisation de l'usage du spectre hertzien et des infrastructures du réseau PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES physique de télécommunications du ministère de l'intérieur Programme n° 763 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -649,7 +624,6 @@ Parallèlement à la création de ce programme, une mission d’inspection conjo
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur Programme n° 763 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 

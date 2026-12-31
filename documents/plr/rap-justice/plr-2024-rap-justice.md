@@ -199,7 +199,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Justice
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -220,7 +219,6 @@ Le schéma d’emplois (y compris opérateurs) a été réalisé à hauteur de 2
 L’année 2024 a permis de poursuivre la mise en œuvre des recommandations issues des États généraux de la justice, des réformes portées par la loi d’orientation et de programmation du ministère de la justice, et l’amélioration du service public de la justice (amélioration des délais de traitement notamment) et des conditions de travail des personnels.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### Des efforts renouvelés en matière d’accès au droit et pour la modernisation de la justice
 
@@ -249,7 +247,6 @@ Dans un contexte de surpopulation carcérale historique (plus de 80 700 détenus
 En particulier, l’attaque tragique d’un convoi pénitentiaire composé de cinq agents au péage d’Incarville (département de l’Eure) a donné lieu à un protocole d’accord signé le 13 juin 2024 par le garde des Sceaux et les organisations syndicales, qui a redéfini les moyens de l’administration pénitentiaire afin de renforcer la sécurité des personnels et des établissements (véhicules, matériels de sécurité, limitation des extractions judiciaires et médicales…).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, la reconnaissance de la difficulté du travail des personnels pénitentiaires s’est traduite par la réforme de la filière de surveillance, entrée en vigueur au 1er janvier 2024, permettant aux surveillants de passer de la catégorie C à la catégorie B, et aux officiers de la catégorie B à la catégorie A.
 
@@ -280,7 +277,6 @@ S’agissant des coûts informatiques du programme 310, un nouveau référentiel
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ##### OBJECTIF 2 : Favoriser la réinsertion (P107)
 
@@ -314,7 +310,6 @@ S’agissant des coûts informatiques du programme 310, un nouveau référentiel
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 4 : Garantir une aide à la décision efficace et améliorer la qualité des prises en charge éducatives (P182)
 
@@ -351,7 +346,6 @@ S’agissant des coûts informatiques du programme 310, un nouveau référentiel
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -408,7 +402,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -480,10 +473,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -577,14 +568,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 <!-- p. 21 -->
 
 # PROGRAMME 166 : Justice judiciaire
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -621,7 +610,6 @@ De nouveaux modes de recrutement ont permis d’ouvrir et simplifier l’accès 
 L’année 2024 marque également un tournant dans le recrutement des greffiers avec un nombre record d’inscriptions, presque le double de l’année précédente (3 450 en 2023). Avec ces résultats, l’arrivée prochaine de nombreux greffiers dans les juridictions, renforcera le système judiciaire. Cet engouement témoigne d’un nouvel attrait pour ces fonctions, dont la revalorisation des carrières a pu être actée par le décret n° 2024-1089 du 3 décembre 2024, portant statut particulier du corps des cadres greffiers des services judiciaires.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 Une volonté de déconcentration
 
@@ -664,7 +652,6 @@ Des pôles spécialisés dans la lutte contre les violences intrafamiliale (VIF)
 L’objectif de la politique de l’amiable visant, par une résolution non contentieuse des litiges, à réduire les délais de traitement a été maintenu poursuivi.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 La poursuite du plan d’actions de maîtrise des frais de justice
 
@@ -715,7 +702,6 @@ L’année 2024 se conclut par une évolution plus maîtrisée des frais de just
 ##### INDICATEUR 3.4 : Satisfaction sur la qualité de l'accueil dans les tribunaux
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -752,7 +738,6 @@ Le taux d’affaires civiles traitées en moins de 12 mois est en augmentation e
 Pour mieux apprécier le résultat obtenu, il convient de distinguer les procédures dites à traitement court (référés, injonctions de payer, décisions civiles du juge des libertés et de la détention, ordonnances sur requête, incapacité des mineurs et des majeurs) des procédures à traitement plus long des tribunaux judiciaires (affaires du juge des affaires familiales, du juge des contentieux de la protection, des pôles sociaux, affaires civiles en matière de contentieux général) et des conseils de prud’hommes. Ainsi, les procédures à traitement court ont représenté 57 % des affaires traitées en 2024 (inchangé par rapport à 2023) pour 43 % de procédures plus longues, pour une répartition de 55 % / 45 % en 2021 et 2022, ce qui reste assez homogène. Le taux de traitement en moins de 12 mois des procédures civiles « courtes » est de 98,7 % (-0,2 point).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 Dès lors, l’amélioration du taux passe donc par une augmentation du taux de traitement en moins de 12 mois des affaires civiles dites « longues ». En effet, leur taux est de 64,5 % en 2024, soit +1,5 point par rapport à 2023 et +5 points par rapport à 2022. C’est également le taux le plus élevé depuis 2019 (62,2 %) mais il reste en-deçà des résultats de 2018 (65,4 %). C’est donc sur ces procédures que sont concentrés les efforts pour améliorer les délais de jugement. Les contentieux à traitement les plus longs qui affichent les meilleurs taux sont les contentieux du juge des contentieux de la protection (90,8 % / -0,5 point) ou encore les contentieux civils généraux (65 % / +3,1 points). Il est à noter que les contentieux généraux civils sont en amélioration constante depuis 2021 et le taux moyen tend à se rapprocher du taux de la période avant crise du Covid, soit 2018 ou 2019 (69 %). Les contentieux où les taux sont les moins favorables concernent les contentieux des pôles sociaux (affaires de la sécurité sociale et de l’incapacité) avec 48,2 % d’affaires traitées en moins de 12 mois (+3,7 points). Cependant, ce taux augmente fortement depuis 2021 et n’a jamais été aussi élevé. Les affaires prud’homales (44,7 % / +1 point) continuent d’afficher un taux d’affaires traitées en moins de 12 mois peu élevé mais il est en progression régulière et encourageante.
 
@@ -789,7 +774,6 @@ Concernant le tribunal correctionnel (TC) : le calcul part de la saisine du parq
 Concernant le juge pour enfants (JE) et le tribunal pour enfant (TPE) : le calcul part de la saisine du parquet jusqu’à la décision mettant fin à l’affaire.
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -816,7 +800,6 @@ Par ailleurs, le poids particulièrement important des ordonnances pénales et d
 La hausse du délai est également liée à une complexité croissante des affaires, notamment en matière de criminalité organisée et de contentieux économique et financier, mais également sur des contentieux à haute technicité comme la cybercriminalité. Les affaires à l’instruction ne représentent que 3 % des affaires jugées mais leur impact sur le taux est réel. Depuis plusieurs années, il est constaté une tendance forte au niveau de la filière pénale. Les parquets pour pouvoir juger rapidement les délits dès lors que l’auteur est entre les mains de l’appareil judiciaire, et face à des délais d’audiencement qui s’allongent, recourent d’avantage aux procédures avec déferrement (comparution immédiate ou à délai différé, convocation par procès-verbal du procureur de la République, ou encore la comparution sur reconnaissance préalable de culpabilité - CRPC - déferrement depuis quelques années), ce qui irait dans le sens d’un raccourcissement des délais de traitement, mais avec un effet de bord qui est l’allongement des délais sur les procédures plus longues (instruction, convocation par officier de police judiciaire, et citations directes) qui sortent de moins en moins rapidement des stocks des tribunaux.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Concernant les juges des enfants et les tribunaux pour enfants :
 
@@ -833,7 +816,6 @@ Par ailleurs, il est également relevé que le délai de traitement des affaires
 Si le délai global de traitement des affaires mineurs reste encore en phase avec les attentes du législateur du CJPM en se maintenant sous les 12 mois, il faut constater que les délais se situent dans une dynamique de hausse régulière quelle que soit le type d’audience analysé. Le recours important des juges des enfants à l’audience unique, qui permet de combiner en une seule audience le prononcé de la culpabilité et la sanction à l’encontre du mineur, est à ce jour le vecteur principal pour respecter un délai de traitement raisonnable, inférieur à 12 mois. La hausse du délai le plus préoccupante se situe au niveau des audiences de sanctions (hors audiences uniques), pour lesquelles le mineur voit sa sanction prononcée, en moyenne, 10,5 mois après la saisine du juge ou tribunal des enfants.
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 #### INDICATEUR
 
@@ -885,7 +867,6 @@ La hausse de +0,3 points du délai théorique d’écoulement du stock en 2024 (
 La baisse du niveau de traitement résulte en partie d’un report d’ETP vers l’activité pénale qui est plus en difficulté, notamment les activités en matière d’appels correctionnels, des chambres de l’instruction, mais également en matière de traitement des affaires criminelles, la mise en place des cours criminelles départementales ayant conduit à mobiliser plus de moyens humains pour en assurer un fonctionnement satisfaisant.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans ce contexte, l’activité civile peut parfois apparaître comme moins prioritaire du fait d’une dynamique plus favorable.
 
@@ -910,7 +891,6 @@ Dans le même temps, le nombre d’affaires nouvelles reste stable autour de 91 
 Il faut donc considérer cette augmentation du stock et de son délai d’écoulement comme conjoncturelle. En effet, depuis dix ans, ces juridictions ont montré leur capacité à réduire significativement leurs stocks (-100 000 affaires), mais également le délai moyen de traitement de leurs procédures (le délai de traitement actuel est proche de celui de 2015 ou 2016 qui était de 16,4 mois, après avoir atteint plus de 18 mois sur la période de la crise sanitaire en 2020 et 2021). Seul l’âge moyen du stock continue d’augmenter régulièrement. Il est ainsi passé de 14,9 mois en 2018 à 17,3 mois fin 2023 (les données 2024 ne sont pas encore disponibles) car, dans l’objectif de résorption de stock, sont généralement privilégiées en premier lieu les affaires récentes ou peu anciennes (inférieures à deux ans) plus simples à traiter.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 #### INDICATEUR
 
@@ -966,7 +946,6 @@ En matière civile : La baisse structurelle des pourvois portés devant la Cour 
 En 2024, on observe une progression de 6 % des affaires audiencées par les chambres civiles passant de 10 202 à 10 807 affaires terminées dans l’année. En raison d’un flux positif entre les départs et les nominations des conseillers rapporteurs sur l’année 2024, l’effectif des conseillers rapporteurs atteint 144 conseillers contre 138 en 2023 ce qui vient obérer la réalisation 2024. Toutefois, il faut préciser que le ratio marque une légère amélioration en 2024 avec une réalisation qui atteint une moyenne annuelle de 75 dossiers par rapporteur contre 74 en 2023.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 Comme indiqué dans les précédents rapports, il faut rappeler la forte mobilisation des magistrats dans l’apurement du stock des dossiers, et ce, malgré un fort turn-over des effectifs affectés dans les chambres civiles constaté en 2023 qui est proche de 25 % dans deux chambres. En effet, avec un taux de couverture des affaires civiles de 109 %, on observe une diminution de 6 % du nombre de pourvois en stock sur la période 2023-2024 qui passe respectivement de 20 088 à 18 882 pourvois en stock au 31 décembre. Cette mobilisation se traduit également par un déstockage des affaires les anciennes dans la mesure où la part des dossiers jugés concernant des pourvois en stock depuis au moins 3 ans est passée de 2,5 % en 2023 à 5,5 % en 2024 sans dégrader le traitement des affaires en stock depuis au moins 2 années qui représente 54 % des dossiers jugés contre 55 % en 2023.
 
@@ -979,7 +958,6 @@ Par ailleurs, depuis septembre 2014, la Cour de cassation a initié un vaste mou
 Par conséquent, l’objectif cible de 110 affaires traitées par magistrat en matière civile, établi au regard de méthodes de travail devenues obsolètes, devra être réévalué afin de correspondre davantage à la réalité de la pratique juridictionnelle des magistrats de la Cour. En matière pénale :
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 Au pénal, 3 333 affaires audiencées par la chambre criminelle ont été traitées par 37 conseillers rapporteurs ce qui représente une moyenne annuelle de 90 dossiers par rapporteur.
 
@@ -1029,7 +1007,6 @@ Pour les cours d’appel et les tribunaux judiciaire, il s’agit du nombre tota
 Pour les tribunaux judiciaires : Avant 2020, calcul par agrégation des activités (civiles ou pénales) des tribunaux de grande instance et des tribunaux d’instance. A partir de 2020, les données d’activité seront directement disponibles au travers des applicatifs métiers (civils ou pénaux). Les ETPT sont issus de l’enquête déclarative et doivent toujours être agrégés pour le calcul.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1067,7 +1044,6 @@ Il s’agit du nombre d’affaires civiles et pénales faisant l’objet d’une
 Les données nécessaires au calcul (données civiles et pénales de la cour de cassation) ne seront disponibles qu’au mois de juin 2025. Les données pénales des cours d’appel nécessaires au calcul pour le taux de cassation des décisions pénales, ne seront disponibles qu’au mois de juin 2025.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 #### OBJECTIF 2 – Renforcer l'efficacité de la réponse pénale, le sens et l'efficacité de la peine
 
@@ -1117,7 +1093,6 @@ Les résultats affichés sont très provisoires. En effet au mois de février un
 La tendance sur les dernières années est à la baisse des affaires dites « poursuivables », c’est-à-dire les affaires pouvant faire l’objet d’une réponse pénale par les tribunaux, 1 355 000 affaires poursuivables en 2021 à 1 181 000 affaires poursuivables en 2024 (chiffre très provisoire mais qui n’atteindra pas le niveau de 2023 avec 1 293 000 affaires poursuivables). Cela représente une baisse de près de 13 % en 4 ans (à nuancer légèrement dans l’attente des chiffres définitifs).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur la même période, les mesures alternatives aux poursuites ont connu un mouvement de baisse très important, passant de 533 000 mesures en 2021 à 400 000 mesures en 2024 (provisoire) soit 25 % de moins. Entre 2023 et 2024, la baisse des affaires poursuivables (-8,5 %) est plus élevée que la baisse des mesures alternatives (-6 %), ce qui explique la légère augmentation du taux de mesures alternatives. Ces données sont toutefois éloignées des taux de mesures alternatives des années 2018 à 2020 qui se situaient autour de 41 %, avec un premier décrochage en 2021 (39,3 %) pour atteindre 33 %/34 % ces deux dernières années. Pour rappel, cette baisse des mesures alternatives peut être expliquée par certaines tendances actuelles :
 
@@ -1136,7 +1111,6 @@ Depuis plusieurs années, le panel des mesures qualitatives s’est fortement di
 Les mesures de médiation et de réparation sont assez stables dans le temps ainsi que les diverses transactions avec les administrations (concurrence/consommation ; douanes ; environnement, travail, …). De plus, les injonctions thérapeutiques augmentent rapidement, le plus souvent dans le cadre d’une politique volontariste en matière de violence conjugale ou intrafamiliale, auxquelles ces mesures sont souvent utilisées quand les situations restent de moindre gravité.
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 Il est également à relever la montée en puissance de la contribution citoyenne (3 760 mesures mises en place pour 975 en 2022 soit +286 %).
 
@@ -1173,7 +1147,6 @@ Cet indicateur doit permettre de mesurer l’appropriation par les tribunaux de 
 Les dispositions relatives aux peines de la loi de programmation du 23 mars 2019 sont entrées en vigueur le 24 mars 2020. Elles visent à élargir le recours aux mesures existantes (travail d’intérêt général, aménagement ab initio - notamment grâce à l’extension des enquêtes de personnalité pré-sentencielles) et réduire le nombre de courtes peines (inférieures à 6 mois) par la création de la peine de détention à domicile sous surveillance électronique. Désormais, la loi interdit le prononcé des peines d’emprisonnement d’une durée inférieure ou égale à 1 mois.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 Le nombre de peines correctionnelles prononcées en 2024 augmentent avec 547 220 peines au total (chiffre encore très provisoire) soit +2 % par rapport à 2023 (536 000 peines) ou +4 % par rapport à 2019 (527 500 peines).
 
@@ -1213,7 +1186,6 @@ Commentaires techniques
 Ces peines sont une priorité du ministère de la justice. L’indicateur ne couvre cependant pas les autres peines et mesures (amendes, confiscations, travaux d’intérêt général...), dont l’exécution, parfois complexe, relève, pour certaines d’entre elles, d’autres administrations (notamment les finances).
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 Mode de calcul des sous-indicateurs :
 
@@ -1242,7 +1214,6 @@ L’amélioration sensible ou la stabilisation du taux d’exécution des peines
 Il convient d’abord de souligner que ces peines ne représentent plus que 19 % de l’ensemble des peines mises à exécution en 2024. Leur proportion est en diminution sensible puisqu’elles représentaient 76 % des peines mises à exécution en 2017. Cette diminution est liée au recours accru aux procédures de déferrement (comparution immédiate, convocation par PV du procureur de la République ou CRPC-déferrement), permettant un jugement contradictoire rendu plus rapidement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, ces peines prononcées non contradictoirement le sont en général par jugement après convocation par un officier de police judiciaire (OPJ). Elles sont en général moins lourdes et plus fréquemment susceptibles d’un aménagement selon la procédure de l’article 723-15 du code de procédure pénale. Cette procédure génère des délais plus importants qui expliquent des taux de mise à exécution sensiblement moins importants.
 
@@ -1282,7 +1253,6 @@ Disponibilité de l’indicateur : Février de N+1 (provisoire à et avril N+1 (
 Cet indicateur complète la lecture de l’indicateur précédent présentant les taux de mise à exécution.
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1321,7 +1291,6 @@ Source des données :
 Logiciel de suivi budgétaire et données d’activité issues du Système d’Information Décisionnel (SID).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -1370,7 +1339,6 @@ En lien avec les éléments autres que tarifaires ou de politique pénale :
 - Le renforcement des effectifs dans le cadre de la justice de proximité ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 - L’activité croissante des pôles spécialisés (PRE, accidents collectifs, cold case)
 
@@ -1412,7 +1380,6 @@ L’enjeu sur l’évolution à la hausse de cet indicateur demeure important. L
 Par ailleurs les données affichées ne concernent que les affaires civiles, or il devrait y avoir prochainement un suivi identique pour les affaires pénales, qui va faire augmenter de façon significative les résultats actuels.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1469,7 +1436,6 @@ Mode de calcul :
 Nombre de personnes satisfaites sur l’ensemble des personnes ayant répondu à l’enquête.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1480,7 +1446,6 @@ Enfin, le taux de satisfaction sur les délais d’attente prend en compte, depu
 Le recueil de la satisfaction des usagers et justiciables est une préoccupation constante. Une circulaire en date du 02 juillet 2024 pour l’amélioration des conditions d’accueil des usagers et justiciables a rappelé le caractère prioritaire de cet objectif. Il convient de relever que les valeurs cibles ont été le plus souvent atteintes. Conformément aux orientations de la direction interministérielle de la transformation publique, les indicateurs 2024 ont évolué afin d’effectuer une distinction entre le taux de satisfaction relatif à l’accessibilité des juridicions et celui relatif aux délais d’attente pour effectuer la démarche avec les services d’accueil.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -1539,7 +1504,6 @@ Le recueil de la satisfaction des usagers et justiciables est une préoccupation
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1590,7 +1554,6 @@ Le recueil de la satisfaction des usagers et justiciables est une préoccupation
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t364 pages=48 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1620,7 +1583,6 @@ Le recueil de la satisfaction des usagers et justiciables est une préoccupation
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t157 pages=49 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1671,7 +1633,6 @@ Le recueil de la satisfaction des usagers et justiciables est une préoccupation
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t269 pages=50 -->
 - **Titre** : ARRETES DE REPORT D'AENE
@@ -1710,7 +1671,6 @@ Le recueil de la satisfaction des usagers et justiciables est une préoccupation
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t136 pages=51 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -1750,7 +1710,6 @@ Le recueil de la satisfaction des usagers et justiciables est une préoccupation
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1794,7 +1753,6 @@ Les crédits disponibles en fin de gestion en 2024 sur le Titre 2 comprennent le
 - Un mouvement de fongibilité asymétrique du T2 vers le T3 à hauteur de 1,9 M€, crédits initialement prévus pour la mise en œuvre d’une mesure catégorielle de revalorisation des indemnités de stage des auditeurs de justice ;..
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 - Un décret de transfert sortant (décret n° 2024-602 du 26 juin 2024) à destination du P176 « Police nationale » dans le cadre du remboursement des missions du service de la protection des magistrats (1,3 M€) permettant de solder les dettes de 2023 à ce titre ;
 
@@ -1841,7 +1799,6 @@ Les crédits disponibles en fin de gestion en 2024 du programme comprennent les 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -1868,7 +1825,6 @@ Il convient de préciser que la consommation constatée s’élevant à 5,5 M€
 - 1,7 M€ en AE et 1,8 M€ en CP au titre de la participation de l’Agence pour la gestion et le recouvrement des avoirs saisis et confisqués (AGRASC) au financement des mesures de lutte contre la délinquance et la criminalité (fonds 1-2-00361)
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 - 0,1 M€ en AE et 0,2 M€ en CP au titre des subventions accordées aux tribunaux de commerce par les chambres de commerce et d’industrie ou par d’autres organismes publics ou para publics (fonds 1-2-00808) ;
 
@@ -1902,7 +1858,6 @@ Le montant de la réserve de précaution s’élevait à 0,5 % de la masse salar
 Le montant de la réserve de précaution s’élevait à 5,5 % des crédits votés au titre de la loi de finances initiale 2024, à l’exception de la réserve minorée sur la subvention à l’École nationale de la magistrature. La réserve de précaution a été annulée dans son intégralité par le décret d’annulation de crédits du 21 février 2024 prévoyant des annulations sur le HT2 à hauteur de 124,4 M€ (y compris « crédits frais »). Des gels de crédits ont ensuite été opérés à hauteur de 312,8 M€ AE et 94 M€ CP. En fin de gestion, la réserve de précaution a été annulée à hauteur de 202,1 M€ AE et dégelée à hauteur de 110,7 M€ AE et 94 M€ CP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -1950,7 +1905,6 @@ Le nombre de contractuels ou agents payés à la vacation représente 2 192 ETPT
 - 3 ETPT d’agents contractuels de catégorie C dits de « sûreté ».
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 Sur le plafond d’autorisation d’emplois, l’exécution s’établit à 37 308 ETPT, soit une marge de 214 ETPT sous le plafond (37 522 ETPT en LFI 2024).
 
@@ -2003,7 +1957,6 @@ Le détail par catégorie est le suivant :
 - S’agissant des juristes assistants (JA), désormais dénommés attachés de justice ou ATJ : l’exécution s’établit à +229 E TP (à comparer à une cible de +400 ETP), soit une moindre exécution de 171 ETP. Ainsi la sous-exécution sur les JA a permis de compenser, en partie, la sur-exécution sur les magistrats et les autres personnels d’encadrement.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 - Métiers du greffe et du commandement : une sous-exécution est constatée. Toutefois, cette sous-exécution est partiellement compensée par la requalification de 233 agents de catégorie C en greffier. Pour mémoire, ce plan consiste à requalifier, d’ici 2026, 700 adjoints administratifs et techniques. Ainsi, 272 greffiers ont été recrutés sur 340 prévus initialement. Le taux de réalisation est donc satisfaisant, avec 80 % des recrutements effectués, en nette amélioration par rapport à 2023 (51 %), traduisant les premiers effets du protocole d’accord du 26 octobre 2023.
 
@@ -2041,7 +1994,6 @@ Le détail par catégorie est le suivant :
 La catégorie « opérateurs » correspond aux auditeurs de justice de l’École nationale de la magistrature (ENM) rémunérés par le programme, et la catégorie « autres » se rattache à l’effectif du Casier judiciaire national (CJN).
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t136 pages=59 -->
 - **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2104,7 +2056,6 @@ Ces emplois correspondent à un montant annuel de 0,78 M€, supérieur de 0,07 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS GÉRANTS
 
@@ -2131,7 +2082,6 @@ Cependant, ont été exclus de ce décompte les personnels faisant l’objet d�
 Le ratio 2024 (3,81 %) est supérieur aux prévisions du PAP 2024 (3,36 %). Il est en légère hausse par rapport à 2023 (+0,26 point). Les effectifs sont en augmentation, le schéma d’emplois ayant été porté à +1 273 ETP, avec des recrutements importants d’effectifs gérants (sur-exécution de 86 ETP sur les personnels d’encadrement et de 66 ETP sur les magistrats) compensée par une moindre exécution sur les effectifs gérés.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 <!-- tableau id=p061-t151 pages=61 -->
 - **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2199,7 +2149,6 @@ Les dépenses liées à l’allocation de retour à l’emploi ont représenté,
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 L’exécution de la masse salariale au 31 décembre s’est élevée, in fine, à 2 161,43 M€ HCAS, en retrait de 31,38 M€ par rapport à la LFI. Elle s’explique de la manière suivante.
 
@@ -2256,7 +2205,6 @@ L’exécution de la masse salariale au 31 décembre s’est élevée, in fine, 
 - 9,52 M€ au titre de l’effet année pleine de la hausse du point d’indice de la fonction publique ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 - Une augmentation de la dépense au titre de l’indemnité dite de garantie individuelle du pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008 (+0,48 M€) ;
 
@@ -2315,7 +2263,6 @@ L’exécution de la masse salariale au 31 décembre s’est élevée, in fine, 
 - La revalorisation du taux horaire des vacations des CPH (+4,88 M€).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t136 pages=64 -->
 - **Titre** : COUTS ENTREE-SORTIE
@@ -2365,7 +2312,6 @@ Le coût moyen chargé HCAS d’un assistant spécialisé s’établit à 61 667
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 L’exécution des mesures catégorielles pour 2024 a représenté 118,13  M€.
 
@@ -2392,7 +2338,6 @@ Concernant les corps communs, l’effet année pleine de 3 mesures, à savoir, l
 - La revalorisation des forfaits IFSE mobilité pour un coût de 0,30 M€ ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 - La majoration des forfaits IFSE dans le cadre d’un réexamen quadriennal au bénéfice des agents de catégorie C, affectés au sein du ministère de la justice, qui représente un coût de 1,66 M€ ;
 
@@ -2401,7 +2346,6 @@ Concernant les corps communs, l’effet année pleine de 3 mesures, à savoir, l
 - Le rendez-vous salarial a également permis le rehaussement du nombre de points d’indice des agents. Cette mesure appliquée à la fois sur les corps communs et les corps spécifiques représente un total de 12,27 M€. Tous les échelons se sont vu attribuer 5 points d’IM supplémentaires, à compter du 1er janvier 2024. Le rendez-vous salarial a également permis le rehaussement du nombre de points d’indice des agents. Cette mesure appliquée à la fois sur les corps communs et les corps spécifiques représente un total de 12,27 M€. Tous les échelons se sont vu attribuer 5 points d’IM supplémentaires, à compter du 1er janvier 2024.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 ### Dépenses pluriannuelles
 
@@ -2414,7 +2358,6 @@ Construit sur la presqu’île de Caen, le nouveau palais de justice de Caen acc
 ##### MARCHE DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 La construction du tribunal de Paris a permis de répondre, d’une part, à la dispersion sur 6 sites des services du tribunal de grande instance de Paris, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Ce bâtiment accueille le tribunal judiciaire de Paris, le service du parquet national financier et le service du parquet national anti-terroriste. La prise de possession est effective depuis le 11 août 2017 et la mise en service est intervenue le 9 avril 2018. À la signature du contrat de partenariat destiné au financement de ce projet immobilier, intervenue le 15 février 2012, un montant de 986 146 590 € d’autorisations d’engagement a été engagé. À la suite de la fixation contractuelle des taux du contrat de partenariat, intervenue le 28 mai 2014, un retrait de 96 647 946 € d’autorisations d’engagement a été effectué, puis en 2018, un ajustement à la baisse de l’engagement à hauteur de 1,07 M€ en application de pénalités liées au retard constaté dans la mise à disposition, soit un montant d’AE ajusté de 888 433 541 € au titre de la part investissement. À compter de la date de prise de possession, la partie des AE engagées, correspondant aux indemnités de dédit et aux aléas après signature prévus dans le contrat (225 506 593 €), est retraitée annuellement par désengagement et désaffectation, au fur et à mesure de l’exécution du contrat et ne fera donc pas l’objet, en principe, d’une couverture en CP (cf. la partie « suivi des crédits de paiement associés à la consommation des autorisations d’engagements (hors titre 2) »).
 
@@ -2432,7 +2375,6 @@ En 2024, le montant d’AE consommé au titre du contrat de partenariat s’est 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t171 pages=69 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2466,7 +2408,6 @@ En 2024, le montant d’AE consommé au titre du contrat de partenariat s’est 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 ANALYSE DES CP DEMANDÉS EN 2024 SUR DES ENGAGEMENTS ANTÉRIEURS À 2023 Immobilier propriétaire
 
@@ -2493,7 +2434,6 @@ Dans le cadre de l’exécution des contrats de partenariat, la personne publiqu
 Il convient de souligner qu’une partie de ces AE, évaluée à 202,8 M€ (2,8 M€ pour le contrat de partenariat du palais de justice de Caen et 200 M€ pour celui du tribunal de Paris) n’a pas vocation, en principe, à faire l’objet d’une couverture effective en CP. En effet, en raison des caractéristiques spécifiques des contrats de partenariat, l’engagement ferme initial en AE comprend une indemnité de dédit qui diminue au fur et à mesure de l’exécution du contrat.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 ### Justification par action
 
@@ -2539,7 +2479,6 @@ Frais de justice commerciale
 Les frais de justice commerciale concernent essentiellement les frais avancés par le Trésor dans le cadre des procédures collectives en cas d’impécuniosité du débiteur. Il s’agit des frais des greffiers de commerce, d’huissiers de justice, d’avocats, de publication et de techniciens.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 La dépense en frais de justice commerciale connait une hausse depuis 2 exercices : en 2023 (+9,3 %, soit 27 M€) et en 2024 (+14,1 %, soit 30,8 M€). L’évolution porte principalement sur les taxes, redevances et émoluments des greffiers de commerce qui représentent 67,9 % de la dépense de frais de justice commerciale et qui s’inscrivent en hausse de 13,5 % par rapport à l’exercice précédent (20,9 M€ contre 18,4 M€ en 2023).
 
@@ -2579,7 +2518,6 @@ En 2024, les dépenses de frais de justice pénale s’établissent à 658,8 M�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t157 pages=73 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2618,7 +2556,6 @@ Cette hausse s’explique par l’activité croissante des structures. Une augme
 Toutefois une baisse de la dépense est constatée sur plusieurs OB :
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 - Analyses et expertises médicales (175 M€ ; 1,7 %)
 
@@ -2641,7 +2578,6 @@ La baisse est principalement portée par les analyses toxicologiques tarifées, 
 Ce poste de dépense subissait une hausse constante depuis quatre exercices, traduction d’un besoin croissant auprès du justiciable, ainsi que d’une augmentation du volume des commandes de lignes traduites. Les dépenses de cette OB sont en baisse de 15,1 % entre 2023 et 2024.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t161 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Cassation
@@ -2681,7 +2617,6 @@ L’action couvre l’ensemble des moyens humains permettant à la cour de cassa
 Les moyens de fonctionnement de la cour de cassation sont inscrits sur l’action support du programme (action n° 6).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t167 pages=76 -->
 - **Titre** : ACTION 05 – Enregistrement des décisions judiciaires
@@ -2724,7 +2659,6 @@ Les moyens de fonctionnement de la cour de cassation sont inscrits sur l’actio
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 L’action couvre l’ensemble des moyens humains et budgétaires permettant à la direction des services judiciaires de mettre en œuvre ses politiques.
 
@@ -2767,7 +2701,6 @@ Sont imputés à ce titre les moyens qui ne se rattachent directement à aucune 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2798,7 +2731,6 @@ A l’inverse, une baisse est constatée sur l’opération budgétaire « Éner
 Les dépenses d’immobilier propriétaire relevant du titre 3 s’élèvent à 45,4 M€ en AE. En CP, la consommation s’établit à 43,2 M€. Dans le détail, 26,8 M€ en AE/CP ont été consommés sur la part « financement » du contrat de partenariat du tribunal de Paris et 1,7 M€ consommés en AE/CP sur la part « financement » du contrat de partenariat du palais de justice de Caen. Le solde d’exécution, soit 17 M€ en AE et 14,8 M€ en CP, correspond à des dépenses de titre 3 relatives à des opérations prises en charge sur la brique immobilier propriétaire (études, diagnostics préalables et frais annexes à des opérations d’investissement, assistance à maîtrise d’ouvrage ; interventions de dépollution, désamiantage, déplombage ou de traitement antiparasitaire nécessaires dans le cadre de certaines opérations ; frais connexes de relogement des occupants durant les travaux de certaines opérations).
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 ##### Dépenses d’intervention
 
@@ -2833,7 +2765,6 @@ Un montant de 99,1 M€ a été consacré au financement des opérations confié
 - L’extension du pôle pénal du tribunal judiciaire de Bobigny (39,3 M€) ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 - La restructuration et extension de la cité judiciaire de Colmar (17 M€) ;
 
@@ -2900,7 +2831,6 @@ S’agissant des opérations déconcentrées, la consommation d’AE en titre 5 
 Enfin, en ce qui concerne les opérations menées par les SAR des cours d’appel, la consommation d’AE en titre 5 a été de 1,1 M€. Crédits de paiement
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 La ressource initiale ouverte en LFI 2024, dédiée à l’immobilier propriétaire, s’est élevée à 362 M€ en CP. En tenant compte de l’application de la réserve de précaution, des annulations de crédits et de différents mouvements intervenus en gestion, notamment un transfert entrant de 2,7 M€ en provenance du P.175 dans le cadre de l’opération de restructuration du palais de l’île de la Cité et un transfert sortant de 1,1 M€ à destination du P.348 dans le cadre de l’opération interministérielle de construction de la cité administrative de Nanterre incluant une annexe du tribunal judiciaire, la ressource disponible nette en CP pour la brique immobilier propriétaire s’est élevée à 231,5 M€ intégralement consommée en titre 3 (cf. supra dépenses de fonctionnement) et principalement titre 5.
 
@@ -2938,7 +2868,6 @@ S’agissant des loyers « investissement » des contrats de partenariat, 20,5 M
 L’exécution des crédits imputés sur l’action n° 7 s’élève à 56,9 M€ en AE et 56,7 M€ en CP. Le niveau de consommation constaté est supérieur (+25,4 % en AE et +24,5 % en CP) à celui de 2023 du fait de formations dispensées majoritairement en présentiel et des frais de transports y afférents.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t157 pages=82 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2982,7 +2911,6 @@ L’École nationale des greffes (ENG) est un service à compétence nationale q
 La formation régionalisée prise en charge par les BOP locaux connaît également une hausse de 8,6 % par rapport à 2023. Cette dépense est impactée par une hausse des dépenses en matière de frais de déplacement liées à la formation, pour la plupart organisées en présentiel (+14,4 % pour la formation régionalisée par rapport à 2023 et cette dépense représente 65,4 % de la dépense de l’OB Formation sur cette action).
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 ##### Subvention pour charges de service public
 
@@ -3020,7 +2948,6 @@ Cette dépense correspond au paiement de la subvention pour charges de service p
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3061,7 +2988,6 @@ Cette dépense correspond au paiement de la subvention pour charges de service p
 Au 31 décembre 2024, la consommation moyenne annuelle d’ETPT s’élève à 264,88 ETPT (sous plafond : 256,95 ETPT/hors plafond : 7,93 ETPT).
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t140 pages=85 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -3078,7 +3004,6 @@ Au 31 décembre 2024, la consommation moyenne annuelle d’ETPT s’élève à 2
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -3105,7 +3030,6 @@ Enfin, il ajustait les recettes et dépenses de deux projets suivis en recettes 
 - Les autorisations d’engagement (AE)
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 Les autorisations budgétaires, votées par le Conseil d’administration lors du BR3 du 22/11/2024, ont été exécutées à hauteur de 94,96 % (mais 98,48 % par rapport au BI). Cette exécution budgétaire est en retrait par rapport à 2023 (99,36 %), mais demeure satisfaisante dans le contexte de l’exercice.
 
@@ -3126,7 +3050,6 @@ Le montant de vacations inscrit en « charges à payer » et donc constituant un
 La consommation des AE en investissement est de 99,31 % (94,36 % en 2023). Le BI 2024 présentait comme caractéristique une forte baisse par rapport au compte financier 2023 (-0,6 M€, soit -17,4 %) et priorisait uniquement les dépenses indispensables liées à la sécurité (physique ou informatique) et celles liées à l’installation dans les bâtiments « Archipel » et « Arborial » (avec une modification de 500 000 € en BR1 (par redéploiement de crédits de fonctionnement).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 d/ Une consommation totale de l’enveloppe d’intervention
 
@@ -3165,7 +3088,6 @@ Les autres recettes sont principalement constituées d’autres financements de 
 Il est toutefois à noter qu’un financement de la MILDECA prévu en 2024 pour 177 750 € n’a pas été versé et le sera en 2025. S’agissant des recettes propres, elles sont en retrait par rapport aux prévisions du BR3 de 162 945 €.
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t165 pages=89 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3195,7 +3117,6 @@ Il est toutefois à noter qu’un financement de la MILDECA prévu en 2024 pour 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -3243,7 +3164,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le fonds de roulement prévisionnel de l’école s’établit à 4 042 270 € au BR3, soit un niveau stable par rapport au budget initial 2024 (+0,7 %), qui reposait sur un niveau de fonds de roulement à 4 015 213 €. Il s’établit finalement à 6 857 301 € à fin 2024.
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t177 pages=91 -->
 - **Titre** : TRESORERIE
@@ -3297,7 +3217,6 @@ En fin d’année 2024, la trésorerie finale s’élève à 10 932 266 €, soi
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t151 pages=92 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -3361,7 +3280,6 @@ En fin d’année 2024, la trésorerie finale s’élève à 10 932 266 €, soi
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 Le solde budgétaire, différence entre les recettes et les crédits de paiement, est bénéficiaire en 2024. Il est de 2 266 470,30 €, contre – 2 886 640,27 € en 2023. Ce solde budgétaire conduit à un abondement sur la trésorerie de 2 925 768,64 €. Ainsi à la clôture de l’exercice, le niveau de trésorerie s’établit à 10 932 266,16 €.
 
@@ -3390,7 +3308,6 @@ Ainsi, le solde budgétaire est bénéficiaire de 2,3 M€ dans le compte financ
 # PROGRAMME 107 : Administration pénitentiaire
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3415,7 +3332,6 @@ Ce protocole se décline en 33 mesures, portant notamment sur la sécurisation d
 En outre, la sécurité des personnels et des établissements a été renforcée par le déploiement de dispositifs anti-drones, permettant de détecter les drones et leurs télépilotes afin d’empêcher et neutraliser leur progression sur le domaine pénitentiaire. Grâce aux deux marchés successifs (2019 et 2021) de lutte anti-drones, 70 dispositifs avaient été commandés à fin 2024, pour un montant total cumulé de 22 M€, et seront déployés avant fin 2025. Au 31 décembre, 50 sites ont été équipés et sont fonctionnels. Pour l’exercice 2024, les dépenses d’équipements et maintenance se sont établis à 14,5 M€. Au 31 décembre 2024, 21 établissements disposaient d’un dispositif de brouillage complet des communications illicites.
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 Les crédits de sécurisation ont également financé l’acquisition de nombreux matériels de sécurité au profit des agents (vêtements de protection, boucliers, gants, gilets pare-balle, émetteurs-récepteurs…) et des établissements pénitentiaires (mise en place de passes-menottes par exemple).
 
@@ -3434,7 +3350,6 @@ Sur les 50 opérations du programme 15 000, 22 établissements ont été livrés
 La mise en place de ce programme est une priorité pour le ministère de la Justice. En ce sens, depuis le 3 décembre 2024, une mission stratégique d’accélération du programme immobilier pénitentiaire a été initiée. L’année 2023 a également été marquée par une réforme d’ampleur de la filière de surveillance, qui acte, au 1er janvier 2024, le passage des surveillants de la catégorie C à la catégorie B, et des officiers de la catégorie B à la catégorie A. Les 31 000 agents du corps de commandement et du corps d’encadrement et d’application vont ainsi bénéficier de mesures de reclassement et de promotion historiques. Le décret n° 2023-1343 du 29 décembre 2023 modifie les modalités de versement de l’indemnité pour charges pénitentiaires (ICP), rétroactivement au 1er janvier 2024. Son application a donné lieu à la régularisation de l’ICP des personnels pénitentiaires sur la paye du mois de mai. Cette indemnité doit progressivement s’élever à 3 835 € par an, soit 319,58 € mensuels dès janvier 2026.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 3. Favoriser la réinsertion des personnes placées sous main de justice
 
@@ -3465,7 +3380,6 @@ Enfin, en lien avec la DAP, l’Agence du travail d’intérêt général et de 
 ##### INDICATEUR 1.6 : Part des prévenus en attente de jugement sur l'ensemble de la population pénale
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 ##### INDICATEUR 1.7 : Impact sur la population carcérale du développement des peines courtes alternatives à l'incarcération
 
@@ -3490,7 +3404,6 @@ Enfin, en lien avec la DAP, l’Agence du travail d’intérêt général et de 
 ##### INDICATEUR 3.3 : Taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3529,7 +3442,6 @@ Sous-indicateur 3 : La mesure du premier indicateur de contexte (pourcentage de 
 Sous-indicateur 4 : La mesure du deuxième indicateur de contexte (pourcentage de DDSE sous écrou dans le nombre total de personnes écrouées bénéficiant d’une DDSE, d’un PE ou d’une SL) comprend au numérateur la moyenne des 12 relevés mensuels du nombre de personnes sous DDSE en aménagement de peine et au dénominateur la moyenne des 12 relevés du nombre de personnes condamnées sous écrou bénéficiant d’un aménagement de peine.
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 Sous-indicateur 5 : La mesure du troisième indicateur de contexte (pourcentage de PE sous écrou dans le nombre total de personnes écrouées bénéficiant d’une DDSE, d’un PE ou d’une SL) comprend au numérateur la moyenne des 12 relevés mensuels du nombre de personnes sous PE en aménagement de peine et au dénominateur la moyenne des 12 relevés du nombre de personnes condamnées sous écrou bénéficiant d’un aménagement de peine.
 
@@ -3562,7 +3474,6 @@ Cette augmentation de près de 12 % de la population carcérale en 2 ans impacte
 La répartition entre la DDSE, la semi-liberté (SL) et le placement à l’extérieur (PE) se fait suivant les mêmes proportions que les années précédentes (DDSE : 84,3 %, SL : 10,3 %, PE : 5,3 %). La légère amélioration de la SL (+0,7 points) au détriment de la DDSE par rapport à 2023 s’illustre également par le taux d’occupation des centres de semi-liberté / quartiers de semi-liberté (CSL/QSL), qui s’établit à 90,9 % au 1er janvier 2025 (densité carcérale dans ces quartiers de 72,1 % au 1er janvier 2023). Cette meilleure occupation des places de SL, notamment pour les personnes bénéficiaires d’une libération sous contrainte de plein droit (LSC-D), a été appuyée par la diffusion d’un répertoire national de la semi-liberté en 2023. Afin de favoriser le nombre de prononcés de PE, le tour de France du placement à l’extérieur s’est tenu en 2024 auprès des 10 directions interrégionales des services pénitentiaires (DISP). Il a permis de mettre en valeur les initiatives locales innovantes en termes de bonnes pratiques et les leviers en faveur du développement de la mesure. Depuis 2023, la DAP s’inscrit dans une démarche volontariste à cet égard (notamment revalorisation du tarif du PE de 35 à 45 euros et l’ouverture de la plateforme PE360 aux personnels pénitentiaires, juridictions et acteurs associatifs).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3608,7 +3519,6 @@ S’agissant des prises en charges collectives, la direction de l’administrati
 - Depuis 2023, l’expérimentation « label qualité » applicable aux stages du code de procédure pénale (CPP) ainsi qu’à un certain nombre de programmes d’insertion mis en œuvre par le secteur associatif vise à augmenter l’offre de prises en charge collectives ainsi que son efficience. Cette expérimentation permet, par ailleurs, de renforcer le contrôle et l’évaluation des interventions menées, pour le compte de l’administration pénitentiaire, par le secteur associatif ainsi que le recentrage des SPIP sur les programmes et prises en charge collectives portant plus directement sur les facteurs internes de récidive et nécessitant, à ce titre, un traitement éducatif renforcé. En 2024, cette expérimentation a été menée par 34 SPIP volontaires. En 2 ans, plus de 6 988 personnes placées sous main de justice (PPSMJ) ont bénéficié d’un stage[1] ou d’une action[2] dans la cadre du Label Qualité ;
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 - En dehors de cette expérimentation, une dotation spécifique de 650 000 euros a été transmise cette année aux directions interrégionales pour le financement d’actions collectives. Les directions interrégionales ont été invitées à :
 
@@ -3653,7 +3563,6 @@ NB : Le calcul n’a pu être réalisé pour 2024 faute de données complètes s
 [^4]: [4] Selon l’enquête PECCO réalisée par la SDIP en 2024.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 Sous-indicateur 2 : L’indicateur sur le taux de mise à exécution rapide des TIG présente le nombre de mesures TIG exécutées dans les 6 mois qui suivent la condamnation, rapporté au nombre total de mesures TIG prises en charge par les SPIP sur l’année.
 
@@ -3678,7 +3587,6 @@ La cible prévue en 2024 concernant le nombre de places de TIG actives (39 300) 
 - Les fonctionnalités de la plateforme TIG360° : elles offrent à tous les acteurs du TIG (magistrats et personnels des services judiciaires, de l’administration pénitentiaire et de la protection judiciaire de la jeunesse, structures d’accueil et avocats) une vision cartographique en temps réel de l’offre de postes disponibles. Les fonctionnalités à disposition des acteurs se sont également enrichies (outil de prospection de nouvelles structures, modalités simplifiées d’habilitation des structures d’accueil, dématérialisation de l’inscription des postes de TIG, modules de formation à destination des tuteurs) ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 - L’augmentation du nombre de conventions avec des partenaires nationaux, implantés sur l’ensemble du territoire, qui sont désormais au nombre de 50. Ces conventions avec des acteurs puissants facilitent l’ouverture de nouveaux postes au niveau local.
 
@@ -3725,7 +3633,6 @@ Concernant les formations assurées par les personnels de l’Éducation nationa
 [^2]: [2] En particulier, la loi n° 2023-1059 du 20 novembre 2023 d’orientation et de programmation du ministère de la justice 2023-2027, qui a clarifié les hypothèses de conversion d’une peine en TIG, et rendu obligatoire la fixation par le juge de la durée maximum de l’emprisonnement encouru en cas d’inexécution. De plus, les sociétés commerciales de l’économie sociale et solidaire peuvent désormais solliciter une habilitation pour accueillir des postes de TIG sur l’ensemble du territoire national.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 L’augmentation du nombre de personnes détenues suivies par des personnels de l’EN (en valeur absolue, +4 714, mais également en valeur relative, ce qui est à souligner compte tenu de l’augmentation de la population carcérale) est à rapprocher du nombre de personnes détenues rencontrées lors d’un entretien individuel de positionnement pédagogique
 
@@ -3764,7 +3671,6 @@ Sous-indicateur 5 : somme des rémunérations (en net) du travail au service gé
 Fréquence : mensuelle
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -3797,7 +3703,6 @@ Pour soutenir le développement des activités rémunérées, l’ATIGIP a pours
 - La publication d’un nouveau décret d’application de l’ordonnance du 19 octobre 2022 relative aux droits sociaux des personnes détenues, permettant la mise en place d’une médecine du travail adaptée en détention.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, pour améliorer la visibilité des actions et opportunités offertes en détention, la plateforme numérique IPRO 360° permet de visualiser une cartographie des espaces et activités de travail pénitentiaire et de formation professionnelle. Elle permet également de renforcer l’accompagnement du parcours d’insertion professionnelle (fiches de liaisons entre professionnels). Déjà accessible à l’ensemble des personnels Justice, IPRO 360° a finalisé son ouverture en 2024 aux différents acteurs contribuant à l’insertion professionnelle (entreprises concessionnaires, organismes de formation, Régions, France travail, missions locales, associations). Son ouverture aux personnes détenues est désormais en cours.
 
@@ -3839,7 +3744,6 @@ En 2024, on constate que la hausse de la population pénale s’est accompagnée
 Les autorités judiciaires demeurent sensibilisées au niveau national et local sur cette situation et l’opportunité de recourir davantage à l’assignation à résidence sous surveillance électronique (qui demeure insuffisamment utilisée malgré une hausse de 3,2 %par rapport à l’année 2023). Notons, par ailleurs, qu’en 2024, l’administration pénitentiaire a poursuivi les travaux visant à améliorer la prise en charge des auteurs de violence conjugale, à protéger leurs victimes tout en offrant une alternative crédible à la détention provisoire. Le contrôle judiciaire avec placement probatoire, dispositif expérimental au sein de 10 juridictions poursuit sa monté en charge : +19 points s’agissant des taux d’occupation (de 48 % à 67 % entre le 1er janvier 2023 et le 1er janvier 2025). Depuis juillet 2022, 745 personnes ont été accueillies dans ce cadre.
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 #### INDICATEUR
 
@@ -3868,7 +3772,6 @@ Les personnes condamnées à une peine inférieure à 6 mois sont les profils pr
 En 2024 les travaux visant à favoriser la crédibilité d’offres de peines alternatives se sont poursuivis avec une attention particulière sur les stages (expérimentation du label qualité, voir 1.3) et le travail d’intérêt général. Suite à la circulaire du garde des Sceaux du 1er juin 2023, des consignes, consolidées au sein de la note DAP du 28 juillet 2023, ont été adressées aux services déconcentrés. Il s’agit notamment d’assurer une affectation sur un poste dans les 6 premiers mois qui suivent la saisine du SPIP par une éventuelle modification des organisations de service (création de pôles spécialisés) ainsi que par un raccourcissement de la phase initiale d’évaluation dans les situations qui le permettent (aucun obstacle à une affectation rapide). Une enquête menée entre le 1er et le 30 juin 2024 révèle que les délais moyens actuels dans l’ensemble des services sont de 6,9 mois. Notons que les modifications de l’article 474 du code de procédure pénale opérées par la loi d’orientation et de programmation du ministère de la Justice (2023-2027) qui visent à resystématiser la remise d’une convocation à comparaître devant le juge d’application des peines (JAP) et le SPIP aux personnes condamnées à une mesure de TIG sont aussi de nature à favoriser une exécution rapide de la mesure. L’objectif fixé demeure un délai de 6 mois entre le prononcé du jugement et la première heure de TIG effectuée.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Améliorer les conditions de détention des personnes sous main de justice ainsi que les conditions de travail des personnels pénitentiaires
 
@@ -3906,7 +3809,6 @@ Il est cependant à noter que les mises en services d’un premier bâtiment dan
 Concernant les centres de détention / quartier centre de détention (CD/QCD) et la politique de saturation, le taux d’occupation continue d’augmenter sur l’année 2024. Il est passé de 93 % en 2022 à 95,02 % en 2023, et a atteint
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 97,12 % en 2024. Cela représente une presque totale saturation des places disponibles, hors places réservées à l’accueil des arrivants.
 
@@ -3941,7 +3843,6 @@ L’augmentation des taux d’occupation des établissements pour peine et des S
 De plus, la relative diminution des détenus bénéficiant d’une cellule individuelle au regard de la hausse des effectifs doit être mise en relation avec l’augmentation importante du nombre de matelas au sol, les cellules ayant déjà été occupées au-delà de leurs capacités théoriques. Cette hausse des effectifs a un impact minoré sur le nombre de détenus bénéficiant d’un encellulement individuel. Malgré la mise en service de nouvelles structures, la hausse constante des effectifs ne permet pas d’assurer l’augmentation du nombre de personnes détenues bénéficiant d’une cellule individuelle.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3972,7 +3873,6 @@ L’année 2020 avait été marquée par la suspension des audits de mars à jui
 Au 1er janvier 2025, 146 établissements ont eu au moins 3 processus labellisés, dont 80 établissements sur au moins 4 processus labellisés, et 22 établissements sur au moins 5 processus. On note donc une augmentation de 25 % du nombre d’EP labellisés, notamment pour au moins 4 processus. L’extension du label qualité fin 2022 au processus « surveillant acteur incontournable d’une détention sécurisée » et processus module de respect a permis aux établissements d’augmenter le nombre de processus audités. Cependant, la cible de 93 % de sites labellisés pour au moins 3 processus dépend des 29 établissements labellisés uniquement sur 1 ou 2 processus. Cela concerne souvent des établissements ne disposant pas de quartier d’isolement (QI), et qui doivent donc se positionner sur les autres dispositifs tels que surveillant acteur, le référentiel module de respect ou processus sortants. L’élaboration en cours d’un référentiel global de prise en charge des mineurs en lien avec l’ensemble des acteurs en charge de ces publics, aura à terme un impact sur l’objectif, puisque les établissements dédiés à l’accueil des mineurs n’auront plus vocations qu’à être labélisé sur un processus.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 #### INDICATEUR
 
@@ -4010,7 +3910,6 @@ La DAP poursuit dès lors sa mobilisation afin d’accompagner les services déc
 La DAP travaille également en lien avec des associations, afin de rendre ces lieux plus accueillants, et ce tout particulièrement pour les enfants. L’objectif demeure de viser, pour les années à venir, des taux nationaux d’occupation similaires à ceux que connaissaient les UVF et PF avant la crise sanitaire, un groupe de travail dédié sera mis en place courant 2025 à cet effet.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4045,7 +3944,6 @@ Malgré la politique volontariste de la DAP de promotion de la visioconférence,
 L’année 2024 marque un tournant. Le recours à la visioconférence augmente de 4,4 points par rapport à l’année précédente, dans le contexte des événements dramatiques d’Incarville. La circulaire du 1er août 2024 est venue ainsi rappeler la possibilité de recourir aux dispositifs de visioconférence dès lors que les personnes concernées sont des détenus particulièrement signalés, ou des personnes présentant un risque très grave de trouble à l’ordre public, dont le transport est susceptible de faire peser un risque important tant sur les personnels de l’AP que sur les personnels judiciaires et, plus largement, sur le grand public.
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 #### OBJECTIF 3 – Renforcer la sécurité des établissements pénitentiaires
 
@@ -4088,7 +3986,6 @@ L’année 2024 compte 14 évasions depuis la détention, auxquelles s’ajouten
 L’évasion est, avec l’influence négative et la violence, l’un des trois grands risques identifiés par le bureau de la prévention des risques de la direction de l’administration pénitentiaire. À ce titre, un travail d’identification et de suivi accru de personnes détenues présentant notamment un risque jugé majeur d’évasion, est mené depuis 2021. Cette réflexion se poursuit aujourd’hui, et en particulier depuis l’attaque d’Incarville, autour de l’évaluation de la dangerosité. Parallèlement, un travail de classification des établissements en fonction de leur degré de sécurisation a été initié en 2020 et se poursuit jusqu’à aujourd’hui, notamment grâce à la mise en place du logiciel GLACIS lequel a entamé sa première mise à jour sur l’ensemble des établissements pénitentiaires. Il permettra, à terme, d’affiner l’orientation des personnes détenues en fonction des risques identifiés. Dans le même temps, le déploiement de dispositifs de sécurisation s’est poursuivi en 2024 au niveau national, tels que les dispositifs de détection, caractérisation et neutralisation des drones (DCND). En outre, la généralisation du port de la caméra individuelle par les personnels de surveillance a été actée grâce à la loi de programmation du ministère de la justice 2023-2027 du 20 novembre 2023 à l’article 43 (porté à l’article L.223-20 du code pénitentiaire). Le décret d’application doit être publié à l’été 2025.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4134,7 +4031,6 @@ Une cible de 40 faits de violence sur personnel pour 1 000 personnes détenues �
 En conséquence, au regard de cette augmentation constante des violences physiques entre personnes détenues et à l’encontre des personnels, constatée depuis plusieurs années, la lutte contre les violences demeure l’un des objectifs prioritaires majeurs de l’administration pénitentiaire. À ce titre, des travaux, débutés dès 2020 ont permis d’identifier trois axes majeurs de travail : la prévention, la prise en charge PPSMJ et la répression en cas de transgression des règles.
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 En termes de prévention, un dispositif ajouté dès 2019 au système d’information GENESIS permet de disposer d’informations permettant d’objectiver les causes des passages à l’acte violent, et de générer des outils de gestion sous forme de tableaux de bord.
 
@@ -4173,14 +4069,12 @@ Les mesures du plan national de prévention de la radicalisation (PNPR) du 23 f�
 Les programmes élaborés dans le cadre des PPRV répondent aux objectifs tendant à développer l’esprit critique, à mobiliser les personnes suivies sur leur parcours d’exécution des peines et à diminuer les incidents violents en détention. Les PPRV durent entre 3 et 5 mois, avec au moins deux séances collectives par semaine et des entretiens individuels réguliers avec les détenus.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 La crise sanitaire liée à la Covid-19 a contraint à la suspension et à la reprogrammation des PPRV. Avec 54 PPRV en 2024 contre 30 en 2021, les activités des établissements pénitentiaires ont repris graduellement leur fonctionnement classique, en levant les restrictions dans la mise en place d’activités collectives.
 
 Par ailleurs, l’administration pénitentiaire développe un nouveau format D de PPRV appelé « interculturalité et fait religieux ». Ces interventions de spécialistes du fait religieux, sous la forme d’ateliers à visée pédagogique, ont pour objet de proposer un discours alternatif à l’idéologie radicale violente. Il s’agit d’aider les personnes détenues à s’approprier les valeurs humaines fondamentales et indissociables qui structurent des attitudes en rapport avec la conception des droits de l’Homme et de la société. Ces attitudes doivent permettre aux détenus de s’émanciper de toute emprise idéologique et/ou sectaire. Après une procédure de marché public infructueuse publiée en 2022, la DAP a développé un partenariat avec l’Institut français d’islamologie, groupement d’intérêt public, afin de déployer ces programmes de prévention en « interculturalité et fait religieux ». La première phase de déploiement est intervenue en octobre 2023 ciblant 10 établissements pour peines répartis dans l’ensemble des directions interrégionales des services pénitentiaires. Après une phase de montée en charge progressive du dispositif, la DAP poursuit son objectif cible de déploiement des PPRV dans quarante établissements en 2025.
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 ## Présentation des crédits
 
@@ -4223,7 +4117,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format D d
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -4288,7 +4181,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format D d
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 <!-- tableau id=p121-t459 pages=121 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4323,7 +4215,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format D d
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p122-t352 pages=122 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -4359,7 +4250,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format D d
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t136 pages=123 -->
 - **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
@@ -4409,7 +4299,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format D d
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p124-t136 pages=124 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4420,7 +4309,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format D d
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 ## Justification au premier euro
 
@@ -4451,7 +4339,6 @@ La fongibilité asymétrique correspond au financement en masse salariale de 5 E
 Il convient de noter que, dans le cadre des mesures d’économies sur les dépenses publiques annoncées par le ministre de l’Économie, des finances et de la souveraineté industrielle et numérique, 103 M€ ont été annulés par décret sur le HT2 le 21 février 2024. Le montant des crédits disponibles qui en découle (1 741 M€) était inférieur à celui des crédits exécutés en 2023 (1 753 M€). En outre, un surgel à hauteur de 322 M€ en AE et de 188,9 M€ en CP est intervenu le 17 juillet 2024. In fine, un déblocage de crédits de 130 M€ en AE et un dégel de 209,7 M€ en CP est intervenu le 20 novembre 2024. A la suite de ces abondements, la quasi intégralité des crédits a été consommée, permettant ainsi de limiter fortement le report de charges sur l’exercice suivant.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 L’exécution 2024 en titre 2 s’établit à 3 182,3 M€, dont 2 148,0 M€ HCAS, contre 2 162,3 M€ ouverts en LFI. La gestion 2024 a été marquée par l’annulation interministérielle intervenue en début d’année (décret n° 2024-124 précité), qui a impacté la DAP à hauteur de -14,6 M€
 
@@ -4486,7 +4373,6 @@ Les crédits de titre 2 du programme 107 ont été impactés par deux virements 
 - Un mouvement sortant : le décret n° 20241055 du 22 novembre 2024 portant virement de crédits à hauteur de 176 712 € HCAS à destination du programme 310, destiné au financement des emplois redéployés en cours de gestion au profit de l’Agence publique pour l’immobilier de la justice (APIJ).
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 - Un mouvement entrant : le décret n° 20241173 du 6 décembre 2024 portant virement de crédits majore les crédits HCAS pensions du programme 107 de 2 757 043 €, en provenance des autres programmes du ministère de la justice dans le cadre de la préliquidation de la paie de décembre.
 
@@ -4528,7 +4414,6 @@ Les rattachements par voie de fonds de concours ont concerné :
 S’agissant des crédits de titre 2, la mise en réserve initiale portait sur 10,8 M€ HCAS et 5,3 M€ CAS. 20,6 M€ HCAS et 0,6 M€ CAS ont été surgelés, se traduisant en parallèle par un dégel et une annulation à hauteur de -14,6 M€ HCAS par le décret du 21 février 2024.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 Ainsi, un surgel de 6 M€ HCAS a été maintenu durant la gestion pour être dégelé partiellement à hauteur de 4,4 M€ HCAS en fin de gestion. Le solde de 1,6 M€ a été annulé par la loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024. Sur le CAS, la même loi a annulé la totalité de la réserve initiale.
 
@@ -4572,7 +4457,6 @@ Enfin, la loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion po
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 L’exécution est inférieure de 928 ETPT au plafond d’emplois autorisé en loi de finances pour 2024.
 
@@ -4605,7 +4489,6 @@ L’exécution 2024 s’établit à 599 ETP, contre 447 emplois prévus en LFI. 
 - une réallocation de 5 emplois en provenance du programme 310 pour la sécurisation du bâtiment « Millénaire 2 » ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 - une autorisation de recrutement de 149 emplois supplémentaires sur la catégorie des personnels de surveillance, liée au rattrapage des sous-exécutions passées, conformément aux indications figurant dans le présentation stratégique de la mission du PAP 2024.
 
@@ -4644,7 +4527,6 @@ Au titre de l’année 2024, 3 987 entrées ont été réalisées, dont 1 792,3 
 Sur la catégorie 1037 (Personnels d’encadrement), l’exécution est en hausse par rapport à la LFI, suite à un renfort des services déconcentrés, ainsi que de l’administration centrale dans la perspective de mise en œuvre de la réforme de la filière de surveillance (+21 ETP). Sur la catégorie 1039 (B administratifs et techniques), l’écart de +52 ETP par rapport à la LFI résulte d’une partie de la compensation de la sous-exécution observés sur la catégorie 1043 sur des emplois de catégorie comparable (cf. infra).
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 Sur la catégorie 1040 (Personnels de surveillance C), la cible fixée en LFI est dépassée de 227 ETP, en raison d’un ajustement de la répartition des emplois post-LFI, du rattrapage des 149 emplois ainsi qu’à des départs moins importants qu’anticipé.
 
@@ -4692,7 +4574,6 @@ Les services déconcentrés regroupent les sièges des directions interrégional
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p132-t151 pages=132 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -4746,7 +4627,6 @@ Le ratio gérants-gérés est en baisse par rapport au RAP 2023 (2,16 %) car les
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 Le coût de l’allocation d’aide au retour à l’emploi pour l’administration pénitentiaire s’est élevé à 6,6 M€ en 2024, soit une hausse de 4 % par rapport à la dépense constatée en 2023. Le nombre de bénéficiaires est estimé à 1 139 agents, soit une moyenne de 5 745 € par agent.
 
@@ -4788,7 +4668,6 @@ Le coût de l’allocation d’aide au retour à l’emploi pour l’administrat
 La ligne « Autres » de la rubrique « Débasages de dépenses au profil atypique » (-5,1 M€) concerne des dépenses 2023, et plus précisément :
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 - les dépenses d’apprentissage : -2,4 M€ ;
 
@@ -4871,7 +4750,6 @@ Le GVT positif (22,0 M€) s’établit à 1,74 %. Il représente ainsi 1,0 % de
 Le GVT négatif est évalué à 0,5 % de la masse salariale, soit une moindre dépense de 10,4 M€. Le GVT solde est ainsi évalué à 11,6 M€, soit 0,5 % de la masse salariale.
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 Au total, la consommation des crédits du titre 2 s’est élevée à 2 148,0 M€ hors CAS pensions.
 
@@ -4926,7 +4804,6 @@ Les coûts d’entrée et de sortie ainsi que les coûts moyens sont issus de l�
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 60,6 M€ de mesures catégorielles ont été exécutés en 2024 et se décomposent comme suit :
 
@@ -4975,7 +4852,6 @@ Les coûts d’entrée et de sortie ainsi que les coûts moyens sont issus de l�
 - Le rattrapage de mesure non mises en œuvre en 2023 : 0,8 M€.
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
@@ -5017,7 +4893,6 @@ Valorisation des actifs immobiliers
 La valeur du parc immobilier des services pénitentiaires est inscrite à l’actif du bilan de l’État. Elle comprend des immobilisations en cours (travaux et constructions non encore achevées) et des immobilisations en service, contrôlées par le ministère de la Justice.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 Les établissements pénitentiaires sont évalués au coût de remplacement déprécié, c’est-à-dire au coût de reconstruction à neuf, minoré d’une dépréciation qui correspond au coût estimé de la baisse de potentiel de service des actifs.
 
@@ -5031,7 +4906,6 @@ Les établissements pénitentiaires sont évalués au coût de remplacement dép
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 ### Dépenses pluriannuelles
 
@@ -5067,7 +4941,6 @@ Les établissements pénitentiaires sont évalués au coût de remplacement dép
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 Le programme 107 « administration pénitentiaire » présente, au 31/12/2024, des engagements non couverts par des paiements à hauteur de 8 373,6 M€, en progression de 888,2 M€ par rapport à 2023. Cette augmentation est liée majoritairement à l’engagement des contrats de gestion déléguée MGD 24 sur une période de sept ans à hauteur de 1 530,8 M€.
 
@@ -5090,7 +4963,6 @@ Les restes à payer sur le fonctionnement atteignent à 3 777,8 M€ sur l’ens
 - « Mesures de surveillance électronique et placement extérieur » à hauteur de 25,5 M€, brique qui supporte le renouvellement des marchés d’hébergement du système d’information SAPHIR ainsi que l’engagement du marché de téléservices et sécurité qui assure la mise en œuvre du dispositif du bracelet anti-rapprochement.
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 ### Justification par action
 
@@ -5135,7 +5007,6 @@ Les restes à payer sur le fonctionnement atteignent à 3 777,8 M€ sur l’ens
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### DÉPENSES HORS TITRE 2
 
@@ -5162,7 +5033,6 @@ La consommation des crédits pour les PSE et PSEM s’élève en 2024 à 25,6 M�
 Lancé en 2021, le bracelet anti-rapprochement (BAR) s’adresse aux personnes victimes de violences conjugales. Il s’agit d’un dispositif innovant, reposant sur la technologie de la surveillance électronique mobile aux fins de lutte contre les violences et les agressions subies dans le cadre conjugal. À cette fin, il permet d’assurer la sécurité des victimes par la surveillance des auteurs et la mobilisation rapide des forces de l’ordre en cas de besoin.
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 Dès la première année de son lancement, ce dispositif a connu une progression substantielle, passant de 10 bracelets au 1er janvier 2021 à 431 bracelets actifs au 31 décembre 2021. Au 31 décembre 2024, le nombre de bracelets déployés s’établit désormais à 744. À ce titre, la lutte contre les violences conjugales étant une politique prioritaire du ministère, les crédits alloués ont eu pour vocation à financer la pose de bracelets en tant que de besoin. Leur exécution atteint 14,1 M€ en AE et 14 M€ en CP en 2024, supérieure aux crédits prévus en LFI (10,4 M€ en AE et en CP). Ce montant correspond au retraitement du coût du marché BAR de la DISP de Paris (2,3 M€) imputé par erreur sur l’activité « GP T3 - Sécurité Active » en lieu et place de l’activité « MSE/PE – BAR ». Ce dispositif a par ailleurs fait l’objet d’une participation financière de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) à hauteur de 0,5 M€.
 
@@ -5179,7 +5049,6 @@ En conséquence, les crédits exécutés s’élèvent à 15 M€ en AE et 14,9 
 Les crédits affectés à la sécurisation et à la maintenance des sites permettent le financement de la sécurisation passive (Détection et Neutralisation des Communications illicites et lutte contre les drones, caillebotis, concertina, etc.), de la sécurisation active (armes, munitions, équipements de protection individuelle, etc.) et de la maintenance des installations de sécurité des établissements en gestion publique. Au titre de la sécurisation et de la maintenance des bâtiments pénitentiaires, la consommation totale s’établit à 95,9 M€ en AE et 75,5 M€ en CP. Ce montant correspond au retraitement du coût du marché BAR de la DISP de Paris (2,3 M€) imputé par erreur sur l’activité « GP T3 - Sécurité Active » en lieu et place de l’activité « MSE/PE – BAR ».
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 Ce montant global se répartit entre le titre 3, à hauteur de 86,9 M€ en AE et 69,7 M€ en CP et le titre 5, pour 9 M€ en AE et 7,5 M€ en CP s’agissant des dépenses d’immobilisations relevant de l’action 1 ainsi que 0,2 M€ impactés sur le titre 6.
 
@@ -5222,7 +5091,6 @@ Ces dépenses concernent le titre 3 à hauteur de 40,2 M€ en AE et 33,8 M€ e
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 L’exécution en 2024 présente une baisse de 6,1 M€ en CP par rapport à 2023 qui s’explique par le transfert des prestations « formation professionnelle » des contrats de partenariat public privé (PPP) vers la région Auvergne Rhône Alpes pour les établissements de Riom et Valence à compter de juin 2024 et par un retard de règlement de loyers sur ces deux mêmes établissements suite à des problèmes de transmission de facturation et des désaccords avec les prestataires.
 
@@ -5243,7 +5111,6 @@ L’exécution du BOP immobilier sur l’Action 1 s’est élevée à 188,5 M€
 - Les opérations conduites par l’Agence publique pour l’immobilier de la Justice (APIJ), à savoir la construction de nouveaux établissements, la rénovation lourde de structures existantes, les études préalables et les acquisitions foncières, à hauteur de 33,8 M€ en AE et 268,7 M€ en CP.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 Les opérations menées par les services déconcentrés : La maintenance, l’adaptation et la mise aux normes réglementaires du patrimoine pénitentiaire conduites par les services déconcentrés ont représenté en 2024 une dépense de 154,7 M€ en AE et 147,3 M€ en CP (dont 21,7 M€ en AE et 24,7 M€ en CP imputés sur le titre 3). Ces crédits ont permis d’assurer :
 
@@ -5288,7 +5155,6 @@ Les crédits de paiement consommés par l’APIJ s’établissent à 268,7 M€ 
 La valeur du parc immobilier des services pénitentiaires est inscrite à l’actif du bilan de l’État. Elle comprend des immobilisations en cours (travaux et constructions non encore achevées) et des immobilisations en service, contrôlées par le ministère de la Justice.
 
 <!-- p. 147 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 147 -->
 
 Les établissements pénitentiaires sont évalués au coût de remplacement déprécié, c’est-à-dire au coût de reconstruction à neuf, minoré d’une dépréciation qui correspond au coût estimé de la baisse de potentiel de service des actifs.
 
@@ -5332,7 +5198,6 @@ En 2024, les crédits de paiement correspondant à la part des loyers relative a
 Au titre des AE, est affichée une consommation négative de 3,8 M€ qui concerne les établissements PPP de la DISP de Rennes. En effet, afin de permettre la mise en paiement de la totalité des composantes dernièrement facturées, il a été nécessaire de demander le réagencement des lignes de postes sur les engagements juridiques crées lors de la prise de possession des dits établissements.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t167 pages=148 -->
 - **Titre** : ACTION 02 – Accueil et accompagnement des personnes placées sous main de justice
@@ -5379,7 +5244,6 @@ Au titre des AE, est affichée une consommation négative de 3,8 M€ qui concer
 La consommation en gestion déléguée s’élève à 1 645,8 M€ en AE et 446,8 M€ en CP :
 
 <!-- p. 149 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
 - 1 591 M€ en AE et 377,1 M€ en CP ont été consommés sur les marchés en gestion déléguée (MGD) ;
 
@@ -5438,7 +5302,6 @@ Le périmètre des marchés MGD21 porte sur le renouvellement des MGD15 et a ét
 - Ainsi que les prestations de restauration des personnes détenues pour le nouveau quartier de la MA de Fleury-Merogis.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 Le périmètre des prestations comporte, pour les titulaires des MGD21, des engagements de réduction des consommations d’énergie et des obligations de renforcement de la sécurité des systèmes de sûreté.
 
@@ -5487,7 +5350,6 @@ Le marché MGD17-C est un marché multi-services et multi-techniques découpé e
 - Lot 1 : DISP de Marseille (avec un démarrage anticipé pour le centre pénitentiaire d’Aix-Luynes au 1er novembre 2017;
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 - Lot 2 : DISP de Rennes et Dijon ;
 
@@ -5522,7 +5384,6 @@ Le marché MGD24-A est un marché multi-services et multi-techniques qui concern
 Le marché MGD24-B est un marché multi-services et multi-techniques qui concerne 13 établissements métropolitains. Il propose des services immobiliers et des services à la personne et est décomposé en 2 lots :
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
 - Lot 1 : DISP de Lille et Rennes
 
@@ -5557,7 +5418,6 @@ Le montant des crédits consommés pour l’hébergement et la restauration a at
 - Les dépenses liées à la cantine (4,9 M€ en AE et 5 M€ en CP). Sous l’effet conjugué de la hausse du nombre de personnes détenues, de l’inflation ainsi que de la poursuite de la mise en œuvre progressive des dispositions de la loi EGAlim, les dépenses de restauration ont progressé de 4 % en
 
 <!-- p. 153 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 153 -->
 
 2024 en comparaison à 2023 soit une consommation de 3,3 M€ supplémentaire et sont nettement supérieures à la dotation LFI qui s’élevait à 74,4 M€ en AE et en CP.
 
@@ -5592,7 +5452,6 @@ L’article 55 de la LFI 2018 a transféré la charge de la santé des personnes
 Cette consommation supporte notamment l’augmentation substantielle du nombre de personnes détenues sur ces départements ultramarins ainsi que la passation de nouvelles conventions proposant des offres de soins supplémentaires pour des territoires où l’organisation de l’accès à la santé demeure très hétérogène et comporte des problématiques territoriales spécifiques (démographie médicale, conditions climatiques, retards d’équipements).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### PRÉVENTION DE LA RÉCIDIVE ET RÉINSERTION DES PERSONNES PLACÉES SOUS MAIN DE JUSTICE (107,2 M€ EN AE ET 103,3 M€ EN CP)
 
@@ -5619,7 +5478,6 @@ Par ailleurs, l’ATIGIP a poursuivi ses missions et engagé un ensemble d’act
 - Poursuite du développement de la plateforme IPRO360°, qui permet, d’une part, de recenser les partenaires économiques implantés au sein des établissements pénitentiaires, les activités existantes et les postes de travail disponibles dans chaque établissement pénitentiaire, d’améliorer le suivi des parcours vers l’emploi (fiche de liaisons entre professionnels de l’insertion) d’autre part ;
 
 <!-- p. 155 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 155 -->
 
 - Publication d’un nouveau décret d’application de l’ordonnance du 19 octobre 2022 relative aux droits sociaux des personnes détenues, permettant la mise en place d’une médecine du travail adaptée en détention ;
 
@@ -5642,7 +5500,6 @@ L’ATIGIP pilote également le programme personnalisé d’accompagnement à l�
 - Sécuriser et consolider les parcours d’insertion professionnelle des personnes.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, plusieurs chantiers ont été mis en œuvre en 2024 pour accompagner les personnes dans la construction de parcours d’insertion professionnelle à long terme :
 
@@ -5679,7 +5536,6 @@ Inscrits en LFI à hauteur de 24,5 M€ en AE et en CP, les autres dépenses de 
 La mission de lutte contre la radicalisation violente (MLRV) s’inscrit dans le cadre gouvernemental de la lutte contre le terrorisme. Elle s’articule en trois axes : la détention, l’évaluation et l’adaptation de la prise en charge à la personnalité et au comportement des détenus radicalisés. Depuis 2017, des programmes de prévention de la radicalisation violente (PPRV) sont développés dans les établissements et mis en œuvre par des équipes pluridisciplinaires avec l’appui de partenaires extérieurs. Cette action a permis d’augmenter et de diversifier les activités offertes aux personnes détenues au cours de leur détention (apprentissage social, sportif, culturel et professionnel), et vise à aider le détenu dans sa réinsertion et à prévenir les risques de récidive et de radicalisation. En 2024, 4,4 M€ en AE et 4 M€ en CP ont été dépensés pour ces actions.
 
 <!-- p. 157 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 157 -->
 
 ##### DÉPENSES D’INVESTISSEMENT (16,5 M€ en AE et 17,4 M€ en CP)
 
@@ -5702,7 +5558,6 @@ Pour l’exercice 2024, les détenus éligibles au statut « personnes sans ress
 Les subventions aux associations (9,5 M€ en AE et 8,5 M€ en CP) Le développement et la diversification du réseau partenarial de l’administration pénitentiaire, tant au niveau national que local, demeure un outil privilégié des services pénitentiaires d’insertion et de probation. Les partenariats avec les services de l’État et les collectivités territoriales doivent être particulièrement soutenus, tout comme le travail avec les partenaires privés, qu’ils soient de type associatif ou non. Ces subventions permettent de nouer des partenariats avec de nombreuses associations, favorisant par exemple le maintien des liens familiaux, le développement des activités sportives et les actions à but culturel.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLRG – RAP – Budget général / Budget annexe -->
 
 Le recours aux associations en 2024 s’est articulé essentiellement autour de l’insertion et la préparation à la sortie, de la culture, de l’enseignement et la formation professionnelle, du sport, de la prévention aux suicides et l’éducation à la santé, de la prévention à la délinquance, des actions et du dialogue social ou encore de l’accès au droit.
 
@@ -5748,7 +5603,6 @@ Le recours aux associations en 2024 s’est articulé essentiellement autour de 
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 159 -->
 
 DÉPENSES HORS TITRE 2
 
@@ -5771,7 +5625,6 @@ Les autres dépenses s’élèvent à 11, 3 M€ en AE et 11 M€ en CP et conce
 - La prise en charge des congés bonifiés des agents, pour un montant de 4,5 M€ en AE et 4,4 M€ en CP ;
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLRG – RAP – Budget général / Budget annexe -->
 
 - Les indemnisations des détenus allouées dans le cadre de recours contentieux, qui ont représenté 1,3 M€ en AE et en CP ;
 
@@ -5816,7 +5669,6 @@ Il convient de préciser que les dépenses relatives au financement des loyers o
 Les pôles régionaux d’extraction judiciaire (PREJ) ont consommé 4,6 M€ en AE et 5,1 M€ en CP. Le déploiement des équipes régionales d’intervention et de sécurité (ERIS) s’est poursuivi en 2024 générant une dépense totale de 3,4 M€ en AE et 3,3 M€ en CP.
 
 <!-- p. 161 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 161 -->
 
 ###### Fonctionnement des services pénitentiaires d’insertion et de probation (30,3 M€ en AE et 37,1 M€ en CP)
 
@@ -5847,7 +5699,6 @@ Les dépenses d’investissement couvrent pour moitié l’achat de véhicules p
 En ce qui concerne les 3 M€ en AE et 2,4 M€ en CP restants, il s’agit des dépenses destinées à couvrir la mise en service et le déploiement de l’applicatif PRISME ainsi que l’exécution de la convention de délégation de gestion relative à la participation de la direction de l’administration pénitentiaire au financement de sa maîtrise d’œuvre informatique passée avec la DNUM.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5896,7 +5747,6 @@ En ce qui concerne les 3 M€ en AE et 2,4 M€ en CP restants, il s’agit des 
 - Au Centre national de la recherche scientifique (CNRS) et aux universités dans le cadre de projets de recherches ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 163 -->
 
 - Aux agences régionales de santé (ARS) et à la mission de recherche « droit et justice » dans le cadre de projets d’études.
 
@@ -5940,7 +5790,6 @@ En ce qui concerne les 3 M€ en AE et 2,4 M€ en CP restants, il s’agit des 
 A noter que le plafond d’emplois « opérateurs » du programme « Administration pénitentiaire » de la mission « Justice » a été augmenté de 5 ETPT dans le cadre du redéploiement effectué en gestion en 2023 et consolidé en LFI 2024 afin de couvrir les besoins de recrutement de l’École sur des fonctions pédagogiques, techniques et support. Le plafond d’emplois de l’opérateur est donc passé à 275 ETPT.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -5969,7 +5818,6 @@ Au cours de l’année 2024, l’ENAP a accueilli 5 922 apprenants, dont 3 464 �
 - Modernisation de la plateforme de formation en ligne MoodENAP et livraison de 25 nouvelles séances pédagogiques en ligne dans le cadre de l’atelier pédagogique du numérique.
 
 <!-- p. 165 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 165 -->
 
 <!-- tableau id=p165-t165 pages=165 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5991,7 +5839,6 @@ Le montant de la SCSP 2024 a été majoré de 0,3 M€ correspondant au transfer
 L’École a par ailleurs reçu le versement du programme 148 « Fonction publique » à hauteur de 0,1 M€ dans le cadre du financement de la classe « Prépa talent ».
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -6037,7 +5884,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 167 -->
 
 <!-- tableau id=p167-t151 pages=167 -->
 - **Titre** : TRESORERIE
@@ -6091,7 +5937,6 @@ Le solde de trésorerie est arrêté à 11,9 M€ à fin 2024, en hausse de 0,5 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p168-t151 pages=168 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -6151,7 +5996,6 @@ Le solde de trésorerie est arrêté à 11,9 M€ à fin 2024, en hausse de 0,5 
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 169 -->
 
 Les dépenses de l’École s’établissent à 34,6 M€ en AE et 37 M€ en CP, en retrait de 3 M€ en AE et 3,1 M€ en CP par rapport aux prévisions inscrites dans le BI 2024.
 
@@ -6183,7 +6027,6 @@ Le plafond d’emplois a été exécuté à hauteur de 265,02 ETPT sous plafond 
 # PROGRAMME 182 : Protection judiciaire de la jeunesse
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6214,7 +6057,6 @@ La refonte du cadre d’intervention de la PJJ au pénal, avec l’entrée en vi
 La DPJJ constitue ainsi un acteur de poids dans le champ des politiques de la jeunesse en difficulté.
 
 <!-- p. 173 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 173 -->
 
 Au niveau national, elle est l’interlocutrice du ministère de l’Éducation nationale et du ministère du Travail, de la Santé, des Solidarités et des Familles notamment sur les situations les plus complexes.
 
@@ -6245,7 +6087,6 @@ La DPJJ a conclu en 2022 ses États généraux du placement, dont l’objectif �
 - Un travail sur la redéfinition des règles autour du travail de nuit afin de sécuriser ce temps spécifique pour les jeunes et les professionnels. Le plan de construction des centres éducatifs fermés (CEF) s’est poursuivi pour assurer une offre adaptée sur tout le territoire. En 2024, un CEF a ouvert en Guyane. Une seconde ouverture prévue en Dordogne a été décalée au printemps 2025 suite à un contretemps d’origine bâtimentaire.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLRG – RAP – Budget général / Budget annexe -->
 
 - Sur l’insertion La réinsertion des mineurs suivis constitue l’un des leviers essentiels de sortie de la délinquance et l’une des missions prioritaires de la PJJ. Un plan d’action national pour une PJJ promotrice d’insertion scolaire et professionnelle a été formalisé en 2022 pour renforcer les dispositifs existants.
 
@@ -6286,7 +6127,6 @@ Après le déploiement du lot 1, la mise en service du lot 2, permettant aux éd
 Les acteurs demeurent néanmoins engagés dans l’accompagnement au changement des pratiques, fondamental pour des métiers où l’écrit prédomine.
 
 <!-- p. 175 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 175 -->
 
 En 2024, la DPJJ a lancé le projet OASIS qui vise la mise en service en 2025 d’une application permettant le signalement et l’analyse des incidents de manière rapide, sécurisée et uniforme.
 
@@ -6315,7 +6155,6 @@ La DPJJ poursuit le renforcement de sa politique de contrôle interne par :
 ##### INDICATEUR 2.1 : Taux d'occupation et de prescription des établissements
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6353,7 +6192,6 @@ Les délais de mise en œuvre des mesures judiciaires prononcées à l’encontr
 L’indicateur de délai concerne les deux secteurs de la PJJ, et permet de dissocier les mesures de milieu ouvert des mesures d’investigation (aide à la décision des magistrats), qui ne concernent pas les mêmes publics et n’interviennent pas au même moment de la prise en charge. Le délai moyen de prise en charge des mesures nouvelles de milieu ouvert par les services éducatifs PJJ est stable, 11,7 jours en 2024 contre 11,6 jours en 2023 et 1 jour de moins qu’en 2022 (12,7 jours). Une cible à 9 jours est souhaitée pour 2025 pour une plus grande rapidité de prise en charge des mineurs confiés aux services. Raccourcir le délai entre la décision judiciaire et sa prise en charge est un enjeu pour le mineur de garantir sa bonne compréhension de la procédure, son sens, ainsi que de faciliter son adhésion à la mesure éducative. Cet objectif est en cohérence avec la réforme de la justice pénale des mineurs qui permet une mise en œuvre plus rapide des décisions judiciaires, en simplifiant la procédure pénale, en accélérant leur jugement et en renforçant les dispositifs de prise en charge.
 
 <!-- p. 177 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 177 -->
 
 Le délai moyen de prise en charge des investigations nouvelles par les services éducatifs PJJ est de 25,3 jours en 2024, soit 3,7 jours de plus qu’en 2023 (21,6 jours). Cette moyenne nationale masque des écarts assez importants entre les directions interrégionales (les DIR Grand Centre, DIR Grand Ouest et DIR Île-de-France affichent un délai autour de 40 jours).
 
@@ -6386,7 +6224,6 @@ Le plan insertion conduit par la DPJJ depuis 2023 a comme objectif que chaque je
 Les situations d’insertion prises en compte dans le calcul de l’indicateur 1.2 concernent désormais les jeunes scolarisés, en situation d’emploi, inscrits dans un dispositif d’insertion hors PJJ et inscrits en unité éducative d’activité de jour (UEAJ) de la PJJ. L’UEAJ est un dispositif appelé à intervenir pour des jeunes en risque de décrochage ou d’exclusion ou en rupture dans leur parcours d’insertion scolaire et professionnelle et pour lesquels la reprise immédiate ne peut s’envisager. Cette intervention est inscrite d’emblée avec les partenaires spécialisés ou de droit commun comme une étape temporaire et transitoire visant à favoriser le retour en leur sein. L’intervention en UEAJ mêle donc de manière étroite action éducative, insertion scolaire et professionnelle à travers la mise en place d’activités qui favorisent l’acquisition de « savoir-être » et « savoir-faire ».
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLRG – RAP – Budget général / Budget annexe -->
 
 En moyenne, 75 % des jeunes sortis des services de milieu ouvert du secteur public (hors investigation, TIG, réparation pénale et stages) sur les 3 premiers trimestres de 2024, étaient soit scolarisés, soit en situation d’emploi, soit inscrits dans un dispositif lié à l’emploi, soit en activité d’insertion à la PJJ. Ils étaient 74 % en 2023 et 55 % en 2020 (ce faible chiffre est lié à la fiabilité des saisies de ces données dans l’ancien système d’information).
 
@@ -6426,7 +6263,6 @@ Le sous-indicateur 1 relatif à la durée des mesures terminées de placement en
 54 % des placements en CEF et 46 % des placements en UEHC ont duré 3 mois et plus en 2024. La durée moyenne des placements en CEF reste stable (4,1 mois en 2023 et 4 mois pour l’année 2024) et augmente légèrement en UEHC (de 4,1 mois en 2023 à 4,3 mois en 2024).
 
 <!-- p. 179 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 179 -->
 
 La part des mesures de placement terminées de 3 mois et plus pour l’année 2024 reste loin des cibles (65 % pour les 2 types d’hébergement). Une hausse est souhaitée car l’allongement de la durée de placement offre plus de garantie de consolidation du projet éducatif et du parcours du jeune. L’installation du placement dans la durée permet le développement de la relation éducative avec le jeune, la construction de son projet d’insertion sociale, scolaire et professionnelle, et la préparation de la fin du placement, en lien avec sa famille et avec l’ensemble des acteurs de la prise en charge.
 
@@ -6457,7 +6293,6 @@ La proportion de mineurs en détention provisoire par rapport à l’ensemble de
 En raison de l’accent actuellement mis sur la formation et la sensibilisation des juges des libertés et de la détention à la spécificité du public mineurs, la cible 2025 reste fixée à 55 %. A terme, l’objectif est bien celui d’une inversion de la tendance, avec une proportion de mineurs détenus provisoirement inférieure à 50 % des mineurs incarcérés.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLRG – RAP – Budget général / Budget annexe -->
 
 On peut noter que sur certains territoires, la répartition entre les mineurs prévenus et condamnés tend déjà vers cet objectif, avec une proportion proche de 50 %. Malgré des réalités et des problématiques différentes selon les territoires, une analyse plus « macro » des pratiques de certaines juridictions concernant le recours à la détention provisoire et à l’audience unique pourrait aider à atteindre cet objectif à moyen terme à l’échelon national.
 
@@ -6495,7 +6330,6 @@ Sources des données : PARCOURS (journées théoriques et journées réalisées)
 Les modalités d’hébergement non-collectif, individualisé ou diversifié intégrant notamment des placements en foyers jeunes travailleurs (FJT) ou en familles d’accueil ne sont pas comptabilisées dans les ratios.
 
 <!-- p. 181 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 181 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -6530,7 +6364,6 @@ En centre éducatif renforcé (CER), le taux d’occupation moyen est de 85 % de
 Dans le cadre de ses nouvelles orientations, la DPJJ s’attache à améliorer la gouvernance de ses établissements, à assurer la cohérence des parcours en amont et en aval du placement et à étendre les bonnes pratiques de prise en charge développées par ses professionnels ce qui devrait contribuer à l’amélioration de ce taux d’occupation. La mise en place d’un nouveau tableau de bord trimestriel depuis 2023, la valorisation de la diversification des modes de prise en charge y compris dans des établissements collectifs, et les évolutions réalisées en 2024 sur la saisie des décisions de placement dans le système d’information PARCOURS qui ont pour but d’harmoniser et fiabiliser le décompte des places opérationnelles en hébergement et les journées de présence des jeunes, permettront d’améliorer encore les taux d’occupation.
 
 <!-- p. 183 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 183 -->
 
 ## Présentation des crédits
 
@@ -6573,7 +6406,6 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attache à améliorer l
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -6636,7 +6468,6 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attache à améliorer l
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 185 -->
 
 <!-- tableau id=p185-t399 pages=185 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -6670,7 +6501,6 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attache à améliorer l
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p186-t269 pages=186 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -6711,7 +6541,6 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attache à améliorer l
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 187 -->
 
 <!-- tableau id=p187-t136 pages=187 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -6759,7 +6588,6 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attache à améliorer l
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -6790,7 +6618,6 @@ Le montant total des charges rattachées aux structures d’hébergement de la D
 S’agissant des dépenses de personnel, les crédits de masse salariale sont répartis entre les différentes structures sur la base d’une rémunération moyenne multipliée par le nombre d’ETPT affectés à chaque type de structures. Les résultats issus de ces travaux sont présentés ci-dessous par type de structures de placement. Ils excluent les dépenses lourdes d’investissement immobilier qui ne concernent chaque année que quelques établissements ainsi que les dépenses du secteur associatif habilité.
 
 <!-- p. 189 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 189 -->
 
 ##### COÛTS DU PLACEMENT ÉDUCATIF PAR TYPE DE STRUCTURE DU SECTEUR PUBLIC • CENTRES ÉDUCATIFS FERMÉS (CEF)
 
@@ -6805,7 +6632,6 @@ En 2024, la DPJJ dispose de 18 CEF relevant du secteur public. Pour chacun d’e
 En 2024, la DPJJ dispose de 4 CER relevant du secteur public. 11 ETP, dont 1 responsable d’unité éducative, 1 adjoint administratif, et 9 éducateurs sont affectés à chacun des 4 CER. En 2024, les dépenses sur le titre 2 s’élèvent à 3,4 M€ soit 90 % du coût budgétaire total. Les dépenses hors titre 2 s’élèvent à 0,4 M€.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLRG – RAP – Budget général / Budget annexe -->
 
 L’exécution budgétaire d’un CER au titre de l’année 2024 s’élève en moyenne à 0,85 M€ en T2 et 0,09 M€ en HT2, soit 0,9 M€ au total.
 
@@ -6818,7 +6644,6 @@ L’exécution budgétaire d’un CER au titre de l’année 2024 s’élève en
 Une UEHC coûte en moyenne 0,3 M€ en HT2 et 1,8 M€ en T2, soit 2,1 M€ au total.
 
 <!-- p. 191 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 191 -->
 
 ##### Prévision de charges 2024 /UEHC
 
@@ -6833,7 +6658,6 @@ Le coût budgétaire des places par jour en structure d’hébergement est inté
 - Un centre éducatif renforcé comporte 6 places, soit 24 places au total pour les 4 CER du secteur public ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLRG – RAP – Budget général / Budget annexe -->
 
 - Une unité éducative d’hébergement collectif comporte 12 places, les 66 UEHC du secteur public représentent une capacité totale de 792 places.
 
@@ -6862,7 +6686,6 @@ Les reports de crédits 2023 sur 2024 rattachés au programme 182 se sont établ
 - 7 040 795 € en AE et 13 439 338 € en CP de reports généraux
 
 <!-- p. 193 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 193 -->
 
 ##### DECRETS DE TRANSFERT
 
@@ -6903,7 +6726,6 @@ Ces crédits ont été consommés en intégralité.
 Sur l’année 2024, la DPJJ a perçu 645 670 € d’attribution de produits, provenant des ventes de véhicules effectuées par les services de la Direction nationale d’interventions domaniales (DNID).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p194-t151 pages=194 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -6947,7 +6769,6 @@ Enfin, la loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion po
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 195 -->
 
 <!-- tableau id=p195-t141 pages=195 -->
 - **Unité** : (en ETPT)
@@ -6988,7 +6809,6 @@ L’exécution du schéma d’emplois pour 2024 s’établit à 87 ETP, soit un 
 Le schéma d’emplois 2024 du programme 182 a permis de poursuivre les dynamiques engagées dans le cadre du plan d’actions Placement et dans celui du plan d’actions Insertion. Il a également contribué à poursuivre le renforcement de l’action éducative sur le territoire de Mayotte.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, pour soutenir l’augmentation des effectifs dans les fonctions éducatives, le schéma d’emplois 2024 a également permis de renforcer les effectifs dans la fonction soutien, impactée par l’augmentation du ratio gérant/géré, la technicité et l’expertise attendus à ces postes, et l’inscription de la direction de la protection judiciaire de la jeunesse (DPJJ) dans la démarche ministérielle de transition écologique.
 
@@ -7035,7 +6855,6 @@ Toutes catégories d’emplois et tous statuts confondus, le nombre d’entrées
 Par rapport au PAP 2024, le programme 182 a réalisé 84 entrées et 79 sorties de moins (respectivement 2 204 et 2 112 prévues).
 
 <!-- p. 197 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 197 -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -7089,7 +6908,6 @@ Les effectifs régionaux recouvrent les effectifs des sièges des neuf direction
 Sur les 95 personnes ayant bénéficié du dispositif apprentissage, 72 % sont des femmes.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLRG – RAP – Budget général / Budget annexe -->
 
 La durée des contrats est comprise entre une et trois années en fonction du diplôme préparé pour une durée moyenne qui se situe à 25,8 mois
 
@@ -7129,7 +6947,6 @@ Une diminution du nombre de gérés et de gérants est constatée :
 - Nombre de gérants : 315,14 ETPT au RAP 2024 à comparer au 310,65 ETPT au RAP 2023.
 
 <!-- p. 199 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 199 -->
 
 <!-- tableau id=p199-t151 pages=199 -->
 - **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -7189,7 +7006,6 @@ Une diminution du nombre de gérés et de gérants est constatée :
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLRG – RAP – Budget général / Budget annexe -->
 
 Le « débasage des dépenses au profil atypique » (-6,67 M€) intègre le coût de la GIPA (-0,24 M€), l’indemnisation des jours de compte épargne temps (-2,96 M€), le montant des différentes primes de restructuration de service (-0,2 M€) et autres (-3.27 M€).
 
@@ -7249,7 +7065,6 @@ Les coûts d’entrée et de sortie sont issus des restitutions d’India - Rém
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 201 -->
 
 La consommation de crédits pour les mesures catégorielles atteint 8,97 M€, à comparer à un montant prévu en loi de finances initiale de 8,15 M€. L’écart de +0,82 M€ s’explique par le décalage de la mesure catégorielle concernant l’IFSE des directeurs de services et des directeurs fonctionnels pour 0,8 M€ qui était prévue initialement en PAP 2023 ainsi que des ajustements sur les autres mesures.
 
@@ -7278,7 +7093,6 @@ De plus, les mesures indemnitaires ci-dessous ont été réalisées :
 - L’IFSE Mayotte et Guyane - corps communs pour 0,09 M€ ;
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLRG – RAP – Budget général / Budget annexe -->
 
 - L’IFSE Mayotte et Guyane - corps spécifiques pour 0,1 M€ ;
 
@@ -7328,7 +7142,6 @@ L’action sociale ministérielle et interministérielle est portée par le secr
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 203 -->
 
 \1. Surface utile brute totale (parc domanial et locatif). Il s’agit du parc immobilier total comprenant également les biens immobiliers déclarés inutiles.
 
@@ -7351,12 +7164,10 @@ La DPJJ s’attache dans tous les cas à optimiser les surfaces occupées et à 
 La DPJJ s’inscrit également dans une démarche d’amélioration constante de la connaissance de l’état de son parc immobilier, à travers la consultation et l’alimentation de l’application ministérielle PATRIMMO et des outils interministériels dédiés (Chorus Re-FX et Infocentre Re-FX, OSFI, etc.). La DPJJ veille à ce que les objectifs de transition énergétique et de développement durable soient pleinement intégrés dans la définition du besoin et la réalisation de l’ensemble des opérations immobilières (réhabilitation, construction, location). La performance environnementale est ainsi un des axes forts de ses programmes-cadres (cahiers des charges) et les projets de construction les plus récents traduisent de façon concrète cette ambition. Par ailleurs, elle a lancé une étude de schéma directeur photovoltaïque sur le ressort de la DIRPJJ Sud en vue de connaître le potentiel de son parc immobilier.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, les conditions de santé et de sécurité au travail (SST) restent une préoccupation majeure et leur amélioration continue doit être un objectif permanent. Les directions interrégionales assurent une surveillance constante de l’état bâtimentaire de leurs locaux, notamment ceux accueillants du public (ERP), veillent à la mise à jour des contrôles obligatoires (amiante, radon, qualité de l’air) et à effectuer les travaux qui s’imposent.
 
 <!-- p. 205 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 205 -->
 
 ### Dépenses pluriannuelles
 
@@ -7392,7 +7203,6 @@ Enfin, les conditions de santé et de sécurité au travail (SST) restent une pr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLRG – RAP – Budget général / Budget annexe -->
 
 Les engagements non couverts par des paiements au 31 décembre 2024 s’élèvent à 180 M€, qui devraient être couverts à hauteur de :
 
@@ -7419,7 +7229,6 @@ Les 85,7 M€ de restes à payer qui devraient être couverts par des CP au-del�
 - 14 M€ sur la brique immobilier dépenses de l’occupant.
 
 <!-- p. 207 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 207 -->
 
 ### Justification par action
 
@@ -7465,7 +7274,6 @@ Les dépenses imputées sur cette action concernent la mise en œuvre des mesure
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT : (66,7 M€ EN AE et 68,1 M€ en CP)
 
@@ -7496,7 +7304,6 @@ Les dépenses indirectes indispensables à la prise en charge des jeunes. Elles 
 Ces dépenses sont liées aux locaux des établissements et services prenant en charge les mineurs confiés à la PJJ par décision judiciaire. Il s’agit de biens spécifiques au regard de la politique immobilière de l’État, hormis les unités et services éducatifs de milieu ouvert (UEMO et STEMO), considérés comme des immeubles de bureau avec des particularités liées à l’accueil des mineurs sous main de justice et de leurs familles (espaces d’entretien, salles d’activités, accès sécurisé…).
 
 <!-- p. 209 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 209 -->
 
 Elles comprennent les loyers, les charges et impôts, les dépenses relatives aux travaux d’entretien courant (contrôles techniques et maintenance préventive, diagnostics, travaux de réparation, etc.), aux fluides (eau, énergies) et enfin au nettoyage et au gardiennage.
 
@@ -7519,7 +7326,6 @@ Cette augmentation des charges est aussi liée à des appels de fonds en vue de 
 Si la volonté de la DPJJ, de remédier rapidement aux dégradations commises sur les établissements d’hébergement et de maintenir (et parfois remettre) son parc dans un état réglementaire satisfaisant, reste inchangée, le contexte budgétaire 2024 a entraîné des ralentissements sur de nouveaux engagements annuels, limités après février 2024. Contrairement à la plupart des autres OB de la brique, une part significative des dépenses de TEC n’est en effet pas inéluctable. Ainsi, l’engagement de certains travaux de réparation ou d’aménagement a été volontairement différé et parfois abandonné en fin d’année.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLRG – RAP – Budget général / Budget annexe -->
 
 - Les énergies et fluides : 0,8 M€ en AE et 4,1 M€ en CP :
 
@@ -7546,7 +7352,6 @@ Les crédits de titre 3 imputés à cette brique ont permis de financer les dép
 Cette dépense correspond à la correction d’une erreur d’imputation.
 
 <!-- p. 211 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 211 -->
 
 ##### TITRE 5 : DÉPENSES D’INVESTISSEMENT : (23,9 M€ EN AE ET 17,5 en CP)
 
@@ -7579,14 +7384,12 @@ Le code de l’action sociale et des familles prévoit différents modes de tari
 - Dotation globale de financement (DGF) mise en œuvre pour les seuls centres éducatifs fermés (CEF).
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLRG – RAP – Budget général / Budget annexe -->
 
 À cet égard, il convient de rappeler qu’environ trois quarts des charges de ces établissements et services sont des dépenses de personnel dont l’évolution est encadrée par des conventions collectives agréées par l’État et opposables au tarificateur.
 
 Afin de rendre compte de façon objective de la dépense relative au SAH, les tableaux ci-dessous présentent, pour chaque type d’activité, la charge rattachée à l’exercice (voir colonne « coût »), ainsi que l’activité correspondante. Cette approche permet de mieux appréhender la charge opérationnelle des établissements et services pour chaque année considérée. Elle neutralise en effet l’impact des reports de charges N-1 qui sont compris dans la consommation de crédits de l’année N considérée et, réciproquement, intègre la prévision des reports de charges sur l’année N+1. Cette estimation est établie au regard des ordonnances de placement reçues par les directions interrégionales, ainsi que des factures de l’année N qui n’ont pas encore été mises en paiement.
 
 <!-- p. 213 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 213 -->
 
 ##### Analyse des résultats
 
@@ -7625,7 +7428,6 @@ Les dépenses d’intervention du programme comprennent :
 - Les subventions versées aux associations (« transfert aux autres collectivités »), y compris les actions de Justice de proximité : 8,2 M€ en AE et CP. L’exécution sur ce volet ne prend pas en compte les crédits de subvention imputés sur les dépenses de fonctionnement évoquées supra. L’écart constaté sur cette opération budgétaire par rapport au projet annuel de performance s’explique à la fois par les retards pris dans le bouclage administratif des dossiers de partenariat relevant des crédits de la Justice de proximité mais également par la nécessité d’opérer une fongibilité vers d’autres briques dont celle du SAH, en réponse au surgel de crédits de juillet 2024 ;
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLRG – RAP – Budget général / Budget annexe -->
 
 - Les gratifications versées aux mineurs placés dans les établissements du secteur public en application de l’arrêté du 27 décembre 2010 (« transferts aux ménages ») représentent 0,5 M€ en AE et CP. L’exécution est quasi conforme à la prévision (0,6 M€) ;
 
@@ -7659,7 +7461,6 @@ Les dépenses imputées sur l’action 3 - Soutien concernent la fonction suppor
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 215 -->
 
 <!-- tableau id=p215-t157 pages=215 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -7704,7 +7505,6 @@ Les charges imputées sur le titre 3 secteur public hors immobilier sont relativ
 Ces dépenses sont liées aux locaux des directions interrégionales (DIRPJJ) et des directions territoriales (DTPJJ). Il s’agit, essentiellement, d’immeubles de bureau. Elles comprennent les loyers, mais aussi les dépenses de travaux d’entretien courant (TEC), les fluides, le nettoyage et le gardiennage. Elles intègrent également certaines dépenses mutualisées en soutien et qui relèvent de marchés régionaux comme, par exemple, des contrôles techniques obligatoires (CTO) pour l’ensemble des établissements et services du ressort d’une direction interrégionale.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLRG – RAP – Budget général / Budget annexe -->
 
 La consommation de cette brique de budgétisation au regard des prévisions atteint 57 % en AE (-5 M€) et 110 % en CP (+1 M€). En AE, elle reflète la sous-exécution sur l’ensemble des opérations budgétaires et plus particulièrement sur les loyers et les fluides, pour les raisons précédemment évoquées (cf. supra Action 1, anticipation des coûts de l’énergie à un an et demi). Les coûts réels de l’énergie en CP se sont en revanche avérés supérieurs à la prévision.
 
@@ -7737,7 +7537,6 @@ Elles correspondent aux dépenses de maîtrise d’œuvre ou d’assistance à m
 - IMMOBILIER - DÉPENSES DU PROPRIETAIRE : 1,8 M€ en AE et 1,1 M€ EN CP
 
 <!-- p. 217 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 217 -->
 
 Ces montants intègrent principalement la contribution à la rénovation énergétique du site de la DIRPJJ Grand-Est, ainsi que les études de maîtrise d’œuvre pour le CEF de Liancourt (constituant une erreur d’imputation de 453 k€ en AE et de 82 k€ en CP).
 
@@ -7771,7 +7570,6 @@ Cette action regroupe les dépenses liées à la formation assurée par l’Éco
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p218-t157 pages=218 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -7810,7 +7608,6 @@ Le niveau d’exécution de cette brique est supérieur aux crédits inscrit au 
 La consommation de cette brique de budgétisation atteint 116 % en AE (+0,5 M€) mais seulement 88 % en CP (-0,3 M€) de la prévision. La sur-exécution en AE concerne essentiellement les loyers et les charges, pour lesquels l’engagement du bail du PTF de Dijon, budgété sur 2023 au moment de l’établissement des prévisions du PAP, n’a pu être réalisé qu’à l’automne 2024 (1 M€), ainsi que le nettoyage, le marché de gestion de la résidence ayant été renouvelé en fin de gestion pour 3 ans (1,35 M€).
 
 <!-- p. 219 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 219 -->
 
 Par ailleurs, comme pour les actions 1 et 3, les engagements sur l’OB fluides sont très en-deçà des prévisions du PAP 2024 avec 0,2 M€ engagés au lieu de 0,9 M€ confirmant la complexité à programmer des dépenses pluriannuelles sans maîtrise du calendrier des engagements.
 
@@ -7831,7 +7628,6 @@ Cette exécution concerne les dépenses d’achat de véhicules automobiles à d
 Il s’agit du paiement de dépenses concernant des travaux d’aménagement des nouveaux locaux du pôle territorial de formation (PTF) de Dijon.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7859,7 +7655,6 @@ Il s’agit du paiement de dépenses concernant des travaux d’aménagement des
 # PROGRAMME 101 : Accès au droit et à la justice
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7888,7 +7683,6 @@ Le ministère a finalisé le déploiement de l’application SIAJ (Système d’
 SIAJ se compose d’un site internet accessible 24h/24 et 7j/7 sur ordinateur, tablette et mobile, qui permet aux justiciables de faire une simulation d’aide juridictionnelle ou faire une demande en ligne (via France Connect). Ce site internet fait partie des rares démarches administratives à être totalement accessible aux personnes en situation de handicap (100 % référentiel général d’amélioration et d’accessibilité - RGAA). La démarche en ligne permet également d’avoir accès à un formulaire prérempli avec l’identité du justiciable fournie par France Connect et les informations fiscales du justiciables fournies par la DGFIP. En 2024, 18,14 % des demandes d’aide juridictionnelles ont été réalisés en ligne soit 142 629 demandes en ligne.
 
 <!-- p. 223 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 223 -->
 
 SIAJ se compose également d’une application métier moderne pour les juridictions qui permet de traiter les demandes d’aide juridictionnelle en ligne ou Cerfa. En 2024, le délai moyen de décision après constat de la complétude de la demande s’établit à 8 jours. Le délai moyen de traitement de la demande, de la date de la demande à la notification de la décision, est lui de 53 jours.
 
@@ -7913,7 +7707,6 @@ Les subventions versées aux associations locales intervenant auprès de victime
 - Le ministère de la justice a en outre accompagné le déploiement de la justice restaurative et du chien d’assistance judiciaire. Par ailleurs, la hausse des moyens dédiés à l’aide aux victimes a permis d’accompagner la montée en puissance de dispositifs mis en place au bénéfice des victimes les plus vulnérables, comme le téléphone grave danger (TGD), qui participe de la volonté gouvernementale de lutter efficacement contre les violences intrafamiliales, ou le suivi des victimes d’infractions dont les auteurs se sont vu imposer un bracelet anti-rapprochement (BAR). Le numéro d’appel « 116 006 » a continué de fournir aux victimes une écoute et une orientation personnalisée vers des structures adaptées.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Le soutien apporté à la médiation familiale et aux espaces de rencontre parent(s)/enfant(s) contribue à maintenir les liens familiaux malgré les séparations ou les divorces.
 
@@ -7944,7 +7737,6 @@ Les subventions versées aux organismes gérant un espace de rencontre ont attei
 ##### INDICATEUR 3.1 : Taux de prise en charge des victimes d'infractions pénales
 
 <!-- p. 225 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 225 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7982,7 +7774,6 @@ Les bureaux d’aide juridictionnelle (BAJ) sont chargés de traiter les demande
 Concernant le premier sous-indicateur, le délai moyen de traitement des demandes d’aide juridictionnelle s’est établi à 52,9 jours en 2024, en légère amélioration par rapport à 2023. L’allongement du délai constaté ces dernières années découle de l’entrée en vigueur le 1er juillet 2021 de la réforme modifiant le régime de rétribution des avocats commis d’office. Désormais, lorsque l’avocat est commis ou désigné d’office dans le cadre d’une procédure mentionnée à l’article 19-1 de la loi n° 91-647 du 10 juillet 1991, il peut être rétribué sans qu’il lui soit nécessaire de déposer une demande d’aide juridictionnelle. Cette réforme conduit dès lors à une diminution du nombre de demandes d’AJ déposées par des avocats commis d’office alors qu’en raison du contexte procédural, ce type de demandes était traité plus rapidement que les demandes déposées par les justiciables.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur l’ensemble des demandes évaluées, celles qui ont été déposées sur le système d’information de l’aide juridictionnelle (SIAJ) ont été traitées en 46,7 jours en moyenne. L’accroissement de la dématérialisation devrait donc tendre vers une accélération et une homogénéisation de l’instruction des demandes d’aide juridictionnelle.
 
@@ -8015,7 +7806,6 @@ Rapport du nombre de demandes dématérialisées rapporté au nombre total de de
 Le système d’information de l’aide juridictionnelle permet désormais un traitement dématérialisé de cette aide, du dépôt de la demande à la notification de la décision. Tout justiciable peut déposer sa demande à tout moment depuis un ordinateur, une tablette ou un téléphone. Comme un tiers de son dossier est pré-rempli, le SIAJ interrogeant France Connect et la DGFIP dans la logique du principe « dites-le-nous une fois », sa tâche est simplifiée et raccourcie. De plus, le site Internet du SIAJ est totalement accessible aux personnes en situation de handicap. La proportion de demandes dématérialisées croît avec l’appropriation progressive du SIAJ dont le déploiement sur le territoire national a été achevé en 2023. Les différentes actions de communication mises en place favorisent une utilisation croissante de l’outil. Malgré ces efforts, une partie du public concerné par l’aide juridictionnelle reste en marge du numérique et continuera donc d’utiliser l’imprimé CERFA pour réaliser ses demandes. Cependant, le plafond, qui était estimé à 20 % pour cet indicateur, pourrait être dépassé dans les prochaines années. En 2024, la part des demandes déposées et traitées par voie dématérialisée atteint 18,1 %, dépassant la cible de « >15 % »
 
 <!-- p. 227 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 227 -->
 
 #### INDICATEUR
 
@@ -8049,7 +7839,6 @@ Logiciel METRIC, outil conçu par l’INSEE pour calculer des distances et des t
 S’agissant du second sous-indicateur, 84 % de la population française résidait à moins de 30 minutes d’un espace de rencontre par voie routière à la fin de l’année 2023. Les éléments disponibles au moment de la rédaction du RAP ne sont pas suffisamment significatifs pour être communiqués en ce qui concerne l’année 2024.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Garantir l'efficience du dispositif d'aide juridictionnelle
 
@@ -8104,7 +7893,6 @@ Source des données :
 º dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlement pécuniaires des avocats (UNCA), º dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution de l’application Chorus sur la composition détaillée de la programmation / exécution des dépenses en AE et CP.
 
 <!-- p. 229 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 229 -->
 
 Mode de calcul :
 
@@ -8153,7 +7941,6 @@ Ministère de la justice, secrétariat général - service de la statistique, de
 - des questionnaires statistiques d’activité pour l’année N – 1, renseignés par les associations d’aide aux victimes et permettant de connaître le nombre de victimes reçues ;
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLRG – RAP – Budget général / Budget annexe -->
 
 - de l’application Système d’Information décisionnel pénal – SID – alimentée hebdomadairement par l’application de gestion Cassiopée et permettant de connaître par tribunal judiciaire et pour l’ensemble des tribunaux judiciaires le nombre de victimes concernées dans les décisions rendues en matière pénale au cours de l’année N – 1. Il s’agit des jugements prononcés par les tribunaux correctionnels, par les juridictions pour mineurs, et ensemble par ces deux types de juridictions, ainsi que des décisions rendues par les tribunaux correctionnels en matière de comparution sur reconnaissance préalable de culpabilité et d’ordonnances pénales.
 
@@ -8172,7 +7959,6 @@ Le présent indicateur mesure le rapport entre les victimes d’infractions pén
 Les résultats disponibles au moment de la rédaction du RAP ne sont pas suffisamment significatifs sur le plan statistique pour être communiqués. Le nombre définitif de victimes reçues par les associations, en amélioration constante ces dernières années, sera connu en juin 2025 pour ce qui concerne l’année 2024. La tendance longue d’amélioration devrait se poursuivre pour se stabiliser à un taux de prise en charge de 69 % (l’aide aux victimes étant proposée aux personnes qui peuvent décider d’en bénéficier ou non, et toutes les infractions ne nécessitant pas d’accompagnement spécifique, la prise en charge ne pourra jamais concerner 100 % des victimes). Les cibles annuelles reposent sur l’hypothèse d’une hausse puis stabilisation du nombre des victimes reçues par les associations d’aide aux victimes.
 
 <!-- p. 231 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 231 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -8223,7 +8009,6 @@ Les résultats disponibles au moment de la rédaction du RAP ne sont pas suffisa
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -8285,7 +8070,6 @@ Les résultats disponibles au moment de la rédaction du RAP ne sont pas suffisa
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 233 -->
 
 <!-- tableau id=p233-t351 pages=233 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -8311,7 +8095,6 @@ Les résultats disponibles au moment de la rédaction du RAP ne sont pas suffisa
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p234-t136 pages=234 -->
 - **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
@@ -8360,7 +8143,6 @@ Le chiffrage initial pour 2024 a été réalisé sur la base des seules mesures 
 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier.
 
 <!-- p. 235 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 235 -->
 
 « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
@@ -8389,7 +8171,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p236-t150 pages=236 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -8402,7 +8183,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 237 -->
 
 ## Justification au premier euro
 
@@ -8443,7 +8223,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLRG – RAP – Budget général / Budget annexe -->
 
 L’amendement de l’Assemblée nationale n° II-1800, a modifié le montant des crédits alloués au programme 101 à hauteur de 2 M€, afin de financer les mesures prévues en matière d’assistance éducative par la loi du 7 février 2022 sur la protection de l’enfance.
 
@@ -8466,7 +8245,6 @@ Le décret n° 2024-602 portant transfert de crédits du 26 juin 2024 a transfé
 Le décret n° 2024-1077 portant transfert de crédits du 28 novembre 2024 a transféré 51 564 € en AE et CP du programme 101 vers le programme 216 « Conduite et pilotage des politiques de l’intérieur ». Le responsable du programme a imputé ce transfert sur les crédits de l’action 03 car il s’agissait de la contribution du ministère de la justice au financement des dépenses hôtelières avancées par le ministère de l’intérieur et des outre-mer dans le cadre de l’hommage des victimes du 7 octobre 2023. Le même décret a transféré 18 700 € en AE et en CP du programme 101 vers le programme 105 « Action de la France en Europe et dans le monde ». Le responsable du programme a imputé ce transfert sur les crédits de l’action 03, car ils ont vocation à financer l’association CIDEM pour le programme « Citoyens, égalités, droits et valeurs ». Au total, le décret du 28 novembre 2024 a transféré 70 264 € en AE et CP.
 
 <!-- p. 239 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 239 -->
 
 ##### Bilan des ouvertures et des annulations (y compris fonds de concours)
 
@@ -8512,7 +8290,6 @@ En 2024, 24 358,56 € d’AE et de CP ont été ouverts sur le programme 101 en
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Réserve de précaution
 
@@ -8561,7 +8338,6 @@ La globalisation des crédits du programme a permis de renforcer les crédits de
 Les mouvements de crédits résultant de la fongibilité entre titres ne sont pas significatifs.
 
 <!-- p. 241 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 241 -->
 
 ### Dépenses pluriannuelles
 
@@ -8597,12 +8373,10 @@ Les mouvements de crédits résultant de la fongibilité entre titres ne sont pa
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLRG – RAP – Budget général / Budget annexe -->
 
 Les engagements non couverts par des paiements au 31 décembre 2024 concernent le téléphone grave danger (TGD), le numéro d’appel 116 006 ouvert aux victimes d’infractions pénales et les dépenses de conduite du changement afférentes à l’entrée en service du nouveau système d’information de l’aide juridique (SIAJ). Ils seront entièrement soldés en 2025.
 
 <!-- p. 243 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 243 -->
 
 ### Justification par action
 
@@ -8622,7 +8396,6 @@ Les sommes revenant aux auxiliaires de justice sont réglées sur production d�
 Le montant de la contribution de l’État à la rétribution des auxiliaires de justice est fixé par le décret n° 2020-1717 du 28 décembre 2020. Pour les avocats des justiciables, quand ils interviennent devant une juridiction, la contribution de l’État résulte du produit d’une unité de valeur par un coefficient (nombre d’unités de valeur) qui diffère selon la nature de la procédure. En cas d’aide partielle, la rétribution de l’avocat versée par l’État décroît avec les ressources du bénéficiaire de l’aide ; elle est complétée par des honoraires librement négociés entre l’avocat et le bénéficiaire de l’aide partielle. Pour les aides à l’intervention de l’avocat dans les autres cas prévus par la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique, la rétribution est fixée forfaitairement par le décret précité. Les sommes revenant aux experts et aux médiateurs sont fixées par ordonnance du magistrat taxateur (sous réserve d’un plafond dans le cas des médiateurs) au vu de la justification de l’exécution de leur mission. Les autres auxiliaires sont rétribués au forfait.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLRG – RAP – Budget général / Budget annexe -->
 
 La loi n° 91-647 du 10 juillet 1991 confie aux barreaux la gestion des fonds versés par l’État au titre de sa contribution à la rétribution des avocats. C’est pourquoi l’État affecte annuellement à chaque barreau, sous la forme de dotations successives, une somme représentant sa part contributive aux missions d’aide juridictionnelle ou aux autres interventions accomplies par les membres du barreau. L’État verse à l’UNCA (Union nationale des caisses des règlements pécuniaires des avocats – CARPA) le montant global des dotations de tous les barreaux en lui précisant la répartition entre les barreaux et il revient à l’UNCA de virer la dotation de chaque barreau sur un compte dédié que tient la CARPA dont relève ce barreau. Ainsi, à un instant donné, les barreaux disposent d’une trésorerie correspondant aux dotations successives diminuées des paiements aux avocats. Grâce aux sommes disponibles en fin d’année, les avocats peuvent être rétribués au début de l’année suivante alors que l’État n’a pas encore versé la dotation budgétaire initiale.
 
@@ -8662,7 +8435,6 @@ Les crédits consommés pour l’aide juridictionnelle se décomposent de la man
 - 45 € d’AE et 45 € de CP pour des intérêts moratoires ; dont il faut déduire 32 € d’AE et de CP de crédits rétablis.
 
 <!-- p. 245 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 245 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -8708,7 +8480,6 @@ L’État a versé aux barreaux 617 059 100 € afin de rétribuer les avocats p
 Selon les données de l’UNCA, en 2024, le montant total des règlements définitifs, bruts des provisions, a été de 514 907 479 € pour 976 558 missions.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p246-t113 pages=246 -->
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
@@ -8751,7 +8522,6 @@ La croissance de la dépense est la conséquence directe de l’augmentation du 
 1.2.3 – Rétributions des avocats pour leurs interventions en matière de médiation et de composition pénales ou lors de présentation devant le procureur de la République (4,47 M€) Selon les données de l’UNCA pour 2024, le montant total des rétributions reçues par les avocats pour ce type d’intervention s’est établi à 4 466 399 € pour 83 607 interventions. L’évolution de la dépense et de son fait générateur est la suivante :
 
 <!-- p. 247 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 247 -->
 
 <!-- tableau id=p247-t113 pages=247 -->
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
@@ -8798,7 +8568,6 @@ Le montant des dépenses budgétaires pour la rétribution des autres auxiliaire
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 3 – SUBVENTIONS VERSÉES AUX BARREAUX AYANT CONCLU DES CONVENTIONS LOCALES POUR L’AIDE JURIDIQUE (20,65 M€)
 
@@ -8833,7 +8602,6 @@ L’UNCA a reçu une subvention de 65 000 € pour financer les extractions stat
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 249 -->
 
 <!-- tableau id=p249-t167 pages=249 -->
 - **Titre** : ACTION 02 – Développement de l'accès au droit et du réseau judiciaire de proximité
@@ -8859,7 +8627,6 @@ Les CDAD et les CAD sont des groupements d’intérêt public (GIP) majoritairem
 Les 150 MJD assurent une présence judiciaire de proximité et concourent à la prévention de la délinquance, à l’aide aux victimes et à l’accès au droit. Les mesures alternatives aux poursuites et les actions tendant à la résolution amiable des conflits peuvent y prendre place.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p250-t157 pages=250 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -8912,7 +8679,6 @@ Les crédits consommés, 445 086 € d’AE et 396 540 € de CP, ont servi :
 La loi de finances initiale pour 2024 avait ouvert 15 768 510 € d’AE et de CP, se décomposant en :
 
 <!-- p. 251 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 251 -->
 
 - 12 976 225 € pour soutenir les programmes d’action annuels des conseils départementaux de l’accès au droit (CDAD), des conseils de l’accès au droit (CAD) et des associations spécialisées intervenant en matière d’accès au droit dans des collectivités d’outre-mer ;
 
@@ -8951,7 +8717,6 @@ Travaux d’aménagement de MJD (0,02 M€ d’AE et de CP) En 2024, 24 000 € 
 En 2024, les crédits transférés du programme 101 vers le programme 112 « impulsion et coordination de la politique d’aménagement du territoire » de la mission « cohésion des territoires » ont été de 1 981 075 € d’AE et de CP, soit une diminution de 17 % par rapport à 2023.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p252-t167 pages=252 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Aide aux victimes
@@ -8981,7 +8746,6 @@ Le programme 101 soutient également des actions à destination des victimes de 
 - Mise en œuvre de réponses pénales orientées vers la protection de la victime, telles que le téléphone grave danger et le bracelet anti-rapprochement.
 
 <!-- p. 253 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 253 -->
 
 <!-- tableau id=p253-t157 pages=253 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -9027,7 +8791,6 @@ En 2024, 9 143 609 € d’AE et 9 318 694 € de CP ont été consommés, répa
 - 8 170 485 € d’AE et 8 494 059 € de CP pour le dispositif TGD : si la notification d’un nouveau marché public en fin d’année 2024 a retardé le paiement d’une importante facture, la croissance de la dépense (+4 %) résulte de celle du nombre de téléphones déployés, qui est passé de 5 693 en fin d’année 2023 à 6 273 un an plus tard. Elle traduit la volonté gouvernementale de lutter énergiquement contre les violences conjugales ;
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLRG – RAP – Budget général / Budget annexe -->
 
 - 908 894 € d’AE et 771 588 € de CP pour le dispositif d’assistance téléphonique « 116 006 » : la progression annuelle de 11 % des paiements tient au renforcement des capacités de la plateforme d’écoute pour faire face à la croissance du nombre des appels ;
 
@@ -9074,7 +8837,6 @@ En 2024, 32 263 705 € d’AE et 32 263 693 € de CP ont été consommés soit
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 255 -->
 
 La décomposition de dépenses pour les actions menées hors des BAV est la suivante :
 
@@ -9114,7 +8876,6 @@ Cette action tend, d’une part, à développer la résolution amiable des confl
 Cette action porte uniquement des crédits d’intervention destinés essentiellement à soutenir un réseau de structures locales sur lesquelles repose la mise en œuvre de cette politique publique.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLRG – RAP – Budget général / Budget annexe -->
 
 Les articles 255 et 373-2-10 du code civil fondent l’intervention du juge en matière de médiation familiale. La subvention versée à une structure de médiation familiale au titre du programme 101 vient en complément de la prestation de service que la structure reçoit de la caisse d’allocations familiales. Cette dernière prestation représente au maximum 75 % du coût du médiateur en vertu de la convention d’objectifs et de gestion liant l’État et la Caisse nationale des allocations familiales (CNAF) renouvelée pour la période 2023-2027. Les articles 373-2-1 et 373-2-9 du code civil fondent le recours du juge aux espaces de rencontre. Aux termes du décret n° 2012-1153 du 15 octobre 2012 relatif aux espaces de rencontre destinés au maintien des liens entre un enfant et ses parents ou un tiers, « l’espace de rencontre est un lieu permettant à un enfant de rencontrer l’un de ses parents ou un tiers, ou de faire l’objet d’une remise à un parent ou à un tiers. Il contribue au maintien des relations entre un enfant et ses parents ou un tiers, notamment en assurant la sécurité physique et morale et la qualité d’accueil des enfants, des parents et des tiers. » Le décret n° 2012-1312 du 27 novembre 2012 précise de quelle manière le juge fixe l’exercice du droit de visite dans un espace de rencontre.
 
@@ -9150,7 +8911,6 @@ La subvention versée à une structure gérant un espace de rencontre au titre d
 47 520 € en AE et en CP ont été dépensés par la cour d’appel de Paris afin de financer une mission d’audit de trois associations.
 
 <!-- p. 257 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 257 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -9189,7 +8949,6 @@ Les montants totaux des subventions versées en 2024 à 304 associations locales
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur les 313 organismes subventionnés en 2024, 125 ont œuvré uniquement dans le domaine de la médiation, 82 uniquement au titre d’un espace de rencontre et 106 ont exercé une activité mixte.
 
@@ -9225,7 +8984,6 @@ En 2024, 160 000 € d’AE et de CP (contre 155 000 € en 2023) ont été dép
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 259 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9247,7 +9005,6 @@ En 2024, 160 000 € d’AE et de CP (contre 155 000 € en 2023) ont été dép
 # PROGRAMME 310 : Conduite et pilotage de la politique de la justice
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -9270,7 +9027,6 @@ Concernant les dépenses hors titre 2, les engagements réalisés s’élèvent 
 En matière numérique, l’année 2024 a été marquée par la poursuite du plan de transformation numérique II (PTN II), qui se traduit par la consolidation du socle technique et des infrastructures et réseaux et le développement de nouvelles applications en remplacement d’une partie d’entre elles parfois obsolètes. Le socle technique informatique contribue à l’amélioration du service rendu au quotidien à l’ensemble des agents du ministère et vise également à répondre de façon croissante aux enjeux de sécurité et environnementaux. Le développement applicatif prend en compte les dépenses relatives aux applications numériques, notamment à la modernisation des applications du système d’information justice. Ces évolutions sont conformes aux objectifs stratégiques du ministère qui visent à :
 
 <!-- p. 263 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 263 -->
 
 - Sécuriser et améliorer la qualité de l’existant en renforçant les travaux autour de l’environnement de travail numérique ;
 
@@ -9297,7 +9053,6 @@ Ainsi, l’ANTENJ, fournisseur de techniques d’enquêtes numériques, à trave
 S’agissant de l’immobilier de l’administration centrale, au regard du cadre budgétaire, le ministère a recentré ses dépenses sur les objectifs prioritaires de maintenance préventive et corrective des bâtiments, et sur les travaux de sécurisation des principaux sites. Ces crédits permettent également la mise en œuvre du plan de transformation écologique de l’administration centrale du ministère. Enfin, les dépenses de fonctionnement courant, représentant un volume budgétaire modeste, correspondent à des postes de dépenses nécessaires à la gestion courante de l’ensemble des services de l’administration centrale (cabinet, inspection générale de la justice, directions législatives, secrétariat général au niveau central et territorial), tout en favorisant les actions de développement et de mobilité durables. Un effort particulier a été porté en matière de communication ministérielle et de développement de sa marque employeur dans le cadre du plan de recrutements du ministère.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -9318,7 +9073,6 @@ S’agissant de l’immobilier de l’administration centrale, au regard du cadr
 ##### INDICATEUR 2.1 : Part des femmes et des hommes ayant pris un temps partiel, après une naissance ou une adoption (temps partiel de droit)
 
 <!-- p. 265 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 265 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -9351,7 +9105,6 @@ L’évolution de l’indicateur dans les prochaines années dépendra pour part
 * source : bilan climatique Météo-France.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -9428,7 +9181,6 @@ Sources des données : APIJ et service immobilier ministériel du secrétariat g
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 267 -->
 
 ##### TAUX D’ECART BUDGETAIRE AGREGE (IMMOBILIER JUDICIAIRE)
 
@@ -9447,7 +9199,6 @@ Les décalages de planning peuvent aussi s’expliquer par des aléas (pollution
 Les procédures contentieuses peuvent également induire un décalage calendaire. C’est le cas pour l’opération de Papeete, dont la procédure de sélection de la maîtrise d’œuvre a été suspendue à compter de décembre 2023, suite à un référé précontractuel émis par l’un des candidats, jusqu’à l’obtention de la décision du Conseil d’État en juillet 2024. Plus généralement, l’année 2024 a été marquée par des décalages dans la programmation immobilière, dans un contexte de maîtrise de la trajectoire des finances publiques. (Évry, Basse Terre, Cusset, Meaux, Moulins, Nancy, Nantes, Toulon, Papeete) décalant d’autant les calendriers.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p268-t164 pages=268 -->
 - **Titre** : IMMOBILIER PENITENTIAIRE
@@ -9499,7 +9250,6 @@ Les procédures contentieuses peuvent également induire un décalage calendaire
 Ce tableau présente plusieurs opérations qui sont passées en phase opérationnelle en 2024 et qui ne figuraient pas au sein du PAP 2024 : Crisenoy, Donchery, Toul, Bernes-sur-Oise, Angers, Nîmes 2, Le Muy, Noiseau et Rivesaltes.
 
 <!-- p. 269 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 269 -->
 
 ##### TAUX D’ECART BUDGETAIRE AGREGE (IMMOBILIER PENITENTIAIRE)
 
@@ -9524,7 +9274,6 @@ Un ensemble de facteurs participent à cette évolution qui découle notamment d
 En outre, le contexte économique a été porteur de défaillances d’entreprises nécessitant des reprises de prestations avant ou au moment des livraisons.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -9578,7 +9327,6 @@ Les valeurs 2022 sur les projets du PAP 2022 (ASTREA, ATIGIP360, SITENJ, CASSIOP
 Source des données : Secrétariat général, Direction du numérique (DNUM).
 
 <!-- p. 271 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 271 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -9618,7 +9366,6 @@ Ainsi, dans le RAP 2024 :
 - Le périmètre d’Axone est celui tel que redéfini en 2021. Les prévisions budgétaires et calendaires pour 2025 et 2026 sont reprises du PAP 2025 où elles n’avaient pas été renseignées. Cela explique, de fait, la baisse du taux d’écart budgétaire et la non mise à jour du taux d’écart calendaire. Les prévisions seront actualisées lors des travaux relatifs au PAP 2026.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -9668,7 +9415,6 @@ Mode de calcul : avant le PAP 2024, l’indicateur correspondait au ratio entre 
 Source : SG/DNUM.
 
 <!-- p. 273 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 273 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -9707,7 +9453,6 @@ L’activité de support réalisée par le centre de services national (CSN) se 
 La montée en compétence des agents chargés de la maintenance de premier niveau se poursuit en parallèle du projet de réorganisation de la chaîne de soutien.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### PROPORTION DE SITES DONT LE DEBIT RESEAU A ETE OPTIMISE
 
@@ -9745,7 +9490,6 @@ L’indicateur représente la part des femmes et des hommes ayant pris un temps 
 L’indicateur présent dans le PAP 2023 « part des femmes et des hommes ayant pris un congé parental au cours de l’année » a été remplacé dans le PAP 2024 par l’indicateur « part des femmes et des hommes ayant pris un temps partiel, après une naissance ou une adoption (temps partiel de droit) ».
 
 <!-- p. 275 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 275 -->
 
 Ce nouvel indicateur semble plus éclairant. Toutefois, il reste difficile de déterminer des facteurs objectifs pour justifier l’écart entre la réalisation et la prévision. Cela peut provenir de différents paramètres : niveau de rémunération des foyers ; les choix personnels des agentes et agents ; les fonctions occupées par les agents et les agentes.
 
@@ -9754,7 +9498,6 @@ La communication du ministère de la justice doit être accentuée sur la possib
 Les travaux pour rééquilibrer la répartition genrée des agents et agentes qui sollicitent un temps partiel de droit après une naissance ou une adoption seront poursuivis. Cependant, dès le PAP 2025, cet indicateur est remplacé par celui relatif à « l’index égalité professionnel » qui doit permettre d’avoir une vision plus précise de l’évolution de l’égalité professionnelle au ministère de la Justice.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -9813,7 +9556,6 @@ Les travaux pour rééquilibrer la répartition genrée des agents et agentes qu
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 277 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -9864,7 +9606,6 @@ Les travaux pour rééquilibrer la répartition genrée des agents et agentes qu
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p278-t394 pages=278 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -9898,7 +9639,6 @@ Les travaux pour rééquilibrer la répartition genrée des agents et agentes qu
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 279 -->
 
 <!-- tableau id=p279-t157 pages=279 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -9939,7 +9679,6 @@ Les travaux pour rééquilibrer la répartition genrée des agents et agentes qu
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p280-t136 pages=280 -->
 - **Titre** : ARRETES DE REPORT D'AENE
@@ -9990,7 +9729,6 @@ Les travaux pour rééquilibrer la répartition genrée des agents et agentes qu
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 281 -->
 
 <!-- tableau id=p281-t136 pages=281 -->
 - **Titre** : DECRETS DE VIREMENT
@@ -10020,7 +9758,6 @@ Les travaux pour rééquilibrer la répartition genrée des agents et agentes qu
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -10065,7 +9802,6 @@ Les crédits ouverts en 2024 se sont élevés à 498,63 M€ en AE et 455,76 M�
 Les engagements réalisés s’élèvent à 432,17 M€. Concernant les crédits de paiement, la consommation est de 452,73 M€, soit 99 % des crédits ouverts (455,76 M€), le solde, à hauteur de 3,03 M€, ayant fait l’objet d’un report sur l’exercice 2025.
 
 <!-- p. 283 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 283 -->
 
 <!-- tableau id=p283-t136 pages=283 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -10106,7 +9842,6 @@ L’arrêté du 22 janvier 2024 portant report de crédits d’autorisation d’
 L’arrêté du 26 janvier 2024 portant report de crédits de fonds de concours a ouvert 0,43 M€ en AE et 0,50 M€ en CP. L’arrêté du 14 mars 2024 portant report de crédits généraux a ouvert 29,81 M€ en AE et 0,06 M€ en CP.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉCRETS DE TRANSFERT
 
@@ -10157,7 +9892,6 @@ Le P310 a bénéficié en 2024 de ressources en provenance quatre fonds de conco
 - 0,37 M€ en AE et en CP au titre du financement du développement de l’accueil des jeunes enfants des agents de l’État en structures de garde collectives (CAF) ;
 
 <!-- p. 285 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 285 -->
 
 Par ailleurs, le P310 a également bénéficié de 0,07 M€ au titre des attributions de produits provenant essentiellement de la vente de véhicules et de mobilier.
 
@@ -10204,7 +9938,6 @@ Avant le schéma de fin de gestion, la réserve du programme s’élevait à 60,
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p286-t304 pages=286 -->
 - **Unité** : (en ETPT)
@@ -10243,7 +9976,6 @@ L’évolution du PAE entre 2023 et 2024 est marquée par une hausse sur les per
 - Les transferts entrants (+10 ETPT) depuis le programme 166 « Justice judiciaire » qui s’inscrivent dans le cadre du renforcement et le développement de missions judiciaires européennes et internationales mises en œuvre par le Secrétariat général ;
 
 <!-- p. 287 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 287 -->
 
 - Les transferts sortants (-9,7 ETPT) depuis le programme 310 vers le programme 156 « Gestion fiscale et financière de l’État et du secteur public ».
 
@@ -10285,7 +10017,6 @@ Concernant les flux, 582 entrées et 470 sorties étaient prévues dans le PAP. 
 - entrées : 52 % de recrutement de personnels non titulaires, 19 % de mobilités inter-programmes, 12 % de détachements et PNA, et 11 % d’autres (concours, retour après situation interruptive) ;
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLRG – RAP – Budget général / Budget annexe -->
 
 - sorties : 27 % de divers départs définitifs (détachements, CIGEM), 22 % de fins de contrat, 15 % de mobilités inter-programmes, 19 % de situations interruptives et 7 % de départs à la retraite.
 
@@ -10337,7 +10068,6 @@ Les effectifs des neuf délégations interrégionales du secrétariat général 
 L’exécution en moyenne annuelle du PAE s’établit à 2 668,09 ETPT.
 
 <!-- p. 289 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 289 -->
 
 <!-- tableau id=p289-t164 pages=289 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -10380,7 +10110,6 @@ Consacré au pilotage de la politique des compétences : Dans le calcul des effe
 Le ratio s’établit à 2,64 %, en diminution par rapport à 2023, se rapprochant ainsi de la cible fixée pour 2024 à 2,62 %.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLRG – RAP – Budget général / Budget annexe -->
 
 Alors que les effectifs gérants n’ont progressé en 2024 que de +0,7 ETP, la population gérée a connu quant à elle une nette progression (+124 ETP).
 
@@ -10444,7 +10173,6 @@ L’exécution à hauteur de 193,64 M€ traduit un niveau de consommation de 96
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 291 -->
 
 ##### La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » (-1,84 M€) intègre :
 
@@ -10491,7 +10219,6 @@ La ligne « Autres rebasages » de la rubrique « Rebasage de dépenses au profi
 Le Glissement Vieillesse Technicité (GVT) solde s’établit à 0,53 M€, à comparer aux 0,09 M€ en LFI 2024. Le GVT positif (1,81 M€) s’établit à 2,08 %. Il représente ainsi 0,93 % de la masse salariale hors CAS. Le GVT négatif est évalué à -1,28 M€ soit 0,66 % de la masse salariale.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p292-t164 pages=292 -->
 - **Titre** : COUTS ENTREE-SORTIE
@@ -10537,7 +10264,6 @@ Les mesures catégorielles s’élèvent à 4,23 M€ au titre de l’année 202
 Elles concernent pour 1,86 M€ des extensions en année pleine de mesures catégorielles 2023 - dont principalement la revalorisation indemnitaire des magistrats pour 1,83 M€.
 
 <!-- p. 293 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 293 -->
 
 Les mesures statutaires 2024 représentent 1,5 M€. Elles comprennent à titre principal la majoration de 5 points d’indice effective au 1er janvier 2024 pour un coût total de 0,9 M€ ainsi que la revalorisation des agents contractuels dont métiers en tension du numérique pour 0,48 M€. Elle comprend aussi la revalorisation des médecins contractuels (0,1 M€), la revalorisation statutaire des emplois fonctionnels (0,02 M€) et le volet statutaire du plan de requalification de C en B (0,01 M€). Les mesures indemnitaires représentent 0,87 M€. Elles comprennent principalement la mise en œuvre de mesures indemnitaires au titre de l’harmonisation RIFSEEP des corps communs pour 0,6 M€, la revalorisation indemnitaire de la catégorie C pour 0,09 M€, ainsi que la revalorisation du forfait mobilité pour 0,04 M€. La revalorisation indemnitaire des emplois fonctionnels a représenté un coût de 0,13 M€.
 
@@ -10577,7 +10303,6 @@ Il est à noter qu’à partir du PAP 2025, les dépenses relatives à la médec
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COUTS SYNTHETIQUES
 
@@ -10615,7 +10340,6 @@ La valeur du parc immobilier du secrétariat général est inscrite à l’actif
 On y trouve notamment l’immeuble « le Millénaire » hébergeant les services centraux du ministère, acquis en crédit-bail et les bâtiments de la place Vendôme, entrés comptablement dans la catégorie des bâtiments historiques en 2019.
 
 <!-- p. 295 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 295 -->
 
 ### Dépenses pluriannuelles
 
@@ -10650,7 +10374,6 @@ Créée en 2018, l’Agence du travail d’intérêt général et de l’inserti
 - TIG360°, portant le volet travail d’intérêt général (TIG) et travail non rémunéré (TNR) ;
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLRG – RAP – Budget général / Budget annexe -->
 
 - IPRO360°, portant le volet insertion professionnelle des PPSMJ. Ce volet est composé de deux cartographies (lieux d’activités et activités de travail pénitentiaire et de formation professionnelle), fait le lien avec le SI de paye des détenus de la Direction de l’administration pénitentiaire (OCTAVE) et permet la dématérialisation des échanges avec les partenaires économiques ;
 
@@ -10682,7 +10405,6 @@ La dématérialisation progressive des procédures d’habilitation des organism
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 297 -->
 
 <!-- tableau id=p297-t130 pages=297 -->
 - **Titre** : Évolution du coût et de la durée
@@ -10724,7 +10446,6 @@ Au niveau du hors titre 2, les gains ne sont pas évaluables à date.
 Le programme ASTREA (Application de Stockage, de Traitement et de Restitution des Antécédents judiciaires) correspond à la refonte du système d’information du Casier Judiciaire National, constitué de deux applications, datant du début des années 1990 et dont l’obsolescence est très avancée : NCJv2 (casier judiciaire des personnes physiques) et CJPM (casier judiciaire des personnes morales).
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLRG – RAP – Budget général / Budget annexe -->
 
 Les missions d’ASTREA sont, pour l’essentiel : l’enregistrement des condamnations pénales et de certaines décisions judiciaires, la gestion de ces données conformément aux règles légales, la délivrance des extraits de casier judiciaire des personnes physiques et des personnes morales et l’interconnexion avec les casiers judiciaires européens.
 
@@ -10772,7 +10493,6 @@ En 2024, de nombreuses réalisations ont permis d’améliorer les conditions de
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 299 -->
 
 <!-- tableau id=p299-t156 pages=299 -->
 - **Titre** : Évolution du coût et de la durée
@@ -10820,7 +10540,6 @@ Ces gains sont calculés sur l’intégralité du programme ASTREA depuis sa cr�
 - Un renforcement de la sécurité avec la mise aux normes actuelles du système d’information du casier judiciaire national.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ECRIS TCN
 
@@ -10859,7 +10578,6 @@ En 2024, les principales réalisations sont les suivantes :
 - Le développement du projet ECRIS-TCN aussi loin que les entrants de l’UE le permettaient.
 
 <!-- p. 301 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 301 -->
 
 <!-- tableau id=p301-t113 pages=301 -->
 | Année de lancement du projet | 2019 |
@@ -10910,7 +10628,6 @@ Le projet ECRIS-TCN n’apportera pas de gains financiers directs. En revanche, 
 Le Numérique en détention (NED) est un des programmes phares portés par l’administration pénitentiaire dans le cadre de la transformation numérique du ministère de la Justice. Il vise à dématérialiser les processus de gestion administrative en détention au profit des agents, des personnes détenues et de leur famille, en simplifiant l’accès aux services existants et en proposant de nouveaux services numériques, au travers de portails dédiés. Il ouvre ainsi les systèmes d’information pénitentiaires aux partenaires et aux publics pénitentiaires (tels que les familles, les enseignants, les avocats et les partenaires…) et favorise l’accès à des services numériques spécifiques, dans le cadre de la préparation à la sortie ou de l’accès aux droits.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLRG – RAP – Budget général / Budget annexe -->
 
 Le numérique en détention propose trois portails distincts :
 
@@ -10962,7 +10679,6 @@ En termes de développement applicatif pour le portail détenu :
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 303 -->
 
 <!-- tableau id=p303-t130 pages=303 -->
 - **Titre** : Évolution du coût et de la durée
@@ -11010,7 +10726,6 @@ Les gains permis par le programme NED sont de plusieurs natures :
 - Augmentation du nombre de détenus pouvant accéder à une formation via l’offre en ligne ce qui facilitera leur réinsertion professionnelle ;
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLRG – RAP – Budget général / Budget annexe -->
 
 - Amélioration du service rendu aux détenus et à leurs proches.
 
@@ -11040,7 +10755,6 @@ Fin 2023, le périmètre du programme évolue encore pour simplifier et accélé
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 305 -->
 
 ##### COUT ET DUREE DU PROJET
 
@@ -11076,7 +10790,6 @@ De plus, la réduction du nombre d’applicatifs permettra également de réduir
 Par ailleurs, dès lors que l’applicatif permettra de réaliser de manière dématérialisée tous les actes métiers nécessaires au traitement de bout en bout d’une procédure civile, un gain de temps pourra être constaté sur le traitement des dossiers (tâches de ressaisie, édition, reprographie, affranchissement, envoi…), la préparation et l’envoi des statistiques, la maintenance des référentiels, l’archivage et la consommation de papier. Ce temps économisé pourra être réinvesti dans des tâches à plus forte valeur ajoutée et contribuer à la réduction des délais de Justice.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### PROCEDURE PENALE NUMERIQUE (PPN 2022)
 
@@ -11107,7 +10820,6 @@ Plus généralement, en 2024 l’offre applicative de la PPN et ses briques tran
 - Une nette progression du nombre de fichiers échangés avec les partenaires internes (FSI, URSSAF, DGFIP, douanes etc.) et externes (avocats, huissiers, France Victimes, conseils départements etc.). 12, 6 millions de fichiers ont été échangés depuis le début de la PPN, dont 5,4 millions de fichiers uniquement sur l’année 2024 (hausse de 45 % par rapport à 2023) ;
 
 <!-- p. 307 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 307 -->
 
 - La mise en service d’un outil de suivi des procédures pénales (SPP) sur deux juridictions pilotes, en lien avec les compagnies pilotes de la gendarmerie nationale.
 
@@ -11158,7 +10870,6 @@ En 2023, deux nouveaux financements du fonds de la transformation publique ont �
 - « L’audience numérique pénale » poursuit la double ambition de créer, en amont et pendant l’audience, un véritable cadre numérique à la hauteur des attentes des agents sur le terrain et du justiciable ;
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLRG – RAP – Budget général / Budget annexe -->
 
 - « L’ouverture interministérielle » consiste à étendre la PPN en interministériel, vers les auxiliaires de justice ou les administrations partenaires, et de l’adapter, afin de faciliter le partage d’informations et d’exploiter toutes les opportunités du numérique (suites procédurales, gestion de la rupture pré/post-sentenciel, etc.).
 
@@ -11189,7 +10900,6 @@ Les chaînes civiles, pénales et administratives se dématérialisent pour rép
 En 2021, après un arrêt pour cause de revue des projets informatiques, AXONE a fait l’objet d’une redéfinition pour ajuster sa trajectoire avec les contraintes budgétaires du ministère de la Justice et les recommandations de la DINUM.
 
 <!-- p. 309 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 309 -->
 
 Ainsi :
 
@@ -11228,7 +10938,6 @@ Ainsi :
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p310-t138 pages=310 -->
 - **Titre** : POUR LE P310
@@ -11265,7 +10974,6 @@ Par exemple, le déploiement de la PPN, dont la dématérialisation n’est rend
 Par ailleurs, en rendant possible la dématérialisation de nombreuses opérations d’archivage, AXONE a permis de faciliter le quotidien des agents et de générer les gains non financiers présentés ici.
 
 <!-- p. 311 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 311 -->
 
 ##### GRANDS PROJETS TRANSVERSAUX
 
@@ -11293,7 +11001,6 @@ Le coût total d’acquisition du bâtiment est de 241,5 M€ et se décompose c
 - 5 M€ correspondant à un complément d’avance preneur.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p312-t171 pages=312 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -11331,7 +11038,6 @@ Les engagements restants à payer au 31 décembre 2024 sont constitués par :
 - Les dépenses relatives à l’informatique ministérielle (49 %) ;
 
 <!-- p. 313 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 313 -->
 
 - Les dépenses relatives à l’immobilier ministériel (41 %) ;
 
@@ -11340,7 +11046,6 @@ Les engagements restants à payer au 31 décembre 2024 sont constitués par :
 - Les dépenses de l’ANTENJ (5 %).
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -11386,7 +11091,6 @@ Les personnels de l’action 01 se répartissent entre le cabinet du ministre de
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 315 -->
 
 ##### TITRE 3 – DÉPENSES DE FONCTIONNEMENT
 
@@ -11424,7 +11128,6 @@ Les personnels de l’action 02 se répartissent entre trois services concourant
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p316-t157 pages=316 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -11460,7 +11163,6 @@ Les moyens de l’action sont constitués de crédits de personnel (notamment de
 Les personnels de l’action 03 se répartissent entre l’Inspection Générale de la Justice (IGJ) et le Service de la Statistique, des études et de la Recherche (SSER), soit 163 ETPT.
 
 <!-- p. 317 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 317 -->
 
 <!-- tableau id=p317-t157 pages=317 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -11505,7 +11207,6 @@ Les dépenses de fonctionnement comprennent également :
 - Le versement de la subvention pour charge de service public (SCSP) au bénéfice de l’opérateur GIP IERDJ à hauteur de 0,8 M€ en AE et en CP ;
 
 <!-- p. 318 -->
-<!-- entete-page: 318 PLRG – RAP – Budget général / Budget annexe -->
 
 - Le versement des crédits alloués au Centre national de la recherche scientifique (CNRS) à destination du centre de recherche sociologique sur le droit et les institutions pénales (CESDIP) et de l’unité mixte de service du centre pour les humanités numériques et l’histoire de la justice (UMS CLAMOR) pour un montant global de 0,1 M€ en AE et en CP.
 
@@ -11541,7 +11242,6 @@ L’action 4 retrace les dépenses dédiées au fonctionnement général des ser
 Les personnels de l’action 04 son constitués exclusivement par les agents du secrétariat Général (hors le service SSER) pour 1032 ETPT .
 
 <!-- p. 319 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 319 -->
 
 <!-- tableau id=p319-t157 pages=319 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -11585,7 +11285,6 @@ Concernant les fongibilités entre actions, des fongibilités en AE et en CP ont
 Les dépenses de fonctionnement hors immobilier intègrent principalement les frais généraux de l’administration centrale, les frais destinés au fonctionnement des délégations interrégionales (DIR SG), ainsi que les dépenses de fonctionnement liées aux agents affectés en administration centrale. Elles sont également constituées des frais de déplacement et de représentation du personnel de l’administration centrale et des DIR SG, des moyens alloués à la documentation générale, au traitement et à la prévention des contentieux, à la communication et à l’organisation de grands évènements.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 PLRG – RAP – Budget général / Budget annexe -->
 
 L’exécution budgétaire pour les dépenses de fonctionnement hors immobilier est inférieure aux prévisions LFI 2024 s’expliquant par l’approche prudentielle du programme suite à l’annulation de crédits intervenue en cours de gestion 2024, mais également par les effets de la politique de réduction des prestations intellectuelles.
 
@@ -11618,7 +11317,6 @@ Cette catégorie regroupe les dépenses liées aux travaux immobiliers. L’exé
 L’exécution 2024, en retrait par rapport aux prévisions LFI, a ainsi été impactée par l’approche prudentielle du programme. Cela s’est traduit notamment par la déprogrammation de certains chantiers relatifs à la phase 2 du schéma directeur de Vendôme. Seul l’achèvement, début 2024, des travaux relatifs aux salons d’angle de l’hôtel de Bourvallais (site Vendôme), initiés en 2023, ont été maintenus et finalisés sur le 1er trimestre 2024. De même, les chantiers relatifs au site Olympe de Gouges ont été recentrés sur les travaux prioritaires de sécurisation du site, tels que les travaux sur la sécurisation de l’accueil du M3. Enfin, l’affectation de 2,5 M€ d’AE sur tranche fonctionnelle dans le cadre des travaux relatifs au gros entretien du Millénaire 3, programmés à partir 2025, n’apparaît pas dans la consommation et justifie également en partie l’écart entre prévision et réalisation.
 
 <!-- p. 321 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 321 -->
 
 ##### DÉPENSES D’INVESTISSEMENT HORS IMMOBILIER (0,4 M€ EN AE ET 0,4 M€ EN CP)
 
@@ -11648,7 +11346,6 @@ L’exécution 2024 (0,1 M€ en AE et en CP) correspond au financement de la r�
 Cette action constitue le support budgétaire des crédits de l’Agence nationale des techniques d’enquêtes numériques judiciaires (ANTENJ) relevant du secrétariat général. Ses moyens se composent de crédits de personnel, de crédits de fonctionnement et de crédits d’investissement.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS :
 
@@ -11688,7 +11385,6 @@ Ainsi, l’exécution après retraitement s’élève à 42,1 M€ en AE et 42,2
 Concernant cette action, les autorisations d’engagement sont réalisées, en partie, sur la tranche fonctionnelle relative à la plateforme nationale des interceptions judiciaires (PNIJ), expliquant ainsi l’écart avec les prévisions LFI. Cette action a reçu une fongibilité entrante en provenance de l’action 4 (gestion de l’administration centrale).
 
 <!-- p. 323 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 323 -->
 
 ##### TITRE 3 – DÉPENSES DE FONCTIONNEMENT (24,4 M€ EN AE ET 23,8 M€ EN CP)
 
@@ -11720,7 +11416,6 @@ Cette action constitue le support budgétaire des crédits de la direction du nu
 L’action 09 est constituée des personnels affectés à la Direction du Numérique (DNUM) et, au sein des délégations inter-régionales du Secrétariat Général, aux départements de l’information et des télécommunications (DIT), pour un total de 722 ETPT.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p324-t157 pages=324 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -11758,7 +11453,6 @@ L’exécuté 2024 en AE et en CP est inférieur à la LFI suite à l’annulati
 Au regard de la typologie de la dépense informatique, les crédits sont répartis entre le socle informatique et le développement applicatif permettant une meilleure explication de l’activité de la direction du numérique.
 
 <!-- p. 325 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 325 -->
 
 ##### SOCLE INFORMATIQUE (168,9 M€ EN AE ET 157,5 M€ EN CP)
 
@@ -11805,7 +11499,6 @@ Dans la continuité des actions menées en 2023, la DNUM a conçu et mis en plac
 L’expérimentation sur la mise à disposition de parcours de formation à distance, sur la plateforme OpenClassRoom, a été prolongée d’une année supplémentaire avec l’octroi de 105 licences apprenantes au bénéfice des agents de la DNUM et des DIT.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### LA MAINTENANCE MATERIELLE ET APPLICATIVE
 
@@ -11840,7 +11533,6 @@ Un programme de dématérialisation des parcours métier (DPAM) a également ét
 Il s’agit notamment de l’outil de signature électronique (SIGNA), dont l’usage a été initié dans le contexte de la crise sanitaire et qui a accompagné l’expansion du télétravail au sein du ministère. Désormais, 2 300 signatures sont qualifiées par jour.
 
 <!-- p. 327 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 327 -->
 
 Sa généralisation nécessite de voir aboutir les travaux de création d’un outil de gestion électronique de documents (GED) pour le stockage des documents numériques produits. Ces travaux se poursuivent avec la direction des services judiciaires et des acteurs de terrain.
 
@@ -11877,7 +11569,6 @@ La visioconférence s’inscrit dorénavant dans le socle des outils collaborati
 - 13 accompagnements à des procès sensibles (l’outil visioconférence est complété par la webradio via un code sécurisé ouverte en distanciel, aux parties civiles qui ne peuvent se rendre aux audiences) ; Dans les milieux fermés, des caissons sont équipés en visioconférence pour les détenus, ce qui a notamment permis de limiter la mobilisation du personnel pour les extractions judiciaires et contribue ainsi à des économies de déplacement et d’hébergement. En 2024, plus de 40 000 extractions judiciaires ont ainsi été évitées. Le taux de satisfaction sur la visioconférence est passé de 67 % en 2022 à 77 % en 2024. Le taux global de satisfaction du service assistance (y compris visioconférence) est passée de 70 % en 2022 à 79 % en 2024
 
 <!-- p. 328 -->
-<!-- entete-page: 328 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### LA NOUVELLE APPROCHE DE LA SECURITE : UNE DEFENSE EN PROFONDEUR
 
@@ -11902,7 +11593,6 @@ Concernant l’application PARCOURS (prise en charge des mineurs), de nouvelles 
 En matière civile, le programme PORTALIS, visant à remplacer huit applicatifs obsolescents et dématérialiser la procédure civile, est en cours de déploiement sur les conseils prud’hommaux (144 CPH déployés, 65 en cours de déploiement). Le périmètre du programme a par ailleurs été revalidé en 2024 (en application de l’article 3 du décret 25 octobre 2019 relatif au système d’information et de communication de l’État). Il couvrira à terme l’ensemble des contentieux avec le déploiement d’une procédure générique et la mise en place d’un portail de communication électronique pour les avocats et auxiliaires de justice. Deux expérimentations ont déjà eu lieu en 2024, l’une sur le JAF (Juge aux affaires familiales), sans audience, et l’autre en fin d’année auprès de tribunaux de proximité, avec audience. La communication électronique, nécessaire au déploiement plus large de PORTALIS, sera quant à elle mise à disposition dans une première version en 2025.
 
 <!-- p. 329 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 329 -->
 
 L’expérimentation de la GMC (gestion électronique des documents et minutier civil) se poursuit également et sa généralisation a été lancée en octobre 2024.
 
@@ -11929,7 +11619,6 @@ En 2024, l’application SIRH ministériel s’est enrichie de nouvelles fonctio
 Des outils numériques innovants sont également déployés, à l’image de SelExperts, un outil qui permet une gestion dématérialisée et simplifiée de la désignation des experts dans les procédures judiciaires, lauréat 2024 du programme « FAST » de la DINUM, qui récompense les start-ups d’État avec le plus d’impact sur les politiques gouvernementales prioritaires.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 PLRG – RAP – Budget général / Budget annexe -->
 
 Le ministère travaille également à l’exploration de quatre cas d’usage de l’intelligence artificielle générative (interprétariat, traduction, synthèse, recherche documentaire), qui pourraient faciliter les quotidiens des agents.
 
@@ -11977,7 +11666,6 @@ Les effectifs dédiés à l’action 10 ont représenté, en 2024, 239 ETPT.
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 331 -->
 
 Hors dépenses de personnel, le budget des politiques RH transverses ministérielle est consacré principalement à des dépenses de titre 3 pour un montant de 49,2 M€ en AE et 46,5 M€ en CP.
 
@@ -12020,7 +11708,6 @@ Au-delà des crédits dédiés spécifiquement à la politique d’action social
 - S’agissant de la formation (2 M€ en AE et 3,1 M€ en CP) l’exercice 2024 se caractérise par une dépense croissante en AE (+5,3 % par rapport à 2023 retraité des dépenses d’apprentissage) et par très net accroissement des dépenses en CP (+60 % par rapport à 2023 retraité des dépenses d’apprentissage) du fait de la nécessité de couvrir des engagements 2023, notamment s’agissant de formations informatiques ;
 
 <!-- p. 332 -->
-<!-- entete-page: 332 PLRG – RAP – Budget général / Budget annexe -->
 
 - Les dépenses d’apprentissage (1 M€ en AE et 0,3 M€ en CP), activité créée en 2024 afin de permettre un meilleur suivi budgétaire, couvrent la formation des apprentis recrutés au sein du ministère. En AE la consommation augmente de 43 % par rapport à 2023 conformément à la politique ministérielle d’augmentation du nombre d’apprentis. En CP, la consommation reste toutefois identique. La différence de consommation entre AE et CP s’explique par l’engagement de la totalité du montant des coûts d’apprentissage (19 mois en moyenne) au moment de la signature des conventions et des paiements étalés tout au long de la scolarité. Concernant les autres politiques des ressources humaines transverses, les crédits en 2024 s’élèvent à 0,9 M€ en AE et en CP. Ils ont permis la poursuite et l’extension d’actions qui sont, notamment, en lien avec la loi de transformation de la fonction publique :
 
@@ -12037,7 +11724,6 @@ Au-delà des crédits dédiés spécifiquement à la politique d’action social
 Les dépenses d’intervention correspondent principalement à l’accompagnement des orphelins des agents du ministère de la justice à travers une convention qui confie à la fondation Orphéopolis la gestion de différentes aides sociales en leur faveur. Le dispositif initié en 2021 s’est stabilisé. En 2024 c’est environ 500 orphelins qui ont pu profiter de ce dispositif (1,6 M€ en AE et en CP). Ces dépenses comprennent également le versement des contributions aux organisations syndicales représentatives du ministère de la Justice (0,3 M€ en AE et en CP).
 
 <!-- p. 333 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 333 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -12070,7 +11756,6 @@ Les dépenses d’intervention correspondent principalement à l’accompagnemen
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -12125,7 +11810,6 @@ Le schéma d’emplois de +9 ETP bénéficie à l’APIJ. Ces 9 ETP viennent des
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 335 -->
 
 ## Opérateurs
 
@@ -12154,7 +11838,6 @@ L’Agence a pour principales missions de : Gérer des biens saisis et confisqu�
 - Procéder à la vente de biens immobiliers ;
 
 <!-- p. 336 -->
-<!-- entete-page: 336 PLRG – RAP – Budget général / Budget annexe -->
 
 - Verser les sommes au budget général de l’État, à la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA), au fonds de concours de lutte contre le proxénétisme (loi du 13 avril 2016) pour financer des associations de prévention du proxénétisme et de la traite des êtres humains ;
 
@@ -12177,7 +11860,6 @@ L’année 2024 marque une pause dans le développement de l’AGRASC, après la
 Conformément à la loi du 8 avril 2021 et au décret du 2 novembre 2021 consacrant l’affectation sociale des biens immobiliers confisqués, le conseil d’administration de l’Agence a poursuivi, en 2024, la validation du retour à la société civile de biens confisqués aux criminels par le biais de la remise de deux immeubles au bénéficie d’associations reconnues d’utilité publique.
 
 <!-- p. 337 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 337 -->
 
 La direction générale de l’Agence a initié des discussions avec le SG Justice et la DGFIP pour définir les modalités de la mise en œuvre de l’action récursoire de l’État à la suite de l’indemnisation des parties civiles par l’AGRASC sur le montant des biens confisqués.
 
@@ -12207,7 +11889,6 @@ Les ressources de l’Agence permettent également le financement des restes à 
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -12253,7 +11934,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 339 -->
 
 <!-- tableau id=p339-t151 pages=339 -->
 - **Titre** : TRESORERIE
@@ -12305,7 +11985,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p340-t141 pages=340 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -12365,7 +12044,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 341 -->
 
 <!-- tableau id=p341-t228 pages=341 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -12397,7 +12075,6 @@ L’Agence publique pour l’immobilier de la justice (APIJ) est un établisseme
 Elle réalise ses missions en qualité de maître d’ouvrage de plein exercice ou de mandataire. Le programme 310 « Conduite et pilotage de la politique de la justice » porte uniquement la subvention permettant le financement des dépenses liées au fonctionnement de l’APIJ. Les crédits des opérations immobilières sont en revanche inscrits sur les programmes 166 « Justice judiciaire », 107 « Administration pénitentiaire » et 182 « Protection judiciaire de la jeunesse ».
 
 <!-- p. 342 -->
-<!-- entete-page: 342 PLRG – RAP – Budget général / Budget annexe -->
 
 La consolidation de l’APIJ sur ses process internes et ses responsabilités sociétales L’Agence a engagé une démarche très structurante dénommée « chantiers de progrès », qui vise à mobiliser l’ensemble des agents autour de chantiers transversaux destinés à rendre acteur chacun de l’amélioration des conditions de travail et de la performance collective.
 
@@ -12442,7 +12119,6 @@ En lien avec ses axes stratégiques, et indépendamment du contrat d’objectifs
 - Cartographier les risques budgétaires et comptables, et préparer la mise en place d’un comité d’audit ;
 
 <!-- p. 343 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 343 -->
 
 - Structurer la démarche de prévention des risques d’atteinte à la probité et réaliser le code de déontologie de l’APIJ ;
 
@@ -12483,7 +12159,6 @@ En pénitentiaire : 6 opérations en études préalables, 22 opérations en phas
 - Opérations suspendues : 2 opérations (CP Loos, Orléans).
 
 <!-- p. 344 -->
-<!-- entete-page: 344 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Les faits marquants 2024 à l’APIJ
 
@@ -12530,7 +12205,6 @@ En Outre Mer
 En gestion 2024, la différence constatée entre les montants programmés en LFI pour la subvention pour charges de service public (17,540 M€) et son exécution (18,032 M€) s’explique, d’une part, par l’application de la réserve de précaution et, d’autre part, par une dotation complémentaire relative à l’autorisation de recruter 9 ETP supplémentaires par redéploiement depuis la mission « Justice ». Concernant la subvention pour charges d’investissement, la différence entre la programmation en LFI (0,470 M€) et son exécution (0,444 M€) s’explique par la seule application de la réserve de précaution.
 
 <!-- p. 345 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 345 -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -12576,7 +12250,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p346-t151 pages=346 -->
 - **Titre** : TRESORERIE
@@ -12646,7 +12319,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 347 -->
 
 <!-- tableau id=p347-t298 pages=347 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12686,7 +12358,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p348-t151 pages=348 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -12712,7 +12383,6 @@ Le Groupement d’intérêt public (GIP) « Institut des études et de la recher
 L’année 2024 a permis de continuer un travail de fiabilisation du processus d’inventaire des conventions de recherche, reprises dans le logiciel de comptabilité. L’établissement d’une plateforme de gestion adaptée au suivi pluriannuel a constitué un point central des évolutions méthodologiques de l’IERDJ. Elle devrait être opérationnelle en 2025.
 
 <!-- p. 349 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 349 -->
 
 <!-- tableau id=p349-t165 pages=349 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -12736,7 +12406,6 @@ L’année 2024 a permis de continuer un travail de fiabilisation du processus d
 Les financements apportés au GIP IERDJ par le programme 310 correspondent à la subvention pour charges de service public (757 k€ en AE/CP après application de la réserve de précaution), à la subvention pour charges d’investissement (24 k€ en AE/CP après application de la réserve de précaution) et aux crédits d’intervention (transferts) nécessaires au financement des conventions de recherche (633 k€ en AE/CP après application de la réserve de précaution). Le financement en provenance du programme 185 « Diplomatie culturelle et d’influence » (11 k€ en CP) correspond à un co-financement dans le cadre d’une convention de recherche, alors que celui du programme 150 « Formations supérieures et recherche universitaire » (30 k€ en AE/CP) se rapporte à une contribution d’un membre du GIP.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -12781,7 +12450,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 351 -->
 
 <!-- tableau id=p351-t151 pages=351 -->
 - **Titre** : TRESORERIE
@@ -12841,7 +12509,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 # PROGRAMME 335 : Conseil supérieur de la magistrature
 
 <!-- p. 354 -->
-<!-- entete-page: 354 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -12868,7 +12535,6 @@ Toute proposition de nomination fait l’objet d’une circulaire de transparenc
 En 2024, le CSM a examiné 2 539 propositions de nomination du garde des Sceaux, (2 674 en 2023). Il a rendu 1 799 avis sur des propositions de nominations du garde des Sceaux au titre des transparences (1 170 pour le siège et 629 pour le parquet), et s’est prononcé sur 281 observations. Il a examiné 399 saisines complémentaires, 185 dossiers de magistrats honoraires exerçant des fonctions juridictionnelles (128 en 2023), 318 dossiers de magistrats à titre temporaire au siège (247 en 2023). Pour la première fois, suite à l’entrée en vigueur de la loi organique n° 2023-1058, la formation compétente à l’égard des magistrats du parquet a eu à connaître 23 dossiers de magistrats à titre temporaire.
 
 <!-- p. 355 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 355 -->
 
 Au titre de son pouvoir de proposition, la formation compétente à l’égard des magistrats du siège a formulé 81 propositions contre 69 l’année précédente, et auditionné 148 magistrats en 2024 pour 129 en 2023.
 
@@ -12893,7 +12559,6 @@ La loi organique n° 2023-1058 a encadré le temps de traitement des plaintes de
 Le CSM se réunit en formation plénière pour répondre aux demandes d’avis formulées par le Président de la République dans sa fonction de garant de l’indépendance de l’autorité judiciaire (art. 64 et 65, alinéa 8 de la Constitution). Il se prononce, dans la même formation, sur les questions relatives à la déontologie des magistrats, ainsi que sur toute question relative au fonctionnement de la justice dont le saisit le ministre de la justice. Il n’a pas été saisi pour avis en 2024, ni par le Président de la République, ni par le ministre de la justice. La loi organique n° 2023-1058 a confié à la formation plénière du Conseil supérieur de la magistrature le soin d’élaborer et de rendre publique une charte de déontologie des magistrats. Cet important travail, débuté en 2024, devrait aboutir dans le courant de l’année 2025.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 PLRG – RAP – Budget général / Budget annexe -->
 
 Au terme d’une réflexion approfondie de ses mandatures successives, le Conseil s’est doté, le 1er juin 2016, d’un service d’aide et de veille déontologique, dont la création avait été envisagée dès 2012. Ce service a été saisi, entre le 1er janvier et le 31 décembre 2024, de 121 demandes de la part de magistrats, soit une nouvelle hausse de 10 %, après +50 % en 2023 par rapport à 2022. En effet, ce dispositif est maintenant bien connu des auditeurs de justice et des magistrats, dans un contexte où la déontologie est de plus en plus au centre des préoccupations de l’institution judiciaire.
 
@@ -12914,7 +12579,6 @@ Le niveau d’exécution des crédits de titre 2 a atteint 3,18 M€ (+13 % par 
 Les crédits hors titre 2 alloués par la LFI 2024 ont augmenté de 31 % (2,45 M€) par rapport à la LFI 2023 (1,87 M€). Leur niveau d’exécution s’est établi à 2,10 M€, en progression de 16 % par rapport à la consommation finale 2023 (1,80 M€). Cette évolution s’explique essentiellement par la hausse importante des dépenses informatiques engagées dans le cadre de l’accélération des chantiers stratégiques de modernisation informatique du Conseil.
 
 <!-- p. 357 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 357 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -12923,7 +12587,6 @@ Les crédits hors titre 2 alloués par la LFI 2024 ont augmenté de 31 % (2,45 M
 ##### INDICATEUR 1.1 : Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- p. 358 -->
-<!-- entete-page: 358 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -12957,12 +12620,10 @@ L’un des défis majeurs auxquels se trouve confronté le CSM est en effet de c
 L’indicateur le plus pertinent pour juger de l’efficience de cette action devrait idéalement reposer sur la qualité des nominations de magistrats. Un tel outil est toutefois particulièrement difficile à construire et documenter. Aussi, l’indicateur retenu, fondé sur le délai utile d’examen des propositions de nomination, ne reflète-t-il que partiellement la mission principale du Conseil supérieur. Il s’inscrit néanmoins dans une logique de mesure de la performance, par le choix de données objectives et quantifiables. À cet égard, la mise en œuvre de la réforme de l’article 65 de la Constitution par la loi du 23 juillet 2008 de modernisation des institutions de la Cinquième République a offert au Conseil supérieur de la magistrature de nouvelles possibilités, du fait notamment de la maîtrise de son ordre du jour.
 
 <!-- p. 359 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 359 -->
 
 Les délais de traitement se sont établis à 25 jours pour la formation compétente à l’égard des magistrats du siège, et à 32 jours pour celle compétente à l’égard des magistrats du parquet. Les délais observés sont conformes à la cible pour la formation compétente à l’égard des magistrats du siège, et légèrement au-dessus pour la formation compétente à l’égard des magistrats du parquet. Conformément à ce qui avait été annoncé l’an dernier, les délais ont globalement connu une nette diminution, les membres étant désormais aguerris à l’ensemble de leurs missions après un renouvellement intégral début 2023. Pour la formation compétente à l’égard des magistrats du parquet, la non-réalisation de la cible s’explique principalement par un calendrier heurté de propositions de la part de l’exécutif en raison des changements de gouvernement. Le Conseil s’est trouvé saisi, en deux fois, de très nombreuses propositions de nomination de procureurs généraux ou de procureurs de la République, nécessitant des auditions, ce qui allonge mécaniquement le temps d’examen. Ainsi, en 2024, la formation compétente à l’égard des magistrats du parquet a procédé à l’audition de 69 magistrats proposés à un poste de procureur général, de procureur de la République, au parquet général de la Cour de cassation ou à un poste d’inspecteur général de la Justice. Enfin, le nombre global de propositions de nomination de magistrats par le garde des Sceaux demeure à un niveau particulièrement élevé. Le secrétariat général du Conseil sollicite par ailleurs, en amont de l’examen de la transparence, toutes les demandes d’évaluations actualisées, ce qui a comme avantage principal, outre de limiter les sursis à avis, d’accélérer le processus d’examen des transparences par les membres.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -13010,7 +12671,6 @@ Les délais de traitement se sont établis à 25 jours pour la formation compét
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 361 -->
 
 <!-- tableau id=p361-t136 pages=361 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -13045,7 +12705,6 @@ Les délais de traitement se sont établis à 25 jours pour la formation compét
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -13094,7 +12753,6 @@ Les délais de traitement se sont établis à 25 jours pour la formation compét
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 363 -->
 
 ## Justification au premier euro
 
@@ -13133,7 +12791,6 @@ Les crédits hors titre 2 alloués au programme 335 par la loi de finances initi
 Les crédits hors titre 2 ouverts en 2024 se sont élevés en conséquence à 1 204 122 € en AE et 2 339 645 € en CP. Les crédits de titre 2 alloués au programme 335 par la loi de finances initiale pour l’année 2024 se sont établis à 3 275 506 € en AE/CP (dont 2 684 735 € hors CAS pensions). L’annulation de 98 032 € en AE/CP dans le cadre de la loi de finances de fin de gestion, puis le décret de virement du 6 décembre 2024 allouant au programme 5 000 € complémentaires en AE/CP dans le cadre des opérations de pré liquidation de la paie de décembre, ont porté les crédits de titre 2 pour l’année 2024 à 3 182 474 € en A/CP (dont 2 635 267 € hors CAS Pensions).
 
 <!-- p. 364 -->
-<!-- entete-page: 364 PLRG – RAP – Budget général / Budget annexe -->
 
 Les crédits ouverts au programme 335 pour l’année 2024 se sont en conséquence établis à 4 386 596 € en AE et 5 522 119 € en CP (dont 547 207 € en AE/CP au titre du CAS Pensions).
 
@@ -13171,7 +12828,6 @@ La totalité de la réserve a été dégelé en fin de gestion, dont 151 030 €
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 365 -->
 
 <!-- tableau id=p365-t127 pages=365 -->
 - **Unité** : (en ETPT)
@@ -13208,7 +12864,6 @@ Le dépassement constaté sur la catégorie A « personnels d’encadrement », 
 L’exécution de schéma d’emplois pour 2024 s’établit à 2 ETP, soit un écart de +2 ETP par rapport à la LFI, stable par rapport au CRG 2. Cette exécution correspond à deux arrivées intervenues au cours du premier quadrimestre : un secrétaire général adjoint le 02/01/2024 en remplacement d’un magistrat parti en octobre 2023 ; un greffier recruté le 01/03/2024 suite au repyramidage d’un poste de C resté vacant. Ce dépassement marginal est à apprécier à l’aune du schéma d’emplois ministériel accordé en LFI 2024 et exécuté
 
 <!-- p. 366 -->
-<!-- entete-page: 366 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -13262,7 +12917,6 @@ L’exécution de schéma d’emplois pour 2024 s’établit à 2 ETP, soit un �
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 367 -->
 
 <!-- tableau id=p367-t165 pages=367 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -13309,7 +12963,6 @@ L’exécution de schéma d’emplois pour 2024 s’établit à 2 ETP, soit un �
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p368-t151 pages=368 -->
 - **Titre** : MESURES CATEGORIELLES
@@ -13331,7 +12984,6 @@ A la différence des magistrats en juridiction, la revalorisation indemnitaire d
 L’action sociale ministérielle et interministérielle est portée par le Secrétariat général. Les principaux dispositifs, montants et bénéficiaires sont présentés dans le rapport annuel de performance du programme 310 « Conduite et pilotage de la politique de la justice ».
 
 <!-- p. 369 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 369 -->
 
 ### Dépenses pluriannuelles
 
@@ -13367,7 +13019,6 @@ L’action sociale ministérielle et interministérielle est portée par le Secr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 370 -->
-<!-- entete-page: 370 PLRG – RAP – Budget général / Budget annexe -->
 
 Les restes à payer au 31 décembre 2024 s’établissent à 6 466 917 €, soit à un montant inférieur à celui constaté au 31 décembre 2023 (7 376 259 €).
 
@@ -13402,7 +13053,6 @@ La couverture des restes à payer par des crédits de paiements postérieurs à 
 - Aux paiements à réaliser dans le cadre de marchés arrivant à échéance postérieurement à l’année 2025 : 38 697 € (électricité, location de copieurs et de la machine à affranchir, téléphonie, transport de colis, entretien des véhicules). Ont été isolés pour un montant de 8 025 € les soldes sur d’anciens engagements juridiques, pour lesquels aucun paiement n’est attendu, mais dont la clôture est techniquement bloquée malgré le recours à l’AIFE.
 
 <!-- p. 371 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 371 -->
 
 ### Justification par action
 
@@ -13444,7 +13094,6 @@ Dépenses de personnel : Les dépenses de personnel du programme 335 couvrent, d
 Les emplois affectés au programme 335 correspondent aux effectifs du Secrétariat général.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 PLRG – RAP – Budget général / Budget annexe -->
 
 En termes de dépenses, l’exécuté global 2024 s’établit à 3 177 122 €, soit à un niveau inférieur de 98 385 € par rapport aux crédits de titre 2 alloués en loi de finances initiale. Cet écart s’explique principalement par :
 
@@ -13483,7 +13132,6 @@ La sous-consommation des crédits s’explique de la façon suivante :
 - Une régularisation des charges locatives de l’année 2023 en la faveur du Conseil, puis une diminution du montant de la taxe foncière suite à une négociation entre le bailleur et les services fiscaux ont entrainé une moindre dépense à hauteur de 79 813 € en AE/CP ;
 
 <!-- p. 373 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 373 -->
 
 - L’engagement pour une seule année ferme du nouveau marché de nettoyage, au lieu des deux années fermes prévues initialement afin de tenir compte de la possibilité de se raccorder à la convention UGAP en fin d’année 2025, ont entrainé une moindre dépense de 48 000 € en AE ; parallèlement, le montant de l’offre retenue dans le cadre de ce marché s’est montré inférieur aux prévisions, se traduisant par une moindre de dépense de 10 000 € en AE et 6 600 € en CP en 2024 ;
 
@@ -13508,7 +13156,6 @@ La moindre consommation s’explique essentiellement par l’abandon du projet d
 Par ailleurs, le remplacement de copieurs, dans le cadre du nouveau marché Solimp4, par des configurations légèrement inférieures à celles prévues initialement, l’absence de réparations majeures tant sur les véhicules que sur les mobiliers du Mobilier national, puis la limitation au strict nécessaire des achats de mobiliers a permis de diminuer les dépenses d’environ 11 220 € en AE et de 1 039 € en CP par rapport aux prévisions initiales.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 PLRG – RAP – Budget général / Budget annexe -->
 
 - Dépenses informatiques Les montants des crédits inscrits dans le PAP 2024 pour les dépenses informatiques s’élevaient à 238 075 € en AE et 477 967 € en CP. La consommation finale s’est établie à 284 238 € en AE et 240 014 € en CP, soit à un montant supérieur de 19 % en AE (+46 163 €) et inférieur de 50 % en CP (-237 953 €) par rapport aux prévisions inscrites dans le PAP 2024. Il est à noter que dans le cadre du PAP 2024, avait été prévue une enveloppe de 238 493 € en CP pour couvrir le paiement d’une première phase de travaux qui devait être lancée fin 2023 et qui n’avait pu être réalisée.
 
@@ -13539,6 +13186,5 @@ Les montants des crédits inscrits dans le PAP 2024 pour ces dépenses s’élev
 Les cotisations correspondent à celles versées au Réseau européen des conseils de justice (RECJ) et au Réseau francophone des conseils de la magistrature judiciaire (RFCMJ), dont le Conseil assure la présidence depuis respectivement le mois de juin et le mois de novembre 2024. Le montant payé à ce titre s’est établi à un niveau légèrement inférieur aux prévisions (11 230 € en AE/CP, contre 12 500 € prévus).
 
 <!-- p. 375 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 375 -->
 
 Les dépenses de formation correspondent essentiellement aux cours en langue anglaise des membres et secrétaires généraux adjoints en charge des questions internationales. Elles ont été inférieures de 11 380 € en AE et de 10 717 € en CP par rapport aux montants inscrits dans le PAP. En effet, un contrat ayant été mis en place en 2023 pour deux années, aucun engagement à ce titre n’a dû être réalisé en 2024. Par ailleurs, le moindre nombre de participants à ces formations (par rapport à 2023) se traduit par une diminution de la dépense en CP.

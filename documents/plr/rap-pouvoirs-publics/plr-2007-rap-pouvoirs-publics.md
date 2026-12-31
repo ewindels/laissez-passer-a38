@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -69,12 +68,10 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS Mission Pouvoirs publics 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATIONS DES CRÉDITS PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION ET ACTION
 
@@ -124,12 +121,10 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 11 -->
 
 ### RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES PLR 2007 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -142,7 +137,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 13 -->
 
 ## SÉNAT
 
@@ -158,7 +152,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES PLR 2007 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -173,7 +166,6 @@ L'utilisation de la dotation de la chaîne parlementaire et les résultats des s
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 15 -->
 
 ## INDEMNITÉS DES REPRÉSENTANTS FRANÇAIS AU PARLEMENT EUROPÉEN
 
@@ -186,12 +178,10 @@ Depuis 2007, le service des «Indemnités des représentants français au Parlem
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 17 -->
 
 ### RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLR 2007 -->
 
 ## PRÉSIDENCE DE LA RÉPUBLIQUE
 
@@ -200,7 +190,6 @@ Selon le paragraphe II de l'article 115 de la loi de finances pour 2002 (n°2001
 -à l’occasion de la loi de finances pour 2008, l’ensemble des dépenses a été consolidé dans un seul budget. Cette opération strictement neutre pour les finances de l’État s’inscrit dans la démarche de transparence promise par le Président de la République pendant la campagne présidentielle. Elle permettra en outre, pour l’avenir, de rationaliser certaines dépenses grâce à une vision claire de l’ensemble des frais engagés par l’activité présidentielle ; - à compter de 2008, conformément là encore aux engagements de campagne, le budget et la gestion de l’Élysée sont soumis au contrôle de la Cour des comptes ; - des outils internes de gestion ont été mis en place : établissement de budgets prévisionnels par service ; plafonds d’emplois par service afin de rompre avec la culture antérieure consistant à recruter des collaborateurs payés par d’autres administrations ; mise en concurrence systématique des fournisseurs ; obligation de faire précéder toute dépense au-delà d’un certain montant d’une autorisation d’engagement, afin d’assurer en amont la maîtrise des dépenses, ce qui n’était pas le cas auparavant ; mise en place d’indicateurs de gestion et d’une démarche de réduction des coûts complémentaire à la révision générale des politiques publiques ; réalisation d’un audit de l’état architectural du Palais de l’Élysée afin de mieux programmer les travaux d’entretien et de grosses réparations et de rationaliser les dépenses ; - une moralisation des dépenses a été engagée telle que le paiement des plateaux repas par les conseillers, la réduction de la documentation aux stricts besoins de l’activité professionnelle, le paiement des charges des logements de fonction par le personnel logé, la facturation de la crèche en fonction des revenus des parents etc. Ces efforts sont naturellement insuffisants pour réduire significativement les dépenses, mais ils traduisent une volonté de changement des mentalités et des comportements. Ces quatre axes de réforme ne trouveront leur pleine efficacité que progressivement. Ils n’ont pu que modestement influencer la gestion 2007, pour des raisons qui tiennent à la fois à la date d’installation du nouveau Président de la République et aux délais nécessaires à leur mise en place. Ils n’en ont pas moins produit, d’ores et déjà, des résultats certains. Les crédits inscrits pour 2007 en loi de finances initiale et en loi de finances rectificative du 25 décembre 2007 pour la mission "Pouvoirs publics" se sont montés à 34 283 605 €. Au regard de cette dotation, les dépenses de la Présidence de la République se sont élevées à 35 111 130 €. Comme prévu, le financement des dépenses de la Présidence de la République a été complété par des recettes propres (285 776 €) et la reprise des résultats 2005 (135 383 €) et 2006 (412 787 €). Au total, le résultat de l'année 2007 s’élève à 6 421 €.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 19 -->
 
 <!-- tableau id=p019-t143 pages=19 -->
 - **Titre** : Les dépenses -par grandes catégories- se répartissent de la façon suivante :
@@ -223,7 +212,6 @@ Selon le paragraphe II de l'article 115 de la loi de finances pour 2002 (n°2001
 La structure des achats reste globalement la même d'une année sur l'autre, l’intendance étant le poste le plus important. Des mesures ont été prises pour en limiter les coûts. Ainsi, les mises en concurrence des fournisseurs sont devenues systématiques (traiteurs, achats divers) et des négociations sur les taux de remise ont été conduites dès le second semestre 2007. Certains coûts ont été significativement réduits (- 44 % sur les vins, - 17 % sur les fleurs) malgré une augmentation de 35 % de l’activité du service de l’intendance au cours du second semestre pour les besoins de l’action du Président de la République. S'agissant du deuxième poste de dépenses sur ce type de charges, l'évolution des fluides est largement liée, d’une part, à la variation du prix de l'essence, d'autre part, à une très nette intensification du fonctionnement du parc automobile sur la seconde partie de l'année, elle-même liée à l’augmentation nette de l’activité de la Présidence (448 000 kms supplémentaires parcourus en 2007). Les mesures engagées pour réduire les dépenses d’énergie, qu’il s’agisse des dépenses d’éclairage et de chauffage ou qu’il s’agisse du choix des véhicules du parc automobile, ont toutefois permis de limiter la progression de ces dépenses. Un contrat passé avec EDF permet ainsi de suivre en permanence la consommation électrique et d'identifier les causes de toute variation importante. Diverses mesures ont été prises pour limiter l'incidence du nombre croissant d'appareils et d'équipements consommateurs d'électricité : acquisition de matériels et d'ampoules à basse consommation, plus chers mais à la durée de vie plus longue et moins consommateurs d'énergie, arrêt des achats de lampadaires halogène, renouvellement des onduleurs électriques en favorisant le matériel le moins consommateur d’énergie. Chaque fois que cela est possible, notamment à l'occasion d'un changement d'équipement, l'utilisation du gaz par rapport au fuel est privilégiée. Quand il subsiste, le fuel acheté est à basse teneur en soufre (moins polluant). 51 % des véhicules fonctionnent au gazole biocarburant, dont notamment les deux véhicules du Président de la République. Lors du renouvellement des véhicules, le choix est guidé par des priorités relatives au respect de l'environnement : acquisition de véhicules électriques, choix systématique de véhicules de gamme inférieure, suivi de la réduction du rejet de CO2 dans l'atmosphère (9,4 % en moins en 2007 par rapport à 2006).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLR 2007 -->
 
 De manière générale, les pratiques visant à la sauvegarde de l’environnement ont été accentuées en 2007 : tri sélectif des déchets, achat de papier recyclé, choix de produits non polluants écolabellisés, utilisation de biocarburants. Le coût de revient des "présents diplomatiques" a pour sa part baissé de 40 à 60 % au cours du second semestre après négociations auprès des fournisseurs. Les stocks ont fait l’objet pour la première fois d’un inventaire et tout ce qui pouvait être revalorisé sous une forme ou une autre l’a été. La part des services extérieurs dans les charges des services reste stable (près de 60 %). Ces charges regroupent les dépenses informatiques et de télécommunications, les prestations d’entretien et de maintenance des biens, les dépenses de location immobilière, les prestations diverses (documentation, assurances, frais postaux …). Le changement d’équipe à la Présidence s’est traduit par un recours beaucoup plus développé aux technologies informatiques et bureautiques et a entraîné un renforcement des moyens engagés, adapté à une activité très forte des collaborateurs du Président (permanences sur le site le week-end, besoins induits par les voyages officiels dont le nombre a été multiplié par trois). Ces modifications ont été accompagnées de mesures de modernisation dans la gestion de ces moyens et des systèmes d’information de la Présidence, permettant un meilleur contrôle des moyens déployés. Les premiers résultats se sont rapidement concrétisés, le coût global des consommables informatiques a pu être réduit de 6 %. Les autres charges relatives aux services extérieurs concernent l'entretien courant des locaux, le blanchissage, l’entretien du parc automobile, ainsi que le fonctionnement des différents services (frais d'assurance, frais postaux …). La mise en concurrence des prestataires extérieurs a permis d'obtenir d'ores et déjà des résultats, comme la réduction de 20 % du coût de l'Arbre de Noël et de 5 % de celui de la Garden party du 14 juillet.
 
@@ -232,7 +220,6 @@ De manière générale, les pratiques visant à la sauvegarde de l’environneme
 0,544 M€ ont été consacrés à la réfection et à l’aménagement de différents locaux, dans le domaine de la sécurité des sites notamment. De même, il a été procédé à l’installation de nouveaux équipements d’extraction dans les cuisines, ainsi qu’à des travaux de vitrerie et de mise en conformité électrique. 0,6 M€ ont permis par ailleurs l’installation d’une messagerie interne adaptée à l’activité de la nouvelle équipe. Des terminaux nomades et des ordinateurs portables sécurisés, permettant aux utilisateurs autorisés d'accéder au réseau de la Présidence depuis l'extérieur, notamment lors de leurs déplacements, ont été également mis en place. Le parc automobile a connu pour sa part un renouvellement habituel. 2 - La dotation du Président de la République s’est élevée à 130 638 € y compris les charges sociales. Conformément aux conclusions des travaux du comité de réflexion et de proposition sur la modernisation et le rééquilibrage des institutions, la loi de finances pour 2008 a aligné les modalités de rémunération du Président de la République sur celles du Premier ministre, et prévu une interdiction de cumul avec tout autre pension ou indemnité. 3 - Les dépenses de personnel (16 227 948 €) représentent 46,22 % du budget de la Présidence de la République. Au 1er octobre 2007, il est rappelé que les effectifs globaux de la Présidence de la République s'établissaient à 1 045 personnes (674 personnels civils et 371 personnels de statut militaire), dont 860 mis à disposition par les administrations de l’État. Les personnels nouveaux ont été principalement affectés dans les services de sécurité, dans les secrétariats et à la correspondance présidentielle (dont le nombre de courriers reçus a augmenté de 100 %), ou sont venus renforcer les équipes chargées d’organiser et d’accompagner les déplacements du Président de la République. Les dépenses de personnel comprennent les rémunérations des 117 personnels contractuels, ainsi que celles des personnels employés à l'occasion de manifestations ou de réceptions officielles. Elles intègrent le remboursement des salaires versés aux 68 personnes mises à disposition de la Présidence de la République pour lesquelles des conventions ont été conclues avec divers organismes (La Poste, France Telecom, l'Assistance Publique-Hôpitaux de Paris, la Ville de Paris, ...). Figurent aussi dans ce poste de dépenses les indemnités pour sujétions particulières des personnels mis à disposition de la Présidence, ainsi que les charges à caractère social et la rémunération des heures supplémentaires, qui ont augmenté du fait de l’accroissement de l’activité présidentielle. 4 - Les charges relatives aux impôts et taxes ont baissé en raison du plein effet en 2007 de l'exonération de taxe sur les salaires reconnue à la Présidence de la République au cours de l’année 2006. Elles concernent les taxes communales et les taxes sur les bureaux et sur les logements vacants. 5 - Les charges exceptionnelles (211 365 €) représentent 0,6 % du montant total des dépenses. Elles sont essentiellement consacrées à des aides financières accordées, au nom de la Présidence de la République, à des personnes en difficulté financière sur rapport des services sociaux locaux. Elles concernent également, pour une part plus modeste, les concours apportés par la Présidence de la République aux œuvres sociales des écoles militaires et à des fondations reconnues d'utilité publique. RESSOURCES
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 21 -->
 
 Les ressources s'élèvent à 285 776 € et correspondent essentiellement aux participations parentales au fonctionnement de la crèche, au remboursement des repas par la Garde républicaine, ainsi qu'aux intérêts du compte de dépôt de fonds au Trésor. Il est rappelé que ce compte chèques est exclusivement affecté à l’exécution financière de l’ensemble des opérations de la Présidence de la République (les intérêts venant en déduction des besoins de financement de la Présidence). DOTATION 2007 : PRÉVISION ET EXÉCUTION
 
@@ -260,7 +247,6 @@ Les ressources s'élèvent à 285 776 € et correspondent essentiellement aux p
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLR 2007 -->
 
 ## CONSEIL CONSTITUTIONNEL
 
@@ -291,7 +277,6 @@ Le budget initial était de 1.010.000,00 € Les dépenses se sont élevées à 
 Un excédent de 46.358,80 € est dégagé : il résulte de missions qui n’ont pu être honorées, compte tenu des élections (présidentielle et législatives) et de l’indisponibilité des membres. Ces déplacements seront reportés, dans la mesure du possible, sur l’exercice 2008.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 23 -->
 
 a) Relations Extérieures
 
@@ -322,7 +307,6 @@ Le budget initial était de 1.239.500,00 € Les dépenses se sont élevées à 
 Un déficit de 106.560,39 € est constaté. Il résulte d’une charge nouvelle non inscrite au budget prévisionnel.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLR 2007 -->
 
 En effet, la loi n° 2003-775 du 21 août 2003 met fin à l’exonération de la contribution complémentaire appliquée jusqu’à présent pour les fonctionnaires détachés dans des emplois ne conduisant pas à pension du régime des pensions civiles de l’État. L’article 63 de la loi précitée modifie l’article L61 du code des pensions civiles et instaure une contribution employeur à la charge de l’État, à compter du 1er  janvier 2006. Trois ministères (Culture - Éducation nationale et Défense) dont des personnels sont en position de détachement auprès du Conseil constitutionnel, ont émis les titres de perception correspondants pour un montant de 124.733,67 € au titre des années 2006 et 2007.
 
@@ -363,7 +347,6 @@ Recettes diverses 99 383
 Solde général global 141 963
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 25 -->
 
 ## COUR DE JUSTICE DE LA RÉPUBLIQUE
 

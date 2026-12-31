@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Justice
 
@@ -51,7 +50,6 @@ errata: []
 ###### 2,6 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 1
 
@@ -64,19 +62,16 @@ errata: []
 - Agence pour l’immobilier de la justice
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Comptes de commerce :
 
 ###### Compte 909 – Régie industrielle des établissements pénitentiaires
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 7 -->
 
 ###### Compte 912 – Cantine et travail des détenus dans le cadre pénitentiaire
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -93,7 +88,6 @@ L’exécution des crédits est également en hausse, avec 8 042 M€ de crédit
 [^1]: 1 Le plafond d'autorisation des emplois rémunérés par l'Etat pour 2016, exprimé en équivalents temps plein travaillé (ETPT), progresse de 2,6 % (+ 2 047 ETPT) par rapport à 2015. Il représente 4,2 % du plafond d’emplois de l’Etat. 2 Exactement, 2,05 % des AE et 1,97 % des CP du BG, et seulement 1 % des CP HT2. 3 Décret n° 2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d'avance 4 99 % des CP T2 et 97 % des CP HT2, mais seulement 78 % des AE HT2 de la mission. 5 De l’ordre de 225 M€ pour la gestion publique et 310 M€ pour la gestion déléguée. 6 Hors ressources extra-budgétaires.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 11 -->
 
 #### Les principales observations
 
@@ -114,7 +108,6 @@ La Cour avait formulé, au titre de 2015, les trois recommandations suivantes, t
 [^7]: 7 En 2016, la Cour a ainsi formulé des recommandations à l’occasion de contrôles qui, outre celui de l’exécution budgétaire annuelle, ont porté sur la gestion et le financement de l'aide juridictionnelle et des autres interventions de l'avocat, sur la rémunération des personnes détenues, sur l'agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC), sur les modalités d’exécution des peines, sur la prise en charge et le suivi, par l'administration pénitentiaire, des majeurs condamnés ou sur la rémunération des personnes détenues (cf. infra).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### Les recommandations formulées au titre de la gestion 2016
 
@@ -137,7 +130,6 @@ Présenter l’AGRASC parmi les opérateurs du ministère de la justice dans les
 Rendre compte de manière transverse et détaillée dans les rapports annuels de performance de l’emploi des crédits ouverts à la mission Justice au titre des plans de lutte antiterroriste et anti-radicalisation.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 13 -->
 
 ## Sommaire
 
@@ -164,7 +156,6 @@ Introduction ...................................................................
 [^5]: 5 LES RECOMMANDATIONS DE LA COUR ....................................... 68
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -185,7 +176,6 @@ L’année 2016 confirme et accentue la tendance à la hausse des crédits ouver
 [^8]: 8 Près de 267 M€ d’abondement ont été présenté par le Gouvernement par amendement n° II-240 du 25 novembre 2015.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 15 -->
 
 # 1 L’EXÉCUTION DE LA DÉPENSE
 
@@ -217,7 +207,6 @@ Le programme 166 – Justice judiciaire a bénéficié d’une mesure de périm�
 [^9]: 9 cf. infra paragraphe 2.2 « Les dépenses de fonctionnement de l’Etat ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par ailleurs, la mission a budgétisé 0,5 M€ de mesure de périmètre pour compenser le paiement du nouveau loyer budgétaire de la cour d’appel de Papeete.
 
@@ -238,7 +227,6 @@ Les dépenses de la mission Justice connaissent une progression tendancielle ent
 [^10]: 10 C’est-à-dire intégrés dans le montant de la loi de finances, à l’inverse des transferts en cours de gestion. 11 Toutefois, les alternatives aux extractions judiciaires pourraient aussi être développées, en privilégiant notamment les auditions des détenus par visio-conférence.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 17 -->
 
 A ces mesures s’ajoutent surtout le financement des deux plans de lutte contre le terrorisme (PLAT) dont les actions s’échelonnent, à ce stade, de 2015 à 2017. Ces crédits financent à la fois des actions ponctuelles (ex. : le renforcement de la sécurité passive d’un bâtiment) et n’ont pas vocation à être rouverts l’année suivante, et des mesures structurelles ou de long terme (ex. : le recrutement de magistrats dédiés à la lutte antiterroriste), dont le montant doit être intégré en loi de finances. La répartition des crédits entre ceux qui sont ponctuels (non reconductibles) ou pérennes n’est pas connue.
 
@@ -266,7 +254,6 @@ Le tableau n° 2 récapitule les ouvertures de crédits votées lors de la discu
 De fait, ces financements n’étaient pas prévus dans le projet de loi de finances pour 2016 et ni leur détail ni leur justification ne figurent dans le projet annuel de performance de chaque programme. Ces financements ont néanmoins fait l’objet, au premier bimestre 2016, d’une répartition plus ou moins fine au sein de chaque programme, à l’occasion de la programmation budgétaire annuelle de leurs crédits hors titre 2, effectuée en application du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP)12. Cette programmation, qui doit être réalisée activité par activité13, n’est malheureusement présentée que par action (ou brique budgétaire), soit à un degré de détail bien moindre et uniquement en hors titre 2. La répartition de ces mesures, effectuée par les responsables de programme, est récapitulée ci-dessous :
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t298 pages=18 -->
 - **Titre** : Tableau n° 3 :  Programmation par action ou brique des crédits HT2 ouverts au titre du Plan de lutte anti-terroriste n° 2
@@ -303,7 +290,6 @@ De fait, ces financements n’étaient pas prévus dans le projet de loi de fina
 [^12]: 12 cf. articles 66 et 93 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. 13 Conformément à l’arrêté du 17 décembre 2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire du ministère de la justice pris en application de l'article 105 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 19 -->
 
 Au total, l’ensemble des crédits mis à la disposition du ministère de la justice pour la lutte anti-terroriste (volet 2016 du PLAT 1 et PLAT 2), en incluant les crédits non utilisés en 2015 et reportés en 2016, tous titres confondus, sont comptabilisés dans les tableaux suivants, pour un montant total de plus de 307 M€ en AE et 241 M€ de CP. Certains emplois spécifiques font l’objet de développement dans les paragraphes infra, et la répartition fine de la destination de ces crédits en 2016, par programme et par titre, est détaillée dans l’annexe 1.
 
@@ -336,7 +322,6 @@ Les tableaux ci-dessous comprennent également le montant et le taux de consomma
 [^14]: 14 Les informations sur la consommation des crédits PLAT 1 et 2 n’ont été transmises que très tardivement, sans qu’il soit possible à la Cour d’en instruire les sous-jacents.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t211 pages=20 -->
 - **Titre** : Tableau n° 5 : Montant total des CP contre le terrorisme, ouverts et consommés
@@ -375,7 +360,6 @@ déploiement généralisé du Portail Chorus Pro ;
 [^15]: 15 cf. le « jaune budgétaire : Revue de dépenses » annexé au projet de loi de finances pour 2016.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 21 -->
 
 ola mise en œuvre la plateforme nationale des interceptions
 
@@ -408,7 +392,6 @@ La budgétisation en AE = CP du financement et du fonctionnement des partenariat
 [^16]: 16 En application des préconisations du rapport rendu en avril 2015 par l'Inspection générale des services judiciaires (IGSJ) et le Contrôle général économique et financier (CGEFi) dans le cadre de la revue des dépenses de frais de justice. 17 Selon un arbitrage interministériel rendu par le cabinet du Premier ministre le 10 septembre 2015, cf. infra.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le non-respect des règles de comptabilisation en AE/CP peut également être soulignée de manière globale sur certaines actions. Ainsi, les dépenses hors titre 2 de l’action 10 Action Sociale du programme 310 – Conduite et pilotage de la politique de la justice sont strictement budgétisées, chaque année, en AE = CP (pour 22,30 M€ en 2016). Or, les plus importantes de ces dépenses portent sur des marchés pluriannuels (Chèques-emploi services, restauration, réservation de crèches, etc.) qui peuvent parfois durer plus de dix ans (ex. : réservation de logements). Ces marchés nécessitent un engagement de la totalité du montant prévisionnel du marché au moment de sa notification. Les crédits devraient donc être budgétisés avec des montants d’AE différents des montants de CP, et leur engagement strictement contrôlé sur ce point.
 
@@ -419,7 +402,6 @@ Toutefois, il est nécessaire de noter l’effort entrepris en 2016 par le contr
 [^18]: 18 Fixées par arrêté du 16 juillet 2014 relatif aux règles de la comptabilité budgétaire pris en application de l'article 54 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, portant recueil des règles de comptabilité budgétaire. 19 Qui est très claire sur ce point : « L'autorisation d'engagement afférente aux opérations menées en partenariat pour lesquelles l'Etat confie à un tiers une mission globale relative au financement d'investissements ainsi qu'à leur réalisation, leur maintenance, leur exploitation ou leur gestion couvre, dès l'année où le contrat est conclu, la totalité de l'engagement juridique. »
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 23 -->
 
 ### 1.2 La gestion des crédits
 
@@ -460,7 +442,6 @@ La réserve initiale au titre de l’article 51 de la LOLF portée sur les créd
 [^20]: 20 Le taux de mise en réserve en 2016 est de 8 % sur les crédits limitatifs hors titre 2 (sauf exceptions et modulations dues à la part de la masse salariale dans les subventions pour charge de service public aux opérateurs) et de 0,5 % sur les crédits de titre 2.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - De même, le directeur de la protection judiciaire de la jeunesse a modulé, à hauteur de 0,3 M€, le taux de mise en réserve entre les briques budgétaires « intervention » et « secteur public hors immobilier ». La modulation joue ici le rôle de correction de la budgétisation initiale.
 
@@ -471,7 +452,6 @@ Enfin, les emplois de chaque programme connaissent également un « gel » équi
 [^21]: 21 Cependant, en 2017, les crédits « accès au droit et médiation familiale » sont soumis à la réserve de précaution, évitant ainsi de majorer celle de l’aide aux victimes. 22 Les crédits d’action sociale connaissent une sous-exécution de 8 % en moyenne sur les cinq dernières années (2011-2015).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 25 -->
 
 ###### Graphique n° 1 : L’utilisation de la réserve
 
@@ -486,7 +466,6 @@ Un seul virement a eu lieu en 2016, afin d’ajuster les crédits aux besoins, �
 [^23]: 23 Décret n° 2016-1667 du 5 décembre 2016 portant virement de crédits.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 1.2.3 Les reports
 
@@ -499,7 +478,6 @@ Il convient d’observer que, sur 643 M€ reportées hors fonds de concours, 54
 [^24]: 24 Cf. rapport relatif au décret n° 2016-1667 du 5 décembre 2016 portant virement de crédits (JORF n°0283 du 6 décembre 2016). 25 Ce report constituait 8,7 % du report total d’AE HT2 du budget général alors même que les AE HT2 de la mission Justice n’en représentaient que 1,5 %. 26 Source : réponse à la question 61 du questionnaire. Parmi ce montant, figure notamment 45,7 M€ d’AE affectées pour l’opération du site historique de l’Ile de la Cité. 27 Sous réserve du respect des règles d’affectation et dans les limites fixées par l’article 158 du décret n° 2012-1246 du 7 novembre 2012 dit GBCP.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 27 -->
 
 ###### Graphique n° 2 : Evolution des reports d’AE N-1 sur N (en M€)
 
@@ -518,7 +496,6 @@ En CP, 54 M€ de reports « entrants » (58 M€ fonds de concours inclus) ont 
 [^28]: 28 Notamment des opérations de construction ou de rénovation de centres pénitentiaires (programme 3200) et de palais de justice, ainsi qu’au titre des PLAT 1 et 2 (sécurisation des sites immobiliers et des systèmes d’information). 29 Notamment le « 08 Victimes », des dépenses ACOSS, des frais de justice, des retards dans des opérations immobilières de l’administration pénitentiaire et de la justice judiciaire, etc.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 14 M€ de crédits ont été rétablis en 201630, majoritairement au profit du programme 107 – Administration pénitentiaire dont la consommation des crédits est diminuée de 4 M€ en T2 et autant en hors T2 en raison, notamment, du remboursement de personnel mis à disposition (dont des remboursements de la part du compte de commerce n° 909).
 
@@ -539,7 +516,6 @@ Au total, le cumul de ces modifications (positives et négatives) traduit un éc
 [^30]: 30 Source : Chorus, restitution Inf-BUD 41. 31 Décrets n° 2016-674 du 25 mai 2016, n° 2016-1100 du 11 août 2016, n° 2016-1301 du 3 octobre 2016, n° 2016-1379 du 12 octobre 2016 et n° 2016-1653 du 2 décembre 2016. 32 Il s’agit du financement des dépenses de recrutement des apprentis, de la direction des achats de l’Etat et des plateformes régionales d’achat, du dispositif en faveur des mineurs non accompagnés et du remboursement de la rémunération des délégués du préfet. 33 Cette somme correspond à l’estimation de la charge financière liée à la prolongation jusqu’au 1er juin 2017 du dispositif d’indemnisation des mineurs licenciés pour faits de grève en 1948 et 1952.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 29 -->
 
 <!-- tableau id=p029-t261 pages=29 -->
 - **Titre** : Tableau n° 7 :  Ouvertures et annulations de crédits (comparaison 2016/2015 en M€)
@@ -575,7 +551,6 @@ Qu’elle soit à périmètre constant ou courant, l’exécution des crédits d
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### 1.3.2 Le respect des normes de dépense
 
@@ -609,7 +584,6 @@ Outre les dotations budgétaires, la mission Justice comporte également des res
 [^34]: 34 cf. article 13 de la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019, montant hors contribution au compte d'affectation spéciale « Pensions ». 35 Objectif fixé à 5,1 Md€ pour l’année 2016 pour l’Etat et ses agences (hors charge de la dette, pensions, concours aux collectivités territoriales et à l’Union européenne). 36 cf. paragraphe 2.3 infra sur les dépenses d’intervention.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 31 -->
 
 - droit de timbre qui alimente le fonds d’indemnisation des avoués (FIDA) à hauteur de 34 M€ en 2016 ;
 
@@ -642,7 +616,6 @@ L’augmentation des reports de CP est important (+14 %) ; elle a permis de couv
 Si le montant global des reports en CP est inférieur à 2 % des crédits ouverts HT2 de la mission Justice dans sa globalité, donc en-deçà du seuil de 3 % imposé par l’article 15-II de la LOLF, ce n’est pas le cas pour deux programmes pris isolément : les programmes 310 - Conduite et pilotage de la politique de la justice et 335 - Conseil supérieur de la magistrature. Aussi, conformément aux dispositions organiques (« ce plafond [de 3 %] peut être majoré par une disposition de loi de finances »), précisées par le recueil des règles de comptabilité budgétaire37, l’article 66 de la LFI pour 2016 a été nécessaire pour autoriser ces dépassements.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t250 pages=32 -->
 - **Titre** : Tableau n° 11 : Montant des reports de CP HT2 sur 2016 par programme
@@ -667,7 +640,6 @@ Avec raison, le ministère de la justice suit également des charges qu’il qua
 [^37]: 37 Cf. Partie 2, § 3.1.2 : « Les crédits de paiement disponibles sur le hors titre 2 peuvent être reportés dans la limité de 3 % des crédits inscrits en loi de finances initiale sur le hors titre 2. Pour les programmes le nécessitant, en raison notamment de décalage de projets pluriannuels, il peut être dérogé à cette limite par un article en loi de finances initiale de l’exercice sur lequel les crédits seront reportés. » 38 L’équivalent en droit budgétaire correspond aux « dépenses obligatoires », définies à l’article 95 du décret GBCP. Il s’agit d’une notion similaire mais dont le périmètre ne recoupe pas complètement celui des charges à payer, et l’adoption d’une même et unique notion en comptabilités budgétaire et générale est à rechercher. 39 En raison des délais actuels de production des charges à payer, le ministère n’a pu donner leur montant que très tardivement, sans que la Cour ne puisse instruire leurs conséquences ni surtout leur évolution au regard des charges à payer de fin 2015.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 33 -->
 
 ##### 1.4.2 La soutenabilité budgétaire à moyen terme
 
@@ -682,7 +654,6 @@ Les restes à payer correspondent globalement aux AE engagées moins les CP déj
 ###### Graphique n° 3 : Répartition et tendanciel des restes à payer (2012 à 2016)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Source : Rapports annuels de performance 2012 à 2015 et PAP 2016
 
@@ -697,7 +668,6 @@ Les reports d’AE de 2015 sur 2016 sont en nette diminution (- 28 %) par rappor
 [^40]: 40 Le bon suivi de la consommation des AE affectées dans les tranches fonctionnelles de Chorus conditionne la fiabilité des montants des restes à payer. Concernant le programme 107, le contrôleur budgétaire et comptable ministériel a invité début 2016 (source : Avis sur la soutenabilité en 2016 sur la programmation budgétaire du programme 107 – Administration pénitentiaire n° DCB/2016/34 du 3 mars 2016), son responsable à améliorer ce suivi en « nettoyant » les données disponibles. Le PAP pour 2017 annonce que, par ce simple travail de nettoyage, les restes à payer à fin 2016 auraient été diminués de 200 M€. Les efforts d’un meilleur suivi des tranches fonctionnelles par l’ensemble des responsables de programmes concernés sont à poursuivre. 41 Pour les investissements contractualisés en PPP, le reste à payer s’échelonne jusqu’en 2042 ; source : PAP pour 2017. 42 cf. supra le paragraphe 1.1.2 La budgétisation des AE et des CP : une critique récurrente.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 35 -->
 
 ###### Tableau n° 12 : Evolution des reports d’AE entre 2015 et 2016
 
@@ -708,7 +678,6 @@ Report AE de l’année n-1 sur l’année n (FdC inclus).
 Source : Arrêtés de report 2015 et 2016
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DÉPENSE
 
@@ -740,7 +709,6 @@ L’augmentation du plafond des autorisations d’emplois ne signifie pas pour a
 [^43]: 43 Soit 4,22 % du « plafond d’autorisation des emplois rémunérés par l’Etat, exprimé en équivalents temps plein travaillé, fixé au nombre de 1 919 744 » par l’article 57 de la LFI 2016. 44 en progrès par rapport à 2015 où l’écart était de - 1 559 ETPT.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 37 -->
 
 ###### Graphique n° 4 : Plafond et consommation des autorisations d’emploi (en ETPT)
 
@@ -751,7 +719,6 @@ Source : Cour des comptes selon les LFI, DPGECP et RAP pour 2014 à 2016.
 Le schéma d’emplois 2016 pour l’ensemble de la mission permet une très forte hausse de 2 225 ETP ; son exécution a même été au-delà, avec une réalisation de + 2 377 ETP. Toutefois, cette exécution globale peut révéler certaines difficultés par programme et surtout par catégorie. Le programme 107 – Administration pénitentiaire est celui qui porte le plus grand nombre d’emplois : 38 074 ETPT ouverts en LFI, soit 47 % de la mission (40 % pour le programme 166 – Justice judiciaire). Bien qu’il ait globalement sur-exécuté son schéma d’emplois de 84 ETP en 2016, la catégorie des surveillants pénitentiaires est sous-exécutée de 375 ETP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t211 pages=38 -->
 - **Titre** : Tableau n° 14 :  Ecart entre schéma d’emplois et exécution, par catégorie (en ETP)
@@ -782,7 +749,6 @@ Cette concurrence profite aux recruteurs les plus attractifs ; elle est vive sur
 [^45]: 45 Il passe ainsi de 262 à 462, soit de 1,8 à 2,8 % du nombre d’agents en activité.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 39 -->
 
 2.1.2.2 Le programme 166 pour la justice judiciaire a également gagné des ouvertures d’emplois.
 
@@ -799,7 +765,6 @@ Les programmes 166 - Justice judiciaire et 107 - Administration pénitentiaire d
 [^46]: 46 Au 31 décembre 2016, il était compté 7 996 magistrats en activité plus 87 magistrats maintenus en activité en surnombre. (source : ministère de la justice). 47 Le rattrapage inverse (moins de greffiers et plus de cat. C) est prévu au schéma d’emplois 2017. 48 Sur un budget T2 LFI de 5 074 505 046 €, 5 021 643 759 € ont été exécutés à fin 2016, soit 98,96 % des crédits ouverts. 49 Décrets d’avance (dont le PLAT 1) et d’annulation, transferts, reports, LFR, etc.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : Exécution des crédits de la mission Justice (en M€)
 
@@ -810,7 +775,6 @@ Pour ces deux programmes, la masse salariale aura augmenté au regard des emploi
 [^50]: 50 Tout en majorant de 6 M€ celle de la protection judiciaire de la jeunesse. 51 Le détail et l’explication de ces mouvements ont été donnés supra (cf. § 1.2.5 les transferts en gestion). 52 cf. décret n°2015-1273 du 13 octobre 2015, créant un statut d'emploi de greffiers fonctionnels et de directeurs fonctionnels, dont l’indice terminal atteint la hors échelle, lettre B bis.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 41 -->
 
 Enfin, le programme 182 – Protection judiciaire de la jeunesse connait également une hausse de sa masse salariale, due à l’augmentation de ses emplois (75 recrutements supplémentaires) mais également à la revalorisation catégorielle des éducateurs dont le « nouvel espace statutaire » pour un coût de 3,5 M€. Le repyramidage des emplois de C en B, et de B en A, au sein du programme 310 - Conduite et pilotage de la politique de la justice connait un impact plus limité en raison des difficultés du secrétariat général à pourvoir certains postes ouverts et à en limiter le turn-over.
 
@@ -835,7 +799,6 @@ Les crédits de titre 3 représentent plus d’un quart des crédits de la missi
 [^53]: 53 Le repyramidage des catégories C en greffiers a également un coût, évalué en année pleine à 0,8 M€. 54 Respectivement 25,9 % et 68 % des crédits totaux et des crédits HT2 ouverts en LFI 2016. 55 Dont 109 M€ de subventions pour charges de service public, soit 5 % du titre 3. 56 La forte hausse de ces crédits LFI 2016 par rapport aux crédits LFI 2015 doit être atténuée en partie par les crédits supplémentaires ouverts en gestion 2015, qui expliquent par ailleurs la surconsommation apparente de 18 M€ cette année-là, dans le tableau n° 14.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Près de la moitié (46 %) des dépenses de fonctionnement est imputée au programme 166 – Justice judiciaire, en raison principalement des dépenses de frais de justice, qui représentent plus de la moitié des dépenses HT2 du programme (immobilier inclus). Les frais de justice ne constituent pas une action au sens LOLF, et donc ne sont pas identifiés comme tels dans les lois de finances, mais ils sont suivis budgétairement dans le cadre d’une « brique de budgétisation » ainsi que dans le référentiel de programmation par activité.
 
@@ -848,7 +811,6 @@ La médecine légale est un autre poste de dépenses important, avec un tendanci
 [^57]: 57 cf. supra paragraphe 1.1.1.4 « les économies attendues ». 58 Par décret n° 2016-479 du 18 avril 2016 relatif au traitement des états et mémoires des frais de justice, les frais de location de coffre dans les juridictions sont désormais exclus de la catégorie des frais de justice. Leur périmètre avait déjà été sensiblement diminué par le n° 2013-770 du 26 août 2013 relatif aux frais de justice, qui écartait les frais d’affranchissement, les frais de transports des pièces à conviction et les frais de déplacement des magistrats et des greffiers. 59 Dernier chiffre connu pour 2016, arrêté au 20 septembre à l’occasion des comptes-rendus de gestion n° 2. 60 Voir Cour des comptes. « Les frais de justice depuis 2011 : communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale ». Septembre 2014. Voir également la « Revue des dépenses sur les frais de justice », avril 2015, mission partenariale IGSJ et CGEFI (op. cité). 61 Cf. infra paragraphe 2.4 « Les dépenses d’investissement ». La suppression du système de transmission des interceptions judiciaires (STIJ), auquel la PNIJ a vocation à succéder, a été reportée, à ce stade, à fin 2017 par décret n° 2016-1852 du 23 décembre 2016 modifiant le décret n° 2014-1162 du 9 octobre 2014 relatif à la création de la plateforme nationale des interceptions judiciaires. 62 Cour des comptes. Référé, Les interceptions judiciaires et la plateforme nationale des interceptions judiciaires. 18 février 2016, 10 p., disponible sur www.ccomptes.fr
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 43 -->
 
 (38 M€ en programmation) génère un report de charges en augmentation constante63. Les économies arbitrées par le cabinet du Premier ministre en septembre 2015 n’ont pas été atteintes car le nouveau schéma de la médecine légale a été suspendu dans l’attente de la mise en œuvre des conclusions du rapport de la Mission interministérielle d'évaluation de l'organisation de la médecine légale en Ile-de-France, rendu à l’été 2016.
 
@@ -861,7 +823,6 @@ Enfin, la hausse des frais de justice en 2016 s’explique par l’ouverture de 
 [^63]: 63 Source : Avis sur la soutenabilité de la programmation budgétaire du programme 166. 64 Par le décret n° 2015-1869 du 30 décembre 2015 relatif à l'affiliation au régime général de sécurité sociale des personnes participant de façon occasionnelle à des missions de service public. 65 Par le décret n° 2016-744 du 2 juin 2016 modifiant le décret n° 2015-1869 du 30 décembre 2015, qui codifie la liste des professions concernées à l’article D. 311-1 du code de la sécurité sociale. 66 Par ailleurs, dans son rapport 2014 : « Les frais de justice depuis 2011 », op. cité, la Cour avait souligné la nécessité d’établir un délai de forclusion pour le dépôt des mémoires de frais de justice. Le ministère, qui partage cette recommandation, est invité à porter au plus tôt un article législatif en ce sens. 67 cf. Cour des comptes : « Les crédits du budget de l’Etat ouverts par décret d’avance » ; déc. 2016.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### 2.3 Les dépenses d’intervention : un montant en baisse, mais moins que n’augmentent les taxes affectées
 
@@ -876,7 +837,6 @@ Les dépenses d’intervention de la mission Justice atteignent 444 M€ en CP, 
 [^68]: 68 Source : ministère de la justice, réponse à la question 6 : « le retard pris dans la définition des besoins concernant les logiciels du parquet anti-terroriste d’une part et Cassiopée (mesure relative au renforcement en moyens technologiques et informatique) d’autre part a nécessité un report de financement. » 69 Selon le périmètre de calcul retenu en fin 2016, les restes à payer (avec 37,5 M€) diminuent de près de moitié et les dépenses obligatoires (« CAP automatiques » plus « dettes fournisseurs ») chutent de 60 % (26,8 M€ en 2016 contre 64 M€ fin 2015).
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 45 -->
 
 En effet, les deux principales dépenses de titre 6 de la mission Justice concernent l’aide juridictionnelle, à hauteur de 69 % (305 M€), et les cotisations à l'agence centrale des organismes de sécurité sociale (ACOSS) pour 20 % (90 M€). La répartition détaillée des dépenses d’intervention entre dépenses de guichet et dépenses discrétionnaires exécutées en 2016 figure en annexe 2.
 
@@ -897,7 +857,6 @@ L’aide juridictionnelle, ou « aide juridique » dès lors qu’elle recouvre 
 [^70]: 70 Source : extraction des données Chorus 2016 pour l’action 0101-01 au 1er février 2077. N.B. : La diminution des crédits budgétaires de 2016 a été permise par la mobilisation, à hauteur de 11,4 M€, de la trésorerie des CARPA ; ressource conjoncturelle non reconductible qui ne signifie donc pas que les dépenses globales ont baissé. 71 L’article 35 de la loi du 29 décembre 2014 de finances pour 2015 augmentait les recettes affectées en revalorisant : – la taxe spéciale sur les contrats d’assurance (TSCA) pour les contrats de protection juridique, – la taxe forfaitaire sur les actes des huissiers de justice ; – le droit fixe de procédure pénale. Ces recettes ont été perçues dans la limite respective de 25, 11 et 7 M€ (soit 43 M€ cumulés). 72 L’article 42 de la loi 2015-1785 de finances pour 2016 relève le plafond de la ressource provenant de la TSCA de 35 M€ (45 M€ en 2017) contre 25 M€ en 2015 et substitue aux deux autres recettes un prélèvement sur le produit d’une partie des amendes pénales, dans la limite de 28 M€ (38 M€ en 2017) contre 18 M€ précédemment.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Source : Cour des comptes et projet annuel de performances pour 2017 (*) dotation budgétaire de l’aide juridictionnelle pour 2017
 
@@ -912,7 +871,6 @@ Aussi, comme l’a souligné la Cour au Garde des Sceaux76, ce dispositif, qui c
 [^73]: 73 Source : Avis sur la soutenabilité de la programmation budgétaire du programme 101 – Accès au droit et à la justice du 3 mars 2016. 74 cf. : Notes du chef du service de l’accès au droit et à la justice (SADJAV) aux chefs de cour d’appel du 7 mars 2016 et du 2 novembre 2016 sur les stocks de décisions recouvrables. 75 L’article 37 de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique permet à l’avocat du bénéficiaire de l’aide juridictionnelle de demander au juge la condamnation de la partie tenue aux dépens ou qui perd son procès (si elle est non bénéficiaire de l’aide juridictionnelle), au paiement à l’avocat d’une somme du montant des frais que son client aurait exposés s’il n’avait pas bénéficié de l’aide juridictionnelle. L’article 128 de la loi n° 2013-1278 de finances pour 2014 renforce et codifie ce dispositif. 76 Cour des comptes, Référé, La gestion et le financement de l’aide juridictionnelle et des autres interventions de l’avocat. 23 décembre 2016. 6 p.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 47 -->
 
 ##### 2.3.2 Les dépenses liées à la prise en charge des frais de santé des détenus
 
@@ -931,7 +889,6 @@ L’action 03 du programme 101 – Accès au droit et à la justice porte les cr
 [^77]: 77 Dispositions codifiées par l’article 46 de la LFSS n° 2014-1554 pour 2015.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le dialogue de gestion avec les associations et le suivi du bon emploi des fonds reçus est à la charge du magistrat localement délégué à la politique associative et à l’accès au droit.
 
@@ -956,7 +913,6 @@ Lorsque le montant d’un projet d’investissement est supérieur à 20 M€ HT
 [^78]: 78 « L’État investit essentiellement dans le domaine de la Défense, qui totalise 81 % des investissements réalisés par le budget général (PLF 2017). Les autres missions qui bénéficient de crédits d’investissement importants sont la sécurité (0,5 Md€), la Justice (0,5 Md€) et la culture (0,4 Md€). » (Source : Annexe au PLF 2017, « Évaluation des grands projets d’investissements publics », p. 10). 79 Source : compte de bilan au 31/12/2015.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 49 -->
 
 Comme l’illustre le graphique ci-dessous, les dépenses d’investissement ouvertes en LFI pour 2016 connaissent deux ruptures majeures par rapport aux années antérieures :
 
@@ -975,7 +931,6 @@ La hausse inédite des AE de titre 5 correspond à la volonté d’engager de no
 [^80]: 80 Conformément à l’article 17 de la loi n°2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017 et son décret d’application n° 2013-1211 du 23 décembre 2013 relatif à la procédure d'évaluation des investissements publics. 81 Les CP étaient supérieurs aux AE de 129 M€ en 2013, de 157 M€ en 2014 et de 27 M€ en 2015.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Toutefois, la hausse des AE pour 2016 n’améliore pas pour autant le taux d’exécution du programme d’investissement, qui est resté, globalement, nettement inférieur aux crédits initialement ouverts.
 
@@ -997,7 +952,6 @@ La sous-exécution atteint plus de 590 M€ d’AE et plus de 100 M€ de CP (so
 [^82]: 82 Un retrait d’engagement de 3,6 M€ d’AE a néanmoins eu lieu suite à l’abandon de l’opération de création d’un Palais de justice à Villefontaine (source : réponse à la question 62).
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 51 -->
 
 ###### Tableau n° 19 : Ecart entre les crédits de paiement d’investissement ouverts en LFI et ceux consommés dans l’année (en M€)
 
@@ -1012,7 +966,6 @@ Pour le programme 182 - Protection judiciaire de la jeunesse, c’est la constru
 [^83]: 83 Centre pénitentiaire de Le Port, Borgo, Casabianda, Melun, Caen, et Perpignan. 84 Source : ministère de la justice.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### 2.4.2 L’investissement informatique : des projets anciens toujours en développement
 
@@ -1042,7 +995,6 @@ Le rapprochement entre les CP consommés annuellement et le montant total prévi
 Projet emblématique du ministère, de loin le plus ancien (lancement en 2005) et le plus couteux de ses projets informatiques, il devait permettre de réaliser a minima 25 M€ d’économies sur les frais de justice en 2016, et 40 M€ annuel net pour l’Etat. Son déploiement généralisé en cours d’année a rencontré des difficultés techniques et son rôle de guichet unique des réquisitions judiciaires n’a pas été atteint. Sa généralisation a été repoussée, à ce stade, à fin 201785, dans l’attente d’un élargissement du périmètre fonctionnel, de modifications techniques et ergonomiques ainsi que de la prise en compte des évolutions et progrès technologiques du secteur.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 53 -->
 
 En cible, la PNIJ doit permettre d’assurer trois types de prestations :
 
@@ -1063,7 +1015,6 @@ De surcroit, un avenant au marché, signé en fin d’année 2016, consacre le r
 [^85]: 85 Par décret n° 2016-1852 du 23 décembre 2016 déjà cité. 86 cf. le référé du Premier président au Premier ministre du 18 février 2016, déjà cité. 87 cf. Cour des comptes, Référé, Les interceptions judiciaires et la PNIJ. 18 février 2016. 10 p. 88 cf. le projet annuel de performance pour 2017 du programme 310 - Conduite et pilotage de la politique de la justice, p. 231 qui fait mention d’un coût initial estimé à 133,4 pour un coût final prévisionnel de 181 M€.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### 2.4.2.2 Le projet H@rmonie : SIRH-Paye
 
@@ -1084,7 +1035,6 @@ Cette application lancée en 2014 doit permettre de dématérialiser les procéd
 [^89]: 89 « Chaîne applicative supportant le système d’information opérationnel pour le pénal et les enfants ».
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 55 -->
 
 ###### 2.4.2.6 Le projet ASTREA : refonte du Casier Judiciaire National
 
@@ -1115,7 +1065,6 @@ Comme le budget de la mission Justice, les emplois des opérateurs (+45 ETPT) et
 [^90]: 90 Conformément à l’article 2 de l’arrêté du 29 avril 1974, l’école nationale des greffes n’est pas un établissement mais un service extérieur du ministère, placé sous le contrôle du directeur des services judiciaires.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t211 pages=56 -->
 - **Titre** : Tableau n° 22 : Evolution des crédits ouverts et exécutés (SCSP en M€)
@@ -1149,7 +1098,6 @@ Enfin, comme indiqué dans les précédentes notes d’analyse budgétaire, la C
 [^91]: 91 Conformément au II de l’article 230 du décret n° 2012-1246 du 7 novembre 2012 dit GBCP (déjà cité), qui impose notamment la présentation d’un tableau des autorisations budgétaires et d’un tableau d’équilibre financier, renseignés en cohérence avec les comptes établis en droits constatés. 92 Source : réponse à la question n° 50. 93 L’AGRASC ne figure non plus, ni dans les documents budgétaires de la mission Gestion des finances publiques et des ressources humaines, ni dans ceux de la mission Sécurité ; il échappe ainsi à toute information au profit des citoyens et des parlementaires. Ainsi, dans son référé de juin
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 57 -->
 
 - un magistrat de l’ordre judiciaire dirige l’établissement et un autre préside son conseil d’administration ;
 
@@ -1180,7 +1128,6 @@ Les avocats et les avocats au Conseil d'Etat et à la Cour de cassation dont le 
 2016 aux ministres chargés des finances, du budget et de la justice, la Cour recommandait notamment de « définir dans un contrat d'objectifs et de performance une stratégie claire pour l'établissement en y faisant apparaître des indicateurs de pilotage ». (Source : Cour des comptes, Référé, L’agence de gestion et de recouvrement des avoirs saisis et confisqués. 29 juin 2016, 8 p., disponible sur www.ccomptes.fr). 94 cf. annexe au projet de loi de finances sur les opérateurs de l’Etat pour 2017, p. 162. 95 Conformément au code général des impôts - Article 293 B – III : « Le chiffre d'affaires limite de la franchise prévue au I est fixé à 42 600 € (…) pour les opérations réalisées par les avocats et les avocats au Conseil d'Etat et à la Cour de cassation, dans le cadre de l'activité définie par la réglementation applicable à leur profession ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### 2.6.2 La taxe affectée au fonds d’indemnisation des avoués
 
@@ -1189,7 +1136,6 @@ Créé par la loi n° 2011-94 du 25 janvier 2011 portant réforme de la représe
 Désormais sans subvention d’équilibre du ministère, le niveau de la trésorerie nette du FIDA augmente néanmoins (5,8 M€ en fin 2016 contre 2 M€ en début d’année). Cette situation ne reflète cependant pas le coût très élevé de cette réforme, au financement débudgétisé, dont le montant global devrait atteindre selon les estimations du ministère plus 475 M€ à l’horizon 2026.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 59 -->
 
 # 3 LES COMPTES DE COMMERCE GÉRÉS PAR LE MINISTÈRE DE LA JUSTICE
 
@@ -1208,7 +1154,6 @@ Ce compte est géré par un service à compétence nationale : le « service de 
 [^96]: 96 Dans des secteurs primaires et secondaires aussi variés que ceux de la métallurgie, de la menuiserie, de la confection et de la chaussure, des travaux informatiques, du façonnage, de l’imprimerie et de l’agriculture.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : Évolution du solde du compte de commerce 909 (en M€)
 
@@ -1234,7 +1179,6 @@ En effet, à compter de 2016, deux modifications majeures sont intervenues par m
 [^97]: 97 Par l’article 6 de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015 98 Le compte de commerce 909 a été créé par l'article 23 de la loi de finances n° 50-1615 du 31 décembre 1950 portant ouverture des crédits applicables aux mois de janvier et février 1951 et autorisation provisoire de percevoir les impôts pour l'exercice 1951.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 61 -->
 
 Ce taux pour 2016 « s'élève à 15 % des rémunérations des personnels exerçant leur activité au service de l'emploi pénitentiaire, arrêtées au 31 décembre de l'année précédente 99», ce qui reste très favorable pour la régie100 ;
 
@@ -1259,7 +1203,6 @@ Les versements du budget général (i.e. le programme 107 – Administration pé
 [^99]: 99 Source : Arrêté du 25 novembre 2016 pris en application de l'article 23 de la loi de finances n° 50-1615 du 31 décembre 1950 portant ouverture des crédits applicables aux mois de janvier et février 1951 et autorisation provisoire de percevoir les impôts pour l'exercice 1951. 100 En 2016, le compte de commerce a remboursé 1,3 M€ des 8,8 M€ de masse salariale nette des agents de l’administration pénitentiaire affectés à la Régie. Indus de paie et versements aux CPAM inclus, le coût total pour le programme 107 s’élève à 7,8 M€ (source : ministère de la justice). 101 Lorsque la gestion de la cantine se fait en gestion publique. 102 Lorsque la gestion de la cantine se fait en gestion déléguée.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 La deuxième section retrace les opérations liées au travail des personnes détenues. Elle comporte :
 
@@ -1287,14 +1230,12 @@ La qualité de la gestion passe non seulement par une activité dont les recette
 Enfin, la qualité de la gestion exige le respect du droit en vigueur, en ce qu’il prémunit contre des dysfonctionnements et des contentieux. C’est le cas pour l’observation des règles applicables à la rémunération des personnes détenues, dont le 103 Source : Loi de règlement pour 2015.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 63 -->
 
 principe est celui d’une rémunération horaire indexée sur le SMIC104. Ce principe n’est pas appliqué par l’administration pénitentiaire pour les opérations réalisées au sein du compte de commerce RIEP, ce qui est source d’un nombre croissant de recours juridictionnels et de demandes d’indemnisation de la part des détenus105.
 
 [^104]: 104 Cf. article 717-3 du code de procédure pénale, issu de l’article 32 de la loi n° 2009-1436 du 24 novembre 2009 pénitentiaire, déjà citée. 105 cf. Cour des comptes, Référé, La prise en charge et le suivi, par l’administration pénitentiaire, des majeurs condamnés. 22 mars 2016. 9 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 # 4 LA QUALITÉ DE LA GESTION ET LA DÉMARCHE DE PERFORMANCE
 
@@ -1313,7 +1254,6 @@ Dans la partie « mission » des projets et des rapports annuels de performance,
 [^106]: 106 Extrait de l’article 14 de la Déclaration des droits de l'Homme et du citoyen de 1789.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 65 -->
 
 <!-- tableau id=p065-t211 pages=65 -->
 - **Titre** : Tableau n° 27 : Objectifs et indicateurs réputés les plus représentatifs de la mission
@@ -1333,7 +1273,6 @@ Il est regretté que n’y figure pas un objectif d’efficacité de la justice 
 En outre, la mission Justice bénéficie depuis 2015 d’efforts budgétaires inédits et récurrents au titre de la lutte antiterroriste et anti-radicalisation. Parmi ces moyens, certains sont conjoncturels, pour réaliser une opération ou mission ponctuelle, d’autres ont vocation à être reconduits tant que la lutte antiterroriste sera d’actualité. Il doit être rendu compte de l’emploi de ces crédits pour l’ensemble de la mission, à l’aide d’informations ou d’indicateurs qui permettent de mesurer le taux d’exécution des crédits et la conformité de leur destination.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### 4.2.2 Le volet performance des programmes : une amélioration à poursuivre
 
@@ -1346,7 +1285,6 @@ La maquette de performance a été substantiellement remaniée pour l’exercice
 [^107]: 107 L’allocation correspond à l’action de mise en place des ressources, par le niveau de responsabilité budgétaire supérieure, en conformité avec le macro-processus n° 2 : « Allocation et mise à disposition des ressources » (éd. mars 2014).
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 67 -->
 
 - L’objectif n°3 « Améliorer l’accompagnement des victimes d’infraction(s) »
 
@@ -1355,7 +1293,6 @@ dispose dans le PAP 2016 d’un nouvel indicateur pour accompagner la montée en
 [^108]: 108 Cet indicateur remplace celui du PAP 2015 « 3.1 Indice de satisfaction des victimes d’infraction(s) sur l’aide apportée par les associations » et change une nouvelle fois de nom – mais sans changer de formule de calcul – au PAP 2017, en devenant « 3.1 Taux de fréquentation des BAV par les victimes d’infractions pénales ». 109 Par exemple, les résultats du 2ème sous-indicateur, qui mesure « le nombre de BAV pour lesquels le premier sous-indicateur est inférieur à la cible annuelle rapporté au nombre total de BAV » grâce à « un rapport des deux nombres », ne sont pas forcément significatifs du point de vue de l’usager.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 # 5 LES RECOMMANDATIONS DE LA COUR
 
@@ -1376,7 +1313,6 @@ En réponse à la seconde recommandation, le ministère de la justice fait valoi
 [^110]: 110 Par arrêté du 16 juillet 2014 relatif aux règles de la comptabilité budgétaire de l’État. 111 Cour des comptes. Référé, La prise en charge et le suivi, par l'administration pénitentiaire, des majeurs condamnés. Mars 2016, 9 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 69 -->
 
 La troisième recommandation devait être mise en œuvre grâce au déploiement généralisé du Système d’information décisionnel (SID). Son utilisation a été – à nouveau - différé d’une année. De fait, depuis plusieurs années, le ministère de la justice n’est pas en capacité de mesurer et de rendre compte du taux et du délai de mise à exécution des peines prononcées par la justice pénale. La Cour ne peut que renouveler cette recommandation, en suggérant soit de renforcer efficacement le projet SID pour le faire enfin aboutir, soit de mettre en place une solution alternative.
 
@@ -1389,7 +1325,6 @@ Conformément à l’article 8 de la LOLF, prévoir que les autorisations d’en
 [^112]: 112 Par la loi n° 2014-896 du 15 août 2014 relative à l'individualisation des peines et renforçant l'efficacité des sanctions pénales.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : Mesures financées en 2016 par les crédits ouverts au titre des plans de lutte contre le terrorisme (par programme et par titre)113.
 
@@ -1424,7 +1359,6 @@ Par ailleurs, 17,24 M€ sont accordés pour la mise en œuvre de mesures catég
 - 3,50 M€ pour la revalorisation de la modulation de roulement ; 113 Source : ministère de la justice.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 71 -->
 
 - 1 M€ pour le versement d’une prime de fidélisation.
 
@@ -1475,7 +1409,6 @@ CP) ;
 En LFI 2016, la direction des services judiciaires a bénéficié de 4,6 M€ pour mettre en œuvre les mesures catégorielles suivantes :
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 - 2,40 M€ au titre de l’extension de la prime antiterroriste ;
 
@@ -1534,7 +1467,6 @@ La protection judiciaire de la jeunesse bénéficie de 8,94 M€ hors CAS en 201
 ###### Mesures en titre 2 :
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 73 -->
 
 En 2016, le programme 310 a bénéficié de 4,06 M€ en hors CAS pour lutter contre le terrorisme. Le schéma d’emplois a vu la création de 121 ETP afin de renforcer la délégation aux interceptions judiciaires (21 ETP), les équipes informatiques dédiés aux développements des logiciels touchant notamment à la lutte contre le terrorisme (64 ETP), le renforcement du haut fonctionnaire de défense et des équipes supports du secrétariat général (34 ETP) et de la DACG (2 ETP).
 
@@ -1577,7 +1509,6 @@ M€ en AE et CP) ;
 - -
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t233 pages=74 -->
 - **Titre** : Annexe n° 2 : Répartition des dépenses d’intervention 2016 entre dépenses de guichet et dépenses discrétionnaires

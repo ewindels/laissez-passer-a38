@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 #### ANNEXE AU PROJET DE LOI DE FINANCES POUR 2019
 
@@ -90,12 +89,10 @@ Je reste convaincu que l’État actionnaire garde un rôle prépondérant dans 
 ###### L’APE, avec l’ensemble de ses collaborateurs talentueux dont je salue l’engagement intense, est prête à poursuivre cette mission avec succès. n
 
 <!-- p. 8 -->
-<!-- entete-page: 8 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 #### SOMMAIRE Rapport d’activité 2017-2018
 
 <!-- p. 9 -->
-<!-- entete-page: Sommaire | 9 -->
 
 ##### 4 | PANORAMA GÉNÉRAL
 
@@ -116,7 +113,6 @@ Je reste convaincu que l’État actionnaire garde un rôle prépondérant dans 
 ##### 93 | ANNEXES
 
 <!-- p. 11 -->
-<!-- entete-page: LES PRINCIPALES PARTICIPATIONS DE L’ÉTAT | 11 -->
 
 ###### LES PRINCIPALES PARTICIPATIONS DE L’ÉTAT
 
@@ -180,7 +176,6 @@ Au sein de chaque secteur, la taille des cercles est proportionnelle à la capit
 ###### TRANSPORTS
 
 <!-- p. 12 -->
-<!-- entete-page: 12 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ###### 81 ENTITÉS RELEVANT DU PÉRIMÈTRE DE L’AGENCE DES PARTICIPATIONS DE L’ÉTAT
 
@@ -347,7 +342,8 @@ Au sein de chaque secteur, la taille des cercles est proportionnelle à la capit
 ###### France Médias Monde
 
 <!-- p. 13 -->
-<!-- entete-page: LES CHIFFRES CLÉS | 13 -->
+
+##### LES CHIFFRES CLÉS
 
 ###### L’APE assure le suivi de 81 entreprises dont 65 entrent dans le périmètre des comptes combinés au 31 décembre 2017.
 
@@ -376,7 +372,6 @@ L’État a renforcé sa participation au sein d’Areva (2Md€ d’augmenta­
 ###### Le montant des dividendes versés en 2017 s’établit à 2,8Md€ dont 1,3Md€ perçus en titres (EDF) pour les entreprises du portefeuille.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ###### Les entreprises du périmètre de l’APE rassemblaient un effectif global d’environ 1 600 000 emplois en 2017.
 
@@ -409,7 +404,6 @@ En 2017, l’APE a directement participé à près de 1 000 réunions d’instan
 ###### À titre de comparaison, la part des femmes dans les conseils d’administration des entreprises du CAC 40 était, à l’issue des AG 2018, de 42,7 %.
 
 <!-- p. 15 -->
-<!-- entete-page: FAITS MARQUANTS | 15 -->
 
 unitaire de 4,50 euros par action, l’État est devenu l’actionnaire exclusif de la société. Au 31 mai 2018, l’État détenait 99,88 % du capital Areva SA (le reli-quat correspondant aux actions auto-détenues).
 
@@ -454,7 +448,6 @@ L’opération devrait permettre, après sa finalisation prévue début 2019, la
 ###### L’accord trouvé entre les deux gouvernements fixe d’abord la future composition du capital des Chan-tiers de l’Atlantique (STX France), actif dans le
 
 <!-- p. 16 -->
-<!-- entete-page: 16 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 domaine des grands navires de croisière et mis en vente par leur propriétaire coréen. Le chantier public italien Fincantieri détiendra 50 % du capital. L’État prêtera également 1 % du capital à Fincantieri, prêt lié à plusieurs engagements forts de gouvernance et industriels pris par Fincantieri. Naval Group, un consortium d’entreprises locales et les salariés font également leur entrée au capital, au cours d’une opération qui permettra aux Chantiers, appuyés sur un actionnaire solide et expérimenté, de poursuivre leur développement et l’amélioration de leur perfor-mance. Par ailleurs, dans le naval militaire, Naval Group et Fincantieri ont lancé à cette occasion, sous l’impulsion des gouvernements, la négociation d’un projet d’alliance stratégique et opérationnelle dans le domaine des navires de surface.
 
@@ -519,7 +512,6 @@ Les actions cédées sont celles qui avaient été acquises en 2015 afin de séc
 ###### Le groupe est désormais le 3e équipementier mondial du secteur aéronautique.
 
 <!-- p. 17 -->
-<!-- entete-page: FAITS MARQUANTS | 17 -->
 
 ###### 26 FÉVRIER 2018
 
@@ -578,7 +570,6 @@ Ces opérations, très encadrées par la loi et soumises à un renforcement de l
 Fin juin 2018, l’État a procédé à un reclassement de cette participation dans la sphère publique en cédant ses titres dans la société Holding SP à Bpifrance. Afin de conserver le pouvoir d’agrément de tout nouvel actionnaire de la société, l’État s’est vu octroyer une action de préférence de l’ADIT.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 53 27
 
@@ -630,7 +621,6 @@ Sur les 27 cadres et chargés de participations, 44 % d’entre eux ont une exp
 ###### Secrétariat
 
 <!-- p. 19 -->
-<!-- entete-page: PANORAMA GÉNÉRAL | 19 -->
 
 ###### UN CADRE DE GOUVERNANCE NORMALISÉ ET PROFESSIONNALISÉ
 
@@ -683,7 +673,6 @@ La création de l’APE a permis de moderniser et de rénover les procédures de
 - Promouvoir l’exemplarité en matière de gou-vernance (rémunération des dirigeants, égalité hommes-femmes).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ### #
 
@@ -742,7 +731,6 @@ Trois entreprises du portefeuille sont concer-nées : le groupe ADP, la França
 ###### La démarche vise plus généralement à renforcer
 
 <!-- p. 21 -->
-<!-- entete-page: PANORAMA GÉNÉRAL | 21 -->
 
 ###### L’État détient aujourd’hui une action spécifique dans 4 entreprises :
 
@@ -781,7 +769,6 @@ L’État actionnaire promeut le développement de l’actionnariat salarié dan
 - ArianeGroup SAS conçoit et fabrique les mis-siles balistiques et les lanceurs Ariane, essen-
 
 <!-- p. 22 -->
-<!-- entete-page: 22 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 <!-- tableau id=p022-t098 pages=22 -->
 - **Titre** : PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES DU PÉRIMÈTRE DE L’APE (hors administrateurs salariés et censeurs) 1er juillet 2018
@@ -878,10 +865,8 @@ L’État actionnaire promeut le développement de l’actionnariat salarié dan
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PANORAMA GÉNÉRAL | 23 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ###### UNE GESTION DU PORTEFEUILLE ET UNE POLITIQUE DE DIVIDENDES RESPONSABLES
 
@@ -961,7 +946,6 @@ Le portefeuille géré par l’APE est aujourd’hui à la fois étendu et très
 Note 1 : La participation de l’État dans Engie en droits de vote se situe au-dessus du seuil du tiers. Note 2 : la valorisation du portefeuille de l’État 30 juin 2018 inclut la part des actions EDF et Thalès – représentant respectivement 12,9 % et 25,7 % du capital de ses sociétés au 30 juin 2018 – qui ont servi à la constitution du fonds pour l’innovation doté de 10Md€ annoncé par le ministre de l’Économie et des Finances, Bruno Le Maire, le 15 janvier 2018.
 
 <!-- p. 25 -->
-<!-- entete-page: GESTION DU PORTEFEUILLE | 25 -->
 
 ###### UNE GESTION ACTIVE DU PORTEFEUILLE COTÉ DEPUIS JUIN 2017
 
@@ -1007,7 +991,6 @@ Air France – KLM est en baisse entre juin 2017 et juin 2018. Nonobstant des in
 ###### Au sein du secteur aéronautique et défense, les titres Airbus, Safran et Thalès poursuivent leur forte croissance, soutenue et ininterrom-
 
 <!-- p. 26 -->
-<!-- entete-page: 26 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 Groupe ADP continue sa progression sur la période grâce à de solides résultats financiers et aux bonnes perspectives du transport aérien. Il bénéficie également des hauts niveaux de valori-sation qui caractérisent l’ensemble des infrastruc-tures de transport ainsi que de l’anticipation de
 
@@ -1104,7 +1087,6 @@ L’État a opté, depuis l’exercice 2015, pour le ver-sement des dividendes d
 Le montant total des dividendes perçus en 2017 est en recul sur l’année précédente, notamment en raison de la baisse du dividende versé par EDF et ENGIE.
 
 <!-- p. 27 -->
-<!-- entete-page: GESTION DU PORTEFEUILLE | 27 -->
 
 <!-- tableau id=p027-t095 pages=27 -->
 - **Titre** : Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
@@ -1155,13 +1137,12 @@ Le rendement actionnarial total du portefeuille hors énergie fait apparaître d
 ###### et une plus-value de 0,7 % (le CAC 40 enregis-
 
 <!-- p. 28 -->
-<!-- entete-page: 28 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 Les comptes présentés dans le rapport État actionnaire sont des comptes combinés et non consolidés car l’APE n’est pas une holding de participations. Les comptes combinés repré-sentent ainsi le cumul des capitaux propres des entités contrôlées exclusivement par l’État et la quote-part des capitaux des entités contrôlées conjointement.
 
 ###### d’acquéreurs composé de l’État, du CEA et de Naval Group ;
 
-#### COMBINÉS DU PORTEFEUILLE
+#### SYNTHÈSE DES COMPTES COMBINÉS DU PORTEFEUILLE
 
 - La souscription par l’État à l’augmentation de capital d’Orano (ex Areva NewCo) à hauteur de 2,5Md€. Cette souscription s’est effectuée concomitamment à l’investissement par les sociétés japonaises MHI et JNFL d’une somme de 0,5Md€ ;
 
@@ -1206,7 +1187,6 @@ L’année 2017 a été marquée par plusieurs opéra-tions d’envergure concer
 - Les projets d’EPR Flamanville et Hinckley Point C (en Angleterre) et le grand carénage des centrales nucléaires REP 900M pour EDF et une attention toute particulière portée à la maîtrise des coûts de ces projets ;
 
 <!-- p. 29 -->
-<!-- entete-page: SYNTHÈSE DES COMPTES COMBINÉS DU PORTEFEUILLE | 29 -->
 
 - La signature par l’État et la SNCF d’un contrat de performance avec 46Md€ d’investisse-ments sur 10 ans pour accélérer la modernisa-tion du réseau ferroviaire.
 
@@ -1240,7 +1220,6 @@ sation des provisions de démantèlement nucléaire et de retraite et (ii) des b
 tenu des cessions intervenues sur la période, ces éléments positifs compensant la légère dégrada-tion de l’EBITDA (–1,4Md€) liée, principalement à la dégradation de l’EBITDA dans le secteur de l’énergie.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ###### Évolution du chiffre d’affaires par secteur en comptes combinés
 
@@ -1298,7 +1277,6 @@ L’EBITDA d’EDF diminue de 2,4Md€ en France, en raison principalement de la
 Le chiffre d’affaires du secteur Énergie a diminué de 1,5Md€ soit –2 % sur l’exercice, cette baisse s’explique principalement par la diminution du chiffre d’affaires à l’international (–2,3Md€ dont
 
 <!-- p. 31 -->
-<!-- entete-page: SYNTHÈSE DES COMPTES COMBINÉS DU PORTEFEUILLE | 31 -->
 
 ###### Montant des investissements annuels
 
@@ -1397,7 +1375,6 @@ Les investissements du groupe RATP s’élèvent avant subvention à 1,6Md€ et
 (autres : dont diminution des actifs liquides EDF 3.3 milliards d’euros)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ###### La dette nette diminue sur la période 2017 de 5,1Md€. Cette variation est la résultante d’un niveau d’investissements qui reste très signifi-
 
@@ -1462,12 +1439,10 @@ La diminution des dividendes versés sur la période par rapport à l’exercice
 #### SECTORIEL Fiches entreprises
 
 <!-- p. 34 -->
-<!-- entete-page: 34 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 #### ÉNERGIE Panorama sectoriel
 
 <!-- p. 35 -->
-<!-- entete-page: Panorama Sectoriel | Énergie | 35 -->
 
 ## A
 
@@ -1482,7 +1457,6 @@ En France, la révision de la Programmation Pluriannuelle de l’Énergie a ét�
 La refondation de la filière nucléaire française, à laquelle l’Agence des participations de l’État a fortement contribué, a été finalisée depuis l’été 2017, avec en particulier (i) la réalisation des augmentations de capital Areva SA (souscrite par l’État en juillet 2017 à hauteur de 2Md€) d’une part et d’Orano (souscrite par l’État en juillet 2017 à hauteur de 2,5Md€ et par les investisseurs japonais MHI et JNFL en février 2018 à hauteur de 500M€) d’autre part ; (ii) la prise de contrôle majoritaire par EDF, interve-nue en décembre 2017, des activités réacteurs nucléaires Areva (Framatome), qui conforte le rôle d’EDF comme chef de file de la filière nucléaire ; (iii) enfin, la signature en mars 2018 d’un accord global de médiation entre TVO, Areva SA et Siemens, met-tant fin à plusieurs années de contentieux et devant permettre la finalisation dans les meilleures conditions du chantier de construction de la centrale nucléaire d’Olkiluoto 3 en Finlande (projet OL3). La technologie EPR a enfin été confortée par le démarrage du réacteur de Taishan 1, en Chine, intervenu le 6 juin 2018.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ###### D
 
@@ -1513,7 +1487,6 @@ La participation de l’État au 31 décembre 2017 est de 83,5 % du capital et 
 ###### Dans un contexte d’intensité concurrentielle croissante, la part de marché d’EDF en France sur
 
 <!-- p. 37 -->
-<!-- entete-page: Panorama Sectoriel | Énergie | 37 -->
 
 ###### E
 
@@ -1540,7 +1513,6 @@ Le tarif de transport a augmenté de 3  % au 1er août 2018, sous l’effet co
 ###### POUR EN SAVOIR PLUS www.rte-france.com
 
 <!-- p. 38 -->
-<!-- entete-page: 38 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ###### L
 
@@ -1571,7 +1543,6 @@ Le déploiement du compteur intelligent Linky s’est poursuivi avec la pose en 
 1. Fédération nationale des collectivités concédantes et régies.
 
 <!-- p. 39 -->
-<!-- entete-page: Panorama Sectoriel | Énergie | 39 -->
 
 ##### L
 
@@ -1610,7 +1581,6 @@ Le groupe vise pour 2018, malgré une baisse modérée du chiffre d’affaires, 
 1. CDC et Natixis agissant en tant que fiduciaires dans le cadre de fiducies sûretés et gestion pour le compte de certains prêteurs d’AREVA SA.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### L
 
@@ -1641,7 +1611,6 @@ L’objectif d’Areva est désormais le bon achève-ment du projet OL3. L’acc
 ###### POUR EN SAVOIR PLUS www.new.areva.com
 
 <!-- p. 41 -->
-<!-- entete-page: Panorama Sectoriel | Énergie | 41 -->
 
 ##### L
 
@@ -1666,7 +1635,6 @@ Le déploiement de cette stratégie s’appuie sur un plan de rotation du portef
 ###### L’année 2017 a été marquée par la réalisation des objectifs d’avancement du plan de transformation d’ENGIE : près de 90 % des cessions prévues ont été
 
 <!-- p. 42 -->
-<!-- entete-page: 42 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### L
 
@@ -1701,7 +1669,6 @@ Le chiffre d’affaires des sociétés de la branche Nickel progresse de 8  %, 
 ###### POUR EN SAVOIR PLUS www.eramet.com
 
 <!-- p. 43 -->
-<!-- entete-page: Panorama Sectoriel | Énergie | 43 -->
 
 ##### L
 
@@ -1732,12 +1699,10 @@ le domaine des immunoglobulines. Le LFB a toute-fois connu des difficultés de p
 * Agence nationale de sécurité du médicament et des produits de santé.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 #### INDUSTRIE Panorama sectoriel
 
 <!-- p. 45 -->
-<!-- entete-page: Panorama Sectoriel | Industries | 45 -->
 
 ## D
 
@@ -1754,7 +1719,6 @@ L’État a également fait évoluer ses participations dans le domaine automobi
 Les résultats de Renault en 2017 ont atteint des niveaux record (3,8 millions de véhi-cules vendus, avec une marge opérationnelle de 6,6 %) qui confirment la pertinence et la puissance de l’Alliance formée avec Nissan. Celle-ci est d’ailleurs désormais le premier constructeur mondial en nombre de véhicules, avec plus de 10 millions de véhicules pour l’ensemble des marques de l’Alliance. Le nouveau plan stratégique du groupe conduira à tirer encore plus parti des synergies permises par cette Alliance :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 le plan vise ainsi l’atteinte d’un taux de 80 % de véhicules Renault sur des plateformes communes d’ici 2022. Carlos Ghosn, dont le mandat de PDG de Renault a été renouvelé à l’assemblée générale 2018, a désormais pour objectif principal l’approfondissement et la pérennisation de l’Alliance.
 
@@ -1763,7 +1727,6 @@ Le prêt de titres Alstom par Bouygues à l’État entré en vigueur en févrie
 Dans le domaine naval, l’axe franco-italien a été au cœur de l’année 2017. En juillet 2017, l’État a exercé son droit de préemption sur les titres que l’actionnaire coréen des Chantiers de l’Atlantique avait l’intention de céder au chantier naval italien Fincantieri, afin de mieux négocier un tour de table équilibré et des droits de gouvernance protec-teurs des intérêts nationaux. Cette négociation a abouti en septembre 2017 à un accord qui verra, après obtention des autorisations réglementaires requises, Fincan-tieri détenir 50 % des Chantiers de l’Atlantique ainsi que 1 % prêté par l’État : la prise de contrôle par Fincantieri est ainsi conditionnée au respect par celui-ci des princi-paux termes d’un pacte négocié avec l’État. Naval Group (nouveau nom de DCNS depuis juin 2017), un consortium de sous-traitants et partenaires locaux des chantiers et les salariés font également leur entrée au capital, l’État conservant sa minorité de blocage : un tel tour de table, équilibré, permettra le développement des Chantiers et la pérennité de leurs activités à Saint-Nazaire, confortées par un carnet de commande qui s’étend désormais jusqu’en 2026. Dans le domaine militaire, c’est Naval Group qui a engagé avec Fincantieri des discussions approfondies dans le cadre fixé par le som-met franco-italien de Lyon du 27 septembre 2017. Leur alliance pourrait se matérialiser dans les prochains mois par la mise en commun de programmes de recherche et d’achat, ainsi que par la création d’une société commune active dans le domaine des navires militaires de surface, domaine dans lequel les deux chantiers collaborent de longue date et où leur complémentarité, tant géographique qu’en termes de gamme de produits, est importante.
 
 <!-- p. 47 -->
-<!-- entete-page: Panorama Sectoriel | Industries | 47 -->
 
 ##### D
 
@@ -1782,7 +1745,6 @@ Dans le domaine des hélicoptères, Airbus Heli-copters est le leader mondial su
 ###### POUR EN SAVOIR PLUS www.airbus.com
 
 <!-- p. 48 -->
-<!-- entete-page: 48 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### L
 
@@ -1807,7 +1769,6 @@ Safran a par ailleurs mené, avec le soutien de l’État actionnaire, une opér
 ###### POUR EN SAVOIR PLUS www.safran-group.com
 
 <!-- p. 49 -->
-<!-- entete-page: Panorama Sectoriel | Industries | 49 -->
 
 ##### L
 
@@ -1832,7 +1793,6 @@ Les excellents résultats financiers de Thales attestent de la pertinence de la 
 ###### POUR EN SAVOIR PLUS
 
 <!-- p. 50 -->
-<!-- entete-page: 50 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### L
 
@@ -1859,7 +1819,6 @@ Enfin, un projet de rapprochement stratégique avec Fincantieri dans le domaine 
 ###### POUR EN SAVOIR PLUS www.naval-group.com
 
 <!-- p. 51 -->
-<!-- entete-page: Panorama Sectoriel | Industries | 51 -->
 
 ##### T
 
@@ -1884,7 +1843,6 @@ TechnicAtome a démontré, au cours de l’année 2017, sa capacité à opérer 
 ###### POUR EN SAVOIR PLUS www.technicatome.com
 
 <!-- p. 52 -->
-<!-- entete-page: 52 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### D
 
@@ -1911,7 +1869,6 @@ Le groupe MSC, client historique des Chantiers a quant à lui confirmé sa comma
 ###### POUR EN SAVOIR PLUS chantiers-atlantique.com
 
 <!-- p. 53 -->
-<!-- entete-page: Panorama Sectoriel | Industries | 53 -->
 
 ##### E
 
@@ -1932,7 +1889,6 @@ En 2017, Eurenco a réalisé un chiffre d’affaires de 209M€, un EBIT de 13M�
 ###### Placée en 2013 sous le contrôle du groupe GIAT Industries (détenu à 100 % par l’État), la société a
 
 <!-- p. 54 -->
-<!-- entete-page: 54 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### D
 
@@ -1955,7 +1911,6 @@ La lettre d’intention signée par les gouvernements français et allemands en 
 ###### POUR EN SAVOIR PLUS www.knds.com
 
 <!-- p. 55 -->
-<!-- entete-page: Panorama Sectoriel | Industries | 55 -->
 
 ##### P
 
@@ -1978,7 +1933,6 @@ Face à ces défis, l’État, actionnaire de référence de l’entreprise, acc
 ###### POUR EN SAVOIR PLUS www.renault.fr
 
 <!-- p. 56 -->
-<!-- entete-page: 56 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### L
 
@@ -2003,7 +1957,6 @@ L’État a veillé à ce que le nouveau groupe dispose d’un actionnariat stab
 ###### POUR EN SAVOIR PLUS www.alstom.com
 
 <!-- p. 57 -->
-<!-- entete-page: Panorama Sectoriel | Industries | 57 -->
 
 ##### E
 
@@ -2032,12 +1985,10 @@ L’année 2018 a débuté sous de bons auspices pour la Monnaie de Paris, avec 
 ###### POUR EN SAVOIR PLUS www.monnaiedeparis.fr
 
 <!-- p. 58 -->
-<!-- entete-page: 58 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 #### SERVICES & FINANCE Panorama sectoriel
 
 <!-- p. 59 -->
-<!-- entete-page: Panorama Sectoriel | Services & Finance | 59 -->
 
 ## D
 
@@ -2052,7 +2003,6 @@ La Poste a poursuivi sa stratégie de transformation. L’ensemble des nouveaux 
 ###### Orange a conforté sa place de premier acteur français, s’agissant tant des réseaux mobiles que de l’équipement des foyers en très haut débit grâce à la fibre optique. Il
 
 <!-- p. 60 -->
-<!-- entete-page: 60 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 assure également une couverture mobile très haut débit presque intégrale dans ses principaux pays d’implantation en Europe, comme l’Espagne, la Pologne ou la Bel-gique. En novembre 2017, Orange a procédé au lancement de sa banque en ligne Orange Bank, gratuite et entièrement mobile, qui propose une gamme étendue de ser-vices. En 2017, le chiffre d’affaires d’Orange s’est établi en hausse de 1,2 % à base comparable et son EBITDA en hausse de 2,2 %. L’année 2017 a également été l’occa-sion pour Orange de confirmer les orientations fortes du plan Essentiels2020, qu’il s’agisse des offres convergentes fixe/mobile, du positionnement majeur sur les conte-nus numériques (renouvellement de l’accord entre OCS et HBO, extension de l’accord entre Orange et UGC, …), ou de sa place de leader en France sur les réseaux mobiles, à travers une hausse de 3,4 % des dépenses d’investissement.
 
@@ -2065,7 +2015,6 @@ Dans le domaine de l’aménagement et de l’immobilier, la Semmaris, qui gère
 ###### La Société pour le Logement Intermédiaire (SLI) a connu quant à elle en 2017 sa pre-mière année de forte activité ; le portefeuille d’actifs contractualisés à fin 2017 s’élève à près de 3 000 logements.
 
 <!-- p. 61 -->
-<!-- entete-page: Panorama Sectoriel | Services & Finance | 61 -->
 
 ##### B
 
@@ -2098,7 +2047,6 @@ L’année 2017 a été marquée par la poursuite de l’implantation à l’ét
 ###### POUR EN SAVOIR PLUS www.bpifrance.fr
 
 <!-- p. 62 -->
-<!-- entete-page: 62 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 forte croissance sur tous les produits (assu-rance-crédit, assurance prospection, assurance change, garantie des cautions et préfinance-ments) avec une croissance globale des montants garantis de 13,5 %.
 
@@ -2107,7 +2055,6 @@ Avec 7 500 entreprises accompagnées en conseil, formation ou mise en relation 
 La performance financière du Groupe BPI a été en forte progression. Ainsi, le produit net bancaire consolidé s’élève à 2,1Md€. Le résultat net conso-lidé après impôt ressort à 1,4Md€ en 2017, en aug-mentation très nette par rapport à 2016 (741M€), sous l’impulsion du pôle investissement qui a connu une année tout à fait exceptionnelle à tout niveau (bonne orientation des valorisations en juste valeur, cessions, résultat des mises en équi-valence, …).
 
 <!-- p. 63 -->
-<!-- entete-page: Panorama Sectoriel | Services & Finance | 63 -->
 
 <!-- tableau id=p063-t086 pages=63 -->
 - **Titre** : PRINCIPAUX INVESTISSEMENTS ENGAGÉS DIRECTEMENT PAR BPIFRANCE PARTICIPATIONS POUR LE MÉTIER MID & LARGE CAP
@@ -2164,7 +2111,6 @@ La performance financière du Groupe BPI a été en forte progression. Ainsi, le
 Inside Secure ETI 8 5 13 Middle Cap
 
 <!-- p. 64 -->
-<!-- entete-page: 64 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 <!-- tableau id=p064-t056 pages=64 -->
 | EN MILLIONS D’EUROS | TAILLE | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | TOTAL | ENGAGEMENTS 2017 | MÉTIER |
@@ -2173,7 +2119,6 @@ Inside Secure ETI 8 5 13 Middle Cap
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: Panorama Sectoriel | Services & Finance | 65 -->
 
 <!-- tableau id=p065-t079 pages=65 -->
 - **Titre** : PRINCIPAUX INVESTISSEMENTS ENGAGÉS DIRECTEMENT PAR BPIFRANCE PARTICIPATIONS POUR LE MÉTIER INNOVATION
@@ -2231,7 +2176,6 @@ Inside Secure ETI 8 5 13 Middle Cap
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 <!-- tableau id=p066-t088 pages=66 -->
 - **Titre** : ÉVOLUTION DE LA VALEUR DES FONDS SOUSCRITS ET GÉRÉS PAR BPIFRANCE (2016-2017)
@@ -2263,7 +2207,6 @@ Inside Secure ETI 8 5 13 Middle Cap
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: Panorama Sectoriel | Services & Finance | 67 -->
 
 ##### E
 
@@ -2292,7 +2235,6 @@ La branche GeoPost a poursuivi sa forte crois-sance avec un chiffre d’affaires
 Avec le soutien de ses deux actionnaires, l’État et la Caisse des Dépôts, le groupe La Poste restera mobilisé sur l’exécution de son plan stratégique « La Poste 2020 : Conquérir l’avenir », défini en 2014, afin d’accomplir la transformation de son modèle économique.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### P
 
@@ -2319,7 +2261,6 @@ En France, le groupe a ainsi confirmé en 2017 sa place de n°1 des réseaux mob
 ###### POUR EN SAVOIR PLUS www.orange.fr
 
 <!-- p. 69 -->
-<!-- entete-page: Panorama Sectoriel | Services & Finance | 69 -->
 
 ##### L
 
@@ -2346,7 +2287,6 @@ L’entreprise a par ailleurs renforcé sa politique d’innovation en accélér
 ###### POUR EN SAVOIR PLUS www.fdj.fr
 
 <!-- p. 70 -->
-<!-- entete-page: 70 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### L
 
@@ -2373,7 +2313,6 @@ Le résultat net part du groupe ressort à 1,3Md€, en progression de 7 %. La 
 ###### POUR EN SAVOIR PLUS www.cnp.fr
 
 <!-- p. 71 -->
-<!-- entete-page: Panorama Sectoriel | Services & Finance | 71 -->
 
 ##### L
 
@@ -2396,7 +2335,6 @@ Dexia doit désormais assurer la gestion de ses actifs résiduels tout en veilla
 ###### POUR EN SAVOIR PLUS www.dexia.com
 
 <!-- p. 72 -->
-<!-- entete-page: 72 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### L
 
@@ -2425,7 +2363,6 @@ Le modèle économique de SFIL repose sur le refi-nancement par la Caisse franç
 ###### POUR EN SAVOIR PLUS www.sfil.fr
 
 <!-- p. 73 -->
-<!-- entete-page: Panorama Sectoriel | Services & Finance | 73 -->
 
 ##### L
 
@@ -2454,7 +2391,6 @@ Le plan stratégique prévoit en particulier trois projets de développement str
 Au plan financier, France Télévisions a rempli ses objectifs en 2017, en dégageant un résultat d’exploitation de +2,8M€ et un résultat net de +6,8M€, confirmant ainsi l’équilibre financier retrouvé en 2015 et 2016.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### L
 
@@ -2483,7 +2419,6 @@ En 2017, Radio France a réalisé des performances d’audience très satisfaisa
 ###### POUR EN SAVOIR PLUS www.radiofrance.fr
 
 <!-- p. 75 -->
-<!-- entete-page: Panorama Sectoriel | Services & Finance | 75 -->
 
 ##### A
 
@@ -2504,7 +2439,6 @@ ARTE clôture l’exercice avec un résultat net positif (+0,94M€), en progres
 ###### POUR EN SAVOIR PLUS www.arte.tv
 
 <!-- p. 76 -->
-<!-- entete-page: 76 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### C
 
@@ -2523,7 +2457,6 @@ Sur le plan financier, l’exercice 2017 s’est clos sur une perte exceptionnel
 Au niveau international, la diffusion de France 24 est passée à la TNT pour 3 nouveaux pays d’Afrique (Botswana, Kenya et Comores) et la HD a été déployée à destination de l’Europe et de l’Afrique du Nord et du Moyen Orient. Concernant
 
 <!-- p. 77 -->
-<!-- entete-page: Panorama Sectoriel | Services & Finance | 77 -->
 
 ###### SOCIÉTÉ POUR LE LOGEMENT INTERMÉDIAIRE (SLI)
 
@@ -2544,7 +2477,6 @@ Le marché de l’immobilier résidentiel a connu une activité soutenue en 2017
 ###### POUR EN SAVOIR PLUS www.sli.fr
 
 <!-- p. 78 -->
-<!-- entete-page: 78 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### A
 
@@ -2567,7 +2499,6 @@ Au niveau international, un contrat de licence a été signé pour étudier la c
 ###### POUR EN SAVOIR PLUS www.rungisinternational.com
 
 <!-- p. 79 -->
-<!-- entete-page: Panorama Sectoriel | Services & Finance | 79 -->
 
 ##### I
 
@@ -2592,12 +2523,10 @@ Le développement de l’électronique et de la bio-métrie dans les documents f
 ###### POUR EN SAVOIR PLUS www.ingroupe.com
 
 <!-- p. 80 -->
-<!-- entete-page: 80 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 #### TRANSPORTS Panorama sectoriel
 
 <!-- p. 81 -->
-<!-- entete-page: Panorama Sectoriel | Transport | 81 -->
 
 ## D
 
@@ -2616,14 +2545,12 @@ Le secteur aérien reste marqué par un environnement très concurrentiel (déve
 ###### Le secteur du transport urbain, est marqué par une intensité concurrentielle forte dans le cadre des appels d’offres passés par ces dernières. Le groupe RATP, dans ce
 
 <!-- p. 82 -->
-<!-- entete-page: 82 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 contexte, se prépare à l’ouverture à la concurrence progressive de son marché histo-rique, d’ores-et-déjà pour les nouvelles lignes et à compter de 2024 pour le réseau historique du bus. La préparation de cette échéance appelle la poursuite de ses gains de compétitivité ainsi que le développement soutenable du groupe en dehors de son marché historique, générateur de relais de croissance.
 
 Le trafic des grands ports maritimes a progressé de 4,7 % en 2017 par rapport à 2016, en raison notamment des hausses des trafics de vrac solides (+4,8 %), et de conte-neurs (+11,3 %) à Marseille, au Havre et à Dunkerque. Les situations sont toutefois contrastées entre les ports, du fait de la diversité de leurs modèles économiques, qui sont plus ou moins impactés par les mouvements de restructuration industrielle. La situation financière des ports reste sous forte contrainte, en particulier en termes d’endettement, ce qui justifie un suivi étroit, au sein des instances de gouvernance, de leurs trajectoires financières. Dans le cadre du Comité Interministériel de la Mer (CIMer) 2017, une mission a été confiée à l’inspection générale des finances et au conseil général de l’environnement et du développement durable pour proposer des évolutions du modèle économique des grands ports maritimes, visant à accroître leur compétitivité sur leur cœur de métier historique et à gagner des parts de marché sur les grands ports du Nord de l’Europe, et à diversifier leurs revenus en développant leur métier d’aménageur de leur domaine portuaire. Enfin, le Premier ministre a confié au préfet Philizot une mission pour renforcer l’intégration des ports de l’axe Seine en intégrant les trois grands ports de Paris, Rouen et le Havre.
 
 <!-- p. 83 -->
-<!-- entete-page: Panorama Sectoriel | Transport | 83 -->
 
 ##### O
 
@@ -2654,7 +2581,6 @@ Le conseil d’administration d’Air France-KLM a nommé le 16 août 2018 Benja
 Le nouveau directeur général d’Air France-KLM devra définir une nouvelle stratégie assurant la croissance du groupe dans un contexte de plus en plus concurrentiel et une plus grande inté-gration et collaboration des deux grandes com-pagnies Air France et KLM.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### A
 
@@ -2681,7 +2607,6 @@ Enfin, le gouvernement a décidé, le 18 juin 2018, dans le projet de loi Pacte,
 ###### POUR EN SAVOIR PLUS
 
 <!-- p. 85 -->
-<!-- entete-page: Panorama Sectoriel | Transport | 85 -->
 
 ##### L
 
@@ -2706,7 +2631,6 @@ Cette réforme globale permettra de constituer au 1er  janvier 2020, à l’aub
 ###### POUR EN SAVOIR PLUS www.sncf.fr
 
 <!-- p. 86 -->
-<!-- entete-page: 86 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### L
 
@@ -2731,7 +2655,6 @@ Dans le cadre du contrat pluriannuel entre l’État et SNCF Réseau, signé le 
 ###### POUR EN SAVOIR PLUS www.sncf-reseau.fr
 
 <!-- p. 87 -->
-<!-- entete-page: Panorama Sectoriel | Transport | 87 -->
 
 ##### S
 
@@ -2754,7 +2677,6 @@ Enfin, la décision du Gouvernement de limiter l’augmentation future des péag
 ###### POUR EN SAVOIR PLUS www.sncf.com
 
 <!-- p. 88 -->
-<!-- entete-page: 88 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### L
 
@@ -2781,7 +2703,6 @@ L’année 2017 a été la deuxième année du contrat IDF Mobilités-RATP 2016-
 ###### POUR EN SAVOIR PLUS www.ratp.fr
 
 <!-- p. 89 -->
-<!-- entete-page: Panorama Sectoriel | Transport | 89 -->
 
 ##### L
 
@@ -2806,7 +2727,6 @@ Une mission a été confiée en octobre 2017 au préfet François Philizot pour
 1. Equivalent vingt pieds. 2. Port 2000, dont les terminaux, accessibles sans passage d’écluse ni contrainte de marée, sont exclusivement réservés aux porte-conteneurs est un projet d’agrandissement du GPMH, inauguré en 2006, qui doit notamment lui permettre d’accueillir les plus grands navires porte-conteneurs du monde.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### L
 
@@ -2829,7 +2749,6 @@ En fin d’année 2017, dans le cadre du comité interministériel de la mer, un
 ###### POUR EN SAVOIR PLUS www.gpmm.fr
 
 <!-- p. 91 -->
-<!-- entete-page: Panorama Sectoriel | Transport | 91 -->
 
 ##### L
 
@@ -2856,7 +2775,6 @@ Dans le cadre du comité interministériel de la mer, une mission a été confi�
 ###### POUR EN SAVOIR PLUS www.dunkerque-port.fr
 
 <!-- p. 92 -->
-<!-- entete-page: 92 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
 ##### A
 
@@ -2877,12 +2795,10 @@ SFTRF a présenté en 2017 un compte de résultat légèrement amélioré par ra
 ###### POUR EN SAVOIR PLUS www.sftrf.fr
 
 <!-- p. 93 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXES | 93 -->
 
 #### ANNEXES
 
 <!-- p. 94 -->
-<!-- entete-page: 94 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 1 -->
 
 ###### ANNEXE 1
 
@@ -2927,7 +2843,6 @@ SFTRF a présenté en 2017 un compte de résultat légèrement amélioré par ra
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 1 | 95 -->
 
 <!-- tableau id=p095-t050 pages=95 -->
 | % détenu Entité par l’État Autoroute | % détenu Entité par l’État Autoroute | Chiffre d’affaires | Résultat d’exploitation | Résultat net part du Groupe | Capitaux propres part du Groupe | Dettes financières nettes | Capacité d’autofinancement | Dividendes versés |
@@ -2978,7 +2893,6 @@ SFTRF a présenté en 2017 un compte de résultat légèrement amélioré par ra
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 2 -->
 
 ###### ANNEXE 2
 
@@ -3049,10 +2963,8 @@ SFTRF a présenté en 2017 un compte de résultat légèrement amélioré par ra
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 2 | 97 -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 2 -->
 
 <!-- tableau id=p098-t062 pages=98 -->
 |  | ENTREPRISE | PRÉNOM / NOM | TITRE / FONCTION | ÉCHÉANCE MANDAT |
@@ -3076,7 +2988,6 @@ SFTRF a présenté en 2017 un compte de résultat légèrement amélioré par ra
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 3 | 99 -->
 
 ###### ANNEXE 3
 
@@ -3169,12 +3080,10 @@ SFTRF a présenté en 2017 un compte de résultat légèrement amélioré par ra
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 3 | 101 -->
 
 ###### *ayant certifié les comptes 2017
 
 <!-- p. 102 -->
-<!-- entete-page: 102 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 4 -->
 
 ###### ANNEXE 4
 
@@ -3468,10 +3377,8 @@ NB : le nombre d’administrateurs indiqué ne représente pas la taille théori
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 4 -->
 
 <!-- p. 113 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 5 | 113 -->
 
 ###### ANNEXE 5
 
@@ -3511,7 +3418,6 @@ NB : le nombre d’administrateurs indiqué ne représente pas la taille théori
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 5 -->
 
 <!-- tableau id=p114-t048 pages=114 -->
 |  | COMPLÉMENT DE RETRAITE (SITUATION AU 31 DÉCEMBRE 2017) | CONFORMITÉ AUX RECOMMANDATIONS AFEP-MEDEF | OPTIONS D’ACHAT D’ACTIONS ATTRIBUÉES AU COURS DE L’EXERCICE 2017 | ATTRIBUTION GRATUITE D’ACTIONS AU COURS DE L’EXERCICE 2017 | JETONS DE PRÉSENCE AU TITRE DE L’EXERCICE 2017 |
@@ -3551,7 +3457,6 @@ NB : le nombre d’administrateurs indiqué ne représente pas la taille théori
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 6 | 115 -->
 
 ###### ANNEXE 6
 
@@ -3667,12 +3572,10 @@ NB : le nombre d’administrateurs indiqué ne représente pas la taille théori
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 6 | 117 -->
 
 ###### (1) les décisions des ministres relatives aux sommes versées aux présidents de conseil d’administration, directeurs généraux, directeurs généraux délégués, présidents-directeurs généraux, présidents et membres de directoire, présidents de conseil de surveillance, présidents, gérants et, d’une manière générale, des personnes qui, quel que soit leur titre, exercent des fonctions équivalentes, sont rendues publiques.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 7 -->
 
 ###### ANNEXE 7
 
@@ -3722,7 +3625,6 @@ NB : le nombre d’administrateurs indiqué ne représente pas la taille théori
 1. Le projet annuel de performance (PAP) du compte d’affectation spéciale « Participations financières de l’État » (CAS PFE) constitue le document de référence détaillant l’utilisation du « support budgétaire » de l’État actionnaire. L’ensemble des documents budgétaires sont consultables sur le site http://www.performance-publique.budget.gouv.fr Le PAP détaille les actions de chacun des programmes. Ils sont également accessibles via le site internet
 
 <!-- p. 119 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 7 | 119 -->
 
 - 4,1 % d’ENGIE pour 1 140M€ (janvier) – cession de la participation de l’État au capital de Peugeot SA, soit 12,7 %, via
 
@@ -3745,7 +3647,6 @@ juin, août et décembre)) – augmentation de capital de France Média Monde p
 - Souscription à une action ADIT pour 100 € (juin) – Libération du solde de l’augmentation de capital de Bpifrance-SA pour 685M€ (juin)
 
 <!-- p. 120 -->
-<!-- entete-page: 120 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 8 -->
 
 ###### ANNEXE 8
 
@@ -3788,7 +3689,6 @@ juin, août et décembre)) – augmentation de capital de France Média Monde p
 Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des dépenses intervenues ces dix dernières années liées aux interven-tions en fonds propres ou au désendettement de l’État. Les versements du budget général ont permis de financer pour l’essentiel l’augmentation de capital du FSI (2009), des opérations du grand emprunt (2010), la recapitalisation de Dexia (2012), le Mécanisme européen de stabilité (2012, 2013 et 2014), plusieurs opérations en fonds propres des programmes d’investissements d’avenir (2013, 2014, 2015, 2016 et 2018) et une partie des opérations de recapitalisation de la filière nucléaire (2017). Par ailleurs, l’écart observé entre ressources et emplois du CAS PFE pour une année considérée fait évo-luer le niveau du solde du CAS PFE, dont le montant est reportable de droit.
 
 <!-- p. 121 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 8 | 121 -->
 
 ###### Pour mémoire, conformément à sa doctrine d’emploi détaillé à l’article 48 de la loi de finances pour 2006, le CAS PFE retrace :
 
@@ -3819,7 +3719,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 ###### e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1°, ainsi qu’aux c) et d) du présent 2°.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 9 -->
 
 ###### ANNEXE 9
 
@@ -3890,12 +3789,10 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 9 | 123 -->
 
 a – Effectifs moyens annuels b – Effectifs fin de période c – Effectifs permanents d – Effectif au 31 mars N+1 e – ETP payés f – effectif moyen mensuel (1) Chiffre 2016 retraité de la nouvelle méthode de calcul de l’effectif payé
 
 <!-- p. 124 -->
-<!-- entete-page: 124 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 10 -->
 
 ###### ANNEXE 10
 
@@ -3956,7 +3853,6 @@ Il a également travaillé au sein du cabinet de Loyola de Palacio, vice-présid
 Charles Sarrazin a exercé des fonctions de magistrat fiscaliste au Tribunal administratif de Paris avant de rejoindre la direction générale du Trésor en 2005 en tant qu’adjoint au bureau de la politique commerciale. Il a ensuite travaillé au sein du service du financement de l’économie de cette même direction comme rapporteur au CIRI, puis en tant que chef du bureau des financements d’intérêt général (Caisse des Dépôts, fonds d’épargne, logement social) entre 2009 et 2012, et enfin comme chef du bureau de la régulation des entreprises et de la stabilité financière de 2012 à 2014.
 
 <!-- p. 125 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 10 | 125 -->
 
 Entre janvier 2015 et août 2017, il a exercé, toujours au sein de la direction générale du Trésor, les fonctions de sous-directeur en charge du financement international des entreprises. De janvier à mai 2012, Charles Sarrazin a en outre occupé au sein du cabinet du Premier ministre les fonctions de conseiller économie, finances et entreprises.
 

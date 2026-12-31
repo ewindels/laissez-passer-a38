@@ -69,7 +69,6 @@ Assemblée nationale (17ème législ.) : 324, 459, 462, 468, 471, 472, 486, 524,
 Sénat : 143 et 144 à 150 (2024-2025)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -92,7 +91,6 @@ Sénat : 143 et 144 à 150 (2024-2025)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - C. LES EFFECTIFS DES RÉSERVES OPÉRATIONNELLES PROGRESSENT, MAIS PAS ENCORE AUTANT QUE NÉCESSAIRE AU REGARD DE SON CARACTÈRE STRATÉGIQUE — p. 32
@@ -114,7 +112,6 @@ Sénat : 143 et 144 à 150 (2024-2025)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - III. OBSERVATIONS SUR LE COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS ». — p. 53
@@ -134,7 +131,6 @@ Sénat : 143 et 144 à 150 (2024-2025)
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -171,7 +167,6 @@ nationale (en %)
 Se sont ajoutés les surcoûts liés à divers troubles, dont 125 millions d'euros pour la gendarmerie et 30 millions pour la police nationale au titre de la crise en Nouvelle-Calédonie.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Il en a résulté une très forte réduction des marges de manœuvre budgétaires des deux forces, qui ont été contraintes de réduire certains postes de dépenses. Pour la police, celles en matière d’immobilier et de véhicules ont été les plus affectées. Pour la gendarmerie, diverses économies ont été réalisées, tandis que deux tiers des loyers dus aux bailleurs ne sont plus réglés à compter de septembre 2024, et ce jusqu’à l’ouverture de nouveaux crédits.
 
@@ -188,7 +183,6 @@ La trajectoire prévue par la LOPMI1, hors CAS « Pensions », est dépassée po
 [^1]: 1 Loi n° 2023-22 du 24 janvier 2023 d'orientation et de programmation du ministère de l'intérieur.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Comparaison des crédits ouverts en 2024 et demandés en 2025
 
@@ -207,7 +201,6 @@ Parmi les 239 nouvelles brigades dont la création a été annoncée, au 31 déc
 La DNPAF va, quant à elle, rapidement présenter un important besoin de renforts d’effectifs notamment pour accompagner la hausse du nombre de places en centres de rétention administrative (CRA) et pour mettre en œuvre le nouveau système d’enregistrement et de contrôle des données personnelles des ressortissants de pays tiers qui franchissent les frontières extérieures de l’espace Schengen (système EES).
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Si les effectifs n’étaient pas augmentés par le Gouvernement par amendement dès cette année, comme cela a pu être évoqué, il faudra assurer un rattrapage dès 2026 et 2027.
 
@@ -226,7 +219,6 @@ Le niveau des crédits d’investissement en AE constitue ainsi pour la police u
 [^1]: 1 Projet annuel de performances « Sécurités », annexé au projet de loi de finances pour 2025.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 ## Le budget de la gendarmerie nationale pour 2025
 
@@ -247,7 +239,6 @@ La politique mise en œuvre produit des résultats : le nombre de morts sur les 
 [^1]: 1 Le montant du loyer annuel est fixé, en application des décrets et circulaires applicables, en appliquant un taux entre 6 % et 7 % aux dépenses réelles de construction de l’immeuble, dans la limite d’un « coût plafond » par unité-logement.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Les crédits du programme 207 sont principalement consacrés aux actions de communication, d’éducation, de prévention et à l’organisation du permis de conduire (fonctionnement courant et examens). Ils sont en baisse de 25,8 millions d’euros en AE (- 23,3 %) et en CP (- 23,7 %) par rapport à 2024. La réduction des crédits en 2025 concerne les trois actions du programme. Elle est concentrée en particulier sur la baisse des crédits dédiés aux systèmes d’information de la délégation à la sécurité routière et aux actions locales de sécurité routière.
 
@@ -266,7 +257,6 @@ L’article 49 de la loi organique relative aux lois de finances (LOLF) fixe au 
 [^1]: 1 Respectivement programmes 754 « Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières » et 755 « Désendettement de l’État ». 2 Et 4 160 actifs.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 # PREMIÈRE PARTIE LES PROGRAMMES « POLICE NATIONALE »
 
@@ -285,7 +275,6 @@ La présente première partie du rapport porte sur les programmes 176 et 152, ta
 [^2]: 2 « Concernant les dépenses de l’État, le Gouvernement a l’intention de proposer en cours de débats certains rehaussements de crédits. Cela concernera les crédits du ministère de la Justice, qui seront réévalués à l’initiative du Gouvernement, tout comme ceux du ministère de l’Intérieur (…) ». 3 Le programme « Sécurité civile » relève de la compétence du rapporteur spécial Jean-Pierre Vogel.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ## I. UN BUDGET QUI DOIT ÊTRE ANALYSÉ À LA LUMIÈRE DE
 
@@ -308,7 +297,6 @@ La détérioration de l’estimation du solde budgétaire attendu pour l’État
 [^1]: 1 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 B. …TANDIS QUE DES DÉPENSES EXCEPTIONNELLES ET DES SURCOÛTS
 
@@ -325,7 +313,6 @@ Le coût est à ce jour estimé à 813,9 millions d’euros pour la police natio
 [^1]: 1 Le rapporteur spécial ne dispose pas des données concernant l’estimation initiale. 2 Réponses de la direction générale de la police nationale au questionnaire du rapporteur spécial. 3 Sur la période de 2020 à 2023, ont été engagés 155,7 millions d’euros en AE et 73,3 millions d’euros en CP, ayant permis l’acquisition de 1 062 véhicules, d’armements et équipements spécialisés, d’une salle de commandement, d’investissements dans les systèmes d’information et de communication (notamment du plan de vidéoprotection de la ville de Paris), ou encore la réservation anticipée de chambres pour l’hébergement des personnels.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Ventilation de l’estimation du coût de la sécurisation des JOP en 2024
 
@@ -346,7 +333,6 @@ Pour la gendarmerie nationale, le coût est estimé à 327 millions d’euros su
 [^1]: 1 S’ajoutent à ces dépenses celles prises en charge de 2020 à 2023, voir supra. 2 Réponses de la direction générale de la gendarmerie nationale au questionnaire du rapporteur spécial.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 ## très significatif. Ce coût se décompose en 125,6 millions d’euros de dépenses de masse salariale, soit 38,4 %, et de 201,4 millions d’euros de dépenses « hors titre 2 », soit 61,6 %.
 
@@ -369,7 +355,6 @@ S’agissant des dépenses de personnel, le coût de 201,4 millions d’euros se
 [^1]: 1 S’ajoutent à ces dépenses celles prises en charge de 2020 à 2023, voir supra.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 la masse salariale (454,2 millions d’euros) et 60,2 % au titre des autres types de dépenses (« hors titre 2 », 686,7 millions d’euros), en particulier en matière de crédits de fonctionnement et d’investissement. La police nationale a assumé 71,3 % du coût pour les FSI, et la gendarmerie nationale 28,7 %.
 
@@ -390,7 +375,6 @@ Outre les JOP, l’année 2024 a également été marquée par une forme d’« 
 [^1]: 1 Selon les termes utilisés dans le projet annuel de performances de la mission « Sécurités ».
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Selon les informations recueillies par le rapporteur spécial1, le coût additionnel des mesures de rétablissement de l’ordre en Nouvelle-Calédonie pourrait être en 2024 de 125 millions d’euros pour la gendarmerie nationale et de 30 millions d’euros pour la police nationale.
 
@@ -415,7 +399,6 @@ Mais l’effet d’éviction sur les dépenses pilotables a également été ré
 [^1]: 1 Auditions de la direction générale de la gendarmerie nationale et de la direction générale de la police nationale par le rapporteur spécial. 2 Réponses de la direction générale de la police nationale au questionnaire du rapporteur spécial.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Ainsi, elle a réduit ses dépenses en matière de loyers, en même temps qu’elle a procédé à diverses mesures d’économies concernant les véhicules, les équipements technologiques et les frais de déplacement.
 
@@ -436,7 +419,6 @@ En effet, selon les informations recueillies par le rapporteur spécial1, la gen
 [^1]: 1 Audition de la direction générale de la gendarmerie nationale (DGGN) et réponses de la DGGN au questionnaire du rapporteur spécial. 2 Selon les informations transmises par la direction générale de la gendarmerie nationale au rapporteur spécial le 22 novembre 2024. Les 90,1 millions d’euros correspondent à 82,5 millions d’euros pour l’échéance de septembre (qui correspond également à des échéances trimestrielles), et à 3,8 millions d’euros en octobre, puis en novembre. 3 Selon les informations transmises par la direction générale de la gendarmerie nationale au rapporteur spécial le 22 novembre 2024.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Si le rapporteur spécial comprend qu’il ne soit pas possible de payer les loyers au détriment d’activités opérationnelles indispensables aux territoires, il constate que la situation actuelle est inacceptable et met en difficultés les collectivités territoriales. Une solution doit être trouvée pour régler le problème au plus vite, notamment dans le cadre de la loi de finances de fin de gestion pour 2024, afin de permettre à la gendarmerie nationale de faire face à ses obligations.
 
@@ -451,7 +433,6 @@ En outre, il remarque qu’au regard de ces mêmes éléments, la pertinence d�
 Enfin, il souligne le risque réel – voire probable – qu’une partie des dépenses exceptionnelles générées en 2024, que le montant de CP ne permettrait pas de couvrir avant la fin de l’année, conduise à une nette hausse des reports de charges, dont l’amortissement viendrait grever les crédits ouverts pour 2025. Il invite le Gouvernement à régler ce qui peut l’être dès la loi de finances de fin de gestion pour 2024, en particulier s’agissant des loyers impayés, afin de ne pas entrer à crédit dans l’année 2025.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 II. UN BUDGET POUR 2025 QUI RESPECTE LA TRAJECTOIRE BUDGÉTAIRE FIXÉE PAR LA LOPMI, MALGRÉ UN CONTEXTE DE FORTE CONTRAINTE BUDGÉTAIRE POUR L’ÉTAT
 
@@ -468,7 +449,6 @@ Au total, la hausse cumulée de crédits sur les cinq années 2023-2027 doit att
 [^1]: 1 Loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur. 2 La LOPMI couvre trois missions (« Sécurités », « Administration générale et territoriale de l’État », et « Immigration, asile et intégration »), le compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » et les taxes affectées à l’ANTS (Agence nationale des titres sécurisés). Sont toutefois exclus du périmètre de la LOPMI le programme 232 « Vie politique » de la mission « Administration générale et territoriale de l’État », les programmes 754 et 755 du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers », et les programmes « Outre-mer ». 3 https://www.assemblee-nationale.fr/dyn/16/amendements/0343/CION_LOIS/CL540. Sur le fond, cette hausse du financement était justifiée par les auteurs de l’amendement par la nécessité de renforcer de 60 millions d’euros par an le financement des centres de rétention administrative (CRA).
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 <!-- tableau id=p023-t156 pages=23 -->
 - **Titre** : Trajectoire budgétaire proposée par le projet de loi LOPMI pour le ministère de l’Intérieur pour les années 2023 à 20271
@@ -490,7 +470,6 @@ Au total, la hausse cumulée de crédits sur les cinq années 2023-2027 doit att
 [^2]: 2 Voir supra.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Il prévoit notamment la trajectoire suivante pour les programmes 176 « Police nationale » et 152 « Gendarmerie nationale » :
 
@@ -527,7 +506,6 @@ par la LOPMI pour le programme 152 « Gendarmerie nationale »,
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 ## 2. Le budget pour 2025 des deux programmes respecte globalement la trajectoire prévue
 
@@ -558,7 +536,6 @@ Elle s’opère en présence de transferts de périmètre de faible ampleur. Sur
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 À l’inverse de l’année dernière, la hausse bénéficie davantage au programme 152 « Gendarmerie nationale » (+ 335 millions d’euros en AE et + 538 millions d’euros en CP, soit respectivement + 3,0 % et + 5,2 %) qu’au programme 176 « Police nationale » (+ 383 millions d’euros en AE et + 437 millions d’euros en CP, soit respectivement + 2,9 % et + 3,4 %).
 
@@ -571,7 +548,6 @@ pour la police nationale
 Source : commission des finances du Sénat (d’après les documents budgétaires)
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Comparaison des crédits ouverts en 2024 et demandés en 2025
 
@@ -586,7 +562,6 @@ Il convient toutefois de noter que le Gouvernement pourrait déposer un amendeme
 [^1]: 1 Réduction des indemnités journalières dans le cadre d’un « arrêt maladie », et extension du délai de carence applicable de 1 à 3 jours.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 ## III. LE BUDGET POUR 2025 MARQUE UNE PAUSE DANS LA HAUSSE
 
@@ -609,7 +584,6 @@ Le 2 octobre 2023, le Président de la République a présenté la carte des 239
 [^1]: 1 Réponses de la direction générale de la police nationale et de la direction générale de la police nationale aux questionnaires du rapporteur spécial. 2 En raison des modes de calcul pluriannuels du plafond d’emplois, l’absence de création de postes en 2025 n’empêche pas celui-ci d’augmenter. Il progresse ainsi de 151 959 à 152 690 pour la police nationale et de 102 623 à 103 077 pour la gendarmerie nationale. 3 Dans le rapport annexé de la LOPMI, il est annoncé la création de 200 nouvelles brigades.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Selon les informations transmises au rapporteur spécial1, le calendrier prévisionnel prévoit l’ouverture de 80 nouvelles brigades en 2024 et 57 en 2025. Au 31 décembre 2024, les 80 premières brigades (28 fixes et 52 mobiles) devraient effectivement être en place, dans 64 départements de métropole et 8 départements ou collectivités d’outre-mer (voir la carte en annexe).
 
@@ -628,7 +602,6 @@ Au sein de la police nationale, la direction nationale de la police aux frontiè
 [^1]: 1 Réponses de la direction générale de la police nationale au questionnaire du rapporteur spécial.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 La direction nationale de la police aux frontières (DNPAF)
 
@@ -655,7 +628,6 @@ La sécurisation des frontières n’incombe toutefois pas qu’à la police nat
 Environ 1 000 gendarmes mobiles et départementaux sont engagés à temps plein sur les missions de lutte contre l’immigration irrégulière ; s’y ajoutent environ 2 000 réservistes mobilisés quotidiennement.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Face au besoin impérieux de protéger nos frontières et de lutter contre l’immigration clandestine, les moyens des deux forces doivent encore être renforcés.
 
@@ -670,7 +642,6 @@ Dans ces conditions, comme pour ce qui concerne la création de nouvelles brigad
 [^1]: 1 Réponses de la DGPN au questionnaire du rapporteur spécial.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 C. LES EFFECTIFS DES RÉSERVES OPÉRATIONNELLES PROGRESSENT,
 
@@ -685,7 +656,6 @@ La réserve opérationnelle de la police nationale (ROPN), créée en 2022, comp
 L’atteinte des objectifs ambitieux fixés par la LOPMI nécessitera un accompagnement financier adéquat. En 2025, après neutralisation des primes liées aux JOP en 2024, les crédits de la réserve de la gendarmerie seront en baisse de 15 millions d’euros par rapport à 2024, pour s’établir à 75,6 millions d’euros, et ceux de la police nationale restent stables, à 43 millions d’euros.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 ## IV. DES ÉVOLUTIONS BUDGÉTAIRES DE NATURE SENSIBLEMENT
 
@@ -702,7 +672,6 @@ Ainsi que le précisent les documents budgétaires, la police nationale contribu
 [^1]: 1 Voir infra. 2 Projet annuel de performances « Sécurités », annexé au projet de loi de finances pour 2025.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 A. ALORS QUE LES DÉPENSES DE PERSONNEL NE REPRÉSENTENT
 
@@ -725,7 +694,6 @@ Hors CAS « Pensions », la hausse des dépenses de « titre 2 » s’expliquait
 [^1]: 1 Réponses de la DGPN au questionnaire du rapporteur spécial.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Les mesures générales, qui présentent un effet « cliquet », continuent de jouer un rôle structurel dans le niveau élevé des dépenses de personnel en 2025 pour la police nationale, à hauteur de 169,3 millions d’euros (revalorisations du point d’indice et du SMIC). En revanche, l’effet est nul pour la gendarmerie en 2025.
 
@@ -742,7 +710,6 @@ S’agissant de la gendarmerie nationale, le coût de ces mesures – qui consis
 [^1]: 1 Réponses de la DGGN au questionnaire du rapporteur spécial.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Part des dépenses de personnel dans l’ensemble des dépenses
 
@@ -761,7 +728,6 @@ Il apparaît important de poursuivre le rééquilibrage entre les types de dépe
 [^1]: 1 Voir supra.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 B. DES CRÉDITS « HORS TITRE 2 » QUI AUGMENTENT NETTEMENT POUR
 
@@ -784,7 +750,6 @@ Il apparaît ainsi que le budget pour 2025 porte un effort significatif de la mi
 [^2]: 2 Voir tableaux supra.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 ## 2. La police nationale voit ses crédits « hors titre 2 » rester relativement constants en CP, tandis que les AE d’investissement se réduisent très nettement
 
@@ -807,7 +772,6 @@ En 2025, les dépenses liées au fonctionnement des véhicules de la police nati
 [^1]: 1 Protection, habillement, armements divers, munitions, etc. 2 Renouvellement du marché de l’habillement pour la période 2024 à 2027.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 En revanche, les dépenses d’acquisition de moyens mobiles sont en nette baisse par rapport aux crédits initiaux de 2024. Elles sont de 65 millions d’euros en AE et de 75 millions d’euros en CP, soit une réduction de 55 % en AE (- 78 millions d’euros) et de 47 % en CP (- 68 millions d’euros). Il convient toutefois de noter qu’en exécution, les crédits finalement disponibles ont été fortement réduits en 2024 du fait du contexte budgétaire pour le programme1. Selon toute vraisemblance, les crédits exécutés en 2025 seront en réalité supérieurs à ceux de 2024 (à savoir environ 28,5 millions d’euros en AE et 42,8 millions d’euros en CP2).
 
@@ -828,7 +792,6 @@ En 2025, les dépenses de fonctionnement en matière immobilière pour la police
 [^4]: 4 Idem.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 En revanche, les dépenses d’investissement en matière immobilière sont en nette baisse en AE (- 34 %, soit - 180 millions d’euros), tandis qu’elles augmentent en CP (+ 33 %, soit + 69 millions d’euros). Il convient de noter qu’en exécution, les crédits immobiliers ont été fortement réduits en 20241.
 
@@ -849,7 +812,6 @@ Il convient de remarquer que si cette dynamique est très positive, elle répond
 [^1]: 1 Voir supra. 2 Réponses de la DGPN au questionnaire du rapporteur spécial.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 a) Une baisse en trompe l’œil d’une partie des AE
 
@@ -872,7 +834,6 @@ Les crédits dédiés à l’immobilier de la gendarmerie sont ventilés entre d
 [^2]: 2 Idem.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 La nécessité de mettre fin au désordre bâtimentaire
 
@@ -901,7 +862,6 @@ Les CP restent, quant à eux, néanmoins stables pour les marchés de partenaria
 [^1]: 1 Rapport d’information fait au nom de la commission des finances sur l’immobilier de la gendarmerie nationale, M. Bruno BELIN, déposé le 10 juillet 2024. 2 Le montant du loyer annuel est fixé, en application des décrets et circulaires applicables, en appliquant un taux entre 6 % et 7 % aux dépenses réelles de construction de l’immeuble dans la limite d’un « coût plafond » par unité-logement. 3 Réponses de la DGGN au questionnaire du rapporteur spécial.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Cette évolution générale des crédits d’investissement est saluée par le rapporteur spécial. Néanmoins, il convient de noter qu’elle ne suffira pas à régler les importants écueils constatés ces dernières années en matière d’investissement pour la gendarmerie nationale. Selon la formulation utilisée dans les documents budgétaires, les crédits prévus pour 2025 pour la gendarmerie ne marquent qu’« un début de remontée progressive des enveloppes allouées à l’immobilier domanial ». Il est rappelé que la gendarmerie estime à 400 millions d’euros les besoins annuels en investissement nécessaires, soit un niveau nettement supérieur à celui prévu en 2025.
 
@@ -920,7 +880,6 @@ S’agissant des moyens mobiles, le budget pour 2025 prévoit un effort importan
 [^2]: 2 Voir supra.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Les dépenses de fonctionnement sont en hausse de 61 % en AE/CP (+ 45 millions d’euros), de même que celles d’investissement, qui sont en progression de 197 % en AE (+ 69 millions d’euros) et de 116 % en CP (+ 57 millions d’euros). Les crédits de fonctionnement s’établissent à 120 millions d’euros en AE=CP et les crédits d’investissement à 104 millions d’euros en AE et à 106 millions d’euros en CP.
 
@@ -937,7 +896,6 @@ Les crédits, qui relèvent du seul fonctionnement pour la gendarmerie nationale
 Si des mouvements pluriannuels expliquent une partie de ces évolutions, la tendance dynamique constatée est vertueuse, l’opérationnalité des forces de gendarmerie dépendant fortement des outils numériques, qu’il s’agisse de matériels (équipements mobiles notamment) ou de technologies comme l’intelligence artificielle. La LOPMI a d’ailleurs fait du numérique une grande priorité.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 # DEUXIÈME PARTIE LE PROGRAMME 207 « SÉCURITÉ ET ÉDUCATION
 
@@ -966,7 +924,6 @@ La politique de la sécurité routière est par nature interministérielle. Au s
 La coordination interministérielle est assurée par le Comité interministériel de la sécurité routière (CISR), placé sous l’autorité du Premier ministre, qui fixe les orientations en matière de sécurité routière. C’est ensuite la Déléguée interministérielle à la sécurité routière (DISR), qui dirige en outre la DSR, qui prépare et met en œuvre la politique de sécurité routière. L’action locale est portée dans chaque département par le préfet.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Le CISR du 17 juillet 2023 a décidé du renouvellement des axes prioritaires de la politique de sécurité routière, autour de 7 axes :
 
@@ -1001,7 +958,6 @@ B. …QUI OBTIENT DES RÉSULTATS
 Les résultats de la politique de sécurité routière peuvent être appréciés au regard du nombre d’accidents routiers observés, et notamment du nombre de décès afférents. De ce point de vue, les évolutions pluriannuelles doivent faire abstraction de la période marquée par la diffusion du Covid-19, qui a fortement affecté la circulation routière. L’année 2019 est ainsi considérée comme l’année de référence pour comparer les résultats obtenus dans la décennie 2020.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Évolution de la mortalité routière annuelle en France métropolitaine depuis 2010
 
@@ -1022,7 +978,6 @@ Source : commission des finances
 [^1]: 1 En outre, on estime à 235 000 le nombre de blessés, dont 16 000 seraient blessés gravement. 2 Selon les réponses de la délégation à la sécurité routière au questionnaire du rapporteur spécial.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Selon les informations recueillies par le rapporteur spécial, sur la période 2021-2023, une vitesse excessive ou inadaptée est la première des causes identifiées chez les présumés responsables d’accidents mortels. La conduite sous influence d’alcool est la deuxième cause, tandis que l’inattention, les stupéfiants et les malaises sont identifiés pour respectivement 13 %, 12 % et 10 % des présumés responsables d’accidents1. Il est rappelé qu’un accident peut résulter de différents facteurs.
 
@@ -1035,7 +990,6 @@ Source : Observatoire national interministériel de sécurité routière
 [^1]: 1 Idem.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 II. OBSERVATIONS SUR LE PROGRAMME 207 « SÉCURITÉ ET ÉDUCATION ROUTIÈRES »
 
@@ -1074,7 +1028,6 @@ FDC et ADP : fonds de concours et attributions de produits.
 Source : commission des finances du Sénat, d’après les documents budgétaires
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Le programme 207 connait une baisse de ses crédits de 25,8 millions d’euros en AE (- 23,3 %) et en CP (- 23,7 %) par rapport à la loi de finances initiale pour 2024. Ses crédits s’établissent à 84,6 millions d’euros en AE et à 83,1 millions d’euros en CP.
 
@@ -1101,7 +1054,6 @@ Pour permettre l’augmentation du nombre de places d’examens au permis de con
 [^1]: 1 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 - la mobilisation des inspecteurs retraités toujours titulaires de leur qualification professionnelle.
 
@@ -1122,7 +1074,6 @@ Ils s’établissent toutefois à un niveau inférieur à ce qui était prévu d
 [^1]: 1 Réponses de la délégation à la sécurité routière au questionnaire du rapporteur spécial.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Trajectoire budgétaire indicative prévue pour les années 2023 à 2027 par la LOPMI pour le programme 207 « Sécurité et éducation routières
 
@@ -1139,7 +1090,6 @@ Trajectoire budgétaire indicative prévue pour les années 2023 à 2027 par la 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 ## III. OBSERVATIONS SUR LE COMPTE D’AFFECTATION SPÉCIALE
 
@@ -1174,7 +1124,6 @@ Depuis le 1er janvier 2017, la section 1 « Contrôle automatisé » ne comprend
 [^2]: 2 Conformément à l’article 21 de la LOLF, « les comptes d’affectation spéciale retracent, dans les conditions prévues par une loi de finances, des opérations budgétaires financées au moyen de recettes particulières qui sont, par nature, en relation directe avec les dépenses concernées ».
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 ## La section 2 « Circulation et stationnement routiers » comprend :
 
@@ -1203,7 +1152,6 @@ Source : commission des finances
 [^1]: 1 Voir infra. 2 Décret n° 2016-1955 du 28 décembre 2016 portant application des dispositions des articles L. 121-3 et L. 130-9 du code de la route.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 - le produit des autres amendes de la police de la circulation forfaitaires, dites « AF hors radars », et des amendes forfaitaires majorées, dites « AFM » (radars et hors radars).
 
@@ -1222,7 +1170,6 @@ Source : projet annuel de performances « Contrôle de la circulation et du stat
 [^1]: 1 Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. 2 Ce plafond est fixé aujourd’hui à 339,95 millions d’euros ; l’article 37 du projet de loi de finances pour 2025 prévoit de l’abaisser à 336,65 millions d’euros.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 - une seconde fraction bénéficie à la section 2 « Circulation et stationnement routiers » », dans le respect d’un plafond défini par l’article 49 de ladite loi1. Une première partie de cette fraction est affectée au programme 754 « Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières ». La seconde partie de la fraction est affectée au programme 755 « Désendettement de l’État » ;
 
@@ -1253,7 +1200,6 @@ Source : commission des finances
 [^5]: 5 Voir infra.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Ce schéma de répartition des recettes au sein du CAS Radars s’applique tant aux recettes prévues en loi de finances initiale qu’aux éventuels hausses de recettes en cours d’exécution, sauf disposition législative contraire. Les dépenses correspondantes varient chaque année en fonction du rendement des amendes, qui tend à augmenter.
 
@@ -1280,7 +1226,6 @@ Ses missions ont été progressivement élargies, lui permettant d’agir en qua
 [^4]: 4 Voir infra.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 - la gestion des forfaits de post-stationnement (FPS), pour les collectivités qui le sollicitent depuis la dépénalisation et la décentralisation du stationnement payant ;
 
@@ -1297,7 +1242,6 @@ En 2025, certaines affectations de recettes des amendes ne présentent ainsi auc
 Au total, sur un rendement cumulé de 2,193 milliards d’euros issu des amendes, a minima 770 millions d’euros des dépenses ne présentent aucun lien avec la sécurité ou les infrastructures routières, soit plus d’un tiers des crédits (35,1 %).
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Ventilation de l’affectation des recettes des amendes en 2025
 
@@ -1316,7 +1260,6 @@ La hausse des recettes du CAS provient des « AFM » et des « AF hors radars »
 [^1]: 1 Les dépenses augmentent très légèrement plus, de 310 000 euros. 2 Il était de + 310 000 euros en 2024 et était également nul en 2023.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Évolution des crédits de la mission « Contrôle de la circulation
 
@@ -1355,7 +1298,6 @@ Ces crédits financent quatre postes principaux.
 Premièrement, le poste de dépenses principal du programme concerne l’action et les moyens mis en œuvre par l’État dans le cadre du système de contrôle-sanction automatisé (radars), à l’exception des moyens humains nécessaires à la mise en œuvre des dispositifs mobiles et ceux alloués au traitement automatisé des infractions. 196,5 millions d’euros sont prévus à ce titre en 2025, en baisse de - 2,4 %, soit - 5 millions d’euros, par rapport à 2024.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Au 1er septembre 2024, le parc de radars était au total de 4 746 équipements opérationnels (contre 4 094 au 1er janvier 2020). L’objectif en 2025 est de maintenir ce nombre entre 4 600 et 4 800. Sur ce total, 4 160 devraient être actifs1, comme c’est déjà le cas aujourd’hui. Le nombre de radars opérationnels et actifs est ainsi désormais conforme aux objectifs. Le taux de disponibilité des radars est élevé en dépit de nombreux actes de vandalisme : en 2023, il était de plus de 90 %2.
 
@@ -1384,7 +1326,6 @@ Il convient de noter qu’outre les radars installés par l’État, s’ajouten
 [^1]: 1 Le parc « opérationnel » est à distinguer du parc « actif ». À la différence des radars fixes, les radars mobiles et les radars autonomes déplaçables ne sont pas utilisés en permanence. 2 La cible en 2024 et pour les années postérieures est de 93 %. 3 Réponses de la délégation à la sécurité routière au questionnaire du rapporteur spécial. 4 Loi n° 2019 1428 du 24 décembre 2019 d’Orientation des Mobilités (LOM).
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 du 21 février 20221 pour garantir le respect des mesures de régulation de la circulation routière et celui de normes antipollution (zones à faibles émissions mobilité, voies réservées, péage à flux libre, surcharge des poids lourds, etc.). L’ANTAI traite ces infractions issues des nouveaux dispositifs de contrôle automatisé.
 
@@ -1407,7 +1348,6 @@ Troisièmement, le programme finance les dépenses en lien avec le système du p
 [^1]: 1 Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale. 2 Un décret d’application du 8 mars 20242 énumère les pièces à fournir en appui de la demande et fixe un délai de 3 mois au préfet pour prendre sa décision. En l’absence de celle-ci, son avis est réputé défavorable. 3 https://www.ugap.fr/reunion-de-pre-information-pour-le-marche-radars-collectivites-c4589294?parentId=4467722. 4 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Enfin, le programme porte plusieurs dépenses de soutien (3,8 millions d’euros en 2025).
 
@@ -1432,7 +1372,6 @@ Six AFD sont par ailleurs en cours d’expérimentation, auxquelles cinq autres 
 Source : commission des finances, d’après les documents budgétaires
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 La généralisation de la verbalisation électronique est achevée dans les services de l’État (police et gendarmerie nationales) depuis juin 2012 et le déploiement de la solution électronique continue sa progression auprès des collectivités territoriales volontaires. Selon le projet annuel de performances, fin 2023, 4 700 communes utilisaient ainsi une solution de verbalisation électronique (pour leurs agents municipaux, dont les policiers municipaux), dont la quasi-totalité des villes de plus de 50 000 habitants. En 2023, les communes équipées du PVe ont généré 7,9 millions d’avis de contravention (ACO) initiaux, contre 7,8 millions en 2022.
 
@@ -1458,7 +1397,6 @@ Trajectoire budgétaire indicative prévue pour les années 2023 à 2027 par la 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 ## 3. Des crédits en faveur de l’équipement des collectivités territoriales et du désendettement de l’État en progression
 
@@ -1485,7 +1423,6 @@ Le budget de l’Agence est financé par deux programmes du compte d’affectati
 [^1]: 1 Voir supra.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Le rapporteur spécial constate que les financements octroyés par l’État à l’ANTAI tendent à croître ces dernières années. En 2024, les crédits dédiés à l’Agence via ces deux programmes étaient ainsi respectivement de 89,5 millions d’euros et 26,2 millions d’euros, soit un total de 115,7 millions d’euros ; la hausse est ainsi de 7,6 % en un an, soit + 8,8 millions d’euros.
 
@@ -1520,7 +1457,6 @@ Au total, l’ANTAI bénéficierait ainsi de 137,5 millions d’euros en 2025 pa
 [^3]: 3 Voir supra.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 La décentralisation et la dépénalisation du stationnement payant depuis 2018
 
@@ -1537,7 +1473,6 @@ Source : commission des finances
 [^1]: 1 Loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles. 2 Les 2 % de collectivités restantes ont décidé d’assurer par elles-mêmes ou par l’intermédiaire d’un prestataire privé la notification des avis de paiement de FPS. L’ANTAI intervient alors pour émettre les titres exécutoires et traiter les FPS majorés.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 # EXAMEN PAR L’ASSEMBLÉE NATIONALE
 
@@ -1546,7 +1481,6 @@ En première lecture, l’Assemblée nationale n’ayant pas adopté la premièr
 En conséquence, sont considérés comme rejetés les crédits de la mission « Sécurités » et donc des programmes 176 « Police nationale », 152 « Gendarmerie nationale, 207 « Sécurité et éducation routières » et du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers ».
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -1565,7 +1499,6 @@ Pour leur sécurisation, les jeux ont mobilisé jusqu’à 35 000 policiers et g
 La gendarmerie avait d’abord annoncé un coût de 60 millions d’euros, pour la part qui lui revenait en 2024. Nous savons aujourd’hui que le coût pour la police nationale est d’environ 814 millions d’euros, sur la période 2020-2024. En ce qui concerne la gendarmerie, en retenant une période de trois années prenant en compte la préparation des jeux, nous aboutissons à environ 327 millions d’euros. Cela nous permet de dire que la sécurité des jeux a représenté un coût total de l’ordre d’un peu plus de 1,1 milliard d’euros, pour ce qui concerne la police et la gendarmerie nationales.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 D’autres événements encore ont pesé en 2024 sur les personnels et les budgets de la sécurité. Je pense à ce qui s’est passé et continue de se passer en outre-mer.
 
@@ -1582,7 +1515,6 @@ On y trouve ensuite quelques enjeux bien ciblés. Le Président de la Républiqu
 Le schéma d’emplois attendu initialement était de 500 nouveaux équivalents temps plein (ETP) pour la gendarmerie et de 356 postes pour la police nationale. Plus rien, désormais, n’est prévu en 2025 de ce point de vue. Ce sera, bien évidemment, une difficulté. Faudra-t-il procéder à des redéploiements ? Je m’en entretiendrai dans les prochains jours avec le nouveau directeur général de la gendarmerie nationale. Mais il ne sera pas possible de faire autant avec moins d’effectifs que prévus.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Les militaires de la gendarmerie sont par ailleurs particulièrement sollicités depuis plusieurs mois pour des transfèrements de détenus, après le double assassinat de deux fonctionnaires de l’administration pénitentiaire survenu à un péage de l’Eure, tandis que trois autres agents ont été grièvement blessés. Nous avons aussi vu, à la fin de la semaine dernière, des départements comme l’Ardèche et la Vienne confrontés à des réalités criminelles terribles.
 
@@ -1597,7 +1529,6 @@ M. Jean Pierre Vogel, rapporteur spécial de la mission « Sécurités ». – L
 Passé cette observation, deux éléments sont à retenir dans l’analyse des crédits.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Premièrement, les crédits d’investissement sont en baisse de presque 90 % en AE et de 30 % en CP. Cette diminution est à nuancer pour deux raisons. D’une part, le niveau d’investissement est extrêmement variable d’une année sur l’autre en fonction des commandes d’aéronefs. Or le renouvellement de la flotte d’avions bombardiers d’eau est reporté à l’horizon de 2030. D’autre part, la LFI 2024 avait prévu d’importants crédits d’investissement pour la création d’une nouvelle unité terrestre ainsi que pour la sécurisation des jeux Olympiques et Paralympiques de 2024. Cela me permet d’ailleurs de saluer le travail formidable accompli par l’ensemble des acteurs de la sécurité civile, professionnels et bénévoles, lesquels ont démontré l’efficacité et la résilience du modèle français de sécurité en cette année olympique.
 
@@ -1616,7 +1547,6 @@ Tout d’abord, le renouvellement de la flotte d’hélicoptères se poursuit au
 Ensuite, le budget 2025 consacre la pérennisation de crédits dédiés à la location d’aéronefs. Dans le PLF 2025, 30 millions d’euros d’AE et de CP permettront la location de dix hélicoptères et de six avions. Dans l’attente de la livraison d’appareils neufs, et face à des saisons de feux d’intensité variable, la location offre une solution viable d’un double point de vue budgétaire et opérationnel.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Enfin, je ne vous cache pas une certaine inquiétude sur l’entretien et le renouvellement de la flotte française de douze canadairs. Ce renouvellement continue d’être repoussé dans le temps, après avoir été promis à l’échéance de 2027. Un contrat avec un industriel canadien a finalement été conclu via la Commission européenne cet été, mais les deux premiers appareils destinés à la France ne devraient être livrés qu’en 2030. Il faut donc composer avec la flotte existante pendant encore au moins cinq à dix ans. Or cette flotte est vieillissante, ce qui contraint à ménager les appareils et conduit à complexifier leur entretien, voire impose de faire évoluer la doctrine française de lutte contre les incendies.
 
@@ -1633,7 +1563,6 @@ Or d’autres défis capacitaires s’imposent à nous, et les travaux du Sénat
 Les conclusions de la très récente mission de contrôle relative aux inondations survenues en 2023 et en 2024, menée par nos collègues Jean-François Rapin et Jean-Yves Roux, soulignent le fait que le changement climatique conduira à une hausse de la fréquence des inondations. Or, face à des inondations sans précédent, les services de secours ont été confrontés à leurs limites, nécessitant l'intervention de renforts européens bienvenus, mais avec des délais trop longs au regard de l’urgence des situations. Il paraît donc légitime de réfléchir à la mise en place de dispositifs de financement consacrés au renforcement des moyens de prévention et de lutte contre ce risque, par la voie de pactes capacitaires « inondations » ou par l’achat de moyens mutualisés directement par l’État.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Le sujet des inondations m’amène à celui de la modernisation des dispositifs des systèmes d’information, de communication et d’alerte de la sécurité civile.
 
@@ -1654,7 +1583,6 @@ J’évoquerai devant vous cinq points.
 Premièrement, comme chaque année, l’immobilier apparaît comme une difficulté majeure pour nos armées, quelles qu’elles soient, et pour nos gendarmes en particulier. Nous avions chiffré à un montant de 300 à
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 400 millions d’euros le budget annuel nécessaire afin d’entretenir les bâtiments et de créer des brigades neuves. À cet égard, 2024 a été une année catastrophique. Nous observons une augmentation des crédits pour 2025, mais nous resterons loin de l’objectif, avec des CP de l’ordre de 175 millions d’euros pour ce qui concerne l’investissement.
 
@@ -1671,7 +1599,6 @@ M. Jean-François Husson, rapporteur général. – Ma première question concer
 Je reste très attaché à ce que, sur ce sujet, l’État assume la mission régalienne qui est la sienne. Il convient de ne pas demander trop systématiquement aux collectivités de porter des projets qui ne ressortissent pas véritablement à leur compétence. D’une part, cela remet en cause le modèle d’une fonction régalienne ; d’autre part, les collectivités se retrouvent en porte-à-faux, quand on leur demande, dans le même temps, des efforts budgétaires supplémentaires.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Ma seconde question porte sur le CAS « Radars ». Il me semble qu’il est prévu, à compter de 2025, une source de financement complémentaire en direction de l’Agence nationale de traitement automatisé des infractions (Antai). Qu’est-ce qui la motive ? Est-elle temporaire ?
 
@@ -1690,7 +1617,6 @@ M. Laurent Somon. – Je me réjouis d’abord de l’augmentation des CP prévu
 En revanche, je m’inquiète au sujet de la police, puisque les annulations de crédits de février 2024, à hauteur de 134 millions d’euros, posent des problèmes pour les nouvelles constructions programmées et provoquent des retards de paiement. Il semble que les entreprises construisant actuellement des commissariats soient confrontées à des difficultés de trésorerie, qui empêchent l’État d’honorer les factures dues et les échéances prévues.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Sur la sécurité routière, le décret du 8 mars 2024, pris à la suite de la loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (3DS), précise les conditions dans lesquelles les collectivités locales peuvent installer ou demander l’installation de radars automatiques. Des installations sont-elles intervenues ? A-t-on une idée de ce que souhaitent les collectivités face à une sécurité routière qui se dégrade ?
 
@@ -1709,7 +1635,6 @@ M. Grégory Blanc. – Si l’on voit bien une augmentation des crédits du vole
 Je partage les alertes du rapporteur spécial Vogel, mais évidemment pas sa conclusion quand il nous invite à voter le budget de la mission, qui plus est à l’aube d’évolutions climatiques et alors qu’on demande aux collectivités de supporter près de la moitié des 25 milliards d’euros de l’effort attendu. Un double problème de financement et d’organisation tant humaine que matérielle des Sdis va se poser. Alors que le Beauvau de la sécurité civile est sur le point de s’ouvrir, comment renouvellera-t-on leurs équipements et investira-t-on dans les nouvelles technologies, en particulier l’intelligence artificielle (IA) ?
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Si l’État baisse ses crédits, comment soutiendra-t-on l’effort supplémentaire ? Cela signifie-t-il qu’il faille augmenter ou revoir l’assiette de la taxe spéciale sur les conventions d’assurances (TSCA) ?
 
@@ -1730,7 +1655,6 @@ En définitive, c’est notre crédibilité collective qui est en jeu. Nécessai
 S’agissant du moral des troupes, il s’accommode mal d’immeubles des années 1970 mal entretenus. Je l’ai constaté à Dijon, au cours d’un déplacement, où un code de bonne conduite très exigeant a dû être instauré dans ce type d’immeubles en raison de l’absence de toute isolation phonique qui y prévaut.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 La notion de fidélisation des effectifs se situe bien notamment à ce niveau des logements. Rappelons que les gendarmes ont une obligation de vivre sur leur lieu de travail. On peut certes toujours leur dire que la résilience est la première vertu du gendarme, mais derrière se pose la question de la situation des conjoints et des familles.
 
@@ -1749,7 +1673,6 @@ Enfin, la gendarmerie explique qu’il existe toujours un taux de vacance des po
 M. Jean Pierre Vogel, rapporteur spécial. – Le problème du financement de la sécurité civile constitue un véritable sujet. Le financement de la sécurité civile repose essentiellement sur les dépenses locales. Le budget consolidé des services d’incendie et de secours s’élève en 2022 à 5,6 milliards d’euros. Il est donc près de 7 fois supérieur aux crédits de paiement inscrits sur le programme 161 dans le PLF pour 2025.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 Le Beauvau de la sécurité devra apporter des réponses à ce problème, notamment sous l’angle de la TSCA. Nous avons interrogé les acteurs de la sécurité civile sur la possibilité de valoriser les actes de sauvegarde des biens. Une hausse des primes d’assurance pourrait ainsi prendre en compte une partie du financement des SDIS. La question du montant de la taxe de séjour se pose également dans des régions qui accueillent un nombre très élevé de touristes à certaines périodes de l’année et doivent consacrer des moyens importants pour garantir leur sécurité.
 
@@ -1770,7 +1693,6 @@ La commission a décidé de proposer au Sénat d'adopter, sans modification, les
 Réunie à nouveau le jeudi 21 novembre 2024, sous la présidence de M. Claude Raynal, président, la commission a confirmé définitivement ses votes émis sur toutes les missions, tous les budgets annexes, tous les comptes spéciaux et les articles rattachés aux missions, ainsi que les amendements qu’elle a adoptés, à l’exception des votes émis pour les missions « Culture », « Direction de l’action du Gouvernement », « Enseignement scolaire », « Médias, livre et industries culturelles », « Audiovisuel public », « Recherche et enseignement supérieur », ainsi que des comptes spéciaux qui s’y rattachent.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -1821,7 +1743,6 @@ Réunie à nouveau le jeudi 21 novembre 2024, sous la présidence de M. Claude R
 - Major Laurent CAPPELAERE ;
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 - Major Bruno TROMEUR ;
 
@@ -1830,17 +1751,14 @@ Réunie à nouveau le jeudi 21 novembre 2024, sous la présidence de M. Claude R
 - Adjudant-Chef Aline ROUY.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 ## ANNEXE CARTE DES 80 NOUVELLES BRIGADES DE LA GENDARMERIE NATIONALE AU 31 DÉCEMBRE 2024
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Source : gendarmerie nationale
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 # LA LOI EN CONSTRUCTION
 

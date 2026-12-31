@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Programme Gestion des finances publiques et des ressources humaines
 
@@ -51,7 +50,6 @@ Source : Cour des comptes
 Source : Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 3 -->
 
 ## Synthèse
 
@@ -70,7 +68,6 @@ Hors mesures de périmètre et hors fonds de concours et attributions de produit
 Pour 2018, les crédits de titre 2 sont en légère baisse de 0,8 % par rapport à 2017, soit 68,1 millions d'euros. Cette diminution de la masse salariale est essentiellement portée par la DGFiP (- 1,2 %, soit 82,4 millions d'euros), suivie par les administrations relevant du programme 218 (- 1,5 %, soit 6,8 millions d'euros). En revanche, la masse salariale de la DGDDI est en hausse de 2 %, soit 24,1 millions d'euros. C’est pourquoi, la lettre du Premier président du 16 octobre 2018 adressée au Président de la commission des finances de l’assemblée nationale désigne la NEB GFPRH comme NEB prioritaire au titre de l’évolution des effectifs de la douane. Le plafond d'emplois la mission pour 2018 est fixé à 126 536 ETPT, contre 128 023 ETPT en loi de finances initiale pour 2017. Cette évolution correspond à un schéma d'emplois de - 1 450 ETPT en 2018, légèrement supérieur à celui prévu en 2017 (-1398 ETPT).
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 L’ensemble des gestionnaires rencontrés ont souligné que la réduction de la réserve de précaution (3 %, contre 8 % en 2017) avait permis une meilleure prévisibilité et sincérité de la programmation et la gestion des crédits.
 
@@ -91,7 +88,6 @@ Le schéma d’emplois réalisé, avec une diminution de 1 902 ETPT, est supéri
 Cet écart résulte d’un nombre de départs en retraite plus élevé que prévu à la DGFiP (+ 500). Confrontée à la même problématique l’an dernier, la DGFiP avait recruté près de 500 agents de catégorie C en fin d’année afin de saturer son schéma d’emplois, ce qui avait été critiqué par la Cour dans la NEB 2017. En 2018, la DGFiP souhaitait également compenser ces départs par de nouveaux recrutements mais elle n’a pas pu le faire car les candidatures aux concours ont été très inférieures aux attentes, aussi bien en volume qu’en qualité. Des difficultés de recrutement ont été également constatées sur le programme 218, en particulier à la direction du budget, à l’agence pour l’informatique financière de l’État, à l’agence française anti-corruption, à la direction des achats de l’État (acheteurs) et à Tracfin (data scientists).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 5 -->
 
 Dans l’ensemble, avec 1 902 emplois supprimés en 2018, la mission GFPRH demeure l’une des principales contributrices à la réduction de l’emploi public au sein de l’État.
 
@@ -112,7 +108,6 @@ Recommandation n°3 : Résorber en 2017 le report de charges d’un trimestre du
 Les contributions au RAVGDT au titre des 3ème et 4ème trimestres 2017 ont été mises en paiement en 2018 de sorte que la dette au RAVGDT (7,5 M€) a été apurée au moment où le financement budgétaire de ce régime par le programme 302 a été remplacé par une partie de la taxe sur le produit des droits de consommation sur les tabacs. Dès lors, la recommandation de la Cour n’a plus lieu d’être.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Recommandation n°4 : Poursuivre la mise en cohérence des plafonds d’autorisations d’emplois des programmes de la mission GFPRH pour les rendre cohérents avec les crédits ouverts au titre des dépenses de personnel (recommandation 2015 et 2016 reconduite).
 
@@ -127,7 +122,6 @@ Recommandation n° 6 : DGFIP : Ne pas utiliser les écarts entre la prévision d
 En 2018, les départs à la retraite ont à nouveau été très largement supérieurs à la prévision (+ 500). La DGFiP a souhaité les compenser en recrutant en fin d’année mais elle n’a pas pu le faire car les candidatures aux concours ont été très inférieures aux attentes, aussi bien en volume qu’en qualité. La recommandation n’est donc pas reconduite.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 7 -->
 
 # Recommandations
 
@@ -138,7 +132,6 @@ Recommandation n°1 (Secrétariat général des ministères économiques et fina
 ##### Recommandation n°3 (direction générale des finances publiques et direction générale des douanes et droits indirects): Faire converger la typologie des indicateurs de fiscalité des entreprises des programmes 156 et 302 (recommandation de 2015, 2016 et 2017 reconduite).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -157,7 +150,6 @@ Introduction ...................................................................
 3.1 Les dépenses fiscales ............................................................ 40 3.2 Les opérateurs et les taxes affectées ..................................... 41 3.3 Les fonds sans personnalité juridique .................................. 41 3.4 Les programmes d’investissements d’avenir ........................ 41 3.5 Une dépense totale en baisse sur cinq ans ............................ 42 3.6 L’analyse de la performance ................................................ 42
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 9 -->
 
 ## Introduction
 
@@ -176,7 +168,6 @@ Elle se compose de quatre programmes qui peuvent être classés en deux grandes 
 [^1]: 1 Le programme 218 comprend les crédits des directions et services suivants : cabinets ministériels, secrétariat général, directions en charge de missions transversales (direction du budget, direction générale de l’administration et de la fonction publique, agence pour l'informatique financière de l'État, centre interministériel de services informatiques relatifs aux ressources humaines, direction des achats de l’État), l’inspection générale des finances (IGF), la délégation interministérielle à la transformation publiques (DITP), le contrôle général économique et financier (CGEFI)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - le programme 148 « Fonction publique », placé sous la responsabilité de la DGAFP, porte les crédits alloués à la formation des fonctionnaires de l’État, à l’action sociale interministérielle et depuis 2016 à l’apprentissage dans la fonction publique de l’État.
 
@@ -197,7 +188,6 @@ Elle se compose de quatre programmes qui peuvent être classés en deux grandes 
 et plusieurs autres directions et entités : direction des affaires juridiques (DAJ), service commun des laboratoires (SCL), autorité de régulation des jeux en ligne (ARJEL), haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’État (APIE), TRACFIN, médiateur des ministères économiques et financiers. Sont également inscrits sur ce programme, depuis 2017, les effectifs et les crédits de l’agence française anti-corruption1 (AFA) créée par la loi n° 2016-1691 du 9 décembre 2016.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 11 -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -214,7 +204,6 @@ La stabilité globale des crédits sur la mission résulte d’une baisse de 0,6
 En programmation initiale, la LFI pour 2018 prévoyait des crédits en baisse pour tous les programmes, à l’exception de la Douane (programme 302, qui poursuite sa hausse de 2017). La LFI 2018 connaît un mouvement de hausse avec + 2,5 % en CP (+ 1,2 % en AE). Cette hausse qui touche le titre 2 (+ 24 M€, soit une hausse de 2 %), comme le HT2 (+ 4,3%), s’explique par l’évolution du schéma d'emplois qui poursuit sa progression (+ 200 ETP en 2018), après les hausses de 2016 (+ 285 ETP) et de 2017 (+ 250 ETP). Après une réduction de ses effectifs pendant une vingtaine d'années, la DGDDI voit donc depuis trois ans le nombre de ses agents augmenter du fait des moyens supplémentaires qui lui sont accordés dans le cadre du plan de lutte contre le terrorisme arrêté fin 2015 (création de 1 000 postes de douaniers supplémentaires sur les exercices 2016 et
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 2017) et de la préparation de la sortie du Royaume-Uni de l'Union européenne (Brexit).
 
@@ -227,7 +216,6 @@ Les mouvements de crédits infra-annuels ont été de bien moindre ampleur en 20
 Le taux de mise en réserve s’est élevé en 2018 à 3 %, contre 8 % en 2017. Cette baisse, qui n’est pas propre à la mission, est conforme aux orientations de la Cour qui recommandait dans le rapport sur le budget de l’État en 2017 que la réserve de précaution soit fixée à un niveau plus modéré. La diminution de la réserve de précaution renforce la portée de l’autorisation parlementaire votée en loi de finances et concourt à une meilleure responsabilisation des gestionnaires, notamment dans les grandes administrations à réseaux du ministère des finances. Ainsi, à la DGFiP, l’abaissement de la réserve a permis de doter les directeurs départementaux d’une enveloppe budgétaire en début d’année, sans qu’elle ne fasse l’objet de nombreuses modifications infra-annuelles comme c’était le cas par le passé, leur laissant ainsi une plus grande marge de manœuvre pour atteindre les objectifs fixés.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 13 -->
 
 ###### Graphique n° 3 : De la LFI à l’exécution (CP, en M€)
 
@@ -242,7 +230,6 @@ S’agissant des transferts, la grande majorité des mouvements résulte des tra
 Pour le programme 302, les crédits consommés en 2018 marquent une hausse par rapport à la consommation en 2017. Les AE ont progressé de 25,2 M€ (+1,6%) et les CP de 15,4 M€ (+1%). L’écart entre les crédits disponibles et la LFI (+5,6 Me en AE et +14,5 M€ en CP) s’expliquent par le niveau des ressources hors LFI (34,4 M€ en AE et 38,1 M€ en CP dont respectivement 23,1 M€ et 22,3 M€ au titre des reports de 2017 et 11,1 M€ et 15,6 M€ de ressources sur fonds de concours, attribution de produit et virement) minoré des annulations de crédits en LFR (28,7 M€ en AE et 23,5 M€ en CP).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En titre 2, sur le programme 302, la réserve résiduelle en fin de gestion s’établit à 7,1 M€ et résulte d’une augmentation de la réserve initiale (6,1 M€) par un surgel de 2,2 M€ préalable à une annulation en LFR de 1,2 M€. En HT2, en AE comme en CP, la réserve initiale (10 M€ en AE et 10,2 M€ en CP) a été annulée en LFR avec un montant complémentaire de 17,4 M€ en AE et 12 M€ en CP, gelé en fin de gestion avant annulation.
 
@@ -255,7 +242,6 @@ La dépense exécutée en 2018 sur la mission a été inférieure de 181 M€ pa
 Source : Cour des comptes
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 15 -->
 
 ##### 1.3.1 Les dépenses de personnel et les emplois
 
@@ -301,7 +287,6 @@ Sur le programme 156, les dépenses de personnel sont inférieures de 1,06 % par
 Sur le programme 302, les crédits de titre 2 enregistrent une hausse de 1,7 % en 2018 par rapport à l’année précédente. Cette évolution est principalement due à l’augmentation du schéma d’emploi votée en LFI pour 2018 à hauteur de + 200 ETP.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Au niveau de la mission, la nette réduction du schéma d’emplois ne permet qu’une baisse modeste des dépenses de personnel (- 42 M€) par rapport à 2017. En 2018, les économies liées au schéma d’emplois ont ainsi été partiellement compensées par le versement des indemnités de compensation de la hausse de CSG et par le report de 2017 à 2018 de l’application de l’accord PPCR pour les fonctionnaires de catégorie A.
 
@@ -327,7 +312,6 @@ Cet écart important résulte notamment de la sur-exécution par la DGFiP de son
 En 2018, les départs à la retraite ont, à nouveau, été largement supérieurs à la prévision (+ 500). La DGFiP a souhaité les compenser en recrutant en fin d’année des agents de catégories B et C mais elle n’a pas pu le faire car les candidatures aux concours ont été très inférieures aux attentes, aussi bien en volume qu’en qualité.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 17 -->
 
 Sur le programme 218, comme les années précédentes, le schéma d’emploi a également été sur-exécuté (+ 15), témoignant là encore, selon les gestionnaires, des difficultés de recrutement des administrations centrales, au premier rang desquelles la direction du budget, la DAE, Tracfin et l’AIFE.
 
@@ -364,7 +348,6 @@ Source : Cour des comptes
 La mission est depuis plus d'une dizaine d'années, et de manière constante, l'une des principales contributrices à la diminution du nombre d'emplois publics. Néanmoins, les mesures permettant de supprimer des emplois ne sont pas présentées dans les documents budgétaires accompagnant la loi de finances initiale. Comme les années précédentes, la Cour recommande que les réductions d’effectifs annoncées dans les schémas d’emplois soient documentées dans les PAP, au moins de manière globale et dans la partie présentation stratégique des programmes. La recommandation au titre de l’exercice et modifiée afin qu’elle s’applique également aux augmentations de schémas d’emplois et non seulement aux réductions. En effet, dans la période récente, les augmentations dont a bénéficié la Douane au titre du PLAT et du Brexit, n’étaient ni justifiées ni documentées dans les documents budgétaires. Il en va de même des moindres réductions d’emplois à la DGFiP au titre de la mise en œuvre du prélèvement à la source2. S’agissant de la DGFiP, dans le cadre du programme Action Publique 2022, la signature d’un contrat de transformation entre cette direction, la direction du budget et le secrétariat général des ministères économiques et financiers est annoncée pour la fin du premier semestre 2019. Il est prévu que ce contrat pluriannuel contienne une cible de réduction des effectifs et qu’il précise les moyens pour y parvenir.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Recommandation n° 1 : (Secrétariat général des ministères économiques et financiers) : Documenter les évolutions de schémas d’emplois annoncées dans les PAP sur la base d’une analyse des effets attendus des réformes structurelles mises en œuvre ou à réaliser (modification des structures et fusion de services, modification du périmètre des missions, dématérialisation, réforme territoriale) pour chaque programme (recommandation 2015, 2016 et 2017 reconduite et modifiée).
 
@@ -373,7 +356,6 @@ Dans ses NEB portant sur les exercices 2015, 2016 et 2017, la Cour recommandait 
 [^2]: 2 La réduction du schéma d’emplois de la DGFiP a été minorée de 500 emplois en 2017 et en 2018 au titre du prélèvement à la source.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 19 -->
 
 <!-- tableau id=p019-t156 pages=19 -->
 |  |
@@ -389,7 +371,6 @@ Source : Cour des comptes
 Le maintien de ce décalage tient notamment à un souci d’affichage à l’égard des organisations syndicales dans la mesure où sa résorption conduirait à abaisser le plafond d’emplois. Cet écart entraîne pourtant des effets négatifs, notamment celui de faire apparaître des taux de vacances excessifs dans les directions à réseaux. La Cour considère donc que la réduction de cet écart doit rester un objectif et maintient à ce titre sa recommandation. En réponse à cette recommandation déjà formulée l’an dernier, le secrétariat général des ministères économiques et financiers met en avant le respect par le ministère de l’article 11 de la loi de programmation des finances publiques pour 2018-2022 qui prévoit que le plafond des autorisations d'emplois prévu en loi de finances initiale ne peut excéder de plus de 1 % la consommation d'emplois constatée dans la dernière loi de règlement, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus. Cette nouvelle disposition est effectivement respectée dans la LFI pour 2019 et s’est également traduite en loi de finances rectificative pour 2018 par un abaissement du plafond d’emplois de 1 472 ETPT pour le ramener à 125 064 ETPT, de sorte que l’écart entre le plafond révisé et la consommation effective a été limité, in fine, à 1,6 % en 2018. Néanmoins, cette règle ne permet pas de résorber l’écart structurel existant entre les plafonds d’emplois et les dépenses de personnel. La recommandation est
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t145 pages=20 -->
 |  |
@@ -405,7 +386,6 @@ Sur l’ensemble de la mission, les dépenses de fonctionnement ont été supér
 Sur le programme 156, les dépenses de fonctionnement se sont élevées à 1 065,4 M€, à un niveau proche de la prévision, traduisant un pilotage fin des crédits. Les dépenses sont en hausse de 2,8 % par rapport à 2017, la DGFiP ayant obtenu des dotations complémentaires en LFI pour la mise en œuvre du prélèvement à la source (25 M€) et l’accompagnement des évolutions du réseau (25 M€).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 21 -->
 
 <!-- tableau id=p021-t156 pages=21 -->
 |  |
@@ -445,7 +425,6 @@ Sur le programme 302, les dépenses de fonctionnement étaient prévues à 185 M
 La maîtrise en exécution de la dépense de fonctionnement parallèlement au déploiement simultané des agents recrutés au titre du PLAT est obtenue par la rationalisation des surfaces immobilières, un plus grand recours aux marchés mutualisés interministériels pilotés par la DAE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - fluides, entretien immobilier (-1 M€), informatique - ou partagés avec l’Intérieur et la DGA (armement et maintenance de la flotte d’hélicoptères), et le contrôle des frais de déplacement. La DGDDI a largement rationalisé ses implantations immobilières ces dernières années, de sorte que les surfaces occupées sont passées de 232 400 m2 (2011) à 194 200 m2 (2018), soit une diminution de 17%. Le ratio d’occupation est passé de 13,9 m2/agent en 2011 à 12 m2 aujourd’hui, soit la cible standard pour les services de l’État.
 
@@ -484,7 +463,6 @@ Ces dépenses sont portées à 90 % par le programme 302 et quasi-exclusivement 
 Depuis la NEB sur la gestion 2015, la Cour recommandait le rattrapage d’une opération de cavalerie budgétaire mise en place en 2014 (report de charges du versement à la Caisse des dépôts du dernier trimestre annuel de la contribution de l’État au RAVGDT) qui avait fait baisser artificiellement le montant des crédits d’intervention du programme 302 pour l’exercice 2014.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 23 -->
 
 Les contributions au RAVGDT au titre des 3ème et 4ème trimestres 2017 ont été mises en paiement en 2018 de sorte que la dette au RAVGDT (7,5 M€) est apurée au moment où le financement budgétaire de ce régime par le programme 302 est remplacé par une partie de la taxe sur le produit des droits de consommation sur les tabacs. Dès lors, la recommandation de la Cour n’a plus lieu d’être.
 
@@ -503,7 +481,6 @@ Au sein de la mission GFPRH, le financement des opérateurs est concentré sur l
 Les dépenses exécutées à ce titre en 2018 ont été de 74,7 M€, dont 31,1 M€ pour l’ENA et 43,6 M€ pour les IRA. Elles sont en hausse de 3,2 M€ par rapport à 2017. Cette hausse, qui prolonge celle de l’année dernière, contraste avec la baisse tendancielle des crédits entre 2012 et 2016. Elle est attribuable à la création de 110 places supplémentaires d’élèves-attachés dans les IRA depuis le 1er septembre 2017.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t206 pages=24 -->
 - **Titre** : Tableau n° 3 : Financement des écoles de formation des fonctionnaires (CP en exécution)
@@ -534,7 +511,6 @@ Une partie des attachés restent recrutés directement par les ministères de l�
 Les charges à payer sont en légère augmentation (0,9 M€) par rapport à l’exercice précédent, tandis que les restes à payer sont en diminution (- 20 M€).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 25 -->
 
 ##### 1.4.1 Charges à payer
 
@@ -573,14 +549,12 @@ L’état des engagements non couverts par des paiements en fin d’exercice a d
 [^3]: 3 1069 M€ avant changement de périmètre en incluant les 87 M€ du programme 309
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 1.4.3 La soutenabilité à court et moyen terme
 
 À ce stade, compte tenu des éléments généraux de cadrage disponibles (gel de la valeur du point sur la période 2018-2020) et à politiques publiques inchangées, aucun risque d’insoutenabilité n’est identifié pour les programmes de la mission.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 27 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -601,7 +575,6 @@ Priorité gouvernementale, la mise en œuvre du PAS constitue une tâche de gran
 Le déploiement de cette réforme a nécessité la conduite de lourdes adaptations des systèmes d’information fiscaux de la DGFiP. Outre ce chantier, l’adaptation des systèmes des collecteurs a également été nécessaire avec l’utilisation de la déclaration sociale nominative (DSN) comme vecteur du PAS et du dispositif PASRAU pour les collecteurs n’entrant pas dans le périmètre de la DSN. Ces travaux ont mobilisé la
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 DGFiP, notamment pour PASRAU dans la mesure où elle est organisme collecteur pour les agents publics. Les dépenses engagées en 2018 par la DGFiP, pour la mise en œuvre de la réforme se sont élevées en HT2 à 38,4 M€ en AE et 36,7 M€ en CP. Au total, le projet du PAS représente un coût d’investissement global estimé, en fin d’année 2018, à 178 M€, essentiellement concentrés sur 2017 et 2018. Ce montant est supérieur de 25 % à l’estimation initiale qui avait été faite avant report de la réforme au printemps 2017 et de 8 % par rapport à l’estimation qui en avait été faite à l’automne 2017 après report.
 
@@ -622,7 +595,6 @@ La DGFiP, qui avait mis en place un dispositif de conduite de projet spécifique
 [^4]: 4 Le dispositif prévoyait une réunion de pilotage mensuelle présidée par le ministre de l’action et des comptes publics. 5 13,3 M de retraités du régime général (CNAV), 18 M de retraites complémentaires (AGIRC ARRCO), 3,2 M de pensionnés CCMSA, 2,2 M d’allocations chômage (Pôle Emploi) et 1,5 M de salariés en « décalage de paie ». 6 8,8 M de foyers fiscaux ont reçu une avance directement sur leur compte bancaire pour un total de 5,5 Md€ (627 € par foyer en moyenne). 7 25 M de salariés du secteur privé et public ; 2,3 M de retraités d l’État.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 29 -->
 
 ##### 2.2.2 La poursuite du resserrement du réseau
 
@@ -660,7 +632,6 @@ Trois exercices ASR ont été menés, le premier pour une mise en œuvre en 2016
 Source : Cour des comptes
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Ce résultat a permis, en 2018, d’obtenir une réduction notable du nombre d’implantations locales de la DGFiP. Alors que le réseau avait été « gelé » entre la fusion et 2014, la démarche ASR a donc permis de relancer une dynamique de réforme.
 
@@ -675,7 +646,6 @@ Les évolutions notables du programme 218 sur l’exercice écoulé concernent :
 [^8]: 8 Cour des comptes, La DGFiP dix ans après la fusion, Rapport public thématique, juin 2018. 9 Ainsi, en Haute-Loire, les fermetures de trésoreries envisagées pour 2017 dépendaient davantage des perspectives de départs en retraite et de l’influence estimée des élus locaux concernés que de facteurs objectifs. 10 Déclarations de MM. Gérald Darmanin, ministre de l'action et des comptes publics, et Olivier Dussopt, secrétaire d'État auprès du ministre de l'action et des comptes publics, sur le budget du ministère de l’action et des comptes publics, à l'Assemblée nationale le 14 novembre 2018.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 31 -->
 
 ‐ les économies réalisées sur la gestion immobilière avec, outre la suppression de 28 M€ de loyer budgétaire, une baisse de 15 M€ par renégociation ou non-renouvellement des baux ; ‐ la réduction progressive des emplois d’agents d’exécution au profit d’une hausse du nombre de cadres et la transformation de 34 emplois titulaires en agents contractuels ; ‐ la poursuite des efforts consentis en faveur des entités dont les missions montent en puissance : agence française anti-corruption, Tracfin et délégation interministérielle à la transformation publique (rattachée en 2018) ; ‐ le transfert des dépenses relatives au commissariat aux communications électroniques de défense au programme 134.
 
@@ -688,7 +658,6 @@ C’est au titre de cette partie sur l’évolution des effectifs de la douane, 
 Comme le montre le graphique ci-dessous, les dépenses de personnel, CAS compris, ont fortement progressé ces deux dernières années (+ 45,3 M€ en 2017 soit + 3,8 % et + 20,8 M€ en 2018 soit + 1,7 %). Cette hausse des dépenses de personnel s’inscrit dans le cadre du changement de tendance du schéma d’emplois depuis les attentats de novembre 2015.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : Programme 302, exécution des crédits du titre 2 (en M€)
 
@@ -730,7 +699,6 @@ En 2018, le décalage dans le temps de dépenses non réalisées en 2017 a pesé
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 33 -->
 
 Source : Cour des comptes
 
@@ -770,15 +738,12 @@ Trois types de raisons expliquent cette amélioration :
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 33 -->
 
 [^11]: 11 Fin en 2017 de la montée en régime de l’augmentation de l’âge légal de départ à 62 ans prévu par la réforme des retraites de 2010).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Source : DGDDI
 
@@ -803,7 +768,6 @@ Les effectifs de la Douane ont diminué entre 2008 et 2015 (– 11,7 %), puis il
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 35 -->
 
 <!-- tableau id=p035-t187 pages=35 -->
 | Brexit (23/6/ 2016) | 700 (250 en 2018, 350 emplois en 2019 et 100 en 2020) |
@@ -820,7 +784,6 @@ La gestion de la taxe poids lourds : La baisse des effectifs du programme 302 s�
 Le plan de lutte contre le terrorisme (PLAT) : Le PLAT 1 pour lutter contre le financement du terrorisme et collecter des renseignements, présenté le 18 mars 2015, a autorisé la DGDDI à recruter 35 ETP chaque année en 2015 et 2016. En fait 45 emplois ont en fait été redéployés dès 2016 et 25 en 2017. Ces emplois, qui correspondaient à une moindre suppression que celle initialement prévue, ont été répartis comme suit entre les différentes missions :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t206 pages=36 -->
 - **Titre** : Tableau n° 11 : Les affectations des agents recrutés au titre du PLAT 1
@@ -856,7 +819,6 @@ Ces emplois sont encore en cours de déploiement compte tenu des délais de form
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 37 -->
 
 Le Brexit : Faisant suite au référendum britannique sur le Brexit du 23 juin 2016 et au rétablissement probable des formalités et contrôles aux frontières avec le Royaume-Uni, la DGDDI a obtenu la création de 700 ETP faire face aux nouvelles obligations de contrôle à la frontière avec le Royaume-Uni qui pèseront sur l’ensemble des missions douanières (protection du territoire, dédouanement, fiscalité). : 250 emplois supplémentaires ont été inscrits en LFI 2018, 350 emplois sont prévus en 2019 et 100 supplémentaires en 2020.
 
@@ -871,7 +833,6 @@ Ce volume de recrutement est proche de celui envisagé aux Pays-Bas (de 750 à 9
 [^12]: 12 Évaluation établie par la DGDDI en août 2017
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Rétablissement des contrôles aux frontières Schengen et la gestion de la TICFE : l’entrée en vigueur de la nouvelle taxe intérieure sur la consommation finale d’électricité (TICFE) le 1/1/2016 et du nouvel article 8-2 du Code frontières Schengen le 7 avril 2018 rétablissant des contrôles aux frontières a impacté la douane. Ces missions nouvelles lui ont été confiées sans effectifs complémentaires. Les besoins en ressources humaines pour les assumer n’ont pas été évalués par la DGDDI.
 
@@ -895,7 +856,6 @@ Ces recrutements, ciblés sur les catégories C, ont permis d’endiguer la bais
 Ils ont également renforcé la part des effectifs dédiés à la surveillance des flux de personnes et de marchandises et à la sécurité de l’espace national.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 39 -->
 
 <!-- tableau id=p039-t205 pages=39 -->
 - **Titre** : Tableau n° 14 :  Répartition des effectifs de la DGDDI par activité
@@ -915,7 +875,6 @@ En conclusion, si le contexte international conduit la douane à renforcer de ma
 La signature à terme avec la direction du Budget d’un contrat de transformation affichant une cible de réduction d’emplois à l’horizon 2022 devrait participer à la transparence de cette balance entre besoins nouveaux et restructurations.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 # 3 AUTRES ELEMENTS EN VUE DE L’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -932,7 +891,6 @@ Comme elle l’a déjà signalé au titre des exercices précédents et dans un 
 [^13]: 13 Cour des comptes, Recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances, référé, 19 juillet 2017
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 41 -->
 
 <!-- tableau id=p041-t217 pages=41 -->
 - **Titre** : Tableau n° 15 : Coût budgétaire des dépenses fiscales rattachées à la mission
@@ -961,7 +919,6 @@ Il n’existe pas de fonds sans personnalité juridique sur la mission.
 Les programmes 156 et 218 de la mission GFPRH bénéficient de financements provenant des programmes d’investissement d’avenir (PIA), via un fonds de concours pour un montant de 15,6 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### 3.5 Une dépense totale en baisse sur cinq ans
 
@@ -995,7 +952,6 @@ Source : Cour des comptes
 Les NEB 2015, 2016 et 2017 avaient recommandé une convergence de la typologie des trois types d’indicateurs concernant la fiscalité des entreprises des programmes 156 et 302. Dans le PAP 2018 de la mission, les travaux d'harmonisation menés par le ministère ont conduit à unifier la méthode de calcul et à modifier le périmètre d'un de ces indicateurs. L’indicateur de mission « coût de collecte des recettes douanières et fiscales » (ou « coût d’intervention ») mesure désormais les gains de productivité (frais engagés pour recouvrer 100 euros de recettes) des deux programmes 156 et 302.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 43 -->
 
 En revanche, comme indiqué dans le tableau ci-dessous, deux types d’indicateurs -  civisme fiscal et contrôle des fraudes graves - ne sont pas harmonisés. Ils divergent toujours en termes de libellé et de modalités de calcul, ce qui est source de confusion et de défaut d’information et de comparabilité pour le citoyen.
 
@@ -1016,7 +972,6 @@ En revanche, comme indiqué dans le tableau ci-dessous, deux types d’indicateu
 L’harmonisation des indicateurs de fiscalité des entreprises des programmes 156 et 302 figure parmi la liste des 50 recommandations sur lesquelles le référé du Premier président de la Cour des comptes sur les notes d’exécution budgétaire de juillet 201714, a attiré l’attention du ministre de l’action des comptes publics.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Conformément à la réponse du ministre du 27 octobre 2017 de l’action et des comptes publics au référé, les deux directions ont indiqué à la Cour en février 2018 puis en février 2019 qu’elles envisageaient de travailler sur l'indicateur mesurant le civisme fiscal des entreprises à partir de la situation actuelle décrite dans le tableau ci-dessous.
 
@@ -1038,7 +993,6 @@ Les indicateurs d’efficacité du recouvrement qui ont été longtemps divergen
 [^14]: 14 Cour des comptes, Recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances, référé, 19 juillet 2017
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 45 -->
 
 ##### Recommandation n°3 : (Direction générale des finances publiques et direction générale des douanes et droits indirects): Faire converger la typologie des indicateurs de fiscalité des entreprises des programmes 156 et 302 (recommandation de 2015, 2016 et 2017 reconduite).
 
@@ -1053,7 +1007,6 @@ Pour le programme 156, les résultats constatés au 31 décembre 2017 ont été 
 Pour le programme 218, les indicateurs sont utilisés à des fins exclusivement stratégiques comme baromètre des fonctions supports. L’indicateur 1.1 mesurant la qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l’État est venu alimenter les réflexions conduites dans le cadre du chantier transversal Action Publique 2022 sur la gestion budgétaire et comptable qui vise à responsabiliser les gestionnaires et à améliorer l’information budgétaire. Les premières mesures concrètes pouvant être citées sont la suppression de la CAC qui s’avérait peu pertinente pour les parlementaires, et le lancement d’une réflexion sur les maquettes des PAP et des RAP pour les rendre plus simples et plus pertinentes. Les résultats de l’indicateur 3.5 calculant le ratio d’efficience de la gestion immobilière ont servi de base, parmi d’autres éléments, à l’élaboration du SPSI 2019-2023 des bâtiments d’administration centrale de Bercy dont l’un des axes prioritaires vise à optimiser les surfaces occupées par les services.  L’indicateur 3.4 qui détermine le ratio d’efficience bureautique est venu enrichir les réflexions relatives à l’élaboration du plan de transformation numérique du ministère dont l’un des objectifs prioritaires consiste en la mise en place de l’environnement de travail numérique de l’agent (ETNA). Enfin, les données issues de l’indicateur 2.1 établissant la part des agents ayant bénéficié de prestations d’action sociale dans les secteurs de la restauration, de l’aide au logement et des séjours vacances pour enfants et adolescents est venu enrichir les réflexions actuellement conduites sur l’amélioration et la modernisation de l’offre de service pour mieux la cibler sur les attentes des bénéficiaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Pour le programme 302, certains indicateurs sont utilisés de manière structurelle pour accompagner les réformes et mesurer l’efficacité de nouveaux outils ou modalités de gestion. Ainsi, l’indicateur relatif au « taux de contrôle positif en matière de dédouanement » est pour s’assurer des effets de la stratégie de la DGDDI en matière d’organisation et de programmation des contrôles (création des cellules de renseignement et de pilotage des contrôles, montée en puissance du service national d’analyse de risque et de ciblage…). Le suivi de l’indicateur « part des contrôles des unités maritimes effectués sur ciblage » permet de suivre l’appropriation progressive des nouveaux outils de ciblage par les directions régionales garde-côtes. Le taux de satisfaction des usagers et le taux de dématérialisation du dédouanement (restitués une fois par an), le « coût de la collecte des recettes douanières » et « l'indice de civisme fiscal » servent de points d’appui pour impulser les chantiers de dématérialisation des formalités déclaratives et des modalités de paiement des droits et taxes.
 
@@ -1064,7 +1017,6 @@ Les indicateurs opérationnels sont suivis au moins mensuellement par les bureau
 Pour le programme 148 : Les deux indicateurs de performance relatifs à l’action sociale interministérielle qui portent sur les coûts facturés par les prestataires est utilisé dans le choix de ces derniers. Cet élément de coût a été particulièrement analysé lors de la passation des marchés chèques-vacances et de l’aide à l’installation des personnels en 2018. Leur suivi est, en outre, un élément clé dans la programmation des réservations de places de crèche. La baisse du coût moyen annuel de réservation permet en effet, à coût constant, d’envisager la réservation de nouvelles places.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 47 -->
 
 Pour le programme 156 : Les indicateurs de performance sont accessibles dans un infocentre spécifique (Opéra). En outre, ils font l’objet d’un tableau de bord trimestriel à destination du Directeur général, permettant de commenter les évolutions les plus significatives ainsi que de détailler, le cas échéant, les leviers mis en œuvre et les plans d’actions déclinés par métier tels que la promotion de la dématérialisation auprès des ordonnateurs du secteur public local.
 
@@ -1073,7 +1025,6 @@ Pour le programme 302, au niveau de l’administration centrale, certains indica
 Tel est le cas des indicateurs « intensifier la lutte contre la fraude et renforcer la protection du consommateur » : ainsi, les indicateurs « nombre de contentieux à enjeu en matière de lutte contre la fraude », « nombre d’organisations criminelles démantelées par la douane judiciaire », « nombre de contentieux à enjeu en matière de contrefaçon » et « nombre de contentieux en matière de protection du consommateur », qui ont débouché en 2018 sur des instructions de contrôles en matière de tabac. L’indicateur « nombre de contentieux fiscaux à enjeu », a conduit l’administration centrale à solliciter une étude approfondie auprès des directeurs interrégionaux en milieu d’année 2018. Les résultats de l’indicateur « part des opérations du commerce extérieur bénéficiant de la certification douanière européenne d’opérateur économique agréé », ont conduit à la diffusion d’instructions pour favoriser la mobilisation des services pour la délivrance des autorisations et de leur révision dans le cadre du code des douanes de l’Union.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

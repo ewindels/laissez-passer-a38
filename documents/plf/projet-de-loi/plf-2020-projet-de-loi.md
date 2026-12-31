@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # PROJET DE LOI DE FINANCES POUR 2020
 
@@ -191,7 +190,6 @@ errata: []
 # Exposé général des motifs
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
 #### Orientations générales et équilibre budgétaire du projet de loi de finances pour 2020
 
@@ -210,7 +208,6 @@ Les efforts en faveur du redressement de nos comptes, entamés dès le début du
 En 2019, le solde public atteindrait - 3,1 % du produit intérieur brut (PIB), principalement en raison de la transformation du crédit d'impôt pour la compétitivité et l'emploi (CICE) en baisse de charges pérenne, qui est comptabilisée en mesure ponctuelle et temporaire (pour 0,8 point). En 2020, le solde s’établira à - 2,2 % du PIB, en diminution de plus de 20 milliards d’euros (20,4 Md€). Il s’agira du déficit public exprimé en point de PIB le plus faible enregistré par notre pays depuis 2001.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 9 -->
 
 ###### Évolution du déficit public (en % de PIB)
 
@@ -223,7 +220,6 @@ Les bons résultats obtenus par le Gouvernement sur le front économique, en par
 En conséquence, le poids de la dépense publique (hors crédits d’impôts) dans le PIB sera ramené à 53,4  % du PIB en 2020 (53,6 % y compris France Compétences), contre 54 % en 2019, 54,4 % en 2018, et 55,0% en 2017, confortant ainsi l’objectif d’une réduction de près de 3 points de ce ratio sur le quinquennat.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
 De la même manière, l’endettement commencerait à décroître en 2020. Après avoir atteint 98,8 % du PIB en 2019 (98,4 % en 2018) sous l’effet de la transformation du CICE en allègements pérennes de charges, le ratio de dette publique  diminuerait pour atteindre 98,7 % du PIB en 2020.
 
@@ -238,7 +234,6 @@ En 2020, les prélèvements obligatoires sur les entreprises diminueront de - 1
 Au total, les prélèvements obligatoires diminueraient, hors effet temporaire de la transformation du CICE en allègement de cotisations, de près de 10 Md€ supplémentaires en 2020 par rapport à 2019.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 11 -->
 
 <!-- tableau id=p011-t114 pages=11 -->
 |  | 2018 | 2019 | 2020 |
@@ -276,7 +271,6 @@ Au total, les prélèvements obligatoires diminueraient, hors effet temporaire d
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
 <!-- tableau id=p012-t148 pages=12 -->
 - **Titre** : 2. L’amélioration du solde de l’État
@@ -308,7 +302,6 @@ Le solde s’améliore du fait de la revue à la baisse des dépenses par rappor
 Enfin, le solde des comptes spéciaux s’améliorerait de + 1,2 Md€, du fait notamment du report de certaines opérations de prêts à des États étrangers.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
 |  |  |
@@ -353,7 +346,6 @@ En outre, le solde tient compte de la hausse de la norme de dépenses pilotables
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
 ###### 3. La progression maîtrisée des dépenses de l’État
 
@@ -385,7 +377,6 @@ Les priorités qui sont financées sont détaillées dans la deuxième partie du
 [^1]: [1] Les exécutions et la LFI pour 2019 ont été retraitées des changements de maquette budgétaire intervenus dans le cadre du PLF pour 2020, s’agissant pour l’essentiel de la rebudgétisation du CAS « Aides à l’acquisition de véhicules propres ». Cela permet une meilleure comparaison de l’évolution de la dépense entre les différents agrégats de la norme.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 15 -->
 
 <!-- tableau id=p015-t164 pages=15 -->
 - **Titre** : Tableau à la mission (format maquette 2020 [1])
@@ -428,7 +419,6 @@ Les priorités qui sont financées sont détaillées dans la deuxième partie du
 [^1]: [1] Les exécutions et la LFI pour 2019 ont été retraitées des changements de maquette budgétaire intervenus dans le cadre du PLF pour 2020, s’agissant pour l’essentiel de la rebudgétisation du CAS « Aides à l’acquisition de véhicules propres ». Cela permet une meilleure comparaison de l’évolution de la dépense entre les différents agrégats de la norme.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
 <!-- tableau id=p016-t148 pages=16 -->
 - **Titre** : 4. L’évolution des recettes de l’État traduit des baisses d’impôts massives
@@ -468,7 +458,6 @@ En 2020, les recettes fiscales nettes connaîtraient une évolution spontanée d
 - la taxe sur la valeur ajoutée nette ressort en baisse de 3,1 Md€ ; alors que la croissance spontanée de l’impôt atteindrait 2,9 %, soit + 3,8 Md€, les mesures nouvelles en grèveraient le produit à hauteur de - 6,9 Md€ (dont - 6,5 Md€ au titre du transfert à la sécurité sociale d’une fraction de 27,75 % de la TVA totale) ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 17 -->
 
 - les autres recettes fiscales nettes diminueraient de 4,0 Md€ par rapport à la prévision révisée de 2019, en raison surtout de la hausse de 3,7 Md€ des dégrèvements au titre de la réforme de la taxe d’habitation permettant de compenser à l’euro près les collectivités territoriales.
 
@@ -498,7 +487,6 @@ En 2020, le solde des comptes spéciaux serait à l’équilibre et diminuerait 
 - la dégradation du solde des comptes de concours financiers (-1,4ؘ Md€) du fait principalement du report à 2020 d’avances prévues en 2019.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
 ###### 6. Une masse salariale maîtrisée
 
@@ -529,7 +517,6 @@ Le Gouvernement engagera une baisse de 27 milliards d’euros des impôts des Fr
 La taxe d’habitation sur les résidences principales sera intégralement supprimée pour 80  % des ménages en 2020. Après avoir bénéficié, en sus des exonérations existantes, d’un allégement de leur cotisation de taxe d’habitation sur leur résidence principale de 30 % en 2018, et 65 % en 2019, 80 % des foyers ne paieront plus aucune taxe d’habitation sur leur résidence principale dès 2020. Pour les 20 % des ménages restants, la suppression de la taxe d’habitation sera progressive jusqu’en 2023, date à laquelle plus aucun foyer ne paiera de taxe d’habitation sur sa résidence principale. En outre, la suppression de la taxe d’habitation s’inscrit dans le cadre d’une réforme globale de la fiscalité locale visant à en simplifier l’architecture tout en compensant à l’euro près les collectivités territoriales. Elle est proposée dès le présent PLF pour donner aux exécutifs locaux le plus de visibilité possible.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 19 -->
 
 Le projet de loi de finances pour 2020 prévoit en outre une baisse substantielle de l’impôt sur le revenu , conformément aux engagements du Président de la République à la suite du Grand débat national. L’impôt sur le revenu (IR) de la classe moyenne est baissé de 5 Md€ et ce dès le 1er janvier 2020 grâce au prélèvement à la source. Au total, 17 millions de foyers fiscaux, situés dans les deux premières tranches d’imposition, bénéficieront d’une baisse d’impôt de 300 € environ en moyenne par an. Les 12 millions de foyers situés dans la première tranche (taux marginal de 14 %) sont ceux qui  bénéficieront le plus de la réforme avec un gain moyen de 350 € par foyer ; les 5 millions de foyers situés dans la deuxième tranche (taux marginal de 30 %) en bénéficieront également avec un gain plafonné à 125 € par part, 180 € en moins en moyenne par foyer. Enfin, la mesure sera neutre pour les autres contribuables, à savoir ceux situés dans les tranches à 41 % et à 45 %.
 
@@ -544,7 +531,6 @@ Le Gouvernement poursuit la simplification des démarches administratives. Aprè
 Le Gouvernement s’est engagé, pour simplifier la fiscalité, dans un programme pluriannuel de suppression des taxes à faible rendement. Après la suppression de 26 taxes par la loi de finances pour 2019, 18 suppressions sont prévues dès le texte initial du projet de loi de finances pour 2020. Parfois redondantes, atteignant souvent mal leurs objectifs, les taxes à faible rendement complexifient le droit fiscal, impliquent des formalités administratives supplémentaires et nuisent à la compétitivité des entreprises. De plus, elles peuvent générer des coûts importants pour les services chargés de leur recouvrement et de leur contrôle. Les suppressions proposées vont donc dans le sens d’une meilleure lisibilité de notre politique fiscale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
 ###### c) Soutenir l’emploi et la compétitivité
 
@@ -571,7 +557,6 @@ L’augmentation des moyens dédiés à la mission « Justice » se poursuit e
 Poursuivant les actions menées depuis deux ans, le projet de loi de finances pour 2020 renforce les modalités de lutte contre la fraude à la TVA. Les plateformes électroniques deviendront redevables de la TVA pour les transactions qu’elles facilitent à compter de 2021, et seront tenues de maintenir un registre qui devra être conservé 10 ans afin de permettre aux États membres où ces livraisons et prestations sont imposables de vérifier que la TVA a été correctement acquittée. Un droit de communication au profit de l’administration exercé directement auprès des entrepôts et des plateformes logistiques est ainsi institué afin de retracer les flux de biens importés et d’identifier clairement le redevable de la TVA. Les plateformes en ligne seront redevables de la TVA lorsqu’elles facilitent les ventes à distance de biens importés ou qu’elles facilitent les livraisons domestiques ou les ventes à distance intracommunautaires de biens réalisées par leur intermédiaire par un vendeur non établi dans l’Union européenne.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 21 -->
 
 La liste des opérateurs de plateforme considérés comme non-coopératifs car ne respectant pas, de manière réitérée, leurs obligations fiscales sur le territoire français sera publiée sur internet.
 
@@ -592,7 +577,6 @@ Dans le même temps, la transparence autour de la politique en faveur de la tran
 Le projet de loi de finances pour 2020 traduit la priorité accordée par le Gouvernement à l’éducation et à la formation des générations futures. Les crédits de la mission « Enseignement scolaire » augmenteront de près de 4,5 Md€ sur la durée du quinquennat avec une hausse de 1 Md€ en 2020 par rapport à LFI pour 2019. Depuis le début du quinquennat, le dédoublement des classes de CP et CE1 des écoles des réseaux d’éducation prioritaire a été mis en place. La rentrée scolaire 2020 et les suivantes verront la mise en œuvre progressive de la limitation à 24 du nombre d’élèves par classe de grande section, CP et CE1 dans toutes les écoles. Le service national universel (SNU), expérimenté dans 13 départements pilotes en 2019, sera également déployé en 2020 avec un objectif de 20  000 jeunes volontaires.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
 Dans le même temps, les crédits de la mission « Recherche et enseignement supérieur » augmenteront à nouveau de 0,5 Md€ en 2020, après une hausse de 0,5 Md€ en 2019 pour accompagner la mise en œuvre du « Plan étudiants » et le déploiement de Parcoursup.
 
@@ -615,7 +599,6 @@ La mise en place d’une nouvelle organisation territoriale de l’État visera 
 Enfin, l’ensemble de ces transformations doivent être accompagnées : ainsi, le fonds pour la transformation de l’action publique, pour 200 M€ en 2020, et le fonds d’accompagnement interministériel RH, pour 50 M€ en 2020, poursuivent leur déploiement.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 23 -->
 
 ##### III. Mesures envisagées pour assurer en exécution le respect du plafond global des dépenses de l’État
 
@@ -630,7 +613,6 @@ La mise en réserve prévue par le 4° bis de l’article 51 de la loi organique
 Enfin, les modalités ayant présidé à l’examen de la loi de règlement en 2019, avec l’organisation d’un temps d’évaluation des politiques publiques et de débat sur la situation des finances publiques, seront reconduites et approfondies en 2020 : conformément à l’engagement du Gouvernement, le dépôt du projet de loi de règlement sera une nouvelle fois avancé pour répondre pleinement aux besoins du Parlement. Ce projet de loi sera déposé fin avril l’an prochain et le 15 avril en 2021 pour permettre au Parlement un temps d’évaluation approfondi, avant le débat d’orientation des finances publiques.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
 ##### IV. Les mesures du périmètre du projet de loi de finances
 
@@ -653,7 +635,6 @@ La gestion de deux opérateurs de l'État, l’Agence nationale de sécurité du
 Afin de répondre aux recommandations de la Cour des comptes, l’État reprend sur le budget de la mission « Santé » les dépenses effectuées auparavant par la Sécurité sociale pour le financement de l’accompagnement des groupements hospitaliers de territoires (GHT) dans le cadre d’un programme de performance des achats hospitaliers. Cela donne lieu à une mesure de périmètre entrante de 2,3 M€ sur la mission « Santé ».
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 25 -->
 
 Le transfert du contentieux des tribunaux des affaires de sécurité sociale et des tribunaux du contentieux de l’incapacité vers les pôles sociaux des tribunaux judiciaires se poursuit en PLF pour 2020. Pour les dépenses antérieurement prises en charge par la caisse nationale d’assurance maladie, ce transfert implique une mesure de périmètre entrante de 3,9 M€ sur la mission « Justice ».
 
@@ -680,7 +661,6 @@ Le PLF 2020 prévoit la création d’un prélèvement sur recettes dédié à l
 A l’inverse, le PSR Guyane est supprimé et transformé en dotation budgétaire. La mission « Outre-mer » bénéficie ainsi d’une mesure de périmètre entrante à hauteur de 27 M€ et les PSR-CT sont réduit de ce même montant par une mesure de périmètre sortante.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
 <!-- tableau id=p026-t155 pages=26-27 -->
 - **Titre** : Typologie des changements de périmètre depuis 2016
@@ -705,10 +685,8 @@ A l’inverse, le PSR Guyane est supprimé et transformé en dotation budgétair
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
 <!-- tableau id=p028-t169 pages=28 -->
 - **Titre** : Évaluation des Recettes du budget général
@@ -741,7 +719,6 @@ A l’inverse, le PSR Guyane est supprimé et transformé en dotation budgétair
 # Articles du projet de loi et exposé des motifs par article
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### PROJET DE LOI
 
@@ -758,7 +735,6 @@ Décrète :
 Le présent projet de loi, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l'économie et des finances et par le ministre de l'action et des comptes publics, qui sont chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 31 -->
 
 ###### Article liminaire : Prévisions de solde structurel et de solde effectif de l’ensemble des administrations publiques de l’année 2020, prévisions d’exécution 2019 et exécution 2018
 
@@ -792,7 +768,6 @@ En 2020, la croissance serait légèrement supérieure à son rythme potentiel ,
 Comme débattu devant le Parlement à l’occasion de l’examen du Projet de loi de règlement des comptes 2018, le niveau de solde structurel en 2018 s’avère légèrement inférieur à celui projeté dans la programmation (-  2,3 % vs - 2,1 % dans la LPFP), suite à l’intégration du déficit de SNCF Réseau dans la mesure du solde public (- 2,5 Md€ de solde 2018), élément contribuant à la sincérité de nos comptes, et à la révision de la croissance 2018 par l’Insee en mai dernier. En 2019, cet écart s’accroîtrait légèrement (- 2,2 % contre - 1,9 %) malgré un ajustement structurel positif (+ 0,1 point), cependant inférieur à celui projeté en LPFP (+ 0,3 point). Cette révision du rythme d’amélioration structurelle des comptes publics est à la fois liée à la réponse d’ampleur qu’a apportée le Gouvernement à l’urgence économique et sociale ainsi qu’à un contexte économique moins favorable (croissance revue à 1,4 % contre 1,7 % dans la programmation).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 En 2020, le rythme de consolidation des comptes publics a de nouveau été ajusté (solde structurel de 2,2  %), pour tenir compte à la fois de l’effet des mesures d’urgence adoptées en 2019 sur 2020 et des mesures issues du Grand Débat National annoncées le 25 avril (la loi de programmation prévoyait un solde structurel de 1,6 % en 2020).
 
@@ -808,7 +783,6 @@ Les hypothèses ayant servi au calcul du solde structurel et notamment l’estim
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 33 -->
 
 ## PREMIÈRE PARTIE : CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 
@@ -835,7 +809,6 @@ Les hypothèses ayant servi au calcul du solde structurel et notamment l’estim
 Cet article reprend l’autorisation annuelle de percevoir les impôts et produits existants et fixe, comme chaque année, les conditions de l’entrée en vigueur des dispositions qui ne comportent pas de date d’entrée en vigueur particulière.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 #### B – Mesures fiscales
 
@@ -886,7 +859,6 @@ Cet article reprend l’autorisation annuelle de percevoir les impôts et produi
 (22) a) Au a, les montants : « 1 208 € » et « 1 990 € » sont remplacés, respectivement, par les montants : « 777 € » et « 1 286 € » et les deux occurrences des mots : « les trois quarts » sont remplacées par le pourcentage : « 45,25 % » ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 35 -->
 
 (23) b) Le b est abrogé ;
 
@@ -953,7 +925,6 @@ Cet article reprend l’autorisation annuelle de percevoir les impôts et produi
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (30) » ;
 
@@ -993,7 +964,6 @@ Cet article reprend l’autorisation annuelle de percevoir les impôts et produi
 (35) III. – A. – 1° Pour le calcul du taux prévu à l’article 204 E du code général des impôts relatif aux versements et retenues effectués entre le 1er janvier et le 31 août 2020, en application du I de l’article 204 H, du 3 de l’article 204 I, du III de l’article 204 J et des 2 et 3 de l’article 204 M du même code, l’impôt sur le revenu pris en compte est calculé :
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 37 -->
 
 (36) a) Par dérogation au 1 du I de l’article 197 du même code, en appliquant à la fraction de chaque part de revenu qui excède 9 964 € le taux de :
 
@@ -1038,7 +1008,6 @@ Par ailleurs, afin d’anticiper, dans la mesure du possible, de manière contem
 Enfin, le présent article prévoit, à compter de l’imposition des revenus de l’année 2019, d'indexer les tranches de revenus du barème progressif de l'impôt sur le revenu, ainsi que les seuils et limites qui lui sont associés, sur l'évolution de l'indice des prix hors tabac de 2019 par rapport à 2018, soit 1 %. Cette indexation, effectuée chaque année depuis 2013, vise à contenir les effets de l'inflation sur le niveau d'imposition des ménages.
 
 <!-- p. 38 -->
-<!-- entete-page: Article 3 : 38 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Domiciliation fiscale en France des dirigeants des grandes entreprises françaises
 
@@ -1057,7 +1026,6 @@ Dans un contexte où l’exercice de fonctions de dirigeant au sein de grandes e
 Cette mesure s’appliquera à compter de l’imposition des revenus de l’année 2019.
 
 <!-- p. 39 -->
-<!-- entete-page: Article 4 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 39 -->
 
 ###### Mise sous condition de ressources du crédit d'impôt pour la transition énergétique avant sa suppression en 2021 (et remplacement par une prime pour les ménages modestes)
 
@@ -1116,7 +1084,6 @@ Cette mesure s’appliquera à compter de l’imposition des revenus de l’ann�
 (27) h) Au l, l’année : « 2019 » est remplacée par l’année : « 2020 » ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (28) i) Au m, la deuxième occurrence de l’année : « 2019 » est remplacée par l’année : « 2020 » et le signe : « . » est remplacé par le signe : « ; » ;
 
@@ -1166,7 +1133,6 @@ Cette mesure s’appliquera à compter de l’imposition des revenus de l’ann�
 (45) 4° Le 5 est remplacé par les dispositions suivantes :
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 41 -->
 
 (46) « 5. Sous réserve des dispositions du 5 ter, pour les dépenses autres que celles mentionnées au 5 bis, le crédit d’impôt est égal, selon la nature de chaque dépense, aux montants suivants :
 
@@ -1192,7 +1158,6 @@ Cette mesure s’appliquera à compter de l’imposition des revenus de l’ann�
 (51) «
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 <!-- tableau id=p042-t114 pages=42 -->
 | Nature de la dépense › Matériaux d’isolation thermique des parois opaques mentionnés au 3° du b du 1 › Équipements de chauffage ou de fourniture d’eau chaude sanitaire fonctionnant au bois ou autres biomasses ou à l’énergie solaire thermique mentionnés au 1° du c du 1 › Pompes à chaleur, autres que air / air, dont la finalité essentielle est la production d’eau chaude sanitaire mentionnées au 3° du c du 1 › Équipements de raccordement à un réseau de chaleur et/ou de froid, et droits et frais de raccordement mentionnés au d du 1 | Montant › 15*q € / m² pour l’isolation des murs en façade ou pignon par l’intérieur, des rampants de toiture et plafonds de combles aménagés ou aménageables et 50*q € / m² pour l’isolation des murs en façade ou pignon par l’extérieur, des toitures-terrasses › 1 000 € par logement pour les chaudières fonctionnant au bois ou autres biomasses 350 € par logement pour les équipements de fourniture d’eau chaude sanitaire seule fonctionnant à l’énergie solaire thermique › 1 000 € par logement pour les pompes à chaleur géothermiques et les pompes à chaleur air/eau 150 € par logement pour les pompes à chaleur dédiées à la production d’eau chaude sanitaire › 150 € par logement |
@@ -1235,7 +1200,6 @@ Cette mesure s’appliquera à compter de l’imposition des revenus de l’ann�
 (66) vii) Il est complété par un 11° ainsi rédigé :
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 43 -->
 
 (67) « 11° Dans le cas de l'acquisition et de la pose d’équipements ou de matériaux de protection des parois vitrées ou opaques contre les rayonnements solaires mentionnées au j du 1, la surface en mètres carrés des parois protégées. » ;
 
@@ -1274,7 +1238,6 @@ Cette mesure s’appliquera à compter de l’imposition des revenus de l’ann�
 (84) C. – Le contribuable ayant bénéficié au titre des dépenses réalisées entre le 1er janvier 2016 et le 31 décembre 2019, en application des dispositions de l’article 200 quater dans sa rédaction applicable aux dépenses payées jusqu’au 31 décembre 2019, d’un montant de crédit d’impôt supérieur au plafond prévu au 4 de l’article 200 quater du code général des impôts dans sa rédaction issue de la présente loi, ne fait pas l’objet d’une reprise au titre de ces années.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ##### Exposé des motifs
 
@@ -1299,7 +1262,6 @@ En vue de concentrer l’effort budgétaire sur les ménages modestes, les ména
 Afin d’améliorer l’efficience de la dépense publique, en complément de la forfaitisation du crédit d’impôt, son périmètre évoluera pour exclure les gestes moins performants ou déjà majoritairement couverts par d’autres dispositifs d’aide et inclure de nouveaux gestes performants ou modalités de travaux. En particulier, pour inciter les ménages aux revenus intermédiaires à recourir à la chaleur renouvelable et accélérer la réduction du recours aux énergies fossiles, ces ménages ne pourront plus bénéficier du CITE pour les chaudières au gaz – y compris celles à très haute performance énergétique. En revanche, étant donné les contraintes de financement plus fortes des ménages modestes, ceux-ci resteront éligibles à une aide (la prime unifiée) pour les chaudières au gaz à très haute performance énergétique.
 
 <!-- p. 45 -->
-<!-- entete-page: Article 5 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 45 -->
 
 ###### Suppression de la taxe d’habitation sur les résidences principales et réforme du financement des collectivités territoriales
 
@@ -1346,7 +1308,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (21) 1.2.1.1 A l’article 1413 bis du même code, les mots : « 2° du I et du I bis de l’article 1414 et » sont remplacés par la référence : « I » ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (22) 1.2.1.2 L’article 1414 du même code est ainsi modifié :
 
@@ -1403,7 +1364,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (48) « d. Les contribuables âgés de plus de 60 ans ainsi que les veuves et veufs dont le montant des revenus de l'année précédente n'excède pas la limite prévue au I de l'article 1417, lorsqu’ils ne sont pas passibles de l'impôt sur la fortune immobilière au titre de l'année précédant celle de l'imposition ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 47 -->
 
 (49) « e. Les contribuables atteints d'une infirmité ou d'une invalidité les empêchant de subvenir par leur travail aux nécessités de l'existence lorsque le montant de leurs revenus de l'année précédente n'excède pas la limite prévue au I de l'article 1417 ;
 
@@ -1450,7 +1410,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (70) 1.2.3.1.1 Après le quatrième alinéa, il est inséré un alinéa ainsi rédigé :
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (71) « A compter des impositions établies au titre de 2021, le produit réparti, en 2020, entre les personnes assujetties à la taxe d’habitation afférente à l’habitation principale est pris en charge par l’État. » ;
 
@@ -1499,7 +1458,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (93) 1.3.8.1 Après les mots : « caractère lucratif », la fin du premier alinéa est ainsi rédigée : « sont exonérés de taxe d’habitation sur les résidences secondaires et autres locaux meublés non affectés à l’habitation principale pour les logements occupés à titre d’habitation principale par leurs résidents au 1er janvier de l'année d'imposition. » ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 49 -->
 
 (94) 1.3.8.2 Au début du deuxième alinéa, les mots : « Ce dégrèvement » sont remplacés par les mots : « Cette exonération » ;
 
@@ -1548,7 +1506,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (116) 1.3.16 Les a et b du 1° du II de l’article 1640 du même code sont remplacés par les dispositions suivantes :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (117) « a. Pour leur durée et leur quotité lorsqu'elles sont prises en application des articles  1382 C bis, 1382 D, 1382 E, 1383, 1383-0 B, 1383-0 B bis, 1383 B, 1383 C ter, 1383 D, 1383 E, 1383 F, 1383 H, 1383 I, 1383 J, du IV de l’article 1384 A, du premier alinéa de l'article 1384 B, du III de l’article 1384 C et des articles 1384 E, 1384 F, 1388 ter, 1388 sexies, 1388 octies, 1395 A, 1395 A bis, 1395 B, 1395 G, 1396 bis, 1464 B, 1464 D, 1465, 1465 A et 1465 B, des I, I quinquies A, I quinquies B, I sexies et I septies de l'article 1466 A et des articles 1466 D, 1466 E, 1466 F et 1647-00 bis et que ces dispositions sont en cours d'application ou sont applicables pour la première fois l'année où la création prend fiscalement effet ;
 
@@ -1577,7 +1534,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (129) 1.3.24 Au 3° du I de l’article 1379, au premier alinéa des I et II de l’article 1379-0 bis, au premier alinéa du I et aux avant-dernier et dernier alinéas du III de l’article 1407, au premier alinéa de l’article 1407 bis, au premier et, par trois fois, au dernier alinéa du I du 1407 ter, aux derniers alinéas du I et du 3° du II de l’article 1408, au premier alinéa de l’article 1409, au premier alinéa du II de l’article 1413, au II de l’article 1414, dans sa rédaction résultant du 1.3.5, à l’article 1415, à l’article 1494, au premier alinéa du I de l’article 1502, au II de l’article 1507, au premier alinéa du 1 du I de l’article 1518 A quinquies, au 1° du II de l’article 1518 E, au premier alinéa du III et à la dernière phrase du deuxième alinéa du IV de l’article 1530 bis, à la deuxième phrase du huitième alinéa de l’article 1607 bis, dans sa rédaction résultant du 1.2.3.1, à la deuxième phrase du septième alinéa de l’article 1609 B, dans sa rédaction résultant du 1.2.3.3, au cinquième alinéa de l’article 1609 G, dans sa rédaction résultant du 1.2.3.4, au premier alinéa du I et du IX de l’article 1636 B septies, dans sa rédaction résultant du 3.2, à l’article 1636 B nonies, au deuxième alinéa du 1° du I, au quatrième alinéa du III, au deuxième et au dernier alinéa du 1° du III, à la première occurrence du premier alinéa et au second alinéa du IV de l’article 1638-0 bis, dans sa rédaction résultant du 3.1.8, au IV et au premier alinéa du IV bis de l’article 1638 quater, au 1 du II de l’article 1639 A quater, au I de l’article 1640, au premier alinéa de l’article 1649, au second alinéa du 2 de l’article 1650, au a du 2° du I de l’article 1656 bis, au deuxième alinéa du 1 de l’article 1657, aux premier et deuxième alinéas du 1 et, par deux fois, au dernier alinéa du 2 de l’article 1681 ter, au 2 de l’article 1681 sexies, au premier, deuxième et dernier alinéas de l’article 1686, au 2° du I, par deux fois au b du 2 du II et au d du 2 du II de l’article 1691 bis et au 1 de l’article 1730 du même code, après les mots : « d’habitation » sont insérés les mots : « sur les résidences secondaires et autres locaux meublés non affectés à l’habitation principale » ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 51 -->
 
 (130) 1.3.25 Après le 1° du II de l’article 1408 du même code, il est inséré un alinéa ainsi rédigé :
 
@@ -1622,7 +1578,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (150) 1.5.2.2 Après les mots : « dans la commune », la fin de l’article L. 2333-29 est supprimée ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (151) 1.5.3 Au quatrième alinéa du VI de l'article L. 312-5-3 du code de l'action sociale et des familles, après les mots : « taxe d'habitation » sont insérés les mots : « sur les résidences secondaires et autres locaux meublés non affectés à l'habitation principale » ;
 
@@ -1659,7 +1614,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (167) 1.7 Conséquences au regard de la taxe pour la gestion des milieux aquatiques et la prévention des inondations et des taxes spéciales d’équipement :
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 53 -->
 
 (168) 1.7.1 Pour les impositions établies au titre de l’année 2021 et par dérogation aux dispositions du III, du b du III bis et du b du III ter de l’article 1530 bis du code général des impôts, les recettes de taxe d’habitation retenues pour la répartition du produit de la taxe prévue au I du même article sont minorées du montant des dégrèvements accordés au titre de l’année 2020 en application de l’article 1414 C du même code ;
 
@@ -1700,7 +1654,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (186) Les articles 1385, 1386, 1387 et 1391 A, le 1° du I de l’article 1586, les articles 1586 A, 1586 B et 1636 B sexies A du code général des impôts sont abrogés ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (187) 2.2 Adaptation de certains dispositifs :
 
@@ -1729,7 +1682,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (199) 2.2.4 Aux premier et dernier alinéas du I de l’article 1382 C bis, au dernier alinéa du 1 de l’article 1383-0 B, aux deux derniers alinéas du 1 de l’article 1383-0 B bis, au premier alinéa de l’article 1383 B, aux premier et quatrième alinéas de l’article 1383 C, au premier alinéa de l’article 1383 C bis, aux premier et neuvième alinéas de l’article 1383 C ter, au dernier alinéa du I de l’article 1383 E, au deuxième alinéa de l’article 1383 G, au cinquième alinéa de l’article 1383 G bis, au deuxième alinéa de l’article 1383 G ter, aux premier et cinquième alinéas de l’article 1383 H, au sixième alinéa de l’article 1383 I, au premier alinéa de l’article 1384 E, aux premier et deuxième alinéas du I de l’article 1388 quinquies, au premier alinéa de l’article 1388 quinquies B, au premier alinéa de l’article 1388 quinquies C et au second alinéa du IV de l’article 1388 sexies du même code, les mots : « collectivité territoriale » sont remplacés par le mot : « commune » ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 55 -->
 
 (200) 2.2.5 Au 2 de l’article 1383-0 B bis du même code, la référence : « V » est remplacée par la référence : « I » ;
 
@@ -1776,7 +1728,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (221) « 1° D’une part, la somme du produit de taux d’imposition de la taxe foncière sur les propriétés bâties de la commune, appliqué en 2020, par la majoration ou minoration mentionnée aux 1 ou 2 appliqué à la valeur locative servant à l’établissement de la base d’imposition à la taxe foncière sur les propriétés bâties communale et du produit du taux d’imposition de la taxe foncière sur les propriétés bâties du département, appliqué en  2020, par la majoration ou minoration mentionnée aux 1 et 2 appliquée à la valeur locative servant à l’établissement de la base d’imposition à la taxe foncière sur les propriétés bâties départementale ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (222) « 2° D’autre part, la somme des taux d’imposition de la taxe foncière sur les propriétés bâties de la commune et du département appliqués en 2020. » ;
 
@@ -1817,7 +1768,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (240) « 1° D’une part, la somme des produits, calculés respectivement pour la commune et le département, de la base de taxe foncière sur les propriétés bâties déterminée au titre de 2020, après application de l’article 1388, par le produit des taux d’exonération et d’imposition appliqués en 2020 sur le territoire de la commune ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 57 -->
 
 (241) « 2° D’autre part, le produit de la somme des taux d’imposition de la taxe foncière sur les propriétés bâties de la commune et du département appliqués en 2020 sur le territoire de la commune et de la base communale d’imposition de taxe foncière sur les propriétés bâties déterminée au titre de 2020 après application de l’article 1388 et, le cas échéant, des 3 des I et III de l’article 1518 A quinquies.
 
@@ -1856,7 +1806,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (258) « A compter des impositions établies au titre de 2022, les recettes de taxe foncière sur les propriétés bâties des communes à prendre en compte pour réaliser cette répartition sont minorées du produit que cette taxe a procuré au département, sur le territoire de chaque commune, au titre de l'année 2020. » ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (259) 2.3.3.3 Après l’avant-dernier alinéa de l’article 1609 G du même code, il est inséré un alinéa ainsi rédigé :
 
@@ -1913,7 +1862,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (285) « 10° La fraction du produit net de la taxe sur la valeur ajoutée perçue en application du II de l’article 149 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017. » ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 59 -->
 
 (286) 2.5.4 Au premier alinéa de l’article L. 4421-2 du même code, les mots : « de taxe foncière sur les propriétés bâties et » sont supprimés ;
 
@@ -1970,7 +1918,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (312) 3.1.2.1 Au premier alinéa, après les mots : « vote les taux », sont insérés les mots : « de la taxe d’habitation sur les résidences secondaires et autres locaux meublés non affectés à l’habitation principale, » ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (313) 3.1.2.2 Au deuxième alinéa, le mot : « deux » est remplacé par le mot : « trois » et après les mots : « les rapports entre les taux » sont insérés les mots : « de taxe d’habitation sur les résidences secondaires et autres locaux meublés non affectés à l’habitation principale et » ;
 
@@ -2023,7 +1970,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (337) 3.1.4 Le même article 1636 B sexies dans sa rédaction résultant du 3.1.3 est ainsi modifié :
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 61 -->
 
 (338) 3.1.4.1 Au premier alinéa du 1 du I, après les mots : « des taxes foncières » sont insérés les mots : « , de la taxe d’habitation sur les résidences secondaires et autres locaux meublés non affectés à l’habitation principale » ;
 
@@ -2074,7 +2020,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (361) 3.1.8 A la seconde phrase du premier alinéa du 2° du I de l’article 1638-0 bis du même code, le mot : « quatre » est remplacé par le mot : « trois » ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (362) 3.1.9 Au même article 1638-0 bis dans sa rédaction issue du 3.1.8 :
 
@@ -2129,7 +2074,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (387) a) La somme :
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 63 -->
 
 (388) – du produit net issu des rôles généraux de la taxe foncière sur les propriétés bâties émis en 2020 au profit de la commune ;
 
@@ -2174,7 +2118,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (408) – la référence au produit net issu des rôles généraux de la taxe foncière sur les propriétés bâties émis en 2020 au profit du département sur le territoire de la commune est remplacée par la référence au produit net issu des rôles généraux de la taxe foncière sur les propriétés bâties émis en 2020 au profit de la métropole de Lyon sur le territoire de la commune, multiplié par le rapport entre le taux de taxe foncière sur les propriétés bâties appliqué sur le territoire de la commune en 2014 au profit du département du Rhône et le taux de taxe foncière sur les propriétés bâties appliqué sur le territoire de la commune en 2020 au profit de la métropole ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (409) – la référence aux compensations versées aux départements et aux rôles supplémentaires émis au profit des départements est remplacée par la référence aux compensations versées à la métropole de Lyon et aux rôles supplémentaires émis au profit de la métropole, multipliée par le rapport entre le taux appliqué en 2014 au profit du département du Rhône et le taux de taxe foncière sur les propriétés bâties appliqué sur le territoire de la commune en 2020 au profit de la métropole de Lyon ;
 
@@ -2217,7 +2160,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (428) 5.1.2 I. – Pour chaque établissement public de coopération intercommunale à fiscalité propre et la métropole de Lyon, cette fraction est établie en appliquant, au produit net défini au 5.1.1, un taux égal au rapport entre :
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 65 -->
 
 (429) 1° La somme :
 
@@ -2256,7 +2198,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (446) a) De la taxe foncière sur les propriétés bâties résultant du produit de la base d’imposition 2020 par le taux départemental appliqué sur le territoire départemental en 2019. Les impositions émises au profit de la métropole de Lyon sont calculées en fonction des bases nettes de 2020 de taxe foncière sur les propriétés bâties de la métropole de Lyon, multipliées par le taux de taxe foncière sur les propriétés bâties adopté en 2014 par le département du Rhône ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (447) b) De la moyenne annuelle du produit des rôles supplémentaires de taxe foncière sur les propriétés bâties émis en 2018, 2019 et 2020 au profit du département ou de la collectivité à statut particulier. Les impositions supplémentaires émises au profit de la métropole de Lyon sont calculées en fonction des bases nettes de 2020 de taxe foncière sur les propriétés bâties de la métropole de Lyon, multipliées par le taux de taxe foncière sur les propriétés bâties adopté en 2014 par le département du Rhône ;
 
@@ -2297,7 +2238,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (465) « b) Les versements aux collectivités territoriales et aux établissements publics de coopération intercommunale à fiscalité propre des produits de la taxe sur la valeur ajoutée prévus à l'article xx de la loi n° 2019-xxxx du xx décembre 2019 de finances pour 2020. Ces produits sont versés mensuellement, à raison d'un douzième du montant dû. » ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 67 -->
 
 (466) 5.3 Dotation budgétaire aux régions
 
@@ -2352,7 +2292,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (491) 6.5.2 Après le septième alinéa du A du IV, est ajouté un alinéa ainsi rédigé :
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (492) « A compter de 2021, les taux à prendre en compte pour les communes pour le calcul de la compensation sont majorés des taux appliqués en 2005 dans les départements. » ;
 
@@ -2397,7 +2336,6 @@ Afin d’améliorer l’efficience de la dépense publique, en complément de la
 (512) III. – A. Le A du II s’applique à la Ville de Paris ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 69 -->
 
 (513) B. Le B du II s’applique à la métropole de Lyon ;
 
@@ -2446,7 +2384,6 @@ En 2020, le dégrèvement, sous conditions de ressources, de TH sur la réside
 Corrélativement, afin de limiter, d’une part, les hausses de cotisation de TH pour les contribuables dont le niveau de ressources les conduit à continuer à acquitter cette taxe et, d’autre part, le coût pour l’État, les taux d’imposition de TH sont gelés au niveau de ceux appliqués en 2019, de même que les taux de taxes spéciales d’équipement (TSE) et de taxe pour la gestion des milieux aquatiques et la prévention des inondations  (GEMAPI) additionnels à la TH. De la même manière, les valeurs locatives retenues pour l’établissement de la TH pour les locaux affectés à l’habitation principale ne sont pas revalorisées et les taux ou montants d’abattements sont gelés.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 En 2021, le dégrèvement prévu à l’article 1414 C du CGI par la loi de finances pour 2018 est transformé en exonération totale de TH sur la résidence principale et une nouvelle exonération à hauteur de 30 % est instaurée pour les 20 % de ménages restants. En 2022, ce taux d’exonération est porté de 30 % à 65 %.
 
@@ -2483,7 +2420,6 @@ Afin de garantir à toutes les communes une compensation égale à l’euro prè
 La différence entre la perte du produit de la TH sur les résidences principales et le produit supplémentaire résultant du transfert de la part départementale de TFPB sera calculée sur la base de la situation constatée en 2020. Toutefois, les taux de TH pris en compte seront ceux appliqués en 2017.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 71 -->
 
 Ce coefficient correcteur s’appliquera chaque année aux recettes de TFPB de l’année de la commune et le complément ou la minoration en résultant évoluera dans le temps comme la base d’imposition à la  TFPB. À titre de simplification, les communes pour lesquelles la surcompensation est inférieure ou égale à 10 000 € ne seront pas concernées.
 
@@ -2512,7 +2448,6 @@ Enfin, il prévoit, le versement des fractions de TVA aux collectivités susmen
 En dernier lieu, le présent article précise les modalités d’affectation et de calcul des allocations compensatrices d’exonérations de fiscalité locale (TH et TFPB) à l’issue de la suppression de la TH sur la résidence principale et du transfert aux communes de la part départementale de la TFPB. En outre, il prévoit l’institution d’un prélèvement sur les avances mensuelles de fiscalité locales perçues en 2020 par les communes, les établissements publics de coopération intercommunale et la métropole de Lyon ayant procédé à une hausse du taux de taxe d’habitation depuis 2017.
 
 <!-- p. 72 -->
-<!-- entete-page: Article 6 : 72 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Suppression des taxes à faible rendement
 
@@ -2569,7 +2504,6 @@ En dernier lieu, le présent article précise les modalités d’affectation et 
 (26) 14° L’article 1010 ter est abrogé ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 73 -->
 
 (27) 15° L’article 1011 ter est abrogé ;
 
@@ -2638,7 +2572,6 @@ En dernier lieu, le présent article précise les modalités d’affectation et 
 (59) 2° L’article L. 1261-20 est abrogé ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (60) 3° A l’article L. 2221-6 :
 
@@ -2683,7 +2616,6 @@ En dernier lieu, le présent article précise les modalités d’affectation et 
 Conformément aux orientations arrêtées dans le cadre du programme « Action publique 2022 » et aux recommandations émises par la Cour des comptes et l’Inspection générale des finances, le présent article propose de poursuivre l’effort de réduction du nombre de taxes à faible rendement débuté en loi de finances pour 2019 en supprimant dix-huit taxes dont le rendement est faible et plusieurs formalités d’enregistrement obligatoires. En réduisant le nombre des prélèvements frappant les particuliers et les entreprises, il vise à simplifier l'état du droit, à alléger la pression fiscale et les formalités déclaratives et à réduire les coûts de recouvrement. Comme en  2019, la compensation des pertes de recettes en résultant sera assurée par le budget général de l’État, sous réserve de modalités particulières convenues avec les différents affectataires.
 
 <!-- p. 75 -->
-<!-- entete-page: Article 7 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 75 -->
 
 ###### Limitation dans le temps de dépenses fiscales afin d’en garantir l’évaluation et suppression de dépenses fiscales inefficientes
 
@@ -2746,7 +2678,6 @@ Conformément aux orientations arrêtées dans le cadre du programme « Action
 (29) D. – Le 8° du II s’applique aux opérations pour lesquelles le compromis de vente ou le contrat de vente n’a pas été signé à la date du 1er janvier 2020.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (30) E. – Le 12°du II s’applique aux opérations concernant des terrains dont le propriétaire a été mis en demeure en application de l’article L. 181-17 du code rural et de la pêche maritime à compter du 1er janvier 2020.
 
@@ -2773,7 +2704,6 @@ En second lieu, afin de simplifier la législation fiscale et de supprimer des d
 En troisième lieu, cet article propose l'abrogation de l'option pour l'étalement de certains revenus tels que les indemnités de départ à la retraite, ces revenus résultant du versement de jours de congés versés sur un plan d’épargne salariale ou l’indemnité compensatrice de délai-congés (préavis), dès lors que ces dispositifs ne sont pas adaptés au contexte du prélèvement à la source de l’impôt sur le revenu et n'atteignent pas toujours l'objectif de limitation de la progressivité de l'impôt qui leur est assigné.
 
 <!-- p. 77 -->
-<!-- entete-page: Article 8 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 77 -->
 
 ###### Baisse du taux de la TVA sur certains logements locatifs sociaux dans le cadre du pacte d’investissement pour le logement social
 
@@ -2812,7 +2742,6 @@ En troisième lieu, cet article propose l'abrogation de l'option pour l'étaleme
 (17) « 10° Les conventions de renouvellement urbain s’entendent des conventions pluriannuelles prévues au premier alinéa du I de l’article 10-3 de la loi du 1er août 2003 susmentionnée et, le cas échéant, de leurs protocoles de préfiguration ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (18) « 11° Les organismes d’habitations à loyer modéré s’entendent de ceux mentionnés à l’article L. 411-2 du code de la construction et de l’habitation ;
 
@@ -2861,7 +2790,6 @@ En troisième lieu, cet article propose l'abrogation de l'option pour l'étaleme
 (40) « III. – Dans le secteur de l’accession sociale à la propriété, relèvent des taux réduits de la taxe sur la valeur ajoutée mentionnés à l’article 278 sexies-0 A :
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 79 -->
 
 (41) « 1° Les livraisons et livraisons à soi-même des logements destinés à être occupés par des titulaires de contrats de location-accession conclus dans les conditions prévues par la loi n° 84-595 du 12 juillet 1984 définissant la location-accession à la propriété immobilière lorsqu’ils font l'objet, dans des conditions fixées par décret, d'une convention et d'une décision d'agrément prise par le représentant de l'Etat dans le département ;
 
@@ -2902,7 +2830,6 @@ En troisième lieu, cet article propose l'abrogation de l'option pour l'étaleme
 (59) « Le présent IV s’applique aux seules opérations faisant l’objet d’une convention entre le propriétaire ou le gestionnaire des locaux et le représentant de l'Etat dans le département formalisant l’engagement d’héberger les publics concernés dans les conditions prévues par le présent article et le code de l’action sociale et des familles. » ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (60) 4° A l'article 278 sexies-0 A, les 1° et 2° sont remplacés par les dispositions suivantes :
 
@@ -2947,7 +2874,6 @@ En troisième lieu, cet article propose l'abrogation de l'option pour l'étaleme
 (74) « Le présent I ne s’applique pas aux travaux pour lesquels l’article 278-0 bis A prévoit un taux réduit inférieur à celui mentionné au II.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 81 -->
 
 <!-- tableau id=p081-t128 pages=81 -->
 - **Titre** : (75) « II. – Les taux réduits prévus au I sont égaux à :
@@ -2996,7 +2922,6 @@ En troisième lieu, cet article propose l'abrogation de l'option pour l'étaleme
 (92) III. – Le présent article s’applique aux opérations intervenant à compter du 1er décembre 2019.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ##### Exposé des motifs
 
@@ -3013,7 +2938,6 @@ Afin d’assurer un impact financier immédiat et conformément au Pacte d'inves
 Par ailleurs, l’article actualise le champ d’application du taux réduit de la TVA applicable aux autres segments de la politique sociale du logement, en particulier aux structures d'hébergement temporaire ou d'urgence  (centres d’hébergement et de réinsertion sociale, lits halte soins santé, lits d’accueil médicalisés, appartements de coordination thérapeutique, centres d’hébergement d’urgence).
 
 <!-- p. 83 -->
-<!-- entete-page: Article 9 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 83 -->
 
 ###### Clarification du régime de TVA des organismes de placement collectif en valeurs mobilières (OPCVM)
 
@@ -3034,7 +2958,6 @@ Ces caractéristiques résultent de l'interprétation de l'article 135 de la di
 Ainsi, sont inclus dans le périmètre de l’exonération tous types de fonds, sans distinction selon la forme sous laquelle ils sont constitués, sous réserve qu’ils répondent cumulativement à quatre conditions dégagées par la Cour de justice de l’Union européenne (CJUE) dans sa jurisprudence : être un placement collectif (i), fonctionner selon le principe de répartition des risques (ii), être soumis à un contrôle étatique (iii) et avoir un retour sur investissement subordonné à la performance des investissements, les détenteurs devant supporter le risque lié au fonds  (iv). La liste de ces organismes sera précisée par décret.
 
 <!-- p. 84 -->
-<!-- entete-page: Article 10 : 84 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Transposition de la directive (UE) 2018/1910 du Conseil du 4 décembre 2018 en matière de TVA
 
@@ -3073,7 +2996,6 @@ Ainsi, sont inclus dans le périmètre de l’exonération tous types de fonds, 
 (17) « 4° Lorsque les biens mentionnés au 1° du 1 sont détruits, perdus ou volés, à la date à laquelle les biens ont effectivement été enlevés ou détruits ou, si cette date est impossible à déterminer, à la date à laquelle il a été constaté que les biens étaient détruits ou manquants. » ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 85 -->
 
 (18) B. – Au I de l’article 256 bis :
 
@@ -3126,7 +3048,6 @@ Ainsi, sont inclus dans le périmètre de l’exonération tous types de fonds, 
 (42) « I. – 1. Tout assujetti tient un registre des biens expédiés ou transportés, par lui-même ou pour son compte, sur le territoire d’un autre État membre de l’Union européenne et destinés dans cet État à être utilisés dans les conditions prévues aux a et b du III de l’article 256.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (43) « 2. Tout assujetti tient un registre des biens qu’il transfère ou qui lui sont livrés dans le cadre du régime des stocks sous contrat de dépôt prévu au III bis de l’article 256. » ;
 
@@ -3157,7 +3078,6 @@ En deuxième lieu, la directive précise, dans le cas de livraisons successive
 En troisième lieu, la directive prévoit, d’une part, de faire de la communication au fournisseur par l’acquéreur des biens de son numéro d’identification à la TVA, attribué par un État membre autre que celui du départ du transport des biens, une condition de fond supplémentaire pour l’application de l’exonération des livraisons intracommunautaires. Elle prévoit, d’autre part, de faire du dépôt d’un état récapitulatif par le fournisseur une condition de fond du bénéfice de l’exonération des livraisons intracommunautaires. Dès lors, l’exonération de la livraison intracommunautaire pourra être refusée si le fournisseur ne respecte pas les obligations qui lui incombent, à moins que ce dernier ne puisse dûment justifier ce manquement à l’administration.
 
 <!-- p. 87 -->
-<!-- entete-page: Article 11 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 87 -->
 
 ###### Aménagement de la trajectoire de baisse du taux normal de l’impôt sur les sociétés des grandes entreprises
 
@@ -3194,12 +3114,10 @@ Le présent article prévoit la trajectoire suivante pour les entreprises dont 
 La trajectoire de baisse du taux d’IS prévue par l’article 84 de la loi de finances pour 2018 demeure inchangée pour les entreprises dont le chiffre d’affaires est inférieur à 250 M€.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 Par ailleurs, pour les exercices ouverts à compter du 1 er janvier 2022, le taux normal de l'impôt sur les sociétés reste fixé à 25 % pour l’ensemble des entreprises, conformément à l’article 84 de la loi de finances pour 2018.
 
 <!-- p. 89 -->
-<!-- entete-page: Article 12 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 89 -->
 
 ###### Mise en conformité avec le droit européen des retenues et prélèvements à la source applicables aux sociétés non résidentes
 
@@ -3248,7 +3166,6 @@ fiscalement établies en France
 (21) « a) Pour les retenues à la source mentionnées à l’article 119 bis, dans un État ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales ainsi qu'une convention d'assistance mutuelle en matière de recouvrement ayant une portée similaire à celle prévue par la directive 2010/24/UE du Conseil du 16 mars 2010 concernant l'assistance mutuelle en matière de recouvrement des créances relatives aux taxes, impôts, droits et autres mesures et n'étant pas non coopératif au sens de l'article  238-0 A ;
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (22) « b) Pour les retenues à la source et les prélèvements mentionnés aux articles 182 A bis, 182 B, 244 bis, 244 bis A et 244 bis B, dans un État membre de l'Union européenne, ou dans un autre État partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales ainsi qu'une convention d'assistance mutuelle en matière de recouvrement ayant une portée similaire à celle prévue par la directive 2010/24/UE du Conseil du 16 mars 2010 concernant l'assistance mutuelle en matière de recouvrement des créances relatives aux taxes, impôts, droits et autres mesures ;
 
@@ -3283,7 +3200,6 @@ fiscalement établies en France
 (37) D. – Au premier alinéa du II de l’article 182 B, les mots : « fixé au taux prévu au » sont remplacés par les mots : « celui prévu à la première phrase du » ;
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 91 -->
 
 (38) E. – Au dernier alinéa du 1° du 1 de l'article 187, le taux : « 30 % » est remplacé par les mots : « celui prévu à la première phrase du deuxième alinéa du I de l'article 219 » ;
 
@@ -3320,7 +3236,6 @@ Par ailleurs, le présent article tire les conséquences de la décision du 10 
 Enfin, le présent article précise le taux applicable en matière de retenue ou de prélèvement à la source pour un certain nombre de dispositifs à la suite de l'adoption de la loi n° 2019-759 du 24 juillet 2019 portant création d'une taxe sur les services numériques et modification de la trajectoire de baisse de l'impôt sur les sociétés.
 
 <!-- p. 92 -->
-<!-- entete-page: Article 13 : 92 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Transposition de la directive (UE) 2017/952 du 29 mai 2017 relative à la lutte contre les dispositifs hybrides (ATAD 2) et suites de la transposition de directive (UE) 2016/1164 du 12 juillet 2016 (ATAD1)
 
@@ -3361,7 +3276,6 @@ Enfin, le présent article précise le taux applicable en matière de retenue ou
 (18) « 8. Inclusion : la prise en compte d’un paiement dans le revenu imposable du bénéficiaire en application des règles de son État de résidence.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 93 -->
 
 (19) « Toutefois, pour l’application du a du 1, un paiement est considéré comme inclus dans les revenus imposables du bénéficiaire :
 
@@ -3400,7 +3314,6 @@ Enfin, le présent article précise le taux applicable en matière de retenue ou
 (36) « II. – 1. N’est pas considéré comme un dispositif hybride au sens du a du 1 du I le transfert hybride réalisé par une personne dont l’activité professionnelle consiste à acheter ou à vendre régulièrement des instruments financiers pour son propre compte afin de réaliser des bénéfices, lorsque ce transfert est effectué dans le cadre de ses activités habituelles, hors le cas d’un dispositif structuré, et que les revenus perçus au titre de ce transfert sont inclus dans ses revenus imposables.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (37) « 2. Ne sont pas considérées comme des dispositifs hybrides les situations mentionnées au 1 du I lorsque l’effet d’asymétrie ne survient pas, hors le cas d’un dispositif structuré, entre un contribuable et une entreprise associée, entre entreprises associées d’un même contribuable, entre le siège et un établissement, ou entre deux ou plusieurs établissements de la même entité.
 
@@ -3437,7 +3350,6 @@ Enfin, le présent article précise le taux applicable en matière de retenue ou
 (53) « a) Le paiement, la dépense ou la perte susceptible de faire l’objet d’une double déduction est inclus dans le revenu imposable du bénéficiaire ou, s’agissant d’une perte, du contribuable en France et dans l’autre État ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 95 -->
 
 (54) « b) L’autre État est un État membre de l’Union européenne qui refuse la déduction et que la convention fiscale le liant à la France fixe la résidence de ce contribuable en France. » ;
 
@@ -3474,7 +3386,6 @@ Par ailleurs, le présent article rend éligible à l’étalement sur cinq ans 
 Il supprime également les dispositions du b du I de l’article 212 du CGI qui visent à remédier à des situations de double non-imposition puisque leur maintien serait contraire à la directive ATAD 2. En effet, si ces dispositions du CGI visent à limiter un type de montage par ailleurs explicitement visé par la directive, les conditions d’application du b du I de l’article 212 du CGI ne sont, en revanche, pas conformes aux termes de cette même directive. De surcroît, cette disposition est, du fait de ses modalités d’application, susceptible d’être regardée comme une restriction disproportionnée aux libertés de circulation européennes.
 
 <!-- p. 96 -->
-<!-- entete-page: Article 14 : 96 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Régime fiscal des dotations versées par la société nationale SNCF à la société SNCF Réseau
 
@@ -3493,7 +3404,6 @@ L’article 4 de l’ordonnance du 3 juin 2019 modifie le code des transport
 Le présent article précise le traitement fiscal de ces dotations afin de soutenir les investissements dans l’infrastructure ferroviaire engagés par la future société SNCF Réseau.
 
 <!-- p. 97 -->
-<!-- entete-page: Article 15 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 97 -->
 
 ###### Baisse de la taxe pour frais de chambres de commerce et d'industrie
 
@@ -3550,7 +3460,6 @@ Le présent article précise le traitement fiscal de ces dotations afin de soute
 (26) E. – Le XV de l’article 1647 est complété par les mots : «, ainsi que du montant de la taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises mentionnée au III de l'article 1600 ».
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (27) II. – Les délibérations des chambres de commerce et d’industrie prises en application de l’article  1602 A du code général des impôts sont abrogées. Toutefois, les exonérations de la taxe pour frais de chambres mentionnée à l’article 1600 du même code dont bénéficient, à la date d’entrée en vigueur de la présente loi, les entreprises sur le fondement de ces délibérations restent applicables jusqu’à leur terme.
 
@@ -3579,7 +3488,6 @@ Cette trajectoire garantit une baisse totale d’imposition de 400 millions d
 Enfin, le présent article aligne les frais de gestion applicables à la TACVAE sur ceux appliqués à la cotisation sur la valeur ajoutée des entreprises (CVAE).
 
 <!-- p. 99 -->
-<!-- entete-page: Article 16 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 99 -->
 
 ###### Suppression progressive du tarif réduit de taxe intérieure de consommation sur les carburants sous condition d’emploi
 
@@ -3628,7 +3536,6 @@ Enfin, le présent article aligne les frais de gestion applicables à la TACVAE
 (22) « Art. 265 octies A. – Le tarif de la taxe intérieure de consommation applicable au gazole utilisé pour le transport ferroviaire de personnes ou de marchandises sur le réseau ferré national est fixé à 18,82 euros par hectolitre.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (23) « Art. 265 octies B. – I. – Les entreprises grandes consommatrices d’énergie, au sens du a du 1 de l’article 17 de la directive 2003/96/CE du Conseil du 27 octobre 2003 restructurant le cadre communautaire de taxation des produits énergétiques et de l'électricité, bénéficient du tarif réduit de la taxe intérieure de consommation sur les produits énergétiques mentionné au II pour leurs consommations de gazole utilisé pour le fonctionnement des moteurs de tout engin ou machine qui :
 
@@ -3679,7 +3586,6 @@ Enfin, le présent article aligne les frais de gestion applicables à la TACVAE
 (46) « Elle est égale au produit des quantités de gazole acquises la deuxième année précédant celle de l’avance pour lesquelles un remboursement a été effectué, exprimées en hectolitres, par les tarifs suivants :
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 101 -->
 
 (47) « 1° 9,44 euros en 2020 ;
 
@@ -3732,7 +3638,6 @@ Enfin, le présent article aligne les frais de gestion applicables à la TACVAE
 (71) a) Au premier alinéa du II, le nombre : « 7,6 » est remplacé par le nombre : « 3,86 » ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (72) b) Le III est abrogé ;
 
@@ -3775,7 +3680,6 @@ Enfin, le présent article aligne les frais de gestion applicables à la TACVAE
 (91) « L'entreprise qui donne le bien en crédit-bail ou en location avec option d'achat ne peut pas pratiquer la déduction mentionnée au premier alinéa.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 103 -->
 
 (92) « IV. – Le bénéfice de la déduction est subordonné au respect du règlement (UE) n° 1407/2013 de la Commission du 18 décembre 2013 relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis.
 
@@ -3812,7 +3716,6 @@ Enfin, le présent article aligne les frais de gestion applicables à la TACVAE
 (108) 1° Celui fixé pour le gazole agricole au 1er janvier 2022 ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (109) 2° Celui fixé pour le gazole supportant la hausse au 31 décembre 2021.
 
@@ -3857,7 +3760,6 @@ Enfin, le présent article aligne les frais de gestion applicables à la TACVAE
 (129) « II. – A défaut de stipulations contractuelles identifiant les charges de carburant dans les conditions définies au II de l'article L. 3222-1, celles-ci sont déterminées, au jour de la commande de transport, par référence au prix du gazole utilisé pour le fonctionnement de groupes frigorifiques autonomes publié par le Comité national routier et à la part des charges de carburant nécessaire au fonctionnement des groupes frigorifiques autonomes dans le prix du transport, telle qu'établie dans les indices synthétiques du Comité national routier. Le prix du transport initialement convenu est révisé de plein droit en appliquant à ces charges de carburant la variation de l'indice gazole utilisé pour le fonctionnement de groupes frigorifiques autonomes publié par le Comité national routier sur la période allant de la date de la commande de l'opération de transport à sa date de réalisation. La facture fait apparaître ces charges de carburant supportées par l'entreprise pour la réalisation de l'opération de transport. »
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 105 -->
 
 (130) IX. – A. – Pour l'application du présent IX :
 
@@ -3892,7 +3794,6 @@ Enfin, le présent article aligne les frais de gestion applicables à la TACVAE
 (145) E. – Par dérogation au deuxième alinéa de l’article 265 A bis et au deuxième alinéa de l’article 265 A ter du code des douanes, le produit résultant des corrections prévues par le présent IX est affecté à l'Etat.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ##### Exposé des motifs
 
@@ -3919,7 +3820,6 @@ Un régime fiscal adapté est prévu pour le gazole non routier utilisé dans ce
 Enfin, des mesures d’accompagnement spécifiques, fiscales et non fiscales, sont mises en place pour accompagner la hausse des tarifs de TICPE. En particulier, deux dispositifs de « suramortissement » sont créés afin de soutenir les investissements dans des engins de substitution par les entreprises utilisant des engins fonctionnant au gazole non routier (GNR) et dans des installations de stockage ou des matériels de manutention et de distribution de gazole par les petites et moyennes entreprises qui distribuent exclusivement ce carburant.
 
 <!-- p. 107 -->
-<!-- entete-page: Article 17 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 107 -->
 
 ###### Rationalisation du régime fiscal du gaz naturel
 
@@ -3978,7 +3878,6 @@ Enfin, des mesures d’accompagnement spécifiques, fiscales et non fiscales, so
 (27) « Les tarifs mentionnés au présent article sont également applicables aux consommations de produits à usage carburant effectuées dans les installations de cogénération dans les conditions prévues au d du 2° du tableau B du 1 de l’article 265, au d du 8 de l’article 266 quinquies ou au dernier alinéa du 6 de l’article 266 quinquies B sans préjudice, le cas échéant, de chacune des exonérations mentionnées par ces dispositions. » ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (28) D. – À l’article 266 quinquies :
 
@@ -4034,7 +3933,6 @@ Enfin, des mesures d’accompagnement spécifiques, fiscales et non fiscales, so
 (50) II. – Les dispositions du I s’appliquent aux produits pour lesquels l’exigibilité des taxes prévues aux articles 265, 266 quinquies et 266 quinquies B du code des douanes, dans leur rédaction résultant du I, intervient à compter du 1er janvier 2020. Toutefois, elles ne sont pas applicables lorsque, en application des mêmes articles dans leur rédaction antérieure à cette date, l’exigibilité de ces taxes est déjà intervenue.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 109 -->
 
 (51) III. – Sont exonérées de la taxe intérieure de consommation prévue à l’article 265 du code des douanes les consommations de gaz naturel et de méthane d’origine renouvelable relevant du code NC 27 11-29, qui remplissent les deux conditions suivantes :
 
@@ -4057,7 +3955,6 @@ Il applique, en outre, de manière rétroactive, l’extension de l’exonérati
 Enfin, afin d'éviter toute surcompensation des coûts de production, inefficace sur le plan économique et incompatible avec le droit européen des aides d'État, il prévoit que la rémunération des installations de cogénération bénéficiant d’un contrat d’achat ou d’un complément de rémunération de l’électricité produite tienne compte de l'existence, par ailleurs, d'une exonération de TICGN.
 
 <!-- p. 110 -->
-<!-- entete-page: Article 18 : 110 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Refonte des taxes sur les véhicules à moteur
 
@@ -4108,7 +4005,6 @@ Enfin, afin d'éviter toute surcompensation des coûts de production, inefficace
 (23) F. – A la seconde phrase du troisième alinéa du I de l’article 217 undecies, les mots : « premier alinéa du I de l’article 1010 » sont remplacés par les mots : « 5° de l’article 1007 » ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 111 -->
 
 (24) G. – Au a du 2 du I de l’article 244 quater W, les mots : « premier alinéa du I de l’article 1010 » sont remplacés par les mots : « 5° de l’article 1007 » ;
 
@@ -4155,7 +4051,6 @@ Enfin, afin d'éviter toute surcompensation des coûts de production, inefficace
 (45) « Art. 1007 bis. – I. – Les émissions de dioxyde de carbone d’un véhicule à moteur ayant fait l’objet d’une réception européenne utilisées pour l’assujettissement ou la liquidation des taxes instituées par la présente section correspondent à la quantité de dioxyde de carbone rapportée à la distance parcourue déterminée dans les conditions prévues par les textes européens dont relève la réception de ce véhicule.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (46) « Pour les véhicules n’ayant pas fait l’objet d’une réception européenne, il est recouru, lorsque cela est possible, à une méthode équivalente définie par arrêté du ministre chargé des transports.
 
@@ -4196,7 +4091,6 @@ Enfin, afin d'éviter toute surcompensation des coûts de production, inefficace
 (64) « V. – La puissance administrative d’un véhicule est constatée par les autorités compétentes en matière de réception.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 113 -->
 
 (65) « La valeur figurant sur le certificat d’immatriculation est réputée répondre aux conditions du présent article. » ;
 
@@ -4267,7 +4161,6 @@ Puissance administrative (en CV) Tarif (en euros)
 (87) « Sont exonérés de la composante de la taxe prévue au a ou au b ou au c pendant une période de douze trimestres, décomptée à partir du premier jour du premier trimestre en cours à la date de première mise en circulation du véhicule, les véhicules dont les émissions de dioxyde de carbone sont inférieures ou égales, pour les véhicules mentionnés au a du présent I bis, à 120 grammes et, pour les véhicules mentionnés au b ou au c du présent I bis, à 100 grammes de dioxyde de carbone par kilomètre. Cette exonération s’applique lorsque ces véhicules combinent :
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (88) « – soit l'énergie électrique et une motorisation à l'essence ou au superéthanol E85 ;
 
@@ -4322,7 +4215,6 @@ Puissance administrative (en CV) Tarif (en euros)
 (113) « Art. 1012. – I. – Le montant de la taxe fixe prévue au 1° du I de l’article 1011 est égal à 11 €.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 115 -->
 
 (114) « II. – Sont exonérées de la taxe fixe les délivrances de certificats d’immatriculation suivantes, sous réserve qu’elles ne soient pas consécutives à d’autres évènements et n’aient pas d’autre objet :
 
@@ -4377,7 +4269,6 @@ Puissance administrative (en CV) Tarif (en euros)
 (139) « 1° Celles portant sur les véhicules des catégories L1e et L2e ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (140) « 2° Celles portant sur les véhicules des C, T, R et S ainsi que sur les machines agricoles automotrices ne faisant pas l’objet d’une réception européenne ;
 
@@ -4416,7 +4307,6 @@ Puissance administrative (en CV) Tarif (en euros)
 (157) « IV – Pour l’application des barèmes prévus au III, les émissions de dioxyde de carbone ou la puissance fiscale font l’objet des réfactions suivantes :
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 117 -->
 
 (158) « 1° Lorsque le propriétaire assume, au sein de son foyer fiscal, la charge effective et permanente d’au moins trois enfants répondant à l’une des conditions prévues au 1° ou 2° de l'article L. 512-3 du code de la sécurité sociale et relevant du même foyer fiscal, 20 grammes par kilomètre, ou 1 CV par enfant, dans la limite d’un seul véhicule d’au moins cinq places ;
 
@@ -4462,7 +4352,6 @@ Puissance administrative (en CV) Tarif (en euros)
 (174) 3° Au III :
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (175) a) Le tableau du deuxième alinéa du a est remplacé par le tableau suivant :
 
@@ -4539,7 +4428,6 @@ Puissance administrative (en CV) Tarif (en euros)
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 119 -->
 
 (177) » ;
 
@@ -4620,7 +4508,6 @@ Puissance administrative (en CV) Tarif (en euros)
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 121 -->
 
 (181) » ;
 
@@ -4663,7 +4550,6 @@ Puissance administrative (en CV) Tarif (en euros)
 (195) a) Le premier alinéa est supprimé ;
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (196) b) Au deuxième alinéa, après le mot : « taxe », sont insérés les mots : « prévue au 4° du I de l’article 1011 » ;
 
@@ -4708,7 +4594,6 @@ L’augmentation du barème du malus CO2 au 1er janvier 2020 permettra de dé
 La bascule du premier semestre 2020 s’inscrit dans le cadre de la refonte de la procédure d’immatriculation des voitures de tourisme qui permettra la mise en place d’un certificat de conformité électronique. La mise en place de ce certificat assurera notamment que le niveau d’émission de CO2 figurant sur les certificats d’immatriculation des véhicules sera celui mesuré conformément aux nouveaux cycles d’essais imposés au niveau européen, plus exigeants et conduisant à des résultats plus proches de la réalité. Ces nouveaux niveaux d’émission (dits « WLTP » : procédure d’essai mondiale harmonisée pour les voitures particulières et véhicules utilitaires légers1) seront, en moyenne, plus élevés de 24,8 % que les anciens (dits « NEDC » : nouveau cycle européen de conduite2).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 123 -->
 
 [1Worldwide Harmonized Light Vehicles Test Procedure]
 
@@ -4729,7 +4614,6 @@ Enfin, au 1er janvier 2021, il sera procédé à une refonte de six des neuf 
 Cette refonte, qui permettra de passer de six à deux taxes, préservera les recettes des collectivités et organismes affectataires. Elle s’accompagnera d’un renforcement des incitations à l’achat de véhicules utilisant des sources d’énergie alternatives, en rendant obligatoire l’exonération de taxe régionale pour les véhicules fonctionnant à l’électricité ou à l’hydrogène, en aménageant cette exonération pour les véhicules les plus puissants sur lesquels a été installé un boitier de conversion au superéthanol E85 afin d’en permettre le développement et en mettant fin à des pratiques de contournement du malus CO2 consistant à les immatriculer en tant que véhicules utilitaires pour ensuite les convertir en voitures particulières.
 
 <!-- p. 124 -->
-<!-- entete-page: Article 19 : 124 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Diminution du remboursement de TICPE applicable au secteur du transport routier de marchandises
 
@@ -4744,7 +4628,6 @@ Le présent article, qui fait suite à une décision du Conseil de défense éc
 L’objectif de cette mesure est d’assurer une meilleure participation du transport routier de marchandises au financement des infrastructures routières nationales non concédées qu’il emprunte, d’encourager la transition énergétique du secteur par une incitation à l’investissement dans des motorisations plus propres, de favoriser l’éco-conduite et, à terme, de développer la complémentarité avec des modes de transport alternatifs (fret fluvial ou fret ferroviaire). À cette fin, la mesure s’accompagne, dans le présent projet de loi de finances, d’une augmentation équivalente des abondements de l’Agence de financement des infrastructures de transport de France (AFITF).
 
 <!-- p. 125 -->
-<!-- entete-page: Article 20 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 125 -->
 
 ###### Hausse de la taxe sur les billets d'avion au profit de l'Agence de financement des infrastructures de transport de France (AFITF)
 
@@ -4794,7 +4677,6 @@ L’objectif de cette mesure est d’assurer une meilleure participation du tran
 (19) « c) soumis à une obligation de service public au sens de l'article 16 du règlement (CE) n° 1008/2008 du Parlement européen et du Conseil du 24 septembre 2008 établissant des règles communes pour l'exploitation de services aériens dans la Communauté. »
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (20) B. – Au premier alinéa du XVII de l’article 1647, après le mot : « développement », sont insérés les mots : « et de l’Agence de financement des infrastructures de transport de France ».
 
@@ -4809,7 +4691,6 @@ D’une part, il modifie les règles d’affectation du produit de la taxe, en m
 D’autre part, il augmente les tarifs de la taxe afin d’assurer le financement de ces deux affectataires. Toutefois, afin de prendre en compte la situation spécifique de certains territoires dont le désenclavement repose principalement sur le transport aérien, la majoration de tarifs est neutralisée pour les passagers embarqués à bord de vols effectués sur des liaisons entre la France continentale et la Corse, au départ ou à destination des départements ou collectivités d’outre-mer ainsi que pour les passagers voyageant sur des liaisons de service public financées par la solidarité nationale.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 127 -->
 
 #### II – RESSOURCES AFFECTÉES
 
@@ -4854,7 +4735,6 @@ D’autre part, il augmente les tarifs de la taxe afin d’assurer le financemen
 (18) IV. - Pour chacune des dotations minorées en application du III du présent article, le montant de la minoration est réparti entre les collectivités ou établissements bénéficiaires de la dotation au prorata des recettes réelles de fonctionnement de leur budget principal telles que constatées dans les comptes de gestion afférents à l’exercice 2018. Si, pour l’une de ces collectivités ou l’un de ces établissements, la minoration de l’une de ces dotations excède le montant perçu en 2019, la différence est répartie entre les autres collectivités ou établissements selon les mêmes modalités. Pour la minoration de la dotation mentionnée au B du III, les collectivités bénéficiaires au sens de la première phrase du présent alinéa s’entendent des départements.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (19) Les recettes réelles de fonctionnement correspondent aux opérations budgétaires comptabilisées dans les comptes de classe 7, à l’exception des opérations d’ordre budgétaire, et excluent en totalité les atténuations de produits, les produits des cessions d’immobilisations, les différences sur réalisations, négatives, reprises au compte de résultat, les quotes-parts des subventions d’investissement transférées au compte de résultat et les reprises sur amortissements et provisions.
 
@@ -4877,7 +4757,6 @@ Conformément aux engagements du Gouvernement, le montant de la DGF, fixé au I 
 - le département de Mayotte a connu une réfaction de sa dotation forfaitaire analogue en 2019. Conformément au IX de l’article 81 de la loi de finances pour 2019, cette minoration était provisionnelle et doit être ajustée en 2020 en fonction du montant des dépenses et des recettes exécutées sur l’exercice 2019 et de la valorisation des équivalents temps plein non transférés et financés par l’État. Des minorations complémentaires sont donc prévues :
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 129 -->
 
 i) une première minoration correspond à l’ajustement à opérer au titre de l’année 2019, et prend donc la forme d’une minoration complémentaire de - 0,6 M€ sur la dotation forfaitaire du département de Mayotte en 2020. Le montant de la dotation forfaitaire du département sera augmenté de cette même somme en 2021 ;
 
@@ -4900,7 +4779,6 @@ Les variables d’ajustement soumises à minoration seront constituées de la do
 Le IV du présent dispositif précise les modalités de minoration des variables d’ajustement pour 2019. Dans un souci d’équité, comme en 2019, la minoration des variables d’ajustement est effectuée au prorata des recettes réelles de fonctionnement de leurs bénéficiaires.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 Enfin, le V du présent article procède :
 
@@ -4911,7 +4789,6 @@ Enfin, le V du présent article procède :
 Le prélèvement sur recettes au profit de la collectivité territoriale de Guyane a vocation à compenser les pertes de recettes de la collectivité résultant de la suppression de la part d’octroi de mer de la collectivité au profit des communes. Le Gouvernement entend mettre en œuvre une recommandation de la Cour des comptes visant à prolonger le versement de cette compensation à hauteur du montant versé en 2019 (27 M€) en contrepartie de la mise en œuvre d’une amélioration de la situation financière de la collectivité. Un prélèvement sur recettes ne peut pas être conditionné à des critères de gestion : seule une dotation budgétaire permettrait d’atteindre le but visé de manière efficace.
 
 <!-- p. 131 -->
-<!-- entete-page: Article 22 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 131 -->
 
 ###### Compensation des transferts de compétences aux régions et aux départements par attribution d’une part du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
 
@@ -4964,7 +4841,6 @@ Le prélèvement sur recettes au profit de la collectivité territoriale de Guya
 (11) 2° Au treizième alinéa, avant le mot : «, la », sont ajoutés les mots : « Pour 2020 » ;
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (12) 3° Aux quatorzième et quinzième alinéas, les montants : « 0,069 € » et « 0,049 € » sont respectivement remplacés par les montants : « 0,07 € » et « 0,05 € » ;
 
@@ -4987,12 +4863,10 @@ Au III, le présent article tire les conséquences du transfert de la compétenc
 Au IV, le présent article tire les conséquences du transfert de la compétence « apprentissage » aux branches professionnelles, issu de l’article 34 de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel en supprimant les alinéas X de l’article 38 de la LFI pour 2016 et III de l’article 123 de la LFI pour 2015. L’article 11 de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises a abrogé la version antérieure de l’article L. 6243-1-1 du code du travail au 1 er janvier 2019 fixant la compensation de l’État au titre de l’aide au recrutement d’un apprenti. Le dispositif antérieur d’aide des régions aux entreprises est supprimé depuis le 1er janvier 2019. Le III de l’article 123 de la LFI pour 2015 prévoit le principe d’une compensation de l’État versée aux régions et à la collectivité territoriale de Corse au titre du financement de l’aide au recrutement d’un apprenti. Le montant de cette compensation est déterminé chaque année en fonction du nombre d'aides versées par les régions entre le 1er juillet de l'année n-1 et le 30 juin de l'année n et sur la base de 1 000 € par contrat. Le montant de cette compensation s’élève à 97 M€ (exécution 2018) correspondant aux effectifs sur une année. En 2019, la fraction de tarif de TICPE a été maintenue afin de financer la compensation aux collectivités des contrats encore actifs relatifs à la période du 1er juillet 2018 au 31 décembre 2018 dont les effectifs concernés n’étaient pas connus lors de la préparation du PLF pour 2019. Pour 2020, il convient de supprimer le X de l’article  38 de la LFI pour 2016 établissant les modalités de calcul de la compensation assise sur le produit de la fraction correspondante de tarif de TICPE ainsi que le III de l’article 123 de la LFI pour 2015 qui prévoit le principe de la compensation aux collectivités territoriales.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 133 -->
 
 Au V, le présent article prévoit la suppression de la fraction de tarif de TICPE prévue par l’article 29 de la LFI pour 2015, le financement de la compétence « apprentissage » n’étant plus exercé par les régions.
 
 <!-- p. 134 -->
-<!-- entete-page: Article 23 : 134 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Création d’un prélèvement sur les recettes de l'État (PSR) à destination de la Polynésie française
 
@@ -5009,7 +4883,6 @@ Au V, le présent article prévoit la suppression de la fraction de tarif de TIC
 Conformément aux engagements pris par le Gouvernement de stabiliser et pérenniser la dotation globale d’autonomie perçue par la Polynésie française, le présent article transforme en prélèvement sur les recettes de l’État la dotation globale d’autonomie jusqu’ici inscrite sur le programme du budget général n° 123 : « Conditions de vie outre-mer ».
 
 <!-- p. 135 -->
-<!-- entete-page: Article 24 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 135 -->
 
 ###### Dispositif d’accompagnement financier des régions au titre de la réforme de l’apprentissage
 
@@ -5064,7 +4937,6 @@ Conformément aux engagements pris par le Gouvernement de stabiliser et pérenni
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (6) II. - Pour les régions présentant un montant de ressources compensatrices inférieur au montant des dépenses d’apprentissage constatées, il est procédé à une reprise sur les ressources qui leur sont versées en application du 1° et du 2° du A du I de l’article 41 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014.
 
@@ -5103,12 +4975,10 @@ Pour les régions présentant un montant de ressources compensatrices de la comp
 Des ressources complémentaires seront reprises aux régions présentant un montant de ressources compensatrices inférieur au montant des dépenses d’apprentissage constatées lors du transfert de la compétence, pour un montant de 11,29 M€ par an.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 137 -->
 
 En second lieu, le présent article prévoit les financements nécessaires aux régions pour assurer la compétence facultative en matière d’apprentissage qui demeure, à savoir le financement du fonctionnement et de l’investissement des CFA au titre de l’aménagement et du développement du territoire. Ce financement sera assuré par France compétences, à hauteur respectivement de 138 M€ et de 180 M€ par an.
 
 <!-- p. 138 -->
-<!-- entete-page: Article 25 : 138 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Recentralisation du revenu de solidarité active (RSA) et du revenu de solidarité (RSO) à La Réunion, et recentralisation du RSO en Guyane
 
@@ -5157,7 +5027,6 @@ En second lieu, le présent article prévoit les financements nécessaires aux r
 (22) « - la deuxième phrase est supprimée ;
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 139 -->
 
 (23) « 8° L'article L. 262-22 est remplacé par les dispositions suivantes :
 
@@ -5212,7 +5081,6 @@ En second lieu, le présent article prévoit les financements nécessaires aux r
 (48) « 15° A la première phrase de l'article L. 262-32, les mots : "le département, l'institution mentionnée à l'article L. 5312-1 du code du travail, l'État, le cas échéant, les personnes morales gestionnaires des plans locaux pluriannuels pour l'insertion et l'emploi, les organismes mentionnés à l'article L. 262-16 du présent code et un représentant des centres communaux et intercommunaux d'action sociale" sont remplacés par les mots : "l'État, la caisse d'allocations familiales, le département de La Réunion, l'institution mentionnée à l'article L. 5312-1 du code du travail et, le cas échéant, les personnes morales gestionnaires des plans locaux pluriannuels pour l'insertion et l'emploi ainsi que les organismes mentionnés à l'article L. 262-29 du présent code." ;
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (49) « 16° L'article L. 262-33 n'est pas applicable ;
 
@@ -5267,7 +5135,6 @@ En second lieu, le présent article prévoit les financements nécessaires aux r
 (74) « 24° A l'article L. 262-42, les mots : "le président du conseil départemental" sont remplacés par les mots : "la caisse d'allocations familiales" ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 141 -->
 
 (75) « 25° A l'article L. 262-43, les mots : "porte cette information à la connaissance du président du conseil départemental, en vue notamment de la mise en œuvre des" sont remplacés par les mots : "met en œuvre les" ;
 
@@ -5322,7 +5189,6 @@ En second lieu, le présent article prévoit les financements nécessaires aux r
 (100) « c) Le dernier alinéa est supprimé ;
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (101) « 30° L'article L. 262-56 n'est pas applicable. »
 
@@ -5363,7 +5229,6 @@ En second lieu, le présent article prévoit les financements nécessaires aux r
 (119) Pour l'année 2020, un montant provisionnel du droit à compensation pour l'État est calculé. Il est égal à la moyenne des dépenses mentionnées au premier alinéa du présent VII sur la période de 2016 à 2018. Il est procédé ultérieurement à l'ajustement de ce montant afin d'arrêter le montant du droit à compensation définitif selon les modalités de calcul mentionnées au même premier alinéa.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 143 -->
 
 (120) Le montant du droit à compensation est calculé à titre provisionnel sur la base des dépenses des allocations susmentionnées retracées dans les comptes de gestion au titre des exercices 2016, 2017 et 2018 ainsi qu'en tenant compte de la valorisation financière des emplois exprimés en équivalent temps plein travaillé non transférés à l'État affectés à l'attribution des allocations, estimée à titre provisoire sur la base d'un coût unitaire de dépenses de personnel par bénéficiaire de l'allocation précitée calculé à partir de l'état des dépenses de personnel figurant dans les comptes de gestion pour l'exercice 2018.
 
@@ -5396,7 +5261,6 @@ En second lieu, le présent article prévoit les financements nécessaires aux r
 (134) 2° Au premier alinéa du III et aux quatre premiers alinéas du IV, les mots : « aux départements de Guadeloupe et de la Réunion » sont remplacés par les mots : « au département de Guadeloupe » ;
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (135) 3° Au deuxième alinéa du III et aux cinquième, sixième et septième alinéas du IV, les mots  : « les départements de Guadeloupe et de La Réunion » sont remplacés par les mots : « le département de Guadeloupe » ;
 
@@ -5537,12 +5401,10 @@ En second lieu, le présent article prévoit les financements nécessaires aux r
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (151) »
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 147 -->
 
 (152) XV. - L'article 7 de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d'insertion est complété par un V ainsi rédigé :
 
@@ -5671,7 +5533,6 @@ En second lieu, le présent article prévoit les financements nécessaires aux r
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 149 -->
 
 (162) »
 
@@ -5686,7 +5547,6 @@ En second lieu, le présent article prévoit les financements nécessaires aux r
 (167) 3° Au 1 du même VI, les mots : « de l'allocation susmentionnée » sont remplacés par les mots : « des allocations susmentionnées ».
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (168) XVIII. - Après le quatrième alinéa du III de l’article L. 3335-3 du code général des collectivités territoriales, il est inséré les alinéas suivants :
 
@@ -5723,7 +5583,6 @@ Pour mettre en œuvre ce droit à compensation, le présent article procède pri
 - des compensations historiques résultant du transfert du revenu minimum d’insertion (RMI) et de la généralisation du
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 151 -->
 
 RSA attribuées sous forme de fiscalité transférée (fractions de TICPE) ;
 
@@ -5738,7 +5597,6 @@ Le montant du droit à compensation pour l’État devra faire l’objet d’aju
 Le présent article instaure un mécanisme de garantie pour les départements faisant l’objet d’une recentralisation du RSA et règle ainsi les effets de bord induits sur la répartition de deux fonds mis en œuvre pour accompagner le financement par les départements des allocations individuelles de solidarité (RSA, APA, PCH) : le fonds de solidarité en faveur des départements (FSD) et le fonds de stabilisation.
 
 <!-- p. 152 -->
-<!-- entete-page: Article 26 : 152 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Évaluation des prélèvements opérés sur les recettes de l'État au profit des collectivités territoriales
 
@@ -5775,7 +5633,6 @@ Le présent article instaure un mécanisme de garantie pour les départements fa
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 153 -->
 
 ##### Exposé des motifs
 
@@ -5806,7 +5663,6 @@ D’autre part, le montant des PSR pour 2020 évolue sous l’effet de plusieurs
 - le montant du Fonds de mobilisation départementale pour l’insertion (FMDI) diminue de 25 M€ pour tenir compte de la recentralisation du RSA à la Réunion.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 #### B – Impositions et autres ressources affectées à des tiers
 
@@ -5875,7 +5731,6 @@ code général des impôts
 (26) 22° À la cinquante-sixième ligne, colonne C, le montant : « 55 880 » est remplacé par le montant : « 54 880 » ;
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 155 -->
 
 (27) 23° À la cinquante-septième ligne, colonne C, le montant : « 190 634 » est remplacé par le montant : « 192 308 » ;
 
@@ -5932,7 +5787,6 @@ Article L. 6131-2 du code du travail France compétences 9 475 409
 (52) ii) Après le premier alinéa, il est inséré un deuxième alinéa ainsi rédigé :
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (53) « Les modalités de détermination et de mise en œuvre du versement des contributions des chambres régionales d’agriculture au financement des chambres départementales d’agriculture de leur circonscription sont prévues par décret. »
 
@@ -5979,7 +5833,6 @@ Article L. 6131-2 du code du travail France compétences 9 475 409
 (74) X. - Le premier alinéa de l’article 137 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 est remplacé par les dispositions suivantes :
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 157 -->
 
 (75) « A compter de 2020, il est institué une contribution annuelle de l’Office français de la biodiversité au profit des établissements publics chargés des parcs nationaux, à hauteur d'un montant compris entre 63 millions d'euros et 68,5 millions d'euros. »
 
@@ -6006,7 +5859,6 @@ Le présent projet d’article met en œuvre ces orientations selon plusieurs mo
 - l’intégration de deux ressources affectées dans le champ du plafonnement, pour un total de 9 705,4 M€ dont 9 475,4 M€ au titre du plafonnement de la contribution unique à la formation professionnelle et à l’alternance affectée à France compétences, conséquence de l’intégration de ce nouvel établissement public dans la liste des administrations publiques (ses taxes affectées entrant désormais dans le champ des prélèvements obligatoires).
 
 <!-- p. 158 -->
-<!-- entete-page: Article 28 : 158 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Affectation de recettes d’enchères de quotas d’émission au fonds pour l’innovation institué par la directive établissant un système d’échange de quotas d’émission de gaz à effet de serre dans l’Union européenne
 
@@ -6025,7 +5877,6 @@ Les quotas d’émission concernés sont répartis entre les États membres par 
 Cette procédure exceptionnelle ne vaut que pour les 50 millions de quotas non alloués qui seront mis aux enchères en 2020 pour abonder le fonds pour l’innovation. S’agissant des 400 millions de quotas prévus pour financer le fonds sur la période 2021-2030, la Banque européenne d’investissement (BEI) sera chargée, en tant qu’adjudicateur, de la mise aux enchères des quotas et de la perception des recettes.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 159 -->
 
 #### C – Dispositions relatives aux budgets annexes et aux comptes spéciaux
 
@@ -6042,7 +5893,6 @@ Le 3° du I de l’article 34 de la même loi organique prévoit que « la loi d
 En conséquence, l’objet de cet article est de confirmer pour 2020 les affectations résultant des lois de finances antérieures, sous réserve des dispositions de la présente loi.
 
 <!-- p. 160 -->
-<!-- entete-page: Article 30 : 160 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Suppression du compte d'affectation spéciale « Financement national du développement et de la modernisation de l'apprentissage »
 
@@ -6061,7 +5911,6 @@ La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir 
 Compte tenu du nouveau circuit de financement institué par la loi du 5  septembre 2018, le CAS FNDMA a perdu sa raison d’être. Le présent article prévoit donc sa suppression.
 
 <!-- p. 161 -->
-<!-- entete-page: Article 31 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 161 -->
 
 ###### Diminution du tarif de la contribution à l’audiovisuel public, actualisation et reconduction du dispositif de garantie des ressources de l’audiovisuel public (compte de concours financiers « Avances à l'audiovisuel public »)
 
@@ -6084,7 +5933,6 @@ Afin de tenir compte de la trajectoire financière des dotations aux sociétés 
 Le présent article vise, enfin, à actualiser et reconduire le dispositif de garantie des ressources liées à la contribution à l’audiovisuel public des organismes du secteur public de l’audiovisuel.
 
 <!-- p. 162 -->
-<!-- entete-page: Article 32 : 162 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Modification des recettes des comptes d’affectation spéciale « Transition énergétique » et « Services nationaux de transport conventionnés de voyageurs »
 
@@ -6103,7 +5951,6 @@ S’agissant du CAS « Services nationaux de transport conventionnés de voyage
 La mesure proposée porte uniquement sur le montant affecté à chaque CAS, et n’a pas d’effet sur les tarifs ni sur le rendement global de la taxe d’aménagement du territoire et de la TICPE.
 
 <!-- p. 163 -->
-<!-- entete-page: Article 33 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 163 -->
 
 ###### Suppression du compte d'affection spéciale « Aides à l'acquisition de véhicules propres » en vue de la reprise de ses recettes et de ses dépenses sur le budget général de l’État
 
@@ -6126,7 +5973,6 @@ Le projet de loi de finances pour 2020 prévoit donc de transférer les aides à
 Il vise ainsi à assurer des circuits de financement plus réguliers et à limiter les délais de paiement. Il permettra en outre une plus grande lisibilité ainsi qu’un meilleur pilotage de la dépense et s’inscrit dans une logique transversale de simplification du budget de l’État.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 #### D. - Autres dispositions
 
@@ -6141,7 +5987,6 @@ Il vise ainsi à assurer des circuits de financement plus réguliers et à limit
 Le présent article vise à clôturer le fonds d’urgence en faveur du logement (FUL) créé par l’article 12 de la loi de finances rectificative du 30 décembre 2008 et à prévoir un versement de ses disponibilités au budget général de l’État avant le 10 janvier 2020. La suppression du FUL permettra que les dépenses ponctuelles qu’il prenait en charge transitent par le budget général, améliorant ainsi la visibilité et la lisibilité des interventions de l’État.
 
 <!-- p. 165 -->
-<!-- entete-page: Article 35 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 165 -->
 
 ###### Relations financières entre l'État et la sécurité sociale
 
@@ -6178,7 +6023,6 @@ Les dispositions de cet article tendent, par ailleurs, à assurer la compensatio
 Enfin, la sécurité sociale prendra à sa charge le financement des mesures d’urgence en faveur du pouvoir d’achat.
 
 <!-- p. 166 -->
-<!-- entete-page: Article 36 : 166 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Évaluation du prélèvement opéré sur les recettes de l'État au titre de la participation de la France au budget de l'Union européenne
 
@@ -6199,7 +6043,6 @@ Le PSR est évalué en fonction des prévisions de recettes et de dépenses du b
 S’agissant des dépenses, l’estimation est fondée sur une hypothèse relative au besoin de financement de l’Union européenne. Pour ce qui est des recettes, les montants des ressources assises sur la TVA et le revenu national brut, ainsi que de la correction britannique pour 2019 payée en 2020, reposent sur les données prévisionnelles de la Commission européenne, telles qu’issues du comité consultatif des ressources propres réuni à Bruxelles en mai 2019. Elle intègre également l’hypothèse que le Royaume-Uni s’acquittera de ses obligations financières, ainsi qu’il s’y est engagé en décembre 2017.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 167 -->
 
 ### TITRE II : DISPOSITIONS RELATIVES À L’ÉQUILIBRE DES RESSOURCES ET DES CHARGES
 
@@ -6239,7 +6082,6 @@ S’agissant des dépenses, l’estimation est fondée sur une hypothèse relati
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 <!-- tableau id=p168-t114 pages=168 -->
 - **Unité** : (En millions d'euros *)
@@ -6293,7 +6135,6 @@ S’agissant des dépenses, l’estimation est fondée sur une hypothèse relati
 (11) e) à des souscriptions de titres de créances négociables émis par des établissements publics administratifs, à des rachats, à des échanges d'emprunts, à des échanges de devises ou de taux d'intérêt, à l'achat ou à la vente d'options, de contrats à terme sur titres d'État ou d’autres instruments financiers à terme.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 169 -->
 
 (12) 3° Le plafond de la variation nette, appréciée en fin d’année et en valeur nominale, de la dette négociable de l’État d’une durée supérieure à un an est fixé à 74,5 milliards d’euros.
 
@@ -6324,7 +6165,6 @@ En 2020, le besoin de financement s’établit à 230,5 Md€. Il comprend les 
 Les ressources de financement proviennent principalement des émissions nouvelles de dette à moyen et long termes nettes des rachats (205,0 Md€) et d’une hausse des emprunts de court terme (10,0 Md€). Le surcroît d’emprunts à court terme permettra d’améliorer la liquidité des titres dont l’encours a diminué ces dernières années sous l’effet de l’encaissement d’importantes primes de trésorerie à l’émission, qui se sont traduits par de moindres émissions de titres de court terme.. Le besoin de financement sera couvert à titre subsidiaire par d’autres ressources. Des produits de cessions de participations seront consacrés au désendettement à hauteur de 2 Md€. Par ailleurs, les dépôts des correspondants du Trésor augmenteront de 6,4 Md€ en raison de l’affectation de produits de cessions de participation au Fonds pour l’innovation de rupture, correspondant du Trésor. Dans un contexte de taux très bas, négatifs jusqu’aux maturités proches de 15 ans début septembre 2019, il est fait l’hypothèse que les émissions de dette à moyen et long termes dégageraient 3 Md€ de primes nettes des décotes en 2020. Cette prévision est susceptible de variations en fonction de l’évolution effective des taux et des titres qui seront effectivement émis. Ce montant s’ajouterait à 0,5  Md€ de supplément d’indexation reçu à la réémission de titres indexés, pour un total d’autres ressources de trésorerie de 3,5 Md€. Enfin, le niveau du compte du Trésor diminuerait entre le 31 décembre 2019 et le 31 décembre 2020, ce qui contribuerait à augmenter de 3,6 Md€ les ressources de financement.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 Le plafond de la variation nette de la dette négociable d’une durée supérieure à un an, demandé au Parlement, est fixé à 74,5 Md€. Ce plafond correspond, pour les titres à moyen et long termes, à la différence entre les émissions nettes des rachats et les amortissements tels qu’ils figurent dans le tableau de financement pour leur valeur faciale (c’est-à-dire hors suppléments d’indexation versés lors des remboursements ou des rachats et hors suppléments d’indexation perçus lors des émissions).
 
@@ -6333,7 +6173,6 @@ Le III de l’article fixe le plafond autorisé des emplois pour 2020, exprimé 
 Le IV de l’article précise, enfin, les modalités d’utilisation des éventuels surplus de recettes constatés par rapport aux évaluations de la présente loi de finances, en prévoyant l’affectation par principe de ces surplus à la réduction du déficit budgétaire.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 171 -->
 
 ## SECONDE PARTIE : MOYENS DES POLITIQUES PUBLIQUES ET DISPOSITIONS SPÉCIALES
 
@@ -6354,7 +6193,6 @@ Les tableaux de comparaison, par mission et programme, des crédits ouverts en 2
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la discussion des crédits du budget général donne lieu à un vote par mission ; les votes portent à la fois sur les autorisations d’engagement et sur les crédits de paiement.
 
 <!-- p. 172 -->
-<!-- entete-page: Article 39 : 172 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Crédits des budgets annexes
 
@@ -6367,7 +6205,6 @@ Les demandes de crédits sont établies dans le cadre du projet annuel de perfor
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des budgets annexes sont votés par budget annexe.
 
 <!-- p. 173 -->
-<!-- entete-page: Article 40 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 173 -->
 
 ###### Crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
@@ -6382,7 +6219,6 @@ Les demandes de crédits sont établies dans le cadre du projet annuel de perfor
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des comptes spéciaux sont votés par compte spécial.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 #### II – AUTORISATIONS DE DÉCOUVERT
 
@@ -6399,7 +6235,6 @@ Les autorisations de découvert au titre des comptes de commerce et des comptes 
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les découverts sont votés par compte spécial.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 175 -->
 
 ### TITRE II : AUTORISATIONS BUDGÉTAIRES POUR 2020 – PLAFONDS DES AUTORISATIONS D'EMPLOIS
 
@@ -6437,7 +6272,6 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ##### Exposé des motifs
 
@@ -6466,7 +6300,6 @@ Toutefois, les plafonds annuels d’autorisation d’emplois baissent au total d
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les plafonds des autorisations d’emplois font l’objet d’un vote unique.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 177 -->
 
 <!-- tableau id=p177-t114 pages=177 -->
 | Ministère | Schéma d'emplois (en ETP) › LFI 2019 (format 2020) | Schéma d'emplois (en ETP) › PLF 2020 |
@@ -6496,7 +6329,6 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: Article 43 : 178 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Plafonds des emplois des opérateurs de l'État
 
@@ -6592,10 +6424,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 181 -->
 
 ##### Exposé des motifs
 
@@ -6639,10 +6469,8 @@ Cette évolution intègre :
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 <!-- p. 183 -->
-<!-- entete-page: Article 44 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 183 -->
 
 ###### Plafonds des emplois des établissements à autonomie financière
 
@@ -6670,7 +6498,6 @@ Comme en 2019, ce plafond s’applique aux seuls agents de droit local recrutés
 Le plafond d’emplois EAF est abaissé de 38 ETP en 2020, compte tenu d’un transfert d’emplois vers le titre 2 (plafond d’emplois ministériel) opéré dans le cadre de la fermeture de quatre EAF en 2020.
 
 <!-- p. 184 -->
-<!-- entete-page: Article 45 : 184 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Plafonds des emplois des autorités publiques indépendantes
 
@@ -6702,7 +6529,6 @@ Si la loi n° 2017-55 du 20 janvier 2017 est venue modifier le champ des AAI et
 Le présent article fixe, pour 2020, des plafonds couvrant l’ensemble des emplois rémunérés directement par les autorités concernées, hors emplois mis à disposition faisant l’objet d’un remboursement. Le plafond total est arrêté à 2 589 ETPT, marquant une hausse de 31 emplois, qui résulte d’une augmentation des plafonds respectivement applicables à l’Autorité des marchés financiers (+ 10 ETPT dans un contexte marqué par l’octroi de nouvelles missions dans le cadre de la loi PACTE du 22 mai 2019 et à un élargissement du périmètre des assujettis dans le cadre du Brexit. Ces recrutements devraient notamment répondre au besoin d’internaliser les fonctions informatiques), au Conseil supérieur de l’audiovisuel (+ 6 ETPT répondant à de nouvelles missions conférées notamment par la loi du 22 décembre 2018 sur la lutte contre la manipulation de l’information et en perspective de la proposition de loi visant à lutter contre la haine sur internet), à l’Agence française de lutte contre le dopage (+ 4 ETPT résultant du transfert dans le cadre de l’évolution du dispositif des CIRAD (conseillers interrégionaux antidopage), et à l’Autorité de régulation des activités ferroviaires et routières (+ 11 ETPT au titre de l’extension de ses missions notamment sur la régulation du secteur aéroportuaire ou des activités de gestionnaire d’infrastructures de la RATP).
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 185 -->
 
 ### TITRE III : REPORTS DE CRÉDITS DE 2019 SUR 2020
 
@@ -6739,7 +6565,6 @@ Le présent article fixe la liste des programmes bénéficiant d’une telle exc
 - « Rénovation des cités administratives et autres sites domaniaux multi-occupants » de la mission « Action et transformation publiques », au titre de dépenses immobilières réalisées dans le cadre du Grand plan d’investissement (GPI).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ### TITRE IV : DISPOSITIONS PERMANENTES
 
@@ -6774,7 +6599,6 @@ Le présent article fixe la liste des programmes bénéficiant d’une telle exc
 (13) « V. – Le bénéfice de l’exonération est subordonné au respect du règlement (UE) n° 1407/2013 de la Commission du 18 décembre 2013 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 187 -->
 
 (14) « VI. – Dans le cas où l’exonération s'applique à un immeuble ou une fraction d'immeuble loué, le bailleur déduit le montant de l'avantage fiscal ainsi obtenu du montant des loyers, si ce montant de loyers n'intègre pas déjà cette réduction. » ;
 
@@ -6819,7 +6643,6 @@ Le présent article fixe la liste des programmes bénéficiant d’une telle exc
 (34) « VI. – Le bénéfice de l’exonération est subordonné au respect du règlement (UE) n° 1407/2013 de la Commission du 18 décembre 2013 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis. » ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (35) C. – A la première phrase du dernier alinéa du II des articles 1463 A et 1463 B, à la première phrase du deuxième alinéa du II de l’article 1466 A, à la première phrase du dernier alinéa de l’article 1466 D et à la première phrase du VI de l’article 1466 F, après la référence : « 1464 D, », sont insérées les références : « 1464 F, 1464 G, » ;
 
@@ -6856,7 +6679,6 @@ Les collectivités locales pourront ainsi instaurer, sur délibération, en fav
 Le dispositif proposé s’applique jusqu’en 2023.
 
 <!-- p. 189 -->
-<!-- entete-page: Article 48 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 189 -->
 
 ###### Exonération de contribution économique territoriale et de taxe foncière sur les propriétés bâties en faveur des entreprises commerciales ou artisanales situées dans des communes ayant conclu une convention d’« opération de revitalisation de territoire »
 
@@ -6893,7 +6715,6 @@ Le dispositif proposé s’applique jusqu’en 2023.
 (16) « Art. 1464 F. – I. – Les communes et leurs établissements publics de coopération intercommunale à fiscalité propre peuvent, par une délibération prise dans les conditions définies à l’article 1639 A bis, exonérer partiellement ou totalement de cotisation foncière des entreprises les établissements exerçant une activité commerciale ou artisanale dans une zone de revitalisation des centres-villes définie au II.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (17) « Pour bénéficier de cette exonération, l’établissement doit, au cours de la période de référence mentionnée à l’article 1467 A, être exploité par une petite et moyenne entreprise au sens de l’annexe I au règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d’aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité.
 
@@ -6932,7 +6753,6 @@ Le dispositif proposé s’applique jusqu’en 2023.
 (34) V. – Pour l’application du III de l’article 1382 H du code général des impôts, les propriétaires des locaux souhaitant bénéficier de l’exonération au titre de l’année 2020 en adressent la demande accompagnée des éléments entrant dans leur champ d’application au service des impôts du lieu de situation des biens au plus tard le 29 février 2020.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 191 -->
 
 (35) Pour l’application du III de l’article 1464 F du code général des impôts et par dérogation à l’article 1477 du même code, les entreprises souhaitant bénéficier de l’exonération au titre de l’année 2020 en adressent la demande accompagnée des éléments entrant dans leur champ d’application au service des impôts dont relève chacun de leurs établissements concernés au plus tard le 29 février 2020.
 
@@ -6961,7 +6781,6 @@ Ces exonérations sont facultatives et, en conséquence, ne sont pas compensées
 Le dispositif proposé s’applique jusqu’en 2023.
 
 <!-- p. 192 -->
-<!-- entete-page: Article 49 : 192 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Modification des modalités du forfait des dépenses de fonctionnement pour le calcul du crédit d'impôt recherche et du crédit d'impôt innovation
 
@@ -6988,7 +6807,6 @@ Par ailleurs, afin d'améliorer l'information sur la nature des dépenses financ
 Compte tenu de la charge significative que constitue cette nouvelle obligation déclarative, en particulier pour les petites entreprises ou les entreprises en phase d’amorçage, le présent article prévoit de rétablir le seuil de 100 millions d’euros.
 
 <!-- p. 193 -->
-<!-- entete-page: Article 50 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 193 -->
 
 ###### Rationalisation de la réduction d’impôt en faveur du mécénat
 
@@ -7031,7 +6849,6 @@ Compte tenu de la charge significative que constitue cette nouvelle obligation d
 (19) « 7. Lorsque les versements mentionnés au présent article sont effectués par les sociétés de personnes mentionnées aux articles 8, 238 bis L, 239 ter et 239 quater A ou les groupements mentionnés aux articles 238 ter, 239 quater, 239 quater B, 239 quater C, 239 quater D et 239 quinquies qui ne sont pas soumis à l'impôt sur les sociétés, la réduction d’impôt peut être utilisée par leurs associés, proportionnellement à leurs droits dans ces sociétés ou ces groupements, à condition qu'il s'agisse de redevables de l'impôt sur les sociétés ou de personnes physiques participant à l'exploitation au sens du 1° bis du I de l'article 156.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (20) « 8. Les versements effectués au titre du présent article ne sont pas déductibles pour la détermination du bénéfice imposable. » ;
 
@@ -7056,7 +6873,6 @@ En cas de report des excédents de versements ayant ouvert droit à réduction d
 Enfin, afin de renforcer l’éthique du mécénat de compétence, il est proposé de limiter la prise en compte dans l’assiette de la réduction d’impôt, pour chaque salarié mis à disposition par une entreprise, des rémunérations versées et charges sociales y afférentes à trois fois le montant du plafond mentionné à l’article L. 241-3 du code de la sécurité sociale.
 
 <!-- p. 195 -->
-<!-- entete-page: Article 51 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 195 -->
 
 ###### Création d'une taxe forfaitaire sur les contrats à durée déterminée dits d’usage
 
@@ -7091,12 +6907,10 @@ Les CDDU conclus avec les ouvriers dockers occasionnels ne sont pas, pour la m�
 Les CDDU d’insertion utilisés en vertu du 12° de l’article D. 1242-1 du code du travail par les associations intermédiaires seraient également exclus du champ d’application de la taxe afin de leur permettre de remplir leur mission, l’objet même de celle-ci étant la mise en œuvre de solutions d’emploi limitées dans le temps et permettant de faire tremplin vers l’emploi stable.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 La taxe forfaitaire serait recouvrée par les Unions de recouvrement des cotisations de sécurité sociale et d’allocations familiales (URSSAF) selon les règles applicables aux cotisations et contributions sociales (sauf, par exception, celle due au titre des contrats concernant les salariés expatriés, recouvrée par Pôle Emploi) et serait applicable aux contrats conclus à compter du 1er janvier 2020.
 
 <!-- p. 197 -->
-<!-- entete-page: Article 52 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 197 -->
 
 ###### Révision des valeurs locatives des locaux d'habitation (RVLLH) et simplification des procédures d’évaluation des locaux professionnels
 
@@ -7137,7 +6951,6 @@ La taxe forfaitaire serait recouvrée par les Unions de recouvrement des cotisat
 (18) 3. La consistance des propriétés ou fractions de propriété relevant des sous-groupes mentionnés aux 1° et 2° du A du présent II s'entend de la surface réelle, mesurée au sol entre murs ou séparations et arrondie au mètre carré inférieur, majorée de la superficie au sol de leurs dépendances, affectée de coefficients fixés par décret, pour tenir compte de leur utilisation et de leurs caractéristiques physiques.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (19) Pour les propriétés ou fractions de propriété relevant du sous-groupe mentionné au 4° du même A, la consistance s'entend de la superficie au sol.
 
@@ -7176,7 +6989,6 @@ La taxe forfaitaire serait recouvrée par les Unions de recouvrement des cotisat
 (36) D. – Les décisions prises en application des 3 et 4 du A et du B sont publiées et notifiées dans des conditions fixées par décret en Conseil d'Etat.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 199 -->
 
 (37) E. – Le présent III s’applique à compter du 1er janvier 2025.
 
@@ -7215,7 +7027,6 @@ La taxe forfaitaire serait recouvrée par les Unions de recouvrement des cotisat
 (54) Ce coefficient est égal, pour chaque taxe et chaque collectivité territoriale, au rapport entre, d'une part, la somme des valeurs locatives non révisées au 1er janvier 2026 des propriétés bâties mentionnées au I imposables au titre de cette année dans son ressort territorial et, d'autre part, la somme des valeurs locatives révisées de ces mêmes propriétés à la même date.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (55) Le coefficient de neutralisation déterminé pour chacune de ces taxes s'applique également pour l'établissement de leurs taxes annexes.
 
@@ -7266,7 +7077,6 @@ La taxe forfaitaire serait recouvrée par les Unions de recouvrement des cotisat
 (78) b) Au premier alinéa du 3, les mots : « trente jours » sont remplacés par les mots : « deux mois » ;
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 201 -->
 
 (79) c) Au 4 :
 
@@ -7317,7 +7127,6 @@ La taxe forfaitaire serait recouvrée par les Unions de recouvrement des cotisat
 (102) B. – Par dérogation au III de l’article 1518 ter du code général des impôts, les opérations prévues au III du même article qui doivent être réalisées à la suite du prochain renouvellement des conseils municipaux sont réalisées la deuxième année suivant ce renouvellement.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ##### Exposé des motifs
 
@@ -7338,7 +7147,6 @@ Un accompagnement comparable à celui prévu pour la RVLLP sera mis en œuvre e
 Enfin, s’agissant de l’évaluation des locaux professionnels, le présent article propose des mesures de simplification en allégeant les travaux des commissions locales et en rendant biennale la mise à jour des coefficients de localisation. En outre, la mise à jour des paramètres collectifs d'évaluation à la suite du prochain renouvellement des conseils municipaux est reportée d’une année.
 
 <!-- p. 203 -->
-<!-- entete-page: Article 53 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 203 -->
 
 ###### Transposition de la directive (UE)2017/2455 du 5 décembre 2017 relative au régime de TVA du commerce électronique
 
@@ -7377,7 +7185,6 @@ Enfin, s’agissant de l’évaluation des locaux professionnels, le présent ar
 (17) B. – A l’article 258 :
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (18) 1° Au I :
 
@@ -7428,7 +7235,6 @@ Enfin, s’agissant de l’évaluation des locaux professionnels, le présent ar
 (41) i) Les mots : « le prestataire » sont remplacés par le mot : « l’assujetti » ;
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 205 -->
 
 (42) ii) Après les mots : « au 1 », la fin de la phrase est complétée par les mots : « et pour que le lieu de ses ventes à distance intracommunautaires de biens soit situé dans l’État membre à destination duquel les biens vendus sont expédiés. » ;
 
@@ -7481,7 +7287,6 @@ Enfin, s’agissant de l’évaluation des locaux professionnels, le présent ar
 (66) « Art. 286 quinquies. – Tout assujetti qui facilite, par l’utilisation d’une interface électronique telle qu’une place de marché, une plateforme, un portail ou un dispositif similaire, la livraison de biens ou la prestation de services à une personne non assujettie, est tenu de consigner dans un registre ces livraisons ou prestations. Ce registre est suffisamment détaillé pour permettre de vérifier que la taxe sur la valeur ajoutée a été correctement appliquée.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (67) « Ce registre est mis à disposition de l’administration, à sa demande, par voie électronique.
 
@@ -7532,7 +7337,6 @@ Enfin, s’agissant de l’évaluation des locaux professionnels, le présent ar
 (90) « A. – Régime particulier applicable aux prestations de services fournies par des assujettis non établis sur le territoire de l’Union européenne » ;
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 207 -->
 
 (91) 3° A l’article 298 sexdecies F :
 
@@ -7583,7 +7387,6 @@ Enfin, s’agissant de l’évaluation des locaux professionnels, le présent ar
 (114) – il est ajouté un alinéa ainsi rédigé :
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (115) « Le registre est conservé pendant dix ans à compter du 31 décembre de l’année de l’opération. » ;
 
@@ -7632,7 +7435,6 @@ Enfin, s’agissant de l’évaluation des locaux professionnels, le présent ar
 (137) « V. – L’assujetti qui se prévaut du présent régime particulier dépose, pour chaque trimestre civil, par voie électronique une déclaration de taxe sur la valeur ajoutée, que des livraisons de biens et des prestations de services couvertes par le présent régime particulier aient été effectuées ou non au titre de la période. La déclaration de taxe sur la valeur ajoutée comporte le numéro d’identification et, pour chaque État membre de consommation dans lequel la taxe est due, la valeur totale hors taxe sur la valeur ajoutée des livraisons de biens et des prestations de services couvertes par le présent régime particulier pour la période imposable et le montant total de la taxe correspondante ventilé par taux d’imposition. Les taux d’imposition applicables et le montant total de la taxe due sont également indiqués.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 209 -->
 
 (138) « Lorsque les biens sont expédiés ou transportés à partir d’un État membre autre que la France, ou lorsque l’assujetti fournissant des services couverts par le présent régime particulier dispose d’un ou de plusieurs établissements stables situés ailleurs qu’en France à partir desquels les services sont fournis, la déclaration de taxe sur la valeur ajoutée comporte également ventilés par État membre de consommation, les éléments suivants :
 
@@ -7669,7 +7471,6 @@ Enfin, s’agissant de l’évaluation des locaux professionnels, le présent ar
 (154) « 2. Tout assujetti établi ou non sur le territoire de l’Union européenne effectuant des ventes à distance de biens importés de territoires ou de pays tiers et étant représenté par un intermédiaire établi sur le territoire de l’Union européenne. Un assujetti ne peut désigner plus d’un intermédiaire en même temps ;
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (155) « 3. Tout assujetti établi sur le territoire d’un pays tiers avec lequel l’Union a conclu un accord en matière d’assistance mutuelle ayant une portée similaire à la directive 2010/24/UE du Conseil du 16 mars 2010 concernant l'assistance mutuelle en matière de recouvrement des créances relatives aux taxes, impôts, droits et autres mesures et au règlement (UE) n° 904/2010 du 7 octobre 2010 concernant la coopération administrative et la lutte contre la fraude dans le domaine de la taxe sur la valeur ajoutée et qui effectue des ventes à distance de biens importés de ce pays tiers.
 
@@ -7708,7 +7509,6 @@ Enfin, s’agissant de l’évaluation des locaux professionnels, le présent ar
 (172) « c. Si l’assujetti ne remplit plus les conditions requises pour pouvoir se prévaloir du présent régime particulier ;
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 211 -->
 
 (173) « d. Si, de manière systématique, l’assujetti ne se conforme pas aux règles relatives au présent régime particulier ;
 
@@ -7747,7 +7547,6 @@ Enfin, s’agissant de l’évaluation des locaux professionnels, le présent ar
 (190) « XI. – Aux fins du présent régime, la contre-valeur en monnaie nationale du montant mentionné au  I est déterminée annuellement avec effet au 1er janvier. Elle s’apprécie en fonction des taux de conversion applicables au premier jour ouvrable du mois d’octobre de l’année qui précède. Le montant ainsi converti est arrondi le cas échéant à l’euro le plus proche.» ;
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (191) 7° Il est ajouté un X ainsi rédigé :
 
@@ -7788,7 +7587,6 @@ Enfin, s’agissant de l’évaluation des locaux professionnels, le présent ar
 (209) B. – Le II s’applique à compter du 1er janvier 2021.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 213 -->
 
 ##### Exposé des motifs
 
@@ -7815,14 +7613,12 @@ Un guichet électronique est également mis en place permettant de déclarer dan
 A des fins de contrôle, les interfaces électroniques seront également astreintes à la tenue d’un registre qui devra être conservé 10 ans afin de permettre aux États membres où ces livraisons et prestations sont imposables de vérifier que la TVA a été correctement acquittée.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 En parallèle, afin de rendre pleinement effectif le dispositif relatif à la redevabilité en matière de  TVA des interfaces électroniques de vente en ligne et d’améliorer la collecte de la TVA à l’importation, il est également prévu de rendre redevable de la TVA à l’importation l’interface qui facilite des ventes de biens importés en provenance de pays tiers à destination de consommateurs situés en France, à la place de la personne désignée comme destinataire réel des biens sur la déclaration d’importation (en règle générale, le client).
 
 Enfin, un régime particulier pour la déclaration et le paiement de la TVA à l’importation est mis en place au profit des personnes qui présentent les marchandises en douane pour les biens contenus dans des envois d’une valeur intrinsèque ne dépassant pas 150 € lorsque le régime particulier du guichet IOSS n’est pas utilisé.
 
 <!-- p. 215 -->
-<!-- entete-page: Article 54 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 215 -->
 
 ###### Obligation d'information à la charge des exploitants d'entrepôts logistiques
 
@@ -7861,7 +7657,6 @@ Le présent article vise à répondre au développement de la fraude à la taxe
 Lorsqu’un bien provenant d’un État situé hors de l’Union européenne (UE) est vendu sur Internet à un client particulier en France par l’entremise d’une plateforme numérique, la TVA collectée due sur la vente de ce bien par le vendeur n’est pas systématiquement facturée. Ces manquements concernent notamment des opérateurs établis hors de  l’UE qui pré-positionnent leurs stocks dans des centres logistiques situés en France afin de les rendre disponibles pour leurs clients très rapidement.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 L'identification et l'accès aux informations relatives à ces opérateurs sont rendus difficiles par leur caractère extraterritorial et par l'absence de dispositif efficient pour obtenir de la part des centres logistiques des éléments permettant d'identifier ces redevables.
 
@@ -7870,7 +7665,6 @@ S'inspirant d’un dispositif britannique, le présent article prévoit que les 
 La communication à l'administration, sur sa demande, des informations relatives aux propriétaires des biens stockés par les centres logistiques et vendus en ligne lui permettra d'identifier les redevables non établis en  France et non immatriculés à la TVA. Ces informations lui permettront également de recouper les données obtenues auprès des opérateurs de plateformes en ligne dans le cadre de leur obligation déclarative prévue au 3° de l'article 242 bis du code général des impôts (CGI) et du droit de communication de l'administration.
 
 <!-- p. 217 -->
-<!-- entete-page: Article 55 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 217 -->
 
 ###### Publication de la liste des plateformes qui ne coopèrent pas avec l'administration fiscale
 
@@ -7909,7 +7703,6 @@ La communication à l'administration, sur sa demande, des informations relatives
 (17) 2° Le dernier alinéa de l'article L. 228 est complété par les mots : «, ou lorsque l'administration envisage d'appliquer la sanction prévue à l'article 1740 D du même code ».
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ##### Exposé des motifs
 
@@ -7938,7 +7731,6 @@ Cette publication, dont la durée ne peut être supérieure à un an, sera reti
 S’agissant d’une sanction, cette publication est en outre assortie des garanties propres à assurer le respect des droits de la défense, puisque l’opérateur concerné sera informé du projet de publication de l’administration, qui est soumis à l'avis conforme de la commission des infractions fiscales, afin d’assurer l’impartialité de la décision. Il pourra formuler des observations et exercer un recours contre celui-ci.
 
 <!-- p. 219 -->
-<!-- entete-page: Article 56 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 219 -->
 
 ###### Mise en œuvre de la facturation électronique dans les relations interentreprises et remise d’un rapport sur les conditions de cette mise en œuvre
 
@@ -7959,7 +7751,6 @@ Sous réserve des conclusions de ce rapport, le système pourrait conduire à un
 Enfin, quelle que soit l’option choisie, la collecte et l'exploitation des données de facturation par l'administration fiscale permettra de lutter plus efficacement contre la fraude.
 
 <!-- p. 220 -->
-<!-- entete-page: Article 57 : 220 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Possibilité pour les administrations fiscale et douanière de collecter et exploiter les données rendues publiques sur les sites internet des réseaux sociaux et des opérateurs de plateforme
 
@@ -7990,12 +7781,10 @@ Dans un contexte d’usage de plus en plus massif des outils numériques, il est
 Le présent article propose d’autoriser l’administration à collecter en masse et exploiter, au moyen de traitements informatisés n’utilisant aucun système de reconnaissance faciale, les données rendues publiques par les utilisateurs des réseaux sociaux et des plateformes de mise en relation par voie électronique, lui permettant de mieux détecter des comportements frauduleux sans créer d’obligation déclarative nouvelle pour les contribuables et les opérateurs économiques.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 221 -->
 
 Cette approche innovante, qui implique le traitement de données personnelles, nécessite toutefois d’être mise en œuvre de manière encadrée. Le présent article n’ouvre donc cette possibilité qu’à titre expérimental, pour une durée de trois ans, et dans le seul but de rechercher les manquements les plus graves. Compte tenu de l’impact de cette mesure sur le droit au respect de la vie privée et de la possibilité de recueillir des données sensibles, les informations ainsi collectées seront détruites dans un délai de trente jours si elles ne sont pas de nature à concourir à la constatation des infractions recherchées, et au maximum d'un an, si elles ne donnent pas lieu à l'ouverture d'une procédure pénale, fiscale ou douanière. Seuls les agents habilités des administrations fiscale et douanière pourront mettre en œuvre les traitements envisagés et le droit d'accès aux informations collectées pourra s'exercer auprès du service d'affectation de ces agents. En outre, la mise en œuvre de ce dispositif expérimental sera encadrée par un décret en Conseil d’État, soumis à l’avis de la Commission nationale de l’informatique et des libertés. Enfin, un rapport sera remis au Parlement ainsi qu’à la Commission nationale de l’informatique et des libertés six mois avant la fin de cette expérimentation afin, notamment, d’évaluer si l’amélioration de la détection des fraudes est proportionnée à l’atteinte portée au respect de la vie privée.
 
 <!-- p. 222 -->
-<!-- entete-page: Article 58 : 222 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Simplification des obligations déclaratives et des modalités d’établissement des impositions en matière d’impôt sur le revenu
 
@@ -8030,14 +7819,12 @@ Pour les contribuables concernés, l’impôt et le revenu fiscal de référence
 Pour les contribuables inconnus de l’administration ainsi que pour certains contribuables connus de l’administration dont la situation rend probable que l’administration ne dispose pas de données exactes et exhaustives, la satisfaction de l’obligation déclarative prévue à l’article 170 du CGI continuera de s’effectuer selon les modalités actuelles, par le biais de la souscription d’une déclaration par voie électronique ou sous format papier.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 223 -->
 
 Les contribuables éligibles à la simplification prévue par le présent article auront toujours, si nécessaire, la possibilité de souscrire une déclaration rectificative ou d’effectuer une réclamation.
 
 Par ailleurs, la règle selon laquelle, lors de l'imposition commune à l'impôt sur le revenu des personnes mariées, l'imposition est établie au nom de l'époux précédée de la mention « Monsieur ou Madame » est supprimée.
 
 <!-- p. 224 -->
-<!-- entete-page: Article 59 : 224 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Obligation de télédéclaration et de télépaiement de la taxe spéciale sur les conventions d’assurances et des contributions assimilées
 
@@ -8062,7 +7849,6 @@ Par ailleurs, la règle selon laquelle, lors de l'imposition commune à l'impôt
 Le présent article étend l’obligation de télédéclaration et de télépaiement à la taxe sur les conventions d’assurances prévue à l'article 991 du code général des impôts (CGI) et à certaines taxes assimilées. Cette disposition s’inscrit dans le cadre de la poursuite de la démarche de dématérialisation et de simplification des obligations déclaratives et de paiement des entreprises, conformément à l’objectif gouvernemental d’une administration totalement numérique à l'horizon 2022.
 
 <!-- p. 225 -->
-<!-- entete-page: Article 60 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 225 -->
 
 ###### Simplification du recouvrement de la TVA à l’importation auprès des entreprises
 
@@ -8113,7 +7899,6 @@ Le présent article étend l’obligation de télédéclaration et de télépaie
 (23) « VI. – Pour l’application du présent article, une opération légalement effectuée en franchise, conformément à l’article 275, ou en suspension de paiement, conformément au I de l’article 277 A, de la taxe sur la valeur ajoutée est considérée comme en ayant été grevée à concurrence du montant de la somme bénéficiant de la franchise ou dont le paiement a été suspendu. » ;
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (24) C. – A l’article 277 A :
 
@@ -8172,7 +7957,6 @@ Le présent article étend l’obligation de télédéclaration et de télépaie
 (51) a) Les mots : « ainsi que » sont supprimés ;
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 227 -->
 
 (52) b) Sont ajoutés les mots : « , ainsi que tout assujetti redevable de la taxe sur la valeur ajoutée pour des importations ou des sorties des régimes mentionnés au I de l’article 277 A ; »
 
@@ -8223,7 +8007,6 @@ Le présent article étend l’obligation de télédéclaration et de télépaie
 (75) « Un décret définit les conditions dans lesquelles les obligations déclaratives prévues à l’article  287 sont simplifiées pour ces opérations. » ;
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (76) H. – L’article 291 bis est abrogé ;
 
@@ -8270,7 +8053,6 @@ Le présent article étend l’obligation de télédéclaration et de télépaie
 (97) K. – Après l’article 293 A ter, il est inséré un article 293 A quater ainsi rédigé :
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 229 -->
 
 (98) « Art. 293 A quater. – I. – Conformément au 4° du 2 de l’article 293 A, les personnes mentionnées au II qui déposent la déclaration d’importation ou qui mandatent à cette fin la personne qui dépose la déclaration peuvent opter pour être redevables de la taxe sur la valeur ajoutée à l’importation.
 
@@ -8329,7 +8111,6 @@ Le présent article étend l’obligation de télédéclaration et de télépaie
 (125) 2° Les a du 3° et deuxième et troisième tirets du c du 9° sont abrogés.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (126) IV. – Les dispositions des I et II entrent en vigueur le 1er janvier 2022. Elles sont applicables aux opérations pour lesquelles l’exigibilité de la taxe sur la valeur ajoutée intervient à compter de cette même date.
 
@@ -8348,7 +8129,6 @@ Il est prévu également que la TVA due en sortie de régimes suspensifs fasse 
 En revanche, la TVA due lors de l’importation par les personnes non assujetties restera perçue, comme aujourd’hui, par l’administration des douanes.
 
 <!-- p. 231 -->
-<!-- entete-page: Article 61 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 231 -->
 
 ###### Unification des modalités de déclaration et de recouvrement de certaines impositions indirectes et amendes
 
@@ -8391,7 +8171,6 @@ En revanche, la TVA due lors de l’importation par les personnes non assujetti
 (19) 4° Assurer le respect de la hiérarchie des normes, harmoniser et simplifier la rédaction des textes, adapter les dispositions de droit interne au droit de l’Union européenne ainsi qu’aux accords internationaux ratifiés et adapter les renvois au pouvoir réglementaire à la nature et à l’objet des mesures d’application concernées.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (20) L’ordonnance prévue au présent III est prise dans un délai de dix-huit mois à compter de la promulgation de la présente loi. Un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de la publication de cette ordonnance.
 
@@ -8418,7 +8197,6 @@ Ainsi, le présent article définit le calendrier de transfert suivant :
 Ces transferts porteront a minima sur le recouvrement (amiable et forcé) des impositions concernées. Selon les caractéristiques propres à chaque impôt, ils pourront également concerner tout ou partie des opérations d’assiette et de contrôle. Une expertise sera conduite pour chacun de ces impôts afin de déterminer le périmètre précis des opérations transférées en tenant compte de l'objectif de simplification et de rationalisation, qui doit conduire à ce qu’un redevable n’utilise qu’un seul portail par impôt, de la cohérence du dispositif d'ensemble ainsi que des spécificités des métiers de chaque administration. Afin de donner toute leur portée aux simplifications envisagées, la rédaction des dispositions relatives à ces impôts sera précisée et clarifiée dans le cadre d’un exercice global de recodification. Cet exercice ne modifiera pas l'assiette et le taux des prélèvements concernés. Afin de ne pas alourdir le projet de loi de finances, il est proposé que cet exercice soit effectué par ordonnance.
 
 <!-- p. 233 -->
-<!-- entete-page: Article 62 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 233 -->
 
 ###### Rééquilibrage des taxes affectées au Centre national du cinéma et de l’image animée
 
@@ -8465,7 +8243,6 @@ Ces transferts porteront a minima sur le recouvrement (amiable et forcé) des 
 (21) B. – Les acomptes prévus à l’article L. 115-10 du même code dus par les distributeurs de services de télévision mentionnés au deuxième alinéa de l’article L. 115-6 du même code sont au moins égaux au douzième, lorsque les acomptes sont mensuels, ou au quart, lorsque les acomptes sont trimestriels, du montant obtenu en appliquant les taux prévus au 2° de l’article L. 115-9 du même code et au 3° du même article dans sa rédaction issue de la présente loi, aux encaissements, hors taxe sur la valeur ajoutée, mentionnés au 2° de l’article L. 115-7 du même code, excédant 10 000 000 €, constatés en 2019.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ##### Exposé des motifs
 
@@ -8474,7 +8251,6 @@ Le présent article a pour objet d’harmoniser le taux de deux des taxes affect
 Cette mesure, qui se traduit par un rendement constant pour le CNC, vise à assurer une meilleure équité entre des contributeurs qui sont en concurrence directe sur le marché de la diffusion des contenus audiovisuels. Elle permet de mettre fin à l’écart de taxation entre les diffuseurs linéaires historiques et les nouveaux acteurs, notamment les plateformes de vidéo à la demande. Ce faisant, elle s’inscrit en cohérence avec la suppression des trois taxes sur les revenus publicitaires adoptée en loi de finances pour 2019, qui a permis d’alléger la fiscalité des éditeurs historiques nationaux, et avec la création de la taxe sur les services numériques (TSN), qui a permis d’appréhender la faculté contributive particulière des nouveaux acteurs du numérique. Dans la perspective de la transposition de la directive (UE) 2018/1808 du Parlement européen et du Conseil du 14 novembre 2018 modifiant la directive 2010/13 dite directive SMA (« Services de médias audiovisuels »), qui permet d’étendre les obligations de contribution à la production d’œuvres cinématographiques et audiovisuelles aux éditeurs étrangers qui ciblent le territoire français, elle participe également, de la pleine intégration des plateformes étrangères dans le financement de la création.
 
 <!-- p. 235 -->
-<!-- entete-page: Article 63 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 235 -->
 
 ###### Alignement progressif de la fiscalité du tabac applicable en Corse sur celle applicable sur le continent, à compter de 2022, sur une période de cinq ans
 
@@ -8530,7 +8306,6 @@ Cette mesure, qui se traduit par un rendement constant pour le CNC, vise à ass
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (16) » ;
 
@@ -8576,7 +8351,6 @@ Cette mesure, qui se traduit par un rendement constant pour le CNC, vise à ass
 Le présent article vise à introduire divers ajustements techniques et aligner la fiscalité du tabac applicable en  Corse sur celle du continent, à compter de 2022, sur une période de cinq ans.
 
 <!-- p. 237 -->
-<!-- entete-page: Article 64 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 237 -->
 
 ###### Compensation des revalorisations exceptionnelles du revenu de solidarité active (RSA)
 
@@ -8605,14 +8379,12 @@ De nouvelles ressources ont donc été allouées en loi de finances initiale pou
 - le fonds de solidarité en faveur des départements (FSD), codifié à l’article L. 3335-3 du CGCT, est alimenté par un prélèvement forfaitaire de 0,35 % sur les bases des droits de mutation à titre onéreux (DMTO) perçus par les départements en année n-1, en application des articles 682 et 683 du CGI, correspondant à la moitié de la hausse du taux plafond permise par le législateur pour chaque département ; sa répartition est effectuée en fonction des restes à charge constatés en matière d’allocations individuelles de solidarité (RSA, APA, PCH).
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 Ainsi, le législateur a adopté en 2014 un triple mécanisme de compensation pour accompagner financièrement les départements, fondé sur les frais de gestion de la TFPB et les ressources supplémentaires induites par le relèvement du taux plafond des DMTO.
 
 À l’issue de la mise en œuvre de la réforme, dont les effets progressifs ont été mesurés du 1 er septembre 2013 au 31 août 2018, le présent article a pour objet de préciser le cadre juridique des ressources allouées pour la compensation des revalorisations exceptionnelles du montant forfaitaire du RSA.
 
 <!-- p. 239 -->
-<!-- entete-page: Article 65 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 239 -->
 
 ###### Contribution de l’Association de gestion du fonds pour l’insertion professionnelle des personnes handicapées (Agefiph) à la transformation des entreprises adaptées
 
@@ -8637,7 +8409,6 @@ Le montant versé par l’Agefiph sera arrêté chaque année par les ministres 
 La contribution de l’Agefiph transitera par l’Agence de services et de paiement (ASP), établissement public administratif en charge, pour le compte de l’État, du versement des aides financières aux entreprises adaptées.
 
 <!-- p. 240 -->
-<!-- entete-page: Article 66 : 240 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Garantie par l’État des emprunts de l’Unédic émis en 2020
 
@@ -8652,7 +8423,6 @@ Le présent article autorise ainsi le ministre chargé de l’économie à accor
 Le niveau du plafond a été fixé de manière à couvrir le remboursement de 1,5 Md€ de titres obligataires arrivant à échéance le 29 mai 2020, ainsi que le besoin de financement de l’assurance chômage qui atteindrait 500 M€ en 2020 selon l’Unédic.
 
 <!-- p. 241 -->
-<!-- entete-page: Article 67 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 241 -->
 
 ###### Augmentation maîtrisée de certaines prestations sociales et suppression de l'indexation de la réduction de loyer de solidarité (RLS)
 
@@ -8679,7 +8449,6 @@ La réduction de loyer de solidarité (RLS), prévue à l’article 126 de la l
 Le choix d’une réduction de loyer de solidarité et d’une baisse consécutive des aides au logement, accompagnées de mesures de compensation pour les organismes de logement social, a été guidé par la volonté de réduire les loyers dans le parc social pour les plus modestes tout en (i) neutralisant toute perte de ressources pour les allocataires de l’APL et (ii) assurant la soutenabilité du modèle économique des organismes de logement social. Aux termes de l’article 126 de la loi de finances pour 2018, la réduction de loyer de solidarité et la diminution consécutive du montant des APL dans le parc social devaient permettre de réaliser 1,5 Md€ d’économies en 2020.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 Une clause de revoyure avait été incluse dans la convention quinquennale signée entre l’État et les bailleurs sociaux en 2018 afin d’apprécier l’impact de la réduction de loyer de solidarité sur la soutenabilité financière du secteur du logement.
 
@@ -8696,7 +8465,6 @@ Dans ce cadre, l’État s’est engagé à réduire l’effort demandé aux bai
 Le présent article a donc pour objet de mettre en œuvre cet engagement en supprimant l’indexation automatique, chaque année, au 1er janvier du montant des plafonds de ressources mensuelles ouvrant droit à la réduction de loyer de solidarité sur l'indice des prix à la consommation des ménages hors tabac, constatée pour l'année précédant cette revalorisation. L’indexation automatique des montants mensuels de RLS n’est pas supprimée en 2020 car ceux-ci seront revalorisés au-delà de l’indice de référence des loyers, afin que le rendement des économies consécutives à la RLS puisse être porté de 0,9 Md€ en 2019 à 1,3 Md€ en 2020 par voie règlementaire, conformément au Pacte d’investissement pour le logement social.
 
 <!-- p. 243 -->
-<!-- entete-page: Article 68 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 243 -->
 
 ###### Interdiction de l’octroi de garanties de l’État au commerce extérieur pour la recherche, l'extraction et la production de charbon
 
@@ -8715,7 +8483,6 @@ Cette disposition vise en particulier à faire converger la politique de soutien
 Elle s’inscrit dans le cadre de l’ambition écologique du Gouvernement, fortement portée au niveau international dans le cadre de la présidence française du G7 ou du Sommet Action Climat de l’ONU du 23 septembre 2019.
 
 <!-- p. 244 -->
-<!-- entete-page: Article 69 : 244 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Octroi de la garantie de l’État au titre de prêts de l’Agence française de développement (AFD) au Fonds vert pour le climat (FVC)
 
@@ -8734,7 +8501,6 @@ La France a choisi de soutenir le FVC, qui répond aux priorités françaises te
 L’octroi direct de ce prêt au FVC par l’AFD à partir de ses ressources de marché, pour le compte de l’État et au risque de celui-ci, nécessite l’octroi de la garantie de l’État à l’AFD.
 
 <!-- p. 245 -->
-<!-- entete-page: Article 70 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 245 -->
 
 ###### Octroi de la garantie de l’État à la Banque africaine de développement dans le cadre du dispositif dit AFAWA (« Affirmative finance action for women in Africa »)
 
@@ -8757,7 +8523,6 @@ L’initiative AFAWA s’inscrit pleinement dans le cadre de la Présidence fran
 La contribution en garantie et subvention s’accompagnera d’un investissement en fonds propres dans le fonds africain de garantie (AGF) et d’une contribution en assistance technique par le biais du programme n°  209 : « Solidarité à l'égard des pays en développement ».
 
 <!-- p. 246 -->
-<!-- entete-page: Article 71 : 246 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Prorogation de la garantie des prêts à taux zéro du dispositif « Nouvel accompagnement pour la création ou la reprise d'entreprise » (NACRE)
 
@@ -8778,7 +8543,6 @@ Dans le cadre de la stratégie du Gouvernement en faveur de la reprise d’activ
 Par ailleurs, le dispositif proposé tire les conséquences du transfert du mandat de gestion du Fonds de cohésion sociale (FCS) de la Caisse des dépôts et consignations à Bpifrance. En prévision de l’évolution du circuit de financement de ces prêts à compter du 1er janvier 2020, les références à la Caisse des dépôts et consignations et au fonds d’épargne ont été supprimées.
 
 <!-- p. 247 -->
-<!-- entete-page: Article 72 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 247 -->
 
 ###### Création d’une aide à l’accession sociale et à la sortie de l’insalubrité spécifique à l’Outre-mer
 
@@ -8793,7 +8557,6 @@ Le présent article a pour objet de mettre en place une aide à l’accession so
 Cet article met en œuvre les conclusions de la conférence logement en outre-mer qui s’est tenue en juillet dernier. L’accession sociale est une attente très forte dans les territoires ultramarins. Par conséquent, le Gouvernement a décidé de mettre en place une aide à l’accession sociale et à la sortie de l’insalubrité en outre-mer, dans l’attente de la mise en place du revenu universel d’activité.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 #### II – AUTRES MESURES
 
@@ -8822,7 +8585,6 @@ Le présent article tire les conséquences de cet engagement qui conduira à une
 En conséquence de la réduction du montant des cotisations CGLLS des bailleurs affecté au financement du FNAP, le présent article vise à modifier le dispositif de modulation des cotisations, afin de les réduire d’un montant de 300 M€, de façon proportionnée à l’impact de la réduction de loyer de solidarité.
 
 <!-- p. 249 -->
-<!-- entete-page: Article 74 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 249 -->
 
 ###### Renforcement des mesures d’accompagnement vers et dans le logement
 
@@ -8837,7 +8599,6 @@ Le présent article prévoit l’affectation au Fonds national d’accompagnemen
 Dans le contexte de la mise en œuvre du plan Logement, le Pacte d’investissement pour le logement social (2020-2022) prévoit en effet que les bailleurs sociaux contribuent au financement du FNAVDL à hauteur de 15 M€ par an.
 
 <!-- p. 250 -->
-<!-- entete-page: Article 75 : 250 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Financement complémentaire du Fonds national d’aide au logement (FNAL) par Action Logement
 
@@ -8850,7 +8611,6 @@ Le présent article vise à instaurer une contribution du groupe Action Logemen
 Ce prélèvement sur les ressources accumulées d'Action Logement Services est pleinement soutenable pour cette société, qui dispose d'une trésorerie conséquente. Il vient en complément de la mise en oeuvre de la convention quinquennale 2018-2022 signée le 16 janvier 2018 entre l'Etat et le groupe Action Logement et de la mise en oeuvre du pacte d'investissement volontaire signé le 25 avril 2019.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 251 -->
 
 #### Écologie, développement et mobilité durables
 
@@ -8873,7 +8633,6 @@ Dès la substitution de l’État à SNCF Réseau comme débiteur de la CDP, le
 Enfin, l’État honorera chaque année les échéances en principal et intérêts du contrat de prêt le liant à la CDP, laquelle fera de même vis-à-vis de SNCF Réseau. Les intérêts versés par l’État à ce titre seront intégrés à la charge de la dette mais clairement identifiés sur un programme dédié au sein de la mission « Écologie, développement et mobilités durables » et retracés au sein du compte de commerce « Gestion de la dette et de la trésorerie de l’État ».
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 #### Relations avec les collectivités territoriales
 
@@ -8894,7 +8653,6 @@ Ce report permettra de poursuivre et d’affiner, en coordination avec les assoc
 À cette fin, le présent article décale l'application de l'automatisation au 1er janvier 2021.
 
 <!-- p. 253 -->
-<!-- entete-page: Article 78 : PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 253 -->
 
 ###### Répartition de la dotation globale de fonctionnement (DGF)
 
@@ -8939,7 +8697,6 @@ Ce report permettra de poursuivre et d’affiner, en coordination avec les assoc
 (20) « A compter du prochain renouvellement général des conseils municipaux suivant la promulgation de la loi n° 2019-¤¤¤¤ du ¤¤ décembre 2019 de finances pour 2020, les communes nouvelles rassemblant toutes les communes membres d'un ou de plusieurs établissements publics de coopération intercommunale à fiscalité propre et qui n’appartiennent pas à un établissement public de coopération intercommunale à fiscalité propre perçoivent, la première année suivant leur création, une dotation de compétences intercommunales égale à la somme des montants de la dotation d'intercommunalité perçus par le ou les établissements publics de coopération intercommunale l'année précédant la création de la commune nouvelle. Les années suivantes, ces communes nouvelles perçoivent une dotation de compétences intercommunales par habitant égale à la dotation par habitant perçue l’année précédente. »
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 (21) 2° A L’article L. 2113-22 :
 
@@ -8986,7 +8743,6 @@ Ce report permettra de poursuivre et d’affiner, en coordination avec les assoc
 (42) « 1° Une enveloppe destinée aux communes des départements d’outre-mer, égale à compter de 2020 au montant des deux sous-enveloppes versées en 2019 à ces communes en application du quatrième alinéa de l’article L. 2334-13 dans sa rédaction antérieure à la loi n° 2019-¤¤¤¤ du ¤¤ décembre 2019 de finances pour 2020. Ces deux sous- enveloppes sont réparties entre les départements d'outre-mer au prorata de leur population, telle que définie à l’article L. 2334-2, puis entre les communes dans les conditions fixées par décret en Conseil d'État. La quote-part revenant aux communes de Guyane est majorée de 1 500 000 €, répartis entre les communes ayant bénéficié l'année précédente de la fraction de la redevance communale des mines prévue au quatrième alinéa de l'article 312 de l'annexe 2 au code général des impôts, et répartie entre elles proportionnellement à leur population ;
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 255 -->
 
 (43) « 2° Une enveloppe destinée aux communes de la Nouvelle-Calédonie, de la Polynésie française, de la collectivité territoriale de Saint-Pierre-et-Miquelon et aux circonscriptions territoriales de Wallis-et-Futuna calculée en appliquant à la somme des montants de la dotation nationale de péréquation, de la dotation de solidarité rurale et de la dotation de solidarité urbaine et de cohésion sociale le rapport, majoré de 35 %, existant, d'après le dernier recensement de population, entre la population de ces communes et la population de l’ensemble des communes. Cette enveloppe est ventilée en deux sous-enveloppes : une sous-enveloppe correspondant à l'application de ce ratio démographique à la dotation de solidarité urbaine et de cohésion sociale et à la dotation de solidarité rurale, et une sous-enveloppe correspondant à l'application de ce ratio démographique à la dotation nationale de péréquation. Elles sont réparties dans les conditions fixées par décret en Conseil d'État. La quote-part revenant aux communes de Saint-Pierre-et-Miquelon est majorée pour la commune de Saint-Pierre de 445 000 € et pour celle de Miquelon-Langlade de 100 000 €.
 
@@ -9021,7 +8777,6 @@ Ce report permettra de poursuivre et d’affiner, en coordination avec les assoc
 (58) a) Il est ajouté une phrase ainsi rédigée : « En 2020, le montant de la dotation forfaitaire du Département de Mayotte est minoré en application de la dernière phrase du dernier alinéa du IX de l’article 81 de la loi n° 2018-1317 du
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 28 décembre 2018 de finances pour 2019. » ;
 
@@ -9068,7 +8823,6 @@ Ce report permettra de poursuivre et d’affiner, en coordination avec les assoc
 (79) « Ces modalités de répartition n’ont pas d’impact sur le calcul des indicateurs financiers et sur les règles d’encadrement des variations des attributions au titre des différentes composantes de la dotation globale de fonctionnement les exercices suivants. »
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 257 -->
 
 (80) « III. - Les modalités de mise en œuvre du présent article sont définies par décret en Conseil d’État. »
 
@@ -9097,12 +8851,10 @@ Il comporte également des mesures visant à prolonger les incitations financiè
 Il prévoit aussi des ajustements du calcul de la dotation d’intercommunalité, dont la réforme votée en 2019 a permis d’apporter davantage de stabilité et d’équité entre les EPCI à fiscalité propre. Les modifications proposées consolident la réforme pendant les premières années de sa mise en œuvre.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 Enfin, il rénove le mécanisme introduit par la loi du 16 décembre 2010 de réforme des collectivités territoriales qui permet de répartir la DGF des communes au sein de l’EPCI différemment de la répartition de droit commun. Ce mécanisme est en pratique inappliqué. Il est donc proposé de le compléter par un système permettant aux élus locaux de décider de redistribuer une partie de la DGF des communes en fonction de critères locaux, adaptés aux particularités du territoire, mais qui garantirait que chaque maire puisse donner son accord de manière explicite sur les modalités proposées.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 259 -->
 
 #### Travail et emploi
 
@@ -9123,7 +8875,6 @@ Face à l’augmentation de l’espérance de vie et au défi du vieillissement 
 Conformément à l’annonce du Premier ministre le 24 septembre dernier, cette mesure sera retirée du projet de loi de finances lors de son examen au Parlement. Des mesures d’économies alternatives seront proposées par la ministre du Travail et seront concertées.
 
 <!-- p. 260 -->
-<!-- entete-page: Article 80 : 260 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 ###### Recentrage de l’aide aux créateurs et repreneurs d’entreprises sur son public cible
 
@@ -9166,7 +8917,6 @@ La présente mesure vise à recentrer le dispositif d’exonérations de cotisat
 Par ailleurs, le présent article vise à étendre le bénéficie de l’aide aux créateurs et repreneurs d’entreprise (ACRE) au conjoint collaborateur afin que la déclaration de l’activité du conjoint ne soit pas un frein à la création d’activité du fait du coût des cotisations sociales à acquitter. Ainsi, lorsque le conjoint exercera sous le statut de conjoint collaborateur, il pourra bénéficier du dispositif de l’ACRE qui s’appliquera sur la totalité des revenus du couple, dans les mêmes conditions pour le conjoint et pour le chef d’entreprise. Les droits des conjoints collaborateurs seront ainsi renforcés.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
 Fait à Paris, le 27 septembre 2019.
 
@@ -9187,7 +8937,6 @@ Gérald DARMANIN
 # États législatifs annexés
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
 #### ÉTAT A (Article 37 du Projet de loi) Voies et moyens
 
@@ -9362,10 +9111,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2020 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 267 -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
 <!-- tableau id=p268-t117 pages=268 -->
 - **Unité** : (en euros)
@@ -9386,7 +9133,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2020 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 269 -->
 
 <!-- tableau id=p269-t192 pages=269 -->
 - **Titre** : Récapitulation des recettes du budget général
@@ -9420,7 +9166,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
 <!-- tableau id=p270-t192 pages=270 -->
 - **Titre** : BUDGETS ANNEXES
@@ -9466,7 +9211,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2020 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 271 -->
 
 <!-- tableau id=p271-t192 pages=271-274 -->
 - **Titre** : COMPTES D'AFFECTATION SPÉCIALE
@@ -9591,10 +9335,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2020 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 275 -->
 
 <!-- tableau id=p275-t192 pages=275-276 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -9644,10 +9386,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2020 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 277 -->
 
 #### ÉTAT B (Article 38 du projet de loi) Répartition, par mission et programme, des crédits du budget général
 
@@ -9871,10 +9611,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2020 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 283 -->
 
 #### ÉTAT C (Article 39 du projet de loi) Répartition, par mission et programme, des crédits des budgets annexes
 
@@ -9897,7 +9635,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
 #### ÉTAT D (Article 40 du projet de loi) Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
@@ -9944,10 +9681,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2020 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 285 -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
 <!-- tableau id=p286-t192 pages=286 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -9988,7 +9723,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2020 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 287 -->
 
 #### ÉTAT E (Article 41 du projet de loi) Répartition des autorisations de découvert
 
@@ -10030,12 +9764,10 @@ Gérald DARMANIN
 # Informations annexes
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 #### Présentation des recettes et dépenses budgétaires pour 2020 en une section de fonctionnement et une section d'investissement
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 291 -->
 
 #### Tableaux d’évolution des dépenses et observations générales
 
@@ -10089,7 +9821,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p292-t117 pages=292-293 -->
 - **Unité** : (en euros)
@@ -10142,7 +9873,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 293 -->
 
 <!-- tableau id=p293-t330 pages=293 -->
 - **Titre** : Missions ministérielles
@@ -10179,7 +9909,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p294-t117 pages=294-295 -->
 - **Unité** : (en euros)
@@ -10255,10 +9984,8 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 295 -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p296-t170 pages=296 -->
 - **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2020 à ceux votés pour 2019 (hors fonds de concours)
@@ -10289,7 +10016,6 @@ Mission / Programme
 ###### Missions ministérielles
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 297 -->
 
 <!-- tableau id=p297-t139 pages=297 -->
 - **Unité** : (en euros)
@@ -10347,7 +10073,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p298-t314 pages=298-299 -->
 - **Titre** : Missions ministérielles
@@ -10411,10 +10136,8 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 299 -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p300-t139 pages=300 -->
 - **Unité** : (en euros)
@@ -10467,7 +10190,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 301 -->
 
 <!-- tableau id=p301-t130 pages=301 -->
 - **Unité** : (en euros)
@@ -10514,7 +10236,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p302-t117 pages=302-304 -->
 - **Unité** : (en euros)
@@ -10602,10 +10323,8 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 305 -->
 
 <!-- tableau id=p305-t139 pages=305 -->
 - **Unité** : (en euros)
@@ -10631,7 +10350,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p306-t139 pages=306 -->
 - **Unité** : (en euros)
@@ -10684,7 +10402,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 307 -->
 
 <!-- tableau id=p307-t130 pages=307 -->
 - **Unité** : (en euros)
@@ -10727,7 +10444,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p308-t117 pages=308 -->
 - **Unité** : (en euros)
@@ -10751,7 +10467,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 309 -->
 
 <!-- tableau id=p309-t139 pages=309 -->
 - **Unité** : (en euros)
@@ -10801,7 +10516,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p310-t130 pages=310 -->
 - **Unité** : (en euros)
@@ -10849,7 +10563,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 311 -->
 
 <!-- tableau id=p311-t130 pages=311-313 -->
 - **Unité** : (en euros)
@@ -10930,10 +10643,8 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 313 -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p314-t139 pages=314 -->
 - **Unité** : (en euros)
@@ -10985,7 +10696,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 315 -->
 
 <!-- tableau id=p315-t130 pages=315 -->
 - **Unité** : (en euros)
@@ -11019,7 +10729,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p316-t194 pages=316 -->
 - **Titre** : 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2020 à ceux votés pour 2019 (budget général ; hors fonds de concours)
@@ -11055,7 +10764,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 317 -->
 
 <!-- tableau id=p317-t148 pages=317-318 -->
 - **Titre** : 4. Tableau d’évolution des plafonds d’emplois
@@ -11139,10 +10847,8 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 319 -->
 
 <!-- tableau id=p319-t191 pages=319 -->
 - **Titre** : 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2020 à celles de 2019
@@ -11190,7 +10896,6 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p320-t117 pages=320-321 -->
 - **Unité** : (en euros)
@@ -11265,10 +10970,8 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 321 -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p322-t194 pages=322-325 -->
 - **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2020 par programme du budget général
@@ -11420,10 +11123,8 @@ Mission / Programme
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 325 -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 #### Tableaux de synthèse des comptes spéciaux
 

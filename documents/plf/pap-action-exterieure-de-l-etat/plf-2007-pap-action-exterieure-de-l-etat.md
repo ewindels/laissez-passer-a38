@@ -84,12 +84,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS ACTION EXTÉRIEURE DE L’ÉTAT 7 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 ACTION EXTÉRIEURE DE L’ÉTAT RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
@@ -104,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS ACTION EXTÉRIEURE DE L’ÉTAT 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -134,7 +131,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 ACTION EXTÉRIEURE DE L’ÉTAT RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -171,7 +167,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Action de la France en Europe et dans le monde Programme n° 105 13 -->
 
 ### PROGRAMME 105
 
@@ -189,7 +184,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -204,7 +198,6 @@ Le programme 105 « Action de la France en Europe et dans le monde » rassemble 
 - garantir la sécurité des Français, - contribuer à la croissance, aider à la relance de notre dynamisme économique et relever le défi de la mondialisation, - soutenir le rayonnement de la France, - prendre part à la construction d’une Europe renforcée, - agir de façon solidaire avec les pays en développement. Les moyens du programme sont consacrés en premier lieu, au fonctionnement du réseau diplomatique et consulaire français, qui est l’un des plus importants au monde et qui est constitué, en particulier, de 156 ambassades bilatérales et 17 représentations permanentes auprès d’organisations internationales. Ce réseau est indispensable pour relayer partout et à tout moment les décisions diplomatiques prises par les plus hautes autorités de l’État, comme l’ont encore récemment démontré la conduite de la négociation concernant l’Iran et les questions nucléaires, la gestion de la crise libanaise ou l’initiative de la France concernant les financements innovants pour le développement et leur affectation à la lutte contre le SIDA et d’autres pandémies (contribution sur les billets d’avion et UNITAID). Ce réseau évolue pour être constamment adapté à un monde en pleine transformation et pour répondre à des défis toujours plus difficiles à relever, notamment la protection des Français à l’étranger et le soutien aux entreprises françaises agissant à l’étranger. Une action du programme (action 07 « Réseau diplomatique ») est dédiée spécifiquement à rassembler ces moyens, ce qui permettra de mieux les évaluer et de les faire évoluer dans le bon sens. Les moyens du programme sont également consacrés aux contributions que notre pays doit verser aux 156 organisations internationales dont la France est membre et qui sont rattachées pour leur gestion au programme 105 (d’autres organisations internationales dont notre pays est membre sont rattachées soit à d’autres programmes du ministère des affaires étrangères, soit à des programmes dépendant d’autres missions). Ces contributions représentent la traduction de la volonté de la France d’être un acteur de premier ordre en faveur du multilatéralisme. Le coût de l’action du programme correspondante (action 04 « Contributions internationales ») pèse d’un poids considérable au sein du programme et est extrêmement difficile à maîtriser, ces contributions internationales s’imposant à nous presque toutes de façon rigoureusement obligatoire (exemple des contributions dues au titre des OMP/Opérations de maintien de la paix décidées par le Conseil de Sécurité des Nations Unies). Les autres moyens du programme sont dévolus au fonctionnement de l’administration centrale du ministère des affaires étrangères, désormais encadré pour 3 ans (2006-2008) par le « contrat de modernisation » signé entre celui-ci et le ministère chargé du Budget, et à la coopération militaire et de défense, elle-même mise en œuvre en application d’orientations fixées en Conseil de défense.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 105 Action de la France en Europe et dans le monde 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -239,7 +232,6 @@ France.
 - INDICATEUR 5.4 : Taux de dématérialisation des procédures
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -274,7 +266,6 @@ France.
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 Action de la France en Europe et dans le monde CRÉDITS DU PROGRAMME Programme n° 105 17 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -307,7 +298,6 @@ France.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -332,7 +322,6 @@ France.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 105 Action de la France en Europe et dans le monde 19 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -365,7 +354,6 @@ Action n°06 (29,25%)
 Action n°07 (24,72%)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -390,7 +378,6 @@ De nombreuses autres administrations de l’État en sont les partenaires, notam
 Conformément à la vocation interministérielle du MAE, qui trouve, à l’étranger, son expression dans le rôle et les pouvoirs de l’ambassadeur, les services rattachés au programme veillent spécialement à assurer la coordination de l’ensemble des décisions et des moyens concourant à l’action extérieure de l’État. Ces moyens sont décrits dans le Document de politique transversale (DPT) « Action extérieure de l’État » et soumis à l’examen du Comité Interministériel des Moyens de l’État à l’Étranger (CIMEE) présidé par le Premier Ministre.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 105 Action de la France en Europe et dans le monde 21 -->
 
 ### 3. Actions du programme
 
@@ -423,7 +410,6 @@ Sont inscrits à ce titre les crédits correspondant à la mise en œuvre par le
 Les crédits de cette action correspondent aux fonctions support du ministère des affaires étrangères dans son ensemble, pour le compte des 5 programmes placés sous sa responsabilité (les trois programmes de la mission « Action extérieure de l’État », le programme « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement » et le programme « Audiovisuel extérieur » de la mission « Médias »).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 7) « Réseau diplomatique »
 
@@ -446,7 +432,6 @@ ACTION n° 06 : Soutien
 ACTION n° 07 : Réseau diplomatique
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 105 Action de la France en Europe et dans le monde 23 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -481,7 +466,6 @@ Figurent également dans cette action les ETP correspondant aux « experts natio
 S’y ajoutent les crédits consacrés par le MAE à renforcer le rôle de Strasbourg comme capitale européenne ainsi que les contributions internationales à vocation européenne, principalement nos contributions au Conseil de l’Europe.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Des masses financières plus importantes sont par ailleurs consacrées à l’action européenne :
 
@@ -504,7 +488,6 @@ etc.), organisations spécialisées ou à vocation généraliste (OCDE, G7/G8 et
 [^2]: 2 Diverses organisations intergouvernementales à vocation mondiale (OMC, OMD, OIM, BIPM, OIML, OIE, OIV, UPOV, IIF, OHI,
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 105 Action de la France en Europe et dans le monde 25 -->
 
 Plusieurs directions du MAE (principalement les directions des Nations Unies et Organisations Internationales –NUO -, des Affaires Stratégiques et du Désarmement - ASD -, des Affaires Économiques et Financières - DAEF -) sont chargées de suivre l’action des organisations internationales rattachées au programme et d’effectuer, en liaison avec la direction des affaires financières (DGA/DAF), le suivi des contributions internationales afférentes. Le MAE remplit, dans cette perspective, les fonctions suivantes :
 
@@ -535,7 +518,6 @@ Ces projets de coopération prolongent et soutiennent l’action de la France da
 - la conception, l’animation, la coordination et la réalisation de la coopération militaire et de défense (fonctions de direction et de soutien en France et à l’étranger). L’action regroupe les crédits afférents à la rémunération du personnel (en administration centrale et affecté à l’étranger), à la réalisation de stages (essentiellement en écoles militaires en France et à l’étranger), à la commande de matériels et d’équipements (50 % par l’administration centrale et 50 % sur crédits délégués à l’étranger) et à la réalisation de travaux d’infrastructure à l’étranger. Les acteurs sont des administrations de l’État (Affaires étrangères et Défense) et des organismes publics ou parapublics pour des formations spécifiques (EGIDE), des séminaires de haut niveau (Institut des hautes études de défense nationale / IHEDN, Centre des hautes études de l’armement / CHEAR) ou l’enseignement du français (AGIR, CNOUS). Au sein du MAE, le service chef de file est la direction de la coopération militaire et de défense. ACTION n° 06 Soutien
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 29,3 %
 
@@ -552,7 +534,6 @@ Dans le souci d’assurer la rationalité de la gestion et de maintenir la cohé
 - Sécurité. En ce qui concerne la logistique diplomatique, l’administration centrale et la fonction comptable, le regroupement correspond à la nécessité de maintenir un suivi horizontal de l’ensemble des crédits du ministère et d’assurer de façon coordonnée l’interface avec les interlocuteurs dans ce domaine (Parlement, ministère chargé du budget, Cour des Comptes). S’y ajoute un rôle de prescripteur de normes dans le domaine de la gestion. S’agissant des ressources humaines, il convient de garantir aux agents titulaires de ce ministère la possibilité de mener une carrière permettant la mobilité entre les différents métiers du ministère des Affaires étrangères et entre programmes. Cette mobilité est pour tous une source d’enrichissement et ne peut être garantie que par une gestion commune des ressources humaines. Font également l’objet d’une gestion centralisée les domaines essentiels pour la modernisation de l’outil diplomatique que sont la formation, l’informatique et les systèmes de communication et la politique immobilière. Pour chacune de ces activités, l’inscription dans cette action du programme n’exclut pas que les autres programmes puissent également consacrer des moyens qui leur sont propres (à l’exception des crédits de titre 2 correspondant à des dépenses en personnel) au financement d’activités complémentaires, par exemple en matière de développements informatiques, lorsque ces activités complémentaires correspondent à des besoins spécifiques et répondent au souci des responsables de programme d’améliorer l’efficacité du fonctionnement des services placés sous leur autorité, conformément à l’esprit de responsabilisation qui est celui de la LOLF. Le rôle de prestataires de services et de prescripteurs de normes des services concernés de la DGA/direction générale de l’administration n’en est pas affecté ; il est garant de la cohérence d’ensemble. Enfin, le fonctionnement des services de l’administration centrale, sur les sites parisiens et nantais, est assuré pour compte commun par la DGA, pour des raisons de simplicité et d’efficacité de la gestion.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 105 Action de la France en Europe et dans le monde 27 -->
 
 Dans chacun des cas ci-dessus, sont pris en compte les crédits de rémunération des agents des services concernés ainsi que les crédits de fonctionnement et d’immobilier dont ils ont la charge. ACTION n° 07 Réseau diplomatique
 
@@ -565,12 +546,10 @@ Cette action regroupe l’ensemble des moyens de nos postes à l’étranger :
 - les moyens de fonctionnement des consulats généraux, consulats et sections consulaires et des services culturels et de coopération (à l’exception de leurs frais de représentation et des frais de tournée), qui ont été regroupés au sein du programme 105 afin de faciliter la fongibilité des moyens de l’État à l’étranger. Le réseau de nos 156 ambassades bilatérales, des 17 représentations permanentes auprès de l’Union Européenne et des organisations internationales et de nos consulats généraux et consulats constitue un atout essentiel pour conduire l’action extérieure de la France, recueillir l’information nécessaire à l’élaboration de la politique étrangère, défendre nos compatriotes et nos intérêts, transmettre les impulsions politiques, développer notre influence, et assurer la coordination des différents services concourant à la mise en œuvre de l’action extérieure de la France, conformément à la vocation interministérielle du MAE. L’utilisation optimale de ces moyens se fait conformément aux orientations fixées par le Comité interministériel des moyens de l’État à l’étranger, présidé par le Premier Ministre et qui s’est réuni, en dernier lieu, le 25 juillet 2006. Elle vise à permettre le redéploiement de ce réseau conformément à nos priorités politiques, en étroite coordination avec les autres services extérieurs de l’État à l’étranger. Elle passe notamment par la création de SAFU (services administratifs et financiers uniques), l’adoption de la DNO (directive nationale d’orientation) des ambassades, des regroupements immobiliers et une enquête annuelle sur les moyens de l’État à l’étranger quels que soient les programmes auxquels ces moyens sont rattachés. Au sein du MAE, cet effort se traduit par l’activation du « comité des réseaux », qui réunit les différents programmes et services du ministère.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Liste des acronymes utilisés : OIT : Organisation Internationale du Travail OMS : Organisation Mondiale de la Santé OAA : Organisation pour l’Alimentation et l’Agriculture UNESCO : Organisation des Nations Unies pour l’Éducation, la science et la Culture OACI : Organisation de l’Aviation Civile Internationale OMI : Organisation Maritime Mondiale OMM : Organisation Météorologique Internationale OMPI : Organisation Mondiale de la Propriété intellectuelle OMT : Organisation Mondiale du Tourisme ONUDI : Organisation des Nations Unies pour le Développement Industriel OCDE : Organisation de Coopération et de Développement Économique OMC : Organisation Mondiale du Commerce OMD : Organisation Mondiale des Douanes OIM : Organisation Internationale pour les Migrations BIPM : Bureau International des Poids et Mesures OIML : Organisation Internationale de Métrologie Légale OIE : Office International des Épizooties OIV : Office International de la Vigne et du vin UPOV : Union internationale pour la Protection des Obtentions Végétales IIF : Institut International du Froid OHI : Organisation Hydrographique Internationale OTAN : Organisation du Traité de l’Atlantique Nord OSCE : Organisation pour la Sécurité et la Coopération en Europe AIEA : Agence Internationale pour l’Énergie Atomique OIAC : Organisation pour l’Interdiction des Armes Chimiques OTICE : Commission préparatoire de l’Organisation pour le Traité d’Interdiction Complète des Essais nucléaires INTERPOL : Organisation Internationale de Police criminelle PNUE : Programme des Nations Unies pour l’Environnement SMSI : Sommet Mondial des Systèmes d’Information
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 29 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -612,7 +591,6 @@ Ce taux consiste à rapporter le nombre d’élections remportées par la France
 Ce sous-indicateur porte sur les candidatures de la France ou de Français à des élections pour des instances décisionnelles d’organisations internationales du système des Nations Unies, des institutions de Bretton Woods, de l’OMC, de l’OCDE, de l’OSCE et du Conseil de l’Europe.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 -Élections intervenues en 2004 : Un mandat à la Commission des droits de l’homme (organe subsidiaire), une élection au Conseil d’exploitation postale de l’UPU (enceinte décisionnelle d’agence des NU), le directeur général de l’UPU (chef d’agence), le Comité pour l’élimination de la discrimination à l’égard des femmes (organe conventionnel), un juge au TPI pour l’ex-Yougoslavie et un juge au tribunal administratif des NU (organes subsidiaires).
 
@@ -647,7 +625,6 @@ Il est impossible d’établir un indicateur chiffré reflétant l’usage total
 Alors que le débat sur l’avenir institutionnel de l’UE se poursuit pour savoir que décider au niveau de l’UE en ce qui concerne le traité instituant une constitution pour l’Europe, les politiques communes continuent à se développer, de même que la PESC (Politique Étrangère et de Sécurité Commune) et la PESD (Politique Européenne de Sécurité et de Défense).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 31 -->
 
 La France continue à jouer le rôle déterminant qu’elle a toujours tenu pour que se poursuive la construction européenne. L’Union Européenne doit retrouver un élan lui permettant de maintenir et renforcer sa cohésion interne et d’accroître son rôle sur la scène internationale. Elle doit aussi veiller à sa sécurité et organiser ses relations extérieures avec son nouveau voisinage. La France promeut de manière prioritaire l’Europe des projets et des résultats proche des citoyens de manière à favoriser leur adhésion au projet européen en redonnant à celui-ci un sens et une lisibilité. Elle se prépare à assurer la présidence de l’Union Européenne au second semestre 2008.
 
@@ -687,7 +664,6 @@ Objectif : Donner à l’Union Européenne les moyens de ses politiques dans le 
 Réalisation : Le Conseil européen du 16-17 décembre 2005 a adopté un accord politique sur les perspectives financières 2007-2013 sur la base d'un budget de 862,36 Mds€, en augmentation d'une cinquantaine de milliards par rapport à la base 2006 fois sept. L'accord interinstitutionnel signé le 17 mai 2006 entre le Parlement européen, le Conseil et la Commission a conclu le volet dépenses des perspectives financières, sans s'éloigner sensiblement de l'équilibre atteint lors du Conseil européen de décembre 2005. Le budget européen pour 2007-2013 s'élèvera à 864,32 Mds€ et représente 1,048% du RNB de l'UE (la contribution française totale sur la période 2007-2013 devrait croître de l'ordre de 11 milliards d'euros par rapport à 2006 fois sept). Ce budget répond aux objectifs de la France : un cadrage financier rigoureux (proche du budget à 1% du RNB que la France avait soutenu), qui garantit une progression soutenable de la contribution française et permet le financement des politiques communes, notamment à l'égard des nouveaux États membres, la préservation des intérêts directs français en matière de PAC et de politique régionale. L'accord sur le volet recettes, dont la traduction juridique est en cours de négociation (décision ressources propres), garantit un financement équitable avec la remise en cause durable du "chèque britannique"
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Évaluation :  Contribution déterminante du programme 105, dans le cadre des directives fixées par le Chef de l’État et le Premier Ministre, et en relation étroite avec les autres ministères concernés. Perspectives : Après la signature de l'accord interinstitutionnel le 17 mai 2006, l'adoption des règlements afférents à la mise en œuvre des différentes politiques communautaires et l'adoption d'une décision sur le système des ressources propres conformément à l'accord trouvé entre les chefs d'État et de gouvernement lors du Conseil européen de décembre 2005 permettront de clore le dossier des perspectives financières 2007-2013. Mais il conviendra immédiatement de préparer l'échéance suivante, à savoir le "rendez-vous" acté par le Conseil européen des 16-17 décembre 2005 en vue d'un examen, en 2008-2009, des politiques communes et de leur financement. Enfin, il faut noter que la France exercera la présidence au second semestre 2008. Sous indicateur 3 - Marché intérieur.
 
@@ -724,7 +700,6 @@ Réalisation : Les traités d’adhésion de la Roumanie et de la Bulgarie ont �
 Perspectives : La Bulgarie et la Roumanie devraient adhérer à l’UE en 2007 sous réserve du respect des conditions posées par le traité d’adhésion. Les négociations devraient se poursuivre avec la Croatie d’une part et la Turquie d’autre part. Pour la Turquie, il s'agit d'un processus ouvert, dont l’issue ne peut pas être garantie à l’avance. La Commission devrait continuer à évaluer les progrès de l’ARYM et des autres États des Balkans occidentaux sur la voie de leur rapprochement européen. Suite à la modification constitutionnelle adoptée début 2005, la ratification des traités d’adhésion pour tous les pays adhérant après la Croatie se fera obligatoirement par voie référendaire. Sous indicateur 7 - Stabilisation de l’environnement immédiat de l’Union Européenne.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 33 -->
 
 Objectifs : Permettre à l’UE de contribuer à la prospérité et à la stabilité de ses voisins. Inciter ces pays à poursuivre leurs réformes, en instaurant une proportionnalité entre l’aide européenne et leur degré d’engagement.
 
@@ -771,7 +746,6 @@ Objectif : Promouvoir et défendre les intérêts commerciaux de la France et de
 Réalisation : Avec ses partenaires, la France s’est attachée à insister auprès du Commissaire européen chargé de mener les négociations au nom de l’Union européenne, afin que celui-ci soit attentif à la compatibilité des engagements de l’Union en matière agricole avec la PAC réformée ; obtienne un résultat équilibré favorable aux intérêts économiques et aux emplois européens ; défende la vocation de ce cycle en faveur des pays en développement. Lors de la conférence ministérielle de Hong-Kong en décembre 2005, l’Union Européenne a contribué à préserver les chances d’aboutir à un accord final en 2006 et a accepté de fixer, sous réserve d’engagements équivalents de la part de nos partenaires, une date pour la suppression définitive des restitutions aux exportations agricoles. Le Conseil a soutenu le négociateur communautaire à l’unanimité. Au sein du Conseil et avec le soutien de 13 autres États membres, la France a continué à défendre ses intérêts en ce qui concerne le nécessaire équilibre de la négociation, en particulier sur le volet agricole.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Évaluation : Contribution importante du programme 105, dans le cadre des directives fixées par le Chef de l’État et le Premier Ministre, et en relation étroite avec les autres ministères concernés. Perspectives : Poursuivre les négociations commerciales, dans le cadre du Cycle de Doha ou à travers des accords bilatéraux ou régionaux. OBJECTIF n° 3 : Renforcer la sécurité internationale (du point de vue du citoyen)
 
@@ -808,7 +782,6 @@ Objectifs : Stabiliser et reconstruire le pays dans le cadre du Pacte pour l'Afg
 Bilan des actions 2005-2006 : La France a poursuivi sa participation à la sécurisation du pays par une contribution de 600 hommes à la Force internationale d'assistance à la sécurité (FIAS), une participation de forces spéciales et de la marine à l'opération de lutte contre le terrorisme "Liberté immuable", et une contribution à la formation de la nouvelle armée afghane - ainsi qu'à la reconstruction du pays. La France a notamment assuré la coordination des efforts internationaux pour la mise en place du Parlement afghan, inauguré le 19 décembre 2005. L'Agence Française de Développement (AFD) a lancé un ambitieux projet de relance de la culture du coton dans deux provinces du Nord du pays.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 35 -->
 
 Prévisions 2006-2008 : La France entend maintenir un niveau d’engagement significatif au sein de la F.I.A.S. Elle prendra en août 2006, pour huit mois, le commandement de la Zone Centre (province de Kaboul) au sein de la F.I.A.S, avec un contingent de 1000 soldats (avec l’Italie et la Turquie). Notre coopération militaire et de défense avec l’Afghanistan sera poursuivie. L’AFD mettra en œuvre les projets nouveaux annoncés lors de la conférence de Londres sur l’Afghanistan (31 janvier-1er février 2006), dans les domaines agricole, de la santé et de la relance du secteur privé (33 M€ sur plusieurs années). Un « document-cadre de partenariat » avec l'Afghanistan devrait être signé en fin d'année 2006. Sous-indicateur 2- la Côte d’Ivoire
 
@@ -841,7 +814,6 @@ Objectifs : Contribuer à la restauration d'un environnement stable, à la conso
 Réalisations 2005-2006 : La France en 2005 a pris l'initiative d'organiser à Cayenne une conférence des bailleurs de fonds qui a permis l'identification de 380 projets susceptibles d'être mis en oeuvre rapidement au bénéfice des populations. Notre pays a participé aux conférences ministérielles de bailleurs de fonds de Montréal en juin 2005 et Bruxelles en octobre 2005 ainsi qu'aux différentes réunions du Groupe de contact - tant à New York qu'en Haïti - et aux débats au Conseil de Sécurité. Le premier Ministre du gouvernement de transition, M. Latortue, a été reçu en octobre 2005 par le Premier Ministre et Mme Girardin s’est rendue à Port-au-Prince en septembre. La France met en oeuvre les engagements financiers à hauteur de 27 M€ pris au titre du CCI (cadre de coopération intérimaire) et participe à hauteur de 81 effectifs à la Minustah (2 officiers et 79 policiers et gendarmes).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Notre pays a par ailleurs mobilisé ses partenaires européens en vue d'obtenir le déblocage des reliquats de l'aide apportée par l'Union Européenne à Haïti au titre du 9ème FED. La France a accueilli en mars 2006 M. Valdes, le RSSGNU pour Haïti et le ministre Haïtien de l'intérieur.
 
@@ -874,7 +846,6 @@ Enfin la France a joué un rôle majeur durant la crise du Liban de l’été 20
 Prévisions 2007 : - Soutenir la mise en œuvre pleine et entière de la résolution 1701 par l’ensemble des parties ; - soutenir le désarmement des milices libanaises (Hezbollah) et non-libanaises (Palestiniens), qui n'a pu encore être accompli à ce stade et qui est prévu par la résolution 1559 ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 37 -->
 
 -oeuvrer à la mise en oeuvre de la R. 1680 (délimitation de la frontière syro-libanaise et établissement de relations diplomatiques complètes entre Beyrouth et Damas) ; - soutenir les efforts des autorités libanaises qui cherchent à atteindre ces objectifs dans le cadre du "dialogue national"; - assurer le suivi des travaux du "Core Group" à l’issue de la "Conférence des Amis du Liban" sur la reconstruction du pays. Sous-indicateur 10- le Kosovo
 
@@ -899,7 +870,6 @@ En 2007, il est vraisemblable que ces 11 foyers de crise subsisteront pour la pl
 Conformément à un engagement ancien et profond, la France souhaite contribuer activement à l’avènement d’un monde multipolaire, fondé sur le droit et la justice. Membre fondateur de l’Organisation des Nations Unies et de toutes les organisations et agences qui forment la famille des Nations Unies, membre fondateur de l’Union Européenne et de toutes les organisations internationales européennes, notamment le Conseil de l’Europe et l’OSCE, membre fondateur de l’Alliance atlantique et de l’OCDE mais aussi du G7/G8, notre pays a toujours défendu l’idée que la vie internationale doit être organisée de telle sorte que tous les États mais aussi les organisations non-gouvernementales et la société civile puissent participer à l’édification d’un monde sûr, juste et prospère. Dans cette perspective, l’action diplomatique de la France vise notamment à participer activement à toute grande négociation internationale dans quelque domaine que ce soit, politique, économique ou technique, de l’activité internationale mais aussi à contribuer, par ses propositions et son action diplomatique, à ce que les organisations internationales dont notre pays est membre sachent répondre aux défis de notre temps. Le programme rassemble, en son action 4, les crédits permettant le payement des contributions obligatoires à 156 Organisations internationales dont la France est membre (ces contributions correspondent aux budgets ordinaires de ces organisations et aux opérations décidées par elles conformément à leur statut). En dépit de nos efforts et de ceux de nos grands partenaires, ces contributions internationales augmentent d’année en année de façon importante et s’imposent inéluctablement à nous, qu’il s’agisse du fonctionnement ordinaire de ces organisations ou de leurs opérations, en particulier les OMP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p038-t215 pages=38 -->
 - **Titre** : INDICATEUR 4.1 : Evaluation des principales négociations dans les enceintes multilatérales en fonction des objectifs poursuivis par la France.
@@ -939,7 +909,6 @@ Bilan des actions 2005-2006 : La Déclaration universelle sur la bioéthique et 
 Prévision 2007-2008 : Nous comptons maintenir à l’ordre du jour de notre diplomatie les questions traitées par la Déclaration, afin de favoriser, éventuellement, l’élaboration d’instruments contraignants fondés sur les principes qu’elle a établis. Sous-indicateur 3 - la promotion de la diversité biologique
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 39 -->
 
 Objectif : Améliorer l'efficacité de la convention sur la biodiversité.
 
@@ -968,7 +937,6 @@ Objectif : Déclaration des NU sur les peuples autochtones conforme à notre sou
 Bilan 2005-2006 : L’engagement de la France envers la défense des peuples autochtones et de leur droit résulte d’une volonté politique affirmée, en particulier par le Président de la République. Le projet de déclaration des Nations Unies sur les Droits des Peuples Autochtones, porté à titre principal par les États latino-américains et les États nordiques, est en discussion depuis 1994, l’objectif initial était de la faire adopter en 2005 par la Commission des Droits de l’Homme (CDH). Cet objectif n’ayant pu être atteint, une résolution adoptée par la 61ième CDH (mars-avril 2005) et co-parrainée par l’UE a prolongé le mandat du groupe de travail chargé de rédiger ce texte pour au moins un an. Les travaux du Groupe de travail ont ainsi pu se conclure en février 2006 en dépit de débats difficiles sur l’articulation entre des droits des individus et des droits collectifs qui seraient conférés à un groupe sur un fondement communautaire et non pas territorial ; la reconnaissance d’un droit à l’autodétermination. Le projet de Déclaration pourra être soumis à la première session du Conseil des droits de l’Homme.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Prévisions 2007-2008 : Après l’adoption probable par l’Assemblée générale des Nations Unies de la déclaration sur les droits des peuples autochtones, nous favoriserons sa diffusion, et nous contribuerons  à des actions de coopération en faveur des autochtones  (participation au fonds de la seconde décennie des peuples autochtones) – Nous recevrons le rapporteur spécial des Nations Unies sur les populations autochtones. Sous-indicateur 8 - la lutte contre le dopage dans le sport
 
@@ -997,7 +965,6 @@ Prévisions 2007-2008 : Contribuer à assurer la mise en œuvre effective des m�
 Objectifs : Renforcement des instruments existants (conventions et groupes de contrôle aux exportations) et mise en place de procédures correctives de nature coopérative et coercitive (PSI, résolution 1540, éventuelle résolution du conseil de sécurité des Nations Unies). Bilan des actions 2005-2006 : Notre action s'est développée dans plusieurs cadres. Dans le cadre de l'ONU: poursuite des  travaux du comité de la résolution 1540. Dans le cadre européen, poursuite de la mise en oeuvre des plans d'universalisation des conventions existantes et de la sensibilisation au respect de ces instruments, inclusion d'une clause de prolifération dans les accords commerciaux conclus par l'Union. Dans le cadre du G8, conclusion du cadre juridique indispensable au lancement de notre coopération avec la Russie en vue du démantèlement de certaines de ses armes de destruction massive. Dans des cadres sui generis (PSI, groupes de contrôles aux exportations), resserrement des dispositifs existants en vue d'une meilleure efficacité. Dans le cadre national, renforcement des procédures existantes  pour prévenir le plus en amont possible les risques de fraudes. Poursuite de l'initiative des trois Européens (EU3/EU) pour résoudre dans le cadre du système multilatéral de sécurité collective la crise de prolifération nucléaire iranienne  et assurer le caractère non-proliférant du programme nucléaire iranien (cf. supra), en collaboration avec les États-unis, la Russie et la Chine, tant à l'AIEA qu'au Conseil de Sécurité.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 41 -->
 
 Prévisions 2007-2008 : Poursuite de cette action dans les différentes enceintes concernées. Nécessité de trouver une solution satisfaisante, de notre point de vue, à la crise nucléaire iranienne en utilisant tous les canaux existants pour assurer le respect par Téhéran de ses engagements internationaux au titre du Traité de non-prolifération. Sous-indicateur 13 - la lutte contre le terrorisme et contre la criminalité organisée
 
@@ -1033,7 +1000,6 @@ Précisions : Source des données : MAE Dans le cas d’une contribution positiv
 Objectif : Renforcer la GIE en transformant le PNUE en une ONUE.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Bilan des actions 2005-2006 : La France a fortement soutenu les débats sur la GIE. Elle a notamment pris l’initiative de favoriser l’adoption d’une position commune de l’Union européenne sur le sujet en février 2005. S’appuyant sur le rapport du Secrétaire général des Nations unies « Dans une liberté plus grande » paru en mars 2005, elle a joué un rôle déterminant dans l’insertion du paragraphe 169 dans la déclaration des chefs d’État et de gouvernement à l’occasion du Sommet des Nations unies en septembre. Celui-ci reconnaît l’intérêt de réfléchir à la mise en place d’une structure plus intégrée en matière d’environnement. Sur cette base, le Président de l’Assemblée générale des Nations unies a mis en place un groupe de travail sur ce thème. Parallèlement, un groupe de personnalités a été désigné par le SGNU pour formuler des propositions en matière de réforme des activités opérationnelles des Nations unies. La France souhaite s’assurer de la cohérence entre les réflexions de ces deux groupes et travaille en ce sens par le biais des contacts de la représentation permanente de la France à New York, des entretiens bilatéraux réguliers avec les États intéressés et du membre français du groupe de personnalités.
 
@@ -1060,7 +1026,6 @@ Objectif : Renforcer l’autorité et l’efficacité des institutions de promot
 Bilan des actions 2005-2006 : Pour la France, le principal enjeu consistait à restaurer la place centrale des mécanismes onusiens dans la défense des droits de l’homme face à des États radicalement hostiles à la notion de valeurs universelles ou à l’action de l’ONU en ce domaine. L’affirmation du concept de « responsabilité de protéger », la transformation de la Commission des droits de l’homme en un « Conseil des droits de l’homme » permanent et le renforcement du Haut Commissariat aux droits de l’homme étaient les principaux volets de la réforme que nous souhaitions. Ces trois ambitions, et en particulier la création du Conseil des droits de l’homme, ont rencontré l’opposition d’un front de radicaux emmenés par la Russie et la Chine et les hésitations des États-unis enclins à privilégier des coalitions ad hoc (Communauté des Démocraties). In fine, la France et l’UE ont obtenu trois avancées importantes : - la reconnaissance de la « responsabilité de protéger » : pour la première fois, la communauté internationale reconnaît sa responsabilité d’agir, via les Nations Unies et notamment le Conseil de sécurité, pour protéger des populations en cas de génocide ou de nettoyage ethnique, crimes contre l’humanité, crimes de guerre, lorsque État concerné refuse ou est incapable de le faire. La légitimité incontournable des Nations Unies est renforcée, le droit des gens à recevoir protection, ou encore l’idée française de « droit d’ingérence » sont endossés. - le renforcement du Haut Commissariat aux droits de l’homme : le doublement du budget régulier du HCDH a été entériné dans l’accord budgétaire 2006-2008 grâce à un consensus entre les pays du Sud, demandeurs d’assistance technique, et ceux du Nord, principaux promoteurs et pourvoyeurs de ressources du HCDH, soucieux de faire financer sur le budget régulier les mécanismes de surveillance et d’enquête. Un tel accroissement renforce la main de l’ONU. - la création d’un Conseil des droits de l’homme, entérinée le 15 mars par l’adoption (170 voix pour, 4 contre, 3 abstentions) d’une résolution de l’Assemblée Général des nations unies : le nouvel organe présente l’avantage d’un statut rehaussé (rattachement à l’Assemblée Générale), d’une composition plus exigeante, d’une plus grande réactivité (sessions plus régulières, possibilité de sessions d’urgence). Les principaux acquis de la Commission  droits de l’homme, les procédures spéciales (enquêteurs sur des thèmes – torture, détention – ou des pays) et la participation des ONG, sont préservés. La France a été élue membre du Conseil des droits de l’homme dès les premières élections.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 43 -->
 
 Prévisions 2007-2008 : Nous devrons veiller à ce que le Conseil soit pleinement opérationnel à partir de 2007, et y impulser des actions de défense des droits de l’homme à forte valeur symbolique ou faisant progresser le droit international. Sous-indicateur 6 - la réforme de l’OCDE
 
@@ -1083,7 +1048,6 @@ L’amélioration de la qualité et de l’efficacité de l’outil diplomatique
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Précisions : Source des données : MAE Le chiffre « réalisé 2005 » a été calculé à partir des données comptables en format Loi organique de 1959. Il convient également de souligner qu’avec le passage à la LOLF depuis le 1er janvier 2006, la composition des éléments de calcul de cet indicateur évolue en lien avec l’application des nouvelles nomenclatures et règles d’imputation comptables.
 
@@ -1129,7 +1093,6 @@ Précisions : Source des données : MAE Les données concernant le MAE comprenne
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 45 -->
 
 <!-- tableau id=p045-t113 pages=45 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
@@ -1150,7 +1113,6 @@ Précisions : Source des données : MAE Les données concernant le MAE comprenne
 Précisions méthodologiques Source de données  MAE Mode de calcul : 4 domaines de dématérialisation (diplomatique, consulaire, coopération développement, gestion) sont identifiés, répartis en 12 téléprocédures ou téléservices, dont 7 sont de nature interne aux services du MAE et 5 de nature externe accessibles au public.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1194,7 +1156,6 @@ Précisions méthodologiques Source de données  MAE Mode de calcul : 4 domaines
 La ventilation de la masse salariale par programme se base sur la répartition des effectifs PLF 2007 et des coûts réels 2006 par catégorie d’emploi, ajustés des modifications prévues en gestion 2007 (GVT, point fonction publique, mesures catégorielles), des transferts intervenant en 2007 et des prestations sociales et allocations diverses.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 47 -->
 
 <!-- tableau id=p047-t139 pages=47 -->
 - **Titre** : Les coûts moyens annuels 2007 par catégorie d’emploi pour le programme 105 sont détaillés dans le tableau suivant :
@@ -1225,7 +1186,6 @@ L’impact du GVT solde pour le ministère est estimé à 1,02 M€, dont à 0,4
 Le GVT positif du ministère est de 1,79%, soit une incidence totale en crédits de 2,83 M€ dont 1,29 M€ pour le programme 105 (hors CAS pensions).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -1258,7 +1218,6 @@ Une enveloppe pour les mesures catégorielles de 3,8 M€ a été prévue pour l
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 49 -->
 
 ### LA RÉPARTITION DES EFFECTIFS
 
@@ -1315,7 +1274,6 @@ Les 8 732 ETPT du programme rassemblent les personnels servant dans les directio
 - les personnels servant au support d’autres programmes, lorsque localement les nécessités du service l’exigent (action 07).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### AUTRES ÉLÉMENTS
 
@@ -1361,7 +1319,6 @@ L’action sociale ministérielle se traduit par trois dispositifs principaux :
 - les aides de « rentrées scolaires ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 51 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1429,7 +1386,6 @@ Les crédits de fonctionnement courant de l’action couvrent :
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 18 585 714 € en crédits de paiement sont consacrés aux conférences internationales et voyages officiels : Les coûts afférents aux visites d'Etat, de Chefs d'Etat ou de travail, soit 6 279 571 € en AE et 3 963 171 € en CP, concernent essentiellement l’hébergement et le transport des délégations et agents du Service de Protection des Hautes Personnalités et, lorsque cela est nécessaire, le pavoisement. La dotation a été calculée à partir des coûts moyens constatés les années antérieures pour chaque type de visites (visites d'Etat : 334 000 € ; visites de Chefs d'Etat : 44 000 € ; visites de travail : 4 000 €). Les frais occasionnés par l'ouverture des pavillons ou des salons d'honneur dans les aéroports de Paris à l'occasion de l'arrivée ou du départ des personnalités bénéficiant de ce privilège s’élèvent à 1 117 981 € (AE = CP) ; de la même manière, un coût moyen de 580 € par ouverture a permis de calculer la dotation pour 1 927 ouvertures par an. Les déplacements à l’étranger dans le cadre de visites bilatérales et de sommets internationaux recouvrent essentiellement des dépenses de transports et d’hébergement pour 5 977 459 €  (AE = CP). 601 802 € (AE = CP) sont prévus pour les dépenses d’interprétariat. Cette dotation correspond au recrutement d’interprètes indépendants pour des missions ponctuelles, en fonction des demandes et sur la base de prix négociés avec l'Association Internationale des Interprètes de Conférences (soit 942 € la journée d'interprétation consécutive et 753 € la journée d'interprétation simultanée). 6 925 301 € (AE = CP) seront consacrés à l’organisation de la Conférence des Chefs d'Etat d'Afrique et de France qui se tiendra dans notre pays en 2007 (site à déterminer). Le montant demandé pour 2007 correspond à un coût forfaitaire qui se base sur le montant du précédent sommet de cette nature organisé à Paris en 2003. Les frais de déplacements des délégations ministérielles sont évalués à 4 700 000 € pour 2007 et portent sur le transport et l’hébergement de ces délégations. Les crédits affectés aux réceptions organisées par les Ministres et les services d’Etat Major qui s’élèvent à 2 881 504 € (AE = CP) comprennent :
 
@@ -1440,7 +1396,6 @@ Les crédits de fonctionnement courant de l’action couvrent :
 - des dépenses de fonctionnement de l’Hôtel du Ministre (nettoyage du linge, décoration florale, sonorisation, imprimerie etc ; 22% de la dotation).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 53 -->
 
 Sur la base du nombre d’invités constatés en 2005 (88 254), le coût moyen d’un invité s’élève à 32,65 €. Les autres frais de fonctionnement liés au pilotage de l’action extérieure recouvrent : L’approvisionnement des bibliothèques du Ministère et des postes (hors SCAC) en ouvrages, monographies, CD-Roms de référence, documents d'archives privées intéressant l'histoire de la diplomatie française ainsi que les souscriptions d'abonnements pour l'administration centrale et les postes aux organes de presse, aux agences de presse et banques de données électroniques pour un montant total de 4 321 638 € en AE et 2 357 000 € en CP ; 50.000 € sont attendus sur ce poste de dépense au titre de recettes sur fonds de concours. Les frais de publication et d’édition d'ouvrages et de magazines promouvant le rayonnement de la France à l'étranger pour 1 470 000 € (par exemple le magazine « Label France » est destiné aux personnalités d'influence et aux relais d'opinions étrangers ; le magazine « Ouvrage France » présente notre pays et sa politique étrangère ; le magazine « Actualités en France » propose des articles destinés à être repris par les médias locaux ; les « Documents diplomatiques français », de la collection Diplomatie et histoire, sont des ouvrages de chercheurs rédigés à partir des archives du MAE). Les autres actions de communication externe du MAE (par exemple participation du ministère dans les salons professionnels (étudiant, journaliste…),  « Journée du patrimoine », « Journée de la femme en Europe », anniversaires dans le domaine des relations internationales, mise en valeur des collections archivistiques du Ministère…), pour un montant estimé à 875 000 €. Le Programme d'invitation de journalistes étrangers nécessite 639 122 € pour être financé et permet de sensibiliser et de relayer auprès des acteurs de la presse étrangère les positions de la France ; environ 150 journalistes étrangers seront invité en 2007 portant le coût moyen d’une invitation à 4 261 €. L’entretien et la conservation des archives par numérisation ou microfilmage qui a pour triple but de protéger les collections en restreignant l’accès direct au document original, d'améliorer leur diffusion en permettant leur accès par Internet, d'approvisionner directement des bases de données destinées à la gestion ou à l'information, et ce pour un montant de 535 432 €. Les frais de traduction et d’interprétation pour les services s’élèvent à 513 596 €. 86 500 € sont destinés à financer les dépenses spécifiques de la Commission Nationale pour l’Elimination des Mines Anti-personnel (notamment pour la publication de son rapport annuel) et du Centre d’Analyse et de Prévision (documentation spécifique). Par ailleurs, les crédits de fonctionnement de l’action incluent également l’enveloppe dédiée aux frais de justice pour un montant de 914 694 €. Certains postes de dépenses sont en AE > CP : le montant d’AE supérieur au montant des CP (4.281.038€), correspondant aux AE pluriannuelles, a été calculé sur la base du cumul des seuils minimum des marchés pluriannuels à renouveler en 2007, déduction faite des décaissements annuels estimés, ainsi que sur la base du cumul des seuils minimum des marchés pluriannuels renouvelés ou à renouveler en 2006, déduction faite des décaissements 2006 et des AE pluriannuelles de la LFI 2006 (soit  3 330 438 d’AE pluriannuelles demandées en 2007 à titre de régularisation).
 
@@ -1454,7 +1409,6 @@ Sur la base du nombre d’invités constatés en 2005 (88 254), le coût moyen d
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Les crédits d’intervention de cette action s’élèvent à 3 563 951 € (AE = CP) et se concrétisent sous deux formes :
 
@@ -1486,7 +1440,6 @@ Les crédits d’intervention de cette action s’élèvent à 3 563 951 € (AE
 Les effectifs de cette action concernent les experts français détachés dans les institutions de l’UE en qualité d’END (experts nationaux détachés), quand leur rémunération échoit au programme (pour mémoire, 187 experts nationaux détachés français sont en poste dans les institutions européennes, dont 148 à la Commission, 28 au secrétariat du Conseil, 4 au Parlement, 1 au Comité des Régions et 6 dans des Agences). Par extension, ils peuvent concerner le renforcement de notre présence chez nos partenaires européens, en particulier à l'occasion des présidences successives de l'UE. Les ETPT rattachés en 2007 au programme au titre des END sont au nombre de 25. Ils correspondent à une première création de 5 postes en loi de finances 2004, puis à l'exécution d'un plan de 30 créations d'ETP engagé à compter de 2006 à raison de 10 par an sur trois ans. Enfin cet effectif est renforcé par le transfert de 13 ETPT depuis la réserve interministérielle des administrateurs civils.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 55 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1524,7 +1477,6 @@ En outre, l'Etat verse des subventions à des associations dont l'objet est de r
 - les contributions de la France versées par le ministère des affaires étrangères au Conseil de l’Europe (le montant total des contributions françaises au Conseil de l'Europe se décompose en une contribution au budget général de l'organisation et des contributions à différents "accords partiels" de l'organisation portant sur des thèmes spécifiques, parfois très techniques), le ministère de la culture versant une contribution à l’accord partiel EURIMAGE du Conseil de l’Europe ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - les contributions que la France verse à l’UE et à l’OSCE au titre d’un complément de rémunération des experts français placés dans des missions de l’UE (par exemple les missions EUBAM aux frontières entre la Moldavie et l’Ukraine ou entre Gaza et l’Egypte) et dans les missions de terrain de l’OSCE (quelque 45 experts français de longue durée présents dans 18 missions de terrain de l’OSCE, principalement dans les Balkans, le Caucase et l’Asie centrale) et les missions temporaires de surveillance électorale. Ces contributions sont rassemblées dans deux Fonds d’expertise européenne destinés à payer respectivement nos contributions à l’UE (lorsque celle-ci décide d’établir une mission ad hoc et que notre pays décide de soutenir cette mission par l’envoi d’experts - soit un crédit de 700.000 € pour 10 experts de longue durée) et nos contributions à l’OSCE (pour soutenir la présence de Français dans les missions de terrain – soit un crédit de 650.000 € - et pour participer aux missions de surveillance des élections dans des pays où la situation politique est critique – soit un crédit de 250.000 € -).
 
@@ -1560,7 +1512,6 @@ En outre, l'Etat verse des subventions à des associations dont l'objet est de r
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 57 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1613,7 +1564,6 @@ Les contributions versées par la France aux organisations internationales dont 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 #### 1 EUR = 1,21 USD 1 EUR = 1,534 CHF
 
@@ -1638,7 +1588,6 @@ Le tableau ci-dessus adopte une présentation budgétaire en listant les princip
 - coopération régionale (Communauté du Pacifique…). Enfin, il convient de noter qu’à côté des organisations intergouvernementales au sens strict (OTAN, OCDE, OIM par exemple), figurent bon nombre d’institutions spécialisées du système des Nations Unies (OACI, OAA, UNESCO, AIEA, ONUDI, OMS..) et une Organisation Non Gouvernementale (le CICR qui a, cependant, la particularité de tirer son mandat d’instruments internationaux).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 59 -->
 
 <!-- tableau id=p059-t151 pages=59 -->
 - **Titre** : ACTION n° 05 : Coopération militaire et de défense
@@ -1686,7 +1635,6 @@ Les crédits de fonctionnement courant de cette action couvrent le fonctionnemen
 Le montant total des crédits de titre 6 pour l’action 5 « Coopération militaire et de Défense » est de 46 128 372 € d’autorisations d’engagement et de 44 225 039 € de crédits de paiement y compris 1 000 000 € en autorisations d’engagement et en crédits de paiement de prévisions de fonds de concours.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p060-t139 pages=60 -->
 - **Titre** : Ces crédits d’intervention se décomposent de la manière suivante :
@@ -1726,7 +1674,6 @@ La participation de la France à la formation militaire à l’étranger (4 581 
 La formation en Ecole Nationale à Vocation Régionale – ENVR (6 865 718 € en AE = CP) : il existe plusieurs Ecoles Nationales à Vocation Régionale à travers le monde (Mali, Sénégal, Cameroun, Benin, Niger, Burkina Faso, Gabon,
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 61 -->
 
 Roumanie, Sénégal…) qui proposent des formations dans les domaines suivants : encadrement militaire, aéronautique, maintien de la paix, état de droit , médecine militaire, logistique.
 
@@ -1750,7 +1697,6 @@ Enfin, 2 099 999 € en AE = CP sont consacrés au « Soutien aux priorités d�
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### VENTILATION DES EFFECTIFS
 
@@ -1792,7 +1738,6 @@ Les dépenses de fonctionnement courant de l’action 6 s’élèvent à 31 904 
 Les recettes de fonds de concours sont estimées à 100 000 € et devraient être utilisés sur le poste « Frais de fonctionnement du CCI ».
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 63 -->
 
 Sur la base de 3 234 ETPT, le coût moyen du fonctionnement courant est de 2835,23 € par ETPT. Le montant d’AE supérieur au montant des CP, correspondant aux AE pluriannuelles, a été calculé à partir du cumul des seuils minimum des marchés pluriannuels à renouveler en 2007, déduction faite des décaissements annuels estimés, ainsi que sur la base du cumul des seuils minimum des marchés pluriannuels renouvelés ou à renouveler en 2006, ces 435 491 € d’AE pluriannuelles sont demandées en 2007 à titre de régularisation. Le fonctionnement de la Valise diplomatique nécessite 11 939 606 € en autorisations d’engagement et 8 879 606 € en crédits de paiement :
 
@@ -1834,7 +1779,6 @@ La dotation de fonctionnement de la Valise a été déterminée en fonction des 
 Chaque rubrique a été calculée en croisant le coût moyen constaté d’une journée de formation avec le nombre de journées de formation prévues pour 2007. Par exemple, pour un coût moyen de 91,61 € par journée de formation, il est prévu de réaliser 9 363 journées de formation aux affaires administratives et consulaires.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 La sécurité active regroupe les dépenses relatives à la mise à disposition de moyens humains. L’enveloppe de 4 954 358 € en AE = CP se décompose en trois postes :
 
@@ -1877,7 +1821,6 @@ L’action sociale du Ministère représente 4 474 135 € en autorisations d’
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 65 -->
 
 Le périmètre de l’expérimentation « loyers budgétaires » est étendu à plusieurs autres immeubles, tous situés en métropole, appartenant au Ministère des Affaires étrangères. Alors que l’estimation de la valeur vénale des bâtiments reste la même, le loyer budgétaire qui leur est appliqué passe de 5,12% à 5,4% de cette valeur. Par conséquent, la dotation passe de 6 602 342 € en 2006 à 33 496 848 € en 2007. Le montant d’AE supérieur au montant des CP (14 314 398 €), correspondant aux AE pluriannuelles, a été calculé sur la base du cumul des seuils minimum des marchés pluriannuels à renouveler en 2007, déduction faite des décaissements annuels estimés, ainsi que sur la base du cumul des seuils minimum des marchés pluriannuels renouvelés ou à renouveler en 2006, déduction faite des décaissements 2006 et des AE pluriannuelles de la LFI 2006 (soit 8.848.200 €  d’AE pluriannuelles demandées en 2007 à titre de régularisation). Le coût moyen des dépenses d’immobilier (hors loyers budgétaires) est de :
 
@@ -1903,7 +1846,6 @@ Les dépenses d’informatique et de télécommunication relevant du titre 3 de 
 Les recettes de fonds de concours sont estimées à 35 000 € et devraient être utilisées sur le poste « Achats d’ordinateurs et de périphériques ». Sur la base de 16 450 ETPT, le coût moyen des dépenses de bureautique est de 780,78 € par ETPT.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p066-t164 pages=66 -->
 - **Titre** : Les dépenses relatives aux plates-formes techniques s’élèvent à 48 562 103 € en autorisations d’engagement et à 18.248.270 € en crédits de paiement. Elles sont décrites dans le tableau suivant :
@@ -1953,7 +1895,6 @@ L’objet de chacun de ces postes de dépenses est décrit succinctement :
 - réalisation de bases de données documentaires pour les directions du MAE et réalisation d'une base documentaire unifiée ayant vocation à contenir tous les documents de référence du MAE ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 67 -->
 
 - déploiement de la nouvelle version du serveur de messagerie : le marché de tierce maintenance applicative sera donc fortement sollicité pour des corrections et évolutions ;
 
@@ -2003,7 +1944,6 @@ La dotation pour les investissements immobiliers est de 203 243 408 € en autor
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p068-t384 pages=68 -->
 - **Titre** : Il subsiste, sur le programme 105, des projets culturels ou des opérations concernant des lycées français qui ont été lancé antérieurement à 2006 :
@@ -2034,7 +1974,6 @@ La dotation pour les investissements immobiliers est de 203 243 408 € en autor
 La gestion des architectures de la téléphonie en France comporte la modernisation des installations téléphoniques, la maintenance et réparation des infrastructures (maintenance locale par l'agent chargé des communications avec accès à la Hot Line, missions du prestataire), la mise en place de périphériques (taxation, musique d'attente, messagerie vocale) et le raccordement des autocommutateurs aux équipements de secours.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 69 -->
 
 La maintenance des installations téléphoniques à l'étranger porte sur 360 autocommutateurs implantés à travers le monde. La durée de vie d'une installation étant de 10 ans, 40 autres installations sont rénovées annuellement. Des missions de maintenance (environ 50/an) sont indispensables pour assurer une continuité de service.
 
@@ -2068,7 +2007,6 @@ Cette action regroupe l’ensemble des personnels du programme qui servent à l�
 ### REPARTITION DES CREDITS DE FONCTIONNEMENT GLOBALISES ET DES ETP DU RESEAU
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## PLF 2007 : Programme 105 Crédits de fonctionnement globalisés du Réseau
 
@@ -2125,7 +2063,6 @@ Amérique
 Afrique et Océan Indien
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 71 -->
 
 Les tableaux ci dessus donnent la répartition par zone géographique des crédits de fonctionnement et des ETPT des ambassades de France . le facteur immobilier (location ou pleine propriété) est la principale explication des écarts entre les parts relatives relevés sur les deux tableaux.
 
@@ -2170,7 +2107,6 @@ Les achats de matériel et de fourniture en France pour le compte des postes com
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### DÉPENSES D’IMMOBILIER
 
@@ -2212,7 +2148,6 @@ Les dépenses d’équipement de titre 5 s’élèvent à 6 784 963 € en autor
 - l’entretien et le fonctionnement du parc automobile pour 3 003 368 € , soit un coût moyen d’entretien de 2 450 € par véhicule (pour un parc de 1 226 véhicules dans le réseau).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 73 -->
 
 <!-- tableau id=p073-t147 pages=73 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -2231,7 +2166,6 @@ En 2006 le montant des AE pluriannuelles s’est élevé à 39 620 597 €. Les 
 - pour les crédits de titre 6 (800.000 €) à l’achèvement de marchés en 2007 (cf. justification des dépenses d’intervention de l’action 5). Les AE pluriannuelles pour 2007 soit 301.451.248 € seront affectées comme suit : -régularisation du déficit d’AE 2006 : 63.444.124 € ; -archives de la Courneuve :156 600 000 € ; -opérations nouvelles 2007 : 81.407.124 € (dont 37.940.640 € au titre des marchés informatiques et 30.390.251 € au titre d’opérations immobilières nouvelles ).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2302,7 +2236,6 @@ Réseau diplomatique
 ## EN DÉVELOPPEMENT
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2007 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 75 -->
 
 <!-- tableau id=p075-t147 pages=75 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2342,7 +2275,6 @@ De plus, afin de mieux refléter l’activité de l’action « Contributions In
 Une nouvelle action « Réseau diplomatique » a été créée, regroupant toutes les activités liées au réseau tandis que l’action « Coordination de l’action diplomatique » ne regroupe plus que deux composantes principales : les crédits d’état-major et ceux du protocole. Ces derniers, ventilés sur l’ensemble des programmes au prorata des poids budgétaires pour la LFI 2006, ne sont plus répartis en 2007 en application des recommandations du CIAP. Le programme « Action de la France en Europe et dans le monde » comprend deux actions de soutien à l’ensemble des autres actions des quatre programmes du MAE : l’action « Réseau diplomatique » et l’action « Soutien ». Leur dimension transversale est décrite dans la partie « présentation du programme, des actions, des objectifs et des indicateurs ».
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLF 2007 -->
 
 ### MODALITES DE RAPPROCHEMENT ET DE VENTILATION DES DEPENSES DE CONDUITE, DE PILOTAGE ET DE SOUTIEN
 
@@ -2373,12 +2305,10 @@ Ces ventilations analytiques génèrent une baisse globale de 10,1 % des crédit
 - aux clefs de répartition qui ont été affinées en application des recommandations du CIAP. Indexées majoritairement l’an dernier sur des poids budgétaires, elles sont en 2007 appuyées sur les ETP. Ainsi, la répartition des déversements en provenance des actions "soutien" et "réseau diplomatique" vers les autres actions du programme et les autres programmes relevant du ministère des affaires étrangères a sensiblement évolué entre la LFI 2006 et le PLF 2007 (notamment : hausse de 26 points de la part des déversements internes au programme « Action de la France en Europe et dans le monde », hausse de 16,3 points de celle du programme « Français à l’étranger et étrangers en France » et baisse de 23 points de celle du programme « Solidarité à l’égard des pays en développement »).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2007 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 77 -->
 
 Parmi les déversements externes, 90,7 millions d’euros sont ventilés sur les actions des autres programmes de la mission et 57,3 millions d’euros sont répartis sur celles du programme « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement ». La totalité des crédits de l’action « Soutien » a été ventilée, dont 108,2 millions d’euros sur les actions du programme. Parmi ceux-ci, l’action « Réseau diplomatique » reçoit 87,1 millions d’euros et l’action «Contributions internationales » 1,1 millions d’euros. L’action « Réseau diplomatique», d’un montant après ventilation de 500,6 millions d’euros, reverse, au titre des crédits SAF, 3,2 millions d’euros sur les autres actions du programme et 18,2 millions d’euros sur les actions des autres programmes.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2007 Rayonnement culturel et scientifique Programme n° 185 79 -->
 
 ### PROGRAMME 185
 
@@ -2397,7 +2327,6 @@ Parmi les déversements externes, 90,7 millions d’euros sont ventilés sur les
 <!-- /sommaire -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Rayonnement culturel et scientifique Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2424,7 +2353,6 @@ Parmi les déversements externes, 90,7 millions d’euros sont ventilés sur les
 - Diffuser le modèle français de gouvernance auprès des nouveaux membres de l’Union européenne et des candidats à l’adhésion : coopérer dans les domaines de la justice, de l’administration et de la sécurité, en mobilisant les collectivités locales et les organisations non-gouvernementales, françaises et étrangères, et en s’appuyant sur les ressources communautaires. Il vise également à assurer le service public d’enseignement français à l’étranger, conformément aux missions que le Code de l’Éducation (ordonnance du 13 mai 2005) a fixé à l’Agence pour l’Enseignement français à l’étranger (AEFE).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 185 Rayonnement culturel et scientifique 81 -->
 
 Grâce aux établissements relevant de l’AEFE3, les enfants des familles françaises bénéficient du même enseignement que celui dispensé en France, un système de bourses compensant les frais de scolarité pour les plus démunies d’entre elles. Au sein de ces lycées français se joue le rayonnement durable de la France dans le monde. En formant les futures élites locales et étrangères (familles tiers), la France démultiplie et enracine son rayonnement. Enfin les établissements relevant de l’Agence contribuent aux actions du programme en formant des bacheliers dont les meilleurs poursuivront leurs études supérieures en France et en nouant des partenariats linguistiques et éducatifs à long terme avec les établissements locaux. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2453,7 +2381,6 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 [^3]: 3 73 en gestion directe et 178 par conventionnement
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Rayonnement culturel et scientifique Programme n° 185 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -2484,7 +2411,6 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 185 Rayonnement culturel et scientifique 83 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2513,7 +2439,6 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Rayonnement culturel et scientifique Programme n° 185 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p084-t237 pages=84 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2541,7 +2466,6 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 185 Rayonnement culturel et scientifique 85 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2568,7 +2492,6 @@ Action n°04 (11,98%)
 Action n°05 (63,18%)
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Rayonnement culturel et scientifique Programme n° 185 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2599,7 +2522,6 @@ Le programme est planifié et mis en œuvre par la Direction Générale de la Co
 [^4]: 4 L’action n° 3 consacrée à l’audiovisuel extérieur a été retirée du programme 185 sur proposition parlementaire, pour constituer le programme 115
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 185 Rayonnement culturel et scientifique 87 -->
 
 Les SCAC sont chargés, sous l'autorité de l'Ambassadeur et dans le cadre du plan d'action de l'Ambassade, d'une mission de conception, de mise en œuvre et d'animation des actions de coopération de la France dans les domaines de la culture et du développement. Ils s'appuient sur un réseau de 59 centres et instituts culturels français, 73 Alliances françaises et 7 centres de recherches. Dans le cadre de ce programme, le MAE s'appuie notamment sur les opérateurs suivants : - AFAA (Association française d'action artistique) qui, à la suite de la fusion avec l’ADPF (Association pour la diffusion de la pensée française) est appelée à donner naissance à CulturesFrance ; - GIP FCI (Groupement d’intérêt public France Coopération internationale) ; - EDUFRANCE (Groupement d’intérêt public assurant la promotion dans le monde de l’offre française de formation supérieure) ; - EGIDE (Centre français pour l'accueil et les échanges internationaux) ; - AEFE (Agence pour l’enseignement français à l’étranger). RÉCAPITULATION DES ACTIONS
 
@@ -2612,7 +2534,6 @@ ACTION n° 04 : Renforcement des échanges scientifiques, techniques et universi
 ACTION n° 05 : Service public d’enseignement à l’étranger
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Rayonnement culturel et scientifique Programme n° 185 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2643,7 +2564,6 @@ Les opérateurs français sont invités à participer aux programmes et projets 
 [^5]: 5 Notamment AFVP, EGIDE, ADPF avant l’été 2006.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 185 Rayonnement culturel et scientifique 89 -->
 
 Les projets de constitution d’agences (CampusFrance et CulturesFrance) répondent également à l’objectif de rationalisation et de meilleure coordination entre l’État et ses partenaires. Ils sont destinés à prendre forme dans le courant de l’année 2007. Annexe : pays développés au sens de l’OCDE :
 
@@ -2689,7 +2609,6 @@ Dans le cadre du plan de relance du français et en s’appuyant sur le réseau 
 - en l’élargissant à des publics sensibles à ce moyen d’accès à des savoirs et à des métiers (enseignement bilingue scolaire et universitaire, certifications, formation linguistique générale et spécialisée pour adultes), en cohérence avec les actions menées au titre de l’attractivité ;
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Rayonnement culturel et scientifique Programme n° 185 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - en développant une expertise ad hoc et en offrant une formation continue aux professionnels (formation des enseignants, formation de formateurs, TICE, partenariat avec les systèmes éducatifs nationaux) ;
 
@@ -2722,7 +2641,6 @@ L’accroissement de la mobilité étudiante, et donc la formation en France des
 - la promotion de l’enseignement supérieur français. A travers l’action du MAE, de ses établissements à autonomie financière (dont c’est devenu l’une des quatre missions prioritaires), et d’Edufrance, les étudiants étrangers sont informés sur l’offre française par des campagnes permanentes et un accueil spécialisé. La création de trois nouveaux CEF (Centre pour les études en France) au Canada, aux États-unis et en Russie (en plus du CEF de Corée créé en 2006) accroîtra la capacité du MAE à attirer les étudiants, à identifier ceux correspondant à ses priorités (2e et 3e cycles en sciences, droit, gestion et médecine), et à faciliter les inscriptions dans les établissements concernés ;
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 185 Rayonnement culturel et scientifique 91 -->
 
 - le soutien direct à la mobilité entrante et sortante par l’octroi de bourses d’études et de stage, produit d’appel et de fidélisation des meilleurs étudiants étrangers ;
 
@@ -2749,17 +2667,14 @@ La France dispose d’un mode de gouvernance fondé sur le triptyque État – c
 Entièrement consacrée au service public d’enseignement à l’étranger dans le monde entier, cette action est dédiée à l’Agence pour l’Enseignement français à l’étranger. L’AEFE et les établissements qui en relèvent sont un outil de rayonnement et de coopération essentiel.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Rayonnement culturel et scientifique Programme n° 185 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 En permettant la scolarisation des enfants français, y compris par l’octroi de bourses scolaires, ces établissements favorisent l’implantation durable à l’étranger des entreprises et communautés françaises, implantation qui est l’un des meilleurs gages d’une influence pérenne. Liste des acronymes utilisés: ADIT : Agence pour la  Diffusion de l’Information Technologique ADPF : Association pour la Diffusion de la Pensée Française AEFE : Agence pour l’Enseignement Français à l’Étranger AFAA : Association Française d’Action Artistique AFVP : Association Française des Volontaires du Progrès AUDECAM : Association Universitaire pour le Développement, l’Éducation et la Communication en Afrique et dans le Monde CARDS : Programme Communautaire d’Assistance à la Reconstruction, au Développement et à la Stabilisation des Balkans occidentaux CAS : Compte d’Affectation Spéciale CCC : Centre Culturel et de Coopération CCCL : Centre Culturel et de Coopération Linguistique CCIP : Chambre de Commerce et d’Industrie de Paris CDD : Contrat à durée déterminée CDI : Contrat à durée Indéterminée CEF : Centre pour les Études en France CESU : Chèque Emploi Service Universel CIAP : Comité Interministériel des Audits de Programme CIEP : Centre International d’Études Pédagogiques CLEF : Club des Lecteurs d’Expression Française CNED : Centre National d’Enseignement à Distance CNOUS : Centre National des Œuvres Universitaires et Scolaires DAF : Direction des Affaires Financières DALF : Diplôme Approfondi de Langue Française DCM : Département Comptable Ministériel DELF : Diplôme d’Études en Langue Française DGCID : Direction Générale de la Coopération Internationale et du Développement EAF : Établissement à Autonomie Financière EGD : Établissement à Gestion Directe EGIDE : Centre français pour l’accueil et les échanges internationaux ETP : Équivalent Temps Plein ETPT : Équivalent temps Plein Travaillé FASEF : Fonds de Scolarisation des Enfants Francophones FNAL : Fonds National d’Aide au Logement GIP FCI : Groupement d’Intérêt Public France Coopération Internationale GVT : Glissement Vieillesse Technicité LFI : Loi de Finances Initiale LOLF : Loi Organique relative aux Lois de Finances MAE : Ministère des Affaires Étrangères MEDA : Programme de Coopération pour le partenariat Euro-Méditerranéen MENESR : Ministère de l’Éducation Nationale, de l’Enseignement Supérieur et de la Recherche MINEFI : Ministère de l’Économie, des Finances et de l’Industrie P2R : Programme de Recherche en Réseaux PAI : Programme d’Action Intégrée
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 185 Rayonnement culturel et scientifique 93 -->
 
 PAP : Projet Annuel de Performance PLF : Projet de Loi de Finances PRES : Pôle de Recherche et d’Enseignement Supérieur Programme ARCUS : Action en Région de Coopération Universitaire et Scientifique OCDE : Organisation de Coopération et de développement Économique PHARE : Programme d’Aide Communautaire aux pays d’Europe Centrale et Orientale RAP : Rapport Annuel de Performance SCAC : Services de Coopération et d’Action Culturelle SNEP : Syndicat national de l’Édition Phonographique TACIS : Assistance technique à la Communauté des États Indépendants TCF : Test de Connaissance du Français TEF : Test d’Évaluation de Français TICE : Technologies de l’Information et de la Communication pour l’Enseignement TVFI : TéléVision France International UNESCO : Organisation des Nations Unies pour l’Éducation, la Science et la Culture VI : Volontaire International
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2799,7 +2714,6 @@ En outre, le MAE réfléchit à la mise en place d’indicateurs de qualité por
 Précisions méthodologiques : Source des données : Centre international d’études pédagogiques (CIEP), Chambre de commerce et d’industrie de Paris (CCIP).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 95 -->
 
 Seuls les candidats inscrits aux examens pour l'obtention des certifications et tests de langue française proposés par le CIEP (DELF, DALF, test de connaissance du français [TCF] y compris pour la demande d’admission préalable [TCF-DAP] et le test « relations internationales » [TCF-RI]) et la CCIP (test d'évaluation de français [TEF], diplômes de français des affaires et des professions) sont comptabilisés.
 
@@ -2832,7 +2746,6 @@ L’attractivité de l’enseignement supérieur français, l’établissement d
 Précisions méthodologiques : Sources des données : Enquête (SISE) de la DEP du MENESR.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Pour l’année universitaire 2005-2006, les données communiquées par le MENESR sont présentées, pour la première fois, selon le nouveau système L/M/D ce qui rend impossible la comparaison avec les données des années précédentes (40 % des effectifs en licence étaient auparavant comptabilisés en 2ème cycle).
 
@@ -2873,7 +2786,6 @@ Dénominateur : Nombre total de jumelages remportés par les opérateurs europé
 La qualité du réseau de coopération et d’action culturelle relevant du programme se mesure par les trois indicateurs suivants :
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 97 -->
 
 <!-- tableau id=p097-t155 pages=97 -->
 - **Titre** : INDICATEUR 4.1 : Nombre de visiteurs du site de l’ADIT dédié à la base de connaissances produites par les services scientifiques
@@ -2922,7 +2834,6 @@ Précisions méthodologiques : Sources des données : DAF, DCM, DGCID et Service
 Mode de calcul : (Crédits d'intervention [+ Cofinancements]) / (Dépenses de personnel + Dépenses de fonctionnement + Crédits d'intervention [+ Cofinancements]).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Ces premiers résultats doivent être interprétés avec une grande prudence et devront être remis à plat lorsque les données 2006 seront connues. En effet, la mise en œuvre de la LOLF entraîne des modifications au niveau de l'imputation des dépenses de personnel (expatriés et recrutés locaux), des dépenses de fonctionnement (inscrites sur le programme 105 à l'exception des frais de réception et de tournée) et des crédits d'intervention (périmètre en cours de discussion) et aura donc un impact sur le calcul de cet indicateur. D’autre part, le ratio d'efficience deviendra pertinent lorsque les données relatives aux cofinancements levés par les postes diplomatiques seront disponibles. Testée en 2006 auprès de postes-pilotes, la collecte de ces données sera progressivement étendue dans le cadre de la généralisation du contrôle de gestion dans le réseau à l'étranger. Les hypothèses retenues à ce stade sont une croissance des cofinancements de 10 % par an sur une base de 1 € de cofinancements levés pour 2 € de crédits d’intervention en 2005. OBJECTIF n°5 : Garantir l’accès des jeunes Français de l’étranger à l’enseignement français et faciliter celui des élèves étrangers (du point de vue du citoyen et du contribuable)
 
@@ -2953,7 +2864,6 @@ Hypothèses retenues pour 2006 et 2007 : Augmentation de 800 élèves chaque ann
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 99 -->
 
 Précisions méthodologiques : Sources des données : AEFE. Pour une année N, sont comptabilisés les résultats aux sessions du baccalauréat (sessions de juin et septembre de l'année N pour l'hémisphère Nord et sessions de décembre de l'année N-1 pour l'hémisphère Sud) pour les élèves de toute nationalité des établissements à gestion directe et des sections homologuées des établissements conventionnés disposant de classe(s) terminale(s). Toutes les séries du baccalauréat sont concernées y compris le baccalauréat international (OIB) et les baccalauréats bi-nationaux.
 
@@ -2988,7 +2898,6 @@ L'indicateur est renseigné dans les PAP 2006 et 2007 à partir de données pré
 Précisions méthodologiques : Sources des données : AEFE et DGCID. Formule de calcul : (Subvention de fonctionnement – Total bourses spécifiques) / (Nombre total d'élèves) Subvention de fonctionnement = Subvention versée par le MAE au cours de l'année N. Elle comprend le financement des bourses aux élèves français et celui des bourses spécifiques (bourses d'excellence, bourses hors réseau et bourses FASEF [Fonds de scolarisation des enfants francophones]). La part de la subvention dédiée aux élèves français scolarisés dans les établissements non conventionnés n’a pas été, ici, sortie du calcul. Le biais peut-être estimé à  moins de 1%. L'indicateur est renseigné dans les PAP 2006 et 2007 à partir de données prévisionnelles. La création par l'AEFE d'une cellule d'audit, chargée d'analyser les comptes financiers des établissements conventionnés, devrait permettre de produire, à moyen terme, cet indicateur à partir des données réelles.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3029,7 +2938,6 @@ Précisions méthodologiques : Sources des données : AEFE et DGCID. Formule de 
 La ventilation de la masse salariale par programme se base sur la répartition des effectifs PLF 2007 et des coûts réels 2006 par catégorie d’emploi, ajustés des modifications prévues en gestion 2007 (GVT, point fonction publique, mesures catégorielles), des transferts intervenant en 2007 et des prestations sociales et allocations diverses.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 101 -->
 
 <!-- tableau id=p101-t142 pages=101 -->
 - **Titre** : Les coûts moyens annuels 2007 par catégorie d’emploi pour le programme 185 sont détaillés dans le tableau suivant :
@@ -3063,7 +2971,6 @@ MESURES GÉNÉRALES
 Le PLF 2007 a été construit avec l’hypothèse d’une valeur du point fonction publique de 53,9795 € le 1er janvier 2007 puis de 54,2494 € le 1er février 2007. La valeur moyenne du point en 2007 est ainsi en progression de 0,71 % par rapport à la moyenne annuelle de la valeur du point en 2006, ce qui représente un montant de 0,29 M€ pour le programme 185 (hors CAS pensions). En outre, l’attribution uniforme d’un point au 1er novembre 2006 représente 0,07 M€ en 2007 pour le programme 185 (hors CAS pensions). Le montant de la cotisation employer au Fonds national d’aide au logement (FNAL) est de 0,07 M€. Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 9,06 M€ pour le programme 185, dont 9 M€ au titre des personnels civils (taux de 50,74%) et 0,06 M€ au titre de l’allocation temporaire d’invalidité (taux de 0,31%).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 PRINCIPALES MESURES CATÉGORIELLES
 
@@ -3090,7 +2997,6 @@ Une enveloppe pour les mesures catégorielles de 0,1 M€ a été prévue pour l
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 103 -->
 
 ### LA RÉPARTITION DES EFFECTIFS
 
@@ -3139,7 +3045,6 @@ Ces 1 350 ETPT rassemblent les personnels relevant :
 - de l’assistance technique mise à la disposition des institutions des pays partenaires : En 2006, l’effectif s’établit à environ 197 ETPT, dont 103 agents sous contrat avec le ministère et 94 volontaires internationaux. Cet effectif est globalement réparti à 65% sur l’action 2 (en quasi-totalité dans les secteurs de la diffusion et de l’enseignement du français) et 35% sur l’action 4 (10,47% du secteur de la coopération universitaire, 17,27% dans celui de la recherche et 7,26% en coopération technique, notamment dans le cadre de l’intégration européenne).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### AUTRES ÉLÉMENTS
 
@@ -3185,7 +3090,6 @@ L’action sociale ministérielle se traduit par trois dispositifs principaux :
 - les aides de « rentrées scolaires ».
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 105 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -3206,7 +3110,6 @@ Les moyens d’intervention de la DGCID sont mobilisés au profit des instrument
 - Diffusion : cet instrument recouvre l’ensemble des opérations de promotion des actions de coopération mises en œuvre par le MAE dans les domaines linguistique, culturel et scientifique mais également les actions de diffusion linguistique. 12,42 M€ sont programmés en 2007 à ce titre.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3250,7 +3153,6 @@ La plupart des agents du ministère des Affaires étrangères, en particulier da
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 107 -->
 
 - Communication : la DGCID édite de la documentation portant sur ses activités et assure des opérations de communication sous forme de séminaires, comme les Journées annuelles du réseau de coopération du MAE, ou de publications. Ces crédits de fonctionnement sont programmés pour 2007 à hauteur de 316 000 €.
 
@@ -3274,7 +3176,6 @@ La plupart des agents du ministère des Affaires étrangères, en particulier da
 La plupart des agents du ministère des Affaires étrangères, en particulier dans les postes diplomatiques, sont en charge de la mise en œuvre de plusieurs actions. À titre purement indicatif, la ventilation des effectifs et des crédits par action est présentée dans les éléments transversaux du programme. Une enquête fine est en cours de finalisation, elle permettra de déterminer la part du temps de travail de chacun à la réalisation des actions du programme auquel il est rattaché.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3316,7 +3217,6 @@ La subvention de l’État s’élèvera à 8.990.627 € en 2007 dans le cadre 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 109 -->
 
 <!-- tableau id=p109-t156 pages=109 -->
 - **Titre** : L’ensemble des crédits de cette action (titre 6) est réparti en trois sous-actions, dont la ventilation en crédits de paiement, est programmée comme suit :
@@ -3348,7 +3248,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 - appui aux exportations de biens audiovisuels (subventions à Unifrance, TVFI, Bureau Export de la musique, Francophonie diffusion) (1.040.000 €) ;
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - opérations de promotion des produits culturels français et d’appui à la jeune création : soutien aux festivals du cinéma et du documentaire français, appui à la diffusion du film français en salles (réseau Europa Cinémas), leçons de cinéma, soutien à la jeune création (Bourses Louis Lumière, Villa Médicis hors les murs) et valorisation de la filière française des médias numériques (organisation des 2èmes rencontres internationales des médias numériques (1.170.000 €) ;
 
@@ -3390,7 +3289,6 @@ La plupart des agents du ministère des Affaires étrangères, en particulier da
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 111 -->
 
 DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -3428,7 +3326,6 @@ TRANSFERTS AUX MENAGES
 Bourses : 18.400.875 € de bourses sont inscrites en LFI 2007 ; (LFI 2006 : 16.504.424 €°) qui devraient permettre le financement de 16.500 mois/bourse. D’une façon générale, ces bourses sont mises en oeuvre selon un processus rigoureux et sélectif. Des programmes de bourses d’excellence sont mis en œuvre sur crédits centraux : les bourses « Major » (588 000 €) destinées à prendre le relais des bourses d’excellence de l’AEFE, le programme Eiffel de bourses d’excellence (2 194 650 €) destiné aux futurs décideurs, dont le nouveau programme Eiffel Doctorat (247 500 €) qui finance des bourses de mobilité dans le cadre de thèses en cotutelle ou en codirection. Invitations et missions d’experts : En LFI 2007, il est prévu de financer des invitations et missions d’experts pour un montant de 4 396 221 €.  (LFI 2006 : 7.336.381 €).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 TRANSFERT AUX COLLECTIVITES TERRITORIALES
 
@@ -3450,7 +3347,6 @@ Subventions pour opérations aux établissements de recherche : ces établisseme
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 113 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3475,7 +3371,6 @@ L’activité de l’Agence pour l’Enseignement Français à l’étranger (AE
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -3512,7 +3407,6 @@ L’activité de l’Agence pour l’Enseignement Français à l’étranger (AE
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2007 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 115 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3533,7 +3427,6 @@ A compter du 22 juin 2006, l’Association française d’action artistique (AFA
 - la gestion des projets de développement dans les domaines de l’éducation, la formation, la recherche et la communication. Suite au rapport Blot, l’AFAA a fusionné (fusion-absorption) avec l’ADPF. Cette fusion est devenue effective le 22 juin 2006 et les membres de l’ADPF sont devenus membres de l’AFAA.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLF 2007 -->
 
 Des nouveaux statuts ont été adoptés par l’assemblée générale de l’AFAA. Ceux-ci entreront en vigueur lorsqu’ils seront approuvés par le ministère de l’intérieur (l’AFAA étant une association reconnue d’utilité publique). Les principaux changements contenus dans les nouveaux statuts sont les suivants :
 
@@ -3572,7 +3465,6 @@ BUDGET PREVISIONNEL 2006 (AGREGES AFAA + ADPF)
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2007 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 117 -->
 
 <!-- tableau id=p117-t123 pages=117 -->
 - **Titre** : Dépenses de l’opérateur
@@ -3604,7 +3496,6 @@ Edufrance est un groupement d’intérêt public constitué en 1998 entre l’É
 - au sein de l’action « Pilotage » du programme « Formation supérieure et recherche universitaire », EDUFRANCE est doté de 1 596 245 € (AE et CP). Le groupement est administré par un conseil d’administration de 16 membres représentant à parité l’État et les autres membres du GIP. Il compte 3 représentants du ministère des affaires étrangères et 3 représentants du ministère chargé de l’enseignement supérieur. Le président du groupement est élu par le Conseil avec l’agrément du Ministre des affaires étrangères et du Ministre chargé de l’enseignement supérieur. Le directeur général est nommé par le Conseil dans les mêmes conditions d’agrément. Pour financer ses activités, Edufrance perçoit des ressources propres et est rémunéré pour les services rendus. Elle perçoit une commission proportionnelle au montant des appels d’offres qui lui sont attribués en tant qu’opérateur ou à l’attribution desquels elle a contribué. En outre, les membres du groupement sont appelés à contribuer en tant que de besoin aux charges du groupement non couvertes par les ressources propres. A ce titre, Edufrance bénéficie de contributions financières annuelles des membres autres que l’État. Le montant de ces « cotisations » est arrêté chaque année par l’assemblée générale. Enfin, le groupement bénéficie de contributions financières de l’État (subventions) déterminées par convention spécifique. Dans le cadre d’une simplification du dispositif d’accueil des étudiants et des chercheurs étrangers dans un environnement de plus en plus compétitif, un projet de création d’une agence de mobilité universitaire et scientifique qui reprendra les missions actuellement confiées à EDUFRANCE mais également celles exercées par EGIDE a été retenu par le ministre. La future agence « Campus France » (appellation provisoire non encore définitivement arrêtée) sera chargée de promouvoir à l’étranger les formations supérieures françaises, d’attirer les étudiants étrangers, de mettre en œuvre des partenariats avec des universités étrangères, d’instaurer progressivement un guichet unique pour l’accueil des étudiants étrangers en France, depuis leur orientation jusqu’à la gestion de leur bourse, de soutenir la mobilité internationale des chercheurs. Un groupe de travail associant les deux tutelles (MAE et MENESR) et les deux opérateurs (EDUFRANCE et EGIDE) a été constitué et a tenu sa première réunion le 3 mai 2006. Un contrat d’objectifs et de moyens sera négocié avec la nouvelle structure qui sera mise en place en 2007 (voir également EGIDE, opérateur rattaché au programme 209 « Solidarité à l’égard des pays en développement »).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLF 2007 -->
 
 FINANCEMENTS DE L’ÉTAT
 
@@ -3635,7 +3526,6 @@ BUDGET PRÉVISIONNEL 2006
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2007 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 119 -->
 
 <!-- tableau id=p119-t156 pages=119 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3658,7 +3548,6 @@ Créée en 1990, l’agence pour l’enseignement français à l’étranger (AE
 - l’intégration de la compétence immobilière de l’agence dans la négociation du contrat d’objectifs et de moyens que le MAE doit mettre en oeuvre avec l’AEFE dès 2007.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLF 2007 -->
 
 FINANCEMENTS DE L’ÉTAT
 
@@ -3699,7 +3588,6 @@ Le budget de l’AEFE correspond au périmètre de l’agence et des établissem
 Les ETPT détaillés dans le présent tableau sont gérés et rémunérés directement par l’agence sur son budget. La masse salariale correspondante était de 356,4 M€ en 2006. Il convient d’y ajouter, les emplois gérés et rémunérés par les établissements en gestion directe, qui déclarent employer 3.484 agents de recrutement local. Ces emplois sont financés grâce aux recettes que ces établissements tirent des droits de scolarité. Les établissements conventionnés, qui sont juridiquement distincts de l’agence, financent sur leurs recettes propres 10.073 agents  de recrutement local (nombre estimé à partir du déclaratif des établissements). *  pour 2007, l’agence demande la création de 25 postes de résidents à la charge complète des établissements. ** emplois mis à disposition de l’AEFE par le ministère des Affaires étrangères, dont 18 ETPT au titre d’un apport de compétences en matière de paye.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 185 Rayonnement culturel et scientifique 121 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3750,7 +3638,6 @@ Service public d’enseignement à l’étranger
 ## AUDIOVISUEL EXTÉRIEUR
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Rayonnement culturel et scientifique Programme n° 185 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p122-t147 pages=122 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3785,7 +3672,6 @@ Les ventilations ci-dessus détaillées sont basées sur des données statistiqu
 Le programme « Rayonnement culturel et scientifique » comprend une action de soutien à l’ensemble de ses actions de politique. Il s’agit de l’action « Animation du réseau ». Sa dimension transversale est décrite dans la partie « présentation du programme, des actions, des objectifs et des indicateurs ». Cette action a été ventilée sur les actions politiques du programme ainsi que sur le programme « Audiovisuel extérieur » de la mission interministérielle « Médias » au prorata des ETP analytiques de chaque action hors subvention de fonctionnement versée à l’AEFE (Agence pour l’enseignement français à l’étranger).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 185 Rayonnement culturel et scientifique 123 -->
 
 Ainsi, sur les 22,1 millions d’euros de l’action, 15,8 millions d’euros sont ventilés sur l’action «Langue et culture française, diversité linguistique et culturelle », 6,1 millions d’euros sur l’action « Renforcement des échanges techniques, scientifiques et universitaires » et 0,3 millions d’euros sur le programme « Audiovisuel extérieur ». Les moyens de gestion de politique issus du programme « Action de la France, en Europe et dans le monde » Le programme « Action de la France en Europe et dans le monde » comprend deux actions de soutien à l’ensemble des autres actions des quatre programmes du MAE : l’action « Réseau  diplomatique» et l’action « Soutien ». Leur dimension transversale est décrite dans la partie « présentation du programme, des actions, des objectifs et des indicateurs ». Les modes de ventilations retenus sont détaillés ci-après. Ils sont fonction de trois critères :
 
@@ -3808,12 +3694,10 @@ L’action Soutien est évaluée à 237,9 millions d’euros. Quatre natures de 
 Le programme 185 est abondé par le programme « Action de la France en Europe et dans le monde » de 25,9 millions d’euros, soit une augmentation de 4,9%.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Rayonnement culturel et scientifique Programme n° 185 ANALYSE DES COÛTS PLF 2007 -->
 
 L’action « Soutien » du Programme 105 « Action de la France en Europe et dans le monde » se déverse sur le programme à hauteur de 22,7 millions d’euros, dont 18,7 millions d’euros sur l’action «Langue et culture française, diversité linguistique et culturelle » et 7,2 millions d’euros sur l’action « Renforcement des échanges techniques, scientifiques et universitaires ». 3,2 millions d’euros proviennent de l’action « Réseau  diplomatique » du programme « Action de la France en Europe et dans le monde ». L’action « Langue et culture française, diversité linguistique et culturelle » reçoit, après ventilation, 34,4 millions d’euros, dont 15,8 millions d’euros de l’action soutien « Animation du réseau ». L’action  « Renforcement des échanges techniques, scientifiques et universitaires » reçoit 13,3 millions d’euros, dont 6,1 millions d’euros de l’action soutien « Animation du réseau ».
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2007 Français à l’étranger et étrangers en France Programme n° 151 127 -->
 
 ### PROGRAMME 151
 
@@ -3832,7 +3716,6 @@ L’action « Soutien » du Programme 105 « Action de la France en Europe et da
 <!-- /sommaire -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Français à l’étranger et étrangers en France Programme n° 151 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3859,7 +3742,6 @@ Près de 15 000 décisions individuelles sont prises chaque jour dans le réseau
 - la qualité humaine de l’accueil et l’attention aux cas particuliers qui devront, comme aujourd’hui, s’accorder avec la valeur des décisions au regard du juge et du contribuable.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 151 Français à l’étranger et étrangers en France 129 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3882,7 +3764,6 @@ délai de traitement d’une demande de visa.
 - INDICATEUR 3.2 : Coût de l’examen d’une demande d’asile par l’OFPRA et de traitement d’un dossier de recours par la commission de recours des réfugiés
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Français à l’étranger et étrangers en France Programme n° 151 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -3911,7 +3792,6 @@ délai de traitement d’une demande de visa.
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2007 Français à l’étranger et étrangers en France CRÉDITS DU PROGRAMME Programme n° 151 131 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3938,7 +3818,6 @@ délai de traitement d’une demande de visa.
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Français à l’étranger et étrangers en France Programme n° 151 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p132-t237 pages=132 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3963,7 +3842,6 @@ délai de traitement d’une demande de visa.
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 151 Français à l’étranger et étrangers en France 133 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3987,7 +3865,6 @@ Action n°03 (21,96%)
 Action n°04 (17,24%)
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Français à l’étranger et étrangers en France Programme n° 151 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4032,7 +3909,6 @@ En juillet 2006, le réseau consulaire français est composé de 227 consulats g
 L'OFPRA, établissement public administratif placé sous la tutelle du MAE, est composé de deux entités : l’OFPRA proprement dit qui a pour mission d'instruire les demandes d'asile et de protéger les réfugiés et la Commission des recours des réfugiés (CRR), compétente pour examiner les recours formés contre les décisions de l’OFPRA.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 151 Français à l’étranger et étrangers en France 135 -->
 
 ### 5. Responsabilité - Gestion
 
@@ -4051,7 +3927,6 @@ ACTION n° 03 : Instruction des demandes de visa
 ACTION n° 04 : Garantie de l’exercice du droit d’asile
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Français à l’étranger et étrangers en France Programme n° 151 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -4096,7 +3971,6 @@ La modernisation en cours des services consulaires se traduit par un recours cro
 4) À travers les comités consulaires pour l'emploi et la formation professionnelle, ils peuvent aussi aider nos compatriotes à trouver un emploi ou à obtenir une formation professionnelle.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 151 Français à l’étranger et étrangers en France 137 -->
 
 5) L'animation du réseau consulaire regroupe les fonctions de direction et d'organisation, à l'administration centrale comme dans les postes consulaires.
 
@@ -4127,7 +4001,6 @@ Pour tenir compte de l'élargissement du champ de compétence de l'OFPRA à tout
 L’Office a pris 70 000 décisions sur des dossiers de demandes d'asile en 2004 et 50 000 en 2005 (dont 90% ont fait l'objet d'un refus) ; l'Office a reconstitué et authentifié l'état civil de 13 000 réfugiés. L’action « Garantie de l’exercice du droit d’asile » regroupe également des subventions versées par la DFAE à des ménages et à des associations oeuvrant dans le domaine de l’aide aux réfugiés.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Français à l’étranger et étrangers en France Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4159,7 +4032,6 @@ Dans tous les cas, la qualité du service offert au public doit être l'objectif
 L'importance des volumes en jeu justifie de se doter d'un outil de suivi des coûts, de manière à faire des comparaisons pertinentes et à apprécier plus finement les options de réorganisation éventuelles.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et étrangers en France 139 -->
 
 <!-- tableau id=p139-t155 pages=139 -->
 - **Titre** : INDICATEUR 2.1 : Délai de délivrance des passeports, des cartes nationales d’identité et des actes d’état civil ; délai de traitement d’une demande de visa.
@@ -4215,7 +4087,6 @@ Pour le maintien des performances actuelles, la DFAE prend comme hypothèse que 
 [^2]: 2 411 370 demandes de visas ont été traitées en 2005 par le réseau consulaire et la Direction des Français à l’étranger et des étrangers en France. 92% d’entre elles concernent des visas de court séjour (séjour autorisé de moins de trois mois) qui relèvent d’une réglementation communautaire (convention d’application de l’accord de Schengen). 20% d’entre elles font l’objet d’une demande de consultation préalable (administration centrale, ministère de l’Intérieur, partenaires Schengen). Les autres font l’objet d’une délivrance directe.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Français à l’étranger et étrangers en France Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Actes d’état civil :
 
@@ -4261,7 +4132,6 @@ En 2005, le coût de la fabrication du passeport est de 8 euros (achat du livret
 En 2006, la mise en place du passeport électronique induit un certain nombre de changements. La fabrication est confiée à l’Imprimerie Nationale, toutefois, une partie de l’instruction reste à la charge du CTDS. Le département pourrait estimer que la charge de travail liée à cette instruction devrait être équivalente à celle de l’instruction des demandes de CNIS. Cette estimation à 5 euros sera à affiner au cours des mois à venir.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et étrangers en France 141 -->
 
 La fabrication du passeport par l’Imprimerie Nationale :
 
@@ -4304,7 +4174,6 @@ La cible fixée est le maintien de cet indicateur, cette cible sera revue en 200
 L’indicateur rapporte les décisions d’annulation par le juge (Conseil d’État) des décisions de refus de visas opposés par l’administration aux demandeurs. La maîtrise de cet indicateur est très délicate.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Français à l’étranger et étrangers en France Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 En effet, d’une part, il est difficile de déterminer avec exactitude les refus de visas qui doivent être retenus dans le calcul de l’indicateur. Par convention, au regard des durées moyennes de procédure contentieuse, (24 mois), les annulations juridictionnelles de l’année n sont rapportées aux décisions de refus de l’année n-2.
 
@@ -4338,7 +4207,6 @@ La commission a rendu 62 262 décisions en 2005, contre 39 160 décisions en 200
 Le stock a été ramené à 21 301 dossiers en attente d’une décision (contre 47.746 en 2004), ce qui représente 4 mois d’activité (contre 15 à la fin 2004). Cette performance est à mettre au crédit du recrutement, en 2005, de 125 emplois temporaires pour résorber l’encours de dossiers en instance. Il a été mis fin à ces contrats au 15 décembre 2005, la résorption du stock restant sera plus progressive. Les cibles fixées correspondent aux objectifs du gouvernement. Sources des données : Tableaux de bord de la CRR
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et étrangers en France 143 -->
 
 <!-- tableau id=p143-t166 pages=143 -->
 - **Titre** : INDICATEUR 3.2 : Coût de l’examen d’une demande d’asile par l’OFPRA et de traitement d’un dossier de recours par la commission de recours des réfugiés
@@ -4358,7 +4226,6 @@ En 2004 : 68 118 décisions prises (hors mineurs accompagnant) ; 51 391 en 2005.
 Les dépenses de la CRR représentent 42,5% des dépenses de l’établissement public en 2004 ; 51% en 2005 ; estimation 2006 retenue : 45%. En 2004 : 39 160 décisions prises ; 62 262 en 2005. Estimation 2006 : 48 000 décisions. L’estimation pour 2005 ne s’est pas réalisée, en raison d’un nombre de décisions sensiblement inférieur à la prévision faite courant 2004 (62 262 vs 78 000). Sources des données : comptes financiers et tableaux de bord de l’OFPRA.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -4398,7 +4265,6 @@ Les dépenses de la CRR représentent 42,5% des dépenses de l’établissement 
 La ventilation de la masse salariale par programme se base sur la répartition des effectifs PLF 2007 et des coûts réels 2006 par catégorie d’emploi ajustés des modifications prévues en gestion 2007 (GVT, point fonction publique, mesures catégorielles), des transferts intervenant en 2007 et des prestations sociales et allocations diverses.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 145 -->
 
 <!-- tableau id=p145-t155 pages=145 -->
 - **Titre** : Les coûts moyens annuels 2007 par catégorie d’emploi pour le programme 151 sont détaillés dans le tableau suivant (hors CAS pensions et hors transferts en provenance d’autres ministères) :
@@ -4432,7 +4298,6 @@ L’impact du GVT solde est estimé à 0,17M€ pour le programme 151 (hors CAS 
 Le PLF 2007 a été construit avec l’hypothèse d’une valeur du point fonction publique de 53,9795€ le 1er janvier 2007 puis de 54,2494 € le 1er février 2007. La valeur moyenne du point en 2007 est ainsi en progression de 0,71 % par rapport à la moyenne annuelle de la valeur du point en 2006, ce qui représente un montant de 0,44M€ pour le programme 151 (hors CAS pensions). En outre, l’attribution uniforme d’un point au 1er novembre 2006 représente 0,1M€ en 2007 pour le programme 151 (hors CAS pensions). Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 0,12M€. Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 23,39M€ pour le programme 151, dont 23,25M€ au titre des personnels civils (taux de 50,74%) et 0,14M€ au titre de l’allocation temporaire d’invalidité (taux de 0,31%).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### PRINCIPALES MESURES CATÉGORIELLES
 
@@ -4485,7 +4350,6 @@ en Adm. Cent.
 (*) Hors recrutés locaux des établissements à autonomie financière (EAF).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 147 -->
 
 ### LES EFFECTIFS RÉMUNÉRÉS ET L’ACTIVITÉ DES SERVICES
 
@@ -4496,7 +4360,6 @@ Plus d’un million de personnes inscrites au registre des Français établis ho
 Réalisée pour l'essentiel dans les postes, cette activité mobilise également des ressources à l'administration centrale (état civil, passeports). c) Aide sociale en faveur de certains de nos compatriotes à l'étranger à travers les comités consulaires pour la protection et l’action sociale et aux Français de passage en difficulté. d) A travers les comités consulaires pour l'emploi et la formation professionnelle, les consulats peuvent aussi aider nos compatriotes à trouver un emploi ou à obtenir une formation professionnelle. e) Outre ces activités de services, les consulats ont une importante fonction d'analyse et d'influence : contacts étroits avec les autorités politiques, les acteurs économiques, culturels et sociaux des pays de résidence, sous l'autorité des ambassadeurs. 3/ Activité d’instruction et de délivrance des visas : environ 2 500 000 demandes de visas sont instruites chaque année. Activité d'instruction de dossiers pour les postes consulaires et la DFAE ; activité de directive et de conseil aux postes consulaires, de gestion des recours et des contentieux, de participation à l’élaboration des normes pour la DFAE. En 2005, 2 411 370 demandes de visas ont été traitées, générant une recette de 73 M€. 307 575 ont fait l’objet d’un refus.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### AUTRES ÉLÉMENTS
 
@@ -4543,7 +4406,6 @@ L’action sociale ministérielle se traduit par trois dispositifs principaux :
 - les aides de « rentrées scolaires ».
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 149 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4581,7 +4443,6 @@ La plupart des agents du ministère des affaires étrangères, en particulier da
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p150-t140 pages=150 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
@@ -4614,7 +4475,6 @@ La dépense 2007 prend en compte  la réévaluation à compter de juillet 2006 d
 La délivrance de visas reste constante sur les deux dernières années : 2 059 460 en 2004 et 2 053 378 en 2005. Il convient de prévoir un stock suffisant de vignettes soit le nombre de visas délivrés auquel s’ajoute une proportion constante de pertes sur stock (erreurs de saisies, qualité de la colle, problèmes techniques sur les imprimantes) d'environ 10% du nombre de visas délivrés. Besoin 2007 : 2,25 millions de vignettes, soit un besoin de financement de 1,6M€ au tarif actuel.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 151 -->
 
 ### c) Autres documents sécurisés
 
@@ -4655,7 +4515,6 @@ Maintien au niveau de dépense consenti en 2006. Les frais de tournée permetten
 La modernisation informatique est un préalable à des réorganisations de grande ampleur du réseau, fondées sur l’utilisation massive de l’administration électronique. Pour 2007, il est envisagé, dans le prolongement des efforts consentis en 2006, d’engager une dépense de 2M€ (soit moins de 2€ par Français inscrit au registre des Français établis hors de France).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p152-t151 pages=152 -->
 |  | Détail | Dotation 2007 en AE = CP |
@@ -4697,7 +4556,6 @@ La modernisation informatique est un préalable à des réorganisations de grand
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 153 -->
 
 ### a) Veille sécuritaire
 
@@ -4726,7 +4584,6 @@ A ce stade, la bonne tenue de l’euro a permis, à enveloppe constante, d’aug
 Les associations locales de bienfaisance sont un des partenaires indispensables de l'action de l'État en faveur de nos compatriotes les plus démunis à l'étranger. Le plus souvent dirigées par des bénévoles, elles jouent un rôle précieux et complémentaire de nos consulats en répondant à des situations qui, par leur urgence ou leur nature, ne peuvent trouver de solutions dans le cadre des CCPAS.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### e) Caisse des Français de l’étranger (CFE - contribution à la couverture sociale des Français de l’étranger)
 
@@ -4749,7 +4606,6 @@ Le nombre de rapatriements de Français résidents ou de passage à l’étrange
 Malgré une diminution ces dernières années du nombre des personnes rapatriées prises en charge par le ministère des Affaires étrangères, il faut tenir compte de l'augmentation du coût moyen d'un rapatriement (+ 10 % en moyenne par an) et de l'impossibilité de déterminer précisément le nombre des évacuations sanitaires, d'un coût souvent très élevé (coût moyen de 40 000 euros). En outre, une situation de crise peut être à l'origine de rapatriements imprévus en nombre : Côte d'Ivoire en 2004.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 155 -->
 
 <!-- tableau id=p155-t151 pages=155 -->
 - **Titre** : ACTION n° 03 : Instruction des demandes de visa
@@ -4793,7 +4649,6 @@ La dépense envisagée pour 2007 s’élève à 16M€ et se décompose de la ma
 Afin d’accompagner dans les meilleures conditions de sécurité et d’efficacité, le développement des titres sécurisés, comme les visas ou les passeports biométriques, les titres de séjour ou les cartes nationales d’identité, le PLF propose la création d’une agence nationale des titres sécurisés. Le ministère des affaires étrangères pourra notamment s’appuyer sur cet établissement pour finaliser les travaux sur la connection du système informatique national réseau mondial visa (RMV) au système européen d’information sur les visas (VIS), ainsi que pour l’équipement des postes consulaires en matériel de capture de données biométriques.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p156-t244 pages=156 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4843,7 +4698,6 @@ La répartition des 45,56 M€ en 2007 peut être envisagée comme suit :
 - frais d’interprétariat, frais postaux, dépenses informatiques, autres dépenses : 7M€.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 157 -->
 
 <!-- tableau id=p157-t141 pages=157 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4870,7 +4724,6 @@ Le programme a un besoin de financement de 200 000 €, dont l’utilisation se 
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Français à l’étranger et étrangers en France Programme n° 151 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -4895,7 +4748,6 @@ Le programme « Français à l’étranger et étrangers en France » finance un
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2007 Français à l’étranger et étrangers en France OPÉRATEURS Programme n° 151 159 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -4924,7 +4776,6 @@ Pour tenir compte de l'élargissement du champ de compétence de l'OFPRA à tout
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Français à l’étranger et étrangers en France Programme n° 151 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p160-t148 pages=160 -->
 - **Titre** : 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
@@ -4943,7 +4794,6 @@ Pour tenir compte de l'élargissement du champ de compétence de l'OFPRA à tout
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2007 Français à l’étranger et étrangers en France ANALYSE DES COÛTS Programme n° 151 161 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5003,7 +4853,6 @@ Garantie de l’exercice du droit d’asile
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Français à l’étranger et étrangers en France Programme n° 151 ANALYSE DES COÛTS PLF 2007 -->
 
 ### OBSERVATIONS
 
@@ -5030,7 +4879,6 @@ La nouvelle action « Réseau diplomatique» résulte des recommandations du CIA
 L’action Soutien est évaluée à 237,9 millions d’euros. Quatre natures de crédits ont été isolées. Les crédits relatifs au réseau de communication, au chiffre et à l’informatique sont répartis au prorata des ETP (plafond d’emploi) de chaque action. La répartition reflète ainsi les consommations des programmes estimées pour 2007. Ceux alloués à la gestion des ressources humaines et à la formation sont ventilés sur toutes les actions politiques au prorata des ETP analytiques suite aux recommandations du CIAP.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2007 Français à l’étranger et étrangers en France ANALYSE DES COÛTS Programme n° 151 163 -->
 
 Les crédits relatifs aux investissements, à l’équipement immobilier et à la sécurité sont répartis au prorata des mètres carrés utilisés, pour les frais de maintenance des sites parisiens, et au prorata des ETP (plafond d’emploi) pour les autres frais.  Ainsi, la ventilation reflète les besoins de financement des projets pour 2007. Par exemple, la proportion attribuable aux projets immobiliers relatifs à la construction d’antennes consulaires est ventilée sur l’ensemble des actions du programme « Français à l’étranger et étrangers en France ». La proportion relative aux projets communs est répartie sur l’ensemble des programmes. Les autres crédits de soutien, soit les postes de dépenses correspondant à l’administration centrale, la comptabilité et la logistique diplomatique, sont ventilés au prorata des ETP analytiques suite aux recommandations du CIAP.
 

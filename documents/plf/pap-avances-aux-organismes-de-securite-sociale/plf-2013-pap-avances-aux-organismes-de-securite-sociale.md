@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -79,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances aux organismes de sécurité sociale
 
@@ -100,7 +98,6 @@ Ce compte retrace, en dépenses et en recettes, les versements à l’Agence cen
 2° du 3° de l’article 241-2 du code de la sécurité sociale.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux organismes de sécurité sociale Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2013 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -120,7 +117,6 @@ Ce compte retrace, en dépenses et en recettes, les versements à l’Agence cen
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Avances aux organismes de sécurité sociale 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -132,7 +128,6 @@ Ce compte retrace, en dépenses et en recettes, les versements à l’Agence cen
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux organismes de sécurité sociale Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -148,7 +143,6 @@ Ce compte retrace, en dépenses et en recettes, les versements à l’Agence cen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 RÉCAPITULATION DES CRÉDITS Mission Avances aux organismes de sécurité sociale 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -162,7 +156,6 @@ Ce compte retrace, en dépenses et en recettes, les versements à l’Agence cen
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 837 -->
 
 # Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale
 
@@ -180,7 +173,6 @@ Ce compte retrace, en dépenses et en recettes, les versements à l’Agence cen
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale Programme n° 837 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -197,7 +189,6 @@ Ce programme vise à permettre l’avance à l’Agence centrale des organismes 
 ### INDICATEUR 1.1 Respect de l’échéancier conventionnel des avances aux organismes de sécurité sociale
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. OBJECTIFS ET INDICATEURS DE PERFORMANCE 241-2 du code de la sécurité sociale Programme n° 837 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -216,7 +207,6 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale Programme n° 837 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -245,7 +235,6 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES 241-2 du code de la sécurité sociale Programme n° 837 17 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -267,7 +256,6 @@ Numéro et intitulé de l’action / sous-action Prévisions FDC et ADP
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale Programme n° 837 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -280,7 +268,6 @@ Numéro et intitulé de l’action / sous-action Prévisions FDC et ADP
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. JUSTIFICATION AU PREMIER EURO 241-2 du code de la sécurité sociale Programme n° 837 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -294,7 +281,6 @@ Numéro et intitulé de l’action / sous-action Prévisions FDC et ADP
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale Programme n° 837 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -387,7 +373,6 @@ Totaux 8 803 340 000
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. JUSTIFICATION AU PREMIER EURO 241-2 du code de la sécurité sociale Programme n° 837 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -415,7 +400,6 @@ Le compte d’avance effectue les versements en fonction des prévisions d’enc
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 840 -->
 
 # Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires
 
@@ -431,7 +415,6 @@ Le compte d’avance effectue les versements en fonction des prévisions d’enc
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires Programme n° 840 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -456,7 +439,6 @@ Ces caisses et régimes bénéficient chacun d'une quote-part de cette fraction,
 ### INDICATEUR 1.1 Respect de l’échéancier conventionnel des avances aux organismes de sécurité sociale
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2013 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 840 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -479,7 +461,6 @@ L’objectif du compte de concours financiers est de retracer les avances à l�
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires Programme n° 840 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -508,7 +489,6 @@ L’objectif du compte de concours financiers est de retracer les avances à l�
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2013 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 840 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -521,7 +501,6 @@ L’objectif du compte de concours financiers est de retracer les avances à l�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires Programme n° 840 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -535,7 +514,6 @@ L’objectif du compte de concours financiers est de retracer les avances à l�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2013 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires JUSTIFICATION AU PREMIER EURO Programme n° 840 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -626,7 +604,6 @@ Totaux 500 000 000
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires Programme n° 840 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 

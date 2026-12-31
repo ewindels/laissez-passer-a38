@@ -89,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Aide publique au développement 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -121,7 +120,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -142,7 +140,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Aide publique au développement 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -170,7 +167,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement Programme n° 110 11 -->
 
 ## PROGRAMME 110
 
@@ -189,7 +185,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide économique et financière au développement Programme n° 110 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -202,7 +197,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 L’année 2006 a été marquée par une hausse des moyens disponibles et donc une montée en puissance de l’aide publique au développement (APD) française qui a atteint près de 0,47% du revenu national brut (RNB) en droite ligne avec l’objectif de 0,5% du RNB en 2007. Cette évolution s’explique par un effet de levier favorable des prêts concessionnels octroyés par l’Agence française de développement (AFD), une augmentation des crédits de la mission APD et une légère progression des annulations de dettes. Le programme 110 a contribué à l’atteinte de ces objectifs non seulement sur le plan quantitatif mais aussi sur le plan qualitatif. A cet égard, deux grands chantiers méritent d’être cités : les travaux sur l’accroissement de l’efficacité de l’aide et ceux sur l’amélioration de la prévisibilité. Tant au sein des enceintes internationales qu'en interne, la France a été particulièrement active dans la démarche novatrice qu'est "l’harmonisation" de l'aide au développement en vue d’en renforcer l’efficacité. Cette politique volontariste s'est notamment traduite par l’adoption de la déclaration de Paris lors du forum à haut niveau du 2 mars 2005 et, à la demande du Comité interministériel de la coopération internationale et du développement (CICID), par l’élaboration d’un plan d'action français pour le renforcement de l’efficacité de l’aide et la mise en œuvre de la déclaration de Paris sur le terrain. Cette harmonisation se concrétise également par la participation de la France à des groupes multi-bailleurs qui gèrent en commun des aides sectorielles ou de l’aide budgétaire globale (ABG), instruments dont les doctrines d’emploi ont été précisées en France à l’occasion du CICID de mai 2005 et dont l’utilité a été testée et validée par plusieurs évaluations récemment rendues publiques, en particulier l’évaluation du contrat de désendettement et de développement (C2D) Mozambique préparée en avril 2006 par l’Institut de Recherche et d’Applications des Méthodes de développement (IRAM) et le Réseau IMPACT et l’évaluation internationale conjointe « d’appui budgétaire général » réalisée dans le cadre du Comité d’aide au développement (CAD) de l’OCDE de mai 2006. L’amélioration de la prévisibilité de l’aide constitue également un objectif du dispositif français fixé notamment par le CICID du 19 juin 2006. L’objectif poursuivi est de faire des documents-cadre de partenariat l’instrument central de la programmation-pays, d’accorder la priorité aux Etats fragiles et de développer le cadre pluriannuel des dépenses d’APD. Au plan multilatéral, on ne dispose pas de données agrégées retraçant la ventilation de l’effort français d’APD. Un indicateur de sélectivité géographique a été retenu sur les fonds financés par le programme 110 sur deux périmètres permettant d’évaluer la part destinée à l’Afrique subsaharienne et aux Pays les moins avancés. Ainsi en 2006, 51,2 % des ressources subventionnées (dons et éléments-don de prêts) des banques et fonds multilatéraux financés par le Minefi ont été affectés aux Pays les moins avancés et 53,6 % ont été consacrés à l’Afrique subsaharienne. L’année 2006 a également vu l’aboutissement des négociations de reconstitution du FEM-IV avec un engagement financier prévu de 3,1Mds$ pour la période 2007-2010 contre 3 Mds$ pour les 4 années précédentes. Le soutien français à l’instrument s’est également illustré par la nomination à sa tête de la française Monique Barbut. Sur le plan bilatéral, l’AFD, opérateur pivot de l’aide au développement, a fortement augmenté son activité de prêts, notamment les prêts souverains dont le montant a presque égalé celui des prêts non souverains et marque une évolution de 44%. L’Afrique sub-saharienne a bénéficié de 81% des subventions et de 45% du total des engagements (subventions, prêts concessionnels et aides budgétaires globales). Cette zone d’intervention reste donc comme la priorité de l’AFD, en conformité avec l’objectif poursuivi par les tutelles.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 110 Aide économique et financière au développement 13 -->
 
 Par ailleurs, l’aide budgétaire globale est aujourd’hui pleinement considérée comme un des instruments de l’aide française. Un bilan de ce dispositif est exposé ci-dessous. L’année 2006 a également été marquée par l’élaboration du deuxième Plan d’orientation stratégique de l’AFD, approuvé par son conseil de surveillance le 18 janvier 2007, et par la signature de la convention cadre entre l’Etat et l’AFD et des contrats d’objectifs entre l’Agence et les deux responsables des programmes 110 et 209. Une partie des crédits du programme est consacrée au renforcement des capacités des pays bénéficiaires de l’aide française dans le domaine du développement durable, en matière de gestion des finances publiques, de développement économique et d’intégration commerciale. Cette aide au renforcement des capacités passe notamment par des dons (en particulier via l’instrument FASEP-Etudes) pour l’aide à la réalisation de projets d’investissement faisant appel au savoir-faire et aux technologies françaises. En matière de traitement de la dette des pays pauvres, les principales négociations ont concerné le Cameroun et le Malawi dans le cadre de l’initiative Pays Pauvres Très Endettés (PPTE), l’Afghanistan en matière de réduction de dette et la Russie pour ce qui concerne le remboursement anticipé de l’ensemble de sa dette envers le club de Paris. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -229,7 +223,6 @@ Par ailleurs, l’aide budgétaire globale est aujourd’hui pleinement considé
 - INDICATEUR 4.4 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet étudié avec la participation d’au moins une entreprise française
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aide économique et financière au développement Programme n° 110 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -274,7 +267,6 @@ Par ailleurs, l’aide budgétaire globale est aujourd’hui pleinement considé
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement CRÉDITS DU PROGRAMME Programme n° 110 15 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -301,7 +293,6 @@ Par ailleurs, l’aide budgétaire globale est aujourd’hui pleinement considé
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aide économique et financière au développement Programme n° 110 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -319,7 +310,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement CRÉDITS DU PROGRAMME Programme n° 110 17 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -337,7 +327,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -372,7 +361,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement CRÉDITS DU PROGRAMME Programme n° 110 19 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -409,7 +397,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -433,7 +420,6 @@ Action n°02 (45,25%)
 Action n°03 (4,37%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 110 Aide économique et financière au développement 21 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -446,7 +432,6 @@ ACTION n° 02 : Aide économique et financière bilatérale
 ACTION n° 03 : Traitement de la dette des pays pauvres
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -485,7 +470,6 @@ L’indicateur présenté en 2005 n’intégrait que les prêts concessionnels d
 Comme l’illustre le tableau ci-dessus, les évolutions constatées en 2006 sont positives, avec une augmentation significative de la part des financements octroyée à l’Afrique subsaharienne et à la zone de solidarité prioritaire (ZSP) et une stabilisation de la part consacrée aux pays les moins avancés (PMA). Le tableau ci-dessous, qui détaille les évolutions par institution, permet d’apporter quelques explications. Ainsi, l’AID et le FAD, qui représentent ensemble plus de 80% des financements considérés, ont augmenté leurs engagements en 2006 par rapport à 2005 (respectivement +12% et +6%), accroissant ainsi mécaniquement la part des financements pour l’Afrique sub-saharienne, et ont par ailleurs davantage concentré leur soutien à cet ensemble géographique ainsi qu’à la ZSP. A l’inverse, la part des PMA a un peu diminué dans le cas de Banque mondiale du fait de l’octroi d’un prêt très important au Pakistan suite au tremblement de terre d’octobre 2005 et, pour la Banque interaméricaine de développement, à cause de la réduction des nouveaux engagements en faveur d’Haïti, pays pour lequel le décaissement des prêts accordés demeure parfois difficile.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 110 Aide économique et financière au développement 23 -->
 
 <!-- tableau id=p023-t176 pages=23 -->
 |  |  | Afrique subsaharienne | Pays les moins avancés | Zone de solidarité prioritaire |
@@ -531,7 +515,6 @@ La définition de cet indicateur a été précisée dans le cadre de la prépara
 Un bilan quantitatif et qualitatif des aides budgétaires globales 2006 fait apparaître la montée en puissance progressive de cet instrument, dont la nouvelle doctrine d’emploi a été définie en 2006. Ainsi, 71,1% (pour un objectif affiché de 69,2%) de l’aide budgétaire française s’inscrit désormais dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional. Sur 85 M€ d’autorisations d’engagement, 20 M€ ont été affectés à un programme à caractère régional (au profit du Programme économique régionale de l’UEMOA), 41M€ s’inscrivent dans le cadre d’une approche programme ou globale dans le sens de l’indicateur n° 9 de la Déclaration de Paris (4,5 M€ pour le Bénin, 14,5 M€ pour le Burkina Faso et 22 M€ pour le Mali). L’objectif est donc atteint voire légèrement dépassé. Pour maintenir ce niveau élevé et progresser encore dans l’emploi de cet outil, un groupe de travail composé de la DGTPE, de la DGCID et de l’AFD a présenté au co-secrétariat du CICID une nouvelle doctrine d’emploi des ABG. Après leur approbation par le co-secrétariat du CICID, ces travaux ont été présentés lors du conseil de surveillance de l’AFD du 29 mars 2007. Ce document permet notamment de préciser la définition et le périmètre des aides budgétaires globales de stabilisation macroéconomique (ABG-SM), dans une logique de court terme, d’une part, et des aides budgétaires globales pluriannuelles appuyant les stratégies de croissance et de réduction de la pauvreté (ABG-RP), d’autre part. OBJECTIF n° 3 : Assurer une gestion efficace et rigoureuse des crédits octroyés à l’aide au développement (du point de vue du citoyen et du contribuable)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p024-t380 pages=24 -->
 - **Titre** : INDICATEUR 3.1 : Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat.
@@ -568,7 +551,6 @@ L’indicateur de la Banque mondiale prend en compte les données tous guichets 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 110 Aide économique et financière au développement 25 -->
 
 Commentaires techniques :
 
@@ -591,7 +573,6 @@ L’indicateur 3-2 poursuit sa progression et atteint en 2006 les records histor
 Les résultats de 2006 (indicateur 3-3) sont légèrement inférieurs aux prévisions en raison principalement des résultats de l’AID par rapport aux autres guichets. L’AID est intervenue en effet massivement en Afrique, sur des projets particulièrement risqués, ce qui accroit la difficulté de supervision.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 4 : Promouvoir l’expertise française dans le domaine du développement durable et de la gouvernance économique et financière (du point de vue du citoyen et du contribuable)
 
@@ -636,12 +617,10 @@ L'indicateur ressources propres ADETEF/ dotation budgétaire s'établit en 2006 
 Les résultats obtenus mettent en évidence les bonnes performances de l’expertise française dans les actions de développement menées en 2006. Ainsi, le nombre de jours consacrés à l’assistance technique au regard des crédits budgétaires reçus par l’ADETEF s’élève à 2 253 pour l’année 2006, chiffre supérieur à sa cible et en progression de 24 % par rapport à 2005. Par ailleurs, le ratio entre ressources propres et crédits budgétaires est supérieur aux prévisions. Ces résultats traduisent l’accroissement des projets menés sur financement des bailleurs de fonds internationaux (jumelages, appels d'offres). Les indicateurs 4-3 et 4-4 (fondus à partir du PAP 2007), rendent compte de la part des études soutenues par le FASEP qui débouchent sur des projets et de la part de ces projets dont la réalisation s'est faite avec la participation d’au moins une entreprise.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 110 Aide économique et financière au développement 27 -->
 
 Pour l’année 2006, l’indicateur s’établit à un niveau estimé à 19% pour le premier sous-indicateur et 82% pour le second. Ce résultat doit s’apprécier dans une perspective de moyen terme, et ne peut être interprété comme une tendance à la dégradation de la performance. Il est, à ce stade, plutôt dans la ligne des cibles envisagées. A cet égard il convient de tenir compte des aléas inhérents au caractère très amont des études, à l’évolution de l'environnement des pays d'intervention et à la très forte compétition internationale. Ces éléments constituent autant de facteurs exogènes dont l'évolution ne peut être maîtrisée par les acteurs français du programme, ce qui explique une certaine volatilité des résultats annuels. La nature du FASEP-études justifie de prendre une cible relativement lointaine car il convient de tenir compte du délai parfois long entre les études de faisabilité et la réalisation effective des projets d'investissement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -681,7 +660,6 @@ Pour l’année 2006, l’indicateur s’établit à un niveau estimé à 19% po
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 29 -->
 
 ## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -746,7 +724,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -791,7 +768,6 @@ S’agissant des autorisations d’engagement, le tableau ci-dessus fait ressort
 L'AID, guichet concessionnel de la Banque Mondiale, est reconstitué tous les trois ans afin d'octroyer des dons et des prêts à très faibles taux aux pays en développement les plus pauvres. La 14ème reconstitution a eu lieu en 2006, aux termes de laquelle la France s’est engagée à verser 1 073 M€ sur la période 2006-2008. Un premier versement de 363 187 630 € a été effectué en 2006.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 31 -->
 
 <!-- tableau id=p031-t135 pages=31 -->
 - **Titre** : FMI – bonification FRPC
@@ -845,7 +821,6 @@ Dans le prolongement des conclusions du Sommet du G8 de Gleneagles en 2005, l’
 En 2006, la France a versé au Fonds asiatique de développement la seconde (30 448 002 € en CP) des quatre annuités prévues lors de la 8° reconstitution de ce fonds. 3 - Contribution aux fonds sectoriels
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p032-t161 pages=32 -->
 - **Titre** : AGRICULTURE ET DEVELOPPEMENT RURAL Fonds international de développement agricole (FIDA)
@@ -899,7 +874,6 @@ La France s’est engagée juridiquement le 10 février 2006 à poursuivre sa co
 Au Sommet d’Evian en 2003, le G8 est convenu avec les dirigeants du Nouveau Partenariat pour le développement de l’Afrique (NEPAD) d’élargir leurs relations et d’adopter une approche commune qui joue le rôle de catalyseur du développement. C’est l’objet de la création du Forum pour le partenariat avec l’Afrique (FPA). Pour donner plus de force au processus, le FPA a été doté d’une unité de soutien implantée au siège de l’OCDE à Paris. La décision a été prise à l'automne 2006 de s'engager sur 3 ans en faveur de cette unité pour un montant global de 300 000 €. Un premier versement de 100 000 € a été effectué en 2006.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 33 -->
 
 <!-- tableau id=p033-t161 pages=33 -->
 - **Titre** : SANTE Fonds de lutte poliomyélite
@@ -948,7 +922,6 @@ L'engagement de 40 M€  au titre du fonds NDEP, qui concerne le seul volet nucl
 Le fonds du sarcophage de Tchernobyl, géré par la Banque européenne pour la reconstruction et le développement (BERD), a été reconstitué en mai 2005 afin de pouvoir conclure le contrat pour la construction du nouveau sarcophage. La France a annoncé qu’elle contribuerait à hauteur de 10,7 M€. 4,5 M€ de CP étaient inscrits en LFI 2006. Les négociations relatives au contrat de mise en œuvre du projet financé par le fonds CSF ont pris du retard, ce qui retarde d'autant le versement de notre contribution. Fonds Doha
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p034-t117 pages=34 -->
 |  | AE | CP |
@@ -1013,7 +986,6 @@ La reconstitution du fonds multilatéral du Protocole de Montréal pour la péri
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 35 -->
 
 La France a tenu son engagement de participer à l’augmentation de capital de la Banque africaine de développement à hauteur de 24,50 M€ sur 8 ans, dont les 3 065 086 € de 2006 constituent le dernier versement. Société interaméricaine d'investissement (SII)
 
@@ -1071,7 +1043,6 @@ En 2006, la France a payé, pour un montant total de 1,097 M€, les annuités 2
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Estimée en PLF 2006 à 21,5 M€, la rémunération de l’AFD s’est finalement élevée à 31,318 M€. Cela est dû à l'activité supplémentaire constatée sur les C2D et au paiement en 2006 de l'écart constaté entre le niveau d'activité estimé et réel de l'AFD en 2005. Évaluation des opérations relevant de l'AFD
 
@@ -1116,7 +1087,6 @@ Chaque dossier soumis au Comité interministériel d'examen des projets pour un 
 Au cours des dernières années, les modes d’intervention de l’ADETEF, opérateur de la coopération technique internationale du MINEFI, se sont sensiblement diversifiés. La dotation budgétaire annuelle, qui est restée au même niveau de 4,55 M€, lui permet de financer des missions d’experts à l’étranger, d’accueillir des visites d’études de délégation étrangères et de couvrir une partie des salaires et des frais de fonctionnement du siège et de ses antennes à l’étranger. En 2006, ce sont plus de 3 000 journées qui ont ainsi été consacrées à des actions de coopération bilatérale.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
 <!-- tableau id=p037-t150 pages=37 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1170,7 +1140,6 @@ Le montant des AE ouvertes correspond à la reconstitution des autorisations d�
 Le montant des aides budgétaires programmées en 2006, soit 85 M€, a été pris en charge à hauteur de 25 M€ par une mobilisation de moyens propres de l’AFD. Cette opération a concerné le paiement de l'aide pour l'UEMOA (20 M€) et de Haïti (3 M€). Par ailleurs, un transfert de 2 M€ a été effectué pour financer l’aide apportée aux Territoires Autonomes Palestiniens. Le solde (60 M€) n’a été engagé qu’à hauteur de 59 M€. La consommation de CP a suivi une diminution corrélative. 2 - Coopération technique et ingénierie FASEP-études
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p038-t224 pages=38 -->
 |  | AE | CP |
@@ -1215,7 +1184,6 @@ Un versement de 5 M€ a été effectué au profit de l’Institut Pasteur de Mo
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1259,7 +1227,6 @@ Les AE correspondant à la première reconstitution (11 millions $US, soit 8,5 M
 Les négociations sur la prochaine reconstitution du fonds fiduciaire ont pris du retard. Les AE correspondant à la quote-part de la France, demandées dans le cadre du PLF 2006, n’ont pu être engagées. Les négociations devraient aboutir au cours du mois de juin 2007.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -1285,7 +1252,6 @@ Les négociations sur la prochaine reconstitution du fonds fiduciaire ont pris d
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement OPÉRATEURS Programme n° 110 41 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1322,7 +1288,6 @@ Au cours de l’année 2006, l’ADETEF a connu une forte progression de son act
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p042-t241 pages=42 -->
 - **Titre** : RESSOURCES DE L’OPÉRATEUR
@@ -1360,7 +1325,6 @@ Au cours de l’année 2006, l’ADETEF a connu une forte progression de son act
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement ANALYSE DES COÛTS Programme n° 110 43 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1436,7 +1400,6 @@ DEVELOPPEMENT DES ENTREPRISES
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 ANALYSE DES COÛTS PLR 2006 -->
 
 ## DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -1482,7 +1445,6 @@ Le programme « Aide économique et financière au développement » supporte la
 - 1,95 % sur l’action « Traitement de la dette des pays pauvres ». La masse salariale provenant du programme « développement des entreprises » représente 4,91% de celle des agents de la DGTPE affectés en administration centrale.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 Aide économique et financière au développement ANALYSE DES COÛTS Programme n° 110 45 -->
 
 Par ailleurs, les agents rattachés au programme « Stratégie économique et financière et réforme de l’État », bénéficient du soutien du programme « Conduite et pilotage des politiques économique, financière et industrielle », selon les modalités présentées dans le fascicule de la mission « Gestion et contrôle des finances publiques ». Le déversement provenant de l’activité soutien du programme « Conduite et pilotage des politiques économique, financière et industrielle » a été réparti entre les actions du programme au prorata des effectifs de chaque direction concourant à chacune de ces actions, tel que constaté en gestion 2006 et selon la méthode décrite supra pour la ventilation des crédits relatifs aux moyens de gestion, au prorata des ETPT, à savoir 6,39% des dépenses du programme «Conduite et pilotage des politiques économiques et financières et industrielles » déversées dans le programme « Stratégie économique et financière » à hauteur de :
 
@@ -1495,7 +1457,6 @@ Par ailleurs, les agents rattachés au programme « Stratégie économique et fi
 L’analyse des écarts et des résultats des opérations de déversement correspondant au programme « Conduite et pilotage des politiques économiques, financières et industrielles » est détaillée dans le fascicule de la mission « Gestion et contrôle des finances publiques ». Afin de mieux rendre compte de la réalité de l’activité du programme, il a été décidé de procéder au déversement des ressources du programme « Développement des entreprises » qui contribuent à la mise en œuvre de l’action « aide économique et financière bilatérale » du programme. Compte tenu de cet aménagement, la ventilation des déversements des services de la DGTPE sur les actions des différents programmes auxquels ils participent est proche de celle identifiée au PAP, le décompte du temps passé des agents en gestion 2006 faisant ressortir des résultats conforme aux prévisions.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 ANALYSE DES COÛTS PLR 2006 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1530,7 +1491,6 @@ Les charges comptabilisées en coûts complets englobent :
 - en coûts complets des charges de soutien déversées sur le programme, identifiées et présentées dans l’analyse des coûts du programme « Conduite et pilotage des politiques économique, financière et industrielle ».
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement Programme n° 209 49 -->
 
 ## PROGRAMME 209
 
@@ -1549,7 +1509,6 @@ Les charges comptabilisées en coûts complets englobent :
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Solidarité à l’égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1578,7 +1537,6 @@ Au total, trente documents-cadres de partenariat sont à présent en vigueur.
 Dans ces pays, l’aide au développement culturel comme notre politique de soutien au français (souvent langue d’enseignement) sont des éléments essentiels de notre politique d’aide au développement. Nos actions dans le domaine culturel s’articulent autour d’un soutien à la création et d’un appui à la diffusion internationale des œuvres des créateurs des pays du Sud et passent par l’organisation de grands rendez-vous internationaux (Rencontres chorégraphiques de l’Afrique et de l’Océan indien, exposition « Africa remix », rencontre « Maintenant l’Afrique »…).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 209 Solidarité à l’égard des pays en développement 51 -->
 
 ## - La coopération culturelle, universitaire, technique et scientifique avec les pays émergents se conçoit à la fois comme une réponse aux besoins de systèmes locaux de plus en plus sophistiqués et comme une condition essentielle du succès des intérêts français, notamment économiques.
 
@@ -1601,7 +1559,6 @@ Un tiers des crédits du programme a été consacré au FED (le montant de la d�
 - La solidarité de la France envers les populations touchées par les crises, à travers deux mécanismes : l’aide humanitaire d’urgence (notamment par le biais du fonds d’urgence humanitaire) et les aides à la sortie de crise.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Solidarité à l’égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 L’année 2006 a été marquée par le conflit de l’été au Liban qui a bouleversé les équilibres financiers et les priorités de notre action. Aux crédits de coopération programmés en début d’année, se sont ajoutés 11 M€ d’aide d’urgence imputés sur l’action 6 du programme.
 
@@ -1630,7 +1587,6 @@ En 2006, les relations nouvelles entre les ministères de tutelle et l’Agence 
 nombre de projets bénéficiant de la meilleure note possible / nombre de projets éligibles à la notation
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 209 Solidarité à l’égard des pays en développement 53 -->
 
 ## OBJECTIF 4 : Faire valoir les thèses françaises en matière de développement durable et de biens publics mondiaux au sein des organisations et des conférences internationales
 
@@ -1641,7 +1597,6 @@ nombre de projets bénéficiant de la meilleure note possible / nombre de projet
 - INDICATEUR 5.1 : Ratio d’efficience du réseau de coopération et d’action culturelle
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1684,7 +1639,6 @@ nombre de projets bénéficiant de la meilleure note possible / nombre de projet
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 55 -->
 
 <!-- tableau id=p055-t134 pages=55 -->
 |  | Titre 2 | Autres titres | Total |
@@ -1695,7 +1649,6 @@ nombre de projets bénéficiant de la meilleure note possible / nombre de projet
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1728,7 +1681,6 @@ nombre de projets bénéficiant de la meilleure note possible / nombre de projet
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 57 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1749,7 +1701,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1770,7 +1721,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1811,7 +1761,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1862,7 +1811,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 61 -->
 
 <!-- tableau id=p061-t137 pages=61 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -1873,7 +1821,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1893,7 +1840,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 209 Solidarité à l’égard des pays en développement 63 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1926,7 +1872,6 @@ Action n°05 (45,19%)
 Action n°06 (3,43%)
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Solidarité à l’égard des pays en développement Programme n° 209 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1963,7 +1908,6 @@ Dans le réseau, les services de coopération et d’action culturelle (SCAC) so
 L’Agence française de développement (AFD) participe à la mise en œuvre de l’aide-projet avec ses agences locales ou régionales et conformément aux conclusions du CICID. La réforme de la coopération, définie par le CICID du 20 juillet 2004, a été précisée et complétée par le CICID du 18 mai 2005. Elle s’inscrit dans la perspective de l’augmentation de notre APD. Elle recentre le MAE sur le pilotage stratégique de l’APD et confie de nouvelles tâches opérationnelles à l’AFD. Le CICID a élargi la compétence opérationnelle de l’AFD dans la ZSP. Elle s’étend désormais aux secteurs suivants : agriculture et développement rural ; santé et éducation de base ; formation professionnelle ; environnement ; secteur privé ; infrastructures et développement urbain.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 209 Solidarité à l’égard des pays en développement 65 -->
 
 La réforme permet ainsi au MAE de conforter son rôle d’animation et la coordination du dispositif français de coopération.
 
@@ -1994,7 +1938,6 @@ ACTION n° 05 : Participation aux débats sur les enjeux globaux et aux disposit
 ACTION n° 06 : Aide aux populations touchées par les crises
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2032,7 +1975,6 @@ ACTION n° 06 : Aide aux populations touchées par les crises
 Commentaires techniques : Indicateur non disponible en 2006 et abandonné dans le PAP 2007.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 67 -->
 
 <!-- tableau id=p067-t154 pages=67 -->
 - **Titre** : INDICATEUR 1.3 : Amélioration de l’accès à l’éducation de base
@@ -2060,7 +2002,6 @@ Les chiffres définitifs pour 2005 ne sont pas disponibles au moment de la réal
 S’agissant de l’indicateur 1-1, la proportion en « réalisé 2005 », de l'aide bilatérale gérée par le ministère des Affaires (MAE) dirigée vers les zones concernées (Afrique sub-saharienne, PMA et ZSP) est inférieure à la prévision, qui était respectivement de 50%, 44,5% et 66%. Elle est également en baisse par rapport à 2004. Cette diminution est due notamment à la mise en œuvre des décisions de 2004 et 2005 du CICID, visant au transfert de compétences du ministère des Affaires étrangères vers l’Agence française de développement (AFD), et qui a commencé à se traduire en 2005 par un transfert de projets et d'assistance technique induisant un certain ralentissement dans les décaissements. En outre, en 2005, une partie de l'aide humanitaire a été acheminée vers les pays touchés par le tsunami. Enfin, notre aide transitant par les canaux multilatéraux a connu une croissance sensible qui profite indirectement aux trois catégories de pays concernés et en particulier à l'Afrique sub-saharienne (Fonds mondial sida par exemple). L'objectif du Millénaire n°2 prévoit une scolarité complète pour tous les enfants d'une classe d'âge. Il peut être mesuré par le taux d'accès d’une génération en dernière année du cycle primaire. Cet objectif est inscrit dans les plans nationaux d'éducation. Les cinq pays référencés, dont une majorité figurait il y a peu parmi les plus en retard en matière d’accès à l’école, constatent une hausse significative du taux d'accès en dernière année du cycle. Cette progression est due directement (financement) et indirectement (mobilisation) à l'effort particulier réalisé par la communauté internationale sur ces pays. L’investissement de la France, depuis 2001, dans la structuration de l’initiative de mise en œuvre accélérée des objectifs d’éducation pour tous (« fast track initiative ») a donc porté ses fruits, notamment en ce qui concerne l’amélioration de la qualité des politiques sectorielles suivies dans les pays, ainsi que la création de canaux de financements  multibailleurs plus efficaces.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 2 : Contribuer à la gouvernance démocratique et à la consolidation de l’État de droit (du point de vue du citoyen)
 
@@ -2097,7 +2038,6 @@ A partir de 2007, cet indicateur affichera des valeurs inférieures aux valeurs 
 2) La délégation à l’action extérieure des collectivités locales (DAECL) cofinance des projets entre des collectivités territoriales françaises et des collectivités territoriales dans différents pays dans le monde et cela à hauteur de 93 % du budget de la Délégation, le reste, soit 7 %, concerne des subventions aux associations d’élus et aux rencontres de la coopération décentralisée. Il est à noter que le résultat constaté en exécution 2006 (93 %) est très sensiblement identique à la prévision effectuée dans le PAP 2006.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 69 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -2144,7 +2084,6 @@ Entre 2004 et 2006, le périmètre pour la prise en compte des filières a évol
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Commentaires techniques : Par « réinscrits », on entend  le nombre d’étudiants différents, un étudiant pouvant souscrire plusieurs inscriptions dans une année. Ce sous-indicateur n’a pas été repris dans le PAP 2007.
 
@@ -2178,7 +2117,6 @@ Commentaires techniques : Les données 2004 correspondent au nombre consolidé d
 Les données 2004 et 2005 ne peuvent être comparées puisque le diplôme de Licence anciennement comptabilisé en 2ème cycle fait désormais partie du niveau L. En effet, dès l’année 2005, le système L (Licence, Bac+3) M (Master, Bac+5) D (Doctorat, Bac+8) a succédé au système des 1er (Deug, Bac + 2), 2ème (Licence et Maîtrise, Bac + 3 et + 4) et 3ème cycles (Dea/Dess et Doctorat, Bac +5 et +8). Les données 2005 et suivantes ne comportent que les étudiants inscrits en cursus M (Master) et D (Doctorat) dans les universités. La prise en compte de ce périmètre pour l’année 2004 (effectifs des étudiants étrangers dans les cycles Master et Doctorat des universités) aurait donné un chiffre de 102 357 étudiants au lieu de 185 475 et de 12 286 pour les pays émergents contre 18 568.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 71 -->
 
 Les données pour 2006 devraient être connues au mois de juin 2007.
 
@@ -2201,7 +2139,6 @@ A l’avenir, la collecte de données s’effectuera à périmètre constant (Li
 Les bons résultats constatés reflètent également la forte mobilisation des agents de notre réseau culturel et linguistique. Ces efforts portent d’une part, sur la formation des enseignants de ces sections et d’autre part, sur les négociations avec les autorités éducatives des pays concernés Les filières bilingues universitaires (indicateur 3-2) soutenues par l’AUF se font en concertation avec les postes diplomatiques afin d’éviter les doublons, pour l’essentiel en Asie du Sud-Est et en Europe centrale et orientale. Cette démultiplication des moyens mis en œuvre au nom de la francophonie est un levier puissant pour la promotion de l’enseignement supérieur français et l’attractivité de notre pays. Les établissements culturels illustrent également la performance des programmes du MAE en faveur de la formation des ressortissants de pays bénéficiant de l’APD. L’augmentation sensible des effectifs (indicateur 3-3) constatée entre les prévisions (130 218) et les chiffres réalisés (146 037) en 2006 est principalement due à la nouvelle stratégie en faveur du développement de l’enseignement du français auprès des élites universitaires des pays d’Afrique subsaharienne et du Maghreb (nouveau marketing, plan d’action pour le français). Ces très bonnes réalisations laissent à penser que la prévision de 135 000 pour 2007 sera largement dépassée. Les certifications permettent de valider par un diplôme national du ministère de l’Education nationale des compétences en français langue étrangère, selon l’échelle du Cadre européen commun de référence pour les langues. Elles impliquent les centres d’examen dans une démarche qualité. Surtout, ces diplômes constituent un élément de motivation pour les apprenants. Ce sont enfin des outils de politique éducative et linguistique lisibles et reconnus qui représentent un point d'appui important à nos partenariats avec les autorités éducatives étrangères en charge de l’enseignement du français.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 La politique mise en place depuis 2001 pour renforcer l’attractivité de la France dans les disciplines (économie, gestion, sciences) et les niveaux (Master et Doctorat) retenus comme prioritaires ont concouru aux résultats affichés (indicateur 3-5). Les principales mesures engagées sont l’augmentation du nombre des bourses octroyées dans les niveaux et filières prioritaires, la mise en place de programmes d’excellence (Bourses Major, Eiffel et Eiffel doctorat), la création de collèges doctoraux avec le Brésil, le Chili et la Chine, la mise en place d’un guichet unique (le Centre pour les Etudes en France) dès 2005 dans cinq pays, afin de conseiller et orienter les étudiants souhaitant poursuivre leurs études supérieures en France, l’ouverture de vitrines d’excellence de l’enseignement supérieur français à l’étranger.
 
@@ -2233,7 +2170,6 @@ Commentaires techniques : Les données 2006 fournies par le Comité d’aide au 
 Données non disponibles en 2006. Indicateur écarté du PAP 2007
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 73 -->
 
 ## OBJECTIF n° 5 : Assurer un service culturel et de coopération de qualité (du point de vue du contribuable)
 
@@ -2254,7 +2190,6 @@ Les données relatives au cofinancement sont non disponibles. Commentaires techn
 Il ne peut, pour l’instant, être procédé à une analyse des résultats (Cf. commentaires techniques)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2285,7 +2220,6 @@ Il ne peut, pour l’instant, être procédé à une analyse des résultats (Cf.
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 75 -->
 
 <!-- tableau id=p075-t131 pages=75 -->
 - **Titre** : CONSOMMATION
@@ -2331,7 +2265,6 @@ Il ne peut, pour l’instant, être procédé à une analyse des résultats (Cf.
 La consommation du plafond d'emploi ministériel s'est élevée à 16 664 ETPT en moyenne annuelle, soit 99,67% du plafond voté par le Parlement (16 720 ETP).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Le rythme de consommation du plafond d'emploi montre d'une part, un pic au début de l'été (lié aux tuilages au moment du mouvement annuel), d'autre part une consommation moyenne en fin d'année 2006 nettement inférieure à celle du début de l'année 2006. Ce rythme de consommation permet d'aborder les engagements de l'année 2007 dans de bonnes conditions.
 
@@ -2352,7 +2285,6 @@ Bien que le périmètre budgétaire du titre 2 ait été correctement défini au
 -G1 - Titulaires et CDI à l’administration centrale : 56 312 €
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 77 -->
 
 -G2 - Titulaires et CDI à l’étranger : 118 833 €
 
@@ -2389,7 +2321,6 @@ En conséquence, et du fait également de l'anticipation de transferts d'assista
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## ÉLÉMENTS SALARIAUX
 
@@ -2422,7 +2353,6 @@ Les mesures d’accompagnement financier de la fusion des corps de catégorie C 
 Le montant de la contribution du programme 209 au compte d’affectation spéciale des pensions s’élève à 21 633 722 €.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 79 -->
 
 <!-- tableau id=p079-t151 pages=79 -->
 - **Titre** : Le montant des prestations sociales s’élève à 4 025 184 €, dont 3 947 492 € consacrés à des dépenses d’administration centrale qui se répartissent comme suit :
@@ -2466,7 +2396,6 @@ Observations : La restitution des consommations d’AE en 2006 dont dispose le m
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p080-t170 pages=80 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2495,7 +2424,6 @@ Observations : La restitution des consommations d’AE en 2006 dont dispose le m
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 81 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2532,7 +2460,6 @@ Sur cette action il a été consommé en centrale :
 - 1 378 837 € (AE=CP), attribués aux frais de mission. Il a été consommé 2 613 195 (AE=CP) sur les crédits déconcentrés dans les services de coopération et d’action culturelle (SCAC). A ce jour, il n’est pas possible de donner un détail des consommations des SCAC compte tenu des informations peu fiable des restitutions de consommation. Une subvention de fonctionnement d’un montant de 477 705 € (AE=CP) a été versée au GIP/FCI pour charge de service public. Les écarts avec les prévisions s’expliquent principalement par le fait que, en gestion, du fait de l’existence d’un seul compte PCE « transport » se trouvant dans l’action 1, les dépenses relatives aux « frais de voyage pour installation, les indemnités de changement de résidence (ICR), les frais de voyage pour congés annuels, ainsi que pour ruptures d’établissement des assistants techniques (AT) et personnels expatriés des alliances françaises et leurs ayants-droits », ont été regroupées dans cette dernière action, alors que, dans le PAP, elles avaient été réparties entre chacune des actions politiques.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p082-t150 pages=82 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2579,7 +2506,6 @@ Des subventions à hauteur de 1 176 511 € (AE=CP), initialement prévues à ha
 Sur l’action 2, ont été principalement imputées les dotations pour fonctionnement des EAF culturels, pour un montant total de 23 641 750 € (AE=CP), auxquelles se sont ajoutées les subventions de fonctionnement à l’AFAA, devenue en cours d’année CulturesFrance, pour un montant de 6 978 247 € (AE=CP). S’agissant de ces dernières, l’imputation de cette dépense en « dépenses de fonctionnement autres que celles de personnel » constitue une erreur, ce qui explique l’absence de consommation 2006 sur la ligne « subventions pour charges de service public » de cette action. 4 320 804 € en AE et 4 320 452 € en CP ont été mis en œuvre par les SCAC sur crédits déconcentrés. Les écarts avec les prévisions s’expliquent comme suit :
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 83 -->
 
 -en raison de contraintes techniques liées à l’existence d’un seul compte de liaison de titre 3 pour la dotation des Etablissements à Autonomie Financière (EAF) culturels, les crédits d’intervention destinés aux activités des EAF culturels, fléchés sur le titre 6 dans le PAP, ont été imputés en gestion sur le titre 3 à hauteur de 5 809 199 € au titre des Autorisations d’Engagement et de 5 809 551 € au titre des Crédits de Paiement.
 
@@ -2614,7 +2540,6 @@ Selon les données à la disposition du ministère des affaires étrangères, le
 - des actions d’appui au développement de l’enseignement du français dans les réseaux éducatifs nationaux pour 13,3 M€ (2,40 M€ en AE et 4,45 M€ en CP pour FSP - projets anciens - et 8,8 M€ en AE=CP pour le hors FSP).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Ont également été financés sur cette action des projets d’appui aux cultures du Sud (11,5 M€ en AE en 2006 pour un projet FSP nouveau et 27,6 M€ en AE et 25,2 M€ en CP au titre de l’action culturelle et artistique), ainsi que des programmes destinés à moderniser et démocratiser les systèmes médiatiques et préserver les patrimoines audiovisuels à hauteur de 14,94 M€ en AE et 12,8 M€ en CP, dont 1,527 M€ (AE=CP) pour le Centre National de la Cinématographie/fonds Sud, 450 000 € (AE=CP) pour le Bureau Export de la Musique, 585 000 € (AE=CP) pour UniFrance Film International, auxquels doivent s’ajouter les financements des SCAC sur crédits déconcentrés. Les écarts avec les prévisions se justifient par :
 
@@ -2647,7 +2572,6 @@ Ont également été financés sur cette action des projets d’appui aux cultur
 Les centres de recherche à l’étranger ont bénéficié d’une dotation de 6 017 640 M€ au titre des dépenses de fonctionnement  et l’opérateur EDUFRANCE d’une subvention de 1 244 346 € (AE=CP), dont 144 000 € proviennent d’une fongibilité opérée entre le titre 6 et le titre 3. Les écarts constatés s’expliquent également par le fait que dans le PAP 2006, les crédits relatifs aux frais de voyage pour installation, indemnités de changement de résidence, frais de voyage pour congés annuels, ainsi que pour ruptures d’établissement des assistants techniques (AT) et personnels expatriés des Alliances Françaises et de leurs ayants-droit, étaient répartis dans chaque action concernée par la politique menée par ces personnels. Du fait de la localisation dans l’action 1 du seul compte PCE « transport », ces frais ont ensuite été regroupés en gestion dans cette dernière action, à hauteur de 991 349 € (AE=CP), pour les crédits concernant l’action 3.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 85 -->
 
 <!-- tableau id=p085-t150 pages=85 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2689,7 +2613,6 @@ Enfin, sur l’action 3, il y a eu une sous-consommation de 150 554 € et des r
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Une subvention de 600 000 €  été versée à l’Association des volontaires du progrès (AFVP) pour la seconde phase de son plan de restructuration conformément au contrat d’objectif et de moyens signé en 2006 avec cette association de volontariat. Les écarts s’expliquent par le fait que, dans le PAP, les crédits relatifs aux frais de voyage pour installation, indemnités de changement de résidence, frais de voyage pour congés annuels, ainsi que pour ruptures d’établissement des assistants techniques (AT) et personnels expatriés des Alliances Françaises et de leurs ayants-droit étaient répartis dans chaque action concernée par la politique menée par ces personnels. En gestion, du fait de la localisation dans l’action 1 du seul compte PCE « transport », ces crédits ont été regroupés dans cette dernière action, à hauteur, pour l’action 4, de 6 966 634 € au titre des AE et de 6 344 207 € au titre des CP. L’écart entre ces crédits et ceux prévus est du à une sous-évaluation initiale de la consommation des indemnités sur les changements de résidence, alors que cette action compte le plus grand nombre d’assistants techniques.
 
@@ -2731,7 +2654,6 @@ En raison d’une erreur, 14 850 000 € (AE=CP) relatifs à des projets FSP ont
 Il y a eu une sous-consommation de 565 559 € (CP) de l’action 4 et des remontées de fonds libres pour un montant de 2 669 356 € (CP).
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 87 -->
 
 Les crédits de l’action 4 ont également été abondés de 7 957 494 € (AE=CP), provenant d’un redéploiement du reliquat des crédits du FED (action 5).
 
@@ -2774,7 +2696,6 @@ Les crédits sur cette action ont été utilisés de la façon suivante :
 -le transfert, par fongibilité, de 27 794 384 € de crédits de l’action 5 vers les actions 4 (18,794 M€) et 6 (9M€).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p088-t147 pages=88 -->
 - **Titre** : ACTION n° 06 : Aide aux populations touchées par les crises
@@ -2816,7 +2737,6 @@ Les crédits ont été utilisés comme suit :
 -2,1 M€ (AE=CP) ont été mobilisés pour de l’aide alimentaire d’urgence. Les crédits de cette action ont, par fongibilité, été abondés de 9 M€ provenant du reliquat de crédits initialement dédiés au FED (action 5).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 89 -->
 
 # OPÉRATEURS
 
@@ -2857,7 +2777,6 @@ Les crédits ont été utilisés comme suit :
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP. Commentaire concernant l’AFVP : Les données ne concernent que les salariés de droit français. Les 55,3 emplois en réalisation 2006 se répartissent en 51,5 emplois permanents (siège + terrain) rémunérés par l’opérateur et en 3,8 autres emplois correspondant à des emplois rémunérés par l’opérateur pour des prestations de services (fonction opérateurs de projet qui est appelée à disparaître).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2006 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2908,7 +2827,6 @@ Commentaire : L’écart constaté en matière de dépenses de personnel résult
 Commentaire : L’effectif d’ETPT rémunérés est réalisé. Il convient néanmoins de souligner que les emplois ont été pourvus sur la base d’une rémunération moyenne significativement plus faible qu’envisagée lors de la prévision. Les autres emplois correspondent aux personnels mis à disposition sur l’exercice, comptabilisés en temps plein lors de la prévision.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 91 -->
 
 ## EGIDE - CENTRE FRANÇAIS POUR L’ACCUEIL ET LES ÉCHANGES INTERNATIONAUX
 
@@ -2945,7 +2863,6 @@ Commentaires : EGIDE ne reçoit pas de subvention de l’Etat mais perçoit des 
 Commentaires : Personnel :            Réintégration des charges du compte 63 (+638 k€) et charges supplémentaires (+276 k€). Fonctionnement :   Economie (-185 k€) réalisée sur les charges d’amortissement. Investissement :     Les prévisions d’investissement sont entièrement réalisées. L’écart (+36 k€) correspond à la mise en place d’un nouveau logiciel.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p092-t141 pages=92 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2957,7 +2874,6 @@ Commentaires : Personnel :            Réintégration des charges du compte 63 (
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement ANALYSE DES COÛTS Programme n° 209 93 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3026,7 +2942,6 @@ Aide aux populations touchées par les crises
 Aide aux populations touchées par les crises
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p094-t147 pages=94 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3063,7 +2978,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Les mêmes règles de déversement ont été appliquées sur la LFI et son exécution. Le programme « Solidarité à l’égard des pays en développement » comprend une action de support à l’ensemble de ses actions. Il s’agit de l’action « Animation et coordination de l’aide au développement ». Sa dimension transversale est décrite dans la partie « présentation des actions ». Cette action support a été ventilée sur les actions politiques du programme en fonction de la part relative du poids budgétaire de chaque action. Ainsi, sur environ 154,8 M€ de l’action « Animation et coordination de l’aide au développement », 83,3 M€ sont notamment ventilés sur l’action « Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement » et 45 M€  sur l’action « Aide en faveur du développement durable et lutte contre la pauvreté et les inégalités».
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement ANALYSE DES COÛTS Programme n° 209 95 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -3104,7 +3018,6 @@ Les mêmes règles de déversement ont été appliquées en LFI et en exécution
 -Les dépenses relatives au réseau de communication, au chiffre et à l’informatique sont réparties au prorata des dépenses estimées des programmes puis, au sein de ces programmes d’une part, et pour la partie non ventilée d’autre part, en fonction des ETP de chaque action.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2006 -->
 
 -Celles consacrées à la gestion des ressources humaines et à la formation sont ventilées sur toutes les actions politiques au prorata des ETP.
 
@@ -3115,7 +3028,6 @@ Les mêmes règles de déversement ont été appliquées en LFI et en exécution
 Les dépenses par action, notamment leur lien avec l’activité et la performance, font l’objet de commentaires détaillés dans la partie JPE du présent document. On note une hausse de 17,5 M€ de la dépense complète du programme en exécution budgétaire par rapport à la LFI. Cet écart entre la prévision et l’exécution 2006 du programme est notamment lié, en plus des explications déjà fournies dans la partie ci-dessus (dépenses exécutées du programme), au déversement externe reçu du programme « Action de la France en Europe et dans le monde » qui est passé de 259,25 M€ en LFI à 241,5 M€ en exécution complète, soit une baisse de 17,75 M€. Cette baisse du déversement externe est mécanique, les clefs de répartition étant restées figées. En effet, les dépenses exécutées en 2006 à repartir émanant du programme « Action de la France en Europe et dans le monde », action « Coordination de l’action diplomatique » et action « Soutien », sont inférieures aux crédits votés en LFI, générant ainsi des variations dans les déversements. Ce déversement passe ainsi de 101,4 M€ en LFI à 78,6 M€ en exécution pour l’action « Coordination de l’action diplomatique » et de 157,8 M€ en LFI à 162,8 M€ en exécution pour l’action « Soutien », soit une diminution globale de 259,2 M€ à 241,4 M€.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement ANALYSE DES COÛTS Programme n° 209 97 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3148,7 +3060,6 @@ Action de la France en Europe et dans le monde (Mission « Action extérieure de
 Les coûts directs du programme comprennent des charges décaissées (personnel, fonctionnement, intervention) auxquelles sont ajoutées les charges calculées en fin d’exercice (dotations aux amortissements, charges à payer, charges constatées d’avance, etc.). Le périmètre d’analyse des coûts complets diffère de celui des dépenses complètes, car le premier intègre les dotations aux amortissements et aux provisions dans l’action « Animation et coordination de l’aide au développement », d’une part, et les autres écritures comptables de fin d’exercice (charges rattachées) ainsi que les charges des EAF dans les actions « Affirmation de la dimension culturelle du développement » et « Promotion de l’enseignement supérieur et recherche au service du développement », d’autre part.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2006 -->
 
 Les charges directes du programme « Solidarité à l’égard des pays en développement » intègrent environ 72M€ de charges provenant des EAF (subvention du MAE déduite). Les principaux postes de charges sont les suivants :
 

@@ -70,7 +70,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - B - Des réformes de la fiscalité locale qui font de la TVA le premier transfert financier de l’État aux collectivités, devant les prélèvements sur recettes — p. 63
@@ -101,7 +100,6 @@ Malgré son intitulé, elle ne représente qu’une faible part (3,9 Md€ de d�
 Les fractions de TVA, suivies des prélèvements sur recettes et de la fiscalité transférée (fractions d’accise sur les énergies et de taxe spéciale sur les conventions d’assurance, droits de mutation à titre onéreux et taxe sur les certificats d’immatriculation des véhicules automobiles), sont les principales composantes des transferts financiers de l’État aux collectivités.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : ensemble des transferts de l’État aux collectivités territoriales entre 2019 et 2025 (CP, en Md€)
 
@@ -180,7 +178,6 @@ En outre, de nouvelles améliorations ont vocation à être apportées à l’in
 [^3]: 3 Voir sur ce point les notes sur l’exécution en 2025 des missions budgétaires « Prélèvements sur recettes au profit des collectivités territoriales » et « Relations avec les collectivités territoriales ».
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Une sous-consommation persistante des crédits relatifs aux dotations exceptionnelles malgré une exécution en hausse
 
@@ -246,7 +243,6 @@ S’agissant du programme 119, l’exécution des AE (- 99 M€) comme des CP (-
 En ce qui concerne le programme 122, les consommations d’AE (- 25 M€) et de CP (+ 66 M€) ont évolué dans des sens opposés. La baisse des AE tient à une moindre consommation au titre de la dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques graves (DSEC, - 49 M€), après un pic atteint en 2024 (78 M€) du fait de la tempête Ciaran.  La progression des crédits de paiement exécutés résulte, quant à elle, pour l’essentiel, de l’inscription, au cours de la discussion du projet de loi de finances pour 2025, de 50 M€ en AE et en CP pour financer une dotation exceptionnelle à la collectivité de Corse. Cette dotation, qui intervient après des abondements similaires en 2022 et en 2023, tend ainsi à avoir un caractère récurrent. Il en va aussi des aides aux centres municipaux de santé (8 M€ en AE et en CP) inscrites en loi de fin de gestion pour 2025, après une première ouverture de crédits en loi de finances rectificative pour 2022 et en loi de finances de fin de gestion pour 2023). Ces situations s’écartent de l’objet du programme 122.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Le programme 122 sert par ailleurs à financer des dépenses relevant des missions de la DGCL, et non de concours financiers de l’État aux collectivités. Compte tenu de leur objet, les crédits correspondant à ces dépenses devraient être inscrits au programme 216 Conduite et pilotage des politiques de l’intérieur.
 
@@ -359,7 +355,6 @@ En 2025, les dépenses de la mission « Relations avec les collectivités territ
 Les autorisations d’engagement ont globalement diminué : elles se sont repliées tant sur le programme 119 (- 99 M€) que sur le programme 122 (- 25 M€). Les crédits de paiement ont évolué de façon contrastée : ils se sont repliés sur le programme 119 (- 31 M€) et ont progressé sur le programme 122 (+ 66 M€).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Mission Relations avec les collectivités territoriales
 
@@ -417,7 +412,6 @@ Dans la loi de finances initiale (LFI) pour 2025, les crédits de la mission « 
 [^4]: 4 Article 160 du décret n°2012-1246 relatif à la gestion budgétaire et comptable publique (GBCP).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t136 pages=18 -->
 - **Titre** : Tableau n° 1 :  la programmation initiale des crédits en 2025 (CP, en M€)
@@ -466,7 +460,6 @@ Une régulation budgétaire renforcée a été mise en œuvre dans le cadre des 
 [^5]: 5 Décret n° 2024-1253 du 30 décembre 2024 portant répartition des crédits relatifs aux services votés pour 2025. 6 La circulaire du 30 décembre 2024 prévoyait que les blocages de crédits soient partiellement levés pour porter les crédits disponibles à 50 % à la suite de l'avis rendu par le CBCM. Toutefois, l'avis du CBCM ayant été rendu le 24 février, soit après la publication de la LFI pour 2025 le 14 février, ces déblocages n'ont pas eu lieu.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 S’agissant des dotations de soutien à l’investissement des collectivités financées par le programme 119, les crédits de paiement nécessaires à la couverture des engagements antérieurs ont ainsi pu être consommés pour éviter toute rupture des paiements, les restes à payer étant, au sens du recueil des règles de comptabilité budgétaire de l'État, des dépenses inéluctables qui concourent, à ce titre, à la continuité des services. En revanche, aucune autorisation d’engagement n’a pu être consommée puisqu’il se serait agi d’une dépense discrétionnaire incompatible avec les services votés.
 
@@ -513,7 +506,6 @@ L’évolution tendancielle à la hausse des CP du programme 122 (+ 62,4 M€) r
 [^8]: 8 Cette dotation pérenne correspond à la prise en charge, par cet établissement, d’un agent de Voies navigables de France (VNF) ayant usé de son droit d’option pour rejoindre la fonction publique territoriale au sein de cet établissement. Par parallélisme, le plafond d’emploi de VNF est réduit d’un équivalent temps plein et sa subvention pour charge de service public est retranchée du montant versé à EPIDOR. 9 En application de l’article 6 de la loi n° 2019-816 du 2 août 2019 relative aux compétences de la Collectivité européenne d’Alsace, le réseau routier national non concédé a été transféré à l’Eurométropole de Strasbourg à compter du 1er janvier 2021. Ce transfert de compétences, assorti du transfert des services et charges afférentes, tant en fonctionnement qu’en investissement, donne lieu à une compensation financière déterminée dans les conditions prévues à l’article 9 de la même loi. 10 Les divers ajustements opérés procèdent, notamment, de la cessation d’activité de certains agents.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 CP) est imputable aux échéanciers de décaissements et à l’ampleur des crédits 2024 effectivement reportés en 2025 (46,8 M€). En revanche, le décaissement des crédits engagés dans le cadre du fonds Tempête Ciaran et du fonds Violences urbaines contribue fortement à la hausse tendancielle des crédits de paiement prévisionnels du programme 122, à hauteur respectivement de 18,0 M€ et de 63,8 M€. Cette évolution n’appelle pas d’observation particulière, dès lors qu’il s’agit de couvrir des AE déjà engagées.
 
@@ -552,7 +544,6 @@ Cette situation tient au poids prépondérant du programme 119 au sein de la mis
 Source : Cour des comptes
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### A - Une évolution à la baisse des reports de crédits de l’exercice 2024
 
@@ -613,7 +604,6 @@ En 2025, le montant total des crédits mis en réserve s’est élevé à 245,2 
 [^12]: 12 Cette disposition énumère les programmes pour lesquels les CP disponibles peuvent être reportés, au-delà de la limite globale de 3 % de l'ensemble des crédits initiaux inscrits sur les mêmes titres du programme prévue par la LOLF. Le montant global de report des crédits des programmes bénéficiant de cette dérogation, incluant le programme 122, ne peut cependant excéder 5 % des crédits de paiement ouverts en LFI pour 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 1 - Les crédits mis en réserve
 
@@ -658,7 +648,6 @@ Le programme 119 a fait l’objet de deux « tamponnés de dégel » en vue d’
 [^13]: 13 Décret portant annulation de crédits en vue de respecter la cible de déficit public de 5,4 % du PIB. Au total, le décret a procédé à des annulations de crédits à hauteur de 3,1 Md€ en AE et de 2,7 Md€ en CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 *
 
@@ -708,7 +697,6 @@ Le programme 119 a fait l’objet de deux transferts entrants. Le premier transf
 [^16]: 16 Une telle dépense exceptionnelle avait déjà été adoptée, pour la première fois, en loi de finances rectificative pour 2022. Elle a été reconduite en loi de finances de fin de gestion pour 2023 afin d’accompagner les communes et intercommunalités disposant d’un centre de santé dans la mise en œuvre d’une prime exceptionnelle ou d’une revalorisation salariale en faveur des personnels de ces centres. Ces crédits n’avaient pas été exécutés en 2023 et avaient, après reports, été consommés sur l’exercice 2024. 17 Ce transfert de compétences opéré par la loi MAPTAM (2014) a pour vecteur de compensation une fraction d’accise sur les énergies. Des difficultés de programmation en loi de finances n’ont pas permis de rehausser à due
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le programme 122 a fait l’objet d’un transfert entrant (9,5 M€ en AE et en CP) en provenance du programme 174 « énergie, climat et après-mines » au titre du dispositif d’aides aux communes en difficulté financière, afin de soutenir les communes corses non interconnectées au réseau métropolitain de gaz. Dans un sens opposé, les crédits du programme ont été minorés de plusieurs transferts sortants (- 3,6 M€ en AE et en CP) vers les programmes 152 « gendarmerie nationale », 101 « accès au droit et à la justice » et 216 « conduite et pilotage des politiques de l’intérieur », prélevés sur les crédits reportés de 2024 alloués au financement du plan de lutte contre les violences faites aux élus.
 
@@ -758,7 +746,6 @@ Les crédits de la mission Relations avec les collectivités territoriales ont �
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après des données communiquées par la DGCL
 
@@ -787,7 +774,6 @@ Les 183 M€ de crédits non consommés se répartissent pour l’essentiel entr
 L’exécution des crédits de la mission est marquée par une diminution de la consommation des AE, qui baisse de 124 M€, soit - 3,2 %, et par une progression de l’exécution des CP, qui augmente de 35,5 M€, soit + 0,9 %, par rapport à 2024.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : exécution 2021-2025 (en Md€)
 
@@ -869,7 +855,6 @@ Le niveau des restes à payer du programme 122, qui représente 8 % du stock tot
 Le gestionnaire de programmes a demandé le report de 2025 à 2026 de l’intégralité des crédits disponibles non consommés, soit 46 M€ en AE et 182 M€ en CP, dont 7,9 M€ en AE et 46,5 M€ en CP correspondant à des reports de droit au titre des fonds de concours FSUE (8,5 M€ de CP pour le FSUE Tempête Alex et 7,9 M€ d’AE et 38 M€ de CP pour le FSUE Tempête Ciaran).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les reports de crédits de 2025 à 2026 effectivement arbitrés s’élèvent à 21 M€ en AE et à 164 M€ en CP, en diminution de 76 M€ en AE (-78,3 %) et en progression de 22 M€ (+15,6 %) en CP par comparaison aux reports de 2024 sur 2025.
 
@@ -920,7 +905,6 @@ L’atteinte de ces objectifs est mesurée par le recensement des projets favora
 [^24]: 24 Les crédits budgétaires sont analysés et cotés selon une méthode de classification permettant de rendre compte de l’aspect multidimensionnel de l’environnement en qualifiant l’impact des dépenses sur six axes inspirés de la taxonomie européenne prévue par le règlement (UE) 2020/852 du Parlement européen et du Conseil du 18 juin 2020 sur l’établissement d’un cadre visant à favoriser les investissements durables et modifiant le règlement (UE) 2019/2088 : « Atténuation climat », « Adaptation climat », « Eau », « Déchets », « Pollutions », « Biodiversité ». 25 Cet indicateur avait initialement été créé dans le projet de loi de finances pour 2019 afin de mesurer la réalisation de l’objectif de contribution de la DSIL à l’axe « accélération de la transition écologique » porté par le Grand Plan d’Investissement (GPI), en même temps que la participation de la DETR à la réalisation de cette orientation. Il a été étendu à la DSID par le projet de loi de finances pour 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 À partir des remontées d’informations des préfectures, la DGCL produit chaque année, au cours du troisième trimestre de l’année N+1, le bilan des dotations de soutien à l’investissement local versées pendant l’année N. Ce bilan permet de fiabiliser les premières données consolidées dans le cadre du RAP de la mission, joint au projet de loi relative aux résultats de la gestion et portant approbation des comptes et devant être déposé avant le 1er mai de l'année suivant celle de l'exécution du budget auquel il se rapporte.
 
@@ -986,7 +970,6 @@ En AE comme en CP, les dépenses discrétionnaires marquent un net repli en rais
 L’augmentation des dépenses de guichet en AE et en CP, outre le concours « instruction » obligatoire, résulte également de la progression des crédits de la dotation « aménités rurales » (+ 10 M€).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### B - L’extension progressive des mesures de soutien, de relance et de résilience
 
@@ -1053,7 +1036,6 @@ Les restes à payer résultent de la nature même de ces dotations, caractéris�
 [^32]: 32 Un reste à payer résultant d’une autorisation d’engagement de 2016 ne pourra donner lieu à un décaissement qu’en 2025 au plus tard.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le rythme de décaissement est encadré par des délais réglementaires33. Les collectivités et leurs
 
@@ -1128,7 +1110,6 @@ En premier lieu, la DGCL établit et publie sur son site internet un bilan annue
 [^34]: 34 De tels engagements ne constituent pas pour autant des engagements au sens de l’article 30 du décret GBCP et ne valent pas notification de subvention au titre des années N+1 et N+2.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 dans le cadre de ce bilan. Y figurent notamment une répartition géographique des crédits alloués ainsi qu’une ventilation thématique des projets financés par catégorie d’opération. Les informations transmises par les préfectures sont répertoriées dans des groupes homogènes à partir de mots clefs qui rattachent un même projet à plusieurs catégories, lesquelles ne sont donc pas mutuellement exclusives.
 
@@ -1175,7 +1156,6 @@ En 2022, seule une avance de 1 M€ en AE et de 0,8 M€ en CP a été consommé
 [^37]: 37 Une collectivité pourrait, par exemple, choisir de soumettre des projets compatibles avec les objectifs de transition écologique pour réduire son autofinancement en ce domaine, les ressources ainsi dégagées grâce aux subventions de l’État pouvant alors être réallouées à d'autres investissements non subventionnés, sans que le niveau total des investissements « verts » soit augmenté. 38 Il est ici question d’évaluation socio-économique dans le sens développé notamment dans le Guide de l’évaluation socioéconomique des investissements publics publié par France Stratégie, qui retient un périmètre d’effets plus large que la seule évaluation financière ou environnementale. 39 Décret n° 2022-60 du 25 janvier 2022 décidant la création de la société publique locale d'aménagement d'intérêt national « Société publique des écoles marseillaises » et la souscription par l'État au capital de cette société en cours de constitution.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 En 2023, l’intégralité du solde en AE a été engagée et 30,7 M€ de CP ont été consommés, au titre notamment des premières opérations de rénovation du bâti scolaire (lancement du premier marché subséquent) dans le cadre de la première phase du plan, qui en compte huit. Fin 2023, les restes à réaliser s’élevaient à 222,5 M€ en CP.
 
@@ -1226,7 +1206,6 @@ Ces réformes se sont accompagnées de mesures de compensation pour les collecti
 [^42]: 42 Voir communication de la Cour à la commission des finances de l’Assemblée nationale en application de l’article 58-2 de la LOLF : l'évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l'impôt, janvier 2025. 43 Des CP ont été consommés à hauteur de 4,7 M€ en 2024, issus de crédits 2023 ayant été reportés car certains arrêtés de versement n’avaient pas pu être exécutés localement avant la fin de gestion.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 En 2021, plusieurs dotations pérennes ont été créées. Ainsi, une dotation de compensation est versée aux régions afin de compenser la suppression des frais de gestion de la taxe d’habitation, pour un montant de 292,7 M€ (montant identique en 2021, 2022 et 2023) ; depuis 2014, ces derniers étaient restitués aux régions au titre de la politique de formation professionnelle. En outre, une dotation de compensation est versée au titre de la réduction des taxes additionnelles de CFE et de TFPB des établissements industriels44 (19 M€ en 2021). Ces crédits sont gérés pour des montants identiques en AE et en CP. Il s’agit d’une dotation pérenne.
 
@@ -1276,7 +1255,6 @@ En 2024, l’évolution des crédits consommés sur le programme 122 a connu des
 [^50]: 50 Auparavant, la compensation de la compétence des régions dans le domaine de la formation professionnelle était assurée par : une part du produit de l’accise sur les énergies (ex-TICPE), le produit des frais de gestion de la CFE, une dotation budgétaire compensant la perte des frais de gestion de la TH (instituée en LFI pour 2021), une dotation budgétaire compensant la perte des frais de gestion de la CVAE (instituée en LFI pour 2023), une dotation budgétaire compensant la baisse des impôts de production (laquelle a entraîné une baisse des frais de gestion de CFE et de CVAE).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 En AE comme en CP, près de la moitié des dépenses d’intervention (44 % en AE et 47 % en CP), qui représentent elles-mêmes 98 % des dépenses totales du programme 122, porte sur des dépenses de guichet : il s’agit des dotations à destination de la Nouvelle-Calédonie51, de la Polynésie française et de Saint-Martin, qui s’inscrivent en légère progression (+ 1,3 M€) en raison des indexations prévues par la loi. En valeur absolue, le montant des dépenses de guichet est stable entre 2024 et 2025, mais leur part des dépenses d’intervention varie en fonction en fonction de l’évolution des dépenses discrétionnaires.
 
@@ -1330,7 +1308,6 @@ Il reste un reliquat de CP disponibles correspondant au solde non versé d’une
 Fin 2023, une mission d'audit de l’inspection générale de l’administration (IGA) mandatée par l'autorité nationale d'audit pour les fonds européens (ANAFe) a rendu un rapport concernant l’exécution du FSUE alloué au titre de la tempête Alex, qui préconise de suspendre le paiement du solde de la subvention au regard des incertitudes entourant le périmètre des factures litigieuses. À la suite de ce rapport, le préfet des Alpes-Maritimes a saisi l'office européen de lutte antifraude (OLAF), qui a classé le dossier sans suite en décembre 2023, faute d’éléments. Dans ce contexte, le préfet des Alpes-Maritimes a proposé à la Commission européenne de ne pas verser le solde de la subvention prévue à hauteur de 8,5 M€ à la métropole Nice Côte d’Azur pour la remise en état de sa voirie. La question du reversement de ce reliquat à la Commission, dont l’échéance a été reportée à 2025, demeurait alors en suspens.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Dans ses conclusions, le rapport définitif d’audit de la Commission européenne de décembre 2025 mentionne que les auditeurs de la Commission ont obtenu l’assurance raisonnable que les dépenses déclarées par l’État membre étaient conformes aux règles d’éligibilité applicables. Par conséquent, les crédits, pour lesquels la DGCL demande un report sur 2026, sont susceptibles de donner lieu à un décaissement au cours de cette même année.
 
@@ -1369,7 +1346,6 @@ Les dépenses informatiques ont fait l’objet de plusieurs transferts. En 2020,
 En 2025, les crédits informatiques de la DGCL consommés sur le programme 122 se sont stabilisés à 6,0 M€ en AE (- 2 %) et ont continué à progresser, s’élevant à 7,0 M€ en CP (+ 12 %). La maintenance et le développement de l’ensemble des systèmes d’information de la DGCL sont financés sur le programme 122, notamment les applicatifs @ctes, @ctes budgétaires ou Colbert, classés parmi les systèmes d’information essentiels du ministère de l’intérieur.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Les systèmes d’information dont la DGCL est maître d’ouvrage
 
@@ -1436,7 +1412,6 @@ Pour les exercices 2021 à 2023, ainsi que pour l’exercice 2025, les concours 
 Le graphique ci-après décrit la composition et l’évolution des transferts financiers de l’État aux collectivités. Il fait notamment apparaître l’importance prise par la TVA dans l’ensemble des transferts, à la suite de la réforme de la taxe d’habitation sur les résidences principales et de la cotisation sur la valeur ajoutée des entreprises.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : ensemble des transferts de l’État aux collectivités territoriales entre 2019 et 2025 (CP, en Md€)
 
@@ -1517,7 +1492,6 @@ Ces transferts ont pour caractéristique commune de rassembler les contributions
 [^56]: 56 Cette fraction de TVA comprend deux parts : une première part d’un montant fixe de 250 M€, qui est répartie entre les bénéficiaires en fonction de critères de fragilité sociale ; une seconde part, correspondant à la dynamique positive du montant de la première part, affectée à un fonds de sauvegarde des départements. En 2025, cette seconde part atteint 32,1 M€, mais n’a pas été versée, en l’absence de dispositions de la loi de finances en ce sens. 57 Comme les dotations à l’investissement de l’État et le produit des amendes de police.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : composition des transferts financiers (en CP) de l’État aux collectivités – exécution 2025
 
@@ -1570,7 +1544,6 @@ En 2018, avant les réformes de la THRP et de la CVAE, la TVA représentait 3,9 
 [^58]: 58 Sur le bilan des réformes de la fiscalité locale, voir Cour des comptes, communication à la commission des finances de l’Assemblée nationale, en application de l’article 58-2 de la LOLF, L'évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l'impôt, janvier 2025.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 En 2025, le TVA représente 33,6 %59 du total des transferts de l’État aux collectivités. Son repli par rapport à 2024 (elle atteignait alors 34,4 %) tient au gel à son niveau de 2024 du produit de la TVA due aux collectivités en application de la LFI pour 2025, au titre de la contribution des collectivités au redressement des finances publics. Le montant de TVA versé en 2025 dépasse cependant celui versé en 2024 en raison de la temporalité d’opérations de régularisation de produits perçus au titre des exercices précédents (voir chapitre III, I, C infra).
 
@@ -1617,7 +1590,6 @@ En 2025, la TVA reste le premier transfert financier de l’État aux collectivi
 [^60]: 60 En 2021 et 2022, il était affecté aux communes et EPCI à hauteur de 53 % et aux départements pour 47 %. 61 Article 109 de la LFI pour 2025.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t150 pages=66 -->
 - **Titre** : Tableau n° 15 : évolution des recettes de TVA transférées par l’État aux collectivités entre 2021 et 2025 (en M€)
@@ -1744,7 +1716,6 @@ En 2025, la « TVA transférée depuis 2021 » (47,3 Md€) correspond, sur ce p
 [^62]: 62 Cf. publication DGFiP_Statistiques du 04_octobre 2021. 63 Cour des comptes, L’évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l’impôt, janvier 2025. 64 Cf. tableau 14 (dégrèvement 80 % des foyers) de la NEB 2021 - Remboursements et dégrèvements de taxe d’habitation. 65 Cour des comptes, L’évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l’impôt, janvier 2025.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t149 pages=68 -->
 - **Titre** : Tableau n° 17 : comparaison des recettes de TVA 2025 avec les recettes de THRP et de CVAE de 2020 (en Md€)
@@ -1798,7 +1769,6 @@ Cette évolution est principalement imputable à un nombre limité de missions. 
 Au niveau des programmes, les évolutions sont elles aussi concentrées. La plus forte baisse concerne le programme 103 – Accompagnement des mutations économiques et développement de l’emploi (mission « Travail et emploi »), avec -0,9 Md€. D’autres baisses importantes affectent les programmes 123 – Conditions de vie outre-mer (-0,5 Md€) et 362 –
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Écologie au titre de la mission « Relance » (-0,4 Md€). Le programme 380 – Fonds vert croît de +0,7 Md€ ; le programme 138 – Emploi outre-mer progresse de +0,5 Md€.
 
@@ -1866,7 +1836,6 @@ La plupart de ces transferts sont portés par des vecteurs budgétaires qui en p
 - le compte de concours financiers Avances aux collectivités territoriales et aux collectivités régies par les articles 73, 74 et 76 de la Constitution retrace quatre fractions de l’accise sur les énergies (ex-TICPE)68. L’ancienne taxe intérieure sur la consommation finale d'électricité (TICFE), désormais accise sur les énergies, transite également par ce compte ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 - les fractions de TVA qui compensent la suppression de la taxe d’habitation sur les résidences principales et de la cotisation sur la valeur ajoutée des entreprises (25,8 Md€ et 21,5 Md€ respectivement en 2025) sont suivies au sein de l’action 01 du programme 833 du compte de concours financiers Avances aux collectivités territoriales. Le forfait de TVA attribué aux départements et sa dynamique positive, lorsqu’elle est versée, transitent également par ce compte.
 
@@ -1917,7 +1886,6 @@ La direction du budget estime que « le compte d’avances n’a vocation à acc
 [^73]: 73 Ce document budgétaire a été annexé pour la première fois au projet de loi de finances pour 2023 en remplacement du « jaune budgétaire », intitulé « Transferts de l’État aux collectivités territoriales ». Toutefois, ces deux documents n’ont pas la même portée. Si le « jaune budgétaire » constituait une annexe d’information générale, le rapport sur la situation des finances publiques locales, joint au projet de loi de finances, peut faire l’objet d’un débat au Parlement.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 La direction du budget avance aussi que « la sédimentation d’avances aux modalités disparates conduit à une structure juridique bigarrée ». Force est de constater que l’évolution du compte d’avances ces dernières années, avec l’intégration de fractions de TVA et d’accise sur les énergies et de frais de gestion a d’ores et déjà « bigarré » le compte de concours financiers. Afin d’assurer l’intelligibilité du compte de concours financiers, il conviendrait d’isoler dans des programmes budgétaires distincts la fiscalité directe locale (finalité initiale du compte de concours financiers à sa création) et les transferts de fiscalité (fractions de TVA, accise sur les énergies, DMTO, TSCA…), ce que recommande d’ores et déjà la Cour pour ce qui concerne la fiscalité transférée transitant aujourd’hui par le compte d’avances (cf. recommandation n° 2).
 
@@ -1956,7 +1924,6 @@ La Cour formule les recommandations suivantes :
 Annexe n° 1 : une part importante de recettes fiscales des collectivités à intégrer au compte de concours financiers Avances aux collectivités territoriales et aux collectivités régies par les articles 73, 74 et 76 de la Constitution .......................................... 78 Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024 ... 80
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : une part importante de recettes fiscales des collectivités à intégrer au compte de concours financiers Avances aux collectivités territoriales et aux collectivités régies par les articles 73, 74 et 76 de la Constitution
 
@@ -1999,7 +1966,6 @@ ANNEXES
 - de la fraction attribuée à la collectivité européenne d’Alsace, pour la gestion des routes nationales transférées.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t161 pages=80 -->
 - **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
@@ -2034,7 +2000,6 @@ Non mise en
 œuvre
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Le rapport sur la situation des finances locales a été joint au PLF pour 2026, en application de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques n’a pas la même portée que le jaune budgétaire. Des améliorations doivent encore être apportées pour une meilleure lisibilité et une réelle exhaustivité des flux financiers concernés. En particulier, le tableau des transferts financiers élargis ne distingue pas les fractions compensatrices de TVA par catégorie de collectivités bénéficiaires. Le rapport ne distingue pas davantage la proportion que représentent les fractions d’assises sur les énergies et de TSCA affectées aux collectivités territoriales dans le produit total de ces impositions. Il est donc proposé de réitérer cette recommandation.
 

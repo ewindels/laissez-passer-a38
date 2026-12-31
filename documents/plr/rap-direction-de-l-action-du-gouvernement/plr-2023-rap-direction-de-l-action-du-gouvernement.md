@@ -139,7 +139,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Direction de l'action du Gouvernement
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -174,7 +173,6 @@ Le secrétariat général du Gouvernement (SGG) veille, sous l’autorité du Pr
 Le groupement interministériel de contrôle (GIC), l’Agence nationale de la sécurité des systèmes d’information (ANSSI) et le service de vigilance et de protection contre les ingérences numériques étrangères (« VIGINUM », créé en 2021) ont poursuivi leur montée en puissance. Les travaux de la nouvelle emprise de l’ANSSI à Rennes ont été réalisés en 2023.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 Par ailleurs, le secrétariat général de la défense et de la sécurité nationale (SGDSN) a continué d’assurer son travail de coordination interministérielle en matière de sécurité, de défense et de renforcement de la politique de sécurité des systèmes d’information.
 
@@ -201,7 +199,6 @@ L’Autorité de régulation de la communication audiovisuelle et numérique (AR
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTABILITÉ ANALYTIQUE
 
@@ -251,7 +248,6 @@ Pour 2022, ce taux est calculé au 31 décembre de l’année N en application d
 Pour 2023, ce taux est calculé au 31 décembre de l’année N en application des lois promulguées entre le début de la XVIe législature et le 30 juin de l’année N.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 Modalités de calcul
 
@@ -305,7 +301,6 @@ Les mesures présentant un caractère « éventuel » (notamment lorsque le text
 La méthodologie retenue s’appuie sur la circulaire du 27 décembre 2022 relative à l’application des lois et la circulaire du 7 juillet 2011 relative à la qualité du droit. Un tableau est préparé par le secrétariat général du Gouvernement pour toute loi afin d’identifier, pour chaque mesure d’application, le ministère porteur et en son sein la direction compétente. Un échéancier prévisionnel d’adoption de tous les textes attendus est défini dès la publication de la loi lors d’une réunion interministérielle. Son respect est vérifié lors de réunions régulières. Ce tableau de programmation permet de dresser la liste exhaustive des décrets à prendre, de faire le point sur les organismes à consulter et de visualiser non seulement la charge de travail des différents ministères et de leurs directions mais également celle du Conseil d’État. S’agissant spécifiquement des décrets en Conseil d’État, des échanges réguliers avec le Conseil d’État permettent de donner une priorité d’examen aux décrets d’application des lois.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 Le tableau de programmation des décrets ainsi arrêté est transmis par le Premier ministre aux assemblées parlementaires (présidents, secrétaires généraux, présidents des commissions saisies au fond et rapporteurs). Il est également mis en ligne sur Légifrance.
 
@@ -344,7 +339,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 -dénominateur : nombre de directives européennes applicables au marché intérieur et devant être complètement transposées en droit interne à l’échéance de transposition fixée à la date t (désormais 31 mai ou 30 novembre) soit 1 001 directives au 30 novembre 2023
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 <!-- tableau id=p013-t146 pages=13 -->
 - **Titre** : Directives européennes transposées en 2023 selon le ministère concerné
@@ -399,7 +393,6 @@ Les données sont fournies par l’Agence nationale de la sécurité des systèm
 Les données de base sont les niveaux de maturité effectifs (réels) des départements ministériels et les niveaux adéquats à atteindre pour chaque département ministériel, communiqués par les fonctionnaires de sécurité des systèmes d’information.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 Modalités de calcul
 
@@ -448,7 +441,6 @@ Cet indicateur stagne, ce qui nécessite de réengager plus de moyens au profit 
 L’OSIIC a mis en place dès sa création, en juin 2020, un schéma directeur des déploiements des systèmes d’information interministériels classifiés. Ce schéma directeur, élaboré en concertation avec l’ensemble des ministères et actualisé trimestriellement, vise à planifier le déploiement des systèmes d’information interministériels classifiés à l’échelle du trimestre sur une période de 18 mois glissants. Il permet d’aligner les objectifs et les capacités de déploiement, tant de l’OSIIC que des ministères concernés.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 En 2023, les déploiements des systèmes d’information interministériels classifiés se sont poursuivis renforçant le maillage territorial, dans l’hexagone, en outre-mer et à l’étranger. Aussi toutes les demandes liées aux JOP 2024, planifiées sur 2023 et qui répondaient à toutes les exigences de sécurité ont été honorées.
 
@@ -463,7 +455,6 @@ La part la plus importante porte sur les difficultés des ministères à dégage
 Ainsi les ministères doivent mettre en adéquation plus finement leurs besoins en moyens classifiés et leur programmation budgétaire afin que le taux cible de réalisation du schéma directeur des systèmes d’information interministériels classifiés soit réaliste et atteignable par les parties.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -498,7 +489,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -544,7 +534,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -598,7 +587,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 129 : Coordination du travail gouvernemental
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -635,7 +623,6 @@ Les orientations principales du programme sont les suivantes :
 Conformément à la circulaire du 19 avril 2022 du ministre délégué chargé des comptes publics, relative à la préparation des volets « performance » des rapports annuels de performance du projet de loi de finances pour 2023, trois indicateurs dits « transversaux » de l’objectif « Optimiser la gestion des fonctions support ont été supprimés : l’efficience bureautique, l’efficience de la gestion des ressources humaines et le respect de l’obligation d’emploi des personnes handicapées tandis que l’indicateur « Efficience de la gestion immobilière » est conservé.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -682,7 +669,6 @@ Conformément à la circulaire du 19 avril 2022 du ministre délégué chargé d
 ##### INDICATEUR 8.1 : Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -728,7 +714,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 -Dénominateur : nombre total de mesures nécessaires à l’application des lois promulguées entre le début de la XVIe législature et le 30 juin de l’année N.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t135 pages=23 -->
 - **Titre** : Décomposition par ministère - Réalisation 2023
@@ -776,7 +761,6 @@ La méthodologie retenue s’appuie sur la circulaire du 27 décembre 2022 relat
 Le tableau de programmation des décrets ainsi arrêté est transmis par le Premier ministre aux assemblées parlementaires (présidents, secrétaires généraux, présidents des commissions saisies au fond et rapporteurs). Il est également mis en ligne sur Légifrance.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 C’est à partir de ce tableau consolidé et du recensement des décrets d’application publiés au Journal officiel que le secrétariat général du Gouvernement dresse des bilans semestriels en lien avec les ministères. Ces bilans sont adressés aux ministères, au Parlement et mis en ligne sur Internet (site Légifrance, rubrique de l’application des lois).
 
@@ -815,7 +799,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 -dénominateur : nombre de directives européennes applicables au marché intérieur et devant être complètement transposées en droit interne à l’échéance de transposition fixée à la date t (désormais 31 mai ou 30 novembre) soit 1 001 directives au 30 novembre 2023
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 <!-- tableau id=p025-t135 pages=25 -->
 - **Titre** : Directives européennes transposées en 2023 selon le ministère concerné
@@ -861,7 +844,6 @@ La transposition de 26 directives a pu être achevée en 2023 (44 en 2022, 59 en
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -904,7 +886,6 @@ En 2024, l’objectif de 60 % des Français bien informés sur l’action du Gou
 L’indicateur ne couvre que 3 mois (octobre – décembre) de l’année 2023 et représente 191M de visites. Projetée sur 12 mois, le résultat serait largement supérieur aux années précédentes. Cette hausse est expliquée par la nouvelle méthode de calcul de l’indicateur qui prend en compte le nombre de visites et non pas le nombre de visiteurs uniques (une personne peut visiter les sites plusieurs fois). Il faut considérer 2023 comme un nouveau standard de référence.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 #### INDICATEUR
 
@@ -953,7 +934,6 @@ Commentaires techniques
 Sources des données : les éléments d’ordre financier sont fournis en année N+1 par les rapports d’activité des chefs de projet : il leur est demandé d’indiquer pour chaque projet quels sont les financements additionnels mobilisés auprès des services déconcentrés, des agences régionales de santé (hors projet de loi de finances de la sécurité sociale), des collectivités locales et autres partenaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 Modalités de calcul : ratio exprimé en pourcentage entre le montant des crédits mobilisés auprès des partenaires locaux et le montant des crédits d’intervention octroyés par la MILDECA aux chefs de projet. Compte tenu des dates d’élaboration des rapports d’activité, la colonne réalisation 2023 rend compte des dépenses 2022 des chefs de projet MILDECA.
 
@@ -997,7 +977,6 @@ Mode de calcul
 Ce sous-indicateur retrace le nombre annuel de visites sur le site Internet de France Stratégie et de chacun des organismes rattachés précités. Les données sont issues des statistiques mensuelles de consultation fournies par les sociétés prestataires (AT-Internet, Xiti, Google).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 Pour France Stratégie, il convient de noter qu’une partie de ces statistiques sont estimées (entre mai et juillet) en raison de l’interruption du service AT-internet suite à changement de prestataire. L’estimation pour la période déterminée s’est basée sur les corrélations entre les clics sur lien depuis les réseaux sociaux et les visites sur le site internet, observées en amont de l’interruption du service AT-internet
 
@@ -1028,7 +1007,6 @@ Focus COR
 Compte tenu de l’interruption des données entre les mois de mai et septembre suite au changement d’infrastructure, concomitante à celle de la publication du rapport annuel, seules 450 000 visites ont été enregistrées sur le site du COR en 2023. En s’appuyant sur le mode de calcul détaillé supra, une correction prudente a été effectuée et le nombre de visites s’élèverait à 700 000 pour l’année 2023, en forte hausse par rapport à 2022 (+60 %).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 Focus CEPII L’intégration du protocole sécurisé dit « https » devrait participer à un meilleur référencement auprès des moteurs de recherche du site (dont Google) et conduire à une augmentation progressive de la fréquentation, avec une cible de 500 000 visites en 2026 (358 000 en 2023).
 
@@ -1059,7 +1037,6 @@ Focus CAE Le nombre de mentions est plus faible en 2023 qu’en 2022, en raison 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 Commentaires techniques
 
@@ -1112,7 +1089,6 @@ La trajectoire est encourageante et liée au lancement des RIM Cyber dès août 
 Cet indicateur stagne, ce qui nécessite de réengager plus de moyens au profit de l’ANSSI et du développement de sonde Endpoint Detection and Response (EDR). Cette trajectoire est en cours d’évolution grâce au plan de relance qui a permis à l’ANSSI de porter le projet de déploiement de sonde EDR au niveau interministériel.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Sous-indicateur : « Taux de réalisation du schéma directeur des systèmes d’information interministériels classifiés »
 
@@ -1161,7 +1137,6 @@ N1 représente le nombre de sites sensibles RIE (voir définition N2) ayant subi
 L’indicateur global est le ratio N1/N2 et représente le taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à 4h.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1211,7 +1186,6 @@ En 2023, l’Observatoire a connu une refonte (v2) et s’appelle désormais VDE
 Cependant, pour la fin 2023, il n’y a pas eu de cible fixée, si bien que nous faisons apparaître pour le « réalisé à fin 2023 », le pourcentage pour chacun des deux paliers (7/10 vs 8/10).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1270,7 +1244,6 @@ Sous-indicateur : « Ratio entretien courant / SUB »
 - dénominateur : surface utile brute (SUB) en m².
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 Sous-indicateur : « Ratio entretien lourd / SUB »
 
@@ -1321,7 +1294,6 @@ Le taux d’écart budgétaire (%) est la moyenne pondérée des écarts entre b
 Le taux d’écart calendaire (%) est la moyenne pondérée des écarts entre durées réactualisées et durées prévues initialement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 Sous-indicateur " Pourcentage de glissements budgétaire et calendaire des projets SI de l’État »
 
@@ -1362,7 +1334,6 @@ Cette 18e édition, réalisée une nouvelle fois avec le concours de la Directio
 Sans ces évènements, les écarts budgétaire et calendaire de cette édition auraient été très proches de ceux de juin 2023.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 #### INDICATEUR
 
@@ -1397,7 +1368,6 @@ En 2023 : 5,7 M€ d’économies concernent le seul marché de « Conseil, acha
 En 2022 : 5,8 M€ d’économies provenaient de la consultation de service de collecte IP VPN issue de 2021 portée par la DSAF. En outre, les déclarations de performance font état des marchés notifiés sur l’année, cependant l’économie est étalée sur 12 mois : un reliquat glisse donc d’une année sur l’autre. En l’occurrence, en 2023, 0,32 M€ sont issus de marchés notifiés en 2022. De manière analogue, les marchés notifiés en 2023 ont généré 0,51 M€ d’économie qui se reportent en 2024.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 8 – Améliorer le délai d'instruction des demandes d'indemnisation des victimes des essais nucléaires
 
@@ -1449,7 +1419,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits dans la loi du 5 janvier 2010 modifiée.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1512,7 +1481,6 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1542,7 +1510,6 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t136 pages=41 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1602,7 +1569,6 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t339 pages=42 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1631,7 +1597,6 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -1681,7 +1646,6 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t136 pages=44 -->
 - **Titre** : DÉCRETS DE DÉPENSES ACCIDENTELLES
@@ -1731,7 +1695,6 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1759,7 +1722,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1796,7 +1758,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t672 pages=47 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1811,7 +1772,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits du programme 129 demandés dans le projet de loi de finances (PLF) pour 2023 s’élevaient à 810,56 M€ en AE et 797,93 M€ en CP, dont 278,27 M€ en AE et CP de crédits de titre 2.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 Les crédits de titre 2 ont été augmentés de +2,82 M€ par l’amendement n° AN – II -685 déposé par le Gouvernement à l’Assemblée nationale.
 
@@ -1860,7 +1820,6 @@ Transferts entrants :
 - 0,09 M€ de crédits dont 0,03 M€ de CAS pensions en provenance du programme 152 « gendarmerie nationale » au titre du transfert d’un agent au profit de l’OSIIC ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 - 0,06 M€ de crédits dont 0,02 de CAS pensions depuis le programme 147 « politique de la ville », pour compenser le coût d’une mise disposition dans le cadre du dispositif des délégués du préfet à la politique de la ville ;
 
@@ -1907,7 +1866,6 @@ Les crédits hors titre 2 ouverts en LFI 2023 s’élèvent à 532,98 M€ en AE
 - Un décret pour dépenses accidentelles et imprévisibles pour le financement des fonds spéciaux (20 M€ en AE et CP) ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 - Le rattachement de 56 M€ en AE et en CP de fonds de concours dont notamment :
 
@@ -1946,7 +1904,6 @@ Le programme 129 comprend douze fonds de concours en 2023 (pour un total de 58,5
 - le fonds n° 12-1-2-673 « Participations diverses aux frais de déplacement liés aux interventions de l’agence nationale de sécurité des systèmes d’information » (hors titre 2), à destination du BOP SGDSN. Aucun rattachement n’a été opéré en 2023 sur ce fonds ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 - le fonds n° 12-1-1-00827 « PFUE » (hors titre 2), abondé de 0,09 M€ en 2023 ;
 
@@ -1976,7 +1933,6 @@ La réserve de précaution hors titre 2 s’est élevée dès lors à 30 551 039
 En titre 2, la réserve de précaution sera annulée par la loi relative aux résultats de la gestion et portant approbation des comptes 2023. Hors titre 2, la réserve a été dégelée à hauteur de 8,56 M€ en AE et de 6,13 M€ en CP dans le cadre du schéma de fin de gestion. Le solde a été annulé par la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -2024,7 +1980,6 @@ Le plafond d’emplois du programme 129 s’élevait à 3 027 ETPT en LFI 2023. 
 - +0,3 ETPT, depuis le programme 215 « Conduite et pilotage des politiques de l’agriculture », à destination du SGAE au titre du transfert d’un poste d’adjoint au secteur de l’environnement, énergie, climat.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 - 1 transfert sortant : -2 ETPT
 
@@ -2055,7 +2010,6 @@ Cette sous-exécution de -46,5 ETP par rapport à la LFI 2023 concerne principal
 - Le Haut-commissariat au Plan (HCP) et le Conseil national de la Refondation (CNR), ainsi que le secrétariat général du gouvernement qui ont respectivement sous-exécuté leur schéma d’emplois de -3 et de -7 ETP. En revanche, le Secrétariat général à la Planification écologique a été autorisé à anticiper dès 2023 son schéma d’emploi de +10 ETP programmé pour 2024.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2097,7 +2051,6 @@ Cette sous-exécution de -46,5 ETP par rapport à la LFI 2023 concerne principal
 L’effectif rémunéré par le programme est composé à 64 % d’agents contractuels. Ces derniers exercent majoritairement leurs fonctions dans des secteurs en tension ou dans des métiers pour lesquels il n’existe pas de filière spécifique au sein de la fonction publique, notamment pour les métiers de la communication, de la publication et de l’informatique de haut niveau.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t589 pages=55 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -2114,7 +2067,6 @@ La dépense de titre 2 pour les apprentis en 2023 est de 1,62 M€ pour le progr
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet « Performance » du présent document.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t151 pages=56 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2174,7 +2126,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale « P
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 L’exécution du titre 2 hors CAS « Pensions » pour l’année 2022 a été de 208,12 M€. Les principaux facteurs d’évolution de ce socle ont été les suivants :
 
@@ -2213,7 +2164,6 @@ Les coûts moyens par catégorie ventilés ci-dessus ne comprennent que les agen
 Le recrutement de profils spécialisés et plus expérimentés explique que les coûts d’entrée des contractuels soient supérieurs aux coûts de sortie.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t151 pages=58 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2250,7 +2200,6 @@ Le montant des mesures catégorielles financées en 2023 par le programme 129 es
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t171 pages=59 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2284,7 +2233,6 @@ Le montant des mesures catégorielles financées en 2023 par le programme 129 es
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Consommation sur engagements antérieurs
 
@@ -2313,7 +2261,6 @@ Le montant des engagements non couverts par des paiements au 31/12/2023 s’él�
 - 7,19 M€ de restes à payer pour les autres services du programme.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 ### Justification par action
 
@@ -2362,7 +2309,6 @@ L’action 01 du programme porte les moyens de plusieurs structures rattachées 
 Les crédits de fonctionnement de l’intendance de la Première ministre sont destinés à couvrir les besoins en produits alimentaires, personnels intérimaires de restauration, produits non alimentaires (matériel, produits d’entretiens, etc.).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Service d’information du Gouvernement (15,69 M€ en AE et 13,99 M€ en CP)
 
@@ -2415,7 +2361,6 @@ Les dépenses de fonctionnement du CIVEN sont en diminution (0,68 M€ en 2023, 
 Après retraitement des erreurs d’imputation, les dépenses d’intervention rattachées à l’action 01 (sous-action 2) se sont élevées à 7,2 M€ en AE et en CP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 Elles recouvrent essentiellement les subventions accordées par la Première ministre aux fondations et associations œuvrant en faveur des droits de l’Homme ou au développement de la citoyenneté, pour lesquelles la consommation s’est élevée à 7,1 M€.
 
@@ -2445,7 +2390,6 @@ Il est à noter une erreur d’imputation de l’action 1 à l’action 10 (1-1-
 L’action 02 regroupe les dépenses du Secrétariat général de la défense et de la sécurité nationale (SGDSN), du Groupement interministériel de contrôle (GIC) et les fonds spéciaux.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Sous-action 2.1 - Secrétariat général de la défense et de la sécurité nationale (hors GIC)
 
@@ -2499,7 +2443,6 @@ Le groupement interministériel de contrôle (GIC), rattaché à la Première mi
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2538,7 +2481,6 @@ Fonctionnement courant immobilier : 12,27 M€ en AE et 22,11 M€ en CP
 - Ces crédits ont financé les dépenses immobilières des sites de l’Hôtel national des Invalides, de la Tour Mercure, du fort du Mont-Valérien et de la zone de stockage de Pantin. Les dépenses recouvrent les loyers, charges, taxes, dépenses d’énergie et de fluides, ainsi que les services aux bâtiments comme la maintenance multitechnique, la sécurité ou le nettoyage.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 Fonctionnement courant de la structure : 9,91 M€ en AE et 8,90 M€ en CP
 
@@ -2577,7 +2519,6 @@ Les dépenses de fonctionnement du Groupement interministériel de contrôle (GI
 - 11,19 M€ d’AE et 9,39 M€ de CP pour des dépenses métiers : l’acquisition ou le renouvellement de licences, l’acquisition et la maintenance d’équipements informatiques et l’accompagnement par des prestataires sur des projets informatiques complexes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -2616,7 +2557,6 @@ Les dépenses d’investissement du GIC (immobilisations corporelles) en 2023 co
 En 2023, les dépenses d’intervention du SGDSN (hors GIC) ont représenté 5,12 M€ d’AE et 4,56 M€ de CP intégralement constituées de transferts aux autres collectivités. Elles comprennent notamment des subventions à des groupements d’intérêt public, à des associations et à des instituts.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t167 pages=68 -->
 - **Titre** : ACTION 03 – Coordination de la politique européenne
@@ -2658,7 +2598,6 @@ Par rapport à l’exécution 2022, les éléments notables concernent :
 - la hausse conséquente de la participation financière de la France aux frais d’interprétation des réunions du Conseil et de ses instances qui est liée au nombre de réunions et au volume élevé des interprétations réalisées 2023 dans le cadre de la promotion de l’usage du français. Trois appels de fonds concernant les frais d’interprétariat ont ainsi été adressés par le Secrétariat général du Conseil (SGC) en 2023, ce qui porte l’exécution pour ce poste de dépense à 2,92 M€ contre 2 M€ prévus en LFI ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 - la poursuite des opérations de numérisation des archives du SGAE. Le rythme régulier des travaux effectués par le prestataire en 2023 conduit à une dépense qui s’est élevée à 0,25 M€ en AE et 0,67 M€ en CP ;
 
@@ -2695,7 +2634,6 @@ Au 22 décembre 2023, 2 665 € sont en cours d’attribution (FRAC) au CBCM : c
 Par ailleurs, le MENJS a reversé au budget général 81 022 € correspondant au reliquat de la subvention « Lycées d’Europe » (PAM 12-0359CMIN-C06E-AUT272) de 300 000 €.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t180 pages=70 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 10 – Soutien
@@ -2747,7 +2685,6 @@ Cette direction peut se voir confier l’animation, la coordination et le pilota
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2774,7 +2711,6 @@ Fonctionnement courant :  3,4 M€ en AE et 3,5 M€ en CP
 Les dépenses de fonctionnement courant affichent une augmentation de 0,2 M€ en CP par rapport à la prévision notamment justifiée par une hausse des dépenses automobiles.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 Autres dépenses de fonctionnement : 1,2 M€ en AE et 1,3 M€ CP
 
@@ -2815,7 +2751,6 @@ Le centre de documentation des services de la Première ministre propose des pre
 Frais de déplacements et transports : 3,7 M€ en AE et 3,9 M€ en CP Ce poste de dépense intègre notamment le coût des vols gouvernementaux, pour un montant de 1 M€ faisant l’objet de remboursements auprès du ministère des Armées. Le montant global est en augmentation par rapport à 2022 en raison d’une activité soutenue conjuguée à l’impact de l’inflation sur les coûts des services de transport et d’hébergement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 Frais de représentation : 0,9 M€ en AE et 1,1 M€ en CP
 
@@ -2846,7 +2781,6 @@ Trois fonds de concours ont porté des dépenses en 2023 : -1-1-00499 « Contrib
 -1-2-00523 « Participation du fonds pour l’insertion des personnes handicapées dans la fonction publique au renforcement des mesures d’insertion » : 0,05 M€ en AE et en CP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t180 pages=74 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 11 – Stratégie et prospective
@@ -2877,7 +2811,6 @@ Toutes les études n’ayant pu être lancées au 31 décembre 2022, le solde de
 En 2023, 0,25 M€ ont été engagés pour des appels à projets de recherche et 0,24 M€ ont été payés. Le solde sera versé en 2024 à la livraison des rapports d’étude par les équipes de recherche. A ce titre, un report de 0,1 M€ en CP est opéré sur 2024.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t157 pages=75 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2928,7 +2861,6 @@ Au 31 décembre 2023, les dépenses d’intervention de France Stratégie et des
 - l’imputation par erreur d’un retrait d’engagement juridique basculé sur l’action 11, à la place de l’action 15 pour 0,06 M€ en AE.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 ##### FONDS DE CONCOURS / ATTRIBUTION DE PRODUITS
 
@@ -2960,7 +2892,6 @@ L’action de la Grande chancellerie de la Légion d’honneur est détaillée d
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t167 pages=77 -->
 - **Titre** : ACTION 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives
@@ -2999,7 +2930,6 @@ Placée sous l’autorité de la Première ministre, la MILDECA est chargée de 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -3018,7 +2948,6 @@ La répartition de la consommation des CP en 2023 est la suivante : 46 % pour le
 La prévision en LFI de ce poste de dépenses ne peut être donnée avec exactitude compte tenu des facteurs de consommation intégralement maîtrisés par les ministères bénéficiaires du fonds de concours, du choix de la répartition des achats aux imputations budgétaires réellement positionnées dans les actes de gestion. C’est pourquoi, par convention, le montant prévisionnel du fonds est positionné sur les dépenses de fonctionnement.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -3037,7 +2966,6 @@ Les rattachements de fonds de concours se font tout au long de l’année en fon
 Le montant de fonds de concours disponible pour l’exécution 2023 est de 47 488 985 M€ en AE et 78 852 415 M€ en CP, soit le montant de FDC rattaché en 2022 (45 488 985 €) et le non consommé des crédits de fonds de concours disponibles en 2022 (2 000 000 € en AE et de 33 363 430 € en CP).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Concernant l’utilisation par la MILDECA de ses fonds de concours
 
@@ -3050,7 +2978,6 @@ Au titre de la campagne 2023, le FDC Drogues a permis à la Gendarmerie National
 La Direction Générale des Douanes et Droits Indirects (DGDDI) a également pu mettre en œuvre diverses actions indispensables à la bonne exécution des priorités en matière de lutte contre les stupéfiants (acquisition de spectromètres, caméras optroniques, renforcement des capacités dites cyber). La DGDDI a également pu porter des projets expérimentaux grâce au soutien du fonds (analyseurs de stupéfiants de type innovant, herse robotisée). Sept projets d’envergure internationale ont notamment vu le jour en 2023. Pour ce qui concerne le ministère de la Justice, le fonds de concours contribue depuis plusieurs années à la modernisation du traitement par les juridictions de la délinquance liée aux stupéfiants. A cet égard, le fonds de concours drogues a permis à la Direction des Affaires Criminelles et des Grâces (DACG) de poursuivre en 2023 le développement et le déploiement d’un outil de pilotage et de partage d’informations (« Système Informatisé de Recoupement, d’Orientation et de Coordination des procédures de criminalité organisée » SIROCCO), à destination des juridictions inter-régionales spécialisées, compétentes en matière de trafic de stupéfiants de grande complexité, afin de permettre, notamment, le recoupements d’informations et l’émergence du renseignement judiciaire, enjeu stratégique majeur en matière de lutte contre le haut du spectre des trafics de stupéfiants). En 2023, le fonds de concours a également permis à la Direction des Services Judiciaires (DSJ), la Direction de l’Administration Pénitentiaire (DAP) et la Direction de la Protection Judiciaire de la Jeunesse (DPJJ) de financer des projets de prévention ou d’accompagnement des personnes placées sous-main de justice qui présentent des addictions aux stupéfiants présentés par les juridictions, les établissements pénitentiaires ou les structures de la PJJ et construits avec les associations locales (projet de sensibilisation dans les prisons ou les foyers, projets plus structurés de renforcement des compétences psychosociales, projets d’accompagnement individuel renforcé des personnes présentant un haut niveau de dépendance aux produits, financement d’une unité expérimentale dédiée aux usagers de drogues au centre pénitentiaire de Neuvic…). En outre, l’École Nationale de la Magistrature (ENM) a pu porter des projets de formations d’équipes pluridisciplinaires (magistrats, soignants, professionnels de la justice) à la justice résolutive de problème qui constitue un programme d’intervention innovant, inspiré des pratiques anglo-saxonnes, destiné aux personnes les plus dépendantes et présentant un fort risque de récidive.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 Enfin, la Direction des Affaires Européennes et Internationales (DAEI) du ministère de la Justice finance grâce au fonds de concours des projets visant à renforcer la coopération judiciaire internationale dans les affaires de trafic de stupéfiants.
 
@@ -3065,7 +2992,6 @@ La sous-consommation de crédits sur le fonds 1-2-00864 en fin de gestion est g�
 En dernier lieu, les dépenses d’investissement (titre V) des ministères bénéficiaires du fonds présentent par nature un caractère pluriannuel en terme d’amortissement des biens immobilisés qui rend difficile une consommation simultanée en AE et CP en exercice de gestion courant.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t167 pages=82 -->
 - **Titre** : ACTION 16 – Coordination de la politique numérique
@@ -3106,7 +3032,6 @@ Ces crédits ont été consommés intégralement comme suit :
 Les restes à payer s’élèvent à 0,98 M€ de CP. Toutes les dépenses ont été rattachées dans CHORUS à l’axe analytique « 12-PLAN RELANCE COVID ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t157 pages=83 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3144,7 +3069,6 @@ Les écarts constatés entre l’exécution 2023 et l’exécution 2022 (+8,5 M�
 ###### Dépenses de fonctionnement hors fonds de concours (47,5 M€ en AE et 46,1 M€ en CP)
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Le département « Infrastructures et services opérés » (ISO) à hauteur de 28,7 M€ en AE et 25,5 M€ en CP
 
@@ -3193,7 +3117,6 @@ Le département « Opérateur » à hauteur de 14,2 M€ en AE et 15,4 M€ en C
 - Formation des agents, coaching, évènements internes pour 0,3 M€.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 ###### Le département « Appui, conseil et Expertise » (ACE) à hauteur de 2,4 M€ en AE et 3,4 M€ en CP
 
@@ -3238,7 +3161,6 @@ Le département Étalab a versé différentes subventions au cours de l’année
 - CNRS pour 1 M€
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 La subvention du CNRS de 1 M€ a été engagée en totalité et payée en 2023 à hauteur de la moitié, soit 0,5 M€. Il s’agit de dépenses sur le fonds de concours PIA HT2 correspondent principalement à la convention de partenariat entre la DINUM et le CNRS pour un montant de 1 M€ qui doit permettre au Datalab de se doter d’une puissance de calcul suffisante pour poursuivre ses travaux sur des produits d’intelligence artificielle (IA) générative à destination des premiers cas d’usage déjà identifiés dans les administrations (Services Public +, France Services), visant un déploiement opérationnel en janvier 2024. Le solde des restes à payer de cette subvention sera étalé sur 3 ans.
 
@@ -3255,7 +3177,6 @@ La consommation 2023 est répartie comme suit :
 Le projet « Opérer des outils numériques mutualisés de qualité et de confiance » OOTS rattaché au fond de concours PIA, a engagé en 2023 : 384 k€ en AE et 44 k€ en CP.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3318,7 +3239,6 @@ Le projet « Opérer des outils numériques mutualisés de qualité et de confia
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
@@ -3346,7 +3266,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t136 pages=89 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3378,7 +3297,6 @@ La sous-consommation du plafond d’emplois (-40 ETPT) résulte essentiellement 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -3405,7 +3323,6 @@ Près de 267 décorations ont également été attribuées aux étrangers. Enfin
 Il a, par ailleurs, été répondu à un peu plus 3 500 demandes pour les recherches généalogiques de décorés, chiffre en légère augmentation par rapport aux années précédentes. Le respect du délai de paiement des fournisseurs par la grande chancellerie, dont le délai moyen pour l’année 2023 est de 13 jours, soit une très légère hausse par rapport au délai moyen de 2022 (11 jours).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t191 pages=91 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3439,7 +3356,6 @@ En matière immobilière, des opérations ont été engagées sur les trois site
 - Sur le site des Loges, 0,47 M€ pour la rénovation des toitures, 0,2 M€ pour le sol des sanitaires du dortoir Lily et 0,14 M€ pour réaliser divers travaux.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -3489,7 +3405,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 - l’augmentation des denrées alimentaires de 38 %, soit une hausse de 0,21 M€ en 2023 par rapport à 2021 en raison de l’inflation et de la rareté des matières premières sur les circuits commerciaux traditionnels demandant à élargir le champ et les coûts d’approvisionnement pour maintenir les pensions des maisons d’éducation ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 - l’augmentation du coût des fluides de 46 %, soit une hausse de 0,51 M€ en 2023 par rapport à 2021.
 
@@ -3525,7 +3440,6 @@ L’important niveau de trésorerie (17,94 M€) au 31/12/2023 se justifie notam
 - Un solde de valeurs mobilières de placement pour un montant de 0,85 M€ issues d’un legs datant de 1925.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 Ces éléments ramènent le niveau de trésorerie immédiatement disponible à 7,51 M€, soit un montant correspondant à 85 jours de fonctionnement (dépenses de fonctionnement et charges de personnel incluses).
 
@@ -3572,7 +3486,6 @@ Le décompte des emplois en 2022 avait été modifié par rapport à 2021 en int
 Onze départs à la retraite ont été finalement dénombrés en 2023, au-delà des 9 prévus. En raison de la nature de leurs fonctions, neuf de ces agents ont été remplacés, après quelques mois de vacance de poste pour plusieurs d’entre eux.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 Seul le poste de conservateur du musée n’a pas été pourvu., dans l’attente des conclusions du travail d’un comité de réflexion sur la politique culturelle et l’organisation du musée. Celui-ci étant aujourd’hui achevé, le poste de conservateur directeur du musée de la Légion d’honneur et des ordres de la chevalerie est maintenant ouvert.
 
@@ -3605,7 +3518,6 @@ Emplois non rémunérés par l’établissement :
 - Six personnels mis à disposition contre remboursement (et non 4 comme mentionnés dans le tableau) : soit un gendarme (ministère de l’intérieur), deux officiers mariniers (marine nationale), un soldat (armée de terre), un personnel civil (ouvrière d’État de l’armée de terre) mis à disposition jusqu’en août 2023, un officier de l’armée de l’air mis à disposition en permanence à titre gratuit, aide de camp du grand chancelier.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR IHEDN - Institut des hautes études de Défense nationale
 
@@ -3644,7 +3556,6 @@ L’exécution budgétaire 2023 marquée par une réévaluation de la SCSP a ét
 Le montant de la SCSP octroyée par le programme 129 en 2023 a été réévalué par rapport à celui de 2022 permettant ainsi à l’IHEDN de consolider son offre de formations. La SCSP s’est ainsi élevée à 7,65 M€ en 2023 et représente 64 % des recettes encaissées.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -3690,7 +3601,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t151 pages=98 -->
 - **Titre** : TRÉSORERIE
@@ -3742,7 +3652,6 @@ Le niveau de trésorerie au 31/12/2023 est de 4 076 177 €.
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 <!-- tableau id=p099-t141 pages=99 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3802,7 +3711,6 @@ Le niveau de trésorerie au 31/12/2023 est de 4 076 177 €.
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t151 pages=100 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3835,7 +3743,6 @@ Créé en 1993, l’OFDT est un groupement d’intérêt public (GIP) à durée 
 L’OFDT a pour objectif d’éclairer ses membres fondateurs, les pouvoirs publics, ainsi que les professionnels du champ et le grand public, sur le phénomène des drogues licites et illicites et des tendances addictives, incluant les jeux d’argent et de hasard. L’OFDT produit directement des connaissances scientifiques et en assure la valorisation grâce à trois types d’outils : des enquêtes épidémiologiques nationales ; des dispositifs d’observation qualitatifs, dont les coordinations régionales TREND et SINTES qui contribuent activement à la veille sanitaire liée aux drogues ; des analyses de l’offre, des marchés licites et illicites et des politiques publiques. L’OFDT s’attache également à analyser et synthétiser les données disponibles relatives aux drogues et aux conduites addictives émanant de sources différentes (dont les services statistiques ministériels), en vue d’une mise à disposition des informations scientifiquement validées. Cette fonction de centralisation et de diffusion des connaissances sur les phénomènes d’usage et de trafic est redoublée par le rôle de référent de l’OFDT en matière de documentation nationale sur les drogues et les tendances addictives. L’OFDT assure également un rôle d’aide à la décision publique en apportant son concours au suivi des plans nationaux de mobilisation contre les addictions. L’OFDT est le correspondant français (point focal national) du REITOX (Réseau européen d’information sur les drogues et les toxicomanies) coordonné par l’Observatoire européen des drogues et des toxicomanies (European Monitoring Centre for Drugs and Drug Addiction/EMCDDA).
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3852,7 +3759,6 @@ L’OFDT est organisé en trois unités (deux unités scientifiques et un secré
 L’OFDT a poursuivi la mise en œuvre de son programme de travail 2022-2024, avec notamment la réalisation de deux enquêtes représentatives visant à mesurer la prévalence d’usage de drogues en 2023. La première, menée à la demande de la MILDECA et du ministère de la santé, avec le soutien du Fonds de lutte contre les addictions, a interrogé la population générale adulte (EROPP), afin d’actualiser les données d’usages de substances psychoactives et de pratiques de jeux d’argent et de hasard. La seconde, menée auprès des personnes détenues (n=2 400), vise à connaître la prévalence et les modalités d’usage des drogues et substances psychoactives en détention (ESSPRI). Les résultats de ces deux enquêtes seront publiés en 2024. Enfin, dans le cadre de la présidence française du Conseil de l’Union européenne, l’OFDT a participé directement aux réflexions relatives au nouveau mandat de l’Agence européenne des drogues (EMCDDA).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p102-t165 pages=102 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3903,7 +3809,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 <!-- tableau id=p103-t141 pages=103 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3950,7 +3855,6 @@ La trésorerie est stable sur la période.
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t130 pages=104 -->
 - **Unité** : (en milliers d'euros)
@@ -4012,7 +3916,6 @@ La trésorerie est stable sur la période.
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 <!-- tableau id=p105-t127 pages=105 -->
 - **Unité** : (en milliers d'euros)
@@ -4057,7 +3960,6 @@ Par ailleurs, ont été consommés 4 ETPT hors plafond. Ces emplois corresponden
 # PROGRAMME 308 : Protection des droits et libertés
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4086,7 +3988,6 @@ La mutualisation des fonctions support entre les différentes autorités indépe
 Par ailleurs, conformément à la circulaire du 19 avril 2022 du ministre délégué chargé des comptes publics, relative à la préparation des volets « performance » des rapports annuels de performance du projet de loi de finances pour 2023, trois indicateurs dits « transversaux » de l’objectif « Optimiser la gestion des fonctions support », ont été supprimés : l’efficience bureautique, l’efficience de la gestion des ressources humaines et le respect de l’obligation d’emploi des personnes handicapées tandis que l’indicateur « Efficience de la gestion immobilière » est conservé.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4113,7 +4014,6 @@ Par ailleurs, conformément à la circulaire du 19 avril 2022 du ministre délé
 ##### INDICATEUR 3.1 : Efficience de la gestion immobilière
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4170,7 +4070,6 @@ dénominateur : nombre d’ ETP d’agents traitants.
 (*) Il est précisé que le nombre de saisines (alertes, réclamations, signalements et plaintes confondues) n’est pas équivalent au nombre de dossiers instruits. En effet, si toutes les saisines sont enregistrées et analysées par les services de l’Arcom, l’instruction d’un dossier peut correspondre à une saisine unique ou plusieurs lorsqu’elles sont identiques dans leur objet.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 Commission d’accès aux documents administratifs (CADA)
 
@@ -4219,7 +4118,6 @@ Le service des relations avec les publics (SRP) est le guichet (« front office 
 En 2023, le SRP a constaté une baisse des requêtes écrites (-12 %) avec 16 314 sollicitations (contre 18 462 en 2022). Cette différence correspond au volume de 2022 des demandes d’exercice indirect de droit qui bénéficient depuis 2023 de leur propre téléservice différencié. Aussi, le volume des demandes d’information est globalement similaire à l’année précédente, avec un taux de réalisation des requêtes supérieur à 94 % en 2023 avec 15 388 requêtes traitées. Le SRP a recruté, en 2023, plusieurs nouveaux arrivants en remplacement et 1 ETP non permanent recruté à titre de renfort compte tenu des volumes importants et de la complexité accrue des sollicitations écrites reçues. L’équipe a dû consacrer du temps à la formation du nouvel effectif, ce qui explique une réalisation à 1 810 sollicitations écrites traitées par ETP affecté à cette mission, au lieu de la cible de 1 900, mais ce qui devrait permettre d’atteindre les objectifs fixés pour 2024 (1 900).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Commission d’accès aux documents administratifs (CADA)
 
@@ -4257,7 +4155,6 @@ En d’autres termes, en l’absence d’application de cette nouvelle procédur
 Autorité de régulation de la communication audiovisuelle et numérique (ARCOM) Prévu par la loi n° 2021-1382 du 25 octobre 2021 relative à la régulation et à la protection de l’accès aux œuvres culturelles à l’ère numérique, le rapprochement du Conseil supérieur de l’audiovisuel (CSA) et de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (Hadopi) a donné naissance, le 1er janvier 2022, à l’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM). Afin d’intégrer une des missions historique et importante de l’ex-Hadopi, le périmètre des saisines traitées par an et par ETP a été étendu en 2022 aux saisines relatives à la réponse graduée qui, compte tenu de leur volumétrie très importante, a très largement modifié l’indicateur à partir de 2023.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 Le nombre de saisines relatives à la réception de la radio est inférieur à 2022, passant de 161 à 80 ; il s’agit principalement d’interventions d’élus et de collectivités en faveur de candidats à des appels aux candidatures.
 
@@ -4274,7 +4171,6 @@ Le nombre d’ ETP affectés à cette mission est ajusté pour refléter la bais
 Le nombre de saisines relatives à la réception de la radio est inférieur à 2022, passant de 161 à 80 ; il s’agit principalement d’interventions d’élus et de collectivités en faveur de candidats à des appels aux candidatures.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 S’agissant des saisines sur des programmes, la réalisation 2023 est en diminution par rapport à 2022 et à la prévision 2023. Le nombre d’alertes du formulaire « Alertez-nous sur un programme » est passé de 48 200 saisines en 2022 à 31 600 saisines en 2023, soit une baisse de 34 % en un an. Cette baisse s’explique notamment par la mise en place, à l’occasion de la création de l’ARCOM, d’outils serviciels et pédagogiques pour répondre aux questions et remarques adressées par les téléspectateurs et auditeurs, ainsi que par le recours croissant des téléspectateurs aux réseaux sociaux pour exprimer leur perception d’un programme.
 
@@ -4299,7 +4195,6 @@ Le nombre d’ ETP affectés à cette mission est ajusté pour refléter la bais
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 115 -->
 
 Commentaires techniques
 
@@ -4336,7 +4231,6 @@ En application du nouveau plan de contrôle entré en vigueur début 2023, la Ha
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -4417,7 +4311,6 @@ Les données sont fournies par le secrétariat général de la Commission d’ac
 [^1]: [1] Un acte d’instruction est un envoi postal ou électronique adressé à l’auteur de la plainte, au mis en cause ou à un tiers par le service gestionnaire des plaintes (hors accusé de réception)
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 Modalités de calcul
 
@@ -4440,7 +4333,6 @@ La CNIL a reçu, en 2023, 16 433 plaintes. En progression de 35 % par rapport à
 La forte croissance du nombre de plaintes reçues a cependant eu une incidence sur le délai moyen de premier traitement qui a augmenté passant de 89 jours en 2022 à 94 jours en 2023. L’arrivée de plaintes en « masse » (à titre d’exemple, la CNIL a reçu environ 1 500 plaintes contre un même organisme en 1 semaine seulement) a pu avoir une incidence sur le délai de prise en charge. Par ailleurs, la CNIL poursuit son travail d’apurement progressif des dossiers plus anciens ; à cette occasion, elle a parfois effectué un premier traitement sur des plaintes anciennes, rallongeant alors le délai moyen de premier traitement.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Commission nationale de contrôle des techniques de renseignement (CNCTR)
 
@@ -4457,7 +4349,6 @@ Après une nette amélioration de 2015 à 2018, le délai de traitement des sais
 Cette bonne performance tient à une meilleure organisation du pôle en charge du traitement des saisines avec notamment le recrutement de deux jeunes avocats collaborateurs pour le traitement de réponses aux courriers.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 119 -->
 
 ##### Comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE)
 
@@ -4485,7 +4376,6 @@ L’année 2023 a été une année de consolidation de l’activité de l’Arco
 Si durant le dernier trimestre 2022 l’Arcom avait reçu seulement 22 saisines émanant de quatre ayants droit, pour un total de 45 noms de domaine effectivement bloqués par les FAI, elle a reçu 15 saisines au 1er trimestre 2023, pour un total de 68 noms de domaine effectivement bloqués par les FAI. Le rythme s’est accéléré au fil des trimestres, pour arriver sur l’ensemble de l’année 2023 à 88 saisines pour total de 549 noms de domaine effectivement bloqués par les FAI.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 Une fois l’Arcom saisie, le délai habituel d’instruction des dossiers par l’Arcom est d’environ 8 à 9 jours, mais certains dossiers présentant des caractéristiques particulières (service IPTV par exemple) peuvent nécessiter des opérations de vérification plus complexes et plus longues.
 
@@ -4522,7 +4412,6 @@ Le mode de comptabilisation de l’indicateur relatif au nombre contrôles condu
 Auparavant, chaque lieu de privation de liberté visité quelle que soit sa taille comptait pour une unité. En 2022, sans remettre en cause la cible de 150 contrôles annuels, le mode de comptabilisation de l’indicateur comporte un système de pondération selon la taille du lieu de privation de liberté et du nombre de places de personnes hébergées.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 La pondération est la suivante :
 
@@ -4567,7 +4456,6 @@ Les diverses actions qu’avaient initiée la CNIL pour affronter l’augmentati
 L’année 2023 a été marquée par une augmentation sensible du nombre de contrôles réalisés au sein des services de renseignement par rapport aux années précédentes. Ainsi, 136 contrôles sur pièces et sur place ont été réalisés, à comparer aux 121 contrôles menés en 2022, soit une augmentation de près de 12 %. Malgré le développement des moyens de contrôle à distance qui a vocation à se poursuivre, les déplacements au sein des services demeurent la méthode de contrôle privilégiée par la CNCTR. Ils sont en effet l’occasion de mener un dialogue utile et efficace avec les services et garantit à la commission une bonne connaissance du fonctionnement et des difficultés rencontrées par chacun d’entre eux.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 Comme cela a été souligné l’an passé, il n’en demeure pas moins que la poursuite de l’essor des contrôles à distance, non comptabilisés dans l’indicateur, est indispensable au regard de l’accroissement constant du nombre de techniques mises en œuvre par les services et de leur degré de complexité. Ces contrôles à distance n’ont pas vocation à se substituer à ceux diligentés dans les locaux des services de renseignement mais constituent une modalité complémentaire d’exercice des missions confiées à la commission permettant d’améliorer l’efficacité et la qualité des contrôles menés sur pièces et sur place et de faire face à l’augmentation du volume de données recueillies par les services de renseignement. L’année 2023 a été l’occasion de concrétiser plusieurs orientations retenues au cours d’un séminaire interne consacré à l’activité de contrôle a posteriori courant 2022, avec la désignation d’un coordonnateur des activités de contrôle a posteriori et la mise en place d’une permanence, assurée par deux chargés de mission, dédiée au suivi de ces activités, permettant à la fois d’identifier les sujets de vigilance et de mieux cibler les contrôles ultérieurs. Dans la lignée de ces efforts menés en 2022 et 2023, l’approfondissement et l’amélioration des activités de contrôle a posteriori constituent toujours l’un des objectifs majeurs et prioritaires que se fixe la CNCTR pour les années à venir.
 
@@ -4600,7 +4488,6 @@ Sources de données : ces données sont fournies par le Contrôleur général de
 Modalités de calcul : Le délai moyen de publication porte sur les rapports de l’année N-1. Il s’agit du délai en mois entre la date de réalisation de la visite et la publication du rapport définitif sur le site internet du Contrôleur général des lieux de privation de liberté.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 123 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4651,7 +4538,6 @@ Modalités de calcul : les résultats, exprimés sous forme de pourcentage, sont
 Ne sont pas comptabilisées dans ce calcul les mises en demeure pour lesquelles aucune réponse n’est demandée à l’organisme concerné pour justifier de sa mise en conformité (article 20-II de la loi n° 78-17 du 6 janvier 1978 relative à l’informatique, aux fichiers et aux libertés).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 Contexte 2023 de l’indicateur
 
@@ -4678,7 +4564,6 @@ Tandis que le second est, comme prévu, en baisse sur cet exercice 2023 (pour ra
 On constate le maintien à un haut niveau de cet indicateur qui traduit l’efficacité des décisions de mises en conformité adressées par la CNIL aux responsables de traitement, ce qui est conforme à la cible 2023 (90 %).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 #### OBJECTIF 2 – Éclairer la décision politique en offrant une expertise reconnue
 
@@ -4756,7 +4641,6 @@ Modalités de calcul
 Du 1er janvier au 31 décembre de l’année N, nombre de rapports et études publiés, nombre d’interventions du président et des membres de l’Arcom devant les commissions parlementaires et nombre de modifications proposées.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4787,7 +4671,6 @@ Au plan international, l’année 2023 a aussi été marquée par une intense ac
 - l’examen périodique universel (EPU) de la France devant le Conseil des droits de l’homme des Nations unies (début de la procédure en mai 2023 et clôture en septembre 2023) ;
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 - les interactions avec les organes du Conseil de l’Europe ont également été soutenues (Commissaire aux droits de l’homme, Cour européenne des droits de l’Homme, groupes de travail du Conseil de l’Europe…).
 
@@ -4816,7 +4699,6 @@ La réalisation 2023 (91) est supérieure à la réalisation 2022 (82) et à la 
 En 2023 l’Autorité a consacré 4 études à la représentation des femmes dans les médias : « Analyse du poids des retransmissions de compétitions sportives féminines à la télévision entre 2018 et 2021 » ; « Étude sur la représentation des femmes dans les publicités télévisées » ; « La représentation des femmes à la télévision et à la radio – Rapport sur l’exercice 2022 » ; « Sport féminin : panorama des pratiques de consommation audiovisuelle ». Les membres du collège ont participé à 22 auditions de commissions parlementaires contre 16 en 2022 en raison d’une activité législative soutenue en lien avec les compétences de l’Autorité (loi visant à encadrer l’influence commerciale et à lutter contre les dérives des influenceurs sur les réseaux sociaux ; loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne ; projet de loi visant à sécuriser et réguler l’espace numérique ; règlements européens Digital Services Act (DSA) et Digital Markets Acts (DMA)).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Budget général / Budget annexe -->
 
 Les membres ont également participé à 10 interventions publiques contre 8 en 2022.
 
@@ -4872,7 +4754,6 @@ Le sous-indicateur 1 est en augmentation de 11 % par rapport à 2022 et en baiss
 Le sous-indicateur 2 est stable par rapport à la réalisation 2022. Le regroupement de l’ensemble des agents du siège de l’Arcom (hors comités territoriaux de l’audiovisuels situés en régions) sur le site de la tour Mirabeau, sans prise à bail complémentaire, expliquait le passage de 15 à 13 m² entre 2021 et 2022.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 129 -->
 
 ## Présentation des crédits
 
@@ -4935,7 +4816,6 @@ Le sous-indicateur 2 est stable par rapport à la réalisation 2022. Le regroupe
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4965,7 +4845,6 @@ Le sous-indicateur 2 est stable par rapport à la réalisation 2022. Le regroupe
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t136 pages=131 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -5019,7 +4898,6 @@ Le sous-indicateur 2 est stable par rapport à la réalisation 2022. Le regroupe
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5068,7 +4946,6 @@ Le sous-indicateur 2 est stable par rapport à la réalisation 2022. Le regroupe
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 ## Justification au premier euro
 
@@ -5105,7 +4982,6 @@ Le sous-indicateur 2 est stable par rapport à la réalisation 2022. Le regroupe
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 <!-- tableau id=p135-t136 pages=135 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5149,7 +5025,6 @@ Le montant des crédits disponibles pour 2023 était de 65,8 M€ en AE et de 66
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 Une mise en réserve de précaution de 0,5 % sur les crédits de titre 2 et de 5 % sur les crédits hors titre 2 a été opérée en 2023. Le montant de la réserve de précaution sur la subvention de l’ARCOM a été pondéré afin de tenir compte de la quote-part de cette subvention dédiée au financement des dépenses de personnel.
 
@@ -5191,7 +5066,6 @@ La réserve de précaution portant sur les crédits de titre 2 a été dégelée
 Le plafond d’emplois du programme 308 s’élevait à 693 ETPT en PLF 2023. Il a été relevé de 1 ETPT au profit de la CNCTR par voie d’amendement (n° 685). La consommation du plafond d’emplois constatée en 2023 est de 678 ETPT, soit une sous-consommation de 16 ETPT, principalement liée aux délais de recrutement plus longs que prévus.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t165 pages=137 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -5249,7 +5123,6 @@ Le schéma d’emplois réalisé (hors transfert) s’élève à 32,3 ETP, soit 
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Budget général / Budget annexe -->
 
 L’effectif comporte une majorité d’agents contractuels (79 %). Dans les autorités administratives indépendantes (AAI) dont les emplois sont portés par le programme 308, ces agents exercent majoritairement leurs fonctions dans des métiers en tension ou pour lesquels il n’existe pas de filière organisée au sein de la fonction publique. En outre, le statut de chaque AAI permet un recours plus large aux recrutements par contrat que pour les administrations ministérielles.
 
@@ -5258,7 +5131,6 @@ Les taux de consommation dépassent légèrement le plafond d’emplois autoris�
 Cette surconsommation est toutefois absorbée au niveau du programme dont la consommation reste inférieure au PAE (97,7 %).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t151 pages=139 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -5297,7 +5169,6 @@ Les indicateurs de gestion des ressources humaines sont présentés dans le vole
 Le montant de la contribution employeur au compte d’affectation spéciale (CAS) « Pensions » s’est élevé à 3,8 M€ pour les personnels civils (calculé sur la base d’un taux de 74,6 %) et de 0,3 M€ pour les personnels militaires (calculé sur la base d’un taux de 126,07 %). Le montant des allocations de retour à l’emploi versées en 2023 a été de 0,43 M€.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p140-t165 pages=140 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5355,7 +5226,6 @@ Les principaux facteurs d’évolution de ce socle ont été les suivants :
 - le montant des autres variations des dépenses de personnels (-0,03 M€) correspond notamment à la variation des prestations sociales et allocations diverses de catégorie 23, aux variations des dépenses hors PSOP et aux mesures relatives au rendez-vous salarial 2023 (remboursement du forfait transport passant de 50 % à 75 % au 1er septembre 2023 ainsi que la prime pouvoir d’achat versée au 3e trimestre 2023) .
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 <!-- tableau id=p141-t136 pages=141 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5400,7 +5270,6 @@ Le montant exécuté des mesures catégorielles nouvelles 2023 est de 0,32 M€ 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p142-t171 pages=142 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5434,7 +5303,6 @@ Le montant exécuté des mesures catégorielles nouvelles 2023 est de 0,32 M€ 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 En 2023, la consommation totale des CP hors titre 2 du programme 308 s’est élevée à 65,7 M€ dont :
 
@@ -5445,7 +5313,6 @@ En 2023, la consommation totale des CP hors titre 2 du programme 308 s’est él
 Les engagements non couverts par des paiements au 31 décembre 2023 s’élèvent à 2,9 M€, en diminution de 0,2 M€ par rapport au 31 décembre 2022.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5481,7 +5348,6 @@ La Commission nationale de l’informatique et des libertés (CNIL), autorité a
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -5516,7 +5382,6 @@ Les dépenses d’investissement de la CNIL se sont élevées à 0,03 M€ en AE
 Les dépenses d’intervention de la CNIL se sont élevées à 0,01 M€ en AE et en CP et correspondent au versement d’une subvention à l’Association Francophone des Autorités de Protection des Données Personnelles (AFAPDP) en tant que partenaire privilégié pour la promotion des données personnelles dans l’espace francophone, ainsi qu’à une adhésion à l’association Communication Publique.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p146-t167 pages=146 -->
 - **Titre** : ACTION 03 – Autorité de régulation de la communication audiovisuelle et numérique
@@ -5546,7 +5411,6 @@ L’intervention de l’Arcom auprès des plateformes, réseaux sociaux et sites
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -5578,7 +5442,6 @@ Les dépenses de fonctionnement de l’Arcom sont maîtrisées : l’Autorité a
 Le Contrôleur général des lieux de privation de liberté (CGLPL), autorité administrative indépendante créée par la loi n° 2007-1545 du 30 octobre 2007 modifiée par la loi n° 2014-528 du 26 mai 2014 a pour mission de s’assurer du respect des droits fondamentaux des personnes privées de liberté. Sa compétence s’étend à tous les établissements pénitentiaires (maisons d’arrêt, centres de détention, centres pénitentiaires, maisons centrales, centres de semi-liberté, établissements pour mineurs, etc.), aux centres éducatifs fermés de la protection judiciaire de la jeunesse, aux zones d’attente, aux centres ou locaux de rétention administrative, aux locaux de garde à vue et de rétention douanière, aux geôles et « dépôts » des tribunaux, aux établissements de santé habilités à recevoir des personnes hospitalisées sans leur consentement pour des soins psychiatriques, ainsi que, depuis la promulgation de la loi n° 2014-528 du 26 mai 2014, aux exécutions des mesures d’éloignement prononcées à l’encontre d’étrangers jusqu’à leur remise aux autorités de l’État de destination, à l’accès aux dossiers médicaux des personnes privées de liberté dans certaines situations et aux conduites sur place de vérifications de situations portées à sa connaissance. Le Contrôleur général peut visiter ces lieux à tout moment, y compris de manière inopinée. À l’issue de chaque visite, le Contrôleur général établit un rapport de visite, assorti de recommandations, qu’il adresse aux ministres compétents invités à lui faire connaître leurs observations. Il peut décider de rendre publiques ses recommandations au Journal officiel. L’action 5 regroupe les moyens mis à disposition de l’institution : en emplois (35 ETPT) et crédits de personnel, d’une part, en fonctionnement, d’autre part, pour ses dépenses de support (le bail du site de l’institution, les frais de déplacement relatifs à la réalisation des missions de contrôle et les frais de fonctionnement général).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t411 pages=148 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5609,7 +5472,6 @@ Parallèlement à la refonte de son site, l’institution a financé en 2023 :
 - la conclusion d’un protocole transactionnel pour 3,5 k€ après analyse juridique externe du refus du CGLPL de procéder au paiement de provisions et soldes de charges prescrites de manière contestable par son bailleur.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 149 -->
 
 <!-- tableau id=p149-t180 pages=149 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Autres autorités indépendantes
@@ -5651,7 +5513,6 @@ La CNCDH, créée en 1947 et dont le statut actuel a été fixé par la loi n° 
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -5690,7 +5551,6 @@ L’année 2023 a aussi été marquée par une intense activité sur le plan int
 Enfin, la cérémonie de remise de l’édition 2023 du Prix des droits de l’Homme de la République française été organisée à Paris le 7 décembre 2023.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -5712,7 +5572,6 @@ L’article 71-1 de la Constitution, issu de la loi constitutionnelle n° 2008-7
 L’institution du Défenseur des droits peut être saisie directement par tout citoyen ou indirectement, par l’intermédiaire de ses adjoints, d’un député, d’un sénateur, d’un député européen, du président de l’Assemblée nationale ou du Sénat dans le cas de pétitions déposées auprès de l’assemblée concernée, mais aussi du médiateur européen ou d’un homologue étranger. Elle dispose également de la faculté de se saisir d’office. Au titre de la protection des droits et des libertés, elle cherche à assurer le traitement transversal de dossiers, privilégie chaque fois que cela est possible la médiation sans exclure de recourir, si le dossier le justifie, aux autres prérogatives que lui attribuent les textes. Elle veille également à assurer la cohérence de l’ensemble des décisions prises dans ses différents domaines de compétences.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 Pour traiter les réclamations individuelles qui lui sont soumises, l’institution bénéficie de prérogatives importantes en matière de pouvoirs d’enquête afin de solliciter des explications auprès de toute personne physique ou morale, publique ou privée, y compris si elles sont tenues de respecter le secret professionnel, et même, avec l’accord de la juridiction saisie, si elles font l’objet d’une instruction judiciaire. Elle peut également procéder à des visites de vérification au sein d’un organisme et formuler des recommandations auxquelles elle peut donner différentes formes de publicité. L’institution dispose d’une gamme importante d’outils juridiques pour régler les difficultés portées à sa connaissance, soit par la voie du règlement amiable, soit en soutenant une démarche de sanction administrative (saisine des autorités aux fins de poursuites disciplinaires ou de sanction administrative), ou judiciaire (dénonciation de certaines infractions au ministère public, présentation d’observations devant les juridictions). Par ailleurs, au titre de la promotion de l’égalité et de l’accès aux droits, elle peut engager toute initiative de nature à assurer la prévention d’actes ou de comportements portant atteinte au respect des droits et des libertés individuelles ou à l’égalité de traitement (actions de communication, instauration de partenariats, développement d’études ou propositions d’évolution de la législation et de la règlementation).
 
@@ -5743,7 +5602,6 @@ Au global, l’écart entre la prévision et l’exécution s’explique en majo
 L’institution a reçu 138 033 dossiers (réclamations, informations et demandes d’orientation) en 2023, soit +10 % par rapport à 2022 et près de +42 % par rapport à l’année 2020. Par ailleurs, l’institution a reçu en 2023 plus de 118 000 appels, gérés par ses deux centres d’écoute.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
 Les dépenses de fonctionnement de l’institution, d’un montant de 7,6 M€ en AE et en 7,8 M€ CP, correspondent aux principaux postes de dépenses suivants :
 
@@ -5773,7 +5631,6 @@ La dépense d’investissement à hauteur de 0,03 M€ en AE et en CP non prévu
 Créée par les lois ordinaire n° 2013-907 et organique n° 2013-906 du 11 octobre 2013 relatives à la transparence de la vie publique, la Haute Autorité pour la transparence de la vie publique (HATVP) est une autorité administrative indépendante. Elle reçoit et contrôle les déclarations de situation patrimoniale et d’intérêts de plus de 15 000 hauts responsables publics. Elle est également chargée d’une mission de conseil sur les questions de déontologie comme de recommandation à l’égard des membres du Gouvernement et du Parlement, des dirigeants d’entreprises publiques comme des emplois à décision du Gouvernement ainsi qu’à l’égard des autres autorités administratives indépendantes. La HATVP peut être consultée par les responsables publics sur des questions de déontologie relatives à l’exercice de leurs fonctions et émettre des recommandations, à la demande de la Première ministre ou de sa propre initiative, sur toute question relative à la prévention des conflits d’intérêts et notamment de relations avec les représentants d’intérêts.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 Enfin, en application de la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique (article 34), la
 
@@ -5809,7 +5666,6 @@ Les dépenses immobilières de fonctionnement concernent principalement l’info
 Les dépenses d’investissement prévues en LFI correspondent au projet de refonte de l’outil de contrôle de la HATVP, sur 3 ans (2022-2024), pour un coût total de 1,8 M€. Ces dépenses ont été exécutées en dépenses de fonctionnement.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 <!-- tableau id=p155-t167 pages=155 -->
 - **Titre** : ACTION 12 – Commission nationale de contrôle des techniques de renseignement
@@ -5845,7 +5701,6 @@ Sur les 0,4 M€ de crédits de fonctionnement disponibles au titre de l’exerc
 Par ailleurs, afin de faire face à la progression du nombre de techniques mises en œuvre par les services de renseignement et, pour certaines d’entre elles, à leur degré de complexité croissant, la Commission a entrepris, en 2022, un effort de réorganisation de ses méthodes de contrôle afin d’en améliorer l’efficacité. Cet effort, soutenu par le renforcement en cours de ses effectifs, en particulier sur le plan technique, s’appuie sur la constitution d’une équipe de chargés de mission dédiée au contrôle a posteriori de la mise en œuvre des techniques de renseignement : cela doit notamment permettre à la CNCTR d’assurer une veille continue sur les autorisations de mise en œuvre délivrées par le Premier ministre, d’effectuer à distance, depuis ses propres locaux, des vérifications sur celles dont l’exécution nécessite un suivi attentif de sa part, grâce aux applications informatiques sécurisées mises à sa disposition par le groupement interministériel de contrôle (GIC), puis de préparer efficacement les contrôles sur pièces et sur place diligentés ensuite dans les locaux des services. En pratique, la mise en place de ce « pôle » du contrôle a posteriori a nécessité d’importants aménagements de la zone réservée (salle de travail sécurisée) de la CNCTR au premier semestre 2023. Les paiements liés à ces travaux seront imputés sur l’exercice 2024.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 La CNCTR a, en outre, financé les déplacements de ses membres et de ses agents dans les locaux des services de renseignement et dans les centres territoriaux du groupement interministériel de contrôle (GIC), de tels déplacements participant directement de la mission de contrôle qui lui est confiée. Les contrôles menés par la CNCTR peuvent se dérouler aussi bien au sein des emprises franciliennes des services de renseignement qu’au niveau de leurs échelons déconcentrés, en métropole comme en outre-mer. L’augmentation du nombre de techniques mises en œuvre par les services conduit la CNCTR à augmenter le nombre de ses contrôles et de ses déplacements. Une légère augmentation des dépenses correspondantes est donc constatée. En outre, la CNCTR a procédé à la refonte de son site internet pour le rendre plus attractif, plus accessible et lisible auprès du grand public et améliorer ainsi la visibilité de la Commission.
 
@@ -5863,7 +5718,6 @@ La Commission a, enfin, poursuivi le remboursement aux services du Premier minis
 La Commission du secret de la défense nationale (CSDN), créée par la loi n° 98-567 du 8 juillet 1998, est chargée de donner un avis sur la déclassification et la communication d’informations ayant fait l’objet d’une classification en application des dispositions de l’article L. 413-9 du code pénal, à l’exclusion des informations dont les règles de classification ne relèvent pas des seules autorités françaises. L’avis de la CSDN est rendu à la suite de la demande motivée d’une juridiction française. Le président de la CSDN exerce en outre certaines compétences particulières dans les perquisitions intervenant dans des locaux abritant des informations protégées au titre du secret de la défense nationale.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 <!-- tableau id=p157-t157 pages=157 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

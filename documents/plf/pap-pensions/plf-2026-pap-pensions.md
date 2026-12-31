@@ -121,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Pensions
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -170,7 +169,6 @@ La section n° 1 retrace principalement :
 La section n° 3 retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -187,7 +185,6 @@ L’article 51 de la loi de finances pour 2006 définit la structure du CAS « P
 Le programme 743, « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les dépenses et recettes consacrées aux pensions militaires d’invalidité et des victimes de guerre et à d’autres allocations viagères. En 2026, la dépense du programme 743 est attendue à 1 170 M€, ce qui représente 2 % des dépenses de la mission.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Au total, les dépenses du CAS Pensions sont attendues à 69 327 M€ en 2026.
 
@@ -196,7 +193,6 @@ Au total, les dépenses du CAS Pensions sont attendues à 69 327 M€ en 2026.
 Cette prévision de recettes repose sur un taux de contribution employeur au titre des personnels civils à 82,28 %, en hausse de 4 points par rapport à 2025. Cette hausse de 4 points s’explique par l’obligation organique de maintien d’un solde cumulé positif du CAS Pensions. En effet, aux termes de la LOLF, un CAS doit être équilibré à tout instant : l’article 21 dispose qu’« en cours d’année, le total des dépenses engagées ou ordonnancées au titre d’un compte d’affectation spéciale ne peut excéder le total de recettes constatées ». L’obligation d’équilibre porte sur l’ensemble du compte. Cet équilibre correspond à un solde cumulé toujours positif. Le niveau de ce solde cumulé constaté en exécution peut être rendu différent de celui prévu en budgétisation par des aléas en dépenses comme en recettes. D’une part, la masse des prestations est sensible aux choix comportementaux des agents en matière de départ en retraite ainsi qu’aux variations de l’inflation et de la mortalité. D’autre part, l’essentiel des recettes du CAS est constitué par des contributions des employeurs publics dont les assiettes ne peuvent pas être prévues avec une exactitude parfaite.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 Or, les dépenses du CAS Pensions ont fortement progressé depuis sa création.
 
@@ -216,7 +212,6 @@ Pour permettre un fonctionnement équilibré du programme 741, et donc du CAS Pe
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 au titre des allocations temporaire d’invalidité
 
@@ -233,7 +228,6 @@ Afin de maintenir un solde cumulé positif du CAS Pensions dans un contexte de d
 Par convention, les prévisions pluriannuelles 2027 et 2028 reposent sur une hypothèse de stabilité des taux de contribution employeur à leur niveau prévu en 2026. Dans les faits, toutefois, toute réduction du solde cumulé du CAS Pensions à un niveau ne respectant pas l’obligation organique équilibre du compte pour l’année n+1 rendrait nécessaire une hausse des taux de contribution employeur en PLF pour l’année n+1 à un niveau permettant d’assurer le respect de cette obligation.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -268,7 +262,6 @@ Par convention, les prévisions pluriannuelles 2027 et 2028 reposent sur une hyp
 (+ : excédent ; - : charge)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -353,7 +346,6 @@ Par convention, les prévisions pluriannuelles 2027 et 2028 reposent sur une hyp
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 Les recettes du CAS Pensions pour 2026 s’élèvent 69 366 M€ . Elles sont ventilées sur 71 lignes distinctes (numérotées de manière discontinue de 01 à 98) qui visent à associer à chaque dépense une ou plusieurs lignes de recettes. Les recettes sont séparées selon les trois sections du CAS Pensions, qui correspondent aux trois programmes. Justifications des recettes affectées à la section numéro 1 (programme 741)
 
@@ -364,7 +356,6 @@ Les cotisations salariales versées par les personnels civils et les contributio
 ###### Retenues pour pensions des personnels civils hors Orange SA et La Poste (lignes 1 + 2 + 3 + 4 + 5 + 7 + 10 + 14)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Ces lignes correspondent à la cotisation salariale (ou retenue pour pension) versée par l’ensemble des fonctionnaires civils, hors ceux employés par Orange SA et La Poste, calculée comme le produit du taux de cotisation et de l’assiette de cotisation, en l’occurrence le traitement indiciaire brut et les primes ouvrant droit à pension.
 
@@ -385,7 +376,6 @@ Ces lignes correspondent aux contributions de l’État (budget général et bud
 La contribution pour pensions civiles et militaires acquittée par les différents organismes employant des fonctionnaires affiliés au régime des pensions civiles et militaires de retraite de l’État (établissements publics, collectivités territoriales, associations, GIP, etc.) est prévue par l’article L. 72 du code des pensions civiles et militaires de retraite et par l’article R. 81 du code des pensions civiles et militaires de retraite. Le taux est fixé depuis le 1er janvier 2009 comme étant égal à celui de la contribution de l’État pour ses personnels civils. Toutefois, afin de favoriser la mobilité entre les fonctions publiques, les employeurs collectivités et hospitaliers sont redevables au régime des retraites de l’État de la contribution pension au taux de la CNRACL (34,65 % en 2025) pour tout détachement d’un fonctionnaire civil commencé ou renouvelé à compter du 1er janvier 2020 (décret n° 2019-1180 du 15 novembre 2019). Les transferts de personnels de l’État vers des établissements publics, notamment dans le cadre de l’accession des universités au régime des responsabilités et compétences élargies en matière de gestion de leurs ressources humaines, ont donné lieu à une forte progression de l’assiette de cotisation entre 2009 et 2011. Depuis, l’assiette progresse moins rapidement. Une progression sensible de ces contributions est toutefois prévue en 2026 sous l’effet de la hausse de 4 pts du taux de contribution employeur au titre des personnels civils. Ainsi, la prévision de recettes sur ces lignes s’établit à
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 7 299 M€ en 2026, contre 6 679 M€ en loi de finances pour 2025 et 6 450 M€ en exécution 2024.
 
@@ -412,7 +402,6 @@ La ligne 32 correspond à la participation de La Poste aux charges de pension de
 Le taux de contribution libératoire de La Poste, hors régularisation au titre du complément bancaire, s’élève à 18,05 % en 2024. Une régularisation de 83,56 M€ a par ailleurs été actée au titre des excédents perçus par le CAS Pensions au titre de ce complément bancaire. Cette régularisation minore la contribution libératoire versée au titre de l’année 2024, minorant donc le taux de contribution libératoire de La Poste au titre de l’exercice 2024. Le taux de contribution libératoire intégrant la régularisation au titre du complément bancaire s’élève à 11,65 %.Le niveau du TEC hors régularisation au titre du complément bancaire, de 18,05 %, est retenu pour l’estimation des recettes 2025.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Le montant global de recettes sur ces lignes est prévu pour 2026 à 130 M€ contre 423 M€ prévu en LFI 2025 et 263 M€ constaté en 2024. Le groupe La Poste a en effet cessé de verser cette contribution au CAS Pensions depuis septembre 2024, considérant désormais que le « taux d’équité concurrentiel » (TEC) calculé pour déterminer sa contribution au CAS Pensions a été surdimensionné depuis l’origine du dispositif en 2006 et que les versements passés sont suffisants pour couvrir ses obligations de financement du CAS Pensions jusqu’à la fin du dispositif, prévu en 2049. Contribution des employeurs au titre de l’allocation temporaire d’invalidité (ligne 33)
 
@@ -435,7 +424,6 @@ La contribution des employeurs de fonctionnaires militaires détachés est prév
 Ces lignes correspondent aux recettes reçues au titre de la validation des services auxiliaires (VSA) prévue par l’article L. 5 du code des pensions civiles et militaires de retraite. Elles sont constituées des reversements, par le régime général d’assurance vieillesse (CNAVTS) et le régime complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec), des cotisations et des contributions perçues initialement au titre des périodes de travail effectuées en tant qu’agents non titulaires par les fonctionnaires titularisés qui ont demandé la validation de ces périodes en tant que fonctionnaires pour le calcul de leurs retraites. La validation des services auxiliaires
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 (VSA) a été supprimée par l’article 53-II de la loi du 9 novembre 2010 portant réforme des retraites pour les fonctionnaires titularisés après le 1er janvier 2013, mais restait ouverte pour les fonctionnaires titularisés avant cette date, qui devaient déposer leur demande dans les deux années qui suivaient leur date de titularisation.
 
@@ -462,7 +450,6 @@ La recette venant du FSV est marginale, de l’ordre de 1,2 M€ par an.
 Ces lignes sont relatives aux recettes du régime des pensions civiles et militaires de retraite de l’État perçues au titre des transferts de compensation entre régimes obligatoires de base de sécurité sociale. Ces mécanismes réalisent une uniformisation partielle des effets financiers du déséquilibre démographique du système de retraite, en organisant des transferts des régimes en situation démographique favorable vers les régimes ayant les situations démographiques les plus dégradées. Le dispositif de compensation démographique généralisée a été créé par la loi n° 74-1094 du 24 décembre 1974 relative à la protection sociale commune à tous les Français et instituant une compensation entre régimes de base de sécurité sociale. La situation démographique du régime, dans sa partie « base » et considéré dans son ensemble (civils et militaires), était plus favorable que la situation moyenne des autres régimes de base jusqu’en 2020 ; les transferts de compensation se concrétisaient donc par une dépense, à la fois au titre des civils et des militaires. En 2021, la situation a changé, le régime est devenu bénéficiaire au titre des civils et reste débiteur au titre des militaires.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 La prévision de recettes pour 2026 s’établit à 920 M€, contre 867 M€ en loi de finances pour 2025, et 655 M€ en exécution 2024.
 
@@ -493,7 +480,6 @@ Contributions de l’État au programme 742 (ligne n° 72) Les contributions au 
 ###### Compensations inter-régimes (ligne n° 73)
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 Cette ligne de recettes correspond aux transferts de compensation entre régimes obligatoires de base de sécurité sociale. Ces mécanismes visent à corriger les effets financiers des déséquilibres démographiques, en organisant des transferts des régimes en situation démographique favorable vers les régimes en situation démographique dégradée. La recette attendue pour le régime de retraite des ouvriers d’État est estimée à 108 M€ en 2026.
 
@@ -524,7 +510,6 @@ Financement des allocations de reconnaissance des anciens supplétifs (ligne 91)
 Financement des pensions des anciens agents du chemin de fer franco-éthiopien (ligne 92 et 95) La recette inscrite en ligne 92 correspond à un versement inscrit en dépenses du programme du budget général n° 198 « Régimes sociaux et de retraite des transports terrestres » de la mission « Régimes sociaux et de retraite », à l’action n° 2 « Régimes de retraite des transports terrestres ». Une recette de 0,02 M€ est attendue pour 2026.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 2024, le régime des anciens agents du chemin de fer franco-éthiopien sera désormais équilibré par la CNAV à partir de 2025. La subvention portée par le programme 198 a désormais pour objet de compenser la CNAV au titre de cette nouvelle charge, et non plus de subventionner directement le régime.
 
@@ -537,7 +522,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 2024, les allocations sur-complémentaires de retraite des anciens agents de l’ORTF sont désormais financées par la CNAV à partir de 2025. La subvention portée par le programme 195 a désormais pour objet de compenser la CNAV au titre de cette nouvelle charge, et non plus de subventionner directement le régime.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -585,7 +569,6 @@ Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 20
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -643,7 +626,6 @@ Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 20
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -675,7 +657,6 @@ Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 20
 # PROGRAMME 741 : Pensions civiles et militaires de retraite et allocations temporaires d'invalidité
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -704,7 +685,6 @@ Différents facteurs concourent diversement à cette augmentation :
 - Le coefficient de proratisation reste tendanciellement à la baisse. Les facteurs qui expliquent cela sont : l’augmentation progressive de la durée d’assurance nécessaire (déjà passée de 150 à 169 trimestres de 2003 à 2024), l’entrée de plus en plus tardive dans la fonction publique et la féminisation de certains corps, les femmes ayant en moyenne davantage recours au temps partiel
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 - L’impact de la décote-surcote reste stable avec, dans l’ensemble, plus d’agents concernés par la surcote que d’agents concernés par la décote. Les pensions militaires de droit direct représentent environ 15 % des dépenses du programme. En prolongeant les comportements de départs observés sur la période récente, on anticipe 10 920 nouvelles pensions militaires de droit direct en 2026 à un niveau inférieur de 4 % aux prévisions actualisées pour 2025. Cette baisse est indépendante de la réforme des retraites.
 
@@ -729,7 +709,6 @@ La mise en place du CAS Pensions permet d’identifier les engagements viagers q
 ##### INDICATEUR 2.1 : Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -768,7 +747,6 @@ dépenses SRE au titre des PCMR + dépenses complètes CGR au titre des PCMR + d
 montant des PCMR (y compris soldes de réserves du régime de l’année correspondante) x 0,01
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 #### INDICATEUR
 
@@ -812,7 +790,6 @@ Les cibles 2026 à 2028 sont en hausse par rapport aux résultats de l’année 
 Le second sous-indicateur traduit dans ses résultats la tendance décroissante des effectifs consacrés, chez les ministères et organismes employeurs, à des activités en rapport avec la retraite des fonctionnaires au sein de l’État. La comparaison avec des coûts de gestion qui seraient construits de manière similaire pour d’autres régimes de retraite est favorable au régime État. Elle doit cependant être très prudente, eu égard aux différences de processus et de réglementation des régimes, de périmètre exact des activités prises en compte dans le champ de l’indicateur, et de taux facial de cotisations de retraite acquittées au titre des agents gestionnaires du régime.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -856,7 +833,6 @@ Les cibles 2026 à 2028 des deux sous-indicateurs de coût de gestion des PCMR p
 L’action sur les coûts de gestion des CGR est liée à la modernisation, aux efforts réguliers de simplification des procédures, ainsi qu’à la concentration du réseau aux 1er janvier 2022 et 2023.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 #### OBJECTIF 2 – Optimiser la prévision de dépenses et recettes des pensions
 
@@ -887,14 +863,12 @@ Cet indicateur porte sur les dépenses de pensions civiles et militaires stricto
 Source des données : direction du budget / DGFiP - Service des retraites de l’État
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
 L’observation des comportements de départ par le Service des retraites de l’État ne montre pas de tendance justifiant de modifier les méthodes mises en œuvre à l’horizon de la prévision budgétaire du projet annuel de performance. En conséquence l’indicateur de performance portant sur la qualité de prévision, décliné en trois sous-indicateurs, est reconduit avec des cibles identiques aux exercices précédents.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -931,7 +905,6 @@ L’observation des comportements de départ par le Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p038-t222 pages=38 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -957,7 +930,6 @@ L’observation des comportements de départ par le Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 <!-- tableau id=p039-t143 pages=39 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -985,7 +957,6 @@ L’observation des comportements de départ par le Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1014,7 +985,6 @@ L’observation des comportements de départ par le Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -1043,7 +1013,6 @@ L’observation des comportements de départ par le Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1075,7 +1044,6 @@ L’observation des comportements de départ par le Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ### Justification par action
 
@@ -1117,7 +1085,6 @@ En 2025, 45 990 départs civils sont attendus, soit -2 % par rapport à 2024, ap
 Le nombre de décès suit une tendance structurelle à la hausse, en raison du vieillissement des générations du baby-boom. De manière plus conjoncturelle, le début d’année 2025 a été marqué par des décès plus nombreux. Sur les cinq premiers mois de l’année, 29 041 sorties de pensions ont été observées, en augmentation par rapport à la même période de 2024 (+4 %) ou de 2023 (+6 %). La grippe hivernale, particulièrement virulente en janvier 2025, peut expliquer ce constat. En population générale, l’Insee constate une forte hausse des décès en janvier 2025, comparativement à janvier 2024 : +9,7 %, en particulier parmi la population âgée de 75 à 84 ans (+10,3 %) et de plus de 85 ans (+13,2 %). Sur l’ensemble de l’année 2025, la prévision de sorties de pensions civiles de droit direct et dérivé s’établit à 67 176 pensions, un niveau supérieur de 3 % à celui de 2024.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Hors retraite progressive, les dépenses de pensions civiles sont estimées à 53 793 M€ pour 2025, contre une prévision de 53 098 M€ inscrite au PAP 2025. L’écart important s’explique principalement par l’évolution des hypothèses de revalorisation utilisées. Dans le PAP, les prévisions de dépenses pour 2025 reposaient sur une hypothèse de décalage de la date de revalorisation des pensions de vieillesse du 1er janvier au 1er juillet 2025, avec une hypothèse de taux de revalorisation de +1,8 % au 1er juillet 2025, et sur une revalorisation des pensions d’invalidité de 1,9 % au 1er avril 2025. En réalité, les revalorisations réellement appliquées se sont portées à +2,2 % en janvier 2025 et +1,7 % en avril 2025.
 
@@ -1161,7 +1128,6 @@ La décomposition de l’évolution des dépenses entre 2025 et 2026 précise le
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 Note : données hors retraite progressive Pour 2027 et 2028, les prévisions de dépenses sont respectivement de 54 016 M€ (+0,5 %) et 54 454 M€ (+0,8 %). Ces prévisions reposent sur des hypothèses de sous-indexation des pensions vieillesse par rapport au niveau d’inflation prévu, à savoir +0,7 % en janvier 2027 et +1,2 % en janvier 2028, et sur des revalorisations des pensions d’invalidité de +1,2 % en avril 2027 et +1,8 % en avril 2028.
 
@@ -1187,7 +1153,6 @@ Les dépenses relatives aux affiliations rétroactives correspondent aux cotisat
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p046-t145 pages=46 -->
 - **Titre** : Les prévisions de dépenses en 2026 des pensions militaires s’appuient sur les hypothèses démographiques suivantes :
@@ -1244,7 +1209,6 @@ Les prévisions 2026 reposent sur une hypothèse de non-revalorisation, pour les
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 Pour 2027 et 2028, les prévisions de dépenses sont, respectivement de 11 156 M€ (+0,5 %) et 11 286 M€ (+1,2 %). Les militaires ne sont pas éligibles au dispositif de retraite progressive.
 
@@ -1267,7 +1231,6 @@ Les dépenses de cotisations et contributions sociales intègrent notamment les 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 La charge liée aux allocations temporaires d’invalidité (ATI) est estimée à 140,75 M€ pour l’année 2025, contre une prévision de 142,63 M€ au PAP. En 2026, la dépense est estimée à 140,90 M€. En 2028, les dépenses d’ATI atteindraient 141,20 M€ après un point bas à 140,45 M€ en 2027.
 
@@ -1278,7 +1241,6 @@ Les autres dépenses (remboursements, frais de justice et intérêts moratoires)
 # PROGRAMME 742 : Ouvriers des établissements industriels de l'État
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1319,7 +1281,6 @@ Au total, les recettes du programme pour 2026 diminuent de 9,5 M€ par rapport 
 Action n° 5 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1338,7 +1299,6 @@ Action n° 5 : Rentes accidents du travail des ouvriers civils des établissemen
 ##### INDICATEUR 3.1 : Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1379,7 +1339,6 @@ La réalisation 2024 du coût du processus a été mise à jour en fonction des 
 Les prévisions de coûts du processus de contrôle liquidation sont établies à partir d’hypothèses sur les volumétries de contrôles de liquidations et sur les prévisions des coûts SI.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 Les cibles pluriannuelles 2025 à 2027 prévoient une augmentation du coût unitaire d’un contrôle de liquidation du fait de l’augmentation du prix standard des ETP et une prévision d’augmentation des coûts de maintenance de l’outil de liquidation LR5.
 
@@ -1420,7 +1379,6 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 - à long terme, elles peuvent faire l’objet de remises gracieuses ou d’admissions en non-valeur, inscrites comme charges au budget du régime, ce qui, mécaniquement, accroît également le besoin de subvention.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -1453,7 +1411,6 @@ Ce contexte implique donc une connaissance fine de l’évolution des dépenses 
 À titre d’information, l’âge moyen à la liquidation, calculé à partir des départs à la retraite au titre de la vieillesse et de l’invalidité sur le périmètre des titres définitifs et des avances, s’est établi sur le flux 2024 à 61,6 ans. Suite aux réformes des retraites passées, il devrait continuer à progresser en raison de l’allongement de la durée de cotisation et du recul des âges d’ouverture des droits à la retraite et d’annulation de la décote (réforme 2010).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 #### INDICATEUR
 
@@ -1488,7 +1445,6 @@ Enfin, il y a eu une sous-estimation en LFI 2024 des effectifs moyens de pension
 Ces écarts de prévision expliquent un montant total de prestations de droit direct supérieur de 31,3 M€ par rapport à la prévision et un montant des prestations de droit dérivé supérieur de 3,5 M€ à la prévision.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1529,7 +1485,6 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 <!-- tableau id=p057-t222 pages=57 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1568,7 +1523,6 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1601,12 +1555,10 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de X,X M€ au titre du versement de l'allocation d'aides au retour à l'emploi pour XXX bénéficiaires.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1642,7 +1594,6 @@ Totaux 6 892 233 0 0 0
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 ### Justification par action
 
@@ -1689,7 +1640,6 @@ En 2026, les dépenses de pension devraient s’élever à 2 023,2 M€ :
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### ACTION (0,0 %)
 
@@ -1726,7 +1676,6 @@ Cette action retrace les dépenses de gestion administrative du FSPŒIE, c’est
 La rémunération de la Caisse des dépôts et consignations couvre l’ensemble des processus mis en œuvre. Elle est évaluée par la Caisse à 6,51 M€ pour 2026. Ces dépenses sont retracées dans le compte prévisionnel pour 2026 du FSPŒIE présenté sous l’action 1.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 #### ACTION (2,6 %)
 
@@ -1763,7 +1712,6 @@ Pour l’année 2025, la dépense devrait représenter 54,2 M€, dont 53,8 M€
 # PROGRAMME 743 : Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1800,7 +1748,6 @@ Ces différentes dépenses ont la particularité commune d’être exclusivement
 Ce programme se décline en sept actions, en fonction de la nature des différentes allocations :
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 - action 1 – Reconnaissance de la Nation pour l’allocation de reconnaissance du combattant, la Légion d’honneur et la médaille militaire
 
@@ -1819,7 +1766,6 @@ Ce programme se décline en sept actions, en fonction de la nature des différen
 Chaque action bénéficie d’un financement identifié par le programme support. Cette structuration du programme assure la lisibilité et la transparence des flux budgétaires et financiers. Les deux premières actions représentent 94 % des crédits du programme. La dépense du programme est en diminution tendancielle en raison de la baisse des effectifs des populations bénéficiaires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1872,7 +1818,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 69 -->
 
 <!-- tableau id=p069-t222 pages=69 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1898,7 +1843,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p070-t143 pages=70 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -1922,7 +1866,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
 ## Justification au premier euro
 
@@ -1957,7 +1900,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p072-t142 pages=72 -->
 - **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1990,7 +1932,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de X,X M€ au titre du versement de l'allocation d'aides au retour à l'emploi pour XXX bénéficiaires.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
 ### Dépenses pluriannuelles
 
@@ -2026,7 +1967,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -2062,7 +2002,6 @@ Les traitements annuels s’élèvent à 36,59 € pour un grand-croix, 24,39 �
 Un grand nombre d’ayants droit de la Légion d’honneur ne demandent pas leur traitement et, parmi ceux qui le font, nombreux sont ceux qui le reversent à la société d’entraide des membres de la Légion d’honneur. Pour 2026, la prévision de dépense s’établit à 0,76 M€, montant stable depuis plusieurs années.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 75 -->
 
 Le programme 129 Coordination du travail gouvernemental, placé sous la responsabilité du Premier ministre, prévoit les crédits nécessaires au financement de ces traitements.
 
@@ -2094,7 +2033,6 @@ Le montant inscrit en dépenses de fonctionnement, de 0,1 M€, correspond aux i
 Le programme 169 Reconnaissance et réparation en faveur du monde combattant de la mission Anciens combattants, mémoire et liens avec la Nation intègre les crédits nécessaires au financement des pensions militaires d’invalidité et des victimes de la guerre à l’action Administration de la dette viagère.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### ACTION (1,5 %)
 
@@ -2141,7 +2079,6 @@ Le programme 216 Conduite et pilotage des politiques intérieures placé sous la
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 77 -->
 
 Cette action retrace les dépenses relatives aux allocations de reconnaissance en faveur des anciens membres des formations supplétives en Algérie. Depuis 2003, les harkis et leurs veuves, domiciliés dans un État de l’Union européenne, peuvent bénéficier d’une allocation de reconnaissance. A cette date, les bénéficiaires ont pu opter pour différentes options :
 
@@ -2177,7 +2114,6 @@ Le programme 169 Reconnaissance et réparation en faveur du monde combattant, pl
 En application de la convention signée entre l’État et la Caisse des dépôts et consignations (CDC), la gestion de la compagnie du chemin de fer franco-éthiopien a été confiée à la CDC qui procède aux opérations de paiement de pensions aux retraités justifiant de la nationalité française.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Afin de financer ces pensions, l’État verse à la CDC une subvention. Le programme n° 198 Régimes sociaux et de retraite des transports terrestres, inscrit dans la mission Régimes sociaux et de retraite du budget général, intègre cette dépense.
 
@@ -2207,7 +2143,6 @@ En 2026, la prévision de dépense s’établit à 11,81 M€.
 Depuis le 1er janvier 2014, le programme 161 Sécurité civile relevant de la mission Sécurités, placé sous la responsabilité du ministre de l’Intérieur, intègre cette dépense.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 79 -->
 
 #### ACTION (0,0 %)
 

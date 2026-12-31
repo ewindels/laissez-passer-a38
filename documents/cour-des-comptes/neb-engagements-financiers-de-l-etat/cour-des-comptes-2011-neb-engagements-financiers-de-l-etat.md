@@ -109,7 +109,6 @@ En l’état, les objectifs et indicateurs de performances couvrent de manière 
 Le niveau de performance atteint en 2011 a été conforme aux objectifs. En particulier, la demande pour les titres de l’Etat français est restée soutenue en dépit des turbulences sur le marché des dettes souveraines. Le taux de couverture des adjudications de titres à moyen et long terme (OAT et BTAN) a sensiblement progressé en 2011. Les taux adjugés sont restés, malgré une légère hausse, à un niveau bas au regard de leur moyenne historique.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### 2 - Le programme 114–Appels en garantie de l’Etat
 
@@ -132,7 +131,6 @@ Alors même que les encours garantis sont en forte croissance, le directeur gén
 Compte tenu de l’enjeu sous-jacent que représente l’encours garanti par l’Etat pour les finances publiques, il est nécessaire que le responsable de programme mette en place un pilotage centralisé ainsi que des outils de suivi des garanties accordées par l’Etat. Le dispositif sera renforcé en 2012 avec la mise en place d’un schéma d’organisation du circuit d’information avec les administrations concernées et la réalisation d’un guide de procédure, conjointement avec la DGFIP.
 
 <!-- p. 9 -->
-<!-- entete-page: 9 -->
 
 #### 3 - Le programme 145-Epargne
 
@@ -153,7 +151,6 @@ A la suite des mises en réserve et des annulations de crédits opérées au cou
 Sur la soutenabilité :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 La soutenabilité de la mission dépend fondamentalement de plusieurs facteurs contingents à la nature même des engagements financiers pris par l’Etat : l’évolution de l’encours de la dette et des conditions de son financement, le niveau des encours garantis par l’Etat et le degré de sinistralité, le comportement d’épargne des ménages lui-même influencé par la conjoncture macro-économique.
 
@@ -176,7 +173,6 @@ Si le dispositif de mesure de la performance apparaît globalement satisfaisant 
 ###### Programme 114-Appels en garantie de l’Etat :
 
 <!-- p. 11 -->
-<!-- entete-page: 11 -->
 
 \2. Donner une information plus complète sur les enjeux du programme 114 ;
 
@@ -233,7 +229,6 @@ a) L’exécution budgétaire en 2011
 Les écarts entre la prévision de la LFI et l’exécution ainsi que les mouvements de crédits sont analysés programme par programme dans les parties qui leur sont consacrées.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t191 pages=14 -->
 - **Titre** : Exécution des crédits de la mission (AE=CP)
@@ -274,7 +269,6 @@ En cumulé sur la période 2009-2011, l’écart entre l’exécution et les pr�
 [^1]: 1 Sur le programme 168, les crédits s’élèvent en LFI pour 2011 à 195 094 301 en AE et 195 010 848 en CP.
 
 <!-- p. 15 -->
-<!-- entete-page: 15 -->
 
 ## I - LE PROGRAMME 117-CHARGES DE LA
 
@@ -297,7 +291,6 @@ La charge de la dette de l’Etat s’est élevée en 2011 à 46,256 Md€, soit
 porté la charge d’indexation du capital des obligations indexées à 4 Md€ au lieu des 2,5 Md€ prévus en LFI ; ce surcoût de 1,438 Md€ a fait l’objet d’une ouverture de crédits à due concurrence dans la LFR du 19 septembre ;
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 − la charge d’intérêts des BTAN et OAT, nette des coupons
 
@@ -333,7 +326,6 @@ Les dépenses et les recettes du programme sont analysées dans la NEB du compte
 La performance du programme 117 est appréciée au travers de 12 indicateurs associés à 7 objectifs : trois objectifs concernent la gestion de la dette négociable (action n° 1) et trois la gestion de la trésorerie (action n°3). Le septième, relatif au contrôle des risques et en réalité commun aux opérations de gestion de la dette et de la trésorerie, est rattaché formellement à l’action n° 3.
 
 <!-- p. 17 -->
-<!-- entete-page: 17 -->
 
 En l’état, les objectifs et indicateurs de performance couvrent de manière satisfaisante2 les axes stratégiques du programme 117. En particulier, l’indicateur 1.2 relatif au taux de couverture des adjudications, qui a été retenu parmi les indicateurs les plus représentatifs de la mission, renvoie à l’impératif pour l’Etat de couvrir son besoin de financement, objectif de premier rang pour la gestion de la dette négociable (action n° 1). Toutefois, si les objectifs correspondent aux principaux axes stratégiques du programme, tous les indicateurs ne permettent pas de mesurer réellement la performance du gestionnaire, notamment en termes d’optimisation des choix de gestion. Des progrès restent à accomplir sur la définition et la pertinence de certains indicateurs ainsi que sur le niveau des cibles retenues.
 
@@ -402,7 +394,6 @@ Dans la note d’exécution budgétaire relative à l’exercice 2010, la Cour a
 [^3]: 3 L’AFT a procédé à une seule émission par syndication, le 9 février 2011, pour le lancement d’une nouvelle référence sur l’inflation européenne de maturité 15 ans. 4 Soit un écart positif de 0,058 % traduit en équivalent 10 ans.
 
 <!-- p. 21 -->
-<!-- entete-page: 21 -->
 
 c) Stabilité de la durée de vie moyenne de la dette sans reprise du
 
@@ -423,7 +414,6 @@ conforme aux objectifs
 [^5]: 5 En plus de la régularité des émissions, l’indicateur « temps » mesure l’incidence du calendrier d’émission tel que fixé aujourd’hui et sur lequel l’AFT a peu de prise, du moins à court terme. 6 S’ils peuvent attester du respect de ces principes, ces deux indicateurs ne permettent pas d’apprécier la performance du portefeuille effectivement constitué par rapport à un autre.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le nouvel indicateur, mis en place par le PAP pour 2010, distingue deux cibles pour le solde du compte du Trésor en fin de journée selon les conditions de marché : une cible haute de 290 à 310 M€ pour les journées dites de « faible taux » où les taux offerts sur le marché interbancaire sont inférieurs au taux servi par la Banque de France jusqu’au seuil de 300 M€ ; une cible basse de 70 à 80 M€ pour les autres journées7, ce qui correspond en pratique à une trésorerie « zéro » compte tenu des impératifs de sécurité. Les journées dites de « faible demande » pendant lesquelles l’abondance des liquidités sur le marché interbancaire ne permet pas à l’AFT de placer tous les excédents de trésorerie voulus et qui sont, de ce fait, exclues de l’indicateur, ont été nettement moins nombreuses en 2011 (35) qu’en 2010 (75). En 2011, l’essentiel des journées (173 sur 217) ont été des journées de « faible taux » associées à une cible d’encours entre 290 et 310 M€.
 
@@ -442,7 +432,6 @@ Les tensions sur le marché interbancaire depuis 2008 ont conduit à une forte v
 [^7]: 7 L’indicateur renseigne le pourcentage de jours où l’une ou l’autre de ces cibles est atteinte. 8 Le taux EONIA a atteint 0,87 % en moyenne sur l’année contre 0,43 % en 2010.
 
 <!-- p. 23 -->
-<!-- entete-page: 23 -->
 
 Les opérations de prises en pension ont dégagé, comme en 2010, un résultat (SWAP EONIA-0,089 %) inférieur à la cible (SWAP EONIA-0,02 %). Si les pensions livrées avaient rejoint, à la fin du printemps, leur niveau habituel9, l’appétit des banques pour ce type d’opérations a nettement fléchi en fin d’année, celles-ci ne souhaitant pas se départir, compte tenu de leur cherté, des titres d’Etat français, seul collatéral accepté par l’AFT. Ces opérations ont été de ce fait conclues à des taux faibles en termes relatifs.
 
@@ -451,7 +440,6 @@ Les résultats enregistrés en 2011 confirment que la moyenne du marché n’est
 [^9]: 9 A cette période de l’année, les disponibilités sont structurellement très importantes de manière à assurer le financement des tombées de juillet et de septembre.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 c) Les taux d’annonces par les collectivités locales et les établissements publics nationaux se maintiennent à des niveaux élevés
 
@@ -470,7 +458,6 @@ Le premier indicateur relatif à la qualité du système de contrôle mis en pla
 Le second indicateur montre une augmentation sensible du nombre d’incidents d’exécution des opérations de dette et de trésorerie : 65 incidents en 2011 contre 23 en 2010. Cette hausse de la sinistralité concerne principalement les incidents qui ne dégradent pas le solde du compte à la Banque de France.
 
 <!-- p. 25 -->
-<!-- entete-page: 25 -->
 
 ## II - PROGRAMME 114-APPELS EN GARANTIE
 
@@ -502,7 +489,6 @@ a) Un évènement exceptionnel : l’appel de la garantie « Taïwan »
 L’exercice 2011 est marqué par le versement de 433,6 M€ au titre de la garantie accordée au contrat souscrit par DCN en 1991 pour la livraison de six frégates à Taïwan.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 A la requête de la République de Chine (Taïwan), DCNS10 et la société THALES ont été condamnés le 29 avril 2010 par un tribunal arbitral dans le cadre du contrat de fourniture de frégates à Taïwan. Un recours en appel a été immédiatement interjeté par la société THALES, avec l’accord de l’Etat, et rejeté par la Cour d’appel de Paris le 9 juin 2011. La condamnation est répartie au prorata des parts industrielles du contrat, soit 72,5 % pour DCNS et 27,5 % pour THALES.
 
@@ -523,7 +509,6 @@ L’augmentation des dépenses budgétaires sur l’exercice 2011 s’explique p
 [^10]: 10 DCNS est une société anonyme détenue à 64 % par l’Etat et à 35 % par THALES. Elle est l’héritière des arsenaux français et de la direction des constructions et armes navales (DCAN) devenue DCN (direction des constructions navales) en 1991.
 
 <!-- p. 27 -->
-<!-- entete-page: 27 -->
 
 Malgré la multiplication des dispositifs de garantie et la montée en charge de certaines procédures de la Coface, la LFI pour 2012 ouvre 189,47 M€ en AE = CP sur le programme 114, soit une diminution de 20 % par rapport aux crédits ouverts en 2011.
 
@@ -546,7 +531,6 @@ L’encours net garanti12 par l’Etat sur les générations de 1993 à 2009 est
 Contrairement à l’exercice 2010, il n’y a eu aucune dépense au titre des prêts complémentaires fonctionnaires ou prêts rapatriés en 2011. L’encours de ces prêts est estimé à environ 1 M€ au 31 décembre 2011. 11 Article 105 de la loi n° 2004-1485 du 30 décembre 2004 de finances pour 2005. 12 L’encours net garanti est l’encours maximum en risque pour l’Etat sur lequel porte la seule garantie de l’Etat, soit net de toute contrepartie des banques.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 En outre, le plafond de la garantie accordée par l’Etat à l’UNEDIC pour les emprunts contractés par l’association à compter du 1er janvier 2012 a été réduit de 7,5 Md€ à 4,5 Md€ par la loi de finances rectificatives du 28 décembre 2011 pour 2011. En outre, l’Etat a accordé sa garantie pour les emprunts obligataires visant à assurer la continuité de l’indemnisation du chômage en 2012 pour un montant maximal de 7 Md€.
 
@@ -575,7 +559,6 @@ Les dispositifs liés à la crise financière et au plan de relance, mentionnés
 [^13]: 13 Le FSCI a été doté de 200 M€ à partir de crédits du plan de relance en 2009..
 
 <!-- p. 29 -->
-<!-- entete-page: 29 -->
 
 d) Action n° 4 «  Développement international de l’économie
 
@@ -610,7 +593,6 @@ Les procédures Coface ne donnent lieu à une dépense budgétaire que dans le c
 [^14]: 14 Cet encours est d’ores et déjà réduit à 48,5 Md€ à la suite d’un remboursement à hauteur de 6 Md€ intervenu le 30 janvier 2012. 15 BPCE : groupe né de la fusion intervenue en août 2009 entre le groupe des Banques Populaires et celui des Caisses d’Epargne.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les procédures d’assurance-crédit et de garantie de taux d’intérêt sont traditionnellement excédentaires et n’ont pas donné lieu à des dépenses budgétaires en 2011. En effet, les résultats ont été positifs respectivement à hauteur de 898,1 M€ et de 132 M€ en 2010.
 
@@ -633,7 +615,6 @@ Pour la garantie de change, les encours s’élevaient à 3,3 Md€ en 2010, con
 Quant à la garantie du risque exportateur, l’encours s’établissait à 2,4 Md€ en 2009, à 1,9 Md€ en 2010 et à 2 Md€ en 2011.
 
 <!-- p. 31 -->
-<!-- entete-page: 31 -->
 
 Les encours stabilisés de garantie des taux d’intérêt s’élevaient à 7,8 Md€ fin 2011 contre 5,3 fin 2009. Une part de ces encours fait l’objet d’opérations de couverture du risque de taux (swaps de taux d’intérêt).
 
@@ -665,7 +646,6 @@ Une garantie a toutefois été appelée à hauteur de 27,86 M€ en contrepartie
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Source : Direction générale du Trésor
 
@@ -686,7 +666,6 @@ La loi du 7 juin 2010 de finances rectificative pour 2010 autorise le ministre c
 [^16]: 16 Cour des comptes, communication à la Commission des finances de l’Assemblée nationale, Les interventions de l’Etat dans l’économie par des moyens extra-budgétaires, septembre 2010.
 
 <!-- p. 33 -->
-<!-- entete-page: 33 -->
 
 b) Le renouvellement de la garantie accordée à Dexia
 
@@ -707,7 +686,6 @@ Le responsable du programme 114-Appels en garantie de l’Etat est le directeur 
 [^17]: 17 Cette garantie s’applique également aux titres de créances émis par DEXIA Crédit local SA figurant à son bilan au 3 novembre 2011 (date de publication de la LFR).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les documents budgétaires précisent également que l’objectif du responsable de programme est de définir les conditions de la garantie propres à maximiser son effet de levier tout en limitant le risque financier encouru par l’Etat. Ce rôle n’est pas systématiquement assumé par le responsable du programme.
 
@@ -738,7 +716,6 @@ Les objectifs et les indicateurs de performance du programme 114 portent uniquem
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: 35 -->
 
 Source : Direction générale du Trésor
 
@@ -751,7 +728,6 @@ Deux indicateurs de réalisation de l’objectif de performance sont associés �
 [^18]: 18 La PNR correspond à la valeur des couvertures de change mises en place, diminuée des indemnités futures évaluées à partir des données du marché des change.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### D - LE SUIVI DES RECOMMANDATIONS DE LA
 
@@ -785,7 +761,6 @@ Conformément à la recommandation formulée par la Cour au titre de l’exercic
 Le rapatriement de la trésorerie excédentaire de la Coface a eu lieu au mois de janvier 2011 sur le compte à vue n° 448.77 ouvert dans les livres du contrôleur budgétaire et comptable ministériel. Un avenant à la convention entre l’Etat et la Coface relative à la gestion des opérations effectuées par la Coface avec la garantie de l’Etat, fixant le principe du dépôt et précisant les modalités de fonctionnement du compte, a été signé. Afin de garantir la quasi-neutralité du dépôt de fonds au Trésor, les sommes déposées font l’objet d’une rémunération calculée sur la base du dernier taux connu des bons du Trésor à taux fixe et à intérêts précomptés à 12 mois19.
 
 <!-- p. 37 -->
-<!-- entete-page: 37 -->
 
 b) La nécessité d’un pilotage prudentiel de la trésorerie maintenue à
 
@@ -816,7 +791,6 @@ l’action n° 5 –  Autres garanties, qui ne peut être utilisée comme « pro
 [^19]: 19 Décision du ministre de l’économie, des finances et de l’industrie en date du 9 décembre 2010.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 gérer les garanties liées à des missions d’intérêt général, tels que la Coface. Aucune de ces recommandations n’a été mise en œuvre au cours de l’exercice 2011. La Cour maintient ces recommandations dans la perspective des travaux de préparation des PAP accompagnant le PLF 2013.
 
@@ -837,7 +811,6 @@ De nombreux dispositifs fiscaux visant à encourager les placements dans divers 
 Les dépenses nettes du programme s’élèvent, pour l’année 2011, à 697 M€ (AE = CP), soit 62 % des crédits ouverts en LFI pour 2011 et 94 % des crédits disponibles. Elles sont en nette diminution par rapport à l’exercice 2010 dont le niveau d’exécution s’établissait à 1 338 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: 39 -->
 
 <!-- tableau id=p039-t203 pages=39 -->
 - **Titre** : Consommation des crédits du programme
@@ -864,7 +837,6 @@ L’Etat accorde une prime d’épargne aux titulaires des plans d’épargne lo
 La liquidation des primes est assurée pour le compte de l’Etat par le Crédit foncier de France (CFF) selon les stipulations de la convention du 17 décembre 1992. Par avenant à cette convention, un décalage dans le temps est autorisé, entre, d’une part, les règlements des primes d’épargne-logement par le CFF aux établissements de crédit distributeurs et, d’autre part, les remboursements par l’Etat au CFF du montant des primes réglées. Selon cet avenant, le compte du Trésor ne peut pas présenter un solde débiteur d’un montant supérieur à 1 Md€ dans les livres du CFF.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 a) L’Etat est redevenu créditeur auprès du CFF
 
@@ -886,7 +858,6 @@ La consommation des crédits pour l’année 2011 s’élève à 692,64 M€ don
 La suppression du découvert de l’Etat s’explique en partie par le retour à une dynamique du versement des primes plus modérée depuis 2009-2010 après les montants très élevés des années 2006-2008. De 1,6 Md€ en 2008, le montant des primes versées par le Crédit foncier est passé à 907 M€ en 2009 et 627 M€ en 2010. En 2011, le CFF a versé 669 M€ aux établissements de crédit, soit une augmentation de 6,6 %. Cette légère augmentation des primes s’explique par un accroissement des taux de clôture des PEL (16,7 % en 2011 contre 14 % en 2010) ciblé sur la génération de PEL ouverts avant le 12 décembre 2002 (17,3 % contre 14,3 %) et, plus particulièrement, des PEL ouverts en 1999 à 12 ans (36 % contre 29,7 %), ces derniers bénéficiant d’un régime fiscal plus favorable.
 
 <!-- p. 41 -->
-<!-- entete-page: 41 -->
 
 ##### Evolution du montant des primes versées
 
@@ -918,7 +889,6 @@ Les engagements de l’Etat au titre des dispositifs d’épargne-logement donne
 [^20]: 20 Données provisoires 21 Prévisions 22 L’homonymie est une double détention de PEL pour un même titulaire pendant une même période d’une durée supérieure à 31 jours. Une nouvelle réforme du contrôle des homonymies des PEL et des CEL est entrée en vigueur au 8 décembre 2011 et nécessite des diligences approfondies.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t191 pages=42 -->
 - **Titre** : Evolution des comptes et plans d’épargne-logement
@@ -947,7 +917,6 @@ a) Des dispositifs en extinction
 Au 31 décembre 2011, les encours de prêts du secteur aidé du CFF (prêts relevant des régimes antérieurs à 1977 et prêts dans les DOM)
 
 <!-- p. 43 -->
-<!-- entete-page: 43 -->
 
 s’élèvent à 658 M€. Le niveau d’exécution est inférieur à la prévision en raison de l’absence de restructuration de prêts en 2011 sur cette action.
 
@@ -978,7 +947,6 @@ au titre de la participation, de l’intéressement et de l’abondement aux pla
 [^23]: 23 Donnée provisoire.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 « Exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d’assurance-vie » retient désormais l’imposition des produits des contrats d’assurance-vie à leur dénouement et non l’imposition « au couru ». La dépense fiscale d’exonération des intérêts et primes versés dans le cadre de l’épargne-logement n’est pas rattachée au programme 145 alors que les dépenses d’épargne-logement constituent la dépense principale de ce programme. Cette exonération est rattachée au programme 135-Développement et amélioration de l’offre de logement. La Cour recommande que cette dépense fiscale soit rattachée au présent programme.
 
@@ -995,7 +963,6 @@ Le taux de clôture donnant lieu à un prêt est de 8,72 % en 2011, en baisse pa
 La part des fonds consacré au financement des prêts à l’habitat atteint 97 % en 2011, soit exactement la valeur cible.
 
 <!-- p. 45 -->
-<!-- entete-page: 45 -->
 
 ### D - LE SUIVI DES RECOMMANDATIONS DE LA
 
@@ -1020,7 +987,6 @@ La DG Trésor indique depuis plusieurs exercices que des travaux d’expertise d
 La Cour, à l’occasion de la NEB sur l’exercice 2010, a jugé paradoxal de rattacher les dépenses budgétaires de l’épargne-logement, entièrement conditionnées depuis 2002 à la réalisation d’un projet immobilier, au programme 145 - Epargne tandis que les dépenses fiscales, qui sont indépendantes de la réalisation d’un projet immobilier, sont rattachées au programme 135 - Développement et amélioration de l’offre de logement.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Il serait plus cohérent, en toute hypothèse, que les dépenses fiscales et budgétaires se rapportant à un même dispositif soient classées dans le même programme.
 
@@ -1045,7 +1011,6 @@ En 2011, les montants ouverts en LFI s’élevaient à 195,09 M€ en AE et 195,
 En outre, le programme a fait l’objet d’annulations de crédits en cours d’exécution à hauteur de 1,14 M€ au motif de la taxation « emploi » introduite par la loi du 29 juillet 2011 de finances rectificative pour 2011.
 
 <!-- p. 47 -->
-<!-- entete-page: 47 -->
 
 La levée des crédits résiduels mis en réserve a été demandée en juin 2011 et obtenue en septembre 2011.
 

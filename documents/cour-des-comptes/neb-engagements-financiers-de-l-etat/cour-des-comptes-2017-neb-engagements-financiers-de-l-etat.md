@@ -32,7 +32,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Engagements financiers de l’État
 
@@ -51,7 +50,6 @@ errata: []
 ###### Programme 344 – Fonds de soutien relatifs au prêts et contrats structurés à risque
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 3 -->
 
 ## Synthèse
 
@@ -60,7 +58,6 @@ errata: []
 ###### 13 % du budget général hors R & D
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 5 -->
 
 ###### Nombre de dépenses fiscales : 30
 
@@ -75,7 +72,6 @@ Le programme 114 – Appels en garanties de l’État a donné lieu à une exéc
 ###### Le programme 117 – Charge de la dette et trésorerie de l’État a été exécuté à hauteur de 41 697 M€ soit 149 M€ de plus que l’inscription en LFI. Ce surcroît de dépenses provient d’une inflation plus forte qu’attendue qui a majoré les charges d’indexation des obligations indexées.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le programme 145 – Épargne a encore été nettement sous-exécuté en 2017 puisque 96 M€ sur les 194 M€ crédits du programme alloués en LFI ont été annulés (50 %). Cette situation s’explique par le faible volume de primes versées lors de la clôture des plans d’épargne logement. Ce produit apparaît en effet depuis plusieurs années comme un pur produit d’épargne. La suppression des primes, actée en loi de finances 2018 pour les PEL et CEL nouvellement souscrits, entraînera à terme, toutes choses égales par ailleurs, une réduction de la dépense budgétaire.
 
@@ -94,14 +90,12 @@ Le programme 336 – Dotation au Mécanisme européen de stabilité a donné lie
 ###### La Cour n’avait pas formulé de recommandations au titre de la gestion 2016.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 7 -->
 
 ##### Les recommandations formulées au titre de la gestion 2017
 
 ###### La Cour ne formule pas de recommandation au titre de l’exercice 2017.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -120,7 +114,6 @@ Le programme 336 – Dotation au Mécanisme européen de stabilité a donné lie
 ###### 4 LES RECOMMANDATIONS DE LA COUR ........................ 49 4.1 Le suivi des recommandations formulées au titre de 2016... 49 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 49
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 9 -->
 
 ## Introduction
 
@@ -147,7 +140,6 @@ Le programme 338 – Augmentation de capital de la BEI n’a fait l’objet d’
 ###### La présente note examine (1) les conditions de maîtrise de la dépense, (2) les grandes composantes de la dépense et (3) la qualité de la gestion.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1 LA MAÎTRISE DES DEPENSES
 
@@ -168,7 +160,6 @@ En 2016, l’exécution avait été marquée par le non-versement de 117,4 M€ 
 La dépense du programme 114 - Appels en garantie, doté de crédits évaluatifs, a été exécutée à un niveau supérieur à celui prévu par la loi de finances initiale (35 M€ contre 27 M€), notamment du fait des garanties au titre de l’accession au logement social. L’exécution du programme est cependant en nette diminution par rapport à 2016 (122 M€) du fait de l’absence de versement au titre des garanties de soutien financier au commerce extérieur.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 11 -->
 
 ###### Tableau n° 1 : Exécution de la mission Engagements financiers de
 
@@ -203,7 +194,6 @@ La dépense du programme 114 - Appels en garantie, doté de crédits évaluatifs
 -le programme 117 - Charge de la dette et trésorerie de l’État a fait l’objet d’une ouverture de crédits en LFR de 276 M€ face au dépassement attendu par rapport à l’inscription de la LFI, en raison de charges d’indexation des obligations indexées plus fortes qu’anticipé ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 -le programme 145 – Épargne a fait l’objet d’annulations à hauteur de 97 M€, soit la moitié des crédits initiaux du programme, en raison de la poursuite de la décrue du montant de primes d’épargne-logement versées aux épargnants ;
 
@@ -220,7 +210,6 @@ La dépense du programme 114 - Appels en garantie, doté de crédits évaluatifs
 Le programme 344 a fait l’objet d’un gel initial de 0,7 M€ en AE et 14,7 M€ en CP. Un gel complémentaire de 25 M€ de CP a ensuite été effectué (dont 3 M€ de report). Des dégels de CP ont eu lieu à hauteur de 4,5 M€ en octobre et de 11,4 M€ en novembre 2017. 23,7 M€ de crédits gelés ont été annulés.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 13 -->
 
 <!-- tableau id=p013-t177 pages=13 -->
 | Programme 114 Programme 117 Programme 145 Programme 168 Programme 336 Programme 344 Total mission En M€ AE CP AE CP AE CP AE CP AE CP AE CP AE CP |
@@ -247,7 +236,6 @@ Le programme 344 a fait l’objet d’un gel initial de 0,7 M€ en AE et 14,7 M
 -pour les appels en garantie, du fait de l’absence de dotation aux procédure de soutien au commerce extérieur dans le cadre de la réforme du dispositif intervenue en 2017, et ce en dépit de la progression des appels en garantie au titre du logement social ; - pour les primes d’épargne du fait du désintérêt tendanciel pour ces dispositifs en raison du niveau des taux d’intérêt.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t194 pages=14 -->
 - **Titre** : Tableau n° 2 :  Exécution 2016 et 2017 de la mission en CP
@@ -290,7 +278,6 @@ Le programme 168 - Majoration de rentes, dispositif en extinction, voit logiquem
 ###### Source : Cour des comptes
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 15 -->
 
 La loi de programmation des finances publiques (LPFP) pour la période 2014 – 2019 a fixé une trajectoire de diminution progressive des crédits affectés à la mission (hors charge de la dette). Le montant de l’enveloppe devait ainsi diminuer de 0,88 Md€ en 2015 à 0,68 Md€ en 2017.
 
@@ -321,7 +308,6 @@ De fait, la totalité des crédits disponibles a été consommée sur les progra
 ###### Les programmes 114, 117, 145 et 168 fonctionnement en AE=CP et ne comportent pas (ou peu) d’engagements des années antérieures non soldés.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t194 pages=16 -->
 - **Titre** : Tableau n° 5 :  Restes à payer des programmes de la mission
@@ -348,7 +334,6 @@ Ce besoin de crédits de paiement pourrait finalement être moindre au regard de
 La soutenabilité budgétaire du programme 114 – Appels en garantie de l’État, s’apprécie en comparant l’encours des engagements souscrits par l’État, le risque que ces engagements débouchent sur des appels en garanties et les dépenses consenties au titre de ces appels.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 17 -->
 
 S’agissant des procédures liées au commerce extérieur, qui concentrent généralement l’essentiel des appels en garantie (à l’exception notable de l’année 2017), le suivi des évolutions de l’encours est réalisé au moyen de comptes rendus dédiés qui apprécient les risques couverts, notamment le risque pays et le risque associé aux contreparties privées. Différents seuils d’alerte conduisent à une saisine des ministres dès qu’un projet de nouvelle garantie est susceptible de provoquer le dépassement d’un seuil.
 
@@ -365,14 +350,12 @@ L’encours de PEL a fortement augmenté depuis 2009 et cette croissance s’acc
 ###### 1 Article 104 de la LFR pour 2015, qui consacre également le transfert du dispositif des garanties publiques de soutien à l’export à Bpi France Assurance Export dans le courant de l’année 2016.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### La réforme intervenue en loi de finances pour 2018 qui supprime la prime de l’État pour les PEL ouverts à compter du 1er janvier 2018 va cependant conduire à limiter les engagements futurs.
 
 ###### Enfin, sauf mise en place d’un nouveau plan de soutien, aujourd’hui exclue, le fonds de soutien aux collectivités locales pour les emprunts à risques (programme 344) ne nécessitera pas de nouveaux engagements.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 19 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -400,7 +383,6 @@ Les conditions d’octroi de la garantie de l’État sont fixées par l’artic
 2 Source : CGE 2017 (périmètre dette garantie + garanties liées à des missions d’intérêt général + garanties de passif). 3 La dette garantie englobe les engagements de sociétés françaises, entreprises nationales, collectivités, établissements publics, organismes bancaires qui bénéficient de la garantie de l’État c’est-à-dire ceux pour lesquels l’État s’est engagé, dans l’hypothèse d’une éventuelle défaillance du débiteur véritable, à effectuer lui-même le règlement des intérêts ou le remboursement des échéances d’amortissements périodiques prévues au contrat. La garantie peut porter sur des emprunts ou autres engagements souscrits tant en France qu’à l’étranger.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### En tant que responsable du programme 114 – Appels en garantie de l’État, le directeur général du Trésor assure le recensement des garanties octroyées par l’État4.
 
@@ -413,7 +395,6 @@ Du point de vue budgétaire, les dépenses du programme concernent généralemen
 4 L’article 11 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique dispose que « les ordonnateurs constatent les droits et les obligations, (…). Ils établissent les documents nécessaires à la tenue, par les comptables publics, des comptabilités dont la charge incombe à ces derniers ». La direction générale du Trésor n’assure toutefois pas nécessairement la gestion quotidienne de toutes les garanties. Les garanties en faveur de l’équipement, des transports, de l’aménagement du territoire, du tourisme, de la culture, de l’agriculture ou la pêche sont ainsi gérées directement les ministères compétents. 5 Cour des comptes, Acte de la certification des comptes de l’État (exercice 2011), mai 2012.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 21 -->
 
 ###### Tableau n° 6 : Évolution des encours des procédures publiques de
 
@@ -443,7 +424,6 @@ Les autres garanties autorisées en LFR 2016 n’ont pas été suivies d’un ar
 ###### D’autres garanties ont par ailleurs été accordées en 2017 sur la base de textes plus anciens. Il s’agit notamment de garanties accordées de manière récurrente :
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 -à l’association nationale des écoles françaises à l’étranger6 pour des emprunts réalisés par divers lycées, à Chicago, Maputo, Séoul ou Hong Kong ; - à l’Agence française de développement pour des prêts au développement économique7 au Cameroun, au Gabon et au Tchad ; - à divers musées nationaux pour les expositions Vermeer, Picasso et Gauguin.
 
@@ -458,7 +438,6 @@ Les autres garanties autorisées en LFR 2016 n’ont pas été suivies d’un ar
 6 Sur la base de l’art. 51 de la loi du 23 décembre 1964. 7 Art.29 de la LFR du 3 aout 1981. 8 Loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 (art.24).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 23 -->
 
 Par ailleurs, le dispositif Nacre, instauré en 2009 pour garantir les avances remboursables sans intérêt accordées aux personnes sans emploi ou rencontrant des difficultés pour s'insérer durablement dans l'emploi et qui créent ou reprennent une entreprise à partir des ressources du fonds d'épargne, qui était échu fin 2017 a été prolongé d’un an dans la limite globale de 0,5 Md€ (art.85 de la LFR 2017).
 
@@ -486,7 +465,6 @@ Le programme était doté de 27,4 M€ en AE et CP en LFI pour 2017, en nette di
 9 Notamment pour le désendettement des agriculteurs installés en Corse, les emprunts destinés à financer des compléments de primes à l’arrachage des vignes et les emprunts destinés à soutenir la filière bois à la suite de la tempête Klaus en 2009. 10 Notamment les prêts à l’accession sociale et les prêts à taux zéro (PTZ, NPTZ, PTZ+, éco prêt) gérés par le SGFGAS, le fonds d’épargne (livrets règlementés) et le financement des régimes d’assurance chômage gérés par l’Unédic. 11 Notamment la garantie du financement de la LGV Sud Europe Atlantique, le régime de garanties à la construction navale, les garanties liées au secteur bancaire (Dexia et FRU) et au crédit immobilier de France ou encore aux passifs environnementaux (dépollution de terrains ayant appartenus à la SNPE).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t176 pages=24 -->
 | En AE=CP en M€ | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
@@ -523,7 +501,6 @@ La dépense de l’action n°2 concerne en totalité les garanties appelées au 
 12 Conformément à l’article 98 de la loi de finances rectificative n° 2010-1658 du 29 décembre 2010, l’État a accordé une garantie à SNPE dans le cadre de la cession de SME à Safran. Cette garantie couvre dans la limite d’un plafond de 216 M€ les risques environnementaux attachés aux sites transférés par SNPE, en parallèle d’une garantie similaire accordée par SNPE à Safran.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 25 -->
 
 ###### par la Coface et désormais par BPI France Assurance Export, n’a pas donné lieu à une dépense budgétaire.
 
@@ -540,7 +517,6 @@ Les crédits du programme 117 - Charge de la dette et trésorerie de l’État v
 13 La procédure d’assurance-crédit est quant à elle généralement bénéficiaire et donne lieu à un reversement au budget général au travers d’une recette non fiscale. Cette recette est étudiée dans la note d’exécution budgétaire consacrée au compte de commerce de « soutien financier au commerce extérieur » 14 Cf. note d’exécution budgétaire du compte de commerce « soutien financier au commerce extérieur ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En 2017, la charge de la dette et de la trésorerie de l’État s’est élevée à 41,7 Md€ avant opérations de swaps, soit 0,1 Md€ au-delà des prévisions de la loi de finances initiale. Ce surcroît de dépenses provient d’une inflation plus forte qu’anticipée aussi bien en France (0,9 % contre 0,7 % prévu en LFI) qu’en zone euro (1,5 % contre 1,0 %). Les charges d’indexation des obligations indexées ont ainsi excédé de 0,7 Md€ la prévision de la LFI. Elles n’ont été que partiellement compensées par le niveau des taux à court (- 0,3 Md€) et moyen et long terme (-0,2 Md€) plus faible qu’attendu.
 
@@ -568,7 +544,6 @@ En 2017, la charge de la dette et de la trésorerie de l’État s’est élevé
 Le programme 145 – Épargne a été doté de 193,5 M€ en loi de finances initiale pour 2017. Il a pour objectif de contribuer à la mobilisation de l’épargne pour le financement de secteurs prioritaires de l’économie, principalement le logement et les entreprises. Il porte également les dépenses fiscales liées à l’épargne réglementée, pour un montant évalué à 5,7 Md€ en 2017 soit environ trente fois le montant des crédits initiaux du programme.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 27 -->
 
 Le programme comporte des dépenses d’intervention (titre 6) et, dans une moindre mesure, des dépenses de fonctionnement (titre 3). Les crédits sont répartis en deux actions, 99,5 % étant portés par l’action n°1 « Épargne-logement » et correspondant au financement des primes d’épargne logement versées par l’État lors de la mobilisation des CEL ou à la clôture des PEL. Le reliquat correspond à l’action n°2 « Instruments de financement du logement » orientée vers des publics spécifiques.
 
@@ -593,7 +568,6 @@ Les dépenses sont composées pour l’essentiel de dépenses d’intervention a
 Les crédits d’intervention financent le remboursement par l’État des primes versées par le Crédit foncier de France aux épargnants lors de la clôture des PEL et des CEL. Le versement de la prime est conditionné à la souscription d’un prêt épargne-logement pour les PEL ouverts après le 12 décembre 2002.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Tableau n° 11 : Exécution de l’action n°1 du programme 145 –
 
@@ -624,7 +598,6 @@ La dépense au titre de l’action n°2 finance des bonifications d’intérêts
 15 Par exemple, le taux de prêts d’épargne-logement pour les PEL ouverts entre le 1er mars 2011 et le 31 janvier 2015 est de 4,2 % ; celui des PEL ouverts entre le 1er février 2015 et le 31 janvier 2016 est de 3,2 %. Il est de 2,70 % pour les PEL ouverts entre le 1er février 2016 et le 31 juillet 2016 et de 2,20 % pour les plans ouverts à compter du 1er août 2016. 16 Il s’agit des « prêts spéciaux du Crédit Foncier », constitués de prêts des régimes antérieurs à 1977 et de prêts accordés en outre-mer, bénéficiant de bonifications d’intérêts et de l’activité de contrôle des prêts d’accession à la propriété par le SGFGAS.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 29 -->
 
 ###### Les frais de gestion et de contrôle représentent à peu près le même montant que les dépenses d’intervention.
 
@@ -652,7 +625,6 @@ Au regard des conditions réglementaires permettant le versement de la prime d�
 17 La prime d’épargne ne peut en effet être versée que si le plan ou le compte est arrivé à terme ou est clôturé après une période minimale, de 4 ans pour les PEL (avec une possibilité de clôturer le plan entre le 3e et 4e anniversaire mais avec une prime réduite de moitié), et de 18 mois au moins pour les CEL. Dans ces conditions, aucun PEL ou CEL ouvert à compter du 1er janvier 2018 n’aurait en tout état de cause bénéficié de la prime d’épargne en 2018. Pour 2019, seuls les CEL qui auront 18 mois pourront bénéficier de la prime CEL. Toutefois, les encours de CEL comme les primes versées depuis plusieurs années sont en baisse (les primes versées sur CEL sont passées de 2,9
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le dispositif de versement des primes d’État s’éteindra lorsque les PEL ouverts avant le 1er mars 2011 seront clos. En effet, avant cette date, la durée de détention d’un PEL était illimitée, et les détenteurs conservent leur droit à prime (automatiquement pour les PEL antérieurs au 12 décembre 2002, sous condition ensuite). Pour le CEL, qui ont une durée illimitée, il faudra attendre la clôture des CEL ouverts jusqu’au 31 décembre 2017.
 
@@ -675,7 +647,6 @@ Lors de la gestion 2016, un report de charges de 117,4 M€ sur l’exercice 201
 ###### M€ en 2014 à 1,1 M€ en 2016 puis 0,4 M€ en 2017). Le montant des primes versées au titre de CEL en 2019 ne devrait pas être beaucoup plus important.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 31 -->
 
 <!-- tableau id=p031-t194 pages=31 -->
 - **Titre** : Tableau n° 13 : Exécution du programme 168
@@ -706,7 +677,6 @@ Dans la rédaction initiale du PLF pour 2018, le provisionnement devait être ef
 ###### 18 Décision n° 2017 758 DC du 28 décembre 2017.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 250 M€ (estimation du référé publié par la Cour des comptes en 2017) et 400 M€, en fonction du taux marginal d’impôt sur les sociétés.
 
@@ -729,7 +699,6 @@ Par courrier du 10 mai 2017, le ministre des finances s’est cependant engagé 
 ###### 19 6,5 Md€ en 2012, 6,5 Md€ en 2013 et 3,3 Md€ en 2014. 20 La BCE a adopté pour la première fois en juin 2014 un taux de dépôt négatif. Elle l’a encore abaissé en mars 2016, le taux passant de - 0,3 % à - 0,4 %.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 33 -->
 
 ###### L’Allemagne ayant également pris un engagement en ce sens, une dotation de 86,7 M€ a ainsi été inscrite en loi de finances rectificative pour 2017.
 
@@ -746,7 +715,6 @@ Les dépenses du programme sont principalement des dépenses d’intervention et
 21 Cf. sur ce sujet : Cour des comptes, rapport public annuel 2018, « la sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques », février 2018, p.93 et suivantes. 22 Initialement doté de 50 M€ d’AE en LFI 2014 puis de 1,4 Md€ d’AE supplémentaires en LFI 2015, le fonds a été porté à 3 Md€ d’AE par la loi de finances rectificative pour 2015.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Tableau n° 14 : Crédits disponibles et exécution budgétaire du fonds
 
@@ -790,7 +758,6 @@ Les dépenses du programme sont principalement des dépenses d’intervention et
 -de nouveaux engagements de 35 820 € qui correspondent aux dépenses de fonctionnement du fonds, notamment les études réalisées par la Banque de France et le paiement des frais de justice à la ville de Melun. Il convient de noter que les frais de gestion de l’ASP n’ont pas été réglés suite au rejet de la facture de 13 704 € par le département comptable ministériel ; - l’engagement et le désengagement des 11,5 M€ de recettes des fonds de concours des contributions de l’année 2017 de Dexia et de la SFIL (cf. encadré) ;
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 35 -->
 
 -le désengagement de 50 M€ d’AE qui ne nécessiteront finalement pas de couverture en CP (écart entre les 3 Md€ engagés et les 2,56 Md€ d’aides décidés) ;
 
@@ -823,7 +790,6 @@ Les dépenses du programme sont principalement des dépenses d’intervention et
 ###### L’Agence des services de paiement disposait d’un reliquat de trésorerie de 12,2 M€ au 1er janvier 2016. Quatre versements ont été réalisés par l’État au bénéfice de l’Agence en cours d’année pour un montant total de 174 M€, aux mois de mars (35 M€), juillet (35 M€), octobre (92,5 M€) et début décembre (11,5 M€).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t252 pages=36 -->
 - **Titre** : Au final, l’ASP a versé 174,3 M€ d’aides en 2017 et disposait de 12 M€ de solde de trésorerie en fin d’année.
@@ -852,7 +818,6 @@ Deux contentieux étaient en cours en 2017 concernant deux communes, Melun et Fo
 Par un arrêt du 29 décembre 2017, la cour administrative d’appel de Paris a cependant annulé le jugement de première instance, confirmant la décision de l’État relative à l’inéligibilité au fonds de soutien des prêts désensibilisés avant le 1er janvier 2014.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 37 -->
 
 ###### Les communes de Melun et Fontenay ont porté le contentieux devant le Conseil d’État. Le risque contentieux est maintenu et est évalué à 0,67 M€ pour Fontenay et près de 11,7 M€ pour Melun.
 
@@ -885,7 +850,6 @@ Trente dépenses fiscales sont rattachées au programme 145 – Épargne, et rep
 ###### Source : RAP pour 2013 à 2016 et PLF pour 2018
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Après avoir fortement progressé entre 2012 et 2014 (+16 %), le niveau global de la dépense fiscale est relativement stable depuis 2015 mais sa composition évolue.
 
@@ -900,7 +864,6 @@ Enfin, les exonérations des intérêts et primes versés dans le cadre de l’�
 23 La dépense fiscale n°300210 a été chiffrée en PLF pour 2016 sur la base de la dernière liste de sociétés agréées en 2010, transmises par l'AMF en 2012. L’actualisation de cette liste en PLF pour 2017 a permis de fiabiliser le chiffrage. La réévaluation de 321 M€ de son coût se décompose ainsi en 65 M€ dus à l'actualisation de la liste des sociétés agréées et 256 M€ auparavant comptabilisés sur la dépense n°300206 relative aux société d'investissement immobilier cotée (SIIC) alors qu’elles sont agréées SPPICAV. L’impact global est donc nul, s’agissant d’un transfert entre deux dépenses fiscales (source : Cour des comptes NEB dépenses fiscales 2016). 24 L’encours des PEL est passé de 197 Md€ fin 2013 à 259 Md€ fin 2016 (source : Observatoire de l’épargne réglementée). 25 Les plans ouverts avant le 1er mars 2011 (rémunérés à 3,5 % et plus, et dont la durée de détention n’est pas limitée) représentaient près de la moitié du stock à mi-2016 (source : Rapport 2016 de l’Observatoire de l’épargne réglementée).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 39 -->
 
 ###### Graphique n° 1 : Évolution des dépenses fiscales en faveur de
 
@@ -909,7 +872,6 @@ Enfin, les exonérations des intérêts et primes versés dans le cadre de l’�
 ###### Source : PLF pour 2018 et RAP pour 2013 à 2016
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -934,7 +896,6 @@ En exécution, la nature des dépenses de l’action dette est revue puisque l�
 En 2017, 50 % des CP du programme ont encore été annulés. Même si les prévisions de dépenses sont délicates à établir puisqu’elles dépendent du comportement des épargnants, l’écart en exécution reste très important en dépit de la tendance baissière des crédits de LFI.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 41 -->
 
 <!-- tableau id=p041-t194 pages=41 -->
 - **Titre** : Tableau n° 16 :  Prévision et exécution du programme 145
@@ -971,7 +932,6 @@ Le solde évolue comme la différence entre les primes d’épargne logement ver
 L’État a remboursé la totalité des sommes dues aux mutuelles et aux assureurs, y compris les arriérés de l’année 2016. Comme les années précédentes cependant, le remboursement des majorations de rente aux organismes débirentiers a eu lieu en décembre, contrevenant aux dispositions réglementaires relatives à ce dispositif, qui disposent que le versement doit être opéré avant le 30 juin de l’année.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### 3.2 La démarche de performance
 
@@ -988,7 +948,6 @@ S’agissant de la garantie de change, le nombre d’entreprises bénéficiaires
 26 Le risque de crédit des différents États est évalué par l’OCDE sur une échelle de 0 à 7. Plus le risque financier lié au pays est important, plus la catégorie à laquelle appartient ce pays est élevée. Par exemple : 0 pour l’Allemagne, l’Autriche ou l’Australie, 3 pour l’Inde, 4 pour l’Algérie ou la Russie, 6 pour l’Egypte, 7 pour l’Afghanistan ou l’Ethiopie.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 43 -->
 
 Le transfert d’activité de Coface à BPI France Assurance Export a conduit à procéder au retraitement des bases de données de l’assurance-prospection et à faire évoluer la méthodologie du taux de retour à terme (calcul du taux de retour final). Les données des indicateurs pour 2017 ne sont donc pas directement comparables avec celles des années précédentes.
 
@@ -1013,7 +972,6 @@ En 2017, la performance de la gestion de la dette est appréciée au regard de l
 - le pourcentage de journées où la cible fixée au départ pour le solde du compte de l’État à la Banque de France a été atteinte : en 2017, dans un contexte d’abondance de liquidités, l’AFT n’a pas reçu suffisamment d’offres de placements à un taux servi supérieur au taux de rémunération du compte du Trésor à la Banque de France (EONIA jusqu’à 589 M€ puis taux de la facilité de dépôt de la BCE - 0,40 % actuellement – au-delà.). Dans ces conditions, il n’a pas été possible d’envisager une réduction du solde du compte à la Banque de France au niveau des cibles habituelles. L’indicateur n’est pas
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### significatif car le nombre de journées où une cible a pu être définie est trop faible.
 
@@ -1034,7 +992,6 @@ L’objectif visant à « améliorer l’information préalable par les correspo
 - le nombre d’incidents d’exécution des opérations de dette et de trésorerie : le nombre global d’incidents d’exécution recensés en 2017 (67 incidents) progresse par rapport à 2016 (50 incidents) et excède l’objectif cible défini en PLF (aucun incident). Cet indicateur ne mesure qu’imparfaitement la performance de l’Agence France Trésor puisque, dans la majorité des cas, les incidents sont le fait d’intervenants extérieurs et l’AFT n’a que peu de prise directe sur leur survenue.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 45 -->
 
 La cible du nombre d’incidents étant, légitimement, nulle, le caractère exogène de la majorité de ces incidents conduit chaque année au dépassement de l’indicateur et au non-respect de l’objectif. Il serait opportun de substituer à cet indicateur un indicateur du nombre d’incidents pour lesquels la responsabilité, même partagée, de l’AFT peut être engagée. À ce nouvel indicateur pourrait être associé une cible de survenue d’aucun incident.
 
@@ -1053,7 +1010,6 @@ Ce découpage n’est pas satisfaisant en ce qu’il crée une catégorie (« au
 Le programme 145 vise deux objectifs de politique publique. Les quatre indicateurs du programme mesurent des résultats finaux de la politique publique menée, et non l’impact direct des politiques publiques. À cet égard, ils donnent des informations utiles sur la situation de l’épargne en France, mais ne reflètent pas la seule performance du responsable du programme.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### 3.2.3.1 Objectif n°1 « favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne »
 
@@ -1068,7 +1024,6 @@ Le programme 145 vise deux objectifs de politique publique. Les quatre indicateu
 27 Source : Caisse des dépôts et consignations, 23 janvier 2018. 28 La réforme intervenue par l’arrêté du 10 novembre 2016 modifie le calcul du taux de livret A à partir d’août 2017. Les indices actuellement utilisés dans la formule pour les taux monétaires et l’inflation seront désormais lissés sur 6 mois. En outre, la majoration de 0,25 pt de pourcentage par rapport à l’inflation pourra être suspendue lorsque l’écart entre l’inflation et les taux monétaires sera supérieur ou égal à 0,25 pt de pourcentage.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 47 -->
 
 - le rapport entre le prélèvement effectué par l’État sur le fonds d’épargne et l’encours de livrets réglementés garantis par l’État. Ce rapport s’établit à 15 points de base en 2016, en nette diminution (le ministère n’a pas pu fournir le chiffre de l’année 2017) ;
 
@@ -1087,7 +1042,6 @@ Le deuxième objectif est mesuré par un unique indicateur qui est la part des p
 ###### - « Réduire l’exposition aux emprunts à risques des collectivités territoriales et établissements publics », assorti de trois indicateurs :
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 - le nombre de subventions accordées à des collectivités de moins de 10 000 habitants (prévision de 163 au PAP, 177 en réalisé29) ;
 
@@ -1102,7 +1056,6 @@ Le deuxième objectif est mesuré par un unique indicateur qui est la part des p
 ###### 29 Données provisoires pour les résultats 2016 des trois indicateurs
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 49 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1115,7 +1068,6 @@ Le deuxième objectif est mesuré par un unique indicateur qui est la part des p
 ###### La Cour ne formule pas de recommandation au titre de l’exercice 2017.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t224 pages=50 -->
 - **Titre** : Annexe n° 1 : Encours des garanties octroyées par l’État
@@ -1156,7 +1108,6 @@ Le deuxième objectif est mesuré par un unique indicateur qui est la part des p
 ###### Source : Compte général de l’État
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 51 -->
 
 ##### Annexe n° 2 : Principales données liées au programme 344
 
@@ -1199,7 +1150,6 @@ Le deuxième objectif est mesuré par un unique indicateur qui est la part des p
 ###### Source : DGFIP
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t194 pages=52 -->
 - **Titre** : Tableau n° 20 : Type d’aides obtenus et versement au 31/12/2017
@@ -1219,7 +1169,6 @@ Le deuxième objectif est mesuré par un unique indicateur qui est la part des p
 ###### 30 Somme des flux actualisés au taux zéro.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 53 -->
 
 ##### Annexe n° 3 : Principaux indicateurs liés à la garantie de
 
@@ -1293,7 +1242,6 @@ Le deuxième objectif est mesuré par un unique indicateur qui est la part des p
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : Indicateurs de performance programme
 
@@ -1323,7 +1271,6 @@ Le deuxième objectif est mesuré par un unique indicateur qui est la part des p
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 57 -->
 
 ###### Pourcentage des moins bons risques en
 
@@ -1334,7 +1281,6 @@ montant (préfinancements) 8,9 18,21 13,43 14,15 13 14,15
 ###### 3.2 pour 2017 ne sont donc pas directement comparables avec celles des années précédentes
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### Annexe n° 6 : Programme 145 – Indicateurs de
 

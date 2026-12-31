@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -90,7 +89,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Action extérieure de l’État Mission 7 -->
 
 ### MISSION
 
@@ -103,7 +101,6 @@ Indicateurs principaux de la mission 13
 Récapitulation des crédits 14
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -144,7 +141,6 @@ instruments internationaux auxquels elle est partie ;
 - au fonctionnement de l’administration centrale du MAEE, à la coopération de sécurité et de défense, ainsi qu’au fonctionnement du Centre de crise (CDC).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Action extérieure de l’État 9 -->
 
 ### FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES (151)
 
@@ -175,7 +171,6 @@ Les crédits de rémunération (titre 2) de la mission « action extérieure de 
 - le programme 185 verra son enveloppe s’accroître de 0,7% en 2010 avec deux priorités : l'AEFE et l’action culturelle extérieure.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 ### PRÉSENTATION DES RÉFORMES
 
@@ -194,12 +189,10 @@ Le programme 151 contribuera à ce mouvement en poursuivant la mise œuvre des r
 Au total, une économie de l’ordre de 85 ETP est attendue de la mise en œuvre de ces mesures, à laquelle s’ajoute la contribution du programme 151 aux mesures générales de recalibrage du réseau. Le programme 185 poursuivra la dynamique engagée ces dernières années. La carte du réseau a été rationalisée pour éviter les doublons et permettre une pleine complémentarité géographique entre instituts et centres culturels d’une part et Alliances françaises d’autre part. Un vaste redéploiement du réseau a été opéré depuis plusieurs années avec la fermeture de nombreux établissements, notamment en Europe, et l'ouverture de certains établissements en Asie par exemple. Désormais, la réforme du réseau passe aussi par une analyse systématique de l’efficience de chaque établissement moyennant le développement d’outils de pilotage mesurant la sécurité et la soutenabilité de ces établissements. Cette évolution du réseau s’inscrit dans une réforme de l’action culturelle extérieure. La coordination de l’action extérieure de l’État a été renforcée, avec notamment la mise en place d’un Comité interministériel des réseaux internationaux de l’État (CORINTE), chargé de piloter la réorganisation interministérielle de la présence de l’État à l’étranger. Ce comité, créé par décret en février 2009, a succédé au CIMEE (Comité interministériel des moyens de l’État à l’étranger). Une première réunion du CORINTE, en juin 2009, a décidé de la généralisation de services communs de gestion, dans toutes les ambassades d’ici à 2011. Les ambassades sont par ailleurs réorganisées autour de pôles de compétences interministériels. 110 postes sont d’ores et déjà dotés de tels pôles. Enfin, les ambassadeurs voient leurs responsabilités d’animation et de coordination de l’ensemble des services de l’État et de ses opérateurs dans leurs pays de résidence réaffirmées.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Action extérieure de l’État 11 -->
 
 La rationalisation de la gestion des contributions françaises aux organisations internationales se poursuivra en 2010. Le dispositif d’évaluation du fonctionnement et des résultats des organisations sera renforcé à travers l’élaboration d’un plan d’action MAEE/Cour des comptes, la création de groupes de travail techniques interministériels, des audits conjoints avec la DGTPE et la Cour des comptes, et le renforcement des pôles budgétaires des Représentations permanentes. La négociation du nouveau barème des Nations unies, applicable à partir de 2010, doit permettre de mieux refléter la capacité contributive réelle des États membres. Enfin, les transferts aux ministères techniques des contributions internationales dont les enjeux sectoriels n’ont pas d’impact sur le système international et les relations internationales seront poursuivis en 2010. L’organisation de l’administration centrale a évolué, selon les recommandations du Livre blanc, pour un meilleur exercice des missions prioritaires du ministère. Les décrets et arrêté relatifs à cette organisation ont été publiés en mars 2009. Le Centre de Crise, à vocation interministérielle, avait été inauguré dès juillet 2008. La direction de la prospective (qui se substitue au centre d’analyse et de prévision) est chargée de l’analyse des questions qui influencent les relations internationales, religions, migrations, démographie… Une direction de l’Union européenne est chargée de l’ensemble des questions européennes. Les directions géographiques ont été renforcées et davantage associées à la programmation des moyens alloués aux postes. Une direction générale de la mondialisation, du développement et des partenariats (DGM) a été constituée, reprenant les compétences exercées antérieurement par la DGCID, la direction des affaires économiques et les services économiques de la direction des Nations unies. Cette réorganisation a permis un resserrement des effectifs de 77 ETPT, tant au titre du programme 185 (Mission « Action extérieure de l’État »), que du programme 209 (Mission « Aide publique au développement »). Il est prévu que les différentes composantes de la diplomatie publique d’influence soient mises en œuvre par trois opérateurs principaux: AEFE, un nouvel opérateur culturel et un nouvel opérateur chargé de la mobilité internationale. Ce dernier regroupera des fonctions de promotion de l'assistance technique et de l'expertise internationale françaises à l'étranger, et de valorisation à l'étranger du système d'enseignement supérieur français. Un contrat d'objectifs et de moyens sera négocié avec chacun des opérateurs, pour une mise en œuvre concertée des stratégies pluriannuelles arrêtées par la DGM, les opérateurs recevant pour leur part la pleine gestion opérationnelle de leurs moyens. Les fonctions support seront rationalisées grâce à la mise en place de « services communs de gestion », ainsi que par la mutualisation ou l’externalisation de certaines fonctions : externalisation en particulier des procédures périphériques en matière de demandes de visas (prise de rendez-vous, recueil des données, remise des passeports…), dans le respect des contraintes liées à la prévention du risque de fraude. La création d’une agence foncière de l’État à l’étranger est à l’étude pour permettre une gestion plus fluide du patrimoine public. Au total, les externalisations devraient concerner environ 90 ETP en trois ans. Enfin, le Livre Blanc recommande l’optimisation de la gestion des ressources humaines par la mise en place d’un dispositif de deuxième carrière et la prise en compte de la spécificité des métiers du MAEE par la reconnaissance d’une filière internationale dans les métiers de la fonction publique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 ### 2009-2011 / RAPPEL DES MONTANTS VOTÉS DANS LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
 
@@ -230,7 +223,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 (1) Ce montant correspond au plafond 2010 du budget triennal actualisé pour le PLF 2010 qui figure dans le rapport préparatoire au débat d'orientation des finances publiques. (2) Ce montant tient compte des modifications de périmètre impactant la mission : transferts de crédits entre missions du budget général et budgétisation ou débudgétisation de crédits (comme par exemple les loyers budgétaires ou la décentralisation).
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2010 INDICATEURS PRINCIPAUX DE LA MISSION Mission Action extérieure de l’État 13 -->
 
 ## INDICATEURS PRINCIPAUX DE LA MISSION
 
@@ -282,7 +274,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -310,7 +301,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 RÉCAPITULATION DES CRÉDITS Mission Action extérieure de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -347,7 +337,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 # PROGRAMME 105
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 Action de la France en Europe et dans le monde Programme n° 105 17 -->
 
 ### PROGRAMME 105
 
@@ -365,7 +354,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -394,7 +382,6 @@ Le programme 105 « Action de la France en Europe et dans le monde » rassemble 
 - et une trentaine de postes de présence diplomatique (PPD). Les moyens du programme comprennent également les contributions que la France doit verser aux 79 organisations internationales et autres instruments internationaux auxquels elle est partie et qui sont rattachées pour leur gestion au programme 105 (d’autres contributions internationales sont rattachées soit à d’autres programmes du MAEE, soit à des programmes dépendant d’autres missions). Ces contributions, dont la quasi totalité est obligatoire, traduisent la volonté de la France d’être un acteur de premier plan en faveur du multilatéralisme et de participer de manière active au traitement des questions globales (sécurité, environnement, commerce, énergie). L’action correspondante (action 04 « Contributions internationales ») pèse d’un poids considérable au sein du programme, principalement en raison du lancement de nouvelles opérations de maintien de la paix ou du renforcement d’opérations existantes. Il est à noter qu’en 2009, 17 millions d’euros représentant 53 contributions internationales ont été transférés vers les budgets des ministères techniques concernés. Les autres moyens du programme sont dévolus au fonctionnement de l’administration centrale du MAEE, ainsi qu’à la coopération de sécurité et de défense, mise en œuvre en application des orientations fixées en Conseil de défense. Enfin, le programme comprend la partie fonctionnement des crédits et la totalité des ETP du centre de crise (CDC), rattaché au ministre et compétent à la fois pour les crises menaçant la sécurité des Français à l’étranger et pour les crises à caractère humanitaire.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 105 Action de la France en Europe et dans le monde 19 -->
 
 À la suite de la réflexion sur les indicateurs de performance des programmes, et face à l’inadéquation d’une évaluation chiffrée d’une partie de l’action diplomatique, le nombre d’indicateurs du programme est passé de 14 à 8. Le contenu des indicateurs supprimés est cependant maintenu sous forme de sous-objectifs sans évaluation chiffrée, afin de continuer à retracer les principales avancées dans ces domaines que sont les dossiers européens, les crises géographiques, les questions stratégiques et de sécurité, les négociations et les réformes du système multilatéral. Quatre objectifs sont désormais assignés au programme 105. Ils correspondent aux grandes orientations fixées par le Président de la République. En premier lieu, construire l’Europe qui, après le succès de la présidence française demeure un élément phare de l’action extérieure de la France. La volonté de participer à l’édification d’un monde plus sûr, organisé de façon multipolaire, et fondé sur les valeurs du droit, de la justice et de la solidarité a déterminé deux autres objectifs du programme que sont le renforcement de la sécurité internationale et des Français et la promotion du multilatéralisme. Enfin, le quatrième objectif vise à disposer d’un outil diplomatique efficient et de qualité, adapté en permanence pour atteindre les objectifs précédemment énoncés. Les indicateurs de performance associés à ces objectifs sont autant de repères quantitatifs pour mesurer l’efficacité de l’action de la France sur la scène internationale. Ils sont complétés par des commentaires qualitatifs pour tenir compte de la spécificité de l’action diplomatique. Ces indicateurs trouvent leurs racines dans l’action opérationnelle des services, puisqu’ils en reflètent l’activité, celle des directions d’administration centrale comme celle des postes dont l'action sur le terrain nourrit quotidiennement les analyses du ministère. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -423,7 +410,6 @@ Le programme 105 « Action de la France en Europe et dans le monde » rassemble 
 ### INDICATEUR 4.3 Contrôle de gestion
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -458,7 +444,6 @@ Le programme 105 « Action de la France en Europe et dans le monde » rassemble 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 105 Action de la France en Europe et dans le monde 21 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -491,7 +476,6 @@ Le programme 105 « Action de la France en Europe et dans le monde » rassemble 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -516,7 +500,6 @@ Le programme 105 « Action de la France en Europe et dans le monde » rassemble 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 105 Action de la France en Europe et dans le monde 23 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -549,7 +532,6 @@ Action n°06 (15,67%)
 Action n°07 (27,88%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -560,7 +542,6 @@ Le programme rassemble l’ensemble des moyens du ministère des Affaires étran
 L’activité du programme s’inscrit dans le cadre des décisions et orientations fixées par le Président de la République et le gouvernement. Les ambassades bilatérales et les représentations permanentes auprès de l’Union européenne et des organisations internationales concourent quotidiennement à sa mise en œuvre. De nombreuses autres administrations de l’État en sont les partenaires, notamment le ministère de l’Intérieur, de l’outre-mer et des collectivités territoriales, le ministère de la Défense, le ministère de l’Économie, de l’industrie et de l’emploi, le ministère de l’Éducation nationale, le ministère de l’Enseignement supérieur et de la recherche, le ministère de la Santé, de la jeunesse, des sports et de la vie associative, le ministère de l’Immigration, de l’intégration, de l’identité nationale et du développement solidaire. L’association de l’ensemble de ces acteurs à l’activité du programme réaffirme la vocation interministérielle du MAEE, qui s’exprime à l’étranger à travers le rôle et les pouvoirs de l’ambassadeur. La coordination interministérielle qui en résulte trouve son expression dans le Document de Politique Transversale (DPT) « Action extérieure de l’État », dont le programme 105 est le chef de file, et dans les travaux du Comité des Réseaux Internationaux de l’État à l’Étranger (CORINTE).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 105 Action de la France en Europe et dans le monde 25 -->
 
 ### Responsabilité du programme
 
@@ -579,7 +560,6 @@ ACTION n° 06 : Soutien
 ACTION n° 07 : Réseau diplomatique
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -610,7 +590,6 @@ La construction européenne est au cœur de notre diplomatie et constitue l’un
 Dans un monde en permanente transformation et souvent en crise, la sécurité internationale et la régulation de la mondialisation constituent des enjeux majeurs de l’action diplomatique française. La France est membre des Nations unies et membre permanent du Conseil de Sécurité, des autres enceintes internationales en charge de la régulation mondiale (notamment dans les domaines commerciaux, techniques ou financiers) et des grandes organisations internationales en charge de la sécurité internationale (OTAN, OSCE, AIEA, OIAC, OTICE, Interpol, Europol, etc.). Ces organisations internationales sont un lieu universel de dialogue et d’échanges sur les grands problèmes mondiaux. Elles recueillent, traitent et diffusent à l’échelle mondiale l’information, contribuent à réguler la mondialisation par la négociation des normes, principes et objectifs à portée universelle. Enfin, elles permettent la prévention et le règlement des crises internationales les plus graves par le soutien aux opérations de maintien de la paix (OMP) et la lutte contre le terrorisme et la prolifération. Au total, 79 organisations internationales sont rattachées pour leur gestion au programme. Ce soutien s’exprime notamment par le versement de contributions obligatoires au budget de ces organisations. L’action a pour finalité d’accueillir les crédits correspondants. Les contributions sont versées pour partie en euros et pour partie en devises étrangères. Les variations du taux de change entre le moment du vote de la loi de finances et le paiement effectif peuvent donc entraîner des modifications sur l’effort financier réel. C’est pourquoi la nomenclature budgétaire distingue les contributions payées en euros de celles réglées en devises étrangères. Une troisième sous-action regroupe l’ensemble des crédits correspondant à nos contributions obligatoires aux OMP, par nature plus difficiles à prévoir, le lancement de nouvelles OMP pouvant intervenir en cours d’année en raison de l’apparition de nouvelles crises ou du développement inattendu de crises antérieures. Il est à noter qu’en 2009, 17 millions d’euros représentant 53 contributions internationales ont été transférés vers les budgets des ministères techniques concernés.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 105 Action de la France en Europe et dans le monde 27 -->
 
 ### Rôle du MAEE et de ses partenaires dans la mise en œuvre de l’action
 
@@ -629,7 +608,6 @@ Plusieurs directions du MAEE (principalement les directions des Nations unies, d
 - concourir à l’élaboration et au contrôle des budgets des organisations internationales, en veillant à leur adéquation aux besoins réels et à nos propres capacités financières contributives, ainsi qu’à la justification au premier euro de ces contributions internationales. Les principaux partenaires participant à la mise en œuvre de l’action sont les suivants : ministères (défense, intérieur, collectivités territoriales et outre-mer, économie, industrie et emploi), Union européenne, organisations internationales à vocation universelle (l’ONU) ou régionale (l’OTAN, l’OSCE, les organisations africaines régionales et sous-régionales comme l’Union Africaine, la CEDEAO, l’IGAD, la SADC, la CCEAC et la CEMAC), organisations non gouvernementales. Le MAEE s’appuie par ailleurs sur le réseau des représentations permanentes de la France et entretient des relations étroites avec le Parlement et avec la société civile (ONG, associations, monde universitaire et de la recherche, secteur privé), en vue de prendre en compte leurs préoccupations et propositions, d’expliquer et de valoriser les positions de la France dans les négociations internationales.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### ACTION n° 05 Coopération de sécurité et de défense
 
@@ -658,7 +636,6 @@ Dans un souci de cohérence du fonctionnement du ministère, un certain nombre d
 - sécurité. Cette action « Soutien » à caractère transversal n’est pas exclusive de moyens complémentaires propres à chaque programme, dans ces différents domaines (à l’exception des dépenses en personnel), par exemple en matière de développement informatique, lorsque ces activités complémentaires correspondent à des besoins spécifiques et répondent au souci des responsables de programme d’améliorer l’efficacité du fonctionnement des services placés sous leur autorité. Enfin, le fonctionnement des services de l’administration centrale, sur les sites parisiens et nantais, est assuré pour compte commun par la DGA, pour des raisons de simplification et d’efficacité de la gestion.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 105 Action de la France en Europe et dans le monde 29 -->
 
 Dans chacun des cas ci-dessus, sont pris en compte les crédits de rémunération des agents des services concernés ainsi que les crédits de fonctionnement et d’immobilier dont ils ont la charge. ACTION n° 07 Réseau diplomatique
 
@@ -671,7 +648,6 @@ Cette action regroupe l’ensemble des moyens des postes à l’étranger :
 - les moyens de fonctionnement des consulats généraux, consulats et sections consulaires et des services culturels et de coopération (à l’exception de leurs frais de représentation et des frais de tournée), qui ont été regroupés au sein du programme 105 afin de faciliter la fongibilité des moyens de l’État à l’étranger. Le réseau des 160 ambassades bilatérales, 17 représentations permanentes auprès de l’Union européenne et des organisations internationales, consulats généraux et consulats, services culturels et de coopération constitue un atout essentiel. Il permet de conduire l’action extérieure de la France, de recueillir l’information nécessaire à l’élaboration de la politique étrangère, de défendre les ressortissants et les intérêts français, de transmettre les impulsions politiques, de développer l’influence de la France, et d’assurer la coordination des différents services concourant à la mise en œuvre de l’action extérieure de la France, conformément à la vocation interministérielle du MAEE. L’utilisation optimale de ces moyens se fait conformément aux orientations fixées par le Comité des réseaux internationaux de l’État à l’étranger (CORINTE). Au sein du MAEE, cet effort d’optimisation des moyens du réseau est coordonné par le « comité des réseaux », qui réunit les différents programmes et services du ministère.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -700,7 +676,6 @@ Finalité : contribuer à la prospérité et à la stabilité des pays aux front
 Perspectives : à l’Est, poursuivre les négociations sur un accord d’association avec l’Ukraine ; lancer les négociations sur un accord renforcé avec la Moldavie lorsque les conditions seront réunies (politique non discriminatoire en matière de visas et relations de bon voisinage) ; perspective d’un nouvel accord avec la Géorgie pour succéder à l’actuel accord de partenariat et de coopération ; développer la coopération avec l’Arménie et l’Azerbaïdjan ; renforcer le dialogue avec la Biélorussie. Au plan multilatéral, mettre en œuvre les différentes plates- formes régionales prévues dans le cadre du partenariat oriental, initiative lancée par le Conseil européen de juin 2009. Au Sud, mettre en œuvre le statut avancé avec le Maroc sur la base de la feuille de route conjointe définie en octobre 2008 ; perspectives d’un exercice analogue avec la Jordanie, l’Égypte et la Tunisie. Enfin, poursuivre les objectifs définis le 13 juillet 2008 lors du lancement de l’Union pour la Méditerranée par la mise en place du Secrétariat et le développement de projets concrets sur les 6 domaines prioritaires.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 31 -->
 
 ### 2. Budget de l’Union européenne
 
@@ -739,7 +714,6 @@ Finalité : développer une relation équilibrée et forte de l’Union europée
 - poursuivre les négociations sur un nouvel accord avec la Russie, en particulier sur le chapitre énergétique.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### 7. Développement de la PESD et stratégie européenne
 
@@ -797,7 +771,6 @@ Objectif : promouvoir l’utilisation du français dans l’Union élargie.
 Perspectives : tout comme la présence française, l’utilisation du français dans les institutions est amenée à baisser en raison de l’élargissement, en attendant le plein effet de la nouvelle obligation d’apprentissage d’une 3ème langue de l’UE pour la promotion interne.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 33 -->
 
 ### OBJECTIF n° 2 : Renforcer la sécurité internationale et la sécurité des Français
 
@@ -826,7 +799,6 @@ Finalité : soutenir aux côtés de l’UE la démocratie au Tchad ; favoriser l
 Perspectives : contribuer à relancer le processus politique au Darfour, y compris dans sa dimension régionale, en veillant au caractère libre et transparent des élections de 2010 au Tchad. Continuer d’accompagner la montée en puissance de l’ONU qui a relevé UEFOR (Force de l’Union européenne) en mars 2009. Suivre les éventuelles discussions entre les autorités tchadiennes et les rebelles de l’Est. Appuyer la transformation démocratique du Soudan par l'organisation des élections nationales prévues par l'accord de paix Nord/Sud.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### Corne de l’Afrique
 
@@ -875,7 +847,6 @@ Afghanistan pour conforter le poids politique accru acquis par la France dans ce
 - nécessité de s’adapter à un contexte international marqué par un déséquilibre croissant entre les poids respectifs des États-Unis et des autres membres de la communauté internationale, sous l’effet combiné d’un renforcement massif de la présence américaine (militaire mais aussi civile et financière) et d’un désengagement, sur le plan militaire, de certains partenaires (Pays-Bas en 2010, Canada en 2011) ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 35 -->
 
 - prévoir l’arrivée prochaine à échéance du Pacte pour l’Afghanistan adopté à Londres en 2006 et couvrant la période 2006-2010 et réfléchir aux initiatives et mesures pouvant être proposées pour redéfinir le cadre politique des relations entre l’Afghanistan et la communauté internationale pour les années à venir.
 
@@ -926,7 +897,6 @@ Perspectives : conforter la position de la France en tant que force de propositi
 - travailler à la relance de la réforme des structures et des procédures de l’OTAN ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 - mettre en œuvre et suivre les décisions nationales en matière d’engagement de nos forces en opérations extérieures, dans le cadre de l’OTAN.
 
@@ -987,7 +957,6 @@ b. Dans le domaine des armes biologiques et chimiques :
 - mettre en œuvre le rapport final adopté par la 2ème Conférence d'Examen de la CIAC d'avril 2008.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 37 -->
 
 ### 2.3. Terrorisme et criminalité organisée
 
@@ -1044,7 +1013,6 @@ Objectif : favoriser le positionnement d’un certain nombre de coopérants cons
 En 2009, sur 327 coopérants militaires à l’étranger, 59 sont placés auprès de hautes personnalités politico-militaires (soit un ratio de 18%). Perspectives : atteindre un ratio de 20% de coopérants militaires à l’étranger placés auprès des élites politico-militaires en 2011.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 2.2 : Veiller à la sécurité des Français à l’étranger
 
@@ -1074,7 +1042,6 @@ Perspectives : l’évolution du contexte international a rendu nécessaire la r
 Conformément à un engagement ancien et profond, la France souhaite contribuer activement à l’avènement d’un monde multipolaire, fondé sur le droit et la justice. Membre fondateur de l’ONU et de toutes les organisations et agences qui forment la famille des Nations Unies, membre fondateur de l’UE et de toutes les organisations internationales européennes, notamment le Conseil de l’Europe et l’OSCE, membre fondateur de l’Alliance atlantique et de l’OCDE mais aussi du G7/G8, la France a toujours défendu l’idée que la vie internationale doit être organisée de telle sorte que tous les États mais aussi les organisations non-gouvernementales et la société civile puissent participer à l’édification d’un monde sûr, juste et prospère. Dans cette perspective, l’action diplomatique de la France vise notamment à participer activement à toute grande négociation internationale dans quelque domaine que ce soit (politique, économique ou technique) de l’activité internationale mais aussi à contribuer, par ses propositions et son action diplomatique, à ce que les organisations internationales dont elle est membre sachent répondre aux défis actuels. Par ailleurs, la présence française dans les instances de décision des grandes enceintes multilatérales est à la fois indicateur et vecteur de la capacité à assurer efficacement, sur la scène internationale, la promotion des positions de la France.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 39 -->
 
 L'objectif n°3 recouvre donc deux axes et deux indicateurs chiffrés :
 
@@ -1125,7 +1092,6 @@ Finalité : afin d’en conforter la légitimité et l’efficacité, soutenir l
 Perspectives : l’initiative originelle du G4 (proposition de l’Allemagne, du Brésil, de l’Inde et du Japon, prévoyant un élargissement du CSNU à 6 nouveaux membres permanents sans droit de veto et de nouveaux sièges de membres non-permanents), soutenue par la France lors de son lancement en 2005, semble désormais enlisée. Seule l’option d’une réforme intérimaire, dont le principe est soutenu par un nombre croissant d’États, est susceptible de débloquer la réforme du Conseil de Sécurité. La France, avec le Royaume-Uni, continuera à sensibiliser les États réticents à l’intérêt d’une réforme intérimaire. Elle poursuivra également sa contribution à la réflexion en cours.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### 2.2. Promotion et protection des droits de l’homme
 
@@ -1175,7 +1141,6 @@ Culturels (CDESC – M. Texier) ; Conseil des droits de l’homme(CDH); Préside
 - Auditeur externe (2) : auprès de l'Organisation du Traité d'Interdiction Complète des Essais (OTICE) et auprès du Conseil de l’Europe.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 41 -->
 
 En 2009, après deux années d'intenses sollicitations du réseau diplomatique français sur la thématique électorale, le nombre de candidatures défendues par la France retrouve un niveau plus habituel. Elles ont conduit aux élections suivantes: Secrétariat Général de l'Organisation Internationale de l'Aviation Civile (OACI – M. Benjamin); Organisation Internationale de Contrôle des Stupéfiants (OICS – M. Moinard) ; Commission des Stupéfiants (CDS) ; Direction Générale de l'Agence Internationale pour les Énergies Renouvelables (IRENA; Mme Pelosse) ; Commission Océanographique Intergouvernementale de l'Unesco (COI). D’ici la fin de l’année, d’autres élections seront organisées : Corps Commun d'Inspection (CCI – M. Biraud) ; Organisation Maritime Internationale (OMI) ; Comité du Patrimoine Mondial de l’UNESCO (CPM) ; Présidence indépendante du Conseil de la FAO. Perspectives : Pour 2010 les élections suivantes sont envisagées : Comité Consultatif sur les Questions Administratives et Budgétaires (CCQAB) ; Direction du Secteur des Radiocommunications de l'Union Internationale des Télécommunications (UIT-R).
 
@@ -1212,7 +1177,6 @@ Sous-indicateur 1. « Taux de résolutions adoptées au conseil de sécurité de
 Objectif : l'activité du CSNU varie d'une année sur l'autre en fonction de l'actualité internationale et des crises qui affectent la paix et la sécurité internationales. Pour autant, l'implication de la France dans la négociation des textes qui y sont adoptés se doit de demeurer soutenue afin de tenir notre rang de membre permanent, en particulier dans un contexte de négociation d'une réforme du Conseil. Dans cette perspective, la France doit être en mesure d'être à l'origine ou, à tout le moins, co-rédacteur d'un certain nombre de résolutions. Perspectives : en 2008, près de 17% des résolutions du Conseil ont été rédigées ou co-rédigées par la France. L’objectif est de chercher à maintenir ce taux.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### OBJECTIF n° 4 : Assurer un service diplomatique efficient et de qualité
 
@@ -1259,7 +1223,6 @@ Cet indicateur, développé dans le cadre d’une méthodologie interministérie
 - au numérateur, le nombre des agents consacrant la majeure partie de leur temps à la gestion de personnels qu’elles n’encadrent pas et les agents affectées à des fonctions support ; soit, compte tenu du caractère centralisé de la gestion du personnel, la totalité des effectifs de la Direction des ressources humaines (DRH).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 43 -->
 
 - La gestion administrative des agents MAEE est très centralisée, et s’opère par corps et par catégorie du plafond d’emploi ministériel. Tous les gestionnaires appartiennent au programme 105 ; les effectifs gérés se répartissent entre tous les programmes. Il n’est donc pas pertinent de distinguer un ratio différent pour chaque programme. Aussi les ratios ci-dessus s’appliquent-ils à l’ensemble du plafond d’emploi ministériel.
 
@@ -1304,7 +1267,6 @@ Le MAEE se fixe pour objectif d’étendre les indicateurs de gestion, pour les 
 Sont ainsi considérés comme expérimentateurs potentiels du contrôle de gestion les autres ambassades et représentations permanentes pour le programme 105, les consulats généraux et consulats pour le programme 151 et les établissements de coopération culturelle pour les programmes 185 ou 209.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1368,7 +1330,6 @@ AE = CP
 [^3]: 3 883 931
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 45 -->
 
 <!-- tableau id=p045-t136 pages=45 -->
 - **Unité** : (en ETP)
@@ -1411,7 +1372,6 @@ AE = CP
 - programme 105 action 1 : 1 ETPT catégorie G1 ; action 6 : 10 ETPT catégorie G1 - programme 151 action 1 : 1 ETPT catégorie G1 - programme 209 action 1 : 1 ETPT catégorie G1. Il convient de noter également un transfert de 400 000 € sans ETPT vers le ministère de l’Immigration, de l’intégration, de l’identité nationale et du développement solidaire au titre de l'impact prévisible de l'évolution des régimes indemnitaires du MAEE sur le budget de ce ministère, celui-ci employant 140 ETP en provenance du ministère des Affaires étrangères et européennes.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 \3. Enfin, des mesures d’ajustement entre programmes et entre catégories ont été effectuées, qui prennent en compte :
 
@@ -1468,7 +1428,6 @@ AE = CP
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 47 -->
 
 <!-- tableau id=p047-t128 pages=47 -->
 - **Titre** : PLF 2010
@@ -1503,7 +1462,6 @@ La ventilation de la masse salariale par programme se base sur la répartition d
 Les sorties par départs définitifs (dont retraites) ne concernent que les titulaires et CDI (en centrale et dans le réseau) ainsi que les agents de droit local. Concernant les titulaires et CDI, le ministère prévoit 278 départs définitifs, dont 256 départs à la retraite. Il convient de noter que les titulaires partent plus souvent en retraite à l’issue d’une dernière mission en administration centrale, donc à partir de la catégorie LOLF G1. Les autres catégories d’agents, recrutés pour des missions limitées dans le temps, sont affectées d’une rotation beaucoup plus rapide (de l’ordre de 37% par an pour les agents contractuels de droit français (catégorie G3) et les militaires hors budget (catégorie G4), au titre essentiellement des fins de contrat ou d’affectation ; la rotation est  égale à 10% pour les agents de droit local (catégorie G5), dans 55% des cas au titre des démissions. Au niveau ministériel, le remplacement des partants sera assuré dans la limite des évolutions du plafond des emplois présentées ci-dessus ; par catégorie, les entrées d’agents titulaires se font presque exclusivement sur des postes d’administration centrale (première affectation des lauréats de concours).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1563,7 +1521,6 @@ archives, direction de la communication du porte-parolat (action 06) ;
 - les experts nationaux détachés (END) servant dans les institutions de l’UE (principalement le secrétariat général du Conseil et la Commission) et rémunérés par le programme, ainsi que les diplomates d’échange, placés auprès des ministres des affaires étrangères d’autres pays de l’UE. Selon l'évolution future des institutions européennes, en particulier concernant l’instauration d’un service européen pour l’action extérieure, les effectifs de cette action pourraient être renforcés (action 02) ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 49 -->
 
 ### - les personnels du programme exerçant dans les ambassades bilatérales et les représentations
 
@@ -1591,7 +1548,6 @@ ministères, lorsque localement les nécessités du service l’exigent (action 
 Le ratio global gérants/gérés, qui s’établit à 2,26%, fait l’objet d’une méthodologie commune à tous les ministères. La gestion administrative des agents du ministère des Affaires étrangères et européennes est très centralisée, et s’opère par corps et par catégorie du plafond d’emploi ministériel. Tous les gestionnaires appartiennent au programme 105 ; les effectifs gérés se répartissent entre tous les programmes. Il n’est donc pas pertinent de distinguer un ratio différent pour chaque programme. Aussi les ratios ci-dessus s’appliquent-ils à l’ensemble du plafond d’emploi ministériel. Le périmètre des effectifs gestionnaires est limité à la Direction des ressources humaines, en centrale ; à l’étranger, seuls quelques actes de gestion courante des agents expatriés sont assurés, ainsi que la gestion des effectifs de recrutement local, par des agents dont la gestion administrative ne constitue le plus souvent qu’une fraction du travail. Les effectifs consacrés au pilotage et à la politique des compétences correspondent à la sous-direction de la politique des ressources humaines, hors gestion des retraites. Les effectifs consacrés aux conditions de travail sont ceux de la mission pour l’action sociale (MAS). Les ETP organisant la formation sont ceux du Département de la formation (dont 28 professeurs de langue) et de l’Institut de formation aux affaires administratives et consulaires. Les autres agents de la DRH sont rassemblés dans les effectifs « administrants et gérants ». Le périmètre des effectifs partiellement gérés comprend les militaires hors budget et les policiers, gérés dans le cadre d’une convention de délégation de gestion avec le ministère de l’intérieur. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Tous les autres agents suscitent également l’ensemble des actes de gestion normale. Les agents détachés sur emploi ou sur contrat génèrent autant d’actes de gestion au MAEE, même si leur carrière reste gérée par ailleurs par leur administration d’origine. Enfin, la gestion administrative des agents assurée par les gestionnaires concerne également des agents hors plafond d’emplois du MAEE : 282 agents en disponibilité, 29 en congé parental, 156 détachés sortants, 16 en congé sans traitement et 140 agents affectés dans le cadre d’une convention de délégation de gestion au ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire. Ces agents suscitent tous une activité de gestion administrative et statutaire au MAEE. Toutes les données sont exprimées en ETP, et supposent que la proportion de chaque statut soit constante en 2010.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p050-t137 pages=50 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1651,7 +1607,6 @@ Le PLF 2010 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 51 -->
 
 Le retour catégoriel est alimenté par la moitié des économies de masse salariale liées aux réductions d’emplois sur l’ensemble des programmes du ministère. Pour les quatre programmes concernés, le montant total de l’enveloppe catégorielle s’élève à 5,71 M€. Ce montant est utilisé pour financer la politique de gestion des ressources humaines (notamment les ratios de promotions) et la politique de rémunération (rémunération du mérite, des fonctions exercées) du MAEE. Cette provision est également utilisée pour financer la politique de rémunération et de gestion des ressources humaines de la fonction publique dans son ensemble. Depuis 2006, cette enveloppe a été utilisée en particulier pour revaloriser le régime indemnitaire en développant prioritairement la rémunération liée au mérite et la rémunération des fonctions exercées à l’administration centrale. En 2010, le principal chantier que le ministère entend mener est la fonctionnalisation de l’indemnité de résidence à l’étranger. Par ailleurs, le ministère des affaires étrangères et européennes entend mener notamment la revalorisation de :
 
@@ -1670,7 +1625,6 @@ exposées d’encadrement intermédiaire, mais dont les outils indemnitaires act
 La gestion des corps, des concours, des entrées et des sorties se faisant au niveau du ministère, le GVT est calculé pour l’ensemble des programmes gérés par le MAEE. Il est fait l’hypothèse dans le cadre du PLF 2010 d’un GVT solde très légèrement négatif (-0,1 M€), le GVT positif (4 M€) étant intégralement compensé par l’effet du différentiel de coût entre entrants et sortants (-4,1 M€). Une économie de masse salariale de -1,8% des rémunérations principales des agents titulaires du ministère est ainsi prévue au titre du GVT négatif, à quoi s’ajoute une économie de -0,42% de l’ensemble des rémunérations servies aux recrutés locaux. Les personnels titulaires connaîtront par ailleurs une évolution de leur rémunération liée au GVT positif de +1,5%, « l’effet de carrière » des recrutés locaux, dépendant en grande part des législations locales, étant pour sa part limité à +0,9% de l’ensemble des rémunérations servies. Les personnels contractuels ainsi que les militaires ne sont pas concernés par ces effets de structure, leur passage au ministère étant temporaire et ne donnant pas lieu à d’effet de carrière.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p052-t150 pages=52 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1715,7 +1669,6 @@ L’action sociale interministérielle comprend principalement trois allocations
 - les « séjours d’enfants » qui recouvre les aides aux agents dont les enfants partent en colonie de vacances, centres de loisirs sans hébergement, maisons familiales de vacances et gîtes, classes de découverte et séjours linguistiques.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 53 -->
 
 ### Action sociale ministérielle
 
@@ -1759,12 +1712,10 @@ SHON : le TGPE ne prenant pas en compte la SHON, celle-ci a été calculée à p
 - biens non contrôlés : locations simples, principalement des biens en propriété squattés (chancellerie et résidence situées dans la zone tampon à Nicosie), confisqués (centre culturel à Da Nang) ou abandonnés (chancellerie, résidence, centre culturel et logement de fonction à Mogadiscio).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Surfaces à l’étranger : les surfaces mentionnées pour l’étranger peuvent intégrer, dans la superficie d’une ambassade, aussi bien des locaux techniques que des logements (par exemple les résidences des ambassadeurs, avec de vastes pièces de réception ou les logements des gardes de sécurité). Le ratio qui en résulte indique que, pour un ETPT, il y a, en moyenne, 44 m² en bureaux, logements et autres locaux. Ce ratio ne peut pas être considéré comme une information significative en termes d’occupation d’espace administratif de travail. La restitution des surfaces provient de l’outil STPGE. Cette restitution devrait comporter une colonne supplémentaire avec les surfaces de bureaux, mais l’outil ne le permet pas. Surfaces en métropole : L’augmentation transitoire des surfaces que l’on peut observer résulte de la présence simultanée des immeubles ayant vocation à sortir de notre parc immobilier (Kleber pour 18 362 m² et rue Monsieur pour 6 638 m²) et des implantations nouvelles : immeuble de la rue de Convention (en propriété), et sites de Chatillon et d’Issy les Moulineaux (en location), représentant une surface totale de 22 482 m². Avec la sortie du TPGE en 2009 des sites Kleber et rue Monsieur, cette surface devrait être ramenée à 97 543 m², au lieu de 112 543 m². Entretien courant : l’entretien courant à l’administration centrale concerne les dépenses effectuées sur les immeubles parisiens et nantais. Les dépenses relatives au patrimoine et à la décoration n’ont pas été incluses.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 55 -->
 
 <!-- tableau id=p055-t173 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1787,7 +1738,6 @@ Surfaces à l’étranger : les surfaces mentionnées pour l’étranger peuvent
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1839,7 +1789,6 @@ Les crédits de fonctionnement courant de l’action couvrent :
 - les dépenses de communication et d’information (d). Au total, les crédits de fonctionnement courant de l’action correspondent à 27 455 072 € d’autorisations d’engagement, et à 25 974 614 € de crédits de paiement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 57 -->
 
 <!-- tableau id=p057-t113 pages=57 -->
 | Dépenses de fonctionnement courant | AE | CP |
@@ -1868,7 +1817,6 @@ Les coûts afférents aux visites en France de chefs d’État et de gouvernemen
 L’organisation des conférences internationales est à la fois le poste de dépenses le plus important et le moins prévisible car il est étroitement lié à des décisions politiques et aux évolutions de politique étrangère. Le 25ème sommet France-Afrique devrait se tenir fin février 2010 à Charm el Cheikh. Son budget devrait s’élever à 4 000 000 €. De même, le sommet de la Francophonie doit se tenir en 2010 à une date et dans un lieu qui ne sont pas arrêtés. Son coût prévisionnel est de 3 800 000 €. S’y ajouteront vraisemblablement plusieurs conférences internationales en France (1 000 000 € au total). Enfin, le besoin pour les manifestations de niveau intermédiaire est estimé à 400 000 €. Au total, cette ligne requiert un montant de 9 500 000 €  en AE et 9 277 042 en CP. La baisse de ce poste par rapport à 2009 (23 000 000 €) s’explique par un seul facteur, la dépense exceptionnelle liée au sommet du 60ème anniversaire de l’OTAN (Strasbourg, 3-4 avril 2009), inscrite sur la ligne des conférences internationales pour 16 100 000 €.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 b). Les frais de déplacements des délégations ministérielles (missions du Ministre, des deux Secrétaires d’État et des membres des cabinets) sont évalués à 4 920 000 € (AE = CP) pour 2010.
 
@@ -1903,7 +1851,6 @@ CENTRE DE CRISE
 L’action 1 inclut les crédits de sécurité des communautés françaises à l’étranger affectés au Centre de crise (CDC), opérationnel depuis juillet 2008 et rattaché directement au Ministre. Le Centre de crise dispose d'une dotation de 2 100 000 € destinée à son fonctionnement courant. Afin de faire face à l’afflux d’appels de familles et de proches de victimes lors d’une crise survenant à l’étranger, l’activité de réponse téléphonique a été externalisée (300 000 €). En effet, lors du tsunami en Asie du Sud-est en décembre 2004, 130 000 appels ont été reçus en 17 jours d’ouverture de la cellule de crise 24/24, mobilisant 450 agents. Lors de la crise en Côte d’Ivoire en novembre 2004, 30 000 appels ont été reçus en 12 jours d’ouverture de la cellule de crise 24/24, mobilisant 110 agents. Compte tenu du fait que 70 à 80% de ces appels ne concernaient pas directement les conséquences de ces crises, un marché pour l’externalisation d’une partie de la réponse téléphonique a été signé en 2006 et a été mis en œuvre au moment de la crise libanaise. En 2010, le marché sera reconduit, en attendant la mise en place d'une plate-forme téléphonique interministérielle de crise. Une enveloppe de 500 000 € permet de constituer et d'acheminer des stocks de sécurité dans les postes à l'étranger : rations alimentaires, couvertures, kits pour rendre l’eau potable, médicaments, trousses de secours. Le réseau diplomatique et consulaire français à l’étranger dispose de 200 réseaux de sécurité (FM, VHF-UHF, satellites, envoi groupé de SMS) pour assurer la communication avec les communautés françaises  en cas d'alerte ou de crise. La maintenance et le renouvellement de ces réseaux est réalisée dans le cadre d’un marché public unique portant sur des prévisions de dépenses 1 150 000 € sur une période de 3 ans. Le centre de crise consacrera 500 000 € à ce marché, partagé avec la Direction des systèmes d’informations . 300 000 € sont prévus pour financer les missions des agents envoyés en renfort dans les postes touchés par les crises, ainsi que ceux qui seront amenés à effectuer des missions d’évaluation et de conseils en matière de sécurité des Français à  l’étranger, en liaison avec d’autres services de l’État, dans des pays susceptibles d’être confrontés à des troubles politiques, sociaux ou à des menaces d’attentats terroristes. Enfin, 500 000 € sont réservés au traitement des urgences. Pour mémoire, le centre de crise bénéficie également de crédits sur le programme 209 (fonds d'urgence humanitaire), pour la gestion des crises humanitaires.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 59 -->
 
 <!-- tableau id=p059-t430 pages=59 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1923,7 +1870,6 @@ Ils lui permettront de financer des subventions en faveur d’une quarantaine d�
 - 1 396 678 € sont destinés à la Direction de la Prévision. Près des 2/3 (938 452 €) seront destinés au Programme d’Invitation des Personnalités d’Avenir (PIPA). Ce programme permet de convier en France de jeunes représentants des futures élites d’une quarantaine de pays. L’activité du PIPA s’étend, le nombre d’invités ayant presque doublé en 4 ans : 74 invités en 2004, entre 120 et 130 invités par an depuis 2007. Le reliquat de crédits permettra à la Direction de la Prévision de subventionner des projets d’instituts et de centres de recherche présentant un intérêt pour le ministère. enfin, 353 847 € sont consacrés aux interventions en matière de presse. Ces crédits permettent de verser une contribution au Centre d’Accueil de la Presse Étrangère et de subventionner 3 associations : l’Association de la Presse étrangère, l’Association de la presse diplomatique française et Rooz Online.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p060-t151 pages=60 -->
 - **Titre** : ACTION n° 02 : Action européenne
@@ -1966,7 +1912,6 @@ Le montant total des crédits de fonctionnement de l’« Action européenne » 
 Les crédits de titre 6 hors contributions s’élèvent à 14 094 057 € en autorisations d’engagement et à 5 444 057 € en crédits de paiement. Ils se décomposent comme suit : Les crédits d’intervention du secrétaire d’État chargé des affaires européennes prennent la forme de subventions au profit d’associations, d’instituts et de centres de recherche, qui mènent des actions en direction du jeune public, organisent des colloques et des universités d’été, ainsi que des actions décentralisées de formation et d’information sur les questions européennes. Le montant prévu pour ces crédits d’intervention est de 1 194 057 € en AE et en CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 61 -->
 
 Par ailleurs, afin de conforter le statut européen de la ville de Strasbourg et le développement de ses fonctions internationales, il est prévu par le nouveau contrat triennal État – Région Alsace (2009-2011) que le MAEE verse une subvention de 100 000 € par an au Centre d’Information sur les institutions européennes (CIIE), et qu’il favorise l’accessibilité aérienne de Strasbourg, grâce à l’exploitation sous obligations de service public de liaisons aériennes avec certaines grandes villes européennes. 12 800 000 € en autorisations d’engagement sont ainsi prévus sur 3 ans, et 4 150 000 € en crédits de paiement pour 2010. Le nouveau contrat triennal se traduira par la passation de nouvelles conventions prenant effet en mars 2010. Des appels d’offres vont ainsi être lancés pour des liaisons entre Strasbourg et Copenhague, Madrid, Amsterdam, Prague et Rome. Les crédits affectés aux contributions aux organisations internationales à vocation européenne s’élèvent à 37 741 307 € en autorisations d’engagement et en crédits de paiement sur cette action européenne, après transfert de contributions. L’essentiel de ces crédits est destiné à la contribution de la France au Conseil de l’Europe. Le budget 2010 de cette organisation ne sera voté qu’à la fin de l’année. La France verse également des compléments de rémunération d’experts français mis à la disposition de l’Union européenne.
 
@@ -1982,7 +1927,6 @@ Par ailleurs, afin de conforter le statut européen de la ville de Strasbourg et
 Dans le cadre de la rationalisation de la gestion des contributions internationales, et conformément aux recommandations du Parlement, trois contributions et trois accords partiels du Conseil de l’Europe ont été transférés en 2009, pour un montant de 2 700 000 €. La poursuite et l’amplification de ces transferts sont prévues dans le cadre de la RGPP, conformément aux mesures annoncées lors du Conseil de modernisation des politiques publiques (CMPP) de juin 2008 qui entérine le recentrage des contributions internationales sur les missions essentielles du ministère et le transfert des contributions, dont les enjeux sectoriels n’ont pas d’impact sur le système international et les relations internationales, aux ministères compétents sur le fond. L’objectif poursuivi consiste à rationaliser la gestion des contributions de la France aux organisations internationales. Ainsi, les transferts suivants sont prévus, en 2010, pour un montant global de 5 008 693 € : Programme européen Eureka (289 600 €) au profit du ministère de l'Économie, de l’industrie et de l'emploi ; Institut de Florence (4 719 093 €) et Programme européen COST (Coopération européenne dans le domaine de la recherche scientifique et technique) au profit du ministère de l’Enseignement supérieur et de la recherche.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p062-t147 pages=62 -->
 - **Titre** : ACTION n° 04 : Contributions internationales
@@ -2014,7 +1958,6 @@ Les contributions que la France versera en 2010 aux organisations internationale
 [^1]: 1 Les budgets des OMP sont adoptés en mai de l’année pour une période couvrant la période juillet N – juin N+1. Ils sont susceptibles d’être modifiés en cours d’année, en cas de développements imprévus.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 63 -->
 
 <!-- tableau id=p063-t156 pages=63 -->
 - **Titre** : Le tableau ci-dessous présente la répartition des crédits affectés en PLF aux contributions internationales, après transferts.
@@ -2059,7 +2002,6 @@ Les contributions que la France versera en 2010 aux organisations internationale
 Certaines organisations internationales effectuent des appels à contribution à la fois en euros et en devises (comme, par exemple, l’OAA, l’UNESCO ou encore l’AIEA). Dans le tableau ci dessus, toutes les contributions payables en devises ont été valorisées en euros. Le tableau ci-dessus adopte une présentation budgétaire en listant les principales contributions par unité de budgétisation : Opérations de Maintien de la Paix ; contributions payables en euros ; contributions payables en devises. Les contributions aux 15 principales organisations représentent 95% de la dotation (hors OMP).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Toutefois, il convient de souligner la diversité des attributions de ces organisations internationales que l’on peut regrouper par destination en 9 domaines principaux :
 
@@ -2101,7 +2043,6 @@ Toutefois, il convient de souligner la diversité des attributions de ces organi
 Les ETP affectés à cette action correspondent aux effectifs de la direction de la coopération militaire et de défense (DCSD), y compris son réseau à l’étranger (effectif réel des recrutés locaux, dotation en ETP couvrant les postes de travail des expatriés).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 65 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2138,7 +2079,6 @@ Remarque préliminaire : l’action 05 du programme 105 ne concerne que les cré
 Le montant total des crédits de titre 6 pour l’action 5 « Coopération de sécurité et de défense » est de 25 789 030 € en AE et 25 343 030 € en CP. La différence de 446 000 € correspond aux CP accordés par anticipation en 2009 au titre du plan de relance (paiement d’une avance portée à 20% du montant des marchés), et repris sur l’exercice 2010. L’enveloppe 2010 des crédits d’intervention de la DCSD est maintenue au niveau 2009, mais les efforts sont concentrés sur les actions de formation des élites et des cadres militaires, en France comme à l’étranger, qui augmentent d’environ 25%, au détriment de l’ingénierie de sécurité et de défense. Ces efforts, portés sur la formation des élites et des cadres, conduisent d’une part à un rattrapage des actions de formation en France (un tiers de crédits supplémentaires) et, d’autre part, à la consolidation des financements consacrés aux Écoles nationales à vocation régionale (+7,4%). Ces efforts conduisent également à accroître les crédits d’appui à la formation à l’étranger (+ 38%) pour la création de centres de formation dans le domaine du maintien de la paix, du renforcement de l’État de droit et de la sécurité (EIFORCES, Académie sahélo-saharienne de sécurité, Centre d’instruction maritime à vocation régionale de Guinée-équatoriale). Ces crédits d’intervention se décomposent de la manière suivante :
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p066-t177 pages=66 -->
 | Dépenses d'intervention | AE | CP |
@@ -2179,7 +2119,6 @@ Cette formation comprend plusieurs volets : la formation initiale et complément
 Cette catégorie de dépenses regroupe les projets visant à soutenir la capacité de formation des écoles d’enseignement militaire. Les dépenses afférentes sont de trois ordres : des dépenses d'infrastructure et de rénovation de l'appareil de formation ; des dépenses de soutien au fonctionnement notamment par la fourniture de matériel ; des dépenses de matériel pédagogique. Les projets de coopération sont habituellement régis par une convention pluriannuelle, qui définit annuellement les contributions respectives des deux parties. Outre les ENVR existantes, en 2010, la DCSD souhaite promouvoir la création de l’Académie sahélo-saharienne de sécurité, du Centre d’instruction maritime à vocation régionale de Guinée-équatoriale, de l’EIFORCES, et fournir une première dotation au démarrage de l’ENVR génie-travaux du Congo.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 67 -->
 
 ### - La formation en École Nationale à Vocation Régionale – ENVR (3 623 713 € en AE = CP) :
 
@@ -2206,7 +2145,6 @@ La typologie des dépenses au profit des domaines généraux conserve une grande
 - 286 410 € en AE = CP sont consacrés aux projets ayant vocation à développer la coopération militaire et de défense régionale, ainsi que les capacités de pays, d'organismes et organisations à vocation régionale aux opérations de maintien de la paix. Les dépenses afférentes comportent des contributions volontaires directes, de l'équipement informatique, ainsi que l'aménagement de locaux de travail. Ces projets ont vocation à participer à la stabilité et au maintien de la paix dans les zones où ils sont conduits.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - Enfin, 1 354 971 € en AE = CP sont consacrés au « Soutien aux priorités d’action », poste qui comprend notamment l'acheminement, par voie terrestre maritime ou aérienne vers les pays bénéficiaires, des matériels et équipements achetés par la DCSD sur les crédits centralisés, ainsi que le soutien des coopérants militaires techniques (CMT), afin de pallier l'insuffisance du financement mis à disposition de nos CMT par les pays cocontractants. Les fonds de concours attendus par la DCSD s’élèvent à 4,95 M€, qui se répartissent comme suit :
 
@@ -2248,7 +2186,6 @@ Cette action intègre les personnels affectés dans les directions suivantes :
 Les dépenses de fonctionnement courant de l’action 6 (hors valise diplomatique) s’élèvent à 16 479 619 € en autorisations d’engagement et à 11 761 477 € en crédits de paiement. Ces crédits sont justifiés en distinguant les dépenses de fonctionnement au sens strict de certains autres postes de dépenses spécifiques pour le ministère : la valise diplomatique et la formation.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 69 -->
 
 <!-- tableau id=p069-t126 pages=69 -->
 | Fonctionnement courant des services d'administration centrale | AE | CP |
@@ -2294,7 +2231,6 @@ Le montant d’AE supérieur au montant des CP, correspondant aux AE pluriannuel
 La dotation de fonctionnement de la Valise a été déterminée en fonction des coûts moyens constatés les années précédentes, notamment par rapport aux coûts par surface de stockage et aux poids transportés. La modernisation du système informatique, et la mise en place de la biométrie dans nos postes à l’étranger, impliquent le transport de matériels extrêmement lourds. Le poids transporté en soute est donc en très nette augmentation. L’augmentation des prix des billets d’avion induite par le coût du kérosène ampute également significativement  ces crédits.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### FORMATION
 
@@ -2340,7 +2276,6 @@ Ministère, et des vaccins destinés aux missionnaires de renfort.
 - Restauration (817 463 € en AE et 1 317 463 € en CP). Cette ligne comprend toutes les dépenses de restauration relevant de l'administration centrale (marché de restauration Paris, cantine nantaise, cantines extérieures au MAEE - sites des Invalides, de Châtillon, d'Issy les Moulineaux, de Strasbourg, et de Paris UNESCO).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 71 -->
 
 ### DÉPENSES D’IMMOBILIER
 
@@ -2394,7 +2329,6 @@ Les dépenses d’informatique et de télécommunication relevant du titre 3 de 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Le MAEE lancera en 2010 différents projets visant à renforcer la sécurité informatique :
 
@@ -2454,7 +2388,6 @@ MAN et de notre WAN (liaisons internationales terrestres et satellitaires, liais
 - Achat de prestation d’assistance ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 73 -->
 
 - Études et projets orientés vers l’administration ou la supervision des systèmes. Il s’agit généralement de développements destinés à entretenir la maîtrise d’œuvre interne et à réduire les coûts d’acquisition des logiciels ; Les marchés concernent principalement l’exploitation du standard téléphonique du MAEE et les prestations d’externalisation du système d’exploitation GCOS de BULL. Projets applicatifs
 
@@ -2505,7 +2438,6 @@ En ce qui concerne les projets applicatifs, 8 700 000 € en autorisations d’e
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les dépenses de sécurité passive en France sont justifiées par la modernisation des sites parisiens et nantais, en particulier dans le contexte du regroupement des services parisiens  mis en œuvre en 2009. En 2010, le Service de la Sécurité Diplomatique souhaite renouveler le marché de meubles forts et passer de nouveaux marchés :
 
@@ -2534,7 +2466,6 @@ Le coût des prestations de gardiennage à Paris et à Nantes augmente, car les 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 75 -->
 
 ### DÉPENSES D’IMMOBILIER
 
@@ -2580,7 +2511,6 @@ Les dépenses prévisionnelles relatives à l’infrastructure, au déploiement 
 - Équipements de chiffrement : il s’agit ici des matériels sécurisés destinés à traiter de l’information classifiée.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### 2. Projets applicatifs
 
@@ -2620,7 +2550,6 @@ Cette action regroupe :
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 77 -->
 
 RÉPARTITION DES CRÉDITS DE FONCTIONNEMENT GLOBALISÉS ET DES ETPT DU RÉSEAU
 
@@ -2695,7 +2624,6 @@ Afrique et Océan Indien Les dépenses de fonctionnement du réseau diplomatique
 Ces rubriques budgétaires comprennent la quasi-totalité des crédits de fonctionnement courant des postes diplomatiques et consulaires à l'étranger. Sur la base de 12 397 ETP, le coût moyen du fonctionnement courant dans le réseau diplomatique (crédits globalisés + petits matériels + consommables informatiques) s’élève à 3 737 € par ETPT (moyenne pondérée tenant compte du poids des ADL et des expatriés).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les sources principales d'augmentation des demandes budgétaires des postes, apparues en 2009, devraient se confirmer en 2010 :
 
@@ -2733,7 +2661,6 @@ De nouveaux bâtiments seront soumis à loyers budgétaires en 2010, d’où une
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 79 -->
 
 Les dépenses d’équipement de titre V s’élèvent à 2 950 000 € en autorisation d’engagement et crédits de paiement. Elles concernent l’achat de matériel de plus de 10 000 € (groupes électrogènes...), pour 750 000 €, ainsi que l’achat de véhicules de fonction et de service (non blindés) pour les postes (2 200 000 €), dont le parc automobile est vieillissant (moyenne d’âge des véhicules de 6 ans).
 
@@ -2742,7 +2669,6 @@ DÉPENSES D’IMMOBILIER
 Les dépenses d’investissements immobiliers (entretien lourd), en France et à l’Étranger, sont désormais financées par les produits de cession immobilière alimentant le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État » - programme 722. Aucun crédit d’investissement immobilier n’est donc prévu sur le programme 105.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2831,7 +2757,6 @@ Réseau diplomatique
 ### ENTRETIEN DES BATIMENTS DE L’ETAT
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2010 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 81 -->
 
 <!-- tableau id=p081-t184 pages=81 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2872,7 +2797,6 @@ Il est à noter que les fonctions de certains agents du MAEE, qu’il s’agisse
 L’analyse des coûts est un mécanisme de déversement des crédits entre programmes et actions qui a pour objectif d’identifier de manière aussi précise que possible l’ensemble des crédits participant à la mise en œuvre de chaque politique publique. Il s’agit d’attribuer à chaque action les crédits se rapportant à sa mise en œuvre et d’y ajouter une quote-part de crédits des fonctions support, évaluée sur la base d’une clef de répartition, généralement liée aux ETPT analytiques. Les déversements peuvent s’effectuer entre les actions d’un même programme comme entre deux programmes distincts.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLF 2010 -->
 
 Jusqu’au PAP 2008, ces déversements se faisaient uniquement entre programmes du MAEE et seulement en provenance du présent programme, dans lequel sont logées les actions « Soutien » et « Réseau diplomatique », vers les autres programmes (programmes 151, 185 et 209).
 
@@ -2895,7 +2819,6 @@ Ces travaux conduisent à la répartition d’une quote-part des crédits de cet
 L’action « Soutien » totalise 255,2 M€ après déversement du P309 « Entretien des bâtiments de l’État ». Suite à la création du programme 309, le programme 105 reçoit un déversement supplémentaire du programme 309 pour un montant de 3,5 M€ correspondant à l’entretien des bâtiments de l’État relevant de la mission « Gestion des finances publiques et des ressources humaines » sous la responsabilité du service France Domaine.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2010 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 83 -->
 
 Ces crédits sont déversés différemment en fonction de leur nature.
 
@@ -2934,7 +2857,6 @@ Ces ventilations, déduction faite de la quote-part revenant au programme 105, c
 # PROGRAMME 185
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2010 Rayonnement culturel et scientifique Programme n° 185 85 -->
 
 ### PROGRAMME 185
 
@@ -2953,7 +2875,6 @@ Ces ventilations, déduction faite de la quote-part revenant au programme 105, c
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Rayonnement culturel et scientifique Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2974,7 +2895,6 @@ La réforme de l’action culturelle extérieure qui a été engagée a pour obj
 Les modalités de mise en œuvre, notamment dans les domaines du cinéma et du livre, sont progressivement transférées à l’opérateur culturel dont les missions seront encore élargies dans le cadre de sa transformation en agence culturelle. Les moyens mobilisés en 2009 et en 2010 sont consacrés à la création de cette agence, à la modernisation du réseau, notamment via le recours aux nouvelles technologies pour atteindre de nouveaux publics et imposer une présence renforcée de la culture et de la langue françaises sur Internet, au soutien aux industries culturelles françaises (cinéma, musique, livre, programmes de télévision) et à la formation des hommes et des femmes qui travaillent dans le domaine de la diplomatie culturelle. 4. Le développement de la langue française comme langue européenne et internationale : l’objectif est de former des élites au sein de l’Europe élargie à la pratique du français, d’aider nos partenaires à former leurs enseignants et d’agir sur des publics cibles (hauts fonctionnaires, étudiants, chercheurs, relais d’opinion). Dans cette optique, l’enseignement français à l’étranger, animé par l’AEFE, constitue un atout dans la mesure où il forme au français les élites étrangères et les futurs décideurs. En offrant dans pratiquement tous les pays, aux communautés étrangères expatriés et locales un réseau de qualité, le programme 185 fidélise les élites de demain, celles pour qui la mondialisation et la diversité culturelle se vivent au quotidien.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 185 Rayonnement culturel et scientifique 87 -->
 
 Établissement public créé par la loi du 6 juillet 1990, placé sous la tutelle du ministère des Affaires étrangères et européennes, l’AEFE voit ses actions définies et guidées par trois missions complémentaires. La première est celle de service public à destination des enfants français dont les familles résident à l’étranger. La deuxième mission de l’agence réside dans son rôle essentiel d’outil de notre stratégie d’influence en matière culturelle, économique et politique, notamment par l’accueil d’élèves étrangers. Elle contribue ainsi au rayonnement de la langue et de la culture françaises et à l’attractivité de notre pays. L’ouverture de classes préparatoires aux grandes écoles (CPGE) au sein d’établissements français à l’étranger s’inscrit dans ce cadre. La troisième mission concerne le renforcement des relations de coopération entre les systèmes éducatifs français et étrangers, par la promotion et la consolidation du projet pédagogique et éducatif français à l’étranger et une ouverture à la culture du pays d’accueil. Comme l’a souhaité le Président de la République dans sa lettre de mission adressée au Ministre des Affaires étrangères et européennes, l’élaboration d’un plan de développement de l’enseignement français à l’étranger a donné lieu, depuis janvier 2008, à une large concertation entre les différents acteurs (parents d’élèves, personnels enseignants, parlementaires, entreprises, administrations, partenaires étrangers), d’abord au sein d’une commission, qui a remis son rapport au Ministre en juillet 2008, puis à l’occasion d’ « États généraux », réunis à Paris le 2 octobre 2008, et enfin, entre novembre 2008 et février 2009, dans les 130 pays de notre présence scolaire dans le monde.
 
@@ -2983,7 +2903,6 @@ Le plan de développement, qui sera présenté en Conseil des ministres d’ici 
 Une mission d’audit menée dans le cadre de la révision générale des politiques publiques accompagne ces travaux. Les nouveaux documents stratégiques qui verront ainsi le jour tiendront compte des conclusions d’un groupe de travail interministériel sur l’impact de la mise en place progressive de la gratuité au lycée afin de ne pas compromettre, au sein des établissements, la mixité culturelle indispensable au regard des objectifs de développement de notre rayonnement à l’étranger. L’audiovisuel est pleinement intégré à notre action culturelle extérieure, à travers l’AEF et TV5 Monde, au pilotage desquels le MAEE est associé. RFI, France 24 et TV5 sont les vecteurs à travers la langue française, comme à travers les autres langues dans lesquelles ils sont diffusés, des valeurs de diversité culturelle dont la France est porteuse et contribuent ainsi à notre influence.  Dans le respect de l’indépendance de gestion dévolue à la holding « Audiovisuel Extérieur de la France », l’action des pouvoirs publics est de s’assurer que l’objectif de rentabilité économique et financière concorde avec ses priorités politiques. Même si l’essentiel des contributions de l’État au titre de l’audiovisuel extérieur relève du programme 115 et dans une moindre mesure du programme 209, les crédits au titre du programme 185 visent à conforter cette stratégie d’ensemble. Une partie a été transférée à CulturesFrance : dans la convention de 2009, un tiers des subventions (plus de 2,6 millions d’euros) est consacré à l’audiovisuel. Enfin, le MAEE verse une contribution de près de 250 000 euros à l’Observatoire Européen de l’Audiovisuel.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Rayonnement culturel et scientifique Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 <!-- tableau id=p088-t150 pages=88 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -3002,7 +2921,6 @@ Une mission d’audit menée dans le cadre de la révision générale des politi
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 185 Rayonnement culturel et scientifique 89 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3033,7 +2951,6 @@ Une mission d’audit menée dans le cadre de la révision générale des politi
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Rayonnement culturel et scientifique Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3062,7 +2979,6 @@ Une mission d’audit menée dans le cadre de la révision générale des politi
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 185 Rayonnement culturel et scientifique 91 -->
 
 <!-- tableau id=p091-t237 pages=91 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3087,7 +3003,6 @@ Une mission d’audit menée dans le cadre de la révision générale des politi
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Rayonnement culturel et scientifique Programme n° 185 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3114,7 +3029,6 @@ Action n°04 (9,16%)
 Action n°05 (70,38%)
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 185 Rayonnement culturel et scientifique 93 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3139,7 +3053,6 @@ Le programme « Rayonnement culturel et scientifique » relève de la mission «
 [^2]: 2 Ces chiffres sont ceux de l’année scolaire 2008-2009.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Rayonnement culturel et scientifique Programme n° 185 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Le programme privilégie des moyens d’intervention simples, mobilisant des cofinancements et des structures relais :
 
@@ -3172,7 +3085,6 @@ Le programme se compose de 4 actions, mises en œuvre par les services et direct
 Le responsable du programme est le Directeur général de la mondialisation, du développement et des partenariats. Le programme est planifié et mis en œuvre par la DGM, selon les objectifs décrits ci-dessus. Les SCAC sont chargés, sous l'autorité de l'ambassadeur et dans le cadre du plan d'action de l'ambassade, d'une mission de conception, de mise en œuvre et d'animation des actions de coopération de la France dans les domaines de la culture et du développement. En 2009, ils s'appuient sur un réseau de 50 centres et instituts culturels français, 61 Alliances françaises et 8 centres de recherches.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 185 Rayonnement culturel et scientifique 95 -->
 
 Dans ce cadre, le MAEE met en place des partenariats avec des organismes nationaux, multinationaux et des pays tiers. Il favorise ainsi la participation des acteurs français (universités, organismes de recherche…) dans les domaines concernés. Il s'appuie par ailleurs sur les opérateurs suivants :
 
@@ -3195,7 +3107,6 @@ ACTION n° 04 : Echanges scientifiques, techniques et universitaires
 ACTION n° 05 : Service public d’enseignement à l’étranger
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Rayonnement culturel et scientifique Programme n° 185 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -3232,7 +3143,6 @@ Pour les opérateurs LOLF, conformément aux mesures annoncées en CMPP, cette f
 ALLEMAGNE, ANDORRE, ARABIE SAOUDITE (sur le P209 jusqu’en 2009), AUSTRALIE, AUTRICHE, BAHREIN, BELGIQUE, BRUNEI, BULGARIE, CANADA, CHYPRE, COREE DU SUD, DANEMARK, EMIRATS ARABES UNIS, ESPAGNE, ESTONIE, ETATS-UNIS, FINLANDE, GRANDE-BRETAGNE, GRECE, HONG KONG, HONGRIE, IRLANDE, ISLANDE, ISRAEL, ITALIE, JAPON, KOWEIT, LETTONIE, LITUANIE, LUXEMBOURG, MALTE, NORVEGE, NOUVELLE-ZELANDE, PAYS-BAS, POLOGNE, Portugal, QATAR, ROUMANIE, RUSSIE, SAINT-SIEGE, SINGAPOUR, SLOVAQUIE, SLOVENIE, SUEDE, SUISSE, TAIWAN, TCHEQUE (REPUBLIQUE).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 185 Rayonnement culturel et scientifique 97 -->
 
 ### ACTION n° 02 Langue et culture française, diversité linguistique et culturelle
 
@@ -3267,7 +3177,6 @@ En matière institutionnelle, 2009 a marqué l’approfondissement de la réflex
 Les sociétés d’Europe et du monde développé sont traversées par des débats de fonds sur ce qui fonde leur identité et leur devenir (laïcité, immigration, environnement, etc.). La France participe à ces débats, faisant ainsi mieux connaître sa réalité et ses idées, y compris en matière de diversité culturelle. Par l’organisation de cycles thématiques, souvent confiés aux établissements culturels, elle identifie et associe à ses actions ses relais d’opinion à l’étranger.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Rayonnement culturel et scientifique Programme n° 185 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### ACTION n° 04 Echanges scientifiques, techniques et universitaires
 
@@ -3306,7 +3215,6 @@ Il fonde le soutien que le MAEE apporte en matière de gouvernance aux nouveaux 
 Il permet la valorisation de l’expertise non-gouvernementale française et du volontariat de solidarité internationale, structurés par des partenariats entre Organisations de Solidarité internationale (rapprochement entre plates-formes d’ONG françaises, européennes et d’autres pays membres du G8) et un meilleur positionnement du volontariat de solidarité internationale. ACTION n° 05 Service public d’enseignement à l’étranger
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 185 Rayonnement culturel et scientifique 99 -->
 
 70,4 %
 
@@ -3371,10 +3279,8 @@ Entièrement consacrée au service public d’enseignement à l’étranger dans
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Rayonnement culturel et scientifique Programme n° 185 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 101 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3402,7 +3308,6 @@ Sources des données : ADIT (Agence pour la diffusion de l'information technolog
 Le réseau des Conseillers et Attachés Scientifiques et Technologiques (CAST), en collectant cette information stratégique, traitée et diffusée en temps réel par l’ADIT, via notamment la plate-forme de veille www.bulletins-electroniques.com, contribue à placer la France au cœur des défis de la mondialisation. Les institutions de recherche et les entreprises ont accès, via ce site Internet, à la production issue de la veille scientifique menée par les postes diplomatiques. Le nombre de visiteurs correspond aux demandes individuelles d'accès à la base de connaissances produite par les services scientifiques, constituée par les Bulletins électroniques et les Rapports d'ambassades, et disponible sur le site. Il est calculé en faisant la somme du nombre d'adresses IP uniques qui se sont connectées. Les prévisions sont données à production constante d'informations des services scientifiques.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Justification des valeurs retenues pour la prévision 2010 et la cible 2011 : Sous indicateur « Coût moyen d’une visite sur le site de l’ADIT dédié à la base de connaissances produites par les services scientifiques » : Le coût moyen d’une visite sur le site de diffusion des informations des Ambassades, est en diminution constante. Ceci est notamment lié à l’augmentation du nombre de visiteurs sur le site. Sous indicateur « Nombre de visiteurs du site de l’ADIT dédié à la base de connaissances produites par les services scientifiques » : En forte hausse jusqu’à fin 2007, un fléchissement est constaté au cours du second semestre 2008. Cette tendance devrait s’accentuer en 2009, la crise économique fragilisant l’intérêt des PME pour des investissements technologiques internationaux. Une stagnation de la fréquentation  de la plate-forme de veille est prévisible et estimée à 6 000 000 à l’horizon 2011.
 
@@ -3435,7 +3340,6 @@ Le développement d’une politique d’attractivité de la France en direction 
 - nombre d’étudiants étrangers inscrits en master et doctorat de l’enseignement supérieur français.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 103 -->
 
 ### INDICATEUR 2.1 : Nombre d’inscrits dans les cursus francophones
 
@@ -3486,7 +3390,6 @@ Jusqu’à présent, ce sous-indicateur ne répertoriait que les élèves inscri
 - Pour les établissements culturels à autonomie financière, même s’il n’existe pas de recul suffisant pour mesurer l’impact de la crise économique, celle-ci peut induire un fléchissement de la fréquentation des cours de français. Cette évolution est atténuée par une volonté de passer d’une logique de l’offre à celle de la demande. L’offre de cours se diversifie, se modernise pour être en adéquation aux attentes des apprenants (français sur objectifs tel que droit international ou spécifique au système bancaire, …) et vers certains publics (fonctionnaires). Il en résulte les estimations suivantes : 100 000 (2009) et maintien à 105 000 élèves en 2010 et 2011.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 - Pour les Alliances françaises, la détermination de la prévision 2010 (158 000) et de la cible 2011 (162 000) s’est faite à partir de la référence
 
@@ -3526,7 +3429,6 @@ Sous-indicateur « Nombre d’étudiants étrangers inscrits en master et doctor
 L’évolution prévue sur les années 2009 à 2011 est basée sur une prévision d’augmentation annuelle de 3% des effectifs pour le niveau Master et de 2% pour le niveau doctorat. Cette prévision, conforme à l’évolution constatée ces dernières années, correspond à la croissance attendue des flux dans ces niveaux retenus comme prioritaires dans la politique d’attractivité. Toutefois, le nombre de doctorants au niveau mondial diminue. Cette tendance devrait se poursuivre dans les années à venir. Ainsi la Direction de l’Évaluation, de la Prospective et de la Performance signale dans sa note de novembre 2008 une baisse des effectifs universitaires qui devrait s’accentuer pour atteindre -6,9% d’ici 2017. Il est indiqué que la diminution toucherait moins le niveau master (- 11,4%) que doctorat (- 32,2%).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 105 -->
 
 ### OBJECTIF n° 3 : Améliorer le pilotage et l’efficience dans la gestion des crédits.
 
@@ -3559,7 +3461,6 @@ Sous-indicateur « Part des ressources propres dans les ressources des établiss
 Le Président de la République a décidé que dès l’année scolaire 2007-2008, la collectivité nationale prendra à sa charge la scolarité des enfants français qui sont en terminale et, progressivement, à toutes les classes du lycée. Les chiffres du tableau ci-dessus ne prennent pas en compte l’impact de cette mesure.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques :
 
@@ -3584,7 +3485,6 @@ dépenses d’énergie, etc. auxquelles sont ajoutées les charges salariales de
 - baisse des charges : rationalisation du réseau avec une attention portée sur le contrôle de la masse salariale qui ne doit pas dépasser 50% du budget, effort porté sur les coûts de fonctionnement (loyers, externalisation de tâches comme le gardiennage ou le nettoyage). La mise en action de ces leviers a agi positivement sur le taux d’autofinancement des établissements culturels. La prévision 2009 est ainsi réactualisée à 60%. Les mesures prises devraient permettre de porter le taux d’autofinancement à 65% en 2010 à 66% en 2011.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 107 -->
 
 ### INDICATEUR 3.2 : Evaluation de la performance des opérateurs par rapport aux engagements des contrats d’objectifs et de moyens.
 
@@ -3628,7 +3528,6 @@ Sources des données : AEFE / MAEE Formule de calcul : (Subvention de fonctionne
 - L’augmentation du nombre et du montant des bourses attribuées aux élèves français. Ce ressaut du coût en 2009 devrait s’estomper progressivement dans les années qui viennent compte tenu de l’évolution prévisibles des dotations de l’État à l’AEFE. Il faut noter également que ces 2 900 € par élève sont complétés d’une somme équivalente ou légèrement supérieure prise en charge pour partie par les parents d’élèves sous forme de frais de scolarité et pour une part moindre par les employeurs.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3690,7 +3589,6 @@ AE = CP
 [^861]: 861 021
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 109 -->
 
 <!-- tableau id=p109-t113 pages=109 -->
 | Catégorie d’emploi | Entrées prévues | Sorties prévues | dont départs en retraite | Schéma d’emplois du ministère |
@@ -3721,7 +3619,6 @@ Des remarques liminaires détaillant l’évolution du plafond d’emplois de l�
 Les sorties par départs définitifs (dont retraites) ne concernent que les titulaires et CDI (en centrale et dans le réseau) ainsi que les agents de droit local. Il convient de préciser que, dans la mesure où les corps gérés par le MAEE s’étendent sur l’ensemble des programmes du ministère et où la carrière des agents les amène à changer fréquemment d’affectation donc de programme, les hypothèses d’entrée et de sortie ne sont analysées qu’à l’échelle des corps, et non à l’échelle de chaque programme. Concernant les titulaires et CDI, le ministère prévoit 278 départs définitifs, dont 256 départs à la retraite. Il faut noter que les titulaires partent plus souvent en retraite à l’issue d’une dernière mission en administration centrale, donc à partir de la catégorie LOLF G1. Les autres catégories d’agents, recrutés pour des missions limitées dans le temps, sont affectées d’une rotation beaucoup plus rapide (de l’ordre de 37% par an pour les agents contractuels de droit français (catégorie G3) et les militaires hors budget (catégorie G4), au titre essentiellement des fins de contrat ou d’affectation ; la rotation est  égale à 10% pour les agents de droit local (catégorie G5), dans 55% des cas au titre des démissions.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Au niveau ministériel, le remplacement des partants sera assuré dans la limite des évolutions du plafond des emplois présentées ci-dessus ; par catégorie, les entrées d’agents titulaires se font presque exclusivement sur des postes d’administration centrale (première affectation des lauréats de concours).
 
@@ -3769,7 +3666,6 @@ Ils sont chargés de la mise en œuvre de la coopération bilatérale avec les p
 Les établissements dotés de l’autonomie financière ne disposent pas d’une personnalité juridique distincte de celle de l’État. Ils sont financés pour partie par des dotations de fonctionnement et pour partie par des ressources propres (mécénat, cours de langue, etc.) que leur activité génère. Annoncée par le Conseil de modernisation des politiques publiques, la fusion des SCAC et des EAF a débuté de manière expérimentale pour
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 111 -->
 
 13 postes en 2009. Elle se poursuivra en 2010 en fonction du périmètre retenu lors la création de l’agence culturelle. Ces établissements disposent de deux types de personnels :
 
@@ -3803,7 +3699,6 @@ En 2009, l’effectif s’établit à environ 143 ETPT, dont 73 agents sous cont
 Le ratio global gérants/gérés, qui s’établit à 2,26%, fait l’objet d’une méthodologie commune à tous les ministères. La gestion administrative des agents du MAEE est très centralisée et s’opère par corps et par catégorie du plafond d’emploi ministériel. Tous les gestionnaires appartiennent au programme 105 ; les effectifs gérés se répartissent entre tous les programmes. Il n’est donc pas pertinent de distinguer un ratio différent pour chaque programme. Aussi les ratios ci-dessus s’appliquent-ils à l’ensemble du plafond d’emploi ministériel. Le périmètre des effectifs gestionnaires est limité à la Direction des ressources humaines, en centrale ; à l’étranger, seuls quelques actes de gestion courante des agents expatriés sont assurés, ainsi que la gestion des effectifs de recrutement local, par des agents dont la gestion administrative ne constitue le plus souvent qu’une fraction du travail.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les effectifs consacrés au pilotage et à la politique des compétences correspondent à la sous-direction de la politique des ressources humaines, hors gestion des retraites. Les effectifs consacrés aux conditions de travail sont ceux de la mission pour l’action sociale (MAS). Les ETP organisant la formation sont ceux du Département de la formation (dont 28 professeurs de langue) et de l’Institut de formation aux affaires administratives et consulaires. Les autres agents de la DRH sont rassemblés dans les effectifs «administrants et gérants». Le périmètre des effectifs partiellement gérés comprend les militaires hors budget et les policiers, gérés dans le cadre d’une convention de délégation de gestion avec le ministère de l’intérieur. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Tous les autres agents suscitent également l’ensemble des actes de gestion normale. Les agents détachés sur emploi ou sur contrat génèrent autant d’actes de gestion au MAEE, même si leur carrière reste gérée par ailleurs par leur administration d’origine. Enfin, la gestion administrative des agents assurée par les gestionnaires concerne également des agents hors plafond d’emplois du MAEE : 282 agents en disponibilité, 29 en congé parental, 156 détachés sortants, 16 en congé sans traitement et 140 agents affectés dans le cadre d’une convention de délégation de gestion au ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire. Ces agents suscitent tous une activité de gestion administrative et statutaire au MAEE. Toutes les données sont exprimées en ETP, et supposent que la proportion de chaque statut soit constante en 2010.
 
@@ -3835,7 +3730,6 @@ Les effectifs consacrés au pilotage et à la politique des compétences corresp
 Les coûts d’entrée et de sortie par catégorie d’emploi incluent le CAS Pensions,  les données disponibles ne permettant pas de calculer ces coûts hors CAS.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 113 -->
 
 <!-- tableau id=p113-t113 pages=113 -->
 | Catégorie d’emploi | Coûts d’entrée (1) | Coûts de sortie (1) |
@@ -3878,7 +3772,6 @@ Le retour catégoriel est alimenté par la moitié des économies de masse salar
 exposées d’encadrement intermédiaire, mais dont les outils indemnitaires actuels ne permettent pas de tenir compte ; l’extension de la Prime de fonctions et de résultat (PFR) au profit de cette catégorie doit permettre ces revalorisations ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### - la rémunération, en administration centrale, des agents de catégorie A, y compris les agents contractuels
 
@@ -3906,7 +3799,6 @@ La gestion des corps, des concours, des entrées et des sorties se faisant au ni
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du ministère (taux de 5,40%) est de 5,41 M€ pour le ministère dont 0,23 M€ pour le programme 185. Le montant de la cotisation employeur au Fonds National d’Aide au Logement (FNAL) est de 1,34 M€ pour le ministère dont 0,12 M€ pour le programme 185. Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 150,69 M€ pour l’ensemble du ministère, dont 126,74 M€ au titre des personnels civils et A.T.I (taux de 62,14% pour les personnels civils et de 0,33% pour les ATI) et 23,94 M€ au titre des personnels militaires (taux de 108,63%). En ce qui concerne le programme 185, la contribution totale est de 11,08 M€, intégralement au titre des personnels militaires.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 115 -->
 
 <!-- tableau id=p115-t113 pages=115 -->
 | Prestations sociales | Nombre de bénéficiaires | Prestation moyenne par bénéficiaire | PAP 2010 |
@@ -3954,7 +3846,6 @@ Certains dispositifs d’intervention de la DGM étant répartis sur plusieurs a
 Les crédits en faveur de l’action culturelle et linguistique extérieure sont portés par les actions 1 et 2 du programme 185. Sur l’action 1, il s’agit des dotations de fonctionnement aux EAF, de la subvention pour charges de service public à l’opérateur CulturesFrance (cf. partie opérateurs) et des crédits de soutien de titre 3. Sur l’action 2  les crédits sont mis en œuvre à travers la sous-action « affirmation de la dimension culturelle du développement ». Les moyens concourants à cette sous-action peuvent être de différentes natures : des dotations pour opérations aux EAF, des subventions aux Alliances françaises (AF), la mise en place de bourses ou d’échanges d’expertises, des prestations de services ou des subventions (autres moyens bilatéraux d’influence).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les EAF et les AF restent les vecteurs principaux de notre politique culturelle dans les pays du programme 185. Les centres culturels sont des instruments essentiels de notre coopération : lieux de formation et de diffusion des artistes locaux et régionaux, mais aussi espaces de découverte de la culture française contemporaine pour le public local. Par ailleurs, la culture française, appréciée par une élite, demeure finalement mal connue du grand public, tout au moins dans ses expressions contemporaines. Le rôle des centres culturels et des Alliances françaises, au-delà du nécessaire enseignement du français dans des pays où notre langue est relativement peu présente dans le système scolaire, s’impose pour assurer une médiation auprès des institutions et des populations locales en vue de moderniser l’image de notre culture, de notre économie et de notre société.
 
@@ -3983,7 +3874,6 @@ Dans ces pays, le réseau de coopération et d’action culturelle se compose de
 Depuis 2002, ce réseau a procédé à des réformes en profondeur alliant reformatage et modernisation. En effet, 11 centres ou instituts culturels ont été fermés ou transformés, ainsi que 2 alliances françaises, et une annexe culturelle a été élevée au niveau de centre culturel en Espagne (Saragosse).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 117 -->
 
 Les évolutions 2009-2010 concernent en premier lieu les pays de l’UE à 15. Elle aboutira à la fermeture d’un centre culturel, d’une délégation culturelle et à la fusion de deux entités :
 
@@ -4016,7 +3906,6 @@ L’introduction de la comptabilité analytique dans les EAF permettra à ces de
 Afin d’optimiser le rendement de leur action et de contrôler le coût pour le contribuable français, la gestion des EAF, et celle des futurs espaces unifiés (SCAC/EAF) devra donc, à l’instar d’une PME, équilibrer ses emplois financiers par des moyens financiers équivalents en segmentant ses différents métiers et en appliquant des calculs de prix les plus fins possibles.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 À cette fin, le MAEE veillera à ce que les formations nécessaires soient dispensées à ses personnels et que les outils de gestion indispensables soient développés et implantés dans les postes.
 
@@ -4045,7 +3934,6 @@ Ce taux d’autofinancement, supérieur à celui des établissements culturels, 
 Le réseau des Alliances françaises évolue, et les moyens qui lui sont attribués doivent tenir compte de cette évolution. Sur le plan des ressources humaines, des mesures d'économies et de suppressions de postes d'expatriés ont été décidées. Les moyens ont été redéployés au profit de grands réseaux nouveaux où la demande de cours de français présente une importance stratégique. Les suppressions concernent soit des réseaux assez largement dotés en personnels expatriés (Brésil), soit des situations où l'activité modeste d'une Alliance incite à choisir un directeur en recrutement local (Petites Antilles), soit encore des cas de redondance où il est décidé de transférer à un EAF les activités d'une Alliance française moins dynamique (Dakar). Il convient de noter à cet égard que, dans d'autres cas, le département a fait le choix inverse de transférer à une Alliance les activités d'un EAF, avec les crédits et postes correspondants (Gênes, Nairobi, Lagos). De plus, dans plusieurs pays importants (Russie, Chine), la création d'AF au cours des années récentes a été rendue possible par redéploiement des moyens issus de la fermeture d'EAF en Europe occidentale.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 119 -->
 
 ### Bourses
 
@@ -4078,7 +3966,6 @@ Les missions d'experts Les experts peuvent intervenir :
 Depuis le 1er janvier 2000, le MAEE a confié à Égide l’organisation de la totalité des missions d’experts jusqu’alors gérées par ses soins. Égide assure l'organisation logistique complète des missions à l'étranger d'experts français chargés d'identifier, mettre en place, évaluer des programmes de coopération et d'assistance technique, assurer un rôle de conseil et de formation ou rencontrer des partenaires locaux.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### Les invitations
 
@@ -4107,7 +3994,6 @@ Après une phase de développement au début des années 1990, les PHC ont connu
 Les autres moyens bilatéraux d’influence sont mis en œuvre par les services de la DGM et par le réseau des SCAC. Ils prennent la forme de prestations de services, quand la DGM, ou son émanation, est à l’instigation de l’opération, ou de subventions quand l’organisme bénéficiaire est l’initiateur du projet. Dans ce dernier cas, l’opportunité de la subvention est analysée en adéquation avec la politique globale du MAEE ou la stratégie de coopération définie dans le poste concerné en adéquation avec le plan d’action de l’Ambassadeur. Le secteur bénéficiaire de la subvention peut toutefois être choisi explicitement par la DGM, ou son émanation, moyennant la mise en place d'une procédure d'appel à proposition.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 121 -->
 
 Ces opérations recouvrent une grande partie des opérations d’intervention mises en œuvre par le MAEE dans les domaines linguistique, culturel, et scientifique.
 
@@ -4138,7 +4024,6 @@ Par ailleurs, le souci des élus de travailler dans un contexte juridique sûr a
 La Commission nationale de la coopération décentralisée (C.N.C.D.), organe de concertation, rénové dans sa composition par le décret n° 2006-271, rassemble à parité les représentants des associations nationales d’élus et des représentants de l’État. Elle a adopté dès 2006 de nouveaux objectifs stratégiques, se traduisant notamment par une réforme de la politique des cofinancements du MAEE. Une clarification des critères, une simplification des procédures et une certaine progression des crédits ont permis de faire fonctionner ce système dans des conditions jugées satisfaisantes par les associations d’élus.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p122-t173 pages=122 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4161,7 +4046,6 @@ La Commission nationale de la coopération décentralisée (C.N.C.D.), organe de
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 123 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4215,7 +4099,6 @@ Les effectifs de cette action regroupent les personnels affectés des catégorie
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### Communication (225 000 €) :
 
@@ -4241,7 +4124,6 @@ La dotation pour frais de justice correspond à une provision créée pour honor
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 125 -->
 
 Les dotations de fonctionnement aux EAF concernent les instituts culturels ou de recherche. Selon le type d’établissement elles ne recouvrent pas la même réalité.
 
@@ -4279,7 +4161,6 @@ Cette dotation est principalement destinée à couvrir les charges de service pu
 Concernant CulturesFrance, des transferts d’activités ont été opérés en gestion 2009. La diffusion du cinéma et du documentaire, le fonds d’Alembert  qui permet de cofinancer des projets pour la promotion de la pensée française et le programme d’aide à la publication ont été confiés à l’opérateur ainsi que les moyens correspondants. En PLF 2010, ces moyens ont donc été inclus dans la subvention pour charges de service public versée à cet opérateur.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### Dépenses de fonctionnement autres que celles de personnel
 
@@ -4320,7 +4201,6 @@ Les effectifs de cette action regroupent les personnels des catégories G1, G2 e
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 127 -->
 
 <!-- tableau id=p127-t147 pages=127 -->
 - **Titre** : L’ensemble des crédits de cette action (titre 6) est réparti en deux sous-actions, dont la ventilation en crédits de paiement, est programmée comme suit :
@@ -4354,7 +4234,6 @@ Bourses ( 678 666 €) Il est prévu de consacrer aux bourses 678 666 €, ce qu
 Subventions aux Alliances françaises (889 929 €) L'évaluation des besoins sur cette ligne est obtenue par extrapolation ajustée de la programmation stratégique des postes et des directions sectorielles sous le nouveau logiciel PRISME. Les Alliances françaises constituent un vecteur privilégié de notre politique d'influence dans les pays du programme 185. Dans certains pays, une partie de la rallonge culturelle sera utilisée pour appuyer le réseau des alliances. En Russie, par exemple, des formations d’enseignants et une campagne de promotion de l’offre de cours seront engagées.  Par ailleurs, l’accent sera mis sur la formation de formateurs dans le domaine du français. Dotations pour opérations aux EAF (1 643 259 €) L'évaluation des besoins sur cette ligne est obtenue par extrapolation ajustée de la programmation stratégique des postes et des directions sectorielles sous le nouveau logiciel PRISME. Les missions de ces établissements, qui sont l’un des principaux outils de l’action culturelle de la France à l’étranger, sont recentrées, dans le cadre d‘une stratégie d’influence, vers l’apprentissage du français de spécialité, la promotion des études en France, le débat d’idées, la promotion des industries culturelles et de la création contemporaine, presque toujours hors les murs, en partenariat avec les institutions locales. Autres moyens bilatéraux d’influence (6 266 432 €) A titre indicatif, au 30 juin 2009, l'administration centrale a octroyé 8 subventions en appui à la langue française et à la diversité culturelle, pour un montant total de 959 981 euros, soit un montant moyen de l'ordre de 120 000 euros, pour des opérations unitaires s'échelonnant de 5 000 à 278 000 euros. Pour 2010, dans le cadre du processus d’amélioration de la cohérence de la dépense, les subventions servies aux bénéficiaires des subventions de l’administration centrale dépendront de leurs efforts en matière d’amélioration de l’efficacité de leur action au regard des priorités servies.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Dans les postes, les actions seront axées sur la promotion de la langue française. Ceci implique une modernisation de l’offre éducative et linguistique en français à travers la diversification des cursus universitaires (français sur les objectifs spécifiques), des plans de formation des enseignants et des programmes de formation aux technologies de l’information et de la communication pour l’éducation (TICE), ou par l’achat de ressources numériques. Par ailleurs, d’autres actions visant à toucher un plus large public seront engagées dans le domaine du livre (développement de la traduction d’ouvrages français, la promotion des ouvrages traduits, etc.). Sous-action 05 « Création et industries culturelles » : 10 647 188  €
 
@@ -4378,7 +4257,6 @@ Bourses  (191 216 €) Il est prévu de consacrer aux bourses 191 216 € ce qui
 Subventions aux Alliances françaises (1 512 506 €) L'évaluation des besoins sur cette ligne est obtenue par extrapolation ajustée de la programmation stratégique des postes et des directions sectorielles sous le nouveau logiciel PRISME. Les Alliances françaises constituent un vecteur privilégié de notre politique d'influence dans les pays relevant du programme 185. De nouvelles actions seront engagées En Russie, par exemple, des formations d’enseignants et une campagne de promotion de l’offre de cours seront engagées.  Par ailleurs, l’accent sera mis sur la formation de formateurs dans le domaine du français. Dotations pour opérations aux EAF (3 178 914 €) L'évaluation des besoins sur cette ligne est obtenue par extrapolation ajustée de la programmation stratégique des postes et des directions sectorielles sous le nouveau logiciel PRISME. Les missions des établissements ont été recentrées, dans le cadre d‘une stratégie d’influence, vers l’apprentissage du français de spécialité, la promotion des études en France, le débat d’idées, la promotion des industries culturelles et de la création contemporaine, presque toujours hors les murs, en partenariat avec les institutions locales. Autres moyens bilatéraux d’influence (5 081 155 €) Pour mémoire, cette dotation est répartie entre les postes et l’administration centrale. Cette dernière a versé, au premier semestre 2009, une subvention au titre de la création et des industries culturelles. D'un montant de 247 900 euros, elle concrétise l'appui du Département à l'Observatoire Européen de l'Audiovisuel. Pour 2010, dans le cadre du processus d’amélioration de la cohérence de la dépense, les subventions servies aux bénéficiaires des subventions de l’administration centrale dépendront de leurs efforts en matière d’amélioration de l’efficacité de leur action au regard des priorités servies.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 129 -->
 
 Dans les postes, l’objectif sera de renforcer la présence et la visibilité des artistes français à l’étranger. Cela se traduira par la mise en place de divers événements tels que l’organisation de salons, d’expositions, de foires, de festivals, etc. Il s’agit, par exemple  du cycle sur l'architecture française contemporaine, du festival sur la mode, du festival de théâtre de rue aux États-Unis. D’autre part, le développement de partenariats avec les acteurs locaux sera une autre composante de notre politique culturelle (ex : coopération avec le comité d'organisation de l'année Chopin en Pologne). Dans le domaine audiovisuel, l’objectif sera le développement de la présence des films et programmes audiovisuels français. Il s’agira aussi d’assurer la communication d’événements majeurs (ex : l’année France-Russie représentera l’essentiel de l’activité du poste russe en 2010). ACTION n° 04 : Echanges scientifiques, techniques et universitaires
 
@@ -4414,7 +4292,6 @@ Les effectifs de cette action regroupent les personnels des catégories G1, G2 e
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p130-t151 pages=130 -->
 - **Titre** : Sous-actions 01« Renforcement de l’attractivité du territoire et valorisation de la science française hors de nos frontières» : 29 015 808 €
@@ -4438,7 +4315,6 @@ Bourses (14 136 315 €) Il est prévu de consacrer aux bourses 14 136 315 € c
 Dotations pour opérations aux établissements de recherche (1 069 359 €) Ces établissements agissent comme maître d’œuvre et d’ouvrage de projets de recherche correspondant à des thématiques et enjeux d’actualité en sciences humaines et sociales. En PLF 2010, ces dotations s’élèvent à 1 069 359 €, soit en moyenne 133 670 € pour chacun des 8 centres de recherche. Autres moyens bilatéraux d’influence (9 871 299 €) Ces crédits ont pour objet de renforcer l’attractivité universitaire de la France par l’intermédiaire de réseaux universitaires bilatéraux : contributions aux structures universitaires conjointes (universités franco-allemandes, franco-italiennes, franco-néerlandaises notamment) et le soutien aux formations supérieures délocalisées, en Russie notamment. Par ailleurs, ces crédits permettront d’appuyer la coopération scientifique en favorisant la mobilité des chercheurs et la veille scientifique
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 131 -->
 
 À titre d'illustration, dans les six premiers mois de l'année 2009, le Département a manifesté sa volonté de renforcer l'attractivité du territoire et de valoriser la recherche française à l'étranger en octroyant 12 subventions pour un montant total de 1 390 284 euros. Les montants unitaires vont de 10 000 à 426 900 euros pour un montant moyen de l'ordre de 116 000 euros.
 
@@ -4473,7 +4349,6 @@ Ces projets, qui ont vocation à être poursuivis en 2010, sont notamment mis en
 Autres moyens bilatéraux d’influence (1 297 254 €) Seules les actions concernant la gouvernance sont menées à ce titre. Cette dotation permet d'assurer une présence minimum et de mobiliser des financements (Union européenne, notamment) susceptibles d'intervenir en particulier en
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Europe orientale (ex : soutien à la lutte contre les grands trafics, appui institutionnel aux ministères de la justice de ces pays).
 
@@ -4511,12 +4386,10 @@ Pour 2010, compte tenu de l’apport de fonds structurels, le soutien à la coop
 L’activité de l’Agence pour l’Enseignement Français à l’étranger (AEFE), opérateur du programme 185, est présentée dans l’annexe spécifique qui lui est consacrée. En même temps qu’elle assure la continuité du service public d’enseignement à l’étranger, l’AEFE est un vecteur important de notre influence dans le monde, y compris par le soutien qu’elle apporte au déploiement de nos entreprises à l’étranger. Elle a la responsabilité de 243 des 451 établissements et lycées français à l’étranger. Les établissements liés à l’AEFE scolarisent plus de 173 000 élèves, dont 53% d’étrangers, dans un contexte d’attractivité croissante.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 133 -->
 
 L’appui du MAEE apportée aux établissements couvre principalement la prise en charge de personnels titulaires, l’attribution de bourses et la prise en charge par la collectivité nationale des frais de scolarité en classe de terminale et de première suite à la décision du Président de la République (les crédits correspondants sont inscrits sur le programme 151), ainsi que la  formation continue des enseignants. En 2010, l’agence sera dotée d’une subvention pour charge de service publique d’un montant de 420,82 M€. La dotation de 420 000 000 € tient notamment compte de l’augmentation  des charges de pensions civiles. Par ailleurs, 820 000 € ont été transférés du programme 551 au programme 185 au titre de la compensation des exonérations de charges sociales portant sur les heures supplémentaires des personnels de l'Agence en 2009.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -4568,7 +4441,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2010 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 135 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4587,7 +4459,6 @@ Créée par la loi n° 90-588 du 6 juillet 1990, l’Agence pour l’enseignemen
 - d’accorder des bourses aux enfants de nationalité française scolarisés dans les établissements d’enseignement français à l’étranger dont la liste est fixée par arrêté conjoint du Ministre chargé de l’Éducation nationale, du Ministre chargé des Affaires étrangères et européennes et du Ministre chargé de la coopération. Le Conseil d’administration de l’Agence est placé sous la présidence du directeur général de la mondialisation, du développement et des partenariats (DGM). La suppléance est assurée par le représentant de l’Éducation nationale. Le Conseil d’administration, composé de 26 membres, comporte 7 membres du MAEE. L’AEFE est l’opérateur pivot dans le dispositif d’enseignement à programme français à l’étranger. En juin 2009, ce dispositif, présent dans 130 pays, compte 451 établissements scolaires français homologués. La surface financière actuelle de ce dispositif est de l’ordre de 1 milliard d’euros dont 900 millions pour l’Agence. Sur ces 451 établissements, l’AEFE gère directement 77 d’entre eux (dits « établissements en gestion directe ») et a passé convention avec 166 autres (établissements dits « conventionnés »). Les premiers sont des services déconcentrés de l’Agence, les seconds sont des entités juridiquement distinctes de l’Agence avec lesquelles celle-ci entretient des liens contractuels. Ces 243 établissements (conventionnés et en gestion directe) constituent le réseau proprement dit de l’AEFE. Il scolarise au total plus de 173 000 élèves dont 47% d’élèves français. En 2009, l’AEFE rémunère 10 584 personnes en poste dans son réseau dont 12% d’expatriés et 50% de résidents, auxquels s’ajoutent 3 850 recrutés locaux des établissements en gestion directe (EGD). L’Agence organise la formation continue de ces personnels. Elle affecte aux établissements des personnels enseignants et de direction et, selon les cas, peut attribuer aux établissements des subventions de fonctionnement, d’équipement et d’investissement sur le modèle de ce que sont amenés à faire en France, en fonction de la nature des établissements, les collectivités territoriales ou les services du ministère de l’Éducation nationale. Elle intervient auprès des établissements homologués pour des actions de formation pédagogique, des inspections, la participation aux événements fédérateurs du réseau, etc. Ces actions permettent le maintien d’un fonctionnement pédagogique reconnu conforme aux programmes et standards du ministère français de l’Éducation nationale par le processus de l’homologation. Des subventions sont par ailleurs accordées ponctuellement à certains établissements homologués au titre du fonctionnement général, d’« actions pédagogiques pilotes » ou d’actions de formation continue. Dans une lettre adressée aux communautés françaises à l’étranger, le Président de la République a annoncé trois mesures de grande portée sur les questions d’enseignement à l’étranger : la prise en charge dès la rentrée 2007 des frais de scolarité pour les élèves français du second cycle dans nos lycées de l’étranger, l’augmentation des bourses pour les élèves des autres cycles ainsi que l’accroissement de la capacité d’accueil de nos établissements.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLF 2010 -->
 
 Pour y répondre, l’AEFE a mis en place dès septembre 2007 un dispositif de prise en charge des frais de scolarité pour les lycéens des classes de terminale. Il a été élargi aux élèves français de 1ère à la rentrée 2008 et le sera à l’ensemble des lycéens français à la rentrée 2009. Pour l’année scolaire 2008/2009, 25 375 enfants ont ainsi bénéficié d’une bourse scolaire ou d’une prise en charge, soit 23% des élèves français. L’enveloppe consacrée en 2009 à l’aide à la scolarité s’élève à 81,82 M€, contre 67 M€ en 2008, soit une augmentation de 21%. Depuis le 1er janvier 2009, l’AEFE supporte également le coût de la prise en charge des pensions civiles de ses personnels détachés, coût qui s’établit à 126 M€  en 2009 et pourrait atteindre 143 M€ en 2010. Le montant de la dotation prévue pour l’agence de la part du ministère des Affaires étrangères et européennes en 2010 s’établit :
 
@@ -4598,7 +4469,6 @@ Pour y répondre, l’AEFE a mis en place dès septembre 2007 un dispositif de p
 « Français à l’étranger et étrangers en France » à 106.200.000 € (AE et CP). Cette dernière subvention sert à financer l’aide à la scolarisation des élèves français du réseau. Par ailleurs, afin d’accroître son autofinancement et de pérenniser le réseau suivant le principe de mutualisation, l’Agence est amenée à solliciter davantage la capacité contributive des établissements à travers la mise en place, à compter du 1er septembre 2009, d’une contribution de 6% assise sur les droits de scolarité perçus par les établissements en gestion directe et conventionnés. Le développement, l’organisation et le mode de fonctionnement du réseau des établissements français à l’étranger figurent au cœur des préoccupations des autorités de l’État et ont fait l’objet des travaux d’une Commission réunie à l’initiative du Ministre de janvier à juin 2008, dont les conclusions ont été débattues lors des « États généraux de l’enseignement français à l’étranger », le 2 octobre 2008. La consultation s’est poursuivie dans chaque poste diplomatique auprès des acteurs et partenaires de notre politique scolaire. La synthèse qui en a été faite doit permettre la rédaction du « plan de développement de l’enseignement français à l’étranger » demandé par le Président de la République dans la lettre de mission adressée au Ministre des Affaires étrangères et européennes. Conjointement à cette réflexion, l’AEFE et son ministère de tutelle travaillent actuellement à la rédaction du prochain plan d’orientation stratégique de l’Agence (POS) et de son premier contrat d’objectifs et de performances (COP), qui figure parmi les suites attendues de la RGPP. Ces documents stratégiques seront finalisés au cours du second semestre 2009 et présentés au conseil d’administration en décembre 2009. Ces travaux sont accompagnés par une mission d’audit constituée à la demande du Premier ministre dans le cadre de la RGPP et de la révision générale du fonctionnement des opérateurs, qui procède de juin à octobre 2009 à l’analyse de l’AEFE. L’objectif est en particulier d’établir un diagnostic et des propositions de réformes sur les deux missions de l’Agence (scolarisation des élèves français et des élèves étrangers) dans le contexte nouveau de la prise en charge de la scolarité des enfants français, sur les marges de progression de l’autofinancement de l’AEFE (par rapport à ses principaux concurrents), sur l’attribution des bourses scolaires, ainsi que sur les perspectives d’évolution du réseau de l’Agence.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2010 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 137 -->
 
 <!-- tableau id=p137-t144 pages=137 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4647,7 +4517,6 @@ Pour y répondre, l’AEFE a mis en place dès septembre 2007 un dispositif de p
 Précisions méthodologiques Les données des colonnes « exécution 2008 » font référence au compte financier 2008 voté. Les données des colonnes « budget prévisionnel 2009 » font référence à la décision modificative N°1. L’enveloppe « personnel » comporte les comptes 64 et 63.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLF 2010 -->
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4700,7 +4569,6 @@ Précisions méthodologiques Les charges non décaissables ont été déduites d
 - 3.850 agents recrutés de droit local. 41 ETPT sont mis à disposition de l’agence par le MAEE, dont 36 ETPT décomptés et rémunérés par le programme 185 et 5 ETPT sur le programme 151. Enfin, les établissements conventionnés, qui sont juridiquement distincts de l’agence, finançaient à la rentrée 2008-2009, sur leurs recettes propres, 10 573 agents de droit local, dont 6 838 personnels enseignants. Ces nombres sont estimés à partir du déclaratif des établissements. Depuis l’année 2009, l’AEFE met en œuvre, conformément à la décision du Premier ministre d’augmenter le taux d’autofinancement de l’agence, le remplacement de postes d’expatriés par des postes de résidents, soit par fin de contrat de détachement, soit par non renouvellement du contrat de détachement sur un poste d’expatrié.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2010 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 139 -->
 
 ### CAMPUSFRANCE - AGENCE DE PROMOTION DES FORMATIONS ET DES ÉCHANGES ÉDUCATIFS ET SCIENTIFIQUES
 
@@ -4715,7 +4583,6 @@ Le projet de création d’une agence de mobilité universitaire initié en 2006
 - au sein de l’action 1 « Animation du réseau » du programme 185 « Rayonnement culturel et scientifique », la dotation inscrite en PLF 2010 au titre de la SCSP versée à CampusFrance est de 400.897 € (AE et CP) ;
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLF 2010 -->
 
 - au sein de l’action 1 « Animation du réseau » du programme 209 « Solidarité à l’égard des pays en développement
 
@@ -4757,7 +4624,6 @@ Le projet de création d’une agence de mobilité universitaire initié en 2006
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2010 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 141 -->
 
 <!-- tableau id=p141-t131 pages=141 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4803,7 +4669,6 @@ Les charges non décaissables (compte 681) ont été déduites du fonctionnement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. La prévision de plafond d’emploi indiquée au PLF 2010 s’entend à périmètre constant, au regard de l’activité 2009. En 2010, les emplois hors plafond correspondent à deux contrats pour « Entrepreneurs en Afrique » intégralement financés par le MIIINDS, un contrat financé par la Commission européenne et 5 contrats liés à des projets en cours de négociation qui feraient l’objet de conventions de projet précisant leur financement intégral sur ressources propres.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLF 2010 -->
 
 ### CULTURESFRANCE
 
@@ -4816,7 +4681,6 @@ CulturesFrance est une association régie par la loi du 1er juillet 1901. Elle e
 - au sein de l’action « Action culturelle internationale » du programme 224 « Transmission des savoirs et démocratisation de la culture », CulturesFrance devrait être dotée en 2010 de 1.880.000 € (en AE et CP).
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2010 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 143 -->
 
 <!-- tableau id=p143-t144 pages=143 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4874,7 +4738,6 @@ Précisions méthodologiques :
 La colonne « exécution 2008 » fait référence aux comptes financiers 2008 de CulturesFrance. Ces montants diffèrent du RAP 2008, élaboré sur la base de la décision modificative n°2 2008, alors que les comptes de l’opérateur n’étaient pas encore arrêtés.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLF 2010 -->
 
 La colonne « budget prévisionnel 2009 » fait référence à la décision modificative n°1 2009, votée lors du conseil d’administration du 3 juillet 2009. L’enveloppe « personnel » comporte le compte 64. Les lignes « subventions de l’État » ne comprennent que les subventions pour charge de service public en provenance de l’État. Les crédits reçus au titre du FSP et les autres commandes du MAEE sont intégrés dans les ressources propres de l’opérateur.
 
@@ -4908,7 +4771,6 @@ Les charges non décaissables ont été déduites de l’enveloppe « fonctionne
 (1) La réalisation 2008 reprend la présentation du RAP 2008. La colonne 2009 représente une actualisation des données de l’année en cours. Pour 2010, CulturesFrance n’est pas en mesure de quantifier le nombre d’ETP concernant les nouvelles missions pouvant lui être confiées par sa tutelle lors de la création de l’EPIC, notamment concernant la formation et l’information. En 2010, les emplois hors plafond correspondent à des besoins spécifiques (en CDD) liés notamment aux activités sur les saisons culturelles. Il s’agira notamment en 2010 de la Turquie, du Mexique, de la Russie et de l’Inde. Les autres emplois en fonction dans l’opérateur sont des mises à disposition gratuites qui permettent le bon fonctionnement des saisons. En cas de réduction, par le biais de mises à disposition payantes ou de détachements, le plafond des emplois hors plafond de l'opérateur devra être sérieusement revu à la hausse (CDD).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 185 Rayonnement culturel et scientifique 145 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4975,7 +4837,6 @@ vers (+) ou en provenance (-) d’autres programmes
 Action de la France en Europe et dans le monde (Mission « Action extérieure de l’État ») -51 839 692
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Rayonnement culturel et scientifique Programme n° 185 ANALYSE DES COÛTS PLF 2010 -->
 
 ### OBSERVATIONS
 
@@ -4998,7 +4859,6 @@ Le programme « Rayonnement culturel et scientifique » comprend l’action de s
 Ainsi, sur les 60,7 M€ de cette action, 40,5 M€ sont ventilés, sur la base des ETPT analytiques du programme, sur l’action « Langue et culture française, diversité linguistique et culturelle » et 20,2 M€ sur l’action « Renforcement des échanges techniques, scientifiques et universitaires ». Par conséquent, les données actuelles, fondées sur un échantillon de pays restreint, ont vocation à être affinées.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 185 Rayonnement culturel et scientifique 147 -->
 
 ### Répartition des crédits de soutien du programme « Action de la France, en Europe et dans le monde »
 
@@ -5037,7 +4897,6 @@ des « ETPT analytiques » de chaque programme et action, soit :
 - 42,1 % pour le programme «Action de la France en Europe et dans le monde» (P105), soit 14,3 M€, - 30,8 % pour le programme «Français à l’étranger et affaires consulaires» (P151), soit 10,5 M€, - 10,4 % pour le programme «Rayonnement culturel et scientifique» (P185), soit 3,5 M€, - 16,7 % pour le programme «Solidarité à l’égard des pays en développement» (P209), soit 5,7 M€.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Rayonnement culturel et scientifique Programme n° 185 ANALYSE DES COÛTS PLF 2010 -->
 
 ### - Crédits relatifs aux investissements, à l’équipement immobilier et à la sécurité (89,6 M€) : répartition au
 
@@ -5068,7 +4927,6 @@ répartition au prorata des « ETPT analytiques » des quatre programmes du MAEE
 # PROGRAMME 151
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2010 Français à l’étranger et affaires consulaires Programme n° 151 151 -->
 
 ### PROGRAMME 151
 
@@ -5086,7 +4944,6 @@ répartition au prorata des « ETPT analytiques » des quatre programmes du MAEE
 <!-- /sommaire -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Français à l’étranger et affaires consulaires Programme n° 151 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5099,7 +4956,6 @@ répartition au prorata des « ETPT analytiques » des quatre programmes du MAEE
 Piloté par la Direction des Français à l’étranger et de l’administration consulaire (DFAE), le programme 151 est constitué de trois actions qui retracent les caractéristiques principales de son activité : l’action « offre d’un service public de qualité aux Français de l’étranger », l’action « accès des élèves français au réseau de l’AEFE » et l’action « instruction des demandes de visas ». Chargé d’animer les quelque 230 consulats généraux et sections consulaires dans le monde, il est avant tout un programme de services publics, tourné vers les 2 millions de Français résidant à l’étranger, vers les très nombreux Français qui se déplacent à l’étranger pour raisons professionnelles ou personnelles, et enfin vers les étrangers qui doivent, pour venir dans notre pays, solliciter auprès d’un poste diplomatique ou consulaire la délivrance d’un visa. À cet effet, le programme est engagé dans une ambitieuse opération de rationalisation du réseau et de modernisation du fonctionnement de l’administration consulaire. Cette dernière vise à améliorer l'accès du public et l’aide aux plus démunis de nos compatriotes expatriés, tout en dégageant les marges de manœuvre humaines et financières nécessaires au redéploiement du réseau vers les pays émergents, conformément aux priorités gouvernementales. La DFAE s’y emploie en recherchant la simplicité des procédures, en favorisant le regroupement de compétences et l’externalisation de certaines tâches et en investissant dans l’administration électronique. Le programme 151 dispose aussi des crédits des bourses versées par l’AEFE à ceux qui, parmi les quelques 80 000 enfants français scolarisés dans nos établissements à l’étranger, sont susceptibles d’en bénéficier. De même que les postes consulaires sur le terrain, la DFAE est donc étroitement associée à l’élaboration et à la mise en œuvre de la politique des bourses, sujet auquel nos concitoyens expatriés sont toujours très attentifs. Le programme 151 finance d’autre part les crédits liés à la prise en charge des frais de scolarité des enfants français scolarisés dans des établissements d’enseignement français à l’étranger, conformément aux engagements du chef de l’État. Enfin, les postes consulaires et les sections consulaires des ambassades sont en première ligne en matière de sécurité des Français de l’étranger. Aux côtés du Centre de Crise (CDC), la DFAE participe en particulier à l’information de nos compatriotes sur les risques de toutes natures auxquels ils peuvent être exposés à l’étranger, tandis que les postes consulaires, en charge de l’élaboration des plans de sécurité, sont pleinement associés à la préparation et à la mise en œuvre de l’administration de la gestion des crises. En matière de performance, le programme 151 est doté d’un objectif unique : « assurer un service consulaire de qualité ». Les indicateurs de performance qui lui sont associés ont été choisis pour guider l’action du ministère des Affaires étrangères et européennes et rendre compte de la qualité des services offerts aux publics très divers auxquels s’adressent les postes consulaires : Français expatriés ou de passage à l’étranger, demandeurs de visas. Certes, les activités analysées à cette occasion ne reflètent pas la totalité de l’offre de ce programme. Elles en représentent cependant des aspects significatifs, tant en termes d’attente du public qu’en termes d’effort financier consenti par le contribuable. C’est la raison pour laquelle les indicateurs retenus sont principalement des indicateurs d’efficience et de qualité, témoins de l’esprit du programme et instruments de mesure de l’efficacité des réformes conduites.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 151 Français à l’étranger et affaires consulaires 153 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5112,7 +4968,6 @@ Piloté par la Direction des Français à l’étranger et de l’administration
 ### INDICATEUR 1.3 Nombre de documents délivrés par ETPT
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Français à l’étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5141,7 +4996,6 @@ Piloté par la Direction des Français à l’étranger et de l’administration
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 151 Français à l’étranger et affaires consulaires 155 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5168,7 +5022,6 @@ Piloté par la Direction des Français à l’étranger et de l’administration
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Français à l’étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p156-t237 pages=156 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5190,7 +5043,6 @@ Piloté par la Direction des Français à l’étranger et de l’administration
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 151 Français à l’étranger et affaires consulaires 157 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -5214,7 +5066,6 @@ Action n°02 (32,71%)
 Action n°03 (11,86%)
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Français à l’étranger et affaires consulaires Programme n° 151 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5251,7 +5102,6 @@ La DFAE a des fonctions d’état-major. Elle est chargée de l’administration
 L’Agence pour l’Enseignement Français à l’Étranger (AEFE), placée sous la tutelle du MAEE, et dont le conseil d’administration est présidé par le Directeur Général de la Mondialisation, du développement et des partenariats (DGM), est rattachée au programme 185. Néanmoins, les crédits relatifs aux bourses et à la prise en charge de la scolarité des enfants français à l’étranger relèvent de la responsabilité du Directeur des Français à l’Étranger et de l’administration consulaire  dans le cadre du programme 151.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 151 Français à l’étranger et affaires consulaires 159 -->
 
 ### Responsabilité – Gestion
 
@@ -5268,7 +5118,6 @@ ACTION n° 02 : Accès des élèves français au réseau AEFE
 ACTION n° 03 : Instruction des demandes de visa
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Français à l’étranger et affaires consulaires Programme n° 151 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -5303,7 +5152,6 @@ Outre leurs activités de services, les consulats ont une importante fonction d'
 Cette action regroupe également les crédits de représentation des chefs de poste consulaire, les frais de tournées, ainsi que les crédits d'informatique relatifs à des projets consulaires.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 151 Français à l’étranger et affaires consulaires 161 -->
 
 ### ACTION n° 02 Accès des élèves français au réseau AEFE
 
@@ -5316,7 +5164,6 @@ Le réseau de l’AEFE assure en 2009 la scolarisation de plus de 82.000 élève
 L'action « Instruction des demandes de visa » a pour finalité d’instruire les demandes d'accès au territoire national des étrangers désireux de se rendre en France. Les postes consulaires ont en charge l’étude des dossiers de demandes de visa de toute nature constitués par les demandeurs résidant dans leur circonscription. L'administration centrale, en plus d'exercer une activité de directives et de conseils aux postes consulaires, est chargée conjointement avec le ministère de l’Immigration, de l’intégration, de l’identité nationale et du développement solidaire (qui dispose d’une compétence de principe) de la politique d’attribution des visas. Pour sa part, le MAEE reste compétent pour les visas sur passeport diplomatique et de service, pour les visas d'adoption internationale et pour les visas de "politique étrangère". En 2008, plus de 2.335.000 demandes de visa ont été traitées. Un dixième de ces demandes a fait l’objet d’un refus.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Français à l’étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5357,7 +5204,6 @@ Jusqu’en 2008, l’indicateur mesurait uniquement le délai de traitement des 
 Le délai d’exploitation (délivrance de copies et d’extraits d’actes) continue d’être calculé en administration centrale car la majeure partie de l’exploitation des actes d’état civil destinée aux Français de l’étranger y est effectuée, et que les utilisateurs n’ont pas obligation de faire transiter leur demande par les postes consulaires, ils peuvent s’adresser directement au SCEC.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et affaires consulaires 163 -->
 
 Aujourd’hui, les demandes dématérialisées constituent plus de 70% des demandes d’exploitation transmises au SCEC. En 2009, la moyenne entre les délais de traitement des demandes classiques et des demandes dématérialisées est pondérée par les quantités traitées.
 
@@ -5404,7 +5250,6 @@ Les éléments liés à la comptabilité d’analyse des coûts ne sont pas pris
 La mise en place progressive du contrôle de gestion dans les postes pilotes depuis 2005 donne à la DFAE une première indication sur la valeur des indicateurs de coût. Dans l’attente d’un système fiable d’extraction en administration centrale des données de gestion des postes consulaires, l’extension du nombre et de la diversité des postes pilotes se poursuit en vue d’établir une moyenne des coûts des prestations au niveau mondial et par groupes prédéfinis (zone géographique, catégorie DNO, profil de poste, ….).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Français à l’étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ADMINISTRATION DES FRANÇAIS :
 
@@ -5433,7 +5278,6 @@ La baisse de 30% du coût d’un visa entre 2007 et 2008 fait suite à l’inté
 Rappelons encore que le coût du visa présenté n’intègre ni les charges induites par le passage à la biométrie ni celles versées par le programme 105 en Comptabilité d’Analyse des Coûts (gaz, immobilier, mobilier, électricité, fournitures etc.).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et affaires consulaires 165 -->
 
 ### INDICATEUR 1.3 : Nombre de documents délivrés par ETPT
 
@@ -5453,7 +5297,6 @@ Précisions méthodologiques
 * : les indicateurs mesurés sur le réseau sont calculés sur la base d’un outil de contrôle de gestion mis en place dans un ensemble de postes pilotes appelé à s’étendre et à se diversifier. Pour l’administration des Français les documents délivrés concernent : les passeports, les CNIS et les inscriptions au Registre mondial. L’indicateur 1.3 permet la mesure d’une productivité moyenne mensuelle. Il est à manier avec une extrême prudence car il ne tient compte ni des spécificités du traitement des demandes en poste, ni de la structure des équipes consulaires. Il est en effet plus difficile de rationaliser l’organisation dans les petits postes (deux ou trois agents totalement polyvalents). De plus il faut prendre en considération que les agents dédiés à l’administration des Français (hors État civil) cumulent également d’autres activités diverses telles que : l’inscription sur liste électorale, l’établissement de procurations de vote, la délivrance des certificats de vie, l’enregistrement des déclarations de pertes et vols, …. Ces activités ne sont pas prises en compte dans ce calcul, de même que le service de renseignements apporté à nos compatriotes. De plus cet indicateur ne tient pas compte du statut et du niveau de qualification des agents, qui peuvent être des leviers d’optimisation des ressources humaines. Les changements d’organisation du traitement des passeports, CNIS et visas évoqués plus haut ne permettent pas pour l’heure d’évaluer avec précision la progression potentielle pour les années 2009 et 2011. Au Service Central de l’État Civil comme pour l’instruction des visas, les cibles ont été fixées en fonction des résultats constatés. Aucun gain de productivité significatif n’est en effet envisagé à court terme. Concernant l’administration des français, en raison de la nature très hétérogène de l’activité et des spécificités structurelles des postes, il est mal aisé de déterminer une cible claire à l’horizon 2011.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5514,7 +5357,6 @@ AE = CP
 [^1]: 1 113 395
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 167 -->
 
 <!-- tableau id=p167-t124 pages=167 -->
 - **Unité** : (en ETP)
@@ -5547,7 +5389,6 @@ AE = CP
 Les sorties par départs définitifs (dont retraites) ne concernent que les titulaires et CDI (en centrale et dans le réseau) ainsi que les agents de droit local. Concernant les titulaires et CDI, le ministère prévoit 278 départs définitifs, dont 256 départs à la retraite. À noter que les titulaires partent plus souvent en retraite à l’issue d’une dernière mission en administration centrale, donc à partir de la catégorie LOLF G1. Les autres catégories d’agents, recrutés pour des missions limitées dans le temps, sont affectées d’une rotation beaucoup plus rapide (de l’ordre de 37% par an pour les agents contractuels de droit français (catégorie G3) et les militaires hors budget (catégorie G4), au titre essentiellement des fins de contrat ou d’affectation ; la rotation est  égale à 10% pour les agents de droit local (catégorie G5), dans 55% des cas au titre des démissions. Au niveau ministériel, le remplacement des partants sera assuré dans la limite des évolutions du plafond des emplois présentées ci-dessus ; par catégorie, les entrées d’agents titulaires se font presque exclusivement sur des postes d’administration centrale (première affectation des lauréats de concours).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5588,7 +5429,6 @@ Cette activité mobilise des ressources dans les postes comme à l'administratio
 ### aider nos compatriotes à trouver un emploi ou à obtenir une formation professionnelle.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 169 -->
 
 e. Outre ces activités de services, les consulats ont une importante fonction d'analyse et d'influence :
 
@@ -5610,7 +5450,6 @@ contacts étroits avec les autorités politiques, les acteurs économiques, cult
 Le ratio global gérants/gérés, qui s’établit à 2,26%, fait l’objet d’une méthodologie commune à tous les ministères. La gestion administrative des agents du ministère des affaires étrangères et européennes est très centralisée, et s’opère par corps et par catégorie du plafond d’emploi ministériel. Tous les gestionnaires appartiennent au programme 105 ; les effectifs gérés se répartissent entre tous les programmes. Il n’est donc pas pertinent de distinguer un ratio différent pour chaque programme. Aussi les ratios ci-dessus s’appliquent-ils à l’ensemble du plafond d’emploi ministériel. Le périmètre des effectifs gestionnaires est limité à la Direction des ressources humaines, en centrale ; à l’étranger, seuls quelques actes de gestion courante des agents expatriés sont assurés, ainsi que la gestion des effectifs de recrutement local, par des agents dont la gestion administrative ne constitue le plus souvent qu’une fraction du travail. Les effectifs consacrés au pilotage et à la politique des compétences correspondent à la sous-direction de la politique des ressources humaines, hors gestion des retraites. Les effectifs consacrés aux conditions de travail sont ceux de la mission pour l’action sociale (MAS). Les ETP organisant la formation sont ceux du Département de la formation (dont 28 professeurs de langue) et de l’Institut de formation aux affaires administratives et consulaires. Les autres agents de la DRH sont rassemblés dans les effectifs «administrants et gérants». Le périmètre des effectifs partiellement gérés comprend les militaires hors budget et les policiers, gérés dans le cadre d’une convention de délégation de gestion avec le ministère de l’intérieur. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Tous les autres agents suscitent également l’ensemble des actes de gestion normale. Les agents détachés sur emploi ou sur contrat génèrent autant d’actes de gestion au MAEE, même si leur carrière reste gérée par ailleurs par leur administration d’origine. Enfin, la gestion administrative des agents assurée par les gestionnaires concerne également des agents hors plafond d’emplois du MAEE : 282 agents en disponibilité, 29 en congé parental, 156 détachés sortants, 16 en congé sans traitement et 140 agents affectés dans le cadre d’une convention de délégation de gestion au ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire. Ces agents suscitent tous une activité de gestion administrative et statutaire au MAEE. Toutes les données sont exprimées en ETP, et supposent que la proportion de chaque statut soit constante en 2010.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p170-t237 pages=170 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5656,7 +5495,6 @@ Le ratio global gérants/gérés, qui s’établit à 2,26%, fait l’objet d’
 Le PLF 2010 a été construit avec l’hypothèse d’une valeur du point fonction publique de 55,2871 € au 1er janvier 2010. Il intègre une revalorisation du point d’indice de 0,5% au 1er juillet 2010 ; ainsi que l’extension en année pleine des hausses intervenues les 1er juillet (0,5 %) et 1er octobre (0,3 %) 2009.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 171 -->
 
 <!-- tableau id=p171-t135 pages=171 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5689,7 +5527,6 @@ exposées d’encadrement intermédiaire, mais dont les outils indemnitaires act
 La gestion des corps, des concours, des entrées et des sorties se faisant au niveau du ministère, le GVT est calculé pour l’ensemble des programmes gérés par le MAEE. Il est fait l’hypothèse dans le cadre du PLF 2010 d’un GVT solde très légèrement négatif (-0,1 M€), le GVT positif étant intégralement compensé par l’effet du différentiel de coût entre entrants et sortants. Une économie de masse salariale de -1,8 % des rémunérations principales des agents titulaires du ministère est ainsi prévue au titre du GVT négatif, à quoi s’ajoute une économie de -0,42 % de l’ensemble des rémunérations servies aux recrutés locaux. Les personnels titulaires connaîtront par ailleurs une évolution de leur rémunération liée au GVT positif de +1,5 %, « l’effet de carrière » des recrutés locaux, dépendant en grande part des législations locales, étant pour sa part limité à +0,9 % de l’ensemble des rémunérations servies.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les personnels contractuels ainsi que les militaires ne sont pas concernés par ces effets de structure, leur passage au ministère étant temporaire et ne donnant pas lieu à d’effet de carrière.
 
@@ -5733,7 +5570,6 @@ Total prestations sociales 1 113 394 Action sociale interministérielle L’acti
 - les séjours d’enfants qui recouvrent les aides aux agents dont les enfants vont en colonie de vacances, centres de loisirs sans hébergement, maisons familiales de vacances et gîtes, classes de découverte et séjours linguistiques.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 173 -->
 
 ### Action sociale ministérielle
 
@@ -5746,7 +5582,6 @@ L’action sociale ministérielle se traduit par trois dispositifs principaux :
 - les aides de rentrée scolaire.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p174-t173 pages=174 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -5769,7 +5604,6 @@ L’action sociale ministérielle se traduit par trois dispositifs principaux :
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 175 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5827,7 +5661,6 @@ Ces personnels concourent à l’ensemble des services offerts aux Français à 
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### a. Pôle Assemblée des Français de l’étranger (AFE) : 3 419 000 €
 
@@ -5842,7 +5675,6 @@ L’Assemblée des Français de l’étranger, créée par la loi du 9 août 200
 - Adoption internationale : 140 000 € Dans le cadre de la réforme de l’adoption internationale, l’Autorité Centrale pour l’Adoption internationale, prévue par la Convention de la Haye, est un service du ministère des Affaires étrangères et européennes, le Service de l’Adoption internationale (SAI), créé par les décrets du 16 mars et du 14 avril 2009. Ce service assume désormais le double rôle de pilote et de régulateur. Il exerce donc des fonctions de pilotage stratégique, de régulation et de contrôle ainsi que de veille et d’expertise juridique :
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 177 -->
 
 - les relations d’État à État ou d’autorité centrale à autorité centrale avec les pays d’origine et les pays d’accueil ;
 
@@ -5879,7 +5711,6 @@ Les subventions accordées aux agences consulaires permettent de compenser les s
 La mise en place du passeport biométrique, effective depuis le 28 juin 2009, induit une double comparution afin de l’obtenir. Cela  nécessitera de renforcer les agences consulaires qui participeront à la délivrance de ce titre de voyage sous l’autorité des postes de rattachement. La mise en place de ce nouveau dispositif dès 2010 concerne en priorité une vingtaine d’agences consulaires et à terme environ 150.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 La prise en charge de cette activité supplémentaire impliquera nécessairement une diminution de la subvention de certaines agences, en particulier celles qui ont essentiellement un rôle d’influence au bénéfice de celles des agences consulaires qui participent plus largement aux services de proximité offerts à nos compatriotes.
 
@@ -5906,7 +5737,6 @@ Dans la continuité du développement de l’outil de gestion des rapatriements,
 - Assistance en maîtrise d’ouvrage : 220 000 € La conception et le déploiement de nouvelles applications, la maintenance évolutive des outils existants nécessitent un suivi en maîtrise d’ouvrage par des partenaires extérieurs, à hauteur de 220 000 €.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 179 -->
 
 <!-- tableau id=p179-t154 pages=179 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5950,7 +5780,6 @@ Dans la continuité du développement de l’outil de gestion des rapatriements,
 - d’apporter une aide financière ponctuelle à nos compatriotes qui n’entrent pas dans le champs des allocations lorsqu’ils ont à faire face à des difficultés matérielles majeures (prise en charge des enfants en situation de détresse, soins en l’absence de couverture sociale, etc..). On constate à la fois une forte progression du nombre des Français inscrits au registre et un vieillissement de la population qui induisent une augmentation du nombre d’allocataires qui est passé de 5 214 en 2007 à 5 358 en 2008, et à 5 403 en 2009. À titre indicatif, pour l’année 2009, ont été versés : 8,27 M€ à 3 160 allocataires au titre des allocations de solidarité, 5,4 M€ à 1.460 adultes handicapés et 0,95 M€ à 413 enfants handicapés. À cela s’ajoutent 0,69 M€ pour secours occasionnels et aides exceptionnelles, 0,45 M€ pour l’aide à l’enfance en détresse (304 bénéficiaires) et diverses dépenses ponctuelles pour un montant de 121.000 €. Ces crédits devront permettre de poursuivre l’action de solidarité à l’égard des compatriotes nécessiteux de l’étranger, en s’efforçant de limiter autant que possible la disparité de traitement avec les Français placés dans des situations analogues en métropole.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - Sociétés de bienfaisance : 400 000 € Les associations locales de bienfaisance sont un des partenaires indispensables de l'action de l’État en faveur de nos compatriotes les plus démunis à l'étranger. Le plus souvent dirigées par des bénévoles, elles jouent un rôle précieux et complémentaire de nos consulats en répondant à des situations qui, par leur urgence ou leur nature, ne peuvent trouver de solution dans le cadre des Comités consulaires pour la protection et l’action sociale (CCPAS). Le ministère des Affaires étrangères et européennes s’efforce de répondre aux demandes présentées par les sociétés de bienfaisance, en adaptant son soutien selon la nature des activités – par essence variable – de chaque association. En 2009, 88 demandes de subvention ont été examinées et 412 000 € attribués en prenant en considération l’avis du chef de poste, le compte-rendu d’utilisation de la subvention 2008, le bilan financier pour 2008, ainsi que les prévisions budgétaires pour 2009. La dotation inscrite en LFI 2010 devrait permettre de reconduire les aides attribuées à ces associations.
 
@@ -5977,7 +5806,6 @@ exemplaire notamment avec les Chambres de Commerce et d’Industrie de l’étra
 - Par ailleurs le ministère de l’emploi contribue à cette action en finançant des formations organisées en France par l’AFPA : 74 au titre de l’année 2008. Ce nombre devrait croître sensiblement en 2009, 180 dossiers étant en cours à ce jour.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 181 -->
 
 Malgré la crise économique mondiale, la démarche de contractualisation en matière d’emploi, a continué à produire ses effets en 2008 et sur 2009. Elle doit cependant conserver un soutien financier de l’État parce que les partenaires associatifs n’acceptent de prendre en charge cette mission de service public qu’à la condition d’en partager les coûts. C’est aussi la condition pour l’État de conserver la maîtrise du pilotage du dispositif. L’enveloppe allouée par le PLF 2010 devra permettre de poursuivre l’appui financier à l’essentiel des bourses d’emploi existantes, ce qui apparaît indispensable dans un contexte de forte dégradation de l’emploi, en France et à l’étranger.
 
@@ -6006,7 +5834,6 @@ France ce qui les conduit à solliciter de plus en plus fréquemment un rapatrie
 La dotation 2010 de 280 000 € devrait permettre de faire face aux charges de fonctionnement de ces structures.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p182-t147 pages=182 -->
 - **Titre** : ACTION n° 02 : Accès des élèves français au réseau AEFE
@@ -6040,7 +5867,6 @@ La Direction des Français à l’étranger et de l’administration consulaire 
 - 16 379 bourses du rythme nord 2009/2010 (déduction faite des classes de seconde) x 4/10ème (les 4/10ème correspondent aux mois de septembre à décembre 2009) = 21,58 M€ ;
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 183 -->
 
 Prise en charge (PEC): 28,19 M€, soit :
 
@@ -6062,7 +5888,6 @@ Prise en charge (PEC): 28,19 M€, soit :
 Les effectifs recensent les agents de la Mission pour la politique des visas, structure légère d’administration centrale, ainsi que les agents qui, dans le réseau consulaire, sont chargés de l’instruction des demandes de visa. L’évolution des effectifs sur cette action correspond - à hauteur de 12 ETP - aux conséquences sur le plafond d’emploi des économies décidées dans le cadre de la RGPP.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Français à l’étranger et affaires consulaires Programme n° 151 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6120,7 +5945,6 @@ Instruction des demandes de visas
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2010 Français à l’étranger et affaires consulaires ANALYSE DES COÛTS Programme n° 151 185 -->
 
 ### OBSERVATIONS
 
@@ -6145,7 +5969,6 @@ Le programme «Action de la France en Europe et dans le monde» comprend deux ac
 L’action « Réseau diplomatique » totalise 487,4 M€. La méthodologie d’identification et de ventilation des crédits de cette action sur les actions de tous les programmes du ministère a été améliorée au cours des dernières années, suite aux travaux d’identification et de répartition de ces coûts menés dans quinze pays du réseau ministériel (Roumanie, Espagne, Royaume-Uni, Sénégal, Maroc, Mexique, Jordanie, Mali, Allemagne, Chine, États-Unis, Chypre, Brésil, Russie, Inde). Le travail sera poursuivi sur un échantillon plus large de pays. Les déversements de l’action «Réseau diplomatique» seront affinés en conséquence dans les années à venir.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Français à l’étranger et affaires consulaires Programme n° 151 ANALYSE DES COÛTS PLF 2010 -->
 
 Ces travaux conduisent à la répartition d’une quote-part des crédits de cette action. Cette répartition concerne un montant global de 337 M€ sur 487,4 M€ :
 
@@ -6180,7 +6003,6 @@ répartition au prorata des «ETPT analytiques» des quatre programmes du MAEE, 
 - 42,1 % pour le programme «Action de la France en Europe et dans le monde» (P105), soit 29,3 M€, - 30,8 % pour le programme «Français à l’étranger et affaires consulaires» (P151), soit 21,5 M€, - 10,4 % pour le programme «Rayonnement culturel et scientifique» (P185), soit 7,2 M€, - 16,7 % pour le programme «Solidarité à l’égard des pays en développement» (P209), soit 11,7 M€.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2010 Français à l’étranger et affaires consulaires ANALYSE DES COÛTS Programme n° 151 187 -->
 
 La totalité des crédits de l’action «Soutien» déversée est de 255,2 M€. Elle se répartit comme suit :
 

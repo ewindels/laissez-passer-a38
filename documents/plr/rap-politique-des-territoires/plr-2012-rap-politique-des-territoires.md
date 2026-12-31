@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Politique des territoires
 
@@ -107,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -130,7 +127,6 @@ Ce programme comprend des moyens d’interventions, principalement le fonds nati
 - La prise en compte des spécificités des territoires sensibles et du développement équilibré et durable des territoires L’attention portée aux problématiques de dimension interrégionale demeure l’une des priorités stratégiques du programme qu’il s’agisse de la montagne, du littoral ou des grands fleuves. Des indicateurs territoriaux de développement durable ont été mis en ligne par l’Observatoire des territoires pour améliorer l’information en la matière. Ils rendent compte des spécificités territoriales en déclinant les thématiques et indicateurs de la stratégie nationale de développement durable.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Politique des territoires 9 -->
 
 ### 2. Renforcer l’attractivité économique et la compétitivité des territoires
 
@@ -153,7 +149,6 @@ Dans le cadre du programme 162 « Interventions territoriales de l’État » (P
 - l’amélioration de la qualité de l’eau en Bretagne par une démarche active d’incitation des agriculteurs et autres acteurs économiques à supprimer les atteintes à l’environnement et à respecter les normes nationales et européennes sur l’ensemble des bassins versants bretons.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 Depuis 2010, un accent particulier est mis sur le « plan algues vertes » destiné à prévenir la formation des algues par le biais de démarches préventives engagées dans le cadre d’appels à projets de territoires visant à réduire les rejets d’azote et de phosphore dans l’environnement. L’année 2012 a vu le déploiement des appels à projets dans chacune des 8 baies concernées par le plan algues vertes, dont 7 sont désormais formellement adoptés.
 
@@ -164,7 +159,6 @@ Depuis 2010, un accent particulier est mis sur le « plan algues vertes » desti
 - en Martinique et en Guadeloupe, la lutte contre les impacts environnementaux, sanitaires, agricoles, économiques et sociaux de la contamination des sols et des eaux par le chlordécone, pesticide anciennement utilisé dans les bananeraies pour lutter contre le charançon de la banane. Inscrit initialement sur la période 2008-2010, ce plan a été reconduit pour la période 2011 2013 et intègre désormais un volet halieutique (« plan chlordécone II »). Le financement d’un tiers de ce plan par le PITE concerne les mesures par nature interministérielles.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Politique des territoires 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -198,7 +192,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -226,7 +219,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Politique des territoires 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -268,7 +260,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 112 -->
 
 # Impulsion et coordination de la politique d’aménagement du territoire
 
@@ -290,7 +281,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -311,7 +301,6 @@ Les enjeux d’attractivité et de compétitivité, auxquels notre pays doit ré
 Les leviers financiers d’action dont dispose la délégation interministérielle à l’aménagement du territoire et à l’attractivité régionale (DATAR) sont regroupés au sein du programme 112 «  Impulsion et coordination de la politique d’aménagement du territoire ». Ce programme vise à préparer les orientations et à mettre en œuvre les décisions du Gouvernement Il se caractérise par une forte dimension interministérielle tant dans les réflexions préparatoires que dans la nature des actions engagées. Il concourt, dans le cadre d’une vision nationale, à renforcer l’attractivité économique et la compétitivité des territoires, à assurer la cohésion et l’équilibre des territoires et enfin à favoriser leur développement durable. Dans son rôle interministériel, le délégué interministériel à l’aménagement du territoire et à l’attractivité régionale met en œuvre la politique d’aménagement du territoire décidée par le Gouvernement. Il dispose des moyens de fonctionnement et d’intervention de la DATAR et s’appuie, au plan territorial, sur l’action des préfets de région et de département, des secrétaires généraux pour les affaires régionales (SGAR) et des commissaires au développement, à l’aménagement et à la promotion des massifs pour la mise en œuvre du programme. Les préfets de région sont les responsables des budgets opérationnels de programme (BOP). La DATAR prépare l’ordre du jour et élabore, en liaison avec les autres ministères concernés, les délibérations du comité interministériel d’aménagement et de développement des territoires (CIADT) dont elle assure le secrétariat. Dans le cadre de son action interministérielle, la DATAR contribue à la définition et à la mise en œuvre des politiques contractuelles de l’État, notamment les contrats de projets, ainsi que des politiques européennes de cohésion économique, sociale et territoriale. Elle pilote et coordonne l’attribution des crédits relatifs à ces politiques en relation avec les ministères impliqués. La DATAR développe aussi un partenariat étroit avec les collectivités territoriales, en particulier avec les conseils régionaux notamment pour la définition de ses politiques contractuelles. Elle entretient des contacts réguliers avec les élus, directement ou par le biais de leurs associations représentatives. Les institutions communautaires, en particulier la Commission européenne, sont des interlocuteurs réguliers notamment pour la définition et le suivi des politiques européennes de cohésion.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire RAPPORT ANNUEL DE PERFORMANCES Programme n° 112 17 -->
 
 L’Agence française pour les investissements internationaux (AFII) contribue à renforcer l’attractivité économique de la France auprès des investisseurs étrangers tout en leur offrant un interlocuteur unique. L’AFII est un opérateur du programme dont la DATAR assure la tutelle avec le ministère de l’économie et des finances. La mise en œuvre de ses actions s’appuie également sur des partenaires territoriaux (agences régionales de développement).
 
@@ -328,7 +317,6 @@ C’est dans ce cadre que la DATAR s’est attachée en 2012, à poursuivre et �
 - La prise en compte des spécificités des territoires sensibles et du développement équilibré et durable des territoires L’attention portée aux problématiques de dimension interrégionale demeure l’une des priorités stratégiques du programme qu’il s’agisse de la montagne, du littoral ou des grands fleuves. Par ailleurs, des indicateurs territoriaux de développement durable ont été mis en ligne par l’Observatoire des territoires pour améliorer l’information en la matière. Ils rendent compte des spécificités territoriales en déclinant les thématiques et indicateurs de la stratégie nationale de développement durable. La politique de la montagne permet de favoriser, à travers les contrats de projets interrégionaux État-Régions (CPIER), le développement, l’aménagement et la protection des massifs montagneux. La DATAR prépare et assure le suivi des programmes spécifiques mis en œuvre dans chaque massif. Elle contribue également à la définition de la stratégie nationale pour la mer et le littoral et assure le secrétariat des travaux au conseil national de la Montagne.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ### 2. Renforcer l’attractivité économique et la compétitivité des territoires
 
@@ -345,7 +333,6 @@ C’est dans ce cadre que la DATAR s’est attachée en 2012, à poursuivre et �
 - L’Observatoire des territoires Organisé en réseau et animé par la DATAR, l’Observatoire des territoires constitue un lieu de synthèse et de mise en perspective d’informations produites sur les territoires par les services de l’État, les collectivités territoriales et les organismes d’études et de recherche. Le rapport de l’Observatoire, publié en mars 2012 par la DATAR, montre un creusement des écarts de richesse et de dynamisme entre les régions du Nord et de l’Est, qui pâtissent le plus de la crise économique et celles du Sud et de l’Ouest de la France, plus attractives pour les populations et les entreprises.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire RAPPORT ANNUEL DE PERFORMANCES Programme n° 112 19 -->
 
 - La démarche de prospective et d’étude de la DATAR La réflexion prospective, mission historique de la DATAR, s’inscrit dans la nécessité constamment affirmée de disposer de visions du futur suffisamment pertinentes pour proposer des orientations pour l’action publique. En ce domaine, la mise en œuvre du programme « Territoire 2040 », lancé à l’automne 2009, vise à déceler les dynamiques territoriales à l’œuvre ou en émergence, en mieux comprendre et en faire partager les enjeux, dans le but d’anticiper les futures politiques publiques à conduire. La démarche prospective « Territoires 2040 » identifie quatre enjeux :
 
@@ -368,7 +355,6 @@ C’est dans ce cadre que la DATAR s’est attachée en 2012, à poursuivre et �
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -427,7 +413,6 @@ Lecture et pertinence :
 Les bornes retenues pour la mesure du délai (dépôt de la demande et avis de la CIALA) permettent de recentrer le résultat sur une période relevant de la responsabilité de la DATAR, sous réserve de l’existence de délais incompressibles, dus à l’instruction par l’organisme chargé de l’expertise financière, les préfectures de région et les autres ministères sollicités.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 21 -->
 
 ### INDICATEUR 1.3 : Taux de projets d’investissement internationaux aboutis par une contribution significative de l’AFII rapporté aux ETP de l’AFII
 
@@ -460,7 +445,6 @@ Chaque projet abouti est coté par le directeur du bureau. Cette cotation est re
 Cet objectif correspond à la politique mise en œuvre par la DATAR pour accroître l’attractivité des territoires mais aussi pour corriger les déséquilibres de développement au sein du territoire national, en favorisant la localisation et l’émergence de projets créateurs d’emplois durables tant dans les zones les plus fragiles que dans les pôles de compétitivité. Cette politique s’appuie notamment sur le dispositif de la PAT (prime d’aménagement du territoire). Malgré une conjoncture économique difficile, les outils mis en place par la DATAR pour soutenir la compétitivité et l’attractivité des territoires restent performants. Le premier indicateur a vocation à mesurer le degré de réalisation des engagements des entreprises primées en matière de création et de maintien d’emplois. Le taux de 2012 est conforme à la prévision du PAP 2012 et en progression de 12 points par rapport à 2011. La réalisation 2012 est en hausse par rapport aux dernières années d’exécution du fait de l’impact de la complète réalisation de quelques programmations portant sur un nombre d’emplois supérieurs à 500. Le deuxième indicateur permet de mesurer la qualité du service rendu aux entreprises sollicitant la PAT à la lumière du délai de traitement de leur demande jusqu’à la décision relative à l’attribution de la prime. Le taux de 2012 est en net recul par rapport à l’année précédente (-24 points). La commission interministérielle d’aide à la localisation des activités (CIALA) a connu plusieurs vacances de poste impliquant notamment des reports de quelques mois dans l’instruction de certains dossiers. L’équipe actuelle a été constituée fin 2012 avec les recrutements d’un nouveau secrétaire général, d’un chargé de mission adjoint au secrétaire général et d’une assistante de gestion. Arrivé début 2013, le nouveau directeur chargé de l’accompagnement des mutations économiques de la Datar qui préside la CIALA, a fixé des objectifs d’amélioration dans l’instruction des dossiers pour l’année 2013.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Le troisième indicateur vise à mesurer la valeur ajoutée de l’AFII dans les projets d’investissements internationaux traités dans le cadre du Comité d’orientation et de suivi des projets (COSPE). Le taux est supérieur à la prévision. La progression de l’indicateur par rapport à 2011 résulte de facteurs liés au marché, à la stratégie opérationnelle de l’AFII et à la contrainte des moyens qui a un effet mécanique sur le ratio :
 
@@ -509,7 +493,6 @@ Commentaires techniques
 Source des données : INSEE
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 23 -->
 
 Explications sur la construction : Écart entre le taux de création de nouvelles entreprises étendue aux reprises et aux réactivations d’entreprises dans les communes métropolitaines (hors DOM) relevant des zonages AFR (aides à finalité régionale) ou ZRR (zone de revitalisation rurale) et le taux de création de nouvelles entreprises en France entière, hors DOM. Cette comparaison concerne les secteurs de l’industrie, du commerce, des services, de la construction, de la finance, des activités immobilières, des sociétés civiles et certains établissements publics. Lecture et pertinence : L’indicateur est ciblé exclusivement sur deux zonages permettant des exonérations fiscales au titre de l’aménagement du territoire. Les DOM ont été exclus du périmètre car ils sont zonés en totalité pour les AFR. Depuis 2009, l’INSEE fournit ces mêmes statistiques en y incluant tant les reprises et les réactivations d’entreprises, que de nouveaux secteurs économiques comme la construction et le secteur financier.
 
@@ -530,7 +513,6 @@ Source des données : Agence de services et de paiements (ASP) Explications sur 
 L’objectif n° 2 « Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale » vise à mesurer les effets des politiques mises en œuvre par la DATAR pour la redynamisation des territoires confrontés à des difficultés économiques ou géographiques. Il souligne l’importance que revêt la création d’emplois dans les zones fragilisées. Les résultats enregistrés confortent l’effet de levier des actions menées. Le premier indicateur vise à mesurer l’efficacité des contrats de redynamisation des sites de défense (CRSD et PLR) pour donner un nouvel élan au tissu économique concerné par ces mutations. La réalisation 2012 est conforme aux prévisions. La différence (-1 point) correspond à la prise en compte des données réelles des 5 contrats signés en 2009, dont la demande d’avenant de prolongation prévoyait ce bilan. Le taux de réalisation est de 90 % en moyenne au terme du contrat de trois ans ; ce n’est que dans le cadre de l’avenant que la cible initialement prévue dans les contrats devrait être complètement atteinte. Le taux de réalisation 2012 et sa progression par rapport à 2011 (+26 points) démontrent l’efficacité du dispositif pour la sauvegarde et la création des emplois dans ces zones économiquement éprouvées. Le deuxième indicateur vise à mettre en évidence la pertinence des zones prioritaires pour y favoriser la création d’entreprises là où le tissu économique et social est particulièrement dégradé. Le résultat de 2012 est inférieur à la prévision et en baisse par rapport aux années précédentes, illustrant les effets plus prononcés de la crise économique sur les zones fragiles. Le troisième indicateur vise à mesurer le degré de création et de maintien des emplois réalisés par les maîtres d’ouvrage d’un pôle d’excellence rural (PER). La réalisation 2012 est en très légère hausse par rapport à 2011. Le résultat de cet indicateur confirme que le développement global des PER participe à la création et au maintien des emplois dans les territoires ruraux, malgré le contexte économique difficile.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 3 : Concevoir et piloter l’action publique en matière d’aménagement du territoire
 
@@ -583,7 +565,6 @@ Lecture et pertinence :
 L’indicateur proposé permet de mesurer, à partir des outils centraux du site que sont les cartes et les fichiers de données, l’intensité et l’utilisation de celui-ci.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -594,7 +575,6 @@ Les indicateurs les plus consultés concernent principalement l’éligibilité 
 En termes de mises à jour, cette année a été marquée notamment par la mise en ligne des typologies des campagnes françaises et des espaces à enjeux spécifiques. La synthèse du 3e rapport de l’Observatoire traduite en quatre langues a également été mise en ligne sur le site. La mise en ligne du nouveau module de cartographie interactive le 29 octobre 2012 a relancé également les consultations des nouvelles fonctionnalités du site.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -637,7 +617,6 @@ En termes de mises à jour, cette année a été marquée notamment par la mise 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 27 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -672,7 +651,6 @@ En termes de mises à jour, cette année a été marquée notamment par la mise 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -690,7 +668,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 29 -->
 
 <!-- tableau id=p029-t236 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -730,7 +707,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -771,7 +747,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 31 -->
 
 <!-- tableau id=p031-t137 pages=31 -->
 - **Titre** : OUVERTURE PAR VOIE D’ATTRIBUTION DE PRODUITS
@@ -802,7 +777,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -902,20 +876,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 35 -->
 
 <!-- tableau id=p035-t137 pages=35 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (5)
@@ -967,7 +937,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1004,7 +973,6 @@ Les crédits inscrits en PLF 2012 s’élevaient à 287 090 995 € en AE et 304
 112 de 40 000 € en AE et CP en hors titre 2, au titre de la réserve parlementaire ; En LFI pour 2012, le programme 112 a ainsi été doté, hors prévision de rattachements de fonds de concours, de 282 821 299 € en AE et de 300 473 383 € en CP, dont 10 467 873 € en AE et CP pour le titre 2 et 272 353 426 € en AE et 290 005 510 en CP pour le hors titre 2.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 37 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1037,7 +1005,6 @@ SEITA et divers » pour l’abondement du compte d’affectation spéciale des p
 30 novembre 2012 portant ouverture et annulation de crédits à titre d'avance. Par conséquent, l’ensemble des annulations de crédits, tous titres confondus, a représenté un montant total de 23 522 159 € en AE et 47 190 000 € en CP. Ces annulations ont porté notamment sur l’intégralité de la réserve de précaution, ainsi que sur le budget alloué en LFI 2012 aux pôles d’excellence rurale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1084,7 +1051,6 @@ Les crédits ouverts sur le titre 2 en LFI 2012 ont évolué ainsi :
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 39 -->
 
 <!-- tableau id=p039-t149 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -1134,7 +1100,6 @@ Un seul départ définitif a été constaté pour la catégorie B, à la date du
 Neuf départs définitifs ont été constatés pour la catégorie C, dont 1 départ à la retraite, à la date moyenne du 26 juillet 2012. Le coût moyen indiciaire et indemnitaire (hors charges sociales et hors catégorie 23) des sortants est de 27 234 €.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ENTREES REALISEES EN 2012
 
@@ -1189,7 +1154,6 @@ Le nombre d’ETP présents au 31 décembre 2012 est de 138, hors agents mis à 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 41 -->
 
 En plus de ces activités, le service des ressources humaines de la DATAR prend en charge les activités de reclassement et d’aide à la recherche de nouveaux postes pour les agents en fin de contrat et en fin de détachement. Il est à noter par ailleurs que le service des ressources humaines intervient à des degrés différents dans la gestion administrative des agents. En effet, la gestion administrative des agents titulaires est effectuée partiellement par la DATAR, en liaison avec la direction des services administratifs et financiers du Premier ministre, dans la mesure où les fonctionnaires en poste à la DATAR appartiennent aux différents corps de fonctionnaires des services du Premier ministre, ou y sont accueillis en détachement. En revanche, les agents contractuels en poste à la DATAR sont gérés intégralement par le service des ressources humaines de la DATAR.
 
@@ -1236,7 +1200,6 @@ Le tableau ci-dessus, qui est renseigné en millions d'euros, ne permet pas de f
 (*) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Pour la catégorie A administratifs, la différence importante entre le coût moyen des entrées prévu et le coût moyen des entrées réalisé s'explique par la différence entre le nombre de recrutements effectués en 2012 et ceux prévus initialement au PAP pour 2012. Ce constat est également valable pour les coûts de sorties prévus et réalisés en 2012. En effet, les mouvements réalisés en 2012 ont été bien supérieurs, en nombre, aux prévisions initiales et ont concerné des personnels au coût annuel plus élevé que ceux envisagés au moment des prévisions.
 
@@ -1283,7 +1246,6 @@ Le montant de la contribution de l’employeur au compte d’affectation spécia
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 43 -->
 
 L’exécution des crédits en 2012 sur la catégorie 23 « Prestations sociales et allocations diverses » est de 194 228 € :
 
@@ -1338,7 +1300,6 @@ Les autres dépenses d’action sociale (associations de personnels, colonies et
 L’exécution constatée sur les CPER en AE est supérieure à la prévision initiale, la dotation ayant bénéficié de redéploiements internes au programme en fin de gestion. Ce niveau d’exécution permet au programme 112 d’atteindre un taux de réalisation de 60,6 % des engagements CPER à fin 2012, qui reste cependant inférieur au taux de consommation moyen de 68,4 % observé sur l’ensemble des programmes.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1459,7 +1420,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^385]: 385 092 876
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 45 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1468,7 +1428,6 @@ Le montant des restes à payer s’est élevé au 31 décembre 2012 à 589 548 5
 -137 060 685 € au titre de la prime d’aménagement du territoire (PAT), dont l’échéancier de paiement s’étend sur une période d’environ 6 ans ; - 258 331 947 € au titre des dispositifs financés sur les CPER et 141 350 709 € au titre des dispositifs du FNADT hors CPER, qui correspondent essentiellement à des projets d’investissements portés par des collectivités territoriales et des établissements publics de coopération intercommunale, dont les échéanciers de paiement s’étendent sur une durée d’environ 5 ans ; - 49 243 275 € au titre des pôles d’excellence rurale (PER), correspondant à un engagement juridique unique, constitutif d’une convention avec l’ASP, qui a vocation à être liquidée au fur et à mesure des crédits de paiement délégués à l’opérateur, pour les versements effectifs aux porteurs de projet ; - 3 561 923 € de restes à payer au titre du fonctionnement, correspondant aux marchés en cours principalement. Il convient de noter que les montants mentionnés dans les tableaux relatifs à la justification au premier euro, par action, titre ou catégorie, ont été minorés par rapport à la consommation réelle en 2012, du fait des retraits d’engagements réalisés en 2012. La consommation nette des AE comprend ainsi une minoration de 55,4 M€ au titre de ces retraits, dont 41,3 M€ pour l’action 1, 13,8 M€ pour l’action 2 et 0,3 M€ sur l’action 4.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1511,7 +1470,6 @@ La subvention allouée par la DATAR à l’Agence française pour les investisse
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 47 -->
 
 Les crédits d’intervention de cette action couvrent :
 
@@ -1530,7 +1488,6 @@ Les contrats régionaux et interrégionaux 2007/2013 sont entrés dans leur 6èm
 En 2012, 24 M€ en AE et 24,4 M€ en CP ont été utilisés pour honorer les engagements du Gouvernement décidés en CIADT ou en réunions interministérielles. Ces crédits ont été utilisés pour financer les pôles de compétitivité et les grappes d’entreprise à hauteur de 3,1 M€ en AE et 5,7 M€ en CP. 1,8 M€ en AE et 5,8 M€ en CP ont financé les contrats de développement économique, 1,8 M€ en AE et 7,2 M€ en CP ont été affectés à la couverture des autres opérations d’intérêt économique des années antérieures ou décidées lors du CIADT intervenu en 2010.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 17,3 M€ en AE et 5,7 M€ en CP ont été utilisés pour financer les contrats de restructuration des sites de défense. En 2012, la DATAR a poursuivi pour la quatrième année consécutive sa mission de coordination interministérielle en liaison avec le Ministère de la défense, les services déconcentrés de l’État concernés et le réseau des correspondants régionaux. En fin d’année 2012, 22 contrats de redynamisation des sites de défense (CRSD) et 25 plans locaux de restructuration (PLR) avaient été signés sur 25 CRSD et 33 PLR prévus sur la totalité du dispositif. Les écarts significatifs de réalisation par rapport à la prévision initiale sur les engagements du gouvernement concernent les crédits affectés aux pôles de compétitivité et aux grappes d’entreprises et les crédits prévus au titre des CRSD. Ces crédits ont été redéployés sur les CPER afin d’optimiser le niveau de réalisation des engagements de l’État Partenaires DATAR 1,1 M€ en AE et CP ont été alloués aux partenaires de la DATAR. 0,4 M€ en AE et en CP ont été consacrés au financement des organismes participant à la politique de développement économique, d’attractivité et de compétitivité du territoire. Dans le cadre de la politique de la montagne et du traitement local des problématiques spécifiques aux zones de montagne, la DATAR s’est attachée, sur le Massif central, le partenariat de MACEO. L’association MACEO concentre ses interventions sur l’animation et l’impulsion en faveur du développement du Massif central et a bénéficié à ce titre, d’un soutien financier à hauteur de 0,7 M€ en AE et en CP. ACTION n° 02 : Développement solidaire et équilibré des territoires
 
@@ -1555,7 +1512,6 @@ Les montants de consommation affichés s’élèvent à 113 M€ en AE et 124,6 
 Les montants affichés résultent d’erreurs d’imputation. Il n’y a pas eu de dépenses de fonctionnement en 2012 sur l’action 2. 1,3 M€ en AE et 2,2 M€ en CP ont été exécutés sur le titre 3 au lieu du titre 6, dont 1 M€ en AE et 1,8 M€ en CP au titre des actions menées dans le cadre des CPER au sein de l’action 2 et 0,3 M€ en AE et 0,5 M€ en CP correspondant aux crédits consommés pour couvrir les engagements du gouvernement au sein de cette même action.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1575,7 +1531,6 @@ Engagements CPER 95,6 M€ en AE ont été engagés en 2012 sur l’action 2 au 
 -11,2 M€ en AE et 5,7 M€ en CP ont permis d’accélérer le développement des services au public en zone rurale notamment par la création de Points d’accueil multiservices et la création de maisons de santé pluridisciplinaires ; - 13 M€ en CP ont financé l’opération d’intérêt national du rétablissement du caractère maritime du Mont Saint-Michel (RCM) ; - 1,7 M€ en AE et 1,6 M€ en CP ont été alloués au financement des actions relatives au numérique ; - 0,8 M€ en AE et 1,6 M€ en CP ont été mobilisés au titre des actions d’auto-développement en montagne et de la politique du littoral ; - 1,8 M€ en AE et 1,9 M€ en CP ont financé les actions transfrontalières dans les régions limitrophes ; - 8,3 M€ en AE et 4,2 M€ en CP ont été affectés sur les autres opérations décidées par le gouvernement pour financer les équipements publics des agglomérations et des métropoles ou dans le cadre du développement solidaire des territoires ; - 6,2 M€ en AE ont été transférés à l’ASP au titre des pôles d’excellence rurale. Ce versement a été financé par le décret de transfert en provenance du ministère de l'Ecologie, du Développement durable et de l'Energie (MEDDE). Les crédits votés en LFI du programme 112 pour ce dispositif (30 M€ en AE et 25 M€ en CP) n’ont pu être versés à l’ASP en raison d’un décalage des calendriers de finalisation des projets. Les écarts significatifs de réalisation par rapport à la prévision initiale sur les engagements du gouvernement concernent les crédits prévus au titre de l’expérimentation « + de services publics » et des maisons de santé pluridisciplinaires. Ces crédits ont été redéployés sur les CPER pour améliorer la réalisation des CPER.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Partenaires DATAR 4,7 M€ en AE et 4,2 M€ en CP ont été alloués aux partenaires de la DATAR pour financer des actions menées par des organismes nationaux concourant à la réalisation de programmes ou d’objectifs contribuant à l’aménagement solidaire et équilibré des territoires et de leur développement durable, dont 1,2 M€ en AE et CP pour l’association « Entreprise, Territoires et Développement (ETD). Les crédits consommés au titre de l’assistance technique (1,2 M€ en AE et CP) ont été exécutés par erreur en 2012 sur l’action 2. Il s’agit de crédits d’intervention prévus dans l’action 4 comme indiqué par le PAP 2012. ACTION n° 04 : Instruments de pilotage et d’étude
 
@@ -1601,7 +1556,6 @@ La consommation de la masse salariale réalisée sur l’action 04 recouvre les 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 51 -->
 
 Les dépenses de fonctionnement et les crédits affectés aux études et évaluations s’élèvent à 9,1 M€ en AE 8,5 M€ en CP. 5,1 M€ en AE et CP ont été consommés en fonctionnement courant, dont 4,6 M€ en AE et CP pour les dépenses de fonctionnement de l’administration centrale et 0,5 M€ en AE et CP pour les dépenses de fonctionnement des commissariats de massif. 4 M€ en AE et 3,4 M€ en CP ont financé les études et évaluations menées par le programme 112, dont 2,5 M€ en AE et 2,2 M€ en CP pour les études menées par la DATAR en administration centrale et 1,5 M€ en AE et 1,2 M€ en CP pour les études et évaluations menées par les BOP régionaux. Les montants exécutés par les BOP régionaux intègrent les crédits imputés par erreur en tant que SCSP et les crédits imputés par erreur sur le Titre 6 de l’action 4.
 
@@ -1628,7 +1582,6 @@ Les dépenses d’investissements ont été effectuées par l’administration c
 4,7 M€ en AE et 1,3 M€ en CP ont été exécutés par erreur sur les BOP régionaux. Ces crédits ont été consommés dans le cadre des crédits affectés aux CPER et à la couverture des engagements du gouvernement au sein de l’action 2. 0,6 M€ en AE et 0,3 M€ en CP ont été imputés à tort sur le Titre 6 par les BOP régionaux. Ces crédits ont été consommés pour mener des études et des évaluations. Les crédits consommés au titre de l’assistance technique ont été exécutés par erreur en 2012 sur l’action 2. Il s’agit de crédits d’intervention prévus dans l’action 4 comme indiqué par le PAP 2012. Ces crédits s’élèvent à 1,2 M€ en AE et CP et ont permis d’assurer la contrepartie nationale de l’assistance technique des programmes européens. Ils ont été versés aux partenaires en charge de la gestion des programmes de coopération européenne.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OPÉRATEURS PLR 2012 -->
 
 ## OPÉRATEURS
 
@@ -1659,7 +1612,6 @@ Les crédits versés à partir du programme 112 sur la catégorie 32 « Subventi
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2012 fait référence aux plafonds votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificative 2012. (4) Selon les informations fournies dans le RAP du programme chef de file
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire OPÉRATEURS Programme n° 112 53 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1690,7 +1642,6 @@ L’AFII est un EPIC créé par la loi sur les nouvelles régulations économiqu
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p054-t137 pages=54 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1704,7 +1655,6 @@ L’AFII est un EPIC créé par la loi sur les nouvelles régulations économiqu
 (1) Pour la « Prévision 2012 », il s’agit du plafond des autorisations d’emplois prévues en LFI 2012. (2) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur ( 134 Développement des entreprises et de l’emploi  ).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire ANALYSE DES COÛTS Programme n° 112 55 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1719,7 +1669,6 @@ Note explicative L’analyse des coûts présente les dépenses et les coûts co
 Ce schéma représente les liens entre les actions du programme et avec des actions d’autres programmes.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p056-t194 pages=56 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1755,7 +1704,6 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 Les crédits de l’action 4 « Instruments de pilotage et d’étude » sont ventilés dans les deux autres actions du programme à l’exception des crédits d’études et d’évaluation. Il s’agit de crédits de fonctionnement répartis au prorata des 163 agents (effectifs physiques sous plafond d’emplois et mises à disposition) qui étaient en fonction à la DATAR en 2012. La masse salariale (9,38 M€) figurant sur l’action 4 « Instruments de pilotage et d’étude » a été répartie sur les 3 actions du programme en fonction du temps passé par les 132 ETPT consommés en 2012 sous le plafond d’emplois de la DATAR, sur les différents postes liés à ces actions. L’écart observé sur l’action 1 « Attractivité économique et compétitivité des territoires » et sur l’action 2 « Développement solidaire et équilibré des territoires », entre le réalisé et le prévisionnel 2012 est explicité dans la justification au premier euro du présent document. Sur l’action 4 « Instruments de pilotage et d’étude », l’écart provient essentiellement d’erreurs d’imputations, les crédits d’assistance technique par exemple étant budgétés sur l’action 4 dans le PAP 2012 et exécutés en gestion 2012 sur l’action 2.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2012 Impulsion et coordination de la politique d’aménagement du territoire ANALYSE DES COÛTS Programme n° 112 57 -->
 
 <!-- tableau id=p057-t156 pages=57 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -1807,7 +1755,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PROGRAMME 162 -->
 
 # Interventions territoriales de l’État
 
@@ -1827,7 +1774,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Interventions territoriales de l’État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1844,7 +1790,6 @@ Le programme des interventions territoriales de l’État (PITE) est un outil bu
 - L’action 4 met en œuvre le « Programme exceptionnel d'investissements (PEI) en faveur de la Corse » qui vise à combler les retards de développement de l'île par une mise à niveau de ses équipements publics structurants. Après un ralentissement du rythme de programmation entre mi 2010 et mi 2011 suite à une redéfinition des priorités par la Collectivité territoriale de Corse (principal maître d’ouvrage), le retard de programmation a pu être rattrapé en 2012, comme en témoigne la consommation des autorisations d’engagement. L’année 2012 a également été caractérisée par la définition des grandes orientations pour la dernière convention d’application du PEI (période allant de 2014 à 2016), pour laquelle les priorités ayant trait à l’eau (eau potable, assainissement), à l’élimination des déchets et à la formation professionnelle ont été réaffirmées. La définition de ces orientations a été l’occasion de dresser un bilan de la convention en cours et de renforcer les outils d’évaluation de la mise en œuvre de ce programme d’investissement.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 162 Interventions territoriales de l’État 61 -->
 
 - L'action 6 « Plan d'action gouvernemental pour le Marais poitevin » entend préserver ce patrimoine naturel en combinant la mise en œuvre d’un site « Natura 2000 » et d’une opération « Grand site de France », la reconquête du label de parc naturel régional (PNR) et le respect de la directive cadre sur l’eau. L’obtention en 2010 du label « Grand site de France » constitue l’une des réussites de ce plan. L’année 2012 a été marquée par la montée en puissance de l’Établissement public pour la gestion de l’eau et de la biodiversité du Marais poitevin, créé fin 2011, qui sera amené progressivement à prendre en charge les actions du plan Marais poitevin.
 
@@ -1871,7 +1816,6 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 ### INDICATEUR 4.2 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1918,7 +1862,6 @@ Source des données : Agence régionale de santé
 L’objectif de l’action 2 « Eau et agriculture en Bretagne » est d’améliorer la qualité de l'eau en Bretagne en incitant les agriculteurs et les autres acteurs économiques à réduire l’impact négatif de leurs activités sur l’environnement afin de respecter les normes nationales et européennes. Cet objectif est assorti de deux indicateurs relatifs au taux de nitrates dans l’eau, l’un portant sur les stations de mesure de l’ensemble de la Bretagne, l’autre s’attachant à mesurer la conformité des prises d’eau concernées par l’ex-contentieux européen au titre de la directive « nitrates ». Pour ces deux indicateurs, l’impact des évolutions des pratiques agricoles sur la qualité de l’eau ne peut être apprécié qu’en analysant les résultats obtenus en termes de tendance, sur longue période. La variation annuelle des indicateurs n’est en effet pas significative compte tenu de leur sensibilité aux conditions hydrologiques et météorologiques.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 63 -->
 
 #### Indicateur 1.1
 
@@ -1959,7 +1902,6 @@ Linéaire (% Stations >50)
 Le pourcentage des prises d’eau concernées par l’ex-contentieux européen conformes au sens de la directive 75-440-CEE est en constante amélioration et atteint désormais l’objectif fixé de conformité de 100 % des points de captage. Ce résultat montre les effets de la politique mise en place et soutenue par le programme. Ce pourcentage était en effet de 55 % en 2008. La dernière prise d’eau sur les 11 concernées par le contentieux européen non conforme en 2011 l’est devenue en 2012, alors que les autres points de captage restent structurellement en-dessous du seuil maximum de concentration en nitrates de 50mg/l. Il convient de rappeler qu’en juin 2010, la Commission européenne a accueilli favorablement les mesures prises par la France pour se conformer aux obligations européennes en ce qui concerne la pollution par les nitrates de sources d’eau potable. La Commission européenne a, de ce fait, suspendu la procédure en infraction contre la France pour violation des règles relatives à la qualité des eaux de surface utilisées pour produire de l’eau potable. Cette annonce traduit une véritable réussite du plan mis en œuvre par le programme. Les prises d’eau restent néanmoins sous la surveillance étroite de la Commission européenne et la France est astreinte à lui fournir régulièrement un bilan complet.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### Pourcentage de prises d'eau conformes (11 prises d'eau concernées)
 
@@ -2023,7 +1965,6 @@ Source des données : Préfecture de Corse.
 Le taux moyen d’avancement des projets lancés il y a trois ans (dont l’accusé de réception de dossier complet a été délivré par le Préfet de Corse entre le 1er janvier 2009 et le 31 décembre 2009) atteint seulement 36,73 % au 31 décembre 2012.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 65 -->
 
 <!-- tableau id=p065-t139 pages=65 -->
 - **Titre** : L’examen des 25 projets concernés fait apparaître les taux de réalisation par mesure suivants :
@@ -2074,7 +2015,6 @@ Source de données : En particulier, la construction du centre de conservation p
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 D’une manière générale, les opérations relatives au volet « Transports » sont marquées par une complexité particulière, à la fois sur le plan foncier, sur le plan de la passation et de l’exécution de marché public ou de la capacité pour le tissu économique local à répondre à la commande publique, notamment en territoire insulaire. Compte tenu du rythme de paiement constaté pour les opérations en cours de réalisation, la dotation en CP relative à cette mesure a ainsi été revue à la baisse dès 2012 (de 40 à 33 M€), ainsi que pour les années 2013 à 2015 (de 40 à 25 M€). Ainsi, hormis les opérations relevant de la mesure « Transports », le taux de réalisation des opérations engagées il y a 3 ans dépasse 47 %. Concernant les projets lancés il y a 3 ans ou plus, le taux de réalisation atteint 77,8 % au 31 décembre 2012, soit un taux supérieur de 2,8 points à la prévision et de 3,8 points à l’année 2011. Pour chaque année de dépôt du dossier complet, les taux d’avancement (consommation en CP) constatés au 31 décembre 2012 sont les suivants :
 
@@ -2102,7 +2042,6 @@ Commentaires techniques
 Sous-indicateur 1 : Mode de calcul : surfaces déclarées en prairies permanentes et prairies temporaires (mise en prairie dans le cadre de l’assolement, généralement pour une durée de 2 à 3 ans). Source des données : déclaration annuelle de surfaces dans le cadre de la gestion de la politique agricole commune (PAC) dans le périmètre du Marais poitevin y compris les prés salés et les îlots calcaires insérés dans la zone humide. Les données issues de la PAC, qui n’intègrent pas les surfaces n’ayant pas de vocation agricole, sont les seules qui puissent être suivies annuellement car l’utilisation d’une méthode de calcul consistant en des photographies aériennes par télédétection, plus exhaustive, est trop lourde. * Le RAP 2011 présentait une valeur provisoire estimative de cet indicateur (35 250). A l’occasion du RAP 2012, une valeur définitive peut être renseignée pour l’année 2011 (35 100). ** Compte tenu des délais de collecte des données, seule une estimation peut être fournie concernant l’année 2012. Elle est fixée à 35 100 ha, considérant qu’un maintien de la surface en prairies est attendu. Sous-indicateur 2 : Ce sous-indicateur permet de mesurer l’efficacité des contrats proposés aux agriculteurs en rendant compte de la proportion d’entre eux qui s’engagent dans des démarches volontaires de protection des prairies par le biais de mesures agro-environnementales. Il mesure également la pertinence des mesures proposées.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 67 -->
 
 Mode de calcul :
 
@@ -2121,7 +2060,6 @@ Pour l’année 2011, une estimation de la réalisation avait été faite à 35 
 L’indicateur « Protection des prairies par le biais d’une contractualisation » est proposé depuis 2009. Il permet de mesurer le taux de prairies protégées grâce aux contrats proposés aux agriculteurs. Le résultat est obtenu à partir du nombre de dossiers de versement de mesures agro-environnementales déposés par les exploitants agricoles et instruits par les directions départementales des territoires. A ce jour, les directions départementales des territoires n’ont pas instruit la totalité des dossiers déposés en 2012. Par conséquent, il n’est pas possible d’afficher une valeur définitive pour cet indicateur, mais uniquement une estimation fondée sur l’hypothèse d’une stabilisation par rapport à l’année 2011, compte tenu du contexte et de premiers éléments similaires. Concernant l’année 2011, 25 100 ha ont été contractualisés pour 27 805 possible, soit 90,27 %, ce qui est cohérent avec l’estimation donnée pour 2012. Compte tenu des cours élevés des matières premières agricoles, et notamment des céréales, le maintien du taux de contractualisation à plus de 90 % constitue un objectif ambitieux, la cible fixée à 95 % apparaissant difficilement atteignable dans ce contexte.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 4 : Réduire l’exposition des populations de Martinique et de Guadeloupe au chlordécone
 
@@ -2177,7 +2115,6 @@ Le choix a été fait de ne s’appuyer que sur les résultats des plans de surv
 En effet, les plans de contrôle sont liés à une suspicion de contamination et ont vocation à être dirigés en premier lieu sur les produits ou pratiques présentant un risque de contamination avéré. L’augmentation du taux de non-conformité dans le cadre des plans de contrôle peut donc signifier à la fois un non respect des mesures de prévention et/ou une bonne efficacité et un bon ciblage des plans de contrôle. Un indicateur fondé sur ce taux donnerait une appréciation biaisée de l’exposition des populations.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 69 -->
 
 A l’inverse, les plans de surveillance, pris en compte ici, s’attachent à l’ensemble des denrées alimentaires produites ou mises sur le marché. Ils peuvent cependant être orientés sur une région susceptible de produire des aliments contaminés, les plans de surveillance ayant aussi pour objectif d’identifier les facteurs de risque de contamination et les mesures de prévention adaptées. Une baisse du taux de non-conformité traduira donc a priori une diminution du risque de mise sur le marché d’aliments fortement contributeurs de l’exposition des populations, ce qui correspond à l’objectif de l’action.
 
@@ -2198,7 +2135,6 @@ En Martinique, la phase d’enquête s’est terminée fin 2010. En Guadeloupe, 
 Le taux de réalisation progresse à nouveau à un rythme soutenu entre 2011 et 2012 (+13 points). Il n’atteint pas encore 100 % en raison du délai d’obtention des résultats d’analyse et ainsi du délai qui s’écoule entre les enquêtes et les retours foyer des conseillers Jafa. Ceux-ci peuvent également se heurter à des refus de certains foyers de bénéficier d’un accompagnement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 En outre, l’accompagnement a été étendu à l’ensemble des foyers dont les légumes risquent de dépasser les valeurs limites de résidus admissibles réglementairement (20 μg/kg), et non ceux dont les légumes risquaient de dépasser la valeur de 50 μg/kg, considérée comme le niveau au-delà duquel une consommation importante peut conduire à une surexposition à la chlordécone. Cette extension de la prise en charge des foyers fait ainsi passer leur nombre de 732 (potentiellement exposés à des légumes dépassant 50 μg/kg) à 1 146 (potentiellement exposés à des légumes dépassant 20 μg/kg).
 
@@ -2213,7 +2149,6 @@ Concernant les denrées animales d’origine terrestre, les analyses réalisées
 Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveillance des denrées alimentaires n’ont pas mis en évidence de dépassement des limites maximales résiduelles. En Martinique, 250 prélèvements de surveillance ont été réalisés à l’abattoir en 2012. Ils montrent une conformité à 98 % des carcasses, 12 % présentant néanmoins une contamination, tout en restant inférieure à la limite maximale résiduelle.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 162 Interventions territoriales de l’État 71 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2260,7 +2195,6 @@ Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveill
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2299,7 +2233,6 @@ Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveill
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 162 Interventions territoriales de l’État 73 -->
 
 <!-- tableau id=p073-t236 pages=73 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2334,7 +2267,6 @@ Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveill
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2381,7 +2313,6 @@ Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveill
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 162 Interventions territoriales de l’État 75 -->
 
 <!-- tableau id=p075-t162 pages=75 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -2400,7 +2331,6 @@ Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveill
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2451,7 +2381,6 @@ Le programme a enfin été impacté par deux annulations de crédits en gestion 
 - Décret n° 2012-1333 du 30 novembre 2012 portant ouverture et annulation de crédits à titre d'avance : 3 080 017 € en AE et 2 370 604 € en CP ont été annulés.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 77 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -2492,7 +2421,6 @@ Dans le cadre de la signature des CPER 2000-2006 et 2007-2013, le programme 162 
 (*) Les CP sur engagements à couvrir après 2013 présentés ici sont réduits des désengagements attendus dans le cadre du programme de maîtrise des pollutions d’origine agricole (PMPOA), évalués à ce jour à 556 669€ (sur un montant total de 5 M€) prévus sur la génération 2007-2013.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2613,7 +2541,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^179]: 179 245 851
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 79 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2648,7 +2575,6 @@ Ainsi, sur les 261 M€ de restes à payer constatés au 31 décembre 2012, 150 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2675,7 +2601,6 @@ Ainsi, sur les 261 M€ de restes à payer constatés au 31 décembre 2012, 150 
 Après correction des erreurs d’imputation, les dépenses de fonctionnement s’élèvent, en 2012, à 1 175 253 € en AE et 998 013 € en CP. Les crédits de fonctionnement courant de l’action 2 du PITE visent à donner aux services intervenant dans les domaines de la police de l’eau, des installations classées, de la pêche et de la préservation de l’environnement, des moyens pour mieux connaître les enjeux, pour renforcer leurs interventions et enfin pour évaluer l’efficacité de leur action. Les dépenses de fonctionnement sont engagées au titre des axes 2 et 3 mais également, depuis 2010, de l’axe 5 pour une part minoritaire dépenses du plan algues vertes. AXE 2 : Mesurer l’évolution de la situation environnementale des milieux et faire appliquer des solutions collectives par l’action réglementaire (873 351 € en AE et 827 559 € en CP) Il s’est agi de renforcer les moyens d’action des directions départementales interministérielles dans le cadre de leur action réglementaire, pour 709 005 € en AE et 663 213 € en CP, et de conduire des études visant à améliorer la connaissance du milieu, pour 164 346 € en AE et en CP. Renforcement des contrôles au titre de la directive nitrate et de la réglementation des installations classées au titre de la protection de l’environnement - ICPE (prise en charge des frais de fonctionnement) Malgré la décision de la Commission européenne d’abandonner la procédure contentieuse à l’encontre de la France en 2010 au titre de la directive « eaux brutes », la pression des contrôles est maintenue dans les 15 bassins versants concernés par le contentieux. Au sein des territoires relevant du plan algues vertes, la pression de contrôles est également maintenue au rythme de la moitié des installations classées et d’environ 15 % des élevages hors ICPE chaque année, soit plus de 1 000 contrôles. Enfin, les contrôles ont été augmentés au sein des bassins versants identifiés par les dispositions du schéma départemental d’aménagement et de gestion des eaux relatives a l'eutrophisation des plans d'eau. L'ensemble représente plus de 3000 contrôles chaque année.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 81 -->
 
 Renforcement de la police de l’eau Les crédits de fonctionnement ont financé l’instruction des dossiers dans le cadre des contrôles des opérations soumises à la réglementation police de l’eau. Ces crédits ont également permis de couvrir les frais de fonctionnement pour le suivi de la qualité des eaux estuariennes dans le cadre du réseau des estuaires. La qualité des eaux de 28 estuaires est ainsi suivie. Financement d’actions régionales réalisées par la direction régionale de l’environnement, de l’aménagement et du logement (DREAL) Il s’est agi d’assurer la maintenance des bases de données et des sites d’hébergement régionaux permettant la diffusion de la connaissance et la valorisation des données sur la qualité de l’eau. AXE 3 : Améliorer l’évaluation des résultats, développer le retour d’expérience et amplifier la gestion prospective et le pilotage à long terme (48 030 € en AE et 36 683 € en CP) Étude et suivi santé environnement (Agences régionales de santé) Le montant global de 21 500 € a été engagé et consommé, conformément au montant prévisionnel, au profit du projet portant sur l’exposition aux gaz issus de dépôts putréfiants en zone de vasières dans les Côtes d’Armor. Ce projet vise notamment à répondre aux objectifs suivants :
 
@@ -2690,7 +2615,6 @@ Renforcement de la police de l’eau Les crédits de fonctionnement ont financé
 Pour une part minoritaire, le plan de lutte contre les algues vertes comprend des dépenses de fonctionnement, réparties entre les deux mesures suivantes : Aide à la coordination générale et à l’animation collective En complément des diagnostics individuels, des actions d’animation collective sont assurées par les porteurs de projets de territoires, les structures animatrices des bassins versants ou par des structures spécialisées sur certains sujets. Il s’agit de diffuser les connaissances sur les bonnes pratiques agronomiques en fonction des modes d’exploitations. Cette animation collective recouvre également les thématiques du foncier et de la valorisation des produits. Les montants engagés et payés en 2012 sont de 71 260 € en AE et 35 632 € en CP pour la Lieue de grève et de 168 945 € en AE et 84 472 € en CP pour la baie de Saint-Brieuc. Action de communication En plus de la campagne de communication sur les risques sanitaires liés aux algues vertes financée par l’Agence régionale de santé (cf. axe 2), des supports de communication ont été établis et financés pour un montant de 13 667 € en AE et CP afin d’expliquer le plan de communication algues vertes lors des signatures des chartes territoriales.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p082-t150 pages=82 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2721,7 +2645,6 @@ Après correction des erreurs d’imputation, le montant des dépenses d’inter
 - mettre en œuvre un plan spécifique de lutte contre les algues vertes en Bretagne au sein des 8 baies identifiées (axe 5). AXE 1 : Inciter les agriculteurs et les autres acteurs à supprimer les atteintes à l’environnement en vue d’atteindre les objectifs fixés par la directive cadre européenne sur l’eau (DCE) sur l’ensemble des bassins versants (971 158 € en AE et 2 878 492 € en CP) Recherche-développement et transfert de technologie Les mesures financées visent à encourager le changement de techniques agricoles mais aussi de certains systèmes de production. Ces changements ont, du moins dans un premier temps, des conséquences sur l’équilibre économique des exploitations et nécessitent un accompagnement, y compris par la mise au point et l’expérimentation de nouvelles techniques. Elles ont fait l’objet d’engagements pour 123 785 € et de paiements pour 63 492 €, en particulier pour conduire les actions d’évaluation du programme « Breizh Bocage » de réhabilitation du bocage mis en œuvre dans le cadre du contrat de projets État-Région depuis plusieurs années, une étude sur la modélisation de trois scénarios d’évolution de la qualité de l’eau à l’horizon 2015 et 2027, pour chaque baie algues vertes, ou encore une expérimentation du ramassage des algues vertes dans le rideau marin.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 83 -->
 
 Encouragement aux initiatives et aux associations Il s’agit d’un engagement pluriannuel et contractuel par tranche annuelle de 90 000 € en AE et CP au bénéfice de l’association « Eaux et Rivières de Bretagne ». Ces crédits financent des projets (pédagogie, animations) au service de la reconquête de la qualité de l’eau. Mesures agroenvironnementales (MAE) dans les bassins versants Agricole Les crédits du PITE sont contractualisés dans le cadre du grand projet 5 du CPER Bretagne (10 M€ de 2007 à 2013) aux côtés des autres financeurs (conseil régional, agence de l’eau Loire Bretagne et Etat). Ces MAE peuvent également bénéficier de financements européens à travers le programme FEADER. Lors de la campagne 2011, les MAE territorialisées sur l’enjeu eau ont connu un moindre succès par rapport aux campagnes précédentes. Il a donc été décidé pour 2012 de relancer la dynamique par un nouvel appel à projets. Cependant, comme en 2011, pour différentes raisons dont la bonne conjoncture céréalière, les dépôts de dossiers se sont avérés en retrait des objectifs. La programmation du PITE a donc été mobilisée sur le financement des mesures agroenvironnementales territorialisées avec un enjeu lié à la qualité de l’eau pour 757 373 € en AE et 2 725 000 € en CP en couverture des engagements contractés les années précédentes. AXE 4 : Mettre en œuvre le « Plan d’urgence nitrates » sur les neufs bassins versants faisant l’objet du contentieux européen au titre de la qualité de l’eau brute (926 898 € en CP) Cet axe n’entraine désormais de paiements que pour les opérations de fermeture des points de captage. Le coût global des travaux nécessaires à la fermeture des 4 captages (engagement de la France dans le cadre du contentieux) s’est élevé à près de 30 M€ dont plus de 13 M€ financés par le PITE. Les coûts les plus élevés concernent le captage de l’Horn dans le Finistère (10,3 M€ de subvention Etat). Les travaux d’adaptation de l’usine de traitement de l’eau, travaux qui ont pris du retard en 2009 suite à un marché infructueux, sont désormais terminés et ont été soldés en 2012, seuls 926 898 € en CP ont donc été versés.
 
@@ -2742,7 +2665,6 @@ Le plan algues vertes s’articule autour de deux volets complémentaires :
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Le coût global du ramassage et du transport s’est élevé à 1 283 000 €. Il constitue pour la grande majorité des communes un effort financier très important, difficile à supporter sans le soutien de l’État. Il a été décidé de reconduire en 2012 les modalités adoptées en 2011 c’est à dire l’indemnisation de l’ensemble des communes avec un taux de 50 %, majoré à 80 % lorsque le revenu financier par habitant de la commune est inférieur à la moyenne départementale et si le volume ramassé est supérieur à 500 m3. Volet préventif : Analyse de reliquats d’azote 323 528 € en AE et 282 789 € en CP ont été mobilisés pour ce volet du plan algues vertes. Le plan algues vertes prévoit la mise en place de campagnes annuelles d’analyses de reliquats d’azote sous les cultures des exploitants agricoles sur l’ensemble des baies. En 2011, cette mesure a été mise en œuvre sur cinq baies : Baie de St Brieuc, de Lieue de Grève, de Douarnenez, de Concarneau et Anse de Locquirec  et a concerné 2 000 exploitations agricoles. Les marchés correspondants ont été soldés en 2012. En 2012, la mesure a été étendue à 2 nouvelles baies : Baie de Guisseny et de la Fresnaye et a concerné au total plus de 2 350 exploitations. Sa mise en œuvre s’est concrétisée par un marché pour les prélèvements de sols et les analyses, une convention avec l’Agence de services et de paiement (ASP) pour la sélection des parcelles à prélever et le contrôle de la qualité des prélèvements ainsi qu’une  convention avec la Chambre régionale d’agriculture de Bretagne (CRAB) pour la sélection et le suivi de parcelles de référence ainsi que pour la modélisation et l’interprétation des résultats. Volet préventif : Déploiement des dispositifs agricoles dans le cadre des projets de territoire Au total, ce volet a mobilisé en 2012 : 7 353 123 € en AE et 3 323 450 € en CP. Le plan de lutte contre les algues vertes prévoit la mise en œuvre de projets de territoire dans les 8 baies concernées avant fin 2012. Le processus d’élaboration est à la fois lourd et innovant puisqu’il consiste à mettre en place des projets de territoire concertés avec les acteurs locaux et les financeurs, scientifiquement solides et élaborés à partir d’une boite à outils (panel des aides publiques notifiées à l’Union européenne). Avancée globale des projets de territoire Depuis la signature des chartes des deux baies pilotes (Lieue de Grève en septembre 2011 et Saint-Brieuc en octobre 2011), 5 autres des territoires jugés prioritaires dans le cadre du plan gouvernemental de lutte contre les algues vertes ont fait l’objet en 2012 d’une validation de leur charte de territoire par le Comité de pilotage régional. Les sept projets reposent sur une adhésion collective forte des agriculteurs. Sur les deux territoires pilotes, un peu plus d’un an après la signature de leur charte de territoire, la mise en œuvre des projets est encourageante. Elle sera poursuivie et intensifiée en 2013. Plusieurs dispositifs d’aide sont mobilisés dans le cadre de ces projets territoriaux Plusieurs dispositifs d'aide ont commencé à être mis en œuvre en 2012 sur les deux baies pilotes et sur la baie de Concarneau. L'accompagnement individuel des exploitations agricoles a notamment commencé. L’ensemble des dispositifs pourra être mobilisé en 2013 et sur toutes les baies. Une montée en puissance des engagements et des paiements est donc attendue. 1. Mesures agroenvironnementales (MAE) : dispositif en faveur des systèmes fourragers polycuture-élevage économes en intrants (SFEI) et dispositif des MAE territorialisées sur l'enjeu eau (MAET-eau) Ces mesures visent à développer des pratiques plus respectueuses de l’environnement, spécifiquement dans les baies à algues vertes. Pour la campagne 2012, ce sont 570 000 € qui ont été programmés sur les MAE territorialisées de l’enjeu eau des baies à algues vertes ayant signées une charte de territoire.
 
@@ -2751,7 +2673,6 @@ Le coût global du ramassage et du transport s’est élevé à 1 283 000 €. I
 Cette mesure permet de subventionner des investissements matériels dans le cadre d’une diversification ou d’une modification du système de production. Sa mise en œuvre dans les baies concernées est relative à une extension du mode de production « herbager » chez les éleveurs de bovins principalement. Le matériel éligible permet ainsi le développement des surfaces en herbes, de sa culture à son utilisation. D’autres matériels sont rendus éligibles, pour développer la culture de la betterave par exemple.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 85 -->
 
 #### 3. Aide à la réalisation des diagnostics individuels dans les exploitations
 
@@ -2788,7 +2709,6 @@ Cette mesure permet de subventionner des études concernant de nouvelles perspec
 Les crédits consacrés au programme exceptionnel d’investissements en faveur de la Corse (PEI) devaient représenter en 2012, compte tenu des mesures de régulation budgétaire et des lois de finances rectificatives, une dotation nette de 26 432 264 € en AE et de 16 569 370 € en CP. A ce montant devait s’ajouter la contribution financière de l’Agence pour le financement des infrastructures de transport de France (AFITF), rattachée au programme par fonds de concours, pour un montant prévu de 30 000 000 € en AE et 40 000 000 € en CP. Il était également prévu que 20 000 000 € de CP provenant de reports de crédits du fonds de concours AFITF non consommés en 2012 viennent abonder les crédits consacrés à cette action. Seuls les CP versés par l’AFITF par voie de fonds de concours ont été réduits à 33 000 000 € contre 40 000 000 € prévus initialement, compte tenu du report important de crédits sans emploi fin 2011.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 La consommation des crédits ouverts représente, pour cette action, 100 % des crédits disponibles. Concernant les crédits rattachés au programme par fonds de concours, la consommation s’élève à 97,6 % des AE et 35,22 % des CP disponibles (reports de CP ouverts en 2011 restés sans emploi inclus), soit un montant de 727 290 € en AE et 34 334 199 € en CP sans emploi fin 2012.
 
@@ -2828,7 +2748,6 @@ La consommation des crédits en AE et CP est présentée ici corrigée des erreu
 Sur l’axe 1 du PEI, les crédits d’intervention ont été engagés en 2012 sur des projets d’eau potable et de lutte contre les inondations. Les crédits de paiement ont été consommés essentiellement sur les sous mesures « Eau brute » et « Eau potable ». La part de la sous-mesure « Assainissement » relevant du PEI est désormais financée directement par l’Office national de l’eau et des milieux aquatiques (ONEMA), il n’y a donc plus d’engagements de crédits du programme 162 sur cette sous-mesure.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 87 -->
 
 Les principales opérations engagées en 2012 sur cet axe ont concerné :
 
@@ -2891,7 +2810,6 @@ Les principales opérations engagées en 2012 sur cet axe ont concerné :
 - RD 81 Aménagement de la traversée de Sagone : 2 471 000 € - RD 81 - Aménagement entre les PK 123.820 et 140.970 : 4 264 400 € - RD n° 859 - Aménagement de la traversée de Figari : 2 331 000 € - RD 420 - Aménagement de la traversée de Petreto : 2 485 000 € - RD 13 - Aménagement de l'Allée des Padule et raccordement à la RD 63 : 1 801 800 € - RD 420 - Mise en sécurité et réfection de la voirie jusqu'au col de Saint Eustache : 2 436 000 €
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - La mise à niveau des infrastructures du port de commerce de Porto-Vecchio : 6 000 000 € ;
 
@@ -2970,7 +2888,6 @@ Borgo (Association nationale pour la formation professionnelle des adultes) : 1 
 - Les travaux de réhabilitation des chapelles à fresques (3e tranche) (Collectivité Territoriale de Corse) : 320 822 €.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 89 -->
 
 Les principaux mandatements intervenus en 2012 sur cet axe ont concerné :
 
@@ -3023,7 +2940,6 @@ Dans le cadre de cet axe du plan Marais poitevin, l’EPMP :
 - améliore l’état quantitatif des masses d’eau en assurant si besoin la maîtrise d’ouvrage de certains aménagements tels que les retenues de substitution. Au total, 1 107 953 € ont été engagés par l’EPMP au titre de cet axe.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### AXE 3 : Préserver les milieux naturels et la biodiversité – Natura 2000
 
@@ -3055,7 +2971,6 @@ La consommation réelle, après correction des erreurs d’imputation, s’élè
 En marge des nouvelles mesures mises en œuvre par l’Établissement public pour la gestion de l’eau et la biodiversité du Marais poitevin, cet axe a fait l’objet, en 2012, de paiements d’opérations engagées précédemment par les services de l’État, pour un montant de 363 890 € en CP. Il s’agit essentiellement du paiement de travaux de restauration des portes à la mer, de la rénovation du barrage de Marans, d’entretien ou de rénovation des canaux du Marais poitevin.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 91 -->
 
 ### AXE 2 : Favoriser une agriculture conforme aux enjeux environnementaux du marais : 2 342 028 € en AE et 2 941 323 € en CP
 
@@ -3070,7 +2985,6 @@ En complément des engagements de l’EPMP, 273 956 € en AE et en CP ont été
 Le fait majeur en lien avec ces actions est la signature d’une nouvelle convention de 2 ans entre l’Etat, le parc interrégional du Marais poitevin et les collectivités (Conseil général et Conseil régional) pour accompagner financièrement la mise en œuvre de l’opération « Grand Site de France ». Le programme 162 PITE sera  mobilisé à hauteur de 300 000 € pour permettre la finalisation de la reconquête paysagère du site classé du Marais poitevin reconnu « Grand Site de France ». 108 193 € en AE et 100 726 € en CP ont d’ores et déjà été consacrés à cette opération en 2012. Par ailleurs, dans le cadre du schéma national véloroutes et voies vertes, deux des itinéraires retenus traversent le Marais poitevin. Ce programme doit développer le tourisme et ainsi diversifier les potentiels économiques du territoire. Cette diversification par le développement touristique s’inscrit pleinement dans le cadre du plan d’action Marais poitevin. Le PITE a été mobilisé pour la création de pistes cyclables complémentaires au financement du franchissement de la Sèvre au pont du Brault en 2011, le long de la Sèvre, pour relier l’agglomération de Niort au site classé du Marais mouillé. Au total, 207 437 en AE et 153 873 en CP ont été consacrés à ce titre au développement durable du territoire et du patrimoine du Marais.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p092-t147 pages=92 -->
 - **Titre** : ACTION n° 08 : Plan chlordécone en Martinique et en Guadeloupe
@@ -3109,7 +3023,6 @@ Au sein de ce programme, les dépenses de fonctionnement ont concerné la réali
 Le laboratoire du SCL de Jarry a analysé 608 échantillons pour le compte des DIECCTE de Guadeloupe et de Martinique en 2012, ainsi que 95 analyses pour le compte de la DAAF de Guadeloupe, et 4 analyses pour le compte d’un groupement de producteurs. Ces analyses sont notamment nécessaires à la mise en œuvre des plans de contrôle et de surveillance des denrées alimentaires produites ou mises sur le marché.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 93 -->
 
 Renforcement de la surveillance des denrées alimentaires consommées ou mises sur le marché en Martinique et en Guadeloupe : 710 612 € en AE et 731 155 € en CP.
 
@@ -3142,7 +3055,6 @@ Ce montant, versé aux ARS, permet la mise en œuvre du programme de protection 
 Les dépenses d’investissement concernent en 2012 l’acquisition d’équipements pour la réalisation des contrôles des denrées alimentaires, pour 30 300 € en AE et 44 117 € en CP.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p094-t150 pages=94 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3168,7 +3080,6 @@ Les objectifs du programme sont présentés dans le cadre des dépenses de fonct
 Cette action relève principalement des dépenses de fonctionnement et est décrite à ce titre dans la partie relative à cette catégorie de dépenses.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 95 -->
 
 Actualisation des enquêtes de consommation et l’enquête satellite d'imprégnation en chlordécone de la population : 500 000 € en AE et 300 000 € en CP
 

@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Recettes fiscales de l’État
 
@@ -78,7 +77,6 @@ TICPE
 Source : ministère de l’action et des comptes publics.
 
 <!-- p. 3 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 3 -->
 
 ## Synthèse
 
@@ -97,7 +95,6 @@ Hors mesures nouvelles, les recettes fiscales nettes ont progressé de 9,4 Md€
 En comptabilité budgétaire, le total de la TVA affectée à la sécurité sociale s’élève à 41,5 Md€ en 2019. Plus d’un quart de la TVA n’est désormais plus affecté à l’État. Il en est de même pour la TICPE dont 60 % du produit (33,3 Md€ en 2019) a été affecté à diverses entités, qu’il s’agisse des collectivités territoriales, du compte d’affectation spéciale « Transition énergétique », de l’agence de financement des infrastructures de transport (AFITF) ou du syndicat des transports d’Île-de-France.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ##### La Cour formule deux recommandations pour améliorer l’information du Parlement sur les recettes fiscales
 
@@ -108,7 +105,6 @@ Celle-ci n’a pas été mise en œuvre même si l’administration partage l’
 La Cour recommande par ailleurs de revoir la présentation du tableau des recettes fiscales nettes pour y présenter le produit net de la TICPE et non plus le produit brut.
 
 <!-- p. 5 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 5 -->
 
 # RECOMMANDATIONS
 
@@ -117,7 +113,6 @@ La Cour recommande par ailleurs de revoir la présentation du tableau des recett
 #### Recommandation n° 2 (DB): faire apparaître le montant de TICPE net des remboursements et dégrèvements dans le tableau des recettes fiscales nettes (nouvelle recommandation).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -140,7 +135,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2018... 33 4.2 Recommandations formulées au titre de l’exercice 2019 ..... 34
 
 <!-- p. 7 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 7 -->
 
 ## Introduction
 
@@ -157,7 +151,6 @@ L’administration n’a pas mis en œuvre la recommandation formulée au titre 
 [^1]: 1 Cette note analyse les recettes fiscales nettes du budget général de l’État. Elles se calculent par différence entre les recettes fiscales brutes (421,4 Md€ en 2019) et les remboursements et dégrèvements (140,1 Md€). Cette note analyse uniquement la prévision et l’exécution des recettes fiscales nettes : d’une part, elles ont plus de sens du point de vue économique que les recettes brutes et, d’autre part, les remboursements et dégrèvements font l’objet d’une note d’analyse spécifique. Sauf indication contraire, dans le cas des impôts partagés (TVA et TICPE), les chiffres et évolutions analysés portent sur la seule part affectée à l’État.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # 1 DES RECETTES FISCALES MEILLEURES QU’ATTENDU
 
@@ -185,7 +178,6 @@ Le débat parlementaire a également été l’occasion de prendre en compte les
 Des plus-values très significatives (+ 7,3 Md€ par rapport à la LFI), largement anticipées en LFR ont toutefois permis aux recettes fiscales (281,3 Md€) de dépasser in fine le montant inscrit en PLF.
 
 <!-- p. 9 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 9 -->
 
 ##### Graphique n° 2 : Recettes fiscales nettes en 2019
 
@@ -238,7 +230,6 @@ Cet écart entre prévision et exécution (+ 2,8 %) est élevé par rapport aux 
 Source : Cour des comptes
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Il se décompose comme suit :
 
@@ -270,7 +261,6 @@ L’effet base joue pour 2,5 Md€, les recettes exécutées de 2018 ayant été
 Le produit des quatre impôts de l’État au plus fort rendement (TVA, IR, IS et TICPE) excède (+ 3,3 Md€ soit 1,3 %) le niveau attendu en LFI. Cette sur-exécution est partiellement inexpliquée s’agissant de l’IR et résulte de phénomènes survenus à la fin de l’année s’agissant de l’IS.
 
 <!-- p. 11 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 11 -->
 
 <!-- tableau id=p011-t194 pages=11 -->
 - **Titre** : Tableau n° 4 : Recettes fiscales nettes en 2019
@@ -304,7 +294,6 @@ Une partie de l’écart à expliquer provient, à hauteur de 1 Md€, de l’al
 [^2]: 2 Revenus qui ne sont pas susceptibles d'être encaissés chaque année et qui ne donnent pas lieu au crédit d’impôt modernisation du recouvrement dans le cadre de « l’année blanche ». 3 Loi n°2018-1213 du 24 décembre 2018.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le solde, soit près de 1,5 Md€, est encore inexpliqué. Le taux moyen de taxation sur le champ du prélèvement à la source aurait été plus faible qu’escompté. On ne peut exclure à ce stade que des contribuables aient sollicité de trop fortes modulations à la baisse de leur taux d’imposition ou bien que des taux d’imposition trop faibles, déterminés à partir de la dernière déclaration connue, se soient appliqués à l’assiette imposable en 2019. Il est ainsi possible qu’une partie des recettes manquantes soit perçue au second semestre 2020, au moment du solde qui sera déterminé à partir des déclarations de revenus de l’année 2019. Une analyse fine devra être menée une fois ces déclarations disponibles, pour bien comprendre les phénomènes à l’œuvre.
 
@@ -323,7 +312,6 @@ Les modalités de ce « cinquième acompte » ont été modifiés depuis sa cré
 - 95 % du montant prévisionnel au titre de l’année N moins les acomptes déjà versés en N (entreprises dont le chiffre d’affaires est compris entre 250 M€ et 1 Md€) ;
 
 <!-- p. 13 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 13 -->
 
 - 98 % du montant prévisionnel au titre de l’année N moins les acomptes déjà versés en N (entreprises dont le chiffre d’affaires est supérieur à 1 Md€).
 
@@ -354,7 +342,6 @@ La taxe sur la valeur ajoutée s’est, pour sa part, établie à un niveau trè
 Si la révision du produit des quatre principaux impôts explique une partie (3,3 Md€ sur 7,8 Md€) de la révision des recettes fiscales entre la LFI et exécution, la plus grande partie de la révision provient de plus-values sur les impôts de moindre rendement.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t206 pages=14 -->
 - **Titre** : Tableau n° 5 : Révisions entre LFI et exécution des autres recettes fiscales nettes
@@ -384,7 +371,6 @@ Les impôts suivants ont ainsi dégagé une plus-value. Les retenues à la sourc
 [^4]: 4 Retenues à la source sur les revenus distribués à des non-résidents, retenues à la source sur les bénéfices réalisés en France par les sociétés étrangères, prélèvements sur les produits des bons et contrats de capitalisation et assimilés – assurance-vie ; prélèvements sur la valeur en capital des bons et titres anonymes, prélèvements sur les produits (des bons de caisse, titres de créance négociables, dépôts, PEL, comptes courants et autres créances) dont les bénéficiaires sont anonymes, ou qui ont été versés dans un État ou territoire non coopératif, prélèvements sur les produits de placement à revenu fixe de source étrangère et sur les bons et contrats de capitalisation et d’assurance-vie de source étrangère.
 
 <!-- p. 15 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 15 -->
 
 L’impôt sur la fortune immobilière (IFI) a atteint 2,1 Md€ contre une inscription de 1,5 Md€ en LFI. Cette révision s’explique en partie par la bonne tenue des prix de l’immobilier (en progression de 3,2 %5 en 2018) qui ont conduit à une réévaluation de l’assiette des redevables déjà assujettis à l’IFI en 2018 et à l’intégration de nouveaux contribuables ayant dépassé au 1er janvier 2019 le seuil d’assujettissement.
 
@@ -401,7 +387,6 @@ La plus-value sur la taxe générale sur les activités polluantes (+1,1 Md€) 
 [^5]: 5 Source : Insee - Notaires.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Enfin, le produit de la taxe sur les services numériques, créée postérieurement à la LFI pour 20196, s’est établi à 0,3 Md€.
 
@@ -422,7 +407,6 @@ Si les écarts sont élevés par rapport à la LFI, à l’exception de l’ISF,
 [^6]: 6 Par la loi n° 2019-759 du 24 juillet 2019 portant création d'une taxe sur les services numériques et modification de la trajectoire de baisse de l'impôt sur les sociétés. 7 Pour les redevables de la taxe soumis au régime réel normal d’imposition à la TVA.
 
 <!-- p. 17 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 17 -->
 
 <!-- tableau id=p017-t194 pages=17 -->
 - **Titre** : Tableau n° 6 : Valeur absolue des écarts entre LFI et exécution
@@ -440,7 +424,6 @@ Si les écarts sont élevés par rapport à la LFI, à l’exception de l’ISF,
 La spécificité des révisions des autres recettes fiscales nettes de l’année 2019 ne tient pas tant à leur niveau qu’au fait qu’elles aillent, dans leur grande majorité, dans le sens d’une amélioration par rapport aux montants attendus.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 # 2 DES RECETTES FISCALES NETTES EN BAISSE EN RAISON DE TRANSFERTS ACCRUS À LA SÉCURITÉ SOCIALE
 
@@ -529,7 +512,6 @@ L’évolution des recettes fiscales nettes au cours d’une année se décompos
 -l’évolution spontanée (à législation constante) qui dépend notamment de l’évolution de l’activité économique et du comportement des agents ; - les mesures nouvelles, qu’il s’agisse de mesures d’allégement ou d’alourdissements fiscaux, de mesures de périmètre ou bien encore de décalages comptables.
 
 <!-- p. 19 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 19 -->
 
 ### 2.1 D’importantes mesures de transfert
 
@@ -557,7 +539,6 @@ Les autres mesures nouvelles sont d’un montant plus réduit. L’effet du déc
 [^8]: 8 En 2018, la sécurité sociale était affectataire de 10,2 Md€ de TVA. 9 La baisse de cotisations sociales salariales s’est effectuée en deux temps : baisse de 2,2 points au 1er janvier 2018 et de 0,95 point au 1er octobre. 10 À l’exception de la retenue à la source sur les revenus des agents publics payés par la DGFiP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t206 pages=20 -->
 - **Titre** : Tableau n° 8 : Principales mesures nouvelles en 2019 sur les recettes fiscales nettes
@@ -589,7 +570,6 @@ Les autres mesures nouvelles sont d’un montant plus réduit. L’effet du déc
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 21 -->
 
 L’imputation en 2018 de droits de mutation qui auraient dû être comptabilisés en 201711 est ici assimilée à une mesure nouvelle réduisant les recettes en 2019 de 1,4 Md€ par rapport à 2018.
 
@@ -618,7 +598,6 @@ En revanche, les mesures nouvelles adoptées en matière d’impôt sur les soci
 [^11]: 11 Des précisions sont disponibles dans l’encadré pages 30-31 du rapport de la Cour des comptes sur le budget de l’État en 2018. 12 Hors changement de périmètre avec les administrations de sécurité sociale pour la TVA. 13 Chiffre provisoire qui sera actualisé lorsque l’impôt sur les revenus 2019 sera connu (solde à l’été 2020).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 1,5 Md€ en 2019 tandis que la modification des règles de détermination du « 5ème acompte » a majoré la recette de 1,5 Md€.
 
@@ -658,7 +637,6 @@ Le montant des mesures nouvelles relatives aux autres recettes fiscales nettes s
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 23 -->
 
 ### 2.2 Les recettes fiscales nettes en progression un peu plus rapide que le PIB en 2019
 
@@ -669,7 +647,6 @@ Une fois neutralisés les mesures nouvelles et changements de périmètre la pro
 Source : ministère de l’action et des comptes publics, calculs Cour des comptes
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### Graphique n° 7 : Décomposition de la croissance des recettes fiscales nettes (en Md€)
 
@@ -728,7 +705,6 @@ Croissance spontanée des RFN (%) Croissance du PIB (%)
 Source : documents budgétaires, ministère de l’action et des comptes publics pour 2019, calculs Cour des comptes
 
 <!-- p. 25 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 25 -->
 
 L’élasticité des recettes fiscales nettes par rapport au PIB est légèrement supérieure à 1 en 2019 (1,1) soit un niveau proche de la moyenne obtenue sur la période 2001-2019 (1,02).
 
@@ -766,7 +742,6 @@ Source : documents budgétaires, ministère de l’action et des comptes publics
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Si l’impôt sur le revenu, l’impôt sur les sociétés et les autres recettes fiscales nettes ont progressé spontanément14 plus vite en 2019 que le PIB, la TVA a crû moins rapidement (2,0 % contre 2,8 %) tandis que la TICPE a reculé (- 1,9 %).
 
@@ -801,7 +776,6 @@ Cet accroissement en comptabilité nationale excède celui des emplois taxables 
 [^14]: 14 La croissance spontanée des impôts est leur définie comme leur croissance après neutralisation des mesures nouvelles.
 
 <!-- p. 27 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 27 -->
 
 La croissance spontanée de l’IR (+ 3,6 %) a excédé celle du PIB (+ 2,8 %) en raison du barème progressif de l’impôt (le produit de l’impôt augmente plus vite que son assiette). Elle a été soutenue par la croissance de la masse salariale en 2019, l’impôt étant désormais contemporain des revenus d’activité.
 
@@ -824,7 +798,6 @@ La TICPE affectée à l’État recule (- 0,3 Md€ soit – 1,9 %) en 2019 en r
 En effet, le produit total de la taxe n’a pas varié (33,3 Md€) en dépit du léger repli des mises à la consommation de carburant (- 0,3 %). La substitution du gazole (- 7,7 millions d’hectolitres) par le carburant E10 (+ 8,6 millions d’hectolitres), plus taxé, a permis de maintenir le produit de la taxe.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t206 pages=28 -->
 - **Titre** : Tableau n° 14 : Mises à la consommation de carburants (en millions d’hectolitres – MhL)
@@ -872,7 +845,6 @@ Source : DGDDI
 Enfin, les autres recettes fiscales nettes progressent spontanément de 1,2 Md€ entre 2018 et 2019. Cette croissance s’explique par la progression spontanée de retenues à la source sur capitaux mobiliers (0,5 Md€ soit + 11,7 %), des droits de donation (0,5 Md€ soit + 19,4 %) et de l’impôt sur la fortune immobilière (+ 0,2 Md€ soit + 10,8 %).
 
 <!-- p. 29 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 29 -->
 
 # 3 L’AFFECTATION CROISSANTE D’IMPÔTS D’ÉTAT À D’AUTRES ENTITES PUBLIQUES
 
@@ -893,7 +865,6 @@ En 2011 et 2012, l’État a affecté à la sécurité sociale des fractions de 
 [^15]: 15 TVA collectée par les médecins généralistes, sociétés d’ambulance, établissements et services hospitaliers, établissements et services d’hébergement médicalisé pour personnes âgées, fabricants de lunettes, d’équipements d’irradiation médicale, d’équipements électromédicaux et électrothérapeutiques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Si les administrations de sécurité sociale sont attributaires de TVA depuis une dizaine d’années, l’affectation d’une tranche de cet impôt aux collectivités territoriales est plus récente. C’est en effet en 2018 que les régions ont reçu, pour la première fois, une fraction (2,45 %) du produit de cet impôt pour 4,2 Md€.
 
@@ -922,7 +893,6 @@ Source : Insee, comptes nationaux jusqu’en 2018, ministère de l’action et d
 [^16]: 16 En 2019, les administrations de sécurité sociale ont comptabilisé un produit de près de 46 Md€ à ce titre, en raison de règles de comptabilité différentes de celles du budget de l’État. Voir Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2019, page 44.
 
 <!-- p. 31 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 31 -->
 
 ### 3.2 De multiples affectations de TICPE rendent la répartition de son produit très peu lisible
 
@@ -943,7 +913,6 @@ Les principaux mouvements de transfert aux collectivités territoriales financé
 [^17]: 17 Source : jaune budgétaire « Transfert financiers de l’État aux collectivités territoriales » annexé au PLF pour 2020. 18 Loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles. 19 Loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Par ailleurs, les régions détiennent une capacité de majoration des tarifs de TICPE applicables dans chaque région dans la limite d’un plafond. Les recettes dégagées doivent être exclusivement affectées au financement d’une infrastructure de transport durable, ferroviaire ou fluvial.
 
@@ -986,7 +955,6 @@ Source : documentation budgétaire, ministère de l’action et des comptes publ
 [^20]: 20 Rapport n°2260 fait au nom de la commission des finances, de l’économie générale et du contrôle budgétaire sur le projet de loi de finances pour 2015 (n° 2234) par Mme Valérie RABAULT, Rapporteure générale.
 
 <!-- p. 33 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 33 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1003,7 +971,6 @@ La Cour considère que si les mesures nouvelles d’une année sont bien documen
 La Cour maintient donc sa recommandation de publier une analyse de la croissance des impôts de chaque année révolue faisant apparaître le partage entre croissance spontanée et mesures nouvelles et décomposant l’ensemble des mesures nouvelles. Cela pourrait également être l’occasion de publier des séries rétrospectives de la croissance spontanée des impôts et de leur élasticité à l’assiette taxable ou au PIB.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 La Cour laisse toutefois l’administration juger du support dans lequel ces éléments devraient apparaître. Il pourrait s’agir de la loi de règlement ou bien du « Voies et moyens » annexé au PLF pour l’année n+2.
 
@@ -1031,12 +998,10 @@ Outre cette recommandation, la Cour souhaite voir évoluer la présentation des 
 Cette ventilation n’est pas satisfaisante dans la mesure où elle mêle des produits nets d’impôts (pour l’IR, la TVA et l’IS) et le produit brut de TICPE. Les remboursements et dégrèvements relatifs à cet impôt minorent en effet les « Autres recettes fiscales ». Ce dernier agrégat retrace en effet le produit net des autres impôts que l’IR, l’IS, la TVA et la TICPE ainsi que les seuls remboursements et dégrèvements de TICPE. La présentation de la valeur nette de la TICPE permettrait à ce tableau de gagner en précision.
 
 <!-- p. 35 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 35 -->
 
 Recommandation n°2 : faire apparaître le montant de TICPE net des remboursements et dégrèvements dans le tableau des recettes fiscales nettes (nouvelle recommandation).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

@@ -116,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances aux collectivités territoriales et aux collectivités régies par les articles 73, 74 et 76 de la Constitution
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -153,7 +152,6 @@ Avances remboursables de droits de mutation à titre onéreux destinées à sout
 Le compte de concours financiers « Avances aux collectivités territoriales », créé par l’article 46 de la Loi de Finances pour 2006, a pour objet de verser des avances aux collectivités territoriales, à des établissements publics fonciers et aux chambres consulaires sur les recettes fiscales et différents versements de l’État qui leur reviennent, dans l’attente du recouvrement effectif de ceux-ci. Le compte est composé de trois sections :
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 - la première section retrace les « Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie » ; l’ordonnateur principal en est le ministre chargé de l’économie ;
 
@@ -162,7 +160,6 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 - la troisième section retrace les « Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 ». l’ordonnateur principal en est le ministre chargé du budget ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique de la mission
 
@@ -177,7 +174,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 - les avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 (programme 834).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -212,7 +208,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -236,7 +231,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -264,7 +258,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -317,7 +310,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -330,7 +322,6 @@ Responsable du programme n° 832 : Avances aux collectivités et établissements
 Ce programme permet à l’État d’aider diverses collectivités qui connaissent des difficultés momentanées de trésorerie. Le programme retrace l’ensemble des opérations entrant, sous certaines conditions, dans le cadre des avances aux collectivités territoriales et établissements publics locaux.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -374,7 +365,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p018-t152 pages=18 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -390,7 +380,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ## Justification au premier euro
 
@@ -409,7 +398,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -445,7 +433,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ### Justification par action
 
@@ -479,7 +466,6 @@ En application de l’article L. 2337-2 du CGCT, le ministre de l’économie, d
 Ces avances, qui doivent être remboursées sur le produit de l’emprunt réalisé et portent intérêt au taux de cet emprunt, sont devenues peu attractives depuis quelques années. Aucune avance n’a été accordée à ce titre depuis plusieurs années. Aucun crédit n’est ouvert en 2025 au titre de cette action.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p022-t186 pages=22 -->
 - **Titre** : ACTION 03 – Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
@@ -510,7 +496,6 @@ Aucun crédit n’est ouvert en 2025 au titre de cette action.
 ##### MINISTRE CONCERNE : LAURENT SAINT-MARTIN, MINISTRE AUPRES DU PREMIER MINISTRE, CHARGE DU BUDGET ET DES COMPTES PUBLICS
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -541,14 +526,12 @@ Enfin, ce programme, sous la responsabilité de la directrice générale des fin
 ##### INDICATEUR 1.1 : Taux de versement des avances aux collectivités sur contributions directes locales
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ##### OBJECTIF 2 : Mettre les avances de TICPE et de frais de gestion à disposition des départements et des régions à une date certaine
 
 ##### INDICATEUR 2.1 : Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -585,7 +568,6 @@ L’automatisation de la mise à disposition des avances aux collectivités, par
 Le dernier indicateur observé en 2023 (99,92 %) permet de fixer l’objectif de 100 % pour 2025 et les années suivantes.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 #### OBJECTIF 2 – Mettre les avances de TICPE et de frais de gestion à disposition des départements et des régions à une date certaine
 
@@ -620,7 +602,6 @@ L’automatisation de la mise à disposition des avances aux collectivités depu
 L’objectif pour 2025 et les années suivantes est donc fixé à 100 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -661,7 +642,6 @@ L’objectif pour 2025 et les années suivantes est donc fixé à 100 %.
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 <!-- tableau id=p029-t152 pages=29 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -692,7 +672,6 @@ L’objectif pour 2025 et les années suivantes est donc fixé à 100 %.
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -711,7 +690,6 @@ L’objectif pour 2025 et les années suivantes est donc fixé à 100 %.
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ### Dépenses pluriannuelles
 
@@ -747,7 +725,6 @@ Totaux 134 087 586 081 0 0 0
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -789,7 +766,6 @@ Ces dispositifs, très nombreux, peuvent être classés en trois catégories en 
 Ces prélèvements, représentant un montant global de près de 7 Md€, sont sans incidence sur le solde du compte d’avances. Une description des principaux prélèvements sur fiscalité est présentée au sein du rapport organique relatif aux finances publiques locales annexé au projet de loi de finances pour 2025.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 #### ACTION (3,8 %)
 
@@ -826,7 +802,6 @@ Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2
 Le montant attribué à chaque département est ajusté proportionnellement au poids du revenu par habitant par rapport au revenu moyen.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### ACTION (0,8 %)
 
@@ -860,7 +835,6 @@ A compter de 2024, et à l’issue de la réforme du financement de la formation
 ##### MINISTRE CONCERNE : LAURENT SAINT-MARTIN, MINISTRE AUPRES DU PREMIER MINISTRE, CHARGE DU BUDGET ET DES COMPTES PUBLICS
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -885,7 +859,6 @@ Il prend effet à compter de l’année suivant celle au cours de laquelle le mo
 ##### INDICATEUR 1.1 : Taux de remboursement des crédits par les collectivités bénéficiaires
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -920,7 +893,6 @@ Au 31/12/2023, il restait à rembourser 5,87 % du montant alloué initialement, 
 Pour 2025 le taux de remboursement en projection pour 2025 devrait être fonction de la réalité du dynamisme des recettes de DMTO en référence. Mais compte tenu du faible montant restant à rembourser, le taux de remboursement est estimé à 100 %.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -959,7 +931,6 @@ Pour 2025 le taux de remboursement en projection pour 2025 devrait être fonctio
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 <!-- tableau id=p039-t152 pages=39 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -971,7 +942,6 @@ Pour 2025 le taux de remboursement en projection pour 2025 devrait être fonctio
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -987,7 +957,6 @@ Pour 2025 le taux de remboursement en projection pour 2025 devrait être fonctio
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ### Dépenses pluriannuelles
 
@@ -1023,7 +992,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 

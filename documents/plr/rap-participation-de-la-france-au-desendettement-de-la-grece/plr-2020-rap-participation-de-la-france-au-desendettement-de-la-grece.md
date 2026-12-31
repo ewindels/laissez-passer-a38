@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -116,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -133,7 +131,6 @@ Ce compte retrace :
 - des rétrocessions de trop-perçus à la Banque de France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 Participation de la France au désendettement de la Grèce BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -146,7 +143,6 @@ Le programme 795 retrace les versements de la France au compte intermédiaire du
 Le programme 796 est le support à l’éventuelle rétrocession à la Banque de France des revenus tirés de la détention de titres grecs, dans l’hypothèse où la Grèce ne remplirait pas les conditions posées par les programmes d’aide financière. Aucun mouvement, ni en AE ni en CP, n’a été observé sur ce programme jusqu’à présent.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -182,7 +178,6 @@ En 2020, le solde réalisé (-73,7 M€) est nettement supérieur au solde prév
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -215,7 +210,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -258,7 +252,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## VERSEMENT DE LA FRANCE À LA GRÈCE AU TITRE DE LA RESTITUTION À CET ÉTAT DES REVENUS PERÇUS SUR LES TITRES GRECS
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -289,7 +282,6 @@ Ce dispositif a été réactivé par l’accord de l’Eurogroupe du 22 juin 201
 Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, depuis décembre 2018 et jusqu'en juin 2022. Les versements sont effectués depuis le compte dédié du MES par tranches d’égal montant, sous réserve que la Grèce remplisse bien les conditions fixées sur la période post-programme. La mise en œuvre de ces conditions est vérifiée dans le cadre du régime de surveillance renforcée qui s’applique depuis le 31 août 2018. L’Eurogroupe a pour le moment autorisé le déboursement des quatre premières tranches de rétrocession respectivement en avril 2019, en décembre 2019, en juin 2020 et en novembre 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 15 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -327,7 +319,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -358,7 +349,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 17 -->
 
 <!-- tableau id=p017-t226 pages=17 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -393,7 +383,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -432,7 +421,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 19,3 M€ de crédits de paiement ont été reportés en 2020, pour financer les dépenses prévues pour 2020 et 2021 au titre de l’action 1. En effet, 49,3 M€ de crédits avaient été ouverts  en 2019 pour couvrir les dépenses prévues de 2019 à 2021 inclus.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 19 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -469,14 +457,12 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Concernant la restitution des revenus sur les titres grecs détenus en compte propre, 19,3 M€ d’engagements restaient à payer à fin 2019 dont 11 M€ payés en 2020 et 8,3 M€ à payer en 2021.
 
 Concernant la restitution des revenus sur les titres grecs détenus au titre du programme pour les marchés de titres, 480,6 M€ ont été engagés en 2020, correspondant à l’ensemble des revenus restant à restituer. 146,8 M€ ont été payés en 2020. 333,8 M€ le seront jusqu’en 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -514,7 +500,6 @@ L’accord de l’Eurogroupe du 22 juin 2018 a réactivé le dispositif. Il conf
 Le montant restituable sous condition à la Grèce au titre de l’année 2017 (30 M€ au titre de l’action 01) avait été versé sur le compte dédié auprès du MES en juillet 2019. Le montant restituable sous condition à la Grèce au titre de l’année 2018 (11 M€ au titre de l’action 01) a été versé sur le compte dédié auprès du MES en septembre 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -556,7 +541,6 @@ Les revenus perçus sur les titres grecs détenus au titre de l’année 2017 (1
 ## RÉTROCESSIONS DE TROP-PERÇUS À LA BANQUE DE FRANCE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -579,7 +563,6 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 Les conventions du 3 mai 2012 et du 26 juin 2013 ont été révisées par un avenant datant de mai 2019, réactualisant ainsi la chronique des recettes du CAS sans toutefois décider un reversement à la Banque de France.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Rétrocessions de trop-perçus à la Banque de France Programme n° 796 25 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -612,7 +595,6 @@ Les conventions du 3 mai 2012 et du 26 juin 2013 ont été révisées par un ave
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -639,7 +621,6 @@ Les conventions du 3 mai 2012 et du 26 juin 2013 ont été révisées par un ave
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Rétrocessions de trop-perçus à la Banque de France JUSTIFICATION AU PREMIER EURO Programme n° 796 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -672,7 +653,6 @@ Les conventions du 3 mai 2012 et du 26 juin 2013 ont été révisées par un ave
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -709,7 +689,6 @@ Les conventions du 3 mai 2012 et du 26 juin 2013 ont été révisées par un ave
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 Rétrocessions de trop-perçus à la Banque de France JUSTIFICATION AU PREMIER EURO Programme n° 796 29 -->
 
 ### JUSTIFICATION PAR ACTION
 

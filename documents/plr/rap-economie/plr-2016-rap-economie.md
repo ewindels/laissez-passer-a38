@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Économie
 
@@ -122,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -155,7 +152,6 @@ L’ensemble des instruments destinés au renforcement de la compétitivité des
 À titre d’exemple, la DGE a mis en place une structuration de la politique industrielle autour de la notion de filières industrielles coordonnées par le conseil national de l’industrie (CNI) pour assurer une meilleure cohérence entre donneurs d’ordre et sous-traitants dans tous les domaines. Elle a également poursuivi le soutien à la gouvernance des pôles de compétitivité qui ont labellisé 116 projets portés par les entreprises en 2016.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 9 -->
 
 L’année 2016 a par ailleurs été marquée par la poursuite des actions de Business France menées dans trois grands domaines : l’aide à l’export via l’organisation de salons et la gestion du dispositif du volontariat international en entreprise, la recherche d’investissements étrangers en France et la communication visant à améliorer l’image de la France à l’international.
 
@@ -186,7 +182,6 @@ Les administrations financières mettent en œuvre depuis 2014 les actions du pr
 - l’amélioration de l’organisation et du fonctionnement de l’administration.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ### L’amélioration du service aux citoyens et aux usagers
 
@@ -221,7 +216,6 @@ Dans le cadre de la mise en œuvre de la loi du 16 janvier 2015 relative à la d
 De même, pour s'adapter à la nouvelle carte des régions, l'INSEE a mis en place le 1er janvier 2016 sept nouvelles directions régionales regroupant, aux chefs lieux de régions, les services d'études régionaux, tout en continuant à réaliser des analyses locales dans le domaine économique et social afin d'éclairer les politiques publiques.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -266,7 +260,6 @@ En outre, la France occupe le 16e rang de la zone OCDE pour l’indicateur « Cr
 1Le Royaume-Uni, au 7e rang, perd une place ; les États-Unis, au 8e rang, perdent une place ; l’Allemagne, au 17e rang, perd trois places ; le Japon, au 34e rang, perd deux places ; l’Espagne, au 32e rang, gagne une place ; l’Italie, au 50e rang, perd six places.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -311,7 +304,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -375,10 +367,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -445,10 +435,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Économie Mission 17 -->
 
 ## ANALYSE DES COÛTS
 
@@ -465,7 +453,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 ### COMPARAISON PAR ACTION DES DÉPENSES DIRECTES ET DES DÉPENSES COMPLÈTES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Économie Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### SYNTHÈSE DES RÉSULTATS
 
@@ -496,7 +483,6 @@ La mission « Économie » est également contributrice :
 - enfin, d’un déversement d’un montant de 0,5 M€ du programme 134, dans sa composante Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), vers le programme 205 de la mission « Écologie, développement et mobilité durables » dans le cadre du contrôle des pêches.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Économie Mission 19 -->
 
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -546,7 +532,6 @@ La mission « Économie » est également contributrice :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Économie Mission ANALYSE DES COÛTS PLR 2016 -->
 
 <!-- tableau id=p020-t506 pages=20 -->
 - **Unité** : (en milliers d’euros)
@@ -564,7 +549,6 @@ La mission « Économie » est également contributrice :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Économie Mission 21 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -602,7 +586,6 @@ L’écart entre coûts directs et dépenses directs apparaît non significatif 
 Ce programme étant nouvellement introduit dans les travaux d’analyse des coûts en 2016, aucune comparaison n’est possible par rapport à l’exercice 2015. L’écart entre coûts directs et dépenses directes s’explique en 2016 par des opérations relatives aux investissements d’avenir. En effet, le traitement comptable des investissements d’avenir, qui est relativement complexe, peut induire des enregistrements comptables, et non budgétaires, dans diverses rubriques du bilan et du compte de résultat.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 134 -->
 
 # Développement des entreprises et du tourisme
 
@@ -619,7 +602,6 @@ Ce programme étant nouvellement introduit dans les travaux d’analyse des coû
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et du tourisme Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -652,7 +634,6 @@ Les crédits du programme contribuent concrètement à cet objectif, à travers 
 - le développement et la diffusion des services du numérique, qui constituent l’un des déterminants de la compétitivité des entreprises, ont été encouragés par l’action de l’agence du numérique, chargée de la diffusion des outils numériques auprès des entreprises et du grand public ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Développement des entreprises et du tourisme Programme n° 134 25 -->
 
 - le soutien à la gouvernance des pôles de compétitivité qui ont labellisé 116 projets portés par les entreprises en 2016 ;
 
@@ -677,7 +658,6 @@ En matière de respect de l’ordre public économique, la DGCCRF s’assure que
 - de la Commission de régulation de l’énergie, en charge du bon fonctionnement des marchés de l’énergie, qui assure la surveillance des marchés de détail et de gros de l’électricité et du gaz. Elle a mis en place des dispositifs concernant l’accès à l’électricité nucléaire historique (ARENH) et lancé pour le compte de l’État de nouveaux appels d’offres dans le domaine des énergies renouvelables. Dans le cadre de ses missions, elle a fixé en 2016 les tarifs de vente d’électricité et les tarifs d’utilisation des réseaux publics de transport de gaz naturel et d’électricité ainsi que les tarifs de distribution d’électricité ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et du tourisme Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 - de l’Autorité de régulation des communications électroniques et des postes (ARCEP) qui, à l’issue de sa revue stratégique, a lancé 12 nouveaux chantiers pour faciliter l’investissement dans les réseaux très haut débit sur l’ensemble du territoire et accompagner l’innovation. Les priorités retenues en 2016 l’ont notamment conduite à enrichir les cartes de couverture mobile pour améliorer l’information des utilisateurs et réorienter le marché vers plus d’investissement, à mener une démarche collaborative avec six autres acteurs publics intéressés pour préparer la révolution de l’internet des objets, et à identifier de nouvelles fréquences pour le THD fixe hertzien en zone rurale, ainsi que pour les futurs réseaux 5G.
 
@@ -710,7 +690,6 @@ La réalisation de l’objectif « promouvoir l’offre touristique de qualité 
 [^2]: [2] résultant de la fusion en 2015 d’UBIFRANCE et de l’Agence française pour les investissements internationaux (AFII),
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et du tourisme Programme n° 134 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -779,7 +758,6 @@ Où :
 - P i,j,k est le poids en valeur ajoutée de la classe de secteur i, de taille j, et d’âge k, calculé sur la population accompagnée en N.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.2 Ecart de taux de pérennité à 3 ans des entreprises aidées
 
@@ -816,7 +794,6 @@ En 2016, l’indicateur affiche un écart de performance de 7,8 points en faveur
 Le résultat 2016 indique que le taux de survie à trois ans des entreprises créées et soutenues par Bpifrance en 2011 est de 11,2 points supérieur à celui des entreprises similaires. Ainsi 82,5 % des entreprises aidées par Bpifrance sont encore actives à leur 3e anniversaire, alors que ce n’est le cas que de 71,3 % des entreprises françaises similaires. Le taux de survie des entreprises similaires est estimé sur la base de la dernière enquête INSEE disponible sur la survie des entreprises en création.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et du tourisme Programme n° 134 29 -->
 
 ### OBJECTIF N° 2
 
@@ -851,7 +828,6 @@ La réalisation de l’indicateur observée en 2016 doit s’apprécier au regar
 Si on observe la tendance des dernières années, l’indicateur connaît une évolution de -28 % confirmant ainsi dans la durée la performance d’un opérateur qui a pu, en cohérence avec la feuille de route fixée par le gouvernement pour développer l’internationalisation de l’économie française, accroître son niveau d’activité dans un cadre budgétaire contraint.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 3
 
@@ -898,7 +874,6 @@ Le nombre d’indices transmis par les services territoriaux aux brigades interr
 Il illustre la volonté de la DGCCRF d’exploiter pleinement les possibilités résultant du renforcement de ses pouvoirs issus de la loi du 17 mars 2014 relative à la consommation, notamment l’élargissement de la diversité des suites pouvant être données aux contrôles. Les manquements et anomalies constatés augmentent, passant de près de 117 000 en 2015 à plus de 126 400 en 2016. Dans ce contexte, la mise en œuvre des pouvoirs de police administrative et de sanctions administratives, procédures plus rapides, permet d’accélérer la remise en conformité des manquements constatés, tout en responsabilisant les professionnels.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et du tourisme Programme n° 134 31 -->
 
 ### OBJECTIF N° 4
 
@@ -927,7 +902,6 @@ Réalisation 2016 : les chiffres définitifs ne sont pas encore disponibles. Le 
 Après une période 2009-2015 au cours de laquelle les programmes d’action sociale de l’Agence ont connu un très fort développement tout particulièrement les programmes Aides aux Projets Vacances (APV) et Seniors en Vacances (SEV), tous les programmes d’aide à la personne ont progressé en 2016 et sont globalement en ligne avec les objectifs du Contrat d’Objectifs et de Performance (COP) pour 2013-2016, à l’exception du programme « Départ 18-25 » à destination des jeunes (lancé en avril 2014), légèrement en-deçà de l’objectif du COP. Cette progression générale est portée notamment par les très bons résultats du programme Seniors en vacances qui enregistre à nouveau une forte croissance en 2016 : plus de 69 000 bénéficiaires prévisionnels soit +14,5 % par rapport à 2015. La croissance régulière du nombre de bénéficiaires de l’action sociale de l’ANCV constitue un signe positif de la pénétration des mesures sociales d’accompagnement en faveur des publics les plus vulnérables. La réalisation de cet objectif est liée à la fois au travail de l’ANCV de déploiement des programmes auprès des partenaires de l’action sociale, mais aussi aux démarches de simplification et d’allègement du fonctionnement de ses programmes. Ces bons résultats attestent de la qualité du ciblage de la politique de promotion et de développement du tourisme mise en œuvre dans le cadre de ce programme autour d’une dimension sociale d’accès aux vacances pour tous, y compris pour les publics les plus vulnérables (personnes handicapées, personnes âgées, jeunes ou familles en situation de difficulté sociale ou d’exclusion). L’ANCV contribue à cet objectif en développant une action spécifique en faveur de ces publics généralement peu informés de l’existence d’aides leur permettant de bénéficier d’un accès effectif aux loisirs et aux vacances.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -974,7 +948,6 @@ Après une période 2009-2015 au cours de laquelle les programmes d’action soc
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 33 -->
 
 <!-- tableau id=p033-t256 pages=33 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -1017,7 +990,6 @@ Après une période 2009-2015 au cours de laquelle les programmes d’action soc
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1057,7 +1029,6 @@ Après une période 2009-2015 au cours de laquelle les programmes d’action soc
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 35 -->
 
 <!-- tableau id=p035-t256 pages=35 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -1095,7 +1066,6 @@ Après une période 2009-2015 au cours de laquelle les programmes d’action soc
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1138,7 +1108,6 @@ Après une période 2009-2015 au cours de laquelle les programmes d’action soc
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1186,7 +1155,6 @@ Après une période 2009-2015 au cours de laquelle les programmes d’action soc
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p038-t150 pages=38 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -1242,7 +1210,6 @@ Après une période 2009-2015 au cours de laquelle les programmes d’action soc
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 39 -->
 
 <!-- tableau id=p039-t202 pages=39 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1253,7 +1220,6 @@ Après une période 2009-2015 au cours de laquelle les programmes d’action soc
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -1336,15 +1302,12 @@ Le chiffrage initial pour 2016 a été réalisé sur la base des seules mesures 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p048-t400 pages=48-49 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -1360,15 +1323,12 @@ Le chiffrage initial pour 2016 a été réalisé sur la base des seules mesures 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 49 -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 [^3]: 3 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1423,7 +1383,6 @@ Le chiffrage initial pour 2016 a été réalisé sur la base des seules mesures 
 [^150]: 150 000
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 51 -->
 
 <!-- tableau id=p051-t150 pages=51 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1484,7 +1443,6 @@ Les crédits de titre 2 votés en loi de finances initiale, soit 414 168 467 €
 - annulation de 1 603 752 € inscrite dans le PLFR dont 103 752 € au titre du transfert de la gestion du FEDER aux collectivités territoriales.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les crédits hors titre 2 votés en loi de finances initiale, soit 437 084 058 € en AE et 423 723 774 € en CP, ont évolué en cors de gestion 2016 de la façon suivante :
 
@@ -1545,7 +1503,6 @@ La réserve de précaution initiale en 2016 s’élève à 2 070 742 € en AE e
 À cette réserve s’ajoute une mise en réserve complémentaire en hors titre 2 d’un montant de 56 159 013 € en AE et 58 324 946 € en CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 53 -->
 
 Sur les crédits hors titre 2 mis en réserve, ont été dégelés 10 197 251 € en AE et 4 350 772 € en CP destinés à couvrir principalement les besoins de financement du mouvement consumérisme et les aides au redémarrage des entreprises suite aux inondations de juin 2016.
 
@@ -1591,7 +1548,6 @@ Entre 2015 et 2016, l'évolution de la consommation d'emplois à périmètre con
 - des corrections techniques (-16 ETPT), liées essentiellement à des promotions inter-catégorielles n'étant pas identifiées dans le tableau de variation des effectifs.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p054-t150 pages=54 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1636,7 +1592,6 @@ Toutes catégories confondues, 666 départs sont intervenus en 2016 (hors transf
 Les recrutements comprennent les concours externes ou internes (dès lors que les lauréats étaient extérieurs au programme), ainsi que les contrats, qu'ils soient supérieurs ou inférieurs à un an. Les dates moyennes d'entrée sont estimées au mois de juillet pour les agents de la catégorie A+, au mois de juin pour les agents de la catégorie A, au mois d'août pour les agents des catégories B et C.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 55 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1683,7 +1638,6 @@ Les effectifs des actions n°02 et 03 constituent les emplois de la DGE et de so
 - l’action n°03 « Actions en faveur des entreprises industrielles » comporte 1 112 ETPT qui correspondent à 22 % de l’ensemble des ETPT du programme. Cette action regroupe les personnels qui ont pour mission de développer la compétitivité et la croissance des entreprises industrielles et de services, et de créer sur le territoire national un environnement favorable à la création d’entreprises, tout en assurant le développement des technologies de l’information, des communications électroniques (numérique et haut débit) et de nouveaux secteurs (services aux entreprises et à la personne). Cette action couvre également le soutien et la diffusion de l’innovation et l’accompagnement des mutations économiques, dans un objectif de croissance durable et d’emploi. Le pilotage, l’animation et l’activité du réseau des DIRECCTE et des DIECCTE relèvent également de cette action.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - l’action n°08 « Expertise, conseil et inspection » comporte 154 ETPT (soit 3 % de l’ensemble des ETPT du programme) correspondant aux emplois du Conseil général de l’économie, de l’industrie, de l’énergie et des technologies (CGEIET).
 
@@ -1719,7 +1673,6 @@ Les effectifs des actions n°02 et 03 constituent les emplois de la DGE et de so
 Les ratios des effectifs intégralement gérés (93 %) et gérants/gérés (2,2 %) sont proches de ceux prévus dans le PAP 2016 (respectivement 90 % et 2,3 %). Ils consacrent une relative stabilisation des effectifs intégralement gérés et du ratio des effectifs gérants/gérés par rapport à 2015.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 57 -->
 
 <!-- tableau id=p057-t138 pages=57 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1779,7 +1732,6 @@ Le montant des prestations relatives à l’allocation de retour à l’emploi s
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L'exécution des crédits de titre 2 hors CAS Pensions du programme s'est élevée en 2016 à 293,1 M€, soit une exécution inférieure de 8,8 M€ par rapport à la LFI qui résulte des principaux sous-jacents présentés ci-après :
 
@@ -1837,7 +1789,6 @@ Le tableau ci-dessus détaille par catégorie les coûts moyens d’entrée et d
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 59 -->
 
 Les mesures catégorielles de 2016 (y compris l'extension en année pleine des mesures intervenues en 2015) s'élèvent à 1,51 M€, hors CAS Pensions.
 
@@ -1876,7 +1827,6 @@ En 2016, il n’y a pas eu d’ouverture de crédits en autorisation d’engagem
 Aussi, les crédits de paiement (CP) disponibles en 2016 ont servi à honorer les engagements contractés avant 2014 dans le cadre des CPER, qui portent sur des actions collectives destinées à soutenir les filières industrielles, anticiper les mutations économiques et accompagner les pôles de compétitivité.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p060-t165 pages=60 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1900,7 +1850,6 @@ Aussi, les crédits de paiement (CP) disponibles en 2016 ont servi à honorer le
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 61 -->
 
 <!-- tableau id=p061-t161 pages=61 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1936,7 +1885,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1976,7 +1924,6 @@ Les écarts entre la prévision LFI et l’exécution 2016 s’expliquent de la 
 - enfin, 1 481 727 € n’ont pas été consommés en AE et 3 290 517 € en CP (essentiellement au titre des aides exceptionnelles aux TPE et au titre du guichet entreprises).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 63 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2025,7 +1972,6 @@ Cette dépense correspond à une erreur d'imputation d'une dépense de fonctionn
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Transferts aux ménages
 
@@ -2076,7 +2022,6 @@ Les dépenses d’intervention relatives aux services à la personne se sont él
 Enfin, 0,52 M€ en AE et 0,46 M€ en CP ont été consommés au titre de la réserve parlementaire.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 65 -->
 
 <!-- tableau id=p065-t162 pages=65 -->
 - **Titre** : ACTION N° 03 Actions en faveur des entreprises industrielles
@@ -2132,7 +2077,6 @@ Elles recouvrent les dotations suivantes :
 Il s’agit d’études (marchés publics) pilotées en administration centrale sur les thématiques stratégiques d’actualité, en faveur de la compétitivité des entreprises. La consommation effective en AE (hors mouvements sur EJ années antérieures) s’élève à 1 951 406 €.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Politiques industrielles – actions collectives pilotées en centrale (134 245 € en AE et 129 156 € en CP)
 
@@ -2180,7 +2124,6 @@ Ces dépenses de titre 6 se répartissent comme suit :
 - les dépenses de communication de la DGE (60 456 € en AE et 68 253 € en CP).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 67 -->
 
 ### Contributions aux organismes internationaux (2 895 015 € en AE et en CP)
 
@@ -2236,7 +2179,6 @@ Sept organismes, chargés de la diffusion des technologies dans les PME industri
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Politiques industrielles – Soutien aux réseaux d’appui (20 000 € en AE et en CP)
 
@@ -2289,7 +2231,6 @@ En 2016, les engagements juridiques correspondent au seul soutien de la gouverna
 La consommation effective en AE (hors mouvements sur EJ années antérieures) s’élève à 12 696 444 €.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 69 -->
 
 ### Politiques industrielles - Études et expertises (77 861 € en AE et en CP)
 
@@ -2328,7 +2269,6 @@ Cette consommation correspond à deux rétablissements de crédits (40 M€ et 2
 Le programme 134 a effectué deux versements sur le CAS « Participations Financières de l’État » au titre de l’action « développement de l'économie numérique - interventions en fonds propres » et de l’action « Capital risque - capital développement technologique - interventions en fonds propres ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p070-t162 pages=70 -->
 - **Titre** : ACTION N° 04 Développement des télécommunications, des postes et de la société de l'information
@@ -2383,7 +2323,6 @@ Des éléments de justification complémentaires figurent dans la partie « opé
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 71 -->
 
 Les dépenses d’intervention versées en 2016 regroupent principalement des dépenses de transfert aux entreprises et des dépenses de transfert aux autres organismes.
 
@@ -2425,7 +2364,6 @@ Elles concernent :
 - la dotation exceptionnelle versée à l’ANFR pour l’achat d’équipement de contrôle (507 000 € en AE et en CP). Cette dépense est intervenue à partir d’un redéploiement de crédits, d’un transfert en provenance d’une autre BOP, et d’un dégel de crédits de la réserve.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p072-t162 pages=72 -->
 - **Titre** : ACTION N° 07 Développement international des entreprises et attractivité du territoire
@@ -2464,7 +2402,6 @@ Business France fait l’objet d’une présentation plus détaillée dans la pa
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 73 -->
 
 <!-- tableau id=p073-t162 pages=73 -->
 - **Titre** : ACTION N° 08 Expertise, conseil et inspection
@@ -2509,7 +2446,6 @@ Les crédits hors titre 2 consommés en 2016 correspondent au paiement du fonds 
 L’écart entre la LFI 2016 (5,84 M€) et l’exécution s’explique par un abondement de crédits devant permettre à l’ARCEP de poursuivre sa transformation engagée en 2015 dans le cadre de sa revue stratégique, d’assumer la présidence de l’organe des régulateurs européens des communications électroniques (ORECE) et de faire face à l’extension de ses compétences en application de diverses évolutions législatives et européennes (la loi no 2015-990 du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques, la loi n° 2016-1321 du 7 octobre 2016 pour une République numérique et la loi n° 2016-1888 du 28 décembre 2016 de modernisation, de développement et de protection des territoires de montagne, directive dite « génie civil »).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les dépenses liées à l’activité s’élèvent à 1,88 M€ en AE ont permis de prendre en charge :
 
@@ -2553,7 +2489,6 @@ Les dépenses informatiques réalisées à hauteur de 0,91 M€ ont permis d’e
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 75 -->
 
 L’écart entre la LFI 2016 (5,93 M€ en AE et en CP) et l’exécution s’explique par la mis en réserve de 8 % et la contribution de la CRE aux économies réalisées sur le programme dans le cadre du décret d’avance du 2 juin 2016.
 
@@ -2597,7 +2532,6 @@ Le montant des dépenses d’intervention est de 84 602 € (en AE et en CP) dé
 - 5 000 € en AE et en CP au titre de la contribution annuelle au fonctionnement du MEDREG (Association des régulateurs énergie de la zone méditerranée).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p076-t162 pages=76 -->
 - **Titre** : ACTION N° 15 Mise en oeuvre du droit de la concurrence (Autorité de la concurrence)
@@ -2643,7 +2577,6 @@ Les dépenses de traductions (0,01 M€) sont consécutives à la nécessité de
 Les dépenses de documentation (0,15 M€) sont quasi exclusivement des abonnements économiques et juridiques à destination des services métiers de l’Autorité (supports papier et électronique).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 77 -->
 
 Les dépenses de formation (0,11 M€) recensent les actions de formation des personnels (0,03 M€) ainsi que les gratifications versées aux stagiaires de l’Autorité (0,08 M€).
 
@@ -2687,7 +2620,6 @@ Les dépenses pour immobilisations incorporelles de l’État comprennent :
 -l’acquisition d’un nouveau logiciel de perquisition informatique (53 639 € en AE et 49 578 € en CP) ; - l’achèvement de la refonte du socle technique de l’application métier PEGASE (345 825 € en AE et 399 903 € en CP).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p078-t175 pages=78 -->
 - **Titre** : ACTION N° 16 Régulation concurrentielle des marchés
@@ -2736,7 +2668,6 @@ Sur les 3 actions conduites par la DGCCRF, pour les principaux postes de dépens
 - les autres dépenses de titre 3 correspondent essentiellement aux crédits métiers alloués au Service national des Enquêtes pour 0,3 M€ en AE et en CP, et, aux DIRECCTE, DIECCTE et aux DD(CS)PP pour 0,9 M€ en
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 79 -->
 
 AE et en CP. Elles sont, par ailleurs, constituées des frais de déplacement et de changement de résidence pour 0,7 M€ en AE et en CP.
 
@@ -2784,7 +2715,6 @@ Il s’agit de dépenses de fonctionnement qui ont été imputées par erreur su
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les crédits de fonctionnement de la DGCCRF sont répartis entre les trois actions « régulation concurrentielle des marchés », « protection économique du consommateur » et « sécurité du consommateur ». Cette répartition a été effectuée sur la base des effectifs affectés à chacune des missions (cf. présentation du dispositif dans l'action 16).
 
@@ -2826,7 +2756,6 @@ L’action n° 17 comporte des dépenses d’intervention en faveur de l'institu
 Au-delà des missions qui lui sont confiées en application des articles L. 822-1 et suivants et R. 822-1 et suivants du code de la consommation (campagnes d'information des consommateurs et de prévention des risques liés à la consommation), l’INC s’est vu confier d’autres missions de service public (décrets des 13 juillet et 18 octobre 2010 pris en application de la loi du 1er juillet 2010) : la gestion de l’enveloppe budgétaire consacrée aux centres techniques régionaux de la consommation (CTRC) dans le cadre de conventions de mutualisation entre l’INC et les CTRC et l’appui technique à des commissions indépendantes (Commission de sécurité des consommateurs, commission des clauses abusives et commission de médiation de la consommation). Cet appui concerne aujourd’hui la commission des clauses abusives. En effet, la commission de la médiation a été supprimée avec la création auprès de la DGCCRF de la commission d’évaluation et de contrôle de la médiation de la consommation en 2015 et la commission de la sécurité des consommateurs a été supprimée par la loi n° 2017-55 du 20 janvier 2017.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 81 -->
 
 C’est ainsi qu’en 2016, l’INC a perçu une subvention de 4,7 M€ intégrant les crédits des centres techniques régionaux de la consommation et les dotations des commissions placées auprès de lui.
 
@@ -2872,7 +2801,6 @@ Le CREDOC, association loi 1901, est un organisme de recherche au service des ac
 Les crédits de fonctionnement de la DGCCRF sont répartis entre les trois actions « régulation concurrentielle des marchés », « protection économique du consommateur » et « sécurité du consommateur ». Cette répartition a été effectuée sur la base des effectifs affectés à chacune des missions corrigée (cf. présentation du dispositif dans l'action 16).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Ainsi, l’action 18, qui a reçu dans le PAP 19,10 % des effectifs de la direction, a porté la réalisation de 17,29 % en AE et 16,20 % en CP des crédits de fonctionnement 2016 de la DGCCRF.
 
@@ -2912,7 +2840,6 @@ Les dépenses réalisées au titre de l’activité « Garantie » de la Banque 
 Tous les fonds de garantie de Bpifrance Financement ont été ouverts dans les DOM depuis 2014, suite à la fermeture du fonds de garantie spécifique (catégorie 62, « transfert aux entreprises » à hauteur de 23 M€ en AE et en CP).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 83 -->
 
 <!-- tableau id=p083-t162 pages=83 -->
 - **Titre** : ACTION N° 21 Développement du tourisme
@@ -2970,7 +2897,6 @@ Les marchés d’enquête statistiques et les études en matière de tourisme on
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Transferts aux entreprises
 
@@ -3028,7 +2954,6 @@ Les dépenses se répartissent comme suit :
 Ces dépenses de fonctionnement ont financé l’organisation de conférences, l’une sur le financement de l’Économie sociale et solidaire (ESS), l’autre autour d’une dynamique internationale avec des partenaires européens et du Magreb ainsi que l’organisation d’un appel à projets pour apporter aux entreprises de l’ESS lauréates un accompagnement à une ouverture européenne. Ces crédits sont également mobilisés pour le co-financement d’études sur les filières économiques les plus porteuses de potentiel de développement pour l’ESS.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 85 -->
 
 <!-- tableau id=p085-t164 pages=85 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3055,7 +2980,6 @@ Une partie de ces crédits sont déconcentrés pour soutenir le rôle central de
 Des subventions allouées aux associations et organismes de l’ESS dans le cadre de réserves parlementaires pour un montant de 0,35 M€.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -3082,7 +3006,6 @@ Des subventions allouées aux associations et organismes de l’ESS dans le cadr
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 87 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -3122,7 +3045,6 @@ Prévision Réalisation
 Schéma d’emplois 2016 en ETP -11
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3169,7 +3091,6 @@ Une dotation exceptionnelle a été versée à l’ANFR en 2016, pour l’achat 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 89 -->
 
 <!-- tableau id=p089-t130 pages=89 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3213,7 +3134,6 @@ Avertissement
 Les dépenses par destination en compte financier 2016 ne sont pas disponibles, en l’absence de système d’information financière adapté en GBCP (2e vague GFI) en 2016.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p090-t149 pages=90 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3276,7 +3196,6 @@ Les dotations de fonctionnement ont  été consommées à hauteur de 12,56 M€,
 - - 0, 27 M€ pour les autres dépenses de fonctionnement (publications, communications).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 91 -->
 
 ### Dépenses d’investissement
 
@@ -3320,7 +3239,6 @@ Le solde excédentaire de 55 K€ est dû à :
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p092-t138 pages=92 -->
 - **Unité** : (en milliers d’euros)
@@ -3369,7 +3287,6 @@ L’exécution est de 298,48 ETPT pour un plafond de 305 ETPT. Le schéma d’em
 Les autres emplois en fonction dans l’opérateur, mais non rémunérés par l’opérateur, correspondent au poste de Président du Conseil d’administration et à deux fonctionnaires mis à disposition par le Haut-commissariat de la République en Nouvelle-Calédonie.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 93 -->
 
 ### EPARECA - Etablissement public national pour l'aménagement et la restructuration des espaces commerciaux et artisanaux
 
@@ -3403,7 +3320,6 @@ Les objectifs stratégiques du COP 2016-2020 sont les suivants :
 L’écart entre la réalisation 2016 (5 861 743 €) et la LFI 2016 (6 146 958 €) correspond à la mise en réserve (285 215 €).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -3460,7 +3376,6 @@ Les dépenses de fonctionnement ont été consommées à hauteur de 3,949 soit 1
 - +333 K€ de dépenses d’exploitation des centres commerciaux liés au décalage dans le temps de leur cession.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 95 -->
 
 ### Dépenses d’investissement
 
@@ -3517,7 +3432,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p096-t125 pages=96 -->
 - **Unité** : (en milliers d’euros)
@@ -3566,7 +3480,6 @@ L’excédent budgétaire de 1,733 K€ est la résultante des éléments suivan
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 97 -->
 
 <!-- tableau id=p097-t126 pages=97 -->
 - **Unité** : (en milliers d’euros)
@@ -3605,7 +3518,6 @@ Le compte financier pour 2016 affiche un résultat patrimonial déficitaire de 3
 À la clôture de l’exercice, le FNPCA dispose d’une trésorerie de 3 421 411 €.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -3662,7 +3574,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 99 -->
 
 <!-- tableau id=p099-t149 pages=99 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3720,7 +3631,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 471
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p100-t126 pages=100 -->
 - **Unité** : (en milliers d’euros)
@@ -3763,7 +3673,6 @@ Le FNPCA ne prévoit pas d’opérations de trésorerie :
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 101 -->
 
 ### INPI - Institut national de la propriété industrielle
 
@@ -3812,7 +3721,6 @@ Les produits de cessions d’éléments d’actifs, inscrits jusqu’en 2015, en
 La variation du fonds de roulement, telle qu’elle ressort de l’exécution budgétaire, s’établit à 5,5 M€. Les opérations budgétaires ne tiennent pas compte des opérations comptables consécutives au changement de méthode comptable initiée en 2016 (mode de comptabilisation du chiffre d’affaires), car il s’agit de mouvements hors budget. Le tableau de financement corrigé des opérations comptables fait apparaître une variation réelle du fonds de roulement de -57,6 M€.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 L’écart constaté entre le budget initial et le compte financier, sur les « autres ressources » s’explique notamment par le retard dans la vente du bâtiment de Nanterre.
 
@@ -3857,7 +3765,6 @@ Les écarts entre le budget initial et l’exécution concernant « Gérer l’I
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 103 -->
 
 <!-- tableau id=p103-t125 pages=103 -->
 - **Unité** : (en milliers d’euros)
@@ -3919,7 +3826,6 @@ Les écarts sur les crédits d’investissement s’expliquent par le report en 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p104-t174 pages=104 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3958,7 +3864,6 @@ La diminution des subventions a été compensée par l’augmentation des ressou
 Interventions Par rapport à 2015, la contribution aux résultats des activités opérationnelles (ressources – coûts opérationnels directs) a augmenté de 4,3 M€. Cette amélioration a été notamment portée par le métier Export à travers d’une part l’activité VIE du fait de la croissance du nombre de VIE de 6 % (moyenne de 9 196 VIE en 2016 contre 8 698 VIE en
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 105 -->
 
 2015[TB1] ) et d’autre part de l’activité hors VIE (opérations collectives et prestations individuelles) du fait du renforcement du partenariat avec BPI et de l’amélioration de la contribution aux résultats des salons.
 
@@ -3992,7 +3897,6 @@ Les dotations aux provisions augmentent de 3,6 M€ (de 12,3 M€ en 2015 à 14,
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -4053,7 +3957,6 @@ Pour les dépenses de fonctionnement, la gestion budgétaire en AE et en CP a é
 Pour les dépenses d’investissement, le décalage est lié à essentiellement à des projets informatiques engagés avant le 01/01/2016 et qui ont donné lieu à des CP sur 2016 (projets non finalisés au 31/12/2015).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2016 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 107 -->
 
 <!-- tableau id=p107-t162 pages=107 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4113,7 +4016,6 @@ Concernant les recettes fléchées, l’encaissement du solde du financement de 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p108-t126 pages=108 -->
 - **Unité** : (en milliers d’euros)
@@ -4146,7 +4048,6 @@ Concernant les recettes fléchées, l’encaissement du solde du financement de 
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 109 -->
-<!-- entete-page: PROGRAMME 343 -->
 
 # Plan 'France Très haut débit'
 
@@ -4162,7 +4063,6 @@ Concernant les recettes fléchées, l’encaissement du solde du financement de 
 <!-- /sommaire -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Plan 'France Très haut débit' Programme n° 343 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4193,7 +4093,6 @@ Du fait de la pluri-annualité des projets, seuls 136 M€ de subventions ont à
 4Les chiffres correspondent au nombre de dossiers déposés et non de projets.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Plan 'France Très haut débit' Programme n° 343 111 -->
 
 Ce Plan permet à l’État de s’engager auprès des collectivités et de cofinancer les projets de déploiement d’infrastructures de réseaux à très haut débit afin de favoriser le développement des nouvelles technologies et de l’économie numérique sur l’ensemble du territoire national.
 
@@ -4204,7 +4103,6 @@ Ce Plan permet à l’État de s’engager auprès des collectivités et de cofi
 ### INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Plan 'France Très haut débit' Programme n° 343 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4247,12 +4145,10 @@ L’indicateur concerne l’ensemble des projets de l’action 1 "Réseaux d’i
 Au 31 décembre 2016, 66 % des logements et locaux professionnels de la zone d’intervention des collectivités territoriales seront éligibles au très haut débit d’ici 2022 (40 % en FttH, 26 % en FttN/VDSL2). Ce résultat est conforme à la prévision actualisée de 2016 pour le taux de couverture FttH et supérieur à la prévision pour les technologies FttN/VDSL2. L’augmentation du taux de couverture en THD relatif aux technologies FttN/VDSL2 est due à l’actualisation et à une meilleure prise en compte des données de modernisation du réseau cuivre historique. Au 31 décembre 2016, 75 projets de collectivités territoriales, recouvrant 86 départements, avaient reçu un accord préalable de principe de l’État. Ces projets prévoient la couverture en FttH d’environ 7 millions de locaux.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Plan 'France Très haut débit' Programme n° 343 113 -->
 
 Il convient de noter que l’objectif d’une couverture intégrale du territoire en très haut débit repose sur la mobilisation de technologies hertziennes (satellite, 4G fixe/LTE)  pour une part estimée à environ 15 % des locaux de la zone d’interventions des collectivités territoriales. Ces technologies en développement ne sont pas intégrées dans le calcul de l’indicateur. Le développement commercial très récent des box 4G fixe laisse penser que le très haut débit fixe hertzien pourra se développer d’ici la fin de la décennie. L’incertitude quant aux évolutions technologiques et commerciales des solutions hertziennes constituent un facteur de risque pour l’atteinte de l’objectif d’une couverture intégrale du territoire en très haut débit. Dans ce contexte, l’articulation entre les différentes technologies sera un sujet d’attention pour la mise en œuvre du plan dans les années à venir.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Plan 'France Très haut débit' Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4287,7 +4183,6 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Plan 'France Très haut débit' Programme n° 343 115 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4313,7 +4208,6 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Plan 'France Très haut débit' Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p116-t237 pages=116 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4336,7 +4230,6 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 (*) y.c. FDC et ADP
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Plan 'France Très haut débit' Programme n° 343 117 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4365,7 +4258,6 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Plan 'France Très haut débit' Programme n° 343 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4416,7 +4308,6 @@ Le dégel de la réserve et des reports a été réalisé le 13 mai 2016 à haut
 Aucun mouvement de fongibilité asymétrique n’a été réalisé en 2016.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Plan 'France Très haut débit' Programme n° 343 119 -->
 
 <!-- tableau id=p119-t161 pages=119 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4452,7 +4343,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Plan 'France Très haut débit' Programme n° 343 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4463,7 +4353,6 @@ Aucune ouverture de crédits de paiement n’est prévue avant 2018, du fait, d�
 Les restitutions négatives dans le système d’information des crédits ouverts et consommés sur le programme sont dues à des redéploiements qui sont intervenus dans le cadre des programmes d’investissements d’avenir (PIA). Ces redéploiements ont impacté les crédits ouverts par la voie d’annulation de 13 M€ en AE et en CP en loi de finances rectificative pour 2016. Ces redéploiements se traduisent également par des rétablissements de crédits qui diminuent d’autant les montants de consommation 2016. Ce redéploiement est neutre pour le résultat final de cet échéancier.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Plan 'France Très haut débit' Programme n° 343 121 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4504,7 +4393,6 @@ Le fait marquant de la gestion 2016 sur le programme 343 a été la signature le
 Ces nouvelles dépenses réduisant la capacité de financement des réseaux d’initiative publique fixes (RIP) par le Fonds national pour la société numérique (FSN), il a été nécessaire d’ouvrir des AE à due concurrence en LFR (296 M€) sur le programme 343 afin de rétablir l’équilibre budgétaire du dispositif.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Plan 'France Très haut débit' Programme n° 343 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les crédits disponibles s’élevaient en fin de gestion à 791,9 M€ en AE, qui résultaient de la LFI 2016 :
 
@@ -4545,7 +4433,6 @@ Ces 13M€ ont ensuite été annulés sur le P 343 pour être ouverts en LFR sur
 [^1]: [1] Ouverture nette LFR en AE : 283,1 M€ après contraction avec un rétablissement de crédits réalisés au titre de redéploiement PIA (13M€). [ 2 ] Ces imputations sur le FSN réduisent la capacité de financement des RIP par le FSN. Il convient donc d’ouvrir les AE à due concurrence sur le P343 afin de rétablir l’équilibre budgétaire du dispositif.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Plan 'France Très haut débit' Programme n° 343 123 -->
 
 <!-- tableau id=p123-t150 pages=123 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -4558,7 +4445,6 @@ Ces 13M€ ont ensuite été annulés sur le P 343 pour être ouverts en LFR sur
 Cette exécution représente le rétablissement de crédits opérés dans le cadre du redéploiement entre actions du PIA précité (cf. Dépenses de fonctionnement).
 
 <!-- p. 125 -->
-<!-- entete-page: PROGRAMME 220 -->
 
 # Statistiques et études économiques
 
@@ -4574,7 +4460,6 @@ Cette exécution représente le rétablissement de crédits opérés dans le cad
 <!-- /sommaire -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4601,7 +4486,6 @@ Le traitement des nouvelles déclarations sociales nominatives, effectué tout a
 Enfin l'Insee a mis en ligne, dans les délais annoncés, un nouveau site internet offrant une ergonomie et un design revus. Il propose aussi une offre éditoriale mieux structurée et une accessibilité améliorée pour tous les publics. Ce nouveau site s'inscrit également dans une stratégie de communication externe enrichie et rénovée pour toucher les jeunes générations, ce qui représente un défi majeur identifié par la stratégie « Insee Horizon 2025 ».
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Statistiques et études économiques Programme n° 220 127 -->
 
 - L'Insee adapte ses travaux aux évolutions législatives.
 
@@ -4628,7 +4512,6 @@ L’année 2016 était celle du 70e anniversaire de l'Insee. Durant ces décenni
 L'Institut poursuit sa réorganisation territoriale, dans le souci du service rendu aux agents et de la rationalisation des moyens. Le transfert de la paye à Metz est maintenant effectif et le déploiement de nouveaux sites de gestion financière est en cours. La migration des applications informatiques à Metz se poursuit et devrait s'achever en 2017.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Suite à la réforme territoriale, les directions régionales s’adaptent au nouveau contexte local et à leurs changements organisationnels internes tout en répondant aux besoins d’information statistique sur les nouvelles régions. Des perspectives claires ont été définies pour tous les sites anciennement sièges de direction régionale afin notamment de consolider leurs activités dans la durée et d’atteindre, d’ici fin 2017 dans la plupart des cas, la configuration cible établie.
 
@@ -4650,7 +4533,6 @@ Enfin le nouveau site de la direction générale a été choisi ; les travaux pr
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 129 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4688,7 +4570,6 @@ Depuis septembre 2014, un nouveau règlement du système européen des comptes n
 Les indices économiques conjoncturels ont eux aussi été envoyés à Eurostat aux dates prévues par les engagements européens. Néanmoins, s’agissant des données de février relatives au commerce de détail, une erreur anodine a nécessité que les séries soient renvoyées. Ces données corrigées ont été transmises très rapidement (le 5 avril, l'envoi étant dû pour le 31 mars) et, dans le fichier de synthèse, Eurostat n'a imputé aucun retard à l'Insee, de sorte que la cible de ce sous-indicateur peut être considérée comme ayant été atteinte.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -4719,7 +4600,6 @@ Près de cinq millions de logements ont été recensés. La collecte du recensem
 Les deux autres phases du processus se sont elles aussi déroulées conformément au calendrier prévisionnel. Les envois des dix-sept lots de saisie au prestataire externe d'acquisition des données ont été faits selon le calendrier prévu. La saisie de ces lots était terminée et validée par l'Insee le 1 er septembre 2016, permettant la publication, le 31 décembre 2016, du décret d'authentification des populations légales entrant en vigueur au 1 er janvier 2017.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 131 -->
 
 ### OBJECTIF N° 3
 
@@ -4754,7 +4634,6 @@ Les efforts menés pour réduire et mieux répartir la charge de réponse aux en
 L’effet de ces dispositions est mesuré par le calcul du temps médian de réponse aux enquêtes qui reste cette année encore à un niveau acceptable.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 4
 
@@ -4791,7 +4670,6 @@ L'indicateur, résultat du rapport des coûts totaux sur la durée totale d'inte
 Les coûts liés à l'enquête ont progressé eux aussi, mais moins nettement, en raison principalement d'une revalorisation statutaire des rémunérations des enquêteurs en 2016 dont un acompte a été versé en fin d'année. Une partie de ces coûts a par ailleurs été compensée par la baisse des frais de logistique liés à la réalisation de cette enquête, notamment grâce à un nouveau marché sur la transmission des données.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 133 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4842,7 +4720,6 @@ Les coûts liés à l'enquête ont progressé eux aussi, mais moins nettement, e
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4885,7 +4762,6 @@ Les coûts liés à l'enquête ont progressé eux aussi, mais moins nettement, e
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 135 -->
 
 <!-- tableau id=p135-t237 pages=135 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4914,7 +4790,6 @@ Les coûts liés à l'enquête ont progressé eux aussi, mais moins nettement, e
 (*) y.c. FDC et ADP
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p136-t237 pages=136 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4927,7 +4802,6 @@ Les coûts liés à l'enquête ont progressé eux aussi, mais moins nettement, e
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 137 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4977,7 +4851,6 @@ Les coûts liés à l'enquête ont progressé eux aussi, mais moins nettement, e
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p138-t233 pages=138 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -5022,7 +4895,6 @@ Les coûts liés à l'enquête ont progressé eux aussi, mais moins nettement, e
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 139 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5065,7 +4937,6 @@ Les actions n° 01 « Infrastructure Statistique », n° 02 « Information sur l
 Le PLF 2016 prévoyait 437,2 M€ en AE et 437 M€ en CP (hors fonds de concours et attribution de produits). Un amendement parlementaire visant à garantir le respect de la norme de dépense en valeur de l’État à hauteur de -0,3 M€ en AE et en CP sur les crédits hors titre 2 ainsi qu’un amendement parlementaire destiné à mettre en œuvre les mesures prévues par le protocole relatif à l’avenir de la fonction publique et à la modernisation des parcours professionnels, des carrières et des rémunérations (PPCR) de +0,9 M€ sur les crédits en titre 2 en AE et en CP ont porté les crédits ouverts par la LFI à 437,8 M€ en AE et 437,6 M€ en CP.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -5104,7 +4975,6 @@ REPORTS : Arrêté du 1 mars 2016 portant report de crédits de 481 221€ en AE
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 141 -->
 
 Les dotations du programme 220 pour l'année 2016 ont fait l'objet de mises en réserve à hauteur des montants suivants :
 
@@ -5152,7 +5022,6 @@ Entre 2015 et 2016, l'évolution de la consommation d'emplois à périmètre con
 Les corrections techniques (5 ETPT) sont liées essentiellement à une redistribution des effectifs entre catégories, les promotions inter-catégorielles n'étant pas identifiées dans le tableau de variation des effectifs (en ETP).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p142-t150 pages=142 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -5201,7 +5070,6 @@ Le nombre de départs constatés en 2016 est supérieur aux prévisions de dépa
 Les recrutements comprennent les concours externes ou internes (dès lors que les lauréats étaient extérieurs au programme), ainsi que les contrats supérieurs ou inférieurs à un an.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 143 -->
 
 Le PLF 2016 prévoyait 292 entrées. In fine, les mouvements réellement intervenus en 2016 s’élèvent, hors transferts, à 498 ETP dont 146 primo-recrutements, récapitulés ci-dessus. Cet écart s’explique principalement par des mouvements en retour de services statistiques ministériels ou d’autres organismes plus importants que prévus, en partie pour compenser les mouvements de sorties décrits au paragraphe précédent, ainsi que par une augmentation des recrutements d’enquêteurs rendue nécessaire par un taux de rotation plus élevé qu’anticipé.
 
@@ -5247,7 +5115,6 @@ Les emplois en administration centrale comprennent les agents en poste sur les s
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La consommation des emplois du programme pour 2016, soit 5 335 ETPT, se ventile comme suit entre ses actions :
 
@@ -5289,7 +5156,6 @@ Le ratio est stable par rapport à 2015, les effectifs gérants étant identique
 [^5]: 5 641 572
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 145 -->
 
 <!-- tableau id=p145-t138 pages=145 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5348,7 +5214,6 @@ Le montant des prestations relatives à l’allocation de retour à l’emploi s
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L'exécution des crédits de titre 2 hors CAS Pensions du programme s'est élevée en 2016 à 264,3 M€, soit une exécution inférieure de -5,6 M€ au PLF 2016, en raison notamment :
 
@@ -5386,7 +5251,6 @@ Les coûts moyens indiciaires et indemnitaires d’entrées/sorties par catégor
 Pour la catégorie A+, les coûts d’entrée sont supérieurs à ceux inscrits dans le PAP 2016 et les coûts de sortie sont inférieurs. Les coûts des entrants, pour cette catégorie, sont supérieurs aux coûts des sortants en raison de plusieurs facteurs ; les effets portent sur une très petite population et sont donc très sensibles aux mobilités. En 2016, les retours sur le programme 220 ont concerné des agents seniors alors que les sorties ont relativement plus concerné des agents en première partie de carrière. Ces mouvements s’inscrivent pour l’essentiel dans la politique d’essaimage des corps de l’Insee vers les services statistiques ministériels et autres organismes.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 147 -->
 
 Pour la catégorie A, les coûts d’entrée sont inférieurs à ceux inscrits dans le PAP 2016 tandis que les coûts de sortie sont supérieurs. Pour la catégorie B, les coûts d’entrée sont légèrement plus élevés que ceux inscrits dans le PAP 2016 et les coûts de sortie sont inférieurs. Pour la catégorie C, les coûts d’entrée en réalisation sont légèrement supérieurs à la prévision alors que les coûts de sortie sont quasiment identiques.
 
@@ -5426,7 +5290,6 @@ Elle a également permis de financer le plan ministériel de qualification déci
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours,…) est portée par le secrétariat général du ministère de l’économie et des finances : les principaux dispositifs, montants et bénéficiaires sont présentés dans le RAP du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### GRANDS PROJETS INFORMATIQUES
 
@@ -5469,7 +5332,6 @@ L’évolution du projet en termes de délais s’explique principalement par le
 Comme annoncé en 2015, les moyens humains consacrés au projet ont commencé à décroître progressivement à l'automne 2016, la conclusion restant programmée pour l'été 2017.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 149 -->
 
 <!-- tableau id=p149-t161 pages=149 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5505,7 +5367,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5514,7 +5375,6 @@ En fin d’exercice 2016, le montant des engagements non couverts par des crédi
 Les restes à payer actifs concernent principalement des baux privés pour 3,3 M€ et le marché de location de matériel d’impression pour 0,4 M€. Par ailleurs, le montant des charges à payer s’élève à 3,9 M€, en légère augmentation par rapport à 2015.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 151 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5560,7 +5420,6 @@ Les dépenses relatives au recensement de la population, qui intègrent dans Cho
 - 0,5 M€ en AE et 0,6 M€ en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 DÉPENSES DE FONCTIONNEMENT ET D’INFORMATIQUE HORS RECENSEMENT (4,2 M€ en AE et 4,4 M€ en CP).
 
@@ -5612,7 +5471,6 @@ Ce poste comprend la dotation forfaitaire versée aux communes pour le recenseme
 L’action n° 02 « Information sur les entreprises et synthèse économique » concerne essentiellement les enquêtes auprès des entreprises. Elle comprend les statistiques structurelles – enquêtes de branche et données issues d’ESANE (Élaboration des Statistiques Annuelles d’Entreprises) – et les statistiques conjoncturelles d’entreprises comme l’indice de la production industrielle, l’indice des prix de vente dans l’industrie, l’observation et le diagnostic concernant l’industrie française et le tourisme, les enquêtes de conjoncture.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 153 -->
 
 Au titre de cette action, 643 ETPT ont été consommés, répartis en 74 ETPT d’agents de catégorie A+, 163 ETPT d’agents de catégorie A, 282 ETPT d’agents de catégorie B et 124 ETPT d’agents de catégorie C.
 
@@ -5656,7 +5514,6 @@ Il faut noter que certaines dépenses sont susceptibles d’être rattachées pa
 Ces dépenses correspondent à des investissements informatiques.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p154-t162 pages=154 -->
 - **Titre** : ACTION N° 03 Information démographique et sociale
@@ -5701,7 +5558,6 @@ Les autres dépenses de cette action correspondent, pour partie, à des frais g�
 Il faut noter que certaines dépenses sont susceptibles d’être rattachées par défaut à l’action « Pilotage et soutien », lorsqu’il s’agit de facturation globale, notamment pour l’affranchissement, la téléphonie mobile ou encore des frais de déplacement.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 155 -->
 
 <!-- tableau id=p155-t150 pages=155 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5755,7 +5611,6 @@ Les dépenses se répartissent en cinq grandes catégories :
 - 0,9 M€ en AE et 0,8 M€ en CP pour l’achat et la location d’équipement et de fournitures, et l’entretien mobilier ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - 1,8 M€ en AE et 1,3 M€ en CP de dépenses de fluides ;
 
@@ -5801,7 +5656,6 @@ Les immobilisations corporelles et incorporelles informatiques se montent à 1,4
 La dépense concerne une subvention versée par le centre de formation de Libourne à l’association des stagiaires « du CEFIL » (Centre de formation de l’INSEE à Libourne).
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 157 -->
 
 <!-- tableau id=p157-t162 pages=157 -->
 - **Titre** : ACTION N° 06 Action régionale
@@ -5832,7 +5686,6 @@ Les dépenses de fonctionnement de cette action s’élèvent à 0,4 M€ en AE 
 Les dépenses sont pour l’essentiel, des dépenses d’impression, d’affranchissement, de documentation et d’études et de frais de réception pour 0,2 M€ en AE et en CP et de frais de déplacement pour 0,2 M€ en AE et en CP.
 
 <!-- p. 159 -->
-<!-- entete-page: PROGRAMME 305 -->
 
 # Stratégie économique et fiscale
 
@@ -5848,7 +5701,6 @@ Les dépenses sont pour l’essentiel, des dépenses d’impression, d’affranc
 <!-- /sommaire -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5871,7 +5723,6 @@ Sur le plan international, l’année 2016 aura été marquée par la signature 
 La DG Trésor a été fortement mobilisée pour conseiller le Gouvernement dans le cadre de la préparation des sommets internationaux (G20 à Hangzhou et G20 « Finances » à Chengdu, réunion de l’Eurogroupe et de l’Ecofin, réunions des ministres des finances de la zone franc). En outre, une conférence internationale de haut niveau a été organisée à
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Stratégie économique et fiscale Programme n° 305 161 -->
 
 Bercy par la DG Trésor à l’occasion du 60e anniversaire du Club de Paris5, marqué par l’adhésion de deux nouveaux pays (Corée du Sud et Brésil). L’expertise de la DG Trésor en matière de financements multilatéraux a, par ailleurs, été nécessaire pour l’octroi par la France de facilités de garanties dans le cadre du lancement de l’initiative de la Banque mondiale pour la région Moyen-Orient et Afrique du Nord (MENA).
 
@@ -5882,7 +5733,6 @@ L'activité de la DLF, pour sa part, a également été soutenue en 2016, tant a
 [^5]: 5 Le Club de Paris est un groupe informel de 21 pays créanciers dont le rôle est de trouver des solutions aux difficultés de paiement des nations endettées. La Présidence du Club de Paris est assurée par la directrice générale du Trésor.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Le logement reste un axe fort de la politique fiscale. Un nouveau dispositif incitatif en faveur de la mise en location de logements anciens conventionnés (dispositif "Cosse") a été créé en loi de finances rectificative pour 2016, ciblé sur les zones tendues et ouvrant droit à une déduction spécifique dont les taux sont différenciés en fonction, d'une part, du niveau de tension du marché locatif dans la zone considérée et, d'autre part, du recours à une solution d'intermédiation locative. Par ailleurs, afin de renforcer la relance de la production de logements neufs et la mise sur le marché d'une nouvelle offre locative dans le secteur intermédiaire, la loi de finances pour 2017 proroge, jusqu'au 31 décembre 2017, le dispositif de réduction d'impôt sur le revenu dit "Pinel" en faveur des contribuables qui acquièrent ou font construire des logements neufs qu'ils s'engagent à donner en location, dans le respect du plafond de loyer et de ressources du locataire. Enfin, pour accroître l'efficience des aides fiscales en faveur des investissements réalisés dans le secteur de la location meublée non professionnelle, le dispositif "Censi-Bouvard" est recentré sur la construction de résidences accueillant des étudiants et des personnes âgées ou handicapées. Enfin, l’action de la France en faveur de la lutte contre la fraude et l'évasion fiscale s'est poursuivie en 2016. Sur le plan international, la France a activement participé aux travaux multilatéraux et européens pour appliquer le nouveau standard international d'échange automatique d'informations sur les comptes financiers qui doit couvrir une centaine d'États et de territoires en 2018. En 2016, le cadre juridique applicable a été complété afin d'assurer dès 2017 la mise en œuvre de ce mécanisme par la France. Celle-ci joue, en outre, un rôle moteur à l'OCDE pour mettre en œuvre le projet de lutte contre l'érosion des bases d'imposition et les transferts de bénéfices (BEPS), dont les conclusions ont été adoptées par les chefs d'État du G20 en 2015. Il permettra de lutter contre les abus et de mieux répondre aux situations de double imposition qui pénalisent les contribuables, tandis qu’au niveau national, les lois de finances votées en 2016 ont permis la modernisation des procédures de contrôle fiscal – création d'une procédure de contrôle à distance, d'un droit d'audition ou encore simplification du droit de visite - pour davantage d'efficacité.
 
@@ -5906,7 +5756,6 @@ Le logement reste un axe fort de la politique fiscale. Un nouveau dispositif inc
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 163 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5938,7 +5787,6 @@ Commentaires techniques
 Source des données : DG Trésor et Insee. Mode de calcul : le tableau fait apparaître les écarts (en points de pourcentage) entre les prévisions de croissance du PIB et d’inflation effectuées par le Gouvernement d’une part, par les instituts de conjoncture d’autre part, et la réalisation constatée. "Consensus Economics (Forecast)" : organisme privé charge de collecter et publier des prévisions macroéconomiques réalisées par plus de 700 économistes pour une centaine de pays.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.2 Fiabilité des prévisions de recettes fiscales
 
@@ -5981,7 +5829,6 @@ La prévision initiale pour l’année 2016 s’élevait à 286,0 milliards d’
 6Le taux de croissance du PIB 2015 a été actualisé à +1,3 % (postérieurement au RAP 2015 qui reposait sur des données Insee au 25/03/2016).
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 165 -->
 
 dynamique qu’escompté, puis dans la loi de finances rectificative pour 2016 (285,3 milliards d’euros), sous l’effet de transferts complémentaires de recettes aux administrations locales et de sécurité sociale. La réalisation s’est établie à 284,1 milliards d’euros, soit un écart de -0,6 % à la prévision figurant dans le projet de loi de finances pour 2017 et un écart de -0,4 % à la prévision de la loi de finances rectificative. Les moins-values de recettes par rapport à la prévision retenue dans la loi de finances rectificative sont principalement concentrées sur l’impôt sur les sociétés et les autres recettes fiscales nettes.
 
@@ -6020,7 +5867,6 @@ Commentaires techniques
 Source des données : DLF Mode de calcul : l’indicateur mesure le pourcentage d’instructions fiscales publiées au Bulletin officiel des finances publiques (BOFIP) dans un délai de six mois à compter de la date d’entrée en vigueur des dispositions commentées, parmi l’ensemble des instructions attendues pour les textes de loi entrés en vigueur entre le 1er septembre de l’année N-1 et le 31 août de l’année N.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Le délai est calcule pour chaque disposition en fonction de sa date d’entrée en vigueur et non pas de façon uniforme a partir de la date de publication du texte de loi au Journal Officiel de la République française. Cet indicateur inclut les seules instructions fiscales publiées au Bulletin officiel des finances publiques (BOFIP). Il n’inclut ni les décrets, contrairement à la réalisation afférente a l’année 2014 qui est indiquée pour mémoire, ni les arrêtés. Le résultat de l’année N est calculé courant mars N+1 afin de pouvoir figurer dans le RAP. Compte tenu du fait que le délai fixé dans l’objectif est de six mois, le résultat de l’année N ne prend pas en compte les lois adoptées après le mois d’août de cette même année. Pour éviter toute rupture et couvrir une année complète, l’appréciation du résultat de l’année N se fait donc sur la base des lois adoptées entre le 1 er septembre de l’année N-1 et le 31 août de l’année N.
 
@@ -6055,7 +5901,6 @@ Le calcul relatif aux publications actualisées est établi au regard d’un « 
 En 2016, 82 % des services économiques ont mis une information économique pertinente et actualisée à la disposition du public, et plus particulièrement des entreprises. Ce résultat est inférieur de 3 points à la prévision actualisée pour 2016, mais en amélioration par rapport à 2015. Les efforts qui continueront d’être déployés en matière de mobilisation des services économiques sur les enjeux de communication et de sensibilisation des interlocuteurs extérieurs ("outreach") devraient permettre d’atteindre la cible de 95 % de pages à jour d’ici fin 2017.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 167 -->
 
 ### OBJECTIF N° 4
 
@@ -6101,7 +5946,6 @@ En 2016, 82 % des services économiques ont mis une information économique pert
 Le délai moyen de traitement d’un dossier sur l’ensemble de la procédure s’établit à 3,88 mois à fin décembre 2016, soit très légèrement au-dessous de la prévision fixée (3,9 mois). Ce résultat s’inscrit dans le contexte du plein effet des dispositions introduites par la loi n° 2013-672 du 26 juillet 2013 de séparation et de régulation des activités bancaires qui a introduit de nouvelles dispositions visant à simplifier et à accélérer la procédure de traitement des situations de surendettement. Ainsi, le réexamen automatique des dossiers de surendettement à l’issue d’une phase de suspension d’exigibilité a été supprimé. De même, il est désormais possible d’éviter une phase de négociation amiable lorsque celle-ci est manifestement vouée à l’échec.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### En ce qui concerne l’indicateur 4.2
 
@@ -6114,7 +5958,6 @@ Le premier sous-indicateur mesure le coût moyen d’un dossier évalué à part
 Le second sous-indicateur relatif au nombre moyen de dossiers traités par agent  est en progression par rapport à l’exercice 2015 compte tenu de la baisse des effectifs mobilisés au sein de la Banque de France dans l’accomplissement de la prestation de tenue des secrétariats des commissions de surendettement.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 169 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6157,7 +6000,6 @@ Le second sous-indicateur relatif au nombre moyen de dossiers traités par agent
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6192,7 +6034,6 @@ Le second sous-indicateur relatif au nombre moyen de dossiers traités par agent
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 171 -->
 
 <!-- tableau id=p171-t237 pages=171 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6232,7 +6073,6 @@ Le second sous-indicateur relatif au nombre moyen de dossiers traités par agent
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6280,7 +6120,6 @@ Le second sous-indicateur relatif au nombre moyen de dossiers traités par agent
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 173 -->
 
 <!-- tableau id=p173-t164 pages=173 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -6320,7 +6159,6 @@ Le second sous-indicateur relatif au nombre moyen de dossiers traités par agent
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES7
 
@@ -6347,20 +6185,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 175 -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 175 -->
 
 [^8]: 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6407,7 +6241,6 @@ Les crédits ouverts en loi de finances initiale (hors fonds de concours et attr
 - un transfert de crédits par le décret n° 2016-674 du 25 mai 2016 en provenance du programme 148 « Fonction Publique » pour un montant de 13 902 € en AE/CP dont 3 902 € en AE/CP sur le titre 2 et 10 000 € en AE/CP sur le hors titre 2. Ce mouvement est destiné à assurer le financement de l’apprentissage dans les services de l’État ;
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 177 -->
 
 - des annulations de crédits hors titre 2 à hauteur de 1 500 000 € en AE/CP dont 500 000 € sur la réserve de précaution. Elles visaient à gager des ouvertures pour le plan d’urgence pour l’emploi, le financement de l’allocation pour les demandeurs d’asile ainsi que le renforcement de la formation et des contrats aidés (décrets d’avance n° 2016-732 du 2 juin 2016 et n° 2016-1300 du 3 octobre 2016), grâce à une maîtrise accrue des dépenses de fonctionnement en administration centrale et dans le réseau de la DG Trésor ;
 
@@ -6446,7 +6279,6 @@ Des annulations de crédits sur la réserve de précaution ont été effectuées
 - 2 787 658 € en CP par le décret d’avance n° 2016-1652 du 2 décembre 2016.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Il a été nécessaire de procéder en fin de gestion à un dégel de la réserve de précaution à hauteur de 25 271 118 € en AE et 21 812 196 € en CP dont :
 
@@ -6492,7 +6324,6 @@ Entre 2015 et 2016, l'évolution de la consommation d'emplois est de +4 ETPT et 
 - des corrections techniques (+6 ETPT), liées essentiellement à une redistribution des effectifs entre catégories, les promotions inter-catégorielles et des recrutements hors schéma d'emplois (1,72 ETPT).
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 179 -->
 
 <!-- tableau id=p179-t150 pages=179 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -6543,7 +6374,6 @@ Les 80 ETP au 31 décembre 2016 (ligne « Autres ») regroupent : 21 ETP de l'Au
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le programme comprend 1 616 ETPT :
 
@@ -6582,7 +6412,6 @@ Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les ef
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA)
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 181 -->
 
 <!-- tableau id=p181-t138 pages=181 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6643,7 +6472,6 @@ Le montant des prestations relatives à l’allocation de retour à l’emploi a
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L'exécution des crédits de titre 2 hors CAS Pensions du programme s'est élevée en 2016 à 122,94 M€, en progression de 2,45 M€ par rapport à 120,49 M€ prévus en LFI, en raison de facteurs majorants et minorants :
 
@@ -6685,7 +6513,6 @@ Les coûts globaux constatés fin 2016 sur le programme excèdent ceux prévus e
 Pour la catégorie B, la rémunération moyenne d’activité des agents entrants est supérieure à celle des agents sortants du fait de taux d’indemnité de résidence à l’étranger très variables selon les pays d’affectation. Cette moyenne est par ailleurs peu significative, ne portant que sur 17 entrants et 18 sortants.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 183 -->
 
 <!-- tableau id=p183-t135 pages=183 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -6712,7 +6539,6 @@ Cette enveloppe a permis de financer, au titre des mesures statutaires, la mise 
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc.) est portée par le secrétariat général du ministère. Les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économique et financière ».
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p184-t161 pages=184 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6748,7 +6574,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 185 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6769,7 +6594,6 @@ Ces engagements seront couverts par des paiements en 2017 pour un montant de 10,
 - 0,26 M€ pour des dépenses de fonctionnement courant de l’administration centrale et du réseau.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6814,7 +6638,6 @@ Au titre de cette action, 708 ETPT ont été consommés répartis en 286 ETPT d�
 Aux termes de l’article L. 141-7 du code monétaire et financier, l’État rémunère la Banque de France des prestations qu’elle effectue pour son compte, de sorte à couvrir les coûts qu’elle engage dans l’exercice des missions d’intérêt général qui lui sont confiées. Les sept conventions techniques signées dans ce cadre concernent le secrétariat des commissions pour le traitement du surendettement, la tenue du compte du Trésor, la mise en circulation des monnaies métalliques, l’appui à la gouvernance de la zone franc, la gestion des accords de consolidation des dettes des États étrangers, les adjudications de valeurs du Trésor et, enfin, la gestion du fichier central des chèques, étant précisé que cette dernière mission est financée par une contribution des établissements de crédits.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 187 -->
 
 Le contrat de performance signé le 21 décembre 2011 entre l’État et la Banque de France prévoit la fixation d’un objectif de rémunération convenu entre les parties. La rémunération versée à la Banque de France en 2016 s’est établie à 250,02 M€. Les coûts afférents s’inscrivent dans une tendance baissière favorisée par la baisse du nombre de dossiers de surendettement déposés en 2016 (-10 % par rapport à 2015) mais aussi par les réformes engagées dans ce domaine depuis plusieurs années par la Banque de France et le Gouvernement. En effet, la modernisation de la gestion du surendettement a été poursuivie en 2016, permettant notamment de confirmer le mouvement de diminution des effectifs affectés à cette mission. Par ailleurs, la loi n° 2013-672 du 26 juillet 2013 de séparation et de régulation des activités bancaires, qui avait introduit de nouvelles dispositions visant à simplifier et à accélérer la procédure de gestion du surendettement, produit désormais son plein effet.
 
@@ -6845,7 +6668,6 @@ La consommation totale des AE a été diminuée de 1,61 M€ correspondant à de
 Les crédits nécessaires au fonctionnement de l’Agence France Trésor ont été consommés pour un montant de 0,29 M€ en AE et 0,17 M€ en CP. Ils sont essentiellement consacrés aux frais de promotion des valeurs du Trésor et aux abonnements de l’Agence aux réseaux d’information financière et aux banques de données sur les investisseurs.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Honoraires de commissariat aux comptes pour la Coface et Natixis (0,09 M€ en AE et 0,30 M€ en CP)
 
@@ -6886,7 +6708,6 @@ Les dépenses d’intervention correspondent aux contributions de l’État à d
 - l’Institut européen de régulation financière (EIRF) est un centre de recherche dont les objectifs sont de nourrir la réflexion sur la régulation financière européenne et de former à la mise en œuvre de cette régulation. Un montant de 0,24 M€ a été engagé en 2016 et 0,51 M€ ont été payés dont 0,27 M€ au titre de la subvention 2015.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 189 -->
 
 <!-- tableau id=p189-t162 pages=189 -->
 - **Titre** : ACTION N° 02 Développement international de l'économie française
@@ -6929,7 +6750,6 @@ Les principaux postes de dépenses concernent notamment les loyers, charges immo
 Le solde correspond à diverses dépenses courantes (affranchissement, téléphonie, documentation, fournitures de bureaux, frais de réceptions, gratifications de stagiaires, assurances, etc.).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p190-t150 pages=190 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -6976,7 +6796,6 @@ Ces dépenses correspondent à des dépôts de garantie pour deux contrats de lo
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 191 -->
 
 <!-- tableau id=p191-t140 pages=191 -->
 - **Titre** : EFFECTIFS

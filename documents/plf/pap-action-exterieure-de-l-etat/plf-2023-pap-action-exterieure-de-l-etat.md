@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -149,7 +148,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Action extérieure de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l'État Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -190,7 +188,6 @@ Le programme 105 regroupe les moyens de l’action diplomatique de la France et 
 - assurer un service diplomatique efficient et de qualité.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Action extérieure de l'État Mission 9 -->
 
 Les services émargeant sur le programme 105 couvrent ces objectifs : Direction générale des affaires politiques et de sécurité (qui comprend l’ensemble des directions politiques géographiques et transversales ainsi que la Direction de la coopération de sécurité et de défense), Direction de l’Union européenne, Direction générale de l’administration et de la modernisation, Direction du numérique, Protocole, Direction de la communication et de la presse, Archives, etc.
 
@@ -223,7 +220,6 @@ Piloté par la Direction des Français à l’étranger et de l’administration
 - L’action 1 « Offre d’un service public de qualité aux Français à l’étranger » se décline en plusieurs pôles : assemblée des Français de l’étranger (AFE), service public consulaire, modernisation de l’administration consulaire, affaires sociales et élections, qui concerne à la fois l’élection des conseillers des Français de l’étranger et les autres élections auxquelles participent les Français de l’étranger (présidentielle, législatives, européennes et sénatoriales pour les grands électeurs des Français de l’étranger, referendum). Cette action regroupe ainsi les principaux services publics accessibles à nos ressortissants à l’étranger (état-civil et services administratifs, titres d’identité, aide sociale, élections) ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l'État Mission Présentation stratégique de la mission PLF 2023 -->
 
 - L’action 2 « Accès des élèves français au réseau de l’AEFE » correspond à l’octroi de bourses scolaires en faveur des enfants des familles à revenus modestes et à l’accompagnement scolaire des élèves en situation de handicap (ASESH) ;
 
@@ -254,7 +250,6 @@ Cette politique se déclinera selon les principaux axes stratégiques suivants 
 - L’aide à la mise en place de partenariats universitaires et scientifiques de haut niveau, objectif essentiel dans le contexte de mondialisation des savoirs ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Action extérieure de l'État Mission 11 -->
 
 - La promotion de l’expertise française dans le domaine de la protection et de la valorisation du patrimoine culturel et naturel, de l’enseignement et de la recherche ;
 
@@ -296,7 +291,6 @@ Sous-indicateur 2 « Effectifs totaux des administrateurs français au sein de 
 La cible 2023 est tributaire de l’évolution de la situation internationale. Un renforcement des besoins opérationnels, et donc humains et financiers, de certaines OMP est anticipé (MINUSMA et MINUSCA, MINUSS), tandis qu’une baisse potentielle des effectifs de la MONUSCO pourrait intervenir.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l'État Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### Sous-indicateur - « Effectifs totaux des fonctionnaires internationaux français et comparaison avec autres effectifs »
 
@@ -344,7 +338,6 @@ Visas :
 Le délai moyen de délivrance des visas de court séjour correspond à la moyenne des délais de délivrance des visas de court séjour qui ne nécessitent pas de consultation préalable (administration centrale, ministère de l’intérieur ou partenaires Schengen) établis dans l’ensemble des représentations consulaires françaises dans le monde. Ce délai est mesuré entre la date de dépôt de la demande et la date d’édition de la vignette visa. Les délais de traitement des demandes de visas qui aboutissent à un refus ne sont pas pris en compte dans cette moyenne ; en effet, à ce jour, aucun outil ne permet de mesurer le délai écoulé entre le dépôt d’une demande de visa et la notification de refus au demandeur.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Action extérieure de l'État Mission 13 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -365,7 +358,6 @@ Avec la finalisation du déploiement du RECE courant 2023, le service se fixe co
 En raison du contexte sanitaire, les moyens de traitement de visas ont été ponctuellement réduits, ce qui impacte les délais de délivrance en 2022 alors qu’une forte reprise de la demande est constatée. Le rétablissement progressif de ces moyens dès septembre 2022 permettra de revenir à des délais convenables à compter de 2023 (3 jours).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l'État Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -417,7 +409,6 @@ En raison du contexte sanitaire, les moyens de traitement de visas ont été pon
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Action extérieure de l'État Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -483,10 +474,8 @@ En raison du contexte sanitaire, les moyens de traitement de visas ont été pon
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action extérieure de l'État Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Action extérieure de l'État Mission 17 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -533,7 +522,6 @@ En raison du contexte sanitaire, les moyens de traitement de visas ont été pon
 ##### MINISTRE CONCERNÉE : CATHERINE COLONNA, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -564,7 +552,6 @@ Au titre de l’objectif n° 1, dans le domaine de la sécurité, l’accent es
 \3. la sécurisation des implantations françaises, qui relève de la direction de la sécurité diplomatique (72,5  M€) et de la direction de l’immobilier et de la logistique;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Présentation stratégique Programme n° 105 21 -->
 
 L’objectif n° 2 se traduit par le financement de plus de quatre-vingt organisations internationales et européennes ainsi que d’autres instruments internationaux auxquels la France est partie (829,1 M€). Ce financement marque notre volonté d’agir comme acteur de premier plan en faveur du multilatéralisme et de participer de manière active au traitement des questions globales (sécurité, environnement, commerce, énergie). Les opérations de maintien de la paix représentent 36,2 % des crédits comptabilisés pour la réalisation de cet objectif.
 
@@ -597,7 +584,6 @@ Les dépenses de fonctionnement des directions dédiées à la conduite d’ense
 ##### INDICATEUR 3.3 : Efficience de la fonction achat
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -630,7 +616,6 @@ Le MEAE poursuivra en 2023 son action relative au traitement des crises, notamme
 - Poursuite de notre coopération bilatérale diversifiée avec nos partenaires de la région (notamment Sénégal, Côte d’Ivoire, Bénin et Nigeria qui tiendra d’importantes élections générales en 2023).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 23 -->
 
 ###### En Afrique centrale et des Grands Lacs :
 
@@ -675,7 +660,6 @@ Le MEAE poursuivra en 2023 son action relative au traitement des crises, notamme
 - Suivi vigilant et soutien aux pays de la zone exposés aux répercussions de la guerre en Ukraine au plan de leur sécurité alimentaire et de leurs finances publiques.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLF 2023 -->
 
 - Poursuivre la mise en œuvre des objectifs définis lors de la PFUE : i) Rehausser le rôle de l’UE pour stabiliser les principales zones de crises, notamment dans son voisinage Sud ; ii) Renforcer le partenariat de l’UE avec les pays et zones stables dans la région ANMO.
 
@@ -708,7 +692,6 @@ Le MEAE poursuivra en 2023 son action relative au traitement des crises, notamme
 - En raison de sa co-belligérance avec la Russie dans la guerre contre l’Ukraine, la Biélorussie demeure un point d’attention, ainsi qu’en raison de la crise migratoire qu’elle avait provoquée aux frontières polonaises et lituaniennes au printemps-été 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 25 -->
 
 - Plus généralement, l’analyse des enjeux et défis de la région de la Mer Noire sera actualisée, à la lumière de la guerre en Ukraine mais aussi à celle de la candidature de la Géorgie à l’adhésion à l’Union européenne.
 
@@ -743,7 +726,6 @@ Le MEAE poursuivra en 2023 son action relative au traitement des crises, notamme
 - Approfondissement du partenariat stratégique avec l’Inde avec une probable visite du Président de la République.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLF 2023 -->
 
 - Poursuite de la mise en œuvre des conclusions de l’Union européenne de mars 2019 s’agissant de sa relation bilatérale avec la Chine et maintien d’un dialogue exigeant avec Pékin dans un contexte d’affirmation et revendications croissantes de la Chine à l’échelle régionale (Taïwan) et internationale.
 
@@ -770,7 +752,6 @@ Portées par la Direction des Affaires Stratégiques, de Sécurité et du Désar
 - L’ONUDC restera cruciale dans la lutte contre la criminalité organisée pour préserver le cadre international de contrôle des stupéfiants. Nous lancerons une Feuille de route antistupéfiants dans les Balkans occidentaux et susciterons des initiatives multilatérales contre la traite des êtres humains et appuierons l’Office français anti-stupéfiants et le plan d’action national. Nous mobiliserons des États affinitaires sur la menace de la criminalité environnementale pour la sécurité collective et sur la promotion des instruments pour y faire face. Nous renforcerons la coopération internationale, européenne et interministérielle de lutte contre toutes les formes de trafics pour répondre aux vulnérabilités et lacunes révélées par la pandémie.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 27 -->
 
 - Sur les armements conventionnels , le Département continuera à promouvoir l’approche française des systèmes d’armes létaux autonomes et la lutte contre les trafics d’armes légères et de petit calibre et leurs munitions, ainsi que la finalisation aux Nations Unies d’un nouvel instrument sur la sûreté et la sécurité des stocks de munitions conventionnelles, ainsi que la prévention de leur utilisation pour la fabrication d’engins explosifs improvisés. Il poursuivra son action dans les Balkans (feuille de route 2024 pour la lutte contre les trafics d’armes à feu ; Ministérielle de l’initiative en mars 2023 ; expertise française). Il poursuivra son soutien aux conventions pour l’interdiction des mines antipersonnel et des bombes à sous-munitions, à promouvoir les actions en pays francophones et les opérateurs français du déminage.
 
@@ -805,7 +786,6 @@ Portées par la Direction de la Coopération de Sécurité et de Défense (DCSD)
 - La DCSD continuera à soutenir l’effort interministériel conjoint avec le ministère des Armées et le ministère de l’Intérieur sur zone par un renforcement significatif des moyens consacrés. Cet effort renforcé se traduira par une augmentation du volume de coopérants et de la densité budgétaire de la coopération de la DCSD.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLF 2023 -->
 
 - Une attention particulière sera portée au renforcement de notre coopération sur nos principaux points d’appui (Maroc, Liban, Jordanie), en maintenant un équilibre entre les domaines de la défense et de la sécurité. L’accent sera également mis sur le renforcement de la stabilisation de l’Irak.
 
@@ -850,7 +830,6 @@ Sous-indicateur 3 - « Part des femmes participant aux formations » = Nombre 
 Les actions de la DCSD font l’objet d’une programmation annuelle qui se matérialise notamment par la délégation de crédits aux postes qui auront la tâche d’exécuter cette programmation, au plus près du terrain, selon quatre modalités principales de mise en œuvre qui couvrent la totalité du spectre d’intervention de cette direction  : la formation et les stages, les missions d’expertise, l’aide logistique directe et, de façon plus marginale, le fonctionnement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 29 -->
 
 La programmation initiale et les délégations de crédits qui l’accompagnent constituent le mode d’évaluation retenu des « objectifs fixés ». Les crédits non utilisés par les postes sont le moyen retenu pour évaluer la non-satisfaction des objectifs validés en programmation initiale.
 
@@ -889,7 +868,6 @@ Précisions méthodologiques
 Source des données  : Centre de crise et de soutien (CDCS).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLF 2023 -->
 
 Mode de calcul  :
 
@@ -926,7 +904,6 @@ Pour les personnes inquiètes pour leurs proches, le temps d’attente au télé
 Une cellule de réponse téléphonique réduite a été mobilisée pendant 4 jours, du 6 au 9 janvier. Elle a traité au total 162 appels sur cette période, dont le temps d’attente moyen était de 3 secondes par appel.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 31 -->
 
 ###### Crise en Ukraine (guerre – depuis février 2022) :
 
@@ -965,7 +942,6 @@ Les principales négociations suivies par le MEAE dans les enceintes internation
 - Négociations dans le cadre du Comité international de négociation (CIN) en faveur d’un futur traité international sur les plastiques, dont notamment la deuxième réunion du CIN qui pourrait avoir lieu en avril 2023 en France ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLF 2023 -->
 
 - Conférences sur le climat : COP 28 aux Émirats Arabes Unis en fin 2023, Conférence des Nations Unies sur l’eau en mars 2023 ;
 
@@ -998,7 +974,6 @@ L’année 2023 sera une année de suivi et de mise en œuvre des dossiers et in
 - Consolidation de l’autonomie stratégique de l’UE et de la puissance normative européenne : mise en œuvre de la Boussole stratégique adoptée sous PFUE, négociation du European Chips Act (pour développer une offre européenne en matière de semi-conducteurs), négociation de la directive sur le devoir de vigilance, poursuite de la négociation des accords commerciaux (Mexique, Chili et éventuellement MERCOSUR) avec le souci d’assurer la diversification de nos partenaires commerciaux dans le respect des normes européennes, notamment environnementales, mobilisation des nouveau outils de développement de l’UE (NDICI) au profit de nos politiques de partenariats stratégiques, avec l’Afrique et l’Indopacifique ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 33 -->
 
 - Parachever la négociation du pacte asile-migrations qui repose sur un juste équilibre entre la solidarité et la responsabilité entre les États membres.
 
@@ -1040,7 +1015,6 @@ Mode de calcul :
 Sous-indicateur 1 « Évolution des mandats des opérations de maintien de la paix (OMP) » : Nombre de mandats d’OMP clôturés ou en baisse à leur date de renouvellement / Nombre de mandats OMP nouveaux ou renouvelés dans l’année. L’évolution (à la hausse ou à la baisse) du mandat d’une OMP au cours d’une année civile est appréciée suivant l’évolution du nombre de personnels effectivement déployés au 31 décembre de l’année en cause par rapport au 31 décembre de l’année précédente.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLF 2023 -->
 
 Sous-indicateur 2 « Effectifs totaux des administrateurs français au sein de Secrétariat des Nations Unies à New-York et comparaison avec autres effectifs » : Comptabilisation des effectifs d’administrateurs français par rapport aux effectifs d’administrateurs de l’ensemble des États-membres.
 
@@ -1087,7 +1061,6 @@ Sous-indicateur 3 - Nombre de dossiers préparés dans le cadre des échanges tr
 L’atténuation de la crise sanitaire et le développement de l’activité européenne et des crises (notamment la guerre en Ukraine) se traduisent par une augmentation du nombre de réunions européennes auxquelles participent nos autorités, indépendamment du contexte spécifique de la présidence française du Conseil de l’UE au premier semestre 2022.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 35 -->
 
 ##### Sous-indicateur 2 - « Nombre de dossiers préparés dans le cadre des échanges bilatéraux »
 
@@ -1130,7 +1103,6 @@ Sous-indicateur 1 « Part/volume des contributions internationales concourant �
 La baisse de la cible en 2023 par rapport à la prévision du PAP 2022 est principalement imputable à l’augmentation sensible de l’assiette des contributions internationales. En effet, une dotation de 67,8 M€ a été inscrite en 2023 au titre de la quote-part du ministère au financement de la Facilité européenne pour la paix.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 3 – Assurer un service diplomatique efficient et de qualité
 
@@ -1179,7 +1151,6 @@ Pour les ratios entretien courant/SUB et entretien lourd/SUB, l’échantillon u
 Les cibles 2023 à 2025 se basent sur une SUN en légère hausse par rapport à la cible 2022 suite à des opérations de fiabilisation menées à l’étranger. Par ailleurs, les effectifs travaillant sur les différents sites de l’échantillon à l’étranger sont un peu moins nombreux. Il en résulte une légère dégradation du ratio qui s’établit à 14,95  m²/PDT. Cependant, la SUN devrait commencer à diminuer à horizon 2026 grâce au projet d’extension/réhabilitation de l’aile des archives au Quai d’Orsay qui permettra le regroupement de services et la rationalisation des espaces. Il faut, toutefois, noter que de nombreux postes diplomatiques et consulaires sont implantés dans des bâtiments historiques, ne permettant pas une rationalisation optimale des surfaces.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 37 -->
 
 ##### Sous-indicateur 2 - « Ratio entretien courant / SUB »
 
@@ -1219,7 +1190,6 @@ Globalement, le ratio entretien lourd/SUB continuera d’augmenter au cours du t
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -1259,7 +1229,6 @@ Les travaux de restauration des façades du palais Farnèse à Rome se poursuive
 A New Dehli, la réfection de l’enveloppe du campus diplomatique est en phase d’étude de maîtrise d’œuvre avec à ce stade un calendrier prévisionnel de 4 ans pour un montant de 9,5 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 39 -->
 
 #### INDICATEUR transversal *
 
@@ -1292,7 +1261,6 @@ La baisse des gains relatifs aux actions d’achat constatée depuis 2021 devrai
 - L’augmentation du recours à des supports interministériels est également un facteur limitant dans la mesure où le ministère ne peut valoriser les économies achats que pour les procédures qu’il porte.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1341,7 +1309,6 @@ La baisse des gains relatifs aux actions d’achat constatée depuis 2021 devrai
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Action de la France en Europe et dans le monde Programme n° 105 41 -->
 
 <!-- tableau id=p041-t226 pages=41 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1402,10 +1369,8 @@ La baisse des gains relatifs aux actions d’achat constatée depuis 2021 devrai
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 43 -->
 
 ## Justification au premier euro
 
@@ -1439,7 +1404,6 @@ La baisse des gains relatifs aux actions d’achat constatée depuis 2021 devrai
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1486,7 +1450,6 @@ Ces effectifs supplémentaires permettront de soutenir les priorités politiques
 La ventilation entre les différentes priorités identifiées et, au sein de celles-ci, entre les directions et les différents postes sera fixée à l’issue de la programmation des effectifs pour 2023. La répartition par programme et catégorie est donc à ce stade indicative et pourra être ajustée, dans le strict respect du plafond d’emplois, en fonction des résultats de l’exercice de programmation des effectifs pour 2023.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 45 -->
 
 <!-- tableau id=p045-t150 pages=45 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1527,7 +1490,6 @@ Au niveau ministériel, le remplacement des partants est assuré dans la limite 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p046-t128 pages=46 -->
 - **Unité** : (en ETP)
@@ -1581,7 +1543,6 @@ Action 5 : COOPÉRATION DE SÉCURITÉ ET DE DÉFENSE
 - Direction de la coopération de sécurité et de défense (DCSD), y compris son réseau à l’étranger (expatriés et personnels de droit local).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 47 -->
 
 Action 6 : SOUTIEN
 
@@ -1628,7 +1589,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale (CAS
 Le montant prévu au titre du versement de l’allocation d’aide au retour à l’emploi (ARE) s’élève à 6,7  M€ pour l’ensemble des programmes du MEAE pour un nombre prévisionnel de bénéficiaires de 220. Le montant prévu sur le programme 105 est de 1,8 M€ pour un nombre prévisionnel de 60 bénéficiaires.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p048-t150 pages=48 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1674,7 +1634,6 @@ Le glissement vieillesse-technicité (GVT) solde est évalué à 1,3 M€. Il s
 À la suite de la parution du décret n° 2022-994 du 7 juillet 2022 portant majoration de la rémunération des personnels civils et militaires de l’État, des personnels des collectivités territoriales et des établissements publics d’hospitalisation et du décret n° 2022-1209 du 31 août 2022 modifiant les dispositions communes relatives à l’organisation des carrières des fonctionnaires de la catégorie B de la fonction publique de l’État, un montant de 4,90 M€ HCAS a été évalué sur le programme 105 afin de tenir compte du dégel du point fonction publique et correspondant à l’extension en année pleine de cette mesure mise en application à compter du 1er juillet 2022.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 49 -->
 
 Les autres variations des dépenses de personnel s’élèvent à 21,6 M€. Elles comprennent principalement les crédits nécessaires à la couverture de l’extension en année pleine de l’effet change prix sur les indemnités de résidence à l’étranger (connu en juillet 2022) ainsi qu’une estimation de l’effet prix pour 2023 sur les rémunérations des ADL et sur les indemnités de résidence à l’étranger.
 
@@ -1718,7 +1677,6 @@ Le ministère de l’Europe et des affaires étrangères bénéficie, dans le ca
 - un deuxième volet du plan de revalorisation des rémunérations des contractuels en administration centrale, qui s’ajoutera au volet 2022 qui a fait bénéficier les contractuels d’une revalorisation équivalente à celle de l’augmentation de l’indemnité de fonctions, de sujétions et d’expertise (IFSE) perçue par les titulaires en 2022 ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 - un deuxième volet de la convergence des rémunérations à l’étranger dans le réseau de coopération et d’action culturelle ;
 
@@ -1757,7 +1715,6 @@ Les dépenses de logement concernent principalement les conventions de réservat
 Une dotation de 0,3 M€ concerne la réservation, dans le cadre d’un marché public, de berceaux dans des crèches du réseau People & Baby (en régions parisiennes et nantaises). Ce marché qui a pris effet le 1 er août 2021 permet de définir le nombre de berceaux réservés en fonction des besoins et du budget pouvant y être consacré.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 51 -->
 
 Concernant la mutuelle , la convention de référencement sur la période 2017-2024, visant à assurer la protection sociale complémentaire pour les risques « santé » et « prévoyance » des agents publics actifs et retraités du MEAE, fixe la contribution à la Mutuelle des affaires étrangères et européennes, entre 0,9 M€ et 1,2 M€.
 
@@ -1768,7 +1725,6 @@ La dotation « prévention / secours  » concerne les frais médicaux (analyse
 Les « autres types de dépenses » concernent notamment les fêtes de Noël de Paris et de Nantes pour les enfants d’agents jusqu’à 12 ans, le paiement des consultants spécialisés (psychologue, notaire, avocat...) mis à disposition des agents par le service social à Paris et à Nantes ainsi que l’adhésion du ministère au CINDEX, organisme permettant aux conjoints d’agents de bénéficier de certains avantages lorsqu’ils suivent leur conjoint en poste à l’étranger.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1812,7 +1768,6 @@ L'outil de comptabilité à l'étranger « Crocus », successeur de « Corège �
 L’objectif de déploiement d’une version complète au 1er janvier 2021 n’a pas été tenu en raison du retard pris durant le confinement. Par conséquent, ce déploiement est décalé au 1er janvier 2022, date à laquelle l’ensemble des postes seront dotés du nouveau logiciel. Une nouvelle version de l’application a été déployée fin 2020, fournissant les fonctionnalités nécessaires pour que les postes situés dans la zone Euro puissent utiliser l’application dès janvier 2021 (13 pays concernés).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 53 -->
 
 Ce report des développements sur l’année 2021 a un impact budgétaire limité : la sous-consommation constatée sur l’exercice 2020 (-500 k€), liée à l’arrêt des développements durant le confinement, a mécaniquement engendré une surconsommation sur 2021 d’environ 500 k€. Le montant pluriannuel du projet demeure donc constant.
 
@@ -1848,7 +1803,6 @@ Le projet « Saphir » (système d’archivage pour l’histoire, l’informatio
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -1880,7 +1834,6 @@ Le projet s'inscrit dans le « cadre stratégique commun de modernisation des ar
 Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont difficilement chiffrables étant donné qu'il est question d'une valeur non destructive ; le projet ne permet pas d'engendrer des gains, mais de se prémunir d'une perte.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 55 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1914,7 +1867,6 @@ Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1966,7 +1918,6 @@ Les dépenses hors titre 2 de l’action n° 1 « Coordination de l’action d
 Une dotation de 1,3 M€ est destinée à couvrir les dépenses liées aux visites d’État , officielles ou de travail des chefs d’État et de gouvernement étrangers en France. Ces dépenses concernent essentiellement des frais de location de véhicules et d’hébergement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 57 -->
 
 Une provision de 0,6 M€ est destinée à couvrir les dépenses liées à l’ouverture des salons et pavillons d’honneur dans les aéroports de Paris et de Strasbourg pour l’accueil des personnalités qui arrivent et/ou partent par ces aéroports. Cette dotation couvre également pour environ 20 % les frais d’établissement de badges pour les ambassades étrangères en France afin de se rendre dans les aéroports de Paris, notamment pour le retrait des valises diplomatiques.
 
@@ -2000,7 +1951,6 @@ Les frais de déplacements ministériels couvrent les frais de transport et d’
 Les dépenses de fonctionnement de l’Hôtel du Ministre correspondent aux dépenses liées à l’activité quotidienne des cabinets du ministre, du ministre et des deux secrétaires d’État qui lui sont adjoints. Ces dépenses ont pour objet de contribuer à la mise en œuvre de la politique étrangère et de promouvoir auprès d’interlocuteurs étrangers et français, à l’occasion d’évènements étrangers lorsqu’ils sont organisés par la Ministre au sein de l’hôtel ou au château de la Celle-Saint-Cloud. Il peut s’agir de l’organisation de manifestations internationales en lien avec l’actualité diplomatique ou l’organisation de repas et réceptions officiels lors de visites de personnalités étrangères. Néanmoins, les évènements organisés à l’hôtel du Ministre ne sont pas systématiquement pris en charge sur cette ligne.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 Les dépenses à l’extérieur de l’hôtel du Ministre regroupent les dépenses officielles lorsque des évènements sont organisés sur le territoire national mais hors des emprises de l’hôtel du Ministre ou du château de la Celle-Saint-Cloud.
 
@@ -2038,7 +1988,6 @@ La direction de la communication et de la presse se dotant d’une nouvelle sous
 Au travers d’événements ponctuels, d’événements plus récurrents et de publications, cette activité vise notamment à renforcer la compréhension des Français des missions du Département et du réseau, du rôle du ministère au service de leurs intérêts. Le programme « Hors les murs » finance le déplacement de diplomates dans des établissements scolaires en France afin d’y présenter les métiers et missions de la diplomatie.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 59 -->
 
 ###### Actions de communication digitale et audiovisuelle pour un montant de 1,94 M€
 
@@ -2094,7 +2043,6 @@ La nature de l’activité du CDCS rend difficile à évaluer la répartition ex
 - 0,5 M€ pour l’achat et le transport d’équipement de sécurité, de biens de première nécessité ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 - 0,3 M€ pour le matériel médical et le renforcement des capacités de prise en charge locale des Français blessés dans les attaques terroristes à l’étranger ;
 
@@ -2143,7 +2091,6 @@ Les dépenses hors titre 2 de l’action 2 « Action européenne » s’élèv
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 61 -->
 
 Ces crédits permettront d’accorder des subventions au profit d’associations, de centres de recherche et d’instituts qui favorisent les échanges sur l’Europe, développent des actions d’information et de formation et organisent des conférences et des universités d’été sur les questions européennes. Ils sont en baisse de 67 000 € par rapport à la LFI 2022, en raison de la clôture de la PFUE.
 
@@ -2185,7 +2132,6 @@ b. Union européenne
 TOTAL 121 590 111
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 #### ACTION (33,9 %)
 
@@ -2236,7 +2182,6 @@ Les contributions aux OMP étant payables en dollars des États-Unis, des ordres
 TOTAL 299 764 487
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 63 -->
 
 ##### Contributions internationales en euros (190,3 M€)
 
@@ -2283,7 +2228,6 @@ Outre la mise en œuvre de ces financements, il convient de souligner les évolu
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 ##### Contributions internationales en devises (217,4 M€)
 
@@ -2321,7 +2265,6 @@ Crédits affectés aux différentes catégories de contributions, en €
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 65 -->
 
 #### ACTION (5,5 %)
 
@@ -2343,7 +2286,6 @@ Dans ses modes d’action, la DCSD décline ses savoir-faire en les adaptant aux
 Depuis 2018 et la prolongation par le MEAE du plan d’action gouvernemental contre la radicalisation et le terrorisme (PART) via le plan d’action contre le terrorisme (PACT), la DCSD a réorienté une large partie de sa coopération structurelle vers la réforme des systèmes de sécurité (RSS), la lutte contre le terrorisme ainsi que les migrations irrégulières.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p066-t156 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2385,7 +2327,6 @@ La DCSD investit les différents champs de la souveraineté des États et l’ai
 Cette direction accomplit sa mission au travers de son réseau de coopérants à l’étranger ainsi que majoritairement au moyen de trois modes d’action : l’organisation et la mise en œuvre de formations - en France ou à l’étranger - des cadres civils et militaires des partenaires, de missions d’expertise (ME) et d’aides logistiques directes (achat et acheminement sur place d’équipements).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 67 -->
 
 Ses actions se matérialisent par des projets bilatéraux ou par l’apport de son expertise aux projets portés par des financements internationaux dont ceux issus de l’Union européenne. Chaque projet est évalué individuellement ou à l’échelle de chaque pays partenaire dans le cadre de la RSS. Les objectifs poursuivis par les différents projets de la DCSD relèvent notamment :
 
@@ -2420,7 +2361,6 @@ La formation recouvre en priorité les principaux modes d’actions suivants :
 - la formation en école nationale à vocation régionale – ENVR (6 M€). La DCSD est partenaire aujourd’hui de dix-sept ENVR dans onze États africains : notamment au Sénégal, Burkina Faso, Côte d’ivoire, Bénin, Niger, Djibouti, Cameroun, Gabon. Elle contribue également à la formation ainsi qu’au financement de quatre écoles à statut international (EIVR) et de huit centres à travers le monde où elle affecte des coopérants. L’ensemble de ces établissements proposent des formations dans les domaines de l’encadrement militaire, du maintien de la paix, de l’État de droit, de la santé, de la sécurité maritime, du déminage humanitaire, de la protection civile, de la maintenance et de la logistique, de l’administration et des finances. La DCSD participe, via son réseau de coopérants, à leur co-gestion avec les pays hôtes, au maintien du niveau de formation délivré, ainsi qu’à leur adaptation aux besoins exprimés. Trois nouvelles écoles dans les domaines « cyber », de la police judiciaire et du contre-terrorisme ont été créées en 2018 (respectivement au Sénégal, à Djibouti et en République de Côte d’Ivoire). La France joue également un rôle déterminant dans le lancement des formations au sein de la nouvelle école régionale de déminage humanitaire au Liban (ERDHL).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 Plusieurs mouvements impacteront les ENVR en 2023 :
 
@@ -2451,7 +2391,6 @@ Ces actions se décomposent de la manière suivante :
 - l’expertise auprès des forces de défense (1,75 M€) regroupe sous la forme de missions de courte durée assurées par des experts - mis à disposition par le ministère des armées - des actions de conseil, d’études, d’instruction et d’entraînement dans l’ensemble des domaines de compétence des forces françaises : déminage, tir de précision, soutien sanitaire, organisation et planification d’opérations, infrastructures, maintenance mécanique, ressources humaines, etc. Ces expertises, qui interviennent généralement en complément d’autres actions de coopération structurelle, visent à renforcer la capacité des États à mener des opérations de lutte contre le terrorisme, à participer à des opérations de maintien de la paix et à mieux maîtriser leur territoire dans leurs dimensions maritime, terrestre et aérienne.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 69 -->
 
 - l’expertise auprès des forces de sécurité intérieure et de protection civile (2 M€) regroupe sous la forme de missions de courte durée assurées par des experts - mis à disposition par le ministère de l’intérieur - des actions de conseil, d’études, d’instructions et d’entraînement relevant des domaines de compétence de la police et de la gendarmerie :
 
@@ -2478,7 +2417,6 @@ Ces actions se décomposent de la manière suivante :
 - l’acheminement des matériels et équipements (0,70 M€) concerne le transport par voie terrestre, maritime ou aérienne vers les pays bénéficiaires, des matériels et équipements achetés par la DCSD sur les crédits centralisés.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 #### ACTION (13,0 %)
 
@@ -2528,7 +2466,6 @@ L’action n° 6 « Soutien » finance le fonctionnement de l’administratio
 Une hausse de l’enveloppe des frais de mission des services est prévue en raison, d’une part, de la forte augmentation constatée du prix des billets d’avion et d’autre part, d’un effet de périmètre avec la création de nouvelles enveloppes de frais de missions au bénéfice d’ambassadeurs thématiques et d’envoyés spéciaux récemment nommés. L’achat de billets à contraintes (contraintes tarifaires ou trajets avec escales et aéroports alternatifs) reste privilégié car moins onéreux dès lors que les conditions de réalisation des missions s’y prêtent. La maîtrise du coût d’achat des titres de transport est rendue optimale par le raccordement à un "self booking tool" ou SBT (outil de réservations en ligne) dans le cadre du marché voyagiste avec l’UGAP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 71 -->
 
 Les frais de représentation des services en France permettent aux différentes directions politiques et géographiques, ainsi qu’aux ambassadeurs thématiques, d’organiser diverses manifestations dans le cadre de leurs activités diplomatiques. La ligne supporte toutes les dépenses induites par ces évènements (sonorisation, traiteur).
 
@@ -2559,7 +2496,6 @@ Le budget prévu pour le parc automobile est consacré à l’achat, via un marc
 Le budget de la formation , des concours et des stages s’élève à 6,10 M€ en 2023. Sur ces 6,1 M€, 0,75 M€ seront dédiés au bureau des stages et de l’apprentissage (pour les dépenses liées aux gratifications des stagiaires et frais de scolarité des apprentis), 0,53 M€ aux dépenses liées à l’organisation des concours et examens professionnels et 4,79 M€ aux formations dans le cadre de la nouvelle École pratique des métiers de la diplomatie (EDI).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 La création de l’EDI (service à compétence nationale), par arrêté du 8 mars 2022, s’inscrit dans le cadre de la professionnalisation des parcours des agents et de l’ouverture du ministère à des profils plus divers, dans le contexte plus large de la réforme de la haute fonction publique. L’école est d’ailleurs amenée à s’articuler avec le tout nouvel Institut national du service public (INSP) pour la filière « Europe et international ». La formation tout au long des parcours, avec une orientation accrue vers les exercices pratiques, est essentielle à notre capacité à mettre en œuvre l’action diplomatique et consulaire de la France : près de 160 métiers sont recensés dans la dernière nomenclature Affaires étrangères des emplois de 2021 recouvrant de nombreuses filières professionnelles.
 
@@ -2580,7 +2516,6 @@ Sont par ailleurs imputées sur cette ligne les dépenses relatives aux frais de
 Le budget prévu pour les actions d’accompagnement des volontaires internationaux, des agents contractuels et experts sera majoritairement consacré au marché de protection sociale des volontaires internationaux, et en particulier les cotisations mensuelles de cette catégorie d’agents. Le renouvellement du marché fin 2021 a conduit à une légère augmentation de la cotisation mensuelle ; pour autant le budget alloué demeure suffisant. Sont également prévues diverses dépenses d’expertises, des licences correspondant à un logiciel d’e-recrutement ainsi que les dépenses d’accompagnement des agents contractuels en fin de mission (formation, aide au retour à l’emploi y compris les frais de gestion dans le cadre d’une convention conclue avec pôle emploi).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 73 -->
 
 <!-- tableau id=p073-t126 pages=73 -->
 - **Titre** : 3) Numérique
@@ -2625,7 +2560,6 @@ La rubrique solutions d’impression recouvre la location des copieurs multifonc
 Les crédits de la rubrique télécommunications individuelles (7,7 M€ en AE et 7,8 M€ en CP) sont dévolus aux solutions de téléphonie fixe et mobile ainsi qu’à l’audiovisuel (solutions de projection et studios de visioconférence) mis à disposition des utilisateurs individuels et des services en administration centrale et dans les postes diplomatiques. Ces mises à dispositions se font soit sous la forme matérielle (téléphones fixes et portables, vidéoprojecteurs, câblage), soit sous la forme d’abonnement ou de facturation individuelle ou collective. Elle comprend l’intégralité des coûts des solutions de mobilité hybrides (voix-données). Afin de répondre au contexte nouveau induit par la crise sanitaire et les recommandations de la DGAFP, la DNUM fournira en téléphones portables avec abonnements les agents en télétravail (+0,3 M€). Une mesure nouvelle de +3,4 M€ AE=CP sera consacrée à la migration du parc de smartphone Smarteo vers la solution dPhone afin de renforcer la protection des informations sensibles dans le contexte mis en lumière par l’affaire Pegasus et la diffusion large des outils de piratage des smartphones. Issue du projet interministériel TMSI (Téléphonie mobile sécurité interministériel), la solution dPhone propose un niveau de protection au niveau Diffusion Restreinte homologué par l’agence nationale de la sécurité des systèmes d’information (ANSSI) et permet, un accès en mobilité à la messagerie, notamment chiffrée, ainsi qu’à certaines informations sensibles comme les notes diplomatiques.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 ##### Services d’infrastructures
 
@@ -2646,7 +2580,6 @@ Les crédits prévus pour le domaine finances (2 M€) sont destinés aux déve
 Le domaine action diplomatique (2,3 M€) regroupe notamment les actions relatives à la maintenance évolutive de l’application Diplomatie. Elle reste l’un des principaux vecteurs de circulation de l’information diplomatique, répond à ses besoins spécifiques de mobilité, de rayonnement et de sécurité. Avec une proportion de plus en plus importante de ses utilisateurs en dehors du ministère, sa refonte est aujourd’hui indispensable de manière à faire évoluer l’outil  : la séparation des correspondances politiques des autres flux relevant de la gestion administrative et du fonctionnement des services du ministère est un prérequis pour augmenter le niveau de protection des informations sensibles dans un contexte de cyber-sécurité de plus en plus agressif. 0,5 M€ ont ainsi été inclus au tendanciel 2023. Ajoutés aux 0,5 M€ déjà consacrés habituellement à ce projet, 1 M€ correspondraient ainsi au coût annuel de développement continu et du MCO de cette application.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 75 -->
 
 Les crédits du domaine des moyens généraux (0,5 M€) sont consacrés aux applications dédiées à la sécurité des diplomates et des Français à l’étranger, à celles relatives à la gestion des inventaires patrimoniaux, au système de gestion de la valise diplomatique, ainsi qu’à l’élargissement de la gestion des crises sur le territoire national. Enfin, concernant le domaine de la gestion du système d’information , 2,4 M€ de crédits permettront la modernisation des différents composants de la filière de développement Hornet, la maintenance des référentiels transversaux et celle des différents annuaires et messagerie.
 
@@ -2683,7 +2616,6 @@ L’enveloppe énergie et fluides regroupe l’ensemble des dépenses des sites 
 Le budget dédié à la décoration et au patrimoine est utilisé pour l’aménagement des sites français tels que l’Hôtel du Ministre et le château de la Celle-Saint-Cloud, ainsi que des espaces de réception des résidences de France à l’étranger. Le MEAE mène un effort soutenu en matière de suivi de restauration et d’entretien de son patrimoine, notamment des œuvres d’art, que celles-ci lui appartiennent ou qu’elles soient déposées par les institutions nationales. Le budget sert enfin à prendre en charge les frais de rapatriement et d’envoi de mobilier et d’œuvres depuis et vers les postes à l’étranger.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 Le loyer et les charges locatives du bâtiment des archives diplomatiques de La Courneuve sont versés dans le cadre d’une opération de partenariat public / privé. L’engagement global de cette dépense (141,7 M€), réalisé fin 2008 pour une durée de 30 ans et aux termes duquel la propriété sera transférée à l’État, fait l’objet d’une liquidation annuelle de 5 millions d’euros.
 
@@ -2723,7 +2655,6 @@ Le budget alloué aux contrats de gardiennage et accueil physique en France sur 
 Le respect de la réglementation sur les normes incendie induit la présence d’agents de sécurité incendie SSIAP sur les sites parisiens et nantais et la télésurveillance des locaux. L’enveloppe de crédits allouée à la sécurité incendie est quasiment entièrement consacrée à la convention de gardiennage spécialisé en sécurité incendie, passée avec l’UGAP et renouvelée chaque année en avril.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 77 -->
 
 #### ACTION (35,9 %)
 
@@ -2773,7 +2704,6 @@ Les dépenses hors titre 2 de l’action n° 7 « Réseau diplomatique » reg
 Recouvrant les dépenses récurrentes, et majoritairement contraintes, les dépenses de fonctionnement courant comprennent notamment une large couverture contractuelle des postes à l’étranger qui est encouragée dans une logique de bonne gestion à moyen terme (maintenance des bâtiments et des matériels techniques, entretien des dispositifs incendie, nettoyage, désinsectisation, entretien des espaces verts, location des matériels techniques et de reprographie, gestion de la paie des agents de droit local). Cette même logique prévaut pour le parc automobile (entretien et assurances). Les dépenses contractuelles sont tendanciellement en hausse : extension du périmètre des externalisations liées à la réduction des effectifs des personnels de droit local, révisions tarifaires liées aux politiques salariales et aux inflations locales. Pour contenir ces coûts, le ministère fixe l’objectif d’une remise en concurrence régulière, tous les trois ou quatre ans, pour réduire les prix ou améliorer les prestations, ainsi que d’une coordination avec les opérateurs pour être localement en meilleure position de négociation.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 Les frais postaux et de valise diplomatique diminuent en raison de la dématérialisation des envois (par exemple, les comptabilités des postes seront transmises sous l’application Crocus déployée dans le réseau depuis 2022). Cependant, cette baisse se trouve partiellement compensée par le renchérissement du fret aérien. Les dépenses d’activité des services ou qui touchent aux conditions matérielles de travail des agents évoluent pour leur permettre de travailler efficacement (frais de tournées dans la zone de compétence, frais de fonctionnement des services de presse, fournitures, mobilier, petit matériel). Plusieurs dépenses découlent d’une obligation réglementaire : taxes et impôts, frais bancaires des régies, frais d’usage des cartes bancaires par les postes.
 
@@ -2796,7 +2726,6 @@ L’activité des contentieux et transactions sur les contrats ADL identifie les
 La réforme des réseaux de l’État à l’étranger s’est traduite par le regroupement de l’ensemble des véhicules des différentes administrations et conduit à une importante rationalisation du parc automobile du réseau diplomatique avec la mise en place au sein de chaque poste d’une équipe de conducteurs, d’une flotte de véhicules, ainsi que de règles de gestion uniformisées (règles d’usage, de suivi et d’entretien des véhicules, d’approvisionnement en carburant et mutualisation des contrats d’assurance). Le remplacement des véhicules est systématiquement soumis à un examen de l’optimisation du parc automobile de chaque ambassade. Dans les pays où cela est réaliste, les postes sont incités à acquérir des véhicules propres (électriques, hybrides). Dans certains pays, les véhicules sont soumis à un usage intense qui implique une vigilance accrue.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 79 -->
 
 Une enveloppe de 0,05 M€ est destinée à couvrir les frais de représentation de la Représentation permanente de la France auprès de l’UNESCO .
 
@@ -2826,7 +2755,6 @@ La politique immobilière du MEAE à l’étranger est assise sur deux supports 
 S’agissant du P105, la dotation initiale pour l’entretien lourd à l’étranger , en augmentation de 15 M€ AE et 8,5 M€ en CP par rapport à 2022, est dédiée aux interventions estimées prioritaires parmi les besoins relevés par les ambassades au sein d’un parc immobilier à l’étranger constitué de près de 2 000 bâtiments. Le MEAE met en œuvre les priorités du schéma directeur immobilier pluriannuel à l’étranger 2020-2025, avec aujourd’hui 200 projets structurants (contre 30 précédemment).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 Ces opérations incluent des projets d’envergure pluriannuels comme la rénovation de l’ambassade de Bangui suite à un incendie, la rénovation structurelle de l’ambassade à Zagreb suite aux séismes, la relocalisation du consulat de France à Tel-Aviv, le regroupement des services à Vienne, la rénovation avec mise aux normes environnementales de l’ensemble des installations de ventilation et climatisation des emprises de la France en Arabie Saoudite, le regroupement de l’Institut culturel avec l’ambassade à Riga, la restructuration de l’institut culturel à Mexico, la mise en œuvre du schéma directeur immobilier à Madrid et Barcelone (regroupements de services, cessions), la nouvelle ambassade à Tripoli, la rénovation du consulat à Lagos…
 
@@ -2862,7 +2790,6 @@ En complément, 17 % des crédits financeront les titres de transport liés aux
 Les dépenses pour les contrats de gardiennage des postes sont en constante augmentation, en raison des revalorisations annuelles obligatoires des salaires prévues par les législations locales, entraînant une augmentation des masses salariales qui constituent l’essentiel du coût de la prestation, et de la hausse globale des menaces depuis 2015. La forte dégradation sécuritaire dans certains pays tels que la Libye, l’Irak ou Haïti oblige à souscrire des contrats coûteux avec des entreprises de services de sécurité et de défense françaises qui font appel à des personnels particulièrement qualifiés. Le passage en catégorie 1 de la menace sécuritaire en Haïti et bientôt au Mali, entraîne une augmentation de cette ligne budgétaire compensée partiellement par la mise en sommeil de l’ambassade de France en Afghanistan.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 81 -->
 
 Le redéploiement vers les pays les plus dangereux des effectifs de gendarmes ou de policiers au détriment des postes situés dans les « pays à risques modérés » nécessite également un recours plus important à des sociétés de gardiennage privées. Enfin, la ligne est impactée par la sécurisation nécessaire de logements vacants ou de certains biens avant leur vente.
 
@@ -2891,7 +2818,6 @@ Les crédits demandés doivent permettre de :
 - mettre à niveau les sites diplomatiques (dans 60 pays) et IF (71) situés dans la zone « à risques modérés »
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLF 2023 -->
 
 De surcroît, le besoin de sûreté électronique renforcé en matière cyber est de plus en plus pressant au sein de nos représentations. De plus, la DSD organise les audits de sûreté du réseau culturel et scolaire français (environ 0,2 k€/an), et finance également sur le P105 certains travaux dans les instituts français.
 
@@ -2908,7 +2834,6 @@ Par ailleurs, ce parc automobile qui représente désormais près de deux cents 
 ##### MINISTRE CONCERNÉE : CATHERINE COLONNA, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Diplomatie culturelle et d'influence Programme n° 185 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2933,7 +2858,6 @@ Dans le cadre de cette stratégie globale, le développement du réseau des éta
 L’AEFE a poursuivi son adaptation interne pour accompagner cette croissance et jouer le rôle renforcé d’animation du réseau que lui confie le Plan de développement pour l’enseignement français à l’étranger. Elle a ainsi mis en place un service de l’accompagnement du développement du réseau et, sur la base de la loi du 28 février 2022, a créé les instituts régionaux de formation (IRF), structures en gestion directe de l’AEFE qui seront les leviers d’un renforcement de la formation des personnels au service de la qualité des enseignements et de l’attractivité des établissements du réseau. L’année 2023 sera celle de la concrétisation des 16 IRF, qui devront être en mesure de proposer au réseau d’enseignement français une offre de formation renouvelée et adaptée aux besoins, notamment pour la professionnalisation des personnels recrutés localement. Par ailleurs, l’opérateur continuera de venir en aide exceptionnellement aux établissements en grandes difficultés, dans les pays en situation de crise. C’est le cas en particulier au Liban, premier réseau national d’enseignement français à l’étranger, qui subit toujours une crise financière majeure : une enveloppe de 10 M€ lui sera dédiée en 2023 dans la subvention à l’AEFE.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Diplomatie culturelle et d'influence Programme n° 185 85 -->
 
 Parallèlement, le réseau de coopération et d’action culturelle à travers ses SCAC, Instituts français et Alliances françaises met en œuvre une politique active de soutien à l’enseignement de la langue française dans les systèmes éducatifs locaux étrangers. La formation initiale et continue des enseignants constitue par ailleurs une priorité de nos actions. La réponse de qualité apportée par la France pendant la crise sanitaire a renforcé notre crédibilité auprès des autorités éducatives des pays partenaires. La France doit pouvoir continuer à répondre aux demandes croissantes exprimées par ses partenaires pour renforcer les capacités et l’efficacité de leur système éducatif. Le développement de l’enseignement du français est une priorité qui nécessite que les moyens humains et budgétaires nécessaires soient mobilisés pour poursuivre les actions engagées et qui ont porté leurs fruits.
 
@@ -2950,7 +2874,6 @@ Au-delà du nombre d’étudiants, l’objectif de diversification des pays d’
 La compétition mondiale pour l’influence implique aussi de se donner les moyens de faire venir en France ceux qui ne le peuvent pas ou qui choisiraient une autre destination, à travers les allocations de bourses. Le MEAE vise principalement l’excellence (le taux de réussite de nos boursiers est de 96 %), et fait de cet outil un élément de l’aide au développement. A ce titre, le ministère cherchera à en maximiser l’effet de levier (recherche de cofinancements publics et privés, augmentation du niveau des allocations) pour accroître ses moyens face aux principaux concurrents de la France mobilisant d’importantes enveloppes budgétaires en matière de bourses universitaires. Après le retour de l’enveloppe des bourses en 2022 à son niveau de 2020 (64 M€), le maintien a minima de ce budget en 2023 constitue dans cette perspective un enjeu essentiel.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Diplomatie culturelle et d'influence Programme n° 185 Présentation stratégique PLF 2023 -->
 
 Dans une perspective d’accompagnement de l’internationalisation de nos établissements et de nos laboratoires de recherche, le MEAE est impliqué dans la création d’universités franco-étrangères, dimension qui va continuer à monter en puissance en 2023. L’accent est mis sur des pays d’Afrique, (à la suite du nouveau Sommet Afrique-France - NSAF) qui, en plus d’être des proches partenaires, ont la démographie étudiante la plus dynamique, et concentrent donc une part importante de nos actions. Il s’agit à la fois d’assurer la « projection » de nos établissements, dans une volonté d’influence, mais aussi d’accompagner l’enseignement supérieur africain dans son développement. La zone Indopacifique constitue également un autre volet prioritaire en la matière, avec le lancement d’un appel à projets pour un campus franco-indien en sciences pour la santé ainsi qu’un projet de campus franco-australien à portée régionale sur la transition énergétique. Dans un contexte de forte concurrence internationale, le MEAE est impliqué dans le soutien à une série d’universités françaises ou franco-étrangères de poids, et plus largement à des centaines de filières francophones et à des milliers de partenariats donnant lieu à la délivrance de doubles diplômes, y compris dans des zones d’influence française moins traditionnelles (Caucase, Asie Centrale)..
 
@@ -2967,7 +2890,6 @@ Le MEAE finance également en partie les missions archéologiques à l’étrang
 Les industries culturelles et créatives (ICC – musique, cinéma, livre, jeu-vidéo, etc.) constituent un levier majeur d’attractivité et de rayonnement international pour la France ; elles participent à la diffusion de notre modèle culturel et d’influence et représentent des enjeux économiques considérables (3 % de notre PIB, 1 million d’emplois, balance commerciale excédentaire de plus de 300 M€). C’est pourquoi le MEAE, dans le prolongement des États généraux des ICC, a confié une mission prioritaire ICC à 37 postes diplomatiques, et a rappelé l’importance d’une forte implication de l’ensemble du réseau et des opérateurs au service des professionnels des ICC. Ce soutien aux ICC participe directement au renforcement de notre diplomatie culturelle et d’influence, avec un accent fort mis sur le continent africain.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Diplomatie culturelle et d'influence Programme n° 185 87 -->
 
 Sur le plan de la mobilité internationale, des programmes de résidence et d’échanges novateurs ont pu être lancés au Liban (2020-2021) ou au Sahel (2021-2022) pour un appui aux artistes dans des pays en crise. Le lancement de la « Villa Albertine » en 2021 rénove en profondeur notre action d’influence aux États-Unis en proposant des résidences dynamiques couvrant l’ensemble du territoire et nos secteurs d’intervention.
 
@@ -2992,7 +2914,6 @@ En 2021, les exportateurs français ont été confrontés à la poursuite de la
 Depuis février 2022, la direction économique continue les efforts déployés pour aider les entreprises françaises face à la guerre menée par la Russie en Ukraine : points de situation réguliers et réunions pour informer les entreprises de l’évolution du conflit et recueillir leurs points de vigilance à prendre en compte dans l’élaboration des sanctions ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Diplomatie culturelle et d'influence Programme n° 185 Présentation stratégique PLF 2023 -->
 
 analyses sectorielles des conséquences de la guerre et des sanctions ; valorisation de l’offre française pour la reconstruction de l’Ukraine. La direction de la diplomatie économique poursuivra la mise en œuvre du volet export du Plan de relance.
 
@@ -3027,7 +2948,6 @@ L’action de la direction de la diplomatie économique comprend notamment :
 - la promotion d’un cadre de normalisation favorable notamment aux intérêts économiques des entreprises françaises à travers le renforcement de la participation d’acteurs français dans les enceintes de normalisation volontaire internationale, en lien avec l’Association française de normalisation (AFNOR) ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Diplomatie culturelle et d'influence Programme n° 185 89 -->
 
 - la défense des intérêts nationaux en matière de propriété intellectuelle et la protection des indications géographiques françaises au niveau international ;
 
@@ -3058,7 +2978,6 @@ L’action de la direction de la diplomatie économique comprend notamment :
 ##### INDICATEUR 4.1 : Autofinancement et partenariats
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3081,7 +3000,6 @@ L’appui aux industries culturelles et créatives est au cœur de la feuille de
 La transformation numérique de notre action constitue également une priorité du ministère. Dans ce cadre, le MEAE et son opérateur l’Institut français ont élaboré une feuille de route, visant la modernisation du réseau en accélérant sa transformation numérique, selon un calendrier triennal (2021-2023). Cette feuille de route a été construite en dialogue étroit avec le réseau des Alliances françaises et des Instituts français (enquêtes qualitatives et quantitatives, webinaires, entretiens ciblés). Près de 4 M€ ont été engagés par le ministère pour financer les axes de la feuille de route sur la période 2021-2023.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 91 -->
 
 En ce qui concerne le nombre de professeurs formés par le réseau de coopération et d’action culturelle celui-ci devrait augmenter légèrement en 2023, d’une part grâce à la reprise progressive des activités en présentiel et d’autre part grâce à l’expérience et l’expertise acquises durant la crise sanitaire en matière de formation à distance, qui pourrait permettre dans certains contextes, de toucher un plus grand nombre de professeurs et de répondre plus rapidement aux besoins si la reprise épidémique l’y contraignait. Le passage d’une réponse en urgence à une maîtrise de la situation en capitalisant sur les acquis de la crise constitue un atout significatif . Toutefois, et en fonction des pays, cette instabilité liée à la crise sanitaire qui perdure pourrait continuer de limiter localement les actions des postes diplomatiques.
 
@@ -3128,7 +3046,6 @@ Sources des données  : MEAE/direction générale de la mondialisation, de la c
 Périmètre  : SCAC de l’ambassade, établissements à autonomie financière pluridisciplinaires (EAF) et alliances françaises conventionnées (AF) dans le pays disposant d’un service de coopération et d’action culturelle (hors postes de présence diplomatique).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3151,7 +3068,6 @@ Les ICC demeurant une priorité stratégique pour les années à venir, notre r�
 La croissance du nombre d’abonnés aux réseaux sociaux gérés par nos ambassades à l’étranger devrait se poursuivre dans le cadre des stratégies de communication digitale mises en œuvre. La crise sanitaire a poussé les postes à communiquer plus largement sur leurs réseaux sociaux en proposant des contenus variés qui leur ont permis de toucher un plus large public.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 93 -->
 
 Après une forte augmentation en 2020 (+20 %), une augmentation plus modeste était anticipée pour 2021 (+7 %) mais a finalement été encore plus forte que l’année précédente (+24 % en 2021) grâce à un développement de l’activité en ligne et en raison de contraintes sanitaires toujours fortes. Cette dynamique devrait se poursuivre en 2023 (+12  %), 2024 (14 %) et 2025 (16 %).
 
@@ -3202,7 +3118,6 @@ Périmètre :  diplôme initial de langue française (DILF), diplôme d’étude
 La prévision pour la cible 2023 est établie à 935 000 en nombre d’élèves. Compte tenu du réalisé en 2021 avec 926 560 élèves, résultat bien meilleur qu’escompté, notamment en raison du développement des cours en ligne et de l’intérêt des élèves pour ce dispositif (à distance, hybride et en comodal) et bien que les chiffres pour 2022 devraient rester stables, l’activité des instituts et des alliances devrait repartir à la hausse en 2023 et dans les années suivantes.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### Sous-indicateur 2 : « Nombre d’heures/élèves de cours de langue des établissements du réseau culturel et de coopération et du réseau des alliances françaises »
 
@@ -3223,7 +3138,6 @@ Dans le cadre de cet accompagnement, des actions plus générales ont été men�
 Des actions de communication ont par ailleurs débuté en 2022 et seront poursuivies au cours des prochaines années afin de faire connaître les enjeux des différentes déclinaisons du TCF et du DELF DALF. Des infolettres, des vidéos de présentation, des publications sur les réseaux sociaux et de nouvelles pages Internet ont été créées par le pôle communication et promotion du département évaluation et certifications grâce, notamment, au concours d’une agence privée spécialisée et de partenariats avec de grands médias (TV5Monde et RFI). Des programmes de webinaires avec le réseau de centres ont également été programmés afin de compléter les actions conduites en lien avec l’Institut français et la Fondation des alliances françaises auprès du réseau de centres. Enfin, la reprise des «  Rencontres du DELF-DALF, du TCF et d’Ev@lang », cette année, est confirmée et permettra de réunir, en présence, dans les locaux de FEI à Sèvres, plus de 80 représentants de 70 pays organisateurs de session de nos tests et examens autour de thématiques liées, notamment, au développement, à la promotion, au marketing, à la gestion et à la politique qualité.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 95 -->
 
 Les différentes actions de valorisations, de rationalisation et de communications laissent entrevoir une régulière progression de cet indicateur d’où la prévision à la hausse des cibles en 2023, 2024 et 2025.
 
@@ -3282,7 +3196,6 @@ Le sous-indicateur fait référence aux enseignants des systèmes éducatifs loc
 Périmètre  : Établissements d’enseignement locaux.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3313,7 +3226,6 @@ Un autre facteur devrait contribuer à l’atteinte des cibles visées : la den
 Le plan de développement stratégique est un des premiers leviers d’action en permettant une synergie de tous les services concentrés autour de la réalisation de l’objectif « cap 2030 » et des cibles intermédiaires fixées. Le SADR (Service d’Appui et de Développement du Réseau) est au cœur de ce dispositif. Celui-ci a pour mission première la recherche et l’accompagnement des porteurs de projet préalablement identifiés par les postes diplomatiques. Un renforcement des relations entre le SADR et les postes est un levier d’action pour l’identification de porteurs de projet et pour leur accompagnement, notamment grâce à une série de prestations. Rendre ajustable et adaptable ces prestations proposées est un gage de réussite pour accompagner les nouveaux établissements vers l’homologation. Une réflexion fine sur les besoins en ressources hulmaines va permettre de positionner des ressources en regard des nécessités et sera un autre levier d’action dans les années à venir.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 97 -->
 
 ##### Sous-indicateur 3 : « Taux de professeurs ayant bénéficié du plan de formation de l’enseignement français à l’étranger (EFE) »
 
@@ -3332,7 +3244,6 @@ L’hybridation des formations, introduite par le contexte pandémique et dével
 Au service de la coopération bilatérale en éducation, le label LabelFrancEducation est un outil de valorisation de l’enseignement en français, qui sert la diplomatie d’influence de la France. L’objectif de 500 établissements labellisés LabelFrancEducation en 2022 fixé par le Président de la République dans le cadre du plan pour la langue française et le plurilinguisme a été dépassé en 2021. La croissance est confirmée depuis 2019 avec un quasi-doublement des effectifs. En 2022, le réseau LabelFrancEducation compte 587 filières ou établissements scolaires bilingues implantés dans 62 pays, contre 523 en 2021. L’objectif est maintenant qualitatif et concerne la structuration et l’animation du réseau des établissements labellisés.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLF 2023 -->
 
 Depuis 2019, le MEAE apporte un soutien aux établissements labellisés et leur propose une offre spécifique en lien avec l’Agence pour l’enseignement français à l’étranger (AEFE), opérateur à qui a été confié le suivi administratif de ce réseau. En 2022, ce soutien a été renforcé à l’occasion des 10 ans du label. Trois axes sont concernés :
 
@@ -3359,7 +3270,6 @@ L’attractivité de la France se mesure fortement à l’attractivité universi
 - impact de la politique de promotion et d’amélioration de l’accueil des étudiants (nombre d’étudiants étrangers), en veillant à la parité entre les femmes et les hommes ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 99 -->
 
 - traduction des crédits bourses et missions en mobilités effectives (nombre de mois bourses, nombre de mobilités PHC) ;
 
@@ -3392,7 +3302,6 @@ Enfin, le contexte international doit être mentionné, du fait principalement d
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -3435,7 +3344,6 @@ Sous-indicateur 6 : « Part des femmes parmi les étudiants étrangers en mobi
 Sources des données  : Données fournies par le département des études statistiques du ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation MESRI (DGESIP/DGRI/SIES, DEPP) / Systèmes d’information SISE et Scolarité. Données publiées dans le rapport des Repères et références statistiques (RERS) de la DEPP direction de l’évaluation, de la prospective et de la performance  et du SD-SIES (Sous-direction des systèmes d’information et des études chiffrées).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 101 -->
 
 Périmètre  : Le périmètre concerné par cet indicateur est restreint aux universités et non à l’ensemble des établissements d’enseignement supérieur. Cet indicateur n’offre qu’une tendance générale et ne permet pas d’obtenir des distinctions par zone géographique ou par type de formation. Les chiffres 2020 figurant dans le tableau se lisent comme suit : ils correspondent au recensement des étudiants étrangers en mobilité inscrits dans un diplôme pour l’année universitaire 2019/2020 dans une université. Les données sont fournies avec une année de décalage. Ainsi les dernières informations disponibles se rattachent à l’année universitaire 2021/2022.
 
@@ -3464,7 +3372,6 @@ Grâce aux efforts menés par le gouvernement pour l’accueil des étudiants é
 En 2021-2022, nous retrouvons des chiffres globaux supérieurs à ceux d’avant crise avec près de 303 000 étudiants étrangers en mobilité internationale dans un établissement supérieur français (290 000 en 2019-2020). Toutefois, sur le périmètre restreint des universités, il s’agit plutôt d’un retour aux chiffres d’avant crise sans augmentation (202 400 contre 202 140 en 2019-2020).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLF 2023 -->
 
 La cible qui peut être formulée pour 2022-2023 et 2023-2024 est de 210 000 et 220 000 étudiants inscrits à l’université afin de poursuivre cette dynamique ascendante. La cible quantitative fixée par le Premier ministre lors du lancement de la stratégie Bienvenue en France en 2018, et rappelée dans le cadre de la feuille de route de l’influence de décembre 2021, est de 500 000 étudiants étrangers en France en 2027, tous statuts confondus (résidents déjà en France, en mobilité diplômante et non diplômante) et tous établissements confondus. En rapportant ce chiffre aux seules mobilités diplômantes (périmètre UNESCO), l’objectif serait de 350 000 et, ramené aux universités uniquement (qui représentent environ 70 % de la mobilité des étudiants étrangers), de 245 000 en 2027. Les premières tendances de la campagne de candidature actuelle laissent envisager une augmentation du nombre de visas étudiants délivrés pour la rentrée 2022.
 
@@ -3497,7 +3404,6 @@ A enveloppe constante, les leviers pour atteindre ces cibles sont les suivants 
 - campagnes de promotion ad hoc s’appuyant notamment sur les boursiers alumni.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 103 -->
 
 ##### Sous-indicateur 4 : « Taux de réussite des Boursiers du Gouvernement Français »
 
@@ -3524,7 +3430,6 @@ En 2020-2021, la part des femmes parmi les étudiants étrangers en mobilité in
 Une analyse plus fine serait à envisager, notamment par l’obtention des données chiffrées en fonction des zones géographiques de provenance et des filières de formation choisies par les étudiantes étrangères en mobilité internationale, afin d’identifier de potentiels écarts par pays ou selon les types de formation.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLF 2023 -->
 
 Afin de veiller au maintien d’une part importante des femmes parmi les étudiants étrangers effectuant des mobilités, notamment dans des pays et dans certaines filières où des écarts plus importants seraient constatés, des actions de promotion en lien avec les espaces Campus France ciblés seront renforcées. Une attention sera portée à l’évolution de l’indicateur dans la continuité des différentes phases de candidatures, d’admission et d’inscription des étudiantes, notamment grâce aux statistiques obtenues à travers la plateforme Études en France.
 
@@ -3569,7 +3474,6 @@ Périmètre  : ensemble des ambassades et Business France
 Les conclusions de l’enquête des indicateurs de diplomatie économique sur les chiffres de l’année 2021 (dernière enquête en date) portent sur un échantillon de partenaires commerciaux représentant 96 % de notre commerce bilatéral et 99,1 % des projets d’investissements créateurs d’emplois recensés en France sur la période 2016-2021, au regard des réponses transmises par les postes. Ces résultats concernent seulement les ambassades (hors Business France).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 105 -->
 
 L’année 2021, marquée par la reprise des déplacements internationaux dans un contexte toujours incertain, avec des conséquences économiques toujours vivaces et inégales d’une région du monde et d’un pays à l’autre, a conduit à un redressement de cet indicateur (27,8 %), qui ne retrouve cependant pas encore son niveau de 2019 (31,9 %). Les postes poursuivent leur mobilisation, qui n’a pas faibli pendant la crise sanitaire, comme en témoigne le nombre d’investisseurs rencontrés, qui se maintient en 2021, et la hausse du nombre de visites d’investisseurs en France (+41,8 %), qui toutefois reste inférieur au niveau de 2019 (-27,7 %).
 
@@ -3609,7 +3513,6 @@ Sources des données : enquête annuelle auprès des ambassades
 Il s’agit d’évaluer l’influence des actions du poste en matière d’environnement des affaires ayant conduit à lever des barrières et des freins rencontrés par les entreprises françaises.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLF 2023 -->
 
 Nombre de changements favorables aux intérêts français obtenus suite à une démarche de l’ambassade  : ces changements comprennent notamment les modification de réglementations locales, la levée d’interdictions phytosanitaires, des autorisations de dédouanement, les résolutions de contentieux, l’ouverture de nouvelles négociations sur un contrat.
 
@@ -3640,7 +3543,6 @@ Le nombre de changements favorables obtenus a progressé pour atteindre 991 en 2
 La baisse de cet indicateur à partir de 2021 s’explique par la hausse exceptionnellement élevée des interventions effectuées par les postes en faveur des entreprises durant la crise du Covid-19. Ces dernières se sont en effet retrouvées face à un nombre de contraintes sans précédent liées à la crise sanitaire (notamment la restriction des déplacements internationaux). Alors que l’ensemble de ces restrictions aux échanges disparaissent progressivement dans la majorité des pays du monde (à l’exception notable de la Chine), les demandes d’interventions des entreprises auprès des postes vont mécaniquement diminuer. En 2023, les entreprises françaises désireuses de s’implanter sur les marchés étrangers continueront d’être périodiquement confrontées à certains blocages auxquels le poste pourra remédier et ce, dans une proportion nécessairement moindre que durant la crise sanitaire mondiale. Cependant, les conséquences de la guerre en Ukraine, et notamment la nécessité de respecter les sanctions de l’Union européenne à l’égard de la Russie, pourront nécessiter des interventions accrues de la part des postes, particulièrement en zone
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 107 -->
 
 Europe Orientale, Caucase, et Asie Centrale, qui sont toutefois des zones à volumes d’entreprises moindre que l’Asie ou l’Union Européenne par exemple.
 
@@ -3675,7 +3577,6 @@ Il est donc indispensable de continuer d’accompagner la modernisation de ce r�
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -3726,7 +3627,6 @@ La prévision 2023 (63,8 %) est actualisée à la hausse compte tenu des facteu
 La prévision 2024 prévoit une légère hausse par rapport à l’exercice 2023. Le facteur expliquant cette variation demeure identique. La hausse des droits de scolarité est estimée à 3 % (inflation).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 109 -->
 
 ##### Sous-indicateur 2 : « Taux d’autofinancement des établissements à autonomie financière pluridisciplinaires hors personnel MEAE »
 
@@ -3751,7 +3651,6 @@ Les incertitudes mondiales toujours présentes, causées par les résurgences de
 Enfin, même si la recherche de participations externes est une des activités essentielles des SCAC/EAF qui a permis d’atteindre des niveaux très élevés et pour certains postes plus élevés qu’avant la crise pandémique et a démontré la résilience du réseau de coopération et d’action culturelle dans ce domaine, il faut rappeler que cet indicateur peut connaître des évolutions erratiques concentrées sur quelques grands projets. En Chine par exemple, 4 projets d’exposition totalisaient à eux seuls 5,7 M€ de participations externes en 2021. Dans ce contexte, il est possible de prévoir une augmentation prudentielle de 5 M€ par an et d’espérer ainsi, pour l’année 2025, un retour au niveau d’avant la pandémie avec une cible à 180 M€.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Diplomatie culturelle et d'influence Programme n° 185 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3804,7 +3703,6 @@ Enfin, même si la recherche de participations externes est une des activités e
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Diplomatie culturelle et d'influence Programme n° 185 111 -->
 
 <!-- tableau id=p111-t226 pages=111 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -3859,10 +3757,8 @@ Enfin, même si la recherche de participations externes est une des activités e
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Diplomatie culturelle et d'influence Programme n° 185 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 113 -->
 
 ## Justification au premier euro
 
@@ -3896,7 +3792,6 @@ Pour 2023, suite à la parution des décrets d’attribution n° 2022-828 et n�
 Les subventions versées aux trois opérateurs relevant du programme 185 pour 2023 (AEFE, Institut Français, Campus France) font l’objet d’une présentation dédiée dans le volet opérateur du PAP (cf. infra).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 ##### LE RESEAU DE COOPÉRATION ET D’ACTION CULTURELLE
 
@@ -3921,7 +3816,6 @@ La capacité des établissements du réseau à développer et à proposer une of
 Au-delà du réseau des SCAC, EAF et AF, d’autres acteurs tels que les collectivités territoriales, les universités et établissements, les fondations et entreprises privées, jouent également un rôle important dans la mise en place de projets culturels, de mobilité internationale, d’attractivité, de recherche et de développement. Le MEAE veille ainsi à articuler le réseau culturel avec celui de l’ensemble de ses partenaires, mais également avec celui des autres États européens, en particulier l’Allemagne. A cet égard, la création d’Instituts culturels franco-allemands (ICFA) constitue l’un des projets prioritaires annexés au Traité d’Aix-la-Chapelle du 22 janvier 2019.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 115 -->
 
 La feuille de route définie par le Traité distingue deux catégories d’Instituts :
 
@@ -3960,7 +3854,6 @@ Certains EAF méritent encore une attention soutenue du MEAE, étant particuliè
 Il convient de souligner que les hausses considérables des prix de l’énergie vont affecter rapidement et durablement les budgets de nos EAF. Certains EAF pourraient connaître un doublement voire un triplement de leur facture.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 En outre, l’inflation risque d’avoir un effet négatif sur le nombre d’apprenants et de candidats aux certifications. On pourrait donc enregistrer dans les prochains mois un tassement des recettes propres de nos EAF.
 
@@ -4015,7 +3908,6 @@ Après avoir vu leurs activités fortement réduites en 2020 et subi encore en 2
 L’année 2021 a été marquée par une amélioration de leur situation financière. Le taux d’autofinancement global a atteint 76 % et retrouvé ainsi son niveau de 2019, certes avec des disparités selon les régions du monde.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 117 -->
 
 La résilience du réseau pendant la crise sanitaire a été permise par l’autonomie financière des Instituts et leurs fonds de roulement (FDR). Après des hausses de 7 à 9 M€ par an depuis 2017, le niveau global des FDR a atteint 77,8 M€ au 31 décembre 2021, soit +2 % par rapport à 2020, ce qui atteste d’une phase de stabilisation en 2021. Cette stabilisation est le résultat des actions de sensibilisation du MEAE menées depuis deux ans vis-à-vis des directeurs des EAF en vue d’une maîtrise des fonds de roulement. L’examen des budgets initiaux 2022 des EAF laisse d’ailleurs prévoir une inversion de la courbe dès cette année.
 
@@ -4134,7 +4026,6 @@ La résilience du réseau pendant la crise sanitaire a été permise par l’aut
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 119 -->
 
 Les recettes des EAF ont atteint 220 M€ soit une progression de 14 % en 2021 par rapport à 2020. Cette hausse des ressources est sensible dans les secteurs générant les plus gros volumes, comme les prestations de services, +17  % (cours, bibliothèque, billetterie) ou les produits spécifiques, comme les droits d’examens et en particulier les recettes « Études en France » qui ont progressé de 57 % pour atteindre 31 M€ contre 19 M€ en 2020. Le taux d’exécution des recettes par rapport aux prévisions a été excellent avec un pourcentage de 95,8 %. Cela s’est traduit par une forte hausse des recettes propres des EAF, permise notamment par les ressources tirées de la procédure «  Études en France ».
 
@@ -4197,14 +4088,12 @@ Les prévisions pour 2022 prévoient une forte progression des recettes de cours
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 Les dépenses se sont élevées à 218 M€ en 2021, ce qui représente une augmentation de 19 % par rapport à 2020, qui était une année très particulière en raison de la crise sanitaire. Les dépenses exécutées n’ont représenté que 81,6  % des dépenses prévisionnelles. L’augmentation des dépenses l’an dernier traduit la reprise d’activité des établissements mais une reprise qui n’était pas encore totale. A titre d’exemple, les dépenses d’immobilisations ont augmenté de 77  % mais n’ont été exécutées qu’à 62 %.
 
 Pour 2022, les EAF prévoient une reprise des investissements (+5,5 M€ pour les constructions). Les charges salariales sont en hausse, conséquence des mesures prises pour accompagner les agents de droit local, confrontés à la hausse du coût de la vie. Ces mesures seront financées sur les fonds propres des EAF.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 121 -->
 
 - COMPTES DE PROVISION
 
@@ -4239,7 +4128,6 @@ Si l’enveloppe consacrée aux bourses a pu être stabilisée depuis 2018, les 
 La politique d’attribution des bourses correspond à des objectifs précis en matière d’attractivité  : mobilité encadrée ; priorité aux niveaux master et doctorat ; concentration sur des disciplines clés (filières scientifiques et sciences de l’ingénieur, économie, gestion, management, droit et sciences politiques). Reflétant les priorités géographiques et stratégiques de l’action extérieure de la France, elle vise à accueillir davantage d’étudiants issus des pays de la zone indopacifique (augmentation de 40 % des moyens pour les bourses dans les pays de la zone en 2022), à renforcer notre influence en Europe après le Brexit (nouveau programme France Excellence Europa) et à développer des mobilités en Afrique (bourses régionales, mobilités croisées). L’attribution des bourses s’appuie sur une forte sélectivité et vise un fort taux de réussite, en mettant l’accent sur les programmes s’inscrivant dans une logique de coopération et en valorisant au mieux un effet de levier (appui aux partenariats universitaires et scientifiques, programmes à coûts partagés ou cofinancés lorsque le contexte économique local le permet).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 Si la gestion des boursiers relève de l’opérateur Campus France, comme pour les programmes centraux MOPGA ou Eiffel, ainsi que le programme « Excellence Major » de l’AEFE, des programmes cofinancés sous la forme de subventions versées à des institutions locales partenaires ou des établissements d’enseignement supérieur existent aussi, via les contributions du Ministère à l’université franco-allemande (UFA) ou la Commission Fulbright etc.
 
@@ -4268,7 +4156,6 @@ Les principales évolutions de la maquette budgétaire (référentiel d’activi
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 123 -->
 
 <!-- tableau id=p123-t136 pages=123 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -4306,7 +4193,6 @@ Les crédits ouverts sur le programme 185 s’établissent donc pour 2023 à 671
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p124-t150 pages=124 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -4351,7 +4237,6 @@ Les commentaires sur l’évolution des emplois et les hypothèses d’entrées 
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4391,7 +4276,6 @@ Ils rassemblent les personnels affectés dans les services suivants :
 - de l’expertise technique résiduelle mise à la disposition des institutions des pays partenaires (l’essentiel ayant été transféré aux opérateurs).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p126-t174 pages=126 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4453,7 +4337,6 @@ Le montant prévu au titre du versement de l’allocation d’aide au retour à 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 127 -->
 
 Le socle de prévision d’exécution 2022 hors compte d’affectation spéciale (CAS) « Pensions » du programme 185 s’élève à 62,15 M€ et tient compte du débasage de dépenses au profil atypique d’un montant de -0,1 M€, dont la garantie individuelle du pouvoir d’achat (-2 000 €) et l’indemnisation des jours compte épargne-temps (-0,1 M€) .
 
@@ -4479,7 +4362,6 @@ L’évolution des coûts moyens des G1-G2 résulte principalement de la variati
 L’impact des revalorisations salariales sur les catégories G3, y compris la variation du point d’indice, a été intégré pour les agents de l’administration centrale, la hausse sur les CDD étranger sera connue courant 2023.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p128-t136 pages=128 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4502,7 +4384,6 @@ L’impact des revalorisations salariales sur les catégories G3, y compris la v
 Les données relatives aux mesures catégorielles figurent dans la justification au premier euro du programme 105, pour l’ensemble des programmes au périmètre ministériel.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 129 -->
 
 ### Dépenses pluriannuelles
 
@@ -4538,7 +4419,6 @@ Les données relatives aux mesures catégorielles figurent dans la justification
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -4586,7 +4466,6 @@ Communication (88 212 €)
 Ces crédits sont utilisés pour des publications et des manifestations nouvelles ou exceptionnelles, dans le champ de la diplomatie culturelle et d’influence et sont mis en œuvre par la DGM.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 131 -->
 
 Évaluation (163 087 €)
 
@@ -4617,7 +4496,6 @@ Les missions s’organisent en deux grandes catégories :
 Cette enveloppe est en légère hausse (+0,1 M€), du fait de la prise en compte de la hausse des prix du transport aérien. Ces crédits supplémentaires seront utiles pour permettre d’assurer plus efficacement les déplacements liés aux sollicitations en hausse suite aux reports de réunions/sommets dus à la crise sanitaire.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 Dotations de fonctionnement aux EAF (36 258 487 €)
 
@@ -4649,7 +4527,6 @@ Cette ligne est en légère hausse (environ +0,1 M€), du fait de la prise en 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 133 -->
 
 <!-- tableau id=p133-t156 pages=133 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4683,7 +4560,6 @@ Nos actions de coopération éducative visent en premier lieu à accompagner les
 - La promotion de la langue française et de son image : en effet, c’est à cette fin qu’un soutien est attribué à la Fédération internationale des professeurs de français (FIPF), partenaire majeur de la francophonie qui contribue, d’une part, au rayonnement de la langue française et d’autre part, à la valorisation du métier de professeur de français à travers le monde, grâce à ses 200 associations d’enseignants œuvrant dans plus de 120 pays. Évènement emblématique voulu par le Président de la République, la journée internationale du professeur de français est dorénavant organisée par la FIPF chaque année.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 ##### 2° Répondre à la demande d’éducation française et en français
 
@@ -4702,7 +4578,6 @@ Promouvoir et renforcer le français comme langue de communication international
 La maîtrise du français facilite également, en France et à l’international, les négociations, les partenariats, les contrats et les échanges entre entreprises. En 2023, la langue française comme langue d’accès à l’emploi et langue de travail, en particulier dans le domaine des affaires, continuera donc à être promue à travers des offres de formations linguistiques spécifiques accompagnant la valorisation des diplômes de français professionnel.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 135 -->
 
 Objectif transversal de l’ensemble de notre stratégie en faveur du français, le renforcement des usages du numérique au service du rayonnement de la langue, et plus globalement de l’influence française dans le domaine des Édtechs, continue à constituer une priorité pour 2023. À ce titre, la plateforme France Éducation (FRED) développée par le MEAE et le ministère de l’Éducation nationale, de la jeunesse et des sports (MENJS) est disponible depuis le 3 octobre 2019. Près de 50 000 utilisateurs ont déjà été recensés sur la plateforme. Afin d’accroître son rayonnement hors de nos frontières, la plateforme a été traduite en mandarin au mois de mars 2021. Elle est désormais accessible dans six langues : en français, en anglais, en espagnol, en portugais, en arabe et en mandarin.
 
@@ -4735,7 +4610,6 @@ Subventions aux Alliances Françaises locales – français (5 952 930 €)
 Les SCAC versent des subventions aux Alliances françaises, qui sont des structures associatives de droit local, pour soutenir leurs activités linguistiques et culturelles. Les Alliances françaises constituent un vecteur privilégié de la politique d’influence française dans le monde. Dans la majorité des cas, la mission des Alliances françaises se concentre sur l’enseignement du français. Elles peuvent, dans certains cas, étendre leur activité au domaine culturel.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 Outre ce soutien aux activités des Alliances françaises, et conformément à l’engagement présidentiel, la création de nouvelles Alliances labellisées sera de nouveau soutenue. Ce soutien est réparti en fonction de la soutenabilité économique et du potentiel de développement des projets, ainsi que de leur opportunité en termes d’influence.
 
@@ -4762,7 +4636,6 @@ La stratégie de promotion et de coopération culturelle du ministère s’artic
 Le rayonnement international du modèle culturel français concerne des domaines aussi variés que la musique, le cinéma, le spectacle vivant, le débat d’idées, le livre, l’ingénierie culturelle ou encore le jeu vidéo et l’innovation numérique. Les SCAC de l’ensemble du réseau s’appuient sur les Instituts français et les Alliances françaises sur place, mais aussi sur l’Institut français à Paris, opérateur pour l’action culturelle extérieure de la France. Ils peuvent également financer directement des partenaires locaux ou français pour mettre en œuvre cette politique d’influence, dont les priorités sont définies par les services centraux du MEAE.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 137 -->
 
 Dans ce cadre, le soutien à la mobilité artistique et l’organisation d’évènements culturels sont des modes d’action privilégiés pour diffuser le modèle français. L’organisation des saisons croisées – avec déjà plus de soixante pays - en est un exemple particulièrement reconnu, qui permet également de valoriser notre expertise culturelle. Centrées à l’origine exclusivement sur les arts et la culture, elles s’ouvrent aujourd’hui à l’éducation, à l’enseignement supérieur, à la recherche, au sport, à l’économie, au tourisme et à la gastronomie. Une réflexion est en cours avec l’Institut français Paris, opérateur des « Saisons », pour faire évoluer ce modèle et proposer de nouveaux formats.
 
@@ -4777,7 +4650,6 @@ Le renforcement de l’influence et des liens bilatéraux passe aussi par la str
 Le renforcement de l’attractivité du territoire français est également une priorité forte. La signature en 2019 de la convention entre Film France et Atout France vise ainsi à développer le tournage en France de films internationaux. S’agissant du ministère et de son réseau, 5 postes prioritaires ont été ciblés pour 2023 (le Brésil, la Chine, la Corée du Sud, l’Inde et les États-Unis), avec de réelles avancées : campagne promotionnelle offensive en Corée du Sud, création d’un comité français du film indien ou encore déploiement d’un agent dédié à Los Angeles.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -4800,7 +4672,6 @@ Enfin, l’Institut français a entrepris une démarche volontariste de long ter
 Une description détaillée des missions et du budget de l’Institut français est présentée dans le volet «  Opérateurs » du PAP.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 139 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -4831,7 +4702,6 @@ Elle se traduit notamment par le versement de subventions à des organismes dont
 Les moyens budgétaires en faveur des ICC ont été en hausse de 1,585 M € en 2022, dans le cadre de la relance post-crise avec une attention particulière pour les actions menées par les 37 ambassades à qui une « mission prioritaire ICC » a été confiée par le ministère dès 2020. Cet accompagnement s’est matérialisé par le déploiement d’un appel à projets à l’attention du réseau (piloté par l’Institut français Paris), qui permet de soutenir sur l’année en cours 102 opérations en faveur des ICC, portées par notre réseau. La reconduction d’un appel à projets ICC à crédits constants en 2023 permettra de consolider et de démultiplier l’action du réseau en faveur de cette priorité stratégique.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 D’autres subventions ou commandes correspondent à des opérations ponctuelles mises en œuvre par les services centraux ou par les SCAC. Elles visent à renforcer la présence et la visibilité des artistes français à l’étranger et se traduisent par l’organisation de salons, d’expositions, de festivals, etc. Enfin, le développement de partenariats, notamment financiers, avec les acteurs locaux et étrangers continuera à constituer un autre levier d’action en 2023.
 
@@ -4857,7 +4727,6 @@ Par ailleurs, les 300 k€ de subvention au Fonds citoyen franco-allemand (FCFA
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 141 -->
 
 <!-- tableau id=p141-t190 pages=141 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4897,7 +4766,6 @@ Il s’agit de bourses d’études et de stages dans les domaines de la santé, 
 Les échanges comprennent à la fois des missions d’experts intervenant dans des pays étrangers et des invitations en France dans le cadre de l’organisation de conférences et de séminaires (voir également la partie « Éléments transversaux au programme »).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 ##### Transferts aux autres collectivités
 
@@ -4949,7 +4817,6 @@ La présidence française du Conseil de l’Union européenne a également permi
 - le rôle central des alliances d’universités européennes en construction.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 143 -->
 
 Ces éléments de stratégie et de contexte fixent le cadre général pour aborder les enjeux de l’année 2023.
 
@@ -4970,7 +4837,6 @@ L’attractivité de notre enseignement se joue en dehors de notre territoire av
 L’appui des postes diplomatiques aux négociations bilatérales et aux échanges à niveaux politique et technique doit permettre la consolidation des projets lancés en Afrique, qui s’inscrivent dans la lignée du discours de Ouagadougou, en articulation avec des fonds du programme 209 : la montée en capacités du Campus franco-sénégalais de Dakar, le renforcement du Hub franco-ivoirien, la relance de l’Université franco-tunisienne pour l’Afrique et la Méditerranée à Tunis, mais aussi le maintien des soutiens aux amorçages de coopérations bilatérales par le biais du fonds de solidarité pour les projets innovants (FSPI) – ADESFA, hub doctoral au Cameroun – et finalisation des projets sélectionnés et financés par l’AFD (20 M€) dans le cadre du Programme pour l’enseignement supérieur en Afrique (PEA) visant à développer des filières de formation de haut niveau et ouvrant vers une forte employabilité dans les pays africains (Togo, Mauritanie, Tchad, Madagascar, Niger, Bénin, Sénégal) en partenariat avec des établissements français. Les bourses régionales, permettant à la France de financer des mobilités au sein du continent africain dans des établissements soutenus par la France, ainsi que les mobilités croisées favorisant, notamment dans le cadre de doubles-diplômes, des mobilités d’étudiants africains vers la France et d’étudiants français vers l’Afrique, seront des leviers voués à se développer davantage, après l’expérimentation lancée en 2021-2022.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 Dans le cadre de la stratégie indopacifique, un appel doté de près d’1 M€ a été lancé en 2022 pour sélectionner des consortia d’établissements visant à constituer un campus franco-indien à portée régionale dans le domaine de la santé, notamment à travers la construction de diplômes conjoints et de doubles-diplômes. L’année 2023 visera le lancement des premières coopérations dans ce cadre. Des réflexions sont également en cours pour finaliser un projet en Australie. Les mobilités régionales seront également rendues possibles dans cette zone afin de renforcer les implantations françaises nombreuses dans la zone. Ces projets visent bien évidemment à intégrer les forces universitaires françaises dans la région à travers, par exemple, l’Université de la Réunion ou l’Université de Polynésie Française, renforçant la position de la France dans la dynamique indopacifique. 1 M€ a pu être obtenu pour 2023 pour renforcer la stratégie indopacifique de la France, et permettront notamment d’accroître le soutien aux campus franco-X notamment dans la zone, qui bénéficiaient déjà en 2022 d’1 M€ - crédits maintenus également pour 2023.
 
@@ -4985,7 +4851,6 @@ La diplomatie scientifique française a pour ambition de développer des coopér
 Les actions de veille scientifique et de valorisation de la science et de la technologie françaises, confiées aux services scientifiques des ambassades, favorisent la valorisation de l’excellence française et la mise en place de partenariats de recherche structurants, notamment à travers les Comités mixtes pour la coopération en science et technologie (COMIX). Principal fonds d’amorçage de ces échanges scientifiques, les partenariats Hubert Curien (PHC) sont généralement financés à parité par la France et son partenaire (ou ses partenaires, dans le cas de programmes régionaux). Alors qu’ils ont été fortement impactés par la crise sanitaire, l’année 2022 a été celle de leur reprise et 2023 sera celle du rattrapage et du développement. Les PHC sont conçus comme des financements d’amorçage pour des collaborations plus ambitieuses, par exemple pour le développement de projets à travers le programme-cadre européen de la recherche Horizon Europe ou des Programmes prioritaires de recherche financés par le Secrétariat général aux programmes d’investissement. Les boursiers de séjour scientifique de haut niveau et les boursiers doctorants, dont l’allocation continue à être revalorisée chaque année à hauteur des contrats doctoraux et des standards internationaux conformément à notre loi de programmation de la recherche, se voient, depuis 2021-2022, délivrer un passeport talent, levier supplémentaire pour développer les coopérations et notre attractivité, qu’il convient de mieux faire connaître en 2023.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 145 -->
 
 Les coopérations en santé, qui ont connu un développement marqué depuis la crise sanitaire, ont continué à prospérer en 2022, à travers de nouveaux partenariats prometteurs, par exemple en Inde et aux Émirats Arabes Unis (Institut Pasteur) ou en Guinée (IRD, ANRS-MIE, INSERM). L’articulation entre le MEAE et le Réseau Pasteur à l’international s’est renforcée en 2022, sur la base de l’accord-cadre signé en 2021. Pour 2023, une relation du même type est en cours de mise en place avec l’ANRS-MIE, ces deux structures bénéficiant, directement ou indirectement, de financements via nos experts techniques, via des FSPI (comme le projet régional OneHealth en pratiques en Asie du Sud-Est ou le projet Afroscreen sur le diagnostic des pandémies en Afrique) ou via des financements de l’AFD. Les programmes de spécialisation en médecine (Médecins du Golfe, DFMS/DFMSA) seront davantage promus dans de nouveaux pays.
 
@@ -4998,7 +4863,6 @@ Parmi les secteurs faisant l’objet d’un soutien ancien et important du MEAE 
 Enfin, cette action dans le domaine de l’archéologie s’articule avec la politique française de protection du patrimoine mondial et de développement du tourisme durable, dans certains cas en lien avec des projets de l’AFD, les FSPI pouvant servir d’amorçage à des programmes de plus grande envergure, comme c’est le cas aujourd’hui avec la protection des églises de Lalibela en Éthiopie ou, depuis de longues années, sur le chantier du Mébon au Cambodge. Dans le cadre de cette politique patrimoniale exceptionnelle, la France, en lien avec les Émirats arabes unis, a convoqué pendant la Présidence française de l’Union européenne (PFUE) la seconde conférence de financement de l’ALIPH qui a permis la levée de 90 M€. Cette reconstitution des fonds permet à l’ALIPH de continuer à soutenir près de 100 projets de protection du patrimoine (à ce stade, 112 dans 228 pays en conflit ou en sortie de crise), notamment en Ukraine où la fondation a déjà engagé 2 MUSD de la commission européenne en appui aux opérations conduites par les Ukrainiens. Tout comme en 2022, la France versera en 2023 une contribution à l’ALIPH dans le cadre de la reconstitution des fonds.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -5037,7 +4901,6 @@ Le maintien en 2023, du même niveau du budget 2022, permet, d’une part, de re
 Outre les crédits mis en œuvre par le réseau de coopération et d’action culturelle, qui représentent un peu moins de 2/3 des crédits, cette ligne recouvre des programmes suivis au niveau du MEAE en administration centrale. Ainsi, plusieurs programmes de bourses phares destinés à un public d’excellence continueront d’être soutenus par le Département en 2023 :
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 147 -->
 
 - le programme des bourses Eiffel qui cible de façon transversale les meilleurs étudiants dans 7 domaines des sciences et techniques (biologie et santé ; transition écologique ; mathématiques et numérique ; sciences de l’ingénierie) et des sciences humaines et sociales (histoire, langue et civilisation françaises ; droit et sciences politiques ; économie gestion) en s’appuyant sur des jurys académiques. 9 876 étudiants ont été sélectionnés par ce programme depuis sa mise en place en 1999. En 2021, suite à la baisse du budget alloué aux bourses et au coût des bourses de doctorat, le nombre de lauréats a, pour la première fois, diminué à 347 contre 383 l’année précédente. En 2022, le nombre de lauréats retrouve une trajectoire ascendante, avec 393 étudiants sélectionnés ;
 
@@ -5058,7 +4921,6 @@ Le MEAE soutient également des programmes visant des priorités stratégiques p
 Il s’agit principalement des missions d’experts français (dans une discipline particulière) qui se rendent dans un pays étranger afin d’appuyer la modernisation ou la création d’une filière universitaire, ou à l’inverse, d’un enseignant étranger invité dans une université française. Ces crédits permettent également de mettre en place des échanges entre chercheurs étrangers et français. Des chercheurs étrangers peuvent ainsi être invités au Centre national de recherche scientifique (CNRS) ou à des colloques en France.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 Cette politique d’échanges d’expertise revêt une grande importance pour certaines thématiques stratégiques telles que l’intelligence artificielle, la santé, l’agriculture et la durabilité des systèmes alimentaires, l’environnement et la lutte contre le changement climatique, où la recherche est une clé d’entrée pour la France. Pour ce dernier sujet, cela se traduit, par exemple, par des participations à des forums et programmes ayant trait aux questions polaires ou océaniques.
 
@@ -5079,7 +4941,6 @@ Les Instituts français locaux (EAF pluridisciplinaires), se voient, dans la plu
 D’autre part, les UMIFRE - EAF dédiés au soutien à la jeune recherche française en sciences humaines et sociales - interviennent sur l’ensemble des activités des centres de recherche en sciences humaines et sociales : bourses et accueil des chercheurs et étudiants-chercheurs pour des séjours courts ou longs, édition, aides à la publication et à la traduction, organisation de colloques internationaux et de séminaires doctoraux, insertion dans les curricula des universités locales, cours de langue (par exemple d’arabe à l’Institut français du Proche-Orient ou à l’Institut de recherche sur le Maghreb contemporain), soutien aux fouilles archéologiques de la zone de compétence, initiatives de débat d’idées ouvertes au grand public avec invitation de chercheurs français renommés. Les UMIFRE, par la production de savoirs sur les sociétés qu’elles étudient et leurs évolutions contemporaines contribuent à l’analyse et à la mise en perspective des grands bouleversements sociaux, économiques, climatiques et politiques en cours.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 149 -->
 
 Autres crédits d’intervention dans les postes et en administration centrale - enseignement supérieur et recherche (18 138 116 €)
 
@@ -5123,7 +4984,6 @@ Une présentation complète de l’opérateur est réalisée dans le volet Opér
 Consacrée au service d’enseignement français à l’étranger dans le monde entier, cette action est dédiée à la subvention pour charges de service public (SCSP) de l’Agence pour l’enseignement français à l’étranger (AEFE).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -5170,7 +5030,6 @@ La SCSP de l’opérateur s’élève en 2023 à 446 928 726 €, soit +30 M
 Suite à la parution des décrets d’attribution du MEAE et du MEFSIN qui actent le transfert de la compétence « Tourisme » au MEFSIN, la SCSP destinée à l’opérateur Atout France est portée par le programme 134, le MESFIN assurant la tutelle de l’opérateur.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 151 -->
 
 <!-- tableau id=p151-t156 pages=151 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5199,7 +5058,6 @@ Aussi, en 2023, les dépenses du MEAE au titre de la diplomatie économique port
 - la contribution au Forum du gaz en méditerranée orientale (EMGF) à hauteur de 128 000 €.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5244,7 +5102,6 @@ En dépenses d’intervention (titre 6) :
 - des transferts à destination de Campus France (66,65 M€) recouvrent le mandat confié à l’opérateur au titre des bourses, échanges d’expertises et échanges scientifiques (cf. infra).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 153 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -5280,7 +5137,6 @@ En dépenses d’intervention (titre 6) :
 Les plafonds d’emplois de l’AEFE, de Campus France et de l’Institut français demeurent stables en PLF 2023. Le plafond d’emploi de l’opérateur Atout France est transféré du programme 185 vers le programme 134 à la suite de la parution des décrets d’attributions ministérielles. En PLF 2023, le plafond d’emploi des 3 opérateurs relevant du P185 s’élève donc à 5 975 ETPT.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -5317,7 +5173,6 @@ L’agence a pour objet :
 L’AEFE est l’opérateur du réseau d’enseignement français à l’étranger. A la rentrée 2022, ce réseau, présent dans 138 pays, compte 566 établissements scolaires homologués. Sur ces 566 établissements, l’AEFE gère directement 68 d’entre eux dits « établissements en gestion directe » (EGD) et a passé des conventions avec 163 autres établissements, dits « conventionnés ». Les premiers sont des services déconcentrés de l’agence, les seconds sont des entités juridiquement distinctes de l’agence - associations, fondations ou structures sui generis - avec lesquelles celle-ci entretient des liens contractuels. Ces 231 établissements (en gestion directe et conventionnés) forment le réseau qui entretient les relations les plus étroites avec l’AEFE (gestion des personnels détachés, attribution de subventions d’équipement et de fonctionnement).
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 155 -->
 
 Les 335 autres établissements du réseau ont signé des accords de partenariat avec l’AEFE. Ils sont, comme les deux autres types d’établissements, homologués par le ministère de l’Éducation nationale et de la jeunesse pour dispenser l’enseignement des programmes français. Les établissements « partenaires » sont gérés par des associations, fondations ou structures sui generis. Ils disposent de la pleine autonomie de gestion et recrutent directement leurs personnels d’encadrement et d’enseignement.
 
@@ -5346,7 +5201,6 @@ Prenant en compte l’existence d’un vivier de près de 2 millions d’élève
 La croissance de ce réseau se confirme et l’objectif fixé par le Président de la République de 500 filières labellisées en 2022 est d’ores et déjà dépassé puisque l’on compte désormais 587 filières labellisées à la rentrée 2022.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -5373,7 +5227,6 @@ L’AEFE assure le financement de sa programmation immobilière depuis 2005, à 
 Le prochain SPSI intégrera des objectifs d’accompagnement du développement des établissements, d’amélioration de la sécurité de leurs emprises, ainsi que de qualité des installations, en particulier des écoles maternelles et primaires. Il s’inscrira dans la continuité du schéma précédent, notamment en raison de la poursuite de projets déjà entamés ou du report d’autres opérations. Il veillera également à intégrer les suggestions des plans éducation élaborés par les postes et prendra en compte les conséquences de la crise, pour s’assurer que la programmation immobilière des EGD réponde aux besoins de scolarisation dans les pays d’implantation.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 157 -->
 
 A la suite de la suppression de l’ANEFE en novembre 2019, un nouveau mécanisme a été mis en place permettant aux établissements conventionnés d’emprunter pour leur projet immobilier. Le nouveau dispositif a été adopté en LFI 2021. Il permet que les garanties soient octroyées directement par l’État, et non plus par l’intermédiaire de l’ANEFE. Les modalités d’application du nouveau dispositif ont fait l’objet d’un arrêté du ministre de l’économie, des finances et de la relance signé le 2 avril 2021. Elles portent notamment sur les caractéristiques de la garantie telles que le fait générateur de son appel et les diligences que les établissements d’enseignement de crédit bénéficiaires doivent accomplir avant de pouvoir prétendre au paiement des sommes dues par l’État à son titre. Une commission interministérielle chargée d’émettre un avis sur l’octroi de la garantie de l’État aux établissements d’enseignement français à l’étranger se réunit désormais régulièrement afin d’étudier les demandes émanant des établissements.
 
@@ -5402,7 +5255,6 @@ L’objectif de croissance du réseau des établissements homologués est l’un
 Des avancées décisives au cours de l’année 2022 vont permettre de concrétiser en 2023 des mesures clés du plan de développement et donner à l’AEFE les moyens de jouer pleinement son rôle d’opérateur-pivot du réseau d’enseignement français à l’étranger. Ainsi, la loi du 28 février 2022 a créé les instituts régionaux de formation (IRF), structures en gestion directe de l’AEFE, qui seront les leviers d’un renforcement de la formation des personnels au service de la qualité des enseignements et de l’attractivité des établissements du réseau. En 2023, les 16 IRF seront en mesure de déployer leur activité et de proposer à l’ensemble des établissements du réseau d’enseignement français une offre de formation renouvelée et adaptée aux besoins, notamment pour la professionnalisation des personnels recrutés localement.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLF 2023 -->
 
 Le nouveau dispositif d’octroi de la garantie de l’État aux emprunts immobiliers des établissements conventionnés et partenaires est devenu pleinement opérationnel au cours de l’année 2022. Ce dispositif a remplacé celui qui était porté par l’Association nationale des écoles françaises de l’étranger (ANEFE) et va monter en puissance au cours de l’année 2023 pour soutenir ainsi le développement immobilier des établissements conventionnés. Par ailleurs, une solution adaptée permettant d’assurer le développement immobilier des établissements en gestion directe (EGD) de l’AEFE devra être trouvée.
 
@@ -5427,7 +5279,6 @@ Le soutien de l’État à hauteur de 100 M€ en aides directes a permis de pr
 L’AEFE continue également à apporter une aide à 8 établissements partenaires qui bénéficient d’un conventionnement temporaire avec l’Agence. Cette mesure permet à l’AEFE de prendre en charge la rémunération d’un certain nombre de personnels (recrutés locaux titulaires de l’Éducation nationale qui deviennent résidents) et ainsi soulager la trésorerie des établissements. Le conventionnement temporaire a permis notamment de soutenir quelques établissements ayant bénéficié d’avances de trésorerie remboursables sur l’enveloppe de 50 M€ ouverte auprès de l’Agence France Trésor. L’échéance de remboursement de ces avances, limitée à une année, a conduit l’AEFE, selon les situations, à mettre en place des délais de remboursement ou de conventionnement temporaire. Pour rappel, ce dispositif des avances de trésorerie a été mobilisé au profit de 41 établissements, essentiellement partenaires, pour un montant total d’avances de 5 272 769 €.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 159 -->
 
 <!-- tableau id=p159-t150 pages=159 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5480,7 +5331,6 @@ S’agissant du montant des transferts en budget initial 2022, ces derniers incl
 Le plafond d’emploi de l’AEFE en PLF 2023 est fixé à 5 604 ETPT, stable par rapport à la LFI 2022.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR CAMPUS France
 
@@ -5509,7 +5359,6 @@ Campus France a célébré ses dix ans à la fin 2021, ce qui lui a permis de fa
 Outre un conseil d’administration qui comprend 29 membres, la gouvernance de l’opérateur Campus France se compose d’un conseil d’orientation qui compte 19 membres, notamment des représentants des étudiants, des conférences d’établissements d’enseignement supérieur et des collectivités territoriales. Ses membres se réunissent chaque année en vue d’émettre des recommandations au conseil d’administration sur les questions relatives aux conditions d’accueil et de séjour des étudiants et des chercheurs étrangers en France.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 161 -->
 
 Les établissements d’enseignement supérieur français participent au « Forum Campus France », inscrit dans le décret constitutif de l’opérateur, lancé officiellement le 18 décembre 2012, qui se subdivise en commissions thématiques, lesquelles se réunissent régulièrement et font des propositions au conseil d’administration.
 
@@ -5546,7 +5395,6 @@ Les chantiers principaux concerneront :
 - l’accompagnement du déploiement d’Études en France notamment dans les ambassades nouvellement rattachées.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p162-t150 pages=162 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5579,7 +5427,6 @@ En PLF 2023, le financement, depuis le programme 185, pour Campus France s’él
 Les crédits prévus en transferts du P 185 pour 66,65 M€ correspondent à des crédits pour les bourses des étudiants étrangers (52,95 M€) et pour des échanges d’expertise et partenariats Hubert Curien (13,7 M€). Des crédits sont par ailleurs prévus en transferts du P 209 pour 8,7 M€ correspondant à des crédits pour bourses de stage à titre principal (6,3 M€) et des frais de mission pour des échanges d’expertise (2,4 M€).
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 163 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5613,7 +5460,6 @@ L’Institut français n’a pas la responsabilité de l’animation du réseau 
 L’Institut Français Paris (IF) apporte son concours à l’organisation des événements à l’étranger engagés par notre réseau culturel – lui-même rattaché aux ambassades – et à la formation de ses agents.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLF 2023 -->
 
 L’opérateur a pu profiter de la reprise des mobilités en 2022, pour accompagner le rayonnement de la culture et des industries culturelles et créatives (ICC) françaises et francophones, promouvoir la langue française et soutenir les centres de langue mais aussi contribuer activement à la programmation culturelle de la Présidence française de l’Union européenne, soutenir la transformation numérique du réseau et mettre en œuvre les priorités présidentielles liées au nouveau partenariat avec l’Afrique faisant suite au sommet organisé à Montpellier le 8 octobre 2021.
 
@@ -5634,7 +5480,6 @@ Depuis sa création en tant qu’établissement public en 2011, l’Institut fra
 Enfin, l’Institut français est inscrit dans la démarche du contrôle interne financier (déployée avec l’entrée en vigueur du décret relatif à la gestion budgétaire et comptable publique, dite GBCP, le 1 er janvier 2016) depuis 2017. La cartographie des risques et le plan d’actions associés sont présentés annuellement pour vote en CA, et le déploiement du CIBC fait partie des objectifs assignés au dirigeant de l’établissement depuis 2018.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 165 -->
 
 L’Institut français est rattaché à l’action 02 « Coopération culturelle et promotion du français » du programme 185 « Diplomatie culturelle et d’influence », pour laquelle la dotation inscrite en PLF 2023 au titre de la subvention pour charges de service public (SCSP) s’élève à 28 267 161 € (en AE = CP).
 
@@ -5671,7 +5516,6 @@ En PLF 2023, le montant de la subvention pour charges de service public versée 
 Le différentiel entre le montant de la SCSP inscrit en LFI 2022 et celui figurant dans le compte de résultat de l’opérateur tient à la déduction de la réserve de précaution.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLF 2023 -->
 
 Le différentiel entre le montant des transferts en LFI 2022 et celui figurant dans le compte de résultat de l’Institut français s’explique notamment par des transferts provenant du MEAE (FSPI et subventions pour la PFUE) et du ministère de la Culture.
 
@@ -5705,7 +5549,6 @@ L’évolution prévisionnelle à la hausse des emplois hors plafond tient à de
 ##### MINISTRE CONCERNÉE : CATHERINE COLONNA, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Français à l'étranger et affaires consulaires Programme n° 151 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5724,7 +5567,6 @@ Après deux années marquées par la pandémie de Covid-19, le réseau consulair
 En 2023, les crédits du programme 151 permettront au ministère de l’Europe et des affaires étrangères de poursuivre ses missions de service public à l’international. Les budgets renforcés des bourses scolaires et des affaires sociales permettront de soutenir au mieux nos compatriotes en difficulté, affectés par une situation économique mondiale dégradée. S’inscrivant dans l’amélioration continue des services rendus par l’administration consulaire, la Direction des Français à l’étranger et de l’administration consulaire poursuivra les travaux de transformation de ses outils informatiques et de simplification de ses services aux usagers. Le registre de l’état civil électronique, qui vise à dématérialiser l’établissement, la conservation, la gestion et la délivrance des actes de l’état-civil, finalisera son déploiement en 2023. Le Service France Consulaire, ouvert à l’automne 2021, élargira ses horaires pour répondre aux usagers de pays plus éloignés. Ce centre de contacts, qui permet aux Français de l’étranger d’obtenir sans délais une information et une assistance pour initier leurs démarches administratives, rencontre un grand succès (satisfaction > 90 %) et confirme l’intérêt de ce modèle de réponse centralisée, déjà plébiscité par nombre de nos partenaires étrangers.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Présentation stratégique Programme n° 151 169 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -5739,7 +5581,6 @@ En 2023, les crédits du programme 151 permettront au ministère de l’Europe e
 ##### INDICATEUR 2.1 : Dématérialisation des services consulaires
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Français à l'étranger et affaires consulaires Programme n° 151 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5789,7 +5630,6 @@ L’indicateur 1.1 permet la mesure d’une productivité moyenne mensuelle.
 - L’indicateur « visas (réseau) », la productivité mensuelle en matière de visas.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Français à l'étranger et affaires consulaires Programme n° 151 171 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5810,7 +5650,6 @@ Depuis 2020, en raison du contexte sanitaire, le département « exploitation 
 Après deux années marquées par une baisse sans précédent en raison de la pandémie de Covid -19, la demande de visas a repris en 2022 de manière différenciée toutefois selon les pays. Elle reste en effet affectée par des contextes politiques et sanitaires défavorables dans certains pays (Russie, Chine) et par une réduction ponctuelle des moyens de traitement. Le volume de délivrance par ETPT en 2022 devrait néanmoins être supérieur aux prévisions annoncées dans le PAP 2022, atteindre 341 documents/ ETPT d’ici 2023 grâce à des effectifs constants et revenir au niveau pré-crise à l’horizon 2024.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Français à l'étranger et affaires consulaires Programme n° 151 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR mission
 
@@ -5866,7 +5705,6 @@ Pour mémoire, les passeports et cartes nationales d’identité peuvent être r
 Depuis la réorganisation du service central d’état civil (SCEC) en 2019, les délais d’exploitation des actes se maintenaient à un niveau de traitement convenable. Néanmoins, dans un contexte de nette hausse de demandes dématérialisées d’actes, et suite aux premiers déploiements du RECE en mars 2021, qui se sont accompagnés d’ajustements techniques, les délais de délivrance se sont stabilisés à 9 jours en 2021, et devraient se maintenir à ce niveau en 2022.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Français à l'étranger et affaires consulaires Programme n° 151 173 -->
 
 Avec la finalisation du déploiement du RECE courant 2023, le service se fixe comme cible de les amener à 5 jours en moyenne en 2024/2025. Trois facteurs seront néanmoins déterminants : l’évolution du niveau de demandes dématérialisées, l’adaptation en parallèle des effectifs humains dévolus à leur traitement et la parfaite adéquation du nouvel outil informatique aux processus de traitements.
 
@@ -5912,7 +5750,6 @@ Depuis la mise en place des applications Comedec, Planete et plus récemment du 
 Les Français de l’étranger réalisent de plus en plus de démarches en ligne comme celle de l’inscription au registre des Français établis hors de France sur le site « www.service-public.fr ». Depuis plusieurs années, suite aux restrictions de déplacement induites par la crise sanitaire notamment, cette démarche remporte un certain succès. Après la hausse exceptionnelle de 2022 (la cible du PAP 2022 devrait être dépassée et atteindre 50 %), effet des élections présidentielle et législatives qui incitent les Français à s’inscrire au Registre, ce taux pourrait légèrement baisser en 2023, pour se stabiliser à 45 %.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Français à l'étranger et affaires consulaires Programme n° 151 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5949,7 +5786,6 @@ Les Français de l’étranger réalisent de plus en plus de démarches en ligne
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Français à l'étranger et affaires consulaires Programme n° 151 175 -->
 
 <!-- tableau id=p175-t206 pages=175 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -6002,7 +5838,6 @@ Les Français de l’étranger réalisent de plus en plus de démarches en ligne
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -6035,7 +5870,6 @@ Les Français de l’étranger réalisent de plus en plus de démarches en ligne
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 177 -->
 
 <!-- tableau id=p177-t150 pages=177 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -6080,7 +5914,6 @@ Les commentaires sur l’évolution des emplois et les hypothèses d’entrées 
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p178-t136 pages=178 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -6112,7 +5945,6 @@ Si la période 2020-2021 a vu une baisse du nombre de Français inscrits au Regi
 Par ailleurs, le nombre de Français non-inscrits au registre augmente lui aussi dans des proportions significatives avec le développement des mobilités internationales et l’expatriation de publics qui s’inscrivent peu (étudiants en mobilité internationale, personnels en situation de télétravail à l’étranger, etc.). On estime ainsi à plus de 2,5 millions le nombre de Français vivant à l’étranger.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 179 -->
 
 En parallèle, la DFAE et les services consulaires sont fortement engagés dans la démarche globale de simplification et de modernisation des services aux usagers, avec pour les Français de l’étranger :
 
@@ -6151,7 +5983,6 @@ Enfin, la demande de visa de long séjour (VLS), après avoir connu une forte ha
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p180-t164 pages=180 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6213,7 +6044,6 @@ Le montant prévu au titre du versement de l’allocation d’aide au retour à 
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 181 -->
 
 Le socle de prévision d’exécution 2022 hors compte d’affectation spéciale (CAS) « Pensions » du programme 151 s’élève à 206,01 M€ et tient compte du débasage de dépenses au profil atypique d’un montant de -0,21 M€, dont la garantie individuelle du pouvoir d’achat (-3 000 €) et l’indemnisation des jours compte épargne-temps (-0,21 M€).
 
@@ -6243,7 +6073,6 @@ L’évolution des coûts moyens des G1-G2 résulte principalement de la variati
 L’impact des revalorisations salariales sur les catégories G3, y compris la variation du point d’indice, a été intégré pour les agents de l’administration centrale; la hausse sur les CDD étranger sera connue courant 2023.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p182-t136 pages=182 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -6266,7 +6095,6 @@ L’impact des revalorisations salariales sur les catégories G3, y compris la v
 Les données relatives aux mesures catégorielles figurent dans la justification au premier euro du programme 105, pour l’ensemble des programmes au périmètre ministériel.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 183 -->
 
 ### Dépenses pluriannuelles
 
@@ -6302,7 +6130,6 @@ Totaux 141 073 000 1 138 900 100 000 0
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -6339,7 +6166,6 @@ Les crédits inscrits au PLF 2023 s’établissent à 33,6 M€ en CP. La baiss
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 185 -->
 
 <!-- tableau id=p185-t156 pages=185 -->
 - **Titre** : DEPENSES DE FONCTIONNEMENT
@@ -6382,7 +6208,6 @@ Les crédits inscrits au PLF 2023 s’établissent à 33,6 M€ en CP. La baiss
 2) Fonctionnement (180 k€) : comme en 2022, le budget de fonctionnement de l’AFE intègre l’organisation de deux sessions annuelles à Paris pour les 90 conseillers à l’AFE (élus parmi les 442 conseillers des Français de l’étranger). Ce budget couvre aussi l’hébergement du site internet de l’AFE et ses actualisations, le financement d’études que peuvent demander les conseillers de l’AFE, et des évènements ponctuels relatifs à la représentation politique des Français de l’étranger (cartes d’élu par exemple). En 2023, ces crédits permettront par ailleurs l’organisation matérielle et logistique des élections des Sénateurs représentant les Français de l’étranger à Paris (renouvellement par moitié tous les 3 ans).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2023 -->
 
 3) Indemnités des conseillers des Français de l’étranger (1,9 M€) : les conseillers des Français de l’étranger reçoivent deux indemnités semestrielles fixées par le décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires. Les textes prévoient également un remboursement en cas de dépassement des frais de déplacement dans l’exercice du mandat de conseiller consulaire, ainsi qu’une allocation d’assurance annuelle.
 
@@ -6413,7 +6238,6 @@ La lutte contre la fraude, qui touche l’ensemble des secteurs de l’activité
 Afin de permettre aux postes diplomatiques et consulaires de poursuivre leur action, les crédits délégués à la lutte contre la fraude doivent revenir au niveau des années pré-crise. La réussite de cette activité a un impact non négligeable à la fois sur la sécurité de notre pays (fraude à l’identité, immigration) et sur les finances publiques (perception indue de prestations sociales).
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 187 -->
 
 Les crédits alloués, en légère hausse de 12 k€ par rapport à 2022, sont utilisés pour l’achat ou le renouvellement des équipements de détection de la fraude documentaire, la vérification d’actes d’état civil étrangers et la rédaction d’études juridiques par les avocats conseils des postes, l’abonnement à des plateformes de vérifications (comptes bancaires, registre des sociétés). Par ailleurs, la poursuite des créations de nouvelles cellules transversales de lutte contre la fraude entraînera des dépenses pour les postes diplomatiques et consulaires.
 
@@ -6440,7 +6264,6 @@ Le budget alloué en 2022 ayant permis une bonne gestion de ce réseau, soumis �
 Le MEAE et le ministère des Armées partagent conjointement la gestion des cimetières français à l’étranger. Les cimetières et sépultures militaires sont gérés quasi exclusivement sur les crédits de la Direction des patrimoines, de la mémoire et des archives (DPMA) du ministère des Armées, tandis que les cimetières civils relèvent du MEAE. Le MEAE intervient ainsi dans près de 37 pays, cimetières civils et mixtes confondus.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2023 -->
 
 La France est propriétaire d’une trentaine de sites de cimetières civils et assure donc directement leur entretien. L’enjeu est essentiellement historique et patrimonial.
 
@@ -6467,7 +6290,6 @@ S’inscrivant dans l’amélioration continue des services rendus par l’admin
 Parmi les projets de modernisation, trois s’inscrivent dans le cadre de la réforme prioritaire «  Améliorer et moderniser le service public des Français à l’étranger » : le vote par internet, le registre de l’état civil électronique et le Service France Consulaire (activité suivie au sein du pôle « Service public consulaire »). Les dépenses envisagées pour l’année 2023 se répartiront donc de la façon suivante :
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 189 -->
 
 - Modernisation, développement et maintenance des outils de l’administration : 2 575 000 €
 
@@ -6504,7 +6326,6 @@ La réalisation du projet est planifiée en trois grandes étapes :
 Le budget prévu en 2023, en hausse de 550 k€ par rapport à 2022, permettra de finaliser le projet, afin de pouvoir évaluer l’expérimentation de dématérialisation dans son entièreté et de maintenir l’outil en condition opérationnelle (MCO).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2023 -->
 
 - Vote par internet : 170 000 € en AE et 315 000 € en CP
 
@@ -6546,7 +6367,6 @@ Pour mémoire, les crédits alloués à l’organisation des élections des Sén
 Ces crédits ont vocation à soutenir et professionnaliser les organismes autorisés pour l’adoption (OAA) dont la Mission de l’adoption internationale (MAI) assure la tutelle et le pilotage, ainsi que la Fédération française des OAA (FFOAA) et l’association Enfance et Famille d’adoption (EFA), qui effectuent des activités de formation au bénéfice des candidats à l’adoption et des personnels des OAA. La MAI octroie également des subventions annuelles au Service Social
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 191 -->
 
 International, ONG sise à Genève, et au bureau permanent de la Conférence de La Haye de droit privé (HCCH) à des fins de mutualisation des connaissances et d’actions de coopération dans les pays d’origine. Enfin, la MAI inclut dans son appel à projets annuel des initiatives proposées par l’Agence française de l’adoption (AFA) et par les associations d’adoptés.
 
@@ -6575,7 +6395,6 @@ Ces crédits sont destinés à dispenser des aides sociales à nos compatriotes 
 Le niveau de ces aides est ajusté en fonction des évolutions du coût de la vie locale et du taux de change (les montants des allocations étant fixés en euros).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2023 -->
 
 Afin de répondre aux besoins accrus des plus démunis de nos compatriotes, fragilisés financièrement par la crise économique induite par la pandémie de Covid-19, il avait été décidé de porter les crédits des aides sociales à 16,2 M€ en LFI 2021.Toutefois, en 2022, dans un contexte de reprise économique globale, ces crédits ont été ramenés à 15,2 M€ auxquels sont venus s’ajouter des reports exceptionnels qui ont permis de financer le maintien du dispositif des Secours occasionnel de solidarité (SOS COVID), qui pris fin au 31 août 2022.
 
@@ -6604,7 +6423,6 @@ Le montant de la contribution de l’aide versée est reconduit en 2023 à haute
 Les organismes d’aide subventionnés sont des associations œuvrant en France, dont les actions participent à l’assistance aux Français de l’étranger, en complément de celles que le ministère met directement en œuvre, en matière de rapatriement notamment.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 193 -->
 
 La dotation 2023 est stable par rapport à 2022. Elle permet de soutenir des associations, œuvrant directement en faveur de nos ressortissants à l’étranger, comme France horizon (anciennement CEFR, comité d’entraide aux Français rapatriés), partenaire historique et principal du ministère pour l’accueil de Français rapatriés aux frais de l’État ou à leurs frais, soit en raison de situations de crise, soit pour indigence.
 
@@ -6633,7 +6451,6 @@ La dotation de 250 k€, soit 50 k€ de plus qu’en 2022, permettra le verse
 Mis en place en 2018, ce dispositif repose sur l’attribution de subventions à des projets de nature éducative, caritative, culturelle ou d’insertion socio-économique et qui contribuent au soutien des Français à l’étranger. Ils bénéficient impérativement, en tout ou partie, à des usagers français, dans le but précité de les aider au plan éducatif, caritatif, culturel ou économique.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2023 -->
 
 Les projets du STAFE viennent compléter, tout en s’en distinguant, les programmes existants d’aide aux Français gérés par nos postes diplomatiques et consulaires. Ils se distinguent également des subventions dans le secteur culturel et éducatif qui dépendent d’autres programmes budgétaires.
 
@@ -6671,7 +6488,6 @@ En 2023, le financement des bourses scolaires sera assuré par l’enveloppe con
 Plusieurs facteurs pourraient avoir un impact sur le coût des campagnes de bourses scolaires en 2023, entre autres la situation économique dégradée induite par les différentes crises mondiales et/ou locales (notamment au Liban), la hausse des droits de scolarité et des bourses parascolaires en raison de l’inflation et la perte au change.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 195 -->
 
 Durant l’année scolaire 2021 (rythme nord 2021/2022 et rythme sud 2021), 24  864 élèves français ont bénéficié d’une bourse scolaire (soit près de 22 % des élèves français scolarisés dans le réseau).
 
@@ -6713,7 +6529,6 @@ L’action 3 « Instruction des demandes de visas » porte les crédits de tit
 Cette action devrait bénéficier du concours du fonds « Instrument de gestion frontières et visas » (IGFV) de l’Union européenne, sous forme de versement de remboursements rétroactifs partiels des dépenses engagées dans le cadre de la mise en œuvre de projets conventionnés.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2023 -->
 
 Les demandes de subventions pour la période 2021-2027 sont en cours d’instruction par la direction générale des étrangers en France du ministère de l’Intérieur. Le fonds IGFV devrait intervenir en co-financement en 2023 :
 
@@ -6732,7 +6547,6 @@ Il s’agit principalement des frais irrépétibles auxquels peut être condamn�
 Le PLF 2023 porte la dotation des frais de justice à 1,7 M€, soit une augmentation de 100 k€ par rapport à 2022. Le renforcement de cette enveloppe permettra de résorber le stock accumulé de dossiers.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 197 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

@@ -88,7 +88,6 @@ Trois principes fondamentaux gouvernent l’organisation et l’activité de la 
 L’indépendance institutionnelle des juridictions financières et statutaire de leurs membres garantit que les contrôles effectués et les conclusions tirées le sont en toute liberté d’appréciation.
 
 <!-- p. 8 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 La contradiction implique que toutes les constatations et
 
@@ -129,7 +128,6 @@ Ont été entendus :
 - en son rapport, M. Maistre, rapporteur général, rapporteur du projet devant la chambre du conseil, assisté de M. Viola, conseiller maitre, rapporteur général du présent rapport devant la chambre chargée de le préparer ;
 
 <!-- p. 10 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 - en ses conclusions, sans avoir pris part au délibéré, M. Johanet, Procureur général, accompagné de M. Diringer, avocat général.
 
@@ -450,7 +448,6 @@ Au-delà, le PLFSS pour 2019 organise un cadre rénové de relations financière
 Si le déficit des régimes de sécurité sociale et du FSV s’est à nouveau réduit en 2017, cette amélioration a une origine conjoncturelle et de la sécurité sociale doit effectivement contribuer à l’effort structurel de redressement des finances publiques (I). En 2018, la sécurité sociale serait désormais très proche de l’équilibre (II). À compter de 2019, un pilotage ferme de la trajectoire financière de la sécurité sociale s’impose pour réaliser simultanément les objectifs de retour durable de la sécurité sociale à l’équilibre, de rééquilibrage de ses relations financières avec l’État et d’extinction de la dette sociale (III).
 
 <!-- p. 30 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ## I - En 2017, une réduction du déficit de la sécurité sociale permise par une conjoncture économique favorable
 
@@ -509,7 +506,6 @@ Ont contribué à l’amélioration du solde agrégé du régime général et du
 [^2]: 2 L’analyse de l’évolution des soldes du régime général et de ses branches et du FSV repose, sauf mention particulière, sur les données du rapport de la CCSS de juin 2018, non corrigées des produits exceptionnels qui ont donné lieu à l’expression de réserves par la Cour dans ses rapports de certification des comptes du régime général pour l’exercice 2016, juin 2017, p. 38 et 105, et pour l’exercice 2017, mai 2018, p. 94, La Documentation française, disponibles sur www.ccomptes.fr.
 
 <!-- p. 32 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En revanche, le déficit de la branche maladie s’est légèrement accru, à 4,9 Md€ (+0,1 Md€), alors qu’il avait diminué au cours de chacune des trois années précédentes.
 
@@ -592,7 +588,6 @@ Ces prévisions ont été dégradées dans la loi de financement pour 2018, le d
 Pour une part, cette détérioration de 1 Md€ du déficit prévisionnel du régime général et du FSV pour 2017 en loi de financement pour 2018 reflétait des recettes plus faibles que prévu : l’effet de base négatif de recettes 2016 en définitive moins élevées que le prévoyait la LFSS 2017 (-1,3 Md€) n’était qu’en partie compensé par l’incidence d’une révision favorable des hypothèses économiques pour 2017 (+1,0 Md€).
 
 <!-- p. 34 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t191 pages=34 -->
 - **Titre** : Tableau n° 3 : variations du PIB et de la masse salariale (en %)
@@ -630,7 +625,6 @@ Source : Cour des comptes d’après les données du rapport de la CCSS de juin 
 La sensibilité des recettes et du solde à la croissance de l’économie peut s’apprécier à travers l’analyse des composantes structurelle et conjoncturelle du déficit. Afin de les estimer, la Cour a appliqué la méthodologie utilisée dans l’article liminaire du projet de loi de règlement pour 2017 à l’ensemble constitué du régime général et du FSV. Compte tenu de ce champ restreint à une partie des administrations publiques, ces estimations sont à considérer avec une certaine précaution.
 
 <!-- p. 36 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Méthodologie suivie pour l’évaluation du solde structurel
 
@@ -687,7 +681,6 @@ Après neutralisation de ces facteurs exceptionnels, la composante structurelle 
 [^4]: 4 Qui a donné lieu au rattachement de cinq trimestres de produits à 2017.
 
 <!-- p. 38 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### 1 - Une croissance des recettes qui s’affermit par rapport à 2016
 
@@ -742,7 +735,6 @@ Le taux fixé en loi de finances pour la fraction de TVA affectée à la CNAM s�
 [^5]: 5 La Cour avait relevé que cette mesure visait à « intégrer dans les comptes prévisionnels de la sécurité sociale un produit supplémentaire sans créer de charge additionnelle pour les entreprises redevables ». Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre I La situation et les perspectives financières de la sécurité sociale : un retour à l’équilibre à accélérer, p. 70, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 40 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 En application de ce mécanisme, le produit à recevoir de TVA nette
 
@@ -814,7 +806,6 @@ La CSG a augmenté moins rapidement (+2 %) que l’ensemble des produits, avec d
 [^6]: 6 L’augmentation plus élevée des cotisations brutes (+3,6 %) traduit l’incidence d’une réforme majorant les taxations d’office, dont l’incidence sur les produits bruts a été globalement compensée par une hausse concomitante des dépréciations sur créances. 7 Cette mesure, introduite par amendement au cours de la discussion parlementaire sur le PLFSS 2017, visait notamment à neutraliser les effets de la fiscalisation des majorations de pensions pour charges de famille, qui a augmenté le nombre de retraités assujettis à la CSG à taux réduit et à taux plein et accru ainsi de près de 0,4 Md€ le produit de la CSG assise sur les revenus de remplacement.
 
 <!-- p. 42 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### 2 - Des compensations limitées en 2017 aux pertes de recettes du « pacte de responsabilité »
 
@@ -945,7 +936,6 @@ L’évolution des soldes de chaque branche résulte de trois facteurs : la vari
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La perte pour la sécurité sociale induite par les mesures de baisses des prélèvements obligatoires et de transferts de dépenses et de recettes avec l’État (soit 1 Md€, voir I – B – 2 - supra) apparaît de prime abord concentrée sur les branches maladie (-0,7 Md€) et famille (-0,7 Md€).
 
@@ -995,7 +985,6 @@ L’augmentation des produits nets de la branche en 2017 s’explique principale
 [^9]: 9 Compte tenu des transferts de dépenses de l’État vers la branche maladie, soit 1,5 Md€, les mesures nouvelles et de transferts ont toutefois conduit à une perte de 0,4 Md€ sur le solde de la branche, comme indiqué au tableau n° 11 supra.
 
 <!-- p. 48 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les produits de la branche maladie ont subi le contrecoup du produit exceptionnel de CSG de 2016 (-0,7 Md€) et l’effet sur les comptes 2017 du transfert en 2018 d’une part de TVA de la CNAM à l’ACOSS (-1,2 Md€). En revanche, la branche maladie a notamment bénéficié d’un relèvement des droits de consommation sur le tabac (+0,3 Md€) et, surtout, d’importants transferts de recettes interne à la sécurité sociale (à hauteur de 1,9 Md€), en provenance des branches AT-MP et vieillesse.
 
@@ -1042,7 +1031,6 @@ Toutes choses égales par ailleurs, ce transfert de recettes interne à la sécu
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### 3 - Branche famille : un solde désormais proche de l’équilibre grâce à la conjoncture et à une progression limitée des dépenses
 
@@ -1096,7 +1084,6 @@ a) Branche vieillesse : un nouvel accroissement de l’excédent malgré des mes
 Entre 2016 et 2017, le résultat excédentaire de la branche vieillesse a été porté de 0,9 Md€ à 1,8 Md€, sous l’effet d’une accélération spontanée des recettes permise par l’embellie de la conjoncture économique et d’une progression modérée des dépenses.
 
 <!-- p. 52 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t203 pages=52 -->
 - **Titre** : Tableau n° 15 : formation du résultat 2017 de la branche vieillesse (en Md€)
@@ -1164,7 +1151,6 @@ La réduction du déficit du FSV, de 3,6 Md€ en 2016 à 2,9 Md€ en 2017, ref
 [^11]: 11 Les pensions ont été revalorisées de 0,8 % au 1er octobre 2017. 12 Dont +1,5 % au titre de la cotisation forfaitaire et +1,0 % au titre de la hausse du nombre de chômeurs pris en compte pour le calcul de ces prises en charge.
 
 <!-- p. 54 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ## II - En 2018, un retour anticipé à une situation proche de l’équilibre
 
@@ -1336,7 +1322,6 @@ Au-delà, de nouvelles mesures de baisse des prélèvements obligatoires non com
 En définitive, l’ensemble des mesures de baisses de prélèvements obligatoires et de transferts avec l’État intégrées à la prévision de la CCSS de juin 2018 dégraderait de 1,2 Md€ le solde agrégé du régime général et du FSV en 2018.
 
 <!-- p. 60 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t215 pages=60 -->
 - **Titre** : Tableau n° 21 : impact sur le régime général et le FSV en 2018 des mesures de prélèvements obligatoires et de transferts avec l’État (en Md€)
@@ -1397,7 +1382,6 @@ En définitive, l’ensemble des mesures de prélèvements obligatoires et de tr
 La CCSS de septembre 2018 a évalué à 395,7 Md€ les dépenses du régime général et du FSV pour 2018, soit une augmentation de 2,4 % par rapport à 2017 pro forma et 0,9 Md€ de plus que prévu en LFSS 2018.
 
 <!-- p. 62 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Étant inférieure de 0,9 point à l’évolution spontanée des recettes qui leur sont affectées (et de 0,1 point à l’hypothèse de croissance en valeur du PIB), cette hausse ne remettrait pas en cause l’amélioration tendancielle du solde du régime général et du FSV. Elle s’accélèrerait cependant par rapport à 2017, où les dépenses avaient augmenté de 2 % à périmètre constant, après 1,6 % en 2016.
 
@@ -1440,7 +1424,6 @@ Avec une capacité d’amortissement de la CADES dépassant 15 Md€ et un défi
 [^19]: 19 Cette incidence traduit exclusivement l’effet en année pleine de la revalorisation d’octobre 2017. En effet, la LFSS 2018 a repoussé la prochaine revalorisation au 1er janvier 2019, pour une économie attendue de 0,3 Md€ sur 2018. 20 Soit moins de 2,2 % avec une croissance potentielle estimée à 1,25 % dans le programme de stabilité et de croissance d’avril 2018 et un déflateur du PIB revu à 0,9 % en PLF 2019.
 
 <!-- p. 64 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t191 pages=64 -->
 - **Titre** : Tableau n° 24 : évolution de la dette sociale (2014-2018, en Md€)
@@ -1492,7 +1475,6 @@ Moyennant ces hypothèses, le cumul des excédents tendanciels sur 2019-2021 aur
 Or, cette trajectoire financière annexée à la LFSS 2018 n’était pas compatible avec celle de la loi du 22 janvier 2018 de programmation des finances publiques pour 2018-2022. Cette dernière prévoit en effet un écrêtement des soldes des administrations de sécurité sociale au sens de la comptabilité nationale (ASSO) au profit de l’État. Cet écrêtement, comme la Cour l’a signalé, résulterait de transferts visant à stabiliser à 0,8 point de PIB l’excédent global des ASSO à partir de 2019. Ce niveau d’excédent représenterait environ 20 Md€ en 2021. Intégrant au moins 16 Md€ de capacité d’amortissement de la CADES, il ne laisserait donc pas plus de 4 Md€ d’excédent annuel, toutes choses égales par ailleurs à cette date, pour l’ensemble des autres ASSO, dont le régime général et le FSV.
 
 <!-- p. 66 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 #### B - En PLFSS pour 2019, une évolution des relations financières avec l’État et la reprise programmée d’une partie de la dette de l’ACOSS par la CADES
 
@@ -1527,7 +1509,6 @@ Le PLFSS 2019 prévoit la résorption de la dette encore portée par l’ACOSS f
 [^21]: 21 S’y ajoute le versement annuel de 2,1 Md€ par le Fonds de réserve pour les retraites (FRR) entre 2011 et 2024, soit 29,4 Md€ au total.
 
 <!-- p. 68 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Le transfert de 15 Md€ de dettes à la CADES, selon les dispositions organiques en vigueur, nécessite l’affectation de ressources supplémentaires à cet organisme, qui lui permettent d’amortir la totalité de cette nouvelle dette sans que sa durée de vie actuellement prévisible - qui a pour échéance 2024 - s’en trouve allongée.
 
@@ -1560,7 +1541,6 @@ Le projet de loi de financement de la sécurité sociale pour 2019 rapproche la 
 [^22]: 22 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre IV Le pilotage de la trajectoire financière de la sécurité sociale : créer les conditions d’un équilibre durable, p. 163-210, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 70 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 La réalisation simultanée des objectifs de maintien à l’équilibre de la sécurité sociale, de rééquilibrage de ses relations financières avec l’État en faveur de ce dernier et d’extinction de la dette sociale affirmés par le projet de loi de financement de la sécurité sociale pour 2019 est fortement tributaire de l’évolution de la conjoncture économique. Elle nécssitera un pilotage ferme de la trajectoire financière de la sécurité sociale et des efforts de maîtrise des dépenses dans la durée.
 
@@ -1601,7 +1581,6 @@ La construction de l’ONDAM 2017, initial comme révisé, a présenté des limi
 [^23]: 23 Article L. 114-4-1 du code de la sécurité sociale. Lorsque le comité considère qu’il existe un risque sérieux que les dépenses d’assurance maladie dépassent l’objectif, avec une ampleur supérieure à 0,5 % des dépenses prévisionnelles, il notifie un avis d’alerte au Parlement, au gouvernement et aux caisses nationales d’assurance maladie. Ces dernières doivent proposer des mesures de redressement. 24 Le Parlement adopte un objectif de dépenses exprimé en valeur absolue. L’évolution des dépenses en pourcentage constitue néanmoins un point d’attention déterminant.
 
 <!-- p. 74 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ## I - L’ONDAM 2017 initial et révisé : une construction aux limites persistantes
 
@@ -1640,7 +1619,6 @@ De ce fait, la dépense médico-sociale fait l’objet d’un double suivi : de 
 En 2017, le périmètre des dépenses intégrées à l’ONDAM a été majoré de 1,54 Md€, principalement sous l’effet de l’intégration des dépenses relatives aux établissements et services d’aide par le travail (ESAT, soit 1,47 Md€) et de dépenses de prévention (116 M€), auparavant financées par le budget de l’État.
 
 <!-- p. 76 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 En principe, les changements de méthode affectant les dépenses sont évalués et neutralisés de manière à ne pas affecter le taux d’évolution de l’ONDAM. Or plusieurs éléments liés à des changements de méthode de calcul n’ont pas été neutralisés dans l’ONDAM 2017.
 
@@ -1681,7 +1659,6 @@ Par ailleurs, les prévisions relatives aux remises accordées par les entrepris
 [^27]: 27 Sur les remises conventionnelles, voir Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VIII La fixation du prix des médicaments : des résultats significatifs, des enjeux toujours majeurs d’efficience et de soutenabilité, un cadre d’action à fortement rééquilibrer, p. 335-395, La Documentation française, disponible sur www.ccomptes.fr. 28 La partie rectificative du PLFSS de l’année N ajuste les prévisions d’exécution de l’année en cours (N-1).
 
 <!-- p. 78 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 b) Les enveloppes de dépenses des établissements : des tendanciels
 
@@ -1733,7 +1710,6 @@ Ainsi, comme en 2016, la poursuite de la réforme des cotisations des profession
 [^29]: 29 Qui comprennent notamment les dépenses de soins des assurés français à l’étranger et des dotations de l’assurance maladie à des établissements publics. 30 Les LFSS 2016 et 2017 ont réduit à due concurrence les taux de cotisation des praticiens et auxiliaires médicaux conventionnés assis sur leurs revenus d’activité (qui constituent une recette pour l’assurance maladie) et la part de leurs cotisations prise en charge par l’assurance maladie (qui constitue une dépense pour cette dernière).
 
 <!-- p. 80 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Il en allait de même, d’une part, du prélèvement de 220 M€ sur les réserves du fonds pour le financement de l’innovation pharmaceutique (FFiP), nouvellement créé, qui retire une partie des dépenses de médicaments de l’ONDAM31 et, d’autre part, d’un prélèvement prévisionnel de 230 M€ sur les réserves de la caisse nationale de solidarité pour l’autonomie (CNSA), qui redéploye en dehors de l’ONDAM le financement d’une partie des dotations aux établissements médico-sociaux.
 
@@ -1780,7 +1756,6 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET U
 La partie rectificative du projet de loi de financement pour l’année suivante permet d’ajuster l’ONDAM de l’année en cours. La connaissance de l’exécution définitive de l’année précédente peut justifier une modification de la référence initiale (ou « base ») à partir de laquelle le taux de progression de l’ONDAM a été arrêté ; de même, les dépenses constatées au cours des premiers mois de l’année peuvent conduire à actualiser les prévisions d’exécution de l’objectif.
 
 <!-- p. 82 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Dans la partie rectificative pour 2017 de la LFSS 2018, l’ONDAM pour 2017 a été maintenu à 190,735 Md€. Par ailleurs, son taux de progression a été ajusté de 2,1 % à 2,2 % par un effet d’arrondi33, afin de tenir compte d’un écart négatif d’exécution de 0,1 Md€ des dépenses par rapport à l’ONDAM 2016 prévisionnel34.
 
@@ -1826,7 +1801,6 @@ L’orientation à la baisse de la prévision de dépense des établissements de
 Les dépenses d’assurance maladie comprises dans le champ de l’ONDAM ont augmenté de 4,1 Md€ à périmètre constant, soit une hausse de 2,2 % (contre +1,8 % en 2016). En juin 2018, le constat provisoire de l’exécution de l’ONDAM 2017 s’établissait à 190,68 Md€, soit un montant légèrement inférieur (à 51 M€ près) à l’objectif initial et révisé de 2017. L’objectif global est ainsi respecté pour la huitième année consécutive ; depuis trois ans, l’écart d’exécution est inférieur à 100 M€.
 
 <!-- p. 84 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t191 pages=84 -->
 - **Titre** : Tableau n° 29 : ONDAM voté et exécuté (2011-2017, en Md€)
@@ -1903,7 +1877,6 @@ Les mesures de régulation des dotations comprises dans l’ONDAM n’ont pas eu
 [^35]: 35 Tarification à l’activité (T2A), dotations de missions d’intérêt général et d’aide à la contractualisation (MIGAC). 36 Dotations annuelles de financement (DAF) aux activités de soins de suite et de réadaptation et de psychiatrie, qui ne sont pas tarifées à l’activité.
 
 <!-- p. 86 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ##### 2 - Un nouveau dépassement de l’enveloppe de soins de ville
 
@@ -1935,7 +1908,6 @@ Ce dépassement par rapport à l’objectif révisé provient pour l’essentiel
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: 81 COUR DES COMPTES -->
 
 b) Une dynamique de dépense toujours forte
 
@@ -1975,7 +1947,6 @@ Contrairement à 2016, les dépenses relatives aux médicaments, nettes de remis
 [^37]: 37 Dont les dispositions couvrant la période 2016-2019 prévoient une reconduction de la valeur de la lettre clé (« B ») de facturation (0,27 €), une progression de l’enveloppe autorisée de dépenses de 0,25 % par an et, au-delà, un « crédit » de dépenses de 20 M€ annuels (soit 60 M€ au total). Ce dernier a notamment pour objet de compenser une baisse temporaire de 2 centimes d’euro de la valeur de la lettre « B » de la mi-novembre à fin décembre 2016 (soit 35 M€ d’économies sur l’ONDAM 2016).
 
 <!-- p. 88 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Depuis 2013, la dynamique des dépenses de soins de ville, qui, en dehors des médicaments et de la biologie, ne font pas l’objet d’une régulation infra-annuelle et augmentent de 2,6 % en moyenne annuelle, a entraîné des dépassements systématiques du sous-objectif correspondant.
 
@@ -2054,7 +2025,6 @@ S’agissant des activités de médecine, chirurgie obstétrique et odontologie 
 Comme les années précédentes, des baisses de tarifs visaient à ccontenir la progression des dépenses de l’ONDAM hospitalier en compensant une partie de l’incidence de la hausse du volume des séjours en établissement de santé. Cependant, les séjours ont été moins nombreux que prévu. L’augmentation du nombre de séjours (séances comprises) a en effet atteint 1,2 % en 2017, contre 3,2 % en 2016 (et 2 % en moyenne annuelle de 2013 à 2015). Pour les seuls établissements publics et privés non lucratifs, cette progression a été de 1,4 % en 2017, contre 3,4 % en 2016 (et 2,4 % en moyenne annuelle de 2013 à 2015).
 
 <!-- p. 90 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 L’absence de correction dans les prévisions 2017 de la réduction du nombre de jours ouvrés en 2017 par rapport à 2016 et de l’incidence du changement de modalité de dénombrement des séjours facturés par l’assurance maladie en 2016 par les établissements publics de santé38, ainsi qu’un retard de facturation de l’AP-HP en 2017 expliquent une partie des écarts d’activité constatés par rapport aux prévisions. Corrigée de ces éléments conjoncturels et exceptionnels, la progression des recettes des établissements publics et privés à but non lucratif liées à leur activité en 2017 (+2 %) aurait été proche de celle de 2016 (+2,5 % contre + 2,6 % en 2016). À ce stade, les éléments explicatifs de cette moindre activité par rapport à la prévision restent néanmoins partiels.
 
@@ -2069,7 +2039,6 @@ Selon de premiers éléments d’analyse, la dégradation des comptes des hôpit
 [^38]: 38 Depuis 2016, pour les établissements publics de santé comportant plusieurs sites géographiques, chaque séjour dans un site donne lieu à la facturation d’un séjour. La segmentation d’un séjour sur plusieurs sites conduit ainsi à autant de facturations, ce qui a mécaniquement accru le nombre de séjours de 2016 par rapport à 2015. 39 Sur la base des données comptables de 98 % des établissements.
 
 <!-- p. 91 -->
-<!-- entete-page: 85 COUR DES COMPTES -->
 
 L’exécution 2017 de l’ONDAM fait ainsi apparaître que le respect de l’objectif global peut s’accompagner d’une dégradation de la situation financière des établissements publics de santé, principalement financés par l’assurance maladie. Afin d’appréhender cette situation, l’annexe au projet de loi de financement annuel relative à l’ONDAM devrait comprendre deux indicateurs complémentaires relatifs respectivement au résultat et à l’endettement constatés (dernier exercice comptable clos) et prévisionnels (exercice en cours et exercice à venir) des établissements publics de santé.
 
@@ -2084,7 +2053,6 @@ Afin de respecter l’objectif global de dépenses, 346 M€ de dépenses prévi
 Les mesures de régulation des dotations aux établissements de santé et, dans une moindre mesure, aux établissements médico-sociaux ont ainsi eu une ampleur limitée par rapport à celles mises en œuvre au titre de 2016 (81 M€ contre 446 M€ pour les établissements de santé et 175 M€ contre 283 M€ pour les établissements médico-sociaux).
 
 <!-- p. 92 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### 2 - Des déports de dépenses moins élevés sur d’autres financeurs
 
@@ -2148,7 +2116,6 @@ Par ailleurs, 100 M€ de dotations complémentaires ont été attribués aux é
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ##### 2 - Un écart d’exécution par rapport à la prévision encore incertain
 
@@ -2196,7 +2163,6 @@ En effet, les contrôles effectués par le CEPS sur les déclarations des entrep
 [^40]: 40 Les modalités de transmission des informations nécessaires au calcul des contributions mentionnées à l'article L. 138-10 du code de la sécurité sociale sont prévues par le décret n° 2018-317 du 27 avril 2018. 41 De ce fait, la Cour a, dans son opinion sur les comptes de l’activité de recouvrement de l’exercice 2017, reconduit une composante de réserve liée à la comptabilisation, non conforme aux règles comptables, de produits à recevoir de remises conventionnelles ne pouvant être évalués avec une fiabilité suffisante (Cour des comptes, Rapport de certification des comptes de la sécurité sociale (exercice 2017), mai 2018, p 96, La Documentation française, disponible sur www.ccomptes.fr).
 
 <!-- p. 96 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ##### 3 - Un alignement souhaitable des calendriers de constat définitif de l’ONDAM et de clôture des comptes des hôpitaux publics sur celui des comptes de l’assurance maladie
 
@@ -2244,7 +2210,6 @@ La réalisation de l’ONDAM 2018 repose sur un objectif d’économies par rapp
 Or le montant des mesures à financer d’ores et déjà décidées est significatif pour 2018 et les années suivantes, du fait notamment des accords conventionnels passés avec les professionnels libéraux de santé (médecins, pharmaciens, chirurgiens-dentistes, opticiens, prothésistes) et de la poursuite de la mise en œuvre de mesures de revalorisation des salaires dans la fonction publique hospitalière (protocole « Parcours professionnels, carrières et rémunérations »).
 
 <!-- p. 98 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Les économies sont présentées dans le cadre de nouveaux regroupements : la pertinence et l’efficience des produits de santé (1 490 M€), la structuration de l’offre de soins (1 465 M€), dont les gains d’efficience attendus des établissements de santé et médico-sociaux représentent l’essentiel (1 215 M€), la qualité et la pertinence des actes (335 M€), la pertinence des prescriptions de transport et d’arrêts de travail (240 M€), la lutte contre la fraude (90 M€, soit un montant inférieur à celui mentionné dans la convention d’objectifs et de gestion de la branche maladie du régime général pour les années 2018-2022) et diverses mesures (545 M€), dont l’augmentation du forfait hospitalier (200 M€).
 
@@ -2287,7 +2252,6 @@ D’autre part, la hausse de la participation des organismes complémentaires au
 [^43]: 43 Il s’agit d’une aide à l’organisation et à l’informatisation du cabinet médical, prévue par la convention médicale en 2016, qui remplace une aide auparavant comprise dans la rémunération sur objectifs de santé publique. 44 En 2016 et en 2017, le FMESSP a été financé pour l’essentiel par des prélèvements sur les réserves de deux organismes hospitaliers (FEH et ANFH). Limitée à 59 M€ en 2017, la participation de l’assurance-maladie à son financement est portée à 300 M€ dans la construction de l’ONDAM 2018.
 
 <!-- p. 100 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Corrigé de ces mesures, l’ONDAM 2018 s’élèverait en réalité à 195,4 Md€, soit une progression de 2,4 %, au lieu de celle de 2,3 % affichée. Cet écart s’est sensiblement réduit par rapport à celui affectant l’ONDAM 2017 prévisionnel (+2,4 % après correction des biais de présentation, contre +2,1 % affiché, voir I - B - 2 - supra).
 
@@ -2344,7 +2308,6 @@ Par ailleurs, un point de fragilité de la construction de l’ONDAM 2018 pourra
 [^45]: 45 Voir le chapitre IV du présent rapport : dix ans d’évolution des systèmes de soins et de prise en charge des dépenses de santé en Europe : de profonds changements, des enseignements pour des réformes du système de soins en France, p. 131.
 
 <!-- p. 102 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 #### B - Un effort d’économies nécessaire pour financer les décisions des pouvoirs publics à partir de 2019
 
@@ -2381,7 +2344,6 @@ Dans le contexte d’un tendanciel de dépenses de soins de ville toujours très
 [^46]: 46 Discours du Premier ministre devant le conseil stratégique des industries de santé (10 juillet 2018). 47 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VIII La fixation du prix des médicaments : des résultats significatifs, des enjeux toujours majeurs d’efficience et de soutenabilité, un cadre d’action à fortement rééquilibrer, p. 335-395, La Documentation française, disponible sur www.ccomptes.fr. 48 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2016, chapitre II L’objectif national de dépenses d’assurance maladie : en 2015, une dynamique non maîtrisée des soins de ville, une vigilance nécessaire en 2016, des économies supplémentaires importantes à rechercher en 2017, p. 71-120, La Documentation française, disponible sur www.ccomptes.fr. 49 Rémunération sur objectifs de santé publique versée aux médecins et aux pharmaciens en fonction de l’atteinte de certains indicateurs.
 
 <!-- p. 104 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS ___________
 
@@ -3009,7 +2971,6 @@ Dans deux autres chapitres, la Cour illustre des faiblesses systémiques de notr
 [^82]: 82 Allemagne, Espagne, Irlande, Italie, Pays-Bas, Portugal, Royaume-Uni et Suède.
 
 <!-- p. 136 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Les maladies cardio-neurovasculaires sont la seconde cause de mortalité en France, après les cancers ; elles affectent la vie des patients qui en sont atteints de manière chronique. Le nombre de ces derniers (4,5 millions en 2015) et le coût de leur prise en charge par l’assurance maladie (16,7 Md€ en 2016) sont en forte hausse. Sans présenter une gravité comparable dans le cas général, les troubles et les pathologies de la vue sont encore plus répandus : 60 % des Français portent des lunettes ou des lentilles de contact. Les dépenses liées aux soins visuels peuvent être estimées à 9,6 Md€ en 2016, dont 6,2 Md€ pour l’optique.
 
@@ -3062,7 +3023,6 @@ En 2015, la Cour avait étudié les systèmes d’assurance maladie en France et
 [^83]: 83 Pour les 23 principaux pays de l’Union européenne dont les statistiques sont suivies par l’Organisation de coopération et de développement économiques (OCDE), données 2015. 84 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2015, chapitre XV Les systèmes de retraite en France et en Allemagne, p. 533-588, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 140 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Europe. Tel est l‘objet de l’enquête qu’elle a menée85, qui retrace les réponses apportées par les autres pays européens aux tensions croissantes, mais inégales, auxquelles sont soumis leurs systèmes de santé depuis dix ans (I) et les réformes structurelles auxquelles ils ont procédé (II).
 
@@ -3097,7 +3057,6 @@ L’Espagne et l’Italie ont suivi la même voie, la première en portant en 20
 [^86]: 86 Les franchises sont toutefois plafonnées (à 8,14 € par mois pour les ménages ayant moins de 18 000 € de revenus annuels, 18,32 € par mois pour ceux entre 18 000 € et 100 000 €, 61,08 € par mois au-delà) et certaines catégories de la population (retraités exonérés d’impôts, chômeurs en fin de droits, personnes bénéficiant de certaines aides sociales à l’intégration) en sont exemptées.
 
 <!-- p. 142 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Dans ces quatre pays, de larges dispositifs d’exonération ou d’atténuation de la portée des mesures adoptées ont toutefois permis de limiter l’impact de ces mesures sur les populations les plus fragiles87.
 
@@ -3136,7 +3095,6 @@ Les autres pays ont pris des mesures moins sévères. Au Royaume-Uni, des gels, 
 [^91]: 91 Baisse de 5 % des salaires pour tous les employés publics en 2010 (dans ce système national de santé, les professionnels de santé sont salariés de l’État et des communautés autonomes) en 2010, suppression du 14ème mois en 2012, allongement de deux heures et demie de la durée de travail hebdomadaire, réduction des vacances et de la prise en charge des absences pour maladie. Les effectifs ont également baissé. 92 Moins 15 % entre 2006 et 2014 dans le Latium par exemple. 93 Assurances maladie en compétition sur un marché, médecins indépendants contractant avec les précédentes, hôpitaux très majoritairement à but non lucratif.
 
 <!-- p. 144 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 d) La baisse de l’investissement
 
@@ -3169,7 +3127,6 @@ En vue de maîtriser le coût croissant de l’innovation pharma-ceutique, les p
 [^97]: 97 Les médicaments bio-similaires sont la copie de médicaments biologiques, à la différence des médicaments génériques, qui sont la copie de médicaments chimiques. 98 Notamment le Royaume-Uni pour la totalité de ces dispositifs, l’Italie, l’Espagne, l’Allemagne, les Pays-Bas pour certains d’entre eux.
 
 <!-- p. 146 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 La pratique généralisée de remises confidentielles sur les prix publics des médicaments crée néanmoins une asymétrie d’information au détriment des États lors de leurs négociations avec les entreprises pharmaceutiques, en restreignant les possibilités de comparaison des prix avec ceux obtenus par leurs homologues. Cette situation appelle la mise en place de mécanismes de négociation groupée entre tout ou partie des États de l’Union européenne, dont la France101.
 
@@ -3214,7 +3171,6 @@ Source : base de données santé, OCDE.
 [^102]: 102 Les dépenses publiques de santé sont ainsi passées en Allemagne de 18,1 % du total des dépenses publiques en 2007 à 19,65 % en 2014 (+1,6 point) ; elles ont gagné près de deux points aux Pays-Bas entre ces deux années, alors qu’elles ne représentent plus que 11,9 % des dépenses publiques au Portugal (-2,7 points par rapport à 2007) et 13,4 % en Irlande (-2,5 points) [Organisation mondiale de la santé (OMS)].
 
 <!-- p. 148 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Mesurées en monnaie et parités de pouvoir d’achat constantes et abstraction faite des ruptures de données qui affectent quelques années, les dépenses publiques de santé par tête se sont accrues, pendant la période, pour l’Allemagne, la Suède, les Pays-Bas et plus modestement pour le Royaume-Uni et la France. Elles se sont en revanche repliées au Portugal, en Irlande, en Espagne et en Italie.
 
@@ -3267,7 +3223,6 @@ Même s’il est encore trop tôt pour en apprécier les conséquences sur la sa
 [^104]: 104 Dans ce pays, 5,5 % de la dépense de santé et 11 % de la population sont maintenant couverts par une assurance privée souscrite soit par l’employeur, soit à titre individuel. 105 Royaume-Uni : 5,5 % de la dépense courante de santé en 2015 contre 7,2 % en 2006 ; Espagne : 4,7 % contre 6,2 % ; Pays-Bas : 7,0 % contre 8,1 % ; Suède : 11,4 % et 11,6 %. 106 En Allemagne, l’existence d’un système privé qui concerne les 10 % des ménages les plus aisés s’explique également par le souhait de ces derniers de pouvoir bénéficier de prestations plus généreuses que celles offertes par le système public.
 
 <!-- p. 150 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ##### 1 - Des conséquences encore incertaines de la crise économique sur la santé publique
 
@@ -3298,7 +3253,6 @@ Au Portugal, le nombre d’examens médicaux a diminué d’un quart entre 2010 
 [^110]: 110 Bien que sans comparaison avec les phénomènes étudiés dans ce chapitre, l’impact considérable en termes de santé publique de l’effondrement de l’URSS (l’espérance de vie des hommes est tombée en Russie de 64 à 57 ans entre 1991 et 1994) en raison de l’augmentation de la consommation d’alcool, des suicides, des homicides et des crises cardiaques, témoigne des conséquences que des perturbations extrêmes peuvent engendrer (L’impact des conditions macroéconomiques sur les conditions de santé, Nicolas Da Silva, in La revue de l’Institut de recherche économique et sociale, numéro 91-92, février 2018). 111 Notamment celle de l’organisation de consommateurs « Cittadinanzattiva » ou celle du Centro studi investimenti sociale (CENSIS, 51ème rapport, 2017).
 
 <!-- p. 152 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Même si elle n’atteint pas les chiffres précédents, la situation s’est également aggravée à certains égards en Espagne. Le nombre de patients en liste d’attente pour la chirurgie s’y est ainsi accru de 57 % entre 2006 et 2016116 ; la durée moyenne d’attente a augmenté en chirurgie (83 jours en 2016117), mais s’est réduite pour les rendez-vous (51 jours à cette date118). En Suède, les listes d’attente sont l’une des raisons du développement des assurances privées, qui permettent un accès plus rapide aux soins.
 
@@ -3327,7 +3281,6 @@ Moins affectée par la crise que d’autres pays européens, notamment ceux qui 
 [^120]: 120 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2016, chapitre IV La participation des assurés au financement de leurs dépenses de santé : une charge croissante, une protection maladie à redéfinir, p. 153-203, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 154 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 2018 a relevé le forfait hospitalier, reportant ainsi 200 M€ de dépenses sur les assurances complémentaires privées ou directement sur la minorité de patients qui n’en ont pas souscrit.
 
@@ -3354,7 +3307,6 @@ Cette moyenne recouvre néanmoins des situations individuelles hétérogènes en
 [^123]: 123 Depuis 2016, tous les employeurs de salariés doivent souscrire un plancher de garanties d’assurance complémentaire pour leurs salariés et cofinancer à hauteur d’au moins 50 % les garanties souscrites, quel qu’en soit le niveau. 124 Couverture maladie universelle complémentaire, gratuite pour ses bénéficiaires (CMU-C) et aide au paiement d’une assurance complémentaire santé (ACS), pour les foyers dont les ressources dépassent le plafond de ressources de la CMU-C. 125 Voir le chapitre VII du présent rapport : les soins visuels : une prise en charge à réorganiser, p. 241.
 
 <!-- p. 156 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ##### 2 - Un système de santé soumis à des tensions plus faibles que dans d’autres pays
 
@@ -3395,7 +3347,6 @@ L’absence de revalorisation, entre 2011 et 2017, des tarifs des consultations 
 [^128]: 128 Panorama de la santé, Direction de la recherche, des études, de l’évaluation et des statistiques (DREES). 129 Séries statistiques de la direction générale de l’administration et de la fonction publique (DGAFP). 130 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre V La médecine libérale de spécialité : contenir la dynamique des dépenses, améliorer l’accès aux soins, p. 213-256, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 158 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 En Allemagne, après des gels en 2011 et 2012, les rémunérations des médecins sont reparties à la hausse131. Le contexte dans lequel cette évolution prend place est cependant très différent : celui d’excédents quasi permanents de l’assurance maladie depuis 2004.
 
@@ -3430,7 +3381,6 @@ Les réformes structurelles mises en œuvre ont en premier lieu concerné les mo
 Des incitations financières, voire des obligations comme en Espagne, ont aussi été utilisées pour favoriser l’installation des médecins dans les zones peu peuplées. Si les pays les plus concernés par ces dispositifs (Suède, Royaume-Uni) sont ceux que la géographie rend les plus sensibles aux « déserts médicaux », l’Allemagne a également instauré des mécanismes interdisant les installations dans les zones surdotées. Certains pays ont par ailleurs introduit des incitations à la prise en charge des patients dont la situation sociale fragilise l’état de santé. Le NHS a ainsi pondéré le système de capitation par un coefficient lié à la situation sociale des patients suivis par chaque généraliste.
 
 <!-- p. 160 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 Le financement des hôpitaux a également été réformé en profondeur. La tarification à l’acte existe dans la plupart des systèmes, généralement associée à des subventions globales destinées à prendre en charge certains types de dépenses sur une base forfaitaire. Tel est le cas en Italie, où ce mode de financement rémunère les missions d’enseignement, de banques d’organes ou de greffes assurées par les hôpitaux. Il en va de même au Portugal, où les hôpitaux sont rémunérés, dans le cadre de budgets globaux annuels, pour moitié environ par groupe homogène de malades et pour le solde par des forfaits globaux ou associés à des soins. Dans ce dernier pays, le paiement à l’acte des dialyses rénales a ainsi été remplacé par une rémunération par patient couvrant non seulement le traitement lui-même, mais aussi les analyses biologiques, l’imagerie et les traitements médicamenteux pour des co-morbidités (anémie, défaut de minéralisation, maladies cardiovasculaires).
 
@@ -3479,7 +3429,6 @@ Là où des réductions de capacités hospitalières ont été décidées, elles
 [^135]: 135 Données OCDE.
 
 <!-- p. 162 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 Sans aller jusqu’à la disparition des établissements hospitaliers en tant que personnes morales, ces nouveaux modes d’organisation, qui se rapprochent d’une filialisation, ont permis une rationalisation de l’offre de soins hospitalière de nature à améliorer le rapport entre le coût et la qualité des soins ainsi que la pertinence des investissements. Les autorités italiennes ont engagé une politique comparable en reconfigurant leur système hospitalier selon trois niveaux d’établissements et en introduisant des seuils d’activité minimum pour certains services (maternité, chirurgie).
 
@@ -3512,7 +3461,6 @@ L’utilisation des technologies dématérialisées a été fortement développ�
 De tels dispositifs ont été mis en place dans les années 2000 en Suède, au début des années 2010 au Royaume-Uni et dans les dernières années en Espagne, en Italie et au Portugal. Leurs fonctionnalités permettent non seulement, grâce aux données collectées, de suivre l’activité des praticiens, mais aussi de développer des logiciels d’aide à la prescription encourageant par exemple le recours aux génériques. Il en va ainsi au Royaume-Uni où le dispositif d’aide à la prescription suggère automatiquement un générique. Dans tous les pays ayant mis en place ce type de système, les profils de prescription que l’on peut tirer de la base de données permettent de nourrir des échanges entre l’assurance-maladie et les médecins concernés, s’agissant notamment de la pertinence des traitements prescrits et du recours aux génériques.
 
 <!-- p. 164 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 Le recours aux technologies dématérialisées a également permis dans certains pays le développement d’un dossier médical électronique. Utilisé notamment en Suède ou en Italie en 2018, il rassemble la documentation relative à l’histoire clinique des patients. Il est donc un outil essentiel pour la rationalisation des parcours de santé et l’amélioration de la pertinence des soins.
 
@@ -3539,7 +3487,6 @@ En Allemagne et aux Pays-Bas, où un ensemble de caisses d’assurance maladie e
 [^137]: 137 C’est-à-dire la dépense moyenne constatée pour une pathologie donnée, affectée au portefeuille d’assurés de chaque caisse. 138 Par un mécanisme de fixation de plafonds de dépenses par médecin.
 
 <!-- p. 166 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 ##### 2 - Des tensions entre l’autonomie des acteurs locaux et le contrôle des autorités centrales
 
@@ -3574,7 +3521,6 @@ Cette surveillance renforcée s’exerce aussi, depuis quelques années, sur les
 [^142]: 142 Cette baisse des déficits s’est en outre accompagnée dans certaines régions d’une réduction des délais de paiement, d’une baisse de l’endettement et d’une amélioration des indicateurs de santé. 143 En 2012-2013, 1,83 Md€ ; en 2017-2018, 1,4 Md€.
 
 <!-- p. 168 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 #### C - Une organisation des soins en France peu réformée au regard des exemples étrangers
 
@@ -3607,7 +3553,6 @@ Enfin, la France n’a pas mis en place de dispositif efficient pour ajuster l�
 Concernant les dépenses de médicament, le taux d’usage des génériques reste faible en France : ces médicaments y affichent une part de marché de 36 % en volume, soit moins de la moitié de celle observée en Allemagne ou au Royaume-Uni.
 
 <!-- p. 170 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 <!-- tableau id=p170-t154 pages=170 -->
 |  |
@@ -3673,7 +3618,6 @@ La loi de modernisation de notre système de santé du 26 janvier 2016 a certes 
 [^147]: 147 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre IX Le coût de distribution des médicaments : une dépense importante, des gains d’efficience nécessaires, p. 397-443, La Documentation française, disponible sur www.ccomptes.fr. 148 Statines et antihypertenseurs et, à la suite de la nouvelle convention, asthme et incontinence urinaire. 149 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2014, chapitre IX La diffusion des médicaments génériques : des résultats trop modestes, des coûts élevés, p. 257-289, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 172 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 Ainsi, si tous les établissements publics de santé ont dû adhérer à un groupement hospitalier de territoire, les 135 GHT existants mutualisent à titre obligatoire une partie seulement des fonctions et activités des établissements. S’agissant des fonctions support, il en va ainsi des systèmes d’information, des achats et de la facturation à l’assurance maladie, mais pas du personnel, ni de l’immobilier. Au titre des activités de soins, seules les pharmacies et les activités d’imagerie et de biologie entrent dans le champ des missions obligatoires des groupements. Les pouvoirs du directeur de l'établissement support du groupement sont quant à eux circonscrits aux seuls domaines gérés par ce dernier.
 
@@ -3706,7 +3650,6 @@ Ces résultats ont cependant été atteints au prix de déficits publics qui se 
 [^152]: 152 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale (exercice 2017), mai 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 174 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 Surtout, ces résultats se sont accompagnés d’une certaine inertie quant aux évolutions structurelles du système de soins, malgré quelques progrès, en matière de collecte de données médico-économiques ou d’introduction de critères de santé publique dans la rémunération des praticiens par exemple. La trajectoire suivie par la France apparaît ainsi difficilement soutenable et sa capacité à préserver dans la durée son système de prise en charge de la santé s’en trouve fragilisée.
 
@@ -3737,7 +3680,6 @@ Dans le cadre de la stratégie nationale de santé 2018-2022, les pouvoirs publi
 [^153]: 153 Cour des comptes, Rapport annuel sur l’application des lois de financement de la sécurité sociale, septembre 2013, chapitre VIII La chirurgie ambulatoire, p. 229-252, La Documentation française, disponible sur www.ccomptes.fr. 154 Cour des comptes, Rapport annuel sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VI Les activités chirurgicales : restructurer l’offre de soins pour mieux assurer la qualité des prises en charge, p. 257-296, La Documentation française, disponible sur www.ccomptes.fr. 155 Sur le périmètre retenu d’actes pour lesquels le mode ambulatoire peut se substituer à une hospitalisation conventionnelle.
 
 <!-- p. 178 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Dans le prolongement de ses précédents travaux, la Cour a examiné le développement des prises en charge ambulatoires à l’hôpital, ses incidences sur les capacités hospitalières et les dépenses d’assurance maladie, ainsi que les conditions à réunir pour faire du virage ambulatoire un outil de transformation de l’offre de soins en ville comme à l’hôpital.
 
@@ -3776,7 +3718,6 @@ Le virage ambulatoire implique aussi des progrès majeurs en matière de coordin
 Prenant appui sur les progrès techniques favorisant une récupération rapide après l’acte (grâce aux techniques micro-invasives notamment), les actions des pouvoirs publics visant à favoriser la substitution de prises en charge ambulatoires à des hospitalisations conventionnelles ont visé jusqu’à présent la chirurgie ; elles n’ont que peu abordé la médecine.
 
 <!-- p. 180 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 ##### 1 - Une priorité donnée au développement de la chirurgie ambulatoire
 
@@ -3813,7 +3754,6 @@ La médecine ambulatoire à l’hôpital ne se distingue pas toujours avec nette
 [^158]: 158 Ce dispositif, introduit par la loi de financement de la sécurité sociale pour 2008, concerne désormais 55 gestes chirurgicaux. 159 Instruction n° DGOS/R/2010/201 du 15 juin 2010 relative aux conditions de facturation d'un groupe homogène de séjour (GHS) pour les prises en charge hospitalières de moins d'une journée ainsi que pour les prises en charge dans une unité d’hospitalisation de courte durée (UHCD).
 
 <!-- p. 182 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 La loi de financement de la sécurité sociale pour 2017 a créé une prestation intermédiaire entre les actes et consultations externes et les hospitalisations de jour. Cette prestation, qui prend la forme d’un forfait, a pour objet de mieux rémunérer la prise en charge externe de certaines pathologies160 dans le cadre de consultations pluridisciplinaires et/ou pluri-professionnelles nécessitant l’intervention coordonnée d’au moins un professionnel médical et de deux autres professionnels médicaux, paramédicaux ou socio-éducatifs et donnant lieu à la rédaction d’une synthèse médicale. Bien qu’elle ait pour objet de prévenir la facturation injustifiée de séjours par les établissements de santé, le texte réglementaire visant à préciser les règles de codage à appliquer par ces derniers, maintes fois annoncé, n’a pas encore été publié, faute de consensus entre le ministère chargé de la santé et les fédérations hospitalières.
 
@@ -3846,7 +3786,6 @@ Le taux de chirurgie ambulatoire des établissements privés à but lucratif, qu
 [^162]: 162 Fixé par l’instruction DGOS/R3 n° 2015-296 du 28 septembre 2015, qui a ajouté sept racines complémentaires de groupes homogènes de malades (GHM) au périmètre antérieur. 163 ATIH - PMSI.
 
 <!-- p. 184 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 ###### taux de chirurgie ambulatoire selon le type d’établissement (2012-2016)
 
@@ -3937,7 +3876,6 @@ Les hospitalisations de jour représentent une fraction encore plus réduite et 
 [^166]: 166 ATIH - PMSI.
 
 <!-- p. 186 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 #### C - Un impact financier globalement incertain
 
@@ -3987,7 +3925,6 @@ Comme la Cour l’a souligné, la réalisation d’actes chirurgicaux reste disp
 [^168]: 168 Cour des comptes, Rapport annuel sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VI Les activités chirurgicales : restructurer l’offre de soins pour assurer la qualité des prises en charge, p. 257-296, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 188 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 Les raisons du retard d’adaptation d’un nombre significatif d’établissements de santé sont multiples. Elles peuvent notamment provenir de freins organisationnels ou structurels : absence d’unités consacrées aux prises en charge ambulatoires ; difficultés de programmation de l’activité liées à l’accueil des patients issus des urgences ; architectures hospitalières inadaptées ; manque de places disponibles dans les structures d’aval (SSR, structures médico-sociales), qui freinent la réduction de la durée moyenne de séjour.
 
@@ -4132,7 +4069,6 @@ Source : DREES, Les dépenses de santé en 2016.
 [^170]: 170 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VIII La fixation du prix des médicaments : des résultats significatifs, des enjeux toujours majeurs d’efficience et de soutenabilité, un cadre d’action à fortement rééquilibrer, p. 335-395, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 190 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Cette évolution ne saurait, à elle seule, être imputée aux actions destinées à favoriser le virage ambulatoire. De fait, l’allongement de l’espérance de vie et la prévalence croissante des pathologies chroniques entraînent une sollicitation plus forte des soins de premier recours, généralement de ville. Ainsi, il peut être constaté que, pour quatre pathologies majeures (diabète, maladies inflammatoires, maladies neurologiques et cancers actifs) qui concernent des effectifs croissants de patients, la dépense hospitalière moyenne par patient se réduit, tandis que celle de ville augmente171. S’agissant des pathologies cardio-neurovasculaires, les dépenses de ville hors médicaments progressent beaucoup plus rapidement que les dépenses hospitalières172.
 
@@ -4155,7 +4091,6 @@ En définitive, certains aspects du virage ambulatoire favorisent la hausse des 
 [^177]: 177 CNAM, Améliorer la qualité du système de santé et maîtriser les dépenses, Propositions de l’Assurance-maladie pour 2018, juillet 2017. 178 Bizard / Salamati Conseil, Étude de l’impact économique du parcours du patient en chirurgie ambulatoire, novembre 2017.
 
 <!-- p. 192 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ## II - Une nécessaire réorganisation des activités médicales, en ville comme à l’hôpital
 
@@ -4188,7 +4123,6 @@ Enfin, les règles qui assurent la partition de l’activité hospitalière entr
 [^179]: 179 Selon la définition de la société française de radiologie, la radiologie interventionnelle comprend l’ensemble des actes médicaux invasifs réalisés par les radiologues à des fins de diagnostic ou de traitement d’une pathologie, sous guidage et sous contrôle d’un moyen d’imagerie (rayons X, ultrasons, résonnance magnétique). 180 Selon les données de l’ATIH, le tarif du GHM de cimentoplastie (08M25T) est loin de couvrir les coûts (le TIC correspondant s’élève à 399 €, soit 24 % de plus que le tarif), tandis que celui de l’intervention chirurgicale sur le rachis (08C251) les couvre pratiquement (le TIC correspondant atteint 2 813 €, soit 2 % de plus que le tarif). 181 Voir I- A- 2. supra. 182 Suivant la définition retenue par la HAS, le chemin clinique décrit, pour une pathologie donnée, toutes les composantes du parcours du patient. Cette méthode vise à planifier, à rationaliser et à standardiser la prise en charge multidisciplinaire et/ou pluri-professionnelle de patients présentant un problème de santé comparable en vue d’une prise en charge optimale et efficiente mettant en œuvre les bonnes pratiques.
 
 <!-- p. 194 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 ##### 2 - Poursuivre la réduction du surfinancement tarifaire de la chirurgie ambulatoire
 
@@ -4251,7 +4185,6 @@ En dehors de mesures visant à réduire ces obstacles184, le développement des 
 [^183]: 183 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VI Les activités chirurgicales : restructurer l’offre de soins pour assurer la qualité des prises en charge, p. 257-296, La Documentation française, disponible sur www.ccomptes.fr. 184 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre V La médecine libérale de spécialité : contenir la dynamique des dépenses, améliorer l’accès aux soins, p. 213-256, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 196 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 ##### 1 - Développer les alternatives à l’hospitalisation en établissement
 
@@ -4282,7 +4215,6 @@ Une étude conduite en 2013 sur la pratique de la chirurgie ambulatoire en régi
 [^190]: 190 Association française d’urologie, résultats d’une enquête sur la pratique de la chirurgie ambulatoire en urologie en région Midi-Pyrénées, juin 2013.
 
 <!-- p. 198 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 S’ils datent de 2013, ces constats illustrent l’enjeu d’une
 
@@ -4311,7 +4243,6 @@ Ce mode d’organisation reste toutefois minoritaire, qu’il s’agisse des cen
 [^192]: 192 Elles rassemblent des professionnels de santé de ville, d’établissements de santé, médico-sociaux ou sociaux, des acteurs de la prévention ou de la promotion de la santé, qui souhaitent se coordonner sur un territoire, pour répondre à des besoins collectifs qu’ils ont identifiés. Le projet de santé est un prérequis à la contractualisation entre ces professionnels et l’ARS. 193 Elles ont pour objet de soutenir la prise en charge des situations complexes liées à des pathologies parfois associées à des problèmes sociaux ou psychiques, auxquelles sont notamment confrontés les médecins traitants, en apportant trois types de services : l’information et l’orientation des professionnels vers les ressources sanitaires, sociales et médico-sociales de leurs territoires, l’appui à l’organisation des parcours complexes (dont les admissions en établissement et les sorties) et le soutien aux pratiques et aux initiatives professionnelles en matière d’organisation et de sécurité des parcours, d’accès aux soins et de coordination. Les PTA prennent appui notamment sur les CPTS. 194 D’après les données de l’observatoire des centres de santé, on comptait 1 931 centres de santé au 31 décembre 2016. Parmi les centres ayant renseigné leur activité, 41 % exclusivement dentaires et 29 % exclusivement infirmiers. Seuls 21 % sont des centres polyvalents avec plusieurs spécialités médicales et des auxiliaires médicaux.
 
 <!-- p. 200 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 ##### 3 - Mieux soutenir les innovations qui décloisonnent la ville et l’hôpital
 
@@ -4338,7 +4269,6 @@ Généraliser les prises en charge ambulatoires à l’hôpital et favoriser le 
 [^198]: 198 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VII La télémédecine: une stratégie cohérente à mettre en œuvre, p. 297-330, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 202 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 ##### 1 - Mieux reconnaître le mode ambulatoire dans la formation initiale des médecins et des infirmiers
 
@@ -4365,7 +4295,6 @@ Par ailleurs, en application de la loi de modernisation du système de santé du
 [^204]: 204 L’arrêté du 12 avril 2017 portant organisation du troisième cycle des études de médecine précise les modalités de suivi et d’évaluation de la réforme. 205 Rapport IGAS-IGAENR sur « Les formations paramédicales : bilan et poursuite du processus d’intégration dans le schéma LMD », juillet 2013. 206 « Élaborer un projet de soins dans un contexte de pluri-professionnalité », « concevoir et mettre en œuvre des actions de conseil, de promotion de la santé et de prévention répondant aux besoins de populations ciblées », « coopérer au sein d’une équipe pluri-professionnelle dans un souci d’optimisation de la prise en charge sanitaire et médico-sociale ». 207 Depuis le 1er janvier 2008, le montant correspondant est fixé à 600 € bruts mensuels pour un interne de niveau 1 ou 2 et à 300 € pour un externe (à partager entre les différents MSU d’une même maquette de stage). 208 Dans le cadre d’une expérimentation, un contrat conclu en 2014 entre l’ARS et l’URPS Infirmiers d’Île-de-France permet aux infirmiers libéraux de bénéficier d’une formation et d’une reconnaissance de leur statut de tuteurs de stage.
 
 <!-- p. 204 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 ##### 2 - Élargir les compétences reconnues des auxiliaires médicaux
 
@@ -4398,7 +4327,6 @@ D’autres pays, comme la France, l’Allemagne ou la Belgique accordent en reva
 [^210]: 210 Donald F et coll. A systematic review of the effectiveness of advanced practice nurses in long-term care. J Adv Nurs. 2013 Oct;69 (10) :2148-61; Newhouse RP et coll. Nurs Econ. 2011 Sep-Oct;29 (5) :230-50, Advanced practice nurse outcomes 1990-2008: a systematic review. Martínez-González NA et coll. Hum Resour Health. 2015 Jul 7;13:55. The impact of physician-nurse task shifting in primary care on the course of disease: a systematic review. 211 Pulcini J, et coll, An international survey on advanced practice nursing education, practice, and regulation. J Nurs Scholarsh. 2010 Mar;42(1):31-9.
 
 <!-- p. 206 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 ###### développement comparé des pratiques avancées des auxiliaires médicaux
 
@@ -4431,7 +4359,6 @@ Par ailleurs, les restructurations hospitalières suscitées par le transfert d�
 [^213]: 213 Pour chaque profession d'auxiliaire médical, un décret en Conseil d’État doit fixer les domaines d'intervention en pratique avancée ainsi que les conditions et les règles de l'exercice. Deux autres textes réglementaires viseront le référentiel de la formation et les modalités de rémunération des pratiques avancées. Au titre des domaines d’intervention précités, le décret n° 2018-629 du 18 juillet 2018 relatif à l’exercice infirmier en pratique avancée désigne des pathologies chroniques stabilisées (diabète, cardiopathie, AVC, Parkinson, Alzheimer), l’oncologie, la maladie rénale chronique, la dialyse et la transplantation rénale. Les textes relatifs aux autres auxiliaires médicaux restent à paraître. 214 Selon l’étude d’impact du projet de loi de modernisation de notre système de santé, 1 % à 3 % des infirmiers pourraient s’orienter vers un exercice en pratiques avancées. 215 Voir le chapitre VII du présent rapport : les soins visuels : une prise en charge à réorganiser, p. 241.
 
 <!-- p. 208 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 La progression rapide des dépenses de soins de ville observée, hors médicament, depuis plusieurs années, ne semble quant à elle pas imputable à titre principal à un transfert de prises en charge de l’hôpital vers la ville, mais résulter avant tout des incidences du vieillissement de la population et de l’extension des pathologies chroniques, dans le contexte de mécanismes insuffisants de régulation des dépenses médicales et paramédicales en ville.
 
@@ -4472,7 +4399,6 @@ Au-delà de leurs conséquences sur la santé humaine, les maladies cardio-neuro
 Sous l’effet d’une hausse préoccupante de leur prévalence, les maladies cardio-neurovasculaires représentent un coût élevé et croissant pour notre système de santé (I). Après les progrès partiels intervenus dans l’organisation de la prise en charge des accidents vasculaires cérébraux (AVC), l’ensemble des soins à l’hôpital devraient être réorganisés afin d’en accroître les bénéfices individuels pour les patients (II). Au-delà, la gravité de la situation sanitaire liée aux maladies cardio-neurovasculaires appelle la mise en œuvre d’actions convergentes, notamment en matière de prévention, afin d’améliorer les chances de chacun, dès avant comme à tous les stades de l’évolution de ces pathologies (III).
 
 <!-- p. 212 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 ## I - Un coût élevé et croissant pour notre système de santé
 
@@ -4511,7 +4437,6 @@ Au cours des 15 dernières années, peuvent être observées une hausse de l’i
 [^220]: 220 L’AVC invalidant, les artériopathies chroniques avec manifestations ischémiques, l’insuffisance cardiaque grave, les troubles du rythme graves, les cardiopathies valvulaires graves, les cardiopathies congénitales graves, l’hypertension artérielle sévère, la maladie coronaire, et parmi les facteurs de risque, le diabète (type 1 et 2).
 
 <!-- p. 214 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 De fortes inégalités sur le plan territorial comme socio-économique, les deux se confondant dans les régions défavorisées, sont également observées. Ainsi, si la mortalité prématurée (avant 65 ans) par maladie cardiovasculaire était en moyenne de 25,7 pour 100 000 habitants au niveau national entre 2008 et 2010, une forte surmortalité affectait le Nord-Pas-de-Calais (+44,5 %), la Haute-Normandie (+19,9 %) et la Picardie (+17,2 %), ainsi que les départements et régions d’outre-mer (de +29,5 % à la Martinique à +82,1 % à la Réunion), tandis que la situation était plus favorable en Rhône-Alpes (-20,2 %), en Île-de-France (-16,7 %) et en Midi-Pyrénées (-13,9 %). La morbidité présentait une plus grande variabilité221. De manière générale, les populations défavorisées sont particulièrement exposées, en raison de prévalences accrues des facteurs de risque et d’inégalités d’accès à la prévention, au repérage précoce et aux soins, notamment en phase aiguë.
 
@@ -4546,7 +4471,6 @@ Entre 2012 et 2016, les dépenses d’assurance maladie liées à la prise en ch
 [^222]: 222 Un registre est un recueil continu et exhaustif de données nominatives intéressant un ou plusieurs événements de santé dans une population géographiquement définie, à des fins de recherche et de santé publique.
 
 <!-- p. 216 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 En 2016, la dépense hospitalière représentait 50,1 % de la dépense totale d’assurance maladie liée à ces pathologies (soit +0,6 point par rapport à 2012), tandis que la part de la dépense de ville s’établissait à 43 %223.
 
@@ -4603,7 +4527,6 @@ Les établissements de santé assurent les prises en charge dans le cadre de deu
 [^224]: 224 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VIII La fixation du prix des médicaments : des résultats significatifs, des enjeux toujours majeurs d’efficience et de soutenabilité, un cadre d’action à fortement rééquilibrer, p. 335-395, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 218 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : parcours recommandé de prise en charge des patients en situation d’urgence cardio ou neurovasculaire
 
@@ -4634,7 +4557,6 @@ En 2017, la France comptait ainsi 139 UNV, pour l’essentiel situées dans des 
 [^228]: 228 94 % dans le secteur public, 3 % dans le secteur privé non lucratif, 2 % dans le secteur privé lucratif et une UNV pour le service de santé des armées (DREES, statistique annuelle des établissements de santé [SAE] 2016). 229 Office parlementaire d’évaluation des politiques de santé, Prise en charge précoce des accidents vasculaires cérébraux, septembre 2007. 230 Données de la DREES établies sur la base de l’enquête annuelle SAE.
 
 <!-- p. 220 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 ###### Carte n° 1 : implantation des unités neurovasculaires (UNV)
 
@@ -4669,7 +4591,6 @@ En 2016, 25 USIC238, non adossées à un centre de cardiologie interventionnelle
 [^234]: 234 Ainsi, l’ARS Hauts-de-France constatait en 2016 que 4 UNV et assimilées sur 18 avaient un taux d’occupation inférieur à 70 %, pour une moyenne régionale de 83 %. 235 Journées européennes de la Société française de cardiologie (2017). 236 En 2016, près de 65 % des USIC étaient publiques, 30 % relevaient du secteur privé lucratif et 4 % du secteur privé non lucratif (DREES, SAE). 237 DREES (SAE 2016). 238 ATIH (PMSI 2016).
 
 <!-- p. 222 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 ###### Carte n° 2 : implantation des unités de soins intensifs de cardiologie (USIC)
 
@@ -4698,7 +4619,6 @@ Les centres de cardiologie interventionnelle sont en moyenne de petite taille, t
 [^240]: 240 Soit 361 salles décomptées par la DREES en 2016 pour 256 centres autorisés. 241 DREES (SAE 2008-2016). 242 Décret n° 2009-410 du 14 avril 2009. 243 Données de European Society of Cardiology: Cardiovascular Disease Statistics, 2017 (pour 2014) et données de prévalence de European Heart Journal, 2016. La population prévalente susceptible d’être prise en charge par centre est le produit de la population totale et du taux de prévalence des maladies cardiovasculaires, rapporté au nombre de centres par pays.
 
 <!-- p. 224 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 En matière d’angioplasties coronaires, l’activité moyenne d’un centre français est ainsi inférieure de 10 % à celle d’un centre allemand, de 25 % à celle d’un centre suédois et est deux fois moins élevée que celle d’un centre néerlandais ou danois.
 
@@ -4760,7 +4680,6 @@ Par comparaison avec les autres pays européens, ils prenaient en charge, en moy
 [^245]: 245 Dans 63 % des cas, il s’agissait de structures publiques, dans 30 % de centres privés à caractère lucratif et dans 7 % de centres privés non lucratifs (DREES, SAE 2016).
 
 <!-- p. 226 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 <!-- tableau id=p226-t203 pages=226 -->
 - **Titre** : Tableau n° 51 : offre comparée en chirurgie cardiaque dans huit pays de l’Union européenne (2014)246
@@ -4820,14 +4739,12 @@ De multiples procédures d’autorisation, sédimentées au fil de l’apparitio
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 <!-- p. 227 -->
 
 [^248]: 248 L'utilisation d'une approche « Heart team » est une recommandation de classe I-C des lignes directrices ACC/AHA de 2011 pour la chirurgie de pontage aorto-coronarien. 249 Décret n° 2018-117 du 19 février 2018. 250 Implantation d'une valve aortique par voie percutanée.
 
 <!-- p. 228 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 Source : Cour des comptes.
 
@@ -4877,7 +4794,6 @@ Si les volumes d’actes hors autorisation ou en deça des seuils représentent 
 [^252]: 252 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VI Les activités chirurgicales : restructurer l’offre de soins pour mieux assurer la qualité des prises en charge, p. 257-296, La Documentation française, disponible sur www.ccomptes.fr. 253 ATIH d’après les données du PMSI. 254 Cette référence a pour objet d’écarter les établissements ayant codé par erreur des séjours ne relevant pas de maladies cardio-neurovasculaires. 255 Établissements autorisés ou non autorisés, hors prestations inter-établissements, et dont l’activité annuelle est supérieure à 10 séjours mais inférieure au seuil applicable.
 
 <!-- p. 230 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 #### C - Des modalités de financement pour partie incohérentes à réformer
 
@@ -4922,7 +4838,6 @@ Une autre manifestation d’incohérences dans la nomenclature tarifaire tient a
 [^257]: 257 Soit 401,07 € par jour d’hospitalisation dans le secteur public (données 2016). 258 ATIH, méthode alternative à la comparaison des coûts et des tarifs (guide méthodologique, juin 2016). 259 Établissements publics de santé et établissements privés non lucratifs. 260 GHM 05K054 (en rouge dans le graphique ci-après) pour lequel le tarif public (tenant compte des extrêmes corrigés des suppléments) s’élevait à 15 619 € en 2017, alors que le tarif privé moyen majoré des honoraires, des prothèses, des frais de transports et des suppléments atteignait 18 935 €.
 
 <!-- p. 232 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 ###### écarts entre les tarifs moyens accordés en 2017 au secteur public et au secteur privé lucratif pour les cinq pathologies cardio-neurovasculaires les plus coûteuses (soit 34 GHM)
 
@@ -4987,7 +4902,6 @@ Plusieurs facteurs de risque majorent fortement la probabilité de pathologies c
 [^264]: 264 Cour des comptes, Communication à la commission des affaires sociales et à la MECSS de l’Assemblée nationale, L’hospitalisation à domicile : évolutions récentes, décembre 2015, disponible sur www.ccomptes.fr.
 
 <!-- p. 234 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 ##### 1 - Poursuivre dans la durée la lutte contre le tabagisme
 
@@ -5024,7 +4938,6 @@ Le tableau obligatoire des valeurs nutritionnelles apposé sur les aliments pré
 [^270]: 270 Seule la Varénicline (Champix), prescrite en seconde intention à des fumeurs très dépendants, est remboursée par l'assurance maladie depuis mi-2017 (à 65 %). Ses ventes ont augmenté de 279,7 % au 1er trimestre 2018 par rapport au 1er trimestre 2017. 271 Office français des drogues et toxicomanies. L’Espagne, l’Italie, la Norvège et la Suède s’inscrivent en deçà de dix litres par an par habitant. 272 Cour des comptes, Rapport public thématique, Les politiques de lutte contre les consommations nocives d’alcool, juin 2016, La Documentation française, disponible sur www.ccomptes.fr. 273 Santé publique France, étude de santé sur l'environnement, la biosurveillance, l'activité physique et la nutrition (ESTEBAN), juin 2017.
 
 <!-- p. 236 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 #### B - Structurer la prise en charge extra-hospitalière des patients atteints de maladies chroniques
 
@@ -5059,7 +4972,6 @@ La réduction des risques cardio-neurovasculaires est tributaire de leur meilleu
 [^278]: 278 En effet, les praticiens nouvellement admis à dépassement appliquent des dépassements moins élevés que ceux qui en pratiquent depuis plus longtemps.
 
 <!-- p. 238 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 En effet, si la prévalence de l’hypertension artérielle, soit 30,6 % des 18 à 74 ans, est stable depuis dix ans279, la part des personnes traitées parmi les hypertendus connus a baissé (de 82 % en 2006 à 72 % en 2015). Par ailleurs, 20 % environ des diabétiques de 18 à 74 ans ne seraient pas diagnostiqués (3,3 millions, soit 5 % de la population, sont par ailleurs traités)280. Enfin, alors que 11,3 % de la population était traitée en 2010 par la voie médicamenteuse au titre d’une hypercholestérolémie281, soit plus de 7,4 millions de patients, cette part n’était plus que de 8,8 % en 2015282.
 
@@ -5092,7 +5004,6 @@ Progresser effectivement dans la coordination des parcours des patients chroniqu
 [^285]: 285 À défaut de s’être dotée d’un véritable groupe témoin, l’assurance maladie a comparé les adhérents aux non-adhérents. Or les deux groupes ont des caractéristiques distinctes, ce qui introduit des biais de sélection. 286 Ainsi, les médecins conseil de l’assurance maladie ne peuvent prescrire des analyses biologiques. Les médecins traitants, qui les prescrivent, ne sont pour leur part pas habilités à en communiquer les résultats à ces derniers.
 
 <!-- p. 240 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 Or, en France, en dehors du cas particulier d’ASALEE288, les protocoles de coopération entre professionnels de santé prévus par la loi HPST de 2009 présentent un bilan décevant (environ 1 200 professionnels délégués ou délégants sur des domaines généralement étroits). La fixation par la loi de modernisation du système de santé du 26 janvier 2016 d’un cadre à l’exercice en pratique avancée des auxiliaires médicaux, sous certaines conditions, notamment sous la coordination d’un médecin, est de nature à faciliter le développement d’activités de coordination et de suivi des patients atteints d’une maladie cardio-neurovasculaire289. La généralisation du dossier médical partagé, confiée à l’assurance maladie après l’échec du dossier médical personnel, conditionne pour partie ce développement.
 
@@ -5121,7 +5032,6 @@ Dès lors qu’ils s’inscrivent dans un parcours de soins cohérent avec l’�
 [^291]: 291 L’éducation thérapeutique vise à aider le patient à acquérir ou à maintenir les compétences dont il a besoin pour gérer au mieux sa vie avec une maladie chronique. Elle fait partie intégrante de sa prise en charge. 292 Avis du 12 octobre 2015 du Haut Conseil de la Santé publique relatif à la mise en œuvre de l’éducation thérapeutique du patient depuis la loi du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires.
 
 <!-- p. 242 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 Or, seule une minorité de victimes d’un accident cardio ou neurovasculaire bénéficient de soins de suite et de réadaptation. Selon les données les plus récentes295, seul un tiers des patients hospitalisés du fait d’un infarctus du myocarde sont hospitalisés en soins de suite et de réadaptation (SSR) dans les six mois296. Un peu plus d’un tiers des patients ayant subi un AVC sont admis en SSR297.
 
@@ -5154,7 +5064,6 @@ La mort subite est un décès brutal et inattendu survenant dans l’heure suiva
 [^300]: 300 P. Amarenco, M.D.et al. One-Year Risk of Stroke after Transient Ischemic Attack or Minor Stroke, N Engl J Med 2016; 374:1533-1542 April 21, 2016. 301 Soit 1 793,3 € contre 5 261,4 € (DREES – SAE, 2016).
 
 <!-- p. 244 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 La prise en charge des risques de mort subite pourrait être améliorée par un effort accru de formation aux premiers secours (assuré pour 27 % de la population dans notre pays, contre 80 % en Autriche et 95 % en Norvège) et un plus large déploiement des défibrillateurs automatisés externes. En 2016, l’Assemblée nationale a adopté une proposition de loi302 imposant une obligation d’équipement à certains établissements recevant du public, la liste de ces derniers étant fixée par un décret en Conseil d’État. Toutefois, les deux assemblées ne l’ont pas définitivement adoptée.
 
@@ -5213,7 +5122,6 @@ Malgré une forte augmentation des dépenses, les besoins de la population en so
 [^303]: 303 L’exercice salarial, notamment dans des cabinets d’ophtalmologues, se développe rapidement (+16 points entre 2000 et 2017). 304 Les opticiens-lunetiers n’exercent pas tous dans les magasins d’optique. Ils peuvent être salariés dans des cabinets d’ophtalmologie ou travailler dans l’industrie optique. 305 On entend par dépenses totales les dépenses présentées au remboursement de l’assurance maladie obligatoire par les assurés, qui comprennent les parts prises en charge par l’assurance maladie, par les assurances maladie complémentaires et par la CMU-C, ainsi que les dépenses restant à la charge des ménages.
 
 <!-- p. 250 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 ## I - Des besoins inégalement couverts malgré des dépenses croissantes
 
@@ -5258,7 +5166,6 @@ L’absence de suivi consolidé des dépenses liées aux soins visuels, malgré 
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 ##### 1 - Une hausse des dépenses d’optique permise par une prise en charge croissante par les complémentaires santé
 
@@ -5318,7 +5225,6 @@ La croissance rapide des dépenses liées à l’activité libérale des ophtalm
 [^310]: 310 Selon le rapport annuel de 2016 de l’observatoire des prix et de la prise en charge en optique médicale. 311 Le décret n° 2014-1374 du 18 novembre 2014 relatif aux contrats d'assurance complémentaire bénéficiant d'aides fiscales et sociales a instauré des planchers et des plafonds de prise en charge. Pour les verres, les fourchettes vont de 50 à 470 € et de 200 à 850 € en fonction de l’importance de la correction de la vue. En application du décret n° 2014-1025 du 8 septembre 2014, les contrats souscrits par les entreprises pour le compte de leurs salariés, qui sont obligatoirement des contrats responsables, ont des planchers plus élevés (100 à 200 en fonction de la correction de la vue). Dans tous les cas, la prise en charge des montures est plafonnée à 150 €. Par ailleurs, l’achat de nouvelles lunettes n’est pris en charge que par période de deux ans (un an pour les mineurs ou en cas de renouvellement justifié par une évolution de la vue).
 
 <!-- p. 254 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 <!-- tableau id=p254-t203 pages=254 -->
 - **Titre** : Tableau n° 56 : évolution des dépenses liées à l’activité libérale des ophtalmologues (2010-2016, en M€)
@@ -5365,7 +5271,6 @@ Il en est ainsi pour les interventions sur la rétine. En 2010, le tarif du nive
 Les ophtalmologues et les autres professionnels de la filière visuelle sont très inégalement répartis sur le territoire. Dans de nombreuses zones, les patients se heurtent à des délais importants, y compris dans des cas d’urgence, pour obtenir une consultation, voire à une impossibilité quand ils ne sont pas déjà suivis. La chute de la démographie des ophtalmologues va accentuer ces difficultés et les étendre à des territoires qui en sont aujourd’hui exempts. Les dépassements d’honoraires pratiqués par une majorité d’ophtalmologues et le coût des équipements d’optique médicale constituent d’autres obstacles, cette fois financiers, à l’accès aux soins.
 
 <!-- p. 256 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 ##### 1 - Une répartition inégale des ophtalmologues sur le territoire
 
@@ -5400,7 +5305,6 @@ Par ailleurs, les enfants semblent être les grands perdants de la prise de rend
 [^315]: 315 23 établissements regroupent à eux seuls 50 % des effectifs hospitaliers. 316 Une étude engagée par la DREES en 2016 pourrait combler cette lacune. 317 Dépêche APM du 18 décembre 2017. 318 Les ophtalmologues en début et en fin de carrière sont plus disponibles (74 et 75 jours d’attente) que les 40-65 ans (plus de 90 jours d’attente). 319 Selon une enquête financée par une entreprise pharmaceutique auprès de 100 centres, répartis dans cinq régions, pour apprécier la réponse des secrétariats à une demande de rendez-vous urgent d’un patient inconnu.
 
 <!-- p. 258 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 Dans les territoires les moins bien pourvus en ophtalmologues, ces délais d’attente suscitent des risques de prise en charge tardive pour les patients. Au regard des projections démographiques de la profession d’ophtalmologue effectuées par la DREES, ils sont appelés à s’amplifier.
 
@@ -5437,7 +5341,6 @@ Le coût des équipements d’optique médicale, malgré une diminution du reste
 [^321]: 321 58 000 passages enregistrés pour le CHNO et 39 000 passages pour la FOR. 322 25 000 passages ont été enregistrés en 2017, soit 2 % des urgences générales. Cette étude a été conduite en janvier 2018 sur les 1 035 patients reçus. 323 Cette enquête, qui est depuis 2014 le volet français de l’enquête santé européenne, mesure sur une base déclarative le renoncement aux équipements d’optique médicale.
 
 <!-- p. 260 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 ###### Un prix élevé des équipements d’optique en France
 
@@ -5474,7 +5377,6 @@ Les opticiens-lunetiers bénéficient de délégations d’actes portant sur le 
 [^328]: 328 À la suite du rapport de l’IGAS, Restructuration de la filière visuelle, juillet 2015. 329 Aux termes du décret n° 2016-1381 du 12 octobre 2016.
 
 <!-- p. 262 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 La délivrance d’équipements d’optique médicale, qui a augmenté de 48 %330 entre 2008 et 2014, continue cependant à reposer pour l’essentiel sur les ophtalmologues. Ainsi, la CNAM estimait, à partir d’une enquête ad hoc sur le premier semestre 2013, que les renouvellements par les opticiens ne concernaient que 10 % des délivrances d’équipements.
 
@@ -5505,7 +5407,6 @@ La généralisation du « travail aidé » et des délégations d’actes aux or
 [^334]: 334 En application de l’article 67 de la LFSS 2016. 335 Sous réserve de respecter des engagements sur l’augmentation de leur patientèle, le respect des tarifs conventionnels et la participation à la continuité des soins. 336 Non dérogatoires au décret d’actes des orthoptistes, ils peuvent être mis en œuvre de manière beaucoup plus souple que les protocoles de l’article 51 de la loi HPST : leur définition et leur application ne requièrent pas d’avis préalables de la HAS et des ARS, mais relèvent exclusivement d’initiatives individuelles. 337 En application des articles R. 4127-22 et 23 du code de la santé publique.
 
 <!-- p. 264 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 ##### 2 - Des revenus élevés et dynamiques pour les ophtalmologues libéraux
 
@@ -5554,7 +5455,6 @@ Au-delà de la suppression du reste à charge supporté par les ménages sur cer
 [^339]: 339 Les ophtalmologues de secteur 2 et 1 avec droit permanent à dépassement ont pratiqué en 2016 11 892 actes en moyenne, contre 6 593 en secteur 1 sans dépassement. 340 Selon la dernière enquête disponible, réalisée par le centre national de gestion des praticiens hospitaliers et des personnels de direction de la fonction publique hospitalière en 2011, la rémunération annuelle moyenne brute des ophtalmologues, hors prise en compte de l’activité libérale et des gardes et astreintes, s’élevait à moins de 95 000 € pour un praticien hospitalier à temps plein dans un centre hospitalier et à moins de 88 000 € dans un CHU. L’activité libérale à l’hôpital réduit pour partie les écarts de rémunération précités. Elle concernait 37 % des praticiens qui y sont éligibles (contre 9 % pour la moyenne des spécialités). 341 Au 1er janvier 2017, ce taux de vacance était de 40 % pour les praticiens hospitaliers à temps plein en ophtalmologie (46 % pour les temps partiels), soit 13 points de plus que pour l’ensemble des spécialités chirurgicales (4 de plus pour les temps partiels).
 
 <!-- p. 266 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 ###### La mise en place d’offres sans reste à charge en optique
 
@@ -5589,7 +5489,6 @@ Les troubles de la vue donnent lieu à des actions limitées de prévention et d
 [^343]: 343 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2016, chapitre VI Les soins bucco-dentaires : une action publique à restaurer, une prise en charge à refonder, p. 245-286, La Documentation française, disponible sur www.ccomptes.fr. 344 Les données sont essentiellement disponibles par les résultats de l’enquête « handicap santé » réalisée en 2014 par l’Insee et la DREES et de l’enquête « santé et population » réalisée par l’IRDES en 2017. 345 En application de l’article L. 541-1 du code de l’éducation.
 
 <!-- p. 268 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 L’avenant n° 12 à la convention nationale des orthoptistes du 19 avril 2017 prévoit plusieurs expérimentations, à ce stade non mises en œuvre, visant à renforcer les actions de dépistage et de prévention, en particulier à destination des enfants346.
 
@@ -5620,7 +5519,6 @@ Dans le contexte d’une offre inégalement répartie et peinant de plus en plus
 [^348]: 348 L’accréditation est une démarche volontaire de gestion des risques pour les médecins exerçant dans une spécialité ou activité à risque dans un établissement de santé. Ce dispositif est mis en œuvre depuis 2002 par la HAS en application de l'article L. 1414-3-2 du code de la santé publique en tant que contrepartie à la prise en charge par l'assurance maladie d'une partie des primes d'assurance en responsabilité civile. 349 Cette recertification reposerait sur une évaluation régulière des professionnels de santé, fondée sur l'analyse de leur pratique d'un point de vue quantitatif et qualitatif, et sur leur engagement à participer à des actions de formation continue.
 
 <!-- p. 270 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 ##### 1 - Maîtriser les dépassements d’honoraires
 
@@ -5651,7 +5549,6 @@ Bien que le reste à charge des ménages ait diminué ces dernières années pou
 [^354]: 354 Décret n° 2014-1374 du 18 novembre 2014 relatif au contenu des contrats d'assurance maladie complémentaire bénéficiant d'aides fiscales et sociales. 355 Cour des comptes, Rapport public thématique, L’avenir de l’assurance maladie : assurer l’efficience des dépenses, responsabiliser les acteurs, novembre 2017, La Documentation française, disponible sur www.ccomptes.fr. 356 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2013, chapitre XIV La prise en charge par les organismes de protection sociale de l’optique correctrice et des audioprothèses, p. 393-420, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 272 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 Le développement des réseaux de soins en optique357 - qui représentent en 2016 plus du tiers du marché total de l’optique et couvrent près de 70 % des bénéficiaires d’une assurance maladie complémentaire - a permis de réduire le reste à charge des ménages. Ces réseaux exercent en effet une pression à la baisse sur les prix des équipements, de l’ordre de 20 % en moyenne sur les verres correcteurs pour les adultes et de 10 % sur les montures, selon l’IGAS358. La différenciation du niveau des remboursements par les assurances maladie complémentaires ayant été autorisée en 2013, suivant une recommandation de la Cour, les ménages qui recourent à un opticien agréé peuvent bénéficier de remboursements plus élevés. De plus, les réseaux de soins encadrent les tarifs, harmonisent l’offre et facilitent le contrôle de la qualité des produits et des pratiques, ainsi que la lutte contre la fraude, par l’exercice de contrôles aux différentes étapes clés de la relation opticien-consommateur-assureur.
 
@@ -5680,7 +5577,6 @@ Deuxième cause d’hospitalisation après les accouchements et première interv
 [^360]: 360 Elle est aujourd’hui de deux ans dans le cas général, ramenée à un an pour les mineurs et en cas d’évolution de la vue pour les adultes. 361 De l’ordre de 300 € pour les établissements publics et de 100 € pour les établissements privés (Améliorer la qualité du système de santé et maîtriser les dépenses : propositions de l’assurance maladie, CNAM, 2015).
 
 <!-- p. 274 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 L’utilisation massive des médicaments les plus coûteux dans le traitement de la DMLA exsudative (humide) pèse lourdement sur les dépenses d’assurance maladie362. En 2016, les dépenses ont atteint 583 M€ à ce titre. Jusqu’en 2015, seules deux molécules disposaient d’une autorisation d’utilisation et de remboursement. La publication en 2015 d’une recommandation temporaire d’utilisation pour une troisième molécule363, à un tarif fixé en 2016 à un niveau sept fois inférieur aux deux médicaments jusque-là autorisés364, n’a pas eu d’effet notable : seuls les établissements hospitaliers sont habilités à prescrire cette molécule, dont la préparation nécessite des moyens techniques et un environnement particulier, et les quantités concernées ont un caractère marginal.
 
@@ -5711,7 +5607,6 @@ S’agissant des dépassements d’honoraires, seuls sept praticiens ont été c
 Dans les établissements de santé, les contrôles effectués par l’assurance maladie sur le codage de l’activité à l’origine de ses concours financiers ne ciblent pas spécifiquement des pathologies ou des spécialités. Dès lors, les soins visuels n’ont jamais fait l’objet d’un programme de contrôle particulier.
 
 <!-- p. 276 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 #### C - Transformer l’organisation des prises en charge
 
@@ -5754,7 +5649,6 @@ Si l’ophtalmologue est en France le principal acteur des soins primaires, le R
 [^367]: 367 Formés (au niveau licence) pour identifier et traiter des anomalies oculaires et certaines maladies ophtalmiques, les optométristes assurent un service oculaire et visuel complet. Ils peuvent prescrire et ajuster des lunettes, des lentilles de contact et des aides à la vision, ainsi que des exercices, une thérapie et, s’ils sont formés, des médicaments pour certaines maladies. En revanche, ils ne peuvent pas pratiquer d’acte chirurgical et adressent à un ophtalmologue les patients connaissant une situation complexe.
 
 <!-- p. 278 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 Allemagne, le système est mixte et les interventions des deux types de professionnels fournissent l’essentiel de l’offre de soins primaires.
 
@@ -5785,7 +5679,6 @@ Sous réserve d’une adaptation du contenu et de la durée des formations des o
 [^372]: 372 Qui sont dotés d’une formation de niveau bac +5.
 
 <!-- p. 280 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 ##### 3 - Créer des filières de prise en charge graduée des soins visuels reliant la ville et l’hôpital
 
@@ -5824,7 +5717,6 @@ Si la substitution croissante des prises en charge ambulatoires à des hospitali
 [^374]: 374 Alors que seuls 6 % des projets médicaux partagés élaborés par les GHT en 2017 abordaient les soins visuels.
 
 <!-- p. 282 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 La hausse des dépenses ne s’accompagne pas d’une amélioration de l’accès aux soins visuels. Au contraire, les inégalités d’accès s’accentuent dans le contexte de la liberté d’installation des ophtalmologues. Dans de nombreux territoires, l’offre ophtalmologique est notoirement insuffisante. Dans d’autres, les pratiques de dépassements d’honoraires affectent l’accès aux soins. Malgré un récent repli, sous l’effet du plafonnement des prises en charge par les assurances complémentaires santé dans le cadre des contrats responsables bénéficiant d’aides fiscales et sociales, les niveaux moyens de dépassements d’honoraires continuent à s’inscrire à un niveau élevé.
 
@@ -5895,7 +5787,6 @@ Le dispositif de tarification des risques professionnels est financièrement éq
 [^375]: 375 Hormis la compensation par le budget de l’État d’allègements ciblés de cotisations et les recours contre des tiers aux employeurs au titre d’accidents de trajet.
 
 <!-- p. 290 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 ## I - Un dispositif financièrement équilibré, mais complexe et lourd à gérer
 
@@ -5942,7 +5833,6 @@ Fin 2008, la branche AT-MP présentait des capitaux propres légèrement positif
 [^378]: 378 Ce qui a entraîné une baisse de 0,06 point du taux moyen (net) de cotisation en 2016 et à nouveau en 2017. 379 Entraînant une baisse de 0,1 point du taux moyen (net) de cotisation en 2018.
 
 <!-- p. 292 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 La constitution de capitaux propres excédentaires de la branche AT-MP, par la voie de taux de cotisation assurant un suréquilibre financier de cette dernière, est justifiée par une gestion prudentielle pluriannuelle visant à lisser l’incidence des chocs conjoncturels sur les recettes. Selon les prévisions du projet de loi de financement de la sécurité sociale pour 2019, à taux inchangés de cotisations par rapport à 2018, la branche AT-MP dégagerait 1,3 Md€ d’excédent en 2022 ; fin 2022, ses capitaux propres dépasseraient 7,7 Md€, soit près de sept mois de recettes. Devant la perspective d’un surfinancement croissant de la branche AT-MP, un ajustement à la baisse des taux de cotisation apparaît inéluctable.
 
@@ -5981,7 +5871,6 @@ La majoration M2 (3,57 Md€ en 2017), multiplicative du taux brut et de la majo
 [^381]: 381 La formule du taux net est la suivante : taux net de cotisation = (taux brut + M1) x (M2 + 1) + M3 + M4. 382 Contre 0,57 % entre 1970 et 1990 et 0,28 % en 2007.
 
 <!-- p. 294 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 La majoration additive M3 (2,72 Md€ en 2017) couvre l’autre moitié du transfert à la branche maladie au titre de la sous-déclaration des AT-MP, les dotations aux fonds amiante (FIVA et FCAATA), les transferts aux autres régimes, les dépenses de prestations imputées au compte spécial des maladies professionnelles faute de l’avoir été à un employeur déterminé (930 M€ en 2017) et celles du fonds commun des accidents du travail (majorations de rentes). Sous l’effet de la baisse des dotations aux fonds amiante (876 M€ en 2017 contre 1 195 M€ en 2012), son taux s’est contracté (0,54 % en 2017)383.
 
@@ -6016,7 +5905,6 @@ Dans le cadre de la réforme de la tarification de 2010, le plafond d’effectif
 [^386]: 386 Caisses d’assurance retraite et de santé au travail (CARSAT), caisse régionale d’assurance maladie en Île-de-France (CRAMIF) et caisses générales de sécurité sociale (CGSS) dans les quatre départements d’outre-mer créés en 1946. 387 Par la voie de regroupements de codes, de suppressions de codes obsolètes et de modifications de libellés de codes. 388 Les seuils sont différents en Alsace-Moselle.
 
 <!-- p. 296 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 ###### répartition des sections d’établissement et des effectifs de salariés par mode de tarification (2011-2017)
 
@@ -6091,7 +5979,6 @@ Pour 2017, la branche AT-MP a notifié quelque 2,1 millions de taux de cotisatio
 [^390]: 390 Seront concernées les entreprises ayant eu au moins un accident du travail avec arrêt pour chacune des années 2018, 2019 et 2020.
 
 <!-- p. 298 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 ##### 1 - Un processus complexe impliquant quatre acteurs distincts
 
@@ -6118,7 +6005,6 @@ Si la plupart des déclarations d’AT-MP des employeurs sont dématérialisées
 [^391]: 391 En moyenne annuelle sur les exercices récents, 190 000 sections d’établissement ont été radiées et 220 000 créées. 392 20 000 en 2016, 50 000 en 2017, 36 000 prévues pour 2018. 393 Les sections reclassées dans un autre code risque étaient au nombre de 7 200 en 2017, soit 22 % des sections ciblées par une action de contrôle du code risque. 394 La déclaration sociale nominative (DSN) remplacera la déclaration annuelle des données sociales (DADS) à compter de la tarification 2019. 395 CARSAT d’Alsace-Moselle, pour le calcul des coûts moyens de sa circonscription.
 
 <!-- p. 300 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 L’inexactitude des données prises en compte396 et les erreurs affectant leur traitement397 peuvent affecter la fiabilité des informations prises en compte pour calculer les taux et nourrir ainsi le contentieux.
 
@@ -6147,7 +6033,6 @@ Fin 2017, près de 600 M€ étaient provisionnés au titre des divers risques d
 [^400]: 400 Fin septembre 2017, 46 344 litiges étaient pendants, contre 53 171 fin 2014. 401 Les cotisations des entreprises à taux individuel ou mixte, représentaient respectivement 3,2 Md€ et 5,2 Md€ en 2016.
 
 <!-- p. 302 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 Si le pilotage financier de la branche permet la couverture intégrale de ses dépenses, la mise en œuvre d’une tarification des risques professionnels au plus près de la situation de chaque établissement, au sein de chaque entreprise, emporte des coûts de gestion importants.
 
@@ -6172,7 +6057,6 @@ Les réformes engagées depuis 2010 doivent ainsi être approfondies afin de ré
 [^403]: 403 Pierre Dharréville, député, rapport d'enquête (n° 1181, XVème législature) sur les maladies et pathologies professionnelles dans l'industrie, Assemblée nationale, juillet 2018 ; Charlotte Lecocq, députée, Bruno Dupuis et Henri Forest « Santé au travail : vers un système simplifié pour une prévention renforcée », rapport au Premier ministre, juillet 2018 ; Professeur Paul Frimat, « Mission relative à la prévention et à la prise en compte de l’exposition des travailleurs aux agents chimiques dangereux », rapport remis à la ministre du travail et à la ministre des solidarités et de la santé, août 2018.
 
 <!-- p. 304 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 ###### Un dispositif plus lisible et incitatif en Allemagne
 
@@ -6209,7 +6093,6 @@ Des phénomènes d’optimisation sont également constatés, notamment dans des
 [^406]: 406 Le taux notifié en N ne peut augmenter de plus de 25 % si le taux de l’année précédente est supérieur à 4 %, ou de plus d’un point si ce taux est inférieur ou égal à 4 % ; le taux notifié ne peut diminuer de plus de 20 % si le taux de l’année précédente était supérieur à 4 %, ou de plus d’un point si le taux est inférieur ou égal à 4 %. Par exemple, un établissement de 20 à 49 salariés, dont l’un des salariés a un accident mortel, verra mutualisé 79,4 % du coût y afférent. Les dépenses ainsi mutualisées sont financées par la majoration de bouclage financier M2. 407 Un nouvel établissement bénéficie pendant trois ans du taux collectif relevant du code risque de son activité principale (aucune donnée historique n’est constituée), quand bien même les autres établissements de l’entreprise relèvent du taux mixte ou individuel.
 
 <!-- p. 306 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 Passer de la section d’établissement à l’établissement pour fixer les taux de cotisation n’emporterait qu’une réduction de portée très limitée de la complexité de la gestion et des distorsions de taux.
 
@@ -6242,7 +6125,6 @@ Un taux dérogatoire, le « taux bureau », s’applique aux salariés non expos
 [^409]: 409 Agents statutaires des industries électriques et gazières, pour ce qui concerne la prise en charge des remboursements de dépenses de santé (taux de 0,2 %) et personnels contractuels de cette branche (2,2 %), personnel contractuel de la SNCF (1,4 %), télécommunications nationales (1 %), caisses de congés payés (0,8 %), concierges d’immeuble (3 %), organismes financiers et assurances (1 %), services postaux (2,6 %), activités de sécurité sociale (1,2 %), services d’accueils et d’hébergement de personnes âgées ou handicapées (3,2 %), etc. 410 Dans le BTP, un établissement est fractionné en autant de sections qu’il y a d’activités différentes. Dans les autres CTN, la règle est celle de l’activité principale. 411 Bureau, gros œuvre et second œuvre. 412 63 484 sections « bureau » étaient dénombrées en 2016, dont 53 % dans le BTP, ce qui implique autant de notifications de taux. 413 Contrairement aux autres domaines d’activité, la sédentarité s’apprécie dans le BTP sur la base d’une liste de métiers, et non en fonction des déplacements professionnels.
 
 <!-- p. 308 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 Depuis 2012, des abattements de 10 % et 20 % des coûts moyens sont appliqués en faveur d’établissements en tarification individuelle ou mixte relevant de codes risque pour lesquels le temps de travail est en moyenne respectivement compris entre 80 et 90 % et inférieur à 80 % du temps de travail moyen du CTN dont ils relèvent. En 2016, ces abattements concernaient dix codes risques correspondant à des activités hétéroclites414, soit près de 400 000 salariés et ont représenté 51 M€ de dépenses mutualisées (dans le cadre de la majoration de bouclage financier M2).
 
@@ -6267,7 +6149,6 @@ Apprécié par domaine d’activité, le signal adressé par le taux de cotisati
 [^415]: 415 Le taux moyen notifié est le taux effectivement notifié à la section d’établissement, tenant compte de la pondération de la masse salariale issue des déclarations sociales de l’année N et des éléments propres à l’entreprise (écrêtements, majorations, ristournes, contentieux). De ce fait, il est inférieur au taux moyen national calculé à titre prévisionnel pour la fixation des paramètres d’équilibre du projet annuel de loi de financement de la sécurité sociale. 416 2,14 % en tarification collective, 2,73 % en tarification mixte et 2,05 % en individuelle. 417 À ce stade, la CNAM n’a pu communiquer à la Cour le taux moyen notifié, mais uniquement le taux moyen prévisionnel 2017, soit 2,32 %. 418 41,4 % en 2016.
 
 <!-- p. 310 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 ###### évolution des taux bruts moyens collectifs
 
@@ -6298,7 +6179,6 @@ Comme la Cour l’a souligné419, la réparation des conséquences de l’utilis
 [^419]: 419 Cour des comptes, Rapport public annuel, Tome II, 7. L’indemnisation des victimes de l’amiante : des priorités à mieux cibler, février 2014, La Documentation française, disponible sur www.ccomptes.fr. 420 Instauré en 1999, ce fonds intégré aux comptes de la branche AT-MP prend en charge le versement d’allocations de cessation anticipée d’activité (ACAATA) à certains salariés et anciens salariés (dans des établissements de fabrication de matériaux contenant de l’amiante et de flocage, de calorifugeage à l’amiante et de construction ou de réparation navales ; dans les ports au titre d’activités de manutention ; atteints d’une maladie professionnelle provoquée par l’amiante), les cotisations vieillesse de base et complémentaires des bénéficiaires de ces allocations et, depuis 2011, le transfert à la branche vieillesse visant à compenser les surcoûts liés aux départs anticipés à la retraite du fait d’une exposition à l’amiante. 421 Créé en 2001, le FIVA assure la réparation intégrale des personnes atteintes de maladies liées à l’amiante et de leurs ayants droit, en indemnisant les personnes malades à la suite soit d’une exposition professionnelle à l’amiante (quel que soit leur régime de protection sociale), soit d’une exposition environnementale. Il complète dans le premier cas la réparation effectuée en application de la législation des maladies professionnelles.
 
 <!-- p. 312 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 c) L’imputation de dépenses au compte spécial
 
@@ -6433,7 +6313,6 @@ En 2016, 600 accidents du travail se sont produits pour chaque heure travaillée
 La fréquence des accidents du travail varie fortement en fonction du domaine d’activité : le CTN B (BTP) et le CTN I (services) ont des fréquences respectivement deux fois et de l’ordre de 35 à 40 % supérieures à la moyenne. Le BTP présente un indice de gravité deux fois et demie supérieur à l’indice moyen, tous CTN confondus. Les services à la personne enregistrent 94,6 accidents du travail pour 1 000 salariés, soit près de trois fois plus que la moyenne. Entre 2015 et 2016, la fréquence des accidents subis par des intérimaires a augmenté de 7,8 %.
 
 <!-- p. 316 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 Les années 2014 à 2016, premières années de plein effet de la réforme des seuils de tarification de 2010, ne marquent pas de rupture de tendance434. En 2016 comme en 2011, la sinistralité était surreprésentée parmi les entreprises à tarification mixte. À l’inverse, la fréquence des accidents a diminué dans les entreprises de moins de 20 salariés.
 
@@ -6466,7 +6345,6 @@ Par ailleurs, les CARSAT peuvent accorder aux entreprises des avances (contrats 
 [^436]: 436 Majorations d’une durée variable, pouvant atteindre 25 %, 50 % ou 200 %. 437 Les ristournes « travail » concernent les entreprises à tarification collective et mixte et correspondent à une déduction maximale de 25 % de la part du taux brut dans le taux net de l’établissement. Les ristournes « trajet » correspondent à une réduction du taux net de cotisation (minoration, comprise entre 25 et 87,7 %, de la majoration M1). 438 La métallurgie concentre 85 % des ristournes et le BTP 60 % des majorations.
 
 <!-- p. 318 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 ##### 3 - Mieux responsabiliser les entreprises recourant à l’intérim ou à la sous-traitance sur site
 
@@ -6499,7 +6377,6 @@ Lorsque le secteur d’activité est identifié et l’imputation à une section
 [^441]: 441 48 762 maladies en 2016, en recul de 4,3 % par rapport à 2015. 442 382 décès imputés aux maladies professionnelles en 2016, contre 523 en 2012.
 
 <!-- p. 320 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 ###### nombre de maladies professionnelles nouvellement reconnues (2006-2017)
 
@@ -6557,7 +6434,6 @@ Ainsi, la mutualisation excessive des dépenses liées aux maladies professionne
 [^445]: 445 Les facteurs de pénibilité identifiés et pris en compte pour partie dans le nouveau compte personnel de prévention en fonction de seuils fixés par décret sont les suivants : travail en milieu hyperbare, travail de nuit, travail en équipes successives alternantes, travail répétitif (répétition d’un même geste, à une fréquence élevée et sous cadence contrainte), températures extrêmes et bruit. 446 Manutention manuelle de charges, postures pénibles, vibrations mécaniques, agents chimiques dangereux.
 
 <!-- p. 322 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 Si la mutualisation du financement des sinistres dans le cadre d’un même secteur d’activité, totale pour les entreprises de petite taille (tarification collective) et partielle pour celles de taille intermédiaire (tarification mixte), est légitime dans son principe, les taux ne prennent pas du tout (entreprises de moins de 10 salariés) ou insuffisamment en compte la fréquence des sinistres quand celle-ci est anormalement élevée au regard de la moyenne des entreprises du même domaine d’activité (ensemble des autres entreprises).
 
@@ -6620,7 +6496,6 @@ Dans une précédente enquête, la Cour avait souligné le potentiel de simplifi
 [^447]: 447 L’obligation de télédéclaration des prélèvements sociaux avait été instaurée au 1er juillet 2007 pour les entreprises déclarant au moins 800 000 € de prélèvements. Progressivement abaissé par la suite, ce seuil s’élevait encore à 20 000 € en 2015. 448 Chèque emploi service universel (CESU) ou PAJEmploi pour les titulaires de la prestation d’accueil du jeune enfant (PAJE). 449 Cour des comptes, Rapport public thématique, Simplifier la collecte des prélèvements versés par les entreprises, juillet 2016, La Documentation française, disponible sur www.ccomptes.fr. 450 La Cour n’a pas examiné la contribution de la DSN à la mise en place du prélèvement à la source de l’impôt sur le revenu au 1er janvier 2019. L’employeur communiquera à la DGFiP via la DSN le salaire net imposable du salarié et, en retour, la DGFiP transmettra par ce même canal le taux d’imposition applicable aux revenus du salarié.
 
 <!-- p. 330 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 Si la généralisation de la DSN aux entreprises du secteur privé est en voie d’achèvement sans incident notable (I), une nouvelle impulsion doit être donnée pour exploiter pleinement cet outil de simplification des déclarations et de fiabilisation du recouvrement des prélèvements sociaux et du paiement des prestations sociales (II).
 
@@ -6655,7 +6530,6 @@ Outre la déclaration annuelle des données sociales unifiée (DADS-U)451, qui r
 [^451]: 451 Y compris une déclaration fiscale annexe à la DADS-U, celle des honoraires, commissions, courtages, ristournes commerciales, droits d’auteur versés à des tiers (DAS2). 452 Caisses nationale et d’assurance maladie des industries électriques et gazières (CNIEG et CAMIEG), de prévoyance et de retraite des personnels de la SNCF (CPRP-SNCF) et de retraite et de prévoyance des clercs et employés de notaire (CRPCEN). 453 Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (IRCANTEC) et caisse de retraite complémentaire du personnel navigant professionnel de l’aéronautique civile (CRCPNPAC).
 
 <!-- p. 332 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 - deux déclarations retraçant l’évolution des contrats de travail à des fins statistiques : la déclaration mensuelle de main d’œuvre (DMMO) et l’enquête trimestrielle sur les mouvements de main d’œuvre (EMMO).
 
@@ -6696,7 +6570,6 @@ Pour les entreprises du régime agricole, la MSA reçoit directement les donnée
 [^455]: 455 Cette option est également possible pour les employeurs de moins de 11 salariés. 456 Comme les informations de l’ex-DAS2, déclarées une fois par an dans la DSN.
 
 <!-- p. 334 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 ###### Schéma n° 3 : circuit simplifié des données de la DSN pour les entreprises relevant du régime général 457
 
@@ -6727,7 +6600,6 @@ Un nouveau chantier a été ouvert à partir de 2012, en capitalisant une partie
 [^458]: 458 IGF-IGAS 2010-M-075, Rapport sur la mise en œuvre de la nouvelle norme des déclarations annuelles de données sociales et les conditions de mise en œuvre d’une déclaration sociale nominative, mars 2011.
 
 <!-- p. 336 -->
-<!-- entete-page: 330 COUR DES COMPTES -->
 
 ###### Une gouvernance duale du projet qui est parvenue à mobiliser les acteurs concernés
 
@@ -6766,7 +6638,6 @@ La DSN a été instaurée, puis généralisée sous la forme d’une obligation 
 - depuis la paie de janvier 2017, toutes les entreprises relevant du régime général employant des salariés doivent utiliser la DSN. C’est également le cas depuis la paie d’avril 2017 pour les entreprises relevant du régime agricole.
 
 <!-- p. 338 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 Les données collectées auparavant dans le cadre de déclarations distinctes ont été intégrées à la DSN en trois phases :
 
@@ -6801,7 +6672,6 @@ Au 15 mars 2018, 1,6 million d’entreprises et 2 millions d’établissements, 
 [^460]: 460 Le TESE est étendu depuis juillet 2015 aux entreprises de moins de 20 salariés. Ce service est assuré par deux centres rattachés à l’ACOSS. L’entreprise adhérente n’auto-liquide pas les prélèvements sociaux, mais est rendue destinataire par le centre dont elle relève du montant de prélèvements dont elle est redevable, à partir des informations relatives aux effectifs et à la paie qu’elle lui a communiquées. C’est aussi le centre TESE qui établit la DADS. Le titre emploi service agricole (TESA) du régime agricole, qui concernait les salariés en CDD, est étendu depuis le 1er janvier 2018 à ceux en CDI ; 30 000 employeurs l’utilisent.
 
 <!-- p. 340 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 ###### évolution du nombre d’entreprises transmettant des DSN (janvier 2015-mars 2018)
 
@@ -6906,7 +6776,6 @@ Si les textes prévoient l’application de pénalités en cas de non-déclarati
 [^462]: 462 Soit 1,5 % du plafond mensuel de sécurité sociale par salarié dans la limite d’un plafond en cas d’omission de salarié (0,5 % dans les autres cas d’omission) ; 1 % du plafond précité en cas d’inexactitude des rémunérations déclarées ayant pour effet de minorer le montant des prélèvements exigibles (0,33 % pour les autres inexactitudes).
 
 <!-- p. 342 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 #### D - Des fonctionnalités encore manquantes à compléter
 
@@ -6943,7 +6812,6 @@ De même, la déclaration d’un arrêt de travail par une DSN événementielle 
 [^463]: 463 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale (exercice 2017), mai 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 344 -->
-<!-- entete-page: 338 COUR DES COMPTES -->
 
 Enfin, les employeurs utilisant le titre emploi service (TESE), le chèque emploi associatif (CEA) ou le titre emploi service agricole (TESA) ne peuvent ni déclarer des événements, ni saisir les données nécessaires aux organismes complémentaires, ni procéder à des régularisations. Si l’ACOSS prévoit d’ajouter cette dernière possibilité d’ici fin 2018, les autres fonctionnalités doivent l’être au plus tard en 2020. Le retard pris dans l’adaptation des dispositifs de titre simplifié à la DSN marque une limite importante pour la simplification effective des démarches des entreprises de petite taille qui y recourent.
 
@@ -6976,7 +6844,6 @@ Les pouvoirs publics ont cependant décidé un nouveau report, au motif du dépl
 Si les pouvoirs publics ont entendu prévenir tout risque opérationnel lié à la concomitance de la mise en œuvre de la DSN et de celle du prélèvement à la source, cette préoccupation ne doit pas dissimuler les autres motifs des deux reports successifs précités : une fiabilité encore inégale de la paie dans les fonctions publiques et une préparation insuffisante tant des destinataires de la DSN (service des retraites de l’État, Caisse des dépôts et consignations) que des éditeurs de logiciels, qui ont concentré leurs efforts sur la DSN du secteur privé et sur le prélèvement à la source de l’impôt sur le revenu.
 
 <!-- p. 346 -->
-<!-- entete-page: 340 COUR DES COMPTES -->
 
 À ce stade, c’est le flux d’information « PASRAU » (prélèvement à la source pour les revenus autres que salariaux), mis en place en octobre 2017, qui sert de succédané à la DSN pour la mise en œuvre du prélèvement à la source sur les revenus des fonctionnaires. « PASRAU » recueillera ainsi à titre provisoire les salaires des fonctionnaires, tant qu’ils ne sont pas intégrés à la DSN, en plus des revenus non salariaux des personnes assujetties à l’impôt sur le revenu.
 
@@ -7011,7 +6878,6 @@ La plupart des pistes d’intégration de nouvelles déclarations envisagées pa
 [^464]: 464 Cour des comptes, Rapport public annuel 2015, Tome I, Volume 2. La refonte du circuit de paie des agents de l’État : un échec couteux, p. 65-98. La Documentation française, février 2015, disponible sur www.ccomptes.fr. 465 Le projet de loi pour la liberté de choisir son avenir professionnel, présenté en conseil des ministres le 27 avril 2018, prévoit à cet égard le transfert de la collecte de la contribution légale aux URSSAF avec la DSN pour support déclaratif.
 
 <!-- p. 348 -->
-<!-- entete-page: 342 COUR DES COMPTES -->
 
 Dans les autres champs, les projets d’intégration de nouvelles déclarations portent sur l’attestation de salaire dans le cadre d’un temps partiel thérapeutique et sur les déclarations qui alimentent la statistique publique, telles que l’enquête activité et conditions d’emploi de la main d’œuvre (ACEMO) de la DARES et l’enquête sur le coût de la main d’œuvre et la structure des salaires (ECMOSS) de l’Insee.
 
@@ -7048,7 +6914,6 @@ L’harmonisation des bases de prélèvements sociaux apparaît à cet égard un
 [^466]: 466 Décret n° 2013-266 du 28 mars 2013 relatif à la déclaration sociale nominative. Auparavant, le salaire brut servant de base au calcul des indemnités journalières pour la maternité était diminué de tous les prélèvements sociaux applicables à la paie du salarié. Si la base du calcul de ces prestations n’avait pas été simplifiée par l’application d’un taux forfaitaire de prélèvements sociaux au salaire brut, il aurait fallu ajouter pas moins de 15 données supplémentaires à la DSN. 467 À l’occasion du comité interministériel du handicap (CIH) réuni par le Premier ministre.
 
 <!-- p. 350 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 Il serait par ailleurs possible de retirer de la DSN la déclaration de données pouvant être déduites d’autres données. À partir des données déclarées par les employeurs, l’ACOSS pourrait ainsi reconstituer, puis transmettre aux autres organismes de protection sociale concernés l’effectif moyen mensuel et annuel.
 
@@ -7081,7 +6946,6 @@ Une évaluation des gains pour les entreprises a été effectuée pour le compte
 En mars 2018, le ministre de l’action et des comptes publics a avancé un montant de 1,5 M€ d’économies pour les entreprises grâce à la DSN.
 
 <!-- p. 352 -->
-<!-- entete-page: 346 COUR DES COMPTES -->
 
 Aucune autre évaluation n’étant intervenue à ce jour, il conviendrait
 
@@ -7116,7 +6980,6 @@ La convention d’objectifs et de gestion (COG) entre l’ACOSS et l’État pou
 [^469]: 469 Devant le caractère parfois incomplet ou erroné des informations déclarées dans le cadre de la DSN par les entreprises ou par leurs prestataires, AGIRC-ARRCO et la MSA ont éprouvé des difficultés particulières pour effectuer ce rattachement. Fin novembre 2017, 4,2 Md€ de cotisations de retraites complémentaires restaient ainsi à affecter aux comptes des entreprises concernées ; fin décembre 2017, il en allait de même pour 500 M€ de cotisations à la MSA. À ce jour, une partie des recettes encaissées en 2017 n’a pu être rattachée aux comptes des entreprises concernées. Malgré les actions mises en œuvre par les gestionnaires afin de résoudre les dysfonctionnements constatés, l’incidence de ces derniers sur la justification de plusieurs postes comptables a conduit les commissaires aux comptes à émettre une réserve pour limitation à leurs travaux d’audit sur les comptes 2017 d’AGIRC-ARRCO.
 
 <!-- p. 354 -->
-<!-- entete-page: 348 COUR DES COMPTES -->
 
 Au regard des enjeux d’amélioration de la qualité du recouvrement et de lutte contre la fraude470, les engagements pris par l’ACOSS doivent recevoir une concrétisation rapide. À cet égard, il importe qu’elle identifie rapidement les rapprochements pouvant être effectués entre données agrégées et individuelles et entre données individuelles. Il conviendra ensuite que l’ACOSS mette en œuvre un processus d’industrialisation des contrôles automatisés de cohérence. Il lui incombera enfin de mettre en place des modalités d’échange avec les entreprises permettant d’obtenir effectivement les régularisations nécessaires.
 
@@ -7145,7 +7008,6 @@ La CNAV a investi dans la création d’une base de données pour alimenter le s
 [^471]: 471 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale (exercice 2017), mai 2018, La Documentation française, disponible sur www.ccomptes.fr. 472 Correspondant au terme du délai de prescription des indus non frauduleux.
 
 <!-- p. 356 -->
-<!-- entete-page: 350 COUR DES COMPTES -->
 
 La CNAF mène depuis octobre 2017 une expérimentation pour renforcer le contrôle des ressources déclarées pour la perception du revenu de solidarité active (RSA). La création d’ici juin 2019 d’une « base ressources »473 en lien avec la réforme des aides au logement474 contribuerait également à fiabiliser l’attribution de cette prestation, en assurant une connaissance actualisée des ressources prises en compte à ce titre. La CNAF mentionne à cet égard un potentiel de 125 M€ d’économies de frais de gestion des CAF, permis par une réduction de la volumétrie des indus et des rappels à traiter. De fait, les indus et rappels liés à l’actualisation ou à la correction des données des bénéficiaires des prestations engendrent des coûts de gestion significatifs pour les organismes de protection sociale.
 
@@ -7176,7 +7038,6 @@ Compte tenu par ailleurs de l’absence de suivi précis des coûts engagés par
 [^476]: 476 Les titulaires d’une pension d’invalidité connus pour ne pas exercer d’activité professionnelle doivent produire une déclaration de situation et de ressources uniquement une fois par an. 477 Avant la DSN, les employeurs adressaient les données de salaires aux MSA qui procédaient au calcul des prélèvements exigibles, puis les leur notifiaient.
 
 <!-- p. 358 -->
-<!-- entete-page: 352 COUR DES COMPTES -->
 
 ###### Des coûts mal connus
 
@@ -7217,7 +7078,6 @@ La DSN n’est pas encore un outil « universel », à défaut notamment d’int
 Du point de vue des usagers, l’utilisation des données individuelles de la DSN reste à développer afin qu’elles contribuent au développement de nouveaux services statistiques pour les entreprises, tout en permettant aux salariés de mieux connaître leurs droits, comme le préconise la CNIL.
 
 <!-- p. 360 -->
-<!-- entete-page: 354 COUR DES COMPTES -->
 
 Enfin, l’utilisation par les organismes sociaux de ces mêmes données individuelles n’en est encore qu’à un stade embryonnaire. Elles restent à mettre pleinement au service de la fiabilisation des déclarations de prélèvements sociaux par les employeurs de salariés et de celles de ressources des demandeurs et titulaires d’un grand nombre de prestations et aides sociales, ainsi que de la lutte contre la fraude.
 
@@ -7258,7 +7118,6 @@ En 2017, les CGSS et CAF de la Guadeloupe, de la Guyane et de la Martinique, ave
 [^478]: 478 Cour des comptes, Rapport sur l'application des lois de financement de la sécurité sociale, septembre 2015, chapitre XIII La réorganisation des réseaux de caisses du régime général : un mouvement significatif, un impossible statu quo, p. 451-491, La Documentation française, disponible sur www.ccomptes.fr. 479 En application de l’article R. 134-3 du code des juridictions financières, les travaux de la Cour ont bénéficié du concours de la « mission nationale de contrôle » de la direction de la sécurité sociale et de la « mission risques et audit » de la direction générale des finances publiques pour la réalisation des contrôles sur place. Les réalisations des CAF au titre de l’action sociale n’étaient pas comprises dans le champ de l’enquête. 480 C’est également le cas à La Réunion. Pour sa part, Mayotte compte un seul organisme de sécurité sociale. 481 Les dispositions de la loi de financement de la sécurité sociale pour 2018 relatives à la suppression du RSI et à l’intégration au régime général de certaines professions de la caisse nationale d’assurance vieillesse des professions libérales (CNAVPL) s’appliquent aux DOM. 482 À la différence de la métropole, les salariés agricoles relèvent du régime général.
 
 <!-- p. 364 -->
-<!-- entete-page: 358 COUR DES COMPTES -->
 
 Dans un contexte économique et social exigeant pour l’exercice de ses missions, l’organisation de la sécurité sociale dans les Antilles-Guyane présente une grande complexité (I). Malgré les moyens mobilisés, une part importante des prestations est versée dans des délais excessifs ou pour des montants erronés, tandis que le recouvrement des prélèvements sociaux est largement défaillant (II). Au-delà d’indispensables mesures d’urgence, un redressement durable de cette situation appelle des transformations en profondeur dans l’organisation des missions, l’emploi des ressources humaines et le soutien apporté par les organismes nationaux au fonctionnement des caisses (III).
 
@@ -7313,7 +7172,6 @@ Les évolutions démographiques, les fragilités du tissu économique et l’ét
 Les CAF servent un important volume de prestations conditionnées par la production annuelle (dans le cas général) ou trimestrielle (RSA et prime d’activité) de déclarations de ressources par les foyers qui en bénéficient. Les CGSS reconduisent également un grand nombre d’aides tributaires de déclarations annuelles de ressources par leurs titulaires (CMU-C et, eu égard à l’importance des flux migratoires, aide médicale de l’État au cas particulier de la CGSS de la Guyane485). Ces prestations et aides donnent lieu à un grand nombre de demandes d’attribution et de justificatifs à traiter et suscitent une forte demande d’accompagnement, notamment dans les accueils486.
 
 <!-- p. 366 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 La part élevée des familles recensées comme monoparentales et l’étendue du travail dissimulé créent un risque sur l’exhaustivité des ressources déclarées au titre du foyer par les bénéficiaires des prestations et des aides sociales tributaires ou modulées en fonction du niveau des ressources de ce dernier. En Guyane, la place importante de l’habitat informel crée une difficulté spécifique pour la délivrance des correspondances administratives et le contrôle sur place de la réalité des situations familiales et des ressources déclarées.
 
@@ -7362,7 +7220,6 @@ Dans chacun des quatre départements d’outre-mer créés en 1946 - la Guadelou
 [^487]: 487 La caisse commune de sécurité sociale de Lozère est l’unique exemple métropolitain d’organisme local qui exerce simultanément les missions d’une CPAM, d’une CAF et d’une URSSAF, mais pas celles d’une caisse de retraite. Le recouvrement est assuré sous le pilotage fonctionnel de l’URSSAF Languedoc-Roussillon dans le cadre d’une convention de partenariat.
 
 <!-- p. 368 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 À leur création en 1947, les missions des CGSS coïncidaient, sauf exception488, avec celles des caisses de sécurité sociale des salariés du secteur privé alors en vigueur en métropole. Elles s’en écartent depuis les ordonnances du 21 août 1967, qui, en métropole, ont confié à des organismes locaux distincts les risques maladie-maternité et AT-MP (CPAM), le risque vieillesse (CRAM, auxquelles ont succédé des CARSAT en 2010) et le recouvrement des prélèvements (URSSAF).
 
@@ -7397,7 +7254,6 @@ En définitive, les CGSS sont des organismes multibranches et régimes difficile
 [^490]: 490 Avant 2018, chaque CGSS gérait par ailleurs six budgets distincts de gestion administrative, là où une CAF avait un budget unique. Tout en compliquant le suivi des moyens accordés, cette gestion éclatée ne garantissait pas que les effectifs financés par chaque branche et régime sont effectivement employés au titre de ces derniers. 491 Les antennes maladie sont les plus nombreuses et accueillent ponctuellement des permanences de techniciens retraite. Cinq sites en Guadeloupe et trois en Guyane reposent sur moins de quatre agents, ce qui fragilise la continuité du service. 492 La CGSS de la Martinique prévoit de regrouper les agents en charge de la lutte contre la fraude et du recouvrement contentieux sous un pilotage unique.
 
 <!-- p. 370 -->
-<!-- entete-page: 364 COUR DES COMPTES -->
 
 ## II - Un service public de la sécurité sociale pour partie défaillant
 
@@ -7450,7 +7306,6 @@ La baisse globale des effectifs des CGSS s’est concentrée sur celles de la Gu
 [^494]: 494 En 2017, la rémunération annuelle brute moyenne s’élevait à 48 681 € dans les caisses de la Guadeloupe, de la Guyane et de la Martinique, au regard de 37 094 € pour le régime général pris dans son ensemble (UCANSS). 495 À l’instar des caisses métropolitaines, les caisses des DOM recourent par ailleurs à des contractuels à durée déterminée (en 2017, 110 ETP pour les trois CGSS et une trentaine pour les trois CAF de la Guadeloupe, de la Guyane et de la Martinique).
 
 <!-- p. 372 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 Les CAF ont été exemptées de l’effort de réduction d’effectifs appliqué à la branche famille au cours de la COG 2014-2017496. Entre 2012 et 2017, leurs effectifs en CDI ont augmenté de 32 ETP (+4,6 %).
 
@@ -7483,7 +7338,6 @@ L’absentéisme pour maladie est particulièrement élevé dans les CGSS et, da
 [^499]: 499 Gestion administrative et des ressources, logistique, maintien en condition des systèmes d’information, communication, analyse des données, comptabilité. 500 Hors action sociale. 501 Déduction faite des absences d’agents en affection de longue durée ou en invalidité.
 
 <!-- p. 374 -->
-<!-- entete-page: 368 COUR DES COMPTES -->
 
 ##### 3 - Une productivité non mesurée ou en retrait
 
@@ -7529,7 +7383,6 @@ Depuis 2014, la CAF de la Martinique fait partie de celles qui versent le plus r
 [^503]: 503 L’objectif national de délai de liquidation des indemnités journalières, de 30 jours, a été aménagé pour les CGSS à 42 jours en 2017 (49 jours en 2016). L’objectif national est respecté par 88,5 % des CPAM.
 
 <!-- p. 376 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 Si la CGSS de la Martinique se rapproche progressivement de l’objectif national de délai de règlement à 30 jours des indemnités journalières non subrogées par l’employeur et a respecté en 2017 l’objectif intermédiaire qui lui a été assigné (42 jours), la CGSS de la Guadeloupe et, malgré des progrès504, celle de la Guyane, en restent éloignées.
 
@@ -7560,7 +7413,6 @@ Les résultats particulièrement dégradés du recouvrement des prélèvements s
 [^508]: 508 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2017, mai 2018, La Documentation française, disponible sur www.ccomptes.fr. 509 En 2017, les erreurs représentaient 0,4 % des montants concernés pour la CGSS de la Martinique et 1,3 % pour les CGSS de la Guadeloupe et de la Guyane, contre 3,1 % selon la mesure nationale déterminée par la CNAM. 510 Six mois après leur réalisation, seules 0,8 % des saisies manuelles effectuées par des agents de la CAF de la Martinique, 1 % de celles de la CAF de la Guyane et 3,3 % de celles de la CAF de la Guadeloupe comportaient une erreur financière, contre 3,5 % en moyenne dans le réseau des CAF pris dans son ensemble selon la mesure nationale déterminée par la CNAF. Le résultat de la CAF de la Guadeloupe s’est récemment dégradé sous l’effet d’une perte globale d’expertise liée au renouvellement des effectifs. 511 En 2015, une pension sur 50 pour la CGSS de la Guadeloupe, une sur 14 pour celle de la Martinique et une sur sept pour celle de la Guyane.
 
 <!-- p. 378 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 ##### 1 - L’absence de récupération d’une grande partie des créances sur les cotisants
 
@@ -7617,7 +7469,6 @@ Au bout de 100 jours suivant leur exigibilité, seules 33 % à 40 % des créance
 [^515]: 515 Dont 73 M€ pour la Guadeloupe (au titre notamment de l’hôpital de Marigot (10,8 M€), du centre hospitalier de Pointe-à-Pitre (8,5 M€), de la commune de Saint Louis (3,7 M€) et de l’établissement public régional Guadeloupe formation (3,6 M€) ; 66 M€ pour la Martinique (notamment les communes de Fort-de-France (14,5 M€) et du Lorrain (2 M€), le centre hospitalier de Fort-de-France (10,5 M€), la chambre des métiers de la Martinique (2,2 M€) et l’hôpital du Saint Esprit (2,1 M€) ; 29 M€ pour la Guyane (notamment l’ancien conseil général (5,2 M€) et les communes de Cayenne (7,3 M€), de Saint-Laurent du Maroni (4,6 M€) et de Matoury (4 M€). Les montants par débiteur correspondent à leur situation à fin juin 2017.
 
 <!-- p. 380 -->
-<!-- entete-page: 374 COUR DES COMPTES -->
 
 ##### 2 - Des causes pour partie exogènes
 
@@ -7650,7 +7501,6 @@ De fait, l’absence répétée de déclaration au titre d’une échéance ne d
 [^518]: 518 Les taxations d’office non régularisées représentaient ainsi 50,8 % des restes à recouvrer des travailleurs indépendants, 41,3 % de ceux des employeurs du secteur privé et 17,1 % de ceux des employeurs publics. 519 À la CGSS de la Guadeloupe, sur 83 150 comptes cotisants actifs fin juin 2017, 39 171 n’avaient pas donné lieu au cours des 12 derniers mois à enregistrement de sommes exigibles, suite à déclaration (soit 47,1 % du total). La situation est comparable à la CGSS de la Guyane (46 %), mais meilleure à celle de la Martinique (16,3 %). 520 Ce qui concourt à expliquer le poids des créances sur des comptes cotisants inactifs dans le stock total de créances (1,45 Md€ sur 2,32 Md€ de créances pour la CGSS de la Guadeloupe à fin 2017, soit 63 % du total, 49,2 % pour la CGSS de la Guyane et 45,8 % pour celle de la Martinique).
 
 <!-- p. 382 -->
-<!-- entete-page: 376 COUR DES COMPTES -->
 
 Si les actions de recouvrement amiable (appel au cotisant pour obtenir le règlement de l’exigibilité, parfois accompagné de la mise en place d’un échéancier de paiements) se développent, elles s’inscrivent encore en deçà des pratiques métropolitaines (20,1 % des cotisants qui en remplissent les critères à la CGSS de la Guadeloupe et 39,8 % à celle de la Martinique au regard d’une moyenne nationale de 57,5 % en 2016). Elles permettent pourtant de prévenir l’accumulation de créances non réglées.
 
@@ -7677,7 +7527,6 @@ Les difficultés de recouvrement des prélèvements sociaux affectent la gouvern
 [^523]: 523 Elles tiennent à la complexité du dispositif et au nombre d’entreprises concernées : en Guadeloupe, 44 % des comptes cotisants d’employeurs du secteur privé sont concernés ; à la Martinique, 49 % des emplois du secteur privé. Des circonstances exceptionnelles récentes ont par ailleurs conduit à des reports d’échéances ou de dénonciation d’exonérations (situation sociale en Guyane au printemps 2017 et ouragans Irma et Maria aux Antilles à l’automne 2017). 524 Article L. 231-6-1 du code de la sécurité sociale. 525 À la CGSS de la Guadeloupe, sept membres du conseil d’administration (sur 11 assujettis à prélèvements) n’étaient pas à jour de leurs obligations au dernier trimestre 2017, pour 94 000 € au total. Il en allait de même de six administrateurs pour celle de la Guyane, pour 531 000 €, et de cinq administrateurs pour celle de la Martinique, pour 347 000 €.
 
 <!-- p. 384 -->
-<!-- entete-page: 378 COUR DES COMPTES -->
 
 ## III - Des transformations structurelles à mettre en œuvre
 
@@ -7710,7 +7559,6 @@ Afin de concentrer l’action des agents de direction des caisses de sécurité 
 À cette fin, les missions des CGSS seraient recentrées sur la gestion des prestations maladie-maternité, AT-MP et de retraite, celles des CAF n’étant pas modifiées. Par ailleurs, une URSSAF compétente pour la Guadeloupe, la Guyane et la Martinique regrouperait au sein d’une seule entité juridique et fonctionnelle l’ensemble des moyens affectés au recouvrement des prélèvements sociaux par les trois CGSS. Ces évolutions appelleraient une modification de l’article L. 752-4 du code de la sécurité sociale qui définit les missions des CGSS.
 
 <!-- p. 386 -->
-<!-- entete-page: 380 COUR DES COMPTES -->
 
 La nouvelle organisation du recouvrement permettrait d’instaurer une chaîne de responsabilités continue et directe entre l’ACOSS et un directeur inter-régional du recouvrement. Ce dernier pourrait être mobilisé exclusivement sur des objectifs propres au recouvrement, tendant à réduire les écarts de performance avec les URSSAF métropolitaines. L’ACOSS serait en mesure d’intervenir en tant que tête de réseau sur sa désignation et l’évaluation de ses résultats. Pour leur part, les CGSS n’auraient plus que deux interlocuteurs nationaux (la CNAM et la CNAV), à l’instar des caisses d’assurance retraite et de santé au travail (CARSAT) en métropole.
 
@@ -7743,7 +7591,6 @@ Quelles que soient les activités attribuées aux différents sites, les assuré
 Au cours de la précédente génération de COG avec l’État (2013-2017 pour la branche famille, 2014-2017 pour les autres branches), les branches du régime général ont mis en œuvre des mutualisations entre organismes locaux afin de tirer parti d’effets d’échelle liés selon le cas à la faiblesse du nombre de dossiers, à la complexité de ces derniers ou à la masse d’opérations répétitives à traiter par chaque organisme.
 
 <!-- p. 388 -->
-<!-- entete-page: 382 COUR DES COMPTES -->
 
 Les réseaux qui ont conservé un maillage départemental sont les plus actifs dans cet effort de rationalisation. Dans le cadre du projet « travail en réseau de l'assurance maladie » (TRAM), l’assurance maladie mutualise quatre processus de gestion au sein de pôles nationaux528 et sept activités au sein de pôles interdépartementaux spécialisés529. Pour sa part, la branche famille mutualise plusieurs activités à titre obligatoire530 ou facultatif531 au sein de 16 ensembles régionaux de France métropolitaine.
 
@@ -7774,7 +7621,6 @@ Afin de faciliter la redéfinition des périmètres d’activité des différent
 [^535]: 535 Voir le chapitre VIII du présent rapport : la tarification des accidents du travail et maladies professionnelles : une gestion lourde, un caractère incitatif à renforcer, p. 281.
 
 <!-- p. 390 -->
-<!-- entete-page: 384 COUR DES COMPTES -->
 
 #### B - Réformer les organisations internes
 
@@ -7819,7 +7665,6 @@ La CGSS de la Martinique prend appui sur la CAF pour démultiplier les accès à
 [^537]: 537 17 ETP conseillers-service à l’usager assurent l’accueil physique stricto sensu, soit 7 % des effectifs de la caisse.
 
 <!-- p. 392 -->
-<!-- entete-page: 386 COUR DES COMPTES -->
 
 Dans les trois départements, les six maisons de services au public,
 
@@ -7852,7 +7697,6 @@ Enfin, la mission de coordination des organismes nationaux sur les questions d�
 Si les caisses d’outre-mer rencontrent des difficultés prononcées dans leur activité, elles ne sont pas seules à en connaître. Les organismes métropolitains peuvent rencontrer des difficultés du même ordre. C’est notamment le cas des URSSAF ayant pour ressort des régions marquées par la faiblesse de leur tissu économique, des CAF dont les prestations procurent un revenu socialisé à une part importante de la population et des CPAM qui attribuent la CMU-C à un grand nombre de foyers. Par ailleurs, les erreurs de liquidation des prestations de retraite en faveur ou en défaveur des assurés sont fréquentes dans les caisses métropolitaines538.
 
 <!-- p. 394 -->
-<!-- entete-page: 388 COUR DES COMPTES -->
 
 À cet égard, l’amélioration des performances des organismes locaux, métropolitains comme ultramarins, est en grande partie tributaire de celle des outils informatiques que mettent à leur disposition les organismes nationaux de sécurité sociale. De fait, ces outils présentent de nombreuses insuffisances fonctionnelles qui ont pour corollaires des saisies manuelles consommatrices en ressources humaines et des risques accrus d’erreur dans le traitement des opérations à effectuer.
 
@@ -7889,7 +7733,6 @@ Ensuite, les CGSS ne sont pas en situation d’exercer de manière pleinement ef
 [^539]: 539 Voir le chapitre IX du présent rapport : la déclaration sociale nominative : une première étape réussie, une nouvelle impulsion nécessaire, p. 319.
 
 <!-- p. 396 -->
-<!-- entete-page: 390 COUR DES COMPTES -->
 
 Enfin, les organisations internes, les usages locaux en matière de temps de travail et l’absence de volonté de travail en commun, qui dépasse les frontières institutionnelles ou géographiques pour dégager des effets d’échelle et se rapprocher des publics concernés, affectent les capacités de production et la qualité de service des CGSS et des CAF.
 
@@ -7950,7 +7793,6 @@ La Cour formule ainsi les recommandations suivantes :
 \6. compléter la « charte » de l’ONDAM afin de neutraliser l’incidence sur le taux d’évolution de l’objectif de l’ensemble des mesures de périmètre (transferts de dépenses et de recettes non compensés avec d’autres financeurs, contractions de recettes et de dépenses) et de réserver la qualification d’économies aux diminutions nettes des dépenses ;
 
 <!-- p. 402 -->
-<!-- entete-page: 396 COUR DES COMPTES -->
 
 \7. supprimer le fonds de financement de l’innovation pharmaceutique et réintégrer dans l’ONDAM l’intégralité de la dépense de médicaments (recommandation réitérée) ;
 
@@ -7999,7 +7841,6 @@ Chapitre VI - La lutte contre les maladies cardio-neurovasculaires : une priorit
 \20. recentrer la prise en charge des renouvellements d’équipements d’optique par les contrats responsables d’assurance maladie complémentaire sur les besoins médicaux qui en sont à l’origine, en en portant la périodicité de 24 mois à 36 mois dans le cas général, à moins d’une dégradation constatée de la vue ;
 
 <!-- p. 404 -->
-<!-- entete-page: 398 COUR DES COMPTES -->
 
 \21. conditionner les installations des ophtalmologues en exercice libéral, dans les zones caractérisées par des niveaux élevés de dépassement d’honoraire, à l’adhésion à l’option de pratique tarifaire maîtrisée de l’assurance maladie (OPTAM) ;
 
@@ -8042,7 +7883,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS
 \34. accroître la fiabilité et l’efficience du processus de tarification des risques professionnels, en investissant dans l’amélioration de la performance des systèmes d’information qui y concourent.
 
 <!-- p. 406 -->
-<!-- entete-page: 400 COUR DES COMPTES -->
 
 ##### QUATRIÈME PARTIE
 
@@ -8097,7 +7937,6 @@ C4S Contribution sociale supplémentaire de solidarité des sociétés CADES Cai
 CAMIEG Caisse d’assurance maladie des industries électriques et gazières CAP Charge à payer
 
 <!-- p. 410 -->
-<!-- entete-page: 404 COUR DES COMPTES -->
 
 <!-- tableau id=p410-t179 pages=410 -->
 |  |  |
@@ -8185,7 +8024,6 @@ LISTE DES ABRÉVIATIONS
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 406 COUR DES COMPTES -->
 
 <!-- tableau id=p412-t179 pages=412 -->
 | FHF | Fédération hospitalière de France | Fédération hospitalière de France |
@@ -8302,7 +8140,6 @@ LISTE DES ABRÉVIATIONS
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 408 COUR DES COMPTES -->
 
 <!-- p. 415 -->
 
@@ -8334,7 +8171,6 @@ LISTE DES ABRÉVIATIONS
 <!-- /sommaire -->
 
 <!-- p. 418 -->
-<!-- entete-page: 412 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - Chapitre VII Les soins visuels : une prise en charge à réorganiser.. — p. 428
@@ -8406,7 +8242,6 @@ Une vigilance particulière doit en outre être conservée sur les branches mala
 Concernant l'assurance maladie, l'ONDAM a été respecté en 2017 pour la huitième année consécutive, malgré un tendanciel de dépenses très dynamique. Ce résultat reflète les efforts d'efficience consentis par l'ensemble des acteurs de l'offre de soins. Il témoigne également de l'efficacité de l'ONDAM comme cadre général de la régulation des dépenses de santé. Comme le remarque la Cour, l'exécution 2017 a toutefois été marquée par d'importants transferts entre sous-objectifs, par des délégations postérieures au 31 décembre, et par un doublement du déficit hospitalier. Ce constat appelle des ajustements dans les modalités de régulation infra-annuelle. A ce titre, nous soutenons l'identification d'une réserve pour le sous- objectif soins de ville.
 
 <!-- p. 422 -->
-<!-- entete-page: 416 COUR DES COMPTES -->
 
 La remise des comptes des établissements de santé, actuellement fixée au 25 avril, ne nous semble pas pouvoir être avancée comme le propose la Cour, car ce délai est nécessaire pour répondre aux exigences de la certification et assurer la fiabilité de leurs comptes mais nous rejoignons la recommandation de la Cour pour une meilleure prise en considération du résultat des établissements publics de santé dans les documents soumis au Parlement, dans le cadre du PLFSS. En 2019, il sera également mis un terme à la comptabilisation des dépenses de médicaments via le Fonds de financement de l'innovation pharmaceutique (FFIP), conformément à votre préconisation.
 
@@ -8429,7 +8264,6 @@ Concernant les soins ophtalmologiques et cardio-neurovasculaires, la Cour recomm
 Concernant la lutte contre les maladies cardio-neurovasculaires, le Gouvernement partage pleinement la recommandation de la Cour concernant la priorité à donner à la prévention. Le Gouvernement s'est déjà engagé dans cette voie notamment via le Plan National « Priorité Prévention » présenté en mars 2018. S'agissant de la lutte contre le tabac, plusieurs mesures citées par la Cour ont été mises en place, notamment l'importante hausse des droits de consommation sur les tabacs ainsi que la prise en charge des substituts nicotiniques dans les conditions de droit commun. Pour agir avec la même détermination sur l'alcool, le fonds de lutte contre le tabac sera élargi dans le cadre du PLFSS 2019 aux autres substances psychoactives, et donc en premier lieu financera également des actions de prévention relatives à la consommation excessive d'alcool.
 
 <!-- p. 424 -->
-<!-- entete-page: 418 COUR DES COMPTES -->
 
 Le 4ème programme national nutrition santé, lancé en début d'année 2019, aura pour objectif d'accentuer la promotion de l'activité physique et d'une alimentation équilibrée. Pour prévenir l'obésité et le diabète, plusieurs expérimentations ont récemment également été mises en œuvre par l'assurance maladie, notamment l'expérimentation, prévue à l'article de 68 LFSS pour 2016, relative à la prise en charge et le suivi d'enfants présentant un risque d'obésité, pour laquelle le volet dédié à l'activité physique a été renforcé, ou encore l'expérimentation mettant en place un programme de prévention du diabète chez les personnes à haut risque. Nous rejoignons également la position de la Cour quant à l'utilité de la fiscalité pour diminuer la consommation de certains produits néfastes à la santé. Les boissons contenant des sucres ajoutés ont ainsi vu les droits de consommation qui leur sont applicables être refondus et augmentés en LFSS pour 2018. De telles mesures, symboliquement fortes, nécessitent toutefois d’être finement évaluées avant d’être amendées ou même étendues. D’autant que si, comme le signale la Cour, les premiers effets de cette politique se font déjà sentir, celle-ci s'inscrit dans un temps long (avec une entrée en vigueur récente pour les boissons sucrées, et une poursuite des mesures fiscales sur plusieurs années pour le tabac), et nécessite un recul plus important pour être totalement appréciée.
 
@@ -8452,7 +8286,6 @@ Concernant les entreprises, la poursuite de l'objectif de simplification avec la
 Dans ce cadre, l'utilisation de toutes les possibilités offertes par les données collectées pour le développement de services, notamment pour donner aux salariés une plus grande visibilité sur leurs droits, est effectivement un des objectifs de la DSN depuis le début du projet. Le développement du portail national des droits sociaux et, à partir de mi-2018, l'enrichissement de ce portail au moyen des données individuelles permet d'ores et déjà d'offrir à l'ensemble des assurés couverts une visibilité sans précédent sur leur situation sociale. La poursuite du projet de base ressources, qui trouvera prochainement une assise législative, confirme l'impulsion donnée par les pouvoirs publics dans ce domaine. En revanche, nous ne partageons pas le projet de recommandation invitant à relancer le projet d'entrepôt de données sociales présenté par le GIP-MDS au sens où il paraît au contraire préférable, avant de définir la solution technique, de concevoir clairement l'ensemble des usages, leur priorisation dans le temps au vu des projets du Gouvernement et de déterminer s'il est préférable qu'un organisme, ou le GIP, assure seul, ou pour l'ensemble de la protection sociale, la mission de gestion de cette base.
 
 <!-- p. 426 -->
-<!-- entete-page: 420 COUR DES COMPTES -->
 
 Dans le domaine de la fiabilisation du recouvrement, le rapprochement des données individuelles et agrégées de la DSN est engagé. La Convention d'objectifs et de gestion (COG) entre l’État et l'ACOSS pour la période 2018-2022 fixe des objectifs précis à la branche recouvrement dans ce domaine. Elle pourra capitaliser sur les travaux expérimentaux conduits dans ce domaine par l'URSSAF Provence Alpes Côte d'Azur, qui ont notamment visé, dans l'esprit de la loi ESSoC, à identifier et signaler aux employeurs des incohérences dans leurs déclarations, indiquant des erreurs potentielles.
 
@@ -8479,7 +8312,6 @@ Pour autant, les résultats médiocres des indicateurs relatifs à la performanc
 Pour ce faire, l'ACOSS s'engage également à mutualiser des activités support entre branches du régime général ainsi qu'à renforcer la coopération entre les organismes ultra-marins et les URSSAF d'appui en optimisant le dispositif d'accompagnement (formations, immersions, benchmark, opérations de fiabilisation des données). L'ACOSS mènera avec les organismes ultra-marins une réflexion sur l'accroissement des opérations de mutualisations et de redistribution d'activités des CGSS et de la CSSM entre elles ou avec la métropole. Dans ce dernier domaine, si les échanges entre caisses générales sont engagés, l'appui des unions métropolitaines ou de certains de leurs services spécialisés gagnerait en effet à être plus fortement mobilisé. À titre d'exemple, l'organisation d'un système d'entraide national a permis en 2015-2016 à deux CARSAT confrontées à de lourdes difficultés de production de revenir à une qualité de service proche des standards nationaux. Un plan d'action partagé, mobilisant des ressources en métropole dans un système d'entraide, pourrait utilement concourir à la levée de certaines problématiques identifiées dans le rapport, y compris sous la forme d'opérations ponctuelles. Le traitement des dossiers en risque de prescription, et le contrôle de l'éligibilité à l'exonération de cotisations au titre de la LODEOM (loi pour le Développement Économique des Outre-Mer) pourraient être ciblés dans ce cadre.
 
 <!-- p. 428 -->
-<!-- entete-page: 422 COUR DES COMPTES -->
 
 Néanmoins, l'ensemble de ces actions ne peut être véritablement efficace que par un travail plus global, en lien en particulier avec les administrations de l’État (notamment les services du ministère du travail et l'administration fiscale) et les organismes capables d'informer et de former les employeurs (par exemple, les chambres consulaires). Les CGSS seules, même accompagnées et soutenues par l'ACOSS, ne sont pas en mesure d'apporter des réponses complètes aux difficultés du recouvrement.
 
@@ -8514,7 +8346,6 @@ Je tiens toutefois à souligner que certains des postes les plus dynamiques cont
 Par ailleurs, la Cour réitère et précise sa recommandation relative à l’instauration d’un dispositif de régulation infra-annuelle des dépenses de soins de ville, associant le développement d’accords prix-volume et la mise en réserve des dotations forfaitaires et d’une partie du supplément de dépenses induit par les augmentations tarifaires.
 
 <!-- p. 430 -->
-<!-- entete-page: 424 COUR DES COMPTES -->
 
 Comme vous le soulignez, le protocole d’accord sur la régulation des dépenses de biologie médicale, va dans le sens, d’une plus grande responsabilisation des professionnels de santé dans la maîtrise de l’évolution des dépenses. Cette approche innovante pourrait effectivement être, à terme, élargie à certains des autres secteurs d’activité qui se prêtent à ce type d’accords, en concertation avec les professionnels concernés.
 
@@ -8549,7 +8380,6 @@ Les conclusions formulées dans le rapport au sujet des évolutions à apporter 
 Ces orientations marquent la volonté de l’Assurance maladie de poursuivre et accélérer la démarche de transformation de notre système de santé et d’organisation des soins, afin de parvenir à des gains en terme de qualité et d’efficience compatibles avec le maintien d’un haut niveau de couverture des besoins en santé, objectif auquel l’Assurance maladie est particulièrement attachée.
 
 <!-- p. 432 -->
-<!-- entete-page: 426 COUR DES COMPTES -->
 
 ### Chapitre V Le virage ambulatoire du système de santé : de nouvelles transformations à engager en ville comme à l’hôpital
 
@@ -8600,7 +8430,6 @@ L’INFORMATION SUR L’HOSPITALISATION (ATIH)
 Après lecture attentive du rapport, je vous informe par la présente que ce document n’entraîne pas de remarque particulière de ma part.
 
 <!-- p. 434 -->
-<!-- entete-page: 428 COUR DES COMPTES -->
 
 ### Chapitre VII Les soins visuels : une prise en charge à réorganiser
 
@@ -8649,7 +8478,6 @@ Ces deux rapports invitaient à définir réglementairement plusieurs niveaux d�
 D’autre part, ses travaux sur le dépistage de la rétinopathie, dont la rétinopathie diabétique :
 
 <!-- p. 436 -->
-<!-- entete-page: 430 COUR DES COMPTES -->
 
 Dépistage de la rétinopathie diabétique par lecture différée de photographies du fond d’œil, Recommandation en santé publique - Mis en ligne le 4/3/2011
 
@@ -8710,7 +8538,6 @@ La FFA souhaiterait toutefois formuler quelques remarques.
 - Page 261 : bien qu’obligatoires, les dépistages à 6 ans et 12 ans en milieu scolaire sont très inégalement réalisés sur le territoire, faute de médecins scolaires dans certaines régions ou villes. Nous partageons pleinement la nécessité de faire des enfants une priorité en matière de prévention et de dépistage des troubles visuels. C’est la raison pour laquelle l’association Attitude Prévention a décidé de mener une action d’information et de sensibilisation à la santé visuelle, auprès d’enfants d’école primaire (6-10 ans) en milieu défavorisé (une première phase expérimentale doit être prochainement lancée dans la région des Hauts de France).
 
 <!-- p. 438 -->
-<!-- entete-page: 432 COUR DES COMPTES -->
 
 - Page 262 : la FFA partage pleinement le constat de la Cour sur l’insuffisance de recommandations de bonnes pratiques et de référentiels par la Haute Autorité de santé. Mais, au-delà des actes ophtalmologiques, des implants, des prothèses ou des lentilles, c’est aussi l’évaluation des lunettes et des verres qui fait cruellement défaut en France.
 
@@ -8741,7 +8568,6 @@ o Premièrement, la Cour souligne à juste titre le rôle extrêmement positif
 des réseaux de soins sur les prix et la qualité des équipements d’optique. Dans ces conditions, il est, pour la FFA, extrêmement regrettable que les pouvoirs publics n’aient pas davantage compté et promu l’action des réseaux dans la réforme du « 100% santé ». Au contraire, il est à craindre que la réforme ait des effets négatifs sur eux alors que ceux-ci ont pleinement prouvé leur efficacité et leur rôle dans la régulation du secteur. C’est pourquoi la FFA ne partage pas la proposition de la Cour de vouloir généraliser le tiers payant sur la part relevant des assurances complémentaires, dans et hors réseau. Ce serait en effet une nouvelle façon de limiter l’usage de leviers par les complémentaires pour inciter les assurés à une plus grande pertinence des soins ; ce serait une nouvelle fois supprimer des marges de manœuvre aux organismes complémentaires en termes de gestion du risque. C’est en effet exactement du même ordre que la mesure « tiers payant contre génériques » mise en place par l’assurance maladie obligatoire pour sensibiliser les assurés et promouvoir les génériques en France (mesure qui a eu des impacts très positifs).
 
 <!-- p. 440 -->
-<!-- entete-page: 434 COUR DES COMPTES -->
 
 o Deuxièmement, la Cour évoque l’action des réseaux de soins
 
@@ -8776,7 +8602,6 @@ Un peu plus loin, la Cour affirme que l'abaissement des plafonds de remboursemen
 La Mutualité Française souhaite porter à la connaissance de la Cour les récents travaux menés par I'UNOCAM et les fédérations qui la composent pour améliorer la lisibilité des garanties des organismes complémentaires d'assurance maladie. Au travers d'un accord de place, dont la signature interviendra très prochainement, les organismes complémentaires d'assurance maladie s'engagent à harmoniser les principaux intitulés de leurs garanties et à mettre à disposition de leurs prospects, adhérents ou assurés des exemples de remboursement en valeur absolue.
 
 <!-- p. 442 -->
-<!-- entete-page: 436 COUR DES COMPTES -->
 
 Dans cette même page, au paragraphe relatif à la lutte contre les effets d'aubaines, la Cour a mis en exergue l'importance des volumes de séjours pour traitement de la cataracte. Les fortes disparités régionales en termes de taux de recours appellent à un renforcement des actions en faveur de la pertinence des actes. Un travail d'objectivation et de mise en lumière des écarts de pratiques, par le biais d'une mise en commun des travaux des plans pluriannuels régionaux d'amélioration de la pertinence des soins pourrait constituer une démarche utile.
 
@@ -8817,7 +8642,6 @@ INSTITUTIONS DE PRÉVOYANCE (CTIP) (PIERRE MIE)
 Le CTIP n’a pas d’observations à formuler sur les extraits qui lui ont été adressés.
 
 <!-- p. 444 -->
-<!-- entete-page: 438 COUR DES COMPTES -->
 
 ### Troisième partie – Réduire les risques professionnels
 
@@ -8864,7 +8688,6 @@ Les pistes de réflexion proposées par la Cour pour réduire la complexité du 
 Enfin, l’investissement dans l’amélioration des systèmes d’information et plus particulièrement la refonte de l’outil SNTRP servant à la tarification des AT/MP prévue lors de la prochaine COG AT/MP devrait permettre de renforcer la robustesse des données et des processus et réduire les coûts de gestion de la branche.
 
 <!-- p. 446 -->
-<!-- entete-page: 440 COUR DES COMPTES -->
 
 ### Quatrième partie – Favoriser une mise en œuvre plus efficace de leurs missions par les organismes de sécurité sociale
 
@@ -8913,7 +8736,6 @@ En la matière, plusieurs points paraissent devoir être rappelés :
 -de façon plus structurelle, ce double niveau de déclaration constitue un instrument de sécurisation précieux dans le cadre d’un processus Urssaf où déclaration et paiement sont synchrones. Du point de vue du collecteur, il permet une vérification instantanée de la cohérence entre paiement et déclaration, ainsi que des contrôles de masse sur cette dernière (cohérence assiettes / taux / montants de cotisation par exemple). Du point de vue du déclarant lui-même, l’information agrégée constitue un instrument de contrôle du montant de cotisations dues et de ses déterminants, permettant de prévenir des versements trop faibles ou trop importants.
 
 <!-- p. 448 -->
-<!-- entete-page: 442 COUR DES COMPTES -->
 
 En dernier lieu, le niveau agrégé porte aujourd’hui des informations spécifiques, dont certaines n’ont pas de contrepartie individuelle (ex : mesures maîtres et documentalistes, mesures colporteurs de presse, cotisations sur revenus de retraites (hors paie)).
 
@@ -8958,7 +8780,6 @@ L’Assurance maladie partage le constat de la Cour que la DSN est un outil perm
 La pré-remplissage de formulaires pour l’invalidité (déclaration de ressources) ou pour les demandes de CMU pourrait effectivement constituer par ailleurs une simplification pour l’assuré, en permettant une vérification et d’éventuelles modifications plutôt que la saisie. Toutefois, pour la gestion et le contrôle de ces prestations par l’Assurance maladie, cela semble moins évident dans la mesure où seuls les revenus figurant sur la DSN feront l’objet de ce pré-remplissage, à l’exclusion des autres revenus qui doivent également être pris en compte.
 
 <!-- p. 450 -->
-<!-- entete-page: 444 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DE LA FÉDÉRATION FRANÇAISE
 
@@ -8997,7 +8818,6 @@ Aux limites que la Cour pointe page 338 concernant le TESE, on peut ajouter l'in
 La Mutualité Française partage le souhait de la Cour d'une entrée en DSN des trois fonctions publiques la plus fluide possible. Notre fédération s'emploie à suivre de près les travaux du GIP-MDS pour informer et préparer les mutuelles concernées ; une meilleure visibilité sur le calendrier des travaux serait la bienvenue (à cet égard, la proposition 35 formulée page 354 - une DSN Fonction Publique au plus tard en 2022 - nous paraît structurante).
 
 <!-- p. 452 -->
-<!-- entete-page: 446 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DU CENTRE TECHNIQUE DES
 
@@ -9046,7 +8866,6 @@ Il est prévu depuis le lancement de la DSN avec la mise en place du RCD (réper
 Il convient de noter que cette concomitance d'affichage pose également la question de la traduction juridique de l'usage des données DSN en lieu et place du Bulletin de salaire. Rien ne permet d'affirmer d'une stricte exactitude entre les deux et laisser les deux sources conduira à des incompréhensions des salariés (PNDS) et surtout de forts alourdissements de la gestion par les organismes (BRM).
 
 <!-- p. 454 -->
-<!-- entete-page: 448 COUR DES COMPTES -->
 
 - Page 348 il est écrit : À moyen terme, la DSN devrait ainsi être réaménagée afin que les assiettes salariales et les prélèvements sociaux déclarés par les entreprises de manière agrégée constituent la somme de ceux détaillés par salarié.
 
@@ -9109,7 +8928,6 @@ La première série de remarques porte sur le recouvrement des prélèvements so
 D’importants efforts sont consacrés par l’ACOSS et le réseau (dispositif d’Urssaf d’appui) en termes d’accompagnement et d’évolution des SI pour renforcer et professionnaliser le recouvrement amiable et forcé en CGSS. Des progrès ont été constatés même s’ils ne permettent pas encore de combler l’écart avec les performances des Urssaf de métropole. En la matière, l’ACOSS fixe des objectifs importants d’amélioration des indicateurs, estimant qu’une progression est possible même si l’action de recouvrement sur ces territoires est plus complexe, y compris pour des raisons exogènes comme le pointe justement la Cour.
 
 <!-- p. 456 -->
-<!-- entete-page: 450 COUR DES COMPTES -->
 
 Plusieurs séries d’actions ont été engagées au service de cet objectif d’amélioration des performances :
 
@@ -9152,7 +8970,6 @@ Afin de s’assurer d’une cohérence globale et de viser une plus grande effic
 Sur la question de l’organisation proprement dite, l’ACOSS prend note de la recommandation de la Cour concernant la création d’une Urssaf interrégionale Antilles-Guyane. Il ne lui appartient pas de se prononcer sur cette orientation, très structurante, et qui engage également les autres branches ainsi que la tutelle.
 
 <!-- p. 458 -->
-<!-- entete-page: 452 COUR DES COMPTES -->
 
 Concernant le pilotage national des caisses d’outre-mer (III.C.1.), l’ACOSS souhaite préciser qu’elle a entrepris, conformément aux préconisations de la Cour, de revoir les modalités de fixation et de suivi des objectifs impartis aux CGSS.
 
@@ -9213,7 +9030,6 @@ Recommandation n° 43 : « Revoir les organisations internes des organismes outr
 Si les CAF des Antilles et de la Guyane ont eu une évolution d'effectifs plus favorable au cours de la COG 2013-2017, justifiée par l'évolution de leurs charges de travail, elles contribueront comme toute CAF à la trajectoire de réduction des effectifs de la branche Famille au cours de la période 2018-
 
 <!-- p. 460 -->
-<!-- entete-page: 454 COUR DES COMPTES -->
 
 \2022. Les services de soutien dans les CAF participent déjà pleinement aux efforts de gestion et à la trajectoire de restitution des effectifs. Ils seront encore plus largement mis à contribution pour garantir l'atteinte d'un ratio de 50 % des effectifs de gestion administrative affectés à la liquidation des droits, conformément aux consignes nationales. Le suivi renforcé des CAF par la caisse nationale sera poursuivi, si c'est nécessaire, dans le cadre du programme des CAF à forts enjeux.
 
@@ -9264,7 +9080,6 @@ La demande de la population porte sur les services et non forcément sur les pre
 Si ces services portés par l’action sociale sont nettement moins coûteux et répondent aux besoins des populations, il nous faut les développer et les valoriser peut-être en optimisant les prestations.
 
 <!-- p. 462 -->
-<!-- entete-page: 456 COUR DES COMPTES -->
 
 Ces services en ce qui concerne par exemple la Petite Enfance ou la Parentalité ne seraient qu’embryonnaires dans notre territoire sans l’action de la CAF. Situation amplifiée dans les Outre-Mer, ils contribuent par ailleurs largement à la paix sociale.
 
@@ -9337,7 +9152,6 @@ Il est admis qu’à l’instar des Organismes voisins d’Outre-Mer, la CAF de 
 [^1]: 1 - Le rapport pointe, en le regrettant, que la Caisse Nationale a volontairement exempté les CAF de l’effort de diminution d’effectifs et révèle une augmentation de leurs effectifs de 4,6 %.
 
 <!-- p. 464 -->
-<!-- entete-page: 458 COUR DES COMPTES -->
 
 Cependant, Il convient de préciser au-delà de la vision DOM la maîtrise d’effectifs opérés par la CAF de la Martinique tout au long de la COG 2013-2017. Cela constitue un élément majeur de la gestion de la CAF de la Martinique au regard du respect des règles budgétaires (voir tableau remis aux auditeurs).
 
@@ -9366,7 +9180,6 @@ RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 La CAF de la Martinique remercie les auditeurs et la Cour pour cet éclairage sur ses missions et cette occasion de se projeter sur le futur en s’arcboutant sur le passé.
 
 <!-- p. 466 -->
-<!-- entete-page: 460 COUR DES COMPTES -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA CAISSE GÉNÉRALE DE
 
@@ -9413,7 +9226,6 @@ Pour réaliser la nécessaire évolution de l’organisation de la gestion outre
 La direction de la CGSS Guadeloupe avait déjà mis à profit les recommandations issues de l’enquête Guadeloupe 2017 sur plusieurs points : le resserrement de l’équipe de direction, le pilotage centralisé et les priorités portées sur la production.
 
 <!-- p. 468 -->
-<!-- entete-page: 462 COUR DES COMPTES -->
 
 Or il s’avère que les recommandations de la synthèse globale vont bien plus loin, elles portent sur la répartition des missions Inter-CGSS et inter-caisses de métropole, sur des réformes organisationnelles et des spécialisations. Par exemple, l’organisme unique de recouvrement, la séparation de la gestion maladie par domaine sont des sujets d’évolutions significatives pour les organismes, de même que les perspectives d’accueils communs CGSS/CAF.
 
@@ -9478,7 +9290,6 @@ L’avenir de la CGSS passe par :
 - une maîtrise des risques et lutte contre la fraude intégrées ;
 
 <!-- p. 470 -->
-<!-- entete-page: 464 COUR DES COMPTES -->
 
 - et enfin une tenue des comptes « combinée » permettant une vision globale de la situation patrimoniale, et financière de l’organisme facilitant ainsi la validation des comptes.
 
@@ -9525,7 +9336,6 @@ Je suis très satisfaite de leur accompagnement et de leur écoute bien réelle,
 Je suis persuadée qu’il faut, pour les domaines « métiers », rester dans le cœur des applications nationales car c’est pour nous, à plusieurs milliers de kilomètres de distance, la garantie d’être dans toutes les vagues de déploiement des nouveaux outils ou versions, de pouvoir avoir des solutions de repli en cas de PCA (Plan de Continuité d’Activités) ou d’entraide, bref être comme une caisse « lambda » du réseau. De fait, hormis la Branche Recouvrement pour les CGSS, il y a peu de différence de réglementation.
 
 <!-- p. 472 -->
-<!-- entete-page: 466 COUR DES COMPTES -->
 
 Je suis étonnée que vous n’évoquiez pas la piste d’une réflexion qui viserait à :
 

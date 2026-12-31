@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sécurités
 
@@ -118,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -143,7 +140,6 @@ En parallèle de cet engagement prioritaire et particulièrement soutenu contre 
 L'action dans les 80 zones de sécurité prioritaire (ZSP), présentes en zone police et en zone gendarmerie, a permis d'amplifier les bons résultats obtenus depuis leur mise en place en 2012. Visant à apporter aux populations des solutions durables face à leur besoin de sécurité, les ZSP s'appuient sur une collaboration accrue entre les différents acteurs (gendarmerie, police, parquets, services administratifs ou fiscaux), de manière à faire baisser la délinquance et renforcer le lien de confiance avec la population.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 9 -->
 
 Face à l'ampleur de la crise migratoire qui touche l'Europe, un plan de lutte contre l'immigration clandestine (PLIC) a été lancé en septembre 2015. Le contrôle des flux aux frontières nationales et la lutte contre les filières d'immigration clandestine mobiliseront les forces de sécurité pour répondre aux enjeux de sécurité et d'ordre publics.
 
@@ -168,7 +164,6 @@ Pour répondre à l'émergence des nouveaux risques et à l'intensité de la men
 ### La réorganisation des services centraux, dès le 1er octobre 2016, renforcera la capacité prospective et stratégique de la DGSCGC, lui permettant d'apporter une vision stratégique d'anticipation de la gestion des crises au bénéfice des
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 unités de terrain, tout en accentuant son travail d’animation de la cellule interministérielle de crise, au sein du centre de crise « Beauvau », pour la gestion des crises majeures.
 
@@ -212,7 +207,6 @@ Il convient enfin de rappeler que pour les indicateurs de programme, sauf except
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 11 -->
 
 ### OBJECTIF MSB.2 : (P176.2/P152.2) Renforcer l'activité des services pour mieux combattre la délinquance
 
@@ -258,7 +252,6 @@ Il convient enfin de rappeler que pour les indicateurs de programme, sauf except
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -292,7 +285,6 @@ Il convient enfin de rappeler que pour les indicateurs de programme, sauf except
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Sécurités Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -332,7 +324,6 @@ Il convient enfin de rappeler que pour les indicateurs de programme, sauf except
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -346,7 +337,6 @@ Il convient enfin de rappeler que pour les indicateurs de programme, sauf except
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Sécurités Mission 15 -->
 
 ## ANALYSE DES COÛTS
 
@@ -365,7 +355,6 @@ Les programmes de la mission « Sécurités » font l’objet de plusieurs déve
 Pour mener à bien les politiques publiques de sécurité et d’éducation routières, le programme 207 « Sécurité et éducation routières » nécessite la participation active des fonctions support des programmes 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État » et 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables ». Il bénéficie à ce titre d’un déversement de crédits en provenance de ces programmes. Les trois actions du programme 207 bénéficient également de déversements en provenance du programme 333 « Moyens mutualisés des administrations déconcentrées » de la mission « Direction de l’action du Gouvernement », à hauteur de 10,7 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurités Mission ANALYSE DES COÛTS PLF 2017 -->
 
 ### Programme 161 « Sécurité civile »
 
@@ -414,7 +403,6 @@ Le montant total des crédits de la mission « Sécurités », après déverseme
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Sécurités Mission 17 -->
 
 <!-- tableau id=p017-t442 pages=17 -->
 - **Unité** : (en milliers d’euros)
@@ -439,7 +427,6 @@ a)     Les déversements internes.
 Au sein du programme 207 « Sécurité et éducation routières », 49,4% des crédits inscrits à l’action 01 « Observation, prospective, réglementation et soutien au programme » sont ventilés en direction de l’action 2 « Démarches interministérielles et communication » et de l’action 03 « Éducation routière » au prorata du nombre d’ETPT par action.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurités Mission ANALYSE DES COÛTS PLF 2017 -->
 
 Au sein du programme 161 « Sécurité civile », les crédits relatifs au remboursement de la BSPP et des SDIS inscrits à l’action 13 « Soutiens aux acteurs de la sécurité civile » sont mis à disposition par la DGSCGC sur l’action 11 « Prévention et gestion des crises » et l’action 12  « Préparation et interventions spécialisés des moyens nationaux » (concernant uniquement les remboursements relatifs de la BSPP) en fonction de l’affectation de ces sapeurs pompiers dans les différentes actions. D’autre part, les crédits inscrits à l’action de soutien 14 « Fonctionnement, soutien et logistique » sont déversés sur les actions 11, 12 et 13 selon les clés d’activité du programme. Au sein du programme 152 « Gendarmerie nationale », les crédits inscrits à l’action 04 « Commandement, ressources humaines et logistique » sont répartis selon les clés d’activité du programme. Au sein du programme 176 « Police nationale », des déversements internes de crédits de titre 2 et hors titre 2, inscrits à l’action 06 « Commandement, RH et logistique » sont répartis entre les cinq autres actions du programme au prorata du nombre d’ETPT par action.
 
@@ -448,7 +435,6 @@ b)     Les déversements externes. Le programme 176 « Police nationale » déve
 2)     Les déversements extérieurs, en provenance d’autres ministères. Le programme 207 « Sécurité et éducation routières » bénéficie de crédits provenant des programmes 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durable » de la mission « Écologie, développement et mobilité durables » et 333 « Moyens mutualisés des administrations déconcentrées » de la mission « Direction de l’action du gouvernement » portant sur les moyens humains et les moyens support des services œuvrant pour le compte de la sécurité routière, répartis au prorata des ETPT « cibles ». Le programme 152 « Gendarmerie nationale » bénéficie de crédits en provenance du programme 212 « Soutien de la politique de défense » de la mission « Défense », portant sur la politique immobilière, l’’action sociale et la reconversion des militaires ; ainsi que de crédits du programme 178 « Préparation et emploi des forces » de la même mission, portant sur les fonctions pétrolières du SEA et répartis selon les clés d’activité de la gendarmerie nationale. Nota : Par doctrine, les clés de déversement ETPT sont établies sur la base des ETPT constatés au 31 décembre 2015.
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 176 -->
 
 # Police nationale
 
@@ -467,7 +453,6 @@ b)     Les déversements externes. Le programme 176 « Police nationale » déve
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -490,7 +475,6 @@ Dans ce cadre, le maillage des unités d’intervention de la police nationale a
 - les moyens d’investigation et de renseignement : Promulguée le 24 juillet 2015, la loi sur le renseignement a donné de nouveaux moyens à la direction générale de la sécurité intérieure (DGSI) et au service central du renseignement territorial (SCRT) créés en 2014. En parallèle, dans le cadre du plan de lutte anti-terrorisme (PLAT) et du pacte de sécurité (PDS), des effectifs supplémentaires renforcent la DGSI (412 en 2015/2016 ; 313 prévus en 2017), le service central du renseignement territorial (SCRT) (315 en 2015/2016, 165 prévus en 2017),la direction du renseignement de la préfecture de police de Paris (DRPP) (105 en 2015/2016, 55 prévus en 2017) et la direction centrale de la police judiciaire (DCPJ) (170 en 2015/2016 ; 96 en 2017), en particulier dans sa dimension de lutte contre le terrorisme et la cybercriminalité.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Police nationale Programme n° 176 21 -->
 
 L’échange d’informations opérationnelles entre les structures nationales de renseignement a été conforté. Outre le bureau de liaison entre la DGSI et le SCRT (au plan central et au plan territorial), l’unité de coordination de la lutte antiterroriste (UCLAT), grâce à son département de lutte contre la radicalisation, assure l’échange d’information et la détection des signaux faibles. Une coordination ministérielle renforcée est également permise grâce à l’état-major opérationnel de prévention du terrorisme (EMOPT). Enfin, ultime disposition de la loi sur le renseignement, le fichier judiciaire national automatisé des auteurs d’infractions terroristes (FIJAIT) a été mis en place en juillet 2016 dans une logique de décloisonnement et de partage des informations entre les services.
 
@@ -511,7 +495,6 @@ La direction centrale de la police aux frontières (DCPAF) continue de développ
 Enfin, outre le dispositif « frontières intelligentes », la mise en œuvre des dispositifs PNR (« Passenger name record » national et européen) sera accélérée, notamment suite à l’adoption par le Parlement européen de la directive afférente en avril 2016. Ce nouvel outil permettra d’accéder aux données des passagers aériens et facilitera la détection des mouvements suspects au sein de l’Europe, grâce au partage d’informations entre les services de police et de renseignements européens.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ### Poursuite des efforts dans le combat quotidien contre toutes les formes de délinquance En matière de sécurité publique, les actions menées dans la lutte contre les cambriolages et les vols à main armée, notamment ceux commis au préjudice des résidences principales et secondaires, seront poursuivies.
 
@@ -536,7 +519,6 @@ Enfin, la création d’un service central de la police technique et scientifiqu
 Depuis 2015, le volet formation est également en pleine mutation, faisant l’objet de réformes afin de s’adapter aux besoins du terrain. En conséquence, la durée de formation a été raccourcie, avec un nouveau cadencement des sessions de formation tout en maintenant un niveau élevé dans la qualité d’enseignement.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Police nationale Programme n° 176 23 -->
 
 En outre, afin d’épauler les forces de sécurité dans leurs missions, le Gouvernement a décidé de faire monter en régime la réserve opérationnelle pour venir en soutien aux forces déjà engagées. La police nationale dispose à l’été 2016 de 2 700 réservistes volontaires ; elle poursuivra sa montée en puissance en 2017.
 
@@ -551,7 +533,6 @@ Par ailleurs, outre l’achat d’équipements au bénéfice des nouvelles recru
 - La valorisation des carrières des policiers et la réforme de la formation En avril 2016, un protocole de valorisation des carrières et des compétences de la police nationale a été signé par le ministre de l’Intérieur avec les organisations syndicales. Ce texte va permettre, dans un premier temps, la résorption des viviers de gardiens de la paix détenteurs de qualifications donnant accès au grade de brigadier. Il prévoit également la création d’une voie d’accès nouvelle à ce grade, pour permettre un déroulement de carrière sur deux grades au moins. Dans un second temps, il cadence la majoration progressive de la prime versée aux officiers de police judiciaire à compter d’octobre 2016 et la revalorisation du taux de l’indemnité de sujétion spéciale de police (ISSP). Il programme également la revalorisation de la prime d’alimentation des CRS, de la rémunération des psychologues contractuels de la police nationale et de l’indemnité d’exercice des adjoints de sécurité à partir de 2017. Il prévoit en outre l’alignement par étape du corps de commandement de la police (officiers) sur la grille type de catégorie A de la fonction publique, des revalorisations indemnitaires au regard des fonctions d’encadrement exercées ainsi que le repyramidage du corps des commissaires pour tenir compte de la création d’un nouveau grade à accès fonctionnel (commissaire général). Une revalorisation de l’ensemble de la filière de la police technique et scientifique est aussi prévue. Enfin, la situation des adjoints de sécurité est également prise en compte par la revalorisation de leur indemnité d’exercice de jour comme de nuit.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 Concomitamment à la reprise des recrutements, et face aux enjeux sécuritaires, une réforme de la formation a été engagée pour prendre en considération les évolutions de la criminalité, du métier de policier et développer les compétences nécessaires pour répondre aux menaces de demain. Pour y parvenir, une nouvelle direction centrale du recrutement et de la formation de la police nationale sera créée en 2017. La création de cette direction permettra d’améliorer la cohérence de l’offre de formation partagée entre de nombreuses structures. Elle sera chargée de la stratégie et du pilotage de la formation de tous les agents de la police nationale, du cadet de la République à l’inspecteur général. Elle exercera pleinement son autorité sur l’ensemble du réseau de recrutement de la formation ainsi que la tutelle de École nationale supérieure de police (ENSP). Enfin, elle aura pour mission d’élaborer un référentiel métier qui détaillera l’ensemble des missions confiées à un policier au sein de chaque spécialité (investigation, renseignement, ordre public). Cette approche globale détenue au sein d’une même entité garantira l’unité de la police, la qualité des enseignements dispensés, la compétence des agents et donc la qualité du service rendu à la population. La modernisation et l’évaluation des enseignements seront les leviers de cette réforme qui mêlera formation commune et parcours plus individualisés.
 
@@ -582,7 +563,6 @@ Par ailleurs, le programme « Police nationale » concourt à treize politiques 
 Enfin, cinq objectifs et treize indicateurs communs à la gendarmerie nationale synthétisent l’objectif général de sécurité et de protection des personnes et des biens et reflètent l’ensemble des actions opérationnelles des deux programmes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Police nationale Programme n° 176 25 -->
 
 <!-- tableau id=p025-t153 pages=25 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -610,7 +590,6 @@ Enfin, cinq objectifs et treize indicateurs communs à la gendarmerie nationale 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -648,7 +627,6 @@ Les indicateurs du nombre de crimes, délits et de victimes en matière d'attein
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 27 -->
 
 Précisions méthodologiques
 
@@ -704,7 +682,6 @@ Afin d’orienter à la baisse les atteintes aux biens et les cambriolages, la p
 - la lutte contre les réseaux et le blanchiment (offices centraux, services locaux et groupements d’intervention régionaux).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### OBJECTIF N° 2
 
@@ -727,7 +704,6 @@ L’indicateur 2.2 de lutte contre les filières, l'économie souterraine et les
 L'amélioration de la sécurité de nos concitoyens suppose une présence plus importante des policiers sur le terrain et doit également se traduire par des temps d'intervention raccourcis et comparables d'un espace à l'autre. Le taux d’engagement des effectifs sur le terrain (indicateur 2.5) rapporte l'ensemble des activités réalisées hors des locaux à l'activité totale. Les activités réalisées à l’extérieur des locaux sont susceptibles d'augmenter l'effet dissuasif de la présence policière sur le terrain et peuvent contribuer à l’amélioration des délais d’intervention. Il convient néanmoins de préciser que la constatation des infractions, réalisée lors des opérations de surveillance à l'extérieur des locaux de service, s’accompagne d’une augmentation du travail procédural réalisé à l'intérieur des locaux. Enfin, les deux indicateurs relatifs au recentrage des forces sur leur cœur de métier (2.4) et le délai moyen d’intervention de nuit (2.6) permettent de mesurer la performance opérationnelle des forces de police sur le terrain.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 29 -->
 
 ### INDICATEUR 2.1 Taux d'élucidation ciblés
 
@@ -772,7 +748,6 @@ Source des données : La collecte des données statistiques est réalisée par l
 Mode de calcul Nombre de personnes mises en cause (PMC) enregistrées pour les index 55 et 56 pour l'année N. Nombre de procédures enregistrées pour l’index 70 pour l'année N. Valeur des avoirs criminels : somme des avoirs criminels saisis sur l'année N.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Commentaires : Une personne est mise en cause (MEC) lorsqu'elle fait l'objet d'une procédure référencée au 4001. Il s’agit d'une personne à l'encontre de laquelle il existe une ou plusieurs raisons plausibles de soupçonner qu'elle a commis une des infractions enregistrées dans le logiciel de rédaction des procédures de la police nationale (LRPPN) aux index 55 et 56. Nombre de procédures réalisées : (organisateurs ; passeurs ; logeurs ; employeurs ; fournisseurs ; conjoints de complaisance). Elles sont enregistrées dans LRPPN à l’index 70. Seul un magistrat pourra prononcer la saisie définitive des avoirs des avoirs criminels identifiés par les services de police. Depuis le PAP 2015, les données DOM et COM sont prises en compte.
 
@@ -807,7 +782,6 @@ Source des données : DCPJ – sous direction de la police technique et scientif
 Mode de calcul : Taux de couverture des cambriolages : Nombre de déplacements pour constatation / Nombre de cambriolages. Taux de signalisation biologique : Nombre de prélèvements ADN « individus » effectués par les policiers / Nombre de personnes mises en cause (MEC). Taux de signalisation papillaire : Nombre de prélèvements papillaires « individus » effectués par les policiers / Nombre de personnes mises en cause (MEC). Les données concernent la France entière, DOM-COM compris.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 31 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -859,7 +833,6 @@ Précisions méthodologiques
 Le calcul de cet indicateur s'appuie sur les données de la main courante informatisée (MCI) (données centralisées depuis janvier 2005) et notamment sur le test d'emploi des personnels 1.3.1.mis au point par l'inspection générale de la police nationale (IGPN) (activités des paragraphes 1 – police de la circulation, 2 – police générale et 3 – assistance). Le système d’information ne permet pas de distinguer le type des emplois. Tous les personnels sont pris en compte dans le nombre d’heures totales d’activité (potentiel horaire utilisé). Dès lors, deux facteurs contribuent à minorer le résultat de l’indicateur : d’une part, l’activité des personnels administratifs, techniques et scientifiques, que les statuts d’emploi n’engagent pas sur le terrain, d’autre part, l’obligation pour les policiers de rédiger un volume important d’actes de procédure résultant de la constatation des infractions et de l’élucidation des crimes et délits. Les deux cas de figure impactent l’activité à l’extérieur des locaux.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Source des données : DCSP et PP
 
@@ -900,7 +873,6 @@ L’indice d’engagement des forces mobiles en prévention de proximité permet
 Un seul indicateur est désormais rattaché à cette mission.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 33 -->
 
 ### INDICATEUR 3.1 Indice d'engagement des forces mobiles en prévention de proximité
 
@@ -939,7 +911,6 @@ La conduite sous l’emprise d’un état alcoolique est à l’origine d'un tie
 Ces deux indicateurs ont pour vocation de montrer les effets de l’action dissuasive menée par les forces de l’ordre. Ils permettent, d’une part, de suivre l’évolution de l'objectif principal de réduction du nombre de tués et, d’autre part, d’évaluer la performance des unités dans la lutte contre ces infractions majeures.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 4.1 Nombre de tués en zone police
 
@@ -992,7 +963,6 @@ Sources des données :
 DCSP, DCCRS et préfecture de police de Paris.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 35 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1031,7 +1001,6 @@ Le taux de disponibilité technique des véhicules de la police nationale mesure
 L’amélioration de la disponibilité des véhicules est recherchée par l’accroissement de la productivité des ateliers au sein des secrétariats généraux pour l'administration du ministère de l'intérieur (SGAMI). Les moyens mobilisés sont la certification « QUALICERT » des structures, la mutualisation inter-services des moyens d’entretien et de réparation automobile, en particulier avec la gendarmerie nationale, et enfin, quand il est économiquement avantageux, le recours à l’externalisation de l’entretien.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 5.1 Taux de disponibilité technique des véhicules
 
@@ -1054,7 +1023,6 @@ Sources des données  : service de l’achat, des équipements et de la logistiq
 Afin de maintenir un taux de disponibilité des véhicules supérieur à 95 %, valeur plancher permettant l’activité des services, la police nationale s’appuie sur les ateliers automobiles et ateliers automobiles mutualisés des SGAMI, tout en menant une politique d’entretien courant de qualité et de renouvellement régulier du parc. La lutte contre les accidents passe par une sensibilisation des policiers et une formation à la conduite d’urgence.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1089,7 +1057,6 @@ Afin de maintenir un taux de disponibilité des véhicules supérieur à 95 %, v
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1122,7 +1089,6 @@ Afin de maintenir un taux de disponibilité des véhicules supérieur à 95 %, v
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1147,7 +1113,6 @@ Afin de maintenir un taux de disponibilité des véhicules supérieur à 95 %, v
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### DÉPENSES FISCALES1
 
@@ -1170,7 +1135,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1205,7 +1169,6 @@ Cette dotation intègre le renforcement des moyens pour lutter contre le terrori
 Des mesures d’économie de fonctionnement d’un montant de 5,7 M€ sont également mises en œuvre sur le carburant et la reprographie.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1249,7 +1212,6 @@ Le périmètre du programme « Police nationale » est par ailleurs modifié par
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 43 -->
 
 Le plafond d'emplois du programme est fixé à 149 079 ETPT, répartis dans sept catégories d'emplois (par métier et/ou par statut) :
 
@@ -1288,7 +1250,6 @@ Par rapport à 2016, le plafond d'emploi fait l'objet d'une hausse de 2 003 ETPT
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p044-t148 pages=44 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1334,7 +1295,6 @@ Ainsi, la ventilation du schéma d’emplois au sein des différentes catégorie
 Parmi les 7 757 sorties figurant dans le tableau de l'évolution des emplois à périmètre constant, et au-delà des 2 895 départs à la retraite prévus, sont recensés les fins de contrat et les démissions des ADS et autres contractuels, les décès, les sorties des agents du programme police vers d'autres programmes du ministère de l'intérieur ou vers un autre ministère ainsi que les mises à fin de stage, licenciements, révocations et radiations.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 45 -->
 
 #### Hypothèses d'entrées :
 
@@ -1373,7 +1333,6 @@ La catégorie « opérateurs » comprend les effectifs de l'Institut national de
 Sont regroupés dans la catégorie « autres », les compagnies républicaines de sécurité (CRS) dont la compétence est nationale, et les services tels que l’unité de coordination de la lutte antiterroriste (UCLAT), le service de la protection (SDLP), le centre automatisé de constatation des infractions (CACIR), le centre national d’information routière (CNIR), la musique de la police nationale, l’office central pour la répression de l’immigration irrégulière et de l’emploi d’étrangers sans titre (OCRIEST), les offices centraux de la police judiciaire et le service des forces d'interventions de la police nationale (FIPN) regroupant les GIPN et le RAID.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 La catégorie « administration centrale » comprend notamment les administrations centrales des directions actives, la direction des ressources et des compétences, le cabinet du directeur général ainsi que l’inspection générale de la police nationale.
 
@@ -1426,7 +1385,6 @@ Le taux de cotisation employeur au FSPOEIE pour 2017 est de 34,63 % pour un mont
 Le taux de contribution employeur au fonds national d’aide au logement (FNAL) pour 2017 est de 0,5 % et l’enveloppe s’élève à 17,07 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 47 -->
 
 <!-- tableau id=p047-t140 pages=47 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1494,7 +1452,6 @@ La ligne « rebasage des dépenses au profil atypique – hors GIPA » d’un mo
 - de la suppression progressive de l’IECSG en application du décret n° 2015-492 du 29 avril 2015 (-7,9 M€).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 La ligne « autres variations » d’un montant de 2 M€ est composée :
 
@@ -1533,7 +1490,6 @@ Un montant de 0,07 M€ est prévu au titre de l'indemnité de garantie individu
 Un montant de 0,75 M€ est prévu au titre des mesures destinées aux bas salaires.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 49 -->
 
 <!-- tableau id=p049-t136 pages=49-50 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1585,7 +1541,6 @@ Un montant de 0,75 M€ est prévu au titre des mesures destinées aux bas salai
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### GLISSEMENT VIEILLESSE-TECHNICITÉ
 
@@ -1622,7 +1577,6 @@ La catégorie « autres », s’élevant à 9 M€, comprend les dépenses des r
 - les allocations familiales pour un montant prévisionnel de 2,9 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 51 -->
 
 <!-- tableau id=p051-t150 pages=51 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -1663,7 +1617,6 @@ Celle-ci comprend la réservation de places en crèches, le subventionnement de 
 Ces dépenses permettent notamment de financer les mesures d’aide à l’insertion des personnes handicapées au sein de la police nationale telles que la prise en charge des frais de transport domicile-travail ou des aides à la vie quotidienne.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### GRANDS PROJETS INFORMATIQUES
 
@@ -1722,7 +1675,6 @@ Depuis 2010, le plan de vidéo-protection de la ville de Paris organise le dépl
 Initialement prévu avec 1 104 caméras, le système dépassera, dans les années à venir, les 20 000 caméras.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 53 -->
 
 En 2015, dans le cadre du pacte de sécurité annoncé par le Président de la République suite aux attentats, il a été décidé d’étendre le dispositif, et donc de renforcer la vidéo-protection et ses interconnections à l’échelle de l’ensemble de la zone de défense et de sécurité d’Île-de-France.
 
@@ -1776,7 +1728,6 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### AOT-LOA / SAINT LOUIS
 
@@ -1824,7 +1775,6 @@ L’opération de Voiron, pour un montant total de 15,7 M€ TTC, comprend la co
 L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 17,6 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 55 -->
 
 <!-- tableau id=p055-t125 pages=55 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Unité** : (en millions d’euros)
@@ -1874,7 +1824,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p056-t168 pages=56 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1897,7 +1846,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 57 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1939,7 +1887,6 @@ En 2017, les CP demandés sur AE antérieures à 2017 représentent 192,6 M€, 
 De la même manière, les estimations de CP 2018, 2019 et au-delà sur engagements non couverts au 31/12/2016 concernent l’immobilier titre 3 (baux pluriannuels) et 5 dont notamment le relogement du commissariat de police de Saint Denis et des laboratoires parisiens de l’INPS et l’hôtel de police de Cayenne, l’informatique et les réseaux de télécommunications (dont le plan de vidéo-protection de la ville de Paris).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1975,7 +1922,6 @@ Les 16 757 ETPT de la fonction “ maintien de l’ordre et protection spéciali
 La fonction « renseignement » intègre par convention la totalité des effectifs de la direction générale de la sécurité intérieure (DGSI). A Paris et dans les départements de la petite couronne, la fonction “ renseignement ” est en outre assurée par une partie des effectifs de la direction du renseignement de la préfecture de police. Dans le reste du territoire, les effectifs des services du renseignement territorial de la sécurité publique y concourent également.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 59 -->
 
 ACTION N° 02 28,7 %
 
@@ -2022,7 +1968,6 @@ Elle mobilise à titre principal les effectifs de la sécurité publique, les un
 Elle participe également à la politique transversale « Sécurité routière », retracée dans un document de politique transversale (DPT), et dont le délégué interministériel à la sécurité routière est chef de file.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’action 3 “ Sécurité routière ” regroupe 7 347 ETPT. Ces effectifs sont composés de : - 4 052 ETPT de la sécurité publique ; - 1 585 ETPT de la préfecture de police (en particulier de la direction de l’ordre public et de la circulation) ; - 1 710 ETPT des CRS. Cette répartition indicative des effectifs est issue des données restituées par la main courante informatisée en ce qui concerne la sécurité publique et la préfecture de police et des données du système WinSG s’agissant des CRS.
 
@@ -2061,7 +2006,6 @@ L’action 5 « missions de police judiciaire et concours à la justice » rasse
 - la recherche et la constatation des infractions pénales, - le rassemblement des preuves, - la recherche des auteurs et de leurs complices, - leur arrestation et leur déferrement aux autorités judiciaires compétentes.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 61 -->
 
 Cette action concerne essentiellement la direction centrale de la police judiciaire (DCPJ, 100 % de son activité), la direction centrale de la sécurité publique (DCSP, un tiers de son activité), la direction centrale de la police aux frontières (DCPAF) et, à Paris, la direction régionale de la police judiciaire (DRPJ). L’action 5 « Missions de police judiciaire et concours à la justice » regroupe 42 179 ETPT sur des missions d'investigations, d'enquêtes et de recherche, de coopération internationale en matière judiciaire et de police technique et scientifique.
 
@@ -2091,7 +2035,6 @@ La sous-action « Gestion des moyens » concerne les activités centrées sur le
 L’action 6 « Commandement, ressources humaines et logistique » regroupe 16 312 ETPT.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Par convention, ces effectifs comprennent principalement ceux :
 
@@ -2134,7 +2077,6 @@ Ces crédits de soutien, en augmentation de 29 % en AE et +7 % en CP par rapport
 - les dépenses de fonctionnement courant des services (52,28 M€ en AE et 51,13 M€ en CP) Le budget de fonctionnement courant des services recouvre principalement les dépenses de fournitures de bureau, de papier, de communication et de téléphonie. Les dépenses sont en baisse de 4,3 % en CP grâce aux économies de gestion et à la renégociation des contrats. Une économie de 1,7 M€ a été réalisée sur la téléphonie suite au déploiement du nouveau marché en 2016.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 63 -->
 
 - les dépenses de formation (24,74 M€ en AE et en CP) En application du plan triennal 2015-2017, le recrutement et donc l’effort de formation pour 2017 est maintenu à un niveau élevé pour les CEA : l’incorporation de 4 392 élèves gardiens de la paix est programmée (pour mémoire 4 729 en 2016). La formation des agents effectuant des missions de police technique et scientifique(PTS) demeurera à un niveau élevé avec près de 278 agents concernés. L’accompagnement des managers, repris dans le cadre du plan de lutte contre le suicide, reste une priorité pour tous les corps. En formation continue, dans le cadre du plan de lutte anti-terrorisme, le renforcement d’actions de formation pour améliorer la réponse opérationnelle des services est nécessaire : en matière de cybercriminalité spécialisée et d’enquêtes sur les réseaux sociaux, de lutte contre l’économie souterraine et de développement des enquêtes patrimoniales. Une attention particulière sera portée aux entraînements et aux actions de formation dans le domaine des techniques et de la sécurité en intervention (TSI). Le déploiement envisagé de nouvelles armes dans les services de police nécessitera des actions de formation d’envergure. Par ailleurs, dans le cadre de l’abandon progressif du flash-ball, un plan de formation spécifique sera déployé pour former à l’utilisation des lanceurs de balles de défense 40/46 dotés d’une nouvelle munition à courte portée. La priorité donnée à l’amélioration des relations entre la population et les services de sécurité de l’État ayant été rappelée, les réseaux policiers identifiés (formateurs anti-drogue, policiers intervenant en milieu scolaire, délégué à la cohésion police-population) seront sollicités.
 
@@ -2143,7 +2085,6 @@ Ces crédits de soutien, en augmentation de 29 % en AE et +7 % en CP par rapport
 - les dépenses d’alimentation (14 M€ en AE et 13,63 M€ en CP) Il s’agit à 80 % de dépenses d’alimentation des forces mobiles. Le décret du 2 octobre 1946 constitue la base juridique de l’alimentation des personnels des CRS lorsqu’ils sont en service et de la prise en charge par l’État des repas obligatoires au moyen d’une prime d’alimentation. Ainsi, à résidence, la prime est versée pour couvrir les seuls repas des personnels des corps actifs, ces derniers étant astreints au repas et restant à disposition constante de l’administration lorsqu’ils se sustentent. En déplacement, tout le personnel déplacé est nourri par l’administration à concurrence du petit déjeuner et des deux repas journaliers. Les autres dépenses concernent l’alimentation des écoles, l'alimentation des personnels de police maintenus en service au-delà de leurs obligations normales et l’achat de rations pour les gardes-à-vue. La prime d’alimentation des CRS sera revalorisée en 2017 passant de 2,29 € à 3,10 € par jour, pour tenir compte de l’évolution du niveau des prix depuis le dernier texte fixant le montant de celle-ci. A ce titre, 2,8 M€ en AE et en CP sont prévus pour revaloriser la prime d’alimentation des CRS conformément aux engagements pris dans le cadre du protocole pour la valorisation des carrières, des compétences et des métiers de la police nationale
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 -les frais d’investigation, de renseignement, de protection et d’intervention 4,15 M€ en AE et en CP La réforme des frais d’enquête et de surveillance de 2016, dorénavant dénommés frais liés aux missions d’investigation, de renseignement, de protection et d’intervention (FIRPI), a permis de faire baisser le niveau de la dépense, cette dernière devant se stabiliser à 4,15 M€ en 2017.
 
@@ -2180,7 +2121,6 @@ Enfin, 5,32 M€, dont 2,23 M€ au titre du plan de lutte anti-terrorisme, sont
 Les crédits de titre 3 afférents à la modernisation technologique et aux systèmes d’information et de communication (SIC) s’élèvent à 146,01 M€ en AE et 131,66 M€ en CP. Il s’agit principalement des dépenses de maintien à niveau du patrimoine SIC de la police, à savoir l’ensemble des éléments d’infrastructure et les applications informatiques qui doivent évoluer face aux nombreuses évolutions juridiques, statistiques et s'adapter pour faire face aux nouvelles menaces (terrorisme, cyber, …). Ce montant comprend, par convention de budgétisation, la part imputée en dépenses de fonctionnement du loyer du partenariat concernant le projet de vidéo-protection de Paris, pour 18,33 M€ en AE et 16,81 M€ en CP. Des crédits d’un montant de 37,30 M€ en AE et 27,36 M€ en CP sont dédiés aux consommables informatiques, à la maintenance et au renouvellement des moyens informatiques des directions et des services qui relèvent de leur budget de fonctionnement. Les dépenses de fonctionnement, de maintenance et de mise à niveau des obsolescences du réseau INPT s’élèvent à 39,60 M€ en AE et 35,04 M€ en CP. La recherche de nouveaux utilisateurs et de pistes d’économie reste une priorité. Par ailleurs, ce sont 2,5 M€ en AE et en CP qui ont été consacrés en 2016 à l'achat de postes Acropol. Enfin 45,59 M€ en AE et 44,84 M€ en CP seront consacrés aux dépenses de maintien des applications informatiques de la police nationale.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 65 -->
 
 ### Dépenses immobilières : 283,77 M€ en AE et 220,25 M€ en CP
 
@@ -2205,7 +2145,6 @@ Dépenses pour la famille (11,03 M€ en AE et en CP) La politique en faveur de 
 Celle-ci comprend la réservation de places en crèches, le subventionnement de « chèques emploi service » pour la garde des enfants et le financement de l’arbre de Noël des enfants des policiers. Le montant du budget qui lui est consacré est de 11,03 M€ en AE et CP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 #### Dépenses autres (0,26 M€ en AE et en CP)
 
@@ -2232,7 +2171,6 @@ Les crédits restants permettent d’assurer les évolutions importantes et obli
 Enfin, une part de ces crédits de titre 5 est consacrée à l’amélioration de l’aide à l’investigation technique, comme les logiciels et matériels d’aide à l’investigation en matière de cybercriminalité, au développement de logiciels et matériels destinés à faciliter les actes d’investigation en matière de téléphonie, ainsi que d'un logiciel d'analyse sémantique, du logiciel de rédaction de procédure et de l'outil d’état-major.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 67 -->
 
 ### Dépenses d’immobilier : 161,70 M€ en AE et 173,79 M€ en CP
 
@@ -2271,7 +2209,6 @@ Au total, 26,60 M€ en AE et CP devraient être perçus au cours de l’exercic
 - participation des partenaires publics et privés au financement d’actions de formation et de lutte contre l’insécurité (5 M€ en AE et CP) ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - participation contractuelle au financement de divers travaux d’équipement (1 M€ en AE et CP) ;
 
@@ -2280,7 +2217,6 @@ Au total, 26,60 M€ en AE et CP devraient être perçus au cours de l’exercic
 - participation d’États membres au financement des vols communs organisés par la police nationale dans le cadre d'opérations de reconduite à la frontière d'une part, au fonctionnement des centres de coopération policière et douanes, d'autre part (0,1 M€ en AE et CP).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Police nationale Programme n° 176 69 -->
 
 ## OPÉRATEURS
 
@@ -2315,7 +2251,6 @@ Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p070-t150 pages=70 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2336,7 +2271,6 @@ Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour 
 Rappel du schéma d’emplois 2017 en ETP -5
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Police nationale Programme n° 176 71 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2379,7 +2313,6 @@ Les quatre orientations stratégiques de l’ENSP, telles que déclinées dans l
 L’École nationale supérieure de la police s’inscrit dans une démarche de valorisation et de diversification des formations et de mise en cohérence des parcours de formation et des  parcours professionnels : être bien formé pour mieux exercer son métier.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 OPÉRATEURS PLF 2017 -->
 
 L’accent sera mis notamment sur les formations qui permettent d’améliorer la mobilité professionnelle des cadres de la police nationale, d'accompagner les évolutions en matière de gestion des carrières, des profils et des compétences et sur l’extension du dispositif de formation au management.
 
@@ -2428,7 +2361,6 @@ L’ENSP assure depuis 2013 l’exploitation de deux sites de formation à Saint
 L’établissement poursuit la professionnalisation des achats. Le rattachement de l’opérateur à l’ensemble des contrats de fournitures et de prestations proposés par la DAE augmente chaque année le pourcentage de la dépense annuelle de fonctionnement réalisée dans le cadre d’un marché, permettant ainsi une maîtrise régulière des dépenses de soutien.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Police nationale Programme n° 176 73 -->
 
 Les objectifs d’économies seront maintenus en 2017. La maîtrise des dépenses de fonctionnement est également un objectif poursuivi par l'ENSP depuis plusieurs exercices. À cet égard, la part des crédits de fonctionnement consacrés aux actions de recherche et de formation devrait passer en 2017 à 28 %, le taux constaté en 2015 étant de 25 %.
 
@@ -2472,7 +2404,6 @@ Par ailleurs, l’ENSP poursuit le développement de ses recettes par une progre
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p074-t130 pages=74 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2516,7 +2447,6 @@ Les dépenses d'investissement augmentent au BI 2016 pour permettre la mise en �
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Police nationale Programme n° 176 75 -->
 
 <!-- tableau id=p075-t130 pages=75 -->
 - **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
@@ -2569,7 +2499,6 @@ Les dépenses d'investissement augmentent au BI 2016 pour permettre la mise en �
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 OPÉRATEURS PLF 2017 -->
 
 ### INPS - Institut national de police scientifique
 
@@ -2596,7 +2525,6 @@ Pour 2017, les priorités porteront sur l'adaptation aux évolutions réglementa
 - en toxicologie : un projet d’amendement au projet de loi de modernisation du système de santé désormais adopté consacre la mise en place d’un dispositif de prélèvement salivaire en lieu et place du prélèvement sanguin aux fins de constatation de l’infraction de conduite après usage de produits stupéfiants. Cette nouvelle méthode d’analyse, simplifiée, intensifiera le nombre de contrôles et donc les saisines vers les laboratoires de l’institut, probablement à partir du début 2017 après publicaiton du décret d’application. Un renforcement du parc analytique et des moyens humains s’imposera.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Police nationale Programme n° 176 77 -->
 
 Par ailleurs, l’institut prévoit :
 
@@ -2630,7 +2558,6 @@ L’INPS s’est doté d’un schéma pluriannuel de stratégie immobilière (SP
 8 135 K€ étaient prévu en loi de finances initiale 2016 sur programme 176 « Police nationale ». La subvention a été relevée à 8 835 K€ en gestion.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 OPÉRATEURS PLF 2017 -->
 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
@@ -2671,7 +2598,6 @@ La part des investissements est à la hauteur de la capacité d'autofinancement.
 Les montants inscrits sur les lignes "Autres décaissements sur comptes de tiers" et "Autres encaissements sur comptes de tiers" sont relatifs d'une part aux décaissements de TVA sur les prestations facturées au ministère de la justice en contrepartie des analyses demandées par les magistrats et d'autre part aux encaissements de TVA sur les remboursements correspondants effectués par cette administration.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Police nationale Programme n° 176 79 -->
 
 <!-- tableau id=p079-t130 pages=79 -->
 - **Titre** : Autorisations budgétaires (en milliers d’euros)
@@ -2721,7 +2647,6 @@ Les montants inscrits sur les lignes "Autres décaissements sur comptes de tiers
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p080-t148 pages=80 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2740,7 +2665,6 @@ Les montants inscrits sur les lignes "Autres décaissements sur comptes de tiers
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 81 -->
-<!-- entete-page: PROGRAMME 152 -->
 
 # Gendarmerie nationale
 
@@ -2758,7 +2682,6 @@ Les montants inscrits sur les lignes "Autres décaissements sur comptes de tiers
 <!-- /sommaire -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2783,7 +2706,6 @@ Les attaques terroristes des années 2015 et 2016, et les menaces sont caractér
 En termes d'emploi, le schéma national d'intervention des forces de sécurité (SNI), présenté le 19 avril 2016 par le ministre de l’intérieur, implique qu’en cas d’urgence absolue, l’immédiateté prime sur le concept de zone de compétence territoriale. Ainsi pour la gendarmerie, le SNI ne vise pas seulement les forces spécialisées mais tous les niveaux  de l'intervention avec la mise en place d'un système cohérent couvrant l'ensemble du spectre. En 2017, la gendarmerie pourra ainsi bénéficier d’un maillage territorial de plus de 3 200 brigades en tant qu’unités primo-engagées sur les événements et comme capteurs de signaux faibles en matière de radicalisation. Concernant les unités primo-intervenantes, la mise en œuvre de 50 PSIG Sabre supplémentaires (pour atteindre l’objectif final de 150 PSIG Sabre en 2018) sera poursuivie. Enfin, sur le haut du spectre, la gendarmerie disposera désormais de 6 antennes GIGN en métropole ainsi que d’une antenne GIGN dans chaque collectivité d'outre-mer hors Saint-Pierre-et-Miquelon.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Gendarmerie nationale Programme n° 152 83 -->
 
 La posture opérationnelle de protection du territoire national et de ses frontières, initiée en 2016 par la manœuvre de contrôle des flux sera renforcée en 2017. Les 22 EGM augmentés d’un 5 ème peloton, ainsi que l’EGM créé à Rosny-sous-Bois, se verront totalement équipés de tous les matériels opérationnels nécessaires.
 
@@ -2810,7 +2732,6 @@ La lutte soutenue contre la délinquance routière sera poursuivie et bénéfici
 L'action dans les territoires ultramarins, où la gendarmerie a en charge la protection de 70 % de la population, fait également l'objet d'une attention particulière pour prendre en compte les fortes spécificités des phénomènes de délinquance auxquels ils sont confrontés. Outre des renforts ciblés, mis en place pour y répondre, un important dispositif de gendarmerie mobile est adapté en permanence au sein des commandements outre-mer les plus sollicités.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 Recouvrant une grande diversité de territoires et de situations, les chiffres globaux de l'outre-mer voient toutefois des signes d'amélioration au premier semestre 2016 : les violences physiques crapuleuses sont en retrait de 8,9 %, permettant de limiter la hausse des atteintes volontaires à l'intégrité physique à +0,3 %. Les atteintes aux biens sont en recul de 1,4 % dont en particulier les cambriolages qui diminuent de 4,8 %.
 
@@ -2835,7 +2756,6 @@ Les conséquences des mouvements démographiques sur le développement des zones
 La gendarmerie poursuit sa modernisation interne pour améliorer son fonctionnement et tirer le meilleur parti des innovations technologiques. L'exercice de simplification, engagé en 2013 dans le cadre de la « feuille de route », destiné à recentrer le gendarme sur son objectif principal de production de sécurité en éliminant les travaux inutiles et les missions qui ne lui reviennent pas, sera poursuivi avec la même constance en 2017. Ainsi, depuis trois ans, 369 mesures concrètes, issues, pour nombre d'entre elles, de propositions émanant des unités, ont été mises en œuvre selon trois axes : renforcer l'action opérationnelle et la production de sécurité (axe 1), alléger l'administration et le fonctionnement (axe 2), et valoriser les personnels et les compétences (axe 3).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Gendarmerie nationale Programme n° 152 85 -->
 
 Dans le prolongement de cette démarche, un effort particulier a été porté en 2016 sur les brigades territoriales. Utilisant le même processus que la feuille de route, plusieurs mesures spécifiques ont été adoptées en juin pour replacer les unités territoriales au cœur de l'action de la gendarmerie.
 
@@ -2872,7 +2792,6 @@ Enfin, la modernisation des méthodes de travail sera amplifiée par le recours 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2905,7 +2824,6 @@ L’indicateur 1.1 mesure le nombre de victimes et de faits en matière d’AVIP
 L’indicateur 1.2 mesure la variation du niveau de délinquance en matière d’AAB enregistrées par la gendarmerie. Elles concernent tous les faits de vols avec ou sans violences (tels les vols à main armée, les cambriolages, les vols simples et les vols liés à l’automobile), les destructions et les dégradations. Il permet de mesurer l'action de la gendarmerie dans la lutte contre la délinquance d'appropriation.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 87 -->
 
 ### INDICATEUR 1.1 Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie
 
@@ -2951,7 +2869,6 @@ Afin d’orienter à la baisse les faits constatés en matière de violences phy
 - la démarche de réponse systématique pour chaque violence intrafamiliale déclarée.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 1.2 Evolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone gendarmerie
 
@@ -3007,7 +2924,6 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages, la
 - concourt à la lutte contre la réitération des infractions par l’amélioration du suivi des détenus libérés et la mise à exécution rapide des extraits de jugement.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 89 -->
 
 ### OBJECTIF N° 2
 
@@ -3036,7 +2952,6 @@ L’indicateur 2.5 « taux d’engagement des effectifs sur le terrain » mesure
 L’indicateur 2.6 « délai moyen d’intervention de nuit » mesure le délai moyen d’intervention nocturne des patrouilles de gendarmerie après un engagement par le centre opérationnel et de renseignement de la gendarmerie (CORG). Il témoigne de la qualité du service rendu aux usagers et révèle l’efficacité de la permanence opérationnelle de la gendarmerie, ainsi que la pertinence de son maillage territorial sur une zone très étendue.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 2.1 Taux d'élucidation ciblés
 
@@ -3091,7 +3006,6 @@ Précisions méthodologiques
 Périmètre National (métropole, outre-mer, gendarmeries spécialisées).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 91 -->
 
 Cet indicateur est issu de la fusion de deux indicateurs existants : « 2.2 Lutte contre les filières » et « 2.3 Bilan des avoirs criminels saisis ».
 
@@ -3144,7 +3058,6 @@ Périmètre National (métropole, outre-mer, gendarmeries spécialisées).
 Mode de calcul Sous-indicateur 2.31 = nombre annuel de cambriolages constatés pour lesquels au moins un transport a été réalisé aux fins d’investigations de police technique et scientifique (PTS) rapporté au nombre annuel de cambriolages constatés. Sous-indicateur 2.32 = nombre annuel de prélèvements biologiques réalisés sur des mis en cause rapporté au nombre annuel de personnes mises en cause dans le cadre des infractions relevant de l’article 706-55 du code de procédure pénale. Sous-indicateur 2.33 = nombre annuel de relevés décadactylaires réalisés sur des mis en cause hors délits routiers au regard du nombre de personnes mises en cause dans le cadre de crimes et délits non routiers.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Source des données Pôle judiciaire de la gendarmerie nationale (PJGN)
 
@@ -3196,7 +3109,6 @@ Afin d’orienter à la baisse le taux des missions périphériques, la gendarme
 - alléger l’administration et le fonctionnement de l’institution. Il s’agit à la fois de mesures internes à l’institution mais aussi de mesures externes qui nécessitent un travail conjoint avec d’autres partenaires.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 93 -->
 
 ### INDICATEUR 2.5 Taux d'engagement des effectifs sur le terrain
 
@@ -3251,7 +3163,6 @@ Source de données Direction générale de la gendarmerie nationale (DGGN), miss
 Les prévisions et la cible ont été déterminées en tenant compte des orientations et objectifs ministériels, des résultats obtenus en 2015 et des réalités opérationnelles. La cible pour 2017 est ajustée à « <14’ »pour la mettre en cohérence avec le bon résultat constaté depuis 2014.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Afin de maintenir un délai moyen d’intervention nocturne inférieur à 15 minutes, la gendarmerie nationale :
 
@@ -3294,7 +3205,6 @@ Précisions méthodologiques
 Périmètre Unités de gendarmerie mobile, agissant en métropole et outre-mer.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 95 -->
 
 Mode de calcul Evolution annuelle du volume horaire consacré par la gendarmerie mobile à la prévention de proximité au profit de la gendarmerie départementale, rapporté à l’évolution annuelle du volume horaire consacré à l’activité en mission par la gendarmerie mobile.
 
@@ -3339,7 +3249,6 @@ Précisions méthodologiques
 Périmètre La métropole et les 5 départements d’outre-mer (Guadeloupe, Guyane, Martinique, Mayotte, Réunion).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Mode de calcul Nombre annuel de tués dans le cadre d’accidents de la circulation routière constatés par les unités de gendarmerie.
 
@@ -3388,7 +3297,6 @@ Afin de maintenir cet indice à une valeur supérieure à 1, la gendarmerie nati
 - maintient un niveau élevé de dépistages de l’alcoolémie en ciblant les lieux et les périodes correspondant aux comportements à risques.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 97 -->
 
 ### INDICATEUR 4.3 Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants
 
@@ -3427,7 +3335,6 @@ Cet objectif vise à maintenir la capacité opérationnelle des unités en tiran
 Le parc immobilier de la gendarmerie constitue un élément essentiel de son modèle d’organisation. Il se distingue de celui des autres administrations par son importance (plus de 3 800 casernes), sa spécificité (environ 75 000 logements), la dualité de son régime juridique (domanial et locatif au sens large) et la dispersion des unités. En effet, la gendarmerie fonde son action sur un maillage territorial qui lui permet d'assurer la couverture du territoire en garantissant la continuité du service public de sécurité dans l'espace et dans le temps. Depuis 2015, la gendarmerie bénéficie d’un plan triennal de rénovation de l'immobilier afin de répondre aux situations les plus urgentes de sécurité et d'entretien du parc (70 millions d'euros par an). Dans le domaine des équipements, les dépenses incontournables liées à l’habillement, au maintien en condition opérationnelle des hélicoptères et des systèmes d’information et de communication, sont financées. L’optimisation de l’emploi des ressources est une nécessité. Elle repose sur la poursuite des actions visant à assurer l'efficience du soutien automobile, et l'optimisation du parc immobilier.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Dans cette perspective, trois indicateurs permettent d’apprécier la réalisation de cet objectif : L’indicateur 5.1 « taux de disponibilité des véhicules » permet d’évaluer la disponibilité opérationnelle du parc automobile . L’indicateur 5.2 « taux de vacance moyen des logements » et l’indicateur 5.3 « évolution du coût global des loyers hors caserne » permettent d’apprécier la capacité de la gendarmerie à optimiser et rationaliser la gestion de son parc de logements.
 
@@ -3484,7 +3391,6 @@ Mode de calcul Moyenne annuelle du nombre de logements vacants (logements non oc
 Source des données : Direction générale de la gendarmerie nationale (DGGN), direction des soutiens et des finances (DSF).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 99 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3529,7 +3435,6 @@ De manière exceptionnelle, lorsqu'il n'existe pas de logement en caserne vacant
 L’augmentation des effectifs et la montée en puissance des unités d’intervention de la gendarmerie ont entraîné la création de nouveaux besoins de concessions de logements pour nécessité absolue de service, à proximité de sièges ne disposant pas nécessairement de casernes. Ainsi, en décembre 2016, la gendarmerie devra disposer de 8 947 baux (+11 % par rapport à décembre 2015), avec une hausse de coût global limitée à 10 %. Sur l’année 2016, le lissage des besoins nouveaux conduit à une réalisation prévisionnelle de +4 %. En 2017, la poursuite du renforcement portera le besoin en baux à 10 380 (+2 316 en deux ans), soit +16 %, pour un coût global en hausse de +15 % en moyenne annuelle.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### OBJECTIF N° 6
 
@@ -3582,7 +3487,6 @@ Mode de calcul Volume horaire annuel d’activités consacrées à des missions 
 Source des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 101 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3621,7 +3525,6 @@ Les précisions et la cible ont été déterminées en tenant compte des résult
 Au regard de l’évolution géostratégique, il demeure difficile de fixer une cible pour les années à venir. Pour autant, le suivi des OPEX s’inscrit dans une stratégie du programme 152 à l’international et démontre la capacité de la gendarmerie à agir en tout temps et en tout lieu sur l’ensemble du spectre paix, crise, guerre.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3654,7 +3557,6 @@ Au regard de l’évolution géostratégique, il demeure difficile de fixer une 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 103 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3685,7 +3587,6 @@ Au regard de l’évolution géostratégique, il demeure difficile de fixer une 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p104-t237 pages=104 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3710,7 +3611,6 @@ Au regard de l’évolution géostratégique, il demeure difficile de fixer une 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 105 -->
 
 ### DÉPENSES FISCALES3
 
@@ -3735,7 +3635,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3775,7 +3674,6 @@ Les dépenses de titre 2 hors CAS Pensions s'élèvent à 46,5 M€ en 2017 pour
 Les dépenses de titre 2 hors CAS Pensions pour la mise en œuvre du plan de lutte contre l’immigration clandestine (PLIC) en 2017 s'élèvent à 0,57 M€ correspondant à l'extension en année pleine de 120 des 370 ETP créés en 2016.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 107 -->
 
 ### Sur le périmètre du Hors Titre 2 :
 
@@ -3828,7 +3726,6 @@ La dotation en AE sur les loyers a augmente de  131,2 M€ par rapport a la LFI 
 - 1,1 M€ : marchés de nettoyage et entretien ménager pour les sites sous responsabilité COMSOP.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -3878,7 +3775,6 @@ La dotation en AE sur les loyers a augmente de  131,2 M€ par rapport a la LFI 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 109 -->
 
 À compter de 2017, le décompte des effectifs du plafond d'emplois du programme 152 « Gendarmerie nationale » sera conforme aux règles de décompte des emplois publics. Par conséquent, la colonne « dont extension en année pleine des schémas d'emplois 2016 sur 2017 » se retrouve nulle pour la première année d'application de cette méthode de calcul des effectifs du plafond d'emplois.
 
@@ -3920,7 +3816,6 @@ Entre 2016 et 2017, le plafond d’emplois du programme 152 augmente de 402 ETPT
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p110-t148 pages=110 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -3980,7 +3875,6 @@ Dans la ligne « Autres » figurent les emplois :
 - d'apprentis : 313 ETPT.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 111 -->
 
 <!-- tableau id=p111-t136 pages=111 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -4024,7 +3918,6 @@ Le montant de la cotisation employeur au CAS Pensions est de 3 329,7 M€, dont 
 Le taux de la contribution employeur au fonds national d'aide au logement (FNAL) est de 0,5 %. La cotisation auprès de la Caisse nationale des allocations familiales (CNAF) représente 5,25 % de la solde brute hors primes et indemnités pour les personnels militaires en métropole, du traitement brut hors primes et indemnités pour les personnels civils en métropole et de la nouvelle bonification indiciaire (NBI).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p112-t140 pages=112 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4088,7 +3981,6 @@ La ligne « Autres » du « Rebasage de dépenses au profil atypique – hors GI
 - l'enveloppe consacrée à l'IJAT dans le cadre de la lutte contre le terrorisme et l'immigration irrégulière : 3,88 M€.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 113 -->
 
 La ligne « Autres » des « Autres variations des dépenses de personnel » (5,1 M€) correspond à :
 
@@ -4141,7 +4033,6 @@ Un montant de 0,6 M€ est budgété au titre de l’indemnité dite de garantie
 Les augmentations de la valeur du point d'indice de 0,6 % au 1er juillet 2016 et de 0,6 % au 1er février 2017, prévues par le décret n° 2016-670 du 25 mai 2016, représentent un coût de 28,67 M€ en 2017 (extension en année pleine de la revalorisation du 1er juillet 2016 et revalorisation du 1 er février 2017) et induisent également une revalorisation de la solde des volontaires pour un montant de 0,97 M€.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p114-t136 pages=114 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4177,7 +4068,6 @@ Les augmentations de la valeur du point d'indice de 0,6 % au 1er juillet 2016 et
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 115 -->
 
 Une enveloppe de 77,56 M€ hors CAS Pensions est prévue pour les mesures catégorielles statutaires et indemnitaires des effectifs du programme « Gendarmerie nationale » :
 
@@ -4228,7 +4118,6 @@ gendarmerie, ainsi que leurs ayants droit ;
 - de renforcer la maîtrise de la programmation et du pilotage des effectifs et de la masse salariale.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p116-t117 pages=116 -->
 | Année de lancement du projet | 2015 |
@@ -4293,7 +4182,6 @@ Le projet NEOGEND vise à doter les gendarmes des unités opérationnelles de so
 - moderniser et simplifier les processus de travail pour les gendarmes.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 117 -->
 
 <!-- tableau id=p117-t130 pages=117 -->
 | Année de lancement du projet | 2014 |
@@ -4347,7 +4235,6 @@ Partenaire : Centor 36 SNC
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p118-t125 pages=118 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Unité** : (en millions d’euros)
@@ -4407,7 +4294,6 @@ Partenaire : SAS Claude Decaen
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 119 -->
 
 <!-- tableau id=p119-t137 pages=119 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Unité** : (en millions d’euros)
@@ -4459,7 +4345,6 @@ Date de signature des documents contractuels : 24 mars 2010.
 Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Coût total de l’opération sur la durée du contrat : 59 M€ courants.
 
@@ -4512,7 +4397,6 @@ Modification du contrat : le contrat n’a pas été modifié depuis sa signatur
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 121 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4560,7 +4444,6 @@ Les 788,6 M€ en AE non couvertes par des paiements au 31/12/2016 concernent :
 - AOT Châteauroux 34,1 M€ - AOT Laval 30,8 M€ - AOT Caen 60,1 M€ - AOT Mulhouse 18,7 M€ - AOT Sathonay 186,7 M€ - AOT La Valette du var 46,1 M€ - les moyens lourds de projection et d’intervention (17,9 M€).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Fin 2017, 363,3 M€ en AE ouvertes en 2017 ne seront pas couvertes par des CP :
 
@@ -4577,7 +4460,6 @@ Fin 2017, 363,3 M€ en AE ouvertes en 2017 ne seront pas couvertes par des CP :
 - les moyens lourds de projection et d’intervention (15,3 M€).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 123 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4628,7 +4510,6 @@ ACTION N° 04 28,9 %
 L’action 04 comprend l’ensemble des fonctions de commandement et de soutien dont la finalité est de contribuer à la réalisation des autres actions du programme. Elle a pour objet de renforcer l’efficacité d’une institution dont la performance repose pour l’essentiel sur une ressource humaine à statut militaire, en optimisant la gestion des ressources financières qui y sont consacrées (le titre 2 représente plus de 80 % de son budget) et des moyens opérationnels alloués.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p124-t156 pages=124 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4673,7 +4554,6 @@ Une réduction du nombre de changements de résidence et une optimisation des du
 Cette dépense concerne le personnel de la gendarmerie mobile mis à disposition d’une autorité civile et employé hors de sa commune d’implantation pour une durée supérieure à 12 heures. La dépense prévue en 2017 est en augmentation de 4,2 M€ en AE et en CP par rapport à la LFI 2016. Cette hausse résulte de l’augmentation des effectifs de la gendarmerie mobile en 2016 et de l’intensification de l’emploi de  ces unités dans les missions de sécurité publique, de maintien de l’ordre, de lutte contre l’immigration clandestine et de lutte antiterroriste. Cette situation devrait se poursuivre tout au long de l’année 2017.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 125 -->
 
 ### Alimentation des autres forces (39,50 M€ en AE et en CP)
 
@@ -4722,7 +4602,6 @@ Ces crédits seront consacrés à l’achat d’armements au titre du pacte de s
 Par rapport à la LFI 2016, ces crédits sont d’un montant similaire en AE et supérieurs de 1 M€ en CP. Ils seront consacrés au financement des besoins liés à l’instruction (pour 6,7 M€) et aux activités opérationnelles (pour 1,3 M€). En particulier, ces dotations permettront de reconstituer la ressource en munitions de maintien de l’ordre et de préserver celle des munitions utilisées pour les moyens de force intermédiaires (pistolets à impulsion électrique, balles de défense).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Dépenses d’habillement et de moyens de protection individuelle (58,86 M€ en AE et 58,82 M€ en CP)
 
@@ -4769,7 +4648,6 @@ Cette dotation concerne :
 Ces crédits permettront de financer le reste à payer des AE engagées avant 2017 sur ce poste de dépenses.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 127 -->
 
 ### Informatique individuelle (4,11 M€ en AE et 5,96 M€ en CP)
 
@@ -4818,7 +4696,6 @@ Ce budget évolue à la baisse en AE pour 1,5 M€  et à la hausse en CP pour 1
 Ces crédits couvriront les dépenses de consommation en carburéacteur, appréciées sur la base de 18 900 heures de vol.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Maintien en condition opérationnelle aéronautique (21,50 M€ en AE et 21,44 M€ en CP)
 
@@ -4857,7 +4734,6 @@ Ce budget, dont 63 M€ en AE au titre du plan d’urgence, sera consacré à la
 Ce budget sera consacré à la couverture de la maintenance immobilière des AOT de la gendarmerie.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 129 -->
 
 ### MOYENS LOURDS DE PROJECTION ET D’INTERVENTION (1,42 M€ en AE et 1,82 M€ en CP)
 
@@ -4886,7 +4762,6 @@ En titre 2, le montant des attributions de produits est estimé à 86,93 M€. L
 - la rémunération des prestations fournies par la direction générale de la gendarmerie nationale outre-mer et à l'étranger (0,5 M€).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 05 1,5 %
 
@@ -4900,7 +4775,6 @@ ACTION N° 05 1,5 %
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PROGRAMME 207 -->
 
 # Sécurité et éducation routières
 
@@ -4918,7 +4792,6 @@ ACTION N° 05 1,5 %
 <!-- /sommaire -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Sécurité et éducation routières Programme n° 207 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4943,7 +4816,6 @@ Ce plan d’actions confirme l’objectif de réduire à moins de 2 000, le nomb
 Les mesures arrêtées soulignent la détermination des pouvoirs publics à lutter sans relâche contre la violence routière, tout en affirmant une approche nouvelle du déplacement routier qui doit tenir compte des nouvelles technologies mais aussi répondre aux aspirations légitimes des Français en matière d’acceptabilité des contraintes et d’égalité devant la règle.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Sécurité et éducation routières Programme n° 207 133 -->
 
 Dans ce contexte, les forces de police et de gendarmerie, notamment par le biais de leurs services spécialisés, restent particulièrement mobilisées sur la politique de contrôle des usagers de la route.
 
@@ -4979,7 +4851,6 @@ Le programme 207 est structuré en trois actions :
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5010,7 +4881,6 @@ Précisions méthodologiques
 Source des données : Observatoire national interministériel de sécurité routière (ONISR). Mode de calcul : Tout accident corporel de la circulation routière doit faire l’objet d’un bulletin d’analyse d’accident corporel de la circulation (BAAC), rempli par le service de police ou de gendarmerie compétent géographiquement. Les BAAC, centralisés par les services de la police et de la gendarmerie nationales, sont ensuite envoyés à l’ONISR pour de nouveaux contrôles « qualité » s’ajoutant à ceux déjà intégrés aux logiciels de saisie utilisés par les forces de l’ordre. Les départements d’outre-mer correspondent à la Guadeloupe, la Guyane, la Martinique, Mayotte et la Réunion. Les conducteurs novices désignent ici les conducteurs dont l’ancienneté du permis de conduire est inférieure à deux ans. L’indicateur « Nombre de tués parmi les jeunes conducteurs ayant moins de deux ans de permis » étant nouveau, aucune prévision n’avait été réalisée dans le cadre du PAP 2016.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 135 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5062,7 +4932,6 @@ Les indicateurs retenus sont :
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Précisions méthodologiques
 
@@ -5085,7 +4954,6 @@ Ces mesures ont permis de réduire considérablement le délai d’attente moyen
 Outre la réduction des délais, ces mesures ont également permis d’augmenter le nombre de permis délivrés. Cependant, la mobilisation d’un effectif plus important d’IPCSR a généré, dans un premier temps, une hausse des dépenses de fonctionnement (formation et fonctionnement courant). Dès lors, le coût moyen du permis a connu une légère hausse en 2015 et 2016 (62 €), mais il devrait retrouver le niveau des années antérieures (environ 60 €), dès 2017.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 137 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5114,7 +4982,6 @@ Outre la réduction des délais, ces mesures ont également permis d’augmenter
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5141,7 +5008,6 @@ Outre la réduction des délais, ces mesures ont également permis d’augmenter
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 139 -->
 
 <!-- tableau id=p139-t237 pages=139 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5164,7 +5030,6 @@ Outre la réduction des délais, ces mesures ont également permis d’augmenter
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5194,7 +5059,6 @@ Outre la réduction des délais, ces mesures ont également permis d’augmenter
 Dans le cadre du PLF 2017, un transfert d’un montant de 14 573 € est opéré depuis le programme 207 vers le programme 216 « Conduite et pilotage des politiques de l’intérieur ». Cette mesure concerne le financement des prestations de maintenance en condition opérationnelle des systèmes d’information relatif à la sûreté des sites.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 141 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5230,7 +5094,6 @@ Totaux 39 125 452 7 164 006 0 0
 Les restes à payer que devrait présenter la comptabilité du programme 207 fin 2016 seront intégralement réglés en 2017. Ils concernent principalement des dépenses de communication, d’études, d’investissements des centres d’examen des permis de conduire et de fonctionnement des cellules d’éducation routière.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5275,7 +5138,6 @@ La politique de sécurité routière requiert :
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 143 -->
 
 ### 1) Fonctionnement courant du programme (0,66 M€ en AE et en CP)
 
@@ -5316,7 +5178,6 @@ La DSCR confie à des partenaires publics et privés la conduite d’études per
 Des études liées à la sécurité routière sont également confiées au réseau scientifique et technique du MEEM qui en assure le pilotage. Le CEREMA et le centre de prestations d’ingénierie informatiques sont ainsi sollicités dans ce cadre. Pour mener à bien ces études, les services peuvent être amenés à faire l’acquisition de matériels et à externaliser des prestations, notamment dans le cadre des travaux de transfert du système d’information de la DSCR vers celui du ministère de l’intérieur.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 02 38,7 %
 
@@ -5356,7 +5217,6 @@ Ces crédits sont consacrés à la communication grand public, à l’animation 
 Les dépenses pour la communication en direction du grand public se répartissent comme suit : Campagnes nationales de mobilisation (5,79 M€ en AE et en CP) La communication en direction du grand public de la sécurité routière s’appuie sur des campagnes de communication nationales. Les thèmes de campagne et les publics visés sont définis au regard des facteurs de l’accidentologie analysée par l’ONISR. Le coût moyen d’une campagne se répartit entre, d’une part, la conception des supports (1/3), et d’autre part, l’achat d’espace (2/3). Le coût de conception des supports varie en fonction du média visé. Ces supports peuvent être, dans certains cas, réutilisés d’une année sur l’autre afin de réduire le coût de la campagne. Les actions de communication digitales (sites internet, réseaux sociaux et applications mobiles) sont également développées, notamment pour communiquer auprès des publics jeunes.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 145 -->
 
 Manifestations et salons (0,71 M€ en AE et en CP) La DSCR participe annuellement à une vingtaine de salons et manifestations afin de toucher directement les citoyens en plus grand nombre (ex : Festival « Solidays », Salon des maires et des collectivités territoriales, Mondial de l’auto…). Évaluations et enquêtes (0,34 M€ en AE et en CP) Les campagnes menées font l’objet d’une évaluation préalable ainsi que d’enquêtes afin de connaître leur impact sur les citoyens et de tirer des enseignements pour les campagnes à venir. Des études d’opinion, sous forme de baromètres réguliers ou d’enquêtes ponctuelles, sont également conduites, afin de connaître l’état de l’opinion sur les sujets de la sécurité routière.
 
@@ -5379,7 +5239,6 @@ Par ailleurs, dans le cadre des PDASR, l'État peut contribuer au financement de
 - d’autres collectivités (subventions aux associations dans le cadre des opérations « Label Vie » pour les jeunes, subventions versées pour diverses opérations menées conjointement avec d’autres administrations et établissements publics, subventions aux associations nationales et locales de sécurité routière). Un fonds de concours destiné à recueillir des participations diverses à la sécurité et à la circulation routières en métropole et en outre-mer a été créé en 2009. Il permet à des collectivités territoriales de participer au financement des actions mises en œuvre dans le cadre des PDASR. En 2017, il est prévu de rattacher ainsi 100 000 €. Organisation déconcentrée de manifestations nationales (0,06 M€ en AE et en CP) La DSCR délègue tous les ans des crédits aux préfectures de la Charente-Maritime et du Cher pour assurer la présence de la sécurité routière aux festivals des Francofolies de la Rochelle et du Printemps de Bourges. De nombreux autres festivals sollicitent régulièrement la délégation ou les acteurs départementaux afin de bénéficier des mêmes dispositions.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Financement d’actions de sécurité routière dans les collectivités d’outre-mer (0,04 M€ en AE et en CP) Ces crédits couvrent l’organisation d’actions de sécurité routière inscrites dans des plans analogues aux PDASR mais dont la gestion relève d’un budget opérationnel de programme national. En 2016, le territoire des Iles de Wallis et Futuna a été éligible pour la première fois à ces crédits à hauteur de 8 500 €. Politique locale en maîtrise d’ouvrage centrale (0,07 M€ en AE et en CP) Cette dotation finance des actions destinées aux services déconcentrés mais pilotées au niveau national par la DSCR, comme la formation des acteurs locaux pilotée par le point d’appui national de gestion des outils de formation (PANGOF).
 
@@ -5422,7 +5281,6 @@ Cette action a pour objet la mise en œuvre d’une formation continue à la sé
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 147 -->
 
 Ces crédits se décomposent en moyens consacrés :
 
@@ -5453,7 +5311,6 @@ Organisation des examens BEPECASER (0,45 M€ en AE et en CP) Ces crédits couvr
 Formation initiale des personnels des services déconcentrés (1 M€ en AE et en CP) Ce budget permet de couvrir le coût de la formation initiale des inspecteurs du permis de conduire et de la sécurité routière (IPCSR) et des délégués du permis de conduire et de la sécurité routière (DPCSR) nouvellement recrutés. Cette formation initiale post-concours est dispensée aux IPCSR et DPCSR dans le cadre de conventions signées avec l’Institut national de sécurité routière et de recherches (INSERR), groupement d’intérêt public.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Formation continue des personnels des services déconcentrés (0,59 M€ en AE et en CP) La formation du personnel de l’éducation routière (IPCSR et DPCSR) est régie par la directive 2006/126/CE du Parlement européen et du Conseil du 20 décembre 2006 relative au permis de conduire, qui impose un nombre minimum de jours de formation pour permettre le maintien et le développement des compétences professionnelles. Animation et fonctionnement du réseau « éducation routière » (1,8 M€ en AE et en CP) Géré au niveau central, ce poste regroupe les dépenses récurrentes liées à l’activité des services (ex : application informatique métier), ainsi que celles destinées à la mise en œuvre de l’évolution des épreuves du permis de conduire imposée par la troisième directive européenne. Ces crédits doivent permettre de couvrir principalement les dépenses suivantes :
 
@@ -5487,7 +5344,6 @@ La budgétisation du dispositif a été établie en tenant compte de la mise en 
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 149 -->
 
 Les hypothèses retenues pour calculer le coût prévisionnel pour l’État sont les suivantes :
 
@@ -5504,7 +5360,6 @@ Les hypothèses retenues pour calculer le coût prévisionnel pour l’État son
 Toutes les dépenses relatives au « permis de conduire à un euro » relèvent du titre 6.
 
 <!-- p. 151 -->
-<!-- entete-page: PROGRAMME 161 -->
 
 # Sécurité civile
 
@@ -5522,7 +5377,6 @@ Toutes les dépenses relatives au « permis de conduire à un euro » relèvent 
 <!-- /sommaire -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité civile Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5545,7 +5399,6 @@ Parmi les autres objectifs assignés à la DGSCGC, on peut souligner :
 \3. le renforcement de son rôle d’animation des acteurs, en particulier associatifs , qui concourent à la sécurité civile ainsi qu’à divers dispositifs d’engagement citoyen au service de la sécurité civile (service civique, réserve nationale,…). Les actions conduites en 2016 dans les domaines de la sensibilisation du public aux gestes qui sauvent et de la formation au secourisme seront poursuivies en 2017.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Programme n° 161 Sécurité civile 153 -->
 
 Plusieurs grands projets relevant des politiques d’anticipation, de préparation et de gestion des crises seront poursuivis en 2017, tels que le développement de la formation en matière de gestion de crises nucléaires (notamment avec la montée en puissance du centre national civil et militaire de formation et d’entraînement aux événements NRBC-E, service à compétence nationale créé en 2014) ou la poursuite de l’équipement des départements en système d’alerte et d’information de la population (SAIP), en remplacement de l’actuel réseau national d’alerte (RNA). L’effort sera particulièrement marqué en 2016 et 2017 pour l’arc méditerranéen, afin de répondre aux nouveaux enjeux technologiques, le volet téléphonie mobile faisant partie intégrante de ce projet.
 
@@ -5566,7 +5419,6 @@ Enfin, la modernisation des matériels majeurs, notamment l’équipement des av
 S’agissant des sapeurs-pompiers professionnels, la refonte des cadres d’emploi de catégorie B et C intervenue en 2012 a fait l’objet d’ajustements réglementaires par l’intermédiaire de la publication des textes relatifs à la clause de revoyure. S’agissant des services de santé et de secours médical, le travail sur les cadres d’emploi des infirmiers, des cadres de santé et des médecins et pharmaciens de sapeurs-pompiers professionnels est en phase d’achèvement. Enfin, la réforme des emplois supérieurs de direction permettra de mieux valoriser les fonctions exercées par les officiers supérieurs de sapeurs-pompiers : fonctions de commandement opérationnel, fonctions de gestion d’un établissement public, fonctions de conseil technique aux pouvoirs publics. Il s’agira de lever les freins statutaires à l’exercice de certaines responsabilités, en encourageant et organisant les mobilités entre services départementaux d’incendie et de secours (SDIS) vers l’État et les collectivités.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité civile Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 S’agissant des sapeurs-pompiers volontaires, la DGSCGC a poursuivi la déclinaison des 25 mesures du plan national d’actions pour le volontariat. Elle s’attache à accompagner les SDIS dans la déclinaison territoriale de cette dynamique afin de pérenniser et développer le modèle français de secours, dont les sapeurs-pompiers volontaires constituent une force majeure, notamment au regard du maillage territorial. Cet axe de travail suppose la mobilisation de tous les acteurs publics : État, collectivités, sapeurs-pompiers. Cette mobilisation porte ses fruits : pour la première fois depuis une dizaine d’années, le nombre de sapeurs-pompiers volontaires a augmenté en 2014 (193 756 volontaires en 2014, soit 1 442 de plus qu’en 2013) et s’est stabilisé en 2015. Les efforts de mobilisation se sont poursuivis en 2016 et seront maintenus en 2017.
 
@@ -5585,7 +5437,6 @@ Enfin, l’année 2017 sera marquée par la mise en œuvre, à partir du 1 er oc
 Cette réorganisation vise à renforcer la capacité prospective et stratégique de la DGSCGC, lui permettant de fonctionner comme un état-major au bénéfice des unités de terrain, en leur apportant une vision stratégique d’anticipation.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Programme n° 161 Sécurité civile 155 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5610,7 +5461,6 @@ Cette réorganisation vise à renforcer la capacité prospective et stratégique
 ### INDICATEUR 4.1 Taux d'adhésion des SDIS à l'infrastructure complémentaire Acropole-Antarès
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5652,7 +5502,6 @@ Pourcentage des incendies ne dépassant pas 5 hectares :
 - Dénominateur : nombre d’incendies recensés en été dans les départements méditerranéens.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 157 -->
 
 Les départements méditerranéens sont :
 
@@ -5699,7 +5548,6 @@ Numérateur : Nombre d’hélicoptères disponibles en base sur l’année.
 Dénominateur : Nombre d’appareils en base sur l’année.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5740,7 +5588,6 @@ L’objectif n° 3 porte sur l’action 12 relative à la neutralisation des eng
 - dans le cadre de la lutte contre le terrorisme, le service de déminage intervient pour neutraliser les objets suspects et les engins explosifs improvisés, participe à la sécurisation des voyages officiels et des grands rassemblements et dispense des actions de sensibilisation aux services spécialisés du ministère de l’intérieur et des douanes.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 159 -->
 
 L’intensité de la menace terroriste et le niveau d’expertise acquis par le service le conduisent à être de plus en plus sollicité au niveau international.
 
@@ -5791,7 +5638,6 @@ Pour diverses raisons, les objectifs prévus pour l’année 2016 ont dû être 
 Néanmoins, l’objectif d’une réduction de 10 % du stock de munitions est maintenu pour l’année 2017. En effet, le plan « Déminage 2020 », qui prévoit la modernisation de l’organisation et du fonctionnement du déminage, tout en apportant une réponse adaptée aux défis de la lutte anti-terroriste, conduit à revoir dès l’année 2016 l’implantation de certains centres de déminage (fermeture du centre de Toulon et du site de Bâle-Mulhouse au 1 er septembre 2016, et d’Amiens en février 2017). En créant des centres régionaux plus importants dans les grandes agglomérations, les missions relatives aux engins explosifs improvisés (EEI) seront réalisées dans de meilleures conditions et permettront aux centres d’assurer parallèlement leurs missions de collecte et de neutralisation des munitions historiques.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 3.2 Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD)
 
@@ -5843,7 +5689,6 @@ Cet objectif vise à promouvoir l’orientation prioritaire de la sécurité civ
 La loi de modernisation de la sécurité civile de 2004 a engagé la mutualisation des réseaux de communication de tous les services publics qui concourent aux missions de sécurité civile. Ainsi, le projet ANTARES permet d’accroître la confidentialité, l’efficacité et la coordination des communications opérationnelles de l’ensemble des services publics concourant aux missions de secours, en substituant progressivement aux réseaux analogiques départementaux une infrastructure nationale moderne et mutualisée.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 161 -->
 
 L’indicateur 4.1 mesure la progression de l’adhésion des SDIS au réseau numérique.
 
@@ -5870,7 +5715,6 @@ Dénominateur : nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, Moyens natio
 La réalisation des compléments de couverture nécessaires à l’achèvement du programme est indispensable pour permettre le raccordement de tous les SDIS à ANTARES. Or, les retards de réalisation enregistrés, d’une part, au niveau du prestataire, et d’autre part, les changements intervenus au niveau de la maîtrise d’œuvre, conduisent à décaler en 2019 l’achèvement du programme, initialement prévu en 2017.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5901,7 +5745,6 @@ La réalisation des compléments de couverture nécessaires à l’achèvement d
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 163 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5930,7 +5773,6 @@ La réalisation des compléments de couverture nécessaires à l’achèvement d
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p164-t237 pages=164 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5957,7 +5799,6 @@ La réalisation des compléments de couverture nécessaires à l’achèvement d
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 165 -->
 
 ### DÉPENSES FISCALES5
 
@@ -5981,7 +5822,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p166-t147 pages=166 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -5994,7 +5834,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 167 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6039,7 +5878,6 @@ Le programme 161 « Sécurité civile » est marqué par trois transferts HT2 so
 - un transfert sortant de 32 355 € en AE et en CP au titre du financement de prestations de maintien en condition opérationnel des systèmes d'information de sûreté des sites au profit du programme 216 « Conduite et pilotage des politiques de l'intérieur » ;
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - un transfert sortant de 4 610 € en AE et en CP au titre de la mutualisation des fonctions supports du site de Garance au profit du programme 216 « Conduite et pilotages des politiques de l'intérieur ».
 
@@ -6091,7 +5929,6 @@ Par ailleurs, le périmètre du programme a été modifié par les 3 transferts 
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 169 -->
 
 Le schéma d’emplois du programme s’établit à + 20 ETP correspondant aux recrutements autorisés pour l’année 2017 dans le cadre du pacte de sécurité. Les hypothèses d’entrées et de sorties détaillées ci-dessous s’entendent en ETP hors transferts.
 
@@ -6142,7 +5979,6 @@ La répartition par catégorie d’emplois au sein de chaque action est la suiva
 - l’action 12 « Préparation et interventions spécialisées des moyens nationaux » comprend 2 218 ETPT, dont 46 personnels administratifs, 394 personnels techniques, 1 322 personnels militaires, 87 ouvriers d’État, 87 personnels de la catégorie « Hauts fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale et 282 personnels du corps d’encadrement et d’application de la police nationale ;
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - l’action 13 « Soutien aux acteurs de la sécurité civile » comprend 39 ETPT, dont 31 personnels administratifs, 6 personnels techniques, 1 ouvrier d’État et 1 personnel de la catégorie « Hauts fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale ;
 
@@ -6214,7 +6050,6 @@ Le montant de la cotisation employeur au fonds national d’aide au logement (FN
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 171 -->
 
 La ligne « Autres » du socle d’exécution 2016 retraitée (-3,6 M€) comprend :
 
@@ -6259,7 +6094,6 @@ La ligne « Autres » du rebasage des dépenses au profil atypique (4,2 M€) co
 - l’indemnisation de jours de RTT des personnels du groupement d’hélicoptères de la sécurité civile (0,1 M€) ;
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - le paiement de la réduction d’ancienneté minimale des pilotes d’hélicoptère pour le passage du niveau 1 à 2 des primes de vol (0,09 M€) ;
 
@@ -6310,7 +6144,6 @@ Un montant de 100 215 € est prévu au titre des mesures bas salaires.
 Les augmentations de la valeur du point d’indice de 0,6 % au 1er juillet 2016 et de 0,6 % au 1er février 2017 prévues par le décret n° 2016-670 du 25 mai 2016, représentent un coût de 0,7 M€ en 2017.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 173 -->
 
 <!-- tableau id=p173-t136 pages=173-174 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -6333,7 +6166,6 @@ Les augmentations de la valeur du point d’indice de 0,6 % au 1er juillet 2016 
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Une enveloppe catégorielle de 2 229 696 € hors CAS est prévue pour les personnels affectés sur le programme au titre des mesures statutaires et indemnitaires en 2017.
 
@@ -6352,7 +6184,6 @@ Pour 2017, l’enveloppe catégorielle pour les personnels militaires affectés 
 Par ailleurs, une enveloppe de 668 717 € (dont 213 729 € de mesures statutaires et 454 988 € de mesures indemnitaires) est inscrite au titre du volet ressources humaines de la restructuration des moyens aériens de la sécurité civile. En effet, le déménagement de la base d’avions prévu en 2017 s’accompagne d’une refonte importante de l’organisation des moyens aériens (restructuration du temps de travail principalement). L’enveloppe catégorielle présentée ci-dessus permet de financer ces mesures.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 175 -->
 
 Enfin, le montant des mesures résultant de la mise en œuvre du protocole parcours professionnel, carrières et rémunérations (PPCR) s’élève à 721 506 € répartis comme suit :
 
@@ -6397,7 +6228,6 @@ La commande publique relative au programme ANTARES s’appuie sur deux marchés 
 À ce stade, le programme est entré dans sa phase de généralisation à l’ensemble du territoire. Fin 2012, les collectivités territoriales ont équipé 70 % des SDIS de terminaux ANTARES et, en 2013, le taux de migration a été de 79 %, conformément au plan de montée en charge du dispositif. Fin 2014, le taux d’adhésion s’est élevé à 81,9 %, soit un taux légèrement supérieur à la prévision de 81,5 %. Pour 2015, le taux d’adhésion est de 83,5 %, et pour 2016, le taux attendu est estimé à 86 %, soit à un niveau légèrement inférieur aux prévisions, notamment du fait d’un ralentissement du rythme de réalisation des compléments de couverture nécessaires à l’achèvement du programme et conditionnant le raccordement de tous les SDIS à l’infrastructure
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 À compter de 2015, la modernisation de l’infrastructure nationale partageable des transmissions (INPT), dont le programme ANTARES constitue le volet « Sécurité civile », a été engagée et va mobiliser plus de 150 M€ sur 6 ans. La participation du programme 161 s’élève à 37 M€. Ce chantier est conduit en convergence avec les compléments et optimisations du service ANTARES dont les étapes majeures seront achevées en 2018-2019. Ces investissements permettront d’améliorer les capacités et la résilience du réseau actuel mais également de prolonger sa durée de vie jusque vers 2030, ce qui permettra à tous les utilisateurs de prolonger la durée de l’amortissement des équipements et des formations tout en limitant et retardant le besoin d’un nouvel investissement conséquent.
 
@@ -6442,7 +6272,6 @@ Conformément aux objectifs fixés par le Livre blanc de 2008 sur la défense et
 Ce projet s’appuie sur l’infrastructure nationale partageable des transmissions (INPT, réseau ANTARES) et a été conçu pour faire face aux nouvelles préoccupations de protection des populations face aux risques naturels, technologiques ou sanitaires. Il permettra, sur les bassins de risques identifiés, d’assurer l’alerte des populations, mais aussi de diffuser des informations sur les événements et les mesures prises par les autorités publiques et notamment de préciser les comportements de sauvegarde à adopter. Les messages seront diffusés par différents vecteurs, afin de garantir la résilience du système.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 177 -->
 
 Le projet se compose d’un logiciel, cœur du dispositif, auquel seront reliées des sirènes mises en réseau (État, collectivités territoriales, entreprises soumises à des plans particuliers d’intervention). Ce logiciel est actuellement en phase finale de tests et de réception.
 
@@ -6487,14 +6316,12 @@ La dotation initiale en AE, à hauteur de 44,7 M€, a finalement pour objectif 
 Dans le cadre du pacte de sécurité, 1,8 M€ en AE et en CP sont consacrés au développement d’une application mobile d’alerte des populations et sont intégrés au projet SAIP.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### GAINS DU PROJET
 
 Le projet SAIP a pour objectif de doter l’État français d’un système d’alerte et d’informations des populations le plus résilient possible en cas de crise. Ce système est fondé sur la multi-diffusion. Au-delà de l’alerte, il doit permettre à chaque citoyen, « acteur de sa propre sécurité », d’intégrer les bons comportements à adopter en cas de crise. Le gain se retrouve à la fois du côté du citoyen qui sait alors faire face au danger mais également du côté des services de secours, dont le travail est facilité par les bons comportements des citoyens.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 179 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -6543,7 +6370,6 @@ Le projet SAIP a pour objectif de doter l’État français d’un système d’
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6587,7 +6413,6 @@ L’action 11 « Prévention et gestion de crises » comprend :
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 181 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -6618,7 +6443,6 @@ Ces crédits sont destinés à financer l’ensemble des études, notamment cell
 Le budget inscrit pour 2017 au titre du carburant est réparti entre 3,9 M€ pour les avions et 4,6 M€ pour les hélicoptères. Ce poste, en légère baisse du fait du prix du carburant, doit permettre de faire face aux exigences opérationnelles sur la base des consommations moyennes constatées les années précédentes.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Produit retardant (2,00 M€ en AE et en CP)
 
@@ -6653,7 +6477,6 @@ Les crédits d’investissement de l’action 11 s’élèvent à 2,89 M€ en A
 Ces crédits, dont 1,38 M€ sont prévus au titre du pacte de sécurité, sont destinés à mettre en œuvre le volet NRBCE du contrat général interministériel, issu du Livre blanc sur la défense et la sécurité nationale de 2013. En cas d’attentat terroriste ou d’accident impliquant la présence de substances radioactives, toxiques ou infectieuses, ces moyens sont essentiels pour une gestion efficace de la crise.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 183 -->
 
 ### SAIP Investissement (1,00 M€ en AE et 7,00 M€ en CP)
 
@@ -6684,7 +6507,6 @@ Ces crédits sont destinés à permettre le versement de subventions à des orga
 Ces crédits sont également mobilisés pour le fonctionnement des partenariats indispensables avec d’autres organismes, tels que Météo-France (analyse de la vigilance météorologique), l’Institut national de l’environnement industriel et des risques (analyse et anticipation des situations en cas d’incident ou d’accident industriel), le Bureau de recherche géologique et minière, ou encore l’Association française pour la prévention des catastrophes naturelles et l’Association française du génie parasismique.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Actions de prévention des feux de forêt (0,50 M€ en AE et en CP)
 
@@ -6716,7 +6538,6 @@ ACTION N° 12 58,4 %
 L’action 12 « Préparation et interventions spécialisées des moyens nationaux » regroupe les moyens nationaux que l’État met à la disposition de la population, au quotidien ou lors de catastrophes majeures tant naturelles que technologiques. Elle recouvre les crédits nécessaires à leur préparation opérationnelle et à leur emploi. Pour 2017, les priorités s’inscrivent dans la continuité de 2016 et portent sur la mise en œuvre de trois leviers d’action : le développement des synergies entre moyens nationaux, l’adaptation de la carte des moyens nationaux et le développement des partenariats. Le plan d’équipement réalisé dans le cadre du pacte de sécurité va se poursuivre en 2017, avec notamment l’achat d’un avion multi-rôles. Enfin, l’année sera marquée par le déménagement de la base d’avions de la sécurité civile de Marignane vers le site de Nîmes-Garons.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 185 -->
 
 L’action 12 est structurée en cinq sous-actions « métiers » représentatives des différentes catégories d'interventions opérationnelles, qui concourent à la politique interministérielle de sécurité civile :
 
@@ -6747,7 +6568,6 @@ L’action 12 est structurée en cinq sous-actions « métiers » représentativ
 Les crédits de fonctionnement de l’action 12 relative à la préparation et aux interventions spécialisées des moyens nationaux s’élèvent à 53,42 M€ en AE et à 81,93 M€ en CP.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Maintenance des aéronefs (36,85 M€ en AE et 64,64 M€ CP)
 
@@ -6776,7 +6596,6 @@ Ces crédits couvrent les dépenses d’achat de fournitures courantes, les beso
 Ces crédits sont consacrés à l’acquisition d’effets d’habillement, de matériels de campement, de couchage et d’ameublement nécessaires aux personnels et aux unités des moyens nationaux. S'agissant pour une bonne partie d'entre eux d'équipements de protection individuelle (EPI) à l'image des treillis et des vestes « feux de forêts », ils nécessitent un renouvellement constant.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 187 -->
 
 ### Entretien courant des bâtiments (1,35 M€ en AE et en CP)
 
@@ -6803,7 +6622,6 @@ Ces crédits sont consacrés aux loyers versés au titre des immeubles domaniaux
 Les crédits inscrits couvriront le paiement des taxes d’atterrissage des aéronefs. Ils représentent 0,35 M€ en AE et en CP pour les avions et 0,10 M€ en AE et en CP pour les hélicoptères. Ils sont notamment en augmentation en raison du développement des missions à l'étranger (frais d’assistance en escale).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Interventions UIISC (0,10 M€ en AE et en CP)
 
@@ -6830,7 +6648,6 @@ Cette ligne est réservée à la poursuite du renouvellement du parc de véhicul
 La flotte Tracker doit être retirée du service entre 2018 et 2022. Afin de pourvoir à son remplacement, un avis d’appel public à la concurrence a été publié en juillet 2016 en vue d’acquérir un avion multirôle dès 2017 grâce aux crédits obtenus dans le cadre du pacte de sécurité. Outre son rôle dans la lutte contre les feux de forêt, ces avions participeront au renforcement des capacités de projection du ministère de l’Intérieur pour faire face aux situations d’urgence, y compris dans le cadre de la menace terroriste.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 189 -->
 
 ### Modernisation et équipement des aéronefs (1,64 M€ en AE et 5,92 M€ en CP)
 
@@ -6882,7 +6699,6 @@ L’action 13 « Soutien aux acteurs de la sécurité civile » correspond aux a
 - la promotion des réserves communales de sécurité civile ;
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - la participation de l’État aux dépenses des services d’incendie de la ville de Paris (brigade de sapeurs-pompiers de Paris, BSPP) ;
 
@@ -6927,7 +6743,6 @@ Ces crédits permettent le financement du projet ANTARES (présenté dans la par
 Les crédits de modernisation de l’INPT comportent une part de titre 3. Ils sont présentés avec le projet ANTARES dans la partie dédiée aux grands projets.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 191 -->
 
 ### Activité de la direction des sapeurs-pompiers (0,22 M€ en AE et en CP)
 
@@ -6956,7 +6771,6 @@ Les crédits d’intervention de l’action 3, qui s’élèvent à 101,15 M€ 
 Un régime d’indemnisation spécifique aux sapeurs-pompiers volontaires (RISP) a été instauré par la loi n° 75-1358 du 27 décembre 1975, qui a rapproché les indemnités des sapeurs-pompiers volontaires de celles perçues par les sapeurs-pompiers professionnels et permis aux titulaires des diverses pensions d’opter ou non pour le changement de régime. À ce jour, le RISP gère donc des pensions d’invalidité et de réversion (loi de 1962), des allocations et des rentes d’invalidité, des rentes de réversion et des pensions temporaires d’orphelins (loi de 1975). Par ailleurs, le préjudice fonctionnel empêche parfois la reprise de l’activité professionnelle. La loi du 3 mai 1996 et ses décrets d’application (n° 99-697 et n° 99-698 du 3 août 1999) prévoient une compensation financière en instaurant une nouvelle base de calcul. Enfin, l’article 131 de la loi n° 2002-276 du 27 février 2002 accorde une majoration de 40 % sur les prestations versées aux ayants droit de sapeurs-pompiers volontaires décédés avant le 1erjanvier 1983. Cette mesure a été prise afin de rétablir la justice entre les rentes de réversion majorées par des citations à l’ordre de la Nation à compter du 1 er janvier 1983 et celles attribuées avant cette date.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Participation de l’État au budget spécial de la ville de Paris – Brigade de sapeurs-pompiers (83,21 M€ en AE et en CP)
 
@@ -7002,7 +6816,6 @@ L’action 14 « soutien à la politique de sécurité civile » comprend les fo
 - les dépenses informatiques mutualisées.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 193 -->
 
 <!-- tableau id=p193-t182 pages=193 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

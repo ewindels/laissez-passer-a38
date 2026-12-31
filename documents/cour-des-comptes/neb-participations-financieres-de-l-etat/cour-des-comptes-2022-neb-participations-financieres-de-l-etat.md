@@ -71,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - A - La nécessité de mieux distinguer les différentes stratégies patrimoniales de l’État tout en gardant un véhicule unique — p. 49
@@ -102,7 +101,6 @@ Les dépenses totales du CAS, estimées à 9,59 Md€ en loi de finances initial
 [^1]: 1 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Au 31 décembre 2022, après plusieurs opérations d’ouvertures de crédits (report du solde 2021 et ouverture de 12,73 Md€ en LFR 1 pour 2022) et d’annulations (lors du décret d’avance d’avril 2022 et de la LFR 2 pour 2022), les crédits ouverts en dépenses s’élevaient à 22 Md€ (+ 129 % par rapport à la LFI) et les recettes budgétaires prévisionnelles à 20,19 Md€ (+ 131 % par rapport à la LFI), soit 92 % des moyens prévisionnels du CAS. En exécution, le financement budgétaire du CAS s’est finalement élevé à 89 %, du fait du remboursement par Air France-KLM d’une partie (1,8 Md€) de sa dette à l’égard de l’État. Cette opération n’avait pas été prévue au moment du vote de la LFI pour 2022, bien que le conseil d’administration d’Air France KLM en ait validé le principe dès 2021.
 
@@ -163,7 +161,6 @@ L’année 2022 s’inscrit dans cette lignée, avec des ouvertures de recettes 
 [^2]: 2 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. 3 Les conditions d’utilisation du compte, en recettes comme en dépenses, sont définies à l’article 48 de la loi de finances pour 2006.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 S’agissant des dépenses (détaillées dans le chapitre 2), l’exécution est également très inférieure aux crédits ouverts : le CAS bénéficiait en 2022 d’une autorisation de dépense de 22 Md€ dont seuls 12,4 Md€ ont effectivement été consommés, soit une sous-exécution de - 9,65 Md€ (44 % des crédits ouverts). L’ouverture massive de crédits en loi de finances rectificatives (LFR) du 16 août 2022 n’a été que partiellement justifiée (12,7 Md€ ont été ouverts, pour financer l’achat par l’État des actions EDF dans l’opération de nationalisation intégrale de l’opérateur, mais aussi d’opérations « confidentielles »). De manière générale, le Gouvernement a eu régulièrement recours à des opérations « confidentielles » dans les années passées, qu’il n’est juridiquement pas possible de retracer dans le présent rapport.
 
@@ -206,7 +203,6 @@ Le poids des principales participations du périmètre APE est rappelé ci-desso
 [^4]: 4 Contre 81 au 31 décembre 2021.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : les principales participations de l’APE
 
@@ -247,7 +243,6 @@ Au cours de l’année 2022, si une cession exceptionnelle a finalement eu lieu 
 [^6]: 6 Le report du solde comptable d’un CAS est de droit, sauf disposition contraire d’une loi de finances. En application de l’article 37 de la LOLF, la loi relative aux résultats de la gestion arrête les montants des soldes non reportés. Dans l’attente de la promulgation de cette loi, un report anticipé est effectué dès l’ouverture de l’exercice par décision de la direction du budget matérialisée dans Chorus. L’absence de loi de règlement voté n’a pas fait obstacle à ce que les crédits soient finalement dûment reportés.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Contrairement aux autres CAS, le CAS PFE n’est pas concerné par la restriction de la part des recettes budgétaires dans ses recettes totales, limitées à 10 % des crédits initiaux des autres CAS7. La part des recettes budgétaires dans les recettes du CAS s’est élevée à 86 % en 2020, 88,3 % en 2021 et 89 % en 2022, contre 26,3 % en moyenne sur la période 2015-2019.
 
@@ -282,7 +277,6 @@ Le report de 3,13 Md€ prévu en recettes du CAS à l’occasion de la LFI pour
 Les dépenses financées en 2022 par le programme 358 via le CAS ont été les suivantes.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t138 pages=20 -->
 - **Titre** : Tableau n° 1 :  utilisation des crédits consommés sur le programme 358 en 2022 (en M€)
@@ -335,7 +329,6 @@ Sur les 15,53 M€ de crédits disponibles sur le programme 367, 11,46 Md€ ont
 [^10]: 10 Arrêté du 10 mars 2023 portant report de crédits.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : exécution des crédits du 367 sur l’année 2022
 
@@ -407,7 +400,6 @@ Si les recettes budgétaires du CAS ont crû avec les programmes 358 et 367, d�
 [^12]: 12 Avant 2021, le programme 134 Développement des entreprises et régulations était utilisé pour abonder le CAS lorsque les cessions réalisées étaient inférieures aux besoins constatés en raison des conditions de marché, dont la responsable de programme est la secrétaire générale du ministère de l’économie et des finances.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Pour les opérations de renforcement de fonds propres d’entités transitant par le CAS PFE mais ne rentrant pas dans le périmètre de l’APE, les recettes proviennent majoritairement des programmes budgétaires sectoriels concernés. En 2022, deux programmes ont abondé le CAS pour ce type d’opérations : le programme 361 pour le Pass Culture pour 350 000 €13, et le programme 365 pour la dotation en capital à destination de l’AFD (190 M€)14.
 
@@ -450,7 +442,6 @@ D’autre part, l’État a dû contribuer à hauteur de 645 M€ pour se mainte
 [^15]: 15 Deux compléments de prix ont été versés par le consortium de réalisation à hauteur de 33 744 €.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 \2022. Au regard du graphique ci-dessous, la dépréciation de la valeur des actions Air France est la conséquence directe de l’augmentation de capital réalisée le 24 mai 2022 (l’action valait 2,19 € le 23 mai 2022). Le ministre des finances n’a par ailleurs pas saisi la commission des participations et transferts à l’occasion de cette augmentation du capital.
 
@@ -511,7 +502,6 @@ La recapitalisation d’EDF intervenue en avril 2022 (v. infra) a en effet conso
 [^16]: 16 L’APE considère les deux opérations EDF comme n’étant ni typées Covid ou Relance.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Avec la LFR 1 pour 2022, le solde comptable a fortement augmenté pour atteindre 10,88 Md€ en octobre 2022, une fois reçu l’abondement provenant du programme 367 pour l’opération EDF (9,71 M€). Une partie des crédits ayant été consommé jusqu’à décembre 2022, le solde du CAS PFE s’élève à 6,75 M€ au 31 décembre 2022.
 
@@ -574,7 +564,6 @@ Le FII a été créé le 15 janvier 2018 par une dotation à Bpifrance d’un en
 [^2]: 2 0 000
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Fournis temporairement par l’APE, ces titres devaient ensuite lui revenir au fur et à mesure que les cessions de participations financières prévues dans la loi PACTE, en l’occurrence celles de la Française des Jeux (FDJ) et d’Aéroports de Paris (ADP), permettraient de remplacer les titres par des apports en numéraire reversés par le CAS PFE. L’introduction en bourse de la FDJ a permis de procéder au versement au FII du produit reçu par l’État, soit 1,9 Md€, permettant à l’APE de reprendre 61 millions d’actions EDF pour une valeur de 637 M€. En 2021, aucun versement en numéraire n’a été réalisé sur le FII ni de retour de titres dans le portefeuille de l’État. Malgré l’objectif de remplacement des titres par des numéraires sur le compte au Trésor, la crise n’a jamais permis au FII de réduire sa constitution majoritaire de titres.
 
@@ -616,7 +605,6 @@ Parmi les actions du programme 425 - Financement structurel des écosystèmes d'
 [^18]: 18 De fait, en 2021, des crédits du PIA 4 budgétisés sur le programme 425 ont été mobilisés en cours de gestion du fait de contraintes de calendrier. Des versements de dividendes non liquides (dividendes en titres) du côté du FII avaient entrainé une difficulté à financer intégralement sa programmation.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En 2022, le FII a consommé la totalité des crédits engagés sur un nombre d’actions désormais restreint. Alors que le FII devait financer l’émergence des nouveaux défis pour près de 120 M€ par an19, ce sont finalement 53,5 M€ qui auront été consommés. Par ailleurs, le plan Deeptech n’a pas été reconduit en 2022. Ainsi, le FII a eu pour seul objet en 2022 l’exécution du plan Nano 2022 (25 M€) et des aides à l’innovation Bpifrance (115,3 M€), intégralement consommées. L’objectif de programmation d’engagements à hauteur de 250 M€ a été ainsi largement amendé, à hauteur de 140,3 M€ (- 44 %), très en-deçà des crédits programmables (344,4 M€).
 
@@ -671,7 +659,6 @@ Par ailleurs, le CAS PFE voit transiter les financements des fonds dans lesquels
 - l’État a également souscrit au Fonds DEFINVEST, pour lequel l’intégralité de la première souscription intervenue en 2018 à hauteur de 50 M€, a été libérée (dernier appel de fonds de 10 M€ intervenu en mai 2022). Une nouvelle souscription en date du 13 juillet 2022 à hauteur de 50 M€ a été autorisée par arrêté en date du 22 avril 2022 ; aucun appel de fonds au titre de cette nouvelle souscription n’est intervenu en 2022 ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - l’État a souscrit au Fonds France Nucléaire le 12 octobre 2021 à hauteur de 50 000 parts du Fonds pour un montant total de 50 M€, conformément à l’arrêté en date du 7 octobre 2021. À ce jour, seuls 10 M€ ont été libérés, appelés en une seule fois en 2021 ;
 
@@ -721,7 +708,6 @@ Le premier appel de fonds a bénéficié de 15 M€ en 2021, puis de 13 M€ en 
 [^24]: 24 Commission européenne, décision SA.63656, 14 septembre 2021. 25 Le FFRER a souscrit en décembre 2021 au sein des fonds Breizh Rebond (10 M€), Irdi Impulsion (7 M€) et Pays de la Loire Croissance 2 (5 M€). Il n’a souscrit à aucun nouveau fonds en 2022 en raison de difficultés pour engager les conventions avec les conseils régionaux concernés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le déploiement du Fonds de Fonds France Relance État-Régions est préoccupant. Or le jalon n° 77 du plan national de relance et de résilience (PNRR), qui conditionne le versement de 12,7 Md€ à la France nécessitait le versement de 250 M€ à ce fonds d’ici 2022. Il n’a pas été atteint et parait compromis pour les années ultérieures.
 
@@ -771,7 +757,6 @@ DES DÉPENSES AYANT LARGEMENT EXCÉDÉ LA PRÉVISION INITIALE DU FAIT DE L’OP�
 Pour l’année 2022, un nombre record d’opérations confidentielles a fait l’objet d’une sollicitation de recettes de la part de l’APE. Au sein du programme annuel de performance annexé au PLF 2022, la justification au premier euro faisait état de 1,5 Md€ d’opérations confidentielles sur les 3 Md€ de dépenses envisagées sur les reports issus du programme 358 ; 311 M€ des crédits ouverts en LFI pour 2022 issus du programme 367 étaient eux aussi justifiés par des opérations confidentielles ; à ces montants doivent être associés les 1 Md€ de dépenses reportées de 2021 à 2022. Ainsi, ce sont 2,81 Md€ d’opérations confidentielles qui devaient être réalisées via le CAS en 2022. En se limitant au seul périmètre APE, les opérations présentées au Parlement en 2022 (1 796 M€), ce sont ainsi 73 % d’opérations confidentielles qui composaient la prévision de dépenses du CAS.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t185 pages=38 -->
 - **Titre** : Tableau n° 9 :  part des opérations confidentielles dans les crédits du CAS PFE au PLF
@@ -815,7 +800,6 @@ Annoncée quelques semaines plus tard le 5 juillet 2022, l’offre publique d’
 [^27]: 27 Décret du 11 mars 2022, relevant le plafond de l’ARENH de 100 à 120 TWh pour l’année 2022. Saisi par EDF, le Conseil d’État estime que cette mesure n’est pas excessive et n’a pas annulé le décret. 28 Par ailleurs, la société EDF ne souhaitant pas verser de dividendes en numéraire, l’État a reçu 105,7 M d’actions nouvelles EDF en paiement du solde du dividende en actions au titre de l’exercice 2021. 29 L’État détenant plus de 50 % du capital et des droits de vote d’EDF, celui-ci pouvait lancer une offre simplifiée afin d’acquérir les titres non détenus. Cette opération avait pour l’État l’objectif de détenir au moins 90 % des titres d’EDF (actions ou OCEANES converties en actions) afin de lancer une procédure de retrait obligatoire (code monétaire et financier, article L. 433-4 modifié par la loi PACTE).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Au 31 décembre 2022, l’État avait déjà procédé à l’achat de 207 millions d’actions et 127 millions d’Océanes pour un montant de 4,46 Md€ et avait acquitté une taxe sur les transactions financières de 7,5 M€. À la fin de l’opération publique d’achat simplifiée le 7 février 2023, le concert détenait désormais 3 502 millions d’actions et 215,3 millions d’Océanes, pour un coût estimé à 4,97 Md€ pour l’acquisition de titres et de plus de 8 M€ de taxe. Si l’État réalisait son droit de retrait aux mêmes conditions que l’offre, le coût total pour acquérir la totalité des titres serait alors légèrement inférieur à 9,7 Md€, conforme aux estimations initiales de l’État de 7,6 Md€ pour le rachat des actions et 2,1 Md€ pour les Océanes.
 
@@ -850,7 +834,6 @@ Par ces différentes opérations de l’État en 2021 et 2022 pour 2,42 Md€, l
 [^32]: 32 Le chargement du combustible nucléaire est intervenu au cours de la dernière semaine de mars 2021. Les prochaines étapes attendues pour le projet sont la première connexion au réseau en 2022, et la génération régulière d’électricité. 33 Commission européenne, décision SA.44727, point 278. 34 Les termes de finalisation du chantier de l’EPR d’Olkiluoto (financement et régime des pénalités de retard) avaient été prévus par un accord le 27 mars 2018 entre AREVA SA, Siemens (qui travaille avec AREVA sur le projet) et leur client local, le producteur finlandais d’électricité TVO. 35 Dans le cadre d’une fiducie. Mise en place par la loi du 19 février 2007 modifiée par la loi de modernisation de l'économie du 4 août 2008, la fiducie est définie par l'article 2011 du Code civil. La fiducie est « l'opération par laquelle un ou plusieurs constituants transfèrent des biens, des droits ou des sûretés, ou un ensemble de biens, droits ou de sûretés, présents ou futurs, à un ou plusieurs fiduciaires qui, les tenant séparés de leur patrimoine propre, agissent dans un but déterminé au profit d'un ou plusieurs bénéficiaires ». 36 Ce prix initial pourra donner lieu, le cas échéant, à un complément de prix déterminé par voie d’expert d’un montant maximum de 33 579 998,98 €, selon les termes et dans les conditions prévues par le contrat de cession d’actions entre l’État, la société Natixis et la société AREVA SA en date du 4 juillet 2022.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### D - Les autres opérations du périmètre APE
 
@@ -911,7 +894,6 @@ L’article 125 de la loi de finances pour 2003 dispose que la Caisse de la dett
 [^37]: 37 En 2007, 3 526 M€ avait été exécuté sur le programme 732. En comptabilisant les montants exécutés, les 1 885 M€ représentent ainsi 23,4 % de l’exécution de ce programme depuis 2006 et la création du CAS. 38 En 2007, l’ERAP a fait l’objet d’une opération de désendettement à hauteur de 3 386 M€ ainsi que Charbonnage de France pour 40 M€. En 2008, seul l’ERAP a fait l’objet d’une opération de désendettement par dotation. Enfin, en 2017 et 2018, le désendettement à hauteur de 200 M€ a fait l’objet d’une dotation au CEA depuis le programme 732.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 En 2022, l’utilisation du CAS pour contribuer au désendettement s’est faite sans que ce soient des produits de cessions qui couvrent les opérations de désendettement. Faute de recettes issues de cessions, l’État a créé un programme au sein du budget général doté de crédits ordinaires destinés à l’apurement de la dette covid sur une période de 20 ans, soit 165 Md€ au moyen de dotations annuelles auprès de la CDP, via le CAS PFE39.
 
@@ -938,7 +920,6 @@ Dans son rapport sur l’État actionnaire de février 2022, la Cour soulignait 
 Depuis plusieurs années, l’abondement très majoritairement budgétaire du CAS est venu mettre à l’épreuve la robustesse de l’instrument lui-même, qui n’apparait pas en mesure de servir son objectif initial qui était de retracer la politique patrimoniale de l’État.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 #### A - Des recettes aussi variées que les politiques publiques transitant par le CAS
 
@@ -986,7 +967,6 @@ Cette chronique peut être retracée dans le tableau ci-dessous, qui montre que 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Une partie de cette situation vient du fait que les annulations réalisées par le décret d’avance sur les recettes du CAS n’ont pas été gagées par une baisse des dépenses à due concurrence. Il a fallu attendre plus de six mois pour que le couplage entre annulations des recettes et annulation des dépenses soit réalisé. Pour éviter que cette situation se reproduise à l’avenir, la Cour préconise de ne plus procéder à un découplage des mouvements en recettes et dépenses lors des mouvements en gestion sur le CAS.
 
@@ -1029,7 +1009,6 @@ Le CAS PFE est un véhicule budgétaire qui ne permet pas de retracer la straté
 - un nouveau programme consacré aux opérations PIA et Relance, dont le responsable serait le SGPI ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 - un dernier programme pourrait regrouper les autres opérations, en distinguant le cas échéant une action relative aux fonds d’intervention relevant du ministère de l’économie et une action regroupant des autres fonds.
 
@@ -1078,7 +1057,6 @@ Pour l’avenir, l’article 66 de la loi n° 2020-935 du 30 juillet 2020 de fin
 Selon l’APE, la doctrine d’intervention de l’agence est en cours d’adaptation, ce qui pourrait donner lieu à de nouvelles lignes directrices. En tout état de cause, certaines de ces transformations pourraient entrainer des coûts financiers conséquents pour l’actionnaire qu’est l’État. À court terme, en l’absence de cessions prévues, les dépenses liées à la politique actionnariale de l’État ne peuvent être financées que par abondement budgétaire. À moyen terme, il n’est pas garanti que le modèle d’autofinancement du CAS soit réaliste : une majorité des participations financières de l’État conserveront un caractère stratégique et leur cession est peu probable. Le financement budgétaire de la stratégie actionnariale de l’État est donc l’hypothèse la plus réaliste pour les années à venir, et nécessite des prévisions budgétaires étayées, à l’instar de toutes les politiques publiques dont il a la charge.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Cette vision pluriannuelle des besoins de financement de la stratégie de l’État actionnaire ne se traduit pas dans le CAS, qui est piloté de manière annuelle, et a fait l’objet d’abondement par mouvement réglementaires et législatifs importants dans le courant des exercices 2020, 2021 et 2022. La difficulté à anticiper les besoins financiers et désormais budgétaires des entreprises concernées, qui pouvait se justifier en période de crise sanitaire et économique, est plus problématique dès lors que l’on s’éloigne de la période la plus aigüe de la crise. L’analyse des dépenses du CAS sur l’année 2022 illustre que des réformes structurelles, notamment dans le secteur de l’énergie, sont aujourd’hui en cours, qui nécessiteront de la part de l’État des engagements financiers pluriannuels.
 
@@ -1109,7 +1087,6 @@ Enfin, un système de gel des crédits correspondant à des opérations autoris�
 [^47]: 47 Article 57 de la LOLF : « Les commissions de l'Assemblée nationale et du Sénat chargées des finances suivent et contrôlent l'exécution des lois de finances et procèdent à l'évaluation de toute question relative aux finances publiques. Cette mission est confiée à leur président, à leur rapporteur général ainsi que, dans leurs domaines d'attributions définis par ces commissions, à leurs rapporteurs spéciaux et chaque année, pour un objet et une durée déterminés, à un ou plusieurs membres d'une de ces commissions obligatoirement désignés par elle à cet effet. À cet effet, ils procèdent à toutes investigations sur pièces et sur place, et à toutes auditions qu'ils jugent utiles. Tous les renseignements et documents d'ordre financier et administratif qu'ils demandent, y compris tout rapport établi par les organismes et services chargés du contrôle de l'administration, réserve faite des sujets à caractère secret concernant la défense nationale et la sécurité intérieure ou extérieure de l'État et du respect du secret de l'instruction et du secret médical, doivent leur être fournis. »
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### III - Un suivi de la performance toujours perfectible
 
@@ -1156,7 +1133,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

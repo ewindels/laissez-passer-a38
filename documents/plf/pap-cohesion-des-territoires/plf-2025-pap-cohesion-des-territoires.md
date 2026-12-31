@@ -186,7 +186,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Cohésion des territoires
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -209,7 +208,6 @@ Plusieurs évolutions sont intervenues dans la période récente. C’est le cas
 ##### Urbanisme, territoires et amélioration de l’habitat
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 Ce programme regroupe les crédits relatifs au logement, à la construction, à l’urbanisme et à l’aménagement. Ces crédits sont complétés par des aides fiscales ciblées.
 
@@ -236,7 +234,6 @@ Au regard des profondes recompositions territoriales (métropolisation, périurb
 ##### Le programme 162 est consacré aux interventions territoriales de l’État et permet à certains territoires de bénéficier d’une enveloppe budgétaire unique, constituée en partie de crédits en provenance d’autres programmes, afin de
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 financer des projets de grande ampleur, de nature interministérielle et nécessitant rapidité et souplesse dans la gestion budgétaire.
 
@@ -273,7 +270,6 @@ En 2023, une nouvelle évolution méthodologique est intervenue et a consisté �
 Mode de calcul :
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 Le taux d’effort net représente la part du revenu des allocataires effectivement consacrée à la dépense de logement une fois les aides personnelles au logement prises en compte. Il est calculé selon le ratio suivant :
 
@@ -298,7 +294,6 @@ Dans les secteurs de fortes tensions sur les marchés immobiliers, les personnes
 Par le ciblage de la programmation des aides, l’État s’efforce, directement ou à travers des conventions de délégation de compétence, d’agir prioritairement dans les zones où l’offre de logement est déficitaire, afin d’augmenter le nombre de logements locatifs sociaux, de réduire à terme le délai d’attente d’un logement social et d’augmenter la mobilité dans le parc social.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 Par ailleurs, tout particulièrement dans les zones tendues, il convient également d’agir sur l’ensemble des segments du marché immobilier. C’est pourquoi le développement d’une offre locative intermédiaire entre le parc social et le parc privé libre constitue lui aussi un enjeu important.
 
@@ -356,7 +351,6 @@ A noter que la mise à jour du zonage peut influer sur l’amélioration ou la d
 Ces indicateurs sont fortement dépendants du comportement des ménages les plus modestes susceptibles de demander un logement social d’une part, des locataires de logements sociaux d’autre part, et donc du contexte économique et social et de la situation du marché immobilier privé (niveau des loyers en particulier).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 Le recentrage des dernières années des aides directes sur les zones les plus tendues et le maintien d’un haut niveau de production de logements sociaux ont pour objectif de permettre, dans les prochaines années, de réduire progressivement la différence de fluidité (pression et mobilité) entre les zones tendues et les zones détendues. Les mesures d’encouragement à la mobilité dans le parc social prises dans la loi Élan pourraient également contribuer à améliorer l’indicateur grâce au rôle accru dévolu aux commissions d’attribution des logements et d’examen de l’occupation des logements (CALEOL) et le réexamen de situation tous les trois ans.
 
@@ -406,7 +400,6 @@ Mode de calcul :
 Délai entre la décision de reconnaissance prioritaire DALO et le relogement du requérant.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -457,7 +450,6 @@ Source des données :
 - Données transmises par l’OFII sur la base d’une extraction du SI-DNA.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -504,7 +496,6 @@ Le système d’information du SI SIAO fournit les données source. Les données
 Le SI SIAO est utilisé par l’ensemble des SIAO depuis 2019, son déploiement auprès de l’ensemble des parties prenantes se poursuit.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -542,7 +533,6 @@ Cet indicateur mesure le taux de réussite au brevet des collèges des élèves 
 ##### La réalisation 2023 relative au taux de réussite au diplôme national du brevet présente une évolution positive par rapport à 2022. En effet, la différence de taux de réussite au brevet des collèges des élèves scolarisés en collège REP
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 +, par rapport aux élèves scolarisés hors QPV, est passée de -11,0 points à -5,0 points soit une diminution de l’écart de 6,0 points. Il est prévu pour les années à venir de conserver, au minimum, cette différence de taux de réussite.
 
@@ -580,7 +570,6 @@ Depuis 2015, et notamment en quartiers prioritaires, la situation de l’emploi 
 En 2023, le secteur du bâtiment (résidentiel et tertiaire) a émis 58 Mtéq de CO2, soit un peu moins de 16 % du volume total des émissions nationales de gaz à effet de serre, selon les dernières données provisoires publiées par le Citepa[1]. Les émissions de ce secteur sont en baisse en 2023 par rapport à 2022 (6 % soit 3,3 Mtéq de CO2e). Cette baisse s’explique par la poursuite des efforts de sobriété et par les tarifs encore élevés de l’énergie ainsi que par un hiver plus doux qu’en 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 Ce secteur a donc atteint en 2023 son niveau d’émissions de GES le plus bas sur la période observée (depuis 1990), et dans la continuité de la diminution des émissions observées depuis 2017, malgré la hausse temporaire observée en 2021 liée au rebond post-Covid.
 
@@ -593,7 +582,6 @@ Pour ce qui concerne les bâtiments neufs, la nouvelle règlementation environne
 Tout d’abord, dans la lignée des réglementations thermiques précédentes, elle fixe de nouveaux objectifs de baisse des consommations des bâtiments neufs. La RE 2020 est plus exigeante que la RT 2012, en particulier sur la performance de l’isolation et sur le caractère renouvelable des énergies utilisées. Les modes de chauffage électrique performants (pompes à chaleur) et à partir de chaleur renouvelable sont systématisés. Ensuite, elle vise à diminuer l’impact sur le climat des bâtiments neufs, en prenant en compte l’ensemble des émissions du bâtiment sur son cycle de vie, dès la construction (méthode d’analyse en cycle de vie dynamique). À travers ces exigences, c’est une transformation profonde de la manière de construire qui s’engage et qui mobilisera l’ensemble de la filière du bâtiment pendant les mois et années à venir. Ceci permet d’une part d’inciter à des modes constructifs émettant peu de gaz à effet de serre ou permettant d’en stocker tels que le recours aux matériaux biosourcés. D’autre part, ceci limite la consommation de sources d’énergie carbonées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ##### Indicateur 6.1 : Consommation énergétique globale des logements
 
@@ -620,7 +608,6 @@ Mode de calcul : du fait de l’importante quantité d’information à collecte
 Les politiques concernées par cet indicateur produisent leurs effets sur un long terme. L’unité de mesure est la consommation d’énergie par unité de surface en kWh/m², corrigée du climat, y compris énergies renouvelables thermiques (EnRt). Les énergies renouvelables d’origine hydraulique, éolienne et photovoltaïque ne sont pas comptabilisées.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -661,7 +648,6 @@ Explications sur la construction :
 Écart entre le taux de création de nouvelles entreprises étendue aux reprises et aux réactivations d’entreprises dans les communes métropolitaines (hors DROM) relevant des zonages AFR (aides à finalité régionale) ou ZRR (zone de revitalisation rurale) et le taux de création de nouvelles entreprises en France entière, hors DROM. Cette comparaison concerne les secteurs de l’industrie, du commerce, des services, de la construction, de la finance, des activités immobilières, des sociétés civiles et certains établissements publics (Code B à N de la nomenclature d’activité française). Les prévisions sont à prendre avec précaution car les localisations des créations d’entreprises ne sont connues qu’en fin d’année.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 Lecture et pertinence :
 
@@ -676,7 +662,6 @@ Les dynamiques du taux de création et son écart entre territoires aidés et mo
 Du fait du contexte économique actuel et en se basant sur la dynamique actuelle de création d’entreprises, il est anticipé d’ici à la fin de 2024 une valeur de l’indice à -2,4, et ce jusqu’en 2026.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -756,10 +741,8 @@ Du fait du contexte économique actuel et en se basant sur la dynamique actuelle
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -858,10 +841,8 @@ Du fait du contexte économique actuel et en se basant sur la dynamique actuelle
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -917,7 +898,6 @@ Du fait du contexte économique actuel et en se basant sur la dynamique actuelle
 ##### MINISTRE CONCERNEE : VALERIE LÉTARD, MINISTRE DU LOGEMENT ET DE LA RENOVATION URBAINE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -944,7 +924,6 @@ Ainsi, environ 550 000 personnes sans-domicile ont été relogées entre 2018 et
 - Relance de la production des dispositifs de logement adapté, grâce à la mobilisation des associations spécialisées avec l’appui de l’État et des collectivités territoriales : pour le 1er plan Logement d’abord, 40 000 nouvelles places créées en intermédiation locative et 7 200 nouvelles places ouvertes en pensions de famille et en 2023, pour la 1re année du 2e plan, 6 700 places créées en intermédiation locative et 1 250 places ouvertes en pension de famille ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 - Hausse de la production de « PLAI adapté » (logements très sociaux à bas niveau de quittance) portée par les organismes agréés pour la Maîtrise d’ouvrage d’insertion (MOI) et par les organismes HLM. Les PLAI adaptés ont atteint 8,6 % de la production totale de logements PLAI en 2023 (2 394 agréments PLAI adaptés octroyés), contre 2,5 % en 2017 ;
 
@@ -969,7 +948,6 @@ Le deuxième plan quinquennal Logement d’abord vise à poursuivre les dynamiqu
 ##### Dans le cadre du Pacte des solidarités, des actions seront poursuivies en faveur des femmes sans abri et des familles avec enfants : les places d’hébergement ouvertes en 2021 à destination des femmes enceintes ou sortant de
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 maternité seront maintenues, ainsi que les tiers lieux alimentaires, permettant d’accéder à des équipements de cuisine à proximité des hôtels.
 
@@ -994,7 +972,6 @@ Le pilotage du programme ainsi que l’élaboration, la mise en œuvre et l’an
 ##### INDICATEUR 2.1 : Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1047,7 +1024,6 @@ Source des données :
 Le 2e plan Logement d’abord (2023-2027) poursuit les ambitions du premier plan (2018-2022) en amplifiant l’activation des différents leviers d’action pour faciliter et accélérer l’accès au logement des ménages sans domicile, notamment vers le logement social.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 En 2023, l’objectif fixé en matière d’accès au logement pour les ménages issus d’un hébergement généraliste ou sans-abri a été atteint (7,2 % des attributions de logements locatifs sociaux concernent des ménages sans domicile). Dans le même temps il est constaté une contraction du volume total d’attributions de logements sociaux depuis plusieurs années (baisse de la rotation dans le parc). Une priorisation effective des ménages sans domicile est donc constatée. Pour les années 2025, 2026 et 2027, la cible de l’indicateur est définie à 7 %.
 
@@ -1094,7 +1070,6 @@ Le SI SIAO est utilisé par l’ensemble des SIAO depuis 2019, son déploiement 
 La cible est reconduite pour 2025 et pour les années suivantes. Elle repose d’une part sur l’hypothèse d’une augmentation de l’offre - liée à la hausse du parc de logement adapté prévue au deuxième plan Logement d’abord, et d’autre part sur l’hypothèse d’une poursuite de l’augmentation de la demande (nouvelles demandes difficilement compensées par les sorties positives).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 #### OBJECTIF 2 – Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
@@ -1140,7 +1115,6 @@ Le CPOM peut être conclu entre des personnes morales gestionnaires d’établis
 Afin d’encourager la signature des CPOM, la Dihal a organisé des formations interrégionales auprès des DREETS et des DDETS sur tout le territoire, et des journées régionales avec les services de l’État et les gestionnaires dans les régions où le taux de signature des CPOM est le moins avancé.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1177,7 +1151,6 @@ Afin d’encourager la signature des CPOM, la Dihal a organisé des formations i
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t152 pages=37 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1222,7 +1195,6 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 Les chiffrages présentés pour 2025 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2025. L'impact des dispositions fiscales de ce dernier sur les recettes 2025 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
@@ -1262,10 +1234,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1298,7 +1268,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 Un transfert de crédits est opéré entre la DIAN et la Dihal afin de financer l’accompagnement du plan de transformation des foyers de travailleurs migrants en résidences sociales. Par ailleurs, dans le cadre d’un exercice de rationalisation du pilotage et afin d’assurer un meilleur suivi de conventions, cohérent avec les politiques publiques portées par les responsables de programme, un mouvement de crédits a également été opéré entre la Dihal et la DGCS concernant les fédérations locales des centres sociaux et socio-culturels de France (FLCS).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 ### Dépenses pluriannuelles
 
@@ -1334,7 +1303,6 @@ Un transfert de crédits est opéré entre la DIAN et la Dihal afin de financer 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1369,7 +1337,6 @@ L’allocation de logement temporaire 2 (« ALT2 ») est versée aux gestionnair
 Au niveau déconcentré, ces crédits sont versés à des associations ou opérateurs conventionnés qui réalisent un accompagnement social des personnes, notamment des plus précaires et des jeunes, et mettent en place des actions d’accès aux droits, à la scolarisation, à l’emploi, à la santé pour prévenir les situations de rupture sociale. Ils peuvent également contribuer au financement de postes de coordonnateurs des schémas départementaux. Les actions en faveur de la résorption des bidonvilles : 8,8 M€ (AE=CP)
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 Une enveloppe nationale de crédits est dédiée spécifiquement aux actions de résorption des bidonvilles dans les territoires. Elle s’inscrit dans le cadre de l’instruction du gouvernement du 25 janvier 2018 visant à donner une nouvelle impulsion à la résorption des campements illicites et bidonvilles où vivent des ressortissants de pays membres de l’Union européenne. L’objectif est de mettre durablement un terme à ces formes d’habitat indigne sans réinstallation, en dépassant le court terme des évacuations et en privilégiant une approche globale privilégiant l’insertion des personnes tout en traitant également l’ensemble des problématiques se posant dans un bidonville, liées par exemple à la protection de l’enfance ou à la sécurisation des conditions de vie sur un site. Si des résultats sont au rendez-vous (3 000 personnes en moins vivant dans ces bidonvilles depuis 2018 ; plus de 3 000 enfants accompagnés vers l’école et soutenus dans leur scolarité chaque année depuis 2020), près de 12 000 personnes vivent encore dans ces lieux d’habitat informel (11 278 au 1er janvier 2023).
 
@@ -1396,7 +1363,6 @@ Total 2 862 472 225 2 887 225 669 0 0
 Les dispositifs du secteur dit « Accueil, Hébergement, Insertion » (AHI) sont destinés aux personnes en grande difficulté sociale nécessitant une assistance et un accompagnement pour leur permettre d’accéder au logement et de retrouver leur autonomie. Ils s’inscrivent dans le cadre d’un service public de l’hébergement et d’accès au logement des personnes sans abri ou mal logées (« Service public de la rue au logement ») visant à proposer des prestations adaptées à leurs besoins pour leur permettre d’accéder dans les meilleurs délais à un logement de droit commun.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 Ils ont vocation à :
 
@@ -1433,7 +1399,6 @@ Au 31/12/2022, on dénombrait 150 423 places en résidences sociales.
 La Dihal est responsable au niveau central du pilotage de l’ensemble du dispositif d’accueil généraliste, d’hébergement et d’accès au logement des personnes sans abri ou risquant de l’être (aide au logement temporaire, places d’hébergement d’urgence, de stabilisation et d’insertion, veille sociale, places en logement adapté et différents dispositifs d’accompagnement renforcé), qui relève de la compétence de l’État.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 La politique d’accueil et d’hébergement des personnes en situation de rupture ou d’exclusion repose sur deux principes : l’orientation la plus rapide possible vers le logement (Logement d’abord) et l’ancrage dans les territoires. Elle doit veiller à assurer l’inconditionnalité de l’accueil, l’égalité de traitement et la continuité des parcours.
 
@@ -1464,7 +1429,6 @@ Dans le cadre du 2e plan Logement d’abord, les moyens dévolus à la veille so
 Les crédits financent le fonctionnement du parc d’hébergement pour les personnes sans domicile, dans le respect des principes énoncés par le code de l’action sociale et des familles (art. L345-2-2). Ces places accueillent tous les publics sans condition autre que le fait d’être dans une situation de détresse médicale, psychologique ou sociale (publics en situation de rupture récente, en grande exclusion, travailleurs pauvres, etc.).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits sont répartis entre le financement :
 
@@ -1489,7 +1453,6 @@ Les CHRS constituent des établissements et services sociaux autorisés au sens 
 Le financement des CHRS est assuré par une dotation globale de fonctionnement versée aux établissements concernés. Pour chaque établissement, le niveau de dotation est arrêté aux termes d’une campagne tarifaire annuelle ou dans les clauses du CPOM que son gestionnaire a conclu avec l’État.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 L’établissement de contrats pluriannuels d’objectifs et de moyens (CPOM) entre l’État et les opérateurs a pour objectif de faire évoluer l’offre d’hébergement et d’accompagnement en fonction des besoins constatés sur les territoires tout en rationalisant certaines dépenses à travers la mutualisation de fonctions transversales qui peuvent être partagées entre plusieurs dispositifs. La démarche de contractualisation s’accélère depuis l’année 2021, au 31 décembre 2023 37 % des gestionnaires de CHRS étaient signataires d’un CPOM. Les dispositifs développant des modes de logement adapté : 575,5 M€ (AE=CP)
 
@@ -1510,7 +1473,6 @@ On comptait au 31 décembre 2023, 23 930 places, soit +55 % par rapport au parc 
 La mobilisation du parc locatif privé, en complément du parc locatif social lorsque celui-ci est insuffisant ou inadapté (localisation, typologie des logements disponibles…), demeure un objectif important du deuxième plan
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 Logement d’abord. Sur la période 2023-2027, il est prévu l’ouverture de 30 000 nouvelles places. Fin 2023, cet objectif quinquennal est atteint à 22 %. Les ouvertures se poursuivent en 2024 et 2025.
 
@@ -1535,7 +1497,6 @@ Ces crédits contribuent également à financer d’autres actions destinées à
 Enfin, le programme 177 participe au financement du programme interministériel « Cohabitations Solidaires », qui vise à développer des projets d’accueil de réfugiés chez des particuliers ou les colocations entre personnes réfugiés et personnes issues de la société civile.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 - Autres actions : 64,3 M€ (AE=CP)
 
@@ -1565,7 +1526,6 @@ Le programme 177 porte en 2025 des crédits destinés au soutien des gestionnair
 La Dihal, en s’appuyant sur un travail interministériel et partenarial, est garante de la performance de l’action publique en matière de lutte contre le sans-abrisme et de son intégration dans l’ensemble des politiques sectorielles. Elle vise à mettre en œuvre une réponse globale à cette problématique en prenant en compte la dimension plurifactorielle du sans-abrisme. Elle s’appuie pour cela sur les personnels mis à disposition par les différents ministères concernés (Ministère du logement, Ministère de l’intérieur, Ministère de l’éducation nationale, Ministère du Travail, de la santé et des solidarités). Elle s’efforce d’améliorer la lisibilité globale des actions conduites et de suivre l’effort de l’État en faveur de cette politique grâce à la mise en place d’outils de mesure des résultats et des performances. La Dihal est également chargée d’organiser le pilotage de la mise en œuvre de cette politique par les services déconcentrés de l’État (DRIHL, DREETS, DEETS et DDETS(PP) ainsi que les DREAL et DDT(M)). La mobilisation de l’ensemble des acteurs intervenant dans la mise en œuvre de la politique publique, dans le respect de leurs compétences respectives, est un enjeu central. Organisation et principaux moyens d’intervention
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 Au niveau national, la Dihal s’appuie sur les diverses instances compétentes sur son périmètre. Elle apporte un soutien financier aux principales associations et fédérations intervenant dans le secteur « Accueil-Hébergement-Insertion » (AHI).
 
@@ -1588,7 +1548,6 @@ Une enveloppe de 5,4 M€ permet d’apporter un soutien financier aux associati
 ##### MINISTRE CONCERNEE : VALERIE LÉTARD, MINISTRE DU LOGEMENT ET DE LA RENOVATION URBAINE
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1613,7 +1572,6 @@ Ces aides au logement ont pour effet de réduire le reste à charge des ménages
 - la seconde est la réforme dite des « APL en temps réel », mise en œuvre à partir de janvier 2021. Elle a permis de calculer et verser les aides sur la base des revenus des douze derniers mois connus, en lieu et place des revenus figurant sur les déclarations fiscales ayant deux ans d’ancienneté. L’actualisation des ressources prises en compte pour calculer les aides permet de déterminer de façon plus juste le montant du droit à verser aux bénéficiaires, en s’adaptant de manière réactive et progressive (tous les trois mois) à l’évolution de leurs ressources. Cette actualisation s’appuie sur les informations relatives aux salaires et aux revenus de remplacement issues des déclarations sociales nominatives (DSN) et des systèmes d’informations spécifiques mis en place dans le cadre du prélèvement à la source de l’impôt sur le revenu. Cette réforme structurelle, qui n’affecte pas les règles de calcul du droit, permet d’assurer le versement d’une aide la plus adéquate possible aux ménages bénéficiaires et de prendre en compte les évolutions de revenus avec une plus grande réactivité. Plusieurs évolutions ont par ailleurs été mises en œuvre en 2023 :
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 - dans les départements et régions d’outre-mer, le conventionnement APL a été ouvert aux logements-foyers, permettant le versement à leurs locataires de l’aide personnalisée au logement, qui présente dans ce type de logements un barème plus favorable que celui des AL, seules aides versées auparavant dans ces territoires. La limitation des paramètres du calcul du droit à six personnes à charge, spécifique à l’outre-mer, a par ailleurs été supprimée ;
 
@@ -1628,7 +1586,6 @@ L’article 12 de la loi n° 2023-668 du 27 juillet 2023 visant à protéger les
 Par ailleurs, conformément à l’objectif de lutte contre la non décence et dans le cadre du plan d’actions du ministère chargé du logement contre les marchands de sommeil, un dispositif de conservation des allocations de logement par les CAF et la MSA vise à inciter les bailleurs de logements non décents à effectuer les travaux nécessaires à leur mise en conformité. Le locataire continue de ne payer que la différence entre le loyer et l’aide et n’est donc pas pénalisé par ce dispositif. Les montants ainsi retenus sont restitués au bailleur sous réserve que le logement ait été rendu décent dans un délai de 18 mois. Contrairement aux années passées, le dispositif connaît une activité légèrement en hausse. Celle-ci est passée de près de 4 000 nouvelles conservations enregistrées en 2022 à près de 5 000 en 2023, soit une hausse de 25 %. L’efficacité du dispositif peut être caractérisée par le volume de conservations « libérées », rapporté au nombre total de sorties du dispositif. En 2023, parmi les 4 100 sorties de conservation, 3 990 faisaient suite à la mise aux normes de décence du logement dans les délais requis, soit 95 %. Ce taux élevé suggère que cet outil constitue un levier efficace pour la mise aux normes de décence d’un logement dès lors qu’un problème de cette nature est détecté.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 Depuis le 1er janvier 2023, la non-décence énergétique est une nouvelle cause de non-décence pouvant conduire à la conservation des AL par les organismes payeurs. L’identification de ces situations se fonde sur le diagnostic de performance énergétique (DPE). Ce dispositif complémentaire de conservation des aides devrait monter en charge au cours des prochaines années. Des crédits ont été ouverts au titre de la nouvelle convention d’objectifs et de gestion (COG) entre l’État et la CNAF couvrant la période 2023-2027 afin de permettre aux CAF de renforcer leur action. Par ailleurs, le programme 109 soutient les associations dont la participation au côté des pouvoirs publics est déterminante pour promouvoir l’insertion par le logement des personnes en difficulté. Afin de favoriser le développement et la professionnalisation de ces réseaux associatifs, le ministère chargé du logement apporte chaque année une subvention de fonctionnement à leurs instances nationales. Les missions confiées conjointement par l’État et les collectivités territoriales à l’Agence nationale pour l’information sur le logement (ANIL) et au réseau des associations d’information sur le logement (ADIL) implantées localement sur le territoire, sont fondamentales pour favoriser l’accès au droit au logement des personnes et des familles les plus modestes.
 
@@ -1641,7 +1598,6 @@ Depuis le 1er janvier 2023, la non-décence énergétique est une nouvelle cause
 ##### INDICATEUR 1.2 : Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon le type de parc
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1679,7 +1635,6 @@ Précisions méthodologiques
 Sources : CNAF (FR1 au titre de décembre 2022 et ALLSTAT FR6 au titre de juin 2023) ; prévisions DGALN/DHUP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1708,14 +1663,12 @@ En 2022, les travaux de la CNAF ont permis de produire un indicateur rendant com
 En 2023, une nouvelle évolution méthodologique est intervenue et a consisté à faire reposer les calculs sur une base consolidée à six mois (dite « FR6 ») et prenant en référence le mois de juin afin d’obtenir une estimation plus fiable encore. C’est sur ce modèle que reposent les indicateurs produits à compter de l’exercice 2023.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 Compte tenu des évolutions méthodologiques successives évoquées supra, il n’est pas possible de déterminer les cibles pour les années 2025 à 2027 en référence à celles définies pour 2024. Pour les mêmes raisons, ces cibles ne peuvent pas davantage procéder d’une analyse de l’évolution des résultats observés entre 2022 et 2023. Compte tenu du caractère désormais pérenne de la méthodologie adoptée pour déterminer les résultats de l’année 2023 et de l’absence de réforme prévisible susceptible d’avoir une incidence significative sur les résultats à venir, il a donc été décidé de reporter à titre conservatoire les résultats observés en 2023 sur les années 2025 à 2027 (toutes choses égales par ailleurs).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1763,7 +1716,6 @@ Compte tenu des évolutions méthodologiques successives évoquées supra, il n�
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t157 pages=59 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1807,7 +1759,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1839,7 +1790,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ### Dépenses pluriannuelles
 
@@ -1864,7 +1814,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1903,7 +1852,6 @@ L’aide personnalisée au logement (APL), créée par la loi n° 77-1 du 3 janv
 - dans le secteur locatif : logements ou logements-foyers conventionnés, financés par des prêts locatifs à usage social (PLUS), des prêts locatifs aidés d’intégration (PLAI), des prêts locatifs sociaux (PLS), les logements conventionnés à l’occasion de l’attribution de subventions à l’amélioration (prime à l’amélioration des logements à usage locatif et à occupation sociale (PALULOS) ou subventions de l’Agence nationale de l’habitat) ainsi que les logements existants, conventionnés sans travaux, appartenant à des organismes d’habitation à loyer modéré ou des sociétés d’économie mixte ou appartenant à d’autres bailleurs lorsque les logements ont bénéficié avant 1977 des anciennes aides de l’État.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 La loi de finances pour 2018 a acté la mise en extinction des aides à l’accession. Ainsi, les prêts signés après le 1er janvier 2018 ne sont plus éligibles. Une dérogation a néanmoins été prévue jusqu’au 1er janvier 2020 pour l’aide personnalisée au logement, dans le cas de l’achat d’un logement dans l’ancien, en zone 3. La loi de finances pour 2019 a ouvert une seconde dérogation, couvrant la même période, pour les projets d’accession en outre-mer ayant par ailleurs bénéficié d’un soutien de l’État. Au titre de la loi de finances pour 2020, et au regard des sujets spécifiques de lutte contre l’habitat insalubre en outre-mer, le Gouvernement a créé un nouveau dispositif d’aide à l’accession et de sortie de l’insalubrité, permettant d’assurer l’équilibre financier des opérations de construction et amélioration de l’habitat dans ces territoires.
 
@@ -1951,7 +1899,6 @@ Les tableaux ci-dessous présentent, de façon synthétique, les chiffres-clés 
 L’action « Aides personnelles » porte la contribution de l’État au financement du Fonds national d’aide au logement (FNAL).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 Depuis 2016, le FNAL assure le financement :
 
@@ -2006,7 +1953,6 @@ L’État, acteur majeur du droit au logement au côté des collectivités terri
 Le rôle des associations, au côté de celui joué par les pouvoirs publics, est déterminant pour promouvoir l’insertion par le logement des personnes en difficulté. Celles-ci disposent, en effet, de nombreuses possibilités d’intervention : accompagnement social lié au logement, gestion de places d’accueil et d’hébergement d’urgence et temporaire, médiation locative, maîtrise d’ouvrage de logements d’insertion, etc. Afin d’aider au développement de ces réseaux et, plus particulièrement, à leur professionnalisation, le ministère chargé du logement apporte chaque année des subventions de fonctionnement à leurs instances nationales.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 Les missions confiées conjointement depuis 1975 par les pouvoirs publics (État et conseils départementaux) à l’agence nationale pour l’information sur le logement (ANIL), et aux associations d’information sur le logement (ADIL) implantées localement sur le territoire, sont fondamentales pour favoriser l’accès au droit au logement des personnes et des familles les plus modestes.
 
@@ -2033,7 +1979,6 @@ Les autres associations subventionnées par le programme 109 concourent à la mi
 ##### MINISTRE CONCERNEE : VALERIE LÉTARD, MINISTRE DU LOGEMENT ET DE LA RENOVATION URBAINE
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2060,7 +2005,6 @@ Environ 75 % du budget de l’Anah finance la rénovation énergétique du parc 
 S’agissant de la rénovation énergétique du parc social, une enveloppe de 400 M€ a été ouverte en LFI 2024 dans le cadre d’une subvention portée par le programme 135 « Urbanisme, Territoires et Amélioration de l’Habitat ». Cette enveloppe a vocation à permettre d’accompagner les bailleurs sociaux dans la mise en œuvre de travaux de rénovations énergétiques d’ampleur de logements étiquetés « G », « F » ou « E » avant travaux, ou de décarbonation des modes de chauffage et de production d’eau chaude sanitaire. En 2025, 50,5 M€ de crédits sont prévus pour assurer le financement des dossiers retenus en 2024.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 En 2025, le dispositif fiscal « seconde vie » adopté en loi de finances initiale pour 2024 offrira également aux opérations de rénovation très performantes de logements sociaux le bénéfice d’une exonération de taxe foncière sur les propriétés bâties équivalente à celle prévue en faveur des constructions de logements sociaux neufs.
 
@@ -2081,7 +2025,6 @@ La convention quinquennale entre l’État et Action Logement signée le 16 juin
 L’accroissement de l’offre de logements abordables se combine avec sa diversification, afin notamment de fluidifier les parcours résidentiels. La loi de finances pour 2024 a étendu le logement locatif intermédiaire (« LLI ») aux opérations d’acquisition amélioration afin de favoriser la rénovation du parc, ainsi qu’à de nouveaux territoires (zones objets d’opérations de revitalisation de territoires – ORT, de projets partenariaux d’aménagement – PPA, d’opérations programmées pour l’amélioration de l’habitat - OPAH, d’opérations de requalification de copropriétés dégradées – ORCOD, de grandes opérations d’urbanisme GOU et territoires de réindustrialisation), et aux investisseurs particuliers via des SCPI. Afin de développer une offre nouvelle de logements à loyer intermédiaire adaptée aux besoins des Français dans chaque territoire, le dispositif est désormais également ouvert au logement meublé, notamment dans les résidences-services. Le Gouvernement a également signé en mars 2024 un pacte avec les opérateurs, les investisseurs et les intermédiaires financiers du secteur afin de financer la production de 75 000 logements intermédiaires neufs et anciens d’ici 3 ans.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 L’extension géographique s’ajoute aux révisions du zonage dit « ABC » intervenues en octobre 2023 et juillet 2024, lesquelles ont permis l’extension du LLI à près de 900 communes reclassées en zone tendue. Ces révisions renforcent également le soutien à l’accession à la propriété de ménages de classes moyennes ou modestes dans le neuf via le prêt à taux zéro.
 
@@ -2092,7 +2035,6 @@ Enfin, l’accroissement de l’offre s’accompagne également de la mobilisati
 La lutte contre l’habitat dégradé ou indigne est un objectif majeur de la politique du logement dans le parc privé, d’une part en prévenant et traitant les copropriétés en difficulté et, d’autre part, en agissant de manière coercitive contre les marchands de sommeil. L’année 2024 a marqué une nette accélération des actions en faveur du traitement de l’habitat le plus fragile. La création de l’aide Ma Prime logement décent le 1er janvier 2024 constitue un renforcement important des moyens consacrés à la remise en état des logements dégradés ou indignes. De même, la loi du 9 avril 2024 visant à l’accélération et à la simplification de la rénovation de l’habitat dégradé et des grandes opérations d’aménagement apporte des solutions concrètes et opérationnelles pour permettre aux services de l’État, aux collectivités locales, aux bailleurs sociaux et aux opérateurs spécialisés de mieux traiter les logements dégradés, indécents ou indignes. Elle a notamment fait évoluer le régime de l’Opération de Restauration Immobilière (ORI) afin de faciliter les interventions en amont d’une dégradation définitive des logements en élargissant le champ des travaux pouvant y être intégrés, et ainsi assurer un traitement plus rapide des situations par le déploiement d’un programme de travaux aux fins de préservation du bâti.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2129,7 +2071,6 @@ La lutte contre l’habitat dégradé ou indigne est un objectif majeur de la po
 ##### INDICATEUR 5.3 : Développement des pôles urbains d'intérêt national
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2172,7 +2113,6 @@ Les deux nouveaux sous-indicateurs associés à l’indicateur 4.1 sont des repr
 - sous-indicateur 4.1.1 « Économies d’énergie conventionnelles par an par logement avec MPR par geste »
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 - sous-indicateur 4.1.2 « Nombre de passoires thermiques (E, F et G) encore présentes dans le parc du logement social » .
 
@@ -2216,7 +2156,6 @@ Source des données : DGALN/DHUP
 Mode de calcul : l’indicateur est calculé à partir du ratio suivant :
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 - Numérateur : nombre de logements locatifs sociaux (neufs ou en acquisition-amélioration) financés avec des prêts aidés par l’État, en zones A et B1
 
@@ -2253,7 +2192,6 @@ Afin de garantir un accès au logement aux ménages les plus modestes et de pré
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 Précisions méthodologiques
 
@@ -2286,12 +2224,10 @@ A cet effet, la loi susvisée fait obligation aux communes d’au moins 3 500 ha
 Cet objectif doit conduire l’État, ainsi que les collectivités locales à qui la compétence a été déléguée, à cibler prioritairement les financements apportés aux opérations situées dans les communes « déficitaires » dans l’exercice de programmation des aides au logement social. Ainsi, près de la moitié des logements sociaux sont agréés chaque année dans les communes soumises aux dispositions de l’article 55 de la loi SRU. Il convient toutefois de souligner que la part des logements sociaux dans les communes soumises à l’article 55 de la loi SRU progresse assez faiblement. Une des explications est l’augmentation parallèle des résidences principales du parc privé qui vient diminuer la progression de la part des logements sociaux dans le parc de logements malgré les efforts engagés par les communes.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 Si l’effort des communes, à l’échelle nationale, pour construire plus de logements sociaux est certain, cet effort de production est hétérogène, certaines d’entre elles ne respectant pas les objectifs de rattrapage que leur assigne la loi. C’est pour lutter contre cette hétérogénéité, et inciter les communes insuffisamment mobilisées à garantir la mixité sociale à leur échelle, que la loi du 18 janvier 2013 et la loi relative à l’égalité et à la citoyenneté du 27 janvier 2017 ont renforcé les obligations de production de logement locatif social et durci les conditions de majoration des prélèvements des communes en état de carence qui ne respectent pas leurs objectifs de rattrapage triennaux.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 #### INDICATEUR
 
@@ -2340,7 +2276,6 @@ Les prévisions du tableau intègrent les effets des décrets n° 2020-1006 du 6
 Le troisième sous-indicateur, nouvellement ajouté dans le présent projet annuel de performance, permet de présenter une lecture de l’effort de production de logements locatifs sociaux dans les communes déficitaires, avec comme objectif un retour au niveau de production atteint entre 2016 et 2018, exercices durant lesquels plus d’un logement sur deux autorisés l’était en commune déficitaire. Il traduit ainsi l’objectif qui sous-tend le dispositif SRU, à savoir un rééquilibrage de l’offre sociale et de développement majoritairement orienté vers les communes du périmètre SRU les moins dotées.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Améliorer et adapter la qualité du parc privé
 
@@ -2357,7 +2292,6 @@ Les syndicats de copropriétaires qui engagent des travaux de rénovation énerg
 - Deux paliers d’aides, revalorisés, qui s’appliquent en fonction du pourcentage de gain énergétique du projet ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 - Une expérimentation en cours sur les petites copropriétés ne pouvant atteindre un gain énergétique minimal de 35 %.
 
@@ -2403,7 +2337,6 @@ Concernant la lutte contre l’habitat indigne, les taux prévisionnels tiennent
 L’objectif du sous-indicateur « Nombre de copropriétés faisant l’objet d’un dispositif opérationnel » n’est pas d’atteindre 100 % de couverture compte tenu de la pondération des dispositifs. Ce sous-indicateur vise à mesurer la montée en charge du Plan Initiative Copropriétés (PIC) en mesurant le déploiement progressif sur le territoire des dispositifs opérationnels. Ce sous-indicateur est cohérent avec la temporalité du PIC qui reste dans une phase de montée en puissance qu’il s’agit de mesurer. L’objectif de politique publique assigné à l’ANAH est d’accroître son intervention sur l’habitat collectif. Le PIC prévoit ainsi le redressement de 850 copropriétés représentant plus de 85 000 logements parmi les plus en difficultés de France.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2447,7 +2380,6 @@ Le « Parcours accompagné » de MaPrimeRénov’ a vocation à financer des ré
 Le « Parcours accompagné » a par ailleurs été ouvert aux propriétaires bailleurs dans les mêmes conditions qu’aux propriétaires occupants. Des obligations réglementaires issues de la loi Climat Résilience s’appliqueront progressivement et jusqu’en 2034 aux propriétaires bailleurs dont le parc comporte des logements présentant une classe DPE « G », « F » puis « E ». Le premier sous-indicateur vise à ce titre à retranscrire la volonté de soutenir les propriétaires bailleurs concernés par ces obligations réglementaires, avec un objectif de 75 % en 2025 puis 80 % en 2026 et 2027 parmi les rénovations d’ampleur aidées pour des propriétaires bailleurs.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 #### INDICATEUR
 
@@ -2484,7 +2416,6 @@ Ce secteur a donc atteint en 2023 son niveau d’émissions de GES le plus bas s
 Le bâtiment demeure l’un des secteurs clés dans la lutte contre le réchauffement climatique et la transition énergétique. L’usage de sources d’énergie fossiles pour le chauffage et la production d’eau chaude sanitaire, notamment dans les bâtiments d’habitation, reste par ailleurs important : le recours à d’autres sources d’énergie, notamment des sources d’énergie renouvelables, doit continuer à être encouragé pour parvenir à la neutralité carbone du secteur à l’horizon 2050, conformément aux objectifs fixés par la Stratégie nationale bas carbone.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 La réglementation applicable lors de la construction ou lors de travaux sur les bâtiments existants constitue par conséquent l’un des moyens utilisés pour diminuer la consommation énergétique et les émissions de gaz à effet de serre du parc de bâtiments.
 
@@ -2495,7 +2426,6 @@ Tout d’abord, dans la lignée des réglementations thermiques précédentes, e
 Ensuite, elle vise à diminuer l’impact sur le climat des bâtiments neufs, en prenant en compte l’ensemble des émissions du bâtiment sur son cycle de vie, dès la construction (méthode d’analyse en cycle de vie dynamique). À travers ces exigences, c’est une transformation profonde de la manière de construire qui s’engage et qui mobilisera l’ensemble de la filière du bâtiment pendant les mois et années à venir. Ceci permet d’une part d’inciter à des modes constructifs émettant peu de gaz à effet de serre ou permettant d’en stocker, tels que le recours aux matériaux biosourcés. D’autre part, ceci limite la consommation de sources d’énergie carbonées.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 #### INDICATEUR
 
@@ -2523,7 +2453,6 @@ Sous-indicateur « Émissions de gaz à effet de serre évitées par an par loge
 Sources des données  : les données sont fournies à la DGALN par l’ANAH, et traitées par l’Observatoire national de la rénovation énergétique afin de réaliser le calcul.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul  :  cet indicateur mesure en tCO2eq/an/logement les émissions de gaz à effet de serre conventionnelles évitées grâce aux dossiers engagés par le dispositif MaPrimeRénov’ « par geste ». L’Observatoire national de la rénovation énergétique a mis au point une méthode d’évaluation permettant de calculer ces gains. Les coefficients issus de l’enquête TREMI 2020 sont utilisés pour déterminer le gain associé à un geste financé, en fonction de la source d’énergie principale qui était utilisée pour le chauffage avant travaux, la source d’énergie utilisées après travaux, la zone climatique et la période de construction du logement rénové. Un croisement avec les fichiers de la taxe d’habitation est réalisé pour effectuer le calcul.
 
@@ -2568,7 +2497,6 @@ La loi Énergie-Climat de 2019 a fixé des objectifs ambitieux en matière de r�
 - obligation de rénovation des logements à consommation énergétique excessive des classes F et G, d’ici le 1er janvier 2028.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 La loi Climat et Résilience de 2021 a introduit les mesures complémentaires suivantes :
 
@@ -2599,7 +2527,6 @@ La maîtrise du développement urbain repose notamment sur la planification opé
 L’État accompagne le développement urbain des territoires en priorisant son soutien vers les opérations qui participent au recyclage urbain dans un objectif de sobriété foncière, en cohérence avec la trajectoire vers le « Zéro Artificialisation Nette » (ZAN), et à l’adaptation au changement climatique. Ce soutien peut prendre la forme d’un déploiement d’outils d’accompagnement (ateliers des territoires, démarche ÉcoQuartier), mais peut aussi se concrétiser par un partenariat de gouvernance et de financement dans le cadre d’un projet partenarial d’aménagement (PPA), permettant notamment de conduire des grandes opérations d’urbanisme. Ce soutien de l’État peut également se traduire par la mobilisation de ses établissements publics.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2646,7 +2573,6 @@ A la suite de la réforme territoriale qui a favorisé les fusions d’EPCI, des
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 Précisions méthodologiques
 
@@ -2695,14 +2621,12 @@ Mode de calcul : le sous-indicateur est calculé à partir du ratio suivant = [N
 - Dénominateur : population municipale INSEE au 1er janvier de l’année n-2 (population légale en vigueur) sur le même périmètre.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
 La valeur-cible recherchée doit être supérieure à 1 pour s’assurer que les EPA contribuent positivement à l’effort de production de logements, soit directement, soit en dynamisant le territoire par leurs projets. Le niveau des dépenses d’aménagement des EPA maintenu durant la crise sanitaire a permis de consolider un retour à la normale depuis fin 2021. La prévision actualisée pour 2024 reste fixée au-dessus de la moyenne nationale.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2751,7 +2675,6 @@ La valeur-cible recherchée doit être supérieure à 1 pour s’assurer que les
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t157 pages=90 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -2804,7 +2727,6 @@ La valeur-cible recherchée doit être supérieure à 1 pour s’assurer que les
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t157 pages=91 -->
 - **Titre** : TAXES AFFECTEES PLAFONNEES
@@ -2841,7 +2763,6 @@ La valeur-cible recherchée doit être supérieure à 1 pour s’assurer que les
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -2917,7 +2838,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 <!-- tableau id=p097-t339 pages=97 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -2943,7 +2863,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t271 pages=98 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -2957,7 +2876,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 ## Justification au premier euro
 
@@ -2994,7 +2912,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3036,7 +2953,6 @@ A la fin du second trimestre 2024, plus de vingt-cinq mille collectivités étai
 Les chiffres évoqués plus haut sont encourageants. Pour autant, les bénéfices de l’instruction dématérialisée seront pleinement ressentis lorsque l’ensemble des outils des acteurs impliqués dans l’instruction seront raccordés et pleinement opérationnels.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 Le premier enjeu du programme Démat ADS – Permis de construire en ligne est de s’enrichir d’autres fonctionnalités (échanges avec le contrôle de légalité, versement des décisions préfectorales, archivage, gestion des permis modificatifs...).
 
@@ -3073,7 +2989,6 @@ Le second enjeu est de réussir son élargissement à d’autres procédures adm
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -3103,7 +3018,6 @@ Le second enjeu est de réussir son élargissement à d’autres procédures adm
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 ### Justification par action
 
@@ -3133,7 +3047,6 @@ Le FNAP, établissement public national à caractère administratif, a pour obje
 Les crédits d’aides à la pierre financent ainsi principalement des subventions destinées aux opérations de développement de l’offre, c’est-à-dire de construction et d’acquisition / amélioration de logements sociaux, financées pour partie à l’aide de prêts locatifs aidés d’intégration (PLAI) et de prêts locatifs à usage social (PLUS) accordés par le fonds d’épargne géré par la Caisse des dépôts et consignations. Ces crédits permettent également le financement de l’offre de logements très sociaux avec accompagnements « PLAI adaptés » via le produit de la majoration SRU, ce qui doit notamment permettre d’accompagner le déploiement du deuxième plan quinquennal pour le « Logement d’abord » (2023-2027).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 L’objectif régional de production de ces logements locatifs sociaux est fondé sur les propositions issues des concertations locales organisées par les préfets dans tous les territoires entre les partenaires de la chaîne de production et les acteurs du logement social. Cet objectif global et décomposé par typologie de produits tient compte des obligations de production triennale découlant de l’article 55 de la loi SRU. Le conseil d’administration du FNAP déterminera ainsi au cours du dernier trimestre 2024, les modalités de fixation des objectifs de production de logements locatifs sociaux pour 2025 et leur décomposition, selon la catégorie de financement (PLAI, PLUS, PLS).
 
@@ -3160,7 +3073,6 @@ Le Gouvernement s’est engagé en 2017 à cofinancer la réhabilitation des log
 - Une liste complémentaire de 15 opérations (pour un budget de 31 M€) arrêtée par l’État en septembre 2022, en concertation avec les EPCI et les bailleurs sociaux.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 Au total, à fin 2023, un montant total de 100 M€ a été engagé, pour 21 M€ de CP décaissés, soit en subventions directes aux bailleurs sociaux concernés, soit en versement aux délégataires des aides à la pierre présents sur le territoire. En 2024, 13 M€ d’AE (issus de reports de crédits 2023) et 19,8 M€ de CP inscrits en LFI permettent de poursuivre cet effort. A compter de 2025, les dotations permettent de solder les paiements liés aux engagements pris les années précédentes ; 27,2 M€ de CP ont été ainsi prévus au titre du programme 135. Système National d’Enregistrement de la demande de logement social (SNE) : 5 M€ en AE et CP
 
@@ -3194,7 +3106,6 @@ En complément de ce dispositif, l’État participe au financement des dépense
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Soutien à l’accession à la propriété : 4,6 M€ en AE=CP
 
@@ -3221,7 +3132,6 @@ Au titre du programme 135, l’État verse à la SGFGAS des commissions pour les
 La dotation prévue en 2025 pour ces commissions de gestion de la SGFGAS rattachées au programme 135 s’élève à 4,6 M€. Une rationalisation des missions de gestion et de contrôle de la SGFGAS a été entreprise afin que celle-ci remplisse les missions qui lui sont assignées, tout en maîtrisant ses coûts de fonctionnement. Les nouvelles missions attribuées à la SGFGAS nécessitent quant à elles une revalorisation du montant des commissions de gestion, par rapport à 2024, afin de permettre à la SGFGAS de déployer la gestion, l’animation et le contrôle du nouveau prêt avance mutation (PAM) à taux zéro pendant dix ans et du fonds de garantie pour la rénovation (FGR).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 #### ACTION (0,5 %)
 
@@ -3254,7 +3164,6 @@ Les diagnostics préalables et contrôles après travaux réalisés au titre de 
 Les travaux d’office, quelle que soit leur nature, sont effectués aux frais des propriétaires et font donc l’objet d’une procédure de recouvrement. L’estimation de leur coût comprend, d’une part, la réalisation d’office, en cas de carence du propriétaire, des travaux de sortie d’insalubrité et/ou de suppression de l’exposition au plomb, prescrits par arrêté préfectoral et, d’autre part, le financement des mesures d’urgence (mesures de police et de sécurisation) et la prise en charge des créances non recouvrées par la commune en cas de réalisation de ces travaux d’office par le maire au nom de l’État. Le coût de ces travaux est estimé en moyenne à 20 000 € par logement mais peut varier du simple au quadruple selon les conditions du logement et de son environnement. S’agissant des travaux de suppression de l’exposition au plomb, le coût moyen peut être estimé à 8 000 € par logement, en tenant compte de l’extension des travaux palliatifs aux causes immédiates de la dégradation.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ##### L’hébergement ou le relogement des occupants en cas de défaillance des propriétaires : 0,5 M€ en AE et CP
 
@@ -3289,7 +3198,6 @@ Cette action regroupe essentiellement la subvention versée à l’Anah pour le 
 - les dépenses liées aux évaluations, études et expérimentations nécessaires en matière de construction ;
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 - les dépenses liées au contentieux de l’habitat et de l’urbanisme, en particulier dans le cadre de l’application du droit au logement opposable (DALO) ;
 
@@ -3312,7 +3220,6 @@ La finalité de la politique de qualité de la construction est de faire progres
 - la poursuite et l’amplification des actions en faveur de la rénovation énergétique des bâtiments existants. Cette action se traduit notamment par la mise en place d’aides financières adaptées pour le parc privé et social, l’introduction d’obligations de rénovation des logements les moins performants ou d’économies d’énergie dans les bâtiments tertiaires, nécessitant la construction de modèles financiers et l’élaboration d’études des impacts financiers, sociaux et économiques associés à ces dispositions. Elle nécessite aussi l’analyse des trajectoires de rénovation, en particulier des blocages techniques et organisationnels à leurs réalisations, ainsi que la conception de documents et de dispositifs d’accompagnement facilitant les rénovations ;
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 - l’évolution des normes et de la réglementation, et leurs impacts sur l’amélioration de la santé publique des occupants (substances dangereuses, qualité de l’air intérieur, etc.), la sécurité des biens et des personnes dans les constructions, la prise en compte des risques naturels ou technologiques, l’accessibilité du cadre bâti aux personnes âgées ou en situation de handicap, ainsi que sur les coûts de construction ;
 
@@ -3339,7 +3246,6 @@ Dans le cas des exécutions d’office, des dépenses peuvent par ailleurs être
 L’article 3 de la loi n° 2014-366 du 24 mars 2014 pour l’accès au logement et un urbanisme rénové dite « ALUR » confère aux observatoires locaux des loyers (OLL) une mission de service public dans des conditions garantissant la qualité scientifique de leurs productions statistiques et leur indépendance. Ces OLL sont par ailleurs un élément préalable indispensable à la mise en œuvre du dispositif d’encadrement des loyers prévu dans le cadre de cette même loi.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 La mise en place progressive de ces OLL vise à améliorer la connaissance du secteur locatif privé par les partenaires publics, ce secteur représentant près d’un quart des résidences principales. Ces observatoires permettent ainsi de réduire l’asymétrie d’information entre locataires et bailleurs sur les marchés locatifs privés. De plus, cette meilleure connaissance des niveaux de loyers dans le secteur locatif privé permet d’améliorer les dispositifs de politiques publiques en matière d’habitat (définition des zonages sur lesquels s’appuient diverses mesures publiques en faveur du logement comme l’attribution des aides, interventions directes sur le niveau de loyer par plafonds réglementés ou loyers de conventionnement Anah). Cette connaissance plus fine peut également permettre la mise en œuvre de politiques locales telles que déclinées dans les programmes locaux de l’habitat. Début 2024, le réseau comptait 35 organismes d’observation des loyers opérationnels couvrant 62 agglomérations représentant plus de 50 % du parc locatif privé. De nouveaux OLL sont en projet dans plusieurs territoires (Caen, Avignon, Fort-de-France, Orléans, Saint-Nazaire...).
 
@@ -3377,7 +3283,6 @@ Cette action regroupe les crédits budgétaires qui concourent globalement à la
 - des activités de formation continue des agents, notamment des agents des services déconcentrés avec les frais de déplacement.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Commissions de médiation pour la mise en œuvre du droit au logement opposable (DALO) : 11,4 M€ en AE et CP
 
@@ -3412,7 +3317,6 @@ Si les recensements de la population par l’Insee ont l’avantage de couvrir u
 Les données récoltées servent à la comptabilité nationale, à l’établissement des comptes de patrimoine (évaluation du patrimoine logement des ménages) et du compte du logement (dépenses en logement). L’ENL constitue en outre un instrument privilégié pour l’évaluation de la politique du logement et la conduite d’études structurelles. Sur la période 2023 - 2025, la contribution du programme 135 au financement de l’Enquête Nationale Logement (dont la collecte et le traitement sont réalisés par l’Insee en 2023 et 2024) s’élève à 2 M€. Le financement prévu correspond au remboursement de l’Insee qui fait l’avance des fonds.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 ##### Systèmes d’information et Innovation, conseil et appui aux politiques publiques : 24,20 M€ en AE et 23,70 M€ CP
 
@@ -3443,7 +3347,6 @@ Enfin, le programme de dématérialisation de l’application du droit des sols 
 Les crédits mobilisés financent le suivi numérique de l’application de la politique prioritaire de sobriété foncière et de lutte contre l’artificialisation des sols tel que prévu dans la loi climat et résilience de 2021. La mesure de la consommation d’espaces naturels agricoles et forestiers repose actuellement sur les données issues des fichiers fonciers. Il s’agit de produire un référentiel d’occupation et usage des sols à grande échelle (référentiel OCS GE) sur l’ensemble du territoire national à un niveau infra-parcellaire pour mesurer l’avancée de la trajectoire de zéro artificialisation nette (ZAN). Cet outil est mis en œuvre par l’IGN.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 Les données sont produites départementalement et seront diffusées en source ouverte à l’ensemble des acteurs, dont les collectivités territoriales. Les collectivités territoriales pourront ainsi mobiliser ces données pour tendre vers une maîtrise progressive de l’artificialisation des sols dans le cadre de l’objectif ZAN.
 
@@ -3470,7 +3373,6 @@ La dotation consacrée à la communication permettra de mener des actions de val
 La formation continue des agents des services déconcentrés chargés de la mise en œuvre des politiques publiques portées par la DGALN nécessite la programmation de sessions de formation. Le programme national de formation (PNF) prévoit ainsi pour 2024 environ 530 sessions de formation sur l’ensemble du territoire. Ce programme est structuré autour de 9 parcours de professionnalisation et comprend 3 formations diplômantes pour permettre aux agents de maintenir et de développer des compétences métier et d’accompagner des actions de valorisation du territoire.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ##### Fonctionnement et logistique : 0,5 M€ en AE et CP
 
@@ -3500,7 +3402,6 @@ Cette action recouvre l’activité d’élaboration et d’évaluation des poli
 Les crédits de cette action permettent à l’État de soutenir la réalisation des grandes opérations d’aménagement menées par les établissements publics d’aménagement (EPA), notamment dans le cadre des opérations d’intérêt national (OIN) ou de contribuer aux contrats de projet partenarial d’aménagement (PPA) passés avec les collectivités locales. Ils concourent au financement d’acteurs intervenant pour promouvoir et accompagner l’aménagement durable des territoires (agences d’urbanisme, Plan Urbanisme, Construction et Architecture (PUCA), architectes-conseils et paysagistes-conseils, etc.). Cette action comprend également les crédits consacrés, depuis 2021, au financement des établissements publics fonciers, des établissements publics fonciers et d’aménagement de la Guyane et de Mayotte et des agences des cinquante pas géométriques en Guadeloupe et en Martinique, en compensation de l’impact des réformes de la taxe d’habitation sur les résidences principales et de la baisse des impôts de production (cotisation foncière des entreprises industrielles) sur la part de la taxe spéciale d’équipement (TSE) dont bénéficient ces établissements en application des articles 1607 bis, 1607 ter, 1609 B à 1609 D du code général des impôts.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 Villes et territoires durables : 18,2 M€ en AE et CP Financement des agences d’urbanisme : 6,3 M€ en AE et CP
 
@@ -3521,7 +3422,6 @@ En matière d’aménagement et d’urbanisme, les études menées au niveau loc
 Cette ligne finance les actions de l’État de soutien aux collectivités locales pour l’élaboration et l’évolution de leurs documents d’urbanisme (SCoT, PLU, cartes communales). Plusieurs évolutions législatives récentes imposent à court et moyen termes une évolution des documents d’urbanisme portés par les collectivités locales. En premier lieu, les documents d’urbanisme ont jusqu’à 7 ans pour évoluer et prendre en compte les enjeux de réduction de l’artificialisation des sols et l’atteinte de la trajectoire « Zéro artificialisation nette » des sols (dite « ZAN ») (loi n° 2021-1104 du 22 août 2021 dite loi « climat et résilience »).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 En deuxième lieu, l’accélération de la production d’énergies renouvelables (loi dite APER du 10 mars 2023) et l’exposition au recul du trait de côte des communes littorales imposeront l’adaptation de ces documents de planification, qui doivent parallèlement intégrer les enjeux inscrits dans la stratégie nationale biodiversité ainsi que ceux portés par les plans climat air énergie territoriaux (lutte contre le changement climatique et adaptation à celui-ci, réduction des consommation d’énergie, amélioration de la qualité de l’air…). Afin d’accompagner les collectivités compétentes dans l’élaboration de PLU intercommunaux (PLUi) et de SCoT, l’État anime un réseau national dit « Planif Territoires  », qui promeut une approche intégrée de la planification en vue d’élaborer des projets de territoire cohérents, en phase avec les ambitions portées au niveaux national et régionaux, en particulier le respect de l’atteinte de la trajectoire « Zéro artificialisation nette » des sols. La DGALN anime ce réseau ainsi que les référents de ses émanations locales – pilotés par les DDT et couvrant une grande partie du territoire national – et elle s’applique à développer des synergies entre ces réseaux locaux.
 
@@ -3540,7 +3440,6 @@ L’action de l’État sur la ville durable vise l’accompagnement et la facil
 - La démarche ÉcoQuartier propose aux collectivités un label, un référentiel, des formations gratuites, des accompagnements, un réseau de partenaires et une plateforme, pour accompagner et valoriser les projets exemplaires (536 quartiers labellisés sur le territoire national depuis 2009 et l’exportation à l’international de la démarche depuis 2016 (Japon, Colombie, Mexique, Sénégal, Costa Rica, Roumanie)). La circulaire du 9 mars 2023 signée par le ministre chargé du logement précise les modalités du renouvellement de la démarche impulsée en 2021 par le nouveau président de la commission nationale : le renforcement des accompagnements a été mis en œuvre avec la poursuite en 2024 de l’accompagnement en ingénierie par le CEREMA de 15 projets par an sur 3 ans et des accompagnements des partenaires de la démarche (ateliers France Ville et territoires durables, ateliers flash des territoires, évaluation de l’impact carbone avec la méthode Énergie Carbone de l’ADEME, et nouvel accompagnement de la Banque des territoires en 2024) ; le nouveau « guide de l’aménagement durable » a été publié suite à l’actualisation du référentiel ÉcoQuartier, et est désormais disponible en ligne et accessible à tous ; le processus de labellisation a évolué avec une labellisation désormais ciblée sur les ÉcoQuartiers livrés et la mise en place d’indicateurs de performance, pour garantir la qualité et le rôle de démonstrateurs des projets depuis la campagne de labellisation de 2023 ; le Cerema accompagne les porteurs de projets et les services déconcentrés pour la bonne appropriation de ces nouveaux indicateurs (webinaires, FAQ sur plateforme d’échange, etc.). L’animation nationale est organisée depuis 2023 autour de séminaires des DREAL et DDT et du club national ÉcoQuartier ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 - La mise au point, le déploiement et la valorisation de référentiels (européen pour la ville durable RFSC, standard ISO 37101 dont l’évaluation a été lancée en février 2023 en vue de sa révision) ;
 
@@ -3561,7 +3460,6 @@ Cette démarche génère une dynamique territoriale collective permettant aux co
 L’offre de service complémentaire « Atelier territorial à la carte » est une déclinaison de la démarche nationale mais dans le cadre d’une demande qui émane du terrain, hors appel à manifestation d’intérêt de la session thématique nationale. Les demandes sont portées par le préfet de département, délégué territorial de l’ANCT et les DDT(M). Une capitalisation globale de la première génération d’ateliers à la carte a été lancée à l’automne en 2024 et se poursuivra en 2025.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 ##### Plan Urbanisme, Construction, Architecture (PUCA) : 1,4 M€ en AE et CP
 
@@ -3586,7 +3484,6 @@ Dans le cadre des opérations d’intérêt national (OIN), l’État est direct
 Hors Île-de-France, les financements des OIN sont mis en œuvre dans le cadre de protocoles ou de conventions associant les collectivités territoriales (conseils régionaux, départementaux, intercommunalités, communes) afin de couvrir les déficits opérationnels ou les besoins en financement d’infrastructures primaires non finançables par les charges foncières (ventes des terrains aménagés).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 En Île-de-France, l’État soutient l’intervention de ses EPA et finance également des opérations d’aménagement conduites par des collectivités territoriales, par exemple dans le cadre de la démarche ÉcoQuartiers ou en raison de leur nature exceptionnelle à l’instar des quartiers de gare du Grand Paris Express.
 
@@ -3597,7 +3494,6 @@ En outre, en 2025, le déploiement des contrats de projets partenariaux d’amé
 Compensation budgétaire des effets de la réforme de la fiscalité locale sur la taxe spéciale d’équipement (TSE) pour les établissements publics fonciers (EPF), les établissements publics fonciers et d’aménagement et les agences des cinquante pas géométriques : 185,4 M€ en AE et en CP Les établissements publics fonciers de l’État (EPF) et les établissements publics fonciers et d’aménagement (EPFA) accompagnent les collectivités locales dans la définition et la mise en œuvre de leur stratégie foncière afin de mobiliser et recycler du foncier et de favoriser le développement durable, la lutte contre l’inflation foncière et la limitation de l’artificialisation des sols en cohérence avec l’objectif du Zéro artificialisation nette (ZAN). Ils interviennent par le portage de terrains en vue de leur aménagement pour la construction de logements, notamment sociaux, et le développement économique, pour le compte d’une collectivité. Ils contribuent ainsi à l’optimisation du foncier, à la revitalisation des cœurs de ville et au recyclage urbain, en particulier par la requalification des friches. Ils œuvrent également à la lutte contre l’habitat indigne ainsi que la lutte contre les copropriétés dégradées dans le cadre d’opérations de requalification de copropriétés dégradées d’intérêt national (ORCOD-IN) qui peuvent leur être confiées. Ils répondent également aux enjeux de la résilience territoriale (recomposition territoriale face aux aléas, à l’instar du recul du trait de côte pour les EPF littoraux) et de la renaturation. Les EPF locaux, créés à l’initiative des collectivités sur des périmètres plus limités, ont des missions très similaires. Les agences pour la mise en valeur de la zone des cinquante pas géométriques aux Antilles exercent principalement des missions de régularisation foncière sur un domaine public maritime naturel spécifique : « les cinquante pas géométriques ». La taxe spéciale d’équipement (TSE), taxe additionnelle adossée sur les 4 taxes locales (taxe d’habitation, taxes foncières sur les propriétés bâties et sur les propriétés non bâties, cotisation foncière des entreprises), représente le principal financement de ces établissements. Elle constitue une ressource essentielle pour tous ces établissements publics, destinée à permettre le financement de leurs interventions, notamment de leurs acquisitions foncières et les travaux de remise en état ou de dépollution permettant de réduire les coûts de certaines opérations d’aménagements prioritaires pour les collectivités territoriales comme la production de logements abordables ou la requalification de friches pour la réindustrialisation. Les plafonds de TSE pour les établissements de l’État (EPFE, EPFA, Agences des cinquante pas géométriques) sont définis en loi de finances chaque année. Pour compenser l’impact de la réforme de la taxe d’habitation (TH) - qui se traduit par une disparition progressive de la taxe sur les résidences principales jusqu’en 2023 - une compensation budgétaire de la diminution de la TSE a été mise en place en 2021 conformément à l’article 16 de la loi de finances pour 2020. Cette compensation comprend également l’effet de la réduction de la valeur locative des établissements industriels conformément à l’article 29 de la loi de finances pour 2021.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 Ce mécanisme de compensation budgétaire, dont les montants ont été fixés définitivement en 2021, concerne les établissements publics fonciers de l’État et locaux, les établissements publics fonciers et d’aménagement ainsi que les agences des cinquante pas géométriques. La dotation de l’État correspondant à cette compensation est de 185,4 M€ pour l’année 2025.
 
@@ -3628,7 +3524,6 @@ Le plan de relance est décliné dans le domaine du logement et de l’aménagem
 Le plan de relance mobilise des moyens conséquents pour financer des réhabilitations lourdes ou rénovations énergétiques du parc locatif social. Cette enveloppe est constituée par transferts depuis le programme 362 de la mission Relance et exécutée sur le programme 135. La totalité des engagements (485 M€) a eu lieu en 2021 et 2022, conformément au dispositif du plan de relance. En 2024, il est prévu d’avoir exécuté 144,4 M€ de crédits de paiement sur les restes à payer de 290,7 M€ à fin 2023.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3660,7 +3555,6 @@ Le plan de relance mobilise des moyens conséquents pour financer des réhabilit
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t151 pages=123 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -3680,7 +3574,6 @@ Le plan de relance mobilise des moyens conséquents pour financer des réhabilit
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -3709,7 +3602,6 @@ Depuis sa création, les missions de l’Anah liées à l’habitat privé ont �
 - Redynamiser les cœurs de ville et les centres anciens par l’amélioration de l’habitat privé. L’Agence attribue des subventions d’ingénierie aux collectivités territoriales pour la mise en place d’opérations programmées d’amélioration de l’habitat (OPAH) au niveau de leur territoire. De plus, l’Anah intervient dans le cadre de programmes nationaux (type Action cœur de ville, Petites villes de demain, France ruralités) dans les centres urbains de petites et moyennes villes à l’habitat historiquement dense et contraint et parfois inadapté aux besoins actuels des ménages.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 - Humaniser les structures d’hébergement en réhabilitant le bâti, à ce titre l’Agence finance les études puis les travaux de transformation.
 
@@ -3738,7 +3630,6 @@ Le dispositif MaPrimeRénov’ Copropriétés a lui aussi évolué au 1er janvie
 - Le lancement d’une expérimentation pour les petites copropriétés ne pouvant atteindre le gain énergétique de 35 %.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3763,7 +3654,6 @@ L’intervention sur le parc de logements dégradés est orientée prioritaireme
 La connaissance, la prévention et l’accompagnement des copropriétés fragiles et le traitement des copropriétés dégradées à travers la coordination du plan « initiative copropriétés » Le Plan « Initiative copropriétés », lancé fin 2018 par le Gouvernement, propose des modes d’actions renouvelés, sur la base de plans d’actions opérationnels, territorialisés et concertés, selon une logique de co-pilotage entre l’État et les collectivités ainsi que des moyens financiers renforcés et adaptés. D’une durée de 10 ans, ce plan prévoit de rénover et de transformer des copropriétés en difficulté.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 ###### Les opérations de résorption de l’habitat insalubre (RHI)
 
@@ -3805,17 +3695,14 @@ Ces dépenses intègrent le cofinancement des chefs de projet locaux (Action cœ
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 [^2]: [2] Le dispositif de certificat d’économie d’énergie (CEE) oblige les fournisseurs d’énergie (les obligés) à détenir à l’issue d’une période donnée une certaine quantité de CEE. Les obligés peuvent acheter ces CEE, selon un cours défini, à des acteurs éligibles dont fait partie l’Anah. Actuellement, l’agence ne valorise les CEE que pour le parcours accompagné. Les ménages bénéficiant des gestes et souhaitant bénéficier de ce mécanisme doivent valoriser eux même les CEE.
 
 [^3]: [3] Hors propriétaires bailleurs personnes morales et personnes physiques bailleurs rénovant plus de trois logements en moins de cinq ans.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -3839,7 +3726,6 @@ Ces dépenses intègrent le cofinancement des chefs de projet locaux (Action cœ
 L’Agence nationale de contrôle du logement social (ANCOLS) a été créée le 1er janvier 2015. Elle résulte de la fusion de l’Agence nationale pour la participation des employeurs à l’effort de construction (ANPEEC) et de la Mission interministérielle d’inspection du logement social (Miilos). L’ANCOLS est un établissement public administratif, opérateur de l’État rattaché au programme 135. Placée sous la double tutelle des ministres chargés du logement et de l’économie, elle emploie à la fois des agents de droit public et des salariés de droit privé.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 ##### Financement de l’ANCOLS
 
@@ -3864,7 +3750,6 @@ Les principales instances de gouvernance de l’ANCOLS sont :
 - En premier lieu, le conseil d’administration (CA).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 Il est composé de 4 représentants de l’État (2 représentants du ministre chargé du logement, 1 représentant du ministre chargé de l’économie, 1 représentant le ministre chargé du budget), de 3 personnalités qualifiées (2 désignées par le ministre chargé du logement - dont 1 après avis du ministre chargé de l’économie - et 1 désignée par le ministre chargé de l’économie, parmi lesquelles est désigné(e) le/la président(e) du conseil d’administration).
 
@@ -3909,7 +3794,6 @@ Son rôle est le suivant :
 L’élaboration, initiée en 2023, du contrat d’objectifs et de performance (COP), qui couvre la période 2024-2027, est l’occasion pour l’ANCOLS et ses ministères de tutelles de formuler les objectifs de moyen terme et leur déclinaison en projets. Le COP a été présenté et approuvé au CA du 10 juillet 2024.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 Dans ce cadre, l’ANCOLS veillera, en 2025, à la bonne réalisation des missions que la loi lui a confiées. En particulier, elle s’engage à :
 
@@ -3944,7 +3828,6 @@ Dans ce cadre, l’ANCOLS veillera, en 2025, à la bonne réalisation des missio
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -3980,7 +3863,6 @@ En complément, dans le cadre de la réforme du secteur du logement social prév
 Depuis 2016, la CGLLS contribue également au financement de dispositifs institutionnels :
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 - Elle verse au Fonds national des aides à la pierre (FNAP) une fraction des cotisations collectées. Le pacte d’investissement conclu en avril 2019 entre l’État, les bailleurs sociaux, la CDC et Action logement prévoyait un versement de la CGLLS au FNAP de 75 M€ pour les années 2020 à 2022. Ce dispositif a été reconduit en 2023 et en 2024 ;
 
@@ -4007,7 +3889,6 @@ L’ensemble de ces emplois est financé par deux cotisations instaurées par vo
 Enfin, elle gère le Fonds national d’accompagnement vers et dans le logement (FNAVDL), créé par la loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011. Ce fonds, administré par un comité de gestion composé de représentants de l’État, est alimenté par les astreintes résultant des condamnations prononcées contre l’État dans le cadre du droit au logement opposable. Il finance des actions d’accompagnement personnalisé et de gestion locative adaptée, en faveur des publics reconnus prioritaires et auxquels un logement doit être attribué en urgence au sens de la loi sur le droit au logement opposable, ainsi que de toute personne ou famille éprouvant des difficultés particulières en raison, notamment, de l’inadaptation de ses ressources ou de ses conditions d’existence, pour accéder à un logement décent et indépendant ou s’y maintenir. La loi de finances pour 2024 a complété l’article L.452-1 du code de la construction et de l’habitation par un dernier alinéa qui permet désormais le financement du FNAVDL par la CGLLS.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -4056,7 +3937,6 @@ L’ensemble de ces éléments est intégré au COP 2023-2025.
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -4086,7 +3966,6 @@ Sa création répond à la volonté d’associer les bailleurs sociaux et les co
 Outre le financement des aides à la pierre (y compris le financement de la réalisation de logements très sociaux), il peut également financer des activités annexes aux aides à la pierre (actions d’ingénierie ayant pour objectif de promouvoir l’accès au logement des personnes et familles défavorisées) ou encore des actions d’accompagnement visant à moderniser le secteur du logement locatif social. Le FNAP a en outre engagé des dépenses en faveur d’opérations d’amélioration ou de réhabilitations du parc de logements locatifs sociaux en 2022 et 2023.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -4119,7 +3998,6 @@ Le financement du FNAP par Action Logement n’est pas reconduit en 2025 en appl
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -4145,7 +4023,6 @@ Le financement du FNAP par Action Logement n’est pas reconduit en 2025 en appl
 ##### MINISTRE CONCERNEE : CATHERINE VAUTRIN, MINISTRE DU PARTENARIAT AVEC LES TERRITOIRES ET DE LA DECENTRALISATION
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4172,7 +4049,6 @@ Enfin, l’État poursuit son action en faveur des territoires concernés par le
 Créée par la loi n° 2019-753 du 22 juillet 2019 portant création de l’Agence nationale de la cohésion des territoires, l’ANCT répond au souhait des élus de disposer d’un accès renforcé à l’ingénierie des services de l’État et des différents opérateurs qui interviennent dans les territoires pour soutenir leurs projets. En regroupant plusieurs acteurs (Commissariat général à l’égalité des territoires, Agence du numérique et Établissement public national d’aménagement et de restructuration des espaces commerciaux et artisanaux), et en conventionnant avec cinq partenaires (l’Agence nationale pour la rénovation urbaine (ANRU), l’Agence nationale de l’habitat (ANAH), le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA), l’Agence de la transition écologique (ADEME), et la Caisse des dépôts et consignations), l’ANCT permet de fédérer les moyens de l’État et de ses opérateurs, en complément des outils développés par les collectivités.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 L’ANCT apporte une aide « sur mesure », en ciblant en priorité les territoires les plus fragiles, qu’ils soient urbains ou ruraux, et en tenant compte des spécificités de chacun.
 
@@ -4193,7 +4069,6 @@ Aujourd’hui, la politique d’aménagement est prioritairement orientée vers 
 - Le programme France Services : 2 700 structures France Services sont labellisées au 1er septembre 2024. Une nouvelle cible de 3 000 France services a été fixée à horizon 2026 par le Président de la République. La poursuite du développement qualitatif sera un enjeu central. France Services permet de renforcer l’offre et la qualité de services aux publics et au plus près des territoires, à moins de 30 minutes de transports : les usagers sont accompagnés dans l’ensemble de leurs démarches (près de 80 000 démarches réalisées chaque mois), en lien avec onze partenaires (CAF, Pôle Emploi, CNAM, CNAV, MSA, ministère de l’Intérieur, direction générale des finances publiques, La Poste, ministère de la Justice, ANAH et ministère de la transition écologique, de l’énergie, du climat et de la prévention des risques), avec des taux de satisfaction supérieurs à 90 %.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 - Le programme « Nouveaux lieux, nouveaux liens » : à la suite du comité interministériel sur les tiers-lieux de juin 2020, le ministère du partenariat avec les territoires et de la décentralisation participe, à travers la mobilisation de l’ANCT, au déploiement des manufactures de proximité, tiers-lieux de production, qui contribuent à la relance de l’activité économique et à la relocalisation de la production dans les territoires.
 
@@ -4214,7 +4089,6 @@ Aujourd’hui, la politique d’aménagement est prioritairement orientée vers 
 ##### INDICATEUR 2.1 : Soutenir efficacement les collectivités en demande d’ingénierie pour accélérer leurs projets spécifiques
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4252,7 +4126,6 @@ Second sous-indicateur : Taux de réponse « Oui » à la question « la démarc
 Cet indicateur est fondé sur l’accessibilité des structures France services depuis le domicile de chaque usager du service public et sur l’approfondissement des démarches administratives proposées dans l’offre de service socle du programme. Annoncé le 25 avril 2019 par le Président de la République, le déploiement de ce réseau de services publics polyvalents vise à permettre aux usagers de procéder aux principales démarches administratives du quotidien dans un lieu unique, à moins de 30 minutes de leur domicile. Les espaces France Services constituent un complément de services de proximité dans les territoires où les opérateurs, au premier rang desquels se trouvent les opérateurs nationaux, n’assurent plus une présence physique suffisante. Le premier sous-indicateur relatif à l’accessibilité des espaces France Services à moins de 30 minutes permet de mesurer la qualité du maillage de l’offre de proximité. En 2023, près de 100 % de la population peut accéder à une France services en moins de 30 minutes.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 De plus, la qualité de service est un critère central dans la promesse qu’incarne France Services. La labellisation de chaque structure est ainsi conditionnée au respect de 20 critères obligatoires de qualité de service, prévus par la charte d’engagement France Services.
 
@@ -4300,7 +4173,6 @@ Quatrième sous-indicateur : Le volume financier des projets recensés dans le c
 Le premier sous-indicateur permet de mesurer l’effet levier du fonds national d’aménagement et de développement du territoire (FNADT) pour les projets portés par les acteurs locaux dans les dispositifs contractuels. La mesure de l’effet levier du FNADT est établie à l’échelle du programme. L’effet levier est d’autant plus important que la part des crédits FNADT dans le plan de financement est réduite.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 Cet indicateur vise à illustrer la diversité des projets soutenus grâce à la souplesse d’utilisation du FNADT (soutien en investissement, en fonctionnement et en ingénierie). Il permet notamment d’analyser l’utilisation du FNADT pour des opérations pour lesquelles il n’existe pas d’autre source de financement généralisée. Il témoigne également de l’intérêt même des dispositifs contractuels, à savoir la coordination des différents financeurs pour une même opération (État, opérateurs, collectivités territoriales, associations, etc.). La cible a été élaborée au regard des données des années antérieures.
 
@@ -4328,7 +4200,6 @@ La cible de 15 % des crédits du FNADT mobilisé sur des projets verts a été d
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -4355,7 +4226,6 @@ Afin de démultiplier ses capacités d’action, l’Agence a décidé de se dot
 Les cibles 2023 à 2025 ont été déterminées en fonction des accompagnements effectivement réalisés en 2022 et de la politique dynamique conduite par l’Agence en faveur des collectivités territoriales. Elles tiennent compte notamment du déploiement de nouveaux types d’accompagnement dans le domaine numérique (accompagnement numérique sur mesure).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -4396,7 +4266,6 @@ Les cibles 2023 à 2025 ont été déterminées en fonction des accompagnements 
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t152 pages=148 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -4456,7 +4325,6 @@ Les cibles 2023 à 2025 ont été déterminées en fonction des accompagnements 
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -4501,7 +4369,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t491 pages=151-152 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -4522,7 +4389,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p152-t511 pages=152-153 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -4543,10 +4409,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -4589,7 +4453,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 L’axe « Villages d’Avenir » du programme « France ruralités » se traduit par le recrutement de 100 chefs de projets en 2024 placés sous l’autorité du préfet. Ils viennent renforcer la capacité en ingénierie des petites collectivités. Ces chefs de projets sont portés budgétairement par des crédits de titre 2 dédiés sur l’action 12 du programme 112.
 
@@ -4639,7 +4502,6 @@ L’axe « Villages d’Avenir » du programme « France ruralités » se tradui
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p156-t113 pages=156 -->
 | Catégorie – Ouvriers de l'État (subvention d'équilibre au FSPOEIE) – Autres (Cultes et subvention exceptionnelle au CAS Pensions) Cotisation employeur au FSPOEIE Autres cotisations | LFI 2024 | PLF 2025 |
@@ -4686,7 +4548,6 @@ L’axe « Villages d’Avenir » du programme « France ruralités » se tradui
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 ### Dépenses pluriannuelles
 
@@ -4729,7 +4590,6 @@ Ce montant actualisé, du fait des retraits d’engagement, est de 743 920 300 �
 Ainsi, sur 743,9 M€ de crédits contractualisés et actualisés, 581,2 M€ de crédits ont été consommés en autorisation d’engagement par le programme 112, soit un taux de chute de 22 %. Les crédits du programme 112 dédiés à cette période de programmation ne concernent donc que les crédits de paiement permettant de couvrir les engagements contractés jusqu’en 2020. À ce titre, il est estimé qu’après 2025 le besoin en crédits de paiement pour assurer le solde intégral des engagements s’élèvera à 39,2 M€.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Génération CPER 2021-2027
 
@@ -4764,7 +4624,6 @@ Pour la génération 2024-2027 des CCT, un montant de 5 490 000 € en AE est pr
 Par ailleurs, la ventilation des crédits par territoire n’a qu’une valeur indicative et ne constitue pas une pré-programmation des crédits. Celle-ci interviendra en fin d’année, après la tenue de dialogues de gestion entre le responsable de programme (RPROG) et chaque responsable de budget opérationnel de programme (RBOP) en outre-mer.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 159 -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4806,7 +4665,6 @@ La couverture des engagements 2025 nécessite un montant de 181,7 M€ en CP dè
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 Dans l’échéancier récapitulatif des CP ci-dessus, le montant de CP programmés en 2025 sur les engagements antérieurs à 2025 permet de couvrir près de 28 % des engagements ouverts en fin d’exercice 2024. Ces engagements devraient par la suite être soldés pour 22 % de leur montant en 2026, 12 % en 2027 et 49 % sur les années suivantes.
 
@@ -4815,7 +4673,6 @@ Cependant, l’évaluation des restes à payer fin 2024, figurant dans le tablea
 En revanche, les subventions pour le financement des structures France Services et le versement de subventions pour charge de service public à l’Agence nationale de la cohésion des territoires et à Business France font l’objet d’une consommation égale en AE et CP.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 ### Justification par action
 
@@ -4859,7 +4716,6 @@ Pour répondre aux difficultés de certains territoires particulièrement fragil
 - contrat d’accompagnement à la redynamisation de Châlons-en-Champagne,
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
 - contrat triennal de Strasbourg,
 
@@ -4915,7 +4771,6 @@ Dans le cadre de l’élaboration de la nouvelle génération 2024-2027 de contr
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
 Les dépenses financées au titre de l’action 12 du programme 112 portent sur les engagements FNADT non pris dans le cadre d’une contractualisation. Elles correspondent notamment à la mise en œuvre des dispositifs de soutien aux territoires décidés lors des comités interministériels d’aménagement et de développement du territoire des années précédentes ou de décisions arrêtées par le Gouvernement sur des dispositifs spécifiques.
 
@@ -4954,7 +4809,6 @@ Ces crédits correspondent aux subventions versées à des organismes intervenan
 À ce titre, le programme 112 finance des associations nationales agissant dans le domaine de l’aménagement du territoire. Autres décisions du Gouvernement (section générale libre d’emploi) – 3,3 M€ en CP
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 Les AE programmées serviront à financer des opérations d’intérêt local qui seront décidées par la ministre en charge du partenariat avec les territoires et de la décentralisation en cours d’exercice 2025.
 
@@ -4992,7 +4846,6 @@ Business France est l’opérateur né de la fusion au 1er janvier 2015 entre l�
 ##### Agence nationale de la cohésion des territoires -3 M€ en AE et CP
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 La loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques a créé une nouvelle catégorie de dépenses relative à la subvention pour charges d’investissement (SCI), vecteur de financement de l’investissement des opérateurs par l’État.
 
@@ -5023,7 +4876,6 @@ Les contrats de ruralité, mis en place en 2017, assurent le déploiement effect
 Le pacte État-métropoles, mis en œuvre en 2017 ne s’exécute plus qu’en CP, l’intégralité des AE programmées (19 M€) ayant été consommées en 2017. Ces crédits ont permis de définir les dispositifs destinés à encourager le rayonnement international des métropoles françaises et leur mise en réseau. Les CP 2025 serviront à couvrir les restes à payer des engagements pris en 2017.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5073,10 +4925,8 @@ Le pacte État-métropoles, mis en œuvre en 2017 ne s’exécute plus qu’en C
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 167 -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -5103,7 +4953,6 @@ Il s’agit là d’une mission essentielle de l’agence qui répond au souhait
 ##### 2- Piloter le déploiement de programmes d’appui spécifiques
 
 <!-- p. 169 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 169 -->
 
 La mise en œuvre de l’action de l’État en matière d’aménagement et de cohésion sociale s’appuie également sur le déploiement de programmes nationaux territorialisés, dont la coordination est assurée par l’ANCT. Outre ses programmes classiques (France services, Action cœur de ville, Territoires d’industrie, cités éducatives, réussite éducative etc.) l’ANCT pilote ou coordonne plusieurs programmes récents, qui peuvent être soulignés :
 
@@ -5124,7 +4973,6 @@ La mise en œuvre de l’action de l’État en matière d’aménagement et de 
 - Société numérique : ce programme vise, dans le cadre de la stratégie nationale pour un numérique inclusif, à permettre au plus grand nombre de s’approprier les nouveaux outils numériques en démultipliant les solutions d’accompagnement, partout et pour tous les Français. C’est la condition nécessaire afin de maintenir un accès effectif aux droits, aux soins, à l’éducation, à l’information, d’une partie importante de nos concitoyens dans une situation de limitation des déplacements. Les différents dispositifs de la stratégie nationale pour un numérique inclusif ont été déployés progressivement en 2021 et 2022. Il s’agit essentiellement du déploiement de 4 000 conseillers numériques France Services, financés par le plan France relance, pour développer des ateliers d’initiation et de perfectionnement sur le terrain, de la conception et du déploiement de kits d’inclusion numérique accessibles et attractifs (pour les bibliothèques, les centres sociaux, les mairies, les tiers-lieux, les associations caritatives, etc.) et enfin du développement des outils pour agir et d’une offre de formation pour les 10 000 aidants numériques. Par ailleurs, l’agence favorise l’inclusion numérique de tous les Français avec des programmes comme le « passe numérique » ou les fabriques de territoires.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 3- L’aménagement et la restructuration des espaces commerciaux et artisanaux
 
@@ -5143,7 +4991,6 @@ Le préfet, assisté par un délégué territorial adjoint qu’il nomme, est l�
 Le comité régional des financeurs, composé des représentants locaux des opérateurs membres du comité national de coordination, a pour objet de mobiliser les crédits nécessaires à l’accompagnement des collectivités territoriales dans la réalisation de leurs projets de territoire.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 171 -->
 
 ##### Perspectives 2025
 
@@ -5179,7 +5026,6 @@ L’Agence s’attachera enfin à élaborer une stratégie relative à ses syst�
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -5205,7 +5051,6 @@ L’Agence s’attachera enfin à élaborer une stratégie relative à ses syst�
 ##### MINISTRE CONCERNEE : VALERIE LÉTARD, MINISTRE DU LOGEMENT ET DE LA RENOVATION URBAINE
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5228,7 +5073,6 @@ Le renouvellement de la politique de la ville permet de réaffirmer et de renfor
 ##### Le précédent quinquennat a été marqué par de nombreuses avancées en termes de moyens déployés au service des quartiers prioritaires. Lors de son discours à Tourcoing, le 14 novembre 2017, le Président de la République avait
 
 <!-- p. 175 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 175 -->
 
 en effet lancé un appel à la mobilisation nationale en faveur des habitants : garantir les mêmes droits ; favoriser l’émancipation ; refaire « République ».
 
@@ -5253,7 +5097,6 @@ Ce dispositif de médiation sociale constitue un levier essentiel de la politiqu
 - l’abattement de 30 % sur la taxe foncière des propriétés bâties accordé aux bailleurs sociaux pour permettre le renforcement de la gestion urbaine de proximité a été pérennisé jusqu’en 2030, à la condition de disposer d’un contrat de ville signé et d’une convention d’utilisation de l’abattement d’ici au 31 décembre 2024 ;
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLF – PAP – Budget général / Budget annexe -->
 
 - le taux réduit de TVA pour l’accession sociale à la propriété, qui renforce la mixité sociale des quartiers, de façon complémentaire avec les opérations de rénovation urbaine, s’applique depuis 2015 à l’ensemble des nouveaux quartiers prioritaires de la politique de la ville et à une bande de 300 mètres alentours, ainsi qu’aux opérations du NPNRU depuis 2016.
 
@@ -5286,7 +5129,6 @@ Ces concours financiers validés doivent permettre la réalisation de projets es
 ##### INDICATEUR 2.2 : Suivi de l’amélioration de la qualité des logements locatifs sociaux dans le cadre du NPNRU
 
 <!-- p. 177 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 177 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5328,7 +5170,6 @@ Depuis 2015, un soutien spécifique à l’activité commerciale de proximité d
 La cible retenue pour 2025 consiste en une réduction de l’écart de la densité d’établissements exerçant une activité d’industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes à -25 établissements/1 000 habitants, et à -2,7/1 000 habitants en ce qui concerne l’activité commerciale. Compte tenu du contexte économique actuel, il est anticipé une stabilisation des écarts mesurés dans les années à venir, la dynamique constatée les années passées étant surtout dû à la part de créations d’activités d’autoentrepreneurs.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Améliorer la qualité de l'habitat pour les habitants des quartiers concernés dans le cadre des programmes de rénovation urbaine
 
@@ -5362,7 +5203,6 @@ Contrairement au Programme national de rénovation urbaine (PNRU), qui fixait un
 Avec la forte contractualisation, constatée au cours des derniers semestres, des projets des agglomérations tendues, la cible de 82 % de reconstitution en dehors des sites en renouvellement urbain se maintient, confirmant la bonne tenue de l’objectif de rééquilibrage de l’offre sociale. Une faible part des localisations proposées (4 %) se situe dans des QPV non concernés par le NPNRU, notamment des quartiers de centre-ville et d’habitat privé ancien dégradé où la réalisation de logement social participe de la requalification du quartier.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 179 -->
 
 #### INDICATEUR
 
@@ -5397,7 +5237,6 @@ Les opérations financées sur la base du label BBC rénovation 2009 basculées 
 Au vu des ambitions affichées dans les projets contractualisés, le taux d’opérations visant le label « BBC rénovation 2009 » devrait représenter une part conséquente des requalifications financées dans le cadre du programme.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -5438,7 +5277,6 @@ Au vu des ambitions affichées dans les projets contractualisés, le taux d’op
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 181 -->
 
 <!-- tableau id=p181-t152 pages=181 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -5464,7 +5302,6 @@ Au vu des ambitions affichées dans les projets contractualisés, le taux d’op
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p182-t152 pages=182 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -5514,7 +5351,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2025, le montant pris en compte dans le total 2025 correspond au dernier chiffrage connu (montant 2024 ou 2023); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 183 -->
 
 <!-- tableau id=p183-t151 pages=183 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (2)
@@ -5544,7 +5380,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p184-t331 pages=184-185 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (7)
@@ -5563,10 +5398,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 185 -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -5598,7 +5431,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 187 -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -5647,7 +5479,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p188-t220 pages=188 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -5685,7 +5516,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 189 -->
 
 ### Dépenses pluriannuelles
 
@@ -5713,7 +5543,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5749,7 +5578,6 @@ Prévus à l’article 6 de la loi n° 2014-173 du 21 février 2014 de programma
 - Une nouvelle gouvernance du contrat via une mobilisation partenariale élargie à l’échelle de chaque territoire (CAF, ARS, Banque des territoires, etc.), une participation renforcée des habitants dans la mise en œuvre de la politique de la ville. et une meilleure articulation entre les différentes contractualisations locales (CRTE, pacte des solidarités, contrats territoriaux d’accueil et d’intégration, etc). ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 191 -->
 
 - Un volet investissement devra également être ajouté au sein des contrats de ville. Celui-ci devra permettre la mobilisation des dotations d’investissement (dotation politique de la ville, dotation de soutien à l’investissement local, dotation d’équipement des territoires ruraux, fonds vert) mais devra également chercher à développer l’investissement privé dans les quartiers prioritaires.
 
@@ -5772,7 +5600,6 @@ Dans 80 grands quartiers sans mixité sociale, des « cités éducatives » ont 
 Aujourd’hui, il existe 252 cités éducatives, labellisées pour 3 ans, suite à plusieurs vagues de labellisation. Ces cités recouvrent plus de 500 QPV et touchent 2 600 886 habitants des QPV dont un million de jeunes de moins de 25 ans.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 1.2 Santé et accès aux soins : 10 M€
 
@@ -5801,7 +5628,6 @@ Le programme 147 apporte des financements concernant les domaines suivants :
 - L’accès aux droits et aux services publics, pour conseiller et accompagner dans des démarches administratives et juridiques, ou faire bénéficier de consultations juridiques ou de l’assistance d’un tiers qualifié. Par ailleurs, des actions sont conduites par des associations spécialisées pour garantir l’accès aux droits, telles que l’accompagnement des victimes de discriminations ou les actions de communication contre le racisme et le sexisme ;
 
 <!-- p. 193 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 193 -->
 
 - La progression de l’égalité femmes-hommes dans les quartiers avec :
 
@@ -5832,7 +5658,6 @@ Ces crédits sont dédiés au financement des actions visant à soutenir l’emp
 ##### 2.1 L’emploi : 40,2 M€
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLF – PAP – Budget général / Budget annexe -->
 
 Concernant l’emploi, ces financements complémentaires aux dispositifs de droit commun sont prioritairement ciblés sur :
 
@@ -5861,7 +5686,6 @@ Dans le champ du développement économique, les actions du ministère chargé d
 - le soutien à l’émergence et accompagnement des initiatives entrepreneuriales à travers les mesures d’exonérations fiscales du dispositif rénové des zones franches urbaines-territoires entrepreneurs (ZFU-TE).
 
 <!-- p. 195 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 195 -->
 
 Concernant plus spécifiquement le soutien à l’entrepreneuriat, BPI France création a été créée le 1er janvier 2019. Cette nouvelle direction du groupe BPI intègre et reprend les missions de l’Agence France Entrepreneur (AFE) et la direction entrepreneuriat de la Caisse des dépôts. Son objectif est de soutenir l’entrepreneuriat et ce principalement dans les territoires fragiles (QPV et ZRR). Elle met pour cela en œuvre un programme d’actions visant à renforcer la lisibilité et l’accessibilité des entrepreneurs aux réseaux d’aide à la création d’entreprise et aux outils propres de BPI France. En 2024, son action a été amplifiée et territorialisée dans le cadre du plan Quartiers 2030 : Entrepreneurs Quartiers 2030, porté par la BPI, avec l’appui de l’ANCT, se déploie pour repérer, former et accompagner les entrepreneurs des quartiers. 3. Cadre de vie et renouvellement urbain : 10 M€
 
@@ -5884,7 +5708,6 @@ L’efficacité de la mise en œuvre de la politique de la ville, nécessite de 
 L’État, au titre du programme 147, apporte son soutien au financement des postes dédiés à la mise en œuvre des contrats de ville, dans des fonctions de direction, de coordination, à condition que les missions soient clairement identifiées, élaborées en commun par les signataires du contrat, et que le co-pilotage technique avec les services de l’État soit effectif et reconnu. Le plafond de la subvention accordée ne peut être supérieur à 50 % de la rémunération de l’équipe projet. Ce taux plafond est porté à 60 % lorsque l’équipe de projet est constituée dans le cadre d’un groupement d’intérêt public (GIP). Ces financements représentent 7 M€.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLF – PAP – Budget général / Budget annexe -->
 
 Il est également possible de financer le recours à une ingénierie apportant un appui aux services de l’État, voire aux collectivités dans la phase de suivi et d’évaluation des contrats. La contribution de la France au programme européen de coopération territoriale Urbact IV est également versée par le programme 147. Il s’agit d’un programme européen d’échanges pour un développement urbain durable et intégré, qui contribue à la réalisation des objectifs de la stratégie. L’ANCT assure pour le compte de l’ensemble des États membres et des États partenaires (la Norvège et la Suisse), les fonctions d’autorité de gestion de ce programme. Pour l’ensemble du programme (2021-2027), la contribution financière de l’État portée par le P147 est de 3,1 M€.
 
@@ -5917,7 +5740,6 @@ En 2024, 6 244 postes d’adultes-relais étaient répartis sur l’ensemble du 
 Les crédits des adultes-relais permettent également de couvrir les besoins pour le plan de professionnalisation à hauteur de 2 M€. En outre, afin de renforcer la logique d’insertion professionnelle, des financements sont prévus pour permettre un accompagnement professionnel des adultes relais, géré au niveau régional. Ils favorisent la formation aux métiers de la médiation et facilitent la mobilité en fin de contrat.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 197 -->
 
 #### ACTION (7,5 %)
 
@@ -5950,7 +5772,6 @@ La contribution du ministère chargé de la ville au financement de l’EPIDE s�
 ##### Compensations des exonérations de charges sociales en zones franches urbaines (ZFU) : 0,7 M€
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLF – PAP – Budget général / Budget annexe -->
 
 Le dispositif des ZFU a été conçu pour favoriser le développement économique, la mixité fonctionnelle et l’emploi dans les quartiers, grâce à un ensemble d’exonérations fiscales et sociales au bénéfice de certaines entreprises.
 
@@ -5985,14 +5806,12 @@ L’action 03 porte la masse salariale des délégués des préfets (cf supra pa
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 199 -->
 
 Cette action porte la contribution apportée par l’État au financement du nouveau programme national de renouvellement urbain (NPNRU) mis en place par l’Agence nationale de rénovation urbaine (ANRU).
 
 Une réflexion est en cours pour déterminer les modalités de financement pluriannuel de l’ANRU, compte tenu du niveau d’engagement du programme et de la trésorerie de l’agence.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6034,7 +5853,6 @@ Une réflexion est en cours pour déterminer les modalités de financement pluri
 ##### MINISTRE CONCERNE : MICHEL BARNIER, PREMIER MINISTRE, CHARGE DE LA PLANIFICATION ECOLOGIQUE ET ENERGETIQUE
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -6055,7 +5873,6 @@ L’action 04 Plans d’investissement pour la Corse porte à titre principal et
 L’action 08 Volet territorialisé du plan national d’action chlordécone en Martinique et en Guadeloupe poursuit et renforce les mesures contre les effets de la pollution par la chlordécone, pesticide utilisé autrefois en Martinique et en Guadeloupe. Le plan chlordécone IV (2021-2027), issu d’un processus de co-construction associant l’ensemble des acteurs (services de l’État, collectivités territoriales, associations, organisations professionnelles), complété par une consultation publique organisée aux Antilles, comporte six axes permettant de couvrir l’ensemble des enjeux et priorités pour la population, dans le cadre d’une gouvernance interministérielle renforcée tant au niveau local que national. L’action 09 Plan littoral 21 traduit la mobilisation de l’État en faveur du développement du territoire littoral de l’Occitanie, dont le premier accord-cadre a été signé en mars 2017 entre l’État, la région Occitanie et la Caisse des dépôts et consignations et qui a fait l’objet d’un renouvellement en janvier 2022 pour la période 2023-2027. Ce plan se décline autour de trois axes : la résilience écologique (réchauffement climatique, transition énergétique, etc.), l’économie dans toutes ses dimensions sous la double approche de l’innovation et de l’irrigation du territoire en profondeur (agriculture, pêche, conchyliculture, tourisme, éolien flottant, numérique, activités sportives, etc.) et la cohésion sociale (réhabilitation des stations, logement, requalification des espaces urbains, patrimoine naturel et culturel).
 
 <!-- p. 203 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 203 -->
 
 L’action 10 Fonds interministériel pour la transformation de la Guyane porte la majorité des mesures inscrites au titre de la participation de l’État au nouveau contrat de convergence et de transformation (CCT) de la Guyane pour la période 2024-2027. Les cinq volets du contrat couvrent la cohésion des territoires, la mobilité multimodale, les territoires résilients, les territoires d’innovation et de rayonnement ainsi que la cohésion sociale et l’employabilité. Les crédits prévus en 2025 traduisent la poursuite de l’engagement de l’État, comme annoncé lors du Comité interministériel des outre-mer du 18 juillet 2023.
 
@@ -6080,7 +5897,6 @@ L’action 12 Service d’incendie et de secours de Wallis-et-Futuna porte le fi
 ##### INDICATEUR 4.1 : Nombre de personnes bénéficiant de l'amélioration du niveau d'équipement
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6119,7 +5935,6 @@ Le calcul de l’indicateur est effectué en deux temps : moyenne par baie des c
 Dans le cadre de la mise en œuvre du « plan de lutte contre les algues vertes » (PLAV) en Bretagne, chaque « baie algues vertes » identifiée par le schéma directeur d’aménagement et de gestion des eaux (SDAGE) Loire-Bretagne a élaboré un projet de territoire, validé par l’État et co-financé par l’État, le conseil régional de Bretagne, l’agence de l’eau Loire-Bretagne et les conseils départementaux des Côtes d’Armor et du Finistère, qui fixe un objectif de réduction de la teneur en nitrates et définit les actions à conduire pour y parvenir. Chaque territoire vise ainsi un objectif pour 2027 en termes de concentration en nitrates, ce qui permet de définir la trajectoire prévisionnelle et les valeurs cibles pour chaque année.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 205 -->
 
 L’atteinte de cet objectif passe par une évolution de l’agriculture vers des systèmes de production à très basses fuites d’azote. Les outils mobilisés sont : l’accompagnement des agriculteurs pour l’élaboration d’un projet individuel d’évolution par de l’animation collective et du conseil individuel, le développement des systèmes herbagers, les aides aux investissements structurants, l’aménagement du paysage, etc. La cible 2025 traduit la poursuite de l’amélioration souhaitée en vue d’atteindre les objectifs différenciés fixés par les projets de territoire dans chacune des huit baies « algues vertes ». Les nitrates transitant par le sol et par les nappes souterraines avant de rejoindre les cours d’eau et le littoral, il faut entre cinq et quinze ans pour que la réduction des fuites d’azote à la source produise des effets complets sur les flux de nitrates vers le littoral. C’est un point essentiel à prendre en compte pour toute évaluation des actions réalisées dans le cadre du PLAV, qui doivent être conduites dans la durée. Cette inertie des milieux a été soulignée par la Cour des comptes en 2021 dans son rapport d’évaluation du PLAV et la nécessité d’une action dans la durée, a minima jusqu’en 2027, horizon du SDAGE.
 
@@ -6153,7 +5968,6 @@ Précisions méthodologiques
 Les précisions méthodologiques détaillées ci-dessous sont données à titre de rappel dans la mesure où elles concernent le seul sous-indicateur relatif au raccordement à la fibre optique arrivé à terme en 2024.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLF – PAP – Budget général / Budget annexe -->
 
 Source des données : Livrables fournis à la collectivité de Corse par le délégataire dans le cadre de la convention de délégation de service public (DSP) relative à l’établissement et l’exploitation d’un réseau de communications électroniques à très haut débit FTTH
 
@@ -6196,7 +6010,6 @@ L’augmentation du taux de non-conformité dans le cadre des plans de contrôle
 A l’inverse, les plans de surveillance, pris en compte ici, concernent l’ensemble des denrées alimentaires produites ou mises sur le marché. Ils peuvent cependant être orientés sur une région susceptible de produire des aliments contaminés, les plans de surveillance ayant aussi pour objectif d’identifier les facteurs de risque de contamination et les mesures de prévention adaptées. Une baisse du taux de non-conformité traduira donc a priori une diminution du risque de mise sur le marché d’aliments fortement contributeurs de l’exposition des populations, ce qui correspond à l’objectif de l’action.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 207 -->
 
 Les valeurs cibles diffèrent selon le type d’aliment considéré, compte tenu de sensibilités différentes des denrées à la contamination des sols et des eaux par la chlordécone, et au vu de l’évolution des connaissances sur la migration de la molécule de chlordécone dans les organismes vivants. Les plans de surveillance ont notamment été recentrés, depuis 2017, sur les denrées les plus susceptibles d’être contaminées (légumes racines et cives ; espèces côtières pour la production halieutique) afin d’exclure les produits et espèces que l’on sait ne pas accumuler la molécule de chlordécone (grands pélagiques, agrumes, tomates, bananes, etc.).
 
@@ -6232,7 +6045,6 @@ Source des données : informations récoltées auprès du maître d’ouvrage, d
 Mode de calcul : Cumul des valeurs de chacun des sous-indicateurs depuis 2020, soit la première année de mise en place du PITE.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLF – PAP – Budget général / Budget annexe -->
 
 Les mesures mises en œuvre dans le cadre de l’action 10 – fonds interministériel pour la transformation de la Guyane visent à résorber les écarts de développement en matière économique, sociale, sanitaire, de protection et de valorisation environnementale constatés avec l’Hexagone. L’amélioration des équipements pour répondre aux besoins des guyanais est appréciée sur 2 thématiques – éducation et culture – à l’aide de sous indicateurs qui permettront de mesurer l’impact de l’action sur la population en termes de nombre de bénéficiaires.
 
@@ -6259,7 +6071,6 @@ Il est prévu d’achever en 2027 : Les travaux de réhabilitation au lycée Fé
 Indicateur : Fréquentation des équipements culturels : Micro-folies Les « micro folies », dont l’objectif était de rendre accessible certains musées en organisant des visites virtuelles, n’ont pas été retenues pour intégrer le CCT 2024-2027 en cours de signature. Les résultats des indicateurs 2026 et 2027 deviennent sans objet et l’indicateur des micro-folies devrait être modifié dans les prochaines années. Le manque de succès du projet est imputable à l’absence de couverture internet dans tout le territoire de la Guyane.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 209 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -6316,7 +6127,6 @@ Indicateur : Fréquentation des équipements culturels : Micro-folies Les « mic
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p210-t157 pages=210 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -6364,7 +6174,6 @@ Indicateur : Fréquentation des équipements culturels : Micro-folies Les « mic
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 211 -->
 
 ## Justification au premier euro
 
@@ -6386,7 +6195,6 @@ Indicateur : Fréquentation des équipements culturels : Micro-folies Les « mic
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -6413,7 +6221,6 @@ Indicateur : Fréquentation des équipements culturels : Micro-folies Les « mic
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 213 -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6451,7 +6258,6 @@ L’estimation des engagements non couverts par des crédits de paiement au 31 d
 Au regard des restes à payer au 31 décembre 2023, la diminution des restes à payer fin 2024 résulte pour l’action 10 de l’avancement de l’opération du Pont Larivot et le doublement de la voie Balata- PRO GT. S’agissant de l’action 4 Corse, la diminution des restes à payer provient du solde entre des paiements réalisés sur les opérations du PEI qui s’est terminé fin 2022 et de l’exécution du PTIC. Les autres actions du programme présentent des restes à payer résiduels (moins de 25 M€).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -6490,7 +6296,6 @@ L’action eau et agriculture en Bretagne est articulée autour des 4 axes suiva
 ##### AXE 1 : inciter les agriculteurs et les autres acteurs à supprimer les atteintes à l’environnement
 
 <!-- p. 215 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 215 -->
 
 ##### 277 962 € en AE et 648 391 € en CP
 
@@ -6521,7 +6326,6 @@ Suite aux recommandations du Haut conseil de la santé publique, le déploiement
 ##### AXE 4 : lutter contre la prolifération des algues vertes en application du « plan algues vertes » 3 345 262 € en AE et 4 480 383 en CP
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits consacrés à cet axe relèvent de dépenses d’intervention contribuant, pour l’État, à soutenir les huit projets de territoires du plan, en co-financement avec l’ensemble des autres financeurs (agence de l’eau Loire-Bretagne, conseil régional de Bretagne, conseils départementaux et collectivités locales). Ces projets intègrent un accompagnement financier des agriculteurs volontaires et encouragent par la voie contractuelle une évolution des systèmes de production vers des systèmes adaptés aux enjeux locaux de réduction des flux de nitrates. Ces actions, complétées par l’approfondissement des connaissances scientifiques sur le phénomène de prolifération et les éventuels moyens de lutte, visent ainsi à accompagner la phase de mise en œuvre opérationnelle du volet préventif du plan pour l’ensemble des huit baies. Le renforcement de l’implication des services départementaux de l’État, du fait de la mise en place de modalités réglementaires via des zones à soumises à contraintes environnementales, génère un renfort en moyens humains supplémentaires, couvert par l’axe 2.
 
@@ -6550,7 +6354,6 @@ Par convention-cadre signée le 22 avril 2002, l’État et la collectivité ter
 Le plan de transformation et d’investissement de la Corse (PTIC), annoncé par le Président de la République en 2018, prend la suite du PEI au 1er janvier 2020 pour contribuer, par une politique ciblée d’investissements structurants, tant au développement durable de l’île qu’à une réponse aux besoins de ses habitants et aux spécificités de son territoire.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 217 -->
 
 Les crédits ouverts sont des crédits d’intervention versés aux collectivités territoriales maîtres d’ouvrage des investissements.
 
@@ -6595,7 +6398,6 @@ Outre le PITE, plusieurs organismes interviennent dans la mise en œuvre du PEI 
 - le Fonds d’amortissement des charges d’électrification (FACÉ) pour la remise à niveau des réseaux d’électrification rurale.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (5,3 %)
 
@@ -6637,7 +6439,6 @@ L’objectif de cette stratégie consiste à développer une recherche transvers
 - Stratégie « santé-environnement-alimentation » (2 513 704 € en AE et 2 373 120 € en CP)
 
 <!-- p. 219 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 219 -->
 
 Cette stratégie traduit la priorité du Plan Chlordécone IV de réduire les expositions par le déploiement de dispositifs de suivi de la population et de contrôle des denrées alimentaires. Cette stratégie est composée de trois volets.
 
@@ -6656,7 +6457,6 @@ Un dispositif spécifique d’accueil et d’accompagnement des exploitants et t
 - Stratégie « Socio-économique » (640 000 € en AE et 755 000 € en CP) L’objectif de cette stratégie est d’accompagner les professionnels de la pêche et de l’agriculture impactés par la pollution vers des systèmes résilients.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLF – PAP – Budget général / Budget annexe -->
 
 Les actions mises en œuvre permettront l’accompagnement individuel et collectif des éleveurs et agriculteurs en zone contaminée. Elles soutiennent l’acquisition de matériels nécessaires à la décontamination des animaux ainsi que des dispositifs de diagnostics/conseils des producteurs de végétaux afin qu’ils réorientent leurs productions vers des cultures non sensibles ou adaptent leurs pratiques au niveau de pollution constaté.
 
@@ -6688,7 +6488,6 @@ Le « plan littoral 21 Méditerranée », dont l’acte fondateur a été signé
 En cohérence avec la Stratégie nationale pour la mer et le littoral, le Plan littoral 21 porte une vision stratégique à horizon 2050, impulse une dynamique partenariale à l’échelle de la région en associant l’ensemble des acteurs concernés (collectivités et professionnels) et finance des projets structurants, innovants et emblématiques de cette démarche de transformation. Dans le cadre du Plan littoral 1, la dotation de l’État s’élève à 80 M € sur 2017-2027, dont 58 M € sur le second quinquennal : les engagements de l’État sont intégrés dans différents cadres contractuels avec les acteurs du territoire. Ainsi, la convention d’application signée à Gruissan le 22 janvier 2022 en présence du Premier ministre et le volet littoral du Contrat de plan État-Région Occitanie 2021-2027, signée le 1er décembre 2023, confirment l’engagement de 58 M € à partir de 2023. L’année 2025 s’inscrit dans cette trajectoire.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 221 -->
 
 ##### AXE 1 : pour une vitrine française de la résilience écologique
 
@@ -6707,7 +6506,6 @@ Par ailleurs, la filière nautisme repose sur un vivier de 1 200 entreprises sur
 Enfin, le Plan littoral 21 apportera un soutien au développement des sports nautiques (ligues de voile, de surf, de paddle, aviron, canoë-kayak), qui contribuent à faire rayonner l’Occitanie comme une « terre de glisse », dans une logique de démocratisation et de valorisation du sport de haut niveau, en s’appuyant sur des structures telles que le Centre d’entraînement méditerranéen de La Grande Motte, seul centre d’entraînement labellisé « Pôle France » sur le foil.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLF – PAP – Budget général / Budget annexe -->
 
 ##### AXE 3 : pour un littoral symbole d’attractivité, d’accueil et de cohésion
 
@@ -6743,7 +6541,6 @@ Enfin, en 2025, le Plan littoral 21 continuera de soutenir :
 La création de l’action 10 « fonds interministériel pour la transformation de la Guyane » traduit les engagements de l’État dans le cadre de l’application des Accords de Cayenne (21 avril 2017) et de la visite du Président de la
 
 <!-- p. 223 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 223 -->
 
 République en Guyane (octobre 2017) d’une part, et de l’adoption du contrat de convergence et de transformation (CCT) pour la Guyane signé le 8 juillet 2019 d’autre part.
 
@@ -6768,7 +6565,6 @@ Ce volet comprend les actions visant à renforcer la cohésion des territoires d
 La programmation comporte notamment la mise en œuvre opérationnelle de projets dans le cadre de l’opération d’intérêt national (OIN) multi-sites via le Fonds Régional d’Aménagement Foncier et Urbain (FRAFU), ainsi que des opérations de revitalisation des territoires parmi lesquelles « action cœur de ville », « petite ville de demain » et « village d’avenir ».
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLF – PAP – Budget général / Budget annexe -->
 
 Concernant le FRAFU, l’opération Voiries et Réseaux Divers primaires – Réaménagement de la voie d’accès à Soula 1 pourra être engagée en 2025.
 
@@ -6799,7 +6595,6 @@ Objectif stratégique 3 - 4 : reconquête de la biodiversité, préservation des
 - gestion des 6 réserves naturelles nationales (RNN) ;
 
 <!-- p. 225 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 225 -->
 
 - mise en œuvre des plans nationaux d’action ;
 
@@ -6842,7 +6637,6 @@ Le 8 mars 2023, la Première ministre et la ministre chargée de l’Égalité e
 Ces mesures sont financées à hauteur de 200 k€ (montant rebasé sur le programme 162 à partir du programme 137 – égalité entre les femmes et les hommes en PLF 2023).
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLF – PAP – Budget général / Budget annexe -->
 
 Objectif stratégique 2 : développement des filières à enjeu, déploiement des accords de branche et d’entreprise :
 
@@ -6879,7 +6673,6 @@ L’action 12 est articulée autour des 3 axes suivants :
 - Axe 2 : charges à caractère général tenant compte de la nouvelle délibération de l’Assemblée Territoriale supprimant l’exonération de taxes pour le SIS (200 k€), - Axe 3 : Rattrapage du retard d’investissement notamment par l’achat d’un véhicule incendie à Futuna en 2024 pour un montant de 330 k€ (en s’appuyant sur le programme du pacte capacitaire).
 
 <!-- p. 227 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 227 -->
 
 #### ACTION (5,4 %)
 

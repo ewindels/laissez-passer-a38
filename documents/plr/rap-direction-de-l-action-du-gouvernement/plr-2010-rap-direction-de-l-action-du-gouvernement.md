@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -80,7 +79,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Direction de l’action du Gouvernement Mission 7 -->
 
 ### MISSION
 
@@ -91,7 +89,6 @@ Bilan de la deuxième année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l’action du Gouvernement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -110,7 +107,6 @@ La mission « Direction de l’action du Gouvernement » rassemble au sein d’u
 La réforme du secrétariat général de la défense nationale a bien été mise en œuvre en application du décret du Président de la République du 24 décembre 2009. Conformément aux orientations du Livre blanc sur la défense et la sécurité nationale, les missions du nouveau secrétariat général de la défense et de la sécurité nationale (SGDSN) s’appuient sur des attributions à la fois renouvelées et élargies par rapport à la situation antérieure. Cette réforme a été accompagnée par la mise en œuvre d’une réorganisation administrative du secrétariat général. En particulier, les attributions relatives à l’intelligence économique ont été placées auprès du secrétaire général du ministère chargé de l’économie avec l’institution du délégué interministériel à l’intelligence économique par décret du 17 septembre 2009. Concomitamment, l’Agence nationale de sécurité des systèmes d’information (ANSSI) a été créée par le décret du 7 juillet 2009 afin de répondre aux nouveaux enjeux stratégiques de la menace cybernétique, au niveau national. L’ANSSI se substitue à la DCSSI. Elle est placée sous l’autorité du secrétaire général de la défense et de la sécurité nationale et connaît une montée en puissance tant de ses effectifs que de ses moyens budgétaires. A cet égard, la mise en place du centre de détection des attaques informatiques a déjà fait la preuve de sa capacité opérationnelle et poursuit sa montée en charge, notamment auprès des opérateurs d’importance vitale.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Direction de l’action du Gouvernement 9 -->
 
 Une réforme des instituts d’enseignement supérieur en matière de défense et de sécurité nationale a également été mise en œuvre. L’Institut des hautes études de la défense nationale (IHEDN) a intégré début 2010 les missions, le personnel et les moyens du Centre des hautes études de l’armement (CHEAR). L’Institut national des hautes études de la sécurité et de la justice (INHESJ), établissement public se substituant à l’Institut des hautes études de sécurité (l’INHES) et à l’Institut d'études et de recherches pour la sécurité des entreprises (l’IERSE), a été créé le 1er janvier 2010 et placé sous la tutelle du SGDSN. L’INHESJ a été installé à l’École militaire depuis mai 2010. Le rapprochement de ces deux instituts, par les synergies qu’il procure, permet de mieux couvrir l’ensemble du champ d’enseignement dans le domaine de la défense et de la sécurité nationale. L’année 2010 a été une étape majeure de la mise en œuvre de la réforme de l’administration territoriale de l'État avec la création, au 1er janvier 2010, des nouvelles directions départementales interministérielles. Ces directions, au nombre de deux ou trois par département, sont issues du regroupement des services des anciennes directions départementales ministérielles et relèvent désormais du Premier ministre. Les services du Premier ministre assurent à ce titre la gestion des directeurs et directeurs adjoints (nomination, évaluation, rémunération, accompagnement). Un transfert de crédit est venu abonder le programme 129 « Coordination du travail gouvernemental » afin de permettre la prise en charge de l'ensemble de ces personnels. A compter du 1er janvier 2011, les services du Premier ministre assureront également la gestion des moyens de fonctionnement et des moyens immobiliers de ces directions, dans le cadre d’un nouveau programme budgétaire créé au sein de la mission « Direction de l’action du Gouvernement » (programme 333 – Moyens mutualisés des administrations déconcentrées).
 
@@ -139,7 +135,6 @@ Une réforme des instituts d’enseignement supérieur en matière de défense e
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -172,7 +167,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Direction de l’action du Gouvernement 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -227,10 +221,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Direction de l’action du Gouvernement 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -285,14 +277,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->
 
 <!-- p. 16 -->
 
 # PROGRAMME 129
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Coordination du travail gouvernemental Programme n° 129 17 -->
 
 ### PROGRAMME 129
 
@@ -311,7 +301,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -338,7 +327,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme �
 - favoriser la transposition, dans les meilleurs délais, des directives européennes en droit interne. S’agissant des résultats du programme, l’analyse adopte tour à tour les points de vue du citoyen, du contribuable et de l’usager. Du point de vue du citoyen, les progrès observés en 2009 se poursuivent en 2010. S’agissant du taux d’exécution des lois et du taux de déficit des transpositions des directives européennes, si les résultats peuvent apparaître, en première approche, plus contrastés, leur analyse confirme les progrès des années précédentes. Le taux d’exécution des lois promulguées depuis le début de la législature se maintient à un niveau élevé avec un taux supérieur à 81%. Le taux d’exécution des lois au cours de la dernière session parlementaire apparaît, quant à lui, en diminution par rapport à l’année précédente. Ce constat s’explique par l’accroissement du nombre des mesures d’application que requiert la publication, en 2010, de nombreuses lois portant réformes. Pour ce qui concerne le taux de déficit de transpositions des directives européennes en droit interne, il est de 0,8% et demeure inférieur au plafond de 1% assigné par le Conseil européen. La proportion des visiteurs uniques des sites gouvernementaux par rapport à la population internaute française continue sa croissance. Elle atteint cette année plus de 61% soit une progression de 8 points par rapport à l’année 2009. Ce résultat est le fruit de la politique dynamique du service d’information du Gouvernement (SIG) en matière de communication par Internet. Pour ce qui concerne les politiques publiques de lutte contre la drogue et la toxicomanie, la progression de la réalisation – conforme aux prévisions – du plan gouvernemental souligne la cohérence du rôle d’impulsion et de coordination dévolu à la mission interministérielle de lutte contre la drogue et la toxicomanie (MILDT). Du point de vue du contribuable, la direction des services administratifs et financiers (DSAF) a maintenu ses efforts de rationalisation de la dépense publique. Cette rationalisation se poursuivra en 2011.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 129 Coordination du travail gouvernemental 19 -->
 
 Enfin, du point de vue de l’usager, il convient de souligner les efforts mis en œuvre par le secrétariat général de la défense et de la sécurité nationale (SGDSN) pour améliorer de façon pérenne la sécurité des systèmes d’information de l’État. Le Centre d’analyse stratégique (CAS) dont l’objectif est d’éclairer la décision politique en offrant une expertise reconnue, a répondu aux attentes de ses abonnés à la « note de veille ». Concernant la légère inflexion du taux des publications présentées dans les délais prévus, elle tient aux changements intervenus au CAS qui ont conduit, en 2010, à une adoption plus tardive du programme de travail. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -375,7 +363,6 @@ Enfin, du point de vue de l’usager, il convient de souligner les efforts mis e
 ### INDICATEUR 7.1 Taux de déficit de transposition des directives européennes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -412,7 +399,6 @@ Enfin, du point de vue de l’usager, il convient de souligner les efforts mis e
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 21 -->
 
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -445,7 +431,6 @@ Enfin, du point de vue de l’usager, il convient de souligner les efforts mis e
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -477,7 +462,6 @@ Enfin, du point de vue de l’usager, il convient de souligner les efforts mis e
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 23 -->
 
 <!-- tableau id=p023-t254 pages=23 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -507,7 +491,6 @@ Enfin, du point de vue de l’usager, il convient de souligner les efforts mis e
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -531,7 +514,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 25 -->
 
 <!-- tableau id=p025-t236 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -572,7 +554,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -620,7 +601,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 27 -->
 
 <!-- tableau id=p027-t137 pages=27 -->
 - **Titre** : DÉCRET D’ANNULATION
@@ -692,7 +672,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p028-t350 pages=28 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -714,7 +693,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 29 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -738,7 +716,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -780,7 +757,6 @@ Action n°14 (0,30%)
 Action n°15 (7,21%)
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 31 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -829,7 +805,6 @@ ACTION n° 14 : Ordre de la Libération
 ACTION n° 15 : Mission interministérielle de lutte contre la drogue et la toxicomanie
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -855,7 +830,6 @@ Sources des données : les données sont fournies par le secrétariat général 
 Les résultats enregistrés confirment les progrès intervenus depuis le début de la XIIIe législature sous l’effet de la méthode exposée dans la circulaire du 29 février 2008 du Premier ministre relative à l’application des lois, alors même que la charge globale de l’application des lois de la présente législature a presque doublé en un an : 1448 mesures réglementaires étaient attendues au 31 décembre 2010 contre 822 au 31 décembre 2009.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 33 -->
 
 Le premier sous-indicateur se maintient à 81%, soit un niveau assez élevé au regard des résultats de longue période. 51 lois de la législature sur 92 sont d’ores et déjà applicables intégralement. Seules huit lois, parmi les plus récentes, n’avaient reçu aucun décret d’application au 31 décembre 2010. L’accentuation massive de la charge de travail intervenue à raison de la publication des réformes de l’année écoulée se traduit par le fléchissement du second sous-indicateur (indicateur glissant), qui atteint 66% au 31 décembre 2010. 613 mesures nouvelles d’application sont entrées dans le décompte entre juillet 2009 et juin 2010, la loi n°2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires appelant à elle seule plus de 200 mesures d’application. 406 mesures d’application sur 613 n’en ont pas moins été prises et 9 textes de lois sur 35 sont devenus pleinement applicables. Certains textes ont un taux d’exécution plus faible, en raison notamment du nombre de textes réglementaires qu’ils requièrent ou de la variété des consultations qu’ils exigent. Tel est le cas de la loi n°2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires, la loi n°2009-972 du 3 août 2009 relative à la mobilité et aux parcours professionnels dans la fonction publique, la loi n°2009-1437 du 24 novembre 2009 relative à l’orientation et à la formation professionnelle tout au long de la vie et la loi n°2009-1503 du 8 décembre 2009 relative à l’organisation et à la régulation des transports ferroviaires et portant diverses dispositions relatives aux transports. La mise en œuvre de réformes telles que l’engagement national pour l’environnement ou la réforme des retraites va particulièrement solliciter le Gouvernement. Un suivi très régulier de l’avancement de ces chantiers sera organisé. La vigilance portera tout aussi bien sur l’ensemble formé par les autres textes, pour lesquels la dynamique engagée depuis 2008 ne doit pas fléchir. OBJECTIF n° 2 : Améliorer l’information du citoyen sur les actions du Gouvernement
 
@@ -876,7 +850,6 @@ Sources des données : Les données sont communiquées par le Département Commu
 Le développement de la Toile gouvernementale, permet une diffusion plus large et plus accessible des contenus liés aux politiques publiques et contribue à l’objectif général d’amélioration de l’information du citoyen sur les actions du Gouvernement. L’effort d’accessibilité à des publics plus diversifiés, quels que soient leurs domaines d’intérêt, a ainsi été au cœur de la stratégie poursuivie par le SIG en 2010, à travers notamment la mise en ligne du site généraliste France.fr et du portail vidéo gouvernemental. Cet objectif a été également au cœur des campagnes de communication du SIG sur de grands projets de réforme, tels que la réforme des retraites et les investissements d’avenir. Pour mieux rendre compte des effets de l’ensemble des actions de communication du SIG sur le niveau d’information des citoyens, un nouvel indicateur relatif au niveau de satisfaction à l’égard de la communication gouvernementale a été mis en place en 2011. L’augmentation en pourcentage de plus de 8 points du nombre de visiteurs uniques des sites gouvernementaux par rapport à la population internaute française en 2010 par rapport à 2009 (61,69% contre 53,61%) peut être considérée à la fois comme une forte performance eu égard à la prévision initiale pour 2010 (42,76%), mais également du fait des résultats déjà élevés de l’année 2009 (+10 points par rapport à 2008). Les résultats 2010 sont le fruit d’une politique dynamique initiée dès 2008 par le SIG en matière de communication par Internet. Des projets tels que la plate-forme vidéo gouvernementale (PVG) ou France.fr (site de promotion de l’image de la France) lancés au cours de l’année 2010 ont permis de poursuivre ce dynamisme. Les évolutions technologiques - comme la consommation nomade sur mobile - ont également été utilisées pour communiquer sur l’action du Gouvernement auprès d’un public plus large. L’indicateur actuel a été remplacé au projet annuel de performances 2011 par un nouvel indicateur de performance axé sur la satisfaction à l’égard de la communication gouvernementale. Ce nouvel indicateur est mieux à même de rendre compte de l’ensemble des actions du SIG. Le service a néanmoins souhaité conserver le suivi du taux de pénétration de la toile gouvernementale dans son tableau de bord interne. Il sera notamment porté attention aux effets de la réduction du nombre de sites gouvernementaux à 60 sites sur l’évolution de cet indicateur (réduction de la toile gouvernementale préconisée par le député Franck Riester dans son rapport du 12 février 2010 « Amélioration de la relation numérique à l’usager »). OBJECTIF n° 3 : Maîtriser le coût des fonctions support
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### INDICATEUR 3.1 : Ratio d’efficience bureautique
 
@@ -894,7 +867,6 @@ Commentaires techniques
 Sources des données : Les données sont fournies par la division des systèmes d’information de la DSAF et la sous-direction des ressources humaines de la DSAF. Mode de calcul : Les résultats sont obtenus à partir du quotient suivant : Numérateur : coûts des postes de travail bureautique. Pour les coûts directs, les crédits de paiement de l’année N, l’unité est l’euro. Pour les coûts indirects, la technique de calcul des coûts liés à un homme-jour a été stabilisée. L’unité de calcul est l’homme-jour, avec l’hypothèse de calcul suivante : un homme jour est égal à un jour travaillé, et un ETP est égal à 218 hommes-jours. Dénominateur : nombre de postes de travail bureautique. Il s’agit de la moyenne du nombre de postes fonctionnels de l’année N-1 et de l’année N gérés par la DSI. Suite à la publication de la circulaire n°DF-2MPAP-09-3024 du ministère du budget, des comptes publics, de la fonction publique et de la réforme de l'État du 15 mars 2010, la DSAF a actualisé les modalités de calcul de l’indicateur d’efficience bureautique. La série historique a été reconstituée pour les années 2008 et 2009 selon ces nouvelles modalités afin de permettre une lecture cohérente de l’indicateur. Le périmètre correspond aux services et organismes soutenus par le Premier ministre, ceux directement sous l’autorité du Premier ministre, ainsi que les autorités non rattachées mais soutenues par la division des systèmes d’information (DSI).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 35 -->
 
 ### INDICATEUR 3.2 : Dépenses immobilières d’investissement et d’exploitation par m²
 
@@ -926,7 +898,6 @@ Commentaires techniques
 Sources des données : Les données sont fournies par la sous-direction des ressources humaines de la DSAF (système d’information VIRTUALIA). Cet indicateur est issu des travaux interministériels pilotés par la direction générale de l’administration et de la fonction publique (DGAFP). Mode de calcul : Les résultats sont obtenus à partir du quotient suivant : Numérateur : effectif gérant (ETPE) Dénominateur : effectif géré (personnes physiques). Les effectifs gérants sont les agents du BOP « soutien » qui assurent une fonction de gestion des personnels pour tout ou partie de leur activité. Ils occupent des fonctions d’administration, de paye, d’organisation de la formation, d’action sociale et de pilotage. Les effectifs gérés correspondent aux agents totalement ou partiellement gérés par la DSAF, qu’ils soient contractuels ou titulaires, agents des corps des services du Premier ministre (SPM) ou détachés dans les SPM, agents mis à disposition des SPM ou collaborateurs, à l’acte ou à la tâche. Les modalités de calcul sont conformes à la circulaire n°DF-2MPAP-09-3024 du ministère du budget. Elles tiennent compte cependant des particularités des SPM, qui accueillent de nombreux agents provenant d’autres départements ministériels, par l’entremise d’un détachement ou d’une mise à disposition. Dans ce dernier cas les gratifications indemnitaires sont gérées par la sous-direction des ressources humaines. L’indicateur prend également en compte les nombreux collaborateurs, à l’acte ou à la tâche, qui concourent à l’activité des services.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -959,7 +930,6 @@ Concernant le ratio d’entretien lourd, l’écart entre le prévisionnel mi 20
 - des opérations spécifiques réalisées dans le cadre du plan de relance : restauration et remplacement des menuiseries extérieures de l'hôtel Montalivet (programme 309) et restauration des façades de l'hôtel de Broglie (programme 309), en majorité payées en 2010.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 37 -->
 
 - une accélération du rythme de gestion : il a été possible de payer en 2010 une grande partie des travaux liés à la mise aux normes des cuisines de l’hôtel de Matignon et de la création de vestiaires pour le personnel.
 
@@ -997,7 +967,6 @@ Effectifs inclus dans le plafond d'emplois des services du Premier ministre (BOP
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Commentaires techniques
 
@@ -1012,7 +981,6 @@ Sources des données : La MILDT fournit les données à partir des documents sui
 L'objectif de performance de la MILDT rend compte de son rôle d’impulsion, de coordination et de sa capacité à mobiliser les ministères autour des objectifs finaux de baisse de la consommation et du trafic de stupéfiants. Inscrite dans une stratégie globale, la MILDT utilise tous les leviers de l'action publique pour, simultanément, mettre en œuvre une prévention globale, conduire une action résolue pour lutter contre le trafic de stupéfiants, intensifier et diversifier la prise en charge, développer la recherche et l'observation sur l'ensemble du champ des drogues, veiller à la coordination des actions internationales afin d'agir sur les flux internationaux de stupéfiants. A cet effet, la MILDT impulse et accompagne budgétairement les projets innovants des ministères et leur offre les outils d'information, de communication et de formation nécessaires. Avec un résultat global de 74%, le taux de réalisation en 2010 des 44 objectifs du plan est conforme aux prévisions initiales établies pour 2010. Ce résultat témoigne de la forte mobilisation, par la MILDT, des ministères autour des objectifs préventifs, répressifs et d’action internationale du plan gouvernemental. Pour ces champs d’action, les taux de réalisation compris entre 80% et 86% sont supérieurs aux prévisions. Concernant le champ « prévention », la priorité en 2010 a porté sur la re-légitimation de la place et du rôle des adultes qui s’est traduite par la mise en place d'assises de la parentalité. Une seconde action a été menée en direction du milieu professionnel où les usages de drogues posent des problèmes de santé, de sécurité et de coûts économiques. Le champ d’« application de la loi », a principalement concerné en 2010, les actions de lutte contre le trafic de précurseurs chimiques, la mise en place d'une structure interministérielle de gestion des biens saisis ainsi que la lutte contre la cybercriminalité. Dans le champ « international », l’année 2010 a permis, d’une part, de renforcer la coordination et, d’autre part, de mieux mutualiser, avec les partenaires européens, les actions de coopération à l'encontre des flux internationaux de produits stupéfiants, notamment en Afrique de l'Ouest. Toutefois, la MILDT a veillé à l’atteinte des objectifs par les différents ministères concernés, garantissant ainsi une approche équilibrée entre les différents champs. En matière de santé, l'accent a été mis en 2010 sur les publics vulnérables (jeunes consommateurs, sortants de prison, femmes enceintes) et sur la diversification de l'offre de soins. Simultanément, des démarches ont été engagées pour professionnaliser les acteurs de santé dans le domaine des addictions afin d'améliorer l'efficacité des prises en charge. La poursuite de ces actions devra s'accompagner d’un développement de la recherche en sciences humaines et sociales notamment au travers de collaborations renforcées avec les établissements publics de recherche.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 39 -->
 
 ### OBJECTIF n° 5 : Eclairer la décision politique en offrant une expertise reconnue
 
@@ -1034,7 +1002,6 @@ Sources des données : Le suivi des publications (rapports, recommandations et a
 L’activité du Centre d’analyse stratégique et des Conseils d’expertise et de prospective qui lui sont rattachés s’inscrit dans l’aide à la décision publique, ce qui exige de la part de leurs équipes réactivité et respect des délais afin de se conformer au mieux à l’agenda gouvernemental. En 2010, le Centre d’analyse stratégique et les organismes qui lui sont rattachés ont présenté 29 rapports, dont 15 pour le Centre d’analyse stratégique. Ce dernier a également produit 44 notes d’analyse au cours de l’année, soit la plus forte réalisation enregistrée depuis 2007. En 2010, l’objectif mesuré par le taux de publications présentées dans les délais fixés a atteint un taux de 75%, soit un niveau légèrement inférieur à celui de 2009. Toutefois, ce taux ne reflète pas véritablement l’activité développée en 2010. En effet, les changements intervenus dans l’équipe de direction du Centre d’analyse stratégique mais aussi parmi les chefs de département ont conduit à une adoption plus tardive du programme de travail qui n’a ainsi pas pu être lancé en début d’année. Les travaux n’ont donc pas pu être réalisés sur une année civile complète. Par ailleurs, le taux de réalisation correspond à un programme de travail beaucoup plus ambitieux que par le passé. En effet, alors que le Centre d’analyse stratégique produit en moyenne une quarantaine de notes d’analyse et une quinzaine de rapports, il avait été envisagé de réaliser 47 notes d’analyse et surtout 35 rapports (soit une augmentation de plus de 100%). Ces objectifs ont été d’autant plus difficiles à atteindre que le Centre d’analyse stratégique a connu en 2010 un renouvellement important de ses chargés de mission. Or, ce renouvellement, bien qu’inhérent au contexte des ressources humaines de l’institution, a conduit à l’engagement de ces études de manière différée. Enfin, le taux de réalisation de 75% ne rend pas compte des profondes modifications opérées en 2010 sur le format des publications du Centre d’analyse stratégique. En effet, un important travail a été mené pour rendre ces dernières à la fois plus accessibles au public le plus large mais aussi plus opérationnelles à destination des décideurs publics en faisant apparaître clairement dans les publications les propositions qui découlent de chaque analyse. A titre d’illustration, les thèmes du programme de travail abordés en 2010 ont notamment couvert le vieillissement, la santé, les sciences comportementales, les nouveaux enjeux de l’éducation, le logement, la lutte contre le changement climatique, les transports, les technologies du futur, l’innovation et la croissance ou encore la cession des actifs agricoles. A ce titre, 112 propositions ont été formulées dans les notes d’analyse et près de 120 dans les rapports. OBJECTIF n° 6 : Améliorer la sécurité des systèmes d’information de l’Etat
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### INDICATEUR 6.1 : Maturité globale en sécurité des systèmes d’information de l’Etat
 
@@ -1053,7 +1020,6 @@ Sources des données : Chaque département ministériel estime son niveau de mat
 La valeur de l'indicateur a, en 2010, poursuivi sa progression, dépassant légèrement l'objectif tel qu'il avait été revu, à la baisse, début 2010. Cette évolution montre que la maturité de l'État en matière de sécurité des systèmes d’information continue à progresser régulièrement. Il convient toutefois de noter que l’indice global masque de fortes disparités entre ministères. La prise de conscience de l'impérieuse nécessité de renforcer la sécurité des systèmes d'information est désormais bien assurée dans l'ensemble des ministères. Pour les projets nouveaux, des démarches de gestion des risques sont généralement conduites suffisamment en amont, et les mesures mises en place permettent de remplir une part croissante des objectifs de sécurité ainsi définis. Toutefois, la prise en compte de la sécurité dans les systèmes existants reste encore insuffisante. Des efforts restent également indispensables pour traduire dans les faits les risques identifiés en mesures concrètes, améliorer la supervision de la sécurité et assurer une défense dynamique et en profondeur des systèmes d'information.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 41 -->
 
 La publication du référentiel général de sécurité au Journal Officiel, en mai 2010, devrait être un puissant outil d’amélioration de la sécurité réelle des systèmes d’information de l’État. Il impose en effet à l'ensemble des autorités administratives de procéder à l'homologation de leurs systèmes d'information, par laquelle elles s'engagent sur les mesures à prendre, compte tenu de leur analyse des risques, et acceptent les vulnérabilités non couvertes. OBJECTIF n° 7 : Favoriser la transposition, dans les meilleurs délais, des directives européennes en droit interne
 
@@ -1086,12 +1052,10 @@ Sources des données : Les données sont fournies par le secteur juridique du SG
 Depuis 1997, la Commission européenne présente tous les six mois un état de la transposition des directives européennes en droit interne, établissant un classement des États membres en fonction du nombre de directives non encore transposées. En la matière, deux objectifs ont été successivement fixés. D’une part, le Conseil européen, réuni à Stockholm les 23 et 24 mars 2001, a invité les États membres à réduire leur déficit de transposition à 1,5%. Le Conseil européen, réuni à Bruxelles les 8 et 9 mars 2007, a par la suite décidé de ramener cet objectif de 1,5% de déficit maximum de transposition des directives du marché intérieur, à 1% de ces mêmes directives, à compter de 2009. D’autre part, lors du Conseil européen de Barcelone des 15 et 16 mars 2002, un nouvel objectif a été fixé, celui d’atteindre au printemps 2003, 100% de transposition pour les directives qui auraient dû être transposées plus de deux ans auparavant (dites directives de Barcelone). De fait, la transposition des directives intéressant le marché unique a beaucoup progressé. Le déficit de transposition moyen des États membres de l’Union européenne est ainsi passé de 6,3% en novembre 1997 à 1% en février 2009 (contre 1,2% en février 2008).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 En France, si le secrétariat général des affaires européennes (SGAE) a bien une mission d’impulsion et de coordination en matière de transposition des directives, son action n’en demeure pas moins indirecte et de nombreux autres acteurs jouent un rôle décisif dans l’action de transposition : les ministères, pour la rédaction des dispositions législatives et réglementaires, les cabinets ministériels et le cabinet du Premier ministre, avec l’appui du secrétariat général du Gouvernement, pour l’arbitrage sur le contenu et le calendrier de validation des textes, le Parlement, pour le calendrier d’adoption des dispositions législatives, le secrétariat général du Gouvernement, pour le suivi des contreseings et la publication des textes. Au 30 octobre 2010, le taux français de déficit de transposition des directives européennes, qui devrait être publié au printemps 2011 par la Commission (DG Marché intérieur), s’élevait à 0,8%, correspondant à 12 directives en retard sur un total de 1480. Il s’agit d’un excellent résultat, mais la comparaison avec les autres États membres montre que la majorité des États membres ont progressé sur la période concernée : il s’agit d’un effet favorable lié à la diminution du nombre de directives arrivant à échéance dans la période. Le taux de déficit risque de se dégrader en 2011 en raison, d’une part, de l’arrivée à échéance de très nombreuses directives fin 2010 et début 2011 et, d’autre part, d'un défaut persistant d'anticipation des échéances de la transposition par certaines administrations françaises, ce qui a conduit à définir une cible de 0,9% pour 2011. Ayant constaté des difficultés récurrentes tenant à l’élaboration d’échéanciers de transposition tardifs, à des analyses d’impact juridique approximatives pendant les négociations, ou à une circulation des informations insatisfaisantes, le Gouvernement et le Parlement ont décidé de réfléchir ensemble aux moyens d’améliorer les procédures internes nationales et d’anticiper les travaux de transposition, en s’inspirant de l’exemple d’autres États membres. Un groupe de travail associant le SGAE, le SGG et des membres des commissions des Affaires européennes (CAE) des assemblées a été inauguré le 27 janvier 2011. Les travaux de ce groupe devraient être finalisés à l’été 2011.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1145,7 +1109,6 @@ Précisions méthodologiques
 Les crédits de titre 2 ont été consommés à hauteur de 176 165 808 €, pour un montant en loi de finances initiale de 154 956 142 €.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Le montant des dépenses figurant dans la colonne réalisation 2010 du tableau « Dépenses de personnel » ne prend pas en compte les dépenses de CAS pensions, les dépenses liées aux collaborations ainsi que les dépenses hors PSOP. Les crédits ouverts en LFI ont évolué ainsi :
 
@@ -1181,7 +1144,6 @@ Le montant des dépenses figurant dans la colonne réalisation 2010 du tableau �
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 45 -->
 
 <!-- tableau id=p045-t113 pages=45 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -1230,7 +1192,6 @@ Répartition des effectifs : La consommation d’emplois du programme 129 en 201
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p046-t162 pages=46 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1266,7 +1227,6 @@ Répartition des effectifs : La consommation d’emplois du programme 129 en 201
 L’effectif du programme comporte une majorité de personnels titulaires (69%). Les actions 01 « Coordination du travail gouvernemental » et 11 « Stratégie et prospective » s’écartent de cette valeur moyenne. La forte proportion de personnels contractuels tient au fait que l’ensemble de ces services recherche des compétences ciblées, liées aux missions particulières qui leurs sont confiées. Par ailleurs, les personnels contractuels exercent des fonctions en majorité dans des métiers pour lesquels il n’existe pas de filière organisée au sein de la fonction publique, notamment les métiers de la communication, de la publication et de l’informatique de haut niveau. Une grande partie des membres de cabinets sont également des contractuels dont le contrat prend fin avec la cessation des fonctions de cabinet. Le taux de personnels de catégories A et A+ est élevé en raison des activités de conception relevant des services du Premier ministre. Seule l’action 10 « Soutien » comporte un fort taux de personnels de catégorie C (50%), compte tenu du regroupement sur cette action des agents en charge des fonctions support.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 47 -->
 
 <!-- tableau id=p047-t136 pages=47 -->
 - **Titre** : Ventilation des emplois - Réalisation 2010
@@ -1323,7 +1283,6 @@ L’effectif du programme comporte une majorité de personnels titulaires (69%).
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### Précisions méthodologiques
 
@@ -1371,7 +1330,6 @@ Par conséquent, le GVT solde en 2010 est de 500 984 €.
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 49 -->
 
 <!-- tableau id=p049-t137 pages=49 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1428,7 +1386,6 @@ Le montant total des crédits inscrits au PAP 2010 du programme 129 était, sur 
 178 000 € en AE et CP de T2 et 44 500 € en AE et CP de hT2, au titre du rattachement de la direction du développement de médias (DDM) au ministère de la culture et de la communication ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 - amendement gouvernemental de seconde délibération voté par le Sénat : majoration de 920 000 € en AE et
 
@@ -1455,7 +1412,6 @@ CP hT2, au titre de la réserve parlementaire. La ventilation de l’impact de c
 - relatifs aux AE affectées non engagées de titre 5 basculées automatiquement dans les systèmes d'information avec les opérations d'investissement dont elles sont le support, pour un montant total de 7 746 406 €, mouvement régularisé juridiquement dans l’arrêté de report ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 51 -->
 
 - des rattachements de fonds de concours et d’attributions de produits, pour un montant total en AE et en CP de
 
@@ -1478,7 +1434,6 @@ CP et en hors titre 2 pour un montant de 0,5 M€ en AE et CP ;
 CP. Il est enfin à noter que des remontées d’autorisations d’engagement hors titre 2 au programme ont été effectuées, afin d’être gelées par le CBCM auprès des SPM, correspondant à des AE de titre 5 non recyclables des années antérieures, suite aux nettoyages des opérations d’investissement, pour un montant total de 481 404 € en AE hT2.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p052-t184 pages=52 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1524,7 +1479,6 @@ En 2010, la consommation totale de crédits de paiement du programme 129 « Coor
 - 239 324 669 € sur des engagements 2010. Les dépenses de titre 2, d’un montant de 176 165 808 €, ne portent que sur des engagements 2010. La ventilation, entre services relevant du programme 129, de la consommation des crédits de paiement des autres titres en 2010 est la suivante. Cette ventilation est corrigée des diverses erreurs d’imputation constatées entre les BOP et les actions du programme, sauf les consommations effectuées à partir de délégations de crédits MILDT (action 15) sur l’action 01.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 53 -->
 
 <!-- tableau id=p053-t117 pages=53 -->
 | Entités | Consommation totale en CP | Couverture des engagements antérieurs à 2010 | Couverture des engagements 2010 |
@@ -1572,7 +1526,6 @@ Le montant total des engagements non couverts par des paiements au 31 décembre 
 - En titre 3 : Un montant total de restes à payer de 24,8 M€ correspond à la couverture des engagements pluriannuels sur des dépenses de fonctionnement, et concernent principalement les baux. En effet, un montant total de 10,1 M€, dont 9,3 M€ au seul titre du renouvellement pour 6 ans en 2010 du bail du 18 rue Vaneau, est destiné aux baux privés contractés sur les crédits de l’action 10. Les dépenses de fonctionnement conduites en vue de la prochaine installation du SGAE dans des locaux gérés par la DSAF génèrent un montant de restes à payer de 2,5 M€. De la même manière, la reprise en gestion du bâtiment du 20 avenue de Ségur conduit à un solde d’engagements non liquidés d’un montant d’1 M€.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Un montant de restes à payer de 1,5 M€ correspond aux dépenses d’entretien immobilier, 4 M€ correspondent aux marchés de fonctionnement logistique (notamment la reconduction en fin d’année du marché de nettoyage), 1,2 M€ sont liés aux dépenses automobiles, 3,5 M€ correspondent aux dépenses de fonctionnement informatique (dont les projets informatiques à caractère pluriannuel imputés sur des crédits de titre 3), et 1 M€ sont justifiés par les restes à payer sur les divers postes de fonctionnement courant (frais de déplacements, études, remboursements des personnels mis à disposition par des opérateurs de l’Etat, formation, action sociale). Ce montant total de restes à payer en titre 3 est prévu d’être liquidé en 2011 à hauteur de 11,8 M€.
 
@@ -1617,7 +1570,6 @@ Ce montant de 3,97 M€ correspond notamment à la couverture d’engagements co
 Les autres engagements non couverts par des paiements au 31 décembre 2010 sont d’un montant de 1,1 M€ et concernent notamment le SGAE, l’intendance et le GIC. Ce solde est prévu d’être liquidé dans son intégralité en 2011.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1647,7 +1599,6 @@ La consommation en titre 2  sur l’action 01 du Programme 129 s’est élevée 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1679,7 +1630,6 @@ Le montant des crédits inscrits au PAP 2010 pour couvrir l’exécution des dé
 -du report des AE affectées en titre 5 sur des opérations d’investissement mais non engagées au 31 décembre 2009 : 0,34 M€ en AE ; - du report de crédits de fonds de concours, d’un montant de 0,11 M€ en CP ; - d’un fonds de concours 2010 de 0,38 M€ en AE et CP, correspondant à un partenariat de gestion avec la Commission européenne, portant sur la communication sur l’Europe ; - du dégel de la quote part attribuée au SIG de la contribution au Fonds Etat exemplaire, pour un montant de 0,19 M€ en AE et CP ; - d’un abondement d’1 M€ en AE, issu des crédits disponibles au programme, pour couvrir des dépenses nouvelles de communication ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 57 -->
 
 -d’un dégel de la réserve de précaution d’1 M€ en AE et CP et d’un décret de virement d’1 M€ en AE et CP, pour couvrir les dépenses d’un projet de campagne de communication relative à la réforme des retraites ; - plusieurs mouvements de fongibilité entre actions du programme, pour un montant cumulé au profit du SIG de 0,08 M€ en AE et 0,5 M€ en CP. La consommation des crédits de titre 3 du SIG s’est élevée en fin d’exercice à :
 
@@ -1704,7 +1654,6 @@ Les dépenses d’investissement effectuées sur l’action 01 relèvent dans le
 -la création du portail « France.fr », pour un montant de 514 454 € en AE et 645 199 € en CP ; - la création d’une plate-forme interministérielle de contenus vidéo, pour un montant de 134 074 € en AE et 590 149 € en CP ; - la réalisation de prestations Web diverses pour un montant de 143 272 € en AE et 39 220 € en CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p058-t150 pages=58 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1743,7 +1692,6 @@ La montée en puissance des effectifs de l’Agence nationale de la sécurité d
 Le montant total des crédits des autres titres de l’action 02, inscrits au PAP pour 2010, était d’un montant de 174 235 275 € en AE et 160 635 275 € en CP. Les crédits votés en LFI ont évolué sous l’effet des amendements adoptés lors de l’examen du projet de loi de finances par l’Assemblée nationale et par le Sénat :
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 59 -->
 
 -amendement gouvernemental de deuxième délibération voté par l’Assemblée nationale : réduction de 1 062 807 € en AE et 737 286 € en CP, au titre de la taxation interministérielle ; - amendement gouvernemental de deuxième délibération voté par le Sénat : augmentation de 30 000 € en AE et en CP au titre de la réserve parlementaire. Secrétariat général de la défense et de la sécurité nationale (SGDSN)
 
@@ -1754,7 +1702,6 @@ Précisions générales sur la consommation des crédits du SGDSN : La consommat
 Les crédits de fonctionnement destinés aux directions et services soutenus par le SGDSN s’élèvent à 19 041 K€ d’AE et 19 999 K€ de CP. Ils comprennent notamment ceux de l’agence nationale de la sécurité des systèmes d’information (ANSSI). Actions spécifiques dans le domaine de la défense et la sécurité nationale : 421 K€ en AE et 555 K€ en CP ont été dépensés au profit d’actions spécifiques, notamment interministérielles, dans ce domaine. L’écart par rapport à la prévision est principalement dû à un financement de ces actions pour des mouvements de crédits inter ou infra-programme (3 067 K€ en AE et en CP). Prévention des risques NRBC-E : 556 K€ en AE et 412 K€ en CP ont été dépensés dans les différents projets d’études et d’expérimentation menés dans le domaine de la prévention des risques nucléaires, radiologiques, biologiques et chimiques (NRBC) ou explosifs (E). L’écart avec la prévision est dû à un décalage sur l’année 2011 du règlement des moyens destinés au détachement central interministériel d’intervention technique (DCI) financés par le budget du SGDSN. Actions spécifiques dans le domaine de la sécurité des système d’information (SSI) : 3 521 K€ en AE et 4 177 K€ en CP ont financé des études et projets de développement dans le domaine SSI, tant sur les outils et référentiels nationaux à la charge de l’ANSSI que sur la sécurisation des réseaux sensibles d’information et de communication de l’Etat. La réalisation a largement dépassé la prévision, notamment dans le cadre de la montée en puissance du centre opérationnel de la SSI (1 779 K€ en AE et 1 645 K€ en CP) en partie imputée en prévision sur les dépenses d’investissement. Fonctionnement opérationnel des réseaux gouvernementaux sécurisés d’information et de communication : 5 633 K€ en AE et 6 610 K€ en CP ont été consacrés au fonctionnement des réseaux sécurisés interministériels à la charge de l’ANSSI, et à titre principal le réseau téléphonique RIMBAUD et l’intranet ISIS. L’exécution est conforme à la prévision. Dépenses informatiques : 1 732 K€ en AE et 1 245 K€ en CP ont été consacrés aux dépenses de renouvellement et de maintenance des réseaux et terminaux informatiques non spécifiques en service au SGDSN et à l’ANSSI. L’écart avec la prévision est dû en partie à l’inscription prévisionnelle en immobilisation de dépenses constatées en charges suite au changement début 2010 du critère d’imputation comptable des immobilisations de cette nature. Les besoins de montée en puissance de l’ANSSI en moyens informatiques ont également été sous-estimés en prévision. Dépenses immobilières : Les dépenses liées aux locaux occupés par les directions et services soutenus par le SGDSN représentent 2 049 K€ en AE et 1 886 K€ en CP. L’écart avec la prévision est essentiellement dû à l’imputation en charge de travaux de rénovation immobilière, induits par la montée en puissance des effectifs de l’ANSSI, qui avaient été programmés dans le PAP en dépenses d’investissement. Le loyer budgétaire acquitté par le SGDSN (472 K€ en AE et en CP) a été conforme à la prévision.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Autres dépenses de fonctionnement courant : 3 636 K€ en AE et 3 642 K€ en CP ont été consommés pour les dépenses de fonctionnement courant autres que celles immobilières et informatiques. Ce poste comprend notamment des fournitures et services, tels que les frais de télécommunication, les frais de déplacement du personnel et les dépenses d’action sociale (à titre principal la participation aux frais de restauration tant du restaurant inter administratif que du personnel de permanence). La consommation des dépenses indivises de soutien (incluant les dépenses immobilières et informatique) est globalement conforme à la prévision. Enfin, une partie des programmes interministériels inscrits au PAP en opérations d’investissement ont fait l’objet de dépenses imputées en compte de classe 6 pour un montant de 1 021 K€ en AE et 1 000 K€ en CP.
 
@@ -1771,7 +1718,6 @@ La dotation des fonds spéciaux s’élevait en LFI 2010 à 53,9 M€ en AE et C
 -décret de transfert n° 2010-896 du 29 juillet 2010 : 3,5 M€ en AE et CP ; - décret de transfert n° 2010-1476 du 2 décembre 2010 : 5 M€ en AE et CP ; - décret pour dépenses accidentelles et imprévisibles du 18 octobre 2010 : 1,8 M€ en AE et CP ; - mouvement de fongibilité au sein du programme 129 depuis le SGDSN : 0,3 M€ en AE et CP. Les crédits ouverts au 31 décembre 2010 au profit des fonds spéciaux s’élèvent par conséquent à 64,5 M€ en AE et CP. La consommation de crédits de titre 3 constatée en 2010 sur l’action 02, sous-action « GIC + DGSE (fonds spéciaux) », du programme 129 est de 60,1 M€ en AE et 59,9 M€ en CP. Les dépenses à caractère non sensibles du GIC, incluses dans le montant global des dépenses de titre 3 et qui s’élèvent à 0,3 M€ en AE et 0,1 M€ en CP, suivent la procédure normale de paiement et non celle relative aux fonds spéciaux. Les engagements non liquidés s’élèvent à 0,2 M€, et correspondent à des commandes tardives passées par le GIC, dont le règlement sera assuré en 2011. Il est à noter cependant que la consommation en titre 3 des fonds spéciaux et du GIC est en réalité de 64,5 M€ en AE et 64,3 M€ en CP. En effet, un montant de 4,4 M€ en AE et CP a été imputé par erreur sur l’action 10, et correspond au versement de l’échéance du mois de juin 2010.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 61 -->
 
 <!-- tableau id=p061-t188 pages=61 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1791,7 +1737,6 @@ Prévention des risques NRBC-E Les dépenses d’équipement dans ce domaine s�
 -la mise en place de capacités de détection des attaques informatiques n’a pas nécessité en 2010 de lancement d’une opération d’investissement tel que prévu en PAP pour un montant de 2 M€, mais des dépenses imputées essentiellement en charge ; - l’avancement du programme d’acquisition de matériels de sécurisation susmentionné a conduit à réduire les engagements en 2010 par rapport à la prévision pour un montant de 0,8 M€ ; - un décalage sur les calendriers de notification de certains programmes. Ainsi, le programme de réalisation d’un logiciel de phonie sécurisée adaptée au PDA sécurisé « hermès » des hautes autorités de l’État a été notifié fin 2009 alors que la programmation en PAP prévoyait un engagement en 2010 pour un montant de 2,3 M€. De même, plusieurs projets de développement de nouveaux produits de sécurité gouvernementaux, pour un montant prévu de 3 M€, ont pris du retard et n’ont pas été engagés en 2010.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Autres dépenses immobilisées 593 K€ en AE et 715 K€ en CP ont été consacrés aux travaux de rénovation immobilière et à l’acquisition de matériels informatiques et de télécommunications immobilisables. La forte sous exécution de ce type de dépenses, outre les observations précédemment indiquées sur les nouvelles règles en matière d’imputation comptable des immobilisations, est liée au décalage constaté sur la réalisation des investissements immobiliers prévus pour le développement des capacités d’accueil, en bureaux et locaux techniques, dans le cadre de la création de l’ANSSI et de l’augmentation de ses effectifs et de ses activités par rapport à l’ex-DCSSI. Programmes interministériels 47 069 K€ en AE et 42 059 K€ en CP ont été consacrés au financement par le SGDSN de la poursuite de projets interministériels relatifs aux capacités techniques interministériels et au développement de produits de sécurité informatique. Pour les projets dont des services du ministère de la défense assurent la maîtrise d’œuvre, 44,87 M€ en AE et 39,78 M€ en CP ont été transférés par décret au budget de ce ministère. Les écarts par rapport à la prévision sont dus au retard pris sur l’avancement du programme de modernisation des produits de sécurité induisant un moindre besoin en crédits de paiement et inversement un versement avancé d’autorisations d’engagement sur le programme de cryptophonie de nouvelle génération pour lequel le terminal sécurisé de téléphonie « Teorem » est entré en phase de production.
 
@@ -1809,7 +1754,6 @@ Autres dépenses immobilisées 593 K€ en AE et 715 K€ en CP ont été consac
 Intervention auprès d’entreprises via OSEO 150 K€ en AE et en CP ont été versés en 2010 à l’opérateur OSEO Innovation dans le cadre du cofinancement de projets innovants de PME ou PMI dans le domaine de la sécurité des systèmes d’information. Outil d’incitation au développement de produits de sécurité informatique par des entreprises françaises, la sollicitation des sociétés du secteur et l’adéquation des projets satisfaisant aux critères de sélection de l’ANSSI n’a pas permis d’atteindre l’enveloppe prévue au PAP. Subvention CSFRS 295 K€ ont été versé au groupement d’intérêt public du Conseil supérieur de la formation et de la recherche stratégiques (CSFRS). Groupement dont la convention constitutive a été approuvée par avis du 17 novembre 2009, la contribution financière du Premier ministre à ce GIP n’était pas arrêtée lors de l’établissement du PAP. Subvention HCFDC 60 K€ en AE et en CP, dont 30 K€ au titre de la réserve parlementaire, ont été versés en vertu d’une convention entre le SGDSN et le Haut Comité Français pour la défense Civile (HCFDC), association ayant pour objet de contribuer à la réflexion sur la doctrine, l’organisation et les techniques en matière de sécurité sociétale. Le SGDSN a également contribué au financement d’une étude de l’OCDE sur les futures crises mondiales pour un montant de 25 K€ en AE et en CP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 63 -->
 
 <!-- tableau id=p063-t147 pages=63 -->
 - **Titre** : ACTION n° 03 : Coordination de la politique européenne
@@ -1858,7 +1802,6 @@ Le montant total des crédits des autres titres de l’action 03, inscrits au PA
 -amendement gouvernemental de deuxième délibération voté par l’Assemblée nationale : réduction de 27 518 € en AE et 21 820 € en CP, au titre de la taxation interministérielle. A cela s’ajoute une prévision de rattachements de fonds de concours et d’attributions de produits estimée à 450 000 € en AE et en CP pour 2010.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 La dotation de l’action « Coordination de la politique européenne » est composée de crédits propres au BOP du Secrétariat général des affaires européennes et d’un fonds de concours émanant du Conseil de l’Union européenne destiné au remboursement forfaitaire des frais de transports des experts français participant aux réunions ou groupes du Conseil (Montant du fonds de concours réellement perçu en 2010 : 432 277 €). Ce fonds de concours fait l’objet, chaque année, d’un transfert de crédits vers les programmes bénéficiaires au sein du budget général. L’exécution des dépenses s’élève à 2 445 354 € en CP et se répartit sur les postes suivants :
 
@@ -1886,7 +1829,6 @@ La consommation en titre 2 sur l’action 05 du Programme 129 s’est élevée �
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 65 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1928,7 +1870,6 @@ Les crédits de personnel de l’action 10 correspondent aux crédits destinés 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1978,7 +1919,6 @@ CP ;
 - création des structures de pilotage et de soutien, au sein du SGG et de la DSAF, de la réforme de l’administration territoriale : 0,38 M€ en AE et CP.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 67 -->
 
 Les crédits prévus en loi de finance initiale pour 2010, abondés des divers compléments effectués en cours de gestion, ont couvert les dépenses suivantes :
 
@@ -2030,7 +1970,6 @@ Concernant les baux privés, ceux-ci ont constitué une dépense supérieure aux
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les baux concernant les locaux situés au 54, rue de Varenne et au 39, rue Saint Dominique se sont achevés en 2010 et n’ont pas été renouvelés.
 
@@ -2059,7 +1998,6 @@ Les axes prioritaires du plan de formation 2010 qui ont été mis en œuvre sont
 Les dépenses d’action sociale sont destinées à la restauration administrative, à l’organisation du spectacle de Noël offert à l’ensemble des enfants des agents des services du Premier ministre, aux divers frais médicaux (pharmacie, honoraires médicaux), aux diverses subventions versées notamment aux associations œuvrant en matière sociale, culturelle ou sportive, et ouvertes aux agents et anciens agents des services du Premier ministre. Les dépenses d’action sociale sont également destinées au paiement des permanences juridiques.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 69 -->
 
 ### -les études : 0,3 M€ en AE et 0,4 M€ en CP
 
@@ -2103,7 +2041,6 @@ Celui-ci comprend la poursuite des opérations préalablement engagées pour un 
 -la création d’un passage entre les bâtiments situés au 32, rue de Babylone et le 57, rue de Varenne ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 -l’opération relative à l’amélioration du studio télé situé au 58, rue de Varenne ;
 
@@ -2139,7 +2076,6 @@ Les achats de biens immobilisés représentent 0,9 M€ en AE et 0,05 M€ en CP
 Les crédits d’intervention sont destinés aux subventions accordées par l’Union pour la Méditerranée. La Mission Interministérielle Union pour la Méditerranée (UPM) a initié la création d’un programme expérimental nommé « FARO » (Fonds d'Amorçage, de Réalisation et d'Orientation), en collaboration avec trois autres partenaires : l’Agence française de développement, OSEO innovation et la Caisse des dépôts et consignations. Ce programme a pour vocation de soutenir des petites entreprises innovantes françaises qui veulent construire leur projet à l'international sur les priorités de l'Union pour la Méditerranée, avec pour finalité de constituer un réseau de petites structures capables de cofinancer des projets de petites et moyennes entreprises. Le porteur de projet doit répondre aux critères communautaires sur l'innovation et vouloir bâtir son projet avec au moins deux partenaires du Sud de la Méditerranée. Il est prévu à la fin de l’année 2011 voire au début de l’année 2012 une étude d'impact de ce dispositif de soutien pour décider de sa pérennisation, de sa modification ou de son abrogation.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 71 -->
 
 <!-- tableau id=p071-t186 pages=71 -->
 - **Titre** : En 2010, le montant de la participation de l’UPM s’élève à 0,25 M€ en AE et 0,12 M€ en CP. ACTION n° 11 : Stratégie et prospective
@@ -2176,7 +2112,6 @@ Le montant total des crédits des autres titres inscrits au projet annuel de per
 -amendement gouvernemental de deuxième délibération voté par le Sénat : abondement de la dotation du titre 6 à hauteur de 20 000 € en AE et CP au titre de la réserve parlementaire.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 A cela s’ajoute une prévision de rattachements de fonds de concours et d’attributions de produits estimée à 73 000 € en AE et en CP pour 2010. Pour l’action 11 « Stratégie et Prospective », le montant exécuté des dépenses de fonctionnement s’élève, en 2010, à 8 298 483 € en autorisations d’engagement. Concernant les crédits de paiement, 8 276 405 € ont été consommés, dont 1 684 172 € portant sur des engagements antérieurs à 2010.
 
@@ -2215,7 +2150,6 @@ Le montant exécuté des autres dépenses de fonctionnement s’est élevé à 0
 En 2010, les dépenses exécutées de titre 6 pour l’action 11 « Stratégie et Prospective » se sont élevées à 5 512 286 € en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 73 -->
 
 Ces crédits ont été utilisés pour verser des subventions respectivement à l’Institut de recherches économiques et sociales (3,508 M€), à l’Institut français des relations internationales (1,579 M€), à l’Institut de relations internationales et stratégiques (0,245 M€), à la Fondation pour l’innovation politique (0,160 M€) et à l’Institut Thomas More (0,020 M€). ACTION n° 13 : Ordre de la Légion d’honneur
 
@@ -2250,7 +2184,6 @@ Le montant total des crédits des autres titres de l’action 13, inscrits au PA
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2282,7 +2215,6 @@ La consommation en titre 2 s’est élevée à 1 715 667 € pour une dotation d
 - A+ : 5 - A : 6 - B : 0 - C : 5 - Contractuels : 4
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 75 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2315,7 +2247,6 @@ Les dépenses de fonctionnement de la MILDT sont composées :
 -de dépenses de fonctionnement classiques à hauteur de 0,5 M€. Celles-ci concernent le fonctionnement courant de la structure : frais de déplacement, de représentation, de documentation, auxquels s’ajoute le remboursement de deux personnels mis à disposition par la Caisse Primaire d'Assurance Maladie. La consommation des crédits de fonctionnement est largement supérieure à l'estimation initiale inscrite dans le Projet Annuel de Performance 2010. Deux raisons expliquent cette différence. La première déjà évoquée concerne la disposition plus importante des crédits issus du fonds de concours, qui ont permis au titre de la coordination de financer des projets de prévention, sur la part « Prévention » de ce fonds réservée à la MILDT. La seconde raison est liée à la modification de la nomenclature d'exécution de la loi de finances initiale 2010 et de la suppression de la notion de seuil par lot pour l'imputation en immobilisation des achats de matériels. De ce fait, davantage d'achats, inscrits auparavant en dépenses d'investissement, l'ont été en 2010 en dépenses de fonctionnement.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2346,7 +2277,6 @@ Les dépenses d'investissement sont effectuées par les services gestionnaires d
 Une partie du budget d’intervention de la MILDT est destinée à la mise en œuvre du plan gouvernemental par des chefs de projet MILDT dans  les départements. Ceux-ci mènent en particulier des actions de prévention avec l'aide des acteurs locaux. En 2010, la MILDT a mis en place un dispositif d'appui régional aux chefs de projets en région, sous forme d'un appel à projets à partir d'un cahier des charges, en remplacement des Centres d'Information Régionaux sur les Drogues et les Dépendances, adossés uniquement au réseau associatif socio-sanitaire. Cet appel à projets a été lancé dans chaque région auprès de l'ensemble des organismes publics et privés susceptibles d'y répondre. En 2010, ce dispositif a été mis en place progressivement dans vingt régions pour un montant de 2,4 M€ contre 2,9 M€ programmés. A terme, la totalité des régions métropolitaines devrait être couverte. Parmi les dépenses d'intervention de la MILDT, figurent également des contributions à des organismes internationaux (Conseil de l'Europe, Organisation des Nations Unies Contre la Drogue et la Criminalité - ONUDC) ainsi que des crédits destinés à la recherche. Ces crédits ont été consommés en totalité.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2010 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 77 -->
 
 ## OPÉRATEURS
 
@@ -2382,7 +2312,6 @@ Une partie du budget d’intervention de la MILDT est destinée à la mise en œ
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2010 fait référence aux plafonds votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificative 2010.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2010 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2422,7 +2351,6 @@ Cet institut, établissement public administratif placé sous la tutelle du Prem
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2010 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 79 -->
 
 <!-- tableau id=p079-t131 pages=79 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2472,7 +2400,6 @@ Cet institut, établissement public administratif placé sous la tutelle du Prem
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision 2010 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificatives 2010.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2010 -->
 
 Les effectifs rémunérés par le budget de l’établissement présents au 31 décembre 2010 s’élèvent à 104 ETP. Les 5 emplois en fonction dans l’opérateur rémunérés par d’autres ministères sont :
 
@@ -2485,7 +2412,6 @@ L’exécution du budget de l’établissement public en 2010 est le premier exe
 -Les enjeux et les orientations stratégiques de la mise en place de la réforme de l’Institut, du budget et des emplois de l’opérateur sur la période 2011-2013 en concordance avec la programmation triennale des finances publiques ont été débattus au cours de l’année 2010 et des objectifs de performance sur cette période ont pu être établis conjointement dans ce cadre de pilotage stratégique ; - Un contrat de performance 2011-2013 a été signé entre le directeur de l’Institut et le secrétaire général de la défense et de la sécurité nationale ; - Une lettre de mission a été concomitamment adressée au directeur par sa tutelle.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2010 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 81 -->
 
 ### INHES-J - INSTITUT NATIONAL DES HAUTES ÉTUDES DE LA SÉCURITÉ ET DE LA JUSTICE
 
@@ -2525,7 +2451,6 @@ Créé par le décret n° 2009-1321 du 28 octobre 2009, l’Institut national de
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2010 -->
 
 <!-- tableau id=p082-t131 pages=82 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2560,7 +2485,6 @@ Créé par le décret n° 2009-1321 du 28 octobre 2009, l’Institut national de
 Le budget 2010 de l’INHESJ est le premier exercice du nouvel institut créé au 1er janvier 2010. Il a été élaboré en fonction de cadrage d’actions d’autant plus hypothétiques que le nouvel institut devait déménager de ses locaux situés à la Plaine Saint Denis vers une implantation provisoire au sein du site de l’Ecole Militaire. Les orientations d’actions ont été définies postérieurement par le conseil d’administration et la tutelle, dans le cadre d’un projet d’établissement et de programmes pédagogiques rénovés. L’Institut et sa tutelle finalise la rédaction d’un contrat triennal de performance sur la période 2011-2013. La prise en charge des personnels en provenance des divers ministères s’est effectuée tout au long du premier semestre 2010 sur la base d’une enveloppe de rémunérations déterminée dans le budget primitif à partir d’estimation des rémunérations qui devaient être versées aux agents. Les salaires de ces derniers n’étaient, début janvier 2010, pas connus avec toute la précision nécessaire mais estimés à partir de la base des montants des transferts effectués dans le cadre de la procédure d’élaboration du PLF 2010 par les administrations d’origine. De surcroît, certains postes, devenus vacants au cours de l’exercice 2010 ou pour cause de changement d’implantation géographique ou de statuts (changement d’autorité de tutelle), n’ont pas fait l’objet d’un remplacement immédiat, lequel a été reporté dans le temps pour tenir compte de la mise en place du nouvel Institut, avec tout ce que cela comporte (changement profond d’organigramme, définition de nouvelles orientations d’actions, évaluation des moyens nécessaires à chacune de celles-ci). Cette situation explique l’écart entre la prévision et la réalisation sur l’enveloppe Personnel. En ce qui concerne l’enveloppe Fonctionnement, la réalisation est proche de la prévision puisqu’elle s’élève à 5 101 K€ pour 5 131 K€ budgétés. Toutefois, il était prévu un prélèvement sur le fonds de roulement afin de pourvoir aux frais engendrés par le déménagement et l’installation de l’Institut à l’Ecole Militaire. Une bonne maîtrise des dépenses ainsi qu’une réalisation supérieure à la prévision en matière de recettes a permis d’assurer ces dépenses sans qu’il soit nécessaire de procéder au prélèvement ci-dessus évoqué. GRANDE CHANCELLERIE DE LA LÉGION D’HONNEUR
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2010 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 83 -->
 
 <!-- tableau id=p083-t343 pages=83 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2608,7 +2532,6 @@ Le budget 2010 de l’INHESJ est le premier exercice du nouvel institut créé a
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2010 -->
 
 ### Compte de résultat
 
@@ -2648,7 +2571,6 @@ La différence entre le montant net de la dépense et le montant prévisionnel r
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision 2010 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificatives 2010.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2010 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 85 -->
 
 ### CHANCELLERIE DE L’ORDRE DE LA LIBÉRATION
 
@@ -2699,7 +2621,6 @@ La différence entre le montant net de la dépense et le montant prévisionnel r
 (1) soumis à l’approbation du conseil d’administration Les 320 000 € concernent un versement de crédits issus du plan de relance, destinés à la réalisation de travaux de rénovation du musée de l’Ordre de la Libération. Les 28 000 € proviennent de dons divers pour ces mêmes travaux. Enfin, l’absence de demande de remboursement des personnels mis à disposition par le ministère de la Défense, évoqué dans le tableau précédent, explique le montant figurant sur la ligne « Capacité d’autofinancement ».
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2010 -->
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2740,7 +2661,6 @@ Comme indiqué dans l’avertissement ci-dessus, le montant des dépenses de fon
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2010 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 87 -->
 
 ### COMPTES FINANCIERS 2010 DE L’OPÉRATEUR
 
@@ -2797,7 +2717,6 @@ Comme indiqué dans l’avertissement ci-dessus, le montant des dépenses de fon
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision 2010 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificatives 2010.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2010 -->
 
 Le plafond des emplois est augmenté de 1 ETP en 2010 compte tenu du transfert de la fonction documentaire nationale à l'OFDT. On constate toutefois un taux de réalisation de 93.6% du fait des entrées-sorties de personnels en cours d'année. ANALYSE DES RÉSULTATS
 
@@ -2834,7 +2753,6 @@ On constate un taux d'exécution budgétaire de 88.7% en 2010. Le fonctionnement
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2010 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 89 -->
 
 <!-- tableau id=p089-t131 pages=89 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2868,7 +2786,6 @@ On constate un taux d'exécution budgétaire de 88.7% en 2010. Le fonctionnement
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision 2010 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificatives 2010. L’ensemble du personnel du CIFAD est mis à disposition à titre gracieux par les ministères membres du GIP.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3120,7 +3037,6 @@ DEVELOPPEMENT DES ENTREPRISES ET DE L’EMPLOI
 DEVELOPPEMENT DES ENTREPRISES ET DE L’EMPLOI
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2010 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 91 -->
 
 <!-- tableau id=p091-t171 pages=91 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3167,7 +3083,6 @@ L’action 10 « Soutien » comprend les dépenses de personnels, de fonctionnem
 Les dépenses de cette action sont déversées pour 89,7 % dans la seule action 01 « Coordination du travail gouvernemental ». Le déversement s’effectue principalement au profit des cabinets relevant du Premier ministre, le secrétariat général du Gouvernement et le service d’information du Gouvernement. La direction des services administratifs et financiers des services du Premier ministre (DSAF), qui met en œuvre l’action « Soutien », assure des prestations au profit de plus d’une vingtaine de services du programme. Ces prestations correspondent à des services dans le domaine des ressources humaines (formation, action sociale, carrière et mobilité, administration frais de déplacements et de représentation), de la logistique, de l’informatique et de la téléphonie fixe et mobile (installation, dépannage) ainsi que de la gestion financière.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2010 -->
 
 Les dépenses de l’action « Soutien » sont déversées conformément aux règles suivantes :
 
@@ -3196,7 +3111,6 @@ L’exercice 2010 laisse apparaître une sous consommation de l’ordre de 18,3 
 En outre le déversement en provenance de l’action 10 est supérieur à celui déterminé pour la LFI 2010.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2010 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 93 -->
 
 <!-- tableau id=p093-t143 pages=93 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -3239,7 +3153,6 @@ En outre le déversement en provenance de l’action 10 est supérieur à celui 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2010 -->
 
 Modalités de déversement
 
@@ -3258,7 +3171,6 @@ Les déversements externes du programme 129 concernent les programmes 308 « Pro
 L’écart constaté après déversements internes entre la LFI et le projet de loi de règlement (-18,35 M€) est amplifié par celui relatif aux déversements externes (-6,50 M€). Celui-ci s’explique par la non prise en compte en LFI du déversement croisé entre la mission « Défense » et le programme 129 (+29,62 M€) et du transfert au titre de la rémunération des DDI et DDI adjoints (-36,83 M€).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2010 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 95 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3287,7 +3199,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2010 -->
 
 <!-- tableau id=p096-t113 pages=96 -->
 |  |  |
@@ -3335,7 +3246,6 @@ Le solde des déversements internes (68,27 M€) et externes (-8,67 M€) utilis
 # PROGRAMME 308
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2010 Protection des droits et libertés Programme n° 308 99 -->
 
 ### PROGRAMME 308
 
@@ -3353,7 +3263,6 @@ Le solde des déversements internes (68,27 M€) et externes (-8,67 M€) utilis
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Protection des droits et libertés Programme n° 308 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3374,7 +3283,6 @@ Le programme « Protection des droits et libertés » rassemble dix autorités a
 - éclairer le citoyen sur la défense des droits et libertés. L’analyse des résultats du programme sur l’année 2010 adopte tour à tour le point de vue du citoyen, du contribuable et de l’usager. Du point de vue des citoyens, le pourcentage d’entre eux s’estimant suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant continue de se situer à un niveau élevé (34%). Ce constat illustre l’efficacité de la commission nationale de l’informatique et des libertés (CNIL) dans son rôle d’information de la population. Le nombre de lieux de privation de liberté contrôlés, en 2010, reste important avec 140 lieux visités. Il est à noter que le contrôleur général des lieux de privation de liberté (CGLPL) a consacré cette année davantage de temps pour chacune de ses visites. Les lieux de détention contrôlés en 2010 ont sollicité fortement ses équipes. Du point de vue du contribuable, la Haute autorité de lutte contre les discriminations et pour l’égalité (HALDE) augmente pour la troisième année consécutive son efficience dans le traitement de ses dossiers. Chaque « équivalent temps plein » (ETP) d’agents traitant a examiné, en 2010, plus de 261 dossiers, soit 46 dossiers supplémentaires par rapport à 2009. Cet effort a permis à la HALDE de traiter en 2010 plus de dossiers qu’elle n’en a reçu, diminuant d’autant le nombre de ses dossiers non encore traités des années antérieures. Du point de vue de l’usager, le conseil supérieur de l’audiovisuel (CSA) a poursuivi son programme d’extension de la couverture de la télévision numérique terrestre (TNT) en intégrant en 2010 les territoires d’outre-mer. L’atteinte, pour le mois de novembre 2011, d’un taux de couverture de 95% du territoire national peut, d’ores et déjà, être envisagée. Les résultats relatifs au délai moyen d’instruction des dossiers du Médiateur de la République, de la commission nationale de déontologie de la sécurité (CNDS), de la commission d'accès aux documents administratifs (CADA) et de la commission nationale de contrôle des interceptions de sécurité (CNCIS), nécessitent une analyse différenciée. S’agissant du Médiateur, dont l’objectif est de défendre et protéger efficacement les droits et les libertés, le délai moyen d’instruction des dossiers est réduit pour la troisième année consécutive. Le délai moyen attendu pour 2011 fixé à 120 jours par dossier est déjà atteint. Pour la CNDS, les indicateurs font apparaître une dégradation par rapport à 2009. Celle-ci s’explique par la volonté de la commission de clore les dossiers les plus anciens. Toutefois, le nombre de dossiers traités en 2010 est en forte progression (195) par rapport au nombre de dossiers traités en 2009 (153). Concernant la CADA, le délai moyen de traitement des dossiers est en légère augmentation en 2010. Ce résultat est la conséquence des difficultés liées aux moyens mis à la disposition de la CADA (ressources humaines, outil informatique de gestion)
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 308 Protection des droits et libertés 101 -->
 
 et à la complexification croissante des dossiers traités. Enfin, pour la CNCIS les résultats sont conformes aux prévisions. Quand aux résultats de la commission consultative du secret de la défense nationale (CCSDN), qui contribuent à l’objectif d’éclairer la décision politique, les délais de transmission des avis à l’autorité administrative sont conformes aux prévisions. Il en est de même pour les contributions de la commission nationale consultative des droits de l'homme (CNCDH) et du comité consultatif national d’éthique (CCNE) aux rapports gouvernementaux et aux projets de loi. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3401,7 +3309,6 @@ et à la complexification croissante des dossiers traités. Enfin, pour la CNCIS
 ### INDICATEUR 4.1 Pourcentage de citoyens qui s’estiment suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Protection des droits et libertés Programme n° 308 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3434,7 +3341,6 @@ et à la complexification croissante des dossiers traités. Enfin, pour la CNCIS
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 308 Protection des droits et libertés 103 -->
 
 <!-- tableau id=p103-t254 pages=103 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -3463,7 +3369,6 @@ et à la complexification croissante des dossiers traités. Enfin, pour la CNCIS
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Protection des droits et libertés Programme n° 308 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3514,7 +3419,6 @@ et à la complexification croissante des dossiers traités. Enfin, pour la CNCIS
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 308 Protection des droits et libertés 105 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3536,7 +3440,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection des droits et libertés Programme n° 308 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p106-t236 pages=106 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3576,7 +3479,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 308 Protection des droits et libertés 107 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3624,7 +3526,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection des droits et libertés Programme n° 308 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p108-t137 pages=108 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -3646,7 +3547,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 308 Protection des droits et libertés 109 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3682,7 +3582,6 @@ Action n°06 (2,74%)
 Action n°07 (1,85%)
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection des droits et libertés Programme n° 308 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3733,7 +3632,6 @@ ACTION n° 06 : Autres autorités indépendantes
 ACTION n° 07 : Sécurité et protection des libertés
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 111 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3777,7 +3675,6 @@ Sources des données : Les données sont fournies par la direction des affaires 
 Sources des données : Les données sont fournies par la secrétaire générale de la CNDS.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Mode de calcul : Le nombre de mois est calculé par différence entre la date de réception du dossier et la date de l’adoption de l’avis en commission plénière. Il comprend les délais correspondant aux demandes de pièces au parquet ou à un juge d’instruction, aux demandes d’enquêtes des inspections internes, aux auditions des réclamants, des fonctionnaires concernés ou de toutes personnes dont le témoignage peut éclairer la commission, ainsi qu’à la rédaction d’un avis motivé devant être adopté en réunion plénière. Tous les dossiers concernant des détenus entraînent en outre un ou plusieurs déplacements en milieu pénitentiaire. Numérateur : somme des durées d’instruction de chaque dossier traité dans l’année (soit 2777 pour 2010). Dénominateur : nombre de dossiers traités dans l’année (soit 195 pour 2010). Perspectives d’amélioration : La CNDS a souhaité compléter au PAP 2011 son dispositif de performance afin de rendre compte plus largement de son efficience par un indicateur relatif au nombre de dossiers traités par an et par ETPT d’agent traitant. Sous-indicateur 3 : « délai moyen d’instruction des demandes d’interception adressées en urgence absolue à la CNCIS »
 
@@ -3802,7 +3699,6 @@ Sources des données : Les données sont fournies par le service administratif d
 HALDE : En 2010 la HALDE a traité 13 064 réclamations soit une progression de plus de 20 % par rapport à 2009. La HALDE enregistre les réclamations écrites, adresse un accusé de réception aux réclamants et numérise les documents transmis (747 395 pages numérisées correspondants à 44 787 documents examinés). Les documents ainsi dématérialisés permettront à chaque juriste ou correspondant local d’accéder à l’intégralité des éléments des dossiers et des échanges de courriers. Les dossiers reçus par la HALDE font l’objet d’un premier tri. Les réclamations manifestement infondées ainsi que celles qui n’indiquent pas de critère de discrimination sont classées sans suite ; les réclamants en sont tenus informés.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 113 -->
 
 Les autres dossiers sont soit dirigés vers les juristes spécialisés, soit font l’objet d’un complément d’information sous la forme d’un questionnaire adressé aux réclamants. En 2010, 716 dossiers ont fait l’objet d’un complément d’information aux réclamants puis ont été clôturés et 12 348 ont fait l’objet d’un premier examen. Au cours de ce premier examen, il apparaît que :
 
@@ -3825,7 +3721,6 @@ Les autres dossiers sont soit dirigés vers les juristes spécialisés, soit fon
 - 279 font l'objet d'une délibération. Au niveau central, les suites données aux délibérations du Collège de la HALDE sont le plus souvent favorables. Ainsi, pour les délibérations de l’année 2009 dont les suites sont connues en 2010, la proportion des suites positives s’établit comme suit : - 63,5 % pour les médiations ; - 77,5 % pour les recommandations générales ; - 70 % pour les recommandations individuelles ; - 81 % pour les observations présentées devant les tribunaux ; - 97 % de transactions pénales proposées au parquet ont été homologuées. La HALDE a par ailleurs, au travers de son accueil téléphonique, permis soit d’orienter et d’informer les appelants sur les discriminations, soit de les inviter à saisir la HALDE ou à rencontrer un correspondant local (24 272 appels ont été reçus en 2010). Médiateur de la République : En 2010, le nombre d’affaires transmises au Médiateur de la République, services centraux et délégués, a augmenté de 3,6 % par rapport à 2009, avec un total de 79 046 affaires reçues. Les demandes d’informations et d’orientation auprès des délégués ont diminué de 1,2 % par rapport à l’année précédente. L’Institution a traité 46 653 réclamations dont 15 552 via les services centraux du Médiateur de la République.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 L’amélioration constante de la performance traduite par cet indicateur depuis 2006, peut s’expliquer par l’investissement très fort du Médiateur de la République dans les nouvelles technologies de l'information et de la communication (NTIC) permettant aux requérants de constituer leurs dossiers (un dossier complet a un délai d’instruction plus court). Ainsi, les formulaires web représentent 7 354 requêtes auprès du Médiateur (dont 3 530 demandes d'informations). Par ailleurs, le renforcement des partenariats extérieurs a également permis de réduire les délais de réponse des ministères. Le dispositif de performance du projet annuel de performances pour 2012 devra être envisagé en fonction de la création du Défenseur des Droits qui intégrera l’actuel Médiateur de la République. CNDS : Les résultats pour 2010 apparaissent en première approche dégradés par rapport à l’exercice 2009 marquant une augmentation de plus de 2 mois du délai de traitement des dossiers. En réalité, ces résultats sont la conséquence de la volonté affichée par la CNDS dès 2009 de clôturer prioritairement ses dossiers les plus anciens alors que les prévisions établies pour l’année 2010 se basaient sur l’hypothèse d’un traitement prioritaire des dossiers de l’année en cours. Ce changement de politique induit mécaniquement une augmentation des délais d’instruction des dossiers ainsi que la réduction de « l’âge » des dossiers en cours. Pour illustrer ce phénomène, la Commission a mis en place en interne un indicateur mesurant le rapport entre le nombre de saisines enregistrées dans les années antérieures qui ont fait l’objet d’un traitement au cours de l’année N et le nombre de dossiers traités dans l’année N. Le résultat de cet indicateur pour 2009 est de 65% contre 82% en 2010. A savoir qu’en 2010, 82% des dossiers traités ont concerné des affaires enregistrées avant 2010. Plus précisément, la CNDS a traité 6 affaires datant de 2007, 46 de 2008 et 108 de 2009. Les 35 dossiers restants concernent des affaires enregistrées et traitées au cours de l’année 2010. L’évaluation de la performance de la Commission peut être appréciée au regard du nombre de dossiers traités dans l’année, à effectif constant, qui marque une progression importante par rapport à 2009 (+27%). De même pour la première fois en 2010 le nombre de saisines traitées dans l’année est supérieur au nombre de saisines enregistrées. Ces bons résultats ne doivent pas occulter les difficultés structurelles que rencontrent la Commission dans l’apurement des dossiers en cours (231 à fin décembre 2010) comme en témoigne le tableau suivant :
 
@@ -3842,7 +3737,6 @@ L’amélioration constante de la performance traduite par cet indicateur depuis
 CNCIS : Les résultats enregistrés en 2010 sont pleinement satisfaisants au regard des objectifs de performance retenus, le critère exclusif de performance résidant dans une réaction de la Commission inférieure à 1 heure. L’écart constaté dans le « minutage » de cette réaction entre les deux derniers exercices mesurés n’apparaît pas comme un « critère d’amélioration » pertinent dans la mesure où le caractère qualitatif du travail de contrôle exercé lors de cette opération est incompatible avec une stratégie d’évolution à la baisse de ce « temps d’intervention ». En effet, compte tenu de la nature des dossiers sur lesquels la Commission est appelée à se prononcer, le délai moyen d’instruction n’a pas vocation à diminuer constamment. La commission, qui veille au respect des dispositions du titre II (des interceptions de sécurité) de la loi n°91-646 du 10 juillet 1991 relative au secret des correspondances émises par la voie des télécommunications, apporte, sans précipitation mais avec le souci de rendre ses avis dans les meilleurs délais possibles, une attention scrupuleuse à chaque dossier dont elle est saisie.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 115 -->
 
 CADA : Les résultats du premier semestre 2010 – délai moyen de traitement établi à 34,5 jours – permettaient d’envisager que l’objectif cible de l’année serait atteint. Car, même si l’espacement des séances durant la période estivale (le rythme bimensuel n’est pas tenable en août) occasionne un allongement des délais, ceux-ci retrouvent en principe leur régularité en septembre. Or, des éléments exceptionnels au second semestre 2010 expliquent la nette dégradation du délai de traitement sur les derniers mois de l’année. Il s’agit en premier lieu de l’empêchement des deux rapporteurs généraux d’assurer les séances du mois d’octobre. Pour compenser cette absence de séance en octobre, se sont tenues 3 séances en septembre, rompant ainsi avec le rythme bimensuel. Cette expérience a démontré qu’un rythme hebdomadaire n’est pas tenable ni pour les rapporteurs ni pour le secrétariat général, et n’a finalement pas une incidence positive sur le délai de traitement. L’augmentation du rythme des séances n’est donc pas une solution envisageable pour réduire les délais. En second lieu, le départ du rapporteur général et de deux rapporteurs fin octobre a occasionné des retards dans le traitement de certains dossiers. Enfin, le secrétariat général, qui n’a pas de rôle dans l’instruction des dossiers, mais qui agit comme le greffe d’un tribunal, a fonctionné avec 1/5e de son effectif en moins sur l’ensemble de l’année (les absences ont représenté 2,6 ETPT sur les 13 dont dispose la CADA sur l’ensemble de l’année 2010). Les effectifs très modestes de la CADA rendent son organisation particulièrement vulnérable à des départs ou des arrêts qui ne sont pas prévus. A ces difficultés conjoncturelles, suffisantes pour expliquer la dégradation du délai de traitement au second semestre, il faut mentionner en outre que la CADA n’a pas pu bénéficier, cette année encore, d’un nouvel outil informatique de gestion qui doit permettre de réaliser des gains de temps dans le traitement des dossiers. Enfin, il convient de noter l’incidence de l’augmentation du nombre des demandes en matière de réutilisation, qui nécessitent en effet des délais d’instruction plus longs. La Commission doit analyser dans son prochain rapport d’activité (mai 2011) les conséquences de cette hausse qui modifie ses résultats et accroît la charge de travail qui pèse notamment sur les rapporteurs. Il serait sans doute pertinent à l’avenir de faire apparaître de façon différenciée le délai moyen de traitement des demandes d’accès et de celui en matière de réutilisation. CGLPL : Cet indicateur a été inscrit pour la première fois au projet annuel de performances pour 2010. Il permet de rendre compte d’une partie des activités du contrôle général. En 2010, l’objectif était de 150 visites. L’écart constaté entre la prévision et la réalisation est lié :
 
@@ -3851,7 +3745,6 @@ CADA : Les résultats du premier semestre 2010 – délai moyen de traitement é
 - d’autre part, à la durée des visites qui s’est allongée, passant en moyenne de 3 à 4 jours. Les contrôleurs doivent en effet consulter, sur place, des documents qui ne peuvent être emportés. Ils doivent également recevoir en entretiens confidentiels de plus en plus de personnes privées de liberté ainsi que des personnels. Cependant, la cible des 150 visites annuelles est maintenue à moyen terme. Elle correspond à la moyenne constatée au terme des 28 mois de fonctionnement.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### OBJECTIF n° 2 : Eclairer la décision politique en offrant une expertise reconnue
 
@@ -3903,7 +3796,6 @@ Sur le plan international, la contribution de la CNCDH revêt les formes suivant
 Sources des données : Les données sont fournies par le secrétariat général du CCNE.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 117 -->
 
 Mode de calcul : L’indicateur du CCNE rend compte de l’élargissement de la réflexion éthique en mettant en lumière les retombées médiatiques des activités du Comité (les retombées presse et les entretiens conduits par les membres du CCNE). Sous-indicateur 4 : « Fréquentation du site du CCNE »
 
@@ -3912,7 +3804,6 @@ Sources des données : Les données sont fournies par le secrétariat général 
 CCSDN : L’indicateur 2010, qui marque un raccourcissement léger des délais d’instruction des dossiers (27 jours au lieu des 30 prévus), porte sur les 12 dossiers ayant fait l’objet d’un avis de la Commission. Le chiffre de 30 peut être maintenu pour les années à venir comme objectif cible tout en rappelant que les délais pour rendre un avis sont doublement encadrés : délai de convocation avec ordre du jour des membres de la Commission fixé par le règlement intérieur à "au moins une semaine" et délai pour formuler un avis limité à 2 mois maximum prévu par la loi. CNCDH : Sur le plan national, la CNCDH a été saisie de projets de lois et s’est également autosaisie, le processus restant identique. Le volume des avis rendus en 2010 dépend moins de la capacité de production propre à la CNCDH que des domaines dans lesquels son expertise peut être sollicitée. Le Président a, lors de chaque rencontre au Parlement ou avec les ministres concernés, expliqué l’intérêt de saisir la CNCDH le plus en amont possible et de favoriser la présentation des projets par le ministre afin de permettre une meilleure compréhension du dispositif présenté. La principale difficulté a été d’augmenter le nombre de saisines formelles. La nouveauté en 2010 a été la quasi systématisation par le ministère des affaires étrangères de la saisine de la CNCDH sur des processus internationaux en cours (examen périodique Universel, résolution 1325, protocole additionnel à la Convention des Droits de l’Enfant, etc.). Cette nouvelle procédure a permis d’associer la société civile et les experts qui siègent à la CNCDH. Sur le plan international, la CNCDH intervient à chaque fois que la France doit présenter un rapport devant l’un des organes des traités des Nations-Unies dans le domaine des droits de l’homme. Elle essaie de favoriser la concertation interministérielle lors de la préparation du rapport de la France, elle rédige une note non publique sur la version non encore arbitrée du projet de rapport. Lorsque le rapport est validé par l’autorité gouvernementale, la CNCDH émet un avis public sur la conformité du rapport vis-à-vis des exigences de l’organe concerné. Elle transmet son avis à l’organe concerné avec qui elle organise une rencontre à huis clos pour lui faire part de son appréciation. Elle participe ensuite au processus de présentation du rapport. CCNE : Les sous-indicateurs retenus par le Comité correspondent à sa volonté de diffuser ses travaux le plus largement possible afin d’encourager le débat public sur les questions de bioéthique. Bien que légèrement en deçà des prévisions, les résultats de l’année 2010 sont en hausse par rapport à 2009. Le nombre de retombées presse est significatif (3654 en 2010) mais cette approche quantitative pourrait, dans les prochains exercices, être complétée d’éléments permettant d'évaluer la présence du CCNE dans les différents médias classés en fonction de leur audience afin de mieux orienter la communication du Comité. Par ailleurs, afin de mieux rendre compte de l’action du CCNE auprès d’un large public, la participation de ses membres à des colloques, des conférences publiques ou des auditions parlementaires, pourrait être intégrée au périmètre de ce sous-indicateur.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Dans le même esprit, la mesure de la fréquentation du site du CCNE pourrait à l’avenir être affinée en fonction des différentes rubriques, mesurant notamment la fréquentation des pages « avis » du CCNE, et « actualités ». OBJECTIF n° 3 : Accélérer le déploiement de la TNT
 
@@ -3942,7 +3833,6 @@ Au cours de l’année 2010, le Conseil supérieur de l’audiovisuel a continu�
 -à l’Est : l’Alsace (2 février 2010), la Lorraine et la Champagne-Ardenne (28-29 septembre 2010) et la Franche-Comté et la Bourgogne (16 novembre 2010), - à l’Ouest : la Basse-Normandie (8 mars 2010), les Pays-de-la-Loire (18 mai 2010), la Bretagne (juin 2010), le Poitou-Charentes et le Centre (19 octobre 2010). C’est ainsi que plus de 33 % de la population métropolitaine est d’ores et déjà passé au tout numérique en 2010. Sur le plan de la diffusion, avec dix régions, l’année 2010 a concerné près de 464 émetteurs du réseau numérique dont 41 peuvent être considérés comme faisant partie du réseau principal. L’année 2010 a également été marquée par l’arrivée de la TNT outre-mer. En effet, à l’instar de la métropole, la télévision numérique terrestre est déployée dans les départements de la Guadeloupe, la Guyane, la Martinique et la Réunion, ainsi qu’à Mayotte, à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon, dans les îles Wallis et Futuna, en Polynésie française et en Nouvelle-Calédonie. Ainsi, la mise en service d’un premier multiplex sur 193 sites comportant jusqu'à 10 chaînes a été effectuée à partir du 30 novembre 2010. A cette date, la diffusion en mode analogique de la chaîne Tempo s’est arrêtée sur l’ensemble des départements et territoires d’outre-mer. L’extinction de la diffusion analogique de la télévision et le passage au « tout numérique » se poursuivra d’ici le 30 novembre 2011, à l’instar de la métropole. Au final, le programme d’extension de la TNT 2010 a constitué une volumétrie sans précédent, poursuivant l’effort engagé en 2009. Ainsi, de 2005 à 2007, le Conseil a mis en service 112 émetteurs principaux ayant vocation à couvrir de vastes territoires et contribuant ainsi à une couverture de la population métropolitaine à hauteur de 85 %. L’année 2009 avait constitué une année de transition, avec la mise en service de plus de 300 émetteurs couvrant des zones beaucoup moins denses ou moins étendues. L’année 2010 aura permis d’achever la couverture TNT dans les dix premières régions du passage au tout numérique mais également de compléter la couverture TNT dans les régions du sud de la métropole afin de préparer le passage au tout numérique qui concernera ces régions tout au long de l’année 2011. En effet, le schéma national d’arrêt de la diffusion analogique, révisé par le Premier ministre en juillet 2009, a permis de réunir les conditions nécessaires à l’allumage de ces derniers émetteurs principaux en 2010. C’est ainsi que les derniers sites très couvrants du réseau TNT en métropole ont pu être allumés :
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 119 -->
 
 <!-- tableau id=p119-t394 pages=119 -->
 |  |  |  |
@@ -3961,7 +3851,6 @@ Les objectifs annoncés d’ouverture de 633 sites, même révisés mi-2010 et d
 -2e semestre 2011 : Alpes (20 septembre 2011), Midi-Pyrénées (8 novembre 2011), Languedoc-Roussillon, (29 novembre 2011). Un peu plus de 1200 émetteurs seront concernés par le passage au tout numérique en 2011, dont près de 657 qui n’étaient pas allumés début 2011. Une part importante de ces émetteurs concerne les régions de la moitié sud du territoire métropolitain, incluant à la fois de très grandes agglomérations comme Lyon, Marseille, Nice, Bordeaux et Toulouse mais également les massifs montagneux les plus étendus (Alpes, Massif Central, Pyrénées). Cela constitue un défi et nécessite en conséquence la mobilisation accrue de tous les acteurs du projet.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### OBJECTIF n° 4 : Eclairer le citoyen sur la défense des droits et libertés
 
@@ -3982,12 +3871,10 @@ Sources des données : Les données sont fournies par le service de la communica
 Les résultats constatés en 2010, de 34 % des citoyens qui s’estiment suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant, sont supérieurs à la cible prévue dans le PAP 2010 (+5 points). Si l’on met de côté le résultat 2009, pour lequel une analyse particulière est nécessaire, l’indicateur mesuré en 2010 apparaît donc comparable à celui de 2008 (33 % en réalisation). Cela signifie que le niveau d’information des citoyens se stabilise autour de 30 % en moyenne. Cela confirme également que la CNIL a eu raison d’être prudente dans la définition de l’indicateur prévisionnel de 2010, fixé au départ à 29 % puis réévalué à mi-année à 31 %. Le résultat exceptionnel de 2009 peut s’expliquer notamment par l’impact d’une couverture médiatique importante sur la problématique de la protection de la vie privée sur Internet et notamment sur les réseaux sociaux. En effet, au moment de la réalisation du sondage, la secrétaire d’Etat chargée de la prospective et du développement de l’économie numérique, Nathalie Kosciusko-Morizet, avait mis en place une vaste consultation dénommée « droit à l’oubli » auquel la CNIL a prêté son concours. Le Président de la CNIL a beaucoup été interrogé dans la presse à ce sujet à la même période, ce qui explique les résultats du sondage et le taux exceptionnel de 37 % constaté. En 2010, la priorité de la CNIL en termes de communication s’est portée sur la sensibilisation des jeunes et des professionnels de l’éducation à la protection de la vie privée sur Internet. Les enjeux liés à cette démarche sont déterminants compte tenu des préjudices qui peuvent découler de la divulgation d’informations très personnelles sur Internet. Au-delà des populations ciblées, c’est l’ensemble des citoyens et notamment les parents et les professionnels de l’enseignement qui sont visés, car ils peuvent être plus facilement sensibilisés à la problématique de la loi de 1978 au travers des questions et réactions des très jeunes. La CNIL s’est ainsi adressée aux jeunes directement, qu’il s’agisse des élèves de CM2 (envoi en 15 exemplaires de « Mon Quotidien » à toutes les classes de CM2) ou des collégiens de classes de 4ème (envoi d’un poster et d’une édition spéciale de l’Actu aux 20 000 enseignants d’histoire-géographie de 4ème) avec des supports très adaptés. Des interventions du Président ou d’agents de la CNIL ont eu lieu dans des établissements scolaires pour présenter ces supports. Un clip web a été développé en partenariat avec « Internet Sans Crainte ». Grâce à l’intervention du CSA, de nombreuses chaînes ont diffusé ce clip, sur des chaînes généralistes ou thématiques (chaînes musicales, chaînes pour enfants ou adolescents).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 121 -->
 
 Par ailleurs, afin de compléter le dispositif d’information du public, une action envers les instances dirigeantes des établissements du second degré a été conduite en fin d’année 2010 (guide informatique et libertés à destination du second degré) allant ainsi dans le sens de l’analyse du sondage qui fait apparaître de façon significative que les jeunes ne sont pas suffisamment informés de leurs droits en matière de protection des informations personnelles dans un contexte où ils ne protègent pas bien leur vie privée sur internet. Le site jeunes.cnil.fr a également été entièrement revu, afin de proposer des contenus adaptés aux jeunes et aux enseignants. On a pu enregistrer de très nombreuses demandes de la part des établissements scolaires qui souhaitent recevoir les supports de communication et sollicitent des interventions pour sensibiliser les élèves. L’ensemble de ces actions très ciblées peut contribuer nettement à faire évoluer sensiblement dans les prochaines années le niveau d’information de la population. Le fait de s’adresser prioritairement aux plus jeunes permet de construire l’avenir et de contribuer à l’apparition d’une nouvelle génération de citoyens, plus avertis de leurs droits et plus conscients des dangers qui les menacent. Par ailleurs, la CNIL a continué en 2010 ses efforts de simplification et de vulgarisation des contenus, notamment sur son site internet. Des sujets grands publics abordés lors de l’émission hebdomadaire « Droit d’Info » sur France Info diffusée le vendredi à 14h45 donnent lieu à des fiches pratiques diffusées en actualité. Ces fiches à thèmes (par exemple compteurs intelligents, sécurité sur les Smartphones, soldes en ligne, achats de rentrée scolaire, cyber-harcèlement) ont donné lieu à de nombreuses reprises par les médias. Le rythme des publications d’actualités sur le site s’est fortement accru avec 309 actualités mises en ligne en 2010 contre la moitié en 2009. Les comptes CNIL sur les réseaux sociaux (Facebook, Twitter et Dailymotion) ouverts en janvier 2009 permettent également une communication vulgarisée et des messages à visée plus pédagogique. L’ensemble de ces efforts de communication, orientés tant vers des publics ciblés que vers l’ensemble des citoyens, permettent non seulement de consolider l’existant mais également de préparer l’avenir.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4037,7 +3924,6 @@ Précisions méthodologiques
 Les crédits de titre 2 du Programme 308 ont été consommés à hauteur de 45,35 M€, soit près de 96 % des crédits ouverts en LFI. Les variations importantes des catégories de personnels entre 2009 et 2010 s’expliquent par la nouvelle ventilation retenue pour les effectifs de la CNIL. En effet, les personnels de la CNIL sont très majoritairement des contractuels qui étaient répartis dans les projets annuels de performance précédents dans les catégories d’emplois de titulaires A+, A, B et C.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 123 -->
 
 Le montant des dépenses figurant dans la colonne réalisation 2010 ne prend pas en compte les dépenses de CAS pensions, les dépenses liées aux collaborations ainsi que les dépenses hors PSOP. La consommation des crédits de titre 2 en 2010 est répartie comme suit :
 
@@ -4080,7 +3966,6 @@ Le montant des dépenses figurant dans la colonne réalisation 2010 ne prend pas
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p124-t149 pages=124 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4142,7 +4027,6 @@ Les sorties réalisées en 2010 s’élèvent à 56 ETP dont 5 départs en retra
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : Répartition en % au sein de programme 308
@@ -4190,7 +4074,6 @@ L’effectif comporte une majorité de titulaires (58,61%). Dans les services co
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p126-t150 pages=126 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -4247,7 +4130,6 @@ L’effectif comporte une majorité de titulaires (58,61%). Dans les services co
 La hausse de la valeur du point fonction publique au 1er juillet 2010 (+0,5%) a représenté une dépense de 82 641 €. L’extension en année pleine des augmentations de la valeur du point fonction publique en 2009 (+0,5% en juillet et +0,3% en octobre) représente 132 224 €.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 127 -->
 
 <!-- tableau id=p127-t135 pages=127 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -4306,7 +4188,6 @@ Les dépenses d’accidents de service, de travail et de maladies professionnell
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### DÉPENSES HORS PERSONNEL
 
@@ -4341,7 +4222,6 @@ AE et CP) et le 30 novembre (236 209 € en T2 AE et CP) ;
 - relatifs aux AE affectées non engagées de titre 5 basculées automatiquement dans les systèmes d'information avec les opérations d'investissement dont elles sont le support, pour un montant total de 211 €, mouvement régularisé juridiquement dans l’arrêté de report ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 129 -->
 
 - des rattachements de fonds de concours et d’attributions de produits, pour un montant total en AE et en CP de
 
@@ -4354,7 +4234,6 @@ AE et CP) et le 30 novembre (236 209 € en T2 AE et CP) ;
 1 923 516 € en CP. Il est enfin à noter que des remontées d’autorisations d’engagement hors titre 2 au programme ont été effectuées, afin d’être gelés par le CBCM auprès des SPM, correspondant soit à des AE de titre 5 non recyclables des années antérieures, suite aux nettoyages des opérations d’investissement, pour un montant de 151 € en AE hT2 (pour le CGLPL), soit à des retraits d’AE sur années antérieures opérés sur des engagements juridiques à clôturer (hors titre 2 autre que titre 5), pour un montant total de 121 311 € en AE hT2 (pour le CSA).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p130-t184 pages=130 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4398,7 +4277,6 @@ En 2010, la consommation totale des crédits de paiement du programme 308 « Pro
 -8 255 819 € sur des engagements antérieurs à 2010 ; - 26 910 383 € sur des engagements 2010. Les dépenses de titre 2, d’un montant de 45 350 515 €, ne portent que sur des engagements 2010. La ventilation, entre services relevant du programme 308, de la consommation des crédits de paiement des autres titres en 2010 est la suivante. Cette ventilation est corrigée des diverses erreurs d’imputation constatées entre les BOP et les actions du programme.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 131 -->
 
 <!-- tableau id=p131-t117 pages=131 -->
 | Entités | Consommation totale en CP | Couverture des engagements antérieurs à 2010 | Couverture des engagements 2010 |
@@ -4428,7 +4306,6 @@ Le montant total des engagements non couverts par des paiements au 31 décembre 
 - 0,46 M€ de restes à payer divers, dont 0,26 M€ de charges à payer. Le CGLPL est également concerné pour un montant de 0,14 M€, qui correspond notamment, pour 0,098 M€, aux restes à payer liés à l’engagement en décembre 2010 d’un marché destiné au développement d’une application informatique de gestion et de traitement du courrier. Le montant des restes à payer est également significatif pour la HALDE (1,27 M€), mais concerne uniquement des dépenses de fonctionnement courant (frais d’impression, frais de déplacement, dépenses informatiques et téléphoniques, prestations externalisées de nettoyage, d’accueil, etc.) qui ont vocation à être liquidées en 2011, ou pour lesquelles les engagements encore ouverts seront ajustés au niveau du montant des paiements qui seront effectués. Les autres engagements du programme 308 non couverts par des paiements au 31 décembre 2010 concernent le Médiateur de la République (0,22 M€), la CNIL (0,02 M€), la CNDS (0,04 M€), la CNCDH (0,02 M€) et le CCNE (0,01 M€). Ces engagements concernent des dépenses de fonctionnement courant qu’il est prévu de liquider intégralement en 2011.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4462,7 +4339,6 @@ Le montant total des crédits des autres titres de l’action 01, inscrits au PA
 -amendement gouvernemental de deuxième délibération voté par l’Assemblée nationale : réduction de 43 768 € en AE et 34 242 € en CP, au titre de la taxation interministérielle, et augmentation de 60 000 € en AE et en CP au titre de la réserve parlementaire. Concernant les dépenses de fonctionnement, des erreurs d’imputation sont à signaler, aboutissant à une consommation différente des crédits de l’action 01 du programme 308 par rapport à la consommation réelle du BOP du
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 133 -->
 
 Médiateur de la République. Ces différences sont expliquées par les éléments suivants :
 
@@ -4506,7 +4382,6 @@ Il n’y a pas eu de dépenses d’investissement en 2010 pour le Médiateur de 
 Le Médiateur de la République n’a pas effectué en 2010 de dépenses d’intervention.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p134-t147 pages=134 -->
 - **Titre** : ACTION n° 02 : Commission nationale de l’informatique et des libertés
@@ -4534,7 +4409,6 @@ Aussi, l’enveloppe budgétaire consacrée à la prime de performance est en au
 Enfin, il est à noter que les effectifs de la CNIL sont relativement jeunes avec une moyenne de 37,5 ans au premier janvier 2011. Seulement près de 15% des agents ont plus de 50 ans. Ainsi, contrairement à la sphère publique, la CNIL est peu impactée par des départs à la retraite. Cela explique l’absence de GVT négatif.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 135 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4554,7 +4428,6 @@ Le montant total des crédits des autres titres de l’action 02, inscrits au PA
 -amendement gouvernemental de deuxième délibération voté par l’Assemblée nationale : réduction de 39 040 € en AE et 30 544 € en CP, au titre de la taxation interministérielle. A cela s’ajoute une prévision de rattachements de fonds de concours et d’attributions de produits estimée à 600 000 € en AE et en CP pour 2010. Les consommations 2010 figurant dans le RAP pour l’action 02 diffèrent des consommations réellement constatées sur le BOP CNIL. En effet, des erreurs d’imputation entre l’action 02 et l’action 03 ont conduit à imputer sur l’action 02 un montant de 10 727 € en AE et 9 490 € en CP, alors même que ces montants auraient dû être imputés sur l’action 03. Les montants de consommation présentés dans le présent document pour la CNIL sont donc supérieurs à ceux réellement constatés sur le BOP de la CNIL. Le poste des dépenses de fonctionnement couvre l’ensemble des dépenses hors titre 2 hormis les dépenses liées aux immobilisations (titre 5), les dépenses d’intervention (titre 6) et les dépenses d’opérations financières (titre 7). Les dépenses de fonctionnement courant représentent en 2010 1,9 M€ (soit 37% du budget hors titre 2). Elles concernent notamment les dépenses récurrentes (téléphonie, affranchissement, achat de mobilier, entretien courant, traduction etc.), les dépenses de communication, de documentation, de ressources humaines (formations, subventions aux cantines). Les consommations les plus notables ont concerné la communication, la formation professionnelle et les frais de déplacements. Concernant la communication, la CNIL a mené de nombreuses opérations visant la sensibilisation des jeunes et des professionnels de l’éducation à la protection de la vie privée sur internet (notamment réalisation d’une édition spéciale à destination des CM2 et une seconde pour les enseignants d’histoire géographie de 4ème ainsi que la diffusion du guide informatique pour les dirigeants d’établissement du second degré). Il convient de noter le renforcement des actions de formation professionnelle et le niveau important des dépenses liées aux déplacements des personnels dans le cadre du renforcement de la politique de contrôle. Les dépenses d’immobilier relatives à l’occupation des locaux visent les loyers et charges afférentes ainsi que les travaux d’entretiens et les dépenses liées au gardiennage et nettoyage. Leur montant s’élève à 2,5M€ soit 48% du budget de fonctionnement. Le principal fait marquant de la gestion 2010 dans ce domaine réside dans la prise à bail et l’aménagement d’un local complémentaire situé 12 rue Vivienne, à proximité des locaux principaux. Les dépenses informatiques, regroupant à titre principal la maintenance et le développement de l’application métiers de la CNIL, ainsi que de ses sites Internet, extranet et intranet, représente une part constate du budget de fonctionnement (15%) pour un montant de 765 K€. Les principales réalisations de l’année 2010 ont porté d’une part sur le développement et la mise en œuvre des télé-services spécifiques à destination des usagers de la CNIL, tels que les formulaires de déclaration des traitements et les plaintes en ligne. D’autre part, la refonte du site internet www.cnil.fr, engagée en 2009, a été finalisée. Par ailleurs, une modernisation des infrastructures informatiques a été initiée en 2010 avec notamment la mise en œuvre d’une virtualisation des serveurs informatiques.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p136-t150 pages=136 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4609,7 +4482,6 @@ Les dépenses d’intervention concernent d’une part une subvention dédiée �
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 137 -->
 
 Le montant des dépenses effectuées au titre de la pension civile des fonctionnaires s’élève à 926 169 € (versés au compte d’affectation spéciale « Pensions » hors allocation temporaire d’invalidité - ATI). En termes d’ETP, la consommation s’élève à 288 ETPT. Sur les 10 créations de postes, 7 recrutements ont été effectués en 2010 et le plafond de 293 ETPT devrait être atteint en 2011. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4640,7 +4512,6 @@ Le montant total des crédits des autres titres de l’action 03, inscrits au PA
 Dans le cadre des travaux de préparation du projet de loi de finances pour 2010, aucun montant n’avait été prévu au titre des dépenses d’investissement. En cours d’exercice, en accord avec le responsable de programme, un montant de 380 000 € a été transféré en titre 5 dans la perspective de renouveler le parc automobile vétuste du Conseil afin de répondre aux nouvelles normes environnementales. Par ailleurs, afin de répondre aux normes comptables applicables (comptes d’immobilisation) d’autres dépenses ont été imputées en titre 5. Ainsi, les dépenses d’investissement effectuées en 2010 se décomposent comme suit :
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 -renouvellement du parc automobile à hauteur de 0,38 M€ ; - renouvellement des postes de travail et mise à niveau des infrastructures informatiques (0,41 M€) ; - mise en œuvre des moyens techniques nécessaires aux missions de déploiement de la TNT (analyseurs, virtualisation des postes de travail dédiés aux études de fréquences, applicatifs relatifs aux études de fréquence, …) pour un montant de 0,45 M€ ; - divers achats de logiciels applicatifs pour un montant de 0,04 M€. ACTION n° 04 : Haute autorité de lutte contre les discriminations et pour l’égalité
 
@@ -4671,7 +4542,6 @@ Le montant total des crédits des autres titres de l’action 04, inscrits au PA
 -amendement d’initiative parlementaire voté par l’Assemblée nationale, visant à diminuer les crédits de la HALDE : réduction de 648 545 € en AE et en CP ; - amendement gouvernemental de deuxième délibération voté par l’Assemblée nationale : réduction de 51 217 € en AE et 40 070 € en CP, au titre de la taxation interministérielle, et augmentation de 19 000 € en AE et en CP au titre de la réserve parlementaire ; - amendement d’initiative parlementaire voté par le Sénat, visant à rétablir les crédits annulés par l’Assemblée nationale : augmentation de 648 545 € en AE et CP ; - modification des crédits de la HALDE adoptée par la Commission mixte paritaire : réduction de 324 273 € en AE et en CP. A cela s’ajoute une prévision de rattachements de fonds de concours et d’attributions de produits, en autres titres, estimée à 130 000 € en AE et en CP pour 2010.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 139 -->
 
 Il est à signaler que des erreurs d’imputation de dépenses, en exécution 2010, reflètent une consommation faussée des crédits de la HALDE. En effet, un montant de 1 198 €, consommé en CP sur le BOP de la HALDE, a été imputé sur l’action 01 du programme 308. Inversement, une consommation de CP de 106 739 € a été imputée sur l’action HALDE, mais effectuée par le BOP du Médiateur de la République. La consommation réelle des CP sur le BOP de la HALDE est par conséquent de 5 372 645 €. Par ailleurs, la HALDE a procédé à des retraits d’engagements juridiques de titre 3 des années antérieures pour un montant de 128 918 €. Le montant des engagements réellement effectués en 2010 est donc de 6 103 665 €. Concernant les principales dépenses de fonctionnement, la consommation des AE en 2010 se répartit comme détaillé ci-après :
 
@@ -4690,7 +4560,6 @@ Il est à signaler que des erreurs d’imputation de dépenses, en exécution 20
 -les frais de fonctionnement général, pour 2 066 693 €. Ce poste de dépense correspond à toutes les dépenses de fonctionnement courant de la HALDE nécessaires à sa gestion quotidienne (téléphone, frais postaux, prestataires de service pour l’accueil, le nettoyage, l’accompagnement des personnes handicapées, le standard téléphonique, la logistique ou le nettoyage, les abonnements presse et juridiques, les fournitures ou les gratifications octroyées aux stagiaires, etc.).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p140-t150 pages=140 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4731,7 +4600,6 @@ La consommation de crédits est supérieure à celle de 2009 en raison notamment
 Les dépenses liées aux gratifications des stagiaires ont été imputées sur les crédits de fonctionnement.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 141 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4770,7 +4638,6 @@ Les dépenses d’investissement sont relatives à l’achat d’un logiciel de 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### EFFECTIFS
 
@@ -4799,7 +4666,6 @@ Le montant total des crédits des autres titres de l’action 06, inscrits au PA
 - Comité consultatif national d'éthique pour les sciences de la vie et de la santé (CCNE) Les crédits destinés au fonctionnement du CCNE, de 0,65 M€ en LFI 2010, ont été consommés à hauteur de 0,45 M€ en AE et 0,44 M€ en CP. Les Journées annuelles d’éthique pour 2010, dont les dépenses sont prises en charge par le CCNE et qui ont lieu habituellement chaque fin d’année, ont été exceptionnellement décalées début 2011, ceci expliquant le reliquat de crédits non consommés en 2010.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 143 -->
 
 - Commission nationale consultative des droits de l'homme (CNCDH) La dotation initiale de la CNCDH était en LFI 2010 de 0,25 M€ en AE et CP. La consommation s’élève à 0,18 M€ en AE et 0,21 M€ en CP. L’ensemble des engagements antérieurs, n’ayant pu être liquidés en 2009, ont été payés en 2010. Pour les dépenses engagées et payées en 2010, la consommation inférieure à la LFI est liée d’une part aux frais de déplacements et de représentation, dont le montant budgété n’a pas été exécuté intégralement. D’autre part, des frais d’impression, de correspondance et d’entretien immobilier, qui avaient été programmés dans la part des dépenses à rembourser à l’action 10 du programme 129, n’ont pas donné lieu à une exécution au même niveau que celui prévu initialement. ACTION n° 07 : Sécurité et protection des libertés
 
@@ -4833,7 +4699,6 @@ Le montant total des crédits des autres titres de l’action 07, inscrits au PA
 -amendement gouvernemental de deuxième délibération voté par l’Assemblée nationale : réduction de 3 765 € en AE et 2 945 € en CP, au titre de la taxation interministérielle, et augmentation de 7 000 € en AE et en CP au titre de la réserve parlementaire.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 - Commission nationale des interceptions de sécurité (CNCIS) La dotation en LFI 2010 de la CNCIS était de 0,09 M€ en AE et CP, et a été consommée à hauteur de 0,08 M€ en AE et CP.
 
@@ -4852,7 +4717,6 @@ Le montant total des crédits des autres titres de l’action 07, inscrits au PA
 Cette dépense correspond au versement d’une subvention au Haut comité français pour la défense civile, et a été effectuée par la CNDS. Les crédits votés en LFI 2010 proviennent exclusivement de la réserve parlementaire.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 308 Protection des droits et libertés 145 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4948,7 +4812,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 ANALYSE DES COÛTS PLR 2010 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -5001,7 +4864,6 @@ Entretien des bâtiments de l’État (Mission « Gestion des finances
 publiques et des ressources humaines »)
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 308 Protection des droits et libertés 147 -->
 
 Modalités de déversement
 
@@ -5034,7 +4896,6 @@ L’exercice 2010 laisse apparaître globalement une sous consommation de l’or
 - s'agissant de l'action 05 « Contrôleur général des lieux de privation de liberté », l'écart de -0,68 M€ provient essentiellement d'une moindre consommation en dépenses de personnel (-0,56 M€) justifié par des vacances d’emploi liées aux mouvements non prévus et également à une consommation inférieure des indemnités de collaborateurs extérieurs.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 ANALYSE DES COÛTS PLR 2010 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

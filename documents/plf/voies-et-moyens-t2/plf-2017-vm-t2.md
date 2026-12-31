@@ -34,7 +34,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2017
 
@@ -89,7 +88,6 @@ errata:
 # Présentation générale
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2017 Présentation générale Voies et Moyens II 5 -->
 
 L’annexe Voies et Moyens tome II associée au projet de loi de finances pour 2017 permet de donner une information exhaustive sur les dispositifs de « dépenses fiscales », en détaillant notamment leur impact global sur les recettes du budget de l’État et en expliquant l’évolution de leur coût depuis le dernier projet de loi de finances. Cette annexe présente aussi des informations détaillées pour chaque dispositif de dépenses fiscales.
 
@@ -120,7 +118,6 @@ La partie « chiffrage des dépenses fiscales » permet d’obtenir une descript
 # Le concept de dépense fiscale
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2017 Le concept de dépense fiscale Voies et Moyens II 7 -->
 
 L’annexe Voies et moyens, tome II destinée au Parlement et à l'ensemble des citoyens présente les dispositions fiscales dérogatoires induisant un coût pour le budget de l'État et considérées comme des dépenses fiscales.
 
@@ -151,7 +148,6 @@ A titre d’exemple, la dépense fiscale “Prime pour l’emploi”, qui consti
 [^3]: 3 En application de la loi organique relative aux lois de finances (LOLF), article 51 5°b.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Le concept de dépense fiscale Voies et Moyens II PLF 2017 -->
 
 ### Présentation de la norme par impôt
 
@@ -186,7 +182,6 @@ L’impôt sur les sociétés touche l’ensemble des bénéfices réalisés en 
 - au taux réduit de 15 % pour une fraction des bénéfices sous réserve de respecter plusieurs conditions dont un plafond de chiffre d’affaires, qui fait partie intégrante de la norme, dans la mesure où elle prend ainsi en compte la capacité contributive particulière et les charges des plus petites entreprises.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 Le concept de dépense fiscale Voies et Moyens II 9 -->
 
 Par ailleurs, les modalités de calcul de l’IS intègrent plusieurs dispositions permettant d’aménager l’application du taux d’imposition, sans pour autant constituer des dépenses fiscales visant un public particulier ou destinées à inciter un comportement spécifique. Elles participent de la rationalité économique de cet impôt et trouvent généralement leur équivalent chez nos principaux partenaires étrangers.
 
@@ -221,7 +216,6 @@ L’application de la TVA est encadrée par la directive 2006/112/CE du Conseil 
 Ainsi, conformément à l’article 98 de la directive précitée, peuvent être appliqués soit un, soit deux taux réduits aux livraisons de biens et aux prestations de services relevant des catégories figurant à l'annexe III modifiée par la directive 2009/47 du 5 mai 2009 en ce qui concerne les taux réduits de taxe sur la valeur ajoutée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Le concept de dépense fiscale Voies et Moyens II PLF 2017 -->
 
 En France sont définis plusieurs taux :
 
@@ -270,7 +264,6 @@ En revanche, l’application du taux réduit de TVA pour soutenir économiquemen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 Le concept de dépense fiscale Voies et Moyens II 11 -->
 
 #### LES TAXES INTÉRIEURES DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES ET L’ÉLECTRICITÉ
 
@@ -295,7 +288,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 # Chiffres-clés
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 COÛT DES DÉPENSES FISCALES POUR 2017 Voies et Moyens II Chiffres-clés 13 -->
 
 ### COÛT DES DÉPENSES FISCALES POUR 2017
 
@@ -322,7 +314,6 @@ Ces deux éléments expliquent l’écart constaté de 1,2 Md€, à méthode co
 [^4]: 4 En comptabilité nationale, le fait générateur est la formation de la créance des entreprises envers l’État qui conduit à comptabiliser l’intégralité de la créance de CICE l’année de celui-ci, et non les imputations ou restitutions de cette créance.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Chiffres-clés Voies et Moyens II COÛT DES DÉPENSES FISCALES POUR 2017 PLF 2017 -->
 
 <!-- tableau id=p014-t167 pages=14-15 -->
 - **Titre** : DÉPENSES FISCALES PAR MISSION
@@ -384,7 +375,6 @@ Ces deux éléments expliquent l’écart constaté de 1,2 Md€, à méthode co
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 COÛT DES DÉPENSES FISCALES POUR 2017 Voies et Moyens II Chiffres-clés 15 -->
 
 <!-- tableau id=p015-t247 pages=15 -->
 - **Titre** : DÉPENSES FISCALES PAR IMPÔT
@@ -415,7 +405,6 @@ Ces deux éléments expliquent l’écart constaté de 1,2 Md€, à méthode co
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Chiffres-clés Voies et Moyens II BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF PLF 2017 -->
 
 ### BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF
 
@@ -485,20 +474,16 @@ Le tableau ci-dessous, détaille l’ensemble des créations, augmentations, sup
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Chiffres-clés Voies et Moyens II BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF PLF 2017 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Chiffres-clés Voies et Moyens II BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF PLF 2017 -->
 
 [^5]: 5 Concernant les mesures adoptées en loi de finances pour 2016, les mesures présentées en article initial étant présentées en PLF 2016, seules sont donc ici prises en compte les mesures adoptées par voie d’amendement.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Chiffres-clés Voies et Moyens II BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF PLF 2017 -->
 
 * Un signe positif représente une économie ; un signe négatif représente un coût.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 DÉPENSES FISCALES LES PLUS COÛTEUSES Voies et Moyens II Chiffres-clés 19 -->
 
 ### DÉPENSES FISCALES LES PLUS COÛTEUSES
 
@@ -533,7 +518,6 @@ Le coût des dépenses fiscales est extrêmement concentré. En effet, quatorze 
 # Évolution depuis le précédent PLF
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 Évolution depuis le précédent PLF Voies et Moyens II 21 -->
 
 Les dépenses fiscales créées et supprimées depuis le dernier PLF ont été isolées ; il en est de même des mesures classées ou déclassées de la liste des dépenses fiscales, au regard de l’évolution législative.
 
@@ -548,7 +532,6 @@ Une mise à jour de la liste des dépenses fiscales est ainsi effectuée chaque 
 Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un reclassement conduisant, d’une part, à la suppression d’une mesure particulière et, d’autre part à la création d’une dépense fiscale.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Évolution depuis le précédent PLF Voies et Moyens II CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES PLF 2017 -->
 
 ### CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES
 
@@ -580,7 +563,6 @@ Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES Évolution depuis le précédent PLF Voies et Moyens II 23 -->
 
 #### SUPPRESSIONS
 
@@ -618,7 +600,6 @@ Les dépenses fiscales supprimées par le législateur sont définies comme les 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Évolution depuis le précédent PLF Voies et Moyens II CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES PLF 2017 -->
 
 ### CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES
 
@@ -629,7 +610,6 @@ Les variations du périmètre des dépenses fiscales intervenues dans le cadre d
 [^6]: 6 Cf. Rapport d’information sur Les niches fiscales de la commission des finances de l’Assemblée nationale, présenté par MM. Didier Migaud, Président, Gillez Carrez, Rapporteur général, Jean-Pierre Brard, Jérôme Cahuzac, Charles de Courson et Gaël Yanno, rapport n°946, 5 juin 2008.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES Évolution depuis le précédent PLF Voies et Moyens II 25 -->
 
 #### CLASSEMENTS
 
@@ -638,14 +618,12 @@ Les dépenses fiscales classées se définissent comme les mesures créées avan
 Au titre du présent Voies et Moyens tome II, aucun classement n’a été opéré.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Évolution depuis le précédent PLF Voies et Moyens II CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES PLF 2017 -->
 
 #### DÉCLASSEMENTS
 
 Au titre du présent tome II des Voies et Moyens, la dépense fiscale n°820101 relative à l'exonération de TICFE pour l'électricité produite à bord des bateaux a été déclassée dans la mesure où cette exonération est dictée par l'application du droit conventionnel.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES Évolution depuis le précédent PLF Voies et Moyens II 27 -->
 
 #### RECLASSEMENT DE DÉPENSES FISCALES PAR RENUMÉROTATION
 
@@ -664,7 +642,6 @@ La mesure ayant fait l’objet d’un reclassement conduisant, d’une part, à 
 # Évolution proposée dans le présent PLF
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 CRÉATIONS ET AUGMENTATIONS DE DÉPENSES FISCALES Évolution proposée dans le présent PLF Voies et Moyens II 29 -->
 
 ### CRÉATIONS ET AUGMENTATIONS DE DÉPENSES FISCALES
 
@@ -699,7 +676,6 @@ La dépense fiscale relative à la réduction d’impôt sur le revenu en faveur
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Évolution depuis le précédent PLF Voies et Moyens II CRÉATIONS ET AUGMENTATIONS DE DÉPENSES FISCALES PLF 2016 -->
 
 ### SUPPRESSIONS ET DIMINUTIONS DE DÉPENSES FISCALES
 
@@ -730,7 +706,6 @@ Aucune diminution de dépenses fiscales n’est présentée en PLF 2017.
 # Chiffrages des dépenses fiscales
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 Chiffrages des dépenses fiscales Voies et Moyens II 33 -->
 
 MÉTHODOLOGIE
 
@@ -777,7 +752,6 @@ L’année de fin d’incidence budgétaire est précisée lorsque la dépense f
 La dernière année du fait générateur est précisée lorsque la dépense fiscale est bornée dans le temps. Dans le cas contraire, la mention « dépenses fiscale non-bornée » est précisée.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Chiffrages des dépenses fiscales Voies et Moyens II PLF 2017 -->
 
 MÉTHODOLOGIE
 
@@ -792,7 +766,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 La norme fiscale de référence utilisée pour chiffrer le coût de chaque dépense fiscale est présentée pour chacune d’entre elles. Elle consiste à ne pas tenir compte de l’avantage procuré par la dépense fiscale lors de la détermination de l’impôt.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 PRINCIPES DE NUMÉROTATION DES DÉPENSES FISCALES Chiffrages des dépenses fiscales Voies et Moyens II 35 -->
 
 ### PRINCIPES DE NUMÉROTATION DES DÉPENSES FISCALES
 
@@ -871,10 +844,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Chiffrages des dépenses fiscales Voies et Moyens II PRINCIPES DE NUMÉROTATION DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 NORME FISCALE DE RÉFÉRENCE Chiffrages des dépenses fiscales Voies et Moyens II 37 -->
 
 ### NORME FISCALE DE RÉFÉRENCE DES DÉPENSES FISCALES
 
@@ -911,11 +882,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2017 NORME FISCALE DE RÉFÉRENCE Chiffrages des dépenses fiscales Voies et Moyens II 61 -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Déductions et abattements pratiqués sur le revenu global 2015 2016 2017 N° de la mesure Mesure -->
 
 ### IMPÔT SUR LE REVENU
 
@@ -1012,8 +980,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 63 -->
-<!-- entete-page: (en millions d’euros) Déductions et abattements pratiqués sur le revenu global 2015 2016 2017 N° de la mesure Mesure -->
 
 ##### Abattements
 
@@ -1062,8 +1028,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 #### CALCUL DE L'IMPÔT
 
@@ -1158,8 +1122,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 65 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 110109 Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge titulaire de la carte d'invalidité ou part supplémentaire par personne rattachée au foyer fiscal titulaire de la carte d'invalidité
 
@@ -1254,8 +1216,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 110203 Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans
 
@@ -1370,8 +1330,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 67 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 110214 Réduction d'impôt au titre de l'emploi, par les particuliers, d'un salarié à domicile pour les contribuables n'exerçant pas une activité professionnelle ou demandeurs d'emploi depuis moins de trois mois
 
@@ -1486,8 +1444,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 110222 Crédit d'impôt pour la transition énergétique
 
@@ -1601,8 +1557,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 69 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 110228 Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP)
 
@@ -1717,8 +1671,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 110238 Crédit d'impôt à raison des intérêts des prêts souscrits entre le 1er septembre 2005 et le 31 décembre 2008 en vue du financement de leurs études par les personnes âgées de vingt-cinq ans au plus
 
@@ -1832,8 +1784,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 71 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 110243 Réduction d'impôt sur le revenu au titre des investissements dans les résidences hôtelières à vocation sociale
 
@@ -1927,8 +1877,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 110247 Crédit d'impôt sur le revenu au titre des intérêts d'emprunt supportés à raison de l'acquisition ou de la construction de l'habitation principale
 
@@ -2041,8 +1989,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 73 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 110252 Réduction d'impôt sur le revenu majorée en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans le secteur intermédiaire dans les zones présentant un déséquilibre entre l'offre et la demande de logements accompagnée d'une déduction spécifique sur les revenus tirés de ces logements (sous conditions de loyer plus strictes et conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire
 
@@ -2134,8 +2080,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 110259 Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer dans le secteur intermédiaire jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER INTERMEDIAIRE OUTRE-MER
 
@@ -2249,8 +2193,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 75 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ##### Dispositions diverses
 
@@ -2317,8 +2259,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
 
 #### TRAITEMENTS, SALAIRES, PENSIONS ET RENTES VIAGÈRES
 
@@ -2414,8 +2354,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 77 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 120110 Exonération des indemnités de stage en entreprise versées aux élèves et étudiants jusqu'au 1er septembre 2015
 
@@ -2531,8 +2469,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 120117 Exonération totale puis à hauteur de 50 % des indemnités et prestations servies aux victimes d'accidents du travail et de maladies professionnelles
 
@@ -2623,8 +2559,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 79 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 120126 Exonération de la retraite du combattant, des pensions militaires d'invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, de l'allocation de reconnaissance servie aux anciens membres des formations supplétives de l'armée française en Algérie (harkis) et à leurs veuves ainsi que de l'allocation viagère servie aux conjoints et ex-conjoints, survivants de harkis, moghaznis et personnels des autres formations supplétives de statut civil de droit local ayant servi en Algérie qui ont fixé leur domicile en France
 
@@ -2716,8 +2650,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 120131 Exonération temporaire des suppléments de rémunération versés aux salariés et mandataires sociaux au titre de l'exercice d'une activité professionnelle en France (primes d'impatriation), de la fraction de leur rémunération correspondant à l'activité exercée à l'étranger et de la rémunération des salariés et dirigeants de la Chambre de commerce internationale
 
@@ -2810,8 +2742,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 81 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 120137 Exonération d'impôt sur le revenu de l'avantage correspondant à la remise gratuite par l'employeur aux salariés de matériels informatiques (et logiciels liés) entièrement amortis, dans la limite d'un prix de revient global annuel de 2 000 €
 
@@ -2924,8 +2854,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 120142 Exonération de la prise en charge directe à titre de pensions alimentaires des dépenses d'hospitalisation ou d'hébergement en établissement : - des ascendants privés de ressources suffisantes par leurs enfants ou petits-enfants ; - des enfants majeurs infirmes dénués de ressources par leurs parents
 
@@ -3040,8 +2968,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 83 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 120204 Exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses"
 
@@ -3156,8 +3082,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 120306 Déduction forfaitaire minimale pour frais professionnels prévue pour les demandeurs d'emploi depuis plus d'un an
 
@@ -3272,8 +3196,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 85 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 120503 Imposition, sous certaines conditions, aux taux forfaitaires de 41%, 30 % ou 18 % des gains de levée d'options de souscription ou d'achat d'actions attribuées avant le 28 septembre 2012
 
@@ -3386,8 +3308,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 120509 Etalement sur quatre ans de l'imposition du montant des primes versées par l'Etat aux sportifs médaillés aux Jeux olympiques et paralympiques et à leur guide
 
@@ -3412,8 +3332,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 87 -->
-<!-- entete-page: (en millions d’euros) Revenus fonciers 2015 2016 2017 N° de la mesure Mesure -->
 
 #### REVENUS FONCIERS
 
@@ -3512,8 +3430,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Revenus fonciers 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 130208 Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009 : Dispositifs ROBIEN classique et ROBIEN recentré
 
@@ -3627,8 +3543,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 89 -->
-<!-- entete-page: (en millions d’euros) Revenus fonciers 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 130215 Déduction spécifique sur les revenus des logements donnés en location dans le cadre d'une convention ANAH : Dispositif BORLOO ancien
 
@@ -3700,8 +3614,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2015 2016 2017 N° de la mesure Mesure -->
 
 #### REVENUS DE CAPITAUX MOBILIERS
 
@@ -3797,8 +3709,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 91 -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 140105 Exonération des intérêts des livrets d'épargne populaire
 
@@ -3909,8 +3819,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 140117 Exonération des dividendes capitalisés sur un plan d'épargne en actions
 
@@ -4021,8 +3929,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 93 -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 140123 Exonération des produits des plans d'épargne populaire
 
@@ -4135,8 +4041,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2015 2016 2017 N° de la mesure Mesure -->
 
 ##### Dispositions diverses
 
@@ -4185,8 +4089,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 95 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2015 2016 2017 N° de la mesure Mesure -->
 
 #### PLUS-VALUES DES PARTICULIERS
 
@@ -4281,8 +4183,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 150120 Exonération des plus-values immobilières au titre de la première cession d'un logement sous condition de remploi par le cédant d'une fraction du prix de cession à l'acquisition ou la construction d'un logement affecté à son habitation principale
 
@@ -4397,8 +4297,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 97 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 150405 Exonération de la taxe forfaitaire pour les cessions et exportations de métaux précieux, bijoux, objets d'art, de collection et d'antiquité réalisées par des non-résidents
 
@@ -4515,8 +4413,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 150704 Exonération des gains retirés d'opérations de bourse effectuées par les clubs d'investissement durant leur existence. Création d'un régime simplifié d'imposition
 
@@ -4623,8 +4519,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 99 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 150710 Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR)
 
@@ -4691,8 +4585,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Bénéfices non commerciaux 2015 2016 2017 N° de la mesure Mesure -->
 
 #### BÉNÉFICES NON COMMERCIAUX
 
@@ -4787,8 +4679,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 101 -->
-<!-- entete-page: (en millions d’euros) Bénéfices non commerciaux 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 160206 Exonération des suppléments de rétrocession d'honoraires versés aux personnes domiciliées en France qui exercent une activité libérale comme collaborateurs de professionnels libéraux au titre de leur séjour dans un autre Etat
 
@@ -4903,8 +4793,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Bénéfices agricoles 2015 2016 2017 N° de la mesure Mesure -->
 
 #### BÉNÉFICES AGRICOLES
 
@@ -5003,8 +4891,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 103 -->
-<!-- entete-page: (en millions d’euros) Bénéfices agricoles 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 170307 Report d'imposition de l'indemnité destinée à couvrir les dommages causés aux récoltes par des évènements climatiques à l'exercice de constatation de cette perte
 
@@ -5051,8 +4937,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Bénéfices industriels et commerciaux 2015 2016 2017 N° de la mesure Mesure -->
 
 #### BÉNÉFICES INDUSTRIELS ET COMMERCIAUX
 
@@ -5147,8 +5031,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 105 -->
-<!-- entete-page: (en millions d’euros) Bénéfices industriels et commerciaux 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 180305 Imputation sur le revenu global, sur agrément, des déficits industriels et commerciaux non professionnels provenant de la location d'un hôtel, d'une résidence de tourisme ou d'un village de vacances classé, situé dans les départements d'outre-mer, et ayant fait l'objet de travaux de rénovation ou de réhabilitation
 
@@ -5196,9 +5078,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2017 -->
-<!-- entete-page: (en millions d’euros) 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES AUX BÉNÉFICES INDUSTRIELS ET COMMERCIAUX, BÉNÉFICES AGRICOLES ET BÉNÉFICES NON COMMERCIAUX
 
@@ -5275,9 +5154,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 107 -->
-<!-- entete-page: (en millions d’euros) 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ### IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS
 
@@ -5378,9 +5254,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### bénéfices agricoles) et à l'impôt sur les sociétés
 
@@ -5473,9 +5346,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 109 -->
-<!-- entete-page: (en millions d’euros) 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES À L'IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX, BÉNÉFICES AGRICOLES ET BÉNÉFICES NON COMMERCIAUX) ET À L'IMPÔT SUR LES SOCIÉTÉS
 
@@ -5574,9 +5444,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -5693,9 +5560,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 111 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -5810,9 +5674,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -5925,9 +5786,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 113 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -5976,9 +5834,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES À L'IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX ET BÉNÉFICES NON COMMERCIAUX) ET À L'IMPÔT SUR LES SOCIÉTÉS
 
@@ -6077,9 +5932,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 115 -->
-<!-- entete-page: (en millions d’euros) 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES À L'IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX) ET À L'IMPÔT SUR LES SOCIÉTÉS
 
@@ -6180,9 +6032,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### à l'impôt sur les sociétés
 
@@ -6299,9 +6148,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 117 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### à l'impôt sur les sociétés
 
@@ -6416,9 +6262,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### à l'impôt sur les sociétés
 
@@ -6532,8 +6375,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2015 2016 2017 N° de la mesure Mesure -->
 
 ### IMPÔT SUR LES SOCIÉTÉS
 
@@ -6627,8 +6468,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 121 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 300109 Exonération des syndicats professionnels et de leurs unions pour leurs activités portant sur l'étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu'ils représentent
 
@@ -6741,8 +6580,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 300204 Exonération d'impôt sur les sociétés de la valeur nette de l'avantage en nature consenti par les personnes morales qui ont pour objet de transférer gratuitement à leurs membres la jouissance d'un bien meuble ou immeuble
 
@@ -6830,8 +6667,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 123 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 300208 Exonération des établissements publics de recherche, des établissements publics d'enseignement supérieur, des personnes morales créées pour la gestion d'un pôle de recherche et d'enseignement supérieur et des fondations d'utilité publique du secteur de la recherche pour leurs revenus tirés d'activités relevant d'une mission de service public
 
@@ -6947,8 +6782,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 300303 Exonération, sur agrément, des bénéfices réinvestis dans l'entreprise pour les sociétés de recherche et d'exploitation minière dans les départements d'outre-mer
 
@@ -6973,8 +6806,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 125 -->
-<!-- entete-page: (en millions d’euros) Provisions et amortissements 2015 2016 2017 N° de la mesure Mesure -->
 
 #### PROVISIONS ET AMORTISSEMENTS
 
@@ -7003,8 +6834,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2015 2016 2017 N° de la mesure Mesure -->
 
 #### MODALITÉS PARTICULIÈRES D'IMPOSITION
 
@@ -7099,8 +6928,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 127 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2015 2016 2017 N° de la mesure Mesure -->
 
 ##### 320116 Franchise d'impôt sur les sociétés pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas 60 000 € (limite indexée, chaque année, sur la prévision de l'indice des prix à la consommation, hors tabac)
 
@@ -7213,8 +7040,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2015 2016 2017 N° de la mesure Mesure -->
 
 ##### 320128 Crédit d'impôt pour la production phonographique
 
@@ -7329,8 +7154,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2017 IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 129 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2015 2016 2017 N° de la mesure Mesure -->
 
 ##### 320138 Déduction de la part des excédents mis en réserves impartageables par les sociétés coopératives d'intérêt collectif
 
@@ -7443,8 +7266,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2015 2016 2017 N° de la mesure Mesure -->
 
 ##### 320143 Réduction d'impôt pour mise à disposition d'une flotte de vélos
 
@@ -7469,8 +7290,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2017 AUTRES IMPÔTS DIRECTS Chiffrages des dépenses fiscales Voies et Moyens II 131 -->
-<!-- entete-page: (en millions d’euros) Impôt de solidarité sur la fortune 2015 2016 2017 N° de la mesure Mesure -->
 
 ### AUTRES IMPÔTS DIRECTS
 
@@ -7563,8 +7382,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Impôt de solidarité sur la fortune 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 400110 Exonération des titres reçus en contrepartie de la souscription au capital de certaines petites et moyennes entreprises
 
@@ -7679,8 +7496,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2017 AUTRES IMPÔTS DIRECTS Chiffrages des dépenses fiscales Voies et Moyens II 133 -->
-<!-- entete-page: (en millions d’euros) Impôt de solidarité sur la fortune 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 400203 Réduction d'impôt au titre de certains dons
 
@@ -7706,8 +7521,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Retenues à la source 2015 2016 2017 N° de la mesure Mesure -->
 
 #### RETENUES À LA SOURCE
 
@@ -7732,8 +7545,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2017 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 135 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes aux droits d'enregistrement et de timbre 2015 2016 2017 N° de la mesure Mesure -->
 
 ### DROITS D'ENREGISTREMENT ET DE TIMBRE
 
@@ -7784,8 +7595,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes aux mutations à titre gratuit et à titre onéreux 2015 2016 2017 N° de la mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES AUX MUTATIONS À TITRE GRATUIT ET À TITRE ONÉREUX
 
@@ -7812,8 +7621,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2017 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 137 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2015 2016 2017 N° de la mesure Mesure -->
 
 #### MUTATIONS À TITRE GRATUIT
 
@@ -7903,8 +7710,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 520109 Exonération partielle de droits de mutation des bois et forêts, des sommes déposées sur un compte d'investissement forestier et d'assurance (CIFA), des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole
 
@@ -7995,8 +7800,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2017 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 139 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 520114 Abattement sur la part nette de l'héritier à concurrence du montant des dons effectués au profit de fondations, de certaines associations, de certains organismes reconnus d'utilité publique, des organismes mentionnés à l'article 794 du C.G.I., de l'Etat et de ses établissements publics
 
@@ -8089,8 +7892,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 520122 Exonération de droits de mutation des successions des policiers, des gendarmes et des agents des douanes décédés dans l'accomplissement de leur mission
 
@@ -8200,8 +8001,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2017 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 141 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 520127 Exonération de droits de mutation des dons en numéraires reçus par les victimes d'actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches
 
@@ -8296,8 +8095,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2015 2016 2017 N° de la mesure Mesure -->
 
 ##### Déductions de l'actif
 
@@ -8362,8 +8159,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2017 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 143 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre onéreux - Taxe de publicité foncière 2015 2016 2017 N° de la mesure Mesure -->
 
 #### MUTATIONS À TITRE ONÉREUX - TAXE DE PUBLICITÉ FONCIÈRE
 
@@ -8459,8 +8254,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre onéreux - Taxe de publicité foncière 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 530206 Exonération du droit budgétaire de 2 % de mutation pour les acquisitions de fonds de commerce dans certaines zones prioritaires d'aménagement du territoire
 
@@ -8573,8 +8366,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2017 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 145 -->
-<!-- entete-page: (en millions d’euros) Partages et opérations assimilées 2015 2016 2017 N° de la mesure Mesure -->
 
 #### PARTAGES ET OPÉRATIONS ASSIMILÉES
 
@@ -8623,8 +8414,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Droits dus par les sociétés 2015 2016 2017 N° de la mesure Mesure -->
 
 #### DROITS DUS PAR LES SOCIÉTÉS
 
@@ -8719,8 +8508,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2017 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 147 -->
-<!-- entete-page: (en millions d’euros) Prélèvement de 20% sur l'assurance vie 2015 2016 2017 N° de la mesure Mesure -->
 
 #### PRÉLÈVEMENT DE 20% SUR L'ASSURANCE VIE
 
@@ -8769,8 +8556,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Territorialité 2015 2016 2017 N° de la mesure Mesure -->
 
 ### TAXE SUR LA VALEUR AJOUTÉE
 
@@ -8799,8 +8584,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2017 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 149 -->
-<!-- entete-page: (en millions d’euros) Régimes des départements d'Outre-Mer 2015 2016 2017 N° de la mesure Mesure -->
 
 #### RÉGIMES DES DÉPARTEMENTS D'OUTRE-MER
 
@@ -8893,8 +8676,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2015 2016 2017 N° de la mesure Mesure -->
 
 #### EXONÉRATIONS
 
@@ -8972,8 +8753,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2017 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 151 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2015 2016 2017 N° de la mesure Mesure -->
 
 ##### Autres exonérations
 
@@ -9067,8 +8846,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2015 2016 2017 N° de la mesure Mesure -->
 
 #### ASSIETTE ET TAUX
 
@@ -9163,8 +8940,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2017 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 153 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 730207 Taux de 10% pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de 5,5% pour la fourniture de repas par des prestataires dans les établissements publics ou privés d'enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA
 
@@ -9256,8 +9031,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 730213 Taux de 10% pour les travaux d'amélioration, de transformation, d'aménagement et d'entretien, autres que ceux mentionnés à l'article 278-0 ter du CGI, portant sur des logements achevés depuis plus de deux ans
 
@@ -9347,8 +9120,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2017 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 155 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 730218 Taux de 5,5% pour la fourniture par réseaux d'énergie d'origine renouvelable
 
@@ -9439,8 +9210,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 730222 Taux de 10% de TVA applicable aux livraisons de logements neufs soit à des organismes mentionnés au 4° du 1 de l'article 207 ou soumis à contrôle, au sens du III de l'article L.430-1 du code de commerce, des organismes collecteurs agréés mentionnés au deuxième alinéa de l'article L.313-18 du code de la construction et de l'habitation, soit à des personnes morales dont le capital est détenu en totalité par des personnes passibles de l'impôt sur les sociétés ou des établissements publics administratifs, qu'elles destinent à la location à usage de résidence principale dans le cadre d'une opération de construction ayant fait l'objet d'un agrément préalable entre le propriétaire ou le gestionnaire des logements et le représentant de l'Etat dans le département, qui précise le cadre de chaque opération et porte sur le respect des conditions prévues aux a à c de l'article 279-0 bis A du CGI
 
@@ -9534,8 +9303,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2017 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 157 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 730302 Taux de 2,10 % applicable aux ventes d'animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA
 
@@ -9648,8 +9415,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Régimes particuliers 2015 2016 2017 N° de la mesure Mesure -->
 
 #### RÉGIMES PARTICULIERS
 
@@ -9744,8 +9509,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2017 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS Chiffrages des dépenses fiscales ÉNERGÉTIQUES Voies et Moyens II 159 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2015 2016 2017 N° de la mesure Mesure -->
 
 ### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
@@ -9821,8 +9584,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 800111 Exonération de taxe intérieure de consommation pour les huiles végétales pures utilisées comme carburant agricole ou pour l'avitaillement des navires de pêche professionnelle
 
@@ -9935,8 +9696,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2017 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS Chiffrages des dépenses fiscales ÉNERGÉTIQUES Voies et Moyens II 161 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 800203 Taux réduit de taxe intérieure de consommation pour les butanes et propanes utilisés comme carburant sous condition d'emploi
 
@@ -10049,8 +9808,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 800210 Taux réduit de taxe intérieure de consommation sur les produits énergétiques, le gaz naturel et les charbons au profit des installations intensives en énergie et soumises au régime des quotas d'émission de gaz à effet de serre de la directive 2003/87/CE
 
@@ -10166,8 +9923,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2017 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS Chiffrages des dépenses fiscales ÉNERGÉTIQUES Voies et Moyens II 163 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 800403 Remboursement d'une fraction de taxe intérieure de consommation sur le gazole utilisé par certains véhicules routiers
 
@@ -10258,8 +10013,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur la fourniture d'électricité 2015 2016 2017 N° de la mesure Mesure -->
 
 #### TAXE INTÉRIEURE DE CONSOMMATION SUR LA FOURNITURE D'ÉLECTRICITÉ
 
@@ -10356,8 +10109,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2017 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS Chiffrages des dépenses fiscales ÉNERGÉTIQUES Voies et Moyens II 165 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur la fourniture d'électricité 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 820203 Taux réduits de contribution au service public de l'électricité pour l'électricité consommée par des personnes exploitant des installations industrielles électro-intensives
 
@@ -10404,9 +10155,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ### AUTRES DROITS
 
@@ -10464,8 +10212,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2017 Chiffrages des dépenses fiscales AUTRES DROITS Voies et Moyens II 167 -->
-<!-- entete-page: (en millions d’euros) Contribution à l'audiovisuel public 2015 2016 2017 N° de la mesure Mesure -->
 
 #### CONTRIBUTION À L'AUDIOVISUEL PUBLIC
 
@@ -10534,8 +10280,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Taxe annuelle sur la détention des voitures particulières les plus polluantes 2015 2016 2017 N° de la mesure Mesure -->
 
 #### TAXE ANNUELLE SUR LA DÉTENTION DES VOITURES PARTICULIÈRES LES PLUS POLLUANTES
 
@@ -10562,8 +10306,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2017 Chiffrages des dépenses fiscales AUTRES DROITS Voies et Moyens II 169 -->
-<!-- entete-page: (en millions d’euros) Taxe sur les transactions financières 2015 2016 2017 N° de la mesure Mesure -->
 
 #### TAXE SUR LES TRANSACTIONS FINANCIÈRES
 
@@ -10673,8 +10415,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Cotisation sur la valeur ajoutée des entreprises 2015 2016 2017 N° de la mesure Mesure -->
 
 ### IMPÔTS LOCAUX
 
@@ -10749,8 +10489,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2017 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 171 -->
-<!-- entete-page: (en millions d’euros) Cotisation sur la valeur ajoutée des entreprises 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 040107 Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2006 dans les ZFU de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de zones franches urbaines peuvent être exonérés de cotisation foncière des entreprises en l'absence de délibération contraire d'une commune ou d'un établissement public de coopération intercommunale
 
@@ -10818,8 +10556,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Taxe foncière sur les propriétés bâties 2015 2016 2017 N° de la mesure Mesure -->
 
 #### TAXE FONCIÈRE SUR LES PROPRIÉTÉS BÂTIES
 
@@ -10914,8 +10650,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2017 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 173 -->
-<!-- entete-page: (en millions d’euros) Taxe foncière sur les propriétés bâties 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 050108 Exonération des immeubles situés en zones franches urbaines (ZFU), rattachés entre le 1er janvier 2006 et le 31 décembre 2014, à un établissement implanté en ZFU pouvant bénéficier de l'exonération de cotisation foncière des entreprises
 
@@ -11029,8 +10763,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Taxe foncière sur les propriétés bâties 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 050203 Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques
 
@@ -11078,8 +10810,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2017 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 175 -->
-<!-- entete-page: (en millions d’euros) Taxe foncière sur les propriétés non bâties 2015 2016 2017 N° de la mesure Mesure -->
 
 #### TAXE FONCIÈRE SUR LES PROPRIÉTÉS NON BÂTIES
 
@@ -11174,8 +10904,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Taxe foncière sur les propriétés non bâties 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 060107 Exonération en faveur de certains terrains situés dans le coeur d'un parc national sis dans un département d'outre-mer
 
@@ -11290,8 +11018,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2017 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 177 -->
-<!-- entete-page: (en millions d’euros) Taxe d'habitation 2015 2016 2017 N° de la mesure Mesure -->
 
 #### TAXE D'HABITATION
 
@@ -11386,8 +11112,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Cotisation foncière des entreprises 2015 2016 2017 N° de la mesure Mesure -->
 
 #### COTISATION FONCIÈRE DES ENTREPRISES
 
@@ -11482,8 +11206,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2017 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 179 -->
-<!-- entete-page: (en millions d’euros) Cotisation foncière des entreprises 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 090107 Exonération en faveur des établissements existants au 1er janvier 2006 dans les zones franches urbaines (ZFU) de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de ZFU
 
@@ -11582,7 +11304,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 # Annexes
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2017 DÉPENSES FISCALES PAR MISSION ET PROGRAMME Voies et Moyens II Annexes 181 -->
 
 ### DÉPENSES FISCALES PAR MISSION ET PROGRAMME
 
@@ -11808,10 +11529,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Annexes Voies et Moyens II DÉPENSES FISCALES PAR MISSION ET PROGRAMME PLF 2017 -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2017 DÉPENSES FISCALES PAR MISSION ET PROGRAMME Voies et Moyens II Annexes 187 -->
 
 <!-- tableau id=p187-t123 pages=187-192 -->
 - **Unité** : (en millions d’euros)
@@ -12025,10 +11744,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Annexes Voies et Moyens II DÉPENSES FISCALES PAR MISSION ET PROGRAMME PLF 2017 -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2017 DÉPENSES FISCALES PAR MISSION ET PROGRAMME Voies et Moyens II Annexes 193 -->
 
 <!-- tableau id=p193-t123 pages=193-194 -->
 - **Unité** : (en millions d’euros)
@@ -12107,10 +11824,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Annexes Voies et Moyens II DÉPENSES FISCALES PAR MISSION ET PROGRAMME PLF 2017 -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2017 DÉPENSES FISCALES PAR MISSION ET PROGRAMME Voies et Moyens II Annexes 195 -->
 
 <!-- tableau id=p195-t123 pages=195 -->
 - **Unité** : (en millions d’euros)
@@ -12147,7 +11862,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Annexes Voies et Moyens II DÉPENSES FISCALES PAR BÉNÉFICIAIRE PLF 2017 -->
 
 ### DÉPENSES FISCALES PAR BÉNÉFICIAIRE
 
@@ -12366,10 +12080,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Annexes Voies et Moyens II DÉPENSES FISCALES PAR BÉNÉFICIAIRE PLF 2017 -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2017 DÉPENSES FISCALES PAR BÉNÉFICIAIRE Voies et Moyens II Annexes 203 -->
 
 <!-- tableau id=p203-t179 pages=203 -->
 - **Titre** : ENTREPRISES, MÉNAGES
@@ -12406,7 +12118,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Annexes Voies et Moyens II DÉPENSES FISCALES PAR BÉNÉFICIAIRE PLF 2017 -->
 
 <!-- tableau id=p204-t179 pages=204-209 -->
 - **Titre** : MÉNAGES
@@ -12621,10 +12332,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2017 DÉPENSES FISCALES PAR BÉNÉFICIAIRE Voies et Moyens II Annexes 209 -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Annexes Voies et Moyens II INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEURS DE PERFORMANCE
 
@@ -12642,10 +12351,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2017 INDICATEURS DE PERFORMANCE Voies et Moyens II Annexes 211 -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Annexes Voies et Moyens II TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES PLF 2017 -->
 
 ### TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES
 
@@ -13230,7 +12937,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2017 TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES Voies et Moyens II Annexes 223 -->
 
 <!-- tableau id=p223-t465 pages=223-224 -->
 | Articles du Code des Douanes | Numéro de la dépense fiscale |
@@ -13266,7 +12972,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Annexes Voies et Moyens II TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p224-t234 pages=224 -->
 | Non codifié par le législateur | Numéro de la dépense fiscale |
@@ -13305,7 +13010,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 225 -->
 
 ### PRÉSENTATION DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT
 
@@ -13316,9 +13020,6 @@ Ces mesures ne constituent pas en effet des régimes fiscaux dérogatoires pours
 Leur recensement ainsi que leur évaluation est l’objet de la présente annexe.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Déductions et abattements pratiqués sur le revenu global 2015 2016 2017 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
 
 ### CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT
 
@@ -13416,10 +13117,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2017 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 227 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2015 2016 2017 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2015 2016 2017 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Revenus fonciers 2015 2016 2017 N° de la mesure Mesure -->
 
 <!-- champs id=p227-c01 -->
 - **PLF de déclassement** : 2006
@@ -13497,9 +13194,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2015 2016 2017 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2015 2016 2017 N° de la mesure Mesure -->
 
 #### REVENUS DE CAPITAUX MOBILIERS
 
@@ -13610,8 +13304,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2017 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 229 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2015 2016 2017 N° de la mesure Mesure -->
 
 ##### Plus-values réalisées lors de la cession d'immeubles : Modalités de calcul
 
@@ -13753,8 +13445,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Bénéfices non commerciaux 2015 2016 2017 N° de la mesure Mesure -->
 
 #### BÉNÉFICES NON COMMERCIAUX
 
@@ -13865,10 +13555,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2017 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 231 -->
-<!-- entete-page: (en millions d’euros) Bénéfices non commerciaux 2015 2016 2017 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Bénéfices agricoles 2015 2016 2017 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Bénéfices industriels et commerciaux 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 160405 Paiement fractionné de l'impôt correspondant aux créances acquises des contribuables qui deviennent associés d'une société
 
@@ -13976,10 +13662,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Bénéfices industriels et commerciaux 2015 2016 2017 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ##### Dispositions diverses
 
@@ -14074,9 +13756,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2017 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 233 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### et bénéfices non commerciaux
 
@@ -14184,9 +13863,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### et bénéfices non commerciaux
 
@@ -14212,11 +13888,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2017 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 235 -->
-<!-- entete-page: (en millions d’euros) 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 #### IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS
 
@@ -14313,11 +13984,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -14429,9 +14095,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2017 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 237 -->
-<!-- entete-page: (en millions d’euros) 2015 2016 2017 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES À L'IMPÔT SUR LE REVENU (BÉNÉFICES AGRICOLES) ET À L'IMPÔT SUR LES SOCIÉTÉS
 
@@ -14460,9 +14123,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2015 2016 2017 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Régimes spéciaux 2015 2016 2017 N° de la mesure Mesure -->
 
 #### IMPÔT SUR LES SOCIÉTÉS
 
@@ -14550,9 +14210,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2017 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 239 -->
-<!-- entete-page: (en millions d’euros) Régimes spéciaux 2015 2016 2017 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Contribution sur les revenus locatifs 2015 2016 2017 N° de la mesure Mesure -->
 
 ##### 330102 Régime spécial des fusions de sociétés et opérations assimilées (apports partiels d'actif et scissions)
 
@@ -14634,8 +14291,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Impôt de solidarité sur la fortune 2015 2016 2017 N° de la mesure Mesure -->
 
 #### AUTRES IMPÔTS DIRECTS
 
@@ -14686,8 +14341,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2017 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 241 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2015 2016 2017 N° de la mesure Mesure -->
 
 #### DROITS D'ENREGISTREMENT ET DE TIMBRE
 
@@ -14782,8 +14435,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2015 2016 2017 N° de la mesure Mesure -->
 
 ###### 520204 Abattement sur la résidence principale
 
@@ -14894,8 +14545,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2017 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 243 -->
-<!-- entete-page: (en millions d’euros) Droits dus par les sociétés 2015 2016 2017 N° de la mesure Mesure -->
 
 #### DROITS DUS PAR LES SOCIÉTÉS
 
@@ -14960,8 +14609,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2017 -->
-<!-- entete-page: (en millions d’euros) Régimes particuliers 2015 2016 2017 N° de la mesure Mesure -->
 
 #### TAXE SUR LA VALEUR AJOUTÉE
 
@@ -14988,9 +14635,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2017 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 245 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2015 2016 2017 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur la fourniture d'électricité 2015 2016 2017 N° de la mesure Mesure -->
 
 #### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
@@ -15085,7 +14729,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2017 CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L'IMPÔT TABLES DE CORRESPONDANCES JURIDIQUES DES MESURES Voies et Moyens II Annexes 247 -->
 
 ### TABLES DE CORRESPONDANCES JURIDIQUES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L'IMPÔT
 
@@ -15195,7 +14838,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2017 CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L'IMPÔT TABLES DE CORRESPONDANCES JURIDIQUES DES MESURES Voies et Moyens II Annexes 249 -->
 
 <!-- tableau id=p249-t324 pages=249 -->
 | Articles du Code des Douanes | Numéro de la mesure considérée comme une modalité de calcul de l’impôt |

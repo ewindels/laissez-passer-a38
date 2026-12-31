@@ -89,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Stratégie économique et pilotage des finances publiques 7 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -121,7 +120,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Stratégie économique et pilotage des finances publiques Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -143,7 +141,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Stratégie économique et pilotage des finances publiques 9 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -174,7 +171,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État Programme n° 221 11 -->
 
 ### PROGRAMME 221
 
@@ -193,7 +189,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Stratégie économique et financière et réforme de l’État Programme n° 221 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -206,7 +201,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Depuis 2006, le responsable du programme n° 221 « Stratégie économique et financière et réforme de l’État » est Franck MORDACQ, directeur général de la modernisation de l’État. La finalité du programme est d’aider l’exécutif à concevoir et à mettre en œuvre les politiques économiques et financières du pays, afin d’assurer une croissance durable et équilibrée de l’économie française, respectueuse des préférences collectives de la population. Cette démarche nécessite, entre autres, de pouvoir s’appuyer sur des prévisions et une analyse économiques de qualité, un corpus juridique clair et accessible encadrant l’activité économique, et une transposition rapide des directives européennes. Les acteurs de ce programme concourent par ailleurs à assurer le pilotage de la modernisation de l’État, à travers un appui méthodologique, un accompagnement des ministères et l’animation de travaux interministériels. Ils participent à l’élaboration du budget de l’État et au suivi de son exécution et sont en charge de la construction, du développement, du déploiement et de la maintenance des applications budgétaires, financières et comptables interministérielles. Les objectifs du programme sont principalement centrés sur la qualité du service rendu. Ont été écartés les objectifs et indicateurs dépendant trop de facteurs extérieurs à l’action des directions (par exemple le taux de croissance du produit intérieur brut) ou bien reflétant davantage l’activité que la performance, car considérés comme peu significatifs pour les élus et les citoyens. Ce premier exercice permet, pour certains des objectifs assignés à ce programme, de disposer d’une première référence. Ainsi en est-il de l’indice de satisfaction des prestations des bénéficiaires de l’Agence pour l’informatique financière de l’État mais également de celui portant sur le pourcentage des personnels d’encadrement de l’État estimant que la DGME apporte un appui efficace à la modernisation de l’État à travers ses actions, ce second indicateur faisant suite à celui prévu dans le PAP 2006 et qui portait sur les actions de la DRB (direction de la réforme budgétaire),  pour tenir compte de l’évolution des structures. Ces résultats, en constituant une première référence, fournissent le socle indispensable pour s’inscrire dans une démarche de performance en permettant de mesurer l’effort à accomplir, défini par la cible, et l’effort réalisé, mesuré par le résultat. Par ailleurs, ce premier bilan permet également de mesurer la convergence des indicateurs vers leur cible. C’est le cas de l’un des deux indicateurs relatif à l’action 03 « élaboration de la législation fiscale » (portant sur la date d’achèvement du code applicable au 1er janvier) et de l’indicateur relatif à l’état d’avancement du programme ADELE. Il en est de même des deux indicateurs dont le résultat 2006 constitue la première référence. Au total pour ces quatre indicateurs la cible est au minimum atteinte voire largement dépassée. Le bilan du volet performance du PAP 2006 doit également tenir compte des travaux conduits en 2006, pour affiner les objectifs et indicateurs du programme. Ces travaux ont conduit à ne pas retenir en 2007 l’un des deux indicateurs relatifs à l’objectif consistant  à accroître le recours à l’administration électronique dans les relations entre l’administration et les usagers. Ils ont en revanche permis de doter dans le PAP 2007 l’action 02 (politique des finances publiques et analyse de la performance des politiques publiques) d’un objectif en vue d’améliorer la qualité du volet performance du budget de l’État et cinq sous indicateurs. Il s’agit ainsi d’articuler la performance du programme autour d’un nombre limité d’objectifs et d’indicateurs, mais représentatifs de l’ensemble des actions du programme.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État RAPPORT ANNUEL DE PERFORMANCES Programme n° 221 13 -->
 
 Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 2007, le second sous indicateur (pourcentage de textes d’application publiés dans le délai de 6 mois après l’entrée en vigueur  du texte appliqué) de l’objectif « contribuer à l’accessibilité et à la clarté de la norme fiscale et accélérer la production des textes d’application de la législation fiscale » relatif à l’action 03 (élaboration de la législation fiscale). Cette évolution, qui consiste à ne plus retenir seulement les textes réglementaires mais également les instructions fiscales, a donné à cet indicateur plus de pertinence et de sens tant en terme d’information pour l’usager que d’information pour le citoyen sur la réalité de l’activité réalisée. Tout en considérant la nécessaire stabilité du volet performance de tout programme, la réflexion est poursuivie sur les deux objectifs associés à l’action « définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen » qui caractérisent la difficulté, pour des actions conduites par des directions d’état-major, d’attribuer à leur action un objectif précis relevant de leur seule responsabilité et qui puisse être mesuré par un ou plusieurs indicateurs. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -239,7 +233,6 @@ Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 20
 - INDICATEUR 6.1 : Indice de satisfaction des bénéficiaires des prestations de l’A.I.F.E.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Stratégie économique et financière et réforme de l’État Programme n° 221 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -288,7 +281,6 @@ Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 20
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État CRÉDITS DU PROGRAMME Programme n° 221 15 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -319,7 +311,6 @@ Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 20
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Stratégie économique et financière et réforme de l’État Programme n° 221 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -339,7 +330,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État CRÉDITS DU PROGRAMME Programme n° 221 17 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -359,7 +349,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Stratégie économique et financière et réforme de l’État Programme n° 221 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -396,7 +385,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État CRÉDITS DU PROGRAMME Programme n° 221 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -444,7 +432,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Stratégie économique et financière et réforme de l’État Programme n° 221 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -480,7 +467,6 @@ Les dépenses fiscales présentées dans le tableau ci-dessous constituent, pour
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 221 Stratégie économique et financière et réforme de l’État 21 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -510,7 +496,6 @@ Action n°04 (22,82%)
 Action n°05 (10,87%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Stratégie économique et financière et réforme de l’État Programme n° 221 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -523,7 +508,6 @@ Parmi les missions du ministère de l’économie, des finances et de l’indust
 - la promotion des intérêts et positions de la France dans les négociations internationales à caractère économique et financier, et plus généralement la prise en compte de la dimension internationale dans le processus de décision tant public que privé, afin de faciliter l’insertion de l’économie française dans une économie mondiale globalisée. Ces politiques bénéficient directement au pilotage des actions de modernisation de l’État, sous la direction du ministre délégué au budget et à la réforme de l’État : il s’agit d’aider et d’inciter les administrations à se moderniser, pour rendre au meilleur coût un meilleur service, toujours mieux adapté aux besoins des usagers. Acteurs et pilotage du programme Piloté par le directeur général de la modernisation de l’État (DGME), ce programme regroupe l’essentiel des directions et services d’état-major du ministère de l’économie, des finances et de l’industrie : la direction de la législation fiscale, la direction du budget ainsi que les services de contrôle budgétaire et comptable ministériels (relevant du ministre de l’économie, des finances et de l’industrie et créés dans chaque ministère), la direction générale de la modernisation de l’État, l’Agence pour l’informatique financière de l’État, la direction générale du Trésor et de la politique économique ainsi que les deux services à compétence nationale (SCN) qui lui sont rattachés (l’Agence France-Trésor (AFT) et l’Agence des participations de l’État (APE)). Structuration en actions Le programme est structuré en 5 actions : 1) définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen, qui correspond aux moyens mis à la disposition de la direction générale du Trésor et de la politique économique (DGTPE). Cette action est structurée en trois finalités : études, prévisions et analyses préparant la décision publique ; politique financière et négociation économique et financière (compétences d’analyse financière et de négociation économique et financière pour la préservation des intérêts économiques français et l’insertion optimale de l’économie française dans une économie mondiale globalisée) ; construction économique de l’Europe et gouvernance économique, par la production de comparaisons et d’analyses internationales et par la préparation et la mise en œuvre de la politique commerciale internationale de la France ; 2) politique des finances publiques et analyse de la performance des politiques publiques, qui reposent sur les moyens alloués à la direction du budget. Cette action correspond à la préparation et au suivi de l’exécution du budget de l’État et à la mise à disposition du Gouvernement de toutes analyses utiles sur les mesures susceptibles d’induire des conséquences budgétaires ou en termes de performance des politiques publiques ; 3) élaboration de la législation fiscale, relevant essentiellement de la direction de la législation fiscale au titre de ses missions d’expertise juridique et budgétaire et d’élaboration de normes fiscales ; 4) modernisation de l’État, qui correspond aux moyens alloués à la direction générale de la modernisation de l’État (DGME). Cette action identifie les travaux interministériels liés à l’amélioration de la qualité du service rendu aux usagers et à la recherche d’une utilisation plus performante de l’argent public, qui comportent des actions de modernisation de la gestion publique, de simplification des procédures administratives, d’amélioration de la qualité de service, de développement de l’administration électronique, ainsi que la conduite du programme d’audits de modernisation ; 5) systèmes d’information financière de l’État, qui correspond aux moyens alloués à l’AIFE pour financer les systèmes d’information budgétaire, financière et comptable de l’État. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 221 Stratégie économique et financière et réforme de l’État 23 -->
 
 ACTION n° 01 : Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
 
@@ -536,7 +520,6 @@ ACTION n° 04 : Modernisation de l’Etat
 ACTION n° 05 : Systèmes d’information financière de l’Etat
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Stratégie économique et financière et réforme de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -573,7 +556,6 @@ L’écart entre la prévision et la réalisation trouve plusieurs explications 
 - enfin, certains impôts et taxes ont connu en 2006 des évolutions particulièrement dynamiques, bien supérieures à la croissance du PIB et expliquent les plus-values enregistrées sur les recettes fiscales. C’est principalement le cas de l’impôt sur les sociétés (IS) qui contribue aux deux tiers à la plus-value enregistrée par rapport à la LFI, principalement en raison de la bonne santé des grands groupes français. En second lieu, les plus-values de recettes provenant de la taxe sur la valeur ajoutée (TVA), sont notamment le fait de la révision à la hausse des prévisions de consommation des ménages, tandis que celles relative à l’impôt sur le revenu (IR) sont synonymes d’un taux de recouvrement meilleur que celui anticipé initialement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie économique et financière et réforme de l’État 25 -->
 
 ### OBJECTIF n° 2 : Contribuer à l’accessibilité et à la clarté de la norme fiscale et accélérer la production des textes d’application de la législation fiscale (du point de vue du citoyen)
 
@@ -601,7 +583,6 @@ S’agissant du sous-indicateur 2.1.1, l'objectif a été pleinement atteint, en
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Stratégie économique et financière et réforme de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Commentaires techniques : L’échéance de transposition des deux directives 2006-48 et 49 dites Bâle 2, qui forment un tout indissociable, était fixée au 31 décembre 2006. Concernant ces deux directives, les mesures législatives ont été prises au premier trimestre 2007 par ordonnance. Quant aux dernières mesures réglementaires, elles sont en cours de signature, avec une date de publication au JO prévue pour la première quinzaine du mois de mai 2007.
 
@@ -635,7 +616,6 @@ La première enquête de satisfaction conduite par la Direction générale de la
 - 582 répondants (46,26%) ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie économique et financière et réforme de l’État 27 -->
 
 - taux de satisfaction de 82,07 % en agrégeant les « oui » et « plutôt oui » à la question « estimez-vous que la DGME apporte un appui efficace à la modernisation de l’État à travers ses actions ? ». Après avoir été fixée à 60% dans le PAP 2006, la cible avait été fixée à 50% dans la phase de création de la DGME (PAP 2007 pour 2006), pour tenir compte de la modification de périmètre (DGME au lieu de DRB). OBJECTIF n° 5 : Accroître le recours à l’administration électronique dans les relations entre l’administration et les usagers (du point de vue de l’usager)
 
@@ -661,7 +641,6 @@ Commentaires techniques : La version 2004 du plan d'action comprenait 270 projet
 Commentaires techniques : Pour répondre au souhait du Parlement d'une réduction du nombre des indicateurs de performance suivis dans les projets et rapports annuels de performances annexés aux lois de finances, il a été décidé de supprimer dans le PAP 2007 l'un des deux indicateurs de performance relatifs au développement de l'administration électronique qui avaient été proposés dans le PAP 2006, en l’occurrence l’indicateur relatif au « Taux de dématérialisation des échanges avec les usagers ». Les valeurs de cet indicateur ne sont pas disponibles pour l'année 2006. Compte tenu de la suppression de cet indicateur à compter de 2007, il s'est en effet avéré préférable de ne pas mettre en place un dispositif structuré de collecte des informations nécessaires au calcul de cet indicateur.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Stratégie économique et financière et réforme de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ### OBJECTIF n° 6 : Améliorer la qualité de service aux administrations dans le domaine des systèmes d’information financière de l’Etat (du point de vue de l’usager)
 
@@ -697,7 +676,6 @@ Commentaires techniques : L’indice est établi par la TNS Sofres à partir d�
 L’indicateur obtenu pour l’année 2006 s’élève à 66 sur 100, conformément aux objectifs du projet annuel de performance. Cet indicateur est stable sur l’année et ce malgré le contexte particulièrement sensible de réalisation de la seconde évaluation (premier passage à une nouvelle gestion en mode LOLF).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 29 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -727,7 +705,6 @@ L’indicateur obtenu pour l’année 2006 s’élève à 66 sur 100, conformém
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p030-t131 pages=30 -->
 - **Titre** : CONSOMMATION
@@ -773,7 +750,6 @@ La prévision de consommation d’emplois du programme s’élevait en 2006 à 1
 -un nombre important de départs non anticipés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 31 -->
 
 <!-- tableau id=p031-t150 pages=31 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -819,7 +795,6 @@ Toutes catégories confondues, 273 entrées sont intervenues en 2006, dont 125 a
 -De même que pour les flux de sorties, les hypothèses d’entrées du PAP apparaissent sous estimés au regard de la gestion ; - Les départs constatés ont induit des besoins de recrutement. Le solde entrées/sorties s’établit donc à  39 ETP en 2006.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -857,7 +832,6 @@ Les dépenses liées aux nouvelles cotisations se sont élevées pour le program
 -2,62 M€ au titre de la cotisation employeur à la Caisse nationale d’allocations familiales ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 33 -->
 
 -0,04 M€ au titre de la cotisation employeur au Fonds national d’aide au logement (FNAL) ; - 16,68 M€ au titre de la contribution employeur au compte d’affectation spéciale « pensions » ; - 0,098 M€ au titre de l’allocation temporaire d’invalidité.
 
@@ -868,7 +842,6 @@ Les prestations sociales et allocations diverses distribuées aux agents ont rep
 -les congés de longue durée (revenu de substitution des agents en position de CLD), pour un montant de 0,06 M€ ; - les revenus de remplacement du congé de fin d’activité, pour un montant de 0,03 M€ ; - le capital décès, pour un montant de 0,026 M€ ; - les accidents de service, les accidents du travail et maladies professionnelles, pour un montant de 0,01 M€ ; - les allocations pour perte d’emploi et les allocations d’invalidité temporaire pour un montant de 0,14 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p034-t170 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -897,7 +870,6 @@ Les prestations sociales et allocations diverses distribuées aux agents ont rep
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -931,7 +903,6 @@ Ces prestations, qui font l’objet de conventions (au nombre de 8 dont notammen
 S’agissant de l’IEDOM, la convention du 1er octobre 2002 signée avec l’État prévoit que les prestations fournies par l'IEDOM à l'État dans le cadre de l'article L.711-3 de ses statuts sont remboursées par l'État. Ces prestations sont retracées dans 4 sous conventions. L’Etat est amené par ailleurs à compenser les charges de l’Institut d’émission d’Outre-Mer (IEOM) liées à l’extension dans les collectivités d'outre-mer (ex-TOM : Wallis-et-Futuna et la Nouvelle-Calédonie) du dispositif de lutte contre le surendettement dont l’IEOM devrait assurer le secrétariat. Une commission, Etat - Banque de France, dite commission Euvrard a été instituée par convention pour effectuer l’évaluation, le suivi et la correction éventuelle des rémunérations. Le secrétariat de la commission est assuré par la DGTPE. Elle s’est réunie deux fois en 2006 et a permis d’examiner le montant des charges définitives supportés en 2005, l’estimation corrigée des charges pour 2006 et les prévisions de dépense pour 2007. Le calcul de la rémunération est effectué chaque année par cette commission qui se réunit au mois de juillet de l’année n afin d’arrêter les chiffres pour l’année n-1 et de procéder aux estimations des années n et n+1.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 #### 2- Les audits et les études économiques et financières
 
@@ -967,7 +938,6 @@ Des redéploiements, au sein des crédits ouverts sur le titre 3, ont permis de 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 37 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1005,7 +975,6 @@ Les crédits ouverts se sont élevés à 2.756.620 € en AE et 2.556.620 € en
 Les dépenses de fonctionnement de cette action sont constituées en majeure partie par les frais de mission des agents de la DLF en métropole et surtout à l’étranger (indemnités de déplacement, frais de transport) et dans une moindre mesure par des achats de fournitures informatiques. La faiblesse des dépenses constatées par rapport aux crédits ouverts en LFI résulte du financement partiel en 2006 de ces dépenses sur le programme 218 « Conduite et pilotage des politiques économique, financière et industrielle ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p038-t160 pages=38 -->
 - **Titre** : ACTION n° 04 : Modernisation de l’Etat
@@ -1043,7 +1012,6 @@ Les tableaux illustrant la justification des crédits dans la partie fonctionnem
 - Études relatives à des thématiques de modernisation : Dans le cadre d’un marché à bons de commandes, des études de modernisation ont été réalisées ou lancées sur des sujets de prospective, d’analyse de l’existant, d’expertise ou d’étalonnage concurrentiel des organisations en fonction des problématiques interministérielles de modernisation de l’État traitées par l’ensemble des services de la DGME. Parmi ces études ont été notamment traitées, en 2006, des sujets tels que l’élaboration des feuilles de route de modernisation des ministères, l’évolution de la Charte Marianne vers un référentiel de labellisation des services, la mise en place d’un dispositif interministériel de formation des services de l’Etat sur les thématiques de modernisation, l’évaluation de la réforme de l’administration régionale de l’Etat, la constitution d’un réseau interministériel de correspondants ministériels de modernisation, le cadrage des scénarios d’hébergement de la plateforme d’exploitation des applications informatiques de la DGME.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 39 -->
 
 - Communication : Les marchés de communication sur la modernisation de l’État, ont pour objet la promotion et l’accompagnement de la politique de transformation de l’administration en concevant les outils média et hors média adaptés et en organisant les événements nécessaires en terme de communication à destination des différents publics.
 
@@ -1068,7 +1036,6 @@ Les tableaux illustrant la justification des crédits dans la partie fonctionnem
 - Réingénierie des processus budgétaires et comptables : Les travaux de réingénierie des processus budgétaires et comptables, lancés en 2005, se sont poursuivis en 2006. Dans le cadre d’un marché à bons de commandes Ils visent à améliorer la qualité et l’efficience de ces processus en tirant les conséquences des innovations apportées par la LOLF, et en s’inscrivant dans la perspective du déploiement du système d’information financier de l’État Chorus en préparation. Les nouveaux processus budgétaires et comptables sont définis sur une base interministérielle, avant d’être déclinés et adaptés dans les ministères de la défense, de la justice, de l’économie, des finances et de l’industrie, de l’outre-mer et de la culture.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - Développement du contrôle de gestion et des outils de gestion : La modernisation de la gestion publique passe par le développement du contrôle de gestion et des outils de gestion, afin de permettre aux gestionnaires publics de prendre en charge les nouvelles responsabilités qu’ils doivent assumer avec la mise en œuvre de la LOLF : responsabilité sur les moyens, y compris les dépenses de personnel, et responsabilité sur la performance. La DGME soutient la démarche de professionnalisation du contrôle de gestion, en constituant des réseaux interministériels de contrôle de gestion afin d’échanger sur les bonnes pratiques et définir un cadre de référence. En 2006, l’application POEMS de pilotage de la masse salariale a été proposée aux ministères et déployée dans les ministères de la justice, de l’économie, des finances et de l’industrie, jeunesse et sports et de la culture. 3. Qualité et simplification
 
@@ -1089,7 +1056,6 @@ Les tableaux illustrant la justification des crédits dans la partie fonctionnem
 - Charte Marianne et soutien aux opérations de certification : La charte Marianne a permis de généraliser des engagements de qualité de service aux usagers dans les administrations en contact avec le public. Cette charte doit désormais évoluer vers un référentiel de labellisation/certification qualité afin de renforcer la qualité de l’accueil dans les services de l’État, avec l’appui d’un organisme spécialisé en matière de certification. Parallèlement, le service doit pouvoir apporter son concours à des opérations de certification de service que souhaiteraient lancer certaines administrations. Fin 2006, 61 sites se sont portés candidats pour expérimenter la labellisation qualité.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 41 -->
 
 - Mesure de la satisfaction et des attentes des usagers : Des dispositifs d’enquête ont été mis en œuvre en partenariat avec des instituts spécialisés dans la mesure de la qualité pour mesurer la satisfaction et les attentes des usagers du service public. Ces informations constituent de précieuses aides au pilotage des actions d’amélioration de la qualité de service.
 
@@ -1116,7 +1082,6 @@ La généralisation de l’administration électronique permet d’offrir de nou
 - Référentiels, mutualisation et pilotage de l’administration électronique : 1,37 millions d’euros en AE et 0,68 millions d’euros en CP ont été consacrés à ces projets, qui recouvrent notamment les référentiels généraux en matière d’interopérabilité et de sécurité des systèmes d’information (0,15 million d’euros en AE ), la mise en place d’un réseau de ressources pour tous les acteurs de l’administration électronique, privés et publics (0,15 million d’euros en AE), la poursuite du schéma directeur de l’administration électronique et la mutualisation des applications ministérielles et l’accompagnement du programme ADELE (0,63 million d’euros en AE et 0,31 million d’euros en CP).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p042-t188 pages=42 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1157,7 +1122,6 @@ Un amendement parlementaire, initialement prévu pour un montant de 50.000 €  
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 43 -->
 
 L’exécution 2006 sur l’action Systèmes d’information financière de l’Etat est de 69,05 M€. La justification au premier euro ci-après intègre une ventilation par type de dépenses conforme à la réalité de l’exécution 2006 telle qu’elle est connue de l’AIFE, soit 0,84 M€ en fonctionnement et 68,21 M€ en investissement sur la base de la ventilation suivante :
 
@@ -1183,17 +1147,14 @@ Concernant strictement les dépenses de fonctionnement de l’action, l’AIFE p
 Concernant les dépenses d’investissement exécutées par l’AIFE en 2006, 33 M€ en AE et 68,21 M€ en CP ont été consommés sur un total de 283 M€ en AE et 103 M€ en CP de dotation de crédits LFI. Si seuls 18,06 M€ de CP ont été effectivement imputés sur le titre d’investissement, le solde (soit 50,15 M€) l’a été sur le titre de dépenses de fonctionnement comme cela a été précisé plus haut.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 L’inscription d’engagement négatif sur l’investissement de l’action est expliquée ci-après. En application de la norme comptable n° 5 portant sur les immobilisations incorporelles, l’une des conditions de comptabilisation des projets informatiques à l’actif du bilan de l’Etat est le bénéfice attendu et probable des avantages économiques futurs ou du potentiel de services rendus. Les notes techniques de la FCE qui déclinent cette norme comptable intègrent la notion de seuil de projet informatique fixé à 1 million d’euros, seuil à partir duquel les éléments d’un projet informatique sont susceptibles d’être immobilisés. Tel est le cas pour le SCN SIFE dont la vocation est de construire des systèmes d’information interministériels de valeur significative. Dans ce contexte réglementaire, les engagements de dépenses de l’AIFE sur ses projets informatiques sont systématiquement imputés sur le titre 5 « dépenses d’investissement ». Toutefois, chaque projet comporte plusieurs phases de réalisation dont seuls la conception détaillée, le développement et la maintenance évolutive sont immobilisables considérant que ces phases sont représentatives des avantages économiques futurs attribués à l’Etat. En conséquence, les actes d’engagement inscrits en titre 5 et dont la finalité comptable doit être une charge et non une immobilisation tels la conception générale et le déploiement d’un projet doivent être corrigés pour refléter la nature exacte de la dépense. C’est donc au moment de la liquidation et de la mise en paiement après service fait que ces actes font l’objet d’un dégagement du titre 5 (inscription en négatif) et d’une imputation sur le titre 3 correspondant à la nature de la prestation livrée dans le cadre des marchés passés. Cette procédure permet d’assurer la cohérence d’imputation de la dépense en AE et en CP. Pour l’ensemble du hors titre 2 la consommation globale d’AE en 2006 s’est donc élevé à 33.824.750€. En conséquence et considérant les 40 M€ de reports de crédits de paiement de 2005 sur 2006, le solde des crédits d’investissement au regard des crédits ouverts (258,7 M€ en AE et 118,4 M€ en CP) s’élève à 223,34 M€ en AE (13,66 % du disponible) et à 50,2 M€ en CP (57,6 % du disponible). L’écart constaté s’explique par un retard dans le programme d’investissements de l’AIFE lié à des aléas de nature juridique. En effet, les écarts sont justifiés par le fait que le marché d’intégration Chorus–CPM (Construction, Pilotes, Maintenance) n’a pu être notifié en 2006 tel que prévu suite à la décision d’infructuosité sur le lot 1 « Système Cœur Chorus » prononcée par la personne responsable des marchés (PRM) le 11 décembre 2006. Une procédure négociée sur le lot 1 a été conduite au cours du premier trimestre 2007 permettant la notification des 4 lots le 3 avril 2007. En 2006, les engagements ont porté sur : Des avenants aux marchés Accord LOLF (infrastructure technique, déploiement, assistance à maîtrise d’ouvrage) pour un montant global de 2,7 M€. La passation du marché Chorus Editeur suite à la consultation juridique pour le choix du PGI et des outils associés, le candidat retenu étant SAP. Le montant de l’opération affectée s’élève à 32 M€ et les AE ont été consommés à hauteur de 9,5 M€. L’achat de lecteurs de cartes Accord LOLF dans le cadre du marché ACTIVCARD passé pour un montant de 153.800 €. La passation d’un marché de gestion documentaire (GED) notifié pour 69.000 €. Une convention d’assistance juridique passée pour 200.000 €. L’achat de divers matériels, de logiciels et de prestations d’un montant global de 160.000 €.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 45 -->
 
 Des dépenses diverses rattachées au marché Chorus Editeur dans le cadre de la procédure de dialogue compétitif pour un montant total de 100.000 €. Les paiements 2006 ont porté d’une part, sur les échéances annuelles des marchés de déploiement, de maintenance et d’assistance à maîtrise d’ouvrage pour l’application Accord LOLF (IT, MDM, AMOA, licences ORACLE) et les dépenses diverses de matériels et de logiciels rattachées aux projets de l’AIFE, d’autre part, sur les nouveaux marchés engagés tels que cités.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Stratégie économique et financière et réforme de l’État Programme n° 221 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -1234,7 +1195,6 @@ Des dépenses diverses rattachées au marché Chorus Editeur dans le cadre de la
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP. L’Autorité des marchés financiers (AMF) est une autorité publique indépendante dont les missions sont déterminées par l’article L. 621-1 du Code monétaire et financier : l’AMF « veille à la protection de l’épargne investie dans les instruments financiers et tous autres placements donnant lieu à appel public à l’épargne, à l’information des investisseurs et au bon fonctionnement des marchés d’instruments financiers. Elle apporte son concours à la régulation de ces marchés aux échelons européen et international ». Pour effectuer ses missions, l’AMF est dotée de la personnalité morale. Elle dispose de moyens propres, qui s’appuient sur des ressources fondées sur un système de contributions de place défini par l’article L. 621-5-3 du code monétaire et financier.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État OPÉRATEURS Programme n° 221 47 -->
 
 <!-- tableau id=p047-t143 pages=47 -->
 - **Titre** : Descriptif des emplois rémunérés (hors plafond d’emploi ministériel) :
@@ -1274,7 +1234,6 @@ L’écart entre le budget 2006 et l’exécuté 2006 résulte :
 -d’un retard dans la mise en œuvre du nouveau régime indemnitaire des commissaires contrôleurs.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Stratégie économique et financière et réforme de l’État Programme n° 221 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1377,7 +1336,6 @@ DÉVELOPPEMENT
 DÉVELOPPEMENT
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État ANALYSE DES COÛTS Programme n° 221 49 -->
 
 <!-- tableau id=p049-t147 pages=49 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1423,7 +1381,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Stratégie économique et financière et réforme de l’État Programme n° 221 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p050-t126 pages=50 -->
 |  |  |
@@ -1459,12 +1416,10 @@ Rappel des modalités de rapprochement et de ventilation des dépenses du progra
 L’écart entre la dépense complète effective et la prévision est en très grande part dû à l’exécution budgétaire. L’évolution respective des déversements externes ne vient qu’amoindrir, à hauteur de 8 %, cet écart. La ventilation des déversements des services de la DGTPE sur les actions des différents programmes auxquels ils participent est globalement assez proche de celle identifiée en prévision. La répartition entre les programmes bénéficiaires est toutefois modifiée, compte tenu de la réalisation respective des ETP contribuant à leurs activités. Ainsi, le déversement vers les programmes « Aide économique et financière au développement » et « Charge de la dette et trésorerie de l’Etat » est supérieur à la prévision. L’inverse est constaté pour les programmes « Appels en garantie de l’Etat » et « Développement des entreprises ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État ANALYSE DES COÛTS Programme n° 221 51 -->
 
 L’analyse des écarts et des résultats des opérations de déversement du programme « Conduite et pilotage des politiques économiques, financières et industrielles » est détaillée dans le fascicule de la mission « Gestion et contrôle des finances publiques ». Par ailleurs, la prise en compte en gestion 2006 de déversements qui n’avaient pu être identifiés lors de l’élaboration du PAP 2006, d’une part, au profit de l’action « élaboration de la législation fiscale et financière » mise en œuvre par la direction de la législation fiscale, depuis le programme « Gestion fiscale et financière de l’Etat et du secteur public local » et, d’autre part du programme « Conduite et pilotage des politiques économique, financière et industrielle » pour le soutien de l’action mettant en œuvre les « systèmes d’information financière de l’Etat » est venu majorer le montant total du coût des fonctions support externes consolidées pour le RAP 2006. Dans le second cas, cette évolution explique que le déversement depuis le programme de soutien du ministère soit supérieur de 9,5 % à la prévision.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Stratégie économique et financière et réforme de l’État Programme n° 221 ANALYSE DES COÛTS PLR 2006 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1497,7 +1452,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 Stratégie économique et financière et réforme de l’État ANALYSE DES COÛTS Programme n° 221 53 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -1508,7 +1462,6 @@ Les charges comptabilisées en coûts complets englobent :
 - - en coûts complets, des coûts de soutien déversés sur le programme et présentés dans l’analyse des coûts du programme « Conduite et pilotage des politiques économique, financière et industrielle ». L’écart constaté entre le montant des dépenses budgétaires et le coût complet des actions « modernisation de l’Etat » et « systèmes d’information financière de l’Etat » s’explique par l’importance des dépenses d’investissements de ces actions (non prises en compte dans les coûts complets), détaillées dans la partie JPE du RAP. En outre, le déversement de coûts en provenance du programme « Conduite et pilotage des politiques économique, financière et industrielle » est plus élevé que le déversement correspondant en dépenses, notamment du fait que la charge d’utilisation de l’immobilier central affecté au programme « Stratégie économique et financière et réforme de l’Etat » a été imputée au programme « Conduite et pilotage des politiques économique, financière et industrielle ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 Statistiques et études économiques Programme n° 220 55 -->
 
 ### PROGRAMME 220
 
@@ -1527,7 +1480,6 @@ Les charges comptabilisées en coûts complets englobent :
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1540,7 +1492,6 @@ Les charges comptabilisées en coûts complets englobent :
 Le programme « statistiques et études économiques » est un programme essentiellement tourné vers la fourniture aux acteurs institutionnels, économiques, ainsi qu’au grand public d’informations pertinentes, fiables, cohérentes et fraîches. De ce fait, la stratégie du programme s’articule principalement autour des orientations suivantes : 1 - La construction de l’Union européenne qui constitue un cadre stratégique essentiel d’orientation des activités du programme. Dans l’objectif de respecter au mieux les règlements européens, en 2006, la priorité a été mise en particulier sur le respect des échéances pour les résultats macro-économiques et les statistiques sectorielles de court terme ; les résultats des indicateurs de mesure de la réalisation de cet objectif inscrits dans le PAP 2006 attestent de son atteinte au cours de l’exercice 2006. L’INSEE, soucieux de la qualité de sa production statistique, a mis en place en 2006 un plan d’action qualité qui s’appuie sur le Code de bonnes pratiques de la statistique européenne adopté en 2005. 2  - La demande d’information économique et sociale évolue, de nouvelles questions liées à l’actualité ou plus structurelles se posent. Pour s’adapter aux nouvelles attentes de la société, l’INSEE place l’écoute des utilisateurs au centre de ses préoccupations et s’attache à faire preuve de pédagogie autour de ses productions. Les débats menés au sein du Conseil National de l’Information Statistique (CNIS) ouvrent pour l’Insee des pistes ambitieuses pour l’avenir, pour une meilleure lisibilité de ses productions et un enrichissement des informations disponibles. Ainsi, en 2006, de nombreux travaux ont été menés sur les questions des prix et du pouvoir d’achat et sur les thèmes des inégalités et des niveaux de vie. De même les études menées par le SESSI sont orientées par les travaux de la Commission permanente de concertation de l’industrie (CPCI). Ce souci de répondre à la demande des utilisateurs a fondé l’insertion dans le PAP 2006 d’un objectif d’amélioration de la pertinence des études sectorielles sur l’industrie française. Le recensement est une des opérations majeures menées par l’INSEE. La nouvelle méthode mise en œuvre pour la première fois en 2004 pour répondre aux demandes nouvelles et croissantes permet de concilier la fraîcheur de l’information relative à la population et au logement avec une précision suffisante. Avec les enquêtes annuelles de recensement, les différents acteurs, que ce soit au niveau national ou local, disposent désormais de nouvelles informations chaque année, de plus en plus riches au fil du temps. 3 -L’INSEE a la volonté permanente d’entretenir une relation de partenariat avec les entreprises qui sont des fournisseurs essentiels d’informations économiques et sociales. L’amélioration du service rendu, en particulier aux entreprises, constituait un objectif prioritaire du projet de modernisation du répertoire SIRENE terminé en 2006. L’INSEE et le SESSI conjuguent leurs efforts pour alléger la contribution demandée aux entreprises pour produire l’information économique. Cet objectif constitue un axe fort du programme RESANE de modernisation des statistiques structurelles d’entreprises qui est développé par l’Insee en concertation avec les services statistiques des ministères et qui a démarré en 2006. L’élargissement de la collecte par internet pour les enquêtes auprès des entreprises va dans le même sens. 4 - L’amélioration globale de l’efficience, qui représente l’un des objectifs du programme dans le cadre du PAP 2006 est systématiquement recherchée par la mise en œuvre de nouvelles méthodologies statistiques, le développement des nouvelles technologies de l’information, la réingénierie des processus, la mutualisation des moyens et la rationalisation de l’organisation interne de l’Institut. Dans ce cadre l’objectif central et ambitieux du PAP 2006 qui visait au maintien du rapport résultats/coût de ces opérations a été atteint, malgré des difficultés croissantes à obtenir les réponses aux enquêtes adressées aux ménages, constatées également dans l’ensemble des pays comparables. 5 – Le maintien de l’attractivité de la formation dispensée par les écoles du programme. Les écoles et autres centres de formation pilotés par l’INSEE, dont une grande majorité d’étudiants n’est pas destinée à travailler dans la fonction publique, sont regroupés au sein du Groupe des écoles nationales d’économie et statistique (GENES). En conformité avec les orientations de la loi sur la recherche qui encourage fortement aux regroupements des établissements d’enseignement supérieur et de recherche, l’ENSAE participe à plusieurs regroupements dont l’École d’économie de Paris (EEP) et l’Institut d’économie et de finances (INSEFI). Avant 2010, l’ENSAE sera transférée sur le campus de l’École polytechnique. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 220 Statistiques et études économiques 57 -->
 
 ### OBJECTIF 1 : Respecter les engagements européens en termes de délais de publication des résultats macroéconomiques de la France et des indices sectoriels sur l’économie française
 
@@ -1573,7 +1524,6 @@ Le programme « statistiques et études économiques » est un programme essenti
 - INDICATEUR 7.1 : Indice du salaire moyen des jeunes diplômés (employés hors administration) ramené à celui des diplômés des autres grandes écoles comparables
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1622,7 +1572,6 @@ Le programme « statistiques et études économiques » est un programme essenti
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 59 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1653,7 +1602,6 @@ Le programme « statistiques et études économiques » est un programme essenti
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1673,7 +1621,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 61 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1693,7 +1640,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p062-t237 pages=62 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1726,7 +1672,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 (*) y.c. FDC et ADP
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 63 -->
 
 <!-- tableau id=p063-t237 pages=63 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1739,7 +1684,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1843,10 +1787,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 65 -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p066-t137 pages=66 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -1857,7 +1799,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 220 Statistiques et études économiques 67 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1887,14 +1828,12 @@ Action n°04 (4,41%)
 Action n°05 (33,01%)
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Statistiques et études économiques Programme n° 220 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
 Le programme « Statistiques et études économiques » répond à un besoin d’informations fiables, cohérentes, actuelles, bien explicitées (le cas échéant commentées), produites régulièrement et rendues accessibles à tous leurs utilisateurs. Partenaires et co-financeurs Les activités statistiques et les études économiques sont financées sur des crédits budgétaires du ministère, ainsi que par des ressources externes. Celles-ci proviennent notamment d’opérations statistiques réalisées dans le cadre de partenariats avec d’autres ministères ou avec des collectivités locales, pour répondre à leurs besoins spécifiques. Par ailleurs, l’activité de service marchand autour du répertoire des entreprises permet la mise à disposition de données publiques améliorées pour répondre à des besoins d’information particuliers. Modalités de gestion Les budgets opérationnels de programme (BOP) centraux sont les suivants : INSEE-DG, SESSI et GENES. S’y ajoute un BOP destiné à abonder les BOP des directions régionales de l’INSEE pour les opérations spécifiques. Celles-ci peuvent être non finançables en début d’année en l’absence des ressources issues des fonds de concours ou non certaines lors de la préparation des budgets régionaux. Le programme comprend également 24 BOP déconcentrés, correspondant aux directions régionales de l’INSEE, associés chacun à une UO unique comprenant, le cas échéant, les centres nationaux informatiques, le centre national de gestion des publications et le Centre de formation INSEE de Libourne (CEFIL). Éléments caractéristiques des activités et des moyens mobilisés Le programme aboutit à de nombreux services rendus, depuis la tenue de répertoires pour les entreprises et les personnes physiques, le recensement de la population, l’établissement de données de cadrage nécessaires à l’analyse de la situation macroéconomique française, jusqu’aux données socio-économiques fines permettant de nourrir les discussions et décisions des acteurs du débat public local. Plus généralement, il s’agit de recueillir sous diverses formes, de traiter et de présenter les informations de cadrage nécessaires à l’élaboration ou la mise en œuvre de grandes politiques économiques et sociales. La production de données et d’indices structurels et conjoncturels sectoriels répond à de nombreux besoins, notamment socioprofessionnels. Ce programme est composé de cinq actions. L’action Infrastructure statistique regroupe les activités à caractère régalien ou normatif : comptabilité nationale et indice des prix à la consommation, registres des personnes physiques et des entreprises (SIRENE), fichier électoral, recensement annuel de population, action internationale, mise à disposition de l’information auprès de tous les publics. L’action Information sur les entreprises et synthèses économiques comprend les statistiques structurelles et conjoncturelles des entreprises, l’observation et le diagnostic sur l’industrie française, les études et synthèses économiques nationales et locales, souvent en partenariat. L’action Information démographique et sociale comprend les informations de cadrage nécessaires à l’élaboration ou à la mise en œuvre de grandes politiques sociales nationales et locales, souvent en partenariat. L’action Formation regroupe les écoles supérieures de statisticiens-économistes. Enfin, l’action Soutien regroupe les fonctions de direction, de gestion des moyens, de communication et de formation continue lorsqu’elles bénéficient indistinctement à l’ensemble des actions. Acteurs et pilotage Ce programme regroupe l’Institut national de la statistique et des études économiques (INSEE) et le Service des études et des statistiques industrielles (SESSI). Le pilotage du programme est assuré par le Directeur Général de l’INSEE ; le chef du SESSI est associé aux décisions de gestion qui le concernent au sein du programme.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 220 Statistiques et études économiques 69 -->
 
 Les opérations de recensement de la population nécessitent le déploiement pendant la phase de collecte d’un grand nombre d’agents recenseurs. Ceux-ci sont recrutés localement par les collectivités territoriales qui reçoivent une dotation de recensement (17,9 M€). Des subventions sont par ailleurs versées à quelques organismes statistiques au titre de l’action internationale et de la recherche. RÉCAPITULATION DES ACTIONS
 
@@ -1909,7 +1848,6 @@ ACTION n° 04 : Formation
 ACTION n° 05 : Soutien
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1951,7 +1889,6 @@ Commentaires techniques : Un écart est positif si l’envoi est réalisé en av
 Les engagements pris pour la réalisation de cet objectif ont pu être tenus pour les deux indicateurs. Chacun des envois à Eurostat des résultats des comptes nationaux trimestriels a été réalisé à la date exigée par les engagements européens : « Estimation précoce », « Premiers résultats » et « Résultats détaillés ». En réalisation, le nombre moyen de jours d’écarts est de zéro en 2003, de un jour en 2004, quatre jours en 2005 et 5 jours en 2006. Concernant les indices économiques conjoncturels, les données à transmettre à la demande d’Eurostat ont été enrichies en 2006 avec les indices de prix d’achat à l’importation et les indices de commandes en provenance de la zone euro et du reste du monde. De plus, depuis août 2006, la France n’a plus le bénéfice d’une dérogation lui permettant de transmettre à 3 mois les indices de chiffre d’affaires dans le commerce de gros et les services aux entreprises, et doit s’aligner sur un délai de 2 mois. Compte tenu de ces exigences accrues, la prévision pour l’année 2006, qui avait été fixée à 0 jour dans le PAP 2006 a été révisée à 12 jours dans le PAP 2007, et constituait déjà un objectif de progrès. Au final, le retard cumulé est de 4 jours en 2006, enregistré lors des transmissions des valeurs du mois d’août pour 2 indices de chiffre d’affaires : industrie d'une part, commerce de détail et service aux particuliers d'autre part, avec un délai de 2 jours pour chaque indice. La cible 2008, initialement fixée à 0 jour dans le PAP 2006 est portée à 10 jours dans le PAP 2007. OBJECTIF n° 2 : Améliorer, d’ici 2008, la précision des estimations de population par commune (du point de vue du citoyen)
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 71 -->
 
 <!-- tableau id=p071-t357 pages=71 -->
 - **Titre** : INDICATEUR 2.1 : Pourcentage cumulé de communes ayant bénéficié depuis 2004 d’une estimation de population de qualité suffisante pour permettre sa publication.
@@ -1978,7 +1915,6 @@ La collecte du recensement s'est bien déroulée sur l'ensemble des communes et 
 Commentaires techniques : L’indicateur recouvre le seul délai de traitement imputable à l’INSEE. Il indique, en nombre de jours, le temps moyen qui serait nécessaire à l’Insee pour traiter le stock de dossiers de créations restant en fin de journée. Une réduction de ce taux traduit l’effort fait pour traiter les dossiers dans la journée de leur réception. Le libellé de l’indicateur est modifié à partir du PLF 2008 (Taux moyen de créations d’entreprises effectuées après le jour de réception).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2005,7 +1941,6 @@ Le résultat indique dans quelle mesure est atteint l’objectif de réaliser de
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 73 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2024,7 +1959,6 @@ Commentaires techniques : En l’absence d’expérience sur le comportement de 
 L’indicateur est calculé sur l’Enquête Emploi en continu et sa Complémentaire. L’indicateur a baissé de 8,8% entre 2005 et 2006. Cette variation est engendrée par une baisse du nombre des enquêtes réussies de l’ordre de 5% (numérateur) et une hausse des dépenses liées à l’amont et à la collecte de l’enquête (dénominateur). Cette baisse respecte néanmoins l’objectif de stabilité défini par une variation inférieure ou égale à 10%. La diminution du nombre d’enquêtes réussies est due à la réduction de champ de l’enquête (numérateur) qui n’induit pas de réduction de la charge de conception (dénominateur). Le poste « rémunération des enquêteurs » est stable par rapport à l’année précédente. Les frais de collecte (hors rémunération des enquêteurs) sont en baisse de 5%. Le poste « rémunération-hors rémunération des enquêteurs» est en hausse. Cette dernière variation est principalement liée à une augmentation des personnels affectés à l’enquête correspondant à la résorption d’un sous-effectif constaté en 2005  et un investissement plus important qu’en 2005 réalisé sur la formation des agents et des enquêteurs.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ### OBJECTIF n° 7 : Maintenir l’attractivité de la formation dispensée par le Groupe des écoles nationales d’économie et statistique (GENES) (du point de vue du citoyen)
 
@@ -2040,7 +1974,6 @@ L’indicateur est calculé sur l’Enquête Emploi en continu et sa Complément
 Commentaires techniques : Les résultats 2005 et 2006 ne sont pas disponibles. L’indicateur n’a pas été retenu dans le PAP 2007.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 75 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2084,7 +2017,6 @@ Commentaires techniques : Les résultats 2005 et 2006 ne sont pas disponibles. L
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p076-t143 pages=76 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -2127,7 +2059,6 @@ La prévision de consommation d’emplois du programme s’élevait en 2006 à 6
 Les écarts entre la prévision et la réalisation de la consommation du PEA par action s’expliquent d’une part par le taux de consommation du PEA au niveau du programme (comme précisé ci-dessus) et d’autre part par un affinement de la connaissance de la ventilation des emplois, notamment dans la contribution apportée aux actions Infrastructure statistique et Information démographique et sociale.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 77 -->
 
 Pour l’année 2006, les flux d’effectifs sont retracés dans les tableaux ci-après. Dans le PAP 2006, ces variations étaient renseignées en ETPT. Elles sont désormais renseignées en ETP dans le PAP 2007. Dans cette optique, cette même unité est retenue a posteriori pour la présentation des RAP 2006.
 
@@ -2163,7 +2094,6 @@ Toutes catégories confondues, 252 entrées sont intervenues en 2006, dont 108 a
 Ainsi que l’autorise la loi organique portant loi de finances, des mouvements de fongibilité asymétrique ont été mis en œuvre. Ces mouvements de fongibilité asymétrique ont été réalisés au niveau local dans le cadre du dialogue de gestion. En effet, certaines directions régionales ont pu bénéficier de crédits de fonctionnement supplémentaires afin de tenir compte des efforts de gestion et des économies ainsi réalisées en 2006.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 La fongibilité asymétrique effectivement mise en œuvre en 2006 a représenté au total un montant de 0,936 M€ sur le programme Statistiques et études économiques.
 
@@ -2197,7 +2127,6 @@ Une enveloppe de 2,176 M€ avait été allouée au titre des mesures catégorie
 -la prise en considération de la performance par un intéressement lié aux résultats (versement d’une prime de 120 € par agent, représentant  0,55 M€). En outre, l’application dès novembre 2006 des accords du 25 janvier 2006 relatifs à la promotion professionnelle et à l’amélioration des carrières dans la fonction publique (restructuration de la catégorie C, revalorisation du 1er grade de la catégorie B et primes de sommet de grade pour les catégories A et B) a représenté une dépense de 0,18 M€ hors CAS Pensions. Le montant total des dépenses au titre des mesures catégorielles s’élève à 1,65 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 79 -->
 
 ### GLISSEMENT – VIEILLESSE – TECHNICITE
 
@@ -2228,7 +2157,6 @@ Les prestations sociales et allocations diverses distribuées aux agents ont rep
 -les allocations pour perte d’emplois et les allocations d’invalidité temporaire pour un montant de 0,71 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p080-t170 pages=80 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2265,7 +2193,6 @@ Les opérations engagées avant le 1er janvier 2006 ont fait l’objet d’une b
 Les dépenses de personnel (titre 2) ont été consommées en AE = CP pour 366,23 M€. La consommation de crédits de paiement sur des dépenses de fonctionnement et d’investissement (titre 3, 5, et 6) au titre des engagements réalisés sur la gestion 2006 se sont élevées à 71,64 M€ en CP.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 81 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2293,7 +2220,6 @@ Les dépenses de personnel (titre 2) ont été consommées en AE = CP pour 366,2
 Les données figurant dans les présents tableaux ne reflètent pas fidèlement la situation budgétaire attendue du programme 220 « Statistiques et études économiques », aussi bien en autorisations d’engagement qu’en crédits de paiement. En effet, l’apprentissage de la première gestion en mode LOLF a pu conduire à des erreurs d’imputation à différents niveaux de la chaîne d’ordonnancement et de dépense. Ainsi, l’exécution 2006 telle qu’elle découle des restitutions qui ont permis de renseigner les tableaux du rapport annuel de performance fait apparaître des anomalies qu’il convient de signaler : ainsi le programme « Statistiques et études économiques » n’aurait pas du supporter de dépenses au titre de subventions de charges de service public (aucun opérateur n’est en effet rattaché au programme). Il en est de même pour d’éventuels transferts aux entreprises, ou des prêts et avances. Par ailleurs, à l’occasion du projet annuel de performance, il n’avait pas été fait de distinction entre les dépenses pour immobilisations corporelles et incorporelles. L’aspect essentiel de l’action Infrastructure statistique concerne les recensements de population réalisés par l’INSEE. En 2006, l’INSEE a réalisé le recensement annuel de population auprès de 8 103 communes, soit une commune de moins de 10 000 habitants sur cinq, et toutes les communes de 10 000 habitants et plus. La population visée a été de l’ordre de 8 420 000 personnes,  correspondant à 4 117 000 logements. Parallèlement, 6 800 communautés ont été recensées. 544 superviseurs, agents de l’INSEE principalement, ont été mobilisés au moins deux mois au premier trimestre 2006 et ont accompagné les enquêtes de recensement réalisées sous la responsabilité des communes concernées. En 2006, le recensement de Saint-Pierre et Miquelon et celui des mariniers ont en outre été réalisés. Les coûts de fonctionnement de cette opération sont constitués essentiellement des dépenses liées à la saisie optique des bulletins de recensement, au contrôle de la qualité de l’information recueillie ainsi qu’à la communication externe essentiellement. Les crédits employés en 2006 à ce titre se sont élevés à 5.964.948 € en AE et 6.183.734 € en CP. L’action Infrastructure statistique regroupe, en outre, les activités à caractère régalien ou normatif : comptabilité nationale et indice des prix à la consommation, registres des personnes physiques et des entreprises (SIRENE), fichier électoral, action internationale, mise à disposition de l’information auprès de tous les publics.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p082-t150 pages=82 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2329,7 +2255,6 @@ En vue de la réalisation du recensement, une dotation forfaitaire de recensemen
 Comme souligné en introduction, la consommation de cette nature résulte d’une erreur d’imputation, qui ne correspond pas à la réalité de l’exécution des crédits du programme. Celle-ci ne peut donner lieu en l’espèce à une justification.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 83 -->
 
 <!-- tableau id=p083-t147 pages=83 -->
 - **Titre** : ACTION n° 02 : Information sur les entreprises et synthèses économiques
@@ -2371,7 +2296,6 @@ Comme souligné en chapeau introductif, la consommation de cette nature résulte
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2418,7 +2342,6 @@ Comme souligné en introduction, cette consommation de crédits résulte d’une
 En 2006, les dépenses informatiques, télématiques et télécommunications (achat de micro-ordinateurs, serveurs, redevances de logiciels, télécommunications) ont représenté le poste le plus important des dépenses de fonctionnement du GENES, soit 0,96 M€.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 85 -->
 
 Par ordre d’importance décroissante, les autres dépenses liées au fonctionnement des unités du GENES ont concerné :
 
@@ -2459,7 +2382,6 @@ Comme souligné en introduction, la consommation de cette nature résulte d’un
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2495,7 +2417,6 @@ Les dépenses immobilières du programme se sont élevées à 0,44 M€ en AE et
 - la réfection de l’étanchéité de la direction régionale du Limousin. D’autres opérations prévues n’ont pu être conduites en raison de retards dans la conception des dossiers. D’où l’écart entre le montant de l’exécution connu, soit 0,855 M€, et les crédits inscrits à cette titre en loi de finances pour 2006, soit 2,5 M€ en CP. Le solde des crédits consommés au titre de l’action Soutien résulte d’erreurs d’imputation, qui ne reflète pas la situation réelle de l’exécution en investissement du programme.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 87 -->
 
 <!-- tableau id=p087-t163 pages=87 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2508,7 +2429,6 @@ Les dépenses immobilières du programme se sont élevées à 0,44 M€ en AE et
 Un amendement parlementaire de 30.000 € a été inscrit en LFI 2006 sur l’action Formation du programme. Cette subvention au bénéfice de l’Université Paris I Sorbonne (GERFIP - groupement des recherches en finances publiques) a finalement été versée et imputée sur l’action Soutien. Le solde des crédits d’intervention consommés sur l’action a permis le versement de subventions à des associations nationales et internationales de statisticiens.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Statistiques et études économiques Programme n° 220 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -2528,7 +2448,6 @@ Un amendement parlementaire de 30.000 € a été inscrit en LFI 2006 sur l’ac
 Comme souligné en introduction, cette consommation de crédits résulte d’une erreur d’imputation. Elle ne correspond pas à la réalité de l’exécution. En effet, aucun opérateur n’était rattaché au programme « Statistiques et études économiques » en gestion 2006.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 89 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2576,7 +2495,6 @@ Soutien
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLR 2006 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -2616,7 +2534,6 @@ L’action « Soutien » du programme « Statistiques et études économiques »
 Du fait des difficultés de gestion en mode LOLF pour cette première année, des erreurs d’imputation, aux différents niveaux de la chaine budgétaro-comptable ont pu être commises, ainsi que cela est explicité en JPE. Ces erreurs expliquent en partie les écarts constatés entre les prévisions et les résultats et en rendent difficile l’analyse détaillée même si au total ces écarts demeurent raisonnables.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 91 -->
 
 <!-- tableau id=p091-t143 pages=91 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -2651,7 +2568,6 @@ La mise en œuvre du programme « Statistiques et études économiques » recour
 Les erreurs d’imputation précisées dans l’analyse de la ventilation interne de l’action soutien, produisent des effets identiques sur la répartition des dépenses du programme soutien qui s’appuie sur les mêmes clés.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLR 2006 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2686,6 +2602,5 @@ Les charges comptabilisées en coûts complets englobent :
 - - en coûts complets, des coûts de soutien déversés sur le programme et présentés dans l’analyse des coûts du programme « Conduite et pilotage des politiques économique, financière et industrielle ».
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 93 -->
 
 Par ailleurs, les erreurs d’imputation constatées dans l’analyse de la ventilation interne de l’action soutien et externe du programme soutien du ministère produisent leurs effets dans des proportions identiques sur la répartition des coûts complets qui s’appuie sur les mêmes clés.

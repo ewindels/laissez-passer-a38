@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2019
 
@@ -87,7 +86,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 7 -->
 
 # I) ORGANISATION D’ACTION LOGEMENT
 
@@ -118,7 +116,6 @@ Jusqu’en 2009, l’UESL était chargée de signer avec l’État des conventio
 Avec la loi ALUR du 24 mars 2014, l’UESL a de nouveau pour mission de passer des conventions, pour une durée de 5 ans, avec l’État. Les conventions quinquennales fixent la nature, les règles d’utilisation et les montants annuels des emplois de la PEEC, ainsi que les montants consacrés aux frais de fonctionnement du réseau des CIL et de l ’UESL. Elles définissent également les grands axes de la répartition des enveloppes sur les territoires.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 En parallèle, la loi ALUR renforce les missions de pilotage de l’UESL. Ainsi, le champ des missions de l’Union est élargi (article L.313-19 du CCH modifié). Elle est chargée notamment de la cohérence de l’organisation et des interventions territoriales des CIL et de leurs filiales. Le périmètre des entités concernées par ses directives (ex-recommandations) est également étendu aux filiales de CIL et associations satellites pour certaines des compétences. Pour la mise en œuvre de ses missions, les outils de l’UESL sont renforcés, notamment avec la possibilité de fixer des objectifs aux CIL pour la mise en œuvre des conventions (convention État UESL et autres engagements pris), et de demander la révocation de leur directeur général dans certains cas. Elle peut également, pour la gestion des intérêts communs des collecteurs, prendre directement des participations ou participer à des structures de coopération dans les cas où l’intervention d’un ou plusieurs CIL s’avèrerait moins efficace. La loi ALUR confie également à l’UESL un rôle de garant de l’équilibre entre les ressources et les emplois et la liquidité des collecteurs et à cette fin, lui donne l es moyens d’y veiller.
 
@@ -145,7 +142,6 @@ Les statuts de l’APAGL ont été mis en conformité avec les dispositions de l
 [^2]: 2 Les statuts révisés de l’APAGL ont été approuvés par le décret n° 2009-1155 du 30 septembre 2009, puis modifiés par le décret n° 2010-464 du 6 mai 2010 approuvant les statuts modifiés de l'Association pour l'accès aux garanties locatives mentionnée à l'article L. 313 -33 du code de la construction et de l'habitation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 9 -->
 
 - la soumission de l’APAGL aux règles de la commande publique ;
 
@@ -176,7 +172,6 @@ La gouvernance de l’AFL est également modifiée : les trois commissaires du G
 - une représentation renforcée de l’État auprès des organes dirigeants de l’AFL : d’une part, à travers le rôle et les prérogatives confiés par la loi aux commissaires du Gouvernement ; d’autre part, à travers le fait que le président du conseil d’administration ou son représentant réunit les commissaires du Gouvernement, leur suppléant ou leur représentant dûment désignés pour leur faire part des points inscrits à l’ordre du jour du conseil d’administration, avant la tenue de chaque conseil d’administration ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 - l’indépendance des administrateurs puisque les statuts prévoient que la fonction d’administrateur titulaire ou suppléant est incompatible avec toute détention directe ou indirecte d’un intérêt quelconque dans une entreprise ayant des relations contractuelles ou commerciales avec l’AFL ou ses filiales (toutefois, s’agissant des organismes œuvrant dans le domaine du logement social et dans le réseau Action Logement, il est prévu que le règlement intérieur et le code de déontologie précisent les règles applicables) ;
 
@@ -203,7 +198,6 @@ Les CIL sont des associations à but non lucratif et à statut réglementé, adm
 Les partenaires sociaux d’Action Logement ont décidé, dans le cadre de la réforme de 2009, d’accompagner la politique de réduction des coûts de gestion exigée notamment suite aux rapports de la Cour des comptes en impulsant un vaste mouvement de restructuration du réseau des collecteurs. Le nombre de CIL a ainsi été réduit au nombre de 20 en 2014 contre 102 avant la réforme (fin 2007).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 11 -->
 
 L’UESL a souhaité encadrer ces fusions par des critères fixés par un cahier des charges des coopérations et des fusions entre les CIL, adopté en février 2013, afin de garantir la cohérence d’ensemble des différents projets présentés par les CIL. Les critères que doivent respecter les projets de fusion sont des critères financiers, de maturité de l’organisation ou de la gouvernance, ou de taille insuffisante du CIL. En outre le conseil de surveillance de l’UESL (recommandation du 21 janvier 2009) a encadré les fusions : le CIL issu de la fusion doit représenter entre 2 % à 12 % des fonds collectés pondérés 2011. Enfin, la loi ALUR consacre le rôle de l’UESL en lui attribuant l’approbation des fusions entre CIL, afin d’assurer la cohérence des interventions et de l'organisation territoriale des associés collecteurs et de leurs filiales.
 
@@ -228,7 +222,6 @@ Certains des projets lancés dans le cadre de la loi ALUR, notamment l’évolut
 Enfin, en application de l’article 17 de l’accord national interprofessionnel (ANI) du 18 avril 2012, l’Union a demandé aux CIL d’aligner la composition de leur conseil d’administration et la désignation du président, sur les dispositions applicables au conseil de surveillance de l’UESL. Cette uniformisation du mode de gouvernance des CIL se traduit par l’application du paritarisme au sein de leurs CA.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 Réduction des coûts de fonctionnement du réseau
 
@@ -258,7 +251,6 @@ Aux termes de l’article L.342-2 du code de la construction et de l’habitatio
 La réforme entrée en vigueur au 1er janvier 2017  prévoit la fusion des 20 comités interprofessionnels du logement (CIL) en un collecteur unique, Action Logement Services, et doit permettre de réduire significativement et durablement les coûts de fonctionnement du réseau (cf. I-1-1 infra). Au titre des frais de fonctionnement du nouveau groupe Action Logement, la convention quinquennale 2018-2022, fixe un plafond de dépenses sur les 5 ans à hauteur de 1 552 M€ avec une cible pour 2018 à hauteur de 342 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 13 -->
 
 ## 2. 2013-2015 : Participation exceptionnelle d’Action Logement
 
@@ -299,7 +291,6 @@ Les textes réglementaires permettant la mise en œuvre du schéma d’emploi d�
 En outre, si le décret dit « enveloppes » couvre la période 2012-2014, l’année 2015 pour laquelle les emplois sont prévus dans la LEM est hors champ du décret. Les enveloppes et modalités d’emplois relatives à 2015 sont définies dans la convention quinquennale État UESL du 2 décembre 2014.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 Concernant l’accès de l’UESL à un emprunt auprès de la Caisse des dépôts, l’article 82 de la loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012 a autorisé l’octroi de la garantie de l’État à titre gratuit pour les emprunts contractés en 2013, 2014 et 2015 par l’UESL auprès du fonds d’épargne géré par la Caisse des dépôts, dans la limite d’un montant de 1 Md€ par an, et affectés au financement de la construction, la réhabilitation et l'acquisition de logements sociaux.
 
@@ -312,7 +303,6 @@ Au titre de 2013, l’UESL a souscrit des emprunts auprès de la CDC à hauteur 
 Depuis, aucune ressource supplémentaire n’a été mobilisée par le biais d’emprunt sur le fond PEEC. Pour les années à venir, la convention quinquennale 2018-2022 ne prévoit pas d’extension de la capacité d’emprunt d’Action Logement Services au-delà de 2018 et rappelle la capacité offerte à l’Association Foncière Logement (donc hors fond PEEC) pour un prêt de 300 M€ auprès de la CDC.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 15 -->
 
 ## 3. État des lieux de la mise en œuvre de la loi ALUR et de la convention État-UESL 2015-2019 et présentation de la convention État-Action Logement 2018-2022
 
@@ -345,7 +335,6 @@ Pour accompagner ces évolutions et la plus grande souplesse qui sera donnée da
 Enfin, l’information du Parlement est toujours assurée par le biais du présent document de programmation (« jaune budgétaire ») transmis annuellement lors du dépôt de projet de loi de finances.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 #### Renforcer le pilotage par l’UESL
 
@@ -378,7 +367,6 @@ La convention quinquennale prise en application de l’article 123 de la loi ALU
 La loi ALUR rend obligatoire la combinaison des comptes d’Action Logement à partir de l’exercice clôturé du 31 décembre 2015. Au vu de la complexité du projet, l’UESL a demandé un report de l’obligation d’un an. L’article 85 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques repousse l’obligation à compter de l’exercice 2016. L’UESL a saisi l’Autorité des normes comptables (ANC) qui a mis en place un groupe de travail intitulé « Règles de combinaison des comités interprofessionnels au logement » en vue de déterminer les adaptations nécessaires de la règlementation comptable en vigueur.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 17 -->
 
 Concernant la faculté des organismes HLM et SEM à collecter la PEEC, leur agrément a été retiré de plein droit à compter du 1er janvier 2015, leurs droits et obligations sont transférés aux CIL.
 
@@ -411,7 +399,6 @@ Pour 2016, il était prévu un montant de 100 M€ au titre du financement d’A
 Dans le cadre du plan de mobilisation exceptionnelle des ressources de la PEEC proposé par Action Logement, un avenant à la convention quinquennale a été signé le 21 juillet 2016. Il vise à modifier les enveloppes maximales annuelles allouées à certains emplois.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 ### c) La convention entre l’État et Action Logement 2018-2022 du 16 janvier 2018
 
@@ -436,7 +423,6 @@ Afin d’atteindre cet objectif, l’État et Action Logement s’engagent à re
 La réduction significative et durable des frais de fonctionnement du réseau étant un des objectifs importants de la réforme d’Action Logement, cette nouvelle convention quinquennale fixe en outre un objectif de réduction de 10 % des frais de fonctionnement en euros constants sur la durée de la convention
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 19 -->
 
 ## 4. Présentation de la réforme d’Action Logement issue de la loi d’habilitation N°2016-719 du 1er juin 2016
 
@@ -457,7 +443,6 @@ L’ordonnance n° 2016-1408 du 20 octobre 2016 relative à la réorganisation d
 -d’un « pôle immobilier » dit « Action Logement Immobilier » (ALI) qui détient l’ensemble des participations dans des sociétés immobilières (notamment SA d’HLM). Cette entité est chargée de veiller à la mise en œuvre de la politique immobilière définie par ALG par ses filiales immobilières, tout en respectant l’ancrage local et l’autonomie de gestion de ces dernières.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 L’Association pour l'accès aux garanties locatives (APAGL) et l’Association foncière logement (AFL) continuent d’exercer leurs missions, respectivement de sécurisation locative et de mixité sociale. Un projet de loi est en cours pour rattacher juridiquement ces deux entités au groupe Action Logement3, bien qu’ALG exerce déjà de facto un contrôle sur ces deux associations (notamment en leur assurant des ressources financières sur fonds PEEC). Les Comités Régionaux d’Action Logement (CRAL), composés paritairement, représentent politiquement Action Logement dans la région.
 
@@ -484,7 +469,6 @@ Outre une meilleure connaissance et un meilleur contrôle des aides distribuées
 [^3]: 3 Projet de loi ratifiant l’ordonnance n° 2017-52 du 19 janvier 2017 modifiant l’objet de l’association pour l’accès aux garanties locatives et de l’association foncière logement et modifiant le code de la construction et de l’habitation et le code des juridictions financ ières, déposé devant le Sénat le 5 avril 2017.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 21 -->
 
 Plusieurs textes réglementaires sont nécessaires en application de l’ordonnance portant la réforme d’Action Logement :
 
@@ -503,7 +487,6 @@ Un règlement comptable élaboré par l’autorité des normes comptables (ANC),
 Par ailleurs, le projet de loi ELAN ratifie l’ordonnance du 20 octobre 2016.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 23 -->
 
 # II) RESSOURCES ET EMPLOIS D’ACTION LOGEMENT DEPUIS 2009
 
@@ -526,7 +509,6 @@ En 2016, le solde emploi-ressource des CIL (PEEC+PSEEC+PEAEC) ne présente qu’
 En 2016, le solde emploi-ressource sur la PEEC uniquement est déficitaire de 92,4 M€ (3 459,8 M€ d’emplois contre 3 367,4 M€ de ressources).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 Tableau 4 : Emplois et ressources de la PEEC (UESL + CIL) de 2009 à 2016 (engagements)
 
@@ -539,7 +521,6 @@ Les ressources de la PEEC sont essentiellement composées de la collecte (1,68 M
 Les montants réalisés en 2016 pour les emplois aux personnes morales (emplois pour le logement locatif social et intermédiaire) sont compris entre les enveloppes minimales et maximales prévues par la convention 2015-2019 entre l’État et l’UESL du 2 décembre 2014 et son avenant de juillet 2016 (1 498,6 M€, soit un montant légèrement supérieur au minimum fixé à 1 218 M€ suite à l’avenant à la convention quinquennale). Pour les concours accordés aux personnes physiques, le montant réalisé en 2016 est inférieur au montant minimum fixé conventionnellement (792,2 M€ pour un minimum de 800 M€), notamment du fait du ralentissement de la distribution des prêts accession en période de taux bas et du démarrage progressif du dispositif Visale. Le financement des politiques publiques nationales s’établit au niveau attendu suite à l’avenant à la convention quinquennale, l’écart aux 1 169 M€ inscrit dans le tableau ci-dessus s’expliquant par des avances versées en 2016 au à l’ANRU (60 M€) et de l’Anah (50 M€) et qui ont vocation à être compensées par de moindres versements ultérieurs.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 25 -->
 
 Les montants détaillés4 des emplois en 2016 (chiffres provisoires ANCOLS) sont donnés ci-après :
 
@@ -584,7 +565,6 @@ o Financement de l’ANIL et des ADIL : 9 M€ en 2016 (comme en 2015)
 [^4]: 4 Aides aux personnes physiques décaissements effectifs et aides aux personnes morales : engagements comptabilisés en charge.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 -Financement de l’Association foncière Logement : 90 M€ de prêts pour la finalisation du programme du milliard (construction de logements libres dans les zones de rénovation urbaine au titre du PNRU1) et 75 M€ (dont 35 % sous forme de subvention) pour la réalisation d’un programme d’acquisition de 1 000 logements libres dans des quartiers prioritaires de la politique de la ville.
 
@@ -613,7 +593,6 @@ Un traitement social est également instauré pour accompagner les ménages en s
 [^5]: 5 Pour la GRL, coûts réels (décaissements) pour Action Logement et l’État, provisions incluses, de l’ensemble des dispositifs G RL (PASS-GRL et GRL) selon les rapports d’activité présentés par l’APAGL. Action logement prend en charge environ 83 % du coût global des dispositifs GRL.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 27 -->
 
 Ce nouveau dispositif de sécurisation est en service depuis janvier 2016, et il se diffuse progressivement. Il a enregistré accélération avec l’élargissement des bénéficiaires de Visale à tous les jeunes de moins de 30 ans par avenant à la convention, dès septembre/octobre 2016. En 2016, 31 736 demandes de visas ont été validées, et 8 112 contrats Visale ont été émis. A la mi 2017, on compte 68 222 demandes de visas validées et 10 382 contrats Visale émis. Le dispositif touche particulièrement les jeunes, car parmi les bénéficiaires des contrats signés, 73 % sont des jeunes de moins de 30 ans6 : 29,1 % sont des jeunes salariés entrant dans l’emploi, 16,7 % des jeunes salariés en CDI confirmé, 2,1 % sont des étudiants et 25,5 % sont des jeunes relevant du secteur public, de professions libérales, ou sans emploi. Ces deux dernières catégories de locataires constituent le public nouveau, qui a accès à Visale depuis l’avenant de juillet 2016, et qui a généré l’accélération de la diffusion du dispositif Visale : en effet au 1er semestre 2017, 37,6 % des contrats Visale bénéficient à ces deux catégories.
 
@@ -634,7 +613,6 @@ Personnes physiques (décaissements)
 [^6]: 6 Locataires de moins de 30 ans dits « droit commun », c’est-à-dire non accompagnés dans le cadre de l’intermédiation locative.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 Personnes morales (décaissements)
 
@@ -645,7 +623,6 @@ Concernant l’année 2017, l’État et l’ANCOLS ne disposent pas des chiffre
 L’ANCOLS a produit un premier rapport provisoire illustrant les grandes lignes de l’activité pour l’année 2017 et le respect des enveloppes. Ces chiffres ne sont donc pas définitifs.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 ## 2. Bilan des emplois 2012-2017 et présentation des emplois 2018-2022
 
@@ -668,7 +645,6 @@ La contribution d’Action Logement au financement des agences était réduite d
 -Financement des Agences d’information sur le logement (ANIL et ADIL) : 10 M€ annuels.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 31 -->
 
 -Garantie des risques locatifs : 450 M€. La Garantie des risques locatifs (GRL) consiste en une extension du champ de couverture des assurances contre les impayés de loyer. La première version du dispositif, dite « GRL1 », a fait l’objet d’une refonte fin 2009.
 
@@ -722,7 +698,6 @@ S’agissant du logement social, le décret du 27 août 2013 modifiant le décre
 - 20 M€ pour les actions dans les territoires spécifiques.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 En outre, 120 M€ en 2013 puis 200 M€ en 2014 sont prévus pour les aides en faveur du logement des jeunes contre 26 M€ auparavant. Ces aides ont vocation à financer sous forme de dotations en fonds propres ou de prêt le développement d’une offre de logements, en colocation, souvent en cœur de ville et de type logements intermédiaires, destinée aux jeunes salariés.
 
@@ -813,7 +788,6 @@ Les enveloppes minimales ont été fixées de sorte à correspondre aux ressourc
 [^10]: 10 pour le V
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 33 -->
 
 ### c) Mise en œuvre du schéma d’emplois en 2012-2014
 
@@ -828,7 +802,6 @@ Le 2 décembre 2014, l’État et l’UESL ont ainsi signé une convention sur l
 [^7]: 7 Ces montants n’ont qu’une valeur indicative, contrairement aux montants des enveloppes minimales et maximales qui ont une portée normat ive.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 Les aides aux personnes morales
 
@@ -869,7 +842,6 @@ Les aides aux personnes physiques
 Les montants maximaux des prêts « accession » et « travaux » sont à la baisse par rapport aux années précédentes et maintenus au même niveau de 600 M€ pendant la période 2015-2019, compte tenu de la priorité donnée au logement social. La convention prévoit également la mise en place d’un nouveau système de sécurisation, qui remplacera la GRL (garantie des risques locatifs).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 35 -->
 
 <!-- tableau id=p035-t142 pages=35 -->
 - **Titre** : Les enveloppes minimales et maximales consacrées aux aides aux personnes physiques sont les suivantes :
@@ -914,7 +886,6 @@ Cet avenant portait principalement sur l’extension de la garantie Visale aux j
 [^9]: 9 L’affectation de 100 M€ en 2016 n’était pas prévue à la date de signature de la convention, mais a fait l’objet d’un article en loi de finances pour 2016 pour une affectation au FNAL.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 In fine les tableaux de répartition des emplois ont été ajustés pour tenir compte de ces éléments :
 
@@ -969,7 +940,6 @@ Concernant les financements aux personnes morales : l’année 2017 a vu une aug
 Concernant les financements aux personnes physiques, on constate également une augmentation en 2017 par rapport à 2016 +8,9 % mais avec des disparités importantes dans la distribution des emplois prévue par la convention quinquennale : 562 millions d’euros de prêts accession ont été accordés en 2017 et 97,5 millions d’euros de prêts travaux, soit un total de 659,5 millions d’euros (conforme aux fourchettes maximales prévue par la convention quinquennale pour ces emplois).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 37 -->
 
 ### e) Présentation du nouveau schéma d’emploi 2018-2022 suite à la convention quinquennale du 16 janvier 2018
 
@@ -1044,7 +1014,6 @@ Prêts Subventions
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 <!-- tableau id=p038-t132 pages=38 -->
 - **Titre** : Politiques publiques nationales
@@ -1084,7 +1053,6 @@ L’indicateur de trésorerie nette de collecte11 donne des niveaux également t
 [^12]: 12 1,7 Md€ de trésorerie en 2015, composé de 1,2 M€ de trésorerie pour l’ensemble des CIL et 0,5 M€ pour l’UESL.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 39 -->
 
 Capacité d’intervention des CIL
 
@@ -1111,7 +1079,6 @@ Le remboursement de l’emprunt CDC a été pris en compte dans la fixation du s
 Les principes financiers encadrant l’action d’Action Logement édictés dans la convention 2015-2019 et l’avenant de 2016 ont été repris dans la nouvelle convention 2018-2022, qui ne prévoit pas de nouveaux prêts CDC pour le groupe Action Logement. Par ailleurs, le relèvement de 20 à 50 salariés du seuil d’assujettissement à la PEEC et l’extension de 3 à 5 ans de la règle de gel des effectifs pour la passation des seuils, prévus par le projet de loi PACTE, ont d’ores et déjà fait l’objet de discussion entre l’ensemble des partenaires qui ont trouvé un accord pour maintenir, sur la durée de la convention quinquennale en cours, une compensation permettant de sécuriser le financement des politiques nationales auquel Action Logement s’est engagé. Au final, au vu de l’évolution des ressources et de la trésorerie du groupe, Action Logement dispose de solides garanties de pérennité financière.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 ## 3. Contribution de la PEEC au financement du programme national de rénovation urbaine et du nouveau programme national de renouvellement urbain
 
@@ -1136,7 +1103,6 @@ Avant la publication du décret du 22 juin 2009 relatif aux emplois de la PEEC, 
 - Les conventions du 11 octobre et du 11 décembre 2001 ont prévu un accompagnement par Action Logement de la politique de construction-démolition menée par les pouvoirs publics, en particulier à travers la création de l’Association foncière logement. La convention du 10 septembre 2003 a renforcé cet accompagnement à travers un financement de l’ANRU à parité avec le financement assuré par l’État.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 41 -->
 
 - Deux conventions de 2004 ont précisé les modalités de certaines interventions d’Action logement relatives à la rénovation urbaine : la convention du 15 juillet est relative à la démolition des copropriétés dégradées hors du champ de compétence de l’ANRU, celle du 27 octobre aux prêts à profils spécifiques dits prêts « 1 % rénovation urbaine » pour les opérations PLUS/PALULOS financées dans le champ d’intervention de l’ANRU. Pour cette seconde intervention, une enveloppe annuelle de 170 M€ était prévue jusqu’au 31 décembre 2008.
 
@@ -1165,7 +1131,6 @@ La loi du 21 février 2014 de programmation pour la ville et la rénovation urba
 Conformément aux engagements présidentiels, l’enveloppe du nouveau programme de renouvellement urbain (NPNRU) sera doublée pour atteindre 10 Md€, afin d’améliorer les conditions de vie des habitants des quartiers qui présentent les dysfonctionnements urbains les plus importants. Ce doublement de l’enveloppe de renouvellement urbain s’accompagnera du retour de l’État au financement de l’Agence nationale pour la rénovation urbaine (ANRU), avec une contribution d’un milliard d’euros sur la durée du programme, aux côtés d’Action Logement et des bailleurs sociaux.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 En application de la convention quinquennale 2018-2022, une convention d’application a été signée entre l’État, l’ANRU et Action Logement Groupe le 11 juillet 2018, portant sur le financement du NPNRU en lien avec l’augmentation de 5 à 10 Mds€ précitée. Elle fixe les modalités de financement des nouveaux programmes pour les 5 années à venir. Cette convention fixe les montants annuels minimum de subvention à verser par Action Logement à l’ANRU entre 2018 et 2022.
 
@@ -1192,7 +1157,6 @@ Au terme de discussions interministérielles et d’échanges avec l’AFL, un p
 Durant la période 2013-2015, l’AFL doit s’engager dans la réalisation d’environ 4 500 logements prévus dans le cadre du PNRU (soit environ 1 Md€ TTC d’investissements complémentaires), portant le nombre total de logements réalisés in fine par l’Association à plus de 9 200 logements, soit un peu moins de la moitié des engagements initiaux du programme RU. La liste d’investissements à réaliser a été arrêtée par l’ANRU, l’AFL et le Gouvernement.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 43 -->
 
 En ce qui concerne les terrains non mobilisés par l’AFL, les préfets seront mandatés pour mener une discussion avec les élus locaux et les représentants des partenaires sociaux de l’UESL pour déterminer le devenir de terrains. À ce titre, une convention entre l’État, l’UESL, l’AFL et l’ANRU sur les modalités de la discussion du devenir des terrains a été signée le 14 janvier 2014. Les conventions des PRU seront modifiées en conséquence, par avenant. En février 2015, 44 % des terrains ont été repris, ou sont en cours de reprise, par des CIL.
 
@@ -1219,7 +1183,6 @@ Concernant l’intervention de l’AFL dans le NPNRU, une sous-convention d’ap
 [^13]: 13 La garantie de l’État pour cet emprunt complémentaire est prévue par l’article 112 de la LFR pour 2014.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 ## 4. Contribution de la PEEC au financement de la réhabilitation du parc privé et au fonds national des aide à la pierre (FNAP)
 

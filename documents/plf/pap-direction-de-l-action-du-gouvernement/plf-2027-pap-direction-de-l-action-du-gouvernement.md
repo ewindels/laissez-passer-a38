@@ -137,7 +137,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Direction de l'action du Gouvernement
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -168,7 +167,6 @@ Le secrétariat général du Gouvernement (SGG) veille, sous l’autorité du Pr
 - Piloter la communication de l’État.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Dans le cadre de la réforme de la fonction communication prévue par la circulaire du 4 octobre 2025 et l’instruction n° 6514/SG du 15 décembre 2025, les missions confiées au Service d’information du Gouvernement sont appelées à évoluer. Le SIG est appelé à recentrer ses missions sur des fonctions de pilotage, d’expertise et d’appui aux départements ministériels et aux services de l’État en région : coordination interministérielle des objets interministériels de communication, planning stratégique et évaluation de la performance, appui aux préfectures et services déconcentrés.
 
@@ -193,7 +191,6 @@ L’autorité de référence de l’intelligence artificielle et du numérique d
 - en pilotant la politique de mutualisation du système d’information et de communication de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 - en utilisant les solutions numériques et technologiques nécessaires à l’accompagnement des administrations de l’État et des organismes placés sous sa tutelle ;
 
@@ -220,7 +217,6 @@ Le Défenseur des droits a été créé le 1er mai 2011 en succédant au Médiat
 Sous l’autorité du Premier ministre, le secrétariat général du Gouvernement (SGG) coordonne la programmation normative et veille à l’adoption rapide des décrets et arrêtés nécessaires à l’application des lois. Il s’assure ainsi de prévenir les risques de carence du Gouvernement et de garantir que les décrets et arrêtés soient pris dans un délai raisonnable, au-delà duquel naît selon le juge administratif, une faute de l’État. Le SGG déploie diverses actions pour éviter les retards et s’attache particulièrement à la question de l’application des lois dès la préparation des projets législatifs. Il est également responsable de la mise à jour des informations sur Légifrance et Vie publique concernant l’état de l’application des lois et peut contribuer à la programmation des travaux du Conseil d’État pour faciliter la parution rapide des décrets et arrêtés. Cependant, chaque ministère est responsable de l’organisation de l’élaboration des textes et le SGG fournit seulement un indicateur d’application a posteriori sans pouvoir fixer de cibles. Cet indicateur se divise en quatre sous-indicateurs : le taux d’application des lois promulguées depuis plus de six mois et trois autres mesurant le nombre de mesures appliquées dans un délai imparti durant la législature
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### Indicateur 1.1 : Taux d'application des lois (P129)
 
@@ -256,7 +252,6 @@ Modalités de calcul :
 Pour la XVIᵉ législature, cela représente 1 043 mesures, et pour la XVIIᵉ législature, 320 mesures.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p012-t129 pages=12 -->
 - **Titre** : Décomposition par ministère - Réalisé 2025
@@ -295,12 +290,10 @@ Il s’agit de répartir les mesures appliquées en fonction de leur délai de m
 Modalités de calcul : Le délai d’application est la différence entre la date de publication du dernier texte et celle de la loi ou la date d’entrée en vigueur si elle est différée. Les mesures à caractère « éventuel » ne sont comptabilisées qu’à leur publication, avec un délai de publication égal à zéro.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -369,10 +362,8 @@ Modalités de calcul : Le délai d’application est la différence entre la dat
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -426,12 +417,10 @@ Modalités de calcul : Le délai d’application est la différence entre la dat
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONTRIBUTION AU FINANCEMENT DES PENSIONS DE RETRAITE DES FONCTIONNAIRES DE L’ÉTAT
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -463,7 +452,6 @@ Modalités de calcul : Le délai d’application est la différence entre la dat
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Budget européen
 
@@ -478,7 +466,6 @@ Modalités de calcul : Le délai d’application est la différence entre la dat
 # PROGRAMME 129 : Coordination du travail gouvernemental
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -521,7 +508,6 @@ Les indicateurs ne portant pas de cible ont été supprimés. À titre exception
 Plusieurs suppressions d’indicateurs interviennent ainsi dans le cadre du PAP 2027. L’indicateur 2.2 « Niveau de connaissance des citoyens sur le danger des drogues » est supprimé, le sondage IPSOS sur lequel il repose n’étant plus actualisé cette année. Cette suppression intervient également dans le contexte d’un contrôle en cours de la Cour des comptes, dont les recommandations sont attendues concernant le choix d’un nouvel indicateur.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 Sont également supprimés du programme les indicateurs portés par la DINUM : 7.1 « Score de qualité moyen des 1 000 jeux de données les plus téléchargés de la plateforme data.gouv.fr », 7.2 « Accessibilité numérique : Taux de démarches 100 % conformes au RGAA », 8.1 « Taux de projets financés par des fonds affectés à la DINUM ayant atteint leurs objectifs » et 8.2 « Nombre de produits devenus des services publics à impact national majeur au cours de l’année ». Ces évolutions interviennent suite à la réorganisation de la DINUM et résultent du transfert en base vers le programme 349, qui acte le désengagement du programme 129 de ces sujets.
 
@@ -574,7 +560,6 @@ Enfin, une harmonisation des unités de mesure a été opérée concernant le so
 ##### INDICATEUR 10.1 : Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -607,7 +592,6 @@ Les données relatives au numérateur sont fournies par le bureau juridique du S
 Modalités de calcul :
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 Les résultats sont obtenus à partir du quotient suivant :
 
@@ -652,7 +636,6 @@ En 2026, elle devrait correspondre à environ 10 directives pour 1 0382 actuelle
 L’amélioration de l’information du citoyen sur les actions du Gouvernement repose sur une communication gouvernementale performante qui se traduit par un bon sentiment d’information de la part des citoyens. Il convient donc de le mesurer et d’analyser les facteurs qui y contribuent.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 Le SIG est notamment chargé d’informer le public sur l’action gouvernementale et contribue ainsi à un meilleur niveau d’information des citoyens, à travers :
 
@@ -700,7 +683,6 @@ Précisions méthodologiques
 Sous-indicateur « Sentiment d’information sur l’action du gouvernement »
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 Sources des données : Les données sont fournies par le SIG via une enquête annuelle réalisée en ligne par un institut de sondages en février n+1. L’échantillon national de 1000 individus est représentatif de la population de 18 ans et plus, avec une stratification selon sexe, âge, profession du chef de ménage et répartition régionale. La question posée est : « D’une manière générale, vous sentez-vous très bien, assez bien, assez mal ou très mal informé sur l’action du Gouvernement ? »
 
@@ -727,7 +709,6 @@ En 2027, l’objectif de 57 % des Français bien informés sur l’action du Gou
 L’usage grandissant des IA de type LLM (grands modèles de langage) dans le comportement de recherche des internautes risque d’avoir un impact concernant le trafic sur les sites institutionnels du gouvernement, avec un trafic issu du référencement naturel en baisse. Les prévisions pour 2027 sont ainsi revues à la baisse par rapport aux estimations réalisées l’année passée avec une croissance moindre que prévue. Cela reste cependant cohérent au vu de la trajectoire enregistrée au cours de l’année. Les estimations de croissance demeurent prudentes pour les années 2027 et 2028, portées par les sites administratifs et serviciels. La cible de 250 millions de visites en 2027 traduit ainsi une hypothèse prudente, tenant compte de l’évolution des usages numériques et de l’impact potentiel des nouveaux modes de recherche sur la fréquentation des sites institutionnels. Pour 2028 et 2029, les cibles de 275 et 300 millions de visites reposent sur une hypothèse de reprise progressive de la fréquentation, notamment portée par les sites administratifs et serviciels, tout en conservant des estimations de croissance prudentes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
 
@@ -764,7 +745,6 @@ Le pourcentage de ces crédits additionnels mesure la capacité de la MILDECA à
 Les cibles de 2027 à 2028 ont été établies au regard des réalisations antérieures, des crédits que la MILDECA entend déléguer au niveau territorial (7,5 M d’euros en 2026 potentiellement reconduits en 2027 en raison de fortes contraintes budgétaires attendues sur le triennal budget 2027 - 2029), ainsi qu’au regard de l’impact attendu de l’élaboration et de la mise en œuvre des plans d’action départementaux, en déclinaison de la stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027. La MILDECA accompagne les préfectures dans cet exercice au moyen de nombreux déplacements et d’échanges avec les chefs de projets ainsi que l’organisation d’un cycle de webinaires dédiés aux préfectures.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 Les appels à projets annuels destinés aux communes et intercommunalités favorisent également la mobilisation des partenaires locaux sur des actions de lutte contre les addictions et la participation aux trafics de stupéfiants.
 
@@ -798,7 +778,6 @@ Les données sont recensées à périmètre constant depuis 2013. Elles concerne
 Hauts Conseils ayant intégré le réseau seulement à partir du 1er janvier 2014 ainsi que le Haut Conseil pour le Climat (HCC). Par ailleurs, le Centre d’Études Prospectives et d’informations internationales (CEPII) a été fusionné avec l’OFCE au 1/07/2026 et ne fait donc plus parti du réseau du HCSP à compter de cette date.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 Un premier sous-indicateur, intitulé « Taux d’engagement sur les sites du Haut-commissariat à la Stratégie et au Plan et organismes rattachés », est suivi depuis 2025. Le secrétariat général du HCSP en assure la coordination. Le calcul consiste à agréger les visiteurs ayant soit consulté plusieurs pages, soit téléchargé un document sur les sites concernés. Les données proviennent des statistiques mensuelles de fréquentation établies par AT-Internet, Xiti, Google, Eulerian et Matomo. Pour le site du HCSP, le nombre de téléchargements fait l’objet d’une estimation reposant sur un ratio moyen de 0,27 téléchargement par visite, valeur calculée sur les trois dernières années. Ce ratio varie entre 0,22 et 0,30 selon les mois. En raison d’un changement d’outil de mesure d’audience à partir de juin 2026, le nombre de visites nécessaire au calcul du taux d’engagement fait également l’objet d’une estimation (les données d’audiences étant différentes entre l’ancien outil (Eulerian) et le nouvel outil (Matomo)).
 
@@ -827,7 +806,6 @@ Le second sous-indicateur est la « Visibilité médiatique des travaux du Haut-
 - COR : Entre le 1er janvier et le 27 juillet 2026, le COR a fait l’objet de 2 030 mentions dans les médias : plus de 60 % dans la presse et sur le web et 40 % à la radio et à la télévision. Les mentions ont été particulièrement élevées en avril, après la révision des hypothèses démographiques des projections, et en juin lors de la publication du rapport annuel.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 #### OBJECTIF 5 – Améliorer la sécurité et la performance des systèmes d'information de l'État
 
@@ -850,7 +828,6 @@ L’indicateur 5.2 évalue la qualité du service RIE en mesurant la fiabilité 
 Cet indicateur reflète le ressenti des utilisateurs sur les sites sensibles, qui représentent en juillet 2026 environ 9,7 % des sites RIE (1147 sur plus de 11 800). Toutefois, le ressenti réel est souvent influencé par le débit disponible et la qualité des infrastructures locales, contrôlés par les ministères bénéficiaires et non par la DINUM. L’indicateur se concentre donc sur les aspects où la DINUM peut agir.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -887,7 +864,6 @@ En 2027 et les années suivantes, un nouveau système de détection de l’État
 ##### Sous-indicateur : « Niveau d’avancement des grands projets interministériels en matière de sécurité des systèmes d’information » et Sous-indicateurs « Taux de réalisation du schéma directeur des systèmes d’information interministériels classifiés »
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Le schéma directeur des déploiements des systèmes d’information interministériels classifiés (SIIC) élaboré par l’OSIIC en concertation avec l’ensemble des ministères vise à planifier le déploiement des SIIC sur une période de 18 mois, en alignant les objectifs des ministères et les capacités de déploiement, tant de l’OSIIC que des ministères concernés, afin de viser un taux de réalisation proche de 100 % tout en conservant une capacité à répondre aux urgences. Ce schéma directeur des déploiements est présenté annuellement aux hauts fonctionnaires de défense et de sécurité des ministères dans le cadre du comité stratégique annuel pour validation. Ce taux tient compte du déploiement (planifié ou non) de nouveaux équipements (ISIS, OSIRIS, OSIRIS Visio et HORUS) sans prendre en compte les opérations de maintien en condition opérationnelle et de sécurité réalisées par l’OSIIC. Outre les ressources de l’OSIIC, l’effectivité de sa réalisation est conditionnée par la capacité des ministères à répondre aux exigences de sécurité définies par l’IGI 1300 pour le déploiement des SIIC, notamment celles liées aux infrastructures destinées à les accueillir.
 
@@ -924,7 +900,6 @@ Nous revoyons la cible 2027 de 1,8 à 1,9 car la nouvelle offre « résilience d
 Cette nouvelle offre, si elle est appliquée à l’ensemble des sites sensibles, pourra apporter une forte amélioration de l’indicateur, mais sa mise en œuvre ne débutera que dans le courant de l’année 2027 et son déploiement, relativement technique, sera probablement très progressif, en fonction des budgets TÉLÉCOM disponibles au sein des entités ministérielles concernées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 La cible 2028 et 2029, ajustée respectivement à 1,8 % et 1,7 % dans cette nouvelle prévision, pourra donc éventuellement être à nouveau ajustée à terme.
 
@@ -975,7 +950,6 @@ Cet indicateur appelle trois précautions méthodologiques :
 - comme le relevait la Cour des comptes dès 2010, une diminution de ce ratio peut indiquer une baisse de la qualité de la formation, tandis que son augmentation peut traduire la réalisation d’une mission nouvelle assignée à l’établissement. Le coût complet d’un élève constitue ainsi un indicateur de moyens davantage qu’un indicateur de performance de gestion au sens strict.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1008,7 +982,6 @@ La DINUM coordonne, organise et promeut l’action de l’État et des organisme
 L’objectif du sous-indicateur « Score de qualité moyen des 1 000 jeux de données les plus téléchargés de la plateforme data.gouv.fr » est de mesurer la qualité des métadonnées disponibles sur la plateforme data.gouv.fr en se concentrant sur les jeux de données les plus consultés et téléchargés. Ce sous-indicateur permet d’évaluer la capacité de la plateforme à fournir des jeux de données fiables, complets et bien documentés, ce qui est essentiel pour les utilisateurs (citoyens, chercheurs, entreprises) qui exploitent ces données à diverses fins.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1061,7 +1034,6 @@ Précisions méthodologiques
 Sources des données : les données sont fournies par la division du pilotage, des services généraux et du site Ségur-Fontenoy (DPSG) de la DSAF. Origine de la mesure des surfaces : les plans et maquettes AUTOCAD et REVIT des bâtiments, issus de relevés 3D de géomètres. Les surfaces prises en compte sont issues des typologies de surfaces tertiaires de la Direction de l’Immobilier de l’État.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 Mode de calcul : Le ratio d’optimisation immobilière
 
@@ -1116,7 +1088,6 @@ Glissement budgétaire = (SOMME (estimé du coût final de tous les projets du T
 Glissement calendaire = (SOMME (estimé du nombre de mois tous les projets du Top50) – SOMME (nombre de mois initial de tous les projets du Top50)) / SOMME (nombre de mois initial de tous les projets du Top50)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1159,7 +1130,6 @@ Cet indicateur couvre des marchés passés parmi les programmes budgétaires sui
 Il n’est pas possible de fixer de cible annuelle précise en raison de la détermination d’objectifs globaux d’économies pour l’ensemble des services de l’État, d’une part, et pour l’ensemble des établissements publics de l’État, d’autre part. À ce jour, ces objectifs ne sont pas déterminés pour l’année 2027 et les années suivantes ; ils ne peuvent être déclinés au niveau du périmètre budgétaire du MIN 12.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 #### OBJECTIF 10 – Améliorer le délai d'instruction des demandes d'indemnisation des victimes des essais nucléaires
 
@@ -1207,7 +1177,6 @@ Modalités de calcul : les résultats sont obtenus à partir du quotient suivant
 Sous-indicateur : « Délai d’instruction des demandes d’indemnisation. Délai allant de la réception d’un dossier complet à la décision du Collège » Sous-indicateur : « Délai de paiement de l’indemnisation. Délai allant de la réception de l’expertise médicale (rapport définitif) à l’établissement du certificat administratif pour mise en paiement »
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 En 2025, les services du Comité ont enregistré 794 nouvelles demandes d’indemnisation, soit un niveau voisin de l’année 2024 (815 demandes), ce qui représente en moyenne 41 % de plus qu’en 2023 (564 demandes) et 142 % de plus qu’en 2022 (328 demandes).
 
@@ -1218,7 +1187,6 @@ Malgré une augmentation significative de son activité, l’objectif du CIVEN e
 S’agissant du délai entre la réception du rapport d’expertise et le paiement de l’offre, le CIVEN a constaté en 2025 un léger allongement du délai initial de trois mois du fait du temps nécessaire aux victimes ou à leurs ayants droit pour transmettre les justificatifs permettant d’évaluer les préjudices patrimoniaux et pour faire établir l’acte de notoriété lorsque la victime est décédée.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1299,10 +1267,8 @@ S’agissant du délai entre la réception du rapport d’expertise et le paieme
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t236 pages=43 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1369,10 +1335,8 @@ S’agissant du délai entre la réception du rapport d’expertise et le paieme
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1402,7 +1366,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1431,7 +1394,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1478,7 +1440,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t266 pages=49 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1521,7 +1482,6 @@ Le P129 fait l’objet de plusieurs transferts entrants et sortants en crédits 
 - onze transferts entrants relatifs à la réforme de la stratégie et des moyens de la fonction de communication de l’État pour un total de 2,4 M€ de crédits de titre 2, de 29 ETPT et de 0,09 M€ de crédits hors titre 2 :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 - 247 500 € en AE et en CP (dont 196 500 € hors CAS Pensions), 3 ETPT en T2 et 9 000 € en AE et CP de HT2 depuis le programme 155 « Soutien des ministères sociaux » ;
 
@@ -1576,7 +1536,6 @@ Le P129 fait l’objet de plusieurs transferts entrants et sortants en crédits 
 - 104 280 € en AE et en CP (dont 76 468 € hors CAS Pensions) et 1 ETPT depuis le programme 176 « Police nationale » dans le cadre du projet NEO3 ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 - 104 280 € en AE et en CP (dont 76 468 € hors CAS Pensions) et 1 ETPT depuis le programme 152 « Gendarmerie nationale » dans le cadre du projet NEO3 ;
 
@@ -1623,7 +1582,6 @@ Le plafond d’emplois du programme 129 pour 2027 s’élève à 3 232 ETPT, en 
 - l’effet du schéma d’emplois 2027 sur 2027 (+11 ETPT) ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 - un solde des transferts entrants et sortants de -47 ETPT.
 
@@ -1671,7 +1629,6 @@ Le schéma d’emplois du programme 129 est fixé à +20 ETP en 2027 et intègre
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 Tous les agents rémunérés sur le programme sont affectés en administration centrale.
 
@@ -1698,7 +1655,6 @@ Tous les agents rémunérés sur le programme sont affectés en administration c
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t574 pages=54 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -1717,7 +1673,6 @@ La dépense prévue est composée de :
 - 2 000 €/an/apprentis en HT2 notamment pour les coûts informatiques.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t151 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1775,7 +1730,6 @@ Le montant de la contribution au CAS « pensions » s’élève à 38,05 M€ do
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 (en millions d'euros)
 
@@ -1826,7 +1780,6 @@ Enfin, les autres variations des dépenses de personnel (0,09 M€) portent prin
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t151 pages=57 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1845,7 +1798,6 @@ Enfin, les autres variations des dépenses de personnel (0,09 M€) portent prin
 Les autres dépenses correspondent notamment à celles liées à la salle de sport du site de Ségur-Fontenoy et à la conciergerie.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1887,7 +1839,6 @@ Le montant prévisionnel des engagements non couverts par des paiements au 31 d�
 - Le secrétariat général de la défense de la sécurité nationale (SGDSN), comprenant plusieurs engagements immobiliers (loyers pour le service à compétence nationale VIGINUM, pour la Tour Mercure, pour le
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 CampusCyber et pour l’implantation de l’ANSSI à Rennes). Il intègre également plusieurs conventions pluriannuelles de recherche ou d’investissements et de financements dans le fonctionnement des services ou la maintenance corrective d’équipement, principalement dans le domaine des installations techniques, réseaux et systèmes d’information et de communication sécurisés interministériels et gouvernementaux ;
 
@@ -1896,7 +1847,6 @@ CampusCyber et pour l’implantation de l’ANSSI à Rennes). Il intègre égale
 - La Mission interministérielle de la lutte contre les drogues et les conduites addictives (MILDECA), concernant des conventions de recherche pluriannuelles et le décalage d’activité induit par les modalités spécifiques d’utilisation du fonds de concours qui lui est rattaché.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1940,7 +1890,6 @@ En 2026, les missions du SIG sont les suivantes :
 - Diffuser aux élus et à la presse des informations sur l’action gouvernementale ; programmer et coordonner en interministériel les actions de communication relatives à l’action gouvernementale sur le plan national et en liaison avec les préfets et les ambassadeurs, les déployer dans le cadre des services déconcentrés de l’État ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 - Accompagner et orienter les administrations publiques en matière de conduite d’études d’opinion, de veille et de présence sur les réseaux sociaux, de déploiement de campagnes média, de création de sites internet et de communication de crise, et contribuer à la professionnalisation des communicants de l’État ;
 
@@ -1983,7 +1932,6 @@ En 2025, le CIVEN a enregistré 794 nouvelles demandes d’indemnisation, un vol
 Les crédits de fonctionnement, d’un montant de 2,1 M€ en AE et en CP, sont destinés à couvrir les dépenses de l’intendance du Premier ministre.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 2. Service d’information du gouvernement
 
@@ -2018,7 +1966,6 @@ S’agissant du contentieux, le montant des frais de justice et des intérêts m
 Une enveloppe de 7,6 M€ en AE et CP est destinée aux subventions accordées par le Premier ministre aux fondations et associations œuvrant en faveur du débat démocratique, du développement de la citoyenneté, de la promotion de l’Europe et de la pensée stratégique. Les crédits relatifs aux subventions octroyées au profit de l’Institut français des relations internationales (IFRI), de l’Institut des relations internationales et stratégiques (IRIS) et de la Fondation pour la recherche scientifique (FRS), ont été déplacés de l’action 10 à l’action 1 pour plus de lisibilité de ces dépenses d’intervention.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ##### 2. Comité d’indemnisation des victimes d’essais nucléaires (CIVEN)
 
@@ -2059,7 +2006,6 @@ L’action du secrétariat général de la défense et de la sécurité national
 Le SGDSN assure le secrétariat du Conseil de défense et de sécurité nationale et du Conseil de politique nucléaire.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 Le Conseil de défense et de sécurité nationale traite l’ensemble des questions de défense et de sécurité (programmation militaire, dissuasion, sécurité intérieure, sécurité économique et énergétique, lutte contre le terrorisme, planification de réponse aux crises).
 
@@ -2090,7 +2036,6 @@ Le SGDSN contribue à la protection nationale dans plusieurs domaines :
 - Sécurisation des systèmes d’information : en qualité d’expert national, il propose et met en œuvre la politique du Gouvernement en la matière et apporte son concours aux services de l’État dans ce domaine. Cette action correspond en particulier aux crédits mis à disposition de l’Agence nationale de la sécurité des systèmes d’information (ANSSI), service à compétence nationale relevant du SGDSN créé par décret le 7 juillet 2009 ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 - Protection de la démocratie contre les ingérences numériques étrangères : cette action correspond en particulier aux missions du Service de vigilance et de protection contre les ingérences numériques étrangères (VIGINUM), service à compétence nationale relevant du SGDSN créé par le décret le 13 juillet 2021.
 
@@ -2119,7 +2064,6 @@ Les missions du GIC ont récemment été marquées par deux évolutions majeures
 L’enveloppe dédiée au pilotage national de la politique de sécurité des systèmes d’information financera les actions pérennes de l’ANSSI, notamment : les licences et abonnements logiciels métiers, les audits, évaluations de sécurité et externalisation, diverses acquisitions de données de renseignement cyber, le maintien en condition des infrastructures et équipements techniques, les études de recherche partenariale et normalisation, etc. L’objectif de ces dépenses reste le maintien des capacités de l’agence à défendre la Nation face à la menace cyber en assurant le bon fonctionnement de ses capacités opérationnelles de détection et de supervision, de conserver sa connaissance de la menace cyber et des modes opératoires des attaquants, ainsi que sa capacité de réponse à incident et de sécurisation de l’État, des entités critiques et de la Nation dans son ensemble.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 Elles permettent également le maintien et la mise à jour des produits de sécurité à usage gouvernemental (PSUG).
 
@@ -2148,7 +2092,6 @@ Ces dépenses couvrent les services d’hébergement nu, de transports de donné
 Service bureautique (1,1 M€ en AE et 1,5 M€ en CP) Ces dépenses bénéficient prioritairement aux agents du SGDSN au titre du soutien informatique (Extranet/Nomade, téléphonie, déclinaison SGDSN de Secdroid, postes ISIS-SGDSN, etc.).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 ###### Services applicatifs (5,1 en AE et 4,2 M€ en CP)
 
@@ -2187,7 +2130,6 @@ Les investissements menés servent à financer des produits et des services (ren
 Communications électroniques sécurisées de l’État (0,9 M€ en AE et 1,0 M€ en CP), Service d’infrastructure (6,9 M€ en AE et 7,9 M€ en CP), Service bureautique (1,4 M€ en AE et 1,5 M€ en CP), Services applicatifs (1,2 en AE et CP) : Les investissements réalisés par l’OSIIC chaque année ont pour but de développer les moyens de communications électroniques sécurisés au profit des très hautes autorités de l’État et de l’interministériel ainsi qu’à accroître les capacités informatiques propres au SGDSN. Ces financements comprennent de nouveaux moyens de communications, l’adaptation des réseaux utilisés mais également la préparation du renouvellement de la totalité des produits de sécurité à usage gouvernemental (PSUG), ce qui implique d’importantes dépenses dans le renouvellement de matériels et leur raccordement au réseau. Ces investissements concernent différents types de communication et différentes destinations géographiques, chacune requérant des degrés de sécurité et de performance propres.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 Les réseaux de communications informatiques sont également concernés par cet impératif de résilience et de maintien en condition opérationnelle, impliquant le renouvellement de matériels, le test de nouvelles technologies et le déploiement d’outils nouveaux.
 
@@ -2204,7 +2146,6 @@ Elles comprennent notamment l’achat d’équipements pour la modernisation de 
 Le SGDSN a prévu une dotation de près de 4,6 M€ en AE et 4,7 en CP pour les dépenses d’intervention au profit d’entités privées ou publiques qui œuvrent par la veille et la recherche dans le domaine de la défense et la sécurité nationale ainsi que dans le champ de la cyber sécurité. Il s’agit notamment d’initiatives interministérielles telles que le groupement d’intérêt public pour l’assistance aux victimes d’actes de cyber malveillance (ACYMA), le Centre Interdisciplinaire sur les enjeux stratégiques qui vise à développer la communauté des chercheurs français et à favoriser la coopération entre la recherche et les acteurs institutionnels dans les domaines stratégiques, ou encore le groupement d’intérêt public PIX chargé d’évaluer, de développer et de certifier des compétences numériques.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 #### ACTION (2,6 %)
 
@@ -2247,7 +2188,6 @@ Sa mission de coordination interministérielle sur les dossiers européens s’�
 Le SGAE est également compétent pour connaître des questions traitées dans le cadre d’autres institutions ou organisations internationales, lorsqu’elles relèvent de la compétence communautaire et font, à ce titre, l’objet d’une coordination communautaire (Organisation mondiale du commerce (OMC), Conférence des Nations unies sur le commerce et le développement (CNUCED)).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits du secrétariat général des affaires européennes (SGAE) s’élèvent à 3,6 M€ en AE et en CP.
 
@@ -2288,7 +2228,6 @@ Le soutien financier du SGAE au groupement d’intérêt économique « Toute l�
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 La direction des services administratifs et financiers du Premier ministre (DSAF) exerce les missions d’administration générale destinées à fournir les moyens de fonctionnement au Premier ministre, aux membres du Gouvernement placés auprès de lui, à leurs cabinets, aux services centraux du Premier ministre et aux autorités qui lui sont budgétairement rattachées, sous réserve de leurs attributions.
 
@@ -2337,7 +2276,6 @@ Les services soutenus dans leur fonctionnement, totalement ou partiellement, par
 - le service d’information du Gouvernement ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 - l’académie du renseignement ;
 
@@ -2366,7 +2304,6 @@ Les crédits couvrant les dépenses de fonctionnement courant (fournitures et mo
 Les crédits alloués aux dépenses informatiques courantes et de télécommunications (12,2 M€ en AE et 11,1 M€ CP) permettent notamment de financer :
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 - les services d’infrastructure (6,1 M€ en AE et 6,4 M€ en CP) qui regroupent les dépenses liées à l’hébergement annuel des sites web et la mise à disposition de boîtes mails externes. Ils regroupent également les coûts de maintenance des matériels réseaux, du système des contrôles d’accès et des téléphones sécurisés (ERCOM) ainsi que les dépenses relatives à l’accord Entreprise WINDOWS pour l’ensemble des serveurs ;
 
@@ -2403,7 +2340,6 @@ Les activités propres de la DILCRAH (1,4 M€) recouvrent le pilotage du barom�
 Les crédits d’investissement prévus pour 2027 s’élèvent à 7 M€ en AE et 5,9 M€ en CP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Schéma directeur immobilier (5,6 M€ en AE et 4,9 M€ en CP)
 
@@ -2426,7 +2362,6 @@ Les crédits d’intervention prévus pour 2027 s’élèvent à 12,2 M€ en AE
 - Les subventions nationales (6,6 M€) sont versées dans le cadre d’un appel à projets national, de conventions pluriannuelles d’objectifs et de six plans territoriaux. Les projets financés relèvent principalement de l’éducation et de la transmission mémorielle, de l’accompagnement des victimes, de la lutte contre la haine en ligne, de la formation des professionnels et de l’accès aux droits.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 #### ACTION (2,2 %)
 
@@ -2461,7 +2396,6 @@ Le CAE a été créé par le décret n° 97-766 du 22 juillet 1997 modifié.
 Il est chargé d’éclairer le Gouvernement en amont de la préparation de la décision publique sur les problèmes et les choix économiques de la France. C’est un lieu de confrontation pluraliste où tous les avis peuvent s’exprimer. Ses travaux s’organisent autour de notes confidentielles ou publiques ou de rapports publics, sur les sujets pour lesquels le Premier ministre demande une expertise. 3. Le Conseil d’orientation des retraites (COR)
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 Créé en 2000, par le décret n° 2000-393 du 10 mai 2000, le COR est une instance indépendante et pluraliste d’expertise et de concertation, chargée d’analyser et de suivre les perspectives à moyen et long terme du système de retraite français. Il a vu son rôle consacré et élargi par la loi n° 2003-775 du 21 août 2003 portant réforme des retraites (article 6). Le décret n° 2004-453 du 28 mai 2004 fixe sa composition et son organisation.
 
@@ -2492,7 +2426,6 @@ Il a pour mission d’évaluer le système, de décrire la situation financière
 Créé par décret n° 2012-428 du 29 mars 2012 le HCFiPS a pour mission d’organiser une réflexion entre les acteurs du système de protection sociale sur les moyens d’assurer un financement des régimes de protection sociale conjuguant les impératifs d’équité, de développement et de compétitivité de l’économie française, et de soutenabilité à long terme dans le respect des trajectoires de redressement des finances publiques.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 Le Haut Conseil est chargé d’établir un état des lieux du système de financement de la protection sociale, dont une première édition a été réalisée en octobre 2013 et de formuler des propositions d’évolution de ce dernier. Il peut, en outre, être saisi de toute question relative au financement de la protection sociale par le Premier ministre, le ministre chargé de la sécurité sociale ou le ministre chargé de l’économie.
 
@@ -2537,7 +2470,6 @@ Les dépenses de fonctionnement comprennent les dépenses nécessaires à l’ac
 - l’évaluation : le HCSP est chargé d’animer les comités d’évaluation des politiques publiques ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 - l’élaboration de propositions en réponse aux demandes du Gouvernement et notamment les études et recherches induites par les rapports pluridisciplinaires.
 
@@ -2586,7 +2518,6 @@ Juridiquement constitué sous forme d’association loi 1901, l’IRES a été c
 Par ailleurs, 0,5 M€ sont prévus au titre des appels à projet de recherche lancés par le HCSP.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 #### ACTION (3,8 %)
 
@@ -2631,7 +2562,6 @@ L’action 13 ne porte que les subventions de l’État à la Grande chancelleri
 Cette action regroupe les crédits de la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA), créée par le décret n° 82-10 du 8 janvier 1982. L’organisation de la MILDECA est aujourd’hui régie par les articles D. 3411-13 à D. 3411-16 du code de la santé publique.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 Placée sous l’autorité du Premier ministre, la MILDECA est chargée de coordonner l’action publique aux niveaux central et territorial en matière de lutte contre les drogues et les conduites addictives en veillant à la cohérence des différentes approches.
 
@@ -2648,7 +2578,6 @@ Un programme de recherche piloté par la MILDECA en articulation avec les action
 Les crédits de la MILDECA permettent d’initier de nouveaux projets ou d’accompagner les initiatives des ministères et d’expérimenter, sur quelques sites et pendant une période limitée, des dispositifs innovants de prévention, de prise en charge sanitaire et sociale, d’application de la loi et de lutte contre le trafic qui pourront être déployés s’ils se révèlent pertinents après évaluation. En effet, il n’appartient pas à la MILDECA de financer des dispositifs sur le long terme (maintenance, emplois).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 ##### 3. Action internationale
 
@@ -2675,7 +2604,6 @@ Ces crédits participent à la mise en œuvre de la politique publique de lutte 
 Ces crédits financent des projets de prévention innovants pilotés par la MILDECA (par exemple, l’accompagnement des familles au bon usage des écrans), ainsi que des projets de recherche scientifique (par exemple, des expertises collectives sur les conduites addictives menées sous l’égide de l’Institut national de la santé et de la recherche médicale), et des campagnes de prévention (par exemple, à destination des usagers de protoxyde d’azote). Une autre partie du budget est dévolue au soutien de projets menés par des organismes internationaux, tant dans la réduction de l’offre que dans la réduction de la demande en matière de produits licites.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Au niveau territorial (7,9 M€ en AE et CP)
 
@@ -2694,7 +2622,6 @@ Les crédits perçus tout au long d’une année par le fonds sont ouverts l’a
 Le montant prévisionnel des rattachements de crédits au fonds de concours pour 2027 est estimé à 52 M€ (sur la base d’une moyenne réalisée sur les trois derniers exercices et du rythme de rattachement constaté par la MILDECA sur l’exercice 2026), le montant définitif du fonds de concours n’étant connu qu’en janvier N+1. Les crédits sont répartis entre unités opérationnelles ministérielles selon une clef actée en réunion interministérielle en 2007 : 35 % pour la police, 25 % pour la gendarmerie, 20 % pour le ministère de la justice, 10 % pour la direction générale des douanes et droits indirects (DGDDI). En outre, 10 % des crédits sont réservés pour financer des actions pilotées par la MILDECA. Les crédits mis à disposition des administrations en 2027 devraient ainsi s’élever à 18,2 M€ pour la police nationale, 13 M€ pour la gendarmerie nationale, 10,4 M€ pour le ministère de la justice et 5,2 M€ pour la DGDDI, les actions pilotées par la MILDECA mobilisant 5,2 M€.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 Plus de 80 % de ces crédits sont dédiés au renforcement des moyens opérationnels de la lutte contre le trafic de stupéfiants (achat de matériel notamment). En 2027, ils viendront soutenir la mise en œuvre des nouvelles dispositions de lutte contre la criminalité organisée et le trafic de stupéfiants.
 
@@ -2735,7 +2662,6 @@ Les missions de la direction interministérielle du numérique (DINUM), définie
 - opérer des outils numériques mutualisés de qualité et de confiance : réseau interministériel de l’État (RIE), informatique en nuage (cloud), suite bureautique collaborative (La Suite), FranceConnect, et APIs, etc. ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 - assurer les fonctions de filière numérique en apportant des réponses aux questions d’attractivité, de pérennisation et de formation des agents du numérique de l’État.
 
@@ -2764,7 +2690,6 @@ Ces crédits supportent une mesure d’économie de 750 k€ au titre de la réi
 S’agissant du fonds de concours 1-2-00729 « « Participation des fournisseurs de services publics mobilisant FranceConnect+ au financement des fournisseurs d’identité numérique (FIN) », les rattachements attendus en 2027 s’élèvent à 15 M€. Ce fonds, alimenté par les fournisseurs de services publics mobilisant FranceConnect+, doit assurer les conditions de rémunération des fournisseurs d’identité numérique définies dans les conditions générales d’adhésion des fournisseurs d’identité. Ces crédits sont fléchés sur la sous-action 16-1.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 S’agissant du fonds de concours 1-1-00814 « Financement, réalisation et accélération de produits et communs numériques et de logiciels libres et open source », un rattachement de 1,8 M€ est attendu en 2027. Il doit permettre le développement de communs numériques et de constituer un socle mutualisé de briques GenAI souveraines, librement réutilisables par les États membres et déployables dans différents contextes administratifs. Ces crédits sont fléchés sur la sous-action 16-1.
 
@@ -2803,7 +2728,6 @@ Les activités de la mission administratrice générale des données déléguée
 - promotion de la culture de valorisation, de pilotage par la donnée et de bonnes pratiques pour la gestion de projet d’intelligence artificielle et de data sciences ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 - incubation des produits interministériels d’intelligence artificielle, de data sciences et de croisement de données interministérielles ;
 
@@ -2834,7 +2758,6 @@ L’action 16-4 couvrait le fonds de concours 1-2-00652 « Fonds pour l’insert
 La sous-action 16-5 intègre les crédits d’appui aux ministères pour leur apporter des conseils et des recommandations sur les projets numériques à hauteur de 2,8 M€ en AE et en CP.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2872,7 +2795,6 @@ Cette action porte, d’une part, la subvention pour charges de service public d
 Créée en 2022 dans le cadre de la réforme de la haute fonction publique, la délégation « définit, coordonne et anime la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’État » (article 2 du décret n° 2021-1775 du 24 décembre 2021). Elle porte la nouvelle politique RH pour les 25 000 cadres supérieurs et dirigeants de l’État, pour une haute fonction publique ouverte, attractive et efficace, au service des citoyens.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 Pour ce public, elle est garante de la cohérence globale du cadre statutaire en lien avec la DGAFP. Elle veille à son bon respect et propose des ajustements, si nécessaire. Elle exerce la tutelle de l’INSP et suit la réforme du recrutement et de la formation initiale et continue.
 
@@ -2909,7 +2831,6 @@ Le montant de la SCSP de l’INSP s’élève à 40,4 M€ en AE et CP en PLF 20
 - la rénovation de la scolarité de la formation initiale vers une plus grande professionnalisation et individualisation des parcours ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 - la mise en œuvre d’une alternative au classement de sortie ;
 
@@ -2920,7 +2841,6 @@ Le montant de la SCSP de l’INSP s’élève à 40,4 M€ en AE et CP en PLF 20
 - l’animation du réseau des anciens élèves internationaux et le développement de partenariats internationaux avec les universités et écoles de service public. Les principales activités de l’INSP sont détaillées dans le volet Opérateurs de ce document.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2963,7 +2883,6 @@ Le montant de la SCSP de l’INSP s’élève à 40,4 M€ en AE et CP en PLF 20
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t151 pages=91 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2991,7 +2910,6 @@ Le PLF 2027 prévoit un plafond d’emploi de 883 ETPT et schéma d’emplois de
 - 10 ETP sur l’Institut national du service public.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -3024,7 +2942,6 @@ L’ordre de la Légion d’honneur s’est résolument engagé dans une démarc
 Le tableau ci-dessus présente l’ensemble des dossiers traités par la grande chancellerie dans ses missions de proposition et de gestion des décorations : dossiers de propositions des ministères, soit 10 232 propositions en 2025 pour 10 393 en 2024, un chiffre quasi stable dont la très légère baisse s’explique par le nombre moindre de promotions spéciales par rapport à l’année précédente ; gestion des dossiers de nominations et de promotions, réalisée après la publication des décrets de nominations et de promotions, soit 9 129 dossiers en 2025 et 9 946 dossiers en 2024. L’année 2025 comprenait les promotions classiques ainsi qu’une promotion spéciale qui avait été chiffrée dans les textes officiels : la promotion du 80e anniversaire de la fin de la Seconde Guerre mondiale. Elle a vu également la mise en œuvre de la procédure d’initiative citoyenne permettant aux particuliers de proposer, pour une première nomination dans les ordres nationaux, toute personne qu’il juge digne de recevoir la décoration et sous réserve du respect des critères règlementaires.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 L’année cible 2026 prévoit les promotions classiques ainsi que deux promotions spéciales : la « Promotion spéciale des jeux Olympiques et Paralympiques d’hiver de Milan-Cortina 2026 » et la « Promotion spéciale de reconnaissance aux harkis et à leurs familles ». Elle prévoit également la poursuite de la mise en œuvre de la procédure d’initiative citoyenne qui rentre progressivement dans l’usage, à la fois chez les citoyens et dans les services préfectoraux chargés de cette mission.
 
@@ -3076,7 +2993,6 @@ Les évolutions fonctionnelles engagées par la grande chancellerie de la Légio
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3113,7 +3029,6 @@ Il organise à cette fin les formations suivantes :
 - Les cycles jeunes destinés aux étudiants et actifs de 20 à 30 ans (8 par an) ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 - Les cycles en intelligence économique ;
 
@@ -3150,7 +3065,6 @@ En 2027, l’IHEDN poursuivra la consolidation du modèle de son offre de format
 - Le plan d’action relatif à la contribution de l’IHEDN à la cohésion et à la résilience nationale poursuivra le renforcement de l’offre de formation et la mobilisation de la communauté des associations d’auditeurs au travers de trois actions :
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 - Augmenter les formations en direction de la jeunesse, à moyens constants : pour répondre à la forte attente des jeunes, l’institut organisera plus de cycles jeunes dans les régions, sur la base de coopérations régionales avec les associations d’auditeurs, les rectorats, les universités et établissements de l’enseignement supérieur, et l’organisation territoriale interarmées de défense ;
 
@@ -3179,7 +3093,6 @@ Participation de l’opérateur au plan de relance Sans objet
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3222,7 +3135,6 @@ L’exercice 2027 s’inscrit dans la feuille de route 2026-2030, articulée aut
 Participation de l’opérateur au plan de relance Sans objet
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t178 pages=98 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3260,7 +3172,6 @@ Participation de l’opérateur au plan de relance Sans objet
 (1) LFI et LFR le cas échéant Le PLF 2027 fixe le schéma d’emplois de l’INSP à -10 ETP, et un plafond d’emploi de 432 ETPT.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 #### OPÉRATEUR OFDT - Observatoire Français des Drogues et des Tendances addictives
 
@@ -3275,7 +3186,6 @@ L’OFDT est un groupement d’intérêt public placé sous la tutelle de la MIL
 La SCSP 2027 de l’OFDT est fixée à 2 087 k€ en AE=CP (contre 2 769 k€ en LFI 2026), soit une diminution de 682 k€. Dans ce cadre, l’OFDT concentre sa programmation sur les dispositifs cœur de mission, phase les projets non critiques, continue de rechercher des gains d’efficience (achats et systèmes d’information) et maîtrise la masse salariale. Pour mémoire, les dépenses de personnel à l’OFDT relèvent pour l’essentiel de dépenses liées aux études : la production scientifique étant totalement internalisée, les emplois permettent au GIP de réaliser ses missions cœur de métier.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t151 pages=100 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3322,7 +3232,6 @@ La subvention pour charges de service public de l’OFDT s’élève à 2,08 M�
 # PROGRAMME 308 : Protection des droits et libertés
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3369,7 +3278,6 @@ Les priorités définies en 2026 sont poursuivies en 2027. Le travail de transfo
 ##### INDICATEUR 3.1 : Pourcentage de personnes ayant reçu une recommandation qui ne se voient pas reprocher de nouveaux comportements de consommation illicite sur les réseaux pair à pair
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 ##### INDICATEUR 3.2 : Nombre de fréquences nouvelles autorisées et de nouveaux services conventionnés et notifiés
 
@@ -3404,7 +3312,6 @@ Les priorités définies en 2026 sont poursuivies en 2027. Le travail de transfo
 ##### INDICATEUR 5.6 : Commission du secret de la défense nationale (CSDN)
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3451,7 +3358,6 @@ Modalités de calcul : les résultats, exprimés en jours calendaires, sont obte
 Un acte d’instruction est un envoi postal ou électronique adressé à l’auteur de la plainte, au mis en cause ou à un tiers par les services gestionnaires des plaintes (hors accusé de réception) en vue de la résolution du manquement ou de la difficulté alléguée par le plaignant.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 Sous-indicateur Délai moyen de traitement des saisines reçues par les services gestionnaires des plaintes de la CNIL
 
@@ -3488,7 +3394,6 @@ Pour le délai moyen de traitement des plaintes, la CNIL s’applique à constam
 Il est proposé de conserver la cible de 70 jours pour l’année 2026 et de progressivement réduire l’objectif en 2027 pour, ensuite, viser un objectif de 60 jours, à effectifs constants. Afin d’atteindre ces objectifs, la direction de l’accompagnement juridique est en lien fréquent avec le Secrétariat général du gouvernement afin d’anticiper au mieux les saisines à venir et, ainsi, répartir la charge de travail des services concernés. Cette trajectoire est toutefois sans préjudice d’un afflux de demandes d’avis qui n’aurait pas pu être anticipé.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3538,7 +3443,6 @@ Aussi, pour l’exercice des droits indirect, la Commission a fait évoluer son 
 On constate une augmentation du nombre de demandes d’information traitées par ETP et par an qui correspond à une augmentation en global du nombre des demandes d’information reçues entre 2024 et 2025 (+23 %). Cette hausse est encore visible en 2026 et va de pair avec une complexification des questions posées.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 Au regard de ces constats, la cible de 1800 demandes d’informations passe à 1900. Un nouvel outil de gestion de la relation à l’usager sera déployé au troisième trimestre de l’année 2026 et aura notamment pour objectif d’améliorer l’efficience du service rendu.
 
@@ -3583,7 +3487,6 @@ Une réforme législative a adapté les mesures répressives de la CNIL.
 Compte tenu de l’évolution du contexte de l’indicateur tenant à l’essor de la procédure de sanction simplifiée et l’augmentation du nombre de sanctions et injonctions prises dans le cadre de cette procédure en 2024, il a été constaté une baisse du taux d’effectivité des mises en demeure et injonctions en 2024 (73 %) dont il a été tenu compte pour les cibles suivantes. Cette baisse s’expliquait par le fait que les organismes sanctionnés dans le cadre de la procédure simplifiée correspondent davantage à des petites structures, des professionnels libéraux, moins sensibles à la prise en compte des problématiques de protection des données et pour lesquels la mise en conformité est plus difficile à atteindre. Le renforcement de la procédure de sanction simplifiée a permis l’amélioration de la réalisation pour 2025 (83 %). Cette tendance à l’amélioration de la prise en compte de la mise en conformité d’acteurs plus éloignés des problématiques de protection des données est prise en compte pour les cibles 2027 à 2029.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Commission d’accès aux documents administratifs (CADA)
 
@@ -3631,7 +3534,6 @@ Le nombre de dossiers entrants et sortants par an et par ETPT est calculé en ra
 Les cibles fixées pour 2026 sont reconduites pour la période 2027-2029, à hauteur de 1 400 dossiers entrants et de 1 100 dossiers sortants par ETPT pour la période 2027-2029. Elles correspondent à des niveaux d’activité permettant de concilier la capacité de traitement de la Commission, la maîtrise des délais ainsi que les exigences de qualité et de sécurité juridique.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t192 pages=109 -->
 - **Titre** : Les résultats constatés en 2025, supérieurs à ces cibles témoignent de la forte mobilisation des équipes et mettent en évidence l’intensité de la charge supportée.
@@ -3681,7 +3583,6 @@ Sources de données  : les données sont fournies par le secrétariat général 
 Modalités de calcul : les données s’appuient sur l’utilisation d’un système automatisé de gestion et d’information dans lequel est saisi chaque événement de la procédure de traitement pour chaque demande (date d’enregistrement de la demande, date de départ de la lettre de notification). Le délai affiché correspond à la moyenne du nombre de jours entre la date d’accusé de réception et la date de notification pour les dossiers traités selon la procédure.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3709,7 +3610,6 @@ L’Autorité de régulation de la communication audiovisuelle et numérique (Ar
 - la régulation des grandes plateformes numériques, avec la mise en œuvre du règlement sur les services numériques (Digital Services Act – DSA), qui responsabilise ces acteurs dans la modération des contenus illégaux et la lutte contre la désinformation ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 - le financement de la création audiovisuelle et cinématographique, avec l’intégration des services de vidéo à la demande, y compris étrangers, et le renforcement de la lutte contre le piratage ;
 
@@ -3760,7 +3660,6 @@ Modalités de calcul :
 La requête consiste à sélectionner, parmi les dossiers ayant fait l’objet d’une lettre de notification (constat des faits caractérisant l’infraction de négligence caractérisée), ceux que l’Arcom a décidé de transmettre au procureur de la République compétent.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3825,7 +3724,6 @@ Pour la télévision et les services de médias audiovisuels à la demande (SMAD
 - des fréquences planifiées en télévision numérique terrestre (TNT), dont certaines pour la mise en œuvre de multiplex supplémentaire afin de compléter l’offre de télévisions locales, et d’autres prises en charge par certaines collectivités territoriales dans le cadre de l’article 30-3 de la loi n° 86-1067 du 30 septembre 1986 ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 - du nombre de nouveaux services conventionnés linéaires et non linéaires (SMAD) en non hertzien ;
 
@@ -3856,7 +3754,6 @@ En 2028, cinq autorisations de chaînes locales arriveront à échéance, pouvan
 Peu de nouveaux services franchissent désormais le seuil de chiffre d’affaires nécessitant un conventionnement. Le volume de nouvelles conventions ou notifications pour 2027, 2028 et 2029 pourrait donc être d’une à deux par an.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3906,7 +3803,6 @@ Malgré la mise en œuvre en 2027 du blocage par adresses IP en temps réel, per
 Le cadre législatif, nécessitant une décision du collège plénier, porte le délai de traitement à 12 jours ouvrés en moyenne depuis 2022. En juin 2026, le délai moyen de notification des mesures de blocage de sites miroirs culturels s’établit à 11 jours et devrait se réduire à 10 jours sur la période 2027-2029 grâce à des processus internes permettant de réduire les délais tout en absorbant un nombre croissant de saisines.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ##### Sous-indicateur : « Délai moyen de traitement des saisines sur un programme reçues et instruites »
 
@@ -3960,7 +3856,6 @@ Depuis la fusion du Conseil supérieur de l’audiovisuel (CSA) et de la Haute A
 Par une décision du 30 avril 2026, le Conseil d’État a enjoint le Gouvernement à prendre les mesures nécessaires pour répondre aux exigences particulières posées par la Cour de justice de l’Union européenne (CJUE) aux termes d’un renvoi préjudiciel (C-470/21), portant sur la conservation des données de connexion par les FAI, et les modalités d’accès à celles-ci par l’Arcom dans le cadre de la procédure de réponse graduée.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 Tirant les conséquences de cette décision, l’Arcom a décidé de suspendre la mise en œuvre de la procédure. Dans ce contexte, les cibles des indicateurs de performance relatifs à la mise en œuvre de la procédure de réponse graduée ne peuvent être renseignés pour les exercices à venir, ce qui modifie très largement l’indicateur.
 
@@ -4014,7 +3909,6 @@ Pour la radio, ce nombre correspond à la somme :
 - du nombre de modifications techniques ayant donné lieu à une publication au Journal officiel (il n’inclut pas les refus ou expérimentations décidés par l’Arcom) de radios privées et publiques, en FM et RNT (DAB+) ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 - du nombre de réaménagements de fréquences de radios privées et publiques en FM et RNT (DAB+) ;
 
@@ -4051,7 +3945,6 @@ Pour 2027, l’estimation augmente en raison du report probable de modifications
 Plusieurs facteurs pourraient entraîner de nouvelles modifications des conventions et notifications des SMAD : modification du décret n° 2021-793 pouvant nécessiter la renégociation de certaines stipulations, dénonciation ou signature d’accords professionnels et réexamen de stipulations conventionnelles. Les projections s’inscrivent dans la continuité des tendances observées, sous réserve de variations à la marge n’affectant pas l’ordre de grandeur retenu
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4108,7 +4001,6 @@ Sources des données : les données sont fournies par la Direction administrativ
 Modalités de calcul :
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 Numérateur : la SUB permet d’englober la totalité du potentiel d’occupation des bâtiments, c’est-à-dire les espaces de bureaux à proprement parler, mais aussi les espaces de bureaux et locaux supports et fonctionnalités qui leur sont directement associés.
 
@@ -4131,7 +4023,6 @@ Quant à l’estimation du nombre de résidents (au sens de la circulaire du 8 f
 Inscrit dans la Constitution par la révision constitutionnelle du 23 juillet 2008 et mis en place par la loi organique du 29 mars 2011, le Défenseur des droits est une autorité administrative indépendante qui veille au respect des droits et libertés dans cinq domaines : la défense des droits et libertés des usagers des services publics ; la défense et la promotion de l’intérêt supérieur et des droits de l’enfant ; la lutte contre les discriminations ; le respect de la déontologie des forces de sécurité ; l’information, l’orientation et la protection des lanceurs d’alerte. Son rôle consiste, d’une part, à protéger les droits, c’est-à-dire à traiter les réclamations qu’il reçoit en ces domaines et, d’autre part, à promouvoir les droits et libertés par des actions de sensibilisation, de formation et des propositions de réformes. L’indicateur porte sur les saisines traitées par le Défenseur des droits.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4177,7 +4068,6 @@ Les cibles des exercices 2027 et suivants sont maintenues à un niveau élevé d
 Le délai moyen d’instruction des dossiers du Défenseur des droits s’était amélioré passant à 82 jours en 2025, (84 jours en 2024). Cette légère amélioration s’était réalisée dans un contexte d’augmentation importante des sollicitations de l’institution en 2025 (165 011 réclamations, informations et orientations reçues en 2025 contre 140 996 en 2024, soit +17 %), avec la répercussion des délais procéduraux en dehors de l’institution dans certains domaines juridiques (délais de saisine et de réponse des administrations). Avec la baisse des effectifs demandés (-10 ETP pour le PLF 2027) et la hausse significative des saisines constatées sur le 1er semestre 2026 (+33 %), un délai moyen d’instruction de 85 jours sera une cible très ambitieuse à atteindre en 2027 et sur les années suivantes pour les équipes juridiques du Défenseur des droits.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 #### INDICATEUR
 
@@ -4212,7 +4102,6 @@ Le Contrôleur général des lieux de privation de liberté (CGLPL) a vu le nomb
 La CNCTR contrôle l’usage des techniques de renseignement prévues au livre VIII du code de la sécurité intérieure. Elle rend un avis préalable au Premier ministre (contrôle a priori) et peut être saisie par toute personne, selon les articles L.833-4 et/ou L.854-9, pour vérifier l’absence d’usage irrégulier. Le premier sous-indicateur mesure la performance envers les réclamants. La CNCTR effectue aussi des contrôles a posteriori, dont le suivi est évalué par le second sous-indicateur.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 La Haute Autorité pour la transparence de la vie publique (HATVP) reçoit, vérifie, contrôle et publie les déclarations de situation patrimoniale et d’intérêts des membres du Gouvernement, députés, sénateurs, et autres personnes mentionnées à l’article 11 de la loi n° 2013-907 du 11 octobre 2013. Elle se prononce sur les conflits d’intérêts, peut enjoindre leur résolution, répond aux demandes d’avis déontologiques et émet des recommandations pour l’application de la loi n° 2013-907.
 
@@ -4255,7 +4144,6 @@ Une nouvelle présidence du CCNE devrait débuter fin 2026 et un renouvellement 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 Précisions méthodologiques
 
@@ -4288,7 +4176,6 @@ En LFI 2026, le délai moyen de publication des rapports des contrôles menés e
 La cible de 150 contrôles réalisés par an, décomptés selon le mode de décompte proratisé de la taille de chaque lieu de privation de liberté est maintenue. Elle n’est pas augmentée pour des raisons budgétaires dans la mesure où les crédits alloués aux missions de contrôles ne sont pas abondés alors que le coût des frais déplacements augmentent. .
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4330,7 +4217,6 @@ Il est donc proposé de porter le délai cible à 50 jours, ce qui continue de c
 Le maintien du nombre cible de 120 contrôles est volontariste mais pertinent. La garantie de légalité attendue de la CNCTR est fortement liée au niveau de son action de contrôle a posteriori.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 #### INDICATEUR
 
@@ -4374,7 +4260,6 @@ Le nombre de déclarations adressées à la HATVP fluctue principalement selon l
 - 2027 : élection présidentielle et vraisemblables élections législatives, entraînant un niveau intermédiaire de dépôts ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 - 2028 : nouveau pic avec les élections départementales et régionales ;
 
@@ -4423,7 +4308,6 @@ Par ailleurs, la CNCDH a une seconde dimension, étant la Commission nationale d
 À l’international, en sa qualité d’Institution nationale de promotion et de protection des droits de l’homme, accréditée auprès des Nations unies, la CNCDH a une mission de contrôle du respect par la France de ses engagements internationaux en matière de droits de l’homme. En sa qualité de Commission nationale du DIH, reconnue par le Comité international de la Croix-Rouge, elle nourrit de nombreux échanges avec les ministères concernés, le CICR et ses homologues.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 Outils pédagogiques et formations
 
@@ -4458,7 +4342,6 @@ Le délai de transmission est apprécié (en jours) du moment où la CSDN reçoi
 Les cibles mentionnées sont moitié inférieures au délai prévu par la loi et correspondent au temps moyen nécessaire pour instruire les demandes d’avis et permettre à la commission de délibérer.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -4539,10 +4422,8 @@ Les cibles mentionnées sont moitié inférieures au délai prévu par la loi et
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p130-t236 pages=130 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -4605,10 +4486,8 @@ Les cibles mentionnées sont moitié inférieures au délai prévu par la loi et
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -4637,7 +4516,6 @@ Les cibles mentionnées sont moitié inférieures au délai prévu par la loi et
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -4685,7 +4563,6 @@ Le programme 308 a fait l’objet de deux mesures de transferts entrants afin d�
 - 63 687 € en AE et en CP de crédits de titre 2 et 8 300 € en AE et en CP de crédits hors titre 2 depuis le programme 165 « Conseil d’État et autres juridictions administratives » (indemnités des membres de la commission).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4730,7 +4607,6 @@ Le schéma d’emplois prévu en 2027 est de -3 ETP et se répartit comme suit :
 - +2 ETP pour la Commission nationale de contrôle des techniques de renseignement.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4786,7 +4662,6 @@ Tous les agents rémunérés sur le programme sont affectés en administration c
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 Nombre d’apprentis pour l’année 2026-2027 : 11.
 
@@ -4848,7 +4723,6 @@ Le montant des cotisations employeur au compte d’affectation spéciale (CAS) �
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 La prévision d’exécution 2026 hors compte d’affectation spéciale (CAS) « Pensions » s’élève à 64,20 M€. Cette prévision constitue le socle sur lequel ont été calibrés les crédits de personnel du programme pour 2027 (65,12 M€). Cette prévision est retraitée de « dépenses au profil atypique » correspondant notamment :
 
@@ -4877,7 +4751,6 @@ Les autres variations (0,59 M€) intègrent principalement la variation des pre
 Les coûts moyens par catégorie ventilés ci-dessus ne comprennent que les agents payés sans ordonnancement préalable (PSOP).
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t151 pages=139 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -4896,7 +4769,6 @@ Les coûts moyens par catégorie ventilés ci-dessus ne comprennent que les agen
 Les dépenses d’action sociale s’élèvent à 0,77 M€. Ce montant couvre principalement la restauration collective (0,53 M€ pour 640 agents).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -4932,7 +4804,6 @@ Les dépenses d’action sociale s’élèvent à 0,77 M€. Ce montant couvre p
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 ### Justification par action
 
@@ -4965,7 +4836,6 @@ Elle est le régulateur de la protection des données personnelles. À ce titre,
 Depuis le 25 mai 2018, l’action de la CNIL s’inscrit dans le cadre d’une régulation en réseau au niveau européen. Les autorités nationales doivent désormais coopérer dans l’instruction et la prise de décision sur les dossiers concernant les traitements de données transfrontaliers, c’est-à-dire notamment pour les grands acteurs du numérique. Ces procédures de coopération s’appliquent aussi bien pour les activités d’accompagnement (homologation de codes de bonne conduite, approbation de règles d’entreprise contraignantes, etc.) que pour les activités répressives. Selon la localisation de l’établissement principal de l’entreprise en Europe, la CNIL sera soit autorité « chef de file », en charge de proposer les mesures, soit autorité « compétente », se prononçant sur les propositions de décisions de ses homologues. Les autorités nationales peuvent également conduire des opérations conjointes d’enquête. Enfin, elles participent aux activités du Comité européen pour la protection des données (CEPD), organe européen chargé d’assurer la cohérence des positions nationales et de régler les différends entre autorités.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 La régulation des données personnelles conduite par la CNIL s’articule autour de deux volets : l’accompagnement des acteurs, par le développement d’outils de conformité et de sécurité juridique, et le contrôle de la mise en œuvre des traitements, à travers l’instruction des plaintes, les enquêtes et les sanctions.
 
@@ -4990,7 +4860,6 @@ Ces dépenses comprennent le coût des activités de contrôle, y compris au niv
 - Les dépenses de sensibilisation des publics et de communication (0,6 M€ en AE et CP) :
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 Dans le cadre de sa mission d’accompagnement des citoyens et de mise en conformité, la CNIL mène un ensemble d’actions de communication visant la promotion, la diffusion et l’accessibilité du nouveau droit de la protection des données. Elle répond ainsi aux sollicitations des délégués à la protection des données (DPO), interlocuteurs des organismes tels que les entreprises, associations et administrations.
 
@@ -5017,7 +4886,6 @@ Les dépenses d’intervention comprennent notamment les subventions versées au
 La CNIL sollicitera, comme en 2026, un financement européen pour le déploiement de l’application FantomApp destiné aux jeunes publics.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (36,1 %)
 
@@ -5058,7 +4926,6 @@ En 2026, plusieurs lois et projets ou propositions de loi en cours d’examen so
 - la limitation des risques liés à l’exposition des enfants et des adolescents aux écrans et aux réseaux sociaux : le Parlement a définitivement adopté le 21 juillet 2026 une proposition de loi visant à interdire l’accès aux réseaux sociaux aux mineurs de moins de 15 ans et chargeant l’Arcom de veiller au respect de cette interdiction. Si le Conseil constitutionnel a censuré la disposition en question le 14 août dernier, l’adoption d’un dispositif ajusté, à l’échelle nationale ou européenne, est prévue dans les prochains mois.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -5095,7 +4962,6 @@ Le budget 2027 doit permettre à l’Arcom de répondre au cadre législatif et 
 Le Contrôleur général des lieux de privation de liberté (CGLPL), autorité administrative indépendante créée par la loi n° 2007-1545 du 30 octobre 2007 modifiée par les lois n° 2014-528 du 26 mai 2014 et n° 2017-55 du 20 janvier 2017, a pour mission de s’assurer du respect des droits fondamentaux des personnes privées de liberté.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 Sa compétence s’étend à tous les établissements pénitentiaires (maisons d’arrêt, centres de détention, centres pénitentiaires, maisons centrales, centres de semi-liberté, établissements pour mineurs, etc.), aux centres éducatifs fermés de la protection judiciaire de la jeunesse, aux zones d’attente, aux centres ou locaux de rétention administrative, aux locaux de garde à vue et de rétention douanière, aux geôles et « dépôts » des tribunaux, aux établissements de santé habilités à recevoir des personnes hospitalisées sans leur consentement pour des soins psychiatriques, ainsi que, depuis la promulgation de la loi du 26 mai 2014, aux exécutions des mesures d’éloignement prononcées à l’encontre d’étrangers jusqu’à leur remise aux autorités de l’État de destination, à l’accès aux dossiers médicaux des personnes privées de liberté dans certaines situations et aux conduites sur place de vérifications de situations portées à sa connaissance. Le Contrôleur général peut visiter ces lieux à tout moment, y compris de manière inopinée. À l’issue de chaque visite, le Contrôleur général établit un rapport de visite, assorti de recommandations, qu’il adresse aux ministres compétents invités à lui faire connaître leurs observations. Il peut décider de rendre publiques ses recommandations au Journal officiel de la République française. Le Contrôleur général peut être saisi par le Premier ministre, les membres du Gouvernement, les membres du Parlement, et diverses autorités administratives indépendantes. Toute personne physique ou personne morale s’étant donné pour objet le respect des droits fondamentaux, ainsi que toute personne privée de liberté elle-même, peut porter à sa connaissance des faits ou des situations susceptibles de relever de sa compétence. Il peut enfin se saisir de sa propre initiative. Le courrier adressé par les personnes détenues au Contrôleur général n’est pas soumis au contrôle de l’administration pénitentiaire. Dans son domaine de compétences, le Contrôleur général émet des avis, formule des recommandations et peut proposer au Gouvernement la modification des textes de lois et règlements applicables. Il remet chaque année un rapport d’activité au Président de la République, au Premier ministre et au Parlement. Ce rapport est rendu public.
 
@@ -5120,7 +4986,6 @@ La dotation en crédit de paiement finance l’ensemble des dépenses annuelles,
 - 0,055 M€ de dépenses de communication (marché de veille de presse, publications, documents de communication).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 #### ACTION (1,6 %)
 
@@ -5159,7 +5024,6 @@ Garante de la transparence administrative, elle est, pour les citoyens comme pou
 - conseiller les administrations dans ces mêmes domaines ;
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 - infliger des sanctions à l’encontre des personnes qui réutilisent des informations publiques en violation des prescriptions du code des relations entre le public et les administrations ;
 
@@ -5182,7 +5046,6 @@ En 2027, la Commission envisage de poursuivre les actions engagées en matière 
 Par ailleurs, au printemps 2025, la CADA a engagé l’expérimentation d’un outil d’intelligence artificielle destiné à faciliter le traitement des demandes de conseil adressées par les administrations. À partir d’une base documentaire constituée par la CADA, cet outil contribue à la préparation de projets de réponses argumentées, sous le contrôle des agents chargés de leur instruction. Au regard des résultats de l’expérimentation, la CADA a décidé de pérenniser l’utilisation de cet outil. Le coût annuel de l’outil est désormais intégré à son budget de fonctionnement.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 #### ACTION (21,7 %)
 
@@ -5223,7 +5086,6 @@ Le Défenseur des droits peut être saisi directement par tout citoyen ou indire
 Pour traiter les réclamations individuelles, l’institution bénéficie de prérogatives importantes en matière de pouvoirs d’enquête afin de solliciter des explications auprès de toute personne physique ou morale, publique ou privée, y compris si elles sont tenues de respecter le secret professionnel, et même, avec l’accord de la juridiction saisie, si elles font l’objet d’une instruction judiciaire. Elle peut également procéder à des visites de vérification au sein d’un organisme et formuler des recommandations auxquelles elle peut donner différentes formes de publicité.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 L’institution dispose d’outils juridiques variés pour résoudre les litiges, par le règlement amiable, le soutien à des sanctions administratives ou judiciaires, et la dénonciation d’infractions. Elle engage également des initiatives de promotion de l’égalité et de l’accès aux droits, incluant communication, partenariats, études et propositions législatives ou réglementaires, et gère la plateforme anti-discrimination pour accompagner les luttes contre toute forme de discrimination.
 
@@ -5244,7 +5106,6 @@ Les crédits de fonctionnement du Défenseur des droits s’élèvent à 8,3 M�
 - 2,0 M€ en AE et en CP pour couvrir les dépenses courantes résiduelles non mutualisées avec les services du Premier ministre, incluant la gestion des plateformes généraliste (09 69 39 00 00 / 31 41) et anti-discriminations (39 28), le service courrier, les gratifications de stages, les remboursements de mise à disposition d’agents de droit privé, ainsi que la formation et l’action sociale.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 #### ACTION (7,6 %)
 
@@ -5285,7 +5146,6 @@ Outre ses missions historiques, le législateur fait évoluer régulièrement le
 - les contrôles préalables à la nomination de personnes ayant récemment exercé une activité dans le secteur privé qui ont fortement augmenté (+83 % depuis 2023) ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 - les inscriptions et déclarations d’activités et de moyens sur le répertoire des représentants d’intérêts tenu par la Haute Autorité qui continuent de progresser ;
 
@@ -5326,7 +5186,6 @@ Les dépenses bâtimentaires, qui recouvrent les travaux, la maintenance, le loy
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 Créée par la loi n° 2015-912 du 24 juillet 2015, la Commission nationale de contrôle des techniques de renseignement (CNCTR) est une autorité administrative indépendante dont la composition, les missions et les règles de fonctionnement sont définies au titre III du livre VIII du code de la sécurité intérieure.
 
@@ -5357,7 +5216,6 @@ Depuis sa création, la compétence de la CNCTR a été étendue par plusieurs l
 - la loi n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense étend, notamment, la technique de l’algorithme aux menaces relatives à la criminalité organisée et à la délinquance organisée, et autorise, sous certaines conditions, qu’un traitement automatisé intègre des URL, avec, dans cette hypothèse, un renforcement des garanties fondées sur le contrôle de la CNCTR.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -5396,7 +5254,6 @@ La Commission du secret de la défense nationale (CSDN), créée par la loi n° 
 L’essentiel des dépenses de fonctionnement, à hauteur de 65 428 € en AE et en CP, correspondent au remboursement aux services du Premier ministre des coûts liés à l’hébergement et au fonctionnement courant de la commission, conformément à la convention qui les lie.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 #### ACTION (1,0 %)
 
@@ -5427,7 +5284,6 @@ Par ailleurs, le CCNE établit et rend public un rapport annuel d’activités q
 Le nombre des membres du Comité est passé en 2022 de 39 à 45, en sus de son président, avec six représentants d’associations de personnes malades et d’usagers du système de santé, d’associations de personnes handicapées, d’associations familiales et d’associations œuvrant dans le domaine de la protection des droits des personnes.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 Comme dans les précédentes lois de bioéthique, la clause de réexamen périodique de la loi dans un délai de sept ans a été renouvelée en 2021. La prochaine révision est donc prévue en 2028, le processus des États généraux de la bioéthique devant la précéder.
 
@@ -5466,7 +5322,6 @@ Les crédits inscrits au PLF 2027, à hauteur de 685 235 € en AE et en CP, son
 Cette dotation doit permettre de garantir les moyens administratifs, logistiques, numériques et techniques nécessaires à l’exercice des missions du CCNE et du CCNEN, ainsi qu’à la continuité et à la qualité de leurs travaux.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 #### ACTION (1,2 %)
 
@@ -5511,7 +5366,6 @@ La CNCDH est également rapporteur national indépendant :
 - sur la lutte contre la haine anti-LGBT ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLF – PAP – Budget général / Budget annexe -->
 
 - sur la mise en œuvre des principes directeurs des Nations Unies relatifs aux droits de l’Homme et aux entreprises ;
 
@@ -5550,7 +5404,6 @@ Les dépenses d’intervention figurant sur cette action correspondent à la rem
 La Commission des sondages est une autorité administrative indépendante, créée par la loi n° 77-708 du 19 juillet 1977 relative à la publication et à la diffusion de certains sondages d’opinion, modifiée en 2002 puis en 2016, chargée de contrôler la transparence et la rigueur méthodologique des sondages, notamment en période électorale, afin d’éviter toute influence indue sur l’opinion publique.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 159 -->
 
 Elle a notamment pour objectif d’empêcher que la publication de sondages électoraux vienne influencer ou perturber la libre détermination du corps électoral. À cette fin, elle veille à ce que la publication ou la diffusion des sondages électoraux s’accompagne d’indications précises et impose aux instituts de sondage de résumer dans une « notice » rendue publique les conditions d’élaboration des sondages qu’ils réalisent.
 

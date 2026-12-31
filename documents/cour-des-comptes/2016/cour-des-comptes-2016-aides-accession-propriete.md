@@ -67,7 +67,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 II - DES AIDES À MIEUX ARTICULER AVEC LES POLITIQUES LOCALES ...................................... 66 A - Mieux préciser le ciblage territorial des aides à l’accession ............................................................................ 67 B - Coordonner les actions de l’État déconcentré et des collectivités locales ........................................................ 69
 
@@ -96,7 +95,6 @@ L’enquête a été conduite auprès des trois principales administrations cent
 [^1]: 1 Cf. annexe n° 1. 2 Cf. glossaire en annexe n° 2. 3 Cf. annexe n° 3 pour la liste des personnes rencontrées.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Afin de renforcer la dimension évaluative de l’enquête, il a été jugé utile d’y associer la recherche universitaire, en confiant une étude4 à l’Institut des politiques publiques de l’École d’économie de Paris (IPP-PSE), qui sera publiée sous la responsabilité de cet organisme.
 
@@ -133,7 +131,6 @@ Les aides à l’accession à la propriété reposent sur des prêts (prêt à t
 En réformant ces aides en 2011, l’État a cherché à réduire leur nombre, à renforcer leur efficacité et à mieux les intégrer dans la politique générale du logement. Le prêt à taux zéro renforcé (PTZ+) est ainsi devenu le dispositif central des aides à l’accession, par fusion du PTZ, du Pass-foncier et du crédit d’impôt sur le revenu accordé au titre des intérêts des emprunts souscrits pour le financement de la résidence principale. Depuis que la loi de finances pour 2016 a élargi son champ à l’acquisition de logements anciens accompagnée de travaux, la dépense correspondante, plafonnée à 2,1 Md€, devrait finalement atteindre plus probablement 1,7 Md€, compte tenu de la baisse des taux d’intérêt.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Des objectifs à clarifier, des défis multiples, un effort public mal mesuré
 
@@ -208,7 +205,6 @@ Le nombre de ménages a ainsi augmenté de 17,7 millions en 1975 à 27,8 million
 [^5]: 5 Le rapport distingue ci-après l’aide personnalisée au logement accession (APL-accession), ouverte grâce à un prêt d’accession sociale ou un prêt conventionnée, et l’aide personnelle au logement accession (AL-accession), ouverte aux accédants à la propriété qui n’ont pas conclu de prêt conventionné ni de PAS, mais qui remplissent les conditions d’éligibilité. 6 Cour des comptes, Communication à la commission des finances du Sénat : Les aides personnelles au logement. juillet 2015, 108 p., disponible sur www.ccomptes.fr
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En outre, les marchés du logement et du crédit immobilier se caractérisent par une situation très différente de celle qui prévalait, tant à la création du premier PTZ en 1995 que lors de sa transformation en crédit d’impôt en 2005.
 
@@ -259,7 +255,6 @@ L’aide personnalisée au logement (APL-accession)16
 [^11]: 11 L’évolution du pouvoir d’achat immobilier selon l’âge des ménages – Paris-Dauphine et Crédit Foncier, décembre 2014. 12 Exactement 57,7 %. 13 Cf. annexe 4 pour une description détaillée du mécanisme de ces aides. 14 Articles L. 31-10-2 à L. 31-10-10 et R. 31-10-2 à R. 31-10-11 du code de la construction et de l’habitat, et article 244 quater V du code général des impôts. 15 Décret du 18 mars 1993 modifié. 16 Articles L. 351-1 à L. 351-15 ; et R. 351-1 et R. 351-1-1 du code de la construction et de l’habitat.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Cette aide est destinée à apporter une aide financière périodique aux ménages accédant à la
 
@@ -310,7 +305,6 @@ Les grandes étapes de la politique d’aide à l’accession à la propriété
 - La création du PTZ en 1995, en remplacement du PAP, s’est inscrite dans cette continuité historique.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Une des caractéristiques de ces aides est qu’elles ont toujours représenté une part relativement modeste de l’ensemble des dépenses publiques en faveur du logement. En revanche, ce qui est nouveau, depuis le début des années 2000, est que cette part tend à diminuer, comme le montre le graphique suivant. Leur montant cumulé s’élève à environ 2 Md€ sur les 40,9 Md€ retracés en 2014 par les comptes du logement, dont environ la moitié au titre du PTZ. Elles ne représentent plus que 5 % environ des dépenses rattachées à la politique du logement, qui demeurent donc majoritairement concentrées sur les aides au logement locatif des ménages.
 
@@ -353,7 +347,6 @@ Selon les périodes, les critères d’attribution ont fortement varié. Les aid
 Source : IPP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 4 - Une définition imprécise de l’« accession sociale »
 
@@ -402,7 +395,6 @@ Par ailleurs, si les effets des aides à l’accession à la propriété sur l�
 [^24]: 24 IPP-PSE, Analyse des dispositifs d’aide à l’accession, Antoine BOZIO, Marion MONNET, Lucille ROMANELLO, mai 2016, ci-après dénommée « IPP, mai 2016 ». 25 La proportion des propriétaires est de 75 % chez les retraités contre 60 % pour l’ensemble des ménages (source INSEE). 26 Cf. IPP, mai 2016. 27 En particulier aux États-Unis. 28Cf. IPP, mai 2016. 29 Ce risque peut également concerner en zone tendue des locataires, y compris du parc social, qui craignent de ne pas retrouver un logement équivalent. 30 IPP, mai 2016. 31 Bruno LESUEUR, « Le statut résidentiel affecte-t-il la durée de chômage ? Une estimation micro-économétrique sur données françaises », Revue économique. 2004/3. 32 Au cours de la contradiction menée avec la Cour, la direction générale du Trésor s’est déclarée attentive à ce lien entre accès à la propriété et chômage, mais n’a pas retenu l’hypothèse d’un taux optimal de propriétaires, au-delà duquel l’effet négatif sur l’emploi serait excessif.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Enfin, l’impact économique des aides à l’accession sur le secteur de la construction est probable, mais également insuffisamment mesuré. Bien qu’il représente 8 % de l’emploi en France33, aucune évaluation ne confirme un effet spécifique des aides à l’accession à la propriété sur l’emploi34 dans ce secteur. Rien n’exclut, en particulier, que d’autres interventions puissent aboutir à moindre coût à un effet comparable. On observe, toutefois, que tous les plans de relance lancés au cours de la période récente ont comporté des mesures portant sur les aides à l’accession à la propriété.
 
@@ -449,7 +441,6 @@ Aux États-Unis, le risque d’un encouragement imprudent à l’accession à la
 [^37]: 37 Toutefois, 81 % de la population estime plus important que « tout le monde puisse disposer d’un logement confortable pour un coût raisonnable », plutôt que « tout le monde puisse devenir propriétaire de son logement ». 38 Ce taux peut être abaissé par l’aide publique, comme dans le cas du PTZ et du PAS. 39 La jurisprudence de la Cour de cassation responsabilise les banques en censurant le défaut d’information ou l’octroi de crédit excessif. 40 Cette pratique, qualifiée d’extraction hypothécaire, permet de financer des dépenses de consommation en « rechargeant » le crédit hypothécaire souscrit pour acheter son logement, maintient le niveau d’endettement des ménages à un niveau élevé et peut fragiliser ces derniers en cas de difficultés personnelles ou de retournement du marché. Elle a été autorisée en France par l’ordonnance n° 2006-346 du 23 mars 2006 relative aux sûretés puis supprimée par la loi n°2014-344 du 17 mars 2014 relative à la consommation.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 À partir de 1994, le gouvernement fédéral des États-Unis, en accordant de larges garanties
 
@@ -504,7 +495,6 @@ Entre 1996 et 2012, les prix de l’immobilier ont augmenté en moyenne de 6 % p
 [^44]: 44 Le « tunnel » décrit par l’économiste Jacques FRIGGIT.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En 2015, la France est le pays où le rapport entre l’indice du prix des logements et le revenu disponible des ménages a augmenté le plus vite, soit, pour une référence de 1,0 en 1965, un taux de 1,6 contre 1,5 au Royaume-Uni, 1,1 aux États-Unis et 0,9 en Allemagne. Ce ratio a d’abord augmenté de manière homogène entre 2000 et 2005, passant d’environ 1 à 1,7, puis de façon différente selon les zones, tout en restant stable en moyenne : de 2005 et 2015, il a diminué de 10 % en province, mais a progressé de 41 % Paris et de 16 % en Île-de-France. Au total, le pouvoir d’achat immobilier est devenu inférieur de 22 % à celui de la période 1965-200045.
 
@@ -537,7 +527,6 @@ En outre, l’absence de données statistiques fiables sur les prix et la dispon
 [^49]: 49 CALDERA-SANCHEZ et JOHANSSON (2011). 50 La hausse des prix fonciers est à la fois une cause et une conséquence de la hausse générale des prix immobiliers, ce qui caractérise un effet de spirale. En effet, dans la logique dite de compte à rebours qui caractérise son activité, le promoteur immobilier estime le prix de sortie de l’opération, puis en évalue les coûts successifs, dont les frais, stables, puis le coût de la construction, en hausse modérée, et enfin la charge foncière. Le prix que le promoteur est prêt à payer pour le foncier augmente ainsi à mesure le coût de sortie augmente. 51 Le coût provient de l’entretien, de la fiscalité et du taux d’intérêt en cas d’acquisition financée par emprunt. 52 En particulier, un terrain qui devient constructible par l’effet d’une décision publique confère à son propriétaire un avantage économique important, mais très peu fiscalisé.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### C - Une disparité des territoires mal prise en compte
 
@@ -629,7 +618,6 @@ La direction de l'habitat, de l'urbanisme et des paysages (DHUP) estime que le z
 [^53]: 53 Une zone I bis a été créée en 1999 afin d’isoler Paris et les communes limitrophes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Pour sa part, le zonage « A/B/C » a enregistré des révisions globales en 2009, 2010 (création de la zone A bis en Île-de-France) et 2014. Plusieurs critères de tension ont été retenus pour aboutir à cette dernière révision : part des locataires du parc privé et allocataires des aides au logement dont le taux d’effort dépasse 39 %, écart de loyer entre le parc social et le parc privé chez les allocataires des aides au logement, part des ménages « potentiellement décohabitants », niveau des prix et notamment plafond de loyer de l’aide à l’investissement locatif, taille de l’unité urbaine, etc. Le zonage « A/B/C » est utilisé pour de nombreux dispositifs : investissement locatif, PTZ, PSLA, taxe sur les loyers élevés des logements de petites surfaces, aide à la pierre du logement social54. Ce zonage s’applique donc notamment à deux aides à l’accession, le PTZ et le PSLA. Il correspond en réalité à cinq zones distinctes.
 
@@ -698,7 +686,6 @@ La direction de l’habitat, de l’urbanisme et des paysages définit pour sa p
 [^55]: 55 La direction générale du Trésor assure avec la DHUP la fonction de commissaire du gouvernement de la SGFGAS.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 La direction de la sécurité sociale intervient en supervision des APL « accession » et en raison de leur gestion, au même titre que l’ensemble des aides au logement, par le réseau territorial de la caisse nationale des allocations familiales (CNAF).
 
@@ -747,7 +734,6 @@ L’entrée en garantie de l’État au titre des aides à l’accession à la p
 [^56]: 56 Directions régionales de l’environnement, de l’aménagement et du logement (DREAL) et directions départementales des territoires (DDT). 57 Quels sont les effets du PTZ sur les prix du foncier ? Kevin E. BEAUBRUN-DIANT et Tristan-Pierre MAURY, EDHEC, février 2015. 58 Inspection générale de l’INSEE, L’organisation du service statistique dans le domaine du logement A. CHAPPERT, J. FRIGGIT.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le programme 109 Aide à l'accès au logement retrace enfin les crédits correspondant aux aides personnelles au logement, dont les aides à l’accession ne constituent qu’une partie.
 
@@ -812,7 +798,6 @@ Cette incidence différée des aides n’est pas clairement présentée dans les
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t138 pages=38 -->
 - **Titre** : Tableau n° 5 : dépense fiscale et coût générationnel du PTZ+ depuis 2012
@@ -897,7 +882,6 @@ Ce coût unitaire moyen, qui avait augmenté fortement en 2009 en raison du doub
 Toutefois, ces moyennes masquent de fortes disparités du montant des prêts accordés entre bénéficiaires et entre zones. Ainsi, la zone A représentait en 2014 27 % des PTZ+ accordés, mais 32 % du montant des opérations et 50 % du crédit d’impôt (contre 32 % en 2011) : cette prédominance s’explique par la tension du marché francilien.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : évolution par zone du montant moyen des PTZ accordés 2005-2016
 
@@ -932,7 +916,6 @@ C’est pourquoi, la Cour a choisi de conduire son analyse sur la base des stati
 [^61]: 61 Toutefois, selon la SGFGAS, l’analyse des données arrêtées au 29 juillet 2016 indique que ces différences ont été amoindries, la zone C étant désormais en moyenne la plus subventionnée, quelle que soit la tranche de revenu.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Tableau n° 6 : nombre de bénéficiaires d’un PTZ+ selon les catégories de revenus,
 
@@ -1030,7 +1013,6 @@ zone C
 Source : SGFGAS, retraitements Cour des comptes.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Des risques d’effets inflationnistes
 
@@ -1081,7 +1063,6 @@ Source : SGFGAS, reconstitution Cour des comptes.
 Une analyse par tranches de revenus montre que la part du PTZ+ est sensiblement plus élevée pour la tranche 1, alors que le montant moyen des opérations est plus élevé pour les tranches 3, 4 et 5.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : part du PTZ dans l'opération financée par tranche de revenus, entre 2012 et 2015
 
@@ -1146,7 +1127,6 @@ Le mode de calcul des aides à l’accession s’est peu à peu éloigné des r�
 [^70]: 70 K. BEAUBRUN-DIANT et T-P. MAURY
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : bénéficiaires d’une aide au logement accession
 
@@ -1191,7 +1171,6 @@ Le nombre d’opérations financées par un PAS est passé de 60 300 en 2010 à 
 [^74]: 74 Source : étude IPP. 75 Ministère du logement – source : fascicule des prestations légales de la CNAF, non encore publié. 76 C. LABONNE et C. WELTER-NICOL, op.cit. 77 Selon les statistiques de la SGFGAS, « la génération 2015 compte 72 221 opérations financées par au moins un PAS, en métropole ». La SGFGAS rappelle, en préambule, que « tout comme les bilans des années 2013 et 2014, ce bilan est effectué à partir du nombre d’opérations financées par des prêts garantis, et non pas le nombre de prêts. Ceci est dû au fait qu’au cours du temps, certains établissements de crédit ont eu de plus en plus recours à la pratique qui consiste à déclarer à la SGFGAS plusieurs prêts pour une même opération. La présentation porte donc sur les logements financés et non sur le nombre de prêts concourant au financement desdits logements ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : nombre d’opérations financées par un PAS
 
@@ -1245,7 +1224,6 @@ Le PSLA connait une progression plus importante depuis 2011 (6 700 logements, so
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ### III - Des aides mal articulées et peinant à atteindre leur objectif social
 
@@ -1314,7 +1292,6 @@ Pour un couple avec deux enfants à Vesoul (en zone 3 et C) :
 Les montants perçus au titre de l’APL-accession apparaissent enfin limités. Selon l’étude de l’IPP, les ménages bénéficiaires d’un PTZ+ appartenant au 1er décile de revenu fiscal de référence perçoivent en moyenne une APL-accession mensuelle de 122 €.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 De même, une étude de l’ADIL du Maine-et-Loire montre qu’en zone B2 et pour un ménage de trois personnes, le PTZ+, dans sa configuration de 2016, permet de diminuer de 400 € le niveau de revenu mensuel permettant d’accéder à la propriété dans l’agglomération d’Angers. Cette simulation montre que le revenu d’exclusion de l’APL-accession se situe pour ce même ménage à 2 000 € mensuels. Or, ce niveau de ressources est bien inférieur au minimum requis pour accéder à la propriété dans cette agglomération (cf. infra chapitre III, I, C).
 
@@ -1377,7 +1354,6 @@ En 2014, les trois premiers opérateurs ont distribué 85 % des PAS, dont 43,5 %
 La part des opérations de primo-accession financées par un PAS ou un PTZ - soit respectivement 14 % et 11 % en 2014 - a enregistré depuis 2011 une quasi-stagnation pour le PAS et une forte baisse pour le PTZ.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 16 : opérations de primo-accession financées : part de PTZ et PAS
 
@@ -1464,7 +1440,6 @@ Elles créent par ailleurs de trop forts effets d’aubaine, tandis que leur eff
 Dans ces conditions, comme le souligne l’IPP dans l’étude commandée par la Cour, la « question de la suppression des dispositifs d’aide à l’accession se pose légitimement puisqu’il existe des doutes sur le bien-fondé des politiques visant à inciter à l’accession ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 L’enquête de la Cour conduit de même à s’interroger sur la nécessité de pérenniser dans leur configuration actuelle ces instruments d’aide à l’accession qui ont montré de fortes limites, dont l’évolution des marchés du logement affaiblit l’impact, et dont l’ensemble des bénéficiaires est mal connu.
 
@@ -1501,7 +1476,6 @@ Dans l’hypothèse d’une possible remontée à terme des taux d’intérêt, 
 Dans un objectif d’efficacité et d’efficience, les aides à l’accession pourraient tout d’abord être recentrées sur les ménages qui en ont le plus besoin pour accéder à la propriété. Cette orientation vers un ciblage plus resserré aboutirait en conséquence à rechercher un ajustement à la baisse des plafonds actuels du PTZ+ et du PAS, si ce dernier n’était pas supprimé.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Différentes références peuvent être sollicitées pour définir ce nouveau plafond de ressources. La pratique des banques, qui limite le plus souvent à 33 % le taux d’endettement, permet tout d’abord d’estimer que les ménages pour lesquels l’aide serait efficace sont ceux qui verraient leur taux d’effort passer sous ce seuil.
 
@@ -1550,7 +1524,6 @@ Par ailleurs, d’autres facteurs permettraient d’assurer un effet déclencheu
 [^79]: 79 Part du prêt aidé dans le montant total du financement de l’opération. 80 Les résultats sur l’ensemble de l’échantillon (cf. II / A) montrent des élasticités significatives et positives en zone A pour les petites familles et en zones B1 et B2 pour les familles de moyenne et de grande taille, mais pas d’effet statistique en zone C.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### 3 - Des effets inflationnistes évités
 
@@ -1589,7 +1562,6 @@ Enfin le PAS est mal connu des bénéficiaires potentiels. Selon une étude du C
 [^86]: 86 Cette baisse est comparable sur tous les marchés : 2,17 % pour le neuf, 2,13 % pour l’ancien et 2,06 % pour les travaux (mars 2015). Les taux pratiqués dépendent également de la durée : 2,63 % pour 25 ans à taux fixe, 1,97 % pour 15 ans. Source : Observatoire Crédit Logement / CSA. 87 Par exemple pour un emprunt à 25 ans à taux fixe en mars 2015 le taux d’intérêt maximum d’un PAS était de 3,70 % contre un taux de marché de 2,63 % selon l’Observatoire Crédit Logement / CSA.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Pour l’ensemble de ces raisons, l’hypothèse de la suppression du PAS pourrait être étudiée au regard de sa faible efficacité. Certes, les ministères du logement et économiques et financiers ont estimé, lors de la contradiction menée avec la Cour, que le PAS gardait encore aujourd’hui sa pertinence, mais cette position n’emporte pas la conviction, au vu des conditions de crédit actuelles. À l’issue de la présente enquête de la Cour, l’intérêt du PAS n’apparaît pas confirmé, en dehors de la garantie d’État qui lui est associée et qui pourrait être transférée à un PTZ+ reconfiguré.
 
@@ -1630,7 +1602,6 @@ Enfin, le PSLA est un instrument intéressant, mais qui, en raison de sa complex
 [^89]: 89 L’impact budgétaire de l’APL-accession est par nature plus durable que celui du PTZ, limité en 2016 à cinq ans. Toutefois cet impact varie en fonction de la situation personnelle des accédants et de la durée du prêt.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 De ce fait, l’utilisation du PSLA pourrait théoriquement être facilitée par la fusion des phases de location et d’accession. Mais une telle évolution, comme l’ont souligné le ministère du logement et le ministère des finances, ferait précisément perdre à cet instrument toute son originalité qui est de permettre aux ménages de tester leurs capacités de remboursement durant une phase locative préparatoire à l’accession et socialement accompagnée. Ces observations plaident donc en faveur d’un maintien de cet instrument dans sa configuration actuelle.
 
@@ -1684,7 +1655,6 @@ L’État aide l’accession à la propriété dans ces quartiers par des subven
 [^90]: 90 S. LE BAYON et P. MADEC, 2015. 91 Soit un couple avec enfants appartenant au 3ème quartile de niveau de vie et dont l’âge est compris entre 30 et 39 ans. Ce ménage-type est également celui qui est choisi par l’INSEE dans son analyse des profils des acquéreurs récents issue de l’ENL 2013. 92 Décret n° 2014-1750 du 30 décembre 2014 fixant la liste des quartiers prioritaires de la politique de la ville dans les départements métropolitains. 93 Les aides des collectivités locales aux primo-accédants sont parfois renforcées dans les quartiers en renouvellement urbain. À cet égard, les interlocuteurs de la Cour ont souligné l’intérêt, dans le cadre de la politique de la ville, d’un accompagnement social adapté, permettant aux accédants de mieux préparer leur projet, d’anticiper les contraintes budgétaires affectant leur taux d’effort (notamment les charges de copropriété et d’énergie) et de bénéficier d’un suivi dans le temps. 94 Créée par la loi du 13 juillet 2006 portant engagement national pour le logement.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 En ce qui concerne le PTZ, un mécanisme de bonification a été mis en place dans les ZUS en 200095, en portant de 20 % à 30 % la part d’un bien finançable par ce type de prêt. Cette disposition n’a pas eu le succès escompté : restée méconnue des établissements bancaires et des opérateurs immobiliers, elle a été supprimée en 2010. Le ministère du logement explique l’échec de ce dispositif par les difficultés techniques de sa mise en œuvre par les établissements de crédit.
 
@@ -1739,7 +1709,6 @@ Les acteurs locaux interviennent dans le domaine de l’accession à la proprié
 Pour que les aides de l’État à l’accession à la propriété puissent tenir compte des aides locales également destinées aux primo-accédants, une condition préalable est que celles-ci soient mieux identifiées et suivies par les services déconcentrés de l’État. Ce n’est en effet qu’à cette condition qu’une bonne articulation des dispositifs nationaux et des dispositifs locaux, qui s’impose dans un souci commun d’efficience des dépenses publiques, peut être envisagée.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### 1 - Des administrations déconcentrées insuffisamment impliquées
 
@@ -1782,7 +1751,6 @@ Des initiatives récentes du ministère du logement montrent que ce dernier a d�
 - favoriser le passage de l’objectif à la réalisation concrète de logements par la dynamisation des filières territoriales de production et par la réduction des délais de construction ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### 2 - Rapprocher l’aide à l’accession des politiques locales de l’habitat
 
@@ -1829,7 +1797,6 @@ Par ailleurs, il est nécessaire de mieux prendre en compte l’intervention cro
 L’État doit tenir compte de ces interventions locales, qu’il doit identifier et connaître et avec lesquelles il doit coordonner son action. À condition que les services déconcentrés du ministère du logement retrouvent un niveau d’expertise suffisant, l’État peut non seulement jouer localement un rôle d’animation et de coordination mais aussi intégrer dans son dispositif d’aides un volet local. Ce dernier pourrait être mis en œuvre à l’aide d’enveloppes budgétaires déconcentrées. Ces dépenses supplémentaires devraient être gagées par les économies de dépenses fiscales issues du recentrage du PTZ.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Dans ces conditions, la Cour formule les recommandations suivantes :
 
@@ -1862,7 +1829,6 @@ Il paraît en effet nécessaire d’aboutir à l’échéance du PTZ+ actuel, c�
 [^98]: 98 Le montant plafond de la dépense générationnelle du PTZ+ est passé de 820 M€ en LFI 2014 à 2,1 Md€ en LFI 2016.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Cette démarche devrait passer par des orientations qui sont les conditions de réussite d’un nouveau système d’aides à l’accession : définir des objectifs globaux précis, resserrer les critères de ressources, définir un ciblage zonal privilégié (actions dans les QPV, opérations ANAH, etc.), élaborer des barèmes cohérents ou communs entre les instruments, maximiser l’effet déclencheur, minimiser l’effet inflationniste, simplifier le nombre d’instruments99, stabiliser leur définition, et établir une cohérence avec l’aide à la personne.
 
@@ -1888,7 +1854,6 @@ Cette réforme ne produirait cependant pleinement ses effets que si ces disposit
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : échange de courriers entre le président de l’Assemblée nationale et le Premier président
 
@@ -1911,7 +1876,6 @@ ADIL : Agence départementale pour l’information sur le logement AFL : Associa
 IAURIF : Institut d’aménagement et d’urbanisme de la région Île-de-France NPNRU : nouveau programme national de rénovation urbaine OIN : opération d’intérêt national OPAH : opération programmée d’amélioration de l’habitat OPAH-RU : opération programmée d’amélioration de l’habitat -rénovation urbaine ORF : observatoire régional du foncier PAP : prêt d’accession à la propriété PAS : prêt à l’accession sociale PC : prêt conventionné PLH : programme local de l’habitat PLU : plan local d’urbanisme
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 PLUi : plan local d’urbanisme intercommunal PNRQAD : programme national de requalification des quartiers anciens dégradés PSLA : prêt social location- accession PTZ : prêt à taux zéro PTZ : prêt à taux zéro PTZ+ : prêt à taux zéro renforcé, créé en 2011 QPV : quartier de la politique de la ville SCOT : schéma de cohérence territoriale SDRIF : schéma directeur de la région Île-de-France SGFGAS : société de gestion des financements et de la garantie de l’accession sociale à la propriété SGP : Société du Grand Paris SRU : loi relative à la solidarité et au renouvellement urbain STIF : Syndicat des transports d’Île-de-France USH : Union sociale pour l’habitat
 
@@ -1970,7 +1934,6 @@ Mme Blanche Guillemot, directrice générale ;
 Mme Florence Thibault, directrice adjointe direction des statistiques, des études et de la recherche ; Mme Adelaïde Favrat, Responsable du pôle Analyses et prévisions ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Médiation à la construction de logement en IDF M. Jean Rebuffel, médiateur ;
 
@@ -2009,7 +1972,6 @@ Mme Audrey Linkenheld, députée, adjointe au logement mairie de Lille ;
 DREAL des Hauts-de-France M. Vincent Motyka, DREAL ; M. Yann Gourio, DREAL-adjoint ; Mme. Marie-Claude Juvigny ; Mme Corinne Biver ; Mme Elodie Patte-Gondran ; Table ronde collectivités Mme Caroline Lucats, Directrice du logement, mairie de Lille ; Mme Claire Bruhat, Directrice du logement, Métropole Européenne de Lille ; M.Frédéric Roussel, notaire ; M.Vincent Bougamont, Directeur de La Fabrique des Quartiers ; Mme Milouda Ada, adjointe au maire de Roubaix ; M.Bernard Haesebroeck, vice-président au logement, Métropole Européenne de Lille ; Angers : Mme Isabelle Schaller, directrice départementale adjointe des Territoires ; M. Jean-Luc Malgat, responsable du service construction habitat ville ; Mme Olivia Breheret- DREAL ; M. Hugues Mineau, DDT49 ; Mmes Audrey Sachot et Madlyne Corbin- Angers Loire Métropole ; Mme Géraldine Guyon, responsable du service habitat urbanisme- Département ; M. Jack Dupré, Président de l’ADIL 49 ; M. Vernier Esnault, Vice-président de la FNAIM et vice-président de l’ADIL ; M. Lefebure, Directeur de la coopérative des castors angevins ; M . Gravouil, Président directeur général d’Anjou Atlantique ; M. Rome, Directeur du développement d’Angers Loire Habitat ; M. Pocholle, Président de l’union des maisons françaises des Pays de Loire ; M. Body, responsable des engagements au Crédit Mutuel de l’Anjou ; Rennes Mme Sophie Poumayou, Directrice de l’ADIL 35 ; Mme Christel Loviny, Administratrice ADIL, Crédit Agricole ; M. Henri Noël Ruiz, Directeur de l’AUDIAR (agence d’urbanisme) ; M. Jean Marie Cano, AUDIAR ; M. F. Hichour, Secrétaire du directeur de l’AUDIAR ; M. Honoré Puil, Vice-Président en charge de l’Habitat à Rennes Métropole ; Mme Nathalie Demeslay, Responsable du service Habitat de Rennes Métropole ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Mme Chrystel Drouillet, secrétaire de M. Puil et de Mme Demeslay ; M. Pierrick Domain, Directeur de la DDTM 35 ; M. Lionel Bras, Responsable du service Habitat et Urbanisme DDTM 35 ; M.Marc Navez, Directeur de la DREAL ; M. Pascal Leveau, Responsable de la division Logement ; Mme Carole Contamine, Directrice de l’EPF Foncier de Bretagne ; M. Patrice Faure, Secrétaire général de la préfecture 35 ; M. Olivier Bernicot, Chargé de mission SGAR ; M. Yann Godet, responsable habitat et développement sociétal, Communauté de communes Côte d’Émeraude.
 
@@ -2044,7 +2006,6 @@ Alors que les travaux menés sur des données macroéconomiques mettent en évid
 En revanche, il a été montré que le statut de propriétaire était source d’externalités positives. Les enfants de parents propriétaires auraient une probabilité plus faible d’être déscolarisés, auraient de meilleurs résultats scolaires et une probabilité plus élevée d’être diplômés. Le statut de propriétaire serait également associé à un meilleur état de santé que celui de locataire, bien que ces effets soient d’une ampleur quantitativement faible.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Résultats des évaluations menées sur les dispositifs d’aide à l’accession
 
@@ -2089,7 +2050,6 @@ Bien que l’effet négatif du statut de propriétaire sur le marché du travail
 Les aides à l’accession contribuent à soutenir les ménages dans la constitution d’un patrimoine immobilier peu liquide. Le développement du marché du viager ou du prêt hypothécaire pourrait permettre un accroissement des revenus ou des capacités d’emprunt des ménages propriétaires.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : description détaillée des aides étudiées
 
@@ -2172,7 +2132,6 @@ Le profil de remboursement du PTZ accordé à l’accédant dépend de ses reven
 L’accédant rembourse son PTZ sur une durée comprise entre 12 et 25 ans. Plus ses revenus sont modestes, plus ses conditions de remboursement sont avantageuses (durée plus longue et différé de remboursement).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 - Prêt principal et apport personnel :
 
@@ -2247,7 +2206,6 @@ L’accédant bénéficie en outre des avantages fiscaux auxquels avait droit l�
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ##### Annexe n° 6 : les aides à l’accession des collectivités territoriales
 
@@ -2280,7 +2238,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Des aides à l’accession intégrées dans les programmations locales
 
@@ -2329,7 +2286,6 @@ La loi ALUR vise à sécuriser l’investissement public en faveur de l’access
 [^102]: 102 Les dispositifs popularisés sous les noms de « maison à 100 000 € » (en 2005) et de « maison à 15 € par jour » (après 2007) sont en partie une préfiguration ou une variante du Pass-foncier. Destinée à permettre à une population aux revenus modestes, surtout composée de locataires de logement sociaux, d'accéder à la propriété, la « maison à 100 000 € » était dotée d’une charte qui prévoyait trois types de montages possibles. La troisième voie consistait à utiliser le Pass-foncier. La DHUP a indiqué qu’elle n’a « pas de réelle connaissance de ces expérimentations aujourd'hui achevées ». La « maison à 100 000 € » a concerné très peu de communes en Île-de-France, essentiellement en Seine-et-Marne (Montereau) et en Seine-Saint-Denis (Epinay-sur-Seine).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Le recours à l’urbanisme négocié
 
@@ -2386,7 +2342,6 @@ Dans ces conditions, il est permis de s'interroger sur l’intérêt d’une nou
 [^103]: 103 Le montant moyen d’un PTZ accordé en Île-de-France en 2014 était de 60 728 € pour un prix moyen d’achat de 236 897 €.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Une accession qui s’oriente davantage vers le collectif
 
@@ -2427,7 +2382,6 @@ La loi du 3 juin 2010 relative au grand Paris, reprise par le SDRIF, prévoit ex
 Enfin, la loi MAPTAM de 2014 a créé la Métropole du Grand Paris (MGP), EPCI à fiscalité propre et à statut particulier, qui couvre depuis le 1er janvier 2016 Paris et les départements de petite couronne ainsi que sept communes de grande couronne. La loi NOTRe a complété ce dispositif avec 11 établissements publics territoriaux (EPT), qui prennent le relais des anciennes intercommunalités et intègrent les communes isolées, sur le périmètre de la Métropole. La répartition des compétences entre les communes, la Métropole et les établissements publics territoriaux, particulièrement complexe, sera finalisée d’ici fin 2017.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ##### Annexe n° 8 : l’aide allemande au développement urbain
 

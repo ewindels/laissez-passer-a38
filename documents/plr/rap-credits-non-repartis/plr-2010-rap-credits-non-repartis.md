@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -68,7 +67,6 @@ Une dotation pour mesures générales en matière de rémunérations dont la ré
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Mission Provisions 7 -->
 
 ### MISSION
 
@@ -77,7 +75,6 @@ Une dotation pour mesures générales en matière de rémunérations dont la ré
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Provisions Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -106,7 +103,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 551
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 Provision relative aux rémunérations publiques Programme n° 551 11 -->
 
 ### PROGRAMME 551
 
@@ -121,7 +117,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -154,7 +149,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 Provision relative aux rémunérations publiques CRÉDITS DU PROGRAMME Programme n° 551 13 -->
 
 <!-- tableau id=p013-t236 pages=13 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -172,7 +166,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) y.c. FDC et ADP
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -209,7 +202,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 551 Provision relative aux rémunérations publiques 15 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -223,7 +215,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -232,7 +223,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 ACTION n° 01 : Provision relative aux rémunérations publiques
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 551 Provision relative aux rémunérations publiques 17 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -260,7 +250,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 # PROGRAMME 552
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Dépenses accidentelles et imprévisibles Programme n° 552 19 -->
 
 ### PROGRAMME 552
 
@@ -275,7 +264,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -308,7 +296,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 552 Dépenses accidentelles et imprévisibles 21 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -337,7 +324,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p022-t236 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -357,7 +343,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 (*) y.c. FDC et ADP
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 552 Dépenses accidentelles et imprévisibles 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -405,7 +390,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Dépenses accidentelles et imprévisibles Programme n° 552 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -419,7 +403,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 552 Dépenses accidentelles et imprévisibles 25 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -428,7 +411,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 ACTION n° 01 : Dépenses accidentelles et imprévisibles
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Dépenses accidentelles et imprévisibles Programme n° 552 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -460,7 +442,6 @@ Les besoins constatés sur cette dotation au titre de l’année 2010 se sont é
 -le décret n° 2010-452 du 3 mai 2010 a ouvert 3,0 millions € (en autorisations d’engagement et crédits de paiement) sur le programme « Action de la France en Europe et dans le monde » de la mission « Action extérieure de l’État » au titre du financement des travaux d’urgence et de l’installation de bâtiments provisoires nécessités par les dommages causés par le tremblement de terre aux bâtiments occupés par les autorités françaises en Haïti ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 552 Dépenses accidentelles et imprévisibles 27 -->
 
 -1,8 million € (en autorisations d’engagement et crédits de paiement) ont été ouverts au profit de l’action « Coordination de la sécurité et de la défense » du programme « Coordination du travail gouvernemental » de la mission « Direction de l’action du gouvernement » par décret du 18 octobre 2010 ;
 

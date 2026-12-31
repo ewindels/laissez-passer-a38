@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -97,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Tableau des acquisitions de biens immobiliers par l’État en 2013 Tableau de suivi des prises à bail en 2013
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l’État
 
@@ -106,7 +104,6 @@ Tableau des acquisitions de biens immobiliers par l’État en 2013 Tableau de s
 ### GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -119,17 +116,14 @@ La mission « Gestion du patrimoine immobilier de l’État » est constituée p
 - La modernisation de la politique immobilière de l’État. Le ministre chargé du domaine a présenté devant le conseil de l’immobilier de l’État le 15 mai 2013 les nouvelles orientations stratégiques de la politique immobilière de l’État. En réponse au rapport du conseil immobilier de l’État (CIE), organe consultatif regroupant parlementaires et personnalités qualifiées du secteur de l’immobilier, et intitulé « moderniser la politique immobilière de l’État », le ministre chargé du domaine a décidé d’ouvrir une nouvelle phase de la politique immobilière de l’État.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 9 -->
 
 En premier lieu, les principes de meilleure connaissance, de meilleure gestion et d’optimisation du patrimoine immobilier doivent concerner toutes les administrations publiques. Au service de cet objectif, l’année 2013 a comporté pour la première fois la présentation d’un document de politique transversale consacré à l’immobilier de l’État annexé au projet de loi de finances de l’année. Ce DPT « immobilier » a permis de présenter au Parlement une vision consolidée des coûts de l’immobilier, en fonctionnement et en investissement, sur un périmètre comprenant l’État et ses opérateurs. Ce DPT comporte en outre un tableau de bord de la politique immobilière de l’État. Le DPT vise ainsi à contribuer à améliorer la connaissance de la dépense immobilière, sa répartition entre les ministères occupants et l’État propriétaire et à piloter la mise en œuvre de la politique immobilière de l’État et à évaluer ses résultats. Le DPT immobilier constitue ainsi une première approche de l’évaluation des dépenses immobilières. Afin d’intégrer à l’objectif de rationalisation de l’immobilier public, au-delà du seul patrimoine immobilier de l’État, le parc des opérateurs et de l’ensemble des administrations, une mutualisation accrue des outils et des bonnes pratiques est indispensable. L’année 2013 a ainsi été caractérisée par une étape constituée par le renforcement de la mutualisation des financements immobiliers, avec la prise en charge (à compter du 1er janvier 2013) du financement des investissements des cités administratives sur l’enveloppe mutualisée du compte d’affectation spéciale « gestion du patrimoine immobilier de l’État ». Parallèlement, le périmètre de la régionalisation du programme 309 « entretien des bâtiments de l’État », qui constitue le second vecteur budgétaire dont le service France Domaine est responsable de programme, a été élargi en 2013 aux administrations des ministères économique et financier (DGFiP et DGDDI) et aux services du ministère de la justice. Ainsi que l’a indiqué le ministre chargé du domaine lors de son intervention le 15 mai 2013 devant le CIE, ces nouvelles orientations doivent s’appuyer sur le renforcement de la professionnalisation de la fonction immobilière : la qualité des évaluations et des cessions, le pilotage de la programmation, l’analyse économique des projets doivent ainsi l’objet d’actions spécifiques, grâce notamment au déploiement d’outils informatiques adaptés. S’agissant de la professionnalisation des procédures de cessions immobilières, l’État a poursuivi en 2013 la mise en œuvre des actions engagées pour mieux valoriser son patrimoine, tout en renforçant ses obligations en matière de transparence pour permettre aux fonctionnaires, aux collectivités locales et aux acteurs du marché, de disposer de la visibilité qu’exige la politique immobilière. Cette transparence est notamment assurée par un accès ouvert à tous de l’intégralité des opérations de cession présentées sur le site internet « http://www.economie.gouv.fr/cessions », qui a fait l’objet d’une refonte intégrale en 2013. Elle s’accompagne du déploiement (effectif depuis le 1er février 2012) et de l’enrichissement (qui s’est poursuivi en 2013) du nouvel outil (« outil de suivi des cessions »), dont l’objectif est de dématérialiser les procédures et d’améliorer la qualité des évaluations de recettes issues de produits de cessions. Parmi les objectifs annoncés devant le CIE le 15 mai 2013, l’ensemble des moyens consacrés à l’immobilier public doit être mieux identifié et recensé, pour permettre une mutualisation renforcée des compétences, gage de plus grande efficacité. La réforme pourra ainsi passer par un renforcement de l’échelon régional, mieux adapté à l’identification d’opportunités de rationalisation des implantations immobilières, dans le cadre de l’élaboration de schémas directeurs immobiliers régionaux (SDIR). Plus généralement, l’ensemble de ces mesures devra permettre de transformer la politique immobilière, jusqu’ici conçue comme une simple « fonction support » de l’action publique, en un véritable vecteur de politiques publiques et, en premier lieu, de la mobilisation du foncier public en faveur du logement. La réforme de la politique immobilière s’inscrit ainsi dans la démarche de modernisation de l’action publique. Dans le cadre de ces nouvelles orientations, le comité interministériel de modernisation de l’action publique (CIMAP) du 18 décembre 2013 a décidé de poursuivre la rationalisation de la politique immobilière. Le Gouvernement a décidé de renforcer la mutualisation des moyens et des ressources, de professionnaliser l’action de l’État propriétaire et d’étendre son périmètre. La politique immobilière doit aussi mieux prendre en compte l'accessibilité des bâtiments et leur performance énergétique, et contribuer à la mobilisation en faveur de la construction de logements. Dans ce cadre, et sur la base d’un travail de documentation approfondi réalisé au cours de l’année 2013 par le service France Domaine et qui doit être partagé avec l’ensemble des ministères, quatre régions expérimenteront en 2014 l’élaboration de schémas directeurs immobiliers régionaux, conçus sous l’égide du préfet de région. Ces schémas directeurs reposeront sur une analyse économique approfondie et comporteront des volets relatifs à l’accessibilité et à la performance énergétique. Ils intégreront l’ensemble des administrations déconcentrées et associeront les opérateurs de l’État, afin d’identifier toutes les possibilités de rationalisation et de mutualisation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 S’agissant des opérateurs de l’État, le suivi de la mise en œuvre de leurs schémas pluriannuels de stratégie immobilière (SPSI) est décliné dans le cadre de la procédure budgétaire applicable aux opérateurs. La circulaire du 5 août 2013 (relative au cadre budgétaire et comptable des opérateurs de l’État et des établissements publics nationaux) prévoit ainsi la présentation, lors de l’adoption du budget initial ou du vote du compte financier, d’une « annexe immobilière » présentant le suivi de la stratégie immobilière, de la mise en œuvre du SPSI et des économies liées. Parallèlement, le CIMAP du 18 décembre 2013 a décidé la mise en œuvre d’un suivi approfondi d’un panel d’opérateurs présentant un fort enjeu sur le plan immobilier. Le service France Domaine sera doté des outils informatiques métiers nécessaires à une meilleure connaissance du parc et à la professionnalisation de son action. Le système d’information immobilier de l’État doit être complété de fonctions visant à aider l’État propriétaire à élaborer sa stratégie. Des fonctionnalités nouvelles ou des études détaillées seront ainsi mises en œuvre, en partenariat avec l’agence pour l’informatique financière de l’État (AIFE), pour compléter ou enrichir le système d’information de l’immobilier de l’État. Ce travail commun et partagé avec l’AIFE a ainsi permis d’élaborer une stratégie consistant à ouvrir immédiatement un infocentre interministériel, dont une première version est opérationnelle depuis l’été 2013. Enfin, la gouvernance de la politique immobilière sera réformée en vue de la simplifier, d’en renforcer la dimension stratégique, et de conforter le rôle de l’État propriétaire. Cette gouvernance sera, par ailleurs, articulée à la procédure budgétaire de manière plus étroite qu’aujourd’hui.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 ÉQUILIBRE DU COMPTE ET RECETTES Mission Gestion du patrimoine immobilier de l’État 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -149,7 +143,6 @@ S’agissant des opérateurs de l’État, le suivi de la mise en œuvre de leur
 (+ : excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -171,7 +164,6 @@ Si cette majoration de recettes est neutralisée en raison de la spécificité d
 En 2013, près de 1 234 cessions ont été réalisées jusqu’à atteindre un montant de 40 M€ pour la cession dont le prix de vente est le plus élevé. Le prix de vente médian s’établit à 6 346 €. Le prix moyen de vente s’élève à 311 066 €. Quatre ministères dépassent 10 % du montant total des cessions réalisées (Défense : 30 % ; Écologie : 15 % ; Affaires étrangères : 13 % ; Intérieur : 12 %). Avec les biens inscrits en Projet d’initiative locale (PIL) de la RéATE (12 % des encaissements), ce périmètre représente 74 % du produit de cessions encaissé.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -195,7 +187,6 @@ En 2013, près de 1 234 cessions ont été réalisées jusqu’à atteindre un m
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -209,7 +200,6 @@ En 2013, près de 1 234 cessions ont été réalisées jusqu’à atteindre un m
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Gestion du patrimoine immobilier de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -226,7 +216,6 @@ En 2013, près de 1 234 cessions ont été réalisées jusqu’à atteindre un m
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contribution au désendettement de l’État
 
@@ -244,7 +233,6 @@ En 2013, près de 1 234 cessions ont été réalisées jusqu’à atteindre un m
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -279,7 +267,6 @@ Au titre de l’exercice 2013, la contribution de la politique immobilière au d
 ### INDICATEUR 1.2 Mesure de l’écart type des prix réalisés à la vente et évaluations domaniales
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 721 Contribution au désendettement de l’État 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -330,12 +317,10 @@ L’analyse de cet indicateur permet de compléter celle du premier indicateur d
 En ce qui concerne l’indicateur 1.1, sur l’ensemble des cessions de l’année 2013, 778 opérations entrent dans le périmètre de calcul de cet indicateur. Il est constaté un faible écart de moins de 1 % de la somme des prix de vente entre la somme des prix de vente et la somme des évaluations domaniales. Ce résultat atteint parfaitement la cible assignée au titre de l'année 2013, et conserve le bon niveau atteint lors de l'exercice précédent. Ces bons résultats s’expliquent par les efforts constants réalisés par les services de France Domaine pour améliorer la qualité de leurs évaluations. France Domaine poursuit l’amélioration et la fiabilisation des évaluations domaniales grâce au développement des formations lors des prises de postes des évaluateurs.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Il apparaît que le prix de vente de 51 % des cessions réalisées en 2013 est égal à l’évaluation domaniale, 29 % des cessions ont été réalisées à un prix de vente supérieur à l’évaluation domaniale tandis que 20 % l’ont été à un prix de vente inférieur. L’écart négatif par rapport à la valeur domaniale peut s’expliquer par la présence de décote pour logements sociaux, de frais de dépollution ou de l’application d’une marge d’appréciation ne pouvant excéder 10 % de la valeur vénale. Il convient de noter que, à compter de 2014, seront exclues du périmètre les cessions auxquelles une décote est appliquée dans le cadre de la loi du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement. Inversement, le recours à la vente par appel d’offres aboutit fréquemment à un prix de vente supérieur à l’évaluation. De même, le caractère exceptionnel des biens mis en vente dans le cadre d’un appel d’offres explique certains cas de prix supérieur à l’évaluation, que l'opération soit réalisée à l'étranger ou en métropole. En ce qui concerne l’indicateur 1.2, le calcul de cet indicateur porte sur le même périmètre que celui de l’indicateur 1.1. Le résultat de l'année 2013 dépasse largement son objectif annuel et démontre une certaine homogénéité entre les évaluations et les prix de vente, malgré un ralentissement du marché immobilier notamment sur le marché du très haut de gamme parisien et le report de certaines procédures d'appel d'offres déclarées infructueuses en 2013. Ce résultat s'améliore par rapport à l'année 2012 grâce à la poursuite des efforts des services. Ces indicateurs permettent ainsi d'apprécier la qualité du travail des services locaux du domaine : fiabilité de l’appréciation, qualité des outils de mesures, et efforts pour apporter la meilleure prestation possible auprès des services demandeurs.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -370,7 +355,6 @@ Il apparaît que le prix de vente de 51 % des cessions réalisées en 2013 est �
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -397,7 +381,6 @@ Il apparaît que le prix de vente de 51 % des cessions réalisées en 2013 est �
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -414,7 +397,6 @@ Il apparaît que le prix de vente de 51 % des cessions réalisées en 2013 est �
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -435,7 +417,6 @@ Il apparaît que le prix de vente de 51 % des cessions réalisées en 2013 est �
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -456,7 +437,6 @@ Il apparaît que le prix de vente de 51 % des cessions réalisées en 2013 est �
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -573,14 +553,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^76]: 76 106 405 76 106 405 0
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 27 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La consommation intègre la contribution au désendettement du 4e trimestre 2012 et exclut celle du 4e trimestre 2013 qui sera versée au cours du premier trimestre 2014. Rapportée à l’année civile, la contribution au désendettement afférente aux encaissements de 2013 s’élève à 69,4 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -602,7 +580,6 @@ La consommation intègre la contribution au désendettement du 4e trimestre 2012
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Contribution aux dépenses immobilières
 
@@ -620,7 +597,6 @@ La consommation intègre la contribution au désendettement du 4e trimestre 2012
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -651,7 +627,6 @@ Le rôle du service France Domaine est prépondérant dans la mise en œuvre et 
 ### INDICATEUR 1.2 Rendement d’occupation des surfaces : nombre de m2 de SUN par poste de travail
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 Contribution aux dépenses immobilières 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -704,7 +679,6 @@ Chaque année, les fiches SPSI permettent d’obtenir la moyenne des nombres de 
 En ce qui concerne l’indicateur 1.1, l’analyse porte sur 720 cessions réalisées en 2013 présentant une date de décision d’inutilité postérieure à 2009. En effet, ce point de départ au 1er janvier 2010 permet d’asseoir le résultat de l’indicateur sur un périmètre homogène correspondant à une première étape d’apprentissage de la politique immobilière de l’État par les services locaux du domaine, et à sa cohérence avec le déploiement à partir du 1er janvier 2012 de l’Outil de Suivi des Cessions (OSC). Les résultats sont fiabilisés grâce à l’utilisation de ce logiciel dont les données saisies sont vérifiables et contrôlées. La qualité des données est donc accrue et l’analyse des écarts entre la cible et les résultats repose sur un outil unique et fiable.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Par ailleurs, et comme pour l’année 2012, il convient de préciser le biais existant dans la conception du calcul de l’indicateur, qui s’appuie sur la décision d’inutilité comme point de départ de la durée de vente. L’inscription d’une date d’inutilité ne correspond pas toujours au point de départ effectif de la procédure de vente. En effet, si la donnée relative à la date de signature de l’acte de vente est certaine, la date de décision d’inutilité peut être considérée comme un élément biaisant, en partie, le calcul de l’indicateur. Il apparaît que certains biens cédés en 2013 ont été déclarés inutiles bien avant que ne soit entamée la procédure de cession. Un « tour de table » conduit à rallonger les délais entre la décision d’inutilité et le lancement de la procédure de cession, en raison de la nécessité de s’assurer que le bien, remis aux services locaux du domaine, ne peut pas être réutilisé par un autre service administratif. Ce « tour de table », réalisé à l’initiative du préfet, représentant local de l’État propriétaire, s’inscrit dans la mise en œuvre d’une forme de « bourse des immeubles vacants » qui doit être préalablement purgée avant d’engager la procédure de vente. La durée moyenne de vente en 2013 s’élève à 16,6 mois. Ce résultat est donc en recul de 2 mois par rapport à la prévision actualisée de 2013 s’élevant à 14 mois, mais il reflète globalement la tendance à la dégradation que France Domaine avait anticipée. Pour corroborer cette analyse, le résultat 2013 est en recul de 17 % par rapport au résultat 2012 qui atteignait une durée de 14,1 mois. Outre le biais du mode de calcul précité, cette détérioration peut s’expliquer par des facteurs exogènes. Ainsi, ce résultat reflète la conjoncture du marché de l'immobilier sur l’année 2013, et plus généralement de l'environnement économique dans lequel se met en œuvre la politique de cessions immobilières de l'État. L'ensemble des indicateurs du marché sont plutôt mal orientés entre l'offre et la demande. Sur le marché du très haut de gamme parisien, qui représente un segment important pour les ventes immobilières de l'État, les prix évoluent à la baisse. Un certain nombre de procédures d'appels d'offres ont ainsi été déclarées infructueuses et sont reportées en 2014. Par ailleurs, les biens restent plus longtemps en vente dans l’attente d’acheteurs lorsque la conjoncture est peu porteuse. En outre, le stock des biens facilement cessibles diminue au fil des années, ce qui freine parallèlement la progression du résultat de l’indicateur. Les ventes les plus complexes restent donc dans le périmètre des services locaux plus longtemps. Ainsi en 2013, 284 cessions sont réputées difficiles ou très difficiles. Cette forte proportion de cessions complexes (40 %) explique que les délais s’allongent et que les ventes mettent plus de temps pour aboutir. Toutefois, il convient de nuancer la portée de ce résultat. Le constat de l’allongement de la durée de vente ne remet pas en cause la qualité de l’action des services. Bien au contraire, les services locaux des domaines ont œuvré au mieux pour accélérer et faire aboutir autant que possible les ventes en cours. Sans leur implication et leur motivation effectives malgré un contexte immobilier difficile, le résultat aurait pu être beaucoup plus dégradé. L’efficacité de leur action se vérifie ainsi dans les cessions qualifiées de faciles, soit la moitié du périmètre des cessions 2013. Pour cette catégorie de cessions, la moyenne de durée de vente s’élève à 14,5 mois, soit un délai conforme au résultat de 2012. En ce qui concerne l’indicateur 1.2, la base de données est constituée de 12 781 fiches d’informations collectées et exploitables. En effet, des fiches d’information ont été établies dans le cadre de la réalisation du volet diagnostic des schémas pluriannuels de stratégie immobilière (SPSI) de l’année 2013. Ces 12 781 fiches représentent 64 % des réponses apportées mais pas forcément exploitables, et 42 % du périmètre initial des fiches à collecter. Cette base de données est enrichie par rapport à 2012 car elle comporte 10 % d’informations supplémentaires. En termes de complétude des données, il est à noter que sur cette volumétrie de fiches :
 
@@ -715,12 +689,10 @@ Par ailleurs, et comme pour l’année 2012, il convient de préciser le biais e
 Sur la base des 7 245 fiches d’informations complètes, le résultat en 2013 s’élève à 14,36 m² par poste de travail. Ce ratio est donc meilleur que celui prévu pour l’année 2013 à 15,75 m² par poste. Ce rendement d’occupation s’améliore également par rapport à l’année 2012 (15,98 m²). Ces bons résultats démontrent les efforts soutenus et continus sur plusieurs années que mènent les gestionnaires afin de tendre vers la rationalisation immobilière et l’optimisation des conditions d’occupation prônées par les circulaires du Premier Ministre du 16 janvier 2009. Ces orientations générales du gouvernement, mises en œuvre par le service France Domaine, visent une stratégie immobilière axée sur « moins de surfaces du fait notamment de la réduction des effectifs publics, mieux entretenues, moins chères et plus fonctionnelles ».
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 Contribution aux dépenses immobilières 33 -->
 
 Il convient de noter qu’une nouvelle campagne générale de fiabilisation des données immobilières relatives au parc de bâtiments à majorité relative de bureaux a été réalisée en 2013. Cette campagne fiabilise donc les informations par rapport à l’année 2012 lors de laquelle l’actualisation des données des fiches SPSI avait été faible. Cette démarche entreprise début 2013 avait pour but de fiabiliser le parc de bureau dans le logiciel « Chorus Re-Fx », à la fois en termes de périmètre et de données. Il s’agit d’une exigence forte à laquelle le service France Domaine, avec le concours de son réseau (responsables de la politique immobilière de l’État) et des services utilisateurs, s’attache en priorité dans le cadre de la mise à jour du système d’information immobilier de l’État et de l’actualisation du tableau de bord de l’immobilier de l’État. Désormais, l’exercice étant "finalisé", les travaux de fiabilisation et de maintenance à jour du référentiel Chorus Re-Fx sont effectués au niveau local par les garants. Pour 2014, les informations seront disponibles directement dans le référentiel immobilier Chorus Re-Fx. Par ailleurs, il faut compléter la lecture du résultat de cet indicateur avec le Document de Politique Transversale (DPT) 2014 dédié à l'immobilier de l'État qui détaille pour chaque ministère et pour chaque opérateur les surfaces utilisées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -755,7 +727,6 @@ Il convient de noter qu’une nouvelle campagne générale de fiabilisation des 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 35 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -782,7 +753,6 @@ Il convient de noter qu’une nouvelle campagne générale de fiabilisation des 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p036-t236 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -821,7 +791,6 @@ Il convient de noter qu’une nouvelle campagne générale de fiabilisation des 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -866,7 +835,6 @@ Il convient de noter qu’une nouvelle campagne générale de fiabilisation des 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p038-t176 pages=38 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -877,7 +845,6 @@ Il convient de noter qu’une nouvelle campagne générale de fiabilisation des 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -926,7 +893,6 @@ Il convient de noter qu’une nouvelle campagne générale de fiabilisation des 
 Le montant des crédits mis à disposition des BOP en 2013 ou reportés de 2012 sur 2013 (les AE-ANE) s’est élevé à 738 916 989 € en AE et à 599 711 200 € en CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les crédits consommés susvisés représentent 64 % des AE à disposition des responsables de BOP et 82 % des CP.
 
@@ -973,7 +939,6 @@ La part des dépenses de fonctionnement est surestimée et s’explique par les 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 41 -->
 
 <!-- tableau id=p041-t143 pages=41 -->
 - **Titre** : 3. Répartition de la dépense par nature
@@ -994,7 +959,6 @@ La part des dépenses de fonctionnement est surestimée et s’explique par les 
 (*) Sur la base du reclassement des opérations immobilières du ministère de la Défense.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1115,7 +1079,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^140]: 140 422 503
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 43 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1147,7 +1110,6 @@ L’évaluation de la part des CP consommés en 2013 sur les engagements 2013 (P
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1198,7 +1160,6 @@ L’évaluation de la part des CP consommés en 2013 sur les engagements 2013 (P
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: ANNEXE -->
 
 # Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2013
 
@@ -1207,7 +1168,6 @@ L’évaluation de la part des CP consommés en 2013 sur les engagements 2013 (P
 ### SUIVI DES PRISES À BAIL ET DES ACQUISITIONS DE L’ÉTAT ET DES OPÉRATEURS DE L’ÉTAT AU COURS DE L’ANNÉE 2013
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2013 Annexe PLR 2013 -->
 
 L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint au projet de loi de règlement une annexe récapitulant les acquisitions immobilières de l’État et de ses opérateurs et leurs principaux baux réalisés au cours de l’année. Il s’agit de récapituler les acquisitions de plus de 0,5 million d’euros hors taxes et les prises à bail de l’État et de ses opérateurs dont le loyer est supérieur à un million d'euros hors taxes dans la région Ile-de-France et à 0,5 million d’euros hors taxes dans les autres régions. Pour la première fois, les données relatives à l’année 2013 ont été recueillies au moyen d’une requête dans CHORUS et non par enquête auprès de chaque service local du domaine. Les tableaux ci-après font apparaître que l'État et ses opérateurs ont acquis, en 2013, 10 biens d’une valeur supérieure à 500 000 €, soit un montant de 31,56 millions d’euros. L'État et ses opérateurs ont par ailleurs pris ou renouvelé le bail de 8 immeubles auprès de bailleurs privés, représentant un loyer global de 11,9 M€.
 
@@ -1220,7 +1180,6 @@ Le recensement des acquisitions et des prises à bail s’inscrit dans la strat�
 - enfin, le ministre chargé du Domaine s’est engagé devant le Parlement à plafonner le loyer économique annuel des baux nouveaux à Paris et des renouvellements à 400 € / m² hors taxe hors charges. Après avoir été étendue en 2011 à l’ensemble de la région Ile-de-France et aux villes les plus importantes de province, cette mesure, qui a recueilli l’avis du conseil de l’Immobilier de l'État, a été confirmée en juin 2012. Désormais, l'État écarte systématiquement de ses recherches les immeubles dont le loyer économique excède les plafonds fixés par secteur géographique. Cette norme claire constitue un levier puissant d’économies pour le budget de l'État.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2013 Annexe 47 -->
 
 ### TABLEAU DES ACQUISITIONS DE BIENS IMMOBILIERS PAR L’ÉTAT EN 2013
 
@@ -1240,7 +1199,6 @@ Le recensement des acquisitions et des prises à bail s’inscrit dans la strat�
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2013 Annexe PLR 2013 -->
 
 ### TABLEAU DE SUIVI DES PRISES À BAIL EN 2013
 

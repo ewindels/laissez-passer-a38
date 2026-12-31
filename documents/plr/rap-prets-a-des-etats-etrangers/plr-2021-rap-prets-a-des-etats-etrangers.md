@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -118,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts à des États étrangers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers PLR 2021 -->
 
 Mission Présentation du compte
 
@@ -161,7 +159,6 @@ La quatrième section est :
 Nature des crédits inscrits : les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Prêts à des États étrangers 9 -->
 
 Équilibre du compte et recettes Mission
 
@@ -212,7 +209,6 @@ L’opération de refinancement de la dette du Soudan prévue au dernier trimest
 L'écart entre le solde prévu et le solde réalisé provient de décaissements de l'Agence française de développement (AFD) plus faibles que prévus, en raison principalement de l’impact de la crise sur le déroulement des projets de l’AFD (projets d’infrastructure par exemple).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers PLR 2021 -->
 
 Mission Équilibre du compte et recettes
 
@@ -221,7 +217,6 @@ Mission Équilibre du compte et recettes
 L’écart entre le solde prévu et le solde réalisé provient de la révision à la baisse des recettes d’intérêt, qui ont été nulles en 2021 en raison du passage en négatif du taux d’intérêt applicable aux prêts à la Grèce (Euribor 3M + 0,5 %).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Prêts à des États étrangers 11 -->
 
 Équilibre du compte et recettes Mission
 
@@ -254,7 +249,6 @@ Les recettes sont constituées des remboursements en capital sur des accords ant
 Les recettes liées au remboursement anticipé de ressources à condition spéciale (RCS) présentent un écart de 33 M€ par rapport à la prévision (prévision à 953 M€ contre 920 M€ réalisés), cet écart correspond à la révision sur l’appel de CP pour 2021 (à 225 M€ contre une prévision à 258 M€) suite à l’ajustement des prévisions de décaissement sur les prêts adossés. Il convient en effet que les appels restent cohérents avec les versements effectifs sur les prêts adossés.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers PLR 2021 -->
 
 Mission Équilibre du compte et recettes
 
@@ -263,7 +257,6 @@ Mission Équilibre du compte et recettes
 L’écart constaté provient de la révision à la baisse des recettes d’intérêt, qui ont été nulles en 2021 en raison du passage en négatif du taux d’intérêt applicable aux prêts à la Grèce (Euribor 3M + 0,5 %). Les recettes perçues en 2021 correspondent au remboursement en capital en conformité avec l’échéancier complet de remboursement fourni par la Commission européenne.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Prêts à des États étrangers 13 -->
 
 Récapitulation des crédits et des emplois Mission
 
@@ -303,7 +296,6 @@ Avertissement La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts à des États étrangers PLR 2021 -->
 
 Mission Récapitulation des crédits et des emplois
 
@@ -329,7 +321,6 @@ Mission Récapitulation des crédits et des emplois
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Prêts à des États étrangers 15 -->
 
 Récapitulation des crédits et des emplois Mission
 
@@ -366,7 +357,6 @@ Récapitulation des crédits et des emplois Mission
 # PROGRAMME 851 : Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France PLR 2021 -->
 
 Programme n° 851 Bilan stratégique
 
@@ -399,7 +389,6 @@ Compte tenu de la multiplicité des secteurs d’intervention, de la grande vari
 ##### INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France 19 -->
 
 Objectifs et indicateurs de performance Programme n° 851
 
@@ -442,14 +431,12 @@ L’indicateur rend compte de la mobilisation effective des fonds correspondant 
 Différents facteurs exogènes, indépendants de l’activité du programme (diligence de l’administration étrangère, évolution de la conjoncture économique dans les pays concernés, forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.) conditionnent pour une large part la concrétisation de ces décisions, notamment en termes de délais. Ces circonstances expliquent également la variabilité annuelle du nombre de projets concernés. Le levier d’action du responsable de programme réside dans la sélection, l’instruction et le suivi des projets.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France PLR 2021 -->
 
 Programme n° 851 Objectifs et indicateurs de performance
 
 En 2021, la cible de l’indicateur est atteinte (75 %), en baisse par rapport à 2020. Huit protocoles, signés en 2019 dans six pays (Ukraine, Mali, Sénégal, Mongolie, Vietnam et Côte d'Ivoire), sont concernés par l’indicateur et six sur huit ont fait l’objet d’une imputation dans un délai de deux ans après la signature. Les deux autres protocoles (assistance à maîtrise d’ouvrage du projet de déploiement de la télévision numérique terrestre au Mali et projet d’études et travaux préparatoires au métro d’Abidjan) n’ont pas été imputés dans les temps en raison de l’allongement de la durée des négociations des contrats commerciaux.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France 21 -->
 
 Présentation des crédits et des dépenses fiscales Programme n° 851
 
@@ -486,7 +473,6 @@ Présentation des crédits et des dépenses fiscales Programme n° 851
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France PLR 2021 -->
 
 Programme n° 851 Présentation des crédits et des dépenses fiscales
 
@@ -528,7 +514,6 @@ Programme n° 851 Présentation des crédits et des dépenses fiscales
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France 23 -->
 
 Justification au premier euro Programme n° 851
 
@@ -563,7 +548,6 @@ Justification au premier euro Programme n° 851
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France PLR 2021 -->
 
 Programme n° 851 Justification au premier euro
 
@@ -599,7 +583,6 @@ Programme n° 851 Justification au premier euro
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France 25 -->
 
 Justification au premier euro Programme n° 851
 
@@ -616,7 +599,6 @@ Le volume des AE sur années antérieures non couvertes par des CP au 31 déce
 Par ailleurs, la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volant d’AE non couvertes par des CP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France PLR 2021 -->
 
 Programme n° 851 Justification au premier euro
 
@@ -654,7 +636,6 @@ La consommation de CP représente 205 M€. Les principaux décaissements ont c
 Les écarts constatés entre la prévision et l’exécution s’expliquent par le fait que la concrétisation des intentions de financement liées à des opérations dans les États étrangers dépend de multiples facteurs exogènes (calendrier et priorités politiques du pays bénéficiaire, durée de la négociation, procédures de désignation des prestataires conformément aux règles locales, déroulement du projet lui-même, changement de la situation politique du pays) qui se répercutent sur les calendriers d’engagement et/ou de tirages. Également, en 2020-2021, plusieurs projets ont été ralentis du fait de la crise sanitaire.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France 27 -->
 
 Justification au premier euro Programme n° 851
 
@@ -677,7 +658,6 @@ Enfin, en 2021, le CGEFi a livré à la DG Trésor quatre évaluations sur la pa
 # PROGRAMME 852 : Prêts à des États étrangers pour consolidation de dettes envers la France
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR 2021 -->
 
 Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -710,7 +690,6 @@ La détérioration de l’indicateur de performance du programme depuis quelques
 ##### INDICATEUR 1.1 : Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 31 -->
 
 Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -749,7 +728,6 @@ Plusieurs pays bénéficiaires de l’initiative PPTE apparaissent ainsi dans un
 Cette dégradation générale de la soutenabilité de la dette est en partie due à la crise sanitaire actuelle ainsi qu’à des évènements climatiques et sécuritaires, mais également à des dérapages budgétaires, à la variation des taux de change ou encore au recours à des financements externes auprès du secteur privé ou d’autres créanciers souverains non membres du Club de Paris, afin de financer le développement.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR 2021 -->
 
 Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -788,7 +766,6 @@ Programme n° 852 Présentation des crédits et des dépenses fiscales
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 33 -->
 
 Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -832,7 +809,6 @@ Présentation des crédits et des dépenses fiscales Programme n° 852
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR 2021 -->
 
 Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -869,7 +845,6 @@ Programme n° 852 Justification au premier euro
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 35 -->
 
 Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -907,7 +882,6 @@ Justification au premier euro Programme n° 852
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR 2021 -->
 
 Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -945,7 +919,6 @@ L'écart entre le montant des dépenses prévu en LFI et le solde exécuté prov
 # PROGRAMME 853 : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR 2021 -->
 
 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
@@ -974,7 +947,6 @@ Outre les programmes du présent compte de concours financiers (programmes 851, 
 Dans la mesure où le présent programme du compte spécial participe au financement d’instruments d’intervention similaires à ceux mis en place par l’AFD à partir du programme 110, voire dans certains cas cofinancés par le programme 110, ses performances ne peuvent être isolées. De ce fait, il a été décidé que les objectifs structurants définis dans le cadre du programme 110, ainsi que les indicateurs de performance correspondants, seraient communs aux deux programmes et intégrés en totalité dans les projets et rapports annuels de performances du programme 110.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 39 -->
 
 Prêts à l'Agence française de développement en vue de favoriser le
 
@@ -1015,7 +987,6 @@ Présentation des crédits et des dépenses fiscales Programme n° 853
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR 2021 -->
 
 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
@@ -1059,7 +1030,6 @@ Programme n° 853 Présentation des crédits et des dépenses fiscales
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 41 -->
 
 Prêts à l'Agence française de développement en vue de favoriser le
 
@@ -1098,7 +1068,6 @@ Justification au premier euro Programme n° 853
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR 2021 -->
 
 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
@@ -1136,7 +1105,6 @@ Programme n° 853 Justification au premier euro
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 43 -->
 
 Prêts à l'Agence française de développement en vue de favoriser le
 
@@ -1184,7 +1152,6 @@ Les crédits budgétaires du programme 853 sont eux-mêmes décaissés selon le 
 # PROGRAMME 854 : Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR 2021 -->
 
 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
@@ -1201,7 +1168,6 @@ Responsable du programme n° 854 : Prêts aux États membres de l'Union europé
 Ce programme, créé par la loi n° 2010-463 du 7 mai 2010 de finances rectificative (LFR) pour 2010, correspond à la quatrième section du compte de concours financiers « Prêts à des États étrangers ». L’objectif de ce programme consiste à assurer la stabilité financière de la zone euro grâce à des prêts bilatéraux consentis par la France à un autre État membre de la zone euro. Ce programme a été mis en place en mai 2010 pour accorder des prêts bilatéraux à la Grèce (16,8  Md€ d’AE votés en LFR pour 2010, dont 11,4 Md€ effectivement déboursés). Il ne devrait plus être sollicité à l’avenir, du fait de la mise en place du Fonds européen de stabilité financière (FESF) en mai 2010, puis du Mécanisme européen de stabilité (MES) en octobre 2012, chargés de mobiliser des ressources financières et de fournir, sous une stricte conditionnalité adaptée à l’instrument d’assistance financière choisi, un soutien à la stabilité de ses membres qui connaissent, ou risquent de connaître, de graves problèmes de financement, si cela est indispensable pour préserver la stabilité financière de la zone euro dans son ensemble ou de ses États membres. L’action du FESF et du MES s'est substituée aux prêts bilatéraux du programme. Le programme de prêts bilatéraux est donc interrompu depuis décembre 2011 et aucun nouveau décaissement de prêt n’a été effectué depuis 2012. Le remboursement en capital de la Grèce a débuté en 2020 et s’est poursuivi en 2021, pour un montant cumulé de 444,6 M€ sur l’année 2021. Un mouvement correspondant en recettes a donc été enregistré en 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 47 -->
 
 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
@@ -1238,7 +1204,6 @@ Présentation des crédits et des dépenses fiscales Programme n° 854
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR 2021 -->
 
 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
@@ -1263,7 +1228,6 @@ Programme n° 854 Présentation des crédits et des dépenses fiscales
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 49 -->
 
 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 

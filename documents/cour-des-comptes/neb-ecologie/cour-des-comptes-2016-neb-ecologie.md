@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Écologie, développement et mobilité durables
 
@@ -57,7 +56,6 @@ errata: []
 ###### 3,4 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 35
 
@@ -100,7 +98,6 @@ errata: []
 - Voies navigables de France (VNF)
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -113,7 +110,6 @@ En matière de programmation, les seules évolutions notables des hypothèses de
 En ce qui concerne la gestion infra-annuelle des crédits, les annulations ont représenté 2,9 % des AE et 3,1 % des CP du total des crédits ouverts. Tandis que le programme 345 – Service public de l’énergie a vu sa réserve initiale et le surgel de gestion totalement levés, la quasi-totalité de la réserve initiale a été annulée pour les autres programmes, ainsi qu’une partie de leurs surgels de gestion. Seuls deux programmes, le 203 – Infrastructures et services de transports et le 217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables ont bénéficié d’une levée partielle de la réserve de précaution1. Le programme 203, qui représente 53,1 % des AE et 54 % des CP des crédits ouverts hors titre 2 de la mission, porte à lui seul près de 60% des annulations.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 7 -->
 
 Enfin, les mouvements réglementaires ont été concentrés sur le titre 2 (transfert en provenance du programme 337).
 
@@ -134,7 +130,6 @@ Elles recouvrent néanmoins des postes très divers, dont les principaux sont : 
 [^1]: 1 Dans le premier cas, l’objet était de permettre la compensation de la réforme des péages pour les entreprises de fret ferroviaire et dans le second, de permettre des dépenses relatives à la COP 21 et à la COP 22.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### Les dépenses d’intervention
 
@@ -155,7 +150,6 @@ Les autres dépenses d’intervention présentent les caractéristiques suivante
 En légère baisse par rapport à 2015, les crédits d’investissement exécutés s’établissent en 2016 à 1,03 Md€ en AE et 1,04 Md€ en CP. Les crédits initiaux sont très largement abondés en gestion par les fonds de concours, notamment en provenance de l’AFITF. La quasi-intégralité de ces crédits (96,1 % en AE, 98,6% en CP) est portée par le programme 203 et concerne des immobilisations corporelles.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 9 -->
 
 Ces dépenses sont marquées par une prédominance des dépenses consacrées aux infrastructures routières ainsi que, dans une moindre mesure, par l’annuité 2016 des indemnités de sortie du contrat relatif à l’écotaxe poids lourds. La hausse des dépenses d’entretien routier constatée en 2015 s’amplifie en 2016 (+85,4 M€), tandis que les dépenses de développement routier diminuent en CP (tout en augmentant en AE sous l’effet des engagements des CPER 2015-2020).
 
@@ -172,7 +166,6 @@ Les dépenses des opérateurs sont quant à elles en légère hausse, due pour u
 S’agissant de l’AFITF, la Cour relève une fois de plus le caractère très incertain de la soutenabilité financière de l’établissement, compte-tenu des nombreux engagements et coups partis budgétaires qui pèseront lourdement sur la trajectoire financière de l’établissement et de l’État au cours des années à venir.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Les dépenses fiscales
 
@@ -189,7 +182,6 @@ La Cour ne peut que maintenir les observations formulées les années précéden
 [^2]: 2 La Cour a précisé la définition de l’efficience environnementale ainsi que les marges de progression en la matière dans une récente communication à la commission des finances du Sénat. Voir « L’efficience des dépenses fiscales relatives au développement durable », Communication à la commission des finances du Sénat, septembre 2016.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 11 -->
 
 Par ailleurs, les redéploiements de crédits du programme d’investissements d’avenir (PIA) vers des programmes extérieurs à la mission ont été opérés à l’issue d’interprétations accommodantes des principes budgétaires (conditions d’urgence de l’article 13 de la LOLF ; conditions de mise en œuvre des rétablissements de crédits de l’article 17-IV de la LOLF).
 
@@ -210,7 +202,6 @@ Le montant des charges à payer automatiques représente 131,81 M€ pour l’ex
 Les restes à payer sont en augmentation par rapport à 2015 (5,91 Md€, soit une hausse de 520 M€), et la soutenabilité de la mission Écologie, développement et mobilité durables demeure fragilisée par leur importance. Faute d’échéanciers de paiement formalisés (en dehors de crédits exécutés sur fonds de concours de l’AFITF, des paiements des loyers des contrats de partenariat public-privé et de quelques grands projets), leur évolution est insuffisamment maîtrisée.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le programme 203 – Infrastructures et services de transports, représente, en volume, l’essentiel des restes à payer (4,2 Md€), et sa soutenabilité n’est qu’apparente. Elle est obérée par ’l’importance des engagements pris par l’AFITF (dont l’autonomie à l’égard de l’État est relative) et par les engagements à venir (CPER 2015-2020, Lyon-Turin, Seine-Nord Europe, etc.). De plus, la souplesse de gestion que le programme se donne au détriment des concours au fret ferroviaire est de nature à affecter sa soutenabilité.
 
@@ -231,7 +222,6 @@ Mise en œuvre incomplète
 \2. Mettre en conformité avec les principes budgétaires actuellement détournés ou contournés les relations entre le programme 203 et l’AFITF, en rebudgétisant les fonds de concours revenant au budget général.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 13 -->
 
 Recommandation non mise en œuvre
 
@@ -260,7 +250,6 @@ Recommandation non mise en œuvre
 Mise en œuvre incomplète
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### Les recommandations formulées au titre de la gestion 2016
 
@@ -279,7 +268,6 @@ La Cour réitère ou précise cinq recommandations formulées précédemment :
 Par ailleurs, la Cour formule trois recommandations nouvelles : 6. Soumettre à contre-expertise du Commissariat général à l’investissement les projets ayant fait l’objet d’une enquête publique modificative postérieurement à la parution du décret n° 2013-1211 du 23 décembre 2013, en particulier le projet Seine-Nord Europe. 7. Améliorer les documents budgétaires du programme 345 en les complétant d’éléments sur le fonctionnement du dispositif et notamment l’incidence, en budgétisation et en exécution, du chaînage des versements entre l’année N et l’année N + 1, ainsi qu’en renforçant le volet performance. 8. Mettre fin au dispositif dérogatoire de gestion des paiements du programme 345 en transférant aux services de l’État la gestion financière et comptable de ce dispositif selon les circuits de droit commun de la comptabilité publique.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 15 -->
 
 ## Sommaire
 
@@ -302,7 +290,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015. 142 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ....................................................................... 144
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -339,14 +326,12 @@ Les dépenses fiscales de la mission sont évaluées à 3,31 Md€.
 [^3]: 3 Hors programme d’investissements d’avenir (PIA)
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 17 -->
 
 Les emplois autorisés du ministère représentent 42 403 ETPT au périmètre de gestion (29 911 ETPT pour la mission EDMD et 12 492 ETPT pour la mission Égalité des territoires et logement et ont été exécutés à hauteur de 42 257 ETPT. Aux emplois ministériels peuvent être ajoutés les emplois rémunérés par les opérateurs de l’État rattachés à titre principal à la mission (20 268 ETPT en exécution).
 
 La mission EDMD porte des politiques publiques variées dans les domaines de transports, de l’écologie, de l’énergie et des risques naturels et technologiques qui sont largement partagées avec les 48 opérateurs de l’État rattachés à la mission, dont 37 opérateurs principaux. En complément des subventions et des transferts (1,37 Md€) plusieurs d’entre eux sont affectataires de ressources fiscales à hauteur de 5,87 Md€, dont 2,22 Md€ pour les six agences de l’eau, 2,04 Md€ pour l’Agence de financement des infrastructures de transport de France (AFITF), 0,53 Md€ pour la SGP et 0,45 Md€ pour l’ADEME.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### La création du programme 345, liée à la réforme de la contribution au service public de l’électricité (CSPE)
 
@@ -365,7 +350,6 @@ En 2015, la réforme du dispositif a conduit à la budgétisation des charges de
 ###### 1. La budgétisation des charges de service public de l’énergie
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 19 -->
 
 Ces charges, dont la Commission de régulation de l’énergie (CRE) assure l’évaluation annuelle, sont désormais distinguées, dans le budget de l’État, selon la répartition suivante :
 
@@ -382,7 +366,6 @@ Ce programme ne comprend qu’un seul BOP.
 [^4]: 4 Un arrêté, modifié, du 13 mai 2016 pris en application de l’article R. 121-31 du code de l’énergie, fixe l’échéancier prévisionnel de remboursement des annuités, ainsi que des intérêts associés, lié au déficit de compensation accumulé au détriment d’EDF.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 # 1. L’EXÉCUTION DE LA DEPENSE
 
@@ -418,7 +401,6 @@ Ce programme ne comprend qu’un seul BOP.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 21 -->
 
 Source : Cour des comptes. Les principaux retraitements opérés pour disposer d’une structure constante sont les suivants : nouveau programme 345 en 2016 ; projet immobilier à la Défense (584,74 M€ en AE en LFI 2015). Les montants de LFI sont indiqués à périmètre courant.
 
@@ -431,7 +413,6 @@ La Cour se félicite de l’évolution de la maquette budgétaire de la mission 
 [^5]: 5 IGN (Institut national de l’information géographique et forestière), MétéoFrance et le Céréma (Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 1.1.2.1 En budgétisation initiale, hors programme 345, les principales évolutions concernent les programmes 174, 181 et 217
 
@@ -450,7 +431,6 @@ Sur le programme 181 – Prévention des risques, la principale évolution des c
 [^6]: 6 Le remboursement des sommes avancées par la communauté d’agglomération pour l’antenne du Havre devant être soldé à hauteur de 1 M€ en AE-CP.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 23 -->
 
 Sur le programme 217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables, les principales évolutions dans la budgétisation des crédits ont concerné les dépenses immobilières. En effet, la programmation 2015 retenait une enveloppe de 584,7 M€ en AE au titre de l’affermissement du crédit-bail en vue de l’acquisition de la tour Séquoia à la Défense.
 
@@ -463,7 +443,6 @@ La budgétisation de la contribution au service public de l’électricité (CSP
 [^7]: 7 C’est la délibération de la CRE du 15 octobre 2015 qui a servi de base pour l’évaluation des charges pour 2016. Le total de 2 487 M€ a été atteint en additionnant 1 375 M€ de péréquation tarifaire (délibération CRE 2016 : 627,6 M€ + 747,5 M€),
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ces crédits ont ensuite été répartis entre les différentes actions, de façon à financer de manière prioritaire sur l’année budgétaire 2016 :
 
@@ -486,7 +465,6 @@ Ces réserves concernent d’une part le BOP « Infrastructures et transports »
 [^321]: 321 M€ de dispositifs sociaux de l’électricité (délibération CRE), 600 M€ de cogénération (délibération CRE : 533,6 M€ + 2,4 M€ + 65,6 M€), 2,75 M€ de MNE (délibération CRE part électrique du MNE), 1,1 M€ de frais ASP (délibération CRE part électrique), 93,7 M€ d’intérêts liés au paiement de la dette EDF et 93 M€ de compensation carbone.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 25 -->
 
 Sans aller jusqu’à émettre des réserves sur d’autres programmes ou BOP, plusieurs observations ont néanmoins été formulées :
 
@@ -501,7 +479,6 @@ Source : Cour des comptes. Hors redéploiements PIA.
 [^8]: 8 Fin février 2016, lorsque l’avis a été rendu, l’autorité de gestion du fonds n’avait en effet pas encore été désignée et les conditions de gestion n’avaient pas encore été arrêtées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 1.2.1 Une réserve de précaution inférieure au taux nominal mais un taux global de gel en forte augmentation
 
@@ -520,7 +497,6 @@ Les gels et surgels de gestion ont contribué aux gages des ouvertures pour le f
 [^9]: 9 Ministères des affaires étrangères et du développement international, de l’agriculture, de l’agroalimentaire et de la forêt, de la justice, de la culture et de la communication ainsi que de la ville, de la jeunesse et des sports.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 27 -->
 
 2016). Le taux de gels et surgels de gestion hors titre 2 (10,4 % en AE et 11,3 % en CP) atteint un niveau supérieur à ceux constatés en 2014 et 2015, et même à celui constaté en 2013.
 
@@ -550,7 +526,6 @@ Si, au niveau global de la mission, les annulations ont été en-deçà de la mi
 Tandis que les programmes 203 et 217 ont bénéficié d’une levée partielle de la réserve de précaution en gestion, le programme 345 a, lui, vu sa réserve initiale ainsi que le surgel intervenu en cours d’année totalement levés.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le programme 203 a obtenu le dégel de 95,4 M€ en AE et de 90 M€ en CP. 90 M€ d’AE-CP étaient destinés à assurer aux entreprises de fret ferroviaire la compensation de la réforme des péages (cf. infra). 5,4 M€ d’AE étaient destinés à la concession sur la section internationale Perpignan-Figueras dans le cadre de la convention État-filiale pour l’exploitation et la maintenance de cette section à la suite de la faillite du concessionnaire TP Ferro10.
 
@@ -567,7 +542,6 @@ Ces annulations représentent globalement un taux d’annulation de 4,2 % en AE 
 [^10]: 10 Le montant total de l’engagement relatif à la subvention allouée au repreneur de l’exploitation du tunnel ferroviaire s’est élevé à 5,85 M€. 11 Hors ouverture de 502,5 M€ en AE et de 152,5 M€ en CP sur le programme 174, des redéploiements au titre du programme d’investissements d’avenir à hauteur de 150 M€ et de 82,6 M€ sur le programme 181, et annulations de fonds de concours.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 29 -->
 
 <!-- tableau id=p029-t217 pages=29 -->
 - **Titre** : Tableau n° 3 :  Volume et taux d’annulations de gestion par programmes en 2016
@@ -596,7 +570,6 @@ Rapporté aux annulations de l’exercice 2015 à structure constante, le taux d
 Les programmes 113, 181 et 174, qui avaient été moins mobilisés en 2015, contribuent de nouveau un peu plus fortement aux schémas d’annulations de gestion en part relative, leur contribution demeurant supérieure au taux d’annulation global de la mission.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### 1.2.2.3 Des annulations techniques de fonds de concours à hauteur de 1,45 Md€ en AE
 
@@ -617,7 +590,6 @@ Le plus important concerne les 12 492 ETPT et les crédits (765,55 M€) du prog
 [^12]: 12 Cinq transferts entrants et neuf transferts sortants.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 31 -->
 
 Le second porte sur 634 ETPT et 35,78 M€ de crédits, transférés du programme 216 - Conduite et pilotage des politiques de l’intérieur de la mission Administration générale et territoriale de l’État à destination du programme 217 par le décret n° 2016-1685 du 5 décembre 2016. Ces crédits et emplois associés correspondent aux agents des services déconcentrés de la sécurité routière rémunérés en 2016 par le ministère de l’environnement, de l’énergie et de la mer.
 
@@ -636,7 +608,6 @@ Concours financiers aux collectivités territoriales et à leurs groupements de 
 Comme pour les exercices précédents, le programme 181 - Prévention des risques a mis en œuvre une mesure de fongibilité asymétrique en ce qui concerne l’Autorité de sûreté nucléaire (ASN). L’ASN bénéficie en effet de la mise à disposition d’agents d’établissements publics15, ces derniers continuant d’assurer leurs paies contre remboursement. Les crédits correspondants sont programmés sur le titre 2 du programme 181 mais exécutés en gestion sur le titre 3, ce qui 13 Décret n°2016-557 du 6 mai 2016 portant transfert de crédits. 14 Décret n°2016-1784 du 19 décembre 2016 portant transfert de crédits. 15 Il s’agit de l’Institut de radioprotection et de sûreté nucléaire (IRSN), du Commissariat à l’énergie atomique et aux énergies alternatives (CEA), de l’Assistance publique – Hôpitaux de Paris (AP-HP), de l’Agence nationale pour la gestion des déchets radioactifs (ANDRA) et du Service départemental d’incendie et de secours (SDIS) du Val d’Oise.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 explique le mouvement de fongibilité asymétrique d’un montant de 7 M€. Dans la mesure où les emplois de ces personnels n’émargent pas sur le programme 181 et comme la Cour l’avait précédemment fait remarquer, la sincérité de la programmation voudrait que les crédits soient inscrits en titre 3 dès la programmation budgétaire.
 
@@ -653,7 +624,6 @@ Cette ouverture réalisée en LFR ne dispose d’aucune justification opération
 [^16]: 16 La loi de finances rectificative pour 2015 avait en effet ouvert 250 M€ en AE=CP à ce titre.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 33 -->
 
 <!-- tableau id=p033-t217 pages=33 -->
 - **Titre** : Tableau n° 4 : Crédits de paiement disponibles pour l’ESTE avant ouverture de la LFR 2016
@@ -686,7 +656,6 @@ La formule d’indemnisation du protocole, qui s’appuie sur plusieurs paramèt
 La part fixe initiale doit être payée en deux versements, dont le premier devrait intervenir à la fermeture effective de la centrale, prévue à la mise en service de la centrale de Flamanville 3, donc pas avant la fin 2018. Le solde devrait être versé en mars 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t145 pages=34 -->
 |  |
@@ -713,7 +682,6 @@ Sur le programme 217, plusieurs dépenses non prévues ont été financées en g
 ministériel dans de nouveaux locaux, nouveau secrétariat d’État pour la biodiversité, et élargissement des attributions de la ministre chargée de l’environnement en ce qui concerne les relations internationales sur le climat) pour 1,2 M€ en AE et CP ;
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 35 -->
 
 − des dépenses pour la préparation et l’organisation de l’exposition
 
@@ -746,7 +714,6 @@ Tout d’abord, la loi de finances rectificative pour 2016 a ouvert 500 M€ en 
 [^17]: 17 Ordonnance n° 2016-572 du 12 mai 2016 portant extension et adaptation aux îles Wallis et Futuna de diverses dispositions du code de l’énergie. 18 21,7 M€ ont été exécutés au titre du chèque énergie en 2016 dont 2,7 en frais de gestion de l’ASP, pour un montant de chèques émis de 26 M€. Le PAP 2017 reprend d’ailleurs ce montant, additionné aux 2,7 M€ destinés aux frais de gestion de l’ASP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 De plus, comme les années précédentes, un objectif de reports de crédits de fonds de concours en provenance de l’AFITF a été fixé sur le programme 203 lors des arbitrages de fin de gestion. Cet arbitrage a été initialement fixé à 264,5 M€ (230 M€ fin 2015 et 260 M€ fin 2014), puis porté à 330 M€ par des blocages complémentaires de fin de gestion opérés par la direction du budget. Les fonds de concours correspondants ont été rattachés en gestion mais n’ont pas été consommés, améliorant ainsi l’exécution brute de la norme de dépenses et le solde budgétaire de 332,8 M€, soit + 95 M€ par rapport aux reports entrants de fonds de concours (238,1 M€).
 
@@ -761,7 +728,6 @@ En conséquence, la différence entre le montant de la compensation due à EDF a
 En fin de gestion, après retraitement du redéploiement PIA sur le programme 181, la dépense atteint 11,45 Md€ (9,49 Md€ à périmètre constant) en AE et 10,97 Md€ (9,01 Md€ à périmètre constant) en CP, dont 2,80 Md€ de crédits de titre 2, soit un taux global de consommation des crédits ouverts de 87,7 % en AE et de 94,9 % en CP. Rapporté aux crédits initiaux, le taux de consommation dépasse largement la LFI : 124,7 % en AE, 119,7 % en CP, dont 141,2 % en titre 2.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 37 -->
 
 Les crédits non consommés atteignent 1,58 Md€ en AE et 0,57 Md€ en CP hors titre 2, et 21,38 M€ en titre 2. Le programme 203 supporte, comme les années précédentes, la très grande majorité des crédits non consommés (0,97 Md€ en AE et 0,33 Md€ en CP) en raison de la fixation d’une cible de reports spécifique à ce programme en fin de gestion.
 
@@ -778,7 +744,6 @@ Les crédits ouverts, hors redéploiement de crédits du programme d’investiss
 [^19]: 19 Transfert en gestion de la totalité des crédits de titre 2 du programme 337 – Conduite et pilotage des politiques de l’égalité des territoires et du logement de la mission Égalité des territoires, logement ; fonds de concours des collectivités territoriales en remboursement de la mise à disposition d’ouvriers des parcs et ateliers.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### 1.3.1.1 Un niveau de reports de fonds de concours plus faible qu’en 2015
 
@@ -797,7 +762,6 @@ Les fonds de concours rattachés en gestion 2016 conduisent à majorer les créd
 [^20]: 20 Cf. infra et Note d’exécution budgétaire 2015 de la mission Écologie, développement et mobilité durables.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 39 -->
 
 <!-- tableau id=p039-t266 pages=39 -->
 - **Titre** : Graphique n° 2 : Proportion des fonds de concours rattachés en 2016 par programmes rapportée à la LFI 2016
@@ -856,7 +820,6 @@ Source : Cour des comptes, d’après données Chorus.
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ##### 1.3.3 Moins de la moitié des politiques publiques de la mission sont financées directement par des crédits budgétaires
 
@@ -885,7 +848,6 @@ Les dépenses exécutées sur crédits budgétaires nets des subventions pour ch
 Avec 8,3 Md€ de dépenses, les opérateurs de l’État rattachés à la mission assurent une part très substantielle du financement des politiques publiques de la mission. Cependant, le transfert du financement des politiques publiques de la mission vers ses opérateurs conduit également à un affaiblissement de la capacité de pilotage des dépenses publiques et de l’information du Parlement, quand bien même des outils plus stricts de gouvernance des finances des opérateurs sont progressivement mis en place et contrôlés par le Parlement.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 41 -->
 
 ### 1.4 La soutenabilité à court et moyen terme
 
@@ -919,7 +881,6 @@ Le programme 203 concentre près de 85 % des charges à payer automatiques de la
 En fin de gestion 2016, les restes à payer (RAP) atteignent 5,91 Md€ contre 5,38 Md€ en 2015, soit une progression de 520 M€. Le programme 203 totalise 71 % des restes à payer de la mission (4,18 Md€). Pour quatre 21 Ce montant de charges à payer correspond aux versements opérés en janvier 2017 pour solder les compensations dues aux opérateurs au titre de 2016.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 programmes de la mission, les restes à payer excèdent les crédits annuellement ouverts en LFI : les programmes 217 (176 % de la LFI), 203 (131 % de la LFI), 181 (111 %) et 174 (100 %).
 
@@ -947,7 +908,6 @@ Le programme 174 enregistre une forte hausse des restes à payer avec un montant
 Seuls deux programmes voient leurs restes à payer baisser. S’agissant du programme 217, cela est principalement dû à la consommation des CP liés aux engagements antérieurs pris sur les projets immobiliers du ministère. Pour le programme 205, la baisse globale des restes à payer masque deux mouvements contraires : d’une part, l’effet d’un dégagement d’AE de 61,07 M€ au titre d’engagements pris à tort au titre de l’ancien fonds européen pour la pêche (FEP) ; d’autre part, une hausse de 4,51 M€ liée à la progression des engagements en dépenses d’investissement sur le périmètre des affaires maritimes.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 43 -->
 
 Malgré leur importance, la maîtrise des restes à payer est insuffisante : hormis pour les conventions de fonds de concours avec l’AFITF, les contrats de PPP et quelques grands projets, aucun des programmes de la mission ne tient d’échéancier de CP sur engagements antérieurs.
 
@@ -974,7 +934,6 @@ Les provisions pour litiges, tous programmes et services (centraux et déconcent
 Ce montant de provisions ne reflète pas l’intégralité des risques contentieux pesant sur la mission, puisque 1,6 Md€ de risques contentieux ne sont pas provisionnés. Selon le ministère, ce montant inclurait 981 M€ de demandes indemnitaires dont la probabilité de risque est nulle et 62 M€ pour lesquels le ministère évalue la probabilité de risque entre 5 et 10 %. En ne retenant que les contentieux dont le risque est jugé supérieur à 10 %, le ministère estime que le taux de provision serait de 16,4 %.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le programme 203 porte 40 % du montant des risques contentieux, avec notamment des risques importants en montant sur les contentieux pendants sur les sociétés habilitées de télépéage dans le cadre de l’abandon de l’écotaxe poids lourds (270 M€)22. Le contentieux relatif au contrat de partenariat public privé pour la construction et l’exploitation de centres d’exploitation et d’intervention routiers (PPP CEI) pourrait entrainer sa résiliation (180 à 200 M€)23. Le ministère précise par ailleurs que les recours des sociétés concessionnaires d’autoroute au titre de l’absence de compensation de la majoration redevance domaniale par la hausse des péages et du report de la hausse tarifaire des péages autoroutiers sont en voie de désistement en raison de leur désintéressement.
 
@@ -993,7 +952,6 @@ Le projet ferroviaire Lyon-Turin, dont la Cour avait relevé l’absence de rent
 [^22]: 22 Cf. infra et Rapport public annuel 2017 de la Cour des comptes. 23 Dans un jugement du 6 novembre 2014, le tribunal administratif de Cergy-Pontoise a enjoint à l’État de résilier avant le 1er juillet 2015. Le ministère a interjeté appel et obtenu le sursis à exécution du jugement dans l’attente d’un arrêt au fond. 24 Loi n° 2017-116.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 45 -->
 
 Le coût global du projet de canal Seine-Nord Europe est estimé à 4,9 Md€. Dans le prolongement de l’habilitation donnée par l’article 7 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques et de l’ordonnance n° 2016-489 du 21 avril 2016 relative à la Société du Canal Seine-Nord Europe, le décret créant une société de projet sous la forme d’un établissement public industriel et commercial a été publié le 30 mars 2017 (décret n° 2017-427 du 29 mars 2017). Ce décret s’inspire très fortement de celui relatif à la Société du Grand Paris. Un protocole de financement entre l’État, les collectivités territoriales intéressées et Voies navigables de France (VNF), signé le 13 mars 2017, précise les conditions de participation de chacun des signataires au financement de l’infrastructure. Ce protocole prévoit une participation de l’Union européenne de 1856 M€ et des collectivités territoriales de 1013 M€. Il fixe également le principe d’une participation à parts égales de l’État et des collectivités territoriales déduction faite des contributions de l’Union européenne. Cependant, ni la participation des collectivités territoriales, ni la participation de l’Union européenne ne sont à ce jour complètement garanties. En outre, ce protocole n’assure pas le bouclage financier du projet, à hauteur d’au moins 600 M€. La Cour renouvelle la mise en garde qu’elle avait exprimée dans le cadre de sa note relative à l’exécution budgétaire 2015 de la mission Écologie, développement et mobilité durables au sujet d’un éventuel recours à l’emprunt par la société de projet pour financer cet investissement. En effet, cela reviendrait à constituer de la dette publique éparpillée, au mépris des règles d’interdiction du recours à l’emprunt par les opérateurs de l’État et dans des conditions économiques plus défavorables que celles de financement de l’État.
 
@@ -1002,7 +960,6 @@ Le coût global du projet de canal Seine-Nord Europe est estimé à 4,9 Md€. D
 La Cour relève que l’AFITF est confrontée, à partir de 2017, à une augmentation durable de ses besoins de paiement (cf. infra, § 2.5.5.8) tenant non seulement aux deux grands projets exposés supra, mais également aux besoins de renouvellement du matériel roulant des trains d’équilibre du territoire (3 Md€) ou à l’accélération des projets d’infrastructures de transport collectif en Ile-de-France (notamment EOLE).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### 1.4.4.4 L’extension des exonérations de charges pour les marins
 
@@ -1025,7 +982,6 @@ Une part très importante des charges assumées par le programme 345, soit 98,6 
 Compte tenu de ce décalage, il est complexe de disposer d’une vision consolidée des montants réellement dus au titre d’une année et rattachables à cet exercice. Si les dépenses inscrites au budget du programme 345 sont moins dynamiques que celles inscrites au budget du CAS Transition énergétique, il n’en demeure pas moins qu’une vigilance s’impose s’agissant du risque de « reports de charges cumulatives » vis-à-vis de certains opérateurs.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 47 -->
 
 En effet, sur le plan budgétaire, le dispositif peut apparaître comme « tenu » dans la mesure où les écarts de compensation constatés au détriment des opérateurs, essentiellement EDF, ont vocation à être régularisés soit au titre du dernier versement relatif aux acomptes de 2016, en janvier 2017, soit dans le cadre du calcul des charges prévisionnelles pour 2018. Cependant, le décalage ainsi généré peut poser des problèmes de visibilité sur les charges à payer en N + 1 et N + 2 – alors même qu’elles se rattachent comptablement à l’exercice de l’année N, indépendamment des évaluations de la CRE. En outre, les écarts de prévision peuvent également porter intérêt.
 
@@ -1050,7 +1006,6 @@ Les principaux postes de dépenses du programme, la péréquation tarifaire, la 
 Sur le chèque énergie, non seulement le déploiement de ce nouveau dispositif entraînera un surcoût conséquent par rapport aux tarifs sociaux actuels (+ 159,8 M€ à horizon 2018), mais il aura également pour conséquence d’entraîner un décalage entre l’émission des chèques et leur utilisation qui reste possible, à l’encaissement par les professionnels, jusqu’au 31 mai de l’année suivante (26 M€ de valeur faciale de chèques émis en 2016 mais seulement 19 M€ de crédits en AE = CP consommés en 2016).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### L’expérimentation du chèque énergie et son éventuelle généralisation
 
@@ -1073,12 +1028,10 @@ Trois mois avant son éventuelle généralisation en 2018, un rapport d’évalu
 En cas de généralisation, la valeur totale des chèques distribués passerait de 26 M€ en 2016 à 600 M€ environ. Dans le même temps, les tarifs sociaux seront supprimés (316,1 M€ en LFI 2016 et 440,2 M€ en LFI 2017).
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 49 -->
 
 Ces dispositifs génèrent donc structurellement des reports de charges sur lesquels il convient de donner de la visibilité au Parlement pour éviter les risques de dérapage (675,6 M€ de charges à payer générées en 2016).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -1106,7 +1059,6 @@ Les crédits de titre 2 ainsi que les emplois de la mission EDMD (hors ceux du p
 [^25]: 25 Le plafond d’emplois autorisé pour 2016 pour le programme 181 est de 392.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 51 -->
 
 (ETL) sont programmés de façon distincte mais exécutés de façon conjointe sur le programme 21726.
 
@@ -1123,7 +1075,6 @@ Pour répondre aux objectifs de la LOLF, une première solution serait de progra
 [^26]: 26 Le programme 337 (créé avec la mission ETL à la faveur d’une nouvelle répartition des portefeuilles ministériels) regroupe des effectifs inscrits jusqu’en 2012 dans le périmètre du programme 217. Depuis, la méthode et les retraitements utilisés pour organiser cette séparation et doter ces deux programmes en effectifs n’ont jamais été présentés.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’autre solution consiste à aller jusqu’au bout de la logique de fluidité de gestion poursuivie par le ministère et dans le respect du principe de sincérité budgétaire, à mettre en adéquation programmation et exécution sans avoir recours à des retraitements analytiques. Cette option justifie la réunification des programmes 337 et 217, d’autant plus que ce dernier assure déjà le support de plusieurs politiques publiques.
 
@@ -1142,7 +1093,6 @@ Le programme 217 a en effet supporté, durant toute la gestion 2016, la paie des
 Pour toutes ces raisons, la Cour regrette que le même schéma de gestion ait été retenu pour 2017 et invite vivement les deux ministères concernés à faire évoluer la situation en 2018 comme ils s’y sont engagés.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 53 -->
 
 À cet égard, la publication, le 2 avril 2017, de deux décrets27, l’un statutaire, l’autre relatif à l’échelonnement indiciaire des inspecteurs du permis de conduire et des délégués à la sécurité routière, pose le cadre de l’accueil de ces personnels au sein du ministère de l’intérieur.
 
@@ -1159,7 +1109,6 @@ Les ouvriers des parcs et ateliers (OPA) mis à disposition des collectivités t
 [^27]: 27 Décret n° 2017-466 du 31 mars 2017 modifiant le décret n° 97-1017 du 30 octobre 1997 relatif au statut particulier du corps des délégués au permis de conduire et à la sécurité routière et le décret n° 2013-422 du 22 mai 2013 portant statut particulier du corps des inspecteurs du permis de conduire et de la sécurité routière, et décret n° 2017-467 du 31 mars 2017 modifiant le décret n° 2009-369 du 1er avril 2009 fixant l’échelonnement indiciaire de certains personnels relevant du ministère de l’intérieur, de l’outre-mer et des collectivités territoriales.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Le tableau ci-dessous retrace le bilan des options exercées par les ouvriers mis à disposition. Le taux global d’option s’établit, début 2017, à 83 %.
 
@@ -1194,7 +1143,6 @@ Les principales raisons de cette diminution sont :
 [^28]: 28 Si la demande a été formulée avant le 31 août. 29 Cet impact est beaucoup plus faible qu’en 2015 où il constituait le principal facteur d’explication de la diminution du plafond d’emplois (- 2 124 ETPT).
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 55 -->
 
 216 (cf. supra) et de 179 ETPT vers le programme 333 – Moyens mutualisés des administrations déconcentrées des services du Premier ministre, correspondant aux effectifs des services interministériels départementaux des systèmes d’information et de communication (SIDSIC) ainsi que le transfert entrant de 400 ETPT en provenance du programme 215 – Conduite et pilotage des politiques de l’agriculture dans le cadre de la politique de « décroisement » conduite principalement dans le domaine de l’eau.
 
@@ -1219,7 +1167,6 @@ La mission présente donc une sous-exécution du plafond d’emplois de - 784 ET
 Le détail de la consommation du plafond par politique publique, qui est reconstitué de manière analytique par le ministère, est le suivant.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Tableau n° 12 : Détail de la consommation du plafond d’emplois par politiques publiques sur le programme 217
 
@@ -1253,7 +1200,6 @@ Des écarts parfois significatifs sont constatés entre la prévision et la réa
 [^30]: 30 CPPEDMD : Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables ; IST : Infrastructures et services de transports ; SCR : Sécurité et éducation routières ; SAMPA : Sécurité et affaires maritimes ; PEB : Paysages, eau et biodiversité ; PR : Prévention des risques ; ECAM : Energie, climat et après-mines ; CNDP : Commission nationale du débat public ; ACNUSA : Autorité de contrôle des nuisances aéroportuaires. 31 Les actions-miroir identifient de manière analytique les personnels relevant de chacun des programmes de la mission.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 57 -->
 
 2.1.2.2 Une réduction des effectifs réels au-delà de la cible fixée.
 
@@ -1285,7 +1231,6 @@ Ce schéma d’emplois a été de nouveau exécuté au-delà de sa cible puisque
 Les flux sortants ont été presque parfaitement conformes à ceux prévus (- 3 139 ETP contre - 3 140 ETP). La qualité de la prévision des 32 Contre - 834 ETP, ramenés à - 808 en 2015.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 départs en retraite notamment doit être saluée. En revanche, le nombre de mobilités interministérielles et d’autres départs non définitifs semble avoir été plus difficile à estimer avec précision.
 
@@ -1308,7 +1253,6 @@ Pour le programme 217, les ouvertures de crédits s’élèvent à 2,79 Md€ et
 [^33]: 33 Dont 12 pour l’aviation civile, 4 pour les services centraux, 13 à VNF et 1 à Météo-France. 34 Après mise en œuvre de deux mesures de fongibilité asymétrique pour un montant total de 7,2 M€, de deux décrets de transfert pour un montant total de 802,3 M€ et d’une mesure d’annulation de crédits (1,04 M€ par la LFR).
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 59 -->
 
 Le MEEM a donc opéré une gestion rigoureuse des crédits de titre 2, en partie aidée par des économies de constatation qui ont permis d’absorber des dépenses non prévues en budgétisation initiale.
 
@@ -1327,7 +1271,6 @@ Par ailleurs, alors que le conseil régional de la Guadeloupe refusait réguliè
 [^35]: 35 La Cour avait constaté, dans la note d’exécution budgétaire de la mission Écologie, développement et mobilité durables 2015, que la dette de la collectivité s’élevait fin 2015 à 5,5 M€ et avait souligné que le défaut de recouvrement d’une recette dont le fondement est établi est susceptible d’engager la responsabilité des acteurs défaillants au regard des articles 11 et 19 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Le remboursement des indus de paye
 
@@ -1350,7 +1293,6 @@ Il s’agit, à titre principal dans le premier cas, de la revalorisation du poi
 [^36]: 36 Arrêtés de répartition des 21 et 25 novembre 2016.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 61 -->
 
 ###### Des reports de charges sur l’année 2017
 
@@ -1375,7 +1317,6 @@ L’exécution du schéma d’emplois 2015 s’est traduite par une mesure de d�
 La Cour s’interroge donc à nouveau sur l’incidence que cette mesure, discordante avec les besoins annoncés en personnels qualifiés, peut avoir sur la gestion des ressources humaines conduite par les deux ministères.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t257 pages=62 -->
 - **Titre** : Tableau n° 14 : Modification de la structure des emplois de la mission EDMD après exécution du schéma d’emploi 2016 révisé (en ETP).
@@ -1392,7 +1333,6 @@ La Cour s’interroge donc à nouveau sur l’incidence que cette mesure, discor
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 63 -->
 
 ###### 2.1.3.4 La décomposition de l’évolution de la masse salariale
 
@@ -1428,7 +1368,6 @@ La Cour s’interroge donc à nouveau sur l’incidence que cette mesure, discor
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Parmi les mesures catégorielles, on peut citer les mesures d’accompagnement spécifiques à la réforme de la carte régionale37. Afin de couvrir les dépenses liées à ces nouvelles mesures, un fonds interministériel d’accompagnement de la réforme régionale a été mis en place en 2016. À cet effet, le programme 217 a bénéficié, par deux arrêtés de répartition des 21 et 25 novembre 2016, de l’ouverture de crédits à hauteur respectivement de 237 750 € et 593 290 €, soit un total de 831 040 €. Le montant total alloué en 2016 aux agents MEEM-MLHD est en-deçà des crédits attribués, avec une dépense de 640 047 €.
 
@@ -1452,7 +1391,6 @@ Ces dépenses représentent respectivement 10,2 % des AE et 6,4 % des CP totaux 
 [^37]: 37 Le décret n° 2015-1120 du 4 septembre 2015 relatif aux mesures d’accompagnement indemnitaire des réorganisations de service liées à la nouvelle organisation territoriale de l’État prévoit notamment la création d’une prime d’accompagnement de la réorganisation régionale de l’État et un complément à la mobilité du conjoint ; des modalités spécifiques pour l’indemnité de départ volontaire ; l’extension du bénéfice de l’indemnité d’accompagnement à la mobilité et du complément indemnitaire d’accompagnement aux agents impactés par les opérations de réorganisation territoriale. 38 Les subventions pour charges de service public sont analysées dans la partie relative aux opérateurs de l’État dans la présente note.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 65 -->
 
 ###### Graphique n° 4 : Répartition des CP des dépenses de fonctionnement courant par programme
 
@@ -1483,7 +1421,6 @@ Sur les programmes 203 et 217, la consommation de crédits est en baisse par rap
 En revanche, le programme 174 est fortement mobilisé en AE, passant de 3,60 M€ en 2015 à 510,9 M€ en 2016. Ce phénomène est dû à l’enveloppe spéciale de transition énergétique (ESTE) pour 500 M€ enregistrés en titre 3 sur l’action 5 « lutte contre l’effet de serre », à destination de la Caisse des dépôts et consignations en tant que gestionnaire administratif et financier du dispositif.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Cependant, la Cour constate l’imputation erronée en dépenses de fonctionnement des fonds gérés par la Caisse des dépôts et consignations au titre des différents dispositifs émargeant sur l’ESTE. Seuls les frais de gestion de la Caisse d’un montant annuel de 350 000€ devraient être enregistrés en tant que dépenses de fonctionnement. Le CBCM estime que cette imputation budgétaire résulte de l’instruction comptable spécifique de la DGFiP du 14 décembre 2016.
 
@@ -1503,7 +1440,6 @@ En 2016, les crédits votés en titre 6 représentent 5,99 Md€ en AE (59,5% de
 En raison du large champ couvert par la mission, la nature des dispositifs d’intervention est très diverse. Néanmoins, les crédits sont concentrés sur les programmes 203 – Infrastructures et services de transports (3,09 Md€ en AE et 3,04 Md€ en CP), 345 – Service public de l’énergie (2,05 Md€ en AE et CP) et 174 – Énergie, climat et après-mines (484 M€ en AE et 487 M€ en CP).
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 67 -->
 
 ###### Graphique n° 5 : Répartition des CP des dépenses d’intervention par programme
 
@@ -1530,7 +1466,6 @@ Trois dispositifs représentent 90 % des crédits d’intervention initiaux. Il 
 À l’exception du programme 345 nouvellement rattaché à la mission EDMD, l’ensemble des programmes enregistre une baisse de consommation des crédits d’intervention entre 2015 et 2016. Néanmoins, certains programmes et actions portant des politiques en faveur de la lutte contre le changement climatique maintiennent ou améliorent leur consommation des crédits d’intervention.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t194 pages=68 -->
 - **Titre** : Tableau n° 16 :  Dépenses d’intervention (2015-2016)
@@ -1559,7 +1494,6 @@ Constituées de dépenses discrétionnaires, ces dépenses d’intervention repr
 Quatre dispositifs (Biodiversité, Espaces protégés, Milieux marins, Natura 2000) inhérents à l’action 7 « gestion des milieux marins et biodiversité » mobilisent 92% des AE (soit 82,5 M€) et CP consommés (81,8 M€).
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 69 -->
 
 Les constats établis en 2014 et en 2015 quant au morcellement des financements et à la multiplication des intervenants et des projets dans le cadre des interventions financées par le programme 113 – Paysages, eau et biodiversité sont toujours d’actualité. En effet, ces crédits sont toujours principalement constitués de subventions à des organismes de statuts divers et nombreux (établissements publics, collectivités territoriales, associations ou dans une moindre mesure des sociétés privées), ce qui permet d’interroger leur degré de coordination avec les opérateurs de l’État (agences de l’eau, AFB à compter de janvier 2017) ou les établissements publics locaux.
 
@@ -1586,7 +1520,6 @@ Pour autant, depuis cinq ans, la programmation initiale des AE demeure excessive
 Dans la mesure où la réalisation des PPRT s’inscrit dans le cadre d’engagements pluriannuels, cette évolution engendre des reports d’engagements sur les exercices futurs et soulève une question de soutenabilité budgétaire à moyen terme. Or des crédits initialement programmés pour les PPRT ont été redéployés et ont contribué, en 2016 comme au cours des exercices précédents, aux mesures d’annulation. Le ministère estime ainsi qu’il pourrait y avoir des pics de consommation d’AE entre 2017 et 2019 compte tenu de l’état d’avancement des procédures et des actions engagées pour faciliter et accélérer la mise en œuvre effective des mesures prévues par les PPRT approuvés39.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Les autres dispositifs40 connaissent une baisse de consommation de 49% en AE et 52% en CP. Ainsi, en 2016, aucune subvention n’a été versée à l’ADEME (contre 1,8 M€ sur l’action 1 en 2015), ni à l’ANDRA (1,25 M€ sur l’action 1 en 2015). Par ailleurs, les crédits de l’après-mine (action 11) consacrés aux travaux de mise en sécurité réalisés par le BRGM, imputés jusqu’en 2015 sur le titre 6 (6,2 M€ d’AE et 10 M€ de CP en 2015) a été programmée en LFI 2016 sur le titre 6 mais ré-imputée sur la catégorie 31 en gestion 2016, pour 6,2 M€ en AE et 1,6 M€ en CP.
 
@@ -1599,7 +1532,6 @@ La consommation de crédits d’intervention dépasse largement leur budgétisat
 [^39]: 39 Il s’agit notamment de l’ordonnance signée le 22 octobre 2015 qui ouvre la possibilité pour les entreprises riveraines des sites à risque situées dans des secteurs de mesures foncières (dangers les plus importants), de mettre en œuvre des mesures alternatives aux mesures d’expropriation et de délaissement en bénéficiant du financement tripartite. Cette ordonnance a également défini de nouvelles mesures de simplification telle l’ouverture automatique du droit de délaissement dans les secteurs d’expropriation. Par ailleurs, une instruction du Gouvernement a été signée le 31 mars 2016 et adressée aux préfets afin de leur rappeler l’importance d’achever la phase d’élaboration des PPRT rapidement et surtout d’accélérer la phase de mise en œuvre. 40 Risques naturels, prévention des inondations, plan grands fleuves, après-mine et autres dispositifs.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 71 -->
 
 Les dépenses directement consacrées par le ministère
 
@@ -1616,7 +1548,6 @@ En 2016, le ministère a entendu mettre en place une politique d’interventions
 -En outre, l’enveloppe spéciale transition énergétique (ESTE) a été mobilisée à hauteur de 10 M€ pour le financement de dépenses de ce même type de « coalition ». La Banque africaine de développement a ainsi bénéficié d’une subvention de 6 M€ en 2016 pour assurer le financement du fonctionnement (2 M€) et des actions de l’initiative pour l’énergie renouvelable en Afrique, quand bien même aucun projet concret ne semble avoir émergé avant mars 2017.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t145 pages=72 -->
 |  |
@@ -1633,7 +1564,6 @@ La subvention au titre du complément de retraite de la Compagnie générale mar
 Les crédits de l’action 6 « gestion durable de la pêche », présentent une exécution de 16,33 M€ en CP (LFI : 44,75 M€). Par rapport à 2015, cela représente une baisse des dépenses de près de 50 %, principalement due à l’absence de crise dans le secteur et à la mise en place des premiers engagements du fonds européen pour les affaires maritimes et la pêche (FEAMP) au dernier trimestre 2016.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 73 -->
 
 En 2016, les dépenses d’intervention du programme 159 – Information géographique et cartographique et du programme 170 – Météorologie ont été majoritairement financées par des fonds de concours relatifs au programme d’investissement d’avenir pour la transition numérique de l’État et la modernisation de l’action publique. Elles concernent, d’une part, Météo France pour 130 000€ et, d’autre part, l’IGN pour 754 000€. Météo France a de plus été bénéficiaire d’un versement de 20 000 € rattachés à l’exercice 2015.
 
@@ -1646,7 +1576,6 @@ Sur le programme 174 -– Énergie, climat et après-mines, le périmètre et le
 Sur le programme 203 – Infrastructures et services de transports, SNCF Réseau perçoit des subventions pour concourir à son équilibre financier. Ces subventions sont structurées par nature des circulations sur le réseau ferroviaire (compensation des redevances d’accès des services régionaux de voyageurs, trains d’équilibre du territoire). Ces concours sont en légère augmentation par rapport à l’exécution 2015 (+ 4,1% en CP), malgré une baisse des crédits initiaux de LFI à LFI. Les concours pour les circulations TER ont fait l’objet d’un transfert de 13,42 M€ en gestion au titre du financement de la redevance de quai (cf. supra).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t206 pages=74 -->
 - **Titre** : Tableau n° 18 : Évolution des concours à SNCF Réseau entre 2012 et 2016
@@ -1677,7 +1606,6 @@ La part versée aux opérateurs de fret au titre de la compensation de la réfor
 Comme observé ces deux dernières années, les contributions de l’État au fret ferroviaire ont donc une nouvelle fois supporté la majeure partie de l’imputation de la réserve de précaution et des annulations de crédits du programme (161,83 M€ sur 227,44 M€ soit 71%). Cependant, l’exercice marque une rupture dans les pratiques antérieures en sanctuarisant un volume de 90 M€ qui fait suite, d’une part, aux avis de l’Autorité de régulation des activités ferroviaires (ARAFER) n° 2015-004 du 3 février 2015 et 2015-034 du 1er octobre 2015 et, d’autre part aux engagements pris le Premier ministre en juin 2016 et le ministre chargé des transports en octobre 201641.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 75 -->
 
 Pour autant, le versement de cette subvention de 90 M€ ne doit pas masquer la contradiction récurrente entre le montant budgétisé au titre du fret (254,69 M€ en LFI 2016) et le montant exécuté (90 M€). En effet, le montant de compensation fret prévu par le budget 2016 de SNCF Réseau est de 92 M€ HT. Ce montant est calculé par différence entre les recettes prévisionnelles valorisées au coût directement imputable de l’activité fret et les recettes prévisionnelles à percevoir des entreprises de fret42. Ce principe est repris dans le projet de contrat de performance de SNCF-Réseau 2017-2026, qui retient une diminution progressive du montant de la compensation fret pour être ramenée à 13 M€ en 2026 sur la base d’une progression importante des péages fret de 4,5% au-delà de l’inflation ferroviaire. Selon le ministère, l’arbitrage interministériel rendu le 8 décembre 2016 par le cabinet du Premier ministre a confirmé le principe de financement par voie budgétaire de la compensation fret.
 
@@ -1688,7 +1616,6 @@ Le solde des concours au fret, hors compensation fret, prévus en LFI semble don
 [^41]: 41 Annonces d’une subvention de 90 M€, reprises dans le plan d’action pour la relance du fret ferroviaire du 6 octobre 2016. 42 Les recettes prévisionnelles valorisées au coût directement imputable sont déterminées par le volume de trafic prévisionnel valorisé au coût marginal par train-km. Lors de l’élaboration du budget 2016 de SNCF réseau, le coût marginal a été estimé à 3,5€ par train-km.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### 2.3.3.3 Les autres interventions en faveur du mode ferroviaire
 
@@ -1709,7 +1636,6 @@ Pour l’année 2016, la loi n° 2016-1918 du 29 décembre 2016 de finances rect
 La gestion de l’enveloppe spéciale de transition énergétique (ESTE) a été confiée à la Caisse des dépôts et Consignations (CDC) par l’article 20 de la loi du 17 août 2015 relative à la transition énergétique et la croissance verte qui dispose notamment que « […] La gestion financière et administrative du fonds est assurée par la Caisse des dépôts et consignations. […] ».
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 77 -->
 
 À la suite des analyses internes réalisées par la CDC et des remarques de la Cour des comptes dans le cadre de la note d’exécution budgétaire 2015, la convention signée le 31 mars 2015 par le directeur général de la Caisse des dépôts et Consignations, la ministre chargée de l’environnement, le ministre chargé des finances, et par le ministre chargé de l’économie, ainsi que la convention sur la gestion relative à l’ESTE en date du 4 mai 2015 ont été modifiées par deux avenants du 11 mars 2016. Ces deux avenants ont placé le régime de gestion déléguée à la CDC sous l’empire de celui de l’article 40 de la loi n° 2014-1545 du 20 décembre 2014 relative à la simplification de la vie des entreprises et portant diverses dispositions de simplification et de clarification du droit et des procédures administratives. Dans ce cadre, le comptable public assignataire de l’État (le CBCM Écologie) a émis un avis conforme le 25 février 2016 sur le dispositif de délégation de gestion. Les opérations réalisées par la CDC pour le compte de l’État sont désormais enregistrées au sein de la comptabilité générale du ministère (avec reprise des opérations réalisées en 2015) selon des modalités définies par une note de la direction générale des finances publiques (DGFiP) du 14 décembre 2016.
 
@@ -1720,7 +1646,6 @@ Dans son arrêt de chambres réunies du 28 février 2017, la Cour des comptes a 
 Les régularisations opérées par le ministère en 2016 à la suite des observations de la Cour ne lèvent néanmoins pas toutes les difficultés de gestion opérationnelle d’un dispositif dont la gestion financière et comptable est écartelée entre la CDC et le CBCM Écologie, ce dernier étant personnellement responsable devant le juge des comptes d’opérations qu’il ne fait que constater ex post. La Cour ne peut donc qu’insister sur le maintien, par le CBCM Écologie, d’un contrôle ex post exhaustif des opérations réalisées par la CDC, même si le CBCM « souligne combien ce dispositif est consommateur de ressources importantes [et dont la volumétrie l’amène] dans l’avenir, à réfléchir à un mode de contrôle plus sélectif, à partir de l’analyse des données résultant de la première vague de contrôle ». Naturellement, la fermeture totale du dispositif, recommandée par la Cour, supprimerait l’ensemble des lourdeurs que sa gestion impose à chacun des acteurs.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 En 2016, le contrôle exhaustif réalisé par les services du CBCM a permis d’identifier plusieurs paiements réalisés par la CDC (à hauteur de 5,64 M€43) dont les pièces justificatives étaient insuffisantes et n’ont été transmises que tardivement, postérieurement à la clôture des écritures passées par le CBCM, le 30 janvier 2017.
 
@@ -1737,7 +1662,6 @@ Le suivi du dispositif réalisé par la CDC en lien avec une cellule dédiée pl
 [^43]: 43 Dont 3,3 M€ pour des conventions relatives aux territoires à énergie positive et pour la croissance verte (TEPCV) et 2,3 M€ pour les conventions relatives aux méthaniseurs. Ce montant a donné lieu à la comptabilisation d’une provision pour charges dans les comptes de l’État.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 79 -->
 
 <!-- tableau id=p079-t425 pages=79-80 -->
 - **Titre** : Tableau n° 19 : Bilan des emplois de l’ESTE au 31 décembre 2016
@@ -1762,15 +1686,12 @@ Le suivi du dispositif réalisé par la CDC en lien avec une cellule dédiée pl
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 79 -->
 
 [^44]: 44 Conventions n° TEPCV-016-2015-650 ; TEPCV-016-2015-649 ; TEPCV-016-2015-648 ; TEPCV-016-2015-651 ; TEPCV-066-2015-454 ; TEPCV-066-2015-455 ; TEPCV-066-2015-542 ; TEPCV-066-2015-477 ; TEPCV-066-2015-404 ; TEPCV-066-2015-696 ; TEPCV-066-2015-464.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Source : Cour des comptes, d’après ministère.
 
@@ -1795,7 +1716,6 @@ Le suivi des autorisations d’engagement par l’État en loi de finances n’e
 La chronique des engagements enregistrés par la Caisse des dépôts et consignations, fait apparaître un décalage avec les AE budgétaires tout au long de l’année 2015, ainsi qu’entre juillet et décembre 2016. Ainsi, les engagements 2016 n’ont pu se faire que sur la base d’une avance de 250 M€ consentie par la CDC à la suite de l’avis favorable donné par sa Commission de surveillance le 1er juin 2016, sur demande des trois ministres (écologie, économie, finances) en date du 17 mai 2016.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 81 -->
 
 <!-- tableau id=p081-t292 pages=81 -->
 - **Titre** : Tableau n° 21 :  Couverture des « engagements » par les AE ouvertes en lois de finances
@@ -1831,7 +1751,6 @@ La chronique des engagements enregistrés par la Caisse des dépôts et consigna
 Plusieurs enveloppes de l’ESTE recouvrent partiellement ou totalement le périmètre d’autres dispositifs d’intervention de l’État ou des opérateurs relevant du ministère. Il en est ainsi des aides aux méthaniseurs (5,17 M€ « affectés ») versées par l’ADEME et les agences de l’eau, des aides à l’épandage (10 M€ « affectés ») déjà attribuées par FranceAgriMer et les agences de l’eau, du financement des fonds déchets et chaleur (15 M€ « affectés ») portés par l’ADEME, de l’expédition antarctique Polar Pod de Jean-Louis Etienne45 (10 M€ « affectés ») alors que ce projet est déjà financé par l’Agence nationale de la recherche (crédits PIA) pour 12 M€ et par l’IFREMER, du financement de programmes de recherche (7 M€ « affectés ») qui semblent compenser la baisse des crédits du programme 190 - Recherche dans les domaines de l’énergie, du développement et de la mobilité durables en LFI 2017, etc.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 La NEB 2015 notait en effet déjà que l’ESTE constituait un outil de débudgétisation, puisque des subventions accordées à son titre se substituent à des financements budgétaires ou les complètent. Il en a été ainsi, en 2015, du financement d’une « dotation exceptionnelle de 20 M€ destinée à l’ANAH pour le renforcement de ses actions de rénovation énergétique des logements en 2015 ». La même subvention devrait être versée en 2017, puisque le comité de pilotage du 24 novembre 2016 a décidé de lui affecter 70 M€ supplémentaires. À supposer les besoins de l’ANAH établis, ces crédits auraient directement pu faire l’objet d’une inscription budgétaire sur le programme 135 – Urbanisme, territoires et amélioration de l’habitat de la mission ETL, plutôt que de transiter par l’ESTE.
 
@@ -1842,7 +1761,6 @@ Ce complément apporté par l’ESTE permet ainsi de retrouver un niveau d’aid
 [^45]: 45 http://www.jeanlouisetienne.com/polarpod/ 46 Ces aides à l’exploitation du transport combiné sont prévues par la loi n°2009-967 du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l’environnement et allouée par le Programme 203 - « Infrastructures et services de transports ». Cependant, la convention du 31 mars 2015 relative à la création et à la gestion de l’ESTE, par la Caisse des Dépôts dans le cadre de l’ESTE prévoit, en son article 2.5, la mise en place d’un complément exceptionnel pour l’aide à l’exploitation du transport combiné sous forme de subvention complémentaire aux opérateurs de transport combiné, dans la limite d’une dotation globale de 10 M€ par an pendant trois ans.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 83 -->
 
 ###### Graphique n° 6 : Évolution des aides au transport combiné financées par le programme 203 et par l’ESTE
 
@@ -1873,7 +1791,6 @@ La Cour recommande donc, dans la continuité de sa recommandation formulée dans
 [^47]: 47 Décision C(2014) 4113 final du 19 juin 2014 - Aide d’État n° SA.37881 (2013/N) – France. Aides à l’exploitation de services réguliers de transport combiné de marchandises alternatif au mode tout routier pour la période 2013-2017.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ##### 2.3.5 Le périmètre ambigu des dépenses d’intervention du programme 345
 
@@ -1890,7 +1807,6 @@ Pour 2016, la CRE a évalué le soutien à la cogénération, deuxième poste de
 Pour 2016, la CRE avait évalué le montant de charges liées aux dispositifs sociaux – hors chèque énergie, le décret d’application n’est paru que le 6 mai 2016 - à 422,6 M€. 327, 8 M€ ont été consommés en y intégrant les dépenses liées au chèque énergie. Il est à noter que, si l’exécution 2016 du chèque énergie a représenté un montant de 21,7 M€, 26 M€ de chèques ont été émis, avec possibilité, pour les bénéficiaires, de les utiliser jusqu’au 31 mars, et, pour les professionnels, d’en demander le remboursement jusqu’au 31 mai, de l’année 2017.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 85 -->
 
 Dans son évaluation des charges pour 2017, la CRE anticipe une augmentation du nombre de bénéficiaires des tarifs sociaux. L’estimation finale est de 440,2 M€, auquel il convient d’ajouter 56,7 M€ de dépenses liées au chèque énergie.
 
@@ -1903,7 +1819,6 @@ Le versement de 99,3 M€ découle de l’arrêté du 13 mai 2016, qui fixe l’
 S’agissant de la CDC, elle assure, pour le compte de l’État, le versement, sur une base mensuelle, des compensations dues aux opérateurs au titre des charges de service public de l’énergie, en application de l’article L. 121-16 du code de l’énergie. Le dispositif repose, en outre, sur une convention pluriannuelle (2016-2018). Ces frais de gestion, versés par le programme 345, permettent de couvrir les coûts de fonctionnement, pour la Caisse des dépôts, liés à la gestion des comptes « Transition énergétique » et « Service public de l’énergie » qui retracent les dépenses liées aux charges de service public de l’énergie inscrites aux budgets du CAS Transition énergétique et du programme 345.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### Le recours à la CDC
 
@@ -1920,7 +1835,6 @@ Au titre de cette « gestion administrative et financière », la Caisse des dé
 [^48]: 48 Conformément à l’article R. 121-30 du code de l’énergie, la Caisse des dépôts notifie avant le 31 mars de l’année N le montant des frais constatés au titre de l’année N - 1 et le montant des frais prévisionnels au titre de l’année N + 1. Le montant des frais de gestion est effectivement arrêté avant le 1er juillet par les ministres chargés de l’économie et de l’énergie. Sur la base des frais prévisionnels, et conformément à la convention de gestion entre la Caisse des dépôts et l’État, l’administration verse, chaque trimestre, le quart des compensations prévisionnelles à la Caisse des dépôts. Les frais 2016 seront donc constatés par la CDC d’ici au 31 mars 2017.
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 87 -->
 
 <!-- tableau id=p087-t229 pages=87 -->
 - **Titre** : 2.4 Les dépenses d’investissement et d’opérations financières
@@ -1944,7 +1858,6 @@ En exécution, les dépenses d’investissement (titre 5) de la mission atteigne
 La consommation des CP (1043,94 M€) baisse de -20,06 M€ par rapport à 2015, principalement en raison du programme 203 (-19,83 M€). Au total, les dépenses d’investissement de la mission restent à un niveau très stable ; en effet celles-ci oscillent sur longue durée dans une fourchette allant de 1,04 à 1,06 Md€ par an.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : Dépenses d’investissement exécutées
 
@@ -1973,7 +1886,6 @@ Les programmes de la mission ont participé à l’obligation d’évaluation pr
 Le décret du 23 décembre 2013 impose de réaliser une contre-expertise indépendante pilotée par le CGI pour les projets d’investissement supérieurs à 100 M€. Depuis 2014, 13 projets relevant du périmètre du ministère ont été soumis à cette procédure, pour un montant cumulé de plus de 31 Md€. Près de la moitié des projets concerne le réseau du Grand Paris express (pour plus de 18 Md€ d’investissements). Deux projets ont fait l’objet d’un avis défavorable ou réservé du CGI : la section Orsay-Versailles de la ligne 18 du Grand Paris express en 2015 ; la liaison autoroutière Toulouse-Castres en 2016.
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 89 -->
 
 <!-- tableau id=p089-t304 pages=89 -->
 - **Titre** : Tableau n° 22 :  Avis du CGI sur les projets d’investissement du ministère relevant d’une contre-expertise (2014-2016)
@@ -1999,7 +1911,6 @@ Dans le secteur des transports, au moins trois grands projets d’investissement
 Si la DUP concernant le projet Lyon-Turin est antérieure à la publication du 23 décembre 2013 et formellement exclue de son application49, tel n’est pas le cas pour la LGV Poitiers-Limoges (DUP du 49 L’article 6 de ce décret précise : « Les projets dont l’enquête publique, au sens des articles L. 1 et suivants du code de l’expropriation pour cause d’utilité publique et
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 10 janvier 2015, annulée par le Conseil d’État le 15 avril 2016, précisément en raison de l’insuffisance de son évaluation socio-économique au regard de la théorie du bilan) et pour le canal Seine-Nord (une enquête d’utilité publique a eu lieu en 2016 et une DUP modificative est attendue en 2017)50.
 
@@ -2040,7 +1951,6 @@ Concernant le programme 217, l’exécution est marquée par le réengagement bu
 L. 123-1 et suivants du code de l’environnement susvisés, est achevée ou en cours à la date d’entrée en vigueur du présent décret ne sont pas soumis aux dispositions de son article 3 ». 50 À la suite du rapport du député Rémy Pauvros remis en décembre 2013, le projet a été reconfiguré à la fois dans son tracé, dans ses caractéristiques et dans ses coûts. Cette reconfiguration a été considérée comme significative par l’Autorité environnementale (CGEDD) dans son avis n°2015-48 du 26 août 2015.
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 91 -->
 
 d’investissement) en raison de la modification des règles de comptabilisation de ce type d’opérations. Le ministère a également engagé la montée de version du système d’information des ressources humaines (SIRH) sur la base de la nouvelle version de HR Access 9, pour 1,3 M€ en AE et 1,4 M€ en CP. Les coûts de ce grand projet informatique devraient monter en puissance dans les prochaines années. Le programme a également poursuivi les dépenses engagées les années précédentes dans le cadre du déménagement du centre serveur de la tour Séquoia et en matière de renouvellement du parc automobile des services déconcentrés.
 
@@ -2053,7 +1963,6 @@ Le programme 113, qui porte principalement des investissements relatifs aux cour
 Les dépenses d’investissements exécutées par le programme 203 – Infrastructures et services de transports (1 029,62 M€ en CP) recouvrent presque exclusivement des investissements dans le domaine routier (97,9 %). Les dépenses d’investissement hors investissements routiers du programme 203 - Infrastructures et services de transports sont en baisse de 19,83 M€ par rapport à 2015 qui avait été marqué par une légère hausse de 8 M€ par rapport à 2014, rattrapant la baisse constatée en 2013.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : Répartition des investissements du programme 203.
 
@@ -2094,7 +2003,6 @@ Source : Cour des comptes, d’après restitutions Chorus.
 L’effort de l’État en matière d’investissements en infrastructures de transport ne se limite pas aux crédits exécutés en titre 5 sur le programme 203, mais inclut également les financements exécutés en titre 6 au profit d’opérateurs maîtres d’ouvrages (SNCF Réseau, SNCF, RATP, STIF, collectivités territoriales, etc.) et les versements directement réalisés par l’AFITF (792,88 M€).
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 93 -->
 
 ###### Schéma n° 1 : Flux simplifiés de financement des infrastructures et services de transports 2016 (en CP)
 
@@ -2109,7 +2017,6 @@ Les coûts de sortie du contrat relatif à la mise en œuvre de l’écotaxe poi
 [^51]: 51 À hauteur de 1 260,56 M€ en AE et de 1 201,58 M€ en CP issus de l’AFITF et de 222,79 M€ en AE et 332,08 M€ en CP.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 <!-- tableau id=p094-t257 pages=94 -->
 - **Titre** : Tableau n° 23 : Chronique des paiements des coûts de sortie conventionnels du PPP Écomouv’
@@ -2140,7 +2047,6 @@ Programmés à hauteur de 17,1 M€ en AE et 12,84 M€, les investissements aé
 Malgré la purge des recours intervenue en juillet 2015 et le vote favorable au projet lors de la consultation du 26 juin 2016, le Gouvernement n’a pas levé la suspension de fait du projet d’aéroport de Notre-Dame des Landes. Pour cette raison, les dépenses réalisées à ce titre en 2016 sont très faibles (moins de 0,3 M€) alors que l’État s’est engagé à financer ce projet à hauteur de 56 M€ aux termes du contrat de concession signé fin 2010. Quelle que soit l’issue du projet, il est probable que l’État soit amené à indemniser le concessionnaire au titre de la suspension de fait du projet depuis 2012.
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 95 -->
 
 Les autres investissements aéroportuaires (8,80 M€ en AE et 4,18 M€ en CP) ont essentiellement concerné les aéroports ultramarins, notamment celui de Saint-Pierre-et-Miquelon (réfection de la piste).
 
@@ -2186,7 +2092,6 @@ Source : Cour des comptes, d’après RAP et données d’exécution Chorus. Don
 La croissance de ces dépenses est due aux abondements complémentaires des fonds de concours en provenance de l’AFITF dans le cadre du plan exceptionnel d’investissement pour l’entretien du réseau fluvial et routier de 150 M€ (cf. infra). La croissance des dépenses en faveur de la route est particulièrement marquée en matière d’investissements dans l’entretien routier.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ###### 2.4.4.1 Une baisse des dépenses de développement du réseau routier
 
@@ -2215,7 +2120,6 @@ C’est sur les dépenses d’investissement en entretien routier que la progres
 Source : Cour des comptes, d’après restitutions Chorus.
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 97 -->
 
 Les crédits d’entretien routier supportent également les loyers du contrat de partenariat public privé relatif aux centres d’entretien et d’exploitation routiers (CEI). Ils s’élèvent à 26,94 M€ en 2016, dont 8,35 M€ exécutés en titre 5. Dans un jugement du 6 novembre 2014, le tribunal administratif de Cergy-Pontoise a enjoint à l’État de résilier ce contrat de partenariat le contrat avant le 1er juillet 2015. Le ministère a interjeté appel et a obtenu le sursis à exécution du jugement et est dans l’attente d’un arrêt au fond. En cas de résiliation de ce contrat de partenariat, le coût total d’indemnisation à la charge de l’État serait situé autour de 200 M€.
 
@@ -2250,7 +2154,6 @@ Source : Cour des comptes, d’après restitutions Chorus.
 L’analyse de moyen terme de l’évolution de ces dépenses montre un effort très sensible du programme en faveur des investissements de régénération routière, qui a été multiplié par 2,6 entre 2012 et 2016. La progression des moyens consacrés à la régénération en 2016 (+71 M€ en AE et CP en 2016, après +71 M€ en AE et +47 M€ en CP en 2015) résulte essentiellement du plan de relance de l’entretien routier doté de 120 M€ et financé par voie de fonds de concours par l’AFITF (cf. infra).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ###### 2.4.4.4 La comptabilité patrimoniale de l’État ne traduit pas les efforts en matière d’investissement routier
 
@@ -2274,7 +2177,6 @@ L’évolution du montant de la dépréciation annuelle peut résulter de deux g
 -L’amélioration de la qualité du réseau (amélioration de la note moyenne IQRN ou IQOA) consécutive aux investissements d’entretien réalisés sur ce réseau ; - Un effet prix, tenant au montant unitaire des investissements à consentir pour parvenir à une remise à l’état neuf du réseau routier existant. L’évolution de ce coût unitaire est retracé dans la variation unitaire des indices TP (principalement TP01, TP09 et TP02). - De plus, le montant de la dépréciation peut être affecté de variations de périmètre (déclassement, reclassement, transfert, mise en concession).
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 99 -->
 
 En 2014 et 2015, le montant de la dépréciation du réseau routier national a diminué, traduisant une amélioration apparente de l’état patrimonial du réseau routier. En réalité, cette amélioration apparente n’est due qu’à un effet prix, comme en témoigne l’évolution de la note de l’images qualité du réseau routier national (IQRN) représentatif de l’état des chaussées et qui sert au calcul de la dépréciation annuelle.
 
@@ -2296,7 +2198,6 @@ En 2014 et 2015, le montant de la dépréciation du réseau routier national a d
 Ainsi, à périmètre de 2016 et en valeur 2016, sur le seul périmètre des chaussées du réseau routier national non concédé (hors ouvrages d’art), la neutralisation de l’effet de la baisse de l’indice TP (effet de 500 M€ en 2015) et des modifications de périmètre montre que le montant de la dépréciation n’a cessé de progresser entre 2014 et 2016 sur le réseau routier national non concédé (hors ouvrages d’art).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 <!-- tableau id=p100-t206 pages=100 -->
 - **Titre** : Tableau n° 26 :  Comparaison des dépréciations du réseau routier national non concédé (hors ouvrages d’art)
@@ -2318,7 +2219,6 @@ Cette évolution tendancielle de dégradation de valeur patrimoniale nette ne re
 La génération 2015-2020 de contrats de plan État-régions et contrats assimilés retenait des engagements totaux pour les programmes de la mission et leurs opérateurs de 9,22 Md€, dont plus des deux tiers (6,84 Md€ par le programme 203 et l’AFITF). Hors programme 203 et AFITF, les engagements étaient répartis entre le programme 113 (1,62 Md€, dont 1,46 Md€ pour ses opérateurs), le programme 181 (0,74 Md€ portés quasi exclusivement par l’ADEME) et les programmes 174 (9 M€) et 217 (5,3 M€).
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 101 -->
 
 La renégociation des CPER en 2016 à l’issue de la réforme régionale n’a concerné, pour le ministère, que le programme 203 qui voit ses engagements alourdis de 126 M€.
 
@@ -2348,7 +2248,6 @@ La mission subventionne également onze autres opérateurs de l’État, la plup
 Les financements sur crédits budgétaires en provenance des programmes de la mission représentent 1,37 Md€ en exécution (1,43 Md€ en LFI). À ces derniers s’ajoutent 5,87 Md€ de recettes affectées (5,74 Md€ prévus au PLF 2016).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 <!-- tableau id=p102-t206 pages=102 -->
 - **Titre** : Tableau n° 28 :  Évolution des ressources des opérateurs principaux de la mission (périmètre courant)
@@ -2375,7 +2274,6 @@ Les agences de l’eau, l’Agence de financement des infrastructures de transpo
 À l’exception de VNF et de l’ANGDM, ces opérateurs sont exclusivement financés par des impôts et taxes affectés. L’ensemble de ces opérateurs mobilise, à l’échelle de la mission, 91,6 % de cette catégorie de ressource en LFI et 91,7 % en exécution.
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 103 -->
 
 2.5.1.2 L’évolution des ressources : un poids croissant des recettes issues d’impôts et taxes affectées directement lié à l’évolution des ressources de l’AFITF
 
@@ -2396,7 +2294,6 @@ Par ailleurs, à périmètre constant de 201353, les moyens alloués aux opérat
 [^52]: 52 Circulaire n°DF-2B2O-15-3028 du 20 août 2015, laquelle prévoit la notification de la subvention nette de la réserve de précaution, calcul de cette réserve par application de taux différenciés pour la part de subvention couvrant des dépenses de personnels (0,5%) et pour celle couvrant des dépenses de fonctionnement (8%). 53 Les données sont retraitées de la SCSP du CEREMA (création en 2014) et du montant des taxes affectées à la Société du Grand Paris (2015).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 <!-- tableau id=p104-t206 pages=104 -->
 - **Titre** : Tableau n° 29 :  Évolution des ressources des opérateurs à périmètre constant de 2013
@@ -2423,7 +2320,6 @@ En premier lieu, le plafonnement des produits qui en sont issus, par l’article
 [^54]: 54 Il convient néanmoins de relever les incohérences du plafonnement de la TICPE affectée à l’AFITF : la LFI retenait en effet un plafonnement de 1 139 M€, alors que le montant effectivement affecté à l’établissement n’était que de 715 M€. L’article 5 de la LFR 2016 a régularisé cette situation en ramenant ce plafond à 766 M€ en 2016. L’article 36 de la LFI pour 2017 ramène le plafond à 735 M€ en 2017. 55 82,69 M€ (contre 15,20 M€ en 2015), qui concernent quatre opérateurs rattachés à titre principal à la mission (ADEME, AFITF, CELRL, EPSF).
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 105 -->
 
 <!-- tableau id=p105-t156 pages=105 -->
 |  |
@@ -2451,7 +2347,6 @@ Par rapport à 2015, les opérateurs de la mission prévoyaient une progression 
 [^56]: 56 À noter que le Gouvernement prévoyait un prélèvement de 90 M€ sur le fonds de roulement de l’ONEMA en 2016. Lors des débats parlementaires, ce prélèvement a été ramené à 70 M€. Le manque à gagner de 20 M€ a été partiellement gagé par une annulation complémentaire de crédits sur le programme 113. 57 Source : budgets des opérateurs présentés dans le PLF 2017.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : Structure des dépenses des opérateurs principaux de la mission par nature en 2016 (en M€)
 
@@ -2484,7 +2379,6 @@ Les dépenses d’intervention sont quant à elles en baisse (- 215,4 M€, soit
 [^58]: 58 Dont la lecture est plus aisée que celle des dépenses d’investissement ou pour intervention car elles ne couvrent pas des engagements antérieurs et pluriannuels. 59 La LPFP 2014-2019 précise que l’évolution annuelle moyenne de la masse salariale de l’État et des opérateurs doit être limitée à 0,3%, que les dépenses de fonctionnement seront réduites et que l’application de ces principes aux agences « constitue un axe structurant de la programmation ».
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 107 -->
 
 Enfin, la hausse des investissements (+329,8 M€, soit +39%) est essentiellement due à la SGP (+314,2 M€, soit +120%) et de l’ANDRA (+12,3 M€, soit +33%).
 
@@ -2525,7 +2419,6 @@ Source : PLF 2017.
 [^1]: 1 284
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Ces dernières s’élèvent à 731,8 M€ dans les budgets de 2016 présentés dans le PLF 2017.
 
@@ -2558,7 +2451,6 @@ Une telle évolution permettrait notamment d’éviter de recourir à la techniq
 [^60]: 60 Technique appliquée, en 2016, à l’ADEME (90 M€), aux agences de l’eau (175 M€) et à l’ONEMA (70 M€) et l’EPSF en 2017 (25 M€). Elle présente l’inconvénient de
 
 <!-- p. 109 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 109 -->
 
 ##### 2.5.3 Les effectifs : l’inégalité des opérateurs devant les contraintes persiste
 
@@ -2579,7 +2471,6 @@ Toutefois, la mise en place par le secrétariat général du ministère d’un r
 générer une variation dans le patrimoine des opérateurs qui ne peut être expliquée par le résultat d’exploitation et donc la performance de leur gestion. De plus, elle nécessite d’être prévue par une loi de finances. 61 Qui recouvre une déconnexion entre les besoins et les ressources.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ###### 2.5.3.2 Un objectif pluriannuel de baisse des emplois des opérateurs, mieux respecté
 
@@ -2602,7 +2493,6 @@ Trois opérateurs de la mission ne sont pas dotés d’un contrat d’objectifs 
 [^62]: 62 L’exécution 2014 a été retraitée pour intégrer les effectifs de la SGP.
 
 <!-- p. 111 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 111 -->
 
 Sept établissements ne contribuent à aucun objectif de leur programme (ANDRA, ANGDM, CITEPA, CEREMA, ENPC, ENTPE, INERIS).
 
@@ -2653,7 +2543,6 @@ Sources : Cour des comptes, ministère, AFITF.
 [^1]: 1 000,0
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 L’AFITF bénéficie également en 2016 de la deuxième tranche (100 M€, comme en 2015) de la « contribution volontaire exceptionnelle » versée à l’établissement par les sept sociétés concessionnaires d’autoroutes. D’un montant de 1,2 Md€ courants, le solde de cette contribution sera perçu en totalité d’ici la fin des concessions, au moyen de 20 annuités de 60 M€ indexés à l’inflation, dont 300 M€ versés par tranches de 100 M€ entre 2016 (versés fin 2015) et 2018 (cf. supra)63.
 
@@ -2672,7 +2561,6 @@ Les engagements fluviaux, maritimes et portuaires et les engagements divers sont
 [^63]: 63 Accord conclu entre l’État et les sociétés concessionnaires d’autoroutes le 9 avril 2015. Cette enveloppe de contribution volontaire exceptionnelle des sociétés concessionnaires est répartie en fonction du trafic de chaque concession (respectivement 217,25M€ pour SANEF, 489,99 M€ pour ASF 182,79 M€ pour Cofiroute, 309,06 M€ pour APRR). Les conventions avec chacune des sociétés concessionnaires prévoient que 100 M€ seront versés chaque année de 2015 à 2017 puis le reliquat versé progressivement jusqu’en 2030.
 
 <!-- p. 113 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 113 -->
 
 -Les engagements maritimes et portuaires sont quant à eux passés de 59 M€ à 47,6 M€, soit une diminution de 19,3% ; - Enfin, les engagements divers ont fortement diminué, passant de 29 M€ en 2015 à 12,6 M€ en 2016 (-56,5%).
 
@@ -2715,7 +2603,6 @@ Source : AFITF. Données retraitées de 2,4 Md€ en 2011 au titre de l’engage
 Malgré le cadrage des capacités de paiement de l’AFITF, fixé à 1,9 Md€ par an dans la trajectoire de la LPFP 2014-2019, les dépenses de l’opérateur atteignent 2,04 Md€, dont 2,02 Md€ de dépenses d’intervention en faveur des infrastructures de transport. L’atteinte de ce niveau de paiement a été réalisée grâce à la « contribution volontaire exceptionnelle » (100 M€ en 2016) versée par les sociétés concessionnaires d’autoroutes, tandis que la trésorerie, qui devait initialement être consommée en gestion, a été stabilisée à son niveau de fin 2015 (103,9 M€). La régulation budgétaire en fin de gestion – visant à préserver le niveau de fonds de roulement mobilisé dans l’équilibre du budget 2017 de l’établissement – a cependant pesé sur les capacités de paiement de l’AFITF, se traduisant par une sous-exécution du budget 2016 de l’opérateur à hauteur de 27 M€.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ###### 2.5.5.3 Un niveau de paiements toujours affecté par le règlement des coûts de sortie de l’écotaxe poids lourds
 
@@ -2758,7 +2645,6 @@ Cependant, l’essentiel de la progression des dépenses de l’AFITF en 2015 te
 Hors le financement de ces coûts, le niveau des paiements atteint 1972,5 M€ en 2016, soit une hausse de 219,6 M€ par rapport à 2015. Les dépenses en faveur du transport ferroviaire (+115 M€), des transports collectifs urbains (+ 41 M€), de la route (+40 M€) et du fluvial (+19 M€) sont en nette progression.
 
 <!-- p. 115 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 115 -->
 
 ###### 2.5.5.4 La confirmation de la priorité donnée à la régénération avec le « plan de relance » routier et fluvial
 
@@ -2784,7 +2670,6 @@ Cette dette trouve son origine dans la difficulté de l’AFITF à absorber la r
 [^64]: 64 SNCF Réseau retient toutefois, en 2016, un montant supérieur à celui retracé dans les comptes de l’AFITF : 468 M€, dont 36 M€ d’intérêts de retard.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 <!-- tableau id=p116-t145 pages=116 -->
 |  |
@@ -2824,7 +2709,6 @@ La résiliation du contrat de partenariat relatif à l’écotaxe poids lourds e
 Ainsi corrigés, les restes à payer ont de nouveau augmenté en 2016 (+478,4 M€), s’établissant à 12,34 Md€, et cette augmentation devrait se poursuivre en 2017.
 
 <!-- p. 117 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 117 -->
 
 <!-- tableau id=p117-t156 pages=117 -->
 |  |
@@ -2876,7 +2760,6 @@ L’organisation comptable de l’AFITF jusqu’à la clôture 2015
 Jusqu’à la clôture des comptes 2015, l’AFITF était considérée comme « opérateur transparent » et qualifiait ses dispositifs d’intervention comme étant réalisés pour « compte de tiers », l’État. La conséquence était que les comptes de l’Agence ne retraçaient ni passif ni engagement hors bilan ; les éléments comptables de fin d’exercice liés à son activité n’étant comptabilisés que dans les seuls comptes de l’État (charges à payer, engagements hors bilan, provisions). En outre, les engagements financiers de l’AFITF à l’égard de l’État (fonds de concours) n’étaient retracés dans aucune comptabilité, ni dans celle de l’établissement, ni dans celle de l’État.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Cette situation ne permettait pas aux comptes de l’AFITF – ni à ceux de l’État – de refléter sincèrement et fidèlement la réalité des engagements et des opérations réalisées par l’établissement. En outre, cette situation était contraire aux dispositions du recueil des normes comptables pour les établissements publics (RNCEP) publié en juillet 2015.
 
@@ -2895,7 +2778,6 @@ Par ailleurs, l’AFITF a engagé, à la suite des recommandations de la Cour et
 Les travaux réalisés par la Cour dans le cadre de son contrôle sur la gestion de l’AFITF pour les exercices 2009 à 2015 et du référé du 10 juin 2016 ont établi l’existence d’une bosse de besoins de paiements à partir de 2017 qui tient à trois effets :
 
 <!-- p. 119 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 119 -->
 
 -La couverture en paiement des engagements pris antérieurement, ainsi que la couverture des engagements nouveaux récurrents, notamment ceux relatifs aux engagements du CPER 2015-2020 (6,9 Md€, dont 60 % seront à payer après 2020) ; - L’accentuation de la rigidification des dépenses due à la montée en charge des contrats de partenariat, notamment ferroviaires, pour lesquels l’AFITF prend en charge les loyers à compter de leur mise en service ; - La montée en puissance de deux grands projets très coûteux pour les finances publiques et dont la pertinence n’est toujours pas établie : le projet ferroviaire Lyon-Turin et le projet fluvial Seine-Nord Europe.
 
@@ -2908,7 +2790,6 @@ Le Premier président de la Cour des comptes a attiré l’attention du Premier 
 Les actions des programmes d’investissement d’avenir relavant de la mission EDMD s’élèvent à 4,81 Md€, dont 2,64 Md€ au titre du PIA 1 et 2,17 Md€ au titre du PIA 2. L’essentiel des enveloppes financières est porté par l’ADEME, les autres actions relevant de l’ANRU, de la Caisse des dépôts et consignations et de BPI France.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 En 2016, le ministère a directement été destinataire de crédits du PIA sous la forme de fonds de concours dans le cadre de l’action « Transition numérique de l’État et modernisation de l’action publique », au profit du programme 159 (0,64 M€) et 170 (0,13 M€).
 
@@ -2925,7 +2806,6 @@ Le nombre de dépenses fiscales principales de la mission diminue légèrement :
 En l’absence de toute nouvelle dépense fiscale qui aurait commencé à produire des effets en 2016, cette augmentation est principalement due au crédit d’impôt pour la transition énergétique (CITE), dont le coût croît de + 796 M€ (soit + 91 % par rapport à l’évaluation définitive de son coût 65 Selon le jaune budgétaire 2017 relatif aux PIA.
 
 <!-- p. 121 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 121 -->
 
 en 2015). D’autres dépenses fiscales ont vu leur coût augmenter substantiellement : c’est le cas du remboursement d’une fraction de TICPE sur le gazole utilisé par certains véhicules routiers (+ 125 M€, + 33 %), du taux réduit de TICPE au profit des installations intensives en énergie et soumises au régime des quotas d’émission de gaz à effet de serre de la directive 2003/87/CE (+ 90 M€, + 81%), du taux réduit de TICPE au profit des installations intensives en énergie et exerçant une activité considérée comme exposée à un risque important de fuite carbone (+ 70 M€, + 100%) et du remboursement d’une fraction de TICPE sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs (+ 42 M€, + 82%). Cependant, l’augmentation des dépenses fiscales applicables aux taxes intérieures de consommation (TIC) sur les produits énergétiques résulte notamment de l’augmentation de la composante carbone de ces TIC, qui est elle-même la conséquence des orientations arrêtées par la loi relative à la transition énergétique pour la croissance verte s’agissant de l’évolution du prix de la tonne de CO2.
 
@@ -2942,7 +2822,6 @@ En 2016, l’écart total entre la prévision initiale (décrite en annexe du PL
 [^66]: 66 Au sens respectivement de l’article 18 de la loi de programmation des finances publiques 2012-2017 puis de l’article 22 de la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 16 des 35 dépenses fiscales ont fait l’objet d’une évaluation dont la fiabilité est considérée comme « bonne » ou « très bonne », soit 47% du total, pour un montant représentant 86,3 % de l’évaluation actualisée dans le cadre du PLF 2017. Ces proportions sont comparables à celles constatées en 2015 (respectivement 50 % et 84,5 %).
 
@@ -2977,7 +2856,6 @@ Eval. actualisée
 P203 P174
 
 <!-- p. 123 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 123 -->
 
 68
 
@@ -3022,7 +2900,6 @@ Alors que son prédécesseur, le crédit d’impôt développement durable (CIDD
 L’article 3 de la loi de finances pour 2015, applicable rétroactivement au 1er septembre 2014, a tout d’abord augmenté très sensiblement son taux (porté de 15 à 30 %) et élargi ses conditions d’éligibilité (nouveaux équipements éligibles, suppression de la condition de « bouquets de travaux »), ce qui a eu pour effet d’en accroître considérablement le coût budgétaire, et ce alors même que le nombre de bénéficiaires de cette dépense fiscale a diminué entre 2014 et 2015, passant de 728 714 ménages en 2014 à 660 564 ménages en 2015. De son côté, l’article 23 de la loi de finances pour 2017 a de nouveau prorogé la période d’application du CITE, qui pourra ainsi s’appliquer aux dépenses payées avant le 31 décembre 2017. La fin d’incidence budgétaire du CITE devrait ainsi intervenir en 2018.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 La Cour ne peut que constater que les mesures adoptées en projet de loi de finances pour 2016 et visant à garantir l’efficience de la dépense fiscale (éviter le cumul avec d’autres formes de soutien public ou les éventuels contournements pour les équipements exclus de la base du CITE) n’ont pas permis de contenir la hausse du coût du CITE. Le projet de loi de finances pour 2017 n’a quant à lui pas introduit de mesures nouvelles susceptibles de limiter ce coût budgétaire.
 
@@ -3040,7 +2917,6 @@ Une montée en charge du dispositif est cohérente avec l’objectif, affirmé p
 Le ministère avance cependant qu’une évaluation – bien que très tardive – du CITE serait lancée en vue d’une publication en septembre 2017 en vertu de l’article 23 de la loi de finances pour 2017.
 
 <!-- p. 125 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 125 -->
 
 ##### 2.7.5 Des dépenses fiscales toujours contradictoires avec les objectifs de la mission
 
@@ -3055,7 +2931,6 @@ Ces risques d’effets contre-productifs sont cependant assumés par le ministè
 L’évaluation de l’efficience environnementale d’une dépense fiscale consiste, comme l’a précisé la Cour dans une récente communication à la 67 « L’efficience des dépenses fiscales relatives au développement durable », Communication à la commission des finances du Sénat, septembre 2016.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 commission des finances du Sénat68, à « mesurer si celle-ci atteint son objectif écologique, à un coût raisonnable et qui ne pourrait pas être atteint à moindre coût par d’autres types d’instruments (réglementation, dépenses budgétaires, impôts). La mesure de cette efficience est nécessairement complexe, en ce qu’elle suppose de prendre en compte les effets immédiats comme différés sur les comportements des particuliers ainsi que les éventuels effets d’aubaine générés par le dispositif. Elle n’en constitue pas moins un enjeu majeur en raison de l’importance budgétaire des dépenses fiscales relevant de la mission EDMD et de la complexité des effets générés par certains dispositifs.
 
@@ -3064,7 +2939,6 @@ Le remboursement d’une fraction de TICPE sur le gazole utilisé par les exploi
 [^68]: 68 « L’efficience des dépenses fiscales relatives au développement durable », Communication à la commission des finances du Sénat, septembre 2016. 69 « L’efficience des dépenses fiscales relatives au développement durable », Communication à la commission des finances du Sénat, septembre 2016.
 
 <!-- p. 127 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 127 -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -3085,7 +2959,6 @@ Le principe d’universalité budgétaire s’oppose à l’affectation d’une 
 Ce mécanisme permet donc d’affecter de fait des ressources de l’État au profit du programme, contournant ainsi le principe d’universalité et la règle de non-affectation, en méconnaissance de l’article 16 de la LOLF.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 ###### 3.1.1.2 Un contournement de l’article 17 de la LOLF
 
@@ -3106,7 +2979,6 @@ Le programme 203 a amélioré le suivi interne de sa consommation de crédits is
 -En 2014, le responsable de programme a clarifié la nomenclature des briques de budgétisation et d’exécution, aucune d’entre elles ne pouvant être « mixtes » et recueillir à la fois des ressources budgétaires et des ressources de fonds de concours. Cependant, des ressources issues de fonds de concours continuent à financer des dépenses relevant de crédits budgétaires : c’est le cas de dépenses de fonctionnement des directions interdépartementales des routes (cf. supra).
 
 <!-- p. 129 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 129 -->
 
 -En 2015, le responsable de programme a créé un BOP spécifique retraçant les opérations d’entretien routier financées par voie de fonds de concours.
 
@@ -3119,7 +2991,6 @@ En outre, une fois les fonds de concours rattachés au sein du programme 203, ri
 De ce point de vue, la création d’un BOP cantonnant les dépenses d’entretien routier financées par voie de fonds de concours améliore insuffisamment la transparence de l’utilisation de ces derniers : ils demeurent une ressource du programme, globalisée, et ne sont pas fléchés dans Chorus comme une ressource de ce BOP.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : Schéma simplifié des modalités des contributions de l’AFITF au programme 203
 
@@ -3134,7 +3005,6 @@ Seul un suivi en exécution dans Chorus pourrait permettre de s’assurer de la 
 Le décret n° 2016-1588 du 24 novembre 2016 procède au transfert de 1,27 M€ de crédits de titre 2 et de 27 ETPT du programme 217 vers les programmes 206 - Sécurité et qualité sanitaires de l’alimentation et 215 -
 
 <!-- p. 131 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 131 -->
 
 Conduite et pilotage des politiques de l’agriculture de la mission Agriculture, alimentation, forêt et affaires rurales. Ce mouvement règlementaire correspond au solde des remboursements croisés liés au centres de prestations comptables mutualisés (CPCM) respectivement portés par les directions régionales de l’environnement, de l’aménagement et du logement (DREAL) et par les directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF). Le transfert correspond donc à une contraction de mouvements positifs et négatifs pour le programme 217. À ce titre, ce décret de transfert procède à une contraction proscrite par le principe d’universalité budgétaire rappelé par l’article 6 de la LOLF, et est également contraire à l’article 12 de la LOLF. La Cour ne saurait suivre l’interprétation développée par la direction du budget qui estime que « le principe de non-contraction entre les recettes et les dépenses […] s’apprécie au périmètre du budget général de l’État, et non à celui de chacun des programmes ». Elle relève que l’application de ce principe aux décrets de transferts ne fait  pas obstacle à la préoccupation signalée par la direction du budget de « regrouper les mouvements de crédits en gestion afin d’éviter une multiplication de textes ».
 
@@ -3145,7 +3015,6 @@ Comme en 2015, le programme 181 a été concerné par des redéploiements de cr�
 -le décret d’avance n° 2016-732 du 2 juin 2016 redéploye 150 M€ en provenance de l’ADEME (action « démonstrateurs de la transition écologique et énergétique ») vers l’ANAH (action « Fonds d’aide à la rénovation thermique – FART »). - la loi de finances rectificative redéploye 82,6 M€ en provenance de la même action de l’ADEME en vue d’abonder les enveloppes des actions « Équipements d’excellence » (37 M€), « Transition numérique de l’État » (24,6 M€) et « Projets structurants pour la compétitivité » (21 M€).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ###### 3.1.4.1 La condition d’urgence du redéploiement du décret d’avance du 2 juin 2016 ne semble pas satisfaite
 
@@ -3160,7 +3029,6 @@ Cette dérogation a été obtenue par les décisions susmentionnées des 12 mai 
 [^70]: 70 Article 17 IV de la LOLF et arrêté du 19 juillet 2013 pris en application de l’article 17-IV de la loi organique n° 2001-692 du 1er août 2001 modifiée relative aux lois de finances. 71 Publié par arrêté au JORF du 15 décembre 2015.
 
 <!-- p. 133 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 133 -->
 
 Or, les rétablissements de crédits liés aux redéploiements de PIA sur le programme 181 ont eu pour effet, en gestion 2016, de rendre les crédits ouverts négatifs (-43,45 M€) et la consommation négative (-65,98 M€).
 
@@ -3186,7 +3054,6 @@ En réponse, la direction du budget considère que « le fait que le montant des
 En tout état de cause, cette situation ne permet pas de respecter les règles de la LOLF applicables aux fonds de concours et aux reports de fonds de concours : en effet, avant rétablissements de crédits, les crédits ouverts comprenaient 25,41 M€ de crédits issus de fonds de concours ou de reports de fonds de concours. Les rétablissements de crédits ont cependant « consommé » la totalité des crédits ouverts du programme, et au-delà, y compris les crédits ouverts résultant de fonds de concours. S’ils n’ont pas été spécifiquement annulés par le redéploiement de crédits PIA, ils ont cependant été « écrasés » par l’annulation des crédits opérée en décret d’avance et en LFR. En effet, pour respecter les crédits issus de fonds de concours, l’annulation consécutive au redéploiement de crédits PIA aurait dû être strictement limitée aux seuls crédits ouverts disponibles d’origine budgétaire.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Or, en allant au-delà des crédits ouverts budgétaires disponibles, cette mesure de redéploiement de crédits PIA apparaît contraire aux articles 15 et 17 de la LOLF. L’article 17 de la LOLF précise que « Les fonds de concours sont constitués […] par des fonds à caractère non fiscal versés par des personnes morales ou physiques pour concourir à des dépenses d’intérêt public. […] L’emploi des fonds doit être conforme à l’intention de la partie versante ». L’article 15-III traduit la particularité de la nature des fonds de concours en autorisant le report de droit de ces fonds afin de préserver l’intention de la partie versante.
 
@@ -3199,7 +3066,6 @@ Enfin, plus généralement, la pratique à grande échelle des rétablissements 
 Si le principe de la budgétisation de la CSPE doit être salué dans la mesure où il a conduit à donner de la visibilité au Parlement sur un dispositif qui avait prospéré de manière extrabudgétaire, en revanche, plusieurs éléments doivent être relevés, dont certains pourront être affinés avec le recul de l’exécution 2017 et de la budgétisation 2018.
 
 <!-- p. 135 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 135 -->
 
 La première année de budgétisation et d’exécution du programme 345 a été le prétexte pour des pratiques assez contestables. Les charges ont été calculées en fonction de recettes attendues, en méconnaissance du principe d’universalité. Une sous-budgétisation en a découlé puisque la totalité des charges à payer au titre de 2016 n’a pas été prise en compte. Par ailleurs, certaines opérations, comme la mise en œuvre, en 2016, de l’expérimentation relative au chèque énergie pouvaient également être anticipées.
 
@@ -3218,7 +3084,6 @@ Par ailleurs, le recours à la Caisse des dépôts et consignations pour effectu
 Enfin, en application de l’article R. 122-22 du code de l’énergie, il est prévu que les opérations du CAS Transition énergique et du programme 345 soient exécutées via deux comptes distincts de la CDC, à côté du compte historique CSPE. Ce compte historique n’a pas encore été clôturé et son solde continue d’évoluer, d’une part, parce que la CSPE payée sur les consommations allant jusqu’au 31 décembre 2015 y a été reversée et, d’autre part, parce que certaines collectivités des outre-mer continuent d’appliquer le dispositif de l’ancienne CSPE. Or, pour des raisons de commodité, il a été décidé d’alimenter le compte historique au lieu de réaliser les remboursements à partir du nouveau compte bancaire CAS Transition énergique géré par la CDC.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ### 3.2 La démarche de performance
 
@@ -3233,7 +3098,6 @@ Au périmètre 2016, la mission comprend 47 indicateurs de programme, (si on fai
 Les axes de la mission sont définis par les objectifs principaux du Grenelle de l’environnement, de la stratégie nationale 2014-2020 en faveur de la transition écologie et du développement durable ainsi que désormais par les cibles définies par la loi du 17 août 2015 sur la transition énergétique pour la croissance verte (cette loi prévoit une part de 32 % en 2030 pour les énergies renouvelables) Par ailleurs, les objectifs affichés par la mission sont aussi de diviser par deux la consommation d’énergie d’ici 2050, de ramener à 50 % la part de l’électricité d’origine nucléaire. Conformément aux préconisations de la commission mobilité 21, les investissements en infrastructures seront surtout orientés vers le maintien de la qualité et de l’efficacité du réseau existant.
 
 <!-- p. 137 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 137 -->
 
 Les indicateurs de qualité de service sont cohérents au regard de ces objectifs, car ils concernent notamment la police de l’eau, l’efficacité du fonds déchets, le contrôle de la sûreté nucléaire, la qualité des infrastructures de transport et la promotion de la flotte de commerce et de l’emploi maritime.
 
@@ -3248,7 +3112,6 @@ L’état des structures de chaussées sur le réseau routier non concédé est 
 Par ailleurs, jusqu’à 2014, des indicateurs de satisfaction pour le réseau autoroutier, des indicateurs de ponctualité sur le réseau ferré et sur le taux de disponibilité du réseau fluvial étaient retenus dans le PAP. La satisfaction des usagers sur le réseau autoroutier concédé et non concédé était mesurée à l’aide d’une enquête réalisée à domicile auprès d’un échantillon représentatif de la population. Dans le domaine ferroviaire, la mesure portait sur les retards des trains constatés et imputables à l’infrastructure. La direction de la circulation ferroviaire de la SNCF s’était dotée de moyens supplémentaires pour suivre cette régularité. Afin d’atteindre l’objectif très louable de diminution du nombre des indicateurs, il est sans doute regrettable que le choix se soit porté sur ces indicateurs de qualité de service qui ont disparu en 2014.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 L’indicateur relatif au taux de disponibilité du réseau fluvial principal qui représente le nombre de jours effectivement disponibles pour la navigation a cependant été maintenu.
 
@@ -3263,7 +3126,6 @@ La cible a été fixée par des circulaires du 2 novembre 2010 et 11 février 20
 Pour le programme 181, l’indicateur 4.2 niveau de connaissance de l’action de l’ASN (Autorité de sûreté nucléaire) auprès du grand public mesure l’information des citoyens dans ce domaine (30 % du public en 2016), puisque l’ASN doit apporter une information aussi claire et complète que possible sur son action, qui lui permet de veiller au respect du principe de responsabilité des exploitants d’installations nucléaires. À cet effet, une enquête est réalisée selon la méthode des quotas auprès d’un échantillon national représentatif de la population, par un grand institut de sondage.
 
 <!-- p. 139 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 139 -->
 
 C’est ici le seul indicateur de qualité de service de la mission dont les données sont issues d’une évaluation externe.
 
@@ -3284,7 +3146,6 @@ Pour le programme 181, l’indicateur 2.1 efficacité du fonds déchets, remplac
 Pour le programme 181, l’indicateur 4.1 décisions de l’ASN (Autorité de sûreté nucléaire) de l’année N prises dans les délais prévus mesure la rapidité de la mise en œuvre des décisions de l’ASN. Il a été nécessaire de réduire la cible à la suite de l’accident de Fukushima, celui-ci a suscité de nouvelles réglementations à mettre en œuvre pour accroître les marges de sûreté des installations. Ainsi, la cible de 95% réalisée en 2014 a, depuis, été réduite à 90%.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ###### 3.2.2.3 Dans un cas, la révision de la cible et l’évolution de l’indicateur traduisent les graves difficultés de mise en œuvre d’une politique
 
@@ -3301,7 +3162,6 @@ Le volet performance du programme 345 – Service public de l’énergie est dé
 Ainsi, un seul objectif, « apporter une aide aux ménages en situation de précarité énergétique pour payer leurs factures d’énergie », avec un seul indicateur, le nombre de ménages bénéficiaires, a été retenu dans le cadre de la démarche de performance initiée sur ce programme. Au travers de cet indicateur, il s’agit de calculer le nombre de ménages en situation de précarité bénéficiant des dispositifs d’aide (tarifs sociaux de l’énergie ou chèque énergie). La prévision tient compte de la délibération du 13 juillet 2016 de la Commission de régulation de l’énergie (CRE) qui comporte une estimation du nombre de consommateurs au TPN et/ou au TSS. S’y ajoutent les bénéficiaires de l’expérimentation du chèque énergie.
 
 <!-- p. 141 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 141 -->
 
 Tout d’abord, cet objectif ne permet d’appréhender qu’une partie des dépenses du programme, dans la mesure où la grosse masse des crédits concerne la péréquation tarifaire avec 44,6 % des crédits budgétisés et 53,8 % des crédits consommés en 2016, alors que la solidarité énergétique ne couvre que 15,4 % des dépenses du programme (crédits inscrits en LFI 2016).
 
@@ -3310,7 +3170,6 @@ Pour justifier ce choix, la DGEC fait état des difficultés techniques pour ét
 Pourtant, l’élaboration d’indicateurs de performance permettant de mieux piloter ces dépenses qui représentent plus de la moitié des dépenses du programme doit être encouragée.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -3343,7 +3202,6 @@ Mise en œuvre incomplète. Recommandation maintenue
 Mise en œuvre incomplète. Recommandation supprimée
 
 <!-- p. 143 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 143 -->
 
 \7. Poursuivre la rebudgétisation de l’enveloppe spéciale transition énergétique dès la plus prochaine loi de finances rectificative pour 2016 et confier sa gestion aux services de l’État ou à un de ses opérateurs.
 
@@ -3354,7 +3212,6 @@ Recommandation non mise en œuvre. Recommandation précisée
 Mise en œuvre incomplète. Recommandation précisée
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016
 
@@ -3377,6 +3234,5 @@ Par ailleurs, la Cour formule trois recommandations nouvelles :
 \7. Améliorer les documents budgétaires du programme 345 en les complétant d’éléments sur le fonctionnement du dispositif et notamment l’incidence, en budgétisation et en exécution, du chaînage des versements entre l’année N et l’année N + 1, ainsi qu’en renforçant le volet performance.
 
 <!-- p. 145 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 145 -->
 
 \8. Mettre fin au dispositif dérogatoire de gestion des paiements du programme 345 en transférant aux services de l’État la gestion financière et comptable de ses dispositifs selon les circuits de droit commun de la comptabilité publique.

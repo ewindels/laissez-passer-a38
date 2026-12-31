@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -137,7 +136,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Contrôle de la circulation et du stationnement routiers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission Présentation du compte PLR 2021 -->
 
 ## Présentation du compte
 
@@ -184,7 +182,6 @@ Le programme 751 « Structures et dispositifs de sécurité routière » a pour 
 Les radars automatiques luttent contre la vitesse excessive ou inadaptée, premier vecteur de mortalité. Au 31 décembre 2021, le parc des radars est composé de 4 422 équipements de terrain, soit une augmentation de 198 par rapport au 31 décembre 2020. C’est un volume de radars automatiques équivalent à celui de fin 2017 (4 446 radars automatiques déployés).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Contrôle de la circulation et du stationnement routiers Présentation du compte Mission 9 -->
 
 L’ANTAI gère le traitement des avis de contraventions, en particulier du contrôle automatisé. En 2021, le centre national de traitement (CNT) a connu une hausse d’activité en matière de contrôle automatisé par rapport à l’année précédente. Le nombre d’infractions, relevé par les radars automatiques, est passé de 18,5 millions en 2020 à 21,6 millions en 2021, soit une augmentation de 18,7 %. Le nombre d’avis de contraventions s’est établi à 14,7 millions en 2021 soit une augmentation de 14 % par rapport à 2020. Cette augmentation est liée à la reprise du trafic routier et à la modernisation du parc de radars automatiques.
 
@@ -203,7 +200,6 @@ Les recettes engendrées contribuent à l’amélioration de la prévention à t
 Enfin le CAS contribue au désendettement de l’État, une partie du produit des amendes étant reversée au budget général (programme 755).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Contrôle de la circulation et du stationnement routiers Équilibre du compte et recettes Mission 11 -->
 
 ## Équilibre du compte et recettes
 
@@ -246,7 +242,6 @@ Enfin le CAS contribue au désendettement de l’État, une partie du produit de
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -289,7 +284,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Contrôle de la circulation et du stationnement routiers Récapitulation des crédits et des emplois Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -321,7 +315,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contrôle de la circulation et du stationnement routiers Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -372,7 +365,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 751 : Structures et dispositifs de sécurité routière
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Structures et dispositifs de sécurité routière Programme n° 751 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -409,7 +401,6 @@ En Outre-mer, 274 personnes sont décédées sur les routes en 2021 (20 personne
 - dans les collectivités d'Outre-mer et en Nouvelle-Calédonie, elle est constante avec 92 décès.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Structures et dispositifs de sécurité routière Bilan stratégique Programme n° 751 17 -->
 
 Au 31 décembre 2021, le parc des radars est composé de 4 422 équipements de terrain, soit une augmentation de 198 par rapport au 31 décembre 2020. C’est un volume de radars automatiques équivalent à celui de fin 2017 (4 446 radars automatiques déployés).
 
@@ -436,7 +427,6 @@ Le code de la route prévoit l’envoi de différents types de courriers destin�
 ##### INDICATEUR 2.1 : Nombre total de lettres de restitution et de retrait de points
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -492,7 +482,6 @@ Commentaires techniques
 Source des données  : Agence nationale de traitement automatisé des infractions (ANTAI).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Structures et dispositifs de sécurité routière Programme n° 751 19 -->
 
 Mode de calcul :
 
@@ -537,7 +526,6 @@ Source des données  : Délégation à la sécurité routière (DSR).
 Mode de calcul :    il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain en état de fonctionnement et le nombre d’équipements de terrain mis en service. Ce ratio est calculé tous les jours de l’année et fait l’objet d’une moyenne arithmétique. L’objectif est de maintenir ce taux de disponibilité à 93 %, eu égard à la nécessité d’obtenir un juste équilibre entre le taux de disponibilité et les coûts de maintenance pour atteindre ce résultat.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Structures et dispositifs de sécurité routière Programme n° 751 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -570,7 +558,6 @@ En 2021, l’activité du centre national de traitement (CNT) en matière de con
 - +14 % d’avis de contraventions (ACO) initiaux envoyés (14,7 millions en 2021) par rapport à 2020.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Structures et dispositifs de sécurité routière Programme n° 751 21 -->
 
 Le ratio ACO/DIF (Avis de contravention/Dossiers d’infraction) pour les immatriculations françaises est de 73,4  % en 2021, soit une baisse de 2,2 points par rapport à 2020 (75,6 %) et est donc légèrement inférieur à la cible de 75 %.
 
@@ -612,7 +599,6 @@ Les lettres de retrait figurent sous la référence « lettre 48 ». Elles son
 Les lettres de restitution portent la référence « lettre 46 » et informent les conducteurs de la reconstitution du capital maximum de 12 points de leur permis de conduire à l’issue d’un délai de 2 ou 3 ans sans infraction nouvelle, ce délai variant selon la nature des infractions déjà enregistrées dans leur dossier. Depuis 2013, des lettres sont envoyées aux auteurs d’une infraction n’ayant entraîné le retrait que d’un point. Celui-ci leur est rendu lorsqu’aucune nouvelle infraction n’a été constatée durant les 6 mois suivant la date à laquelle cette infraction a entraîné un retrait de points.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Structures et dispositifs de sécurité routière Programme n° 751 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -629,7 +615,6 @@ S’agissant de l’envoi de lettres de retrait de points, l’écart entre la p
 En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est conditionné à l’absence d’infractions constatées pendant un délai déterminé et intervient donc de manière décalée. Ainsi, la hausse enregistrée du nombre de courriers de retrait de 1 point en 2021 ainsi que la faible volumétrie des courriers enregistrée en 2020, engendre nécessairement au global une forte hausse du nombre de lettres de restitution de points.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Structures et dispositifs de sécurité routière Programme n° 751 23 -->
 
 ## Présentation des crédits
 
@@ -676,7 +661,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Structures et dispositifs de sécurité routière Programme n° 751 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -715,7 +699,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Structures et dispositifs de sécurité routière Programme n° 751 25 -->
 
 <!-- tableau id=p025-t222 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -741,7 +724,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Structures et dispositifs de sécurité routière Programme n° 751 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -772,7 +754,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 27 -->
 
 ## Justification au premier euro
 
@@ -823,7 +804,6 @@ Le montant des crédits ouverts pour 2021 était de 347,40 M€ en AE et 363,03
 - 7,08 M€ en AE et 19,08 M€ en CP annulés par la loi n°2021-1549 du 1er décembre 2021 de finances rectificative pour 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p028-t187 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -857,14 +837,12 @@ Le montant des crédits ouverts pour 2021 était de 347,40 M€ en AE et 363,03
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 29 -->
 
 Les engagements non couverts par des paiements fin 2021 sont essentiellement des restes à payer relevant de l'action 01 "Dispositifs de contrôle".
 
 En effet, les travaux de déploiement et de maintenance des radars s'effectuent sur plusieurs mois. Il est fréquent que la fin des prestations et le paiement interviennent au cours des années suivant celle de la commande. De plus, des commandes ont été passées en fin d'année 2021 afin d'assurer une couverture des premiers mois de l'année 2022 de manière à éviter toute rupture d'activité.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -911,7 +889,6 @@ Au 31 décembre 2021, 4 422 appareils étaient déployés :
 - 71 dispositifs de contrôle de franchissement de passage à niveau, soit 5 équipements en moins ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 31 -->
 
 - 308 radars autonomes (ou radars chantiers), soit une hausse de 59 équipements par rapport à 2020 ;
 
@@ -957,7 +934,6 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1016,7 +992,6 @@ Le montant total de la dépense tous titres confondus est de 80,47 M€ en AE e
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 33 -->
 
 ##### Pilotage : 41,59 M€ en AE et 47,97 M€ en CP
 
@@ -1063,7 +1038,6 @@ Après correction des erreurs d’imputation comptable et de l’impact des retr
 Ces dépenses concernent les dépenses de maintien en condition opérationnelle des prestations de conduite mobile.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2021 -->
 
 ##### Déploiement des nouveaux dispositifs de contrôle : 49,89 M€ en AE et 15,82 M€ en CP
 
@@ -1101,7 +1075,6 @@ L’agence nationale de traitement automatisé des infractions (ANTAI) est un op
 Le montant que le programme 751 devait verser à l’agence avait été fixé à 92  M€ en LFI 2021 (77 M€ en dépenses de fonctionnement et 15 M€ en dépenses d’investissement). Au total, après un ajustement sur le dernier versement, le programme 751 a versé 73,60 M€ en 2021 (58,60 M€ en dépenses de fonctionnement et 15 M€ en dépenses d’investissement).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 35 -->
 
 <!-- tableau id=p035-t152 pages=35 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1142,7 +1115,6 @@ Une dotation en fonds propres de 15 M€ a été versée à l’ANTAI à ce tit
 Les données ci-dessus ne tiennent pas compte des erreurs d’imputation et de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p036-t166 pages=36 -->
 - **Titre** : Après corrections, le montant des dépenses relevant en réalité de l’action 03 est de 17,47 M€ en AE et de 16,49 M€ en CP.
@@ -1185,7 +1157,6 @@ Le programme 751 finance des campagnes de communication nationales sur les dange
 Les dépenses de communication ont couvert l’achat d’espaces publicitaires, la conception stratégique et la création d’outils de communication classiques et digitaux, des opérations événementielles, et des évaluations pour des campagnes sur différentes thématiques et risques sur la route.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 37 -->
 
 Au total, la communication, programmes 207 et 751 confondus, s’est élevée à 18,69 M€ en AE et à 18,30 M€ en CP en 2021.
 
@@ -1214,7 +1185,6 @@ La DSR continue par ailleurs de soutenir un projet d’importance intitulé « 
 Enfin, ces dépenses concernent la réalisation d’une étude réalisée à la demande du comité des experts placé auprès du Conseil national de la sécurité routière et de la Déléguée à la sécurité routière. L’étude achevée  « Crise sanitaire et conformité aux règles », réalisée par l’Université Gustave Eiffel, analysait les données issues des questionnaires réalisés auprès de la population française pour connaître les effets de la crise sanitaire sur la mobilité d’une part, et le lien entre respect des règles de circulation et respect des règles sanitaires d’autre part.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p038-t178 pages=38 -->
 - **Titre** : ACTION 04 – Système d'information Education routière et permis de conduire
@@ -1262,7 +1232,6 @@ Le montant des dépenses liées à l’éditique et l’affranchissement des let
 Le nombre de lettres traitées a été de 20,44 millions en 2021, contre 16,74 millions en 2020, soit une augmentation de 22,14 %. Cette augmentation résulte de la reprise la vie économique et sociale malgré le déploiement généralisé du télétravail. Cette reprise se traduit par une hausse du trafic routier, une augmentation du nombre d’avis de contravention et de facto du nombre de lettres de retrait de points.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 39 -->
 
 Ce poste porte également les dépenses de fonctionnement du bureau national des droits à conduire générées principalement par le traitement des courriers de réclamation ou de demandes d’explication des usagers. Il porte également sur les prestations de tri des accusés de réception retournés au fichier national du permis de conduire (FNPC) et les plis n’ayant pas été remis à leurs destinataires (marché confié à l'Association pour l'insertion et la Réinsertion professionnelle et humaine des Handicapés - ANRH). En 2021, ces dépenses se sont élevées à 0,07 M€ en AE et en CP.
 
@@ -1299,7 +1268,6 @@ Le chantier d’investissement le plus important sur 2021 a consisté en la pour
 2021 a également permis de finaliser le portail de dématérialisation de la procédure de recours pour les usagers souhaitant contester une sanction.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1331,7 +1299,6 @@ Le chantier d’investissement le plus important sur 2021 a consisté en la pour
 # PROGRAMME 753 : Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1364,7 +1331,6 @@ Au total, 13,6 millions d’ACO initiaux PVe – hors délits forfaitisés – o
 En 2017, l’ANTAI a participé à la modernisation des équipements des forces de l’ordre en finançant 12 722 appareils smartphones/tablettes dans le cadre du projet NEO (Nouvel Équipement Opérationnel) porté par les directions générales de la gendarmerie et de la police nationales. A ce titre, l’ANTAI a signé une première convention pluriannuelle de partenariat 2017-2020 avec les deux directions générales prévoyant le financement par l’agence de la location des nouveaux terminaux. La nouvelle convention tripartite 2021-2024 relative au financement de la location et du fonctionnement des terminaux NEO au titre du PVe tient compte de l’augmentation de l’activité PVe (en contraventionnel et en délictuel) entre 2016 et 2020 sur la base du nombre de messages d’infraction intégrés dans le système d’information (SI) de l’ANTAI. Le nombre de terminaux dont le financement de la location et du fonctionnement est assuré par l’ANTAI passe ainsi à 16 578.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Contrôle et modernisation de la politique de la circulation et du Bilan stratégique stationnement routiers Programme n° 753 43 -->
 
 Au 1er janvier 2018, la décentralisation et la dépénalisation du stationnement payant sont entrées en vigueur en application de l’article 63 de la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM). Cette réforme donne aux collectivités la pleine compétence en matière de réglementation du stationnement payant et implique la suppression du procès-verbal (PV) à 17 euros en cas de non-respect des règles de paiement du stationnement. Le stationnement payant sur voirie est dépénalisé et l’usager qui ne règle pas son stationnement doit désormais s’acquitter d’une redevance pour occupation du domaine public appelée «  forfait de post-stationnement » ou FPS. Dans le cadre de cette réforme, l’ANTAI a développé un nouveau système d’information et mis en place un conventionnement avec les collectivités qui se sont engagées dans la décentralisation du stationnement payant.
 
@@ -1381,7 +1347,6 @@ Enfin, le recours aux services en ligne a continué à progresser. Le taux de co
 ##### INDICATEUR 1.1 : Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’Etat en avis de contravention
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1424,7 +1389,6 @@ En 2021, les services de l’État ont relevé près de 6,2 millions d’infract
 Le ratio ACO/DIF 2021 pour les services de l’État (98,3 %) est supérieur à la cible de 96 %. Sur l’ensemble des deux années précédentes (2019 et 2020) ce ratio ACO/DIF Pve État s’établit à 97,3 %.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Contrôle et modernisation de la politique de la circulation et du Objectifs et indicateurs de performance stationnement routiers Programme n° 753 45 -->
 
 Ce ratio élevé indique que le contexte de crise sanitaire durable n’a pas eu d’impact négatif sur la capacité à traiter les dossiers d’infraction pour envoi d’un avis de contravention en 2021.
 
@@ -1433,7 +1397,6 @@ Le taux de transformation en ACO des dossiers d’infraction relatifs au périm�
 Depuis fin 2017, les outils de verbalisation ont été remplacés progressivement par des équipements plus performants dans le cadre du projet de mobilité NEO (nouvel équipement opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi-applicatifs intègrent le logiciel PVe en lieu et place des anciens PDA et favorisent l’exécution du service en tout temps et en tout lieu, en offrant plus de mobilité aux agents et davantage de proximité avec les citoyens. Fin décembre 2021, on comptait 60 669 terminaux NEO opérationnels et utilisant l'application PVe (ayant adressé au moins un message d’infraction en 2021).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -1466,7 +1429,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Contrôle et modernisation de la politique de la circulation et du Présentation des crédits et des dépenses fiscales stationnement routiers Programme n° 753 47 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1508,7 +1470,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1543,7 +1504,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 La dotation prévue dans le projet de loi de finances initiale pour 2021 (26,2  M€) n'a pas été modifiée au cours du débat parlementaire.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 49 -->
 
 <!-- tableau id=p049-t164 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1577,12 +1537,10 @@ La dotation prévue dans le projet de loi de finances initiale pour 2021 (26,2 �
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLR 2021 -->
 
 La dépense correspond au versement d'une subvention pour charges de service public à l'Agence nationale de traitement automatisé des infractions, opérateur de l’État. Elle s'exécute en AE = CP. Le programme ne présente donc pas de restes à payer en fin d'année.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 51 -->
 
 ### Justification par action
 
@@ -1620,7 +1578,6 @@ Le détail de ces dépenses est présenté dans la partie « Opérateurs » du p
 1 M€ ont été consommés en dotation en fonds propres afin de financer les investissements, conformément à la prévision initiale.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1673,7 +1630,6 @@ En 2021, l’ANTAI a bénéficié du versement d’une dotation de 26,2 M€ (2
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 53 -->
 
 En 2021, les autorisations d'emplois de l’ ANTAI ont été stabilisés à 47 ETPT pour les emplois sous plafond et portés de 8 à 10 ETPT pour les emplois hors plafond financés sur les recettes propres.
 
@@ -1682,7 +1638,6 @@ En 2021, les autorisations d'emplois de l’ ANTAI ont été stabilisés à 47 E
 Au 31 décembre 2021, la consommation du plafond d’emplois de l’ANTAI s’établit à 42,3 ETPT et celle des emplois hors plafond à 7,1 ETPT. Ces recrutements ont été finalisés au cours de l’année 2021. Toutefois, l’un de ces recrutements ayant été confirmé en fin d’année, la prise de poste sera effective en tout début d’année 2022.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -1711,7 +1666,6 @@ En terme de modernisation de la relation avec les usagers, l’année 2021 s’e
 - Bien que le recueil des adresses mails ne soit actuellement possible que dans deux cas de figures (interception par les forces de l’ordre et désignation du conducteur) le nombre d’e-ACO envoyés a néanmoins augmenté de façon importante en 2021 passant de 1,7 millions en 2020 à 2,5 millions en 2021. En 2021, les e-ACO représentent 7,2 % des envois d’ACO CA et PVe, en hausse de 1,6 points par rapport à 2020, supérieur à l’objectif de 5 % du contrat d’objectif et de performance (COP).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Contrôle et modernisation de la politique de la circulation et du Opérateurs stationnement routiers Programme n° 753 55 -->
 
 - Le service de contestation en ligne, lancé en novembre 2015 pour la chaîne du contrôle automatisé et en avril 2017 pour la chaîne du PVe, connaît une fréquentation élevée. Il a permis de traiter 62,2 % des courriers de contestation reçus en 2021 sur l’ensemble de ces deux chaînes, en baisse de 2,1 points par rapport au résultat de l’année 2020 mais en hausse de plus de 9 points comparé à l’année 2019.
 
@@ -1744,7 +1698,6 @@ En 2021, l’État (programmes 751 et 753) a versé à l’ANTAI un montant tot
 La baisse de cette subvention par rapport au montant voté en loi de finances initiale (118,2  M€) s'explique par le moindre niveau de dépenses de l'ANTAI en exécution.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -1799,7 +1752,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Contrôle et modernisation de la politique de la circulation et du Opérateurs stationnement routiers Programme n° 753 57 -->
 
 Le niveau du fonds de roulement et de la trésorerie au 31/12/2021 est en baisse sensible par rapport à fin 2020 (64,6 M€ contre 84,8 M€ pour le fonds de roulement et 61,2 M€ contre 80,1 M€ pour la trésorerie), mais reste plus élevé que prévu car le budget 2021 a été sous exécuté pour trois raisons principales :
 
@@ -1872,7 +1824,6 @@ Le niveau du fonds de roulement et de la trésorerie au 31/12/2021 est en baisse
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p058-t338 pages=58 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -1918,7 +1869,6 @@ AUTORISATIONS BUDGÉTAIRES
 Il s’agit du premier poste de dépenses de l’agence (68 %) correspondant pour l’essentiel aux dépenses d’éditique, d’exploitation informatique et de support (gestion du CNT et dépenses courantes de l’agence).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Contrôle et modernisation de la politique de la circulation et du Opérateurs stationnement routiers Programme n° 753 59 -->
 
 ##### Les dépenses d’investissement (38,5 M€ en CP)
 
@@ -1955,7 +1905,6 @@ Les dépenses 2021, qui s’élèvent à un total de 134,5 M€ en CP, se répa
 - Les dépenses du marché relatif au centre d’appels (4,6 M€) ont permis de traiter près d’1,6 millions d’appels en 2021.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p060-t136 pages=60 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1985,7 +1934,6 @@ Au 31 décembre 2021, la consommation du plafond d’emplois de l’ANTAI s’é
 # PROGRAMME 754 : Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2014,7 +1962,6 @@ Les sommes ainsi allouées doivent être utilisées pour financer des opération
 Les produits destinés aux conseils départementaux, aux communes de plus de 10 000 habitants et aux groupements éligibles leur sont versés directement. S’ils doivent être affectés au financement des opérations énumérées à l’article R. 2334-12 du code général des collectivités territoriales (pour les communes et groupements) ou à l’article 1 er du décret n°2009-115 du 30 janvier 2009 (pour les départements et métropoles), leur versement direct ne permet pas d’assurer un suivi fiable et précis de leur utilisation. En revanche, les produits destinés aux communes de moins de 10 000 habitants sont attribués par les conseils départementaux qui arrêtent la liste des bénéficiaires et le montant des attributions à leur verser en fonction de l'urgence et du coût des opérations à réaliser. L’étude des délibérations d’attribution des conseils départementaux permet donc d’avoir une vision fine de l’utilisation que ces communes ont faite du produit des amendes de la circulation routière.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Bilan stratégique Programme n° 754 routières 63 -->
 
 Les dernières données disponibles à cet égard concernent l’exercice 2018, au titre duquel plus de 7 000 opérations ont été financées par des communes et groupements de moins de 10 000 habitants. Celles-ci concernent notamment l’installation de radars pédagogiques (près de 470 opérations), l’aménagement de carrefours (435 opérations), les travaux d’aménagement en zone scolaire (465 opérations), les opérations d’installation et de développement de signaux (840 opérations) ou encore l’aménagement de cheminements piétonniers (970 opérations). 57 % de ces opérations correspondent à des travaux divers commandés par les exigences de la sécurité routière (travaux d’aménagement de routes départementales ou de voirie communale, implantation de ralentisseurs, création de pistes cyclables protégées, etc.).
 
@@ -2023,7 +1970,6 @@ S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observa
 La sécurité routière est ainsi améliorée grâce aux projets locaux en matière d’infrastructures routières et de modes de transport qui sont financés par un grand nombre de collectivités territoriales. Il s’agit de multiples opérations de sécurisation quotidienne décidées au niveau local, d’ampleur financière parfois modeste. Les niveaux communaux et départementaux sont, par la connaissance des réseaux qu’ils possèdent en tant que gestionnaires de voirie, les plus à même de prioriser les opérations à réaliser.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -2058,7 +2004,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Présentation des crédits et des dépenses fiscales Programme n° 754 routières 65 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2099,7 +2044,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2130,7 +2074,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Justification au premier euro Programme n° 754 routières 67 -->
 
 ## Justification au premier euro
 
@@ -2171,7 +2114,6 @@ La particularité du programme 754 réside dans le fait que le produit des amend
 D’une part, les sommes mises en répartition au titre des amendes de police et versées annuellement aux collectivités locales correspondent au produit effectivement recouvré au cours de chaque exercice. Aussi, un crédit d'un montant prévisionnel est-il inscrit en loi de finances initiale, calculé à partir d'une estimation du produit des amendes à recouvrer. Un premier ajustement est effectué en loi de finances rectificative de l’année n. Un ajustement définitif est réalisé dans la loi de règlement.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Justification au premier euro PLR 2021 -->
 
 D’autre part, plusieurs répartitions sont effectuées au cours d’un même exercice :
 
@@ -2182,7 +2124,6 @@ D’autre part, plusieurs répartitions sont effectuées au cours d’un même e
 Les crédits non utilisés en 2021 s’élèvent à 349 509 144 € en AE et 349 646 836 € en CP. Ces crédits ont été demandés en report sur 2022 afin d’être versés aux communes et groupements de communes pour la répartition du produit des amendes de police qui aura lieu au deuxième trimestre 2022.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Justification au premier euro Programme n° 754 routières 69 -->
 
 <!-- tableau id=p069-t164 pages=69 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2216,12 +2157,10 @@ Les crédits non utilisés en 2021 s’élèvent à 349 509 144 € en AE et 34
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Justification au premier euro PLR 2021 -->
 
 Au 31 décembre 2021, il reste 137 691 € en CP à payer. Ces CP n’ont pas été consommés par plusieurs préfectures et au titre de plusieurs répartitions, les AE ayant été engagées tardivement en fin d'exercice.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Justification au premier euro Programme n° 754 routières 71 -->
 
 ### Justification par action
 
@@ -2253,7 +2192,6 @@ Par ailleurs, en application de l’article L. 2334-25 du CGCT, un décret en co
 - Pour les transports en commun : a) aménagements et équipements améliorant la sécurité des usagers, l'accueil du public, l'accès aux réseaux, les liaisons entre réseaux et avec les autres modes de transport ; b) aménagements de voirie, équipements destinés à une meilleure exploitation des réseaux ; c) équipements assurant l'information des usagers, l'évaluation du trafic et le contrôle des titres de transport.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Justification au premier euro PLR 2021 -->
 
 - Pour la circulation routière : a) étude et mise en œuvre de plans de circulation ; b) création de parcs de stationnement ; c) installation et développement de signaux lumineux et de la signalisation horizontale ; d) aménagement de carrefours; e) différenciation du trafic; f) travaux commandés par les exigences de la sécurité routière; g) Études et mise en œuvre d’expérimentations de zones d’actions prioritaires pour l’air prévues à l’article L. 228-3 du code de l’environnement ; h) Réalisation, aménagement, rénovation et sécurisation d’itinéraires cyclables ou piétons.
 
@@ -2280,7 +2218,6 @@ c) Équipements assurant l’information des usagers et la gestion du trafic.
 # PROGRAMME 755 : Désendettement de l'État
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Désendettement de l'État Programme n° 755 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2307,7 +2244,6 @@ L'exécution du programme se situe en deçà des crédits votés en LFR2 du fait
 L'exécution 2021 du P755 s'établit à 459 M€, pour un disponible de 465 M€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Désendettement de l'État Programme n° 755 75 -->
 
 ## Présentation des crédits
 
@@ -2342,7 +2278,6 @@ L'exécution 2021 du P755 s'établit à 459 M€, pour un disponible de 465 M�
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Désendettement de l'État Programme n° 755 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2383,7 +2318,6 @@ L'exécution 2021 du P755 s'établit à 459 M€, pour un disponible de 465 M�
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Désendettement de l'État Programme n° 755 77 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2405,7 +2339,6 @@ L'exécution 2021 du P755 s'établit à 459 M€, pour un disponible de 465 M�
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Désendettement de l'État Programme n° 755 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2442,7 +2375,6 @@ L'exécution 2021 du P755 s'établit à 459 M€, pour un disponible de 465 M�
 La loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 a annulé 117,5 M€ des crédits initialement ouverts sur le programme (606,5 M€). Cette révision des plafonds de dépenses de programme s'explique par la forte baisse du produit des amendes constatée sur l'ensemble du compte d'affectation spéciale.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Désendettement de l'État Programme n° 755 79 -->
 
 <!-- tableau id=p079-t164 pages=79 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2476,7 +2408,6 @@ La loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 a
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Désendettement de l'État Programme n° 755 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 

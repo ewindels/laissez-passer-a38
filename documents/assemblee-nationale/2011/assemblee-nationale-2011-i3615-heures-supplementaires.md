@@ -51,7 +51,6 @@ Députés.
 ___
 
 <!-- p. 2 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages INTRODUCTION — p. 11
@@ -78,7 +77,6 @@ ___
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
     - 2.– Le dispositif fiscal fixe les grands principes de l’allègement des prélèvements portant sur les rémunérations versées au titre des heures complémentaires et supplémentaires — p. 29
@@ -111,7 +109,6 @@ ___
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
   - B. L’ÉVALUATION PARLEMENTAIRE DE L’EFFICACITÉ DU DISPOSITIF ÉTAIT À CONSTRUIRE — p. 52
@@ -142,7 +139,6 @@ ___
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 6 — -->
 
 <!-- sommaire -->
     - 2.– À la recherche des heures supplémentaires « supplémentaires » — p. 67
@@ -177,7 +173,6 @@ ___
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 7 — -->
 
 a) La mesure, malgré son caractère large, n’a pas bénéficié à tous les actifs et peut emporter des effets contre-redistributifs ...............................................................................................    97 b) Une application différenciée suivant les secteurs et les régions.............................................    97 c) Une application fonction de la taille de l’entreprise ..............................................................    99 d) Des conséquences différentes suivant les caractéristiques des salariés.................................    100
 
@@ -232,7 +227,6 @@ A. LES RÉSULTATS DE L’ÉVALUATION SOULIGNENT LA DIFFICULTÉ À SUPPRIMER
 UNE MESURE DE REVENUS.....................................................................................................    116
 
 <!-- p. 7 -->
-<!-- entete-page: — 8 — -->
 
 <!-- sommaire -->
       - 1.– Les salariés et les entreprises se sont approprié la mesure — p. 116
@@ -263,7 +257,6 @@ UNE MESURE DE REVENUS...........................................................
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: — 9 — -->
 
 <!-- sommaire -->
 - – COURRIER DE Mme LE MINISTRE DE L'ÉCONOMIE, DE L'INDUSTRIE ET DE L'EMPLOI, À M. LE PRÉSIDENT DE LA COMMISSION DES FINANCES, DE L'ÉCONOMIE GÉNÉRALE ET DU PLAN ( 25 AVRIL 2008) — p. 145
@@ -276,7 +269,6 @@ UNE MESURE DE REVENUS...........................................................
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: — 11 — -->
 
 # INTRODUCTION
 
@@ -291,7 +283,6 @@ Cette rédaction assez large rendait nécessaire une définition plus précise d
 Pendant les travaux relatifs à cette étude de faisabilité, les rapporteurs ont en particulier entendu M. Eric Heyer, directeur adjoint de l’Observatoire français de la conjoncture économique (OFCE). Cette audition, portant sur les politiques relatives au temps de travail, a notamment concerné l’efficacité et l’impact économique et social d’une disposition centrale de la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat : l’exonération de prélèvements fiscaux et les allègements de prélèvements sociaux sur les rémunérations versées au titre des heures complémentaires et supplémentaires effectuées par les salariés.
 
 <!-- p. 11 -->
-<!-- entete-page: — 12 — -->
 
 L’audition a permis de dresser un premier état des nombreuses interrogations entourant ce dispositif : s’il est possible de le mesurer, quel a été l’accroissement net, dû au dispositif, du nombre d’heures supplémentaires travaillées ? Quel a été l’accroissement du nombre total d’heures travaillées ? Y a-t-il eu des effets d’aubaine ? Quel a été l’impact, à court et moyen termes, sur le pouvoir d’achat des salariés concernés ? Quelles ont été les conséquences de la mesure, par secteur, par type de salariés, par branche, par catégorie d’entreprises, et plus généralement, sur la croissance économique ? Les éventuels effets positifs de la mesure justifient-ils les montants des dépenses publiques engagées ?
 
@@ -308,7 +299,6 @@ La mesure présente en outre un caractère politique et emblématique marqué en
 L’évaluation de l’article premier de la loi Tepa est un sujet transversal, ce qui justifie que le CEC s’en soit saisi. En effet, la mesure, dont l’aspect économique, financier et budgétaire est évident, présente également des dimensions relevant du financement de la sécurité sociale ainsi que du droit du travail, et particulièrement des relations collectives de travail. La problématique de la durée du travail est bien au cœur de la mesure. À titre de rappel, si le projet de loi avait été renvoyé à l’Assemblée nationale pour examen au fond à la commission des Finances, de l’économie générale et du contrôle budgétaire, la commission des Affaires sociales et la commission des Affaires économiques s’en étaient saisies pour avis.
 
 <!-- p. 12 -->
-<!-- entete-page: — 13 — -->
 
 *
 
@@ -327,7 +317,6 @@ L’évaluation a aussi visé à identifier les éventuels effets pervers du dis
 Outre l’appréciation de l’efficience de la mesure, les rapporteurs ont également souhaité éclairer les conditions dans lesquelles la décision publique, et particulièrement le projet de loi, avaient été conçus. Ils ont donc interrogé des représentants de l’appareil gouvernemental sur le processus politico–administratif ayant conduit à la préparation, à l’éventuelle évaluation ex ante du dispositif, à l’adoption et à la mise en œuvre de la mesure.
 
 <!-- p. 13 -->
-<!-- entete-page: — 14 — -->
 
 *
 
@@ -344,14 +333,12 @@ D’autres ont été moins réactives, retardant parfois considérablement la d�
 (1) La liste des personnes auditionnées se trouve en annexe n° 1 au présent rapport. (2) Relevant du ministre chargé de l’emploi. (3) L'Agence centrale des organismes de Sécurité sociale (Acoss), établissement public national à caractère administratif, est la Caisse nationale des Urssaf. (4) Relevant du ministre chargé de la santé.
 
 <!-- p. 14 -->
-<!-- entete-page: — 15 — -->
 
 faire un point exhaustif sur l’application du dispositif aux personnels de la fonction publique hospitalière, particulièrement concernés par le dispositif.
 
 Les rapporteurs imputent ces difficultés aux multiples tâches et sollicitations auxquelles sont confrontées ces administrations mais aussi à l’insuffisante influence de la culture de l’évaluation des politiques publiques, qu’il s’agisse de l’évaluation ex ante ou ex post. Ils formulent donc le souhait que la présente démarche puisse contribuer à la développer au sein de l’administration.
 
 <!-- p. 15 -->
-<!-- entete-page: — 16 — -->
 
 # SYNTHÈSE DU RAPPORT
 
@@ -370,7 +357,6 @@ Cette mesure emblématique, marquée par le contexte économique et politique de
 Malgré les difficultés de l’évaluation, notamment liées à l’absence de recensement fiable des heures supplémentaires avant l’adoption de la réforme et à l’intensité de la crise économique de 2008–2009, les deux rapporteurs ont mis en évidence un faisceau d’indices soulignant que le « travailler plus » n’est pas identifiable : le nombre annuel d’heures supplémentaires n’a pas connu de hausse significative et la durée moyenne effective du travail n’a pas substantiellement augmenté. L’application du dispositif est marquée par un fort effet d’aubaine, un certain nombre d’heures supplémentaires effectuées mais non déclarées comme telles avant la réforme ayant bénéficié des allègements fiscaux et sociaux.
 
 <!-- p. 16 -->
-<!-- entete-page: — 17 — -->
 
 Le dispositif a certes permis de gratifier certains salariés. Il a aussi, voire peut-être surtout, facilité les restructurations dans l’administration de l’État. Son application dans les hôpitaux publics a également entraîné une meilleure rémunération des personnels particulièrement sollicités et affectés par les modalités de la réduction du temps de travail.
 
@@ -387,14 +373,12 @@ Compte tenu de ce constat, les deux rapporteurs formulent plusieurs propositions
 Le choix de subventionner les contributions dues par l’employeur au titre de la rémunération de l’heure supplémentaire suscite des interrogations. Cette heure supplémentaire est en effet l’heure où la marge de l’entreprise est généralement maximale. Dans un contexte de sous-emploi persistant, plutôt que de subventionner la « dernière heure », ne conviendrait-il pas de faciliter l’embauche de salariés supplémentaires – la « première heure » ?
 
 <!-- p. 17 -->
-<!-- entete-page: — 18 — -->
 
 Une proposition réunit l’accord des deux rapporteurs. Sous réserve d’une évaluation préalable, ils recommandent la suppression des avantages bénéficiant aux employeurs au titre des heures supplémentaires. Cette mesure, dont l’enjeu financier s’élève à près de 1,3 milliards d’euros, permettra de mettre fin aux effets d’aubaine les plus marqués.
 
 Le rapport examine ensuite les différentes options envisageables et se conclut sur des considérations plus générales visant, d’une part, à dresser les grandes lignes d’une réglementation du temps du travail qu’il conviendrait de fonder davantage sur la négociation sociale au niveau de la branche et, d’autre part, à envisager la suppression graduelle des aides publiques versées aux entreprises pour accompagner la réduction du temps de travail.
 
 <!-- p. 18 -->
-<!-- entete-page: — 19 — -->
 
 # PREMIÈRE PARTIE : INCITER À LA RÉALISATION D’HEURES SUPPLÉMENTAIRES ET COMPLÉMENTAIRES : UN DISPOSITIF INNOVANT ET COMPLEXE, RAPIDEMENT ÉLABORÉ, ADOPTÉ ET MIS EN APPLICATION
 
@@ -419,7 +403,6 @@ L’évaluation des effets de la mesure doit prendre en compte le contexte dans 
 (1) En toute rigueur, l’article premier de la loi Tepa, qualifiée de mesure de « pouvoir d’achat », vise à accroître les revenus nets des salariés ; ces revenus ne sont qu’une composante du pouvoir d’achat, qui est aussi dépendant du niveau des prix. Par convention, le présent rapport utilisera parfois le terme « pouvoir d’achat » pour désigner l’augmentation de revenus recherchée.
 
 <!-- p. 19 -->
-<!-- entete-page: — 20 — -->
 
 1.– La loi Tepa, un prolongement de deux thèmes centraux au cœur de la campagne de l’élection présidentielle de 2007
 
@@ -446,7 +429,6 @@ Le financement proposé consistait en la suppression des exonérations de charge
 « Notre modèle républicain est en crise. Cette crise est avant tout morale. Au cœur de celle-ci il y a la dévalorisation du travail. » « Je veux être le Président d'une France qui remettra le travailleur au cœur de la société. Je veux proposer aux Français une politique dont le but sera la revalorisation du travail. » (2) Cette proposition de loi a été signée par M. Jean-Pierre Gorges, co-rapporteur.
 
 <!-- p. 20 -->
-<!-- entete-page: — 21 — -->
 
 de « donner du pouvoir d’achat en basculant les exonérations de charges patronales sur les charges salariales tout en favorisant le travail ». Ce texte n’a pas été examiné par la commission des affaires culturelles, familiales et sociales à laquelle il avait été renvoyé.
 
@@ -465,7 +447,6 @@ M. Nicolas Sarkozy élu à la présidence de la République, un des premiers pro
 (1) Dans un discours tenu à Douai tenu en mars 2006, Nicolas Sarkozy proposait « d'exonérer de charges sociales les heures supplémentaires et le rachat de jours ARTT ». (2) Compte tenu des dispositions ultérieures de la loi Tepa, ce montant dépend en fait du nombre de salariés de l’entreprise ; il comprend les rémunérations des quatre heures supplémentaires ainsi effectuées (cf. infra, troisième partie). (3) Les projets de loi déposés par le Gouvernement immédiatement après l’élection de M. Nicolas Sarkozy sont le projet de loi renforçant la lutte contre la récidive des majeurs et le projet de loi sur la dialogue social et la continuité du service public dans les transports terrestres réguliers de voyageurs.
 
 <!-- p. 21 -->
-<!-- entete-page: — 22 — -->
 
 succède à M. Jean-Louis Borloo et présente au Parlement le projet de loi en faveur du travail, de l’emploi et du pouvoir d’achat.
 
@@ -488,7 +469,6 @@ L’élaboration du dispositif de l’article premier du projet de loi est d’a
 (1) Site internet du ministère de l’Économie et des finances.
 
 <!-- p. 22 -->
-<!-- entete-page: — 23 — -->
 
 Son élaboration est pilotée par la Direction du Trésor (alors dénommée Direction générale du Trésor et des politiques économiques), la rédaction étant pour l’essentiel confiée à la Direction de la législation fiscale et à la Direction générale du travail (alors dénommée Direction des relations du travail – DRT).
 
@@ -511,7 +491,6 @@ La démarche de l’évaluation doit s’attacher à rechercher les objectifs in
 (1) Numérotation attribuée par les services de l’Assemblée nationale. (2) Dans sa rédaction alors en vigueur. (3) Dénommée par la suite commission des Finances, de l’économie générale et du contrôle budgétaire.
 
 <!-- p. 23 -->
-<!-- entete-page: — 24 — -->
 
 1.– Les objectifs mentionnés lors des débats parlementaires
 
@@ -534,7 +513,6 @@ L’exposé des motifs comprend quelques lignes relatives à la mesure. Il formu
 (1)  L’ensemble de la loi Tepa.
 
 <!-- p. 24 -->
-<!-- entete-page: — 25 — -->
 
 Dans cette perspective, l’article premier de la loi comporterait :
 
@@ -559,7 +537,6 @@ Les développements infra concernent exclusivement l’Assemblée nationale, pre
 Lors de la présentation du projet devant la commission des Finances, la ministre de l’Économie utilise « la métaphore de la moisson » supposée illustrer l’ensemble du projet de loi, la mesure relative aux heures supplémentaires étant qualifiée de « l’étape du mûrissement », « au point de rencontre du social, du fiscal et du financier ». Selon la ministre, c’est la mesure « qui coûtera le plus mais aussi qui libérera le plus le travail » : « Cette disposition incitera donc fortement les salariés à effectuer des heures supplémentaires et contribuera à accroître le pouvoir d’achat de ceux qui choisiront de travailler plus, sans que cela ne soit imposé à quiconque ni que soit modifiée la durée légale du travail. On peut donc bien parler d’un soutien à la valeur travail. » La ministre illustre son propos par un exemple concret : « un salarié payé 1 500 euros bruts dans une petite entreprise verra, s’il effectue chaque semaine quatre heures supplémentaires, soit 39 heures au lieu de 35, ses revenus annuels augmenter de 2 500 euros (1) ! ».
 
 <!-- p. 25 -->
-<!-- entete-page: — 26 — -->
 
 - La discussion en séance publique
 
@@ -576,7 +553,6 @@ L’objectif de croissance du nombre d’heures supplémentaires est présenté 
 (1) La troisième partie du présent rapport (cf. infra) précise les gains nets de revenus pour les salariés, suscités par la mesure. (2) Ce montant comprend la rémunération des heures supplémentaires ainsi effectuées. Le gain total est fonction de la situation de l’entreprise et du gain fiscal, lui-même fonction des revenus totaux du foyer et de sa composition.
 
 <!-- p. 26 -->
-<!-- entete-page: — 27 — -->
 
 gagner plus, et donc d’avoir plus de croissance et ainsi plus d’emplois. C’est cela, le cercle vertueux du choc de confiance. »
 
@@ -603,7 +579,6 @@ Trois dispositions de l’article premier de la loi Tepa bénéficient au salari
 - la réduction de cotisations salariales (article L. 241-17 nouveau du code de la sécurité sociale), (1) Le terme désigne l’écart entre le coût salarial total supporté par l’employeur et le revenu net disponible du salarié. Cet écart est notamment constitué des cotisations et contributions sociales et de l’impôt sur le revenu.
 
 <!-- p. 27 -->
-<!-- entete-page: — 28 — -->
 
 - l’accroissement de la majoration de la rémunération des heures supplémentaires pour les salariés employés dans les entreprises employant au plus 20 salariés (1).
 
@@ -634,7 +609,6 @@ Le IV de l’article premier de cette loi dispose que les allègements sociaux e
 [^296]: 296 du 31 mars 2005 portant réforme de l'organisation du temps de travail dans l'entreprise (cf. infra, annexe n° 2). (2) Allègement de cotisations sur les bas salaires.
 
 <!-- p. 28 -->
-<!-- entete-page: — 29 — -->
 
 31 décembre 2009, et aux rémunérations versées au titre de la conversion monétaire du repos compensateur de remplacement.
 
@@ -659,7 +633,6 @@ C’est en référence à cet article du CGI que sont rédigés les deux article
 (1) Rapport n° 62, fait au nom de la commission des Finances, de l’économie générale et du plan sur le projet de loi en faveur du travail, de l’emploi et du pouvoir d’achat, par M. Gilles Carrez, rapporteur général. (2) Instruction 5F-13-08 (NOR : ECE L 08 20621 J) n° 58 du 30 mai 2008.
 
 <!-- p. 29 -->
-<!-- entete-page: — 30 — -->
 
 # b) Les rémunérations concernées et les modalités de l’exonération
 
@@ -680,7 +653,6 @@ L’exonération est aussi applicable aux salariés, cadres ou non cadres, dont 
 Carrez, « une telle définition permet […] d’éviter les éventuels abus qui résulteraient de la définition de durées anormalement faibles dans des forfaits, le risque étant d’autant plus élevé que ces forfaits sont négociés au niveau individuel alors que les durées fixées dans les autres cas le seront par la négociation collective ». (4) Durée considérée comme équivalente à 1 607 heures de travail ou à 35 heures par semaine.
 
 <!-- p. 30 -->
-<!-- entete-page: — 31 — -->
 
 L’exonération est aussi, notamment, applicable aux rémunérations versées aux salariés à temps partiel au titre des heures complémentaires de travail (dans la limite du dixième de la durée contractuelle du travail) et aux salaires versés par les particuliers employeurs au titre des heures supplémentaires. Des dispositions spécifiques concernent les cas des assistants maternels et les « éléments de rémunération » versés aux agents publics (titulaires ou non titulaires) au titre des heures supplémentaires, selon des modalités prévues par décret.
 
@@ -701,7 +673,6 @@ S’agissant des agents publics, la loi impose de prendre en compte les élémen
 (1) Et notamment lorsque le taux de majoration est fixé par un accord de groupe, d’entreprise ou d’établissement. (2) Décret n° 2007-1430 du 4 octobre 2007 portant application de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, fixant les éléments de rémunération versés aux agents publics au titre des heures supplémentaires réalisées et le taux de réduction des cotisations salariales de sécurité sociale.
 
 <!-- p. 31 -->
-<!-- entete-page: — 32 — -->
 
 # c) Les obligations relatives à l’application de l’exonération de l’impôt sur le revenu
 
@@ -724,7 +695,6 @@ Le X de l’article premier de la loi Tepa dispose que les représentants du per
 (1) Date d’adoption du projet en Conseil des ministres. (2) Cet article du code du travail aménage le cas où un accord collectif organise une variation de la durée de travail hebdomadaire sur tout ou partie de l'année.
 
 <!-- p. 32 -->
-<!-- entete-page: — 33 — -->
 
 L’employeur doit porter dans la déclaration annuelle des données sociales (DADS) – ou, s’il ne relève pas du régime général de sécurité sociale, dans une déclaration spécifique – le nombre d’heures supplémentaires ou complémentaires (ou le nombre de jours auxquels le salarié a renoncé) qui ouvrent droit à l’exonération d’impôt sur le revenu. L’employeur précise également le montant de la rémunération correspondante. Le montant des rémunérations considérées est, à partir de la DADS, pré-imprimé par l’administration sur les cases concernées de la déclaration d’ensemble des revenus du contribuable. Celui-ci doit vérifier l’exactitude de ce montant et, en cas d’erreur, le modifier.
 
@@ -745,7 +715,6 @@ Elle garantit également une certaine égalité de traitement entre des salarié
 [^16]: 16 251 € pour les personnes célibataires, veuves ou divorcées et 32 498 € pour les personnes soumises à une imposition commune. De plus, les revenus d'activité de 2010 de chaque personne susceptible de bénéficier de la PPE dans le foyer fiscal doivent être compris entre 3 743 € et un plafond fixé selon la situation familiale.
 
 <!-- p. 33 -->
-<!-- entete-page: — 34 — -->
 
 3.– Un dispositif d’application très large de réduction de cotisations salariales et d’allègements des cotisations dues par les employeurs
 
@@ -764,7 +733,6 @@ Afin de créer deux nouvelles réductions et déductions de cotisations sociales
 (1) L’éligibilité à la PPE et son montant sont également conditionnés par les revenus d’activité. Or les rémunérations versées au titre des heures supplémentaires, exonérées d’impôt sur le revenu, ne sont pas intégrées aux revenus d’activité. Un travail de simulation du calcul de la PPE réalisé par l’administration fiscale à la demande des rapporteurs indique que la dépense au titre de la PPE serait diminuée de 434 millions d’euros si les rémunérations des heures supplémentaires déclarées en 2009 étaient réintégrés aux revenus d’activité.
 
 <!-- p. 34 -->
-<!-- entete-page: — 35 — -->
 
 Ces dispositions législatives ont fait l’objet des textes réglementaires d’application suivants :
 
@@ -785,7 +753,6 @@ Ouvrent droit à la réduction de cotisations salariales les rémunérations ver
 (1) Paru au JO du 25 septembre 2007.
 
 <!-- p. 35 -->
-<!-- entete-page: — 36 — -->
 
 - Modalités de calcul de la réduction proportionnelle des cotisations salariales de sécurité sociale : une exonération de cotisations sociales salariales
 
@@ -816,7 +783,6 @@ Le taux de la réduction correspond au rapport entre la somme des cotisations et
 Tepa, sur des données fournies par la Direction de la sécurité sociale.
 
 <!-- p. 36 -->
-<!-- entete-page: — 37 — -->
 
 Le décret n° 2008-76 du 24 janvier 2008 a appliqué la mesure aux salariés relevant des régimes spéciaux mentionnés à l’article L. 711-1 du code de la sécurité sociale.
 
@@ -837,7 +803,6 @@ Le II de l’article L. 241-17 nouveau du code de la sécurité sociale dispose 
 (1) Il n’y a donc pas d’imputation sur les montants dus de CSG et de CRDS.
 
 <!-- p. 37 -->
-<!-- entete-page: — 38 — -->
 
 permet d’éviter la complexité supplémentaire qu’aurait suscitée un système de remboursement des cotisations par l’administration sociale.
 
@@ -868,7 +833,6 @@ L’application de cet article du code de la sécurité sociale a été ensuite 
 (1) Cette disposition trouve son origine dans un amendement déposé par le rapporteur M. Gilles Carrez. (2) 14,51 x 1,25 x 8. (3) 2 200 + 145,10. (4) 145,10 x 21,46 %. (5) 2 345,10 euros x 7,50 % ; ce dernier pourcentage représente la somme du taux de cotisation salariale d’assurance maladie et de la cotisation d’assurance vieillesse.
 
 <!-- p. 38 -->
-<!-- entete-page: — 39 — -->
 
 du code de la sécurité sociale, qui a fixé les montants des déductions forfaitaires. Lors des débats, le Gouvernement avait informé les parlementaires du niveau de ces montants.
 
@@ -889,7 +853,6 @@ Le I de l’article L. 241-18 nouveau du code de la sécurité sociale dispose q
 La déduction s’applique aux rémunérations versées au titre des heures supplémentaires ou de toute autre durée du travail entrant dans le champ d’application fiscal. Cependant, afin de ne pas encourager le développement du temps partiel au détriment des durées de travail à temps plein, les rémunérations versées au titre des heures complémentaires ne sont pas concernées par le bénéfice des déductions forfaitaires.
 
 <!-- p. 39 -->
-<!-- entete-page: — 40 — -->
 
 - Majoration de la déduction forfaitaire pour les entreprises comptant au plus 20 salariés
 
@@ -906,7 +869,6 @@ Or ces dispositions dérogatoires sont supprimées à compter du 1er octobre 200
 (1) L’imputation sur le contingent se déclenchait à la 36e heure.
 
 <!-- p. 40 -->
-<!-- entete-page: — 41 — -->
 
 - Imputation de la déduction sur l’ensemble des cotisations dues par les employeurs et conditions de cumul
 
@@ -925,7 +887,6 @@ Comme pour la réduction de cotisations salariales, le bénéfice de la déducti
 La loi du 21 août 2007 met en place pour ces entreprises une condition supplémentaire. Les entreprises bénéficiant de la déduction forfaitaire doivent respecter les dispositions du règlement CE n° 1998/2006 du 15 décembre 2006 relatif aux aides de minimis qui permet l’octroi d’aides sans obligation de notification à condition qu’elles ne dépassent pas un certain plafond d’aides par entreprise, pour une période de trois exercices fiscaux, dont l’exercice en cours. Comme le prescrit la circulaire précitée de la DSS, le montant de la déduction forfaitaire des cotisations patronales et des autres aides entrant dans le champ du règlement précité ne doit pas excéder 200 000 euros sur une période de trois ans. (1) Cette disposition est issue d’un amendement du rapporteur M. Gilles Carrez.
 
 <!-- p. 41 -->
-<!-- entete-page: — 42 — -->
 
 # c) La modification du calcul de l’allègement général sur les bas salaire (dit « allègement Fillon »)
 
@@ -946,7 +907,6 @@ Compte tenu de son mode de calcul, le coefficient varie en fonction de la rémun
 Il a été jugé paradoxal et pour le moins contre-productif que la réalisation d’heures supplémentaires, que la loi Tepa entendait favoriser, soit la source de la diminution d’un avantage antérieurement consenti aux employeurs concernant les bas salaires.
 
 <!-- p. 42 -->
-<!-- entete-page: — 43 — -->
 
 La modification du calcul de l’ « allègement Fillon », telle que prévue dans le projet de loi initial, a fait l’objet d’une profonde réforme via un amendement gouvernemental. L’amendement adopté au Sénat a réécrit l’article L. 241-13 du code de la sécurité sociale. Le V de l’article premier de la loi Tepa procède donc à deux modifications importantes du calcul de l’allègement général sur les bas salaires :
 
@@ -965,7 +925,6 @@ Les économistes Pierre Cahuc et Stéphane Carcillo, entendus par les rapporteur
 (1) Ce mode de calcul permet de prendre en compte des rémunérations ne correspondant pas à des heures de travail effectives (temps de pause, d’astreinte) ou relatives à des compensations financières accordées en contrepartie d’un temps de repos non pris (indemnité compensatrice de congés payés par exemple). Il permettait donc de diminuer le montant des allègements. Le mode de calcul des allègements a depuis été modifié mais ces modifications n’ont pas concerné l’exclusion des heures supplémentaires.
 
 <!-- p. 43 -->
-<!-- entete-page: — 44 — -->
 
 Cette politique n’a cependant pas été appliquée avec l’ampleur qu’a connue la France ; ainsi, les expériences étrangères exonèrent uniquement la majoration de la rémunération. Dans ce cas, la partie de la rémunération correspondant à l’heure « normale » n’était pas exonérée. De plus, l’utilisation de cette politique est plafonnée. Enfin, l’utilisation de cet instrument à l’étranger n’a parfois pas été durable, comme le montre le cas de l’Italie.
 
@@ -978,7 +937,6 @@ Les allègements de cotisations de sécurité sociale dues par les employeurs so
 Le caractère innovant de la mesure Tepa réside plutôt dans deux dimensions : l’objet de cette politique, et son outil principal. C’est en effet la première fois qu’une politique publique prend pour cible les heures supplémentaires, qui constituent un élément de la durée du travail. De plus, il est assez innovant qu’une politique publique utilise l’outil de la réduction de cotisations de sécurité sociale dues par les salariés.
 
 <!-- p. 44 -->
-<!-- entete-page: — 45 — -->
 
 # II. PEU D’ÉTUDES PRÉALABLES COMMUNIQUÉES AU PARLEMENT MAIS UNE MISE EN APPLICATION EXPRESS
 
@@ -1001,7 +959,6 @@ Le projet de loi Tepa n’était pas accompagné d’une étude d’impact. Cert
 (1) Pour la définition du concept, le lecteur pourra utilement se référer au rapport d’information n° 2094 fait au nom du CEC sur les critères de contrôle des études d’impact accompagnant les projets de loi, par MM. Claude Goasguen et Jean Mallot, députés (novembre 2009).
 
 <!-- p. 45 -->
-<!-- entete-page: — 46 — -->
 
 2.– L’insuffisante information du Parlement
 
@@ -1020,7 +977,6 @@ Les rapporteurs ont eu connaissance d’une fiche préparée par la Dares à l�
 (1) Rapport remis en janvier 2009.
 
 <!-- p. 46 -->
-<!-- entete-page: — 47 — -->
 
 Le document prévoyait que la mesure aurait un effet limité de réduction du coût du travail (- 0,1 % du coût mensuel total) et donc sur la demande de travail par les entreprises (équivalent de + 7500 à 15 000 équivalents ETP, résultat variant selon les hypothèses d’élasticité de la demande de travail à son coût). Il estimait que la mesure aurait un effet plus sensible sur les revenus des salariés mais « complexes » sur l’offre de travail des ménages, notamment parce que la décision de faire réaliser les heures supplémentaires relève des prérogatives de l’employeur et parce que le mode de financement présente une grande importance. En l’absence de financement (1), la mesure envisagée aurait un impact positif sur le volume d’heures travaillées et serait globalement neutre sur le nombre d’emplois.
 
@@ -1043,7 +999,6 @@ Ce délai de publication assez long (3) doit-il être interprété à l’aune d
 (1) Par redéploiement de dépenses ou prélèvements obligatoires supplémentaires. (2) Selon M. Pierre Joly, le rapport aurait été rendu public le 29 mai 2007. (3) À titre de comparaison, le récent rapport du CAE sur « L’émergence de la Chine : impact économique et implications de politique économique », présenté au Gouvernement le 20 mai 2011, a été rendu public le 20 juin (source : site Internet du CAE).
 
 <!-- p. 47 -->
-<!-- entete-page: — 48 — -->
 
 à l’efficacité à attendre de la mesure : « la détaxation des heures supplémentaires aurait un effet incertain sur l’emploi, encourageant des comportements de fraude et favorisant les insiders (ceux qui ont des revenus d’activité) vis-à-vis des outsiders (1), avec le risque d’un coût non négligeable pour les finances publiques. »
 
@@ -1068,7 +1023,6 @@ Il faut donc souligner la grande réactivité des administrations concernées, d
 [^20]: 20 salariés au plus.
 
 <!-- p. 48 -->
-<!-- entete-page: — 49 — -->
 
 1.– La publication rapide des textes réglementaires d’application
 
@@ -1085,7 +1039,6 @@ Il a fallu également procéder à la modification rapide des logiciels de paie.
 (1) Le programme de qualité et d’efficience « Financement » annexé au projet de loi de financement de la sécurité sociale pour 2011, dans sa Partie II « Objectifs / Résultats » – « Objectif n° 4 : Simplifier les procédures de financement », montre bien la complexité accrue introduite par l’article premier de la loi Tepa : entre 2007 et 2008, le nombre de BRC stagne mais le nombre de lignes de BRC augmente de plus de 18 %. Le dispositif de l’article premier de la loi Tepa a accru les obligations des employeurs et a alourdi le suivi administratif du temps de travail.
 
 <!-- p. 49 -->
-<!-- entete-page: — 50 — -->
 
 significatif ont ainsi été accordées aux entreprises qui ont éprouvé des difficultés à bien évaluer leurs droits.
 
@@ -1112,7 +1065,6 @@ Le XIV de l’article premier de la loi Tepa, dans sa rédaction issue de cet am
 - l’impact sur l’économie nationale et les finances publiques de cette évolution ;
 
 <!-- p. 50 -->
-<!-- entete-page: — 51 — -->
 
 - l’évolution des salaires dans les entreprises selon l’importance de leur recours aux heures supplémentaires, complémentaires et choisies ;
 
@@ -1129,7 +1081,6 @@ Un autre courrier fut envoyé à Mme Christine Lagarde le 18 janvier 2009, deman
 (1) En annexes 4 et 5 se trouvent les copies des deux courriers du président de la commission des Finances et les réponses du ministre.
 
 <!-- p. 51 -->
-<!-- entete-page: — 52 — -->
 
 B. L’ÉVALUATION PARLEMENTAIRE DE L’EFFICACITÉ DU DISPOSITIF
 
@@ -1154,7 +1105,6 @@ Le suivi de l’application du dispositif est donc très segmenté. Il ne porte 
 (1) Rapport de la commission des Finances sur le projet de loi de finances pour 2011.
 
 <!-- p. 52 -->
-<!-- entete-page: — 53 — -->
 
 2.– L’évaluation approfondie du dispositif, tant parlementaire que gouvernementale, restait à réaliser
 
@@ -1177,7 +1127,6 @@ Compte tenu notamment du peu de recul disponible, le rapport restait beaucoup pl
 Bapt (groupe SRC).
 
 <!-- p. 53 -->
-<!-- entete-page: — 54 — -->
 
 - La proposition de loi du député Alain Vidalies « pour l’augmentation des salaires et la protection des salariés et des chômeurs »
 
@@ -1198,7 +1147,6 @@ Les travaux de la Cour des comptes ont été fournis, notamment dans le cadre du
 (1) Enregistrée à la Présidence de l’Assemblée nationale le 8 avril 2009. (2) Tome III du Rapport général fait au nom de la commission des Finances sur le projet de loi de finances pour 2011, adopté par l’Assemblée nationale, par M. Philippe Marini, sénateur, rapporteur général. Tome III : Moyens des politiques publiques et dispositions spéciales, Annexe n° 31, Travail et emploi. (3) Le Conseil des prélèvements obligatoires est chargé d'apprécier l'évolution et l'impact économique, social et budgétaire de l'ensemble des prélèvements obligatoires, ainsi que de formuler des recommandations sur toute question relative aux prélèvements obligatoires (loi n° 2005-358 du 20 avril 2005). Le Conseil des prélèvements obligatoires est présidé par M. Didier Migaud, Premier président de la Cour des comptes et comprend parmi ses membres M. Alain Pichon, Président de chambre à la Cour des comptes, ainsi que des personnalités qualifiées. Son secrétariat est assuré par la Cour. (4) Les développements infra reprendront en partie les analyses du CPO.
 
 <!-- p. 54 -->
-<!-- entete-page: — 55 — -->
 
 # c) La révision des dépenses fiscales menée par le Gouvernement inclut l’article premier de la loi Tepa
 
@@ -1209,7 +1157,6 @@ L’article 12 de la loi de programmation des finances publiques pour la périod
 Selon les informations recueillies par les rapporteurs, c’est bien l’ensemble du dispositif de l’article premier de la loi Tepa qui fera l’objet de l’évaluation, et pas uniquement son volet fiscal.
 
 <!-- p. 55 -->
-<!-- entete-page: — 56 — -->
 
 # DEUXIÈME PARTIE : LE MÉCANISME N’A PAS PRODUIT
 
@@ -1238,7 +1185,6 @@ Les conditions macro-économiques ont ensuite profondément changé. Les années
 (1) Ce taux dégagé par la théorie économique correspond schématiquement au « taux de chômage d’équilibre » ; il s’agit d’un « taux plancher » correspondant notamment aux frictions et rigidités du marché du travail. Le taux de chômage diminua ensuite à 7,4 % en 2008.
 
 <!-- p. 56 -->
-<!-- entete-page: — 57 — -->
 
 2.– Une mesure, cinq cibles : volume d’heures supplémentaires, revenus des salariés, temps de travail des salariés, croissance et niveau de l’emploi
 
@@ -1267,7 +1213,6 @@ L’idée présidant au dispositif est bien d’inciter à changer les comportem
 L’augmentation de la rémunération nette de l’heure supplémentaire est présumée emporter deux effets.
 
 <!-- p. 57 -->
-<!-- entete-page: — 58 — -->
 
 D’une part, elle augmentera les revenus des salariés. D’autre part, elle est censée les conduire à accroître leur offre de travail, incitant certains à revenir sur le marché du travail et à occuper un emploi (cet « effet d’offre » est accru, en théorie, s’agissant des personnes employées à temps partiel, dans la mesure où elles sont réputées susceptibles de pouvoir moduler la quantité d’heures de travail qu’elles effectuent).
 
@@ -1284,7 +1229,6 @@ L’évaluation de l’efficacité du volet « travailler plus » de la mesure p
 Les données extraites des déclarations de revenus ne permettent pas de quantifier le nombre d’heures supplémentaires exonérées. Elles identifient le nombre de personnes en déclarant et le nombre de foyers concernés, ainsi que le volume des rémunérations versées à ce titre. Le tableau suivant, qui recense les données fiscales les plus récentes communiquées aux rapporteurs, montre notamment le faible nombre de foyers fiscaux où plus d’un membre effectue des heures supplémentaires, complémentaires ou choisies rémunérées ayant fait l’objet d’une déclaration. Il livre également des données intéressantes quant au nombre de foyers fiscaux non imposables déclarant des heures supplémentaires.
 
 <!-- p. 58 -->
-<!-- entete-page: — 59 — -->
 
 <!-- tableau id=p058-t107 pages=58 -->
 - **Titre** : VOLET FISCAL DE L’EXONÉRATION DE L’IMPÔT SUR LE REVENU DES HEURES COMPLÉMENTAIRES ET SUPPLÉMENTAIRES 2008-2010
@@ -1310,7 +1254,6 @@ Le tableau suivant donne des indications sur le nombre total d’heures supplém
 (1) S’agissant du nombre de bénéficiaires en 2009, il existe un hiatus entre les données issues de l’annexe 5 au projet de loi de financement de la sécurité sociale – PLFSS et les données du tome II de l’annexe « Voies et moyens » au projet de loi de finances – PLF : l’annexe au PLFSS 2011 indique un nombre d’« effectifs exonérés » de 5 160 000 ; l’annexe au PLF 2011 indique un nombre de « bénéficiaires » de 8 800 000 ménages. L’écart serait imputable aux champs différents : le champ retenu par la DSS n’inclut pas les fonctionnaires et exclut les rémunérations non éligibles aux allègements Fillon. De plus, la DSS raisonne en « poste de travail » ; or un poste de travail peut être occupé par plusieurs salariés dans un exercice donné, chaque salarié pouvant déclarer des heures supplémentaires. (2) Les foyers dont au moins l’un des membres a déclaré des heures supplémentaires éligibles. (3) Évaluation DLF sur la base de l’exploitation de 500 000 déclarations de revenus 2009 (4) Source : données de l’INSEE, secteur privé et administrations.
 
 <!-- p. 59 -->
-<!-- entete-page: — 60 — -->
 
 ÉVOLUTION DU NOMBRE D’HEURES SUPPLÉMENTAIRES
 
@@ -1348,7 +1291,6 @@ L’autre particularité est que l’activité des personnels relevant des trois
 S’agissant des fonctions publiques, l’application du dispositif est donc limitée à ses volets relatifs à l’exonération de cotisations salariales et à l’exonération fiscale, le tout à l’avantage exclusif de l’agent public dont les revenus augmentent. La mesure a néanmoins bénéficié aux employeurs publics en facilitant la réalisation d’heures supplémentaires par des agents mieux rémunérés et donc supposés plus motivés.
 
 <!-- p. 60 -->
-<!-- entete-page: — 61 — -->
 
 L’article premier du décret n° 2007-1430 du 4 octobre 2007 portant application aux agents publics de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat liste de manière exhaustive les dispositifs permettant le bénéfice de l’exonération fiscale et de l’exonération de cotisations salariales. Applicable aux trois fonctions publiques, l’article 2 du décret met en place un système rigoureux de contrôle du décompte des heures supplémentaires ; ainsi, seules les heures supplémentaires liées à l’activité principale du fonctionnaire (1) sont éligibles au dispositif.
 
@@ -1365,7 +1307,6 @@ La Cour des comptes a présenté en septembre 2010 devant la commission des Fina
 (1) Cette disposition exclut, par exemple, la prise en compte des activités d’enseignement annexes, dans d’autres établissements. (2) « Les conditions d’une stabilisation en valeur de la masse salariale de l’État », communication à la commission des Finances de l’Assemblée nationale. (3) Ces problématiques feront l’objet d’analyses plus approfondies dans le rapport d’évaluation de la RGPP, également inscrit au programme de travail du CEC.
 
 <!-- p. 61 -->
-<!-- entete-page: — 62 — -->
 
 Contrairement à la situation prévalant dans le secteur privé (cf. infra), des données relatives aux heures supplémentaires des fonctionnaires de l’État, antérieures à l’application de la réforme étaient disponibles ; c’était notamment le cas des effectifs concernés et des revenus tirés des heures supplémentaires effectués. Il n’a en revanche pas été possible de recueillir des données portant sur le nombre d’heures concernées. Sur le champ des dépenses en personnel de l’État, les chiffres sont les suivants :
 
@@ -1386,7 +1327,6 @@ LES HEURES SUPPLÉMENTAIRES DANS LA FONCTION PUBLIQUE D’ÉTAT,
 Le nombre d’agents concernés constitue environ un cinquième du nombre total des fonctionnaires de l’État (3) : le dispositif n’est donc pas appliqué de manière aussi massive que dans le secteur privé. Le nombre d’agents concernés par le versement de rémunérations pour heures supplémentaires n’augmente que faiblement entre 2006 et 2010. Il semble donc que l’application du nouveau dispositif soit assez concentrée, probablement sur les fonctionnaires bénéficiant des « retours catégoriels » et les fonctionnaires dont le régime indemnitaire est peu favorable. Selon les données fournies par la DGAFP, le dispositif bénéficie (1) Données de la Direction générale de la fonction publique. Les effectifs concernent les bénéficiaires d’au moins un dispositif d’heures supplémentaires dans l’année. (2) Rappel : cette somme n’est pas l’avantage en termes d’exonérations de cotisations salariales mais son assiette. (3) 2,42 millions au 31 décembre 2008 selon le site Internet http://www.fonction-publique.gouv.fr/rubrique113.html principalement aux agents titulaires, et parmi eux, aux enseignants (1) et aux agents des catégories B et C. Les autres bénéficiaires à titre principal sont les policiers, les personnels de l’administration pénitentiaire et les conducteurs automobiles. Il est à noter que si les bénéficiaires sont à parts égales des hommes et des femmes, les montants versés aux hommes sont plus importants (58 % contre 42 %), ce qui pourrait être imputable aux différences globales constatées de niveaux de rémunération.
 
 <!-- p. 62 -->
-<!-- entete-page: — 63 — -->
 
 Malgré l’absence d’effets incitatifs visant les employeurs, les dépenses totales au titre des heures supplémentaires augmentent significativement entre 2007 et 2008, hausse qu’on peut imputer :
 
@@ -1411,7 +1351,6 @@ Sur l’ensemble des établissements adhérents à la FHF, le volume d’heures 
 s’est imputé sur les cotisations dues à la CNRACL.
 
 <!-- p. 63 -->
-<!-- entete-page: — 64 — -->
 
 réalisation d’heures supplémentaires (1). Le recours à l’intérim semble avoir légèrement diminué.
 
@@ -1434,7 +1373,6 @@ Le rapport indique également que sur 15 mois d’application, la mesure a port�
 (1) Elle conduit néanmoins à une fatigue accrue des personnels concernés. (2) Ministère du budget, des comptes publics, de la fonction publique et de la réforme de l’Etat.
 
 <!-- p. 64 -->
-<!-- entete-page: — 65 — -->
 
 # II. L’EFFICACITÉ DU VOLET DE LA MESURE INCITANT AU « TRAVAILLER PLUS » N’A PAS ÉTÉ CONSTATÉE
 
@@ -1459,7 +1397,6 @@ En outre, l’évaluation doit tenir compte de deux facteurs spécifiques rendan
 L’un des points les plus délicats de la démarche d’évaluation tient à l’absence de la mesure fiable du nombre d’heures supplémentaires avant le 1er octobre 2007. C’est la raison pour laquelle en 2007, lors de la préparation du projet de loi, la Dares avait estimé, sur la base des données alors disponibles, le nombre d’heures supplémentaires à 900 millions d’heures. Ce chiffre s’est révélé excessif (cf. infra, les développements sur les causes de cette surestimation). En conséquence, les coûts prévisionnels de la mesure avaient été surestimés.
 
 <!-- p. 65 -->
-<!-- entete-page: — 66 — -->
 
 - Un changement de la mesure des heures supplémentaires après le 1er octobre 2007
 
@@ -1476,7 +1413,6 @@ En octobre 2008, une publication de la Dares (4) a estimé, sur la base d’enqu
 supplémentaires rémunérées des salariés des secteurs concurrentiels en 2006 » Odile Chagny et Bruno Découdré, octobre 2008.
 
 <!-- p. 66 -->
-<!-- entete-page: — 67 — -->
 
 de la loi Tepa ont eu un effet à la hausse du montant total des heures supplémentaires entre 2006 et 2007 : d’une part, le dynamisme de la conjoncture, et, d’autre part, les conséquences de la modification du cadre règlementaire relative aux conséquences de l’annulation du régime d’« équivalence » dans les hôtels, cafés et restaurants (1).
 
@@ -1497,7 +1433,6 @@ Une étude de la Dares a ainsi montré, sur la base d’enquêtes, que le nombre
 (1) Cela a conduit mécaniquement à requalifier en heures supplémentaires les heures effectuées par les salariés comprises entre la durée équivalente (39 heures) et la durée légale du travail. (2) Dans une approche exhaustive, ces coûts supplémentaires devraient, en toute logique, s’imputer sur les suppléments de revenus procurés par la loi Tepa. (3) Dares, premières synthèses, n° 0.81, février 2007 : « Des conflits du travail plus nombreux et plus diversifiés » (enquête REPONSE ayant conduit à interroger 2 930 représentants de la direction, 1 970 représentants du personnel et 7 940 salariés).
 
 <!-- p. 67 -->
-<!-- entete-page: — 68 — -->
 
 De plus, les spécialistes des ressources humaines estiment qu’avant 2007, et encore aujourd’hui, la mesure exacte du volume d’heures supplémentaires effectivement travaillées est difficile. Dans certains cas, la décision d’effectuer et de déclarer une heure supplémentaire relève des décisions conjointes de l’employeur (voire de l’encadrement) et du salarié. L’heure supplémentaire serait ainsi, pour reprendre les termes d’un professionnel des relations du travail entendu par les rapporteurs, une « zone grise » du droit du travail, relevant d’accords informels entre les salariés et leur encadrement. En particulier, l’heure supplémentaire individuelle – qui n’est pas intégrée à des horaires collectifs – est parfois effectuée à l’initiative du salarié. Cette dernière observation est surtout valable pour les salariés qualifiés, ces derniers ayant particulièrement bénéficié du dispositif (cf. infra, troisième partie).
 
@@ -1514,7 +1449,6 @@ L’appréciation du « travailler plus » doit s’analyser dans la globalité 
 C’est pourquoi la démarche d’évaluation pose la question de savoir si la mesure a permis de créer des heures supplémentaires « supplémentaires », c’est-à-dire des heures de travail effectives créées et directement imputables au dispositif. Cette démarche impose de se pencher sur les évolutions respectives des heures supplémentaires et de la durée globale de travail. Celles-ci dépendent directement du caractère incitatif de la mesure sur l’employeur.
 
 <!-- p. 68 -->
-<!-- entete-page: — 69 — -->
 
 3.– L’effet de la mesure sur le coût du travail est ambigu
 
@@ -1533,7 +1467,6 @@ La mesure conduit bien à une diminution du coût de l’heure supplémentaire d
 (1) La disposition dérogatoire devait expirer au 31 décembre 2008 et le coût de ces heures supplémentaires aurait donc augmenté en tout état de cause au 1er janvier 2009.
 
 <!-- p. 69 -->
-<!-- entete-page: — 70 — -->
 
 Néanmoins, la mesure, malgré la majoration de la déduction forfaitaire de cotisations sociales patronales, a pu accroître, sur l’année 2008, le coût du travail pour d’autres entreprises, comme le montre le tableau suivant établi par l’institut COE-Rexecode.
 
@@ -1566,7 +1499,6 @@ Quant à l’effet global macro-économique sur le coût du travail, il est fonc
 - du nombre d’heures supplémentaires réalisées par ces salariés et de la proportion des rémunérations considérées dans la masse salariale totale (sur le champ de l’Acoss, l’assiette des heures supplémentaires représente environ 3,5 % de la masse salariale totale). (1) Source : Insee première n° 1174, janvier 2008, périmètre « privé et semi-public », poste à temps complet.
 
 <!-- p. 70 -->
-<!-- entete-page: — 71 — -->
 
 Selon certaines études (cf. supra, note de la Dares rédigée à l’été 2007), le coût du travail diminuerait globalement de 0,1 %. Cette diminution apparemment très faible doit être cependant nuancée : en effet, c’est plutôt la diminution du coût du travail « en marginal » – celui de l’heure supplémentaire effectuée par un même salarié – qui est visée par la mesure, objectif plus ou moins atteint selon la taille de l’entreprise et le niveau de rémunération (cf. supra).
 
@@ -1587,7 +1519,6 @@ En termes de politiques publiques, l’effet d’aubaine peut être défini comm
 Transposé au présent dispositif, l’effet d’aubaine correspond au cas où la mesure subventionne massivement des heures supplémentaires, qui, de toutes façons, auraient été réalisées. Ce risque théorique est effectivement important puisque la mesure s’applique à l’intégralité du « stock » d’heures supplémentaires préexistantes. Elle ne se limite pas à subventionner l’augmentation de ce stock, c’est-à-dire les heures supplémentaires « supplémentaires ».
 
 <!-- p. 71 -->
-<!-- entete-page: — 72 — -->
 
 En termes de politiques publiques, les comportements d’optimisation sont relativement fréquents. Ils désignent les cas où, si les acteurs concernés par la subvention publique ont bien modifié leurs comportements en fonction de l’aide perçue, leurs actions sont essentiellement destinées à maximiser la subvention publique. Le dispositif d’incitation publique fonctionne (les comportements ont bien changé) mais il perd en efficience.
 
@@ -1608,7 +1539,6 @@ Les données disponibles tendent à montrer qu’une part importante d’entrepr
 (1) Dares, Premières synthèses, octobre 2008, n° 40.5 (2) Au 31 décembre 2009, selon la Dares, 17,7 % des effectifs salariés sont employés dans des entreprises dont l’horaire collectif est supérieur à 35 heures ; ce taux était de 18,4 % au 31 décembre 2007 (source : Dares indicateurs, enquête trimestrielle sur l’activité et les conditions d’emploi de la main-d’œuvre (Acemo) – l’enquête porte sur les entreprises de 10 salariés ou plus.
 
 <!-- p. 72 -->
-<!-- entete-page: — 73 — -->
 
 La loi Tepa a pu contribuer à changer ces comportements : l’employeur a été incité à déclarer des heures supplémentaires effectives, heures jusqu’alors payées mais pas rémunérées en tant qu’heures supplémentaires (voire pas rémunérées). Des primes ont pu être transformées en paiement d’heures supplémentaires.
 
@@ -1631,7 +1561,6 @@ Sans même s’interroger sur la nature des heures supplémentaires identifiées
 - variation du recours aux heures supplémentaires par les entreprises (le recours pouvant être, à l’échelle d’une entreprise, réduit ou massif).
 
 <!-- p. 73 -->
-<!-- entete-page: — 74 — -->
 
 # a) Le nombre total d’heures supplémentaires des salariés du secteur privé a légèrement diminué entre 2007 et 2010
 
@@ -1659,7 +1588,6 @@ Le volume total d’heures supplémentaires est ensuite affecté par la crise de
 (1) Cf. note de bas de page supra sur le hiatus entre les données fiscales et sociales.
 
 <!-- p. 74 -->
-<!-- entete-page: — 75 — -->
 
 - Si la baisse du nombre total d’heures supplémentaires entre 2007 et 2010 indique apparemment une faible efficacité du dispositif, celle-ci doit être interprétée avec précaution
 
@@ -1682,7 +1610,6 @@ Les données estimées relatives au « temps de travail moyen » des salariés s
 - la durée moyenne hebdomadaire : elle estime la durée individuelle moyenne hebdomadaire sans évènements exceptionnels, y compris les heures supplémentaires ;
 
 <!-- p. 75 -->
-<!-- entete-page: — 76 — -->
 
 - la durée annuelle effective de travail est une estimation de la durée effective de travail excluant les congés et incluant les heures supplémentaires ; cette dernière donnée est la plus pertinente s’agissant de la présente évaluation.
 
@@ -1705,7 +1632,6 @@ L’évolution de ces données de temps de travail entre 2007 et 2009 n’est pa
 (1) Source Dares (Enquêtes emploi de l’Insee), champ des salariés à temps complet. (2) Les modalités de l’étude menée par la Dares sont différentes entre les périodes 1993-1994 et 2008-2009. (3)  (cf. annexe n° 7).
 
 <!-- p. 76 -->
-<!-- entete-page: — 77 — -->
 
 Cependant, une autre analyse, moins favorable peut être avancée : le dispositif aurait conduit pour l’essentiel à subventionner les heures supplémentaires « structurelles » qui auraient été effectuées en l’absence du dispositif Tepa. La stabilité de la durée effective moyenne est en effet compatible avec les effets d’aubaine et d’optimisation mentionnés plus haut.
 
@@ -1728,7 +1654,6 @@ Il est intéressant de se pencher sur le nombre moyen d’heures supplémentaire
 (1) Les données de l'année N sont diffusées de manière provisoire en janvier N+2 pour les évolutions de salaires et au deuxième semestre pour les données détaillées.
 
 <!-- p. 77 -->
-<!-- entete-page: — 78 — -->
 
 NOMBRE MOYEN D’HEURES SUPPLÉMENTAIRES TRIMESTRIELLES DÉCLARÉES
 
@@ -1782,7 +1707,6 @@ Source : Direction de l’animation, de la recherche, des études et des statist
 (1) Remarques de périmètre et de méthode : données issues des enquêtes ACEMO portant sur les salariés à temps complet, pour les entreprises de plus de dix salariés, sur le secteur concurrentiel.
 
 <!-- p. 78 -->
-<!-- entete-page: — 79 — -->
 
 NOMBRE MOYEN D’HEURES SUPPLÉMENTAIRES TRIMESTRIELLES DÉCLARÉES PAR SALARIÉ À TEMPS COMPLET SELON LA DURÉE
 
@@ -1888,7 +1812,6 @@ T1
 0
 
 <!-- p. 79 -->
-<!-- entete-page: — 80 — -->
 
 Les évolutions du nombre d’heures supplémentaires déclarées à compter du 4e trimestre 2007 reflètent pour partie une modification des comportements déclaratifs des entreprises à l’enquête (intégration des heures supplémentaires « structurelles » des entreprises déclarant une durée du travail supérieure à 35 heures). Cette remarque vaut également pour le graphique suivant (cf. infra), qui rend compte de la même évolution mais en glissement annuel.
 
@@ -1897,7 +1820,6 @@ La loi Tepa correspond bien à une hausse de la déclaration du nombre moyen d�
 Le Conseil des prélèvements obligatoires, dans son rapport « Entreprises et niches fiscales et sociales » estime que l’évolution constatée du volume des heures supplémentaires par salarié est compatible avec un fort effet d’optimisation. Il indique ainsi que compte tenu des « effets de substitution », la « hausse du nombre d’heures supplémentaires déclarées ne [correspond] pas nécessairement à une hausse du nombre d’heures effectuées. La très forte progression du volume d’heures supplémentaires par salarié, de 34,5 % entre le 2e trimestre 2007 et le 2e trimestre 2008 semble notamment peu compatible avec l’évolution de la conjoncture (ralentissement de la croissance en 2008). Cette hausse reflète en partie les modifications des comportements déclaratifs des entreprises à l’enquête Activité et conditions d’emploi de la main d’œuvre (Acemo) depuis la loi Tepa. »
 
 <!-- p. 80 -->
-<!-- entete-page: — 81 — -->
 
 En %
 
@@ -1994,7 +1916,6 @@ T1
 -10
 
 <!-- p. 81 -->
-<!-- entete-page: — 82 — -->
 
 # c) La comparaison des effets de la réforme avec un « groupe de contrôle » non affecté par la mesure
 
@@ -2019,7 +1940,6 @@ La comparaison avec le groupe de contrôle non affecté par la réforme fait app
 (1)  Disponible sur internet à l’adresse suivante : http://ftp.iza.org/dp5439.pdf (2) Jusqu’en janvier 2010. (3) Sur le champ des salariés à temps plein du secteur marchand non agricole, par le biais des enquêtes emploi permettant un suivi longitudinal des mêmes individus.
 
 <!-- p. 82 -->
-<!-- entete-page: — 83 — -->
 
 Les auteurs concluent que la mesure a bien eu un impact sur le nombre d’heures supplémentaires ouvrant le droit au dispositif fiscal, particulièrement pour les salariés les plus qualifiés, mais qu’elle n’a pas eu d’impact significatif sur les heures totales travaillées. Il n’y a pas eu d’heures supplémentaires « supplémentaires ». Ce biais favorable aux salariés les plus qualifiés s’explique notamment par la difficulté à contrôler précisément leur temps de travail.
 
@@ -2038,7 +1958,6 @@ La mesure n’a pas fondamentalement modifié la manière dont la variation de l
 (1) « Dares Analyses », n° 29, mai 2010 : « Recours aux heures supplémentaires, complémentaires et au rachat de jours de RTT durant les premiers mois des lois relatives au pouvoir d’achat ».
 
 <!-- p. 83 -->
-<!-- entete-page: — 84 — -->
 
 - une minorité d’entreprises (représentant l’équivalent de 20 % des salariés des secteurs concurrentiels) ont augmenté leur recours aux heures supplémentaires dans les premiers mois de mise en œuvre de l’article premier de la loi Tepa ;
 
@@ -2059,7 +1978,6 @@ En cas de crise, il est admis que les entreprises cherchent généralement d’a
 (1) Une entreprise interrogée pouvait donner plusieurs motifs.
 
 <!-- p. 84 -->
-<!-- entete-page: — 85 — -->
 
 La mesure visait à faciliter l’usage des heures supplémentaires par les entreprises comme instrument de gestion des effectifs, ce qui a pu amener les employeurs à modifier le schéma ci-dessus. Dans ce contexte, comme le soutiennent notamment la plupart des organisations représentatives des salariés, l’incitation à faire réaliser des heures supplémentaires a-t-elle constitué un frein à l’embauche depuis octobre 2007 ?
 
@@ -2082,7 +2000,6 @@ Documentation française, Les rapports du Conseil d’analyse économique, n° 6
 du Président Sarkozy », Flammarion, 2009.
 
 <!-- p. 85 -->
-<!-- entete-page: — 86 — -->
 
 # c) Heures supplémentaires et crise de 2008-2009
 
@@ -2101,7 +2018,6 @@ Les données relatives au troisième et au dernier trimestre de l’année 2010 
 Dares (« Dares indicateurs, décembre 2010 »)
 
 <!-- p. 86 -->
-<!-- entete-page: — 87 — -->
 
 supplémentaires et les emplois intérimaires n’est pas si intense et que les entreprises utilisent de manière simultanée les deux instruments. Cette observation ponctuelle devra être confirmée sur une longue période.
 
@@ -2110,7 +2026,6 @@ supplémentaires et les emplois intérimaires n’est pas si intense et que les 
 En conclusion, le mécanisme n’a probablement pas conduit à augmenter sensiblement le nombre d’heures travaillées ; les heures supplémentaires restent bien déterminées par les anticipations de l’activité par les entreprises. Le contournement des lois de réduction de temps du travail n’est pas passé par l’article premier de la loi Tepa, qui constitue essentiellement une mesure visant à accroître les revenus de certains salariés (cf. infra, troisième partie).
 
 <!-- p. 87 -->
-<!-- entete-page: — 88 — -->
 
 # TROISIÈME PARTIE : L’EFFET FAVORABLE SE RÉDUIT AU VOLET « GAGNER PLUS », PLUTÔT BÉNÉFIQUE EN PÉRIODE DE RÉCESSION, MAIS COÛTEUX POUR LES FINANCES DE L’ÉTAT
 
@@ -2133,7 +2048,6 @@ La mesure était aussi destinée, en améliorant les revenus des salariés, à l
 (1) Cet effet étant transitoire puisque la dérogation devait expirer le 31 décembre 2008. (2) Dans cet agrégat, il est impossible de distinguer les heures travaillées des emplois à temps complet.
 
 <!-- p. 88 -->
-<!-- entete-page: — 89 — -->
 
 A. LES BÉNÉFICIAIRES DE LA DÉPENSE FISCALE
 
@@ -2182,7 +2096,6 @@ AYANT DÉCLARÉ DES REVENUS TIRÉS DES HEURES SUPPLÉMENTAIRES
 Source : DLF et CEC
 
 <!-- p. 90 -->
-<!-- entete-page: — 91 — -->
 
 La proportion de foyers concernés ne se répartit pas de manière égale sur chaque décile de revenu fiscal de référence. La proportion de foyers concernés est assez concentrée sur les deux premiers déciles (0 à 17 161 euros de revenu fiscal de référence) et les septième et huitième déciles (30 822 à 43 869 euros de revenu fiscal de référence). À titre de référence, en 2008, le revenu fiscal de référence moyen atteignait 22 202 euros.
 
@@ -2199,7 +2112,6 @@ B. LE DISPOSITIF EST ESSENTIELLEMENT UNE MESURE DE DISTRIBUTION DE REVENUS
 Le gain de pouvoir d’achat lié à la réforme ne se confond pas avec la rémunération des heures supplémentaires. Il devrait être calculé, pour chaque salarié, en prenant en compte les avantages procurés par la loi Tepa et en comparant la situation du salarié concerné à la situation antérieure à l’application de la loi Tepa. Au moins deux cas devraient être distingués.
 
 <!-- p. 91 -->
-<!-- entete-page: — 92 — -->
 
 - Des heures supplémentaires « supplémentaires » ont été effectuées par le salarié
 
@@ -2230,7 +2142,6 @@ En valeur absolue, selon les données communiquées par la Direction du budget, 
 revenu.
 
 <!-- p. 92 -->
-<!-- entete-page: — 93 — -->
 
 Le rapport précité de M. Gilles Carrez présentait les cas-types suivants issus de simulations effectuées par la Direction de la législation fiscale, sur la base de 4 heures supplémentaires par semaine. Le gain mensuel par mois pour un salarié varie entre 46 et 113 euros ; le gain lié au volet social est significativement supérieur à l’avantage fiscal.
 
@@ -2263,12 +2174,10 @@ Selon les estimations de l’institut COE - Rexecode, le dispositif conduit à u
 (1) Le salarié est considéré comme célibataire, sans enfant. (2) Insee Première n° 1300, juin 2010, « Les salaires dans les entreprises en 2008 : une hausse conséquente contrebalancée par l’inflation ». (3) Donnée DGAFP pour 2010, champ des ministères incluant les universités passées au régime des responsabilités et compétences élargies, hors militaires et enseignement privé sous contrat : assiette de 1,5 milliard d’euros et 641 693 agents.
 
 <!-- p. 93 -->
-<!-- entete-page: — 94 — -->
 
 elle lui rapportera 60 % de plus. ». Le tableau suivant, issu du rapport précité de M. Gilles Carrez relatif à « L’application de la loi fiscale » de juillet 2008, montre que l’application combinée des différentes mesures conduit à « majorer selon la situation du salarié, de 27,4 % à 131 % la rémunération « nette nette » (après charges salariales et impôt sur le revenu) tirée de la réalisation d’une heure supplémentaire. » Logiquement, le surcroît de revenu, compte tenu du dispositif fiscal et de la majoration de la rémunération de l’heure supplémentaire, est maximal pour le salarié imposé à un taux d’imposition sur les revenus de 40 % et bénéficiant du relèvement de la majoration salariale.
 
 <!-- p. 94 -->
-<!-- entete-page: — 95 — -->
 
 loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi, et du pouvoir d’achat et présenté par M. Gilles Carrez, rapporteur général.
 
@@ -2318,7 +2227,6 @@ supplémentaires pour les salariés relevant du régime général.
 supplémentaire de la semaine).
 
 <!-- p. 95 -->
-<!-- entete-page: — 96 — -->
 
 - Portrait-type du bénéficiaire
 
@@ -2341,7 +2249,6 @@ Les dernières données disponibles de l’Acoss concernent le premier trimestre
 (1) 40 % des  1 556 000 entreprises ayant rempli un bordereau récapitulatif de cotisations (BRC). (2)  Sur l’ensemble des salariés, concernés ou non par les heures supplémentaires.
 
 <!-- p. 96 -->
-<!-- entete-page: — 97 — -->
 
 # a) La mesure, malgré son caractère large, n’a pas bénéficié à tous les actifs et peut emporter des effets contre-redistributifs
 
@@ -2362,7 +2269,6 @@ Les dernières données fournies par l’Acoss montrent que, de manière génér
 (1) L’Insee évalue à environ 2 390 500 personnes le nombre de non-salariés au 31 décembre 2009. (2) 2,9 millions (revenus 2009).
 
 <!-- p. 97 -->
-<!-- entete-page: — 98 — -->
 
 associatives y recourent relativement moins. Il est à noter que le taux de féminisation de l’emploi des secteurs précités recourant aux heures supplémentaires est réduit (ainsi, dans la métallurgie, ce taux était de 20 % en 2003), ce qui explique la prédominance masculine constatée parmi les bénéficiaires de ces heures supplémentaires.
 
@@ -2373,7 +2279,6 @@ Le rapport remis au Parlement identifie des particularités d’application en t
 Le tableau suivant fait le point sur l’application de la mesure par régions au dernier trimestre de l’année 2010, en rapprochant ces chiffres de la proportion de l’emploi régional dans l’emploi national. On remarque la relative sous-représentation de l’Île-de-France par rapport à sa proportion dans l’emploi global. Les variables relatives à la proportion des salariés employés dans les PME (où les heures supplémentaires sont plus nombreuses) et à la spécialisation sectorielle (cf. supra) expliquent en partie ces différences.
 
 <!-- p. 98 -->
-<!-- entete-page: — 99 — -->
 
 <!-- tableau id=p098-t115 pages=98 -->
 - **Titre** : HEURES SUPPLÉMENTAIRES ET EMPLOI PAR RÉGION
@@ -2413,7 +2318,6 @@ Le tableau suivant fait le point sur l’application de la mesure par régions a
 La mesure a surtout été utilisée massivement par les PME ; d’une part, parce qu’elles sont réputées plus attentives aux coûts et, d’autre part, parce que ces entreprises (et particulièrement les TPE) n’ont pas toutes diminué le temps de travail de leurs salariés à 35 heures et leur font donc réaliser des heures supplémentaires structurelles. Les grandes entreprises sont généralement parvenues à s’adapter rapidement à la fixation de la durée du travail à 35 heures et ne font réaliser que rarement un grand nombre d’heures supplémentaires à leurs salariés ; leurs cadres sont par ailleurs souvent au « forfait jours », excluant la réalisation d’heures supplémentaires.
 
 <!-- p. 99 -->
-<!-- entete-page: — 100 — -->
 
 Il faut distinguer, d’une part, le nombre d’entreprises concernées et, d’autre part, la masse salariale que représentent les rémunérations versées au titre des heures supplémentaires.
 
@@ -2434,7 +2338,6 @@ La mesure est particulièrement favorable aux salariés qualifiés non soumis à
 La convention de forfait en jours s’applique à une grande majorité de cadres. Dans ce mécanisme, sont considérées comme des « heures supplémentaires » les jours travaillés au-delà de 218 jours par an. Or beaucoup de cadres ont un forfait dont le nombre de jours est inférieur à 218 (la moyenne est de 214 jours par an), ce qui réduit pour eux l’intérêt de l’application du dispositif.
 
 <!-- p. 100 -->
-<!-- entete-page: — 101 — -->
 
 - Les salariés placés dans les situations les plus précaires n’ont guère profité de la mesure
 
@@ -2451,7 +2354,6 @@ On pourrait alors craindre un moindre dynamisme de la rémunération brute « de
 Cette crainte a été confirmée par les auditions des représentants des salariés. Ceux-ci ont noté que la distribution de certaines primes avait pu être remise en cause au motif que la loi Tepa conduisait à un gain de pouvoir d’achat significatif pour les salariés. Il est assez difficile, et peut-être trop tôt, de mesurer les conséquences du dispositif en la matière. Les effets seront sans doute également fonction de la taille des entreprises, de la branche considérée et des éventuels goulots d’étranglement constatés en matière de main d’œuvre. (1) Selon les dernières données disponibles, 78 % des salariés à temps partiel sont des salariées. (2) Source : Dares (Insee, Enquêtes Emploi en continu 2003-2009)
 
 <!-- p. 101 -->
-<!-- entete-page: — 102 — -->
 
 # II. DES COÛTS ÉLEVÉS POUR L’ÉTAT
 
@@ -2476,7 +2378,6 @@ En l’absence de disposition législative contraire, l’article L. 131-7 du co
 (1) « Toute mesure de réduction ou d'exonération de cotisations de sécurité sociale, instituée à compter de la date d'entrée en vigueur de la loi n° 94-637 du 25 juillet 1994 relative à la sécurité sociale, donne lieu à compensation intégrale aux régimes concernés par le budget de l'État pendant toute la durée de son application ».
 
 <!-- p. 102 -->
-<!-- entete-page: — 103 — -->
 
 Les lois de finances successives intervenues depuis 2007, initiales ou rectificatives, ont donc fixé les modalités de la compensation. La compensation a été réalisée via l’affectation d’un panier de recettes, dont la composition a varié. Cette formule de compensation est a priori plus favorable à une compensation intégrale que des compensations par crédits budgétaires. La compensation de la mesure présente néanmoins une particularité. En effet, elle consiste à la fois en une compensation en droits constatés et en une compensation en encaissements/décaissements. Cela constitue une source de complexité comptable accrue, dont l’utilité n’est pas prouvée, et à des ajustements en loi de finances rectificative.
 
@@ -2499,7 +2400,6 @@ En 2009, la dynamique du rendement des recettes a été moindre que la dépense 
 (1) Source : Annexe 1 au PLFSS 2011, « Programme financement ».
 
 <!-- p. 103 -->
-<!-- entete-page: — 104 — -->
 
 - Exercice 2010
 
@@ -2524,7 +2424,6 @@ Les coûts totaux pour l’État sont la somme du volet fiscal et des volets rel
 (1) Cette stabilité s’explique par le fait que la diminution de la clé d’attribution des droits de consommation sur les tabacs serait compensée par la hausse du rendement des autres recettes du panier. (2) Désigne l’interaction des différents volets de la mesure et ses conséquences en termes de dépenses publiques. Ainsi, l’exonération fiscale s’applique à une assiette augmentée grâce à l’exonération de cotisations salariales.
 
 <!-- p. 104 -->
-<!-- entete-page: — 105 — -->
 
 - à l’effet de la fin du dispositif transitoire et dérogatoire de la limitation de la majoration de la rémunération des heures supplémentaires à 10 %. Cette mesure qui devait expirer au 31 décembre 2008 a suscité une hausse du produit des cotisations dues par les employeurs concernés (la déduction n’étant que forfaitaire) ;
 
@@ -2551,7 +2450,6 @@ La « niche » sociale présente trois particularités : elle est générale (du
 2009.
 
 <!-- p. 105 -->
-<!-- entete-page: — 106 — -->
 
 perçues. La décomposition du montant total pour 2010 fait apparaître les chiffres suivants, transmis par la direction de la sécurité sociale :
 
@@ -2580,7 +2478,6 @@ Le total de ce premier bloc est d’environ 4,5 milliards d’euros (2).
 (1)  Si l’on cherche à évaluer la perte de recettes totales (fiscales et sociales), il faut déduire de la somme de la dépense fiscale (calculée sans la dépense sociale) et de la dépense sociale le montant correspondant à « l’effet croisé ». (2) 4,8 milliards d’euros moins 300 millions d’euros.
 
 <!-- p. 106 -->
-<!-- entete-page: — 107 — -->
 
 Le deuxième bloc est constitué du gain pour les finances publiques issu du supplément de revenu permis par le relèvement de la majoration de la rémunération des heures supplémentaires (1). Ce gain est estimé par la Direction du budget à 0,6 milliards d’euros ; des conventions statistiques majorent toutefois ce gain.
 
@@ -2612,7 +2509,6 @@ ESTIMATION DES COÛTS TOTAUX NETS DU DISPOSITIF
 (1) En raison du caractère forfaitaire de la déduction patronale, la hausse de la majoration des heures sup- plémentaires de certains salariés a conduit à des gains de recettes de cotisations sociales. (2) Dont les régimes spéciaux et les  fonctions publiques hospitalière et territoriale. (3) Source : annexe 5 au PLFSS pour 2011. (4) CCMSA : Caisse centrale de la mutualité sociale agricole.
 
 <!-- p. 107 -->
-<!-- entete-page: — 108 — -->
 
 Cette évaluation « haute » est plus proche de celle réalisée par M. Gilles Carrez, dont le rapport sur « L’application de la loi fiscale » de juillet 2008 évalue le coût en régime croisière du dispositif à près de 5 milliards d’euros (5,4 milliards d’euros sur la base de données fournies par le ministère de l’Économie, des finances et de l’emploi, données marquées par la surestimation initiale par le Gouvernement du nombre d’heures supplémentaires effectuées en 2007). La mesure constitue près de la moitié des dépenses totales engagées par la loi Tepa.
 
@@ -2643,7 +2539,6 @@ Le coût total pour l’État de l’heure subventionnée, en première estimati
 (1) Il s’agit de coûts nets, en prenant en compte les gains pour la sécurité sociale de l’augmentation de la majoration de la rémunération des heures supplémentaires, gains évalués à 100 millions d’euros en 2007 et 400 en 2008 mais dont le mode de calcul n’est pas détaillé. Ce coût, selon le rapport, comprend les dépenses liées au mode de calcul de l’allègement Fillon (entre 600 et 800 millions d’euros).
 
 <!-- p. 108 -->
-<!-- entete-page: — 109 — -->
 
 Sur la base de l’hypothèse d’un coût total de 5,449 milliards d’euros en 2010 (cf. supra), uniquement sur le champ de l’Acoss, le coût pour l’État de l’heure supplémentaire subventionnée peut être estimé à près de 7 euros (1). Ces coûts par heure concernent autant les heures supplémentaires « de stock » que les heures supplémentaires nouvelles directement suscitées par la mise en place du dispositif.
 
@@ -2668,7 +2563,6 @@ L’évaluation de l’efficacité de la mesure doit intégrer les modalités de
 (1) Nombre d’heures supplémentaires en 2010 : 704 millions ; coûts (estimés car l’exonération fiscale concerne tous les contribuables et pas seulement les ressortissants à l’Acoss) : 1 360 (volet fiscal) + 2 954 (volet social Acoss) + 600 (allègement Fillon) soit 4 914  millions d’euros. (2) Désigne les effets de la mesure sur le circuit économique global à moyen terme, en prenant en compte tous les effets du dispositif considéré et en fonction de paramètres et d’hypothèses pré-déterminés.
 
 <!-- p. 109 -->
-<!-- entete-page: — 110 — -->
 
 parlementaires ne permettent pas de répondre de manière explicite à la question ; la ministre n’évoque en effet ni de redéploiement d’autres dépenses ni de mesures de prélèvements supplémentaires – ce qui aurait d’ailleurs été contradictoire avec la finalité du dispositif. La mesure, compte tenu des déficits mentionnés plus haut, apparaît donc in fine financée depuis le 1er octobre 2007 par un surcroît annuel de dette publique.
 
@@ -2683,7 +2577,6 @@ En raison de la contrainte de financement de la dépense publique, l’augmentat
 Cependant, comme cela est montré infra, le financement par la dette n’est pas sans avantage.
 
 <!-- p. 110 -->
-<!-- entete-page: — 111 — -->
 
 2.– La mesure a eu un effet marginal sur le produit intérieur brut et sur l’emploi
 
@@ -2704,7 +2597,6 @@ Dans une analyse de très court terme, le dispositif a consisté à injecter des
 (1) L’effet d’augmentation des revenus est comparé aux revenus salariaux, il est donc supérieur à l’augmentation en proportion du revenu disponible brut des ménages. (2) La dépense ne comprend pas le financement des intérêts de la dette.
 
 <!-- p. 111 -->
-<!-- entete-page: — 112 — -->
 
 L’impact dépend de multiples facteurs pas tous directement mesurables dans le cadre de la présente étude et de paramètres relatifs au modèle macro-économique adopté pour observer ces phénomènes.
 
@@ -2725,7 +2617,6 @@ D’un point de vue théorique, la mesure aurait un impact sur la quantité de t
 (1) Ce terme signifie qu’il est impossible de distinguer les heures créées des emplois créés.
 
 <!-- p. 112 -->
-<!-- entete-page: — 113 — -->
 
 # QUATRIÈME PARTIE : LE BILAN CONDUIT À RECOMMANDER D’AMÉLIORER LES CONDITIONS DE CONCEPTION DES POLITIQUES
 
@@ -2752,7 +2643,6 @@ Compte tenu de l’absence de communication des documents préparatoires et des 
 (1) En raison de la surestimation initiale du montant des heures supplémentaires.
 
 <!-- p. 113 -->
-<!-- entete-page: — 114 — -->
 
 valorisation de l’activité de l’évaluation des politiques publiques, qu’elle soit réalisée ex ante ou ex post.
 
@@ -2773,7 +2663,6 @@ Le cas échéant, compte tenu de sa relative indépendance, de la qualité des m
 des lois de finances pour les mesures fiscales. La circulaire du Premier ministre du 4 juin 2010  en vigueur impose également ce monopole s’agissant de la pratique du Gouvernement.
 
 <!-- p. 114 -->
-<!-- entete-page: — 115 — -->
 
 serait intéressant d’envisager que le Parlement puisse formellement demander au CAE une évaluation préalable des coûts et des avantages des mesures proposées par le Gouvernement.
 
@@ -2794,7 +2683,6 @@ Il faut donc procéder à un réexamen régulier et approfondi de l’opportunit
 Ainsi, les rapporteurs souhaitent souligner l’intérêt des conclusions de la mission d’information commune sur les exonérations sociales de l’Assemblée nationale. Le rapport préconisait en effet de borner dans le temps la portée des exonérations ou des niches créées par la loi. Le rapporteur de cette mission estimait qu’une durée de trois ans pourrait constituer la norme générale à appliquer à une mesure d’exonération ou d’exemption d’assiette. Il était proposé que le cas échéant, ces mesures ne soient adoptées que pour un nombre limité d’exercices, leur reconduction formelle étant subordonnée au dépôt d’une évaluation précise des coûts et des avantages du dispositif considéré.
 
 <!-- p. 115 -->
-<!-- entete-page: — 116 — -->
 
 # II. COMMENT AMENDER LE DISPOSITIF ?
 
@@ -2823,7 +2711,6 @@ Les rapporteurs n’ignorent pas la difficulté politique majeure à remettre en
 Un raisonnement similaire s’applique aux pans de l’économie affrontant une concurrence internationale : la mesure de l’article premier de la loi Tepa a pu, même marginalement et à court terme, diminuer le coût du travail et donc améliorer légèrement la compétitivité des entreprises. Cette affirmation est à nuancer en fonction des branches, dont une grande partie ont utilisé la loi Tepa sans avoir à faire face, directement, à la compétition internationale (exemple des hôtels, cafés et restaurants).
 
 <!-- p. 116 -->
-<!-- entete-page: — 117 — -->
 
 Enfin, le caractère assez massif de l’application de la mesure (plus de neuf millions de bénéficiaires) rend sa modification, et a fortiori sa suppression brutale, particulièrement délicate à réaliser.
 
@@ -2840,7 +2727,6 @@ Compte tenu de ces contraintes, les rapporteurs ont préféré identifier une «
 Cette proposition centrale est complétée par un certain nombre de développements ayant vocation à alimenter le débat et exposant les avantages et les inconvénients des autres modifications possibles du dispositif.
 
 <!-- p. 117 -->
-<!-- entete-page: — 118 — -->
 
 B. LA SUPPRESSION DES EXONÉRATIONS DE COTISATIONS SOCIALES
 
@@ -2863,7 +2749,6 @@ Ne peut-on pas considérer que le diagnostic a changé en 2011, notamment en rai
 Afin de favoriser l’entrée dans l’entreprise de personnes sans emploi, il serait sans doute plus opportun de subventionner les « premières heures », ou du moins les premières embauches, plutôt que les heures supplémentaires. Cette politique est déjà partiellement mise en place via le contrat unique d’insertion (CUI), qui cible les personnes à l’employabilité réduite, mais ces mesures mériteraient sans doute d’être étendues à une population plus large.
 
 <!-- p. 118 -->
-<!-- entete-page: — 119 — -->
 
 *
 
@@ -2882,7 +2767,6 @@ La suppression éventuelle de la déduction forfaitaire aurait un rendement corr
 Une autre voie pourrait être le conditionnement du bénéfice de cette aide à un certain nombre d’obligations. Elle réduirait le rendement de la mesure de la suppression mais permettrait d’orienter les décisions des employeurs de manière à favoriser des buts d’intérêt général, comme l’embauche de jeunes sans qualification ou la conclusion d’accords sur des thèmes à déterminer.
 
 <!-- p. 119 -->
-<!-- entete-page: — 120 — -->
 
 3.– Réintégrer les heures supplémentaires au calcul du montant des allègements généraux sur les bas salaires
 
@@ -2907,7 +2791,6 @@ Le CPO suggère de cibler la mesure sur les contribuables aux revenus les plus m
 En effet, alors que cette exonération fiscale accroît le coût du dispositif, elle est moins incitative que l’exonération de cotisations salariales en raison du décalage d’un an entre la réalisation de l’heure supplémentaire et la perception du gain fiscal correspondant. De plus, elle peut être considérée comme « anti-redistributive » dans l’hypothèse où des personnes non imposables, par le truchement des impôts indirects, contribuent au financement d’une mesure bénéficiant, dans des proportions non négligeables, à des foyers percevant des revenus plus élevés. Par ailleurs, la suppression du volet fiscal du dispositif n’aurait pas d’impact sur le coût du travail et elle emporterait certainement un impact très modéré sur l’offre de travail par les ménages.
 
 <!-- p. 120 -->
-<!-- entete-page: — 121 — -->
 
 L’estimation du rendement de cette suppression correspondrait à la dépense fiscale, soit un montant d’environ 1,360 milliards d’euros.
 
@@ -2928,7 +2811,6 @@ La DLF indique qu’un éventuel plafonnement de l’avantage fiscal serait dél
 Ce plafonnement serait plus facile à mettre en œuvre. Il pourrait être réalisé soit en valeur absolue, soit en proportion du revenu fiscal de référence. L’articulation de ce plafonnement avec l’exonération de cotisations sociales et la déduction de cotisations sociales devrait également, dans ce cas, faire l’objet d’arbitrages. La mesure présenterait cependant l’inconvénient d’introduire une complexité supplémentaire dans le dispositif.
 
 <!-- p. 121 -->
-<!-- entete-page: — 122 — -->
 
 # c) Réduire l’assiette de l’avantage fiscal à la partie majorée de la rémunération de l’heure supplémentaire ?
 
@@ -2955,7 +2837,6 @@ Le dispositif de l’article premier de la loi Tepa a pu être envisagé comme u
 L’article premier de la loi Tepa s’est plutôt révélé comme une disposition complexe et générant ses propres effets pervers. Il a contribué à institutionnaliser le dispositif dont l’assouplissement était souhaité. De plus, la complexité juridique qui en résulte est préjudiciable aux petites entreprises.
 
 <!-- p. 122 -->
-<!-- entete-page: — 123 — -->
 
 Les rapporteurs estiment qu’en matière de temps de travail, il serait opportun de mettre fin à la succession de mesures et de contre-mesures. L’effet global sur la croissance et l’emploi de la succession de ces mesures, qui désorientent les agents économiques et emportent à chaque réforme des coûts d’ajustement parfois substantiels, devient par trop difficile à identifier.
 
@@ -2972,7 +2853,6 @@ Cette mesure introduirait de la diversité dans le paysage normatif, compte tenu
 L’élaboration de la réglementation du temps de travail au niveau de la branche préserverait un certain équilibre dans les négociations entre représentants des employeurs et des salariés. La réduction concomitante du nombre de branches pourrait garantir l’expertise des négociateurs.
 
 <!-- p. 123 -->
-<!-- entete-page: — 124 — -->
 
 B. RÉFLÉCHIR À LA SUPPRESSION DES AIDES PUBLIQUES SUPPOSÉES
 
@@ -2995,7 +2875,6 @@ Compte tenu, d’une part, des dispositions ayant assoupli le dispositif de la r
 Les rapporteurs estiment qu’il est nécessaire d’évaluer ex ante les conséquences d’une diminution des aides publiques versées aux entreprises et supposées les aider à appliquer ces lois de réduction du temps de travail. Cette remise en cause devrait être graduelle et annoncée préalablement afin que les entreprises concernées puissent, le cas échéant, se réorganiser en conséquence.
 
 <!-- p. 124 -->
-<!-- entete-page: — 125 — -->
 
 # RÉUNION DU COMITÉ DU 30 JUIN 2011 : EXAMEN DU PROJET DE RAPPORT D’INFORMATION
 
@@ -3016,7 +2895,6 @@ Les résultats sont cependant différents pour les salariés, selon qu’ils app
 Dans le secteur public, la mesure est en revanche particulièrement efficiente car elle ne dépend pas de l’évolution du marché. C’est tout particulièrement vrai dans la fonction publique d’État, où le non-remplacement d’un fonctionnaire sur deux partant à la retraite a entraîné une réorganisation du travail, et bien entendu dans la fonction publique hospitalière, où les heures supplémentaires ont permis de pallier, en termes d’organisation du travail et d’utilisation des compétences, les effets néfastes des 35 heures. J’ajoute que l’absence d’exonération de charges sociales pour ces employeurs rend le dispositif plus avantageux pour les finances publiques.
 
 <!-- p. 125 -->
-<!-- entete-page: — 126 — -->
 
 Le coût total de la mesure serait d’environ 4,5 milliards d’euros, dont 3,2 milliards au bénéfice des salariés et 1,3 milliard au bénéfice de l’entreprise. Dans la fonction publique, l’exonération coûte environ 300 millions d’euros ; dans le privé, la dépense fiscale s’élève à 1,2 milliard d’euros et les exonérations de charges sociales patronales atteignent également 1,3 milliard d’euros.
 
@@ -3031,7 +2909,6 @@ L’allégement du coût du travail est nécessaire pour encourager l’embauche
 De ces conclusions, M. Mallot tirera sans doute des orientations différentes. Cela dit, il me semble impossible de revenir sur les avantages octroyés aux salariés. Au niveau de l’entreprise, il faut trouver d’autres moyens de diminuer le coût du travail, notamment sur les premières heures travaillées. D’une façon générale, le dispositif est contradictoire avec la loi de 2008 : la durée à partir de laquelle les heures supplémentaires doivent être comptabilisées relève plutôt d’accords de branche. C’est ainsi que l’on tirerait un trait définitif sur les 35 heures !
 
 <!-- p. 126 -->
-<!-- entete-page: — 127 — -->
 
 M. Jean Mallot, rapporteur. Au risque de surprendre, je n’ai pas grand-chose à ajouter sur le constat sur lequel nous n’avons pas de désaccord.
 
@@ -3052,7 +2929,6 @@ L’effet d’aubaine, massif, était prévisible, puisque ces mesures s’appli
 Les effets sur l’emploi sont mitigés. Le dispositif ne crée guère d’heures supplémentaires au-delà de 39 heures et, en période de crise, il donne au chef d’entreprise un moyen alternatif à l’intérim, au CDD ou à l’embauche. Il ralentit donc la réduction du chômage.
 
 <!-- p. 127 -->
-<!-- entete-page: — 128 — -->
 
 La mesure donne, par définition, du pouvoir d’achat aux salariés – mais il en irait de même si l’on distribuait directement de l’argent à la sortie du métro. La question qu’il faut en conséquence se poser est celle de son efficacité. Or, si la mesure coûte 4,5 milliards aux finances publiques, soit 0,23 % du PIB, elle n’augmenterait celui-ci que de 0,15 %.
 
@@ -3075,7 +2951,6 @@ Nous préconisons enfin de supprimer graduellement les 12 milliards d’aides pu
 M. Pierre Méhaignerie, président de la commission des Affaires sociales. Ma première réaction, à la lecture de ce document utile et de qualité, a été la surprise : il contient en effet de vraies propositions.
 
 <!-- p. 128 -->
-<!-- entete-page: — 129 — -->
 
 Notre fil directeur est de concilier trois objectifs : la compétitivité, la réduction des déficits et la justice. Les avantages accordés aux employeurs peuvent être remis en question, comme l’a montré M. Gorges, dans l’optique de réduire les déficits. En revanche, les avantages octroyés aux salariés sont une absolue nécessité. Lorsque le taux de chômage avoisine les 7 %, trouver de la main-d’œuvre devient très difficile. Je suis, pour ma part, élu dans un bassin d’emploi où le taux de chômage n’est que de 5 % : les heures supplémentaires y sont vitales. Si celles-ci perdent leurs avantages, les salariés ne voudront plus en faire. Cela entraînera donc de nouvelles rigidités pour l’entreprise, et sera injuste pour les salariés qui bénéficient jusqu’à présent du dispositif, au premier rang desquels les ouvriers.
 
@@ -3092,7 +2967,6 @@ Par ailleurs, l’asymétrie que j’évoquais joue encore plus dans le secteur 
 Il est vrai que la dynamique espérée dans le secteur privé n’a pas eu lieu, même si le travail appelle toujours le travail : c’est lorsqu’une entreprise, par le travail de tous ses membres, fidélise un client, et donc stabilise un surcroît d’activité, qu’elle peut embaucher. L’intérim et les heures supplémentaires présentent des avantages respectifs, mais au moins les secondes permettent-elles d’octroyer du pouvoir d’achat à l’équipe que représente l’entreprise. Je conçois que de tels aspects soient difficiles à mesurer, mais ils sont fondamentaux.
 
 <!-- p. 129 -->
-<!-- entete-page: — 130 — -->
 
 On a évoqué les faibles effets du dispositif sur la croissance, mais je rappelle qu’au moment de sa mise en œuvre, notre pays était en récession. Beaucoup de conclusions du rapport me semblent donc devoir être relativisées compte tenu du changement de contexte économique en cours.
 
@@ -3111,7 +2985,6 @@ Mme Laure de La Raudière, suppléant le président de la commission des Affaire
 Le droit du travail doit offrir suffisamment de souplesse pour accompagner le développement des entreprises, notamment en permettant à leurs salariés d’effectuer les heures supplémentaires nécessaires à l’obtention de nouveaux contrats. C’est ainsi qu’une entreprise peut se développer et, par la suite, créer des emplois pérennes.
 
 <!-- p. 130 -->
-<!-- entete-page: — 131 — -->
 
 Vos présentations, messieurs les rapporteurs, ont montré que le dispositif a amorti les effets de la crise en donnant du pouvoir d’achat aux salariés. Il répondait aussi, on le souligne trop peu, à un souci d’équité.
 
@@ -3132,7 +3005,6 @@ M. Jean-Pierre Gorges, rapporteur. Le diagnostic posé par notre rapport est par
 À aucun moment il n’est proposé de supprimer les heures supplémentaires elles-mêmes outil efficace pour l’économie et qui doit être amélioré. Le rapport s’interroge simplement sur la pertinence, en l’absence de croissance économique, d’un dispositif qui n’a fait que bonifier un stock d’heures supplémentaires déjà existant. Ce sont 735 millions d’heures supplémentaires qui ont bénéficié de ce bonus tombé du ciel. En réalité, ce dispositif a eu pour seul effet de « cristalliser » les 35 heures, les heures effectuées au-delà de la durée légale étant toutes comptabilisées comme heures supplémentaires.
 
 <!-- p. 131 -->
-<!-- entete-page: — 132 — -->
 
 En réalité, et tous les entrepreneurs nous le disent, c’est le coût du travail qui est excessif, et la question est de savoir comment moduler ce coût. Si l’on veut réduire le taux de chômage, il vaut mieux bonifier les premières heures, qui présentent l’avantage, entre autres, d’être moins dépendantes de la conjoncture que les dernières.
 
@@ -3151,7 +3023,6 @@ Quant à l’effet sur la compétitivité, il est discutable, le dispositif prof
 M. Pierre Méhaignerie. En France, bonifier les heures supplémentaires de 25 % ne suffit pas, les salariés qui en bénéficient perdant de nombreuses prestations en retour. On ne peut nier, par ailleurs, que, dans l’industrie ou le BTP en particulier, ces bonifications sont nécessaires pour assurer la réactivité des entreprises, notamment des PME. Il est cependant légitime de s’interroger, quand on veut faire des économies, sur les avantages octroyés aux entreprises.
 
 <!-- p. 132 -->
-<!-- entete-page: — 133 — -->
 
 M. Daniel Goldberg. On doit quand même se demander dans quelle mesure ce dispositif a pu avoir un réel effet contracyclique à compter du déclenchement de la crise. Sans même discuter de son opportunité en 2007, n’aurait-on pas dû en suspendre l’application à partir de 2008 ?
 
@@ -3168,7 +3039,6 @@ Même si le rapport présente le mérite, dans la perspective d’une meilleure 
 M. Jean-Pierre Gorges, rapporteur. Tous les spécialistes partagent le diagnostic : on n’a pas constaté de créations d’heures supplémentaires, mais de simples adaptations des contrats de travail pour permettre aux salariés de profiter du nouveau dispositif. Les personnes que nous avons auditionnées nous ont d’ailleurs mis en garde devant les risques de dérapage du dispositif du fait de la récession et du chômage, certains ayant même modélisé mathématiquement ces dérives.
 
 <!-- p. 133 -->
-<!-- entete-page: — 134 — -->
 
 Comme M. Goldberg, nous nous sommes posé la question de savoir s’il ne fallait pas suspendre l’application du dispositif au moment de la récession. Mais comment refuser de verser aux salariés ce qu’ils considèrent légitimement comme un dû, les heures concernées ayant bien été effectuées en plus des 35 heures. C’est pourquoi je persiste à dire que ce sont les 35 heures qui sont à l’origine du problème ! Toute mesure, même juste, qui vise à améliorer un dispositif congénitalement malfaisant ne fait que dégrader encore la situation !
 
@@ -3187,7 +3057,6 @@ Je note toutefois que plusieurs remarques formulées ici ont substantiellement e
 Le rapport sera distribué et publié sur le site internet de l’Assemblée nationale. Il sera transmis au Gouvernement.
 
 <!-- p. 134 -->
-<!-- entete-page: — 135 — -->
 
 # ANNEXE N° 1
 
@@ -3216,7 +3085,6 @@ LISTE DES AUDITIONS
 - Mme Marie-Christine Lepetit, directrice de la législation fiscale de la direction générale des finances publiques au ministère du Budget, des comptes publics, de la fonction publique et de la réforme de l’État (9 mars 2011).
 
 <!-- p. 135 -->
-<!-- entete-page: — 136 — -->
 
 - M. Pierre Joly, secrétaire général du Conseil d’analyse économique (CAE) (10 mars 2011).
 
@@ -3245,7 +3113,6 @@ LISTE DES AUDITIONS
 - M. Rodolphe Gintz, sous-directeur des finances sociales, et M. Éric Ginesy, chef du bureau des comptes sociaux et de la santé, direction du Budget, ministère du Budget, des comptes publics, de la fonction publique et de la réforme de l'État (8 juin 2011).
 
 <!-- p. 136 -->
-<!-- entete-page: — 137 — -->
 
 # ANNEXE N° 2
 
@@ -3268,7 +3135,6 @@ En application de la loi n° 2005-296 du 31 mars 2005 portant réforme de l’or
 (1) Les références législatives renvoient au droit applicable lors de la discussion du projet de loi. (2) Rapport n° 62, fait au nom de la commission des Finances, de l’économie générale et du Plan sur le projet de loi en faveur du travail, de l’emploi et du pouvoir d’achat, par M. Gilles Carrez, rapporteur général, député. (3) Employés de maison par exemple.
 
 <!-- p. 137 -->
-<!-- entete-page: — 138 — -->
 
 ou un accord collectif de branche, de groupe, d’entreprise ou d’établissement le prévoit. Ces heures, effectuées au-delà du contingent, donnent lieu à une majoration de salaire et, le cas échéant, à des contreparties, notamment en termes de repos compensateur, selon des modalités précisées par la convention ou l’accord collectif. Le taux de la majoration ne peut être inférieur à celui applicable à la rémunération des heures supplémentaires. Les heures choisies ne sont pas soumises à l’autorisation de l’inspecteur du travail.
 
@@ -3293,7 +3159,6 @@ Le décompte des heures supplémentaires est l’une des questions les plus comp
 - la réduction du temps de travail par l’attribution de jours de réduction du temps de travail sur une période de quatre semaines, (1) Indépendamment du repos compensateur remplaçant la majoration de leur rémunération, les heures supplémentaires peuvent également ouvrir droit à un repos compensateur autonome, dont les conditions d’ouverture assez complexes ne présentent pas d’intérêt s’agissant de la présente démarche d’évaluation.
 
 <!-- p. 138 -->
-<!-- entete-page: — 139 — -->
 
 - l’annualisation du temps de travail, via la négociation collective, par l’attribution de jours de réduction du temps de travail (1),
 
@@ -3312,7 +3177,6 @@ Conformément à l’article L. 3123-15 du code du travail, lorsque, pendant une
 (1) Sur la semaine, sont des heures supplémentaires celles effectuées au-delà de la durée de 39 heures ou de la durée conventionnelle inférieure applicable ; sur l’année, sont également des heures supplémentaires celles effectuées au-delà d’une durée annuelle de 1 607 heures, après déduction des heures supplémentaires déjà décomptées dans le cadre hebdomadaire. (2) Dans ce cadre, la durée hebdomadaire de travail peut varier sur tout ou partie de l’année à condition que, sur un an, cette durée n’excède pas un plafond de 1 607 heures ou un plafond inférieur fixé par la convention ou l’accord. (3) Les cadres dirigeants, très autonomes, ne sont pas soumis aux règles relatives à la durée du travail, les cadres dits « intégrés » suivent l’horaire collectif applicable au sein de l’atelier, du service ou de l’équipe auquel ils sont intégrés. (4)  La chambre sociale de la Cour de cassation doit prochainement se prononcer sur le système du forfait jour et sa conformité aux dispositions européennes. (5) Cette limite peut toutefois être portée au tiers par la négociation collective.
 
 <!-- p. 139 -->
-<!-- entete-page: — 140 — -->
 
 - Le régime de la rémunération des heures supplémentaires : imposition sociale et fiscales des rémunérations des heures supplémentaires
 
@@ -3333,14 +3197,12 @@ Les heures supplémentaires comprises dans le contingent sont effectuées après
 (1) Application des dispositions générales des articles 12, 79 et 82  du code général des impôts. (2) Sous réserve de l’effet du plafonnement de la base de calcul de certaines cotisations et du cas des salariés dont l’assiette de cotisations est évaluée sur une base forfaitaire. (3)  Directive 2003/88/CE du Parlement européen et du Conseil du 4 novembre 2003 concernant certains as- pects de l'aménagement du temps de travail : « la durée moyenne de travail pour chaque période de sept jours n'excède pas quarante-huit heures, y compris les heures supplémentaires ».
 
 <!-- p. 140 -->
-<!-- entete-page: — 141 — -->
 
 Cette loi portant rénovation de la démocratie sociale et réforme du temps de travail, abrogeant des articles du code du travail, fusionne en un régime juridique unique plusieurs dispositifs préexistants (notamment la modulation du temps de travail, le travail par cycles ou la réduction du temps de travail par attribution de demi-journées ou de journées). Les accords conclus sur la base des dispositifs supprimés restent cependant en vigueur.
 
 De fait, du dispositif antérieur de la réduction du temps de travail, la loi du 20 août 2008 ne laisse finalement guère subsister que le seuil de 35 heures, déclencheur de la majoration des heures supplémentaires.
 
 <!-- p. 142 -->
-<!-- entete-page: — 143 — -->
 
 # ANNEXE N° 3
 
@@ -3349,7 +3211,6 @@ COURRIER DES RAPPORTEURS À Mme LE MINISTRE DE L’ÉCONOMIE,
 DES FINANCES ET DE L’INDUSTRIE
 
 <!-- p. 144 -->
-<!-- entete-page: — 145 — -->
 
 # ANNEXE N° 4
 
@@ -3360,7 +3221,6 @@ L'ÉCONOMIE GÉNÉRALE ET DU PLAN À Mme LE MINISTRE DE
 L'ÉCONOMIE, DE L'INDUSTRIE ET DE L'EMPLOI
 
 <!-- p. 148 -->
-<!-- entete-page: — 149 — -->
 
 COURRIER DE Mme LE MINISTRE DE L'ÉCONOMIE, DE L'INDUSTRIE ET DE
 
@@ -3369,7 +3229,6 @@ L'EMPLOI, À M. LE PRÉSIDENT DE LA COMMISSION DES FINANCES, DE
 L'ÉCONOMIE GÉNÉRALE ET DU PLAN
 
 <!-- p. 154 -->
-<!-- entete-page: — 155 — -->
 
 # ANNEXE N° 5
 
@@ -3378,7 +3237,6 @@ COURRIER DE M. LE PRÉSIDENT DE LA COMMISSION DES FINANCES, DE L'ÉCONOMIE GÉN�
 DE L'INDUSTRIE ET DE L'EMPLOI
 
 <!-- p. 157 -->
-<!-- entete-page: — 158 — -->
 
 COURRIER COMMUN DE Mme LE MINISTRE DE L'ÉCONOMIE, DE L'INDUSTRIE
 
@@ -3411,7 +3269,6 @@ APPLICATION DE L'ARTICLE PREMIER DE LA LOI TEPA : DIFFÉRENTS CAS-TYPES
 Source : secrétariat du CEC
 
 <!-- p. 162 -->
-<!-- entete-page: — 163 — -->
 
 # ANNEXE N° 7
 
@@ -3437,7 +3294,6 @@ DURÉE ANNUELLE EFFECTIVE DU TRAVAIL
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: — 165 — -->
 
 # ANNEXE N° 8
 
@@ -3477,7 +3333,6 @@ DURÉE HEBDOMADAIRE MOYENNE DU TRAVAIL
 (1) Rupture de sérieen 2002 pour la durée hebdomadaire individuelle moyenne dans les enquêtes « Emploi ».
 
 <!-- p. 166 -->
-<!-- entete-page: — 167 — -->
 
 # ANNEXE N° 9
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -109,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -134,7 +131,6 @@ La deuxième section correspond :
 La troisième section comporte une unique action : « Prêts à la société concessionnaire de la liaison express entre Paris et l’aéroport Paris-Charles de Gaulle ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -174,7 +170,6 @@ La consommation d’autorisations d’engagement du programme 862 a été proche
 Enfin la non-consommation des crédits du programme 868 explique une part importante de la sous-consommation des crédits du compte en 2018.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2018 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -194,7 +189,6 @@ Enfin la non-consommation des crédits du programme 868 explique une part import
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -225,7 +219,6 @@ Enfin la non-consommation des crédits du programme 868 explique une part import
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -246,7 +239,6 @@ Enfin la non-consommation des crédits du programme 868 explique une part import
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -267,7 +259,6 @@ Enfin la non-consommation des crédits du programme 868 explique une part import
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l'État
 
@@ -282,7 +273,6 @@ Enfin la non-consommation des crédits du programme 868 explique une part import
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -293,7 +283,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 Il est composé d’un dispositif « Avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (action n°04). Ce dispositif vise à faciliter et accélérer la prise de fonction des agents servant à l’étranger par l’attribution d’une aide financière.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -328,7 +317,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’étr
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -355,7 +343,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’étr
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -373,7 +360,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’étr
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -404,7 +390,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’étr
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 21 -->
 
 <!-- tableau id=p021-t161 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -440,7 +425,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -476,7 +460,6 @@ Alors que les crédits ouverts pour 2018 s’élevaient à 250 000 €, la conso
 L’écart entre la budgétisation et l’exécution s’explique par le caractère difficilement prévisible de ces dépenses, le montant de ces dernières dépendant de la volumétrie des dossiers présentés par les administrations gestionnaires des agents en poste à l’étranger.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -492,7 +475,6 @@ L’écart entre la budgétisation et l’exécution s’explique par le caract�
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -509,7 +491,6 @@ Le programme 862 permet de financer des prêts du Fonds pour le développement �
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -550,7 +531,6 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 Mode de calcul : nombre de prêts consentis en année n-3 sans incident de paiement au cours des années n-3 à n, rapporté au nombre total de prêts consentis en année n-3.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -567,7 +547,6 @@ S’agissant de 2017, l’indicateur s’élève à 16 %, ce qui s’explique pa
 S’agissant de 2018, 3 prêts sur les 5 octroyées en 2013 ont connu des événements de crédit (procédure de redressement judiciaire, et réaménagement). Les deux prêts les plus importants en montant (78,5 M€ sur un total de 111,1 M€) ont été entièrement remboursés : dès la première année pour le premier et en 2018 pour le second dans le cadre d’un remboursement anticipé.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -602,7 +581,6 @@ S’agissant de 2018, 3 prêts sur les 5 octroyées en 2013 ont connu des évén
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -629,7 +607,6 @@ S’agissant de 2018, 3 prêts sur les 5 octroyées en 2013 ont connu des évén
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -646,7 +623,6 @@ S’agissant de 2018, 3 prêts sur les 5 octroyées en 2013 ont connu des évén
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -667,7 +643,6 @@ S’agissant de 2018, 3 prêts sur les 5 octroyées en 2013 ont connu des évén
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -698,7 +673,6 @@ S’agissant de 2018, 3 prêts sur les 5 octroyées en 2013 ont connu des évén
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p032-t161 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -734,7 +708,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -771,7 +744,6 @@ Deux prêts FDES ont été accordés en 2018 au bénéfice du secteur Presse et 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les 2,536 M€ restants correspondent :
 
@@ -782,7 +754,6 @@ Les 2,536 M€ restants correspondent :
 L’écart à la prévision de la LFI s’explique par la nature difficilement prévisible des dépenses du programme.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 868 -->
 
 # Prêts à Bpifrance pour le développement du crédit-export vers l'Iran
 
@@ -797,7 +768,6 @@ L’écart à la prévision de la LFI s’explique par la nature difficilement p
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à Bpifrance pour le développement du crédit-export vers l'Iran Programme n° 868 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -806,7 +776,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 Ce programme a été créé pour fournir les crédits nécessaires à l’amorçage d’un outil de financement souverain des échanges commerciaux avec l’Iran, alors que les canaux de paiements et les financements privés à destination de cet État sont de moins en moins importants. Cet outil de financement ne sera finalement pas mis en œuvre par Bpifrance, mais par une nouvelle structure ad hoc sans lien avec Bpifrance : Instex, dont les statuts ont été déposés début 2019.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 Prêts à Bpifrance pour le développement du crédit-export vers l'Iran PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 868 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -839,7 +808,6 @@ Ce programme a été créé pour fournir les crédits nécessaires à l’amorç
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à Bpifrance pour le développement du crédit-export vers l'Iran Programme n° 868 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -857,7 +825,6 @@ Ce programme a été créé pour fournir les crédits nécessaires à l’amorç
 (*) y.c. FDC et ADP
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 Prêts à Bpifrance pour le développement du crédit-export vers l'Iran JUSTIFICATION AU PREMIER EURO Programme n° 868 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -887,7 +854,6 @@ Ce programme a été créé pour fournir les crédits nécessaires à l’amorç
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à Bpifrance pour le développement du crédit-export vers l'Iran Programme n° 868 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p040-t161 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -922,7 +888,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 Prêts à Bpifrance pour le développement du crédit-export vers l'Iran JUSTIFICATION AU PREMIER EURO Programme n° 868 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -948,7 +913,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 Aucune structure financière adéquate n’ayant été rendue opérationnelle pour développer le crédit-export vers l’Iran en 2018, aucun crédit n’a été consommé en 2018.
 
 <!-- p. 43 -->
-<!-- entete-page: PROGRAMME 869 -->
 
 # Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle
 
@@ -963,7 +927,6 @@ Aucune structure financière adéquate n’ayant été rendue opérationnelle po
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -986,7 +949,6 @@ Le besoin de financement de 2,0 Md€, est couvert :
 - d’autre part par un emprunt pour un montant de 1,61 Md€, pouvant aller jusqu’à 1,7 Md€, objet du présent programme.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 Prêts à la société concessionnaire de la liaison express entre Paris et RAPPORT ANNUEL DE PERFORMANCES l'aéroport Paris-Charles de Gaulle Programme n° 869 45 -->
 
 En période d’exploitation, le service de la dette sera assuré grâce aux recettes du concessionnaire qui comprennent :
 
@@ -1013,7 +975,6 @@ Le contrat de crédit, organisant le prêt entre l’État et la société conce
 - période de remboursement : échéances semestrielles sur la période décembre 2024 – décembre 2058
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1048,7 +1009,6 @@ Le contrat de crédit, organisant le prêt entre l’État et la société conce
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 Prêts à la société concessionnaire de la liaison express entre Paris et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'aéroport Paris-Charles de Gaulle Programme n° 869 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1066,7 +1026,6 @@ Le contrat de crédit, organisant le prêt entre l’État et la société conce
 (*) y.c. FDC et ADP
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1098,7 +1057,6 @@ Le contrat de crédit, organisant le prêt entre l’État et la société conce
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 Prêts à la société concessionnaire de la liaison express entre Paris et JUSTIFICATION AU PREMIER EURO l'aéroport Paris-Charles de Gaulle Programme n° 869 49 -->
 
 <!-- tableau id=p049-t161 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1133,7 +1091,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aides à l’acquisition de véhicules propres
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AIDES À L’ACQUISITION DE VÉHICULES PROPRES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aides à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -112,7 +109,6 @@ Le compte retrace :
 - en dépenses : des contributions au financement de l’attribution d’aides à l’acquisition de véhicules propres ou au retrait de véhicules polluants.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 ÉQUILIBRE DU COMPTE ET RECETTES Mission Aides à l’acquisition de véhicules propres 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -132,7 +128,6 @@ Le compte retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aides à l’acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -147,7 +142,6 @@ Le compte retrace :
 L’exécution 2012 est très proche de la prévision.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Aides à l’acquisition de véhicules propres 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -169,7 +163,6 @@ L’exécution 2012 est très proche de la prévision.
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aides à l’acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -183,7 +176,6 @@ L’exécution 2012 est très proche de la prévision.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Aides à l’acquisition de véhicules propres 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -197,7 +189,6 @@ L’exécution 2012 est très proche de la prévision.
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 791 -->
 
 # Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres
 
@@ -215,7 +206,6 @@ L’exécution 2012 est très proche de la prévision.
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -246,7 +236,6 @@ En plus de la réforme des circuits budgétaires du dispositif prévue par la lo
 ### INDICATEUR 1.2 Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 791 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -307,14 +296,12 @@ Mode de calcul : Les ratios indiqués correspondent à la part des voitures part
 Source des données : MEDDE / CGDD / Observatoire statistique des transports à partir du Fichier central des automobiles pour les réalisations.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La poursuite des objectifs communautaires et nationaux passe entre autres par l’amélioration des performances environnementales et énergétiques des automobiles. En la matière, l’objectif national est de ramener les émissions moyennes de dioxyde de carbone de l’ensemble du parc des véhicules particuliers en circulation à 130 gCO2/km en 2020, grâce notamment au dispositif de bonus-malus. Par ailleurs, le Grenelle de l’environnement a défini les principes d’une politique durable des transports et fixé un objectif de réduction de 20 % en 2020 des émissions de CO2, afin de les ramener à cette date au niveau qu’elles avaient atteint en 1990. L’année 2012 a été marquée par l’augmentation des bonus dans le cadre du plan de soutien à la filière automobile. Le décret n° 2012-925, entré en application le 1er août 2012, a sensiblement accru l’ensemble des aides versées pour l’acquisition de véhicules électriques ou hybrides, et dans une moindre mesure, pour l’achat des véhicules thermiques les moins émetteurs de CO2. Ce même décret a par ailleurs élargi le champ des bénéficiaires aux administrations d’État, ainsi qu’aux personnes morales pour les véhicules hybrides. Pour l’année 2012, on note l’immatriculation de 5 663 véhicules électriques (+ 115 % par rapport à 2011) et 27 773 véhicules hybrides (+ 111 % par rapport à 2011).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 791 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -347,7 +334,6 @@ La poursuite des objectifs communautaires et nationaux passe entre autres par l�
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -365,7 +351,6 @@ La poursuite des objectifs communautaires et nationaux passe entre autres par l�
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 791 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -386,7 +371,6 @@ La poursuite des objectifs communautaires et nationaux passe entre autres par l�
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -503,14 +487,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^225]: 225 999 627 225 999 627 0
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 791 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La transformation du compte de concours financier en CAS n’a pas entraîné de reprise d’AE, l’ensemble des opérations ayant déjà été soldé.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -538,7 +520,6 @@ La transformation du compte de concours financier en CAS n’a pas entraîné de
 Dans le contexte de crise du secteur automobile, et afin d’inciter à l’achat de véhicules propres ou faiblement polluants, le Gouvernement a décidé de renforcer les bonus auxquels ils donnent droit à compter du 1er août 2012. Cette évolution a donné lieu au préalable à des estimations budgétaires à mi parcours afin de s'assurer de l'équilibre du dispositif sur l'ensemble de l'année, équilibre atteint fin 2012. Le montant de 226 M€ consommé par le programme 791 en 2012 a été dédié au paiement des bonus (204 M€) et des frais de gestion de l’ASP (1 M€), laissant un solde de trésorerie positif (21 M€) à l’ASP compte tenu des retards liés à la mise en paiement de certains dossiers de 2012. Il convient de souligner que les dossiers traités début 2013 concerneront majoritairement des bonus de 2012.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 792 -->
 
 # Contribution au financement de l’attribution d’aides au retrait de véhicules polluants
 
@@ -556,7 +537,6 @@ Dans le contexte de crise du secteur automobile, et afin d’inciter à l’acha
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -579,7 +559,6 @@ Dans le contexte de crise du secteur automobile, et afin d’inciter à l’acha
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 792 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -610,7 +589,6 @@ Source des données : Agence de services et de paiement (ASP) et CGDD.
 Le super-bonus écologique consiste à verser une prime supplémentaire si la mise au rebut d’un véhicule de plus de 15 ans s’accompagne de l’acquisition d’un véhicule neuf bonussé. Ce super-bonus avait été gelé en 2009-2010, et remplacé à cette période par la « prime à la casse », plus attractive (jusqu’à 1 000 €) et moins restrictive (aide à l’acquisition d’un véhicule non obligatoirement bonussé et destruction simultanée d’un véhicule de plus de 10 ans). Le dispositif a repris à compter du 1er avril 2011 où l'aide attribuée était de 300 €, puis fût ramenée à 200 € à compter du 1er janvier 2012. Cependant, compte tenu du dispositif très incitatif précédent (prime à la casse) et du renouvellement du parc automobile déjà effectué, les superbonus (200 € et retrait d'un véhicule de plus de 15 ans) ont été moins sollicités que prévus en 2012, notamment dans le contexte de crise du secteur automobile, ce qui explique l’écart à la prévision.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -643,7 +621,6 @@ Le super-bonus écologique consiste à verser une prime supplémentaire si la mi
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 29 -->
 
 <!-- tableau id=p029-t236 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -661,7 +638,6 @@ Le super-bonus écologique consiste à verser une prime supplémentaire si la mi
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -682,7 +658,6 @@ Le super-bonus écologique consiste à verser une prime supplémentaire si la mi
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants JUSTIFICATION AU PREMIER EURO Programme n° 792 31 -->
 
 <!-- tableau id=p031-t170 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -718,14 +693,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La transformation du compte de concours financier en CAS n’a pas entraîné de reprise d’AE, l’ensemble des opérations ayant déjà été soldé.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants JUSTIFICATION AU PREMIER EURO Programme n° 792 33 -->
 
 ### JUSTIFICATION PAR ACTION
 

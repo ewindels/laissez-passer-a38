@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -94,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Immigration, asile et intégration
 
@@ -109,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Immigration, asile et intégration Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -130,7 +127,6 @@ La politique d’intégration des personnes immigrées en situation régulière 
 La France a une tradition historique et ancienne d’accueil des demandeurs d’asile. Le droit d’asile est à la fois une exigence constitutionnelle, un engagement international au titre de la convention de Genève et une obligation communautaire. La France a su conforter un système d’asile qui garantit l’examen impartial de la demande par un établissement indépendant sous le contrôle d’une juridiction administrative et assure aux demandeurs d’asile un droit au séjour (sauf exceptions limitativement énumérées) ainsi qu’un droit à l’hébergement et à une prise en charge sociale. La hausse continue de la demande depuis 2008 qui fait aujourd’hui de la France le quatrième pays d’accueil des demandeurs d’asile au niveau européen, a contribué à augmenter les délais de traitement des dossiers et les besoins sur les dispositifs d’hébergement dédiés à ce public. Le gouvernement est particulièrement mobilisé pour faire face à l’évolution de la demande d’asile conformément à la tradition républicaine et dans le strict respect du droit. Pour garantir ce droit d’asile, l’enjeu consiste donc en premier lieu à s’engager dans des actions de réduction des délais de traitement et à rationaliser les moyens financiers consacrés à la prise en charge des demandeurs d’asile.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Immigration, asile et intégration Mission 9 -->
 
 C’est l’un des objectifs de la loi de réforme du droit d’asile n°2015-925 du 29 juillet 2015 que de répondre à cette exigence. Cette réduction des délais de traitement s’avère d’autant plus importante que les directives européennes adoptées en juin 2013 devraient accroître les garanties procédurales des demandeurs d’asile, ce qui comporte le risque d’allonger dans le même temps la procédure d’instruction de la demande par l’Office français de protection des réfugiés et apatrides (OFPRA).
 
@@ -156,7 +152,6 @@ La réforme concernant la politique d’accueil et d’intégration des étrange
 L’objectif de réduction du délai d'examen d'une demande d'asile est établi en premier lieu au regard des conséquences humaines pour les demandeurs. Une personne en besoin de protection doit pouvoir bénéficier d'une décision rapide
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Immigration, asile et intégration Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 pour pouvoir s’insérer dans les meilleures conditions en France. Simultanément, des délais de procédure courts contribuent à faire diminuer la demande étrangère à un besoin de protection. Pendant toute la durée de l'instruction des dossiers, les demandeurs d'asile bénéficiant soit d’un hébergement accompagné en centre d’accueil pour demandeurs d’asile (CADA) s’ils remplissent les conditions d’accès à ce dispositif, soit du versement d’une prestation financière, l’allocation temporaire d’attente (ATA) qui peut être associée à un hébergement d’urgence, la réduction du délai d'examen recèle également un enjeu budgétaire important. En 2014, les moyens mis en œuvre ont permis à l’OFPRA de réduire les stocks de dossiers en attente de traitement ainsi que le délai moyen de traitement d’un dossier (205 jours en 2013). Les résultats de cet indicateur doivent être associés aux délais d‘instruction de la Cour nationale du droit d’asile (CNDA), qui est rattachée au Conseil d’État et dont les moyens relèvent du programme 165 « Conseil d’État et autres juridictions administratives ». La maîtrise de la langue française est un facteur d'intégration incontestable pour un étranger dans notre société. L’efficience de la formation linguistique traduit l’ambition que porte le projet de loi relatif au droit des étrangers du relèvement d’exigence de maîtrise de la langue française à laquelle sera désormais liée la délivrance des titres de séjour. La mesure de l’objectif s’appuie désormais sur deux indicateurs :
 
@@ -195,7 +190,6 @@ pour pouvoir s’insérer dans les meilleures conditions en France. Simultanéme
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Immigration, asile et intégration Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -218,7 +212,6 @@ pour pouvoir s’insérer dans les meilleures conditions en France. Simultanéme
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Immigration, asile et intégration Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -239,7 +232,6 @@ pour pouvoir s’insérer dans les meilleures conditions en France. Simultanéme
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Immigration, asile et intégration Mission 13 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -252,7 +244,6 @@ pour pouvoir s’insérer dans les meilleures conditions en France. Simultanéme
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Immigration, asile et intégration Mission ANALYSE DES COÛTS PLF 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -263,7 +254,6 @@ pour pouvoir s’insérer dans les meilleures conditions en France. Simultanéme
 Les programmes de la mission « Immigration, asile et intégration » font l’objet de plusieurs déversements de crédits : D’une part, l’action 04, soutien du programme 303 contribue à l’ensemble des actions de politiques publiques de la mission, y compris sur le programme 104 « intégration et accès à la nationalité française ». D’autre part, l’activité du programme 216 « conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État », ainsi que celles des programmes 155 « conception, gestion et évaluation des politiques de l’emploi et du travail » du ministère du travail, 124 « conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » du ministère des affaires sociales et de la santé, et 309 « entretien des bâtiments de l’État » du ministère de l’économie et des finances, concourent à l’action des programmes 104 et 303.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 ANALYSE DES COÛTS Immigration, asile et intégration Mission 15 -->
 
 Comme le montre l’histogramme ci-dessus, les actions 01 « Circulation des étrangers et politique des visas » du programme 303 et 14 « Accompagnement des réfugiés » du programme 104 sont mises en œuvre grâce aux crédits de soutien qui leur sont déversés. Le montant total des crédits de la mission « Immigration, asile et intégration », après déversements, s’établit à 817,4M€ en coût complet, contre un coût direct de 760,5 M€.
 
@@ -305,7 +295,6 @@ Comme le montre l’histogramme ci-dessus, les actions 01 « Circulation des ét
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du PAP 2016 du programme « Immigration et asile » se caractérisent par leur stabilité par rapport à l’exercice 2015. Il est à noter que par doctrine, les clés de déversement ETPT sont établies sur la base des ETPT constatés au 31 décembre 2014.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Immigration, asile et intégration Mission ANALYSE DES COÛTS PLF 2016 -->
 
 1)     Les déversements internes au ministère de l’intérieur.
 
@@ -316,7 +305,6 @@ Les programmes 303 « Immigration et Asile » et 104 « Intégration et accès �
 Les actions 02 « Garantie de l’exercice du droit d’asile » et 03 « Lutte contre l’immigration irrégulière » du programme 303 et les actions 12 «Actions d’intégration des étrangers en situation régulière » et 15 «Actions d’intégration des réfugiés » du programme 104 bénéficient de déversements du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et la vie associative » de la mission « Solidarité insertion et égalité des chances » proportionnellement aux crédits déconcentrés du programme. Les actions 01 « Circulation des étrangers et politique des visas » et 03 « Lutte contre l’immigration irrégulière » du programme 303 bénéficient de déversements du programme 155 « Conception, gestion et évaluation des politiques de l'emploi et du travail » rattaché au ministère du travail, de l'emploi, de la formation professionnelle et du dialogue social. Le programme 309 « Entretien des bâtiments de l'État » relatif à la mission « Gestion des finances publiques et des ressources humaines » rattaché au ministère de l’économie et des finances déverse ses crédits hors titre 2 en direction des programmes 303 et 104 par application d’une autre clé de répartition basée sur les ETPT.
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 303 -->
 
 # Immigration et asile
 
@@ -335,7 +323,6 @@ Les actions 02 « Garantie de l’exercice du droit d’asile » et 03 « Lutte 
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Immigration et asile Programme n° 303 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -362,7 +349,6 @@ Le dispositif d’accueil et d’enregistrement de la demande d’asile est rén
 2Direction centrale de la police aux frontières ; direction de la coopération internationale et direction générale de la gendarmerie nationale
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Immigration et asile Programme n° 303 19 -->
 
 Le régime de l’allocation versée aux demandeurs d’asile est également modifié avec la mise en place d’une allocation simplifiée et familialisée, l’allocation pour demandeur d’asile (ADA).
 
@@ -385,7 +371,6 @@ De multiples facteurs politiques, économiques et sociaux, aussi bien en France 
 En outre, le projet de loi relatif au droit des étrangers en France, déposé par le Gouvernement le 23 juillet 2014, a été adopté en première lecture par l’Assemblée nationale le 23 juillet 2015. Il vise notamment à sécuriser le parcours de l’étranger venu séjourner en France, en généralisant les titres de séjour pluriannuel d’une durée de deux à quatre ans, à contribuer à l’attractivité de notre pays pour les compétences et les talents des étrangers en créant une carte de séjour de quatre ans renouvelables dénommée « Passeport talent » , mais également à renforcer les outils de lutte contre la fraude à disposition de l’autorité préfectorale, ainsi qu’à accorder la primauté de l’assignation à résidence sur le placement en rétention et à sécuriser et compléter le cadre juridique de la lutte contre l’immigration irrégulière. Cette évolution tire notamment les conséquences de la directive 2008/115 CE dite « Directive retour » et est assortie d’outils de contrainte juridique visant à une assignation à résidence plus efficace pour préparer le départ de l’étranger en situation irrégulière.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Immigration et asile Programme n° 303 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 Dans le contexte de pression migratoire accrue au niveau européen, qui se constate également en France et a conduit le gouvernement à apporter une réponse globale à travers le plan « Répondre au défi des migrations : respecter les droits – faire respecter le droit » présenté en juin 2015, les moyens budgétaires dédiés à la lutte contre l’immigration irrégulière doivent être consolidés en 2016 ; le projet de loi permettra quant à lui d’adapter et de compléter les moyens juridiques permettant d’exécuter les décisions de retour, tout en garantissant le respect des droits des personnes faisant l’objet d’une telle procédure.
 
@@ -406,7 +391,6 @@ Dans le contexte de pression migratoire accrue au niveau européen, qui se const
 ### INDICATEUR 3.1 Nombre de mesures de reconduites à la frontière exécutées
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -436,7 +420,6 @@ Dans le cadre de la loi du 29 juillet 2015, qui réforme le droit de l’asile, 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Précisions méthodologiques
 
@@ -501,7 +484,6 @@ Ce pourcentage permet d’apprécier si les places de CADA sont bien occupées p
 L’un des axes de la loi du 29 juillet 2015 relative à la réforme du droit d’asile est de privilégier les centres d’accueil pour demandeurs d’asile comme principal mode d’hébergement des demandeurs d’asile. L’augmentation du parc ainsi que l’accélération des procédures d’examen des demandes d’asile est par conséquent un facteur de détérioration tendancielle de cet indicateur.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 23 -->
 
 Toute diminution du nombre des personnes en présence indue (déboutés et réfugiés en dehors des délais de sortie des CADA fixés par les textes réglementaires) se traduit par une augmentation de la valeur de l’indicateur et inversement.
 
@@ -539,7 +521,6 @@ Modalités d’interprétation :
 La baisse du délai moyen de traitement d’un dossier par l'OFPRA traduit une plus grande efficacité de l’établissement dans le traitement des demandes d’asile.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -575,7 +556,6 @@ La directive 2008/115/CE dite directive « Retour » fixe comme principe, pour l
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 25 -->
 
 Précisions méthodologiques
 
@@ -594,7 +574,6 @@ La part des retours hors Union européenne correspond au pourcentage des retours
 La prévision 2015 est actualisée à 40 %, contre 42 initialement, du fait de la déduction des cas de remise Schengen. La prévision 2016 est estimée à 45 % et la cible 2017 est portée à 50 % du fait de la continuité de l’action volontariste qui est menée et qui laisse prévoir que les résultats s’inscriront à la hausse jusqu’en 2017.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -625,7 +604,6 @@ La prévision 2015 est actualisée à 40 %, contre 42 initialement, du fait de l
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Immigration et asile Programme n° 303 27 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -654,7 +632,6 @@ La prévision 2015 est actualisée à 40 %, contre 42 initialement, du fait de l
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -677,7 +654,6 @@ La prévision 2015 est actualisée à 40 %, contre 42 initialement, du fait de l
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -708,7 +684,6 @@ La prévision 2015 est actualisée à 40 %, contre 42 initialement, du fait de l
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -744,7 +719,6 @@ La prévision 2015 est actualisée à 40 %, contre 42 initialement, du fait de l
 Les AE non couvertes par des paiements au 31 décembre de l’année, 23,7 M€ en 2015 et 23,9 M€ en 2016, correspondent principalement à des dépenses de fonctionnement hôtelier des CRA et des dépenses informatiques. Par ailleurs, 374 k€ d’AE ont été ouvertes pour couvrir la période 2016-2017 dans le cadre des marchés subséquents de l’accord-cadre de fourniture d’électricité. Les paiements seront effectués en 2017.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -786,7 +760,6 @@ Les moyens mis en œuvre dans le cadre de la politique des visas couvrent les d�
 Les dépenses de fonctionnement concernent l’achat et le renouvellement des stations de travail, ainsi que l’utilisation des réseaux de communication de données.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ACTION N° 02 84,2 %
 
@@ -824,7 +797,6 @@ Une prestation financière est également versée aux demandeurs d’asile : l�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 33 -->
 
 ### 1 - Office français de protection des réfugiés et apatrides (OFPRA) :
 
@@ -859,7 +831,6 @@ L’État finance un dispositif national d’accueil des demandeurs d’asile. C
 En raison de l’augmentation des besoins résultant de la forte croissance de la demande d’asile ces dernières années, l’État a développé la capacité d’hébergement des demandeurs d’asile. Ainsi, en 13 ans, la capacité en places de CADA a presque quintuplé, passant de 5 282 places en 2001 à 25 637 places à la fin 2014. Eu égard aux besoins en termes d’hébergement et à la mise en œuvre de la réforme de l’asile, les capacités seront à nouveau augmentées en 2015 avec la création de 4 200 places supplémentaires mais également en 2016, avec l’objectif de 3 500 places supplémentaires.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Les CADA sont des structures dont l’hétérogénéité entraîne des différences de coûts, notamment en fonction des publics accueillis : personnes isolées, couples avec enfants, parents seuls avec enfants. Ces centres de tailles variables peuvent être en effet des structures collectives d’hébergement ou être constitués d’un ensemble d’appartements. La gestion des CADA relève de diverses conventions collectives dont l’évolution des stipulations a des incidences différentes sur les charges de personnel. La composition des effectifs peut en outre varier en fonction de différentes caractéristiques de l’établissement : par exemple, les structures collectives doivent disposer d’animateurs, de personnels d’entretien, d’une animation des espaces collectifs et de veilleurs de nuit, ce qui n’est pas le cas des structures dispersées. En outre, les frais d’interprétariat sont variables selon que l’établissement dispose ou non de bénévoles compétents ou qu’il accueille des personnes parlant des langues rares.
 
@@ -885,7 +856,6 @@ Environ 34 % des places (soit 6 660 places) feront l’objet d’un conventionne
 - à l’accueil des migrants issus du Calaisis déposant une demande d’asile en France.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 35 -->
 
 La mobilisation de ce dispositif permet de réduire le recours à des nuitées hôtelières. Les prestations dont bénéficient les demandeurs d’asile intéressés sont l’hébergement et l’accompagnement administratif.
 
@@ -918,7 +888,6 @@ Selon les modalités actuelles de versement, la dotation inscrite au PLF permett
 Créé pour la période 2008-2013, par la décision n° 573/2007/CE du Parlement européen et du Conseil du 23 mai 2007, le Fonds européen pour les réfugiés (FER) a pour objectif général de soutenir et d’encourager les efforts consentis par les États membres pour accueillir des demandeurs d’asile, des réfugiés et des personnes déplacées et supporter les conséquences de cet accueil. Dans ce cadre, il permet notamment, au sein de ce programme, de financer des actions en faveur des demandeurs d’asile.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Les crédits du FER rattachés à cette action permettent notamment de financer des projets d’accueil et d’accompagnement social des demandeurs d’asile, tels que les plates-formes de premier accueil, pilotés par l’Office français de l’immigration (OFII), des dispositifs de prise en charge des mineurs ou encore des actions de prise en charge des demandeurs d’asile victime de torture.
 
@@ -946,7 +915,6 @@ Elle inclut notamment les opérations de réacheminement et d’éloignement du 
 Elle intègre une dimension sociale et humanitaire au travers des actions conduites notamment par l'OFII, la CIMADE (Comité inter-mouvements auprès des évacués), l'Ordre de Malte, Forum Réfugiés, France Terre d’Asile et l'ASSFAM (Association service social familial migrants) en centre de rétention administrative (CRA), et par la Croix Rouge Française en zone d’attente.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 37 -->
 
 <!-- tableau id=p037-t151 pages=37 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -981,7 +949,6 @@ Le contexte migratoire devrait conduire à une augmentation des placements en r�
 Les dépenses d'assignation à résidence des familles s’élèveront à 1,3 M€, soit une hausse de 25 % par rapport à la LFI 2015. Cette évolution est structurelle : elle correspond à une volonté politique ainsi qu’à l’évolution du droit applicable. La directive 2008/115/CE dite « Directive Retour » prévoit en effet que les alternatives à la rétention soient privilégiées. Si la loi du 16 juin 2011, en créant dans ce but l’assignation à résidence, a conduit à faire de celle-ci un outil plus fréquemment utilisé (notamment pour les familles, conformément à la circulaire ministérielle du 6 juillet 2012), le projet de loi sur le droit des étrangers en France, actuellement en discussion au Parlement, affirmera sans ambiguïté le caractère prioritaire de l’assignation à résidence. Celle-ci s’effectue à titre onéreux au sein de structures associatives, ou dans des structures hôtelières en pension complète.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Toutefois, il n’est pas attendu que le coût de la rétention à moyen terme baisse à proportion de la hausse tendancielle de l’assignation à résidence : dans le contexte migratoire actuel, ces deux modes de préparation à l’éloignement seront chacun davantage utilisés. De plus, suivant une préoccupation exprimée par le Parlement dans la discussion de la réforme de l’asile, il sera également recouru à l’assignation à résidence pour accompagner vers le retour des demandeurs d’asile. Le coût de cette action est estimé à 1,9 M€ pour environ 200 places, sur la base des prix proposés par le secteur associatif (200 x 27 € par jour x 365 jours).
 
@@ -1012,7 +979,6 @@ DEPENSES D’INVESTISSEMENT
 L’enveloppe de 3 M€ servira aux travaux de mise en conformité des CRA (évolution des normes, sécurisation des sites, réhabilitation suite à dégradations, sécurité incendie), à la restructuration du CRA de Coquelles, à l’édification d’une aire sportive, d’un sas et de salles de mise à l’écart à Lyon, au renforcement du réseau de surveillance à Marseille, à la réfection du CRA de Plaisir.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 39 -->
 
 Le recours aux fonds de concours européens renforcera la dotation à hauteur prévue de 0,81 M€.
 
@@ -1047,7 +1013,6 @@ La prévision de rattachement de crédits du FAMI estimée à 4,81 M€ en AE et
 - 249 896 € au titre d’opérations d’investissement dans les CRA ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - 2 017 136 € au titre de l’accompagnement social des retenus dans les CRA ;
 
@@ -1099,7 +1064,6 @@ Cette dotation couvre notamment les principaux postes de fonctionnement suivants
 - ainsi que des contributions à des organismes internationaux ou la prise en charge des frais dans le cadre des missions réfugiés conduites à l’étranger.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 41 -->
 
 ### 2 – Systèmes d’information
 
@@ -1162,7 +1126,6 @@ BIONET (externalisation du recueil de données biométriques) 1,50 M€ en AE et
 - la maintenance des plates-formes d’intégration et d’exploitation et leur exploitation ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - les améliorations de l’infrastructure centrale (scalabilité, migration vers le cloud DSIC, nouvelle infrastructure de gestion des clés d’authentification, maintenance à distance) ;
 
@@ -1231,7 +1194,6 @@ PRENAT (gestion des dossiers liés à l’acquisition de la nationalité frança
 - l’assistance à l’équipe de projet.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 43 -->
 
 AUTRES DOMAINES DONT ASILE 1,00 M€ en AE et  1,00 M€ en CP Pour 2016, le financement couvre :
 
@@ -1270,7 +1232,6 @@ La prévision de rattachement de crédits de fonds de concours au titre du fonct
 Par ailleurs, la prévision de crédits FAMI et FSI dédiés à l’assistance technique s’élève à 1,7 M€. Ces crédits permettent notamment le financement des prestations d’évaluation et de contrôle des projets.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2016 -->
 
 ## OPÉRATEURS
 
@@ -1318,7 +1279,6 @@ Par ailleurs, la prévision de crédits FAMI et FSI dédiés à l’assistance t
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Immigration et asile Programme n° 303 45 -->
 
 <!-- tableau id=p045-t150 pages=45 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1341,7 +1301,6 @@ Par ailleurs, la prévision de crédits FAMI et FSI dédiés à l’assistance t
 L’OFPRA bénéficie d’un renfort d’effectifs de 20 ETPT afin de mettre en œuvre les mesures décidées dans le cadre du plan « Migrants ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1370,7 +1329,6 @@ Un plan d’action pour la réforme de l’OFPRA qui couvre l’ensemble des mis
 Un contrat d’objectifs et de performance (COP) pour les années 2013-2015 a été signé le 3 septembre 2013. Il s’inscrit dans les objectifs fixés par le président de la République, puis précisés par le ministre de l’intérieur, de ramener à 9 mois le délai de traitement global de la demande d’asile (3 mois pour l’OFPRA et 6 mois pour la CNDA). Il prévoit notamment de réduire le délai moyen d’instruction d’un dossier conformément à l’objectif précité et fixe le nombre de décisions rendues dans l’année par ETP instructeur à un niveau compris entre 412 et 420 en 2015. Ce dernier prend en compte l’impact sur la durée des entretiens des garanties nouvelles (accueil d’un tiers et enregistrement sonore) introduites par la loi du 29 juillet 2015 relative à la réforme de l’asile.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Immigration et asile Programme n° 303 47 -->
 
 Ce contrat fixe également les orientations stratégiques de l’établissement jusqu’en 2015, en s’appuyant notamment sur les actions décidées dans le cadre de la réforme interne de l’Office.
 
@@ -1417,7 +1375,6 @@ Concernant la maîtrise des dépenses de personnel et la modernisation de la ges
 ### Moyens de l’opérateur
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2016 -->
 
 Afin de permettre à l’OFPRA de réduire à 3 mois les délais d’instruction des dossiers et d’accompagner la mise en œuvre des droits nouveaux apportées à l’entretien avec le demandeur d’asile en application de la directive « Procédures » (accueil d’un tiers lors de l’audition des demandeurs d’asile et enregistrement des entretiens), le plafond d’emplois de l’établissement a été relevé de 55 ETP en LFI 2015 et la subvention pour charges de service public de 6,7 M€.
 
@@ -1455,7 +1412,6 @@ Le PLF 2016 prévoit un nouveau renfort d’effectifs de 20 ETPT. Cette mesure s
 (1) voté
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Immigration et asile Programme n° 303 49 -->
 
 <!-- tableau id=p049-t130 pages=49 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -1501,7 +1457,6 @@ Le PLF 2016 prévoit un nouveau renfort d’effectifs de 20 ETPT. Cette mesure s
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 104 -->
 
 # Intégration et accès à la nationalité française
 
@@ -1520,7 +1475,6 @@ Le PLF 2016 prévoit un nouveau renfort d’effectifs de 20 ETPT. Cette mesure s
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Intégration et accès à la nationalité française Programme n° 104 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1537,7 +1491,6 @@ Pour de nombreux étrangers, l’acquisition de la nationalité française const
 La déconcentration en préfectures d’une partie des procédures et des décisions de naturalisation a été généralisée en juillet 2010. Cette réforme a entraîné la construction de nouveaux indicateurs de performance à partir de 2011, où l’accent est mis sur la qualité globale de la chaîne de traitement des demandes de naturalisation, en matière tant de délais que de qualité. Leur déclinaison ces trois dernières années a permis de disposer de bases de références stabilisées pour en mesurer réellement la performance et de constater que les préfectures avaient bien assimilé les conditions de recevabilité des dossiers. De nouveaux modes de relations avec les usagers par la création de plateformes interdépartementales sont en cours de généralisation en 2015 afin de renforcer l’homogénéité des pratiques et le principe d’égalité dans le traitement des demandes. Cette réforme permet déjà de renforcer le pilotage et l’accompagnement du réseau préfectoral.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Intégration et accès à la nationalité française Programme n° 104 53 -->
 
 L’action n°15 (« Accompagnement des réfugiés ») soutiendra l’accès au logement et à l’emploi des réfugiés. Pour répondre aux obligations de la Convention de Genève, la France s’est dotée d’un dispositif spécifique d’hébergement pour l’accueil des réfugiés, comportant 28 centres provisoires d’hébergement (CPH) disposant de 1 136 places dont la mission principale est de favoriser l’accompagnement des réfugiés dans les premiers mois après l’obtention de leur statut. Ces structures sont considérées comme des centres d’hébergement de réinsertion sociale (CHRS).
 
@@ -1564,7 +1517,6 @@ La loi de finances initiale pour 2012 a fixé un plafond pour l’affectation du
 ### INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1598,7 +1550,6 @@ Cet indicateur est établi sur les résultats de suivi de cohortes. Chaque cohor
 Le coût de formation est calculé sur la base des heures réalisées en année n et inclut le coût des personnels en charge du suivi du marché Formation linguistique au niveau central et en directions territoriales.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Intégration et accès à la nationalité française Programme n° 104 55 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1629,7 +1580,6 @@ Or, cette inversion ajoutée à l’augmentation des stocks due à l’augmentat
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### Précisions méthodologiques
 
@@ -1652,7 +1602,6 @@ La durée moyenne d’instruction d’un dossier de naturalisation est établie 
 La généralisation des plateformes d’instruction des dossiers, initiée en avril 2015 et se poursuivant jusqu’à la fin de l’année 2015, devrait être à moyen terme un levier de la réduction des délais de traitement des dossiers. 27 plateformes sur les 43 prévues sont d’ores et déjà opérationnelles. Cette démarche de mutualisation permettra de renforcer la capacité quantitative et qualitative de traitement des dossiers et d’améliorer tant l’organisation des services de l’État que l’efficience à terme des procédures. La constitution de ces pôles de compétences facilitera le pilotage et l’animation du réseau territorial par l’administration centrale, avec un meilleur partage de la doctrine et un appui resserré apporté par la sous-direction de l’accès à la nationalité française, recentrée sur ses fonctions d’état-major.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Intégration et accès à la nationalité française Programme n° 104 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1685,7 +1634,6 @@ La généralisation des plateformes d’instruction des dossiers, initiée en av
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1714,7 +1662,6 @@ La généralisation des plateformes d’instruction des dossiers, initiée en av
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Intégration et accès à la nationalité française Programme n° 104 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1735,7 +1682,6 @@ La généralisation des plateformes d’instruction des dossiers, initiée en av
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### DÉPENSES FISCALES3
 
@@ -1760,7 +1706,6 @@ Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2016 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 61 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1793,7 +1738,6 @@ Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1829,7 +1773,6 @@ Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules
 Fin 2016, 146 k€ d’AE ouvertes en 2016 pour couvrir la période 2016-2017 dans le cadre des marchés subséquents de l’accord-cadre de fourniture d’électricité ne seront pas couvertes par des CP. Les paiements seront effectués en 2017.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2016 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1867,7 +1810,6 @@ Pour 2016, la subvention s’élève à 14,6 M€ et augmente de 4,2 M€ par ra
 S’agissant de l’accueil des primo-arrivants, l’OFII, dans le cadre de ses missions d’intégration, met en œuvre la phase 1 du parcours qui comportera un accueil et des prestations rénovées à l’OFII : entretien approfondi, test de positionnement linguistique professionnalisé, formation civique et formation linguistique rénovées.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 La présentation de l’Office est détaillée dans la partie « Opérateurs ».
 
@@ -1905,7 +1847,6 @@ Ce nouveau parcours d’intégration républicaine inscrira l’accueil des étr
 Par l’action 12, l’État garantit la déclinaison territoriale de la politique d’accompagnement des primo-arrivants. L’objet de cette action est d’accompagner la mise en œuvre du parcours d’installation des migrants par des actions de formations linguistiques, des actions de formation civique et des mesures d’accès aux droits pour optimiser les chances d’une intégration durable dans la société française.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2016 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 65 -->
 
 <!-- tableau id=p065-t151 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1947,7 +1888,6 @@ En ce qui concerne son volet intégration, le FAMI a pour objectif de renforcer 
 La prévision 2016 de rattachement de crédits du FAMI s’élève à 7,6 M€ au titre du volet Intégration.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ACTION N° 14 1,7 %
 
@@ -1987,7 +1927,6 @@ Du fait de sa localisation depuis 1987 à Rezé, près de Nantes, la sous-direct
 À partir de 2016, les dépenses relatives à la location des locaux de la sous-direction, charges locatives et impôts inclus, sont prises en charge par le programme soutien du ministère de l’intérieur, le programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2016 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 67 -->
 
 ACTION N° 15 29,2 %
 
@@ -2032,7 +1971,6 @@ Dans le cadre du plan « Répondre au défi des migrations : respecter les droit
 La rationalisation des coûts sera par ailleurs poursuivie en 2016. En conséquence, le coût moyen journalier à la place est estimé à 27,23 € en 2016 contre 27,44 € en 2015.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### 2. Les actions d’accompagnement des réfugiés
 
@@ -2061,7 +1999,6 @@ Depuis 2014, a débuté une nouvelle programmation de fonds européens pour la p
 La prévision 2016 de rattachement de crédits FAMI s’élève à 4,7 M€ pour le financement d’actions en faveur des réfugiés.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2016 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 69 -->
 
 ACTION N° 16 13,1 %
 
@@ -2100,7 +2037,6 @@ L’appui du programme 104 à cette politique en 2016 se décline de la manière
 - le financement d’actions d’ingénierie sociale pour mieux répondre aux besoins des migrants vieillissants et résidents des foyers.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLF 2016 -->
 
 ## OPÉRATEURS
 
@@ -2154,7 +2090,6 @@ L’OFII bénéficie d’un renfort d’effectifs de 40 ETPT, principalement aff
 Rappel du schéma d’emplois 2016 en ETP (10)
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2016 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 71 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2183,7 +2118,6 @@ L’OFII intervient dans les domaines de l’immigration et de la santé publiqu
 A la suite du Conseil Stratégique de l’Attractivité (CSA) du 17 février 2014, plusieurs mesures nouvelles visant à renforcer l’attractivité de la France pour les étrangers talentueux ont été annoncées et certaines sont effectives. Ainsi, pour simplifier les formalités d’entrée sur le territoire pour ce public, le décret n° 2014-921 du 18 août 2014, supprime  la visite médicale OFII pour les catégories suivantes : compétences et talents, scientifique-chercheur et membres de famille, profession artistique et culturelle, salarié en mission, et membres de famille compétences et talents, salarié en mission et carte bleue européenne.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLF 2016 -->
 
 Ces étrangers ne se rendant plus dans les locaux de l’OFII à leur arrivée, le guichet unique OFII de remise des titres de séjour pour ces catégories a été, de ce fait, supprimé. Il demeure pour le dépôt des demandes d’autorisation de travail de salariés en mission et de cartes bleues européennes dans les 8 départements concernés (Haute-Garonne, Hauts-de-Seine, Isère, Nord, Paris, Puy-de-Dôme, Rhône, Yvelines).
 
@@ -2217,7 +2151,6 @@ Le barème repose sur la distinction entre les ressortissants communautaires (50
 En outre, à titre exceptionnel, le Directeur général de l’OFII a la possibilité d’accorder une majoration de ces aides dans la limite de 350 €, dans le cadre d’opérations ponctuelles, limitées dans le temps, destinées à favoriser les sorties de CADA et HUDA et à évacuer des campements ou des squats.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2016 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 73 -->
 
 Pour prévenir les effets d’aubaines, l’arrêté instaure une condition de présence en France depuis au moins 6 mois.
 
@@ -2248,7 +2181,6 @@ Les activités de l’OFII sont financées en majeure partie par des ressources 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLF 2016 -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
@@ -2292,7 +2224,6 @@ La prévision budgétaire de dépenses d’investissement de l’établissement 
 La totalité des fonds de concours dont bénéficie l’OFII est inscrit à son budget initial 2015 dans la catégorie « Autres subventions ». Une partie seulement de ces fonds fait l’objet d’un transfert depuis le budget de l’État.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2016 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 75 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 

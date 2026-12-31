@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -122,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Cohésion des territoires
 
@@ -136,7 +134,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Cohésion des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -161,7 +158,6 @@ La loi de finances initiale pour 2019 prévoyait une mise en œuvre de cette ré
 La loi de finances pour 2019 a donné au ministère les moyens financiers nécessaires à la mise en œuvre de la stratégie ambitieuse du Gouvernement en matière de logement, déclinée notamment dans la loi portant évolution du logement, de l’aménagement et du numérique (ELAN) du 23 novembre 2018, dont le programme « Urbanisme, territoires et amélioration de l’habitat » est un des outils majeurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 9 -->
 
 Ainsi, le programme 135 porte des objectifs ambitieux de production de logements sociaux, toujours dans un souci de mixité sociale et d’équilibre entre les territoires. À ce titre, en 2019, une offre nouvelle de 105  491 logements locatifs sociaux a été constituée, dont 31 781 prêts locatifs aidés d’intégration (PLAI), soit la 5ème meilleure année depuis 2000. Par ailleurs, le programme de PLAI-adaptés a témoigné d’un dynamisme particulier avec une hausse de 25 % des logements financés par rapport à 2018.
 
@@ -182,7 +178,6 @@ Enfin, l’État a également mené en 2019 une politique d’urbanisme et d’a
 L’action de l’État en matière de politique de la ville s’appuie d’abord sur la mobilisation des crédits de droit commun dans les quartiers prioritaires de la politique de la ville (QPV) et, en complément, sur des crédits d’intervention « spécifiques » portés par le programme 147 et l’Agence nationale pour la rénovation urbaine (ANRU). Elle repose en particulier sur le contrat de ville, cadre d’intervention partenarial territorialisé des projets urbains portés par les citoyens des quartiers prioritaires et par les acteurs locaux. En 2019, les 435 contrats de ville ont fait l’objet d’une révision pour intégrer les engagements de l’État, des collectivités territoriales et de tous les acteurs ayant un rôle au sein des quartiers prioritaires (bailleurs sociaux, Caisses d’allocations familiales…). Ces contrats de ville sont prorogés jusqu’en 2022.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Cohésion des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 Les mesures du plan de mobilisation nationale pour les quartiers, lancé en juillet 2018, alimentent et renforcent les trois piliers des contrats de ville (développement de l’activité économique et de l’emploi, cohésion sociale et cadre de vie, renouvellement urbain). Elles bénéficient de 3 milliards d’euros par an supplémentaires et, en 2019, de l’augmentation de 20% des crédits spécifiques de la politique de la ville, soit une hausse de 81,1 millions d’euros. Fin 2019, le Gouvernement a engagé l’ensemble des chantiers prévus et plus de 50 % des mesures sont d'ores et déjà opérationnelles. De nombreuses réalisations peuvent être citées pour 2019 :
 
@@ -217,7 +212,6 @@ Le programme porte également des programmes spécifiques en faveur du développ
 juillet 2019. Elle correspond à une refonte du réseau actuel des 1 350 maisons de services au public (MSAP), sur la base d’une charte d’engagement nationale qui fixe 30 critères d’amélioration de la qualité de service conditionnant la nouvelle labellisation. Ainsi, le dispositif permettra à la fois une montée en gamme des MSAP existantes et un déploiement de l’accès au service sur tout le territoire avec pour objectif la présence d’une maison par canton d’ici 2022. L’accessibilité des services s’appuyant également largement sur le numérique, les efforts sont poursuivis pour assurer la couverture intégrale du territoire en haut débit fixe en 2020 et en très haut débit pour tous les foyers en 2022.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 11 -->
 
 Enfin, le soutien au développement économique des territoires est maintenu : sur l’enveloppe annuelle consacrée à la prime d’aménagement du territoire (PAT), 19 entreprises ont été primées au titre de l’année 2019, pour un budget de 9,7 millions d’euros, devant permettre la création de 1 372 emplois et le maintien de 238 emplois. En outre, sept contrats de redynamisation de site de défense (CRSD) sont toujours en cours en 2019 et un nouveau CRSD a été mis en œuvre dans le cadre de la fermeture de la base aérienne de Châteaudun.
 
@@ -246,7 +240,6 @@ Enfin, la mission porte le programme des interventions territoriales de l’Éta
 - Enfin, des projets significatifs ont été accompagnés en 2019 dans le cadre de l’action 09 « Plan littoral 21 » (créée en 2018), en faveur de la résilience écologique, du développement économique et de la cohésion sociale du territoire littoral de l’Occitanie.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Cohésion des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 <!-- tableau id=p012-t149 pages=12 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -271,7 +264,6 @@ En particulier, le plan chaudières et la mise en place du coup de pouce chauffa
 Au total, les aides du programme Habiter mieux ont généré en 2019 1,7 Md€ de travaux, contribuant à la création ou au maintien de plus de 22 000 emplois.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 13 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -300,7 +292,6 @@ Au total, les aides du programme Habiter mieux ont généré en 2019 1,7 Md€ d
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Cohésion des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### OBJECTIF 2 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues et pour les demandeurs aux ressources les plus faibles (P135)
 
@@ -349,7 +340,6 @@ Au total, les aides du programme Habiter mieux ont généré en 2019 1,7 Md€ d
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 15 -->
 
 Commentaires techniques
 
@@ -374,7 +364,6 @@ En 2019, le taux de chômage annuel moyen chez les 15-64 ans habitant des quarti
 A la date de rédaction de ce rapport, les données de 2019 relatives à cet indicateur ne sont pas disponibles.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Cohésion des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### OBJECTIF 5 : Soutenir la compétitivité et l'attractivité des territoires (P112)
 
@@ -405,7 +394,6 @@ L'indicateur 5.1 vise à mettre en évidence la pertinence des zones prioritaire
 En 2019, le taux de création d’entreprises a continué d’augmenter à 17,9 % en France métropolitaine et les zones aidées ont constaté du taux de même importance (14,4 %), permettant de stabiliser l’écart à – 2,5. Le taux de création d’entreprises a continué de progresser dans les zones aidées tandis qu’il fut moins dynamique que par le passé dans les secteurs du commerce, de l’hébergement et de la restauration. A compter de 2019, les taux du RAP comprennent désormais la création d’entreprise sous le statut d’auto-entrepreneur.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -460,7 +448,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -530,10 +517,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -615,10 +600,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 21 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 177 -->
 
 # Hébergement parcours vers le logement et insertion des personnes vulnérables
 
@@ -634,7 +617,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -669,7 +651,6 @@ Afin de permettre une baisse durable du nombre de personnes sans-abris en France
 - un renforcement de l’accompagnement social des personnes vers et dans le logement pour permettre l’accès et le maintien des personnes dans le logement ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes BILAN STRATÉGIQUE Programme n° 177 vulnérables 25 -->
 
 - la mobilisation de l’ensemble des acteurs et des territoires pour la mise en œuvre de cette stratégie, notamment en accompagnant le changement de culture par des moyens d’ingénierie. Plusieurs territoires sont choisis pour mettre en œuvre de façon accélérée des mesures du « logement d’abord » en proposant des solutions opérationnelles adaptées aux besoins au niveau local ;
 
@@ -696,7 +677,6 @@ Le programme a également été mobilisé dans le cadre du Grenelle contre les v
 La politique de prévention de l’exclusion et d’insertion des personnes vulnérables a permis de consolider et de renforcer les actions de pilotage et de structuration du champ « Accueil, Hébergement et Insertion ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 BILAN STRATÉGIQUE PLR 2019 -->
 
 Afin de décliner les objectifs de la politique d’hébergement et d’accès au logement sur le territoire et d’assurer la maîtrise des dépenses d’intervention, un dialogue de gestion est conduit avec les gestionnaires de structures d’accueil d’hébergement et d’insertion (AHI) au niveau des services déconcentrés de l’État. Dans ce cadre, les directeurs régionaux de la jeunesse, des sports et de la cohésion sociale (DRJSCS), responsables du budget opérationnel de programme mettent en œuvre les orientations stratégiques nationales dans les territoires. Ils arrêtent à ce titre les axes régionaux de structuration du secteur et de recomposition de l’offre si nécessaire.
 
@@ -717,7 +697,6 @@ Malgré ces efforts, le programme doit faire face à une augmentation croissante
 En outre, au-delà des crédits prévus en LFI, le programme 177 a bénéficié d’abondements complémentaires dans le cadre de plusieurs mouvements en gestion qui ont permis de financer les besoins constatés sur le terrain principalement au niveau des dispositifs d’hébergement d’urgence.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes BILAN STRATÉGIQUE Programme n° 177 vulnérables 27 -->
 
 Comme en 2018, quasiment l’intégralité des crédits ouverts en gestion a été consommée par les services régionaux  : les taux d’exécution du programme s’élèvent à 99,8 % en AE et à 99,9 % en CP, reflétant de fait les fortes tensions qui s’exercent sur les dispositifs qui en relèvent.
 
@@ -754,7 +733,6 @@ Le programme 177 comprend un budget opérationnel de programme (BOP) pour la DGC
 ### INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -800,7 +778,6 @@ Le nombre de personnes hébergées ou logées suite à une orientation par le SI
 Source des données  : les données synthétisées pour la production de l’indicateur sont des données agrégées issues de l'enquête AHI (accueil hébergement insertion) menée par la DGCS. Elle s’appuie sur l’obligation faite aux SIAO de renseigner un certain nombre d’indicateurs fixés au niveau national.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 29 -->
 
 ### INDICATEUR 1.2 Part des personnes sortant de CHRS qui accèdent à un logement
 
@@ -860,7 +837,6 @@ Numérateur : nombre de places en logement adapté ouvertes et financées dans 
 Le numérateur prend en compte l’ensemble des places ouvertes et financées dans le cadre des pensions de famille, de l’intermédiation locative, des financements AGLS, des résidences d’accueil pour personnes en difficulté sociale et présentant des troubles psychiques, l’objectif étant de mieux valoriser les différentes solutions existantes en alternative à l’hébergement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Dénominateur : nombre total de places d’hébergement hors et en CHRS ouvertes et financées dans l’année de référence.
 
@@ -893,7 +869,6 @@ Sous-indicateur 1 : « Part des personnes sortant de CHRS qui accèdent à un 
 Le taux de 8,9 % traduit une diminution notable par rapport à 2018 (11 %) et 2017 (12%). Ces résultats s’expliquent, d’une part, par le profil du public accueilli (personnes en situation de grande exclusion, personnes ayant des addictions, etc.) qui, malgré les mesures d’accompagnement et d’insertion mises en place dans les CHRS, accèdent difficilement à un logement adapté et, d’autre part, par la mise en œuvre progressive des programmes de développement des solutions de logement adapté (projet d’investissement pluriannuel pour les maisons relais et délais de captation de logement pour l’intermédiation locative). La montée en charge du plan " logement d’abord " étant progressive, ses effets sont concentrés sur les trois dernières années du plan (2020, 2021, 2022). Par ailleurs, le guide d’extraction des données du SI-SIAO diffusé dans le cadre de l’enquête AHI contenait potentiellement une erreur qui a conduit à minimiser le nombre de sorties vers le logement adapté. Ce point est encore en cours d’expertise, cependant, il est très probable que l’enquête AHI au 31 décembre 2019 ait sous-estimé le nombre réel de sorties vers le logement adapté.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 31 -->
 
 Enfin, il est utile de préciser que, dans le cadre de plan « logement d’abord », les solutions en logement adapté ont été principalement mobilisées pour orienter les publics à la rue, en hébergement d’urgence ou hébergés à l’hôtel.
 
@@ -910,7 +885,6 @@ Sur la base des données issues de l’enquête AHI menée par la DGCS en 2019, 
 En effet, on observe qu’un double mouvement minore les effets du plan " logement d’abord ". D’un côté la pérennisation et le recours à l’hôtel augmentent la taille du parc d’hébergement et de l’autre, la conversion des foyers de travailleurs migrants (FTM) en structures d’hébergement pour demandeurs d’asile diminue la taille du parc de places de logement adapté. Cependant, l’indicateur devrait évoluer à la hausse au fur et à mesure de la création de places de logement adapté prévues dans le cadre du plan logement d’abord.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -960,7 +934,6 @@ Source des données : les données sont issues d’une enquête de la DGCS (CIN
 La cible 2019 prévue dans le cadre du PAP 2019 a été calculée en tenant compte des nouvelles orientations structurant le secteur avec le passage progressif de l’ensemble des places d’hébergement financées par subvention sous le régime de l’autorisation et de la tarification et la généralisation de la contractualisation pluriannuelle (CPOM) à l’ensemble des opérateurs.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 33 -->
 
 Ainsi, 100% des établissements d’hébergement et 100% des crédits dédiés à ces structures devraient être couverts par un CPOM d’ici le 1er janvier 2023.
 
@@ -983,7 +956,6 @@ Comme indiqué précédemment, le nombre de CPOM actifs en 2019 est moindre que 
 Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de la signature des contrats.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1026,7 +998,6 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 35 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1061,7 +1032,6 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -1104,7 +1074,6 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 37 -->
 
 <!-- tableau id=p037-t136 pages=37 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1124,7 +1093,6 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1158,10 +1126,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1206,7 +1172,6 @@ Les crédits ouverts sur le P177 en loi de finances initiale pour 2019 s’élè
 - amendement AN n° II-25, portant minoration des crédits du P177 pour un montant de 6,9 M€ en AE = CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 41 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1244,7 +1209,6 @@ La réserve de précaution appliquée au programme 177 pour 2019 a été calcul�
 Un dégel intégral des crédits mis en réserve a été réalisé le 25 octobre 2019. Le dégel de ces crédits a permis de couvrir une partie des insuffisances budgétaires constatées au niveau local sur les dispositifs d’hébergement d’urgence.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p042-t157 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1278,12 +1242,10 @@ Un dégel intégral des crédits mis en réserve a été réalisé le 25 octobre
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 43 -->
 
 Le montant des engagements non couverts par des paiements s’élève à 61,67 M€ au 31 décembre 2019. Il s’agit principalement du marché national d’hébergement d’urgence avec un accompagnement social des personnes  (HUAS) engagé en 2017 soit  un montant de 59,3 M€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1315,7 +1277,6 @@ Concernant les personnes âgées, l’aide sociale d’État finance :
 - Des aides sociales générales à la charge exclusive de l’État (hébergement en établissement, aide-ménagère, frais de repas, participation dépendance APA en établissement) attribuées aux personnes âgées sans domicile fixe, et selon les conditions indiquées à l’article L.111-3 du CASF.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 45 -->
 
 Concernant les personnes handicapées, l’aide sociale d’État finance :
 
@@ -1340,7 +1301,6 @@ Pour 2019, les dépenses d’aide sociale en CP par dispositifs se répartissent
 - Convention franco-suisse : 37 848 000 €.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### « Actions de prévention et d’accès aux droits »
 
@@ -1379,7 +1339,6 @@ Ces actions visent également à soutenir la mise en œuvre des dispositions rel
 Les crédits exécutés pour la ligne « Autres actions de prévention de l’exclusion » s’élèvent à 4 496 737 € en AE et 4 262 329 € en CP. La consommation comprend les dépenses de diagnostics individualisés suite aux actions d’évacuation de campements illicites. Elle comprend un montant d’1 M€, en provenance de la stratégie nationale de prévention et de lutte contre la pauvreté pour renforcer et développer ces diagnostics individuels (campements, bidonvilles et squats).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 47 -->
 
 <!-- tableau id=p047-t145 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1419,7 +1378,6 @@ Cette action se subdivise en quatre unités budgétaires : « Veille sociale »
 L’écart par rapport à la LFI se justifie notamment par des abondements de crédits intervenus dans le cadre des ouvertures prévues au titre de la loi de finances rectificative pour 2019. Au niveau de l’action 12, le programme 177 a ainsi bénéficié de crédits complémentaires permettant de faire face aux insuffisances constatées sur le terrain en matière de dispositifs de veille sociale et d’hébergement d’urgence en vue d’améliorer la prise en charge des personnes et de renforcer les capacités d’accueil sur les territoires les plus en tension.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le respect du principe de l’inconditionnalité de l’accueil des personnes sans abri ou en détresse (article L. 345-2-2 du code de l’action sociale et des familles) et du principe de continuité de prise en charge (L. 345-2-3 du même code) contribue en effet à accroître les tensions sur le parc d’hébergement dans un contexte d’augmentation des besoins en matière d’hébergement et de logement dû à une situation tendue sur le marché du logement et à l'augmentation des flux migratoires (réfugiés et déboutés du droit d’asile). L’engagement pris par la France pour participer à l’effort de solidarité visant à répartir la prise en charge des migrants qui fuient aujourd’hui les zones de guerre a ainsi induit un accroissement des besoins au niveau local.
 
@@ -1434,7 +1392,6 @@ Les crédits de la veille sociale sont consacrés aux missions remplies par diff
 Les crédits programmés en LFI (143,7 M€) ont fait l’objet de dotations complémentaires en cours de gestion dans le cadre de redéploiements internes des BOP régionaux. L’exécution à hauteur de 156,8 M€ marque surtout une forte consommation sur la ligne « plateforme veille sociale Samu social équipes mobiles » (+8,3 M€ par rapport à 2018) compte tenu du renfort déployé sur les maraudes, sur la ligne SIAO au titre des écoutants 115 et de l’évaluation sociale réalisée pour faire face aux demandes faites aux 115 toute l’année mais avec une activité accrue constatée dans le cadre de la campagne hivernale (extension des horaires d’accueils de jour et du 115).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 49 -->
 
 Les crédits exécutés pour cette unité budgétaire se répartissent comme suit :
 
@@ -1453,7 +1410,6 @@ Les crédits exécutés en 2019 pour cette unité budgétaire se répartissent c
 - 396 592 950 € en AE et 420 427 228 € en CP pour les centres d’hébergement d’urgence auxquels il convient d’ajouter 55 779 811 € en AE et 55 792 241 € en CP consommés au niveau de la sous-activité dédiée aux situations exceptionnelles ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - 318 073 107 € en AE et 318 227 234 € en CP pour les nuitées d’hôtel auxquels il convient d’ajouter 13 561 654 € en AE et 13 617 579 € en CP consommés au niveau de la sous-activité dédiée aux situations exceptionnelles ;
 
@@ -1498,7 +1454,6 @@ Ainsi, le nombre total de places en CHRS s’établit au 30 juin 2019 à 44 664 
 - 8 099 places d’hébergement d’urgence contre 8 160 places au 30 juin 2018.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 51 -->
 
 La dépense en CHRS se détaille quant à elle comme suit :
 
@@ -1533,7 +1488,6 @@ En 2019, ce dispositif bénéficie en LFI de 113,3 M€ en AE = CP, soit une hau
 Parallèlement, le nombre de places au 30 juin 2019 s’élève à 18 186 contre 16 980 à fin juin 2018, soit une hausse de 1 206 places (7,1 % d’augmentation).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 #### L’intermédiation locative
 
@@ -1562,7 +1516,6 @@ En 2019, la dépense du programme 177 sur ce dispositif s’élève à 66 346 2
 Depuis 2015, les mesures d’accompagnement vers et dans le logement, ayant pour but de favoriser les sorties des structures d’hébergement et de logement temporaire vers le logement en proposant un accompagnement adapté aux ménages, relèvent d’un financement  exclusivement par les crédits issus du fonds national d’accompagnement vers et dans le logement (FNAVDL), dont les ressources proviennent du versement du produit des astreintes prononcées à l’encontre de l’État par le juge administratif dans le cadre du droit au logement opposable (DALO).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 53 -->
 
 La LFI 2019 n’a ainsi pas prévue de crédits sur ce dispositif. Pourtant, on constate une consommation de 2  799 385 € en AE = CP correspondant à des dépenses en faveur des actions d’accompagnement vers le logement compte tenu des fortes tensions sur le dispositif en cours d’année, pour éviter des interruptions de prises en charge.
 
@@ -1602,7 +1555,6 @@ Ainsi, la consommation des crédits se répartit comme suit :
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les montants inscrits en dépenses de fonctionnement résultent essentiellement d’opérations destinées à l’hébergement d’urgence adossées à des marchés publics. Au niveau central, on note que 23 807 047 € en CP ont été exécutés au titre du marché public d’Hébergement d’urgence avec accompagnement social (conclu en  2017 pour une durée de 5 ans) et au niveau déconcentré, les dépenses concernent spécifiquement le marché public de réservation de nuitées hôtelières pour le département du Rhône (3,6 M€ en AE et 3,8 M€ en CP). D’autres dépenses plus marginales sont également adossées à des marchés dans le cadre d’actions d’ingénierie gérées au niveau central.
 
@@ -1644,7 +1596,6 @@ La totalité des crédits est exécutée au niveau central. Ainsi, 34 associatio
 - ATD Quart-Monde.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 55 -->
 
 Ces financements sont destinés au soutien des associations « têtes de réseau » pour l’accomplissement de leurs missions. Ainsi, les actions développées visent la réduction des inégalités, la prévention des ruptures et la limitation du non recours. Par ailleurs, l’accompagnement vers l’emploi et l’insertion par le logement constituent également des axes prioritaires.
 
@@ -1679,14 +1630,12 @@ Les crédits inscrits initialement sur cette ligne, soit 0,26 M€ sont destiné
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les montants inscrits en dépenses de fonctionnement résultent essentiellement de marchés publics d’ingénierie passés au niveau central (2,3 M€) ainsi qu’au paiement des frais de justice par la Centrale (0,2 M€).
 
 Les dépenses d’intervention sont stables par rapport à l’exécution 2018. Il s’agit principalement de dépenses réalisées au niveau central (6,7 M€) dans le cadre notamment du soutien aux associations nationales du secteur social et au financement d’actions d’animation, d’évaluation d'impact des politiques publiques. S’agissant des dépenses réalisées par les services déconcentrés (2 M€), elles résultent d’actions de conduite et animation des politiques de l’hébergement et de l’inclusion sociale au sein des territoires.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 57 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1708,7 +1657,6 @@ Il apparaît en réalisation 2019, un montant de 7 421 € (AE = CP) au titre d
 Il est utile de préciser que ces écritures correspondent à un mouvement d’écriture comptable réalisé dans CHORUS afin de mettre à jour la liste des sous-traitants d’un marché engagé sur exercice antérieur. Ainsi, une opération de recyclage d’AE a été réalisée en juin, en accord avec le Contrôleur budgétaire et comptable ministériel, afin de modifier en conséquence les lignes de gestion. Ce mouvement est sans incidence budgétaire.
 
 <!-- p. 59 -->
-<!-- entete-page: PROGRAMME 109 -->
 
 # Aide à l'accès au logement
 
@@ -1724,7 +1672,6 @@ Il est utile de préciser que ces écritures correspondent à un mouvement d’�
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Aide à l'accès au logement Programme n° 109 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1753,7 +1700,6 @@ Le FNAL a bénéficié en recettes de crédits budgétaires de l’État, de cot
 Les aides au logement participent de manière substantielle à l’objectif gouvernemental d’amélioration de l’efficacité de la dépense publique en faveur de la politique du logement. Ainsi, la loi de finances initiale pour 2018 a prévu la création d’une réduction de loyer de solidarité dans le parc social. Celle-ci a permis d’abaisser le montant des aides personnalisées au logement, pour les bénéficiaires de la réduction de loyer de solidarité, à hauteur de 98% de la réduction de loyer et a ainsi généré une baisse sensible de la dépense publique relative aux APL (890 M€ en 2019), sans que les allocataires ne subissent de hausse du loyer restant à leur charge. Des mesures d’accompagnement des bailleurs sociaux par l’État, la Banque des territoires et Action logement ont été mis en place, ce qui a permis de fixer un des objectifs élevés en matière de production et de rénovation de logements sociaux dans le pacte productif conclu avec l’ensemble du secteur.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Aide à l'accès au logement Programme n° 109 61 -->
 
 Le niveau des dépenses relatives aux APL tient également compte de différentes mesures d’ajustement de la dépense prises depuis 2017, en particulier la revalorisation forfaitaire à 0,3% des paramètres de différentes prestations sociales votée dans la loi de finances pour 2019.
 
@@ -1778,7 +1724,6 @@ Enfin, l’État participe à la mise en place de dispositifs publics de garanti
 Conformément à la convention quinquennale État-UESL – Action Logement du 2 décembre 2014, la GRL a été remplacée dès le début de l’année 2016 par un nouveau dispositif de sécurisation entièrement financé par Action Logement, appelé VISALE (Visa pour le Logement et l’Emploi). Depuis la nouvelle convention signée entre l’État et Action Logement le 16 janvier 2018, le dispositif est étendu aux étudiants, aux titulaires d’un bail mobilité, aux salariés de plus de 30 ans confrontés à un évènement exceptionnel et aux salariés en mutation professionnelle. Depuis le 1er janvier 2016, aucun nouveau contrat GRL ne peut plus être souscrit. Toutefois l’État continue à intervenir pour financer les contrats GRL en cours.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aide à l'accès au logement Programme n° 109 BILAN STRATÉGIQUE PLR 2019 -->
 
 La mise en œuvre des actions spécifiques au programme est assurée par :
 
@@ -1795,7 +1740,6 @@ La mise en œuvre des actions spécifiques au programme est assurée par :
 ### INDICATEUR 1.1 Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide à l'accès au logement Programme n° 109 63 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1848,7 +1792,6 @@ Les charges retenues pour le calcul sont les charges forfaitaires utilisées dan
 - les foyers logement, Crous, maisons de retraite et centres de long séjour qui présentent des caractéristiques particulières.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aide à l'accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 L‘indicateur ci-dessus permet non seulement de refléter les effets des actualisations des différents facteurs pris en compte dans le calcul des aides personnelles au logement, mais aussi de refléter les évolutions conjuguées des loyers et des ressources des allocataires. Les aides personnelles au logement ont pour finalité de diminuer les dépenses de logement (loyers + charges locatives ou mensualités d’emprunt) des ménages disposant de revenus modestes. Il importe donc, au travers de cet indicateur, de pouvoir mesurer leur impact en calculant le taux d’effort consenti par les ménages, après versement des aides. Un taux d’effort peu élevé et stable dans le temps (voire en diminution) traduit une efficacité pérenne des aides personnelles.
 
@@ -1867,7 +1810,6 @@ Dans le parc locatif privé, après déduction de l’aide au logement, le reste
 Cet écart traduit essentiellement des loyers nettement plus élevés dans le secteur privé non compensés par le barème des aides au logement. En effet, au-delà d'un certain seuil de loyer, dont le barème dépend de la zone géographique (trois zones différentes sur l'ensemble du territoire) et de la configuration familiale, l'aide au logement n'est plus calculée à partir du loyer réellement acquitté mais à partir de ce seuil (loyer plafond). En moyenne, plus de trois foyers allocataires sur quatre s'acquittent d'un loyer supérieur au montant plafonné, avec une répartition inégale selon le type de parc. Dans le parc social, un peu plus d'un foyer allocataire sur deux paie un loyer supérieur au montant plafonné. Dans le parc privé, près de 9 foyers sur 10 sont dans cette situation.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 65 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1910,7 +1852,6 @@ Cet écart traduit essentiellement des loyers nettement plus élevés dans le se
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1945,7 +1886,6 @@ Cet écart traduit essentiellement des loyers nettement plus élevés dans le se
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 67 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -1985,7 +1925,6 @@ Cet écart traduit essentiellement des loyers nettement plus élevés dans le se
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2022,7 +1961,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 69 -->
 
 <!-- tableau id=p069-t149 pages=69 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -2035,7 +1973,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2076,7 +2013,6 @@ L’amendement n°II-1911 a majoré de 2,5 M€ les crédits du programme 109 af
 L’amendement 1362 a rétabli les crédits de la mission cohésion des territoires en deuxième lecture à l’assemblée nationale, et a majoré de 330 M€ les crédits du programme 109 afin de tenir compte de l’actualisation du tendanciel de la dépense et du calendrier de mise en œuvre de l’évolution du mode de calcul des APL en temps réel.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 71 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2094,7 +2030,6 @@ La loi de finances rectificative a majoré les crédits du programme 109 de 626�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p072-t157 pages=72 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2128,7 +2063,6 @@ La loi de finances rectificative a majoré les crédits du programme 109 de 626�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2174,7 +2108,6 @@ Le tableau ci-après compare l’exécution provisoire 2019 à l’exécution 20
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Charges du FNAL :
 
@@ -2205,7 +2138,6 @@ Par rapport aux hypothèses sous-jacentes de la LFI, il est à noter :
 Sur la base des données comptables disponibles en janvier 2020, le niveau de dette constituée par le FNAL vis-à-vis des organismes payeurs au 31 décembre 2019 est estimé à 309 M€, contre 304 M€ fin 2018, soit une hausse de 5 M€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 75 -->
 
 ### Action 02
 
@@ -2243,7 +2175,6 @@ Le rapport d’activité 2019 de l’ANIL, reprenant le niveau d’activité des
 Comme l’ANIL, les ADIL sont, par ailleurs, sollicitées par leurs partenaires, au premier rang desquels les collectivités territoriales, pour assurer des journées d’information ou de formation et pour donner un éclairage d’expert. Lieu d’observation privilégié de la demande et du comportement des ménages, les ADIL collectent de façon permanente toutes les informations leur permettant de réaliser des études ponctuelles sur des aspects particuliers de l’habitat, soit au plan national, soit au plan local. Parallèlement à leur activité de conseil au public, les ADIL organisent directement ou participent à des opérations d’information/formation sur l’actualité du logement et les différents domaines de leur compétence, en direction des particuliers, des professionnels ou des relais d’information, tels les travailleurs sociaux ou les associations.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Autres associations (catégorie 64 – transferts aux autres collectivités)
 
@@ -2287,7 +2218,6 @@ En 2019, le solde des compensations qui s’établit à 2,6 M€ est inférieur 
 La convention État-Action Logement du 2 décembre 2014 prévoit en effet l’arrêt progressif de la GRL au 1er janvier 2016 et son remplacement par le nouveau dispositif de sécurisation du parc privé VISALE entièrement financé par Action logement. Ainsi, tout en diminuant progressivement, les dépenses de l’État au titre de la GRL se poursuivent du fait du maintien de la prise en charge par l’État des impayés sur les contrats en cours pendant cinq ans après la réalisation des conventions de distribution de la GRL.
 
 <!-- p. 77 -->
-<!-- entete-page: PROGRAMME 135 -->
 
 # Aide à l'accès au logement
 
@@ -2304,7 +2234,6 @@ La convention État-Action Logement du 2 décembre 2014 prévoit en effet l’ar
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Urbanisme territoires et amélioration de l'habitat Programme n° 135 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2337,7 +2266,6 @@ Ce fléchage permet de renforcer la mixité sociale et de contribuer à l’atte
 En 2019, 105 491 logements locatifs sociaux (LLS) ont été agréés au titre de l’offre nouvelle en France métropolitaine (hors zones ANRU), dont 31 781 prêts locatifs aidés d’intégration (PLAI), soit la 5ème meilleure année depuis 2000. Par ailleurs, le programme de PLAI-adaptés a connu un dynamisme particulièrement fort en 2019, grâce à une simplification du cahier des charges, permettant de financer 1 186 logements – soit une hausse de plus de 25% par rapport à l’année 2018.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat BILAN STRATÉGIQUE Programme n° 135 79 -->
 
 Au niveau local, dans le cadre notamment des plans départementaux d’action pour le logement et l’hébergement des personnes défavorisées (PDALHPD), les services de l’État animent et coordonnent, aux côtés des conseils départementaux, l’action de l’ensemble des acteurs, publics ou privés, susceptibles de faciliter le maintien ou l’accès à un logement autonome des ménages qui en sont exclus pour des raisons financières et/ou sociales.
 
@@ -2366,7 +2294,6 @@ Dans le secteur locatif, trois dispositifs coexistent :
 - le dispositif de réduction d’impôt sur le revenu, dit « Denormandie », créé par la loi de finances pour 2019, destiné aux personnes qui acquièrent et rénovent un logement pour le donner en location dans les communes confrontées à un habitat ancien dégradé, relevant au programme Action cœur de ville ou ayant lancé une opération de revitalisation de territoire (ORT). Ce dispositif a vocation à favoriser la revitalisation des centre villes, en remettant sur le marché des logements vacants.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Urbanisme territoires et amélioration de l'habitat Programme n° 135 BILAN STRATÉGIQUE PLR 2019 -->
 
 En accession à la propriété, le prêt à taux zéro (PTZ) est un prêt complémentaire sans intérêts destiné aux ménages primo-accédants. Il est distribué sous plafonds de ressources et peut financer une opération neuve, l’acquisition d’un logement ancien à la condition d’y réaliser des travaux d’amélioration, ou la vente d’un logement du parc social. Il fait l’objet d’un financement par l’État sous la forme d’un crédit d’impôt sur les bénéfices accordé aux banques qui l’octroient et aux sociétés de financement assujetties à l’impôt sur les sociétés. En 2018, 87 434 PTZ ont été émis. En 2019, 76 230 PTZ ont été émis au 30 novembre 2019.
 
@@ -2391,7 +2318,6 @@ Par ailleurs, le plan « Initiative copropriétés », lancé le 10 octobre 20
 Enfin, une nouvelle opération de requalification de copropriétés dégradées d'intérêt national (ORCOD IN) a été lancée en décembre 2019 à Mantes-la-Jolie, ce qui va permettre d’intervenir sur les facteurs de dégradation de 13 copropriétés et 1 200 logements identifiés.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat BILAN STRATÉGIQUE Programme n° 135 81 -->
 
 L’action de l’État ne se limite pas aux zones caractérisées par une forte tension. Dans les zones moins tendues, l’objectif est principalement de reconquérir les bourgs centres et de revitaliser les centres anciens. Outre le dispositif fiscal « Denormandie » déjà évoqué, la loi ELAN a créé l’opération de revitalisation du territoire (ORT) qui est adossée au plan national « Action cœur de ville » (ACV) lancé le 27 mars 2018. L’objectif de ces outils est de revitaliser les centres des villes moyennes, en promouvant une approche globale afin de mettre en cohérence les actions conduites sur l’habitat avec celles sur le patrimoine, le tissu économique et commercial, la qualité de vie, dans une logique de projet intégré et avec une intervention renforcée dans les territoires les plus dégradés.
 
@@ -2412,7 +2338,6 @@ En particulier, les réalisations du programme « Habiter Mieux » de l’Anah
 Enfin, dans le cadre de la loi Energie-Climat du 8 novembre 2019, des mesures coercitives seront progressivement mises en place, avec notamment d’ici 2023 l’introduction d’un seuil minimal de performance énergétique pour les logements mis en location et des obligations de rénovation des "passoires énergétiques" d’ici 2028.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Urbanisme territoires et amélioration de l'habitat Programme n° 135 BILAN STRATÉGIQUE PLR 2019 -->
 
 ### 5/ Assurer un développement équilibré des territoires en mobilisant les outils des politiques d’urbanisme et d’aménagement
 
@@ -2439,7 +2364,6 @@ L’État continue, à travers les règles d’urbanisme et les politiques d’a
 La démarche « Atelier des territoires » et le dispositif de « nouveau conseil aux territoires » ont été mobilisés 2019, tout comme la mise en œuvre du plan ville durable, tout particulièrement dans le cadre des démarches « EcoQuartiers », et « Ecocités ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat BILAN STRATÉGIQUE Programme n° 135 83 -->
 
 La démarche "Ateliers des Territoires" a ainsi été enrichie avec la mise en place d'un accord-cadre au niveau national permettant de répondre de façon plus efficace et plus réactive aux demandes des territoires dans le cadre d'un atelier dit "à la carte" dont la durée et le contenu sont adaptés aux problématiques identifiées.
 
@@ -2469,7 +2393,6 @@ Par ailleurs, depuis le lancement du label EcoQuartier en 2012, 500 opérations 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2522,7 +2445,6 @@ Les zones A, B1, B2 et C auxquelles l’indicateur fait référence corresponden
 A noter que la mise à jour du zonage peut influer sur l’amélioration ou la dégradation des indicateurs de pression de la demande et de mobilité.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 85 -->
 
 ### INDICATEUR 1.2 Pourcentage de logements locatifs sociaux financés (en PLUS, PLAI) et agréés (en PLS) par zone
 
@@ -2582,7 +2504,6 @@ Mode de calcul : cet indicateur est obtenu en calculant le rapport entre les nom
 Le mode de calcul retenu pour ce sous-indicateur mesure un « flux » et non une « cohorte » et ne prend pas non plus en compte la part des personnes hébergées parmi les décisions favorables rendues pour un hébergement et les recours « logement » réorientés vers un hébergement (autre volet de la loi DALO).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 1.4 Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain
 
@@ -2639,7 +2560,6 @@ Elle ne reflète donc pas pleinement la politique de stimulation de l’offre co
 Les taux de mobilité reflètent la situation actuelle de forte tension sur le parc social et le caractère captif de ses occupants. Cette faible mobilité réduit le stock de logements disponibles pour les nouveaux demandeurs et se traduit par des difficultés d’accès accrues pour ces derniers. Néanmoins, il convient de noter qu’en 2019, le taux de mobilité en zone A, particulièrement bas (6,9 % en 2019), est en progression (+ 0,3%) alors qu'il avait diminué entre 2018 et 2017. Le taux de mobilité est plus élevé dans les zones moins tendues (il est d’autant plus élevé que la zone est peu tendue) mais on y observe un léger recul : B1 (-0,29%), B2 (-0,1%), C (-2,56%).
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 87 -->
 
 ### Indicateur 1.2
 
@@ -2666,7 +2586,6 @@ La part des attributions de logements sociaux (hors QPV) à destination des dema
 Il faut noter que certaines réformes des attributions sont encore en cours de déploiement. La généralisation de la cotation et celle de la gestion en flux, dont les décrets d'application ne datent que de décembre 2019 et février 2020, ne produiront pleinement leurs effets que dans plusieurs années – les bailleurs et les collectivités disposant de 2020 et 2021 pour réaliser ce déploiement.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -2708,7 +2627,6 @@ Le bilan 2019 (prélèvement 2019 – inventaire au 1er janvier 2018) indique qu
 L’année 2019 se situe dans la continuité de l'année 2018, le nombre de communes soumises à 25 et 20 % ayant peu évolué par rapport à 2018. Cette stabilisation du périmètre SRU résulte de l’application des dispositions de la loi du 27 juillet 2017 relative à l’égalité et à la citoyenneté qui prévoient que la liste des communes exemptées ainsi que des unités urbaines et des EPCI soumis au taux de 20 % et des communes isolées de plus de 15 000 habitants est déterminée par décret en début de chaque période triennale (en l’occurrence période 2017-2019).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 89 -->
 
 Par ailleurs, les taux de logements sociaux dans les communes soumises aux obligations de mixité sociale, ont légèrement augmenté entre 2018 et 2019 (+0,34 % pour les communes soumises à 25 % et +0,14 % pour les communes soumises à 20 %). Ces valeurs cachent toutefois une hétérogénéité de cas, la situation des communes volontaires ayant produit de nombreux logements pouvant masquer celles de communes moins dynamiques ou ayant rencontré des difficultés pour assurer un haut niveau de production.
 
@@ -2765,7 +2683,6 @@ Mode de calcul : l’indicateur est calculé par le ratio suivant :
 - Dénominateur : nombre total de logements financés par l’Anah la même année.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2806,7 +2723,6 @@ Le dispositif a fait l'objet en 2018 d'un recentrage : le PTZ neuf ne bénéfic
 En revanche, sur l’année 2019, on constate une baisse de la part des ménages aux revenus modestes parmi les bénéficiaires du PTZ. Cette baisse s’explique par le surcroît de production en zone B2 (+11,7%) et C (+12%) dû aux bénéficiaires les plus aisés (tranche 3) (+27% en zone B2, + 25% en zone C) qui ont dû anticiper l’extinction du dispositif en zones détendues prévue initialement au 31 décembre 2019.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 91 -->
 
 ### OBJECTIF 5
 
@@ -2854,7 +2770,6 @@ L’éco-PTZ a été considérablement simplifié en 2019, puisqu’il peut dés
 Le programme « Habiter Mieux » de l’Anah, en mobilisant des subventions en faveur des ménages modestes afin de réaliser des travaux de rénovation énergétique, contribue également à la baisse de la consommation énergétique pour ces ménages (amélioration minimale de la performance énergétique de 25 % pour les propriétaires occupants et de 35 % pour les propriétaires-bailleurs). Les salariés peuvent également bénéficier d’aides spécifiques auprès d’Action Logement.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Dans le parc social, l’éco-prêt logement social, prêt à taux bonifié distribué par la CDC, vise à répondre aux objectifs de rénovation de 100 000 logements sociaux par an. Le montant maximum du prêt par logement a été fortement augmenté en 2019, afin de faciliter les sorties de passoires.
 
@@ -2912,7 +2827,6 @@ Mode de calcul : l’indicateur est calculé par le ratio entre les nombres sui
 A noter que suite aux évolutions territoriales, notamment depuis la loi NOTRe qui a favorisé les fusions d’EPCI, des méthodes particulières de comptabilisation des PLUi ont été mises en place, distinguant les PLUi sur tout le territoire de l’EPCI des PLUi dits «  sectoriels » couvrant partiellement le territoire de l’EPCI,
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 93 -->
 
 ### INDICATEUR 6.2 Développement des pôles urbains d'intérêt national
 
@@ -2968,7 +2882,6 @@ Sous-indicateur 6-1-1 : « Taux global de pénétration de la planification st
 En 2019, le nombre de SCOT approuvés, et donc la population concernée, a continué de croître. Au 31 décembre 2019, on dénombre 466 SCOT au total : 112 SCOT en cours d’élaboration (dont 15 en projet), 229 SCOT approuvés et 125 en révision, soit 24 élaborations de SCOT supplémentaires par rapport à 2018.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Néanmoins, la réforme territoriale mise en œuvre en 2017 a induit un ralentissement des procédures en cours dans beaucoup de territoires ruraux et périurbains, voire la remise en question de certaines d’entre elles, justifiant des objectifs moins ambitieux. L’ordonnance sur la modernisation des SCOT, qui va assouplir son contenu pour donner plus de place au projet politique, devrait permettre de donner un nouveau souffle à la démarche au niveau national.
 
@@ -2999,7 +2912,6 @@ Sur les territoires des six EPA franciliens, la production s’établit à 17 24
 La baisse de la production, d'un tiers en moyenne, ne concerne que quatre territoires de compétences d'EPA (EPA Marne, EPA Paris-Saclay, EPA Alzette-Belval, EPA Ecovalée-Plaine du Var). A l'inverse, les communes des autres territoires voient leur production de logements augmenter jusqu’à 35% et doubler pour l'EPA France.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 95 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3056,7 +2968,6 @@ La baisse de la production, d'un tiers en moyenne, ne concerne que quatre territ
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3105,7 +3016,6 @@ La baisse de la production, d'un tiers en moyenne, ne concerne que quatre territ
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 97 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -3133,7 +3043,6 @@ La baisse de la production, d'un tiers en moyenne, ne concerne que quatre territ
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p098-t152 pages=98 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3182,7 +3091,6 @@ La baisse de la production, d'un tiers en moyenne, ne concerne que quatre territ
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 99 -->
 
 <!-- tableau id=p099-t164 pages=99 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
@@ -3229,7 +3137,6 @@ La baisse de la production, d'un tiers en moyenne, ne concerne que quatre territ
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3303,7 +3210,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p106-t568 pages=106 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -3317,7 +3223,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 107 -->
 
 <!-- tableau id=p107-t149 pages=107 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -3344,7 +3249,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3384,7 +3288,6 @@ En 2019, les retraits d’engagements juridiques ont correspondu à 119,6 M€ e
 La consommation retraitée du programme 135 est donc de 719 543 320 € en AE et  644 653 571 € en CP, au titre des nouveaux engagements et des paiements effectivement réalisés en 2019.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 109 -->
 
 <!-- tableau id=p109-t136 pages=109 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -3418,7 +3321,6 @@ L’amendement n°1362 a rétabli les crédits de la mission cohésion des terri
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3457,7 +3359,6 @@ La consommation 2019 au titre du CPER 2015-2020 a été inférieure aux prévisi
 Les versements réalisés aux EPA hors Île-de-France ont été conformes aux prévisions.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 111 -->
 
 <!-- tableau id=p111-t157 pages=111 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3491,14 +3392,12 @@ Les versements réalisés aux EPA hors Île-de-France ont été conformes aux pr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les restes à payer au 31 décembre 2019 correspondent à 93% à des engagements qui seront pris en charge par le Fonds national des aides à la pierre (FNAP). Cet établissement public verse, par voie de fonds de concours, les crédits nécessaires au financement des opérations de logements locatifs sociaux
 
 Le montant des restes à payer est structurellement élevé car les paiements s’échelonnent sur la durée réalisation de ces opérations (de 4 à 8 ans en moyenne).
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 113 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3544,7 +3443,6 @@ Les crédits dédiés au financement de la construction et de l’amélioration 
 Le FNAP est un établissement public national à caractère administratif, créé par le décret n°2016-901 du 1 er juillet 2016, ayant pour objet principal de financer les aides à la pierre (y compris le financement de la réalisation de logements très sociaux et de la mise en œuvre de dispositifs d’intermédiation locative dans les conditions prévues à l’article L. 302-9-1 du CCH). Il peut également financer des actions annexes aux aides à la pierre (actions d’ingénierie ayant pour objectif de promouvoir l’accès au logement des personnes et familles défavorisées, actions d’accompagnement visant à moderniser le secteur du logement social).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Développement et amélioration du parc locatif social
 
@@ -3571,7 +3469,6 @@ Ont également été financées sur certains territoires des interventions ponct
 A titre d'information, le nombre de logements sociaux (reconstitution de l’offre démolie) financés en 2019 par l’ANRU a plus que triplé par rapport à 2018 (1 002 logements) et s’élève à 3 597 logements, dont 2 094 PLAI et 1 503 PLUS, pour un montant de subvention de 27,6 M€. De plus, l’ANRU a financé des démolitions de logements locatifs sociaux pour près de 165 M€. Au total, l’ensemble des interventions ANRU pour l’habitat (démolition reconstruction, réhabilitation, résidentialisation, accession) s’élèvent à 211 M€ soit 74% du total des crédits ANRU engagés. Le nouveau programme national de renouvellement urbain démarre, en effet, pleinement sa phase opérationnelle, les premières conventions ayant été signées fin 2017.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 115 -->
 
 #### Synthèse logement locatif social
 
@@ -3616,7 +3513,6 @@ En vertu de la loi n° 2000-614 du 5 juillet 2000 relative à l’accueil et à 
 Les financements engagés en 2019 ont notamment permis la réalisation de 10 places d’aires d’accueil et 94 places de terrains familiaux locatifs aménagés dans le cadre des schémas départementaux révisés
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En outre, ont également financées sur cette enveloppe, à hauteur de 1,5 M€ en 2019 et pour le compte de la délégation interministérielle à l’hébergement et à l’accès au logement (DIHAL), les actions concernant la résorption des bidonville et l’évacuation des campements illicites décidées dans le cadre du plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale.
 
@@ -3659,7 +3555,6 @@ Une répartition analytique des coûts de fonctionnement de la SGFGAS est réali
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 117 -->
 
 <!-- tableau id=p117-t145 pages=117 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3697,7 +3592,6 @@ Les crédits affectés aux actions de l’État contre l’habitat insalubre ou 
 En 2019, le programme 135 a effectué un versement de 7 M€ au profit de l’Anah afin de renforcer l’action de l’Agence sur les 6 territoires d'accélération en matière de lutte contre l’habitat indigne, pour lesquels cette problématique est très prégnante (Alpes-Maritimes, Bouches-du-Rhône, Nord, Essonne, Seine-Saint-Denis et Val-de-Marne). Cette aide a permis, d'une part, de majorer le montant des subventions versées aux propriétaires occupants et bailleurs pour les aider à réaliser des travaux destinés à sortir le logement de l'indignité et, d'autre part, de majorer le montant des subventions versées aux communes et EPCI pour financer les travaux d'office. 4 665 000 € ont été effectivement dépensés à ce titre par l’Anah en 2019, en raison du lancement tardif du dispositif (avril 2019).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 04
 
@@ -3739,7 +3633,6 @@ La consommation de crédits liés au contentieux DALO en 2019 s’est élevée �
 Les crédits consommés au titre du contentieux de l’urbanisme se sont élevés en 2019 à 3,29 M€ en AE et 3,45 M€ en CP. Les dépenses de contentieux en matière d’urbanisme et d’aménagement concernent principalement les contentieux relatifs aux permis de construire, aux refus de permis de construire, aux arrêtés interruptifs de travaux et aux projets d’aménagement. Dans le cas des exécutions d’office, des dépenses peuvent par ailleurs être engagées en dehors de toute mise en cause de l’administration, en vertu notamment de décisions rendues à la suite d’occupation sans titre du domaine public, visant à prévenir les risques pour les personnes et les biens pour lesquels la responsabilité de l’État pourrait être engagée.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 119 -->
 
 ### Qualité de la construction
 
@@ -3786,7 +3679,6 @@ Dans ce cadre, une subvention de l’État a été accordée à ces observatoire
 Fin 2019, le réseau comptait 32 organismes d’observation des loyers opérationnels couvrant 44 agglomérations, soit un tiers de la population française.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Rénovation thermique des logements privés
 
@@ -3819,7 +3711,6 @@ La contribution du programme 135 au Grand plan d’investissement se décompose 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 121 -->
 
 <!-- tableau id=p121-t145 pages=121 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3866,7 +3757,6 @@ La consommation 2019 s’établit à 6,43 M€ en AE et à 3,04 M€ en CP pour
 Les études centrales permettent d’améliorer la connaissance sur la mise en œuvre des politiques (résidences hôtelières à vocation sociale, dispositif de TVA à taux réduite, etc.). Elles ont également un volet prospectif, apportant par exemple des éléments d’éclairage en vue d’évolutions législatives ou réglementaires.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les études locales portent principalement, s’agissant des questions liées au logement, sur le fonctionnement des marchés locaux du logement et la mobilité résidentielle, la connaissance des besoins en logement en fonction des spécificités des territoires et des catégories de public, la mise en place de dispositifs d’observation, la révision des plans départementaux d’action pour le logement et l’hébergement des personnes en difficulté (PDALHPD), des plans départementaux de l’habitat (PDH), des schémas départementaux d’accueil des gens du voyage ou la mise en œuvre des politiques d'hébergement.
 
@@ -3899,7 +3789,6 @@ Les 167 actions de formations réalisées en 2019, correspondant à 330 sessions
 L’offre de formation est structurée autour de 6 parcours de professionnalisation thématiques (nouveau conseil aux territoires, lutte contre l’habitat indigne, écoquartiers, bâtiment, application du droit des sols, planification de l’urbanisme) auxquels s’ajoute une offre spécifique de formations diplômantes, en partenariat avec les universités (de niveau master1 ou licence3).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 123 -->
 
 En ce qui concerne le volet logement, l’exercice 2019 s’est déroulé dans la continuité des formations des années précédentes avec la poursuite de l’adaptation des compétences des agents aux modifications institutionnelles et réglementaires intervenues dans le domaine du logement et de la rénovation urbaine. Le parcours de professionnalisation « lutte contre l’habitat indigne » structure l’offre de formation pour cette thématique.
 
@@ -3934,7 +3823,6 @@ Destiné à intégrer le portefeuille des projets de systèmes d’information s
 Par ailleurs, le Geoportail de l’urbanisme, qui permet un accès dématérialisé et géolocalisé aux documents d’urbanisme et aux servitudes d’utilité publique, a poursuivi son développement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 07
 
@@ -3975,7 +3863,6 @@ Les montants prévus en LFI étaient de 3 M€ en AE et 3,8 M€ en CP. Depuis l
 - à la démarche EcoQuartiers : les crédits exécutés dans ce cadre (1,47 M€ en AE=CP) ont principalement permis de soutenir la septième campagne de labellisation, d’assurer l’animation du club national EcoQuartier, d’actualiser le référentiel EcoQuartier, d’animer des groupes de travail autour d’experts et de collectivités, de financer des études et de développer la plate-forme de gestion des campagnes de labellisation, de déployer des formations pour les services déconcentrés, les collectivités et les acteurs de l’aménagement. En 2019, de nouveaux partenariats de la démarche ont été noués avec l’Anah et l’USH. Au terme de la septième campagne de labellisation, 500 projets étaient labellisés EcoQuartier. En juin 2019, lors de la semaine « Ecoquartiers » des séminaires ont été organisés par les services déconcentrés dans toutes les régions sur les thèmes de la revitalisation et de la participation citoyenne. Par ailleurs, dans le cadre des 10 ans du plan ville durable et de la démarche « EcoQuartier », une consultation de l’ensemble des acteurs de la démarche : collectivités, services de l’État et partenaires de la démarche pour dresser un bilan des dix ans de la démarche et proposer des évolutions qui seront mis en œuvre à partir de 2020 : évolution de la plateforme, du processus de labellisation et des modalités de capitalisation. A cette occasion, un ouvrage photographique a été réalisé pour valoriser les projets d’EcoQuartiers et témoigner de leur diversité.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 125 -->
 
 - aux ÉcoCités : les crédits consommés (646 703 € en AE 910 717 € en CP) ont permis de poursuivre l’animation du réseau ÉcoCité et Ville de demain, structuré autour des 30 métropoles et grandes agglomérations et établissements publics d’aménagement et de leurs partenaires publics et privés, ainsi que des services de l’État et de ses opérateurs, chargés du suivi de leurs expérimentations. Ils ont financé la nouvelle stratégie de communication de la démarche, visant à valoriser les innovations urbaines réalisées et à diffuser les bonnes pratiques, ainsi que la phase opérationnelle de trois chantiers concourant à renforcer les compétences des acteurs : la rénovation énergétique BBC des copropriétés, la préfiguration des "IBA à la française" et l'utilisation du standard international ISO 37101, « villes et territoires durables, résilients et intelligents ». Par ailleurs, à l’occasion de la célébration des 10 ans de la démarche ÉcoCité, une rencontre nationale et large communication ont été organisés.
 
@@ -3996,7 +3883,6 @@ Les montants prévus en LFI étaient de 1 M€ en AE et 1,2 M€ en CP. L'exéc
 L’Atelier des territoires est une démarche d’accompagnement des collectivités et des services de l’État pour élaborer des stratégies de territoires aidant à la mise en œuvre territorialisée des politiques publiques. Elle est portée par le ministère depuis 2006 afin d’aider les territoires ayant des enjeux complexes (littoral, montagne, entrées de ville, risques…) à construire un projet fédérateur et intégrateur avec toutes les parties prenantes (services de l’État, élus, porteurs de projet). La méthode s’appuie sur des équipes pluridisciplinaires de haut niveau et un processus de travail sur le terrain avec les acteurs locaux.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En 2019, deux sessions se sont conclues par la phase capitalisation :
 
@@ -4045,7 +3931,6 @@ Les sites suivants ont bénéficié de la mise en place d’ateliers locaux en 2
 - Haute-Marne et Côte d’Or : mise en synergie des politiques publiques et mobilisation des collectivités en vue de la création du PN des Forêts.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 127 -->
 
 #### Agences d’urbanisme
 
@@ -4072,7 +3957,6 @@ Le réseau « Commerce, ville et territoire », lancé au 1er trimestre 2017,
 Un partenariat a notamment été conclu avec l’Ecole Nationale des Ponts et Chaussées, qui permet aux collectivités lauréates d’être accompagnées par des étudiants du Master « Aménagement et maîtrise d’ouvrage urbaine ». Cet appel à projet sera valorisé en 2020 par des actes en cours de rédaction destinés à promouvoir les bonnes pratiques.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 #### Plan Urbanisme, Construction, Architecture (PUCA)
 
@@ -4111,7 +3995,6 @@ Ils sont mandatés pour apporter un conseil de haut niveau et une expertise sur 
 La programmation des opérations d’aménagement menées par les établissements publics d’aménagement (EPA) en opération d’intérêt national (OIN) s’inscrit dans la volonté gouvernementale d’accompagner le développement économique du pays et d’accélérer la production de l’offre de logements pour tous.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 129 -->
 
 Par ailleurs, dans un esprit de partenariat renforcé avec les collectivités territoriales, la loi ELAN a inscrit dans le code de l’urbanisme de nouveaux outils d’aménagement. A travers les contrats de projet partenarial d’aménagement (PPA – article L.312-1 du code de l’urbanisme), l’État entend ainsi dynamiser la gouvernance des territoires autour des mutations urbaines pour démarrer, débloquer ou accélérer les projets. Cette action traduit volonté du Gouvernement d’accompagner les grandes opérations d’aménagement des collectivités locales en complément de l’intervention des établissements publics d’aménagement de l’État dans les OIN.
 
@@ -4148,7 +4031,6 @@ En 2019, ces opérations ont bénéficié de 17 M€ en AE et 17,1 M€ en CP. 
 L’office foncier de Corse a par ailleurs bénéficié de 0,48 M€ en AE=CP dans le cadre du programme exceptionnel d'investissement (PEI Corse) qui prévoit 11 M€ sur la période 2015-2020.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Enfin, en 2019 l’EPFA de Mayotte a été destinataire d’une subvention de 0,3 M€ en AE et CP. Ces financements sont exceptionnels et sont consacrés aux études stratégiques de mise en œuvre de nouvelles OIN créées en 2016 pour la Guyane et en cours de création pour dont celle de Mayotte. En effet, les opérations courantes de ces établissements publics fonciers et d’aménagement sont financés sur la ligne budgétaire unique (LBU) du programme 123 du ministère des Outre-mer.
 
@@ -4213,7 +4095,6 @@ Par ailleurs, en 2019, la LFR a ouvert 20 M€ d’AE complémentaires au Progra
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 131 -->
 
 ### Action 08
 
@@ -4236,7 +4117,6 @@ Par ailleurs, en 2019, la LFR a ouvert 20 M€ d’AE complémentaires au Progra
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -4282,7 +4162,6 @@ Par ailleurs, en 2019, la LFR a ouvert 20 M€ d’AE complémentaires au Progra
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 133 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -4347,7 +4226,6 @@ Par ailleurs, en 2019, la LFR a ouvert 20 M€ d’AE complémentaires au Progra
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
 ## OPÉRATEURS
 
@@ -4372,7 +4250,6 @@ Le montant des financements en matière de résorption de l'habitat insalubre ir
 La consommation des crédits de paiement de l’enveloppe d’intervention connaît une nette progression pour atteindre 611,0 M€ contre 511,3 M€ en 2018, soit (+19 %). Cette évolution est en adéquation avec la croissance de l’activité constatée au cours de ces trois dernières années.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 135 -->
 
 Pour mettre en œuvre les politiques dont elle a la charge, l’Agence s’appuie sur un réseau comprenant les DREAL, une centaine de délégations locales en DDT(M), 110 délégataires de compétences (dont 33 collectivités ayant choisi d’être délégataires d’une compétence de type 3, c’est-à-dire d’assurer la gestion complète des dossiers) qui attribuent 46 % des aides de l’Agence, ainsi que des opérateurs d’ingénierie, auxquels s’ajoutent les partenariats nationaux et locaux engagés notamment dans le cadre du programme « Habiter mieux » (énergéticiens, caisse d’assurance vieillesse, fédérations des professionnels du bâtiment, etc.).
 
@@ -4402,7 +4279,6 @@ Enfin, les aides aux syndicats de copropriété ont représenté 15 % des logeme
 Le programme « Habiter Mieux » en faveur de la rénovation énergétique irrigue l’ensemble des interventions de l’Anah et a permis de rénover thermiquement 116 995 logements, meilleur résultat réalisé depuis le lancement du programme, pour un montant total d’aides aux travaux de 760,5 M€.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p136-t149 pages=136 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -4442,7 +4318,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 137 -->
 
 <!-- tableau id=p137-t141 pages=137 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -4502,7 +4377,6 @@ Le solde budgétaire déficitaire du budget 2020 est cohérent avec la trajectoi
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p138-t162 pages=138 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4560,7 +4434,6 @@ Le solde budgétaire déficitaire du budget 2020 est cohérent avec la trajectoi
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 139 -->
 
 <!-- tableau id=p139-t136 pages=139 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS
@@ -4606,7 +4479,6 @@ En 2019, 69 procédures (contre 76 en 2018) ont concerné 56 bailleurs (contre 6
 - 4 organismes entrés en procédure au cours des années antérieures font l’objet d’une poursuite d’instruction en 2019 ;
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
 - 9 protocoles sont arrivés à échéances en 2019 et font l’objet d’une instruction en vue d’une prolongation ou d’une clôture ;
 
@@ -4647,7 +4519,6 @@ La CGLLS bénéficie d’une dérogation relative aux grands risques conforméme
 La forte progression des garanties accordées en 2017 et 2018 est principalement due à la mise en place du dispositif des prêts de haut de bilan bonifié (PHBB), qui, dans une partie des cas, n'ont pas été garantis par les collectivités territoriales, entraînant une sollicitation de la CGLLS.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 141 -->
 
 La CGLLS a accordé sa garantie pour 43 M€ de prêts à 37 organismes en 2019 (contre 284 M€ en 2018 pour 64 organismes), soit près de 13 % du total garanti (52 % en 2018). Les demandes sur les PHBB ne concernent désormais que le reliquat du financement (environ 20 % du montant global des PHBB). La CGLLS a garanti au total 678 M€ de PHBB depuis 2017.
 
@@ -4678,7 +4549,6 @@ La CGLLS a accordé sa garantie pour 43 M€ de prêts à 37 organismes en 2019 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -4724,7 +4594,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 En 2020, la forte diminution du budget de la CGLLS est liée à une modification du financement du Fonds national des aides à la pierre (FNAP). Ainsi, suite à la signature d'un pacte d'investissement pour la période 2020-2022 entre l'État et les représentants du secteur HLM, la contribution annuelle de la CGLLS au FNAP diminue de 375 M€ à 75 M€.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 143 -->
 
 <!-- tableau id=p143-t144 pages=143 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4789,7 +4658,6 @@ En 2020, la forte diminution du budget de la CGLLS est liée à une modification
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p144-t164 pages=144 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4846,7 +4714,6 @@ En 2020, la forte diminution du budget de la CGLLS est liée à une modification
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2019.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 145 -->
 
 ### ANCOLS - AGENCE NATIONALE DE CONTRÔLE DU LOGEMENT SOCIAL
 
@@ -4883,7 +4750,6 @@ Parmi ces études, à titre d’illustration, peuvent notamment être citées l�
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -4930,7 +4796,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Les charges de personnel sont en diminution par rapport à l’exécution 2018 (-5 %). Cette baisse est due à une diminution importante des effectifs en 2019 (-7% ETPT) qui a fait suite à un nombre de départs plus important que prévu, ainsi qu’aux délais de recrutement. Le nombre important de postes vacants à la fin de l’exercice 2019 explique la sous-exécution budgétaire des dépenses de personnel.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 147 -->
 
 En 2019, les charges de fonctionnement hors charges de personnel enregistrent une diminution globale de -11% (-490 k€) par rapport au compte financier 2018. Mais cette baisse n’est qu’apparente car, en 2018, une charge exceptionnelle de 1 016 k€ avait été comptabilisée pour un remboursement exceptionnel. Si on exclut cette dépense exceptionnelle de 2018, les charges de fonctionnement ont en réalité constaté une augmentation de +15% (soit +525 K€) en 2019. Cette augmentation est principalement imputable à l’augmentation des dépenses informatiques, notamment en ce qui concerne la mise en conformité au RGPD, ainsi que les redevances et la maintenance des nouveaux logiciels acquis dans le cadre de la professionnalisation de l’ANCOLS.
 
@@ -4979,7 +4844,6 @@ Les autres produits concernent presque uniquement des reprises sur provisions.
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p148-t141 pages=148 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -5037,7 +4901,6 @@ Les autres produits concernent presque uniquement des reprises sur provisions.
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 149 -->
 
 <!-- tableau id=p149-t136 pages=149 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS
@@ -5071,7 +4934,6 @@ Les dépenses du FNAP prennent, à l’exception de l’enveloppe de fonctionnem
 Afin d’assurer le financement des opérations d’aides à la pierre (majoritairement le développement de l'offre nouvelle, et minoritairement la réhabilitation et/ou la démolition du parc social ancien en territoires détendus) et de programmer le montant des nouvelles opérations et actions à engager par l’État, le FNAP recourt à la procédure prévue par le décret n° 2007-44 relatif aux fonds de concours pour les opérations d’investissement. Il peut ainsi solliciter l’ouverture d’autorisations d’engagement préalables sur le programme 135, via la conclusion d’une convention précisant les modalités de financement de ces nouveaux engagements financiers.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
 À la suite de la signature de l’avenant n°4 de la convention du 22 septembre 2016 relative au financement par le Fonds national des aides à la pierre des actions prévues à l’article L. 435-1 du code de la construction et de l’habitation entre l’État et le FNAP, l’arrêté du 14 mai 2019 a ouvert 433 307 954 € d’autorisations d’engagement destinées au financement des aides à la pierre « classiques ».
 
@@ -5109,7 +4971,6 @@ Le montant des engagements de financement correspond aux engagements pris par le
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 151 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -5150,7 +5011,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 La baisse entre 2019 et 2020 de la fiscalité affectée est en miroir de la hausse des autres produits. En effet, suite à la signature d'un pacte d'investissement pour la période 2020-2022 entre l'État et les représentants du secteur HLM, la contribution annuelle de la CGLLS au FNAP (comptabilisée en taxe affectée) diminue de 300 M€. En contrepartie, Action Logement s'est engagé à porter sa contribution de 50 M€ par an à 350 M€ par an (comptabilisé dans les autres produits).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p152-t144 pages=152 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5211,7 +5071,6 @@ La baisse entre 2019 et 2020 de la fiscalité affectée est en miroir de la haus
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 153 -->
 
 <!-- tableau id=p153-t141 pages=153 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5251,7 +5110,6 @@ La baisse entre 2019 et 2020 de la fiscalité affectée est en miroir de la haus
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PROGRAMME 112 -->
 
 # Impulsion et coordination de la politique d'aménagement du territoire
 
@@ -5267,7 +5125,6 @@ La baisse entre 2019 et 2020 de la fiscalité affectée est en miroir de la haus
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5302,7 +5159,6 @@ Le projet annuel de performances 2019 assignait au programme 112, les priorités
 - renforcer le développement économique des territoires.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire BILAN STRATÉGIQUE Programme n° 112 157 -->
 
 ### 1. Mieux accompagner les projets des collectivités
 
@@ -5325,7 +5181,6 @@ Les volets territoriaux accompagnent les dynamiques propres à chaque région et
 La fusion des régions, la refonte de leurs politiques territoriales puis l’instauration de nouveaux dispositifs (contrats de ruralité, pacte État-métropoles, « Action Cœur de Ville » , etc.) ont eu des conséquences sur l’exécution des volets territoriaux. Après un temps nécessaire de coordination et d’articulation, la programmation des investissements est dynamique et correspond également à l’arrivée à maturité des projets portés par le bloc communal. La coordination des différents financements et des différentes actions de l’État dans les territoires permet aujourd’hui de tenir les engagements pris dans le cadre des CPER.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 BILAN STRATÉGIQUE PLR 2019 -->
 
 ### Conforter le maillage des villes moyennes : le programme « Action Cœur de Ville »
 
@@ -5346,7 +5201,6 @@ Par ailleurs, à la suite du Comité interministériel du Tourisme du 17 mai 201
 Le CGET, en tant qu’autorité de coordination inter-fonds et FEDER en France, s'est assuré en 2019 de la cohérence entre les programmes opérationnels et l’accord de partenariat (adopté par la Commission européenne le 8 août 2014) qui fixe la stratégie nationale d’intervention des fonds européens en France pendant la période 2014-2020. Il s’appuyait, pour ce faire, sur le programme national d’assistance technique inter-fonds Europ’Act qu’il pilote afin de faciliter la coordination entre l’État et les régions, de sécuriser l’exécution des fonds et d'améliorer la visibilité de l’action de l’Union dans le domaine des fonds européens. Il coordonne également la mise en place des instruments essentiels à leur fonctionnement, en particulier la refonte du système d’information interministériel et partenarial dédié à la gestion de ces fonds (SI SYNERGIE). Les conseils régionaux assurent la gestion en quasi-totalité des fonds européens, notamment du FEDER. Ces programmes concentrent les investissements sur des projets mobilisateurs de croissance intelligente (innovation, PME, TIC), durable (énergies renouvelables, efficacité énergétique) et inclusive (emploi, formation, inclusion) dans les territoires afin d’atteindre les objectifs de la stratégie Europe 2020. La préparation de la future politique de cohésion de l’Union pour les années 2021-2027 est un enjeu majeur pour les territoires, elle a ainsi été au cœur des débats de la troisième réunion plénière de la Conférence nationale des territoires qui s’est tenue à Paris le 12 juillet 2018 et qui a mis notamment en évidence la nécessité de mieux prioriser cette politique, tant d’un point de vue thématique que territorial, ainsi que le besoin de renforcer le dialogue entre les différents niveaux de collectivités pour en renforcer l’impact.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire BILAN STRATÉGIQUE Programme n° 112 159 -->
 
 ### Un appui spécifique aux territoires ruraux
 
@@ -5371,7 +5225,6 @@ L’année 2019 est une année de transition entre deux dispositifs : les MSAP 
 France Services : une nouvelle labellisation « France Services » a en effet été instaurée par la circulaire n°6094-SG du 1er juillet 2019 relative à la création de France Services, et correspond à une refonte complète du réseau existant des maisons de services au public (MSAP). En effet, une charte d’engagement nationale développe les conditions de labellisation « France Services » et 30 critères d’amélioration de la qualité de service doivent être respectés pour obtenir, à compter du 1er janvier 2020, ce label. L’objectif de ce dispositif est de permettre une montée en gamme de toutes les MSAP existantes mais également d’assurer un déploiement de l’accès au service sur tout le territoire avec la présence d’au moins une maison par canton d’ici 2022.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 BILAN STRATÉGIQUE PLR 2019 -->
 
 ### L’accessibilité et les usages du numérique
 
@@ -5394,7 +5247,6 @@ La prime d’aménagement du territoire (PAT) est une aide directe à l’invest
 Le soutien accordé à l’opérateur public Business France sur le programme 112 l'a conduit à accompagner près de 1 300 projets d’investissement sur les territoires français contribuant à créer ou maintenir plus de 33 000 emplois. Les mesures pour renforcer l’accueil des investissements étrangers, consistent notamment dans le renforcement de la collaboration entre Business France, les agences régionales de développement (ARD) et les services déconcentrés de l’État en région.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire BILAN STRATÉGIQUE Programme n° 112 161 -->
 
 ### Accompagner le redéploiement des implantations territoriales des armées
 
@@ -5415,7 +5267,6 @@ Les orientations stratégiques de la politique de défense ont rendu nécessaire
 ### INDICATEUR 2.2 Réduction du temps d'accès des usagers à une maison de services au public
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5457,7 +5308,6 @@ Commentaires techniques
 Source des données :  Application «PAT» (prime à l’aménagement du territoire). Constatation et certification par les services instructeurs (préfectures de région et de département) de la création ou du maintien des emplois primés et des investissements réalisés à l’échéance de la réalisation du programme.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 163 -->
 
 Modalité de calcul :
 
@@ -5480,7 +5330,6 @@ S'agissant des investissements réalisés par les entreprises primées, la réal
 Les dossiers correspondant aux engagements de PAT sont hétérogènes d’une année sur l’autre et les constats en matière d’emplois et d’investissements effectués sur les dossiers ouverts au cours d’une année ne sont pas liés aux résultats des années adjacentes. Ainsi, la réalisation 2019, établie à partir des dossiers ouverts en 2012, est inférieure aux résultats constatés en 2018 sur des dossiers ouverts en 2011.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -5533,7 +5382,6 @@ Les cibles 2020 ont été exprimées en 2017.
 Concernant l’indicateur 2.1, ce suivi s’inscrit dans le cadre des dispositions de la circulaire du Premier ministre du 25 juillet 2008 relative à l’accompagnement territorial pour la période 2009 à 2015 des restructurations de la défense, à la suite de la loi de programmation militaire 2008-2013 qui induit la suppression de 54 000 postes au total. Les dispositions de la circulaire du 25 juillet 2008 ne concernent toutefois que les sites restructurés pour lesquels un CRSD ou un PLR a été signé entre l’État et les collectivités intéressées.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 165 -->
 
 Selon la circulaire, le dispositif d’accompagnement doit répondre au « plan ambitieux de recréer à terme un volume d’emplois et d’activité au moins comparable à celui supprimé par les restructurations » dans ces territoires concernés par un CRSD ou un PLR. L’année 2014 a constitué le premier exercice comparatif entre les prévisions et les réalisations, puisque les premiers contrats signés en 2009 sont arrivés à cette date à leur échéance de 5 ans (3 ans + prolongation de 2 ans). Pour chaque contrat ou PLR, leur mise en œuvre vise au final l’affichage d’un résultat au plus près possible conforme aux objectifs contractuels affichés lors de leur signature. Il convient de souligner que des éléments de contexte économique peuvent sur 5 ans contrarier à la baisse l’atteinte des objectifs initiaux. Par ailleurs, les opérations dites structurantes incluses dans les CRSD et PLR peuvent ne produire les résultats qui en sont attendus en termes d’emplois que postérieurement à la clôture des contrats : ce différé concerne notamment les projets de réhabilitation de friches, de réaffectation des emprises, de viabilisation et d’aménagement de foncier d’entreprises, de construction d’immobilier d’activités, de dépollution préalable ou de fouilles préventives.
 
@@ -5556,7 +5404,6 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 Pour 2020, l’objectif est d’attirer plus de partenaires dans les MSAP et les nouvelles Maisons France Services afin d’améliorer la qualité d’accueil des usagers et leur offrir le panel de services le plus large possible.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5596,7 +5443,6 @@ Pour 2020, l’objectif est d’attirer plus de partenaires dans les MSAP et les
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 167 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5661,7 +5507,6 @@ Pour 2020, l’objectif est d’attirer plus de partenaires dans les MSAP et les
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p168-t506 pages=168 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5674,7 +5519,6 @@ Pour 2020, l’objectif est d’attirer plus de partenaires dans les MSAP et les
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 169 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5721,7 +5565,6 @@ Pour 2020, l’objectif est d’attirer plus de partenaires dans les MSAP et les
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p170-t136 pages=170 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -5761,7 +5604,6 @@ Pour 2020, l’objectif est d’attirer plus de partenaires dans les MSAP et les
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 171 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5805,10 +5647,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 173 -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p174-t149 pages=174 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -5835,7 +5675,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 175 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5897,7 +5736,6 @@ Le tableau ci-dessous présente la consommation des crédits par action et dispo
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p176-t418 pages=176 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5924,7 +5762,6 @@ Le second amendement a intégré deux mouvements :
 Les ouvertures et annulations de crédits opérées en cours de gestion sur le programme 112, par voie législative ou réglementaire, sont explicitées ci-après.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 177 -->
 
 ### 1) Reports de crédits 2018 sur 2019
 
@@ -5963,7 +5800,6 @@ En 2019, les ouvertures de fonds de concours et par voie d’attribution de prod
 - une attribution de produits pour un montant de 5 400 € liée à la vente d’un véhicule du parc automobile du CGET.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p178-t136 pages=178 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -6010,7 +5846,6 @@ Un surgel de 2 M€ en AE et 4,5 M€ en CP a par ailleurs été appliqué au 
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 179 -->
 
 Pour 2019, la loi de finances initiale a fixé le plafond d’emplois du programme 112 à 265 ETPT. Ces éléments intègrent les transferts d’emplois réalisés en LFI et occasionnant une hausse du plafond à hauteur de 4 ETPT  suite à l’annulation de la mutualisation des fonctions supports dans le cadre du regroupement sur le site de Ségur-Fontenoy du fait du changement de rattachement ministériel du Commissariat général à l’égalité des territoires (décret n°2017-1860 du 30 décembre 2017, modifiant le décret n°2014-394 du 31 mars 2014):
 
@@ -6061,7 +5896,6 @@ Au cours de l’année 2019, 67 agents ont rejoint la structure :
 - 47 agents contractuels.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -6108,7 +5942,6 @@ Les effectifs du CGET sont positionnés en administration centrale, même si cer
 Le bureau des ressources humaines et de la masse salariale du CGET intervient à des degrés différents dans la gestion administrative des effectifs. Le suivi administratif des agents titulaires est effectué partiellement par le CGET, en lien avec les services ministériels en charge de la gestion (direction des services administratifs et financiers du Premier ministre et direction des ressources humaines du secrétariat général des ministères de la transition écologique et solidaire et de la cohésion des territoires et des relations avec les collectivités territoriales). Les agents contractuels positionnés sur le programme 112 sont intégralement gérés par le CGET.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 181 -->
 
 <!-- tableau id=p181-t174 pages=181 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6168,7 +6001,6 @@ La consommation de la masse salariale s’établit pour l’exercice 2019 à 19�
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p182-t271 pages=182 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -6202,7 +6034,6 @@ Les crédits hors titre 2 exécutés en 2019 au titre de l’action sociale du C
 - Famille, vacances : organisation de l’arbre de Noël.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 183 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6243,12 +6074,10 @@ La programmation 2007-2014 s’est achevée au 31 décembre 2014, avec un taux d
 L’année 2019 a représenté la cinquième année d’exécution des engagements de la génération des CPER (2015-2020) et la première année d’exécution des contrats de convergence et de transformation (CCT 2019-2022) en outre-mer. Les AE consommées pour les engagements des CPER 2015-2020 et les CCT représentent 55  % du montant total des AE exécutées sur le programme 112. Les crédits affichés ci-dessus ne prennent pas en compte les contrats spécifiques adossés aux CPER 2015-2020 (tels que le contrat de développement territorial pour Calais et le Calaisis, le triennal de Strasbourg ou l'engagement pour le renouveau du bassin minier).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le montant total des CP affectés aux CPER et aux CCT représente près de la moitié des crédits consommés sur le programme en 2019. Sur 97,5 M€ payés au titre des CPER, 6,1 M€ ont été consacrés au financement des restes à payer de la génération 2007-2014 des CPER. Au 31 décembre 2019, les restes à payer issus de cette génération sont évalués à 9,4 M€. Il convient de rappeler que des retraits d’engagements juridiques sont intervenus sur cette période et que ces derniers diminuent mécaniquement le montant des restes à payer.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 185 -->
 
 <!-- tableau id=p185-t157 pages=185 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6282,7 +6111,6 @@ Le montant total des CP affectés aux CPER et aux CCT représente près de la mo
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En 2019, la consommation totale des crédits de paiement hors titre 2 du programme 112 s’est élevée à un montant total de 209 904 345 €, réparti comme suit :
 
@@ -6324,7 +6152,6 @@ Les principaux postes de dépenses concernés par des restes à payer au 31 déc
 - FNADT hors CPER : 33,9 €. Les projets d’investissements au titre du FNADT hors CPER sont portés sur une période moyenne de 5 ans.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 187 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6372,7 +6199,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -6399,7 +6225,6 @@ En 2019, la subvention pour charges de service public versée par le CGET à Bus
 Les crédits affichés s’élèvent à 40 779 204 € en AE et 52 983 215 € en CP. Ces montants intègrent des retraits d’engagements réalisés en 2019 sur les années antérieures pour un montant de 12 113 473 € en AE (à ajouter). À cela doivent être retranchés 1 080 216 € en AE et 253 465 € en CP exécutés par erreur sur l'action 01 du programme, et doivent être ajoutés 240 000 € en CP imputés par erreur sur la catégorie 72. La consommation réelle des crédits d’intervention de l’action 01 est donc de 51 812 461 € en AE et 52 969 749 € en CP.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 189 -->
 
 ### Commentaires relatifs aux dépenses
 
@@ -6426,7 +6251,6 @@ La consommation 2019 en CP des CPER 2007-2014,  rattachée à l’attractivité
 La consommation 2019 en AE et CP de la génération des CPER 2015-2020 , rattachée à l’attractivité économique et la compétitivité des territoires, s’est élevée à 37,5 M€ en AE (dont près des trois-quarts ont été engagés dans cinq régions : Nouvelle-Aquitaine, Bourgogne-Franche-Comté, Hauts-de-France, Bretagne et Auvergne-Rhône-Alpes) et 27,8 M€ en CP (dont près des trois-quarts ont été versés dans cinq régions : Bourgogne-Franche-Comté, Bretagne, Grand Est, Hauts-de-France et Nouvelle-Aquitaine). Les financements ont été les suivants :
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - les dotations aux établissements publics d’aménagement (EPA) : 0,8 M€ en AE et 0,6 M€ en CP. Ces établissements interviennent dans quatre domaines principaux (renouvellement des quartiers anciens, aménagement, développement économique et promotion du territoire). Le versement de crédits a porté cette année sur l’EPA de Saint-Étienne en Auvergne-Rhône-Alpes ;
 
@@ -6447,7 +6271,6 @@ Enfin, les crédits consacrés aux contrats de convergence et de transformation 
 - le soutien au développement économique : études d’avant-projet et de projet pour la refonte de la gare maritime et de l’esplanade portuaire de Grand-Bourg (0,12 M€) et élaboration de la stratégie de développement rural de l’agglomération de Cap Excellence en Guadeloupe (25 K€), construction d’étals de vente de poissons à Bellefontaine en Martinique (0,18 M€), appui aux dispositifs de soutien à la création et au développement des entreprises de l’économie sociale et solidaire en Guyane (30 K€) ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 191 -->
 
 - la revitalisation des centres-bourgs : aménagement de la place Eugène Mona à Sainte-Marie en Martinique (0,22 M€), revalorisation du patrimoine bâti de Trois-Rivières en Guadeloupe (60 K€ en AE) ou mise en place d’un système d’éclairage autonome et respectueux de l’environnement à Dembeni à Mayotte (0,12 M€).
 
@@ -6478,7 +6301,6 @@ Tout comme pour les contrats de ruralité, seuls des crédits de paiement ont é
 Ces crédits se rattachent aux décisions prises par les comités interministériels d’aménagement et de développement du territoire ou arrêtées par des dispositifs gouvernementaux spécifiques. Les crédits non contractualisés rattachés à l’attractivité économique et à la compétitivité des territoires se sont élevés à 3,1 M€ en AE et 6,3 M€. Les actions décrites ci-après ont été financées.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les actions relatives aux programmes d’accompagnement des territoires confrontés à la fermeture d’installations militaires ont autorisé une consommation de 2,8 M€ en AE et 4,5 M€ en CP. Ce programme recouvre les contrats de redynamisation des sites de défense (CRSD) et les plans locaux de redynamisation (PLR) à la suite des deux lois successives de programmation militaire qui organisent l’adaptation de la présence des forces armées sur le territoire. Les CRSD correspondent à des sites concernés par une perte importante d’emplois (perte nette de plus de 200 emplois directs) et qui connaissent une grande fragilité économique et démographique. Pour leur part, les PLR s’adressent à l’ensemble d’un département où un impact significatif (perte nette d’au moins 50 emplois directs). En 2019, plusieurs CRSD et PLR ont bénéficié de crédits tels que : le CRSD de Laval (1,05 M€ en CP uniquement), le CRSD de Châteaudun (0,25 M€ en AE et 0,11 M€ en CP), le CRSD de Bourg-Saint-Maurice (0,25 M€ en CP uniquement), le PLR de Compiègne (0,15 M€ en CP), le CRSD de Dijon-Longvic (1,62 M€ en AE et 0,06 M€ en CP), le CRSD de Drachenbronn dans le Bas-Rhin (0,19 M€ en CP uniquement), le CRSD de Châlons-en-Champagne (0,96 M€ en AE et 0,33 M€ en CP), le CRSD de La Rochelle (0,22 M€ en CP uniquement), le CRSD de Laon-Couvron (0,13 M€ en CP uniquement). Au 31 décembre 2019, sept sites restent ouverts à des nouveaux financements.
 
@@ -6501,7 +6323,6 @@ Le CGET a alloué à des partenaires des subventions sur les thématiques suivan
 Les crédits affichés sont de 240 000 € en CP. Ces crédits correspondent à une opération qui a été imputée à tort en tant que dépenses d’opérations financières. La consommation réelle est ainsi nulle.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 193 -->
 
 ### Action 02
 
@@ -6549,7 +6370,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -6580,7 +6400,6 @@ Les crédits consacrés aux CPER de la génération 2007-2014 et relevant du dé
 - l’aménagement du littoral : 0,25 M€ en CP. La politique littorale a bénéficié à différentes régions notamment en Nouvelle-Aquitaine avec la réhabilitation de la piste cyclable à Saint-Martin-de-Seignanx et de l’étang de Léon dans les Landes ;
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 195 -->
 
 - le développement des actions en milieu rural : 0,83 M€ en CP. Ces actions ont permis des aménagements au profit d’installations communales (crèches, théâtres, musées, marchés couverts, accueils touristiques, etc.). À titre d’illustration, le développement d’une zone d’activité commerciale dans l’Hérault ou la construction d’un centre aqua-ludique en Normandie ont été financés ;
 
@@ -6603,7 +6422,6 @@ Les crédits de la génération 2015-2020 ont représenté 67,6 M€ en AE et 67
 - la politique de coopération métropolitaine et transfrontalière : 4,2 M€ en AE et 2,54 M€ en CP. À ce titre, 1,99 M€ en AE ont été consommés pour la construction du conservatoire de musique au Blosne à Rennes et 0,8 M€ en AE pour celui rayonnement régional de Montpellier. Concernant la coopération transfrontalière, les financements ont concerné principalement l’assistance technique des organes communs du programme Interreg – Grande Région au titre de l’année 2020 ;
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - le développement numérique et autres actions en matière de technologie de l’information et de la communication : 3,3 M€ en AE et 3,26 M€ en CP. Parmi les actions financées on peut noter le soutien au GIP « e-bourgogne » en Bourgogne-Franche-Comté (0,37 M€) et au GIP « Région Centre Interactive » en Centre-Val de Loire (0,25 M€), qui sont des centres de ressources importants sur les questions numériques auprès des différents acteurs présents sur ces territoires. D’autres actions ont pu concerner notamment des créations d’espaces comme la transformation de la chapelle Saint-Alexis au Puy-en-Velay en pavillon numérique pour 0,6 M€ ou encore la création d’un espace numérique mobile pour 0,1 M€ en Occitanie ;
 
@@ -6630,7 +6448,6 @@ Concernant les contrats de convergence et de transformation (CCT)  en outre-mer,
 - le développement des services et équipements dans les territoires : avec notamment la création d’une Brikotek à Maripasoula (0,17 M€ en AE et 52 k€ en CP) et d’une halte routière à Saint-Philippe à la Réunion (0,34 M€) ou encore la reconstruction du gîte du Piton de la Fournaise à la Réunion (pour 0,33 M€).
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 197 -->
 
 ### Crédits relatifs aux contrats de ruralité (29,1 M€ en CP)
 
@@ -6657,7 +6474,6 @@ Une nouvelle labellisation « France Services » a été instaurée par circul
 2019 ayant ainsi fait figure d’année de transition entre ces deux dispositifs, seules les MSAP labellisées au 31 décembre 2018 ont pu bénéficier d’un financement en 2019. Le financement est assuré par le FNADT (crédits généraux de l’État attachés au programme 112) et le fonds inter-opérateurs porté également par le programme 112. Ce dernier est alimenté par voie de fonds de concours par les opérateurs nationaux partenaires à la politique d’accessibilité (Pôle emploi, CNAF, CNAMTS, MSA, CNAV) et, après transferts de crédits sur le programme 112, par crédits généraux pour les ministères partenaires (ministères de l’Intérieur et de l’Économie et des Finances). À ce titre, un nouvel accord a été signé en 2019 avec les partenaires de France Services. Celui-ci a permis de résorber la dette créée lors de l’exercice précédent et d’apporter les financements pour cette année. 810 structures portées par des collectivités ou des associations ont ainsi été financées par le FNADT et le FIO, en plus des 504 MSAP installées dans un bureau de poste. La circulaire du 1er juillet a acté le principe d’un financement forfaitaire de 30 000 € par MSAP, au titre du soutien en fonctionnement, réparti paritairement entre l’État (FNADT) et le FIO. Le financement apporté par l’État s’est élevé à 12,1 M€ en AE et CP. Le FIO est venu en complément pour un montant de 16,4 M€ en AE et CP. Ce montant de FIO comprend le remboursement de la dette FIO 2018 par le FNADT. Ces montants sont retracés dans l’exécution du programme 112 et comporte une partie des reports obtenus au titre des crédits non consommés en 2018. Par ailleurs, la contribution de l’État au profit des MSAP installées dans un bureau de poste est assurée par un abattement fiscal dont le coût n’est pas impacté sur le programme 112.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 L’amélioration de l’accessibilité des services au public se concrétise également dans tous les départements par l’élaboration de schémas départementaux d’amélioration de l’accessibilité des services au public, pilotés conjointement par les préfets et les présidents de conseils départementaux. Ce travail doit aboutir à une vision partagée des enjeux et des priorités en matière de services, par tous les acteurs du département. Il doit aussi permettre la définition d’un plan d’action privilégiant les coopérations et les mutualisations entre acteurs et entre territoires, pour identifier puis répondre aux déséquilibres repérés entre l’offre de services et les besoins des habitants. En 2019, 0,02 M€ en AE et 0,1 M€ en CP ont été consommés.
 
@@ -6674,7 +6490,6 @@ De plus, 0,93 M€ en AE et 0,95 M€ en CP ont été consacrés à l’auto-d
 Les partenaires du CGET, œuvrant en faveur de l’aménagement du territoire (accessibilité des services au public, politique de la montagne, gestion durable et solidaire des territoires, lien entre le rural et l’urbain, appui à l’ingénierie territoriale, etc.), se sont vus octroyer un financement de 1,3 M€ en AE et CP. Ces crédits ont permis de financer plusieurs associations qui contribuent étroitement aux politiques mises en œuvre par le CGET dont la Fédération des parcs naturels régionaux de France (FPNRF), l’Institut des hautes études de développement et d’aménagement des territoires en Europe (IHEDATE), Familles rurales ou la Fédération nationale des agences d’urbanisme (FNAU).
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 199 -->
 
 ### Action 04
 
@@ -6729,7 +6544,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -6776,7 +6590,6 @@ Les dépenses de fonctionnement du CGET se décomposent comme suit :
 - autres dépenses diverses (infrastructures et exploitation des serveurs, équipement, etc.) : 0,3 M€ en AE et 0,3 M€ en CP.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 201 -->
 
 Dépenses immobilières (0,5 M€ en AE et CP)
 
@@ -6809,7 +6622,6 @@ Les régions ont, quant à elles, financé la mise en œuvre des programmes d’
 Les dépenses réalisées en 2019 au titre des crédits d’investissement de l’action 04 s’élèvent à 274 772 € en AE et CP. Elles correspondent au financement d’un nouvel outil comptable dans le cadre de la création de l’ANCT, ainsi que de divers investissements comme l’achat d’un véhicule et de licences informatiques.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -6832,7 +6644,6 @@ D’autre part, les dépenses d’intervention de l’action 04 concernent, pour
 - l'assistance technique versée par les BOP régionaux (0,08M€ en AE et CP).
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 203 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -6907,14 +6718,12 @@ D’autre part, les dépenses d’intervention de l’action 04 concernent, pour
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le programme 112 subventionne les opérateurs listés ci-dessus pour des prestations données, par le biais de transferts budgétaires permettant le financement d'actions précises et définies. A ce titre, aucune prévision ne peut être ainsi réalisée en loi de finances puisque ces transferts sont dépendants des programmations réalisées en cours d'année. En 2019, cela a notamment été le cas du financement du déploiement des micro-folies (EPPGHV) ou encore des études relatives à l'aménagement du territoire auprès de laboratoires d'universités. Ces dépenses ont pour caractéristique d'être ponctuelles.
 
 A l'inverse, parmi les crédits mentionnés ci-dessus, seule la dotation à Business France correspond à une subvention pour charges de service public dont le programme assure un suivi spécifique des crédits.
 
 <!-- p. 205 -->
-<!-- entete-page: PROGRAMME 162 -->
 
 # Interventions territoriales de l'État
 
@@ -6930,7 +6739,6 @@ A l'inverse, parmi les crédits mentionnés ci-dessus, seule la dotation à Busi
 <!-- /sommaire -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Interventions territoriales de l'État Programme n° 162 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6957,7 +6765,6 @@ Le programme a ainsi poursuivi en 2019 la mise en œuvre des mesures répondant 
 - L’action 06 « Plan d’action gouvernemental pour le Marais poitevin » entend préserver le patrimoine naturel en combinant la mise en œuvre d’un site « Natura 2000 » et d’une opération « Grand site de France », la reconquête du label de parc naturel régional (PNR) et le respect de la directive cadre sur l’eau. L’obtention du label « Grand site de France » en 2010, du label PNR en 2014, et la consolidation de l’objectif de développement d’une agriculture respectueuse de l’environnement tout en améliorant la gestion hydraulique du marais illustrent la réussite de cette action qui arrive à son terme. L’année 2019 est consacrée au solde des opérations en vue de la clôture de l’action fin 2020.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2019 Interventions territoriales de l'État BILAN STRATÉGIQUE Programme n° 162 207 -->
 
 - L’action 08 « Plan chlordécone en Martinique et en Guadeloupe » vise à répondre aux risques liés à la contamination des sols par ce pesticide. La seconde partie du Plan III, pour la période 2017-2020, intègre une logique à plus long terme de développement durable des territoires. L’année 2019 est marquée par la mise en œuvre d’une feuille de route 2019-2020 pour renforcer les mesures du plan chlordécone.
 
@@ -6984,7 +6791,6 @@ Par ailleurs, la consolidation de la gouvernance du programme se poursuit avec l
 ### INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7021,7 +6827,6 @@ Cet objectif est assorti d’un indicateur relatif plus spécifiquement aux baie
 Les résultats 2019 montrent une poursuite de la tendance à la baisse depuis 2010 (également constatée sur l’ensemble des données concernant la Bretagne), qui exprime une amélioration de la qualité des cours d’eau bretons en matière de concentration en nitrates. La tendance d’évolution de l’indicateur est conforme aux prévisions et son niveau actuel est très proche de celui prévu. Le ressaut constaté en 2018 semble ainsi être une anomalie dans la chronique.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 209 -->
 
 ### OBJECTIF 2
 
@@ -7075,7 +6880,6 @@ Mode de calcul :
 - au numérateur: évolution des surfaces déclarées en «prairies» dans le périmètre du Marais poitevin - au dénominateur: évolution des surfaces totales déclarées en «prairies» des départements couvrant le périmètre
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Sous-indicateur 2
 
@@ -7116,7 +6920,6 @@ On constate à l’échelle de la zone humide une légère augmentation sur cett
 Les mesures agro-environnementales et climatiques (MAEC) ont fait l’objet d’une nouvelle programmation en 2015. Les contrats antérieurs à 2014 comportaient une clause de révision. Les critères d’éligibilité, les cahiers des charges et les territoires ont été modifiés : les non éleveurs ne sont plus éligibles. En raison du retard pris par l’État dans l’instruction des dossiers MAEC en 2015, de la fusion des régions et de l’abaissement des plafonds, le nombre de contractualisations de MAEC a diminué depuis 2015. Entre 2015 et 2018, 22 773 ha ont été contractualisés dans le Marais poitevin.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 211 -->
 
 ### OBJECTIF 4
 
@@ -7159,7 +6962,6 @@ D’une manière générale, les valeurs de l’indicateur 4.1 sont caractéris�
 Les données présentées sont relatives à l’ensemble des résultats cumulés des plans de surveillance de Guadeloupe et de Martinique.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### Indicateur 4.1 a :
 
@@ -7192,7 +6994,6 @@ Le plan de surveillance mis en œuvre en Guadeloupe cible principalement les pro
 Il est cependant à noter que davantage de non-conformités sont constatées sur le plan de contrôle ciblant les communes bordant les zones d’interdiction de pêche (23,91 % de non-conformités), témoignant du maintien de l’activité de pêche dans les zones d’interdiction partielle de pêche et de l’absence de tri des espèces pêchées.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 213 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -7242,7 +7043,6 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7285,7 +7085,6 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 215 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -7320,7 +7119,6 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7366,7 +7164,6 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 217 -->
 
 <!-- tableau id=p217-t136 pages=217 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -7386,7 +7183,6 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7431,7 +7227,6 @@ L’action a bénéficié de 6 089,98€ d’AE recyclées, intégralement ré-
 L’action 04 a bénéficié, en loi de finances initiale, de l’ouverture de 27 322  897 € d’AE et de 17 833 407 € de CP, diminués d'une réserve de précaution de 819 686 € en AE et 535 002 € de CP. Cette dotation a été abondée de reports de fonds de concours à hauteur de 8 850 513 € d'AE et 11 653 750 € de CP, de 20 M€ d'AE et de 16,9 M€ de CP de fonds de concours 2019, ainsi que de 138 021 € de redéploiement, à titre exceptionnel, de CP sans emploi au sein du programme en provenance de l’action 09 du programme.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 219 -->
 
 Les dépenses de l'action 04 s’élèvent à 32 292 888 € en AE (avant déduction des REJB) et 33 847 380 € en CP pour un disponible de 55 353 724 € en AE, majoré de 4 811 336 € d'AE recyclées sur le fonds de concours, et 45 990 176 € en CP.
 
@@ -7470,7 +7265,6 @@ Les crédits inscrits au PLF 2019 ont été modifiés par un amendement présent
 La maquette du programme n'a pas été modifiée en 2019.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7505,7 +7299,6 @@ La consommation des crédits du fonds de concours s'élève à 6,3 M€ en AE e
 Le montant des crédits restés disponibles à la clôture de l'exercice s'élève à 22 550 513 € en AE et 12 166 010 € de CP.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 221 -->
 
 <!-- tableau id=p221-t136 pages=221 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -7521,7 +7314,6 @@ Le montant des crédits restés disponibles à la clôture de l'exercice s'élè
 La réserve de précaution a été intégralement annulée en fin de gestion, en AE comme en CP.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p222-t157 pages=222 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7555,7 +7347,6 @@ La réserve de précaution a été intégralement annulée en fin de gestion, en
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 223 -->
 
 Les engagements non couverts par des crédits de paiement au 31 décembre 2019 se répartissent comme suit :
 
@@ -7574,7 +7365,6 @@ Il faut souligner le poids des restes à payer s’agissant du volet « transpor
 Par ailleurs, le montant des AE non affectées non engagées au 31/12/2019 s'élève à 23 413 528€ (dont 863 015€ hors fonds de concours) avant déduction des mouvements sur EJ antérieurs.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7626,7 +7416,6 @@ Observation : le montant des autorisations d'engagement consommées en 2019 s'é
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 225 -->
 
 #### Axe 1 - Inciter les agriculteurs et les autres acteurs à supprimer les atteintes à l'environnement : 2 158 598 € en
 
@@ -7673,7 +7462,6 @@ Il s'agit notamment de contribuer à l’appel à projets du Plan régional sant
 - le développement des actions éducatives sur la ressource en eau, auprès des scolaires du Morbihan et du Finistère, de l’association Du flocon à la vague ;
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - l'action «Belle-Ile-en-eau, n'en perdons pas une goutte » portée par le centre permanent d'initiatives pour l'environnement (CPIE) pour maîtriser les évolutions quantitatives et qualitatives des ressources en eau de Belle-Ile-en-Mer ;
 
@@ -7709,7 +7497,6 @@ L’aide financière apportée en 2019 aux collectivités locales pour le ramass
 Observation : le montant des autorisations d'engagement consommées en 2019 s'élève à 32 292 888 € sur l'action 04, avant déduction des 6 893 522 € de retraits d'engagements juridiques bruts (REJB).
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 227 -->
 
 <!-- tableau id=p227-t145 pages=227 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7756,7 +7543,6 @@ Les engagements pour cet axe se sont élevés à 16 239 450 € dont :
 - 6 230 000 € dédiés à la sous-mesure NTIC pour le projet de montée en débit et d'opticalisation de sites stratégiques (1ère tranche) en Haute-Corse.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les mandatements de l’année pour cet axe se sont élevés à 5 842 775 € :
 
@@ -7817,7 +7603,6 @@ Les mandatements de l’année pour cet axe ont atteint la somme de 3 995 937 
 Le montant de 256 900 € a été engagé pour la réalisation d'une étude sur l'évolution statutaire des chambres de commerce et des chambres des métiers et de l'artisanat de Corse (85 000 €), la mise en place du PTIC (169 500 €) et l’archivage du logiciel Presage (2 400 €). Un paiement a été réalisé à hauteur de 39 910 €.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 229 -->
 
 ### Action 06
 
@@ -7863,7 +7648,6 @@ Les crédits sont sanctuarisés pour le financement des opérations relevant de 
 Les crédits ont permis de solder les travaux de réfection de la passerelle de la Sèvre au carrefour hydraulique de Bazoin.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 08
 
@@ -7917,7 +7701,6 @@ Le montant des autorisations d'engagement consommées en 2019 s'élève à 2 43
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 231 -->
 
 #### Axe 1 - Élaborer localement une stratégie de développement durable : 1 302 110 € en AE et 1 114 386 € en CP
 
@@ -7940,7 +7723,6 @@ Les crédits ont permis de poursuivre la surveillance renforcée des denrées al
 - concernant les produits de la pêche, le nombre de prélèvements des PSPC a été renforcé de 52 % en 2018, et à nouveau de 49 % en 2019.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les produits issus de circuits informels ont notamment été ciblés.
 
@@ -7980,7 +7762,6 @@ Les crédits consacrés à cet axe concernent les actions 20 et 21 du plan chlor
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 233 -->
 
 ### Axe 1 - Pour une vitrine française de la résilience écologique : 980 000 € en AE et 329 000 € en CP
 
@@ -7999,7 +7780,6 @@ Les crédits participent également à l’équipement des clubs de voile pour u
 Les actions de remise en État et de valorisation des phares sont poursuivies avec le projet du phare de Cap Béar dans les Pyrénées orientales. Des financements ont été apportés au projet de requalification de la station de Narbonne, à l’opération de valorisation éco-touristique du domaine du Grand Castelou situé dans le parc naturel régional de la Narbonnaise et à la réhabilitation du fort du Peccais dans le cadre de l’opération grand site de la Camargue gardoise.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -8041,7 +7821,6 @@ Les actions de remise en État et de valorisation des phares sont poursuivies av
 Les principaux opérateurs financés dans le cadre du programme en 2019 sont les agences de services et de paiement (ASP) pour la mise en œuvre des mesures agro-environnementales et climatiques des actions 02 – eau et agriculture en Bretagne (3,5 M€) et 06 – plan gouvernemental pour le Marais poitevin (499 k€), les agences régionales de santé (ARS) au titre des mesures de l’action 02 – eau et agriculture en Bretagne (250 k€) et de l’action 08 – plan chlordécone en Martinique et en Guadeloupe (734 k€), l’établissement public du Marais poitevin (EPMP) pour sa participation à l’action 06 – plan gouvernemental pour le Marais poitevin (969 k€) et l’université de Corse pour les investissements réalisés dans le cadre de l’action 04 – PEI Corse (750 k€).
 
 <!-- p. 235 -->
-<!-- entete-page: PROGRAMME 162 -->
 
 # Politique de la ville
 
@@ -8057,7 +7836,6 @@ Les principaux opérateurs financés dans le cadre du programme en 2019 sont les
 <!-- /sommaire -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Politique de la ville Programme n° 147 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8088,7 +7866,6 @@ Ces nouvelles mesures doivent alimenter et renforcer les trois piliers des contr
 Fin 2019, même s’il reste beaucoup à faire pour rattraper les écarts socio-économiques que connaissent les résidents des quartiers prioritaires, le Gouvernement a engagé l’ensemble des chantiers prévus, et plus de 50 % des mesures sont d'ores et déjà opérationnelles.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Politique de la ville Programme n° 147 237 -->
 
 ### Mobilisation nationale pour les habitants des quartiers prioritaires de la politique de la ville
 
@@ -8129,7 +7906,6 @@ Ces données financières vont se traduire dans le quotidien des habitants puisq
 Cette mobilisation se poursuit avec pour ambition de valider la totalité des projets de renouvellement urbain des 480 quartiers en 2020.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Politique de la ville Programme n° 147 BILAN STRATÉGIQUE PLR 2019 -->
 
 ### L’éducation au sein des quartiers prioritaires
 
@@ -8164,7 +7940,6 @@ Depuis le lancement de l’expérimentation en avril 2018, près de 20 000 emplo
 Le dispositif ZFU a été conçu pour favoriser le développement économique, la mixité fonctionnelle et l’emploi dans les quartiers, grâce à un ensemble d’exonérations fiscales et sociales au bénéfice de certaines entreprises. Il a été remplacé par le dispositif « zone franche urbaine-territoires entrepreneurs » (ZFU-TE) à compter du 1er janvier 2015.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Politique de la ville Programme n° 147 239 -->
 
 Ce nouveau dispositif, de nature fiscale, ne comprend plus d’exonérations de charges sociales, dès lors que celles-ci ont été absorbées par les dispositifs de droit commun, issus du Pacte de responsabilité. Désormais, seules les entreprises des ZFU-TE entrées dans le dispositif avant le 1er janvier 2015 continuent à bénéficier des exonérations sociales, dans les conditions inchangées jusqu’au terme du dispositif.
 
@@ -8194,7 +7969,6 @@ Par ailleurs, dans le cadre des futurs contrats de cohésion territoriale, l’A
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8236,7 +8010,6 @@ Cet indicateur consiste à mesurer l’écart entre la densité d’établisseme
 L’année 2019 présente une légère augmentation de l’écart toutes catégories confondues entre territoires entrepreneurs et unités urbaines correspondantes (évolution de -32,3 à -33,7) et une stabilité de l’écart spécifique aux commerces (-3,4 à -3,3). Toutefois, ce constat en termes d’écart ne doit pas masquer une augmentation sous-jacente des densités d’établissements, que ce soit dans les territoires entrepreneurs ou dans les unités urbaines avoisinantes, traduisant une dynamique positive ; cette situation concerne plus particulièrement  le secteur du transport.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 241 -->
 
 ### OBJECTIF 2
 
@@ -8281,7 +8054,6 @@ Ce constat s’explique par le fait que pour que le bénéfice des nouveaux moye
 L’écart entre les établissements REP+, situés à moins de 1 000 m d’un quartier prioritaire, et l’ensemble des établissements à plus de 1 000 m de ces territoires reste, en 2018, supérieur à 10 points. La persistance de cet écart s'explique la modification des modalités d'obtention du brevet par rapport à 2017 (augmentation du poids des épreuves terminales) et peuvent ainsi expliquer une dégradation des taux de réussite au brevet dans les établissements situés en QPV et hors QPV.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 3
 
@@ -8319,7 +8091,6 @@ Le rapport entre le revenu fiscal moyen par unité de consommation des QPV et ce
 Pour le PAP 2018, un nouveau sous-indicateur relatif à l'écart entre le taux de chômage des quartiers prioritaires et leurs agglomérations a été introduit. Il s'agit là d'un enjeu majeur de la nouvelle génération des contrats de ville, qui ont pour ambition de réduire l'écart entre le taux de chômage en quartier politique de la ville et dans leur agglomération.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 243 -->
 
 En 2019, le taux de chômage annuel moyen chez les 15-64 ans habitants des quartiers prioritaires s’établit à 23,4 % contre 8,9 % dans les unités urbaines qui les abritent. Depuis 2015, et notamment en quartiers prioritaires, la situation de l’emploi tend à s’améliorer. L’écart était passé de 16,8 % en 2014 à 14,5 % en 2018. Il diminue donc de 1,3 point sur la dernière année sur un rythme plus soutenu (1,9 point en 2 ans). La cible 2020 a été fixée à 10,8  ; la cible intermédiaire 2019 est de réduire l'écart à 12 %.
 
@@ -8360,7 +8131,6 @@ L’indicateur 4.1 rendant compte du taux de couverture des démolitions au titr
 S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations ont été financées en 2017-2018, les cibles sont définies à compter de 2020.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8407,7 +8177,6 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 245 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8446,7 +8215,6 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -8488,7 +8256,6 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 247 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8538,7 +8305,6 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p248-t136 pages=248 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -8558,7 +8324,6 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 249 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8588,7 +8353,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p250-t149 pages=250-251 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (14)
@@ -8614,10 +8378,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 251 -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p252-t149 pages=252-253 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (14)
@@ -8643,10 +8405,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 253 -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8689,7 +8449,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Les crédits du programme 147 ont été minorés de 4 132 165 € en AE et en CP pour les crédits hors titre 2 entre le dépôt du projet de loi de finances et son adoption définitive. Cette évolution est le résultat de l'amendement II-25 visant à garantir l’assurance interministérielle suite au vote d’amendements intervenus au cours des débats parlementaires.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 255 -->
 
 <!-- tableau id=p255-t136 pages=255 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -8732,7 +8491,6 @@ Par ailleurs, une mise en réserve complémentaire de 1 M€ en CP a été appli
 Les dépenses de personnel du P147 correspondent au dispositif des délégués du préfet. Ces agents représentent l’État dans les quartiers prioritaires de la politique de la ville les plus en difficulté. Placés sous l’autorité du préfet et rattachés au préfet délégué pour l’égalité des chances ou au sous-préfet ville, ces agents aux origines professionnelles très diverses sont en relation, sur le terrain, avec tous les acteurs de la politique de la ville (collectivités locales, associations, services de l’État, bailleurs, habitants,etc.).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les délégués du préfet étant systématiquement mis à disposition par d’autres ministères ou par des structures telles que La Poste, les agences régionales de santé ou des collectivités territoriales, les dépenses de personnel du programme prennent la forme de remboursements de mise à disposition (MAD) :
 
@@ -8777,7 +8535,6 @@ Le nombre d’ETP présents au 31 décembre 2019 s’élève à 289 soit une ré
 Le schéma d’emplois fixé pour 2019 était de -8 ETP.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 257 -->
 
 <!-- tableau id=p257-t136 pages=257 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -8840,7 +8597,6 @@ La consommation totale du plafond d'emplois, après retraitement, s'élève en 2
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 (en millions d'euros)
 
@@ -8879,7 +8635,6 @@ L'écart de -0,6 M€ entre l'exécution 2018 et 2019 correspond à la modulatio
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 259 -->
 
 <!-- tableau id=p259-t157 pages=259 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8913,7 +8668,6 @@ L'écart de -0,6 M€ entre l'exécution 2018 et 2019 correspond à la modulatio
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8957,7 +8711,6 @@ En 2019, au sein des contrats de ville (hors Partenariat national) :
 Trois priorités transversales obligatoires sont déclinées dans chacun des trois piliers du contrat : la jeunesse, l’égalité femmes–hommes et la lutte contre les discriminations liées à l’origine et à l’adresse.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 261 -->
 
 S’appuyant sur une géographie resserrée, les 435 contrats de ville correspondent aux concentrations urbaines de pauvreté. Ils concernent aujourd’hui environ 5,5 millions de personnes, résidant dans 1 514 quartiers prioritaires de près de 850 communes. Près de 64 % des crédits de l’action 1 sont fléchés sur les six premières régions suivantes, reflet de cette géographie prioritaire :
 
@@ -9009,7 +8762,6 @@ S’y ajoutent les crédits du niveau central répertoriés dans l'action 03, qu
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -9032,7 +8784,6 @@ Déclarée « Grande cause du quinquennat » du président de la République, 
 Ces crédits correspondent à l'ensemble des interventions, hors dispositif  "adulte-relais", au bénéfice direct des habitants des quartiers. Les financements correspondent principalement aux quatre piliers des contrats de ville.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 263 -->
 
 ### 1. Pilier Cohésion sociale : 211,9 M€ (72%)
 
@@ -9065,7 +8816,6 @@ Instauré par la loi de programmation du 18 janvier 2005 pour la cohésion socia
 Ce programme favorise un partenariat étroit entres les acteurs locaux (collectivités territoriales, association, centres de santé, centres médico-psychologiques, etc.) et le ministère de l’Éducation nationale, dans le cadre d’une approche plus territorialisée. Là où il existe, il doit constituer un axe fort des nouveaux contrats de ville.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Sur l’année 2018-2019 le programme de réussite éducative représente :
 
@@ -9104,7 +8854,6 @@ En septembre 2016, un dispositif complémentaire, le Parcours d’excellence, a 
 Pour l’année scolaire et universitaire 2019-2020, 380 cordées sont identifiées comme actives par le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation, dont 296 parcours et cordées financés par le programme 147. Avec la mise en place des parcours d’excellence, la priorité est donnée, conformément à l’instruction n° 2016-124 du 5 août 2016, aux collégiens de la classe de troisième scolarisés dans des établissements en réseau d’éducation prioritaire (REP+ en particulier, et REP), et au continuum entre le Bac -3 et le Bac +3. Il s’agit également de développer davantage ces dispositifs dans les lycées professionnels et techniques.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 265 -->
 
 - Les classes préparatoires intégrées
 
@@ -9145,7 +8894,6 @@ Ces crédits contribuent au financement du volet santé du pilier « cohésion s
 Le volet santé des contrats de ville permet, sur la base de diagnostics locaux partagés pilotés par les Agences régionales de santé (ARS), la mise en œuvre d’un véritable programme de prévention de santé publique et de développement de l’accès aux soins pour les habitants des QPV.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 a. Ingénierie des ateliers santé ville (ASV)
 
@@ -9182,7 +8930,6 @@ Les axes prioritaires du ministre chargé de la cohésion des territoires en mat
 - le développement et la pérennisation d’une offre culturelle diversifiée ouverte aux populations qui en sont éloignées, intégrant notamment des projets d’établissements patrimoniaux ou d’équipements culturels subventionnés pour l’accueil de ces populations. Parmi ces projets, sont emblématiques l’opération « C’est mon patrimoine », se déroulant autour de 156 projets, représentant près de 400 sites patrimoniaux à l’échelle nationale au profit de 50 000 jeunes, ainsi que le dispositif DEMOS qui, avec le développement de 32 orchestres, a permis à 4 800 jeunes de s’initier dont 3 000 jeunes issus des quartiers prioritaires, à la pratique d’instruments de musique pendant 150 heures, avec un objectif de mixité culturelle et générationnelle.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 267 -->
 
 Par ailleurs, la politique de la ville est concernée par les questions d’identité et de mémoire qui peuvent aider à la construction d’une histoire partagée, notamment pour les jeunes générations. En effet, l’histoire et la mémoire des territoires de la politique de la ville et de leur population peuvent contribuer au vivre ensemble et à l’éducation à la citoyenneté, dès lors qu’elles sont transmises aux jeunes générations et s’enracinent progressivement dans le récit national.
 
@@ -9205,7 +8952,6 @@ Les financements concernent les domaines suivants :
 À titre d’exemple, les fonds de participation des habitants (FPH) permettent de soutenir des actions à faible coût financier, menées au niveau local par des associations ou des collectivités locales, afin de réaliser des projets portés par les habitants. En 2019, 214 projets ont été engagés et soutenus dans 48 départements pour un total de 1,4 M€. Cette enveloppe doit aussi permettre de participer au financement de l’animation des conseils citoyens qui sont un axe essentiel des nouveaux contrats de villes, prescrit pour la première fois par la loi du 21 février 2014 de programmation pour la ville et la cohésion urbaine. Ces conseils citoyens, respectant des règles de parité femmes-hommes, ont pour mission de favoriser l’expression de la parole des habitants des quartiers, notamment ceux qui sont éloignés des processus traditionnels de participation, ainsi que la prise en compte de leur expertise d’usage dans le cadre de la politique de la ville. Ils ont vocation à participer pleinement à la co-construction des contrats de ville en étant partie prenante de la démarche contractuelle. Afin de permettre à ces habitants de mener à bien ces missions, un plan de formation a spécifiquement été mis en place pour les aider à mieux appréhender les projets de renouvellement urbains qui vont se développer dans leur quartier.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Enfin, cette thématique intègre le programme « Ville Vie Vacances » (VVV) au titre duquel sont développées des actions destinées prioritairement aux jeunes sans activité âgés de 11 à 18 ans, vivant dans les quartiers sensibles, permettant à ceux-ci de bénéficier d’un accès à des activités culturelles, sportives et de loisirs mais aussi d’une prise en charge éducative adaptée à leur situation, durant leur temps de vacances. Ce dispositif mobilise les services déconcentrés des ministères chargés de la justice, de la culture, des affaires étrangères et européennes, de l’intérieur, de la santé et des sports.
 
@@ -9226,7 +8972,6 @@ Une convention d’objectifs, signée entre les ministères chargés de la Ville
 Les crédits du volet « emploi et développement économique » des contrats de ville permettent d’accompagner des actions portées notamment par les communes et les associations. Ces actions doivent contribuer à l’atteinte de l’objectif d’une réduction de l’écart des taux de chômage respectivement observés dans les QPV et dans les agglomérations de référence sur la durée du quinquennat. Ces crédits spécifiques mobilisés par la politique de la ville jouent un rôle de levier sur les financements de droit commun.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 269 -->
 
 Concernant l'emploi, ces financements complémentaires aux dispositifs de droit commun sont amplifiés et prioritairement ciblés sur :
 
@@ -9247,7 +8992,6 @@ Concernant l'emploi, ces financements complémentaires aux dispositifs de droit 
 - le soutien au parrainage (5,6 M€) dont plus de 2 M€ strictement dédiés au parrainage vers et dans l’emploi, le reste des actions consistant en des préparations aux entretiens, du coaching, et de l’accompagnement individuel intensif) : il s’agit de faciliter l’accès et le maintien dans l’emploi de demandeurs d’emploi rencontrant des difficultés d’insertion professionnelle, au travers d’un accompagnement individuel et dans la durée, réalisé de façon bénévole par des professionnels en postes ou retraités de différents secteurs d’activités (chefs d’entreprise, artisans, professions libérales, agents de la fonction publique, etc.). Actuellement, cette mesure est principalement financée par l’État (programmes 102 et 147), qui soutient les opérateurs en charge du parrainage à hauteur de 305 € maximum par filleul. En 2018, plus de 7 900 bénéficiaires résidant en QPV ont bénéficié du parrainage, soit 27 % des 29 911 bénéficiaires sur l’ensemble de la France. Ce dispositif atteint des taux de sorties positives vers l’emploi pouvant s’élever à 70 % pour certains publics. Fort de ce constat, le gouvernement a lancé un plan de développement du parrainage des habitants des quartiers prioritaires, avec l’objectif d’en doubler le nombre de bénéficiaires. Les jeunes diplômés (Bac+3 et au-delà) des quartiers prioritaires sont particulièrement concernés par ce dispositif.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Dans le champ du développement économique (5,9 M€), les actions du ministère de la Cohésion des territoires et des relations avec les collectivités territoriales ont été poursuivies dans les domaines suivants :
 
@@ -9272,7 +9016,6 @@ Pour l’année 2020, les crédits du Plan d’Investissement dans les Compéten
 Les dispositifs mis en œuvre au titre de ce pilier des contrats de ville ont pour vocation de restaurer la qualité de vie dans les QPV. Les actions développées dans ce cadre impliquent un partenariat renforcé entre l’État, les communes, les structures intercommunales, les partenaires sociaux et les bailleurs HLM.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 271 -->
 
 ### 3.2 Le volet « Tranquillité et sûreté publique » (0,4 M€)
 
@@ -9307,7 +9050,6 @@ En 2019, 1 000 postes d’adultes-relais ont été déployés, autour de quatre 
 La subvention a été supérieure de 7,9M€ pour assurer cette montée en puissance au regard de la subvention versée en 2018.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -9347,7 +9089,6 @@ En 2019, la contribution du ministère de la Cohésion des territoires et des Re
 Une présentation détaillée de cet opérateur peut être consultée dans le projet annuel de performances du programme 102 « Aide et retour à l’emploi » de la mission « Travail et emploi », auquel il est rattaché à titre principal. Par ailleurs, l'ouverture d'un vingtième centre est prévue à Alès-La Grande combe (Gard) en juin 2021. Par ailleurs, dans le cadre du PIC, il est prévu la restructuration du centre de Lanrodec, le déménagement du centre de Combrée (Maine et Loire), ainsi que l'ouverture d'un nouveau centre en Seine-Saint-Denis. L'ouverture de ces trois centres est prévue à l'horizon 2022-2023.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 273 -->
 
 ### DEPENSES D'INTERVENTION
 
@@ -9379,7 +9120,6 @@ L’action 3 regroupe certains crédits de fonctionnement spécifiques à la pol
 L’action « stratégie, ressources et évaluation » sert de cadre à l’ensemble des fonctions d’animation de la politique de la ville. Cette action était mise en œuvre, au niveau central, par le Commissariat général à l’égalité des territoires et plus particulièrement la direction de la ville et de la cohésion urbaine (DVCU) et, au niveau local, par les préfets, en partenariat avec les collectivités locales et le tissu associatif.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p274-t145 pages=274 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9417,7 +9157,6 @@ Les dépenses de fonctionnement ont été consommés à hauteur de 5,06 M€ en 
 - enfin, le lancement de la start-up d’État stage de 3 e en partenariat avec la direction interministérielle du numérique et du système d'information et de communication de l'État (DINSIC) est financé sur cette ligne pour en 2019, en AE 687 K € et en CP 488K€.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 275 -->
 
 ### DEPENSES D'INVESTISSEMENT
 
@@ -9447,7 +9186,6 @@ Concernant le titre 6, Transferts aux autres collectivités, le CGET, devenu ANC
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p276-t145 pages=276 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9465,7 +9203,6 @@ La participation de l’État dans le financement du nouveau programme de renouv
 En LFI 2019, 185 M€ en AE ont été votés, correspondant à la contribution de l'État au financement du NPNRU. Seuls les crédits correspondants aux CP programmés ont été consommés, soit 24,25 M€. Ce montant correspond aux besoins réévalués par l'ANRU et ajustés à son rythme de réalisation. Cela s'inscrit dans la volonté de stabilisation de la contribution de l'État au financement de l'ANRU au niveau inscrit en LFI 2019, soit 25 M€ par an sur la période 2020 - 2022.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 277 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -9575,7 +9312,6 @@ En LFI 2019, 185 M€ en AE ont été votés, correspondant à la contribution d
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 279 -->
 
 Le programme 147 subventionne les opérateurs listés ci-dessus pour des prestations données, par le biais de transferts budgétaires permettant le financement d'actions précises et définies. A ce titre, aucune prévision ne peut être ainsi réalisée en loi de finances puisque ces transferts sont dépendants des programmations réalisées en cours d'année. Ces dépenses ont pour caractéristique d'être ponctuelles et de financer une action précise.
 
@@ -9596,7 +9332,6 @@ L'Agence nationale pour la rénovation urbaine (ANRU) est un établissement publ
 Elle apporte ainsi son soutien aux collectivités locales, aux établissements publics et organismes privés ou publics conduisant des opérations de restructuration urbaine, répondant aux objectifs de mixité sociale et de développement durable, tant en matière de construction ou réhabilitation de logements sociaux que d’aménagement des quartiers prioritaires de la politique de la ville.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Le programme national de rénovation urbaine (PNRU)
 
@@ -9641,7 +9376,6 @@ En cumul à fin 2019, les données du NPNRU (protocoles + conventions) sont les 
 - 140 M€ de concours financiers payés, soit 131 M€ de subventions payées et 9 M€ de prêts décaissés.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 281 -->
 
 ### Le programme national de requalification des quartiers anciens dégradés (PNRQAD)
 

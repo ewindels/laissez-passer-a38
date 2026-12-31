@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Action extérieure de l’État
 
@@ -104,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -143,7 +140,6 @@ Ces moyens sont pour l’essentiel consacrés :
 - au fonctionnement de l’administration centrale du ministère, ainsi qu’à la coopération de sécurité et de défense et au Centre de crise (CDC). Piloté par le directeur des Français à l’étranger et de l’administration consulaire (DFAE), le programme 151 est chargé d’animer un réseau de 230 consulats généraux, consulats et sections consulaires d’ambassade dans le monde.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Action extérieure de l’État 9 -->
 
 Il est essentiellement un programme de services publics, tourné vers les quelque 2 millions de Français résidant à l’étranger (dont 1,6 million d’inscrits au registre mondial des Français établis hors de France), vers les Français qui se déplacent à l’étranger et enfin vers les étrangers qui doivent solliciter auprès d’un poste diplomatique ou consulaire la délivrance d’un visa.
 
@@ -168,7 +164,6 @@ Dans ce cadre, le ministère :
 - la promotion et la préservation des biens publics mondiaux. Les actions financées par ce programme s’appuient sur des cofinancements et des structures relais. L’enseignement français à l’étranger animé par l’Agence pour l’enseignement français à l’étranger (AEFE) constitue un atout majeur de la politique d’influence française à l’étranger. En offrant un réseau de qualité aux communautés étrangères expatriées et locales dans pratiquement tous les pays, l’enseignement français à l’étranger fidélise les élites de demain pour qui la mondialisation et la diversité culturelle se vivent au quotidien. La politique d’allocation de bourses, qui est également un des vecteurs essentiels de l’attractivité et du rayonnement de la France à l’étranger, est mise en œuvre par Campus France. La politique culturelle s’appuie sur l’Institut français dont les missions recouvrent la création artistique et des industries culturelles françaises, le développement des échanges artistiques, le soutien aux expressions artistiques du Sud, la promotion des savoirs, du débat d’idées et de la langue française, l’information du réseau sur l’offre culturelle française et la formation des personnels du réseau. Afin d’accompagner ces évolutions, le réseau culturel est doté des moyens et des structures lui permettant de mettre en œuvre les priorités sectorielles et géographiques de la France.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ### ÉVOLUTION DES CRÉDITS POUR 2014
 
@@ -210,7 +205,6 @@ Les dépenses de soutien pilotables, indépendantes des variations du taux de ch
 ### L’action 1 voit ses crédits augmenter de 10 % du fait de la mise en place d’une enveloppe de 2 M€ pour l’organisation des élections européennes et de l’augmentation de l’enveloppe « élections AFE » qui passe de 2,18 M€ en 2013 à
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Action extérieure de l’État 11 -->
 
 4 M€ en 2014 (cette dernière évolution correspond au report en 2014 des élections prévues en 2013 ainsi qu’à la modification du format de ces élections suite à la réforme de l’AFE). Les autres lignes de dépenses sont globalement stabilisées au même niveau qu’en 2013, à l’exception du pôle télé administration et accueil dont les crédits baissent de 12 % (-160 000 €) et de la ligne « Maison des Français de l’étranger » qui voit ses crédits augmenter de 34 % (+51 000 €).
 
@@ -243,7 +237,6 @@ L’évolution de la cartographie s’accompagne également d’un renforcement 
 La transition numérique constitue un levier fondamental de la réussite des réformes qui sont engagées dans le cadre du programme ministériel de modernisation et de simplification. Le développement de nouveaux outils de communication (en particulier la mise en place du portail interministériel de correspondance diplomatique
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 « Diplomatie » en 2014), de mobilité, d’accès aux ressources dématérialisées, tant à destination des usagers que agents, constituent des facteurs-clefs d’efficience administrative, d’influence politique et d’appui à l’attractivité du territoire.
 
@@ -260,7 +253,6 @@ Dans le cadre de l’objectif de renforcer l’influence de la France en Europe 
 Pour le ministère des Affaires étrangères, la délivrance de titres d’identité et de voyage, ainsi que l’établissement d’actes d’état civil, constituent l’une des bases du service rendu au public formé par nos compatriotes expatriés. En 2012, la DFAE a initié des projets visant à alléger les démarches administratives avec le lancement du programme d’amélioration et de modernisation de l’administration consulaire (PAMAC). Elle a en outre doté de nombreux postes consulaires de stations mobiles (Itinéra) permettant de fournir un service de proximité qui faisait défaut auparavant. Cette même exigence est à l’œuvre pour l’instruction des demandes de visas, secteur particulièrement exposé avec plus de deux millions six cent mille demandes adressées aux postes consulaires en 2012.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Action extérieure de l’État 13 -->
 
 ### OBJECTIF : Construire l’Europe
 
@@ -297,7 +289,6 @@ Pour le ministère des Affaires étrangères, la délivrance de titres d’ident
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -327,7 +318,6 @@ Pour le ministère des Affaires étrangères, la délivrance de titres d’ident
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Action extérieure de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -361,7 +351,6 @@ Pour le ministère des Affaires étrangères, la délivrance de titres d’ident
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 105 -->
 
 # Action de la France en Europe et dans le monde
 
@@ -380,7 +369,6 @@ Pour le ministère des Affaires étrangères, la délivrance de titres d’ident
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -409,7 +397,6 @@ Le programme 105 rassemble l’ensemble des moyens dévolus au MAE pour conduire
 Quatre objectifs sont assignés au programme 105 : « Construire l’Europe », « Renforcer la sécurité internationale et la sécurité des Français », « Promouvoir le multilatéralisme » et « Assurer un service diplomatique efficient et de qualité».
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 105 Action de la France en Europe et dans le monde 19 -->
 
 Les indicateurs de performance associés à ces objectifs sont autant de repères quantitatifs pour mesurer l’efficacité de l’action de la France sur la scène internationale. Ils sont complétés par des axes qualitatifs pour tenir compte de la spécificité de l’action diplomatique. Ces indicateurs trouvent leurs racines dans l’action opérationnelle des services, puisqu’ils en reflètent l’activité, celle des directions d’administration centrale comme celle des postes dont l'action sur le terrain nourrit quotidiennement les analyses du ministère.
 
@@ -443,7 +430,6 @@ Enfin, le programme comprend depuis 2009 les crédits de sécurité des communau
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -460,7 +446,6 @@ Perspectives : L’année 2014 sera marquée par d’importants renouvellements 
 Par ailleurs, un accent sera mis également sur l’approfondissement de l’Union économique et monétaire (UEM), sur la base des travaux confiés à M. Van Rompuy et des orientations arrêtées par le Conseil européen, en particulier sur l’union bancaire et les quatre autres sujets identifiés en décembre 2012 (coordination des réformes nationales ; dimension sociale de l'UEM ; faisabilité et modalités de contrats de compétitivité et de croissance ; mécanismes de solidarité). Dans ces réflexions, la France entend promouvoir le principe d’une intégration solidaire, selon lequel à chaque étape de l’intégration doit correspondre un instrument de solidarité.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 21 -->
 
 ### - Élargissement
 
@@ -489,7 +474,6 @@ Finalité : poursuivre l’approfondissement du marché intérieur dans toutes s
 Perspectives : poursuite des travaux sur les propositions contenues dans l’Acte pour le marché unique I (2011) et II (2012). Dans ce cadre, la France entend promouvoir un développement du marché intérieur équilibré dans ses différentes dimensions, économique, sociale et environnementale. Une attention particulière doit être également portée à la fiscalité, qui a connu des développements dans la période récente, ainsi qu’à la dimension extérieure du marché intérieur (défense du principe de réciprocité dans les relations avec les pays tiers, notamment dans le domaine des marchés publics).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### 1.4. « Stratégie EUROPE 2020 »
 
@@ -520,7 +504,6 @@ Finalité : mettre en place une relation équilibrée et forte, dans un esprit d
 - renforcer la cohérence, l’efficacité et la visibilité de la PSDC, y compris sur les plans opérationnel, capacitaires et industriels, en utilisant notamment comme levier le Conseil européen de décembre 2013 consacré aux questions de défense et de sécurité, le rôle de la France étant décisif dans la construction de l’Europe de la Défense ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 23 -->
 
 - contribuer à la sécurité internationale, en particulier à travers l’action des opérations militaires et des missions civiles de la PSDC et la lutte contre le terrorisme, les armes de destruction massive (ADM) et les armes légères et de petit calibre (ALPC). Perspectives :
 
@@ -564,7 +547,6 @@ Sous-indicateur 2 – usage du français à l’Union européenne : nombre de do
 L’indicateur a pour finalité de refléter la présence de la France au sein des institutions européennes tant du point de vue humain (sous-indicateur 1) que du point de vue de la langue (sous-indicateur 2). Sa lecture doit être rattachée au contexte général de l'évolution des institutions européennes. La France en est l'un des principaux membres fondateurs, mais il faut intégrer l'impact politique et culturel des récents élargissements dans l’évolution des cibles fixées.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Sous-Indicateur 1 - « Encadrement UE » Objectif : Compenser l’érosion mécanique de la présence française par une attention accrue à la qualité des postes sur lesquels la France souhaite disposer d’un relais. Perspectives : Du fait de la pyramide des âges des fonctionnaires européens de nationalité française et du déficit de ressortissants des nouveaux États membres, qui doit être résorbé dans les prochaines années (promotions chez les hauts gradés, concours réservés), la proportion de Français pourrait stagner dans les années à venir. Elle était légèrement remontée ces dernières années en raison de la bonne performance de nos compatriotes en termes de placement notamment dans les cabinets de commissaires. Sous-indicateur 2 - « Usage du français à l’Union européenne » Objectif : Promouvoir l’utilisation du français dans l’Union élargie. Perspectives : La place du français dans les institutions européenne a directement souffert des élargissements successifs de l’Union qui ont fait passer le nombre de langues officielles de 11 à 24 depuis 2004. Le niveau de formation linguistique des négociateurs et fonctionnaires européens des nouveaux Etats a de fait favorisé le recours systématique à l’anglais comme langue de travail en même temps qu’il a réduit la prévalence du français. L’introduction de l’obligation faite aux fonctionnaires européens de maitriser une troisième langue devrait naturellement conduire à l’augmentation du nombre de locuteurs français dans la mesure où  il s’agit encore de la deuxième langue de rédaction et de négociation la plus utilisée. Par voie de conséquence, il devrait, en toute logique, en résulter un nombre plus important de documents rédigés en français lorsque cette mesure aura atteint son plein effet. Enfin, il convient de rappeler que les efforts des autorités françaises pour maintenir une offre de formation à destination des fonctionnaires et diplomates en poste à Bruxelles, qui sont réalisés depuis déjà plusieurs années, devraient contribuer à stabiliser la prévalence de la langue française. OBJECTIF n° 2 : Renforcer la sécurité internationale et la sécurité des Français
 
@@ -579,7 +561,6 @@ Mention spéciale doit être faite de la participation française aux opération
 Finalité : accompagner la stabilisation du Mali et le relèvement de l’État malien en contribuant, au côté des autres partenaires du Mali et de la mission des Nations unies pour la stabilisation au Mali, la MINUSMA, à la reprise économique, à la stabilisation de la situation sécuritaire et à une réconciliation durable dans un contexte institutionnel renouvelé. Le suivi de la conférence des bailleurs de Bruxelles et des questions de transparence et de redevabilité de l’aide devront faire l’objet d’une attention particulière dans le contexte d’une aide bilatérale conséquente sur les deux prochaines années. Notre coopération avec le Niger et la Mauritanie sera poursuivie, en même temps qu’une stratégie Sahel, incluant les questions de sécurité et de développement dans un contexte géographique élargi, sera développée et mise en œuvre. Perspectives : après l’intervention française, aux côtés des troupes africaines de la mission internationale de soutien au Mali, la MISMA, et des forces armées maliennes, la capacité de nuisance des groupes terroristes a été considérablement réduite et l’intégrité du territoire malien a été rétablie. Notre appui aux forces maliennes à titre bilatéral et dans le cadre de l’Union européenne, ainsi que la transformation de la MISMA en une opération de maintien de la paix de l’ONU (la MINUSMA), doit permettre de maintenir ces acquis. Les élections de cette année doivent permettre le retour à un fonctionnement démocratique des institutions. Mais la reconstruction d’un État malien stable et capable d’assumer la sécurité du territoire prendra plusieurs années et devra être accompagnée par la France et ses partenaires de la Communauté internationale. Le dialogue nord/sud devra débuter après les élections et se poursuivre au-delà. À plus long terme, les difficultés du Mali concernent l’ensemble de la région sahélienne. La coordination de l’action de la communauté internationale sera essentielle pour répondre aux défis humanitaires, sécuritaires et de développement dans le cadre d’une stratégie intégrée.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 25 -->
 
 ### Grands lacs
 
@@ -590,7 +571,6 @@ Finalité : consolider le processus de paix initié par l’accord-cadre d’Add
 Finalité : favoriser la stabilité régionale, et en particulier celle de la Somalie, dans une région fragile où est stationnée la première base militaire française à l’étranger (Djibouti, 1 900  hommes) et où nos intérêts sont croissants ; veiller à la diminution du risque terroriste dans la région et des actes de piraterie au large des côtes somaliennes ; favoriser le développement économique de la région et sa reconstruction et protéger nos intérêts économiques (présence accrue de nos entreprises et hausse de nos échanges). Perspectives : Somalie : appuyer la lutte contre les réseaux terroristes ; pérenniser le soutien à la mission de l’Union africaine en Somalie (AMISOM); apporter un soutien au renforcement capacitaire de la Somalie dans les domaines de la sécurité et de l’État ; poursuivre notre contribution dans les missions de PSDC (Atalante (lutte contre la piraterie), EUCAP (renforcement des capacités maritimes régionales) et EUTM (formation militaire)) ; travailler à la reconstruction et au développement économique de la Somalie ; soutenir les travaux menant à la conclusion du New Deal avec les Somaliens (Bruxelles, 16 septembre 2013) ; mettre en œuvre une réponse de long terme permettant le renforcement de la résilience des populations vulnérables de la région. Djibouti : favoriser la normalisation des rapports entre le gouvernement et l’opposition ; suivre la situation des droits de l’homme. Tensions entre l’Érythrée et Djibouti : favoriser la normalisation des relations entre les deux pays ; appuyer la médiation en cours du Qatar. Tensions entre l’Éthiopie et l’Érythrée : favoriser la normalisation des relations entre les deux pays dans le cadre des accords d’Alger.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Kenya : Poursuivre notre coopération bilatérale, à travers la mise en œuvre de la déclaration de partenariat renforcé, et notre dialogue sur les grands dossiers régionaux ; encourager les acteurs kenyans à continuer de coopérer avec la Cour pénale internationale (CPI).
 
@@ -617,7 +597,6 @@ Finalité : favoriser le retour de la paix au Darfour et la stabilité régional
 Finalité : contribuer à une sortie pacifique et consensuelle de la crise politique à Madagascar où résident près de 25 000 de nos compatriotes ; soutenir les acteurs politiques malgaches réellement désireux de s'engager dans un tel processus devant aboutir, dans les meilleurs délais possibles, à des élections crédibles et à l'émergence d'une nouvelle légitimité politique incontestable ; contribuer à la stabilisation d'une Armée malgache fortement perturbée par la crise ; contribuer aux efforts internationaux pour une médiation pragmatique, s'efforçant de concilier respect des principes et prise en compte des réalités politiques malgaches, dans un contexte économico-social de plus en plus dégradé. Perspectives : continuer d'utiliser notre influence pour plaider en faveur du schéma de sortie de crise porté par la médiation de la SADC (Southern African Development Community) et l’Union africaine et soutenu par la Communauté internationale ; plaider également pour un soutien international significatif, autour du Programme des Nations Unies pour le Développement (PNUD), de l’Union européenne, de l'Organisation Internationale de la Francophonie (OIF), et de la Commission de l’Océan Indien (COI), à un processus électoral crédible, validé par la SADC et l'Union africaine; plaider pour un retour, le moment venu, des aides au développement des partenaires "traditionnels" de Madagascar, afin de contribuer au dressement d'un pays au potentiel certain et de résorber les pratiques de gouvernance non conformes à nos valeurs et à nos intérêts ; plaider le moment venu pour la normalisation des relations extérieures de Madagascar et la reprise de son rôle au sein de la Commission de l’océan Indien ; en attendant, mobiliser les fonds auprès de l’Organisation des Nations unies pour l’alimentation et l’agriculture afin de lutter contre l’invasion acridienne qui menace la sécurité alimentaire du pays.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 27 -->
 
 ### Comores
 
@@ -628,7 +607,6 @@ Finalité : en notre qualité de principal partenaire historique et voisin géog
 Finalité : Après le séisme du 10 janvier 2010, la France a fait preuve d’une grande  réactivité pour répondre à l’urgence humanitaire. Elle a mis en œuvre un programme d’appui ambitieux (pour un total de 326 M€ depuis 2010) qui a été très largement exécuté. Son action a pour objectif de contribuer à créer progressivement les conditions institutionnelles, économiques et sociales d’un développement durable et équitable. Perspectives : Dans le cadre de la reconstruction, la France va poursuivre son appui au rétablissement des capacités de l’État, ses opérations au bénéfice des populations dans les secteurs de la santé, de l’éducation et de l’habitat. L’action de notre pays est mise en œuvre en concertation avec les autorités haïtiennes, en étroite coordination avec nos principaux partenaires internationaux et s’inscrit également dans un cadre européen, grâce à une programmation conjointe. La France, ainsi que les principaux bailleurs, est particulièrement attentive à la transparence dans l’utilisation de son aide. Le rétablissement des capacités de l’État  doit contribuer également à lutter contre le trafic de drogue et l’immigration illégale vers nos DFA. Notre action vise aussi à créer les conditions du développement économique d’Haïti en encourageant les réformes et les bonnes pratiques de nature à attirer les investissements internationaux. La France participe activement à la définition d’une stratégie de transition pour la Mission des Nations unies pour la stabilisation d’Haïti (MINUSTAH) et à la création d’une police nationale en mesure d’assurer la sécurité dans le pays.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### 1.3. Zone Asie et Océanie Afghanistan
 
@@ -667,7 +645,6 @@ Finalité : favoriser, par médiation entre l’Arménie et l’Azerbaïdjan, un
 Finalité : assurer le caractère non-proliférant du programme nucléaire iranien, promouvoir le respect des droits de l'homme en Iran, favoriser une attitude responsable de l'Iran sur la scène régionale.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 29 -->
 
 Perspectives: poursuivre les négociations entre les E3+3 (France, Allemagne, Royaume-Uni, Etats-Unis, Chine et Russie) et la nouvelle administration iranienne afin de promouvoir une solution politique à la crise nucléaire iranienne. Faire entendre la voix de la France sur le terrain des droits de l'Homme en Iran. Poursuivre les consultations avec les autorités iraniennes sur les sujets bilatéraux et régionaux.
 
@@ -688,7 +665,6 @@ Finalité : contribuer à la relance d’un processus politique visant à la con
 Finalité : contribuer à la stabilisation de la Libye et à la lutte contre la porosité de ses frontières, promouvoir un dialogue national inclusif et la poursuite de la transition démocratique. Perspectives : mobiliser la communauté internationale en favorisant l’organisation d’exercices réguliers de suivi de la conférence ministérielle internationale de soutien à la Libye organisée à Paris le 12 février 2013, continuer à proposer aux autorités libyennes des actions de coopération pour la formation de leurs forces de sécurité, travailler avec les pays voisins de la Libye pour favoriser les opérations communes de surveillance des frontières.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### AXE 2 : LES QUESTIONS STRATÉGIQUES ET DE SÉCURITÉ
 
@@ -727,7 +703,6 @@ Nord, Syrie) notamment par la stratégie de la double approche (sanctions, incit
 - renforcer les moyens nationaux, européens et internationaux de lutte contre la prolifération des armes biologiques et chimiques en mettant en place et en développant des procédures de nature coopérative et coercitive (contrôle, vigilance, sensibilisation, consultations) ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 31 -->
 
 - participer au renforcement, à l'universalisation et à la mise en œuvre des conventions (Convention sur l’Interdiction des Armes Chimiques, Convention sur l’Interdiction des Armes Biologiques) et du protocole de Genève de 1925, participer à la mise en œuvre des actions communes adoptées dans le cadre de l'UE. Perspectives : a. Dans le domaine nucléaire : Trois enjeux se poseront plus particulièrement en 2014 dans le domaine nucléaire :
 
@@ -758,7 +733,6 @@ Finalité : consolider l’intégration de la dimension « sécurité intérieur
 - la coordination des différentes dimensions de la lutte contre le terrorisme, les trafics de stupéfiants et la criminalité transnationale organisée (amélioration de l’évaluation de la menace, mise en œuvre des outils internationaux, assistance technique, prise en compte des problématiques relatives aux flux financiers illicites…) dans les dialogues stratégiques bilatéraux que nous avons avec certains partenaires et dans les différentes enceintes pertinentes ; Dans ces différents domaines, l’Afrique de l’Ouest et particulièrement le Sahel, la Corne de l’Afrique (autour de la Somalie et du Yémen), l’Asie centrale et la zone Afghanistan-Pakistan feront l’objet d’une attention particulièrement soutenue.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### 2.4. Maîtrise des armements et lutte contre la dissémination des armes classiques et illicites
 
@@ -789,7 +763,6 @@ Finalités : En partenariat avec les États étrangers, mettre en œuvre la coop
 - la prévention-stabilisation et la sortie de crise, - la maîtrise des risques et des menaces,
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 33 -->
 
 - l’influence et l’accompagnement aux exportations de matériel.
 
@@ -831,7 +804,6 @@ Source des données : DCSD (Direction de la Coopération de sécurité et de Dé
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -878,7 +850,6 @@ Objectif et perspectives : L’objectif et pourcentage de 80 % n’est pas susce
 Objectif et perspectives : Le nombre toujours élevé de consultations doit inciter le centre de crise (CDC) à consolider son effort de mise à jour rapide et permanente, dans le cadre de la démarche qualité entreprise. La certification ISO 9001 décernée en juillet 2011, portant sur le processus de mise à jour des conseils aux voyageurs, a été renouvelée par l’AFNOR en juillet 2012. Sous-indicateur 3 - «Proportion de postes diplomatiques et consulaires dotés d’un plan de sécurité actualisé».
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 35 -->
 
 Objectif et perspectives : Tous les plans de sécurité des postes diplomatiques et consulaires (220 au total) sont actualisés en permanence, depuis la mise à jour des plans de sécurité effectuée en 2012 et 2013 sur le logiciel Phèdre III version 3 (PIIIV3). OBJECTIF n° 3 : Promouvoir le multilatéralisme
 
@@ -903,7 +874,6 @@ Perspectives : concertation à Vienne avec nos principaux partenaires, notamment
 Finalité : poursuite de nos efforts, dans l’ensemble des enceintes des Nations unies (Conseil de sécurité, Assemblée générale, commissions techniques, groupes de travail thématiques de l’Office des Nations unies contre la drogue et le crime (ONUDC) pour mettre l’accent sur la menace sérieuse et croissante que constituent le trafic de drogues et la criminalité transnationale organisée, menace connexe pour la paix et la sécurité internationales. Renforcement des dispositifs de coopération (internationale, régionale, bilatérale) et de l’assistance technique (notamment par le canal de l’ONUDC).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Perspectives : Rehausser sur l’agenda politique dans les enceintes internationales la question de la lutte contre la drogue. En vue de l’initiative internationale dans ce domaine souhaitée par le Président de la République en juin 2014, la France présentera une résolution lors de sa présidence du CSNU en décembre 2013. Par ailleurs, elle sera particulièrement active lors de la prochaine Commission des Stupéfiants en mars 2014, qui marquera le début de la révision de la stratégie globale des Nations Unies. 1.4 Lutte contre le trafic des biens culturels
 
@@ -930,7 +900,6 @@ Finalité : soutenir l’action de coordination d’ONU Femmes ; soutenir les di
 Perspectives : assurer la mise en œuvre de l’accord de coopération France-ONU Femmes signé en mai 2012 ; soutenir l’action de Mme Zainab Hawa Bangura, représentante spéciale du Secrétaire général des Nations unies, chargée des violences sexuelles dans les conflits armés ; coordonner le comité de pilotage pour la mise en œuvre des résolutions «Femmes, paix et sécurité ».
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 37 -->
 
 AXE 2 : LES PRINCIPALES RÉFORMES APPORTÉES AU FONCTIONNEMENT ET A L’ARCHITECTURE DES ORGANISATIONS INTERNATIONALES
 
@@ -951,7 +920,6 @@ Perspectives : Cette approche, responsable et cohérente, permet de rendre le sy
 Les négociations en cours dans la sphère économique, sociale et environnementale des Nations unies (objectifs du développement durable, programme de développement pour l’après-2015, changement climatique, réforme de la gouvernance) peuvent constituer un programme structurant et de refondation du système pour la période qui suivra l’échéance de 2015. La réforme du système des Nations Unies doit s’accompagner d’une clarification et d’une rationalisation de ses objectifs, de manière à ce que les contributions des Etats membres (volontaires et obligatoires) soit ciblées et optimisées pour permettre d’assurer, malgré les contraintes budgétaires, la pérennité du financement des activités opérationnelles de développement, qui constituent l’essentiel de l’activité du système en volume financier
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 3.1 : Optimiser l’effort français en faveur du maintien de la paix
 
@@ -1003,7 +971,6 @@ Sous-indicateur 2 : Pourcentage d’élections remportées par la France ou des 
 Sous-indicateur « Taux de résolutions adoptées au Conseil de sécurité de l’ONU à l’initiative de la France » Objectif : L’objectif reste que la France soit en mesure d'être à l'origine ou co-rédacteur d'un nombre significatif de résolutions.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 39 -->
 
 Perspectives : Les résolutions adoptées sont entièrement dépendantes de l'actualité internationale et des crises qui affectent la paix et la sécurité internationales. La cible de 17 %, envisagée en 2014, retranscrit l’influence de la France au sein du Conseil de sécurité de l'ONU. Ce taux significatif confirme l'implication de la France à des degrés divers dans le nombre total des résolutions adoptées. A cet égard, la France s’efforcera de parvenir à un taux comparable pour les années suivantes.
 
@@ -1032,7 +999,6 @@ Source des données : DRH
 Mode de calcul : Le taux inscrit est celui qui a été déclaré au FIPH-FP (Fonds pour l’Insertion des Personnes Handicapées de la Fonction Publique). Pour le calcul du taux d’emploi direct, l’effectif total pris en compte est constitué de l’ensemble des agents rémunérés au 1er janvier de l’année écoulée. Sont exclus de l’assiette, les assistants techniques, les volontaires internationaux, les vacataires, les policiers et les militaires hors-budget et les recrutés locaux (accord de 2007MAEE/PIPH-FP. L’effectif des bénéficiaires de l’obligation d’emploi est constitué de l’ensemble des personnes mentionnées par les articles L.5212-2 et L5112-13 du code du travail rémunérées au 1er janvier de l’année écoulée.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1078,7 +1044,6 @@ La moindre performance en prévision 2014 du ratio d’efficience des ressources
 Le numérateur de ce ratio a été fiabilisé dans le PAP 2013 conformément à la circulaire du 30 mars 2012 relative à la préparation des PAP 2013  volet performance. Un investissement en tablettes est prévu jusqu’en 2015, sachant que l’effort principal sera porté en 2014 avec l’avènement du système unifié de communication interministériel Diplomatie, techniquement conçu pour être accessible en toute sécurité par tous les postes de travail  ministériels maîtrisés. En conséquence, il est opéré une décrue progressive des PC. La progression des dépenses bureautiques, impactée par l’achat de tablettes, prises en compte dans le numérateur et la diminution du nombre de postes occasionnent une moindre augmentation du ratio d’efficience bureautique à l’horizon 2015, comparée à celle figurant au PAP 2013 (1244 €/poste).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 41 -->
 
 ### INDICATEUR 4.3 : Efficience de la gestion immobilière
 
@@ -1135,7 +1100,6 @@ Source des données : Direction des immeubles et de la logistique (DIL) ; Direct
 Mode de calcul : L’indicateur a été développé suivant une méthodologie interministérielle.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1156,7 +1120,6 @@ WINDOWS 7/Office 2010 : La migration des postes de travail vers l’environnemen
 Grands projets immobiliers : La réalisation des projets immobiliers, que conduit le ministère à l’étranger, est soumise à de nombreux aléas conjoncturels d’ordre économique et politique en plus d’être tributaire des procédures administratives en vigueur localement, ainsi que de la fiabilité des entreprises locales de BTP très variable d’un pays à l’autre. La progression des coûts du projet de construction du campus diplomatique au Nigeria est ainsi principalement due à l’augmentation des coûts liés à la sécurité. Les constructions des ambassades franco-allemandes au Bangladesh et au Koweït requièrent un long travail de concertation avec les allemands avec une évolution des coûts de construction et un impact sur la durée des projets. La rénovation technique (installations électriques, sécurité incendie, chauffage et climatisation, accessibilité PMR…) de l’ambassade de France au Maroc se fait sur site occupé, pesant ainsi sur les coûts en rapport avec les délais supplémentaires requis.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 43 -->
 
 Pour rappel, les travaux lourds de nouvelles opérations immobilières ne peuvent être engagés avant la réalisation et encaissement du produit de cession d’autres biens immobiliers. Par ailleurs, l’ensemble des projets immobiliers ministériels s’inscrivent dans le plan « administration exemplaire » du MAE. Les travaux de rationalisation et de rénovation visent notamment à contribuer à l’objectif de réduction de consommations d’énergie.
 
@@ -1198,7 +1161,6 @@ Source des données : Bureau de la politique des achats (BPA/SCA)/Cellule minist
 Mode de calcul : gains relatif aux actions d’achats = montants de référence sur la durée des marchés – nouveaux montants estimés sur la durée des marchés.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1211,7 +1173,6 @@ La redéfinition des besoins et la reconfiguration des marchés, le pilotage mut
 - La redéfinition des besoins du marché de maintenance des logiciels de gestion du parc et de service desk génèrera également un gain achat substantiel pour 2013 (0,25 M€). Les valeurs retenues pour 2014 et 2015 supérieures à 2 M€ s’inscrivent dans la dynamique de performance de la fonction achat.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 105 Action de la France en Europe et dans le monde 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1246,7 +1207,6 @@ La redéfinition des besoins et la reconfiguration des marchés, le pilotage mut
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1279,7 +1239,6 @@ La redéfinition des besoins et la reconfiguration des marchés, le pilotage mut
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 105 Action de la France en Europe et dans le monde 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1303,7 +1262,6 @@ La redéfinition des besoins et la reconfiguration des marchés, le pilotage mut
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1340,7 +1298,6 @@ Il permet de couvrir l’augmentation du coût des loyers budgétaires et des in
 Enfin, ce budget permet un effort significatif (+10 M€ par rapport aux montants prévus dans la loi de programmation des finances publiques) pour le financement de la sécurité des ambassades qui constitue sa priorité. Des crédits supplémentaires permettront l’acquisition d’équipements de protection mobile projetables, la prise en charge des frais de missions de renfort et la hausse des coûts du gardiennage à l’étranger, l’achat de véhicules blindés supplémentaires et du matériel de première nécessité pour la protection des agents comme de la communauté française expatriée.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 49 -->
 
 Une enveloppe de 10 M€ sera également dégagée sur le compte d’affectation spéciale (CAS) immobilier. Issue du solde des cessions immobilières, elle financera la conduite de travaux de sécurité passive à l’étranger.
 
@@ -1384,7 +1341,6 @@ Par ailleurs, les crédits du programme sont modifiés par la prise en compte de
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p050-t137 pages=50 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1442,7 +1398,6 @@ Dans la mesure où les corps gérés par le ministère se répartissent sur quat
 - d’une correction technique des marges sous plafond de -100 ETPT.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 51 -->
 
 Cette diminution est répartie comme suit :
 
@@ -1499,7 +1454,6 @@ Cinq ETPT (G3 experts techniques du programme 185) étaient jusqu’à présent 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### HYPOTHÈSES DE SORTIES
 
@@ -1534,7 +1488,6 @@ La ventilation de la masse salariale par programme se fonde sur la répartition 
 (hors CAS pensions, hors prestations sociales et allocations diverses)
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 53 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1588,7 +1541,6 @@ Les 8 082 ETPT du programme rassemblent les personnels servant dans les directio
 - Direction de l’Union européenne.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Action 5 : COOPÉRATION DE SÉCURITÉ ET DE DÉFENSE
 
@@ -1628,7 +1580,6 @@ Les effectifs consacrés au pilotage et à la politique des compétences relève
 Les effectifs consacrés aux conditions de travail regroupent les agents de la délégation pour la politique sociale (DPS). Les ETP organisant la formation appartiennent au département de la formation et à l’Institut de formation aux affaires administratives et consulaires. Les autres agents de la DRH sont rassemblés dans les effectifs «administrants et gérants».
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 55 -->
 
 Le périmètre des effectifs partiellement gérés comprend les militaires hors budget et les policiers, gérés dans le cadre de conventions de délégation de gestion avec les ministères concernés. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Les 1 155 « autres agents » détachés sur emploi ou sur contrat nécessitent également la prise d’actes de gestion courante, même s’ils demeurent, pour leur gestion, rattachés à leur administration d’origine.
 
@@ -1678,7 +1629,6 @@ Le Gouvernement a engagé une négociation avec les organisations syndicales afi
 (*) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 S’agissant des militaires, l’évolution en cours du réseau de coopération militaire, fondée notamment sur une réorganisation géographique, pourrait générer des coûts de sortie légèrement supérieurs aux coûts d’entrée.
 
@@ -1708,7 +1658,6 @@ Dans le cadre du PLF 2014, des mesures en faveur des bas salaires ont été prog
 Pour les quatre programmes concernés, le montant total de l’enveloppe catégorielle s’élève à 3,5 M€ pour 2014. Ce montant est utilisé pour financer la politique de gestion des ressources humaines et la politique de rémunération (mesures statutaires et indemnitaires) du ministère. Les crédits disponibles ne préjugent toutefois pas des évolutions réglementaires nécessaires à la mise en œuvre de ces mesures. Cette enveloppe a été utilisée jusqu’à présent essentiellement pour revaloriser les régimes indemnitaires des agents, en développant prioritairement la rémunération liée au mérite et la rémunération des fonctions exercées en administration centrale et en faveur des personnels de droit local. En 2014, le ministère s’attachera notamment à poursuivre sa politique de revalorisation salariale en faveur des personnels de droit local et des volontaires internationaux Cette liste de mesures sera en outre susceptible d’évoluer en gestion, en fonction des priorités transversales fixées par le Gouvernement en faveur des fonctionnaires de catégorie C.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 57 -->
 
 ### MESURES INDIVIDUELLES
 
@@ -1746,7 +1695,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 Les montants sont renseignés au périmètre du programme. Les montants figurant dans la rubrique « Autres » correspondent à des prestations attribuées aux militaires et aux agents de droit local, pour lesquels les prestations sont déterminées localement par les postes. Le nombre de bénéficiaires n’est donc pas connu avec précision.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p058-t150 pages=58 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -1765,7 +1713,6 @@ Les montants sont renseignés au périmètre du programme. Les montants figurant
 Les crédits de restauration concernent la participation du ministère au coût des repas pris par ses agents dans les restaurants administratifs du ministère à Paris et dans les restaurants inter-administratifs ou d’entreprise pour les agents travaillant sur des sites extérieurs en région parisienne. Une partie de la subvention de l’Association des œuvres sociales du ministère (ADOS) est affectée au restaurant nantais. La dotation logement doit permettre, en passant des conventions de réservations pluriannuelles avec des bailleurs sociaux, non seulement d’éviter l’érosion du parc des logements sociaux affectés aux agents du ministère des affaires étrangères, mais encore d’accroître le nombre de ces logements. L’ADOS assure le fonctionnement des 2 logements de passage et accorde des prêts « habitat ». Les dépenses médicales concernent le fonctionnement de la médecine de prévention, dont l’activité ordinaire se traduit par environ 3 100 consultations par an, dont plus de la moitié sont relatives aux visites de départ en poste, les autres concernant notamment la titularisation, la visite quinquennale ou une surveillance médicale spéciale des agents dont le poste de travail nécessite une adaptation. La contribution financière à la Mutuelle des affaires étrangères, avec laquelle le ministère est lié par convention sur la période 2009-2015 en tant qu’organisme assureur de référence, reste stable à 1 080 000 €. D’autres associations bénéficient également de subventions (AFCA, AACS, ASCAEN, AAEMAE, ARAMAEN, AREMAE et plus récemment CINDEX, association permettant aux conjoints d’agents de bénéficier de certains avantages lorsqu’ils suivent leur conjoint en poste). Ces associations proposent des activités artistiques, culturelles et sportives et mènent des actions au bénéfice du personnel, des retraités et de leur famille. Par ailleurs, une dotation de 474 000 € concerne la réservation de 22 berceaux fixes à partir du 1er septembre 2013 dans le cadre du nouveau marché « crèche ». Ce marché prévoit également la possibilité de réserver, au cas par cas, jusqu’à 6 berceaux dits « d’urgence ». Enfin, l’enveloppe de crédits dédiés à l’action sociale est augmentée en base de 520 000 € qui correspondent à la prise en charge, à partir de 2014 sur les crédits de fonctionnement, des dépenses relatives au marché de protection sociale des volontaires internationaux auparavant financées sur le titre 2.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 59 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1785,12 +1732,10 @@ Le portail interministériel de la correspondance diplomatique fusionnera dans u
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 \3. L’innovation : en saluant dans son avis le caractère innovant de la solution proposée dans « Diplomatie », la DISIC met les administrations partenaires du projet en position de démontrer que la puissance publique sait saisir les leviers numériques de la modernisation ; 4. Une meilleure prise en compte des impératifs de sécurité : en collaboration avec l’ensemble des partenaires interministériels (ministère de la Défense, ministère de l’intérieur, direction générale du Trésor notamment) et de l’ANSSI, le portail intégrera les dernières solutions matérielles et logicielles en matière de sécurité des systèmes d’information, notamment en mobilité ; 5. La réalisation d’économies substantielles à travers le retrait de l’application actuelle du télégramme diplomatique (Schuman, 1 M€/an) et de l’application de gestion des courriers entrants (Archibal). La fiche de cadrage du projet  a été validée le 25 avril 2012 et la phase de déploiement débutera au 1er juillet 2014. Une équipe projet composée de 10 ETP est mise en place. Le développement des fonctionnalités du portail coûtera 3,3 M€ sur trois ans (2011-2014) et une enveloppe triennale de 4,85 M€ est consacrée à la mise à niveau des infrastructures (2012-2015).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 61 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1869,7 +1814,6 @@ Les engagements non couverts par des paiements au 31/12/2013 sont estimés à 13
 - les baux à l’étranger (2 M€).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les CP 2015 sur AE nouvelles en 2014 sont estimés à 2 M€ et ont vocation à couvrir d’autres opérations immobilières à l’étranger. Les CP 2016 sur AE antérieures à 2014 sont estimés à 6,95 M€ et concernent :
 
@@ -1882,7 +1826,6 @@ Les CP 2015 sur AE nouvelles en 2014 sont estimés à 2 M€ et ont vocation à 
 - les baux à l’étranger (2,14 M€).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1926,7 +1869,6 @@ Le programme 105 reçoit 900 000 € de fonds de concours au titre de l’action
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Pour l'année 2014, 11 M€ en autorisations d’engagement et en crédits de paiement sont réservés aux dépenses de fonctionnement gérées par le Protocole.
 
@@ -1945,7 +1887,6 @@ Pour l'année 2014, 11 M€ en autorisations d’engagement et en crédits de pa
 - Le budget des missions et voyages officiels, soit 0,35 M€ en AE et en CP, prend en charge essentiellement les missions préparatoires et des précurseurs liées aux déplacements du Premier ministre à l’étranger et celles du Service de protection des hautes personnalités (SPHP), ainsi que les missions relatives aux conférences internationales organisées en France et à l'étranger.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 65 -->
 
 <!-- tableau id=p065-t130 pages=65 -->
 - **Titre** : 2) Les dépenses d’état-major
@@ -1989,7 +1930,6 @@ Les dépenses de communication et d’information sont évaluées à 2,97 M€ e
 - l’évènementiel, les frais de publication et d’édition d'ouvrages pour la promotion de la France à l’étranger sont évalués à 0,39 M€. Des économies sont réalisées par la réduction du papier au profit de l’électronique (abandon progressif des prospectus et autres plaquettes en version papier au profit de versions électroniques mises en ligne sur le site du MAE et consultables sous format liseuse) ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - les autres actions de communication et multimédia, dont la refonte graphique du site Internet du ministère, le développement des réseaux sociaux, des supports audio et photos sont estimées à 0,80 M€ ;
 
@@ -2029,7 +1969,6 @@ Le budget de fonctionnement du Centre de crise s’élève à 2,76 M€ en AE et
 Hors personnel, les dépenses de l’action 02 « Action européenne » se décomposent en crédits de fonctionnement (35 000 € en AE et CP) et en crédits d’intervention (39 598 275 € en AE et CP). L’action regroupe les dépenses réalisées au titre des contributions européennes ainsi que pour d’autres activités hors contributions.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 67 -->
 
 Les crédits de fonctionnement correspondent aux dépenses de communication du ministre délégué chargé des affaires européennes et aux dépenses de fonctionnement du bureau du Centre franco-allemand de sécurité et de défense (CFADS) qui sont stabilisées par rapport à 2013.
 
@@ -2077,7 +2016,6 @@ Le ministère des affaires étrangères soutient par ailleurs, à hauteur de 75 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p068-t155 pages=68 -->
 - **Titre** : Les contributions à des organisations internationales à vocation européenne représenteront 38,62 M€ en 2014. Elles seront réparties comme suit :
@@ -2113,7 +2051,6 @@ Plusieurs directions, institutionnelles, thématiques ou géographiques, du mini
 La France a toujours eu comme objectif d'être un des plus constants promoteurs et soutiens du système multilatéral. Toutefois, compte tenu de la complexification du système, des facteurs internes de coût et du déséquilibre du mode de financement (qui pèse de manière disproportionnée sur les pays développés et qui repose aux deux tiers sur des contributions volontaires, par essence volatiles), l’augmentation des contributions au système multilatéral n’est plus soutenable financièrement dans la durée.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 69 -->
 
 La France défend une double approche, fondée sur l’évaluation et la bonne gestion, pour maîtriser la croissance externe du système, et pour remettre en cause la tendance à la croissance interne des budgets, afin de généraliser des démarches d’économies et de redéploiement.
 
@@ -2150,7 +2087,6 @@ Par ailleurs, toutes les contributions payables en devises ont été valorisées
 Enfin, le tableau ci-dessous adopte une présentation budgétaire comprenant les principales contributions par unité de budgétisation : opérations de maintien de la paix ; contributions payables en euros ; contributions payables en devises. Il intègre un transfert en base entrant de 200 000 euros, en provenance du programme 129, au titre de la contribution française au budget du centre télécom de l’OTAN. Les contributions supérieures à 5 M€ (20 organisations), représentent 80 % de la dotation (hors OMP).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p070-t117 pages=70 -->
 | Crédits affectés aux différentes catégories de contributions, en € | AE = CP |
@@ -2208,7 +2144,6 @@ Hors personnel, l’action 05 concerne les crédits de la direction de la coopé
 La coopération de sécurité et de défense est une composante incontournable de l’action diplomatique de la France. Le ministère des affaires étrangères est chargé de l’étude, de l’élaboration et de la mise en œuvre d’actions de coopération structurelle dans des domaines à sensibilité politique marquée : formation, séminaires de haut niveau, conseil et expertise, soutien aux exportations, équipement et soutien logistique par aide directe, suivi des accords de coopération de défense, gestion des demandes d’escales et de survols…
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 71 -->
 
 Avec un budget de fonctionnement affecté à l’appui logistique et aux frais de missions, complété de crédits d’intervention au titre de la formation des élites, des cadres militaires et de l’ingénierie de sécurité et de défense, le ministère des affaires étrangères assure des projets de coopération de défense et différentes actions dans les domaines de la sécurité intérieure et de la protection civile. Il s’appuie sur un réseau de coopérants militaires, gendarmes et experts techniques internationaux déployés dans 53 pays et contribue à la formation de plus de 3 500 stagiaires en France ou dans son réseau d’écoles nationales à vocation régionale (ENVR) créé en Afrique.
 
@@ -2242,7 +2177,6 @@ Les fonds de concours attendus sur l’action 5 pour 2014 s’élèvent à 642 6
 Les crédits consacrés à l’appui logistique à l’assistance technique s’élèvent à 5,24 M€ en AE et en CP. Ce budget, en diminution par rapport à 2013, est essentiellement destiné à financer l’installation des coopérants et de leurs familles, les frais de fonctionnement des experts techniques « Intérieur » (ETI), les missions de conseil et d’expertise, ainsi que le fonctionnement (frais de déplacement et de représentation) de la direction de la coopération de sécurité et de défense (DCSD). Les crédits relatifs aux frais de mission de la direction de la coopération de sécurité et de défense s’élèvent à 0,19 M€ en AE et CP et concernent essentiellement les déplacements de cadres militaires français vers les pays avec lesquels des partenariats stratégiques sont signés.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Intervention de la DCSD
 
@@ -2288,7 +2222,6 @@ Elle comprend les modes d’action prioritaires suivants :
 - L’enseignement du français (1,36 M€ en AE = CP). Cette action est destinée à accompagner le développement de l’enseignement du français en milieu «paix et sécurité», pour lequel la demande est particulièrement forte. Il s’agit essentiellement de financer l’envoi de stagiaires Français Langue Étrangère (FLE) et des missionnaires de l’Association générale des intervenants retraités (AGIR) pour remplir cette fonction d’enseignement. Des budgets sont également délégués aux postes pour financer des vacations de français et organiser les examens linguistiques.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 73 -->
 
 Par ailleurs, des moyens pédagogiques sont mis en œuvre localement pour exporter et développer la langue française dans les zones non francophones. En outre, une formation d’experts formateurs est dispensée au Centre International de Français de Rochefort (CIFR). Cette formation d’une durée de 4 mois s'adresse aux candidats possédant une très bonne connaissance de la langue française et ayant réussi les tests proposés par le centre. Les crédits consacrés à l’ingénierie de sécurité et de défense sont évalués à 10,06 M€ en AE et en CP.
 
@@ -2324,7 +2257,6 @@ Hors personnel, les dépenses de l’action 06 « Soutien » se décomposent en 
 Les crédits de fonctionnement de cette action financent les frais d’administration générale, les dépenses liées aux ressources humaines et aux systèmes d’information et de télécommunication, ainsi que la politique immobilière et la sécurité pour les opérations qui sont conduites en France.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Ces crédits se caractérisent par une certaine rigidité en raison du poids des dépenses sur lesquelles le ministère a peu de prise à court terme. En PLF 2014, le coût des loyers budgétaires s’élève à 34,75 M€, soit 30 % des crédits de fonctionnement de l’action 06. Ils sont par ailleurs en augmentation de +2 % par rapport à l’année précédente. En dépit de ce facteur de rigidité des dépenses, des économies ont été recherchées sur des dotations plus pilotables. A périmètre constant, les crédits dédiés au fonctionnement de l’administration centrale et de la direction des ressources humaines sont quant à eux stabilisés par rapport à 2013.
 
@@ -2370,7 +2302,6 @@ Le programme 105 reçoit 98 000 € de fonds de concours au titre de l’action 
 Les frais de missions des services ont été budgétés pour un montant de 4,44 M€ en AE et CP. Le nombre des missions et des missionnaires est lié à l’activité politique et administrative du ministère, activité également tributaire du contexte et du calendrier international. Les missions sont un outil de rayonnement et d’action nécessaire au ministère des affaires étrangères. L’achat de billets à contraintes (contraintes tarifaires ou trajets avec escales et aéroports alternatifs) est privilégié car moins onéreux dès lors que les conditions de réalisation des missions s’y prêtent. Cela permet de compenser la hausse du coût des billets d’avion, liée au prix du baril de pétrole et aux taxes aéroportuaires. A moyen terme, le ministère prévoit d’interfacer ses applications informatiques de gestion des voyages à un outil de réservations en ligne (SBT), qui permettra de réaliser des économies sur le coût du transport.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 75 -->
 
 Les frais de représentation des directions (restaurant, traiteur etc.) sont estimées à 0,41 M€ en AE et CP. Après plusieurs baisses successives depuis 2008, ces dépenses sont stabilisées en 2014. Le budget de fonctionnement courant des archives diplomatiques s’élève à 0,65 M€ en AE et CP. Il est augmenté de 0,17 M€ en AE et CP correspondant à la rémunération des collaborateurs extérieurs préparant la sélection et la présentation critique des textes publiés dans la collection des Documents Diplomatiques Français, cette tâche étant désormais confiée à un prestataire extérieur contracté par la procédure d’un marché public. L’enveloppe totale des crédits s’élève donc à 0,82 M€ en AE et CP et se décompose de la manière suivante :
 
@@ -2393,7 +2324,6 @@ Le service de la valise est actuellement le porteur juridique de huit marchés p
 - et le marché transitaire valise fret, renouvelé en avril 2013. 2,27 M€ en AE et CP sont prévus au titre du fonctionnement des services parisiens. Le principal poste de dépenses est constitué par les conventions de standard téléphonique 24 heures sur 24 (2 à 3000 appels par jour) et d’accueil physique, pour un montant d’environ 1,40 M€. Au second rang, les achats de carburant et l’entretien des véhicules représentent un budget de 0,46 M€. Les autres dépenses concernent l’approvisionnement courant des services en mobilier, fournitures de bureau, papier, travaux d’édition, reprographie centrale, gestion des déchets ménagers et habillement. De nouvelles procédures de gestion centralisée des commandes de papier et de fournitures ont permis à partir de 2012 d’amener à leurs planchers (à moins de 0,20 M€) le total des consommations annuelles de papier et de fournitures. La dotation inclut également le budget alloué aux dépenses de fonctionnement de la commission nationale pour l’élimination des mines anti-personnelles (CNEMA) ainsi que du centre d’analyse, de prévision et de stratégie (CAPS, anciennement direction de la prospective). Le fonctionnement des services des implantations nantaises est estimé à 0,78 M€ en AE et CP. La principale dépense concerne le nettoyage des locaux qui est assuré via une convention annuelle avec la centrale d’achat public (UGAP) pour un coût annuel qui s’élève à environ 0,60 M€ depuis janvier 2013. Le reste de la dotation doit permettre de financer divers marchés de fournitures de bureau pour les services nantais (environ 900 agents) ainsi que les conventions de ramassage des déchets divers, passées avec la communauté urbaine de Nantes, et les achats de mobiliers à l'UGAP. L’enveloppe prévue pour le fonctionnement du centre de conférences ministériel est de 0,61 M€ en AE et CP. Ce budget financera principalement les cinq marchés en cours qui participent au fonctionnement du centre de conférences ministériel pour l’organisation d’environ 250 réunions par an. Il s’agit des marchés suivants : le marché floral, le marché blanchisserie, le marché sonorisation et maintenance technique, le marché traiteur et restauration et le marché personnel intérimaire. Le coût de fonctionnement de l’agence de voyage est évalué à 0,77 M€ en AE et CP. Les frais afférents sont facturés en fonction du compte d’exploitation et non à l’acte. Le marché public voyagiste en vigueur depuis le 1er janvier 2011 prévoit par ailleurs une rémunération corrélée à la réalisation d’économies sur l’achat de billets. Globalement, le prix du billet d’avion correspond à près de 95 % au coût du voyage alors que les frais d’agence sont compris entre 4,9 et 5,2 % de ce prix. Le coût d’achat des titres de transport représente donc l’essentiel du coût total, et constitue l’enjeu principal en termes d’optimisation du coût. 83 % de la billetterie aérienne du MAE concerne des vols long courrier. La dématérialisation de la demande de réservation des voyages devrait permettre de réaliser des économies sur les frais de fonctionnement de l’agence. Pour les dépenses d’achats en France et dépenses exceptionnelles, évaluées à 0,20 M€ en AE et CP, un stock est nécessaire pour la dotation des résidences en porcelaine, verrerie et orfèvrerie qui sont fabriquées pour le ministère à façon. La dotation permet de procéder au renouvellement du stock ainsi qu’au rachat de dotations pour les ambassades ayant subi les dommages d’une crise. Enfin, 0,50 M€ en AE et en CP seront consacrés au renouvellement du parc automobile, notamment par l’achat de véhicules électriques ou hybrides conformément aux préconisations des nouveaux textes relatifs à la «transition écologique» et à «l’administration exemplaire». 2) Ressources humaines
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p076-t552 pages=76 -->
 |  | AE | CP |
@@ -2407,7 +2337,6 @@ Le service de la valise est actuellement le porteur juridique de huit marchés p
 Le budget consacré à la gestion des ressources humaines s’élève à 8,73 M€ en AE et CP et finance principalement des actions de formation et la délégation pour la politique sociale. Ce budget a été stabilisé depuis 2012 compte tenu des besoins détaillés ci-dessous.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 77 -->
 
 <!-- tableau id=p077-t143 pages=77 -->
 - **Titre** : Le budget de la formation professionnelle pour 2014 s’élève à 2,20 M€ en AE et CP, selon le détail suivant :
@@ -2443,7 +2372,6 @@ Par ailleurs, la professionnalisation des formateurs occasionnels internes est p
 Des actions de formations nouvelles sont en outre mises en place dans le cadre du déploiement du logiciel SIRHIUS au MAE et dans la perspective du passage au nouveau système de communication interministérielle « Diplomatie ». Des actions de formation seront mises en place dans le cadre de la prévention des risques psycho-sociaux, de la lutte contre les discriminations et de la sensibilisation au développement durable.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Enfin, le ministère des affaires étrangères continue de soutenir l’effort de promotion sociale de ses agents en finançant ou en organisant des préparations à tous les concours internes du ministère, aux concours et examens réservés « Sauvadet » ainsi qu’aux deux grands concours interministériels d’entrée à l’ENA et dans les IRA.
 
@@ -2488,7 +2416,6 @@ Les crédits 2014 résultent des orientations prises dans le cadre stratégique 
 - poursuite du renforcement des infrastructures réseau et téléphonie en centrale et à l’étranger pour sécuriser et augmenter les débits de transmission de données, et ouvrir des accès distants sécurisés au système d’information du ministère des affaires étrangères ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 79 -->
 
 ### - contribution aux projets informatiques interministériels :
 
@@ -2541,7 +2468,6 @@ Les crédits 2014 résultent des orientations prises dans le cadre stratégique 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 #### Projets applicatifs et maintien en conditions opérationnelles
 
@@ -2580,7 +2506,6 @@ Les dépenses d’investissement portent essentiellement sur l’acquisition des
 - équipements de sécurité : matériels sécurisés destinés à traiter de l’information classifiée ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 81 -->
 
 - matériels informatiques et de bureau : fournitures de matériels bureautiques, y compris les micro-ordinateurs portables et les tablettes ;
 
@@ -2623,7 +2548,6 @@ Les dépenses d’entretien et de maintenance courants à Paris s’élèvent à
 Les dépenses d’entretien et de maintenance courants à Nantes s’élèvent à 0,46 M€ en AE et CP. Sur cette rubrique sont imputés tous les marchés de maintenance des bâtiments nantais : multi-technique, onduleurs, maintenance des portes automatiques, restauration, ascenseurs etc. En 4 ans, le budget de cette maintenance a été largement réduit.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les dépenses d’énergies et fluides sont soumises aux fortes augmentations des tarifs. Les crédits correspondant sont de 0,88 M€ pour les locaux de Nantes et 2,43 M€ pour les locaux de Paris. Le ministère poursuit sa politique stricte de réduction de la consommation énergétique.
 
@@ -2670,7 +2594,6 @@ Enfin, une enveloppe de 2,16 M€ en AE et CP est allouée à la sécurité ince
 Hors dépenses de personnel, l’action 07 « Réseau diplomatique » regroupe l’ensemble des moyens des postes diplomatiques et consulaires et se décompose en crédits de fonctionnement (212 976 795 € en AE et CP) et en dépenses d’investissement (7 855 000 € en AE et CP). Il s’agit des dépenses de fonctionnement et d’investissement réalisées par les ambassades (fonctionnement courant, frais de représentation, petits matériels, véhicules etc.) ainsi que les dépenses liées à l’immobilier à l’étranger telles que l’entretien et la maintenance, les locations et les loyers budgétaires, ou encore l’entretien lourd. Depuis 2013, les dépenses de sécurité réalisées à l’étranger relèvent de l’action 07. Par ailleurs, cette action comprend les indemnités de changement de résidence qui sont liées aux voyages réalisés par les agents en application de leur statut (mutations, congés, indemnisation).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 83 -->
 
 Les dépenses de fonctionnement des postes à l’étranger sont soumises à de fortes contraintes :
 
@@ -2715,7 +2638,6 @@ Plusieurs fonds de concours sont attendus pour l’année 2014 sur l’action 07
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p084-t130 pages=84 -->
 - **Titre** : 1) Fonctionnement des ambassades
@@ -2755,7 +2677,6 @@ Les crédits dédiés à la formation linguistique (0,33 M€ en AE et CP) répo
 Le montant des charges de fonctionnement des services logés à la Maison de France à Rio, est, à compter de cette année, identifié sur une ligne spécifique, dotée au PLF 2014 à hauteur de 0,35 M€. Ce montant est conforme à la moyenne des dépenses observées sur les exercices précédents mais peut se révéler insuffisant en fonction des hausses tarifaires alimentées par une forte inflation.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 85 -->
 
 Un budget de 0,50 M€ en AE et CP est consacré à la gratification des stagiaires. Les demandes des postes, bien qu’orientées à la baisse, se maintiennent dans les petits postes, où les stagiaires constituent une force d’appoint non négligeable, comme dans les grands postes, toujours très attractifs.
 
@@ -2790,7 +2711,6 @@ Les voyages de mutation et les indemnités de changement de résidence sont éva
 82 % de l’enveloppe est consacrée au versement des indemnités forfaitaires de changement de résidence aux agents affectés à l’étranger ou en poste à l’étranger qui reçoivent une nouvelle affectation à l’étranger ou en France. 13 % de ces crédits financent les titres de transports liés aux voyages de mutation et aux voyages de congés des ayants droits résidents en France. Le reste de l’enveloppe est destiné à la prise en charge du transport au réel des bagages des volontaires internationaux et des personnes relevant de la Convention de coopération franco-tunisienne du 29 mai 1985.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p086-t130 pages=86 -->
 - **Titre** : 4) Sécurité à l’étranger
@@ -2812,12 +2732,10 @@ Par ailleurs, une adaptation de la sécurité au niveau de menace, notamment ter
 Ces dépenses s’inscrivent dans l’effort global porté sur la sécurité passive des postes à l’étranger et sont complétées par les travaux financés sur le CAS Immobilier. c) Il est également à noter que l’achat de matériel de sécurité en France pour les postes à l’étranger est prévu lorsque le matériel souhaité n’existe pas localement, ou pour des matériels spécifiques relevant de l’administration centrale (il s'agit de matériels sensibles par exemple gilets pare-balles, armoires fortes ou autres qui sont présents sur le marché local mais présentent un manque de fiabilité trop important). Ces matériels sont en principe acheminés par la valise diplomatique à destination des postes. Ces achats sont rendus indispensables dans le cadre de la mise en œuvre de la réforme des dispositifs de sécurité dans laquelle est engagé le ministère. d) Les dépenses de sécurité active (4,68 M€ en AE et CP) concernent essentiellement les renforts temporaires dans les postes, indispensables pour ajuster les dispositifs de sécurité face à une crise, ou pour permettre de compenser les vulnérabilités créées par la réalisation de certains travaux. A l’été 2013, 190 policiers et gendarmes sont déployés à ce titre dans 22 pays. Les 5 postes les plus exposés (Beyrouth, Bagdad, Kaboul, Tripoli et Bamako) consomment 64 % de la dotation de renforts.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 87 -->
 
 e) les dépenses d’investissement s’élèvent à 2,99 M€ en AE et en CP. Dans le cadre d’un marché pluriannuel, il est envisagé de procéder à l’acquisition de 11 véhicules blindés (modèle Stanag II) au cours de l’exercice 2014 afin de renouveler quelques véhicules trop anciens et/ou de compléter le parc dans plusieurs postes très exposés (Bagdad, Kaboul, Beyrouth, Niamey, Bamako et Nouakchott). f) Enfin, une enveloppe de 3,59 M€ en AE et CP est consacrée aux frais de déménagement des gendarmes. Les déplacements à l’étranger des gendarmes ouvrent droit à une indemnisation de déménagement calculée en fonction de la réglementation applicable aux personnels militaires de l’État. Ces droits sont décomptés et préfinancés directement par le ministère de la Défense aux agents, puis refacturés ensuite au MAE, à raison de 11/12ème des prévisions de dépenses de l’année en cours et du solde de la dépense réelle de l’année budgétaire précédente. La dotation 2014 est en hausse afin d’absorber un nombre de mouvements plus importants.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2889,7 +2807,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2014 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 89 -->
 
 <!-- tableau id=p089-t144 pages=89 -->
 - **Unité** : (en milliers d’euros)
@@ -2938,7 +2855,6 @@ Afin d’affiner cette ventilation entre programmes et de calculer des clés de 
 Le programme 105 porte la plus grande partie des crédits de support et de pilotage du Ministère : soutien (action 06) et réseau diplomatique (action 07)A partir de l’échantillon des 29 pays cités précédemment, les dépenses prises en compte sur ces deux actions pour l’établissement de la CAC sont les dépenses de personnel (T2), les dépenses de fonctionnement (T3) et les dépenses d’investissement (T5).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLF 2014 -->
 
 Ces deux actions sont les seules à avoir un rôle de déversement au sein du programme. Les crédits se déversent  au profit d’autres actions du programme (déversement interne) et  également au profit des actions des programmes 151, 185, 209 (déversement externe). Les déversements sont calculés sur la base  de clés de répartition valorisées en ETP et en m². Le programme 105 reçoit enfin un déversement extérieur du programme 309 « Entretien des bâtiments de l’État ».
 
@@ -2967,7 +2883,6 @@ Au total, l’action 6 « Soutien » à caractère transversal se déverse à ha
 - 10,3 M€ du programme 209.
 
 <!-- p. 91 -->
-<!-- entete-page: PROGRAMME 185 -->
 
 # Diplomatie culturelle et d’influence
 
@@ -2987,7 +2902,6 @@ Au total, l’action 6 « Soutien » à caractère transversal se déverse à ha
 <!-- /sommaire -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Diplomatie culturelle et d’influence Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3016,7 +2930,6 @@ Le MAE poursuivra sa politique d’intervention en faveur des entreprises dans l
 -de service public à destination des enfants français dont les familles résident à l’étranger ; - d’influence française en matière culturelle, économique et politique, notamment par l’accueil d’élèves étrangers ; - de renforcement des relations de coopération entre les systèmes éducatifs français et étrangers, par la promotion et la consolidation du projet pédagogique et éducatif français à l’étranger et par une ouverture à la culture du pays d’accueil.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 185 Diplomatie culturelle et d’influence 93 -->
 
 Le ministre des Affaires étrangères a, dans ce cadre, confié à la ministre déléguée chargée des Français de l’étranger de mener une consultation élargie sur l’évolution du dispositif d’enseignement français à l’étranger, ses objectifs et ses priorités, ainsi que sur son modèle économique. Les recommandations produites, en articulation avec celles émises par la Cour des Comptes, suite à son audit de l’Agence fin 2012, fixent la marche à suivre pour les années à venir :
 
@@ -3033,7 +2946,6 @@ La France poursuivra sa politique de rayonnement à l’étranger tout en répon
 - L’aide à la mise en place de partenariats universitaires de haut niveau constitue un objectif essentiel dans le contexte de mondialisation des savoirs. Le réseau diplomatique, à travers l’action des conseillers et attachés pour la coopération universitaire, permet d’aider les établissements et les laboratoires français à s’insérer dans les meilleurs réseaux mondiaux. Le ministère des Affaires étrangères poursuivra son soutien au montage et au développement de projets innovants associant des partenaires tant institutionnels, académiques, scientifiques qu’issus du monde de l’entreprise, dans une perspective d’influence comme de développement répondant aux demandes locales et régionales en termes de débouchés professionnels.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Diplomatie culturelle et d’influence Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 - La promotion et la préservation des biens publics mondiaux (environnement, santé, éducation, stabilité financière et économique, sécurité alimentaire, diffusion de la connaissance, égalité hommes/femmes). La présentation de l’approche française lors des débats sur ces sujets dans les enceintes internationales et auprès des pays partenaires (participation à des forums, campagnes de mobilisation sur les problématiques environnementales, formations, etc.), notamment en vue de la COP 21 qui aura lieu en 2015, relève du programme 185. Les projets et les programmes opérationnels qui couvrent ce champ sont eux portés par le programme 209 « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement » à travers les objectifs du millénaire pour le développement. La mise en œuvre de cette stratégie d’influence privilégiera en 2014 des moyens d’intervention capables de mobiliser des financements additionnels, soit des ressources propres des Instituts français et des Alliances françaises à l’étranger (cours de langue notamment), soit des cofinancements (programmes de bourses notamment).
 
@@ -3060,7 +2972,6 @@ La cohérence et l’efficacité de la présence française à l’étranger ser
 ### INDICATEUR 2.3 Coût moyen par élève pour l’État (AEFE)
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 95 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3099,7 +3010,6 @@ Le réseau des conseillers et attachés pour la science et la technologie effect
 En 2012, le ministère des Affaires étrangères a ouvert le marché de la veille scientifique et technologique à la concurrence suite à la privatisation d’une partie du capital de l’ADIT. Ce marché a été remporté par cette même agence qui a proposé une nouvelle offre de produits plus stratégiques qui seront diffusés à partir du troisième trimestre 2013.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Le nombre de visiteurs correspond aux demandes individuelles d'accès à la base de connaissances produite par les services scientifiques, constituée par les bulletins électroniques et les rapports d'ambassades disponibles sur le site. A noter qu’il s’agit du nombre d'adresses IP uniques connectées sur la période.
 
@@ -3159,7 +3069,6 @@ La valeur 2012 n’est pas pour autant définitive. Les ajustements seront à la
 Périmètre : établissements à autonomie financière pluridisciplinaires (EAF) et Alliances françaises conventionnées (AF).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 97 -->
 
 Sous-indicateur 1.2.4 « Nombre de candidats aux certifications et tests de langue française »
 
@@ -3192,7 +3101,6 @@ De même que pour le nombre d’inscriptions, les prévisions ont été fixées 
 Il est retenu une augmentation de 5 % en 2013 puis de 3 % par an. Cette prévision résulte du succès des certifications, du développement de nouvelles versions des diplômes du DELF et du DALF et de l’effort de promotion effectué tant par le réseau de coopération et d’action culturelle que par les opérateurs (CIEP et CCIP). La signature en 2013 d’une convention de partenariat entre l’AEFE, la MLF et le CIEP sur le déploiement des diplômes de français DELF et DALF dans le réseau des établissements d’enseignement français à l’étranger devrait également contribuer à cet essor. Enfin, le nombre de candidats issus des sections bilingues francophones devrait lui aussi augmenter grâce au Label FrancÉducation dont un des critères d’attribution concerne l’inscription des élèves de l’établissement demandeur au DELF/DALF. Pour rappel, le MAE envisage de labelliser 50 établissements à l’horizon 2015.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 1.3 : Augmentation de l’attractivité de la France en direction des élites étrangères
 
@@ -3230,7 +3138,6 @@ Sous-indicateur 1.3.1 « Pourcentage de bacheliers étrangers issus de l’ensei
 Le ministère mène une politique volontariste en matière d’attractivité, notamment par la promotion de l’enseignement supérieur français, le renforcement du réseau des espaces CampusFrance (plus de 300 personnes dans 199 espaces et antennes installées dans 112 pays -données au 1er juin 2013- dont 31 pays dotés de la procédure CEF) et la politique de bourses. La création de l’EPIC Campus France en 2012, opérateur unique de la promotion universitaire et de la gestion des programmes de bourses, et la priorité accordée par les ministres de l’enseignement supérieur et des affaires étrangères aux niveaux master et doctorat devraient répondre à l’objectif de positionner la France dans un environnement très concurrentiel. Le nombre d’étudiants étrangers inscrits en Master et Doctorat pour l’année 2012 a été communiqué par le MESR début juillet 2013 et s’élève à 127 468, soit en légère diminution de 1,7% par rapport au réalisé 2011. La cible 2015 figurant au PAP 2013 (143 000) est en conséquence révisée. Au-delà de ces chiffres, il convient de rappeler que les étudiants inscrits dans les établissements hors-tutelle du MESR ne sont pas comptabilisés. Cet indicateur ne mesure donc qu’une évolution et ne reflète qu’en partie les efforts, notamment de promotion, réalisés par le MAE et l’opérateur Campus France dont bénéficient nombre d’écoles ne relevant pas du MESR (certaines écoles d’ingénieurs, de commerce, d’architecture et d’agronomie, Instituts d’études politiques, etc.). Si l’on considère le nombre global –tous établissements- des étudiants étrangers en France, il s’élève en 2012-2013 à 289 274, soit une progression de 0,2% par rapport à l’année précédente. OBJECTIF n° 2 : Améliorer le pilotage et l’efficience dans la gestion des crédits
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 99 -->
 
 Les ambitions de notre pays dans le domaine de la coopération culturelle, scientifique et universitaire nécessitent d’adapter nos modes d’intervention aux nouveaux enjeux de la mondialisation. Pour renforcer l’efficience dans la gestion des crédits et améliorer le pilotage des actions, il convient notamment de dynamiser les ressources externes, de favoriser les partenariats et de renforcer la tutelle sur les opérateurs, tout en généralisant la culture de l’évaluation des résultats.
 
@@ -3287,7 +3194,6 @@ Périmètre : Cet indicateur concerne les établissements en gestion directe (EG
 Mode de calcul : Ressources propres / (Subvention de fonctionnement + Ressources propres).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Ressources propres = évaluation des frais de scolarité perçus au cours de l'année académique N/N+1 + subventions versées par les pays tiers au cours de l'année N pour les EGD et conventionnés – bourses versées aux établissements EGD et conventionnés.
 
@@ -3330,7 +3236,6 @@ L’hypothèse d’une augmentation de 2014 à 2015 de la part des ressources pr
 Pour la période du budget triennal, la tendance retenue est une progression d’un point, soit un objectif relativement ambitieux compte tenu des contraintes existantes. En effet, les établissements fusionnés seront amenés à mettre en œuvre des actions régaliennes dans les domaines linguistique, universitaire, audiovisuel, dont certaines n’ont pas vocation à être autofinancées.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 101 -->
 
 ### INDICATEUR 2.2 : Evaluation de la performance des opérateurs par rapport aux engagements des contrats d’objectifs et de moyens (COM) ou des contrats d’objectifs et de performance (COP)
 
@@ -3405,7 +3310,6 @@ Une augmentation progressive du taux d’exécution du COM est attendue. L’eff
 La trajectoire retenue consiste en une augmentation progressive du sous-indicateur jusqu’à l’atteinte des objectifs, prévue pour 2015.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### Sous-indicateur 2.2.3 : « Campus France »
 
@@ -3451,7 +3355,6 @@ La prévision 2014-2015 tient compte notamment de la suppression de la PEC (Pris
 La prévision 2014-2015 tient compte notamment de la baisse des dépenses de fonctionnement de l’AEFE. La cible 2015 figurant au PAP 2013 (2 150 €) est ajustée en conséquence.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 185 Diplomatie culturelle et d’influence 103 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3486,7 +3389,6 @@ La prévision 2014-2015 tient compte notamment de la baisse des dépenses de fon
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Diplomatie culturelle et d’influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3519,7 +3421,6 @@ La prévision 2014-2015 tient compte notamment de la baisse des dépenses de fon
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 185 Diplomatie culturelle et d’influence 105 -->
 
 <!-- tableau id=p105-t237 pages=105 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3540,7 +3441,6 @@ La prévision 2014-2015 tient compte notamment de la baisse des dépenses de fon
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3575,7 +3475,6 @@ Dans un contexte de compétition internationale accrue, la diplomatie d’influe
 La diplomatie d’influence conduite par le Ministère des Affaires étrangères est pilotée par la Direction générale de la mondialisation, du développement et des partenariats, réorganisée depuis le 1er mars 2013 autour de trois missions principales : la diplomatie économique, le développement et les biens publics mondiaux, et la diplomatie d’influence. Elle est mise en œuvre par le réseau culturel et de coopération, dont la cartographie sera adaptée afin de renforcer la présence de la France dans les pays émergents.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 107 -->
 
 La dotation du programme 185 inscrite au PLF 2014 s’élève à 724,7 M€ en 2014, dont près de 60 % sont consacrés à la  subvention à l’agence pour l’enseignement français à l’étranger et 11% aux dépenses de personnel (79,6 M€). Les crédits budgétaires inscrits au PLF 2014 diminuent de 3,3 % répartis entre les différentes rubriques du programme.
 
@@ -3612,7 +3511,6 @@ Les établissements à autonomie financière (EAF) pluridisciplinaires ont vu le
 Les EAF et les Alliances françaises locales assurent de manière complémentaire la modernisation de l’image de la culture, de l’économie et de la société françaises auprès des populations et des institutions locales.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### La réforme du réseau culturel et de coopération
 
@@ -3637,7 +3535,6 @@ Le Conseil d’orientation stratégique (COS) de l’Institut français particip
 Un nouveau projet de contrat d’objectifs et de moyens (COM) pour 2014-2016 est en préparation. Il sera soumis à l’avis préalable du Parlement. Les objectifs de l’Institut français seront recentrés.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 109 -->
 
 ### L’expérimentation du rattachement du réseau culturel à l’Institut français
 
@@ -3674,7 +3571,6 @@ En complément, le MAE met à disposition des Alliances françaises 301 ETP (75 
 À noter : sous le label générique « Alliance française », deux types de structures différentes sont répertoriés : la Fondation Alliance Française et les Alliances françaises locales.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### La Fondation d’utilité publique « Alliance française »
 
@@ -3709,7 +3605,6 @@ Grâce à l’autonomie financière, les EAF mobilisent par ailleurs des  ressou
 Dans le cadre d’une meilleure maîtrise et d’un pilotage plus précis de l’emploi public sur un périmètre élargi, un plafond des autorisations d’emplois des établissements à autonomie financière pluridisciplinaires et de recherche a été mis en œuvre à compter de 2010. Ce plafond couvre l’ensemble des emplois des agents de droit local correspondant à un contrat de travail à durée indéterminée (CDI) ou assimilé à un CDI compte tenu des particularités des règles locales marchés du travail. Pour 2014, ce plafond est fixé à 3 564 ETP.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 111 -->
 
 Le plafond d’emplois des EAF concerne les agents de droit local recrutés sur contrats à durée indéterminée. Les autres types de contrats auxquels peuvent recourir les EAF leur permettent d’assurer le recrutement d’emplois techniques et qualifiés afin de répondre à l’évolution constante des besoins (dans les domaines de la communication, du marketing notamment). Ils permettent également d’adapter la gestion des ressources humaines aux dispositions juridiques et réglementaires relatives au droit du travail de certains pays.
 
@@ -3740,7 +3635,6 @@ a) Certains postes mettent également en œuvre des programmes de bourses cofina
 b) Les bourses du programme « Excellence Major » sont gérées par l’AEFE et permettent aux anciens élèves étrangers des lycées français à l’étranger de poursuivre leurs études supérieures en France au-delà du 1er cycle universitaire. La part de la subvention consacrée à ces bourses sera de l’ordre de 3,6 M€ en 2014.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 c) En outre, l’université franco-allemande (UFA) attribue des bourses pour plus de 6 M€. L’université est cofinancée à parts égales par la France et l’Allemagne pour un total de 11,6 M€ en 2013. Le nombre d'étudiants participant à un cursus labellisé par l'UFA s'élève en moyenne à 5 000 étudiants par an (en constante augmentation depuis 2010), dont environ la moitié est en mobilité dans le pays partenaire et bénéficie à ce titre d’une aide de l'UFA. La contribution du MAE en 2014 restera stable par rapport à 2013 (soit 2,9 M€).
 
@@ -3767,7 +3661,6 @@ Les invitations consistent à prendre en charge l'accueil et le séjour de perso
 Ces crédits recouvrent une grande partie des opérations d’interventions mises en œuvre par le MAE dans les domaines linguistique, culturel, universitaire et scientifique et en matière d’enjeux globaux essentiellement sous la forme de subventions et de cofinancements. L’opportunité des subventions est analysée en adéquation avec la politique globale du MAE, dans le cadre d’un comité des subventions pour l’administration centrale ou avec la stratégie de coopération définie dans le poste. A travers cet instrument, les services culturels peuvent aussi mettre en place des partenariats locaux dans les domaines culturel, linguistique et scientifique. L’objectif est de limiter les récurrences et d’orienter les financements vers une logique de projets.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 113 -->
 
 ### Soutien (2 306 891 €)
 
@@ -3818,7 +3711,6 @@ L’opérateur de la mobilité étudiante étrangère en France regroupe l’ex-
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p114-t137 pages=114 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -3859,7 +3751,6 @@ Des remarques liminaires détaillant l’évolution du plafond d’emplois de l�
 (hors CAS pensions, hors prestations sociales et allocations diverses)
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 115 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3893,7 +3784,6 @@ Ces 911 ETPT sont regroupés au sein de l’action  6 et correspondent au périm
 - et, dans les pays non éligibles à l’aide publique au développement : - de 49 services de coopération et d’action culturelle (SCAC) : Ils sont chargés de la mise en œuvre de la coopération bilatérale avec les pays et institutions partenaires. Les personnels expatriés de ces services sont très majoritairement des agents de catégorie A détachés d’autres administrations ou non titulaires dans les secteurs de l’éducation, de l’enseignement supérieur et de la recherche. Les SCAC emploient par ailleurs des agents recrutés localement, généralement affectés à des tâches administratives. - de 34 établissements dotés de l’autonomie financière (EAF) à vocation pluridisciplinaire : Les établissements dotés de l’autonomie financière ne disposent pas d’une personnalité juridique distincte de celle de l’Etat. Ils sont financés pour partie par des dotations de fonctionnement ou pour opérations et pour partie par des ressources propres (mécénat, cours de langue…) que leur activité génère. Recommandée par le Conseil de modernisation des politiques publiques, la fusion des SCAC et des EAF a débuté en 2009 et s’est achevée au début de l’année 2013.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Ces établissements disposent de deux types de personnels : - des personnels expatriés affectés dans ces établissements, majoritairement non titulaires du MAE, assurent les fonctions de directeur, de comptable, et participent aux activités linguistiques et culturelles de l’établissement et sont décomptés dans le plafond d’emplois du ministère. - des personnels recrutés localement, pour une grande part en charge de la gestion et de la mise en œuvre des cours de langue française, activité génératrice de ressources pour ces établissements. Depuis l’exercice 2010, ces personnels de droit local employés sous contrat à durée indéterminée sont intégrés dans un plafond d’emplois spécifique dont le détail figure dans la partie « coûts synthétiques et transversaux » de ce document. - de 7 centres de recherche, bénéficiant également de l’autonomie financière : Ces établissements se différencient des précédents par leur secteur d’intervention : la recherche en archéologie et en sciences sociales. A compter de l’exercice 2010, comme pour les EAF culturels, les personnels de droit local employés sous contrat à durée indéterminée par les EAF de recherche sont intégrés dans un plafond d’emplois spécifique dont le détail figure dans la partie « coûts synthétiques et transversaux » de ce document. - du réseau des 64 « alliances françaises », établissements de droit local, dans lesquels le MAE affecte des agents expatriés : en 2013, 75 agents expatriés (51 contractuels et 24 VI) sont mis à la disposition de ces structures pour en assurer la direction et/ou dispenser des cours de français et encadrer des activités culturelles. - de l’expertise technique mise à la disposition des institutions des pays partenaires : En 2013, l’effectif s’établit à 84 ETPT, dont 53 agents sous contrat avec le ministère et 31 volontaires internationaux.
 
@@ -3915,7 +3805,6 @@ Ces établissements disposent de deux types de personnels : - des personnels exp
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 117 -->
 
 Les effectifs consacrés au pilotage et à la politique des compétences relèvent de la sous-direction de la politique des ressources humaines. Les effectifs consacrés aux conditions de travail regroupent les agents de la délégation pour la politique sociale (DPS). Les ETP organisant la formation appartiennent au département de la formation et à l’Institut de formation aux affaires administratives et consulaires. Les autres agents de la DRH sont rassemblés dans les effectifs «administrants et gérants». Le périmètre des effectifs partiellement gérés comprend les militaires hors budget et les policiers, gérés dans le cadre d’une convention de délégation de gestion avec les ministères concernés. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Les 1 155 « autres agents » détachés sur emploi ou sur contrat nécessitent également la prise d’actes de gestion courante, même s’ils demeurent, pour leur gestion, rattachés à leur administration d’origine. Enfin, les gestionnaires assurent  également la gestion administrative des agents hors plafond d’emplois : 300 agents en congé longue maladie, congé formation, congé parental ou disponibilité, 168 détachés sortants et 167 agents affectés dans le cadre d’une convention de délégation de gestion (dont 136 auprès du  ministère chargé de l’immigration). Ces agents génèrent tous une activité de gestion administrative et statutaire, ceux qui sont affectés au ministère de l’immigration génèrent également au ministère des affaires étrangères des actes affectation.
 
@@ -3947,7 +3836,6 @@ Les effectifs consacrés au pilotage et à la politique des compétences relève
 La ligne « Rebasage de dépenses au profil atypique – hors GIPA » regroupe notamment les dépenses liées aux comptes épargne temps et aux mesures de restructuration. Le Gouvernement a engagé une négociation avec les organisations syndicales afin de rénover la grille des fonctionnaires de catégorie C et de revaloriser les bas salaires. Pour ces agents, les mesures bas salaires et la GIPA seraient alors devenues sans objet, et les montants correspondant seront redéployés pour contribuer au financement du coût de la mesure.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p118-t135 pages=118 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -3976,7 +3864,6 @@ Dans le cadre du PLF 2014, des mesures en faveur des bas salaires ont été prog
 Pour l’ensemble des quatre programmes du ministère des affaires étrangères, le montant total de l’enveloppe catégorielle s’élève pour 2014 à 3,5 M€. Ce montant est utilisé pour financer la politique de gestion des ressources humaines et la politique de rémunération du ministère. Les crédits disponibles ne préjugent toutefois pas des évolutions réglementaires nécessaires à la mise en œuvre de ces mesures. Cette enveloppe a été utilisée jusqu’à présent essentiellement pour revaloriser les régimes indemnitaires des agents, en développant prioritairement la rémunération liée au mérite et la rémunération des fonctions exercées à l’administration centrale et en faveur des personnels de droit local. En 2014, le ministère s’attachera notamment à poursuivre sa politique de revalorisation salariale en faveur des personnels de droit local et des volontaires internationaux. A ce stade les prévisions de mesures statutaires et indemnitaires que le ministère prévoit de financer en 2014 ne sont pas détaillées par programme. Ces mesures sont énoncées dans la rubrique justification au premier euro du programme 105 « Action de la France en Europe et dans le monde » de la mission « Action extérieure de l’Etat ».
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 119 -->
 
 ### MESURES INDIVIDUELLES
 
@@ -4018,7 +3905,6 @@ Les montants sont renseignés au périmètre du programme.
 L’intégralité des crédits d’action sociale pour le périmètre du MAE est imputée et justifiée sur le programme 105 « Action de la France en Europe et dans le monde » de la mission « Action extérieure de l’État ».
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p120-t170 pages=120 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4049,7 +3935,6 @@ L’intégralité des crédits d’action sociale pour le périmètre du MAE est
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 121 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4089,7 +3974,6 @@ Par ailleurs, dans le cadre des objectifs fixés pour le budget triennal 2013-20
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p122-t141 pages=122 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -4131,7 +4015,6 @@ Frais de missions et de représentation en administration centrale (1 852 155 �
 Ces crédits permettent de financer les frais de mission et de représentation engagés par les services centraux dans un contexte de croissance du rythme des réunions internationales et du rôle de la consultation multilatérale en vue de trouver des réponses globales aux enjeux soulevés, notamment pour les pays émergents et les pays les plus pauvres de la planète.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 123 -->
 
 Les missions s’organisent en deux grandes catégories :
 
@@ -4163,7 +4046,6 @@ La rubrique « dotations de fonctionnement aux EAF » concerne l’ensemble des 
 Ces crédits financent les frais de mission et de représentation engagés par les SCAC et leur permettent notamment de participer à des manifestations locales, d’élaborer des partenariats et d’assurer le suivi des projets.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Restructuration et évolution du réseau (1 400 000 €)
 
@@ -4215,7 +4097,6 @@ Le soutien apporté par les SCAC aux alliances françaises locales, au titre de 
 [^44]: 44 193 602 ACTION n° 02 Coopération culturelle et promotion du français
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 125 -->
 
 Cette action vise à conforter et valoriser la position de la langue française ainsi qu’à promouvoir la créativité culturelle et intellectuelle de la France auprès des pays étrangers.
 
@@ -4238,7 +4119,6 @@ La politique de promotion du français dans le monde est organisée autour des p
 La promotion de la culture française dans le monde se traduit par le soutien aux industries culturelles et audiovisuelles, la diffusion de la création contemporaine française et l'organisation de débats d’idées sur les thèmes transversaux à nos sociétés et liés à la mondialisation (démocratie, droits de l’homme, immigration, bioéthique, laïcité, etc.). En outre, la promotion de la culture française passe par la valorisation et la diffusion de la création artistique, littéraire, cinématographique et audiovisuelle des pays du Sud, ainsi que par la promotion des échanges culturels entre ces pays et la France. En 2014, ces actions seront mises en œuvre dans le cadre d’une stratégie culturelle rénovée qui s’appuiera sur le réseau des établissements culturels (instituts et alliances) implantés à l’étranger, des partenariats renforcés et des opérateurs modernisés, dont notamment l’Institut français qui a vu ses compétences s’étendre, au-delà des échanges artistiques, aux domaines des idées, de la culture, de la langue et des savoirs. Le développement des technologies numériques et d’Internet constitue l’une des priorités en 2014. L’Institut français a ainsi intégré, depuis sa création, la dimension numérique dans ses missions à trois niveaux : la diffusion culturelle à l’international à travers Internet, la production de nouvelles formes d’expression culturelle et la modernisation du réseau culturel à l’étranger. La plateforme « IF Verso » a notamment été mise en place afin de développer des bases de données de livres traduits vers l’anglais, l’arabe, l’espagnol, le portugais et le russe. Par ailleurs, l’Institut français développe un réseau social professionnel intitulé « Vizamonde » qui vise à fédérer l’ensemble des enseignants de français (mise en commun de ressources pédagogiques, échanges d’expériences, etc.). Les Instituts français et les Alliances françaises à l’étranger contribuent de manière essentielle à l’influence de la France. Ils participent à la modernisation de l’image de sa culture, de son économie et de sa société en lien avec des partenaires locaux. Cette action est développée en particulier dans les pays émergents où la culture française demeure finalement mal connue notamment dans ses expressions contemporaines. Les établissements du réseau culturel seront invités en 2014 à mener une réflexion sur les publics de l’action culturelle à l’étranger afin de mieux les connaître et de les diversifier en privilégiant notamment les jeunes.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p126-t160 pages=126 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4279,7 +4159,6 @@ Soutien aux actions de coopération (953 998€)
 Cette rubrique permet essentiellement d’apporter un soutien logistique à l’organisation d’événements culturels. Une description de l’utilisation de ces crédits est présentée dans la partie « éléments synthétiques transversaux ».
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 127 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -4312,7 +4191,6 @@ Autres moyens bilatéraux d’influence (4 943 747€)
 Cette rubrique regroupe les subventions et les cofinancements mis en œuvre par les postes et par l’administration centrale. Ces crédits s’inscrivent dans le cadre de la modernisation de l’offre éducative de et en français et de programmes de coopération linguistique ; par exemple la diversification des cursus universitaires (français sur objectifs spécifiques), la co-conception et mise en œuvre de  plans de formation des enseignants, des programmes de formation aux technologies de l’information et de la communication pour l’éducation (TICE) ou l’achat de ressources numériques…
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Par ailleurs, d’autres actions visant à toucher un plus large public seront engagées dans le domaine du livre (développement de la traduction d’ouvrages français, promotion des ouvrages traduits, etc.).
 
@@ -4347,7 +4225,6 @@ Autres moyens bilatéraux d’influence (3 468 313€)
 Cette dotation est répartie entre les postes et l’administration centrale. Elle se traduit par le versement de subventions à des organismes venant en appui à la politique culturelle conduite par le ministère des Affaires étrangères. Certaines subventions annuelles sont mises en place avec des partenaires importants (Institut français, CIEP, Unifrance).
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 129 -->
 
 Le MAE subventionne en particulier des associations professionnelles dans le domaine de l’audiovisuel : Unifrance Film, TV France International, le Bureau export de la musique et Francophonie Diffusion. Ce soutien financier, auquel s’ajoute celui des attachés audiovisuels au sein des services d’action et de coopération culturelle, vise à conforter l’action de ces associations dans des territoires qui présentent un potentiel à moyen terme pour les industries culturelles françaises, à commencer par les pays émergents. D’autres subventions ou commandes correspondent à des opérations ponctuelles mises en œuvre par les services centraux ou par les SCAC. Elles visent à renforcer la présence et la visibilité des artistes français à l’étranger et se traduisent par l’organisation de salons, d’expositions, de festivals, etc. Enfin, le développement de partenariats avec les acteurs locaux constitue une autre composante de la politique culturelle extérieure. Parmi les organismes et événements qui seront subventionnés en 2014 dans le cadre de la diffusion culturelle figurent notamment la Fondation Anna Lindh œuvrant en faveur du rapprochement des populations des deux côtés de la Méditerranée en vue d’améliorer le respect mutuel entre les cultures. Enfin, le MAE, de même que d’autres ministères, participera au financement du pavillon français de l’exposition universelle de Milan 2015, dont le thème choisi est « Nourrir la planète, énergie pour la vie ». COÛTS SYNTHÉTIQUES
 
@@ -4382,7 +4259,6 @@ Le MAE subventionne en particulier des associations professionnelles dans le dom
 La perception accrue des enjeux globaux qu’ils soient économiques, sociaux ou environnementaux renforce le besoin d’actions collectives pour préserver les biens publics mondiaux tels que le climat, les ressources naturelles (biodiversité, eau, sols), la santé, et pour répondre aux crises sectorielles liées, notamment, à l’accès aux ressources énergétiques ou aux matières premières. Produire ou conserver les biens publics mondiaux nécessaires à la sécurité et à la prospérité durables de la France constitue un enjeu de la coopération internationale et de la diplomatie d’influence conduite par la France à l’échelle mondiale.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Les objectifs de cette action sont les suivants :
 
@@ -4405,7 +4281,6 @@ La France mène une action spécifique en faveur d’un accès universel à l’
 La défense des droits des femmes et de l’égalité femmes-hommes est une priorité de l’action extérieure de la France, en conformité avec ses engagements internationaux : la Convention sur l’élimination de toutes les formes de discrimination à l’égard des femmes (1979), le Plan d’action du Caire sur la population et le développement (1994) et le Plan d’action de Pékin sur les femmes et le développement (1995). Suite à l'évaluation du précédent Document d'orientation stratégique genre et développement, adopté en 2007, la nouvelle stratégie "genre et développement » sera adoptée dans le courant de l'année 2013. La nouvelle stratégie permettra de répondre aux recommandations de cette évaluation qui soulignent la nécessité de renforcer la prise en compte du genre de façon transversale dans tous les secteurs du développement. Dans le domaine du genre, la coopération française intervient selon trois axes : le plaidoyer politique, le soutien à des actions spécifiques en faveur de la promotion de l’égalité et l’intégration transversale du genre dans tous les secteurs de la coopération.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 131 -->
 
 <!-- tableau id=p131-t149 pages=131 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4449,7 +4324,6 @@ Cette rubrique répartie entre les postes et l’administration centrale regroup
 Le MAE s’implique également dans la recherche de solutions aux problèmes de développement économique par le soutien au développement d’infrastructures, l’appui au secteur privé ou encore le soutien aux Institutions onusiennes telles que l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO) ou la Conférence des Nations Unies pour le commerce et le développement (CNUCED).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les autres moyens bilatéraux d’influence permettent de réaliser des interventions en matière de sécurité alimentaire notamment par le biais de subventions à l’Organisation Mondiale de la santé animale (de l’ordre de 75 000 € en 2013) et à l’Organisation des Nations Unies pour l’alimentation et l’agriculture (80 000 €) ou encore de contribution au fonds fiduciaire de l’OAA (201 000 € en 2013). Enfin, le MAE participe au financement de travaux ayant trait aux problématiques de santé (subvention CRISP – réseau info Sida -…), d’éducation (soutien à la Conférence des ministres de l'Éducation des pays ayant le français en partage - CONFEMEN – à hauteur de 150 000 € en 2013) et du climat (contribution au Groupe Intergouvernemental des Experts sur le Climat – 60 000 €).
 
@@ -4485,7 +4359,6 @@ La France favorise l’accroissement de la mobilité étudiante internationale e
 - l’aide à la projection à l’étranger de consortiums scientifiques régionaux vers des pays à fort potentiel (en particulier les pays émergents), en cofinancement paritaire avec les régions et avec l’appui des pôles de recherche et des pôles de compétitivité (ex : programme ARCUS).
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 133 -->
 
 La création de l’EPIC Campus France, placé sous la tutelle conjointe du ministère des Affaires étrangères et du ministère de l’Enseignement supérieur et de la Recherche, traduit la volonté du législateur d'instituer en France une chaîne de gestion de la mobilité des étudiants et des chercheurs étrangers allant de la promotion de l’enseignement supérieur français à l’accueil et la gestion par un guichet unique des bourses et des échanges d’expertises. Pour plus de détails sur le financement et des activités de l’EPIC Campus France, il est nécessaire de se référer la partie « Opérateurs »
 
@@ -4527,7 +4400,6 @@ Plusieurs instruments permettent à la France d’être un acteur important dans
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Subventions pour charges de service public
 
@@ -4571,7 +4443,6 @@ Cette rubrique permet de soutenir des événements scientifiques à haut niveau 
 Ces crédits servent à financer l’intégralité des dépenses de fonctionnement, hors programmes de recherche, des 27 IFRE et centres de recherche, soit une dotation moyenne de 194 468 € par institut.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 135 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -4612,7 +4483,6 @@ Ces établissements agissent comme maître d’œuvre et d’ouvrage de projets 
 Ces crédits sont destinés à renforcer l’attractivité universitaire de la France par l’intermédiaire de contributions aux réseaux universitaires bilatéraux (universités franco-allemande, université française en Arménie, université Saint-Joseph au Liban, université des Sciences et des Technologies de Hanoi au Vietnam) et par le soutien aux formations supérieures délocalisées, en Russie et au Brésil, par exemple. Ainsi, en 2012, l’Université franco-allemande (UFA) a été financée à hauteur de 2 950 000 €. Cette subvention lui permet de promouvoir les relations et les échanges entre les établissements d’enseignement supérieur français et allemands, notamment à travers l’octroi de bourses (2 475 boursiers pour 2010-2011).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p136-t144 pages=136 -->
 - **Titre** : SOUS-ACTION 02 « RECHERCHE SCIENTIFIQUE » : 26 935 307 €
@@ -4652,7 +4522,6 @@ Ces crédits sont utilisés par les services de l’administration centrale, les
 Cette rubrique comprend par ailleurs les crédits destinés à la mise en place de partenariats pour la coopération scientifique et universitaire. Par exemple, le programme ARCUS constitue une action spéciale de coopération décentralisée avec les régions en direction de pays partenaires stratégiques. Créé en 2005 par le MAE, le programme ARCUS soutient des offres de formation supérieure et de recherche. Il est destiné à de groupements scientifiques régionaux en coopération avec certains pays partenaires stratégiques (Russie, Inde, Chine, pays du pourtour méditerranéen, Afrique du Sud, pays d’Amérique latine, pays du sud-est asiatique) ou de nouveaux États membres de l’Union européenne.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 137 -->
 
 Ce partenariat labellise des projets pluridisciplinaires pour une durée de 3 ans, après une évaluation conduite par la mission d’expertise du ministère de l’Enseignement supérieur et de la recherche. Ces projets sont financés à hauteur d’environ 500 000 € sur le principe du partage des coûts avec les régions. Les autres moyens bilatéraux d’influence regroupent aussi les contributions à la mise en place de partenariats d’évaluation et de pilotage de la coopération scientifique tels que le programme COFECUB avec le Brésil ou le programme ECOS avec les pays d’Amérique du Sud. COÛTS SYNTHÉTIQUES
 
@@ -4693,7 +4562,6 @@ Entièrement consacrée au service public d’enseignement français à l’étr
 - renforcer les relations de coopération entre les systèmes éducatifs français et étrangers, par la promotion et la consolidation du projet pédagogique et éducatif français à l’étranger et une ouverture à la culture du pays d’accueil. Le Plan d’orientation stratégique (2010-2013) et le Contrat d’objectifs (2011-2013) de l’Agence permettront d’évaluer les actions de l’établissement pour cette période. Sur cette base, un nouveau plan d’orientation stratégique et un nouveau contrat d’objectifs pourront être élaborés. Ils se fonderont également sur les conclusions de la mission que le ministre des Affaires étrangères a confié à la ministre déléguée en charge des Français de l’étranger, chargée de mener une consultation élargie sur l'évolution du dispositif, ses objectifs et ses priorités, ainsi que sur son modèle économique.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p138-t149 pages=138 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4724,7 +4592,6 @@ L’AEFE, établissement public national à caractère administratif, a pour obj
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2014 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 139 -->
 
 ## OPÉRATEURS
 
@@ -4777,7 +4644,6 @@ L’AEFE, établissement public national à caractère administratif, a pour obj
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLF 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4796,7 +4662,6 @@ Créée par la loi n° 90-588 du 6 juillet 1990, l’Agence pour l’enseignemen
 - d’accorder des bourses aux enfants de nationalité française scolarisés dans les établissements d’enseignement français à l’étranger dont la liste est fixée par arrêté conjoint du ministre chargé de l’Éducation nationale, du ministre des Affaires étrangères et de la ministre déléguée chargée des Français de l’étranger. L’AEFE est l’opérateur pivot dans le dispositif d’enseignement à programme français à l’étranger. En juin 2012, ce dispositif, présent dans 131 pays, compte 481 établissements scolaires français homologués. Sur ces 481 établissements, l’AEFE gère directement 75 d’entre eux dits « établissements en gestion directe » (EGD) et a passé des conventions avec 156 autres établissements dits « conventionnés ». Les premiers sont des services déconcentrés de l’Agence, les seconds sont des entités juridiquement distinctes de l’Agence avec lesquelles celle-ci entretient des liens contractuels. Ces 231 établissements (en gestion directe et conventionnés) constituent le réseau proprement dit de l’AEFE. Au total, les 481 établissements homologués par le ministère de l’Éducation nationale comptabilisent 316 656 élèves scolarisés, dont plus d’un tiers sont de nationalité française. Le réseau proprement dit de l’AEFE (en gestion directe et établissements conventionnés) scolarise 185 555 élèves, dont près de la moitié sont français (49,3 %). A la demande de l’État, l’AEFE a renforcé son rôle en matière d’animation du réseau homologué en signant des accords de partenariat avec la quasi-totalité des établissements qui ne sont pas en gestion directe ou sous convention, soit 250 établissements y compris ceux de la Mission laïque française. En 2013, l’AEFE rémunère 10 914 emplois temps plein en poste dans son réseau (dont 11 % d’expatriés, 50 % de résidents et 39 % de recrutés locaux des établissements en gestion directe (EGD)). L’Agence organise la formation continue de ces personnels. L’AEFE affecte aux établissements des personnels enseignants et de direction et, selon les cas, peut attribuer aux établissements des subventions de fonctionnement, d’équipement et d’investissement sur le modèle de ce que sont amenés à faire en France les collectivités territoriales ou les services du ministère de l’Education nationale en fonction de la nature des établissements. Elle intervient auprès des établissements homologués pour des actions de formation pédagogique, des inspections, la participation aux événements fédérateurs du réseau, etc. Ces actions permettent le maintien d’un fonctionnement pédagogique reconnu conforme aux programmes et standards du ministère français de l’Education nationale par le processus de l’homologation. Des subventions sont par ailleurs accordées ponctuellement à certains établissements homologués au titre du fonctionnement général, d’«actions pédagogiques pilotes » ou d’actions de formation continue.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2014 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 141 -->
 
 Les familles françaises dont les enfants sont inscrits dans les établissements homologués peuvent bénéficier d’une aide à la scolarité. Cette aide était, depuis 2007, composée d’un système de bourses, auquel les familles étaient éligibles en fonction de leurs revenus, et d’un dispositif de « prise en charge », sans condition de ressources, limité aux seules classes de lycée (seconde, première et terminale). Le gouvernement a décidé de modifier ce système en supprimant, dès la rentrée 2012, le dispositif de « prise en charge » et en consolidant la politique des bourses sur critères sociaux. Cette réforme du système, opérée en concertation avec les acteurs du réseau scolaire (parents d’élèves, organisations syndicales, élus) est désormais mise en place. La première commission nationale des bourses appliquant ce nouveau système s’est tenue les 3 et 4 juillet 2013. Le développement, l’organisation et le mode de fonctionnement du réseau des établissements français à l’étranger sont une préoccupation constante du Gouvernement. Le ministre des Affaires étrangères a ainsi confié à la ministre déléguée chargée des Français de l’étranger la mission de dresser un bilan de cette politique et d’engager une réflexion sur son développement. Dans un contexte marqué par une demande croissante d’éducation en français à l’étranger, cette mission a pour but de définir les objectifs et priorités de la politique scolaire extérieure et d’engager une réflexion sur le modèle économique du réseau. Par ailleurs, prenant en compte l’existence d’un vivier de près de 2 millions de jeunes étrangers qui poursuivent, partout dans le monde, leurs études dans des sections bilingues francophones, le MAE a créé en 2012 un label d’excellence pour distinguer les établissements étrangers qui satisfont aux critères d’un cahier des charges ambitieux concernant : le nombre d’heures en français dispensées, la composition de l’équipe enseignante, la qualité des équipements et l’existence d’un environnement favorisant la francophonie. Le label « FrancEducation », dont l’opérateur est l’Agence pour l’enseignement français à l’étranger, a été attribué par le MAE à 32 établissements depuis mars 2012 : 2 en Allemagne, 2 en Australie, 1 au Chili, 10 aux Etats-Unis, 2 en Finlande, 1 en Nouvelle-Zélande, 4 en République Tchèque, 9 en Turquie et 1 en Ukraine. Il pourrait concerner une cinquantaine d’établissements à l’horizon 2015.
 
@@ -4807,7 +4672,6 @@ Le Conseil d’administration de l’Agence, composé de 28 membres, est placé 
 - au titre de l’action 5 « Agence pour l’enseignement français à l’étranger » du programme 185 « Diplomatie culturelle et d’influence » à 416,5 M€ (AE et CP) ;
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLF 2014 -->
 
 - au titre de l’action 2 « Accès des élèves Français au réseau AEFE » du programme 151 « Français à l’étranger et affaires consulaires » à 118,8 M€ (AE et CP). Cette subvention sert à financer l’aide à la scolarité des élèves français du réseau. Par ailleurs, afin d’accroître son autofinancement et de pérenniser le réseau suivant le principe de mutualisation, l’Agence est amenée à solliciter davantage la capacité contributive des établissements à travers la mise en place, depuis le 1er septembre 2009, d’une contribution de 6 % assise sur les droits de scolarité perçus par les établissements en gestion directe et conventionnés.
 
@@ -4861,7 +4725,6 @@ Le Conseil d’administration de l’Agence, composé de 28 membres, est placé 
 (1) voté
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2014 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 143 -->
 
 La colonne du budget prévisionnel 2013 fait référence au budget adopté lors du conseil d’administration du 27 novembre 2012. L’enveloppe de personnel comporte les comptes 63 et 64. Le budget de l’AEFE résulte de l’agrégation de deux budgets : le budget des services centraux et le budget consolidé des EGD. Ce budget agrégé présente toutefois une double prise en compte des flux budgétaires entre le siège et les EGD : une partie des ressources des services centraux sont reversées aux EGD, qui les intègrent en recettes, et inversement, une partie des recettes des EGD sont reversées aux services centraux, qui les intègrent en tant que ressources. Le montant total des doubles flux est de 133,8 M€ au BP 2013, constitué de 41 M€ sur des subventions de l’État (30 M€ sur le P.151 et 11 M€ sur le P.185) et de 92,8 M€ sur les ressources propres (notamment la contribution de 6 % assise sur les frais de scolarité des établissements en gestion directe et conventionnés et la participation des établissements en gestion directe et conventionnés à la rémunération des résidents). Les ressources propres du budget agrégé de l’Agence proviennent de deux sources :
 
@@ -4908,7 +4771,6 @@ Les charges non décaissables (compte 68) ont été déduites du fonctionnement 
 - postes de résidents : 5 065.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLF 2014 -->
 
 Les emplois hors plafond progressent de 100 ETP en 2014, soit 4 661 ETP, répartis ainsi :
 
@@ -4939,7 +4801,6 @@ L’établissement public à caractère industriel et commercial (EPIC) Campus F
 Le Directeur général de Campus France a été nommé par décret en date du 25 avril 2012 et la Présidente  par décret en date du 6 mai 2013. Outre un conseil d’administration qui comprend 29 membres, la gouvernance de l’opérateur Campus France comporte un conseil d’orientation relatif aux modalités d’accueil des étudiants et chercheurs étrangers en France. Ce conseil comprend 19 membres, notamment des représentants des étudiants, de la Conférence des chefs d’établissements d’enseignement supérieur et des collectivités territoriales. Il s’est réuni pour la première fois le 23 mai 2013.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2014 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 145 -->
 
 Les établissements d’enseignement supérieur français jouent également un rôle dans la vie de Campus France : le « Forum Campus France », inscrit dans le décret constitutif de l’opérateur et inauguré le 18 décembre 2012, leur permet de participer activement à la politique d’attractivité dans le monde. Ce Forum est composé de 7 commissions thématiques qui se réunissent régulièrement. Une lettre de mission, cosignée des ministres des Affaires étrangères et de l’Enseignement supérieur et de la Recherche, présentant le cadre général de l’intervention de l’opérateur et fixant ses principaux objectifs, a été adressée au Directeur général le 4 mai 2012. La lettre fixant les objectifs pour l’année 2013 est en cours de finalisation. Une convention triennale d’objectifs et de moyens, qui doit couvrir le budget triennal 2013-2015  sera signée entre le président du conseil d’administration de l’établissement, d’une part, et le MAE, le MESR, le ministère de l’intérieur et le ministère du budget, d’autre part. Le projet de convention doit recevoir l’avis préalable du Parlement. Campus France se rattache aux actions : - 02 « Coopération culturelle et promotion du français », au sein de laquelle le montant des bourses et échanges d’expertise est estimé à 7 088 271 € (AE et CP) ; - 03 « Enjeux globaux », au sein de laquelle le montant des bourses et échanges d’expertise est prévu à hauteur de 3 568 502 € (AE et CP) ; - 04 « Attractivité et recherche », au sein de laquelle la dotation inscrite en PLF 2014 au titre de la SCSP versée à Campus France est de 4 062 241 € (AE et CP) et les transferts de 72 940 630 € (AE et CP), du programme 185 « Diplomatie culturelle et d’influence » ; - au programme 150 « Formations supérieures et recherche universitaire », au sein de laquelle la dotation de la SCSP versée à Campus France inscrite en PLF 2014 est de 1 877 299 € (AE et CP) ; - à l’action 02 « Coopération bilatérale », du programme 209 « Solidarité à l’égard des pays en développement », au sein de laquelle le montant des bourses et échanges d’expertise est estimé à 9 966 727 € (AE et CP) en PLF 2014.
 
@@ -4962,7 +4823,6 @@ Les établissements d’enseignement supérieur français jouent également un r
 Les financements qui apparaissent en transferts (titre 6) dans les programmes 185 et 209 du tableau de financement de l’État sont comptabilisés en comptes de tiers (comptes de mandants publics) dans le bilan de l’opérateur. Par conséquent, ils ne sont donc pas présentés dans le compte de résultat de l’opérateur. Seuls les frais de gestion perçus par l’opérateur sont présentés en ressources propres dans les tableaux budgétaires agrégés et les dépenses d’exploitation correspondantes. Cela explique le différentiel entre le compte de résultat ci-dessous et le tableau ci-dessus retraçant les transferts entre l’État et l’EPIC Campus France.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLF 2014 -->
 
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
@@ -5012,7 +4872,6 @@ Les financements qui apparaissent en transferts (titre 6) dans les programmes 18
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2014 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 147 -->
 
 <!-- tableau id=p147-t137 pages=147 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5048,7 +4907,6 @@ L’Institut français, créé par la loi du 27 juillet 2010 et constitué par l
 - le conseil et la formation professionnels des personnels français et étranger concourant à ces missions.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLF 2014 -->
 
 ### Expérimentation
 
@@ -5061,7 +4919,6 @@ L’EPIC est administré par un conseil d’administration de 29 membres qui com
 - d’une part, à l’action 02 « Coopération culturelle et promotion du français » du programme 185 « Diplomatie culturelle et d’influence », pour laquelle la dotation inscrite en PLF 2014 au titre de la SCSP versée à l’Institut français est de 39 491 943€ (en AE et CP) ;
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2014 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 149 -->
 
 - et, d’autre part, à l’action 06 « Action culturelle internationale » du programme 224 « Transmission des savoirs et démocratisation de la culture », pour laquelle le montant provisoire de la dotation est une reconduction de la subvention inscrite en LFI 2013, soit 1 360 000 € (en AE et CP). L’Institut français participe à la réalisation de l’objectif 1 « renforcer l’influence de la France en Europe et dans le monde » et de l’objectif 2 « améliorer le pilotage et l’efficience dans la gestion des crédits » du programme 185.
 
@@ -5108,7 +4965,6 @@ La baisse de 2,5 M€ de la subvention du MAE sur le programme 185 entre la LFI 
 (1) voté
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p150-t131 pages=150 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5157,12 +5013,10 @@ Les charges non décaissables (compte 68) ont été déduites du fonctionnement 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2014 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 151 -->
 
 La baisse de 1 ETP sous plafond entre 2013 et 2014 s’explique par l’application à l’opérateur des mesures globales d’économies liées au redressement des comptes publics. L’augmentation de 1 ETP hors plafond entre 2013 et 2014 vise à appuyer temporairement l’organisation des manifestations liées au cinquantenaire des relations diplomatiques françaises avec la Chine. L’institut français fait par ailleurs l’objet d’une mesure d’abattement technique de – 1 ETP en PLF 2014.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Diplomatie culturelle et d’influence Programme n° 185 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5221,7 +5075,6 @@ RESSOURCES HUMAINES
 P309 Entretien des bâtiments de l’Etat
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 185 Diplomatie culturelle et d’influence 153 -->
 
 <!-- tableau id=p153-t180 pages=153 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -5279,7 +5132,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Diplomatie culturelle et d’influence Programme n° 185 ANALYSE DES COÛTS PLF 2014 -->
 
 ### ÉVOLUTION DU MODÈLE
 
@@ -5290,7 +5142,6 @@ Afin d’affiner la ventilation entre programmes et de calculer des clés de ré
 Le programme 185 déverse 3,6 M€ sur le programme 105 ; Le programme 185 déverse 0,2 M€ sur le programme 151 ; Le programme 185 déverse 1,4 M€ sur le programme 209. Le programme 185 reçoit  44,4 M€ du programme 105 ; Le programme 185 reçoit  0,6 M€ du programme 151. Le coût complet du programme s’élève à 764,9 M€. Ce montant comprend la subvention de l’AEFE de 416 M€. La variation crédits directs/coûts complets s’explique par le volume de l’activité diplomatique culturelle et d’influence comprise dans les actions 1 « animation du réseau » et 2 « coopération culturelle et promotion du français ».
 
 <!-- p. 155 -->
-<!-- entete-page: PROGRAMME 151 -->
 
 # Français à l’étranger et affaires consulaires
 
@@ -5309,7 +5160,6 @@ Le programme 185 déverse 3,6 M€ sur le programme 105 ; Le programme 185 déve
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Français à l’étranger et affaires consulaires Programme n° 151 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5334,7 +5184,6 @@ permettent aux agents consulaires, lors de tournées dans leur circonscription, 
 En matière d’aide sociale, le programme 151 est chargé de l’aide aux plus démunis, sous forme d’aides aux personnes, de subventions aux organismes d’assistance, et en matière d’emploi et de formation professionnelle. La garantie d’un service de qualité s’est aussi traduite par la simplification des modalités de vote des Français établis à l’étranger. Lors des premières élections de onze députés par les Français de l’étranger, les électeurs ont, pour plus de la moitié d’entre eux, choisi de voter par internet. Cette modalité de vote a été la plus utilisée par les électeurs lors des deux législatives partielles qui ont eu lieu au printemps 2013. L’extension progressive du vote par internet aux prochains scrutins et, dans l’avenir, la généralisation de cette modalité de vote, constitue une piste permettant d’alléger la charge de travail pesant sur le réseau consulaire et de réduire la part de son budget consacrée à l’organisation des élections. Action 2 : « Accès des élèves français au réseau AEFE ». Cette action correspond à la définition de la politique des bourses scolaires et à sa mise en œuvre par l’Agence pour l’enseignement français à l’étranger (AEFE) et les postes consulaires (commissions locales de bourses). Elle a pour vocation de permettre aux élèves français fréquentant le réseau des établissements de l’AEFE de bénéficier d’aides à la scolarité. Le dispositif de prise en charge des frais de scolarité sans condition de ressources, compris jusqu’alors dans cette action, a été supprimé à l’occasion de la rentrée de l’année scolaire 2012/2013. Une réforme du dispositif d’octroi de bourses scolaires a été mise en œuvre pour la rentrée 2013/2014 répondant aux critères d'équité et de maîtrise de la dépense budgétaire. Action 3 : « Instruction des demandes de visas ». Cette action correspond à l'activité de traitement des demandes de visas dans les postes consulaires (2,6 millions de titres demandés en 2012) et à celle de la mission pour la politique des visas (MPV) de la DFAE. La MPV participe à la détermination et à la mise en œuvre de la politique en matière de délivrance des visas, conjointement avec le ministère de l’Intérieur. Après avoir reçu un avis favorable de la CNIL, l’externalisation de la biométrie est en cours de déploiement dans les services externalisés. Un plan d’action conjoint (ministère des affaires étrangères/ ministère de l’intérieur) a été élaboré afin d’équilibrer les objectifs de contrôle sécuritaire et migratoire et les enjeux de notre politique d’attractivité visant notamment à renforcer notre compétitivité. Parallèlement à ces actions, les postes consulaires restent en première ligne en matière de sécurité des Français de l’étranger dans un contexte marqué par l’accroissement de situations de crise dans de nombreux pays et par l’impact des catastrophes naturelles majeures. Au côté du centre de crise, la DFAE participe en particulier à l’information de nos compatriotes sur les risques de toutes natures auxquels ils peuvent être exposés à l’étranger, tandis que les postes consulaires, en charge de l’élaboration des plans de sécurité, sont pleinement associés à la préparation et à la mise en œuvre de la gestion des crises.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 151 Français à l’étranger et affaires consulaires 157 -->
 
 Pour assurer l’animation du réseau consulaire, la DFAE exerce des fonctions d’état-major via trois services :
 
@@ -5356,7 +5205,6 @@ La DFAE assure le secrétariat général de l’Assemblée des Français de l’
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Français à l’étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5385,7 +5233,6 @@ Précisions méthodologiques
 * : les indicateurs mesurés sur le réseau sont calculés en jours ouvrés sur la base d’un outil de contrôle de gestion mis en place dans un ensemble de postes pilotes (56 postes à partir de 2013 : Agadir, Amman, Bamako, Bangalore, Bangkok, Barcelone, Berlin, Beyrouth, Bombay, Boston, Brasilia, Bratislava, Bruxelles, Budapest, Buenos Aires, Calcutta, Canton, Casablanca, Chicago, Copenhague, Dakar, Dubaï, Francfort, Genève, Hong-Kong, Houston, Libreville, Londres, Madrid, Marrakech, Mexico, Miami, Montréal, Moscou, Munich, New Delhi, New York, Oran, Pékin, Pondichéry, Prague, Québec, Rabat, Rio de Janeiro, Saint-Pétersbourg, Sao Paulo, Shanghai, Singapour, Sydney, Tel-Aviv, Tokyo, Toronto, Vancouver, Vienne, Washington, Wellington). Passeports et CNIS : Les délais de délivrance des passeports et des CNIS sont calculés entre la date de dépôt de la demande auprès du consulat ou de la section consulaire et la date de mise à disposition des documents au demandeur. État civil : Le délai de transcription des actes dans le réseau est une moyenne, pondérée par les quantités traitées, des délais de transcription constatés dans les postes pilotes du contrôle de gestion. Les délais en poste sont calculés entre la date de dépôt de la demande auprès du consulat ou de la section consulaire et la date de mise à disposition des documents au demandeur. Depuis novembre 2010, les transcriptions d’actes d’état civil relevant des postes du Maghreb sont assurées par le Service Central d’Etat Civil de Nantes (ainsi le SCEC traite plus d’un quart des transcriptions d’état-civil qui relèvent du MAE). Ces délais restent néanmoins calculés sur la même base que les années précédentes (postes du Maghreb exclus). Le délai d’exploitation (délivrance de copies et d’extraits d’actes) est mesuré entre la réception de la demande et l’envoi des documents, soit directement au demandeur, soit au poste consulaire compétent. Il est calculé en administration centrale dans la mesure où la majeure partie de l’exploitation des actes d’état civil destinée aux Français de l’étranger y est effectuée, et que les utilisateurs n’ont pas obligation de faire transiter leur demande par les postes consulaires, ils peuvent s’adresser directement au SCEC. Les demandes dématérialisées constituent plus de 80 % des demandes d’exploitation transmises au SCEC, c’est pourquoi le périmètre de l’indicateur a été centré sur ces seules demandes. Visas : Le « délai moyen de délivrance des visas de court séjour » correspond à la moyenne des délais de délivrance des visas de court séjour qui ne nécessitent pas de consultation préalable (administration centrale, ministère de l’Intérieur ou partenaires Schengen) établis dans l’ensemble des représentations consulaires françaises dans le monde. Ce délai est mesuré entre la date de dépôt de la demande et la date d’édition de la vignette visa. Les délais de traitement des demandes de visas qui aboutissent à un refus ne sont pas pris en compte dans cette moyenne ; en effet, à ce jour, aucun outil ne permet de mesurer le délai écoulé entre le dépôt d’une demande de visa et la notification de refus au demandeur.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et affaires consulaires 159 -->
 
 Source des données : (1) Données extraites de l’application titres électroniques sécurisés (TES). (2) Données saisies en poste sous la responsabilité du Consul ou du Consul adjoint et contrôlées et agrégées par la cellule de statistiques et contrôle de gestion de la DFAE (STCG) ; enquête annuelle par sondage sur les délais de délivrance des CNIS, auprès de l’ensemble des postes du réseau consulaire. (3) Données complétées dans l’application de contrôle de gestion SIGMA. (4) La valeur de l’indicateur est extraite de l’application ad hoc par le service informatique du SCEC. (5) Extraction de l’application réseau mondial visas (RMV2).
 
@@ -5402,7 +5249,6 @@ Concernant le délai de transcription des actes dans le réseau, l’année éle
 Concernant le délai moyen de délivrance des visas court séjour, si la croissance régulière et significative de la demande de visas, constatée chaque année, de même que le périmètre relativement constant des effectifs consulaires dédiés aux visas représentent un frein potentiel à toute évolution à la baisse significative, la progression de cet indicateur doit cependant être envisagée. L’expérimentation de l’externalisation du recueil des données biométriques, engagée à Alger, Londres et Istanbul, s’est avérée concluante et en 2013 près de dix-huit postes au total devraient y être associés, ce qui pourrait permettre une amélioration de l’indicateur à échéance 2015. De manière plus générale, le développement de l’externalisation des services des visas, dans son périmètre actuel, pourrait également participer d’une réduction de ce délai moyen.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Français à l’étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 1.2 : Coût par type de document
 
@@ -5424,7 +5270,6 @@ Précisions méthodologiques
 * : les indicateurs mesurés sur le réseau sont calculés sur la base d’un outil de contrôle de gestion mis en place dans un ensemble de postes pilotes (56 postes à partir de 2013 : Agadir, Amman, Bamako, Bangalore, Bangkok, Barcelone, Berlin, Beyrouth, Bombay, Boston, Brasilia, Bratislava, Bruxelles, Budapest, Buenos Aires, Calcutta, Canton, Casablanca, Chicago, Copenhague, Dakar, Dubaï, Francfort, Genève, Hong-Kong, Houston, Libreville, Londres, Madrid, Marrakech, Mexico, Miami, Montréal, Moscou, Munich, New Delhi, New York, Oran, Pékin, Pondichéry, Prague, Québec, Rabat, Rio de Janeiro, Saint-Pétersbourg, Sao Paulo, Shanghai, Singapour, Sydney, Tel-Aviv, Tokyo, Toronto, Vancouver, Vienne, Washington, Wellington). ** : valeurs des indicateurs recalculées suite au changement de périmètre de calcul. *** : prévision initiale 2013 non significative, ayant été calculée selon l'ancien périmètre de calcul. Les demandes de passeports, de CNIS et de visas sont instruites et le coût de l’instruction est  mesuré dans les postes. Ces prestations sont calculées en coût direct réseau, c’est-à-dire avec les seules charges du programme 151 (essentiellement la masse salariale). Les coûts immobiliers ou de fonctionnement supportés par le programme 105 n’apparaissent pas, ni les coûts d’autres programmes support (par exemple les déversements du programme 309  « Entretien des bâtiments de l’État »). En effet, contrairement à la comptabilité d’analyse des coûts qui intègre tous les programmes liés concourant à la même politique publique pour restituer le coût complet des actions, les coûts ci-dessus ne représentent que le coût direct imputable au présent programme. ADMINISTRATION DES FRANÇAIS Instruction des demandes de passeports, CNIS (réseau) : ces coûts (en charges de personnel uniquement) sont des moyennes, pondérées par les volumes traités, des coûts observés dans les postes pilotes du contrôle de gestion. Coût du support CTDS par CNIS : cet indicateur correspond au traitement d’une demande de CNIS par le CTDS, à savoir la saisie des données arrivées sous format papier, la transmission des demandes de fabrication de CNIS, leur réception et leur envoi aux postes. ÉTAT CIVIL L’indicateur concernant le coût d’établissement est modifié à partir de 2013. Il est calculé au SCEC sur la base des actes établis par les bureaux de rédaction et des actes transcrits par le Bureau de Transcription du Maghreb (BTM) afin de refléter au mieux l’activité de délivrance du SCEC. L’intégration des activités du BTM dans cet indicateur a nécessité de rétropoler la nouvelle méthode de calcul sur les années antérieures à 2013. L’indicateur relatif à l’exploitation des actes établis est également calculé au SCEC (copies et extraits d’actes, appositions de mentions, livrets de famille,…). VISAS Instruction d’une demande de visa (réseau) : cet indicateur (en charges de personnel uniquement) correspond à la moyenne pondérée des coûts observés dans les postes pilotes du contrôle de gestion. Il n’intègre pas les coûts d’administration centrale. Rappelons encore que le coût du visa présenté n’intègre ni les charges induites par le passage à la biométrie ni celles versées par le programme 105 en comptabilité d’analyse des coûts (gaz, immobilier, mobilier, électricité, fournitures etc.). Source des données : (1), (2), et (6) : les coûts mesurés dans le réseau consulaire sont basés sur l’outil de contrôle de gestion mis en place dans le panel de postes consulaires (3), (4) et (5) : ces coûts sont mesurés par l'outil de contrôle de gestion spécifique aux services d’administration centrale, fonctionnant sur le même principe que l’outil mis à disposition des postes consulaires.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et affaires consulaires 161 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5464,7 +5309,6 @@ Précisions méthodologiques
 * : les indicateurs mesurés sur le réseau sont calculés sur la base d’un outil de contrôle de gestion mis en place dans un ensemble de postes pilotes (56 postes à partir de 2013 : Agadir, Amman, Bamako, Bangalore, Bangkok, Barcelone, Berlin, Beyrouth, Bombay, Boston, Brasilia, Bratislava, Bruxelles, Budapest, Buenos Aires, Calcutta, Canton, Casablanca, Chicago, Copenhague, Dakar, Dubaï, Francfort, Genève, Hong-Kong, Houston, Libreville, Londres, Madrid, Marrakech, Mexico, Miami, Montréal, Moscou, Munich, New Delhi, New York, Oran, Pékin, Pondichéry, Prague, Québec, Rabat, Rio de Janeiro, Saint-Pétersbourg, Sao Paulo, Shanghai, Singapour, Sydney, Tel-Aviv, Tokyo, Toronto, Vancouver, Vienne, Washington, Wellington). ** : valeurs des indicateurs recalculées suite au changement de périmètre de calcul.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Français à l’étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 L’indicateur 1.3 permet la mesure d’une productivité moyenne mensuelle. Pour l’administration des Français les documents délivrés concernent : les passeports, les CNIS et les cartes consulaires (inscriptions au Registre mondial des Français établis hors de France). L’indicateur « actes d’état civil : établissement et transcription » remplace, à partir du présent PAP, l’indicateur « actes d’état civil : établissement » ; il prend ainsi en compte les actes transcrits par le BTM et permet de refléter au mieux l’activité de délivrance du SCEC. L’intégration des activités du BTM dans cet indicateur a nécessité de rétropoler la nouvelle méthode de calcul sur les années antérieures à 2013. L’indicateur « actes d’état civil : exploitation » mesure la productivité moyenne mensuelle d’un ETP en matière de traitement de demandes d’actes (copies et extraits d’actes, appositions de mentions, livrets de famille,…) et l’indicateur « visas (réseau) », la productivité mensuelle en matière de visas. Source des données (1) et (4) : les données qui permettent le calcul de cet indicateur sont le nombre de documents (passeports / CNIS et traitements au Registre - visas) délivrés dans les postes intégrés à la démarche de contrôle de gestion et le nombre d’ETP dédiés à ces activités dans les postes concernés. (2) et (3) : idem que pour les sous-indicateurs (1) et (4), mais la mesure du nombre de documents délivrés (établissements ou exploitations d’actes d’état civil) est effectuée au SCEC, ainsi que le décompte des ETP dédiés à ces activités.
 
@@ -5473,7 +5317,6 @@ L’indicateur 1.3 permet la mesure d’une productivité moyenne mensuelle. Pou
 L’indicateur 1.3 est à manier avec une extrême prudence car il ne tient compte ni des spécificités du traitement des demandes en poste (type de documents délivrés, contexte local lié au risque migratoire ou sécuritaire, à la fraude documentaire, etc.), ni de la structure des équipes consulaires. Il est en effet plus difficile de rationaliser l’organisation dans les petits postes (deux ou trois agents totalement polyvalents). De plus il faut prendre en considération que les agents dédiés à l’administration des Français peuvent également cumuler d’autres activités diverses telles que : l’inscription sur liste électorale, l’établissement de procurations de vote, la délivrance des certificats de vie, l’enregistrement des déclarations de pertes et vols, …. Ces activités ne sont pas prises en compte dans ce calcul, de même que le service de renseignements apporté à nos compatriotes. De plus cet indicateur ne tient pas compte du statut et du niveau de qualification des agents, qui peuvent être des leviers d’optimisation des ressources humaines. Concernant les indicateurs « Administration des Français », « Actes d’état civil – exploitation » et « Visas », les cibles ont été fixées en fonction des résultats constatés. Aucun gain de productivité significatif n’est en effet envisagé à court terme, l’essentiel de ces gains ayant été réalisé au cours des cinq dernières années, notamment pour l’exploitation d’actes grâce à l’informatisation massive des dispositifs de demandes (plus de 80 %) et de délivrance (plus de 95 %) des copies et extraits. L’indicateur « Actes d’état civil : établissement et transcription » est mis en place à partir du présent PAP et remplace l’indicateur « Actes d’état civil – établissement ». La modification du périmètre de calcul de cet indicateur est liée à la volonté de refléter au mieux l’activité de délivrance du SCEC, en prenant en compte les transcriptions d’actes faites par le BTM. Cet indicateur devrait être compris entre 90 et 95 en 2013 et atteindre 110 actes par ETPT en 2015 (nouvelle cible remplaçant celle indiquée au PAP 2013).
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 151 Français à l’étranger et affaires consulaires 163 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5502,7 +5345,6 @@ L’indicateur 1.3 est à manier avec une extrême prudence car il ne tient comp
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Français à l’étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5529,7 +5371,6 @@ L’indicateur 1.3 est à manier avec une extrême prudence car il ne tient comp
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 151 Français à l’étranger et affaires consulaires 165 -->
 
 <!-- tableau id=p165-t237 pages=165 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5551,7 +5392,6 @@ L’indicateur 1.3 est à manier avec une extrême prudence car il ne tient comp
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5592,7 +5432,6 @@ L’indicateur 1.3 est à manier avec une extrême prudence car il ne tient comp
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 167 -->
 
 <!-- tableau id=p167-t149 pages=167 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -5640,7 +5479,6 @@ Des remarques liminaires détaillant l’évolution du plafond d’emplois de l�
 Les personnels relevant des catégories LOLF G3 « CDD et volontaires internationaux » et G4 « Militaires » pouvant être affectés soit en administration centrale, soit à l’étranger, il n’est pas possible de les ventiler selon cet axe en prévision. Ils sont donc inscrits dans la rubrique « Autres ».
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p168-t135 pages=168 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -5657,7 +5495,6 @@ Les personnels relevant des catégories LOLF G3 « CDD et volontaires internatio
 Les emplois des actions « Offre d’un service public de qualité aux Français à l’étranger » et « Instruction des demandes de visa » correspondent aux emplois de la direction des Français à l'étranger et de l'administration consulaire (DFAE) et du réseau consulaire. Dans les différents secteurs d’activité concernés, 15.000 décisions individuelles sont prises chaque jour. Les principales fonctions d'état-major de la DFAE sont : orientations de l'activité consulaire et animation des postes ; participation à la définition de la carte consulaire ; à la définition et à la mise en œuvre de la politique en matière d’attribution des visas ; négociation et gestion des accords internationaux touchant à la situation des personnes ; mise en œuvre de la Convention de La Haye de 1993 sur la protection des enfants et la coopération en matière d’adoption internationale. 1) La protection consulaire et les services aux Français se traduisent par un large périmètre de services administratifs offerts par les consulats et les services de la DFAE aux Français établis ou de passage à l’étranger. a. Sécurité des Français établis ou de passage à l'étranger : les services consulaires sont en charge de toutes les questions relatives à la protection et la sécurité des personnes sur le terrain en liaison avec l’action du Centre de crise. b. Fourniture de services administratifs aux Français de l’étranger : plus de 1.600.000 personnes sont inscrites au registre mondial des Français établis hors de France, sur environ deux millions de Français résidant à l’étranger. Chaque année, 220 000 passeports, 90 000 cartes nationales d’identité et plus de 2 millions de documents d'état civil sont établis ou délivrés. Les consulats assurent également l’inscription sur les listes électorales, l'organisation des élections, les affaires notariales hors UE, le recensement des jeunes et l'organisation des journées de défense et citoyenneté. c. Aide sociale en faveur de certains de nos compatriotes à l'étranger, à travers les comités consulaires pour la protection et l’action sociale et aux Français de passage en difficulté. d. A travers les comités consulaires pour l'emploi et la formation professionnelle, les consulats peuvent aussi aider nos compatriotes à trouver un emploi ou à obtenir une formation professionnelle. e. Outre ces activités de services, les consulats ont une importante fonction d'analyse et d'influence : contacts étroits avec les autorités politiques, les acteurs économiques, culturels et sociaux des pays de résidence, sous l'autorité des ambassadeurs. 2) Les effectifs qui concourent à l’action 2 « accès des élèves français au réseau AEFE » sont intégrés à l’action 1 dans la mesure où les agents en charge du traitement des dossiers d’attribution de bourses scolaires sont polyvalents. 3) L’activité d’instruction et de délivrance des visas concerne plus de 2 600 000 demandes de visas qui sont instruites chaque année : activité d'instruction des dossiers pour les postes consulaires ; activité de directive et  de conseil aux postes, de gestion des recours, de participation à l’élaboration des normes.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 169 -->
 
 <!-- tableau id=p169-t150 pages=169 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -5675,7 +5512,6 @@ Les emplois des actions « Offre d’un service public de qualité aux Français
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p170-t137 pages=170 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5727,7 +5563,6 @@ La méthode de calcul des coûts d’entrée et de sortie par catégorie d’emp
 Dans le cadre du PLF 2014, des mesures en faveur des bas salaires ont été programmées, pour l’ensemble du ministère, à hauteur de 3,6 M€, dont 1,2 M€ pour le programme 151. Elles concernent d’une part le relèvement du minimum de traitement dans la fonction publique et l’attribution de points d’indice majoré à certains personnels civils de l’Etat. D’autre part, elles bénéficient aux agents de droit local pour lesquels la norme d’évolution de la masse salariale a été relevée à 3,5% dans le cadre du budget triennal 2013-2015. La garantie individuelle de pouvoir d’achat (GIPA) a été valorisée, pour l’ensemble du ministère à 0,41 M€, dont 0,06 M€ pour le programme 151.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 171 -->
 
 ### MESURES CATÉGORIELLES
 
@@ -5753,7 +5588,6 @@ La gestion des personnels se faisant au niveau du ministère, le GVT est calcul�
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du ministère est de 5,65 M€ pour le ministère, dont 0,726 M€ pour le programme 151. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 1,32 M€ pour le ministère, dont 0,2 M€ pour le programme 151. Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 172,9 M€ pour l’ensemble du ministère, dont 141,2 M€ au titre des personnels civils et ATI et 31,71 M€ au titre des personnels militaires. En ce qui concerne le programme 151, la contribution totale est de 27,861 M€ au titre des pensions civiles.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p172-t150 pages=172 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -5776,7 +5610,6 @@ Les montants sont renseignés au périmètre du programme. Les montants figurant
 L’intégralité des crédits d’action sociale pour le périmètre du MAE est imputée et justifiée sur le programme 105 « Action de la France en Europe et dans le monde » de la mission « Action extérieure de l’État ».
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 173 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5843,7 +5676,6 @@ Le montant des restes à payer à fin 2013 devrait s’élever à 717 485 €, d
 - 600 000 € pour la réhabilitation des locaux des services visas dans nos ambassades de Ouagadougou et à Conakry (financée par le Fonds européen pour les frontières extérieures).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5874,7 +5706,6 @@ Les dépenses de l’action 1 « Offre d’un service public de qualité aux Fra
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 175 -->
 
 <!-- tableau id=p175-t135 pages=175 -->
 - **Titre** : SOUS-ACTION 01 : SERVICES PUBLICS ADMINISTRATIFS OFFERTS AUX FRANCAIS
@@ -5910,7 +5741,6 @@ a. Pôle Assemblée des Français de l’étranger : 7 380 000 €
 - Indemnités + fonctionnement : 3 380 000 € L’Assemblée des Français de l’étranger (AFE), créée par la loi du 9 août 2004, est l’assemblée représentative des Français établis hors de France, placée sous la présidence du ministre des affaires étrangères. L’Assemblée des Français de l’étranger comprend 23 parlementaires, membres de droit, (11 députés des Français de l’étranger nouvellement élus, 12 sénateurs représentant les Français établis hors de France), 155 membres élus au suffrage universel pour six ans (assemblée renouvelable par moitié tous les trois ans) et constituant le collège électoral des sénateurs précités, et 12 personnalités qualifiées désignées par le ministre des affaires étrangères. L’Assemblée tient annuellement deux sessions plénières (en mars et septembre) et deux bureaux (en mai et décembre). Le budget de cette Assemblée couvre les dépenses de fonctionnement, notamment les frais liés à l’organisation des quatre rencontres annuelles (6 %), et les indemnités versées aux conseillers élus de l’Assemblée (94 %). Un conseiller de l’AFE perçoit en moyenne 20 533 € d’indemnités par an, dont une partie dépend de sa localisation géographique. Une réforme de la représentation des Français de l’étranger devrait être mise en place au printemps 2014 : dans le cadre de cette réforme, 444 conseillers consulaires seront élus dans 130 circonscriptions à l’étranger, l’Assemblée des Français de l’étranger ne comptant plus que 90 membres élus au suffrage universel indirect par les conseillers consulaires précités. La mise en place de cette réforme doit se faire à budget constant dans l’enveloppe dévolue à l’AFE.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - Elections AFE : 4 000 000 € La réforme de l’AFE doit aboutir en 2014 à des élections pour désigner les nouveaux conseillers de l’assemblée. Une enveloppe de 4 M€ a été inscrite au PLF 2014 afin de supporter le coût d’une élection qui doit renouveler l’ensemble des élus de l’assemblée des Français de l’étranger et non plus seulement la moitié comme cela était le cas par le passé. b. Pôle Fonctionnement des services : 9 455 000 €
 
@@ -5929,7 +5759,6 @@ a. Pôle Assemblée des Français de l’étranger : 7 380 000 €
 - Adoption internationale : 90 000 € La mission de l’adoption internationale (MAI), sous sa nouvelle dénomination, conserve à l’identique les compétences, attributions, moyens budgétaires et en personnels qui étaient ceux du service de l’adoption internationale (SAI). Pour assurer son rôle d’autorité centrale française de l’adoption internationale, et à ce titre celui de pilotage, de régulation, de contrôle, de veille, d’expertise juridique, d’habilitation des organismes autorisés pour l’adoption (OAA), de tutelle de l’Agence française de l’adoption (AFA), opérateur public, d’organisation de colloques annuels réunissant les représentants compétents des Conseils généraux, d’information au moyen de publications de documents, et enfin d’accueil des délégations compétentes en matière d’adoption internationale des pays d’origine, la MAI évalue ses besoins de crédits de fonctionnement pour l’année 2014 à 90 000 euros.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 177 -->
 
 - Maison des Français de l’étranger : 200 000 € La mission de la Maison des Français de l’étranger (MFE) est d’informer les Français candidats à l’expatriation sur la situation dans leur futur pays d’accueil et de les conseiller sur tous les aspects pratiques, administratifs et sanitaires liés à l’expatriation mais aussi au retour en France. Alors que le mouvement d'expatriation de nos compatriotes connait depuis plusieurs années une augmentation régulière de 4 % par an en moyenne, il importe de renforcer l'activité de conseil, notamment en matière de protection sociale et de couverture des risques liés à l'expatriation. La dotation de la MFE sert à financer ses activités de communication (salons, réalisation de brochures), de soutien à l’élaboration de projets d’expatriation (ateliers, coaching individuels assurés par des prestataires extérieurs…). Elle permet aussi la gestion de ses outils informatiques (hébergement et maintenance de ses sites mfe.org et cimed.org).
 
@@ -5940,7 +5769,6 @@ a. Pôle Assemblée des Français de l’étranger : 7 380 000 €
 - Entretien des cimetières civils français : 575 000 € En 2014, la poursuite de la seconde phase du plan d’action pour l’Algérie (37 cimetières à regrouper en 2014, soit 14 pour la circonscription consulaire d’Alger, 12 pour Annaba et 11 pour Oran, et des travaux d’entretien et de rénovation dans plusieurs cimetières) nécessitera 450 000 € à laquelle s’ajoutera une somme de 125 000 € pour l’entretien et la réhabilitation des autres cimetières civils français situés dans le monde, soit un total de 575 000 €.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 #### c. Pôle Télé administration et accueil : 1 200 000 €
 
@@ -5972,7 +5800,6 @@ d. Pôle social : 19 812 000 €
 - Adoption internationale : 210 000 € Dans un contexte international de plus en plus concurrentiel, il est indispensable de poursuivre le soutien des organismes autorisés pour l’adoption (OAA). La Mission de l’adoption internationale (MAI) mène une action ciblée, notamment par le biais de contrats d’objectifs et de moyens, tout en incitant les OAA à se professionnaliser et à mutualiser leurs moyens. La dotation de 210 000 € est donc destinée, par des subventions, aux projets respectant les critères de cohérence, de formation et de mutualisation fixés par la MAI. Elle vise à permettre à ces organismes de mener des actions de modernisation de leurs moyens de fonctionnement, des actions de formation de leurs membres et de réaliser des missions exploratoires dans des pays d’origine à potentiel.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 179 -->
 
 - Rapatriements pour indigence et rapatriements sanitaires : 797 000 € L’enveloppe inscrite au PLF 2014 correspond à l’exigence pour le ministère de faire face à l’augmentation régulière des rapatriements sanitaires ainsi qu’à l’augmentation du coût moyen d’un rapatriement. La hausse du nombre de catastrophes naturelles, l’augmentation de touristes français à l’étranger non couverts par une assurance et la crise économique ayant un impact sur nos compatriotes résidents concourent ainsi à la croissance constante des besoins en termes de rapatriements. Dans ce contexte, le MAE, comme par le passé, reste vigilant, notamment vis-à-vis des opérations ne manifestant pas de caractère d’urgence manifeste. Avant de faire appel à un financement public, la recherche d'autres modes de financements (assurance, solidarité familiale…) est systématiquement privilégiée.
 
@@ -5995,7 +5822,6 @@ d. Pôle social : 19 812 000 €
 - maintien sur place préférable compte tenu de la situation sociale ou familiale du patient (fin de vie notamment). La prise en charge porte uniquement sur la partie résiduelle de la dette hospitalière après participation de la part des assurances et mutuelles ainsi que des familles. La dotation inscrite au PLF 2014 correspond à une prévision fondée sur une moyenne des dépenses constatées antérieures.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - Organismes locaux d’entraide et de solidarité : 398 000 € Les organismes locaux d’entraide et de solidarité (OLES) sont des relais et des partenaires indispensables de l'action de l’État en faveur de nos compatriotes les plus démunis à l'étranger. Le plus souvent dirigés par des bénévoles, ils jouent un rôle complémentaire par rapport à l'action de nos consulats en répondant à des situations qui, par leur urgence ou leur nature, ne peuvent trouver de solution dans le cadre des comités consulaires pour la protection et l’action sociales (CCPAS). La dotation de 398 000€ permet d’assurer le versement de subventions, tout en adaptant ce soutien financier à la nature des activités des organismes qui les sollicitent.
 
@@ -6018,7 +5844,6 @@ d. Pôle social : 19 812 000 €
 - Emploi et Formation professionnelle : 797 000 € La dotation inscrite au PLF 2014 au titre de l’emploi et de la formation professionnelle permet de financer des actions de soutien à l'emploi et à la formation professionnelle pour les Français établis hors de France à travers l’action de comités consulaires pour l’emploi et la formation professionnelle (CCPEFP). L'action de ces comités repose sur l'animation de bourses d’emplois, l’organisation de stages locaux de formation professionnelle et la sélection de candidats à des formations professionnelles en France (AFPA). Ce dispositif s’appuie sur un réseau de 32 comités, qui gèrent 30 dispositifs de bourses d’emplois et/ou de formation professionnelle. La gestion au quotidien des bourses pour l’emploi est dans la majorité des cas externalisée vers des chambres de commerce et d’industrie (CCI) françaises à l’étranger ou vers des associations locales agissant dans le domaine de l’emploi et de l’insertion. Cette externalisation a permis de démultiplier les actions engagées en faveur des Français à l’étranger. Ces opérateurs, notamment les CCI, sont encouragées à facturer leurs prestations aux entreprises, participant ainsi au financement de l’activité au côté de l'Etat. L’essentiel de la dotation sera consacré au financement des CCPEFP (financements de leur activité propre ou subventions versées à leur prestataire). Le solde sera utilisé pour l’hébergement, la maintenance correctrice et évolutive du logiciel commun de gestion des bourses à l'emploi (DEJI JOB) et la formation à distance des conseillers emploi sur l’outil.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 181 -->
 
 - Subventions aux centres médico-sociaux : 279 000 € La dotation de 279 000€ permet le versement de subventions à 15 centres médico-sociaux situés dans des pays très démunis en Afrique, dans l’Océan Indien et à Pékin. L’objectif de ces centres médico-sociaux (services intégrés aux postes ou associations de droit local) est de renforcer la sécurité sanitaire de nos compatriotes résidant dans des pays où les structures locales ne permettent pas d’assurer les soins médicaux de base et/ou la préparation d'évacuations sanitaires dans des conditions satisfaisantes. ACTION n° 02 Accès des élèves français au réseau AEFE
 
@@ -6046,7 +5871,6 @@ Aide à la scolarité : 118 800 000 € 26 300 bourses scolaires ont été accor
 - la mise en place d’un nouveau barème de calcul : coefficient familial, indice de coût de la vie exprimé en parité de pouvoir d’achat (base 100 = Paris) ;
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - la mise en place d’une logique d’enveloppe limitative dans le cadre d’un dialogue de gestion pour mettre en adéquation les besoins avec les moyens disponibles. Les mesures de régulation suivantes sont ainsi utilisées :
 
@@ -6068,7 +5892,6 @@ Aide à la scolarité : 118 800 000 € 26 300 bourses scolaires ont été accor
 Action n°3 « Instruction des demandes de visas » L’action 3 « Instruction des demandes de visa » porte les crédits de titre 2 destinés à la mission pour la politique des visas (MPV), structure légère d’administration centrale, et aux agents chargés de l’instruction des demandes de visas dans le réseau consulaire. Cette action bénéficie en outre du concours du Fonds européen pour les frontières extérieures (FFE) dans le cadre de la réhabilitation des locaux des services des visas. Son montant pour 2014, soit 1 000 000 €, est une estimation réalisée sur la base des dossiers de remboursement envoyés à la Commission européenne.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2014 Français à l’étranger et affaires consulaires ANALYSE DES COÛTS Programme n° 151 183 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6127,7 +5950,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Français à l’étranger et affaires consulaires Programme n° 151 ANALYSE DES COÛTS PLF 2014 -->
 
 <!-- tableau id=p184-t123 pages=184 -->
 - **Unité** : (en milliers d’euros)
@@ -6172,7 +5994,6 @@ P309 Entretien des bâtiments de l’Etat
 Afin d’affiner la ventilation entre programmes du MAE et de calculer des clés de répartition plus représentatives de l’ensemble du réseau, les travaux d’identification et de recensement des coûts sont basés sur un  échantillon de postes dans 29 pays dont une représentation multilatérale (Allemagne, Arabie Saoudite, Chypre, Gabon, Inde, Islande, Jordanie, Mali, Maroc, Mexique, Nouvelle Zélande, Ouganda, RDC Congo, Roumanie, RP OTAN Bruxelles, Russie, Soudan, Suisse, Suriname, Tanzanie, Thaïlande, Venezuela, Vietnam, Yémen, Bénin, Cameroun, Cambodge, Namibie et Canada). L’action 01 offre d’un service public de qualité aux français à l’étranger du programme 151 assure une fonction transversale.  Elle est donc utilisée pour procéder en analyse de coûts à des déversements pour ce qui concerne les crédits correspondants aux dépenses de personnel (T2) et de fonctionnement (T3). Les déversements sont effectués vers les actions du programme (déversement interne) et  vers les actions des programmes 105, 185 et 209 (déversement externe). Le programme 105 regroupe les crédits de soutien (action 06) et également l’action réseau diplomatique (action 07) qui assurent la fonction de support et de pilotage du Ministère. A partir du nouvel échantillon, les dépenses prises en compte sur les actions du programme 105 et pour l’établissement de la CAC sont les dépenses de personnel (T2), de fonctionnement (T3) et  d’investissement (T5).
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2014 Français à l’étranger et affaires consulaires ANALYSE DES COÛTS Programme n° 151 185 -->
 
 ### ANALYSE DES ÉCARTS
 

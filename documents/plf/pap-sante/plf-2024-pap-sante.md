@@ -138,7 +138,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Santé
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -161,7 +160,6 @@ A cet égard, pour préserver et faire évoluer à moyen et long termes notre sy
 Le programme 204 « Prévention, sécurité sanitaire et offre de soins » vise à améliorer l’état de santé général de la population dans un souci de réduction des inégalités sociales et territoriales de santé, avec la mise en place de plans et de programmes de santé pilotés au niveau national par la direction générale de la santé (DGS) et la direction générale de l’offre de soins (DGOS). La sécurité sanitaire constitue également un champ important du programme afin de garantir la protection de la population face à des évènements sanitaires graves, menaçant la santé de la population, comme en témoigne la pandémie de Covid-19.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Mission Santé 9 -->
 
 Trois objectifs figurent dans ce programme :
 
@@ -186,7 +184,6 @@ Le programme 183 finance également le Fonds d’indemnisation des victimes de l
 Le programme 379 a pour vocation d’assurer la compensation à la sécurité sociale des dons de vaccins aux pays tiers ainsi que d’assurer le reversement des recettes de la Facilité pour la reprise et la résilience (FRR) de l’Union européenne dédiées au volet investissement du Ségur de la santé.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission Présentation stratégique de la mission PLF 2024 -->
 
 <!-- tableau id=p010-t151 pages=10 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -220,7 +217,6 @@ En premier lieu, les projets de centralisation de l’instruction des demandes d
 En second lieu, afin de veiller à la juste attribution de l’AME et garantir l’accès aux seuls ayants droit, la lutte contre les abus et les détournements du dispositif a été renforcée. Pour cela, plusieurs actions ont été engagées : obligation de déposer une primo-demande d’AME en personne à la CPAM, détection des dissimulations de visas grâce à l’outil VISABIO qui permet de vérifier si les demandeurs ne disposent pas de visas – auquel cas ils seraient en situation régulière et donc non éligibles à l’AME - application d’un délai d’ancienneté à l’AME de neuf mois pour la délivrance de certaines prestations programmées ou demande d’un accord préalable du service du contrôle médical de la CPAM pour les cas les plus urgents. Enfin, un décret en cours de parution permettra aux services consulaires chargés de l’instruction des demandes de visa d’accéder au Portail d’AME, base de données de la CNAM.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Mission Santé 11 -->
 
 L’année 2024 sera consacrée à la poursuite de cette politique de renforcement des contrôles.
 
@@ -261,7 +257,6 @@ Cet indicateur est basé sur des données auto-déclarées et peut donc être af
 L’enquête EU-SILC/SRCV ne couvre pas les personnes placées dans des institutions, par exemple, les personnes résidant dans des établissements de soins de santé et de services sociaux qui sont plus susceptibles d’être en mauvais état de santé perçue que les personnes vivant dans des ménages privés. Il est donc probable que, dans une certaine mesure, cette source de données surestime le pourcentage de la population en très bon ou bon état de santé.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -309,7 +304,6 @@ Cet indicateur synthétique permet d’apprécier dans quelle mesure les années
 Les prévisions (de 2023 à 2026) ont été réalisées par une incrémentation correspondant aux moyennes respectives H/F observées ces dernières années.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Mission Santé 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -349,7 +343,6 @@ Les prévisions (de 2023 à 2026) ont été réalisées par une incrémentation 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -395,7 +388,6 @@ Les prévisions (de 2023 à 2026) ont été réalisées par une incrémentation 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Mission Santé 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -437,7 +429,6 @@ Les prévisions (de 2023 à 2026) ont été réalisées par une incrémentation 
 ##### MINISTRE CONCERNÉ : AURÉLIEN ROUSSEAU, MINISTRE DE LA SANTÉ ET DE LA PRÉVENTION
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -472,7 +463,6 @@ fixées en accord avec les tutelles. Le COP actuel de l’Inca court sur la pér
 Par ailleurs, des échanges formalisés ont lieu à échéances régulières, parmi lesquels les réunions bilatérales - mensuelles en fonction de l’actualité – entre la DGS et chaque opérateur, et les réunions du comité des directeurs généraux adjoints des agences pilotées par le secrétariat général de la DGS et portant sur des sujets transverses (budget, RH, systèmes d’information, immobilier…)
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Présentation stratégique Programme n° 204 19 -->
 
 - Promouvoir la recherche et mobiliser les connaissances scientifiques pour une meilleure politique de santé publique
 
@@ -495,7 +485,6 @@ Le développement et la maintenance en conditions opérationnelles de systèmes 
 Cette crise sanitaire a en effet démontré la nécessité de disposer d’outils efficaces et réactifs pour répondre aux enjeux en découlant.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation stratégique PLF 2024 -->
 
 - Moderniser l’offre de soins
 
@@ -528,7 +517,6 @@ Ces évolutions devront s’appuyer sur l’expertise développée par l’admin
 ##### INDICATEUR 2.2 : Pourcentage de signalements traités en 1h
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -565,7 +553,6 @@ Cette couverture est estimée chaque saison par l’ANSP/Santé publique France 
 L’indicateur est constitué par le rapport entre le nombre de personnes âgées de 65 ans ou plus pour lesquelles il y a eu délivrance d’un vaccin antigrippal pendant la campagne annuelle de vaccination sur le nombre d’assurés sociaux ou d’ayant droits âgés de 65 ans ou plus (données individuelles DCIR, 98 % des assurés sociaux).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -598,7 +585,6 @@ Le recueil des données sur les personnes ayant réalisé un dépistage du cance
 Les données sont relevées sur deux ans permettant ainsi de prendre en compte une période de temps correspondant à la durée de la campagne d’invitation (le calcul est fait sur deux années glissantes car la population est appelée à bénéficier de l’intervention par moitié chaque année, puis standardisé sur la population française).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 Le taux de participation est le rapport entre le nombre de personnes de 50 à 74 ans ayant réalisé un test de dépistage et le nombre de personnes de 50 à 74 ans concernées par le dépistage pendant les deux années évaluées, auquel on soustrait les exclusions indiquées par l’arrêté du 19 mars 2018 modifiant l’arrêté du 29 septembre 2006.
 
@@ -631,7 +617,6 @@ De nombreux travaux préparatoires ainsi que des échanges avec les acteurs du d
 Au regard des évolutions réalisées pour faciliter la remise des kits, une amélioration du taux de participation au DOCCR peut être attendue pour 2024, 2025 et 2026.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -676,7 +661,6 @@ Le futur Programme national de lutte contre le tabac (PNLT) 2023–2027 s’insc
 - Renforcer la prévention et les interventions au bénéfice des populations cibles,
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 - Amplifier notre action sur l’économie du tabac,
 
@@ -719,7 +703,6 @@ Le mode de calcul de l’indicateur : nombre d’unités de distribution (UDI) 
 Compte tenu des aléas liés à l’échantillonnage et au contexte de la production des eaux, cet indicateur se fonde sur le respect des limites de qualité microbiologique (escherichia coli et entérocoques) pour 95 % des prélèvements réalisés annuellement dans le cadre du contrôle sanitaire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -760,7 +743,6 @@ Le recueil des données permettant le calcul de l’indicateur est assuré mensu
 Le calcul de cet indicateur est basé sur le rapport du nombre de signalements traités par le CORRUSS dans le délai considéré sur le nombre total de signalements réceptionnés mensuellement au CORRUSS.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -769,7 +751,6 @@ La prévision actualisée fixée pour cet indicateur reste établie depuis l’a
 Ce maintien de la cible respecte le cadre de la politique de qualité mise en œuvre au sein du CORRUSS et prend en compte l’analyse de l’impact des situations sanitaires exceptionnelles sur le fonctionnement du bureau. En effet, lorsque le centre de crise sanitaire est activé et mobilise alors les agents du CORRUSS, le calcul de l’indicateur doit être écarté. Cette cible garantit la poursuite de la démarche de sécurisation des processus de réception et d’analyse des signalements. Le CORRUSS poursuit, par ailleurs, la démarche d’évaluation de l’efficacité des actions d’améliorations mises en œuvre reposant sur des indicateurs et un contrôle interne.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -822,7 +803,6 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
 <!-- tableau id=p029-t227 pages=29 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -848,7 +828,6 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p030-t225 pages=30 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -878,7 +857,6 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 31 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -910,10 +888,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 33 -->
 
 ## Justification au premier euro
 
@@ -936,7 +912,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -972,7 +947,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 35 -->
 
 ### Justification par action
 
@@ -1013,7 +987,6 @@ Enfin, l’action 11 supporte l’ensemble des frais liés aux actions juridique
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 ##### Actions de pilotage, de soutien et de partenariats pour relayer la politique de santé publique (4,50 M€ en AE et 6,50 M€ CP)
 
@@ -1038,7 +1011,6 @@ Dans le cadre de sa mandature entamée en 2020, elle s’est largement autosaisi
 Les territoires ultramarins présentent des difficultés spécifiques liées à leur éloignement ou leur isolement, et dont l’ampleur est très souvent majorée par les conditions de vie, la précarité et les difficultés d’accès aux soins auxquelles sont soumises une part importante de la population. L’effort de rattrapage engagé à leur bénéfice doit être poursuivi et amplifié afin de fournir un niveau de santé et de prise en charge comparable à ceux dont bénéficient les métropolitains.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 37 -->
 
 En complément de l’ensemble des financements dont bénéficient également les outre-mer sur chacune des thématiques de prévention, des crédits seront ainsi alloués pour des actions de prévention et de promotion de la santé portées par le volet outre-mer de la stratégie nationale de santé et par le Plan national de santé publique « Priorité Prévention ». Comme les années précédentes, elles concerneront principalement l’amélioration des dispositifs d’observation et de connaissance de l’état de santé des populations ultramarines, ainsi que des déterminants comportementaux ou socio-environnementaux, notamment en matière de lutte contre le surpoids et l’obésité.
 
@@ -1059,7 +1031,6 @@ A noter également, au plan international, le financement pluriannuel apporté �
 L’information et la communication constituent des leviers de la mise en œuvre des politiques de santé publique, notamment en termes de prévention et de promotion de la santé et de sécurité sanitaire. Les crédits consacrés aux actions d’information et de communication en santé publique permettront de valoriser la mise en œuvre des actions portées par toutes les sous-directions de la DGS, notamment la santé des populations (prévention des addictions, périnatalité, santé mentale…), la santé environnementale (qualité des environnements intérieurs, qualité de l’eau, alimentation..) et la prévention des maladies infectieuses ou chroniques. Il s’agit également d’améliorer l’information du public et des professionnels sur la lutte contre l’antibiorésistance, de poursuivre les actions en faveur de la promotion de la vaccination, de la promotion de l’activité physique et de renforcer l’information des patients et des professionnels sur les médicaments et dispositifs médicaux. Pour ce faire, des publications (guides, plaquettes, affiches, infographies etc.), des campagnes d’information, des dispositifs de communication digitale ou des évènements pourront être mis en œuvre.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 Dans le cadre des situations sanitaires exceptionnelles (alerte climatique, épidémie/pandémie, alerte alimentaire, etc.), les crédits permettent de mettre en œuvre en urgence des supports d’information et de communication adaptés à la situation pour informer et protéger la population.
 
@@ -1080,7 +1051,6 @@ Ces crédits mis en œuvre en administration centrale permettent de financer :
 - la poursuite des actions de soutien aux grandes études en santé, notamment par l’exploitation, pour répondre à des besoins de connaissances utiles à l’élaboration des politiques de santé, de données recueillies par les grandes études de cohorte en population générale (CONSTANCES, ELFE).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 39 -->
 
 ##### Veille, surveillance, évaluation et expertise (dont le Haut Conseil de santé publique) (0,35 M€ en AE et CP)
 
@@ -1123,7 +1093,6 @@ Cette enveloppe inclut les projets confiés en maîtrise d’œuvre et maîtrise
 - Maintenance des fonctionnalités du Portail des signalements des événements indésirables graves (PSIG)
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 - Contribution, en lien avec la DGOS, au financement de l’exploitation du SI-VIC (SI Victimes ; initialement destiné à faciliter le recensement des victimes d’attentats ou d’évènements sanitaires graves, SI-VIC a également été utilisé en suivi des patients hospitalisés atteints de covid).
 
@@ -1150,7 +1119,6 @@ En outre, l’État verse une dotation à l’Office national d’indemnisation 
 - L’indemnisation des accidents vaccinaux (vaccinations obligatoires) survenus depuis le 1er janvier 2006 ainsi que l’indemnisation des victimes de mesures sanitaires d’urgence (8 M€) ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 41 -->
 
 - L’indemnisation, pour le compte de l’État ou en substitution d’autres responsables (exploitants et professionnels de santé) des victimes du valproate de sodium et de ses dérivés (Dépakine®, 24,379 M€). Les frais de fonctionnement de ce dispositif d’indemnisation et de celui relatif à l’indemnisation des victimes du benfluorex (Médiator®), adossés à l’ONIAM, sont également couverts par cette dotation.
 
@@ -1188,7 +1156,6 @@ Il s’agit de mettre les populations les plus vulnérables au cœur des politiq
 Ces crédits financent notamment des actions en direction des personnes migrantes (dont le soutien à l’interprétariat en santé), des personnes en situation d’exclusion, des personnes exilées dépourvues de protection maladie, des populations roms et gens du voyage. Des crédits soutiennent également des actions s’inscrivant dans la nouvelle feuille de route 2023-2027 santé des personnes placées sous-main de justice, notamment concernant l’observation de leur santé et le soutien aux démarches régionales de prévention/promotion de la santé en milieu carcéral.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 Par ailleurs, des crédits sont mobilisés également pour soutenir l’établissement public SUPAGRO et le réseau d’éducation pour la santé RESEDA, lequel développe des activités d’éducation à la santé auprès de jeunes en établissements scolaires agricoles.
 
@@ -1211,7 +1178,6 @@ Des financements sont par ailleurs prévus au profit d’associations jouant un 
 La santé des enfants et des jeunes est une priorité en termes de prévention et de promotion de la santé. Elle constitue d’ailleurs un axe spécifique de la stratégie nationale de santé. En effet, des inégalités sociales et territoriales d’accès à la prévention et aux soins persistent. L’objectif est de promouvoir, dès le plus jeune âge, des comportements favorables à la santé et de prévenir des conduites à risque pour réduire leurs conséquences en termes de morbidité et de mortalité.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 43 -->
 
 Les actions en direction des jeunes s’intègrent dans différents plans, programmes et feuilles de route, dont le programme national de lutte contre le tabac, le plan national de mobilisation contre les addictions, la feuille de route de la santé mentale et de la psychiatrie, le plan national nutrition santé, la stratégie nationale sport-santé et la feuille de route de la stratégie nationale de santé sexuelle, ou encore le plan santé des étudiants. Par ailleurs, les assises de la pédiatrie et de l’enfant ont dégagé des actions prioritaires à mettre en place.
 
@@ -1239,7 +1205,6 @@ Cette action rassemble les crédits du programme dédiés aux politiques publiqu
 Les orientations des différents plans mis en œuvre dans ce cadre (stratégie nationale de santé sexuelle, stratégie décennale de lutte contre le cancer 2021-2030, programme national de lutte contre le tabac 2023-2027, etc.) s’inscrivent pleinement dans la stratégie nationale de santé (SNS). Elles mettent en avant la priorité donnée à la prévention, la réduction des inégalités sociales et des pertes de chances, ainsi que l’amélioration du dépistage et de l’accès aux soins.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p044-t157 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1276,7 +1241,6 @@ Les travaux engagés dès 2020 pour trois mesures phares de cette stratégie se 
 - pour renforcer la prévention chez les seniors, la mise en œuvre de l’expérimentation d’un programme de dépistage chez les personnes âgées selon la démarche ICOPE de l’OMS pour 3 ans, suite à la réalisation d’un appel à manifestation d’intérêt au titre de l’article 51 de la LFSS 2018 et une mise en œuvre des projets depuis 2022 qui se poursuit. Cette expérimentation reposant sur une approche multidimensionnelle des grandes capacités fonctionnelles (audition, vision, nutrition, cognition, locomotion, santé mentale en lien avec l’isolement), vise
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 45 -->
 
 54 538 seniors de 60 ans et plus, dans 9 régions, avec un budget total de 8,07 M€ (FIR). De premiers éléments d’appréciation sur les freins et les leviers du déploiement de la démarche seront relevés dès 2023, avec une évaluation finale fin 2024.
 
@@ -1307,7 +1271,6 @@ Des crédits seront destinés au soutien des mesures de prévention et d’accom
 La feuille de route relative à la stratégie décennale de lutte contre le cancer, annoncée en février 2021, a inscrit la volonté de poursuivre et d’amplifier la prévention consacrée aux deux principaux déterminants de santé et facteurs de cancers évitables, que sont les usages du tabac et de l’alcool.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 - Tabac
 
@@ -1338,7 +1301,6 @@ Malgré une diminution régulière de la consommation moyenne d’alcool pur par
 Le plan « Priorité prévention » et le plan national de mobilisation contre les addictions 2018-2022, de même que l’actuelle Stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027 ont défini des actions prioritaires à entreprendre en matière de lutte contre les usages nocifs d’alcool articulées autour de la prévention et de la prise en charge, avec une attention particulière portée à la protection des jeunes, ainsi qu’à la prévention de la consommation d’alcool au cours de la grossesse, compte tenu des conséquences possibles sur le fœtus.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 47 -->
 
 - Autres pratiques addictives à risques
 
@@ -1363,7 +1325,6 @@ Dans le domaine de la prévention des addictions, des crédits permettront de so
 Des crédits permettront également de financer l’appui à la mise sur le marché des trousses de prévention pour usagers de drogues conformément au décret n° 2021-1766 du 22 décembre 2021 instituant une aide d’État sous forme de compensation de service public à la mise sur le marché de ces trousses destinées à la réduction des risques et des dommages pour les usagers de drogues. De nouvelles trousses, dont le contenu est défini par arrêté, sont disponibles depuis 2022. En 2023, un nouvel opérateur s’est porté candidat pour mettre sur le marché des trousses de prévention, et le dossier présenté a été accepté. Ces nouvelles trousses seront disponibles dans le courant de l’année 2024.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 Enfin, des crédits seront maintenus pour soutenir l’activité d’observation et d’évaluation du groupement d’intérêt public « Observatoire français des drogues et des tendances addictives » (OFDT) dans le champ des substances psychoactives licites et illicites et des addictions sans substances (jeux d’argent et de hasard notamment).
 
@@ -1392,7 +1353,6 @@ Les crédits permettront de soutenir des opérateurs et acteurs associatifs conc
 Touchant près de 15 millions de personnes, les maladies chroniques, dans leur ensemble, sont à l’origine de 60 % des décès, dont la moitié avant l’âge de 70 ans. À ce titre, elles constituent un défi pour le système de santé, tant sur le plan financier que dans l’organisation des soins. L’infection par le SARS-CoV-2 (la Covid -19) a révélé que ces personnes ont présenté un risque majoré de complications et de décès.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 49 -->
 
 Des crédits seront consacrés au soutien :
 
@@ -1417,7 +1377,6 @@ Un dépistage du VIH encore trop tardif : En 2021, 29 % des infections à VIH 
 La persistance d’une épidémie cachée d’infection par le VIH : le dépistage reste ainsi le maillon faible de « la cascade du VIH » en France puisqu’en 2018 seules 87 % des personnes infectées par le VIH connaissaient leur séropositivité (parmi elles, 95 % étaient sous traitement antirétroviral et parmi ces PVVIH sous traitement, 96 % avaient une charge virale indétectable). La cible 95x95x95 fixée par la stratégie nationale de santé sexuelle n’est donc pas atteinte.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 Des IST bactériennes en hausse depuis plusieurs années. En 2021 par rapport à 2020 : syphilis (stable en CeGIDD et +42 % en médecine générale), Chlamydia trachomatis (+15 %) et gonocoque (+45 % en consultation de médecine générale). De plus, la multirésistance aux antibiotiques des gonocoques, Chlamydiae et mycoplasme se développe et augmente ainsi le risque d’impasse thérapeutique.
 
@@ -1438,7 +1397,6 @@ L’année 2020 se caractérise par l’impact de la crise sanitaire liée à la
 La France a fait le choix d’investir le champ de la santé sexuelle et reproductive sous un angle global et positif et dans un cadre partagé au niveau interministériel par la première Stratégie nationale de santé sexuelle. Elle définit à l’horizon 2030 les grandes orientations nationales en faveur d’une meilleure santé sexuelle et pour en finir avec l’épidémie du SIDA d’ici 2030. Le Plan « priorité prévention » et la feuille de route santé sexuelle 2018-2020 ont porté des mesures qui ont permis de tendre vers les objectifs fixés. Le 1er décembre 2021 a été publiée une nouvelle feuille de route de la stratégie nationale de santé sexuelle : la feuille de route 2021-2024.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 51 -->
 
 ##### La feuille de route 2021-2024 de déclinaison de la stratégie nationale de santé sexuelle se donne pour objectifs prioritaires de :
 
@@ -1463,7 +1421,6 @@ L’arrivée de nouveaux outils de prévention, de dépistage et la possibilité
 La tuberculose est désormais relativement maîtrisée en France en population générale, avec une incidence de 6,4 pour 100 000 habitants en 2021. Cependant, elle persiste de façon plus importante sur certains territoires (25,5 cas/100 000 en Guyane, 12 à Mayotte et 13.2 en Île-de-France) et au sein de communautés vulnérables ou de migration récente. Les catégories de populations les plus touchées sont ainsi les personnes sans domicile fixe (68 cas/100 000), les personnes nées hors de France (32 cas/100 000) et les personnes détenues (44 cas/100 000). Du fait de la pandémie de Covid-19, on observe une chute importante de l’incidence ces deux dernières années, alors qu’elle est en baisse régulière mais faible depuis des décennies, en moyenne de –1,7 %/an au cours des 30 dernières années.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 Afin d’éliminer la tuberculose en tant que problème de santé publique, la France s’est dotée pour la première fois en 2019 d’une feuille de route tuberculose, qui fixe les principales actions à mener à l’horizon 2023. Elle est constituée de 5 axes :
 
@@ -1511,7 +1468,6 @@ Ces crédits regroupent principalement des dépenses d’intervention sous forme
 [^1]: [1] OFDT (2023), Le coût social des drogues : estimation en France, en 2019, Le coût social des drogues : estimation en France en 2019 (ofdt.fr)
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 53 -->
 
 Ils permettent également de financer des dépenses de fonctionnement destinées essentiellement au développement de normes et de référentiels techniques et à la réalisation de mesures ou d’études prévues par certains plans et réglementations (plan national santé environnement, plan radon, plan d’action interministériel amiante, plan interministériel de lutte contre les punaises de lit). La subvention pour charges de service public versée à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses) fait également partie de ces dépenses de fonctionnement.
 
@@ -1538,7 +1494,6 @@ Ainsi, la SNANC permet de poursuivre l’étude individuelle nationale des conso
 Les crédits pour la mise en œuvre du PNNS servent à mener diverses actions sur la thématique nutrition (formation des professionnels de terrain, évaluation, information, innovation, recherche). Ils financent en particulier l’Observatoire de la qualité de l’alimentation pour les quotes-parts relevant de l’Anses et de l’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE). Cet observatoire permet de suivre les évolutions de l’offre alimentaire au cours du temps, à travers la description des produits mis sur le marché, de disposer de paramètres socio-économiques dans un contexte de lutte contre les inégalités sociales, ainsi que d’évaluer l’impact des engagements contractuels pris par le secteur agroalimentaire en matière d’amélioration de la qualité de l’offre alimentaire et l’impact de la mise en œuvre de l’étiquetage nutritionnel (Nutri-Score).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 Il s’agit également de favoriser le développement du Nutri-Score en France et à l’international, mais également de permettre l’émergence et la reproduction de bonnes pratiques en matière de nutrition notamment dans les collectivités territoriales et dans les entreprises en mutualisant leurs expériences et en mettant à leur disposition des outils et des formations validés PNNS. Les travaux sur les impacts de la consommation d’aliments ultra transformés et le financement notamment de l’étude de cohorte NutriNet-Santé qui permet d’étudier les relations nutrition-santé ainsi que des débats citoyens organisés par le Conseil national de l’alimentation seront poursuivis. La promotion de l’allaitement maternel est soutenue aussi à travers le développement d’une application de recensement des lieux qui facilitent l’allaitement maternel à l’extérieur du domicile et à l’étude des modalités de déploiement d’un numéro vert de soutien au niveau national.
 
@@ -1575,7 +1530,6 @@ Plans et stratégies de santé publique dans le domaine de la santé-environneme
 - la surveillance de la qualité de l’air extérieur ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 55 -->
 
 - la participation française aux travaux de l’OMS sur santé environnement et au processus OMS-ONU santé environnement transport (processus EHTF et THE PEP - The Transport, Health and Environment Pan-European Programme).
 
@@ -1632,7 +1586,6 @@ Travaux de développement de normes et référentiels qui permettent des contrô
 La subvention pour charges de service public allouée à l’Anses est définie en fonction de l’évolution des missions et de l’activité de l’opérateur.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 Pour 2024, la SCSP versée à l’Anses est augmentée de 2 M€ par rapport à 2023 pour tenir compte notamment des nouvelles missions qui lui ont été confiées en matière de qualité de l’air de de cosmétique.
 
@@ -1670,7 +1623,6 @@ Une attention particulière est également apportée à la démarche qualité du
 En matière de veille et de vigilances sanitaires, le développement du portail des signalements des événements sanitaires indésirables et du système d’information sanitaire des alertes et crises (SISAC) sera poursuivi. En ce qui concerne le portail des signalements, il permet de faciliter la déclaration des signalements par les professionnels de santé et les usagers et de renforcer le traitement de ces derniers par les structures compétentes, ayant pour finalités de contribuer à l’amélioration de la qualité des soins aux usagers par la facilitation de leur signalement. Dans cette acception, le portail contribue donc à outiller la démocratie en santé.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 57 -->
 
 Les dépenses de ce déploiement en matière de système d’information sont retracées dans le cadre de l’action 11.
 
@@ -1703,7 +1655,6 @@ Ces stocks de deuxième niveau, appartenant à la commission européenne, compl�
 Ces crédits couvriront, pour les décaissements réalisés en 2024, la TVA (non financée par l’UE) ainsi que la part du budget financé par l’UE fin 2026 à l’issue du projet (20 %, selon une règle intangible de l’UE).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 #### ACTION (2,0 %)
 
@@ -1743,7 +1694,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 4,1 M€ seront alloués aux comités de protection des personnes (CPP), dont la mission est de veiller à la protection des personnes participant aux recherches impliquant la personne humaine en s’assurant du bien-fondé d’un projet de recherche d’un point de vue scientifique et éthique. Le périmètre d’intervention de ces comités concerne l’ensemble des recherches impliquant la personne humaine. La loi n° 2012-300 du 5 mai 2012 relative aux recherches impliquant la personne humaine, dite Jardé, a ajouté les recherches interventionnelles au périmètre d’action des CPP initialement restreint aux recherches interventionnelles. L’action des CPP s’inscrit dans le cadre du code de la santé publique, ainsi que des règlements européens sur les dispositifs médicaux (DM), entré en application le 26 mai 2021, sur les essais cliniques des médicaments, entré en application le 31 janvier 2022, et sur les dispositifs médicaux de diagnostic in vitro (DIV) entré en application le 26 mai 2022. Ces règlements prévoient en particulier une augmentation des exigences en termes de délai de l’évaluation éthique des projets de recherche par les CPP et en termes de coordination entre les CPP et l’ANSM dans la conduite de leurs évaluations respectives. L’introduction de délais intermédiaires ou totaux courts pour certains dossiers renforce l’obligation de réactivité et de continuité de service des CPP. Par ailleurs, la mise en place de systèmes d’informations au niveau européen (portails européens) implique un travail d’articulation avec le système d’information national.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 59 -->
 
 0,01 M€ seront alloués à l’Union nationale des associations pour la défense des familles et de l’individu victimes des sectes (UNADFI) pour tout ce qui concerne le volet « santé » des pratiques non conventionnelles à visée thérapeutique, notamment pour le financement d’une action d’expertise sur le phénomène sectaire et ses évolutions dans le secteur de la santé (veille des dérives sectaires dans le domaine de la santé, mise à disposition d’un fonds documentaire, recueil de la parole des usagers et information de la Direction Générale de la Santé sur ces pratiques émergentes).
 
@@ -1766,7 +1716,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 Compte tenu du succès de l’édition 2022 (3 projets sur l’antibiorésistance retenus pour un montant total de 582 k€), une augmentation de l’enveloppe allouée en mesure nouvelle pour passer de 0,2 à 0,25 M€ a été requise. Cette augmentation garantit la capacité à financer chaque année, en autonomie, un projet sur l’antibiorésistance.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p060-t161 pages=60 -->
 - **Titre** : ACTION 18 – Projets régionaux de santé
@@ -1811,7 +1760,6 @@ Cette action, qui finance notamment l’Agence de santé du territoire des îles
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 61 -->
 
 ##### Conception des politiques d’offre de soins et actions de modernisation (3,35 M€ en AE et CP)
 
@@ -1834,7 +1782,6 @@ La dotation versée à l’agence de santé de Wallis-et-Futuna est portée à 4
 La différence de 1,3 M€ entre les AE et les CP correspond à la neuvième annuité de remboursement du prêt d’un montant de 26,67 M€ consenti par l’Agence française de développement fin 2015 pour apurer la dette de l’Agence de santé (remboursement qui s’étale sur une durée de 20 ans).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 ##### Agence du Numérique en Santé (0,5 M€ en AE et CP)
 
@@ -1853,7 +1800,6 @@ Le principe d’une budgétisation distincte de ces dépenses a été actée en 
 Les crédits de T2, d’un montant de 1,3 M€, ressortent en augmentation de 0,3 M€ en LFI 2024, afin de tenir compte de la revalorisation du régime de rémunération des membres des jurys (arrêté du 1er août 2023). Ils permettront de couvrir le montant annuel des dépenses liées à la rémunération des jurys mobilisés dans le cadre des certifications professionnelles.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 63 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1887,7 +1833,6 @@ Les crédits de T2, d’un montant de 1,3 M€, ressortent en augmentation de 0
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p064-t140 pages=64 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1906,7 +1851,6 @@ Les crédits de T2, d’un montant de 1,3 M€, ressortent en augmentation de 0
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Opérateurs Programme n° 204 65 -->
 
 ## Opérateurs
 
@@ -1941,7 +1885,6 @@ L’ambition de cette stratégie est d’améliorer le service rendu aux personn
 - s’assurer que les progrès bénéficient à tous.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Opérateurs PLF 2024 -->
 
 Deux ans et demi après le lancement de la stratégie, le bilan intermédiaire témoigne des avancées d’ores et déjà réalisées.
 
@@ -1970,7 +1913,6 @@ Concernant les seules actions sous pilotage de l’Institut, sur les 95 actions 
 Parallèlement à la mise en œuvre de cette stratégie, l’Institut assure l’entièreté des missions qui lui ont été confiées dans une logique d’amélioration continue des dispositifs particulièrement structurants qui ont été mis en place notamment dans le cadre des précédents plans cancer.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Prévention, sécurité sanitaire et offre de soins Opérateurs Programme n° 204 67 -->
 
 Par ailleurs, un nouveau contrat d’objectifs et de performance (COP) de l’Institut National du Cancer a été établi pour la période 2021-2025, tenant compte des orientations portées par la stratégie décennale.
 
@@ -2009,7 +1951,6 @@ En 2023, à mi-parcours, la mise en œuvre de la feuille de route 2021-2025 de l
 La dotation 2024 de l’opérateur est recalibrée au regard du niveau de son fonds de roulement.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2037,7 +1978,6 @@ La dotation 2024 de l’opérateur est recalibrée au regard du niveau de son 
 ##### MINISTRE CONCERNÉ : AURÉLIEN ROUSSEAU, MINISTRE DE LA SANTÉ ET DE LA PRÉVENTION
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Protection maladie Programme n° 183 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2072,7 +2012,6 @@ Pour mesurer les efforts accomplis, les indicateurs de performance sont axés au
 ##### INDICATEUR 2.2 : Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection maladie Programme n° 183 71 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2107,7 +2046,6 @@ Ce résultat tient au renforcement des équipes dédiées à l’instruction des
 S’agissant de l’instruction des demandes en outre-mer, pour la CGSS de Guyane, dont le territoire concentre 90 % des bénéficiaires de l’AME en outre-mer, le délai de traitement des dossiers s’établit à 51 jours au deuxième trimestre 2023 alors qu’il était de 46 jours au quatrième trimestre 2022. Le délai moyen d’instruction des demandes reste important notamment pour des raisons propres à la région. En effet, l’efficacité de traitement des dossiers est grevée par les délais d’acheminement des demandes à la CGSS notamment depuis les communes les plus isolées (mouvement de grève du prestataire par voie aérienne, priorisation par la compagnie aérienne du fret pour denrées alimentaires ou médicaments).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Protection maladie Programme n° 183 Objectifs et indicateurs de performance PLF 2024 -->
 
 Différentes améliorations de l’outil de gestion des demandes d’AME, planifiées en octobre 2022, ont conduit à des allègements de gestion favorisant l’accélération des délais de traitement. L’impact devrait être observé dès 2023. De surcroît, la mise en œuvre, durant l’été 2023, d’automates allégeant les tâches de saisie des agents instructeurs contribuera positivement à la réduction des délais d’instruction.
 
@@ -2146,7 +2084,6 @@ Pour l’année 2023, il a été demandé aux services de l’agent comptable de
 [^1]: [1] En 2019, la CNAM a traité 359 410 demandes d’AME et en 2022, 490 875, soit une augmentation de 36,6 % des demandes sur la période.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection maladie Programme n° 183 73 -->
 
 #### OBJECTIF 2 – Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
 
@@ -2181,7 +2118,6 @@ Au-delà de ce constat brut, il faut souligner que cet indicateur était jusqu�
 Les victimes exposées dans un cadre professionnel représentant chaque année plus des deux tiers des demandeurs s’adressant au FIVA, ces délais exogènes expliquent les résultats passés, structurellement inférieurs à la cible.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Protection maladie Programme n° 183 Objectifs et indicateurs de performance PLF 2024 -->
 
 Le revirement de la Cour de Cassation en janvier 2023, qui assimile désormais la rente versée par la sécurité sociale à un préjudice exclusivement patrimonial (et non plus de nature mixte, à la fois patrimonial et extrapatrimonial en réparation du déficit fonctionnel permanent) ne permet plus désormais au FIVA de déduire la rente qu’il verse de celle attribuée par la sécurité sociale. Si pour les nouveaux dossiers, cette nouvelle règle tendra, à moyen terme, à supprimer le délai exogène lié à l’attente de la décision de la sécurité sociale, elle a sur le stock de demandes, parfois anciennes, un effet contraire. En effet, à court terme, le FIVA est susceptible de débloquer un nombre important de demandes qui étaient restées en attente de réponse des caisses de sécurité sociale et faire des offres complémentaires qui, s’agissant de demandes anciennes, devrait entraîner une dégradation de cet indicateur en 2023.
 
@@ -2214,7 +2150,6 @@ La crise sanitaire avait eu un impact limité sur cet indicateur compte tenu de 
 La cible, légèrement relevée à 97 % à partir de 2024, est maintenue à ce niveau ensuite. Il semble difficile d’aller au-delà compte tenu de l’aléa résultant de l’absence ou du défaut de qualité des pièces nécessaires au paiement par l’agence comptable nécessitant des relances pouvant entraîner le non-respect du délai réglementaire.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Protection maladie Programme n° 183 75 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2247,7 +2182,6 @@ La cible, légèrement relevée à 97 % à partir de 2024, est maintenue à ce 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Protection maladie Programme n° 183 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p076-t227 pages=76 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2278,7 +2212,6 @@ La cible, légèrement relevée à 97 % à partir de 2024, est maintenue à ce 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Protection maladie Programme n° 183 77 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2307,7 +2240,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Protection maladie Programme n° 183 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -2324,7 +2256,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection maladie Programme n° 183 79 -->
 
 ### Dépenses pluriannuelles
 
@@ -2360,7 +2291,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Protection maladie Programme n° 183 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -2388,7 +2318,6 @@ L’action recouvre plusieurs dispositifs :
 - L’aide médicale pour les personnes gardées à vue (5e alinéa de l’article L. 251-1 du CASF) : l’aide ne finance que la prise en charge des médicaments (dans le cas où la personne gardée à vue n’a pas à sa disposition l’argent nécessaire à leur achat) et les actes infirmiers prescrits (décret n° 2009-1026 du 25 août 2009 relatif à la pris en charge par l’AME des frais pharmaceutiques et de soins infirmiers nécessaires aux personnes placées en garde à vue). Les honoraires de médecins appelés dans le cadre des gardes à vue sont financés quant à eux par le budget du ministère de la justice au titre de la médecine légale. Est également financée l’aide médicale fournie aux personnes placées en rétention administrative, pour les soins prodigués à l’extérieur des lieux de rétention (les autres soins donnant lieu à des conventions entre les préfectures et les établissements de santé).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection maladie Programme n° 183 81 -->
 
 Pour mémoire, le financement de la prise en charge des évacuations sanitaires du Vanuatu est pris en charge depuis 2022 par le ministère de l’Europe et des Affaires étrangères.
 
@@ -2425,7 +2354,6 @@ Les bénéficiaires de l’AME de droit commun s’élèvent à 411 364 au 31 d
 La consommation de soins des bénéficiaires de l’AME a été affectée par la crise sanitaire : le nombre de consommants a diminué de 16 % au deuxième trimestre 2020 par rapport à la même période en 2019. La dépense trimestrielle moyenne par bénéficiaire a diminué de 15 % en 2020 en raison de la hausse des effectifs de bénéficiaires (+12 % en 2020) et de la baisse des dépenses (-5,5 % en 2020). Cependant, il n’est pas possible d’attribuer ces évolutions à la crise sanitaire seule car de nombreuses mesures ont également affecté les dépenses d’AME en 2020 (maintien de droit, modification des conditions d’accès des étrangers à la protection universelle maladie, renforcement des contrôles etc.). En 2021, les bénéficiaires de l’AME ont retrouvé progressivement un rythme de consommation comparable avec celui antérieur à la crise sanitaire : le taux de consommant (c’est-à-dire le nombre de bénéficiaire ayant bénéficié d’au moins un remboursement au cours d’un trimestre donné) est passé de 65 % au dernier trimestre 2020 à 72 % au dernier trimestre 2021 (pour rappel, le taux de consommant entre 2014-2019 s’établissait à 74 %). Cela a entraîné une hausse des dépenses de 9,8 % pour l’AME de droit commun en 2021 (taux de croissance annuel moyen de 1,9 % entre 2019 et 2021). En 2022, le nombre de consommant a continué de progresser : il a augmenté de +8 % au dernier trimestre 2022 par rapport à la même période en 2021 tandis que le taux de consommant s’élevait à 71 %, soit un niveau proche de celui de 2021. Cette croissance modérée explique que l’évolution des dépenses pour l’AME de droit commun ait été moins dynamique (+6,3 % en 2022).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Protection maladie Programme n° 183 Justification au premier euro PLF 2024 -->
 
 L’AME permet la prise en charge en tiers payant des frais de santé de ces personnes vulnérables, en vertu du devoir de solidarité nationale de l’État envers les personnes les plus précaires et dans l’intérêt de la santé publique en évitant la propagation des pathologies. Sont ainsi soignées à l’hôpital des pathologies relevant de l’hépato-gastro-entérologie, pneumologie, diabète, maladie métaboliques, endocrinologie, neurologie médicale ainsi que des affections cardio-vasculaires pour près de la moitié des séjours en médecine. En 2022, l’obstétrique représentait 27 % des séjours hospitaliers et la chirurgie 18 %. Quant aux séances (venue dans un établissement de santé au cours d’une journée, impliquant une fréquence itérative), 54 % concernent la dialyse, 29 % la chimiothérapie et 14 % la radiothérapie.
 
@@ -2461,7 +2389,6 @@ Sur 106 CPAM ou CGSS en 2022, dix seulement concentrent 64 % de la dépense : 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection maladie Programme n° 183 83 -->
 
 ##### Prises en charge au titre des « soins urgents »
 
@@ -2490,7 +2417,6 @@ Des réformes visant à une plus grande efficience et une plus grande maîtrise 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Protection maladie Programme n° 183 Justification au premier euro PLF 2024 -->
 
 En 2019 et 2020, parallèlement aux actions menées en matière de lutte contre l’immigration irrégulière, le Gouvernement a mis en place des mesures pour accentuer les efforts sur la gestion des dispositifs, la régulation de leurs dépenses et renforcer les contrôles dans le cadre de programmes d’actions ambitieux.
 
@@ -2519,7 +2445,6 @@ Ces contrôles sont également renforcés dans le cadre du projet de centralisat
 Les bénéficiaires de l’AME sont intégrés dans les programmes nationaux de contrôle de la Caisse nationale de l’assurance maladie (Cnam), dans le cadre de la lutte contre la fraude.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection maladie Programme n° 183 85 -->
 
 La Cnam met ainsi en œuvre des contrôles ciblés sur les consommations de soins présentant des montants élevés, des anomalies ou atypies, afin de détecter des recours aux soins abusifs ou des utilisations frauduleuses de la carte Vitale ou AME. Des contrôles sont effectués en parallèle auprès des professionnels de santé pour déceler les fraudes lors des prescriptions ou facturations. Ces contrôles concernent l’ensemble des assurés dont les bénéficiaires de l’AME. À ce jour, il en découle des résultats globaux sans identification de la catégorie de droit des personnes contrôlées.
 
@@ -2546,7 +2471,6 @@ Par ailleurs, le service du contrôle médical de l’assurance maladie peut ê
 Il convient de préciser que deux mesures décidées dans le cadre du comité interministériel à l’immigration et à l’intégration du 6 novembre 2019 modifient les conditions d’accès des étrangers à la protection universelle maladie et peuvent conduire à augmenter le recours à l’AME et aux soins urgents. En effet, depuis le 1er janvier 2020, les droits à l’assurance maladie sont maintenus sur une période de six mois après l’expiration des titres de séjour et attestations de demande d’asile des assurés, au lieu de douze mois auparavant. Les personnes qui demeurent sur le territoire au-delà de ces 6 mois deviennent donc potentiellement éligibles à l’AME. En outre, les demandeurs d’asile sont désormais soumis à un délai de carence de trois mois pour l’accès à la prise en charge de leurs frais de santé, à l’instar du délai applicable aux personnes résidant en France depuis moins de trois mois et qui n’exercent pas d’activité professionnelle. Durant ce délai, les demandeurs d’asile peuvent le cas échéant voir leurs frais de santé pris en charge dans le cadre des soins urgents.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Protection maladie Programme n° 183 Justification au premier euro PLF 2024 -->
 
 Enfin, un décret en cours de parution permettra aux services consulaires d’accéder à la base des bénéficiaires de l’Aide médicale de l’État de la CNAM. L’objectif est d’empêcher l’octroi de visa aux « touristes médicaux », en permettant notamment la détection des personnes qui bénéficieraient d’un droit AME en cours, susceptible de laisser supposer qu’elles ont besoin d’être soignées en France et souhaitent que leurs frais de santé soient alors pris en charge.
 
@@ -2577,7 +2501,6 @@ Le poste « produits de santé » connaîtrait encore une baisse de la dépens
 Enfin, le poste « prestations hospitalières » se caractériserait par une évolution légèrement moins importante de la dépense moyenne par rapport à 2023, soit +0,3 %, tandis que le taux de consommants serait encore dynamique pour retrouver sa tendance d’avant-crise, soit +6,4 % en 2024. Au total, le taux d’évolution global du poste « prestations hospitalières » s’élèverait à +8 % en 2024 par rapport à la prévision 2023 sous-jacente à la LFI 2024, après prise en compte de l’évolution du nombre de bénéficiaires de +1,2 %.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection maladie Programme n° 183 87 -->
 
 Par ailleurs, le montant des crédits ouverts pour l’AME de droit commun intègre 20 M€ de moindres dépenses en 2024 au titre des diverses mesures mises en place depuis 2020 : condition de séjour irrégulier de trois mois, dépôt physique des demandes d’AME en CPAM, accès à la base de données Visabio par les CPAM et, prochainement, accès aux services consulaires à la liste des bénéficiaires AME lors de l’instruction des demandes de visa.
 
@@ -2617,7 +2540,6 @@ Cette législation ancienne (1898), qui fut la première législation en matièr
 Les études scientifiques et notamment le rapport de l’INSERM de 1996 ont mis en évidence la nocivité de l’amiante et l’ampleur de la catastrophe sanitaire liée à son utilisation massive. C’est dans ce contexte que l’utilisation de l’amiante a été interdite à partir du 1er janvier 1997 et qu’a été créé le Fonds d’indemnisation des victimes de l’amiante (FIVA), sous la forme d’un établissement public administratif (article 53 de la loi de financement de la sécurité sociale pour 2001).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Protection maladie Programme n° 183 Justification au premier euro PLF 2024 -->
 
 Ce Fonds est chargé d’assurer la réparation des préjudices subis par les victimes de l’amiante. Aussi il apparaît comme un organisme d’indemnisation complémentaire pour les victimes reconnues atteintes d’une maladie professionnelle, et comme l’unique organisme d’indemnisation pour les personnes ne bénéficiant pas d’une couverture contre les risques accidents du travail et maladies professionnelles, notamment les personnes atteintes de pathologies causées par l’amiante du fait de leur exposition à un titre autre que professionnel (familial, domestique ou environnemental).
 
@@ -2648,7 +2570,6 @@ Le conseil d’administration a notamment pour rôle de définir la politique d�
 [^1]: [1] Les montants versés par l’État à ce titre varient en fonction du nombre de dossiers et du nombre d’actions subrogatoires, qui aboutissent en général au stade de la phase amiable, engagées par le FIVA envers les ministères concernés. En 2022, ces recettes ont représenté 10 M€ (dont 59 % versés par la fonction publique d’État).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection maladie Programme n° 183 89 -->
 
 <!-- tableau id=p089-t146 pages=89 -->
 - **Titre** : Tableau des charges et des produits du FIVA de 2019 à 2024
@@ -2686,7 +2607,6 @@ Concernant le nombre de nouveaux dossiers, la baisse est plus limitée : elle e
 S’agissant de la production, le nombre de décisions (offres et rejets) est stable : 9 305 ont été adressées au premier semestre 2023 contre 9 343 en 2022 sur la même période.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Protection maladie Programme n° 183 Justification au premier euro PLF 2024 -->
 
 Du côté des offres, si leur nombre diminue un peu (4 %), il faut souligner que l’effort est porté sur les victimes directes avec une progression de plus de 20 % (soit 3 320 en 2023 contre 2 759 en 2022 sur la période), ce qui illustre la priorité donnée à cette population. Ce résultat a été atteint suite au revirement de la Cour de cassation, en janvier 2023, sur la nature de la rente attribuée par la sécurité sociale (cf supra). En conséquence, le FIVA ne déduit plus la rente versée par les organismes de sécurité sociale de la rente qu’il sert au titre de l’indemnisation du préjudice d’incapacité fonctionnelle, compte tenu des natures désormais complètement distinctes de ces deux rentes. En répercussion, le FIVA a pu débloquer et faire des offres pour les demandes de victimes directes qui étaient encore en attente d’une réponse des caisses de sécurité sociale.
 
@@ -2721,7 +2641,6 @@ Le montant total des charges de l’établissement est ainsi prévu à 402,3 M�
 ##### MINISTRE CONCERNÉ : AURÉLIEN ROUSSEAU, MINISTRE DE LA SANTÉ ET DE LA PRÉVENTION
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2024 -->
 
 Programme n° 379 Présentation stratégique
 
@@ -2756,7 +2675,6 @@ Les trois volets consacrés au soutien de l’investissement dans le système de
 A ce titre, chaque année, la sécurité sociale reçoit une dotation qui correspond à 15,2 % de l’enveloppe prévisionnelle annuelle de la FRR.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national Compensation à la Sécurité sociale du coût des dons de vaccins à des pays de relance et de résilience (PNRR) 93 -->
 
 Présentation stratégique Programme n° 379
 
@@ -2777,7 +2695,6 @@ Chaque mesure du PNRR est accompagnée d’un ou plusieurs indicateurs de suivi,
 ##### INDICATEUR 2.1 : Nombre de places construites ou rénovées en établissement d’hébergement pour personnes âgées
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2024 -->
 
 Programme n° 379 Objectifs et indicateurs de performance
 
@@ -2814,7 +2731,6 @@ L’indicateur retenu (nombre d’établissements soutenus) et les cibles sont c
 Au 31 mars 2023, 1 680 établissements de santé avaient reçu au moins un versement au titre de la dotation « investissements du quotidien » pour un total de 395 M€. La cible du jalon 2023 et ainsi que celle du jalon 2026 sont donc déjà atteintes traduisant le succès du Ségur de la Santé qui aura permis de relancer l’investissement des établissements de santé. L’amélioration apportée est rapidement visible : hausse de +13 % du volume des investissements en 2021, portée par une hausse de l’investissement courant avec, pour la première fois depuis 2013, un infléchissement du taux de vétusté des équipements.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national Compensation à la Sécurité sociale du coût des dons de vaccins à des pays de relance et de résilience (PNRR) 95 -->
 
 Objectifs et indicateurs de performance Programme n° 379
 
@@ -2851,7 +2767,6 @@ L’enveloppe consacrée au financement des projets d’investissement s’élè
 L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la Commission européenne dans le cadre du PNRR (10 au T4 2024 ; 30 au T2 2026), dont l’atteinte conditionne le versement des recettes par la Facilité pour la reprise et la résilience. La cible 2024 a été réévaluée à la baisse lors de sa réactualisation adoptée par le conseil « affaires économiques et financières » (ECOFIN) de la commission européenne le 14 juillet 2023 pour prendre en compte les réalités économiques nouvelles depuis l’adoption du plan initial en 2021. Figurent parmi elles le contexte inflationniste lié au conflit russo-ukrainien et la désorganisation de la chaîne de production.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2024 -->
 
 Programme n° 379 Objectifs et indicateurs de performance
 
@@ -2882,7 +2797,6 @@ Le pilotage opérationnel du dispositif sera assuré par la Caisse nationale de 
 L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la Commission européenne dans le cadre du PNRR (32 000 à horizon 2026), dont l’atteinte conditionne le versement des recettes par la Facilité pour la reprise et la résilience. La cible 2026 a été réévaluée à la baisse lors de sa réactualisation adoptée par le conseil « affaires économiques et financières » (ECOFIN) de la commission européenne le 14 juillet 2023 pour prendre en compte les réalités économiques nouvelles depuis l’adoption du plan initial en 2021. Figurent parmi elles le contexte inflationniste lié au conflit russo-ukrainien et la désorganisation de la chaîne de production.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national Compensation à la Sécurité sociale du coût des dons de vaccins à des pays de relance et de résilience (PNRR) 97 -->
 
 Présentation des crédits et des dépenses fiscales Programme n° 379
 
@@ -2913,7 +2827,6 @@ Présentation des crédits et des dépenses fiscales Programme n° 379
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2024 -->
 
 Programme n° 379 Présentation des crédits et des dépenses fiscales
 
@@ -2946,7 +2859,6 @@ Programme n° 379 Présentation des crédits et des dépenses fiscales
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national Compensation à la Sécurité sociale du coût des dons de vaccins à des pays de relance et de résilience (PNRR) 99 -->
 
 Justification au premier euro Programme n° 379
 
@@ -2969,7 +2881,6 @@ Justification au premier euro Programme n° 379
 Les dépenses de transfert des recettes de la FRR vers la Sécurité sociale sont catégorisées en « dépenses de fonctionnement autres que celles de personnel », s’agissant d’un tuyau de financement particulier de l’Union Européenne vers la Sécurité sociale via le budget de l’État. Il s’agit cependant bien d’une dépense de transfert vers la sécurité sociale, dont l’objet final est de compenser des dépenses d’investissement en faveur du système de santé.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2024 -->
 
 Programme n° 379 Justification au premier euro
 
@@ -2998,7 +2909,6 @@ Programme n° 379 Justification au premier euro
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national Compensation à la Sécurité sociale du coût des dons de vaccins à des pays de relance et de résilience (PNRR) 101 -->
 
 Justification au premier euro Programme n° 379
 
@@ -3037,7 +2947,6 @@ Il permet de contribuer à la compensation à la Sécurité sociale de la majeur
 Cet effort financier, refinancé via la FRR et s’intégrant à l’effort global de 19 Md€ du plan de relance de l’investissement dans le système de santé, est destiné à accélérer la transformation de l’offre de soins dans les territoires et à l’amélioration tant des conditions de travail des professionnels que de l’accueil des usagers.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2024 -->
 
 Programme n° 379 Justification au premier euro
 

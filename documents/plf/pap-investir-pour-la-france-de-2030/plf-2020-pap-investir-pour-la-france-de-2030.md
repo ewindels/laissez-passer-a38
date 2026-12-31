@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Investissements d'avenir
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Investissements d'avenir Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -141,7 +138,6 @@ Le PIA 3 n’est pas structuré par secteur, mais de l’amont (l’enseignement
 Enfin, 500 M€ seront co-décidés avec les régions qui accompagneront à la même hauteur les opérations d'innovation sélectionnées et le développement des entreprises.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Investissements d'avenir Mission 9 -->
 
 Le PIA a pour objectif de renforcer la croissance potentielle de la France, en misant sur l’économie de l’intelligence : enseignement, recherche, innovations économiques et sociales. Il s’agit de consacrer un effort d’investissement exceptionnel, ciblé sur les projets les plus structurants et prometteurs pour l’avenir , au-delà des actions poursuivies par les ministères dans le cadre budgétaire habituel. Le PIA ne poursuit pas d’autres objectifs — égalité des chances et des territoires, aides aux secteurs ou personnes en difficulté —, pour légitimes qu’ils soient, même s’il peut y concourir.
 
@@ -171,7 +167,6 @@ Les autorisations d'engagement correspondant à l'intégralité du PIA 3 ont ét
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Investissements d'avenir Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### POUR INFORMATION, RÉPARTITION DU PIA 3 PAR OPÉRATEUR AU 30 JUIN 2019
 
@@ -197,7 +192,6 @@ Il englobe intégralement le troisième volet du programme d’investissements d
 Un suivi transversal est effectué afin d’évaluer l’atteinte des objectifs et de soutenir les ministères dans la mise en œuvre des actions de transformation. De plus, en cohérence avec le principe général de réallocation des crédits du GPI, la programmation pluriannuelle présentée peut être modifiée annuellement notamment dans le cas de réallocations vers ou depuis d’autres actions du GPI. Les premiers travaux en la matière ont été mis en œuvre au cours de l’année 2019 pour tirer les enseignements de la première année de déploiement du GPI. Ils ont vocation à traduire le principe de pilotage par la performance et d’actualisation en fonction des priorités stratégiques d’investissement du gouvernement. Parmi les actions relatives à la mission Investissement d’avenir, le GPI contribuera au financement du projet de réacteur Jules Horowitz (RJH) pour + 50 M€, au financement du plan batteries électriques et au plan hydrogène. Ce processus se poursuivra pour les prochains exercices budgétaires et pourra s’appuyer sur une période d’évaluation des actions du GPI plus longue pour en mesurer les résultats.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Investissements d'avenir Mission 11 -->
 
 La répartition des enveloppes du PIA 3 au sein des différentes initiatives du GPI est présentée dans le tableau infra. Elle intègre également un montant de 33,5 M€ en AE=CP ouverts par la loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018 sur le programme 423.
 
@@ -221,7 +215,6 @@ La répartition des enveloppes du PIA 3 au sein des différentes initiatives du 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Investissements d'avenir Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -258,7 +251,6 @@ La répartition des enveloppes du PIA 3 au sein des différentes initiatives du 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Investissements d'avenir Mission 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -291,7 +283,6 @@ La répartition des enveloppes du PIA 3 au sein des différentes initiatives du 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Investissements d'avenir Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p014-t208 pages=14 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -336,7 +327,6 @@ La répartition des enveloppes du PIA 3 au sein des différentes initiatives du 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 421 -->
 
 ### PROGRAMME 421
 
@@ -352,7 +342,6 @@ La répartition des enveloppes du PIA 3 au sein des différentes initiatives du 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -375,7 +364,6 @@ Le programme 421 « Soutien de l'enseignement et de la recherche » s'intègre
 L'année 2020 permettra la poursuite des actions entreprises depuis 2018 afin d'assurer le financement des dispositifs en cours de mise en œuvre ainsi que les besoins issus des nouvelles vagues d'appels à projets en cours de lancement. Les crédits de paiement  (CP) demandés pour l'exercice 2020 s'élèvent ainsi à 435 M€, dont 100 M€ en fonds propres.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Soutien des progrès de l'enseignement et de la recherche PRÉSENTATION STRATÉGIQUE Programme n° 421 17 -->
 
 <!-- tableau id=p017-t159 pages=17 -->
 - **Titre** : TABLEAU PRÉVISIONNEL ACTUALISÉ DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIENT L’ÉTAT ET LES OPÉRATEURS.
@@ -409,7 +397,6 @@ Outre les objectifs stratégiques du programme, les 7 conventions conclues en 20
 ### INDICATEUR Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -447,7 +434,6 @@ Les montants en valeur absolue ont sensiblement évolué en 2018 et en 2019 (chi
 A partir de 2020, lors du démarrage effectif des projets des lauréats des appels à projets «  Dispositifs territoriaux pour l’orientation vers les études supérieures » et « MOOC et solutions numériques pour l’orientation vers les études supérieures » de l'action TIP, au moins 117 établissements vont collaborer avec des établissements d'enseignement supérieur et au moins 772 établissements seront impliqués avec des entreprises et des associations. Néanmoins, ces estimations ne sont pas exhaustives à ce jour et sont encore vouées à évoluer.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Soutien des progrès de l'enseignement et de la recherche OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 421 19 -->
 
 ### OBJECTIF
 
@@ -485,7 +471,6 @@ S'agissant du premier sous-indicateur, le classement de l’Université de Leide
 L’indicateur a connu une évolution positive à la baisse depuis 2011-2012, traduisant une amélioration de l’impact scientifique des 10 premières universités françaises identifiées dans le classement de 2011-2012. Cette évolution positive s’explique en partie par les fusions suscitées par le PIA. Pour 2020, une amélioration est notamment à prévoir au regard de la création de l’Université de Paris.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Le retrait par rapport à l’indicateur de 2018 s’explique par la forte montée en puissance des universités asiatiques et australiennes dont le nombre total et l’impact des publications augmente régulièrement. C’est ainsi que le nombre d’universités chinoises dans les 100 premières places du classement de Leiden est passé de 3 à 8 entre 2011-2012 et 2019 (6 en 2018), ainsi que 3 à 5 pour les universités australiennes par exemple.
 
@@ -524,7 +509,6 @@ Les évolutions sont conformes à deux phénomènes concomitants :
 - d'autre part, l’émergence de nouveaux acteurs d’excellence académiques (notamment chinois) et de leurs publications, qui entraîne mécaniquement une minoration de l’effet mentionné précédemment, et explique la progression limitée observée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Soutien des progrès de l'enseignement et de la recherche OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 421 21 -->
 
 ### OBJECTIF
 
@@ -553,7 +537,6 @@ L’action 3 « Équipements structurants de recherche » du PIA 3 n’a pas e
 Les montants présentés correspondent au cofinancement des EQUIPEX des PIA 1 et 2 rapporté à leur financement total (montant contractualisé en dotations consommables au titre des équipements + cofinancements). Le montant des cofinancements au 30 juin 2019 s’élevait à 330 M€ pour un montant total de 919  M€, soit 35,6 % environ. Ce ratio à fin 2018 s'élevait à 35 %. Considérant l'exécution des années précédentes, avec une activité plus soutenue au 2e semestre, la prévision pour 2019 est maintenue à 37 %. L'augmentation en 2020 tient compte de la mise en œuvre de l'action du PIA 3.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -590,7 +573,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des PIA 1 et
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien des progrès de l'enseignement et de la recherche Programme n° 421 23 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -625,7 +607,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des PIA 1 et
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p024-t226 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -640,7 +621,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des PIA 1 et
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -660,7 +640,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des PIA 1 et
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -692,7 +671,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des PIA 1 et
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -726,7 +704,6 @@ Deux vagues d’appels à projets ont été lancés en 2017 et 2018 (clôturées
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 02 %
 
@@ -770,7 +747,6 @@ Ces 4 instituts 3IA sont labellisés pour une période initiale de quatre ans, a
 Deux nouveaux dispositifs ont  été lancés en 2019 : un programme consacré au développement de solutions agronomiques permettant de ne pas recourir aux pesticides dans le cadre d'un appel à projets "Cultiver et protéger autrement" à hauteur de 30 M€ ouvert jusqu'en décembre 2019 ainsi qu'un programme dédié à la recherche dans le domaine du sport de très haute performance à hauteur de 20 M€, ouvert jusqu'en octobre 2019. Des appels à projets dans le domaine de la santé (maladies rares, antibiorésistance) devraient également être publiés d'ici la fin de l'année 2019.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 29 -->
 
 <!-- tableau id=p029-t152 pages=29 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -814,7 +790,6 @@ Le couplage de cette action avec le volet thématique de l’action « Programm
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 04 %
 
@@ -857,7 +832,6 @@ En complément, l'action a déjà porté un soutien à des projets au titre des 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 31 -->
 
 Cette action, encadrée par la convention du 14 février 2017 entre l’État et l'ANR et dotée de 300 M€ de dotations décennales, est susceptible d’être abondée par l’action « Grandes universités de recherche ».
 
@@ -901,7 +875,6 @@ Caisse des dépôts et consignations, est dotée de 400 M€ ouverts en crédits
 L’action vise à renforcer l’autonomie des universités, des écoles ou de leurs regroupements en soutenant les établissements qui souhaitent expérimenter de nouveaux modes de gestion leur permettant de valoriser l’ensemble de leurs compétences et de leurs actifs. Il s’agit de leur donner les moyens d’exercer au mieux leurs missions et de renforcer leur attractivité en tirant le meilleur parti de leur patrimoine matériel et immatériel, en faisant évoluer leur modèle économique et en diversifiant leurs ressources.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Il est prévu à cet effet que le PIA 3 intervienne en fonds propres (inscrits au capital social de la société et le cas échéant en prime d’émission) ou quasi fonds propres (en comptes courants d’associés), selon le principe de l’investisseur avisé, dans des sociétés adossées à des établissements d’enseignement supérieur et de recherche publics ou privés à but non lucratif, afin de développer des activités qui revêtent une dimension stratégique  : la gestion et la valorisation du patrimoine universitaire, le développement de la formation continue, qui constitue un important enjeu socio-économique, l’exploitation de plateformes technologiques partagées, d’hôtels d’entreprises ou encore d’incubateurs, la valorisation de collections, la vente de produits ou de services issus de la recherche (logiciels, outils d’aide à la décision, analyses de bases de données, etc.).
 
@@ -939,7 +912,6 @@ L’orientation des élèves vers les études supérieures : deux appels à pro
 - « Dispositifs territoriaux pour l’orientation vers les études supérieures », doté de 70 M€. Il encourage la constitution sur les différents territoires d’écosystèmes de l’orientation qui fédèrent l’ensemble des acteurs de la formation, de l’emploi, de l’information et du conseil en orientation, autour d’un même objectif : mettre à la disposition des élèves et de leurs familles tous les éléments d’information nécessaires sur les formations, leurs attendus et leurs débouchés professionnels, les accompagner dans l’élaboration d’un projet de poursuite d’études et les aider ainsi à faire les meilleurs choix à l’entrée dans l’enseignement supérieur. La vague 1 a permis de sélectionner 8 lauréats pour un montant de 37,4 M€ ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 33 -->
 
 - « MOOC – solutions numériques pour l’orientation vers les études supérieures », doté de 10 M€. Il vise à développer à l’échelle nationale des outils et des ressources numériques de qualité destinés à améliorer la transition « bac-3/bac+3 », à aider les futurs étudiants à s’orienter vers les filières les plus adaptées à leur profil et à leur projet et à augmenter ainsi leurs chances de réussite dans les formations supérieures. La vague 1 a permis de sélectionner 12 lauréats pour un montant de 5 M€ après instruction de 41 dossiers de candidatures.
 
@@ -960,7 +932,6 @@ Le soutien des campus des métiers et des qualifications les plus innovants pour
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -979,7 +950,6 @@ Le soutien des campus des métiers et des qualifications les plus innovants pour
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 422 -->
 
 # Valorisation de la recherche
 
@@ -997,7 +967,6 @@ Le soutien des campus des métiers et des qualifications les plus innovants pour
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Valorisation de la recherche Programme n° 422 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1031,7 +1000,6 @@ A ce titre, l'année 2020 sera marquée par la poursuite de la mise en œuvre et
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Valorisation de la recherche Programme n° 422 37 -->
 
 Outre les objectifs stratégiques du programme, les conventions qui lient l’État à Bpifrance, la CDC, à l’ADEME et à l’ANR précisent :
 
@@ -1054,7 +1022,6 @@ Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnemen
 ### INDICATEUR Taux de réussite commerciale des démonstrateurs
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Valorisation de la recherche Programme n° 422 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1093,7 +1060,6 @@ Le nombre de brevets déposés par an en France est de l’ordre de 16 000. Les
 A titre d'illustration, de 2012 à 2018, les SATT ont déposé 2352 brevets, les IRT 287 brevets de 2012 à 2018 et les ITE 407 brevets de 2014 à 2018. En 2017, les SATT, les IRT et les ITE avaient déposé 515 brevets et 510 en 2018. Cette tendance semble se confirmer à mi-année 2019 et devrait peu évoluer en 2020. En effet, si des progrès sont constatés pour les ITE et les IRT, les SATT ont atteint un niveau d'intervention qui devrait se stabiliser à court terme.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Valorisation de la recherche Programme n° 422 39 -->
 
 ### INDICATEUR Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres
 
@@ -1148,7 +1114,6 @@ Mode de calcul : le taux de remboursement des avances remboursables traduit la 
 Formule de calcul = Cumul avances remboursables remboursées au 31-12-N / Cumul avances remboursables versées au 31-12-N.  La méthode de calcul a été affinée (périmètre limité à l’action « démonstrateurs »), ce qui implique un réajustement de la chronique sur 2017 et 2018.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Valorisation de la recherche Programme n° 422 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1157,7 +1122,6 @@ Les remboursements d’avance sont pour l’essentiel encore à venir compte ten
 Les premiers décaissements de la partie PIA 3 du programme démonstrateurs auront lieu en 2020.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Valorisation de la recherche Programme n° 422 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1190,7 +1154,6 @@ Les premiers décaissements de la partie PIA 3 du programme démonstrateurs auro
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Valorisation de la recherche Programme n° 422 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1219,7 +1182,6 @@ Les premiers décaissements de la partie PIA 3 du programme démonstrateurs auro
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Valorisation de la recherche Programme n° 422 43 -->
 
 <!-- tableau id=p043-t226 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1237,7 +1199,6 @@ Les premiers décaissements de la partie PIA 3 du programme démonstrateurs auro
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1255,7 +1216,6 @@ Les premiers décaissements de la partie PIA 3 du programme démonstrateurs auro
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 45 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1287,7 +1247,6 @@ Les premiers décaissements de la partie PIA 3 du programme démonstrateurs auro
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1323,7 +1282,6 @@ Le développement de start-up ambitieuses à forte intensité technologique (dee
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 47 -->
 
 ### ACTION n° 02 %
 
@@ -1374,7 +1332,6 @@ En 2018, un Appel à Manifestation d'Intérêt (AMI) dédié à ce nouveau fonds
 Cette action, dotée de 1 500 M€, comporte trois volets : territoires d’innovation, démonstrateurs et nucléaire de demain.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Elle est encadrée respectivement par la convention du 10 mai 2017 entre l’État et la Caisse des dépôts et consignations relative au volet « Territoires d'innovation de grande ambition », la convention du 29 décembre 2017 entre l’État et l'Agence de l'environnement et de la maîtrise de l'énergie relative au volet « Démonstrateurs » et la convention du 29 décembre 2017 entre l’État et l'Agence nationale de la recherche relative au volet « Nucléaire de demain ».
 
@@ -1409,7 +1366,6 @@ Ce volet vise à financer des projets de démonstration de solutions et technolo
 Ce volet s'inscrit par ailleurs dans un objectif de neutralité carbone à l’horizon 2050 et de valorisation du potentiel français de développement de l’économie verte, tout en préservant la biodiversité, la qualité de l’air, les ressources en matières, en énergie et en eau, en cohérence avec la Stratégie Nationale Bas Carbone (SNBC) et le Plan national d’adaptation au changement climatique (PNACC).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 49 -->
 
 Pour atteindre ces objectifs, un accompagnement financier est proposé à des projets de démonstrateurs innovants, portés par une ou plusieurs entreprises, pour développer de nouvelles solutions dans le cadre de la transition écologique et énergétique. Les solutions proposées doivent  apporter une plus-value environnementale étayée, répondre à la demande d’un marché (le niveau de maturité doit permettre une commercialisation ou industrialisation à l’issue du projet), être réplicables rendant ainsi possible leur diffusion dans des contextes similaires.
 
@@ -1438,7 +1394,6 @@ Un soutien en fonds propres est également prévu dans ce volet « Démonstrate
 Ce volet de l’action vise à terminer la construction du réacteur Jules Horowitz et des maquettes critiques et équipements structurants dans le domaine du nucléaire, soit en appui au parc existant, soit pour le développement des réacteurs innovants (petits réacteurs modulaires pour des phases ou des infrastructures de test très amont). Il s’inscrit dans la continuité de l’action « Nucléaire de demain » du premier Programme d’investissements d’avenir, mais doit également permettre d’amplifier les travaux en la matière. L’action recherchera des cofinancements extérieurs en inscrivant la réalisation de ces opérations dans une logique économique recherchant, tant dans les phases d’investissements que de fonctionnement, à maximiser les recettes externes, à rechercher les valorisations hors du domaine nucléaire et à inscrire ces équipements et infrastructures dans une logique de coopérations internationales. Les CP prévus en 2020 sont exclusivement destinés à contribuer à la poursuite du financement du projet RJH.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p050-t152 pages=50 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1473,7 +1428,6 @@ S’agissant du volet « IHU », la convention du 21 mars 2017 entre l’État
 S’agissant du volet relatif aux SATT, l'avenant n°5 du 27 décembre 2017 à la convention du 29 juillet 2010 entre l’État et l'ANR relative au « Fonds national de valorisation » doit permettre d'assurer une couverture plus large du territoire national, notamment les territoires d’outre-mer, par un nombre limité d’expérimentations complémentaires des SATT. 30 M€ au titre du PIA 3 y seront consacrés. Les expérimentations ont aussi vocation à valoriser les technologies développées sur le territoire national à destination des pays du sud, dans la continuité de l’action du CVT Valorisation Sud.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 51 -->
 
 <!-- tableau id=p051-t152 pages=51 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1511,7 +1465,6 @@ Dans la continuité des PIA 1 et 2, cette action vise à accélérer le passage
 Pour 2020, il est prévu de verser 20,525 M€ de CP au plan « Nano 2017 », 4,8 M€ au plan « Nano 2022 » et 12 M€ au projet « calculateurs », soit un total de 37,325 M€ demandés au titre de ces 2 volets du numérique.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 4) Le volet « Transports et mobilité durable », régi par la convention du 15 décembre 2017 entre l’État et l'ADEME, pour lequel 150 M€ sont destinés au financement de projets ambitieux et présentant un fort potentiel de retombées socio-économiques issus des travaux conduits par les structures de recherche et de valorisation de la recherche soutenue financièrement par l’État, dans le domaine des transports et de la mobilité, tous segments confondus, où les efforts en matière de recherche et d'innovation doivent significativement être accrus. Les dossiers relatifs à l’appel à projets, lancé début 2018, sont en cours d’instruction. 3 projets ont d’ores et déjà été sélectionnés et bénéficieront d’une aide à hauteur de 10,2 M€. Cet AAP a été prolongé pour couvrir toute l’année 2019.
 
@@ -1529,7 +1482,6 @@ Pour 2020, il est prévu de verser 20,525 M€ de CP au plan « Nano 2017 », 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 53 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1550,7 +1502,6 @@ Pour 2020, il est prévu de verser 20,525 M€ de CP au plan « Nano 2017 », 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PROGRAMME 423 -->
 
 # Valorisation de la recherche
 
@@ -1568,7 +1519,6 @@ Pour 2020, il est prévu de verser 20,525 M€ de CP au plan « Nano 2017 », 
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1591,7 +1541,6 @@ Le PIA 3 dans le domaine de l’industrie et des services se propose d’accompa
 Suite aux redéploiements opérés depuis 2018, la répartition des enveloppes au sein du programme 423 a sensiblement évolué entre actions et entre opérateurs. Il faut qu'un montant de 33,5 M€ en AE=CP a également été ouvert en loi de finances rectificative pour 2018 depuis les PIA 1 et 2 pour financer les «  Concours d’innovation » du volet Bpifrance, intégrés dans le tableau prévisionnel ci-dessous.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 Accélération de la modernisation des entreprises PRÉSENTATION STRATÉGIQUE Programme n° 423 57 -->
 
 <!-- tableau id=p057-t173 pages=57 -->
 - **Titre** : TABLEAU PRÉVISIONNEL ACTUALISE DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS ENTRE L’ÉTAT ET LES OPÉRATEURS
@@ -1624,7 +1573,6 @@ Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnemen
 ### INDICATEUR Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC)
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accélération de la modernisation des entreprises Programme n° 423 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1673,7 +1621,6 @@ Trois ans après leur création, 75 % des entreprises sont encore en activité d
 L'objectif pour 2019 et 2020 est de maintenir ce taux supérieur ou égal à 15 % pour les entreprises créées dans le cadre du PIA. A ce jour, aucune entreprise n'était en cessation d'activité.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accélération de la modernisation des entreprises Programme n° 423 59 -->
 
 ### INDICATEUR Investissements en capital innovation en proportion du PIB
 
@@ -1724,7 +1671,6 @@ Mode de calcul : Nombre de partenaires impliqués dans des projets PSPC en N-1 
 Les décisions du Premier ministre mentionnent tous les partenaires qui sont liés par un accord de consortium dans le cadre de cette action PIA. Bpifrance contractualise ensuite avec chacun des partenaires. La cible « partenaire privé » inclut les EPIC, les associations et tout autre partenaire ayant une activité similaire à celle d’une entreprise
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accélération de la modernisation des entreprises Programme n° 423 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1733,7 +1679,6 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 Selon les données Bpifrance, ce taux de croissance était de 19 % entre 2017 et 2018 (43 partenaires en 2017 et 53 en 2018). En 2019, les partenaires devraient atteindre le nombre de 45, soit une diminution de 15 % par rapport à 2018.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 61 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1774,7 +1719,6 @@ Selon les données Bpifrance, ce taux de croissance était de 19 % entre 2017 et
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1803,7 +1747,6 @@ Selon les données Bpifrance, ce taux de croissance était de 19 % entre 2017 et
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 63 -->
 
 <!-- tableau id=p063-t226 pages=63 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1821,7 +1764,6 @@ Selon les données Bpifrance, ce taux de croissance était de 19 % entre 2017 et
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1843,7 +1785,6 @@ Selon les données Bpifrance, ce taux de croissance était de 19 % entre 2017 et
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 65 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1875,7 +1816,6 @@ Selon les données Bpifrance, ce taux de croissance était de 19 % entre 2017 et
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1913,7 +1853,6 @@ Une nouvelle vague a été lancée début janvier 2019 pour une durée d’un an
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 67 -->
 
 ### ACTION n° 02 %
 
@@ -1943,7 +1882,6 @@ Le dispositif au niveau national a été lancé en novembre 2018 dans le cadre d
 L’action « Accompagnement et transformation des filières » comprend également une partie de fonds propres à hauteur de 500 M€ dédiés à des prises de participation. Ces fonds propres doivent abonder le fonds SPI-Société de projets industriels créé par la convention du 27 novembre 2014 entre l’Etat et Bpifrance relative au PIA (action « Projets industriels d’avenir (PIAVE) »). Ce volet de l’action sera mis en œuvre à compter de 2020.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p068-t152 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1977,7 +1915,6 @@ Le volet « développement de l’offre » vise à accompagner la transition d
 Pour tirer profit des dynamiques de marchés en adaptant l’offre industrielle aux nouveaux usages et en prenant en compte les nouvelles technologies, elle soutient des projets qui développent des nouvelles solutions et pratiques de productions, qu’il s’agisse d’offre technologique nouvelle ou de services innovants. Ces projets stratégiques de R&D (pouvant aller jusqu’à la ligne pilote ou au démonstrateur), portés par une entreprise seule ou entourée d’un consortium, présentent un potentiel de développement économique fort, sur le territoire français et à l’international, et visent à conforter l’excellence de l’industrie française et à constituer un savoir-faire de haut niveau. Ils peuvent par exemple adresser, sans que cette liste soit exhaustive, les problématiques liées à la fabrication additive, aux objets connectés, à la digitalisation de la chaîne de valeur, à l’automatisation, à la transitique, à la robotique, aux nouveaux matériaux et assemblages, au monitoring et au contrôle, à l’efficacité des process de production, à l’adaptation à la transition écologique et énergétique, à la sécurité des systèmes industriels ou aux interfaces homme-machines (réalité augmenté, cobotique…), ainsi que les problématiques spécifiques à l’adaptation d’une technologie de l’industrie du futur aux contraintes et enjeux caractéristiques une filière.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 69 -->
 
 <!-- tableau id=p069-t152 pages=69 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2011,7 +1948,6 @@ Le volet « Ingénierie de formations professionnelles d’offres d’accompagn
 La thématique des "French tech tickets", visant à attirer des talents internationaux en en leur permettant de réaliser leurs projets entrepreneuriaux en France, sera reprise par l'action relative à l'intégration des SATT, incubateurs et accélérateurs. A l'avenir, le volet «French Tech ticket et diversité» ne traitera que de la thématique "diversité" rebaptisé "tremplin" dans le cadre d'un avenant n°1 à la convention en cours de publication. L'objectif est de ce dispositif est de favoriser une plus grande diversité sociale dans l’écosystème de la French Tech. L'appel à projets intitulé « French Tech tremplin », à hauteur de 15 M€, a été lancé en juillet 2019 et se déroulera  en deux temps pour aider les porteurs de projets à démarrer leur entreprise (jusqu'en avril 2020) ou à l'accélérer (12 mois à compter de mi-2020).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p070-t152 pages=70 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2044,7 +1980,6 @@ Dans la continuité du concours mondial d'innovation, de l'appel à projets « 
 Au total, 4 sessions ont été organisées depuis début 2018, avec une priorisation thématique pour chaque session. Pour les 2 vagues du volet national de 2018, les concours d'innovation ont permis de sélectionner 154 dossiers pour un montant total de 90 M€. 2 autres vagues ont été organisées en 2019, la 4ème vague actuellement en cours intègre de manière exceptionnelle une thématique concernant les Jeux Olympiques et Paralympiques de Paris 2024.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 71 -->
 
 <!-- tableau id=p071-t152 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2086,7 +2021,6 @@ En 2018, le FNA 2 a réalisé son premier investissement dans PSL Innovation Fun
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 07 %
 
@@ -2120,7 +2054,6 @@ La gestion du Fonds pour la croissance par l’Internationalisation, doté au to
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 73 -->
 
 ### ACTION n° 08 %
 
@@ -2153,7 +2086,6 @@ Au dernier trimestre 2018, le MC3 a réalisé ses deux premiers investissements 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L'action « Grands défis », dotée de 700 M€, pourra être mobilisée afin de mettre en œuvre certaines recommandations exprimées par Philippe Tibi dans son rapport sur le financement des entreprises technologiques françaises remis au ministre de l’Économie et des Finances ainsi qu’au Secrétaire d’État chargé du numérique en juillet dernier. Dans la logique de ces recommandations, l'action  « Grands défis » pourra être mobilisée à deux titres :
 
@@ -2174,7 +2106,6 @@ La convention associée à la levée de fonds « Global Tech » est en cours d
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 75 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

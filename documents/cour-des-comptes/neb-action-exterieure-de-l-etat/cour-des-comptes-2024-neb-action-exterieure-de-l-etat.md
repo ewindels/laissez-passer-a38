@@ -103,7 +103,6 @@ L’augmentation des crédits concerne les différents postes de dépenses, nota
 [^1]: 1 Les variations sur les montants sont calculées à partir des données en euros.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 2024, contre 5,5 M€ et 4,2 M€ en 2023), le numérique (+23 % en AE, +10 % en CP) et la sécurisation du réseau diplomatique (+16 % en AE, +14 % en CP).
 
@@ -197,7 +196,6 @@ Le budget de la mission connaît une hausse à périmètre courant de 8,96 % en 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### dépenses de la mission par programme - Exécution 2024 (CP, en Md€)
 
@@ -262,7 +260,6 @@ Le montant total des crédits ouverts sur la mission Action extérieure de l’E
 [^2]: 2 Comme annoncé par le Président de la République lors de la clôture des États généraux de la diplomatie, dans son discours du 16 mars 2023. 3 Notamment sur la sécurité et la prévention des conflits, la défense de la démocratie, des droits de l’homme et de l’état de droit, le climat, l’environnement, la santé. 4 Sommet de la Francophonie, sommet en marge des Jeux Olympiques. 5 Logement social, réservation de berceaux, formation et coaching, prestations de santé.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t151 pages=14 -->
 - **Titre** : construction de la LFI 2024 – décomposition tendanciel/mesures nouvelles – détail T2/HT2
@@ -302,7 +299,6 @@ Programme 185 – 42 M€ de mesures nouvelles
 - 4,2 M€ d’augmentation de la dotation de fonctionnement aux EAF/CEF/IFRE ;
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 15 -->
 
 - 6 M€ d’augmentation des crédits alloués aux bourses de mobilité des étudiants étrangers en France en application de l’objectif gouvernemental de doublement des effectifs de boursiers à horizon 2030 ;
 
@@ -343,7 +339,6 @@ Sur le titre 2, le montant des mesures catégorielles nouvelles, arbitrées en L
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### B - Soutenabilité de la programmation de la mission et appréciation de la CBCM
 
@@ -360,7 +355,6 @@ Enfin, sur le programme 185, la CBCM relève une augmentation de 8 % des crédit
 [^6]: 6 La Facilité européenne pour la paix est une construction extra-budgétaire au budget de l’Union européenne, dotée d’un montant de 5,7 Md€ pour la période 2021-2027. Elle finance des actions militaires ou de défense, extérieures à l’UE, et est notamment utilisée pour renforcer les capacités militaires d’Etats-tiers, essentiellement l’Ukraine aujourd’hui. Avec la FEP, l’UE peut contribuer au financement d’interventions conduites par ses partenaires dans le monde entier. Elle finance des missions et opérations militaires, tant en termes d’organisation que d’achats de matériels létaux et non létaux. 7 Cour des comptes, Les services consulaires rendus aux Français de l’étranger, 10 octobre 2024.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 17 -->
 
 #### C - Écarts entre budgétisation 2024 et exécution 2023
 
@@ -398,7 +392,6 @@ Une part importante des dépenses de la mission correspond à des engagements in
 Sur le programme 105, hors dépenses de personnel, 66 % des crédits LFI sont consacrés aux opérations de maintien de la paix et aux contributions à des organisations internationales et européennes, tributaires de contraintes externes (négociations des barèmes de contribution, impact du taux de change notamment).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Sur le programme 151, hors dépenses de personnel, 73 % des crédits LFI sont consacrés à l’aide à la scolarité versée à l’AEFE. Le programme 151 se compose de plusieurs lignes, pour lesquelles les marges de manœuvres sont contraintes (affaires sociales, élections, services publics consulaires), limitant les capacités de redéploiements en cours de gestion.
 
@@ -423,7 +416,6 @@ Depuis lors, et conformément aux recommandations de la Cour, le ministère a re
 [^8]: 8 Présentée au comité de pilotage semestriel du 4 avril 2023. Ce comité complète le dispositif de maîtrise des risques, aux côtés du comité ministériel de maîtrise des risques.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 19 -->
 
 Cependant, il demeure un risque budgétaire pour certaines dépenses de la mission AEE. Il porte sur des dépenses directement réalisées en monnaie locale, mais aussi des dépenses en euros sensibles aux effets du change et des prix9 :
 
@@ -456,7 +448,6 @@ Dans le cadre du PLF 2024, a été budgétée une provision de 24 M€ liée à 
 [^9]: 9 Opérations de maintien de la paix.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Pour les agents expatriés, l’effet change-prix est de 9 M€ en 2024, soit un coût net 2024 de 1,5 M€ en ajoutant l’extension en année pleine 2023 de -7,5 M€. Par ailleurs, le coût-vie des agents de droit local est de 5,4 M€.
 
@@ -491,7 +482,6 @@ Sur le programme 151, la majeure partie des crédits sont programmés en AE=CP (
 - le service public consulaire pour lequel la plateforme d’appels France Consulaire s’est développée en 2024 et couvrait l’ensemble des pays européens et du continent africain soit
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 21 -->
 
 66 % des Français résidant à l’étranger fin 2024 (le décalage des AE=CP s’expliquant par l’annualité des prestations commandées et la montée en puissance de l’expérimentation), - la modernisation de l’administration consulaire, principalement en raison du budget alloué
 
@@ -512,7 +502,6 @@ Les rétablissements de crédits s’établissent à 33,9 M€ en AE et CP.
 Les montants de reports ouverts au titre des crédits 2024 s’élèvent à 49,4 M€ en AE et 36,5 M€ en CP, dont 21,5 M€ en AE et 25,3 M€ en CP au titre des reports de fonds de concours et attribution de produits. Les reports sont ainsi en baisse en AE (-25,7 M€ soit -34 % en AE) mais en hausse significative en CP (+7,2 M€ soit + 25 % en CP) par rapport à 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les ressources extra-budgétaires (14 fonds de concours et 10 attributions de produits) représentent un montant de 33,8 M€ en AE et CP hors reports entrants (contre 37,4 M€ en 2023) et 45,0 M€ en AE et 45,7 M€ en CP reports entrants compris (contre 44,5 M€ en AE et 45,6 M€ en CP en 2023), soulignant ainsi une légère hausse des reports de fonds de concours et attributions de crédits.
 
@@ -537,7 +526,6 @@ Sur le programme 105, elle est alors passée de 81,2 M€ en AE et en CP à 10 M
 La réserve hors titre 2 a été reconstituée, consécutivement au surgel intervenu en juillet 2024. La réserve de précaution du programme 105 a été portée à 32,9 M€, positionnée principalement sur les contributions européennes (16,8 M€) et les opérations de maintien de la paix (OMP 10,0 M€) ; sans impact sur le programme 151, il a porté la réserve de précaution du programme 185 à 14,7 M€, positionnée sur les bourses mises en œuvre par Campus France.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 23 -->
 
 Aucune levée de réserve n’a été exprimée dans le CRG2 en HT2. Dans son avis du 25 septembre 2024, la CBCM fait cependant état de prévisions d’exécution supérieures aux plafonds d’exécution notifiés par note du 11 juillet 2024 mais qui devaient être respectés par redéploiements intra-programme.
 
@@ -569,7 +557,6 @@ Plusieurs points de vigilance avaient été relevés par la CBCM, dans son avis 
 [^10]: 10 Document prévisionnel de gestion des emplois et des crédits de personnel
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La prévision de consommation de la masse salariale a été révisée à la baisse dans le CRG1 par rapport au DPGECP, pour atteindre 1 106 M€ et tenir compte du gain au change de l’IRE, ayant entraîné une sous-consommation de la provision d’inflation.
 
@@ -598,7 +585,6 @@ Des économies de constatation importantes sont intervenues, liées à des appel
 [^11]: 11 Hors titre 2, hors fonds de concours et attribution de produits
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 25 -->
 
 Congo (MONUSCO) : la consommation a atteint 228 M€, amenant une sous-consommation de -21 M€, malgré un décret d’annulation de 37 M€ et un surgel de 10 M€.
 
@@ -627,7 +613,6 @@ Le MEAE a effectué de nombreux redéploiements au profit des établissements à
 [^12]: 12 Les Instituts français à l'étranger, notamment, sont dans leur quasi-totalité des cas des EAF.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les opérateurs ont vu leur SCSP diminuer lors de la publication du décret d’annulation (- ,9 M€ pour l’Institut Français, -1,4 M€ pour Campus France et -3,1 M€ pour l’AEFE). Le niveau élevé de trésorerie des opérateurs leur a permis d’absorber cette baisse de SCSP.
 
@@ -662,7 +647,6 @@ La mission laisse un solde de crédits T2 en fin de gestion de 7,85 M€, dont 0
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 27 -->
 
 ###### 1 - Solde des crédits non consommés HT2
 
@@ -695,7 +679,6 @@ Un manque de CP en fin d’année a entrainé l’utilisation des attributions d
 [^13]: 13 Cour des comptes, Les services consulaires rendus aux Français à l’étranger, 10 octobre 2024.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### E - Appréciation de la budgétisation initiale
 
@@ -716,7 +699,6 @@ Si le ministère fait état de tableaux détaillant les actions mettant en œuvr
 [^14]: 14 Avis du 27 mai 2024 sur le compte-rendu de gestion 1 (CRG1) des dotations HT2 des programmes 105, 151, 185, 209 15 De 2023 16 Avis du 25 septembre 2024 sur le compte-rendu de gestion n°2 (CRG2) des dotations hors titre 2 des programmes du ministère de l’Europe et des affaires étrangères
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 29 -->
 
 ### IV - L’analyse de l’évolution de la dépense et de ses composantes
 
@@ -770,7 +752,6 @@ Toutefois, ces montants ont été modifiés par les mouvements suivants :
 [^17]: 17 Les pourcentages sont calculés à partir des données AEBE.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t138 pages=30 -->
 - **Titre** : mouvements de gestion relatifs aux crédits de titre 2
@@ -808,7 +789,6 @@ L’exécution en gestion s’établit à 1 115 M€18 dont 161,8 M€ de crédi
 [^18]: 18 En incluant les dépenses de titre 2 des opérateurs, cela correspond à des dépenses de personnel totales de 2 021 M€ sur le périmètre de la mission.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 31 -->
 
 <!-- tableau id=p031-t137 pages=31 -->
 - **Titre** : facteurs d’évolution de la masse salariale au sein de la mission
@@ -857,7 +837,6 @@ Le ministère a bénéficié en LFI 2024 d’une enveloppe catégorielle de 12,9
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Source : MEAE – Note : ces mesures concernent l’ensemble du ministère et non pas seulement la mission Action extérieure de l’Etat.
 
@@ -893,7 +872,6 @@ Cette évolution s’expliquait alors par :
 Le plafond d’emplois a été exécuté à hauteur de 12 211 ETPT (8 252 ETPT sur le programme 105, 3 173 ETPT sur le programme 151 et 790 ETPT sur le programme 185). Ceci conduit à un écart entre plafond et exécution de -78 ETPT contre -59 en 2023 et +3 en 2022. Le ministère explique cela par la fermeture de certaines emprises, des délais dans le recrutement de catégories d’agents ainsi que par des difficultés à recruter sur des postes techniques.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 33 -->
 
 <!-- tableau id=p033-t191 pages=33 -->
 - **Titre** : plafond d’emplois et exécution (en ETPT pour la mission)
@@ -958,7 +936,6 @@ Pour l’essentiel, cette hausse s’inscrit dans la continuité de celle de l�
 - la poursuite de l’effort en faveur des plus petits postes et des secrétariats généraux d’ambassade les plus sollicités.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Bien que l’affectation des postes ait été faite en conformité avec les annonces du président de la République, cela ne s’inscrit pas dans le cadre d’une stratégie globale de renforcement de l’action diplomatique. Le ministère indique qu’un schéma pluriannuel d’affectation a été établi par filière et en fonction des priorités dans le plan de recrutement et que des exercices de programmation annuels permettent de répartir les postes obtenus en LFI. Toutefois, comme l’an passé, le ministère n’a pas été en mesure de fournir un document stratégique pluriannuel déterminant les modalités de répartition des postes. Sa démarche s’inscrit ainsi dans une gestion par à-coups, l’exercice de répartition et programmation ne s’effectuant qu’une fois le nombre de postes obtenus en LFI connu.
 
@@ -983,7 +960,6 @@ En 2023, le motif principal de recours à des contractuels était le calendrier 
 La Cour ne peut donc que réitérer sa recommandation de mettre en place une stratégie pluriannuelle mettant en avant des objectifs lisibles et concrets. Comme indiqué l’an passé, c’est une démarche indispensable pour mieux anticiper les besoins et les ressources disponibles, et concrétiser effectivement la priorité qu’a donné le Parlement au renforcement du ministère.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 35 -->
 
 ###### schéma d’emploi de la mission AEE 2021-2023
 
@@ -1031,7 +1007,6 @@ a) Programme 105
 Les dépenses de fonctionnement sont en augmentation de 6 % en AE et en CP par rapport à 2023 en exécution. Après plusieurs années de baisse, grâce au fonctionnement en budget unique interministériel et à la rationalisation de certaines dépenses (e.g. mutualisation de marchés), les dépenses du programme demeurent affectées plusieurs facteurs : hausse régulière de certaines dépenses (notamment de télécommunications) malgré des renégociations de contrats, inflation des prix de l’énergie et des fluides, recours au gardiennage pour limiter le recours aux personnels expatriés et difficulté de certains postes à se rattacher à des marchés interministériels pour des dépensés récurrentes.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Alors que la mutualisation des fonctions support entre services à l’étranger des différents ministères, sous l’égide des secrétaires généraux d’ambassades, a permis des économies substantielles (6 M€ cumulés de 2020 à 2022 hors titre 2, -332 ETP soit -36,4 M€ d’économies de titre 2), le transfert de crédits en provenance des autres ministères pour assurer cette gestion mutualisée a été défini en 2019 et l’augmentation des coûts afférents pèse depuis sur les seuls crédits du MEAE.
 
@@ -1058,7 +1033,6 @@ En LFI 2024, le titre 6 de la mission représente 1 295,6 M€ en AE=CP, soit un
 Sur l’ensemble de la mission, les dépenses d’intervention ont été exécutées à hauteur de 1 137,4 M€, soit une hausse de 6 % par rapport à l’exécution 2023.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 37 -->
 
 a) Programme 105
 
@@ -1087,7 +1061,6 @@ Les dépenses d’intervention s’établissent à 142,5 M€ en LFI 2024 contre
 - Les aides à la scolarité, avec 113 M€ en LFI 2024 (106 M€ en 2023) dont 111,5 M€ pour les bourses scolaires (+13 M€). Ces crédits ont été renforcés après une baisse destinée à apurer l’excédent de trésorerie de l’AEFE tandis que le dispositif d’accompagnement scolaire des élèves en situation de handicap a été élargi (473 demandes en 2024 contre 249 en 2022). En exécution, 105 M€ de bourses ont été versées en 2024 (104,5 M€ en 2023), soit une sous-exécution de 6 %.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 - Les aides sociales directes, avec un montant d’aides versées stable (14,9 M€ en 2023 et
 
@@ -1116,7 +1089,6 @@ Les crédits d’intervention sont mis en œuvre sous la forme :
 - et des « autres crédits d’intervention » de l’administration centrale et des postes.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 39 -->
 
 <!-- tableau id=p039-t138 pages=39 -->
 - **Titre** : ventilation des crédits d’intervention du programme 185
@@ -1163,7 +1135,6 @@ Entretien lourd à l’étranger
 Les crédits accordés pour l’entretien lourd à l’étranger en LFI s’élevaient à 68,5 M€ en AE et 60 M€ en CP en 2024, soit une hausse de 14 % cette année après +37 % en 2023.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Ces augmentations significatives avaient pour objectif de renforcer l’effort engagé ces dernières années, conformément aux priorités définies dans le schéma directeur immobilier pluriannuel à l’étranger 2020-2025. Celui-ci comprend 188 projets structurants, contre 30 précédemment, comme la relocalisation des services de l’ambassade de Vienne, la rénovation du campus de Canberra, des travaux de rénovation technique de la résidence de Dublin, la rénovation des façades du palais Farnèse, la restauration de la toiture de l’Institut français de Bucarest ou encore la réfection du tombeau de Rois à Jérusalem.
 
@@ -1186,7 +1157,6 @@ b) Les dépenses dans le domaine du numérique
 En LFI 2024, 7,8 M€ en AE et 3,5 M€ en CP de mesures nouvelles ont été alloués à la DNUM afin de mettre en œuvre la stratégie pluriannuelle du ministère, renforcer la sécurité et la modernisation des réseaux et développer des applications ; après 3,6 M€ d’augmentation en AE et CP en 2023. De ce fait, le budget de la DNUM a été porté à 58 M€ en AE et 57,5 M€ en CP en 2024 contre 47,1 M€ en AE (+23 %) et 52,2 M€ en CP en 2023 (+10 %).
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 41 -->
 
 Les dépenses numériques ont bénéficié de redéploiements en fin de gestion pour prendre en charge une augmentation importante des produits numériques, non prévue et non budgétée.
 
@@ -1223,7 +1193,6 @@ Le plan de sécurisation du réseau à l’étranger demeure identique à l’an
 Si seuls 1,7 % des CP n’ont pas été consommés en 2024, un fort écart est notable entre la prévision et la consommation d’AE (12 M€). Le ministère explique cette différence par la création de deux tranches fonctionnelles pour des opérations pluriannuelles de sécurisation au Mali et en Russie, et par l’arbitrage fait d’entamer le renouvellement du parc vieillissant de véhicules blindés, deux décisions qui auraient toutefois pu être anticipées lors de la budgétisation initiale.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### V - Perspectives associées à la trajectoire budgétaire
 
@@ -1263,7 +1232,6 @@ Le montant des charges à payer mis à jour au 2 janvier 2025 est détaillé par
 Les 6,4 M€ de charges à payer, constitués essentiellement de factures non encore réceptionnées ou de services faits réalisés après la fin de gestion, seront exécutés en 2025. Concernant le programme 105, elles comprennent notamment 9,9 M€ au titre de la campagne Marque France.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 43 -->
 
 #### C - Les restes à payer
 
@@ -1301,7 +1269,6 @@ Pour le programme 185, les restes à payer correspondent à des actions de commu
 Pour la période 2023-2024, l’évolution tendancielle des dépenses de la mission AEE, à périmètre courant, augmente de 9 % en AE et en CP (contre 5,4 % en AE et 5,2 % en CP en 2023), ceci avant application des annulations de crédits. L’évolution de l’enveloppe consacrée au HT2 de la mission augmente de 11 % en AE et en CP (4,6 % en AE et 4,3 % en CP en 2023). À périmètre constant, pour l’ensemble de la mission AAE, l’évolution tendancielle est quasi identique, 9 % en AE et en CP en incluant le titre 2, et 11 % en AE et CP hors titre 2.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t158 pages=44 -->
 - **Titre** : évolution tendancielle des dépenses de la mission à périmètre courant et périmètre constant
@@ -1349,7 +1316,6 @@ S’agissant du programme 105, les sous-indicateurs 1.1.1 « Taux de réalisatio
 L’indicateur de performance 2.2 « Dossiers préparés dans le cadre des échéances européennes et des échanges bilatéraux » nourrit le dialogue de gestion entre la DUE et les directions chargées des affaires financières et des RH, notamment pour la planification des effectifs et la budgétisation des moyens, que ce soit en administration centrale ou dans les postes en UE. Il contribue également au dialogue entre la direction et ses donneurs d’ordres pour s’assurer que le flux de commandes soit proportionné aux capacités de la direction.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 L’indicateur 1.2 « Veiller à la sécurité des Français à l’étranger » permet au centre de crise et de soutien d’évaluer son action. Les efforts visant à maintenir, voire renforcer l’audience des outils disponibles en ligne destinés aux voyageurs ont été poursuivis en 2024. Le site « Conseils aux Voyageurs » a fait l’objet de 25 millions de connexions en 2024.
 
@@ -1394,7 +1360,6 @@ Sur le programme 105, 19,1 M€ étaient programmés pour les contributions inte
 [^20]: 20 Programme des Nations unies pour l’environnement (PNUE), Convention Cadre sur les Changements Climatiques (CNUCC), Organisation Météorologique Mondiale (OMM) ou encore à l’Autorité Internationale des Fonds Marins (AIFM)
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 2020, du fait de l’accroissement de l’assiette. En exécution, ce sont 21,4 M€ de contributions qui ont été versées en raison d’ajustements des appels de fonds 2024.
 
@@ -1431,7 +1396,6 @@ dont SCSP : 0,47 Md€
 Source : MEAE
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ### I - Les dépenses fiscales et les fonds sans personnalité juridique
 
@@ -1478,7 +1442,6 @@ Le calcul des subventions pour charges de service public (SCSP) des opérateurs 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### emplois sous plafond prévus et réalisés des opérateurs de la mission Action extérieure de l’État
 
@@ -1543,7 +1506,6 @@ Il est à noter que la trésorerie progresse alors même que l’AEFE a subi une
 Comme l’an dernier, le ministère a indiqué être vigilant quant au niveau de trésorerie des services centraux de l’AEFE et veiller à ce que l’opérateur fournisse un plan de trésorerie lors de chaque conseil d’administration. Le ministère et la direction du budget ont indiqué que le groupe de travail mis en place continuait ses travaux pour optimiser la trésorerie, et identifier des solutions pérennes en matière de financement des investissements immobiliers (mutualisation des excédents entre établissements, appui du niveau central pour les opérations les plus coûteuses, etc.). Parallèlement à cela, les travaux du schéma pluriannuel de stratégie immobilière (SPSI) de l’AEFE sont en cours de finalisation. Ces travaux ayant été entamés il y a plus d’un an, un pilotage précis de la trésorerie est souhaitable afin de répondre aux objectifs stratégiques de l’AEFE mais aussi d’assurer une gestion efficiente des moyens alloués par l’État, d’autant plus que la trésorerie mobilisable augmente également.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### 4 - Démarche de performance
 
@@ -1596,7 +1558,6 @@ Alors que 13 objectifs sur 17 ont été atteints en 2023, et quatre partiellemen
 En 2024, la SCSP de l’Institut français s’établit à 28,3 M€, un montant stable par rapport à la LFI 2023. Après mise en réserve, la SCSP a été notifiée à 27,2 M€. Dans le cadre des annulations de crédit de février 2024, la SCSP a été réduite de 0,85 M€ pour s’établir à 26,33 M€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Les ressources propres représentent 12,24 M€, soit 24 % du total des ressources, contre 3,8 M€ en 2023 (10 %).
 
@@ -1667,7 +1628,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1695,7 +1655,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t127 pages=62 -->
 - **Titre** : Annexe n° 3 : exécution de la mission Action extérieure de l’État
@@ -1759,7 +1718,6 @@ Hors titre 2, les crédits de fonds de concours et d’attribution de produits s
 - Participations diverses aux dépenses du centre de crise et de soutien, 0,05M€.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t114 pages=64 -->
 - **Titre** : La liste des fonds de concours et attributions de produits figure ci-après :
@@ -1822,7 +1780,6 @@ Les montants de reports ouverts au titre des crédits 2024 se sont élevés sur 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Mouvements opérés en cours d’année (transferts, virements, crédits non répartis, ouvertures, annulations, LFR).
 
@@ -1889,7 +1846,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t096 pages=68 -->
 | Entrant sur le programme : | Objet du mouvement › Financement de la commission d’historiens chargée | Objet du programme | Objet du programme | Objet du programme › Soutien de la | AE | CP |
@@ -1936,7 +1892,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t096 pages=70 -->
 | Entrant sur le programme : | Objet du mouvement | Objet du programme |  | Conduite et pilotage des politiques de | AE | CP |

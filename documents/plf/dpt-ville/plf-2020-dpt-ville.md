@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -88,7 +87,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Ville
 
@@ -97,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### VILLE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Ville DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -143,10 +140,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 LA POLITIQUE TRANSVERSALE Ville DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Ville DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -177,7 +172,6 @@ S’agissant des moyens affectés aux QPV, la priorité est donnée à la mobili
 En sus du droit commun, la politique de la ville mobilise des crédits d’intervention «spécifiques», regroupés sur le programme 147 et les crédits de l’ANRU (Agence nationale pour la rénovation urbaine). Ils sont destinés à compléter les actions menées par les politiques de droit commun et à jouer un effet de levier sur ces dernières. Ces crédits spécifiques du programme 147 permettent d’améliorer la territorialisation des politiques sectorielles, de favoriser leur mise en synergie ou soutiennent le développement d’actions à caractère innovant. Ils constituent un complément nécessaire à l’intervention de droit commun.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Ville DPT 11 -->
 
 ### Au-delà de la mobilisation du droit commun, des mesures fiscales renforcées
 
@@ -204,7 +198,6 @@ La politique de la ville étant, par essence, une politique transversale, le chi
 Cependant, des mesures ont été pris pour pallier aux difficultés d’ordre technique et  mieux recenser les dispositifs de droit commun à un échelon infra-communal. La convergence des zonages prioritaires constitue  en  ce  sens  une avancée majeure. L’éducation prioritaire est désormais arrimée à la géographie de la politique de la ville : 86 % des collèges et 84 % des écoles relevant de l’éducation prioritaire sont situés dans les QPV ou à   proximité.  Ce  taux est même de 99 % pour les établissements classés en REP+ (réseau d’éducation prioritaire  renforcé).  Par  ailleurs, les zones de sécurité prioritaire (ZSP) sont positionnées pour 77 d’entre elles (sur 80) sur les QPV  avec une efficacité accrue des services de police et de gendarmerie et des moyens supplémentaires pour la prévention de la délinquance.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Ville DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 Le renforcement de la territorialisation des politiques publiques se traduit également par l’adaptation des systèmes d’information afin d’intégrer la nouvelle géographie prioritaire aux dispositifs de pilotage mis en œuvre par les services. A ce titre, le déploiement d’un outil de géoréférencement déployé par le CGET et qui vise à identifier, parmi les bénéficiaires de dispositifs, la part de ceux qui résident dans les quartiers de  la politique de la ville, permet d’améliorer la qualité des données physico-financières du DPT renseignées par les ministères à l’échelle infra-communale. C’est le cas aujourd’hui pour les dispositifs à destination de personnes bénéficiant d’une aide de l’État (dispositifs d’insertion professionnelle, Garantie Jeunes, Service Civique, etc.)
 
@@ -261,7 +254,6 @@ artistique et culturelle
 OBJECTIF DPT-3055 : Favoriser l’engagement et la mobilité des jeunes
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 13 -->
 
 ## AXE 1 : AMÉLIORER L'HABITAT ET LE CADRE DE VIE
 
@@ -282,7 +274,6 @@ La loi prévoit par ailleurs sur les territoires communaux et intercommunaux con
 S’agissant des transports plus spécifiquement, s’il est primordial d’intervenir au sein des quartiers pour en restructurer le bâti, il est également nécessaire d’agir sur une échelle plus large pour favoriser leur désenclavement. En effet, les quartiers de la politique de la ville sont souvent très éloignés des centres-villes et des bassins d’emploi mais également mal desservis par les transports en commun, alors même que leurs habitants sont souvent dépendants des transports publics. Face à ces enjeux, le ministre de la ville et le ministre des transports ont signé, le 8 février 2017, une convention d'objectifs pour la période 2016-2020. Elle vise à poursuivre et amplifier les efforts de la précédente convention afin de réduire les inégalités de mobilité touchant les habitants des QPV. Elle vise :
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2020 -->
 
 - le développement des connaissances sur les conditions de desserte par les transports collectifs des QPV et les pratiques de déplacements de leurs habitants ;
 
@@ -301,7 +292,6 @@ En Île-de-France, le 6 mars 2013, le Premier ministre a présenté le Nouveau G
 L’amélioration durable du cadre de vie sur le quartier passe certes par des interventions structurelles, mais également par le renforcement de la gestion urbaine de proximité (GUP). Cette dernière rassemble l’ensemble des actions visant à améliorer le fonctionnement global des quartiers par une gestion concertée au plus près des besoins des habitants et de leurs usages. Elle porte sur les enjeux de la propreté, de l’entretien et de la gestion des espaces publics et ouverts au public, d’accompagnement et de régulation des usages de ces différents espaces, mais également de mise à niveau de la qualité des services de proximité (collecte des ordures ménagères, tri sélectif, etc.). La dégradation des conditions de vie des habitants dans les quartiers prioritaires de la politique de la ville (QPV) et le déficit de coordination entre les acteurs concourant à la gestion des espaces dans ces territoires ont fait de la GUP un enjeu majeur pour les habitants des quartiers et pour la pérennisation des investissements réalisés.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 15 -->
 
 Afin d’accompagner les acteurs locaux dans ce domaine, le comité interministériel des  villes (CIV) du 20 juin 2008 avait décidé la mise en œuvre d’un programme de « diagnostics en marchant de la GUP » confié à l’Agence nationale pour la cohésion sociale et l’égalité des chances (Acsé), permettant de dresser un constat partenarial des dysfonctionnements et ressources du territoire ciblé (quartier, sous-quartier) et de proposer des pistes de résolution, en associant des représentants des habitants. Si les diagnostics en marchant ont été reconduits jusqu’à la signature des contrats de ville en 2015, les crédits du programme 147 permettent toujours aux préfectures de département de financer sur l’enveloppe déléguée des diagnostics de GUP, si cela s’avère utile.
 
@@ -328,7 +318,6 @@ La réduction de la concentration des habitants ayant les revenus les plus faibl
 C’est cet objectif que vise l’article 55 de la loi n°2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi « SRU »). Ses dispositions, renforcées dans le cadre des lois n°2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social et n°2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté, font obligation aux communes d’au moins 3 500 habitants (1 500 dans l’unité urbaine de Paris, appartenant à une agglomération ou un EPCI de plus de 50 000 habitants comprenant au moins une commune de plus de 15 000 habitants), de disposer d’un seuil minimal de 20 % ou 25 % de logements sociaux, à l'échéance de 2025, le taux cible étant défini en fonction du taux de tension des territoires sur la demande de logement social. En cas de non respect de leurs obligations, les communes concernées doivent s'acquitter d'un prélèvement, chaque année, en fonction de leur potentiel fiscal et de leur déficit en logement social. Ce prélèvement peut être renforcé, quand les communes ne respectent pas, par ailleurs, le rythme de rattrapage minimal qui leur est assigné sur des périodes de 3 ans  : elles peuvent alors être placées en état de carence par les préfets, la carence permettant aux préfets de se substituer aux maires défaillants, et d'engager des démarches de production sur les territoires (reprise de la délivrance des autorisations d'urbanisme, exercice du droit de préemption urbain, …).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2020 -->
 
 L’application de ce dispositif, renforcé au fil des lois précitées, a permis d’augmenter sensiblement l’offre locative sociale dans les communes où elle était peu présente et ainsi d’en rééquilibrer la répartition entre les communes du territoire. Les communes déficitaires comptent désormais pour près de la moitié de la production annuelle à l’échelle du pays. Les préfets et leurs services sont pleinement mobilisés sur sa mise en œuvre, et s’engagent auprès de toutes les communes déficitaires en logement social, et notamment celles en état de carence et/ou en retard dans leur rattrapage, , pour enclencher des dynamiques vertueuses, en signant par exemple des contrats locaux de mixité sociale. En 2018, près de 200 communes avaient signé un contrat de mixité sociale ou avaient une démarche en cours.
 
@@ -349,7 +338,6 @@ Dans le cadre du PNRU, les PRU ont été signés par les communes, mais la loi d
 Désormais, l'article 17 de la loi de programmation pour la ville et la cohésion urbaine du 21 février 2014, modifiant le code de la construction et de l'habitat (CCH), permet une meilleure articulation entre les projets conduits par l'ANRU et les programmes locaux de l'habitat (PLH).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 17 -->
 
 \2. Au sein des quartiers, une diversification de l’habitat
 
@@ -378,7 +366,6 @@ Depuis la loi « Egalité-citoyenneté » ces conférences sont créées sur l
 - les modalités de la coopération entre les bailleurs sociaux et les titulaires de droits de réservation.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2020 -->
 
 L’article 97 de la loi ALUR, précise que la convention mentionnée à l'article 8 de la loi du 21 février 2014 est élaborée dans le cadre de la conférence intercommunale du logement dès lors que l’EPCI comprend un ou plusieurs quartiers prioritaires de la politique de la ville et fait l'objet d'un contrat de ville, ce qui rend la création de la conférence obligatoire pour les EPCI concernés.
 
@@ -415,7 +402,6 @@ Elle réforme les procédures de demande d’un logement social en introduisant 
 Elle modernise par ailleurs le système national d’enregistrement des demandes de logement social (SNE). Ce système, accessible à tous les bailleurs et réservataires, est géré par un groupement d’intérêt public rassemblant l’État, l’Union sociale pour l’habitat, la fédération des entreprises publiques locales et les représentants des réservataires. Il vise à faciliter le dépôt d’une demande de logement social, possible désormais en ligne, et à améliorer l’information du public et des demandeurs de logement social.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 19 -->
 
 \4. Un soutien à l’amélioration de l’habitat privé
 
@@ -454,7 +440,6 @@ La loi ALUR a d’ores et déjà été appliquée pour traiter le cas particulie
 Le décret n°2015-99 du 29 février 2015 a créé la première opération de requalification de copropriétés dégradées d’intérêt national (ORCOD-IN) dans le quartier du Bas-Clichy. Une convention de mise en œuvre a été signée le 7 juillet 2015 pour organiser l’intervention des différents acteurs publics pour la mise en œuvre de cette opération de grande envergure dont la conduite est confiée à l’Établissement public foncier d’Île-de-France (EPFIF). Par la suite, le décret n° 2016-1439 du 26 octobre 2016 a déclaré d'intérêt national l'opération de requalification de copropriétés dégradées du quartier dit « Grigny 2 » à Grigny en confiant sa mise en œuvre également à l'EPFIF. La convention entre les partenaires a été signée en avril 2017.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2020 -->
 
 D’autres ORCOD-IN sont prévus, l’un dans le quartier du Val Fourré à Mantes-la-Jolie dont l’examen en Conseil d’État est imminent et l’autre en préparation dans le sud-est de la France sur la commune de Nîmes.
 
@@ -485,7 +470,6 @@ Programme 135 : Urbanisme, territoires et amélioration de l'habitat
 L’article 55 de la loi n°2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi « SRU »), modifié par la loi n°2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social, vise à promouvoir la mixité sociale au sein des agglomérations et établissements publics à coopération intercommunale (EPCI), ainsi que dans les communes isolées hors EPCI ou agglomérations de plus de 15 000 habitants et en forte croissance démographique.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 21 -->
 
 A cet effet, la loi susvisée fait obligation aux communes d’au moins 3 500 habitants (1 500 en Île-de-France), membres d’agglomérations ou d’EPCI de plus de 50 000 habitants comprenant au moins une commune de plus de 15 000 habitants, de disposer d’un taux minimal de 25 % de logements sociaux, sauf pour certaines communes dont la situation ne justifie pas un effort de production supplémentaire et pour lesquelles le taux légal est fixé à 20 %. Les communes isolées, lorsque leur situation justifie un effort de production supplémentaire, devront disposer d’un taux minimal de 20 % de logements sociaux. Par ailleurs, la loi du 18 janvier 2013 a fixé à 2025 l'échéance assignée aux communes pour respecter leur obligation en la matière. L’application de ces dispositions renforcées doit permettre d’augmenter l’offre locative sociale et d’en rééquilibrer la répartition entre les communes.
 
@@ -511,7 +495,6 @@ Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -563,7 +546,6 @@ Compte tenu de la nécessité de poursuivre l’effort de production avec un obj
 Cette orientation qui répond à un enjeu d’égalité des territoires se traduit depuis 2014 dans la programmation des aides à la pierre avec la notification des objectifs de logements locatifs sociaux à financer. Ces objectifs, désormais approuvés par le conseil d’administration du FNAP, sont fixés dans chaque région au regard des consultations locales avec les partenaires (élus, bailleurs sociaux et associations) en tenant en compte des obligations de mixité sociale en application de l’article 55 de la loi SRU.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 23 -->
 
 ### INDICATEUR P135-1006-14945
 
@@ -624,7 +606,6 @@ Par ailleurs, 2 mesures vont venir soutenir la réalisation des objectifs par le
 - l’ordonnance loyers du 15 mai 2019 prise en application de la loi ELAN leur offrira la possibilité, si nécessaire, de moduler à la baisse des loyers hors QPV pour loger des ménages ayant des revenus inférieurs à 80% des plafonds de ressources en vigueur pour l’accès aux logements financés par le biais d’un Prêt locatif aidé d’intégration( PLAI).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2020 -->
 
 ### OBJECTIF DPT-140
 
@@ -647,7 +628,6 @@ Afin de contribuer durablement à l'éradication des « passoires énergétique
 Le programme « Habiter Mieux » permet également, pour un gain énergétique de 35 % minimum, de financer les syndicats de copropriétaires, afin d’accompagner la rénovation énergétique des copropriétés fragiles ou   en  difficulté (avec un objectif fixé à 15 000 logements en 2019) et les propriétaires bailleurs, sous réserve d’un conventionnement sous plafond de ressources et de maîtrise de loyers pendant 9 ans.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 25 -->
 
 ### INDICATEUR P135-1009-14837
 
@@ -698,12 +678,10 @@ Concernant la lutte contre l’habitat indigne, le taux prévisionnel de 2019 es
 S’agissant de la lutte contre la précarité énergétique, le gain énergétique demandé pour les travaux financés par l’Anah est d’au moins 25 % pour les opérations réalisées par les propriétaires occupants et d’au moins 35 % pour les opérations dont le maître d’ouvrage est un bailleur ou un syndicat de copropriétaires. Depuis plusieurs exercices il est constaté que le gain moyen généré par les travaux de rénovation thermique approche 40  % et qu’en 2018, 43 % des dossiers présentaient un gain supérieur. La prévision pour 2019 est établie à 44 % et la cible 2020 à 46 % afin de prendre en compte la progression de l'aide de l’Anah en faveur de la rénovation énergétique des copropriétés fragiles pour laquelle le gain demandé est d’au moins 35 %. Il convient de noter que les logements financés dans le cadre de l’aide « Habiter Mieux « agilité » ne sont pas pris en compte dans le calcul de cet indicateur puisqu'ils ne sont pas subventionnés sur la base d'un critère de gain énergétique.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2020 -->
 
 Les interventions de l’Anah se font très majoritairement en habitat individuel. Jusqu’à présent, les aides au syndicat de copropriétaires permettaient principalement de réaliser des travaux de lutte contre l’habitat indigne notamment en OPAH-copropriété dégradée et en plan de sauvegarde. L'aide de l’Anah en faveur de la rénovation énergétique des copropriétés fragiles mise en œuvre à partir de 2017 doit accroître la part des aides aux syndicats dans l’activité de l’Anah. La prévision actualisée pour 2019 du taux de logements financés par l'Anah en copropriété est établie à 23 et la cible 2020 à 35 afin de prendre en compte la progression de cette aide. Notons que le nombre de logements en copropriété financés par l'Anah est en forte progression, 28 000 en 2019 et potentiellement 34 000 en 2020, pour atteindre 38 000 en 2021, alors que la réalisation des travaux est liée à la décision des assemblées générales des syndicats de copropriétaires.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET L'ACCÈS À L'EMPLOI Ville DPT 27 -->
 
 ## AXE 2 : FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET L'ACCÈS À L'EMPLOI
 
@@ -734,7 +712,6 @@ Au-delà de la mobilisation de l’ensemble des dispositifs portés par la missi
 Destinés aux personnes rencontrant des difficultés sociales et professionnelles d’accès à l’emploi, les emplois aidés proposent un parcours d’insertion dans l’emploi qui allie mise en situation professionnelle et actions de formation. En 2020, les efforts se poursuivront pour pérenniser la transformation qualitative des contrats aidés en parcours emploi compétences. Le pilotage des contrats aidés est en effet désormais recentré sur l’objectif premier d’insertion professionnelle, en ciblant les bénéficiaires les plus éloignés du marché du travail.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Ville DPT FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET L'ACCÈS À L'EMPLOI PLF 2020 -->
 
 La réforme se concrétise par la mise en place d’un triptyque emploi-accompagnement-formation  : accompagnement renforcé du bénéficiaire,  sélection des employeurs en fonction de leurs capacités à proposer les conditions d’un parcours insérant, à travers la formation et l’engagement à développer des compétences et les qualités professionnelles du salarié.
 
@@ -759,7 +736,6 @@ En 2018, 3 046 jeunes ont été intégrés dans les 19 centres de l’établisse
 Cette action de mobilisation des dispositifs de droit commun de l’emploi en faveur des QPV se voit renforcée par la nouvelle impulsion donnée à la politique de la ville par la Mobilisation nationale pour les habitants des quartiers, adoptée en conseil des ministres le 18 juillet 2018. Celle-ci fixe des objectifs ambitieux pour les quartiers   en matière d’emploi, notamment à travers la mobilisation du Plan d’Investissement dans les Compétences (PIC).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET L'ACCÈS À L'EMPLOI Ville DPT 29 -->
 
 Doté de 15 milliards d’euros de budget sur 5 ans, le PIC est composé de programmes nationaux et de pactes régionaux négociés entre l’État et les Régions, et associant les partenaires sociaux. Il constitue une opportunité pour développer l’approche compétences dans les parcours de qualification des jeunes et demandeurs d’emploi peu qualifiés. de formation.
 
@@ -782,7 +758,6 @@ L’enjeu est de revitaliser les quartiers prioritaires de la politique de la vi
 Les régimes spécifiques d’exonérations fiscales et sociales applicables dans les zones franches urbaines territoires entrepreneurs (ZFU-TE) visent à favoriser le maintien et le développement des activités économiques et de l’emploi dans des quartiers urbains très défavorisés connaissant les niveaux les plus élevés de handicaps économiques et sociaux.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Ville DPT FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET L'ACCÈS À L'EMPLOI PLF 2020 -->
 
 ### OBJECTIF DPT-143
 
@@ -817,7 +792,6 @@ Dénominateur : moyenne annualisée du nombre de personnes inscrites en catégor
 Les objectifs stratégiques de Pôle emploi sont définis dans la cadre de la convention tripartite État/Pôle emploi/Unédic 2019-2022 dont la négociation n'a pas encore abouti. Cette convention liste les indicateurs stratégiques et les cibles associés pour la période (avec soit des cibles annuelles, soit à des cibles à horizon 2022). Les indicateurs actuels, leurs modalités de calcul et les cibles associées seront dès lors être adaptés en conséquence.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ Ville DPT 31 -->
 
 ## AXE 3 : PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ
 
@@ -840,7 +814,6 @@ La prévention de la délinquance passe également par la transmission des valeu
 En outre, un accord-cadre entre les directions de la protection judiciaire et de la jeunesse (DPJJ), de l’administration pénitentiaire (DAP) et la DSNJ, portant sur l’organisation de la JDC pour les publics relevant de la justice et les mineurs sous protection judiciaire, a été signé le 1er mars 2016. Ce partenariat a pour objectif de sensibiliser les jeunes concernés au respect des obligations du service national et de favoriser l’organisation des JDC au profit des mineurs et des jeunes majeurs au sein des établissements pénitentiaires.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Ville DPT PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ PLF 2020 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -863,7 +836,6 @@ Une cellule de coordination opérationnelle du partenariat (CCOP) conduit des ac
 Depuis septembre 2018, les ZSP trouvent leur prolongement avec la mise en place de 47 quartiers de reconquête républicaines (QRR) : 37 sont situés en zone DCSP, 6 en métropole parisienne et 4 en zone gendarmerie nationale. Chacun de ces QRR dispose d’une stratégie de sécurité spécifique qui engage les partenaires des quartiers ciblés afin de faciliter la résolution des problèmes locaux. Composés de 10 à 35 policiers, les QRR intègrent une cellule de lutte contre les trafics (CLCT) ainsi qu’une cellule du renseignement opérationnel sur les stupéfiants (CROSS). La CROSS alimente en informations la CLCT et lui propose une cartographie des réseaux. Les CROSS se mettent en place progressivement dans les départements qui disposent d’un QRR (30 CROSS au 1er juillet 2019). D’ici 2022, 60 QRR seront mis en place. Dès 2018, 13 circonscriptions de Sécurité Publique bénéficiaient de la création des QRR correspondants pour lesquels 276 policiers étaient affectés en renfort conformément aux engagements ministériels. La seconde vague de 24 nouveaux QRR, lancée en 2019, sera progressivement abondée en effectifs de police au gré des mouvements de personnels entre septembre et décembre 2019.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ Ville DPT 33 -->
 
 ### INDICATEUR DPT-146-5235
 
@@ -917,7 +889,6 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 - l’amélioration de l’information et de l’accueil du public, favorisée, s’agissant des personnes les plus vulnérables, par l’action des brigades de protection des familles (101 brigades de protection des familles (BPF) et 45 brigades de prévention de la délinquance juvénile (BPDJ)), constituées des correspondants territoriaux de prévention de la délinquance (CTP) qui ont pour mission d’apporter aux unités territoriales une expertise dans la gestion des interventions au sein des familles et dans l’orientation sociale qui peut être proposée ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Ville DPT PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ PLF 2020 -->
 
 - la facilitation des dispositifs d’aide aux victimes comme le déploiement des intervenants sociaux en gendarmerie et les partenariats avec les associations de prise en charge des victimes137 intervenants sociaux en gendarmerie (ISG), saisis par les unités de gendarmerie pour les sollicitations pressentant un caractère social avéré) ;
 
@@ -981,7 +952,6 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages, la
 - réactualise en permanence l’analyse des menaces, risques et vulnérabilités, et concentre ainsi les services externes sur les lieux et créneaux horaires sensibles en optant pour la visibilité ciblée (dissuasion) ou la discrétion (recherche de la flagrance) ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ Ville DPT 35 -->
 
 - engage prioritairement les renforts (réservistes ou forces mobiles) dans les zones fortement affectées par la délinquance d’appropriation comme les zones touristiques en période estivale ;
 
@@ -1032,7 +1002,6 @@ Afin d’orienter à la baisse les atteintes aux biens et les cambriolages, outr
 - la lutte contre les réseaux et le blanchiment (offices centraux, services locaux et groupes d'intervention régionaux – GIR).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Ville DPT PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ PLF 2020 -->
 
 ### INDICATEUR DPT-146-8893
 
@@ -1073,7 +1042,6 @@ Le suivi du nombre de victimes de violences physiques non crapuleuses et sexuell
 - le déploiement de dispositifs d’accompagnement des victimes avec, notamment, la mise en place d’une plateforme de signalement des violences sexuelles et sexistes.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ Ville DPT 37 -->
 
 ### OBJECTIF DPT-192
 
@@ -1106,7 +1074,6 @@ L’indicateur retenu permet de retracer l’évolution des manifestations de vi
 Les multi-victimations, caractérisées à partir des déclarations des collégiens lors d’enquêtes périodiques réalisées par la DEPP, complètent les données de l’enquête SIVIS. En 2017, le taux des multi-victimations fortes dans les collèges des réseaux REP+ a baissé de façon sensible par rapport à 2013 (5,8 % en REP+ en 2017, contre 8,7 % pour les collèges alors classés ECLAIR), plus que dans l'ensemble des collèges publics et privés (5,8  % en 2017 contre 6,9 % en 2013).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Ville DPT PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ PLF 2020 -->
 
 ### INDICATEUR P230-11408-347
 
@@ -1149,7 +1116,6 @@ L’éducation au respect d’autrui, à la citoyenneté et à la culture civiqu
 Les équipes d’établissement qui s’engagent dans une démarche globale d’amélioration du climat scolaire peuvent fonder leur action sur un diagnostic établi à l’issue d’une enquête locale de climat scolaire. Les équipes académiques dédiées au climat scolaire les accompagnent dans la mise en place de cette enquête. La relation pédagogique et éducative instaurée entre professionnels et élèves contribue à la qualité du climat scolaire, ainsi que les démarches
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ Ville DPT 39 -->
 
 ### OBJECTIF DPT-164
 
@@ -1188,12 +1154,10 @@ En matière civile ou pénale, prendre connaissance de ses droits et des droits 
 Les maisons de justice et du droit (MJD) ont été conçues comme des sites privilégiés pour la mise en œuvre des procédures judiciaires, apportant des réponses graduées et adaptées au traitement des petits litiges et des infractions par le biais de mesures alternatives aux poursuites. Des actions de prévention de la délinquance et de la récidive, notamment en direction des mineurs et de leurs familles, sont développées au sein des MJD. Elles offrent principalement des services d’aide à l’accès au droit (information juridique et orientation, aide aux démarches). Ainsi, les 147 MJD existant mi-2019, réparties au sein de 30 cours d’appel (66 départements concernés), assurent une présence judiciaire de proximité. En 2018, 757 000 usagers ont été reçus dans l’ensemble des MJD. Ces structures judiciaires locales sont implantées prioritairement (90% d’entre elles) dans les quartiers prioritaires ou à proximité de ceux-ci.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Ville DPT PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ PLF 2020 -->
 
 Par ailleurs, les Conseils départementaux de l'accès au droit (CDAD), que subventionne pour partie le ministère de la justice, animent un réseau de 1 632 points et relais d’accès au droit (PAD et RAD) couvrant l’ensemble du territoire et l’ensemble des publics. Certains PAD sont adaptés à un type de public particulier (jeunes, personnes isolées, détenus, patients hospitalisés sous contrainte, étrangers, etc.). En 2020, l’État poursuivra la démarche d’optimisation du maillage territorial des lieux d’accès au droit. Pour ce faire, il s’agira à la fois d’accompagner la transformation numérique du service public de la justice par un soutien aux publics les plus en difficulté, et de coordonner le réseau des PAD et des RAD avec la constitution du réseau des maisons France Service que la circulaire du Premier ministre du 1er juillet 2019 a engagée. Ainsi les CDAD seront associés au développement des maisons France services, qui délivreront en un même lieu une offre de proximité à l’ensemble des usagers et au sein desquelles seront créées des permanences d’accès au droit.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 41 -->
 
 ## AXE 4 : PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES
 
@@ -1224,7 +1188,6 @@ En cohérence avec les dispositifs développés par les ministères en charge de
 Dans 80 grands quartiers sans mixité sociale, des « cités éducatives » sont mises en place à la rentrée 2019 grâce à la mobilisation de tous autour de l’école. L’équipe à la tête de ces « cités éducatives » élaborera et animera une stratégie pour améliorer les conditions d’éducation dans les quartiers : accueil petite enfance, santé et action sociale, temps péri-et extrascolaires, PRE, etc. En outre, ces cités veilleront à garantir la continuité éducative : implication des parents, enseignants, éducateurs, travailleurs sociaux, mentors, etc.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2020 -->
 
 ### 2. Favoriser l’intégration par la lutte contre les discriminations sociales et culturelles
 
@@ -1257,7 +1220,6 @@ La mobilisation nationale pour les habitants des quartiers du 18 juillet 2018 pr
 - la pratique collective d’un instrument en formation orchestrale est développée en s’appuyant, en particulier, sur l’expérience de deux structures : Démos et Orchestre à l’école. Le nombre de pupitres de Démos passera de 30 à 75 à l’horizon 2021, et le nombre d’orchestres à l’école s’élèvera à 1 480 contre 1 230 actuellement. À terme, 7 500 enfants seront bénéficiaires de la méthodologie de Démos, et 36 500 élèves participeront à un orchestre à l’école. Sur l’année scolaire 2018/2019, l’association Orchestre à l’école a déployé 88 nouveaux projets, dont 18 en QPV représentant au total 226 classes, soit 5 650 élèves de QPV concernés. De même, la Philharmonie de Paris avec « Démos » a permis l’installation en 2018/2019 de 32 orchestres, soit près de 3 000 musiciens, dont 2 500 vivent en QPV.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 43 -->
 
 La mobilisation renforcée des bibliothèques et des médiathèques est également prévue, y compris dans la dimension civique et citoyenne de leurs activités : en 2017, plus de 35 % des contrats territoire-lecture ont porté sur un territoire intégrant majoritairement des quartiers prioritaires.
 
@@ -1278,7 +1240,6 @@ Le programme de réussite éducative est considéré par les acteurs locaux comm
 Les collèges des réseaux de l’éducation prioritaire (REP+ et REP) bénéficient de moyens supplémentaires importants pour accompagner cette politique déployée depuis la rentrée 2015. Elle vise à réduire les écarts de réussite entre les élèves scolarisés dans ces réseaux et les autres élèves, notamment en ce qui concerne l’obtention du diplôme national du brevet (DNB). En 2018-2019, 40 % des collégiens des réseaux d’éducation prioritaire renforcés (REP+) ont en outre bénéficié du dispositif « devoirs faits », temps d’étude accompagné après la classe, proposé aux collégiens volontaires depuis l’automne 2017 et gratuit pour les familles.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2020 -->
 
 ### INDICATEUR P147-992-3123
 
@@ -1321,7 +1282,6 @@ Un des objectifs de la loi Refondation pour l'école est de réduire à moins de
 L’écart entre les établissements REP+ situés à moins de 1 000 m d’un quartier prioritaire et l’ensemble des établissements à plus de 1 000 m de ces territoires demeure toutefois supérieur aux prévisions inscrites initialement au PAP 2016. Ce constat s’explique par le fait que pour que le bénéfice des nouveaux moyens déployés soit maximal, il est nécessaire que les élèves puissent en bénéficier depuis leur entrée en 6ème : ce ne sera donc sans doute pas avant le millésime 2019 du brevet (soit 4 années de collèges) que les effets seront maximaux.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 45 -->
 
 A l'horizon 2020, la cible fixée est ambitieuse puisqu'elle vise une réduction de 2 points de l'écart entre les taux de réussite au brevet en QPV et hors QPV (écart de -9,1). La cible intermédiaire pour 2019 est fixée à 9,5.
 
@@ -1369,7 +1329,6 @@ La rénovation de cet examen a été finalisée pour la session 2018 (arrêté 
 Les écarts observés entre les taux de réussite des élèves de l’éducation prioritaire et ceux des élèves scolarisés hors éducation prioritaire montrent que l’origine sociale pèse sur la réussite au DNB et que le collège ne parvient pas à enrayer complètement les conséquences scolaires des inégalités sociales. C’est pourquoi l’accompagnement des élèves, notamment les plus fragiles, est primordial : la mesure « devoirs faits », qui a vocation à être renforcée pour les élèves qui en ont le plus besoin, constitue de ce point de vue un levier majeur de réduction des écarts de performance.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2020 -->
 
 Les « écarts de taux de réussite entre éducation prioritaire (EP) et hors EP » s’accentuent en 2018, aussi bien entre REP+ et hors EP (-11,7, soit une augmentation de l’écart de 2,9 points par rapport à 2017 après une réduction de 2,1 points entre 2016 et 2017) qu'entre REP et hors EP (-7,3, soit une augmentation de l’écart de 1,4 point par rapport à 2017 après une réduction de 1,5 point entre 2016 et 2017). Ces résultats pourraient en partie résulter de l’évolution des modalités de passation du DNB : alors que l’examen passé en 2017 par les collégiens donnait plus de place au contrôle continu qu’aux épreuves finales passées au mois de juin (respectivement 400 et 300 points), le DNB de la session 2018 rétablit l’équilibre entre les deux modes d’évaluation (400 points chacun). Ce changement a pu accentuer des difficultés préexistantes et persistantes en éducation prioritaire, où les élèves les plus fragiles peuvent rencontrer des difficultés plus importantes dans le cadre d’épreuves ponctuelles.
 
@@ -1397,7 +1356,6 @@ Les indicateurs mesurant les écarts de taux d’encadrement à l’école prima
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 47 -->
 
 Précisions méthodologiques
 
@@ -1453,7 +1411,6 @@ Ces mesures soutiennent l’augmentation de la « proportion d’enseignants a
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -1494,7 +1451,6 @@ Le sous-indicateur qui mesure les écarts du nombre d’élèves par classe entr
 Depuis septembre 2017, l’effort en faveur de l’éducation prioritaire a été considérablement amplifié par le dédoublement des classes de CP en REP+ (rentrée 2017), puis en REP (rentrée 2018), ainsi que d’une partie de celles de CE1 en REP+ (rentrée 2018). Cette mesure a une incidence directe sur le taux d’encadrement des élèves qui y sont scolarisés : ainsi, les écarts de taux d’encadrement entre REP+ et hors EP d’une part, entre REP et hors EP d’autre part, ont augmenté de façon très importante en 2018, passant respectivement de -3,07 à -4,67 et de -1,31 à -3,39. Les prévisions pour 2019 et 2020 prennent en compte le fait que l’année 2019-2020 marque la dernière étape du déploiement de la mesure avec le dédoublement de 700 classes de CE1 en REP+ et de 3 200 classes de CE1 en REP à la rentrée scolaire 2019, ce qui conduit à une nouvelle progression des écarts de taux d’encadrement entre REP+ et hors EP, tout comme entre REP et hors EP en 2019, et à une stabilisation de ces écarts l’année suivante.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 49 -->
 
 Concernant la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en EP », des actions ont été engagées depuis la rentrée 2015 aux niveaux national et académique pour stabiliser ces équipes au travers de mesures de revalorisation notable du régime indemnitaire spécifique des personnels exerçant dans les écoles et collèges de l’éducation prioritaire (REP+ et REP). Ces mesures, et celles auxquelles elles s’ajoutent, tardent néanmoins à produire leurs effets, comme en témoigne la réalisation 2018, en retrait par rapport à la réalisation 2017 (33,2 % contre 33,8 %). L’érosion observée du vivier d’enseignants expérimentés exerçant en éducation prioritaire conduit de ce fait à réviser à la baisse la prévision 2019 et d’ajuster celle pour 2020.
 
@@ -1511,7 +1467,6 @@ Un des enjeux majeurs de la politique sportive est de développer la pratique du
 En revanche, pour 2020, avec la généralisation des Projets Sportifs Fédéraux (PSF) à l’ensemble des fédérations, la lecture des objectifs et indicateurs prévisionnels doit être appréciée avec prudence.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2020 -->
 
 ### INDICATEUR DPT-165-8653
 
@@ -1558,7 +1513,6 @@ L’aide aux territoires socialement défavorisés s’est accrue de +63,3% de 2
 Ce résultat s’explique par les mesures qui ont été prises en 2018 visant à concentrer l’aide sur ces territoires. En effet, suite à la baisse constatée en 2017 sur les zones rurales, il a été décidé d'élargir les territoires dit carencés, le seuil de 1 000 euros (en ZRR) a été étendu aux associations dont le siège social se situe dans une commune inscrite dans un contrat de ruralité ou dans un bassin de vie comprenant au moins 50 % de la population en ZRR. Par ailleurs, il a été affirmé, pour 2018, le caractère exclusif et non plus prioritaire des recrutements à opérer au sein des territoires carencés (pour maintenir le niveau des emplois à 5 070) dans le cadre de l’objectif d’atteindre 50% des crédits d’intervention (incluant le volet équipement).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 51 -->
 
 Compte tenu de l’avancement de la campagne 2019 de la part territoriale (que ce soit via les Directions Régionales ou les fédérations inscrites dans l’expérimentation des Projets Sportifs Fédéraux) les prévisions actualisées pour 2019 sont identiques à celles figurant en prévision initiale 2019.
 
@@ -1596,7 +1550,6 @@ Le taux de licences dans les nouveaux quartiers prioritaires de la politique de 
 Les prévisions actualisées pour 2019 et 2020 se basent sur une progression des taux de licences féminines, dans les quartiers prioritaires de la politique de la ville et des jeunes de 14 à 20 ans ou dans les ZRR plus forte que le taux de licences au plan national.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2020 -->
 
 Le nombre de clubs garantissant l’accueil de personnes en situation de handicap est estimé à 5600 en 2018 contre 5238 en 2017 soit + 6,91% (+ 15,8% en 2017). Sur les 5925 associations dont les fiches ont été mises à jour, 4253 soit une proportion de 71,78 % déclarent accueillir effectivement des personnes en situation de handicap. La réalisation 2018 est estimée à 5600 (71,78% x 7801 clubs inscrits sur Handiguide). Pour 2019, la prévision du nombre de clubs garantissant l'acceuil de personnes en handicap s'élève à 5750. Pour 2020, la prévision est maintenue à 7000 en raison de la refonte d'handiguide qui s'accompagne d'une forte mobilisation du CPSF et des fédérations sportives.
 
@@ -1639,7 +1592,6 @@ Les crédits consacrés à l’EAC et à l’accès à la culture permettent ain
 Le nombre de bénéficiaires des actions d'EAC a significativement augmenté, et l'indicateur relatif à l'effort réalisé à destination des zones prioritaires s'est également amélioré depuis 2012. Cependant, cet indicateur peut varier de façon plus ou moins linéaire, notamment du fait de la révision régulière des zones prioritaires par le ministère de l'Éducation nationale. La dernière refonte de la politique d’éducation prioritaire, instaurant les REP et REP +, est effective depuis la rentrée 2015.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 53 -->
 
 Les DRAC ont travaillé localement avec les structures afin de réorienter une partie de leurs actions vers les territoires qui le nécessitaient. Cet effort s'est traduit par une amélioration notable des résultats de l'indicateur entre 2011 et 2012 qui se poursuit depuis.
 
@@ -1686,7 +1638,6 @@ En 2016, selon la CNAF (source : chiffres-clés des prestations légales 2016),
 En 2016, selon les chiffres publiés par le ministère chargé de l'enseignement supérieur de la recherche et de l'innovation, les étudiants boursiers d’échelon 5 ou plus représentent 12,1% des étudiants.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2020 -->
 
 Le sous-indicateur 1.1.2. permet de mettre en exergue le fait que la part des volontaires bénéficiaires de l’indemnité complémentaire s’inscrit dans une proportion de 7,5 % en 2018 (source : indicateurs du contrat d'objectif et de performance de l'Agence du service civique), contre 8 % en 2017. La prévision actualisée 2019 et la prévision 2020 sont fixées à 7,5 %
 
@@ -1705,7 +1656,6 @@ Ainsi, chaque jeune qui émet le souhait de réaliser une mission de service civ
 Le sous-indicateur 14.1 permet de vérifier que la part des jeunes résidant dans les quartiers prioritaires de la ville (QPV) est représentative de la population générale.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 55 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -1776,7 +1726,6 @@ Le sous-indicateur 14.1 permet de vérifier que la part des jeunes résidant dan
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 57 -->
 
 ### AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1801,7 +1750,6 @@ P137 Égalité entre les femmes et les hommes
 P204 Prévention, sécurité sanitaire et offre de soins
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1836,7 +1784,6 @@ CRÉDITS CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 L’action 01 regroupe l’ensemble des crédits du programme à destination des quartiers prioritaires de la politique de la ville, mis en œuvre dans le cadre des contrats de ville ou de dispositifs spécifiques tels que le programme de réussite éducative et les adultes-relais.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 59 -->
 
 Concentrés sur 1 514 quartiers, dont 1 300 en métropole, répartis sur 859 communes ces crédits sont spécifiquement réservés aux territoires présentant les plus fortes concentrations urbaines de pauvreté.
 
@@ -1873,7 +1820,6 @@ L’action 02 regroupe la subvention de l’Établissement public d’insertion 
 L’action 03 porte la masse salariale des délégués des préfets. Il s'agit de compenser les structures d'origine des agents occupant les fonctions de délégués du préfet de leurs mises à disposition. Par ailleurs, ces crédits comportent le versement de la prime spécifique de fonctions, encadrée par le décret n° 2016-1972 du 28 décembre 2016. Son montant est de 3 700 € par an, il peut être modulé par le préfet de plus ou moins 40 % (soit un montant variant de 2 220 € à 5 180 € pour une année pleine).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 L'action 03 comprenait également certains crédits de fonctionnement spécifique à la politique de la ville. Ces crédits, pour un montant de 2,4 M€ ont été transférés en 2020 à l’Agence nationale pour la cohésion des territoires (ANCT) via un transfert au P112. Il s’agit tout particulièrement des crédits d’études ou d’évaluation, de communication et d’informatique qui sont portés par le niveau national.
 
@@ -1916,7 +1862,6 @@ Bien qu’il ne finance plus d’opérations relatives au logement social en qua
 - il soutient le développement d’une offre équilibrée de logements sociaux sur l’ensemble du territoire et, partant, accompagne la politique visant à réduire la spécialisation sociale des quartiers prioritaires de la politique de la ville tout en répondant aux besoins des ménages dont le logement est reconnu comme prioritaire et urgent par les commissions de médiation (mise en œuvre du droit au logement opposable) ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 61 -->
 
 - il éclaire la décision en apportant son soutien au financement d’études et de diagnostics relatifs à la connaissance des territoires et aux dysfonctionnements urbains et sociaux de secteurs couvrant certains territoires prioritaires de la politique de la ville ;
 
@@ -1949,7 +1894,6 @@ PRÉSENTATION DU PROGRAMME
 Le programme « Infrastructures et services de transport » porte à la fois sur les infrastructures et sur les services de transport routiers, ferroviaires, fluviaux, portuaires maritimes et aéroportuaires, sur la sécurité, la sûreté et la régulation des secteurs économiques concernés, à l’exception de la sécurité du transport maritime (programme 205) et celle du secteur aérien (budget annexe).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La politique nationale des transports, dont la première finalité est de répondre aux besoins de mobilité de notre économie et de nos concitoyens, participe à la transition écologique et énergétique de la France. Dans un cadre résolument intermodal, elle contribue à répondre aux enjeux de préservation de l’environnement et du cadre de vie des Français ainsi que d‘amélioration de la compétitivité de l’économie française, pour laquelle les infrastructures de transport constituent un atout important.
 
@@ -1974,7 +1918,6 @@ Le 6 mars 2013, le Premier ministre a présenté le Nouveau Grand Paris qui asso
 La réalisation du métro du Grand Paris Express en rocade est un projet primordial pour le développement urbain et l’attractivité économique de l’Île-de-France. La Société du Grand Paris a conduit l’essentiel des procédures le concernant, obtenu les déclarations d’utilités publique. Désormais, les travaux sont bien engagés notamment pour les lignes 14 sud et 15 sud. Suite aux résultats des études détaillées et des premiers appels d’offres qui ont fait apparaître la complexité de ce chantier exceptionnel, initialement sous-estimée, les provisions pour risques et aléas ont fortement augmenté. Ainsi l’estimation à terminaison du coût des travaux a été portée à 35 Md€. Dans ces conditions, le Gouvernement a engagé un travail visant à consolider les bases sur lesquelles le déroulement du projet doit être poursuivi. Il a  ainsi décidé d’un nouveau calendrier, annoncé le 22 février 2018. Il prévoit un étalement des mises en service des différentes lignes du Grand Paris Express entre 2024 et 2030. Le projet est ainsi confirmé dans son intégralité, selon un échéancier crédible et réaliste.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 63 -->
 
 Parmi les projets programmés, un certain nombre assure le désenclavement de quartiers prioritaires. Il s’agit, notamment, du prolongement du RER E à l’ouest dans les Yvelines, de la ligne 16 du Grand Paris Express entre Saint-Denis-Pleyel et Noisy-Champs via Clichy-Montfermeil, Sevran et Aulnay (le tronçon jusqu’à Clichy-Montfermeil sera d’ailleurs l’un des premiers mis en service, à l’horizon 2024), du prolongement du T4 à Clichy-Montfermeil qui sera mis en service fin 2019, du T11 dont la phase 1 Épinay-sur-Seine - Le Bourget a été mise en service le 1er juillet 2017 en Seine-Saint-Denis, ou encore le T12 Massy - Évry en Essonne.
 
@@ -2005,7 +1948,6 @@ Cette convention prévoit une gouvernance interministérielle au niveau central.
 Cette politique mobilise traditionnellement, d’une part, les moyens de l’AFITF et, d’autre part, des participations des collectivités locales et des autorités organisatrices de transport. Pour mémoire, l’AFITF est un établissement public à caractère administratif, créé par le décret n°2004-1317 du 26 novembre 2004, modifié par le décret n° 2006-894 du 18 juillet 2006 qui, soit apporte son cofinancement directement au maître d’ouvrage pour les grands projets de SNCF Réseau ou des autorités organisatrices de transport, soit les verse sous forme de fonds de concours au programme 203 pour contribuer à la réalisation notamment des CPER.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Le projet de loi d’orientation sur les mobilités, résultante de l’intense réflexion participative menée dans le cadre des Assises de la Mobilité clôturées le 13 décembre 2017 et des travaux du conseil d’orientation des infrastructures, est en cours d’examen par le Parlement. Mobilisant l’énergie de l’ensemble des acteurs, publics ou privés, nationaux et locaux, utilisant les nouveaux leviers de la technologie, la politique des transports devient une politique globale de la Mobilité. L’objectif est de définir les mobilités de demain qui devront mieux satisfaire les besoins des populations et des territoires, et d’identifier les leviers, afin que ces mobilités du futur soient notamment plus solidaires et permettent de réduire les fractures territoriales.
 
@@ -2040,7 +1982,6 @@ Le programme 123 contribue à tous les axes de la politique de la ville à trave
 L’action n°01 « Logement » vise à accroître qualitativement et quantitativement l’offre de logements sociaux, à accompagner les politiques urbaines d’aménagement et de rénovation, à résorber l’habitat insalubre, à améliorer la sécurité du parc social antillais à l’égard du risque sismique et à mener des opérations d’amélioration et de réhabilitation au sein des parcs privé et public.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 65 -->
 
 La nécessité de dynamiser la politique du logement outre-mer a conduit les ministres des outre-mer et du logement à lancer, au cours du 1er semestre 2019, une conférence associant l’ensemble des acteurs concernés. L’objectif de cette consultation, à la fois au niveau national et au plan local, visait à consacrer de nouvelles orientations et identifier, en ce sens, des solutions afin de mieux répondre quantitativement et qualitativement aux besoins des territoires ultra-marins : les nombreuses propositions recueillies à l’occasion de cette conférence ont ainsi permis d’alimenter l’élaboration d’un Plan logement outre-mer n°2 pour la période 2019-2022 dont il sera fait une déclinaison pour chaque territoire en fonction de ses spécificités.
 
@@ -2081,7 +2022,6 @@ L’aide fiscale à l’investissement outre-mer en direction du logement social
 Cette politique de construction et de réhabilitation de logements sociaux s’accompagne d’un effort important pour réhabiliter le cadre de vie des habitants des quartiers les plus dégradés et pour résorber l’habitat insalubre, en s’appuyant notamment sur les opérateurs nationaux chargés de la rénovation urbaine et de l’amélioration de l’habitat (ANRU et ANAH). Au titre de la politique de la ville, le ministère des outre-mer mobilise les crédits de l’action n°01 « ligne budgétaire unique logement » dans le cadre des opérations pilotées par l’ANRU au titre du programme national de rénovation urbaine (PNRU) et du programme national de rénovation des quartiers anciens dégradés (PNRQAD). 13 conventions pluriannuelles PNRU ont été signées dans les cinq départements d'outre-mer. 11 programmes sont encore en cours. Le programme national de requalification des quartiers anciens dégradés (PNRQAD) de Fort de France (Martinique) n’est pas encore achevé. Par ailleurs, 14 sites ont retenus dans le cadre du Nouveau programme national de renouvellement urbain (NPNRU) de l’ANRU, dont 9 pour lesquels le projet a été validé au 1er août 2019.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Concernant la résorption de l’habitat insalubre, la LBU finance le déficit des opérations publiques de RHI jusqu’à hauteur de 80 % (voir 100 % dans le cas de bidonvilles). À la suite de l’instruction du 31 mars 2014 conjointement signée par le ministère des outre-mer, le ministère des affaires sociales et de la santé et le ministère de l’égalité des territoires et du logement, de nouveaux types d’opérations de lutte contre l’habitat indigne ont été suscités (opérations de résorption de l’habitat spontanée (RHS) par exemple). Fruit d’un travail interministériel auquel le ministère des outre-mer a participé activement, un vade-mecum a été diffusé en juin 2016 afin de guider les acteurs de terrain dans les différentes étapes du processus de traitement de lutte contre l’habitat indigne. Il s’agit d’apporter un éclairage concret sur cette politique, à destination des communes, administrations et associations.
 
@@ -2106,7 +2046,6 @@ Un an après la publication du Livre bleu outre-mer, qui traduit l’ensemble de
 - aux partenariats au-delà du niveau régional, en incluant le niveau départemental et surtout les établissements publics de coopération intercommunale (EPCI) ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 67 -->
 
 - avec la prise en compte de façon transversale des 17 objectifs de développement durable, et plus particulièrement des besoins spécifiques des personnes en situation de handicap et l’approche intégrée de l’égalité femmes-hommes.
 
@@ -2147,7 +2086,6 @@ La politique de l’emploi, dans sa dimension inclusive, vise à dépasser réso
 En 2018, la création du Fonds d’inclusion dans l’emploi (FIE), permettant une mobilisation territoriale renforcée des outils d’insertion que sont les parcours emploi compétences et l’insertion par l’activité économique, a constitué une première étape structurante de mise en œuvre des recommandations du rapport « Donnons-nous les moyens de l’inclusion » remis par Jean-Marc BORELLO à la ministre du travail le 16 janvier 2018. Cette ambition fut renforcée avec l’insertion en 2019 au sein du FIE des entreprises adaptées (aides au poste hors expérimentation et aide à l’accompagnement dans le cadre de la mise à disposition). Par ailleurs, cette ambition fut également prolongée par le déploiement de la stratégie nationale de prévention et de lutte contre la pauvreté ainsi que par la transformation de la politique de l’emploi des travailleurs en situation de handicap. En effet, l’engagement national «  Cap vers l’entreprise inclusive 2018-2022 », qualifié d’historique par le secteur, engage notamment ses signataires  à créer 40 000 emplois supplémentaires en entreprises adaptées (EA) pour les personnes en situation de handicap d’ici 2022, permettant ainsi d’atteindre l’objectif de 80 000 personnes accueillies en EA.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La transformation profonde ainsi amorcée se poursuit également à travers le déploiement du Plan d’investissement dans les compétences (PIC) mobilisant près de 14 milliards d’euros entre 2018 et 2022. Cet investissement constitue un levier majeur pour le développement des compétences des jeunes et des demandeurs d’emploi peu ou pas qualifiés et vise à accroître leurs chances d’accéder au marché du travail, par une transformation et une modernisation de leur accompagnement, en agissant tant par un effort additionnel en termes d’action de formations que par une stratégie de transformation et de modernisation du système et, notamment, de l’accompagnement qui leur est dédié.
 
@@ -2168,7 +2106,6 @@ Cette recherche de complémentarité connaitra une impulsion nouvelle dans le co
 Le renouvellement en cours du cadre conventionnel de l’intervention de la plupart des acteurs du SPE, en particulier Pôle emploi, les missions locales et le réseau des Cap emploi, permettra d’inscrire cette impulsion nouvelle dans les objectifs pluriannuels de chacun de ces réseaux pour la période 2019-2022 et de leur fixer les orientations majeures en termes de politiques publiques pour cette période. Le nouveau cadre de performance 2019-2022 des missions locales, expérimenté en 2019 pour la 1re année, a pour objectif de faciliter le dialogue entre les acteurs, en tenant compte des particularités socioéconomiques territoriales.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 69 -->
 
 #### Amélioration et territorialisation des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
 
@@ -2193,7 +2130,6 @@ Une expérimentation élargissant l’IAE au travail indépendant a par ailleurs
 Le plan d’investissement dans les compétences constitue, avec un budget dédié, un levier supplémentaire pour enrichir le contenu en formation des parcours en IAE. Actuellement, seul un tiers des personnes bénéficient d’une formation pendant leur parcours. La signature en mai 2018 d’un accord-cadre entre le secteur et les organismes paritaires collecteurs agréés (OPCA) a engagé une mobilisation à plus grande échelle de la dynamique de formation pour ces salariés.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Plus généralement, une concertation pilotée par le Conseil de l’inclusion dans l’emploi (CIE) et la DGEFP au premier semestre 2019 a permis la  formalisation d’un pacte d’ambition, présentant cinq engagements et trente propositions, permettant de répondre notamment à la trajectoire de croissance susmentionnée.
 
@@ -2218,7 +2154,6 @@ Enfin, plusieurs programmes du Plan d’investissement dans les compétences ren
 Afin de réduire le chômage des personnes en situation de handicap, qui est deux fois plus élevé que celui de la population active, le Gouvernement a engagé une transformation de la politique d’emploi des travailleurs handicapés sur l’ensemble de ses segments (obligation de l’emploi des travailleurs handicapés, réforme des entreprises adaptées, offre de services aux bénéficiaires et aux entreprises, etc.).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 71 -->
 
 Ainsi, la réforme des entreprises adaptées, entrée en vigueur au 1er janvier 2019, porte des évolutions majeures. Elle permet, tout en confortant la vocation économique et sociale des entreprises adaptées, de faire évoluer le modèle dans une optique plus inclusive à travers une plus grande mixité et diversité des publics accueillis. Elle permet aussi l’expérimentation de nouvelles formes de réponse à l’accompagnement des personnes handicapées vers l’emploi en facilitant les passerelles entre entreprises adaptées et employeurs hors secteur adapté. Ainsi, deux expérimentations ont été lancées en 2018 et 2019 (CDD Tremplin et entreprise adaptée de travail temporaire) et une nouvelle expérimentation sera lancée en 2020 (EA-pro inclusive). Enfin, la réforme doit assurer que les personnes les plus éloignées du marché du travail, et notamment les bénéficiaires de l’allocation adulte handicapée (AAH) puissent avoir accès à ces emplois.
 
@@ -2247,7 +2182,6 @@ PRÉSENTATION DU PROGRAMME
 Dans ses actions et objectifs, le programme 103 vise prioritairement à accompagner les actifs et les entreprises dans leurs phases de transition et dans leur montée en compétence, à accompagner les restructurations sur les territoires, à stimuler l’emploi et la compétitivité et à financer les opérateurs nationaux de la formation professionnelle. Après la phase d’évolutions normatives intervenues avec la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel et les textes réglementaires afférents, le Gouvernement a poursuivi l’action engagée afin de traduire dans la réalité la réforme du modèle social, notamment s’agissant des règles de gouvernance et de financement des politiques de la formation professionnelle, de l’alternance et de l’apprentissage, avec l’objectif premier de placer les personnes au cœur du système, par la simplification de l’accès de ces dispositifs pour les différents acteurs, salariés, employeurs, et opérateurs.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Autre effort majeur du quinquennat, le plan d’investissement dans les compétences (PIC), vise quant à lui à accompagner deux millions de jeunes et de personnes non qualifiées d’ici 2022. Instrument au service de l’insertion professionnelle de ces publics, de nouveaux dispositifs expérimentaux seront lancés en 2020 parallèle des Pactes régionaux et des dispositifs nationaux.
 
@@ -2272,7 +2206,6 @@ Le programme 103 permet la poursuite des démarches d’accompagnement des branc
 Plus largement, « l’offre TPE » vise à faire évoluer les relations entre l’État et les entreprises, y compris pour mieux les associer aux politiques d’inclusion dans l’emploi (favoriser le développement de la relation entre les entreprises et les jeunes, engagement formation des parcours emploi compétences, etc.).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 73 -->
 
 - Prévenir les licenciements et accompagner le reclassement des salariés
 
@@ -2299,7 +2232,6 @@ L’expérimentation des emplois francs, lancée le 1er avril 2018 dans 200 quar
 Les travaux académiques montrent en effet qu’à diplôme, âge et parcours équivalents, il est plus difficile d’accéder à un emploi lorsque l’on habite certains quartiers difficiles. Ainsi, ce dispositif permet à une entreprise ou une association, quel que soit l’endroit où elle est située sur le territoire national, de bénéficier d’une prime pour l’embauche en contrat à durée indéterminée (à hauteur de 5 000 euros par an sur 3 ans maximum) ou en contrat à durée déterminée de plus de six mois (à hauteur de 2 500 euros par an sur 2 ans maximum) d’un demandeur d’emploi résidant dans un quartier prioritaire de la politique de la ville ciblé dans le champ de l’expérimentation, afin de répondre aux discriminations territoriales. Le rapport d’évaluation prévu par le décret n° 2018-230 du 30 mars 2018 a été remis au parlement à l’automne 2019 et a conduit à une généralisation de l’expérimentation à l’ensemble du territoire pour 2020.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### Réformer les opérateurs de la formation professionnelle
 
@@ -2331,7 +2263,6 @@ Action 2 (fusionnée au sein de l’action 23 « Industrie et services » à com
 En second lieu, cette action contribue, à titre subsidiaire, à la politique de la ville par   les  actions menées dans le cadre  du  fonds d’intervention pour les services, l’artisanat et le commerce (FISAC), mis en extinction à compter de 2019.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 75 -->
 
 Action 3 (fusionnée au sein de l’action 23 « Industrie et services » à compter de 2019) : les chiffres du tableau ci-dessus correspondent à la dotation versée à l’Agence France Entrepreneurs (AFE).
 
@@ -2361,7 +2292,6 @@ Par trois de ses composantes, « accès à la connaissance de ses droits », �
 Les objectifs fixés par la convention triennale d’objectifs pour les quartiers populaires que le ministre de la justice a signée le 11 juillet 2013 avec le ministre délégué à la ville demeurent d’actualité : associer l’institution judiciaire à la préparation et à la signature des contrats de ville 2014-2020, conforter la justice de proximité en matière d’accès au droit et d’aide aux victimes pour mieux prendre en compte les difficultés des habitants des quartiers prioritaires, prévenir la récidive et lutter contre les phénomènes de délinquance dans ces quartiers.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### Développement de l’accès au droit et du réseau judiciaire de proximité (action 02 du programme)
 
@@ -2386,7 +2316,6 @@ Il s’agit d’apporter un soutien juridique et psychologique renforcé aux vic
 En 2017, elles ont accompagné 287 000 victimes d’infractions pénales (soit une augmentation de 7  % en un an) dont 108 500 accueillies dans les BAV (soit une augmentation de 9 % en un an). En particulier, 91 associations d’aide aux victimes, ont mené des actions dans des quartiers de la politique de la ville. Elles sont intervenues dans 295 quartiers prioritaires, soit 15 % du total des lieux de permanence, ont effectué dans ces quartiers 9  % du nombre total de jours de permanences par an, afin de venir en aide à plus de 36 500 victimes d’infractions pénales, soit 12,7 % du total des victimes aidées.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 77 -->
 
 En outre, le programme 101 finance trois dispositifs :
 
@@ -2430,7 +2359,6 @@ Le programme 101, qui ne dispose pas de crédits de rémunération de personnel,
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 PRÉSENTATION DU PROGRAMME
 
@@ -2463,7 +2391,6 @@ Fortement impliquée dans la réalisation de dispositifs interministériels au b
 Elle a pris part aux travaux conduits par le secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation (SG-CIPDR) relatifs à l’élaboration de la stratégie nationale de prévention de la délinquance 2018-2022. Elle a également participé à la consultation des élus locaux relativement à cette stratégie (consultation à laquelle ont participé les métropoles de Toulouse, Dijon, Strasbourg ainsi que des associations d’élus locaux).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 79 -->
 
 Parallèlement, la DPJJ s’est investie sur des ateliers relatifs à l’éducation, à l'insertion sociale et professionnelle, à la citoyenneté et à la sécurité.
 
@@ -2494,7 +2421,6 @@ Le rôle central des missions locales, renforcé en matière d'insertion sociale
 Ce nouvel accord-cadre de partenariat pour l’insertion sociale et professionnelle des jeunes sous-protection judiciaire, signé le 07 mars 2017 entre le ministère de la justice, le ministère du travail et l’union nationale des missions locales, a pour objectif de récapituler les modalités de coopération et de partenariat entre les services de la PJJ, de l'administration pénitentiaire et les missions locales (à la fois pour le public suivi en milieu ouvert et pour le public incarcéré). Cette convention doit pouvoir donner un nouvel élan et un cadre et aux collaborations locales déjà existantes.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Par ailleurs, la DPJJ a été impliquée dans le déploiement de l’expérimentation de la garantie jeunes, mise en œuvre par les missions locales et coordonnée par la délégation générale à l'emploi et à la formation professionnelle. La participation des services déconcentrés de la DPJJ aux commissions locales de suivi de parcours relatives au dispositif revêt un enjeu d’autant plus important depuis la généralisation de la garantie jeune et son inscription dans le code du travail. Elle favorise en effet l’accès des jeunes suivis par la PJJ à ce dispositif et conduit à une meilleure coordination et qualité des partenariats.
 
@@ -2523,7 +2449,6 @@ En 2019, 27 équivalents temps plein sont mis à disposition pour exercer des fo
 À ce titre, ils participent à l’animation des dispositifs et instances de coordination, tels que les nouveaux contrats de ville, les programmes de réussite éducative, les ateliers santé-ville, les conseils locaux de sécurité et de prévention de la délinquance.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 81 -->
 
 L’importante contribution de la PJJ à ce dispositif témoigne ainsi de son implication à rendre les politiques publiques plus efficaces et plus visibles dans les quartiers prioritaires de la politique de la ville, au profit des mineurs pris en charge.
 
@@ -2550,7 +2475,6 @@ Suite à la création de cette mesure par la loi du 15 août 2014 relative à l�
 Dans le cadre d’une expérimentation sur le déploiement de cette pratique lancée en janvier 2019, la DPJJ a retenu 10 services sur le territoire national, dont 4 sont mis en œuvre conjointement par les services des SP et SAH, en association, pour certains, avec la DAP. Les mesures de justice restaurative envisagées sont des mesures directes (victime/auteur du même fait) ou indirectes (victimes /auteurs de faits similaires) et conférence de groupe familial (incluant la participation des parents ou autres personnes ressources). Cette expérimentation participe au décloisonnement des relations entre les services partenaires et favorise un même accès à la formation des professionnels mise en place par l’ENPJJ.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 #### 6. aux actions d’insertion soutenues dans le cadre des crédits d’État, des dispositifs « ville, vie, vacances » (VVV) :
 
@@ -2567,7 +2491,6 @@ Il apparaît également que des dynamiques positives sont à l’œuvre au sein 
 Enfin, de nouvelles instances de travail s’inscrivant dans le cadre de la politique de prévention de la radicalisation et de la politique de la ville se sont créées comme des comités départementaux contre les dérives sectaires, des comités de pilotage FIPDR et des rencontres et temps d’échange avec certains clubs de prévention dans le cadre du réseau d’acteurs de mairie. Sur la plupart des territoires, la/le DT donne délégation au RLC pour représenter la PJJ sur ces instances en lien avec la mission laïcité et citoyenneté.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 83 -->
 
 #### 8. à la promotion de la citoyenneté :
 
@@ -2602,7 +2525,6 @@ Sous l'autorité du garde des sceaux, ministre de la justice, et avec le concour
 Elle est l'une des cinq directions du ministère de la justice. En 2019, le budget annuel s'élève à 3,7 milliards d'euros, dont près de 1,2 milliards hors titre 2. Le plafond d’autorisation d’emplois demandé au titre de l’exercice 2019 est de 41 514 agents. Outre l'administration centrale, 187 établissements pénitentiaires et une centaine de services pénitentiaires d'insertion et de probation constituent les services déconcentrés, répartis en dix directions interrégionales ; elle compte en outre deux services à compétence nationale (le service national du renseignement pénitentiaire et l’agence du travail d’intérêt général et l’insertion professionnelle des personnes placées sous main de justice) et une école de formation (l'ENAP). Elle prend en charge près de 250 000 personnes, dont environ 165 000 en milieu ouvert et près de 82 000 sous écrou.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
 
@@ -2625,7 +2547,6 @@ L’administration pénitentiaire, notamment par l’action de ses services déc
 - à mettre en œuvre les mesures préconisées par le Comité Interministériel à l’Égalité et à la Citoyenneté (CIEC) du 6 mars 2015, qui donne une visibilité interministérielle aux axes de politiques publiques évoqués ci-dessus. Ces actions s’inscrivent dans une collaboration étroite avec le ministère de l’éducation nationale, principal acteur des actions CIEC (par le biais, notamment, de la mise en place de modules de citoyenneté, tant en milieu ouvert qu’en milieu fermé) ; elles permettent également de favoriser le développement des activités d’insertion, socio-culturelles, socio-éducatives, culturelles et sportives dans les établissements pénitentiaires ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 85 -->
 
 - à poursuivre l’extension du réseau des points d’accès au droit (PAD) au sein des établissements pénitentiaires : la création de ces PAD – présents dans 165 établissements sur 189 au 1er janvier 2019 – répond au besoin de mieux garantir les droits des personnes détenues qui sont, du fait de leur incarcération, éloignées de tout dispositif d’information juridique de proximité. Le nombre de PAD est stable, les seuls établissements dépourvus de PAD l’étant, soit en raison de leur taille (peu de demande), soit du fait de l’absence d’un conseil départemental d’accès au droit compte tenu de la structure administrative du territoire (collectivités d’outre-mer) nécessaire à leur opérationnalité.
 
@@ -2663,7 +2584,6 @@ En 2020, la contribution financière du programme 107 inclut d’une part les cr
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p086-t152 pages=86 -->
 - **Titre** : P176 POLICE NATIONALE
@@ -2700,7 +2620,6 @@ Une cellule de coordination opérationnelle du partenariat (CCOP) conduit des ac
 Sur le périmètre de la sécurité publique, les ZSP ont connu en 2018 une diminution des atteintes aux biens de 3,5% par rapport à 2017 (64 411 faits constatés). Les vols à main armée (- 30%) et les vols avec violence sans armes à feu (- 7,6%) ont présenté les évolutions les plus significatives. Les atteintes aux biens ont pour leur part poursuivi leur fléchissement au cours des cinq premiers mois de l’année 2019 (-3,8%). Si les atteintes volontaires à l’intégrité physique ont connu une augmentation en 2018 (+4,4 %, soit 26 820 faits constatés) et en 2018 (+1,2%), ces évolutions sont pour partie liées à la progression du nombre des actes de violence sexuelle (+12,9%) et de violence physique non crapuleuse (+7,5%) portés à la connaissance des services de police ; elles ont par ailleurs été accompagnées d’une progression des faits élucidés par les services (+ 9,6% en 2018 et + 3,7 % au premier semestre 2019).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 87 -->
 
 Au sein des  ZSP de l’agglomération parisienne, les atteintes volontaires à l’intégrité physique et les atteintes aux biens ont progressé à hauteur, respectivement, de 28 % et 19 % en 2018. Les services de police sont restés pleinement mobilisés avec une progression du nombre des gardes à vue réalisées en ZSP de 44  %  (soit 5 681 gardes à vue), témoignage de la judiciarisation croissante des interventions policières sur ces territoires. Objectif opérationnel partagé par l’ensemble de ces zones, la lutte contre les infractions à la législation sur les stupéfiants a donné lieu à une hausse de 22 % des infrations révélées en la matière (soit 1 926 infractions) en 2018. Fruit du travail de fond mené par les services, la mise au jour et le démantèlement de trafic a pour sa part progressé de 31%.
 
@@ -2719,7 +2638,6 @@ Au-delà du renfort de moyens sur des zones géographiques ciblées, plusieurs d
 - Le développement de la vidéoprotection, outil majeur de prévention, de dissuasion et d’élucidation des faits de délinquance grâce aux raccordements des différents dispositifs, principalement de voie publique ou des services de transports urbains de voyageurs, aux centres d’informations et de commandement. La police nationale peut ainsi visionner en temps réel les images qui lui sont transmises. Cette organisation représente une aide opérationnelle non négligeable, notamment lors de troubles à l’ordre public, de violences urbaines ou en matière de pilotage et de dimensionnement des équipes de terrain. Au 31 décembre 2018, 989 communes étaient dotées de dispositif de vidéoprotection en zone de sécurité publique.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Mis en œuvre depuis 2011 et initialement limité à la capitale, le plan de vidéoprotection de la préfecture de police de Paris (PVPP) a été étendu à plusieurs communes de l’agglomération parisienne, puis à l’ensemble de l’Île-de-France, essentiellement à travers des interconnexions aux systèmes de vidéoprotection des partenaires. En juillet 2019, 3  130 caméras (dont 1 347 caméras orientables) étaient déployées dans la capitale, le PVPP ouvrant un accès à 22 systèmes parisiens, comprenant ceux de la SNCF et de la RATP. Le montant du loyer afférent au partenariat public privé conclu avec le groupement IRIS (sociétés ENGIE et CITELIUM-ERDF) est évalué à 20,98 M€ pour l’année 2019.
 
@@ -2748,7 +2666,6 @@ Les chefs de circonscription de sécurité publique ont créé des groupes de pa
 Vis à vis des professionnels particulièrement exposés, de nouvelles conventions locales de coopération de sécurité (CLCS) donnent lieu à une coopération tripartite entre la police nationale, la police municipale et les sociétés de sécurité privée sur les zones commerciales. Les CLCS se substituent ainsi utilement aux anciennes conventions des grands espaces commerciaux.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 89 -->
 
 D’autres dispositifs bénéficient d’un bilan positif et permettent d’appuyer avec efficacité une approche concertée des problèmes de sécurité :
 
@@ -2793,7 +2710,6 @@ Enfin, dans le cadre de la police de sécurité du quotidien (PSQ), 4 quartiers 
 La gendarmerie s’est appuyée, pour créer ses QRR, sur les ZSP détenant une délinquance enracinée et recoupant d’autres critères (QPPV, VTU, radicalisation). Ils recouvrent le territoire de plusieurs communes. Chacun de ces QRR s’est vu renforcé de 10 gendarmes et d’une cellule de lutte contre les trafics (CLCT).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### 2 – La prévention de la délinquance
 
@@ -2816,7 +2732,6 @@ Depuis 2014, sont mis en œuvre de nombreux outils tels le code de déontologie,
 En 2015, dans le cadre de la circulaire des ministères de l'intérieur et de la ville relative à l'amélioration des relations entre la population et les forces de sécurité dans les ZSP et les quartiers de la politique de la ville, la gendarmerie a renforcé les actions et les dispositifs favorisant ce rapprochement, notamment avec les jeunes. Concomitamment, l'accueil du public et l'assistance aux victimes sont évaluées chaque année. Le service civique permet à des jeunes volontaires d'exécuter un contrat de 8 mois en appui des militaires chargés des missions de prévention de la délinquance sur le terrain. Enfin le recrutement est diversifié par la mise en place de dispositifs tels que la classe préparatoire intégrée (CPI) ouvertes aux jeunes de moins de 26 ans issus de milieux modestes.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 91 -->
 
 ### 5 - L'accès au droit et à la justice, la création du lien social
 
@@ -2855,7 +2770,6 @@ Cette politique publique globale en faveur de la jeunesse relève d’une double
 Grâce aux partenariats interministériels, la Journée défense et citoyenneté (JDC), organisée par la DSNJ et conçue comme une étape du parcours de citoyenneté, se présente comme un dispositif ouvert sur l’extérieur, prenant en compte les besoins sociétaux en évolution : l’évaluation des acquis fondamentaux de la langue française, la lutte contre le décrochage scolaire et l’illettrisme, l’insertion professionnelle, l’information sur le droit au retour à la formation et, depuis le 1er janvier 2016, la sécurité routière avec la mise en place d’un module spécifique.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La DSNJ, précédemment DSN, est depuis 2009, engagée dans la lutte contre le décrochage scolaire. Les centres du service national orientent les jeunes en difficulté repérés lors de la JDC vers les plates-formes de décrochage et les différents dispositifs d’insertion. En exécution d’un protocole passé en 2013, le ministère des armées fournit à l’institut national de la statistique et des études économiques (INSEE) des données quantitatives sur les jeunes en difficulté de lecture. Les jeunes convoqués sont soumis à des tests de maîtrise de la langue française, élaborés et exploités par le ministère de l’éducation nationale. En 2018, 11,7 % des jeunes ont ainsi été identifiés en difficulté de lecture. Le partenariat avec l’éducation nationale permet la mise en œuvre d’un suivi spécifique au sein des établissements scolaires dont ils relèvent.
 
@@ -2879,7 +2793,6 @@ Forte de résultats prometteurs et d’un taux conforté d’insertion (72 %), l
 La contribution du programme 178 « Préparation et emploi des forces » à la politique de la ville se traduit par les moyens budgétaires mis en place au titre du Plan « Égalité des chances » (PEC), par le soutien quotidien apporté à l’organisation de la Journée défense et citoyenneté (JDC 2018 : 770 245 jeunes, 6 369 animateurs) et aux six centres du Service militaire volontaire, dispositifs pilotés et animés par la direction du service nationale et de la jeunesse (DSNJ).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 93 -->
 
 PRÉSENTATION DU PROGRAMME
 
@@ -2904,7 +2817,6 @@ Par sa contribution à l’encadrement et à l’organisation des dispositifs du
 - le reclassement des militaires dans le secteur civil : la problématique de la reconversion est liée à l’égalité des chances, en particulier concernant les militaires du rang. Contractuels destinés à des carrières courtes, ils sont accompagnés vers l’emploi civil au moment de leur départ des forces armées et bénéficient d’un congé de reconversion.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p094-t152 pages=94 -->
 - **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
@@ -2937,7 +2849,6 @@ Le soutien apporté à certains élèves des lycées militaires est assuré par 
 En 2018, les dépenses liées au soutien apporté à certains élèves des lycées militaires sont en augmentation. Cette augmentation s'explique par le nombre croissant d’élèves ultramarins dont le coût est plus élevé (ex  : dépense de mobilité du domicile vers la métropole).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 95 -->
 
 <!-- tableau id=p095-t152 pages=95 -->
 - **Titre** : P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
@@ -2964,7 +2875,6 @@ La convergence entre les géographies de l’éducation prioritaire et des quart
 Les élèves scolarisés dans les écoles de l’éducation prioritaire bénéficient d’une meilleure prise en compte de leurs besoins grâce à différents dispositifs d’aide et d’accompagnement qui demeurent effectifs, tels que les stages de remise à niveau ou les programmes personnalisés de réussite éducative (PPRE), les activités pédagogiques complémentaires, l’accompagnement éducatif. Ces dispositifs concernent, en proportion, davantage les élèves relevant de l’éducation prioritaire (EP) que les élèves scolarisés hors EP. Ceci s’explique par des besoins plus importants, mais aussi par l’attribution de moyens supplémentaires (meilleur taux d’encadrement, personnels supplémentaires, mesures indemnitaires spécifiques valorisant l’engagement des personnels dans des missions particulières liées au projet).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### Contribution à la politique transversale :
 
@@ -3003,7 +2913,6 @@ L’objectif central est l’acquisition effective par tous les élèves du socl
 Mobilisées autour d’un projet commun, les équipes pédagogiques s’appuient sur un diagnostic scolaire partagé pour mettre en place des actions pédagogiques et éducatives centrées sur les besoins des élèves, en veillant à leur articulation avec l’ensemble des dispositifs hors temps scolaire. Des moyens importants sont mis en œuvre : personnels enseignants supplémentaires et assistants pédagogiques, mesures indemnitaires spécifiques, classes à effectifs allégés, engagement financier plus élevé qu’ailleurs. L’éducation prioritaire entend également faciliter et développer le travail collectif des équipes éducatives grâce à un temps de service devant élèves allégé en REP+. Ce temps de travail dégagé est mis au service d’une meilleure concertation et de la formation continue des équipes.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 97 -->
 
 Le programme 141 contribue aussi à la politique de la ville à travers la décision de territorialiser les politiques de droit commun face à des inégalités fortes de réussite scolaire affectant les quartiers de la politique de la ville. Cette politique est mobilisée pour réduire les inégalités territoriales, encourager la cohésion sociale et favoriser la réussite éducative des enfants des quartiers en liaison avec la politique d’éducation prioritaire. Les réseaux de l’éducation prioritaire travaillent ainsi avec les partenaires locaux et veillent à la cohérence des actions engagées dans le temps scolaire et hors temps scolaire. L’éducation prioritaire s’appuie notamment sur une coopération forte avec les dispositifs de réussite éducative partout où ils existent et travaille en cohérence avec la politique de la ville partout où elle est présente. C’est d’ailleurs un des axes forts affirmés dans le référentiel de l’éducation prioritaire.
 
@@ -3044,7 +2953,6 @@ Les modalités de calcul de la contribution de l'éducation nationale à la poli
 - de dépenses spécifiques relatives à l’accompagnement éducatif, à l’accompagnement continu en classe de sixième dans les REP+ et au dispositif « devoirs faits ».
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p098-t152 pages=98 -->
 - **Titre** : P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
@@ -3077,7 +2985,6 @@ Depuis 2011, l’enseignement privé a été en partie associé à la politique 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 99 -->
 
 PRÉSENTATION DU PROGRAMME
 
@@ -3110,7 +3017,6 @@ Les modalités de calcul de la contribution de l'éducation nationale à la poli
 - de dépenses spécifiques relatives à l’accompagnement éducatif et au dispositif « devoirs faits ».
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p100-t152 pages=100 -->
 - **Titre** : P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
@@ -3144,7 +3050,6 @@ L’effort de démocratisation de l’enseignement supérieur s’articule ainsi
 L’accès à l’enseignement supérieur reste, en effet, très dépendant de la situation sociale des familles. Les représentations sur l’avenir professionnel des enfants, la distance avec les codes culturels qui prévalent à ce niveau d’études, les difficultés économiques rencontrées sont autant de facteurs discriminants. Ces différents éléments sont particulièrement prégnants pour les territoires  relevant de la politique de la ville. Malgré une réduction des inégalités, les étudiants issus des familles les plus modestes continuent à être moins représentés dans l’enseignement supérieur que les étudiants des catégories sociales les plus favorisées.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 101 DPT -->
 
 Le système d’aide sociale, qui relève de la responsabilité du ministère chargé de l’enseignement supérieur et de la recherche, a pour objectif de donner à tous les étudiants, quelle que soit la situation économique de leur famille, les mêmes chances d’accès et de réussite dans l’enseignement supérieur.
 
@@ -3175,7 +3080,6 @@ Pour l’année universitaire 2018-2019, le soutien financier du ministère de l
 Par ailleurs, la promotion de l’égalité des chances passe aussi par le développement dans les établissements d’enseignement supérieur de la vie culturelle, sportive et associative qui représente un facteur d’aide à la réussite. La création de la contribution vie étudiante et de campus prévue dans la loi sur l’orientation et la réussite des étudiants du
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 8 mars 2018 entraîne une augmentation significative des ressources des établissements, ce qui leur permettra de développer et améliorer leur offre dans ces domaines.
 
@@ -3208,7 +3112,6 @@ Chaque année, environ 10% des bacheliers généraux, 30% des bacheliers technol
 Par ailleurs, l’amélioration des conditions de l’insertion professionnelle des sortants de l’enseignement supérieur à tous les niveaux de diplôme constitue un objectif prioritaire. Ce dernier s’inscrit dans la démarche de formation tout au long de la vie permettant des allers-retours entre formation et emploi ; si l’insertion des diplômés de master est de grande qualité, elle doit l’être aussi aux niveaux 5 (BTS, DUT) et 6 (licence).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 103 DPT -->
 
 Une concertation sociale a été engagée en 2017 par les ministres en charge de l’éducation nationale et de l’enseignement supérieur. Les avis et recommandations des différents partenaires et professionnels de l’orientation et de l’enseignement ont été recueillis afin de faire évoluer les processus d’orientation et l’accès à l’enseignement supérieur des bacheliers pour redonner au système d’enseignement les moyens de remplir sa mission d’accueil et de formation des jeunes.
 
@@ -3231,7 +3134,6 @@ C’est dans cette ambition de faire mieux réussir les étudiants que la loi du
 Pour œuvrer en faveur de la réussite des étudiants et du plein déploiement de cette réforme, 10M€ supplémentaires ont été attribués. Au sein de cette enveloppe, 8M€ sont consacrés en 2018 aux dispositifs d’accompagnement pédagogique et parcours personnalisés dits « oui si » (soient 24M€ en année pleine en 2019) et 2M€ sont alloués au titre de la reconnaissance de l’investissement pédagogique (alloués directement aux établissements en année pleine dès 2018 et qui doivent s’ajouter à l’enveloppe de 5,7M€ déjà répartis en 2018 au titre de l’étude des dossiers, des fonctions de directeurs d’études et de l’accompagnement pédagogique, qui contribuent pour partie au financement des dispositifs et parcours).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Ainsi, ce sont à la fois de nouveaux dispositifs pédagogiques qui sont mis en place à l’attention des étudiants et des moyens supplémentaires qui sont alloués aux équipes pédagogiques afin d’accompagner chaque étudiant vers la réussite, conformément à la loi relative à l’orientation et à la réussite des étudiants.
 
@@ -3264,7 +3166,6 @@ Le périmètre de ce dispositif a été étendu par l’article 3 de la loi ORE,
 Un décret de juillet 2019 a reconduit à 10% le pourcentage d’élèves meilleurs bacheliers pouvant bénéficier de ce dispositif. Les données pour l’année 2019 seront connues en septembre à l’issue de la campagne Parcoursup.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 105 DPT -->
 
 La loi a rendu obligatoire l’intégration d’un pourcentage minimal de bacheliers bénéficiant d’une bourse nationale de lycée dans les formations d’enseignement supérieur publics recrutant sans sélection lorsque le nombre de candidatures excède les capacités d’accueil ainsi qu’un pourcentage maximal de bacheliers hors académie retenus candidatant à une formation de l’académie, l’objectif étant de faciliter l’accès à l’enseignement supérieur aux candidats de l’académie.
 
@@ -3291,7 +3192,6 @@ Les actions déployées dans le cadre de l’expérimentation ont permis de pré
 - l’expérimentation lancée à la rentrée 2017-2018 en faveur des bacheliers professionnels souhaitant poursuivre leurs études en STS permet à ceux qui disposent d’un niveau de maîtrise suffisant attesté par l’avis favorable d’orientation de l’équipe pédagogique de terminale d’être admis de droit au sein des classes de STS. L’expérimentation, d’une durée de 3 ans, initialement déployée sur 3 régions académiques (Bourgogne-Franche-Comté, Bretagne et Hauts-de-France) s’est étendue en 2017-2018 à 11 régions académiques et 23 académies au total (Auvergne-Rhône-Alpes, Centre-Val-de-Loire, Grand-Est, Île-de-France, Normandie, La réunion, Nouvelle-Aquitaine, Occitanie) et en 2018-2019 à toute la métropole et La Réunion.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 L’ensemble des académies impliquées a relevé des facteurs de réussite du dispositif tels :
 
@@ -3324,7 +3224,6 @@ Le nouveau cursus de licence, diplôme dont l’insertion professionnelle consti
 Pour permettre à l'offre de formation de déployer toute sa richesse et sa diversité, les universités pourront proposer des mentions spécifiques relevant de leur projet d'établissement ou de site, lors de la procédure d'accréditation de leur offre de formation. Au sein d'une même mention, les parcours, qui comprendront les enseignements nécessaires à la réussite du projet d'études des étudiants seront librement définis par les établissements, comme aujourd'hui, et mentionnés sur le diplôme délivré et dans l'annexe descriptive du diplôme afin d'affirmer le projet spécifique de l'établissement et sa politique de formation.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 107 DPT -->
 
 La personnalisation des parcours de formation permettra :
 
@@ -3357,7 +3256,6 @@ A l’issue d’une concertation menée avec les partenaires sociaux durant l’
 Enfin, le MESRI s’est engagé à mettre en place les interfaces permettant d’organiser les relations entre les employeurs, entendus au sens le plus large, et la communauté académique et, ainsi, d’améliorer l’accès à l’emploi des étudiants. Chaque université s’est dotée d’une structure d’aide à l’insertion professionnelle des étudiants. L’enquête menée en 2014 par le ministère en charge de l’enseignement supérieur auprès des universités sur l’état des activités de ces structures a démontré le dynamisme de nombreux établissements. Ces derniers développent notamment les stages en entreprise, qui favorisent l’entrée dans la vie active. Ils veillent à mettre en place un accompagnement à la recherche de stages, qui s’avère indispensable pour les étudiants moins favorisés  socialement. Depuis la loi du 10 juillet 2014 sur les stages, le recours à cette modalité de formation en milieu professionnel est encadré, de manière à éviter les abus éventuels d’employeurs ou d’établissements. En 2015, la circulaire du 22 juillet sur la césure donne un cadre à cette modalité particulière de suspension temporaire de scolarité, dont il est bien souligné que malgré ses vertus sur le mûrissement du projet de l’étudiant et l’acquisition de compétences, elle ne peut être rendue obligatoire dans un cursus, en raison des risques de creusement des inégalités sociales entre étudiants qui peuvent «  s’offrir » une césure et les autres. La loi ORE du 8 mars 2018 a donné un fondement législatif à ce dispositif, aujourd’hui défini par l’article L611-12 du code de l’éducation et précisé par le décret n°2018-372 du 18 mai 2018 et la circulaire du 10 avril 2019. En outre les établissements développent de nombreux partenariats avec, d’une part, les acteurs du service public de l’emploi (Pôle Emploi, Missions locales, APEC), et d’autre part, avec les entreprises et les branches professionnelles sur leur territoire. Ces conventions ont toutes pour objectif d’optimiser l’accompagnement des étudiants à l’insertion professionnelle tous niveaux et toutes filières confondus.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 De ce fait, les étudiants qui ne disposent pas naturellement dans leur environnement social ou familial des outils et techniques leur permettant d'entrer en contact avec les milieux socio-économiques porteurs des débouchés auxquels leur formation les destinent, trouvent auprès des structures universitaires d'aide à l'insertion professionnelle l'accompagnement nécessaire. On peut souligner que l'ensemble des établissements propose aux étudiants des modules de formation à la rédaction de curriculum vitae, de préparation aux entretiens, et de très nombreuses occasions de rencontres avec les entreprises dans le cadre des forums qu'ils organisent régulièrement.
 
@@ -3378,7 +3276,6 @@ Enfin, est favorisée la montée en puissance des formations en alternance qui, 
 La redéfinition de deux filières de formation (design et métiers d’art et du travail social) participe également à une meilleure insertion professionnelle des étudiants par l’élévation au niveau 6 (licence) et la reconnaissance au grade de licence des nouveaux diplômes de ces filières, assurant à leurs titulaires une meilleure mobilité nationale et internationale et une meilleure reconnaissance de leurs compétences dans les conventions collectives des branches professionnelles.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 109 DPT -->
 
 <!-- tableau id=p109-t208 pages=109 -->
 - **Titre** : P148 FONCTION PUBLIQUE
@@ -3422,7 +3319,6 @@ CONTRIBUTION A LA POLITIQUE TRANSVERSALE
 En ce qui concerne plus particulièrement les actions menées en faveur de la promotion de l’égalité, notamment dans les quartiers prioritaires de la politique de la ville, la DGAFP, d’une part, pilote la déclinaison d’actions au niveau interministériel et, d’autre part, met en place des mesures concrètes via le programme 148.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 En premier lieu, elle finance des classes préparatoires intégrées (CPI) dans le cadre de la tutelle qu’elle exerce sur les cinq Instituts régionaux d’administration (IRA) et l’Ecole nationale d’administration (ENA). Ces classes préparatoires ont pour objet d’aider les étudiants et les demandeurs d’emploi de condition modeste à préparer les concours externes de la fonction publique en leur apportant un soutien pédagogique renforcé, un appui financier et la compétence d’un tuteur. Dans chacun des six établissements concernés, une part du financement de la CPI provient de la subvention pour charges de service public, en particulier pour certaines dépenses pédagogiques et de fonctionnement.
 
@@ -3448,7 +3344,6 @@ Le PLF 2020 prévoit  le financement des allocations pour la diversité dans la
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 111 DPT -->
 
 PRÉSENTATION DU PROGRAMME
 
@@ -3469,7 +3364,6 @@ Le ministère de la Culture est engagé autour de trois mesures :
 Pour mémoire, la mobilisation des Directions régionales des affaires culturelles (DRAC), aux côtés des collectivités territoriales et des préfectures, a permis d’inscrire une dimension culturelle dans l’ensemble des contrats de ville en mobilisant les ressources culturelles du territoire et en s’appuyant sur les outils de développement culturel existants, tels que les conventions territoriales en faveur de l’éducation artistique et culturelle, de la démocratisation   ou encore dans les contrats Territoire Lecture (CTL).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 CONTRIBUTION A LA POLITIQUE TRANSVERSALE
 
@@ -3500,7 +3394,6 @@ Les établissements publics culturels associés à la mission « Vivre ensemble
 L’ensemble des crédits de l’action 2 du programme 224.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 113 DPT -->
 
 ### P175 PATRIMOINES
 
@@ -3535,7 +3428,6 @@ Les orientations stratégiques pour l’année 2020, visant à poursuivre la str
 - encourager les citoyens européens à découvrir et explorer le patrimoine et renforcer le sentiment d’appartenance à un espace européen commun. Les directions régionales des affaires culturelles jouent, dans ce cadre, un rôle central pour valoriser des projets et événements dans tous les secteurs du patrimoine.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 CONTRIBUTION A LA POLITIQUE TRANSVERSALE
 
@@ -3574,7 +3466,6 @@ La promotion de la qualité de la construction et de l’architecture dans les t
 Les politiques portées par le ministère en faveur du patrimoine et de l'architecture s’inscrivent aussi dans l’accompagnement des politiques d’État relatives aux centres-bourgs, villes moyennes et centres anciens patrimoniaux.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 115 DPT -->
 
 Faisant suite au rapport d’Yves Dauge (Plan national en faveur des nouveaux espaces protégés, septembre 2016), l’expérimentation « villes patrimoniales » lancée par l’État en 2017 a pour objectif de mettre en valeur les quartiers anciens pour favoriser la revitalisation des territoires, la mixité sociale et la lutte contre l’étalement urbain. Ainsi, 17 villes situées dans les trois régions Grand-Est, Centre Val-de-Loire et Occitanie bénéficient d’un appui en ingénierie supplémentaire afin d’élaborer un projet de revitalisation de leur centre-ville, conçu comme l’élément central d’une démarche plus globale de renforcement de leur attractivité.
 
@@ -3597,7 +3488,6 @@ Enfin, une circulaire ministérielle en date du 6 juin 2018, adressée à l’en
 Plusieurs actions sont menées afin de consolider une véritable culture architecturale et urbaine  de rayonnement national et international : l’organisation du grand prix national d’architecture, de la session des Albums des jeunes architectes et paysagistes (AJAP), la mise en œuvre du label « Architecture contemporaine remarquable » (portant sur les édifices, aménagements ou ouvrages d’art de moins de 100 ans), la déclinaison des actions du projet national d’éducation artistique et culturelle. Les actions d’étude et de valorisation des formes architecturales récentes (comme les grands ensembles ou les lotissements) permettent d’ouvrir des partenariats dans le cadre de la politique de cohésion territoriale ou de renouvellement urbain avec des opérateurs tels que l’Agence nationale pour la rénovation urbaine (ANRU) ou la fédération des Parcs Naturels Régionaux.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 \3. Protéger, préserver et mettre en valeur le patrimoine urbain et paysager
 
@@ -3630,7 +3520,6 @@ Le ministère chargé de la culture poursuit une politique active dans ce domain
 - une politique tarifaire et des mesures ciblées d’accès gratuit contribuant aux objectifs d’égal accès de tous à la culture (gratuité d’accès des établissements publics nationaux et des services à compétence nationale pour les relais du champ social et leurs publics) et de développement de l’éducation artistique et culturelle, notamment par le biais de la mesure de gratuité en faveur des 18-25 ans résidents de l’Union européenne ainsi que celle en faveur des enseignants ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 117 DPT -->
 
 - un encouragement au développement de dispositifs de médiation à destination des familles dans les établissements patrimoniaux. Afin d’encourager la visite des patrimoines des familles éloignées de la culture, un projet d’action culturelle d’incitation et de médiation pour la visite familiale des lieux patrimoniaux est à l’étude avec différents partenaires (CAF, Comités d’entreprise, Centres sociaux, foyers ruraux, etc.).
 
@@ -3666,7 +3555,6 @@ En 2019, le ministère des sports et le ministère de la cohésion des territoir
 Une étude sur la place du sport dans les contrats de ville 2015-2020, dans le cadre d’un échantillon témoin fourni par le CGET, a été produite au 1er trimestre 2017. Une rencontre des solutions a été organisée à Marseille, le 13 juillet
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 2018, avec les fédérations sportives et associations nationales, événement de mobilisation des acteurs de terrain pour le développement de l’offre sportive et de l’insertion dans le sport dans les quartiers prioritaires de la politique de la ville. La ministre des sports et le ministre de la ville et du logement ont réuni en le 19 avril 2019 200 personnes à la maison du Handball à Créteil pour lancer la grande équipe de France des quartiers par le sport. Et une journée technique « sport et territoires : la politique de la ville, comprendre l’essentiel pour agir mieux et plus dans les quartiers ! » s’est tenue le 6 juin en Ile-de-France, regroupant les professionnels des secteurs sport et politique de la ville afin de soutenir les acteurs dans la construction de réponses adaptées, partenariales, et la prise en compte les besoins des habitants des quartiers prioritaires de la ville.
 
@@ -3683,7 +3571,6 @@ CRÉDITS CONTRIBUANT A LA POLITIQUE TRANSVERSALE
 Les montants indiqués dans le tableau ci-dessus ne représentent que les crédits État consacrés à la politique de la ville. Ils sont imputés uniquement sur l’action 1 « Promotion du sport pour le plus grand nombre ». Il s’agit des crédits des conventions d'objectifs destinés aux fédérations sportives et aux associations nationales pour des actions en faveur du développement de la pratique sportive des habitants des quartiers en difficulté et de la subvention au pôle ressources national « sport, éducation, mixités, citoyenneté » rattaché au CREPS de PACA. Les conventions pluriannuelles recouvrant les années 2018/2020, la prévision des moyens 2020 est basée sur le réalisé 2019 au titre des actions en faveur de la pratique sportive des habitants des quartiers en difficulté, sous réserve des délibérations budgétaires de l’Agence nationale du sport (ANS) qui assurera ce soutien financier en 2020.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 119 DPT -->
 
 La participation du ministère se concrétise également par une mobilisation de l’ANS qui s’est substituée au Centre national pour le développement du sport (CNDS), le 24 avril 2019 et qui dispose de ressources affectées par la loi de finances et d’une subvention sur le P219 Sport. Le CNDS était le financeur exclusif du sport pour tous au plan territorial, en cohérence avec les orientations ministérielles se traduisant par des engagements particuliers formalisés dans un contrat de performance.
 
@@ -3713,7 +3600,6 @@ PRÉSENTATION DU PROGRAMME
 Le programme « Jeunesse et vie associative » regroupe une partie des crédits alloués aux politiques en faveur de la jeunesse, de l’éducation populaire et du développement de la vie associative. Ces questions de politique publique sont, par nature, partagées entre de multiples intervenants. Les politiques de jeunesse, comme celles qui accompagnent la vie associative ou l’éducation populaire, font en effet l’objet d’une mobilisation interministérielle importante dont il est rendu compte sur le plan budgétaire dans les documents annexés à la loi de finances « Politiques en faveur de la jeunesse » et « Effort financier de l’État en faveur des associations ». Ces politiques revêtent également une dimension partenariale : elles sont construites en lien avec l’ensemble des échelons des collectivités territoriales mais aussi en étroite collaboration avec les acteurs associatifs.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Dans ce contexte, le programme « Jeunesse et vie associative » permet à l’État de jouer un rôle d’impulsion et d’innovation, de coordination interministérielle, d’expertise et de régulation.
 
@@ -3750,7 +3636,6 @@ Ces dispositifs impactent la politique de la ville :
 S’agissant du secteur associatif, un soutien est apporté aux associations nationales agréées Jeunesse et Éducation Populaire. Ainsi en 2018, 12 associations ont été soutenues financièrement pour plus d’un million d’euros. Enfin, il est également prévu des subventions dites « postes FONJEP ». Ces subventions versées par l’intermédiaire du Fonds de
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 121 DPT -->
 
 Coopération de la Jeunesse et de l’Éducation Populaire (FONJEP) permettent de soutenir la structuration du secteur associatif en aidant au recrutement de personnels permanents et qualifiés. En 2019, on estime à environ à 200  592 € le montant des subventions FONJEP versées à des associations nationales mettant en œuvre des actions dans les quartiers « politique de la ville » (Association pour la Fondation Étudiante pour la Ville, Secours Populaire Français, ATD Quart Monde, Fédération Nationale des Maisons des Potes, Hip Hop Citoyens, etc…). En 2019, la DJEPVA a intensifié son soutien aux associations travaillant dans les quartiers « politique de la ville » en développant de nouveaux partenariats associatifs (Comité National de Liaison des Régies des Quartiers, Le Rocher – Oasis des cités, COEXISTER).
 
@@ -3775,7 +3660,6 @@ Depuis mars 2017, une fondation privée a repris le dispositif. Le FEJ continue 
 Enfin, dans le cadre de sa programmation 2018-2022, le FEJ a lancé en 2019 de nouveaux appels à projets notamment sur les territoires ultra-marins, l’un à la Réunion sur des questions d’insertion professionnelle et sociale des jeunes d’une part, et d’appui à la vie associative d’autre part, l’autre sur les autres territoires ultra-marins sur la prévention des conduites à risque en matière de santé. Les procédures de candidatures sont en cours, des actions et dispositifs contribuant à la politique de la ville pourraient y figurer.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### Action 4 « Développement du service civique »
 
@@ -3804,7 +3688,6 @@ Le développement du logement adapté : le Président de la République a fixé
 [^1]: [1] http://www.experimentation.jeunes.gouv.fr/123-innovation-et-essaimage-programme-d-appui-au-deploiement-de-projets-innovants-d-utilite-sociale-lfse.html
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 123 DPT -->
 
 La contractualisation pluriannuelle d’objectifs de moyens (CPOM) avec les opérateurs de l’hébergement dans un objectif de structuration de l’offre d’hébergement et d’accompagnement des projets d’établissements orientés vers le logement d’abord.
 
@@ -3827,7 +3710,6 @@ La contribution du programme se traduit également à travers l’approfondissem
 Si les quartiers de la politique de la ville comptent parmi leurs habitants un nombre important de personnes en situation de précarité et souvent d’exclusion sociale, il est difficile de distinguer au sein du programme 177 Hébergement, ≪ parcours vers le logement et insertion des personnes les crédits portant spécifiquement sur ces quartiers. ≫ L’évaluation des crédits dédies à la politique de la ville sur le programme 177 n’est donc pas possible.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
@@ -3850,7 +3732,6 @@ Des crédits d'intervention sont également mobilisés pour venir en appui aux a
 Enfin, dans le cadre de la Stratégie interministérielle de prévention et de lutte contre la pauvreté, l’une des mesures retenues vise le renforcement des actions de prévention spécialisée pour « aller-vers » les jeunes de 18 à 25 ans en grande difficulté sociale, afin de faciliter leur remobilisation et leur orientation vers un parcours d’insertion. Ainsi, une enveloppe de 3 M€ sera déployée au titre de la prévention spécialisée dans le cadre de la contractualisation avec les conseils départementaux, et 2 M€ supplémentaires seront mobilisés par l’intermédiaire des préfets pour couvrir les quartiers très prioritaires de la politique de la ville.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 125 DPT -->
 
 ### Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville) :
 
@@ -3887,7 +3768,6 @@ Ces objectifs ont en commun de créer les conditions d’une ouverture sur le mi
 Par ailleurs, la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, a introduit un dispositif d’emploi accompagné qui a vocation à s’adresser tant aux salariés qu’aux employeurs en milieu ordinaire. Les modalités en ont été précisées par un décret du 27 décembre 2016 et la mise en œuvre a débuté au second semestre 2017. Au 31 décembre 2018, 1228 étaient entrées en emploi accompagné, dont 1019 au cours de l’année 2018. Pour 25 % d’entre-elles, les personnes n’ont aucun diplôme et elles sont 72 % à l’entrée dans le dispositif à être sans emploi.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La stratégie nationale pour l’autisme au sein des troubles du neuro-développement prévoit un doublement des crédits affectés aux dispositifs d’emploi accompagné. Ainsi, le soutien financier initial de l’État au dispositif est porté de 5 M€ à 7 M€ en 2019 en LFI et atteindra 10 M€ en 2020. Dans le même temps, l’Association de gestion du fonds pour l’insertion professionnelle des handicapés (AGEFIPH) portera son financement de 2 M€ à 4,4 M€ en 2019, puis à 6 M€ en 2020, tandis que le fonds pour l’insertion des personnes en situation de handicap dans la fonction publique (FIPHFP) mobilisera un financement de 1,1 M€ à compter de 2019 (contre 0,6 M€ en 2018).
 
@@ -3920,7 +3800,6 @@ La promotion de la bientraitance comme le renforcement de la lutte contre la mal
 Ces crédits sont consacrés au dispositif national d’écoute téléphonique et de traitement des signalements des situations de maltraitance envers les personnes âgées et les adultes handicapés. Il s’agit d’une plate-forme nationale d’accueil téléphonique à laquelle toute personne peut accéder à partir d’un numéro national unique (le 3977, créé en février 2008). Cette plate-forme est articulée avec un réseau de proximité constitué d'antennes départementales. L’ensemble de ce dispositif est géré par la Fédération 3977 contre la maltraitance.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 127 DPT -->
 
 Ces antennes locales sont chargées, selon la nature des appels reçus, de prendre en charge les situations qui leur sont signalées (écoute approfondie et échanges téléphoniques, analyse des situations et participation à leur traitement en relation avec les acteurs locaux). Elles sont saisies principalement par la plate-forme nationale (appels au 3977 pour, selon les cas, ouverture de dossiers pour la prise en charge au niveau local des situations signalées) via le logiciel de suivi commun mais aussi directement sur leur numéro d’appel local (notamment pour le suivi des situations déjà connues). La Fédération 3977 est chargée d'animer, de coordonner et de développer le réseau d’antennes locales. Elle mène également, au plan national ou local, des actions de sensibilisation du grand public et de formation des professionnels.
 
@@ -3947,7 +3826,6 @@ L’accès des femmes à leurs droits quel que soit leur lieu de résidence cons
 En complément, le Commissariat général à l’égalité des territoires (CGET) soutient l’association « Femmes solidaires », représentée dans 190 quartiers prioritaires de la politique de la ville pour son action en matière d’accès aux droits des femmes.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La Direction générale de la cohésion sociale (DGCS) participe, sous le pilotage du ministère en charge des sports, à l’élaboration d’outils ou à la mise en œuvre de dispositifs visant à favoriser l’égal accès des femmes, notamment celles résidant dans les quartiers prioritaires de la politique de la ville, à la pratique sportive et aux responsabilités au sein des fédérations sportives. La promotion et le développement des activités physiques et sportives auprès des femmes et des filles œuvrent en faveur de la lutte contre les stéréotypes sexistes en jouant un rôle social indéniable dans la construction d’une société égalitaire.
 
@@ -3966,7 +3844,6 @@ Actions en faveur de la culture de l’égalité
 Le comité interministériel à l’égalité entre les femmes et les hommes (CIEFH) du 8 mars 2018, présidé par le Premier ministre, a annoncé des mesures phares poursuivant l’objectif de « Transmettre et diffuser la culture de l’égalité » et s’appuyant sur la communauté éducative, les parents et les élèves, avec par exemple la nomination d’un « référent égalité » par établissement scolaire.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 129 DPT -->
 
 Après une première convention interministérielle signée en 2000 et renouvelée plusieurs fois entre les ministères en charge de l’Éducation nationale et de l’Égalité entre les femmes et les hommes et des Droits des femmes, une nouvelle convention a été préparée afin de couvrir la période 2019-2024 dans le cadre de la Grande cause du quinquennat.
 
@@ -4005,7 +3882,6 @@ Pour cela, un « accord-cadre en faveur de l’entrepreneuriat des femmes 2018-
 Pour atteindre cet objectif, cet accord-cadre s’appuie sur cinq piliers :
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - L’élaboration de plan d’actions régionaux
 
@@ -4034,7 +3910,6 @@ De plus, le 5ème axe « S’orienter vers une plus grande mixité des filière
 Le service des droits des femmes et de l’égalité (SDFE), les directions régionales/départementales déléguées aux droits des femmes et à l’égalité (DRDFE et DDDFE) s’appuient sur tous les partenaires pour développer et mettre en œuvre les actions qui permettent la réalisation des objectifs fixés dans le cadre des conventions, des EDEC et des plans mixités. Tous les acteurs au niveau national, régional, territorial et local des secteurs concernés sont mobilisés pour concevoir, piloter, mettre en œuvre, suivre, évaluer et financer les EDEC et plans mixité engagés.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 131 DPT -->
 
 De plus, afin de favoriser l’insertion des femmes et d’agir pour l’égalité professionnelle tout au long de la vie, des mesures ont été annoncées lors du Comité interministériel aux droits des femmes et l’égalité entre les femmes et les hommes du 9 mars 2018 visant à créer de nouvelles solutions d’accueil des jeunes enfants sur tout le territoire.
 
@@ -4051,7 +3926,6 @@ Enfin, le Service des droits des femmes et de l’égalité entre les femmes et 
 Ces actions ont vocation à bénéficier aux publics des quartiers de la politique de la ville.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville) :
 
@@ -4080,7 +3954,6 @@ En 2019, 10 M€ sont programmés en faveur d’actions de santé et d’accès 
 [^1]: [1] 2014 : EDEC des métiers de l’autonomie, plan sectoriel pour la mixité des métiers dans les transports
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 133 DPT -->
 
 D’après une étude menée par la DGS en 2017, les contrats locaux de santé (CLS) signés entre les ARS et les collectivités locales recouvrent 474 quartiers prioritaires au regard des politiques de la ville, soit plus d’un tiers de ceux-ci, soit une surreprésentation des populations de ces quartiers puisque les CLS ne concernent qu’un quart de la population française. Les crédits engagés par les ARS dans ce cadre émargent sur le FIR.
 
@@ -4095,7 +3968,6 @@ En outre, les démarches territoriales de santé principalement déployées dans
 L’évolution du nombre de centres et maisons de santé implantés dans et à proximité des QPV fait l’objet d’un suivi annuel dans le cadre de la feuille de route « Mobilisation nationale pour les habitants des quartiers ». Au premier trimestre 2019, 127 MSP et 563 centres mono et pluri-professionnels de santé sont situés dans et à proximité d’un QPV  (sur un total national de 1 251 MSP et 2 188 centres de santé). En outre, dans le cadre du plan « Ma Santé 2022 » du 18 septembre 2018, la mesure « 400 médecins dans les territoires prioritaires » a lancé le recrutement de médecins généralistes dans les territoires sous-denses, y compris en quartiers prioritaires.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p134-t184 pages=134 -->
 - **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
@@ -4131,7 +4003,6 @@ Exécution 2018 : la contribution du programme 124 s’élève à 9 660 391 �
 LFI 2019 et PLF 2020 : les moyens consacrés en 2019 et 2020 aux politiques en faveur de la ville ont été diminués au prorata du schéma d’emploi en ETPT appliqué au programme 124 (-2,6% en 2019 et -2,5% en 2020).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 135 DPT -->
 
 La responsable du programme 124 est Valérie DELAHAYE-GUILLOCHEAU, directrice des finances, des achats et des services (DFAS) au secrétariat général des ministères sociaux.
 
@@ -4163,7 +4034,6 @@ CRÉDITS CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 Une vingtaine de départements ministériels ainsi que leurs services déconcentrés concourent à cette politique publique. Celle-ci se déploie dans de nombreux domaines, qu’il s’agisse de la prévention, de la prise en charge sanitaire et sociale, de la réduction des risques, de la lutte contre les trafics, de la recherche et de la coopération internationale. Elle nécessite de ce fait une coordination interministérielle forte, assurée par la Mission Interministérielle de Lutte contre les Drogues et les Conduites Addictives, notamment à travers le plan national de mobilisation contre les addictions 2018-2022.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Les crédits LFI ouverts chaque année à la MILDECA permettent, d’une part, de financer des actions de recherche, de prévention, de santé et de réduction des risques de portée nationale et, d’autre part, d’allouer une enveloppe de 8,5 millions d’euros, soit 75% de la dotation, pour des actions locales menées sous l’égide des chefs de projet MILDECA, directeurs de cabinet des préfets. Dans ce cadre, la MILDECA contribue à la politique de la ville en finançant des mesures de prévention spécifiques aux problématiques territoriales existantes.
 
@@ -4196,7 +4066,6 @@ Il se caractérise par une forte dimension interministérielle tant dans les ré
 - assurer la cohésion et l’équilibre des territoires et favoriser leur développement.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 137 DPT -->
 
 Il est mis en œuvre par les services du Commissariat général à l’égalité des territoires (CGET).
 
@@ -4225,7 +4094,6 @@ Il convient de mentionner que les dépenses liées à l’immobilier n’émarge
 Le financement des MSAP est imputé sur les crédits de l’action 02. Ce financement est réalisé à parité par le FNADT (fonds national d’aménagement du territoire, porté par le programme 112) et par le fonds inter-opérateurs (fonds versé par voie de fonds de concours sur le programme 112). Seuls les crédits FNADT sont indiqués au sein du DPT Ville. À compter de l’année 2020, ces dépenses émargeront sur la nouvelle action 12.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 SERVICES ET OPÉRATEURS PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -4263,7 +4131,6 @@ CRÉDITS CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 En 2018, première année de mise en œuvre du plan national de prévention de la radicalisation (PNPR) adopté le 23 février 2018, sur les 11,7 M€ de crédits consacrés à la prévention de la radicalisation, dont 7,5 M€ délégués aux préfectures, 1,5 M€ étaient ciblés sur les contrats de ville, conformément à la mesure 48 du PNPR.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 139 DPT -->
 
 De plus, le financement des actions pour améliorer le lien entre les forces de sécurité de l’État et la population est conjointement assuré par les crédits du FIPD et les crédits de la politique de la Ville (programme 147). En 2018, le FIPD a exécuté 783 000 en AE et 843 000 en CP.
 
@@ -4327,7 +4194,6 @@ Pour la mise en œuvre de ces actions, les préfectures ont dû s’assurer que 
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Fin février 2019, dans le cadre d’un premier bilan du PNPR, le CGET dénombrait 88 plans de prévention locaux transmis par les préfectures. Une formation des acteurs politique de la ville portée par le SG-CIPDR s’est, par ailleurs, déroulée les 25 et 26 mars 2019 afin de relancer la démarche au niveau territorial.
 
@@ -4340,7 +4206,6 @@ L’enveloppe de crédits consacrés à la lutte contre la radicalisation inclua
 Pour 2018, l’enveloppe se déclinait comme suit :
 
 <!-- p. 141 -->
-<!-- entete-page: ANNEXES -->
 
 # Ville
 
@@ -4349,7 +4214,6 @@ Pour 2018, l’enveloppe se déclinait comme suit :
 ### VILLE
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Ville DPT ANNEXES PLF 2020 -->
 
 ### ACTIONS EN FAVEUR DU COMMERCE ET DE L’ARTISANAT DANS LES QUARTIERS DE LA POLITIQUE DE LA VILLE
 
@@ -4380,7 +4244,6 @@ Les principales orientations stratégiques du contrat d’objectifs et de perfor
 En outre, il est apparu nécessaire de faire évoluer son modèle économique, notamment pour prendre en   compte le temps long de la transformation du développement économique urbain, qui ne permet pas d’envisager la revente des centres au secteur privé à court terme dans de bonnes conditions, et qui nécessite de renforcer la phase d’exploitation.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 143 DPT -->
 
 Ces orientations donnent lieu à la réalisation de 38 actions, assorties de livrables, délais, indicateurs   et  cibles à atteindre. Le COP vise notamment un plan d’investissements de 80 M€ sur la période et une priorisation des interventions pour concentrer l’action de l’établissement sur les quartiers où son apport serait le plus bénéfique.
 
@@ -4395,7 +4258,6 @@ Cet établissement public intégrera le 1er janvier 2020, l’Agence nationale d
 [^1]: [1] Recouvrant les périmètres actuels des ministères de l’Économie et des Finances et de la Cohésion des territoires
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Ville DPT ANNEXES PLF 2020 -->
 
 ### CONTRIBUTION DE LA CAISSE DES DÉPÔTS À LA POLITIQUE DE LA VILLE ET AU RENOUVELLEMENT URBAIN
 
@@ -4422,7 +4284,6 @@ Les actions de la Caisse des Dépôts ont vocation à accompagner durablement su
 - Une enveloppe de 300 M€ est consacrée au développement économique, dont 250 M€ d’investissements en fonds propres ciblés dans les projets immobiliers ; 50 M€ sont dédiés à l’accompagnement du développement économique des quartiers prioritaires (sous diverses formes : prises de participation, crédits d’ingénierie, prêts, etc.).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 145 DPT -->
 
 Les quartiers visés par cette convention sont les quartiers de la politique de la ville, issus de la réforme de la géographie prioritaire. Les quartiers sortant de la géographie prioritaire ainsi que les quartiers « en veille » peuvent à titre exceptionnel bénéficier des crédits de cette convention.  La convention porte également sur les quartiers fragiles de centres anciens, faisant l’objet de dispositifs nationaux dans le cadre du soutien à l’habitat privé.
 
@@ -4447,7 +4308,6 @@ Les crédits d’ingénierie de la Caisse des Dépôts concernent principalement
 Après des débuts timides en 2014 et 2015 liés à la mise en place des nouveaux contrats de ville, la Caisse des Dépôts a engagé près de 37 M€ sur les 5 premières années de la convention. Le début de l’instruction réelle du NPNRU avec la signature des premiers protocoles de préfiguration a entrainé en 2016 et 2017 un accroissement significatif de ces crédits en faveur des collectivités locales. L’année 2018 a été marquée par un repli (7 M€) dû à la période de préparation et de réflexion préalable à la phase opérationnelle. Compte-tenu du nombre important de dossiers validés en comité d’engagement de l’ANRU dans le second semestre 2018, l’année 2019 devrait être marquée par un rebond significatif des engagements. L’objectifs des 90 M€ sur la période (2014/2020) ne sera probablement pas atteint compte-tenu des retards initiaux des contrats de ville et de l’instruction des projets du NPNRU. On note toujours une forte appétence sur la thématique de l’habitat privé que ce soit dans le cadre des projets du NPNRU mais également sur des territoires moins caractérisés. Une convention signée entre la Caisse des Dépôts et l’ANAH en 2016 détermine les interventions des partenaires en matière de dispositifs en faveur de l’habitat privé. Cette convention devra être amendée en 2019 afin de tenir compte du programme « Action cœur de ville ».
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Ville DPT ANNEXES PLF 2020 -->
 
 Par ailleurs, la Caisse des Dépôts contribue au fonctionnement de l’ANRU à hauteur de 10 M€ pour la période 2014/2020 et a consacré 1,4 M€ par an depuis 2014.
 
@@ -4466,7 +4326,6 @@ Entre 2014 et fin 2018, la Caisse des Dépôts a mobilisé 56 M€ de fonds prop
 En 2015, aux côtés de l’État, la Caisse des Dépôts a participé comme membre fondateur à la création de l’Agence France Entrepreneur chargée de contribuer au développement de l’activité économique et de la création d’entreprises sur les territoires et notamment dans les quartiers prioritaires. Fin 2015, l’Agence pour la Création d’entreprises est ainsi devenue l’Agence France Entrepreneur au sein de laquelle l’État et la Caisse des Dépôts sont représentés à parité. La Caisse des Dépôts contribue à hauteur de 1,6 M€ au budget de fonctionnement de l’Agence. Dans le prolongement du souhait des pouvoirs publics de renforcer l’offre de soutien aux entreprises, en particulier dans les quartiers "politique de la ville" et de l’accentuation de l’ancrage de la Caisse des Dépôts dans les projets de transformation du pays, par la création de la Banque des Territoires, il a été décidé que les missions de cette dernière et de l’Agence France Entrepreneur, en matière de soutien à la création d'entreprises et à l’entrepreneuriat, seraient assurées par Bpifrance, partenaire des entreprises sur l’ensemble du territoire. Le 20 décembre 2018, les actes formalisant le transfert à Bpifrance ont ainsi été signés, le transfert étant effectif au 1 er janvier 2019. En 2018, la Caisse des Dépôts a attribué pour le développement économique par la création d’activités en quartiers prioritaires plus de 9,1 M€ en subventions et plus de 5,7 M€ en investissement, soit 14,8 M€.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 147 DPT -->
 
 Le soutien à la création d’activités des réseaux d’accompagnement et les dispositifs (CitésLab, LFAE…) et l’investissement dans la création d’activités sont les engagements les plus élevés et représentent plus de 50% des financements accordés.
 
@@ -4495,7 +4354,6 @@ Au 31 décembre 2018, le réseau CitésLab comptait 77 Chefs de projets implant�
 En 2018, 12 000 personnes ont été reçues en entretiens individuels et 50 % ont commencé un parcours de création d’activité. Le public féminin représente près de la moitié des publics accueillis. Le niveau de qualification des publics est relativement faible, plus de la moitié ont un niveau inférieur au baccalauréat, proportion stable dans le temps.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Ville DPT ANNEXES PLF 2020 -->
 
 Le dispositif CitésLab est porté localement par les réseaux d’accompagnement à la création d’entreprise pour près de la moitié d’entre eux, l’autre moitié se répartissant entre les maisons de l’emploi, les collectivités et d’associations d’aide à l’emploi, de formation professionnelle, de cabinets privés d’accompagnement à la création d’activités.
 
@@ -4528,7 +4386,6 @@ La marque « La Fabrique à entreprendre® » a vocation à rassembler les acteu
 La Fabrique à entreprendre s’articule autour de 5 piliers : développer la culture entrepreneuriale ; favoriser la détection des projets et accompagner leur émergence ; accompagner la création, la reprise et la transmission ; pérenniser les TPE, en développant des outils post création et croissance, et faciliter l’implantation d’hébergements dédiés aux TPE.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 149 DPT -->
 
 Par ailleurs, en réponse à la demande locale, la Fabrique à entreprendre® est déployée sur les territoires sous la forme de plateformes entrepreneuriales à géométrie variable. Au plus près des habitants, la Fabrique à entreprendre permet de rendre plus lisible l’offre, de qualité, existante et de créer des synergies entre les acteurs locaux, au bénéfice des créateurs d’entreprises et entrepreneurs. Les directions régionales de la Caisse des Dépôts jouent un rôle de co-construction et de pilotage partagé avec les acteurs du développement économique des territoires (collectivités, services déconcentrés).
 
@@ -4557,7 +4414,6 @@ Ce plan s’est inscrit dans la démarche d’articulation des moyens dédiés a
 La Caisse des Dépôts accompagne l’État dans la mise en œuvre des aides à la création d’entreprises, notamment pour les demandeurs d’emploi et bénéficiaires de minima sociaux (dispositif Nacre).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Ville DPT ANNEXES PLF 2020 -->
 
 Dans le cadre du soutien financier de la Caisse des Dépôts aux réseaux d’aide à la création d’entreprises (ADIE, Initiative France, France Active, Réseau Entreprendre, BGE, Positive Planet), qui s’élève chaque année à plus de 15 M€, on peut souligner les actions suivantes :
 
@@ -4592,7 +4448,6 @@ Le marché immobilier demeure complexe dans les quartiers prioritaires de la pol
 Depuis 2014 on recense un peu plus de quatre-vingts projets pour des montants variables. En 2018, une douzaine d’opérations nouvelles (une vingtaine d’opérations en 2017) ont fait l’objet d’engagements dans des domaines très variés (Immobilier entreprise, commerce, loisirs urbains, logements spécifiques, hôtellerie). Cependant il convient de noter qu’une dizaine de projets déjà en portefeuille ont eu besoin de recapitalisation de fonds propres compte-rendu de la situation tendue de la société.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 151 DPT -->
 
 Trois opérations financées au sein de QPV méritent d’être soulignées pour 2018 :
 
@@ -4611,7 +4466,6 @@ Il est aussi intéressant de souligner que les actions et les réflexions conjoi
 Enfin sur le volet de la transition énergétique, deux outils locaux (la SEM géothermie de Bobigny-Drancy et la SEMOP d’Amiens Energies) ont été capitalisés 3,075 M€ pour des réseaux de chaleur situés en QPV.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Ville DPT ANNEXES PLF 2020 -->
 
 <!-- tableau id=p152-t147 pages=152 -->
 - **Titre** : Tableau récapitulatif des engagements en fonds propres de la Caisse des Dépôts
@@ -4647,7 +4501,6 @@ Pour mémoire, le Ministre de l’Economie et des Finances a demandé à la Cais
 Les prêts renouvellement urbain (PRU) financent des projets d’aménagement et équipement dans les quartiers présentant des dysfonctionnements urbains. Les prêts PRU sont distribués au taux d’intérêt équivalent à celui du PLUS, soit taux du Livret A + 60 points de base. La bonification par rapport au coût de la ressource est prise en charge par le fonds d’épargne. Conformément à la nouvelle géographie prioritaire, le protocole conclu entre l’État et la Caisse des Dépôts a mis en place un élargissement des prêts PRU à l’ensemble des quartiers prioritaires de la politique de la ville (QPV) et aux équipements publics de leurs quartiers vécus. Outre l’élargissement du périmètre, ce protocole a réservé une enveloppe indicative de 3,6 Md€ pour les prêts PRU entre 2015 et 2020.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 153 DPT -->
 
 Les prêts projets urbains (PPU) financent uniquement les opérations hors logement (aménagement et équipement) dans les quartiers en veille active, sur une enveloppe de prêts de 1,2 Md€ pour la période 2015-2020. Les prêts PPU sont distribués au taux du Livret A + 100 points de base.
 
@@ -4684,7 +4537,6 @@ Le tableau suivant précise la contribution financière de la Caisse des Dépôt
 (*) calcul estimé sur la base du nombre d’agréments, d’un coût de construction de 140 K€/ logement et d’un besoin d’emprunt de 70% pour ce type d’opération (soit : nbre d’agréments * 140 000 € * 70%)
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Ville DPT ANNEXES PLF 2020 -->
 
 L’EFFORT FINANCIER DE L’ÉTAT EN DIRECTION DES COLLECTIVITÉS TERRITORIALES / LA DOTATION DE SOLIDARITÉ URBAINE ET DE COHÉSION SOCIALE / LA DOTATION POLITIQUE DE LA VILLE / LE FONDS DE SOLIDARITÉ DE LA RÉGION ÎLE-DE-FRANCE / LE FONDS NATIONAL DE PÉRÉQUATION DES RESSOURCES INTERCOMMUNALES ET COMMUNALES
 
@@ -4713,7 +4565,6 @@ Les changements apportés répondent à plusieurs objectifs :
 Les communes éligibles en 2018 et 2019 perçoivent une attribution au moins égale à celle de 2018. Les communes nouvellement éligibles bénéficient d’une attribution calculée en fonction de la population, de leur effort fiscal, d’un indice synthétique de ressources et de charges, d’un coefficient multiplicateur variant de 0,5 à 4 calculé selon leur rang de classement, d’un coefficient en fonction de la population en ZFU et d’un coefficient de majoration de leur population dans les quartiers prioritaires de la politique de la ville (remplaçant le coefficient ZUS). Le reliquat de cette répartition (correspondant à l’augmentation de la DSU d’une année sur l’autre) est réparti entre toutes les communes éligibles à l’exception des communes nouvellement éligibles.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 155 DPT -->
 
 La majoration de l’attribution des communes de la première moitié des communes de 10 000 habitants et plus, indexée sur le taux d’inflation, a été supprimée par la réforme de 2017.
 
@@ -4744,7 +4595,6 @@ Sur les 664 communes éligibles à la progression de la DSU en 2019, 636 commune
 Enfin, l’augmentation des montants répartis en faveur des 250 premières communes de cette strate – anciennement éligibles à la part « cible » de la DSU – demeure relativement soutenue bien que, désormais, la progression de la DSU concerne toutes les communes éligibles l’ayant déjà été l’année passée. Celle-ci atteint en effet en 2019 57 069 793 €, soit une hausse  moyenne de 4,09% par rapport aux montants perçus par les 250ères communes de 10 000 habitants et plus éligibles à la DSU en 2018.  L’an passé, cette hausse moyenne s’élevait à 4,87%.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Ville DPT ANNEXES PLF 2020 -->
 
 ### Les communes de 5 000 à 9 999 habitants
 
@@ -4777,7 +4627,6 @@ LA DOTATION POLITIQUE DE LA VILLE (DPV) EN 2019
 Créée par l’article 172 de la loi de finances pour 2009, la dotation politique de la ville (ex-DDU) bénéficie chaque année aux communes de métropole et d’outre-mer particulièrement défavorisées et présentant des dysfonctionnements urbains. Cette dotation vise à compléter la logique de péréquation poursuivie dans le cadre de la DSU par un soutien renforcé aux quartiers les plus en difficulté.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 157 DPT -->
 
 L’article 141 de la loi n°2016-1917 du 29 décembre 2016 de finances pour 2017 a réformé en profondeur la dotation politique de la ville (DPV). Les principales évolutions sont les suivantes :
 
@@ -4814,7 +4663,6 @@ Par conséquent, en 2019, la pré-éligibilité à la DPV est conditionnée par 
 - présenter une proportion de population située en quartiers prioritaires de la politique de la ville (QPV) égale ou supérieure à 19% de la population INSEE de la commune au 1er janvier 2016, pour assurer que les chiffres de la population résidant en QPV et de la population INSEE soient appréciées sur le même millésime ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Ville DPT ANNEXES PLF 2020 -->
 
 - faire partie du périmètre d’intervention de l’agence nationale pour la rénovation urbaine (ANRU) : les communes concernées sont celles sur le territoire desquelles, il existe au moins une convention pluriannuelle conclue avec l’ANRU au 1er janvier de l’année précédant la répartition ou celles qui sont citées dans les annexes soit de l’arrêté du 29 avril 2015 comme faisant partie des « quartiers prioritaires de la politique de la ville présentant les dysfonctionnements urbains les plus importants et visés en priorité par le nouveau programme de renouvellement urbain », soit de l’arrêté du 20 novembre 2018 relatif à la liste des quartiers prioritaires de la politique de la ville présentant les dysfonctionnements urbains les plus importants et visés à titre complémentaire par le nouveau programme national de renouvellement urbain (quartiers d’intérêt régional).
 
@@ -4841,7 +4689,6 @@ Le FSRIF est un dispositif qui permet de redistribuer les ressources fiscales au
 La loi de finances pour 2012 a fixé un calendrier prévisionnel de montée en charge de l’objectif annuel de ressources du FSRIF. Après les 250 M€ programmés pour 2014, les montants des contributions et reversements au titre du FSRIF se sont élevés à 270 M€ en 2015, puis 290 M€ en 2016, 310 M€ en 2017 et 330  M€ en 2018.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 159 DPT -->
 
 ### Détermination des communes contributrices
 
@@ -4880,7 +4727,6 @@ La définition de l’indice synthétique s’appuie sur trois critères mis en 
 Pour concentrer le bénéfice des attributions au titre du fonds sur les communes les plus en difficulté, un coefficient multiplicateur (allant de 0,5 à 4) est appliqué à l’indice synthétique ainsi obtenu.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Ville DPT ANNEXES PLF 2020 -->
 
 Afin de garantir aux communes éligibles avant la réforme du FSRIF une certaine stabilité de leurs ressources, deux mécanismes de sortie progressive ont été mis en place :
 
@@ -4903,7 +4749,6 @@ Une commune peut être à la fois contributrice et bénéficiaire. A ce titre, 6
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 161 DPT -->
 
 ### CONTRIBUTION DU SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION
 
@@ -4938,7 +4783,6 @@ Tout d’abord, la clé de répartition des crédits déconcentrés du FIPD tien
 Par ailleurs, environ 75% de ces crédits FIPD hors vidéo protection sont investis dans les territoires concernés par une zone de sécurité prioritaire et les quartiers bénéficiant d’un contrat de ville, soit en 2018, soit environ 20M€.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Ville DPT ANNEXES PLF 2020 -->
 
 En outre, les préfets sont encouragés à coordonner la programmation des crédits du FIPD avec celle opérée pour les crédits destinés à financer les contrats de ville. Cette contribution du FIPD permet de mobiliser davantage les moyens de droit commun de l’État en faveur des territoires urbains les plus fragilisés.
 
@@ -4967,7 +4811,6 @@ Dans le cadre du plan d’action contre la radicalisation et le terrorisme du 9 
 La mesure 48 du nouveau plan national de prévention de la radicalisation (PNPR) du 23 février 2018 prévoit la généralisation des plans de prévention de « la radicalisation » dans le cadre des contrats de ville et leur articulation avec les stratégies territoriales de prévention de la délinquance. Actuellement, le SG-CIPDR recense près de 84 plans locaux.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 163 DPT -->
 
 ### Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville)
 
@@ -4982,7 +4825,6 @@ En outre, la mesure 48 prévoit que chaque contrat de ville doit être complét�
 A cela s’ajoutent, à titre exceptionnel, et pour des actions spécifiques, en complément du financement de la mesure 48, et portant exclusivement sur les plans locaux de lutte contre la radicalisation (aussi appelés "plans Trappes"), 1,5 M€ (répartis sur 15 départements, soit 15 x 0,1 M€).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Ville DPT ANNEXES PLF 2020 -->
 
 ### CONCOURS DES FINANCEMENTS DE L’UNION EUROPÉENNE
 
@@ -5017,7 +4859,6 @@ Pour la programmation 2014-2020, la règlementation européenne impose pour la p
 La politique de la ville constituant la composante centrale du développement urbain intégré, les autorités françaises se sont fixées des cibles plus ambitieuses ; au total de 10 % des fonds européens, FEDER et FSE, seront globalement mobilisés en faveur des quartiers prioritaires de la politique de la ville et de leurs habitants, soit plus d’un milliard d’euros sur la programmation 2014-2020 ; 897 M€ de crédits FEDER et 49 M€ de crédits FSE des régions. En juin 2019,  le taux de programmation du volet urbain est de 34% .
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 165 DPT -->
 
 Mis en œuvre à travers des investissements territoriaux intégrés urbains, ITI urbains, (nouvel instrument communautaire) ou des axes urbains intégrés (AUI), ces crédits se répartissent de la façon suivante selon les régions :
 
@@ -5046,7 +4887,6 @@ L’enregistrement des participants aux opérations financées par le PON FSE da
 Ce système permet également aux porteurs de projets de rattacher ou non leurs opérations aux priorités de la politique de la ville. Sur cette base, pour les cinq premières années de la période de programmation (2014-2018) on recense 135 opérations financées par le FSE pour un montant programmé proche de 16 millions d’euros. Ce sont d’ores et déjà 11,4 millions d’euros qui ont été certifiés sur ces opérations, c’est-à-dire près de 0,85% des sommes certifiées durant la période précitée.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Ville DPT ANNEXES PLF 2020 -->
 
 ### OFFRE DE SOINS ET QUALITÉ DU SYSTÈME DE SOINS DANS LES QUARTIERS PRIORITAIRES
 
@@ -5065,7 +4905,6 @@ Par ailleurs, des mesures d’aides à l’installation ou au maintien des profe
 Les principaux opérateurs concernés par ces dispositifs sont les agences régionales de sante (ARS) et leurs délégations départementales, l’assurance maladie et, en appui, les services déconcentrés de l’État intervenant en matière de cohésion sociale (DRJSCS et DDCS).
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 167 DPT -->
 
 ### ALLÈGEMENTS D’IMPÔTS ET DE COTISATIONS SOCIALES DANS LES ZONES FRANCHES URBAINES - TERRITOIRES ENTREPRENEURS (ZFU-TE)
 
@@ -5094,7 +4933,6 @@ Dans les ZFU-TE, les régimes dérogatoires d’exonérations fiscales en vigueu
 La loi pour l’égalité des chances du 31 mars 2006, dans le cadre des mesures d’urgence prises par le Gouvernement, a créé 15 nouvelles ZFU-TE et a prolongé la durée des 85 zones franches déjà existantes jusqu’au 31 décembre 2011, tout en unifiant à l’article 44 octies A du code général des impôts (CGI) le régime fiscal applicable aux entreprises qui, sous certaines conditions, exercent leur activité dans ces zones. La loi n° 2007-290 du 5 mars 2007, instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale, étend le bénéfice de ce nouveau régime fiscal aux entreprises et établissements existant au 1er janvier 2007 dans les parties des communes incluses dans les extensions des ZFU-TE dites de première et deuxième générations, résultant des modifications des limites de ces zones intervenues en 2007.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Ville DPT ANNEXES PLF 2020 -->
 
 L’article 157 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 a prorogé le dispositif d’allègements fiscaux applicables dans les trois générations de ZFU-TE pour une durée de trois ans, soit jusqu’au 31 décembre 2014, tout en subordonnant l’octroi de l’exonération d’impôt sur les bénéfices à une nouvelle condition d’application.
 
@@ -5135,7 +4973,6 @@ En application des III et V de l’article 1586 nonies du CGI, la valeur ajout
 Il est précisé que les entreprises qui ont bénéficié d’une exonération de taxe professionnelle en 2009 bénéficient d’un maintien de l’exonération en cours tant en CFE qu’en CVAE pour la durée de la période d'exonération restant à courir, sous réserve que les conditions fixées, selon le cas, par les articles 1466 A I quater à 1466 A I sexies du CGI dans leur rédaction en vigueur au 31 décembre 2009 demeurent satisfaites.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 169 DPT -->
 
 \3. En matière de taxe foncière sur les propriétés bâties (TFPB), les immeubles situés dans les ZFU-TE sont en application de l’article 1383 C bis du CGI et sauf délibération contraire, exonérés pendant cinq ans.
 
@@ -5176,7 +5013,6 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 - le calcul du montant des aides en matière de fiscalité directe des entreprises a été effectué comme suit : le montant de l’IS a été reconstitué en appliquant aux bases exonérées un taux d’imposition de 15 % à la partie du résultat n’excédant pas 38 120 € et un taux de 33,33 % au-delà, dans la limite de 61 000 € pour les entreprises relevant d’une ZFU-TE (article 44 octies du CGI). Pour les entreprises relevant de l’impôt sur le revenu, le coût de l’exonération a été calculé en appliquant aux bénéfices exonérés le taux marginal moyen d’imposition calculé à partir des données 2016 : il était de 14,87 % pour les bénéfices industriels et commerciaux et de 25,44 % pour les bénéfices non commerciaux.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Ville DPT ANNEXES PLF 2020 -->
 
 ### Le montant global des exonérations d’impôts directs et indirects en 2018 est de 204 M€ :
 
@@ -5208,7 +5044,6 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 171 DPT -->
 
 ### RÉPARTITION DES IMPÔTS EXONÉRÉS PAR SECTEUR D’ACTIVITÉ
 
@@ -5270,7 +5105,6 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Ville DPT ANNEXES PLF 2020 -->
 
 ### 1. En matière d’IR (BIC - BNC) et IS au titre des exercices clos en 2017 (impact en 2018)
 
@@ -5314,7 +5148,6 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 173 DPT -->
 
 ### EXONÉRATIONS DE COTISATIONS SOCIALES
 
@@ -5343,7 +5176,6 @@ L’article 190 de la loi n° 2008-1425 de finances pour 2009 a modifié les mo
 L’article 157 de la loi n° 2011-1977 de finances pour 2012 a prorogé le dispositif applicable aux entreprises et associations des ZFU-TE jusqu’au 31 décembre 2014. En ce qui concerne les associations implantées en ZRU, celles-ci peuvent ouvrir droit à l’exonération uniquement si elles se sont implantées dans la zone au plus tard au 31 décembre 2008. Cette loi a également modifié la condition de résidence pour les entreprises qui s’installent en ZFU-TE à compter du 1er janvier 2012 (créations et transferts). Pour ces entreprises, la proportion minimale d’emplois ou d’embauches de salariés résidents en ZFU-TE ou dans l’un des quartiers classés en QPV de l’agglomération où est située la ZFU-TE a été portée à la moitié des salariés de l’entreprise. Cette condition doit être remplie dès la seconde embauche.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Ville DPT ANNEXES PLF 2020 -->
 
 La loi de finances pour 2012 conditionne, pour les entreprises employant au moins un salarié et implantées en ZFU-TE entre 1er janvier 2012 et le 31 décembre 2014, l’exonération d’impôt sur les bénéfices au maintien de l’exonération de charges sociales.
 
@@ -5382,7 +5214,6 @@ Associations bénéficiaires
 - sont concernées les associations, qu’elles appartiennent ou non au secteur marchand, qui se créent ou s’implantent avant le 1er janvier 2015 en ZFU-TE (ZFU-TE 1997, 2004 et 2006). En ce qui concerne les associations des ZRU, l’implantation devait se faire avant le 1er janvier 2009 pour que l’exonération puisse s’appliquer.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 175 DPT -->
 
 - l’exonération s’applique uniquement aux salariés dont l’obligation entraîne l’obligation d’assurance contre le risque de privation d’emploi (en CDI ou en CDD conclu pour au moins douze mois) résidant dans la ZUS, la ZFU-TE ou bien la ZRU d’implantation de l’association. L’exonération s’applique dans la limite de 15 emplois présents à la date de création ou d’implantation de l’association en ZFU-TE ou en ZRU ou embauchés dans les cinq ans qui suivent la création ou l’implantation de l’association dans la zone.
 
@@ -5409,7 +5240,6 @@ Coût pour l’État
 Données non disponibles à la date d’élaboration du DPT.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Ville DPT ANNEXES PLF 2020 -->
 
 ### ALLÈGEMENTS D’IMPÔTS DANS LES QUARTIERS PRIORITAIRES DE LA POLITIQUE DE LA VILLE (QPV) EN FAVEUR DES ACTIVITÉS COMMERCIALES
 
@@ -5442,7 +5272,6 @@ A l'issue de cette période d'exonération et au titre des trois années suivant
 \2. En matière de CVAE, sauf délibération contraire, conformément aux III et V de l’article  1586 nonies du CGI, la valeur ajoutée des établissements bénéficiant d’une exonération ou d’un abattement de CFE en application du I  septies de l'article 1466 A du CGI fait l’objet, à la demande de l’entreprise, d’une exonération ou d’un abattement de même taux, dans la limite de 382 469 € pour 2018.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 177 DPT -->
 
 \3. En matière de TFPB, l’article 1383 C ter du CGI prévoit, sauf délibération contraire, une exonération pour une durée de cinq ans en faveur des immeubles situés dans les QPV.
 
@@ -5482,14 +5311,12 @@ De même, tant pour les établissements qui font l’objet d’une création que
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Ville DPT ANNEXES PLF 2020 -->
 
 1 Il est fait application des règles du secret statistique qui découlent de l'obligation de secret professionnel visée à l'article L.103 du Livre des Procédures Fiscales (LPF).
 
 Ces règles prévoient de ne pas communiquer une donnée agrégée dès lors qu’elle concerne moins de trois unités ou lorsqu'elle comprend un élément dominant qui représente plus de 85 % du montant agrégé. Les données sont alors remplacées par l'acronyme NC (non communicable).
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 179 DPT -->
 
 ### SUIVI DES MESURES DU PLAN DE MOBILISATION NATIONALE EN FAVEUR DES QUARTIERS
 
@@ -5532,7 +5359,6 @@ Les délégués à la cohésion police-population (DCPP) sont des policiers retr
 L’objectif de la feuille de route de 185 DCPP a été dépassé, puisqu’ à ce jour 217 DCPP sont opérationnels (178 pour la Direction centrale de la sécurité publique (DCSP) + 39 dans le ressort de la PP.) L'ensemble des 47 quartiers de reconquête républicaine –QRR- (43 pour la PN, 4 pour la GN) seront  couverts à terme par un DCPP.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Ville DPT ANNEXES PLF 2020 -->
 
 Mesure n° 1-B : 39 centres de loisirs jeunes (contre 31 aujourd'hui)
 
@@ -5569,7 +5395,6 @@ Les publics concernés sont les demandeurs de logement disposant de niveaux de r
 La disposition introduite par la loi n° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté précisait que les conférences intercommunales du logement (CIL) d’un territoire pouvaient, le cas échéant, prévoir une modulation à la hausse ou à la baisse de ce taux de 25 %, révisé tous les trois ans. La loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l'aménagement et du numérique (Loi ELAN) a supprimé cette possibilité de modulation de ce taux à la baisse, le taux de 25 % devenant ainsi un seuil minimum.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 181 DPT -->
 
 En 2018, le taux d’attribution hors QPV était de 14,2% pour les ménages du premier quartile, soit un recul de 2,3 points par rapport à l’année précédente.
 
@@ -5598,7 +5423,6 @@ Différentes mesures sont prises en faveur de la lutte contre l’habitat indign
 Au total, 684 copropriétés sont en difficulté, soit près 56 000 logements concentrés dans 26 territoires (région, métropole, ville). Au 20 juin 2019, l’Anah a financé 76 copropriétés soit 4 886 logements pour un montant de subventions de 9 millions d’euros dans le cadre du plan initiative copropriétés. Par rapport à l’année 2018, c’est 4 fois plus de logements financés et une augmentation de subventions de près de 15%.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Ville DPT ANNEXES PLF 2020 -->
 
 Mesure n° 6 : Lutter contre les marchands de sommeil
 
@@ -5643,7 +5467,6 @@ Les signatures des conventions de renouvellement urbain ont débuté en 2017 apr
 Au 1er août 2019, la quasi-totalité des protocoles de préfiguration ont été signés. Des conventions de renouvellement urbain ont été validées pour 290 quartiers sur un total de 480 quartiers, correspondant à 7,3 milliards d’euros de concours financiers qui vont permettre la réalisation de projets estimés à plus de 25,6 milliards d'euros tous financeurs confondus.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 183 DPT -->
 
 Ces projets vont permettre de réaliser :
 
@@ -5686,7 +5509,6 @@ Le Grand Paris Express est un projet de lignes de métro automatiques autour de 
 Les travaux ont déjà débuté sur plusieurs lignes (extensions de la ligne 14, ligne 15 Sud, ligne 16, ligne 17), de même que des travaux préparatoires sur de nombreux autres tronçons.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Ville DPT ANNEXES PLF 2020 -->
 
 Le secteur de Clichy-Montfermeil, particulièrement enclavé, va ainsi bénéficier de la prochaine mise en service du tramway T4 en décembre 2019 et de la ligne de métro 16 du Grand Paris Express en 2025.
 
@@ -5723,7 +5545,6 @@ Julien Denormandie, ministre de la Ville et du Logement, et Jean-Michel Blanquer
 Les objectifs du programme sont de renforcer la coordination et d’intensifier les actions éducatives dans les grands quartiers prioritaires de la ville à faible mixité sociale. 3 priorités  d’action sont envisagées : conforter le rôle de l’école, garantir la continuité éducative, ouvrir le champ des possibles.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 185 DPT -->
 
 Labellisées pour trois ans, les 80 Cités éducatives se verront attribuer 100 millions d’euros de crédits par le ministère chargé de la Ville, pour la période 2020 à 2022. Elles vont notamment bénéficier d'un « fonds de la Cité éducative » de 30 000 euros par un collège dans chaque territoire (alimenté à parts égales par les ministères chargés de l’Éducation nationale (programme 230) et de la Ville (programme 147)
 
@@ -5772,7 +5593,6 @@ Ministère de l’Éducation nationale et de la Jeunesse
 Dans son discours du 22 mai 2018, le Président de la République  a souhaité que soient offerts 30 000 stages de qualité aux élèves de Troisième des quartiers prioritaires. Il s’agit de lutter contre le sentiment de discrimination que les jeunes des quartiers peuvent ressentir lors de leur premier contact avec le monde du travail et d’offrir à tous ces élèves la possibilité de découvrir le monde du travail dans d’excellentes conditions.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Ville DPT ANNEXES PLF 2020 -->
 
 Le portail mis en place à l’été 2018 (www.monstagedetroisieme.fr) a été remplacé par une plateforme intégrée en juin 2019, plus ergonomique et plus performante, portée par une Startup d’État.
 
@@ -5815,7 +5635,6 @@ La circulaire DGEFP du 7 mars 2019 prévoit le financement de 15 901 parrainages
 Le ministère de l’Education nationale et de la jeunesse a annoncé le passage de 80 000 en 2019 à 180 000 élèves en 2020 dans les Cordées de la Réussite
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 187 DPT -->
 
 Mesure n° 22 : Offrir un accompagnement aux entrepreneurs des quartiers avec BPI France
 
@@ -5854,7 +5673,6 @@ La feuille de route nationale Politique de la ville fixe l’objectif de doubler
 La part des jeunes QPV entrants en apprentissage est très inférieure à la moyenne nationale : 5,8 % des jeunes résidant en quartiers prioritaires de la politique de la ville (QPV) étaient en apprentissage alors que les jeunes QPV représentent 10,8% de cette tranche d’âge à l’échelle nationale (Dares-2016). Au niveau national, après une augmentation du nombre d’apprentis de 7,4 % en 2018, l’apprentissage a continué à progresser en 2019 avec une hausse de 8,4 % au premier semestre.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Ville DPT ANNEXES PLF 2020 -->
 
 M Patrick Toulmet a été nommé en septembre 2018 Délégué interministériel au développement de l'apprentissage dans les quartiers prioritaires de la politique de la ville. Il a pour mission  de participer aux actions conduites en vue d'orienter davantage les politiques de l'emploi et de développement économique vers les QPV et de lever les freins à l'accès à l'apprentissage.
 
@@ -5893,7 +5711,6 @@ L’exemplarité en matière de recrutement dans la fonction publique s’exprim
 En 2019, 18 collectivités publiques ont obtenu et conservé le Label Égalité : 5 ministères : les ministères économiques et financiers (2018), le ministère de la Culture (2017), le ministère de l’Europe et des Affaires étrangères (2017), les ministères sociaux (2018) et le ministère de l’Intérieur (2018) ; 5 établissements publics sous tutelle du ministère de la
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 189 DPT -->
 
 Culture, le Conseil supérieur de l’audiovisuel, 6 collectivités territoriales (conseil régional de Bretagne, Rennes Métropole, ville de Rennes et son CCAS, ville de Suresnes, ville de Dijon, son CCAS et Dijon Métropole, ville de Bordeaux, son CCAS et Bordeaux Métropole et ville de Paris) ainsi que le centre hospitalier de Thuir. En outre, 35 collectivités publiques ont obtenu ou conservé le label Diversité : 9 grandes collectivités (ville de Lyon, ville de Nantes, Nantes Métropole, ville de Dijon, son CCAS, Dijon Métropole et le conseil départemental de Seine-Saint-Denis, ville de Paris), 4 ministères : les ministères économiques et financiers (2010), les ministères sociaux (2012), le ministère de la Culture (2018), le ministère de l’Intérieur (2018) ; 15 établissements publics sous tutelle du ministère de la Culture, le Conseil supérieur de l’audiovisuel, 2 établissements publics de santé, 3 Agences régionales de santé, l'École de Management de Strasbourg et 2 Chambres de commerce et d’industrie.
 
@@ -5936,7 +5753,6 @@ Ce dispositif est également conçu comme un outil d'insertion professionnelle p
 Ces deux volets – lien social et insertion professionnelle – en font sa force et sa spécificité.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Ville DPT ANNEXES PLF 2020 -->
 
 Avec la création de 1 000 postes supplémentaires, le nombre total de postes adultes-relais ouverts en 2019 s’élève à 5000.
 
@@ -5981,7 +5797,6 @@ Deux vagues de dépôts des dossiers ont été proposées : vague 1 (date limite
 Les lauréats sont par ailleurs accompagnés par le CGET, notamment sur 4 axes importants : l’inscription des projets dans l’écosystème local de la politique de la ville, le changement d’échelle sur le plan organisationnel (RH, mécénat de compétence, bénévolat) et sur le plan financier (accès aux financements, diversification des ressources,..) et enfin sur l’évaluation de leur projet et la mesure de son impact social et territorial. Une première journée nationale en direction des associations lauréates rassemblant 130 participants a été organisée par le CGET le 26 septembre 2019.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 191 DPT -->
 
 Mesure n° 33 : Ouvrir 260 centres sociaux ou espaces de vie sociale d’ici 2022
 
@@ -6024,7 +5839,6 @@ Entre 2017 et 2018, le nombre de jeunes domiciliés en QPV ayant réalisé une m
 Une feuille de route CGET / Agence du service civique a été finalisée en juillet 2019 et précise la progression attendue du nombre de jeunes concernés jusqu’à 2022.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Ville DPT ANNEXES PLF 2020 -->
 
 <!-- tableau id=p192-t120 pages=192 -->
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
@@ -6062,7 +5876,6 @@ La pratique collective d’un instrument en formation orchestrale est développ�
 Sur l’année scolaire 2018/2019, l’association Orchestre à l’école a déployé 88 nouveaux projets ont été initiés dont 18 en QPV représentant au total 226 classes, soit 5 650 élèves de QPV concernés. De même, la Philharmonie de Paris avec « Démos » a permis l’installation en 2018/2019 de 32 orchestres, soit près de 3 000 musiciens dont 2 500 vivent en QPV.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2020 ANNEXES Ville 193 DPT -->
 
 Mesure n° 40 : Agir concrètement pour faire progresser l’égalité femmes-hommes dans les quartiers
 

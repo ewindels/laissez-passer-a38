@@ -32,7 +32,6 @@ errata: []
 #### MAI 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission
 
@@ -45,7 +44,6 @@ Programme 129 – Coordination du travail gouvernemental
 Programme 333 – Moyens mutualisés des administrations déconcentrées
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 3 -->
 
 #### Sommaire
 
@@ -73,7 +71,6 @@ Programme 333 – Moyens mutualisés des administrations déconcentrées
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -94,7 +91,6 @@ Les crédits budgétaires ouverts pour 2012 étaient de 1,61 Md€ en AE et de 1
 L’une des tendances structurantes de la mission est l’effort particulier qui a été consenti en faveur de la cybersécurité. Cette politique de renforcement des systèmes d’information peut être perçue à travers le soutien à l’ANSSI et à la DISIC (notamment pour lancer, en 2013, les premières phases de déploiement du réseau interministériel de l’Etat (RIE), qui doit permettre la continuité de l’action gouvernementale en cas de dysfonctionnement grave de l’Internet).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 5 -->
 
 Un autre caractère saillant est celui de la mutualisation des fonctions support, de la rationalisation des dépenses et du regroupement immobilier, qui peut, notamment, être perçu, d’une part, dans le projet Ségur, qui a vocation à regrouper dans un même ensemble immobilier, sis avenue de Ségur, à Paris, la plupart des services du Premier ministre et sept AAI et, d’autre part, dans la diminution des implantations immobilières gérées par le programme 333, passées de 2 406 en 2011 à 2 342 en 2012, soit une baisse de 2,66 %.
 
@@ -111,7 +107,6 @@ La Cour formule trois recommandations au titre de l’exercice 2012 :
 - Recommandation n°3 :analyser la pertinence de faire figurer, parmi les indicateurs les plus significatifs de la mission, des objectifs relevant de la compétence du SGDSN, qui concentre une très grande part des crédits de la mission.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Introduction et présentation de la mission
 
@@ -130,7 +125,6 @@ Ces trois programmes s’inscrivent globalement dans la continuité budgétaire 
 Le périmètre de la mission est extrêmement large, mais la direction des services administratifs et financiers (DSAF) a consenti des efforts importants pour coordonner cet ensemble disparate et réaliser des économies, notamment en crédits de fonctionnement, offrant à la mission et aux programmes une réelle dynamique baissière.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 7 -->
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -164,7 +158,6 @@ Le périmètre de la mission est extrêmement large, mais la direction des servi
 L’exercice 2012 ne fait ressortir aucune dérive de dépenses par rapport aux crédits prévus en LFI, les trois programmes s’inscrivant globalement dans la continuité des exercices précédents et de la budgétisation initiale. La DSAF a conduit un dialogue de gestion efficace et pertinent avec l’ensemble des responsables des BOP, ce qui lui a permis d’avoir, sur l’ensemble de l’exercice, une connaissance fine de la dépense, une bonne prévision de ses évolutions et, partant, d’en assurer une exécution qui n’appelle pas de remarque compte tenu de la grande diversité de ses composantes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Ce sont ainsi, sur l’ensemble de la mission, 73,19 % des crédits qui ont été consommés en AE et 95,37 % en CP. L’écart de la consommation en AE résulte, principalement, de l’ouverture en LFR du 29 décembre 2012 de 370 M€ destinés à la signature du protocole locatif entre l’Etat et la société immobilière SOVAFIM dans le cadre du projet de regroupement des services du Premier ministre dans le bâtiment de l’avenue de Ségur (ces AE ont été reportées en 2013 pour permettre la signature du protocole dès le mois de janvier de cette même année). S’il était fait abstraction de cette ouverture, l’exécution 2012 en AE serait de 94,96 %.
 
@@ -194,7 +187,6 @@ Pour le programme 129, les principaux mouvements de crédits, au-delà des 370 M
 -Des décrets de transfert à partir des crédits du SGDSN, ouverts sur le budget du ministère de la défense, au titre des programmes interministériels en matière de défense et de sécurité nationale (59,7 M€ en AE et 57,2 M€ en CP).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 9 -->
 
 Pour ce qui est des écarts entre les crédits disponibles et la consommation, ils proviennent, principalement, du report, en 2013, de la signature du protocole locatif avec la SOVAFIM dans le cadre du projet Ségur (Cf. supra), de l’absence de consommation intégrale des crédits du fonds de concours de la MILDT, dont la partie non consommée sera reportée en 2013, et de décalages de calendrier pour des projets de la DISIC et du SGDSN. Pour les crédits du titre 2, la mise en place progressive, au cours de l’année 2012, de la sous-direction du pilotage des services déconcentrés au sein de la DSAF, la poursuite de la montée en puissance de l’ANSSI, la création du SGMAP à la fin de l’année 2012 et son rattachement au programme (le plaçant ainsi au cœur de la coordination interministérielle en matière de modernisation de l’action publique), un taux assez élevé de rotation des effectifs et des vacances frictionnelles dans les recrutements ont entraîné une consommation de la masse salariale correspondante. Les crédits non consommés en titre 2 sont, principalement, liés à l’étalement tout au long de l’année des 80 recrutements supplémentaires autorisés pour l’ANSSI en LFI 2012 et à la mobilisation partielle de la masse salariale constituée pour la création d’un cabinet ministériel supplémentaire qui n’a été utilisée qu’à partir du mois de mai 2012.
 
@@ -205,7 +197,6 @@ Pour ce qui est du programme 333, trois annulations sont intervenues dans le cad
 Quant à l’écart entre les crédits disponibles et la consommation pour le programme 333, il résulte, notamment, d’une prévision d’exécution perfectible des responsables de BOP et d’UO, résultat de la complexité de la gestion de ce programme récent qui comporte 334 UO réparties sur 23 programmes et qui exécutent les dépenses sur 158 centres de services partagés (CSP) différents.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t192 pages=10 -->
 - **Titre** : Evolution des crédits consommés en 2012 par rapport à 2011
@@ -225,7 +216,6 @@ En hors titre 2, l’évolution correspond essentiellement, pour le programme 12
 Pour le programme 333, qui a essentiellement vocation à couvrir les dépenses de fonctionnement des services déconcentrés, la conclusion de marchés nationaux et régionaux a, elle aussi, permis de réaliser des économies, même si les efforts consentis pour le renouvellement régulier des principaux parcs (automobile et informatique) a conduit à une hausse globale des dépenses par rapport à 2011. La consommation des loyers, budgétaires et externes, est restée globalement stable sous l’effet conjugué de l’augmentation des loyers et de la diminution des surfaces et du nombre de sites (regroupements de services).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 11 -->
 
 ### B - La programmation des crédits
 
@@ -240,7 +230,6 @@ Quant à la programmation du programme 333, dont une des principales caractéris
 Plusieurs réallocations ont donc été effectuées durant la gestion 2012, notamment entre les BOP des programmes 129 et 308. C’est ainsi que, sur le programme 129, des réallocations en CP en provenance du BOP du SGDSN, pour un montant de 4 M€, et du BOP du SIG, pour un montant de 2,3 M€, ont permis, en plus des marges existantes grâce aux reports de CP de l’exercice 2011, d’achever l’exercice 2012 sans ouverture de crédits en LFR ou en décret d’avance. De même, sur le programme 308, des mouvements de crédits ont été rendus nécessaires par les annulations de fin de gestion, arbitrées au plus juste des crédits disponibles du programme.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Pour ce qui est du programme 333, la programmation budgétaire a notamment évolué sous l’effet des reports de crédits correspondant aux charges à payer et à une partie des restes à payer au titre de 2011, pour un montant de 17,9 M€, et aux besoins identifiés en fin de gestion pour le renouvellement de véhicules en vue du respect de la cible 2012 du plan de rationalisation du parc automobile.
 
@@ -253,7 +242,6 @@ La gestion de la mission a été « atypique » en 2012 du fait du changement de
 Le programme 129 est composé d’une dizaine de petites et de grosses structures d’administration centrale, pour lesquelles chaque responsable de BOP est ordonnateur des dépenses. Il comporte, également, un BOP « Administration territoriale » pour la gestion de la masse salariale des services déconcentrés relevant directement du Premier ministre, qui disparaîtra en 2013 pour être rattaché au programme 333, conformément à une recommandation de la Cour (Cf. infra). Pour sa part, le programme 308 est composé de neuf AAI, toutes responsables de leur propre BOP, chaque responsable étant, lui aussi, ordonnateur de ses dépenses. En conséquence de cette grande diversité, toutes les phases de la construction budgétaire et toutes les décisions financières sont réalisées en associant étroitement chaque responsable de BOP. De même, les orientations financières du programme et les faits marquants de sa gestion sont l’objet d’une présentation biannuelle devant le responsable de programme au cours d’un comité de pilotage. En outre, des réunions de dialogue de gestion sont organisées plusieurs fois par an, notamment en préparation des grands rendez-vous budgétaires. La responsabilisation de l’ensemble des acteurs découlant de ces modalités de dialogue a permis d’optimiser les ressources disponibles et les aléas résultant de dépenses non budgétées (notamment pour le RIE) ont pu être couvertes.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 13 -->
 
 Le programme 333 se caractérise, quant à lui, par la nature rigide d’une part importante de ses dépenses puisqu’elles sont nécessaires au fonctionnement des services. Elles sont consacrées à plus de 67 % au paiement des loyers budgétaires et externes, ainsi qu’aux dépenses de fluides, de charges connexes à la location et aux impôts. Les 33 % restant correspondent aux dépenses de fonctionnement courant et d’entretien immobilier. Des gains ont toutefois été réalisés grâce à la mutualisation des achats et des économies ont été générées dans le cadre de la RéATE immobilière.
 
@@ -264,7 +252,6 @@ Pour le programme 333, la réserve de précaution initiale a été calculée sur
 Trois lois de finances rectificatives ont modifié les crédits des trois programmes de la mission. Seule l’une d’entre elles a, le 29 décembre 2012, ouvert des crédits, notamment à hauteur de 370 M€ en AE dans le cadre du projet Ségur (Cf. supra).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Plusieurs reports ont, également, été effectués, les plus importants concernant le programme 333 (95,49 M€ d’AE ouvertes en 2011 au titre des engagements pluriannuels sur les baux et 17,91 M€ de CP couvrant les charges à payer et une partie des restes à payer au titre de 2011) et le programme 129 (27,05 M€ en AE et 32,79 M€ en CP correspondant au report du fonds de concours bénéficiant à la MILDT, ainsi que 16 M€ en AE affectées non engagées sur tranches fonctionnelles).
 
@@ -277,7 +264,6 @@ Enfin, s’agissant des rattachements de fonds de concours et d’attributions d
 Ces différents mouvements ne démontrent pas d’erreur de programmation ou de sous-budgétisation, mais une réelle capacité de pilotage de la gestion des crédits et une bonne connaissance des structures et de leurs dépenses. Ils vont, sur ce point, de pair avec l’utilisation pendant l’exécution budgétaire de la globalisation et de la fongibilité des crédits entre les actions de chaque programme, même si, sur le programme 333, les mesures de fongibilité n’ont été possibles qu’à partir du mois d’octobre 2012, à l’issue du dialogue de fin de gestion avec chaque responsable de BOP.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 15 -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -307,7 +293,6 @@ Toujours sur le programme 129, l’exécution du plafond d’emploi est de 2 645
 Le plafond d’emploi du programme 308 passe, pour sa part, de 720 en 2011 à 736 en 2012, soit une hausse de 16 ETPT qui résulte principalement des missions nouvelles confiées à la CNIL (+12 ETPT) et du recrutement d’agents chargés d’enquête au CGLPL (+3 ETPT).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Enfin, l’exécution du plafond d’emploi du programme 308 est de 710 ETPT, soit une sous-consommation de 26 ETPT, résultant de vacances frictionnelles lors des recrutements et de décalages dans les recrutements pour le Défenseur des droits.
 
@@ -336,7 +321,6 @@ Le GVT négatif correspond au coût moyen des entrants qui est supérieur à cel
 Les mesures catégorielles se sont élevées à 701 161 €, alors que l’enveloppe arrêtée pour 2012 était de 473 000 €. Elles concernaient surtout les primes exceptionnelles de fin d’année et les revalorisations de contrats.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 17 -->
 
 <!-- tableau id=p017-t240 pages=17 -->
 - **Titre** : Programme 308
@@ -363,7 +347,6 @@ Les mesures catégorielles se sont élevées à 297 852 €, alors que l’envel
 L’évolution globale à la baisse (-2,40 %) des dépenses de fonctionnement sur le périmètre constant de la mission ne doit pas cacher une disparité entre les programmes, les programmes 129 et 308 affichant une évolution à la hausse respectivement de 2,47 et 2,46 %, le programme 333 évoluant à la baisse à hauteur de -4,87 %. Cependant, il faut souligner que, dans l’ensemble, d’importants efforts d’économie ont été réalisés en 2011 et 2012, notamment dans le domaine de la mutualisation des fonctions support et de la rationalisation des implantations immobilières.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t234 pages=18 -->
 - **Titre** : Comparaison LFI et exécution du budget
@@ -387,7 +370,6 @@ Pour le programme 308, les hausses de dépenses de 2012 sont, notamment, liées 
 Les efforts d’économies entrepris en 2011 et 2012 ont, principalement, suivi deux axes. Le premier est celui de la rationalisation des implantations immobilières. Le projet Ségur est, à cet égard, particulièrement significatif de la politique de modernisation et de rationalisation de l’action publique puisqu’il doit permettre, après restructuration du site, de réduire le nombre d’implantations des services du Premier ministre et de sept AAI à 18 au lieu de 35 actuellement et de diminuer les surfaces de 15 % par rapport à 2007, et de 70 % pour les seuls baux privés. Le Défenseur des droits a, lui aussi, regroupé ses services sur deux sites au lieu de quatre. Quant au programme 333, la mise en œuvre de la RéATE immobilière permet d’envisager, pour 2013, une diminution du nombre de sites de 4,3 %, la baisse pour 2012 ayant été de 2,66 %.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 19 -->
 
 Le second axe d’effort est celui de la mutualisation des fonctions support et des achats au sein des services du Premier ministre, qui a donné lieu à l’installation d’un responsable des achats ministériels dont le rôle est de massifier des besoins en vue d’une adhésion croissante à des marchés interministériels ou à des marchés ministériels ouverts à tous les services. Sur le programme 333, les DDI accèdent progressivement aux marchés globalisés, notamment à ceux préparés par le service des achats de l’Etat.
 
@@ -424,7 +406,6 @@ Il convient, en outre, de noter que des efforts ont été entrepris sur la ratio
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les dépenses d’intervention de la mission sont exclusivement des dépenses discrétionnaires qui s’inscrivent dans une trajectoire continue, voire de réduction. Leur exécution a été conforme à la programmation 2012, à la différence près de la réserve parlementaire venue abonder les dotations. Il convient, par ailleurs, de souligner que la programmation et la volumétrie des subventions accordées au titre des dépenses d’intervention obéissent aux conditions fixées par la lettre de cadrage du Premier ministre et, dans le cadre des subventions versées au titre de la réserve parlementaire, sont conformes aux souhaits des deux Assemblées. Enfin, les subventions relevant du Premier ministre sont décidées par un comité d’engagement présidé par le chef de cabinet du Premier ministre, leur montant étant contraint par la ressource budgétaire disponible, ainsi que par une évaluation de leurs projets et réalisations.
 
@@ -437,7 +418,6 @@ Sur ce dernier point, il importe de préciser que ces crédits financent princip
 Les dépenses d’investissement sont assez peu importantes sur l’ensemble de la mission et concernent principalement le SGDSN et la montée en puissance de l’ANSSI, ainsi que les achats de véhicules pour les services déconcentrés. Il est, par ailleurs, une autre particularité dans le fait que certains programmes d’investissement font l’objet d’une dotation sur le programme 129, mais les crédits ne sont pas consommés par lui car ils sont transférés en cours d’année vers le ministère de la défense. Il s’agit de projets interministériels concourant à la défense et à la sécurité nationale qui ont fait l’objet de décrets de transfert à partir des crédits du SGDSN. Ces programmes particuliers sont symboliquement rattachés au Premier ministre qui garde, ainsi, la main sur leur utilisation.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 21 -->
 
 Pour l’année 2012, les dépenses d’investissement de la mission se sont élevées à 29,71 M€ en AE et à 36,37 M€ en CP, ce qui représente une part de 2,51 % des crédits consommés en AE et de 3,42 % des crédit consommés en CP.
 
@@ -458,7 +438,6 @@ Pour l’année 2012, les dépenses d’investissement de la mission se sont él
 Pour le programme 129, la principale raison de l’écart entre prévision et réalisation provient des décrets de transfert à partir des crédits du SGDSN, ouverts sur le ministère de la défense, au titre des programmes interministériels en matière de défense et de sécurité nationale à hauteur de 59,7 M€ en AE et de 57,2 M€ en CP. La programmation des dépenses immobilières a également dû être revue au cours de la gestion 2012, tant pour ce qui concerne l’ANSSI (abandon du projet de travaux dans les immeubles domaniaux du fort du Mont Valérien au profit de la location d’un immeuble parisien - Cf. infra) que pour ce qui touche différents hôtels particuliers abritant différents services du Premier ministre. Il faut, également, souligner que la MILDT a soutenu, depuis 2011, trois opérations de la Marine nationale, financées à partir de crédits d’investissement des fonds de concours perçus par la mission. Ces opérations concernent l’achat de matériels de détection, en mer, des trafiquants de drogue. Le calendrier de notification des marchés a subi un retard du fait de la complexité de la procédure et de la technicité du matériels à acquérir.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le montant des AE affectées non engagées du programme 129 s’élève à 9,58 M€ et celui du programme 333 à 0,34 M€. Leur report a été demandé en 2013. Quant aux investissements financés par des crédits extérieurs au budget de l’Etat, ils ne concernent que le programme 129. L’Ordre de la Légion d’honneur a, ainsi, recueilli 0,5 M€ de mécènes et de donateurs pour rénover trois salons du Palais de la Légion d’honneur. Quant à l’Ordre de la libération, il a reçu 2 M€ pour des travaux de rénovation.
 
@@ -478,7 +457,6 @@ Au 31 décembre 2012, le montant des restes à payer du programme 129 (ceux des 
 Il importe, par ailleurs, de souligner qu’existe, pour le programme 333, un crédit-bail pour le bâtiment « Tripode » dans la région des Pays de la Loire, d’un montant de 30,97 M€. Une tranche fonctionnelle y a été créée en 2011 et l’ensemble des AE y a été affecté. Les restes à payer s’élèvent à 30,97 M€ puisqu’aucun CP n’a été consommé à ce jour. Le premier paiement interviendra dès l’occupation des locaux, prévue au premier semestre 2013, et s’étalera sur plusieurs années.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 23 -->
 
 ### E - Les dépenses fiscales
 
@@ -495,7 +473,6 @@ Le principe de la réduction de 10 % des crédits de fonctionnement définie pou
 Cependant, l’exécution 2012 du financement des opérateurs démontre une baisse des subventions pour charges de service public de 1,27  % par rapport à l’exécution 2011.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t209 pages=24 -->
 - **Titre** : Tableau des subventions aux opérateurs
@@ -512,7 +489,6 @@ Quant à l’évolution des emplois sur le triennal 2011-2013, le principe du no
 Les six opérateurs de la mission entretiennent, globalement, un dialogue régulier avec leurs tutelles. Le pilotage le plus élaboré est celui du SGDSN sur l’IHEDN et l’INHESJ (contrat de performance, lettre de mission, définition des orientations stratégiques, coordination de la mutualisation, suivi infra-annuel de l’exécution budgétaire avec le CBCM de Matignon, etc.). La MILDT a, pour sa part, fait des lettres de mission et des contrats de performance avec l’OFDT et le CIFAD. Les deux Ordres, pour leur part, n’ont pas véritablement de contrat d’objectif, mais, à défaut de véritable pilotage, difficile à envisager de par la nature même de leurs activités, des outils de dialogue de gestion classiques sont mis en place pour informer le responsable de programme.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 25 -->
 
 ## III - Régularité, performance, soutenabilité
 
@@ -529,7 +505,6 @@ Les frais d’interprétation sont des dépenses contraintes, dont l’évolutio
 Pour ce qui est du cas particulier de la sous-budgétisation structurelle du programme 333, la ressource disponible (crédits ouverts en LFI moins la réserve de précaution) ne permettant pas d’assurer une programmation budgétaire soutenable, le cabinet du Premier ministre a validé, dès le début de la gestion, le principe d’une levée partielle de la réserve de précaution, permettant d’inclure cette ressource dans la répartition entre les BOP. Les services du CBCM en ont pris acte.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Par ailleurs, la programmation budgétaire 2013 a pris en compte le montant des charges à payer au 31 décembre 2012 qui, pour les programme 129 et 308, s’élèvent à près de 4,8 M€ et correspondent, dans leur intégralité, à des dettes juridiquement exigibles à la fin de l’exercice budgétaire. Pour le programme 333, les charges à payer sont en cours d’identification mais les seuls reports identifiés sont relatifs aux impayés de loyers budgétaires. Leur couverture sera, quoi qu’il en soit, assurée par les crédits sans emploi dont il a été demandé le report.
 
@@ -542,7 +517,6 @@ Il importe, avant tout, de souligner que la mission Direction de l’action du g
 Le choix de limiter le nombre d’objectifs et d’indicateurs les plus représentatifs a été fait en accord avec la direction du budget, au regard de la diversité des missions des organismes composant les trois programmes. Aussi, dans le projet annuel de performance pour 2012, les deux objectifs les plus représentatifs de la mission ont été, d’une part, celui porté par le SGG relatif à la publication, dans les meilleurs délais, des décrets d’application des lois et, d’autre part, celui du SGAE ayant pour objet de favoriser la transposition, dans les meilleurs délais, des directives européennes en droit interne. Ils offraient une couverture correspondant à 12,5 % des crédits de la mission.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 27 -->
 
 Malgré les limites susvisées des conséquences de la performance sur la budgétisation, il convient de regretter qu’aucun des objectifs et indicateurs relevant de l’action n°2 « coordination de la sécurité et de la défense », qui regroupe les crédits alloués au SGDSN représentant, pourtant, 39,3 % des crédits du programme 129 et 20,5 % des crédits de la mission des crédits de la mission, ne figure parmi ceux qui sont considérés comme les plus représentatifs de la mission.
 
@@ -557,7 +531,6 @@ Il faut, enfin, noter que les résultats de performance doivent, également, êt
 -de la nature, du degré de précision et de la sensibilité des indicateurs. Ainsi, pour la CNCIS, si les résultats montrent une légère dégradation des délais moyens d’instruction des demandes d’interception qui lui sont adressées en urgence absolue (20 minutes en 2010 contre 47 minutes en 2011), l’objectif doit être considéré comme atteint puisque cette instruction doit être réalisée en moins d’une heure ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 -des évolutions des missions confiées aux autorités et services, puisque le renforcement des effectifs et des budgets de fonctionnement peut être lié aux nouvelles missions qui leur sont confiées, sans qu’un lien puisse être établi directement avec la performance. Ce fut, par exemple, le cas de la loi dite LOPPSI du 14 mars 2011 qui, modifiant le régime juridique de la vidéo-protection, a eu des conséquences sur le domaine de compétence de la CNIL et lui a conféré des missions nouvelles qui se sont accompagnées de mesures d’abondement de son budget.
 
@@ -576,7 +549,6 @@ Pour la budgétisation des programmes 129 et 308, la LFI 2012 a évolué par rap
 Pour ces deux programmes, des modifications du plafond sont également intervenues en phase d’examen des crédits au Parlement et ont, principalement, concerné le transfert, au profit de la DISIC, des moyens permettant de prendre en charge et de reconduire le marché d’exploitation du réseau sécurisé interministériel AdER-Sigma, auparavant géré par la DGME sur le programme 221 - Stratégie des finances publiques et modernisation de l’Etat, pour un montant de 7,74 M€ en AE et 2,24 M€ en CP hors titre 2.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 29 -->
 
 Pour la budgétisation du programme 333, créé en 2011, l’absence de référence n’a pas permis les projections nécessaires à une programmation triennale 2011-2013 pertinente. La programmation des crédits en 2012 n’ayant que partiellement intégré les travaux conduits sur l’ensemble de l’année 2011, un travail de rebasage, conjoint avec la direction du budget, a été conduit sur la base de la prévision d’exécution 2012 en vue de la préparation du triennal 2013-2015, et partiellement pris en compte dans le PLF 2013.
 
@@ -604,7 +576,6 @@ Pour l’exécution de l’ensemble de la mission, elle a, tant en 2011 qu’en 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Pour les programmes 129 et 308, les amendements à la LFI 2012 et les économies réalisées lors de l’élaboration du budget triennal 2013-2015 conduisent à ce que les crédits inscrits en LFI 2013 se situent bien en-deçà du plafond fixé au triennal 2011-2013. La trajectoire sera donc bien respectée. Pour le programme 333, la soutenabilité de la LFI 2012 a été assurée par un rebasage du plafond prévu au triennal 2011-2013 et la programmation n’a pu être assurée en gestion que par la mobilisation d’une partie des crédits gelés en réserve de précaution. Les enseignements en ont été tirés lors de la préparation du triennal 2013-2015, un travail de rebasage ayant été conduit avec la direction du budget, sur le fondement de la prévision d’exécution 2012.
 
@@ -619,7 +590,6 @@ Parmi les opérations d’investissement les plus significatives de la mission f
 Enfin, pour les AE affectées non engagées à la fin de l’exercice 2012 dont le report est demandé en 2013, elles s’élèvent, pour le programme 129, à 9,58 M€ et à 0,34 M€ pour le programme 333.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 31 -->
 
 ## IV - Les recommandations de la Cour
 
@@ -638,7 +608,6 @@ En conséquence, le choix a été laissé aux AAI de bénéficier des prestation
 \3. Améliorer les indicateurs de performance relatifs à l’action « Stratégie et prospective » afin de mesurer l’effectivité de l’atteinte de l’objectif assigné : « éclairer la décision du gouvernement par une expertise reconnue »
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le CAS, qui porte l’objectif d’améliorer les indicateurs de performance relatifs à l’action « Stratégie et prospective », a pris en compte cette remarque de la Cour et mène actuellement une réflexion interne sur la refonte de son dispositif de performance pour le PAP 2014. Cette réflexion tiendra également compte des éléments formulés par la Cour des comptes dans le relevé d’observations provisoire attendu à la suite du contrôle des comptes du CAS pour les années 2006 à 2011, ainsi que des suites données par le Premier ministre au rapport de Mme Yannick Moreau « pour un commissariat général à la stratégie et à la prospective », remis au mois de décembre 2012.
 

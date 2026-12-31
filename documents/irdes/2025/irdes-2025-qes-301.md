@@ -50,7 +50,6 @@ Côte d’Azur (ORS-Paca). d	 Université Paris-Est Créteil (Upec).
 [^1]: 1 La baisse a commencé avant cette période mais, pour des raisons méthodologiques, la comparaison de la dernière année disponible, 2023, est réalisée avec l'année 2015 afin d'avoir une stricte comparabilité de l'indicateur d'Accessibilité potentielle localisée (APL) entre les deux dates. a Institut de recherche et documentation en économie
 
 <!-- p. 2 -->
-<!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
 
 # Repères
 
@@ -81,7 +80,6 @@ Le phénomène de moindre ressource médi­ cale dans un contexte de vieillissem
 [^2]: 2 L'analyse en termes de rareté renvoie à une approche statique où les comportements des MG sur les territoires les moins bien dotés sont comparés à ceux des MG sur les territoires les mieux dotés (à partir de données en coupe). L'analyse en termes de « raréfaction » renvoie à une approche dynamique consistant à observer l'évolution des comportements face à l'accroissement de la rareté de l'offre de soins sur une période donnée (à partir, par exemple, de données de panel).
 
 <!-- p. 3 -->
-<!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
 
 MG lorsqu'elles se sont appuyées sur les MSP (Chevillard et Mousquès, 2020). D'autres séries de mesures visent à libérer du temps médical en organisant les soins différemment (assistants médicaux, exercice pluriprofession­ nel coordonné en MSP et centres de santé, coopération et délégation de tâches avec des professions paramédicales, infirmières Asalée, infirmières en pratique avancée (IPA)), avec pour partie des résultats positifs en termes de capacité à suivre un plus grand nombre de patients inscrits médecin traitant, ou de file active prise en charge (Rivière, 2024 ; Cassou et al., 2021 ; Loussouarn et al., 2019), et éga­ lement en termes de qualité des soins (Gilles de La Londe et al., 2021). Lorsqu'elle orga­ nise une véritable coopération entre les pro­ fessionnels des soins primaires, la MSP offre des conditions de travail et d'organisation per­ mettant d'attirer de jeunes médecins dans les zones sous-dotées (Vezinat, 2020 ; Chevillard et Mousquès, 2020). Enfin, à compter de sep­ tembre 2025, des territoires très mal dotés représentant 3 % de la population française pourraient bénéficier de l'appui de MG volontaires pour exercer deux jours par mois dans ces zones.
 
@@ -126,7 +124,6 @@ Adaptation 3 L'organisation
 Adaptation 4 Les soins, les pratiques
 
 <!-- p. 4 -->
-<!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
 
 ## G1 F2
 
@@ -194,7 +191,6 @@ De plus, Silhol et al. (2020) se sont intéres­ sés aux zones qui sont devenue
 [^4]: 4 Autrement dit, la stratégie permettait d'éviter une partie du biais d'auto-sélection, avec des médecins qui se seraient installés dans les zones sous-dotées en toute connaissance de cause.
 
 <!-- p. 5 -->
-<!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
 
 ## M éthode
 
@@ -249,7 +245,6 @@ a	 Par « relative », on entend que, dans certains territoires, ce n’est pa
 médecins qui baisse, mais ce nombre par rapport à la taille (grandissante) de la population à traiter.
 
 <!-- p. 6 -->
-<!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
 
 ritoire d'exercice en réorganisant, à volume horaire de travail hebdomadaire constant, la composition de leur temps de travail (entre nombre de consultations par patient, nombre de patients et durée des consultations [Silhol, 2020]). Cette évolution peut être favorisée par un nouveau mode d'organisation des soins impliquant une coopération avec d'autres professionnels, en déléguant certaines tâches assurées auparavant. Ainsi, la coopération entre des médecins et des infirmières permet non seulement, dans une logique de complé­ mentarité, d'améliorer la qualité de la prise en charge des patients chroniques (Gilles de La Londe et al., 2021), mais aussi, grâce à la substitution de temps médical par du temps infirmier, d'augmenter la taille de la file active des médecins généralistes (Loussouarn et al., 2019). L'exercice collectif pluriprofes­ sionnel, en centre de santé pour les méde­ cins salariés (Legrand et Pitti, 2024) ou en maison de santé pour les médecins libéraux (Loussouarn, 2023), favorise ces coopéra­ tions, qui concernent également d'autres pro­ fessionnels de santé (kinés, pharmaciens...). L'exercice en maison de santé pluriprofession­ nelle (MSP) permet d'augmenter le nombre de patients suivis (Cassou, 2021 ; Loussouarn, 2023) et le volume de soins produits par les jeunes médecins (Loussouarn, 2023). Plus récemment, le développement des infirmières en pratique avancée (Luan et Fournier, 2023) ou des assistants médicaux (Rivière, 2024), bien que d'ampleur modeste en comparaison à d'autres pays, vise à encourager ces nouvelles formes d'organisation dans le but de recentrer le temps du MG sur du temps exclusivement médical.
 
@@ -272,7 +267,6 @@ Selon une enquête qualitative permettant d'approfondir ces résultats (Dumesnil
 Des travaux plus récents dans le cadre de Rosam, à partir du dernier Panel Drees, por­ tant sur une période (2019-2022) où la pénu­ rie médicale s'est aggravée dans les zones sous-denses, suggèrent que l'adaptation des MG pourrait avoir un impact sur la qua­ lité des soins. A partir de la vague d'enquête 2022, Davin-Casalena et al. (2023) mettent en évidence le fait que, parmi une liste de huit mesures traduisant l'adaptation des MG à la raréfaction de l'offre de soins sur leur terri­ toire d'exercice, 50 % d'entre eux déclarent avoir réduit le temps consacré à la formation (+3 points de pourcentage (pp.) relativement à la vague 2019), et 27 % avoir diminué leur durée de consultation (stable relativement à la vague 2019), souvent considérée comme un proxy de la qualité de la prise en charge.
 
 <!-- p. 7 -->
-<!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
 
 niveau individuel, et parfois dans le cadre de (ré)organisations collectives.
 
@@ -297,7 +291,6 @@ Malgré la croissance de l'exercice dans des structures pluriprofessionnelles, l
 [^5]: 5 A noter que ces médecins ont également réduit leur temps de travail d'environ trois heures entre 2019 et 2022. 6 Promulguée le 27 juin 2025. 7 Promulguée le 19 mai 2023.
 
 <!-- p. 8 -->
-<!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
 
 # Pour en savoir plus
 

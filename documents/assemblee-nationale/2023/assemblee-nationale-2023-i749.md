@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: — 1 — -->
 
 # N° 749
 
@@ -49,7 +48,6 @@ MME FLORENCE GOULET ET MME SANDRA MARSAUD
 Députées.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
   - SOMMAIRE ___ Pages INTRODUCTION ........................................................................................................... — p. 7
@@ -72,7 +70,6 @@ Députées.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
   - D. DE NOMBREUSES DISPOSITIONS CONCRÈTES POUR SOUTENIR LE RECYCLAGE URBAIN ET LA VÉGÉTALISATION — p. 40
@@ -107,7 +104,6 @@ Députées.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
 - SECONDE PARTIE : L’APPLICATION DU TITRE VI « SE NOURRIR » — p. 75
@@ -133,7 +129,6 @@ Députées.
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 # ANNEXE V : ORDONNANCES PRISES SUR LE FONDEMENT DU
 
@@ -145,7 +140,6 @@ Députées.
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # INTRODUCTION
 
@@ -164,7 +158,6 @@ Le Conseil constitutionnel a été saisi sur le fondement de l’article 61 de l
 [^26]: 26 juillet 2021.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 Force est, pour vos rapporteures et à la lumière des travaux de la mission d’application, de constater que les griefs soulevés dans la saisine ne sont pas vérifiés. En effet, si la mise en application des dispositions de la loi soulève aujourd’hui des contestations pour ce qui concerne, par exemple, les zones de faibles émissions, l’obligation de rénover les passoires thermiques ou encore la réduction par deux de la consommation d’espaces, cette contestation résulte précisément de l’impact considérable de ces dispositions sur nos modes de vie.
 
@@ -175,7 +168,6 @@ De ce fait, la loi Climat et résilience promulguée compte 291 articles. Struct
 (1) Haut Conseil pour le climat, avis portant sur le projet de loi « Climat et résilience », 23 février 2021. (2) Conseil d’État, 19 novembre 2020 et 1er juillet 2021, « Commune de Grande-Synthe ». (3) Outre ce grief d’ordre général, le Conseil constitutionnel a également été saisi d’un grief particulier à l’encontre de l’article 215 de la loi, qui emporte l’interdiction de la création de grandes surfaces commerciales artificialisantes, au motif qu’il crée une rupture d’égalité devant la loi puisqu’il ne s’applique pas aux entrepôts des entreprises de commerce en ligne. Ce grief a été écarté. (4) Conseil constitutionnel, décision n° 2021-825 DC, 13 août 2021. (5) Les articles 16, 34, 38, 84, 102, 105, 152, 161, 168, 195, 204, 221, 235 et 255. (6) Les articles 81 et 173.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 Eu égard à la spécificité des compétences techniques qu’exige l’examen de dispositifs aussi divers, l’Assemblée nationale avait décidé de renvoyer l’examen de ce projet de loi à une commission spéciale. En cohérence avec ce choix, la commission des affaires économiques a décidé de lancer une mission sur l’application des dispositions qui relèvent de sa compétence, celles des titres III « Produire et travailler », V « Se loger » et VI « Se nourrir ». Parmi ces dispositions, vos rapporteures ont choisi de se concentrer particulièrement sur les titres V et VI, afin de pouvoir mieux prendre la mesure de l’application de ces évolutions majeures.
 
@@ -204,7 +196,6 @@ Un tel taux global reflète une mise en application de la loi inégale, même si
 (1) Respectivement sur les dispositions des titres I, II, et IV et des titres VII et VIII. Voir le rapport d’information n° 681 de la commission du développement durable et de l’aménagement du territoire présenté par M. Sylvain Carrière et Mme Laurence Maillart-Méhaignerie ; et le rapport d’information n° 689 de la commission des lois présenté par M. Erwan Balanant et Mme Sandra Regol.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 Parlement peuvent donner à penser que dans la mise en application d’un certain nombre d’articles de la loi, le Gouvernement entend s’appuyer sur des dispositions réglementaires déjà en vigueur.
 
@@ -234,7 +225,6 @@ Ces mesures comprennent tout particulièrement les dispositions du titre issu de
 - sur l’évolution des règles de construction (art. 173), l’ordonnance n° 2022-1076 du 29 juillet 2022 visant à renforcer le contrôle des règles de construction. (2) Les décrets recensés sont ceux qui sont expressément prévus par le législateur pour l’application des mesures législatives et pour lesquels le législateur n’a pas expressément prévu qu’ils peuvent ou doivent être pris à une date différée ultérieure à celle de la publication du présent rapport.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 de la loi, ce titre a concentré une part des débats et ses dispositions font aujourd’hui l’objet d’un accueil contrasté dans les territoires (1).
 
@@ -245,7 +235,6 @@ Or ces dispositions structurantes sont celles qui ont le plus fort impact sur l�
 [^29]: 29 novembre 2022.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 # PREMIÈRE PARTIE : L’APPLICATION DU TITRE V « SE LOGER »
 
@@ -264,7 +253,6 @@ Le titre V de la loi, dont les dispositions sont notamment issues des travaux du
 Vos rapporteures ont choisi de se concentrer en priorité sur la mise en application des réformes relatives à l’artificialisation des sols et à la rénovation énergétique des logements. Dans l’ensemble, ces deux pans de la loi ont donné lieu à un taux satisfaisant de mise en application par le pouvoir réglementaire. Celui-ci a pris particulièrement à bras le corps l’enjeu de l’adaptation du droit de l’urbanisme au nouveau cadre donné à l’artificialisation, réforme qui nécessitera toutefois de nouvelles mesures législatives pour traiter les problématiques qui ont émergé depuis la promulgation de la loi.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 <!-- tableau id=p014-t090 pages=14 -->
 - **Titre** : TAUX D’APPLICATION DES DISPOSITIONS DU TITRE V PAR CHAPITRE
@@ -291,7 +279,6 @@ En effet, si la sobriété foncière, notamment par le biais de la lutte contre 
 (1) Ces chiffres concernent les seuls décrets dont le législateur n’a pas explicitement prévu que leur publication peut se faire de manière différée avant une date ultérieure à la remise du présent rapport. (2) Deux décrets importants prévus par la loi n’ont pas été pris à ce jour, mais la loi prévoit explicitement que l’entrée en vigueur des deux mesures concernées se fera en 2025 (article 160) et 2028 (article 158). (3) Ce décompte ne comprend pas les dispositions réglementaires d’application des dispositions de la loi n° 2020-105 du 10 février 2020 relative à la lutte contre le gaspillage et à l’économie circulaire (« loi Agec ») dont l’article 225 a assuré la recodification.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 Entre 6 à 10 % du territoire français peut être considéré comme ayant été artificialisé à ce jour au sens de l’article 192, ce qui signifie que ces sols ont connu une altération pérenne de leurs fonctionnalités naturelles en raison d’activités humaines. Si le rythme de l’artificialisation des sols a connu une baisse notable au cours des années 2010, s’établissant entre 20 000 et 30 000 hectares par an au niveau national, elle reste bien trop élevée en comparaison de nos voisins européens.
 
@@ -306,7 +293,6 @@ Toutefois, le changement méthodologique qu’exige la loi a rendu nécessaire u
 - une circulaire du Premier ministre du 7 janvier 2022 présentant les principaux enjeux du projet de loi et précisant la mobilisation attendue des préfets (1) Circulaire du 31 août 2021 de la ministre de la transition écologique relative à la contractualisation et à la planification locale pour lutter contre l’artificialisation des sols. (2) Fiche « La lutte contre l’artificialisation des sols », ministère de la transition écologique, novembre 2021. (3) Note blanche du ministère de la transition écologique « Lutte contre l’artificialisation des sols : les apports de la loi Climat et résilience et du plan France Relance », novembre 2021.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 de région et de département pour la mise en œuvre opérationnelle des mesures de la loi en matière de lutte contre l’artificialisation des sols (1) ;
 
@@ -335,7 +321,6 @@ Climat et résilience en matière de lutte contre l’artificialisation des sols
 contre l’artificialisation des sols.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 le document en tenant lieu (1) et le schéma de cohérence territoriale (SCoT) dont ils relèvent, préalablement modifiés conformément à la loi :
 
@@ -352,7 +337,6 @@ Cette adaptation des documents « en cascade » est rendue nécessaire d’une p
 (1) Documents tenant lieu de Sraddet pour l’application de l’article 194 : plan d’aménagement et de développement durable de la Corse (Padduc), schémas d’aménagement régional (Sar) des régions d’outre-mer, schéma directeur de la région Île-de-France (Sdrif).
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 <!-- tableau id=p018-t102 pages=18 -->
 - **Titre** : PROCÉDURES ET DÉLAIS APPLICABLES POUR L’ADAPTATION DES DOCUMENTS DE PLANIFICATION ET D’URBANISME (ARTICLE 194)
@@ -375,7 +359,6 @@ Cette adaptation des documents « en cascade » est rendue nécessaire d’une p
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Dès l’examen de la loi 3DS en fin d’année 2021, il est apparu que les délais accordés pour le calcul des enveloppes locales de consommation d’espaces naturels, agricoles et forestiers pourraient être avantageusement prolongés afin de donner le temps aux travaux engagés d’aboutir dans de bonnes conditions. C’est la raison pour laquelle le législateur lui-même a décidé dans cette loi de proroger les travaux des conférences régionales des SCoT, nouvelles entités dotées d’un rôle de proposition, créées par la loi au V de l’article 194, pour mener à bien leurs travaux.
 
@@ -394,7 +377,6 @@ L’agencement des périodes pourrait par exemple être utilement revu, afin not
 (1) Article 114 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (« 3DS »), résultant de l’adoption d’amendements identiques n° 3223 du groupe La République en Marche et n° 3338 du Gouvernement. Cette évolution a également permis de préciser les modalités de désignation des deux représentants, au sein de ces conférences régionales, des collectivités non couvertes par un SCoT arrêté : ils sont respectivement nommés par les présidents d’intercommunalités de France (AdCF) et de l’Association des maires de France et des présidents d’intercommunalité (AMF). (2) Sénat, présentation des travaux de la mission conjointe de contrôle relative à la mise en application du « zéro artificialisation nette » (ZAN), 14 décembre 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 \2.  Le lien d’opposabilité des cibles régionales : une interprétation réglementaire qui permet la cohérence du dispositif législatif
 
@@ -411,7 +393,6 @@ C’est pour satisfaire à ce double objectif de concertation et de sécurisatio
 (1) Les Sraddet sont composés d’un rapport d’objectifs, qui s’impose avec un lien de prise en compte aux documents infrarégionaux et, d’un fascicule de règles générales, qui s’imposent avec un lien de compatibilité. Ces règles sont prévues pour contribuer à l’atteinte des objectifs.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Les dispositions du Sraddet doivent dès lors prévoir la répartition territorialisée de l’effort de réduction de l’artificialisation, qui s’articule avec les documents de rang inférieur par un lien juridique suffisamment solide pour atteindre collectivement l’objectif fixé, sans quoi celui-ci resterait lettre morte. Le pouvoir réglementaire a veillé à mener à bien cette sécurisation par un décret en Conseil d’État d’avril 2022 (1) :
 
@@ -430,7 +411,6 @@ Les travaux de la présente mission ont permis de vérifier que le ministère de
 (1) Décret n° 2022-762 du 29 avril 2022 relatif aux objectifs et aux règles générales en matière de gestion économe de l’espace et de lutte contre l’artificialisation des sols du Sraddet. (2) Communiqué de presse de la commission des affaires économiques du Sénat, 14 mars 2022. (3) Communiqué de presse de l’AMF, 22 juin 2022.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 décrets d’application des articles 192 et 194 ont été présentés dans trois séances du Conseil national d’évaluation des normes (CNEN) des mois de janvier à mars 2022. Néanmoins les rapporteures rappellent que la concertation avec chaque acteur doit être un préalable à chaque étape de l’évolution de l’application ces dispositions.
 
@@ -460,7 +440,6 @@ L’article 194 prévoit une déclinaison des objectifs de réduction de l’art
 En ce qui concerne la prise en compte de ces projets, le pouvoir réglementaire a donc précisé que le fascicule du Sraddet peut énumérer les projets d’envergure régionale ou nationale dont l’empreinte artificialisante est prise en compte à l’échelle régionale et non locale (1). Ces projets doivent répondre à des besoins et enjeux régionaux ou suprarégionaux, dont l’artificialisation induite sera décomptée au niveau régional, et donc non décomptée directement au niveau des documents d’urbanisme infrarégionaux du territoire dans lequel ils se trouvent, faisant ainsi l’objet d’une forme de « mutualisation » supraterritoriale. Ainsi est-il prévu que « le fascicule peut comporter une liste des projets d’aménagements, d’infrastructures et d’équipements publics ou d’activités économiques qui sont d’intérêt général majeur et d’envergure nationale ou régionale, pour lesquels la consommation ou l’artificialisation des sols induite est prise en compte dans le plafond déterminé au niveau régional sans être déclinée entre les différentes parties du territoire régional ».
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Les travaux de la mission ont fait état de difficultés considérables dans la prise en compte des projets de très grande ampleur, dont l’avancement pourrait menacer de priver certaines régions d’une partie conséquente de leur enveloppe d’artificialisation. Ce serait le cas des projets de transport dont le rayonnement est essentiellement national et qui justifient par là une prise en compte exclusivement à l’échelle nationale, sans imputation de leur empreinte foncière sur les enveloppes d’artificialisation des territoires concernées, par exemple :
 
@@ -473,7 +452,6 @@ Vos rapporteures estiment que le statut de ces projets doit faire l’objet d’
 (1) Décret n° 2022-762 du 29 avril 2022 relatif aux objectifs et aux règles générales en matière de gestion économe de l’espace et de lutte contre l’artificialisation des sols du Sraddet : article R. 4251-8-1 [nouveau] du code général des collectivités territoriales.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Au demeurant, si ces dérogations, définies par décret en Conseil d’État, justifient entièrement de ne pas être intégrées dans le décompte des collectivités concernées, la loi doit être adaptée pour que l’artificialisation qu’elles induisent soit imputée au niveau national et que les enveloppes régionales soient réduites d’autant, sous peine, là encore, de fragiliser l’objectif que le législateur s’est donné.
 
@@ -486,7 +464,6 @@ Vos rapporteures déplorent la non-transmission de ce rapport, le seul prévu au
 Il est expliqué aussi qu’un tel rapport ne pourrait être établi indépendamment des observations et travaux réalisés par le ministère de la transition écologique à la demande de la Première ministre lors de son discours au Congrès des régions de France.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 Rapports sur la mise en œuvre de la réduction de l’artificialisation depuis la loi
 
@@ -513,7 +490,6 @@ Le décret en Conseil d’État prévu, publié en avril 2022, précise que :
 - le solde est réalisé entre les surfaces nouvellement artificialisées et les surfaces désartificialisées sur le périmètre du document de planification ou d’urbanisme, et sur une période donnée. Afin de mesurer ce solde, toutes les surfaces couvertes par ces documents sont qualifiées comme artificialisées ou non artificialisées selon les huit catégories d’une nomenclature annexée, établie au regard de la distinction opérée par la loi ;
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 - la note de présentation du projet de décret a précisé que ces surfaces sont appréciées compte tenu de l’occupation des sols observée, qui résulte du croisement de la couverture et de l’usage (1). Le texte précise, comme on l’a vu plus haut, que le classement est effectué « selon l’occupation effective du sol observée, et non selon les zones ou secteurs délimités par les documents de planification et d’urbanisme » ;
 
@@ -530,7 +506,6 @@ Au-delà des problèmes de calendrier, la catégorie mentionnée au 5° du table
 (1) Note de présentation du décret relatif à la définition et la nomenclature de l’artificialisation des sols pour la fixation et le suivi des objectifs dans les documents de planification et d’urbanisme. (2) Projet de décret relatif à la définition et la nomenclature de l’artificialisation des sols pour la fixation et le suivi des objectifs dans les documents de planification et d’urbanisme.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 résidentiels – ainsi éventuellement que les parcs non boisés attenants au bâti – qui doivent être considérés comme des espaces artificialisés.
 
@@ -543,7 +518,6 @@ Cette démarche est utile pour laisser le temps de faire remonter les difficult�
 (1) « ZAN, les outils de mesure », Fédération nationale des agences d’urbanisme, novembre 2022.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 COMPARAISON DES TYPOLOGIES DE SOLS ARTIFICIALISÉS ET DE SOLS
 
@@ -568,7 +542,6 @@ COMPARAISON DES TYPOLOGIES DE SOLS ARTIFICIALISÉS ET DE SOLS
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 Parmi les points les plus importants que cette expérimentation a fait émerger, on peut signaler ici :
 
@@ -585,7 +558,6 @@ Parmi les points les plus importants que cette expérimentation a fait émerger,
 (1) L’OCS GE est une base de données de référence pour la description de l’occupation du sol de l’ensemble du territoire hexagonal et des régions d’outre-mer. Elle est produite à partir des prises de vues aériennes, des données existantes extraites des bases de l’IGN, et de toutes autres données mobilisables issues de référentiels nationaux ou locaux. Plus récemment, dans le cadre du dispositif de l’artificialisation des sols, elle est également produite grâce à des procédés inédits d’intelligence artificielle. (2) Une problématique concerne ainsi les surfaces partiellement ou totalement perméables, qui peuvent relever de deux sous-catégories : dont les sols sont constitués de matériaux composites (couverture hétérogène ou artificielle avec un mélange de matériaux non minéraux) du 4° de la nomenclature et la définition du 3° qui évoque les « surfaces partiellement ou totalement perméables dont les sols sont stabilisés et compactés ou recouverts de matériaux minéraux ». Dans l’OCS GE, deux postes de couvertures permettent la distinction de ces catégories (numérotés CS1.1.2.1 et CS1.1.2.2) alors que certains MOS peuvent ne comprendre que la classe générique des « surfaces perméables », sous-catégorie des surfaces artificialisées à côté des « surfaces imperméables » (bâties et non bâties). (3) En effet, le référentiel contient, parmi les « autres usages », une catégorie pour les « zones abandonnées », qui désignent les « zones agricoles, résidentielles ou industrielles et zones consacrées au transport et aux infrastructures de base à l’état d’abandon », étant précisé qu’ « une zone appartient à la catégorie des zones abandonnées si elle n’est plus utilisée ou qu’elle ne peut plus l’être à ses fins originelles sans importants travaux de réparation ou de rénovation ». Cette définition fait écho à la définition de la friche au code de l’urbanisme, elle-même issue du titre V de la loi (voir D du présent I). Toutefois, la définition ne distingue
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 La remontée des difficultés rencontrées lors de l’expérimentation devrait permettre au pouvoir réglementaire, et éventuellement au pouvoir législatif, de faire évoluer la nomenclature.
 
@@ -602,7 +574,6 @@ Le décret susmentionné précise à cet effet que cette appréciation est réal
 pas entre les différentes zones frappées d’abandon, et l’ensemble est donc classé en artificialisé, même dans le cas où la couverture est constituée d’une végétation non ligneuse herbacée ou d’autre formation. Pourtant, le décret précise explicitement que le 6° ne concerne que les « surfaces à usage résidentiel, de production secondaire ou tertiaire, ou d’infrastructures notamment de transport ou de logistique, dont les sols sont couverts par une végétation herbacée, y compris si ces surfaces sont en chantier ou sont en état d’abandon ». Il vise à inciter les collectivités au recyclage urbain par le réemploi des friches, opération qui n’est donc pas comptabilisée au titre de l’artificialisation. L’enjeu n’est pas que sémantique : dans les tests réalisés, l’intégralité des polygones classés en « friches et transition » ayant un couvert non arboré ayant été classés en surfaces artificialisées, le changement de situation lors de la reprise de l’exploitation agricole (ou sylvicole, le cas valant aussi pour les coupes forestières) fait passer le polygone à l’état désartificialisé sans qu’un réel changement de situation ait eu lieu. Ce cas peut concerner un nombre d’hectares élevé et fausser définitivement le décompte des flux sur la période. (1) Décret n° 2022-763 du 29 avril 2022 : art. R. 101-1 du code de l’urbanisme.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Le Conseil d’État, consulté, a estimé que, si elle ne reflète pas parfaitement la lettre du texte législatif, cette disposition est nécessaire car le renvoi à un arrêté ministériel permet de :
 
@@ -629,7 +600,6 @@ C’est l’absence, dans l’immédiat, de données suffisamment précises et f
 - afin de fixer les trajectoires locales à l’échelle infra-régionale, et notamment à l’échelon intercommunal, la région associe les schémas de cohérence territoriale (SCoT) réunis en conférence régionale ;
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 - la consommation des espaces naturels, agricoles et forestiers est entendue comme la création ou l’extension effective d’espaces urbanisés sur le territoire concerné.
 
@@ -648,7 +618,6 @@ Le pouvoir réglementaire a précisé dans une note technique de janvier 2022 la
 (1) Cf. notamment Institut d’aménagement et d’urbanisme de la région Île-de-France (IPR), « Éléments méthodologiques pour le suivi de la consommation de l’espace agricole et naturel », février 2000. (2) Flash DGALN n° 01-2022 du ministère de la transition écologique, 20 janvier 2022.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 - d’autre part, la définition permet de préciser que seules l’extension ou la création de nouveaux espaces urbanisés sur des espaces initialement vierges de toute urbanisation est prise en compte, ceci afin non pas de mesurer l’artificialisation des sols en tant que tel, mais de quantifier les phénomènes d’étalement urbain et de mitage des espaces.
 
@@ -673,7 +642,6 @@ Dans le cadre de la mise en œuvre territorialisée de la politique de réductio
 relatives aux projets d’ouvrages de production d’électricité à partir de l’énergie solaire installés sur le sol.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 L’article 206, en particulier, prévoit l’obligation pour le maire ou le président d’un établissement public de coopération intercommunale (EPCI) couvert par un document d’urbanisme d’établir un rapport au moins tous les trois ans, qui présente le rythme d’artificialisation et de consommation des espaces naturels, agricoles et forestiers sur son territoire, notamment au regard des objectifs de réduction fixés localement. Il est prévu au même article qu’un décret détermine le contenu minimal de ce rapport et apporte des précisions sur l’observatoire national de l’artificialisation des sols mis en place par l’État.
 
@@ -686,7 +654,6 @@ Pour le moment, selon les informations transmises par la direction de l’habita
 (1) Projet de décret relatif au rapport local de suivi de l’artificialisation des sols, 4 mars 2022, avec son rapport de présentation. (2) Décret n° 2022-762 du 29 avril 2022 relatif aux objectifs et aux règles générales en matière de gestion économe de l’espace et de lutte contre l’artificialisation des sols du Sraddet : article R. 4251-8-1 [nouveau] du code général des collectivités territoriales.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 territoriales pour l’élaboration, le déploiement et l’évaluation de politiques publiques d’aménagement et de transport).
 
@@ -713,7 +680,6 @@ Les acteurs interrogés s’accordent toutefois sur la nécessité de sécuriser
 S’inscrivant dans l’effort général pour diminuer de moitié l’artificialisation des sols, l’article 215 de la loi a interdit en principe l’octroi d’une autorisation d’exploitation commerciale (AEC) pour tout projet commercial engendrant une artificialisation des sols : cette interdiction est absolue pour tout projet d’une surface de vente supérieure à 10 000 mètres carrés, mais des dérogations sont possibles pour les projets d’une surface de vente inférieure à ce seuil.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 Conformément au dernier alinéa de l’article, le pouvoir réglementaire a défini par décret en Conseil d’État ce qu’il faut entendre par un « projet d’équipement commercial engendrant une artificialisation des sols » (1). Est ainsi considéré comme tel un projet dont la réalisation engendre, sur les parcelles cadastrales sur lesquelles il prend place, une augmentation des superficies des terrains artificialisés, au sens des dispositions mentionnées supra.
 
@@ -724,7 +690,6 @@ Si le pouvoir réglementaire n’a pas estimé nécessaire de le mentionner expr
 (1) Article R. 752 du code de commerce, résultant du décret n° 2022-1312 du 13 octobre 2022 relatif aux modalités d’octroi de l’autorisation d’exploitation commerciale pour les projets qui engendrent une artificialisation des sols. (2) Amendement 4410 du rapporteur de la commission spéciale.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 COMPARAISON DES CRITÈRES DE DÉROGATION
 
@@ -750,7 +715,6 @@ COMPARAISON DES CRITÈRES DE DÉROGATION
 (1) Il est précisé que l’équivalence est appréciée en termes qualitatifs et quantitatifs. Les gains obtenus par la compensation doivent être au moins égaux aux pertes occasionnées par le projet. Les mesures de compensation sont mises en œuvre, en plus de ce qui peut être fait à proximité immédiate du projet, en priorité, le cas échéant, au sein des zones de renaturation préférentielles.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 \3.  Les nouveaux observatoires de l’habitat et du foncier mis à profit pour contribuer à la lutte contre l’artificialisation
 
@@ -767,7 +731,6 @@ Enfin, le décret renforce les facultés de mutualisation des services locaux en
 (1) Décret n° 2022-1309 du 12 octobre 2022 relatif aux observatoires de l’habitat et du foncier.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 <!-- tableau id=p039-t090 pages=39 -->
 - **Titre** : MISSIONS DES OHF SELON LA LOI ET LE DÉCRET
@@ -788,7 +751,6 @@ Ce travail attendu visait à enrichir les outils dont disposent les collectivit�
 projets en faveur de la lutte contre l’artificialisation des sols, 19 avril 2022, avec son rapport de présentation.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 d’une consultation du public entre le 19 avril et le 9 mai 2022. Compte tenu du délai très resserré, du contexte marqué par les élections et des travaux en cours en parallèle sur les autres mesures d’application et plus globalement sur la mise en œuvre de la réforme de la lutte contre l’artificialisation, ce projet très succinct n’a pas pu aboutir et le délai d’habilitation est expiré.
 
@@ -809,7 +771,6 @@ Ce décret, paru en décembre dernier, précise utilement (3) que, si l’instal
 (1) Étude introduite lors de la loi « Elan ». (2) Décret n° 2022-1673 du 27 décembre 2022 portant diverses dispositions relatives à l’évaluation environnementale des actions ou opérations d’aménagement et aux mesures de compensation des incidences des projets sur l’environnement. (3) Décret n° 2022-1653 du 23 décembre 2022 portant application de l’article L. 152-5-1 du code de l’urbanisme relatif aux dérogations aux règles du plan local d’urbanisme accordées pour l’installation de dispositifs de végétalisation.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 nécessite dans certains cas de déroger à des règles fixées par le PLU, en ce qui concerne les règles de hauteur, le dépassement autorisé est toutefois limité à 1 mètre, afin de permettre techniquement d’installer ce type de dispositif tout en limitant de manière proportionnée les possibilités d’augmenter la hauteur de la construction. En ce qui concerne l’aspect extérieur des bâtiments, l’autorité compétente peut octroyer l’autorisation d’urbanisme dérogeant aux éventuelles dispositions des façades et toitures fixées par le règlement du PLU, à la condition toutefois que « la surépaisseur ou la surélévation doit être adaptée au mode constructif et aux caractéristiques techniques et architecturales de la façade ou de la toiture et ne doit pas porter atteinte à la qualité architecturale du bâtiment et à son insertion dans le cadre bâti environnant ».
 
@@ -824,7 +785,6 @@ Un décret en Conseil d’État récent est venu préciser utilement les modalit
 (1) Décret n° 2022-1673 du 27 décembre 2022 portant diverses dispositions relatives à l’évaluation environnementale des actions ou opérations d’aménagement et aux mesures de compensation des incidences des projets sur l’environnement.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 intègre les conclusions d’une « étude d’optimisation de la densité des constructions ».
 
@@ -847,7 +807,6 @@ Le Gouvernement a prévu un projet de décret dans lequel le contenu du certific
 (1) L. 111-26 du code de l’urbanisme, résultant de l’article 222 de la loi. (2) Ministère de la transition écologique, projet de décret pris pour l’application de l’article 212 de la loi n° 2021-1104 instaurant un certificat de projet dans les friches, ouvert à la consultation publique du 11 octobre 2022 au 5 novembre 2022.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 - la possibilité de solliciter, en complément du certificat de projet, un certificat d’urbanisme « opérationnel » se prononçant sur la possibilité ou non de réaliser l’opération. Concernant ce certificat d’urbanisme, il a été introduit un délai d’échange minimal de trois mois entre le représentant de l’État et la collectivité territoriale compétente en matière de délivrance des autorisations d’urbanisme.
 
@@ -876,7 +835,6 @@ Dans le même sens, l’article 211 prévoit que les projets de construction ou 
 (1)  Article L. 181-6 du code de l’urbanisme. (2)  Par suite d’une précédente expérimentation en 2014, le contenu du certificat de projet a été introduit dans le cadre de la réforme de l’autorisation environnementale, en vigueur depuis le 1er mars 2017, et fixé à l’article R. 181-4 du code de l’environnement.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 possibilités existantes, et des dérogations en matière de places de stationnement devant être réalisées.
 
@@ -891,7 +849,6 @@ Nouvel article D. 556-1 A du code de l’environnement
 (1) I du nouvel article L. 556-1 A du code de l’environnement, résultant du 5° du I de l’article 223 de la loi. (2)  Décret n° 2022-1588 du 19 décembre 2022 relatif à la définition des types d’usages dans la gestion des sites et sols pollués
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 Le décret précise en outre que ces usages sont à étudier dans le cadre du dossier de demande d’autorisation environnementale, de la détermination de l’usage futur lors des cessations d’activité, de l’usage défini par un tiers-demandeur, des évaluations de demandes de permis de construire ou d’aménager, et du changement d’usage d’un sol, notamment en vue de l’accueil de populations sensibles.
 
@@ -910,7 +867,6 @@ En-dehors du champ de la rénovation énergétique, dont il sera question plus l
 (1)  Décret n° 2022-1639 du 22 décembre 2022 précisant les modalités de mise en demeure de travaux de réhabilitation de locaux, terrains ou équipements dans les zones d’activité économique. (2) Les modalités d’application de cette disposition sont définies dans la section 5 du livre III de la partie réglementaire du même code, aux articles R. 300-28 et R. 300-29.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 de production d’énergies renouvelables (1). Ces obligations de « verdissement » concernent en premier lieu les grands immeubles de bureaux, les bâtiments à usage commercial, industriel et artisanal, les entrepôts et les hangars (2).
 
@@ -925,7 +881,6 @@ Ces mesures d’application, en dépit de leur importance pour l’opérationnal
 (1) Article L. 171-4 du CCH, issu de l’article 101 (cette mesure, qui n’est pas formellement prévue au titre V, était partiellement rapportée par le rapporteur de ce titre). (2) Bâtiments mentionnés au II de l’article L. 171-4 du code de l’environnement. (3) Article L. 111-19-1 du code de l’urbanisme, issu de l’article 101.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 LA MISE EN ŒUVRE DU CALENDRIER DE LA RÉNOVATION ÉNERGÉTIQUE OBLIGATOIRE (CHAPITRE IER DU TITRE V)
 
@@ -948,7 +903,6 @@ Afin de conférer une portée normative concrète aux échelles de référence d
 2021, par l’ordonnance n° 2020-71 du 29 janvier 2020 relative à la réécriture des règles de construction et recodifiant le livre Ier du code de la construction et de l’habitation, prise sur le fondement de l’article 49 de la loi n° 2018-727 du 10 août 2018 pour un État au service d’une société de confiance (« loi Essoc »).
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 réglementaire, une assise législative. Le législateur et le pouvoir réglementaire ont porté de façon concomitante une évolution majeure du diagnostic de performance énergétique en faisant dépendre du respect des seuils le droit pour les propriétaires d’offrir leur bien à la location en instaurant, en France hexagonale (1), le double seuil de ses étiquettes en fonction à la fois du niveau de consommation énergétique primaire (Cep) du logement et de sa performance en matière d’émissions de gaz à effet de serre (EGES) (2).
 
@@ -977,7 +931,6 @@ Les niveaux de performance ainsi définis ont vocation à servir de fondement au
 du 26 octobre 2010 relatif aux caractéristiques thermiques et aux exigences de performance énergétique des bâtiments nouveaux et des parties nouvelles de bâtiments.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 en place par les pouvoirs publics pour inciter les propriétaires à rénover les logements. La référence à ces classes énergétiques est ainsi retenue :
 
@@ -998,7 +951,6 @@ en place par les pouvoirs publics pour inciter les propriétaires à rénover le
 - en cohérence avec l’évolution de la réglementation énergétique 2020 (RE2020), il comprend une évaluation de la quantité d’énergie issue de sources d’énergies renouvelables dans la consommation du logement (2), en précisant que le décompte des énergies non fossiles renouvelables (3) se fait sans discrimination entre les énergies capturées localement et les énergies renouvelables (1) Articles L. 173-2 du CCH issu de l’article 174 de la loi ; article 160 de la loi. (2) Article L. 126-26-1 du CCH issu de l’article 149 de la loi. (3) Celles-ci sont définies à l’article L. 211-2 du code de l’énergie et comprennent notamment les énergies éolienne, photovoltaïque, géothermique, marémotrice, et la biomasse.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 contenues dans les énergies véhiculées par les réseaux (chaleur, électricité, gaz, hydrogène) (1).
 
@@ -1017,7 +969,6 @@ Un carnet numérique d’information, de suivi et d’entretien du logement (4) 
 évolution du logement, de l’aménagement et du numérique (« loi Elan »).
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 Ce carnet numérique du logement, qui concernait toute construction neuve à compter du 1er janvier 2020 et tous les logements et immeubles existants faisant l’objet d’une mutation à compter du 1er janvier 2025 devait être mis en place grâce à un service en ligne sécurisé qui en aurait facilité la portabilité sans frais importants.
 
@@ -1030,7 +981,6 @@ Comme le prévoyait la loi, un décret en Conseil d’État est récemment venu 
 (1) Décret n° 2022-1674 du 27 décembre 2022 relatif au carnet d’information du logement. (2) Arrêté du 27 décembre 2022 relatif au carnet d’information du logement.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 B.  L’AMPLIFICATION, L’ACCÉLÉRATION ET LA FACILITATION DES
 
@@ -1055,7 +1005,6 @@ Dans les cas où l’un des critères n’est pas atteignable, le législateur a
 (1) Ajout d’une section concernant le soutien financier de l’État aux rénovations énergétiques dans le rapport sur l’impact environnemental du budget (article 155). (2) 17° bis de l’article L. 111.1 du CCH, résultant de l’article 155.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 Ces dérogations n’écartent en revanche pas l’ensemble des sanctions encourues par le bailleur puisque même dans ces deux cas, l’article 160 de la loi réserve au locataire la possibilité de demander la suspension des loyers jusqu’à l’exécution des travaux.
 
@@ -1076,7 +1025,6 @@ CARACTÉRISTIQUES DES BÂTIMENTS POUR LESQUELS LES TRAVAUX POURRONT ÊTRE DITS �
 (1) Décret n° 2022-510 du 8 avril 2022 pris pour l’application des articles L. 111-1 et L. 126-32 du code de la construction et de l’habitation.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 Allant plus loin que la catégorie de la rénovation performante et compte tenu de l’ampleur des travaux pour rénover des logements très énergivores, le législateur a souhaité encourager les rénovations globales pour éviter des chantiers par tranches à échéances plus ou moins espacées dans le temps. Afin de permettre le conditionnement de l’attribution de certaines aides publiques existantes à la mise en place d’un chantier global, le législateur a estimé qu’il était également utile de donner une définition à ce type de chantier.
 
@@ -1093,7 +1041,6 @@ L’article 172 de la loi prévoit que, lorsqu’aucune autre solution technique
 (1) 17° bis de l’article L. 111.1 du CCH, résultant de l’article 155. (2) Article R. 112-19 du CCH résultant du décret n° 2022-510. (3) Nouvel article L. 113-5-1 du CCH, issu de l’article 172. (4) L’héberge désigne la ligne séparatrice, en élévation, de deux bâtiments adossés sur le mur mitoyen séparant les bâtiments, formée par l’arête du bâtiment le moins haut.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 PRÉCISIONS RÉGLEMENTAIRES CONCERNANT LES MODALITÉS DE NOTIFICATION
 
@@ -1108,7 +1055,6 @@ PRÉCISIONS RÉGLEMENTAIRES CONCERNANT LES MODALITÉS DE NOTIFICATION
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 L’article a précisé que le dispositif trouverait à s’appliquer à compter de la publication des modalités réglementaires d’exercice du droit de surplomb qui devront être constatées par acte authentique ou par décision de justice, dont la publication devra être effectuée au fichier immobilier pour l’information des tiers. Ce décret en Conseil d’État est paru le 23 juin dernier (1).
 
@@ -1125,7 +1071,6 @@ Ces travaux font l’objet d’une demande écrite par lettre recommandée avec 
 (1) Décret n° 2022-926 du 23 juin 2022 relatif au droit de surplomb pour l’isolation thermique par l’extérieur d’un bâtiment. (2) Article R. 113-9 du CCH. (3) Alinéa f de l’article 7 de la loi n° 89-462 du 6 juillet 1989.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 Par un décret en Conseil d’État de juillet dernier, le pouvoir réglementaire a précisé les travaux concernés par cette faculté (1) :
 
@@ -1156,7 +1101,6 @@ Plusieurs décrets doivent être pris pour l’application des dispositions lég
 (1) Décret n° 2022-1026 du 20 juillet 2022 relatif aux travaux de rénovation énergétique réalisés aux frais du locataire. (2) Ordonnance n° 2022-1076 du 29 juillet 2022 visant à renforcer le contrôle des règles de construction.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 C.  DÉBLOQUER LES SITUATIONS DANS LES COPROPRIÉTÉS
 
@@ -1184,7 +1128,6 @@ Dans le sens du renforcement des obligations des bâtiments, le législateur a g
 (1) Article 7 de la loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l’environnement, codifié à l’article 24-4 de la loi n° 65-557 du 10 juillet 1965 fixant le statut de la copropriété des immeubles bâtis. (2) L’entrée en vigueur de la généralisation du DPE collectif est fixée, dans le territoire européen de la France, au 1er janvier 2024. L’article 158 prévoit toutefois une entrée différée d’une année supplémentaire pour les petites copropriétés (entre 50 et 200 lots), soit au 1er janvier 2025, et de deux années pour les très petites copropriétés (50 lots maximum), soit au 1er janvier 2026. Le nouveau dispositif s’appliquera à compter du 1er janvier 2028 en Guadeloupe, en Martinique, en Guyane, à La Réunion et à Mayotte.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 copropriétés construits avant 2013 (1), sans considération du caractère collectif de leurs installations de chauffe. Ce diagnostic sera renouvelé ou mis à jour tous les dix ans, sauf lorsqu’il aura permis d’établir que le bâtiment appartient à la classe A, B ou C. Les informations contenues dans le DPE collectif devraient permettre aux copropriétés de constituer plus facilement le projet de plan pluriannuel de travaux (voir plus loin).
 
@@ -1201,7 +1144,6 @@ Ce document doit être remis au candidat acquéreur dès la première visite du 
 (1) La limite de 2013 a été retenue comme correspondant à l’entrée en vigueur, pour les bâtiments neufs, de la réglementation thermique 2012 (RT2012). (2) Un nouvel article L. 126-28-1 du CCH précise la nature des biens proposés à la vente en monopropriété qui devront faire l’objet d’un audit énergétique, résultant de l’article 158. (3) Décret n° 2022-780 du 4 mai 2022 relatif à l’audit énergétique mentionné à l’article L. 126-28-1 du code de la construction et de l’habitation. (4) Arrêté du 4 mai 2022 définissant pour la France métropolitaine le contenu de l’audit énergétique réglementaire prévu par l’article L. 126-28-1 du code de la construction et de l’habitation.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 # Cet audit comprend notamment :
 
@@ -1242,7 +1184,6 @@ Pour les maisons individuelles :
 Le Gouvernement a décidé, quelques mois après la publication du premier décret, le report de l’entrée en vigueur de cette nouvelle mouture de l’audit énergétique, du 1er septembre 2022 au 1er avril 2023 pour les logements classés
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 F et G (1). Les logements classés E restent concernés par une entrée en vigueur au 1er janvier 2025, et les logements classés D par une entrée en vigueur au 1er janvier 2034.
 
@@ -1263,7 +1204,6 @@ Dans les territoires, le service public de la performance énergétique de l’h
 préparer la transition vers un système énergétique sobre.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 conseils personnalisés, gratuits et indépendants aux personnes souhaitant réaliser des économies d’énergie dans leur logement. Concrètement, il s’appuie sur un réseau de plateformes territoriales de la rénovation énergétique qui peuvent être gérées par les collectivités territoriales ou leurs groupements, les services territoriaux de l’État, les agences départementales d’information sur le logement (Adil), les agences locales de l’énergie et du climat (Alec) (1), les conseils d’architecture, d’urbanisme et de l’environnement (CAUE), les espaces « info énergie » ou les associations locales.
 
@@ -1282,7 +1222,6 @@ En plus de l’accompagnement préalable par le SPPEH, le législateur a souhait
 « Faciliter, accompagner et informer pour la rénovation énergétique » (Faire).
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 commander les études énergétiques nécessaires avant d’engager le chantier et sélectionner les entreprises ou artisans. Cette mission est confiée aux « accompagnateurs rénov’ » qui peuvent être des opérateurs agréés, soit les structures porteuses du guichet du service public, lorsque celles-ci sont agréées à cet effet (1).
 
@@ -1306,7 +1245,6 @@ PRÉCISIONS RÉGLEMENTAIRES CONCERNANT LA MISE EN ŒUVRE
 [^22]: 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets. (3) Arrêté du 21 décembre 2022 relatif à la mission d’accompagnement du service public de la performance
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 <!-- tableau id=p064-t069 pages=64 -->
 | Il est précisé que le retrait de l’agrément peut intervenir au cours de la période mentionnée à la première phrase du deuxième alinéa du présent article à raison, notamment, de la méconnaissance des garanties, de l’organisation, des compétences, des moyens ou des procédures prévus au présent article ; | 1° Il établit qu’il n’est pas en mesure d’exécuter directement un ouvrage ; 2° Il est tenu au respect d’une stricte neutralité, à performance égale, vis-à-vis des équipements, solutions technologiques et scénarios de travaux proposés ainsi qu’une stricte neutralité, à qualité égale, vis-à-vis des entreprises de travaux proposées. Les activités de maîtrise d’œuvre sont compatibles avec les conditions d’indépendance définies au présent III. V. – La sous-traitance des prestations d’accompagnement obligatoires et complémentaires mentionnées à l’article R. 232-3 n’est autorisée que dans les cas prévus par un arrêté conjoint des ministres chargés du logement et de l’énergie (arrêté du 21 décembre 2022). |
@@ -1317,7 +1255,6 @@ PRÉCISIONS RÉGLEMENTAIRES CONCERNANT LA MISE EN ŒUVRE
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 L’APPLICATION DES AUTRES DISPOSITIONS DU TITRE V
 
@@ -1346,7 +1283,6 @@ Afin notamment de contribuer à l’objectif de lutte contre l’artificialisati
 (1) Décret n° 2022-452 du 30 mars 2022 relatif à l’interdiction de l’utilisation sur le domaine public en extérieur de systèmes de chauffage ou de climatisation.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 # codifiant à l’article 227 de la loi la stratégie nationale des aires protégées, publiée en janvier 2021.
 
@@ -1367,7 +1303,6 @@ En outre, peuvent en effet être reconnus comme zones de protection forte, sur l
 (1) Décret n° 2022-527 du 12 avril 2022 pris en application de l’article L. 110-4 du code de l’environnement et définissant la notion de protection forte et les modalités de la mise en œuvre de cette protection forte.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 - bénéficient d’un dispositif opérationnel de contrôle des réglementations ou des mesures de gestion.
 
@@ -1394,7 +1329,6 @@ Le volet « résilience » de la loi (articles 236 à 251) concerne la recomposi
 (1) Définis en application des articles L. 142-1 du code de l'urbanisme dans sa rédaction antérieure à la loi n° 85-729 du 18 juillet 1985 relative à la définition et à la mise en œuvre de principes d'aménagement, dont les arrêtés de création sont encore en vigueur et qui n’ont pas été déjà intégrés dans les zones instituées par le département au titre des espaces naturels sensibles. Cet article a rétabli une disposition supprimée par l'ordonnance n° 2015-1174 du 23 septembre 2015 relative à la partie législative du livre Ier du code de l'urbanisme, dont l'article 12 a abrogé l'article L. 142-12 de ce même code, qui fondait la légalité de la préemption dans ces zones.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 - des droits de préemption spécifiques au recul du trait de côte ;
 
@@ -1415,7 +1349,6 @@ Le premier décret relatif à la liste des communes exposées au recul du trait 
 (1) Décret n° 2022-750 du 29 avril 2022 établissant la liste des communes dont l’action en matière d’urbanisme et la politique d’aménagement doivent être adaptées aux phénomènes hydrosédimentaires entraînant l’érosion du littoral. (2) Article L. 121-22-2 du code de l’urbanisme, issu de l’article 242 de la loi.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 Les 126 communes identifiées et les autres qui pourront l’être par la suite bénéficieront d’un appui en ingénierie et en financements pour réaliser ces cartographies, jusqu’à un plafond défini à 80 % d’aides. Selon le ministère de la transition écologique, l’élargissement de la liste des communes est prévu pour début 2023, via une révision du décret. Depuis le mois d’avril, vingt nouvelles communes auraient délibéré favorablement à leur intégration dans la liste, majoritairement situées en Bretagne.
 
@@ -1432,7 +1365,6 @@ Un nouvel appel à manifestation d’intérêt a été lancé en mai 2022 pour t
 Des recommandations nationales pour l’élaboration de cartes locales d’exposition au recul du trait de côte dans les documents d’urbanisme des collectivités ont été rédigées par le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema) et le Bureau des recherches géologiques et minières (BRGM), et un accompagnement de l’État est en cours de définition sur le plan technique en lien avec ces deux opérateurs du ministère de la transition écologique : cahier des charges type pour les collectivités afin de recruter des bureaux d’études ; formation et information des collectivités et des services déconcentrés. Un webinaire organisé au mois de septembre 2022 a permis d’associer les directions régionales de l’environnement, de l’aménagement et du logement (Dreal) et les directions départementales des territoires et de la mer (DDT/DDTM), puis les collectivités en lien avec les associations d’élus.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 L’article 242 de la loi prévoit la création d’un régime spécifique de consignation des frais de renaturation des biens achetés dans les zones concernées par un retour à la mer à un horizon de cent ans. Un décret en Conseil d’État est encore en cours d’élaboration pour préciser les modalités de fixation du montant, de dépôt et de conservation de la consignation correspondant au coût prévisionnel de la démolition et de la remise en état des constructions édifiées dans les bandes soumises au recul du trait de côte. Ce même décret devra également fixer les conditions dans lesquelles la somme consignée attachée au bien et, le cas échéant, les intérêts échus peuvent être déconsignés, sur décision du maire au bénéfice du propriétaire, au fur et à mesure de l’exécution des travaux de démolition et de remise en état, ou du comptable de la commune, pour financer la réalisation d’office des travaux des constructions édifiées dans les bandes soumises au recul du trait de côte.
 
@@ -1451,7 +1383,6 @@ Un décret en Conseil d’État du mois d’octobre dernier (1)  a permis de pr�
 (1) Décret n° 2022-1289 du 1er octobre 2022 relatif à l’information des acquéreurs et des locataires sur les risques (2) Sont concernés par l’évolution du dispositif, les vendeurs, bailleurs, acquéreurs ou locataires de biens immobiliers situés dans des zones couvertes par un plan de prévention des risques technologiques, par un plan de prévention des risques naturels prévisibles ou par un plan de prévention des risques miniers, prescrit ou approuvé, dans des zones de sismicité faible à forte, une zone à potentiel radon significatif, dans une zone exposée au recul du trait de côte ou dans un secteur d’information sur les sols.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 - l’état des risques, remis lors de la première visite de l’immeuble au potentiel acquéreur par le vendeur ou au potentiel locataire par le bailleur devra être établi depuis moins de six mois et devra être actualisé si les informations qu’il contient ne sont plus exactes à la date de signature de la promesse de vente, du contrat préliminaire en cas de vente en l’état futur d’achèvement, de l’acte authentique ou du contrat de bail, auquel il doit être annexé ;
 
@@ -1468,7 +1399,6 @@ L’ordonnance contient également certaines précisions permettant de consolide
 (1) Ordonnance n° 2022-489 du 6 avril 2022 relative à l’aménagement durable des territoires littoraux exposés au recul du trait de côte. (2) Nouveaux articles L. 219-1 et suivants du code de l’urbanisme, résultant de l’article 244 de la loi.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 outre, le projet d’ordonnance complète le dispositif des réserves foncières prévu au code de l’urbanisme, en indiquant explicitement qu’il peut être mobilisé pour prévenir les conséquences du recul du trait de côte (article 4).
 
@@ -1481,12 +1411,10 @@ Dans l’objectif de lever certains obstacles liés à l’application de la loi
 S’agissant de l’articulation du régime spécifique au recul du trait de côte avec la zone des cinquante pas géométriques dans les départements d’outre-mer, il est prévu une mesure pour la méthode d’évaluation des biens dans le cadre du processus de régularisation des occupations sans titre en Guadeloupe, en Martinique et à Mayotte (article 8) et une disposition permettant de rendre plus explicite le régime juridique applicable dans les espaces non urbanisés de la zone 0-30 ans des communes d’outre-mer exposées au recul du trait de côte (article 9).
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 Enfin, pour garantir l’effectivité d’un tel dispositif, le projet d’ordonnance inclut différentes adaptations et plus précisément des mesures de coordination et d’articulation avec des mécanismes propres à la situation de certains secteurs littoraux, que ce soit pour les biens faisant l’objet d’une démarche de régularisation dans les espaces urbains de la zone des cinquante pas géométriques (article 8) ou bien ceux potentiellement exposés à un risque naturel majeur et pouvant prétendre le cas échéant aux mécanismes d’indemnisation du fonds « Barnier » (article 3).
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 # SECONDE PARTIE : L’APPLICATION DU TITRE VI « SE NOURRIR »
 
@@ -1505,7 +1433,6 @@ Ainsi que le montre le tableau figurant en annexe du présent rapport, l’entr�
 (1)  L’article 257 de la loi étend aux restaurants privés (essentiellement restaurants d’entreprise) des dispositions relatives aux approvisionnements durables et de qualité applicables aux services publics de restauration collective au 1er janvier 2024. Il n’appelle pas de modification du cadre réglementaire car le décret n° 2019-351 du 23 avril 2019 relatif à la composition des repas servis dans les restaurants collectifs en application de l’article L. 230-5-1 du code rural et de la pêche maritime renvoie à l’article L. 230-5-1 qui prévoit cette extension en 2024.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 A.  DES EXIGENCES NOUVELLES POUR LA RESTAURATION COLLECTIVE
 
@@ -1530,7 +1457,6 @@ La mise en application de ces trois dispositifs inscrits à l’article L. 230-5
 (1) Une telle offre de menus végétariens dans les services de restauration scolaire collective faisait l’objet d’un dispositif expérimental reposant sur les prescriptions de l’article L. 230-5-6 du code rural et de la pêche maritime. (2) Le II de l’article L. 230-5-6 du code rural et de la pêche maritime fixe la durée de l’expérimentation à deux ans à compter de la publication de la loi Climat et résilience. Elle doit faire l’objet d’une évaluation dont le bilan est présenté par le Gouvernement au Parlement et rendu public au plus tard six mois avant son terme.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 Une telle absence ne paraît pas illogique ou infondée en l’absence de toute disposition expresse qui exigerait la prise d’un décret. D’après les éléments recueillis auprès du ministère de l’agriculture et de la souveraineté alimentaire, elle participe également de deux considérations :
 
@@ -1551,7 +1477,6 @@ Par ailleurs, il ressort de leur audition que l’évaluation de l’expériment
 (1) « Ma cantine » se présente comme la plateforme du ministère de l’agriculture et de la souveraineté alimentaire ayant pour objet l’accompagnement des acteurs de la restauration collective afin de favoriser le développement d’une alimentation de qualité, saine et durable. Lancée à la fin octobre 2020, elle propose des outils d’évaluation et des supports pour un échange des bonnes pratiques, répondant aux finalités de la « loi Egalim ».
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 # certaines denrées végétales destinées à remplacer les menus comportant de la viande.
 
@@ -1576,7 +1501,6 @@ les services de restauration des établissements d’accueil des enfants de moin
 restauration collective.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 réservation mise en œuvre, ainsi que des informations énumérées par le décret et relatives à l’organisation du service et aux conditions pratiques dans lesquelles il assure ses prestations.
 
@@ -1617,7 +1541,6 @@ Par ailleurs, les modalités du mode de réservation de repas doivent être dét
 L’article 3 réaffirme le principe inscrit dans la loi suivant lequel le bilan du projet développé par les services de restauration pour prendre part à l’expérimentation doit donner lieu à trois évaluations : une évaluation du gaspillage alimentaire ; une évaluation du taux de fréquentation ; et une évaluation de la satisfaction des usagers. Il précise pour chacune de ses questions l’objet et la méthodologie devant être employée afin de mesurer l’impact de l’expérimentation.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 L’article 4 énumère les documents qui doivent être transmis au préfet de région au plus tard un mois après la fin de l’expérimentation. Il s’agit en l’espèce :
 
@@ -1634,7 +1557,6 @@ Suivant les données recueillies par les rapporteures, 70 candidatures avaient �
 (1)  https://ma-cantine.beta.gouv.fr/static/documents/Guide_pratique_XP_RESERVATION.pdf .
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 Premiers participants à l’expérimentation relative à la réservation de repas
 
@@ -1687,7 +1609,6 @@ SUR DES ACTIONS PRATIQUES
 En second lieu, le titre VI de la loi Climat et résilience comporte plusieurs articles qui énoncent ou explicitent des principes directeurs et objectifs généraux pour la conduite de la politique publique en faveur de l’agriculture et de l’alimentation. Ayant vocation à imprégner et à orienter l’action des services de l’État, ils n’impliquaient pas que le Gouvernement en tire des conséquences au plan réglementaire.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 Cette analyse vaut pour l’article 260 de la loi Climat et résilience relatif aux objectifs de la politique d’aide alimentaire. Complétant les dispositions de l’article L. 266-2 du code de l’action sociale et des familles, il inclut parmi les exigences qui entourent la conduite de cette politique la prise en compte de critères de qualité des denrées alimentaires. D’après l’analyse du ministère de l’agriculture et de la souveraineté alimentaire, une telle précision ne nécessite pas de modification du cadre réglementaire, les textes d’application de l’article portant sur la qualité du don alimentaire ou sur l’habilitation des associations.
 
@@ -1700,7 +1621,6 @@ Il en va de même pour l’article 263 qui affirme l’objectif de la mise en œ
 (1) Les « éco-régimes » correspondent à la part des aides relevant du premier pilier de la Politique agricole commune pour la période 2023-2027 et destinées à soutenir des pratiques agricoles contribuant à la réalisation de l’un des objectifs suivants : l’adaptation au changement climatique et/ou l’atténuation du changement climatique ; le bien-être animal et/ou la lutte contre la résistance aux antibiotiques. (2) Il s’agit en l’espèce d’une prime dont le bénéfice est conditionné à la présence de haies labélisées sur au moins 6 % de la surface agricole utile (SAU) et des terres arables (TA) pour les voies « pratiques agricoles » et « certifications ». Leur montant peut être estimé à 7 euros par hectare.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 menées par les acteurs du monde agricole sous la houlette des chambres d’agriculture, par exemple par le biais de label Haie (1) ou du projet Carbocage (2).
 
@@ -1715,7 +1635,6 @@ On remarquera toutefois que les articles R.230-31 à R.230-35 du code rural et d
 (1) Le « label haie » désigne un dispositif de certification des pratiques de gestion des haies et des filières de distribution du bois issu du bocage. (2) Le projet « Carbocage » se présente comme expérimentation ayant pour but d’encourager une gestion durable des haies permettant leur renouvellement et ainsi à assurer des fonctions de production de bois, de stockage du carbone, de biodiversité (faune, flore), de filtration de l’eau, de limitation de l’érosion et de valorisation des paysages. Il a été lancé en 2018-2020 dans les Pays-de-la Loire. (3) III de l’article L.1 du code rural et de la pêche maritime. (4) Article L. 3231-1 du code de la santé publique.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 Dès lors, il pourrait être opportun de formaliser une procédure adaptée aux rapports entre les collectivités publiques.
 
@@ -1736,7 +1655,6 @@ D’après les éléments recueillis par les rapporteures auprès du ministère 
 Ces éléments porteraient le Gouvernement à considérer qu’un chèque alimentaire unique mis en place à l’échelle nationale ne répondrait pas aux exigences de la recommandation de la Convention citoyenne pour le climat. En conséquence, le déploiement de dispositifs plus spécifiques et circonscrits paraît désormais constituer l’option privilégiée par le pouvoir exécutif.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 Ainsi, lors de la visite de la Banque alimentaire de la Marne, le 3 novembre 2022, la Première ministre a annoncé l’instauration d’un fonds pour l’aide alimentaire durable doté de 60 millions d’euros. Le fonds devrait comprendre un volet territorial, qui financera notamment des expérimentations procédant d’initiatives locales et qui auraient pour objet la mise en place de chèques d’alimentation durable.
 
@@ -1755,7 +1673,6 @@ Ainsi que le montre le recensement qui figure en annexe au présent rapport, cet
 la compatibilité des objectifs du Plan stratégique national pour la mise en œuvre de la politique agricole commune (PAC) avec le recours obligatoire à un label pour les entreprises se réclamant du commerce équitable (article 275) ; la définition d’un label privé en matière agricole et alimentaire (article 276) ; l’obligation d’affichage d’une information relative à la saisonnalité des fruits et légumes frais dans les magasins de plus de 400 mètres carrés qui commercialisent des denrées alimentaires ; la fixation de nouveaux objectifs pour la politique conduite dans le domaine de la qualité et de l’origine des produits agricoles, forestiers ou alimentaires et des produits de la mer. En l’absence de textes d’application et faute d’avoir pu examiner les conditions de leur entrée en vigueur, les rapporteures ont résolu de ne pas consacrer de développement à ces mesures.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 Cela étant, les rapporteures tiennent à attirer l’attention des pouvoirs publics sur les conditions de l’entrée en vigueur de dispositifs poursuivant trois objectifs : en premier lieu, la réduction des émissions d’ammoniac et de protoxyde d’azote ; en second lieu, l’interdiction des engrais de synthèse ; en dernier lieu, la lutte contre la déforestation importée.
 
@@ -1776,7 +1693,6 @@ Le plan éco-azote comprend des indicateurs de suivi et fixe des objectifs.
 Il établit un inventaire des technologies disponibles ainsi que la liste des financements publics et des mesures destinés à la recherche, à la formation et au soutien des exploitants agricoles en vue de développer des solutions et pratiques plus raisonnées ou alternatives et de promouvoir le recours aux engrais azotés organiques et à des équipements permettant une meilleure performance sur le plan environnemental.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 \1.  Une trajectoire de réduction des émissions aujourd’hui établie
 
@@ -1807,7 +1723,6 @@ Compte tenu des éléments recueillis au cours de leurs travaux, les rapporteure
 (1) Décret n° 2022-1654 du 26 décembre 2022 définissant les trajectoires annuelles de réduction des émissions de protoxyde d’azote et d’ammoniac du secteur agricole jusqu’en 2030. (2) Le CITEPA réalise chaque année les calculs d’inventaires d’émissions de polluants nécessaires aux rapports européens et internationaux pour le compte du ministère de la transition écologique et de la cohésion des territoires. Pour cela, il se fonde sur les méthodologies en vigueur au niveau européen et international et sur les meilleures connaissances disponibles en France.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 le décret a été mis en consultation du 30 novembre 2022 au 22 décembre 2022. Il convient cependant de constater que la trajectoire ainsi définie paraît conforme aux objectifs consacrés par le législateur dans le cadre de la politique publique en faveur du climat.
 
@@ -1830,7 +1745,6 @@ D’après les représentants du ministère de l’agriculture et de la souverai
 (1) Le plan éco-phyto formalise les objectifs et actions retenus par le Gouvernement afin de réduire les usages de produits phytopharmaceutiques de 50 % d’ici 2025 et de sortir du glyphosate d’ici fin 2020 pour les principaux usages et au plus tard d’ici 2022 pour l’ensemble des usages.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 En l’occurrence, les III et IV de l’article 268 de la loi Climat et résilience impose la transmission au Parlement de deux rapports :
 
@@ -1847,7 +1761,6 @@ S’il constitue une décision en opportunité dont on peut comprendre les motif
 (1) Le groupe de concertation « Gestion des éléments nutritifs et des émissions vers les milieux » (GENEM), rassemble des parties prenantes de la lutte contre la pollution par les nitrates et plus largement de la gestion des éléments nutritifs et les émissions associées vers les milieux : administration, organisations professionnelles agricoles, associations environnementales, instituts techniques et établissements de recherche. Il a pour mission de suivre l’avancement des travaux relatifs à l’élaboration, la mise en œuvre et l’évaluation du cadre technique et réglementaire en application de la directive nitrates et plus globalement des politiques publiques relatives à la gestion des éléments nutritifs et des émissions associées vers les milieux. Il constitue l’une des deux instances du comité scientifique et technique « Gestion des éléments nutritifs et des émissions vers les milieux » créée en 2018.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 En l’état, ce texte d’application n’existe pas et le décret précité n° 2022-1654 du 26 décembre 2022 ne comporte aucune disposition relative à la création de l’instance de concertation envisagée par le législateur.
 
@@ -1874,7 +1787,6 @@ En revanche, la loi écarte l’application de ce régime en ce qui concerne :
 (1)  Le IV de l’article L. 225-13-1 du code rural et de la pêche maritime prévoit l’élaboration d’une feuille de route au plus tard le 1er janvier 2025, sous l’égide des ministres chargés des sports et de l’environnement, en concertation avec les acteurs concernés. Elle a pour objet la définition d’une trajectoire fondée sur un bilan de l’utilisation d’engrais de synthèse pour l’entretien des équipements sportifs et de ses impacts, avec des échéances et des objectifs chiffrés, permettant une généralisation de bonnes pratiques environnementales en matière de gestion de la fertilisation des équipements sportifs.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 - les engrais utilisables en agriculture biologique et pour l’entretien de monuments historiques.
 
@@ -1897,7 +1809,6 @@ Pour l’essentiel, la mise en application de ces dispositions peut être jugée
 - Il en va ainsi, en premier lieu, pour l’article 271 de la loi Climat et résilience, qui autorise le partage de données afin d’améliorer la transparence et la traçabilité des chaînes d’approvisionnement en matières premières agricoles.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 Insérant dans le code des douanes un nouvel article 59 quindecies, la disposition habilite expressément à procéder à un tel échange entre deux catégories d’agents : d’une part, les agents du ministère chargé de l’environnement désignés pour mettre en œuvre la Stratégie nationale de lutte contre la déforestation importée ; d’autre part, les agents de la direction générale des douanes et droits indirects. Elle définit de manière assez large les éléments d’information qui peuvent en faire l’objet puisqu’elle vise « tous renseignements, données et documents utiles à l’amélioration de la transparence et de la traçabilité des chaînes d’approvisionnement en matières premières agricoles ».
 
@@ -1920,7 +1831,6 @@ L’article 4 du décret établit quant à lui la portée de l’obligation fait
 (1) Décret n° 2022-641 du 25 avril 2022 relatif à la prise en compte du risque de déforestation importée dans les achats de l’État.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 En dernier lieu, l’article 5 prévoit une évaluation du dispositif instauré par le décret, par période de cinq ans, afin notamment de tenir compte de la mise en œuvre et de l’évolution du périmètre de la Stratégie nationale de lutte contre la déforestation importée.
 
@@ -1957,7 +1867,6 @@ En créant l’article L. 110-6 du code de l’environnement, cette disposition 
 (1) Lancée le 14 novembre 2018 sous l’égide du ministère de la transition écologique, la Stratégie nationale de lutte contre la déforestation importée (SNDI) vise à mettre fin en 2030 à l’importation de produits forestiers
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 La mission de cette dernière consiste « à assister les entreprises et les acheteurs publics dans la transformation de leurs chaînes d’approvisionnement au profit de matières plus durables, traçables et plus respectueuses des forêts tropicales et des écosystèmes naturels, ainsi que des communautés locales et des populations autochtones qui en vivent ».
 
@@ -1976,7 +1885,6 @@ ou agricoles non durables contribuant à la déforestation dans les filières de
 une obligation qui découle des prescriptions de la loi n° 2017-399 du 27 mars 2017 relative au devoir de vigilance des sociétés mères et des entreprises donneuses d’ordre. Elle implique pour les entreprises donneuses d’ordre et les sociétés mères d’identifier et de prévenir les risques sociaux, environnementaux et de gouvernance auxquels elles sont confrontées via leurs activités ou celles de leurs parties prenantes, en France et à l’étranger.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 mesures de vigilance raisonnable propres à identifier les risques et à prévenir la déforestation associée à la production et au transport vers la France de biens et de services importés ». Elle confie au pouvoir réglementaire le soin de définir par arrêté les catégories d’entreprises qui entrent dans le champ d’application de l’article 273.
 
@@ -1989,7 +1897,6 @@ Aussi jugent-elles nécessaire que le Gouvernement s’assure que les conditions
 .
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 # EXAMEN EN COMMISSION
 
@@ -2000,7 +1907,6 @@ Ce point de l’ordre du jour n’ayant pas fait l’objet d’un compte rendu �
 https://assnat.fr/gllKNP
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 <!-- tableau id=p099-t160 pages=99 -->
 - **Titre** : ANNEXE I : TABLEAU DES DISPOSITIONS DE LA LOI N° 2021-1104 DU 22 AOUT 2021 (1)
@@ -2027,7 +1933,6 @@ https://assnat.fr/gllKNP
 (1)  Les titres en romain sur fond bleu relèvent de la compétence de la commission des affaires économiques. Les titres en italique sur fond vert relèvent de la compétence de la commission du développement durable et de l’aménagement du territoire (cf. rapport d’application n° 681 de M. Sylvain Carrière et Mme Laurence Maillart-Méhaignerie du 11 janvier 2022). Les titres en italique sur fond rose relèvent de la compétence de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République (cf. rapport d’application n° 689 de M. Erwan Balanant et Mme Sandra Regol du 11 janvier 2022).
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 <!-- tableau id=p100-t069 pages=100-105 -->
 |  |  |  |
@@ -2154,10 +2059,8 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 <!-- tableau id=p106-t069 pages=106-107 -->
 |  |  |  |
@@ -2201,10 +2104,8 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 <!-- tableau id=p108-t069 pages=108-109 -->
 |  |  |  |
@@ -2255,10 +2156,8 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 <!-- tableau id=p110-t069 pages=110 -->
 |  |  |  |
@@ -2282,7 +2181,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 <!-- tableau id=p111-t160 pages=111 -->
 - **Titre** : ANNEXE II : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE III DE LA LOI N° 2021-1104 DU 22 AOUT 2021
@@ -2298,7 +2196,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 <!-- tableau id=p112-t068 pages=112 -->
 |  |  |  |  |  |
@@ -2312,7 +2209,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 <!-- tableau id=p113-t068 pages=113 -->
 |  |  |  |  |  |
@@ -2331,7 +2227,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 <!-- tableau id=p114-t068 pages=114 -->
 |  |  |  |  |  |
@@ -2346,7 +2241,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 <!-- tableau id=p115-t068 pages=115 -->
 |  |  |  |  |  |
@@ -2363,7 +2257,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 <!-- tableau id=p116-t069 pages=116 -->
 |  |  |  |  |  |
@@ -2379,7 +2272,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 <!-- tableau id=p117-t068 pages=117 -->
 |  |  |  |  |  |
@@ -2395,7 +2287,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 <!-- tableau id=p118-t068 pages=118 -->
 |  |  |  |  |  |
@@ -2409,7 +2300,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 <!-- tableau id=p119-t178 pages=119-120 -->
 - **Titre** : ANNEXE III : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE V DE LA LOI N° 2021-1104 DU 22 AOUT 2021
@@ -2432,10 +2322,8 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 <!-- tableau id=p121-t071 pages=121 -->
 |  |  |  |  |  |
@@ -2451,7 +2339,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 <!-- tableau id=p122-t071 pages=122 -->
 |  |  |  |  |  |
@@ -2467,7 +2354,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 <!-- tableau id=p123-t071 pages=123 -->
 |  |  |  |  |  |
@@ -2483,7 +2369,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 <!-- tableau id=p124-t071 pages=124 -->
 |  |  |  |  |  |
@@ -2499,7 +2384,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 <!-- tableau id=p125-t071 pages=125-126 -->
 |  |  |  |  |  |
@@ -2522,10 +2406,8 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 <!-- tableau id=p127-t122 pages=127 -->
 - **Titre** : ANNEXE IV : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE VI DE LA LOI N° 2021-1104 DU 22 AOUT 2021
@@ -2545,7 +2427,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 <!-- tableau id=p129-t178 pages=129 -->
 - **Titre** : ANNEXE V : ORDONNANCES PRISES SUR LE FONDEMENT DU TITRE III DE LA LOI N° 2021-1104 DU 22 AOUT 2021
@@ -2562,7 +2443,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 <!-- tableau id=p130-t071 pages=130 -->
 |  |  |  |  |  |
@@ -2580,7 +2460,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 <!-- tableau id=p131-t071 pages=131 -->
 |  |  |  |  |  |
@@ -2599,7 +2478,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 <!-- tableau id=p132-t071 pages=132 -->
 |  |  |  |  |  |
@@ -2610,7 +2488,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 <!-- tableau id=p133-t162 pages=133 -->
 - **Titre** : ANNEXE VI : ORDONNANCES PRISES SUR LE FONDEMENT DU TITRE V DE LA LOI N° 2021-1104 DU 22 AOUT 2021
@@ -2626,7 +2503,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 <!-- tableau id=p134-t071 pages=134 -->
 |  |  |  |  |  |
@@ -2639,7 +2515,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 <!-- tableau id=p135-t122 pages=135 -->
 - **Titre** : ANNEXE VII : RAPPORTS À REMETTRE AU PARLEMENT EN APPLICATION DE LA LOI N° 2021-1104 DU 22 AOUT 2021
@@ -2657,7 +2532,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 <!-- tableau id=p136-t071 pages=136 -->
 |  |  |  |  |  |
@@ -2674,7 +2548,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 <!-- tableau id=p137-t071 pages=137 -->
 |  |  |  |  |  |
@@ -2685,7 +2558,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 <!-- tableau id=p138-t071 pages=138 -->
 |  |  |  |  |  |
@@ -2697,7 +2569,6 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 <!-- tableau id=p139-t071 pages=139 -->
 |  |  |  |  |  |
@@ -2709,14 +2580,12 @@ https://assnat.fr/gllKNP
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 # LISTE DES PERSONNES AUDITIONNÉES
 
 M. Lionel Causse, rapporteur des chapitres III, IV et V du titre V « Se loger » M. Mickaël Nogal, rapporteur des chapitres Ier et II du titre V « Se loger » Direction générale de l’aménagement, du logement et de la nature (MTECT/DGALN) M. François Adam, directeur de l’habitat, de l’urbanisme et des paysages M. Vincent Montrieux, sous-directeur de la qualité du cadre de vie Mme Coralie Ruffenac, adjointe au sous-directeur de la qualité de la construction M. Ludovic Lamoureux, conseiller juridique auprès du sous-directeur de l’aménagement durable Direction générale de la performance économique et environnementale des entreprises (MASA/DGPE) M. Arnaud Dunand, sous-directeur de la performance environnementale et de la valorisation des territoires M. Serge Lhermitte, chef du service de la compétitivité et de la performance environnementale Direction générale des entreprises (MEFSIN/DGE) M. Maxime Deporte, directeur du projet des services aux entreprises auprès du sous-directeur des services marchands Office national des forêts (ONF) M. Albert Maillet, directeur des forêts et des risques naturels Assemblée permanente des chambres d’agriculture (APCA) M. Sébastien Windsor, président M. Étienne Bertin, chargé d’affaires publiques Fédération nationale des parcs naturels régionaux (FPNR) M. Éric Brua, directeur Région Grand Est M. Franck Leroy, maire d’Épernay, vice-président du conseil régional Fédération nationale des schémas de cohérence territoriale (Fédé SCoT) Mme Françoise Rossignol, vice-présidente Mme Stella Gass, directrice Fédération nationale des agences d’urbanisme (Fnau) Mme Brigitte Bariol Mathais, déléguée générale M. Gilles Perilhou, directeur de l’agence d’urbanisme Rhône Avignon Vaucluse Mme Karine Hurel, chargée de mission Mme Zoé Chaloin, chargée de mission
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 Table ronde des associations des élus du bloc communal
 

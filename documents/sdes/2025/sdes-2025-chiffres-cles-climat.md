@@ -60,7 +60,6 @@ Lorsqu’elles sont disponibles, des statistiques provisoires d’émissions pou
 - Béatrice Sédillot CHEFFE DU SERVICE DES DONNÉES ET ÉTUDES STATISTIQUES (SDES)
 
 <!-- p. 4 -->
-<!-- entete-page: sommaire -->
 
 <!-- sommaire -->
 - Données clés — p. 5
@@ -103,7 +102,6 @@ Lorsqu’elles sont disponibles, des statistiques provisoires d’émissions pou
 # Données clés
 
 <!-- p. 6 -->
-<!-- entete-page: données clés -->
 
 ### Émissions de gaz à effet de serre* en 2023
 
@@ -140,7 +138,6 @@ Monde (estimation EDGAR)
 * Hors UTCATF : utilisation des terres, changement d’affectation des terres et foresterie
 
 <!-- p. 7 -->
-<!-- entete-page: données clés -->
 
 ### Objectifs climatiques
 
@@ -185,7 +182,6 @@ Monde (estimation EDGAR)
 Source : AEE, 2025
 
 <!-- p. 8 -->
-<!-- entete-page: données clés -->
 
 ### Émissions de gaz à effet de serre en France par secteur
 
@@ -244,7 +240,6 @@ UTCATF* (utilisation des terres, changement d’affectation des terres et forest
 + 67 %
 
 <!-- p. 9 -->
-<!-- entete-page: données clés -->
 
 ### Empreinte carbone des Français en 2023
 
@@ -289,7 +284,6 @@ L’empreinte 2024* est estimée à
 (sports, loisirs...)
 
 <!-- p. 10 -->
-<!-- entete-page: données clés -->
 
 ### Comparaisons internationales
 
@@ -364,7 +358,6 @@ tonnes équivalent CO2 par habitant
 - L’équilibre climatique est perturbé essentiellement par les émissions de gaz à effet de serre (voir glossaire). Les conclusions de la communauté scientifique, synthétisées par le Giec (voir glossaire), font désormais consensus sur le rôle des activités humaines dans ce changement. De nombreux indicateurs, tels que l’augmentation des températures à la surface de la Terre ou l’élévation du niveau moyen des océans, mettent en évidence un changement du climat depuis le siècle dernier. Une sélection d’observations de ce changement et de ses conséquences sont présentées, à l’échelle du monde puis de la France. Cette partie présente également des projections des conséquences du changement climatique selon différents scénarios.
 
 <!-- p. 12 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 #### Causes du changement climatique
 
@@ -439,7 +432,6 @@ Note : la Terre reçoit en permanence de l’énergie du soleil. La partie de ce
 L’augmentation de la concentration atmosphérique de GES par les émissions anthropiques (voir glossaire) accroît l’émission d’énergie vers le sol, entraînant un déséquilibre du bilan énergétique de la Terre et une élévation de sa température en surface. La modification, par rapport à une année de référence, de la radiation induite par un élément est appelée forçage radiatif. Un forçage radiatif positif indique une contribution positive au réchauffement climatique. Le forçage radiatif d’origine anthropique net était nul en 1750, à + 0,6 W/m² en 1950 et à + 2,3 W/m² en 2011. En 2024, il s’élève à + 3 W/m² (Indicators of Global Climate Change, 2025).
 
 <!-- p. 13 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 GAZ À EFFET DE SERRE (GES)
 
@@ -458,7 +450,6 @@ Le principal gaz à effet de serre est la vapeur d’eau, qui fluctue entre 0,4 
 Le pouvoir de réchauffement global (PRG, voir glossaire) est le rapport entre l’énergie renvoyée vers le sol par 1 kg de gaz et celle que renverrait 1 kg de CO2 sur une période donnée. Il dépend des propriétés radiatives et des durées de vie des gaz dans l’atmosphère. Par exemple, 1 kg de méthane (CH4) réchauffera autant l’atmosphère que 28 kg de CO2 au cours du siècle qui suit leur émission, et autant que 84 kg de CO2 durant les vingt premières années. Si le CO2 est le gaz qui a le plus petit pouvoir de réchauffement global, il est celui qui a contribué le plus au réchauffement climatique depuis 1750 du fait des importantes quantités émises.
 
 <!-- p. 14 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 CONCENTRATION DE DIOXYDE DE CARBONE (CO2) ATMOSPHÉRIQUE
 
@@ -495,7 +486,6 @@ Note : moyennes annuelles de prélèvements d’air sur les surfaces marines du 
 La concentration atmosphérique moyenne du méthane en 2025 est de 1,94 ppm (1 935 ppb), soit environ 217 fois moindre que celle du CO2. Cependant, son pouvoir de réchauffement global (PRG, voir glossaire et p. 13) est beaucoup plus élevé que celui du CO2. Plus d’un quart du réchauffement global depuis la période préindustrielle lui est attribué. L’accroissement des émissions de méthane a accéléré ces dernières années, y compris pendant la pandémie de Covid-19.
 
 <!-- p. 15 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 FLUX ANNUELS NETS MOYENS DE CO2 D’ORIGINE ANTHROPIQUE DEPUIS 2014
 
@@ -537,7 +527,6 @@ Au cours de la dernière décennie (2014-2023), sur les 40 Gt CO2 générées 
 À l’échelle mondiale, les terres forestières sont un important puits de carbone. En intégrant la déforestation et, dans une moindre mesure, les incendies et la dégradation des forêts, le secteur forestier devient à l’inverse une source de carbone. En effet, ces phénomènes entraînent des émissions liées à la perte des stocks de carbone forestier via la combustion et la décomposition des matières organiques. Les émissions dues à la déforestation ont représenté 6,2 Gt CO2 par an en moyenne en 2014-2023, soit 15 % des émissions anthropiques annuelles (voir p. 63 pour ce qui concerne les puits de carbone forestiers en France).
 
 <!-- p. 16 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 #### Observations du changement climatique et de ses effets
 
@@ -572,7 +561,6 @@ L’écart par rapport à la moyenne de la période de référence préindustrie
 En 2024, l’augmentation mondiale de la température moyenne a atteint 1,6 °C par rapport à l’ère préindustrielle. Les années 2015-2024, au premier rang desquelles se trouve 2024, ont été les dix années les plus chaudes jamais enregistrées.
 
 <!-- p. 17 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 ÉVOLUTION DU NIVEAU MOYEN DES MERS DU GLOBE DEPUIS 1999
 
@@ -599,7 +587,6 @@ Source : Copernicus, 2025
 Le niveau moyen de la mer s’est élevé de 3,7 mm/an depuis 1999, menant à une élévation totale de 9,4 cm en vingt-cinq ans. Le taux d’élévation du niveau marin s’est accéléré durant les dernières décennies, pour atteindre 4,2 mm/an sur la période 2014-2024, contre 2,9 mm/an sur la période 1999-2009. Environ 60 % de l’élévation du niveau des mers depuis 1999 est due à la fonte des glaciers et des calottes polaires et 30 % à la dilatation causée par l’augmentation de la température de l’eau. Les 10 % restants sont liés à des changements dans le stockage de l’eau sur terre (humidité des sols, eaux de surfaces et souterraines).
 
 <!-- p. 18 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 ÉVOLUTION DE LA TEMPÉRATURE MOYENNE ANNUELLE EN FRANCE MÉTROPOLITAINE DEPUIS 1900
 
@@ -632,7 +619,6 @@ Note : l’évolution de la température moyenne annuelle est représentée sous
 Comme à l’échelle mondiale, l’évolution des températures moyennes annuelles en France métropolitaine montre un réchauffement net depuis 1900. Ce réchauffement a connu un rythme variable, avec une augmentation particulièrement marquée depuis les années 1980. Les années les plus chaudes depuis le début des mesures en 1900 sont toutes postérieures à 2010 : 2014 (13,8 °C), 2018 (13,9 °C), 2024 (13,9 °C), 2020 (14,1 °C), 2023 (14,4 °C) et 2022 (14,5 °C). L’année 2024 a connu une température moyenne supérieure de 2,1 °C à la moyenne observée sur la période 1961-1990. La température moyenne observée en France métropolitaine sur la période 2015-2024 correspond à un réchauffement de 2,2 °C par rapport à la période préindustrielle.
 
 <!-- p. 19 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 TEMPÉRATURES ET PRÉCIPITATIONS EN FRANCE MÉTROPOLITAINE DEPUIS 1960
 
@@ -739,7 +725,6 @@ Note : à partir de 2000, les années sont colorées en orange. Source : Mété
 Si 2024 figure parmi les cinq années les plus chaudes jamais enregistrées en France, elle est aussi l’une des dix années les plus pluvieuses. Après une année 2022 marquée comme étant la plus chaude et la plus sèche, puis une année 2023 moyennement arrosée, 2024 a été excédentaire d’environ 15 % et marquée par des épisodes de précipitations intenses.
 
 <!-- p. 20 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 VARIATION D’ÉPAISSEUR D’UNE SÉLECTION DE GLACIERS TEMPÉRÉS EN FRANCE MÉTROPOLITAINE DEPUIS 1950
 
@@ -802,7 +787,6 @@ L’évolution annuelle d’un glacier tempéré (c’est-à-dire constitué de 
 La forte perte de masse des glaciers enregistrée depuis 1982 est le résultat d’une augmentation importante de la fusion estivale de la glace, qui s’est accentuée depuis 2003. En moyenne, les cinq glaciers observés ont perdu 36 mètres équivalent eau depuis 2001.
 
 <!-- p. 21 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 NOMBRE DE FEUX ET SURFACE BRÛLÉE EN FRANCE MÉTROPOLITAINE DEPUIS 2006
 
@@ -855,7 +839,6 @@ En 2022, l’Union européenne avait enregistré un niveau record de surfaces br
 On constate depuis plusieurs années une extension des zones sensibles aux feux de forêt vers le Nord et l’Ouest de la France. La Bretagne n’est désormais plus épargnée.
 
 <!-- p. 22 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 ÉVOLUTION DE LA DATE DU DÉBUT DES VENDANGES POUR UN PANEL DE VIGNOBLES FRANÇAIS DEPUIS 1970
 
@@ -880,7 +863,6 @@ L’avancée des dates de vendanges est corrélée à l’évolution de la temp�
 En moyenne, pour les vignobles représentés ci-dessus, les vendanges ont eu lieu 23 jours plus tôt lors de la décennie écoulée que dans les années 1970.
 
 <!-- p. 23 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 #### Scénarios et projections climatiques
 
@@ -901,7 +883,6 @@ Un ensemble de cinq scénarios socioéconomiques (SSP – Shared Socioeconomic 
 - enfin, le scénario SSP5 illustre un développement fondé sur les énergies fossiles.
 
 <!-- p. 24 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 PROJECTIONS DES ÉMISSIONS DE CO2 SUIVANT LES SCÉNARIOS DU GIEC
 
@@ -972,7 +953,6 @@ SSP1-2.6 SSP1-1.9
 Source : Giec, 1er groupe de travail, 2021
 
 <!-- p. 25 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 ÉVOLUTION DES TEMPÉRATURES SUIVANT LES SCÉNARIOS DU GIEC
 
@@ -1021,7 +1001,6 @@ Source : Giec, 1er groupe de travail, 2021
 Les scénarios SSP1-1.9 et SSP1-2.6 correspondent à des modes de développement permettant de limiter l’élévation de la température mondiale bien en dessous de 2 °C par rapport à l’ère préindustrielle. Le scénario SSP2-4.5 est un scénario intermédiaire. Il correspond à une hausse des températures mondiales de 2,7 °C d’ici 2100. Les scénarios les plus pessimistes (SSP3-7.0 et SSP5-8.5) conduiraient respectivement à une hausse des températures de 3,6 °C et 4,4 °C d’ici 2100.
 
 <!-- p. 26 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 ÉVOLUTION DU NIVEAU DES MERS SUIVANT LES SCÉNARIOS DU GIEC
 
@@ -1054,7 +1033,6 @@ Les principaux facteurs d’élévation du niveau des mers (voir p. 17) sont la
 L’augmentation du niveau des mers sera probablement à l’origine de fortes migrations de populations, puisque plus d’un milliard de personnes vivent dans des basses terres côtières (inférieures à 10 mètres d’élévation).
 
 <!-- p. 27 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 BUDGETS CARBONE RESTANT PERMETTANT DE LIMITER LA HAUSSE DES TEMPÉRATURES À 1,5 °C ET 2 °C
 
@@ -1087,7 +1065,6 @@ Pour limiter à 2 °C l’augmentation moyenne des températures par rapport à
 Si les émissions de CO2 continuent de croître à ce rythme, le budget carbone restant qui permettrait avec deux chances sur trois de limiter la hausse des températures à 2 °C par rapport à l’ère préindustrielle sera épuisé en 2046. Pour tenter de limiter la hausse à 1,5 °C, il sera épuisé dès 2027.
 
 <!-- p. 28 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 #### Conséquences pour la France
 
@@ -1112,7 +1089,6 @@ Si les émissions de CO2 continuent de croître à ce rythme, le budget carbone 
 Les conséquences pour la France peuvent être simulées pour chaque niveau de réchauffement et résumées à travers quelques indicateurs synthétiques. Par exemple, en 2050, une augmentation de la température en France métropolitaine de 2,7 °C par rapport à la période 1900-1930 provoquerait une augmentation des précipitations de 4 % sur l’année, mais une baisse de 8 % sur la période estivale. Ces chiffres sont des valeurs médianes pour l’ensemble du territoire français et peuvent donc varier, à la hausse ou à la baisse, selon les régions.
 
 <!-- p. 29 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 NOMBRE DE NUITS TROPICALES PASSÉ ET FUTUR EN FRANCE MÉTROPOLITAINE
 
@@ -1131,7 +1107,6 @@ Source : Météo-France, 2024
 Dans l’hypothèse d’un réchauffement de + 4 °C en France à l’horizon 2100 par rapport à l’ère préindustrielle (conformément à la TRACC), l’ensemble du territoire serait concerné d’ici 2100 par l’augmentation sensible du nombre de nuits dites tropicales, c’est-à-dire les nuits où la température ne descend pas sous les 20 °C. Seules les zones de montagne, la Bretagne et le littoral de la Manche resteraient quasi épargnés tandis que ces nuits tropicales pourraient survenir 40 à 50 fois par an dans la moitié Nord (autant que le maximum du littoral méditerranéen aujourd’hui), et plus d’une centaine de fois par an sur les zones les plus exposées, pourtour méditerranéen notamment.
 
 <!-- p. 30 -->
-<!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
 
 CYCLE ANNUEL D’HUMIDITÉ DU SOL
 
@@ -1161,7 +1136,6 @@ En termes d’impact potentiel pour la végétation et les cultures non irrigué
 - Les émissions de GES liées aux activités humaines (hors UTCATF) représentent l’équivalent de 53 milliards de tonnes de CO2 en 2023, en hausse de 1,9 % par rapport à 2022. Le CO2 d’origine fossile représente les deux tiers de ces émissions. Les émissions mondiales ont progressé de 62 % entre 1990 et 2023, avec des évolutions contrastées selon les pays. La Chine représente 30 % des émissions, les États-Unis 11 % et l’Union européenne 6 %.
 
 <!-- p. 32 -->
-<!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
 
 #### Panorama mondial des émissions de GES
 
@@ -1192,7 +1166,6 @@ Le potentiel de réchauffement global (PRG) permet de calculer, en tonnes de CO2
 En 2023, les émissions mondiales de gaz à effet de serre (hors UTCATF) atteignent 53 Gt CO2 éq. Elles ont plus que doublé depuis 1970 et augmenté de 62 % entre 1990 et 2023. Selon les années, le secteur UTCATF contribue positivement ou négativement aux émissions de GES au niveau mondial, principalement selon l’ampleur des feux de forêt (+ 1 537 Mt CO2 éq en 2023, - 130 en 2022).
 
 <!-- p. 33 -->
-<!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
 
 ÉMISSIONS DE GES PAR COMBUSTIBLE DANS LE MONDE
 
@@ -1231,7 +1204,6 @@ Depuis 1971, les émissions mondiales de GES liées à la combustion d’énergi
 [^1]: 1 Seules les émissions de méthane et de protoxyde d’azote sont comptabilisées pour les biocarburants.
 
 <!-- p. 34 -->
-<!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
 
 BOUQUET ÉNERGÉTIQUE PRIMAIRE DANS LE MONDE
 
@@ -1270,7 +1242,6 @@ Les émissions liées à l’énergie dépendent du niveau de consommation de ce
 Le pétrole demeure la première source d’énergie dans le monde, même si sa part a baissé de 16 points entre 1973 et 2023, au bénéfice principalement du gaz naturel (+ 7 points) et de l’énergie nucléaire (+ 4 points). Le charbon représente toutefois la première source d’émission. En effet, il affiche un facteur d’émission nettement supérieur à ceux du gaz naturel et du pétrole (voir p. 90). La consommation de charbon, qui avait fortement augmenté dans les années 2000, tend à stagner, voire à diminuer ces dernières années. Bien que globalement stable depuis 1971, la part des énergies renouvelables croît légèrement depuis dix ans, pour atteindre 14 % du bouquet en 2023.
 
 <!-- p. 35 -->
-<!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
 
 RÉPARTITION SECTORIELLE DES ÉMISSIONS DE GES DUES À LA COMBUSTION DʼÉNERGIE EN 2023
 
@@ -1337,7 +1308,6 @@ d’électricité et de chaleur*
 En 2023, la production d’électricité reste le premier secteur émetteur de GES dans le monde, avec 40 % du total des émissions dues à la combustion d’énergie. Elle est suivie par les transports (22 %) et l’industrie (16 %, y compris la construction). En Chine, l’industrie et le secteur de l’énergie (électricité et hors électricité) représentent à eux deux 80 % des émissions de GES dues à la combustion d’énergie, contre 60 % en moyenne mondiale. Les transports ont une place plus importante aux États-Unis (35 %) et dans l’Union européenne (33 %), tout comme les secteurs résidentiel et tertiaire. À l’échelle mondiale, les émissions fugitives (voir glossaire) représentent 9 % des émissions liées à la combustion d’énergie.
 
 <!-- p. 36 -->
-<!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
 
 #### Répartition géographique et évolution des émissions de GES
 
@@ -1378,7 +1348,6 @@ RÉPARTITION GÉOGRAPHIQUE DES ÉMISSIONS DE GES DANS LE MONDE (HORS UTCATF)
 Selon les chiffres de la base EDGAR (voir glossaire), les émissions mondiales de GES augmentent en 2023 (+ 1,9 %, après + 0,8 % en 2022) du fait de la croissance des émissions sur tous les continents, à l’exception de l’Union européenne et de l’Amérique du Nord. Le transport international aérien poursuit sa reprise (+ 19,5 %) mais reste sous le niveau de 2019, tandis que le maritime augmente de 1,1 %. En 2024, les émissions mondiales de GES augmentent de 1,3 % (EDGAR, 2025).
 
 <!-- p. 37 -->
-<!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
 
 ÉVOLUTION DES ÉMISSIONS DE GES DANS LE MONDE ENTRE 1970 ET 2023
 
@@ -1417,7 +1386,6 @@ Sur la même période, les émissions des États-Unis ont amorcé une décrue (-
 [^2]: 2 Ces évolutions sont calculées à partir des estimations de la base EDGAR et sont différentes des chiffres des inventaires CCNUCC : - 36 % pour l’Union européenne et - 31 % pour la France (voir p. 44 et suivantes).
 
 <!-- p. 38 -->
-<!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
 
 ÉMISSIONS CUMULÉES DE CO2 DEPUIS 1750 PAR GRANDE RÉGION DU MONDE
 
@@ -1448,7 +1416,6 @@ Note : émissions issues de la combustion du carbone fossile (hors UTCATF et tra
 Depuis le début de l’ère industrielle, l’Europe et la Russie ont contribué pour un peu moins d’un tiers et les États-Unis pour plus d’un quart aux émissions cumulées de CO2. Celles de l’Asie atteignent désormais le tiers des émissions mondiales cumulées depuis 1750, et celles de la Chine 15 %.
 
 <!-- p. 39 -->
-<!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
 
 ÉMISSIONS DE GES PAR HABITANT DANS LE MONDE (HORS UTCATF)
 
@@ -1492,7 +1459,6 @@ En 2023, les émissions de GES dans le monde sont de 6,6 t CO2 éq par habitan
 Les émissions par habitant présentent d’importantes disparités géographiques, avec des niveaux bas en Amérique centrale et du Sud (5,3  t  CO2  éq/hab), en Inde (2,9) ou en Afrique subsaharienne (1,9). Les émissions moyennes dans l’Union européenne (7,2 t CO2 éq/hab) se situent à un niveau plus élevé, quoiqu’inférieur à ceux des États-Unis (17,7), du Canada (18,7), de la Russie (18,6) et de la Chine (11,3) notamment. Les émissions françaises (5,8) sont légèrement inférieures à la moyenne mondiale.
 
 <!-- p. 40 -->
-<!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
 
 ÉVOLUTION DES ÉMISSIONS DE GES PAR HABITANT DANS LE MONDE ENTRE 1990 ET 2023
 
@@ -1521,7 +1487,6 @@ En 2023, les émissions par habitant dans le monde sont de 6,3 % supérieures �
 Dans le détail, les émissions par habitant en Asie ont crû de 105,5 % entre 1990 et 2023 (+ 228 % en Chine, + 80 % en Inde mais - 22 % au Japon). Sur la même période, les émissions par habitant ont diminué de 58 % au Royaume-Uni, de 38 % dans l’Union européenne (dont - 37 % en France et - 48 % en Allemagne), et de 29 % aux États-Unis. En Afrique subsaharienne, la forte croissance démographique se traduit par une baisse du niveau des émissions par habitant de 24 % par rapport à celui de 1990, le maintenant à un niveau faible (1,9 t CO2 éq/hab en 2023).
 
 <!-- p. 41 -->
-<!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
 
 ÉMISSIONS DE GES RAPPORTÉES AU PIB DANS LE MONDE (HORS UTCATF)
 
@@ -1563,7 +1528,6 @@ Dans le détail, les émissions par habitant en Asie ont crû de 105,5 % entre 
 Bien que moins dispersés que les niveaux d’émissions par habitant, les ratios des émissions au PIB varient fortement entre pays, autour d’une moyenne mondiale de 316 t CO2 éq/million $. Des valeurs parmi les plus élevées sont atteintes en Chine (491 t CO2 éq/million $) ou en Russie (458). À l’inverse, les niveaux sont bien inférieurs au Japon (182), aux États-Unis (239) ou encore dans l’Union européenne (134), en particulier en France (108).
 
 <!-- p. 42 -->
-<!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
 
 ÉVOLUTION DES ÉMISSIONS DE GES RAPPORTÉES AU PIB DANS LE MONDE ENTRE 1990 ET 2023
 
@@ -1604,7 +1568,6 @@ Depuis 1990, la quantité de GES émise par unité de PIB a diminué de plus d�
 - En 2023, 3,1 Gt CO2 éq de GES ont été émises sur le territoire de l’Union européenne (hors UTCATF), en diminution de 36 % par rapport à 1990. Pour la première fois, les transports remplacent l’industrie de l’énergie à la place du premier secteur émetteur. Depuis les années 1990, les émissions baissent dans tous les secteurs sauf dans les transports. Du fait du poids de certains pays et d’évolutions économiques contrastées, la contribution à cette baisse est inégalement répartie selon les pays membres.
 
 <!-- p. 44 -->
-<!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
 
 #### Panorama européen des émissions de GES
 
@@ -1643,7 +1606,6 @@ Depuis 1990, la quantité de GES émise par unité de PIB a diminué de plus d�
 En 2023, les émissions de GES de l’Union européenne, hors UTCATF, s’élèvent à 3,1 Gt CO2 éq. Le CO2 représente 80 % de ces émissions, tandis que 12 % d’entre elles sont dues au méthane (CH4). Après un rebond à la suite de la crise sanitaire en 2021 (+ 5 %), elles baissent fortement (- 3 % en 2022, - 8 % en 2023). Sur le plus long terme, elles sont en baisse de 36 % par rapport à 1990.
 
 <!-- p. 45 -->
-<!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
 
 ÉMISSIONS DE GES (HORS UTCATF) DES PAYS MEMBRES DE LʼUE EN 2023 ET ÉVOLUTION DEPUIS 1990
 
@@ -1726,7 +1688,6 @@ Les émissions de GES (hors UTCATF) de l’Union européenne à 27 ont diminué 
 Parmi les autres pays membres, le niveau de la baisse est très variable, certains pays ayant divisé par deux ou plus leurs émissions, notamment les pays baltes (Lettonie, Estonie, Lituanie), alors que certains ont vu leurs émissions stagner ou augmenter sur la même période, comme l’Irlande ou Chypre.
 
 <!-- p. 46 -->
-<!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
 
 RÉPARTITION PAR SOURCE DES ÉMISSIONS DE GES DANS LʼUE À 27 ENTRE 1990 ET 2023
 
@@ -1791,7 +1752,6 @@ Entre 2022 et 2023, les émissions totales hors UTCATF ont diminué de 8 %. Les
 Sur le plus long terme, les émissions ont baissé depuis 1990 dans l’ensemble de ces secteurs, à l’exception notable des transports (+ 18 %, voir p. 48).
 
 <!-- p. 47 -->
-<!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
 
 #### Focus sectoriels : électricité, transports et UTCATF
 
@@ -1838,7 +1798,6 @@ Note : la cogénération et lʼautoproduction sont incluses. Source : SDES, dʼ
 Depuis 1990, les émissions de CO2 pour la production d’1 kWh d’électricité ont baissé de 59 % dans l’Union européenne, pour s’établir à 224 g CO2/kWh en 2023. Même si cette tendance se retrouve dans presque tous les pays de l’UE, les niveaux d’émissions sont très variables entre eux. Les émissions sont élevées dans les pays où la filière charbon est encore importante, comme l’Allemagne (366 g CO2/kWh) ou, encore plus, la Pologne (636 g CO2/kWh). À l’inverse, elles sont plus faibles dans les pays ayant développé les énergies nucléaire et/ou renouvelables, comme la France (principalement du nucléaire, 49 g CO2/kWh) ou la Suède (principalement des énergies renouvelables, 27 g CO2/kWh).
 
 <!-- p. 48 -->
-<!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
 
 ÉMISSIONS DE GES DES TRANSPORTS DANS LʼUE À 27
 
@@ -1891,7 +1850,6 @@ Note : les émissions des transports internationaux (y compris entre deux pays d
 En intégrant le transport international, l’augmentation des émissions de GES liées aux transports entre 1990 et 2023 atteint 25 %, les émissions du trafic aérien et maritime international ayant augmenté plus rapidement que celles liées au transport domestique : + 125 % pour l’aérien et + 21 % pour le maritime.
 
 <!-- p. 49 -->
-<!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
 
 ÉMISSIONS DE GES DUES À LʼUTCATF DANS LʼUE À 27
 
@@ -1948,7 +1906,6 @@ Le total des émissions liées à l’utilisation des terres, au changement d’
 - En 2024, 369 Mt CO2 éq de gaz à effet de serre ont été émises sur le territoire français (hors UTCATF), en diminution de 32 % par rapport à 1990. Les baisses d’émissions les plus importantes sont observées dans les secteurs de l’énergie et de l’industrie manufacturière et, dans une moindre mesure, dans le résidentiel et le tertiaire. Le secteur des transports est le seul à n’avoir pas connu de réduction de ses émissions entre 1990 et 2024, même si la pandémie de Covid-19 a occasionné une baisse marquée mais conjoncturelle de ses émissions en 2020 et 2021. L’UTCATF (voir glossaire) affiche des émissions négatives, ce qui correspond à une séquestration nette de CO2 par la biomasse et les sols.
 
 <!-- p. 52 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 #### Panorama français des gaz à effet de serre
 
@@ -1995,7 +1952,6 @@ Le total des émissions liées à l’utilisation des terres, au changement d’
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 En 2024, les émissions de GES sur le territoire français, hors UTCATF, représentent 369,2  Mt  CO2  éq, dont 74  % sont du CO2 et 16  % du méthane (CH4). Elles sont en baisse de 1,8 % par rapport à 2023 et de 32 % par rapport à 1990.
 
@@ -2030,7 +1986,6 @@ Traitement centralisé des déchets
 Note : les données 2024 sont une estimation préliminaire. Source : Format Secten – Citepa, 2025
 
 <!-- p. 54 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 ÉVOLUTION DES ÉMISSIONS DE GES EN FRANCE PAR SECTEUR ENTRE 1990 ET 2024
 
@@ -2063,7 +2018,6 @@ En 2024, les émissions totales, hors UTCATF, ont diminué de 1,8 %. La baisse 
 Sur le plus long terme, la baisse des émissions est de 32 % par rapport à 1990. Elle est la plus marquée dans l’industrie de l’énergie (- 58 % par rapport à 1990), dans l’industrie manufacturière et la construction (- 55 %) et le résidentiel et le tertiaire (- 39 %). L’agriculture et le traitement centralisé des déchets voient également leurs émissions baisser (respectivement - 18 % et - 6 %). À l’inverse, les émissions liées à l’utilisation des transports stagnent sur la même période (+ 0,2 %).
 
 <!-- p. 55 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 #### Émissions de GES de lʼindustrie de lʼénergie
 
@@ -2104,7 +2058,6 @@ En 2024, la production d’électricité, qui représente 32 % des émissions d
 Entre 1990 et 2024, les émissions liées à la production d’électricité ont baissé de 75 %, celles du raffinage de 54 %, celles de l’extraction, de la transformation et de la distribution des combustibles de 75 % et celles du chauffage urbain de 12 %. À l’inverse, les émissions liées à la valorisation énergétique des déchets ont été multipliées par 2,6 sur la même période.
 
 <!-- p. 56 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 #### Émissions de GES des transports
 
@@ -2141,7 +2094,6 @@ En 2024, les émissions des transports (hors transport international) continuent
 Le transport international (maritime et aérien), particulièrement affecté par la crise sanitaire, continue sa croissance. Ses émissions augmentent de 7 % en 2024 mais restent encore inférieures de 13 % à celles de 2019. Entre 1990 et 2024, les émissions du transport routier ont augmenté de 1 % (+ 2 % pour les poids lourds et pour les utilitaires, - 2 % pour les véhicules particuliers), celles du transport aérien français de 15 %. Celles du transport fluvial et maritime français diminuent de 21 %.
 
 <!-- p. 57 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 INTENSITÉ DʼÉMISSIONS DE GES DES TRANSPORTS EN FRANCE MÉTROPOLITAINE Indice base 100 en 1990
 
@@ -2176,7 +2128,6 @@ L’intensité d’émissions des transports correspond à la quantité de GES �
 Depuis les années 1990, l’intensité d’émissions de GES du transport intérieur de marchandises métropolitain décroît tendanciellement (- 28 % entre 1990 et 2023), avec un rebond notable après la crise économique de 2008 et, dans une moindre mesure, après la crise sanitaire de 2020. De la même manière, l’intensité d’émissions du transport de voyageurs sur le territoire métropolitain diminue progressivement (- 25 % entre 1990 et 2023), principalement grâce à l’amélioration de l’efficacité énergétique des véhicules. Elle rebondit également après la crise sanitaire, notamment du fait du report modal des transports collectifs vers les véhicules particuliers.
 
 <!-- p. 58 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 #### Émissions de GES de lʼindustrie
 
@@ -2215,7 +2166,6 @@ La baisse concerne principalement le secteur des minéraux non métalliques et d
 Sur la période 1990-2024, les émissions du secteur diminuent fortement (- 55 %), passant de 140 à 62 Mt CO2 éq. Cette forte baisse concerne la majorité des sous-secteurs, à l’exception de la construction (+ 6 %).
 
 <!-- p. 59 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 INTENSITÉ DʼÉMISSIONS DE GES DANS LʼINDUSTRIE MANUFACTURIÈRE ET LA CONSTRUCTION EN FRANCE
 
@@ -2250,7 +2200,6 @@ Si la crise économique de 2008-2009 et celle de 2020 ont joué un rôle, notamm
 Entre 1990 et 2024, l’intensité d’émissions de GES de l’industrie manufacturière et de la construction a ainsi diminué de 64 %.
 
 <!-- p. 60 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 #### Émissions de GES du résidentiel et du tertiaire
 
@@ -2299,7 +2248,6 @@ Les émissions du résidentiel et du tertiaire dépendent fortement des conditio
 Le résidentiel représente environ deux tiers des émissions du secteur et le tertiaire un tiers. Le chauffage, la production d’eau chaude sanitaire et la cuisson représentent 83 % des émissions en 2024.
 
 <!-- p. 61 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 INTENSITÉ DʼÉMISSIONS DE GES DU RÉSIDENTIEL ET DU TERTIAIRE EN FRANCE
 
@@ -2338,7 +2286,6 @@ Entre 1990 et 2024, la valeur ajoutée du tertiaire a augmenté de 80 % alors q
 Cette baisse de l’intensité d’émissions s’explique majoritairement par une meilleure performance énergétique des bâtiments et par le passage à des énergies moins carbonées, principalement pour le chauffage (charbon et fioul vers gaz, électricité et pompes à chaleur).
 
 <!-- p. 62 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 #### Émissions de GES liées à lʼagriculture
 
@@ -2379,7 +2326,6 @@ L’agriculture se distingue des autres secteurs par la faible part d’émissio
 Entre 1990 et 2024, les émissions du secteur ont diminué de 18 %. L’élevage, qui représente 60 % du total en 2024, a vu ses émissions baisser de 21 %. Les cultures, qui représentent 27 % des émissions, voient leurs émissions baisser de 18 %. Les émissions dues à l’utilisation d’engins, de moteurs et de chaudières (13 % du total) n’ont diminué que de 4 % sur la même période.
 
 <!-- p. 63 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 #### Émissions de GES dues à lʼUTCATF
 
@@ -2416,7 +2362,6 @@ Note : le Citepa ne réalise pas d’estimations provisoires pour l’UTCATF ; l
 Comme dans l’ensemble de l’UE (voir p. 49), le total des émissions liées à l’utilisation des terres, au changement d’affectation des terres et à la foresterie (UTCATF) est négatif en France, principalement grâce à la croissance des forêts. De - 22,4 Mt CO2 éq en 1990, il descend jusqu’à - 56,4 en 2004. À partir de 2013, la tendance est à la hausse, principalement à cause de la baisse de l’absorption de CO2 par les forêts, pour atteindre - 37,4 Mt CO2 éq en 2023. La baisse du puits de carbone s’explique par plusieurs phénomènes touchant les forêts françaises : hausse de la mortalité (notamment du fait des sécheresses), ralentissement des peuplements et hausse des prélèvements.
 
 <!-- p. 64 -->
-<!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
 
 #### Émissions de GES dues au traitement centralisé des déchets
 
@@ -2455,7 +2400,6 @@ La gestion des déchets émet principalement du méthane lors de la décompositi
 Avertissement : par rapport à la publication de l’année précédente, le niveau de l’empreinte carbone est revu à la baisse, sans que cela affecte significativement les évolutions interannuelles. Cette révision provient de la mise à jour des données économiques mondiales (tableaux internationaux entrées-sorties) produites par l’organisme statistique européen Eurostat.
 
 <!-- p. 66 -->
-<!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
 
 #### Empreinte carbone et émissions territoriales
 
@@ -2466,7 +2410,6 @@ Deux méthodes complémentaires permettent d’apprécier les pressions d’un p
 - L’empreinte carbone est une estimation des émissions de GES induites par la demande finale intérieure du pays (consommation finale et investissements). L’empreinte est constituée des émissions directes des ménages (logements et véhicules), des émissions de la production nationale (hors exportations) et des émissions des activités économiques étrangères dont la production est destinée aux importations du pays.
 
 <!-- p. 67 -->
-<!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
 
 COMPARAISON DE L’EMPREINTE CARBONE DE LA FRANCE ET DE L’INVENTAIRE NATIONAL EN 2024
 
@@ -2506,7 +2449,6 @@ Note : l’empreinte et l’inventaire (voir glossaire) portent sur l’ensemble
 Le niveau de l’empreinte carbone de la France est sensiblement supérieur à celui des émissions sur le territoire national : 563 Mt CO2 éq contre 369 Mt CO2 éq, soit 52 % d’émissions en plus en 2024. Les émissions associées aux exportations représentent 27 % des émissions sur le territoire national tandis que celles associées aux importations constituent 50 % de l’empreinte carbone en 2024.
 
 <!-- p. 68 -->
-<!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
 
 COMPARAISON INTERNATIONALE DES ÉMISSIONS DE CO2 SELON LES APPROCHES
 
@@ -2571,7 +2513,6 @@ En 2022, pour les pays de l’OCDE, les émissions estimées selon la méthode d
 Entre 1990 et 2022, les émissions de CO2 des pays de l’OCDE sont restées globalement stables. Elles ont diminué de 3 % selon l’approche inventaire alors qu’elles ont augmenté de 4 % selon l’approche empreinte. Sur cette période, les émissions ont été multipliées par environ 2,5, quelle que soit l’approche, pour les pays hors OCDE. Les habitants de ces pays ont cependant en 2022 une empreinte trois fois plus faible que celle des habitants des pays de l’OCDE.
 
 <!-- p. 69 -->
-<!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
 
 COMPARAISON INTERNATIONALE D’EMPREINTE CARBONE EN 2022
 
@@ -2630,7 +2571,6 @@ L’empreinte carbone moyenne est de 6,4 t de CO2 éq par personne à l’éch
 Ainsi, en moyenne, le mode de vie d’un Américain a un impact sur le climat près de 8 fois plus important que celui d’un Indien. L’empreinte carbone moyenne d’un Français dépasse de 42 % la moyenne mondiale, mais reste légèrement inférieure à la moyenne de l’UE à 27 (10,7 t de CO2 éq par personne) ainsi qu’à celle d’un Chinois.
 
 <!-- p. 70 -->
-<!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
 
 ÉVOLUTION DE L’EMPREINTE CARBONE DE LA FRANCE
 
@@ -2694,7 +2634,6 @@ Depuis 1990, l’empreinte carbone a diminué de 20 % alors que la demande fina
 Rapportée au nombre d’habitants, l’empreinte carbone est estimée à 8,2 tonnes de CO2 éq par personne en 2024, soit une baisse de 32 % par rapport à 1990.
 
 <!-- p. 71 -->
-<!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
 
 L’EMPREINTE CARBONE DE LA DEMANDE FINALE DE LA FRANCE PAR POSTE DE CONSOMMATION EN 2023
 
@@ -2736,7 +2675,6 @@ Se déplacer, se nourrir et se loger agrègent 68 % des émissions de GES de l�
 - La COP21 a abouti en décembre 2015 à l’adoption de l’Accord de Paris, qui fixe des objectifs de long terme pour l’atténuation et l’adaptation et implique la définition de politiques nationales par les pays développés et en développement. L’Union européenne s’est fixé un objectif de réduction de ses émissions nettes (émissions moins absorption) d’au moins 55 % entre 1990 et 2030 et s’est engagée à atteindre la neutralité climatique au plus tard en 2050. La France s’est dotée d’une stratégie nationale bas-carbone et de budgets carbone afin de mettre en oeuvre la transition vers une économie sobre en GES. Elle se prépare également à un réchauffement de 4° C d’ici 2100 par rapport aux niveaux préindustriels à travers un plan national d’adaptation au changement climatique.
 
 <!-- p. 74 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 #### La tarification du carbone dans le monde
 
@@ -2771,7 +2709,6 @@ Deux instruments donnent un prix explicite au carbone : la taxe carbone fixe un
 Les instruments de tarification du carbone ont généré 102 milliards de dollars de revenus en 2024, contre 8 milliards en 2010, soit une multiplication par un peu plus de 12 en 14 ans. En 2024, 68 % des revenus du carbone sont générés par des marchés de quotas, soit 69 milliards de dollars, et 32 % par des taxes.
 
 <!-- p. 75 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 ÉVOLUTION DE LA PART DES ÉMISSIONS MONDIALES DE GES COUVERTES PAR UN INSTRUMENT DE TARIFICATION CARBONE
 
@@ -2816,7 +2753,6 @@ Note : les données de couverture proviennent des gouvernements ou d’estimatio
 Le système d’échange européen couvre 40 % des émissions de GES de l’Union européenne. En France, la taxe carbone (44,6 €/t CO2 éq) couvre 41 % des émissions, principalement dans les transports, le résidentiel, le tertiaire et l’industrie hors ETS. Un certain nombre de secteurs et d’usages sont exemptés ou bénéficient de taux réduits.
 
 <!-- p. 76 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 #### Engagements de lʼUnion européenne
 
@@ -2833,7 +2769,6 @@ MARCHÉ CARBONE EUROPÉEN, PARTAGE DE L’EFFORT ET RÉVISION DU CADRE 2030 Les 
 Avec l’adoption du nouvel objectif européen de réduction des émissions de 55 % net en 2030 par rapport à 1990, de nouveaux objectifs ont été adoptés pour ces deux instruments dans le cadre du paquet législatif « Fit for 55 » : les réductions visées sont respectivement de 62 % pour les secteurs couverts par l’EU ETS (au lieu de 43 % précédemment) et de 40 % pour les autres secteurs couverts par le « partage de l’effort » (au lieu de 30 % précédemment).
 
 <!-- p. 77 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 PART DES ÉNERGIES RENOUVELABLES DANS LA CONSOMMATION ÉNERGÉTIQUE FINALE BRUTE DES ÉTATS MEMBRES
 
@@ -2950,7 +2885,6 @@ Note : « Autre » inclut notamment la production de verre, de chaux, de papie
 [^1]: 1 000
 
 <!-- p. 78 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 ÉVOLUTION DES ÉMISSIONS DE GES DANS L’UE À 27 ET OBJECTIFS 2020 ET 2030
 
@@ -3019,7 +2953,6 @@ Note : la flèche bleue correspond à l’évolution de la consommation énergé
 [^10]: 10 000
 
 <!-- p. 79 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 #### Politiques françaises de lutte contre le changement climatique
 
@@ -3034,7 +2967,6 @@ En parallèle de la SNBC, une programmation pluriannuelle de l’énergie (PPE),
 [^3]: 3 https://commission.europa.eu/publications/france-final-updated-necp-2021-2030-submitted-2024_en 4 Réduire d’au moins 40 % les émissions brutes de gaz à effet de serre de la France en 2030 par rapport à 1990 et atteindre la neutralité carbone en 2050 (voir décret n° 2020-457 du 21 avril 2020).
 
 <!-- p. 80 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 <!-- tableau id=p080-t084 pages=80 -->
 - **Titre** : BUDGETS CARBONE NATIONAUX En Mt CO2 éq
@@ -3065,7 +2997,6 @@ En parallèle de la SNBC, une programmation pluriannuelle de l’énergie (PPE),
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 La comparaison des émissions de la France au budget carbone de la période considérée constitue un indicateur clé du suivi de la mise en œuvre de la SNBC. Ces budgets carbone sont établis soit pour le total brut des émissions nationales (hors UTCATF), soit pour le total net des émissions nationales (UTACTF inclus), ou répartis par secteur économique ou encore par substance gazeuse. L’année 2023 a marqué la fin du deuxième budget carbone de la France. Les émissions constatées pour la période 2019-2023 peuvent ainsi être comparées au budget sur la même période arrêtée par décret au moment de l’adoption de la SNBC 2 puis ajusté pour tenir compte des évolutions méthodologiques des inventaires d’émissions intervenues depuis l’adoption du budget carbone en valeur absolue.
 
@@ -3074,7 +3005,6 @@ Le budget carbone total de la SNBC 2 pour la période 2019-2023 en brut, soit h
 Le secteur UTCATF constitue un puits net de carbone car il absorbe davantage de CO2 qu’il n’en émet. Entre 2019 et 2023, ces absorptions sont estimées à 36 Mt CO2 éq/an en moyenne. Compte tenu de la baisse des capacités de stockage du puits forestier, notamment en raison des sécheresses et des infections sanitaires, l’objectif d’absorption fixé à 45 Mt CO2 éq/an en moyenne par le budget carbone n’a pas été atteint. Les émissions excédentaires cumulées représentent 43 Mt CO2 éq. Compte tenu des réductions importantes constatées sur les autres secteurs, le budget carbone total de la SNBC 2 pour la période 2019-2023 en net, soit UTCATF inclus, a été respecté avec une marge de 48 Mt CO2 éq cumulées.
 
 <!-- p. 82 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 ÉVOLUTION DES INVESTISSEMENTS CLIMAT EN FRANCE
 
@@ -3105,7 +3035,6 @@ Source : I4CE, Panorama des financements climat, édition 2025
 102 milliards d’euros d’investissements en faveur du climat ont été recensés en 2024 selon le Panorama des financements climat d’I4CE. Après plusieurs années d’augmentation (+ 35 % entre 2020 et 2023), ils diminuent de 5,2 % en 2024. Cette baisse concerne la décarbonation de l’industrie (‑ 31 %), les bâtiments (‑ 13 % pour les bâtiments neufs et ‑  12 % pour la rénovation), les énergies renouvelables (‑ 8 %) et les véhicules bas-carbone (‑ 2,6 %). Depuis 2011, les investissements climat ont augmenté de 65 %, en particulier dans la rénovation énergétique des bâtiments (+ 50 %), les infrastructures et matériel de report modal (+ 81 %) et les véhicules bas-carbone (multipliés par 49).
 
 <!-- p. 83 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 INVESTISSEMENTS CLIMAT EN FRANCE PAR SECTEUR EN 2024
 
@@ -3142,7 +3071,6 @@ Le Panorama des financements climat couvre trois secteurs : le bâtiment, les t
 ###### Le lecteur intéressé par le thème trouvera davantage d’informations sur le site d’I4CE www.i4ce.org.
 
 <!-- p. 84 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 #### Politiques d’adaptation au changement climatique
 
@@ -3155,7 +3083,6 @@ LE PLAN NATIONAL D’ADAPTATION AU CHANGEMENT CLIMATIQUE La France s’est doté
 Le 3e plan national d’adaptation au changement climatique (PNACC 3), publié le 10 mars 2025, inclut différentes actions pour mieux cartographier les risques liés au changement climatique, améliorer la gestion de l’eau, anticiper l’accroissement progressif de l’exposition aux risques naturels et aux fortes chaleurs, ou encore intégrer les enjeux de l’adaptation dans l’ensemble des actions de l’État et des territoires.
 
 <!-- p. 85 -->
-<!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
 
 LA TRAJECTOIRE DE RÉCHAUFFEMENT DE RÉFÉRENCE POUR L’ADAPTATION AU CHANGEMENT CLIMATIQUE
 
@@ -3170,7 +3097,6 @@ Les données relatives au climat futur selon la TRACC sont progressivement amél
 - Les différents formats dʼinventaire de GES — Quelques facteurs dʼémissions — Glossaire — Sites utiles
 
 <!-- p. 88 -->
-<!-- entete-page: annexes -->
 
 #### Les différents formats dʼinventaire de GES
 
@@ -3239,7 +3165,6 @@ Inventaire 2023 de GES au format Secten Inventaire 2023 de GES au format CCNUCC
 Champ : périmètre Kyoto (métropole et outre-mer appartenant à lʼUE). Sources : Citepa, 2025 – inventaire au format Secten et tables CRF-FRK (CCNUCC)
 
 <!-- p. 89 -->
-<!-- entete-page: annexes -->
 
 Bien qu’équivalents en masse totale, les inventaires aux formats CCNUCC et Secten présentent une répartition sectorielle des émissions légèrement différente.
 
@@ -3248,7 +3173,6 @@ L’inventaire au format CCNUCC rapporte les émissions strictement à l’activ
 L’inventaire au format Secten privilégie la cohérence sectorielle (exemple : les émissions de la climatisation des véhicules sont affectées aux « transports » ; les émissions des engins agricoles sont rattachées au secteur « agriculture »).
 
 <!-- p. 90 -->
-<!-- entete-page: annexes -->
 
 #### Quelques facteurs dʼémissions
 
@@ -3284,7 +3208,6 @@ Le bilan GES est construit sur une analyse du cycle de vie (ACV) qui intègre le
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: annexes -->
 
 #### Glossaire
 
@@ -3303,7 +3226,6 @@ EDGAR : base de données mondiale sur les émissions anthropiques de gaz à effe
 Énergies renouvelables (EnR) : il s’agit des énergies dérivées de processus naturels en perpétuel renouvellement. Les énergies renouvelables purement électriques comprennent l’hydraulique, l’éolien, l’énergie marémotrice, le solaire photovoltaïque. Les énergies renouvelables thermiques comprennent le bois de chauffage, les résidus de bois et de récoltes incinérés, les déchets urbains et industriels d’origine biologique incinérés, le biogaz, les biocarburants, le solaire thermique, la géothermie valorisée sous forme de chaleur ou d’électricité et les pompes à chaleur.
 
 <!-- p. 92 -->
-<!-- entete-page: annexes -->
 
 ESR : Effort Sharing Regulation. Adopté en 2018, le règlement sur la répartition de l’effort (RRE) fixe des objectifs nationaux en matière de réduction des émissions dues à des secteurs qui ne relèvent pas du système d’échange de quotas d’émission de l’Union européenne : transport routier, chauffage des bâtiments, agriculture, petites installations industrielles et gestion des déchets.
 
@@ -3318,7 +3240,6 @@ Inventaire : l’inventaire des gaz à effet de serre d’un territoire donné e
 OCDE : Organisation de coopération et de développement économiques, créée en 1948 et qui rassemble 38 pays membres. Plusieurs organisations intergouvernementales lui sont rattachées, notamment l’Agence internationale de l’énergie, le Forum international des transports et l’Agence pour l’énergie nucléaire.
 
 <!-- p. 93 -->
-<!-- entete-page: annexes -->
 
 PIB : produit intérieur brut. Mesure de la richesse créée par un pays sur une période. Sa mesure en parité de pouvoir d’achat (PPA) permet de réaliser des comparaisons entre les pays.
 
@@ -3337,7 +3258,6 @@ Réserves fossiles : quantités de pétrole, gaz et charbon récupérables dans 
 Scénario Baseline 2007 : ce scénario, préparé pour la Commission européenne par le laboratoire E3M de l’Institute of Communication and Computer Systems at the National Technical University d’Athènes, présente des projections pour le système énergétique de l’UE à horizon 2030. Il prend en compte les politiques implémentées dans les États membres jusqu’à fin 2006.
 
 <!-- p. 94 -->
-<!-- entete-page: annexes -->
 
 Soutes internationales : émissions liées aux transports internationaux par voies aérienne et maritime.
 
@@ -3348,7 +3268,6 @@ TRACC : trajectoire de réchauffement de référence pour l’adaptation au chan
 UTCATF : utilisation des terres, changement d’affectation des terres et foresterie (LULUCF en anglais pour Land Use, Land Use Change and Forestry).
 
 <!-- p. 95 -->
-<!-- entete-page: annexes -->
 
 #### Sites utiles
 
@@ -3377,7 +3296,6 @@ Giec Groupe dʼexperts intergouvernemental sur lʼévolution du climat www.ipcc
 HCC Haut conseil pour le climat www.hautconseilclimat.fr
 
 <!-- p. 96 -->
-<!-- entete-page: annexes -->
 
 I4CE Institute for Climate Economics www.i4ce.org
 

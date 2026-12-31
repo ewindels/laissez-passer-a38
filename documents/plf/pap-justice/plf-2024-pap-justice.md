@@ -197,7 +197,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Justice
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Justice Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -228,7 +227,6 @@ Au titre du quinquennal 2023-2027, 10 000 emplois seront créés au ministère 
 - 92 emplois seront créés pour la protection judiciaire de la jeunesse, notamment pour la poursuite de la mise en œuvre du plan d’actions Insertion et des orientations relatives aux États généraux du placement, et pour renforcer la protection judiciaire de la jeunesse en outre-mer ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Justice Mission 11 -->
 
 - 112 emplois seront créés au secrétariat général pour accompagner les directions par la mise en œuvre des politiques transversales qu’il conduit en matière d’appui à la gouvernance et au pilotage, de développement du numérique, de sécurité des systèmes d’information, et dans les fonctions ressources humaines et immobilières ministérielles.
 
@@ -255,7 +253,6 @@ Les autres priorités du ministère se traduisent par une progression des crédi
 - Protection judiciaire de la jeunesse : +8 M€ pour améliorer les conditions de prise en charge des mineurs qui lui sont confiés et poursuivre la mise en œuvre de la réforme de la justice pénale des mineurs (456 M€, soit +2 %) ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Justice Mission Présentation stratégique de la mission PLF 2024 -->
 
 <!-- tableau id=p012-t151 pages=12 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -287,7 +284,6 @@ Dans la continuité des États généraux de la justice, le plan d’action pré
 Pour répondre aux attentes des juridictions et des justiciables, la répartition des effectifs supplémentaires sera réalisée en adéquation avec le besoin des juridictions et en favorisant, sur l’ensemble du territoire, la réduction des stocks d’affaires et des délais de jugement, dont le suivi constitue l’une des huit politiques prioritaires du Gouvernement. Elle s’accompagnera d’un mouvement de déconcentration en matière de gestion, visant à donner davantage de marge d’action, à une maille locale, dans les domaines des ressources humaines, du budget, de l’immobilier ou de l’informatique.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Justice Mission 13 -->
 
 En matière d’immobilier judiciaire, les crédits d’investissement continuent de progresser fortement en 2024. Les moyens de fonctionnement augmentent également afin d’accompagner les créations d’emploi et pour tenir compte de l’inflation.
 
@@ -310,7 +306,6 @@ Le système d’information de l’aide juridictionnelle (SIAJ), dont le déplo
 Enfin, depuis plusieurs années, la protection judiciaire de la jeunesse construit un nouveau système d’information, PARCOURS, qui vise à tracer au mieux le parcours du jeune et l’intervention des professionnels, à accompagner les professionnels dans la rédaction de leurs écrits. Il doit permettre également de faciliter le suivi de l’activité par les cadres, ainsi qu’au niveau national de mesurer l’activité, de mieux allouer les moyens, d’évaluer l’efficacité de la mission, et d’étayer les politiques publiques. Après le déploiement auprès des cadres du lot 1, la mise en service du lot 2 permettra aux éducateurs de réaliser leurs écrits de manière dématérialisée, contribuant ainsi à l’objectif « zéro papier ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Justice Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### La poursuite du plan de sécurisation pénitentiaire et de réinsertion des personnes placées sous main de justice
 
@@ -344,7 +339,6 @@ Couvrant le champ géographique de la France métropolitaine et des DOM, cet ind
 Cet indicateur est relativement stable sur la période observée. Les résultats obtenus doivent être interprétés avec prudence et mis au regard, notamment, de l’état du droit et de la célérité des procédures judiciaires.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Justice Mission 15 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -379,7 +373,6 @@ Cet indicateur est relativement stable sur la période observée. Les résultats
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Justice Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### OBJECTIF 3 : Améliorer les conditions de détention des personnes sous main de justice ainsi que les conditions de travail des personnels pénitentiaires (P107)
 
@@ -429,7 +422,6 @@ Cet indicateur est relativement stable sur la période observée. Les résultats
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Justice Mission 17 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -505,10 +497,8 @@ Cet indicateur est relativement stable sur la période observée. Les résultats
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Justice Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Justice Mission 19 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -626,10 +616,8 @@ Cet indicateur est relativement stable sur la période observée. Les résultats
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Justice Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Justice Mission 21 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -673,7 +661,6 @@ Cet indicateur est relativement stable sur la période observée. Les résultats
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Justice Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -698,7 +685,6 @@ Cet indicateur est relativement stable sur la période observée. Les résultats
 ##### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Justice judiciaire Programme n° 166 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -725,7 +711,6 @@ En parallèle, durant l’année 2024, sera mené un travail de modélisation de
 En définitive, cette approche collaborative par le renforcement de la capacité d’action et d’initiative des juridictions dans leur gestion quotidienne permettra assurément de répondre aux attentes des juridictions mais aussi aux attentes des justiciables.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Justice judiciaire Programme n° 166 25 -->
 
 ##### 2. L’ACCROISSEMENT DES MOYENS DANS L’ACCOMPAGNEMENT DES RÉFORMES ET LE FONCTIONNEMENT DES JURIDICTIONS EN 2024
 
@@ -754,7 +739,6 @@ La direction des services judiciaires intègre désormais une direction de proje
 Le vaste plan de transformation numérique du ministère de la justice qui intègre un axe stratégique ministériel de dématérialisation, le projet « zéro papier 2027 », est au cœur d’un certain nombre de démarches déjà entreprises au sein de la direction des services judiciaires qu’il conviendra d’accentuer et de développer au cours de l’année 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Justice judiciaire Programme n° 166 Présentation stratégique PLF 2024 -->
 
 D’une part, en matière civile, les télé-services à destination des justiciables étant désormais lancés ou en passe de l’être, une nouvelle trajectoire a été envisagée de façon à concentrer les futurs développements sur le nouvel applicatif métier PORTALIS à destination des juridictions qui a vocation à remplacer les huit applicatifs métiers actuellement utilisés en juridiction par type de contentieux. Ainsi, l’outil sera généralisé à l’ensemble des conseils de prud’hommes à compter de septembre 2023. Les travaux de cadrage du contentieux des affaires familiales et de la communication électronique avec les avocats sont en cours et pourraient être livrés courant 2024.
 
@@ -783,7 +767,6 @@ Pour rappel, en 2023, un plan de maîtrise plus resserré sur 15 actions a été
 L’ensemble de ce plan d’action continuera donc à se décliner de manière renforcée en 2024, avec notamment un accent mis sur le gardiennage des scellés et sur les travaux de rationalisation des tarifs d’expertises techniques.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Justice judiciaire Programme n° 166 27 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -822,7 +805,6 @@ L’ensemble de ce plan d’action continuera donc à se décliner de manière r
 ##### INDICATEUR 3.4 : Satisfaction sur la qualité de l'accueil dans les tribunaux
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -867,7 +849,6 @@ Dans le détail, les contentieux à durée de plus long traitement affichent tou
 - le taux d’affaires traitées en moins de 12 mois pour les contentieux civil généraux (contrats, biens, responsabilité, affaires, …) est en augmentation de +1,5 point (60 % en 2022 pour 58,5 % en 2021) ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 29 -->
 
 - le taux d’affaires traitées en moins de 12 mois pour les affaires familiales hors divorces est en augmentation de +4,1 points (82,4 % en 2022 pour 78,3 % en 2021)
 
@@ -894,7 +875,6 @@ Ces cibles s’avèrent réalistes au regard des éléments suivants :
 - le recrutement important d’ici 2017 de magistrats, greffiers et juristes assistants (futurs attachés de justice), qui devrait permettre aux juridictions de fluidifier le traitement des dossiers et permettre ainsi une réduction des stocks et des délais de traitement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -939,7 +919,6 @@ En 2022, toutes les types de procédures ont vu leur part d’affaires traitées
 On notera également que les convocations par procès-verbal du procureur (CPV) contribuent également à l’amélioration du taux. Si leur part dans les affaires traitées est stable en 2022 (5,6 %, +0,1 point), la part traitée en moins de 12 mois augmente de +4,4 points (89 % pour 84,6 % en 2021). Les CPV ont alors contribué à l’amélioration du taux à hauteur de +0,6 points.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 31 -->
 
 En second lieu, si le taux concernant les décisions rendues par les tribunaux pour enfants et les juges des enfants (TPE-JE) représente 8 % du total des décisions pénales rendues en 2022 (pour 10 % en 2021), le nombre d’affaires traitées en moins de 12 mois est passé de 41,3 % en 2021 à 60,3 % en 2022. Cette nette amélioration est la conséquence d’une part de plus en plus importante prise par les affaires traitées par les juridictions pour mineurs avec la nouvelle procédure de suivi des mineurs issue du nouveau code de la justice pénale des mineurs (CJPM)
 
@@ -966,7 +945,6 @@ La trajectoire des cibles 2024 à 2026 se veut ambitieuse, comme pour l’activi
 - les parquets retrouvent une capacité de répondre rapidement aux faits délictueux en utilisant des modes de poursuites appropriés : comparution immédiate, convocation par procès-verbal du procureur (fortement utilisé dans le traitement prioritaire des faits de violences intrafamiliales), les comparutions à délai différé, ou encore les CRPC déferrement de plus en plus utilisées car elles permettent de poursuivre une personne plus rapidement et en mobilisant moins de magistrats qu’une comparution immédiate (juge unique et non audience collégiale) ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLF 2024 -->
 
 - des taux de recours aux ordonnances pénales et aux CRPC (hors CRPC déferrement) qui restent élevés et permettent de maintenir le taux d’affaires traitées en moins de 12 mois à des niveaux stables ;
 
@@ -1028,7 +1006,6 @@ Il convient de préciser que des situations particulières, comme la crise sanit
 Ainsi, la forte baisse des affaires traitées par les juridictions induit de fait une hausse importante du délai théorique.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 33 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1071,7 +1048,6 @@ Toutefois, il importe de rappeler que le nombre d’affaires portées devant cet
 Le niveau de traitement des dernières années reste supérieur au niveau des saisines, ce qui a permis de résorber le stock des anciennes procédures qui s’était constitué lors de la période de crise économique entre 2009 et 2012. Ainsi les tribunaux depuis 2015 ont déstocké plus de 100 000 affaires en passant de 221 000 à 115 000 affaires en stock fin 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLF 2024 -->
 
 Cela se traduit également dans les indicateurs d’âge moyen du stock et de délais de traitement qui amorcent une baisse depuis deux ans.
 
@@ -1104,7 +1080,6 @@ Au vu de cette situation sur les exercices 2020 et 2021 et de l’erreur de donn
 Les renforts de personnels à venir sur les prochaines années devraient permettre d’améliorer sensiblement le niveau des stocks, de même qu’un recours plus important aux cours criminelles départementales pour les dossiers relevant de leur compétence. A cet égard, en effet, la durée de traitement des affaires devant les CCD reste assez nettement inférieure à celle des assises, soit 2,3 jours d’audience par arrêt rendu par les CCD (assises demandant en moyenne 3,6 jours par arrêt rendu).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 35 -->
 
 #### INDICATEUR
 
@@ -1160,7 +1135,6 @@ En 2021, la Cour a enregistré 23 366 nouveaux pourvois, un volume plus élevé
 Le nombre total de pourvois terminés en 2022 est, quant à lui, de 22 411, chiffre stable par rapport à celui de 2021. Il convient aussi de rappeler que les magistrats du siège ont eu également à traiter près de 3 192 requêtes, question prioritaire de constitutionnalité et autres demandes formées à titre principal ou incident à un pourvoi.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLF 2024 -->
 
 En parallèle, les effectifs de magistrat du siège à la Cour de cassation ont progressé sur la période étudiée. Ainsi, après avoir atteint son étiage depuis 2008 (204,6 ETPT) avec un effectif en équivalent temps plein travaillé de 208,9 magistrats du siège en 2019, il y a eu une amélioration progressive de cet effectif constatée en 2020 (+8,6 ETPT par rapport à 2019) puis confirmée en 2021 (+4 ETPT par rapport à 2020).
 
@@ -1185,7 +1159,6 @@ Ce turn-over important s’explique principalement par les nombreux départs à 
 En 2023, la première brique a été posée quant à la création d’un service d’appui aux magistrats qui « a pour mission de soutenir les magistrats de la Cour dans la préparation des dossiers ». La participation au travail juridictionnel des juristes assistants est une mission fondamentale que la Cour a souhaité inscrire dans sa doctrine d’emploi. Ce renforcement de l’équipe autour du juge avec l’arrivée depuis 2023 de juristes assistants, corrélée à la réflexion engagée, en septembre 2023, par la Cour de cassation sur ses méthodes de travail, devra permettre d’améliorer le résultat de cet indicateur pour la période considérée.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 37 -->
 
 En conséquence, les cibles civiles et pénales sont maintenues et reconduites pour la période sur la base d’une stabilisation de l’activité de la Cour ainsi que des effectifs des magistrats.
 
@@ -1216,7 +1189,6 @@ Les tribunaux judiciaires bénéficieront en priorité des renforts en personnel
 Ainsi, les cibles 2024 à 2026 sont légèrement revues en décalant à 2026 l’atteinte de la précédente cible 2025 du PAP 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### Cours d’appel (siège et parquet)
 
@@ -1251,7 +1223,6 @@ Le renfort des parquets, déjà en cours depuis 2020 avec l’apport de juristes
 Les cibles 2024 à 2026 sont donc revues légèrement, en décalant à l’année 2026 l’atteinte du ratio auparavant envisagé en 2025 au PAP 2023.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 39 -->
 
 #### INDICATEUR
 
@@ -1307,7 +1278,6 @@ Au pénal, l’activité traitée en 2022 est restée relativement stable avec u
 La réalisation de 253 pourvois traités par fonctionnaire marque une amélioration du ratio par rapport à la prévision actualisée qui est portée par le nombre de pourvois enregistrés en matière pénale passant de 6. 677 dossiers en 2021 à 6. 843 dossiers en 2022.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLF 2024 -->
 
 La cible 2023 du nombre de pourvois traités au pénal est évaluée à 6.680 pourvois au regard des pourvois enregistrés au 31 août projetée en année pleine, soit une cible prévisionnelle 2023 évaluée à 240 affaires par personnel de greffe. La cible peut être portée à 250 sur la période 2024-2025.
 
@@ -1355,7 +1325,6 @@ Mode de calcul :
 Il s’agit du nombre d’affaires civiles et pénales faisant l’objet d’une cassation partielle ou totale, avec ou sans renvoi, rapporté au nombre total de décisions rendues par les cours d’appel en matière civile et pénale et non plus rapporté aux seuls pourvois portés devant la Cour de cassation.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 41 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1407,7 +1376,6 @@ La mesure de l’indicateur est annuelle : une mesure provisoire en février n+
 L’année 2022 a été placée sous le signe de la poursuite des mesures prises en matière de justice de proximité, entendue comme celle du quotidien des justiciables. Ainsi, dans le cadre du vaste plan de recrutement mis en œuvre pour venir en renfort des services de greffe et des magistrats, les juridictions ont pu compter sur l’apport de juristes assistants et contractuels dans l’ensemble des services dédiés au traitement des mesures alternatives aux poursuites.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLF 2024 -->
 
 De même, afin de pouvoir recourir davantage à ce type de mesures, les procureurs de la République ont pu s’appuyer, durant l’année 2022, sur 1 106 délégués du procureur qui se sont déplacés dans les 2 000 Point-justice sur tout le territoire, ainsi que dans les tribunaux de proximité, afin de notifier aux auteurs des infractions, les décisions prises par les procureurs de la République. Au plan national, 119 920 décisions pénales ont été rendues hors des murs des tribunaux judiciaires en 2022.
 
@@ -1442,7 +1410,6 @@ Ministère de la justice/SG/SEM/SDSE/Fichier statistique Cassiopée
 Mode de calcul :
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 43 -->
 
 L’indicateur rapporte le nombre de peines autres que l’emprisonnement ferme à l’ensemble des peines principales prononcées par les tribunaux correctionnels, visant une infraction principale encourant l’emprisonnement y compris ordonnances pénales, hors dispenses de peines et compositions pénales
 
@@ -1484,7 +1451,6 @@ Il importe de rappeler que l’objectif de la loi n° 2019-222 du 23 mars 2019 
 Plusieurs constats vont en ce sens, notamment, le recours plus marqué aux poursuites rapides (comparutions immédiates, comparution à délai différé) qui se traduit par la présence des prévenus à l’audience rendant ainsi possible une mise sous écrou.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLF 2024 -->
 
 Il est à noter que depuis le 24 mars 2020, l’aménagement des peines d’emprisonnement ferme inférieure ou égale à 6 mois est devenu obligatoire (article 132-19 du code pénal). Ces peines ont vocation à être plus rapidement mises à exécution. Le juge de l’application des peines ayant à fixer la mesure d’aménagement et non à décider de son principe, ce qui contribue à une amélioration du taux de mise à exécution des peines.
 
@@ -1524,7 +1490,6 @@ Champ : peines privatives de liberté fermes ou en partie fermes mises à exéc
 Calcul de la moyenne des délais de mise à exécution. Le délai de mise à exécution s’obtient par différence entre la date à laquelle le jugement est devenu exécutoire et celle de la mise à exécution.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 45 -->
 
 Disponibilité de l’indicateur :   Février de N+1 (provisoire à et avril N+1 (définitif)).
 
@@ -1565,7 +1530,6 @@ Source des données :
 Logiciel de suivi budgétaire et données d’activité issues du Système d’Information Décisionnel (SID).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLF 2024 -->
 
 Mode de calcul :
 
@@ -1620,7 +1584,6 @@ Les augmentations constatées sur 2022 et attendues fin 2023 résultent de diff�
 - l’activité croissante des pôles spécialisés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 47 -->
 
 Pour tenir compte de cette évolution, le ratio (501 €) à l’horizon 2023 doit être corrigé avec une cible plus réaliste de l’ordre de 555 €.
 
@@ -1670,7 +1633,6 @@ II Modes de calcul : Comptage via un outil de suivi statistique.
 Dans la continuité de l’année 2022, les six premiers mois de l’année 2023 semblent prometteurs avec 24 187 connexions recensées. Au regard de ces bons résultats, la prévision annuelle 2023 se veut optimiste en se basant sur un doublement des connexions à l’issue de l’année. La trajectoire 2024-2026 suit une même tendance en se projetant sur une hausse régulière de ces connexions estimée à +45 % chaque année. En effet, si le portail du justiciable est un outil encore récent qui est en cours d’évolution, il a vocation à être consulté par toute personne souhaitant se renseigner pour accomplir une démarche juridique. Aussi, le nombre de personnes susceptibles d’être concernées étant très élevé, il est permis de prévoir des cibles ambitieuses pour ce portail.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### Nombre de personnes ayant consenti au suivi de son affaire en ligne
 
@@ -1711,7 +1673,6 @@ L’accord total ou partiel étant la consécration d’une conciliation réussi
 La trajectoire, même si elle reste ambitieuse semble pouvoir être maintenue au regard des actions envisagées pour intensifier le recours à la conciliation.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 49 -->
 
 #### INDICATEUR
 
@@ -1756,7 +1717,6 @@ Enfin, le taux de satisfaction sur les délais d’attente prend en compte, depu
 Eu égard à l’ensemble de ces éléments et au pourcentage déjà très élevé de satisfaction réalisé sur la qualité de l’accueil dans les tribunaux judiciaires, la marge de manœuvre pour continuer à accroître ces taux de satisfaction tend mécaniquement à se réduire. Toutefois, les cibles proposées continuent à traduire une trajectoire ambitieuse.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Justice judiciaire Programme n° 166 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1809,7 +1769,6 @@ Eu égard à l’ensemble de ces éléments et au pourcentage déjà très élev
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Justice judiciaire Programme n° 166 51 -->
 
 <!-- tableau id=p051-t227 pages=51 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1839,7 +1798,6 @@ Eu égard à l’ensemble de ces éléments et au pourcentage déjà très élev
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Justice judiciaire Programme n° 166 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p052-t225 pages=52 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -1869,7 +1827,6 @@ Eu égard à l’ensemble de ces éléments et au pourcentage déjà très élev
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 53 -->
 
 ## Justification au premier euro
 
@@ -1911,7 +1868,6 @@ Les crédits de titre 2 (y compris CAS Pensions) pour l’année 2024 s’élè
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 ##### Dépenses de fonctionnement (1 307,3 M€ en AE et 1 191,7 M€ en CP)
 
@@ -1930,7 +1886,6 @@ Les crédits du titre 6 programmés sont destinés à couvrir la subvention al
 La prévision de fonds de concours (FDC) et attribution de produits (ADP) s’établit comme suit :
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 55 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1946,7 +1901,6 @@ La prévision de fonds de concours (FDC) et attribution de produits (ADP) s’é
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1985,7 +1939,6 @@ Il prend en compte l’effet des transferts précités de 10 magistrats vers le 
 Il intègre par ailleurs 140 ETPT correspondant à des renforts provisoires accordés à la direction des services judiciaires dans la perspective des jeux olympiques et paralympiques. Il s’agit de contrats courts qui ne seront pas pérennisés et qui prendront fin à l’issue des Jeux Olympiques et paralympiques et au plus tard le 31 décembre 2024. Ces recrutements temporaires sont positionnés au sein de la catégorie C administratifs et techniques.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 57 -->
 
 <!-- tableau id=p057-t151 pages=57 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2033,7 +1986,6 @@ Enfin, les personnels d’encadrement incluent les juristes assistants et assist
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p058-t128 pages=58 -->
 - **Unité** : (en ETP)
@@ -2090,7 +2042,6 @@ Pour l’année 2023-2024, il est prévu d’employer 80 apprentis au sein des s
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 59 -->
 
 Est comptabilisé l’ensemble des agents des services contribuant à des missions de ressources humaines, y compris le responsable du service et son secrétariat. De manière générale, sont inclus les personnels consacrant la majeure partie de leur temps de travail à la gestion de personnels qu’ils n’encadrent pas directement et ceux qui sont affectés à des fonctions de support dans les services de gestion du personnel (gestion administrative/gestion de la paie, organisation des formations – hors formateurs – et suivi des conditions de travail). Par exception, les assistants et conseillers de prévention sont tous pris en compte.
 
@@ -2133,7 +2084,6 @@ Le ratio gérant géré reste stable (-0,07 points par rapport au RAP 2022) s’
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p060-t114 pages=60 -->
 | Catégorie – Ouvriers de l'État (subvention d'équilibre au FSPOEIE) – Autres (Cultes et subvention exceptionnelle au CAS Pensions) Cotisation employeur au FSPOEIE Autres cotisations | LFI 2023 286 368 850 | PLF 2024 344 144 978 |
@@ -2184,7 +2134,6 @@ Au sein des crédits relatifs aux prestations sociales, la prévision de consomm
 Le montant des transfert et mesure de périmètre (0,96 M€) correspond au coût HCAS du transfert du programme 166 vers le programme 310 de 10 ETPT dans le cadre de recrutements de magistrats positionnés au sein des instances internationales (Magistrats de liaison, Union européenne, Parquet européen, Conseil de l’Europe notamment).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 61 -->
 
 Le montant des débasages comprend :
 
@@ -2251,7 +2200,6 @@ Les mesures catégorielles, prévues à hauteur de 120,03 M€ sont explicitée
 - le coût lié à une hausse temporaire des heures supplémentaires : +0,5 M€
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 ##### La ligne « Autres variations des dépenses de personnel » s’élève à 19,70 M€, résultant notamment des déterminants suivants :
 
@@ -2288,7 +2236,6 @@ Les mesures catégorielles, prévues à hauteur de 120,03 M€ sont explicitée
 Les coûts présentés par catégories comprennent les titulaires et les ANT. Pour information, au sein des personnels d’encadrement, les coûts moyens d’entrée et sortie des juristes assistants et des assistants spécialisés s’établissent de la manière suivante :
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 63 -->
 
 <!-- tableau id=p063-t136 pages=63 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2323,7 +2270,6 @@ Les coûts présentés par catégories comprennent les titulaires et les ANT. Po
 L’enveloppe catégorielle 2024, d’un montant de 120,07 M€, est marquée par un impact largement majoritaire de l’effet année pleine des mesures initiées en 2023 (84 %) auxquelles s’ajoutent des mesures nouvelles initiées en 2024 en lien notamment avec les effets du rendez-vous salarial.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 Dans le détail :
 
@@ -2376,14 +2322,12 @@ Dans le détail :
 - attribution de 5 points d’indice moyen à chaque échelon - conformément à la conférence salariale 2023.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 65 -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
 L’action sociale de la mission « Justice » est entièrement financée par le programme 310 « Conduite et pilotage de la politique de la justice ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -2423,7 +2367,6 @@ ANALYSE DES ENGAGEMENTS NON COUVERTS PAR DES CRÉDITS DE PAIEMENT EN FIN DE GEST
 Le montant des restes à payer 2023 est estimé à 2 169,9 M€ (contre 2 177,9 M€ en 2022). Ce montant intègre des prévisions d’engagement pour l’exercice 2023 de 1976,4 M€ ainsi qu’une consommation de CP de 1 409,9 M€. Le niveau élevé des engagements non couverts par des CP s’explique principalement par l’immobilier propriétaire dont les engagements effectués dans le cadre des contrats de partenariat du tribunal de Paris et du palais de justice de Caen signés et engagés en 2012 et de la nouvelle programmation immobilière judiciaire qui se traduit par des opérations pluriannuelles pour lesquelles une importante couverture en crédits de paiement s’avère nécessaire pour les gestions à venir. Hors immobilier propriétaire, les restes à payer sont portés par l’engagement des prises à bail sur 9 ans et des marchés fluides interministériels en 2023 pour 2024-2025.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 67 -->
 
 ##### Immobilier propriétaire
 
@@ -2458,7 +2401,6 @@ Le palais de justice de Caen a été livré le 16 juillet 2015. Le montant des r
 La livraison du tribunal de Paris initialement prévue le 30 juin 2017, est effective depuis le 11 août 2017. La mise en service est intervenue le 16 avril 2018. Le montant des restes à payer au 31 décembre 2023 sur le contrat de Paris est de 816,9 M€.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 ##### Immobilier occupant
 
@@ -2481,7 +2423,6 @@ Concernant les loyers, le montant prévisionnel des restes à payer 2023 s’él
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 69 -->
 
 ### Justification par action
 
@@ -2519,7 +2460,6 @@ En matière de frais de justice, la budgétisation doit permettre de soutenir no
 S’agissant du fonctionnement courant, la prévision de menues dépenses allouées aux conciliateurs de justice est identique à celle portée en 2022, à hauteur de 2,2 M€.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 #### ACTION (32,1 %)
 
@@ -2563,7 +2503,6 @@ L’essentiel de la dépense est engagé par les officiers de police judiciaire 
 Pour l’année 2024, la prévision des dépenses affectées à l’action n° 2 représente 92 % de la dotation globale en frais de justice (part stable par rapport à 2023), pour un montant de 621,7 M€, soit +3 % par rapport à la LFI 2023 (605,3 M€).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 71 -->
 
 Outre le rythme soutenu de la dépense induit d’année en année dû à l’accroissement du niveau d’exigence probatoire, le montant prévu dans le cadre du PLF 2024 permettra de soutenir notamment :
 
@@ -2611,7 +2550,6 @@ L’action couvre :
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,3 %)
 
@@ -2664,7 +2602,6 @@ Sont imputés à ce titre les moyens qui ne se rattachent directement à aucune 
 - les dépenses d’intervention, c’est à dire les subventions allouées au conseil national des barreaux (CNB) et à la fédération des conciliateurs de France.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 73 -->
 
 <!-- tableau id=p073-t175 pages=73 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2709,7 +2646,6 @@ Il s’agit des dépenses immobilières de l’occupant (fluides, loyers, nettoy
 La dotation prévue s’élève à 364,4 M€ en AE et 248,8 M€ en CP, en baisse de 4 % en AE et en hausse de 1,7 % en CP par rapport à la LFI 2023 (379,5 M€ en AE et 244,7 M€ en CP).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 La programmation 2024 est ici marquée par une affectation des AE afin de soutenir les besoins d’engagement suivants :
 
@@ -2744,7 +2680,6 @@ S’agissant des opérations déconcentrées (148,57 M€) :
 - 101,64 M€ seront consacrés à la poursuite de la mise à niveau du parc immobilier au regard de la sécurité des personnes, des mises aux normes réglementaires, de la mise en sûreté des palais de justice et des opérations de gros entretien indispensables à la pérennité du patrimoine, ainsi qu’à la poursuite des opérations de mise en accessibilité des bâtiments telles que définies dans l’agenda d’accessibilité programmée, du plan de rénovation des infrastructures courant faible et d’amélioration des performances énergétiques ; cette enveloppe inchangée entre 2018 et 2022, est réévaluée depuis 2023 pour prendre en compte l’évolution du coût de la construction de ces cinq dernières années.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 75 -->
 
 - 46,93 M€ contribueront aux financements des opérations suivantes, confiées aux départements immobiliers dans le cadre de la programmation immobilière 2018-2022 : la restructuration et extension du tribunal judiciaire de Chartres, l’extension du tribunal judiciaire de Lorient, la restructuration et l’extension du tribunal judiciaire de Moulins, l’extension du tribunal judiciaire de Nantes, la restructuration du tribunal judiciaire de Rouen et la restructuration et l’extension de la cour d’appel de Versailles.
 
@@ -2771,7 +2706,6 @@ S’agissant des contrats de partenariat public-privé (31,46 M€) :
 - 3 M€ sont prévus pour financer les travaux modificatifs dans le cadre du contrat de partenariat du tribunal de Paris.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 ##### Crédits de paiement
 
@@ -2808,7 +2742,6 @@ S’agissant des contrats de partenariat public-privé (52,92 M€) :
 - 3 M€ est également prévu en vue du financement des travaux modificatifs dans le cadre du contrat de partenariat du tribunal de Paris.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 77 -->
 
 #### ACTION (4,1 %)
 
@@ -2847,7 +2780,6 @@ La formation continue des agents est partagée entre la formation dispensée au 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,3 %)
 
@@ -2877,7 +2809,6 @@ Depuis 2007, les personnels du service de l’accès au droit et à la justice (
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Justice judiciaire Programme n° 166 79 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2909,7 +2840,6 @@ Depuis 2007, les personnels du service de l’accès au droit et à la justice (
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Justice judiciaire Programme n° 166 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p080-t140 pages=80 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2929,7 +2859,6 @@ Depuis 2007, les personnels du service de l’accès au droit et à la justice (
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Opérateurs Justice judiciaire Programme n° 166 81 -->
 
 ## Opérateurs
 
@@ -2962,7 +2891,6 @@ Bordeaux est en cours de construction et devrait être livré à la fin du 1er t
 La seconde est incontestablement issue du rapport des états généraux de la justice, remis en juillet 2022 au Président de la République. Ce travail inédit qui a replacé les citoyens au cœur des questions de justice, est à la fois visionnaire et porteur d’innovations. L’ENM se doit, dès cette année, d’être un acteur fort des évolutions que la société attend du fonctionnement de sa justice et les premières conséquences de ces états généraux sont d’ores et déjà visibles : montée en puissance des formations professionnelles spécialisées (formation des juges non professionnels et collaborateurs de justice, représentant 9 publics cibles en 2022 parmi lesquels les juges consulaires, les magistrats à titre temporaires, etc. et, plus récemment, les avocats honoraires exerçant des fonctions juridictionnelles et les juristes assistants), engagement dans la lutte contre les violences intrafamiliales, ou encore la mise en œuvre du tronc commun de la formation initiale à la haute fonction publique formée par l’ENM.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Justice judiciaire Programme n° 166 Opérateurs PLF 2024 -->
 
 Enfin, l’année en cours a permis le développement de la politique relative à l’égalité des chances de l’ENM avec l’ouverture d’une sixième classe prépa talents en 2023 à Besançon, portant le nombre de places disponibles à 108 par an. L’ENM a enfin confirmé son partenariat avec l’école du barreau de Bordeaux, la clinique du droit et l’école du notariat dans le cadre du dispositif des cordées de la réussite qui participe également de l’égalité des chances.
 
@@ -2991,7 +2919,6 @@ La suite des états généraux de la justice constituera assurément un des prin
 La prévision 2024 de la SCSP (46 M€) augmente de 31 % par rapport à la LFI 2023. Cette augmentation se justifie par le recrutement supplémentaire de 33 ETPT et la prise à bail ARCHIPEL (accueil des promotions renforcées dans les prochaines années).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Opérateurs Justice judiciaire Programme n° 166 83 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3024,7 +2951,6 @@ A l’instar de l’année précédente, les emplois en fonction dans l’opéra
 ##### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Administration pénitentiaire Programme n° 107 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3053,7 +2979,6 @@ Chaque direction interrégionale dispose dorénavant d’une unité pour détenu
 S’agissant des phénomènes de radicalisation, les centres de jour et les quartiers de prise en charge de la radicalisation (QPR) poursuivent leur montée en charge. Un deuxième QPR dédié aux femmes ouvrira au premier semestre 2024 au CP de Roanne. Une stratégie d’évaluation ambulatoire sans délai des femmes rapatriées depuis la zone irako-syrienne a été mise en œuvre dès l’automne 2022, principalement au sein du CP sud francilien. Un partenariat avec l’institut français d’Islamologie (IFI) permettra de disposer de programmes de prévention de la radicalisation violente spécifiques afin de développer auprès des personnes détenues concernées un discours alternatif.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Administration pénitentiaire Programme n° 107 87 -->
 
 La DAP poursuivra en 2024 les actions visant à sécuriser les établissements ainsi que les SPIP et à mieux protéger les personnels sur leur lieu de travail : déploiement des dispositifs anti-projections et anti-drones, modernisation des systèmes de radiocommunication, de la vidéosurveillance et des portiques de détection, etc. Fin 2023,119 établissements pénitentiaires devraient disposer d’équipes locales de sécurité pénitentiaire (ELSP). De plus, la généralisation du port des caméras-piétons devrait débuter dans le courant de l’année 2024. Enfin, l’installation de dispositifs de brouillage des téléphones portables, engagée depuis 2018 sur les structures sécuritaires et sensibles, se poursuit avec 18 établissements opérationnels à la fin de l’année 2023.
 
@@ -3078,7 +3003,6 @@ La réinsertion passe également par le développement des activités, du travai
 L’agence nationale du travail d’intérêt général et de l’insertion professionnelle (ATIGIP) sera, en 2024, porteuse d’ambitions fortes en matière d’accès au travail, par la diversification des offres de TIG via la plateforme TIG 360, et par la multiplication des dispositifs d’insertion par l’activité économique. Elle s’assurera de l’ouverture, à partir de 2025, d’établissements pénitentiaires tournés vers le travail, dénommés InSERRE (Innover par des structures expérimentales de responsabilisation et de réinsertion par l’emploi) au sein de 3 sites d’une capacité de 100 à 180 places chacun.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Administration pénitentiaire Programme n° 107 Présentation stratégique PLF 2024 -->
 
 En matière d’activités, l’administration poursuit sa politique de diversification et d’accroissement des actions proposées aux PPSMJ. Les JOP 2024 sont l’occasion de déployer un plan autour de trois thématiques : insérer socialement par le sport, renforcer la citoyenneté et préparer l’employabilité par le sport. La rénovation du matériel sportif et le déploiement d’actions supplémentaires en détention comme en milieu ouvert continueront en 2024.
 
@@ -3105,7 +3029,6 @@ Les crédits d’investissement immobilier atteignent 518,7 M€ (-132 M€ pa
 Après avoir équipé de terminaux mobiles les équipes chargées des missions extérieures, la généralisation aux personnels de surveillance affectés dans les détentions sera étudiée suite aux conclusions d’une expérimentation menée à Fresnes en 2023.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Administration pénitentiaire Programme n° 107 89 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3146,7 +3069,6 @@ Après avoir équipé de terminaux mobiles les équipes chargées des missions e
 ##### INDICATEUR 3.3 : Taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3179,7 +3101,6 @@ Enfin, l’action de l’administration pénitentiaire s’inscrit désormais da
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 91 -->
 
 Précisions méthodologiques
 
@@ -3218,7 +3139,6 @@ Fréquence : mensuelle
 Les cibles fixées pour les 7 indicateurs tiennent compte tout autant des performances réalisées les années précédentes que des actions menées dans les années à venir. L’ensemble des indicateurs procède en partie de l’activité judiciaire et pas uniquement de l’action menée par l’administration pénitentiaire.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLF 2024 -->
 
 Les cibles 2023 et les tendances en progression fixées pour la période 2023-2026, s’expliquent par la nécessaire poursuite des effets des dispositions de :
 
@@ -3247,7 +3167,6 @@ De la même manière, la DDSE peine autonome, doit pouvoir constituer une part p
 La DAP mène enfin une politique volontariste pour diversifier les aménagements de peine prononcés, la surveillance électronique ne pouvant correspondre à l’ensemble des personnes condamnées. L’accent est mis particulièrement sur le placement extérieur afin de promouvoir son prononcé pour les personnes qui rencontrent le plus de problématiques sociales et qui encore trop souvent ne bénéficient pas d’aménagement de peine, en l’absence d’hébergement. Ainsi, un travail de sécurisation de la relation entre l’administration et les structures a été mené avec la mise en place d’une procédure d’agrément en 2022. Le budget alloué au placement extérieur a été augmenté en 2023 pour atteindre 11,3 M€, comprenant un complément de 2,5 M€ destiné au relèvement du prix de journée de 35 € à 45 €, à compter du 1er janvier 2023. La plateforme PE360° a été déployée à compter du 16 janvier 2023, auprès des autorités judiciaires, des tribunaux judiciaires, des cours d’appel et des professionnels des services pénitentiaires d’insertion et de probation. Enfin, il est apparu nécessaire de disposer d’un outil favorisant une vision nationale du fonctionnement des quartiers et centre de semi-liberté. C’est pourquoi, un annuaire de la semi-liberté a été élaboré puis diffusé en août 2023 aux services pénitentiaires et judiciaires.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 93 -->
 
 #### INDICATEUR
 
@@ -3290,7 +3209,6 @@ Si la crise sanitaire et les mesures de confinement ont eu un effet défavorable
 Un chantier de simplification, grâce à une dématérialisation complète des procédures d’habilitation des structures d’accueil et d’inscription des postes a également été conduit. Il a contribué à la fidélisation des structures déjà engagées et à l’arrivée de nouvelles structures grâce à l’accélération des demandes d’habilitation et à la simplification de toutes les démarches. Au cours des prochains mois, la procédure d’affectation des personnes condamnées, dont le cadre normatif a été rénové dès 2022, sera également dématérialisée.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLF 2024 -->
 
 De fait, le déploiement du lot 3 de fonctionnalités de la plateforme TIG360° permettra la visualisation et la réservation en temps réel des places disponibles ainsi que le suivi en ligne de l’exécution des peines de TIG, automatisant la collecte de données fiables sur les délais et la qualité d’exécution du TIG. Une expérimentation sur quelques territoires pilotes interviendra en septembre 2023 et la généralisation, progressive, à compter de novembre 2023.
 
@@ -3324,7 +3242,6 @@ Sous-indicateur 2 : La mesure de l’indicateur concernant le pourcentage de PP
 Les résultats de cet indicateur sont calculés avec une année de décalage, sur la base d’une enquête menée annuellement auprès de tous les SPIP.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 95 -->
 
 Sursis probatoire : sursis avec mise à l’épreuve
 
@@ -3355,7 +3272,6 @@ Cette dynamique s’accompagne du développement de programmes qu’ils soient �
 Le programme ADERES est ainsi déployé depuis septembre 2022 sur l’ensemble du territoire national, notamment pour soutenir l’accompagnement et la prise en charge des courtes peines (libération sous contrainte). Il est constitué de deux programmes ADAPT et REPERES, fondés sur les données acquises de la science et disposant en ce sens « d’une validité interne ». Leur efficacité pour prévenir de la récidive doit effectivement être confirmée par une étude sur du long terme (validité externe) qui devrait débuter en 2024. En tout état de cause, l’orientation vers ce programme, comme pour tout programme, nécessite une évaluation préalable de la personne afin de s’assurer que les contenus proposés soient pleinement adaptés à son niveau de risque de récidive, à ses besoins et à ses capacités d’apprentissage.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLF 2024 -->
 
 Enfin, le département IP1 travaille actuellement à la rédaction d’un référentiel des prises en charge collectives qui devrait constituer un guide méthodologique utile au bénéfice des services et des personnels pénitentiaires d’insertion et de probation
 
@@ -3394,7 +3310,6 @@ Fréquence : annuelle
 Depuis la fin de la période de crise sanitaire, l’activité des enseignants affectés en milieu pénitentiaire tend à reprendre un rythme et une organisation plus ordinaires. Dans ce contexte, et malgré l’augmentation de la population carcérale, la stabilité du sous-indicateur 3 montre la volonté du ministère de l’Éducation nationale et de la Jeunesse de soutenir la réponse aux besoins des personnes détenues à travers l’octroi de moyens supplémentaires.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 97 -->
 
 Le sous-indicateur 1 correspond à la refonte de ce sous-indicateur en distinguant les activités rémunérées, suivies par l’ATIGIP, des autres activités d’enseignement ou de formation. Dans les faits, les personnes détenues bénéficiant d’une formation générale sont toutes accompagnées par un enseignant de l’Éducation nationale, il se confond donc avec le sous-indicateur 2 pour les années à venir.
 
@@ -3439,7 +3354,6 @@ Fréquence : mensuelle
 La Première ministre, a présenté lors du Conseil des ministres du 18 janvier 2023, le bilan des réformes prioritaires du Gouvernement sur le quinquennat précédent. Elle a également lancé les nouveaux chantiers des politiques prioritaires du Gouvernement. Parmi les 150 chantiers prioritaires du Gouvernement figure le développement de l’insertion professionnelle des personnes détenues porté par l’agence du travail d’intérêt général et de l’insertion professionnelle des personnes placées sous main de Justice (ATIGIP). L’indicateur d’impact de ce chantier prioritaire réside dans le taux de personnes détenues bénéficiant d’une activité professionnelle rémunérée ; ce taux doit atteindre 50 % d’ici la fin d’année 2026.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLF 2024 -->
 
 Le nombre de personnes détenues en situation de travail reste globalement stable en 2023, Toutefois, la hausse attendue du pourcentage des personnes détenues en activité professionnelle au regard des actions menées a été obérée par l’augmentation continue de la population pénale.
 
@@ -3483,7 +3397,6 @@ Sur le champ de la formation professionnelle, les cibles sont prudentes eu égar
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 99 -->
 
 Précisions méthodologiques
 
@@ -3524,7 +3437,6 @@ Précisions méthodologiques
 Mode de calcul : le calcul de l’indicateur consiste à rapporter le nombre de personnes écrouées détenues condamnées à une peine inférieure ou égale à 6 mois au 1er janvier de l’année N au nombre de personnes écrouées détenues et condamnées au 1er janvier de l’année N pour les affaires en cours uniquement.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLF 2024 -->
 
 Source des données : les données sont extraites de l’infocentre pénitentiaire.
 
@@ -3564,7 +3476,6 @@ sous-indicateur 1 : le taux d’occupation prend en compte, au numérateur, le 
 1er janvier de l’année N augmenté du nombre de détenus en maison d’arrêt et quartiers maison d’arrêt au 1 er janvier de l’année N +1 et, au dénominateur, le nombre de places (capacité opérationnelle) en maison d’arrêt et en quartiers maison d’arrêt au 1er janvier de l’année N, augmenté du le nombre de places en maison d’arrêt et en quartiers maison d’arrêt au 1er janvier de l’année N+1.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 101 -->
 
 Sous-indicateur 2 : le taux d’occupation prend en compte, au numérateur, le nombre de détenus en centre de détention et quartiers centre de détention au 1er janvier de l’année N augmenté du nombre de détenus en centre de détention et quartiers centre de détention au 1er janvier de l’année N +1 et, au dénominateur, le nombre de places (capacité opérationnelle) en centre de détention et quartiers centre de détention au
 
@@ -3593,7 +3504,6 @@ S’agissant des établissements de type CD / QCD, l’optimisation de la gestio
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -3638,7 +3548,6 @@ Sources de données : analyse statistique de la sous-direction de la sécurité
 Fréquence :  Annuelle
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 103 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3680,7 +3589,6 @@ La crise sanitaire liée à la Covid-19 a généré des restrictions exceptionne
 La direction de l’administration pénitentiaire poursuit dès lors sa mobilisation afin d’accompagner les services déconcentrés et les établissements vers une amélioration des taux d’occupation de ces dispositifs de rencontre sans surveillance directe (réunions dédiées entre la DAP et les services déconcentrés, renforcement de la communication sur les UVF-PF auprès de leurs bénéficiaires, etc.). L’objectif demeure de viser, pour les années à venir, des taux nationaux d’occupation similaires à ceux que connaissaient les UVF et PF avant la crise sanitaire.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -3717,7 +3625,6 @@ Il convient donc de soutenir l’emploi de la visioconférence pour limiter le v
 Afin d’encourager un recours plus important au dispositif de visioconférence par les autorités judiciaires, un groupe de travail regroupant les DAP/DACG/DSJ a, dans ses conclusions de juin 2023, émis plusieurs propositions relatives à la dotation des salles d’audience mais aussi de bureaux à destination de certains magistrats comme les juges de la liberté et des détentions ou encore les juges d’instruction. Côté DAP, le travail sur la disponibilité et l’opérationnalité des matériels de visioconférence a été mené et de nouvelles demandes de dotation ont été transmises au Service du Numérique du Secrétariat Général du ministère.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 105 -->
 
 #### OBJECTIF 3 – Renforcer la sécurité des établissements pénitentiaires
 
@@ -3758,7 +3665,6 @@ Sources de données : agrégation de données mensuelles de la sous-direction d
 Fréquence : annuelle
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3808,7 +3714,6 @@ Sources de données : Statistiques de la sous-direction de la sécurité pénit
 Fréquence : Annuelle.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 107 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3847,7 +3752,6 @@ Fréquence : Annuelle
 Les mesures du plan national de prévention de la radicalisation (PNPR) du 23 février 2018 permettent de généraliser, dans les 80 établissements d’accueil des détenus poursuivis pour des faits de terrorisme, les programmes de prévention de la radicalisation violente (PPRV). Elles comprennent également la création de nouveaux quartiers de prise en charge des personnes radicalisées (QPR), dans lesquels les programmes de prise en charge et de désengagement de l’idéologie radicale seront développés en priorité selon des modalités renforcées (regroupement de 10 à 20 détenus dans des quartiers étanches de la détention ordinaire).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLF 2024 -->
 
 La crise sanitaire liée à la Covid-19 a contraint à la suspension et à la reprogrammation des PPRV ces deux dernières années. En 2022 et 2023, les activités des établissements pénitentiaires reprennent graduellement leur fonctionnement classique, en levant les restrictions dans la mise en place d’activités collectives (en faisant face ponctuellement à des situations de clusters). Au total, 45 PPRV seront réalisés en 2023, auxquels s’ajouteront 10 PPRV format D.
 
@@ -3856,7 +3760,6 @@ En effet, l’administration pénitentiaire développe également un nouveau for
 Les cibles à plus long terme sont données dans le cadre d’un fonctionnement normal des établissements pénitentiaires, donc sous réserve de l’absence d’une nouvelle crise sanitaire.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Administration pénitentiaire Programme n° 107 109 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3893,7 +3796,6 @@ Les cibles à plus long terme sont données dans le cadre d’un fonctionnement 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Administration pénitentiaire Programme n° 107 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p110-t227 pages=110 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3923,7 +3825,6 @@ Les cibles à plus long terme sont données dans le cadre d’un fonctionnement 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Administration pénitentiaire Programme n° 107 111 -->
 
 <!-- tableau id=p111-t225 pages=111 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -3955,7 +3856,6 @@ Les cibles à plus long terme sont données dans le cadre d’un fonctionnement 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -3995,7 +3895,6 @@ Cette évolution est liée notamment à la poursuite de la programmation immobil
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 113 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4040,7 +3939,6 @@ La présente nomenclature est inchangée par rapport à celle du PAP 2023. Elle 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 L’administration pénitentiaire a bénéficié de 450 créations d’emplois au total, dont 447 ETP pour le programme et 3 pour l’ENAP, opérateur relevant du programme 107.
 
@@ -4088,7 +3986,6 @@ Toutes catégories confondues, 2 891 entrées sont prévues, dont 2 131 au tit
 Les services régionaux qui regroupent les sièges des directions interrégionales, les établissements pénitentiaires et les SPIP concentrent la quasi-totalité des ETPT alloués pour 2024 (502,38 ETPT sur les 507,71 ETPT, soit 444 emplois sur les 447 autorisés). Ainsi, 3 emplois (1,5 ETPT) seront positionnés sur le périmètre de l’administration centrale afin de contribuer au renforcement de la sécurité des systèmes d’information.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 115 -->
 
 <!-- tableau id=p115-t136 pages=115 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4137,7 +4034,6 @@ Le nombre prévisionnel d’apprentis est fixé à 184 pour l’année scolaire 
 Le ratio gérants/gérés s’établit à 2,24 %, soit un niveau inférieur au RAP 2022 en raison du maintien des effectifs gérants et de l’augmentation des effectifs gérés (+447 ETP).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p116-t164 pages=116 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4197,7 +4093,6 @@ Le montant des prestations sociales et allocations diverses s’élève à 21,4�
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 117 -->
 
 La rubrique « Débasages de dépenses au profil atypique » d’un montant de -5,83 M€ hors CAS comprend notamment le versement des jours de CET (-9,22 M€), le paiement des mesures de restructuration ayant eu lieu en 2023 (-2,15 M€) ainsi que les dépenses liées à la GIPA (-2,52 M€).
 
@@ -4250,7 +4145,6 @@ La rubrique « Prestations sociales et allocations diverses - catégorie 23 »
 Le GVT positif, ou effet de carrière, est estimé à 1,57 % en 2024, ce qui représente une progression de la masse salariale de 20,04 M€ (soit 0,9 % de cette dernière). Le GVT négatif, ou effet de noria, est estimé à -12,76 M€ (soit -0,6 % de la masse salariale). Le GVT solde s’élève à 7,28 M€.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 En outre, la ligne « Mesures générale » comprend :
 
@@ -4313,7 +4207,6 @@ Pour information, le coût d’entrée chargé des agents contractuels hors aum�
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 119 -->
 
 Les mesures catégorielles intègrent trois types de mesures.
 
@@ -4348,7 +4241,6 @@ Les mesures statutaires :
 - une première annuité du plan de repyramidage du corps ;
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 - le passage de la catégorie B à la catégorie A des officiers au 1er janvier ;
 
@@ -4389,7 +4281,6 @@ Les mesures indemnitaires.
 L’action sociale de la mission « Justice » est entièrement financée par le programme 310 « Conduite et pilotage de la politique de la justice ».
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 121 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -4423,7 +4314,6 @@ Explications suivant les repères du tableau ci-dessus :
 5 et 7) Les dépenses d’entretien courant et d’entretien lourd ont été estimées sur la base du périmètre du document de politique transversale relatif à la politique immobilière de l’État.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -4461,7 +4351,6 @@ Le montant prévisionnel des AE qui restent à couvrir par des CP au 31 décembr
 - les loyers du titre 5 dus au titre des contrats de partenariat (lot 1 à 3, lots A et B du NPI et la maison d’arrêt de Paris-La Santé) pour 726,6 M€ ;
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 123 -->
 
 - les loyers du titre 3 dus au titre de l’engagement pluriannuel des baux pour les services pénitentiaires d’insertion et de probation ainsi que les directions interrégionales pour 64 M€ ainsi que les dépenses dévolues aux coûts de fonctionnement et de financement pour les établissements de partenariat public privé pour 76,5 M€ ;
 
@@ -4476,7 +4365,6 @@ Le montant prévisionnel des AE qui restent à couvrir par des CP au 31 décembr
 * le solde de 3,6 M€ concerne des restes à payer sur des dépenses d’intervention portant essentiellement sur le financement des actions de réinsertion organisées avec les partenaires de l’administration pénitentiaire.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -4514,7 +4402,6 @@ Afin d’assurer sa mission, l’administration pénitentiaire dispose d’un pa
 La décision d’aménagement de peine relève de la seule compétence de l’autorité judiciaire ; toutefois, l’administration pénitentiaire, chargée d’en assurer la mise en œuvre, travaille au développement des alternatives à l’incarcération, et notamment du placement sous surveillance électronique. Au 1er juillet 2023, le taux global d’aménagement de peine des personnes condamnées et écrouées s’élevait à 28,1 %.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 125 -->
 
 <!-- tableau id=p125-t146 pages=125 -->
 - **Titre** : La répartition des crédits pour cette action est la suivante :
@@ -4563,7 +4450,6 @@ Le développement des aménagements de peine et des mesures alternatives à l’
 La loi de programmation 2018-2022 et de réforme pour la justice du 23 mars 2019 a installé un véritable parcours de peine comportant systématiquement une fin de peine exécutée en dehors d’un établissement pénitentiaire par le biais d’un aménagement ou d’une libération sous contrainte.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 De surcroît, la loi 2021-1729 du 22 décembre 2021 pour la confiance dans l’institution judiciaire comporte la suppression des crédits automatiques de réduction de peines, une évolution des modalités de la libération sous contrainte et une limitation dans le temps de la détention provisoire correctionnelle favorisant ainsi le recours au bracelet électronique et au bracelet anti-rapprochement afin de limiter la détention provisoire pendant l’instruction.
 
@@ -4590,7 +4476,6 @@ Le mode de rémunération des structures d’accueil repose majoritairement sur 
 Ce prix de journée, établi en 2007 et non réévalué depuis, a été revalorisé en 2023 de 10 € pour permettre aux partenaires associatifs la couverture des charges de leurs structures d’hébergement.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 127 -->
 
 ##### SÉCURISATION ET MAINTENANCE DES SITES (139,4 M€ en AE et 120,7 M€ en CP)
 
@@ -4621,7 +4506,6 @@ Ces financements dédiés à la sécurisation des établissements pénitentiaire
 - la poursuite de la lutte contre les drones malveillants, pour 2,8 M€ en AE et CP. Le déploiement au sein des établissements pénitentiaires des systèmes de brouillages anti-drones permet de faire face au survol des bâtiments par des drones et d’endiguer cette menace par la neutralisation de leur trajectoire. A ce jour, 27 sites disposent d’équipements complets installés et fonctionnels et la fin de l’exercice 2023 supportera le déploiement de 45 dispositifs sur les 50 commandés initialement ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 - la poursuite de la sécurisation périmétrique des établissements pénitentiaires pour 1 M€ en AE et en CP ;
 
@@ -4668,7 +4552,6 @@ De plus, une provision pour demandes de travaux modificatifs (DTM) de 0,5 M€ 
 Enfin, une enveloppe est réservée aux loyers des DISP et SPIP à hauteur de 28,1 M€ en AE et 21,3 M€ en CP. Ces dépenses ont été regroupées dans l’activité « dépenses de l’occupant », auparavant identifiées sur l’action 4.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 129 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -4705,7 +4588,6 @@ Dans ce cadre, sont notamment envisagés en 2024 :
 Outre le maintien en conditions opérationnelles de l’existant, la dotation 2024 s’inscrit dans la mise en œuvre des politiques ministérielles de sécurisation et d’adaptation de la prise en charge des publics spécifiques. 11,5 M€ en AE et en CP sont dédiés à l’adaptation des locaux des services pénitentiaires d’insertion et de probation nécessaire à l’accueil des 1 500 nouveaux agents recrutés sur la période 2018-2022 pour améliorer la prise en charge des publics spécifiques.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 Enfin, 43 M€ en AE sont prévus pour le plan de rénovation énergétique.
 
@@ -4736,7 +4618,6 @@ Sa mise en œuvre a également généré des surcoûts et parfois des allongeme
 Dans le ressort de la DISP de Paris, une enveloppe de 5,9 M€ en CP est ouverte afin de poursuivre la réalisation du centre sécuritaire (regroupement des bases ERIS et cynotechnique, PREJ et ARPEJ) et du centre de formation francilien de Fleury-Mérogis.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 131 -->
 
 Les études préalables détaillées de la réhabilitation de Fresnes débuteront quant à elle en 2023 (50 M€).
 
@@ -4773,7 +4654,6 @@ Les crédits de paiement correspondant à la part des loyers relative aux coûts
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 #### ACTION (39,9 %)
 
@@ -4809,7 +4689,6 @@ L’administration pénitentiaire pilote la mise en œuvre des « parcours d’
 - des programmes d’insertion afin de répondre aux besoins des personnes placées sous-main de justice ;
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 133 -->
 
 - des programmes de prévention de la récidive (PPR) centrés sur le passage à l’acte, permettant d’assurer une prise en charge spécifique et collective de certains délinquants au regard de l’analyse des faits commis (délinquance sexuelle, violences familiales, etc.).
 
@@ -4840,7 +4719,6 @@ Le travail pénitentiaire comprend deux modes principaux d’exercice :
 - le travail pour le compte d’un donneur d’ordre extérieur ou de l’ATIGIP. Les dépenses de rémunération sont assumées par les donneurs d’ordre et ne sont pas imputées sur le programme 107 à l’exception de certaines cotisations patronales prises en charge par l’État. En revanche sont imputées sur le programme 107 les dépenses liées à des travaux immobiliers de remise aux normes des ateliers de travail (toiture, aération, alimentation électrique, protection contre les incendies, cloisons etc.).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 Pour accroître le volume et améliorer la qualité du travail rémunéré en établissement, l’ATIGIP développe en régie et dans le cadre du compte de commerce 909 une activité industrielle grâce au service de l’emploi pénitentiaire (SEP). De 43 ateliers début 2019, le SEP est passé à 54 début 2023 remplissant ainsi les objectifs fixés d’ouverture d’au moins 3 ateliers par an sur cette même période. 3 ateliers existants ont par ailleurs connu des extensions importantes et 4 projets d’ouverture de nouveaux ateliers ainsi que 2 projets d’extension sont actuellement en cours. L’objectif de démarrage de ces activités est fixé au 1er semestre 2024. Au-delà du renforcement des domaines de compétence traditionnels du SEP (confection, métallerie, menuiserie, etc.), le développement du SEP est axé vers des métiers en tension, favorisant l’insertion professionnelle des personnes détenues après leur libération, et correspondant aux appétences d’un public majoritairement jeune : le numérique, le service aux entreprises et le développement durable (économie circulaire, mobilité durable, croissance verte, énergies renouvelables, etc.).
 
@@ -4878,7 +4756,6 @@ La formation professionnelle des personnes détenues a été transférée aux r�
 L’action 2 ne contribue pas au plan de relance.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 135 -->
 
 <!-- tableau id=p135-t157 pages=135 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4918,7 +4795,6 @@ Le MGD 2016 couvre l’externalisation des services d’entretien et de maintena
 b) Les marchés de gestion déléguée dits MGD 2017 (2018-2024) :  122,3 M€ en CP en 2024
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 En 2017, les lots 2, 3, 7 et 8 du MGD 04, le MGD 51 (externalisation de la maintenance de Fleury-Mérogis) et le MGD 08 (à l’exception de l’établissement de Beauvais) ont fait l’objet d’un renouvellement dans le cadre de trois marchés distincts : MGD 2017-A, MGD 2017-B et MGD 2017-C.
 
@@ -4963,7 +4839,6 @@ Les MGD 21 ont été conclus en 2022. Le périmètre porte sur le renouvellemen
 Le périmètre des prestations comporte, pour les titulaires des MGD 21, des engagements de réduction des consommations d’énergie et des obligations relative à la mise en œuvre de la loi Loi « ÉGALIM » n° 2018-938 du 30 octobre 2018, volet « Transition agricole, alimentation et forêt » du plan de relance (2020) en ce qui concerne les prestations de restauration.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 137 -->
 
 Leur montant est estimé sur la base d’un taux d’indexation de 2 % par an (le marché est assorti d’une clause de sauvegarde). Au total, le coût des marchés MGD 21 s’élève à 1 810 M€ en AE en 2022.
 
@@ -5022,7 +4897,6 @@ Le MGD23 se compose donc des 4 lots suivants :
 Comme le MGD21, les MGD23 comportent, pour leurs titulaires, des engagements de réduction des consommations d’énergie et, s’agissant du lot 4, des obligations relatives à la mise en œuvre de la Loi « ÉGALIM » n° 2018-938 du 30 octobre 2018, volet « Transition agricole, alimentation et forêt » du plan de relance (2020) en ce qui concerne les prestations de restauration.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 Le MGD23 démarrera au 1er janvier 2024. Le coût des prestations prévues en 2024 dans le cadre du marché s’élève à 35,2 M€ en CP.
 
@@ -5057,7 +4931,6 @@ Ces mesures, se présentent comme suit :
 - sécurisation des SSI : 48,6 M€ en AE et 3,5 M€ en CP sont prévus afin de renforcer la sécurité informatique et les systèmes de vidéosurveillance des établissements des MGD1617, dans le cadre du renouvellement des marchés en MGD23-24, ainsi que des PPP, imposé par la loi de programmation militaire (LPM) ;
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 139 -->
 
 - impact de l’ouverture des nouveaux établissements sur les MGD 21-23-24-27 et CREM : 889 M€ en AE et 69,3 M€ en CP, serviront à couvrir les coûts de fonctionnement des nouveaux établissements et structures (SAS/QSL) du programme 15 000, pour les prestations d’entretien-maintenance et de services à la personne qui sont externalisées dans le cadre de marchés de gestion déléguée.
 
@@ -5088,7 +4961,6 @@ Cette dotation concerne principalement les fluides à hauteur de 84,4 M€ en A
 Par ailleurs, dans la continuité du plan de transformation numérique du ministère 2023-2027, d’importants projets informatiques se poursuivent dont le déploiement du numérique en détention (18,5 M€ en AE=CP). Cette mesure prévoit un accès aux technologies de l’information et de la communication afin de dématérialiser certaines démarches de la vie courante en détention (achat des produits de cantine, requêtes administratives, actualités de l’établissement) pour réduire la fracture numérique pour les personnes placées sous main de justice (PPSMJ) et améliorer les conditions de détention et d’exercice des personnels de surveillance en facilitant leurs tâches administratives .
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 ##### SANTÉ DES DÉTENUS : 4,8 M€ en AE et en CP
 
@@ -5113,7 +4985,6 @@ Cette réforme a été traduite au sein de la loi pour la confiance dans l’ins
 La loi pour la confiance dans l’institution judiciaire du 22 décembre 2021 permet, à cet effet, de rapprocher le travail pénitentiaire du travail tel qu’il existe à l’extérieur pour mieux préparer la réinsertion des personnes sortant de détention et de lutter contre la récidive. Cela passe par l’amélioration des conditions de travail des détenus en créant une relation de de travail de nature contractuelle. La durée du temps de travail ainsi que l’instauration de droits sociaux attachés au travail en détention participent d’une meilleure préparation à l’insertion professionnelle à l’issue de la période de détention. C’est dans ce but qu’un contrat d’emploi pénitentiaire à durée déterminée ou indéterminée a été institué. Cette réforme induit également une refonte de l’assurance-vieillesse, de l’assurance-maladie, de l’assurance-chômage, des cotisations accident de travail et maladie professionnelle pour les travailleurs détenus. Par ailleurs, elle permettra aux détenus de bénéficier du compte personnel de formation (CPF) et du compte d’engagement citoyen (CEC). Cette évolution des droits des personnes détenues en situation de travail résulte d’une ordonnance. L’entrée en vigueur des droits afférents est prévue, compte tenu de la publication des textes d’application, entre janvier et juillet 2024 en fonction des droits considérés.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 141 -->
 
 Insertion professionnelle des personnes détenues :  20,5 M€ en AE et en CP
 
@@ -5152,7 +5023,6 @@ Un ensemble de chantiers, permettant une action cohérente sur l’ensemble du c
 - mise à disposition d’outils de communication à destination des référents locaux en charge du travail pénitentiaire et de la formation professionnelle et organisation d’évènements de promotion du travail pénitentiaire (tour de France du travail pénitentiaire, notamment).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 Au soutien de l’ensemble de ces actions, ainsi que le prévoit le texte de création de l’ATIGIP, le développement d’une plateforme numérique (dénommée IPRO 360°), à l’instar de ce qui est déjà réalisé pour le TIG, le travail non rémunéré et pour le placement extérieur, est opéré. Ce nouvel applicatif, ouvert à tous les acteurs et partenaires de l’insertion professionnelle des PPSMJ (professionnels de la PJJ et de la DAP, JAP et JE, Éducation nationale, régions, Pôle Emploi, entreprises, secteur associatif…), permet déjà le partage d’information et la coordination efficace des actions en cours et à venir. Depuis l’été 2021, une cartographie, permettant de visualiser l’ensemble des ateliers pénitentiaires et des possibilités d’implantations pour les entreprises, est ouverte sur internet. Depuis le 1er trimestre 2022, une cartographie de l’ensemble des activités de travail et de formation est disponible pour les professionnels du ministère de la Justice et un module de prospection a été créé. Son accès a été élargi en 2023 aux personnes détenues et aux partenaires avec l’arrivée d’un portail dédié permettant à ces derniers de gérer, de manière dématérialisée, l’ensemble de leurs relations avec le ministère de la Justice. Un dossier professionnel de la personne détenue permettant à chaque personne détenues de disposer des documents utiles à sa réinsertion professionnelle (coffre-fort numérique) sera par ailleurs mis à disposition dans le courant de l’année 2024.
 
@@ -5175,7 +5045,6 @@ Les SPIP développent des prises en charges collectives dans le cadre de program
 Par ailleurs, 10 M€ en AE et en CP seront consacrés à la réforme du travail pénitentiaire, à travers la mise en œuvre du statut du détenu travailleur et 51,1 M€ en AE et en CP du service général seront destinés à l’accompagnement des PPSMJ : réinsertion professionnelle, accompagnement social, préparation à la sortie et prévention de la récidive.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 143 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -5209,7 +5078,6 @@ Les crédits retracés au sein de l’action 4 permettent de financer deux types
 - les moyens de fonctionnement de l’administration centrale, des sièges des directions interrégionales des services pénitentiaires et des services pénitentiaires d’insertion et de probation, ainsi que le budget de l’École nationale d’administration pénitentiaire (ENAP) et des deux services à compétence nationale (l’agence du travail d’intérêt général et de l’insertion professionnelle et le service national du renseignement pénitentiaire) ;
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 - la formation des personnels comporte elle-même deux volets, la formation initiale, prise en charge par l’ENAP, et la formation continue, essentiellement assurée par les directions interrégionales, ainsi que par l’ENAP pour certains publics ciblés ou certaines actions relevant de la mise en œuvre des politiques nationales.
 
@@ -5261,7 +5129,6 @@ Concernant les autres types de dépenses :
 - 4,5 M€ en AE=CP serviront à financer les congés bonifiés des agents de la DAP ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 145 -->
 
 - 4,8 M€ en AE=CP sont budgétés pour les dépenses dédiées aux centres de jour. Ce budget a été fortement abondé en 2023 à la suite de la mise en œuvre d’un marché en 2022 permettant de doubler le nombre de places d’accueil des centres.
 
@@ -5306,12 +5173,10 @@ ECOLE NATIONALE D’ADMINISTRATION PENITENTIAIRE (ENAP) : 36,6 M€ en AE = CP
 L’ENAP assure la formation initiale de l’ensemble des personnels pénitentiaires et organise des actions de formation continue à leur profit.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 L’établissement, opérateur de l’État, reçoit une subvention pour charges de service public (SCSP) de 36,6 M€ afin de couvrir ses dépenses de fonctionnement et de personnel. Cette dernière a été revalorisée en 2023 puis en 2024 compte tenu de la progression du plan de charge de l’École et des coûts de fonctionnement impactés par l’inflation.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Administration pénitentiaire Programme n° 107 147 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5343,7 +5208,6 @@ L’établissement, opérateur de l’État, reçoit une subvention pour charges
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Administration pénitentiaire Programme n° 107 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p148-t140 pages=148 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5363,7 +5227,6 @@ L’établissement, opérateur de l’État, reçoit une subvention pour charges
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Administration pénitentiaire Opérateurs Programme n° 107 149 -->
 
 ## Opérateurs
 
@@ -5404,7 +5267,6 @@ L’actuel directeur de l’ENAP a été nommé par décret du 28 mars 2022. La 
 Le COP 2022-2025, qui souligne et décline les évolutions que l’ENAP doit mener afin de poursuivre ces objectifs, est en cours de finalisation.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Administration pénitentiaire Programme n° 107 Opérateurs PLF 2024 -->
 
 ##### Perspectives 2024
 
@@ -5445,7 +5307,6 @@ En ce qui concerne les projets d’investissement prévus en 2024 et dans les an
 La prévision 2024 de la SCSP (36,6 M€) augmente de 0,7 M€ par rapport à la LFI 2023. Cette augmentation se justifie par le recrutement de 3 ETPT supplémentaires, la prise en compte du rendez-vous salarial 2023 et l’augmentation significative de certaines dépenses de fonctionnement (cf. supra), notamment en lien avec l’évolution du coût des matières premières (fluides, restauration, etc.), la maintenance et l’entretien des structures, ainsi que l’adaptation à l’évolution des besoins de formation (évolution des structures pédagogiques et d’accueil des élèves).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Administration pénitentiaire Opérateurs Programme n° 107 151 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5479,7 +5340,6 @@ La hausse des emplois sous plafond rémunérés par l’ENAP, à hauteur de 3 
 ##### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection judiciaire de la jeunesse Programme n° 182 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5518,7 +5378,6 @@ Plus largement, outre la réécriture de son référentiel des pratiques éducat
 Le milieu ouvert garantit la cohérence du suivi du mineur par la désignation d’un éducateur référent. Présents dans les juridictions (permanence éducative, audiences), dans l’environnement familial du mineur, dans les structures d’hébergement et en détention, les professionnels du milieu ouvert sont en première ligne dans la mise en œuvre du CJPM. Le renforcement éducatif et de cohérence du parcours des mineurs que porte la réforme dépendent de leurs pratiques professionnelles. Après 2 ans d’entrée en vigueur du CJPM, un contrôle thématique national a été mené pour mesurer l’impact de la réforme sur le fonctionnement des services de milieu ouvert. La DPJJ devra en tirer les enseignements et travailler sur les modalités d’organisation des services.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Protection judiciaire de la jeunesse Programme n° 182 155 -->
 
 La mission ministérielle d’audit interne de l’Inspection générale de la Justice a conduit la DPJJ à ouvrir des travaux pour déterminer les indicateurs qualitatifs d’activité et de performance pour évaluer l’action des professionnels de milieu ouvert et allouer les ressources utiles à cette mission.
 
@@ -5559,7 +5418,6 @@ Face à ce défi, la DPJJ doit mener une stratégie RH offensive :
 La constitution d’une réserve ouverte à des agents retraités de la PJJ et à la société civile apportera un soutien aux équipes en difficulté, en sus de professionnels remplaçants, du recours encadré à l’intérim et de tous les outils déjà existants : accompagnement, coaching ...
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection judiciaire de la jeunesse Programme n° 182 Présentation stratégique PLF 2024 -->
 
 - Des moyens mieux alloués en fonction de besoins mieux appréciés
 
@@ -5598,7 +5456,6 @@ Au niveau départemental, la DPJJ participe aux instances de prévention de la d
 La DPJJ doit conforter sa place de pilote de projets et travaux relatifs à la justice des mineurs pour garantir une meilleure cohérence de l’action éducative et rendre plus lisible la politique menée par le ministère de la Justice.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Protection judiciaire de la jeunesse Programme n° 182 157 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -5617,7 +5474,6 @@ La DPJJ doit conforter sa place de pilote de projets et travaux relatifs à la j
 ##### INDICATEUR 2.1 : Taux d'occupation et de prescription des établissements
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection judiciaire de la jeunesse Programme n° 182 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5636,7 +5492,6 @@ Les situations d’insertion prises en compte concernent désormais les jeunes s
 Les premiers résultats pourront être publiés fin 2023. Les prévisions 2024-2026 ont été actualisées au regard de la réalisation et du contexte 2022-2023.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection judiciaire de la jeunesse Programme n° 182 159 -->
 
 De nouvelles évolutions concernant la performance ne sont pas envisagées à court terme. En revanche, à l’occasion de la remise en service du panel des mineurs concernant l’indicateur lié à la récidive et à la réitération, à l’issue du déploiement du lot 2 de PARCOURS en 2024, la DPJJ sera mieux a même de proposer une rénovation des indicateurs actuellement retenus.
 
@@ -5653,7 +5508,6 @@ La place des activités est également réaffirmée pour favoriser l’individu
 L’indicateur, à travers l’évolution du taux d’inscription dans un dispositif, qu’il soit de droit commun (relevant de l’éducation nationale ou de l’insertion et de la formation professionnelle) ou plus spécialisé pour les mineurs qui ne pourraient y accéder dans l’immédiat, permet de mesurer l’atteinte de cet objectif. L’accord-cadre de partenariat pour l’insertion sociale et professionnelle des jeunes pris en charge signé le 7 mars 2017 entre le ministère du travail, de la justice et l’Union nationale des missions locales dont des travaux de renouvellement sont en cours, ainsi que la circulaire de partenariat entre la direction générale de l’enseignement scolaire et la DPJJ, signée le 3 juillet 2015, permettent de conforter ces objectifs. Cette circulaire est accompagnée d’une note d’instruction de la DPJJ en date du 23 juillet 2015, qui comporte des indicateurs d’évaluation de la mise en œuvre du partenariat.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection judiciaire de la jeunesse Programme n° 182 Objectifs et indicateurs de performance PLF 2024 -->
 
 La loi n° 2019-222 de programmation 2018-2022 et de réforme pour la justice, votée le 23 mars 2019, prévoit un aménagement de la fin de placement en centre éducatif fermé (CEF) qui constitue un moment délicat. En effet, la sortie du CEF peut être déstabilisante et nécessite la préparation de la sortie, le cadre très contraignant du placement laissant place à un cadre plus souple.
 
@@ -5693,7 +5547,6 @@ Cet indicateur mesure la réactivité dans la mise en œuvre des décisions judi
 - Le sous-indicateur 1 est relatif à l’ensemble des mesures de milieu ouvert confiées au secteur public et au secteur associatif. Il porte sur les délais strictement imputables aux services éducatifs. Ce sous-indicateur est un agrégat qui porte sur une quinzaine de mesures parmi lesquelles seules les réparations et les mesures d’activité de jour peuvent aujourd’hui être confiées au SAH;
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection judiciaire de la jeunesse Programme n° 182 161 -->
 
 - Dans le détail, certaines sont mises en œuvre plus rapidement que d’autres. Les délais de prise en charge sont inférieurs à la cible, pour les contrôles judiciaires (8,3 jours), les sursis probatoires (6,1 jours), les suivis socio-judiciaires (3.6 jours), les travaux d’intérêt général (4,5 jours), les mesures éducatives judiciaires (5,8 jours), les mesures éducatives judiciaires provisoires (8,8 jours), les aménagements de peine (1 jour). Ils dépassent la cible pour les suivis jeunes majeurs (13 jours), les réparations (21,7 jours), les stages de citoyenneté (26,3 jours), les stages stupéfiants (15.1 jours).
 
@@ -5722,7 +5575,6 @@ Mode de calcul : ratio entre le nombre de mineurs pris en charge par les servi
 TIG : travaux d’intérêt général
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Protection judiciaire de la jeunesse Programme n° 182 Objectifs et indicateurs de performance PLF 2024 -->
 
 Source des données : dans l’attente du déploiement du lot 2 de PARCOURS, recensement manuel mensuel dans les unités éducatives de milieu ouvert (UEMO) du secteur public depuis les dossiers des jeunes réalisé deux fois par an en juin et en octobre. La première collecte de données aura lieu à l’automne 2022 pour le RAP 2023, celle pour le premier semestre 2023 est en cours
 
@@ -5747,7 +5599,6 @@ Pour renforcer la performance de ces dispositifs, elle conforte le caractère op
 Enfin, conservant sa compétence pour préparer les jeunes les plus éloignés des dispositifs de droit commun à leur insertion notamment dans les unités éducatives d’activité de jour (UEAJ), la PJJ veille à la construction de passerelles et à l’articulation de son intervention avec l’ensemble des acteurs tels que ceux du service public régional de l’orientation et des politiques publiques afférentes, afin de rendre opérationnelle l’inscription dans les dispositifs de droit commun. Les publics sous main de justice font l’objet d’une attention renforcée dans les politiques interministérielles d’inclusion sociale, en particulier celles tournées vers la jeunesse. Ils sont notamment priorisés aux côtés d’autres publics fragiles dans les dispositifs d’accompagnement social et d’accès au droit commun. Les jeunes sous protection judiciaire cumulent en effet de nombreuses difficultés familiales et sociales. Leur profil est également marqué par des ruptures scolaires, un manque de qualification et souvent l’absence d’un projet professionnel défini. L’accompagnement proposé dans un cadre pénal vise prioritairement la réinsertion scolaire et professionnelle de ces jeunes et leur inscription dans les dispositifs de droit commun à même de garantir de manière pérenne leur insertion sociale (santé, accès aux droits, accès au logement).
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection judiciaire de la jeunesse Programme n° 182 163 -->
 
 À cet effet, le développement des partenariats est un des facteurs de réussite des actions conduites. Ainsi, en déclinaison des préconisations et chantiers interministériels en faveur des jeunes, plusieurs textes signés par les ministres de l’Éducation nationale et de la Justice témoignent d’une volonté de rapprochement interinstitutionnel.
 
@@ -5766,7 +5617,6 @@ Elle a également été impliquée dans le déploiement de l’expérimentation 
 Dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, le Président de la République a annoncé sa volonté de mettre en place une obligation de formation jusqu’à 18 ans, dans le prolongement de l’obligation d’instruction jusqu’à 16 ans. Cette obligation de formation a été inscrite dans la loi pour une école de la confiance adoptée le 4 juillet 2019. La DPJJ a souhaité participer et a été associée aux travaux interministériels pilotés par la délégation interministérielle à la prévention et à la lutte contre la pauvreté en lien avec le ministère de l’éducation nationale et le ministère du travail, de l’emploi et de l’insertion, pour porter au mieux les enjeux du public sous protection judiciaire et mineurs détenus de 16 à 18 ans dans le cadre de la mise en œuvre de cette nouvelle obligation (Contribution au décret de mise en œuvre, à l’instruction interministérielle et aux outils de déploiement ainsi qu’aux instances de gouvernance mises en place pour suivre la mise en œuvre). L’association de la DPJJ et de ses services déconcentrés à l’accompagnement de la mise en œuvre de l’obligation de formation doit se poursuivre à travers notamment la participation de l’ensemble des échelons aux instances de gouvernance et de manière plus opérationnelle par la participation des professionnels aux plates-formes de suivi et d’appui aux décrocheurs (PSAD).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Protection judiciaire de la jeunesse Programme n° 182 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR mission
 
@@ -5808,7 +5658,6 @@ La durée du placement est inférieure à 6 mois dans 82 % des cas et même à 
 Pour y remédier, la loi de programmation a introduit l’accueil temporaire hors les CEF, afin de prévenir la survenue d’incidents et d’anticiper la fin des placements.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection judiciaire de la jeunesse Programme n° 182 165 -->
 
 Le sous-indicateur 2 relatif à la durée des mesures terminées de placement en UEHC est spécifique au secteur public. La durée moyenne de placement en UEHC est de 4 mois en 2022 et 3,5 mois au premier semestre 2023.
 
@@ -5845,7 +5694,6 @@ Comme il s’agit d’un nouvel indicateur pour le PAP 2023, les données pour 2
 2022 est de 62 % et de 63 % au 1er semestre 2023. . En raison de l’accent actuellement mis sur la formation et la sensibilisation des juges des libertés et de la détention à la spécificité du public mineurs, la cible 2024 est fixée à 55 %. A terme, l’objectif est bien celui d’une inversion de la tendance, avec une proportion de mineurs détenus provisoirement inférieure à 50 % des mineurs incarcérés. A noter que sur certains territoires, la répartition entre les mineurs prévenus et condamnés tend déjà vers cet objectif, avec une proportion proche de 50 %. Malgré des réalités et des problématiques différentes selon les territoires, une analyse plus « macro » des pratiques de certaines juridictions concernant le recours à la détention provisoire et à l’audience unique pourrait aider à atteindre cet objectif à moyen terme à l’échelon national. Enfin, la formation aux aménagements de peine et l’intégration progressive dans les pratiques des professionnels du possible recours à l’assignation à résidence sous surveillance électronique en alternative à la détention provisoire devrait également contribuer à réduire la part de mineurs prévenus dans les mineurs incarcérés.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Protection judiciaire de la jeunesse Programme n° 182 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 2 – Optimiser l'emploi des moyens humains, financiers et matériels
 
@@ -5883,7 +5731,6 @@ Sources des données à partir de l’année 2021 : Infocentre PJJ alimenté av
 Cet indicateur d’efficience décrit l’utilisation des équipements des services de la protection judiciaire de la jeunesse en matière de placement.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection judiciaire de la jeunesse Programme n° 182 167 -->
 
 Le taux d’occupation en journées réalisées traduit le taux de présence des jeunes (incluses les absences inférieures à 48 heures) dans les établissements au regard des capacités opérationnelles. Il n’est pas destiné à atteindre 100 % afin d’une part, de garantir la capacité d’accueil d’urgence, et d’autre part, du fait des contraintes inhérentes à l’accueil d’un public particulièrement difficile (notamment les fugues, les incarcérations…).
 
@@ -5896,7 +5743,6 @@ Dans le cadre de ses nouvelles orientations et du plan d’action placement, la 
 La mise en place d’un nouveau tableau de bord trimestriel, la valorisation de la diversification des modes de prise en charge y compris dans des établissements collectifs, et les travaux en cours qui ont pour but d’harmoniser et fiabiliser le décompte des places opérationnelles en hébergement, permettront certainement d’améliorer les taux d’occupation.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Protection judiciaire de la jeunesse Programme n° 182 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5933,7 +5779,6 @@ La mise en place d’un nouveau tableau de bord trimestriel, la valorisation de 
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Protection judiciaire de la jeunesse Programme n° 182 169 -->
 
 <!-- tableau id=p169-t227 pages=169 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -5963,7 +5808,6 @@ La mise en place d’un nouveau tableau de bord trimestriel, la valorisation de 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Protection judiciaire de la jeunesse Programme n° 182 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p170-t225 pages=170 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -5992,7 +5836,6 @@ La mise en place d’un nouveau tableau de bord trimestriel, la valorisation de 
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 171 -->
 
 ## Justification au premier euro
 
@@ -6032,7 +5875,6 @@ Pour 2024, les centres éducatifs fermés (CEF), les centres éducatifs renforc�
 La répartition par nature de dépenses du HT2 peut varier d’une année à l’autre en fonction de dépenses ponctuelles comme l’achat de véhicules, de matériels informatiques ou des travaux d’entretien courant dont les montants sont par nature irréguliers voire imprévisibles (dégradations conjoncturelles).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 Le coût budgétaire du placement par type de structure du secteur public est relativement stable en crédits HT2 par rapport aux prévisions de charges qui avaient été présentées au PAP 2023 : +0,5 % pour les CEF et les UEHC et -0,3 % pour les CER.
 
@@ -6085,7 +5927,6 @@ Les dépenses du hors titre 2 sont estimées à 5,3 M€ (13 % du coût budgé
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 173 -->
 
 ##### CENTRES ÉDUCATIFS RENFORCÉS
 
@@ -6134,7 +5975,6 @@ Les dépenses hors titre 2 s’élèvent à 0,6 M€ dont 0,1 M€ au titre de
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 ##### UNITÉS ÉDUCATIVES D’HÉBERGEMENT COLLECTIF
 
@@ -6179,7 +6019,6 @@ Les dépenses hors titre 2 s’élèvent à 0,6 M€ dont 0,1 M€ au titre de
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 175 -->
 
 ##### PRIX D’UNE PLACE PAR JOUR ET PAR TYPE DE STRUCTURE DU SECTEUR PUBLIC
 
@@ -6214,7 +6053,6 @@ Un centre éducatif fermé comporte 12 places soit 216 places au total (pour 18 
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -6259,7 +6097,6 @@ HYPOTHÈSE DE SORTIES
 Toutes catégories confondues, 1 512 sorties sont prévues, dont 134 au titre des départs en retraite.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 177 -->
 
 La prévision de retraite (134 ETP), repose sur la population estimée en stock en N+1 multiplié par le pourcentage de retraités constatés et prévus dans l’année N par catégorie d’emploi, tranche d’âge et par sexe (prévision de population N+1 x % de retraités de l’année N).
 
@@ -6303,7 +6140,6 @@ Toutes catégories confondues, 1 604 entrées sont prévues, dont 509 au titre 
 Les effectifs régionaux recouvrent les effectifs des sièges des neuf directions interrégionales. Les services départementaux comprennent les sièges des directions territoriales, ainsi que les services éducatifs. Les effectifs de l’École nationale de la protection judiciaire de la jeunesse (ENPJJ) sont pris en compte dans la ligne « Autres ».
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p178-t136 pages=178 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -6355,7 +6191,6 @@ Administrant et gérant : effectifs en services déconcentrés et en administr
 Organisant la formation : effectifs en services déconcentrés et en administration centrale de la PJJ (P182) consacrés à la formation.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 179 -->
 
 Consacrés aux conditions de travail : effectifs en services déconcentrés et en administration centrale de la PJJ consacrés aux conditions de travail, à la qualité de vie au travail, à l’hygiène et à la sécurité (P182), ainsi qu’un pro rata des effectifs du secrétariat général consacré à l’action sociale (P310).
 
@@ -6421,7 +6256,6 @@ Le montant des prestations sociales et allocations diverses s’élève à 8,8 
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » (-1,21 M€) comprend :
 
@@ -6458,7 +6292,6 @@ La ligne « Autres » de la rubrique « Autres variations des dépenses de pe
 -la mise en paiement d’astreintes éducatives afin d’expérimenter la désignation d’un personnel éducatif d’astreinte dans les établissements de placement (0,08 M€).
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 181 -->
 
 La ligne « Prestations sociales et allocations diverses - catégorie 23 » diminue quant à elle de -0,18 M€.
 
@@ -6514,7 +6347,6 @@ Concernant la catégorie des Magistrats de l’ordre judiciaire, le coût de sor
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 Les mesures catégorielles se décomposent en trois types de mesures.
 
@@ -6553,7 +6385,6 @@ Les mesures catégorielles se décomposent en trois types de mesures.
 l’harmonisation et la revalorisation du RIFSEEP pour 0,8 M€, l’IFSE des agents de catégorie C pour 0,2 M€, l’IFSE vie du dispositif revalorisation du forfait mobilité des corps communs pour 0,04 M€, l’IFSE vie du dispositif revalorisation quadriennale des corps communs pour 0,1 M€, le plan de requalification du personnel administratif permettant l’accès d’agents de catégorie C à la catégorie B pour 0,02 M€ en mesure indemnitaire, la revalorisation des agents contractuels des corps communs pour 0,2 M€.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 183 -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
@@ -6595,7 +6426,6 @@ L’action sociale de la mission « Justice » est entièrement financée par 
 \8. L’augmentation significative de ce ratio traduit l’effort mis sur les remises en état et les réhabilitations de biens domaniaux nécessaires à la mission.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 Le parc immobilier de la Direction de la protection judiciaire de la jeunesse (DPJJ) est un outil essentiel pour la mise en œuvre des actions éducatives auprès des mineurs pris en charge. Il constitue le cadre de vie quotidien d’une partie d’entre eux et revêt un caractère structurant.
 
@@ -6620,7 +6450,6 @@ Dans le cadre de son agenda d’accessibilité programmé (Ad’AP), la DPJJ pou
 Enfin, les conditions de santé et de sécurité au travail (SST) restent une préoccupation majeure et leur amélioration continue doit être un objectif permanent. Les directions interrégionales assurent une surveillance constante de l’état bâtimentaire de leurs locaux, notamment ceux accueillants du public (ERP), veillent à la mise à jour des contrôles obligatoires (amiante, radon) et à effectuer les travaux qui s’imposent.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 185 -->
 
 ### Dépenses pluriannuelles
 
@@ -6670,7 +6499,6 @@ L’évaluation des engagements non couverts par des paiements au 31 décembre 2
 - 2,5 M€ par des CP 2027 ;
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 -1,5 M€ pour couvrir les restes à payer au titre des interventions de titre 6 qui seront intégralement couverts par des CP 2024 ;
 
@@ -6727,7 +6555,6 @@ Au-delà de 2027, il restera 37,9 M€ de restes à payer répartis comme suit�
 -18,6 M€ correspondant aux engagements restant à couvrir sur des investissements immobiliers (dépenses du propriétaire).
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 187 -->
 
 ### Justification par action
 
@@ -6759,7 +6586,6 @@ L’investigation est un acte d’instruction codifié (champ pénal) ou d’inf
 La mise en œuvre interdisciplinaire de l’investigation est assurée par des éducateurs, des assistants de service social et des psychologues. Le respect du principe du débat contradictoire s’impose dans l’exercice de la mesure d’investigation.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 Les crédits rattachés à cette action comprennent le financement d’établissements du secteur public et du secteur associatif habilité. Les établissements du secteur public de la protection judiciaire de la jeunesse peuvent assurer l’ensemble des mesures prescrites par l’autorité judiciaire. Les établissements du secteur associatif réalisent des mesures de placement hors du milieu familial, de réparation ou d’activité de jour.
 
@@ -6813,7 +6639,6 @@ La justification au premier euro est présentée en cinq blocs de dépenses corr
 - crédits du secteur public – immobilier dépenses du propriétaire (titre 5) : 43,1 M€ en AE et 24,9 M€ en CP.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 189 -->
 
 <!-- tableau id=p189-t159 pages=189 -->
 - **Titre** : Concernant la prise en charge des mineurs par le secteur public, les dépenses hors titre 2 de l’action 1, tous titres confondus et par destination se répartissent comme suit :
@@ -6846,7 +6671,6 @@ Il s’agit de dépenses de fonctionnement (titre 3) estimées à 36,9 M€ en 
 Cette brique comprend également des dépenses d’investissement (titre 5) à hauteur de 4 M€ en AE et en CP. Elles correspondent à l’acquisition de véhicules automobiles, en remplacement des véhicules de plus de 7 ans d’âge avec un objectif de 90 % du renouvellement en véhicules électriques en application des orientations gouvernementales conformément à la circulaire du Premier Ministre n° 6225/SG du 13 novembre 2020 relative à la nouvelle gestion des mobilités pour l’État.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 CRÉDITS DU SECTEUR PUBLIC TITRE 6 - INTERVENTION : 22,5 M€ EN AE ET CP
 
@@ -6873,7 +6697,6 @@ Ainsi, la DPJJ poursuit un effort d’investissement significatif par la réalis
 Au regard des besoins de remise à niveau spécifiques observés sur le patrimoine francilien de la PJJ, l’enveloppe ouverte en 2023 est complétée de 1 M€ en AE et CP en 2024 afin de réaliser un schéma directeur des sites de la PJJ en Île-de-France pour en améliorer la connaissance et établir plusieurs scénarios d’intervention qui donneront lieu à des opérations immobilières, et pour répondre aux besoins d’ores et déjà identifiés, notamment ceux du site historique de la Ferme de Champagne à Savigny-sur-Orge.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 191 -->
 
 En 2024, 1,07 M€ en CP sont également ouverts pour la poursuite du programme de construction de 5 nouveaux centres éducatifs fermés du secteur public, afin de compléter le dispositif de prise en charge des mineurs confiés à la DPJJ et de renforcer l’offre alternative à l’incarcération. Ces crédits, tenant compte de l’évolution de l’indice du coût de la construction, seront dédiés à la fin des travaux du CEF de Charente-Maritime, dont la livraison est programmée en avril 2024, aux études de maîtrise d’œuvre des CEF de Haute-Saône, de l’Oise et du Pas-de-Calais.
 
@@ -6910,7 +6733,6 @@ Ces crédits correspondent aux prestations réalisées par les établissements e
 Le coût de ces prestations recouvre pour chaque établissement et service l’ensemble des dépenses de personnel, de fonctionnement, mais également d’investissements, de provisions, de frais de siège et de charges financières.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 En matière de prise en charge en milieu ouvert (réparation pénale, médiation, mesure d’accueil de jour, stage) ou d’investigation éducative, cette charge financière est sensible à la variation de l’activité. C’est également le cas des placements dans les établissements autorisés conjointement avec les conseils départementaux : il s’agit de places mobilisables en fonction des ordonnances de placement des magistrats, donnant lieu à facturation.
 
@@ -6947,7 +6769,6 @@ Les dépenses rattachées à l’exercice sont donc présentées ci-après selon
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 193 -->
 
 <!-- tableau id=p193-t128 pages=193 -->
 | Prévision des charges rattachées à l’exercice 2024 | Prévision des charges rattachées à l’exercice 2024 › Coût budgétaire (par place et par jour) › Volume nombre de places | Coût budgétaire (par place et par jour) › Charge › AE | Coût budgétaire (par place et par jour) › Charge › CP | Coût budgétaire (par place et par jour) › Coût › € |
@@ -6992,7 +6813,6 @@ D’un point de vue comptable, sont distinguées au sein des budgets des établ
 - Les dépenses afférentes à la structure (groupe 3).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 En fonction des types de prise en charge et de la nature des établissements, la répartition entre catégories de dépenses diffère ; ainsi, à partir de l’analyse des budgets prévisionnels 2019, les dépenses de personnel représentent par exemple en moyenne 68 % du coût d’un centre éducatif fermé (CEF) associatif contre 81 % du coût d’un service d’investigation éducative (SIE) :
 
@@ -7030,7 +6850,6 @@ Les directions interrégionales assurent, sur le ressort de l’interrégion, la
 Les directions territoriales pilotent la mise en œuvre des orientations, assurent la mise en place des articulations institutionnelles permettant la réalisation des parcours des jeunes confiés par l’autorité judiciaire et inscrivent la PJJ dans la gouvernance locale de la protection de l’enfance. Elles garantissent ainsi l’implication de la PJJ dans les dispositifs de politiques publiques. Elles sont les interlocutrices des juridictions pour mineurs et des conseils départementaux dans le domaine de la protection de l’enfance et participent à la coordination des acteurs de la justice des mineurs.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 195 -->
 
 Les services déconcentrés jouent un rôle important dans le domaine des politiques publiques : cela concerne les dispositifs départementaux (cellule justice ville, Conseil départemental de prévention de la délinquance, Comité départemental de sécurité, opération ville-vie-vacances, Plan départemental de prévention de la délinquance) et les dispositifs locaux (Conseil local de sécurité et prévention de la délinquance, Contrat local de sécurité, Cellule de veille éducative, Comité d’éducation à la santé et à la citoyenneté, Contrat urbain de cohésion sociale, Programme de réussite éducative, etc.). Ils s’inscrivent dans les politiques publiques utiles aux prises en charge conformément à la note du 24 novembre 2017 (Santé, insertion scolaire et professionnelle, prévention de la radicalisation, logement).
 
@@ -7071,7 +6890,6 @@ L’enveloppe de crédits demandée pour 2024 augmente de 50 % en AE (+9,5 M�
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 CRÉDITS DU SECTEUR PUBLIC HORS IMMOBILIER : 10,3 M€ EN AE et 10,1 M€ en CP
 
@@ -7112,7 +6930,6 @@ Le reste des crédits couvre :
 Ces montants tiennent compte des marchés pluriannuels.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 197 -->
 
 #### ACTION (3,9 %)
 
@@ -7158,7 +6975,6 @@ En matière d’enseignement supérieur, la PJJ met actuellement en œuvre quatr
 - un diplôme universitaire « Droits des enfants et pratiques professionnelles » proposé par l’ENPJJ et l’Université d’Angers.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2024 -->
 
 Par ailleurs, une convention avec l’université Lille 2, mention politique publique et jeunesse en difficulté, prévoit des enseignements théoriques de 450 heures, répartis en 5 modules :
 
@@ -7215,7 +7031,6 @@ L’ENPJJ assure enfin une politique éditoriale avec plusieurs revues spéciali
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 199 -->
 
 CRÉDITS DU SECTEUR PUBLIC HORS IMMOBILIER : 8,4 M€ EN AE ET EN CP
 
@@ -7256,7 +7071,6 @@ Ces crédits de titre 3 doivent permettre de faire face aux dépenses :
 ##### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Accès au droit et à la justice Programme n° 101 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7293,7 +7107,6 @@ Enfin, en 2024 le dispositif de recouvrement des rétributions qui ont été ver
 ##### Le système d’information de l’aide juridictionnelle (SIAJ), dont le déploiement dans les tribunaux judiciaires de France métropolitaine est achevé, entrera en service en 2024 dans les juridictions judiciaires d’Outre-mer. D’ores
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Accès au droit et à la justice Programme n° 101 203 -->
 
 et déjà, le SIAJ permet de simplifier et dématérialiser de bout en bout le traitement de l’aide juridictionnelle au sein des juridictions et offre au justiciable un site internet lui permettant de déposer et de suivre sa demande d’aide juridictionnelle. Il recevra en 2024 de nouvelles fonctionnalités.
 
@@ -7314,7 +7127,6 @@ L’aide aux victimes d’infractions pénales bénéficiera en 2024 d’un budg
 Éléments majeurs pour résoudre des difficultés que peut rencontrer une part importante de la population, la médiation familiale et les espaces de rencontre parent(s)/enfant(s) constituent une réponse adaptée aux conflits susceptibles de se développer dans la sphère familiale. Ils contribuent à maintenir les liens familiaux malgré les séparations ou les divorces. Environ 310 structures offrent des prestations dans ces domaines. L’objectif de ce réseau est de favoriser un règlement apaisé des conflits familiaux (médiation familiale) et la préservation des liens entre un enfant et son ou ses parent(s) dans des situations où ces derniers ne peuvent l’accueillir à leur domicile (espaces de rencontre). Le ministère de la justice conduit cette politique de soutien à la parentalité en partenariat avec la caisse nationale des allocations familiales (CNAF), dans le cadre d’une convention d’objectifs et de gestion (COG) entre l’État et la CNAF, qui a été renouvelée le 10 juillet 2023 pour la période 2023-2027.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Accès au droit et à la justice Programme n° 101 Présentation stratégique PLF 2024 -->
 
 En 2024, les crédits atteindront 14,5 millions d’euros, soit une progression de 0,8 million en un an (+5,9 %).
 
@@ -7349,7 +7161,6 @@ Les subventions versées aux espaces de rencontre continueront également de pro
 ##### INDICATEUR 3.1 : Taux de prise en charge des victimes d'infractions pénales
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Accès au droit et à la justice Programme n° 101 205 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7374,7 +7185,6 @@ Pour renforcer parallèlement l’accès au droit, il est essentiel que les usag
 En cas de conflit dans la sphère familiale, il est également important qu’un parent ne pouvant pas accueillir chez lui son ou ses enfants puisse les rencontrer dans un lieu neutre. C’est le but des espaces de rencontre qui contribuent au maintien des liens entre un enfant et ses parents, ou un tiers, dans un contexte de rupture familiale, en préservant la sécurité physique et mentale de ces derniers et la qualité d’accueil des parents. Le recours à un espace de rencontre peut être décidé par un magistrat, principalement un juge aux affaires familiales. Il peut également être sollicité directement par les familles. Fin 2022, 191 espaces de rencontre gérant environ 350 lieux permettant d’accueillir ces visites ont été recensés (un espace de rencontre peut gérer plusieurs lieux d’accueil situés dans des communes différentes). Un indicateur mesurera à partir de 2024 la densité du maillage du territoire par ces lieux de rencontre.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Accès au droit et à la justice Programme n° 101 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -7430,7 +7240,6 @@ Source des données :
 Le nombre de demandes sous forme dématérialisée est issu du nouveau système d’information pour l’aide juridique – SIAJ (direction de projet - secrétariat général du ministère de la Justice). Le nombre de demandes non dématérialisées est fourni par la sous-direction de la statistique et des études (secrétariat général du ministère de la Justice) à partir des données communiquées par les bureaux d’aide juridictionnelle et issues du progiciel
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Accès au droit et à la justice Programme n° 101 207 -->
 
 AJWIN.
 
@@ -7478,7 +7287,6 @@ Mode de calcul :
 Logiciel METRIC (Mesure des Trajets Inter-Communes/Carreaux), outil conçu par l’INSEE pour calculer des distances et des temps de parcours d’une commune à une autre (dans le cadre de données supracommunales) et d’un point à un autre (X,Y) lorsque les données sont géolocalisées.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Accès au droit et à la justice Programme n° 101 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7521,7 +7329,6 @@ Source des données :
 - pour les dépenses de personnel : direction des services judiciaires, à partir de l’infocentre des rémunérations (REMU) et l’application CHORUS ;
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Accès au droit et à la justice Programme n° 101 209 -->
 
 - pour l’activité des bureaux d’aide juridictionnelle : secrétariat général, sous-direction de la statistique et des études, à partir de l’application AJWIN et de l’application SIAJ.
 
@@ -7580,7 +7387,6 @@ Cet indicateur met en rapport les deux grandeurs suivantes :
 L’évolution récente de l’indicateur de mise en recouvrement est à la baisse. Le travail pédagogique et l’accompagnement régulier des juridictions quant à la technicité de cette matière (formation, guide méthodologique, webinaire, regroupement) effectué sur 2023 commenceront à produire leurs effets en 2024 et 2025.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Accès au droit et à la justice Programme n° 101 Objectifs et indicateurs de performance PLF 2024 -->
 
 L’indicateur est à la baisse en 2022. Cela s’explique par deux facteurs : d’une part, l’indicateur est assis sur les dépenses d’aide juridictionnelle théoriquement recouvrables. Or, la hausse de la dépense en cette matière, portée par les récentes revalorisations des rétributions des avocats, a eu pour effet de dégrader mécaniquement l’indicateur (hausse du dénominateur). Le second facteur tient à la diminution du nombre de titres de perception émis par les ordonnateurs.
 
@@ -7617,7 +7423,6 @@ Ministère de la Justice, secrétariat général - service de l’expertise et d
 - de l’application Système d’information décisionnel pénal – SID – alimentée hebdomadairement par l’application de gestion Cassiopée et permettant de connaître le nombre de victimes concernées dans les décisions rendues en matière pénale au cours de l’année N-1. Il s’agit des jugements prononcés par les tribunaux correctionnels, les juges des enfants et les tribunaux pour enfants.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Accès au droit et à la justice Programme n° 101 211 -->
 
 Mode de calcul :
 
@@ -7630,7 +7435,6 @@ Les prévisions du taux de prise en charge des victimes pour 2023 et les années
 La tendance longue d’amélioration devrait se poursuivre pour se stabiliser à un taux de prise en charge de 69 % (l’aide aux victimes étant proposée aux personnes qui peuvent décider d’en bénéficier ou non, et toutes les infractions ne nécessitant pas d’accompagnement spécifique, la prise en charge ne pourra jamais concerner 100 % des victimes). Les cibles annuelles reposent sur l’hypothèse d’une hausse puis une stabilisation du nombre des victimes reçues par les associations d’aide aux victimes.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Accès au droit et à la justice Programme n° 101 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7671,7 +7475,6 @@ La tendance longue d’amélioration devrait se poursuivre pour se stabiliser à
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Accès au droit et à la justice Programme n° 101 213 -->
 
 <!-- tableau id=p213-t227 pages=213 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -7714,7 +7517,6 @@ La tendance longue d’amélioration devrait se poursuivre pour se stabiliser à
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Accès au droit et à la justice Programme n° 101 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7743,7 +7545,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Accès au droit et à la justice Programme n° 101 215 -->
 
 <!-- tableau id=p215-t151 pages=215 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -7766,7 +7567,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -7808,7 +7608,6 @@ Le programme 101 ne comporte pas de crédits pour les dépenses de personnel (ti
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès au droit et à la justice Programme n° 101 217 -->
 
 ### Dépenses pluriannuelles
 
@@ -7846,7 +7645,6 @@ Totaux 734 259 297 2 420 000 80 000 0
 Les CP 2024 sur engagements antérieurs à 2024 et les CP 2025 sur engagements nouveaux 2024 concernent essentiellement le dispositif de télé-assistance grave danger (TGD) et, dans une moindre mesure, les dépenses de conduite du changement dans le domaine de l’aide juridictionnelle, le numéro d’appel téléphonique « 116 006 » ouvert aux victimes et la création de nouvelles maisons de justice et du droit.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -7872,7 +7670,6 @@ Les sommes revenant aux auxiliaires de justice sont réglées sur production d�
 Le montant de la contribution de l’État à la rétribution des auxiliaires de justice est fixé par le décret n° 2020-1717 du 28 décembre 2020. Pour les avocats des justiciables, la contribution de l’État résulte du produit d’une unité de valeur par un coefficient (nombre d’unités de valeur) qui diffère selon la nature de la procédure. En cas d’aide partielle, la rétribution de l’avocat versée par l’État décroît avec les ressources du bénéficiaire de l’aide ; elle est complétée par des honoraires librement négociés entre l’avocat et le bénéficiaire de l’aide partielle. Pour les aides à l’intervention de l’avocat dans les autres cas prévus par la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique, la rétribution est fixée forfaitairement par le décret précité. Les sommes revenant aux experts et aux médiateurs sont fixées par ordonnance du magistrat taxateur (sous réserve d’un plafond dans le cas des médiateurs) au vu de la justification de l’exécution de leur mission. Les autres auxiliaires sont rétribués au forfait.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès au droit et à la justice Programme n° 101 219 -->
 
 La loi du 10 juillet 1991 a dévolu aux barreaux la gestion des fonds versés par l’État pour rétribuer les avocats. L’État attribue à chaque barreau une dotation annuelle correspondant à la participation de ses membres. Cette dotation est versée à la caisse des règlements pécuniaires des avocats (CARPA) qui est placée auprès du barreau et qui règle les rétributions dues aux avocats prêtant leur concours aux bénéficiaires de l’aide juridictionnelle. Ce versement est effectué via l’union nationale des CARPA (UNCA).
 
@@ -7916,7 +7713,6 @@ lors de gardes à vue, d’auditions libres ou de retenues, ● au cours de pré
 4 – les outils utilisés par l’UNCA pour gérer l’aide juridictionnelle.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLF 2024 -->
 
 ##### 1 – RÉTRIBUTIONS DES AVOCATS (611,7 M€)
 
@@ -7975,7 +7771,6 @@ La dépense prévisionnelle pour 2024 tient compte de l’augmentation constant
 L’aide juridique prend en charge l’intervention de l’avocat au cours d’une procédure disciplinaire ou d’une mesure d’isolement concernant un détenu. La dépense prévisionnelle pour 2024 tient compte d’une stabilité des dépenses afférentes aux interventions des avocats assistant un détenu.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès au droit et à la justice Programme n° 101 221 -->
 
 ##### 2 – RÉTRIBUTIONS DES AUTRES AUXILIAIRES DE JUSTICE (24,2 M€)
 
@@ -8007,7 +7802,6 @@ Dans un contexte où les demandes d’accès au droit se développent et concern
 - les 101 conseils départementaux de l’accès au droit (CDAD) et les trois conseils de l’accès au droit (CAD) implantés en Polynésie française, à Saint-Martin et Saint-Barthélemy et à Saint-Pierre-et-Miquelon, constitués en groupement d’intérêt public (GIP) ; cette forme juridique permet le cofinancement par les autres membres de droit ou des membres associés (collectivités locales, professions juridiques, associations, etc.) ;
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLF 2024 -->
 
 - les 2 685 point-justice dénombrés le 31 décembre 2022 ;
 
@@ -8043,7 +7837,6 @@ Les dépenses de fonctionnement de l’action n° 02 concernent :
 - l’organisation et le financement d’une campagne de communication nationale relative à l’accès au droit.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès au droit et à la justice Programme n° 101 223 -->
 
 ##### DÉPENSES D’INTERVENTION (15,77 M€ en AE et en CP)
 
@@ -8078,7 +7871,6 @@ Cette dotation servira à maintenir et à améliorer, la qualité du service ren
 Dans la continuité de l’accord cadre national France services signé le 12 novembre 2019, un avenant financier signé par les neuf opérateurs de ce programme et par la ministre de la cohésion des territoires et des relations avec les collectivités locales fixe chaque année la contribution financière de chacun des partenaires au budget qui permet de faire fonctionner les France services labellisées sur l’ensemble du territoire. La contribution du ministère de la justice, qui s’ajoute au financement des consultations données dans les point-justice présents dans les France services, est réévaluée tous les ans et s’élèvera pour 2024 à 2 300 900 €.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLF 2024 -->
 
 ##### 3 – Soutien des collectivités territoriales désireuses d’aménager des locaux pour y accueillir une MJD (0,24 M€ en AE et en CP)
 
@@ -8114,7 +7906,6 @@ Les crédits alloués en 2024 (46,5 M€) progressent de 2 M€ (+4 %) par ra
 Outre le numéro 116 006, service d’assistance téléphonique à destination de l’ensemble des victimes, qui offre sur tout le territoire national une première écoute et une orientation personnalisée vers une association d’aide aux victimes, 7 jours sur 7, de 9 à 20 heures, le programme 101 continuera de financer d’autres dispositifs spécialisés comme le téléphone grave danger. Ce dispositif prévu à l’article 41-3-1 du code de procédure pénale offre au procureur de la République la possibilité d’attribuer en cas de grave danger un téléphone portable d’alerte aux personnes victimes de violences conjugales ou de viol. Ce téléphone est accordé pour une période de six mois renouvelable. En cas de danger, grâce à ce téléphone, la victime peut alerter immédiatement, via une plate-forme de téléassistance, les forces de police et bénéficier d’une intervention prioritaire. En 2022, plus de 2 500 appels ont entraîné une intervention des forces de l’ordre. Dispositif de protection à la fois efficace et discret, le TGD est de plus en plus utilisé au service des victimes (plus de 5 400 téléphones déployés en juillet 2023). Outre le fait de recevoir un téléphone, les personnes bénéficiant du dispositif sont suivies par une association d’aide aux victimes, qui procède à l’évaluation régulière de leurs besoins concernant cet équipement et son utilisation.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès au droit et à la justice Programme n° 101 225 -->
 
 D’une manière générale, le programme 101 continuera de mobiliser en 2024 des ressources importantes en faveur des victimes de violences conjugales, avec une augmentation du nombre d’évaluations approfondies de la situation de ces victimes (EVVI), utiles pour adapter la prise en charge à chaque cas et mettre en place, le plus tôt possible, les mesures de protection appropriées, ou encore une augmentation du nombre des accompagnements déjà évoqué effectués au profit des personnes qui ont reçu une TGD et de celles dont le conjoint violent s’est vu imposer un bracelet anti-rapprochement (BAR).
 
@@ -8148,7 +7939,6 @@ Les crédits de fonctionnement de l’action n° 03 concernent en particulier 
 - des outils d’évaluation de la politique d’aide aux victimes,
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLF 2024 -->
 
 - des actions de communication.
 
@@ -8195,7 +7985,6 @@ Il s’agira :
 - de contribuer au fonctionnement du centre national de ressources et de résilience.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Accès au droit et à la justice Programme n° 101 227 -->
 
 #### ACTION (2,0 %)
 
@@ -8233,7 +8022,6 @@ Les crédits couvriront :
 Les articles 373-2-1 et 373-2-9 du code civil fondent le recours du juge aux espaces de rencontre. Aux termes du décret n° 2012-1153 du 15 octobre 2012 relatif aux espaces de rencontre destinés au maintien des liens entre un enfant et ses parents ou un tiers, « l’espace de rencontre est un lieu permettant à un enfant de rencontrer l’un de ses parents ou un tiers, ou de faire l’objet d’une remise à un parent ou à un tiers. Il contribue au maintien des relations entre un enfant et ses parents ou un tiers, notamment en assurant la sécurité physique et morale et la qualité d’accueil des enfants, des parents et des tiers. ». Le décret n° 2012-1312 du 27 novembre 2012 précise de quelle manière le juge fixe l’exercice du droit de visite dans un espace de rencontre. Dans le cadre d’une ordonnance de protection l’article 515-11 du code civil incite le juge aux affaires familiales, s’il ordonne un droit de visite au profit d’un enfant, à désigner un espace de rencontre. À défaut, il doit rendre une décision spécialement motivée.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLF 2024 -->
 
 La convention d’objectifs et de gestion liant l’État et la Caisse nationale des allocations familiales (CNAF) pour la période 2018-2022 a porté, à compter du 1er janvier 2019, la prestation de service financée par la CNAF à 60 % du coût contre 30 % auparavant. La nouvelle convention d’objectifs et de gestion reconduit ce soutien aux espaces de rencontre pour la période 2023-2027. Le ministère de la Justice soutient financièrement les espaces de rencontre qui, en 2022 ont accueilli environ 161 000 rencontres dans le cadre d’une mesure judiciaire. Le nombre de rencontres entre 2011 et 2022 a progressé de 4 % en moyenne par an.
 
@@ -8278,7 +8066,6 @@ Les dépenses ont une double finalité :
 ##### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conduite et pilotage de la politique de la justice Programme n° 310 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -8305,7 +8092,6 @@ La politique d’action sociale et les politiques de ressources humaines transve
 Dans cette dynamique, en 2024, les crédits dédiés aux politiques de ressources humaines du ministère augmentent de 9 % par rapport à 2023, pour atteindre 47,5 M€. Cette hausse porte notamment sur les crédits de la restauration, de la prévention et des secours ainsi que sur les politiques d’aides aux familles, axes majeurs de la politique de l’action sociale pour accompagner au plus près les agents du ministère.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Présentation stratégique Programme n° 310 231 -->
 
 Dans le cadre du schéma directeur pluriannuel 2022 - 2024 du ministère, les crédits dédiés à la formation visent à répondre aux besoins spécifiques des directions et services ainsi qu’aux thématiques de formation concernant l’ensemble des agents publics du ministère correspondant aux priorités du schéma directeur pluriannuel de formation porté par la direction générale de l’administration et de la fonction publique.
 
@@ -8338,7 +8124,6 @@ Face à ces enjeux, l’ANTENJ, fournisseur de techniques d’enquêtes numériq
 Formalisée via le plan d’action stratégique « Convergences 2024 », cette stratégie permet le développement de nouveaux services dévolus aux enquêteurs et aux magistrats mais aussi l’accompagnement à un meilleur usage de ces techniques. L’analyse plus exhaustive des données de communication, la mobilité ou la géolocalisation sont plus particulièrement présentes dans la feuille de route de l’ANTENJ.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conduite et pilotage de la politique de la justice Programme n° 310 Présentation stratégique PLF 2024 -->
 
 Les crédits relatifs au développement des techniques d’enquêtes numériques judiciaires, incluant notamment la PNIJ (i.e. le SITENJ, système d’information des techniques d’enquêtes numériques judiciaires) se montent à 32,7 M€ en AE et à 50 M€ en CP.
 
@@ -8367,7 +8152,6 @@ Les crédits de fonctionnement courant, à hauteur de 23 M€ en AE = CP, intè
 ##### INDICATEUR 2.1 : Part des femmes et des hommes ayant pris un temps partiel, après une naissance ou une adoption (temps partiel de droit)
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conduite et pilotage de la politique de la justice Programme n° 310 233 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8411,7 +8195,6 @@ Cependant il faut souligner que cet indicateur est sensible aux variations clima
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conduite et pilotage de la politique de la justice Programme n° 310 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -8493,7 +8276,6 @@ en mois
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conduite et pilotage de la politique de la justice Programme n° 310 235 -->
 
 <!-- tableau id=p235-t114 pages=235 -->
 |  | Coût prévisionnel € TTC (1) | Coût révisé € TTC (2) | [ (2) - (1) ] / (1) | Durée prévisionnelle en mois (3) | Durée révisée en mois (4) | [ (4) - (3) ] / (3) |
@@ -8531,7 +8313,6 @@ La cible 2026, varie également en raison des modifications de la livraison d’
 Le taux d’écart calendaire judiciaire pour 2023 passe de 18.25 % à 23.65 %. Ces décalages de planning sont liés aux mêmes raisons que pour le taux budgétaire, à savoir la prise en compte des effectifs liés aux états généraux de la Justice, qui ont entraîné la redéfinition des périmètres des opérations et des calendriers associés ainsi que la prise en compte de l’inflation quelquefois sous-estimée. Pour l’extension du tribunal judiciaire d’Évry, une sous- estimation du coût de l’opération par le Moe révélée lors du premier appel d’offre infructueux a obligé la maîtrise d’ouvrage à relancer des marchés, ce qui a logiquement repoussé la date prévisionnelle de prise de possession de l’équipement de 6 mois. D’autres phénomènes liés au suivi opérationnel peuvent entraîner un recalage calendaire. Par exemple sur l’extension-restructuration du tribunal judiciaire de Bourgoin Jallieu, des aléas de chantier lors de la réalisation des fondations notamment ont entraîné un retard dans la date prévisionnelle de livraison.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Conduite et pilotage de la politique de la justice Programme n° 310 Objectifs et indicateurs de performance PLF 2024 -->
 
 Les cibles 2024, 2025 et 2026 évoluent uniquement du fait du changement du périmètre d’opérations prises en compte dans le calcul suite à la livraison de certaines des opérations.
 
@@ -8576,7 +8357,6 @@ Les cibles 2024, 2025 et 2026 évoluent uniquement du fait du changement du pér
 La prévision du taux d’écart budgétaire pénitentiaire pour 2023 évolue à 26,74 %. Cette hausse est liée principalement à la hausse sur le projet de Saint-Laurent du Maroni (voir explications taux judiciaire) ainsi qu’à des évolutions de programmes mineurs sur d’autres opérations et à la prise en compte des nouvelles révisions de prix. Aussi, plusieurs indemnités concernant la crise des matériaux, faisant suite aux circulaires de la Première ministre du 30 mars et 22 septembre 2022 ont été versées (Bordeaux-Gradignan, Lavau, Basse-Terre).
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conduite et pilotage de la politique de la justice Programme n° 310 237 -->
 
 Le taux 2024 sera revu à la hausse par rapport à 2023 car de nombreuses opérations verront leurs budgets revus à la hausse pour prendre en compte l’inflation des prix et les nouvelles hypothèses d’évolutions des prix. A ce stade de l’année 2023, le taux 2024 est de 33,92 %.
 
@@ -8619,7 +8399,6 @@ A ce stade, la projection de gains pour 2024 s’inscrit dans la continuité de 
 Une nouvelle communication est mise en place pour dynamiser la complétude des gains pour les acheteurs courant septembre 2023.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conduite et pilotage de la politique de la justice Programme n° 310 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR transversal *
 
@@ -8674,7 +8453,6 @@ Le taux d’écart budgétaire agrégé est en augmentation en 2024, conséquenc
 - PORTALIS, dont le périmètre a été redéfini en 2022 ;
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conduite et pilotage de la politique de la justice Programme n° 310 239 -->
 
 - Ou encore PPN, dont la base de calcul sur le titre 2 a été modifiée pour prendre en compte la mutualisation des ressources de déploiement avec d’autres projets ministériels, générant ainsi un écart négatif.
 
@@ -8724,7 +8502,6 @@ La valeur de l’indicateur est calculée selon cette formule : Nombre de répo
 La satisfaction globale est évaluée au travers de la question « Sur une échelle de 0 à 10 (0 signifiant que vous êtes peu satisfait et 10 que vous êtes totalement satisfait), quelle note attribuez-vous à l’informatique en général (c’est à dire a minima tous les items évoqués précédemment) ? », question posée en fin d’enquête.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conduite et pilotage de la politique de la justice Programme n° 310 Objectifs et indicateurs de performance PLF 2024 -->
 
 Proportion de sollicitations résolues au niveau 1
 
@@ -8773,7 +8550,6 @@ Concernant la satisfaction des utilisateurs sur leur environnement de travail, l
 Afin d’accroître la satisfaction des utilisateurs et la qualité de l’environnement de travail numérique de l’agent (ETNA), un programme éponyme a été lancé en 2022. Ce programme s’inscrit dans le cadre du second plan de transformation numérique (2023-2027) et vient compléter le « sac-à-dos numérique » de l’agent, lui conférant les équipements et les outils numériques essentiels. Ainsi, le programme ETNA permet d’accompagner la transformation numérique et de répondre aux besoins croissants de télétravail ou de mobilité, tout en prenant en compte la diversité des métiers.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conduite et pilotage de la politique de la justice Programme n° 310 241 -->
 
 En 2024, le portail ETNA sera ouvert à tous les agents du ministère de la Justice et proposera notamment les services suivants :
 
@@ -8798,7 +8574,6 @@ Le ministère poursuit son rattrapage en matière d’optimisation du débit ré
 Ainsi, bien que la majorité des sites bénéficient d’ores-et-déjà d’un débit optimisé, la cible pour l’année 2024 est revue à l’égal de celle de 2023 et les cibles futures sont indiquées comme relativement constantes, car difficilement prévisibles. En effet, les derniers sites à équiper sont principalement des sites isolés ou présentant des difficultés techniques importantes, notamment en outre-mer.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conduite et pilotage de la politique de la justice Programme n° 310 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 2 – Egalité professionnelle entre les femmes et les hommes
 
@@ -8836,7 +8611,6 @@ Ainsi, il est attendu une augmentation de +1 % par an de la part des hommes pre
 Les cibles renseignées visent à garantir l’égalité professionnelle entre les femmes et les hommes notamment dans le déroulé de carrière, le ministère souhaitant accentuer les sensibilisations aux thématiques de l’égalité professionnelle et plus particulièrement à l’impact du temps de travail sur la carrière et la rémunération.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conduite et pilotage de la politique de la justice Programme n° 310 243 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -8889,7 +8663,6 @@ Les cibles renseignées visent à garantir l’égalité professionnelle entre l
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conduite et pilotage de la politique de la justice Programme n° 310 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p244-t227 pages=244 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -8919,7 +8692,6 @@ Les cibles renseignées visent à garantir l’égalité professionnelle entre l
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conduite et pilotage de la politique de la justice Programme n° 310 245 -->
 
 <!-- tableau id=p245-t225 pages=245 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -8957,7 +8729,6 @@ Les cibles renseignées visent à garantir l’égalité professionnelle entre l
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -9002,7 +8773,6 @@ Les crédits de fonctionnement, d’investissement et d’intervention (crédits
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 247 -->
 
 <!-- tableau id=p247-t360 pages=247 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -9035,7 +8805,6 @@ Les transferts sortants prévus en 2024 hors titre 2 représentent 460,9 k€ e
 - 17,5 k€ correspondant à la part HT2 relative à l’expérimentation d’un centre de gestion financière dans le Grand-Est.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 ##### LES TRANSFERTS EN TITRE 2
 
@@ -9077,7 +8846,6 @@ Il tient compte :
 Il intègre les 3,9 ETPT correspondant à des renforts provisoires accordés au Secrétariat général du ministère de la Justice dans la perspective des jeux olympiques et paralympiques. Il s’agit de contrats courts qui ne seront pas pérennisés et qui prendront fin à l’issue des Jeux olympiques et paralympiques et au plus tard le 31 décembre 2024. Ces recrutements temporaires sont positionnés au sein de la catégorie « personnels d’encadrement ».
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 249 -->
 
 La répartition des 2 766,46 ETPT s’établit comme suit :
 
@@ -9125,7 +8893,6 @@ Le solde représentant les recrutements par contrat.
 Par ailleurs, au sein des départs, au nombre de 470, les départs à la retraite ont été évalués à 51,2 ETP en tenant compte de l’évolution du vieillissement de l’ensemble du personnel et des prévisions actualisées pour l’exercice 2023. Les sorties de contractuels sont pour leur part estimées à 120 sur la base des sorties constatées lors des exercices précédents.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -9174,7 +8941,6 @@ La répartition du plafond d’emplois 2024 prend en compte les EAP des créatio
 Les emplois prévus pour 2024 auront un impact sur la plupart des actions, notamment l’« action informatique ministérielle », le « développement des techniques d’enquêtes numériques judiciaires », l’action « politiques RH transverses » et la « gestion de l’administration centrale » .
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 251 -->
 
 <!-- tableau id=p251-t136 pages=251 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -9228,7 +8994,6 @@ Pilotage de la politique des compétences : dans le calcul des effectifs consac
 Effectifs gérés  : effectifs physiques de l’administration centrale du P310 et des autres programmes + mises à disposition entrantes remboursées + effectifs hors plafond (congé parental, congé longue durée, disponibilité, etc...).
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p252-t136 pages=252 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -9288,7 +9053,6 @@ Le montant des prestations sociales et allocations diverses s’élève à 4.2 
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 253 -->
 
 L’impact des mesures de transferts (0,59 M€) intègre un transfert entrant de 10 ETPT de magistrats depuis le P166 (+0,96 M€ HCAS) et deux transferts sortants pour 9,7 ETPT vers le programme 156 (-0,37 M€) (cf. détail dans « Évolution du périmètre du programme »).
 
@@ -9344,7 +9108,6 @@ Dans les mesures générales, il est prévu le versement au titre de l’indem
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 Les coûts présentés par catégories comprennent les titulaires et les ANT.
 
@@ -9385,7 +9148,6 @@ Les mesures catégorielles s’élèvent à 6,55 M€ au titre de l’année 20
 Tout d’abord, les effets extension année pleine des mesures mises en œuvre en 2023 intègrent principalement la revalorisation du régime indemnitaire des magistrats au 1er octobre 2023 (1,83 M€ en coût EAP).
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 255 -->
 
 Les mesures statutaires et indiciaires concernent pour l’essentiel :
 
@@ -9426,7 +9188,6 @@ L’action sociale hors titre 2 en faveur du personnel du ministère de la Justi
 Depuis 2019, la médecine de prévention est intégrée dans la catégorie « Prévention/secours ». Par ailleurs, la catégorie « Autres » intègre les crédits pour l’action en faveur des personnes en situation de handicap (hors participation du FIPHFP).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -9462,7 +9223,6 @@ Les données relatives aux surfaces occupées par les services de l’AC ont fai
 Au regard de l’actualité, un effort est par ailleurs prévu en 2024 dans le cadre de la sécurisation des sites de l’administration centrale du ministère de la Justice (notamment le site du millénaire 2 et le site de Vendôme). Cet effort impacte tant les ratios relatifs à l’occupation (5) que l’entretien lourd au regard de la typologie de travaux à mettre en place.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 257 -->
 
 ### Dépenses pluriannuelles
 
@@ -9497,7 +9257,6 @@ En 2024, ce périmètre évolue encore (périmètre étendu) à :
 - PE360° s’enrichira d’un lot fonctionnel de suivi d’exécution et de consommation budgétaire des PE, à la demande de la direction de l’administration pénitentiaire (DAP) ;
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 - TIG360° fera l’objet d’évolutions liées aux retours utilisateurs du lot 3 de suivi d’exécution des TIG, à l’interconnexion avec différentes applications notamment PARCOURS (avec la Direction de la protection de la jeunesse, pour le suivi de la prise en charge des mineurs), PRISME (pour la gestion et le suivi d’application des peines), ou le dispositif « Mon suivi Justice » (actuellement porté par le programme d’incubation beta.gouv, qui accompagne les personnes condamnées et limite le taux d’absentéisme aux convocations grâce à des SMS de rappel) ;
 
@@ -9548,7 +9307,6 @@ L’ensemble du programme ATIGIP360° est financé par les programmes 310, 107, 
 Les chiffres présentés ci-dessus sont basés sur le périmètre initial du programme ATIGIP360°, augmentés des financements obtenus du fonds de la transformation publique et du plan de relance, qui correspond au périmètre du panorama des grands projets de l’État (TOP50), c’est-à-dire qu’il ne comprend ni le périmètre dit étendu au TNR et à la plateforme PE360°, ni les évolutions TIG360° hors périmètre initial et fonctionnalités transverses.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 259 -->
 
 ##### PLATEFORME IMP@CT 360°
 
@@ -9579,7 +9337,6 @@ Une démarche de mesure d’impact a été engagée avec des comptes-rendus rég
 - Et l’impact des mesures promues par l’agence sur la récidive.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 Les deux premiers rapports cités ont déjà fait l’objet d’une publication et le troisième est en cours de production. Néanmoins, la mise à disposition de données consolidées présentant des tendances certaines nécessitera encore 3 à 5 ans à compter de 2023.
 
@@ -9623,7 +9380,6 @@ Le déploiement du troisième palier se poursuivra en 2024 et permettra l’enre
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 261 -->
 
 <!-- tableau id=p261-t130 pages=261 -->
 - **Titre** : Évolution du coût et de la durée
@@ -9679,7 +9435,6 @@ En complément :
 - L’ouverture nationale de l’IHM B1+ depuis juin 2023, pour les demandes par les juridictions de bulletin n° 1 concernant les personnes morales, permettra un gain de temps en évitant l’ancien formulaire envoyé via mail par les demandeurs et ressaisi après réception par les agents du casier judiciaire national ;
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 - L’ouverture de l’application ASTREA au télétravail depuis juin 2023 permettra de rendre le métier plus attractif dans le cadre du recrutement d’agents par le casier judiciaire national.
 
@@ -9716,7 +9471,6 @@ Le projet ECRIS-TCN a pour bases légales le règlement UE 2019/616 du 17/04/201
 Une demande de fonds européens a été déposée sur l’appel à projet JCOO-2022, pour les travaux sur l’année 2023, et a abouti à l’obtention d’un financement à hauteur de 0,4 M€, qui fait l’objet d’une contrepartie à hauteur de 10 % sur le programme 310. Ces financements seront dédiés au développement des prestations et contribueront au financement d’emplois au sein du ministère de la Justice. En parallèle, une demande de fonds européens a été déposée sur l’appel à projet JCOO-2023, pour les travaux sur l’année 2024, à hauteur de 1,3 M€. La réponse est attendue pour l’automne 2023.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 263 -->
 
 <!-- tableau id=p263-t130 pages=263 -->
 | Année de lancement du projet | 2019 |
@@ -9767,7 +9521,6 @@ Sous réserve de confirmation par l’Unione, les prochaines échéances pourrai
 Le projet ECRIS-TCN n’apportera pas de gains financiers directs. En revanche, il vise à mieux lutter contre la récidive des ressortissants de pays tiers, condamnés dans l’espace territorial de l’Union européenne. Ainsi, la création d’un index central européen et le recours à l’identification par empreintes digitales permet d’améliorer les échanges entre les casiers judiciaires des États membres et génère des gains de temps considérables.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 ##### NUMERIQUE EN DETENTION (NED)
 
@@ -9822,7 +9575,6 @@ L’essentiel des coûts est supporté par le programme 107 (administration pén
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 265 -->
 
 <!-- tableau id=p265-t164 pages=265 -->
 - **Titre** : POUR LE P310
@@ -9863,7 +9615,6 @@ Les gains permis par le programme NED sont de plusieurs natures :
 Les efforts se poursuivent avec pour ambition de maîtriser, à terme la dette technique, permettant des économies futures.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 ##### PORTALIS - PROCEDURE CIVILE NUMERIQUE (PCN)
 
@@ -9909,7 +9660,6 @@ En parallèle, le programme PORTALIS poursuivra ses travaux visant, à horizon 2
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 267 -->
 
 <!-- tableau id=p267-t130 pages=267 -->
 - **Titre** : Évolution du coût et de la durée
@@ -9949,7 +9699,6 @@ La mise en œuvre d’un système d’information, permettant de dépasser les l
 La procédure pénale numérique a pour objectif de traiter de manière entièrement numérique une affaire pénale dans son intégralité, de la réception de la plainte jusqu’à l’archivage de la procédure après traitement judiciaire. Le déploiement se fait de manière progressive, par territoire et par type d’affaire judiciaire.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 Le programme porte de nombreux besoins spécifiques :
 
@@ -10004,7 +9753,6 @@ Plusieurs objectifs sont fixés par la direction de programme pour 2024 :
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 269 -->
 
 <!-- tableau id=p269-t164 pages=269 -->
 - **Titre** : POUR LE P310
@@ -10037,7 +9785,6 @@ Ces deux projets ont respectivement obtenu un financement de 17,7 M€ et 18,7
 A la suite de l’ajustement du calendrier de déploiement interministériel, des économies découlant de la procédure pénale numérique attendues sur le programme 166, pourront être évaluées sur la période 2025-2029, à l’occasion des prochains PLF. Avec la finalisation des filières correctionnelles, l’ouverture des filières des classements sans suite, mais aussi des ordonnances pénales et des convocations par officier de police judiciaire pour les nouveaux tribunaux, la procédure pénale numérique concerne plus de 80 % des procédures, entraînant ainsi une réduction considérable de la charge qu’elles représentent.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 Des gains effectifs sont déjà constatés, dans la mesure où toutes les juridictions métropolitaines bénéficient du traitement automatisé de certaines procédures, mais ces gains ne pourront être calculés au niveau national qu’à partir de l’année 2024. A date, plus de 1,5 millions de procédures « petits X » (procédures classées sans poursuites) ont été intégrées automatiquement, de manière dématérialisée.
 
@@ -10065,7 +9812,6 @@ Après un arrêt pour cause de revue des projets informatiques, AXONE, a fait l
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 271 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -10107,7 +9853,6 @@ A compter de 2025, le budget reste exploratoire, puisqu’il s’inscrit après 
 La finalisation du raccordement d’AXONE à la procédure pénale numérique (PPN) à la fin de l’année 2023, va permettre à l’application de rentrer en phase de maintenance. En 2024, les principales applications du ministère qui portent la dématérialisation des processus judiciaires continueront d’être raccordées à AXONE, permettant d’être conforme à l’état de l’art (décret n° 2016-1673 du 5 décembre 2016 relatif à la fiabilité des copies, pris pour l’application de l’article 1379 du code civil, et arrêtés techniques encadrant la dématérialisation civile et pénale). AXONE sera notamment raccordé au système d’information des ressources humaines et à la gestion du suivi des mineurs, permettant ainsi la préservation à long terme de la valeur probante des documents nativement numérique, ainsi que la conformité de ces applications avec les obligations de protection des données à caractère personnel.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 ##### GAINS DU PROJET
 
@@ -10151,7 +9896,6 @@ Cette acquisition a permis la mise en œuvre du projet de regroupement des servi
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 273 -->
 
 Le coût total d’acquisition du bâtiment est de 241,5 M€ et se décompose comme suit :
 
@@ -10201,7 +9945,6 @@ Pour 2023, et au regard des prévisions d’exécution du programme, le solde de
 - Les dépenses de politique RH (3 %)
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -10249,7 +9992,6 @@ Les montants hors titre 2 prévus dans le cadre du PLF 2024 sont équivalents �
 Les dépenses d’intervention recouvrent le soutien financier du garde des Sceaux aux associations par l’allocation de subventions pour les actions d’envergure nationale poursuivant un but d’intérêt général, en lien avec les politiques publiques portées par le ministère de la justice.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 275 -->
 
 #### ACTION (4,1 %)
 
@@ -10296,7 +10038,6 @@ Le nombre d’emplois sur l’action 2 prévu pour 2024 est de 342,4 ETPT.
 Cette action regroupe les fonctions d’inspection générale et d’évaluation, les missions transversales d’études et les activités de statistiques, les affaires européennes et internationales ainsi que les actions menées sous l’égide et pour le compte du ministère dans le domaine de la recherche.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 Trois services concourent à la réalisation de cette action : l’inspection générale de la justice (IGJ), la délégation aux affaires européennes et internationales (DAEI), ainsi que la sous-direction de la statistique et des études (SDSE) du service de l’expertise et de la modernisation (SEM) auprès du secrétariat général.
 
@@ -10334,7 +10075,6 @@ Les dépenses de fonctionnement correspondent aux divers travaux, études et enq
 Celles-ci sont en hausse par rapport à la LFI 2023 en raison notamment du renforcement des crédits dévolus au traitement des données numériques dans le cadre du chanter relatif à l’État civil numérique.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 277 -->
 
 ##### DÉPENSES D’INTERVENTION (1,4 M€ EN AE=CP)
 
@@ -10376,7 +10116,6 @@ L’action 4 retrace les dépenses dédiées au fonctionnement général des ser
 Les personnels de l’action 4 correspondent à 1 157,6 ETPT.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p278-t157 pages=278 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10413,7 +10152,6 @@ Les dépenses immobilières hors investissement (48,06 M€ en AE et 43,8 M€
 Le crédit-bail du bâtiment immobilier Olympes de Gouges situé dans le parc du Millénaire (Paris 19e), notamment siège des directions métiers et du secrétariat général du ministère, (13,8 M€ en CP en 2024) est également pris en compte dans cette typologie de dépense.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 279 -->
 
 ##### LES SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC ET POUR CHARGES D’INVESTISSEMENT (30,24 M€ EN AE = CP)
 
@@ -10456,7 +10194,6 @@ Le programme 310 « conduite et pilotage de la politique de la Justice » est 
 Ceux-ci visent notamment à couvrir la participation du ministère au financement de la construction du musée mémorial sur le terrorisme, de l’extension du centre des archives de Pierrefitte-sur-Seine, et à l’installation d’un radar maritime aux Antilles.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 #### ACTION (5,1 %)
 
@@ -10500,7 +10237,6 @@ En 2022, 63 107 utilisateurs de la PNIJ ont été recensés au sein du ministè
 46 109 interceptions judiciaires ont été réalisées en 2022.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 281 -->
 
 Quant aux réquisitions électroniques, 2,9 millions ont été effectuées. Après plusieurs années d’augmentation constante, l’année 2022 marque la première année de stabilisation des demandes de réquisitions suite à l’évolution de la jurisprudence en la matière.
 
@@ -10541,7 +10277,6 @@ Au titre des améliorations techniques et de la maîtrise de la plateforme, la p
 Les actions de formation se poursuivront en 2024. Une part importante de celles-ci sera consacrée au bon usage des nouvelles fonctionnalités, notamment via une plateforme documentaire conçue à cet effet.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 Enfin la mise en œuvre des interceptions continuera d’être optimisée afin d’en réduire l’empreinte numérique et de maîtriser la croissance des données.
 
@@ -10585,7 +10320,6 @@ En 2024, le SNUM bénéficiera d’emplois supplémentaires au titre de la réin
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 283 -->
 
 Le montant des crédits hors titre 2 de l’informatique ministérielle s’élève à 313,4 M€ en AE et 272,3 M€ en CP, soit une légère augmentation de 3 % en CP par rapport à la LFI 2023.
 
@@ -10630,7 +10364,6 @@ Dans la continuité des actions menées en 2023, la priorité sera de dévelop
 - Une politique d’intégration et de montée en compétence numérique des agents, avec la mise en place de formations adaptées qui pourront être individuelles et proposées dans le cadre des demandes formulées lors des entretiens professionnels ou, collectives pour optimiser les coûts et favoriser le partage d’expériences. Les évolutions qualitatives de ces formations se poursuivront en 2024.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 Par ailleurs, des économies seront réalisées grâce au développement des partenariats interministériels et des certifications numériques. Ainsi, la plateforme interministérielle de formation (MENTOR) s’enrichira d’un parcours de formation en ligne portant sur la découverte des entités du ministère et sur l’utilisation des outils numériques notamment collaboratifs.
 
@@ -10661,7 +10394,6 @@ La doctrine « cloud au centre » de l’État a fait de l’informatique en n
 En 2023, le ministère de la Justice a ainsi renforcé la sécurité informatique de ses applications (modèle DevSecOps) et des environnements ont été mis en place chez un prestataire de services informatiques (cloud externe), qui recevront la future version du site institutionnel. Ce cloud externe bénéficie de la labellisation « SecNumCloud », un référentiel mis en place par l’Agence nationale de la sécurité des systèmes d’information (ANSSI), et atteste de la qualité et de la robustesse de la prestation, ainsi que de la confiance pouvant lui être accordée.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 285 -->
 
 Cette stratégie se poursuivra en 2024, à travers :
 
@@ -10696,7 +10428,6 @@ L’ensemble des chantiers relatifs au poste de travail sont gérés depuis 2022
 Par ailleurs, les projets de modernisation de la téléphonie des directions métiers se poursuivront (acquisition de matériels téléphoniques, prestations d’infogérance). La migration de la téléphonie traditionnelle (téléphonie fixe) vers la téléphonie sur IP se développe, en cohérence avec le caractère centralisé et mutualisé de l’infrastructure. En 2024, les 8 à 10 000 terminaux en cours de déploiement depuis 2023, seront ainsi sur les infrastructures de téléphonie IP. Le remplacement du parc actuel des téléphones mobiles sécurisés « Hermès » par la solution « Hermod » sera dorénavant financé par les directions métiers. Toutefois, les dépenses liées à la prise en charge de la console d’administration, de la synchronisation avec les services de messagerie et de l’hébergement des terminaux resteront rattachées au programme 310.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 ##### Les solutions d’impression
 
@@ -10735,7 +10466,6 @@ Quatre chantiers techniques prioritaires vont se poursuivre en 2024 :
 Les dépenses relatives au développement numérique sont liées aux ambitions stratégiques du ministère, visant notamment à moderniser les applications du SI justice.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 287 -->
 
 ##### Les crédits du plan de transformation numérique
 
@@ -10774,7 +10504,6 @@ Le système d’information des politiques pénales prioritaires (SISPoPP) cont
 Un minutier civil sera également actif suite à une première expérimentation fin 2023 optimisant ainsi le renfort d’une gestion électronique de documents à destination des juridictions.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 La modernisation de l’outil de gestion des dossiers d’entraide civile et familiale entre la France et l’International se poursuivra avec le lancement de la signature électronique, le dépôt en ligne des dossiers et la télétransmission intra-européenne sur e-CODEX.
 
@@ -10820,7 +10549,6 @@ Les personnels de l’action 10 exercent leurs fonctions au sein du bureau de l�
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 289 -->
 
 ##### CRÉDITS HORS-TITRE 2
 
@@ -10857,7 +10585,6 @@ Constituant un des volets de la stratégie ministérielle des ressources humaine
 Il s’agit notamment de prendre en compte des besoins nouveaux liés notamment à l’extension du périmètre de labellisation par les services de l’AFNOR, à la mise en œuvre d’un nouvel accord relatif à l’égalité professionnelle entre les femmes et les hommes et la diversité, à l’augmentation de la subvention à l’association FLAG !. En outre, les dispositifs mis en œuvre au ministère tels que le dispositif de signalement ALLODISCRIM, le collège de déontologie ou encore le numéro vert sont de plus en plus connu. Il faut tenir compte d’une hausse de la mobilisation de ces dispositifs.Enfin, l’organisation de la journée de la laïcité, priorité gouvernementale nécessite également de prévoir un budget permettant d’organiser des événements innovants en matière de sensibilisation.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 Concernant les thématiques de santé et qualité de vie au travail, le principe d’études et d’actions visant à prévenir et réduire les risques professionnels, avec un accompagnement par l’ANACT, a été voté favorablement à l’unanimité des membres du CHSCT ministériel en juin 2022. Cette étude sera menée à compter du 4e trimestre
 
@@ -10886,7 +10613,6 @@ Pour 2024, sept thématiques sont particulièrement prioritaires :
 - enfin le développement de MENTOR plate-forme de formation numérique de la fonction publique.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 291 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -10928,7 +10654,6 @@ Pour 2024, sept thématiques sont particulièrement prioritaires :
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p292-t140 pages=292 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -10947,7 +10672,6 @@ Pour 2024, sept thématiques sont particulièrement prioritaires :
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 293 -->
 
 ## Opérateurs
 
@@ -10982,7 +10706,6 @@ En outre, l’AGRASC procède à l’alimentation de différents fonds de concou
 Les articles R54-1 à R54-9 du code de procédure pénale relatifs à l’Agence de gestion et de recouvrement des avoirs saisis et confisqués pose les principes de gouvernance et de pilotage stratégique de l’agence. Ils peuvent être ainsi résumés :
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLF 2024 -->
 
 S’agissant du conseil d’administration : article R.54-3 « Le conseil d’administration règle par ses délibérations les affaires de l’établissement. Il délibère notamment sur :
 
@@ -11027,7 +10750,6 @@ Les perspectives 2024 de l’Agence sont les suivantes :
 - Poursuite de la démarche de contrôle interne initiée en 2022 et mise à jour de la cartographie des risques majeurs.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 295 -->
 
 <!-- tableau id=p295-t179 pages=295 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11071,7 +10793,6 @@ Après une augmentation en 2023 (schéma d’emplois de +15 ETP), le plafond d�
 L’Agence publique pour l’immobilier de la justice (APIJ) est un établissement public national à caractère administratif (EPA) dont les modalités d’organisation et de fonctionnement sont déterminées par le décret n° 2006-208 du 22 février 2006 modifié.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLF 2024 -->
 
 L’APIJ a pour mission, pour le compte du ministère de la Justice et de ses établissements publics, et dans des conditions définies par convention :
 
@@ -11112,7 +10833,6 @@ Ainsi, le programme 15 000 prévoit :
 Le nouveau référentiel, socle sur lequel sont construits ces nouveaux établissements, vise notamment à l’amélioration de la sûreté des établissements (dont l’illustration principale est l’intégration du glacis à l’intérieur du mur d’enceinte – mise à distance des bâtiments d’hébergement pour prévenir les projections) et au développement du travail en détention et de la formation professionnelle, en offrant un plus grand nombre et une plus grande diversité de postes de travail dans les ateliers.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 297 -->
 
 Depuis sa création en 2001, et à fin 2022, l’Agence a livré 87 opérations :
 
@@ -11171,7 +10891,6 @@ Au titre de ses missions, l’APIJ mène également les actions suivantes :
 Elle intègre dans ses démarches les préoccupations de développement durable.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLF 2024 -->
 
 Elle a créé en son sein une nouvelle direction « qualité construction », afin d’améliorer la maintenabilité et la durabilité des bâtiments livrés, et réduire également le risque de désordres.
 
@@ -11242,7 +10961,6 @@ Dans ces conditions, un ensemble d’instances structure la relation tutélaire 
 - le conseil d’administration de l’Agence qui, par l’approbation des délibérations qui lui sont soumises, exerce ses prérogatives tutélaires ;
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 299 -->
 
 - les réunions mensuelles, organisées avec les services immobiliers du secrétariat général, de la direction des services judiciaires et de la direction de l’administration pénitentiaire, qui permettent de dresser un compte rendu sur l’actualité des opérations, solliciter des arbitrages et susciter des échanges ;
 
@@ -11303,7 +11021,6 @@ Dans ces conditions, un ensemble d’instances structure la relation tutélaire 
 - DAC Nîmes (30).
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLF 2024 -->
 
 ##### Participation de l’opérateur au plan de relance
 
@@ -11336,7 +11053,6 @@ Mérogis ont été retenus pour 5 M€ TTC. Ils ont démarré au 1er semestre 2
 L’APIJ voit sa dotation 2024 revue à la hausse de 0,7 M€ pour être portée à 18 M€ en AE / CP (17,5 M€ pour la SCSP et à 0,5 M€ pour la SCI). Cette augmentation doit permettre la prise en charge de la régularisation des 4 ETPT inscrits en LFR 2022, de l’actualisation du cadre de gestion ou encore du rendez-vous salarial.
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 301 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -11382,7 +11098,6 @@ Son action s’adresse à l’ensemble des juridictions et des professionnels co
 - développer la coopération européenne et internationale en ce domaine.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLF 2024 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -11413,7 +11128,6 @@ L’IERDJ va poursuivre en 2024 son développement et la consolidation de sa str
 Le GIP IERDJ voit sa dotation 2024 revue à la hausse de 0,1 M€ pour être portée à 1,5 M€ en AE / CP (0,8 M€ pour la SCSP, à 25 k€ pour la SCI et 0,7 M€ pour les crédits d’intervention). Cette augmentation doit permettre la remise à niveau des crédits liés au fonctionnement courant de l’institut ou encore la prise en compte du rendez-vous salarial.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 303 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -11446,7 +11160,6 @@ Dans le cadre du PLF 2024, plafond d’emplois de l’IERDJ reste stable à haut
 ##### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Conseil supérieur de la magistrature Programme n° 335 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -11479,7 +11192,6 @@ Ces dernières années ont fait apparaître la nécessité d’assurer une plus 
 L’activité disciplinaire du Conseil a connu une accélération importante et reste soutenue avec, en 2022, onze décisions rendues par le conseil de discipline des magistrats du siège et trois avis rendus par la formation du Conseil statuant en matière disciplinaire à l’égard des magistrats du parquet.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Conseil supérieur de la magistrature Programme n° 335 307 -->
 
 Au 1er août 2023, neuf décisions (dont trois prorogations de délais) ont été rendues par le conseil de discipline des magistrats du siège et deux avis (dont une prorogation de délais) ont été rendus par la formation du Conseil statuant en matière disciplinaire à l’égard des magistrats du parquet. A titre de comparaison, en 2022, le conseil de discipline des magistrats du siège a rendu 11 décisions au fond, 1 décision d’interdiction temporaire d’exercice, 6 décisions de prorogations de délais, et la formation compétente à l’égard des magistrats du parquet a rendu 3 avis au fond, 5 décisions de prorogations de délais et 2 décisions suite à des questions prioritaires de constitutionnalité. Par ailleurs, six procédures, actuellement pendantes devant le Conseil, concernent un magistrat du siège et deux procédures concernent un magistrat du parquet.
 
@@ -11506,7 +11218,6 @@ Sans jamais avoir été « saisi » du sujet au sens de l’article 65 de la C
 Le Conseil supérieur de la magistrature a également rendu le 27 avril 2023 un avis sur l’avant-projet de loi organique sur l’ouverture, la modernisation et la responsabilité du corps judiciaire.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Conseil supérieur de la magistrature Programme n° 335 Présentation stratégique PLF 2024 -->
 
 Au terme d’une réflexion approfondie menée par ses mandatures successives, le Conseil s’est doté, le 1er juin 2016, d’un service d’aide et de veille déontologique, dont la création avait été envisagée dès 2012. Ce service a été saisi, en 2022, de 74 demandes de la part de magistrats (pour mémoire : 80 en 2019 ; 49 en 2020 ; 94 en 2021). Ce nombre des demandes qui demeure très important démontre que ce dispositif est maintenant bien connu des auditeurs de justice et des magistrats dans un contexte où la déontologie est de plus en plus au centre des préoccupations de l’institution judiciaire.
 
@@ -11531,7 +11242,6 @@ Le Conseil veille enfin à communiquer sur l’exercice de ses missions et donne
 ##### INDICATEUR 1.1 : Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conseil supérieur de la magistrature Programme n° 335 309 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -11565,7 +11275,6 @@ Précisions méthodologiques
 L’indicateur retenu traduit la durée moyenne en jours d’examen par le Conseil supérieur de la magistrature des propositions de nomination formulées par le garde des Sceaux. Il tient compte du temps nécessaire à l’instruction des dossiers par les rapporteurs, à leur examen par la formation compétente, à la conduite éventuelle d’auditions et à la restitution des avis au ministre ou à ses services. Il intègre le délai réglementaire de huit jours requis pour la fixation de l’ordre du jour de la séance au cours de laquelle le Conseil rend son avis.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Conseil supérieur de la magistrature Programme n° 335 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -11596,7 +11305,6 @@ Toutefois, le Conseil a été intégralement renouvelé début février 2023 et 
 Parallèlement, le secrétariat général du Conseil a été en mesure, du fait de son renforcement en effectifs, de solliciter en amont de l’examen de la transparence toutes les demandes d’évaluations actualisées, ce qui a comme avantage principal, outre de limiter les sursis à avis, d’accélérer le processus d’examen des transparences par les membres.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conseil supérieur de la magistrature Programme n° 335 311 -->
 
 <!-- tableau id=p311-t160 pages=311 -->
 - **Titre** : En 2022 et 2023, l’activité au titre du pouvoir de proposition, qui nécessite un examen approfondi des candidatures et de nombreuses auditions a représenté :
@@ -11617,7 +11325,6 @@ Parallèlement, le secrétariat général du Conseil a été en mesure, du fait 
 Le Conseil devra proposer la nomination d’un poste de premier président de cour d’appel et de 6 postes de présidents de TJ avant la fin de l’année 2023.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Conseil supérieur de la magistrature Programme n° 335 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -11646,7 +11353,6 @@ Le Conseil devra proposer la nomination d’un poste de premier président de co
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conseil supérieur de la magistrature Programme n° 335 313 -->
 
 <!-- tableau id=p313-t227 pages=313 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -11689,7 +11395,6 @@ Le Conseil devra proposer la nomination d’un poste de premier président de co
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Conseil supérieur de la magistrature Programme n° 335 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -11729,7 +11434,6 @@ Il est en effet envisagé de transformer deux postes de catégorie C restés va
 - le recrutement d’un nouveau greffier au service des nominations compte tenu de la forte augmentation de l’activité constatée dans ce service, des projets de recrutement massifs de magistrats et de l’élargissement des compétences du Conseil prévue notamment par la loi n° 2021-1729 du 22 décembre 2021 pour la confiance dans l’institution judiciaire.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conseil supérieur de la magistrature Programme n° 335 315 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -11782,7 +11486,6 @@ Il est en effet envisagé de transformer deux postes de catégorie C restés va
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Conseil supérieur de la magistrature Programme n° 335 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p316-t151 pages=316 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -11836,7 +11539,6 @@ Par ailleurs, le montant de 0,09 M € inscrit en « autres variations » se 
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conseil supérieur de la magistrature Programme n° 335 317 -->
 
 Les effets extension année pleine des mesures mises en œuvre en 2023 intègrent la revalorisation du régime indemnitaire des magistrats entrée  en vigueur au 1er octobre 2023 (48 339 € en coût EAP).
 
@@ -11847,7 +11549,6 @@ Les mesures statutaires dont la mise en œuvre est prévue en 2024 intègrent la
 L’action sociale de la mission « justice » est entièrement financée par le programme 310 « conduite et pilotage de la politique de la justice ».
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Conseil supérieur de la magistrature Programme n° 335 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -11883,7 +11584,6 @@ L’action sociale de la mission « justice » est entièrement financée par 
 Le montant estimé des engagements juridiques en cours, non couverts par des crédits de paiement fin 2023, s’élève à 7 532 668 €. Le niveau de ces restes à payer est en diminution de 9 % par rapport à celui constaté fin décembre 2022 (8 277 088 €), en raison principalement du début d’apurement de l’engagement pluriannuel relatif au bail réalisé au cours du dernier quadrimestre de l’année 2022.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conseil supérieur de la magistrature Programme n° 335 319 -->
 
 <!-- tableau id=p319-t142 pages=319 -->
 - **Titre** : L’estimation des engagements non soldés au 31 décembre 2023 se répartit comme entre types de dépenses :
@@ -11933,7 +11633,6 @@ Le montant des restes à payer est estimé à 53 068 €, qui seront à couvri
 Ces restes à payer correspondent aux soldes estimés sur les engagements suivants : marché de location de la machine à affranchir (298 € à couvrir en intégralité par des CP 2024), marchés de téléphonie fixe et mobile (10 027 €, à couvrir jusqu’en 2026 pour la téléphonie fixe et par des CP 2024 pour la téléphonie mobile), marché de transport de colis (16 420 € à couvrir jusqu’en 2026), opérations de restauration des mobiliers du Mobilier national (4 753 €) et de réalisation des vidéos de présentation du conseil sur les sites internet et intranet (21 570 €), à couvrir par des CP 2024, ces deux dernières opérations devant s’étaler sur les années 2023 et 2024.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Conseil supérieur de la magistrature Programme n° 335 Justification au premier euro PLF 2024 -->
 
 ###### Dépenses d’équipement
 
@@ -11973,7 +11672,6 @@ Le montant des restes à payer est estimé à 9 887 € qui seront à couvrir 
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conseil supérieur de la magistrature Programme n° 335 321 -->
 
 Ils correspondent aux soldes sur marchés et dépenses suivantes :
 
@@ -11996,7 +11694,6 @@ Ils correspondent aux soldes sur marchés et dépenses suivantes :
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Conseil supérieur de la magistrature Programme n° 335 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -12038,7 +11735,6 @@ Celles-ci sont évaluées pour l’année 2023 à 1 362 523 € en AE et 2 4
 Cette évolution s’explique, d’une part, par le contexte inflationniste qui impactera fortement les dépenses locatives du programme (poste de dépenses majeur du programme) et, d’autre part, par la nécessité de financer plusieurs mesures nouvelles incontournables en 2024 (financement des frais de déplacement des nouveaux membres - en majorité provinciaux - du Conseil ; augmentation des charges locatives en lien avec les travaux menés par le bailleur dans les parties communes du site ; augmentation de la taxe foncière ; missions des membres en outre-mer ; projets informatiques ; achat d’un véhicule). Ces évolutions sont détaillées ci-dessous.
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Conseil supérieur de la magistrature Programme n° 335 323 -->
 
 a/ Dépenses de structure (649 777 € en AE et 1 475 401 € en CP)
 
@@ -12067,7 +11763,6 @@ Le poste relatif à la téléphonie est présenté en forte augmentation en AE, 
 Dans le domaine de la communication, un reste à payer de 21 570 € a été provisionné en CP afin de couvrir la prestation de réalisation des vidéos de présentation du conseil sur ses sites internet et intranet, cette prestation pouvant être commandée en fin d’année 2023.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Conseil supérieur de la magistrature Programme n° 335 Justification au premier euro PLF 2024 -->
 
 Les autres postes de dépenses restent stables (documentation, affranchissement, prestations de traiteur autre honoraires). Un effort conséquent d’’économie est poursuivi sur le poste impressions (-60 %) et de fournitures de bureau (-7 %).
 

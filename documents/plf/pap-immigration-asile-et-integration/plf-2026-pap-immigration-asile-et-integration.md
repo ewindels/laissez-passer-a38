@@ -112,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Immigration, asile et intégration
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -141,7 +140,6 @@ Pour mettre en œuvre ces orientations, il convient de veiller aux conditions d�
 Dès l’obtention d’un premier titre de séjour lui donnant vocation à séjourner durablement en France ou l’obtention du statut de bénéficiaire de la protection internationale (BPI) dans le cas des demandeurs d’asile, l’étranger primo-arrivant s’engage dans un parcours personnalisé d’intégration républicaine, concrétisé par la signature d’un contrat d’intégration républicaine (CIR) dans les plateformes d’accueil de l’OFII. 114 000 CIR ont ainsi été signés en 2024, dont environ un tiers par des réfugiés. Le suivi des formations civiques et linguistiques constitue la première étape de ce parcours. Le niveau linguistique de référence était jusqu’à présent fixé au niveau A1 du cadre européen commun de référence pour les langues (CECRL). La loi contrôler l’immigration, améliorer l’intégration du 26 janvier 2024 a modifié significativement l’approche, en passant d’une obligation de formation à une obligation de résultat sur le modèle de nos principaux voisins européens.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 A compter du 1er janvier 2026, les étrangers soumis à obligation de CIR et souhaitant demander une carte de séjour pluriannuelle (CSP) devront justifier avoir atteint le niveau A2 du CECRL et réussi un examen civique. Il en ira de même pour les demandeurs d’une carte de résident, avec des exigences accrues (B1 en matière linguistique), ainsi que pour les demandes de naturalisation (niveau B2).
 
@@ -162,7 +160,6 @@ Bien que le volume des demandes d’asile soit élevé, le délai global moyen d
 La garantie du droit d’asile comme la soutenabilité du système de l’asile exigent la poursuite des efforts conduits pour réduire les délais d’instructions des demandes comme pour œuvrer au maintien de conditions d’accueil dignes. L’effort de maîtrise des délais sera donc poursuivi en 2026. L’OFPRA, dont les effectifs ont été notablement renforcés (200 ETP en 2020, 8 en 2023, 25 en 2024, 29 en 2024), disposera encore de nouveaux moyens pour rendre quelques 173 850 décisions en 2026, avec l’octroi de 48 ETP supplémentaires. Cette baisse des délais et les efforts importants d’optimisation du pilotage du parc d’hébergement contribuent à faire progresser la part des demandeurs d’asile hébergés au sein du parc spécialisé financé par la mission et à maîtriser le coût des conditions matérielles d’accueil des demandeurs d’asile.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 Les personnes fuyant le conflit en Ukraine sont accueillies depuis 2022 par les États membres de l’Union qui leur ont accordé le statut de bénéficiaires de la protection temporaire (mécanisme prorogé jusqu’en mars 2027). La mission finance l’ADA, qui est versée à ce jour à environ 40 850 BPT, ainsi qu’un parc d’hébergement, en baisse progressive et piloté au plus près pour s’adapter à l’évolution des besoins, qui ne devrait plus représenter que 4 000 places au début 2026.
 
@@ -197,7 +194,6 @@ L’objectif de tendre vers un délai global de procédure moyen de six mois est
 S’agissant de l’intégration, les articles 20 et 23 de la loi CIAI viennent conforter le parcours d’intégration des étrangers souhaitant demeurer durablement en France en renforçant les exigences en matière de maîtrise de la langue et en créant un droit à la formation linguistique des salariés allophones.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 Par ailleurs, l’année 2025 a été marquée par le renouvellement des marchés de l’OFII à compter du 1er juillet, avec des évolutions notables en matière de formation linguistique (création d’une formation à distance asynchrone à destination des signataires du CIR à l’exception des non lecteurs non scripteurs, qui restent éligibles au forfait de 600h en présentiel) et par la préparation de la mise en place d’un examen civique, prévu par l’article 20 de la loi CIAI. Les enjeux d’intégration par l’emploi des étrangers primo-arrivants ont ainsi été confortés par :
 
@@ -226,7 +222,6 @@ La mise en œuvre du Pacte sur la migration et l’asile est une priorité pour 
 Le premier objectif, « Réduire les délais de traitement de la demande d’asile  », composé de l’indicateur « Délai global de traitement de la demande d’asile » permet de mesurer l’optimisation de la chaîne de traitement des demandes d’asile, de la présentation de la demande en structure de premier accueil des demandeurs d’asile (SPADA) à la décision définitive. Les résultats de cet indicateur dépendent des délais d’enregistrement en préfecture, des délais de traitement de l’Office français de protection des réfugiés et apatrides (OFPRA) et des délais d’instruction de la Cour nationale du droit d’asile (CNDA), dont les moyens relèvent du programme 165 « Conseil d’État et autres juridictions administratives ». Un objectif de six mois a été fixé comme délai moyen cible pour l’ensemble de la procédure d’examen des demandes d’asile, entre la présentation de la demande et la décision définitive.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Indicateur 1.1 : Délai global de traitement de la demande d'asile (P303)
 
@@ -283,7 +278,6 @@ Le deuxième objectif retenu au niveau de la mission est « accès et financemen
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 Précisions méthodologiques
 
@@ -316,7 +310,6 @@ La lutte contre l’immigration irrégulière relève de l’action des services
 Le sous-indicateur relatif au « nombre de retours forcés vers des pays tiers exécutés » est le plus représentatif de la politique d’éloignement dans le cadre de la lutte contre l’immigration irrégulière. En effet, cette catégorie d’éloignement mobilise l’ensemble des acteurs de l’interpellation de l’étranger à l’obtention de la preuve de mise en œuvre effective de l’éloignement. Ce sous-indicateur supporte des aléas (notamment lorsque l’obtention d’un laisser-passer auprès des consulats est nécessaire) mais illustre de façon plus durable la politique d’éloignement (en raison de la difficulté plus importante à réintégrer le territoire national une fois l’étranger éloigné hors de l’Union européenne).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Indicateur 3.1 : Nombre de retours forcés exécutés (P303)
 
@@ -355,7 +348,6 @@ Depuis 2022, le placement en CRA concerne essentiellement des étrangers en situ
 Le « plan CRA 3000 » prévoit une augmentation du nombre de places de rétention administrative. En 2026 est prévue la livraison des CRA de Bordeaux, de Dunkerque ainsi que les extensions des CRA de Rennes et Metz, portant ainsi la capacité immobilière totale à 2299 places en métropole. L’augmentation capacitaire du parc de rétention administrative et les efforts en termes de coopération diplomatique permettent de prévoir une cible de 70 % en 2026.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -389,7 +381,6 @@ Le « plan CRA 3000 » prévoit une augmentation du nombre de places de rétenti
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -435,7 +426,6 @@ Le « plan CRA 3000 » prévoit une augmentation du nombre de places de rétenti
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -467,7 +457,6 @@ Le « plan CRA 3000 » prévoit une augmentation du nombre de places de rétenti
 # PROGRAMME 303 : Immigration et asile
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -490,7 +479,6 @@ Le comité interministériel de contrôle de l’immigration du 26 février 2025
 - au niveau européen : une participation aux négociations du projet de règlement « retour » venant remplacer la directive « retour », afin de revenir sur le principe de l’octroi par défaut d’un délai de départ volontaire accordé à l’étranger en situation irrégulière, permettre le recours à des mesures coercitives d’identification lorsque ce dernier n’est pas coopératif, maintenir le caractère facultatif du projet de reconnaissance mutuelle des décisions de retour, permettre la pénalisation du séjour irrégulier… ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 - au niveau international : une intensification du développement des accords de réadmission (Kazakhstan, Ouzbékistan, Vietnam).
 
@@ -511,7 +499,6 @@ Devant la Cour nationale du droit d’asile (CNDA), le taux de recours contre le
 Les capacités d’hébergement destinées aux demandeurs d’asile et aux bénéficiaires de la protection internationale (BPI) vulnérables ont connu une forte augmentation à la suite de la crise migratoire de 2015. Le nombre de places est ainsi passé de 82 762 en 2017 à 122 582 dans la LFI 2024 (dont 12 268 dédiées aux BPI). Dans la LFI 2025, ce parc a été ramené à 113 258 places (dont 12 039 pour les BPI), soit une baisse de 9 324 places. Cette diminution repose sur trois mesures d’ajustement :
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 - le renoncement à la création de 1 500 places prévues en LFI 2024 ;
 
@@ -544,7 +531,6 @@ Sa mise en œuvre implique un effort budgétaire net significatif estimé à plu
 ##### INDICATEUR 2.2 : Part des places occupées par des demandeurs d'asile et autres personnes autorisées
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 ##### OBJECTIF 3 : Garantir un service de qualité en matière d'état civil aux bénéficiaires de la protection internationale
 
@@ -559,7 +545,6 @@ Sa mise en œuvre implique un effort budgétaire net significatif estimé à plu
 ##### INDICATEUR 5.1 : Nombre d'éloignements et de départs aidés exécutés
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -606,7 +591,6 @@ Modalités d’interprétation :
 Les ressources de l’OFPRA, notamment son effectif d’officiers de protection, lui permettent aujourd’hui d’atteindre un niveau élevé d’activité décisionnelle, avec une prévision pour 2025 dépassant les 150 000 décisions. Toutefois, l’activité opérationnelle de l’Office reste inférieure en 2025 à la cible fixée de 161 000 décisions ainsi qu’à l’objectif d’un délai d’instruction de 60 jours.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 L’OFPRA dispose d’une capacité décisionnelle parmi les plus importantes et d’un délai d’instruction parmi les mieux maîtrisés au sein des États membres de l’Union européenne. Ce volume d’activité a permis d’abord une réduction significative des délais, passant d’environ 260 jours en 2020-2021 à 159 jours en 2022, puis 127 jours en 2023. Cependant, en raison de la hausse des demandes enregistrées, le stock de dossiers a augmenté à partir de 2024. Par conséquent, le délai est reparti à la hausse, atteignant 138 jours en 2024 et 158 jours sur les 7 premiers mois de 2025. Néanmoins, la part des dossiers traités en moins de deux mois a diminué, passant de 44 % en décembre 2023 à 33 % en décembre 2024, puis 32 % en juillet 2025.
 
@@ -651,7 +635,6 @@ L’indicateur est limité par plusieurs contraintes exogènes.
 Tout d’abord, en l’état du droit, les accords reçus des États membres ne permettent pas de réaliser immédiatement un transfert (possibilité de recours). De plus, une part des personnes placées sous procédure « Dublin » par la France quitte le territoire national pendant la mise en œuvre de la procédure. En conséquence, la responsabilité française est dégagée mais aucun transfert n’est comptabilisé. Par ailleurs, la réalisation de transferts est conditionnée par les capacités d’accueil des États membres partenaires et la disponibilité de l’offre aérienne commerciale. Enfin, l’indicateur ne peut atteindre 100 % en raison de la multiplicité des requêtes de transfert (plusieurs accords pour un même individu). Les empreintes d’un demandeur enregistré sous procédure « Dublin » peuvent être enregistrées dans la base de données Eurodac dans plusieurs États membres et la France adresser une requête de reprise en charge. L’indicateur se réfère au nombre d’accords obtenus : aussi, ce taux de transfert ne peut être rapporté directement aux procédures « Dublin » enregistrées dans l’année en guichets uniques.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -672,7 +655,6 @@ Pour l’année 2026 et les années suivantes, une croissance modérée de la de
 - le renforcement de la fluidité du parc d’hébergement grâce à des mesures favorisant la sortie des bénéficiaires d’une protection internationale et des déboutés du droit d’asile.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 #### INDICATEUR
 
@@ -717,7 +699,6 @@ Cet indicateur est sensible à l’évolution des flux de demande d’asile (don
 Pour 2027 et 2028, la trajectoire reste prudente faute de recul à ce jour sur le nouveau régime d’accueil qui sera mis en œuvre à partir de juin 2026.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -762,7 +743,6 @@ La prévision pour 2025 est révisée à 85 %, sur la base d’un taux de prése
 La mise en œuvre progressive de ces mesures devrait permettre de réduire les taux de présence indue, améliorant la fluidité du dispositif d’hébergement. La cible est ainsi fixée à 86 % en 2026, 87 % en 2027 et 88 % en 2028.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 #### OBJECTIF 3 – Garantir un service de qualité en matière d'état civil aux bénéficiaires de la protection internationale
 
@@ -803,7 +783,6 @@ Cette activité est un enjeu majeur, fortement impactée par la croissance conti
 Pour répondre à cette charge accrue, le pôle protection de l’OFPRA a bénéficié de 16 renforts en 2024, complétés par une modernisation et une simplification des méthodes de travail. Ces mesures ont permis de réduire le délai moyen de délivrance des premiers actes d’état civil en 2024, malgré la forte hausse du nombre de bénéficiaires. La protection juridique constitue une priorité stratégique pour l’OFPRA. En conséquence, l’indicateur « Délai de délivrance des premiers documents d’état civil » a été intégré au PAP. La cible s’élève à 250 jours pour 2025, 180 jours pour 2026, 130 jours en 2027 et 90 jours en 2028. Les objectifs pour 2025 et 2026 correspondent à ceux définis dans le contrat d’objectif et de performance (COP) de l’établissement, tandis que ceux de 2027 et 2028 sont indicatifs et pourront être ajustés ultérieurement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Accélérer l'égalité entre les hommes et les femmes
 
@@ -848,7 +827,6 @@ La lutte contre l’immigration irrégulière relève de l’action des services
 Deux indicateurs relatifs aux retours permettent d’appréhender l’activité des préfectures, de la direction générale de la police nationale (DGPN) et de la direction générale de la gendarmerie nationale (DGGN) dans ce domaine. Ils se composent :
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 - des retours forcés exécutés ;
 
@@ -887,7 +865,6 @@ Pour 2026, la prévision est maintenue à 8 000 retours aidés, dans l’attente
 Le développement du dispositif d’aide au retour volontaire via des campagnes de communication ciblées, la majoration des pécules lorsque les conditions sont remplies ainsi que le déploiement de démarches pro-actives afin de toucher des publics nouveaux permettent d’estimer une forte hausse du nombre de retours aidés exécutés en 2027.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -928,7 +905,6 @@ Le développement du dispositif d’aide au retour volontaire via des campagnes 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t236 pages=33 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -954,7 +930,6 @@ Le développement du dispositif d’aide au retour volontaire via des campagnes 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t152 pages=34 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -986,7 +961,6 @@ Le développement du dispositif d’aide au retour volontaire via des campagnes 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 ## Justification au premier euro
 
@@ -1005,7 +979,6 @@ Le développement du dispositif d’aide au retour volontaire via des campagnes 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1052,7 +1025,6 @@ De nouveaux systèmes ont ainsi dû être mis en place et les systèmes existant
 En 2024, le programme 303 a contribué au financement de l’ANEF à près de 40,2 M€ en autorisations d’engagement (AE) et près de 33,5 M€ en crédits de paiement (CP) - hors AGDREF et SBNA.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 En 2024, la priorité a été donnée à la fiabilisation et à la sécurisation du programme ANEF. L’effort principal a porté sur la correction des anomalies constatées en production, afin de garantir la continuité de service, de réduire les irritants rencontrés par les usagers et les agents, et d’améliorer la robustesse technique du système. Cette démarche de consolidation vise à assurer une meilleure qualité de service, à renforcer la confiance des usagers et à sécuriser les données traitées. Ce recentrage s’est traduit par un ralentissement volontaire du rythme de déploiement de nouvelles téléprocédures, privilégiant la stabilisation de l’existant avant son enrichissement. Parallèlement, plusieurs expérimentations structurantes ont été lancées : administration proactive (push SMS/courriel), programme Persée (plateformes d’attractivité et vision 360°) et renouvellement dématérialisé des cartes de résident, préparant ainsi les évolutions futures du programme dans un cadre plus solide et maîtrisé.
 
@@ -1097,7 +1069,6 @@ Bien qu’il était initialement prévu que l’ANEF permette de réaliser dès 
 Les économies attendues devraient résulter de la réduction des indus sur l’allocation pour demandeurs d’asile (ADA), de l’accélération du traitement des convocations par l’OFPRA, de la suppression des récépissés et titres provisoires, ainsi que de la dématérialisation des archives et des démarches en préfecture, entraînant une baisse significative des files d’attente.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1162,7 +1133,6 @@ Totaux 1 858 263 936 146 846 319 191 865 235 154 541 100
 [^1]: 1 870 879 406 65 792 230 1 377 626 752 65 792 230 146 846 319 191 865 235 154 541 100
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ### Justification par action
 
@@ -1196,7 +1166,6 @@ Prévision de rattachement : 8 096 017 € en AE et en CP
 Rappel : A compter du PAP 2024, seuls les crédits de fonds européens dont le programme est bénéficiaire sont retracés. En conséquence, les rattachements de fonds de concours au programme pour paiement aux porteurs de projet éligibles aux fonds européens ne sont pas mentionnés.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (71,6 %)
 
@@ -1227,7 +1196,6 @@ Les mesures de revalorisation salariale des opérateurs de l’hébergement, ét
 Les bénéficiaires de la protection temporaire (BPT) sont également éligibles à cette allocation.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 La dotation programmée au PLF 2026 s’élève à 1 340,2 M€ en AE et 1 379,6 M€ en CP. Les AE augmentent de 22 % par rapport à la LFI 2025 (+241,6 M€), tandis que les CP diminuent de 2 % (-24,7 M€).
 
@@ -1262,7 +1230,6 @@ Cette hausse recouvre :
 - le financement des dépenses liées à la mise en œuvre du Pacte européen sur la migration et l’asile (+10,9 M€). La réduction du délai d’instruction des demandes reste l’enjeu central pour l’OFPRA, avec un objectif de traitement dans un délai moyen de deux mois, tout en maintenant un haut niveau de qualité dans l’analyse des demandes. Les 48 renforts prévus en 2026 permettront à l’établissement d’augmenter sa capacité de traitement, avec une prévision de plus de 173 850 décisions rendues sur l’année, en tenant compte de la montée en charge de ces renforts, soit près de 14 500 décisions par mois. Dans le cadre de sa mission de protection juridique et administrative, l’OFPRA établit, au bénéfice des personnes protégées, des documents tenant lieu d’actes d’état civil, ayant valeur d’actes authentiques. La hausse continue du nombre de décisions depuis 2021, conjuguée à un taux de protection élevé, a entraîné une croissance importante du nombre de personnes protégées — estimées à 663 241 au 31 décembre 2024 — et donc une forte augmentation des actes à produire (70 284 nouvelles personnes protégées en 2024).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 Pour faire face à cette charge croissante, l’OFPRA a bénéficié de 8 ETP supplémentaires en 2023, puis de 16 en 2024, en complément d’une réorganisation interne. Ces renforts ont permis de réduire le délai moyen de délivrance des premiers actes d’état civil, passé de 11,7 mois en 2023 à 10,4 mois fin 2024.
 
@@ -1291,7 +1258,6 @@ La gestion de l’ADA est assurée par l’Office français de l’immigration e
 ##### 1 – Allocation pour demandeurs d’asile (ADA) (hors frais de gestion)
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ##### Autorisations d’engagement : 294 047 554 €
 
@@ -1332,7 +1298,6 @@ La directive 2024/1346, adoptée le 14 mai 2024, réforme en profondeur les cond
 - les demandeurs d’asile percevront une partie de l’ADA en cas de demandes de réexamen, de demandes tardives ou d’absence de coopération, situations qui pouvaient auparavant entraîner un refus ou un retrait total de l’allocation. Avec la nouvelle directive, l’ADA ne sera plus supprimée dans ces cas, mais fera l’objet d’une modulation, c’est-à-dire qu’elle sera limitée à un montant réduit ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 - l’ADA cessera d’être versée aux demandeurs d’asile placés en procédure Dublin dès la notification de la décision de transfert vers l’État membre de l’UE responsable de l’examen de la demande d’asile, et non plus lors du transfert effectif. L’ADA sera rétablie en l’absence d’exécution du transfert dans le délai de rigueur mais à un niveau limité.
 
@@ -1369,7 +1334,6 @@ Dans le cadre de la mise en œuvre du Pacte européen sur la migration et l’as
 Ces crédits visent à garantir une meilleure accessibilité de l’information, à améliorer la qualité de la prise en charge, et à adapter les dispositifs aux exigences du nouveau régime d’asile européen.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ##### 2.2 – Hébergement
 
@@ -1400,7 +1364,6 @@ Le passage progressif du parc HUDA au statut d’établissement social ou médic
 Cette transformation vise à améliorer l’accueil et la qualité du dispositif national par une gestion plus structurée.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 Une nouvelle convention-type et un cahier des charges actualisé seront prochainement publiés. Les places seront financées à un coût moyen journalier de 21,91 € pour les places CADA et de 19,21 € pour les places HUDA transformées en CADA. Les places spécialisées dans la prise en charge des femmes victimes de violences ou de traite des êtres humains continueront de bénéficier d’un supplément de 13 € par jour et par place.
 
@@ -1439,7 +1402,6 @@ Dans le cadre du Pacte sur la migration et l’asile, la procédure d’asile à
 Les demandeurs d’asile franchissant les frontières extérieures de l’Union européenne feront l’objet d’une procédure de filtrage comprenant des contrôles d’identité et de sécurité. Une partie sera orientée vers la procédure d’asile à la frontière, obligatoire en cas de risque pour l’ordre public, de fraude ou si le pays d’origine présente un faible taux de protection, et facultative pour les ressortissants de pays d’origine sûrs, les demandeurs présentant une demande d’asile dilatoire, de fausses déclarations ou de faux documents d’identité notamment.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 La nouvelle procédure d’asile à la frontière devra être menée en 12 semaines au plus à compter de l’enregistrement de la demande, qui sera examinée au fond, dans le respect des principes de base et des garanties fondamentales énoncés au chapitre II du règlement établissement des procédures communes
 
@@ -1464,7 +1426,6 @@ La dotation programmée en 2026 permettra le financement de 11 159 places de CPH
 En complément des centres provisoires d’hébergement, le programme finance des dispositifs d’hébergement spécifique pour réfugiés qui ont pour objectif de contribuer à la fluidité du dispositif national d’accueil (DNA) dans des régions en tension, principalement en Île-de-France. Ces dispositifs représentent 730 places d’hébergement financées à un coût journalier moyen de 28,01 €.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Fonds de concours
 
@@ -1501,7 +1462,6 @@ Dans la continuité du cadre financier pluriannuel 2021-2027, cette nouvelle pro
 Cette action regroupe l’ensemble des missions menées dans le domaine de la lutte contre l’immigration irrégulière. Elle couvre les activités de maintien en zone d’attente, de rétention administrative, d’alternatives à la rétention administrative et d’éloignement, ainsi que celles destinées à garantir aux étrangers l’exercice effectif de leurs droits, à savoir l’accompagnement social, juridique et sanitaire des personnes non admises ou placées en rétention administrative. Elle intègre une dimension sociale et humanitaire au travers des actions conduites par l’OFII.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 Elle inclut notamment les opérations de réacheminement et d’éloignement du territoire national des étrangers qui font l’objet d’une mesure de non admission, d’une obligation de quitter le territoire français, d’une interdiction de retour, d’une interdiction de circulation, ou d’une interdiction du territoire français.
 
@@ -1530,7 +1490,6 @@ Ce volet porte sur l’organisation des procédures d’éloignement par voie a�
 L’exécution des mesures d’éloignement, qui doivent être prises, selon la directive « Retour » à l’encontre de tout ressortissant étranger en situation irrégulière, constitue une priorité ministérielle. Elle s’effectue, sous le contrôle du juge judiciaire et du juge administratif, dans le respect des droits fondamentaux, notamment du droit au recours.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Dépenses d’investissement
 
@@ -1569,7 +1528,6 @@ Elle définit les missions et les obligations du personnel sanitaire, ainsi que 
 - plus de 100 places.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 ##### 2 - Accompagnement juridique et social des personnes en CRA
 
@@ -1607,12 +1565,10 @@ L’action 4 « Soutien » regroupe une partie des moyens nécessaires au foncti
 Prévision de rattachement : 18 296 213 € en AE et en CP (IGFV) La programmation du fonds asile, migration et intégration (FAMI) et de l’instrument de gestion aux frontières et visas (IGFV) a débuté le 1er janvier 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 Le FAMI et l’IGFV permettent de financer le développement de systèmes d’information (France visas, programme PFSF), notamment pour leur interopérabilité avec les systèmes d’information européens et le projet d’enquête longitudinale sur l’Intégration des Primo-Arrivants (ELIPA 2).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1642,7 +1598,6 @@ Pour 2026, la dotation programmée en PLF s’élève à 122 994 945 €. La dot
 Pour 2026, la dotation programmée en PLF s’élève à 299 080 623 € au titre de l’allocation pour demandeurs d’asile (ADA) dont 294,0 M€ d’ADA comptabilisés en crédits de transferts versés sur compte de tiers et 5,0 M€ au titre des frais de gestion en subvention pour charge de service public.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -1679,7 +1634,6 @@ Le plafond d’emplois rémunérés par l’OFPRA au titre de l’exercice 2025 
 Un schéma d’emplois de +48 ETP est accordé à l’OFPRA pour 2026.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ## Opérateurs
 
@@ -1716,7 +1670,6 @@ Conformément à l’article L. 121-13 du CESEDA, l’Ofpra est administré par 
 Le Directeur général de l’Office dirige des services chargés de l’instruction des demandes d’asile et de la protection juridique et administrative des réfugiés, ainsi que des services d’appui, compétents pour apporter un soutien juridique et documentaire aux services traitants les demandes des usagers. Des services administratifs, techniques et financiers interviennent par ailleurs pour garantir le bon fonctionnement de l’établissement.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Perspectives 2026
 
@@ -1755,7 +1708,6 @@ La dotation programmée en projet de loi de finances (PLF) pour 2025 s’élève
 Ce montant a été diminué de 235 687 € à la suite du dépôt par le Gouvernement d’un amendement lié à des mesures transversales prises en matière de masse salariale (indemnités journalières, ajout de deux jours de carence). La loi de finances initiales (LFI) 2025 s’établit ainsi à 96 925 349 €. Il faut également noter que la dotation du PLF 2025 a été réduite de 10,85 M€ afin de prendre en compte le versement attendu en 2025 d’une subvention à due concurrence par le Fonds asile, migration et intégration (FAMI).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 Pour 2026, la dotation programmée en PLF s’élève à 122 994 945 €. La dotation progresse de 26,1 M€ par rapport à la LFI 2025 à périmètre courant (pour le financement du relèvement du plafond d’emplois et des mesures en lien avec le Pacte européen sur la migration et l’asile) et de 15,2 M€ à périmètre constant (c’est-à-dire en ajoutant à la LFI 2025 les 10,85 M€ qui en avaient été déduits l’année dernière en raison du versement FAMI).
 
@@ -1781,7 +1733,6 @@ Pour 2026, la dotation programmée en PLF s’élève à 122 994 945 €. La dot
 # PROGRAMME 104 : Intégration et accès à la nationalité française
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1800,7 +1751,6 @@ Le comité interministériel à l’intégration du 5 juin 2018 et la loi pour u
 L’accompagnement à l’insertion professionnelle des signataires du CIR est renforcé dans le cadre d’un partenariat entre l’État, l’OFII et France Travail, renouvelé fin 2025 conformément aux dispositions de la loi du 18 décembre 2023 pour le plein emploi et de la circulaire conjointe du ministre d’État, ministre de l’Intérieur, et de la ministre chargée du Travail et de l’Emploi du 26 juin 2025 portant sur l’insertion professionnelle des étrangers (métiers en tension). En 2026, l’inscription à France Travail des signataires du CIR sera automatique, de même que les échanges d’informations entre l’OFII et France Travail.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 L’engagement des acteurs économiques constitue un enjeu clé pour favoriser le recrutement des étrangers primo-arrivants et leur insertion durable sur le marché du travail, tout en assurant une meilleure réponse aux besoins de recrutement des entreprises et de l’économie française. Il appartient également aux entreprises de mettre en œuvre le nouveau droit à la formation linguistique des salariés allophones créé dans le code du travail par l’article 23 de la loi CIAI.
 
@@ -1819,7 +1769,6 @@ La politique d’intégration étant fortement territorialisée, le partenariat 
 Enfin, le programme 104 soutient le fonctionnement de la sous-direction de l’accès à la nationalité française (SDANF) de la DIAN, qui assure le pilotage « métier » des plateformes départementales et interdépartementales d’instruction des demandes d’accès à la nationalité.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 L’année 2025 a été consacrée à la consolidation du déploiement du système d’information NATALI consacré aux procédures de naturalisation par décret dans le cadre du programme ANEF (Administration numérique pour les étrangers en France). Ce système d’information permet aux usagers de déposer en ligne leur demande de naturalisation. La procédure est entièrement dématérialisée hors l’entretien réglementaire tenu en plateforme. Les procédures déclaratives sont traitées à un niveau déconcentré afin de fluidifier les processus et de réduire les délais. Cette priorité demeure pour 2026. L’effort a également porté sur le volet normatif : le 2 mai 2025, la publication d’une circulaire portant orientations relatives à l’acquisition de la nationalité française par décision de l’autorité publique a vocation à donner une meilleure visibilité des critères d’accès à la nationalité française. Cette circulaire rappelle que la naturalisation n’est pas un droit mais une décision souveraine du Gouvernement. Elle réaffirme le principe d’assimilation, c’est-à-dire l’importance de l’adhésion du postulant aux principes et valeurs de la République et la nécessité d’attester d’un socle de connaissance suffisant de la société française (droits et devoirs conférés par la nationalité française). Elle rappelle également l’impérative exemplarité du demandeur et la nécessaire autonomie matérielle de ce dernier.
 
@@ -1848,7 +1797,6 @@ En 2026, la priorité de la SDANF sera de s’assurer de la bonne application de
 ##### INDICATEUR 3.1 : Efficience de la formation linguistique dans le cadre du CIR
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1890,7 +1838,6 @@ Mode de calcul
 - Nombre de jours calendaires s’étant écoulés entre la date de la visite d’accueil pour la signature du CIR et la première journée de formation civique.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 - Nombre de jours calendaires s’étant écoulés entre la date de la visite d’accueil pour la signature du CIR et le premier cours de formation linguistique en présentiel.
 
@@ -1941,7 +1888,6 @@ Créé en 2020, le précédent indicateur mesurant la part des personnes ayant b
 Ce nouvel indicateur, « Part des signataires du CIR ayant déclaré rechercher un emploi lors du premier entretien à l’OFII, inscrits à France Travail la même année (calendaire) que la signature du CIR » créé en 2025, est basé sur les données de France travail. La mise en œuvre progressive de la loi pour le plein emploi du 18 décembre 2023 permet d’équiper le réseau pour l’emploi de sorte que :
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 - En 2025, l’inscription à France Travail soit systématique pour les jeunes demandant un accompagnement en missions locales, pour les bénéficiaires du RSA et pour les personnes handicapées ;
 
@@ -1984,7 +1930,6 @@ Le précédent indicateur mesurait la part des signataires déclarant, lors de l
 Le nouvel indicateur « Part des signataires du CIR ayant accédé à un emploi d’une durée au moins égale à un mois au cours du semestre suivant le semestre de leur inscription à France Travail » a été créé en 2025 afin d’améliorer l’estimation de l’efficacité des mesures interministérielles pour l’accès à l’emploi des étrangers signataires du CIR. Il indique la part des signataires du CIR non dispensés ayant accédé à un emploi d’une durée au moins égale à un mois au cours du semestre suivant le semestre de leur inscription à France Travail. Il est basé sur des données de France Travail plus précises qui permettent de mieux mesurer les actions mises en place pour favoriser l’intégration professionnelle des étrangers primo-arrivants.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 L’évolution progressive de la cible est conforme aux objectifs poursuivis par le ministère du travail et France Travail (notamment l’article 7 de la loi pour le plein emploi du 18 décembre 2023 et le déploiement de l’offre de repérage et de remobilisation vers l’emploi) ainsi qu’à la progression de la cible du programme AGIR (cf. point 1.4) qui participe à l’atteinte de l’objectif d’accès à l’emploi des signataires du CIR par l’accompagnement à l’emploi des BPI éligibles. Il est donc proposé une évolution progressive de la cible, pour atteindre 37 % en 2026 et 39 % en 2027 puis en 2028 (contre une cible fixée à hauteur de 35 % en 2025).
 
@@ -2022,7 +1967,6 @@ Le programme AGIR a été généralisé à toute la France hexagonale à compter
 Afin de garantir l’efficacité du programme AGIR et pour accélérer l’intégration des BPI, il a été jugé nécessaire de faire évoluer en 2025 les indicateurs de performance pour évaluer la qualité du travail d’accompagnement réalisé par les opérateurs en tenant compte de la durée de l’accompagnement nécessaire pour atteindre cet objectif. L’indicateur est décomposé en deux sous-indicateurs qui prennent donc désormais en compte le type et la durée de l’accompagnement. Suite aux annulations de crédits en 2024, le public cible du programme AGIR a été recentré sur les BPI les plus vulnérables dont l’accompagnement nécessite un engagement plus important pour parvenir à des sorties positives en logement et en emploi. En outre, les années 2025 et 2026 constituent des années charnières pour le programme AGIR puisque le renouvellement de son cadre juridique, l’accord-cadre national puis le renouvellement à venir des marchés subséquents départementaux, permettront de conforter son efficacité en faveur de l’intégration des BPI. Il est ainsi proposé de stabiliser les objectifs annuels à atteindre en 2026 puis en 2027 à hauteur de 75 % et 60 % (soit -5 points par rapport aux cibles présentées pour ces deux exercices dans le projet annuel de performance 2025) pour garantir de bonnes conditions du renouvellement de l’accord-cadre puis de viser, en 2028, une progression volontariste de 5 points des résultats visés sur ces deux sous-indicateurs.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 #### OBJECTIF 2 – Améliorer l'efficacité du traitement des dossiers de naturalisation
 
@@ -2035,7 +1979,6 @@ Le préfet chef de la plateforme est compétent pour édicter les décisions dé
 Deux facteurs influent sur les délais de traitement des demandes de naturalisation : d’une part, la capacité de traitement des dossiers par les plateformes et de contrôle des dossiers par la SDANF, et d’autre part, la capacité de traitement du service central d’état civil (SCEC) du ministère de l’Europe et des affaires étrangères pour l’établissement des pièces d’état-civil préalablement à la mise au décret. Dès lors que les décisions défavorables sont traitées au niveau local, tandis que les décisions favorables sont prononcées au niveau central et donnent lieu notamment à la reconstitution de l’état-civil du demandeur avant inscription au décret de naturalisation, il est apparu pertinent, en termes de performance, de distinguer les délais des décisions favorables et ceux des décisions défavorables. En effet, en présence d’un indicateur unique, une augmentation du taux de décisions favorables se traduirait mécaniquement par une augmentation du délai constaté, sans que cela reflète nécessairement une perte d’efficience. Enfin, l’impact des nouvelles orientations ministérielles renforçant certaines exigences, de même que l’entrée en vigueur des dispositions du décret 15 juillet 2025 créant un examen civique et rehaussant au niveau B2 le niveau de français à atteindre, vont tendre à l’augmentation du taux de décisions défavorables par rapport aux propositions favorables à compter de 2026, y compris en termes de délais d’instruction.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2085,7 +2028,6 @@ Pour 2026, il est proposé une évolution notoire de ces indicateurs dont la bor
 La maîtrise de la langue française est une condition majeure de réussite de l’intégration des étrangers en France. Pour accéder au titre pluriannuel de séjour, des conditions d’assiduité, de sérieux et de non rejet des valeurs de la
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 République doivent être respectées. A compter du 1er janvier 2026 le niveau A2 est requis pour obtenir la carte de séjour pluriannuelle (CSP) et le niveau B1 pour la carte de résident, de même que la réussite d’un examen civique. Les indicateurs de l’efficience de la formation linguistique sont adaptés pour prendre en compte ces nouvelles obligations législatives.
 
@@ -2134,12 +2076,10 @@ Sous-indicateur 1 : Le taux d’atteinte du niveau A1 est établi hors Mayotte c
 Sous-indicateur 2 : Le taux d’atteinte du niveau A2 hors Mayotte fixe une cible à 50 % pour l’année 2026 compte tenu des résultats constatés ces dernières années sur le taux d’atteinte du niveau A1, mais également en raison des effets prévisibles du rehaussement des exigences induites par l’application de l’article 20 de la loi du 26 janvier 2024 pour contrôler l’immigration, améliorer l’intégration, en matière de justification de niveau de langue pour les étrangers qui sollicitent une carte de séjour pluriannuelle (niveau A2 exigé).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 Sous-indicateur 3 : Un taux de conformité de 89 % aux exigences de la grille d’évaluation des modules de formation prescrits dans le cadre du CIR a été constaté en 2024, soit une hausse de 16 points par rapport à 2023. En 2025, le palier des 90 % des organismes ayant obtenu une notation de 15/20 lors des audits devrait être atteint. Il est anticipé une baisse provisoire de ce taux à 80 % en 2026, du fait des conséquences de l’entrée en vigueur des nouveaux marchés de l’OFII à compter du 1er juillet 2025 et de l’arrivée de nouveaux prestataires de formation. L’année 2027 devrait être marquée par un retour de la croissance de ce taux, estimé à hauteur de 85 %. L’objectif poursuivi sera de stabiliser ce taux à 90 % à compter de 2028.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2180,7 +2120,6 @@ Sous-indicateur 3 : Un taux de conformité de 89 % aux exigences de la grille d�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t236 pages=72 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -2206,7 +2145,6 @@ Sous-indicateur 3 : Un taux de conformité de 89 % aux exigences de la grille d�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t152 pages=73 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -2246,7 +2184,6 @@ Sous-indicateur 3 : Un taux de conformité de 89 % aux exigences de la grille d�
 Cette taxe affectée est prévue par les articles R. 434-33 et suivants du CESEDA, en particulier l’article R. 434-35 qui prévoit que « La délivrance de l’autorisation de regroupement familial est soumise, s’il y a lieu, au versement à l’Office français de l’immigration et de l’intégration par le demandeur d’une redevance pour services rendus au titre de l’article R. 434-33, dont le montant est fixé forfaitairement par arrêté conjoint du ministre chargé de l’intégration et du ministre chargé du budget ». Elle contribue au financement des activités et dispositifs mis en œuvre par l’OFII.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2265,7 +2202,6 @@ Cette taxe affectée est prévue par les articles R. 434-33 et suivants du CESED
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ### Dépenses pluriannuelles
 
@@ -2301,7 +2237,6 @@ Totaux 380 524 627 43 760 662 0 0
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2329,7 +2264,6 @@ Ces marchés de formation civique et linguistique ont été renouvelés en 2025 
 Enfin, l’OFII met en œuvre les missions relatives à l’entrée et au séjour des étrangers en France au titre de l’immigration professionnelle et familiale, à la lutte contre l’immigration irrégulière avec l’intervention de médiateurs sociaux dans les centres de rétention administrative, à l’aide au retour volontaire des étrangers en situation irrégulière ainsi qu’à leur réinsertion dans leur pays d’origine.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 #### ACTION (26,4 %)
 
@@ -2354,7 +2288,6 @@ L’action 12 vise à faciliter l’intégration des étrangers primo-arrivants,
 En matière d’apprentissage du français, la poursuite du parcours doit permettre à l’étranger d’atteindre le niveau A2 du cadre européen commun de référence pour les langues (CECRL), qui est souvent requis par les employeurs. Le niveau A2 devient également le niveau de langue requis pour obtenir un titre de séjour pluriannuel à compter du 1er janvier 2026 (cf. article 20 de la loi CIAI). L’insertion professionnelle est un élément essentiel de l’autonomie de la personne. Elle est à la fois un indicateur et un facteur de l’intégration. Si cette dimension est prise en compte dès le début du séjour en France dans le cadre du contrat d’intégration républicaine (CIR), elle a vocation à se déployer de façon décisive au niveau local par la mobilisation des acteurs concernés. Les actions tendant à l’insertion professionnelle sont en effet plus efficacement mises en place à l’échelle du bassin d’emploi en expertisant les métiers en tension et en mobilisant les acteurs de proximité.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 La DGEF anime le travail interministériel conjointement avec la Délégation générale à l’emploi et à la formation professionnelle (DGEFP) pour améliorer les systèmes de reconnaissance des diplômes, des qualifications et des compétences professionnelles, favoriser l’insertion des femmes primo-arrivantes, qui sont particulièrement éloignées de l’emploi et renforcer à cette fin les partenariats et diffuser les bonnes pratiques.
 
@@ -2377,7 +2310,6 @@ Les crédits alloués à l’action 12 permettent ainsi de consolider :
 ##### Prévision de rattachement : 12 445 240 € en AE et en CP
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 L’actuelle programmation du fonds asile, migration et intégration (FAMI) du cadre financier pluriannuel 2021-2027 a débuté le 1er janvier 2021. Dans la continuité du cadre financier pluriannuel 2014-2020, cette nouvelle programmation contribue à l’accueil et à l’accompagnement des étrangers. Dans le domaine de l’intégration, le FAMI 2021-2027 permet notamment le financement du projet d’accompagnement global et individualisé des réfugiés, AGIR (12 060 625 € € en AE/CP).
 
@@ -2409,7 +2341,6 @@ Au côté de la sous-direction de l’accès à la nationalité française et de
 66 745 personnes sont ainsi devenues françaises en 2024 au terme de procédures suivies par le ministère de l’Intérieur (naturalisation par décret ou procédures déclaratives). La sous-direction traite aussi les recours hiérarchiques contre les décisions défavorables des préfets et les contentieux liés à ce champ d’intervention et contribue à l’établissement de la preuve de la nationalité française.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 Elle gère également les procédures de retrait de la nationalité française : déchéance, décret rapportant la nationalité française ou décret d’opposition pour indignité ou défaut d’assimilation autre que linguistique.
 
@@ -2446,14 +2377,12 @@ Le plan de traitement des foyers de travailleurs migrants s’appliquait en 1998
 Une simplification de l’organisation administrative a été décidée en 2024 par la DGEF et la délégation interministérielle à l’hébergement et à l’accès au logement (DIHAL), afin de consolider le rattachement de la CILPI à celle-ci. Les emplois et moyens support concernés ont été transférés du P216 « conduite et pilotage des politiques de l’intérieur » au P217 « conduite et pilotage des politiques de l’économie, du développement et de la mobilité durables » et les crédits d’intervention portés par le programme 104 « intégration et accès à la nationalité » de la mission « immigration, asile et intégration » sont pour partie transférés du P104 au P177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 Les crédits demeurant sur le programme 104 (action 16) visent à accompagner les résidents de FTM ou des résidences sociales issues des FTM.
 
 En 2025, la gestion de l’intégralité des crédits de l’action est déconcentrée au niveau des régions. Il en sera de même en 2026 afin de mieux prendre en compte la réalité des situations locales et de renforcer les synergies avec les autres dispositifs d’accompagnement.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2490,7 +2419,6 @@ Par rapport à 2025, la dotation programmée sur le périmètre du programme 104
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t151 pages=83 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -2512,7 +2440,6 @@ Par rapport à 2025, la dotation programmée sur le périmètre du programme 104
 Le plafond d’emplois rémunérés par l’OFII au titre de l’exercice 2025 a été fixé à 1193 ETPT par la loi de finances initiale pour 2025 (pour un schéma d’emploi de -29 ETP). Au titre de l’exercice 2026, 2 ETPT supplémentaires seront alloués à l’OFII, conformément à la trajectoire initiale de la LOPMI. Un schéma d’emplois de +2 ETP est ainsi prévu pour 2026.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2543,7 +2470,6 @@ Ainsi :
 ##### Gouvernance et pilotage stratégique
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 L’Office poursuit la mise en œuvre des objectifs définis par la circulaire du Premier ministre du 26 mars 2010 relative au pilotage stratégique des opérateurs de l’État, complétés par la circulaire du Premier ministre du 23 juin 2015.
 
@@ -2560,7 +2486,6 @@ Perspectives 2026 2026 verra la première mise en œuvre en année pleine de la 
 Au titre de sa mission asile, l’objectif de l’OFII en 2026 sera de continuer d’héberger plus de 80 % des demandeurs d’asile éligibles aux conditions matérielles d’accueil. Par ailleurs, l’OFII continuera d’accueillir les bénéficiaires de la protection temporaire d’Ukraine, en versant notamment l’allocation pour demandeur d’asile.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t151 pages=86 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2590,7 +2515,6 @@ La dotation programmée en projet de loi de finances (PLF) pour 2026 s’élève
 Les crédits de transfert du programme 303 (294 M€) sont comptabilisés en opérations en compte de tiers et correspondent aux flux financiers générés par l’allocation pour demandeur d’asile (ADA) ; la gestion de l’ADA est assurée par l’OFII et son versement aux bénéficiaires par l’agence de service et de paiement (ASP), dans le cadre d’une convention de mandat entre les deux opérateurs. Enfin, 5 M€ de SCSP sont versés depuis le P303 à l’OFII pour couvrir les frais de gestion de l’ADA. Par rapport à 2025, la dotation programmée sur le périmètre du programme 104 est sensiblement identique à 2025. Les écarts en pied de colonne (-60,5 M€) sont liés à la moindre prévision d’ADA (programme 303).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 

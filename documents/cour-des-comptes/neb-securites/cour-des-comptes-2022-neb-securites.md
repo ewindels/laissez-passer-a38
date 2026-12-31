@@ -68,7 +68,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION SÉCURITÉS — p. 61
@@ -103,7 +102,6 @@ Pour répondre à l’objectif politique d’un « recrutement massif de policie
 [^1]: 1 CAS-Pensions compris 2 Rapport annexé à la loi n°2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur. 3 A fortiori, les forces de l’ordre entrent en concurrence avec d’autres recruteurs comme les polices municipales, les sapeurs-pompiers, la sécurité privée et les forces armées, tous amenés à croître dans les prochaines années.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Ce déficit d’attractivité et de fidélisation tend à démontrer que les revalorisations indemnitaires importantes dont ont bénéficié les forces de l’ordre depuis 2016 (+730 M€ de 2016 à 2022 ; +1 473 M€ de 2023 à 2027) n’atteignent pas leurs objectifs. Il apparaît nécessaire de déployer une politique de fidélisation différente, axée sur l’amélioration des conditions de travail et la gestion dynamique des ressources humaines.
 
@@ -178,7 +176,6 @@ Enfin, un risque lourd, à la fois financier et opérationnel, pèse sur le marc
 [^6]: 6 Depuis 2013, le périmètre de la mission a connu des modifications significatives : En 2013, le programme 207-Sécurité et éducation routières a été incorporé à la mission Sécurités. En 2014, cette dernière a absorbé la mission Sécurité civile, fusionnée en un programme unique, et en 2015, les effectifs et les rémunérations correspondantes du programme 207- Sécurité et éducation routières ont été transférés au programme 216- Conduite et pilotage des politiques de l’intérieur. Toute comparaison dans le temps de l’évolution des crédits ou des effectifs de la mission Sécurités doit donc tenir compte de ces variations de périmètre. 7 250 878 ETPT exécutés en 2022, en hausse de +0,4% (+1 039 ETPT)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les nombreuses défaillances du prestataire pourraient conduire à des surcoûts importants et des impasses capacitaires pour l’État dès le premier semestre 2023.
 
@@ -252,7 +249,6 @@ La mission Sécurités a vu ses crédits s’accroître de 6,7 % en autorisation
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Source : LFI pour 2022
 
@@ -288,7 +284,6 @@ Le solde des transferts entrants et sortants représente +112,4 M€ en CP, dont
 [^8]: 8 Mesures de transfert affectant le périmètre de la mission 9 Et dépenses exceptionnelles
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 Pourtant, les programmes 161 – Sécurité civile et 152 – Gendarmerie nationale n’ont pas procédé à une telle extension de périmètre, alors même qu’ils ont bénéficié de décrets de transfert depuis le programme 363. Le plan de relance n’a en théorie pas vocation à créer des dépenses pérennes, il vise à financer des mesures ponctuelles en appui des dépenses « permanentes » des programmes budgétaires. Ce rééquilibrage des dépenses HT2 du programme 176, s’il devait être réalisé, doit se calculer selon les besoins réels du programme et non évoluer en opportunité au moment d’un décret de transfert. En l’espèce, le plan de relance s’est traduit par des dépenses pérennes nouvelles, contrairement à son esprit initial, illustrant l’effet cliquet mal maîtrisé de la dépense publique. Au demeurant, le financement de projets de sécurité intérieure par le programme 363 – Compétitivité relève d’une acception large du concept de compétitivité.
 
@@ -303,7 +298,6 @@ Le CBCM a délivré un avis favorable à l’ensemble des documents prévisionne
 Le montant des reports de charge de 2021 vers 2022 n’est pas anormal.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -316,7 +310,6 @@ Source : Cour des comptes
 Comme pour l’exercice 2021, le taux de mise en réserve est de 0,5 % pour les crédits de rémunération et 4% pour les autres crédits, représentant 215,74 M€. Les deux programmes 152 – Gendarmerie nationale et 176 – Police nationale se sont vus appliquer une réserve ministérielle de 0,25 % des crédits titre 2 et de 1 % des crédits de hors titre 2.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 <!-- tableau id=p017-t151 pages=17 -->
 - **Titre** : Tableau n° 3 :  évolution 2021 de la réserve de précaution de la mission Sécurités (T2 dont CAS Pensions et HT2) (en M€ de CP)
@@ -344,7 +337,6 @@ Seules la réserve de précaution HT2 du programme 207 – Sécurité et éducat
 [^10]: 10 Cette prise en charge a par exemple permis à la sécurité civile de financer un tiers des mesures interministérielles sous plafond.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### B - Des mouvements en cours de gestion qui témoignent une complète normalisation budgétaire après deux années pandémiques
 
@@ -363,7 +355,6 @@ Les virements et les transferts sont en hausse pour la seconde année consécuti
 [^11]: 11 12,7 M€ pour la gendarmerie nationale en 2022 contre 6,5 M€ en 2019. 11 M€ en 2022 pour la police nationale contre 16,3 M€ en 2019.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 <!-- tableau id=p019-t138 pages=19 -->
 - **Titre** : Tableau n° 4 :  mouvements 2022 des crédits de la mission
@@ -401,7 +392,6 @@ Comme en 2021, le taux de consommation des crédits disponibles est très élev�
 Les mouvements de crédits en lois de finances rectificatives ont été d’une ampleur très limitée (cf. tableau n° 5), comme en 2021 – qui avait connu une ouverture de crédits hors titre 2 d’un montant de 74,18 M€ en AE et 63,45 M€ en CP, et une annulation de 56,36 M€ en AE=CP sur le titre 2. Ces ouvertures ont permis de rouvrir à l’euro près les crédits annulés par le décret d’avance. Le programme 161 – Sécurité civile a également pu bénéficier d’un abondement de 5 M€ pour financer des colonnes de renfort supplémentaires.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t152 pages=20 -->
 - **Titre** : Tableau n° 5 :  ouvertures et annulations de crédits de la mission Sécurités (exclusivement du hors titre 2)
@@ -436,7 +426,6 @@ La croissance des dépenses de la mission Sécurités a été soutenue : les aut
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ###### Graphique n° 3 : LFI et exécution 2018-2022 (AE, Md€)
 
@@ -497,7 +486,6 @@ Source : Cour des comptes
 Le poids des dépenses de personnel demeure prépondérant au sein de la mission Sécurités (83,6 % en CP exécutés), mais se trouve en légère baisse par rapport aux années 2021 et 2021 (85,7 % des CP exécutés). On n’observe pas d’effet d’éviction des rémunérations sur les dépenses de hors-titre 2 cette année.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : dépenses de la mission par titre (CP, en Md€)
 
@@ -546,7 +534,6 @@ L’année 2022 marque une forme de « pause » pour la mission Sécurités en m
 En 2021, les dépenses de masse salariale exécutées ont progressé de +4,2 % (hors CAS-Pensions) sur l’ensemble de la mission (+1,2 % en 2021). Cette hausse s’explique notamment par les mesures générales interministérielles, dont le coût pour 2022 est évalué à 212 M€ par les responsables de programme.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 Le schéma d’emplois de la mission était fixé à +946 ETP en loi de finances initiale, en baisse par rapport à 2022 (+1 489 ETP en 2021 ; + 1 900 ETP en 2020 et + 2 388 ETP en 2019), témoignant de l’achèvement du « plan 10 000 » de recrutement dans la police et la gendarmerie nationales.
 
@@ -574,7 +561,6 @@ Le schéma d’emplois de la mission était fixé à +946 ETP en loi de finances
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : plafond d’emplois et exécution (en ETPT pour la mission)
 
@@ -634,7 +620,6 @@ Source : Cour des comptes et responsables de programme
 Depuis 2020, les responsables de programme ont mené des efforts pour combler l’écart entre le plafond d’emplois fixé en LFI avec l’exécution, pour revenir à un écart d’environ 1 %.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 ###### 2 - Une sous-exécution des dépenses de masse salariale de plus en plus récurrente
 
@@ -658,7 +643,6 @@ Comme l’année dernière, cette sous-exécution résulte des difficultés de r
 Cette sous-exécution permet aux programmes de combler les tensions sur le hors-titre 2, notamment pour les pénalités dues au FIPHFP pour la police nationale et pour le financement des colonnes de renforts pour le programme 161 – Sécurité civile.  L’activité opérationnelle des forces de sécurité intérieure a retrouvé un niveau normal d’avant-crise.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 3 - Des mises à disposition gratuites de personnel qui perdurent
 
@@ -690,7 +674,6 @@ La gendarmerie nationale a mis fin à deux autres mises à dispositions non conf
 [^12]: 12 2 284 en ne comptant que les mises à disposition sous plafond d’emplois du programme 152. En effet, 2 616 gendarmes sont restés affectés au ministère des armées à la suite de l’intégration de la gendarmerie au ministère de l’intérieur. 13 Anciennement prévues au II- de l’article 42 de la loi n°84-16 du 11 janvier 1984.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 ###### 4 - Les campagnes d’indemnisation des heures supplémentaires au sein de la police nationale se sont poursuivies à un rythme en décrue légère
 
@@ -707,7 +690,6 @@ Le responsable de programme justifie cette hausse par l’engagement opérationn
 [^14]: 14 Cour des comptes, L’organisation du temps de travail et des heures supplémentaires dans la police nationale, référé, octobre 2020 15 Ces montants n’intègrent pas le dispositif d’indemnisation annuelle des heures supplémentaires des CRS (1,5 million en 2022) générées et indemnisées la même année.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Malgré les campagnes volontaristes et efficaces menées par la police nationale, le stock d’heures supplémentaires demeure un risque important. Cette hausse de la génération d’heures supplémentaires doit agir comme une alerte pour la police nationale, car elle risque d’obérer à nouveau son potentiel opérationnel et neutraliser l’effet bénéfique des campagnes d’indemnisation.
 
@@ -740,7 +722,6 @@ En revanche, les dépenses de maintien en condition opérationnelle des hélicop
 [^16]: 16 16,3 M€ sont également destinés aux services de renseignement. 17 L’acquisition de matériels/solutions innovantes destinés à anticiper les besoins pour la sécurisation des JO de Paris 2024 (2,5 M€), initialement attribués à la gendarmerie nationale, seront finalement transférés vers le programme 216. 18 Les données communiquées par le responsable de programme, se fondant sur l’activité d’exécution, diffèrent de celles issues de Chorus. C’est le cas également pour les données relatives aux dépenses d’investissement.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 Enfin, un tragique accident d’hélicoptère survenu le 12 septembre 2021 à Villard-de-Lans, ayant conduit au décès d’un mécanicien opérateur de bord, avait réduit la flotte d’EC145 à 33 appareils, ce qui a nécessité la location, sur les crédits de la sécurité civile, d’un troisième hélicoptère dans l’attente de la livraison des appareils commandés fin 2021.
 
@@ -777,7 +758,6 @@ L’intensité de l’engagement des moyens, essentiellement aériens, de sécur
 Concernant le programme 207 – Sécurité et éducation routières, les crédits exécutés (40,45 M€) sont en forte hausse par rapport à 2021 (+ 27,7 %). Avec la reprise des campagnes de sensibilisation dans les médias, les dépenses de communication repartent logiquement à la hausse (+ 30 % par rapport à 2021) ainsi que les dépenses liées à l’organisation des examens (+ 11,2 %), notamment le fonctionnement des cellules d’éducation routière (+ 15,2 %).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### C - Des dépenses d’investissement qui progressent nettement
 
@@ -814,7 +794,6 @@ Les investissements immobiliers représentent, en CP, 49 % du titre, contre 30 %
 [^19]: 19 À un total de 105,9 M€ (pour les titres 3 et 5), s’ajoutent 26,4 M€ de reports de crédits 2021 du plan de relance, exécutés sur le programme 363, concernant essentiellement le solde des opérations de maintenance 2021 (21,8 M€). 20 Le règlement de l’annuité 2022 des acquisitions d’hélicoptères (40 M€ de CP) s’est effectué sur le programme 363. 21 Il est en 2022 de 98,6 % des crédits ouverts en LFI, pour un taux de 100,97 % en 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 400,8 M€). Aux opérations emblématiques d’Annecy et d’Amiens (qui ont permis d’engager respectivement 23 et 25 M€ d’AE), se sont ajoutées d’importantes opérations décidées lors du Beauvau de la Sécurité. C’est le cas de la construction de l’hôtel de police de Nice (engagement de 215 M€ d’AE) ou de la réhabilitation des bâtiments d’hébergement de l’école de police de Oissel (15 M€ d’AE engagés). La police nationale a également programmé de nouvelles opérations comme le bâtiment du SNEAS à Angers (4 M€ d’AE engagés pour un total de 4,7 M€ prévus). Enfin, la quasi-totalité des engagements réalisés en 2021 sur le programme 363 ont fait l’objet d’un retour au sein de la mission pour un montant de 54,13 M€ en AE/CP, y compris les opérations transférées en 2021, comme relogement du commissariat de police de Saint-Denis et des laboratoires parisiens du service national de police scientifique ou encore l’hôtel de police de Cayenne.
 
@@ -841,7 +820,6 @@ Comme en 2021, 49 % des crédits exécutés ont porté sur des acquisitions de v
 [^22]: 22 Il est en 2022 de 101,4 % des crédits ouverts en LFI, pour un taux de 97,5 % en 2021.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les opérations immobilières représentent toujours le deuxième poste d’investissement de la gendarmerie nationale (38 % des crédits exécutés), en hausse de près de 10 % par rapport à 2021.  La réhabilitation énergétique des quatre tours de logements de la caserne Nanterre-Rathelot, dont le montant total s’élève à 47,4 M€, s’est poursuivie en 202223. Parmi les opérations d’envergure, figure également la réhabilitation de la caserne du quartier Deflandre à Dijon, dont le montant total est estimé à 77,4 M€ (y compris prestations intellectuelles, aléas, révisions des prix), dont 12,4 au titre du désamiantage. 0,95 M€ ont été engagés en 2022 afin d’assurer le financement du marché de maîtrise d’œuvre de la première phase. Les travaux devraient être financés en 2023, ainsi que le marché de maîtrise d’œuvre de la deuxième phase. Opération d’envergure conduite au profit d’unités de gendarmerie de l’agglomération toulousaine et retenue au titre du Beauvau de la Sécurité, la construction d’une caserne de gendarmerie à Balma (31) constitue l’axe principal du schéma directeur immobilier local proposé par la région de gendarmerie d’Occitanie dans le but d’améliorer les conditions de travail et de vie des personnels, de diminuer les délais d’intervention, de rationaliser le nombre d’emprises et de réaliser des économies de fonctionnement. Le coût des travaux est estimé à 53 M€ hors acquisition foncière. 3,5 M€ ont été versés au ministère des armées en gestion, pour l’acquisition du terrain, le marché public global de performance devant intervenir en 2023.
 
@@ -866,7 +844,6 @@ Les montants exécutés sur le programme 161– Sécurité civile sont légèrem
 [^23]: 23 Cette opération s’échelonnera jusqu’en 2025. 24 Ces taux étaient respectivement de 156,8 % et de 90 % en 2021.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Dans le cadre du marché de renouvellement de la flotte aéronautique (commande de six avions multi-rôle Dash pour remplacer les avions Tracker), dont l’échéancier de paiement s’échelonnera jusqu’en 202425, deux appareils ont été livrés en 2022 (63,56 M€). La sécurité civile a par ailleurs réceptionné en décembre 2022 les deux hélicoptères H145-D3 supplémentaires commandés en plus de la tranche ferme exécutée sur le programme 363 (5,4 M€ de crédits exécutés en 2022). 13,95 M€ ont ainsi été décaissés en 2022 sur le programme 161 pour un total programmé de 22,8 M€26.
 
@@ -897,7 +874,6 @@ Les crédits d’investissement du programme 207 – Sécurité et éducation ro
 [^25]: 25 Le coût total du projet est évalué à 366,7 M€ en AE et CP et 73 M€ de crédits de paiements étaient programmés au titre de 2021. 26 Dont 1 M€ pour des formations pilotes supplémentaires, l’intégration des options IBF (filtre anti-sable) et Trakka (phare de recherche) pour 0,15 M€ et des hausses économiques. 27 Ces taux étaient respectivement de 56 % et 44 % en 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - les centres d’examen du permis de conduire de Barentin (76) et de Valence (26). Il était programmé sur la fin de l’année 2022 la réalisation des opérations d’acquisition foncière relatives à ces deux projets. Ces opérations seront finalement réalisées début 2023, leur coût respectif est de 200 000 € et de 235 000 €.
 
@@ -928,7 +904,6 @@ Ce dépassement s’explique en grande partie par les dépenses non prévues occ
 [^28]: 28 Contre 9% en 2021 ;
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 Par ailleurs, la subvention au budget spécial de la Ville de Paris au titre du financement de la brigade des sapeurs-pompiers de Paris (BSPP) a encore progressé cette année, s’élevant à 97 M€ (+3,4 M€, soit 4%), excédant ainsi les crédits programmés (96,2 M€), et ce en dépit de la vigilance du responsable de programme. L’écart s’explique par la couverture du besoin complémentaire issu du budget supplémentaire de la BSPP voté à l’été 2022, besoin qui répond principalement au financement de la revalorisation du point d’indice. En hausse de 21% depuis 2015, ce financement représente aujourd’hui près de 23 % des dépenses hors titre 2 du programme 161 – Sécurité civile.
 
@@ -967,7 +942,6 @@ Les dépenses d’intervention du programme 176 sont en légère hausse. Elles c
 Les dépenses d’intervention du programme 152 repartent à la hausse, du fait du versement de subventions aux collectivités locales (9,6 M€) destinées à participer au financement des opérations immobilières de construction de casernements de gendarmerie 29. Pour être éligible à cette aide en capital de l'État, la construction doit permettre de regrouper l’ensemble des personnels dans un ensemble immobilier homogène et fonctionnel, comportant des logements et des locaux de service et techniques.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les dépenses de titre 6 du programme 207 – Sécurité et éducation routières, s’élèvent à 7,64 M€ en 2022 (9,2 M€ programmés). Le léger écart par rapport à la programmation initiale s’explique par la sous-réalisation du dispositif du « permis de conduire à un euro par jour » (- 1 M€)30.
 
@@ -992,7 +966,6 @@ Les autorisations d’engagement non engagées (AENE) dont le report est demand�
 [^29]: 29 En application du décret n° 93-130 du 28 janvier 1993. 30 L’hypothèse de programmation du dispositif était bâtie sur une stabilité des taux des obligations assimilables du Trésor à deux ans. Ce taux, auquel est adossé le cautionnement de l’État auprès des banques, est resté bas en 2022. Le coût du dispositif a par conséquent été inférieur à ce qui était programmé.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 <!-- tableau id=p037-t138 pages=37 -->
 - **Titre** : Tableau n° 19 :  montant des AENE en fin d’exercice
@@ -1031,7 +1004,6 @@ La maîtrise de l’évolution des restes à payer reste un point de vigilance �
 [^31]: 31 L’article 17 de la LPFP pour les années 2018-2022 prévoit que le montant de restes à payer, retracé en annexe au projet de loi de règlement, ne peut excéder, pour chacune des années 2018 à 2022, le niveau atteint fin 2017.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ### V - L’incidence des dépenses sur l’environnement
 
@@ -1046,7 +1018,6 @@ Ce choix méthodologique ne permet pas de mesurer sur le temps long les efforts 
 [^32]: 32 Actions « Préparation et interventions spécialisées des moyens nationaux » et « Prévention et gestion de crises ». Le reste des actions sont classées comme neutres. 33 53,6 M€ pour la police nationale, 57,3 M€ pour la gendarmerie nationale, 13,3 M€ pour la sécurité civile.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1081,7 +1052,6 @@ Néanmoins, les deux programmes ont de plus en plus de difficultés à remplir l
 [^34]: 34 L’objectif de 10 000 créations de poste a été minoré par la réduction de 100 ETP par an dans les administrations centrales de la police et de la gendarmerie nationale, et par la contribution des deux programmes à la neutralisation du schéma d’emplois de l’administration territoriale de l’État à partir de 2020. Voir Cour des comptes, note d’exécution budgétaire de la mission Sécurités pour 2021, avril 2022.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t138 pages=42 -->
 - **Titre** : Tableau n° 22 :  réalisation du schéma d’emplois de la mission Sécurités en 2022
@@ -1101,7 +1071,6 @@ Depuis la pandémie de covid-19, le nombre de personnels quittant la police et l
 [^35]: 35 À titre d’exemple, les départs en retraite de la gendarmerie nationale s’élèvent à 3 056 en 2018 et à 3 545 en 2022. 36 La gendarmerie nationale évalue à 7 500 personnels les besoins en recrutement des polices municipales d’ici 2026. 37 Au stade du CRG 2, la police nationale a par exemple constaté que les sorties temporaires de type détachement sont en hausse de 50 % par rapport à la prévision initiale.
 
 <!-- p. 43 -->
-<!-- entete-page: 43 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1181,7 +1150,6 @@ D’une part, les départs ne sont pas lissés et créent des périodes de vacan
 [^6]: 6 000
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 100 086 ETPT à 99 755 ETPT. Au final, ces vacances réduisent le potentiel opérationnel des forces de sécurité intérieure. Ceci est aggravé par les grandes difficultés des responsables de programme à anticiper ce phénomène en début d’année, ce qui les empêche de calibrer les incorporations en école au plus juste. Ainsi, en 2022, la gendarmerie nationale a sous-estimé le volume de départs de 3 000 et la police nationale de 2 500. Ceci conduit à accélérer les incorporations en fin d’année. Pour y remédier, la gendarmerie nationale prévoit d’ouvrir en 2023 un concours supplémentaire pour les sous-officiers. Cela augmente également le coût « sac-à-dos » des incorporations, c’est-à-dire le coût d’équipement d’un nouveau recrutement, estimé à 4 144 € pour un personnel actif de la police nationale et à 2 328 € pour un sous-officier de la gendarmerie nationale. Par exemple, le surplus de 3 000 départs au sein de la gendarmerie nationale a engendré un surcoût de près de 7 M€ en « coût sac-à-dos » pour équiper les nouvelles recrues.
 
@@ -1224,7 +1192,6 @@ D’autre part, cette situation accroît la pression sur l’appareil de formati
 [^38]: 38 Cour des comptes, La formation des policiers, observations définitives, février 2022 39 A contrario, la gendarmerie nationale réalise 40 % de ses incorporations avant septembre
 
 <!-- p. 45 -->
-<!-- entete-page: 45 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1239,7 +1206,6 @@ En outre, les responsables de programme constatent en 2022 un assèchement des v
 [^40]: 40 Rapport annexé à la loi n° 2023-22 du 24 janvier 2023 d'orientation et de programmation du ministère de l'intérieur. 41 Cour des comptes, La gestion des ressources humaines au cœur des difficultés de la police nationale, note structurelle, novembre 2021. 42 14 000 candidats pour 2 800 places. 43 En 2022, ces réservistes ont réalisé 286 268 vacations, soit l’équivalent de 1 247 ETPT. Signe du dynamisme de la nouvelle réserve opérationnelle mise en œuvre depuis 2022, le budget prévu en LFI a été sur-exécuté (32 M€ décaissés et 8 M€ de reports de charge, contre 29 M€ prévus en LFI). 44 Ils ont réalisé 717 698 jours-gendarmes, soit l’équivalent de 3 500 ETPT.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Pour y faire face, la police nationale expérimente l’externalisation de certaines missions d’accueil bâtimentaire, d’un montant modéré pour l’instant (10 personnels sur quatre bâtiments)45 mais le responsable de programme se dit satisfait de la prestation qui pourrait être étendue.
 
@@ -1263,7 +1229,6 @@ Cette situation montre que l’attractivité et la fidélisation des personnels 
 [^45]: 45 Coût de 0,6 M€ par an 46 22,74 M€ au titre des protocoles de 2016 et 2018, 15,21 M€ dans le cadre du Beauvau de la Sécurité, 18,55 M€ d’autres mesures, 126,34 M€ de mesures interministérielles.
 
 <!-- p. 47 -->
-<!-- entete-page: 47 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1295,7 +1260,6 @@ Le programme 176 – Police nationale est devenu dépendant de la sous-consommat
 [^47]: 47 Voir pages 43 à 48 – Cour des comptes, note d’exécution budgétaire de la mission Sécurités pour 2021, avril 2021 48 Voir notamment Cour des comptes, note d’exécution budgétaire de la mission Sécurités pour 2019, avril 2019
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Or, cette situation de sous-consommation pourrait ne pas se poursuivre en 2023 et 2024. Les deux forces de sécurité devront procéder au recrutement de +2 812 ETP sur la seule année 2023, puis +1 965 ETP entre 2024 et 2027. Sur la base du coût moyen d’entrée chargé d’un gardien de la paix et d’un sous-officier de gendarmerie, le schéma d’emploi prévu pour 2023 pourrait représenter un surcoût de 100 M€, hors « coût sac-à-dos ».
 
@@ -1304,7 +1268,6 @@ En parallèle de ces recrutements très ambitieux, les deux programmes devront f
 Les tensions réapparaissant, la capacité de procéder à des mouvements de fongibilité asymétrique risque de s’assécher à moyen terme. Sur la période, il conviendra donc d’œuvrer à la bonne maîtrise des dépenses de personnels pour préserver la capacité d’investissement et de fonctionnement.
 
 <!-- p. 49 -->
-<!-- entete-page: 49 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1351,7 +1314,6 @@ POINTS D’ATTENTION PAR PROGRAMME
 La gendarmerie nationale risque d’être particulièrement concernée par la réduction des crédits de fonctionnement disponibles, car la LOPMI prévoit une stabilité des crédits hors titre 2 en 2023, alors que les crédits de personnels augmenteront de 7 %, engendrant un surcoût pour les dépenses « sac à dos ». En 2024, les dépenses de hors titre 2 doivent même diminuer de 2 %, alors que la masse salariale continuera sa croissance (+4 %). Il a cependant été indiqué à la Cour que les crédits prévus en LOPMI sont indicatifs et peuvent être reventilés entre titres.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### 2 - Des risques de hausse des dépenses de fonctionnement contraintes pour la police nationale
 
@@ -1366,7 +1328,6 @@ Or, depuis 2018 et conformément à la lettre de la loi, le FIPHFP intègre les 
 [^49]: 49 Comptabilisée sur l’activité « Transport et déplacement » 50 La prise en charge était réalisée à 75 % directement par le programme 176, le reliquat de 25 % étant couvert par des bons d’achat acquis par la police nationale après de la SNCF. 51 Souvent en appui des personnels de la SNCF
 
 <!-- p. 51 -->
-<!-- entete-page: 51 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1387,7 +1348,6 @@ Les crédits de fonctionnement exécutés au titre du programme 161 – Sécurit
 [^52]: 52 Cour des comptes, L’aide à l’insertion professionnelle des personnes handicapées : Agefiph et FIPHFP, janvier 2018, référé
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’intensité de cette saison feux et le niveau d’engagement des moyens nationaux ont été nettement plus importants que les années précédentes. Pour vaincre les plus de 7 800 incendies (contre 200 en 2021), la DGSCGC a coordonné plus de 40 000 hommes par jour au sein des colonnes de renfort (contre 25 000 en moyenne). 700 sapeurs-sauveteurs FORMISC ont dû intervenir en renfort, traduisant une forte sollicitation des moyens nationaux terrestres. La quasi-totalité des sections d’intervention a été déployée. Avions et hélicoptères ont été particulièrement sollicités et des locations et réquisitions ont été nécessaires. Leur forte activité, conjuguée à l’inflation et à une nouvelle doctrine de massification du retardant, a entraîné une hausse des dépenses de produit « retardant » (+ 105 %) et de carburant53 (+ 82,8 %) par rapport à 2021, ainsi que des dépenses de maintien en condition opérationnelle (MCO) supérieures à la programmation initiale (59,8 M€ contre 52,6 M€ programmés54).
 
@@ -1402,7 +1362,6 @@ De même, il est constaté une consommation dynamique en autorisations d’engag
 [^53]: 53 Par ailleurs, les Dash consomment beaucoup plus de carburant que les Tracker. 54 Le montant avait toutefois été revu lors du 2e compte rendu de gestion, pour atteindre 63,7 M€. 55 Note de conjoncture parue le 15/12/2022
 
 <!-- p. 53 -->
-<!-- entete-page: 53 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1421,7 +1380,6 @@ Alors que la note d’analyse de l’exécution budgétaire pour 2021 attirait l
 [^56]: 56 Cour des comptes, La flotte aérienne de la sécurité civile, juillet 2022, référé. 57 Communication du Parquet Général n°2022-19 en date du 29 septembre 2022.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Structurée historiquement autour du bassin méditerranéen, la lutte contre les feux de forêts s’est étendue en 2022 à la France entière et sur une période plus longue.
 
@@ -1438,7 +1396,6 @@ Par ailleurs, le programme européen RescEU a été mobilisé pour l’acquisiti
 [^58]: 58 Elle s’est étendue du 21 juin au 20 septembre. 59 Marché public « HMR 2021-2023 ». 60 En application du décret n°2022-1020 du 20 juillet 2022 autorisant le ministre de l’intérieur à réquisitionner des sociétés de location d’hélicoptères en capacité de participer à la lutte contre les feux de forêts. 61 Tant les Canadair que les Dash sont en capacité de larguer indifféremment de l’eau ou du retardant.
 
 <!-- p. 55 -->
-<!-- entete-page: 55 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1459,7 +1416,6 @@ De son côté, la maintenance de la flotte hélicoptères EC145 est assurée, à
 [^62]: 62 Intitulé « Maintien en condition opérationnelle des hélicoptères EC145 de l’État français », il permet la passation de marchés subséquents de quatre types : prestations de soutien technique et logistique, prestations sur table de prix et catalogue et fournitures de rechanges et de prestations, prestations sur devis également aux visites périodiques (MS1), réalisation de visites périodiques (MS2), prestations non identifiées à la notification de l’accord-cadre (MS3), marchés composites (MS4). 63 L’anonymat du prestataire est préservé
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Le marché attribué au groupement I. est un accord-cadre conclu pour une durée de sept ans au montant maximum de 270 M€ TTC64 avec un engagement d’AE pour 27 mois. Il a remplacé, en janvier 2021, le précédent marché conclu avec Airbus Helicopters en en intégrant deux autres qui arrivaient à échéance en 2021.
 
@@ -1472,7 +1428,6 @@ Or, la situation demeure particulièrement préoccupante pour la sécurité civi
 [^65]: 65 Réponse 22-024692-D du 19 décembre 2022.
 
 <!-- p. 57 -->
-<!-- entete-page: 57 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1494,7 +1449,6 @@ Dès 2021, le taux de disponibilité des hélicoptères EC145 en base est en bai
 Enfin, les difficultés rencontrées avec le MCO des hélicoptères retardent les travaux de rénovation de l’avionique EC145, revus en fonction des capacités du prestataire mais également de la mobilisation opérationnelle de la flotte. Le maintien de la capacité opérationnelle restant la première des priorités, il s’avère complexe d’immobiliser un nombre conséquent d’appareils pour effectuer les travaux de modernisation. En fin d’année 2022, il a été décidé que la tranche conditionnelle n° 2 de la campagne de rénovation des hélicoptères ne sera pas affermie et la tranche conditionnelle n° 1 a été officiellement stoppée avant son terme. Il n’y aura donc que
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 14 appareils modifiés. Ainsi, les 8,26 M€ d’engagements prévus sur 2022 n’ont pas eu lieu, sans report de charge sur l’exercice suivant.
 
@@ -1509,7 +1463,6 @@ En cas de retrait ou de dépôt de bilan du titulaire actuel du marché, il conv
 La Cour considère que ces surcoûts ne seraient acceptables que s’ils permettent de mettre durablement fin aux défaillances observées depuis 18 mois, pour restaurer les capacités opérationnelles de la flotte aérienne. La Cour sera attentive à ce que ces surcoûts soient strictement justifiés par le changement de prestataire et qu’ils ne servent pas à prendre en charge de manière incidente les erreurs relevant de la responsabilité de l’industriel.
 
 <!-- p. 59 -->
-<!-- entete-page: 59 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1547,7 +1500,6 @@ Le projet annuel de performance pour 2023 recense six dépenses fiscales pour un
 [^66]: 66 Sont considérées comme subsidiaires les dépenses fiscales pesant sur le programme mais rattachées à titre principal à une autre mission.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t114 pages=62 -->
 |  | Nature | N° | Fondeme nt | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
@@ -1569,7 +1521,6 @@ L’absence de base légale, connue de la direction de la législation fiscale, 
 [^67]: 67 Le programme 176 bénéficie de la dépense fiscale sans qu’elle soit inscrite à son PAP.
 
 <!-- p. 63 -->
-<!-- entete-page: 63 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION SÉCURITÉS
 
@@ -1597,7 +1548,6 @@ L’ENSP et l’ANSC sont soumis à un plafond d’emplois, qui est respecté. P
 [^68]: 68 Bien que n’étant pas principalement financé par l’État, il est traité avec la même considération que ses opérateurs. 69 L’institut national de la police scientifique ayant été intégré le 1er janvier 2021 au service national de police scientifique, il sort ainsi du champ des opérateurs. 70 Décret n° 2018-856 du 8 octobre 2018 portant création de l'Agence du numérique de la sécurité civile. 71 Les premiers financements des SDIS sont intervenus en 2020 (9,3 M€), mais la subvention ne devrait pas diminuer avant 2022. 72 Le dépassement est lié au remplacement d’un titulaire en arrêt maladie.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : plafond d’emplois et exécution (en ETPT) pour les opérateurs
 
@@ -1649,7 +1599,6 @@ Aucune modification (organique ou missionnelle) n’est intervenue en 2022 au se
 [^73]: 73 Réserve comprise.
 
 <!-- p. 65 -->
-<!-- entete-page: 65 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION SÉCURITÉS
 
@@ -1666,7 +1615,6 @@ Seul fonds sans personnalité juridique attaché à la mission, le RISP est gér
 [^74]: 74 Décret n° 2004-502 du 7 juin 2004 modifié relatif à l’École nationale supérieure des officiers de sapeurs-pompiers, et son article 4. 75 Aux 5 M€ inscrit en LFI pour la subvention, s’est appliquée une réserve modulée de 148 205 € en AE/CP. 76 Service de Communication d’Urgence Intelligent et Résilient, réseau qui permet de fédérer les services d’urgence et moderniser la communication d’urgence. 77 Le programme 216 portant la DNUM. 78 Le déploiement est prévu pour le SDIS 77 et la BSPP dès 2023. 79 Le régime d’indemnisation des sapeurs-pompiers volontaires a été instauré par la loi n° 75-1258 du 27 décembre 1975 et sa gestion confiée à la Caisse des dépôts et consignations par le décret n° 92-620 du 7 juillet 1992. La Caisse des dépôts et consignations est chargée par l’État de liquider et allouer les prestations dues aux sapeurs-pompiers volontaires et/ou à leurs ayants cause, lors d’accident survenu ou de maladie contractée, en service commandé.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ### IV - La démarche de performance
 
@@ -1687,7 +1635,6 @@ Par ailleurs, pour faire suite à la recommandation formulée par la Cour à l�
 [^80]: 80 Les capitaux propres du RISP s’élevaient à 3,8 M€ (après affectation du résultat) fin 2021 et le solde du compte bancaire était de 3,8 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: 67 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION SÉCURITÉS
 
@@ -1704,7 +1651,6 @@ Une première comparaison de la mortalité en 2021 entre le groupe des départem
 [^81]: 81 Article 15 bis B de la loi d'orientation des mobilités (dite loi LOM).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### B - Une dégradation de l’ensemble des indicateurs en 2022
 
@@ -1721,7 +1667,6 @@ Enfin, l’indicateur destiné à mesure le taux d’engagement des effectifs su
 En ce qui concerne la sécurité civile, les indicateurs qui répondent à l’objectif « Assurer l’efficacité et l’efficience des dispositifs de lutte contre les feux de forêt » n’atteignent pas leur cible, le pourcentage des incendies ne dépassant pas 5 hectares étant à 89,5% pour une cible de 96% alors que le nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatique pendant la campagne « saison feux » s’élève à 17,8 pour une cible de 11. Centrés sur les départements méditerranéens, ces indicateurs montrent leur limite en 2022 avec l’extension géographique du risque. Soumis à une sécheresse chronique depuis le début de l’année, c’est l’ensemble du territoire national qui a été concerné par les feux d’espaces naturels pendant l’été 2022. À la fin de la saison feux, on estime la superficie brulée depuis le 1er juin à près de 60 000 ha (presque 6 fois plus que la moyenne annuelle sur la dernière décennie), pour environ 8 000 incendies recensés (soit 2,3 fois plus que la moyenne annuelle sur la dernière décennie). Plus
 
 <!-- p. 69 -->
-<!-- entete-page: 69 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION SÉCURITÉS
 
@@ -1734,7 +1679,6 @@ Pour sa part, le programme 207- Sécurité et éducation routières insiste sur 
 Le responsable du programme 207 – Sécurité routière n’a pas été en mesure de fournir les indicateurs de performance définitifs du programme.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -1747,7 +1691,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t173 pages=72 -->
 - **Titre** : Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
@@ -1797,7 +1740,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t114 pages=74 -->
 | N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2021 | Réponse de l’ administration | Réponse de l’ administration › dispositions, 43 ETP sont | Analyse de la Cour de France, de l’ Assemblée des départements de France et de la Caisse nationale du gendarme. Même si ces mesures semblent marginales rapportées aux effectifs de la mission Sécurités, elles ne sont pas régulières au regard des principes découlant de la LOLF. | Appréciation par la Cour du degré de mise en œuvre |
@@ -1852,7 +1794,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- p. 77 -->
 
@@ -1874,7 +1815,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t176 pages=78 -->
 - **Titre** : Annexe n° 2. évolution 2019-2022 de l’exécution de la mission Sécurités par programme et par titre
@@ -1932,7 +1872,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ##### Annexe n° 3. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

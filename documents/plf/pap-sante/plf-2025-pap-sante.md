@@ -122,7 +122,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Santé
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -149,7 +148,6 @@ Trois objectifs figurent dans ce programme :
 - assurer à toute la population un égal accès aux soins sur l’ensemble du territoire,
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 - préparer, coordonner et piloter les opérations de gestion de crises sanitaires en lien avec l’ensemble des institutions et opérateurs impliqués et en anticipation stratégique des risques.
 
@@ -172,7 +170,6 @@ Les dispositifs relevant de la mission « Santé » seront maintenus en 2025. Un
 La politique de santé reste définie dans le cadre de la Stratégie nationale de santé (SNS). Cette stratégie marque la priorité donnée à la prévention, à la qualité et à la pertinence des soins, à l’égal accès aux soins sur le territoire et à l’innovation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 L’ensemble des crédits concourant à la politique de prévention en santé menée par l’État, l’assurance maladie et les collectivités territoriales, fait l’objet depuis la loi de finances 2021 d’une annexe, dite « jaune budgétaire », dédiée.
 
@@ -215,7 +212,6 @@ L’enquête EU-SILC/SRCV ne couvre pas les personnes placées dans des institut
 Cet indicateur synthétique transversal reflète l’impact de déterminants multiples liés aux conditions de vie et d’utilisation du système de santé, et peut présenter une sensibilité à leurs évolutions. En particulier, le pourcentage pour l’ensemble de la population est sensible au vieillissement de celle-ci, ce qui engendre en moyenne une baisse mécanique de la valeur de cet indicateur chaque année, ainsi une comparaison par classe d’âge est susceptible d’être plus appropriée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 L’écart entre hommes et femmes est constaté avec une grande régularité, mais il reste difficile de déterminer dans quelle mesure il reflète une charge de morbidité différente ou des propensions différentes à déclarer un moins bon état de santé perçu.
 
@@ -255,7 +251,6 @@ Cet indicateur synthétique permet d’apprécier dans quelle mesure les années
 Les prévisions (de 2023 à 2027) ont été réalisées par une incrémentation correspondant aux moyennes respectives H/F observées ces dernières années.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -297,7 +292,6 @@ Les prévisions (de 2023 à 2027) ont été réalisées par une incrémentation 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -343,7 +337,6 @@ Les prévisions (de 2023 à 2027) ont été réalisées par une incrémentation 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -383,7 +376,6 @@ Les prévisions (de 2023 à 2027) ont été réalisées par une incrémentation 
 ##### MINISTRE CONCERNEE : GENEVIEVE DARRIEUSSECQ, MINISTRE DE LA SANTE ET DE L'ACCES AUX SOINS
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -410,7 +402,6 @@ La nouvelle déclinaison de la SNS souligne, dans le prolongement de la précéd
 Les efforts engagés depuis plusieurs années se poursuivront pour harmoniser, coordonner et soutenir le développement des appels à projets de recherche en santé publique, notamment dans le domaine de la prévention, des services de santé de proximité et de la performance des parcours de santé. L’objectif est également d’accompagner les grandes cohortes en population générale, en mobilisant leurs résultats, au profit d’une élaboration plus ciblée des programmes et ou actions de prévention et de développer à bon escient l’utilisation des très grandes bases de données, notamment le système national des données de santé, pour la recherche en santé publique.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 Un portail sur les données probantes en matière d’interventions de prévention est opérationnel depuis 2019 sous l’égide de Santé publique France dans le cadre de l’Initiative en santé publique pour l’interaction de la recherche, de l’intervention et de la décision (Inspire-ID) pilotée par la DGS. Avec le soutien de la DGS, un second portail dédié aux données issues de l’expérience a vu le jour en 2022 sous l’égide de la Société Française de santé publique et de la Fédération Promotion Santé (ex-FNES).
 
@@ -427,7 +418,6 @@ De même, le renforcement des dispositifs d’exercice coordonné, tels que les 
 Une attention particulière est aussi prêtée aux spécificités des outre-mer, notamment en matière d’amélioration de la performance de l’offre de soins, afin que les outils de modernisation de cette offre soient adaptés aux besoins des populations ultra-marines.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 L’Agence de santé de Wallis-et-Futuna a ainsi bénéficié dans le cadre du Ségur de la santé d’un soutien financier sans précédent pour accompagner la modernisation de son système de santé garantissant la qualité et la sécurité des prises en charge. C’est dans ce cadre qu’après la définition d’un programme technique détaillé une consultation a été ouverte visant à la passation d’un marché de conception-réalisation pour la reconstruction de l’hôpital de Futuna d’ici 2027. A ce titre, des crédits sont mobilisés pour 2025 sur le programme.
 
@@ -448,7 +438,6 @@ L’Agence de santé de Wallis-et-Futuna a ainsi bénéficié dans le cadre du S
 ##### INDICATEUR 2.2 : Pourcentage de signalements traités en 1h
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -491,7 +480,6 @@ L’indicateur est constitué par le rapport entre le nombre de personnes âgée
 Après une augmentation en 2020 dans le contexte de la pandémie Covid-19, on observe depuis 2021 une baisse progressive des couvertures vaccinales contre la grippe dans la population à risque d’une manière générale et chez les personnes âgées de 65 ans et plus. Face à cette situation, la campagne de vaccination 2023-2024 contre la grippe saisonnière avait pour ambition de retrouver une dynamique de progression du taux de couverture vaccinale des personnes à risque de grippe sévère. Cependant, malgré les différentes actions menées (communications ciblées, mobilisation des acteurs locaux et actions de proximité à destination des professionnels et du public cible), on a noté une baisse de 4,4 points du taux de couverture vaccinale des personnes à risque par rapport à la saison précédente. La baisse est néanmoins moins marquée chez les 65 ans et plus (-2,2 points vs – 6,2 points chez les moins de 65 ans). Le taux de couverture vaccinale observée pour les personnes âgées de 65 ans et plus est inférieur au taux cible fixé pour 2023 (54 % vs 56,2 %). Pour la campagne de 2024-2025, comme pour les années précédentes, des mesures seront prises pour assurer l’accessibilité du vaccin pour cette population et simplifier le parcours vaccinal. Une campagne de sensibilisation ciblée sera également réalisée auprès de cette population. Cependant, l’adhésion de la population de 65 ans et plus à la vaccination contre la grippe pour la prochaine saison est incertaine en raison de la proposition concomitante de la vaccination contre le Covid-19 et de la potentielle proposition de vaccination contre le virus respiratoire syncitial (VRS) pour certaines franges de cette population. Ceci pourrait provoquer un sentiment de surexposition à la vaccination et de lassitude.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 Dans ce contexte, il semble réaliste de ne pas prévoir pour 2024 et 2025 des cibles aussi ambitieuses que celles précédemment définies. Sont donc revues à la baisse les cibles pour ces deux années. Néanmoins, étant donné qu’en 2024 un travail est mené avec les professionnels et les parties prenantes pour identifier les leviers à activer et les freins à lever pour retrouver une dynamique de progression des couvertures vaccinales pour les personnes à risque, dont les personnes âgées de 65 ans et plus, il est proposé de nouvelles cibles ci-après en partant de l’hypothèse d’une progression d’environ 5 % en 2024 et de 10 % à partir de 2024 quand les actions identifiées seront pleinement mises en place : 56 % en 2024, 62 % en 2025 et 68 % en 2026. A noter qu’il demeure difficile de prévoir le taux de couverture vaccinale car il dépend fortement de l’adhésion de la population à la campagne qui est variable d’une année à l’autre en fonction de différents facteurs. Les taux prévisionnels pour 2025 et 2026 pourront changer en fonction du taux qui sera observé en 2024.
 
@@ -520,7 +508,6 @@ ANSP (Santé publique France) pour le traitement des données 2023, à partir de
 Mode de calcul de l’indicateur :
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 Le taux de participation est le rapport entre le nombre de personnes de 50 à 74 ans ayant réalisé un test de dépistage et la population INSEE du département de la même tranche d’âge, auquel on soustrait les exclusions indiquées par l’arrêté du 16 janvier 2024. Nombre de personnes ayant réalisé un test de dépistage sur la période N 1 / N Population moyenne éligible (Insee de 50 à 74 ans) sur la période N 1 / N. La population moyenne éligible est obtenue en faisant la moyenne arithmétique de la population cible Insee des personnes de 50 – 74 ans des années civiles N 1 et N, à laquelle il faut soustraire le nombre moyen (moyenne arithmétique) des personnes de 50 – 74 ans exclues du programme pour des raisons médicales au cours de ces deux années civiles.
 
@@ -545,7 +532,6 @@ La stratégie décennale de lutte contre le cancer a également prévu une modal
 - Opérations « d’aller-vers » populationnelles, conduites par les ARS en lien avec les CRCDC, avec l’appui des caisses primaires d’assurance maladie et des acteurs du territoire (actions collectives, dans des lieux où le dépistage est globalement faible : mammobus, etc.).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -596,7 +582,6 @@ Les cibles ont été fixées en cohérence avec celles du Programme national de 
 Après une baisse d’une ampleur inédite en France de la prévalence tabagique entre 2016 et 2019, celle-ci s’est stabilisée depuis, à un niveau important puisqu’environ 1 français sur 4 continue à fumer quotidiennement. Il reste aussi une préoccupation forte sur les catégories socioprofessionnelles les plus défavorisées (chômeurs, populations précaires, populations à faibles revenus, population sans diplôme, etc.) dont la prévalence augmente assez nettement avec un creusement des écarts de 13 points entre le tiers de la population ayant les revenus les plus bas et le tiers ayant les revenus les plus élevés. Concernant les prévalences du tabagisme quotidien selon le sexe, une baisse de la prévalence est observée depuis 2016 avec un écart qui diminue entre les hommes et les femmes : 7 points d’écart en 2016 (33 % chez les hommes et 26 % chez les femmes) et en 2022, 5.7 points d’écart (27,4 % chez les hommes et 21,7 % chez les femmes).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 Chez les jeunes de 17 ans, la prévalence du tabagisme a baissé significativement entre 2017 et 2021, passant de 25 % à 16 % bien au-delà de l’objectif du Programme national de lutte contre le tabac (PNLT) 2018-2022 (qui était de 20 %).
 
@@ -641,7 +626,6 @@ Nombre d’unités de distribution (UDI) d’eau potable présentant des dépass
 En 2023, 10,3 % des unités de distribution d’eau potable ont présenté des dépassements des limites de qualité microbiologique, la cible est atteinte.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 Après une relative stagnation entre 2015 et 2018, puis une amélioration de la qualité microbiologique de l’eau distribuée, on note une stabilisation depuis 2020. Cette amélioration puis stabilisation depuis 2020 peut être liée à une meilleure gestion des installations, notamment une meilleure gestion préventive de l’étape de désinfection dans les unités de production d’eau potable et à la mise en œuvre de mesures de prévention (plan de gestion de la sécurité sanitaire de l’eau par exemple) par les responsables de la production/distribution d’eau potable. Cela peut être le fruit de la sensibilisation de ces derniers par les agences régionales de santé. Les résultats en 2023 sont en très légère dégradation par rapport à 2022. Cet indicateur repose sur les résultats de près de 400 000 analyses réalisées en 2023 dont 1 % sont non conformes ce qui témoigne, globalement, d’un haut niveau de qualité microbiologique de l’eau. La poursuite de la diminution de l’indicateur constitue un objectif ambitieux au regard du nombre important d’UDI concernées par des dépassements des limites de qualité microbiologique (plusieurs milliers d’UDI concernées) et de leur taille (petites collectivités).
 
@@ -684,7 +668,6 @@ Mode de calcul de l’indicateur :
 Le calcul de cet indicateur est basé sur le rapport du nombre de signalements traités par le Corruss dans le délai considéré sur le nombre total de signalements réceptionnés mensuellement au Corruss.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -693,7 +676,6 @@ La prévision actualisée fixée pour cet indicateur reste établie depuis l’a
 Ce maintien de la cible respecte le cadre de la politique de qualité mise en œuvre au sein du CORRUSS et prend en compte l’analyse de l’impact des situations sanitaires exceptionnelles sur le fonctionnement du CORRUSS. En cas d’activation des niveaux 3 et 4 du centre opérationnel impliquant une mobilisation exceptionnelle des agents du CORRUSS, le calcul de cet indicateur ainsi que la cible retenue pourront être adaptés pour être mis en cohérence avec la situation. Cette cible garantit enfin la poursuite de la démarche de sécurisation des processus de réception et d’analyse des signalements. Le CORRUSS poursuit, par ailleurs, la démarche d’évaluation de l’efficacité des actions d’amélioration mises en œuvre reposant sur des indicateurs et un contrôle interne.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -746,7 +728,6 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t157 pages=27 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -797,7 +778,6 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t157 pages=28 -->
 - **Titre** : TAXES AFFECTEES PLAFONNEES
@@ -847,10 +827,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -873,7 +851,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 ### Dépenses pluriannuelles
 
@@ -909,7 +886,6 @@ Totaux 221 029 644 12 426 916 1 861 781 11 956 029
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -950,7 +926,6 @@ Le réseau associatif tient une place prépondérante dans les actions de promot
 Les partenariats établis par la DGS avec des associations nationales ou têtes de réseau seront poursuivis en 2025 dans plusieurs domaines de la santé publique, et notamment :
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 - La santé sexuelle (VIH, IST, hépatites, contraception, IVG);
 
@@ -977,7 +952,6 @@ Les territoires ultramarins présentent des difficultés spécifiques liées à 
 En complément de l’ensemble des financements dont bénéficient également les outre-mer sur chacune des thématiques de prévention, des crédits seront ainsi alloués pour des actions de prévention et de promotion de la santé portées par le volet outre-mer de la stratégie nationale de santé et par le Plan national de santé publique « Priorité Prévention ». Comme les années précédentes, elles concerneront principalement l’amélioration des dispositifs d’observation et de connaissance de l’état de santé des populations ultramarines, ainsi que des déterminants comportementaux ou socio-environnementaux, notamment en matière de lutte contre le surpoids et l’obésité.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 Un effort particulier sera poursuivi pour permettre à l’administration territoriale de santé de Saint-Pierre-et Miquelon de prolonger ses actions en matière de prévention et tout particulièrement celles consacrées à la santé environnementale, à la lutte contre les maladies chroniques, ainsi qu’à la santé mentale et à la santé sexuelle de la population.
 
@@ -998,7 +972,6 @@ Dans le cadre des situations sanitaires exceptionnelles et l’anticipation de c
 ##### Études et recherches
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 Pour améliorer la sécurité sanitaire, la prévention et la prise en charge des problèmes de santé et pour soutenir le développement et une utilisation adéquate des innovations, l’identification des connaissances nécessaires à l’élaboration des politiques de santé requiert des interactions fortes entre les différentes directions du ministère chargé de la santé et de la prévention, les organismes de protection sociale, le ministère chargé de la recherche et les principaux opérateurs d’études et de recherche. La mise en œuvre de ces orientations se traduit notamment par l’exercice de la tutelle de l’Institut national de la santé et de la recherche médicale (INSERM), par la contribution au financement des appels à projets menés par l’Institut pour la recherche en santé publique (IReSP), par la production d’indicateurs de santé à différents échelons territoriaux et encore par l’élaboration des volets recherche des plans et programmes de santé publique, en concertation avec le ministère chargé de la recherche. Ces crédits mis en œuvre en administration centrale permettent de financer :
 
@@ -1023,7 +996,6 @@ Cette dernière publication se poursuit en 2024 par un travail multidisciplinair
 Des propositions de recommandations et d’objectifs dans le cadre de l’élaboration du Programme National Nutrition Santé 5 (PNNS 5) sont en cours d’élaboration.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 L’actualité fournie en matière de maladies infectieuses et émergentes comme les arboviroses, la coqueluche ou encore le MPOX suscite de nombreuses saisines.
 
@@ -1048,7 +1020,6 @@ Les projets confiés en maîtrise d’œuvre et maîtrise d’ouvrage délégué
 - LABOé-SI système d’information (SI) développé dans le contexte du retour d’expérience sur la crise pandémique (suite au SDEP) pour renforcer la surveillance épidémiologique assurée par Santé publique France (SpF) dans l’intérêt de pouvoir identifier précocement une circulation des virus (surveillance), de promouvoir et simplifier le signalement des cas aux Agences Régionales de santé (ARS) sur les pathologies nécessitant une intervention urgente, et un suivi réactif et la mise en place rapide de mesures de gestion (investigation et intervention), et constituer enfin un outil clé du volet numérique du dispositif national de préparation et de gestion des crises sanitaires futures, en embarquant un module de fonctionnalités de gestion de crise partagé avec les acteurs concernés ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 - Le SILAV dont la fin de la refonte est reportée au 1er semestre 2026 pour satisfaire pleinement aux sollicitations toujours plus forte de cet outil, pour assurer la surveillance entomologique d’intervention autour des détections et de prospection des traitements et travaux autour des lieux fréquentés par les cas humains de maladies transmises par les moustiques vecteurs, qui impose depuis le 1er janvier 2020 (Décret n° 2019-258 du 29 mars 2019), la saisie pour les ARS et leurs opérateurs de démoustication, , de disposer d’une application SI-LAV Web répondant aux normes technologiques et de sécurité actuelles ;
 
@@ -1069,7 +1040,6 @@ En outre, l’État verse une dotation à l’Office national d’indemnisation 
 - l’indemnisation des accidents vaccinaux (vaccinations obligatoires) survenus depuis le 1 er janvier 2006 ainsi que l’indemnisation des victimes de mesures sanitaires d’urgence (8 M€) ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 - l’indemnisation, pour le compte de l’État ou en substitution d’autres responsables (exploitants et professionnels de santé) des victimes du valproate de sodium et de ses dérivés (Dépakine®), à hauteur de 24,379 M€. Les frais de fonctionnement de ce dispositif d’indemnisation et de celui relatif à l’indemnisation des victimes du benfluorex (Médiator®), adossés à l’ONIAM, sont également couverts par cette dotation.
 
@@ -1100,7 +1070,6 @@ Ces crédits financent notamment des actions en direction des personnes migrante
 Par ailleurs, des crédits sont mobilisés également pour soutenir l’établissement public SUPAGRO et le réseau d’éducation pour la santé RESEDA, lequel développe des activités d’éducation à la santé auprès de jeunes en établissements scolaires agricoles. Enfin, des crédits spécifiques sont destinés à soutenir les actions en direction des jeunes résidant dans les lieux d’hébergement du mouvement Habitat Jeunes.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ##### Santé de la mère et de l’enfant
 
@@ -1117,7 +1086,6 @@ Enfin, les travaux relatifs la construction de la prochaine enquête périnatale
 - La santé des enfants et des jeunes La santé des enfants et des jeunes est une priorité en termes de prévention et de promotion de la santé. Elle constitue d’ailleurs un axe spécifique de la stratégie nationale de santé. En effet, des inégalités sociales et territoriales d’accès à la prévention et aux soins persistent. L’objectif est de promouvoir, dès le plus jeune âge, des comportements favorables à la santé et de prévenir des conduites à risque pour réduire leurs conséquences en termes de morbidité et de mortalité. Les actions en direction des jeunes s’intègrent dans différents plans, programmes et feuilles de route, dont le programme national de lutte contre le tabac, le plan national de mobilisation contre les addictions, la feuille de route de la santé mentale et de la psychiatrie, le plan national nutrition santé, la stratégie nationale sport-santé et la feuille de route de la stratégie nationale de santé sexuelle, ou encore le plan santé des étudiants. Par ailleurs, les
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 Assises de la pédiatrie et de la santé de l’enfant, dont la feuille de route 2024/2030 a été présentée en mai 2024, ont permis d’identifier des actions prioritaires à mettre en place.
 
@@ -1150,7 +1118,6 @@ Cette action rassemble les crédits du programme dédiés aux politiques publiqu
 Les orientations des différents plans mis en œuvre dans ce cadre (stratégie nationale de santé sexuelle, stratégie décennale de lutte contre le cancer, programme national de lutte contre le tabac 2023-2027, etc.) s’inscrivent pleinement dans la stratégie nationale de santé (SNS). Elles mettent en avant la priorité donnée à la prévention, la réduction des inégalités sociales et des pertes de chances, ainsi que l’amélioration du dépistage et de l’accès aux soins.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 ##### Les maladies neurodégénératives et maladies liées au vieillissement
 
@@ -1175,7 +1142,6 @@ Les travaux engagés dès 2020 pour trois mesures phares de cette stratégie se 
 Les cancers constituent la première cause de mortalité en France et demeurent la première cause de mortalité prématurée, un grand nombre d’entre eux étant évitables (poumons, voies respiratoires supérieures). Le pronostic de certains cancers est très nettement amélioré par un dépistage et une prise en charge précoces. La loi n° 2019-180 du 8 mars 2019 prévoit, dans les suites des trois derniers plans Cancer, une stratégie décennale de lutte contre le cancer. Cette stratégie (2021-2030) a été annoncée par le Président de la République le 4 février 2021. L’INCa en coordonne sa mise en œuvre, sous la tutelle conjointe des ministères chargés de la santé et de la recherche. La stratégie décennale et les actions qui la composent marquent une volonté affirmée, ambitieuse et partagée, en vue d’améliorer le service rendu à l’ensemble de nos concitoyens. Son objectif est de réduire significativement le poids des cancers dans le quotidien des Français. Les premières mesures prévues dans le cadre de cette stratégie ont été lancées dès 2021.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 Lors du premier comité de suivi de la stratégie décennale de lutte contre le cancer le 5 décembre 2022, la Première ministre a annoncé une nouvelle feuille de route des dépistages organisés des cancers « Priorité dépistages », reposant sur l’organisation rénovée suivante :
 
@@ -1202,7 +1168,6 @@ Selon une récente étude de l’OFDT parue en juillet 2023, le coût social du 
 Après une baisse d’une ampleur inédite en France de la prévalence tabagique entre 2016 et 2019, celle-ci s’est depuis stabilisée, et ce à un niveau important puisqu’environ 1 français sur 4 continue à fumer quotidiennement. Au-delà de la population générale, les inégalités sociales en matière de tabagisme restent très marquées (chômeurs, populations précaires, populations à faibles revenus, population sans diplôme, etc.) avec des écarts de points observés notamment selon le niveau de revenu (12 points entre les personnes ayant les revenus les plus bas et celles ayant les revenus les plus élevés) ou entre personnes au chômage et actifs occupés (16 points).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 Le programme national de lutte contre le tabac (PNLT) 2023-2027 répond à l’enjeu de lutter contre ce fléau de santé publique. Dans la continuité du précédent programme, le nouveau PNLT s’appuie sur des mesures multisectorielles et 5 axes renouvelés :
 
@@ -1233,7 +1198,6 @@ L’approche sanitaire de l’usage de drogues illicites s’appuie à la fois s
 - L’amélioration des pratiques de prise en charge, incluant la prise charge des comorbidités psychiatriques et infectieuses ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 - L’amélioration de l’accessibilité aux soins, en particulier s’agissant des traitements de substitution aux opiacés, et aux structures de prise en charge.
 
@@ -1252,7 +1216,6 @@ Le poids des pathologies mentales (traitement des maladies psychiatriques et con
 L’axe 1 de la feuille de route pour la santé mentale et la psychiatrie est consacré aux actions de promotion du bien-être mental, de prévention des troubles psychiques et du suicide, et de repérage précoce. Il comporte des mesures comme le développement des compétences psychosociales dès le plus jeune âge et dans tous les milieux de vie, la lutte contre la stigmatisation des troubles psychiques, la formation au secourisme en santé mentale, le repérage et la prise en charge de la souffrance psychique des jeunes, un ensemble d’actions de prévention du suicide (dont le programme VigilanS et la mise en place du numéro national gratuit de prévention du suicide). En 2021, les Assises de la santé mentale et de la psychiatrie ont permis d’enrichir la feuille de route avec des mesures supplémentaires, notamment en prévoyant des actions d’information du grand public en santé mentale, ainsi que le lancement d’une expérimentation portant sur le développement de structures de coordination de la santé globale des enfants de 3 à 11 ans. La feuille de route est par ailleurs actualisée chaque année : en 2023, des actions portant sur le bon usage des écrans et sur le sommeil comme déterminant de santé ont ainsi été ajoutées. Ces actions devraient être renforcées suite à la remise au Président de la République d’un rapport d’experts en avril 2024 : « Enfants et écrans : à la recherche du temps perdu ». Enfin, en 2024, les Assises de la pédiatrie et de la santé de l’enfant ont prévu un renforcement du déploiement du secourisme en santé mentale grâce à la mobilisation du réseau partenarial des maisons des adolescents. Dans ce cadre, les crédits permettront de soutenir des opérateurs et acteurs associatifs concourant par leurs actions à cette politique de promotion et de prévention en santé mentale, qui doit être intensifiée compte tenu de l’altération de la santé mentale de la population suite à la crise de la Covid, et notamment chez les jeunes et les plus précaires :
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 - Associations de personnes concernées et de leurs proches, avec des actions de lutte contre la stigmatisation et de soutien des personnes ;
 
@@ -1283,7 +1246,6 @@ Par ailleurs, des crédits spécifiques sont prévus pour soutenir un programme 
 ##### Santé sexuelle (prévention des IST-VIH, IVG-contraception), hépatites virales et tuberculose
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 Des avancées notables ont été réalisées ces dernières années en matière de promotion de la santé sexuelle et de lutte contre le virus de l’immunodéficience humaine (VIH), les hépatites virales et les autres infections sexuellement transmissibles (IST).
 
@@ -1308,7 +1270,6 @@ Près de 172 000 personnes vivent avec le VIH en France. Le nombre de personnes 
 Par rapport à 2021, une augmentation globale des infections à Chlamydia trachomatis (CT) (+16 % entre 2020 et 2022), gonocoque (+91 %), syphilis (+100 %) diagnostiquées en France est constatée en 2022. En outre, la tranche d’âge des 26-49 ans reste la plus touchée. Ces données sont à mettre en perspective avec les dépistages réalisés. 2,6 millions de personnes de 15 ans et plus ont été dépistées au moins une fois pour une infection à Chlamydia trachomatis (Ct), 3,0 millions de personnes de 15 ans et plus ont été dépistées au moins une fois pour une recherche de gonococcie, soit un taux national de dépistage de 53 pour 1 000 habitants de 15 ans et plus. Les trois-quarts des personnes dépistées en 2022 sont des femmes, avec un taux de dépistage près de trois fois plus élevé chez celles-ci (75 pour 1 000) que chez les hommes (29 pour 1 000). Du fait de l’utilisation d’une PCR multiplex permettant de dépister conjointement une infection à gonocoque et une infection à CT, le taux de dépistage est encore plus important chez les femmes de 15 à 25 ans (142 pour 1 000). En 2022, 3,1 millions de personnes de 15 ans et plus ont été dépistées au moins une fois pour une recherche de syphilis, soit un taux national de dépistage de 55 pour 1 000 habitants de 15 ans et plus. Les deux tiers des personnes dépistées en 2022 sont des femmes, proportion élevée expliquée en partie par le dépistage obligatoire de la syphilis pendant la grossesse.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 Dans ce contexte , les efforts en matière de dépistage doivent être poursuivis et intensifiés : la mise en œuvre à compter du 1er septembre 2024 d’un dépistage des IST à la demande du patient et sans ordonnance pris en charge à 100 % par l’assurance maladie pour les moins de 26 ans et à 60 % pour le reste de la population répond à cet objectif.
 
@@ -1327,7 +1288,6 @@ L’arrivée de nouveaux outils de prévention, de dépistage et la possibilité
 -le renforcement du dépistage de proximité par l’utilisation des TROD, dans une approche utilement combinée du VIH, VHC et VHB ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 -le renforcement de l’accessibilité aux traitements de l’hépatite C, par l’ouverture à de nouveaux prescripteurs : l’ensemble des médecins, notamment les médecins généralistes, dans le cadre d’un parcours simplifié.
 
@@ -1368,7 +1328,6 @@ Afin d’éliminer la tuberculose en tant que problème de santé publique, la F
 [^4]: [4] Le nombre des interruptions volontaires de grossesse augmente en 2022 | Direction de la recherche, des études, de l’évaluation et des statistiques (solidarites-sante.gouv.fr)
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 #### ACTION (13,1 %)
 
@@ -1399,7 +1358,6 @@ Ainsi, la SNANC permettra de poursuivre l’étude individuelle nationale des co
 Les crédits pour la mise en œuvre du PNNS servent à mener diverses actions sur la thématique nutrition (formation des professionnels de terrain, évaluation, information, innovation, recherche). Ils financent en particulier l’Observatoire de la qualité de l’alimentation pour les quotes-parts relevant de l’Anses et de l’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE). Cet observatoire permet de suivre les évolutions de l’offre alimentaire au cours du temps, à travers la description des produits mis sur le marché, de disposer de paramètres socio-économiques dans un contexte de lutte contre les inégalités sociales, ainsi que d’évaluer l’impact des engagements contractuels pris par le secteur agroalimentaire en matière d’amélioration de la qualité de l’offre alimentaire et l’impact de la mise en œuvre de l’étiquetage nutritionnel (Nutri-Score). Il s’agit également de favoriser le développement du Nutri-Score en France et à l’international, mais également de permettre l’émergence et la reproduction de bonnes pratiques en matière de nutrition notamment dans les collectivités territoriales et dans les entreprises en mutualisant leurs expériences et en mettant à leur disposition des outils et des formations validés PNNS. Les travaux sur les impacts de la consommation d’aliments ultra transformés et le financement notamment de l’étude de cohorte NutriNet-Santé qui permet d’étudier les relations nutrition-santé ainsi que des débats citoyens organisés par le Conseil national de l’alimentation seront poursuivis. La promotion de l’allaitement maternel sera également soutenue notamment dans les suites de la publication de rapports de l’Anses et du Haut Conseil de la santé publique en septembre 2024.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 Les études de l’alimentation totale (EAT) sont reconnues comme l’une des méthodes les plus pertinentes d’un point de vue coûts – bénéfices pour évaluer les expositions alimentaires d’une population à un grand nombre de substances et mener à bien des évaluations des risques sanitaires. Ces études ont déjà montré leur utilité pour la gestion des risques, notamment au cours de la gestion des conséquences de l’incendie de l’usine Lubrizol en 2019. Ainsi, le financement de l’EAT 3 de l’Anses, qui porte sur des questions d’importance pour les tutelles comme les produits bio, les produits phytosanitaires ou les effets PE, sera poursuivi.
 
@@ -1428,7 +1386,6 @@ Ces crédits serviront à financer des actions relevant des différents champs p
 - le plan eau dans les DOM (PEDOM) ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 - la lutte contre les espèces végétales et animales dont la prolifération présente un risque pour la santé
 
@@ -1481,7 +1438,6 @@ Agence nationale de sécurité sanitaire de l’alimentation, de l’environneme
 La subvention pour charges de service public allouée à l’Anses est définie en fonction de l’évolution des missions et de l’activité de l’opérateur.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 En application de l’ordonnance n° 2010-18 du 7 janvier 2010 et le décret n° 2010-719 du 28 juin 2010, la présentation détaillée de l’Anses figure dans la partie « Opérateurs » du PAP du programme 206 « Sécurité et qualité sanitaire de l’alimentation ».
 
@@ -1511,7 +1467,6 @@ Une attention particulière est également portée sur la préparation des modes
 Une attention particulière est également accordée à l’expertise et l’appui dans le champ de la biologie médicale en vue de disposer de diagnostic microbiologique dans les meilleurs délais possibles. Des crédits serviront à financer les missions relatives aux laboratoires biotox-eau et le fonctionnement de la cellule d’intervention biologique d’urgence (CIBU). Cette cellule repose sur la mise en place d’une astreinte dédiée permettant d’assurer des analyses biologiques en urgence, 7 jours sur 7 et également en heures non ouvrées. Une partie de ces crédits sera également dédiée à la mise en œuvre de l’animation de l’écosystème des défibrillateurs automatiques externes (DAE).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 Des crédits sont en outre mobilisés pour la politique de planification d’exercices de crise du ministère ainsi que pour la participation à des missions relatives à l’action civilo-militaire. De nombreux exercices seront menés pour garantir la bonne coordination de la chaîne opérationnelle, y compris au niveau interministériel, et la préparation des agents. L’ensemble des actions prévues constituent un investissement de long terme pour la préparation aux crises sanitaires.
 
@@ -1544,7 +1499,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 - la définition des principes de qualité et d’évaluation des pratiques de soins des professionnels de santé ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 - l’élaboration de recommandations de bonnes pratiques, de référentiels normatifs européens pour la réalisation des actes et des pratiques de soins ou pour l’encadrement des actes à visée esthétique ou de bien être ;
 
@@ -1575,7 +1529,6 @@ Des financements seront également prévus pour :
 - l’ADLF (Association des Lactariums de France) afin de permettre le suivi des stocks de lait maternel via un système d’information partagé reposant sur une plateforme mise en place par l’association ainsi que pour la mise en œuvre d’une campagne de communication ciblée sur le don de lait.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ##### Résistance aux antibiotiques et infections associées aux soins
 
@@ -1610,7 +1563,6 @@ Seront financés également :
 Néant.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (30,8 %)
 
@@ -1643,7 +1595,6 @@ Ces crédits contribuent également au financement du programme PHARE de perform
 L’Agence de santé des îles Wallis-et-Futuna, établissement public national à caractère administratif, regroupe deux hôpitaux et plusieurs dispensaires. Elle prend en charge l’ensemble du système de santé local.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 Le système de santé à Wallis-et-Futuna repose exclusivement sur l’Agence de Santé. Cet établissement public, au-delà de ses missions d’hospitalisation, est chargé notamment de l’élaboration du programme de santé du territoire, de sa mise en œuvre sur le plan de la médecine, préventive et curative, et de la délivrance de médicaments.
 
@@ -1660,7 +1611,6 @@ Les crédits de titre 2 sont destinés au paiement des frais de jury organisés 
 Le principe d’une budgétisation distincte de ces dépenses a été actée en 2018 compte tenu du fait que l’indemnisation des vacations de jurys relève de dépenses de personnel et doit donc être distinguée comptablement des autres dépenses du dispositif qui relèvent du titre 3 (notamment frais de restauration et de déplacement, frais de gestion).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1707,7 +1657,6 @@ Le principe d’une budgétisation distincte de ces dépenses a été actée en 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 ## Opérateurs
 
@@ -1736,7 +1685,6 @@ L’ambition de cette stratégie est d’améliorer le service rendu aux personn
 - limiter les séquelles et améliorer la qualité de vie des personnes touchées par le cancer ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 - lutter contre les cancers de mauvais pronostic, chez l’adulte et chez l’enfant ;
 
@@ -1767,7 +1715,6 @@ Parmi les projets emblématiques de l’année 2024 peuvent être cités :
 - L’élaboration d’un dispositif de fin de traitement, en miroir du dispositif d’annonce, qui intègrera la remise d’un programme personnalisé d’après-cancer pour la surveillance et le suivi des patients à la fin des traitements actifs (PPAC) ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 - La création d’un observatoire des aidants associant l’ensemble des acteurs concernés par la problématique, afin de combler le manque de données concernant les aidants des personnes atteintes de cancers, d’identifier leurs besoins et de repérer les dispositifs d’appui existants qui pourraient leur être proposés.
 
@@ -1798,7 +1745,6 @@ Les instances de l’Institut (Conseil d’administration, Comité de déontolog
 L’ensemble des propositions seront priorisées et approfondies au sein de « task forces » thématiques impliquant des collaborateurs de l’Institut, des experts et représentants des ministères.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 L’Institut national du cancer consolidera, à partir des retours évaluatifs et des contributions diverses, une proposition de feuille de route 2026 – 2030, qui sera soumise au gouvernement en 2025.
 
@@ -1848,7 +1794,6 @@ Parallèlement à la mise en œuvre de la stratégie décennale, l’Institut as
 ##### MINISTRE CONCERNEE : GENEVIEVE DARRIEUSSECQ, MINISTRE DE LA SANTE ET DE L'ACCES AUX SOINS
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1879,7 +1824,6 @@ Pour mesurer les efforts accomplis, les indicateurs de performance sont axés au
 ##### INDICATEUR 2.2 : Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1916,7 +1860,6 @@ S’agissant de l’instruction des demandes en outre-mer, pour la caisse géné
 Concernant le délai moyen cible pour les prochaines années, au regard de la tendance haussière des demandes d’AME mais aussi des incertitudes liées à une potentielle réforme de l’AME et à ses incidences en termes de gestion, la cible pour les années 2025 à 2027 est maintenue à 24 jours.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1949,7 +1892,6 @@ Pour l’année 2024, il a été demandé aux services de l’agent comptable de
 Cet objectif vise à assurer et garantir le traitement des demandes d’indemnisation des victimes de l’amiante dans le respect du délai légal de présentation des offres d’indemnisation (6 mois) et du délai réglementaire de paiement des offres acceptées (2 mois). Les indicateurs se concentrent sur les victimes de pathologies graves (cancers broncho-pulmonaires, mésothéliomes et pathologies conduisant fréquemment au décès), prioritaires dans le cadre de la politique d’indemnisation du Fonds, alors que la structure de la demande fait apparaître une proportion de plus en plus importante de pathologies graves par rapport aux pathologies bénignes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 #### INDICATEUR
 
@@ -1998,7 +1940,6 @@ Mode de calcul : suivi mensuel de l’évolution des délais de paiement en mois
 Les offres « payées » correspondent aux offres acceptées par le demandeur, validées par l’agence comptable et versées à la victime.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2007,7 +1948,6 @@ La crise sanitaire avait eu un impact limité sur cet indicateur compte tenu de 
 Le revirement de jurisprudence de la Cour de Cassation intervenu en janvier 2023 sur la nature de la rente servie par les organismes de sécurité sociale, lequel conduit le FIVA à ne plus déduire la rente AT-MP de la rente qu’il sert lui-même au titre de l’indemnisation de l’incapacité fonctionnelle des victimes directes reconnues en maladie professionnelle a eu pour conséquence une augmentation importante du nombre de rentes attribuées, de l’ordre de 30 % sur un an en 2023, car l’arrêt de la déduction aboutit à attribuer quasi systématiquement une rente aux victimes vivantes. Malgré un mouvement de hausse qui se poursuit en 2024 (+10,4 % de rentes actives depuis le début de l’année), le FIVA maintient cet indicateur à haut niveau (97 % au cours des 8 premiers mois de l’année).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2055,7 +1995,6 @@ Le revirement de jurisprudence de la Cour de Cassation intervenu en janvier 2023
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t157 pages=70 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -2099,10 +2038,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2119,7 +2056,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 ### Dépenses pluriannuelles
 
@@ -2149,7 +2085,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2182,7 +2117,6 @@ L’action recouvre plusieurs dispositifs :
 Pour mémoire, le financement de la prise en charge des évacuations sanitaires du Vanuatu est pris en charge depuis 2022 par le ministère de l’Europe et des Affaires étrangères.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ##### Acteurs du dispositif
 
@@ -2213,7 +2147,6 @@ Au 31 décembre 2023, le nombre de bénéficiaires de l’AME de droit commun a 
 En 2022 et 2023, le taux de consommants a reculé lentement (71 % au dernier trimestre 2022 puis 69 % au dernier trimestre 2023). Ce recul peut s’expliquer, en partie, par l’accélération du nombre de bénéficiaires au cours des deux dernières années (+5 % en 2022 et +10 % en 2023 en nombre de bénéficiaires annuel moyen - contre moins de 3 % en taux de croissance annuel moyen entre 2013 et 2019). Par ailleurs, la dépense moyenne par bénéficiaire a continué d’augmenter en 2022 (de +1,0 %) et en 2023 (de +2,6 %), après la forte baisse observée pendant la crise du Covid (-15,3 % entre 2019 et 2020). Ainsi, la dépense moyenne annuelle par bénéficiaire s’élevait à 2 480 € en 2023. À titre de comparaison, la dépense moyenne de la population générale couverte par l’assurance maladie obligatoire était de 2 685 € en 2017 (dernière donnée disponible, selon une étude de la DREES[1]). En conséquence, les dépenses pour l’AME de droit commun ont augmenté de plus de 6 % en 2022 et de 13 % en 2023.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 L’AME permet la prise en charge en tiers payant des frais de santé de ces personnes vulnérables, en vertu du devoir de solidarité nationale de l’État envers les personnes les plus précaires et dans l’intérêt de la santé publique en évitant la propagation des pathologies. Sont ainsi soignées à l’hôpital des pathologies relevant de l’hépato-gastro-entérologie, pneumologie, diabète, maladie métaboliques, endocrinologie, neurologie médicale ainsi que des affections cardio-vasculaires pour près de la moitié des séjours en médecine. En 2023, la médecine, l’obstétrique et la chirurgie représentaient respectivement 48 %, 25 % et 19 % des séjours hospitaliers (les 8 % restants sont des séjours pour actes interventionnels non opératoires). Quant aux séances (venue dans un établissement de santé au cours d’une journée, impliquant une fréquence itérative), 54 % concernent la dialyse, 29 % la chimiothérapie 13 % la radiothérapie et 2 % la transfusion.
 
@@ -2250,7 +2183,6 @@ En offrant également à ses bénéficiaires un accès aux soins de ville, l’A
 [^1]: [1] DREES • Études et Résultats •Décembre 2022 •n° 1251• Plus les dépenses de santé sont importantes, plus la part prise en charge par l’assurance maladie obligatoire est élevée.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 ##### Prises en charge au titre des « soins urgents »
 
@@ -2273,7 +2205,6 @@ Des réformes visant à une plus grande efficience et une plus grande maîtrise 
 En 2019 et 2020, parallèlement aux actions menées en matière de lutte contre l’immigration irrégulière, le Gouvernement a mis en place des mesures pour accentuer les efforts sur la gestion des dispositifs, la régulation de leurs dépenses et renforcer les contrôles dans le cadre de programmes d’actions ambitieux.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 Ainsi les projets de centralisation permettent de renforcer l’efficience des dispositifs en dégageant des gains financiers résultant d’une gestion plus efficace. La centralisation de l’instruction des dossiers de demandes d’AME en métropole a été mise en œuvre progressivement au cours du dernier trimestre de l’année 2019, au sein des trois caisses d’assurance maladie de Paris, Bobigny et Marseille, puis finalisée au début de l’année 2021 avec la mobilisation de la caisse de Poitiers. Par ailleurs, la fabrication des cartes AME a été centralisée au niveau du pôle de Cergy. Le traitement des factures de « soins urgents » a également fait l’objet d’une centralisation progressive depuis le 11 juin 2018. La caisse de Paris gère ainsi les factures des 8 caisses d’Île-de-France, tandis que la caisse de Calais a pris en charge le traitement des factures des autres caisses de métropole et depuis 2021, des caisses des DOM.
 
@@ -2298,7 +2229,6 @@ Les bénéficiaires de l’AME sont intégrés dans les programmes nationaux de 
 La CNAM met ainsi en œuvre des contrôles ciblés sur les consommations de soins présentant des montants élevés, des anomalies ou atypies, afin de détecter des recours aux soins abusifs ou des utilisations frauduleuses de la carte Vitale ou AME. Des contrôles sont effectués en parallèle auprès des professionnels de santé pour déceler les fraudes lors des prescriptions ou facturations. Ces contrôles concernent l’ensemble des assurés dont les bénéficiaires de l’AME. À ce jour, il en découle des résultats globaux sans identification de la catégorie de droit des personnes contrôlées.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 Un programme national de contrôle rénové est mis en œuvre depuis juin 2019 afin de vérifier la stabilité de la résidence des assurés et bénéficiaires de l’AME, sur la base de requêtes dans les bases de données détectant les multi-hébergeurs, d’échanges avec les consulats, de l’exploitation des signalements d’organismes externes (CAF, Pôle Emploi, DGFIP, consulats) et internes (via le Centre national des soins à l’étranger).
 
@@ -2325,7 +2255,6 @@ La prévision totale de l’AME de droit commun résulte de l’addition des mon
 Au regard de l’évolution dynamique du volume de bénéficiaires observée depuis le milieu de l’année 2021 et qui s’est poursuivie en 2023 (+11,0 % entre les derniers trimestres 2022 et 2023), l’hypothèse centrale de retour à la tendance de long terme, initialement prévue pour 2025, serait repoussée à 2026. Ainsi, la projection prévoit une décélération du nombre de bénéficiaires de l’AME dès 2024, se poursuivant en 2025. Pour chacun des postes, cette évolution serait de +1,1 % en 2025 par rapport à la prévision de 2024 sous-jacente à la LFI 2025.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 Pour le poste « autres soins de ville », la dépense moyenne par consommants et le taux de consommants en 2025 continueraient d’évoluer au même rythme qu’en 2024 (respectivement, de +2,3 % et de +1,2 %). Avec une progression du nombre de bénéficiaires de +1,1 %, la dépense totale du poste « autres soins de ville » augmenterait de 4,7 % par rapport à la prévision de 2024 sous-jacente à la LFI 2025.
 
@@ -2356,7 +2285,6 @@ Ce poste de dépenses de l’action AME regroupe :
 [^1]: [1] Actes et consultations externes
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 #### ACTION (0,6 %)
 
@@ -2389,7 +2317,6 @@ Les ressources du FIVA sont constituées pour l’essentiel d’une dotation de 
 [^3]: [3] Pour rappel, les montants des crédits ouverts pour l’AME de droit commun en LFI 2024 intègrent de façon conventionnelle 20 M€ de moindres dépenses en 2024 au titre de diverses mesures mises en place depuis 2020, dont le dépôt physique des primo-demandes d’AME en caisses primaires d’assurance maladie (CPAM). En 2025, les montants des crédits ouverts pour l’AME en LFI 2025 intégreront 25 M€ supplémentaires de moindres dépenses liées à ces mesures.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2427,7 +2354,6 @@ S’agissant de la production, le nombre de décisions (offres et rejets) est st
 [^1]: [1] Les montants versés par l’État à ce titre varient en fonction du nombre de dossiers et du nombre d’actions subrogatoires, qui aboutissent en général au stade de la phase amiable, engagées par le FIVA envers les ministères concernés. En 2022, ces recettes ont représenté 10 M€ (dont 59 % versés par la fonction publique d’État).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 Le délai moyen de décisions est de 5 mois et 2 semaines, inférieur au délai légal de 6 mois, avec une priorité donnée aux victimes directes (entre 3 et 4 mois). Le délai moyen de paiement est de 1 mois et 1 semaine, soit quasiment moitié moins que le délai réglementaire de 2 mois.
 
@@ -2448,7 +2374,6 @@ Cette hausse attendue des dépenses repose sur deux effets cumulés :
 ##### MINISTRE CONCERNEE : GENEVIEVE DARRIEUSSECQ, MINISTRE DE LA SANTE ET DE L'ACCES AUX SOINS
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2475,7 +2400,6 @@ Les trois volets consacrés au soutien de l’investissement dans le système de
 Chaque mesure du PNRR est accompagnée d’un ou plusieurs indicateurs de suivi, concrétisant un engagement qualitatif (« jalon ») ou quantitatif (« cible »), dont l’atteinte peut s’étaler de 2021 à 2026. L’atteinte de ces cibles et jalons, dûment justifiée et conformément au calendrier arrêté, donne droit au versement des fonds européens au titre du remboursement des dépenses nationales du PNRR. Le non-respect du PNRR, notamment par l’absence de réalisation des cibles et jalons prévus, s’accompagne d’une suspension partielle ou totale des fonds européens auxquels l’État est éligible au titre de l’ensemble des composantes.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 Les recettes européennes étant versées aux États membres, la part de ces recettes au titre du « Ségur investissement » (déterminée en fonction de la part des dépenses du Ségur au sein du PNRR) fait l’objet d’un reversement à la Sécurité sociale via ce programme, sous réserve de la bonne atteinte des cibles et jalons.
 
@@ -2494,7 +2418,6 @@ Ce programme a permis la neutralisation des pertes de recettes de la branche mal
 ##### INDICATEUR 2.1 : Nombre de places construites ou rénovées en établissement d’hébergement pour personnes âgées
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2527,7 +2450,6 @@ L’indicateur retenu (nombre d’établissements soutenus) et les cibles sont c
 Au 15 juin 2024, 1 997 établissements de santé avaient reçu au moins un versement au titre de la dotation « investissements du quotidien ». La cible du jalon 2023 et ainsi que celle du jalon 2026 sont donc déjà atteintes traduisant le succès du Ségur de la Santé qui aura permis de relancer l’investissement des établissements de santé. L’amélioration apportée est d’ores et déjà visible avec une hausse de près de 14 % des montants investis en 2021 et de près de 10 % en 2022, portée par une hausse de l’investissement courant avec, pour la première fois depuis 2013, un infléchissement du taux de vétusté des équipements qui se confirme en 2022 (entre 2020 et 2022 le taux est passé de 80,9 % à 80,2 %).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 #### INDICATEUR
 
@@ -2562,7 +2484,6 @@ L’enveloppe consacrée au financement des projets d’investissement s’élè
 L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la Commission européenne dans le cadre du PNRR (10 au T4 2024 ; 30 au T2 2026), dont l’atteinte conditionne le versement des recettes par la Facilité pour la reprise et la résilience. Le jalon 2024 a été renégocié à la baisse avec la Commission européenne de 20 à 10 projets à l’automne 2023. Au 20 juillet 2024, 14 projets de plus de 20 M€ ont été validés et contractualisés par les ARS. Ainsi le jalon 2024 est atteint.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Assurer le déploiement du volet « médico-social » du Ségur Investissement en cohérence avec le plan national de relance et de résilience
 
@@ -2589,7 +2510,6 @@ L’enveloppe consacrée au financement de la construction ou rénovation de pla
 L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la Commission européenne dans le cadre du PNRR (32 200 à horizon 2026), dont l’atteinte conditionne le versement des recettes par la Facilité pour la reprise et la résilience. L’indicateur a été renégocié à la baisse avec la Commission européenne de 36 000 places à 32 200 places à l’automne 2023. En juin 2024, 5 500 places d’EHPAD ont déjà été livrées.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2635,7 +2555,6 @@ L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t157 pages=92 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -2651,7 +2570,6 @@ L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 ## Justification au premier euro
 
@@ -2675,7 +2593,6 @@ Les dépenses de transfert des recettes de la FRR vers la sécurité sociale son
 Les actions « Compensation à la sécurité sociale du coût des dons de vaccins à des pays tiers » (qui s’inscrivait dans le cadre temporaire de la solidarité internationale dans la lutte contre la pandémie de Covid-19) et « Neutralisation des pertes de recettes de la branche Maladie au titre des fonctionnaires territoriaux suite à la bascule de taux Maladie/CNRACL » qui figuraient en PAP 2024 ont été supprimées pour 2025 puisqu’aucun crédit n’est reconduit pour cette année.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2711,7 +2628,6 @@ Les actions « Compensation à la sécurité sociale du coût des dons de vaccin
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 ### Justification par action
 

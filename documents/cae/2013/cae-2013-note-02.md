@@ -38,7 +38,6 @@ en France que dans d’autres pays. Dans ce cadre, nous proposons de combiner de
 ##### b Science Po Paris, LIEPP, membre du Conseil d’analyse économique.
 
 <!-- p. 2 -->
-<!-- entete-page: 2 Comment modérer les prix de l’immobilier ? -->
 
 # Introduction1
 
@@ -125,7 +124,6 @@ Sources : European Mortgage Association et Eurostat.
 3  La question des loyers et celle du logement social seront traitées dans une Note ultérieure.
 
 <!-- p. 3 -->
-<!-- entete-page: Février 2013 3 -->
 
 On peut dès lors considérer que les bénéfices d’une baisse des prix de l’immobilier en France (en termes d’accès au logement et de pouvoir d’achat) dépasseraient largement les inconvénients, en particulier si la baisse résultait d’une réo-rientation des politiques publiques qui devraient s’abstenir de soutenir les prix comme elles l’ont fait par le passé, à travers des politiques de subvention de la demande, sans s’occuper de l’offre. Nous proposons un ensemble de mesures visant à rétablir la neutralité entre la location et l’accession à la pro-priété, fluidifier le marché immobilier et encourager l’offre de logements et de terrains.
 
@@ -184,7 +182,6 @@ Pour expliquer la hausse des prix immobiliers sur la période 1996-2008, on peut
 7   Voir Piketty T. et G. Zucman (2012) : Capital is Back: Wealth-Income Ratios in Rich Countries, 1870-2010, Mimeo PSE.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Comment modérer les prix de l’immobilier ? -->
 
 sur la même période (source : Eurostat). De manière frap-pante, ces trois premiers facteurs favorables à une demande dynamique – la démographie, la hausse des patrimoines pri-vés et la hausse des revenus du travail – sont quasi absents en Allemagne, pays qui a connu une certaine stabilité des prix immobiliers au cours de cette période8.
 
@@ -243,7 +240,6 @@ Un cinquième facteur de demande est le dynamisme de la demande étrangère, à 
 13  En 2010, selon la Chambre des notaires, les non-résidents ont représenté 6,4 % des transactions en valeur sur Paris, un chiffre en augmentation notamment du fait de la hausse des patrimoines des pays en croissance ou récemment libéralisés – Brésil, Russie, etc. Le même phénomène se retrouve sur la Côte d’Azur.
 
 <!-- p. 5 -->
-<!-- entete-page: Février 2013 5 -->
 
 Ces six facteurs favorables à la demande se sont combinés à trois facteurs ayant pesé sur l’offre : l’insuffisante mobilisation des terrains en région parisienne, qui a débouché sur une pénurie chronique de logements14 ; de façon complémentaire, une mauvaise gestion de l’offre, du fait de la multiplicité des communes qui gèrent la politique immobilière et le foncier ; enfin, une hausse très forte du coût de la construction (+ 4 % par an au cours de la période). Les causes de cette hausse res-tent à étudier mais pourraient être liées à une organi sation trop peu concurrentielle du secteur qui conduit à ne pas répercuter aux acquéreurs les gains de productivité dans la construction.
 
@@ -314,7 +310,6 @@ Sources : INSEE pour le CAC40, Réserve fédérale de St. Louis pour l’or, Ré
 15  En 2011, selon les Sociétés d’aménagement foncier et d’établissement rural (SAFER), le prix des terrains agricoles a augmenté de 6 % tandis que les revenus agricoles baissaient de 3,6 % ; signe que ces terrains ont été eux aussi considérés comme des valeurs refuges plutôt que comme des investissements productifs.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Comment modérer les prix de l’immobilier ? -->
 
 ## 2. Une comparaison France/Allemagne
 
@@ -365,7 +360,6 @@ L’insuffisance de l’offre est criante en Île-de-France. L’émiet-tement c
 16  Le classement des communes par zones (Abis, A, B1, B2 et C) est fixé par arrêté ministériel.
 
 <!-- p. 7 -->
-<!-- entete-page: Février 2013 7 -->
 
 ##### tants apportent aussi des recettes fiscales), n’est pas favo-rable à des politiques ambitieuses de logement.
 
@@ -392,7 +386,6 @@ Toutes ces mesures relatives à la libération d’espaces de construction en su
 ###### 18 Voir par exemple http://www.ateliergrandparis.com/construire/utiliserlefoncier.pdf
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Comment modérer les prix de l’immobilier ? -->
 
 2011 ; + 11 % en Allemagne sur la même période) mais par d’autres facteurs qui peuvent être liés à la productivité, à la prolifé ration des normes ou à des problèmes de concurrence (graphique 4). Certaines innovations techniques en chantier constituent une occasion très favorable de réduire ces coûts, à condition toutefois que les gains de productivité soient bien transmis dans les prix et non captés par la profession du fait d’un défaut de concurrence. Il serait souhaitable de confier à un groupe de travail technique le soin de sui vre attentivement les évolutions de prix dans le secteur de la construction, d’ef-fectuer les comparaisons internationales pertinentes et de repérer d’éventuelles prises de marge excessive.
 
@@ -467,7 +460,6 @@ Nous proposons de réduire, voire supprimer progressivement les mesures de défi
 20  Il s’agit de rechercher des véritables gains d’efficacité et non simplement de coût. Il n’est pas question ici de remettre en cause l’action des pouvoirs publics pour faire respecter le droit du travail dans le secteur de la construction.
 
 <!-- p. 9 -->
-<!-- entete-page: Février 2013 9 -->
 
 #### Mettre progressivement un terme aux aides à la pierre
 
@@ -508,7 +500,6 @@ Pour les logements neufs, la taxe qui s’applique est la TVA (20 % à compter 
 29  Dans le même état d’esprit, il faut se féliciter de la fin de la TVA immobilière au 1er janvier 2013 qui était due par les particuliers qui revendaient leur bien moins de cinq ans après l’achèvement des travaux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Comment modérer les prix de l’immobilier ? -->
 
 La suppression des DMTO ferait perdre environ 9 milliards d’euros de recettes fiscales aux différentes collectivités publiques (chiffre 2011). Nous proposons de compenser cette perte par une réforme de la taxe foncière.
 
@@ -541,7 +532,6 @@ Lorsqu’un bien est taxé à sa valeur vénale, la plus-value latente est taxé
 34  Pendant la période de transition, il est logique de maintenir le régime actuel de taxe sur les plus-values immobilières.
 
 <!-- p. 11 -->
-<!-- entete-page: Février 2013 11 -->
 
 ## 3. Estimation de la valeur vénale des biens à partir des bases notariales
 
@@ -566,7 +556,6 @@ Les politiques du logement et, en particulier, les politiques d’accession à l
 35  Le montant des transactions de terrains à bâtir en vue de construire des maisons est de l’ordre de 6 milliards d’euros (source : Enquête EPTB). Une taxe de 30 % rapporterait donc 2 milliards d’euros.
 
 <!-- p. 12 -->
-<!-- entete-page: Comment modérer les prix de l’immobilier ? -->
 
 ## Les onze propositions
 

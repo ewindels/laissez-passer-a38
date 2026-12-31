@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -91,7 +90,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Engagements financiers de l’État Mission 7 -->
 
 #### MISSION
 
@@ -102,7 +100,6 @@ Bilan de la deuxième année de la programmation pluriannuelle 8
 Récapitulation des crédits 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements financiers de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -126,7 +123,6 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Engagements financiers de l’État 9 -->
 
 #### OBJECTIF : Favoriser l’investissement dans le logement
 
@@ -145,7 +141,6 @@ L’État a comme impératif de couvrir son besoin de financement tout en minimi
 En contrepartie d’avantages (allègement fiscal, rémunération adaptée, …) que l’État confère sur les livrets d’épargne réglementée, il mobilise cette épargne pour soutenir le financement de certaines missions d’intérêt général dont notamment le logement social. L’indicateur mesure la part des ressources de l’épargne réglementée (livret A, livret bleu, livret de développement durable) employées au financement de ce dernier.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements financiers de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -180,7 +175,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS Mission Engagements financiers de l’État 11 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -218,7 +212,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements financiers de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -259,7 +252,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 117
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 15 -->
 
 #### PROGRAMME 117
 
@@ -277,7 +269,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -298,7 +289,6 @@ Alors que les années 2008 et 2009 avaient été marquées, l’une par le préf
 En 2010, l’AFT a poursuivi une stratégie d’émissions transparente et régulière, en respectant un calendrier d’adjudications établi et annoncé et en créant, comme prévu dans le programme indicatif diffusé en décembre 2009, cinq nouvelles lignes de référence : un BTAN à 2 ans, deux BTAN à 5 ans et deux OAT à 10 ans. Dans le prolongement de 2009, la demande pour les titres de très long terme a été soutenue en 2010. Elle a permis de lancer une nouvelle souche de maturité 15 ans, l’OAT 3,5 % 25 avril 2026, ainsi qu’une nouvelle souche de maturité 50 ans, l’OAT 4 % 25 avril 2060, dont la primo-émission a été réalisée par syndication. Le regain d’intérêt pour les titres indexés sur l’inflation a permis de créer deux nouvelles souches, l’OATi 1,3 % 25 juillet 2019 et l’OAT€i 1,1 % 25 juillet 2022, et d’accroître le montant des émissions alloué à ce segment : leur part dans le total des émissions, qui dépassait 15 % entre 2004 et 2007 et avait reculé à 12 % en 2008 puis à 7,5 % en 2009, est remontée à 10,9 % en 2010. Enfin, l’AFT a poursuivi en 2010 la politique de flexibilité expérimentée depuis septembre 2007, consistant à ré-ouvrir régulièrement d’anciennes souches en plus de l’abondement des lignes de référence. Cette politique permet de répartir l’offre de titres sur une gamme plus large et d’en faciliter l’absorption par le marché.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) RAPPORT ANNUEL DE PERFORMANCES Programme n° 117 17 -->
 
 #### CONTRÔLE INTERNE ET FONCTIONS SUPPORT
 
@@ -341,7 +331,6 @@ L’AFT a continué, en 2010, à améliorer son dispositif de contrôle interne,
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -382,7 +371,6 @@ L’AFT a continué, en 2010, à améliorer son dispositif de contrôle interne,
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 117 19 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -415,7 +403,6 @@ L’AFT a continué, en 2010, à améliorer son dispositif de contrôle interne,
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -433,7 +420,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 117 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -453,7 +439,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -488,7 +473,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 23 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -512,7 +496,6 @@ Action n°02 (0,00%)
 Action n°03 (0,00%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -533,7 +516,6 @@ ACTION n° 02 : Dette non négociable
 ACTION n° 03 : Trésorerie de l’Etat
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -559,7 +541,6 @@ Les indicateurs sont construits à partir des données de chaque adjudication. L
 L’objectif premier de l’Agence France Trésor est d’assurer la sécurité des opérations de financement de l’État. Il est possible de mesurer le niveau de sécurité des adjudications en comparant le volume des soumissions enregistrées au montant adjugé. Il convient de distinguer les OAT et BTAN des BTF, ces derniers enregistrant en moyenne des taux de couverture supérieurs. Pour les cibles, les seuils fixés pour les taux de couverture des adjudications correspondent à ceux au dessus desquels une adjudication est considérée aujourd’hui par le marché comme bien couverte. L’année 2010 n’a vu aucune adjudication non couverte. Pour les BTF, le taux de couverture moyen est en hausse, à 280 % contre 248 % en 2009. Le taux de couverture le plus bas observé pour une adjudication de BTF en 2010 a été de 172 %, fin juin 2010. Sur les titres à moyen et long terme (OAT et BTAN), le taux de couverture moyen s’établit à 214 %, contre 209 % en 2009. Le taux de couverture le plus bas observé au cours de l’année est intervenu en mai 2010 et s’est établi à 153 %. L’ajustement de la stratégie d’émission de l’État, notamment par la réouverture d’anciennes lignes obligataires et l’augmentation du nombre de lignes à chaque adjudication, a permis de préserver la sécurité des adjudications tout au long de l’année 2010 en dépit de la hausse significative du besoin de financement de l’État et du programme d’émissions nettes (187,6 Md€ en 2010 contre 164,9 Md€ en 2009).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### OBJECTIF n° 2 : Améliorer la pertinence des choix de mise en oeuvre de la gestion de la dette obligataire
 
@@ -592,7 +573,6 @@ Commentaires techniques
 Cet indicateur consiste à simuler un programme d’émissions indicatif déterminé ligne par ligne par l’AFT en début d’année. Ce programme suit un calendrier identique à celui des adjudications effectivement mises en œuvre. Il compare ainsi à la fin d’une année les différences de valorisation entre le portefeuille qui aura été effectivement émis et celui associé au programme indicatif de référence prédéterminé. Ces deux portefeuilles auront été émis aux mêmes dates mais auront des compositions différentes en termes d’encours par maturité. L’indicateur mesure la pertinence des choix de l’agence effectués en cours d’année pour tenir compte des conseils des SVT et des conditions de marché particulières et l’amenant à s’écarter du programme indicatif prédéterminé. Un écart de -10 signifie que le programme réalisé par l’agence est moins coûteux en charge d’intérêt de 10 points de base en équivalent 10 ans (c’est-à-dire de 10 points de base pendant 10 années consécutives) que le programme de référence (endettement réalisé de manière normative selon un schéma prédéterminé). L’objectif lié à cet indicateur est d’être au plus près des automates en valeur absolue, conformément aux principes de prévisibilité et de transparence qui ont guidé les émissions de l’AFT depuis sa création. Pour les deux indicateurs, les écarts de performance entre le stock réel et le stock simulé sur chaque maturité sont mesurés en valeur de marché afin de prendre en compte non seulement les économies d’intérêt écoulées mais également l’espérance des économies d’intérêt futures. Pour faciliter la lecture des résultats, les performances sur chaque produit et chaque maturité sont ensuite exprimées par rapport à un « benchmark synthétique 10 ans ». Les résultats sont exprimés en points de base équivalent 10 ans. Un signe + implique une sous-performance par rapport aux automates.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 27 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -623,7 +603,6 @@ Commentaires techniques
 La durée de vie moyenne de la dette est calculée à partir de la maturité résiduelle de l’ensemble des titres à court terme (BTF), moyen terme (BTAN) et long terme (OAT y compris indexées). Ces maturités sont pondérées par l’encours de chaque ligne. L’effet des swaps sur la réduction de la durée de vie moyenne correspond au produit du montant des swaps réalisés par la différence de maturité entre les swaps receveur et payeur de taux fixe. L’ensemble est rapporté à l’encours total de la dette. La réduction de la durée de vie moyenne due à l’encours de swaps était fin 2010 de 8 jours.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -652,7 +631,6 @@ En application de l’article 123 du Traité sur le fonctionnement de l’Union 
 [^1]: 1 Le pilotage de la durée de vie moyenne de la dette s’inscrit dans le cadre d’une stratégie élaborée en 2001. Cette stratégie repose sur des swaps de taux afin de ne pas perturber une politique d’émission visant à répondre au maximum à la demande des investisseurs. Elle est toutefois conditionnée par le niveau des taux longs : s’ils sont élevés, la stratégie est mise en œuvre ; à l’inverse, lorsque les taux sont bas dans une perspective historique, la politique de swaps est mise en veille. Cette stratégie fait l’objet d’un suivi régulier mis en place à la suite de l’expertise du modèle par les cabinets Deloitte et Ernst&Young en 2007 et 2008 à la demande de la Cour des comptes. Sa pertinence est régulièrement évaluée depuis et les résultats montrent qu’elle est opportune. De plus, les travaux menés durant l’année 2010 ont permis d’évaluer à nouveau ses conditions d’activation et ont montré que les conditions actuelles de marché n’étaient pas favorables à la reprise du programme de swaps.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 29 -->
 
 #### INDICATEUR 5.1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT)
 
@@ -681,7 +659,6 @@ Les indicateurs font l’objet d’un suivi quotidien des services de l’AFT, a
 En 2010, la performance obtenue sur les dépôts de liquidités s’inscrit en recul de 3,7 points de base par rapport à 2009 en comparaison avec la référence EONIA. De même, la performance comparée des prises en pensions rend 8,8 points de base contre SWAP EONIA, soit un recul de 2,5 points de base par rapport à 2009. La dégradation de la performance des dépôts en blanc provient essentiellement de l’abondance de liquidités résultant de la politique monétaire suivie par la Banque centrale européenne (BCE). Les explications fournies l’an dernier pour rendre compte du niveau de performance en valeur absolue restent valables : le mode de calcul de l’EONIA, qui repose sur des transactions entre contreparties bancaires de la zone euro, reflète le profil de risque des contreparties en présence, globalement plus élevé que celui des SVT avec lesquels l’État traite. Les perturbations de marché ont donc eu des conséquences asymétriques sur la référence EONIA d’une part, et sur le taux moyen auquel l’État effectue ses placements d’autre part. Une combinaison de facteurs explique par ailleurs l’érosion de la performance des prises en pension en 2010. Ceux qui prévalaient en 2009 restent présents et continuent de peser sur la performance contre SWAP EONIA :
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 - un recours plus important aux pensions : malgré la diminution de 9,8 % du solde spontané moyen du compte en
 
@@ -714,7 +691,6 @@ L’indicateur est suivi conjointement par la DGFiP et l’AFT. En termes techni
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 31 -->
 
 Commentaires techniques
 
@@ -731,7 +707,6 @@ La méthode de calcul de l’indicateur reprend celle appliquée aux opérations
 [^2]: 2 Il convient de noter que, depuis 2008, le calcul réalisé est pondéré par les montants annoncés au sein de chaque département pour mieux refléter l’impact des annonces sur la situation de trésorerie de l’État.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### OBJECTIF n° 7 : Optimiser la gestion de la trésorerie au regard de l’endettement public
 
@@ -758,7 +733,6 @@ L’objectif visé au travers de cette « feuille de route », définie en 2007,
 - mieux suivre les réels besoins en trésorerie de tous les intervenants afin d’optimiser les versements budgétaires (action « structurer autrement l’exécution de la dépense »). A la fin 2010, la quasi-totalité des mesures sont, selon le cas, achevées ou mises en œuvre et le taux de réalisation s’établit à 92 %, soit 5 points de mieux qu’en 2009. L’essentiel de l’amélioration résulte des progrès sensibles réalisés en matière de mutualisation des trésoreries publiques en vue de réduire le besoin de financement de l’État et la dette publique. A cet égard, 4,06 Md€ ont été déposés sur le compte du Trésor au titre du rapatriement de sommes placées par des entités publiques en OPCVM. Les actions « Recensement des placements des ODAC », « Arrêt de la commercialisation d’OPCVM » et « Décisions relatives à la trésorerie et aux placements des établissements publics » ont ainsi pu aboutir. Une fraction de la trésorerie des établissements publics restait toutefois, à la fin de 2010, investie en OPCVM monétaire, du fait notamment de la nécessité de faire valider par les organes décisionnels compétents les nouvelles conventions de compte avec l’État. L’ensemble du dispositif ne sera donc achevé qu’en 2011.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 33 -->
 
 #### OBJECTIF n° 8 : Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents
 
@@ -817,7 +791,6 @@ note 1 le dispositif existant permet de couvrir de manière satisfaisante les ri
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -840,7 +813,6 @@ Ces incidents, s’ils sont moins graves, reflètent néanmoins un dysfonctionne
 Sont ici répertoriés les incidents liés aux systèmes impliqués dans les opérations : pannes ou mauvais fonctionnement des systèmes internes d’information de l’AFT ; problèmes liés aux systèmes de place (par exemple ceux gérés par Euroclear) ou mauvais fonctionnement de l’informatique de la Banque de France. Les incidents dus aux systèmes proviennent essentiellement de problèmes de connexion aux applicatifs de la Banque de France, aux systèmes de place (Euroclear) et aux applicatifs internes à l’agence. L’augmentation constatée en 2010 (réalisation 2009 : 3 ; réalisation 2010 : 15) tient à un recensement plus systématique des incidents et non à une dégradation de la qualité des systèmes informatiques.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -878,7 +850,6 @@ Pour assurer la bonne information du Parlement, un suivi extracomptable permet d
 - l’action « Trésorerie de l’État » retrace le cumul des dépenses de la seule trésorerie nettes des recettes correspondantes. Ce suivi extracomptable aboutit aux résultats suivants pour les exercices 2009 et 2010.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p036-t113 pages=36 -->
 | Numéro et intitulé de l’action / sous-action Prévision LFI (€) Consommation (€) | Crédits de paiement 2009 | Crédits de paiement 2010 |
@@ -921,7 +892,6 @@ Pour assurer la bonne information du Parlement, un suivi extracomptable permet d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 37 -->
 
 Charge d’intérêts des OAT et BTAN. L’inertie de la charge nette d’intérêts de la dette à moyen et long terme vis-à-vis des opérations et conditions propres à l’année considérée est manifeste en 2010. En exécution, la charge ne s’éloigne ainsi que de 0,14 Md€ de la prévision faite en loi de finances (36,51 Md€, contre 36,64 Md€) alors même que le volume des émissions (net des rachats) a été porté de 175 Md€ à 188 Md€ et que les taux de marché se sont sensiblement écartés de ce qui était qu’anticipé. Cette inertie tient, en premier lieu, au poids du passé : sur les 36,51 Md€ de charge 2010, 36,30 Md€ tiennent aux opérations antérieures à 2010. Par ailleurs, les modalités de gestion de la dette conduisent à partiellement décorréler le coût budgétaire des émissions à moyen ou long terme des taux de marché prévalant au cours de l’année ; en outre, ce coût n’est pleinement constitué que l’année suivante3. En 2010, la charge nette des opérations de l’année s’élève ainsi à 0,20 Md€ seulement. Il convient de noter que la baisse sensible des taux enregistrée jusqu’à l’été 2010 aura un impact positif sur la charge budgétaire des années suivantes (et, plus encore, sur la charge en droits constatés) et qu’elle s’est traduite par un niveau important de primes nettes à l’émission en 2010 (8,2 Md€), qui a allégé d’autant le recours à d’autres ressources de financement. Charges d’indexation des titres indexés. Après une période de forte volatilité (multiplication par 2,6 de la charge, en 2008, à 4,62 Md€ suivie d’un repli, en 2009, à 0,08 Md€), la charge d’indexation a retrouvé en 2010 un niveau plus proche des montants antérieurs (2,27 Md€). Pour autant, cette charge est assez éloignée du montant anticipé en loi de finances initiale (1,65 Md€), la hausse des prix ayant été plus forte qu’anticipé. Les hypothèses de cadrage macro-économique retenues en PLF pour l’inflation (+1,2 % pour la France et +0,9 % pour la zone euro en moyenne annuelle) et qui avaient servi de base au calcul de la prévision de charge d’indexation ont en effet été dépassées en exécution, à raison de +0,3 point pour la France et de +0,6 point pour la zone euro. Anticipant en partie ce dépassement, une révision de +300 M€ avait été opérée dès la loi de finances rectificative du 9 mars 2010. BTF. Alors qu’une hausse sensible était anticipée en loi de finances, la charge d’intérêts des BTF s’inscrit finalement en baisse par rapport au niveau pourtant déjà très bas enregistré en 2009 (-0,65 Md€, à 1,03 Md€). Cette divergence entre prévision et exécution tient principalement à l’évolution des taux courts. Grâce à la baisse de la première moitié de l’année et malgré la remontée observée à compter de l’été, les taux courts se sont établis à des niveaux beaucoup plus bas qu’attendu (0,37 % en moyenne sur l’année pour les BTF à 3 mois, contre près de 1,2 % en prévision4). S’ajoute à cela un volume d’émission nettement plus faible que prévu, l’exécution se soldant sur une baisse de l’encours de 27 Md€ alors que la loi de finances initiale envisageait une augmentation de 31 Md€ et que la loi de finances rectificative de mars 2010 prévoyait une quasi-stabilité. Dettes reprises. En l’absence de nouvelles reprises et sous l’effet des amortissements, la charge nette des dettes reprises s’est allégée de 0,09 Md€, soit le niveau anticipé en loi de finances initiale. ACTION 02 – DETTE NON NÉGOCIABLE
 
@@ -936,7 +906,6 @@ N’étant plus alimenté par des émissions nouvelles depuis 1999, l’encours 
 [^3]: 3 Les émissions de dette à moyen et long terme reposent pour une part importante sur le ré-abondement de lignes préexistantes, dont les taux faciaux peuvent s’écarter sensiblement des taux de marché (ce sont ces taux faciaux qui servent de base pour le calcul de la charge budgétaire d’intérêts). La technique d’assimilation conduit par ailleurs au versement par les souscripteurs de coupons courus à l’émission, qui viennent en déduction des intérêts versés. Enfin, si une émission intervient dans l’année après la date anniversaire, il n’y a pas de versement d’intérêts cette année-là et, selon le principe de caisse, aucune charge budgétaire n’est alors enregistrée. 4 Cette prévision était fondée sur le « Consensus Forecast » (document mensuel recensant les prévisions des économistes des grandes banques internationales) de septembre 2009, qui envisageait une remontée du taux à 3 mois à 1,3 % à l’horizon de septembre 2010.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p038-t139 pages=38 -->
 - **Titre** : ACTION 03 – TRÉSORERIE
@@ -958,7 +927,6 @@ Initialement prévu à 117,4 Md€, le déficit à financer en 2010 avait été 
 [^5]: 5 Les modalités de rémunération ont été fixées par l’arrêté du 15 juin 2010, publié au Journal Officiel du 17 juin 2010.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 39 -->
 
 <!-- tableau id=p039-t126 pages=39 -->
 | en milliards d’euros | 2009 LFI | 2009 LR | 2010 LFI | 2010 LFR (1) | 2010 LFR (2 et 3) | 2010 LFR (4) | 2010 PLR |
@@ -997,7 +965,6 @@ La conjonction, en début d’année 2010, de la « fuite vers la qualité » li
 [^6]: 6 L’impact en trésorerie retrace l’ensemble des opérations effectuées entre le 1er janvier et le 31 décembre 2010, quel que soit l’exercice d’imputation budgétaire
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 0,39 % pour les titres à 12 mois. Sur la partie moyenne à longue de la courbe, la baisse entre la fin de l’année 2009 et l’été 2010 a été encore plus accentuée, avec un repli des rendements d’environ 40 points de base pour les échéances à 2 ans, 70 points de base pour les échéances à 5 ans et 100 points de base pour les échéances à 10 ans. La fin, en juillet, des allocations de liquidité à un an de la Banque centrale européenne, la prise de conscience que les risques de rechute de l’économie, voire de déflation, étaient in fine très faibles et la conviction que les banques centrales ne laisseraient pas les taux d’intérêt demeurer à un niveau exceptionnellement bas ont provoqué un retournement durant l’été. Les taux ont alors entamé une remontée et retrouvé en fin d’année des niveaux proches de ceux de début d’année. Du fait de l’« acquis » procuré par la baisse du début de l’année, les taux annuels moyens s’inscrivent au total en baisse par rapport à 2009 : 0,37 % contre 0,62 % pour les BTF à 3 mois ; 2,53 % contre 2,95 % pour les titres à moyen et long terme. Cette baisse des taux a eu un impact immédiat sur la charge des BTF. Pour les titres à moyen et long terme, l’impact ne sera visible qu’en 2011, le coût budgétaire d’une émission n’étant pleinement constitué que l’année suivante.
 
@@ -1100,7 +1067,6 @@ source : Banque de France ; Agence France Trésor
 source : Banque de France ; Agence France Trésor
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 41 -->
 
 <!-- tableau id=p041-t113 pages=41 -->
 |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 |
@@ -1186,7 +1152,6 @@ Après la forte progression enregistrée en 2009 (+133,2 Md€), l’encours nom
 [^7]: 7 La référence d’inflation utilisée pour le calcul des charges d’indexation se déduit des indices de prix à la consommation calculés, respectivement, par l’Insee (pour la France) et par Eurostat (pour la zone euro). Le mois de juillet correspond à la date anniversaire des titres indexés et la référence d’inflation utilisée correspond au glissement annuel de mai à mai, pour tenir compte des derniers résultats définitifs connus en matière d’inflation lors de la date anniversaire. 8 Comme indiqué précédemment, les dépenses budgétaires liées aux investissements d’avenir ont très peu pesé en 2010 sur le besoin de financement.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 - 22,7 Md€ de rachats réalisés de gré à gré, répartis en 18,2 Md€ de titres d’échéance 2011 et 4,5 Md€ de titres d’échéance 2012. Après la baisse enregistrée en 2009, les suppléments d’indexation constatés en fin d’année (qui sont pris en compte pour la mesure de la dette en « valeur actualisée » et de la dette « maastrichtienne ») sont repartis à la hausse en 2010 (16,7 Md€, après 14,5 Md€ en 2009 et 16,3 Md€ en 2008), en parallèle avec le retour de l’inflation à un rythme plus habituel (après l’accélération de 2008, l’inflation était presque retombée à zéro en 2009).
 
@@ -1229,7 +1194,6 @@ ANALYSE DE LA VARIATION DE LA CHARGE DE LA DETTE NÉGOCIABLE
 Il est possible, analytiquement, de décomposer la variation d’une année à l’autre de la charge de la dette négociable (OAT, BTAN et BTF) et de mesurer les divers effets concourant à cette variation : effet « volume » traduisant l’impact de la variation des seuls encours ; effet « taux » traduisant l’impact de l’évolution des taux d’intérêt ; effet « inflation » traduisant, pour les titres indexés, l’impact de l’inflation ; effet « calendaire » traduisant l’impact des modalités d’émission (calendrier des adjudications et choix des lignes abondées).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 43 -->
 
 Charge de la dette négociable (OAT, BTAN et BTF) évolution, en exécution, par rapport à l’année précédente et décomposition (Md€)
 
@@ -1332,10 +1296,8 @@ Le tableau ci-dessous récapitule tous les éléments, en dépenses comme en rec
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 45 -->
 
 <!-- tableau id=p045-t184 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1373,7 +1335,6 @@ Le tableau ci-dessous récapitule tous les éléments, en dépenses comme en rec
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 ANALYSE DES COÛTS PLR 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1449,7 +1410,6 @@ MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES Trésorerie de
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 117 47 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1488,7 +1448,6 @@ Modalités de déversement
 MOYENS DE GESTION DE POLITIQUE ET MODALITES DE VENTILATION DES CREDITS En application de l’article 10 de la LOLF, qui prescrit que les crédits évaluatifs sont ouverts sur des programmes distincts des programmes dotés de crédits limitatifs et de son article 22, qui arrête que les opérations budgétaires relatives à la dette et à la trésorerie de l’État sont retracées dans un compte de commerce « à l’exclusion de toute opération de gestion courante », l’ensemble des moyens de gestion du programme « Charge de la dette et trésorerie de l’État » est rattaché au programme « Stratégie économique et fiscale ». L’article 113 de la loi de finances rectificative pour 2004 a par ailleurs précisé ces dispositions en ne rattachant aux opérations budgétaires relatives à la dette et à la trésorerie de l’État que les honoraires et commissions réglés lors de l’émission des titres, les frais de promotion des titres d’État et les frais de tenue de compte, de règlement et de livraison. La part de la masse salariale de la direction générale du Trésor inscrite sur le programme « Stratégie économique et fiscale » contribuant aux actions « Dette négociable » et « Trésorerie de l’État » du programme est répartie à parts égales sur ces deux actions, au prorata des ETPT les mettant en œuvre.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 ANALYSE DES COÛTS PLR 2010 -->
 
 Les crédits de fonctionnement de l’AFT inscrits sur le programme « Stratégie économique et fiscale » et qui correspondent principalement au coût des abonnements de l’agence aux réseaux d’information financière et à des frais de publicité des valeurs du Trésor, sont répartis de la même manière. FONCTIONS DE SOUTIEN MINISTERIELLES ET MODALITES DE VENTILATION DES CREDITS Le programme « Conduite et pilotage des politiques économique et financière » a porté en 2010 les fonctions de soutien mutualisées des ministères économique et financier. Pour ce faire, il est structuré en cinq actions :
 
@@ -1507,7 +1466,6 @@ Les crédits de fonctionnement de l’AFT inscrits sur le programme « Stratégi
 S’agissant des résultats de la CAC, il peut être observé que les ventilations croisées des dépenses de soutien ou polyvalentes entre les programmes politique ou de soutien au prorata des ressources affectées à la réalisation de chaque action paraît pertinente et que les écarts constatés en CAC s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversements. Il peut par ailleurs être observé que la fonction soutien ne représente qu’une part marginale (0,032%) par rapport au montant total des crédits du programme après ventilation.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 Charge de la dette et trésorerie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 117 49 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1537,7 +1495,6 @@ Les coûts directs du programme sont identiques aux dépenses directes de l’ex
 # PROGRAMME 114
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 51 -->
 
 #### PROGRAMME 114
 
@@ -1555,7 +1512,6 @@ Les coûts directs du programme sont identiques aux dépenses directes de l’ex
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1576,7 +1532,6 @@ Le programme 114 « Appels en garantie de l’État » regroupe l’ensemble des
 Du fait de ces contraintes fortes, il est impossible de définir un indicateur synthétique de performance des garanties de l’État permettant d’apprécier à la fois l’effet de levier des garanties et le risque encouru par l’État. Les objectifs et indicateurs du programme 114 portent sur l’action n°04 « Développement international de l’économie française », sur laquelle la direction générale du Trésor (DG Trésor) exerce une action directe et continue.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 53 -->
 
 #### GARANTIES LIÉES AU DÉVELOPPEMENT INTERNATIONAL DE L’ÉCONOMIE FRANÇAISE
 
@@ -1591,7 +1546,6 @@ Malgré une lente décroissance, les garanties octroyées par la Coface pour le 
 Les prix pratiqués par les banques pour monter des financements export garantis par la Coface sont inférieurs à ceux atteints au plus fort de la crise mais demeurent à un niveau élevé. Ces prix ont connu une lente décroissance entre le printemps 2009 et l’été 2010. Depuis lors, ils sont restés stables mais à des niveaux élevés, sans comparaison avec ceux pratiqués avant la crise. Cela reflète un coût de refinancement durablement élevé (qui appelle une vigilance particulière sur le traitement dans Bâle III des créances d’assurance-crédit) et la volonté des banques de restaurer leurs marges.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 Dans ce contexte, la Coface, comme les autres assureurs-crédit avec lesquels elle est en concurrence, doit s’adapter au mieux et en permanence aux besoins des exportateurs et aux attentes des grands emprunteurs, des grands acheteurs et des grands investisseurs mondiaux. Après une année 2009 marquée notamment par la réforme de l’assurance-prospection (qui vise essentiellement les PME et les ETI), l’exercice 2010 a vu la création de la catégorie des contrats stratégiques pour la France qui bénéficieront d’un soutien particulier de la part de l’État. Au-delà des réformes structurelles, les dispositifs temporaires CAP Export et CAP+ Export, mis en place en 2009 pour pallier les défaillances du marché privé sur l’assurance-crédit court-terme, ont permis de prendre en garantie plus de 3 000 dossiers en 2010, pour un encours total cumulé dépassant 620 M€.
 
@@ -1604,7 +1558,6 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 - 242 enveloppes accordées au titre de la garantie des cautions pour un montant de 1 150 M€, - 143 enveloppes accordées au titre de la garantie des préfinancements pour un montant de 100 M€.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 55 -->
 
 <!-- tableau id=p055-t154 pages=55 -->
 | RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |
@@ -1622,7 +1575,6 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1658,7 +1610,6 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 Appels en garantie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 114 57 -->
 
 <!-- tableau id=p057-t254 pages=57 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -1690,7 +1641,6 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1722,7 +1672,6 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 Appels en garantie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 114 59 -->
 
 <!-- tableau id=p059-t254 pages=59 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -1752,7 +1701,6 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1772,7 +1720,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 Appels en garantie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 114 61 -->
 
 <!-- tableau id=p061-t236 pages=61 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1791,7 +1738,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1830,7 +1776,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 63 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1860,7 +1805,6 @@ Action n°04 (74,27%)
 Action n°05 (0,43%)
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1889,7 +1833,6 @@ Le programme retrace les dépenses budgétaires qui découlent de la mise en jeu
 - Modalités de gestion du programme Le programme est piloté par le directeur général du Trésor. Il comporte deux budgets opérationnels de programme (BOP) : l’un confié au service des affaires bilatérales et de l’internationalisation des entreprises (crédits relatifs aux procédures gérées par Coface pour le compte de l’État et la stabilisation de taux Natixis), l’autre au secrétariat général de la DG Trésor (pour l’ensemble des autres procédures).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 65 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -1904,7 +1847,6 @@ ACTION n° 04 : Développement international de l’économie française
 ACTION n° 05 : Autres garanties
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1936,7 +1878,6 @@ Source des données : Coface.
 Pour concourir à une gestion équilibrée à moyen terme du risque pris par l’État au travers de ses garanties et ses promesses de garanties, tout en servant au mieux les besoins et la demande des entreprises, un équilibre doit être trouvé entre des prises en garantie sur des contreparties solides et celles prises sur des risques plus difficiles. Il s’agit d’éviter d’exposer l’État à la fois sur des risques qui pourraient être pris par le marché privé de l’assurance et sur des risques élevés susceptibles d’exposer l’État de manière trop importante sur le plan budgétaire. Même si les niveaux de primes facturées aux entreprises traduisent déjà les différentes qualités de risques garantis par l’État, un indice moyen pondéré de risque pays du portefeuille garanti et un indice moyen pondéré des flux de prise en garantie sur l’année constituent des indicateurs permettant de mesurer la politique de prise de risque de l’État. L’OCDE classe chaque année tous les pays en huit catégories de risques, du meilleur au plus dégradé. Une catégorie comprise entre 0 et 7 peut ainsi être associée à chaque prise en garantie effectuée par la Coface pour le compte de l’État. Ceci permet ensuite le calcul des indices moyens pondérés présentés dans l’indicateur n° 1. La cible d’un indice maintenu entre les niveaux 2 et 4,5 parait appropriée : les meilleures catégories OCDE doivent être prises en charge par le marché privé quand il le peut, et un indice trop élevé conduit à un risque budgétaire difficilement maîtrisable à moyen terme. Commentaires pour 2010 : L’indicateur appliqué au flux annuel de prises en garantie reflète une légère dégradation du risque en 2010 qui résulte d’une diminution relative des demandes vers les pays de catégories 0 à 3 (-6% du total des demandes par rapport à 2009), et a contrario une augmentation des demandes vers les pays de catégories 5 et 6 (+5% par rapport à 2009). Cette évolution n’est pas sans rapport avec le nouveau paysage économique résultant de la crise, caractérisé par la forte croissance des pays émergents et en conséquence leur forte demande.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 67 -->
 
 Synthèse sur l’objectif : L’objectif d’équilibre des risques pris en garantie est obtenu grâce à un flux annuel de bons risques, situés dans la partie basse de la fourchette de prévision. Cela traduit une prise de risque maîtrisée. OBJECTIF n° 2 : Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l’équilibre de la procédure
 
@@ -1978,7 +1919,6 @@ Source des données : Coface.
 Un des principaux critères de sélection des dossiers pour la garantie de change de la Coface est la concurrence au moment de la remise de l’offre. Le respect de cette condition permet à la Coface de mettre en place une stratégie de mutualisation des dossiers reposant sur la mise en place de couverture par des instruments financiers. L’indicateur « position nette réévaluée » permet de mesurer la performance des couvertures mises en place. Il représente la valeur au coût du marché du portefeuille de garanties (écart entre les couvertures mises en place et les obligations de paiements). L’indicateur « nombre d’entreprises bénéficiant d’une garantie de change » reflète l’attrait de ce produit vis-à-vis des exportateurs. Cet indicateur s’aligne sur l’objectif de réponse à la demande des entreprises, sous la contrainte d’une gestion prudente. Il peut cependant être impacté négativement par une baisse de la demande qui dépend du niveau des cours de change. Le nombre de petites et moyennes entreprises ayant eu recours à l’assurance change est également indiqué car celles-ci constituent une cible privilégiée de ce produit.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Commentaires pour 2010 : La position nette réévaluée (PNR) est en baisse sur l’année mais reste conforme aux objectifs d’une gestion à l’équilibre. Cette situation résulte d’une gestion maîtrisée de la procédure, grâce à des modèles statistiques permettant la mise en place de couvertures du risque de change adaptées. L’indicateur correspond au nombre d’entreprises ayant bénéficié d’une garantie de change. Il est légèrement en hausse en 2010. En effet, le nombre total d’entreprises passe de 112 à 113, mais reste sous la cible de 120. Le nombre de PME ayant utilisé cette procédure passe de 18 à 26, très largement au-dessus du niveau de la cible. Synthèse sur l’objectif : L’objectif de réponse à la demande des entreprises sous la contrainte d’une gestion à l’équilibre est atteint puisque la PNR est positive d’environ 24 M€. Les PME, qui constituent une population particulièrement sensible au risque de change (les produits de couverture du marché ne leur étant pas toujours accessibles), ont de plus en plus recours à la garantie de change. OBJECTIF n° 3 : Encourager les PME à prospecter les marchés extérieurs
 
@@ -2015,7 +1955,6 @@ Rapport entre la somme des chiffres d’affaires déclarés au cours de la péri
 Source des données : Coface.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 69 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2024,7 +1963,6 @@ L’assurance prospection donne lieu à l’ouverture annuelle de crédits éval
 En flux, le nombre de dossiers pris en garantie a diminué de 7% mais le nombre d’entreprises bénéficiaires en stock a progressé de 10% (6492 en 2009 à 7141 en 2010). Les réformes de l’assurance prospection, intervenues en 2008 et 2009 en vue d’une simplification de la procédure, d’une accélération des délais de traitement, d’une amélioration du produit (majoration de la quotité garantie pour les entreprises innovantes), et de l’association du système bancaire à la diffusion du produit, ont redynamisé cette procédure. La productivité de la Coface pour gérer la procédure a sensiblement progressé. L’objectif de traiter 50% des dossiers en moins de 48h est atteint. La Coface a en outre accepté une baisse de sa rémunération pour la gestion de l’assurance prospection (-4,7 M€ en 2009, -7 M€ en 2010). L’effet de levier s’est dégradé entre 2009 et 2010 (il passe de 20,1 à 16,0) mais cet indicateur est calculé sur les seuls contrats s’achevant au cours de l’année considérée (il est en cela un bon indicateur de la baisse de l’activité résultant de la crise économique qui a touché les PME et les ETI françaises y compris dans leur dimension internationale). Le taux de retour en revanche augmente et s’établit à 19,5 (contre 18,5 en 2009). Cette augmentation traduit une amélioration de l’intervention publique et une plus grande efficacité de la phase active de la prospection pendant laquelle la Coface intervient.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2061,7 +1999,6 @@ En flux, le nombre de dossiers pris en garantie a diminué de 7% mais le nombre 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 71 -->
 
 <!-- tableau id=p071-t184 pages=71 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2099,7 +2036,6 @@ En flux, le nombre de dossiers pris en garantie a diminué de 7% mais le nombre 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2143,7 +2079,6 @@ La dotation de cette action correspond aux appels en garantie au titre de la pro
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 73 -->
 
 Les crédits  budgétés sur cette action permettent le financement des appels en garantie au titre de trois catégories de prêts :
 
@@ -2162,7 +2097,6 @@ Au titre de l’année 2010, l’on enregistre les premiers sinistres de la gén
 - dans un second temps, d’une décote de leurs biens immobiliers. Afin de faire face à l’augmentation du niveau de la sinistralité et éviter que le fonds de roulement ne soit à un niveau inférieur à 3 M€ (niveau constaté en février 2006 lors de la liquidation du Fonds de Garantie à l’Accession Sociale à la propriété), deux abondements sont intervenus en 2010 : un abondement de 1 M€ courant octobre, puis un abondement de 1,36 M€ fin décembre. En raison du respect par les établissements bancaires du taux de sinistralité, la fraction 2010 de la créance conditionnelle liée à la reprise du fonds de garantie de l’accession sociale au 1er janvier 2006 a bien été payée, soit 22 882 031 €.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p074-t147 pages=74 -->
 - **Titre** : ACTION n° 03 : Financement des entreprises et industrie
@@ -2205,7 +2139,6 @@ Prêts octroyés avec la garantie de l’État : les dépenses liées à ces pro
 Les crédits inscrits sur cette action pour 2010 étaient destinés à couvrir les appels émis au titre des procédures de la COFACE  bénéficiant de la garantie de l’État (assurance crédit, assurance prospection, garantie de change et garantie du risque économique), ainsi que le dispositif de stabilisation des taux d’intérêt géré par Natixis.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 75 -->
 
 La consommation des AE et CP en 2010 correspond à la perte technique (après frais de gestion) des procédures déficitaires en 2009, du fait du calendrier budgétaire et de la difficulté pour la comptabilité de la Coface de fournir des chiffres, même provisoires, avant la fin de l’année. 1) Assurance crédit (sous-action n°01) : Conformément aux prévisions, cette procédure a été bénéficiaire, grâce à d’importantes récupérations (même si celles-ci enregistrent une baisse sensible), un niveau de primes perçues important et à un faible montant d’indemnisations. 2) Assurance prospection (sous-action n°02) : Le coût interne de la procédure est constitué du solde technique (indemnisations moins les récupérations et les primes), de la rémunération versée à la Coface au titre de la convention financière ainsi que de provisions pour impayés. Le coût de la procédure en 2009 s’est établi à 71,7 M€, somme versée en 2010 ; la progression de ce coût par rapport à 2009 reflète la demande croissante des entreprises en lien avec les réformes de début 2008 et de l’été 2009. 3) Garantie de change (sous-action n°03) : la procédure a été gérée à l’équilibre par la mise en place de couvertures et la mutualisation des risques. 4) Garantie du risque économique (sous-action n°04) : le coût de la procédure pour 2009 s’est établi à 4,4 M€, somme versée en 2010. Cette somme est sensiblement inférieure au budget prévisionnel du fait de décalages de paiement. 5) Stabilisation de taux d’intérêt Natixis (sous-action n°05) : cette sous-action, conformément aux prévisions, a été bénéficiaire. 6) Garantie du risque exportateur (sous action n°6) : la dépense s’est élevée à 6,4  M€. Cette procédure participe au financement du besoin en fonds de roulement des PME, et, à ce titre, voit sa sinistralité fortement corrélée au taux de défaillance des PME en France (qui a augmenté avec la crise). ACTION n° 05 : Autres garanties
 
@@ -2231,7 +2164,6 @@ La consommation des AE et CP en 2010 correspond à la perte technique (après fr
 La consommation (1608 €) correspond à une indemnisation versée à Natixis au titre de la mise en œuvre de la garantie sur les créances de prêts accordés au Congo et reprises par le Trésor public.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ##### Appels en garantie de la BEI
 
@@ -2248,7 +2180,6 @@ Une dotation de 4 M€ était prévue en 2010 pour couvrir les appels en garanti
 Au 31 décembre 2010, l’encours théorique global concerné par les garanties des États membres s’élève à 299,9 M€ soit un plafond d’engagement (hors intérêt et frais) de 83.3 M€ pour la France. Remarque : pour les prêts signés avant l'entrée en vigueur en juin 2008 de l'accord de Cotonou II. Lorsqu'une somme devient exigible au titre d'un contrat de financement et reste impayée pendant trois mois, la BEI prévient les États membres. Si ses démarches auprès de l'emprunteur sont infructueuses, la BEI appelle en garantie les États membres par lettre recommandée et demande le paiement de l'échéance impayée au titre du projet. Le paiement est dû dans un délai de deux mois après la demande faite par la Banque aux États membres. Lorsque l'État a effectué un paiement à la BEI, il est subrogé dans les droits et actions afférents audit paiement que la BEI possède sur l'emprunteur. Pour les prêts signés après l'entrée en vigueur en juin 2008 de l'accord de Cotonou II, une réserve pour perte est constituée au sein de la BEI. L'appel en garantie des États membres ne se fera : i) qu'en cas de dépassement des montants de cette réserve et ii) après trois ans en cas de non recouvrement des sommes par la BEI.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2010 Appels en garantie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 114 77 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2338,7 +2269,6 @@ Autres garanties
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLR 2010 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -2385,7 +2315,6 @@ Modalités de déversement
 MOYENS DE GESTION DE POLITIQUE ET MODALITES DE VENTILATION DES CREDITS Le programme « Appels en garantie de l’État » est constitué des crédits évaluatifs qui concourent à la mise en œuvre des dispositifs d’appels en garantie de l’État. Or, l’article 10 de la LOLF dispose que les crédits évaluatifs, et notamment ceux liés à la mise en jeu des garanties de l’État, sont ouverts sur des programmes distincts des programmes dotés de crédits limitatifs. Cette disposition fait obstacle à ce que soient rattachés au programme « Appels en garantie de l’État » les crédits de rémunération des personnels concourant à sa réalisation, qui sont, par nature, limitatifs.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2010 Appels en garantie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 114 79 -->
 
 La direction générale du Trésor (DGT) est responsable du programme « Appels en garantie de l’État », qui est cependant caractérisé par la diversité des intervenants prenant part à sa gestion :
 
@@ -2410,7 +2339,6 @@ La direction générale du Trésor (DGT) est responsable du programme « Appels 
 S’agissant des résultats de la CAC, il peut être observé que les ventilations croisées des dépenses de soutien ou polyvalentes entre les  programmes politique ou de soutien au prorata des ressources affectées à la réalisation de chaque action parait pertinente et que les écarts constatés en CAC s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversements.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLR 2010 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2454,7 +2382,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 # PROGRAMME 145
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2010 Programme n° 145 Épargne 83 -->
 
 #### PROGRAMME 145
 
@@ -2472,7 +2399,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2493,7 +2419,6 @@ calcul utilisée à l’occasion de la rédaction du PAP 2010 (ou 10,01% selon l
 Cela s’explique à la fois en raison du contexte économique (la crise économique ne favorisant pas la souscription d’un prêt immobilier), mais surtout en raison de taux d’intérêt des prêts d’épargne-logement encore moins compétitifs en 2010 qu’ils ne l’étaient en 2009, par rapport aux taux proposés par les banques en matière de prêts à l’habitat. En revanche, le troisième sous-indicateur relatif à la part des fonds libres consacrée au financement des prêts à l’habitat affiche un résultat (96,87%) supérieur à la valeur cible (93%), soulignant ainsi l’effort des banques en matière d’offres de prêts immobiliers.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 145 Épargne 85 -->
 
 Le secteur de l’assurance en général et de l’assurance vie en particulier ont été mis à contribution dans le cadre de la réduction des niches fiscalo-sociales, via la LFSS pour 2011 et la loi de finances 2011. En particulier, un prélèvement au fil de l’eau des prélèvements sociaux a été instauré pour les produits des compartiments euros des contrats dits « multisupports ». Cette mesure ne remet pas en cause le cadre fiscal d’ensemble de l’assurance vie, qui favorise la stabilité de l’encours de chaque assureur.  Cette stabilité permet la mise en place d’une allocation d’actifs diversifiée, avec une part très significative d’investissements qui financent les entreprises (en actions et en obligations). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2512,7 +2437,6 @@ Le secteur de l’assurance en général et de l’assurance vie en particulier 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Épargne Programme n° 145 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2551,7 +2475,6 @@ Le secteur de l’assurance en général et de l’assurance vie en particulier 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 87 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2582,7 +2505,6 @@ Le secteur de l’assurance en général et de l’assurance vie en particulier 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Épargne Programme n° 145 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2599,7 +2521,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 89 -->
 
 <!-- tableau id=p089-t236 pages=89 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2619,7 +2540,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Épargne Programme n° 145 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2654,7 +2574,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 91 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES9
 
@@ -2808,20 +2727,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Épargne Programme n° 145 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 91 -->
 
 [^9]: 9 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Épargne Programme n° 145 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 [^10]: 10 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 95 -->
 
 <!-- tableau id=p095-t137 pages=95 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -2837,7 +2752,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Épargne Programme n° 145 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2858,7 +2772,6 @@ Action n°01 (99,63%)
 Action n°02 (0,37%)
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 145 Épargne 97 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2889,7 +2802,6 @@ ACTION n° 01 : Épargne logement
 ACTION n° 02 : Instruments de financement du logement
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2935,7 +2847,6 @@ Mode de calcul :
 Le premier sous-indicateur est construit en effectuant la moyenne des marges des établissements de crédit sur les enveloppes de refinancement PLS, pondérée par leur poids dans l’enveloppe réservée à la Caisse des dépôts et consignations. Le second sous-indicateur est construit en effectuant la moyenne des marges des établissements de crédit sur les enveloppes de refinancement PSLA, pondérée par leur poids dans l’enveloppe réservée à la CDC.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 99 -->
 
 #### INDICATEUR 1.3 : Taux de transformation des dépôts d’épargne-logement en prêts
 
@@ -2962,7 +2873,6 @@ Le premier sous-indicateur est construit en rapportant l'encours des prêts d’
 Le résultat de l’indicateur 1.1 est une estimation au début du mois de février 2011. L’augmentation marquée de l’indicateur 1.1 par rapport à sa valeur de 2009 (et conformément à la prévision du PAP 2010) résulte de la conjonction de deux éléments : d’une part, le plafonnement à 162,8 Mds€ des encours sur livret A et livret de développement durable centralisés en 2010 au fonds d’épargne et d’autre part, la forte augmentation de l’activité de prêteur du fonds d’épargne à destination des organismes de logement social. La tendance observée les dernières années sur les encours de prêts au logement social s’accentue, avec une croissance marquée des prêts nouveaux, et devrait rester au moins aussi dynamique en 2011. Concernant le premier sous-indicateur de l’indicateur 1.2, on constate qu’après une hausse marquée de la marge moyenne en 2009 suite à la mise en place de collatéraux garantissant les prêts sur fonds d’épargne accordés aux banques pour refinancer le PLS, les marges sont revenues à des niveaux très faibles permettant au logement social de bénéficier d’un financement très attractif, en particulier pour des prêts pouvant atteindre 40 ans. Il en est de même pour les prêts sur fonds d’épargne - 2nd sous-indicateur - destinés à refinancer les PSLA dont la marge moyenne, après une légère hausse en 2009, est revenue à un niveau inférieur à celui de 2008, confirmant l’intérêt du secteur bancaire pour ce type de produit. Le résultat du premier sous-indicateur de l’indicateur 1.3 relatif au taux de transformation des dépôts d’épargne-logement en prêts d’épargne-logement s’élève en 2010 à 4,75% contre 5,61% au titre de l’année 2009 et 5,68% au titre de l’année 2008.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Les épargnants ont ainsi, de façon générale, moins mobilisé leur épargne à destination de prêts. Cette évolution à la baisse de 0,86 points de pourcentage entre 2009 et 2010, plus importante que celle constatée entre 2008 et 2009 (baisse de 0,07 points de pourcentage) est, comme en 2009, la résultante logique de mouvements ayant affecté le numérateur et le dénominateur de l’indicateur. Ainsi, le numérateur se caractérise par un encours global de prêts moindre (montants versés – montants remboursés) de 10,50 Mds€, soit -12,06% par rapport à 2009, conforté par une baisse conséquente du montant de prêts versés en 2010 par rapport à 2009 (soit -51,73%). Parallèlement, le dénominateur est marqué par des dépôts sur les plans et comptes d’épargne-logement en nette augmentation de +4,1% en 2010, (soit près de 8,12 Mds €), pour un montant total d’encours de PEL de 221,07 Mds€ contre 212,95 Mds€ en 2009. Ainsi, le contexte économique de 2010, sensiblement identique à celui de 2009, n’a pas incité les épargnants à retirer leurs liquidités du PEL, notamment au regard de son rendement intéressant par rapport aux autres produits d’épargne réglementés :
 
@@ -2995,7 +2905,6 @@ Source des données : direction des fonds d’épargne
 Mode de calcul : Pour les années 2009 et 2008, le résultat net est celui tel que publié dans les comptes annuels du fonds d'épargne ; en ce qui concerne le résultat 2010, il s’agit d’un montant prévisionnel communiqué par la Caisse des dépôts début décembre 2010.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 101 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3038,12 +2947,10 @@ Mode de calcul : L’indicateur est construit comme suit : le numérateur est le
 Concernant l’indicateur 3.1, le pourcentage est établi sur la base de données au 30 septembre 2010, faute de disposer à la date de rédaction du RAP 2010 des informations de même nature au 31 décembre 2010. La part de l’assurance-vie dans l’ensemble des placements financiers des ménages est stable, en dépit d’une très légère diminution, soit 39,3% contre environ 40,8% à fin 2009. Cette stabilité s’explique par l’attractivité du produit, apprécié pour sa rémunération satisfaisante, sa souplesse d’utilisation ainsi que son cadre fiscal en cas de détention sur un horizon de moyen-long terme. La concurrence entre les différents produits d’épargne et les anticipations économiques des ménages permettent quant à elles de comprendre, à caractéristiques inchangées, les variations de faible ampleur observées d’une année sur l’autre.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Concernant l’indicateur 3.2, le pourcentage est également établi sur la base de données au 30 septembre 2010. Les placements finançant les entreprises continuent d’occuper une part de plus en plus significative des portefeuilles des assureurs, soit 55% à la fin du 3ème trimestre 2010. L’adoption par les assureurs d’un style de gestion de long terme explique que, d’une année sur l’autre, la part de ces placements n’évolue que modestement (53% à fin 2009 par exemple). L’augmentation de 2 points est néanmoins notable et témoigne aussi bien de l’environnement des marchés financiers que de la capacité des assureurs, qui peuvent compter sur une certaine stabilité de leurs encours, à diversifier leurs placements financiers.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 103 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3072,14 +2979,12 @@ Si l’année 2010 fait apparaître, sur l’ensemble du programme 145 un niveau
 - l’ouverture, en conséquence, de crédits supplémentaires à hauteur de 83,06 M€ votés en loi de finances rectificative pour 2010 afin de couvrir une partie de la dépense restant due au titre de la gestion 2010, celle-ci ne pouvant être prise en charge à partir des crédits restant disponibles après règlement du report de charges à payer sur 2010. En 2009, alors même que 83,32 % des crédits avaient été consacrés au règlement du report de charges à payer au titre de 2008, aucun crédit supplémentaire venant s’ajouter aux crédits initiaux n’avait cependant été voté en fin d’année : ainsi seuls les crédits votés en loi de finances initiale étaient pris en compte au titre de l’exécution 2009. Enfin, la dépense comparée entre 2009 et 2010 n’est pas au premier chef révélatrice d’une évolution à la hausse ou à la baisse du niveau de primes versées aux épargnants ; elle est en revanche révélatrice du niveau de primes effectivement couvert en gestion au cours de chacune des deux années : or à ce titre, la dépense constatée en 2010 pour la gestion 2010 stricto sensu a permis de régler près de 84,31% du montant de primes dues au titre de cette année, tandis que seuls 21,2% du montant total des primes avaient été couverts en 2009. Ainsi, l’augmentation du niveau de la dépense n’est en aucun cas la résultante d’un phénomène conjoncturel caractérisé par une hausse en 2010 par rapport à 2009, du montant de primes versées par les établissements de crédits aux épargnants.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Au contraire, l’année 2010 a été marquée par une diminution très nette, de 30,8%, du montant de primes d’épargne-logement versées aux épargnants (soit 627,99 M€) par rapport au niveau de primes versées en 2009 (soit 907,66 M€), soit le niveau le plus bas jamais atteint depuis 2001.
 
 Après plusieurs années marquées par des niveaux élevés de dépenses, en raison notamment des réformes de l’épargne-logement intervenues en loi de finances pour 2006 et en loi de financement de la sécurité sociale pour 2006, le contexte économique et le taux de rémunération des plans épargne-logement, plus favorable que celui de l’ensemble des produits d’épargne réglementés, ont maintenu le PEL dans une logique de produit « refuge ».
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 105 -->
 
 <!-- tableau id=p105-t184 pages=105 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3117,7 +3022,6 @@ Après plusieurs années marquées par des niveaux élevés de dépenses, en rai
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3155,7 +3059,6 @@ Avec un niveau de dépenses établi à 626 378 €, soit en baisse de 9,3% et de
 En 2010, une partie des crédits non dépensés au titre des frais de gestion a été redéployée à hauteur de 123 622 € sur l’action 2 afin de palier le dépassement de crédits constatés au titre des prêts spéciaux du Crédit Foncier de France (prêts antérieurs à 1977 octroyés dans les DOM).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 107 -->
 
 <!-- tableau id=p107-t150 pages=107 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3182,7 +3085,6 @@ Compte tenu du niveau de taux de clôture de PEL tel qu’indiqué, il ne peut e
 - d’autre part, par la nette diminution de montant de prêts versés en 2010, soit 1,53 Md€, contre 3,17 Mds€ en 2009 (soit une diminution de 51%), ainsi qu’une diminution du montant de prêts accordés 1,40 Md€ en 2010), soit une diminution de 52% par rapport à 2009.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Plusieurs éléments peuvent expliquer ces évolutions à la baisse :
 
@@ -3216,7 +3118,6 @@ c) les taux réglementés des prêts PEL auxquels les générations de PEL post�
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 109 -->
 
 Les dépenses de fonctionnement (Titre 3) regroupent :
 
@@ -3247,7 +3148,6 @@ Foncier, - le versement d’une commission de gestion de 0,60% à la Compagnie d
 Comme précédemment, le dépassement constaté en exécution [2,96 M€, soit un dépassement de 0,2 M€ par rapport aux crédits ouverts (soit +9,6%)] est la conséquence de la restructuration des prêts ILM octroyés dans les DOM. Ainsi parmi les 36 prêts restructurés, 25 d’entre eux, éligibles à une bonification d’intérêts, ont fait l’objet d’une capitalisation d’intérêts à hauteur de 6 M€.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Le besoin non-budgété a été couvert :
 
@@ -3260,7 +3160,6 @@ Le besoin non-budgété a été couvert :
 - par la mise en œuvre de la fongibilité entre l’action 1 et l’action 2 à hauteur de 607 993 €.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 145 Épargne 111 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3329,7 +3228,6 @@ Instruments de financement du logement
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Épargne Programme n° 145 ANALYSE DES COÛTS PLR 2010 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -3374,7 +3272,6 @@ Le programme « épargne » supporte les crédits d’intervention assurant le f
 Les crédits des actions « état-major, médiation et politiques transversales », « promotion des politiques économiques, financières et de l’emploi» et « prestations d’appui et de support » du programme « conduite et pilotage des politiques économique et financière » ont été ventilés en 2010 dans les différents programmes de politique publique du ministère du budget, des comptes publics et de la fonction publique, d’une part et du ministère de l’économie, de l’industrie et de l’emploi d’autre part. Toutefois, notamment en application de recommandations du comité interministériel d’audit des programmes (CIAP), ne sont pas réparties les fonctions d’état major (cabinets ministériels, secrétariat général, agence des achats de l’État, médiateur, haut fonctionnaire de défense et de sécurité, agence du patrimoine immatériel de l’État (APIE) et service à compétence national TRACFIN), les fonctions de pilotage, le personnel mis à disposition d’autres administrations et les subventions versées dans le cadre de conventions à des organismes extérieurs qui ne participent pas au soutien des programmes de politique du MEIE ou du MBCPFP. De même les crédits des actions « expertise, audit, évaluation et contrôle » et « contribution au respect du droit et à la sécurité juridique » ne sont pas ventilés car leurs activités sont réalisées au profit d’une multitude de bénéficiaires et pour des montants trop peu significatifs pour présenter un enjeu en analyse des coûts. Les crédits ventilés dans le programme « épargne » correspondent au soutien des effectifs de la DGT contribuant à ce programme, répartis au prorata des ETP selon la même méthode que celle décrite supra pour la ventilation des crédits relatifs aux moyens de gestion sur l’action « épargne logement ANALYSE DES RÉSULTATS
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 145 Épargne 113 -->
 
 A ce stade, l’analyse des coûts du programme a permis de mettre en évidence le fait que pour des motifs d’optimisation de la gestion des ressources, les fonctions soutien qui concourent à sa mise en œuvre ont été rattachées à un programme exclu de son champ (« stratégie économique et fiscale »), qui concentre l’ensemble des moyens de la DGT. COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3403,7 +3300,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Épargne Programme n° 145 ANALYSE DES COÛTS PLR 2010 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
@@ -3424,7 +3320,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 # PROGRAMME 168
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2010 Majoration de rentes Programme n° 168 117 -->
 
 #### PROGRAMME 168
 
@@ -3440,7 +3335,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 <!-- /sommaire -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3463,7 +3357,6 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 - il n’existe plus d’objectifs de politique publique associés à ce programme puisque le dispositif est fermé.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 168 Majoration de rentes 119 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3498,7 +3391,6 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Majoration de rentes Programme n° 168 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3525,7 +3417,6 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 168 Majoration de rentes 121 -->
 
 <!-- tableau id=p121-t236 pages=121 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3544,7 +3435,6 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 (*) y.c. FDC et ADP
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Majoration de rentes Programme n° 168 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3578,7 +3468,6 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 168 Majoration de rentes 123 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3592,7 +3481,6 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Majoration de rentes Programme n° 168 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3601,7 +3489,6 @@ Le dispositif de majoration légale de rentes repose sur les organismes débiren
 ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 168 Majoration de rentes 125 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3626,7 +3513,6 @@ ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 Les dépenses du programme 168 sont obligatoires. L’État est en effet tenu, en application des dispositions légales et réglementaires, de rembourser aux sociétés d’assurance et aux mutuelles les majorations légales de rentes dont elles font l’avance pour le compte de l’État. Pour faire face à ses obligations, le responsable de programme a demandé la levée de la réserve de précaution ainsi qu’une ouverture de crédits supplémentaires. Le déblocage des crédits mis en réserve (5,7 M€ en AE et 6,1 M€ en CP) est intervenue à la mi-novembre 2010 et les crédits supplémentaires ont été ouverts à hauteur de 6,2 M€ en AE et de 5,8 M€ en CP par la loi de finances rectificative n°2010-1658 du 29 décembre 2010. Aussi, le paiement des majorations légales de rentes est intervenu en période complémentaire début janvier 2011 pour un montant global de 204,1 M€ en AE = CP. La prévision de dépenses du programme 168 est établie au regard des consommations des exercices précédents et de l’évolution du nombre de bénéficiaires par référence aux tables de mortalité applicables aux rentes viagères depuis 2007 (tables TGH05 et TGF05 homologuées en 2006). Une marge d’incertitude (de faible ampleur) sur le nombre de bénéficiaires demeure avec l’arrivée à la retraite de nouvelles générations de rentiers ayant souscrit un contrat avant le 1er janvier 1987 bénéficiant de majorations légales et avec la substitution de rentes à taux plein par des rentes de réversion. La gestion du programme 168 est unifiée depuis 2006 au sein de la Direction générale du Trésor qui centralise le traitement des demandes de remboursement des sociétés d’assurance et des mutuelles. Cette centralisation a permis d’optimiser la gestion du programme pour les bénéficiaires et l’État. Les demandes de remboursement ont émané de 33 sociétés d’assurance et de 12 mutuelles, et concernent 423 316 crédirentiers en 2010.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p126-t180 pages=126 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3661,7 +3547,6 @@ Les dépenses du programme 168 sont obligatoires. L’État est en effet tenu, e
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 168 Majoration de rentes 127 -->
 
 #### JUSTIFICATION PAR ACTION
 

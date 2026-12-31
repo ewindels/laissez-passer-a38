@@ -73,7 +73,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Politique des territoires Mission 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2008 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -113,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Politique des territoires Mission 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -140,7 +137,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2008 Aménagement du territoire Programme n° 112 11 -->
 
 ## PROGRAMME 112
 
@@ -161,7 +157,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -180,7 +175,6 @@ Les enjeux d’attractivité et de compétitivité, auxquels notre pays doit ré
 - L’accompagnement des mutations économiques : La DIACT anime depuis 2006 le réseau interministériel de veille territoriale sur les mutations économiques. Par ailleurs, elle prépare les décisions relatives aux contrats territoriaux et aux contrats de sites, en suit la mise en œuvre et participe à leur financement. L’objectif est d’intervenir le plus en amont possible et d’accompagner les territoires dans la conception de projets nouveaux créateurs d’activités diversifiées et d’emplois. Le rôle de l’AFII pour détecter des projets d’investissement et de reprise d’entreprise participe également à la réussite des politiques mises en œuvre dans ce domaine. La requalification urbaine des territoires est aussi un élément pris en compte dans les stratégies de reconversion.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 112 Aménagement du territoire 13 -->
 
 - Le renforcement de l’attractivité des territoires ruraux : Initiative majeure de l’année 2007, les pôles d’excellence rurale visent à appuyer les territoires ruraux dans leurs projets de développement en valorisant leurs atouts propres pour renforcer leur attractivité. L’année 2008 sera principalement marquée par le suivi de cette politique qui concerne 379 pôles et dont les premiers projets devraient pouvoir être évalués. Cette valorisation du potentiel des territoires ruraux sera aussi accompagnée par la mise en œuvre du volet territorial des contrats de projets et l’implantation des relais de services publics.
 
@@ -205,7 +199,6 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 - INDICATEUR 3.1 : Taux de suivi dans PRESAGE des crédits d’Etat engagés au titre des CPER - INDICATEUR 3.2 : Nombre de citations de rapports de la DIACT dans la presse et les rapports parlementaires - INDICATEUR 3.3 : Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l’observatoire des territoires
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -234,7 +227,6 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 112 Aménagement du territoire 15 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -263,7 +255,6 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -292,7 +283,6 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 112 Aménagement du territoire 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -320,7 +310,6 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## PRÉSENTATION DES DÉPENSES FISCALES1
 
@@ -418,15 +407,12 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que le chiffrage de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux » élargit la notion de « dépense fiscale » aux mesures dérogatoires applicables aux impôts directs locaux présentant un impact direct sur les ressources et les charges de l'État (mesures compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p020-t596 pages=20-21 -->
 - **Titre** : DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
@@ -467,7 +453,6 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 112 Aménagement du territoire 21 -->
 
 <!-- tableau id=p021-t524 pages=21-22 -->
 - **Titre** : DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
@@ -498,10 +483,8 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 112 Aménagement du territoire 23 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -525,7 +508,6 @@ Action n°02 (51,61%)
 Action n°04 (8,32%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aménagement du territoire Programme n° 112 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -542,7 +524,6 @@ La poursuite de ces orientations conduit la Délégation interministérielle à 
 - la politique européenne de cohésion : les fonds structurels européens, Fonds social européen (FSE), Fonds européen de développement régional (FEDER) financent la politique régionale de l’Union européenne visant à améliorer la compétitivité des régions d’Europe et à réduire les disparités économiques et sociales entre régions. Ils s’élèvent en France, pour la période 2007-2013, à 12,7 milliards d’euros. La DIACT assure le pilotage de leur mise en œuvre, en liaison avec la Commission européenne, les ministères concernés et les autorités locales de gestion. La DIACT est également partie prenante, avec le ministère de l’agriculture et de la pêche, du réseau rural français chargé de la mise en œuvre des actions de développement rural financées par le fonds européen agricole de développement rural (FEADER) qui se substitue au fonds européen d’orientation et de garantie agricole - section orientation (FEOGA).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 112 Aménagement du territoire 25 -->
 
 Enfin, les contrats de projet État - Région (CPER), qui ont succédé aux contrats de plan à compter du 1er janvier 2007, reposent sur un partenariat stratégique entre l’État et les régions autour des grands projets d’aménagement du territoire. Ils s’inscrivent dans la stratégie nationale de modernisation du pays afin d’améliorer l’attractivité du territoire et la compétitivité des grandes filières régionales porteuses d’emplois, de favoriser le développement durable des territoires et de renforcer la cohésion sociale et territoriale. Ils représentent un engagement financier de l’État de 12,741 Mds€ pour 2007-2013. La DIACT est en charge du pilotage interministériel de ces outils stratégiques.
 
@@ -557,7 +538,6 @@ ACTION n° 02 : Développement solidaire et équilibré des territoires
 ACTION n° 04 : Instruments de pilotage et d’étude
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aménagement du territoire Programme n° 112 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -582,7 +562,6 @@ L’action « attractivité économique et compétitivité des territoires » re
 - prépare les décisions relatives aux contrats de site et aux contrats de territoire, en suit la mise en œuvre et participe à leur financement. Une trentaine de sites en mutation industrielle fait actuellement l’objet d’un soutien spécifique de la part de l’État. La prime d’aménagement du territoire constitue le principal outil d’intervention de la DIACT en faveur de la création de richesse et d’emploi dans les territoires. Centrée sur les pôles de compétitivité et en appui des territoires confrontés à des mutations économiques, la PAT constitue le levier d’action des pouvoirs publics au bénéfice des projets porteurs d’emploi dans les territoires. Elle contribue également à l’accueil en France des projets internationalement mobiles dont l’intérêt dépasse la seule dimension locale. Depuis 1997, plus de 650 M€ ont été attribués, permettant d’accompagner 1 400 projets représentant près de 135 000 créations d’emplois prévisionnelles et plus de 20 milliards d’€ d’investissement. Dans le cadre d’une convention d’objectifs passée avec son opérateur, l’Agence Française pour les Investissements Internationaux, la DIACT contribue à la définition et à la mise en œuvre de la politique d’attractivité de la France et de ses territoires. L’AFII, à travers ses missions de prospection et d’animation, recherche à l’étranger des projets d’investissement et suit, en lien avec la DIACT et les partenaires territoriaux que constituent les agences régionales de développement, les modalités de leur implantation sur le territoire national, au regard, en particulier, des grandes politiques d’aménagement du territoire. Enfin, la DIACT soutient, en lien avec la direction générale de l’urbanisme, de l’habitat et de la construction ou la direction du tourisme, des opérations d’aménagement et d’urbanisme dont l’objet est de contribuer à l’attractivité et à la compétitivité des territoires concernés : à l’échelle d’une métropole comme Marseille pour le projet EUROMED qui contribue à redynamiser, sur les plans urbanistique, économique et social, son espace urbain central ou à celle d’une région comme le Languedoc-Roussillon pour laquelle la rénovation urbanistique de son littoral et la lutte contre les phénomènes naturels d’érosion contribuent à pérenniser son économie touristique. ACTION n° 02 Développement solidaire et équilibré des territoires
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 112 Aménagement du territoire 27 -->
 
 51,6 %
 
@@ -599,7 +578,6 @@ Cette action correspond aux grandes politiques d’aménagement du territoire qu
 -le Mont Saint-Michel : il s’agit de restaurer le caractère maritime de ce site exceptionnel afin de préserver son identité et de consolider son attractivité culturelle et touristique mondiale ; - le littoral aquitain : il s’agit de mettre en valeur la qualité de ce territoire dans une logique de développement durable et de préservation de son patrimoine naturel ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aménagement du territoire Programme n° 112 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 -Saint - Etienne : il s’agit d’impulser et de mettre en œuvre une politique de rénovation et de réhabilitation du centre urbain. Sont également prévues la valorisation et l’aménagement des sillons fluviaux, tels ceux de la Garonne et  du Rhône dans un cadre interrégional, adapté aux dimensions de ces espaces géographiques identifiés par leur dimension et leur caractère emblématique.
 
@@ -610,7 +588,6 @@ Cette action correspond aux grandes politiques d’aménagement du territoire qu
 Cette action regroupe les moyens de personnel, de fonctionnement et d’étude de la DIACT ainsi que les moyens mis en œuvre dans le cadre de l’assistance technique des programmes européens et de la coopération internationale. Hors études et assistance technique, le budget de fonctionnement de la DIACT représente 1,7 % des crédits du programme. La DIACT développe une activité d’étude et d’analyse destinée à éclairer les choix du Gouvernement et des décideurs publics en matière de stratégie territoriale et de politiques d’aménagement du territoire. La DIACT anime plusieurs groupes de prospective afin de percevoir les évolutions territoriales et mieux anticiper les évolutions nécessaires des politiques publiques. Les analyses et les études font l’objet, pour certaines, de publications. La DIACT mène aussi une action d’évaluation des politiques de l’Etat en matière d’aménagement du territoire, notamment celles financées par les crédits du programme. Il s’agit, en particulier, de l’évaluation des pôles de compétitivité et des services productifs locaux ainsi que de l’accent porté sur la dimension environnementale des projets, à travers la mesure de l’impact carbone notamment. L’observatoire des territoires a été mis en place au sein de la DIACT pour fournir des données actualisées sur l’évolution et la situation des territoires. Il constitue un centre de ressources au service de l’ensemble des acteurs de la politique d’aménagement du territoire. Le programme dispose de 148 équivalents temps plein (ETP) en 2008, chiffre stable par rapport à 2007. Nonobstant le transfert à la DIACT de plusieurs agents qui, avant 2007, étaient mis à disposition par d’autres programmes, une cinquantaine de cadres de différents ministères et établissements publics demeurent mis à disposition de la délégation.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 Aménagement du territoire 29 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -631,7 +608,6 @@ Cet objectif correspond à la politique mise en œuvre par la DIACT pour accroî
 Précisions méthodologiques Source de données : Certification, par les services instructeurs, relative au maintien des emplois primés lors du contrôle a posteriori prévu par le décret n° 2001-312 du 11 avril 2001 (ou le décret n°95-149 du 6 février 1995 pour les dossiers antérieurs à la publication du décret de 2001). Explications sur la construction : Rapport entre les créations d’emplois prévues dans les conventions d’attribution de la PAT et les emplois effectivement maintenus au moment du contrôle a posteriori (7 ans au plus après le début du programme). Lecture et pertinence : Le décret n° 2001-312 du 11 avril 2001 fait de la PAT un outil d’une intervention géographiquement ciblée sur les zones les plus fragiles et dont l’attribution est conditionnée au maintien et à la création d’emplois. L’indicateur proposé permet de suivre l’effet induit de la PAT en faveur de l’emploi et de vérifier la pertinence des choix de la Commission Interministérielle d’Aide à la Localisation des Activités (CIALA) au vu des résultats des décisions d’aide en termes d’emploi.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## INDICATEUR 1.2 : Pourcentage des dossiers de demande PAT pour lesquels le délai d’instruction est inférieur à 90 jours
 
@@ -658,7 +634,6 @@ Précisions méthodologiques : Source des données : DIACT Explications sur la c
 Précisions méthodologiques : Source des données : DIACT (grâce aux informations sur chaque appel à projet produites par la Direction Générale des Entreprises – MINEFE) Explications sur la construction : Rapport du nombre de projets de R&D collaboratifs retenus lors de l’examen des réponses aux appels à projets de l’année en cours (fonds interministériel commun dédié aux pôles de compétitivité, hébergé par le FCE) sur le nombre de projets de R&D collaboratifs déposés aux mêmes appels à projets. Lecture et pertinence : La DIACT, à travers son rôle de co-animateur du secrétariat du groupe de travail interministériel (GTI), a une mission d’animation nationale des pôles de compétitivité et de structuration des gouvernances (qu’elle finance pour partie) ; un fonctionnement efficace de ces gouvernances est donc un indicateur de l’efficacité des moyens, tant financiers qu’humains, engagés par la DIACT. Dans le PAP 2007, la cible avait été fixée sans référence puisque les premières données datent de 2006. Il apparaît que la cible n’est pas adaptée à la réalité ; la prévision a donc été revue à la baisse pour 2007, une progression étant néanmoins prévue pour 2008 par rapport à cette cible corrigée.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 Aménagement du territoire 31 -->
 
 ## INDICATEUR 1.4 : Nombre d’emplois prévus associés aux projets aboutis traités par l’AFII rapporté au nombre total d’emplois associés aux décisions d’investissement étranger en France
 
@@ -687,7 +662,6 @@ L’objectif est destiné à souligner l’importance que revêt la création d�
 Précisions méthodologiques : Indicateur créé en 2007
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 Source des données : DIACT – pôle mutations économiques Explications sur la construction : Rapport du nombre d’emplois créés dans le cadre du contrat de site ou de territoire comparé au nombre d’emplois inscrits dans l’objectif de création et de reprise d’emplois prévus au contrat. Lecture et pertinence : La mise en place de cet indicateur s’appuie sur la pratique de certains contrats de territoire ou de site, notamment les plus récents, dont l’objectif explicite est de pallier la détérioration de l’emploi dans un périmètre particulièrement affecté par la fermeture totale ou partielle d’une entité économique. L’attention principale se porte, en effet, sur le nombre d’emplois créés ou consolidés. Bien que la DIACT ne soit pas la seule entité qui assure la réalisation de cet objectif, elle coordonne, depuis janvier 2006, les actions mises en œuvre par l’Etat en faveur des territoires confrontés aux mutations économiques, notamment à travers les contrats de territoire ou de site. L’indicateur retenu vise à observer si le contrat de territoire ou de site remplit sa mission de catalyse des énergies au service de la reconstitution d’un tissu économique qui permet le maintien des habitants dans ce territoire et donc à apprécier la capacité de mobilisation par les signataires (Etat, collectivités, autres partenaires) du contrat.
 
@@ -716,7 +690,6 @@ Précisions méthodologiques : Source des données : INSEE Explications sur la c
 Précisions méthodologiques : Indicateur créé en 2008 Source des données : CNASEA Explication sur la construction : Somme des emplois déclarés par les maîtres d’ouvrage dans le cadre des demandes de subvention de projets portés par les pôles d’excellence rurale. Cet indicateur sera suivi par le CNASEA dans PRESAGE. Lecture et pertinence : L’indicateur proposé est limité aux emplois directs et ne recouvre donc pas l’ensemble de l’impact des pôles en termes d’emplois.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 Aménagement du territoire 33 -->
 
 ## OBJECTIF n° 3 : Concevoir et piloter l’action publique en matière d’aménagement du territoire
 
@@ -747,7 +720,6 @@ Précisions méthodologiques : Indicateur créé en 2008 Source des données : D
 Précisions méthodologiques : Source des données : DIACT et prestataire extérieur Explications sur la construction : Tri sur mots clef et comptage Lecture et pertinence : Cet indicateur mesure l’audience et la notoriété des travaux de la DIACT. Par rapport aux PAP 2006 et 2007, la cible a été revue en prenant en compte la réalisation 2006. En effet, il apparaît que nonobstant une audience importante de la DIACT auprès des acteurs de l’aménagement du territoire, les dossiers traités par la DIACT sont souvent portés, compte tenu de leur enjeu politique,  par la communication gouvernementale et celle des ministres concernés que l’indicateur ne mesure pas puisqu’il est exclusivement ciblé sur la DIACT.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## INDICATEUR 3.3 : Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l’observatoire des territoires
 
@@ -762,7 +734,6 @@ Précisions méthodologiques : Source des données : DIACT et prestataire extér
 Précisions méthodologiques : Source des données : DIACT – Observatoire des territoires Explications sur la construction : Somme du nombre de cartes visualisées et du nombre de fichiers de données téléchargés. Lecture et pertinence : L’indicateur proposé permet de mesurer, à partir des outils centraux du site que sont les cartes et les fichiers de données, l’intensité et l’utilisation de celui-ci. Malgré des résultats supérieurs à la prévision en 2006, la prévision 2007 a été maintenue au niveau initialement défini. En effet, la préparation des CPER et des programmes opérationnels européens en 2006 a entraîné une fréquentation exceptionnellement élevée de l’observatoire. Le résultat 2006 traduit, au-delà de la notoriété de l’observatoire, cet aspect conjoncturel qui ne devrait pas se reproduire en 2007 et 2008.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 112 Aménagement du territoire 35 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -803,7 +774,6 @@ La DIACT comprend 196 agents, dont :
 - 96 agents titulaires : 41 de catégorie A, 12 de catégorie B et 43 de catégorie C, - 54 agents non titulaires : 44 de catégorie A, 9 de catégorie B et 1 de catégorie C, - 46 agents mis à disposition : 39 de catégorie A, 2 de catégorie B et 5 de catégorie C. La répartition du plafond d’emplois (148 ETPT) est la suivante : -84 ETPT de catégorie A, -21 de catégorie B, -43 de catégorie C.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Dans le cadre du rattachement du programme au Ministère de l’écologie, du développement et de l’aménagement durables, la répartition des catégories d’emplois a été modifiée dans un souci d’harmonisation. L’ancienneté moyenne des agents de catégorie A est de 6 ans, celle des agents de catégorie B de 14 ans et celle des C de 15,5 ans. Le coût moyen indiciaire et indemnitaire (y compris cotisations sociales employeur mais hors contributions au compte d’affectation spéciale « pensions » et hors catégorie 23) d’un agent de catégorie A est de 63 823 €, de catégorie B de 37 189 € et de catégorie C de 29 352 €. HYPOTHESES DE SORTIES 4 départs dont 1 départ définitif est prévu pour la catégorie A, au titre d’un départ en retraite, à la date du 01/01/2008. Son coût indiciaire et indemnitaire hors charges sociales et hors catégorie 23 est de 45 107 €. HYPOTHESES D’ENTREES 4 entrées sont prévues pour la catégorie A, correspondant à 4 recrutements externes de titulaires à la date moyenne du 01/01/2008. Leur coût moyen indiciaire et indemnitaire hors charges sociales et hors catégorie 23 est de 57 160 €. 1 entrée est prévue pour la catégorie B, au titre d’un recrutement externe de titulaire à la date du 01/01/2008. Son coût indiciaire et indemnitaire hors charges sociales et hors catégorie 23 est de 29 158 €.
 
@@ -838,7 +808,6 @@ Le programme Aménagement du territoire comprend 148 ETPT répartis dans l’act
 En plus de ces activités, le Service des Ressources Humaines s’occupe de la gestion de la masse salariale, de la gestion du temps pour l’ensemble des personnels de la DIACT (congés et horaires de pointage).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 112 Aménagement du territoire 37 -->
 
 ## ÉLÉMENTS SALARIAUX
 
@@ -881,7 +850,6 @@ Le montant de l’allocation pour perte d’emploi est estimé à 109 956 €. L
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p038-t132 pages=38 -->
 - **Titre** : Génération CPER 2007-2013
@@ -908,7 +876,6 @@ Le montant de l’allocation pour perte d’emploi est estimé à 109 956 €. L
 Les engagements CPER : En 2008, les AE prévues pour les engagements CPER correspondent à la couverture, pour la deuxième année, des engagements pris dans le cadre des contrats de projets 2007-2013. En ce qui concerne les CP, 75% des CP réservés pour les CPER devraient permettre de couvrir les engagements pris antérieurement au titre des contrats de plan 2000-2006. Au total, la couverture des engagements CPER représente 43,5% des AE et 45,8% des CP du programme « aménagement de territoire » en 2008. Les engagements du Gouvernement : Sont regroupés sous cette rubrique tous les engagements pris par le Gouvernement au titre du fonds national d’aménagement et de développement du territoire (FNADT) soit en comité interministériel d’aménagement et de compétitivité du territoire (CIACT), soit en dehors de ce cadre. Pour 2008, les crédits prévus à ce titre correspondent à 29,5% des AE et 35,2% des CP du programme.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 112 Aménagement du territoire 39 -->
 
 <!-- tableau id=p039-t173 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -931,7 +898,6 @@ Les engagements CPER : En 2008, les AE prévues pour les engagements CPER corres
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -964,7 +930,6 @@ Dans le cadre de l’instruction des demandes de prime d’aménagement du terri
 Il est prévu une subvention pour charges de service public destinée à l’Agence Française pour les Investissements Internationaux (AFII) d’un montant de 7,8 M€ en autorisations d’engagement et en crédits de paiement. Cette subvention ne couvre qu’une partie des dépenses de l’AFII qui perçoit également une subvention pour charges de service public à partir du programme « Développement des entreprises, des services et de l’activité touristique » (15 M€). Le total des crédits d’État prévus pour l’agence en 2008, s’élève donc à 22,8 M€. Une convention d’objectifs et de moyens à moyen terme a été signée entre l’AFII et les ministres de tutelle en janvier 2006. Elle est complétée par une convention d’application signée entre la DIACT et l’AFII. La subvention versée à l’AFII lui permet de couvrir ses dépenses de personnel et de fonctionnement ainsi que des dépenses liées à son action de promotion de la France et de prospection à l’international. L’AFII étant opérateur principal du programme aménagement du territoire, la répartition de ses dépenses et leur justification figurent dans la rubrique du projet annuel de performance prévue pour la présentation détaillée de l’opérateur.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 112 Aménagement du territoire 41 -->
 
 <!-- tableau id=p041-t154 pages=41 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1004,7 +969,6 @@ Les crédits d’intervention de cette action couvrent :
 Il est prévu que les engagements de l’année 2008 créent un besoin de CP de 34 M€ en considérant que les projets réalisés partiellement ou abandonnés, pour des raisons de stratégie d’entreprise ou de conjoncture économique, génèrent un taux de chute estimé à 15% des besoins par rapport à l’engagement initial. La durée de vie moyenne d’un projet est actuellement d’environ 6 à 7 ans ce qui explique l’étalement de la couverture des engagements antérieurs.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p042-t116 pages=42 -->
 | Prime d’aménagement du territoire | Titre 6 - catégorie 2 |
@@ -1038,7 +1002,6 @@ Engagements du Gouvernement : Les actions prévues au titre des engagements du G
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 112 Aménagement du territoire 43 -->
 
 Engagements CPER : Les crédits prévus pour des engagements CPER sont estimés à 36 M€ en AE et 60 M€ en CP. Les AE correspondent aux opérations prévues dans les nouveaux contrats de projets dont l’attractivité est un des axes prioritaires. En ce qui concerne les CP, 5 M€  sont prévus pour des engagements de l’année, soit un taux de couverture de près de 15%, et 55 M€ pour couvrir des engagements pris les années antérieures dont 9 M€ au titre des contrats de projets et 46 M€ au titre des engagements en cours des contrats de plan 2000-2006. L’augmentation importante des crédits CPER, notamment en AE, est principalement due au transfert vers cette action d’opérations relevant précédemment de l’action 3 du programme supprimée pour une meilleure lisibilité, conformément aux recommandations du comité interministériel d’audit des programmes (CIAP). Sont notamment intégrés à cette action :
 
@@ -1080,7 +1043,6 @@ Les crédits d’intervention de cette action couvrent :
 -les engagements au titre des contrats de projets Etat-Régions (2007-2013); - les engagements du Gouvernement, notamment les décisions  prises en CIACT; - le soutien au réseau de la DIACT, l’association Entreprise Territoire et Développement et les autres organismes qui contribuent aux politiques relevant de cette action ; Ces crédits correspondent à 148,4 M€ en autorisations d’engagement et 216,4 M€ en crédits de paiement. Engagements CPER : la demande d’AE pour les engagements CPER est destinée aux opérations des contrats de projets 2007-2013 qui s’inscrivent dans la priorité d’équilibre entre les territoires, notamment dans les domaines de la modernisation des équipements collectifs, du développement des réseaux TIC, de la gestion durable des territoires, du renforcement de leur attractivité. Sont notamment inscrits dans cette action toutes les actions prévues dans les conventions interrégionales concernant le développement des massifs ou des sillons fluviaux qui représentent un montant de 154 M€ de FNADT sur 7 ans. Parmi les autres domaines relevant de cette action figurent également le développement numérique des territoires (72 M€ sur 7 ans), le développement des services au public (43 M€ sur 7 ans), le développement des agglomérations et des métropoles (149 M€ sur 7 ans). Pour les CP, 13 M€ sont réservés pour la couverture des engagements de l’année, soit 15% de ces engagements, le reste des CP est destiné à la couverture des engagements antérieurs dont 16 M€ pour les contrats de projets et 84 M€ pour les opérations non terminées des contrats de plan État-Régions 2000-2006.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p044-t239 pages=44 -->
 | Engagements CPER | Titre 6 catégorie 1 | Titre 6 catégorie 2 | Titre 6 catégorie 3 | Titre 6 catégorie 4 | Total |
@@ -1105,7 +1067,6 @@ Engagements du Gouvernement : Les crédits demandés pour les décisions du Gouv
 Réseau DIACT : Le soutien au réseau est prévu à hauteur de 2,4 M€ en AE et CP. Ces crédits comprennent notamment la subvention à l’association Entreprises, territoires et développement (ETD) dont la DIACT a accompagné la restructuration en 2005 et 2006. Cette association, dont les moyens ont été réduits dans le cadre d’un resserrement de son budget et d’un recentrage de ses missions, contribue étroitement aux politiques mises en œuvre par la DIACT dans les territoires, par la diffusion d’informations et des actions de suivi, d’analyse et d’évaluation. Le soutien de la DIACT à l’association est stabilisé depuis deux ans. ETD a notamment fait bénéficier la DIACT de ses capacités d’expertise dans la mise en place des pôles d’excellence rurale et l’organisation d’assises de l’ingénierie. Le partenariat entre la DIACT et ETD doit faire l’objet d’une convention pluriannuelle en 2008.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 112 Aménagement du territoire 45 -->
 
 <!-- tableau id=p045-t164 pages=45 -->
 - **Titre** : ACTION n° 04 : Instruments de pilotage et d’étude
@@ -1131,7 +1092,6 @@ Réseau DIACT : Le soutien au réseau est prévu à hauteur de 2,4 M€ en AE et
 Les crédits de cette action couvrent la totalité des dépenses de fonctionnement liées à l’activité de la DIACT. Ils concernent le site parisien ainsi que le fonctionnement des six commissariats des massifs. Ces crédits correspondent à 4,6 M€ en autorisations d’engagement et en crédits de paiement dont 1,4 M€ prévus pour le loyer des locaux occupés par la DIACT à Paris. Les économies de gestion générées par l’implantation sur un nouveau site ont permis de réduire la part des dépenses de fonctionnement dans le budget de 150 000 €. Les dépenses de fonctionnement courant (frais de déplacement, fournitures diverses,  correspondance, documentation, réceptions,…). sont évaluées à 1,8 M€. Les travaux d’impression liés aux activités d’études s’élèvent à environ 200.000 €. Les dépenses d’informatique et de télécommunications (applications métiers, systèmes, serveurs, réseaux…) sont estimées à 900.000 euros en 2008. Ces dépenses intègrent également celles liées à l’observatoire des territoires. La part relative à la maintenance et au développement des différents sites Internet gérés ou pilotés par la DIACT s’élève à environ 30 % de ce montant. 25 % du budget informatique devraient être consacrés à la maintenance, à la sécurisation et à l’entretien des réseaux et de son système d’information. En termes de projets informatiques, la DIACT va assurer la mise en œuvre et l’adaptation  des outils conçus en 2006 et 2007, en lien avec PRESAGE, pour améliorer le suivi qu’il s’agisse du programme aménagement du territoire ou des CPER. Le recours à des prestataires externes à l’administration fait systématiquement l’objet de publicité et de mise en concurrence que ce soit pour les projets informatiques comme pour l’achat des autres prestations de fonctionnement ou d’études. En ce qui concerne PRESAGE, le choix du CNASEA était incontournable dans la mesure où il s’agissait d’une évolution et d’une extension du produit conçu pour les programmes européens et que cet établissement dispose désormais d’un savoir-faire exclusif dans la gestion de ce dossier. Le coût du développement spécifique aux CPER a été partagé entre l’ensemble des ministères concernés au prorata du poids représenté par les crédits de cahque ministère dans les CPER. La part de la DIACT est ainsi évalué à 888 000 € sur 9 ans, soit 98 700 € par an. Rapportées à l’effectif employé à la DIACT, les dépenses de fonctionnement, loyer compris, représentent un peu moins de 26 000 € par personne et par an. En effet, outre les 148 ETPT qui figurent au programme aménagement du territoire, 46 personnes sont mises à disposition de la DIACT par d’autres ministères. Les frais liés à leur activité sont pris en charge par le programme « aménagement du territoire ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## ETUDES ET EVALUATION
 
@@ -1158,7 +1118,6 @@ Les dépenses d’investissement correspondent aux quelques dépenses de fonctio
 Assistance technique des programmes européens : Les crédits nécessaires pour assurer la contrepartie de l’assistance technique des programmes européens correspondent à 5,8 M€ en AE comme en CP. Ces crédits sont nécessaires notamment pour assurer la couverture des salaires des personnes qui, dans des organismes comme le CNASEA, assurent cette activité d’assistance technique. En 2008, les crédits seront utilisés à la fois pour l’assistance technique des programmes en cours et pour celle des programmes de la génération précédente dont les actions peuvent se poursuivre jusqu’au 31/12/2008. Depuis le printemps 2007, le nouveau logiciel PRESAGE est opérationnel. L’outil a été adapté pour pouvoir suivre conjointement non seulement les programmes européens mais également les CPER, ce qui facilitera la gestion des opérations co-financées et permettra un pilotage plus fin des programmes tout en assurant un partage de l’information tant au bénéfice des ministères que des préfectures et des services déconcentrés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2008 OPÉRATEURS Programme n° 112 Aménagement du territoire 47 -->
 
 # OPÉRATEURS
 
@@ -1199,7 +1158,6 @@ L’AFII dispose aussi jusqu’en 2007 de 7 emplois mis à disposition par l’E
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aménagement du territoire Programme n° 112 OPÉRATEURS PLF 2008 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1223,7 +1181,6 @@ L’ Agence française pour les investissements internationaux (AFII), créée p
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2008 OPÉRATEURS Programme n° 112 Aménagement du territoire 49 -->
 
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
@@ -1255,7 +1212,6 @@ L’ Agence française pour les investissements internationaux (AFII), créée p
 En 2008, les emplois qui, les années précédentes, étaient mis à disposition par le programme 134, ont été transférés à l’AFII, le programme 134 intégrant à sa subvention 2008 les crédits nécessaires à la budgétisation de ces emplois par l’AFII.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aménagement du territoire Programme n° 112 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1312,7 +1268,6 @@ Instruments de pilotage et d’étude
 Instruments de pilotage et d’étude
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 112 Aménagement du territoire 51 -->
 
 <!-- tableau id=p051-t171 pages=51 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1344,7 +1299,6 @@ Au sein du programme « Aménagement du territoire », l’action « Instruments
 Les crédits déversés par le programme « Coordination du travail gouvernemental » ont été répartis entre les deux premières actions du programme au prorata des crédits gérés au niveau déconcentré par les BOP du programme. Au sein du programme, les crédits de l’action « Instruments de pilotage et d’étude » sont ventilés dans les deux autres actions du programme, à l’exception des crédits d’études et des crédits de personnels et de fonctionnement dédiés à l’activité d’études et d’évaluation. En ce qui concerne le personnel, les crédits ont été répartis en fonction du temps passé par les 148 ETPT de la DIACT dans les différentes actions du programme. Pour les crédits de fonctionnement, il a été tenu compte des agents mis à disposition de la DIACT : les crédits ont donc été  ventilés au prorata des 148 ETPT de la DIACT et des 45 ETPT mis à disposition. Les crédits d’assistance technique nécessaires à la gestion des programmes européens ont été déversés dans l’action « développement solidaire et équilibré des territoires ».
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2008 Interventions territoriales de l’État Programme n° 162 53 -->
 
 ## PROGRAMME 162
 
@@ -1361,7 +1315,6 @@ Les crédits déversés par le programme « Coordination du travail gouvernement
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Interventions territoriales de l’État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1374,7 +1327,6 @@ Les crédits déversés par le programme « Coordination du travail gouvernement
 Le programme des interventions territoriales de l’Etat (PITE) est un programme expérimental. Il comprend en 2008 sept actions adossées à des plans interministériels territorialisés, bénéficiant d’une inscription initiale au PITE de 3 ans (2006/2008). Le PITE a été créé pour expérimenter les conditions dans lesquelles la mise à disposition d’une enveloppe unique de crédits fongibilisés aux préfets responsables de chaque action, permettrait d’accélérer la réalisation de ces plans gouvernementaux caractérisés par trois critères : un enjeu territorial majeur (attesté par l’inscription de l’action dans le PASER), la coordination d’une pluralité de programmes, et la rapidité d’action (réponse à un risque de contentieux avec l’Union européenne – nitrates en Bretagne par exemple, ou accélération d’un plan complexe - PEI Corse, par exemple). La fongibilité permet au préfet de bénéficier d’une souplesse de programmation sur l’enveloppe qui lui est déléguée, puisqu’il n’a pas à se limiter pour la réalisation d’une opération qui deviendrait prioritaire, au montant du versement du programme contributeur d’origine qui a abondé le PITE. Chaque préfet de région concerné se voit déléguer, dès le début de la gestion, la totalité des crédits ouverts en loi de finances initiale, à l’exception des crédits mis en réserve. Il a ensuite la possibilité de modifier en cours de gestion l’affectation des crédits prévue initialement pour la porter, le cas échéant, sur les opérations devenant prioritaires. En volume global, l’exercice de la fongibilité entre programmes a représenté, en 2006, 21,7 % du volume global des autorisations engagées et  26,1 % des crédits de paiement consommés. La contrepartie de la fongibilité réside dans la traçabilité des crédits. Chaque responsable de programme qui contribue au PITE doit pouvoir connaître l’utilisation exacte qui a été faite des crédits qu’il a mis à la disposition du programme. En effet, au terme d’un cycle de temps pertinent, propre à chaque action (durée de l’inscription au PITE ou durée de la convention pluriannuelle qui porte le plan gouvernemental par exemple), un équilibre doit être rétabli entre les programmes dont les opérations auraient bénéficié de la fongibilité et ceux qui n’auraient pas vu se réaliser leurs opérations au niveau de leur contribution. Un suivi précis de ces mouvements est effectué par les préfets responsables des BOP. Il est retracé dans leurs comptes-rendus trimestriels de gestion.  Ce suivi est amélioré pour l’exercice 2008 par la mise en place dans chacune des régions concernées, d’une gestion du PITE sur le logiciel PRESAGE, mise en œuvre à compter de septembre 2007. Ce système d’information dont l’utilité a été éprouvée dans la gestion des fonds européens, traite également désormais des contrats de projet Etat-région (CPER) et du suivi de certains BOP du ministère de l’écologie, du développement et de l’aménagement durables.  L’utilisation de PRESAGE facilitera le pilotage local des actions mais également, au travers des possibilités de restitution d’informations permises par cet outils, améliorera encore sa gouvernance nationale et l’information des ministères contributeurs. Pour 2008, un autre objectif stratégique du programme est de parfaire l’équilibre entre la gestion fongibilisée et déconcentrée des crédits et le plein investissement des ministères référents des actions dans le dialogue de gestion avec les préfets et dans le volet « performance » proprement dit du programme. Il s’agit de prolonger les progrès substantiels enregistrés  dans la collégialité de l’élaboration du PITE pour l’exercice 2008. En effet, les ministères dont les programmes contribuent à l’alimentation du PITE ne sont pas dessaisis de leurs responsabilités relatives à la conduite des politiques publiques financées. D’une part, parce que les contributions sont annuelles et révisables et d’autre part, parce que les ministères principalement intéressés par la conduite d’une action, appelés ministères référents, conservent la direction politique de l’action (dialogue de gestion, fixation des objectifs). Enfin, un troisième objectif général du programme, pour 2008, est de préparer les conditions de l’évaluation la plus complète de l’expérimentation dont il est la traduction. S’agissant des objectifs du programme, la composition même du PITE, fait de l’adjonction de « mini-programmes » étanches financièrement et indépendants les uns des autres, complique la fixation d’objectifs et indicateurs réellement transversaux au programme. Dès lors, l’option retenue au lancement du programme en 2006 a été de choisir un objectif associé à un indicateur pour chaque action. Ces couples objectif/indicateur constituent les objectifs et les indicateurs du programme. Dans la continuité des améliorations apportées au volet performance du programme en 2007, suite aux observations du Parlement, de nouveaux ajustements sont présentés dans la partie consacrée à la description des objectifs et indicateurs du programme. Signalons simplement ici que la convergence croissante des priorités des actions 3 et 7 du programme ont conduit à la fusion de leurs objectifs après celle de leurs indicateurs en 2007 et donc à la disparition d’un objectif du programme. Les priorités traduites par les objectifs et indicateurs traduisent directement les principaux enjeux de chaque action, en 2008. Action 1 « Le Rhin et la bande rhénane » : le choc conjoncturel constitué par la baisse brutale d’activité du port de Mulhouse en 2006 oblige à revoir fortement les ambitions de développement du trafic intermodal. L’enjeu majeur de cette action en 2008 est le lancement effectif des opérations sur les ports conteneurs. Action 2 « Eau et agriculture en Bretagne » : l’enjeu spécifique de l’année 2008, en plus de la poursuite de l’amélioration générale de la qualité des eaux en Bretagne, porte sur la mise en œuvre du « plan nitrate » notifié à la Commission européenne le 10 mai 2007 et destiné à améliorer significativement et rapidement la qualité des eaux brutes sur les 9 derniers bassins versants qui ne respectent pas les normes européennes de teneurs en nitrates des eaux brutes. Ce plan exceptionnel, mobilisant 65 millions d’euros sur 5 ans doit permettre cette mise  à niveau d’ici au 31 décembre 2009. Les moyens financiers de ce plan sont mis en place sur le PITE, essentiellement sur 2007 et 2008. Tous les services de l’Etat sont mobilisés avec la profession agricole et les collectivités territoriales pour atteindre l’objectif fixé par la Commission européenne au travers d’un panel de mesures diversifiées et d’un accompagnement individualisé des agriculteurs concernés. Action 3 « Plan Loire grandeur nature » : l’enjeu de l’année 2008 est la montée en puissance du contrat de projet interrégional et du Programme opérationnel interrégional européens qui structurent pour la période 2007/2013 la troisième phase du Plan Loire. Action 4, « PEI Corse » : après 2007, année de transition, l’année 2008 sera la première année pleine d’exécution de la deuxième convention d’application du programme exceptionnel d’investissements. L’exécution de la première convention d’application a été satisfaisante à ce jour. Au 31 décembre 2006, le montant total de la programmation s’élevait à 486,8 M€, soit 5 M€ de plus que le total prévu dans la convention. Le taux d’engagement de la part revenant à l’État s’établissait à 80 % au 25 juin 2007, et le taux de mandatement atteignait 30% à la même date. Or, l’ambition de la deuxième convention, signée le 3 mai 2007 se traduit par un montant global de 1051 M€ d’opérations sur 7 ans (2007/2013), soit une augmentation de 25 % du rythme de programmation observé entre 2002 et 2006. Ces chiffres traduisent l’enjeu du PEI. Limité dans le temps, le programme exceptionnel d’investissements entend s’appuyer sur la mobilisation des acteurs locaux. Il s’inscrit dans un échéancier d’exécution dont le respect constitue un des éléments clefs de sa réussite. Avec un taux de réalisation des opérations à 3 ans qui a atteint 66% en 2006 pour une cible de 35%, l’effet d’accélération du mode de financement du PEI, d’abord sur la ligne budgétaire unique (LBU) du ministère, puis sur le PITE, en 2006, apparaît clairement. Action 5, « Filière bois en Auvergne et Limousin » : l’enjeu principal de l’action, en 2008, sera d’une part d’achever l’exécution des opérations engagées avant la mise en œuvre du PITE, et d’autre part d’assurer la montée en puissance des actions nouvelles, en coordination étroite avec les politiques complémentaires mises en œuvre à l’échelle du
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Interventions territoriales de l’État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 Massif Central dans le cadre de la convention interrégionale Massif Central (CIMAC) et du programme opérationnel européen Massif central (POMAC) pour la période 2007/2013. Actions 6 « Marais poitevin » : l’enjeu prioritaire reste celui du maintien et de la reconquête des surfaces de prairies, dans un contexte marqué par une attractivité moindre des mesures agro-environnementales proposées par l’Etat aux exploitants agricoles à cause de la forte hausse des cours des diverses cultures. Action 7 « Plan Durance » : les enjeux particuliers de 2008 concernent l’accélération de la réalisation des opérations hydrauliques, la conduite d’un programme ambitieux de travaux de protection contre les inondations (en particulier sur la digue palière  à Avignon  et l’élaboration des documents d’objectifs (DOCOB) des sites Natura 2000. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1403,7 +1355,6 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 - INDICATEUR 6.1 : Surface des prairies dans la zone du marais poitevin
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 162 Interventions territoriales de l’État 57 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1440,7 +1391,6 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Interventions territoriales de l’État Programme n° 162 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1475,7 +1425,6 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 162 Interventions territoriales de l’État 59 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1512,7 +1461,6 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Interventions territoriales de l’État Programme n° 162 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p060-t237 pages=60 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1535,7 +1483,6 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 162 Interventions territoriales de l’État 61 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1571,7 +1518,6 @@ Action n°06 (7,02%)
 Action n°07 (4,95%)
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1588,7 +1534,6 @@ Le ministère de l’intérieur, de l’Outre-mer et des collectivités territor
 - son pilotage obéit à des règles particulières entre le responsable du programme qui assume la responsabilité de sa gestion et le ministère désigné référent, responsable “ politique ” de l’action.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 162 Interventions territoriales de l’État 63 -->
 
 L’action 1, présentée par le préfet de région Alsace, “ Le Rhin et la bande rhénane ” vise à améliorer l'efficacité du transport fluvial, la maîtrise des risques liés à l'inondabilité, à la navigation, à préserver la biodiversité et à développer les projets transfrontaliers. L’action 2, présentée par le préfet de région Bretagne, “ Eau - Agriculture en Bretagne” s'attache à améliorer la qualité de l'eau en incitant les agriculteurs et les autres acteurs économiques à supprimer les atteintes à l'environnement et à respecter les normes européennes. L’action 3, “Plan Loire grandeur nature”, présentée par le préfet de la région Centre, préfet coordonnateur du bassin Loire-Bretagne, préfet coordonnateur du plan Loire, poursuit la mise en oeuvre d'un développement durable et intégré du bassin hydrographique de la Loire. L’action 4, présentée par le préfet de Corse, met en œuvre le “ Programme exceptionnel d'investissements ” qui vise à combler les retards de développement de l'île à partir d’une mise à niveau des équipements publics structurants de l’île. L'action 5, présentée par les préfets des régions Limousin et Auvergne, “ Filière bois ”, entend accompagner la modernisation et la compétitivité de l'outil industriel en dynamisant la récolte forestière et en recherchant une valorisation optimale du bois et de ses co-produits. L'action 6, présentée par le préfet de région Poitou-Charentes, “ Plan d'action gouvernemental pour le marais poitevin ” entend préserver ce patrimoine naturel en combinant la mise en œuvre d’un site “ Natura 2000 ”,  d'une opération “ grand site ”  et la reconquête du label de parc naturel régional (PNR). L'action 7, présentée par le préfet de région Provence-Alpes-Côte-d'Azur, “ Plan Durance multi usages ”, vise à inscrire le territoire de la Durance dans une politique de développement durable de manière à établir un nouveau partage de la ressource en eau entre les usages anciens (hydroélectricité, alimentation en eau agricole, industrielle et urbaine) et les usages émergents (prévention des inondations, restauration des milieux, tourisme). RÉCAPITULATION DES ACTIONS
 
@@ -1607,7 +1552,6 @@ ACTION n° 06 : Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
 ACTION n° 07 : Plan Durance multi-usages - Provence-Alpes-Côte d’Azur
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -1626,7 +1570,6 @@ La reconquête de la qualité des eaux, dans tous les aspects, constitue un obje
 -en améliorant l'expertise grâce à des analyses et au suivi de la qualité environnementale des milieux ; - en renforçant l’action de police administrative (instruction des dossiers, organisation des contrôles, rationalisation des moyens, mutualisation des méthodes de travail).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 162 Interventions territoriales de l’État 65 -->
 
 3 - améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et le pilotage à long terme. A ces mesures s’ajoutent les dispositifs spécifiquement prévus pour les 9 bassins versants visés par le plan »nitrate en Bretagne. Il s’agit : 1 – de la réduction des apports en azote dans les bassins concernés par la mise en œuvre de mesures agro-environnementales, d’aides à la réduction de cheptel, ou encore de dispositifs de cessation d’activité (ARVAL), de pré-retraites et de reconversions professionnelles (ARP) ; 2 – de la suspension de l’utilisation de quatre prises d’eau et donc de la mise en œuvre des études, procédures et travaux nécessaires. ACTION n° 03 Plan Loire Grandeur Nature - Centre
 
@@ -1641,7 +1584,6 @@ Le "plan Loire grandeur nature" a été adopté par le gouvernement le 4 janvier
 L’action 4, “ Programme exceptionnel d'investissements ”, représente la poursuite de la mise en œuvre du programme institué en faveur de la Corse par l’article 53 de la loi du 22 janvier 2002. Par la signature de la convention-cadre du 22 avril 2002, l'Etat et la collectivité territoriale de Corse ont fixé les grandes orientations et les masses financières de ce programme exceptionnel d'investissements qui vise à accélérer le développement économique de la Corse à partir d'une remise à niveau des équipements publics structurants de l'île. L'inscription de cette action au PITE permet de regrouper et de rendre fongibles les crédits correspondants à la participation de l’Etat et permet une meilleure allocation des ressources en confortant l'approche intégrée de la programmation. Cette organisation budgétaire vise également à permettre une meilleure exécution du programme exceptionnel d’investissements, dont les conditions de mise en œuvre (rythme annuel et respect des échéances) constituent un élément de réussite.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 C’est dans ce cadre que la première convention d’application du PEI, signée le 26 octobre 2002 s’est achevée le 31 décembre 2006. Le montant total des opérations programmées s’élève à 486,8 M€ soit 5 M€ de plus que le total prévu dans la convention. Une deuxième convention d’application du PEI a été signée le 4 mai 2007. Elle porte sur 7 ans (2007/2013) et prévoit un coût total de 1 051 M€ réparti selon 3 axes : Axe 1 : mettre à niveau les réseaux et équipements collectifs de base (eau, assainissement et inondations, déchets, électrification rurale, NTIC) Axe 2 : renforcer les infrastructures de mise en valeur du territoire insulaire (infrastructures de transport, développement urbain et logement social, agriculture et développement rural, maîtrise du foncier) Axe 3 : résorber le déficit en services collectifs (enseignement, formation professionnelle, santé, sports, culture, patrimoine). ACTION n° 05 Filière bois - Auvergne et Limousin
 
@@ -1656,7 +1598,6 @@ L'action 5, « Filière-bois », s'inscrit dans la stratégie forestière nation
 Le Marais Poitevin constitue un ensemble d'une grande richesse écologique par la diversité des mileux naturels qui la composent, mais surtout en raison de sa spécificité de “zone humide”. Le plan d'action décidé par le Gouvernement en juin 2002 doit permettre de préserver les habitats de ce territoire, de reconquérir des prairies naturelles et de restaurer ses fonctions de zone humide d'intérêt international en raison de son emplacement sur la route des migrations de l'avi-faune à mi-chemin entre l'Arctique et l'Afrique tropicale. Ce plan a également pour objectif d'éviter la condamnation de la France par la commission européenne dans le contentieux ouvert par cette dernière en mars 1999 et la reconquête du label de parc naturel régional (PNR). L’adaptabilité aux circonstances que confère la fongibilité des crédits de l’Etat améliore sensiblement la gouvernance budgétaire de ce plan d'autant plus que le périmètre d'intervention se situe sur deux régions et trois départements.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 162 Interventions territoriales de l’État 67 -->
 
 Quatre axes ont été identifiés pour l’action 6 du PITE, relative au plan gouvernemental sur le marais poitevin :
 
@@ -1691,7 +1632,6 @@ L’action 7, “Plan Durance multi usages”, qui couvre des problématiques  i
 Ces six finalités sont précisées dans le cadre d’un plan d’action à 10 ans.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1726,7 +1666,6 @@ L’objectif général de reconquête de la qualité de l'eau se double, dans le
 Précisions méthodologiques : Numérateur : nombre de stations de mesure dont la concentration moyenne annuelle en nitrates est >50 mg/l Dénominateur : nombre total de stations de mesure suivies
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 69 -->
 
 ## INDICATEUR 2.2 : pourcentage de conformité des prises d’eau concernées par le contentieux européen
 
@@ -1755,7 +1694,6 @@ Deux actions du programme poursuivent, dans le cadre de stratégies globales et 
 Commentaires techniques : la population de chaque val protégé par une levée est prise en compte ainsi que six types de travaux de mise en conformité de ces levées : (1) renforcement du corps de levées pour faire face au risque d’érosion interne et de stabilité, ( 2) renforcement de pieds de levées contre les affouillements du lit, (3) renforcement de zones de karst sous les levées, (4) construction de chemins de service pour l’entretien et la surveillance des levées, (5) profilage des banquettes ou des sommets de digue pour éviter des surverses incontrôlées, (6) mise en œuvre de déversoir de sécurité qui permettent l’inondation contrôlée de la zone protégée par les digues, dans le cas d’une crue débordante. Une estimation des besoins en travaux de chaque type a été faite pour l’ensemble des 51 zones protégées (qui correspondent à un val) sur le bassin de la Loire domaniale. La modalité de calcul retenue est la suivante : dans une première phase un % de réalisation est obtenu par type de travaux, qui sera pondéré dans une seconde phase, par la valeur de réduction du risque déterminée par un expert. Le pourcentage de réalisation pour chaque val et type de travaux est calculé de la façon suivante : numérateur (réalisation en fin d’année dans l’unité retenue) et au dénominateur (objectif final dans la même unité). Le calcul de l’indicateur est réalisé par val, en %, en attribuant une pondération à chaque type de travaux, correspondant à leur impact sur l’amélioration de la protection : (1) = 40 % ; (2) = 25 % ; (3) = 0 % ; (4) = 10 %, (5) = 5 %, (6) = 20 %, appliqué  à  leur % de réalisation.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 Une pondération sera attribuée ultérieurement au renforcement des zones de karst (3), à l’issue de l’étude en cours de réalisation. La valeur en nombre d’habitants, par val, est obtenue en appliquant ce résultat en pourcentage à la population du val. L’indicateur global est obtenu en faisant la somme des vals.
 
@@ -1776,7 +1714,6 @@ La modalité de calcul retenue est la suivante : Le numérateur vise à mesurer 
 Au-delà de l’objectif fixé par la loi, le P.E.I. s’est structuré autour d’une convention-cadre 2002/2016, signée par l’Etat et la Collectivité Territoriale de Corse (C.T.C.) le 22 avril 2002, puis d’une première convention d’application 2002-2006 signée le 26 octobre 2002. L’exécution de la première convention d’application est satisfaisante. Au 31 décembre 2006, le montant total de la programmation s’élevait à 486,8 M€, soit 5 M€ de plus que le total prévu dans la convention. Le taux d’engagement de la part revenant à l’Etat s’établissait à 80 % au 25 juin 2007, et le taux de mandatement atteignait 30%. Ces chiffres traduisent l’enjeu du PEI. Limité dans le temps, le programme exceptionnel d’investissements entend s’appuyer sur la mobilisation des acteurs locaux. Il s’inscrit dans un échéancier d’exécution dont le respect constitue un des éléments clefs de sa réussite. L'indicateur retenu vise donc à rendre compte de la mobilisation des partenaires du PEI, dans l’accomplissement de ce programme. Il s’attache à mesurer l’évolution des délais de réalisation des projets (clôture de l’opération ou de la tranche fonctionnelle) par rapport à la date de l’accusé de réception de dossier complet délivré par le préfet (au sens du décret de 1999). Il revêt un intérêt renforcé dans le cadre du lancement de la programmation relative à la deuxième convention d’application du PEI. Signée le 4 mai 2007, celle-ci prévoit un montant global de 1051 M€ d’opérations sur 7 ans (2007/2013), soit une augmentation de 25 % du rythme de programmation observé entre 2002 et 2006.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 71 -->
 
 ## INDICATEUR 4.1 : Evolution des délais de réalisation des projets
 
@@ -1806,7 +1743,6 @@ L'effet majeur recherché au travers de l’action  est la dynamisation de la r�
 Précisions méthodologiques :
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 - Sources des données : INSEE, SCEES (enquête annuelle d’entreprises pour les entreprises de plus de 20 salariés ou de plus de 5 millions d’euros de chiffre d’affaires, et exploitation du fichier des bénéfices industriels et commerciaux (BIC) pour les plus petites entreprises non enquêtées).
 
@@ -1827,7 +1763,6 @@ L'objectif principal de l’action est de favoriser une agriculture conforme aux
 Précisions méthodologiques Source de données : déclaration annuelle de surfaces dans le cadre de la gestion de la PAC dans le périmètre du Marais Poitevin y compris les prés salés et les îlots calcaires insérés dans la zone humide Mode de calcul : surfaces déclarées en prairies permanentes et prairies temporaires
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 73 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1847,7 +1782,6 @@ Précisions méthodologiques Source de données : déclaration annuelle de surfa
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p074-t173 pages=74 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1870,7 +1804,6 @@ Précisions méthodologiques Source de données : déclaration annuelle de surfa
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 75 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1912,7 +1845,6 @@ Dans ce volet, 54 690 € en AE et 52 368 en CP sont prévus pour financer la po
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Les crédits d’investissement s’élèvent à 30 000 € en AE et 12 000 € en CP, ils viennent compléter les crédits de fonctionnement alloués au titre de la maîtrise des risques. Cette maîtrise s’inscrit dans une démarche cherchant à sortir d’une logique d’annonce des crues au profit d’une meilleure prévision des inondations par le développement de modèles d’écoulement des eaux et leur fiabilisation par des campagnes de mesures. Par ailleurs, l’Etat français est responsable des interventions de secours sur le Rhin, voie d’eau internationale et transfrontalière. Il lui appartient de tout mettre en œuvre pour éviter qu’une pollution accidentelle ne se propage vers l’aval du fleuve. Dans le domaine de la lutte contre la pollution par les hydrocarbures, les investissements concernent notamment les barrages antipollution.
 
@@ -1944,7 +1876,6 @@ Les crédits d’intervention pour un montant de 20 000 € en AE et en CP couvr
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 77 -->
 
 L’axe 2 de l’action “ Eau et agriculture en Bretagne ” s’attache à mesurer l’évolution de la situation environnementale des milieux et à faire appliquer les solutions collectives par l’action réglementaire. Cet axe relève d’une démarche complète destinée à renforcer l’action de l’Etat dans sa connaissance des milieux et dans son action réglementaire. Ces crédits correspondent à 772 375 € d’autorisations d’engagement et 715 415 € de crédits de paiement. S’agissant tout d’abord de la connaissance des milieux et de leur évolution, les moyens alloués tant en matière de suivi des objectifs de bon état écologique des masses d’eau que d’analyses des contaminants indésirables (suivi exhaustif ne se limitant pas aux seuls nitrates) permettront de mieux évaluer les priorités, d’adapter les réponses apportées et de réorienter les interventions des services de l’Etat. En ce qui concerne l’action réglementaire, il revient aux services de l’Etat de veiller au respect et à la mise en œuvre du cadre légal : instruction des procédures administratives et contrôle in situ. L’enjeu de coordination des services régionaux et départementaux revêt donc une importance toute particulière. Il s’agit en particulier :
 
@@ -1963,7 +1894,6 @@ L’axe 2 de l’action “ Eau et agriculture en Bretagne ” s’attache à me
 Les crédits d’équipement de cette action couvrent l’acquisition de matériel (notamment pour la réalisation d’analyses) pour les services en charge de la police de l’eau. Ces crédits correspondent à 30 000 € d’autorisations d’engagement et à 30 000 € de crédits de paiement, ces dépenses étant réalisées dans l’année budgétaire.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p078-t154 pages=78 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1976,7 +1906,6 @@ Les crédits d’équipement de cette action couvrent l’acquisition de matéri
 L’exercice 2008 de l’action "Eau - agriculture en Bretagne  du PITE, vise à poursuivre l’objectif prioritaire de reconquête de la qualité des eaux, en tenant compte, dans ses axes 1 et 3, des obligations de résultat à l’échéance 2015 fixés par la Directive cadre européenne sur l’eau (DCE). Il prend en compte, de manière spécifique, les engagements pris par la France auprès de la Commission européenne dans le cadre du contentieux eaux brutes. En effet, si des résultats tangibles commencent à s’observer, notamment en nitrates, ces résultats ne permettent pas encore d’atteindre partout les seuils exigés pour échapper aux situations contentieuses vis-à-vis de l’application des directives européennes. De ce fait, des mesures exceptionnelles dites « Plan d’urgence nitrates » (Axe 4), sont prévues pour atteindre les obligations de résultat fixés dans neufs bassins versants. Au total, les crédits d’intervention s’élèvent à 30 016 381  € en autorisations d’engagement et à 16 335 115  € en crédits de paiement, afin de couvrir les dépenses articulées autour de ces 2 orientations : 1 -  mise en place de mesures permettant d’atteindre les objectifs fixés par la Directive cadre européenne sur l’eau (DCE) sur l’ensemble des bassins versants : Accompagner le changement en agriculture (axe 1) Le projet de budget du PITE action 2 prend en compte, dans son axe 1 des mesures incitatives directement liées aux objectifs de la directive cadre sur l’eau. Ces mesures sont prévues dans le cadre de programmes de bassins versants conçus en application du contrat de projet Etat-Région 2007-2013. Elles visent à  encourager le développement de mesures agro-environnementales mais aussi des opérations de recherche expérimentation pour la modification des systèmes de production agricole. La reconquête de la qualité de l’eau dépend de l’amélioration des pratiques agricoles de manière globale, mais plus particulièrement de la mise en œuvre d’une fertilisation raisonnée reposant sur la réduction de l’utilisation de l’azote minéral et une meilleure valorisation des effluents d’élevage. Le PMPOA (programme de maîtrise des pollutions d’origine agricole), en améliorant le stockage et en permettant les épandages au moment opportun, est un des éléments déterminants pour la bonne gestion des effluents d’élevage. Le Ministre de l’agriculture et de la pêche ayant décidé de prolonger jusqu’au 31 décembre 2006, la faculté de déposer des demandes d’aides au titre du PMPOA, il résulte que des engagements ont été pris jusqu’en 2007. Cependant, ce programme est désormais terminé, il reste à prévoir les crédits de paiement correspondant aux travaux lancés, soit 1 984 157 € en 2008. Les changements possibles à opérer dans les systèmes de production agricoles découlent d’innovations issues de programmes de recherche-développement orientés vers la prise en compte des atteintes à l’environnement dans les processus de l’activité agricole. Un montant de crédits de 154 126 € en AE et de 294 711 € en CP est prévu à cet effet. En vue d’atteindre les objectifs de la directive cadre sur l’eau, des actions de bassin versant comprenant le soutien aux actions collectives d’évolution des pratiques agricoles ainsi que de mise en œuvre de mesures agro-environnementales territorialisées selon les enjeux de reconquête de la qualité de l’eau seront  réalisées. Pour ce faire un crédit de 1 796 407 euros en AE et 90 000 euros de crédits de paiement sont prévus. Dans le prolongement du plan d’action pour un développement pérenne de l’agriculture en Bretagne, il apparaît indispensable de poursuivre le processus de changement des pratiques et systèmes de production. Pour le financement de la recherche-développement les montants de 154 126 €  d’AE et 294 771 €  de CP sont destinés à permettre la réalisation d’opérations originales, au plus près des problématiques auxquelles la Bretagne est confrontée pour la reconquête de la qualité de l’eau.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 79 -->
 
 Amélioration de l’évaluation des résultats, développer le retour d’expérience (axe 3) 118 816 € en AE et 109 683 € en CP sont prévus au titre de la sécurité sanitaire au sein de l’axe 3 relatif à l’amélioration de l’évaluation des résultats, et du développement du retour d’expérience.
 
@@ -2006,7 +1935,6 @@ Les crédits de fonctionnement s’élèvent à 2.000 000 € en autorisations d
 -le renforcement des levées domaniales ; - la restauration du lit domanial ; - l’acquisition de données sur le lit de la Loire et ses affluents ; - la mise en place de plans de surveillance en cas de crue des levées dont l'Etat est propriétaire, dispositif contribuant à la sécurité civile.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p080-t154 pages=80 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2034,7 +1962,6 @@ La finalité de cet axe est de réduire la vulnérabilité et d’assurer la pro
 Les crédits d’intervention d’un montant de 1 260 000 € en AE et 1 460 000 € en CP contribuent à la réalisation de cette orientation. Il s’agit de gérer la Loire et ses affluents ainsi que leurs espaces riverains afin de préserver et restaurer la diversité biologique et les sites naturels à forts enjeux patrimoniaux : têtes de bassin, vallées alluviales, estuaire et plus généralement zones humides. Ces crédits permettront de co-financer les initiatives visant d’une part l’élaboration et la mise en œuvre de plans de gestion des espaces naturels et des milieux aquatiques, en cohérence avec les démarches Natura 2000 ; et d’autre part l’acquisition et l’exploitation de données.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 81 -->
 
 ## 3 – Faire du patrimoine naturel, culturel, historique et paysager un vecteur de développement (axe 3)
 
@@ -2060,7 +1987,6 @@ Les crédits d’intervention consacrés à cette orientation, soit 1 800 000 �
 Au terme de la convention cadre du 22 avril 2002 prise en application de l’article 53 de la loi 22 janvier 2002, la Corse bénéficie d’un programme exceptionnel d’investissements (PEI) sur 15 ans dans lequel l’Etat intervient au taux maximum de 70 %. Trois conventions d’application successives sont prévues pour mener à bien ce programme. Une première convention d’application signée le 26 octobre 2002 a déterminé les grandes orientations et les masses financières du programme exceptionnel d’investissements sur la période 2000-2006. Une deuxième convention d’application signée le 4 mai 2007 permet la poursuite du programme sur la période 2000-2013. Afin d’améliorer l’utilisation des crédits provenant de plusieurs ministères et d’accélérer la mise en œuvre des opérations financées, il a été décidé de créer dès 2003 une ligne budgétaire unique, gérée par le ministère de l’intérieur, et permettant au préfet de Corse de bénéficier de la fongibilité des crédits budgétaires. L’entrée en vigueur de la LOLF a eu pour conséquence de transposer ce dispositif sous la forme d’une action du programme des interventions territoriales de l’Etat (PITE). Le PITE, dont la ligne budgétaire unique dévolue au PEI a largement inspiré l’esprit, permet de regrouper et de rendre fongibles les crédits correspondant à la participation de l’Etat provenant de différents programmes pour une mise en œuvre plus efficace. Depuis 2007, du fait de réformes administratives et financières sur de grands secteurs d’intervention des politiques publiques (infrastructures de transports, rénovation urbaine, politique de l’eau …), les opérations subventionnées dans le cadre du PEI sont marquées par un financement croissant des opérateurs de l’Etat. Ainsi, les crédits inscrits en PLF 2008, hors prévisions de rattachement de fonds de concours, représentent 12,4% des AE et 11,8% des CP du montant total apporté par l’État rapport au budget du PEI. Les financements des opérateurs de l’État représentent en AE 84.250.000 € sur un total de 96.135.666 € et 38.680.000 € en CP sur un total de 43.836.028 €. Ils se répartissent de la manière suivante :
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 L’ensemble des crédits subventionnant les investissements routiers, ferroviaires et portuaires du PEI sont pris en charge par l’Agence de Financement des Infrastructures de Transport de France (AFITF). Ces crédits, qui sont rattachés au PITE par voie de fonds de concours, s’élèvent à 70 000 000 € en AE et 28 000 000 en CP. Les crédits se rapportant à l’approvisionnement en eau (eau brute, l’eau potable) à l’assainissement et la lutte contre les inondations sont pris en charge par l’ONEMA et l’agence de l’eau Rhône, Méditerranée, Corse (RMC) pour les montants suivants : ONEMA 2 300 000 € en AE et 2 000 000 en CP, Agence de l’eau RMC 6 500 000 € en AE et 5 900 000 € en CP. Le Centre national de développement du Sport (CNDS) apporte sa contribution au développement des infrastructures sportives à hauteur de 1 950 000 € en AE et 2 380 000 € en CP. En matière de politique pour la ville, l’Agence Nationale pour la Rénovation Urbaine (ANRU) interviendra à hauteur de 3 500 000 € en AE et 400 000 € en CP. Les crédits alloués au PEI ouverts sur le budget général sont des crédits d’intervention, s’agissant en totalité de transferts financiers aux collectivités territoriales de Corse. Ils s’élèvent à 11.885.666 € en AE et à 5.156.028 € en CP et contribuent au financement des opérations relevant des deux premières conventions d’application désormais regroupées sur les axes suivants : 1 – Mettre à niveau les réseaux et équipements collectifs.
 
@@ -2080,7 +2006,6 @@ Les crédits dévolus à cet axe représentent 10 976 850 € en AE et 3 060 380
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 83 -->
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2106,7 +2031,6 @@ Pour cet objectif, 3 057 858 € en AE et 2 522 358 € en CP sont prévus afin 
 -d’accompagner la modernisation des entreprises de transformation du bois. Il s’agit ici de favoriser le développement d’un tissu industriel depuis l’exploitation forestière jusqu’à l’activité de première et ensuite de deuxième transformation. Ces actions sectorielles s’accompagnent d’initiatives plus transversales d’amélioration de la gestion des entreprises, du management et de l’encouragement de pratiques industrielles plus respectueuses de l’environnement. - de renforcer les réseaux de services aux entreprises notamment dans les domaines de la recherche et du transfert de technologie. La base de ce réseau d’appui est constituée tout à la fois d’un ensemble d’associations locales ou régionales, professionnelles et interprofessionnelles, du centre de ressources de la maison de la forêt et du bois de Lempdes (Auvergne) et de l’union des interprofessions : Pôle Forêt-Bois massif Central (PFBMAC). Cette mesure regroupe également toutes les actions de recherche appliquée et de transfert de technologie autour de procédés innovants. Elle concerne surtout les produits et techniques relevant de la seconde transformation du bois (notamment les produits bois destinés à la construction). Il convient de favoriser le recours au pôle d’excellence du Massif Central (GIS des Cézeaux ; CUST de Clermont Ferrand ; CRITT bois de Rodez ; IUT d’Egletons, …), de poursuivre le développement d’un réseau de plates-formes technologiques et de fédérer les initiatives (individuelle ou collective) innovantes mises en œuvre par les entreprises. - de contribuer à une plus grande efficacité de la logistique du bois. Il s’agit de parvenir à la mise en place d’itinéraires structurants afin d’assurer le transport des bois ronds depuis les massifs forestiers jusqu’aux unités de première transformation. Eu égard à l’impact du coût du transport dans la compétitivité des entreprises, cet aspect est essentiel. Il se traduit par un important travail d’accompagnement de la mise aux normes des réseaux de voiries communales et départementales.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 -de stimuler le développement de l’utilisation du bois dans les secteurs de la construction et de l’énergie. Le développement de la solution énergétique du bois demeure encore marginal du fait de la méconnaissance des technologies liées aux chaufferies bois. Il est essentiel de favoriser une meilleure structuration des initiatives de promotion et d’accompagnement des acteurs de l’approvisionnement. 3 – Développer la multifonctionnalité de la forêt par sa valorisation environnementale, sociale et touristique
 
@@ -2144,7 +2068,6 @@ Pour cet axe, sont prévus des crédits d’intervention dont le montant s’él
 Pour cet axe, sont prévus des crédits d’intervention dont le montant s’élève à 3 315 267 € en AE et à 1 444 401 € en CP.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 85 -->
 
 La préoccupation essentielle est de parvenir à préserver et à reconquérir des surfaces en prairies permanentes. L’Etat français s’est engagé à reconquérir 10 000 ha de prairie d’ici 2013. Pour ce faire, les aides à la reconversion agricole et les acquisitions foncières, sont les deux leviers à notre disposition. La progression vers la cible est fixée à 300 ha sur l’année 2008. Par ailleurs, les services de l’agriculture doivent mettre en œuvre des mesures agro-environnementales, dites MAE, sur 33 000 ha de prairies existantes en mobilisant les dispositifs d’aides aux agriculteurs notamment sous la forme d’indemnités compensatrices à une agriculture extensive respectueuse des milieux herbagers.
 
@@ -2175,7 +2098,6 @@ Pour cet axe, sont prévus des crédits d’intervention dont le montant s’él
 Les crédits de fonctionnement, dont le montant en autorisations d’engagement s’élève à 403 872 € et le montant en crédits de paiement à 245 877 €, contribuent à la mise en œuvre du plan Durance : Cette mise en œuvre se traduit par l’élaboration d’un plan de prévention du risque unique sur la Basse Durance (60 000 € en AE et 60 000 € en CP) ; le contrôle de l’érosion des versants de marne noire afin de diminuer la quantité de limons qui parviennent dans la Durance, responsables de l’exhaussement de son lit et du risque d’inondation qui en résulte (198 872€ en AE et 113 977 € en CP) ; l’élaboration de nouvelles modalités de gestion des débits réservés dans le cadre du renouvellement de la concession de l’usine hydroélectrique de Sainte-Tulle (115 000 € en AE et 38 000 € en CP) ; la recherche d’une meilleure organisation des structures gestionnaires de canaux (30 000 € en AE et 33 900 € en CP),
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p086-t150 pages=86 -->
 - **Titre** : DÉPENSES D’INTERVENTION

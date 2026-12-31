@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -115,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L'ÉLECTRIFICATION RURALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -136,7 +134,6 @@ a) les aides liées au financement d'une partie du coût des travaux de dévelop
 b) les frais liés à la gestion de ces aides
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Financement des aides aux collectivités pour l'électrification rurale PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -170,7 +167,6 @@ L’indicateur se décline en deux sous-indicateurs.
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -185,7 +181,6 @@ Le nombre d’année de restes à payer, c’est-à-dire de crédits engagés à
 La part des départements disposant d’un stock de subventions non décaissées représentant plus de 2 années de dotation moyenne devrait s’établir à 17 % en 2021 et 2022. L’effet des nouvelles mesures d’accélération de la consommation des crédits ne sera perceptible qu’une fois la crise sanitaire complètement résorbée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Financement des aides aux collectivités pour l'électrification rurale ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -202,7 +197,6 @@ La part des départements disposant d’un stock de subventions non décaissées
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l'électrification rurale Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -221,7 +215,6 @@ Afin d’assurer la résorption du déficit structurel du CAS résultant de la p
 Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 2022, cette mesure est à l'origine d'un solde positif de 17 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -242,7 +235,6 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Financement des aides aux collectivités pour l'électrification rurale Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -271,7 +263,6 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -299,7 +290,6 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -330,7 +320,6 @@ Le décret n° 2020-1561 du 10 décembre 2020 relatif aux aides pour l'électrif
 ### INDICATEUR 1.2 Sécurisation des réseaux basse tension en fils nus
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -368,7 +357,6 @@ Il est prévu en 2021 et 2022 que 16 % des DMA soient résorbés grâce aux subv
 L’évolution à la baisse de l’indicateur en 2020 (données au 31/12/2018 de l’inventaire 2019) est liée à celle de la méthode de comptabilisation des DMA. En effet l’évaluation probabiliste des défauts prend en compte des nouveaux paramètres et met dorénavant en exergue davantage de contraintes sur le réseau basse tension en zone rurale. Par exemple la méthode prend désormais en compte le raccordement des producteurs d’électricité et s’adapte aux profils individuels des consommateurs.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.2 – Sécurisation des réseaux basse tension en fils nus
 
@@ -394,7 +382,6 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 De manière générale, la sécurisation des fils nus grâce au soutien des aides d'électrification rurale progresse régulièrement sur la période sous revue, signe d'une amélioration progressive de la sécurité du réseau. De façon marquée, l’action de sécurisation des fils nus avec l’accompagnement du Facé est plus dynamique que sans l'aide financière du CAS.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -435,7 +422,6 @@ De manière générale, la sécurisation des fils nus grâce au soutien des aide
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -470,7 +456,6 @@ De manière générale, la sécurisation des fils nus grâce au soutien des aide
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 23 -->
 
 <!-- tableau id=p023-t226 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -485,7 +470,6 @@ De manière générale, la sécurisation des fils nus grâce au soutien des aide
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -509,7 +493,6 @@ De manière générale, la sécurisation des fils nus grâce au soutien des aide
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 25 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -551,7 +534,6 @@ Les restes à payer au 31 décembre 2021 sont estimés à 608 M€ et prennent e
 - une prévision d’exécution 2021 en AE de 368 M€ et en CP de 431 M€, qui s’explique par le report sur les exercices suivants de la majeure partie des CP ouverts en raison de la nature pluriannuelle des travaux financés. Cette prévision n’est pas définitive et sera actualisée en fin de gestion 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -598,7 +580,6 @@ Les aides relevant de cette action ont pour objet d’aider à l’extension des
 La dotation 2022 est en baisse par rapport à la LFI 2021. Les travaux relatifs à l'extension des réseaux relèvent de l'application des dispositions de l'article L.342-11 du code de l'énergie.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 27 -->
 
 <!-- tableau id=p027-t150 pages=27 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -647,7 +628,6 @@ La dotation de cette action est stable.
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 0,0 %
 
@@ -692,7 +672,6 @@ Au-delà de 2022 pourront être envisagés d’une part une optimisation ergonom
 L’action regroupe les frais de fonctionnement en lien avec le contrôle exercé par la Mission Facé et la poursuite du développement du SI-Facé.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 29 -->
 
 ### ACTION 0,1 %
 
@@ -747,7 +726,6 @@ Cette action a pour objet d’aider au renforcement anticipé de départs de ré
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’aide porte sur le coût relatif au rétablissement, à la mise en sécurité, au renforcement ou à l'enfouissement des portions de réseaux ayant subi des aléas climatiques ou étant en situation de grande sensibilité vis-à-vis de ces risques.
 
@@ -791,7 +769,6 @@ Sont éligibles aux aides relevant de cette action, les travaux portant sur des 
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -810,7 +787,6 @@ Le montant des aides du programme est arrêté annuellement par le ministre char
 Les aides sont attribuées au cas par cas, par décision du ministre chargé de l’énergie après analyse d'un comité restreint, conformément aux dispositions du décret n° 2020-1561 du 10 décembre 2020 relatif aux aides pour l'électrification rurale et à son arrêté d’application du 13 avril 2021.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES dans les zones non interconnectées Programme n° 794 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -847,7 +823,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -878,7 +853,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES dans les zones non interconnectées Programme n° 794 35 -->
 
 <!-- tableau id=p035-t226 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -892,7 +866,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -914,7 +887,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 37 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -950,7 +922,6 @@ Totaux 6 500 000 5 378 556 1 508 000 1 105 000
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les restes à payer au 31 décembre 2021 sont estimés à 7,9 M€ et prennent en compte :
 
@@ -961,7 +932,6 @@ Les restes à payer au 31 décembre 2021 sont estimés à 7,9 M€ et prennent e
 La répartition des CP afférents aux AE 2019 prend pour hypothèse que la consommation de CP se concentre traditionnellement sur les années N+2 et N+3.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -999,7 +969,6 @@ Le bénéficiaire de l’installation verse au gestionnaire du réseau de distri
 La justification économique de chaque opération de production décentralisée envisagée est appréciée à partir des éléments fournis au moyen d’un dossier-type, qui inclut notamment un plan de financement du projet, un devis détaillé des travaux, un engagement de prise en concession de l’installation par le gestionnaire du réseau de distribution concerné, un engagement du propriétaire des lieux sur les conditions d’installation des équipements et un engagement du bénéficiaire de l’électricité produite sur les conditions de fonctionnement et de participation aux frais de l’installation.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 46,2 %
 
@@ -1042,7 +1011,6 @@ Les installations concernées ne doivent pas dépasser le seuil de puissance fix
 Cette action a pour objet d’aider à la réalisation d’opérations de maîtrise de la demande en énergie, susceptibles, dans de bonnes conditions économiques, d’éviter ou de différer durablement le renforcement du réseau public de distribution.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 41 -->
 
 <!-- tableau id=p041-t151 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1085,7 +1053,6 @@ La dotation prévue se situe à la même hauteur que celle de 2021.
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 15,4 %
 
@@ -1126,7 +1093,6 @@ Ces équipements doivent être dimensionnés au regard des contraintes sur le r�
 Cette action a pour objet d’aider à la réalisation d’opérations exceptionnelles présentant un caractère innovant pour la distribution en électricité et développées en partenariat avec le ou les gestionnaires de réseau de distribution concernés. Ces opérations doivent présenter un intérêt certain pour améliorer la qualité de service des réseaux en basse tension, pouvoir être dupliquée sur plusieurs parties du territoire et s’appuyer sur un modèle économique pertinent. En particulier, le coût des opérations, exploitation et entretien inclus, ne doit pas excéder celui d’une opération de raccordement de référence, telle que définie à l’article 1er de l’arrêté du 28 août 2007, ou s’il l’excède, le surcoût doit être proportionné à l’amélioration de la qualité de service.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 43 -->
 
 <!-- tableau id=p043-t160 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

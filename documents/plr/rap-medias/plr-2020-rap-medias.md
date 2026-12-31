@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -131,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -148,7 +146,6 @@ Les entreprises de presse doivent constamment s’adapter aux nouvelles exigence
 Outre la crise structurelle que subit le secteur de la presse, en particulier la presse quotidienne d’information politique et générale (IPG), l’année 2020 a été marquée par la crise sanitaire et par celle de la distribution de la presse, qui ont constitué un choc sans précédent pour la presse écrite en France et dans le monde. Ainsi, des mesures d’urgence ont été prises dans le courant de l’année 2020 pour assurer la continuité de l’activité de Presstalis, prendre en charge des chèques de qualification dus aux diffuseurs de presse, accompagner le lancement de France Messagerie, créer une aide exceptionnelle à l’attention des diffuseurs de presse, une aide exceptionnelle pour les éditeurs ultramarins d’information politique et générale et une aide exceptionnelle pour les éditeurs d’information politique et générale les plus fragilisés par la crise de la distribution.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Médias livre et industries culturelles Mission 9 -->
 
 Dans le prolongement de l’appel à projets conduit avec succès en 2015 a été créé en 2016 un fonds de soutien pérenne en faveur des médias d’information sociale de proximité. Ces médias, souvent nouveaux ou de petite taille, sont notamment ceux qui agissent à destination des jeunes et dans les quartiers prioritaires de la politique de la ville, ou encore dans les territoires ruraux. Ils apportent ainsi une contribution essentielle au lien social de proximité. La pérennisation du soutien de l’État était très attendue par les acteurs de terrain.
 
@@ -165,7 +162,6 @@ Enfin, en 2020, le ministère de la Culture a conforté le soutien en direction 
 [^1]: [1] Les actions en faveur de l’entrepreneuriat culturel étant désormais financées, pour l’essentiel, sur les crédits du programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### BILAN DES RÉFORMES
 
@@ -184,7 +180,6 @@ Enfin, l’État a accru son soutien à l’AFP, tenant compte de la hausse du c
 Depuis 2017, le programme 334 « Livre et industries culturelles » est rétabli dans sa configuration antérieure à 2016 avec les crédits consacrés, d’une part, à la politique de l’État en faveur du livre et de la lecture (action 1) et, d’autre part, aux priorités du ministère de la culture en matière d’industries culturelles, et plus spécialement en direction du secteur de la musique enregistrée (action 2).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Médias livre et industries culturelles Mission 11 -->
 
 En matière de lecture publique, l’année 2020 a été marquée par la fermeture des bibliothèques lors des deux confinements, du 17 mars au 11 mai, puis du 30 octobre au 28 novembre. Lors de ces périodes, les bibliothèques ont néanmoins continué leur activité et ont proposé à leurs lecteurs une offre à distance, en augmentant l’acquisition de ressources numériques et en inventant de nouvelles formes de présence sur Internet. L’élaboration de protocoles sanitaires associant les professionnels et les élus a permis une reprise d’activité progressive, qui s’est efforcée de conjuguer au mieux protection des usagers et des personnels et accueil du public, dans le respect des gestes barrières. L’instauration de jauges et la limitation des activités sociales ont conduit néanmoins à une baisse importante de la fréquentation, qui devrait atteindre en moyenne de l’ordre de 30 % d’une année normale.
 
@@ -203,7 +198,6 @@ Sur le plan normatif, le ministère de la culture a entamé les concertations av
 En matière de soutien aux industries culturelles, l’année 2020 a été marquée par le renforcement des fonds de prêt bancaire gérés par l’Institut pour le financement du cinéma et des industries culturelles (IFCIC) à hauteur de 85 M€ en LFR 3. Les entreprises culturelles et créatives, lourdement impactées par la crise sanitaire, font face à une perte de rentabilité majeure sur l’exercice 2020, alors même que leurs ratios de rentabilité étaient déjà considérés par les banques comme faibles et erratiques. Par conséquent, la mission d’intérêt général de l’IFCIC de favoriser l’accès au financement s’avère plus que jamais essentielle. Au-delà de l’expertise qui lui est propre, l’intensité avec laquelle l’établissement de crédit peut intervenir au côté des banques dans le financement des investissements se révèle déterminante dans la résilience des entreprises culturelles face à la crise sanitaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Sur le champ du soutien au secteur de la musique enregistrée, la création du Centre national de la musique a permis de regrouper et renforcer de nombreux leviers d’action publique en matière musicale jusqu’alors dispersés entre différentes structures, en rassemblant dans une « maison commune » l’ancien Centre national de la chanson, des variétés et du jazz (CNV) au 1er janvier 2020, puis, conformément à la loi, les associations d’intérêt général que sont le Bureau Export de la musique française (Burex), le Fonds pour la Création Musicale (FCM), le Club action des labels et des disquaires indépendants français (CALIF) et le Centre d’information et de ressources pour les musiques actuelles (IRMA) au 1er novembre 2020.
 
@@ -224,7 +218,6 @@ S’agissant de la Bibliothèque nationale de France (BnF), la baisse de la fré
 Pour la Bibliothèque publique d’information (Bpi), la baisse de fréquentation enregistrée en 2020 (-63,7  %) résulte également du contexte de crise sanitaire (jours d’ouverture en baisse, jauge d’accueil diminuée, horaires d’accueil réduits).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Médias livre et industries culturelles Mission 13 -->
 
 ### OBJECTIF 1 : Veiller au maintien du pluralisme de la presse (P180)
 
@@ -254,7 +247,6 @@ Pour la Bibliothèque publique d’information (Bpi), la baisse de fréquentatio
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -288,7 +280,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Médias livre et industries culturelles Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -316,7 +307,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Médias livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -362,7 +352,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## PRESSE ET MÉDIAS
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse et médias Programme n° 180 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -393,7 +382,6 @@ Par ailleurs et en réponse à la crise sanitaire, l’État a mis en place en 2
 En 2020, la montée en puissance des dispositifs issus des réformes récentes s’est poursuivie. Le fonds de soutien à l'émergence et à l'innovation dans la presse (FSEIP) a permis comme chaque année l'attribution de bourses d'émergence à destination de jeunes médias, ainsi que l'octroi d'aides à des programmes d'incubation dédiés aux médias émergents. En outre, pour la deuxième fois depuis sa création, ce fonds a accordé des aides à des programmes de recherche et de développement dans le domaine de la presse, à la suite de l'appel à projets qui avait été lancé en 2019.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Presse et médias Programme n° 180 19 -->
 
 Dans le cadre du plan de filière, le Président de la République a par ailleurs appelé, lors de la présentation de ses vœux à la presse, à moderniser le fonds stratégique pour le développement de la presse (FSDP), précédemment réformé en 2016. Cette réforme vise notamment à mieux soutenir les territoires ultra-marins, la protection de la propriété intellectuelle et la transition écologique. Elle prévoit également une amélioration générale des dispositifs d’aide et la simplification des procédures. Elle s’inscrit enfin dans le cadre du plan de relance et du dispositif d’aide exceptionnelle mis en place pour renforcer l’accompagnement des éditeurs et agences de presse face à la crise. A ce titre, le FSDP, initialement doté de 16,5 M€, a vu ses crédits abondés de 5 M€ supplémentaires en LFR3 2020. Le plan de filière prévoit également que le taux super-bonifié puisse bénéficier aux projets collectifs reconnus innovants pour le secteur et favorisant la transition écologique du secteur. Par ailleurs le seuil d’attribution de subvention prises après avis d’un comité d’orientation a été porté de 75 000€ à 150 000€ dans le cadre de la dernière réforme.
 
@@ -412,7 +400,6 @@ Les moyens alloués aux aides au pluralisme ont été consolidés en LFI 2020 au
 Afin de continuer à soutenir les quelque 240 titres de presse fragiles essentiels à la diversité de l’information locale, le fonds d'aide au pluralisme de la presse périodique régionale et locale (PPR), qui avait été instauré jusqu’en 2018 pour les périodicités hebdomadaires à trimestrielles, a été prorogé jusqu’en 2022 par le décret modificatif n° 2019-1291 du 4 décembre 2019.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse et médias Programme n° 180 BILAN STRATÉGIQUE PLR 2020 -->
 
 Pour soutenir le réseau des diffuseurs de presse indépendants, la loi de finances pour 2017 avait généralisé leur exonération de contribution économique territoriale (article 1458 bis du code général des impôts), qui jusqu’alors n'était que facultative et soumise à la décision des collectivités territoriales concernées. Cette mesure est neutre pour les collectivités territoriales, l’exonération faisant l’objet d’une compensation par l’État. Les diffuseurs de presse continuent par ailleurs de bénéficier d’un fonds d’aide à leur modernisation, notamment informatique, dont l’enveloppe budgétaire a été rehaussée de 3,68 M€ à 6 M€ depuis 2017. Les critères d’accès ont également été assouplis afin de permettre aux points de vente les plus fragiles de bénéficier de ce soutien public. Enfin, les dispositifs financiers (garantie bancaire et avances remboursables) mis en œuvre par l’Institut pour le financement du cinéma et des industries culturelles (IFCIC) ont été ouverts aux marchands de presse.
 
@@ -437,7 +424,6 @@ Les crédits du programme 180 « Presse et médias » apportent également un 
 La loi de finances rectificative du 30 juillet 2020 a également ouvert 30  M€ de crédits pour le dispositif de soutien à la diffusion hertzienne terrestre de services de télévision à vocation locale et de radio affectés par la propagation de l’épidémie de Covid-19. Ces crédits, non consommés, ont fait l’objet d’un report en 2021.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Presse et médias Programme n° 180 21 -->
 
 Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédits alloués à la radio franco-marocaine Médi1, par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT), afin d’assurer la couverture des coûts salariaux des journalistes français y travaillant. Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Internationale) est détenue à 86,3 % par les partenaires marocains (à 43,15 % par la Banque marocaine du commerce extérieur et à 4,15 % par le SFG) et à 13,7 % par la France, par l’intermédiaire de la CIRT. Cette radio bilingue franco-marocaine diffuse au Maroc et en Algérie des programmes d’information et de divertissement.
 
@@ -466,7 +452,6 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédi
 ### INDICATEUR 4.1 Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -514,7 +499,6 @@ L’AFP enregistre des opérations dans 90 devises différentes environ, chaque 
 Source des données  : AFP.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -556,7 +540,6 @@ Le sous-indicateur 2.1.2 représente la fréquentation des sites en ligne d’ac
 Source des données  : Alliance pour les chiffres de la presse et des médias (ACPM).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -599,7 +582,6 @@ Source des données : DGMIC
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 25 -->
 
 Commentaires techniques
 
@@ -640,7 +622,6 @@ La part des subventions sélectives au sein du FSER correspond au montant total 
 Source des données : DGMIC
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -667,7 +648,6 @@ Cet indicateur est complété par des indicateurs de suivi supplémentaires, non
 La subvention sélective est conçue comme un outil incitatif, spécialement dédié au développement de la mission de communication sociale de proximité des radios associatives. La réforme du décret régissant le FSER, effective depuis le début de l’année 2015, a permis notamment de mettre fin à l’augmentation du nombre de bénéficiaires de la subvention sélective directement liée au critère de la part de programmes produits par la radio demandeuse, qui avait été constatée entre 2007 à 2014. En effet, la part des radios bénéficiant d’une subvention sélective, qui s’élevait à 90,6 % en 2014, est passée à 57,5 % en 2020 avec 406 subventions sélectives accordées, contre 59,2 % et 403 en 2019, traduisant des résultats conformes à l’objectif de sélectivité renforcée fixée par la réforme de 2015.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 27 -->
 
 #### Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires (indicateur de suivi)
 
@@ -676,7 +656,6 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 Depuis plusieurs années, la part moyenne des ressources propres des radios associatives tend à se stabiliser autour de 60 % : les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques autres que celles provenant du FSER.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -727,7 +706,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 29 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -770,7 +748,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p030-t226 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -815,7 +792,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -844,7 +820,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -875,7 +850,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 33 -->
 
 <!-- tableau id=p033-t178 pages=33 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -910,10 +884,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -956,7 +928,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits inscrits dans le projet de loi de finances pour 2020 pour le programme «  Presse et médias » s’établissaient à 284 397 363 M€ et en CP. L’écart avec les crédits ouverts en loi de finances initiale (280 397 363 € en AE et en CP) s’explique par une minoration de 4 000 000 € en AE et en CP, opérée par amendement au PLF.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -985,7 +956,6 @@ Le reliquat de crédits disponibles sur crédits ouverts, s’élève au terme d
 L’essentiel de ce reliquat provient du dispositif de soutien à la diffusion hertzienne terrestre de services de télévision à vocation locale et de radio affectés par la propagation de l’épidémie de Covid-19 qui a été abondé à hauteur de 30  M€ en AE et en CP ouverts par la LFR du 30 juillet 2020 et par des crédits à hauteur de 500 000 € transférés depuis le programme 123 « Conditions de vie outre-mer » de la mission « Outre-mer », mentionnés dans le Rapport relatif au Décret n° 2020-1448 du 24 novembre 2020 portant transfert de crédits.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 37 -->
 
 L’entrée en vigueur de ce dispositif est cependant subordonnée à une décision de compatibilité de la Commission européenne, auprès de laquelle il a été notifié. Dans cette attente, les crédits correspondants n’ont pas été engagés en fin d’année 2020 et ont été reportés afin de permettre l’attribution des subventions en 2021 et participer ainsi à la relance et au soutien de ce secteur, dont les revenus, notamment publicitaires ont été particulièrement affectés par la crise sanitaire.
 
@@ -1005,7 +975,6 @@ La réserve de précaution initiale constituée en 2020 sur les crédits du prog
 La levée totale de la réserve de précaution a été accordée le 31 juillet 2020, à hauteur de 11 215 895 € en AE et en CP et a pour contribuer au financement du plan de restructuration de la société Presstalis.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1042,7 +1011,6 @@ La levée totale de la réserve de précaution a été accordée le 31 juillet 2
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 39 -->
 
 S’agissant des engagements 2020 et antérieurs non couverts par des paiements au 31/12/2020, le montant de 50 743 898 € s’explique comme suit :
 
@@ -1083,7 +1051,6 @@ Le montant estimé des CP 2021 sur engagements non couverts par des paiements a
 - le fonds de soutien à l’émergence et l’innovation dans la presse.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1123,7 +1090,6 @@ Le cadre de relations entre l’État et l’Agence France-Presse (AFP) défini 
 Le montant versé correspond au coût de la prestation achetée par l’État à l’Agence, soit la fourniture en continu de fils d’information pour l’ensemble de l’administration centrale de l’État (tous ministères confondus) et de ses services déconcentrés. L’identification des besoins de l’État a fait l’objet d’un travail dans chaque ministère, service par service. La tarification appliquée à ces besoins est identique à celle appliquée par l’Agence à ses autres clients mais un rabais commercial a été appliqué compte tenu de l’importance du contrat pour l’Agence. La convention d’abonnement a été prorogée par tacite reconduction pour une période de 5 ans à compter du 31 décembre 2018.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 41 -->
 
 <!-- tableau id=p041-t154 pages=41 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1165,7 +1131,6 @@ Un nouveau COM a été signé pour 2019-2023 dans lequel a été acté le rehaus
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p042-t126 pages=42 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -1208,7 +1173,6 @@ L’aide au portage est destinée à soutenir le développement de ce mode de di
 Les règles régissant le fonds d’aide au portage de la presse, fixées par le décret n°  1009 du 6 novembre 1998, ont été réformées à plusieurs reprises. Une modification est intervenue en 2017 (décret n°  2017-1332 du 11 septembre 2017) afin de prendre en compte les recommandations issues du rapport commun de l’IGAC et de l’IGF remis en février  2017 et de rendre le dispositif plus efficace en inscrivant dans la durée le soutien public au portage de la presse, tout en s’adaptant aux évolutions de ce marché.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 43 -->
 
 Le dispositif s’est enrichi de nouveaux principes visant essentiellement à relancer le portage de la presse et notamment celui de la presse quotidienne régionale, à savoir :
 
@@ -1239,7 +1203,6 @@ La répartition de l’enveloppe générale entre l’aide aux éditeurs (23 55
 La deuxième section de l’aide soutient les réseaux de portage en fonction de la progression du taux de portage pour compte de tiers. Pour prendre en compte le ralentissement de la progression du portage pour compte de tiers, la réforme de 2017 a introduit un taux calculé sur 4 ans (contre 3 auparavant), soit entre les années N-5 et N-1. Cette section de l’aide vise à encourager l’ouverture des réseaux de portage. Le taux de portage pour compte de tiers est calculé en divisant le nombre d’exemplaires de publications faisant l’objet d’un portage pour compte de tiers par le nombre total d’exemplaires de publications portés par le réseau de portage, tels que définis par l’article 1er du décret relatif au fonds d’aide au portage de la presse, pour l’année considérée. Pour chaque réseau de portage, une aide à l’exemplaire porté est déterminée en multipliant la progression exprimée en points de pourcentage du taux de portage pour compte de tiers par un coefficient, fixé par arrêté en 2020 à 0,04 €. Cette aide ne peut être supérieure à 0,085 € par exemplaire. Au-dessus de quinze millions d’exemplaires, l’aide unitaire est plafonnée à 0,075 €. Le montant est fixé par arrêté. Cette nouveauté introduite par la réforme de 2017 vise à éviter qu’un acteur dominant ne capte l’essentiel d’une éventuelle hausse de l’enveloppe consacrée aux réseaux.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Comme pour la section éditeurs, les coefficients utilisés dans le calcul de l’aide aux réseaux ont été ajustés afin de garantir une consommation optimale des crédits.
 
@@ -1272,7 +1235,6 @@ En 2020, selon les estimations de l’Union de recouvrement des cotisations de s
 Il s’agit d’un dispositif « de guichet », le versement de l’État découlant du nombre d’agents de la vente y ayant accès. Les modalités de compensation à l’Urssaf Caisse nationale sont définies par la convention financière du 27  juin 2013, un échéancier annuel fixant le montant pour l’année en cours. Le montant prévu en LFI  2020 était de 12 887 903 €. Au vu de l’échéancier 2020, un montant de 9 233 933 € a été versé en fin de gestion 2020.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 45 -->
 
 En effet, pour mémoire, l’article 6 de la convention prévoit la possibilité de déduire partiellement ou totalement du montant de l’échéancier le trop versé constaté à la fin de l’année précédente, lors du versement pour l’année en cours. Une créance consolidée à fin 2019 de 816 554 € ayant été constatée pour le dispositif dans la trésorerie du gestionnaire, le montant du versement 2020, actualisé fin octobre par l’Ursssaf Caisse nationale à 10  050 487 €, a été diminué d’autant dans l’échéancier des versements transmis, qui mentionnait ainsi un versement effectif de 9 233 933 €.
 
@@ -1308,7 +1270,6 @@ L’aide attribuée au titre de la troisième section est destinée aux quotidie
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### 2) Les publications nationales d’information politique et générale à faibles ressources publicitaires
 
@@ -1355,7 +1316,6 @@ Les règles régissant le fonds sont fixées par le décret n° 89-528 du 28 j
 L’aide attribuée au titre de la première section du fonds bénéficie aux quotidiens locaux répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales (moins de 5 %).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 47 -->
 
 L’aide attribuée au titre de la deuxième section bénéficie à des quotidiens locaux qui ne sont pas éligibles à la première section notamment du fait de la part des recettes de petites annonces dans leurs recettes publicitaires totales, mais qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales (moins de 15 %), et dont plus du quart de la diffusion payée est assurée par voie d’abonnement postal.
 
@@ -1386,7 +1346,6 @@ La troisième section s’adresse aux publications éligibles autres que les heb
 Le décret n° 2016-1161 du 26 août 2016 a en outre plafonné cette aide à 25 % du total des crédits de ce dispositif pour un seul groupe de presse. Ce décret a également prorogé le fonds jusqu’au 31 décembre 2018. Afin de pouvoir attribuer les aides au titre du fonds en 2019, il a été nécessaire de renouveler sa base juridique par une modification du décret de 2004. Le décret modificatif n° 2019-1291 du 4 décembre 2019 est donc venu proroger le fonds jusqu’en 2022.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, 249 publications (254 en 2019) ont perçu une aide moyenne de 5 904 €. La part des crédits allouée aux trois premiers titres bénéficiaires s’élève à 5,8 % de la dotation du dispositif.
 
@@ -1420,7 +1379,6 @@ Les crédits ouverts en LFI 2020 pour cette aide étaient de 150 000 €. En 
 Le montant de l’aide en 2020 s’est cependant élevé à 92 541 €, dont 87 563 € pour la PQN et 4 978 € pour la PQR-PQD ; aucun besoin de financement n’a été constaté suite aux excédents de trésorerie résultant de la gestion des années précédentes (avec notamment un surcoût moindre qu’escompté après impact réel des réformes des retraites successives).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 49 -->
 
 Depuis 2006, 436 salariés de la PQN et 1 354 salariés de la presse quotidienne en régions (PQR et PQD) ont adhéré au dispositif. L’entrée dans le dispositif est close depuis le 31 décembre 2011. Compte tenu des départs à la retraite, le nombre de bénéficiaires décroît massivement à partir de l’année 2013, même si les conditions d’âge ont été modifiées en application de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites et de la loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité sociale pour 2012, puis à nouveau par le décret n° 2012-847 du 2 juillet 2012 relatif à l’âge d’ouverture du droit à pension de vieillesse. Le nombre de bénéficiaires en 2020 s’est élevé à 3 (6 en 2019, 13 en 2018, 15 en 2017, 56 en 2016, 106 en 2015) pour la presse quotidienne nationale et à  1 (8 en 2019, 20 en 2018, 47 en 2017, 96 en 2016, 232 en 2015) pour la presse quotidienne en régions.
 
@@ -1447,7 +1405,6 @@ Les crédits de la LFI ont été versés dès le mois de mars (27 000 000 €
 Une deuxième section est consacrée à la distribution et la promotion de la presse française à l’étranger. Elle a représenté 850 000 € en 2020, montant stable depuis 2010. Cette aide est centrée sur la presse d’information politique et générale. Cette année, l’aide a été ainsi répartie entre les deux messageries : 790 500 € pour France Messagerie et 59 500 € pour les Messageries lyonnaises de presse (MLP).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Enfin, une troisième section, instaurée pour la seule année 2020 par le décret n° 2020-814 du 29 juin 2020, a été dotée de 86 006 246 €. Cette troisième section a, tout d’abord, permis à l’État de participer aux besoins de financement de France Messagerie, pour un montant de 68 000 000 €. Ensuite, les crédits de la troisième section ont été mobilisés pour la mise en place de l’aide exceptionnelle instituée au bénéfice de certains éditeurs par le décret n°  2020-1384 du 13 novembre 2020. Le montant de l’aide s’est élevé à 6 449 359 €. Enfin, l’État a décidé de prendre en charge les chèques de qualification dus par la messagerie au titre du premier semestre 2020, via la troisième section, pour un montant de 11 556 887 €.
 
@@ -1478,7 +1435,6 @@ Au total, sur ce dispositif, un montant de 23 986 422 € a été engagé et �
 Le fonds stratégique pour le développement de la presse (FSDP) verse des aides à l’investissement, sous forme de subventions ou d’avances remboursables, aux projets de développement des éditeurs ou agences de presse. Il a été créé par le décret n° 2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse et réformé par le décret n° 2016-1161 du 26 août 2016 relatif au soutien à l’émergence et à l’innovation dans la presse et réformant les aides à la presse, puis par le décret n° 2020-1552 du 9 décembre 2020, dans le cadre du plan de filière et du projet de modernisation du fonds et de renforcement de ses dispositifs d’aide.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 51 -->
 
 Sont éligibles au FSDP :
 
@@ -1511,7 +1467,6 @@ Pour l’année 2020, 70 projets ont été aidés par le FSDP, pour un montant 
 Le montant moyen de l’aide attribuée en 2020 est de 215 508 €, à la hausse comparativement à 2018 et 2019.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p052-t140 pages=52 -->
 - **Titre** : Projets aidés en 2020 par nature d’investissements
@@ -1562,7 +1517,6 @@ Ce fonds s’appuie sur trois dispositifs d’intervention complémentaires :
 - les appels à projets pour des programmes d’incubation dédiés aux médias émergents et aux fournisseurs de solutions aux médias. Visant à renforcer le dynamisme et l’attractivité de l’entrepreneuriat dans le secteur des médias, ces programmes d’incubation doivent être attentifs aux moyens d’hébergement, mais aussi de conseil et de formation dédiés aux incubés ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 53 -->
 
 - les appels à projets portant sur la réalisation de programmes de recherche innovants, définis avec les acteurs du secteur de la presse. Ils doivent permettre de développer une expertise sur des thèmes au cœur des mutations du secteur (monétisation de l’information, big data...) et aux retombées positives sur l’ensemble des acteurs de la presse.
 
@@ -1605,7 +1559,6 @@ En exécution 2020, les crédits consommés au titre du FSEIP se sont élevés r
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p054-t126 pages=54 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1648,7 +1601,6 @@ En 2020, 141 médias ont été soutenus sur les 224 médias candidats. Ainsi, 1�
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 55 -->
 
 Les crédits initialement inscrits dans la loi de finances pour 2020 pour l’action 6 du programme 180 «  Presse et médias » se sont élevés à 30 748 639 €.
 
@@ -1679,7 +1631,6 @@ Le montant des frais de fonctionnement de la commission du FSER est fixé chaque
 Toutefois les dépenses de fonctionnement effectives (4 474 € en 2020) sont très inférieures à ce montant prévisionnel. Elles correspondent essentiellement aux frais de déplacement des membres de la commission qui délibèrent sur les demandes de subventions sélectives à l’action radiophonique instruites pas les services de la direction générale des médias et des industries culturelles, ces frais étant pris en charge par le FSER. La commission comprend onze membres, qui viennent siéger deux fois par mois, d’avril à mars. Parmi eux, quatre représentants des radios associatives viennent de province ; leurs frais de déplacement et de séjour sont pris en charge, sur justificatif, selon le droit commun des remboursements de frais dans l’administration.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Par ailleurs, les crédits de fonctionnement du FSER peuvent couvrir des frais d’études ou de fournitures courantes, ainsi que les frais afférents aux contrôles sur pièce ou sur place organisés afin de vérifier le respect par les radios demandeuses des dispositions régissant le fonds.
 
@@ -1721,7 +1672,6 @@ La différence entre le montant des aides accordées au titre de 2020, 30 669 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 57 -->
 
 En 2020, la CIRT a poursuivi son soutien à la radio franco-marocaine Médi1, en mettant à disposition de la radio de 19 journalistes francophones. L’objectif était d’assurer la diffusion en langue française de 50  % de la grille de programmes de Médi1.
 
@@ -1738,7 +1688,6 @@ Pour cet exercice, l’activité de la société a pu se poursuivre jusqu’à f
 Selon les dernières estimations, (les comptes 2020 n’étant pas encore disponibles), le versement de la subvention d’exploitation et la mobilisation du report à nouveau devraient permettre à la société d’atteindre l’équilibre. Au 31 décembre 2020, la société constatait un solde de trésorerie positif de 25 k€.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1764,7 +1713,6 @@ Selon les dernières estimations, (les comptes 2020 n’étant pas encore dispon
 ## LIVRE ET INDUSTRIES CULTURELLES
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1789,7 +1737,6 @@ En 2020, l’action publique en faveur de l’économie du livre a été particu
 En premier lieu, face aux conséquences économiques de la crise sanitaire, les aides publiques aux acteurs de la chaîne du livre ont été considérablement amplifiées. Le Centre national du livre (CNL) a d’abord déployé un fonds d’urgence au printemps 2020, financé par son fonds de roulement (5 M€) et par des apports d’organismes de gestion collective, en direction des auteurs, des librairies francophones à l’étranger et des petites maisons d’édition. La troisième loi de finances rectificatives pour 2020 a financé un plan de soutien dédié au secteur du livre  : les librairies établies en France ont bénéficié d’une aide exceptionnelle, gérée par le CNL, destinée à compenser l’équivalent de deux mois de coûts fixes correspondant à la période de fermeture lors du premier confinement (25 M€) ; une première étape de la modernisation des librairies a été mise en œuvre par le CNL et les services déconcentrés (6 M€) ; les maisons d’édition de petite et moyenne dimension ont été soutenues par le CNL et les services déconcentrés (5  M€). En fin d’année 2020, une nouvelle interdiction d’accueillir le public en librairie a conduit le Gouvernement à prendre en charge les frais d’expédition des librairies et des disquaires sur la période du 5 novembre au 31 décembre 2020 ; cette mesure a été financée par une partie des crédits non consommés de l’aide exceptionnelle aux librairies.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Livre et industries culturelles Programme n° 334 61 -->
 
 En second lieu, au-delà du fonds d’urgence porté par le CNL et délégué à la Société des gens de lettres (SGDL), les problématiques économiques et sociales concernant les auteurs de l’écrit, et plus largement l’ensemble des artistes-auteurs, ont continué d’acquérir une acuité forte : prise en compte de la diversité de leurs revenus principaux et accessoires dans le décret du 28 août 2020 ; opération de rapprochement des associations de sécurité sociale des artistes-auteurs (Agessa et Maison des artistes) vers un organisme unique ; suivi de la mise en œuvre de certaines recommandations du rapport de Bruno Racine sur l’auteur et l’acte de création ; mission sur le contrat de commande confiée au Conseil supérieur de la propriété littéraire et artistique ; organisation d’une concertation sur la rémunération des auteurs de bande dessinée en dédicace dans le cadre de leur participation à des salons et festivals.
 
@@ -1806,7 +1753,6 @@ La situation sanitaire, et notamment le report du second tour des élections mun
 L’année 2020 a vu enfin la réfection de la partie réglementaire du livre III du code du patrimoine consacré aux bibliothèques (décret n° 2020-195 du 4 mars 2020) et la publication d’un « Guide de gestion des documents patrimoniaux à l’attention des bibliothèques territoriales » (30 juin 2020).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 BILAN STRATÉGIQUE PLR 2020 -->
 
 Les travaux de réhabilitation du quadrilatère Richelieu de la Bibliothèque nationale de France (BnF) ont connu un retard de six mois, qui devrait repousser à la fin 2021 la livraison des derniers bâtiments rénovés. Le projet de rénovation des espaces publics de la Bibliothèque publique d’information (Bpi) a été revu pour le coordonner au mieux avec les travaux de restructuration du Centre Pompidou ; une première tranche de travaux d‘aménagement de la Bpi interviendra à la fin 2021.
 
@@ -1829,7 +1775,6 @@ Dans le champ plus spécifique du soutien au secteur de la musique enregistrée,
 La majorité de ces dispositifs a ainsi été confiée au nouveau Centre national de la musique (CNM), créé le 1 er janvier 2020. Conformément à la loi du 30 octobre 2019 portant sa création, l’établissement a désormais compétence en matière de soutien à la création, la distribution, l’exportation ou encore l’innovation pour l’ensemble du secteur musical et des variétés. Depuis le 1er octobre 2020, le CNM a par ailleurs autorité pour la délivrance des agréments dans le cadre du crédit d’impôt au titre des dépenses de production et de développement d’œuvres phonographiques, prorogé en loi de finances pour 2021 jusqu’au 31décembre 2024, et renforcé par une augmentation de ses taux, de ses plafonds et de ses dépenses éligibles afin de permettre aux entreprises du secteur phonographique de surmonter les difficultés générées par la crise sanitaire et d’encourager la reprise des investissements afin de défendre la place de la production musicale française.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Livre et industries culturelles Programme n° 334 63 -->
 
 Par ailleurs, face à l’impact de la crise sanitaire pour l’ensemble de la filière musicale, le CNM a, quelques semaines seulement après sa création, été pleinement mobilisé pour administrer des dispositifs exceptionnels de soutien, mis en œuvre dès le mois de mars et tout au long de l’année 2020. L’établissement a pour cela bénéficié de moyens exceptionnels à hauteur de 152 M€ attribués notamment par les lois de finances rectificatives des 30 juillet et 30 novembre 2020. En parallèle, l’établissement a pu mettre en œuvre sa feuille de route en matière d’études, d’observation et d’actions d’intérêt général (étude relative au mode de répartition de la valeur pour l’écoute de musique en ligne, programme visant à promouvoir l’égalité entre les femmes et les hommes, etc). Enfin, et malgré le contexte impliquant une mobilisation pleine et entière autour de dispositifs exceptionnels de soutien, c’est avec succès que le CNM a intégré 4 associations du secteur musical (Bureau Export, CALIF, FCM et IRMA) qui l’ont rejoint le 1 er novembre 2020.
 
@@ -1856,7 +1801,6 @@ En ce qui concerne le secteur du cinéma, le dispositif de soutien exceptionnel 
 [^3]: [3] Dispositifs désormais financé sur les crédits du programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture ».
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1907,7 +1851,6 @@ Le périmètre du 1er sous-indicateur a été modifié dans le cadre du PAP 2015
 Sources des données : système d’information de la BnF
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 65 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1926,7 +1869,6 @@ Bien évidemment, la crise sanitaire a profondément impacté les bibliothèques
 - Compte tenu de leur fermeture au public pendant trois mois, de l’instauration de jauges et la limitation des activités sociales lors des périodes de reprise d’activité, on peut estimer la fréquentation des bibliothèques à environ 4 millions de visiteurs, soit environ le tiers de leur fréquentation une année normale.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 #### 2. Accès au document écrit (indicateur 1.2)
 
@@ -1974,7 +1916,6 @@ Commerce culturel indépendant : tout ce qui ne relève pas des grandes surfaces
 Sources des données : Enquête Kantar TNS – Sofres réalisée auprès d’un échantillon représentatif de 3 000 individus de 15 ans et plus, interrogés trimestriellement sur le cumul de leurs achats de livres.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 67 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2001,7 +1942,6 @@ Malgré les conséquences économiques de la crise sanitaire, la part de marché
 Les données disponibles suggèrent qu’au premier trimestre 2020, les ventes des librairies étaient en progression, brutalement interrompue par la crise.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 L’interdiction d’accueillir le public et le recours limité au retrait de commande ont provoqué l’effondrement des ventes des librairies au printemps.
 
@@ -2016,7 +1956,6 @@ La stabilité de la part de marché des librairies recouvre des situations hét�
 Cette stabilité de la part de marché des librairies indépendantes s'inscrit par ailleurs dans un contexte de poursuite voire d'accélération des tendances précédemment à l’œuvre : progression du poids des grandes surfaces spécialisées (+1,5 point de pdm valeur, de 27,0 % à 28,5 %) et de la vente en ligne (+1 point, de 21,0 % à 22,0 %) au détriment des achats en grandes surfaces non spécialisées (-1,5 point, de 18,5 % à 17,0 %) et dans les canaux clubs/correspondances (-1,5 point également, de 7,5 % à 6,0 %).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 69 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2055,7 +1994,6 @@ Cette stabilité de la part de marché des librairies indépendantes s'inscrit p
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2086,7 +2024,6 @@ Cette stabilité de la part de marché des librairies indépendantes s'inscrit p
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 71 -->
 
 <!-- tableau id=p071-t225 pages=71 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2122,7 +2059,6 @@ Cette stabilité de la part de marché des librairies indépendantes s'inscrit p
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2167,7 +2103,6 @@ Cette stabilité de la part de marché des librairies indépendantes s'inscrit p
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 73 -->
 
 <!-- tableau id=p073-t136 pages=73 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -2188,7 +2123,6 @@ Cette stabilité de la part de marché des librairies indépendantes s'inscrit p
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2219,7 +2153,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 75 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2260,7 +2193,6 @@ Les crédits inscrits dans la loi de finances initiale pour 2020 pour le program
 Au cours de l’année, le solde des mouvements réglementaires et législatifs a augmenté le montant des crédits ouverts de 442 225 600 € en AE et de 443 293  651 € en CP.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les mouvements réglementaires et législatifs se décomposent comme suit :
 
@@ -2306,7 +2238,6 @@ Le reliquat de crédits disponibles sur crédits ouverts, s’élève au terme d
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 77 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2343,7 +2274,6 @@ Le reliquat de crédits disponibles sur crédits ouverts, s’élève au terme d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant des engagements non couverts par des paiements au 31/12/2019, soit 26 486 447 €, se décompose comme suit :
 
@@ -2386,7 +2316,6 @@ Le montant prévisionnel des CP 2021 sur engagements non couverts au 31/12/2020,
 - 733 806 € au titre des autres restes à payer.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 79 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2435,7 +2364,6 @@ Le montant prévisionnel des CP 2021 sur engagements non couverts au 31/12/2020,
 Ces crédits sont intégrés au sein des sous-actions 3 « Développement de la lecture et des collections » et 4 « Édition, librairie et professions du livre ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses de fonctionnement exécutées en 2020 correspondent principalement aux dépenses liées au droit de prêt en bibliothèque (9 806 737 €) et au règlement du contentieux avec la société internationale de diffusion et d’édition (SIDE) (10 756 395 €).
 
@@ -2475,7 +2403,6 @@ Les crédits dédiés à la subvention pour charges de service public attribuée
 Les crédits dédiés à la subvention pour charges de service public attribuée à la Bibliothèque publique d’information (Bpi) sont intégrés à la sous-action 3  »Développement de la lecture et des collections«  de l’action 1 du programme. L’écart entre la subvention effectivement versée (6 724 174 €) et la prévision initiale (6 887 559 €) tient essentiellement à l’annulation des crédits de la réserve de précaution.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 81 -->
 
 Les crédits dédiés à la subvention pour charges de service public attribuée au Centre national du livre (CNL) sont intégrés à la sous-action 4 « Edition, librairies et professions du livre » de l’action 1 du programme. L’écart entre la subvention effectivement versée (53 560 700 €) et la prévision initiale (24 643 000 €) tient essentiellement à l’abondement de crédits de 34 061 000 € dans le cadre des crédits ouverts en LFR3, pour financer des aides aux librairies et aux maisons d’édition en vue de répondre à la situation exceptionnelle engendrée par la crise sanitaire et l’épidémie de Covid-19. Les crédits de la SCSP du CNL ont enfin été réduits de 4 000 000 € en novembre pour être redéployés et mobilisés par l’administration centrale, pour la mise en place d’un dispositif de prise en charge des frais d’expédition des librairies dont la gestion a été confiée à l’Agence des services de paiement (ASP). L’intégralité de ces crédits a été consommée, dont 290 517 € liés aux frais de gestion de ce dispositif.
 
@@ -2505,7 +2432,6 @@ La participation de la BnF s’effectue par l’abondement d’un fonds de conco
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DEPENSES D’INTERVENTION
 
@@ -2548,7 +2474,6 @@ Ces crédits sont consacrés à la mise en œuvre de programmes ministériels et
 - l’amélioration de la connaissance des professionnels de la lecture publique en matière d’offre de documentaires audiovisuels mais aussi, plus globalement, la contribution à l’élargissement de l’audience du film documentaire en bibliothèques et à un meilleur signalement des fonds audiovisuels des bibliothèques de lecture publique ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 83 -->
 
 - l’animation des réseaux de professionnels des bibliothèques, à travers l’association des bibliothécaires de France (ABF) et l’association des bibliothécaires départementaux de prêt (ADB) ;
 
@@ -2585,7 +2510,6 @@ L’exécution 2020 a permis de faire face aux différents besoins identifiés d
 - le Bureau international de l’édition française (BIEF) qui est chargé de faciliter et d’encourager les exportations et les échanges de droits pour les 280 maisons et groupes d’édition française qui en sont membres, par des actions de promotion de la production éditoriale française sur les salons et foires du livre à l’international, par une activité de veille et d’analyse des marchés étrangers et par une mise en réseau des éditeurs français avec leurs homologues étrangers dans le cadre de rencontres professionnelles (2 432 000 €) ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - le Syndicat de la librairie française (SLF) qui regroupe aujourd’hui près de 600 librairies de toutes tailles, généralistes ou spécialisées, dont la vente de livres au détail constitue l’activité principale. Au cœur de ses missions figure la défense de la loi du 10 août 1981 relative au prix du livre qui a permis au marché du livre de se développer grâce à des réseaux de diffusion à la fois denses et variés. La multiplicité des canaux de diffusion permet de garantir la diversité de la création éditoriale en favorisant son accès auprès d’un large public sur l’ensemble du territoire. Le SLF a bénéficié en 2020 d’une subvention de 215 000 € pour mettre en œuvre un programme d’actions visant notamment à accompagner la modernisation et le développement ainsi que la promotion et le renforcement du travail qualitatif de la librairie indépendante.
 
@@ -2608,7 +2532,6 @@ S’agissant de la sous-action 4 « Edition, librairie et professions du livre�
 Ces crédits correspondent aux subventions d’investissement respectivement versées à la Bibliothèque nationale de France (23 112 392 € en AE et en CP), à la Bibliothèque publique d’information (4 200 780 € en AE et 2 655 388 € en CP) et au Centre national du livre (72 000 € en AE et en CP).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 85 -->
 
 ### ACTION
 
@@ -2657,7 +2580,6 @@ Les subventions pour charge de service public versées en 2020 correspondent aux
 - Versement de 300 000 € en AE et CP au titre des activités de l’observatoire de l’économie de la filière musicale, désormais rattaché au CNM ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Versement de 1 000 000 € en AE et CP pour la mise en œuvre d’un plan de sauvegarde pour la filière phonographique, en redéploiement des crédits d’intervention initialement fléchés sur le dispositif de l’aide à l’innovation et à la transition numérique ;
 
@@ -2692,7 +2614,6 @@ SOUS-ACTION 02 : SOUTIEN DANS LE DOMAINE DU CINEMA ET PROTECTION DU PATRIMOINE
 Les interventions déconcentrées en faveur du cinéma, dédiées au soutien en région des festivals et des associations de diffusion, sont depuis 2018 prises en charge par le Centre national du cinéma et de l’image animée (CNC), répondant ainsi à la double volonté de renforcer la rationalisation des dépenses de l’État et la cohérence de ses modes d’action.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 87 -->
 
 SOUS-ACTION 03 : HAUTE AUTORITÉ POUR LA DIFFUSION DES ŒUVRES ET LA PROTECTION DES DROITS SUR INTERNET (HADOPI)
 
@@ -2743,7 +2664,6 @@ Ces dépenses correspondent à des dotations exceptionnelles versées au Centre 
 - 30 000 000 € pour le financement des mesures de soutien à la filière cinématographique.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2786,7 +2706,6 @@ Ces dépenses correspondent à des dotations exceptionnelles versées au Centre 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 89 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2851,7 +2770,6 @@ Ces dépenses correspondent à des dotations exceptionnelles versées au Centre 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -2895,7 +2813,6 @@ Le nouveau pôle doit regrouper un conservatoire national de la presse et un cen
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 91 -->
 
 La subvention pour charges de service public connaît un écart par rapport à la LFI 2020 correspondant au montant de la réserve de précaution (- 2 644 218 € en AE et en CP), ajusté de trois compléments en gestion respectivement de 770 912 € pour contribuer au plan de rattrapage indemnitaire de l’établissement, 36 300 € au titre du financement de la prime Covid et 497 371 € pour contribuer à la prise en charge des surcoûts ponctuels relatifs à la réouverture de Richelieu.
 
@@ -2928,7 +2845,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p092-t142 pages=92 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2988,7 +2904,6 @@ Le résultat de l’année 2020 est supérieur aux prévisions initiales grâce 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 93 -->
 
 <!-- tableau id=p093-t165 pages=93 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3048,7 +2963,6 @@ Le résultat de l’année 2020 est supérieur aux prévisions initiales grâce 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 Le solde budgétaire de l’année 2020 (-4,59 M€) est en amélioration par rapport aux prévisions initiales grâce à une baisse des dépenses (-8,1 % soit -21,1 M€), principalement des deux enveloppes, l’enveloppe de fonctionnement (-3,1 % soit 7,8 M€) et d’investissement (-2,7 % soit -7 M€). Au demeurant, la diminution des recettes est marquée (4,5 % soit -10,7 M€) notamment par une baisse des recettes fléchées (-6,5 % soit -10 M€) et notamment des recettes propres fléchées (-9,1 M€) correspondant aux dépenses d’investissement. En conséquence, le solde budgétaire, bien que déficitaire, est en nette amélioration de -14,9 M€ à -4,5 M€.
 
@@ -3080,7 +2994,6 @@ Les besoins de trésorerie s’établissent au CF 2020 à 6,31 M€ contre 16,7
 Le nombre d’équivalents temps plein travaillés (ETPT) en fin d’exercice s’établit à 2 167 ETPT sous plafond et 6 ETPT hors-plafond, soit légèrement inférieur aux estimations retenues en BI 2020 pour les emplois sous plafond (2180 ETPT).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 95 -->
 
 ### BPI - BIBLIOTHÈQUE PUBLIQUE D'INFORMATION
 
@@ -3109,7 +3022,6 @@ Le décret statutaire de la Bpi, en date du 27 janvier 1976, a été modifié et
 En matière de rationalisation des fonctions support, depuis le 1er janvier 2020 la Bpi a mis en place une organisation dématérialisée de la chaîne de la dépense, lui permettant d’assurer le bon fonctionnement administratif et financier de l'établissement, durant la crise sanitaire.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p096-t150 pages=96 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3157,7 +3069,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 97 -->
 
 <!-- tableau id=p097-t142 pages=97 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3199,7 +3110,6 @@ Le résultat de l’année 2020 est supérieur aux prévisions initiales grâce 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p098-t130 pages=98 -->
 - **Unité** : (en milliers d'euros)
@@ -3265,7 +3175,6 @@ Le résultat de l’année 2020 est supérieur aux prévisions initiales grâce 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 99 -->
 
 <!-- tableau id=p099-t128 pages=99 -->
 - **Unité** : (en milliers d'euros)
@@ -3302,7 +3211,6 @@ Les dépenses d’investissement (5 622 809 € en AE et 1 881 388 € en 
 La Bpi enregistre un excédent budgétaire de 2,9 M€ alors qu’il était prévu un prélèvement sur trésorerie de 4,6 M€ en Bi 2020. Cette amélioration de la situation s’explique notamment par l’écart entre les encaissements des financements du projet de rénovation de la Bpi (participations du ministère de la Culture et du CNAC-GP) et les reversements à l’OPPIC. Ces crédits ont abondé la trésorerie fléchée de l’établissement des exercices antérieurs et sont reversés à l’OPPIC à partir de 2019, conformément à l’échéancier en vigueur.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p100-t136 pages=100 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3349,7 +3257,6 @@ Ces mesures ont pu être financées grâce aux crédits exceptionnels à hauteur
 Malgré ce contexte de crise, le CNM a pu poursuivre sa structuration administrative, en intégrant, après leur dissolution au 31 octobre 2020 et la reprise de leurs biens, droits et obligations conformément à l’article 6 de la loi du 30 octobre 2019, les associations d’intérêt général de la filière musicale : Bureau Export de la musique française (Burex), Fonds pour la Création Musicale (FCM), Club action des labels et des disquaires indépendants français (CALIF), Centre d’information et de ressources pour les musiques actuelles (IRMA). Il a également, à compter du 1er octobre 2020, commencé à délivrer, au nom du ministre chargé de la culture, les agréments prévus pour le bénéfice du crédit d'impôt pour dépenses de production d'œuvres phonographiques et du crédit d'impôt pour dépenses de production de spectacles vivants.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 101 -->
 
 Les perspectives d’achèvement de la structuration de l’établissement et d’intégration des personnels des structures ayant été incluses dans son périmètre ont par ailleurs conduit le CNM à la recherche de nouveaux locaux tout au long de l’année 2020. Cette démarche a abouti en fin d’année 2020 à la signature d’un bail devant permettre, d’ici le printemps 2021, le rassemblement des équipes dans de nouveaux locaux situés dans le 13ème arrondissement de Paris.
 
@@ -3381,7 +3288,6 @@ Le CP comporte 40 membres représentants des organisations directement concerné
 La dotation budgétaire 2020 du CNM connaît un écart de 154 M€ par rapport à la LFI, en raison des abondements exceptionnels à hauteur de 152 M€ par des crédits obtenus en loi de finances rectificative, et par des redéploiements internes aux programmes 131 et 334 de 1 M€ chacun, pour la mise en œuvre de mesures de soutien en réponse à la crise sanitaire.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3428,7 +3334,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le résultat de l’année 2020 est supérieur aux prévisions initiales en raison des dotations budgétaires exceptionnelles dévolues à l’établissement chargé de mettre en place les dispositifs de soutien et de sauvegarde à l’ensemble de la filière musicale en réponse à la crise sanitaire. Ainsi, malgré une diminution de près des deux tiers des recettes fiscales attendues, le CNM affiche un résultat bénéficiaire de plus de 91 M€, en raison du volume important des subventions de l’Etat perçues en fin d’année 2020, afin d’alimenter des dispositifs de soutien dont les crédits ont vocation à être consommés en début d’année 2021.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 103 -->
 
 <!-- tableau id=p103-t144 pages=103 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3491,7 +3396,6 @@ Le résultat de l’année 2020 est supérieur aux prévisions initiales en rais
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p104-t142 pages=104 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3548,7 +3452,6 @@ L’année 2020 a été marquée par de nombreuses et importantes évolutions bu
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 105 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -3579,7 +3482,6 @@ L’intérim du précédent président de l'établissement, qu’il assurait dep
 Le dernier contrat d'objectifs et de performance (COP) du CNL a pris fin en 2017. Depuis 2018, l’établissement prépare un nouveau COP dont le projet devrait aboutir en fin d’année 2021.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 En matière immobilière, le CNL répond depuis 2019 à ses obligations réglementaires, son schéma pluriannuel de stratégie immobilière (SPSI) 2017-2021 ayant été approuvé en 2018, avec des travaux d’accessibilité finalisés l’année suivante.
 
@@ -3616,7 +3518,6 @@ Au total, en 2020 la subvention pour charge de service public du CNL s’est él
 La dotation en fonds propres (72 000 €) connaît, quant à elle, un écart de - 3 000€ en AE et en CP correspondant au montant de la réserve de précaution.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 107 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3672,7 +3573,6 @@ En recettes, l’atterrissage de fin de gestion est proche des prévisions du BR
 Le résultat de l’exercice (11,47 M€) est donc supérieur aux prévisions initiales (- 2,23 M€), avec une CAF qui est également en forte progression par rapport aux prévisions du dernier BR de l’année (11,25 M€ au lieu de 1,16 M€).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 Le niveau final du FDR s’élève à 32,87 M€, avec un niveau final de trésorerie de 32,96 M€. Ce montant demeure exceptionnellement élevé en raison du décalage entre le financement du plan de soutien accordée en 2020 et la mise en œuvre des mesures de relance qui se poursuivront en 2021.
 
@@ -3735,7 +3635,6 @@ Le niveau final du FDR s’élève à 32,87 M€, avec un niveau final de trés
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 109 -->
 
 <!-- tableau id=p109-t188 pages=109 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3783,7 +3682,6 @@ Seules les dépenses d’intervention progressent cette année (+20,12 M€ soi
 L’année 2020 est essentiellement marquée par un abondement élevé de la trésorerie de 11,77 M€ qui résulte de l’excédent budgétaire dégagé par les crédits d’intervention.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p110-t136 pages=110 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3817,7 +3715,6 @@ Face à cette crise inédite, le CNC a adapté son action en plusieurs temps :
 - dans un premier temps, le CNC a mis en œuvre cinq mesures d’urgence, en subsidiarité avec les fonds et mesures transversales de l’Etat : la mobilisation exceptionnelle des soutiens automatiques pour faire face à des besoins urgents en trésorerie ; la suspension du recouvrement de la TSA assise sur février et mars (finalement exonérée en LFI 2021) ; la mise en place de fonds d’aide aux auteurs en partenariat avec la SACD, la SCAM et la SACEM ; le versement anticipé de soutiens sélectifs ; le maintien des subventions aux festivals annulés. En complément, le Parlement a adopté une dérogation exceptionnelle permettant aux œuvres dont la sortie a été empêchée par la fermeture des salles de cinéma de faire l’objet d’une première diffusion sur une plateforme de vidéo à la demande à l’acte tout en conservant leur éligibilité aux aides du CNC ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 111 -->
 
 - dans un deuxième temps, celui du déconfinement et de la réouverture des cinéma, il s’est agi d’accompagner la reprise avec la mise en place d’un fonds d’assurance et de garantie pour la reprise des tournages (doté de 50 M€ par l’État) en l’absence de couverture du risque Covid-19 par le marché assurantiel privé, et d’une majoration de la génération des soutiens automatiques producteurs et distributeurs cinéma afin d’encourager ceux-ci à sortir leurs films dès la réouverture des établissements cinématographiques, dans un contexte de grande incertitude sur le retour du public en salles ;
 
@@ -3848,7 +3745,6 @@ Au total les dotations exceptionnelles allouées par l’État au CNC dans le co
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3898,7 +3794,6 @@ En 2020, le résultat de l’établissement s’élève à 36,7 M€ la crise s
 - Par un solde net de gestion 2020 de 7,5 M€ sur le périmètre « traditionnel » du budget du CNC. Celui-ci est la résultante d’une part d’un solde de gestion net intermédiaire de -11,6 M€, découlant d’un déficit directement imputable à l’équilibre entre les ressources et les dépenses du fonds de soutien (-14,2 M€) et d’un solde positif sur le budget de gestion du CNC (2,6 M€), qui permet de procéder à une baisse du prélèvement pour frais de gestion sur le fonds de soutien. Ce solde de gestion net intermédiaire négatif est résorbé par la compensation de la perte de recettes fiscales liée à l’exonération de TSA sur la période avril-décembre de 19,1 M€. Les 7,5 M€ ainsi dégagés sont repris en BR1 / 2021 pour contribuer à la réduction du déficit prévisionnel du budget 2021 du CNC ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 113 -->
 
 - Au solde de 41,1 M€ sur les crédits relevant du plan de relance et des autres mesures « Covid-19 » financés par dotations de l’État : celui-ci s’explique par le décalage entre le financement des mesures de relance, de sauvegarde et d’urgence financées par l’État via des dotations budgétaires exceptionnelles et le versement effectif des sommes à leurs bénéficiaires. Cet excédent a vocation à être symétriquement résorbé en 2021 une fois les aides versées ;
 
@@ -3947,7 +3842,6 @@ Le niveau du fonds de roulement au 31/12/2020 (707,0 M€) est en augmentation 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p114-t142 pages=114 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4013,7 +3907,6 @@ Le niveau du fonds de roulement au 31/12/2020 (707,0 M€) est en augmentation 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 115 -->
 
 Le solde budgétaire enregistré en 2020 s’élève à 11,7 M€, contre -58,4 M€ en BI 2020. Ce solde s’explique principalement par le décalage entre le versement des dotations exceptionnelles de l’État dans le contexte de crise sanitaire et le décaissement effectif des sommes qu’elles financent. Dans le détail :
 
@@ -4049,7 +3942,6 @@ L’exécution 2020 se traduit par une progression du niveau de la trésorerie d
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2020 -->
 
 En 2020, le CNC a consommé son plafond d’emplois à hauteur de 449,90 ETPT sous plafond et de 7,18 ETPT hors plafond.
 
@@ -4088,7 +3980,6 @@ La Cinémathèque a également réalisé des travaux de réorganisation de son m
 Le 15 septembre 2020, le Conseil d’Administration a voté en faveur d’un nouveau mandat de Costa-Gavras à la Présidence de la Cinémathèque française, pour une durée de deux ans (2020-2022).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 Livre et industries culturelles OPÉRATEURS Programme n° 334 117 -->
 
 Le contrat d’objectifs et de performance signé début 2016 fixait les enjeux pour la période 2016-2018. Après une période d’interruption, les négociations avec les tutelles autour de l’élaboration du contrat pour la période 2022-2024 doivent reprendre au printemps 2021.
 
